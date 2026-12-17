@@ -1,0 +1,12 @@
+key: lasalle1960
+type: article
+authors: [J. P. LaSalle]
+title: Some extensions of Liapunov's second method
+journal: IRE Transactions on Circuit Theory
+volume: 7
+number: 4
+year: 1960
+pages: 520-527
+doi: 10.1109/TCT.1960.1086720
+open: false
+note: Proves that a bounded solution of an autonomous system along which a function V does not increase tends to the largest invariant set in the set where the derivative of V vanishes, and uses this to estimate regions of attraction.

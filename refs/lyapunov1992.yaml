@@ -1,0 +1,12 @@
+key: lyapunov1992
+type: article
+authors: [A. M. Lyapunov]
+title: The general problem of the stability of motion
+journal: International Journal of Control
+volume: 55
+number: 3
+year: 1992
+pages: 531-772
+doi: 10.1080/00207179208934253
+open: false
+note: English translation by A. T. Fuller of the French version (1907) of Lyapunov's doctoral thesis of 1892 in Russian. Defines stability of motion, proves that a function with a sign-definite derivative along the solutions decides stability and instability (the second method), and proves that a linear system with all eigenvalues in the left half plane has a quadratic such function. The issue was also published as a book by Taylor and Francis in 1992.

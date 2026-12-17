@@ -1,0 +1,11 @@
+key: hahn1967
+type: book
+authors: [Wolfgang Hahn]
+title: Stability of Motion
+publisher: Springer
+address: Berlin, Heidelberg
+year: 1967
+isbn: 978-3-642-50087-9
+doi: 10.1007/978-3-642-50085-5
+open: false
+note: A treatise on the direct method of Lyapunov. It proves the theorems on stability, asymptotic stability and instability, among them the instability theorem of Chetaev.

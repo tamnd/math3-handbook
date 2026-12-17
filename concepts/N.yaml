@@ -4987,3 +4987,85 @@
   home: N4/08-sturm-liouville/06-strm-expansion
   prerequisites: [sturm-liouville-problem, orthonormal, compact-operator]
   mathlib: none
+# N4 Chapter 10 Stability and Lyapunov functions
+- id: lyapunov-stable
+  term:
+    en: stable equilibrium
+    vi: điểm cân bằng ổn định
+  forms:
+    en: [stable equilibria, stable in the sense of Lyapunov, Lyapunov stable]
+  home: N4/10-lyapunov/01-lyap-stability
+  prerequisites: [equilibrium-point, ode-flow]
+  mathlib: none
+- id: asymptotically-stable
+  term:
+    en: asymptotically stable equilibrium
+    vi: điểm cân bằng ổn định tiệm cận
+  forms:
+    en: [asymptotically stable equilibria, asymptotically stable, asymptotic stability]
+  home: N4/10-lyapunov/01-lyap-stability
+  prerequisites: [lyapunov-stable, stable]
+  mathlib: none
+- id: unstable-equilibrium
+  term:
+    en: unstable equilibrium
+    vi: điểm cân bằng không ổn định
+  forms:
+    en: [unstable equilibria]
+  home: N4/10-lyapunov/01-lyap-stability
+  prerequisites: [lyapunov-stable]
+  mathlib: none
+- id: lyapunov-function
+  term:
+    en: Lyapunov function
+    vi: hàm Lyapunov
+  forms:
+    en: [Lyapunov functions]
+  home: N4/10-lyapunov/02-lyap-functions
+  prerequisites: [equilibrium-point, gradient]
+  mathlib: none
+- id: strict-lyapunov-function
+  term:
+    en: strict Lyapunov function
+    vi: hàm Lyapunov chặt
+  forms:
+    en: [strict Lyapunov functions]
+  home: N4/10-lyapunov/03-lyap-asymptotic
+  prerequisites: [lyapunov-function]
+  mathlib: none
+- id: basin-of-attraction
+  term:
+    en: basin of attraction
+    vi: miền hút
+  forms:
+    en: [basins of attraction, basin, basins]
+  home: N4/10-lyapunov/03-lyap-asymptotic
+  prerequisites: [asymptotically-stable, ode-flow]
+  mathlib: none
+- id: lyapunov-equation
+  term:
+    en: Lyapunov equation
+    vi: phương trình Lyapunov
+  forms:
+    en: [Lyapunov equations]
+  home: N4/10-lyapunov/04-lyap-linear
+  prerequisites: [positive-definite, stable]
+  mathlib: none
+- id: gradient-system
+  term:
+    en: gradient system
+    vi: hệ gradient
+  forms:
+    en: [gradient systems, gradient flow, gradient flows]
+  home: N4/10-lyapunov/06-lyap-gradient-hamiltonian
+  prerequisites: [gradient, equilibrium-point]
+  mathlib: none
+- id: hamiltonian-system
+  term:
+    en: Hamiltonian system
+    vi: hệ Hamilton
+  forms:
+    en: [Hamiltonian systems]
+  home: N4/10-lyapunov/06-lyap-gradient-hamiltonian
+  prerequisites: [first-integral, gradient]
+  mathlib: none
