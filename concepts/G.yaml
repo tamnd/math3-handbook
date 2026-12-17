@@ -1903,7 +1903,7 @@
     vi: phép phản xạ của một dạng
   forms:
     en: [reflections of a form, anisotropic, anisotropic vector]
-    vi: [véc tơ không đẳng hướng]
+    vi: [vectơ không đẳng hướng]
   home: G2/12-erlangen/05-erl-three-reflections
   prerequisites: [bilinear-form, nondegenerate-form, householder-reflection, hyperbolic-reflection]
 - id: cartan-dieudonne-theorem
