@@ -57,7 +57,7 @@ func TestCyclePolar(t *testing.T) {
 }
 
 // TestVanDerPol checks the cycle for mu = 1: it crosses the positive x axis
-// at x = 2.0086 with the period 6.6633, and P'(s) = exp(-7.058).
+// at x = 2.0086 with the period 6.6633, and P'(s) = exp(-7.059).
 func TestVanDerPol(t *testing.T) {
 	f := vanDerPol(1)
 	s, T, err := Cycle(f, xAxis, 1, 1.5, 0.005, 100000)
@@ -71,8 +71,8 @@ func TestVanDerPol(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if math.Abs(math.Log(m)+7.058) > 0.01 {
-		t.Errorf("log multiplier %v, want -7.058", math.Log(m))
+	if math.Abs(math.Log(m)+7.059) > 0.01 {
+		t.Errorf("log multiplier %v, want -7.059", math.Log(m))
 	}
 }
 

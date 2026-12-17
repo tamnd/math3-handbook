@@ -76,7 +76,7 @@ The glycolysis model @eq:pbt-glycolysis with $a = 0.08$ and $b = 0.6$. The penta
 
 ## The van der Pol cycle
 
-For the van der Pol system no circle or polygon works as a trapping region, since the flow turns around the origin and the friction changes sign. Liénard's change of variables gives a better plane. Let
+For the van der Pol system no circle or polygon works as a trapping region, since the flow turns around the origin and the friction changes sign. The equation is the case $g(x) = \mu (x^2 - 1)$, $h(x) = x$ of the **Liénard equation** $x'' + g(x) x' + h(x) = 0$, and Liénard's change of variables gives a better plane. Let
 $$ F(x) = \mu \Big( \frac{x^3}{3} - x \Big) , \qquad y = x' + F(x) . $$
 Then $y' = x'' + \mu (x^2 - 1) x' = -x$ for each solution of $x'' - \mu (1 - x^2) x' + x = 0$, so
 $$ x' = y - F(x) , \qquad y' = -x . $$ {#eq:pbt-lienard-plane}

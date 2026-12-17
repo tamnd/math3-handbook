@@ -8,15 +8,15 @@ Poincaré reduced the study of a periodic orbit to the study of a map of a segme
 
 Let $\Gamma$ be a periodic orbit of period $T$, let $\mathbf{p} \in \Gamma$, and let $L = \{ \mathbf{p} + s \mathbf{v} : |s| < \delta \}$ be a transversal through $\mathbf{p}$ with the normal $\mathbf{n}$, so that $\mathbf{n} \cdot \mathbf{f}(\mathbf{p}) > 0$. The function $G(t, \boldsymbol{\eta}) = \mathbf{n} \cdot (\varphi_t(\boldsymbol{\eta}) - \mathbf{p})$ is of class $C^1$ (@thm:dep-differentiable), with $G(T, \mathbf{p}) = 0$ and
 $$ \partial_t G(T, \mathbf{p}) = \mathbf{n} \cdot \mathbf{f}(\mathbf{p}) > 0 . $$
-By the implicit function theorem (@thm:implicit-function) there is a function $\tau$ of class $C^1$ near $\mathbf{p}$ with $\tau(\mathbf{p}) = T$ and $G(\tau(\boldsymbol{\eta}), \boldsymbol{\eta}) = 0$: the point $\varphi_{\tau(\boldsymbol{\eta})}(\boldsymbol{\eta})$ lies on the line through $L$, and near $\mathbf{p}$ for $\boldsymbol{\eta}$ near $\mathbf{p}$.
+By the implicit function theorem (@thm:implicit-function) there is a function $\tau$ of class $C^1$ near $\mathbf{p}$ with $\tau(\mathbf{p}) = T$ and $G(\tau(\boldsymbol{\eta}), \boldsymbol{\eta}) = 0$. So the point $\varphi_{\tau(\boldsymbol{\eta})}(\boldsymbol{\eta})$ lies on the line through $L$, and it lies near $\mathbf{p}$ for $\boldsymbol{\eta}$ near $\mathbf{p}$.
 
 ::: definition def:pbt-poincare-map (Poincaré map)
 The **Poincaré map**, or return map, of $\Gamma$ on $L$ is the function $P$ defined for small $|s|$ by
 $$ \varphi_{\tau(\mathbf{p} + s \mathbf{v})}(\mathbf{p} + s \mathbf{v}) = \mathbf{p} + P(s) \, \mathbf{v} . $$
-The number $\tau(\mathbf{p} + s \mathbf{v})$ is the **return time**.
+The number $\tau(\mathbf{p} + s \mathbf{v})$ is the *return time*.
 :::
 
-The function $P$ is of class $C^1$, with $P(0) = 0$. For small $s$ the time $\tau$ is the first time $t > 0$ at which the solution meets $L$: the orbit $\Gamma$ meets $L$ only at $\mathbf{p}$ (@prop:pbt-one-crossing), so $\varphi_t(\mathbf{p})$ stays at a positive distance from $L$ for $\varepsilon \le t \le T - \varepsilon$, and by continuity so does $\varphi_t(\boldsymbol{\eta})$ for $\boldsymbol{\eta}$ near $\mathbf{p}$. The fixed points of $P$ are the periodic orbits that cross $L$, and the iterates $P^k(s)$ are the successive crossings of a solution. By @thm:pbt-monotone the map is increasing: two solutions cannot exchange their order on $L$.
+The function $P$ is of class $C^1$, with $P(0) = 0$. For small $s$ the time $\tau$ is the first time $t > 0$ at which the solution meets $L$. Indeed, the orbit $\Gamma$ meets $L$ only at $\mathbf{p}$ (@prop:pbt-one-crossing). So $\varphi_t(\mathbf{p})$ stays at a positive distance from $L$ for $\varepsilon \le t \le T - \varepsilon$, and by continuity so does $\varphi_t(\boldsymbol{\eta})$ for $\boldsymbol{\eta}$ near $\mathbf{p}$. The fixed points of $P$ are the periodic orbits that cross $L$, and the iterates $P^k(s)$ are the successive crossings of a solution. By @thm:pbt-monotone the map is increasing: two solutions cannot exchange their order on $L$.
 
 For @eq:pbt-polar with $L$ on the positive $x$ axis and $s = r - 1$, @eq:pbt-polar-solution gives
 $$ P(s) = \big( 1 + ((1 + s)^{-2} - 1) e^{-4\pi} \big)^{-1/2} - 1 , \qquad P'(0) = e^{-4\pi} , $$
@@ -42,9 +42,9 @@ In the basis $\mathbf{f}(\mathbf{p})$, $\mathbf{v}$ the matrix of $M$ is therefo
 Let $P'(0) < 1$, and choose $k$ with $P'(0) < k < 1$. For small $|s|$, $|P(s)| \le k |s|$, so the iterates $P^j(s)$ tend to $0$ geometrically, and so does the distance from the crossing points to $\mathbf{p}$. Between two crossings the solution runs for a time close to $T$, and by the continuity of the flow it stays close to $\Gamma$. A solution that starts near $\Gamma$ meets $L$ near $\mathbf{p}$ within a time close to $T$, by the continuity of the flow and @lem:pbt-flow-box. So it tends to $\Gamma$. No other periodic orbit lies near $\Gamma$, since it would give a second fixed point of $P$. For $P'(0) > 1$ apply this to $-\mathbf{f}$, whose Poincaré map is $P^{-1}$.
 :::
 
-The number $P'(0)$ does not depend on the choice of $\mathbf{p}$ or $L$, since the right side of @eq:pbt-multiplier does not. The matrix $M$ is the monodromy matrix of the variational equation along $\gamma$, a linear system with $T$-periodic coefficients. Its eigenvalues are the Floquet multipliers of @def:lvar-floquet-multiplier, and the proof shows that they are $1$, from the direction along the orbit, and $P'(0)$. A periodic orbit is **hyperbolic** when $P'(0) \ne 1$.
+The number $P'(0)$ does not depend on the choice of $\mathbf{p}$ or $L$, since the right side of @eq:pbt-multiplier does not. The matrix $M$ is the monodromy matrix of the variational equation along $\gamma$, a linear system with $T$-periodic coefficients. Its eigenvalues are the Floquet multipliers of @def:lvar-floquet-multiplier, and the proof shows that they are $1$, from the direction along the orbit, and $P'(0)$. A periodic orbit is *hyperbolic* when $P'(0) \ne 1$.
 
-For @eq:pbt-polar the divergence is $2 - 4r^2$, which is $-2$ on the unit circle, and @eq:pbt-multiplier gives $P'(0) = e^{-4\pi}$ again. For the annulus @eq:pbt-annulus the integral is $-14.066$, and for the van der Pol cycle with $\mu = 1$, where $\operatorname{div} \mathbf{f} = \mu (1 - x^2)$, it is $-7.058$, so $P'(0) \approx 8.6 \cdot 10^{-4}$. A cycle that spends more time where the divergence is negative attracts faster. When $P'(0) = 1$ the test fails, as for the semistable cycle of @exr:pbt-semistable.
+For @eq:pbt-polar the divergence is $2 - 4r^2$, which is $-2$ on the unit circle, and @eq:pbt-multiplier gives $P'(0) = e^{-4\pi}$ again. For the annulus @eq:pbt-annulus the integral is $-14.066$, and for the van der Pol cycle with $\mu = 1$, where $\operatorname{div} \mathbf{f} = \mu (1 - x^2)$, it is $-7.059$, so $P'(0) \approx 8.6 \cdot 10^{-4}$ (@fig:pbt-poincare-map). A cycle that spends more time where the divergence is negative attracts faster. When $P'(0) = 1$ the test fails, as for the semistable cycle of @exr:pbt-semistable.
 
 ## Liénard's theorem
 
@@ -108,7 +108,7 @@ for k := 0; k < maxSteps; k++ {
 return 0, 0, ErrNoReturn
 ```
 
-A fixed point of $P$ is a zero of $P(s) - s$, and the function `Cycle` finds it with the secant method. For the polar system the tests of the package recover $P(s)$ from the formula above to $10^{-8}$ and the multiplier $e^{-4\pi}$ to $0.1\%$. For the van der Pol system with $\mu = 1$ they find the cycle through $(2.0086, 0)$ with the period $6.6633$, and a difference quotient of $P$ gives $\log P'(s^*) = -7.058$, which agrees with @eq:pbt-multiplier.
+A fixed point of $P$ is a zero of $P(s) - s$, and the function `Cycle` finds it with the secant method. For the polar system the tests of the package recover $P(s)$ from the formula above to $10^{-8}$ and the multiplier $e^{-4\pi}$ to $0.1\%$. For the van der Pol system with $\mu = 1$ they find the cycle through $(2.0086, 0)$ with the period $6.6633$, and a difference quotient of $P$ gives $\log P'(s^*) \approx -7.06$, which agrees with the value $-7.059$ of @eq:pbt-multiplier.
 
 ## Relaxation oscillations
 
@@ -116,7 +116,7 @@ For small $\mu$ the van der Pol cycle is close to the circle of radius $2$, and 
 $$ x' = \mu \big( w - \hat F(x) \big) , \qquad w' = -x / \mu . $$
 Away from the curve $w = \hat F(x)$ the variable $x$ moves fast, at a speed of order $\mu$, while $w$ moves slowly, at a speed of order $1/\mu$. So the solution jumps horizontally to the curve and then creeps along one of its outer branches $|x| \ge 1$, until it reaches a knee at $x = \pm 1$ and jumps to the other branch. The jump from the knee $(1, -\frac23)$ lands at $x = -2$, since $\hat F(-2) = -\frac23$. On the branch $w = \hat F(x)$ we have $w' = (x^2 - 1) x' = -x/\mu$, so the time to creep from $x = 2$ to $x = 1$ is
 $$ \mu \int_1^2 \frac{x^2 - 1}{x} \, dx = \mu \Big( \frac32 - \ln 2 \Big) . $$
-The two branches give the period $T \approx (3 - 2\ln 2) \mu \approx 1.614 \mu$, and the amplitude stays close to $2$. Such slow build-ups with sudden releases are called **relaxation oscillations**; van der Pol used them to model the heartbeat. @fig:pbt-relaxation shows the cycle and the solution $x(t)$ for $\mu = 10$, where the computed period is $19.08$. The leading term $16.14$ misses by about $3$. The next term of the expansion is $7.014 \, \mu^{-1/3}$, which comes from the time spent near the knees, and it brings the estimate to $19.4$.
+The two branches give the period $T \approx (3 - 2\ln 2) \mu \approx 1.614 \mu$, and the amplitude stays close to $2$. Such slow build-ups with sudden releases are called *relaxation oscillations*; van der Pol used them to model the heartbeat. @fig:pbt-relaxation shows the cycle and the solution $x(t)$ for $\mu = 10$, where the computed period is $19.08$. The leading term $16.14$ misses by about $3$. The next term of the expansion is $7.014 \, \mu^{-1/3}$, which comes from the time spent near the knees, and it brings the estimate to $19.4$.
 
 ::: figure fig:pbt-relaxation {fig=n4-pbt-relaxation panels=2 width=1.0}
 Relaxation oscillations of the van der Pol equation with $\mu = 10$. (a) The cycle (accent) in the plane of $x$ and $w = y / \mu$ follows the outer branches of the cubic $w = x^3/3 - x$ (dashed) and jumps across at the knees. (b) The solution $x(t)$ creeps and jumps, with the period $19.08$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.61pt" height="169.87pt" viewBox="0 0 300.61 169.87">
 <!-- figure n4-pbt-poincare-map from figs/N4/n4-pbt-poincare-map.py, function poincare_map; fig:pbt-poincare-map -->
-<metadata id="m3-figure">{"name": "n4-pbt-poincare-map", "source": "figs/N4/n4-pbt-poincare-map.py", "function": "poincare_map", "labels": ["fig:pbt-poincare-map"], "sha256": "62c8a0db9d84af39528f7c39aed8c6ab91ff2ca7e4028f1fa7bb1f07511e8017", "alt": "Two panels. Left: a square graph on [0, 4] with a dashed diagonal and a curve that rises steeply from the origin, crosses the diagonal at about 2 and then runs almost flat. A staircase from 0.2 climbs to the crossing in two steps. Right: a grey orbit spirals out from near the origin onto an accent closed loop, with dots on the positive horizontal axis at the crossings."}</metadata>
+<metadata id="m3-figure">{"name": "n4-pbt-poincare-map", "source": "figs/N4/n4-pbt-poincare-map.py", "function": "poincare_map", "labels": ["fig:pbt-poincare-map"], "sha256": "2ce13af5e7959f7f413af0e91cb613795f5df03828005b0daf567f896acbd82d", "alt": "Two panels. Left: a square graph on [0, 4] with a dashed diagonal and a curve that rises steeply from the origin, crosses the diagonal at about 2 and then runs almost flat. A staircase from 0.2 climbs to the crossing in two steps. Right: a grey orbit spirals out from near the origin onto an accent closed loop, with dots on the positive horizontal axis at the crossings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
