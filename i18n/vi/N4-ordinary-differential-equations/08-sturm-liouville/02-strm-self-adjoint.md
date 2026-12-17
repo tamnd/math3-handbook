@@ -1,7 +1,7 @@
 ---
 title: "Dạng tự liên hợp"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/02-strm-self-adjoint.md
-source_hash: ""
+source_hash: "4e0a410d"
 translator: agent
 reviewed_by: ""
 ---

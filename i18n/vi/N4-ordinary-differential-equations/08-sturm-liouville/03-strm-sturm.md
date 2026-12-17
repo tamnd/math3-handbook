@@ -1,7 +1,7 @@
 ---
 title: "Các định lý của Sturm"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/03-strm-sturm.md
-source_hash: ""
+source_hash: "f957ec7a"
 translator: agent
 reviewed_by: ""
 ---

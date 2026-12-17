@@ -1,7 +1,7 @@
 ---
 title: "Góc Prüfer"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/04-strm-pruefer.md
-source_hash: ""
+source_hash: "b5a85de5"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Ba sự kiện suy ra từ @eq:strm-pruefer.
 
 Với bài toán, ta cố định góc ban đầu $\theta(a) = \alpha \in [0, \pi)$, và viết $\theta(t, \lambda)$ cho nghiệm của @eq:strm-pruefer với $Q = \lambda w - q$. Nghiệm $y$ của phương trình với $y(a) = \sin\alpha$ và $p(a) y'(a) = \cos\alpha$ thỏa điều kiện tại $a$, và $\theta(\cdot, \lambda)$ là góc của nó. Theo sự kiện thứ hai, $\theta(t, \lambda) > 0$ với $t > a$: nếu $\alpha > 0$, góc không bao giờ giảm xuống được mức $0$, và nếu $\alpha = 0$, nó tăng lên ngay. Vậy $\lambda$ là một trị riêng đúng khi
 $$ \theta(b, \lambda) = \beta + j \pi \quad \text{for some integer } j \ge 0 . $$ {#eq:strm-eigen-angle}
-Đây là lý do ta lấy $\beta$ trong $(0, \pi]$: khi đó $\beta + j\pi$ với $j \ge 0$ chạy qua mọi giá trị trong $(0, \infty)$ đồng dư với $\beta$ theo modulo $\pi$.
+Đây là lý do ta lấy $\beta$ trong $(0, \pi]$: khi đó $\beta + j\pi$ với $j \ge 0$ chạy qua mọi giá trị trong $(0, \infty)$ thỏa $\equiv \beta \pmod \pi$.
 
 ## Một bổ đề so sánh cho góc
 
@@ -71,7 +71,7 @@ Góc Prüfer $\theta(1, \lambda)$ của sợi dây $-y'' = \lambda w y$ với $w
 
 ## Bắn theo tham số
 
-Mệnh đề biến bài toán giá trị riêng thành bài toán tìm nghiệm của một hàm tăng, như trong phương pháp bắn @alg:bvp-shooting. Ở đó ẩn là hệ số góc tại $a$. Ở đây ẩn là $\lambda$, và độ trượt được đo bằng góc tại $b$. @fig:strm-shooting cho thấy các nghiệm với $y(0) = 0$ và $y'(0) = 1$ của sợi dây với ba giá trị của $\lambda$. Dưới $\lambda_1$, nghiệm chưa giảm về $0$ tại $t = 1$, và trên $\lambda_1$, nghiệm cắt qua $0$ trước $t = 1$.
+Mệnh đề biến bài toán giá trị riêng thành bài toán tìm nghiệm của một hàm tăng, như trong phương pháp bắn @alg:bvp-shooting. Ở đó ẩn là hệ số góc tại $a$. Ở đây ẩn là $\lambda$, và độ trượt được đo bằng góc tại $b$. @fig:strm-shooting cho thấy các nghiệm với $y(0) = 0$ và $y'(0) = 1$ của sợi dây với ba giá trị của $\lambda$. Dưới $\lambda_1$, nghiệm chưa giảm về $0$ tại $t = 1$, và trên giá trị đó, nghiệm cắt qua $0$ trước $t = 1$.
 
 ::: figure fig:strm-shooting {fig=n4-strm-shooting width=1.0}
 Các nghiệm của $-y'' = \lambda y / (1 + t)^2$ với $y(0) = 0$ và $y'(0) = 1$ với $\lambda = 14$ (nét đứt), $\lambda = \lambda_1 = 20.79$ (nét liền) và $\lambda = 28$ (chấm chấm). Các giá trị cuối $y(1)$ là $0.206$, $0$ và $-0.131$. Chỉ trị riêng thỏa điều kiện $y(1) = 0$.

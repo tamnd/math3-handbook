@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/notes.md
-source_hash: ""
+source_hash: "af22c099"
 translator: agent
 reviewed_by: ""
 ---

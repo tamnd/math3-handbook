@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/exercises.md
-source_hash: ""
+source_hash: "6ac62e76"
 translator: agent
 reviewed_by: ""
 ---

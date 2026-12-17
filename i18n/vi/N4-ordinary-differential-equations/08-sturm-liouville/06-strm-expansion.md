@@ -1,7 +1,7 @@
 ---
 title: "Khai triển theo hàm riêng"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/06-strm-expansion.md
-source_hash: ""
+source_hash: "7e859b1e"
 translator: agent
 reviewed_by: ""
 ---

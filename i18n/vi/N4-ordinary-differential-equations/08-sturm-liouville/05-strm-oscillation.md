@@ -1,7 +1,7 @@
 ---
 title: "Định lý dao động"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/05-strm-oscillation.md
-source_hash: ""
+source_hash: "7e63d8d1"
 translator: agent
 reviewed_by: ""
 ---

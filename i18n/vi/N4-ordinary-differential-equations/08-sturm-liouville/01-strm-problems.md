@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Sturm-Liouville"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/01-strm-problems.md
-source_hash: ""
+source_hash: "0bb5fd8f"
 translator: agent
 reviewed_by: ""
 ---

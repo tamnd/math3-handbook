@@ -1,7 +1,7 @@
 ---
 title: "Thương Rayleigh"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/07-strm-rayleigh.md
-source_hash: ""
+source_hash: "05805493"
 translator: agent
 reviewed_by: ""
 ---

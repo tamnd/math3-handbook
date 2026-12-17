@@ -4,6 +4,6 @@ concepts: [sturm-liouville-problem, regular-sturm-liouville-problem, weighted-in
 figures: [n4-strm-opening, n4-strm-interlace, n4-strm-comparison, n4-strm-pruefer, n4-strm-shooting, n4-strm-eigenfunctions, n4-strm-weyl, n4-strm-expansion, n4-strm-rayleigh, n4-strm-bessel-zeros]
 sources: [sturm1836, liouville1836, pruefer1926, hilbert1904, courant1920, teschl2012, mathlib2026]
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/chapter.yaml
-source_hash: ""
+source_hash: "5ed812d0"
 translator: agent
 reviewed_by: ""

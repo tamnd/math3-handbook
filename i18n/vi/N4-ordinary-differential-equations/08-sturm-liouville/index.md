@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Sturm-Liouville và dao động"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/index.md
-source_hash: ""
+source_hash: "ba05b5a0"
 translator: agent
 reviewed_by: ""
 ---
