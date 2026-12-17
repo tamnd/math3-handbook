@@ -1,0 +1,5 @@
+title: Conics and quadrics through quadratic forms
+budget: 24
+concepts: [focus-of-conic, directrix, eccentricity, ellipse, hyperbola, dandelin-sphere, conic, degenerate-conic, quadric, ellipsoid, hyperboloid-of-one-sheet, hyperboloid-of-two-sheets, elliptic-paraboloid, hyperbolic-paraboloid, quadric-ruling, pencil-of-conics]
+figures: [g2-cnq-opening, g2-cnq-focus-directrix, g2-cnq-dandelin, g2-cnq-reflective, g2-cnq-normal-form, g2-cnq-quadrics, g2-cnq-rulings, g2-cnq-five-points, g2-cnq-pencil]
+sources: [heath1921v1, heath1896, oconnor1999ap, heath1921, dandelin1822, sylvester1852, hilbertcohnvossen1952, berger1987, mathlib2026]
