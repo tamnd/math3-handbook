@@ -10,7 +10,7 @@ G8 drops the space $\mathbb{R}^3$ around the surface and keeps only the metric, 
 
 ## G4 Manifolds
 
-The regular surfaces of Chapter 3 are the submanifolds of dimension $2$ in $\mathbb{R}^3$. G4 defines a manifold by its charts only, and it builds tangent spaces, vector fields and differential forms on it. Its theorem of Stokes contains the theorem of Green that Chapter 9 used for the local Gauss-Bonnet theorem. With partitions of unity, G4 also proves the facts about triangulations and orientations that Chapter 10 took from topology. G4 needs G1 Topology and A2.
+The regular surfaces of Chapter 3 are the submanifolds of dimension $2$ in $\mathbb{R}^3$. G4 defines a manifold by its charts only, and it builds tangent spaces, vector fields and differential forms on it. Its theorem of Stokes contains the theorem of Green that Chapter 9 used for the local Gauss-Bonnet theorem. G4 also proves that each compact surface in $\mathbb{R}^3$ is orientable, which Chapter 10 took from topology, and it states the theorem of Cairns and Whitehead that each smooth manifold has a triangulation. G4 needs G1 Topology, A2 and N2.
 
 ## G5 Algebraic Topology
 

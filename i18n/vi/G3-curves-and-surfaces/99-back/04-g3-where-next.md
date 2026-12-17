@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G3-curves-and-surfaces/99-back/04-g3-where-next.md
-source_hash: "8b54334f"
+source_hash: "2a95a99f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ G8 bỏ không gian $\mathbb{R}^3$ bao quanh mặt và chỉ giữ lại metric,
 
 ## G4 Đa tạp
 
-Các mặt chính quy của Chương 3 là các đa tạp con số chiều $2$ trong $\mathbb{R}^3$. G4 định nghĩa đa tạp chỉ bằng các bản đồ của nó, và xây dựng không gian tiếp xúc, trường vectơ và dạng vi phân trên đó. Định lý Stokes của nó chứa định lý Green mà Chương 9 đã dùng cho định lý Gauss-Bonnet địa phương. Với phân hoạch đơn vị, G4 cũng chứng minh các sự kiện về phép tam giác phân và về định hướng mà Chương 10 đã lấy từ tôpô. G4 cần G1 Tôpô và A2.
+Các mặt chính quy của Chương 3 là các đa tạp con số chiều $2$ trong $\mathbb{R}^3$. G4 định nghĩa đa tạp chỉ bằng các bản đồ của nó, và xây dựng không gian tiếp xúc, trường vectơ và dạng vi phân trên đó. Định lý Stokes của nó chứa định lý Green mà Chương 9 đã dùng cho định lý Gauss-Bonnet địa phương. G4 cũng chứng minh rằng mọi mặt compact trong $\mathbb{R}^3$ đều định hướng được, điều mà Chương 10 đã lấy từ tôpô, và phát biểu định lý của Cairns và Whitehead rằng mọi đa tạp trơn đều có một phép tam giác phân. G4 cần G1 Tôpô, A2 và N2.
 
 ## G5 Tôpô đại số
 

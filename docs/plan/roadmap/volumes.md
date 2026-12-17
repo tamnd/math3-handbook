@@ -105,7 +105,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N6](N-analysis.md#n6-measure) | Measure | 3 | N2, G1 | 450 |
 | [N7](N-analysis.md#n7-functional-analysis) | Functional Analysis | 3 | N6, A2 | 450 |
 | [N10](N-analysis.md#n10-dynamical-systems) | Dynamical Systems | 3 | N4, G1 | 400 |
-| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2 | 500 |
+| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2, N2 | 500 |
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |

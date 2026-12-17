@@ -1312,7 +1312,7 @@ volumes:
     level: undergraduate
     year: 3
     budget: 500
-    prerequisites: [G1, A2]
+    prerequisites: [G1, A2, N2]
     msc: ["58A", "57R"]
     status: planned
   - code: G5
