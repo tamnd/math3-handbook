@@ -1,0 +1,8 @@
+key: minsky1967
+type: book
+authors: [Marvin L. Minsky]
+title: "Computation: Finite and Infinite Machines"
+publisher: Prentice-Hall
+year: 1967
+open: false
+note: A textbook of finite automata, Turing machines and program machines. Chapter 11 runs programs of registers with the instructions add 1 and subtract 1 or jump, and proves that two registers are enough.

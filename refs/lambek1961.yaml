@@ -1,0 +1,12 @@
+key: lambek1961
+type: article
+authors: [Joachim Lambek]
+title: How to program an infinite abacus
+journal: Canadian Mathematical Bulletin
+volume: 4
+number: 3
+year: 1961
+pages: 295-302
+doi: 10.4153/CMB-1961-032-6
+open: true
+note: A machine with finitely many places, each holding any number of pebbles, and with two instructions, add a pebble, and take a pebble if there is one, else go elsewhere. Every partial recursive function is computed by such a program.

@@ -1,0 +1,12 @@
+key: minsky1961
+type: article
+authors: [Marvin L. Minsky]
+title: "Recursive unsolvability of Post's problem of \"Tag\" and other topics in theory of Turing machines"
+journal: Annals of Mathematics
+volume: 74
+number: 3
+year: 1961
+pages: 437-455
+doi: 10.2307/1970290
+open: false
+note: Shows that a machine with two counters, each able to add 1, subtract 1 and test for 0, can simulate any Turing machine, and uses it to prove that Post's tag problem is unsolvable.

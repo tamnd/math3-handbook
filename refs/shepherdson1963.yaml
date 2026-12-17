@@ -1,0 +1,12 @@
+key: shepherdson1963
+type: article
+authors: [John C. Shepherdson, Howard E. Sturgis]
+title: Computability of recursive functions
+journal: Journal of the ACM
+volume: 10
+number: 2
+year: 1963
+pages: 217-255
+doi: 10.1145/321160.321170
+open: true
+note: The unlimited register machine, with registers that hold natural numbers and a short list of instructions, and a proof that it computes exactly the partial recursive functions. Its programs are built up from subroutines, as the macros of F5 Chapter 1.

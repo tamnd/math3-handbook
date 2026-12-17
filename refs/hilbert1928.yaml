@@ -1,0 +1,9 @@
+key: hilbert1928
+type: book
+authors: [David Hilbert, Wilhelm Ackermann]
+title: Grundzüge der theoretischen Logik
+series: Die Grundlehren der mathematischen Wissenschaften 27
+publisher: Springer
+year: 1928
+open: false
+note: In German. The first textbook of first-order logic. It asks whether validity is complete for derivations, and it calls the decision problem, a method that decides in finitely many steps whether a given formula is valid, the main problem of mathematical logic.
