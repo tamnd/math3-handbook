@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.69pt" height="219.67pt" viewBox="0 0 307.69 219.67">
-<!-- figure f5-rgm-counting from figs/F5/f5-rgm-counting.py, function counting; no label -->
-<metadata id="m3-figure">{"name": "f5-rgm-counting", "source": "figs/F5/f5-rgm-counting.py", "function": "counting", "labels": [], "sha256": "e036438d6e3db4be8e34358733657d77920e6376b2c97f5c7df498ca24e4046b", "alt": "A table with a row for each e from 0 to 9 and for e = 22 and 24. The columns are e, the program P_e, its outputs on 0, 1, 2, 3, its output on e, and d(e). The column P_e(e) is shaded. Row 22 is the loop dec(0, 1), with an arrow up in every column; row 24 is dec(1, 0), inc(0), with outputs 0, 1, 1, 1 and 1."}</metadata>
+<!-- figure f5-rgm-counting from figs/F5/f5-rgm-counting.py, function counting; fig:rgm-counting -->
+<metadata id="m3-figure">{"name": "f5-rgm-counting", "source": "figs/F5/f5-rgm-counting.py", "function": "counting", "labels": ["fig:rgm-counting"], "sha256": "e036438d6e3db4be8e34358733657d77920e6376b2c97f5c7df498ca24e4046b", "alt": "A table with a row for each e from 0 to 9 and for e = 22 and 24. The columns are e, the program P_e, its outputs on 0, 1, 2, 3, its output on e, and d(e). The column P_e(e) is shaded. Row 22 is the loop dec(0, 1), with an arrow up in every column; row 24 is dec(1, 0), inc(0), with outputs 0, 1, 1, 1 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

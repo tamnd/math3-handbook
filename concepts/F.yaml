@@ -3182,3 +3182,71 @@
   home: F3/11-sets-in-lean/05-stl-zfset
   prerequisites: [zfc, axiom-of-extensionality]
   mathlib: PSet
+# F5 Chapter 1: register machines
+- id: algorithm
+  term:
+    en: algorithm
+    vi: thuật toán
+  forms:
+    en: [algorithms]
+  home: F5/01-register-machines/01-rgm-algorithms
+  prerequisites: [natural-number]
+- id: register-machine
+  term:
+    en: register machine
+    vi: máy thanh ghi
+  forms:
+    en: [register machines]
+  home: F5/01-register-machines/02-rgm-machines
+  prerequisites: [algorithm, natural-number]
+- id: register-program
+  term:
+    en: program
+    vi: chương trình
+  forms:
+    en: [register program, programs, register programs]
+  home: F5/01-register-machines/02-rgm-machines
+  prerequisites: [register-machine, sequence]
+- id: machine-configuration
+  term:
+    en: configuration of a machine
+    vi: cấu hình của máy
+  forms:
+    en: [configurations of a machine]
+  home: F5/01-register-machines/02-rgm-machines
+  prerequisites: [register-machine, register-program]
+- id: computation-trace
+  term:
+    en: trace of a computation
+    vi: vết của một tính toán
+  forms:
+    en: [traces of computations]
+  home: F5/01-register-machines/02-rgm-machines
+  prerequisites: [machine-configuration, sequence]
+- id: partial-function
+  term:
+    en: partial function
+    vi: hàm bộ phận
+  forms:
+    en: [partial functions]
+  home: F5/01-register-machines/03-rgm-computable
+  prerequisites: [function]
+  mathlib: PFun
+- id: computable-function
+  term:
+    en: computable function
+    vi: hàm khả tính
+  forms:
+    en: [computable functions, computable partial function]
+  home: F5/01-register-machines/03-rgm-computable
+  prerequisites: [partial-function, register-program]
+  mathlib: Nat.Partrec
+- id: decidable-set
+  term:
+    en: decidable set
+    vi: tập quyết định được
+  forms:
+    en: [decidable sets, decidable predicate]
+  home: F5/01-register-machines/06-rgm-decidable
+  prerequisites: [computable-function, indicator-function]
+  mathlib: ComputablePred

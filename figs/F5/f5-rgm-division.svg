@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.94pt" height="169.27pt" viewBox="0 0 337.94 169.27">
-<!-- figure f5-rgm-division from figs/F5/f5-rgm-division.py, function division; no label -->
-<metadata id="m3-figure">{"name": "f5-rgm-division", "source": "figs/F5/f5-rgm-division.py", "function": "division", "labels": [], "sha256": "0c3c1f7ae415bd6dfcc8dd5eb08c849239eed735c2c3286c3bf1274b2b2d6271", "alt": "A plot of four registers against the step t from 0 to 124. R1 falls in steps from 17 to 0. R2 falls from 5 to 0 and climbs back three times, and R3 does the opposite. R0 climbs from 0 to 3, one unit each time R2 runs out. At the end R0 is 3 and R3 is 2."}</metadata>
+<!-- figure f5-rgm-division from figs/F5/f5-rgm-division.py, function division; fig:rgm-division -->
+<metadata id="m3-figure">{"name": "f5-rgm-division", "source": "figs/F5/f5-rgm-division.py", "function": "division", "labels": ["fig:rgm-division"], "sha256": "0c3c1f7ae415bd6dfcc8dd5eb08c849239eed735c2c3286c3bf1274b2b2d6271", "alt": "A plot of four registers against the step t from 0 to 124. R1 falls in steps from 17 to 0. R2 falls from 5 to 0 and climbs back three times, and R3 does the opposite. R0 climbs from 0 to 3, one unit each time R2 runs out. At the end R0 is 3 and R3 is 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1879,6 +1879,9 @@ symbols:
     meaning: the Picard iterate number n of an initial value problem
     concept: picard-iteration
     volume: N1
+    local:
+      - meaning: the partial function computed by the program with the number e
+        scope: F5
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3437,6 +3440,9 @@ symbols:
     meaning: a path joins x to y
     concept: path-component
     volume: G1
+    local:
+      - meaning: Kleene equality, both sides undefined or both defined and equal
+        scope: F5
   # P2 Statistics, Chapter 5
   - latex: 'S_p^2'
     meaning: the pooled variance of two samples, their sample variances weighted by their degrees of freedom
@@ -3915,3 +3921,16 @@ symbols:
     meaning: the Lebesgue-Stieltjes measure of an increasing right continuous function F
     concept: lebesgue-stieltjes-measure
     volume: N6
+  # F5 Computability, Chapter 1
+  - latex: '. \rightharpoonup .'
+    meaning: a partial function from one set to another
+    concept: partial-function
+    volume: F5
+  - latex: '. \downarrow'
+    meaning: is defined, said of the value of a partial function
+    concept: partial-function
+    volume: F5
+  - latex: '. \uparrow'
+    meaning: is undefined, said of the value of a partial function
+    concept: partial-function
+    volume: F5
