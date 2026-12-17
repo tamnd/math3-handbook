@@ -369,3 +369,74 @@ func TestTriangular(t *testing.T) {
 		}
 	}
 }
+
+// harmonic adds 1/k for k = 1, ..., n in the format, rounding each term and each partial sum to nearest
+// (rng == nil) or stochastically. It returns the sum and the first k at which the sum to nearest stops changing.
+func harmonic(f Format, n int, rng *rand.Rand) (s float64, stall int) {
+	for k := 1; k <= n; k++ {
+		var next float64
+		if rng == nil {
+			next = f.Round(s + f.Round(1/float64(k)))
+		} else {
+			next = f.RoundStochastic(s+f.RoundStochastic(1/float64(k), rng), rng)
+		}
+		if next == s && stall == 0 {
+			stall = k
+		}
+		s = next
+	}
+	return s, stall
+}
+
+// TestExerciseNumbers checks the numbers of the exercises of Chapter 2.
+func TestExerciseNumbers(t *testing.T) {
+	// exr:bks-formats-by-hand and exr:bks-tenth.
+	if Half.Max() != 65504 || Half.MinNormal() != math.Ldexp(1, -14) || BFloat16.U() != 1.0/256 {
+		t.Errorf("half and bfloat16 ranges: %v %v %v", Half.Max(), Half.MinNormal(), BFloat16.U())
+	}
+	if v := BFloat16.Max(); math.Abs(v-3.3895313892515355e38) > 1e24 {
+		t.Errorf("bfloat16 max: %v", v)
+	}
+	if h, b := Half.Round(0.1), BFloat16.Round(0.1); h != 819.0/8192 || b != 205.0/2048 {
+		t.Errorf("fl(0.1): half %v, bfloat16 %v", h, b)
+	}
+	// exr:bks-gamma-numbers: the largest n with gamma_n < 0.1.
+	for _, c := range []struct {
+		f Format
+		n int
+	}{{Half, 186}, {BFloat16, 23}} {
+		if Gamma(c.n, c.f.U()) >= 0.1 || Gamma(c.n+1, c.f.U()) < 0.1 {
+			t.Errorf("%s: gamma threshold is not %d", c.f.Name, c.n)
+		}
+	}
+	// exr:bks-eta-by-hand.
+	A := mat.FromRows([][]float64{{2, 1}, {1, 1}})
+	y, b := []float64{1.01, 0.99}, []float64{3, 2}
+	eta, omega := NormwiseBackwardError(A, y, b), ComponentwiseBackwardError(A, y, b)
+	t.Logf("eta %.6g (1/603 = %.6g), omega %.6g (1/601 = %.6g)", eta, 1.0/603, omega, 1.0/601)
+	if math.Abs(eta-1.0/603) > 1e-12 || math.Abs(omega-1.0/601) > 1e-12 {
+		t.Errorf("eta %v, omega %v", eta, omega)
+	}
+	// exr:bks-kahan-determinant: ad − bc with a = 1 + 2^-30, d = 1 − 2^-30, b = c = 1.
+	a, d := 1+math.Ldexp(1, -30), 1-math.Ldexp(1, -30)
+	naive := a*d - 1*1
+	w := 1.0 * 1.0
+	e := math.FMA(-1, 1, w)
+	kahan := math.FMA(a, d, -w) + e
+	if naive != 0 || kahan != -math.Ldexp(1, -60) {
+		t.Errorf("determinant: naive %v, Kahan %v", naive, kahan)
+	}
+	// exr:bks-harmonic-compute.
+	s, stall := harmonic(Half, 10000, nil)
+	t.Logf("half, to nearest: sum %v, stalls at k = %d; exact %.6f", s, stall, 9.787606036044348)
+	if s != 7.0859375 || stall != 513 {
+		t.Errorf("harmonic sum to nearest: %v, %d", s, stall)
+	}
+	for seed := int64(1); seed <= 5; seed++ {
+		s, _ := harmonic(Half, 10000, rand.New(rand.NewSource(seed)))
+		t.Logf("seed %d: stochastic %v, error %.3g", seed, s, s-9.787606036044348)
+		if math.Abs(s-9.787606036044348) > 0.2 {
+			t.Errorf("stochastic harmonic sum %v", s)
+		}
+	}
+}
