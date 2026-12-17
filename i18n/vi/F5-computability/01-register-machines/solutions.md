@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computability/01-register-machines/solutions.md
-source_hash: "253aa72b"
+source_hash: "e5d5def5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,12 @@ reviewed_by: ""
 
 ::: answer chk:rgm-machines
 1. Vết chạy là $(1; 0, 1, 1)$, $(2; 0, 0, 1)$, $(3; 1, 0, 1)$, $(1; 1, 0, 1)$, $(4; 1, 0, 1)$, $(5; 1, 0, 0)$, $(6; 2, 0, 0)$, $(4; 2, 0, 0)$, $(7; 2, 0, 0)$. Nó mất $8 = 3 + 3 + 2$ bước.
-2. Chương trình thứ nhất đi qua $(1; 0, 0)$, $(2; 0, 1)$, $(3; 0, 0)$ và dừng sau $2$ bước với $0$ trong $R_0$. Chương trình thứ hai đi qua $(1; 0)$, $(2; 1)$, $(3; 0)$; số $3$ không là số thứ tự của lệnh nào, nên nó dừng sau $2$ bước với $0$.
+2. Chương trình thứ nhất đi qua $(1; 0, 0)$, $(2; 0, 1)$, $(3; 0, 0)$ và dừng sau $2$ bước với $0$ trong $R_0$. Chương trình thứ hai đi qua $(1; 0, 0)$, $(2; 1, 0)$, $(3; 0, 0)$; số $3$ không là số thứ tự của lệnh nào, nên nó dừng sau $2$ bước với $0$.
 3. $c_0 = (1; 0, 5)$ và $c_1 = (1; 0, 5)$, nên $c_0$ quay lại sau một bước.
 :::
 
 ::: answer chk:rgm-computable
-1. Với một biến, nó tính hàm bằng $0$ tại $0$ và không xác định ở mọi chỗ khác: với $x > 0$, lần chạy tới lệnh 2 với $R_2 = 0$, và $\mathrm{dec}(2, 2)$ nhảy tới chính nó. Với hai biến, nó bằng $0$ tại mọi $(0, y)$ và không xác định tại mọi $(x, y)$ với $x > 0$, vì lệnh 2 hạ $R_2$ xuống $0$ rồi nhảy tới chính nó.
+1. Với một biến, nó tính hàm bằng $0$ tại $0$ và không xác định ở mọi chỗ khác: với $x > 0$, lần chạy tới lệnh 2 với $R_2 = 0$, và $\mathrm{dec}(2, 2)$ nhảy tới chính nó. Với hai biến, nó bằng $0$ tại mọi $(0, y)$ và tại mọi $(x, y)$ với $x > 0$ và $y > 0$, và không xác định tại mọi $(x, 0)$ với $x > 0$. Khi $y > 0$, lệnh 2 hạ $R_2$ và đi tiếp tới lệnh 3, lệnh này không tồn tại, nên lần chạy dừng sau $2$ bước với $0$. Khi $y = 0$, lệnh 2 nhảy tới chính nó.
 2. Trên $0, y$ nó mất $1$ bước. Trên $x, 0$ nó mất $3x + 1$ bước.
 3. $x \mapsto x \mathbin{\dot -} 1$ là toàn phần. $(x, y) \mapsto \lfloor x / y \rfloor$ không xác định tại $(x, 0)$, nên nó không toàn phần trên $\mathbb{N}^2$, và nó toàn phần trên $\mathbb{N} \times \{ 1, 2, 3, \dots \}$.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:rgm-decidable
 1. Cả hai đều quyết định được. Chương trình rỗng tính hằng $0$, hàm chỉ thị của tập rỗng, và $\mathrm{inc}(0)$ tính hằng $1$, hàm chỉ thị của $\mathbb{N}$.
 2. Tập $\{ 1, 2, 3, \dots \}$ là vô hạn, với phần bù hữu hạn $\{ 0 \}$. Các số chẵn tạo thành một tập vô hạn, với phần bù vô hạn là các số lẻ.
-3. Không: các giá trị của nó là $5$ và $0$, không phải $1$ và $0$, nên nó không tính $\chi$ của các số nguyên tố. Nhưng các số nguyên tố là quyết định được: chương trình macro $R_0 \leftarrow P(R_1)$ theo sau bởi chương trình $P_{24}$ của @sec:rgm-counting, chương trình biến $5$ thành $1$ và $0$ thành $0$, tính hàm chỉ thị của chúng.
+3. Không: các giá trị của nó là $5$ và $0$, không phải $1$ và $0$, nên nó không tính $\chi$ của các số nguyên tố. Nhưng các số nguyên tố là quyết định được: chương trình macro $R_1 \leftarrow P(R_1)$ theo sau bởi chương trình $P_{24}$ của @sec:rgm-counting, chương trình biến $5$ thành $1$ và $0$ thành $0$, tính hàm chỉ thị của chúng.
 :::
 
 ::: answer chk:rgm-counting
@@ -129,7 +129,7 @@ Với UnpairFst, khẳng định: sau $i \le z$ vòng của các lệnh 1 đến
 ::: solution exr:rgm-sequence-proof
 Các phần 1 và 2 đã được chứng minh trong bài. Với phần 3, chương trình cho $\operatorname{entry}$, với $z$ trong $R_1$ và $i$ trong $R_2$, là
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(1, 8) & \quad & 5 & R_1 \leftarrow \mathrm{UnpairSnd}(R_1) \\ 2 & \mathrm{dec}(2, 8) & & 6 & \mathrm{goto}\ 1 \\ 3 & \mathrm{dec}(2, 7) & & 7 & R_0 \leftarrow \mathrm{UnpairFst}(R_1) \\ 4 & \mathrm{inc}(2) & & 8 & \mathrm{halt} \end{array} $$
-Khẳng định: mỗi lần lần chạy tới dòng 1, với một $j \ge 1$ nào đó, thanh ghi $R_1$ chứa mã của $(a_j, \dots, a_k)$, $R_2 = i - j + 1$ và $R_0 = 0$. Nếu $R_1 = 0$, dãy đã hết trước phần tử thứ $i$, và dòng 1 dừng với $0$. Trong trường hợp ngược lại, dòng 1 để lại $\pi(a_j, \operatorname{code}(a_{j + 1}, \dots))$ trong $R_1$. Nếu $R_2 = 0$, điều chỉ xảy ra khi $i = 0$, dòng 2 dừng với $0$. Nếu $R_2 = 1$, tức là $j = i$, dòng 3 nhảy tới 7, dòng đặt $a_j = a_i$ vào $R_0$. Nếu $R_2 \ge 2$, các dòng 3 và 4 hạ $R_2$ đi một, và dòng 5 thay $R_1$ bằng mã của $(a_{j + 1}, \dots, a_k)$, nên khẳng định đúng với $j + 1$. Mỗi vòng hạ $R_1$, vì $\pi_2(z - 1) < z$, nên lần chạy dừng.
+Khẳng định: mỗi lần lần chạy tới dòng 1, với một $j \ge 1$ nào đó, thanh ghi $R_1$ chứa mã của $(a_j, \dots, a_k)$, $R_2 = i - j + 1$ và $R_0 = 0$. Nếu $R_1 = 0$, dãy đã hết trước phần tử thứ $i$, và dòng 1 dừng với $0$. Trong trường hợp ngược lại, dòng 1 để lại $\pi(a_j, \operatorname{code}(a_{j + 1}, \dots))$ trong $R_1$. Nếu $R_2 = 0$, điều chỉ xảy ra khi $i = 0$, dòng 2 dừng với $0$. Nếu $R_2 = 1$, tức là $j = i$, dòng 3 nhảy tới 7, dòng đặt $a_j = a_i$ vào $R_0$. Nếu $R_2 \ge 2$, các dòng 2 tới 4 hạ $R_2$ đi một, và dòng 5 thay $R_1$ bằng mã của $(a_{j + 1}, \dots, a_k)$, nên khẳng định đúng với $j + 1$. Mỗi vòng hạ $R_1$, vì $\pi_2(z - 1) < z$, nên lần chạy dừng.
 :::
 
 ::: solution exr:rgm-closure-proof
