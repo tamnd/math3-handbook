@@ -11,7 +11,7 @@ Nếu một bài toán không chịu khuất phục, hãy thay đổi nó. Giả
 ## Làm ngược
 
 ::: example ex:atk-bachet (Trò chơi tới 100)
-Hai người chơi bắt đầu từ tổng 0 và lần lượt đi. Mỗi lượt cộng một số nguyên từ 1 tới 10 vào tổng. Người chơi đưa tổng tới đúng 100 thắng. Người chơi nào có thể chắc chắn thắng, và bằng cách nào?
+Hai người chơi bắt đầu từ tổng 0 và lần lượt đi. Mỗi lượt cộng một số tự nhiên từ 1 tới 10 vào tổng. Người chơi đưa tổng tới đúng 100 thắng. Người chơi nào có thể chắc chắn thắng, và bằng cách nào?
 :::
 
 Một dạng của trò chơi này xuất hiện trong một cuốn sách tiếng Pháp về các câu đố số của C.-G. Bachet, in năm 1612 [@bachet1612]. Chơi nó theo chiều xuôi thì rối: từ 0 có mười nước đi, từ mỗi nước đó lại có mười nước nữa, và cây có nhiều nhánh hơn mức bất kỳ ai có thể kiểm tra. Vậy hãy bắt đầu từ cuối.
@@ -60,7 +60,7 @@ $$ (m + 1)(m + 2) \cdots (m + k) = k! \cdot \frac{(m + k)!}{m! \, k!} = k! \bino
 [[binomial-coefficient|Hệ số nhị thức]] $\binom{m+k}{k}$ đếm các tập con cỡ $k$ của một tập có $m + k$ phần tử, nên nó là một số nguyên, và tích chia hết cho $k!$. Nếu mọi số nguyên đều âm, tích bằng $(-1)^k$ nhân với tích các giá trị tuyệt đối của chúng, là $k$ số nguyên dương liên tiếp.
 :::
 
-Phép chuyển đổi đã biến một câu hỏi về thừa số thành sự kiện rằng một số đếm là một số nguyên. Khuôn mẫu này lặp lại trong Chương 6 và 7: một số là số nguyên, hay chẵn, hay chia hết cho $p$, vì nó đếm các đối tượng đi theo nhóm 1, 2 hay $p$.
+Phép chuyển đổi đã biến một câu hỏi về thừa số thành sự kiện rằng một số đếm là một số tự nhiên. Khuôn mẫu này lặp lại trong Chương 6 và 7: một số là số nguyên, hay chẵn, hay chia hết cho $p$, vì nó đếm các đối tượng đi theo nhóm 1, 2 hay $p$.
 
 ## Thêm hay bỏ một điều kiện
 

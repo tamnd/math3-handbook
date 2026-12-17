@@ -77,7 +77,7 @@ Dùng hàm `Area` của các ví dụ, hoặc tự viết một chương trình 
 Cho $A(m, n)$ là diện tích của đèn lồng Schwarz của @prop:schwarz-lantern.
 
 1. Chứng minh rằng $A(m, n) \ge 2mn \sin(\pi/m) (1 - \cos(\pi/m))$, và suy ra $A(m, m^3) \to \infty$ khi $m \to \infty$.
-2. Cho $c > 0$ và cho $n_m$ là số nguyên gần $c m^2$ nhất. Chứng minh rằng $A(m, n_m) \to 2\pi \sqrt{1 + c^2 \pi^4/4}$. Suy ra mỗi số $\ge 2\pi$ là giới hạn của diện tích của một dãy đèn lồng có các tam giác nhỏ dần tùy ý.
+2. Cho $c > 0$ và cho $n_m$ là số tự nhiên gần $c m^2$ nhất. Chứng minh rằng $A(m, n_m) \to 2\pi \sqrt{1 + c^2 \pi^4/4}$. Suy ra mỗi số $\ge 2\pi$ là giới hạn của diện tích của một dãy đèn lồng có các tam giác nhỏ dần tùy ý.
 3. Cho $\alpha_m$ là góc giữa vectơ pháp tuyến đơn vị của một tam giác của $L(m, m^3)$ và pháp tuyến của mặt trụ tại trung điểm cạnh đáy của tam giác đó. Chứng minh rằng $\alpha_m \to \pi/2$.
 :::
 

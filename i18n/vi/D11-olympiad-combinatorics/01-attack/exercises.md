@@ -47,7 +47,7 @@ Trong bài toán cái cân, cố định thứ tự đặt các quả cân $1, 2
 :::
 
 ::: exercise exr:atk-bachet-general {level=2}
-Hai người chơi bắt đầu từ 0 và lần lượt cộng một số nguyên từ 1 tới $k$ vào một tổng. Người nói $N$ thắng. Chứng minh rằng người đi trước có thể chắc chắn thắng khi và chỉ khi $k + 1$ không chia hết $N$, và mô tả chiến lược của người thắng trong mỗi trường hợp.
+Hai người chơi bắt đầu từ 0 và lần lượt cộng một số tự nhiên từ 1 tới $k$ vào một tổng. Người nói $N$ thắng. Chứng minh rằng người đi trước có thể chắc chắn thắng khi và chỉ khi $k + 1$ không chia hết $N$, và mô tả chiến lược của người thắng trong mỗi trường hợp.
 :::
 
 ::: exercise exr:atk-induction-gap {level=2}

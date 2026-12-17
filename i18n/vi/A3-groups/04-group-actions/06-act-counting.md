@@ -52,7 +52,7 @@ $$ N(6, 2) = \frac{64 + 2 + 4 + 8 + 4 + 2}{6} = \frac{84}{6} = 14 . $$
 14 vòng cổ gồm sáu hạt với hai màu. Dưới mỗi vòng là cỡ quỹ đạo của nó: số xâu cho ra vòng đó khi bạn xoay nó.
 :::
 
-Khi $n = p$ là số nguyên tố, $\gcd(i, p) = 1$ với $0 < i < p$, và @eq:act-necklaces trở thành $N(p, k) = (k^p + (p - 1)k) / p$. Đây là một số nguyên, nên $p$ chia hết $k^p - k$. Đó là định lý Fermat nhỏ (@thm:fermat-little), và chứng minh bằng hạt ngay sau nó trong F1, được minh họa ở @fig:necklaces và trình bày trong @exr:pc-necklace-proof, chính là phép đếm quỹ đạo này.
+Khi $n = p$ là số nguyên tố, $\gcd(i, p) = 1$ với $0 < i < p$, và @eq:act-necklaces trở thành $N(p, k) = (k^p + (p - 1)k) / p$. Đây là một số tự nhiên, nên $p$ chia hết $k^p - k$. Đó là định lý Fermat nhỏ (@thm:fermat-little), và chứng minh bằng hạt ngay sau nó trong F1, được minh họa ở @fig:necklaces và trình bày trong @exr:pc-necklace-proof, chính là phép đếm quỹ đạo này.
 
 ## Hình lập phương
 

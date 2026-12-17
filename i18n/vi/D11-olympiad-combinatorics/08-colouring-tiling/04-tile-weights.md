@@ -30,7 +30,7 @@ Giá trị này bằng 0 khi và chỉ khi $\omega^a = 1$ hoặc $\omega^b = 1$,
 
 ## Hình chữ nhật có một cạnh nguyên
 
-Định lý tiếp theo rời khỏi lưới ô. Các mảnh lát bây giờ là các hình chữ nhật trong mặt phẳng có các cạnh song song với các trục, với kích thước thực bất kỳ. Một cạnh có độ dài nguyên khi độ dài của nó là một số nguyên.
+Định lý tiếp theo rời khỏi lưới ô. Các mảnh lát bây giờ là các hình chữ nhật trong mặt phẳng có các cạnh song song với các trục, với kích thước thực bất kỳ. Một cạnh có độ dài nguyên khi độ dài của nó là một số tự nhiên.
 
 ::: theorem thm:tile-integer-side (Định lý cạnh nguyên)
 Nếu một hình chữ nhật được cắt thành hữu hạn hình chữ nhật, mỗi hình có ít nhất một cạnh có độ dài nguyên, thì hình chữ nhật đó có một cạnh có độ dài nguyên.
