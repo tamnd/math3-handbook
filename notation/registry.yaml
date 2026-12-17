@@ -4002,3 +4002,12 @@ symbols:
     meaning: the envelope of a symmetric matrix, the entries between the first nonzero of each row and the diagonal
     concept: envelope-of-matrix
     volume: C3
+  # N6 Measure, Chapter 4
+  - latex: '\overline{\mathbb{R}}'
+    meaning: the extended real line, the reals with the two points minus infinity and infinity
+    concept: extended-real-line
+    volume: N6
+  - latex: 'T_*\mu'
+    meaning: the image measure of a measure under a measurable map T
+    concept: image-measure
+    volume: N6

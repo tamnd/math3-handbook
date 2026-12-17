@@ -5889,3 +5889,69 @@
   home: N10/06-circle-homeomorphisms/06-rotn-staircase
   prerequisites: [rotation-number, arnold-family]
   mathlib: none
+# N6 Measure, Chapter 4
+- id: measurable-map
+  term:
+    en: measurable map
+    vi: ánh xạ đo được
+  forms:
+    en: [measurable maps]
+    vi: [các ánh xạ đo được]
+  home: N6/04-measurable-functions/01-mfn-measurable
+  prerequisites: [abstract-measurable-space, measurable-set, preimage]
+  mathlib: Measurable
+- id: borel-measurable-function
+  term:
+    en: Borel measurable
+    vi: đo được Borel
+  forms:
+    en: [Borel measurable function, Borel measurable functions, Borel function, Borel functions]
+    vi: [hàm đo được Borel, hàm Borel]
+  home: N6/04-measurable-functions/01-mfn-measurable
+  prerequisites: [measurable-map, borel-set]
+  mathlib: Measurable
+- id: extended-real-line
+  term:
+    en: extended real line
+    vi: đường thẳng thực mở rộng
+  forms:
+    en: [extended reals, extended real numbers]
+    vi: [số thực mở rộng]
+  home: N6/04-measurable-functions/02-mfn-operations
+  prerequisites: [real-number]
+  mathlib: EReal
+- id: simple-function
+  term:
+    en: simple function
+    vi: hàm đơn giản
+  forms:
+    en: [simple functions]
+    vi: [các hàm đơn giản]
+  home: N6/04-measurable-functions/03-mfn-simple
+  prerequisites: [measurable-map, indicator-function]
+  mathlib: MeasureTheory.SimpleFunc
+- id: standard-form-simple
+  term:
+    en: standard form of a simple function
+    vi: dạng chuẩn của hàm đơn giản
+  home: N6/04-measurable-functions/03-mfn-simple
+  prerequisites: [simple-function]
+- id: almost-uniform-convergence
+  term:
+    en: almost uniform convergence
+    vi: hội tụ hầu đều
+  forms:
+    en: [converges almost uniformly, almost uniformly]
+    vi: [hội tụ hầu đều]
+  home: N6/04-measurable-functions/05-mfn-egorov
+  prerequisites: [uniform-convergence, measure-on-sigma-algebra]
+- id: image-measure
+  term:
+    en: image measure
+    vi: độ đo ảnh
+  forms:
+    en: [image measures, push-forward measure, pushforward measure]
+    vi: [các độ đo ảnh]
+  home: N6/04-measurable-functions/07-mfn-image
+  prerequisites: [measurable-map, measure-on-sigma-algebra]
+  mathlib: MeasureTheory.Measure.map
