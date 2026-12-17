@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các bội $f$ và $g$ đếm các vectơ riêng, nên chúng là số nguyên. @eq:srg-multiplicities có một căn bậc hai, và điều này cho một phép kiểm tra mạnh với một bộ tham số.
+Các bội $f$ và $g$ đếm các vectơ riêng, nên chúng là số tự nhiên. @eq:srg-multiplicities có một căn bậc hai, và điều này cho một phép kiểm tra mạnh với một bộ tham số.
 
 ::: theorem thm:srg-integrality (Điều kiện nguyên)
 Cho $G$ là một đồ thị chính quy mạnh liên thông với các tham số $(n, k, a, c)$ và $k < n - 1$. Khi đó một trong hai điều sau đúng:
@@ -39,7 +39,7 @@ $$ (r + 1)(k + r + 2rs) \le (k + r)(s + 1)^2 , \qquad (s + 1)(k + s + 2rs) \le (
 và $n \le \frac12 f(f + 3)$ và $n \le \frac12 g(g + 3)$.
 :::
 
-Bộ $(28, 9, 0, 4)$ thỏa hệ thức, vì $9 \cdot 8 = 18 \cdot 4$. Ở đây $\Delta = 36$, nên $r = 1$ và $s = -5$, với $f = 21$ và $g = 6$. Đây là các số nguyên. Bất đẳng thức Krein thứ hai trở thành $(-4)(-6) \le 4 \cdot 4$, tức là $24 \le 16$, điều này sai.
+Bộ $(28, 9, 0, 4)$ thỏa hệ thức, vì $9 \cdot 8 = 18 \cdot 4$. Ở đây $\Delta = 36$, nên $r = 1$ và $s = -5$, với $f = 21$ và $g = 6$. Đây là các số tự nhiên. Bất đẳng thức Krein thứ hai trở thành $(-4)(-6) \le 4 \cdot 4$, tức là $24 \le 16$, điều này sai.
 
 Gộp các phép kiểm tra lại cho một thủ tục.
 

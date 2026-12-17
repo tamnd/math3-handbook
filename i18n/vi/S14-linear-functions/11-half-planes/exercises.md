@@ -95,7 +95,7 @@ Cho $c < d$. Hãy chứng minh rằng hệ $y - mx > c$, $y - mx < d$ có nghi�
 :::
 
 ::: exercise exr:hpl-whole-corner {level=3}
-Các đường thẳng $ax + by = c$ và $dx + ey = f$ có các số nguyên $a$, $b$, $c$, $d$, $e$, $f$, và $ae - bd = 1$ hoặc $ae - bd = -1$. Hãy chứng minh rằng chúng cắt nhau tại một điểm có tọa độ nguyên. Hãy giải thích vì sao xưởng thứ nhất ở @sec:hpl-stories có một đỉnh có tọa độ nguyên, còn xưởng thứ hai thì không.
+Các đường thẳng $ax + by = c$ và $dx + ey = f$ có các số nguyên $a$, $b$, $c$, $d$, $e$, $f$, và $ae - bd = 1$ hoặc $ae - bd = -1$. Hãy chứng minh rằng chúng cắt nhau tại một điểm có tọa độ nguyên. Hãy giải thích vì sao xưởng thứ nhất ở @sec:hpl-stories có một đỉnh có tọa độ là số tự nhiên, còn xưởng thứ hai thì không.
 :::
 
 ## Cùng trao đổi
