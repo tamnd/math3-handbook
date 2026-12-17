@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong Chương 1, ta đã vẽ các điểm của $y = 3x + 1$ với các đầu vào 0, 1, 2, 3 và 4. Chúng tạo thành một cầu thang có các bậc bằng nhau, và một cây thước đi qua tất cả các điểm đó. Nhưng một cây thước không phải là một phép chứng minh. Có thể các điểm cong đi một chút, ít hơn bề dày của nét bút chì. Và các đầu vào nằm giữa các số nguyên, như $\tfrac{1}{3}$ hay $2.5$, thì sao? Trong mục này, ta chứng minh rằng mọi điểm của đồ thị một [[linear-function|hàm số bậc nhất]] nằm trên một đường thẳng, và đường thẳng đó có hệ số góc $m$.
+Trong Chương 1, ta đã vẽ các điểm của $y = 3x + 1$ với các đầu vào 0, 1, 2, 3 và 4. Chúng tạo thành một cầu thang có các bậc bằng nhau, và một cây thước đi qua tất cả các điểm đó. Nhưng một cây thước không phải là một phép chứng minh. Có thể các điểm cong đi một chút, ít hơn bề dày của nét bút chì. Và các đầu vào nằm giữa các số tự nhiên, như $\tfrac{1}{3}$ hay $2.5$, thì sao? Trong mục này, ta chứng minh rằng mọi điểm của đồ thị một [[linear-function|hàm số bậc nhất]] nằm trên một đường thẳng, và đường thẳng đó có hệ số góc $m$.
 
 ## Hệ số góc giữa hai điểm của đồ thị
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S13-data-and-chance/02-dot-plots-histograms/solutions.md
-source_hash: "75cf9b14"
+source_hash: "1fbaa126"
 translator: agent
 reviewed_by: ""
 ---

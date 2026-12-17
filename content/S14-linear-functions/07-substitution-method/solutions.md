@@ -70,7 +70,7 @@ From the first equation, $y = -1 - 2x$. Substitute: $3x - 2(-1 - 2x) = 9$, so $3
 :::
 
 ::: solution exr:sub-fraction-answer
-Substitute: $x + 2(3x - 2) = 4$, so $7x - 4 = 4$ and $x = \frac{8}{7}$. Then $y = \frac{24}{7} - 2 = \frac{10}{7}$. Check: $\frac{8}{7} + \frac{20}{7} = \frac{28}{7} = 4$. The coordinates are not whole numbers, so on a grid the meeting point lies between grid lines, and we can only estimate it.
+Substitute: $x + 2(3x - 2) = 4$, so $7x - 4 = 4$ and $x = \frac{8}{7}$. Then $y = \frac{24}{7} - 2 = \frac{10}{7}$. Check: $\frac{8}{7} + \frac{20}{7} = \frac{28}{7} = 4$. The coordinates are not integers, so on a grid the meeting point lies between grid lines, and we can only estimate it.
 :::
 
 ::: solution exr:sub-no-one

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S13-data-and-chance/02-dot-plots-histograms/exercises.md
-source_hash: "f2ce4012"
+source_hash: "a17ccbb9"
 translator: agent
 reviewed_by: ""
 ---

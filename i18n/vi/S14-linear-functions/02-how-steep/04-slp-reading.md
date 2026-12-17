@@ -1,7 +1,7 @@
 ---
 title: Đọc và dùng hệ số góc
 source: content/S14-linear-functions/02-how-steep/04-slp-reading.md
-source_hash: "fa3158e6"
+source_hash: "5eeecacf"
 translator: agent
 reviewed_by: ""
 ---

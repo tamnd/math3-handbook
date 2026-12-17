@@ -51,7 +51,7 @@ When we know one point of a line and its slope, we can draw the line without a f
 ::: example ex:slp-draw (Drawing a line from a point and a slope)
 Draw the line through $(-3, 4)$ with the slope $-\tfrac{2}{3}$, as in @fig:slp-draw.
 
-Step 1. Write the slope as a rise over a run with whole numbers: $-\tfrac{2}{3} = \tfrac{-2}{3}$. So a run of 3 goes with a rise of $-2$.
+Step 1. Write the slope as a rise over a run with integers: $-\tfrac{2}{3} = \tfrac{-2}{3}$. So a run of 3 goes with a rise of $-2$.
 
 Step 2. Start at $(-3, 4)$. Go 3 to the right and 2 down. You reach $(0, 2)$.
 

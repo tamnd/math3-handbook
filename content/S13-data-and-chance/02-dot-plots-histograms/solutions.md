@@ -119,11 +119,11 @@ The frequency is the area, width times height: $5 \times 2 = 10$, $5 \times 4 = 
 :::
 
 ::: hint exr:dph-width-one
-Which whole numbers $k$ satisfy $m - \tfrac{1}{2} \leq k < m + \tfrac{1}{2}$?
+Which integers $k$ satisfy $m - \tfrac{1}{2} \leq k < m + \tfrac{1}{2}$?
 :::
 
 ::: solution exr:dph-width-one
-Let $k$ be a whole number in the interval from $m - \tfrac{1}{2}$ to under $m + \tfrac{1}{2}$. Then $-\tfrac{1}{2} \leq k - m < \tfrac{1}{2}$. The number $k - m$ is a whole number, and the only whole number in this range is 0. So $k = m$. The interval contains exactly one possible data value, $m$, so its frequency is the frequency of $m$. The width is 1, so the height of the bar is this frequency, which is the height of the column above $m$ in the dot plot.
+Let $k$ be an integer in the interval from $m - \tfrac{1}{2}$ to under $m + \tfrac{1}{2}$. Then $-\tfrac{1}{2} \leq k - m < \tfrac{1}{2}$. The number $k - m$ is an integer, and the only integer in this range is 0. So $k = m$. The interval contains exactly one possible data value, $m$, so its frequency is the frequency of $m$. The width is 1, so the height of the bar is this frequency, which is the height of the column above $m$ in the dot plot.
 :::
 
 ::: hint exr:dph-merge

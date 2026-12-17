@@ -2,7 +2,7 @@
 title: Choosing what to solve for
 ---
 
-Often neither equation starts as $y = \dots$ or $x = \dots$. Take the system $3x + y = 5$, $2x - 3y = 7$. Step 1 of the substitution method asks us to solve one equation for one unknown. There are four choices: $x$ or $y$, from the first or the second equation. Some choices give whole numbers, and others give fractions. In this section we prove that Step 1 is always allowed, and we learn to choose well.
+Often neither equation starts as $y = \dots$ or $x = \dots$. Take the system $3x + y = 5$, $2x - 3y = 7$. Step 1 of the substitution method asks us to solve one equation for one unknown. There are four choices: $x$ or $y$, from the first or the second equation. Some choices give integers, and others give fractions. In this section we prove that Step 1 is always allowed, and we learn to choose well.
 
 ## Solving one equation for one unknown
 

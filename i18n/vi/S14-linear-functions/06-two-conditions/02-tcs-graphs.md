@@ -1,7 +1,7 @@
 ---
 title: Giải bằng đồ thị
 source: content/S14-linear-functions/06-two-conditions/02-tcs-graphs.md
-source_hash: "3afef320"
+source_hash: "7a6e7639"
 translator: agent
 reviewed_by: ""
 ---

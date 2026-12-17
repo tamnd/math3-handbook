@@ -58,7 +58,7 @@ Step 4. Check with a third solution. For $x = 6$: $12 + 3y = 6$, so $3y = -6$ an
 The line $2x + 3y = 6$ through its two intercepts, $(0, 2)$ and $(3, 0)$. A third solution, $(6, -2)$, is also on it. The slope is $-\tfrac{2}{3}$.
 :::
 
-This method is quick when the intercepts are whole numbers. It fails for a line through the origin, such as $x - y = 0$, because the two intercepts give the same point $(0, 0)$. Then we need a second point, such as $(1, 1)$.
+This method is quick when the intercepts are integers. It fails for a line through the origin, such as $x - y = 0$, because the two intercepts give the same point $(0, 0)$. Then we need a second point, such as $(1, 1)$.
 
 ## Horizontal and vertical lines
 

@@ -91,7 +91,7 @@ Let $c < d$. Prove that the system $y - mx > c$, $y - mx < d$ has solutions, and
 :::
 
 ::: exercise exr:hpl-whole-corner {level=3}
-The lines $ax + by = c$ and $dx + ey = f$ have whole numbers $a$, $b$, $c$, $d$, $e$, $f$, and $ae - bd = 1$ or $ae - bd = -1$. Prove that they meet at a point with whole-number coordinates. Explain why the first workshop of @sec:hpl-stories has a whole-number corner, and the second does not.
+The lines $ax + by = c$ and $dx + ey = f$ have integers $a$, $b$, $c$, $d$, $e$, $f$, and $ae - bd = 1$ or $ae - bd = -1$. Prove that they meet at a point with integer coordinates. Explain why the first workshop of @sec:hpl-stories has a whole-number corner, and the second does not.
 :::
 
 ## Talk about it

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S14-linear-functions/11-half-planes/solutions.md
-source_hash: "fb34f510"
+source_hash: "9c47a5d7"
 translator: agent
 reviewed_by: ""
 ---

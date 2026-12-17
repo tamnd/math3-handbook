@@ -1,7 +1,7 @@
 ---
 title: Chọn ẩn để giải theo
 source: content/S14-linear-functions/07-substitution-method/02-sub-choosing.md
-source_hash: "b7bee155"
+source_hash: "a4de21bc"
 translator: agent
 reviewed_by: ""
 ---

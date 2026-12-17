@@ -109,7 +109,7 @@ Two classes of 30 pupils measure their heights. Both use intervals of 5 cm from 
 :::
 
 ::: exercise exr:dph-width-one {level=3}
-The data are whole numbers. A histogram uses the intervals from $m - \tfrac{1}{2}$ to under $m + \tfrac{1}{2}$, one for each whole number $m$. Prove that the heights of its bars are the heights of the columns of the dot plot.
+The data are integers. A histogram uses the intervals from $m - \tfrac{1}{2}$ to under $m + \tfrac{1}{2}$, one for each integer $m$. Prove that the heights of its bars are the heights of the columns of the dot plot.
 :::
 
 ::: exercise exr:dph-merge {level=3}

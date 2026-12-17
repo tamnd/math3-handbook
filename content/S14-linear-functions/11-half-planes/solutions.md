@@ -133,7 +133,7 @@ Use the formula for the solution of a system of Chapter 8.
 ::: solution exr:hpl-whole-corner
 Since $ae - bd \neq 0$, the formula of Chapter 8 gives the only meeting point:
 $$x = \frac{ce - bf}{ae - bd}, \qquad y = \frac{af - cd}{ae - bd}.$$
-The numerators are whole numbers, and the denominator is 1 or $-1$. So $x$ and $y$ are whole numbers.
+The numerators are integers, and the denominator is 1 or $-1$. So $x$ and $y$ are integers.
 
 For the first workshop, $2x + y = 20$ and $x + y = 12$ give $ae - bd = 2 \times 1 - 1 \times 1 = 1$, so the corner $(8, 4)$ is whole. For the second, $3x + y = 20$ and $x + 2y = 16$ give $3 \times 2 - 1 \times 1 = 5$. The formula then divides by 5, and the corner $\left(\frac{24}{5}, \frac{28}{5}\right)$ is not whole.
 :::

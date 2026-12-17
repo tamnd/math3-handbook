@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:fn-graphs
 1. Cả ba điểm. $3 \times 2 - 5 = 1$, $3 \times (-1) - 5 = -8$ và $3 \times 0 - 5 = -5$.
 2. Bảng có các đầu ra $-4$, $-3$, $-2$, $-1$, 0, 1 và 2 với các đầu vào từ $-2$ đến 4. Các điểm nằm trên một đường thẳng đi lên 1 cho mỗi bước sang ngang 1.
-3. Không. Bạn chỉ mua được một số nguyên vé, nên đồ thị là một hàng chấm rời nhau.
+3. Không. Bạn chỉ mua được một số tự nhiên vé, nên đồ thị là một hàng chấm rời nhau.
 4. Mỗi bậc đi sang ngang 2 và đi lên $4 \times 2 = 8$.
 :::
 
@@ -108,9 +108,9 @@ Bước của các đầu ra là $-2$ cho mỗi bước 1. Từ đầu vào 3 l�
 :::
 
 ::: solution exr:fn-dots
-1. Không. Bạn mua một số nguyên cây bút chì.
+1. Không. Bạn mua một số tự nhiên cây bút chì.
 2. Có. Mọi thời điểm đều có nghĩa, và ở mọi lúc chiếc xe đều ở một chỗ nào đó.
-3. Không. Chỉ số nguyên cái ghế mới có nghĩa.
+3. Không. Chỉ số tự nhiên cái ghế mới có nghĩa.
 4. Có. Cây nến có một chiều cao ở mọi lúc cho đến khi cháy hết.
 :::
 

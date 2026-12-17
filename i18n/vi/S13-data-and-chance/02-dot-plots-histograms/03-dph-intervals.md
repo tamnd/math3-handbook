@@ -55,7 +55,7 @@ Với dữ liệu ở trường, từ 5 đến 10 khoảng thường cho kết q
 Khi dữ liệu đã được làm tròn, các khoảng cần được xử lý cẩn thận. Leo đo làm tròn đến xăng-ti-mét, nên một chiều cao ghi là 150 cm nằm giữa 149.5 cm và 150.5 cm. Với dữ liệu ở trường, ta bỏ qua nửa xăng-ti-mét này và làm việc với các giá trị đã ghi.
 
 ::: pitfall pit:dph-gaps-in-table (Các khoảng có lỗ hổng)
-Kim lập các khoảng 135 đến 139, 140 đến 144, 145 đến 149, và cứ thế, cho các chiều cao tính bằng số nguyên xăng-ti-mét. Cách này dùng được với các số nguyên của bạn ấy. Nhưng khi đó một chiều cao 139.5 cm không thuộc khoảng nào. Các khoảng “từ $a$ đến dưới $b$” nối tiếp nhau không để lại lỗ hổng nào, với mọi dữ liệu.
+Kim lập các khoảng 135 đến 139, 140 đến 144, 145 đến 149, và cứ thế, cho các chiều cao tính bằng số tự nhiên xăng-ti-mét. Cách này dùng được với các số tự nhiên của bạn ấy. Nhưng khi đó một chiều cao 139.5 cm không thuộc khoảng nào. Các khoảng “từ $a$ đến dưới $b$” nối tiếp nhau không để lại lỗ hổng nào, với mọi dữ liệu.
 :::
 
 ::: check chk:dph-intervals

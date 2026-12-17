@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S14-linear-functions/11-half-planes/exercises.md
-source_hash: "c040b667"
+source_hash: "81b59616"
 translator: agent
 reviewed_by: ""
 ---

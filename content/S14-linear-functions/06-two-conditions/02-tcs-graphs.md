@@ -49,7 +49,7 @@ A vertical line works in the same way. The line $x = 3$ and the line $y = 2x - 1
 
 ## When the graph gives only an estimate
 
-The graph shows the meeting point well when its coordinates are whole numbers. When they are fractions, the point falls between the lines of the grid, and we can only estimate it.
+The graph shows the meeting point well when its coordinates are integers. When they are fractions, the point falls between the lines of the grid, and we can only estimate it.
 
 ::: example ex:tcs-estimate (A non-example: reading is not solving)
 Solve the system $y = 2x - 1$, $y = -x + 3$. @fig:tcs-estimate shows the two lines. They seem to meet near $(1, 2)$. But check the pair: $2 \times 1 - 1 = 1$, not 2. The second equation holds, since $-1 + 3 = 2$, but the first fails. So $(1, 2)$ is not a solution.

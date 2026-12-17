@@ -1,7 +1,7 @@
 ---
 title: Các phương trình như 2x + 3y = 6
 source: content/S14-linear-functions/03-slope-intercept/03-yeq-two-variables.md
-source_hash: "d81ee849"
+source_hash: "e8c3a3a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho $px + qy = r$ là một phương trình bậc nhất hai ẩn.
 
 Vậy mọi phương trình bậc nhất hai ẩn đều có đồ thị là một đường thẳng. Điều ngược lại cũng đúng. Một đường thẳng đứng $x = k$ là đồ thị của $1x + 0y = k$. Một đường thẳng không thẳng đứng là đồ thị của một phương trình $y = mx + b$ nào đó, theo @thm:yeq-unique, và đó là phương trình $-mx + 1y = b$. Vậy các đường thẳng của mặt phẳng và các phương trình bậc nhất hai ẩn tương ứng với nhau.
 
-Trở lại cửa hàng. Phương trình $2x + 3y = 12$ cho $3y = -2x + 12$ và $y = -\tfrac{2}{3}x + 4$. Đồ thị của nó là đường thẳng có hệ số góc $-\tfrac{2}{3}$ và tung độ gốc 4. Mỗi chiếc bút thêm nghĩa là bớt $\tfrac{2}{3}$ quyển vở. Trong câu chuyện, chỉ các số nguyên mới có nghĩa, nên Mai có ba lựa chọn $(0, 4)$, $(3, 2)$ và $(6, 0)$ trên đường thẳng.
+Trở lại cửa hàng. Phương trình $2x + 3y = 12$ cho $3y = -2x + 12$ và $y = -\tfrac{2}{3}x + 4$. Đồ thị của nó là đường thẳng có hệ số góc $-\tfrac{2}{3}$ và tung độ gốc 4. Mỗi chiếc bút thêm nghĩa là bớt $\tfrac{2}{3}$ quyển vở. Trong câu chuyện, chỉ các số tự nhiên mới có nghĩa, nên Mai có ba lựa chọn $(0, 4)$, $(3, 2)$ và $(6, 0)$ trên đường thẳng.
 
 ## Vẽ bằng tung độ gốc và hoành độ giao điểm với trục hoành
 

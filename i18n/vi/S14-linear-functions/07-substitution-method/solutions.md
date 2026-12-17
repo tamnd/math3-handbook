@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-linear-functions/07-substitution-method/solutions.md
-source_hash: "756a477b"
+source_hash: "95c72c81"
 translator: agent
 reviewed_by: ""
 ---
