@@ -4,7 +4,7 @@ title: Geodesics on surfaces of revolution
 
 The geodesic equations can rarely be solved in closed form. On a surface of revolution the rotations about the axis are isometries, and this symmetry gives a quantity that stays constant along each geodesic. It reduces the system of order two to one equation of order one, which we can integrate.
 
-In this section $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ is a surface of revolution with $\varphi > 0$, so that $r = \varphi(v)$ is the distance from the axis. We do not assume that the profile curve has unit speed. Then $E = \varphi^2$, $F = 0$ and $G = \varphi'^2 + \psi'^2$, a function of $v$ alone, and @eq:egr-christoffel-orthogonal gives
+In this section $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ is a surface of revolution with $\varphi > 0$, so that $r = \varphi(v)$ is the distance from the axis. We do not assume that the profile curve has unit speed. Then $E = \varphi^2$, $F = 0$ and $G = \varphi'^2 + \psi'^2$, a function of $v$ only, and @eq:egr-christoffel-orthogonal gives
 $$ \Gamma^1_{12} = \frac{\varphi'}{\varphi} , \qquad \Gamma^2_{11} = -\frac{\varphi\varphi'}{G} , \qquad \Gamma^2_{22} = \frac{G'}{2G} , $$ {#eq:geo-revolution-symbols}
 with the other three symbols zero. For $G = 1$ these are the symbols of @ex:egr-revolution.
 
@@ -16,7 +16,7 @@ $$ \cos\theta = \varphi\,u' , \qquad r\cos\theta = \varphi^2 u' . $$ {#eq:geo-cl
 ::: theorem thm:geo-clairaut (Clairaut's relation)
 Let $\boldsymbol{\gamma}$ be a geodesic with unit speed on the surface of revolution. Then
 $$ r\cos\theta = \varphi^2 u' = c $$ {#eq:geo-clairaut-integral}
-is constant along $\boldsymbol{\gamma}$. Conversely, a curve with unit speed for which $\varphi^2 u'$ is constant, and which is not a parallel on any interval of $t$, is a geodesic.
+is constant along $\boldsymbol{\gamma}$. This is **Clairaut's relation**. Conversely, a curve with unit speed for which $\varphi^2 u'$ is constant, and which is not a parallel on any interval of $t$, is a geodesic.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ On the torus with $\varphi(v) = A + R\cos v$ and $\psi(v) = R\sin v$, where $A >
 
 If $c = 0$, the geodesic is a meridian circle. If $c < A - R$, then $r > c$ everywhere, and by @eq:geo-clairaut-speeds $v'^2 \ge ((A - R)^2 - c^2)/(R^2(A + R)^2) > 0$. So $v$ is monotone with a speed bounded below, and the geodesic winds round the tube again and again, through the hole and round the outside. If $A - R < c < A + R$, the geodesic stays in the outer part where $r \ge c$, between the two parallels with $\varphi(v) = c$. At these parallels $\varphi' = -R\sin v \ne 0$, so by @eq:geo-turning it turns back at each of them. It swings between them and never reaches the inner equator. If $c = A + R$, the geodesic is the outer equator. If $c = A - R$, the geodesic is the inner equator or never reaches it: a geodesic that touched the inner equator would be tangent to it there, and by uniqueness would be the equator.
 
-The opening figure @fig:geo-opening shows both kinds on the torus with $A = 2$ and $R = 0.8$, from one point in twelve directions. Those that start near the direction of the parallel have $c$ near $r$ and swing on the outer part. Those that start near the direction of the meridian have small $c$ and wind through the hole.
+@fig:geo-opening, at the start of the chapter, shows both kinds on the torus with $A = 2$ and $R = 0.8$, from one point in twelve directions. Those that start near the direction of the parallel have $c$ near $r$ and swing on the outer part. Those that start near the direction of the meridian have small $c$ and wind through the hole.
 
 ::: check chk:geo-clairaut
 1. A geodesic of the unit sphere has the Clairaut constant $c = 1/2$. What is the highest latitude that it reaches? Which great circle is it?

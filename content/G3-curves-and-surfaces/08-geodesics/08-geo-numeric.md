@@ -53,40 +53,7 @@ Input: the symbols, the points $(p_1, p_2)$ and $(q_1, q_2)$ in the chart, a fir
 4. Replace $\mathbf{w}$ by $\mathbf{w} - J^{-1}\mathbf{F}(\mathbf{w})$, and go to step 1.
 :::
 
-```go file=examples/G3/geodesic/geodesic.go region=shooting
-// Shoot looks for the velocity w at p for which the geodesic reaches q at t = 1. It applies Newton's method to
-// F(w) = end(w) - q from the guess w, where end(w) is the point at t = 1 found with n steps, and the 2 x 2 matrix
-// of F' is formed by central differences with the step dw. It returns the velocities that Newton's method
-// visits, ending with the last one, and the distance from the last end point to q in the chart.
-func Shoot(g Symbols, p, q, w [2]float64, n int, dw, tol float64, maxIter int) ([][2]float64, float64) {
-    end := func(w [2]float64) [2]float64 {
-        ys := Geodesic(g, State{p[0], p[1], w[0], w[1]}, 1, n)
-        y := ys[n]
-        return [2]float64{y[0] - q[0], y[1] - q[1]}
-    }
-    trials := [][2]float64{w}
-    F := end(w)
-    for it := 0; it < maxIter && math.Hypot(F[0], F[1]) > tol; it++ {
-        var J [2][2]float64
-        for j := 0; j < 2; j++ {
-            wp, wm := w, w
-            wp[j] += dw
-            wm[j] -= dw
-            Fp, Fm := end(wp), end(wm)
-            J[0][j] = (Fp[0] - Fm[0]) / (2 * dw)
-            J[1][j] = (Fp[1] - Fm[1]) / (2 * dw)
-        }
-        det := J[0][0]*J[1][1] - J[0][1]*J[1][0]
-        w[0] -= (J[1][1]*F[0] - J[0][1]*F[1]) / det
-        w[1] -= (J[0][0]*F[1] - J[1][0]*F[0]) / det
-        trials = append(trials, w)
-        F = end(w)
-    }
-    return trials, math.Hypot(F[0], F[1])
-}
-```
-
-The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$, but after seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
+The function `Shoot` of the program does these steps. The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$, but after seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
 
 ::: figure fig:geo-shooting {fig=g3-geo-shooting width=1.0}
 Shooting on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$. Left: the geodesics on $[0, 1]$ with the initial velocities that Newton's method tries, from the guess $\mathbf{w} = \mathbf{q} - \mathbf{p}$ in the chart. The last one hits $\mathbf{q}$. Right: the miss in the chart on a scale of powers of $10$, against the step of Newton's method. The computer checked that the method ends at the value of the Go program to $10^{-8}$, with a miss below $10^{-12}$.

@@ -2962,6 +2962,15 @@
     vi: [trường biến phân]
   home: G3/08-geodesics/06-geo-shortest
   prerequisites: [surface-geodesic, energy-of-curve]
+- id: intrinsic-distance
+  term:
+    en: intrinsic distance
+    vi: khoảng cách nội tại
+  forms:
+    en: [intrinsic distances]
+    vi: []
+  home: G3/08-geodesics/06-geo-shortest
+  prerequisites: [arc-length, first-fundamental-form]
 - id: curvilinear-polygon
   term:
     en: curvilinear polygon
