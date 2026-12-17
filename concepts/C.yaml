@@ -922,85 +922,108 @@
 - id: stiff-problem
   term:
     en: stiff
+    vi: cứng
   forms:
     en: [stiffness, stiff problem, stiff problems]
+    vi: [tính cứng, bài toán cứng, các bài toán cứng]
   home: C1/12-stiffness/01-stf-stiffness
   prerequisites: [initial-value-problem]
 - id: dahlquist-test-equation
   term:
     en: test equation
+    vi: phương trình thử
   forms:
     en: [Dahlquist test equation]
+    vi: [phương trình thử Dahlquist]
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [initial-value-problem]
 - id: stability-function
   term:
     en: stability function
+    vi: hàm ổn định
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [runge-kutta-method, dahlquist-test-equation]
 - id: region-of-absolute-stability
   term:
     en: region of absolute stability
+    vi: miền ổn định tuyệt đối
   forms:
     en: [stability region, stability regions]
+    vi: [miền ổn định, các miền ổn định]
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [stability-function]
 - id: boundary-locus
   term:
     en: boundary locus
+    vi: quỹ tích biên
   home: C1/12-stiffness/03-stf-multistep-regions
   prerequisites: [region-of-absolute-stability, characteristic-polynomials-lmm]
 - id: a-stability
   term:
     en: A-stable
+    vi: A-ổn định
   forms:
     en: [A-stability]
+    vi: [tính A-ổn định]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [region-of-absolute-stability]
 - id: l-stability
   term:
     en: L-stable
+    vi: L-ổn định
   forms:
     en: [L-stability]
+    vi: [tính L-ổn định]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [a-stability]
 - id: a-alpha-stability
   term:
     en: A(α)-stable
+    vi: A(α)-ổn định
   forms:
     en: [A(α)-stability]
+    vi: [tính A(α)-ổn định]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [a-stability]
 - id: dahlquist-second-barrier
   term:
     en: second Dahlquist barrier
+    vi: rào cản Dahlquist thứ hai
   home: C1/12-stiffness/05-stf-second-barrier
   prerequisites: [a-stability, linear-multistep-method, error-constant]
 - id: order-star
   term:
     en: order star
+    vi: sao bậc
   forms:
     en: [order stars]
+    vi: [các sao bậc]
   home: C1/12-stiffness/05-stf-second-barrier
   prerequisites: [stability-function]
 - id: collocation-method
   term:
     en: collocation method
+    vi: phương pháp collocation
   forms:
     en: [collocation methods]
+    vi: [các phương pháp collocation]
   home: C1/12-stiffness/06-stf-implicit-rk
   prerequisites: [runge-kutta-method, interpolating-polynomial]
 - id: gauss-runge-kutta-method
   term:
     en: Gauss method
+    vi: phương pháp Gauss
   forms:
     en: [Gauss methods, Gauss-Legendre method]
+    vi: [các phương pháp Gauss, phương pháp Gauss-Legendre]
   home: C1/12-stiffness/06-stf-implicit-rk
   prerequisites: [collocation-method, gaussian-quadrature]
 - id: radau-iia-method
   term:
     en: Radau IIA method
+    vi: phương pháp Radau IIA
   forms:
     en: [Radau IIA methods]
+    vi: [các phương pháp Radau IIA]
   home: C1/12-stiffness/06-stf-implicit-rk
   prerequisites: [collocation-method, l-stability]

@@ -1,0 +1,5 @@
+# The labels of figs/C1/c1-stf-implicit-regions.py in Vietnamese.
+'(a)~implicit Euler': '(a)~Euler ẩn'
+'(b)~trapezoidal rule': '(b)~quy tắc hình thang'
+'(c)~Gauss, 2 stages': '(c)~Gauss, 2 nấc'
+'(d)~Radau IIA, 2 stages': '(d)~Radau IIA, 2 nấc'
