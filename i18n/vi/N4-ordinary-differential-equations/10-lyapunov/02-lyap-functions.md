@@ -72,7 +72,7 @@ Khi có ma sát, phương trình trở thành $x_1' = x_2$, $x_2' = -\sin x_1 - 
 ::: example ex:lyap-center-cubic (Tuyến tính hóa là một tâm)
 Xét $x_1' = x_2$, $x_2' = -x_1 - x_2^3$. Tuyến tính hóa tại $\mathbf{0}$ là $x_1' = x_2$, $x_2' = -x_1$, một tâm, nên phương pháp của Chương 9 không quyết định được. Với $V = x_1^2 + x_2^2$,
 $$ \dot V = 2 x_1 x_2 + 2 x_2 (-x_1 - x_2^3) = -2 x_2^4 \le 0 . $$
-Vậy $V$ là một hàm Lyapunov trên $U = \mathbb{R}^2$, và $\mathbf{0}$ ổn định. Số hạng bậc ba đóng vai trò một ma sát yếu. Vì $\dot V = 0$ trên trục $x_1$, điều này chưa chứng tỏ được các nghiệm dần tới $\mathbf{0}$. Chúng có dần tới $\mathbf{0}$, theo @exr:lyap-cubic-friction.
+Vậy $V$ là một hàm Lyapunov trên $U = \mathbb{R}^2$, và $\mathbf{0}$ ổn định. Số hạng bậc ba đóng vai trò một ma sát yếu. Vì $\dot V = 0$ trên trục $x_1$, điều này chưa chứng tỏ được các nghiệm dần tới $\mathbf{0}$. Thực ra chúng có dần tới đó, theo @exr:lyap-cubic-friction.
 :::
 
 Với một hệ cơ học, năng lượng là ứng viên đầu tiên. Với các hệ khác, một dạng toàn phương với các hệ số chưa biết, như trong @ex:lyap-find-quadratic, là ứng viên tiếp theo. Mục 10.4 chỉ ra rằng một dạng toàn phương luôn dùng được gần một điểm cân bằng mà tuyến tính hóa có mọi trị riêng nằm trong nửa mặt phẳng trái. Ngoài điều đó ra không có phương pháp tổng quát nào, và việc tìm một hàm Lyapunov thường là phần khó của một chứng minh.
