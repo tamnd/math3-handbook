@@ -1,0 +1,9 @@
+title: "Một dãy số đi về đâu? Giới hạn của dãy số"
+budget: 24
+concepts: [limit-of-sequence-school, tends-to-infinity-school]
+figures: [s24-sql-opening, s24-sql-kinds, s24-sql-cobweb, s24-sql-band, s24-sql-squeeze, s24-sql-infinity, s24-sql-growth, s24-sql-bisection, s24-sql-e-speed, s24-sql-polygon]
+sources: [cauchy1821, euler1748, heath1921, maor1994, stillwell2010, abbott2015, simmons1981, axler2012, rusczyk2009, wu2020c, gelfand1990b]
+source: content/S24-precalculus/08-sequence-limits/chapter.yaml
+source_hash: "39df750b"
+translator: agent
+reviewed_by: ""
