@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\iota_C$, $\iota_{a,r}$ | the inversion in the circle $C$, or in the circle with the centre $a$ and the radius $r$ | @sec:pdh-inversion |
-| $(A, B, C)$ | the triple of the generalized circle $A|z|^2 + \overline{B} z + B \overline{z} + C = 0$ | @sec:pdh-inversion |
+| $(A, B, C)$ | the triple of the generalized circle $A\lvert z\rvert^2 + \overline{B} z + B \overline{z} + C = 0$ | @sec:pdh-inversion |
 | $(z_1, z_2; z_3, z_4)$ | the cross ratio of four complex numbers | @sec:pdh-inversive-group |
 | $\mathbb{D}$ | the Poincaré disc | @sec:pdh-disc |
 | $\sigma$ | the projection of $\mathbf{H}^2$ to $\mathbb{D}$ | @sec:pdh-disc |
