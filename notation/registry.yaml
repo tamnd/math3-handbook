@@ -4195,6 +4195,7 @@ symbols:
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
     concept: rank-of-smooth-map
+    volume: G4
   # G4 Manifolds, Chapter 4
   - latex: '\deg_2 f'
     meaning: the degree modulo 2 of a smooth map f between compact manifolds of the same dimension

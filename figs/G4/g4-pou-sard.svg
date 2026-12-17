@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.3pt" height="204.98pt" viewBox="0 0 289.3 204.98">
 <!-- figure g4-pou-sard from figs/G4/g4-pou-sard.py, function sard; fig:pou-sard -->
-<metadata id="m3-figure">{"name": "g4-pou-sard", "source": "figs/G4/g4-pou-sard.py", "function": "sard", "labels": ["fig:pou-sard"], "sha256": "3523111437a67d8d2acd124bf2599aed006b20b6a07a38da35f76825b9bcfa7b", "alt": "Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves each, one on the front and one on the back of the hole. Four dots mark the top, the bottom, and the top and bottom of the hole. On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and between them the number of circles: none, one, two, one, none."}</metadata>
+<metadata id="m3-figure">{"name": "g4-pou-sard", "source": "figs/G4/g4-pou-sard.py", "function": "sard", "labels": ["fig:pou-sard"], "sha256": "06aa93453468e1c87053fc066a687b91b78a4d896a91bd06cf3afd4b6a3c04ea", "alt": "Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves each, one on the front and one on the back of the hole. Four dots mark the top, the bottom, and the top and bottom of the hole. On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and between them the number of circles: none, one, two, one, none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
