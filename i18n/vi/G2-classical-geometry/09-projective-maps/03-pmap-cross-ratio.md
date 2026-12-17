@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md
-source_hash: ""
+source_hash: "f7a962aa"
 translator: agent
 reviewed_by: ""
 ---

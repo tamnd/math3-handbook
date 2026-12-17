@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ xạ ảnh, tỉ số kép và định lý cơ bản
 source: content/G2-classical-geometry/09-projective-maps/index.md
-source_hash: ""
+source_hash: "007f2904"
 translator: agent
 reviewed_by: ""
 ---

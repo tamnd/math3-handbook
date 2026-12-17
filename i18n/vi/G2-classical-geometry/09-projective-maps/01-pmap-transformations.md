@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: ""
+source_hash: "68ef4d56"
 translator: agent
 reviewed_by: ""
 ---

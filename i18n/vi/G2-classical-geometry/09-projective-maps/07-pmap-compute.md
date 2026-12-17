@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ xạ ảnh bằng máy tính
 source: content/G2-classical-geometry/09-projective-maps/07-pmap-compute.md
-source_hash: ""
+source_hash: "333c8b4e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Mục tiêu xạ ảnh và định lý cơ bản
 source: content/G2-classical-geometry/09-projective-maps/02-pmap-frames.md
-source_hash: ""
+source_hash: "0c6fd65f"
 translator: agent
 reviewed_by: ""
 ---

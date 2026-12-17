@@ -1,7 +1,7 @@
 ---
 title: Đường đối cực và các định lý Pascal và Brianchon
 source: content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md
-source_hash: ""
+source_hash: "cd7ed6f9"
 translator: agent
 reviewed_by: ""
 ---
