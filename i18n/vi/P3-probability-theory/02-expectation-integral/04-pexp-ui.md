@@ -1,7 +1,7 @@
 ---
 title: Tính khả tích đều
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "41147f01"
+source_hash: "48228f7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,11 +95,11 @@ $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}
 
 Các gai nhỏ hơn có $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, nên phần 3 áp dụng được với $p = 2$, và chặn nhận được là $1/K$, đúng tốc độ trong @fig:pexp-ui. Các gai chỉ bị chặn trong $L^1$, và $p = 1$ là không đủ.
 
-## Tiêu chuẩn de la Vallée-Poussin
+## Tiêu chuẩn de la Vallée Poussin
 
-Phần 3 thay $|x|^p$ bằng một hàm tăng nhanh hơn $|x|$. Mọi hàm như vậy đều dùng được, và với một họ khả tích đều thì luôn có một hàm như vậy. Đó là **tiêu chuẩn de la Vallée-Poussin**.
+Phần 3 thay $|x|^p$ bằng một hàm tăng nhanh hơn $|x|$. Mọi hàm như vậy đều dùng được, và với một họ khả tích đều thì luôn có một hàm như vậy. Đó là **tiêu chuẩn de la Vallée Poussin**.
 
-::: theorem thm:pexp-vallee-poussin (Tiêu chuẩn de la Vallée-Poussin)
+::: theorem thm:pexp-vallee-poussin (Tiêu chuẩn de la Vallée Poussin)
 Một họ $(X_i)_{i \in I}$ khả tích đều khi và chỉ khi có một hàm $G : [0, \infty) \to [0, \infty)$ với $G(x)/x \to \infty$ khi $x \to \infty$ và
 $$ \sup_{i \in I} \mathbb{E}\big[G(|X_i|)\big] < \infty . $$
 Có thể chọn hàm $G$ lồi và không giảm.
@@ -114,7 +114,7 @@ với mọi $i$. Vì $M$ tùy ý, các kỳ vọng đuôi tiến tới $0$ một
 @fig:pexp-vallee-poussin minh họa phép kiểm tra này cho hai họ gai. Với $G(x) = x \log(1 + x)$, các gai $n \, \mathbf{1}\{U < 1/n\}$ cho $\mathbb{E}[G(X_n)] = \log(1 + n)$, không bị chặn. Tiêu chuẩn còn nói nhiều hơn thế: không có hàm $G$ nào với $G(x)/x \to \infty$ cho các trung bình bị chặn trên họ này. Các gai nhỏ hơn vượt qua phép kiểm tra với $G(x) = x^2$.
 
 ::: figure fig:pexp-vallee-poussin {fig=p3-pexp-vallee-poussin width=1.0 panels=2}
-Tiêu chuẩn de la Vallée-Poussin. (a) Hai hàm thử $G(x) = x \log(1 + x)$ và $G(x) = x^2$ nằm trên đường thẳng $y = x$, với $G(x)/x \to \infty$. (b) Các trung bình $\mathbb{E}[G(X_n)]$ theo $n$: $\log(1 + n)$ với các gai $n \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x \log(1 + x)$, đại lượng này tăng dần, và $1$ với các gai nhỏ hơn $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x^2$.
+Tiêu chuẩn de la Vallée Poussin. (a) Hai hàm thử $G(x) = x \log(1 + x)$ và $G(x) = x^2$ nằm trên đường thẳng $y = x$, với $G(x)/x \to \infty$. (b) Các trung bình $\mathbb{E}[G(X_n)]$ theo $n$: $\log(1 + n)$ với các gai $n \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x \log(1 + x)$, đại lượng này tăng dần, và $1$ với các gai nhỏ hơn $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x^2$.
 :::
 
 Tiêu chuẩn cho thấy tính khả tích đều đòi hỏi nhiều hơn một chút so với một chặn của kỳ vọng, và ít hơn một chút so với một chặn của một mômen bậc cao hơn. Một họ với $\sup_n \mathbb{E}[|X_n| \log(1 + |X_n|)] < \infty$ là khả tích đều, nhưng vẫn có thể có $\sup_n \mathbb{E}|X_n|^p = \infty$ với mọi $p > 1$.

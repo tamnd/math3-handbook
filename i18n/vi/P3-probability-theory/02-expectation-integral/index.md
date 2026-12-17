@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng như một tích phân và các định lý hội tụ
 source: content/P3-probability-theory/02-expectation-integral/index.md
-source_hash: "d067f2a4"
+source_hash: "7fb7ea5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Sau chương này, bạn có thể:
 - tính một kỳ vọng như một tích phân trên không gian mẫu hoặc theo phân phối, và chứng minh công thức đổi biến bằng quy trình chuẩn;
 - dùng các bất đẳng thức Markov, Chebyshev, Jensen, Hölder và Lyapunov, và công thức đuôi cho kỳ vọng;
 - quyết định xem có thể đổi chỗ giới hạn và kỳ vọng hay không, nhờ hội tụ đơn điệu, hội tụ bị chặn hoặc tính khả tích đều;
-- kiểm tra tính khả tích đều của một họ bằng các kỳ vọng đuôi, bằng một cận trong $L^p$ hoặc bằng tiêu chuẩn de la Vallée-Poussin;
+- kiểm tra tính khả tích đều của một họ bằng các kỳ vọng đuôi, bằng một cận trong $L^p$ hoặc bằng tiêu chuẩn de la Vallée Poussin;
 - vẽ sơ đồ các kiểu hội tụ, với một phản ví dụ cho mỗi mũi tên không đúng;
 - đổi xác suất bằng một mật độ và tính các kỳ vọng theo xác suất mới.
 

@@ -19,7 +19,7 @@ After this chapter you can:
 - compute a mean as an integral over the sample space or against the law, and prove the change of variables formula by the standard machine;
 - use the inequalities of Markov, Chebyshev, Jensen, Hölder and Lyapunov, and the tail formula for the mean;
 - decide whether limits and expectations can be exchanged, with monotone or dominated convergence or with uniform integrability;
-- test a family for uniform integrability by its tail means, by a bound in $L^p$ or by the criterion of de la Vallée-Poussin;
+- test a family for uniform integrability by its tail means, by a bound in $L^p$ or by the criterion of de la Vallée Poussin;
 - draw the diagram of the modes of convergence, with a counterexample for each arrow that fails;
 - change the probability with a density and compute means under the new probability.
 

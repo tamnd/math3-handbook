@@ -1,12 +1,12 @@
 ---
 title: Giới hạn và kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "c3640a08"
+source_hash: "bb590b04"
 translator: agent
 reviewed_by: ""
 ---
 
-Ví dụ mở đầu có $X_n \to 0$ hầu chắc chắn và $\mathbb{E}[X_n] = 1$ với mỗi $n$. Một mô phỏng với nhiều quỹ đạo cho thấy cả hai điều đó cùng lúc, và nó còn cho thấy điều thứ ba: kỳ vọng không hội tụ, nhưng nó cũng không nhảy lên trong giới hạn.
+Ví dụ mở đầu có $X_n \to 0$ hầu chắc chắn và $\mathbb{E}[X_n] = 1$ với mỗi $n$. Một mô phỏng với nhiều quỹ đạo cho thấy cả hai điều đó cùng lúc, và nó còn cho thấy điều thứ ba: các kỳ vọng hội tụ, nhưng tới $1$ chứ không tới kỳ vọng $0$ của giới hạn. Trong giới hạn, khối lượng bị mất đi, và không có khối lượng nào được thêm vào.
 
 ::: example ex:pexp-spike-paths (Các gai trên nhiều quỹ đạo)
 Rút $20\,000$ giá trị của $U$, với hạt giống $20$, và xét gai $X_n = n \, \mathbf{1}\{U < 1/n\}$ trên mỗi quỹ đạo. Bảng sau cho tỉ lệ các quỹ đạo có $X_n > \frac12$, trung bình mẫu của $X_n$, và tỉ lệ các quỹ đạo có $X_k = 0$ với mọi $k$ từ $n$ đến $4n$.

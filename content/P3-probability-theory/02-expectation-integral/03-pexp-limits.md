@@ -2,7 +2,7 @@
 title: Limits and expectations
 ---
 
-The opening example had $X_n \to 0$ almost surely and $\mathbb{E}[X_n] = 1$ for each $n$. A simulation with many paths shows both facts at once, and it also shows a third fact: the mean does not converge, but it does not jump up in the limit either.
+The opening example had $X_n \to 0$ almost surely and $\mathbb{E}[X_n] = 1$ for each $n$. A simulation with many paths shows both facts at once, and it also shows a third fact: the means converge, but to $1$ and not to the mean $0$ of the limit. In the limit, mass is lost, and no mass is gained.
 
 ::: example ex:pexp-spike-paths (The spikes on many paths)
 Draw $20\,000$ values of $U$, with seed $20$, and look at the spike $X_n = n \, \mathbf{1}\{U < 1/n\}$ on each path. The table gives the fraction of paths with $X_n > \frac12$, the sample mean of $X_n$, and the fraction of paths with $X_k = 0$ for each $k$ from $n$ to $4n$.

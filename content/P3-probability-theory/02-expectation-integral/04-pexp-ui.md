@@ -91,11 +91,11 @@ $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}
 
 The smaller spikes have $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, so part 3 applies with $p = 2$, and the bound is $1/K$, the rate in @fig:pexp-ui. The spikes are bounded in $L^1$ only, and $p = 1$ is not enough.
 
-## The criterion of de la Vallée-Poussin
+## The criterion of de la Vallée Poussin
 
-Part 3 replaces $|x|^p$ with a function that grows faster than $|x|$. Each such function works, and some such function always exists for a uniformly integrable family. This is the **de la Vallée-Poussin criterion**.
+Part 3 replaces $|x|^p$ with a function that grows faster than $|x|$. Each such function works, and some such function always exists for a uniformly integrable family. This is the **de la Vallée Poussin criterion**.
 
-::: theorem thm:pexp-vallee-poussin (The de la Vallée-Poussin criterion)
+::: theorem thm:pexp-vallee-poussin (The de la Vallée Poussin criterion)
 A family $(X_i)_{i \in I}$ is uniformly integrable if and only if there is a function $G : [0, \infty) \to [0, \infty)$ with $G(x)/x \to \infty$ as $x \to \infty$ and
 $$ \sup_{i \in I} \mathbb{E}\big[G(|X_i|)\big] < \infty . $$
 The function $G$ can be chosen convex and nondecreasing.
@@ -110,7 +110,7 @@ for each $i$. As $M$ is arbitrary, the tail means tend to $0$ uniformly.
 @fig:pexp-vallee-poussin shows the test for the two families of spikes. For $G(x) = x \log(1 + x)$ the spikes $n \, \mathbf{1}\{U < 1/n\}$ give $\mathbb{E}[G(X_n)] = \log(1 + n)$, which is not bounded. The criterion says more: no function $G$ with $G(x)/x \to \infty$ has bounded means on this family. The smaller spikes pass with $G(x) = x^2$.
 
 ::: figure fig:pexp-vallee-poussin {fig=p3-pexp-vallee-poussin width=1.0 panels=2}
-The criterion of de la Vallée-Poussin. (a) Two test functions $G(x) = x \log(1 + x)$ and $G(x) = x^2$ above the line $y = x$, with $G(x)/x \to \infty$. (b) The means $\mathbb{E}[G(X_n)]$ against $n$: $\log(1 + n)$ for the spikes $n \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x \log(1 + x)$, which grows, and $1$ for the smaller spikes $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x^2$.
+The criterion of de la Vallée Poussin. (a) Two test functions $G(x) = x \log(1 + x)$ and $G(x) = x^2$ above the line $y = x$, with $G(x)/x \to \infty$. (b) The means $\mathbb{E}[G(X_n)]$ against $n$: $\log(1 + n)$ for the spikes $n \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x \log(1 + x)$, which grows, and $1$ for the smaller spikes $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x^2$.
 :::
 
 The criterion shows that uniform integrability is a little more than a bound on the mean, and a little less than a bound on a higher moment. A family with $\sup_n \mathbb{E}[|X_n| \log(1 + |X_n|)] < \infty$ is uniformly integrable, and it can still have $\sup_n \mathbb{E}|X_n|^p = \infty$ for each $p > 1$.

@@ -41,7 +41,7 @@ Let $f_\mu$ be the density of the normal law with mean $\mu > 0$ and variance $1
 
 1. Show that $f_\mu(x) > f_0(x)$ exactly when $x > \mu/2$.
 2. Deduce that $\int |f_\mu - f_0| \, dx = 2\big(2\Phi(\mu/2) - 1\big)$, and find the event $A$ where $|P_\mu(A) - P_0(A)|$ is largest.
-3. Check the values of @ex:pexp-scheffe-normal for $n = 1$ and $n = 16$ from a table of $\Phi$ or with a program.
+3. The example @ex:pexp-scheffe-normal takes $\mu = \frac1n$. Check its values for $n = 1$ and $n = 16$ from a table of $\Phi$ or with a program.
 :::
 
 ::: exercise exr:pexp-wald-stopping {level=2}

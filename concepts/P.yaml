@@ -2156,10 +2156,10 @@
   prerequisites: [moment, expectation]
 - id: de-la-vallee-poussin-criterion
   term:
-    en: de la Vallée-Poussin criterion
-    vi: tiêu chuẩn de la Vallée-Poussin
+    en: de la Vallée Poussin criterion
+    vi: tiêu chuẩn de la Vallée Poussin
   forms:
-    en: [criterion of de la Vallée-Poussin]
+    en: [criterion of de la Vallée Poussin]
   home: P3/02-expectation-integral/04-pexp-ui
   prerequisites: [expectation, convex-function]
 - id: scheffe-lemma
