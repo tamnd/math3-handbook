@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.71pt" height="204.41pt" viewBox="0 0 326.71 204.41">
-<!-- figure g2-wpg-seventeen-a from figs/G2/g2-wpg-seventeen-a.py, function seventeen_a; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-seventeen-a", "source": "figs/G2/g2-wpg-seventeen-a.py", "function": "seventeen_a", "labels": [], "sha256": "d79b6a9f6645e4a2e9aff440768d32a72da3925c62560bd1493a6e658d507a5a", "alt": "Nine small wallpaper patterns in a three by three grid, each made of copies of one small flag. Copies turned over by a reflection are grey, the others are coloured. A dashed parallelogram marks one cell of the lattice in each pattern. The panels are p1, p2, pm, pg, cm, pmm, pmg, pgg and cmm."}</metadata>
+<!-- figure g2-wpg-seventeen-a from figs/G2/g2-wpg-seventeen-a.py, function seventeen_a; fig:wpg-seventeen-a -->
+<metadata id="m3-figure">{"name": "g2-wpg-seventeen-a", "source": "figs/G2/g2-wpg-seventeen-a.py", "function": "seventeen_a", "labels": ["fig:wpg-seventeen-a"], "sha256": "d79b6a9f6645e4a2e9aff440768d32a72da3925c62560bd1493a6e658d507a5a", "alt": "Nine small wallpaper patterns in a three by three grid, each made of copies of one small flag. Copies turned over by a reflection are grey, the others are coloured. A dashed parallelogram marks one cell of the lattice in each pattern. The panels are p1, p2, pm, pg, cm, pmm, pmg, pgg and cmm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,7 @@
 <path clip-rule="nonzero" d="M 265.55 30 L 270 30 L 270 46.2 L 265.55 46.2 Z M 265.55 30 "/>
 </clipPath>
 <clipPath id="clip-27">
-<path clip-rule="nonzero" d="M 265.55 9 L 270 9 L 270 34 L 265.55 34 Z M 265.55 9 "/>
+<path clip-rule="nonzero" d="M 265.55 9 L 270 9 L 270 33 L 265.55 33 Z M 265.55 9 "/>
 </clipPath>
 <clipPath id="clip-28">
 <path clip-rule="nonzero" d="M 265.55 1.99 L 270 1.99 L 270 12 L 265.55 12 Z M 265.55 1.99 "/>
@@ -156,7 +156,7 @@
 <path clip-rule="nonzero" d="M 305 30 L 324.11 30 L 324.11 46.2 L 305 46.2 Z M 305 30 "/>
 </clipPath>
 <clipPath id="clip-35">
-<path clip-rule="nonzero" d="M 305 9 L 324.11 9 L 324.11 34 L 305 34 Z M 305 9 "/>
+<path clip-rule="nonzero" d="M 305 9 L 324.11 9 L 324.11 33 L 305 33 Z M 305 9 "/>
 </clipPath>
 <clipPath id="clip-36">
 <path clip-rule="nonzero" d="M 312 1.99 L 320 1.99 L 320 5 L 312 5 Z M 312 1.99 "/>
@@ -171,7 +171,7 @@
 <path clip-rule="nonzero" d="M 265.55 30 L 284 30 L 284 46.2 L 265.55 46.2 Z M 265.55 30 "/>
 </clipPath>
 <clipPath id="clip-40">
-<path clip-rule="nonzero" d="M 265.55 9 L 284 9 L 284 34 L 265.55 34 Z M 265.55 9 "/>
+<path clip-rule="nonzero" d="M 265.55 9 L 284 9 L 284 33 L 265.55 33 Z M 265.55 9 "/>
 </clipPath>
 <clipPath id="clip-41">
 <path clip-rule="nonzero" d="M 269 1.99 L 277 1.99 L 277 5 L 269 5 Z M 269 1.99 "/>
@@ -195,7 +195,7 @@
 <path clip-rule="nonzero" d="M 320 30 L 324.11 30 L 324.11 46.2 L 320 46.2 Z M 320 30 "/>
 </clipPath>
 <clipPath id="clip-48">
-<path clip-rule="nonzero" d="M 320 9 L 324.11 9 L 324.11 34 L 320 34 Z M 320 9 "/>
+<path clip-rule="nonzero" d="M 320 9 L 324.11 9 L 324.11 33 L 320 33 Z M 320 9 "/>
 </clipPath>
 <clipPath id="clip-49">
 <path clip-rule="nonzero" d="M 320 1.99 L 324.11 1.99 L 324.11 12 L 320 12 Z M 320 1.99 "/>
@@ -546,13 +546,13 @@
 <path clip-rule="nonzero" d="M 178 139.84 L 192.51 139.84 L 192.51 157 L 178 157 Z M 178 139.84 "/>
 </clipPath>
 <clipPath id="clip-165">
-<path clip-rule="nonzero" d="M 135 177 L 156 177 L 156 184.05 L 135 184.05 Z M 135 177 "/>
+<path clip-rule="nonzero" d="M 135 178 L 156 178 L 156 184.05 L 135 184.05 Z M 135 178 "/>
 </clipPath>
 <clipPath id="clip-166">
 <path clip-rule="nonzero" d="M 135 139.84 L 156 139.84 L 156 158 L 135 158 Z M 135 139.84 "/>
 </clipPath>
 <clipPath id="clip-167">
-<path clip-rule="nonzero" d="M 163 177 L 185 177 L 185 184.05 L 163 184.05 Z M 163 177 "/>
+<path clip-rule="nonzero" d="M 163 178 L 185 178 L 185 184.05 L 163 184.05 Z M 163 178 "/>
 </clipPath>
 <clipPath id="clip-168">
 <path clip-rule="nonzero" d="M 163 139.84 L 185 139.84 L 185 158 L 163 158 Z M 163 139.84 "/>

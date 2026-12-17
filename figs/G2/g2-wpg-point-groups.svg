@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.81pt" height="154.71pt" viewBox="0 0 374.81 154.71">
-<!-- figure g2-wpg-point-groups from figs/G2/g2-wpg-point-groups.py, function point_groups; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-point-groups", "source": "figs/G2/g2-wpg-point-groups.py", "function": "point_groups", "labels": [], "sha256": "6ea4f9d28c92771c446a2e683dcabc380166ad1eff739c8c49782e54f41fa042", "alt": "Ten rosettes in two rows of five. The first row has flags turned about a centre, one, two, three, four and six of them. The second row adds mirror lines through the centre, with grey mirror-image flags: two, four, six, eight and twelve flags."}</metadata>
+<!-- figure g2-wpg-point-groups from figs/G2/g2-wpg-point-groups.py, function point_groups; fig:wpg-point-groups -->
+<metadata id="m3-figure">{"name": "g2-wpg-point-groups", "source": "figs/G2/g2-wpg-point-groups.py", "function": "point_groups", "labels": ["fig:wpg-point-groups"], "sha256": "6ea4f9d28c92771c446a2e683dcabc380166ad1eff739c8c49782e54f41fa042", "alt": "Ten rosettes in two rows of five. The first row has flags turned about a centre, one, two, three, four and six of them. The second row adds mirror lines through the centre, with grey mirror-image flags: two, four, six, eight and twelve flags."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

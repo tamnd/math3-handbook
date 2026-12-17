@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="77.36pt" viewBox="0 0 378.1 77.36">
-<!-- figure g2-wpg-lattices from figs/G2/g2-wpg-lattices.py, function lattices; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-lattices", "source": "figs/G2/g2-wpg-lattices.py", "function": "lattices", "labels": [], "sha256": "1b3be95e59c61febcc1dfbb2064a8fb6078e7855f22fd8b7d431e4b363cc8ab3", "alt": "Five panels of dots in the plane, each a lattice, with two coloured arrows from one dot for a reduced basis and the cell they span shaded: oblique, rectangular, centred rectangular with two arrows of equal length, square, and hexagonal with arrows at 60 degrees."}</metadata>
+<!-- figure g2-wpg-lattices from figs/G2/g2-wpg-lattices.py, function lattices; fig:wpg-lattices -->
+<metadata id="m3-figure">{"name": "g2-wpg-lattices", "source": "figs/G2/g2-wpg-lattices.py", "function": "lattices", "labels": ["fig:wpg-lattices"], "sha256": "1b3be95e59c61febcc1dfbb2064a8fb6078e7855f22fd8b7d431e4b363cc8ab3", "alt": "Five panels of dots in the plane, each a lattice, with two coloured arrows from one dot for a reduced basis and the cell they span shaded: oblique, rectangular, centred rectangular with two arrows of equal length, square, and hexagonal with arrows at 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
