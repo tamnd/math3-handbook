@@ -26,7 +26,7 @@ $$ \mu_F((a, b]) = F(b) - F(a) \quad \text{for all } a < b. $$ {#eq:omeas-stielt
 :::
 
 ::: definition def:omeas-distribution-function (Distribution function of a measure)
-Let $\mu$ be a measure on the Borel sets of $\mathbb{R}$ that is finite on bounded sets. Its **distribution function** is
+Let $\mu$ be a measure on the Borel sets of $\mathbb{R}$ that is finite on bounded sets. The **distribution function of the measure** $\mu$ is
 $$ F_\mu(x) = \begin{cases} \mu((0, x]) & x \ge 0, \\ -\mu((x, 0]) & x < 0. \end{cases} $$ {#eq:omeas-distribution-function}
 :::
 

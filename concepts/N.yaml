@@ -5673,3 +5673,104 @@
   home: N6/02-sigma-algebras/05-salg-pi-lambda
   prerequisites: [pi-system, dynkin-system, sigma-algebra-of-sets]
   mathlib: MeasurableSpace.induction_on_inter
+# N6 Measure, Chapter 3
+- id: outer-measure
+  term:
+    en: outer measure
+    vi: độ đo ngoài
+  forms:
+    en: [outer measures]
+    vi: [các độ đo ngoài]
+  home: N6/03-lebesgue-measure/01-omeas-outer
+  prerequisites: [power-set, series]
+  mathlib: MeasureTheory.OuterMeasure
+- id: lebesgue-outer-measure
+  term:
+    en: Lebesgue outer measure
+    vi: độ đo ngoài Lebesgue
+  forms:
+    en: [outer measure of a set of reals]
+    vi: [độ đo ngoài của tập số thực]
+  home: N6/03-lebesgue-measure/01-omeas-outer
+  prerequisites: [outer-measure, measure-zero, infimum]
+  mathlib: MeasureTheory.Measure.toOuterMeasure
+- id: caratheodory-measurable
+  term:
+    en: Carathéodory measurable set
+    vi: tập đo được Carathéodory
+  forms:
+    en: [Carathéodory measurable, Carathéodory measurable sets, test of Carathéodory, Carathéodory criterion]
+    vi: [đo được Carathéodory, tiêu chuẩn Carathéodory]
+  home: N6/03-lebesgue-measure/02-omeas-caratheodory
+  prerequisites: [outer-measure, sigma-algebra]
+  mathlib: MeasureTheory.OuterMeasure.IsCaratheodory
+- id: lebesgue-measurable-set
+  term:
+    en: Lebesgue measurable set
+    vi: tập đo được Lebesgue
+  forms:
+    en: [Lebesgue measurable, Lebesgue measurable sets]
+    vi: [đo được Lebesgue, các tập đo được Lebesgue]
+  home: N6/03-lebesgue-measure/03-omeas-lebesgue
+  prerequisites: [lebesgue-outer-measure, caratheodory-measurable]
+  mathlib: MeasureTheory.NullMeasurableSet
+- id: lebesgue-measure
+  term:
+    en: Lebesgue measure
+    vi: độ đo Lebesgue
+  forms:
+    en: [Lebesgue measure on the line, Lebesgue measure on R^n]
+    vi: [độ đo Lebesgue trên đường thẳng]
+  home: N6/03-lebesgue-measure/03-omeas-lebesgue
+  prerequisites: [lebesgue-measurable-set, measure]
+  mathlib: MeasureTheory.MeasureSpace.volume
+- id: outer-regular-measure
+  term:
+    en: outer regular measure
+    vi: độ đo chính quy ngoài
+  forms:
+    en: [outer regular, outer regularity]
+    vi: [chính quy ngoài, tính chính quy ngoài]
+  home: N6/03-lebesgue-measure/04-omeas-regularity
+  prerequisites: [measure, open-set]
+  mathlib: MeasureTheory.Measure.OuterRegular
+- id: inner-regular-measure
+  term:
+    en: inner regular measure
+    vi: độ đo chính quy trong
+  forms:
+    en: [inner regular, inner regularity]
+    vi: [chính quy trong, tính chính quy trong]
+  home: N6/03-lebesgue-measure/04-omeas-regularity
+  prerequisites: [measure, compact-set]
+  mathlib: MeasureTheory.Measure.InnerRegular
+- id: premeasure
+  term:
+    en: premeasure
+    vi: tiền độ đo
+  forms:
+    en: [premeasures, pre-measure]
+    vi: [các tiền độ đo]
+  home: N6/03-lebesgue-measure/05-omeas-extension
+  prerequisites: [measure, outer-measure]
+  mathlib: MeasureTheory.AddContent
+- id: lebesgue-stieltjes-measure
+  term:
+    en: Lebesgue-Stieltjes measure
+    vi: độ đo Lebesgue-Stieltjes
+  forms:
+    en: [Lebesgue-Stieltjes measures]
+    vi: [các độ đo Lebesgue-Stieltjes]
+  home: N6/03-lebesgue-measure/06-omeas-stieltjes
+  prerequisites: [premeasure, increasing-function, lebesgue-measure]
+  mathlib: StieltjesFunction.measure
+- id: measure-distribution-function
+  term:
+    en: distribution function of a measure
+    vi: hàm phân phối của độ đo
+  forms:
+    en: [distribution function of the measure, distribution functions of measures]
+    vi: [các hàm phân phối của độ đo]
+  home: N6/03-lebesgue-measure/06-omeas-stieltjes
+  prerequisites: [lebesgue-stieltjes-measure, distribution-function]
+  mathlib: none

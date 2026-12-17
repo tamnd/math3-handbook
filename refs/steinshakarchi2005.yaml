@@ -1,0 +1,11 @@
+key: steinshakarchi2005
+type: book
+authors: [Elias M. Stein, Rami Shakarchi]
+title: "Real Analysis: Measure Theory, Integration, and Hilbert Spaces"
+publisher: Princeton University Press
+series: Princeton Lectures in Analysis
+volume: 3
+year: 2005
+isbn: 978-0-691-11386-9
+open: false
+note: Lebesgue measure on ℝ^n first, then the integral, differentiation with the maximal function, Hilbert spaces, abstract measures and Hausdorff measure and dimension. zbMATH 1081.28001.

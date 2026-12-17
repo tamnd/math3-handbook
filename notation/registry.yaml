@@ -3890,3 +3890,36 @@ symbols:
     meaning: the two random elements have the same law, as X \stackrel{d}{=} Y
     concept: distribution
     volume: P3
+  # N6 Measure, Chapter 3
+  - latex: 'm^*(.)'
+    meaning: the Lebesgue outer measure of a set of reals
+    concept: lebesgue-outer-measure
+    volume: N6
+  - latex: '\mu^*(.)'
+    meaning: an outer measure of a set
+    concept: outer-measure
+    volume: N6
+  - latex: '\mathcal{M}_{\mu^*}'
+    meaning: the sigma-algebra of the Carathéodory measurable sets of an outer measure
+    concept: caratheodory-measurable
+    volume: N6
+  - latex: '\mathcal{L}'
+    meaning: the sigma-algebra of the Lebesgue measurable sets of the line
+    concept: lebesgue-measurable-set
+    volume: N6
+  - latex: 'm(.)'
+    meaning: Lebesgue measure of a measurable set of reals
+    concept: lebesgue-measure
+    volume: N6
+  - latex: 'm_n(.)'
+    meaning: Lebesgue measure on the space of n-tuples of reals
+    concept: lebesgue-measure
+    volume: N6
+  - latex: '\mu_F'
+    meaning: the Lebesgue-Stieltjes measure of an increasing right continuous function F
+    concept: lebesgue-stieltjes-measure
+    volume: N6
+  - latex: 'F_\mu'
+    meaning: the distribution function of a Borel measure on the line that is finite on bounded sets
+    concept: measure-distribution-function
+    volume: N6

@@ -1,0 +1,10 @@
+key: radon1913
+type: article
+authors: [Johann Radon]
+title: Theorie und Anwendungen der absolut additiven Mengenfunktionen
+journal: Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Klasse
+volume: 122
+year: 1913
+pages: 1295-1438
+open: false
+note: In German. Radon defines countably additive set functions on the Borel sets of ℝ^n, the integral with respect to them, and proves that a set function which is zero on the null sets of another has a density with respect to it. zbMATH JFM 44.0464.03.

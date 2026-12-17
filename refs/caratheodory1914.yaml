@@ -1,0 +1,9 @@
+key: caratheodory1914
+type: article
+authors: [Constantin Carathéodory]
+title: "Über das lineare Maß von Punktmengen, eine Verallgemeinerung des Längenbegriffs"
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1914
+pages: 404-426
+open: true
+note: In German. Carathéodory defines outer measures by axioms, gives the criterion for a set to be measurable that carries his name, and builds the linear measure of sets in space that later became the one-dimensional Hausdorff measure. zbMATH JFM 45.0443.01.
