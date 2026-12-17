@@ -1,7 +1,7 @@
 ---
 title: Dựng hình bằng thước và compa
 source: content/A5-galois-theory/03-ruler-compass/index.md
-source_hash: ""
+source_hash: "d976e1ad"
 translator: agent
 reviewed_by: ""
 ---

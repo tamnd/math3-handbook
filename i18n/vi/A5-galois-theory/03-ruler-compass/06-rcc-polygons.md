@@ -1,7 +1,7 @@
 ---
 title: Đa giác đều
 source: content/A5-galois-theory/03-ruler-compass/06-rcc-polygons.md
-source_hash: ""
+source_hash: "1093ed97"
 translator: agent
 reviewed_by: ""
 ---

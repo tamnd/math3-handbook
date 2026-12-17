@@ -1,7 +1,7 @@
 ---
 title: Chia ba góc
 source: content/A5-galois-theory/03-ruler-compass/04-rcc-trisect.md
-source_hash: ""
+source_hash: "93c3d78f"
 translator: agent
 reviewed_by: ""
 ---

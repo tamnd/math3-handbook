@@ -1,7 +1,7 @@
 ---
 title: Nơi phép đếm bậc dừng lại
 source: content/A5-galois-theory/03-ruler-compass/07-rcc-converse.md
-source_hash: ""
+source_hash: "5eb60043"
 translator: agent
 reviewed_by: ""
 ---

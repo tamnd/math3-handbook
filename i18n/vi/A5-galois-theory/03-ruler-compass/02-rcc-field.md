@@ -1,7 +1,7 @@
 ---
 title: Các số dựng được tạo thành một trường
 source: content/A5-galois-theory/03-ruler-compass/02-rcc-field.md
-source_hash: ""
+source_hash: "f45ccd80"
 translator: agent
 reviewed_by: ""
 ---

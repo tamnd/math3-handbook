@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/03-ruler-compass/exercises.md
-source_hash: ""
+source_hash: "2e0ef206"
 translator: agent
 reviewed_by: ""
 ---

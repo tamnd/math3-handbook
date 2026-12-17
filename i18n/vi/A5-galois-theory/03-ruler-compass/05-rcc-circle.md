@@ -1,7 +1,7 @@
 ---
 title: Cầu phương hình tròn
 source: content/A5-galois-theory/03-ruler-compass/05-rcc-circle.md
-source_hash: ""
+source_hash: "9fa0b80f"
 translator: agent
 reviewed_by: ""
 ---

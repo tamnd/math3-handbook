@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn bậc
 source: content/A5-galois-theory/03-ruler-compass/03-rcc-degree.md
-source_hash: ""
+source_hash: "7f83de06"
 translator: agent
 reviewed_by: ""
 ---

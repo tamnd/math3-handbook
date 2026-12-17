@@ -1,7 +1,7 @@
 ---
 title: Luật chơi
 source: content/A5-galois-theory/03-ruler-compass/01-rcc-rules.md
-source_hash: ""
+source_hash: "12c95a66"
 translator: agent
 reviewed_by: ""
 ---
