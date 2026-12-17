@@ -14,7 +14,7 @@ Năm 1882, Moritz Pasch nhận ra rằng Euclid dùng những sự kiện về t
 
 ## Đi tiếp từ đây
 
-Chương 2 tìm mọi phép đẳng cự của mặt phẳng Descartes và chỉ ra rằng mỗi phép là tích của nhiều nhất ba phép phản xạ. Chương 5 bỏ các tiên đề về sự bằng nhau và nghiên cứu hình học afin, trong đó mặt phẳng trên mỗi trường là một mô hình. Chương 7 nghiên cứu mặt cầu, nơi tiên đề Playfair không đúng vì hai đường tròn lớn luôn gặp nhau. Chương 8 thêm các điểm ở vô tận vào mặt phẳng afin, và ở đó mặt phẳng Fano là mặt phẳng xạ ảnh trên $\mathbb{F}_{2}$. Chương 10 và 11 dựng các mô hình của một mặt phẳng Hilbert trong đó tổng các góc của mỗi tam giác nhỏ hơn $180$, nên tiên đề Playfair không đúng ở đó. Chương 12 nối các hình học này qua các nhóm chuyển động của chúng.
+Chương 2 tìm mọi phép đẳng cự của mặt phẳng Descartes và chỉ ra rằng mỗi phép là tích của nhiều nhất ba phép phản xạ. Chương 5 bỏ các tiên đề về sự bằng nhau và nghiên cứu hình học afin, trong đó mặt phẳng trên mỗi trường là một mô hình. Chương 7 nghiên cứu mặt cầu, nơi tiên đề Playfair không đúng vì hai đường tròn lớn luôn gặp nhau. Chương 8 thêm các điểm ở vô cực vào mặt phẳng afin, và ở đó mặt phẳng Fano là mặt phẳng xạ ảnh trên $\mathbb{F}_{2}$. Chương 10 và 11 dựng các mô hình của một mặt phẳng Hilbert trong đó tổng các góc của mỗi tam giác nhỏ hơn $180$, nên tiên đề Playfair không đúng ở đó. Chương 12 nối các hình học này qua các nhóm chuyển động của chúng.
 
 ## Sách khác
 

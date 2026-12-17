@@ -1,0 +1,9 @@
+title: Mặt phẳng xạ ảnh
+budget: 22
+concepts: [point-at-infinity, line-at-infinity, projective-space, affine-chart, projective-plane, order-of-projective-plane, finite-projective-plane, fano-plane, projective-duality, desargues-theorem, pappus-theorem, desarguesian-plane]
+figures: [g2-rpp-opening, g2-rpp-lines-through-origin, g2-rpp-fano, g2-rpp-desargues, g2-rpp-pappus, g2-rpp-moulton, g2-rpp-disc-model]
+sources: [field1987, heath1921, fano1892, hilbert1902, hessenberg1905, moulton1902, hamilton1844, wedderburn1905, mobius1865, bruck1949, lam1991, hartshorne2000, coxeter1967, stillwell2005, mathlib2026]
+source: content/G2-classical-geometry/08-projective-plane/chapter.yaml
+source_hash: "440669ba"
+translator: agent
+reviewed_by: ""
