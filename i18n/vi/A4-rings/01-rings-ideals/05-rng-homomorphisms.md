@@ -64,7 +64,7 @@ Hạt nhân không là một vành con, trừ khi $S$ là vành không. Nó ch�
 
 ::: example ex:rng-kernels (Hạt nhân)
 1. Hạt nhân của phép rút gọn $\mathbb{Z} \to \mathbb{Z}/n$ là $n\mathbb{Z}$, các bội của $n$. Ảnh là toàn bộ $\mathbb{Z}/n$.
-2. Hạt nhân của phép tính giá trị tại $2$ trên $\mathbb{R}[x]$ chứa $x - 2$, $x^2 - 4 = (x - 2)(x + 2)$ và mọi bội $(x - 2)g$. Ngược lại, nếu $f(2) = 0$, thì $x - 2$ chia hết $f$ theo định lý nhân tử. Vậy hạt nhân là tập các bội của $x - 2$. Ảnh là $\mathbb{R}$, vì các hằng số đi tới chính chúng.
+2. Hạt nhân của phép tính giá trị tại $2$ trên $\mathbb{R}[x]$ chứa $x - 2$, $x^2 - 4 = (x - 2)(x + 2)$ và mọi bội $(x - 2)g$. Ngược lại, nếu $f(2) = 0$, thì $x - 2$ chia hết $f$ theo định lý về nghiệm và nhân tử. Vậy hạt nhân là tập các bội của $x - 2$. Ảnh là $\mathbb{R}$, vì các hằng số đi tới chính chúng.
 3. Hạt nhân của phép liên hợp phức là $\{0\}$, và ảnh của nó là $\mathbb{C}$.
 4. Hạt nhân của ánh xạ $\mathbb{Z}[i] \to \mathbb{Z}/5$ trong @ex:rng-homomorphisms chứa $5$ và $2 - i$, và $(2 + i)(2 - i) = 5$. Chương 2 chỉ ra rằng hạt nhân là tập các bội của $2 - i$.
 :::
