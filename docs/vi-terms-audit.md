@@ -461,6 +461,26 @@ P3 Chapter 1 chose these words. They are not registry concepts.
 | strongly measurable | đo được mạnh |
 | finite-dimensional distributions | phân phối hữu hạn chiều |
 
+P3 Chapter 2 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| standard machine (simple, nonnegative, integrable) | quy trình chuẩn |
+| spikes, typewriter, flip | các gai, dãy máy chữ, phép lật |
+| escaped mass | khối lượng thoát đi |
+| tail mean, empirical tail mean | kỳ vọng đuôi, kỳ vọng đuôi thực nghiệm |
+| heavy tail | đuôi nặng |
+| uniformly absolutely continuous | liên tục tuyệt đối đều |
+| convergence in mean square | hội tụ theo trung bình bình phương |
+| moment of order p | mômen bậc p |
+| mutually singular | kỳ dị lẫn nhau |
+| tilted probability | xác suất đã nghiêng |
+| telescoping product | tích thu gọn |
+| biased coin | đồng xu lệch |
+| conjugate exponent | số mũ liên hợp |
+| line of support | đường thẳng tựa |
+| law of the unconscious statistician | luật của nhà thống kê vô thức, as in P1 |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

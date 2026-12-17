@@ -1,0 +1,10 @@
+# The labels of figs/P3/p3-pexp-modes.py in Vietnamese.
+'almost surely': 'hầu chắc chắn'
+'in $L^p$': 'theo $L^p$'
+'in probability': 'theo xác suất'
+'in law': 'theo phân phối'
+'back along a subsequence (typewriter)': 'ngược lại theo một dãy con (máy chữ)'
+'back if uniformly integrable (spikes)': 'ngược lại nếu khả tích đều (các gai)'
+'back if the limit is a constant (flip)': 'ngược lại nếu giới hạn là hằng số (lật)'
+'fails: spikes': 'không đúng: các gai'
+'fails: typewriter': 'không đúng: máy chữ'
