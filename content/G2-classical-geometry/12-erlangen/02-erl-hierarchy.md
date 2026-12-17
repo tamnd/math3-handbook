@@ -45,7 +45,7 @@ Left: the equilateral triangle, whose medians meet at its centre and are its axe
 Chapter 5 proved the same result with barycentric coordinates (@prop:afg-centroid). Here the proof needs no computation at all, only the symmetry of one triangle. The same method fails for the altitudes, which also meet: an affine map does not map altitudes to altitudes, so the property is not affine, and we cannot reduce it to the equilateral triangle.
 
 ::: example ex:erl-pascal-circle (Pascal from a circle)
-Pascal's theorem (@thm:pmap-pascal) speaks of six points on a conic and of the lines through them, so it is an invariant property of projective geometry. By @thm:pmap-conic-normal-form each conic is the image of each other conic under a projective transformation, which carries six points on one conic to six points on the other. So it is enough to prove Pascal's theorem for six points on one conic, for example the unit circle. On the circle we may use the tools of Euclidean geometry, such as inscribed angles, although the theorem does not speak of angles at all. This was the route of Pascal and of his readers, long before the projective group was defined.
+Pascal's theorem (@thm:pmap-pascal) speaks of six points on a conic and of the lines through them, so it is an invariant property of projective geometry. By @thm:pmap-conic-normal-form each conic is the image of each other conic under a projective transformation, which carries six points on one conic to six points on the other. So it is enough to prove Pascal's theorem for six points on one conic, for example the unit circle. On the circle we may use the tools of Euclidean geometry, such as inscribed angles, although the theorem does not speak of angles at all.
 :::
 
 ::: check chk:erl-hierarchy

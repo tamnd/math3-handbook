@@ -47,7 +47,7 @@ Show that the rotation $\operatorname{diag}(R_\theta, R_\varphi)$ of $\mathbb{R}
 :::
 
 ::: exercise exr:erl-klein-perpendicular {level=3}
-Let $L_m$ and $L_n$ be two lines of $\mathbf{H}^2$ that meet. Use @prop:hyb-two-reflections to show that they meet at a right angle exactly when the line of $\mathbb{RP}^2$ that holds the chord $\kappa(L_n)$ passes through the pole $[m]$ of the line of $\kappa(L_m)$ with respect to $C$ (@def:pmap-polar). Find the pole of the chord $u_1 = \tfrac12$, and show that it is the point where the tangents to $C$ at the ends of the chord meet.
+Let $L_m$ and $L_n$ be two lines of $\mathbf{H}^2$ that meet, and let $[m]$ be the pole of the line of $\kappa(L_m)$ with respect to $C$ (@def:pmap-polar). Use @prop:hyb-two-reflections to show that the lines meet at a right angle exactly when the line of $\mathbb{RP}^2$ that holds the chord $\kappa(L_n)$ passes through $[m]$. Find the pole of the chord $u_1 = \tfrac12$, and show that it is the point where the tangents to $C$ at the ends of the chord meet.
 :::
 
 ::: exercise exr:erl-degenerate {level=3}

@@ -2,7 +2,7 @@
 title: Klein's Erlangen program and the three reflections theorem
 ---
 
-This volume has studied several planes. The Euclidean plane of Chapter 2, the affine plane of Chapter 5, the projective plane of Chapters 8 and 9, the sphere of Chapter 7 and the hyperbolic plane of Chapter 10 each came with its own group of motions. @fig:erl-opening moves one triangle by three of these groups. The Euclidean group keeps its sides, the affine group keeps only the ratios on each side, and the projective group keeps only the lines.
+This volume has studied several planes: the Euclidean plane of Chapter 2, the affine plane of Chapter 5, the projective plane of Chapters 8 and 9, the sphere of Chapter 7 and the hyperbolic plane of Chapter 10. Each came with its own group of motions. @fig:erl-opening moves one triangle by three of these groups. The Euclidean group keeps its sides, the affine group keeps only the ratios on each side, and the projective group keeps only the lines.
 
 ::: figure fig:erl-opening {fig=g2-erl-opening width=0.9}
 One triangle $T$ and its images under three groups. Left: Euclidean motions keep the lengths and the angles. Middle: affine maps keep parallel lines and the midpoints of the sides. Right: projective maps keep lines, but a midpoint can move off the middle.
@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A3 you need group actions, orbits and stabilizers (@def:act-action, @def:act-stabilizer, @thm:act-orbit-stabilizer). From A2 you need symmetric bilinear forms and Sylvester's law (@def:form-bilinear, @def:form-nondegenerate, @thm:form-sylvester). This chapter uses most of the volume: the isometries of the plane from Chapter 2 (@thm:ipl-three-reflections), the affine group from Chapter 5 (@def:afg-affine-group), the sphere from Chapter 7 (@thm:sph-three-reflections), projective maps and the cross ratio from Chapter 9 (@def:pmap-cross-ratio), and the hyperboloid model from Chapter 10 (@thm:hyb-three-reflections). Chapter 11 is used only in remarks.
+From A3 you need group actions, orbits and stabilizers (@def:act-action, @def:act-stabilizer, @thm:act-orbit-stabilizer). From A2 you need symmetric bilinear forms and Sylvester's law (@def:form-bilinear, @def:form-nondegenerate, @thm:form-sylvester). This chapter uses most of the volume: the isometries of the plane from Chapter 2 (@thm:ipl-three-reflections), the affine group from Chapter 5 (@def:afg-affine-group) and the sphere from Chapter 7 (@thm:sph-three-reflections). It also uses projective maps and the cross ratio from Chapter 9 (@def:pmap-cross-ratio), and the hyperboloid model from Chapter 10 (@thm:hyb-three-reflections). Chapter 11 is used only in remarks.

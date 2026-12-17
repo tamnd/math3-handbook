@@ -28,7 +28,7 @@ For the signatures $(n, 0)$ and $(n - 1, 1)$ the steps of @sec:erl-three-reflect
 
 ## Klein geometries in dimension three
 
-A model geometry in the sense of Thurston is a simply connected manifold $X$ with a Lie group $G$ of diffeomorphisms that acts transitively, with compact stabilizers, maximal among such groups, and with at least one compact manifold modelled on $X$. In dimension $2$ there are three: $S^2$, $\mathrm{E}^2$ and $\mathbf{H}^2$, the three geometries of this chapter. In dimension $3$ Thurston found eight [@thurston1982]:
+A model geometry in the sense of Thurston is a simply connected manifold $X$ with a Lie group $G$ of diffeomorphisms that acts transitively, with compact stabilizers. The group $G$ must be maximal among such groups, and at least one compact manifold must be modelled on $X$. In dimension $2$ there are three: $S^2$, $\mathrm{E}^2$ and $\mathbf{H}^2$, the three geometries of this chapter. In dimension $3$ Thurston found eight [@thurston1982]:
 $$S^3, \quad \mathrm{E}^3, \quad \mathbf{H}^3, \quad S^2 \times \mathbb{R}, \quad \mathbf{H}^2 \times \mathbb{R}, \quad \mathrm{Nil}, \quad \mathrm{Sol}, \quad \widetilde{\mathrm{SL}_2(\mathbb{R})}.$$
 The first three are the constant curvature spaces, and their isometry groups are $\mathrm{O}(4)$, $\mathrm{E}(3)$ and $\mathrm{O}^+(3,1)$. The next two are products. The last three are Lie groups that act on themselves, with extra rotations. Thurston's geometrization conjecture, proved by Perelman in 2003, says that each compact $3$-manifold can be cut into pieces along spheres and tori, and that each piece carries one of the eight geometries. So Klein's list of homogeneous spaces became a tool for the topology of manifolds.
 

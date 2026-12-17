@@ -57,7 +57,7 @@ The functions $1$, $\cos \theta$, $\sin \theta$, $\cos 2\theta$ and $\sin 2\thet
 So hyperbolic geometry is the geometry of the projective plane with a fixed conic, which Cayley called the absolute. Lines are true in the Klein model, but angles are not: two chords meet at the true angle only at the centre. Chapter 11 draws the same plane in the Poincaré disc, where angles are true but lines are arcs. The map from the Klein model to the Poincaré disc is $u \mapsto u / (1 + \sqrt{1 - |u|^2})$, as @exr:erl-klein-to-poincare shows. @fig:erl-klein-disc compares the two pictures.
 
 ::: figure fig:erl-klein-disc {fig=g2-erl-klein-disc width=0.9}
-The same three lines of $\mathbf{H}^2$ through one point $P$, and a fourth line that misses them, in the Klein model (left, chords) and in the Poincaré disc of Chapter 11 (right, arcs of circles that meet the boundary at right angles). The ends on the boundary circle are the same in both.
+The same three lines of $\mathbf{H}^2$ through one point $P$, and a fourth line that misses them, in the Klein model (left) and in the Poincaré disc of Chapter 11 (right). In the disc the lines are arcs of circles that meet the boundary at right angles. The ends on the boundary circle are the same in both.
 :::
 
 ## The elliptic plane and the Euclidean plane
@@ -74,7 +74,7 @@ $$(A, B; P, Q) = \frac{(0 - i)(\tan \theta + i)}{(0 + i)(\tan \theta - i)} = -\f
 For $\theta = \pi/2$ the factors with $\infty$ drop out and the value is $(0 - i)/(0 + i) = -1 = e^{-i\pi}$. Exchanging $A$ and $B$ gives $e^{2 i \theta}$.
 :::
 
-Cayley wrote the two cases as one formula: the distance is a constant times the logarithm of a cross ratio with the absolute, with the factor $\tfrac12$ for the hyperbolic plane and $\tfrac{1}{2i}$ for the elliptic plane. The Euclidean plane fits the scheme as a limit, where the absolute moves off to infinity.
+Cayley wrote the two cases as one formula. The distance is a constant times the logarithm of a cross ratio with the absolute, with the factor $\tfrac12$ for the hyperbolic plane and $\tfrac{1}{2i}$ for the elliptic plane. The Euclidean plane fits the scheme as a limit, where the absolute moves off to infinity.
 
 ::: proposition prop:erl-euclidean-limit (The Euclidean plane as a limit)
 For $R > 0$ let $d_R(P, Q) = \tfrac{R}{2} \left| \log (A, B; P, Q) \right|$, where $A$ and $B$ are the ends of the chord $PQ$ on the circle $|u| = R$. For fixed points $P$ and $Q$ of $\mathbb{R}^2$, $d_R(P, Q) \to |PQ|$ as $R \to \infty$.
