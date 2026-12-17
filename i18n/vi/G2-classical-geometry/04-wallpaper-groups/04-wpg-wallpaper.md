@@ -34,7 +34,7 @@ Mười nhóm điểm, mỗi nhóm là nhóm của một hình hoa thị gồm c
 Các nhóm tạo từ $T$ và $G_0$ theo cách này là các nhóm đơn giản nhất. Với chúng, có một điểm được giữ cố định bởi một phần tử ứng với mỗi ma trận của $G_0$.
 
 ::: definition def:wpg-symmorphic (Nhóm symmorphic)
-Một nhóm hình nền $G$ là **symmorphic** nếu có một điểm $P$ sao cho với mỗi $A$ thuộc $G_0$, có một phần tử của $G$ với phần tuyến tính $A$ giữ cố định $P$.
+Một nhóm hình nền $G$ là một **nhóm symmorphic** nếu có một điểm $P$ sao cho với mỗi $A$ thuộc $G_0$, có một phần tử của $G$ với phần tuyến tính $A$ giữ cố định $P$.
 :::
 
 ::: proposition prop:wpg-symmorphic-split (Các nhóm symmorphic tách được)

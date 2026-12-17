@@ -2271,7 +2271,7 @@
 - id: discrete-isometry-group
   term:
     en: discrete group of isometries
-    vi: nhóm phép dời hình rời rạc
+    vi: nhóm rời rạc các phép đẳng cự
   forms:
     en: [discrete groups of isometries]
     vi: []

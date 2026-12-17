@@ -23,7 +23,7 @@ Khi học xong cuốn sách, bạn có thể:
 - đọc các định đề của Euclid và các tiên đề của Hilbert, chứng minh các định lý của hình học trung tính từ chúng, và dựng các mô hình hữu hạn của các tiên đề liên thuộc;
 - phân loại các phép đẳng cự của mặt phẳng và của không gian, và viết chúng thành tích của các phép phản xạ;
 - tìm các nhóm hữu hạn các phép quay của không gian và các nhóm đối xứng của năm khối Platon;
-- nhận ra bảy nhóm diềm và mười bảy nhóm giấy dán tường trong một hoa văn;
+- nhận ra bảy nhóm diềm và mười bảy nhóm hình nền trong một hoa văn;
 - làm việc trong không gian afin với tọa độ trọng tâm, và chứng minh các định lý Ceva, Menelaus, Carathéodory, Radon và Helly;
 - phân loại các đường cônic và các mặt bậc hai sai khác một phép đẳng cự và sai khác một ánh xạ afin, với ký số của một dạng;
 - giải các tam giác cầu, và tìm diện tích của một tam giác cầu từ các góc của nó;
@@ -55,7 +55,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Một số kết quả của nó cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phép nghịch đảo, các phép phản xạ, không gian afin, không gian xạ ảnh và nửa mặt phẳng trên. Nó chưa có tỉ số kép, các nhóm giấy dán tường hay mô hình hyperboloid, nên một số định lý của cuốn sách này chưa có chứng minh hình thức.
+Cuốn sách này không có khung nào chứa mã Lean. Một số kết quả của nó cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phép nghịch đảo, các phép phản xạ, không gian afin, không gian xạ ảnh và nửa mặt phẳng trên. Nó chưa có tỉ số kép, các nhóm hình nền hay mô hình hyperboloid, nên một số định lý của cuốn sách này chưa có chứng minh hình thức.
 
 ## Cách đọc
 

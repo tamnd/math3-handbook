@@ -1,0 +1,11 @@
+# The labels of figs/G2/g2-wpg-flowchart.py in Vietnamese.
+'rotation order n': 'cấp quay n'
+'mirror?': 'có gương?'
+'glide reflection?': 'có phép đối xứng trượt?'
+'glide axis off mirrors?': 'có trục trượt ngoài gương?'
+'mirrors in two directions?': 'gương theo hai hướng?'
+'each 2-centre on a mirror?': 'mọi tâm cấp 2 nằm trên gương?'
+'each 3-centre on a mirror?': 'mọi tâm cấp 3 nằm trên gương?'
+'each 4-centre on a mirror?': 'mọi tâm cấp 4 nằm trên gương?'
+'yes': 'có'
+'no': 'không'

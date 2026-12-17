@@ -14,7 +14,7 @@ Năm 1932, Stanisław Mazur và Stanisław Ulam chứng minh rằng mỗi phép 
 
 ## Đi tiếp từ đây
 
-Chương 3 tìm các phép đẳng cự của không gian, ở đó cần tích của nhiều nhất bốn phép phản xạ và các phép xoắn vít của @exr:ipl-chasles-motion xuất hiện. Chương 4 tìm các nhóm rời rạc các phép đẳng cự của mặt phẳng có phép tịnh tiến theo hai phương, tức là mười bảy nhóm giấy dán tường. Chương 5 bỏ điều kiện trực giao của $A$ và nghiên cứu mọi ánh xạ afin $x \mapsto Ax + b$. Chương 7 nghiên cứu các phép đẳng cự của mặt cầu, đó là các phần tử của $O(3)$. Chương 11 thêm các phép nghịch đảo qua đường tròn vào các phép phản xạ qua đường thẳng và thu được các phép biến đổi Möbius, chúng mở rộng dạng phức của @prop:ipl-complex-form. Chương 12 chứng tỏ rằng định lý ba phép phản xạ cũng đúng trong mặt phẳng hyperbolic và mặt phẳng eliptic.
+Chương 3 tìm các phép đẳng cự của không gian, ở đó cần tích của nhiều nhất bốn phép phản xạ và các phép xoắn vít của @exr:ipl-chasles-motion xuất hiện. Chương 4 tìm các nhóm rời rạc các phép đẳng cự của mặt phẳng có phép tịnh tiến theo hai phương, tức là mười bảy nhóm hình nền. Chương 5 bỏ điều kiện trực giao của $A$ và nghiên cứu mọi ánh xạ afin $x \mapsto Ax + b$. Chương 7 nghiên cứu các phép đẳng cự của mặt cầu, đó là các phần tử của $O(3)$. Chương 11 thêm các phép nghịch đảo qua đường tròn vào các phép phản xạ qua đường thẳng và thu được các phép biến đổi Möbius, chúng mở rộng dạng phức của @prop:ipl-complex-form. Chương 12 chứng tỏ rằng định lý ba phép phản xạ cũng đúng trong mặt phẳng hyperbolic và mặt phẳng eliptic.
 
 ## Sách khác
 
