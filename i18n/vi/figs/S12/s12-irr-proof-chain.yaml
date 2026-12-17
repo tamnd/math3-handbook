@@ -1,0 +1,8 @@
+# The labels of figs/S12/s12-irr-proof-chain.py in Vietnamese.
+'$\frac{p}{q} = \sqrt{2}$ in simplest form': '$\frac{p}{q} = \sqrt{2}$ tối giản'
+'$p^2 = 2q^2$ is even': '$p^2 = 2q^2$ chẵn'
+'$p$ is even: $p = 2m$': '$p$ chẵn: $p = 2m$'
+'$q^2 = 2m^2$ is even': '$q^2 = 2m^2$ chẵn'
+'$q$ is even': '$q$ chẵn'
+'$\frac{p}{q}$ is not in simplest form': '$\frac{p}{q}$ không tối giản'
+'contradiction': 'mâu thuẫn'
