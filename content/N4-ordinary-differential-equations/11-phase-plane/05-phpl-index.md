@@ -102,18 +102,18 @@ The function `Index` of the package `phase` follows the algorithm.
 n := len(pts)
 total := 0.0
 for k := 0; k < n; k++ {
-	a := f(0, pts[k][:])
-	b := f(0, pts[(k+1)%n][:])
-	if a[0] == 0 && a[1] == 0 {
-		return 0, ErrZero
-	}
-	cross := a[0]*b[1] - a[1]*b[0]
-	dot := a[0]*b[0] + a[1]*b[1]
-	turn := math.Atan2(cross, dot)
-	if math.Abs(turn) > MaxTurn {
-		return 0, ErrCoarse
-	}
-	total += turn
+    a := f(0, pts[k][:])
+    b := f(0, pts[(k+1)%n][:])
+    if a[0] == 0 && a[1] == 0 {
+        return 0, ErrZero
+    }
+    cross := a[0]*b[1] - a[1]*b[0]
+    dot := a[0]*b[0] + a[1]*b[1]
+    turn := math.Atan2(cross, dot)
+    if math.Abs(turn) > MaxTurn {
+        return 0, ErrCoarse
+    }
+    total += turn
 }
 return total / (2 * math.Pi), nil
 ```
