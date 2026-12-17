@@ -374,3 +374,21 @@ The vi text of N10, A5 and F5 chose these words. The registry does not yet have 
 | simulator | trình mô phỏng |
 
 Two of these differ from a registry term on purpose. The registry concept evaluation-map (G1) is "ánh xạ định giá", a map on a function space; the evaluation map of algebra, $f \mapsto f(\alpha)$, is "ánh xạ thế giá trị", after the A4 form "phép thế giá trị". The registry concept recursion-theorem (F1) is "định lý đệ quy"; the theorem of Kleene is "định lý đệ quy Kleene".
+
+### 5.4 Manifolds (G4)
+
+G4 Chapter 1 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| angle chart | bản đồ góc |
+| graph chart | bản đồ đồ thị |
+| Cayley chart, Cayley transform | bản đồ Cayley, phép biến đổi Cayley |
+| chart lemma | bổ đề bản đồ |
+| solid torus | xuyến đặc |
+| manifold with corners | đa tạp có góc |
+| skew-symmetric (matrix), skew part | (ma trận) phản xứng, phần phản xứng |
+| groupoid | phỏng nhóm |
+| belt trick | “mẹo thắt lưng” |
+| n-fold extended manifold (Riemann) | đa tạp mở rộng n lần |
+| instance (Lean) | thể hiện |
