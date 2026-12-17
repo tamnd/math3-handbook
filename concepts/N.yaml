@@ -5243,6 +5243,7 @@
     vi: quỹ đạo tuần hoàn
   forms:
     en: [periodic orbits, closed orbit, closed orbits]
+    vi: [quỹ đạo đóng]
   home: N4/12-poincare-bendixson/01-pbt-cycles
   prerequisites: [ode-orbit, ode-flow]
   mathlib: Function.IsPeriodicPt
@@ -5315,6 +5316,7 @@
     vi: ánh xạ Poincaré
   forms:
     en: [Poincaré maps, return map, first return map]
+    vi: [ánh xạ quay về]
   home: N4/12-poincare-bendixson/06-pbt-poincare-map
   prerequisites: [transversal-segment, periodic-orbit, floquet-multiplier]
   mathlib: none

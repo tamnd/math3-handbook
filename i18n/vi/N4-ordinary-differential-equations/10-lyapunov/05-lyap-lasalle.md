@@ -79,5 +79,5 @@ Hệ @eq:lyap-lasalle-system với $V = (x_1^2 + x_2^2 - 1)^2$ và $\dot V = -4 
 ::: check chk:lyap-lasalle
 1. Với $x_1' = x_2$, $x_2' = -x_1$ và $V = x_1^2 + x_2^2$, tìm $E$ và $M$ trong đĩa $V \le 1$. @thm:lyap-lasalle nói gì?
 2. Tìm $\omega(\boldsymbol{\xi})$ cho nghiệm của $x_1' = -x_1$, $x_2' = -2 x_2$ đi qua một điểm $\boldsymbol{\xi}$ bất kỳ.
-3. Với lò xo tắt dần $x_1' = x_2$, $x_2' = -x_1 - x_2$ và $V = x_1^2 + x_2^2$, tìm $Z$ và kiểm tra điều kiện của @cor:lyap-lasalle-asymptotic.
+3. Với lò xo có giảm chấn $x_1' = x_2$, $x_2' = -x_1 - x_2$ và $V = x_1^2 + x_2^2$, tìm $Z$ và kiểm tra điều kiện của @cor:lyap-lasalle-asymptotic.
 :::

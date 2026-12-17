@@ -30,7 +30,7 @@ Nghiệm ở lại trong $G$. Nếu không, cho $t_1$ là thời điểm đầu 
 Vậy $V(\mathbf{x}(t)) \ge a$ với mọi $t \ge 0$, và $\mathbf{x}(t)$ nằm trong tập $K = \{ \mathbf{x} \in \overline{G} \cap \overline{B}_\varepsilon : V(\mathbf{x}) \ge a \}$. Tập này compact. Theo điều kiện 3, nó không chứa điểm biên nào của $G$, nên $K \subseteq G$ và $\dot V > 0$ trên $K$. Cho $m > 0$ là giá trị nhỏ nhất của $\dot V$ trên $K$. Theo @eq:lyap-chain, $V(\mathbf{x}(t)) \ge a + mt$, dần tới $\infty$. Nhưng $V$ bị chặn trên tập compact $K$. Mâu thuẫn này chứng tỏ nghiệm rời khỏi $\overline{B}_\varepsilon$, và $\mathbf{p}$ không ổn định.
 :::
 
-Trường hợp đơn giản nhất lấy $G = \{ \mathbf{x} \in B_r : V(\mathbf{x}) > 0 \}$. Khi đó điều kiện 3 đúng do tính liên tục. Vậy $\mathbf{p}$ không ổn định khi $V(\mathbf{p}) = 0$, $V$ nhận giá trị dương tại những điểm gần $\mathbf{p}$ tùy ý, và $\dot V > 0$ trên $B_r$ trừ tại $\mathbf{p}$. Đây chính là định lý không ổn định của Lyapunov. Nó bao gồm trường hợp điểm nguồn, khi mọi trị riêng của tuyến tính hóa có phần thực dương (@exr:lyap-source).
+Trường hợp đơn giản nhất lấy $G = \{ \mathbf{x} \in B_r : V(\mathbf{x}) > 0 \}$. Khi đó điều kiện 3 đúng do tính liên tục. Vậy $\mathbf{p}$ không ổn định khi $V(\mathbf{p}) = 0$, $V$ nhận giá trị dương tại những điểm gần $\mathbf{p}$ tùy ý, và $\dot V > 0$ trên $B_r$ trừ tại $\mathbf{p}$. Đây chính là định lý không ổn định của Lyapunov. Nó bao gồm trường hợp điểm đẩy, khi mọi trị riêng của tuyến tính hóa có phần thực dương (@exr:lyap-source).
 
 ::: example ex:lyap-cubic-unstable (Các số hạng bậc ba đẩy ra ngoài)
 Xét $x_1' = -x_2 + x_1^3$, $x_2' = x_1 + x_2^3$. Với $V = x_1^2 + x_2^2$,

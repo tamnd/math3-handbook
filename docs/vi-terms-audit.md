@@ -203,3 +203,66 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - 2.14 average speed: #856 (S11). S11 keeps "tốc độ" for plain speed.
 - 2.17 closed curve: #867 (S23).
 - Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
+
+## 5. Words outside the registry
+
+Some words in the Vietnamese text are not concepts: the English does not define them in bold, so the registry has no entry for them. The translators chose a Vietnamese word for each. A later volume that uses the same English word uses the same Vietnamese word. When one of these words becomes a concept, its registry term is the word below.
+
+### 5.1 Dynamical systems (N4, Chapters 9 to 12)
+
+N4 chose these words. N10 and the other volumes on dynamical systems use them too.
+
+| English | Vietnamese |
+|---|---|
+| sink, source (of a planar flow) | điểm hút, điểm đẩy |
+| repelling focus | điểm tiêu đẩy |
+| rest point | điểm nghỉ |
+| stable subspace, unstable subspace | không gian con ổn định, không gian con không ổn định |
+| subcritical, supercritical (bifurcation) | dưới tới hạn, trên tới hạn |
+| adapted inner product | tích trong thích nghi |
+| predator, prey | vật săn mồi, con mồi |
+| host, parasite | vật chủ, ký sinh trùng |
+| coexistence equilibrium | điểm cùng tồn tại |
+| sublevel set | tập mức dưới |
+| globally asymptotically stable | ổn định tiệm cận toàn cục |
+| derivative along solutions | đạo hàm dọc theo các nghiệm |
+| invariance principle (LaSalle) | nguyên lý bất biến LaSalle |
+| Chetaev's theorem | định lý Chetaev |
+| well, double well | giếng, giếng kép |
+| strict local minimum | cực tiểu địa phương chặt |
+| strictly decreasing | giảm ngặt |
+| negative definite, negative semidefinite | xác định âm, nửa xác định âm |
+| leading minor | định thức con chính |
+| damped pendulum, inverted pendulum | con lắc tắt dần, con lắc ngược |
+| damped spring | lò xo có giảm chấn |
+| figure eight | hình số tám |
+| perturbed motion | chuyển động bị nhiễu |
+| linear quadratic regulator | bộ điều chỉnh tuyến tính bậc hai |
+| autonomous system | hệ ôtônôm |
+| saddle-node (equilibrium) | điểm yên-nút |
+| going over the top (pendulum) | quay qua đỉnh |
+| Duffing oscillator | dao động tử Duffing |
+| continuous angle, angle field | góc liên tục, trường góc |
+| secant map | ánh xạ cát tuyến |
+| complete elliptic integral of the first kind | tích phân eliptic đầy đủ loại một |
+| piecewise smooth | trơn từng khúc |
+| outward normal | pháp tuyến ngoài |
+| Poincaré-Bendixson theorem | định lý Poincaré-Bendixson |
+| Dulac's criterion, Bendixson-Dulac criterion | tiêu chuẩn Dulac, tiêu chuẩn Bendixson-Dulac |
+| half-orbit (positive, negative) | nửa quỹ đạo (dương, âm) |
+| structural stability | ổn định cấu trúc |
+| reversible system | hệ khả nghịch |
+| flow box | hộp dòng |
+| positive side, negative side (of a transversal) | phía dương, phía âm |
+| punctured neighbourhood | lân cận thủng |
+| return time | thời gian quay về |
+| semistable (cycle) | nửa ổn định (chu trình nửa ổn định) |
+| relaxation oscillation | dao động hồi phục |
+| knee (of a cubic nullcline) | chỗ gập |
+| glycolysis | đường phân |
+| chaos, horseshoe | hỗn loạn, móng ngựa |
+| forced oscillator | bộ dao động có ngoại lực |
+| triode | đèn ba cực |
+| fractional part | phần lẻ |
+
+Two synonyms of concepts are registry forms: "quỹ đạo đóng" (closed orbit) for `periodic-orbit`, and "ánh xạ quay về" (return map) for `poincare-map`. "Equilibrium" is always "điểm cân bằng" (`equilibrium-point`), and a closed curve is always "đóng", never "kín".
