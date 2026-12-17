@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N10-dynamical-systems/02-hartman-grobman/exercises.md
-source_hash: "2b8ee4f0"
+source_hash: "3ff5002e"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Lấy điểm yên ngựa $f(x, y) = (x/2, 3y) + 0.2 \, \chi(\lVert z \rVert_2) 
 :::
 
 ::: exercise exr:hgr-lean {level=2 lean=true}
-Cho $A$ là ma trận đường chéo với các phần tử $2$ và $\frac12$, dưới dạng một `Matrix (Fin 2) (Fin 2) ℝ`. Hãy chứng minh trong Lean rằng $\det A = 1$ và $\operatorname{tr} A = \frac52$, dùng `Matrix.det_fin_two` và `norm_num`. Suy ra bằng tay rằng các trị riêng của $A$ là $2$ và $\frac12$, các nghiệm của $\mu^2 - \frac52 \mu + 1$.
+Cho $A$ là ma trận đường chéo với các phần tử $2$ và $\frac12$, dưới dạng một `Matrix (Fin 2) (Fin 2) ℝ`. Hãy chứng minh trong Lean rằng $\det A = 1$ và $\operatorname{tr} A = \frac52$, dùng `Matrix.det_fin_two_of` và `norm_num`. Suy ra bằng tay rằng các trị riêng của $A$ là $2$ và $\frac12$, các nghiệm của $\mu^2 - \frac52 \mu + 1$.
 :::
 
 ::: exercise exr:hgr-hartman {level=4 source=hartman1960}

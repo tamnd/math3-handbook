@@ -1,12 +1,12 @@
 ---
 title: Tuyến tính hóa và định lý Hartman-Grobman
 source: content/N10-dynamical-systems/02-hartman-grobman/index.md
-source_hash: "6e22ab34"
+source_hash: "32270c4d"
 translator: agent
 reviewed_by: ""
 ---
 
-Hénon muốn có một ánh xạ của mặt phẳng làm được điều mà dòng của các phương trình Lorenz làm, và có thể lặp hàng triệu lần trên máy tính [@henon1976]. Ông tìm ra $H(x, y) = (1 - a x^2 + y, \, b x)$. Với $a = 1.4$ và $b = 0.3$, các quỹ đạo của nó lấp đầy một tập gấp nếp kỳ lạ, chủ đề của Chương 13. Tuy vậy, gần mỗi điểm bất động trong hai điểm bất động của nó, ánh xạ này lại hiền lành. Trong @fig:hgr-opening, các quỹ đạo của $H$ gần điểm bất động $p_+$ của nó và các quỹ đạo của đạo hàm $DH(p_+)$ đi theo cùng một kiểu, kiểu thứ nhất dọc theo các đường cong và kiểu thứ hai dọc theo các đường thẳng. Vì sao một ánh xạ phi tuyến lại sao chép phần tuyến tính của nó?
+Hénon muốn có một ánh xạ của mặt phẳng làm được điều mà dòng của các phương trình Lorenz làm, và có thể lặp hàng triệu lần trên máy tính [@henon1976]. Ông tìm ra $H(x, y) = (1 - a x^2 + y, \, b x)$. Với $a = 1.4$ và $b = 0.3$, các quỹ đạo của nó lấp đầy một tập gấp nếp kỳ lạ, chủ đề của Chương 9 và 10. Tuy vậy, gần mỗi điểm bất động trong hai điểm bất động của nó, ánh xạ này lại hiền lành. Trong @fig:hgr-opening, các quỹ đạo của $H$ gần điểm bất động $p_+$ của nó và các quỹ đạo của đạo hàm $DH(p_+)$ đi theo cùng một kiểu, kiểu thứ nhất dọc theo các đường cong và kiểu thứ hai dọc theo các đường thẳng. Vì sao một ánh xạ phi tuyến lại sao chép phần tuyến tính của nó?
 
 ::: figure fig:hgr-opening {fig=n10-hgr-opening panels=2 width=1.0}
 Ánh xạ Hénon $H(x, y) = (1 - 1.4 x^2 + y, \, 0.3 x)$ gần điểm bất động $p_+ = (0.6314, 0.1894)$ của nó, với các trị riêng $-1.9237$ và $0.1559$; cả hai hình được vẽ tương đối với $p_+$, với các trục tọa độ đi qua nó. (a) Các quỹ đạo của $H$ từ bốn điểm gần $p_+$, cùng các đường cong ổn định và không ổn định của $p_+$. (b) Các quỹ đạo của ánh xạ tuyến tính $DH(p_+)$ từ cùng bốn điểm đó, cùng các đường thẳng riêng của nó. Mỗi quỹ đạo đi vào dọc theo hướng ổn định dốc và đi ra dọc theo hướng không ổn định thoải, và các điểm của nó luân phiên giữa hai phía của đường thẳng ổn định, vì trị riêng không ổn định là âm.

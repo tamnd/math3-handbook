@@ -88,7 +88,7 @@ Take the saddle $f(x, y) = (x/2, 3y) + 0.2 \, \chi(\lVert z \rVert_2) (y^2, x^2)
 :::
 
 ::: exercise exr:hgr-lean {level=2 lean=true}
-Let $A$ be the diagonal matrix with the entries $2$ and $\frac12$, as a `Matrix (Fin 2) (Fin 2) ℝ`. Prove in Lean that $\det A = 1$ and $\operatorname{tr} A = \frac52$, using `Matrix.det_fin_two` and `norm_num`. Deduce by hand that the eigenvalues of $A$ are $2$ and $\frac12$, the roots of $\mu^2 - \frac52 \mu + 1$.
+Let $A$ be the diagonal matrix with the entries $2$ and $\frac12$, as a `Matrix (Fin 2) (Fin 2) ℝ`. Prove in Lean that $\det A = 1$ and $\operatorname{tr} A = \frac52$, using `Matrix.det_fin_two_of` and `norm_num`. Deduce by hand that the eigenvalues of $A$ are $2$ and $\frac12$, the roots of $\mu^2 - \frac52 \mu + 1$.
 :::
 
 ::: exercise exr:hgr-hartman {level=4 source=hartman1960}
