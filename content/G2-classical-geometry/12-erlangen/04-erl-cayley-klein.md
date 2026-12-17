@@ -86,7 +86,7 @@ $$-\log (A, B; P, Q) = \log \frac{q - a}{p - a} + \log \frac{b - p}{b - q} = \lo
 Here $p - a = |PA|$ and $b - q = |QB|$ lie between $R - c$ and $R + c$, since $A$ and $B$ lie on the circle of radius $R$. So $R / (p - a) \to 1$, and since $\log(1 + s) / s \to 1$ as $s \to 0$, the first term times $R/2$ tends to $\delta / 2$. The second term does the same, and the sum tends to $\delta$.
 :::
 
-The map $u \mapsto u / R$ keeps cross ratios, so the disc of radius $R$ with $d_R$ is the hyperbolic plane with all distances multiplied by $R$. Chapter 11 proves that the area of a triangle of $\mathbf{H}^2$ is its defect, so in the scaled plane a triangle has the angle sum $\pi - \text{area} / R^2$. As $R$ grows, the defects tend to $0$ and the geometry of a fixed region tends to the Euclidean one. In the same way the sphere of radius $R$ tends to the plane. So in Klein's scheme the Euclidean plane sits between the elliptic and the hyperbolic plane, as a limit of both.
+The map $u \mapsto u / R$ keeps cross ratios, so the disc of radius $R$ with $d_R$ is the hyperbolic plane with all distances multiplied by $R$. By @thm:pdh-area-defect the area of a triangle of $\mathbf{H}^2$ is its defect, so in the scaled plane a triangle has the angle sum $\pi - \text{area} / R^2$. As $R$ grows, the defects tend to $0$ and the geometry of a fixed region tends to the Euclidean one. In the same way the sphere of radius $R$ tends to the plane. So in Klein's scheme the Euclidean plane sits between the elliptic and the hyperbolic plane, as a limit of both.
 
 ::: check chk:erl-cayley-klein
 1. Find $d_K(0, (0.6, 0))$ in the Klein model.
