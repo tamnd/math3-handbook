@@ -1,7 +1,7 @@
 ---
 title: Cây khử
 source: content/C3-numerical-linear-algebra/08-sparse-direct/04-spm-etree.md
-source_hash: ""
+source_hash: "6df5c377"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,21 @@ Thuật toán của Liu tìm cây từ mẫu của $A$, theo từng hàng [@liu1
 
 Ở đây 0 có nghĩa là “không có”. Trong chương trình, các đỉnh được đếm từ 0, và $-1$ có nghĩa là không có.
 
-@@CODE@@
+```go file=examples/C3/sparse/sparse.go region=etree
+for i := 0; i < n; i++ {
+    parent[i], anc[i] = -1, -1
+    for p := A.RowPtr[i]; p < A.RowPtr[i+1]; p++ {
+        for r := A.Col[p]; r != -1 && r < i; {
+            next := anc[r]
+            anc[r] = i
+            if next == -1 {
+                parent[r] = i
+            }
+            r = next
+        }
+    }
+}
+```
 
 Thời gian là $O(\operatorname{nnz}(A) \log n)$, và trong thực tế nó gần với $\operatorname{nnz}(A)$ [@liu1990].
 
@@ -126,7 +140,46 @@ Khi đó $L_{11} \ell_{12} = a_{12}$ và $l_{kk} = \sqrt{a_{kk} - \ell_{12}^{\ma
 8. | $l_{kk} \leftarrow \sqrt{d}$
 :::
 
-@@CODE@@
+```go file=examples/C3/sparse/sparse.go region=sparse-cholesky
+for k := 0; k < n; k++ {
+    // the pattern of row k: climb the tree from each a_ik, i < k
+    mark[k] = k
+    s := []int{}
+    d := 0.0
+    for p := A.RowPtr[k]; p < A.RowPtr[k+1]; p++ {
+        i := A.Col[p]
+        if i > k {
+            continue
+        }
+        if i == k {
+            d = A.Val[p]
+            continue
+        }
+        x[i] = A.Val[p]
+        for ; mark[i] != k; i = parent[i] {
+            mark[i] = k
+            s = append(s, i)
+        }
+    }
+    sort.Ints(s) // children come before their parents
+    // solve with the rows above for row k of L
+    for _, j := range s {
+        lkj := x[j] / vals[j][0]
+        x[j] = 0
+        for q := 1; q < len(cols[j]); q++ {
+            x[cols[j][q]] -= vals[j][q] * lkj
+        }
+        d -= lkj * lkj
+        cols[j] = append(cols[j], k)
+        vals[j] = append(vals[j], lkj)
+    }
+    if d <= 0 {
+        return nil, ErrNotPositive
+    }
+    cols[k] = append(cols[k], k)
+    vals[k] = append(vals[k], math.Sqrt(d))
+}
+```
 
 Chương trình lưu $L$ theo các cột, và hàng $k$ thêm một phần tử vào cuối mỗi cột $j \in S$.
 

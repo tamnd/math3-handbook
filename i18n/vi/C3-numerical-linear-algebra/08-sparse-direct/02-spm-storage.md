@@ -1,7 +1,7 @@
 ---
 title: Lưu trữ
 source: content/C3-numerical-linear-algebra/08-sparse-direct/02-spm-storage.md
-source_hash: ""
+source_hash: "6ff9cd1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,15 @@ Tích $y = Ax$ là phép toán thường gặp nhất trên một ma trận thư
 5. | $y[i] \leftarrow s$
 :::
 
-@@CODE@@
+```go file=examples/C3/sparse/sparse.go region=csr-matvec
+for i := 0; i < A.N; i++ {
+    s := 0.0
+    for p := A.RowPtr[i]; p < A.RowPtr[i+1]; p++ {
+        s += A.Val[p] * x[A.Col[p]]
+    }
+    y[i] = s
+}
+```
 
 ::: proposition prop:spm-csr-matvec (Chi phí của phép nhân)
 @alg:spm-csr-matvec tính $y = Ax$. Nó đọc mỗi phần tử được lưu một lần và tốn $2 \operatorname{nnz}(A)$ flop. Dạng hàng thưa nén chiếm $\operatorname{nnz}(A)$ số, $\operatorname{nnz}(A)$ chỉ số cột và $n + 1$ con trỏ.

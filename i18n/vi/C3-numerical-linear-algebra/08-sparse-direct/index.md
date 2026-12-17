@@ -1,7 +1,7 @@
 ---
 title: Ma trận thưa và các phương pháp trực tiếp
 source: content/C3-numerical-linear-algebra/08-sparse-direct/index.md
-source_hash: ""
+source_hash: "82106a68"
 translator: agent
 reviewed_by: ""
 ---

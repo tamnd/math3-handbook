@@ -1,7 +1,7 @@
 ---
 title: Một ma trận gần như toàn số không
 source: content/C3-numerical-linear-algebra/08-sparse-direct/01-spm-opening.md
-source_hash: ""
+source_hash: "d9ba7ef6"
 translator: agent
 reviewed_by: ""
 ---

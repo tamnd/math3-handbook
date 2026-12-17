@@ -1,0 +1,9 @@
+# The labels of figs/C3/c3-spm-csr.py in Vietnamese.
+'$\text{row } 0$': '$\text{hàng } 0$'
+'$\text{row } 1$': '$\text{hàng } 1$'
+'$\text{row } 2$': '$\text{hàng } 2$'
+'$\text{row } 3$': '$\text{hàng } 3$'
+'$\text{row } 4$': '$\text{hàng } 4$'
+'\texttt{RowPtr}': '\texttt{RowPtr}'
+'\texttt{Col}': '\texttt{Col}'
+'\texttt{Val}': '\texttt{Val}'
