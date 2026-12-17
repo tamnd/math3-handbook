@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S21-counting-and-probability/04-pascals-triangle/solutions.md
-source_hash: "95370f18"
+source_hash: "69cadbd2"
 translator: agent
 reviewed_by: ""
 ---

@@ -59,7 +59,7 @@ Một bệnh nhân uống 100 mg một loại thuốc mỗi buổi sáng. Trong 
 :::
 
 ::: exercise exr:rcs-golden-power {level=2}
-Dùng $\phi^2 = \phi + 1$ để viết $\phi^3$, $\phi^4$ và $\phi^5$ dưới dạng $a\phi + b$ với các số nguyên $a$ và $b$. Chứng minh rằng nếu $\phi^n = F_n \phi + F_{n-1}$ thì $\phi^{n+1} = F_{n+1}\phi + F_n$. Dùng điều đó để tính $\phi^{10}$ làm tròn đến ba chữ số thập phân.
+Dùng $\phi^2 = \phi + 1$ để viết $\phi^3$, $\phi^4$ và $\phi^5$ dưới dạng $a\phi + b$ với các số tự nhiên $a$ và $b$. Chứng minh rằng nếu $\phi^n = F_n \phi + F_{n-1}$ thì $\phi^{n+1} = F_{n+1}\phi + F_n$. Dùng điều đó để tính $\phi^{10}$ làm tròn đến ba chữ số thập phân.
 :::
 
 ::: exercise exr:rcs-puzzle-two {level=2}

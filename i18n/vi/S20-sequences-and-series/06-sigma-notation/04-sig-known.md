@@ -38,7 +38,7 @@ $$ \sum_{k=1}^{25} (14 + 2k) = 25 \cdot 14 + 2 \cdot \frac{25 \cdot 26}{2} = 350
 
 Một số hạng có thể trộn lẫn các loại trong bảng. Hãy tách nó thành từng phần, và dùng một dòng của bảng cho mỗi phần.
 
-::: example ex:sig-mixed (Lũy thừa và số nguyên)
+::: example ex:sig-mixed (Lũy thừa và số tự nhiên)
 Tính $\sum_{k=1}^{10} \left(2^k + 4k\right)$. Theo @prop:sig-add, tổng này bằng
 $$ \sum_{k=1}^{10} 2^k + 4\sum_{k=1}^{10} k. $$
 Tổng thứ nhất là $2 + 4 + \dots + 1024 = 2\sum_{k=0}^{9} 2^k = 2(2^{10} - 1) = 2046$. Phần thứ hai là $4 \cdot 55 = 220$. Tổng cộng là 2266.
@@ -50,9 +50,9 @@ Tổng thứ nhất là $2 + 4 + \dots + 1024 = 2\sum_{k=0}^{9} 2^k = 2(2^{10} -
 $$ \sum_{k=1}^{n} (ck + e) = c \cdot \frac{n(n + 1)}{2} + en = \frac{c}{2} n^2 + \left(\frac{c}{2} + e\right) n. $$
 
 ::: example ex:sig-find-n (Bao nhiêu số hạng?)
-Với $n$ nào thì $\sum_{k=1}^{n} (2k + 3) = 165$? Theo các quy tắc, tổng bằng $n(n + 1) + 3n = n^2 + 4n$. Vậy $n^2 + 4n - 165 = 0$, phân tích được thành $(n - 11)(n + 15) = 0$. Chỉ có $n = 11$ là số nguyên lớn hơn hoặc bằng 1. Kiểm tra: các số hạng $5, 7, \dots, 25$ có tổng $\frac{11(5 + 25)}{2} = 165$.
+Với $n$ nào thì $\sum_{k=1}^{n} (2k + 3) = 165$? Theo các quy tắc, tổng bằng $n(n + 1) + 3n = n^2 + 4n$. Vậy $n^2 + 4n - 165 = 0$, phân tích được thành $(n - 11)(n + 15) = 0$. Chỉ có $n = 11$ là số tự nhiên lớn hơn hoặc bằng 1. Kiểm tra: các số hạng $5, 7, \dots, 25$ có tổng $\frac{11(5 + 25)}{2} = 165$.
 
-Với tổng 160, phương trình là $n^2 + 4n - 160 = 0$, với các nghiệm $-2 \pm \sqrt{164}$. Chúng không phải là số nguyên, nên không có $n$ nào cho tổng 160. Các tổng nhảy từ 140 khi $n = 10$ lên 165 khi $n = 11$.
+Với tổng 160, phương trình là $n^2 + 4n - 160 = 0$, với các nghiệm $-2 \pm \sqrt{164}$. Chúng không phải là số tự nhiên, nên không có $n$ nào cho tổng 160. Các tổng nhảy từ 140 khi $n = 10$ lên 165 khi $n = 11$.
 :::
 
 Bảng chưa có dòng nào cho $\sum k^2$ hay $\sum k^3$. Chương 9 sẽ tìm các tổng này. Khi đó các quy tắc cho ta tổng của mọi đa thức theo $k$.

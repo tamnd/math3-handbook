@@ -11,7 +11,7 @@ Chữ cái Hy Lạp viết hoa $\Sigma$, sigma, là chữ S của tiếng Hy L�
 ## Các phần của ký hiệu
 
 ::: definition def:sig-sigma (Ký hiệu tổng sigma)
-Cho $a_1, a_2, a_3, \dots$ là một dãy số, và cho $m \le n$ là các số nguyên. Ta viết
+Cho $a_1, a_2, a_3, \dots$ là một dãy số, và cho $m \le n$ là các số tự nhiên. Ta viết
 $$ \sum_{k=m}^{n} a_k = a_m + a_{m+1} + a_{m+2} + \dots + a_n. $$
 Cách viết một tổng như thế này là **ký hiệu tổng sigma**. Chữ $k$ là **chỉ số lấy tổng**. Số $m$ ở dưới ký hiệu là cận dưới, và số $n$ ở trên ký hiệu là cận trên.
 :::

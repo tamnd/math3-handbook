@@ -58,9 +58,9 @@ $$ G_{n+1} + G_n = \frac{(\phi^{n+1} + \phi^n) - (\psi^{n+1} + \psi^n)}{\sqrt5} 
 Vậy $(G_n)$ có hai số hạng đầu là 1 và 1 và tuân theo quy tắc Fibonacci. Theo @prop:rcs-two-start, $G_n = F_n$ với mọi $n$. Chương 8 viết lập luận này dưới dạng một chứng minh quy nạp.
 :::
 
-Công thức này gây bất ngờ: các căn của 5 triệt tiêu nhau, và mỗi $G_n$ là một số nguyên. Jacques Binet công bố công thức này vào năm 1843, trong một công trình về phương trình sai phân tuyến tính [@binet1843]. Abraham de Moivre đã biết nó sớm hơn, vào năm 1718 [@oconnor2015bi].
+Công thức này gây bất ngờ: các căn của 5 triệt tiêu nhau, và mỗi $G_n$ là một số tự nhiên. Jacques Binet công bố công thức này vào năm 1843, trong một công trình về phương trình sai phân tuyến tính [@binet1843]. Abraham de Moivre đã biết nó sớm hơn, vào năm 1718 [@oconnor2015bi].
 
-Vì $|\psi| < 1$, các lũy thừa $\psi^n$ nhỏ đi rất nhanh: $|\psi^n| / \sqrt5 < \frac12$ với mọi $n \ge 1$. Vậy $F_n$ là số nguyên gần $\frac{\phi^n}{\sqrt5}$ nhất. @fig:rcs-binet cho thấy chúng gần nhau đến mức nào.
+Vì $|\psi| < 1$, các lũy thừa $\psi^n$ nhỏ đi rất nhanh: $|\psi^n| / \sqrt5 < \frac12$ với mọi $n \ge 1$. Vậy $F_n$ là số tự nhiên gần $\frac{\phi^n}{\sqrt5}$ nhất. @fig:rcs-binet cho thấy chúng gần nhau đến mức nào.
 
 ::: figure fig:rcs-binet {fig=s20-rcs-binet width=0.75}
 Các số Fibonacci $F_n$ với $n = 1$ đến $10$, biểu diễn bằng các ô vuông trên trục, và các số $\frac{\phi^n}{\sqrt5}$, biểu diễn bằng các chấm, ở độ cao $\frac{\phi^n}{\sqrt5} - F_n$ phía trên hoặc phía dưới các ô vuông. Các khoảng cách này đổi dấu ở mỗi bước và nhỏ dần.
@@ -75,7 +75,7 @@ $$ \frac{F_{n+1}}{F_n} - \phi = \frac{\psi^n}{F_n}. $$
 Các lũy thừa $\psi^n$ nhỏ dần và các số $F_n$ lớn dần, nên khoảng cách tới $\phi$ nhỏ dần. Dấu của $\psi^n$ đổi ở mỗi bước. Vậy các tỉ số lần lượt ở trên và ở dưới $\phi$, như trong @fig:rcs-ratios.
 
 ::: pitfall pit:rcs-rounding (Đừng làm tròn tỉ số vàng quá sớm)
-Với $\phi \approx 1.618$, giá trị của $\phi^{30} / \sqrt5$ vào khoảng $831\,516$, và số nguyên gần nhất không phải là $F_{30}$. Việc làm tròn thay đổi $\phi$ khoảng $0.002\,\%$ độ lớn của nó. Lũy thừa $\phi^{30}$ nhân 30 thừa số $\phi$, nên sự thay đổi tăng lên khoảng $0.06\,\%$, tức là khoảng 500 ở đây. Để tìm $F_{30}$ bằng công thức, hãy dùng $\phi$ với ít nhất 8 chữ số sau dấu phẩy.
+Với $\phi \approx 1.618$, giá trị của $\phi^{30} / \sqrt5$ vào khoảng $831\,516$, và số tự nhiên gần nhất không phải là $F_{30}$. Việc làm tròn thay đổi $\phi$ khoảng $0.002\,\%$ độ lớn của nó. Lũy thừa $\phi^{30}$ nhân 30 thừa số $\phi$, nên sự thay đổi tăng lên khoảng $0.06\,\%$, tức là khoảng 500 ở đây. Để tìm $F_{30}$ bằng công thức, hãy dùng $\phi$ với ít nhất 8 chữ số sau dấu phẩy.
 :::
 
 ::: check chk:rcs-golden

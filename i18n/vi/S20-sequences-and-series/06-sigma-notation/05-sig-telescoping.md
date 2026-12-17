@@ -21,7 +21,7 @@ trong đó mỗi số hạng là hiệu của hai số hạng kề nhau của c�
 :::
 
 ::: theorem thm:sig-telescope (Một tổng thu gọn thì rút gọn được)
-Với mọi dãy số $(b_k)$ và mọi số nguyên $n \ge 1$,
+Với mọi dãy số $(b_k)$ và mọi số tự nhiên $n \ge 1$,
 $$ \sum_{k=1}^{n} \left(b_{k+1} - b_k\right) = b_{n+1} - b_1. $$
 :::
 

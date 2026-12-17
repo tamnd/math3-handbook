@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. Một xét nghiệm y khoa có độ nhạy $P(T \mid I)$ và độ đặc hiệu $P(T^{c} \mid I^{c})$. Tỉ lệ nền $P(I)$ thuộc về nhóm người mà ta xét nghiệm, không thuộc về xét nghiệm.
-2. Một bảng 10 000 người trả lời câu hỏi “một kết quả dương tính có nghĩa là gì?” bằng các số nguyên. Điền bảng theo thứ tự: tỉ lệ nền, rồi độ nhạy, rồi độ đặc hiệu. Sau đó đọc cột của các kết quả dương tính.
+2. Một bảng 10 000 người trả lời câu hỏi “một kết quả dương tính có nghĩa là gì?” bằng các số tự nhiên. Điền bảng theo thứ tự: tỉ lệ nền, rồi độ nhạy, rồi độ đặc hiệu. Sau đó đọc cột của các kết quả dương tính.
 3. Công thức Bayes: $P(A \mid B) = \dfrac{P(B \mid A) \, P(A)}{P(B \mid A) \, P(A) + P(B \mid A^{c}) \, P(A^{c})}$. Tử số là một đường đi của cây, và mẫu số là tổng của tất cả các đường đi đến $B$.
 4. Với một bệnh hiếm, phần lớn các kết quả dương tính có thể là dương tính giả, kể cả với một xét nghiệm tốt. Nhầm $P(T \mid I)$ với $P(I \mid T)$ là sai lầm quên tỉ lệ nền.
 5. Với một phân hoạch $A_1, \dots, A_k$, $P(A_j \mid B)$ là đường đi qua $A_j$ chia cho tổng của tất cả các đường đi đến $B$.

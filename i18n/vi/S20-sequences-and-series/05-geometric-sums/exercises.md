@@ -49,7 +49,7 @@ Các tổng của một dãy số là $S_n = 4^n - 1$. Tìm $a_1$, công bội v
 :::
 
 ::: exercise exr:gsm-divides {level=2}
-Chứng tỏ rằng với mọi số nguyên $n \ge 1$: (a) 6 là ước của $7^n - 1$, (b) 7 là ước của $11^n - 4^n$, (c) 6 là ước của $5^n + 1$ khi $n$ lẻ.
+Chứng tỏ rằng với mọi số tự nhiên $n \ge 1$: (a) 6 là ước của $7^n - 1$, (b) 7 là ước của $11^n - 4^n$, (c) 6 là ước của $5^n + 1$ khi $n$ lẻ.
 :::
 
 ::: exercise exr:gsm-pension {level=2}
@@ -69,7 +69,7 @@ Một chiếc điện thoại giá 900 nếu trả ngay, hoặc 40 ở cuối m�
 :::
 
 ::: exercise exr:gsm-perfect {level=3}
-Một số nguyên là số hoàn hảo khi nó bằng tổng các ước nhỏ hơn nó, như $6 = 1 + 2 + 3$. Trong Quyển IX của bộ *Cơ sở*, Euclid đã chứng minh rằng nếu $p = 2^n - 1$ là số nguyên tố thì $2^{n-1}p$ là số hoàn hảo [@heath1908, vol. 2, p. 421]. Hãy chứng minh điều này bằng @thm:gsm-sum.
+Một số tự nhiên là số hoàn hảo khi nó bằng tổng các ước nhỏ hơn nó, như $6 = 1 + 2 + 3$. Trong Quyển IX của bộ *Cơ sở*, Euclid đã chứng minh rằng nếu $p = 2^n - 1$ là số nguyên tố thì $2^{n-1}p$ là số hoàn hảo [@heath1908, vol. 2, p. 421]. Hãy chứng minh điều này bằng @thm:gsm-sum.
 :::
 
 ::: exercise exr:gsm-weighted-sum {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S20-sequences-and-series/04-geometric-sequences/solutions.md
-source_hash: "86d184a3"
+source_hash: "b5262fb4"
 translator: agent
 reviewed_by: ""
 ---

@@ -16,4 +16,4 @@ reviewed_by: ""
 8. Các tổng thu gọn cho $F_1 + \dots + F_n = F_{n+2} - 1$ và $F_1^2 + \dots + F_n^2 = F_n F_{n+1}$. Cứ ba số Fibonacci thì có một số chẵn.
 9. Đẳng thức Cassini $F_{n+1}F_{n-1} - F_n^2 = (-1)^n$ giải thích câu đố về hình vuông 64 và hình chữ nhật 65. Chương 8 chứng minh đẳng thức này.
 10. Các tỉ số $F_{n+1} / F_n$ ổn định gần tỉ số vàng $\phi = \frac{1 + \sqrt5}{2} \approx 1.618$, nghiệm dương của $x^2 = x + 1$. Chúng lần lượt ở trên và ở dưới $\phi$.
-11. Công thức Binet là $F_n = \frac{\phi^n - \psi^n}{\sqrt5}$ với $\psi = \frac{1 - \sqrt5}{2}$. Vậy $F_n$ là số nguyên gần $\frac{\phi^n}{\sqrt5}$ nhất.
+11. Công thức Binet là $F_n = \frac{\phi^n - \psi^n}{\sqrt5}$ với $\psi = \frac{1 - \sqrt5}{2}$. Vậy $F_n$ là số tự nhiên gần $\frac{\phi^n}{\sqrt5}$ nhất.

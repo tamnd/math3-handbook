@@ -11,7 +11,7 @@ Một tổng dài thường được tạo thành từ những tổng đơn gi�
 ## Hằng số và thừa số
 
 ::: proposition prop:sig-constant (Số hạng là hằng số)
-Với mọi số $c$ và mọi số nguyên $n \ge 1$,
+Với mọi số $c$ và mọi số tự nhiên $n \ge 1$,
 $$ \sum_{k=1}^{n} c = nc. $$
 :::
 
@@ -59,7 +59,7 @@ Kiểm tra bằng @thm:gau-sum: các số hạng đi từ 5 đến 62, nên tổ
 ## Tách khoảng
 
 ::: proposition prop:sig-split (Tách khoảng)
-Với các số nguyên $m \le p < n$,
+Với các số tự nhiên $m \le p < n$,
 $$ \sum_{k=m}^{n} a_k = \sum_{k=m}^{p} a_k + \sum_{k=p+1}^{n} a_k. $$
 :::
 

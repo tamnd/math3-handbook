@@ -15,7 +15,7 @@ Viết mỗi tổng bằng ký hiệu $\sum$: (a) $3 + 6 + 9 + \dots + 90$, (b) 
 :::
 
 ::: exercise exr:sig-count {level=1}
-Mỗi tổng có bao nhiêu số hạng? (a) $\sum_{k=1}^{40} a_k$, (b) $\sum_{k=0}^{40} a_k$, (c) $\sum_{k=7}^{25} a_k$, (d) $\sum_{k=m}^{2m} a_k$ với một số nguyên $m \ge 1$.
+Mỗi tổng có bao nhiêu số hạng? (a) $\sum_{k=1}^{40} a_k$, (b) $\sum_{k=0}^{40} a_k$, (c) $\sum_{k=7}^{25} a_k$, (d) $\sum_{k=m}^{2m} a_k$ với một số tự nhiên $m \ge 1$.
 :::
 
 ::: exercise exr:sig-const {level=1}

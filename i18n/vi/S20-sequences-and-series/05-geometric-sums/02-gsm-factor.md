@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Phân tích $x^n - 1$ thành nhân tử
 
 ::: proposition prop:gsm-factor (Các nhân tử của $x^n - 1$)
-Với mọi số $x$ và mọi số nguyên $n \ge 1$,
+Với mọi số $x$ và mọi số tự nhiên $n \ge 1$,
 $$ x^n - 1 = (x - 1)\left(x^{n-1} + x^{n-2} + \dots + x + 1\right). $$
 :::
 
@@ -22,7 +22,7 @@ Nhân phá ngoặc vế phải. Thừa số $x$ biến biểu thức trong ngo�
 Với $n = 2$, đây là $x^2 - 1 = (x - 1)(x + 1)$, [[difference-of-squares]] của S15. Với $n = 3$, nó là $x^3 - 1 = (x - 1)(x^2 + x + 1)$. Chứng minh này lại là chứng minh của @thm:gsm-sum, nhưng nó không có phép chia, nên nó cũng đúng với $x = 1$.
 
 ::: proposition prop:gsm-difference (Các nhân tử của $x^n - y^n$)
-Với mọi số $x$ và $y$ và mọi số nguyên $n \ge 1$,
+Với mọi số $x$ và $y$ và mọi số tự nhiên $n \ge 1$,
 $$ x^n - y^n = (x - y)\left(x^{n-1} + x^{n-2}y + \dots + xy^{n-2} + y^{n-1}\right). $$
 Trong mỗi số hạng của biểu thức trong ngoặc, tổng hai số mũ bằng $n - 1$.
 :::
@@ -33,20 +33,20 @@ $$ t^n - 1 = (t - 1)\left(t^{n-1} + \dots + t + 1\right). $$
 Nhân cả hai vế với $y^n = y \cdot y^{n-1}$. Vế trái trở thành $x^n - y^n$. Ở vế phải, $y(t - 1) = x - y$, và $y^{n-1}t^k = x^k y^{n-1-k}$ với mỗi số hạng của biểu thức trong ngoặc.
 :::
 
-Vậy $x - y$ là ước của $x^n - y^n$ mỗi khi $x$ và $y$ là các số nguyên. Chẳng hạn, $7 - 3 = 4$ là ước của $7^n - 3^n$ với mọi $n$: $7^2 - 3^2 = 40$ và $7^3 - 3^3 = 316 = 4 \cdot 79$.
+Vậy $x - y$ là ước của $x^n - y^n$ mỗi khi $x$ và $y$ là các số tự nhiên. Chẳng hạn, $7 - 3 = 4$ là ước của $7^n - 3^n$ với mọi $n$: $7^2 - 3^2 = 40$ và $7^3 - 3^3 = 316 = 4 \cdot 79$.
 
 ## Các số không phải là số nguyên tố
 
 Các số $2^n - 1$ là $1, 3, 7, 15, 31, 63, 127, \dots$, tức là các tổng $1 + 2 + \dots + 2^{n-1}$ của @prop:dbl-sum. Một số trong chúng là số nguyên tố, một số khác thì không. Quy tắc phân tích cho thấy cần tìm ở đâu.
 
 ::: proposition prop:gsm-not-prime (Khi nào $2^n - 1$ không phải là số nguyên tố)
-Cho $n = km$ với các số nguyên $k \ge 2$ và $m \ge 2$. Khi đó $2^k - 1$ là ước của $2^n - 1$, và $2^n - 1$ không phải là một [[prime-number]].
+Cho $n = km$ với các số tự nhiên $k \ge 2$ và $m \ge 2$. Khi đó $2^k - 1$ là ước của $2^n - 1$, và $2^n - 1$ không phải là một [[prime-number]].
 :::
 
 ::: proof
 Đặt $x = 2^k$ trong @prop:gsm-factor, với $m$ thay cho $n$:
 $$ 2^n - 1 = \left(2^k\right)^m - 1 = \left(2^k - 1\right)\left(2^{k(m-1)} + \dots + 2^k + 1\right). $$
-Vì $k \ge 2$, thừa số thứ nhất ít nhất bằng 3. Vì $m \ge 2$, thừa số thứ hai ít nhất bằng $2^k + 1$, nên nó cũng lớn hơn 1. Vậy $2^n - 1$ là tích của hai số nguyên lớn hơn 1.
+Vì $k \ge 2$, thừa số thứ nhất ít nhất bằng 3. Vì $m \ge 2$, thừa số thứ hai ít nhất bằng $2^k + 1$, nên nó cũng lớn hơn 1. Vậy $2^n - 1$ là tích của hai số tự nhiên lớn hơn 1.
 :::
 
 Chẳng hạn, $2^6 - 1 = 63$, và cả $2^2 - 1 = 3$ lẫn $2^3 - 1 = 7$ đều là ước của 63. Mệnh đề đảo không đúng: 11 là số nguyên tố, nhưng $2^{11} - 1 = 2047 = 23 \cdot 89$. Vậy mệnh đề cho thấy một số số không phải là số nguyên tố, nhưng nó không bao giờ cho thấy một số là số nguyên tố.

@@ -34,7 +34,7 @@ Một học sinh đếm các bộ 5 lá bài có ít nhất một lá át theo c
 
 ### $P(A \mid B)$ và $P(B \mid A)$
 
-Xác suất để một người bệnh có kết quả xét nghiệm dương tính không phải là xác suất để một người có kết quả dương tính bị bệnh. Nhiều người lớn nhầm hai xác suất này. Chương 10 dùng một bảng gồm 10 000 người, với số nguyên trong mỗi ô, trước khi dùng công thức. Hãy yêu cầu học sinh nói mỗi xác suất có điều kiện bằng lời, “trong số những người ..., tỉ lệ những người ...”, trước khi tính.
+Xác suất để một người bệnh có kết quả xét nghiệm dương tính không phải là xác suất để một người có kết quả dương tính bị bệnh. Nhiều người lớn nhầm hai xác suất này. Chương 10 dùng một bảng gồm 10 000 người, với số tự nhiên trong mỗi ô, trước khi dùng công thức. Hãy yêu cầu học sinh nói mỗi xác suất có điều kiện bằng lời, “trong số những người ..., tỉ lệ những người ...”, trước khi tính.
 
 ### Biến cố độc lập và biến cố rời nhau
 

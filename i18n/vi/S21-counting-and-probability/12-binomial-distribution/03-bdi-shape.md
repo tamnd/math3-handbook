@@ -29,9 +29,9 @@ Cột tại $k + 1$ cao hơn cột tại $k$ khi tỉ số lớn hơn 1, tức l
 ::: proposition prop:bdi-mode (Số lần thành công có khả năng nhất)
 Cho $X$ có phân phối $\operatorname{Bin}(n, p)$ với $0 < p < 1$, và cho $m = (n + 1)p$.
 
-(a) Nếu $m$ không phải là số nguyên, giá trị có khả năng nhất của $X$ là số nguyên $\lfloor m \rfloor$, số nguyên lớn nhất nhỏ hơn $m$.
+(a) Nếu $m$ không phải là số tự nhiên, giá trị có khả năng nhất của $X$ là số tự nhiên $\lfloor m \rfloor$, số tự nhiên lớn nhất nhỏ hơn $m$.
 
-(b) Nếu $m$ là số nguyên, các giá trị $m - 1$ và $m$ có khả năng như nhau, và cả hai đều là các giá trị có khả năng nhất của $X$.
+(b) Nếu $m$ là số tự nhiên, các giá trị $m - 1$ và $m$ có khả năng như nhau, và cả hai đều là các giá trị có khả năng nhất của $X$.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ Với $n = 10$ và $p = 0.7$, $m = 11 \cdot 0.7 = 7.7$. Vậy số lần ném tr
 :::
 
 ::: example ex:bdi-two-modes (Hai giá trị có khả năng nhất)
-Gieo một con xúc xắc 11 lần. Ở đây $m = 12 \cdot \frac{1}{6} = 2$, một số nguyên. Vậy 1 mặt 6 và 2 mặt 6 có khả năng như nhau:
+Gieo một con xúc xắc 11 lần. Ở đây $m = 12 \cdot \frac{1}{6} = 2$, một số tự nhiên. Vậy 1 mặt 6 và 2 mặt 6 có khả năng như nhau:
 $$ P(X = 1) = 11 \cdot \frac{5^{10}}{6^{11}}, \qquad P(X = 2) = 55 \cdot \frac{5^9}{6^{11}} = 11 \cdot \frac{5^{10}}{6^{11}}. $$
 Mỗi xác suất khoảng 0.296. Số mặt 6 trung bình là $\frac{11}{6} \approx 1.83$, nằm giữa hai số đó.
 :::

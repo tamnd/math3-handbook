@@ -62,7 +62,7 @@ Số bóng đèn hỏng có phân phối $\operatorname{Bin}(20, 0.03)$. $P(X = 
 :::
 
 ::: solution exr:bdi-seven
-Các xác suất là $\frac{1}{128}, \frac{7}{128}, \frac{21}{128}, \frac{35}{128}, \frac{35}{128}, \frac{21}{128}, \frac{7}{128}, \frac{1}{128}$ với $k = 0, \dots, 7$. Ở đây $m = 8 \cdot \frac{1}{2} = 4$ là một số nguyên, nên 3 và 4 là các giá trị có khả năng nhất, mỗi giá trị có xác suất $\frac{35}{128}$.
+Các xác suất là $\frac{1}{128}, \frac{7}{128}, \frac{21}{128}, \frac{35}{128}, \frac{35}{128}, \frac{21}{128}, \frac{7}{128}, \frac{1}{128}$ với $k = 0, \dots, 7$. Ở đây $m = 8 \cdot \frac{1}{2} = 4$ là một số tự nhiên, nên 3 và 4 là các giá trị có khả năng nhất, mỗi giá trị có xác suất $\frac{35}{128}$.
 :::
 
 ::: solution exr:bdi-np

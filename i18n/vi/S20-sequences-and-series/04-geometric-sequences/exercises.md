@@ -59,7 +59,7 @@ Các cạnh của một tam giác vuông lập thành một cấp số nhân $a$
 :::
 
 ::: exercise exr:gsq-whole-ratio {level=3}
-(a) Tìm năm số nguyên lập thành một cấp số nhân với công bội $\frac32$. (b) Chứng minh rằng nếu mọi số hạng của một cấp số nhân đều là số nguyên thì công bội của nó là một số nguyên.
+(a) Tìm năm số tự nhiên lập thành một cấp số nhân với công bội $\frac32$. (b) Chứng minh rằng nếu mọi số hạng của một cấp số nhân đều là số tự nhiên thì công bội của nó là một số tự nhiên.
 :::
 
 ::: exercise exr:gsq-primes {level=3}

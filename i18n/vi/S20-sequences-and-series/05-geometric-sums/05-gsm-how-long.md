@@ -33,7 +33,7 @@ $$ n = -\frac{\log\left(1 - \frac{iL}{P}\right)}{\log(1 + i)}. $$
 2. Theo @thm:gsm-present, $n$ khoản trả trả hết nợ khi và chỉ khi $P \cdot \frac{1 - (1 + i)^{-n}}{i} = L$. Điều này cho $(1 + i)^{-n} = 1 - \frac{iL}{P}$. Vế phải nằm giữa 0 và 1 vì $0 < iL < P$, nên nó có lôgarit. Lấy lôgarit: $-n \log(1 + i) = \log\left(1 - \frac{iL}{P}\right)$, rồi chia cho $-\log(1 + i)$.
 :::
 
-Giá trị $n$ của công thức hiếm khi là một số nguyên. Hãy làm tròn lên: khi đó khoản trả cuối cùng nhỏ hơn các khoản khác, và nó trả phần nợ còn lại.
+Giá trị $n$ của công thức hiếm khi là một số tự nhiên. Hãy làm tròn lên: khi đó khoản trả cuối cùng nhỏ hơn các khoản khác, và nó trả phần nợ còn lại.
 
 ::: example ex:gsm-card (Một khoản nợ thẻ)
 Tom nợ 3000 trên một chiếc thẻ tính lãi 1,5 % một tháng. Tiền lãi của tháng thứ nhất là $0.015 \cdot 3000 = 45$.

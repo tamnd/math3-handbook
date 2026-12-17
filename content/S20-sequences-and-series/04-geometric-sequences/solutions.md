@@ -102,5 +102,5 @@ If $p, q, s$ are such primes in a row, then $q^2 = ps$. The prime $q$ divides $p
 :::
 
 ::: hint exr:gsq-two-three-five
-If $2 = a_k$, $3 = a_l$ and $5 = a_m$, then $\frac32 = r^{l-k}$ and $\frac52 = r^{m-k}$. Raise them to suitable powers to get an equation $\left(\frac32\right)^{u} = \left(\frac52\right)^{v}$ with whole numbers $u, v \ne 0$, then compare the factors 3 and 5.
+If $2 = a_k$, $3 = a_l$ and $5 = a_m$, then $\frac32 = r^{l-k}$ and $\frac52 = r^{m-k}$. Raise them to suitable powers to get an equation $\left(\frac32\right)^{u} = \left(\frac52\right)^{v}$ with integers $u, v \ne 0$, then compare the factors 3 and 5.
 :::

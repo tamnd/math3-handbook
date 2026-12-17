@@ -35,7 +35,7 @@ Kenji xếp 200 khúc gỗ thành một đống. Hàng dưới cùng có 20 khú
 
 Các hàng tạo thành một cấp số cộng với $a_1 = 20$ và $d = -1$, nên
 $$ S_n = \frac{n\left(40 - (n - 1)\right)}{2} = \frac{n(41 - n)}{2}. $$
-Từ $S_n = 200$ ta được $n^2 - 41n + 400 = 0$, nên $(n - 16)(n - 25) = 0$. Cả hai nghiệm đều là số tự nhiên dương. Nhưng một đống gỗ 25 hàng cần $20 - 24 = -4$ khúc gỗ ở hàng trên cùng, và điều này không thể xảy ra. Vậy đống gỗ có 16 hàng, và hàng trên cùng có $20 - 15 = 5$ khúc gỗ.
+Từ $S_n = 200$ ta được $n^2 - 41n + 400 = 0$, nên $(n - 16)(n - 25) = 0$. Cả hai nghiệm đều là số nguyên dương. Nhưng một đống gỗ 25 hàng cần $20 - 24 = -4$ khúc gỗ ở hàng trên cùng, và điều này không thể xảy ra. Vậy đống gỗ có 16 hàng, và hàng trên cùng có $20 - 15 = 5$ khúc gỗ.
 :::
 
 ::: figure fig:gau-logs {fig=s20-gau-logs width=0.7}

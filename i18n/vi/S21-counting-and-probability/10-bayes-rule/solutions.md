@@ -70,7 +70,7 @@ Các đường đi đến “bị lỗi” là $0.25 \cdot 0.05 = 0.0125$, $0.35
 
 ::: solution exr:bay-rare
 $$ P(I \mid T) = \frac{0.99 \cdot 0.0001}{0.99 \cdot 0.0001 + 0.01 \cdot 0.9999} = \frac{99}{99 + 9999} = \frac{99}{10\,098} = \frac{1}{102}. $$
-Nhân cả tử và mẫu với $10^6$ để được các số nguyên.
+Nhân cả tử và mẫu với $10^6$ để được các số tự nhiên.
 :::
 
 ::: solution exr:bay-taxi

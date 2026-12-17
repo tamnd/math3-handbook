@@ -25,7 +25,7 @@ Số hạng đầu là $a$, công bội là $r$, và số hạng cuối là $ar^
 Trong S18, bạn đã chứng minh tổng $1 + m + m^2 + \dots + m^{n-1} = \frac{m^n - 1}{m - 1}$ với $m \ne 1$ (@prop:cmpd-sum). Một tổng của cấp số nhân bằng $a$ nhân với một tổng như vậy.
 
 ::: theorem thm:gsm-sum (Tổng của một cấp số nhân)
-Cho $a$ và $r$ là các số và cho $n \ge 1$ là một số nguyên. Nếu $r \ne 1$ thì
+Cho $a$ và $r$ là các số và cho $n \ge 1$ là một số tự nhiên. Nếu $r \ne 1$ thì
 $$ a + ar + \dots + ar^{n-1} = a \cdot \frac{r^n - 1}{r - 1} = a \cdot \frac{1 - r^n}{1 - r}. $$
 Nếu $r = 1$ thì tổng bằng $na$.
 :::

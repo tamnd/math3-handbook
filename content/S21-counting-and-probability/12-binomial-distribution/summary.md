@@ -17,5 +17,5 @@ title: Summary
 | --- | --- | --- |
 | $\binom{.}{.}$ | the binomial coefficient, the number of sequences with $k$ successes | @sec:bdi-formula |
 | $\operatorname{Bin}(.)$ | the binomial distribution $\operatorname{Bin}(n, p)$ | @sec:bdi-formula |
-| $\lfloor . \rfloor$ | the largest whole number at most a number | @sec:bdi-shape |
+| $\lfloor . \rfloor$ | the largest integer at most a number | @sec:bdi-shape |
 | $\operatorname{Var}(.)$ | the variance, here $np(1 - p)$ | @sec:bdi-mean |

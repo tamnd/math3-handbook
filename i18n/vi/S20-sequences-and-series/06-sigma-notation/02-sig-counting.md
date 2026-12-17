@@ -1,7 +1,7 @@
 ---
 title: "Đếm các số hạng, dịch chuyển chỉ số"
 source: content/S20-sequences-and-series/06-sigma-notation/02-sig-counting.md
-source_hash: "81e85ce3"
+source_hash: "c482513b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Trước khi cộng, hãy đếm. Một tổng có số số hạng sai cho mộ
 ## Số số hạng
 
 ::: proposition prop:sig-count (Số số hạng)
-Với các số nguyên $m \le n$, tổng $\sum_{k=m}^{n} a_k$ có $n - m + 1$ số hạng.
+Với các số tự nhiên $m \le n$, tổng $\sum_{k=m}^{n} a_k$ có $n - m + 1$ số hạng.
 :::
 
 ::: proof
@@ -71,7 +71,7 @@ Kenji viết $\sum_{k=1}^{10} k^2 = \sum_{k=0}^{9} k^2$. Bạn ấy đã dịch 
 Một tổng không thay đổi khi ta cộng các số hạng của nó theo thứ tự ngược lại. Trong ký hiệu tổng sigma, phép đảo ngược thay $k$ bằng $n + 1 - k$. Khi $k$ tăng từ 1 đến $n$, vị trí mới $n + 1 - k$ giảm từ $n$ xuống 1.
 
 ::: proposition prop:sig-reverse (Đảo ngược)
-Với mọi số nguyên $n \ge 1$,
+Với mọi số tự nhiên $n \ge 1$,
 $$ \sum_{k=1}^{n} a_k = \sum_{k=1}^{n} a_{n+1-k}. $$
 :::
 

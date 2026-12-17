@@ -44,7 +44,7 @@ With the index $k$ from 1 to 5, the term is $2k + 1$. With the new index $j = k 
 $$ \sum_{k=1}^{5} (2k + 1) = \sum_{j=0}^{4} (2j + 3). $$
 
 ::: proposition prop:sig-shift (A shift of the index)
-For every whole number $p$,
+For every integer $p$,
 $$ \sum_{k=m}^{n} a_k = \sum_{j=m-p}^{n-p} a_{j+p}. $$
 :::
 

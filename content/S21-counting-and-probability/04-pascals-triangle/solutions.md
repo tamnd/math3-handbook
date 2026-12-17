@@ -118,13 +118,13 @@ $$ 2 \cdot \frac{(n + 1) n (n - 1)}{6} + \frac{(n + 1) n}{2} = \frac{n (n + 1)}{
 :::
 
 ::: hint exr:pas-fibonacci
-In (b), let $\binom{m}{i} = 0$ when $i < 0$ or $i > m$. Check that Pascal's rule is then true for all whole numbers $i$ and all $m \ge 1$. Apply the rule to each term of $f(n)$.
+In (b), let $\binom{m}{i} = 0$ when $i < 0$ or $i > m$. Check that Pascal's rule is then true for all integers $i$ and all $m \ge 1$. Apply the rule to each term of $f(n)$.
 :::
 
 ::: solution exr:pas-fibonacci
 (a) $f(0) = 1$, $f(1) = 1$, $f(2) = 1 + 1 = 2$, $f(3) = 1 + 2 = 3$, $f(4) = 5$, $f(5) = 1 + 4 + 3 = 8$, $f(6) = 1 + 5 + 6 + 1 = 13$.
 
-(b) Let $\binom{m}{i} = 0$ when $i < 0$ or $i > m$. Then Pascal's rule $\binom{m}{i} = \binom{m - 1}{i - 1} + \binom{m - 1}{i}$ is true for all whole numbers $i$ and $m \ge 1$: for $i = 0$ it says $1 = 0 + 1$, for $i = m$ it says $1 = 1 + 0$, and for $i < 0$ or $i > m$ it says $0 = 0 + 0$. With this, $f(n)$ is the sum of $\binom{n - j}{j}$ for $j = 0, 1, \dots, n - 1$, because each added term has $j > n - j$ and is 0. Apply the rule to each term:
+(b) Let $\binom{m}{i} = 0$ when $i < 0$ or $i > m$. Then Pascal's rule $\binom{m}{i} = \binom{m - 1}{i - 1} + \binom{m - 1}{i}$ is true for all integers $i$ and $m \ge 1$: for $i = 0$ it says $1 = 0 + 1$, for $i = m$ it says $1 = 1 + 0$, and for $i < 0$ or $i > m$ it says $0 = 0 + 0$. With this, $f(n)$ is the sum of $\binom{n - j}{j}$ for $j = 0, 1, \dots, n - 1$, because each added term has $j > n - j$ and is 0. Apply the rule to each term:
 $$ f(n) = \sum_{j = 0}^{n - 1} \binom{n - 1 - j}{j} + \sum_{j = 0}^{n - 1} \binom{n - 1 - j}{j - 1}. $$
 The first sum is $f(n - 1)$. In the second sum the term $j = 0$ is 0. Put $i = j - 1$: the second sum is the sum of $\binom{n - 2 - i}{i}$ for $i = 0, \dots, n - 2$, and this is $f(n - 2)$. So $f(n) = f(n - 1) + f(n - 2)$.
 :::
