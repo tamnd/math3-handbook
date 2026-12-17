@@ -1,0 +1,12 @@
+key: sard1942
+type: article
+authors: [Arthur Sard]
+title: The measure of the critical values of differentiable maps
+journal: Bulletin of the American Mathematical Society
+volume: 48
+number: 12
+year: 1942
+pages: 883-890
+doi: 10.1090/S0002-9904-1942-07811-6
+open: true
+note: Proves that the critical values of a map of class C^k from R^m to R^n have measure zero when k is at least max(m - n + 1, 1), the theorem now named after Sard.

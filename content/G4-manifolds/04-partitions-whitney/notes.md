@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+Whitney's papers of the 1930s made the abstract manifold a subject of its own. In 1936 he defined a differentiable manifold by charts and proved that each one embeds in some $\mathbb{R}^N$, first with $N = 2n + 1$ [@whitney1936]. The proof covers the manifold by finitely many charts in the compact case and builds smooth functions that are $1$ on one set and $0$ outside another, which are the bump functions of @sec:pou-bumps. In 1944 he lowered the dimension to $2n$ by removing the double points of an immersion one at a time, the Whitney trick [@whitney1944]. A year before the paper of 1936, he had built a function of class $C^1$ on the plane that is not constant on a connected arc of its critical points [@whitney1935b]. This example shows that some smoothness is needed in Sard's theorem.
+
+The measure of the critical values was studied by A. P. Morse for functions, and by Brown in 1935, who proved that the critical values of a smooth map are nowhere dense [@brown1935]. Sard proved in 1942 that they have measure zero, under the sharp condition on the smoothness of @sec:pou-sard [@sard1942]. The proof of @thm:pou-sard is the one of Milnor's book of 1965 [@milnor1965], which also gives the degree modulo $2$ and the proof of Brouwer's theorem of @sec:pou-degree-mod-2.
+
+Brouwer proved his fixed point theorem in 1911, with the degree of a map that he defined in the same paper by simplicial approximation [@brouwer1911]. Cairns triangulated the smooth manifolds in 1935 [@cairns1935], and Whitehead proved in 1940 that a smooth manifold has a smooth triangulation that is unique up to subdivision [@whitehead1940]. Boy found his immersion of the projective plane in $\mathbb{R}^3$ in 1903, as a student of Hilbert, who had asked him to prove that no such immersion exists [@boy1903].
+
+## Where it goes
+
+Partitions of unity return in each later chapter that needs a global object built from local ones. Chapter 5 extends vector fields from a closed set and uses an exhaustion function to decide when flows are complete. Chapter 6 puts a smooth inner product on each vector bundle, and Chapter 7 builds a Riemannian metric on each manifold in the same way. Chapter 9 defines the integral of a differential form by a partition of unity subordinate to an oriented atlas, and uses it to prove Stokes's theorem. The approximation by smooth maps and smooth homotopies of @sec:pou-transversality lets Chapter 10 define de Rham cohomology as an invariant of homotopy, and the integer degree of a map. Sard's theorem gives regular values, and so the regular level sets of Chapter 3, for almost every value. In Morse theory it shows that almost every function has only nondegenerate critical points.
+
+## Other books
+
+[@lee2013, Chapter 2] treats bump functions, partitions of unity and exhaustion functions as here, and [@lee2013, Chapter 6] treats Sard's theorem, the Whitney embedding and approximation theorems and transversality. [@tu2011, Chapter 13] gives the partitions of unity with more computations. [@milnor1965] is a short book that goes from Sard's theorem to the degree modulo $2$, the integer degree and the theorem of Hopf, with few prerequisites. [@guillemin1974] makes transversality its main tool, with the intersection numbers modulo $2$ of @exr:pou-intersection-mod-2 and many exercises.
+
+Mathlib has the bump functions of @sec:pou-bumps as `SmoothBumpFunction`, and the smooth partitions of unity as `SmoothPartitionOfUnity`, with `SmoothPartitionOfUnity.exists_isSubordinate` for the existence on a manifold modelled on a finite-dimensional space [@mathlib2026]. The smooth Urysohn lemma of @prop:pou-cutoff is `exists_contMDiffMap_zero_one_of_isClosed`, the subject of @exr:pou-lean. The embedding of a compact manifold in some $\mathbb{R}^N$, as in @prop:pou-compact-embedding, is `exists_embedding_euclidean_of_compact`. For Sard's theorem, Mathlib has the step that a $C^1$ map sends a set of measure zero to a set of measure zero, `MeasureTheory.addHaar_image_eq_zero_of_differentiableOn_of_addHaar_eq_zero`, and the case of maps whose Jacobian determinant vanishes on a set, `MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`, which gives Sard's theorem when the dimensions are equal.

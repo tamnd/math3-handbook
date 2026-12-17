@@ -4195,6 +4195,14 @@ symbols:
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
     concept: rank-of-smooth-map
+  # G4 Manifolds, Chapter 4
+  - latex: '\deg_2 f'
+    meaning: the degree modulo 2 of a smooth map f between compact manifolds of the same dimension
+    concept: mod-2-degree
+    volume: G4
+  - latex: 'f \pitchfork Z'
+    meaning: the smooth map f is transverse to the submanifold Z
+    concept: transverse-maps
     volume: G4
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'
