@@ -14,7 +14,7 @@ August Ferdinand Möbius đưa ra tọa độ thuần nhất trong phép tính t
 
 ## Đi tiếp từ đây
 
-Chương 10 dựng mặt phẳng hypebolic từ một dạng có ký số $(2, 1)$. Chương 12 đặt nó vào bên trong một cônic của $\mathbb{RP}^2$ thành mô hình Klein. Ở đó các đường thẳng là các dây cung, các phép đẳng cự là các ánh xạ xạ ảnh giữ nguyên cônic, và khoảng cách là một nửa lôgarit của một tỉ số kép. Chương 11 dùng tỉ số kép của bốn số phức, chính là tỉ số kép của $\mathbf{P}^1(\mathbb{C})$. Ánh xạ xạ ảnh của bốn điểm trong @alg:pmap-four-points là phép đồng ảnh (homography) của thị giác máy tính, công cụ nắn thẳng các bức ảnh và ghép chúng thành ảnh toàn cảnh.
+Chương 10 dựng mặt phẳng hyperbolic từ một dạng có ký số $(2, 1)$. Chương 12 đặt nó vào bên trong một cônic của $\mathbb{RP}^2$ thành mô hình Klein. Ở đó các đường thẳng là các dây cung, các phép đẳng cự là các ánh xạ xạ ảnh giữ nguyên cônic, và khoảng cách là một nửa lôgarit của một tỉ số kép. Chương 11 dùng tỉ số kép của bốn số phức, chính là tỉ số kép của $\mathbf{P}^1(\mathbb{C})$. Ánh xạ xạ ảnh của bốn điểm trong @alg:pmap-four-points là phép đồng ảnh (homography) của thị giác máy tính, công cụ nắn thẳng các bức ảnh và ghép chúng thành ảnh toàn cảnh.
 
 ## Sách khác
 
