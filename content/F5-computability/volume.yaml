@@ -1,0 +1,23 @@
+code: F5
+title: Computability
+slug: computability
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [F2]
+lean_lib: F5
+chapters:
+  - 01-register-machines
+  - 02-turing-machines
+  - 03-primitive-recursion
+  - 04-partial-recursive
+  - 05-lambda-calculus
+  - 06-halting-problem
+  - 07-reductions
+  - 08-computably-enumerable
+  - 09-incompleteness
+  - 10-arithmetical-hierarchy
+  - 11-turing-degrees
+  - 12-kolmogorov-complexity
+  - 13-hilberts-tenth-problem
+  - 14-time
