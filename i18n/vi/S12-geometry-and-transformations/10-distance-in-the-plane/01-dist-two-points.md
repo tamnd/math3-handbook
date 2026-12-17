@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách giữa hai điểm
 source: content/S12-geometry-and-transformations/10-distance-in-the-plane/01-dist-two-points.md
-source_hash: ""
+source_hash: "73eede20"
 translator: agent
 reviewed_by: ""
 ---

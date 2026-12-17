@@ -1,7 +1,7 @@
 ---
 title: Trung điểm của một đoạn thẳng
 source: content/S12-geometry-and-transformations/10-distance-in-the-plane/02-dist-midpoint.md
-source_hash: ""
+source_hash: "af2da970"
 translator: agent
 reviewed_by: ""
 ---

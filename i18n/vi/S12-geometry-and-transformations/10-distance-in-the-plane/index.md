@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách trong mặt phẳng tọa độ
 source: content/S12-geometry-and-transformations/10-distance-in-the-plane/index.md
-source_hash: ""
+source_hash: "9ffeb9b7"
 translator: agent
 reviewed_by: ""
 ---

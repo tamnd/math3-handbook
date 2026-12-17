@@ -1,7 +1,7 @@
 ---
 title: Phương trình đường tròn
 source: content/S12-geometry-and-transformations/10-distance-in-the-plane/03-dist-circles.md
-source_hash: ""
+source_hash: "14acf6ec"
 translator: agent
 reviewed_by: ""
 ---

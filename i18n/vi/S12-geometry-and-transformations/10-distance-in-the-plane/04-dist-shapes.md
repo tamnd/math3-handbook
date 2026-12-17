@@ -1,7 +1,7 @@
 ---
 title: Nhận biết hình từ độ dài
 source: content/S12-geometry-and-transformations/10-distance-in-the-plane/04-dist-shapes.md
-source_hash: ""
+source_hash: "338a27e1"
 translator: agent
 reviewed_by: ""
 ---
