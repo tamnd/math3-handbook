@@ -26,6 +26,9 @@ Let $v \neq 0$. The line $\operatorname{span}(v)$ is invariant under $T$ exactly
 The line is invariant exactly when $Tv$ is in $\operatorname{span}(v)$, that is, when $Tv = \lambda v$ for a scalar $\lambda$.
 :::
 
+::: lean prop:inv-eigen-line
+:::
+
 A vector $v$ that is not an eigenvector leaves its line. Each invariant subspace that contains $v$ then contains $Tv$, then $T^2 v$, and so on. The next proposition finds the smallest such subspace.
 
 ::: proposition prop:inv-smallest-invariant (The invariant subspace of a vector)

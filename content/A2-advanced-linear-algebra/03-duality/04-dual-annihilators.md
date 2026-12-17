@@ -38,6 +38,9 @@ $$ \dim W + \dim W^0 = \dim V . $$ {#eq:dual-annihilator-dimension}
 For $\psi$ in $(V/W)^{*}$, the functional $\psi \circ q$ is zero on $W$, since $q$ is. So the map $\psi \mapsto \psi \circ q$ goes into $W^0$, and it is linear. It is one to one: if $\psi \circ q = 0$, then $\psi$ is zero on every coset $q(v)$, so $\psi = 0$. It is onto: a functional $\varphi$ that is zero on $W$ factors as $\varphi = \bar{\varphi} \circ q$ by @thm:quo-universal. In finite dimension, @thm:dual-basis and @thm:quo-dimension give $\dim W^0 = \dim (V/W)^{*} = \dim V/W = \dim V - \dim W$.
 :::
 
+::: lean thm:dual-annihilator-dimension
+:::
+
 A basis of $W^0$ is easy to write down from a suitable basis of $V$. Extend a basis $b_1, \dots, b_k$ of $W$ to a basis $b_1, \dots, b_n$ of $V$, and let $\varphi_1, \dots, \varphi_n$ be the dual basis. Then $\varphi_{k+1}, \dots, \varphi_n$ is a basis of $W^0$. A level 3 exercise asks for the proof. In @ex:dual-annihilator-line, the basis $(1, 1, 1)$, $(0, 1, 1)$, $(0, 0, 1)$ of $\mathbb{R}^3$ has the dual basis $x$, $y - x$, $z - y$, and the last two span $L^0$.
 
 ## Subspaces of V and of its dual

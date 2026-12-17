@@ -25,6 +25,9 @@ In particular $\dim V^{*} = \dim V$.
 The second formula says that $\varphi_i(v)$ is the $i$-th coordinate of $v$, which we saw above. For the first, both sides are linear maps $V \to F$, and on $b_j$ the right side gives $\sum_i \varphi(b_i) \delta_{ij} = \varphi(b_j)$. Two linear maps that agree on a basis are equal (@thm:fld-free-on-basis). So the $\varphi_i$ span $V^{*}$. They are independent: if $\sum_i a_i \varphi_i = 0$, apply both sides to $b_j$ to get $a_j = 0$.
 :::
 
+::: lean thm:dual-basis
+:::
+
 The first formula of @eq:dual-expansions says that the coordinates of a functional in the dual basis are its values on the basis. The two formulas are mirror images.
 
 ## The dual basis of F^n

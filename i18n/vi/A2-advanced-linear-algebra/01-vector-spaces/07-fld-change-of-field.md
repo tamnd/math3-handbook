@@ -1,7 +1,7 @@
 ---
 title: Đổi trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/07-fld-change-of-field.md
-source_hash: "88de095e"
+source_hash: "6d883ac0"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $$ \dim_F V = [K : F] \cdot \dim_K V . $$ {#eq:fld-tower}
 Các tích là một hệ sinh. Mỗi $v$ bằng $\sum_j c_jv_j$ với $c_j$ thuộc $K$, và mỗi $c_j$ bằng $\sum_i d_{ij}a_i$ với $d_{ij}$ thuộc $F$, nên $v = \sum_{i, j} d_{ij}(a_iv_j)$, một tổ hợp với hệ số thuộc $F$ và có giá hữu hạn.
 
 Các tích độc lập tuyến tính. Cho $\sum_{i, j} d_{ij}a_iv_j = 0$ với $d_{ij}$ thuộc $F$, có giá hữu hạn. Nhóm các số hạng theo $j$: $\sum_j \left(\sum_i d_{ij}a_i\right) v_j = 0$. Các tổng bên trong là các phần tử của $K$, và các $v_j$ độc lập tuyến tính trên $K$, nên $\sum_i d_{ij}a_i = 0$ với mỗi $j$. Các $a_i$ độc lập tuyến tính trên $F$, nên mỗi $d_{ij} = 0$. Phép đếm $|I \times J| = |I| \cdot |J|$ cho @eq:fld-tower.
+:::
+
+::: lean thm:fld-tower
 :::
 
 Lấy $V$ là một trường $L$ chứa $K$. Khi đó công thức tháp có dạng $[L : F] = [L : K] \cdot [K : F]$.

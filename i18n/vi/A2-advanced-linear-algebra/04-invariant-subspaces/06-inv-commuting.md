@@ -1,7 +1,7 @@
 ---
 title: Các toán tử giao hoán
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/06-inv-commuting.md
-source_hash: "8a511565"
+source_hash: "c1c5013f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $ST = TS$. Khi đó $\ker S$, $\operatorname{im} S$ và mỗi không gian ri
 
 ::: proof
 Nếu $Su = 0$ thì $S(Tu) = T(Su) = T0 = 0$, nên $Tu$ thuộc $\ker S$. Nếu $v = Sx$ thì $Tv = TSx = S(Tx)$ thuộc $\operatorname{im} S$. Không gian riêng của $S$ ứng với $\lambda$ là $\ker(S - \lambda I)$, và $S - \lambda I$ giao hoán với $T$. Vậy phần đầu áp dụng được cho nó.
+:::
+
+::: lean prop:inv-commuting-eigenspaces
 :::
 
 @fig:inv-commuting-eigenspaces cho thấy một ví dụ: một không gian riêng của $A$ là một mặt phẳng, được một ma trận $B$ với $AB = BA$ đưa vào chính nó.

@@ -45,6 +45,9 @@ The products span. Each $v$ is $\sum_j c_jv_j$ with $c_j$ in $K$, and each $c_j$
 The products are independent. Let $\sum_{i, j} d_{ij}a_iv_j = 0$ with $d_{ij}$ in $F$, of finite support. Group the terms by $j$: $\sum_j \left(\sum_i d_{ij}a_i\right) v_j = 0$. The inner sums are elements of $K$, and the $v_j$ are independent over $K$, so $\sum_i d_{ij}a_i = 0$ for each $j$. The $a_i$ are independent over $F$, so each $d_{ij} = 0$. The count $|I \times J| = |I| \cdot |J|$ gives @eq:fld-tower.
 :::
 
+::: lean thm:fld-tower
+:::
+
 Take $V$ to be a field $L$ that contains $K$. Then the tower law reads $[L : F] = [L : K] \cdot [K : F]$.
 
 ::: example ex:fld-tower-sqrt2-sqrt3 (A tower of degree four)

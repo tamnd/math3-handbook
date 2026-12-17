@@ -1,7 +1,7 @@
 ---
 title: Linh hóa tử
 source: content/A2-advanced-linear-algebra/03-duality/04-dual-annihilators.md
-source_hash: "c8a94e9a"
+source_hash: "83d44f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \dim W + \dim W^0 = \dim V . $$ {#eq:dual-annihilator-dimension}
 
 ::: proof
 Với $\psi$ trong $(V/W)^{*}$, phiếm hàm $\psi \circ q$ bằng không trên $W$, vì $q$ cũng vậy. Vậy ánh xạ $\psi \mapsto \psi \circ q$ đi vào $W^0$, và nó tuyến tính. Nó là đơn ánh: nếu $\psi \circ q = 0$ thì $\psi$ bằng không trên mọi lớp kề $q(v)$, nên $\psi = 0$. Nó là toàn ánh: một phiếm hàm $\varphi$ bằng không trên $W$ phân tích được thành $\varphi = \bar{\varphi} \circ q$ theo @thm:quo-universal. Trong trường hợp hữu hạn chiều, @thm:dual-basis và @thm:quo-dimension cho $\dim W^0 = \dim (V/W)^{*} = \dim V/W = \dim V - \dim W$.
+:::
+
+::: lean thm:dual-annihilator-dimension
 :::
 
 Một cơ sở của $W^0$ dễ viết ra từ một cơ sở thích hợp của $V$. Mở rộng một cơ sở $b_1, \dots, b_k$ của $W$ thành một cơ sở $b_1, \dots, b_n$ của $V$, và cho $\varphi_1, \dots, \varphi_n$ là cơ sở đối ngẫu. Khi đó $\varphi_{k+1}, \dots, \varphi_n$ là một cơ sở của $W^0$. Một bài tập mức 3 yêu cầu chứng minh điều này. Trong @ex:dual-annihilator-line, cơ sở $(1, 1, 1)$, $(0, 1, 1)$, $(0, 0, 1)$ của $\mathbb{R}^3$ có cơ sở đối ngẫu $x$, $y - x$, $z - y$, và hai phiếm hàm sau sinh ra $L^0$.

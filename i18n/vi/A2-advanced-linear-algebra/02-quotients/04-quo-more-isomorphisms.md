@@ -1,7 +1,7 @@
 ---
 title: Thêm các định lý đẳng cấu
 source: content/A2-advanced-linear-algebra/02-quotients/04-quo-more-isomorphisms.md
-source_hash: "8a32a041"
+source_hash: "31af833c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ U / (U \cap W) \cong (U + W) / W . $$ {#eq:quo-second-iso}
 
 ::: proof
 Cho $T \colon U \to (U + W)/W$ biến $u$ thành $u + W$. Nó là tuyến tính, vì nó là ánh xạ thương của $U + W$ thu hẹp lên $U$. Nó là toàn ánh: một lớp kề $(u + w) + W$ bằng $u + W$, vì $w$ thuộc $W$. Hạt nhân của nó là tập các $u$ thuộc $U$ với $u \in W$, tức là $U \cap W$. Bây giờ áp dụng @thm:quo-first-isomorphism.
+:::
+
+::: lean thm:quo-second-isomorphism
 :::
 
 Định lý nói rằng thêm $W$ vào $U$ thì thêm được đúng bằng phần mà $U$ có bên ngoài $W$. Trong trường hợp hữu hạn chiều, @thm:quo-dimension biến @eq:quo-second-iso thành

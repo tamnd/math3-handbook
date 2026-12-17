@@ -12,6 +12,9 @@ Let $ST = TS$. Then $\ker S$, $\operatorname{im} S$ and each eigenspace of $S$ a
 If $Su = 0$, then $S(Tu) = T(Su) = T0 = 0$, so $Tu$ is in $\ker S$. If $v = Sx$, then $Tv = TSx = S(Tx)$ is in $\operatorname{im} S$. The eigenspace of $S$ for $\lambda$ is $\ker(S - \lambda I)$, and $S - \lambda I$ commutes with $T$. So the first part applies to it.
 :::
 
+::: lean prop:inv-commuting-eigenspaces
+:::
+
 @fig:inv-commuting-eigenspaces shows an example: an eigenspace of $A$ that is a plane, carried into itself by a matrix $B$ with $AB = BA$.
 
 ::: figure fig:inv-commuting-eigenspaces {fig=a2-inv-commuting-eigenspaces width=0.6}

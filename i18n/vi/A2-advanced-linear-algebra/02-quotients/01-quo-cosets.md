@@ -1,7 +1,7 @@
 ---
 title: Lớp kề
 source: content/A2-advanced-linear-algebra/02-quotients/01-quo-cosets.md
-source_hash: "14c5b8b8"
+source_hash: "0558e956"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Với $u$ và $v$ thuộc $V$, các điều sau là tương đương: (1) $u + W
 
 ::: proof
 Nếu (1) đúng, thì $u = u + 0$ thuộc $u + W = v + W$, đó là (2). Nếu (2) đúng, thì $u = v + w$ với một $w$ nào đó thuộc $W$, và $u - v = w$, đó là (3). Nếu (3) đúng, thì $u + W$ là lớp của $u$ đối với quan hệ $\sim$, $v + W$ là lớp của $v$, và $u \sim v$; vậy hai lớp bằng nhau (@thm:equivalence-partition). Các lớp của một quan hệ tương đương thì bằng nhau hoặc rời nhau, và mỗi $v$ nằm trong lớp $v + W$ của chính nó.
+:::
+
+::: lean prop:quo-coset-equal
 :::
 
 Vậy một lớp kề có nhiều tên gọi. Mỗi vectơ của lớp kề là một [đại diện]{.idx} của nó, và $v + W = v' + W$ khi và chỉ khi $v - v'$ thuộc $W$. Trong @fig:quo-cosets-planes, các vectơ $v$ và $v'$ sai khác nhau một vectơ của mặt phẳng $z = 0$, nên chúng gọi tên cùng một mặt phẳng.

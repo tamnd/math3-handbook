@@ -18,6 +18,9 @@ If $\varphi \neq 0$, then $V / \ker \varphi \cong F$, as @sec:dual-functionals s
 Let $\varphi$ and $\psi$ be nonzero with the same kernel $H$, and pick $v$ with $\varphi(v) \neq 0$. Then $v \notin H$, and $V = H + Fv$ since $H$ has codimension 1. The functional $\psi - \frac{\psi(v)}{\varphi(v)} \varphi$ is zero on $H$ and on $v$, so it is zero. Here $\psi(v) \neq 0$, because $v \notin \ker \psi$.
 :::
 
+::: lean prop:dual-hyperplane
+:::
+
 Now take $m$ functionals $\varphi_1, \dots, \varphi_m$ on a space $V$ of dimension $n$. The solution set of the homogeneous system
 $$ \varphi_1(v) = 0, \quad \dots, \quad \varphi_m(v) = 0 $$
 is the intersection of the kernels, the common zero set $Z(U)$ of the span $U$ of the $\varphi_i$. By the proof of @prop:dual-annihilator-match, its dimension is $n - \dim U$. In words: each equation that is independent of the earlier ones cuts the dimension by 1. Equations that are combinations of earlier ones cut nothing. This is rank-nullity again, seen from the side of the equations.

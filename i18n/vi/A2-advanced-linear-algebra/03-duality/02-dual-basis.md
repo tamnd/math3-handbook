@@ -1,7 +1,7 @@
 ---
 title: Cơ sở đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "6fc59e02"
+source_hash: "651a058f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Nói riêng, $\dim V^{*} = \dim V$.
 
 ::: proof
 Công thức thứ hai nói rằng $\varphi_i(v)$ là tọa độ thứ $i$ của $v$, điều ta đã thấy ở trên. Với công thức thứ nhất, cả hai vế là các ánh xạ tuyến tính $V \to F$, và trên $b_j$ vế phải cho $\sum_i \varphi(b_i) \delta_{ij} = \varphi(b_j)$. Hai ánh xạ tuyến tính trùng nhau trên một cơ sở thì bằng nhau (@thm:fld-free-on-basis). Vậy các $\varphi_i$ sinh ra $V^{*}$. Chúng độc lập: nếu $\sum_i a_i \varphi_i = 0$, áp dụng hai vế vào $b_j$ để được $a_j = 0$.
+:::
+
+::: lean thm:dual-basis
 :::
 
 Công thức thứ nhất của @eq:dual-expansions nói rằng tọa độ của một phiếm hàm trong cơ sở đối ngẫu là các giá trị của nó trên cơ sở. Hai công thức là ảnh gương của nhau.

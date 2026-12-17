@@ -20,6 +20,9 @@ Suppose first that $n$ is not a prime, so $n = ab$ with $1 < a, b < n$. Then $a$
 Suppose now that $n = p$ is a prime, and let $a$ be one of $1, \dots, p - 1$. The only positive divisors of $p$ are 1 and $p$, and $p$ does not divide $a$, so $\gcd(a, p) = 1$. Bézout's identity (@thm:bezout) gives integers $s$ and $t$ with $sa + tp = 1$. Modulo $p$ this says $sa = 1$, so the remainder of $s$ is an inverse of $a$.
 :::
 
+::: lean thm:fld-fp-field
+:::
+
 For a prime $p$ we write $\mathbb{F}_p$ for the field $\mathbb{Z}/p\mathbb{Z}$. @fig:fld-f5-tables shows the two tables of $\mathbb{F}_5$. Each row of the addition table holds each element once, since $x \mapsto a + x$ has the inverse $x \mapsto x - a$. The same holds for the rows $a \neq 0$ of the multiplication table, and this is the existence of inverses in another form: the 1 appears once in each such row.
 
 ::: figure fig:fld-f5-tables {fig=a2-fld-f5-tables width=0.9}

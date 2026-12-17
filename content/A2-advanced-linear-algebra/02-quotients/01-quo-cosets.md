@@ -27,6 +27,9 @@ For $u$ and $v$ in $V$ the following are equivalent: (1) $u + W = v + W$; (2) $u
 If (1) holds, then $u = u + 0$ lies in $u + W = v + W$, which is (2). If (2) holds, then $u = v + w$ for some $w$ in $W$, and $u - v = w$, which is (3). If (3) holds, then $u + W$ is the class of $u$ for the relation $\sim$, $v + W$ is the class of $v$, and $u \sim v$; so the classes are equal (@thm:equivalence-partition). Classes of an equivalence relation are equal or disjoint, and each $v$ lies in its own class $v + W$.
 :::
 
+::: lean prop:quo-coset-equal
+:::
+
 So a coset has many names. Each vector of the coset is a [representative]{.idx} of it, and $v + W = v' + W$ exactly when $v - v'$ is in $W$. In @fig:quo-cosets-planes the vectors $v$ and $v'$ differ by a vector of the plane $z = 0$, so they name the same plane.
 
 ::: example ex:quo-solution-set (The solution set of a system)

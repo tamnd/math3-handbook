@@ -1,7 +1,7 @@
 ---
 title: Hạng không cần tọa độ
 source: content/A2-advanced-linear-algebra/03-duality/06-dual-rank.md
-source_hash: "d5868345"
+source_hash: "906ff12a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \operatorname{im} T' = (\ker T)^0 \qquad \text{và} \qquad \operatorname{rank
 Theo @prop:dual-map-kernel, $\ker T' = (\operatorname{im} T)^0$. Theo định lý hạng và số khuyết cho $T'$ và @thm:dual-annihilator-dimension cho $\operatorname{im} T$ bên trong $W$,
 $$ \operatorname{rank} T' = \dim W^{*} - \dim (\operatorname{im} T)^0 = \dim W - (\dim W - \operatorname{rank} T) = \operatorname{rank} T . $$
 Về ảnh: nếu $\psi$ nằm trong $W^{*}$ và $v$ nằm trong $\ker T$ thì $T'(\psi)(v) = \psi(Tv) = 0$. Vậy $\operatorname{im} T' \subseteq (\ker T)^0$. Theo định lý hạng và số khuyết cho $T$ và @eq:dual-annihilator-dimension, $\dim (\ker T)^0 = \dim V - \dim \ker T = \operatorname{rank} T$. Số này bằng $\operatorname{rank} T'$, nên hai không gian con bằng nhau.
+:::
+
+::: lean thm:dual-map-rank
 :::
 
 Bây giờ áp dụng điều này cho một ma trận. Cho $A$ là một ma trận cỡ $m \times n$ trên trường $F$, và cho $T \colon F^n \to F^m$ là $Tx = Ax$. Hạng của $T$ là số chiều của không gian cột của $A$. Theo @thm:dual-map-matrix, ma trận của $T'$ trong các cơ sở chính tắc đối ngẫu là $A^{\mathsf T}$, nên hạng của $T'$ là số chiều của không gian cột của $A^{\mathsf T}$, tức là không gian hàng của $A$.

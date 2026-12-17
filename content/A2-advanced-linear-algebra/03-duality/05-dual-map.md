@@ -40,6 +40,9 @@ $$ T'(\psi_i)(b_j) = \psi_i(T b_j) = \psi_i \Big( \sum_k a_{kj} c_k \Big) = a_{i
 By @eq:dual-expansions, a functional is the sum of its values on the basis times the dual basis, so $T'(\psi_i) = \sum_j a_{ij} \varphi_j$. The column of the matrix of $T'$ that belongs to $\psi_i$ holds the coordinates $a_{i1}, \dots, a_{in}$, which form row $i$ of $A$. So the matrix of $T'$ is $A^{\mathsf T}$.
 :::
 
+::: lean thm:dual-map-matrix
+:::
+
 So the [[transpose]] of A1 is not a formal trick. It is the matrix of a map that runs in the opposite direction, between the dual spaces. The rule $(AB)^{\mathsf T} = B^{\mathsf T} A^{\mathsf T}$ of A1 then has a reason, which the next proposition gives.
 
 ::: proposition prop:dual-map-rules (Rules for dual maps)

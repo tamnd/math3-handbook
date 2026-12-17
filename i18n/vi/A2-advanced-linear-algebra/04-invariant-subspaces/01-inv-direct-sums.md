@@ -1,7 +1,7 @@
 ---
 title: Tổng trực tiếp của nhiều không gian con
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/01-inv-direct-sums.md
-source_hash: "c1170890"
+source_hash: "80ad76d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Khi mỗi $V_j$ hữu hạn chiều, chúng còn tương đương với:
 2 suy ra 5: danh sách nối sinh ra $S$, vì mỗi $v_j$ là một tổ hợp của $\mathcal{B}_j$. Lấy một tổ hợp của danh sách nối bằng $0$, và cho $w_j$ là phần của nó gồm các vectơ của $\mathcal{B}_j$. Khi đó $w_1 + \dots + w_k = 0$ với $w_j$ thuộc $V_j$, nên mỗi $w_j = 0$ theo 2. Danh sách $\mathcal{B}_j$ độc lập, nên các hệ số của $w_j$ bằng $0$. 5 suy ra 2: nếu $v_1 + \dots + v_k = 0$, viết mỗi $v_j$ trong cơ sở $\mathcal{B}_j$. Đây là một tổ hợp của danh sách nối bằng $0$, nên mọi hệ số của nó bằng $0$, và mỗi $v_j = 0$.
 
 5 và 4: danh sách nối sinh ra $S$ và có $\dim V_1 + \dots + \dim V_k$ vectơ. Một danh sách sinh ra $S$ là một cơ sở đúng khi độ dài của nó là $\dim S$ (A1, @thm:basis-exists và @cor:n-vectors-basis). Vậy 5 đúng đúng khi 4 đúng.
+:::
+
+::: lean thm:inv-direct-sum-many
 :::
 
 ::: example ex:inv-three-lines-direct (Ba đường thẳng trong không gian)

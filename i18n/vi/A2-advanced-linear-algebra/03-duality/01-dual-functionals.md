@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm tuyến tính
 source: content/A2-advanced-linear-algebra/03-duality/01-dual-functionals.md
-source_hash: "5318c81b"
+source_hash: "8398b3b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $V$ là một không gian vectơ trên trường $F$. Bản thân trường 
 
 ::: definition def:dual-functional (Phiếm hàm tuyến tính)
 Một **phiếm hàm tuyến tính** trên $V$ là một ánh xạ tuyến tính $\varphi \colon V \to F$.
+:::
+
+::: lean def:dual-functional
 :::
 
 ::: definition def:dual-space (Không gian đối ngẫu)

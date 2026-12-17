@@ -18,6 +18,9 @@ Each $c_j$ is a combination of finitely many $b_i$. Let $I_j$ be the finite set 
 So $I$ is the union of the finite sets $I_j$ for $j$ in $J$. Number the elements of each $I_j$ as $1, 2, \dots$. For each $i$ in $I$ choose one $j$ with $i$ in $I_j$, and let $m$ be the number of $i$ in $I_j$. The map $i \mapsto (j, m)$ from $I$ to $J \times \mathbb{N}$ is one to one, so the cardinality of $I$ is at most that of $J \times \mathbb{N}$. For an infinite set $J$, the set $J \times \mathbb{N}$ has the same cardinality as $J$. For a countable $J$ this is @prop:card-product-countable of F1. For larger sets it is a theorem of set theory that again uses the axiom of choice, and we take it from there. So $|I| \le |J|$. By symmetry $|J| \le |I|$, and the Schröder-Bernstein theorem (@thm:schroeder-bernstein) gives $|I| = |J|$.
 :::
 
+::: lean thm:fld-dimension-invariant
+:::
+
 The common cardinality is the dimension $\dim V$ of $V$, as in @def:dimension. A space is **infinite-dimensional** when its bases are infinite. Then $\dim V$ is an infinite cardinal: $F[x]$ has countable dimension, the cardinality of $\mathbb{N}$, and by @prop:fld-sequences-no-countable-basis the space $\mathbb{Q}^{\mathbb{N}}$ does not. Most of this volume works in finite dimension, and there the dimension is a number $n$ and $V$ is a copy of $F^n$.
 
 The dimension depends on the field. As a space over $\mathbb{C}$, $\mathbb{C}$ has the basis $1$, so its dimension is 1. As a space over $\mathbb{R}$, it has the basis $1$, $i$ and dimension 2. When the field matters we write it as a subscript:

@@ -32,6 +32,9 @@ The cosets $1 + (p), x + (p), \dots, x^{d-1} + (p)$ form a basis of $F[x]/(p)$. 
 The coset $a + (p)$ equals $r + (p)$, where $r$ is the remainder of $a$, so the cosets of $1, x, \dots, x^{d-1}$ span. If $\sum_{i<d} c_i x^i$ lies in $(p)$, it is a multiple of $p$ of degree less than $d$, so it is 0 and all $c_i$ are 0.
 :::
 
+::: lean prop:quo-polys-mod-p
+:::
+
 The remainder is the normal form of $a$ modulo $(p)$: it plays the part of @alg:quo-normal-form. The Go code removes the top term of $a$ with a multiple of $p$ until the degree is less than $d$. The coefficients are stored from the constant term up, and `inv` is the inverse of the leading coefficient of $p$.
 
 ```go file=examples/A2/quotient/quotient.go region=polyrem

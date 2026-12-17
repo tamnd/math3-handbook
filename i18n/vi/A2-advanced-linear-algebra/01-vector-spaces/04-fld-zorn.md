@@ -1,7 +1,7 @@
 ---
 title: Mọi không gian đều có cơ sở
 source: content/A2-advanced-linear-algebra/01-vector-spaces/04-fld-zorn.md
-source_hash: "a39e8e54"
+source_hash: "f86f35c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Một xích các tập độc lập tuyến tính $S_1 \subseteq S_2 \subseteq S
 
 ::: theorem thm:fld-zorn (Bổ đề Zorn)
 Cho $P$ là một tập sắp thứ tự bộ phận khác rỗng trong đó mọi xích đều có một cận trên trong $P$. Khi đó $P$ có một phần tử tối đại.
+:::
+
+::: lean thm:fld-zorn
 :::
 
 Ta không chứng minh **bổ đề Zorn**. Nó tương đương với tiên đề chọn, được phát biểu ở F1, Mục 10.8 (@rem:card-axiom-of-choice), và ta nhận nó như một tiên đề, như phần lớn toán học vẫn làm. Với $P$ hữu hạn, bổ đề là dễ: bắt đầu từ đâu cũng được và đi lên chừng nào còn đi được. Với $P$ vô hạn, việc leo lên có thể kéo dài mãi, và dù vậy bổ đề vẫn nói rằng có một phần tử không nằm dưới phần tử nào khác. Nó không cho cách nào để tìm phần tử đó.

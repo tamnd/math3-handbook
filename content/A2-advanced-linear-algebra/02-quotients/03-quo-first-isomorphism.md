@@ -14,6 +14,9 @@ Let $W$ be a subspace of $V$, and let $T \colon V \to U$ be a linear map with $W
 Set $\bar{T}(v + W) = T(v)$. This does not depend on the representative: if $v + W = v' + W$, then $v - v'$ lies in $W$, so $T(v) - T(v') = T(v - v') = 0$. This is the argument of @prop:well-defined-quotient-map. The map $\bar{T}$ is linear, since $\bar{T}((u + W) + (v + W)) = \bar{T}((u + v) + W) = T(u + v) = T(u) + T(v)$, and in the same way for multiples. It is the only such map, because $\bar{T} \circ q = T$ fixes its value on every coset $q(v)$, and $q$ is onto.
 :::
 
+::: lean thm:quo-universal
+:::
+
 We say that $T$ [factors through]{.idx} $V/W$: the map $T$ is the quotient map $q$ followed by $\bar{T}$. The condition $W \subseteq \ker T$ cannot be dropped. If $T(w) \neq 0$ for some $w$ in $W$, then $0 + W = w + W$ would need the two values $T(0) = 0$ and $T(w)$.
 
 Every linear map out of $V/W$ arises in this way. If $S \colon V/W \to U$ is linear, then $T = S \circ q$ is linear and zero on $W$, and $\bar{T} = S$. So the linear maps $V/W \to U$ match the linear maps $V \to U$ that vanish on $W$.

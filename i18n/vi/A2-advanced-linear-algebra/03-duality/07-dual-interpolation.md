@@ -1,7 +1,7 @@
 ---
 title: Siêu phẳng và nội suy
 source: content/A2-advanced-linear-algebra/03-duality/07-dual-interpolation.md
-source_hash: "05107657"
+source_hash: "921996d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $H$ là một không gian con của $V$. Khi đó $H$ là hạt nhân của 
 Nếu $\varphi \neq 0$ thì $V / \ker \varphi \cong F$, như @sec:dual-functionals đã chỉ ra, nên $\ker \varphi$ có đối chiều 1. Ngược lại, nếu $V/H$ có số chiều 1, chọn một đẳng cấu $\lambda \colon V/H \to F$. Với ánh xạ thương $q \colon V \to V/H$, phiếm hàm $\varphi = \lambda \circ q$ khác không và có hạt nhân $H$.
 
 Cho $\varphi$ và $\psi$ khác không có cùng hạt nhân $H$, và chọn $v$ với $\varphi(v) \neq 0$. Khi đó $v \notin H$, và $V = H + Fv$ vì $H$ có đối chiều 1. Phiếm hàm $\psi - \frac{\psi(v)}{\varphi(v)} \varphi$ bằng không trên $H$ và tại $v$, nên nó bằng không. Ở đây $\psi(v) \neq 0$, vì $v \notin \ker \psi$.
+:::
+
+::: lean prop:dual-hyperplane
 :::
 
 Bây giờ lấy $m$ phiếm hàm $\varphi_1, \dots, \varphi_m$ trên một không gian $V$ có số chiều $n$. Tập nghiệm của hệ thuần nhất

@@ -12,6 +12,9 @@ Let $V$ be a vector space over a field $F$. The field $F$ is a vector space over
 A **linear functional** on $V$ is a linear map $\varphi \colon V \to F$.
 :::
 
+::: lean def:dual-functional
+:::
+
 ::: definition def:dual-space (Dual space)
 The **dual space** of $V$ is the space $V^{*} = \operatorname{Hom}(V, F)$ of the linear functionals on $V$.
 :::

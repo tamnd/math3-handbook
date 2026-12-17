@@ -22,6 +22,9 @@ A chain of independent sets $S_1 \subseteq S_2 \subseteq S_3 \subseteq \cdots$ i
 Let $P$ be a nonempty partially ordered set in which every chain has an upper bound in $P$. Then $P$ has a maximal element.
 :::
 
+::: lean thm:fld-zorn
+:::
+
 We do not prove **Zorn's lemma**. It is equivalent to the axiom of choice, which F1, Section 10.8 states (@rem:card-axiom-of-choice), and we take it as an axiom, as most of mathematics does. For a finite $P$ the lemma is easy: start anywhere and go up while you can. For an infinite $P$ the climb can go on forever, and the lemma says that some element is not below any other all the same. It gives no method to find it.
 
 ## Every space has a basis

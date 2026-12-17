@@ -17,6 +17,9 @@ $$ \operatorname{rank} T' = \dim W^{*} - \dim (\operatorname{im} T)^0 = \dim W -
 For the image: if $\psi$ is in $W^{*}$ and $v$ is in $\ker T$, then $T'(\psi)(v) = \psi(Tv) = 0$. So $\operatorname{im} T' \subseteq (\ker T)^0$. By rank-nullity for $T$ and @eq:dual-annihilator-dimension, $\dim (\ker T)^0 = \dim V - \dim \ker T = \operatorname{rank} T$. This equals $\operatorname{rank} T'$, so the two subspaces are equal.
 :::
 
+::: lean thm:dual-map-rank
+:::
+
 Now apply this to a matrix. Let $A$ be an $m \times n$ matrix over a field $F$, and let $T \colon F^n \to F^m$ be $Tx = Ax$. The rank of $T$ is the dimension of the column space of $A$. By @thm:dual-map-matrix the matrix of $T'$ in the dual standard bases is $A^{\mathsf T}$, so the rank of $T'$ is the dimension of the column space of $A^{\mathsf T}$, which is the row space of $A$.
 
 ::: corollary cor:dual-row-rank (Row rank equals column rank)

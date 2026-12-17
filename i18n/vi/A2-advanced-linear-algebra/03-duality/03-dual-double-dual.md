@@ -1,7 +1,7 @@
 ---
 title: Không gian song đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/03-dual-double-dual.md
-source_hash: "1d130c90"
+source_hash: "23f4e523"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Nếu $V$ hữu hạn chiều, ánh xạ lấy giá trị $E \colon V \to V^{**}
 
 ::: proof
 Áp dụng @thm:dual-basis hai lần, $\dim V^{**} = \dim V^{*} = \dim V$. Theo @prop:dual-evaluation-injective, $E$ là đơn ánh, nên hạt nhân của nó là 0. Theo định lý hạng và số khuyết, ảnh của nó có số chiều $\dim V$, nên $E$ là toàn ánh.
+:::
+
+::: lean thm:dual-double-dual
 :::
 
 ## Không cần cơ sở

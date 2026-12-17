@@ -1,7 +1,7 @@
 ---
 title: Ma trận tam giác khối
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/04-inv-block-triangular.md
-source_hash: "de112ca0"
+source_hash: "b2274840"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \det \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} = \det A \, \det D . $$
 Quy nạp theo $m$. Gọi ma trận khối là $M$, và khai triển $\det M$ theo cột đầu tiên (A1, @prop:cofactor-expansion). Chỉ $m$ phần tử đầu $a_{11}, \dots, a_{m1}$ của cột này có thể khác không. Nếu ta bỏ hàng $i \leq m$ và cột $1$ của $M$, ta được ma trận khối với $A_{i1}$ ở vị trí của $A$, trong đó $A_{i1}$ là $A$ bỏ đi hàng $i$ và cột $1$. Với $m = 1$ đây là $D$, nên $\det M = a_{11} \det D$. Với $m > 1$, giả thiết quy nạp cho $\det D \det A_{i1}$ với mỗi $i$, và
 $$ \det M = \sum_{i=1}^{m} (-1)^{i+1} a_{i1} \det A_{i1} \det D = \det A \, \det D . $$
 Chứng minh chỉ dùng tổng và tích của các phần tử, nên bổ đề cũng đúng khi các phần tử là đa thức theo $x$.
+:::
+
+::: lean lem:inv-block-det
 :::
 
 ::: corollary cor:inv-charpoly-factors (Đa thức đặc trưng phân tích thành tích)

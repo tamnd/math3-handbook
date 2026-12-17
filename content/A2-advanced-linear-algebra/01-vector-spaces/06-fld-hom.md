@@ -26,6 +26,9 @@ Let $(v_i)_{i \in I}$ be a basis of $V$, and let $(w_i)_{i \in I}$ be any family
 Each $v$ in $V$ is $\sum c_i v_i$ for exactly one family $(c_i)$ of finite support. Define $Tv = \sum c_i w_i$, a finite sum. The coordinates of $u + v$ are the sums of the coordinates of $u$ and $v$, and those of $cv$ are $c$ times those of $v$, so $T$ is linear. It sends $v_i$, whose coordinates are 1 at $i$ and 0 elsewhere, to $w_i$. If $S$ is linear with $Sv_i = w_i$ for all $i$, then $Sv = \sum c_i Sv_i = \sum c_i w_i = Tv$ by linearity, so $S = T$.
 :::
 
+::: lean thm:fld-free-on-basis
+:::
+
 In other words, the map $T \mapsto (Tv_i)_{i \in I}$ is an isomorphism from $\operatorname{Hom}(V, W)$ to the space $W^I$ of all families in $W$ indexed by $I$. The families need not have finite support. This is the source of an asymmetry that Chapter 3 meets: a basis of $V$ gives a basis of $\operatorname{Hom}(V, F)$ only when $V$ is finite-dimensional.
 
 ::: example ex:fld-hom-polynomials (Linear maps on the polynomials)

@@ -34,6 +34,9 @@ If $V$ is finite-dimensional, the evaluation map $E \colon V \to V^{**}$ is an i
 By @thm:dual-basis twice, $\dim V^{**} = \dim V^{*} = \dim V$. By @prop:dual-evaluation-injective, $E$ is one to one, so its kernel is 0. By rank-nullity, its image has dimension $\dim V$, so $E$ is onto.
 :::
 
+::: lean thm:dual-double-dual
+:::
+
 ## No basis needed
 
 The theorem says more than $V \cong V^{**}$. Any two spaces of the same finite dimension are isomorphic, and $V \cong V^{*}$ holds as well, by $b_i \mapsto \varphi_i$. The point is that $E$ is defined without a basis, while the map $V \to V^{*}$ is not. @fig:dual-double-dual shows the three spaces and the three maps.

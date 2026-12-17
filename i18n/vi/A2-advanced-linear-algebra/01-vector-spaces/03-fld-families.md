@@ -1,7 +1,7 @@
 ---
 title: Họ, tính độc lập tuyến tính và cơ sở
 source: content/A2-advanced-linear-algebra/01-vector-spaces/03-fld-families.md
-source_hash: "b3166345"
+source_hash: "fbefa307"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Cho $F$ là một trường đếm được, như $\mathbb{Q}$ hay $\mathbb{F}_p
 
 ::: proof
 Giả sử $(v_k)_{k \in \mathbb{N}}$ sinh ra $F^{\mathbb{N}}$; một họ hữu hạn là trường hợp chỉ có hữu hạn $v_k$ khác không. Với mỗi $n$, các tổ hợp $c_0v_0 + \dots + c_nv_n$ là ảnh của $F^{n + 1}$, một tập đếm được theo @prop:card-product-countable. Bao tuyến tính là hợp theo $n$ của các tập đếm được này, nên nó đếm được, cũng theo @prop:card-countable-union. Nhưng $F^{\mathbb{N}}$ không đếm được: nó chứa các dãy gồm các số 0 và 1, mà tập các dãy này không đếm được theo lập luận đường chéo của Cantor (@thm:cantor-diagonal). Vậy các $v_k$ không sinh ra cả không gian.
+:::
+
+::: lean prop:fld-sequences-no-countable-basis
 :::
 
 Kết quả này đúng trên mọi trường. Chứng minh tổng quát, của Erdős và Kaplansky, chỉ ra rằng số chiều của $F^{\mathbb{N}}$ bằng chính lực lượng của $F^{\mathbb{N}}$. Chương 3 gặp lại không gian này, như là không gian đối ngẫu của $F[x]$, và khoảng cách giữa $F[x]$ và $F^{\mathbb{N}}$ chính là khoảng cách giữa một không gian và không gian đối ngẫu của nó.

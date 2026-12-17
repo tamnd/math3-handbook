@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/05-dual-map.md
-source_hash: "d24fa3d4"
+source_hash: "e9d5d1d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Cho $T \colon V \to W$ là tuyến tính, cho $b_1, \dots, b_n$ là một cơ s�
 Ma trận $A = (a_{ij})$ được định nghĩa bởi $T b_j = \sum_i a_{ij} c_i$. Áp dụng $T'(\psi_i)$ vào $b_j$:
 $$ T'(\psi_i)(b_j) = \psi_i(T b_j) = \psi_i \Big( \sum_k a_{kj} c_k \Big) = a_{ij} . $$
 Theo @eq:dual-expansions, một phiếm hàm là tổng các giá trị của nó trên cơ sở nhân với cơ sở đối ngẫu, nên $T'(\psi_i) = \sum_j a_{ij} \varphi_j$. Cột của ma trận của $T'$ ứng với $\psi_i$ chứa các tọa độ $a_{i1}, \dots, a_{in}$, là hàng $i$ của $A$. Vậy ma trận của $T'$ là $A^{\mathsf T}$.
+:::
+
+::: lean thm:dual-map-matrix
 :::
 
 Vậy [[transpose|phép chuyển vị]] của A1 không phải là một mẹo hình thức. Nó là ma trận của một ánh xạ chạy theo chiều ngược lại, giữa các không gian đối ngẫu. Khi đó quy tắc $(AB)^{\mathsf T} = B^{\mathsf T} A^{\mathsf T}$ của A1 có một lý do, mà mệnh đề tiếp theo đưa ra.

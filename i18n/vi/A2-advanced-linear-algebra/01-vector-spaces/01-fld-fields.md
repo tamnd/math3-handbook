@@ -1,7 +1,7 @@
 ---
 title: Trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/01-fld-fields.md
-source_hash: "1b8a94c8"
+source_hash: "84c083c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Tập $\mathbb{Z}/n\mathbb{Z}$ là một trường khi và chỉ khi $n$ là s�
 Trước hết giả sử $n$ không phải là số nguyên tố, tức là $n = ab$ với $1 < a, b < n$. Khi đó $a$ và $b$ là các phần tử khác không của $\mathbb{Z}/n\mathbb{Z}$, và $ab = 0$. Nếu $a$ có nghịch đảo $c$ thì $b = (ca)b = c(ab) = c \cdot 0 = 0$, điều này sai. Vậy $a$ không có nghịch đảo, và $\mathbb{Z}/n\mathbb{Z}$ không phải là một trường.
 
 Bây giờ giả sử $n = p$ là số nguyên tố, và lấy $a$ là một trong các số $1, \dots, p - 1$. Các ước dương của $p$ chỉ có 1 và $p$, và $p$ không chia hết $a$, nên $\gcd(a, p) = 1$. Đẳng thức Bézout (@thm:bezout) cho các số nguyên $s$ và $t$ với $sa + tp = 1$. Theo modulo $p$, điều này nói rằng $sa = 1$, nên số dư của $s$ là một nghịch đảo của $a$.
+:::
+
+::: lean thm:fld-fp-field
 :::
 
 Với một số nguyên tố $p$, ta viết $\mathbb{F}_p$ cho trường $\mathbb{Z}/p\mathbb{Z}$. @fig:fld-f5-tables cho thấy hai bảng của $\mathbb{F}_5$. Mỗi hàng của bảng cộng chứa mỗi phần tử đúng một lần, vì $x \mapsto a + x$ có ánh xạ ngược $x \mapsto x - a$. Điều đó cũng đúng với các hàng $a \neq 0$ của bảng nhân, và đây chính là sự tồn tại nghịch đảo dưới một hình thức khác: số 1 xuất hiện đúng một lần trong mỗi hàng như vậy.

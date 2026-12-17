@@ -1,7 +1,7 @@
 ---
 title: Không gian thương
 source: content/A2-advanced-linear-algebra/02-quotients/02-quo-quotient-space.md
-source_hash: "cac2a2c3"
+source_hash: "5057041c"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$ \dim V/W = \dim V - \dim W . $$ {#eq:quo-dimension}
 
 ::: proof
 Phép mở rộng tồn tại theo @thm:fld-basis-exists. Các lớp kề sinh ra không gian: mỗi $v$ là $\sum a_j w_j + \sum b_k v_k$, và $q$ tuyến tính và bằng không trên mỗi $w_j$, nên $v + W = \sum b_k (v_k + W)$. Chúng độc lập: nếu $\sum b_k (v_k + W) = 0$, thì $\sum b_k v_k$ thuộc $W$, nên nó bằng một tổng $\sum a_j w_j$ nào đó. Khi đó $\sum b_k v_k - \sum a_j w_j = 0$ là một tổ hợp của cơ sở của $V$, và mọi $b_k$ bằng 0. Các $k$ khác nhau cho các lớp kề khác nhau, vì $v_k - v_l$ không thuộc $W$ khi $k \neq l$.
+:::
+
+::: lean thm:quo-dimension
 :::
 
 Với một mặt phẳng $W$ trong $\mathbb{R}^3$, hãy mở rộng một cơ sở $w_1$, $w_2$ của $W$ bằng một vectơ $v_1$ nằm ngoài mặt phẳng. Khi đó $\mathbb{R}^3/W$ là một đường thẳng với cơ sở $v_1 + W$, và mỗi mặt phẳng song song là $t v_1 + W$ với đúng một $t$.

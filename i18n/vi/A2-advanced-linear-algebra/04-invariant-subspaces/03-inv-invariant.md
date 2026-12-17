@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "562d995d"
+source_hash: "001e00dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $v \neq 0$. Đường thẳng $\operatorname{span}(v)$ bất biến dưới 
 
 ::: proof
 Đường thẳng là bất biến đúng khi $Tv$ thuộc $\operatorname{span}(v)$, tức là khi $Tv = \lambda v$ với một vô hướng $\lambda$.
+:::
+
+::: lean prop:inv-eigen-line
 :::
 
 Một vectơ $v$ không phải là vectơ riêng thì rời khỏi đường thẳng của nó. Khi đó mỗi không gian con bất biến chứa $v$ cũng chứa $Tv$, rồi $T^2 v$, và cứ thế. Mệnh đề tiếp theo tìm không gian con nhỏ nhất như vậy.

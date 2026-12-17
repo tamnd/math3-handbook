@@ -16,6 +16,9 @@ Let $V$ be finite-dimensional. Each subspace $U$ of $V$ has a complement, and ea
 Take a basis $u_1, \dots, u_m$ of $U$. It is linearly independent in $V$, so it extends to a basis $u_1, \dots, u_m, w_1, \dots, w_{n-m}$ of $V$ (A1, @thm:basis-exists). Let $W = \operatorname{span}(w_1, \dots, w_{n-m})$. The joined bases of $U$ and $W$ are a basis of $V$, so $V = U \oplus W$ by test 5 of @thm:inv-direct-sum-many. For any complement $W$, test 4 gives $\dim U + \dim W = \dim V$.
 :::
 
+::: lean thm:inv-complement-exists
+:::
+
 The theorem also holds when $V$ has infinite dimension. The proof is the same, with the basis of $U$ extended to a basis of $V$ by the method of Chapter 1.
 
 A subspace has many complements. In $\mathbb{R}^2$, each line through $0$ other than $U$ is a complement of the line $U$, and @fig:inv-many-complements shows three of them. The part of a vector in $U$ changes when the complement changes. So "the part of $v$ in $U$" has no meaning until we say which complement we use.

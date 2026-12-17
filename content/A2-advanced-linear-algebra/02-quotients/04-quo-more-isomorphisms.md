@@ -15,6 +15,9 @@ $$ U / (U \cap W) \cong (U + W) / W . $$ {#eq:quo-second-iso}
 Let $T \colon U \to (U + W)/W$ send $u$ to $u + W$. It is linear, since it is the quotient map of $U + W$ restricted to $U$. It is onto: a coset $(u + w) + W$ equals $u + W$, since $w$ lies in $W$. Its kernel is the set of $u$ in $U$ with $u \in W$, that is, $U \cap W$. Now apply @thm:quo-first-isomorphism.
 :::
 
+::: lean thm:quo-second-isomorphism
+:::
+
 The theorem says that adding $W$ to $U$ adds as much as $U$ has outside $W$. In finite dimension, @thm:quo-dimension turns @eq:quo-second-iso into
 $$ \dim U - \dim (U \cap W) = \dim (U + W) - \dim W , $$
 which is the dimension formula for sums of A1 (@thm:dimension-of-sum). @fig:quo-diamond draws the four spaces with the two quotients that the theorem matches.

@@ -1,7 +1,7 @@
 ---
 title: Số chiều
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "040b2bdd"
+source_hash: "dd3155f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $(b_i)_{i \in I}$ và $(c_j)_{j \in J}$ là hai cơ sở của $V$. Nếu m�
 Mỗi $c_j$ là một tổ hợp của hữu hạn $b_i$. Gọi $I_j$ là tập hữu hạn các chỉ số $i$ xuất hiện trong tổ hợp đó. Ta khẳng định rằng hợp của các tập $I_j$ là toàn bộ $I$. Giả sử $i_0$ là một chỉ số nằm ngoài hợp này. Mỗi $c_j$ nằm trong bao tuyến tính của các $b_i$ với $i \neq i_0$. Bao tuyến tính của mọi $c_j$, tức là $V$, cũng vậy, và do đó $b_{i_0}$ cũng vậy. Khi đó $b_{i_0}$ là một tổ hợp của các vectơ khác của cơ sở, mâu thuẫn với tính độc lập tuyến tính.
 
 Vậy $I$ là hợp của các tập hữu hạn $I_j$ với $j$ thuộc $J$. Đánh số các phần tử của mỗi $I_j$ là $1, 2, \dots$. Với mỗi $i$ thuộc $I$, chọn một $j$ sao cho $i$ thuộc $I_j$, và gọi $m$ là số thứ tự của $i$ trong $I_j$. Ánh xạ $i \mapsto (j, m)$ từ $I$ vào $J \times \mathbb{N}$ là đơn ánh, nên lực lượng của $I$ không vượt quá lực lượng của $J \times \mathbb{N}$. Với một tập vô hạn $J$, tập $J \times \mathbb{N}$ có cùng lực lượng với $J$. Với $J$ đếm được, đây là @prop:card-product-countable của F1. Với các tập lớn hơn, đây là một định lý của lý thuyết tập hợp mà chứng minh cũng dùng tiên đề chọn, và ta lấy nó từ đó. Vậy $|I| \le |J|$. Do tính đối xứng, $|J| \le |I|$, và định lý Schröder-Bernstein (@thm:schroeder-bernstein) cho $|I| = |J|$.
+:::
+
+::: lean thm:fld-dimension-invariant
 :::
 
 Lực lượng chung đó là số chiều $\dim V$ của $V$, như trong @def:dimension. Một không gian là **vô hạn chiều** khi các cơ sở của nó là vô hạn. Khi đó $\dim V$ là một bản số vô hạn: $F[x]$ có số chiều đếm được, bằng lực lượng của $\mathbb{N}$, còn theo @prop:fld-sequences-no-countable-basis không gian $\mathbb{Q}^{\mathbb{N}}$ thì không. Phần lớn tập sách này làm việc trong trường hợp hữu hạn chiều, và ở đó số chiều là một số $n$ và $V$ là một bản sao của $F^n$.

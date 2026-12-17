@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp
 source: content/A2-advanced-linear-algebra/02-quotients/06-quo-exact-sequences.md
-source_hash: "afa1f0ef"
+source_hash: "db34a0aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$ là khớp. Khi đó có
 
 ::: proof
 Chọn một cơ sở $(w_k)$ của $W$ (@thm:fld-basis-exists). Vì $g$ là toàn ánh, chọn $v_k$ với $g(v_k) = w_k$, và cho $s$ là ánh xạ tuyến tính với $s(w_k) = v_k$ (@thm:fld-free-on-basis). Khi đó $g \circ s$ trùng với $\mathrm{id}_W$ trên một cơ sở, nên hai ánh xạ này bằng nhau. Mỗi $v$ là $(v - s(g(v))) + s(g(v))$, và số hạng thứ nhất thuộc $\ker g = f(U)$, nên $V = f(U) + s(W)$. Nếu $v$ thuộc cả hai, thì $v = s(w)$ và $0 = g(v) = w$, nên $v = 0$, và tổng là trực tiếp (@def:direct-sum-two).
+:::
+
+::: lean prop:quo-split
 :::
 
 Ánh xạ $s$ là một [lát cắt]{.idx}. Nó không duy nhất: mỗi cách chọn các $v_k$ cho một lát cắt, và các phần bù $s(W)$ của $f(U)$ xuất hiện theo cách này là tất cả các phần bù của $f(U)$. Đây là sự lựa chọn mà không gian thương tránh được.

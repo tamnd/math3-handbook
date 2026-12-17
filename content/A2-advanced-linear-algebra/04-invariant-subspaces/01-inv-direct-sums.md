@@ -33,6 +33,9 @@ When each $V_j$ is finite-dimensional, they are also equivalent to:
 5 and 4: the joined list spans $S$ and has $\dim V_1 + \dots + \dim V_k$ vectors. A spanning list of $S$ is a basis exactly when its length is $\dim S$ (A1, @thm:basis-exists and @cor:n-vectors-basis). So 5 holds exactly when 4 holds.
 :::
 
+::: lean thm:inv-direct-sum-many
+:::
+
 ::: example ex:inv-three-lines-direct (Three lines in space)
 Let $V_1$, $V_2$ and $V_3$ be the lines of $\mathbb{R}^3$ through $(1, 0, 0)$, $(1, 1, 0)$ and $(1, 1, 1)$. The three vectors are the columns of an upper triangular matrix with determinant $1$, so they are a basis. By test 5, $\mathbb{R}^3 = V_1 \oplus V_2 \oplus V_3$. To split $v = (2, 3, 5)$, solve $a(1, 0, 0) + b(1, 1, 0) + c(1, 1, 1) = v$ from the bottom up: $c = 5$, $b = -2$ and $a = -1$. The parts are $(-1, 0, 0)$, $(-2, -2, 0)$ and $(5, 5, 5)$.
 :::

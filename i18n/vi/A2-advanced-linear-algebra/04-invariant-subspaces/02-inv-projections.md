@@ -1,7 +1,7 @@
 ---
 title: Phần bù và phép chiếu
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "09b51b21"
+source_hash: "44b05d6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $V$ hữu hạn chiều. Mỗi không gian con $U$ của $V$ có một phầ
 
 ::: proof
 Lấy một cơ sở $u_1, \dots, u_m$ của $U$. Nó độc lập tuyến tính trong $V$, nên nó mở rộng được thành một cơ sở $u_1, \dots, u_m, w_1, \dots, w_{n-m}$ của $V$ (A1, @thm:basis-exists). Đặt $W = \operatorname{span}(w_1, \dots, w_{n-m})$. Các cơ sở của $U$ và $W$ nối lại là một cơ sở của $V$, nên $V = U \oplus W$ theo phép thử 5 của @thm:inv-direct-sum-many. Với mọi phần bù $W$, phép thử 4 cho $\dim U + \dim W = \dim V$.
+:::
+
+::: lean thm:inv-complement-exists
 :::
 
 Định lý cũng đúng khi $V$ vô hạn chiều. Chứng minh vẫn như vậy, với cơ sở của $U$ được mở rộng thành một cơ sở của $V$ theo phương pháp của Chương 1.

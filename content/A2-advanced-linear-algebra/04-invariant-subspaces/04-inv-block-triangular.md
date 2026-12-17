@@ -56,6 +56,9 @@ $$ \det M = \sum_{i=1}^{m} (-1)^{i+1} a_{i1} \det A_{i1} \det D = \det A \, \det
 The proof uses only sums and products of entries, so the lemma also holds when the entries are polynomials in $x$.
 :::
 
+::: lean lem:inv-block-det
+:::
+
 ::: corollary cor:inv-charpoly-factors (The characteristic polynomial factors)
 If $U$ is invariant under $T$, then the characteristic polynomial of $T$ is the product of the characteristic polynomials of $T|_U$ and of $T/U$.
 :::

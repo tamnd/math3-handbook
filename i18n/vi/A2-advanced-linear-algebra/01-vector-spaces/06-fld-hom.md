@@ -1,7 +1,7 @@
 ---
 title: Không gian các ánh xạ tuyến tính
 source: content/A2-advanced-linear-algebra/01-vector-spaces/06-fld-hom.md
-source_hash: "bb130e1c"
+source_hash: "2ceea256"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $(v_i)_{i \in I}$ là một cơ sở của $V$, và cho $(w_i)_{i \in I}$ l�
 
 ::: proof
 Mỗi $v$ thuộc $V$ bằng $\sum c_i v_i$ với đúng một họ $(c_i)$ có giá hữu hạn. Định nghĩa $Tv = \sum c_i w_i$, một tổng hữu hạn. Các tọa độ của $u + v$ là tổng các tọa độ của $u$ và $v$, và các tọa độ của $cv$ bằng $c$ nhân các tọa độ của $v$, nên $T$ tuyến tính. Nó gửi $v_i$, có tọa độ bằng 1 tại $i$ và bằng 0 ở mọi chỗ khác, thành $w_i$. Nếu $S$ tuyến tính với $Sv_i = w_i$ với mọi $i$ thì $Sv = \sum c_i Sv_i = \sum c_i w_i = Tv$ do tính tuyến tính, nên $S = T$.
+:::
+
+::: lean thm:fld-free-on-basis
 :::
 
 Nói cách khác, ánh xạ $T \mapsto (Tv_i)_{i \in I}$ là một đẳng cấu từ $\operatorname{Hom}(V, W)$ lên không gian $W^I$ gồm mọi họ trong $W$ được đánh chỉ số bởi $I$. Các họ này không cần có giá hữu hạn. Đây là nguồn gốc của một sự bất đối xứng mà Chương 3 gặp phải: một cơ sở của $V$ cho một cơ sở của $\operatorname{Hom}(V, F)$ chỉ khi $V$ hữu hạn chiều.

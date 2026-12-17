@@ -47,6 +47,9 @@ $$ \dim V/W = \dim V - \dim W . $$ {#eq:quo-dimension}
 The extension exists by @thm:fld-basis-exists. The cosets span: each $v$ is $\sum a_j w_j + \sum b_k v_k$, and $q$ is linear and zero on each $w_j$, so $v + W = \sum b_k (v_k + W)$. They are independent: if $\sum b_k (v_k + W) = 0$, then $\sum b_k v_k$ lies in $W$, so it equals some $\sum a_j w_j$. Then $\sum b_k v_k - \sum a_j w_j = 0$ is a combination of the basis of $V$, and all $b_k$ are 0. Different $k$ give different cosets, since $v_k - v_l$ is not in $W$ for $k \neq l$.
 :::
 
+::: lean thm:quo-dimension
+:::
+
 For a plane $W$ in $\mathbb{R}^3$, extend a basis $w_1$, $w_2$ of $W$ by one vector $v_1$ off the plane. Then $\mathbb{R}^3/W$ is a line with the basis $v_1 + W$, and each parallel plane is $t v_1 + W$ for exactly one $t$.
 
 ## Computing in F^n / W

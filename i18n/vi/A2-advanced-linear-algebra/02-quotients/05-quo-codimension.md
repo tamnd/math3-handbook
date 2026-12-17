@@ -1,7 +1,7 @@
 ---
 title: Đối chiều
 source: content/A2-advanced-linear-algebra/02-quotients/05-quo-codimension.md
-source_hash: "7067bbc9"
+source_hash: "faa026f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các lớp kề $1 + (p), x + (p), \dots, x^{d-1} + (p)$ tạo thành một cơ 
 
 ::: proof
 Lớp kề $a + (p)$ bằng $r + (p)$, trong đó $r$ là số dư của $a$, nên các lớp kề của $1, x, \dots, x^{d-1}$ sinh ra không gian. Nếu $\sum_{i<d} c_i x^i$ thuộc $(p)$, thì nó là một bội của $p$ có bậc nhỏ hơn $d$, nên nó bằng 0 và mọi $c_i$ bằng 0.
+:::
+
+::: lean prop:quo-polys-mod-p
 :::
 
 Số dư là dạng chuẩn của $a$ modulo $(p)$: nó đóng vai trò của @alg:quo-normal-form. Đoạn mã Go loại bỏ số hạng bậc cao nhất của $a$ bằng một bội của $p$ cho đến khi bậc nhỏ hơn $d$. Các hệ số được lưu từ hệ số tự do trở lên, và `inv` là nghịch đảo của hệ số cao nhất của $p$.

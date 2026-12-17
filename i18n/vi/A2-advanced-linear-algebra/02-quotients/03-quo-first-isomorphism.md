@@ -1,7 +1,7 @@
 ---
 title: Định lý đẳng cấu thứ nhất
 source: content/A2-advanced-linear-algebra/02-quotients/03-quo-first-isomorphism.md
-source_hash: "0aded96a"
+source_hash: "3786061b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $W$ là một không gian con của $V$, và cho $T \colon V \to U$ là mộ
 
 ::: proof
 Đặt $\bar{T}(v + W) = T(v)$. Giá trị này không phụ thuộc vào đại diện: nếu $v + W = v' + W$, thì $v - v'$ thuộc $W$, nên $T(v) - T(v') = T(v - v') = 0$. Đây là lập luận của @prop:well-defined-quotient-map. Ánh xạ $\bar{T}$ là tuyến tính, vì $\bar{T}((u + W) + (v + W)) = \bar{T}((u + v) + W) = T(u + v) = T(u) + T(v)$, và tương tự cho phép nhân với vô hướng. Nó là ánh xạ duy nhất như vậy, vì $\bar{T} \circ q = T$ xác định giá trị của nó trên mọi lớp kề $q(v)$, và $q$ là toàn ánh.
+:::
+
+::: lean thm:quo-universal
 :::
 
 Ta nói rằng $T$ [phân tích qua]{.idx} $V/W$: ánh xạ $T$ là ánh xạ thương $q$ theo sau bởi $\bar{T}$. Không thể bỏ điều kiện $W \subseteq \ker T$. Nếu $T(w) \neq 0$ với một $w$ nào đó thuộc $W$, thì $0 + W = w + W$ sẽ cần hai giá trị $T(0) = 0$ và $T(w)$.

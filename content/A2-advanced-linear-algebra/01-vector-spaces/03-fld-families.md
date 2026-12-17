@@ -42,6 +42,9 @@ Let $F$ be a countable field, as $\mathbb{Q}$ or $\mathbb{F}_p$. Then the space 
 Suppose that $(v_k)_{k \in \mathbb{N}}$ spans $F^{\mathbb{N}}$; a finite family is the case where only finitely many $v_k$ are nonzero. For each $n$, the combinations $c_0v_0 + \dots + c_nv_n$ are the image of $F^{n + 1}$, a countable set by @prop:card-product-countable. The span is the union over $n$ of these countable sets, so it is countable, again by @prop:card-countable-union. But $F^{\mathbb{N}}$ is uncountable: it contains the sequences of 0s and 1s, which are uncountable by Cantor's diagonal argument (@thm:cantor-diagonal). So the $v_k$ do not span.
 :::
 
+::: lean prop:fld-sequences-no-countable-basis
+:::
+
 The result holds over every field. The general proof, due to Erdős and Kaplansky, shows that the dimension of $F^{\mathbb{N}}$ is the cardinality of $F^{\mathbb{N}}$ itself. Chapter 3 meets this space again, as the dual of $F[x]$, and the gap between $F[x]$ and $F^{\mathbb{N}}$ is the gap between a space and its dual.
 
 ## Coordinates

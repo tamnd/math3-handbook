@@ -32,6 +32,9 @@ Let $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$ be exact. Then there is 
 Choose a basis $(w_k)$ of $W$ (@thm:fld-basis-exists). Since $g$ is onto, choose $v_k$ with $g(v_k) = w_k$, and let $s$ be the linear map with $s(w_k) = v_k$ (@thm:fld-free-on-basis). Then $g \circ s$ agrees with $\mathrm{id}_W$ on a basis, so the two are equal. Each $v$ is $(v - s(g(v))) + s(g(v))$, and the first term lies in $\ker g = f(U)$, so $V = f(U) + s(W)$. If $v$ lies in both, then $v = s(w)$ and $0 = g(v) = w$, so $v = 0$, and the sum is direct (@def:direct-sum-two).
 :::
 
+::: lean prop:quo-split
+:::
+
 The map $s$ is a [section]{.idx}. It is not unique: each choice of the $v_k$ gives one, and the complements $s(W)$ of $f(U)$ that arise are all the complements of $f(U)$. This is the choice that the quotient avoids.
 
 ::: corollary cor:quo-alternating-sum (Dimensions in an exact sequence)
