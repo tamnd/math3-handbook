@@ -18,11 +18,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $C^\infty(M)$ | the algebra of the smooth functions on a manifold M | @sec:tgt-smooth-maps |
-| $T_pM$ | the tangent space of a manifold M at a point p, the derivations at p | @sec:tgt-derivations |
-| $\frac{\partial}{\partial x^i}\Big\vert_p$ | the coordinate tangent vector of a chart (x^i) at p | @sec:tgt-differential |
-| $dF_p$ | the differential of a smooth map F at a point p, a linear map of tangent spaces | @sec:tgt-differential |
-| $TM$ | the tangent bundle of a manifold M, the union of its tangent spaces | @sec:tgt-tangent-bundle |
-| $T_p^*M$ | the cotangent space of M at p, the dual of the tangent space | @sec:tgt-cotangent |
-| $df_p$ | the differential of a smooth function f at p, a covector | @sec:tgt-cotangent |
-| $T^*M$ | the cotangent bundle of a manifold M, the union of its cotangent spaces | @sec:tgt-cotangent |
+| $C^\infty(M)$ | the algebra of the smooth functions on a manifold $M$ | @sec:tgt-smooth-maps |
+| $T_pM$ | the tangent space of a manifold $M$ at a point $p$, the derivations at $p$ | @sec:tgt-derivations |
+| $\frac{\partial}{\partial x^i}\Big\vert_p$ | the coordinate tangent vector of a chart $(x^i)$ at $p$ | @sec:tgt-differential |
+| $dF_p$ | the differential of a smooth map $F$ at a point $p$, a linear map of tangent spaces | @sec:tgt-differential |
+| $TM$ | the tangent bundle of a manifold $M$, the union of its tangent spaces | @sec:tgt-tangent-bundle |
+| $T_p^*M$ | the cotangent space of $M$ at $p$, the dual of the tangent space | @sec:tgt-cotangent |
+| $df_p$ | the differential of a smooth function $f$ at $p$, a covector | @sec:tgt-cotangent |
+| $T^*M$ | the cotangent bundle of a manifold $M$, the union of its cotangent spaces | @sec:tgt-cotangent |

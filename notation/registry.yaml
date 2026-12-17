@@ -3841,7 +3841,7 @@ symbols:
     volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
-    meaning: the closed upper half-space of R^n, the points with x^n >= 0
+    meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
     concept: upper-half-space
     volume: G4
   - latex: '\partial M'

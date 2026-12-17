@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G4-manifolds/01-smooth-manifolds/summary.md
-source_hash: "c4b137be"
+source_hash: "ee8beefa"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{R}P^n$ | không gian xạ ảnh thực có số chiều n | @sec:smf-projective |
-| $\mathrm{Gr}(k, \mathbb{R}^n)$ | đa tạp Grassmann, tập các không gian con k chiều của một không gian vectơ, như \mathrm{Gr}(k, V) | @sec:smf-projective |
-| $\mathbb{H}^n$ | nửa không gian trên đóng của R^n, các điểm với x^n >= 0 | @sec:smf-boundary |
-| $\partial M$ | biên của một đa tạp có biên M | @sec:smf-boundary |
-| $\operatorname{Int} M$ | phần trong của một đa tạp có biên M | @sec:smf-boundary |
+| $\mathbb{R}P^n$ | không gian xạ ảnh thực có số chiều $n$ | @sec:smf-projective |
+| $\mathrm{Gr}(k, \mathbb{R}^n)$ | đa tạp Grassmann, tập các không gian con $k$ chiều của một không gian vectơ, như $\mathrm{Gr}(k, V)$ | @sec:smf-projective |
+| $\mathbb{H}^n$ | nửa không gian trên đóng của $\mathbb{R}^n$, các điểm với $x^n \geq 0$ | @sec:smf-boundary |
+| $\partial M$ | biên của một đa tạp có biên $M$ | @sec:smf-boundary |
+| $\operatorname{Int} M$ | phần trong của một đa tạp có biên $M$ | @sec:smf-boundary |

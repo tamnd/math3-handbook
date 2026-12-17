@@ -17,8 +17,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{R}P^n$ | the real projective space of dimension n | @sec:smf-projective |
-| $\mathrm{Gr}(k, \mathbb{R}^n)$ | the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V) | @sec:smf-projective |
-| $\mathbb{H}^n$ | the closed upper half-space of R^n, the points with x^n >= 0 | @sec:smf-boundary |
-| $\partial M$ | the boundary of a manifold with boundary M | @sec:smf-boundary |
-| $\operatorname{Int} M$ | the interior of a manifold with boundary M | @sec:smf-boundary |
+| $\mathbb{R}P^n$ | the real projective space of dimension $n$ | @sec:smf-projective |
+| $\mathrm{Gr}(k, \mathbb{R}^n)$ | the Grassmannian, the set of the $k$-dimensional subspaces of a vector space, as $\mathrm{Gr}(k, V)$ | @sec:smf-projective |
+| $\mathbb{H}^n$ | the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$ | @sec:smf-boundary |
+| $\partial M$ | the boundary of a manifold with boundary $M$ | @sec:smf-boundary |
+| $\operatorname{Int} M$ | the interior of a manifold with boundary $M$ | @sec:smf-boundary |
