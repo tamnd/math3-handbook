@@ -56,7 +56,7 @@ The theorem does not yet show that all triangulations of $R$ have the same Euler
 
 ## Euler's formula for convex polyhedra
 
-A **convex polyhedron** is a bounded set $P \subseteq \mathbb{R}^3$ that is the intersection of finitely many closed half spaces and has an interior point. Its boundary is made of convex polygons, its faces, which meet along edges and at vertices. Euler stated in 1758 that $V - E + F = 2$ for every convex polyhedron [@euler1758]. The first proof that holds for all of them is due to Legendre [@legendre1794], and it is a proof by area. We give it in the language of the last chapter.
+A convex polyhedron is a bounded set $P \subseteq \mathbb{R}^3$ that is the intersection of finitely many closed half spaces and has an interior point. Its boundary is made of convex polygons, its faces, which meet along edges and at vertices. Euler stated in 1758 that $V - E + F = 2$ for every convex polyhedron [@euler1758]. The first proof that holds for all of them is due to Legendre [@legendre1794], and it is a proof by area. We give it in the language of the last chapter.
 
 ::: theorem thm:ggb-euler-polyhedra (Euler's formula for convex polyhedra)
 Let $P$ be a convex polyhedron with $V$ vertices, $E$ edges and $F$ faces. Then

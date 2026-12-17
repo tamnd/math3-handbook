@@ -10,7 +10,7 @@ A cube has eight corners, and at each corner three squares meet. Their angles ad
 
 ## Descartes's theorem
 
-For a convex polyhedron, the [[angle-defect|angle defect]] at a vertex $\mathbf{v}$ is $2\pi$ minus the sum of the angles at $\mathbf{v}$ of the faces that contain $\mathbf{v}$. The faces are convex polygons, not only triangles. For a triangle mesh this is @def:gcv-angle-defect.
+For a convex polyhedron, the [[angle-defect|angle defect]] at a vertex $\mathbf{v}$ is $2\pi$ minus the sum of the angles at $\mathbf{v}$ of the faces that contain $\mathbf{v}$. The faces are convex polygons, not only triangles. For a triangle mesh this is @def:gcv-angle-defect. The next theorem, **Descartes's theorem**, is the oldest form of the Gauss-Bonnet theorem.
 
 ::: theorem thm:ggb-descartes (Descartes's theorem)
 The angle defects of a convex polyhedron add up to $4\pi$.
@@ -26,7 +26,7 @@ The defects need not be positive. A polyhedron that is not convex can have a cor
 
 ## The discrete Gauss-Bonnet theorem
 
-A **closed mesh** is a finite set of triangles in $\mathbb{R}^3$, given by their vertices, such that each edge lies in exactly two triangles. The angle defect $D_i$ at its vertex $\mathbf{x}_i$ is $2\pi$ minus the sum of the angles of the triangles at $\mathbf{x}_i$.
+A closed mesh is a finite set of triangles in $\mathbb{R}^3$, given by their vertices, such that each edge lies in exactly two triangles. The angle defect $D_i$ at its vertex $\mathbf{x}_i$ is $2\pi$ minus the sum of the angles of the triangles at $\mathbf{x}_i$.
 
 ::: theorem thm:ggb-discrete-gauss-bonnet (The discrete Gauss-Bonnet theorem)
 Let $M$ be a closed mesh with $V$ vertices, $E$ edges and $F$ triangles, and let $D_1, \dots, D_V$ be its angle defects. Then

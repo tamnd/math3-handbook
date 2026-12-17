@@ -118,7 +118,7 @@ Hint. In item 1 the part over the vertical segment is a piece of a cylinder, and
 :::
 
 ::: solution exr:ggb-index-power
-Hint. On the circle $z = \rho e^{it}$ the field $z^n$ is $\rho^n e^{int}$, with the angle $nt$. Near a simple root $a$, $f(z) = f'(a)(z - a) + O(\lvert z - a \rvert^2)$ with $f'(a) \ne 0$, and the small circle sees the field $f'(a)(z - a)$ up to a small error (@prop:li-winding-rules). On a large circle $f(z) = c z^n (1 + o(1))$. If $f$ has no root, then by Green's theorem, as in @lem:ggb-index-region with $K = 0$, the winding number on every circle is the one on a very small circle, which is $0$.
+Hint. On the circle $z = \rho e^{it}$ the field $z^n$ is $\rho^n e^{int}$, with the angle $nt$. Near a simple root $a$, $f(z) = f'(a)(z - a) + O(\lvert z - a \rvert^2)$ with $f'(a) \ne 0$, and the small circle sees the field $f'(a)(z - a)$ up to a small error (@prop:li-winding-rules). On a large circle $f(z) = c z^n (1 + o(1))$. If $f$ has no root, then by Green's theorem, as in @lem:ggb-index-region with $K = 0$, the winding number on every circle is the one on a small circle, which is $0$.
 :::
 
 ::: solution exr:ggb-genus-from-gb

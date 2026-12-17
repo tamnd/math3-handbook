@@ -16,7 +16,7 @@ We orient each boundary curve so that $R$ lies on its left, as in @def:lgb-simpl
 
 ## Triangles and triangulations
 
-A **triangle** of $S$ is a simple region whose boundary has three vertices. Its three sides are its edges. A vertex at which the boundary does not turn, with the exterior angle $0$, still counts as a vertex. So the three edges of a triangle are curves of class $C^2$ that meet only at their ends.
+A triangle of $S$ is a simple region whose boundary has three vertices. Its three sides are its edges. A vertex at which the boundary does not turn, with the exterior angle $0$, still counts as a vertex. So the three edges of a triangle are curves of class $C^2$ that meet only at their ends.
 
 ::: definition def:ggb-triangulation (Triangulation)
 A **triangulation** of a regular region $R$ is a finite set $\mathcal{T}$ of triangles $T_1, \dots, T_F$ of $S$ such that:

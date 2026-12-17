@@ -38,7 +38,7 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 which is @eq:ggb-gauss-bonnet-region.
 :::
 
-The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. This simple remark is the key to @sec:ggb-consequences. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
+The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. @sec:ggb-consequences uses this remark again and again. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
 
 ## The theorem for a compact surface
 

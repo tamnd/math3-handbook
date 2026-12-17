@@ -68,6 +68,8 @@ For the chart $\mathbf{y}$ and the circle, item 2 gives $2\pi$ times the index c
 
 ## The theorem
 
+The sum of the indices of a field does not depend on the field. This is the **Poincaré-Hopf theorem**.
+
 ::: theorem thm:ggb-poincare-hopf (The Poincaré-Hopf theorem)
 Let $S$ be a compact oriented surface, and let $\mathbf{w}$ be a vector field on $S$ whose zeros are isolated. Then $\mathbf{w}$ has finitely many zeros $\mathbf{p}_1, \dots, \mathbf{p}_k$, and
 $$ \sum_{j=1}^{k} I_{\mathbf{p}_j}(\mathbf{w}) = \chi(S) . $$ {#eq:ggb-poincare-hopf}
@@ -82,6 +84,8 @@ for each $i$, with $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVert$. Add these
 :::
 
 The proof shows how the two sides of the Gauss-Bonnet theorem meet. A vector field with no zeros on a triangle turns against the frame as the curvature inside dictates. The zeros are the places where the field is forced to make up the difference. For the plane the frame is constant, $K = 0$, and item 1 of @lem:ggb-index-region is the familiar rule that the winding number along a large curve is the sum of the indices inside.
+
+The next theorem is called the **hairy ball theorem**: you cannot comb the hair on a ball flat without a crown, a point where the hair stands up.
 
 ::: theorem thm:ggb-hairy-ball (The hairy ball theorem)
 Let $S$ be a compact oriented surface with $\chi(S) \ne 0$, for example a surface diffeomorphic to the sphere. Then every vector field on $S$ has a zero.
