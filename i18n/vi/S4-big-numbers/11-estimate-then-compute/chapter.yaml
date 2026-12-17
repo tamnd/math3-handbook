@@ -1,0 +1,9 @@
+title: "Ước lượng trước, rồi tính"
+budget: 16
+concepts: [overestimate, underestimate]
+figures: [s4-est4-opening, s4-est4-sum-line, s4-est4-between, s4-est4-quotient, s4-est4-check-work, s4-est4-game, s4-est4-round-up, s4-est4-enough, s4-est4-trip, s4-est4-practice]
+sources: [sigler2002, polya2014, vandewalle2019, wu2011]
+source: content/S4-big-numbers/11-estimate-then-compute/chapter.yaml
+source_hash: "6793f350"
+translator: agent
+reviewed_by: ""
