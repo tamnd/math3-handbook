@@ -17,7 +17,8 @@ Let $f(x) = x^2$ on $[-1, 2]$. Find the set $\{f > t\}$ and its length for $t = 
 Let $g_{m,n}(x) = (\cos(m! \, \pi x))^{2n}$.
 
 1. For fixed $m$, find $\lim_{n \to \infty} g_{m,n}(x)$.
-2. Show that $\lim_{m \to \infty} \lim_{n \to \infty} g_{m,n}(x) = D(x)$ for every $x \in [0, 1]$, where $D$ is the Dirichlet function. :::
+2. Show that $\lim_{m \to \infty} \lim_{n \to \infty} g_{m,n}(x) = D(x)$ for every $x \in [0, 1]$, where $D$ is the Dirichlet function.
+:::
 
 ::: exercise exr:riem-monotone-limits {level=2}
 Let $S$ be the fat Cantor set of N3 (@prop:leb-fat-cantor), and $\psi_k(x) = \max(0, 1 - k \operatorname{dist}(x, S))$ on $[0, 1]$. Show that $\psi_k$ is continuous, that $\psi_k$ decreases to $\mathbf{1}_S$, and that $\mathbf{1}_S$ is not Riemann integrable.

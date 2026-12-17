@@ -50,7 +50,7 @@ Part 2 gives $m(\mathbb{Q} \cap [0, 1]) = 0$, as in @prop:riem-rationals-null. P
 $$ m(\{ f > t \}) = \lim_{n \to \infty} m(\{ f_n > t \}) \qquad \text{for every } t . $$
 Each slab of @eq:riem-layer-cake for $f_n$ then tends to the slab for $f$. This is the mechanism of the monotone convergence theorem, which Chapter 6 proves.
 
-Finite additivity alone would give $\mathbb{Q} \cap [0, 1]$ only the bounds $0$ and $1$, and the slices of a limit only $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$.
+Finite additivity by itself would give $\mathbb{Q} \cap [0, 1]$ only the bounds $0$ and $1$, and the slices of a limit only $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$.
 
 ::: check chk:riem-length
 1. Use the three rules to find $m([0, 1] \setminus \mathbb{Q})$ and $m(\mathbb{Q})$.
