@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="196.06pt" viewBox="0 0 376.99 196.06">
 <!-- figure g4-pou-boy from figs/G4/g4-pou-boy.py, function boy; fig:pou-boy -->
-<metadata id="m3-figure">{"name": "g4-pou-boy", "source": "figs/G4/g4-pou-boy.py", "function": "boy", "labels": ["fig:pou-boy"], "sha256": "18642d3ba91b781903fad7fc5edd773a69facddcf3859335396db4c9e28e7af6", "alt": "Two panels showing one shaded surface. On the left, seen along its axis of symmetry, the surface shows a round sheet in the middle, with three lobes curling around it and passing through one another. On the right, seen from the side, it looks like a dome with three folds that pass through one another."}</metadata>
+<metadata id="m3-figure">{"name": "g4-pou-boy", "source": "figs/G4/g4-pou-boy.py", "function": "boy", "labels": ["fig:pou-boy"], "sha256": "dbf38329757ef27606901124042a095ec9f9359be9cacd95152f9c8254fe0b62", "alt": "Two panels showing one shaded surface. On the left, seen along its axis of symmetry, the surface shows a round sheet in the middle, with three lobes curling around it and passing through one another. On the right, seen from the side, it looks like a dome with three folds that pass through one another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -74,7 +74,7 @@ Input: the centres $c_1, c_2, c_3$ of three arcs, radii $0 < r < R < w$ with $r 
 Output: the three functions $\psi_k$, the largest error of the sum, and the result of the check of the supports.
 :::
 
-The function $\beta_k$ is smooth: $d(\theta, c_k)^2 = (\theta - c_k)^2$ is smooth near the angles where $d < R$, for a suitable choice of $\theta$, and $\beta_k = 0$ near the angles where $d \ge R$, including the point opposite $c_k$, where $d$ is not smooth. Also $\beta_k = 1$ where $d(\theta, c_k) \le r$, and these three closed arcs cover the circle since $r > \pi/3$. So $\beta \ge 1$, and step 2 never divides by $0$. The support of $\psi_k$ is the closed arc $d(\theta, c_k) \le R$, inside $U_k$ when $R < 1.4$. The package `examples/G4/whitney` runs the algorithm with $r = 1.1$, $R = 1.3$ and $w = 1.4$.
+The function $\beta_k$ is smooth: $d(\theta, c_k)^2 = (\theta - c_k)^2$ is smooth near the angles where $d < R$, for a suitable choice of $\theta$. And $\beta_k = 0$ near the angles where $d \ge R$, including the point opposite $c_k$, where $d$ is not smooth. Also $\beta_k = 1$ where $d(\theta, c_k) \le r$, and these three closed arcs cover the circle since $r > \pi/3$. So $\beta \ge 1$, and step 2 never divides by $0$. The support of $\psi_k$ is the closed arc $d(\theta, c_k) \le R$, inside $U_k$ when $R < 1.4$. The package `examples/G4/whitney` runs the algorithm with $r = 1.1$, $R = 1.3$ and $w = 1.4$.
 
 ```go file=examples/G4/whitney/partition.go region=partition
 // Flat is the function g(t) = exp(-1/t) for t > 0 and 0 for t <= 0, smooth with all derivatives 0 at 0.

@@ -57,7 +57,7 @@ For a curve, $n = 1$, the theorem gives an embedding in $\mathbb{R}^3$ and an im
 (a) A trefoil knot $\gamma$ in $\mathbb{R}^3$. (b) The sphere of directions with the two curves $\pm \gamma'/\lVert \gamma' \rVert$ of tangent directions, a set of measure zero. The projection along a direction off these curves is an immersion. (c) The projection of the knot to a plane along a direction off the curves: an immersed closed curve with three crossings. No projection of the trefoil to a plane is injective.
 :::
 
-The proof gives more than one direction: almost every direction works. So a small change of a projection keeps it an embedding. The compute exercise @exr:pou-compute estimates the measure of the bad directions of the trefoil on a grid of $S^2$.
+The proof gives more than one direction: almost every direction works. So a small change of a projection keeps it an embedding. @exr:pou-compute estimates the measure of the bad directions of the trefoil on a grid of $S^2$.
 
 ## The theorem in general
 

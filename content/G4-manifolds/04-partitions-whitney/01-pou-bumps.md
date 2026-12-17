@@ -64,7 +64,7 @@ Let $M$ be a smooth manifold, let $A \subseteq M$ be a closed set, and let $U \s
 
 So $b_{r,R}$ is a bump function for $\bar{B}_r$ supported in each open set that contains $\bar{B}_R$, for instance in $B_{R'}$ with $R' > R$. The function of @lem:tgt-bump is a bump function for a closed neighbourhood of a point, supported in a given open neighbourhood $W$. On a manifold, bumps for points come from bumps on $\mathbb{R}^n$ by a chart. Bumps for arbitrary closed sets need many charts at once, and @prop:pou-cutoff builds them with a partition of unity.
 
-The support matters for the proof that such functions are smooth on all of $M$. A function $\psi$ that is smooth on an open set $U$ and $0$ outside a closed set $K \subseteq U$ is smooth on $M$: the open sets $U$ and $M \setminus K$ cover $M$, and $\psi$ is smooth on each. The proof of @lem:tgt-bump used this with $K$ compact, so that $K$ is closed because $M$ is Hausdorff. We use it many times below and call it the gluing rule for supports.
+The support matters for the proof that such functions are smooth on all of $M$. A function $\psi$ that is smooth on an open set $U$ and $0$ outside a closed set $K \subseteq U$ is smooth on $M$: the open sets $U$ and $M \setminus K$ cover $M$. The function $\psi$ is smooth on each of them. The proof of @lem:tgt-bump used this with $K$ compact, so that $K$ is closed because $M$ is Hausdorff. We use it many times below and call it the gluing rule for supports.
 
 ::: check chk:pou-bumps
 1. Compute $p_3$, and check that $\deg p_3 = 6$.

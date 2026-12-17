@@ -2,7 +2,7 @@
 title: Partitions of unity, Sard and the Whitney embedding theorem
 ---
 
-Three open arcs cover the circle $S^1$. On each arc we can put a smooth function that is positive inside the arc and $0$ outside it, and we can arrange that the three functions add up to $1$ at every point, as in @fig:pou-opening. Such a family is a smooth partition of unity. It lets us build an object on each arc, in a chart, and add the pieces into one object on the whole circle. The same works on every smooth manifold, with charts in place of arcs.
+Three open arcs cover the circle $S^1$. On each arc we can put a smooth function that is positive inside the arc and $0$ outside it. We can arrange that the three functions add up to $1$ at every point, as in @fig:pou-opening. Such a family is a smooth partition of unity. It lets us build an object on each arc, in a chart, and add the pieces into one object on the whole circle. The same works on every smooth manifold, with charts in place of arcs.
 
 ::: figure fig:pou-opening {fig=g4-pou-opening width=1.0}
 (a) The circle $S^1$ covered by three open arcs $U_1$, $U_2$ and $U_3$, drawn at three radii. (b) A smooth partition of unity $\psi_1, \psi_2, \psi_3$ subordinate to the three arcs, drawn over the angle $\theta \in [0, 2\pi]$. The three graphs are stacked, so the top curve is $\psi_1 + \psi_2 + \psi_3 = 1$. Each $\psi_k$ is $0$ outside its arc.

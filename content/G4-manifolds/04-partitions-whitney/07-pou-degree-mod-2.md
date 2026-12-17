@@ -2,7 +2,7 @@
 title: The degree modulo 2 and Brouwer's theorem
 ---
 
-The map $z \mapsto z^3$ of the circle, in complex notation, covers the circle three times. Each point has three preimages, and each regular value of a nearby map has an odd number of preimages. This section shows that the parity of the number of preimages is an invariant of smooth homotopy, and uses it to prove that the identity of a sphere is not homotopic to a constant map, and that each continuous map of a closed ball into itself has a fixed point.
+The map $z \mapsto z^3$ of the circle, in complex notation, covers the circle three times. Each point has three preimages, and each regular value of a nearby map has an odd number of preimages. This section shows that the parity of the number of preimages is an invariant of smooth homotopy. It uses this invariant to prove that the identity of a sphere is not homotopic to a constant map, and that each continuous map of a closed ball into itself has a fixed point.
 
 ## Compact manifolds of dimension one
 
