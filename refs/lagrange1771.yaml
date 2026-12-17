@@ -1,0 +1,9 @@
+key: lagrange1771
+type: article
+authors: [Joseph-Louis Lagrange]
+title: Réflexions sur la résolution algébrique des équations
+journal: Nouveaux mémoires de l'Académie royale des sciences et belles-lettres de Berlin
+year: 1771
+pages: 134-215
+open: false
+note: In French. Printed in two parts, in the volume for 1770 (printed 1772, pages 134 to 215) and in the volume for 1771 (printed 1773, pages 138 to 254), and reprinted in Lagrange's Oeuvres, volume 3, pages 205 to 421. Explains why the methods for degrees 3 and 4 work by the number of values that a function of the roots takes when the roots are permuted, and doubts that the method extends to degree 5.

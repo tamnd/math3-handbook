@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/01-field-extensions/solutions.md
-source_hash: "b71e6941"
+source_hash: "47e98eb2"
 translator: agent
 reviewed_by: ""
 ---

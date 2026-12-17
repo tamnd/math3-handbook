@@ -3556,3 +3556,85 @@
     en: [composite field]
   home: A5/01-field-extensions/06-fext-tower
   prerequisites: [subfield, intermediate-field]
+# A5 Galois Theory, Chapter 2: Algebraic extensions and splitting fields.
+- id: split-polynomial
+  term:
+    en: splits
+    vi: tách được hoàn toàn
+  forms:
+    en: [split polynomial, split]
+  home: A5/02-splitting-fields/01-splf-roots
+  prerequisites: [field-extension, polynomial-ring]
+  mathlib: Polynomial.Splits
+- id: splitting-field
+  term:
+    en: splitting field
+    vi: trường phân rã
+  forms:
+    en: [splitting fields]
+  home: A5/02-splitting-fields/03-splf-splitting
+  prerequisites: [split-polynomial, field-extension]
+  mathlib: Polynomial.SplittingField
+- id: algebraic-extension
+  term:
+    en: algebraic extension
+    vi: mở rộng đại số
+  forms:
+    en: [algebraic extensions]
+  home: A5/02-splitting-fields/03-splf-splitting
+  prerequisites: [algebraic-element, field-extension]
+  mathlib: Algebra.IsAlgebraic
+- id: extension-automorphism
+  term:
+    en: automorphism of an extension
+    vi: tự đẳng cấu của mở rộng
+  forms:
+    en: [K-automorphism, K-automorphisms, automorphisms of an extension]
+  home: A5/02-splitting-fields/06-splf-automorphisms
+  prerequisites: [field-extension, automorphism]
+  mathlib: AlgEquiv
+- id: symmetric-polynomial
+  term:
+    en: symmetric polynomial
+    vi: đa thức đối xứng
+  forms:
+    en: [symmetric polynomials]
+  home: A5/02-splitting-fields/07-splf-symmetric
+  prerequisites: [multivariate-polynomial-ring, symmetric-group]
+  mathlib: MvPolynomial.IsSymmetric
+- id: elementary-symmetric-polynomial
+  term:
+    en: elementary symmetric polynomial
+    vi: đa thức đối xứng sơ cấp
+  forms:
+    en: [elementary symmetric polynomials]
+  home: A5/02-splitting-fields/07-splf-symmetric
+  prerequisites: [symmetric-polynomial]
+  mathlib: MvPolynomial.esymm
+- id: power-sum-polynomial
+  term:
+    en: power sum
+    vi: tổng lũy thừa
+  forms:
+    en: [power sums]
+  home: A5/02-splitting-fields/07-splf-symmetric
+  prerequisites: [symmetric-polynomial]
+  mathlib: MvPolynomial.psum
+- id: newton-identities
+  term:
+    en: Newton's identities
+    vi: hằng đẳng thức Newton
+  forms:
+    en: [Newton identities]
+  home: A5/02-splitting-fields/07-splf-symmetric
+  prerequisites: [elementary-symmetric-polynomial, power-sum-polynomial]
+  mathlib: MvPolynomial.mul_esymm_eq_sum
+- id: resultant
+  term:
+    en: resultant
+    vi: kết thức
+  forms:
+    en: [resultants]
+  home: A5/02-splitting-fields/07-splf-symmetric
+  prerequisites: [symmetric-polynomial, determinant]
+  mathlib: Polynomial.resultant

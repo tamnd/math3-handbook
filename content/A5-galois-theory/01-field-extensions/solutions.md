@@ -161,7 +161,7 @@ The goal becomes `2 * 3 = 6`, which `rw` closes by evaluation. The statement cov
 :::
 
 ::: solution exr:fext-kronecker
-1. By @thm:fext-simple-structure, $\mathbb{Q}[x]/(x^3 - 2) \cong \mathbb{Q}(\rho)$ for each root $\rho$ of $x^3 - 2$, by the map $t \mapsto \rho$. A homomorphism $L_0 \to \mathbb{C}$ fixes $\mathbb{Q}$, so it is fixed by the image of $t$, and that image is a root of $x^3 - 2$. There are three roots.
+1. By @thm:fext-simple-structure, $\mathbb{Q}[x]/(x^3 - 2) \cong \mathbb{Q}(\rho)$ for each root $\rho$ of $x^3 - 2$, by the map $t \mapsto \rho$. A homomorphism $L_0 \to \mathbb{C}$ fixes $\mathbb{Q}$, so it is determined by the image of $t$, and that image is a root of $x^3 - 2$. There are three roots.
 2. Each field $\mathbb{Q}(\omega^k\sqrt[3]{2})$ is the image of one of the maps of 1, so it is isomorphic to $L_0$. Only $\sqrt[3]{2}$ is real, and $\mathbb{Q}(\omega\sqrt[3]{2})$ is not in $\mathbb{R}$.
 3. A root in $L_0$ would generate a field of degree 2 inside $L_0$, and 2 does not divide 3. So $x^2 + x + 1$ is irreducible over $L_0$, and $L_0[y]/(y^2 + y + 1)$ is a field of degree 2 over $L_0$, so of degree 6 over $\mathbb{Q}$. In it, with $s$ the class of $y$, the three classes $t$, $st$ and $s^2t$ are roots of $x^3 - 2$.
 :::

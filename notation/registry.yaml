@@ -1263,6 +1263,8 @@ symbols:
         meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
       - meaning: the successor x \cup \{x\} of a set x, as S(x)
         scope: F3
+      - scope: A5
+        meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2351,6 +2353,9 @@ symbols:
     meaning: the automorphisms of a group G, under composition
     concept: automorphism
     volume: A3
+    local:
+      - scope: A5
+        meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -2868,6 +2873,9 @@ symbols:
     meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
     concept: cycle-index
     volume: D2
+    local:
+      - scope: A5
+        meaning: the power sum x_1^k + ... + x_n^k
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -3807,6 +3815,19 @@ symbols:
   - latex: 'EF'
     meaning: the compositum of two subfields E and F of a field
     concept: compositum
+    volume: A5
+  # A5 Galois Theory, Chapter 2
+  - latex: 'f^{\sigma}'
+    meaning: the polynomial f with σ applied to each coefficient
+    concept: ring-isomorphism
+    volume: A5
+  - latex: 'e_{.}'
+    meaning: the k-th elementary symmetric polynomial in x_1, ..., x_n, as e_k
+    concept: elementary-symmetric-polynomial
+    volume: A5
+  - latex: '\operatorname{Res}(.)'
+    meaning: the resultant of two polynomials f and g, as Res(f, g)
+    concept: resultant
     volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
