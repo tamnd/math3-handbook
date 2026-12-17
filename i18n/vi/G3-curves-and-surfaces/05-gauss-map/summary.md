@@ -1,0 +1,16 @@
+---
+title: "Tóm tắt"
+source: content/G3-curves-and-surfaces/05-gauss-map/summary.md
+source_hash: "57076851"
+translator: agent
+reviewed_by: ""
+---
+
+- Ánh xạ Gauss của một mặt được định hướng gửi mỗi điểm tới pháp tuyến đơn vị của nó trên $S^2$ (@def:gmap-gauss-map). Vi phân của nó ánh xạ $T_{\mathbf{p}}S$ vào chính nó. Mặt phẳng có ánh xạ Gauss hằng, mặt trụ được ánh xạ lên một đường tròn, và mặt cầu lên chính nó.
+- Toán tử hình dạng là $W_{\mathbf{p}} = -d\mathbf{N}_{\mathbf{p}}$ (@def:gmap-shape-operator), và nó tự liên hợp (@thm:gmap-self-adjoint). Dạng toàn phương của nó là dạng cơ bản thứ hai $II_{\mathbf{p}}(\mathbf{w}) = \langle W_{\mathbf{p}}\mathbf{w}, \mathbf{w} \rangle$ (@def:gmap-second-form), với các hệ số $e = \langle \mathbf{N}, \mathbf{x}_{uu} \rangle$, $f = \langle \mathbf{N}, \mathbf{x}_{uv} \rangle$, $g = \langle \mathbf{N}, \mathbf{x}_{vv} \rangle$ trong một bản đồ (@lem:gmap-second-form-coefficients). Trên mặt phẳng tiếp xúc của nó, mặt là đồ thị của $\frac12 II_{\mathbf{p}}$ đến cấp hai (@prop:gmap-height).
+- Độ cong pháp tuyến của một đường cong là $k_n = \langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = \kappa\cos\theta$ (@def:gmap-normal-curvature). Nó bằng $II_{\mathbf{p}}(\mathbf{T})$, nên chỉ phụ thuộc vào tiếp tuyến, và các đường tròn mật tiếp của các đường cong có cùng một tiếp tuyến nằm trên một mặt cầu (@thm:gmap-meusnier). Thiết diện pháp tuyến theo phương $\mathbf{T}$ có độ cong $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$ (@prop:gmap-normal-sections).
+- Các độ cong chính $k_1 \ge k_2$ là các trị riêng của $W_{\mathbf{p}}$, với các phương chính trực giao (@def:gmap-principal-curvatures). Công thức Euler $k_n = k_1\cos^2\theta + k_2\sin^2\theta$ cho mọi độ cong pháp tuyến (@thm:gmap-euler). Tại một điểm rốn $k_1 = k_2$ (@def:gmap-umbilical), và một mặt liên thông gồm toàn điểm rốn nằm trong một mặt phẳng hoặc một mặt cầu (@thm:gmap-umbilical).
+- Một đường cong chính đi theo các phương chính (@def:gmap-line-of-curvature), và tiêu chuẩn Rodrigues là $(\mathbf{N} \circ \boldsymbol{\alpha})' = \lambda\boldsymbol{\alpha}'$ (@thm:gmap-rodrigues). Một đường tiệm cận đi theo các phương có $II = 0$ (@def:gmap-asymptotic). Các phương này tồn tại đúng ở nơi $k_1k_2 \le 0$, và các đường thẳng nằm trên một mặt là các đường tiệm cận (@prop:gmap-asymptotic).
+- Một điểm là eliptic, hyperbolic, parabolic hay dẹt tùy theo $k_1k_2 > 0$, $k_1k_2 < 0$, hay một hoặc cả hai $k_i$ bằng $0$ (@def:gmap-point-types). Chỉ đồ Dupin $II(\mathbf{w}) = \pm 1$ là một đường elip, hai đường hypebol, hai đường thẳng hoặc tập rỗng (@def:gmap-dupin, @prop:gmap-dupin), và nó là hình dạng của các lát mỏng song song với mặt phẳng tiếp xúc.
+- Trong một bản đồ, ma trận của $d\mathbf{N}_{\mathbf{p}}$ là $-M^{-1}B$ (@thm:gmap-weingarten). Các độ cong chính là nghiệm của @eq:gmap-principal-equation, với tích $(eg - f^2)/(EG - F^2)$ và tổng $(eG - 2fF + gE)/(EG - F^2)$ (@eq:gmap-det-trace). Các kinh tuyến và vĩ tuyến của một mặt tròn xoay là các đường cong chính, và mặt xuyến là eliptic ở phía ngoài, hyperbolic ở phía trong và parabolic trên hai đường tròn (@eq:gmap-torus).
+- Bằng máy tính, sai phân trung tâm cho $e$, $f$, $g$, và các trị riêng của $M^{-1}B$ cho các độ cong chính và các phương chính với sai số khoảng $10^{-8}$ (@alg:gmap-principal).
