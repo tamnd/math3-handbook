@@ -30,7 +30,7 @@ The condition $D \subseteq U$ matters. A latitude of the sphere is a closed curv
 Since $\mathbf{x}$ is positive, its differential maps a positive basis of $\mathbb{R}^2$ to a basis $\mathbf{w}_1, \mathbf{w}_2$ of the tangent plane with $(\mathbf{w}_1 \times \mathbf{w}_2) \cdot \mathbf{N} > 0$. So if $\boldsymbol{\alpha}$ is the positively oriented boundary of $R$, the vector $\mathbf{N} \times \boldsymbol{\alpha}'$ points into $R$: seen from the side to which $\mathbf{N}$ points, the region lies on the left of its boundary. @fig:lgb-polygon shows a simple region with four vertices.
 
 ::: figure fig:lgb-polygon {fig=g3-lgb-polygon width=1.0}
-Left: a closed curve $\boldsymbol{\beta}$ with four corners in the domain $U$ of a chart, run counterclockwise. Right: its image $\boldsymbol{\alpha} = \mathbf{x} \circ \boldsymbol{\beta}$ on the surface $z = \frac14(u^2 - v^2)$, a curvilinear polygon that bounds a simple region. At each vertex the arrows give $\mathbf{T}_i^-$ and $\mathbf{T}_i^+$, and the arc marks the exterior angle $\theta_i$.
+(a) A closed curve $\boldsymbol{\beta}$ with four corners in the domain $U$ of a chart, run counterclockwise. (b) Its image $\boldsymbol{\alpha} = \mathbf{x} \circ \boldsymbol{\beta}$ on the surface $z = \frac14(u^2 - v^2)$, a curvilinear polygon that bounds a simple region. At each vertex the arrows give $\mathbf{T}_i^-$ and $\mathbf{T}_i^+$, and the arc marks the exterior angle $\theta_i$.
 :::
 
 ## Turning tangents in a chart
