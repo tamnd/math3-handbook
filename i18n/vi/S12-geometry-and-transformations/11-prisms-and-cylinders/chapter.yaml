@@ -1,0 +1,9 @@
+title: "Hình lăng trụ và hình trụ"
+budget: 24
+concepts: [cross-section, volume-of-prism, cavalieri-principle, volume-of-cylinder, surface-area-of-cylinder]
+figures: [s12-cyl-opening, s12-cyl-parts, s12-cyl-cross-section, s12-cyl-half-box, s12-cyl-cut-base, s12-cyl-pool, s12-cyl-paper, s12-cyl-cavalieri, s12-cyl-parts-cylinder, s12-cyl-disc, s12-cyl-can-pipe, s12-cyl-prism-net, s12-cyl-net, s12-cyl-practice]
+sources: [jacobs2003, kodaira1992, shen1999, oconnor2003zg, oconnor2014cav, heath1897]
+source: content/S12-geometry-and-transformations/11-prisms-and-cylinders/chapter.yaml
+source_hash: "8a742039"
+translator: agent
+reviewed_by: ""
