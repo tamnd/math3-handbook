@@ -24,7 +24,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách. Bạn chứng mi
 ## Góc có số đo bất kỳ
 
 8. Hãy tìm giá trị chính xác của $\sin 150^\circ$, $\cos 240^\circ$ và $\tan 315^\circ$. Một góc $\theta$ kết thúc trong góc phần tư thứ hai, và $\cos\theta = -\frac{3}{5}$. Hãy tìm $\sin\theta$ và $\tan\theta$.
-9. Hãy đổi $135^\circ$ sang radian và $\frac{5\pi}{6}$ sang độ. Một bánh xe có bán kính 30 cm quay một góc 2.5 radian. Một điểm trên vành bánh xe đi được bao xa? Hãy tìm diện tích của một hình quạt có bán kính 6 và góc $\frac{\pi}{3}$.
+9. Hãy đổi $135^\circ$ sang radian và $\frac{5\pi}{6}$ sang độ. Một bánh xe có bán kính 30 cm quay một góc 2,5 radian. Một điểm trên vành bánh xe đi được bao xa? Hãy tìm diện tích của một hình quạt có bán kính 6 và góc $\frac{\pi}{3}$.
 10. Cho $f(x) = 3\sin\left(2x - \frac{\pi}{2}\right) + 1$. Hãy tìm biên độ, chu kỳ, đường trung bình và độ lệch pha của $f$, cùng giá trị lớn nhất và giá trị nhỏ nhất của nó. Hãy vẽ phác một sóng trọn vẹn.
 
 ## Đẳng thức và công thức
