@@ -1,7 +1,7 @@
 ---
 title: Tổ hợp tuyến tính và bao tuyến tính
 source: content/A1-linear-algebra/01-vectors/03-linear-combinations.md
-source_hash: "516c34a3"
+source_hash: "b6711445"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ $$ c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_k\mathbf{v}_k $$
 với $c_1, \dots, c_k$ là các số thực. Các số $c_i$ là các [hệ số]{.idx} của tổ hợp.
 :::
 
-Robot đã dùng các số nguyên làm hệ số. Định nghĩa cho phép mọi số thực: nửa bước, hay một bước đi lùi. Với hệ số thực, robot đến được mọi điểm của mặt phẳng. Để đến $(x, y)$, nó cần
+Robot đã dùng các số tự nhiên làm hệ số. Định nghĩa cho phép mọi số thực: nửa bước, hay một bước đi lùi. Với hệ số thực, robot đến được mọi điểm của mặt phẳng. Để đến $(x, y)$, nó cần
 $$ 2a + b = x, \qquad a + 3b = y, $$
 và các bước biến đổi như trên cho
 $$ a = \frac{3x - y}{5}, \qquad b = \frac{2y - x}{5}. $$
-Thay ngược lại để kiểm tra: $2a + b = (6x - 2y + 2y - x)/5 = x$ và $a + 3b = (3x - y + 6y - 3x)/5 = y$. Nếu chỉ dùng hệ số nguyên, robot không đến được $(1, 0)$: tại đó $a = \tfrac35$ và $b = -\tfrac15$, và đây là cặp hệ số duy nhất thỏa mãn.
+Thay ngược lại để kiểm tra: $2a + b = (6x - 2y + 2y - x)/5 = x$ và $a + 3b = (3x - y + 6y - 3x)/5 = y$. Nếu chỉ dùng hệ số là số tự nhiên, robot không đến được $(1, 0)$: tại đó $a = \tfrac35$ và $b = -\tfrac15$, và đây là cặp hệ số duy nhất thỏa mãn.
 
 ::: definition def:span (Bao tuyến tính)
 Cho $\mathbf{v}_1, \dots, \mathbf{v}_k$ là các vectơ trong $\mathbb{R}^n$. **Bao tuyến tính** của chúng là [[set>]] mọi tổ hợp tuyến tính của chúng:

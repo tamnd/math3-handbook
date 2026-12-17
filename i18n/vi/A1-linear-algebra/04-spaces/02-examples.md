@@ -16,7 +16,7 @@ Tích ma trận không đóng vai trò gì ở đây. Không gian vectơ không 
 
 ## Đa thức
 
-Với số nguyên $n \ge 0$, gọi $\mathcal{P}_n$ là tập các đa thức
+Với số tự nhiên $n \ge 0$, gọi $\mathcal{P}_n$ là tập các đa thức
 $$ p(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_n x^n $$
 với các hệ số thực $a_0, \dots, a_n$. Bậc của $p$ là số $k$ lớn nhất có $a_k \neq 0$, nên $\mathcal{P}_n$ chứa các đa thức có bậc không quá $n$ và đa thức không, đa thức có mọi hệ số bằng 0. Hai đa thức cộng với nhau theo từng hệ số, và một số nhân với từng hệ số:
 $$ (p + q)(x) = (a_0 + b_0) + (a_1 + b_1)x + \dots + (a_n + b_n)x^n, \qquad (cp)(x) = ca_0 + ca_1 x + \dots + ca_n x^n . $$

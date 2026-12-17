@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một người thợ làm bánh xếp 12 chiếc bánh mì vào các túi, mỗi túi số bánh như nhau, không thừa chiếc nào. Cô có thể dùng túi 1, 2, 3, 4, 6 hoặc 12 chiếc, nhưng không dùng được túi 5 chiếc, vì hai túi 5 chiếc thì thừa 2 chiếc, còn ba túi thì cần 15 chiếc. Các số dùng được là các số $d$ với $12 = d \cdot k$, trong đó $k$ là một số nguyên chỉ số túi. Mục này làm cho ý tưởng đó trở nên chính xác với mọi số nguyên, kể cả số âm, và chứng minh các quy tắc mà ta dùng trong phần còn lại của chương.
+Một người thợ làm bánh xếp 12 chiếc bánh mì vào các túi, mỗi túi số bánh như nhau, không thừa chiếc nào. Cô có thể dùng túi 1, 2, 3, 4, 6 hoặc 12 chiếc, nhưng không dùng được túi 5 chiếc, vì hai túi 5 chiếc thì thừa 2 chiếc, còn ba túi thì cần 15 chiếc. Các số dùng được là các số $d$ với $12 = d \cdot k$, trong đó $k$ là một số tự nhiên chỉ số túi. Mục này làm cho ý tưởng đó trở nên chính xác với mọi số nguyên, kể cả số âm, và chứng minh các quy tắc mà ta dùng trong phần còn lại của chương.
 
 ## Ước và bội
 

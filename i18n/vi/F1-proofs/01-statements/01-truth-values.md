@@ -1,7 +1,7 @@
 ---
 title: Mệnh đề và giá trị chân lý
 source: content/F1-proofs/01-statements/01-truth-values.md
-source_hash: "39915f19"
+source_hash: "6fad5513"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trong chương này, ta làm việc với cả mệnh đề và không nhìn và
 Câu “Câu này sai” không thể là một mệnh đề. Nếu nó đúng, thì điều nó nói xảy ra, nên nó sai. Nếu nó sai, thì điều nó nói không xảy ra, nên nó đúng. Mỗi cách chọn giá trị chân lý dẫn đến cách chọn còn lại. Đó là nghịch lý kẻ nói dối. Toán học tránh nghịch lý này bằng cách không bao giờ cho một mệnh đề nói về tính đúng sai của chính nó.
 :::
 
-Nghĩa chính xác là điều quan trọng. “1 là một số nguyên tố” là một mệnh đề sai, vì số nguyên tố là một số nguyên lớn hơn 1 mà các ước dương chỉ có 1 và chính nó, và 1 không lớn hơn 1. Một người đọc dùng định nghĩa khác của số nguyên tố sẽ cho câu này một giá trị chân lý khác. Vì thế mọi chứng minh đều bắt đầu từ các định nghĩa mà người viết và người đọc cùng dùng, và Chương 3 bắt đầu từ đó.
+Nghĩa chính xác là điều quan trọng. “1 là một số nguyên tố” là một mệnh đề sai, vì số nguyên tố là một số tự nhiên lớn hơn 1 mà các ước dương chỉ có 1 và chính nó, và 1 không lớn hơn 1. Một người đọc dùng định nghĩa khác của số nguyên tố sẽ cho câu này một giá trị chân lý khác. Vì thế mọi chứng minh đều bắt đầu từ các định nghĩa mà người viết và người đọc cùng dùng, và Chương 3 bắt đầu từ đó.
 
 ::: pitfall pit:stmt-unknown-is-not-open
 Một mệnh đề mà chưa ai biết giá trị chân lý, chẳng hạn giả thuyết Goldbach, không phải là một câu chứa biến. Nó không có chữ nào chờ nhận giá trị. Ngay hôm nay nó đã đúng hoặc sai, và một chứng minh hay một phản ví dụ sẽ cho ta biết là trường hợp nào. Một câu chứa biến như $x + 1 = 3$ hoàn toàn không có giá trị chân lý cho đến khi $x$ nhận một giá trị.
@@ -51,5 +51,5 @@ Một mệnh đề mà chưa ai biết giá trị chân lý, chẳng hạn giả
 ::: check chk:stmt-statements
 1. Những câu nào sau đây là mệnh đề? Hãy cho biết giá trị chân lý của mỗi mệnh đề. (a) $3 > 5$. (b) $x^2 = 4$. (c) Hãy đóng cửa lại. (d) Có một số nguyên tố lớn nhất. (e) $10$ là bội của $4$ hoặc của $5$.
 2. Cho $x = 3$. Khi đó câu chứa biến $x^2 - 5x + 6 = 0$ là một mệnh đề đúng hay sai? Còn với $x = 4$ thì sao?
-3. Hãy cho một mệnh đề về các số nguyên mà bạn không biết giá trị chân lý của nó.
+3. Hãy cho một mệnh đề về các số tự nhiên mà bạn không biết giá trị chân lý của nó.
 :::

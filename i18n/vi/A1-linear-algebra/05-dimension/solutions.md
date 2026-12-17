@@ -142,7 +142,7 @@ $(A + B)\mathbf{x} = A\mathbf{x} + B\mathbf{x}$. Sau đó dùng @prop:subspace-d
 :::
 
 ::: hint exr:sines-independent
-Với các số nguyên $j, k \ge 1$, $\int_0^{\pi} \sin jx \sin kx \, dx$ bằng 0 khi $j \neq k$ và bằng $\pi/2$ khi $j = k$. Nhân một phụ thuộc $\sum c_j \sin jx = 0$ với $\sin kx$ rồi lấy tích phân.
+Với các số tự nhiên $j, k \ge 1$, $\int_0^{\pi} \sin jx \sin kx \, dx$ bằng 0 khi $j \neq k$ và bằng $\pi/2$ khi $j = k$. Nhân một phụ thuộc $\sum c_j \sin jx = 0$ với $\sin kx$ rồi lấy tích phân.
 :::
 
 ::: hint exr:hyperplanes

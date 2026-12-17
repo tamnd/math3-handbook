@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề
 source: content/A1-linear-algebra/04-spaces/01-axioms.md
-source_hash: "62c45ef0"
+source_hash: "1ca2db87"
 translator: agent
 reviewed_by: ""
 ---

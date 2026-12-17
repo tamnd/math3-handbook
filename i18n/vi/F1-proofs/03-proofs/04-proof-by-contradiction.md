@@ -51,7 +51,7 @@ Hãy nhìn vào dạng của chứng minh. Nó cần một sự thật về mọ
 
 ## Một chứng minh thứ hai, bằng phép lùi vô hạn
 
-Người Hy Lạp có một chứng minh bằng hình vẽ. Giả sử $\sqrt2 = \frac{c}{a}$ với các số nguyên dương $a$ và $c$. Khi đó có một tam giác vuông cân với các cạnh góc vuông bằng $a$ và cạnh huyền bằng $c$, đều là các số nguyên. Trong tất cả các tam giác như vậy, hãy lấy một tam giác có cạnh góc vuông $a$ nhỏ nhất.
+Người Hy Lạp có một chứng minh bằng hình vẽ. Giả sử $\sqrt2 = \frac{c}{a}$ với các số nguyên dương $a$ và $c$. Khi đó có một tam giác vuông cân với các cạnh góc vuông bằng $a$ và cạnh huyền bằng $c$, đều là các số tự nhiên. Trong tất cả các tam giác như vậy, hãy lấy một tam giác có cạnh góc vuông $a$ nhỏ nhất.
 
 Bây giờ hãy gấp tam giác như ở @fig:pf-descent. Đánh dấu điểm $D$ trên cạnh huyền sao cho $BD = a$, và vẽ đường thẳng qua $D$ vuông góc với cạnh huyền. Đường thẳng này cắt ra một tam giác vuông cân nhỏ hơn $ADE$, với các cạnh góc vuông bằng $c - a$ và cạnh huyền bằng $2a - c$.
 

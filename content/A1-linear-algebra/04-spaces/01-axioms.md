@@ -32,7 +32,7 @@ The first two lines of the definition hide two more conditions. The sum of two v
 
 ::: example ex:not-spaces (Three sets that are not vector spaces)
 1. The plane $z = 1$ in $\mathbb{R}^3$. The sum $(0, 0, 1) + (0, 0, 1) = (0, 0, 2)$ is not in the plane, so the plane is not closed under addition.
-2. The vectors of $\mathbb{R}^2$ with whole number entries. The sum of two of them has whole number entries, but $\tfrac12 (1, 0)$ does not. The set is not closed under scalar multiplication.
+2. The vectors of $\mathbb{R}^2$ with integer entries. The sum of two of them has integer entries, but $\tfrac12 (1, 0)$ does not. The set is not closed under scalar multiplication.
 3. The set $\mathbb{R}^2$ with the usual addition and a new multiplication $c \odot (x, y) = (cx, 0)$. Both operations stay in $\mathbb{R}^2$, and you can check that rules 1 to 4 and 6 to 8 hold. Rule 5 fails: $1 \odot (1, 1) = (1, 0)$, which is not $(1, 1)$.
 :::
 

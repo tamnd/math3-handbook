@@ -7,7 +7,7 @@ $$ a(2, 1) + b(1, 3) = (8, 9). $$
 Compare the entries: $2a + b = 8$ and $a + 3b = 9$. The first equation gives $b = 8 - 2a$; put this in the second to get $a + 24 - 6a = 9$, so $a = 3$ and $b = 2$. The robot gets there with three moves $\mathbf{u}$ and two moves $\mathbf{v}$, in any order. @fig:grid-of-combinations shows one route.
 
 ::: figure fig:grid-of-combinations {fig=a1-grid-of-combinations width=0.7}
-The points $a\mathbf{u} + b\mathbf{v}$ with whole numbers $a$ and $b$, for $\mathbf{u} = (2, 1)$ and $\mathbf{v} = (1, 3)$. They form a slanted grid. The route $\mathbf{u}, \mathbf{u}, \mathbf{u}, \mathbf{v}, \mathbf{v}$ ends at $3\mathbf{u} + 2\mathbf{v} = (8, 9)$.
+The points $a\mathbf{u} + b\mathbf{v}$ with integers $a$ and $b$, for $\mathbf{u} = (2, 1)$ and $\mathbf{v} = (1, 3)$. They form a slanted grid. The route $\mathbf{u}, \mathbf{u}, \mathbf{u}, \mathbf{v}, \mathbf{v}$ ends at $3\mathbf{u} + 2\mathbf{v} = (8, 9)$.
 :::
 
 ::: definition def:linear-combination (Linear combination)

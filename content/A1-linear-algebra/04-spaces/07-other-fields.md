@@ -15,11 +15,11 @@ A **field** is a set $F$ with an addition $a + b$ and a multiplication $ab$ of i
 6. each $a \neq 0$ has an inverse $a^{-1}$ in $F$ with $aa^{-1} = 1$.
 :::
 
-In a field we can subtract, $a - b = a + (-b)$, and divide by each nonzero $b$, $a/b = ab^{-1}$. The real numbers $\mathbb{R}$ form a field, and so do the rational numbers $\mathbb{Q}$, the fractions $p/q$ of whole numbers with $q \neq 0$. The complex numbers $\mathbb{C}$ form a field too: the inverse of $a + bi \neq 0$ is $(a - bi)/(a^2 + b^2)$. The whole numbers $\mathbb{Z}$ do not form a field, because $2$ has no inverse among them: $2b = 1$ has no whole number solution.
+In a field we can subtract, $a - b = a + (-b)$, and divide by each nonzero $b$, $a/b = ab^{-1}$. The real numbers $\mathbb{R}$ form a field, and so do the rational numbers $\mathbb{Q}$, the fractions $p/q$ of integers with $q \neq 0$. The complex numbers $\mathbb{C}$ form a field too: the inverse of $a + bi \neq 0$ is $(a - bi)/(a^2 + b^2)$. The integers $\mathbb{Z}$ do not form a field, because $2$ has no inverse among them: $2b = 1$ has no integer solution.
 
 The smallest field has two elements. Let $\mathbb{F}_2 = \{0, 1\}$, with the tables
 $$ \begin{array}{c|cc} + & 0 & 1 \\ \hline 0 & 0 & 1 \\ 1 & 1 & 0 \end{array} \qquad\qquad \begin{array}{c|cc} \cdot & 0 & 1 \\ \hline 0 & 0 & 0 \\ 1 & 0 & 1 \end{array} $$
-These are the sums and products of whole numbers with only the remainder after division by 2 kept: even numbers become 0 and odd numbers become 1. The rules of a field hold because they hold for whole numbers and the remainder of a sum or product depends only on the remainders of the terms. The new feature is $1 + 1 = 0$, so $-1 = 1$, and in $\mathbb{F}_2$ subtraction is the same as addition. The only nonzero element is 1, and its inverse is 1.
+These are the sums and products of integers with only the remainder after division by 2 kept: even numbers become 0 and odd numbers become 1. The rules of a field hold because they hold for integers and the remainder of a sum or product depends only on the remainders of the terms. The new feature is $1 + 1 = 0$, so $-1 = 1$, and in $\mathbb{F}_2$ subtraction is the same as addition. The only nonzero element is 1, and its inverse is 1.
 
 The remainders after division by 4 do not form a field. In that system $2 \cdot 2 = 4$ has remainder 0, and $2b$ is 0 or 2 for each $b$, so 2 has no inverse. In general the remainders after division by $n$ form a field exactly when $n$ is a prime number (@exr:f2-arithmetic looks at $n = 3$).
 

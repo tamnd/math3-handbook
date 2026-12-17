@@ -139,7 +139,7 @@ Mục tiêu thứ nhất là $a = (a / b) b + a \bmod b$. Nó chỉ khác `h` �
 :::
 
 ::: hint exr:div-balanced-ternary
-Mỗi số nguyên $n$ có dạng $n = 3q + d$ với $d \in \{-1, 0, 1\}$, theo đúng một cách. Hãy chứng minh sự tồn tại bằng quy nạp mạnh theo $\lvert n \rvert$, vì $\lvert q \rvert < \lvert n \rvert$ khi $\lvert n \rvert \geq 2$. $10 = 9 + 1$ có các chữ số $1, 0, 1$, và $-10$ có các chữ số $-1, 0, -1$. Trên cân, chữ số 1 là một quả cân đặt ở đĩa bên kia, và chữ số $-1$ là một quả cân đặt ở đĩa có đồ vật. Với các quả cân 1, 3, 9 và 27 gam, bạn cân được mọi số nguyên gam từ 1 đến 40.
+Mỗi số nguyên $n$ có dạng $n = 3q + d$ với $d \in \{-1, 0, 1\}$, theo đúng một cách. Hãy chứng minh sự tồn tại bằng quy nạp mạnh theo $\lvert n \rvert$, vì $\lvert q \rvert < \lvert n \rvert$ khi $\lvert n \rvert \geq 2$. $10 = 9 + 1$ có các chữ số $1, 0, 1$, và $-10$ có các chữ số $-1, 0, -1$. Trên cân, chữ số 1 là một quả cân đặt ở đĩa bên kia, và chữ số $-1$ là một quả cân đặt ở đĩa có đồ vật. Với các quả cân 1, 3, 9 và 27 gam, bạn cân được mọi số tự nhiên gam từ 1 đến 40.
 :::
 
 ::: hint exr:div-lean-gcd

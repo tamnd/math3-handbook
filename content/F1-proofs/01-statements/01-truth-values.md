@@ -10,7 +10,7 @@ Here are five sentences of the kind that fill a book of mathematics.
 4. Each even number greater than 2 is the sum of two prime numbers.
 5. There is a prime number between 90 and 96.
 
-Each one makes a claim, and each claim is either right or wrong. The first is right: the only divisors of 7 among the positive whole numbers are 1 and 7. The second is wrong. The third is right, because $x^2 = x \cdot x$ is a product of two numbers with the same sign, or is 0. The fifth is wrong: 91 is $7 \cdot 13$, 93 is $3 \cdot 31$, 95 is $5 \cdot 19$, and 90, 92, 94 and 96 are even. The fourth is the Goldbach conjecture of 1742. Computers have checked it for each even number up to $4 \cdot 10^{18}$ [@oliveiraesilva2014], but nobody has a proof, and nobody knows whether it is right. It is still a claim that is either right or wrong; we only do not know which.
+Each one makes a claim, and each claim is either right or wrong. The first is right: the only divisors of 7 among the positive integers are 1 and 7. The second is wrong. The third is right, because $x^2 = x \cdot x$ is a product of two numbers with the same sign, or is 0. The fifth is wrong: 91 is $7 \cdot 13$, 93 is $3 \cdot 31$, 95 is $5 \cdot 19$, and 90, 92, 94 and 96 are even. The fourth is the Goldbach conjecture of 1742. Computers have checked it for each even number up to $4 \cdot 10^{18}$ [@oliveiraesilva2014], but nobody has a proof, and nobody knows whether it is right. It is still a claim that is either right or wrong; we only do not know which.
 
 ::: definition def:statement (Statement)
 A **statement** is a sentence that is either true or false, and not both. The **truth value** of a statement is T when the statement is true and F when it is false.

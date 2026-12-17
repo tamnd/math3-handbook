@@ -1,7 +1,7 @@
 ---
 title: Tọa độ
 source: content/A1-linear-algebra/05-dimension/05-coordinate-vectors.md
-source_hash: "53e1c22e"
+source_hash: "e0925bcc"
 translator: agent
 reviewed_by: ""
 ---

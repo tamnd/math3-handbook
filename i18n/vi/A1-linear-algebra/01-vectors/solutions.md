@@ -48,7 +48,7 @@ reviewed_by: ""
 ::: answer chk:r-n
 1. $\sqrt{1 + 1 + 1 + 1 + 4} = \sqrt8 = 2\sqrt2$.
 2. Có: $2 + 0 - 2 + 0 = 0$.
-3. 18 quả táo hoặc 2 miếng pho mát cho 9.00; bánh mì và sữa thì không được, vì $9 / 2.00$ và $9 / 1.25$ không phải số nguyên. Ít mặt hàng nhất: $(0, 0, 2, 0)$.
+3. 18 quả táo hoặc 2 miếng pho mát cho 9.00; bánh mì và sữa thì không được, vì $9 / 2.00$ và $9 / 1.25$ không phải số tự nhiên. Ít mặt hàng nhất: $(0, 0, 2, 0)$.
 :::
 
 ## Bài tập

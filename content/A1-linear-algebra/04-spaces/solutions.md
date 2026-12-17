@@ -76,7 +76,7 @@ title: Solutions
 
 ::: solution exr:f2-arithmetic
 1. $(1, 0, 1, 1) + (1, 1, 0, 1) = (0, 1, 1, 0)$. The span is $\{0000, 1100, 0110, 1010\}$.
-2. Addition: $0 + a = a$, $1 + 1 = 2$, $1 + 2 = 0$, $2 + 2 = 1$. Multiplication: $0a = 0$, $1a = a$, $2 \cdot 2 = 1$. The inverses are $1^{-1} = 1$ and $2^{-1} = 2$. The other rules hold because they hold for whole numbers and the remainder of a sum or product depends only on the remainders, as for $\mathbb{F}_2$.
+2. Addition: $0 + a = a$, $1 + 1 = 2$, $1 + 2 = 0$, $2 + 2 = 1$. Multiplication: $0a = 0$, $1a = a$, $2 \cdot 2 = 1$. The inverses are $1^{-1} = 1$ and $2^{-1} = 2$. The other rules hold because they hold for integers and the remainder of a sum or product depends only on the remainders, as for $\mathbb{F}_2$.
 3. $3^2 = 9$ vectors. Each line through the origin is $\{\mathbf{0}, \mathbf{v}, 2\mathbf{v}\}$ with two nonzero vectors, and the 8 nonzero vectors fall into $8/2 = 4$ lines.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Những phương không quay
 source: content/A1-linear-algebra/08-eigenvalues/01-eigenvectors.md
-source_hash: "741c44fd"
+source_hash: "c072318e"
 translator: agent
 reviewed_by: ""
 ---

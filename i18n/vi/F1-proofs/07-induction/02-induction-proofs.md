@@ -117,7 +117,7 @@ Bước quy nạp. Cho $k \geq 1$, và giả sử $P(k)$. Lấy một bàn cờ 
 @fig:tromino-tiling cho thấy chứng minh hoạt động như thế nào. Giả thiết quy nạp được dùng bốn lần, cho các lỗ hổng ở bốn vị trí khác nhau. Đó là lý do $P(n)$ nói “với mỗi ô vuông”. Một mệnh đề yếu hơn, về một lỗ hổng ở một góc cố định, sẽ không cho các phần tư điều chúng cần, vì ba trong các lỗ hổng của chúng nằm ở tâm bàn cờ. Ở đây một mệnh đề mạnh hơn lại dễ chứng minh hơn một mệnh đề yếu hơn, vì nó cho một giả thiết quy nạp mạnh hơn.
 
 ::: figure fig:tromino-tiling {fig=f1-tromino-tiling width=1.0}
-Các cách lát kín bàn cờ có một ô vuông bị bỏ đi (màu đen). (b) Bàn cờ 4 nhân 4 được cắt thành bốn phần tư; tromino được tô màu ở tâm phủ một ô vuông trong mỗi phần tư không có lỗ hổng, và khi đó mỗi phần tư là trường hợp (a). (c) Bàn cờ 8 nhân 8 dùng (b) bốn lần. Bàn cờ $2^n$ nhân $2^n$ cần $(4^n - 1)/3$ tromino, và @ex:ind-divisibility cho thấy đây là một số nguyên.
+Các cách lát kín bàn cờ có một ô vuông bị bỏ đi (màu đen). (b) Bàn cờ 4 nhân 4 được cắt thành bốn phần tư; tromino được tô màu ở tâm phủ một ô vuông trong mỗi phần tư không có lỗ hổng, và khi đó mỗi phần tư là trường hợp (a). (c) Bàn cờ 8 nhân 8 dùng (b) bốn lần. Bàn cờ $2^n$ nhân $2^n$ cần $(4^n - 1)/3$ tromino, và @ex:ind-divisibility cho thấy đây là một số tự nhiên.
 :::
 
 ## Cách viết một chứng minh bằng quy nạp

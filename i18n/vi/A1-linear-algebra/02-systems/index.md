@@ -10,7 +10,7 @@ Khoảng hai nghìn năm trước, một cuốn sách bài toán của Trung Qu�
 
 $$ \begin{aligned} 3x + 2y + z &= 39 \\ 2x + 3y + z &= 34 \\ x + 2y + 3z &= 26 \end{aligned} $$
 
-Đoán mò không đi được xa ở đây, vì đáp số không phải là số nguyên. Chương này đưa ra phương pháp giải, và phương pháp ấy chạy giống hệt nhau cho ba phương trình hay ba nghìn phương trình. Chương cũng đưa ra hai hình ảnh cho thấy phương pháp tìm được gì. @fig:systems-opening vẽ cả hai hình ảnh cho một hệ mà ta dùng suốt chương. Bên trái, mỗi phương trình là một mặt phẳng trong không gian, và nghiệm là điểm duy nhất nằm trên cả ba mặt phẳng. Bên phải, các cột của hệ là những mũi tên, và nghiệm cho biết cần cộng bao nhiêu lần mỗi mũi tên để đến được vế phải.
+Đoán mò không đi được xa ở đây, vì đáp số không phải là số tự nhiên. Chương này đưa ra phương pháp giải, và phương pháp ấy chạy giống hệt nhau cho ba phương trình hay ba nghìn phương trình. Chương cũng đưa ra hai hình ảnh cho thấy phương pháp tìm được gì. @fig:systems-opening vẽ cả hai hình ảnh cho một hệ mà ta dùng suốt chương. Bên trái, mỗi phương trình là một mặt phẳng trong không gian, và nghiệm là điểm duy nhất nằm trên cả ba mặt phẳng. Bên phải, các cột của hệ là những mũi tên, và nghiệm cho biết cần cộng bao nhiêu lần mỗi mũi tên để đến được vế phải.
 
 ::: figure fig:systems-opening {fig=a1-systems-opening width=1.0}
 Hai hình ảnh của hệ $x + y + z = 6$, $2x + y - z = 1$, $x - y + 2z = 5$. (a) Mỗi phương trình là một mặt phẳng; ba mặt phẳng gặp nhau tại một điểm duy nhất $(1, 2, 3)$, và mỗi cặp mặt phẳng cắt nhau theo một đường thẳng màu xám đi qua điểm đó. (b) Chính ba số $1, 2, 3$ là hệ số của các cột: $\mathbf{a}_1 + 2\mathbf{a}_2 + 3\mathbf{a}_3$ dừng tại vế phải $\mathbf{b}$.

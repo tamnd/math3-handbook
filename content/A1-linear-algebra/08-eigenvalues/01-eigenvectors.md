@@ -23,7 +23,7 @@ Let $A$ be an $n \times n$ matrix. A number $\lambda$ is an **eigenvalue** of $A
 
 The word "eigen" is German for "own": an eigenvector is a vector that keeps its own line, and its eigenvalue is the factor of the stretch along that line. A negative eigenvalue turns the vector round on its line, and the eigenvalue 0 sends it to $\mathbf{0}$. For the matrix $A$ above, $5$ and $2$ are eigenvalues, with the eigenvectors $(1, 1)$ and $(1, -2)$.
 
-Each nonzero multiple of an eigenvector is an eigenvector too. If $A\mathbf{v} = \lambda\mathbf{v}$, then $A(c\mathbf{v}) = cA\mathbf{v} = \lambda (c\mathbf{v})$ for each number $c$, for the same $\lambda$. So we speak of eigenvectors up to a nonzero factor, and we pick a multiple with small whole numbers.
+Each nonzero multiple of an eigenvector is an eigenvector too. If $A\mathbf{v} = \lambda\mathbf{v}$, then $A(c\mathbf{v}) = cA\mathbf{v} = \lambda (c\mathbf{v})$ for each number $c$, for the same $\lambda$. So we speak of eigenvectors up to a nonzero factor, and we pick a multiple with small integers.
 
 ::: example ex:eig-diagonal (Diagonal and triangular matrices)
 For a diagonal matrix $D$ with the diagonal entries $d_1, \dots, d_n$, the standard basis vector $\mathbf{e}_i$ satisfies $D\mathbf{e}_i = d_i\mathbf{e}_i$. So each $d_i$ is an eigenvalue, with the eigenvector $\mathbf{e}_i$. For the identity, every nonzero vector is an eigenvector for $\lambda = 1$; for the zero matrix, every nonzero vector is an eigenvector for $\lambda = 0$.

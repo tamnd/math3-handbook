@@ -1,7 +1,7 @@
 ---
 title: Các trường khác
 source: content/A1-linear-algebra/04-spaces/07-other-fields.md
-source_hash: "edbd44e3"
+source_hash: "b03ec907"
 translator: agent
 reviewed_by: ""
 ---

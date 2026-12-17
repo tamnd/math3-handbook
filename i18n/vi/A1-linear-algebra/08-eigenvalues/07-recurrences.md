@@ -42,7 +42,7 @@ $$ F_k = \frac{\varphi^k - \psi^k}{\sqrt{5}} . $$ {#eq:eig-binet}
 Với $k = 10$: $\varphi^{10} \approx 122.992$ và $\psi^{10} \approx 0.008$, nên $F_{10} = (122.992 - 0.008)/2.236 \approx 55.000$.
 :::
 
-Công thức @eq:eig-binet là [công thức Binet]{.idx}. Mọi số $F_k$ đều là số nguyên, nhưng công thức viết chúng qua $\sqrt{5}$. Vì $|\psi| < 1$, số hạng $\psi^k/\sqrt{5}$ có giá trị tuyệt đối nhỏ hơn $1/2$ với mọi $k \ge 0$, và do đó $F_k$ là số nguyên gần $\varphi^k/\sqrt{5}$ nhất.
+Công thức @eq:eig-binet là [công thức Binet]{.idx}. Mọi số $F_k$ đều là số tự nhiên, nhưng công thức viết chúng qua $\sqrt{5}$. Vì $|\psi| < 1$, số hạng $\psi^k/\sqrt{5}$ có giá trị tuyệt đối nhỏ hơn $1/2$ với mọi $k \ge 0$, và do đó $F_k$ là số tự nhiên gần $\varphi^k/\sqrt{5}$ nhất.
 
 Công thức cũng giải thích tốc độ tăng. Trị riêng $\varphi$ lớn hơn $|\psi|$, nên số hạng chứa $\varphi^k$ thắng thế. Các vectơ $\mathbf{u}_k$ quay dần về đường thẳng qua $\mathbf{v}_1 = (\varphi, 1)$, và tỉ số
 $$ \frac{F_{k+1}}{F_k} = \frac{\varphi^{k+1} - \psi^{k+1}}{\varphi^k - \psi^k} \longrightarrow \varphi $$
@@ -85,7 +85,7 @@ Vectơ là $\mathbf{u}_k = (a_{k+1}, a_k)$, nên $a_k$ là thành phần thứ h
 :::
 
 ::: pitfall pit:eig-floating-binet
-Trên máy tính, @eq:eig-binet cho các chữ số sai khi $k$ lớn. Một số kiểu double có khoảng 16 chữ số có nghĩa, và sai số làm tròn của $\varphi^k$ tăng theo $k$. Với độ chính xác kép, công thức đã làm tròn khớp với vòng lặp chính xác cho đến $k = 70$. Sau đó, giá trị sai đầu tiên phụ thuộc vào cách thư viện tính $\varphi^k$: với hàm lũy thừa của Python, nó xuất hiện tại $k = 71$, với hàm lũy thừa của Go, tại $k = 76$. Để có giá trị chính xác, hãy dùng hệ thức truy hồi hoặc các lũy thừa của $F$ với số nguyên.
+Trên máy tính, @eq:eig-binet cho các chữ số sai khi $k$ lớn. Một số kiểu double có khoảng 16 chữ số có nghĩa, và sai số làm tròn của $\varphi^k$ tăng theo $k$. Với độ chính xác kép, công thức đã làm tròn khớp với vòng lặp chính xác cho đến $k = 70$. Sau đó, giá trị sai đầu tiên phụ thuộc vào cách thư viện tính $\varphi^k$: với hàm lũy thừa của Python, nó xuất hiện tại $k = 71$, với hàm lũy thừa của Go, tại $k = 76$. Để có giá trị chính xác, hãy dùng hệ thức truy hồi hoặc các lũy thừa của $F$ với số tự nhiên.
 :::
 
 ::: check chk:eig-recurrences

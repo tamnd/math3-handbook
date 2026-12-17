@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-linear-algebra/04-spaces/solutions.md
-source_hash: "8946ff39"
+source_hash: "671d8301"
 translator: agent
 reviewed_by: ""
 ---

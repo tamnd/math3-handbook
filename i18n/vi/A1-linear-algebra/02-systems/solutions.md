@@ -102,7 +102,7 @@ Nếu $a \ne 1$, chia hàng thứ hai mới cho $a - 1$ và hàng thứ ba cho $
 ::: solution exr:balance
 (a) Sắt: $x_1 = 2x_3$. Oxy: $2x_2 = 3x_3$. Biến tự do là $x_3$; với $x_3 = 2$ ta được $x_1 = 4$ và $x_2 = 3$: $4\,\mathrm{Fe} + 3\,\mathrm{O_2} \to 2\,\mathrm{Fe_2O_3}$.
 
-(b) Cacbon: $2x_1 = x_3$. Hiđro: $6x_1 = 2x_4$. Oxy: $2x_2 = 2x_3 + x_4$. Với $x_1 = t$: $x_3 = 2t$, $x_4 = 3t$ và $x_2 = \frac{7}{2}t$. Các số nguyên nhỏ nhất ứng với $t = 2$: $2\,\mathrm{C_2H_6} + 7\,\mathrm{O_2} \to 4\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$. Thử lại oxy: $14 = 8 + 6$.
+(b) Cacbon: $2x_1 = x_3$. Hiđro: $6x_1 = 2x_4$. Oxy: $2x_2 = 2x_3 + x_4$. Với $x_1 = t$: $x_3 = 2t$, $x_4 = 3t$ và $x_2 = \frac{7}{2}t$. Các số tự nhiên nhỏ nhất ứng với $t = 2$: $2\,\mathrm{C_2H_6} + 7\,\mathrm{O_2} \to 4\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$. Thử lại oxy: $14 = 8 + 6$.
 :::
 
 ::: solution exr:interpolation

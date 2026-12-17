@@ -60,7 +60,7 @@ và @cor:more-unknowns bảo đảm có một nghiệm khác $\mathbf{0}$ trư�
 
 $$ \begin{bmatrix} 3 & 0 & -1 & 0 \\ 0 & 2 & -2 & -1 \\ 0 & 0 & 8 & -6 \end{bmatrix}. $$
 
-Đây là một dạng bậc thang với các phần tử trụ ở cột 1, 2, 3, nên $x_4$ là biến tự do. Đặt $x_4 = t$. Khi đó $8x_3 = 6t$, $2x_2 = 2x_3 + t$ và $3x_1 = x_3$ cho $x_3 = \frac{3}{4}t$, $x_2 = \frac{5}{4}t$ và $x_1 = \frac{1}{4}t$. Các nhà hóa học muốn các số nguyên nhỏ nhất, nên $t = 4$:
+Đây là một dạng bậc thang với các phần tử trụ ở cột 1, 2, 3, nên $x_4$ là biến tự do. Đặt $x_4 = t$. Khi đó $8x_3 = 6t$, $2x_2 = 2x_3 + t$ và $3x_1 = x_3$ cho $x_3 = \frac{3}{4}t$, $x_2 = \frac{5}{4}t$ và $x_1 = \frac{1}{4}t$. Các nhà hóa học muốn các số tự nhiên nhỏ nhất, nên $t = 4$:
 
 $$ \mathrm{C_3H_8} + 5\,\mathrm{O_2} \longrightarrow 3\,\mathrm{CO_2} + 4\,\mathrm{H_2O}. $$
 

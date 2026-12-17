@@ -1,12 +1,12 @@
 ---
 title: Mệnh đề và phép nối
 source: content/F1-proofs/01-statements/index.md
-source_hash: "bc88e94b"
+source_hash: "a52c4a0d"
 translator: agent
 reviewed_by: ""
 ---
 
-Bốn tấm thẻ nằm trên bàn, như ở @fig:stmt-cards. Mỗi thẻ có một chữ cái ở một mặt và một số nguyên ở mặt kia. Có người cho bạn một quy tắc: nếu một thẻ có nguyên âm ở một mặt, thì mặt kia của nó là một số chẵn. Bạn được lật một số thẻ để kiểm tra xem quy tắc có đúng với bốn thẻ này không. Bạn phải lật những thẻ nào, và có thể để yên những thẻ nào? Hãy quyết định trước khi đọc tiếp, và viết câu trả lời ra giấy.
+Bốn tấm thẻ nằm trên bàn, như ở @fig:stmt-cards. Mỗi thẻ có một chữ cái ở một mặt và một số tự nhiên ở mặt kia. Có người cho bạn một quy tắc: nếu một thẻ có nguyên âm ở một mặt, thì mặt kia của nó là một số chẵn. Bạn được lật một số thẻ để kiểm tra xem quy tắc có đúng với bốn thẻ này không. Bạn phải lật những thẻ nào, và có thể để yên những thẻ nào? Hãy quyết định trước khi đọc tiếp, và viết câu trả lời ra giấy.
 
 ::: figure fig:stmt-cards {fig=f1-statements-opening width=0.9}
 Bốn tấm thẻ của câu đố. Mỗi thẻ có một chữ cái ở một mặt và một số ở mặt kia. Quy tắc cần kiểm tra là “nếu một thẻ có nguyên âm ở một mặt, thì mặt kia của nó là một số chẵn”.

@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need school algebra: equations and inequalities, and the meaning of words such as even, odd and prime for whole numbers. No earlier chapter is needed. The examples use the integers $\mathbb{Z}$, the whole numbers $\dots, -2, -1, 0, 1, 2, \dots$, and the real numbers $\mathbb{R}$ of the school number line.
+You need school algebra: equations and inequalities, and the meaning of words such as even, odd and prime for integers. No earlier chapter is needed. The examples use the integers $\mathbb{Z}$, the numbers $\dots, -2, -1, 0, 1, 2, \dots$, and the real numbers $\mathbb{R}$ of the school number line.

@@ -10,7 +10,7 @@ Một cảm biến ghi một tín hiệu tuần hoàn 32 lần trong mỗi chu k
 
 ## Các mẫu như những vectơ
 
-Cố định một số nguyên $N \ge 3$ và $N$ thời điểm cách đều $t_k = 2\pi k/N$ với $k = 0, 1, \dots, N - 1$ trong một chu kỳ $[0, 2\pi)$. Một hàm số $f$ có chu kỳ $2\pi$ cho vectơ các mẫu của nó
+Cố định một số tự nhiên $N \ge 3$ và $N$ thời điểm cách đều $t_k = 2\pi k/N$ với $k = 0, 1, \dots, N - 1$ trong một chu kỳ $[0, 2\pi)$. Một hàm số $f$ có chu kỳ $2\pi$ cho vectơ các mẫu của nó
 $$ \mathbf{f} = (f(t_0), f(t_1), \dots, f(t_{N-1})) \quad\text{thuộc } \mathbb{R}^N . $$
 Ký hiệu $\mathbf{c}_j$ và $\mathbf{s}_j$ là các vectơ mẫu của $\cos jt$ và $\sin jt$. Khi đó $\mathbf{c}_0 = \mathbf{1}$ là vectơ có mọi thành phần bằng 1. Một đa thức lượng giác
 $$ p(t) = A_0 + \sum_{j=1}^{n} (A_j \cos jt + B_j \sin jt) $$
@@ -19,7 +19,7 @@ có vectơ mẫu $A_0\mathbf{c}_0 + \sum_j (A_j\mathbf{c}_j + B_j\mathbf{s}_j)$.
 Chứng minh dựa trên một sự kiện về các điểm cách đều nhau trên một đường tròn.
 
 ::: lemma lem:lsq-sum-zero (Tổng trên một vòng trọn)
-Cho $m$ là một số nguyên với $0 < m < N$. Khi đó
+Cho $m$ là một số tự nhiên với $0 < m < N$. Khi đó
 $$ \sum_{k=0}^{N-1} \cos(m t_k) = 0 \qquad\text{và}\qquad \sum_{k=0}^{N-1} \sin(m t_k) = 0 . $$
 :::
 
@@ -30,7 +30,7 @@ $$ \sum_{k=0}^{N-1} \cos(m t_k) = 0 \qquad\text{và}\qquad \sum_{k=0}^{N-1} \sin
 Tổng các sin cũng bằng 0 khi $m = 0$, và khi $-N < m < 0$, vì $\sin(-x) = -\sin x$ và $\cos(-x) = \cos x$, tổng các côsin cũng bằng 0.
 
 ::: proposition prop:discrete-fourier (Các sin và côsin lấy mẫu trực giao với nhau)
-Cho $N \ge 3$, và cho $j$ và $l$ là các số nguyên với $0 \le j, l < N/2$. Khi đó các vectơ $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \mathbf{c}_2, \mathbf{s}_2, \dots$ có chỉ số nhỏ hơn $N/2$ trực giao với nhau, và
+Cho $N \ge 3$, và cho $j$ và $l$ là các số tự nhiên với $0 \le j, l < N/2$. Khi đó các vectơ $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \mathbf{c}_2, \mathbf{s}_2, \dots$ có chỉ số nhỏ hơn $N/2$ trực giao với nhau, và
 $$ \mathbf{c}_0 \cdot \mathbf{c}_0 = N, \qquad \mathbf{c}_j \cdot \mathbf{c}_j = \mathbf{s}_j \cdot \mathbf{s}_j = \frac{N}{2} \quad (1 \le j < N/2) . $$
 :::
 
