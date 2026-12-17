@@ -1,0 +1,22 @@
+code: C3
+title: Numerical Linear Algebra
+slug: numerical-linear-algebra
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [C1]
+lean_lib: C3
+chapters:
+  - 01-norms-conditioning
+  - 02-backward-stability
+  - 03-lu-cholesky
+  - 04-qr-least-squares
+  - 05-svd
+  - 06-eigenvalue-perturbation
+  - 07-qr-algorithm
+  - 08-sparse-direct
+  - 09-classical-iteration
+  - 10-arnoldi-lanczos
+  - 11-gmres
+  - 12-conjugate-gradients
+  - 13-preconditioning

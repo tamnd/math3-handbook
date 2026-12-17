@@ -1843,6 +1843,78 @@
     vi: []
   home: G2/10-hyperboloid/06-hyb-parallels
   prerequisites: [limiting-parallel, parallel-postulate, hilbert-plane]
+- id: klein-geometry
+  term:
+    en: Klein geometry
+    vi: hình học Klein
+  forms:
+    en: [Klein geometries]
+    vi: [các hình học Klein]
+  home: G2/12-erlangen/01-erl-program
+  prerequisites: [group-action, transitive-action]
+- id: geometric-invariant
+  term:
+    en: invariant
+    vi: bất biến
+  forms:
+    en: [invariants, complete invariant, complete invariants]
+    vi: [các bất biến, bất biến đầy đủ]
+  home: G2/12-erlangen/01-erl-program
+  prerequisites: [klein-geometry]
+- id: erlangen-program
+  term:
+    en: Erlangen program
+    vi: chương trình Erlangen
+  forms:
+    en: []
+    vi: []
+  home: G2/12-erlangen/01-erl-program
+  prerequisites: [klein-geometry, geometric-invariant]
+- id: homogeneous-space
+  term:
+    en: homogeneous space
+    vi: không gian thuần nhất
+  forms:
+    en: [homogeneous spaces]
+    vi: [các không gian thuần nhất]
+  home: G2/12-erlangen/03-erl-homogeneous
+  prerequisites: [transitive-action, stabilizer, klein-geometry]
+- id: klein-model
+  term:
+    en: Klein model
+    vi: mô hình Klein
+  forms:
+    en: []
+    vi: []
+  home: G2/12-erlangen/04-erl-cayley-klein
+  prerequisites: [hyperboloid-model, projective-conic, projective-transformation]
+- id: cayley-klein-distance
+  term:
+    en: Cayley-Klein distance
+    vi: khoảng cách Cayley-Klein
+  forms:
+    en: []
+    vi: []
+  home: G2/12-erlangen/04-erl-cayley-klein
+  prerequisites: [klein-model, cross-ratio]
+- id: form-reflection
+  term:
+    en: reflection of a form
+    vi: phép phản xạ của một dạng
+  forms:
+    en: [reflections of a form, anisotropic, anisotropic vector]
+    vi: [véc tơ không đẳng hướng]
+  home: G2/12-erlangen/05-erl-three-reflections
+  prerequisites: [bilinear-form, nondegenerate-form, householder-reflection, hyperbolic-reflection]
+- id: cartan-dieudonne-theorem
+  term:
+    en: theorem of Cartan and Dieudonné
+    vi: định lý Cartan-Dieudonné
+  forms:
+    en: [Cartan-Dieudonné theorem]
+    vi: []
+  home: G2/12-erlangen/06-erl-beyond
+  prerequisites: [form-reflection, orthogonal-group]
 - id: regular-surface
   term:
     en: regular surface

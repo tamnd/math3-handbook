@@ -1,0 +1,11 @@
+key: cayley1859
+type: article
+authors: [Arthur Cayley]
+title: A sixth memoir upon quantics
+journal: Philosophical Transactions of the Royal Society of London
+volume: 149
+year: 1859
+pages: 61-90
+doi: 10.1098/rstl.1859.0004
+open: false
+note: Defines the distance of two points through a fixed conic, the absolute, and obtains the Euclidean and the elliptic metric as special cases. Here Cayley writes that metrical geometry is a part of descriptive geometry.
