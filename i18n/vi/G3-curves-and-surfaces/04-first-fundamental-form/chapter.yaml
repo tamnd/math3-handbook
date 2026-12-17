@@ -1,0 +1,9 @@
+title: "Dạng cơ bản thứ nhất: độ dài, góc và diện tích"
+budget: 26
+concepts: [first-fundamental-form, metric-coefficients, loxodrome, isometry-of-surfaces, local-isometry, conformal-map-of-surfaces, mercator-projection, equiareal-map, tissot-indicatrix, isothermal-coordinates]
+figures: [g3-ffm-opening, g3-ffm-angles, g3-ffm-loxodrome, g3-ffm-area, g3-ffm-cylinder-unroll, g3-ffm-helicoid-catenoid, g3-ffm-archimedes, g3-ffm-tissot, g3-ffm-stereographic-circles]
+sources: [heath1897, lambert1772, gauss1825, gauss1827, docarmo2016, pressley2010, mathlib2026]
+source: content/G3-curves-and-surfaces/04-first-fundamental-form/chapter.yaml
+source_hash: "48a3ce05"
+translator: agent
+reviewed_by: ""
