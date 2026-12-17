@@ -121,6 +121,6 @@ The points with a nontrivial stabilizer lie on finitely many mirrors and rotatio
 The full symbol of pmg is p2mg. Each position after the digit stands for a direction of the cell.
 :::
 
-::: hint exr:wpg-magic-list
+::: hint exr:wpg-cost-list
 A star costs $1$ and each digit at least $1/4$, so a word has at most two stars and crosses together, or one $\mathrm{o}$. Then list the digits that can complete the cost to $2$: for the word with no star, the costs $(n - 1)/n$ must add up to $2$.
 :::

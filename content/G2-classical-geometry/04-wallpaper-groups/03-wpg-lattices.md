@@ -15,7 +15,7 @@ If $\mathbf{u}', \mathbf{v}'$ is another basis, then $\mathbf{u}' = a\mathbf{u} 
 The group of a lattice is $H(\Lambda) = \{A \in O(2) : A\Lambda = \Lambda\}$. It always contains $-I$. We write $C_n$ for the cyclic group of the $n$ rotation matrices $R_{2\pi k/n}$, and $D_n$ for a dihedral group of order $2n$, with these rotations and $n$ reflection matrices, as in @thm:ipl-leonardo.
 
 ::: definition def:wpg-reduced-basis (Reduced basis)
-A basis $\mathbf{u}, \mathbf{v}$ of a plane lattice is **reduced** if $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$.
+A **reduced basis** of a plane lattice is a basis $\mathbf{u}, \mathbf{v}$ with $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$.
 :::
 
 The basis $(1, 1)$, $(1, -1)$ of the chessboard lattice is reduced. The basis $(1, 0)$, $(1, 1)$ of $\mathbb{Z}^2$ is not, since $2 (1, 0) \cdot (1, 1) = 2 > 1$.
@@ -68,12 +68,12 @@ The five types of plane lattices. In each panel two arrows show a reduced basis,
 :::
 
 ::: definition def:wpg-lattice-type (Lattice type)
-A plane lattice $\Lambda$ is **oblique** if $H(\Lambda) = C_2$, **square** if $H(\Lambda) = D_4$ and **hexagonal** if $H(\Lambda) = D_6$. If $H(\Lambda) = D_2$, it is **rectangular** when it has a basis of vectors on the two mirrors of $H(\Lambda)$, and **centred rectangular** when it has none. These are the five **lattice types**.
+A plane lattice $\Lambda$ is oblique if $H(\Lambda) = C_2$, square if $H(\Lambda) = D_4$ and hexagonal if $H(\Lambda) = D_6$. If $H(\Lambda) = D_2$, it is rectangular when it has a basis of vectors on the two mirrors of $H(\Lambda)$, and centred rectangular when it has none. These are the five **lattice types**.
 :::
 
 The definition uses only $\Lambda$, and @thm:wpg-five-lattices reads the type from any reduced basis. The chessboard lattice of @ex:wpg-chessboard has the reduced basis $(1, 1)$, $(1, -1)$, so it is square. The lattice with the basis $(2, 0)$, $(1, 3)$ is centred rectangular: the basis is reduced, $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $2\mathbf{u} \cdot \mathbf{v} = 4 = \lVert \mathbf{u} \rVert^2$.
 
-Now the main restriction. A regular pentagon has a rotation of order $5$, but no lattice does.
+Now the main restriction, the **crystallographic restriction**. A regular pentagon has a rotation of order $5$, but no lattice does.
 
 ::: theorem thm:wpg-crystallographic (Crystallographic restriction)
 If a rotation matrix $R_\theta$ maps a plane lattice $\Lambda$ onto itself, then the order of $R_\theta$ is $1$, $2$, $3$, $4$ or $6$.
