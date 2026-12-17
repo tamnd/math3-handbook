@@ -3532,3 +3532,130 @@
     vi: []
   home: G3/10-global-gauss-bonnet/07-ggb-discrete
   prerequisites: [angle-defect, euler-characteristic]
+# G4 Manifolds, Chapter 1: Smooth manifolds.
+- id: transition-map
+  term:
+    en: transition map
+    vi: ánh xạ chuyển
+  forms:
+    en: [transition maps]
+    vi: [các ánh xạ chuyển]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [topological-manifold, homeomorphism]
+- id: smoothly-compatible
+  term:
+    en: smoothly compatible
+    vi: tương thích trơn
+  forms:
+    en: [smoothly compatible charts]
+    vi: [các bản đồ tương thích trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [transition-map, smooth-function, diffeomorphism]
+- id: smooth-atlas
+  term:
+    en: smooth atlas
+    vi: tập bản đồ trơn
+  forms:
+    en: [smooth atlases]
+    vi: [các tập bản đồ trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smoothly-compatible]
+- id: maximal-atlas
+  term:
+    en: maximal atlas
+    vi: tập bản đồ cực đại
+  forms:
+    en: [maximal atlases, maximal smooth atlas]
+    vi: [các tập bản đồ cực đại]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smooth-atlas]
+  mathlib: StructureGroupoid.maximalAtlas
+- id: smooth-structure
+  term:
+    en: smooth structure
+    vi: cấu trúc trơn
+  forms:
+    en: [smooth structures]
+    vi: [các cấu trúc trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [maximal-atlas]
+- id: smooth-manifold
+  term:
+    en: smooth manifold
+    vi: đa tạp trơn
+  forms:
+    en: [smooth manifolds]
+    vi: [các đa tạp trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [topological-manifold, smooth-structure]
+  mathlib: IsManifold
+- id: smooth-chart
+  term:
+    en: smooth chart
+    vi: bản đồ trơn
+  forms:
+    en: [smooth charts, smooth coordinate ball, smooth coordinate balls]
+    vi: [các bản đồ trơn, quả cầu tọa độ trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smooth-manifold]
+  mathlib: chartAt
+- id: real-projective-space
+  term:
+    en: real projective space
+    vi: không gian xạ ảnh thực
+  forms:
+    en: [real projective spaces]
+    vi: [các không gian xạ ảnh thực]
+  home: G4/01-smooth-manifolds/05-smf-projective
+  prerequisites: [smooth-manifold, orbit-space]
+  mathlib: Projectivization
+- id: grassmannian
+  term:
+    en: Grassmannian
+    vi: đa tạp Grassmann
+  forms:
+    en: [Grassmannians]
+    vi: [các đa tạp Grassmann]
+  home: G4/01-smooth-manifolds/05-smf-projective
+  prerequisites: [smooth-manifold, real-projective-space]
+  mathlib: Module.Grassmannian
+- id: upper-half-space
+  term:
+    en: closed upper half-space
+    vi: nửa không gian trên đóng
+  forms:
+    en: [closed upper half-spaces]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [subspace-topology]
+  mathlib: EuclideanHalfSpace
+- id: manifold-with-boundary
+  term:
+    en: manifold with boundary
+    vi: đa tạp có biên
+  forms:
+    en: [manifolds with boundary, smooth manifold with boundary, smooth manifolds with boundary]
+    vi: [các đa tạp có biên, đa tạp trơn có biên]
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [upper-half-space, smooth-manifold]
+  mathlib: ModelWithCorners
+- id: boundary-of-manifold
+  term:
+    en: boundary of a manifold
+    vi: biên của đa tạp
+  forms:
+    en: [boundaries of manifolds]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [manifold-with-boundary]
+  mathlib: ModelWithCorners.boundary
+- id: interior-of-manifold
+  term:
+    en: interior of a manifold
+    vi: phần trong của đa tạp
+  forms:
+    en: [interiors of manifolds]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [manifold-with-boundary]
+  mathlib: ModelWithCorners.IsInteriorPoint

@@ -3808,3 +3808,16 @@ symbols:
     meaning: the compositum of two subfields E and F of a field
     concept: compositum
     volume: A5
+  # G4 Manifolds, Chapter 1
+  - latex: '\mathbb{H}^{.}'
+    meaning: the closed upper half-space of R^n, the points with x^n >= 0
+    concept: upper-half-space
+    volume: G4
+  - latex: '\partial M'
+    meaning: the boundary of a manifold with boundary M
+    concept: boundary-of-manifold
+    volume: G4
+  - latex: '\operatorname{Int} M'
+    meaning: the interior of a manifold with boundary M
+    concept: interior-of-manifold
+    volume: G4

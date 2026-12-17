@@ -1,0 +1,13 @@
+key: tu2011
+type: book
+authors: [Loring W. Tu]
+title: An Introduction to Manifolds
+edition: 2
+series: Universitext
+publisher: Springer
+address: New York
+year: 2011
+isbn: 978-1-4419-7399-3
+doi: 10.1007/978-1-4419-7400-6
+open: false
+note: A first course on manifolds for advanced undergraduates, with many worked examples. It treats smooth manifolds, tangent spaces, submanifolds, Lie groups, differential forms, integration and de Rham cohomology.
