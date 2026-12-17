@@ -2,4 +2,4 @@ title: "The Theorema Egregium"
 budget: 28
 concepts: [christoffel-symbols, gauss-equation, codazzi-mainardi-equations, theorema-egregium, brioschi-formula, intrinsic-property, abstract-surface-metric, bonnet-theorem-surfaces]
 figures: [g3-egr-opening, g3-egr-frame, g3-egr-orange, g3-egr-helicoid-catenoid, g3-egr-same-k, g3-egr-maps, g3-egr-pizza, g3-egr-intrinsic]
-sources: [gauss1827, mainardi1856, codazzi1868, bonnet1867, docarmo2016, pressley2010, mathlib2026]
+sources: [gauss1827, brioschi1852, mainardi1856, codazzi1868, bonnet1867, minding1839, docarmo2016, pressley2010, mathlib2026]
