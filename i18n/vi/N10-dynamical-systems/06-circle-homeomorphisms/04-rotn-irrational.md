@@ -1,7 +1,7 @@
 ---
 title: Số quay vô tỉ
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/04-rotn-irrational.md
-source_hash: "2ea005e8"
+source_hash: "e01ecae8"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Khi số quay $\rho$ vô tỉ thì không có điểm tuần hoàn nào, và @pr
 @fig:rotn-order so sánh một quỹ đạo của một thành viên của họ Arnold với quỹ đạo của $0$ dưới phép quay có cùng số quay. Các điểm cách nhau khác nhau, nhưng chúng xuất hiện theo cùng thứ tự quanh đường tròn.
 
 ::: figure fig:rotn-order {fig=n10-rotn-order panels=2 width=1.0}
-$12$ điểm đầu tiên $x_0, \ldots, x_{11}$ của quỹ đạo của $0$ dưới $f_{\omega, K}$ với $K = 0.9$ và $\omega = 0.6084$, tìm bằng phương pháp chia đôi sao cho số quay là $\rho = (\sqrt5 - 1)/2 = 0.6180$ chính xác tới bốn chữ số (a). Hình (b) cho thấy $12$ điểm đầu tiên $j\rho \bmod 1$ của quỹ đạo của $0$ dưới $R_\rho$ (b). Mỗi điểm mang chỉ số $j$ của nó. Đọc quanh đường tròn từ $0$, các chỉ số xuất hiện theo cùng thứ tự trong cả hai hình.
+(a) $12$ điểm đầu tiên $x_0, \ldots, x_{11}$ của quỹ đạo của $0$ dưới $f_{\omega, K}$ với $K = 0.9$ và $\omega = 0.6084$, tìm bằng phương pháp chia đôi sao cho số quay là $\rho = (\sqrt5 - 1)/2 = 0.6180$ chính xác tới bốn chữ số. (b) $12$ điểm đầu tiên $j\rho \bmod 1$ của quỹ đạo của $0$ dưới $R_\rho$. Mỗi điểm mang chỉ số $j$ của nó. Đọc quanh đường tròn từ $0$, các chỉ số xuất hiện theo cùng thứ tự trong cả hai hình.
 :::
 
 ## Phân loại của Poincaré

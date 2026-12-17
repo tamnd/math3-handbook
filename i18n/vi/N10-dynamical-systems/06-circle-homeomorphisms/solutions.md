@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/solutions.md
-source_hash: "091a58bd"
+source_hash: "c4271afc"
 translator: agent
 reviewed_by: ""
 ---
@@ -144,7 +144,7 @@ theorem tau_conj_translate (h : CircleDeg1Liftˣ) (α : ℝ) :
 :::
 
 ::: solution exr:rotn-semiconjugate-rho
-1. Với $0 \le x < 1$, $H(0) \le H(x) \le H(1) = H(0) + 1$, nên $H(x) - x - H(0)$ nằm trong $[-x, 1 - x] \subseteq (-1, 1)$. Hàm $H(x) - x$ có chu kỳ $1$, nên cận này đúng với mọi $x$.
+1. Với $0 \le x < 1$, $H(0) \le H(x) \le H(1) = H(0) + 1$, nên $H(x) - x - H(0)$ nằm trong $[-x, 1 - x]$, và bằng $0$ tại $x = 0$, nên nằm trong $(-1, 1)$. Hàm $H(x) - x$ có chu kỳ $1$, nên cận này đúng với mọi $x$.
 2. Bằng quy nạp $H \circ F^n = G^n \circ H$. Đặt $y = H(0)$. Khi đó $G^n(y) - y = H(F^n(0)) - H(0)$, và theo phần 1 số này khác $F^n(0)$ ít hơn $1$. Chia cho $n$: $\rho(G) = \rho(F)$.
 3. Có. Phần 2 chỉ dùng tính bị chặn của $H(x) - x$, và một $H$ liên tục với $H(x + 1) = H(x) + 1$ có $H(x) - x$ liên tục và tuần hoàn, nên bị chặn.
 :::
