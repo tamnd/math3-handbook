@@ -1,0 +1,9 @@
+title: "Số nguyên tố: những số không tách ra được"
+budget: 17
+concepts: [prime-number, composite-number]
+figures: [s4-prime-opening, s4-prime-rect-12, s4-prime-table, s4-prime-try-29, s4-prime-even, s4-prime-sieve-steps, s4-prime-sieve, s4-prime-square-10, s4-prime-break-arrays, s4-prime-break-60, s4-prime-game, s4-prime-practice]
+sources: [joyce1996d, heath1921v1, joyce1996b, vandewalle2019]
+source: content/S4-big-numbers/09-prime-numbers/chapter.yaml
+source_hash: "a9af4a06"
+translator: agent
+reviewed_by: ""
