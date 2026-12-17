@@ -1,0 +1,26 @@
+code: P3
+title: Lý thuyết xác suất
+slug: probability-theory
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [P1, N6]
+lean_lib: P3
+chapters:
+  - 01-measure-foundations
+  - 02-expectation-integral
+  - 03-independence
+  - 04-strong-law
+  - 05-weak-convergence
+  - 06-characteristic-functions
+  - 07-lindeberg-feller
+  - 08-large-deviations
+  - 09-conditional-expectation
+  - 10-martingales
+  - 11-martingale-convergence
+  - 12-markov-processes
+  - 13-brownian-motion
+source: content/P3-probability-theory/volume.yaml
+source_hash: "32d1b4b5"
+translator: agent
+reviewed_by: ""

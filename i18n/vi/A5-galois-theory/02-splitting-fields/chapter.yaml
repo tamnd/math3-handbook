@@ -1,0 +1,9 @@
+title: Mở rộng đại số và trường phân rã
+budget: 30
+concepts: [split-polynomial, splitting-field, algebraic-extension, extension-automorphism, symmetric-polynomial, elementary-symmetric-polynomial, power-sum-polynomial, newton-identities, resultant]
+figures: [a5-splf-opening, a5-splf-kronecker, a5-splf-degrees, a5-splf-x4-minus-2-roots, a5-splf-x4-plus-1, a5-splf-extend, a5-splf-v4, a5-splf-s3-triangle, a5-splf-symmetric-reduction]
+sources: [kronecker1887, lagrange1771, vandermonde1771, newton1707, steinitz1910, dummitfoote2004, mathlib2026]
+source: content/A5-galois-theory/02-splitting-fields/chapter.yaml
+source_hash: "917955b0"
+translator: agent
+reviewed_by: ""

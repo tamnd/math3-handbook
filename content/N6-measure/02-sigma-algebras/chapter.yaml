@@ -1,0 +1,5 @@
+title: "Sigma-algebras and measures"
+budget: 30
+concepts: [algebra-of-sets, sigma-algebra-of-sets, abstract-measurable-space, measurable-set, generated-sigma-algebra, borel-sigma-algebra, borel-set, measure-on-sigma-algebra, measure-space, finite-measure, sigma-finite-measure, counting-measure, dirac-measure, null-set-of-measure, complete-measure, completion-of-measure, pi-system, dynkin-system, pi-lambda-theorem]
+figures: [n6-salg-opening, n6-salg-not-sigma, n6-salg-generated, n6-salg-boxes, n6-salg-weights, n6-salg-continuity, n6-salg-completion, n6-salg-pi-lambda, n6-salg-uniqueness]
+sources: [borel1898, frechet1915, kolmogorov1933, sierpinski1928, dynkin1961, billingsley1995, folland1999, mathlib2026]

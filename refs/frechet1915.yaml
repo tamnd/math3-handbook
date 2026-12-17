@@ -1,0 +1,11 @@
+key: frechet1915
+type: article
+authors: [Maurice Fréchet]
+title: "Sur l'intégrale d'une fonctionnelle étendue à un ensemble abstrait"
+journal: Bulletin de la Société Mathématique de France
+volume: 43
+year: 1915
+pages: 248-265
+doi: 10.24033/bsmf.959
+open: true
+note: In French. Fréchet defines countably additive set functions on a family of subsets of an abstract set and the integral with respect to them, so that the integral of Lebesgue is no longer tied to the line.

@@ -392,3 +392,26 @@ G4 Chapter 1 chose these words. They are not registry concepts.
 | belt trick | “mẹo thắt lưng” |
 | n-fold extended manifold (Riemann) | đa tạp mở rộng n lần |
 | instance (Lean) | thể hiện |
+
+### 5.5 Probability theory (P3)
+
+The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| law (of a random variable) | phân phối |
+| filtration | bộ lọc |
+| tail event | biến cố đuôi |
+| zero-one law | luật 0-1 |
+| tightness | tính chặt |
+| uniform integrability | tính khả tích đều |
+| portmanteau theorem | định lý portmanteau |
+| cumulant generating function | hàm sinh tích lũy |
+| rate function | hàm tốc độ |
+| exponential tilting | phép nghiêng mũ |
+| regular conditional law | phân phối có điều kiện chính quy |
+| optional stopping (theorem) | (định lý) dừng tùy chọn |
+| Markov kernel | nhân Markov |
+| Q-matrix | ma trận Q |
+| π-system, Dynkin system | hệ π, hệ Dynkin |
+| a.s. (in $\xrightarrow{\text{a.s.}}$) | h.c.c., as in P1 |

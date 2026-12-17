@@ -3590,6 +3590,7 @@
     vi: tự đẳng cấu của mở rộng
   forms:
     en: [K-automorphism, K-automorphisms, automorphisms of an extension]
+    vi: [K-tự đẳng cấu]
   home: A5/02-splitting-fields/06-splf-automorphisms
   prerequisites: [field-extension, automorphism]
   mathlib: AlgEquiv
