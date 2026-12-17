@@ -36,18 +36,18 @@ Bước 3. Bốn người thợ chia nhau khối lượng đó: $48 \div 4 = 12$
 Bước 4. Kiểm tra: 12 lớn hơn 8, như Bước 1 đã nói, và $4 \times 12 = 48$.
 :::
 
-## Vận tốc và thời gian
+## Tốc độ và thời gian
 
 ::: example ex:ivp-train (Một đoàn tàu chậm hơn)
-Một đoàn tàu đi từ thành phố này đến thành phố khác với vận tốc 90 km/h trong 4 giờ. Vào một ngày có sửa chữa đường ray, nó chỉ có thể đi với vận tốc 60 km/h. Chuyến đi mất bao lâu?
+Một đoàn tàu đi từ thành phố này đến thành phố khác với tốc độ 90 km/h trong 4 giờ. Vào một ngày có sửa chữa đường ray, nó chỉ có thể đi với tốc độ 60 km/h. Chuyến đi mất bao lâu?
 
 Bước 1. Một đoàn tàu chậm hơn thì mất nhiều thời gian hơn, nên kết quả lớn hơn 4 giờ.
 
 Bước 2. Tổng lượng là quãng đường: $90 \times 4 = 360$ km.
 
-Bước 3. Với vận tốc 60 km/h: $360 \div 60 = 6$ giờ.
+Bước 3. Với tốc độ 60 km/h: $360 \div 60 = 6$ giờ.
 
-Giả thiết là đoàn tàu đi với cùng một vận tốc trong suốt chuyến đi. Một đoàn tàu thật đi chậm hơn khi khởi hành và khi dừng, nên 6 giờ là một ước lượng tốt, không phải một thời gian chính xác.
+Giả thiết là đoàn tàu đi với cùng một tốc độ trong suốt chuyến đi. Một đoàn tàu thật đi chậm hơn khi khởi hành và khi dừng, nên 6 giờ là một ước lượng tốt, không phải một thời gian chính xác.
 :::
 
 ## Số người và số ngày ăn
@@ -99,7 +99,7 @@ Hãy nhìn cạnh của một viên gạch thay vì diện tích của nó. Từ
 Mỗi bài toán của mục này dựa trên một giả thiết. Hãy viết nó ra cùng với kết quả.
 
 - Người làm việc: mọi người làm việc với cùng một tỉ suất, và nhiều người hơn không làm vướng nhau.
-- Vận tốc và thời gian: vận tốc không đổi trong suốt chuyến đi.
+- Tốc độ và thời gian: tốc độ không đổi trong suốt chuyến đi.
 - Lương thực: mỗi người ăn cùng một lượng mỗi ngày.
 - Gạch lát: các viên gạch phủ kín sàn, không có khe hở và không có viên gạch bị cắt.
 
@@ -111,7 +111,7 @@ Rosa đọc: “3 vòi nước bơm đầy một bể trong 20 phút. 5 vòi nư
 
 ::: check chk:ivp-problems
 1. Tám người công nhân đào một con mương trong 15 ngày. 12 người công nhân mất bao nhiêu ngày? Hãy nói giả thiết của bạn.
-2. Một xe buýt đi với vận tốc 75 km/h và mất 2 giờ. Nó phải đi nhanh bao nhiêu để mất 1.5 giờ?
+2. Một xe buýt đi với tốc độ 75 km/h và mất 2 giờ. Nó phải đi nhanh bao nhiêu để mất 1.5 giờ?
 3. Một con tàu có lương thực cho 20 thủy thủ trong 30 ngày. Sau 10 ngày, 4 thủy thủ rời tàu. Lương thực còn đủ dùng thêm bao nhiêu ngày?
 4. Một bức tường được phủ bởi 72 viên gạch vuông cạnh 10 cm. Bao nhiêu viên gạch vuông cạnh 20 cm phủ kín cùng bức tường đó?
 :::

@@ -11,7 +11,7 @@ Tìm tốc độ thay đổi trung bình: (a) của $f(x) = x^2 - 4x$ giữa 0 v
 :::
 
 ::: exercise exr:sec-units {level=1}
-Một chiếc ô tô rời nhà. Sau 10, 25 và 40 phút nó cách nhà 6, 21 và 30 km. Tìm vận tốc trung bình của nó theo km/h trên mỗi chặng trong ba chặng và trên cả chuyến đi.
+Một chiếc ô tô rời nhà. Sau 10, 25 và 40 phút nó cách nhà 6, 21 và 30 km. Tìm tốc độ trung bình của nó theo km/h trên mỗi chặng trong ba chặng và trên cả chuyến đi.
 :::
 
 ::: exercise exr:sec-cube-table {level=1}
@@ -23,7 +23,7 @@ Tìm hệ số góc của đồ thị $f(x) = 2x^3 - 5x + 1$ tại $x = 0$, $1$ 
 :::
 
 ::: exercise exr:sec-train {level=1}
-Một đoàn tàu chạy 60 km với vận tốc 80 km/h và 60 km tiếp theo với vận tốc 120 km/h. Tìm vận tốc trung bình của nó trên 120 km. Vì sao nó không phải là 100 km/h?
+Một đoàn tàu chạy 60 km với tốc độ 80 km/h và 60 km tiếp theo với tốc độ 120 km/h. Tìm tốc độ trung bình của nó trên 120 km. Vì sao nó không phải là 100 km/h?
 :::
 
 ::: exercise exr:sec-reciprocal-square {level=2}
@@ -51,7 +51,7 @@ Chỉ ra rằng cát tuyến của $y = x^2$ giữa $x = a$ và $x = b$ có cùn
 :::
 
 ::: exercise exr:sec-ball {level=2}
-Một quả bóng được ném thẳng lên. Sau $t$ giây nó ở độ cao $y = 20t - 5t^2$ mét. Tìm vận tốc của nó tại $t = 1$ và $t = 3$, thời điểm nó lên cao nhất, độ cao lớn nhất, và vận tốc của nó khi chạm đất.
+Một quả bóng được ném thẳng lên. Sau $t$ giây nó ở độ cao $y = 20t - 5t^2$ mét. Tìm tốc độ của nó tại $t = 1$ và $t = 3$, thời điểm nó lên cao nhất, độ cao lớn nhất, và tốc độ của nó khi chạm đất.
 :::
 
 ::: exercise exr:sec-symmetric {level=2}
@@ -84,7 +84,7 @@ Giả sử các đồ thị của $f$ và $g$ có hệ số góc $p$ và $q$ t�
 
 ## Cùng thảo luận
 
-1. Trong một khoảnh khắc, một chiếc ô tô đang chạy không đi được quãng đường nào. Làm sao nó có thể có vận tốc tại một khoảnh khắc? So sánh câu đố này, có từ thời Zeno, với @def:sec-slope.
+1. Trong một khoảnh khắc, một chiếc ô tô đang chạy không đi được quãng đường nào. Làm sao nó có thể có tốc độ tại một khoảnh khắc? So sánh câu đố này, có từ thời Zeno, với @def:sec-slope.
 2. Tiếp tuyến của một đường cong có giống với một đường thẳng cắt đường cong đúng một lần không? Thử ý tưởng này với $y = x^3$ tại $(1, 1)$, có tiếp tuyến $y = 3x - 2$ cắt lại đường cong, và với đường thẳng đứng $x = 1$, cắt $y = x^2$ đúng một lần.
 3. Một bạn cùng lớp tính $\frac{2^h - 1}{h}$ trên máy tính với $h = 10^{-15}$ và nhận được một kết quả sai, hoặc 0. Vì sao một bước có thể quá nhỏ đối với máy tính, trong khi định nghĩa cho phép $h$ co lại mãi mãi?
 

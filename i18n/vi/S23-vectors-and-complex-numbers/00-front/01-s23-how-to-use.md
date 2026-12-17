@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc thuyền hướng thẳng sang bờ bên kia của một con sông với vận tốc 4 km/h, và dòng nước đẩy nó xuôi dòng với vận tốc 3 km/h. Thuyền cập bờ ở đâu, và nó đi nhanh bao nhiêu? Hãy nhân mọi điểm của một tam giác với số $1 + i$. Tam giác thay đổi thế nào? Câu hỏi thứ nhất nói về những mũi tên cộng được với nhau, còn câu hỏi thứ hai nói về những số có bình phương có thể âm. Cuốn sách này cho thấy hai câu hỏi có chung một câu trả lời: các điểm của mặt phẳng có thể cộng với nhau như mũi tên và nhân với nhau như số.
+Một chiếc thuyền hướng thẳng sang bờ bên kia của một con sông với tốc độ 4 km/h, và dòng nước đẩy nó xuôi dòng với tốc độ 3 km/h. Thuyền cập bờ ở đâu, và nó đi nhanh bao nhiêu? Hãy nhân mọi điểm của một tam giác với số $1 + i$. Tam giác thay đổi thế nào? Câu hỏi thứ nhất nói về những mũi tên cộng được với nhau, còn câu hỏi thứ hai nói về những số có bình phương có thể âm. Cuốn sách này cho thấy hai câu hỏi có chung một câu trả lời: các điểm của mặt phẳng có thể cộng với nhau như mũi tên và nhân với nhau như số.
 
 ## Vì sao nên đọc
 

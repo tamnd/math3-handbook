@@ -2775,16 +2775,16 @@
 - id: speed
   term:
     en: speed
-    vi: vận tốc
+    vi: tốc độ
   forms:
     en: [speeds, steady speed]
-    vi: [vận tốc đều]
+    vi: [tốc độ đều]
   home: S9/04-speed/01-how-fast
   prerequisites: [rate, length]
 - id: average-speed
   term:
     en: average speed
-    vi: vận tốc trung bình
+    vi: tốc độ trung bình
   forms:
     en: [average speeds]
   home: S9/04-speed/04-average-speed

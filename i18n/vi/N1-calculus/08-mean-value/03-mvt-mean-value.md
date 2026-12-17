@@ -20,7 +20,7 @@ Gọi $m = \big(f(b) - f(a)\big)/(b - a)$ là hệ số góc của dây cung, v�
 ::: lean thm:mean-value
 :::
 
-**Định lý giá trị trung bình** là tên gọi của @thm:mean-value. Theo ngôn ngữ chuyển động, gọi $f(t)$ là vị trí của một chiếc ô tô tại thời điểm $t$. Khi đó vế phải của @eq:mvt-mean-value là vận tốc trung bình trên $[a, b]$, và $f'(c)$ là vận tốc tại thời điểm $c$. Định lý cho ta thời điểm ở phần mở đầu, lúc vận tốc bằng vận tốc trung bình. Hai dạng khác của @eq:mvt-mean-value rất hay dùng. Dạng thứ nhất là
+**Định lý giá trị trung bình** là tên gọi của @thm:mean-value. Theo ngôn ngữ chuyển động, gọi $f(t)$ là vị trí của một chiếc ô tô tại thời điểm $t$. Khi đó vế phải của @eq:mvt-mean-value là tốc độ trung bình trên $[a, b]$, và $f'(c)$ là tốc độ tại thời điểm $c$. Định lý cho ta thời điểm ở phần mở đầu, lúc tốc độ bằng tốc độ trung bình. Hai dạng khác của @eq:mvt-mean-value rất hay dùng. Dạng thứ nhất là
 $$ f(b) - f(a) = f'(c)\,(b - a) . $$
 Dạng thứ hai đặt $b = a + h$ và viết $c = a + \theta h$ với $0 < \theta < 1$:
 $$ f(a + h) = f(a) + f'(a + \theta h)\, h . $$
@@ -56,5 +56,5 @@ Với $g(x) = x$, định lý này chính là định lý giá trị trung bình
 ::: check chk:mvt-mean-value
 1. Tìm mọi điểm $c$ mà định lý giá trị trung bình cho với $x^3$ trên $[0, 3]$.
 2. Dùng định lý giá trị trung bình để chứng minh $\sqrt{1 + x} < 1 + \tfrac x2$ với $x > 0$.
-3. Một chiếc ô tô đi được 100 kilômét trong 70 phút. Chứng minh rằng tại một thời điểm nào đó, vận tốc của nó lớn hơn 85 kilômét mỗi giờ.
+3. Một chiếc ô tô đi được 100 kilômét trong 70 phút. Chứng minh rằng tại một thời điểm nào đó, tốc độ của nó lớn hơn 85 kilômét mỗi giờ.
 :::

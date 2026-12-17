@@ -37,7 +37,7 @@ Cho $\mathbf{a} \ne \mathbf{0}$ trong $\mathbb{R}^n$, $b$ là một số, và $\
 :::
 
 ::: exercise exr:lag-snell {level=2}
-Ánh sáng đi từ điểm $A = (0, a)$ phía trên đường thẳng $y = 0$ đến điểm $B = (d, -b)$ phía dưới nó, với $a, b, d > 0$. Vận tốc của nó là $v_1$ phía trên đường thẳng và $v_2$ phía dưới, và nó đi theo đường mất ít thời gian nhất, thẳng ở mỗi phía. Gọi $\theta_1$ và $\theta_2$ là góc của hai đoạn thẳng với phương thẳng đứng.
+Ánh sáng đi từ điểm $A = (0, a)$ phía trên đường thẳng $y = 0$ đến điểm $B = (d, -b)$ phía dưới nó, với $a, b, d > 0$. Tốc độ của nó là $v_1$ phía trên đường thẳng và $v_2$ phía dưới, và nó đi theo đường mất ít thời gian nhất, thẳng ở mỗi phía. Gọi $\theta_1$ và $\theta_2$ là góc của hai đoạn thẳng với phương thẳng đứng.
 
 1. Viết thời gian $T$ như một hàm của $\theta_1$ và $\theta_2$, và viết điều kiện đường đi kết thúc tại $B$ thành một ràng buộc trên $\theta_1$ và $\theta_2$.
 2. Chứng minh bằng một nhân tử rằng tại thời gian nhỏ nhất $\sin\theta_1 / v_1 = \sin\theta_2 / v_2$. Đây là định luật khúc xạ Snell.

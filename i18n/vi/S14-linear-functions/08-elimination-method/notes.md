@@ -22,4 +22,4 @@ Chương 9 khớp các đường thẳng với dữ liệu, và Chương 10 so s
 
 ## Sách tham khảo
 
-Rusczyk [@rusczyk2007] giải nhiều hệ bằng phương pháp cộng đại số, với các câu chuyện về vận tốc, hỗn hợp và chữ số. Gelfand, Glagoleva và Kirillov [@gelfand1990] giải thích các trường hợp đặc biệt bằng các đường thẳng trong mặt phẳng. Wu [@wu2020] chứng minh rằng cộng một bội của một phương trình vào phương trình kia giữ nguyên các nghiệm, như trong @thm:elm-add. Sách lớp 8 của Nhật Bản [@kodaira1992c] dạy phương pháp cộng đại số bằng phép cộng và phép trừ, và so sánh nó với phương pháp thế.
+Rusczyk [@rusczyk2007] giải nhiều hệ bằng phương pháp cộng đại số, với các câu chuyện về tốc độ, hỗn hợp và chữ số. Gelfand, Glagoleva và Kirillov [@gelfand1990] giải thích các trường hợp đặc biệt bằng các đường thẳng trong mặt phẳng. Wu [@wu2020] chứng minh rằng cộng một bội của một phương trình vào phương trình kia giữ nguyên các nghiệm, như trong @thm:elm-add. Sách lớp 8 của Nhật Bản [@kodaira1992c] dạy phương pháp cộng đại số bằng phép cộng và phép trừ, và so sánh nó với phương pháp thế.

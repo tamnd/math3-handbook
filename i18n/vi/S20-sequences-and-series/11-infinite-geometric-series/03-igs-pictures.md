@@ -15,7 +15,7 @@ Chương 10 đã kể câu chuyện của Zeno về Achilles và con rùa trong 
 ::: example ex:igs-race (Mọi cuộc đua của Achilles)
 Achilles chạy $v$ m mỗi giây, con rùa đi $w$ m mỗi giây với $0 < w < v$, và con rùa xuất phát ở phía trước $d$ m. Lượt đuổi thứ nhất mất $\frac{d}{v}$ s. Trong thời gian đó, con rùa đi được $\frac{dw}{v}$ m, nên lượt đuổi thứ hai mất $\frac{d}{v} \cdot \frac{w}{v}$ s. Mỗi lượt đuổi mất $\frac{w}{v}$ thời gian của lượt trước. Vậy các thời gian tạo thành một chuỗi cấp số nhân với $a = \frac{d}{v}$ và $r = \frac{w}{v} < 1$, và tổng thời gian là
 $$ \frac{d/v}{1 - w/v} = \frac{d}{v - w} \text{ s}. $$
-Đây là khoảng cách lúc xuất phát chia cho hiệu của hai vận tốc. Đại số cho cùng câu trả lời: $vt = d + wt$ khi $t = \frac{d}{v - w}$. Với $v = 10$, $w = 1$ và $d = 10$, thời gian là $\frac{10}{9}$ s, như trong @ex:inf-achilles.
+Đây là khoảng cách lúc xuất phát chia cho hiệu của hai tốc độ. Đại số cho cùng câu trả lời: $vt = d + wt$ khi $t = \frac{d}{v - w}$. Với $v = 10$, $w = 1$ và $d = 10$, thời gian là $\frac{10}{9}$ s, như trong @ex:inf-achilles.
 :::
 
 Danh sách không có điểm kết thúc của các lượt đuổi chỉ mất một thời gian hữu hạn, vì các thời gian tạo thành một chuỗi cấp số nhân có công bội nhỏ hơn 1.

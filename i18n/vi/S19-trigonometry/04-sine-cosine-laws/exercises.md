@@ -53,7 +53,7 @@ Một hình bình hành có các cạnh 6 và 10, và một trong các góc củ
 :::
 
 ::: exercise exr:law-ships {level=2}
-Hai con tàu rời một cảng cùng một lúc. Một con tàu đi với vận tốc 18 km/h theo phương vị $040^\circ$, và con tàu kia đi với vận tốc 24 km/h theo phương vị $155^\circ$. Sau 2 giờ, chúng cách nhau bao xa?
+Hai con tàu rời một cảng cùng một lúc. Một con tàu đi với tốc độ 18 km/h theo phương vị $040^\circ$, và con tàu kia đi với tốc độ 24 km/h theo phương vị $155^\circ$. Sau 2 giờ, chúng cách nhau bao xa?
 :::
 
 ::: exercise exr:law-area-angles {level=2}

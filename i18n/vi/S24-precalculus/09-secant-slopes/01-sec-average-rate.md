@@ -12,11 +12,11 @@ Một hòn đá rơi từ một cây cầu cao. Sau $t$ giây nó đã rơi đư
 |---|---|---|---|---|---|
 | $d(t)$ (m) | 0 | 5 | 20 | 45 | 80 |
 
-Từ $t = 1$ đến $t = 3$ hòn đá rơi $45 - 5 = 40$ mét trong 2 giây, nên vận tốc trung bình của nó là $\frac{40}{2} = 20$ mét trên giây. Từ $t = 1$ đến $t = 2$ nó rơi 15 mét trong 1 giây, và từ $t = 2$ đến $t = 3$ nó rơi 25 mét. Hòn đá rơi nhanh dần, và mỗi vận tốc trung bình thuộc về một khoảng thời gian, không thuộc về một thời điểm.
+Từ $t = 1$ đến $t = 3$ hòn đá rơi $45 - 5 = 40$ mét trong 2 giây, nên tốc độ trung bình của nó là $\frac{40}{2} = 20$ mét trên giây. Từ $t = 1$ đến $t = 2$ nó rơi 15 mét trong 1 giây, và từ $t = 2$ đến $t = 3$ nó rơi 25 mét. Hòn đá rơi nhanh dần, và mỗi tốc độ trung bình thuộc về một khoảng thời gian, không thuộc về một thời điểm.
 
 ## Tốc độ thay đổi trung bình
 
-Vận tốc trung bình là độ thay đổi của quãng đường chia cho độ thay đổi của thời gian. Cùng thương ấy có nghĩa với mọi hàm số.
+Tốc độ trung bình là độ thay đổi của quãng đường chia cho độ thay đổi của thời gian. Cùng thương ấy có nghĩa với mọi hàm số.
 
 ::: definition def:sec-average (Tốc độ thay đổi trung bình)
 Cho $f$ là một hàm số xác định trên một đoạn chứa $a$ và $a + h$, với $h \ne 0$. **Tốc độ thay đổi trung bình** của $f$ giữa $a$ và $a + h$ là
@@ -67,12 +67,12 @@ Nếu $f(x) = mx + c$ thì $\frac{f(a + h) - f(a)}{h} = \frac{m(a + h) + c - ma 
 
 ## Tốc độ trong thực tế
 
-Với hòn đá rơi, vận tốc trung bình giữa $1$ và $1 + h$ giây là
+Với hòn đá rơi, tốc độ trung bình giữa $1$ và $1 + h$ giây là
 $$ \frac{5(1 + h)^2 - 5}{h} = 5(2 + h) = 10 + 5h $$
 mét trên giây, theo @ex:sec-square. Với $h = 2$ nó bằng 20, với $h = 1$ nó bằng 15, và với $h = 0.5$ nó bằng $12.5$. @fig:sec-speed vẽ hai cát tuyến như vậy trên đồ thị quãng đường theo thời gian. Cát tuyến càng dốc thì hòn đá rơi càng nhanh trên đoạn đó.
 
 ::: figure fig:sec-speed {fig=s24-sec-speed width=0.75}
-Quãng đường $d = 5t^2$ mà một hòn đá rơi được, theo thời gian $t$. Cát tuyến từ $t = 1$ đến $t = 3$ có hệ số góc 20, và cát tuyến từ $t = 1$ đến $t = 2$ có hệ số góc 15: đó là các vận tốc trung bình tính bằng mét trên giây.
+Quãng đường $d = 5t^2$ mà một hòn đá rơi được, theo thời gian $t$. Cát tuyến từ $t = 1$ đến $t = 3$ có hệ số góc 20, và cát tuyến từ $t = 1$ đến $t = 2$ có hệ số góc 15: đó là các tốc độ trung bình tính bằng mét trên giây.
 :::
 
 ::: example ex:sec-population (Một quần thể đang tăng)
@@ -80,7 +80,7 @@ Một mẻ cấy vi khuẩn lúc đầu có 1000 tế bào và tăng gấp đôi
 :::
 
 ::: pitfall pit:sec-average-of-rates (Tốc độ trung bình không phải là trung bình của các tốc độ)
-Một người đi xe đạp đi 30 km đến một thị trấn với vận tốc 15 km/h và quay về với vận tốc 10 km/h. Vận tốc trung bình không phải là $\frac{15 + 10}{2} = 12.5$ km/h. Chiều đi mất 2 giờ và chiều về mất 3 giờ, nên vận tốc trung bình là $\frac{60}{5} = 12$ km/h. Hãy chia tổng độ thay đổi cho tổng thời gian. Quy tắc “lấy trung bình các tốc độ” chỉ đúng khi các khoảng thời gian dài bằng nhau.
+Một người đi xe đạp đi 30 km đến một thị trấn với tốc độ 15 km/h và quay về với tốc độ 10 km/h. Tốc độ trung bình không phải là $\frac{15 + 10}{2} = 12.5$ km/h. Chiều đi mất 2 giờ và chiều về mất 3 giờ, nên tốc độ trung bình là $\frac{60}{5} = 12$ km/h. Hãy chia tổng độ thay đổi cho tổng thời gian. Quy tắc “lấy trung bình các tốc độ” chỉ đúng khi các khoảng thời gian dài bằng nhau.
 :::
 
 ::: check chk:sec-average-rate

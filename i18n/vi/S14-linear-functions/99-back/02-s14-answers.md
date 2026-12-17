@@ -13,7 +13,7 @@ reviewed_by: ""
 1. $(-3) \times 4 + 7 = -12 + 7 = -5$, $5 - (-6) = 5 + 6 = 11$ và $\dfrac{-12}{-3} = 4$. (S10, các chương 3 đến 6.)
 2. $\tfrac{2}{3} - \tfrac{5}{6} = \tfrac{4}{6} - \tfrac{5}{6} = -\tfrac{1}{6}$ và $(-\tfrac{3}{4}) \times \tfrac{8}{9} = -\tfrac{24}{36} = -\tfrac{2}{3}$. (S10, Chương 9.)
 3. $A(2, -3)$ nằm trong góc phần tư thứ IV, và $B(-4, 1)$ nằm trong góc phần tư thứ II. Điểm $C(0, 5)$ nằm trên trục $y$, nên nó không thuộc góc phần tư nào. (S10, Chương 11.)
-4. Vận tốc là $180 \div 2 = 90$ km mỗi giờ, nên trong 5 giờ xe đi được $90 \times 5 = 450$ km. (S9, Chương 4.)
+4. Tốc độ là $180 \div 2 = 90$ km mỗi giờ, nên trong 5 giờ xe đi được $90 \times 5 = 450$ km. (S9, Chương 4.)
 5. Túi nhỏ giá $12 \div 3 = 4$ cho mỗi ki-lô-gam, và túi lớn giá $15 \div 5 = 3$ cho mỗi ki-lô-gam. Túi 5 kg mua lợi hơn. (S9, Chương 3.)
 6. Mỗi $y$ gấp 3 lần $x$ của nó: $6 \div 2 = 3$ và $15 \div 5 = 3$. Hệ số tỉ lệ là 3, và số còn thiếu là $3 \times 8 = 24$. (S9, Chương 9.)
 7. $4 \times (-2) - 7 = -8 - 7 = -15$. (S11, Chương 1.)

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một vận tốc trung bình thuộc về một khoảng thời gian. Đồng hồ tốc độ cho một vận tốc tại một thời điểm. Để đi từ cái thứ nhất tới cái thứ hai, ta làm khoảng thời gian ngắn dần, ngắn dần, và quan sát các tốc độ trung bình. Trên hình vẽ, điểm thứ hai của cát tuyến trượt dọc theo đường cong về phía điểm thứ nhất.
+Một tốc độ trung bình thuộc về một khoảng thời gian. Đồng hồ tốc độ cho một tốc độ tại một thời điểm. Để đi từ cái thứ nhất tới cái thứ hai, ta làm khoảng thời gian ngắn dần, ngắn dần, và quan sát các tốc độ trung bình. Trên hình vẽ, điểm thứ hai của cát tuyến trượt dọc theo đường cong về phía điểm thứ nhất.
 
 ## Bảng từ cả hai phía
 
@@ -53,7 +53,7 @@ Cho $h_n \ne 0$ và $h_n \to 0$. Theo @thm:sql-rules, $2a + h_n \to 2a + 0 = 2a$
 
 Đây là tiếp tuyến của @prop:sys-tangent-slope trong S15, nơi nó là đường thẳng duy nhất với hệ số góc ấy cắt parabol tại một điểm. Định nghĩa mới không cần đến hình dạng đặc biệt của parabol, nên nó dùng được cho mọi đường cong.
 
-Ý tưởng giống như với vận tốc trong @sec:pmc-speed, nơi bước thời gian co lại. Với hòn đá rơi của @sec:sec-average-rate, vận tốc trung bình giữa $1$ và $1 + h$ giây là $10 + 5h$, dần tới 10 với mọi dãy các bước $h_n \to 0$. Vậy tại thời điểm $t = 1$, hòn đá rơi với vận tốc 10 mét trên giây. Đó là con số mà đồng hồ tốc độ sẽ cho, nếu hòn đá có một chiếc.
+Ý tưởng giống như với vận tốc trong @sec:pmc-speed, nơi bước thời gian co lại. Với hòn đá rơi của @sec:sec-average-rate, tốc độ trung bình giữa $1$ và $1 + h$ giây là $10 + 5h$, dần tới 10 với mọi dãy các bước $h_n \to 0$. Vậy tại thời điểm $t = 1$, hòn đá rơi với tốc độ 10 mét trên giây. Đó là con số mà đồng hồ tốc độ sẽ cho, nếu hòn đá có một chiếc.
 
 ::: pitfall pit:sec-zero (Đừng thay h = 0 vào thương)
 Thương $\frac{(1 + h)^2 - 1}{h}$ tại $h = 0$ là $\frac00$, không có giá trị. Nó không có nghĩa là 0, 1 hay “bất cứ số nào”. Hãy rút gọn trước, chia cho $h \ne 0$, và chỉ sau đó mới cho $h$ tiến về 0.

@@ -27,8 +27,8 @@ Sau chương này bạn có thể:
 - giải thích bằng các hình chữ nhật vì sao gấp đôi một đại lượng thì đại lượng kia giảm một nửa;
 - vẽ đồ thị của một quan hệ tỉ lệ nghịch và nói vì sao nó là một đường cong không bao giờ chạm các trục;
 - quyết định bằng một bảng hai đại lượng tỉ lệ thuận, tỉ lệ nghịch hay không phải cả hai;
-- giải các bài toán về người làm việc, vận tốc và thời gian, thức ăn và gạch lát, và nói giả thiết mà mỗi bài toán cần.
+- giải các bài toán về người làm việc, tốc độ và thời gian, thức ăn và gạch lát, và nói giả thiết mà mỗi bài toán cần.
 
 ## Trước khi bắt đầu
 
-Bạn cần [[ratio-table|bảng tỉ số]] của Chương 2, [[speed|vận tốc]] là quãng đường chia cho thời gian ở Chương 4, và [[proportional-relationship|quan hệ tỉ lệ thuận]] cùng đồ thị của chúng ở Chương 9. Từ các cuốn sách trước bạn cần diện tích của một hình chữ nhật là chiều dài nhân chiều rộng (S7, Chương 6), và các điểm trên một lưới (S8, Chương 5).
+Bạn cần [[ratio-table|bảng tỉ số]] của Chương 2, [[speed|tốc độ]] là quãng đường chia cho thời gian ở Chương 4, và [[proportional-relationship|quan hệ tỉ lệ thuận]] cùng đồ thị của chúng ở Chương 9. Từ các cuốn sách trước bạn cần diện tích của một hình chữ nhật là chiều dài nhân chiều rộng (S7, Chương 6), và các điểm trên một lưới (S8, Chương 5).

@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:elm-choosing
 1. Phương trình thứ nhất cho sẵn $y$, nên phương pháp thế ngắn: $3x + 2(2x - 1) = 12$, nên $7x = 14$, $x = 2$ và $y = 3$. Thử lại: $6 + 6 = 12$.
 2. Ở đây $s = \frac{22 + 23}{9} = 5$ và $t = \frac{22 - 23}{1} = -1$. Vậy $x = \frac{5 - 1}{2} = 2$ và $y = \frac{5 + 1}{2} = 3$. Thử lại: $10 + 12 = 22$ và $8 + 15 = 23$.
-3. Khi xuôi gió, vận tốc là $600 \div 2 = 300$ km/h, và khi ngược gió là $600 \div 3 = 200$ km/h. Vậy $p + w = 300$ và $p - w = 200$. Cộng: $2p = 500$, nên $p = 250$ và $w = 50$. Máy bay bay 250 km/h khi không có gió, và gió thổi với vận tốc 50 km/h.
+3. Khi xuôi gió, tốc độ là $600 \div 2 = 300$ km/h, và khi ngược gió là $600 \div 3 = 200$ km/h. Vậy $p + w = 300$ và $p - w = 200$. Cộng: $2p = 500$, nên $p = 250$ và $w = 50$. Máy bay bay 250 km/h khi không có gió, và gió thổi với tốc độ 50 km/h.
 4. Gọi giá một quả táo là $a$ và giá một quả lê là $p$: $2a + 3p = 19$, $3a + 2p = 21$. Theo @prop:elm-swap, $a + p = \frac{40}{5} = 8$ và $a - p = \frac{19 - 21}{2 - 3} = 2$. Vậy $a = 5$ và $p = 3$. Thử lại: $10 + 9 = 19$ và $15 + 6 = 21$.
 :::
 
@@ -86,7 +86,7 @@ Gọi giá một quyển vở là $n$ và giá một cây bút là $p$: $4n + 3p
 :::
 
 ::: solution exr:elm-boat
-Khi xuôi dòng, vận tốc là $36 \div 2 = 18$ km/h, và khi ngược dòng là $36 \div 3 = 12$ km/h. Vậy $b + c = 18$ và $b - c = 12$. Cộng: $2b = 30$, nên $b = 15$ và $c = 3$. Thuyền đi 15 km/h khi nước yên lặng, và dòng nước chảy 3 km/h.
+Khi xuôi dòng, tốc độ là $36 \div 2 = 18$ km/h, và khi ngược dòng là $36 \div 3 = 12$ km/h. Vậy $b + c = 18$ và $b - c = 12$. Cộng: $2b = 30$, nên $b = 15$ và $c = 3$. Thuyền đi 15 km/h khi nước yên lặng, và dòng nước chảy 3 km/h.
 :::
 
 ::: solution exr:elm-tickets

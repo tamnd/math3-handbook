@@ -20,7 +20,7 @@ Muhammad ibn Musa al-Khwarizmi làm việc ở Baghdad vào đầu những năm 
 
 Ba trường hợp này còn trở lại ở nhiều chỗ. Trong một tập sau, bạn sẽ giải cùng lúc hai phương trình bậc nhất hai ẩn. Mỗi phương trình là một đường thẳng, và hai đường thẳng thì cắt nhau tại một điểm, không bao giờ cắt nhau, hoặc trùng nhau. Đó lại là các trường hợp một nghiệm, vô nghiệm, và mọi điểm của một đường thẳng. Phương trình bậc hai, chẳng hạn $x^2 = 9$, có thể có hai nghiệm, một nghiệm hoặc vô nghiệm. Ở đó, bình phương hai vế và chia cho một biểu thức chứa ẩn trở thành những bước làm thường ngày, và các cách kiểm tra ở @sec:steps-that-change-solutions trở thành những thói quen thường ngày.
 
-Tham số có mặt ở khắp nơi trong toán học và khoa học. Một công thức như $d = vt$ có tham số $v$ khi bạn hỏi một chuyến đi mất bao lâu với một vận tốc cố định. Trong thư viện Mathlib của Lean [@mathlib2026], những sự kiện như định lý về $ax = b$ được suy ra từ các quy tắc chung về phép chia cho một số khác $0$.
+Tham số có mặt ở khắp nơi trong toán học và khoa học. Một công thức như $d = vt$ có tham số $v$ khi bạn hỏi một chuyến đi mất bao lâu với một tốc độ cố định. Trong thư viện Mathlib của Lean [@mathlib2026], những sự kiện như định lý về $ax = b$ được suy ra từ các quy tắc chung về phép chia cho một số khác $0$.
 
 ## Sách tham khảo
 

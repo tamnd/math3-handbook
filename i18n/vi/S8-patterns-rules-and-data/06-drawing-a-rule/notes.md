@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Bạn có biết? Hơn 600 năm trước, Nicole Oresme là một học giả ở Paris, và về sau là một giám mục ở Normandy. Ông vẽ các hình cho thấy một đại lượng thay đổi theo một đại lượng khác như thế nào, chẳng hạn một vận tốc thay đổi theo thời gian [@oconnor2003o]. Ông thấy rằng một bảng giá trị và một hình vẽ của các giá trị đó chứa cùng những điều như nhau. Các đồ thị kiểu này phải rất lâu sau mới trở nên phổ biến, nhưng ý tưởng của Oresme chính là ý tưởng của chương này: một quy tắc có thể được vẽ ra.
+Bạn có biết? Hơn 600 năm trước, Nicole Oresme là một học giả ở Paris, và về sau là một giám mục ở Normandy. Ông vẽ các hình cho thấy một đại lượng thay đổi theo một đại lượng khác như thế nào, chẳng hạn một tốc độ thay đổi theo thời gian [@oconnor2003o]. Ông thấy rằng một bảng giá trị và một hình vẽ của các giá trị đó chứa cùng những điều như nhau. Các đồ thị kiểu này phải rất lâu sau mới trở nên phổ biến, nhưng ý tưởng của Oresme chính là ý tưởng của chương này: một quy tắc có thể được vẽ ra.
 :::
 
 ## Kiến thức này dẫn tới đâu

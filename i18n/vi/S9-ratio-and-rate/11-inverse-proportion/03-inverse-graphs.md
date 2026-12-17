@@ -36,7 +36,7 @@ Bước 5. Biểu diễn sáu điểm $(1, 12)$, $(2, 6)$, $(3, 4)$, $(4, 3)$, $
 Bước 6. Nếu các đại lượng có thể nhận các giá trị nằm giữa các điểm, hãy nối các điểm bằng một đường cong trơn. Đừng dùng thước kẻ.
 :::
 
-Ở Bước 6, hãy nghĩ về câu chuyện. Một thời gian hay một vận tốc có thể là 2.5 hay 7.2, nên đường cong có nghĩa ở giữa các điểm. Số thợ sơn phải là một số tự nhiên. Với những người thợ sơn, các điểm kể câu chuyện, còn đường cong chỉ giúp mắt nhìn.
+Ở Bước 6, hãy nghĩ về câu chuyện. Một thời gian hay một tốc độ có thể là 2.5 hay 7.2, nên đường cong có nghĩa ở giữa các điểm. Số thợ sơn phải là một số tự nhiên. Với những người thợ sơn, các điểm kể câu chuyện, còn đường cong chỉ giúp mắt nhìn.
 
 ## Các hình chữ nhật dưới đường cong
 

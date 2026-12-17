@@ -56,7 +56,7 @@ Một trang trại nuôi gà và thỏ, có 10 cái đầu và 25 cái chân. H�
 Một câu chuyện cần hai dữ kiện khác nhau. Giả sử một hình chữ nhật có chu vi 30 m, và nửa chu vi của nó là 15 m. Với chiều rộng $x$ m và chiều dài $y$ m, các dữ kiện cho $2x + 2y = 30$ và $x + y = 15$. Theo @prop:tcs-multiply, hai phương trình này có cùng các nghiệm, nên dữ kiện thứ hai không nói thêm điều gì mới. Hệ có vô số nghiệm, và câu chuyện không xác định được hình chữ nhật.
 
 ::: pitfall pit:tcs-units (Hai đơn vị trong một câu chuyện)
-Một chuyến đi dài 35 km mất 2 giờ: $x$ giờ đi bộ với vận tốc 5 km một giờ, và $y$ giờ đi xe buýt với vận tốc 30 km một giờ. Bao viết $x + y = 120$ cho thời gian tính bằng phút và $5x + 30y = 35$ tính bằng giờ. Hai phương trình của bạn ấy dùng hai đơn vị khác nhau cho cùng các ẩn, nên hệ bị sai. Tính bằng giờ, $x + y = 2$, và @prop:tcs-steps cho $x = \frac{35 - 60}{5 - 30} = 1$ và $y = 1$. Hãy chọn một đơn vị cho mỗi ẩn, và giữ nguyên nó trong mọi phương trình.
+Một chuyến đi dài 35 km mất 2 giờ: $x$ giờ đi bộ với tốc độ 5 km một giờ, và $y$ giờ đi xe buýt với tốc độ 30 km một giờ. Bao viết $x + y = 120$ cho thời gian tính bằng phút và $5x + 30y = 35$ tính bằng giờ. Hai phương trình của bạn ấy dùng hai đơn vị khác nhau cho cùng các ẩn, nên hệ bị sai. Tính bằng giờ, $x + y = 2$, và @prop:tcs-steps cho $x = \frac{35 - 60}{5 - 30} = 1$ và $y = 1$. Hãy chọn một đơn vị cho mỗi ẩn, và giữ nguyên nó trong mọi phương trình.
 :::
 
 ::: check chk:tcs-stories

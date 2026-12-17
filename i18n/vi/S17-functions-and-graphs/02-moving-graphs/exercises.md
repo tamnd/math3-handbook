@@ -123,7 +123,7 @@ Cho $m \ne 0$. Chứng tỏ rằng đường thẳng $y = mx + c$ là ảnh củ
 :::
 
 ::: exercise exr:tr-merton {level=4 source=oconnor2003o}
-Vào thế kỷ thứ mười bốn, Oresme đề xuất vẽ đồ thị của một đại lượng phụ thuộc vào một đại lượng khác. Ông là người đầu tiên chứng minh một quy tắc của trường phái Merton về chuyển động. Nếu vận tốc tăng đều, thì quãng đường đi được trong thời gian $T$ bằng quãng đường đi với một vận tốc không đổi, bằng vận tốc tại thời điểm chính giữa $\frac T2$.
+Vào thế kỷ thứ mười bốn, Oresme đề xuất vẽ đồ thị của một đại lượng phụ thuộc vào một đại lượng khác. Ông là người đầu tiên chứng minh một quy tắc của trường phái Merton về chuyển động. Nếu tốc độ tăng đều, thì quãng đường đi được trong thời gian $T$ bằng quãng đường đi với một tốc độ không đổi, bằng tốc độ tại thời điểm chính giữa $\frac T2$.
 
 (a) Chứng tỏ rằng phép quay nửa vòng quanh điểm $(m, c)$ biến $(p, q)$ thành $(2m - p, 2c - q)$. Dùng @thm:tr-combined để chứng tỏ rằng đồ thị của $y = 2c - f(2m - x)$ là ảnh của đồ thị của $f$ qua phép quay nửa vòng này.
 

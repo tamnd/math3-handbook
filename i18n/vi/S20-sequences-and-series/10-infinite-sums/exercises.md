@@ -31,7 +31,7 @@ Chứng tỏ rằng các tổng riêng của $10 + 7 + 4 + 1 - 2 - \dots$ xuốn
 :::
 
 ::: exercise exr:inf-hare {level=2}
-Một con thỏ chạy với vận tốc $8$ m/s và một con rùa đi với vận tốc $0.8$ m/s. Con rùa xuất phát ở phía trước $72$ m. Viết thời gian của ba chặng đầu tiên của cuộc đuổi của Zeno, tìm tổng thời gian dưới dạng tổng của một chuỗi, và kiểm tra nó bằng một phương trình.
+Một con thỏ chạy với tốc độ $8$ m/s và một con rùa đi với tốc độ $0.8$ m/s. Con rùa xuất phát ở phía trước $72$ m. Viết thời gian của ba chặng đầu tiên của cuộc đuổi của Zeno, tìm tổng thời gian dưới dạng tổng của một chuỗi, và kiểm tra nó bằng một phương trình.
 :::
 
 ::: exercise exr:inf-odd-pairs {level=2}

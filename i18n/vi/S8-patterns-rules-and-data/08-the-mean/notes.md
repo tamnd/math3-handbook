@@ -12,7 +12,7 @@ Bạn có biết? Thomas Simpson là con trai của một người thợ dệt �
 
 ## Kiến thức này dẫn tới đâu
 
-Ở Chương 9, bạn chọn một biểu đồ để biểu diễn một dãy dữ liệu, và số trung bình cộng có thể được vẽ trên biểu đồ thành một đường nằm ngang. Ở S9 (Tỉ số và tỉ lệ), bạn gặp vận tốc trung bình của một chuyến đi, tức là phần chia công bằng của quãng đường cho mỗi giờ. Ở S13 (Dữ liệu và xác suất), bạn gặp những cách khác để mô tả phần giữa của một dãy số, và bạn học khi nào thì dùng mỗi cách. Ở đó bạn cũng đo xem dữ liệu trải rộng ra xa phần giữa đến mức nào.
+Ở Chương 9, bạn chọn một biểu đồ để biểu diễn một dãy dữ liệu, và số trung bình cộng có thể được vẽ trên biểu đồ thành một đường nằm ngang. Ở S9 (Tỉ số và tỉ lệ), bạn gặp tốc độ trung bình của một chuyến đi, tức là phần chia công bằng của quãng đường cho mỗi giờ. Ở S13 (Dữ liệu và xác suất), bạn gặp những cách khác để mô tả phần giữa của một dãy số, và bạn học khi nào thì dùng mỗi cách. Ở đó bạn cũng đo xem dữ liệu trải rộng ra xa phần giữa đến mức nào.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

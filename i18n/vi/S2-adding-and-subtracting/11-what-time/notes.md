@@ -12,7 +12,7 @@ Bạn có biết? Vì sao một giờ có 60 phút, mà không phải 100? Kho�
 
 ## Tiếp theo là gì
 
-Ở quyển sách tiếp theo, bạn gặp giây, và đồng hồ 24 giờ, trong đó 3 giờ chiều là 15:00. Bạn cũng đọc lịch với tháng và năm. Sau này, thời gian được dùng cùng với vận tốc: một chiếc ô tô đi được 60 km trong một giờ. Và cơ số 60 của thời gian quay trở lại với góc, khi một vòng quay trọn vẹn có 360 độ.
+Ở quyển sách tiếp theo, bạn gặp giây, và đồng hồ 24 giờ, trong đó 3 giờ chiều là 15:00. Bạn cũng đọc lịch với tháng và năm. Sau này, thời gian được dùng cùng với tốc độ: một chiếc ô tô đi được 60 km trong một giờ. Và cơ số 60 của thời gian quay trở lại với góc, khi một vòng quay trọn vẹn có 360 độ.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

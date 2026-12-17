@@ -20,7 +20,7 @@ reviewed_by: ""
 8. $0.4 \cdot 15 = 6$ và $4.5 \div 0.5 = 9$. (S6, Chương 5 và 6.)
 9. 8 cốc. Lượng nước lọc gấp 4 lần trong công thức, nên lượng nước quả cũng gấp 4 lần: $4 \cdot 2 = 8$. (S9, Chương 2.)
 10. 30 % của 70 là 21. Giá tăng thêm 15 % của 80, tức là 12, nên giá mới là 92. (S9, Chương 6 và 7.)
-11. Vận tốc là $240 \div 3 = 80$ km/h. Đi 200 km mất $200 \div 80 = 2.5$ giờ, tức là 2 giờ 30 phút. (S9, Chương 4.)
+11. Tốc độ là $240 \div 3 = 80$ km/h. Đi 200 km mất $200 \div 80 = 2.5$ giờ, tức là 2 giờ 30 phút. (S9, Chương 4.)
 12. $k = 10 \div 4 = 2.5$, nên $y = 2.5x$. Khi $x = 7$ thì $y = 17.5$. (S9, Chương 9.)
 13. 7. Làm ngược các bước theo thứ tự ngược lại: $26 - 5 = 21$ và $21 \div 3 = 7$. Thử lại: $7 \cdot 3 + 5 = 26$. (S8, Chương 7.)
 14. Chu vi là $7 + 3 + 7 + 3 = 20$ cm, và diện tích là $7 \cdot 3 = 21\ \text{cm}^2$. (S7, Chương 5 và 6.)

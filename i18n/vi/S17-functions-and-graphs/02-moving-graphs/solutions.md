@@ -168,5 +168,5 @@ Các phép biến đổi theo phương thẳng đứng: co giãn $y = x$ với h
 :::
 
 ::: hint exr:tr-merton
-(a) Trung điểm của $(p, q)$ và $(2m - p, 2c - q)$ là $(m, c)$. Trong @thm:tr-combined, lấy $a = -1$, $b = -1$, $h = 2m$ và $k = 2c$. (b) $2c - v(T - t) = 2u + rT - u - rT + rt = u + rt$. (c) Trên $[0, m]$, đồ thị nằm dưới đường thẳng $y = c$, và trên $[m, T]$, đồ thị nằm trên đường thẳng đó. Phép quay nửa vòng biến phần thiếu dưới $y = c$ ở bên trái thành phần nằm trên $y = c$ ở bên phải. Vậy diện tích bằng diện tích của hình chữ nhật có chiều rộng $T$ và chiều cao $c$. (d) Vận tốc tại thời điểm 5 giây là 5 m mỗi giây, nên quãng đường là $10 \cdot 5 = 50$ m.
+(a) Trung điểm của $(p, q)$ và $(2m - p, 2c - q)$ là $(m, c)$. Trong @thm:tr-combined, lấy $a = -1$, $b = -1$, $h = 2m$ và $k = 2c$. (b) $2c - v(T - t) = 2u + rT - u - rT + rt = u + rt$. (c) Trên $[0, m]$, đồ thị nằm dưới đường thẳng $y = c$, và trên $[m, T]$, đồ thị nằm trên đường thẳng đó. Phép quay nửa vòng biến phần thiếu dưới $y = c$ ở bên trái thành phần nằm trên $y = c$ ở bên phải. Vậy diện tích bằng diện tích của hình chữ nhật có chiều rộng $T$ và chiều cao $c$. (d) Tốc độ tại thời điểm 5 giây là 5 m mỗi giây, nên quãng đường là $10 \cdot 5 = 50$ m.
 :::

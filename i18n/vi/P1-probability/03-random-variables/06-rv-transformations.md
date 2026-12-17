@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một xưởng đo chiều dài $X$ của một chi tiết theo xentimét, còn bản báo cáo ghi nó theo milimét, tức là $10X$. Một nhà vật lý biết vận tốc $V$ của một hạt và muốn biết năng lượng $\frac12 m V^2$ của nó. Trong cả hai trường hợp, một biến ngẫu nhiên mới $Y = g(X)$ được tạo ra từ một biến ngẫu nhiên cũ, và ta muốn tìm phân phối của $Y$ từ phân phối của $X$.
+Một xưởng đo chiều dài $X$ của một chi tiết theo xentimét, còn bản báo cáo ghi nó theo milimét, tức là $10X$. Một nhà vật lý biết tốc độ $V$ của một hạt và muốn biết năng lượng $\frac12 m V^2$ của nó. Trong cả hai trường hợp, một biến ngẫu nhiên mới $Y = g(X)$ được tạo ra từ một biến ngẫu nhiên cũ, và ta muốn tìm phân phối của $Y$ từ phân phối của $X$.
 
 ## Biến mới là một biến ngẫu nhiên
 

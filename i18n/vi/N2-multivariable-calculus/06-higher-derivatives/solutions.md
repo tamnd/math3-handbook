@@ -133,7 +133,7 @@ trong đó dấu chấm là đạo hàm theo $r$. Các đạo hàm riêng cấp 
 1. Cố định $x$. Hàm $y \mapsto f_x(x, y)$ có đạo hàm $f_{xy}(x, y) = 0$, nên nó là hằng: $f_x(x, y) = f_x(x, 0)$. Đặt $F(x, y) = f(x, y) - f(x, 0)$. Khi đó $F_x(x, y) = f_x(x, y) - f_x(x, 0) = 0$, nên với $y$ cố định hàm $x \mapsto F(x, y)$ là hằng, và $F(x, y) = F(0, y) = f(0, y) - f(0, 0)$. Vậy $f(x, y) = g(x) + h(y)$ với $g(x) = f(x, 0)$ và $h(y) = f(0, y) - f(0, 0)$.
 2. Ánh xạ $(\xi, \eta) \mapsto (x, t)$ là tuyến tính, nên $w$ thuộc lớp $C^2$, và $\partial x / \partial \xi = \partial x / \partial \eta = \tfrac12$, $\partial t / \partial \xi = \tfrac{1}{2c}$, $\partial t / \partial \eta = -\tfrac{1}{2c}$. Theo @eq:chain-classical, $w_\xi = \tfrac12 u_x + \tfrac{1}{2c} u_t$, và lấy đạo hàm thêm lần nữa,
 $$ w_{\xi\eta} = \tfrac12 \big( \tfrac12 u_{xx} - \tfrac{1}{2c} u_{xt} \big) + \tfrac{1}{2c} \big( \tfrac12 u_{tx} - \tfrac{1}{2c} u_{tt} \big) = \frac{1}{4c^2} \big( c^2 u_{xx} - u_{tt} \big) = 0 , $$
-trong đó @prop:hessian-symmetric cho $u_{xt} = u_{tx}$. Theo phần 1, $w(\xi, \eta) = F(\xi) + G(\eta)$. Ánh xạ ngược là $\xi = x + ct$, $\eta = x - ct$, nên $u(x, t) = F(x + ct) + G(x - ct)$: hai sóng chuyển động sang trái và sang phải với vận tốc $c$.
+trong đó @prop:hessian-symmetric cho $u_{xt} = u_{tx}$. Theo phần 1, $w(\xi, \eta) = F(\xi) + G(\eta)$. Ánh xạ ngược là $\xi = x + ct$, $\eta = x - ct$, nên $u(x, t) = F(x + ct) + G(x - ct)$: hai sóng chuyển động sang trái và sang phải với tốc độ $c$.
 :::
 
 ::: solution exr:hder-laplacian-rotation

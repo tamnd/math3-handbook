@@ -68,7 +68,7 @@ Một vé người lớn đắt hơn một vé trẻ em 4. Hai vé người lớ
 :::
 
 ::: exercise exr:sub-walk {level=2}
-Mai đi 8 km đến trường trong 1 giờ. Bạn ấy đi bộ một phần thời gian với vận tốc 5 km/h, và đi xe đạp thời gian còn lại với vận tốc 10 km/h. Gọi thời gian bạn ấy đi bộ là $x$ giờ và thời gian đi xe đạp là $y$ giờ. Viết một hệ, giải nó, và cho hai khoảng thời gian tính bằng phút. Bạn ấy đi bộ được bao xa?
+Mai đi 8 km đến trường trong 1 giờ. Bạn ấy đi bộ một phần thời gian với tốc độ 5 km/h, và đi xe đạp thời gian còn lại với tốc độ 10 km/h. Gọi thời gian bạn ấy đi bộ là $x$ giờ và thời gian đi xe đạp là $y$ giờ. Viết một hệ, giải nó, và cho hai khoảng thời gian tính bằng phút. Bạn ấy đi bộ được bao xa?
 :::
 
 ::: exercise exr:sub-param {level=2}

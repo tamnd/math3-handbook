@@ -36,14 +36,14 @@ Theo @ex:bvp-green-tent, tích phân cuối bằng $\frac12 (t - a)(b - t)$, có
 
 ## Con lắc với hai đầu cố định
 
-Một con lắc có góc $\theta(t)$ tính từ vị trí thấp nhất, và trong các đơn vị thích hợp $\theta'' = -\sin \theta$. Thay vì góc và vận tốc ban đầu, ta cố định góc tại hai thời điểm: $\theta(0) = 0$ và $\theta(b) = 1$. Hàm $f = -\sin\theta$ có hằng số Lipschitz $L = 1$.
+Một con lắc có góc $\theta(t)$ tính từ vị trí thấp nhất, và trong các đơn vị thích hợp $\theta'' = -\sin \theta$. Thay vì góc và tốc độ ban đầu, ta cố định góc tại hai thời điểm: $\theta(0) = 0$ và $\theta(b) = 1$. Hàm $f = -\sin\theta$ có hằng số Lipschitz $L = 1$.
 
 ::: example ex:bvp-pendulum (Một nghiệm và ba nghiệm)
-Với $b = 2$, hằng số trong @eq:bvp-contraction-condition là $\kappa = \frac{4}{8} = \frac12$, và @thm:bvp-nonlinear cho đúng một nghiệm. Phương pháp bắn, như trong @sec:bvp-numerics, tìm được vận tốc ban đầu của nó $\theta'(0) = 0.996148$. Với $b = 6$, hằng số là $\kappa = 4.5$, và định lý không nói gì. Quét qua các vận tốc ban đầu tìm được ba nghiệm, với $\theta'(0) = 1.975844$, $-1.188247$ và $-1.925728$. Nghiệm thứ nhất đung đưa ra tới $\theta = 2.830$ rồi quay về $1$. Nghiệm thứ hai đung đưa tới $-1.272$, rồi tới $1.272$, và kết thúc tại $1$. Nghiệm thứ ba đung đưa tới $-2.595$ rồi quay lại. @fig:bvp-pendulum cho thấy các nghiệm với cả hai giá trị của $b$.
+Với $b = 2$, hằng số trong @eq:bvp-contraction-condition là $\kappa = \frac{4}{8} = \frac12$, và @thm:bvp-nonlinear cho đúng một nghiệm. Phương pháp bắn, như trong @sec:bvp-numerics, tìm được tốc độ ban đầu của nó $\theta'(0) = 0.996148$. Với $b = 6$, hằng số là $\kappa = 4.5$, và định lý không nói gì. Quét qua các tốc độ ban đầu tìm được ba nghiệm, với $\theta'(0) = 1.975844$, $-1.188247$ và $-1.925728$. Nghiệm thứ nhất đung đưa ra tới $\theta = 2.830$ rồi quay về $1$. Nghiệm thứ hai đung đưa tới $-1.272$, rồi tới $1.272$, và kết thúc tại $1$. Nghiệm thứ ba đung đưa tới $-2.595$ rồi quay lại. @fig:bvp-pendulum cho thấy các nghiệm với cả hai giá trị của $b$.
 :::
 
 ::: figure fig:bvp-pendulum {fig=n4-bvp-pendulum width=1.0}
-Con lắc $\theta'' = -\sin\theta$ với $\theta(0) = 0$ và $\theta(b) = 1$. (a) Với $b = 2$ có đúng một nghiệm, như @thm:bvp-nonlinear dự đoán. (b) Với $b = 6$ có ba nghiệm, với các vận tốc ban đầu $\theta'(0) = 1.976$ (nét liền), $-1.188$ (nét đứt) và $-1.926$ (nét chấm).
+Con lắc $\theta'' = -\sin\theta$ với $\theta(0) = 0$ và $\theta(b) = 1$. (a) Với $b = 2$ có đúng một nghiệm, như @thm:bvp-nonlinear dự đoán. (b) Với $b = 6$ có ba nghiệm, với các tốc độ ban đầu $\theta'(0) = 1.976$ (nét liền), $-1.188$ (nét đứt) và $-1.926$ (nét chấm).
 :::
 
 Điều kiện $b < \sqrt{8} \approx 2.83$ là đủ, không cần. Với các giá trị đầu mút bằng không, $\theta(0) = \theta(b) = 0$, con lắc có nghiệm $\theta = 0$, và một nghiệm thứ hai tồn tại khi nửa chu kỳ của một dao động vừa trong $[0, b]$. Chu kỳ của một dao động nhỏ là $2\pi$, và nó tăng theo biên độ của dao động, nên các nghiệm khác không với giá trị đầu mút bằng không tồn tại khi và chỉ khi $b > \pi$. Với $\sqrt 8 \le b \le \pi$, định lý không quyết định được.

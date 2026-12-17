@@ -23,7 +23,7 @@ Một **tỉ suất** là một tỉ số của hai đại lượng khác loại
 Chữ “trên” ở đây có nghĩa là “cho mỗi” hay “trong mỗi”. Vậy “4 lít trên phút” nghĩa là “4 lít trong mỗi phút”, và ta thường nói gọn là “4 lít mỗi phút”. Dấu gạch chéo là cách viết tắt của “trên”: 4 L/phút là 4 lít mỗi phút, và 60 km/h là 60 ki-lô-mét mỗi giờ. Khi số thứ hai của một tỉ suất là 1, ta bỏ nó đi: ta nói “4 lít mỗi phút”, chứ không nói “4 lít trên 1 phút”.
 
 ::: example ex:urt-rates (Tỉ suất trong đời sống)
-- Một ô tô đi 150 km trong 2 giờ. Tỉ suất là 150 km trên 2 giờ. Chương 4 gọi tỉ suất của quãng đường với thời gian là vận tốc.
+- Một ô tô đi 150 km trong 2 giờ. Tỉ suất là 150 km trên 2 giờ. Chương 4 gọi tỉ suất của quãng đường với thời gian là tốc độ.
 - Một cửa hàng bán 3 kg táo giá 12. Tỉ suất là giá 12 trên 3 kg.
 - Leo gõ 180 chữ trong 4 phút. Tỉ suất là 180 chữ trên 4 phút.
 - Một ô tô dùng 6 lít xăng cho mỗi 100 km. Tỉ suất là 6 L trên 100 km.
@@ -38,7 +38,7 @@ Mai 12 tuổi và cao 150 cm. “150 cm trên 12 năm” có phải là một t�
 
 ## Tỉ suất đều
 
-Vòi nước của @fig:urt-tap đổ đầy bể theo một tỉ suất đều. Điều này nghĩa là trong những khoảng thời gian bằng nhau vòi cho những lượng nước bằng nhau: 4 lít trong mỗi phút, 2 lít trong mỗi nửa phút, và cứ thế. Hầu hết các tỉ suất của cuốn sách này là đều, hoặc ta coi chúng là đều. Một ô tô không đi đúng một vận tốc trong suốt 2 giờ, và giá táo không thay đổi theo từng quả. Nhưng một tỉ suất đều là một mô hình tốt cho nhiều câu chuyện, và nó giúp ta tính toán được.
+Vòi nước của @fig:urt-tap đổ đầy bể theo một tỉ suất đều. Điều này nghĩa là trong những khoảng thời gian bằng nhau vòi cho những lượng nước bằng nhau: 4 lít trong mỗi phút, 2 lít trong mỗi nửa phút, và cứ thế. Hầu hết các tỉ suất của cuốn sách này là đều, hoặc ta coi chúng là đều. Một ô tô không đi đúng một tốc độ trong suốt 2 giờ, và giá táo không thay đổi theo từng quả. Nhưng một tỉ suất đều là một mô hình tốt cho nhiều câu chuyện, và nó giúp ta tính toán được.
 
 Với một tỉ suất đều, bạn có thể cắt đại lượng thứ hai thành những phần bằng nhau, và đại lượng thứ nhất được cắt thành cùng số phần bằng nhau.
 

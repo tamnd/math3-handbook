@@ -25,7 +25,7 @@ Hàm số có giá trị lớn nhất hay giá trị nhỏ nhất? Tìm giá tr�
 :::
 
 ::: exercise exr:mm-ball {level=1}
-Một quả bóng rời tay ở độ cao 1 m với vận tốc 15 m/s hướng lên, nên $h(t) = 1 + 15t - 5t^2$. Tìm độ cao lớn nhất và thời điểm quả bóng đạt độ cao đó. Khi nào quả bóng chạm đất?
+Một quả bóng rời tay ở độ cao 1 m với tốc độ 15 m/s hướng lên, nên $h(t) = 1 + 15t - 5t^2$. Tìm độ cao lớn nhất và thời điểm quả bóng đạt độ cao đó. Khi nào quả bóng chạm đất?
 :::
 
 ::: exercise exr:mm-revenue {level=1}

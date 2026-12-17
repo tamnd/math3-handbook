@@ -40,16 +40,16 @@ Hai đại lượng có giá trị thay đổi không thể vừa tỉ lệ thu�
 Lấy hai cặp giá trị, $(x, y)$ và $(x', y')$, với $x'$ lớn hơn $x$. Nếu các đại lượng tỉ lệ thuận, thì $x' = n \times x$ với một số $n$ lớn hơn 1, và khi đó $y' = n \times y$, nên $y'$ lớn hơn $y$. Nếu chúng tỉ lệ nghịch, thì theo @prop:ivp-double-half $y' = y \div n$, nên $y'$ nhỏ hơn $y$. Một số không thể vừa lớn hơn vừa nhỏ hơn $y$. Vậy hai loại không thể cùng đúng một lúc.
 :::
 
-## Vận tốc và thời gian
+## Tốc độ và thời gian
 
-Với một chuyến đi có quãng đường cố định, vận tốc và thời gian tỉ lệ nghịch. Quãng đường là tích: quãng đường = vận tốc × thời gian. Đây là [[speed|vận tốc]] của Chương 4, được đọc theo một cách mới.
+Với một chuyến đi có quãng đường cố định, tốc độ và thời gian tỉ lệ nghịch. Quãng đường là tích: quãng đường = tốc độ × thời gian. Đây là [[speed|tốc độ]] của Chương 4, được đọc theo một cách mới.
 
-Với một thời gian cố định, câu chuyện thay đổi. Một chiếc ô tô chạy trong 2 giờ. Với vận tốc 50 km/h nó đi được 100 km, và với vận tốc 80 km/h nó đi được 160 km. Bây giờ vận tốc và quãng đường tỉ lệ thuận, với tỉ số 2, là thời gian. Cùng ba đại lượng cho một quan hệ tỉ lệ nghịch hoặc một quan hệ tỉ lệ thuận. Điều đó phụ thuộc vào đại lượng nào không đổi.
+Với một thời gian cố định, câu chuyện thay đổi. Một chiếc ô tô chạy trong 2 giờ. Với tốc độ 50 km/h nó đi được 100 km, và với tốc độ 80 km/h nó đi được 160 km. Bây giờ tốc độ và quãng đường tỉ lệ thuận, với tỉ số 2, là thời gian. Cùng ba đại lượng cho một quan hệ tỉ lệ nghịch hoặc một quan hệ tỉ lệ thuận. Điều đó phụ thuộc vào đại lượng nào không đổi.
 
 ::: example ex:ivp-speed-fixed (Đại lượng nào cố định?)
-1. Một bạn chạy 10 km. Vận tốc và thời gian của bạn ấy tỉ lệ nghịch, vì quãng đường cố định.
-2. Một bạn chạy trong 1 giờ. Vận tốc của bạn ấy và quãng đường tỉ lệ thuận, vì thời gian cố định.
-3. Một bạn chạy với vận tốc 12 km/h. Thời gian và quãng đường tỉ lệ thuận, vì vận tốc cố định.
+1. Một bạn chạy 10 km. Tốc độ và thời gian của bạn ấy tỉ lệ nghịch, vì quãng đường cố định.
+2. Một bạn chạy trong 1 giờ. Tốc độ của bạn ấy và quãng đường tỉ lệ thuận, vì thời gian cố định.
+3. Một bạn chạy với tốc độ 12 km/h. Thời gian và quãng đường tỉ lệ thuận, vì tốc độ cố định.
 :::
 
 ## Các phần chia và độ lớn của một phần

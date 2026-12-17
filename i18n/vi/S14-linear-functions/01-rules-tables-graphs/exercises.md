@@ -10,7 +10,7 @@ reviewed_by: ""
 Hãy gọi tên đầu vào và đầu ra của mỗi quy tắc.
 
 1. Giá của một túi cam phụ thuộc vào khối lượng của nó.
-2. Thời gian của một chuyến đi bộ 6 km phụ thuộc vào vận tốc.
+2. Thời gian của một chuyến đi bộ 6 km phụ thuộc vào tốc độ.
 3. Chu vi của một hình vuông phụ thuộc vào cạnh của nó.
 4. Chiều cao của một cái cây phụ thuộc vào số tuần kể từ khi nó mọc lên.
 :::

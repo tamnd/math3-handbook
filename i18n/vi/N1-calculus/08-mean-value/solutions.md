@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:mvt-mean-value
 1. Hệ số góc của dây cung là $(27 - 0)/3 = 9$, và $3c^2 = 9$ cho $c = \sqrt3$, nghiệm duy nhất trong $(0, 3)$.
 2. Với $x > 0$, định lý áp dụng cho $\sqrt{1 + t}$ trên $[0, x]$ cho $\sqrt{1 + x} - 1 = x/\big(2\sqrt{1 + c}\big)$ với $0 < c < x$. Vì $\sqrt{1 + c} > 1$, biểu thức này nhỏ hơn $x/2$.
-3. Gọi $f(t)$ là quãng đường tính bằng kilômét sau $t$ giờ, trên $[0, \tfrac76]$. Vận tốc trung bình là $100/\tfrac76 = \tfrac{600}7 > 85.7$. Theo định lý giá trị trung bình, $f'(c) = \tfrac{600}7$ tại một thời điểm $c$ nào đó.
+3. Gọi $f(t)$ là quãng đường tính bằng kilômét sau $t$ giờ, trên $[0, \tfrac76]$. Tốc độ trung bình là $100/\tfrac76 = \tfrac{600}7 > 85.7$. Theo định lý giá trị trung bình, $f'(c) = \tfrac{600}7$ tại một thời điểm $c$ nào đó.
 :::
 
 ::: answer chk:mvt-consequences

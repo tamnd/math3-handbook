@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một cặp giá trị $(x, y)$ là một điểm trên một lưới: đi sang ngang $x$ và đi lên $y$. Điểm $(0, 0)$, nơi hai trục gặp nhau, được gọi là gốc tọa độ của lưới. Ở Chương 4 các điểm của một vận tốc đều nằm trên một đường thẳng đi qua gốc tọa độ. Điều này đúng với mọi quan hệ tỉ lệ thuận.
+Một cặp giá trị $(x, y)$ là một điểm trên một lưới: đi sang ngang $x$ và đi lên $y$. Điểm $(0, 0)$, nơi hai trục gặp nhau, được gọi là gốc tọa độ của lưới. Ở Chương 4 các điểm của một tốc độ đều nằm trên một đường thẳng đi qua gốc tọa độ. Điều này đúng với mọi quan hệ tỉ lệ thuận.
 
 ## Một đường thẳng đi qua 0
 
@@ -35,13 +35,13 @@ Ba quan hệ tỉ lệ thuận trên một lưới: $y = 0.5 \times x$, $y = x$ 
 :::
 
 ::: example ex:prp-two-cars (Hai ô tô trên một đồ thị)
-@fig:prp-compare cho thấy quãng đường của hai ô tô đi với vận tốc đều. Ô tô nào nhanh hơn, và nhanh hơn bao nhiêu?
+@fig:prp-compare cho thấy quãng đường của hai ô tô đi với tốc độ đều. Ô tô nào nhanh hơn, và nhanh hơn bao nhiêu?
 
 Ô tô A đi qua điểm $(2, 160)$, nên hệ số của nó là $160 \div 2 = 80$: nó đi 80 km mỗi giờ. Ô tô B đi qua $(3, 180)$, nên hệ số của nó là $180 \div 3 = 60$. Ô tô A nhanh hơn $80 - 60 = 20$ km/h. Đường thẳng của nó là đường dốc hơn.
 :::
 
 ::: figure fig:prp-compare {fig=s9-prp-compare width=1}
-Quãng đường theo thời gian của hai ô tô đi với vận tốc đều. Ô tô A đi qua $(2, 160)$, và ô tô B đi qua $(3, 180)$. Đường thẳng của ô tô A dốc hơn, nên ô tô A nhanh hơn.
+Quãng đường theo thời gian của hai ô tô đi với tốc độ đều. Ô tô A đi qua $(2, 160)$, và ô tô B đi qua $(3, 180)$. Đường thẳng của ô tô A dốc hơn, nên ô tô A nhanh hơn.
 :::
 
 ## Mọi đường thẳng đi qua gốc tọa độ

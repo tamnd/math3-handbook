@@ -80,7 +80,7 @@ và đẳng thức tương tự khi không có dấu giá trị tuyệt đối.
 Một phản ví dụ: kỳ vọng không có tính nhân. Cho $X$ bằng $1$ hoặc $-1$, mỗi giá trị với xác suất $\frac12$, và cho $Y = X$. Khi đó $\mathbb{E}[X] \, \mathbb{E}[Y] = 0$, nhưng $XY = X^2 = 1$, nên $\mathbb{E}[XY] = 1$. Chương 7 chứng minh rằng $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ đúng với các biến độc lập.
 
 ::: pitfall pit:exp-g-of-mean (Trung bình của g(X) không phải là g của trung bình)
-Nói chung $\mathbb{E}[g(X)] \ne g(\mathbb{E}[X])$. Phân phối đều cho $\mathbb{E}[X^2] = \frac13$ và $\mathbb{E}[X]^2 = \frac14$. Một chiếc xe chạy nửa quãng đường với vận tốc 30 km/h và nửa còn lại với 90 km/h thì không có vận tốc trung bình 60 km/h. Thời gian là trung bình của $1/v$, chứ không phải $1/$ trung bình của $v$. Đẳng thức đúng với $g(x) = ax + b$, theo tính tuyến tính. Với một hàm lồi $g$, @sec:exp-jensen cho biết vế nào lớn hơn.
+Nói chung $\mathbb{E}[g(X)] \ne g(\mathbb{E}[X])$. Phân phối đều cho $\mathbb{E}[X^2] = \frac13$ và $\mathbb{E}[X]^2 = \frac14$. Một chiếc xe chạy nửa quãng đường với tốc độ 30 km/h và nửa còn lại với 90 km/h thì không có tốc độ trung bình 60 km/h. Thời gian là trung bình của $1/v$, chứ không phải $1/$ trung bình của $v$. Đẳng thức đúng với $g(x) = ax + b$, theo tính tuyến tính. Với một hàm lồi $g$, @sec:exp-jensen cho biết vế nào lớn hơn.
 :::
 
 ::: check chk:exp-linearity

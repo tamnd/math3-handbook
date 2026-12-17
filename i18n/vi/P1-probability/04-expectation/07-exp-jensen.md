@@ -54,7 +54,7 @@ Bất đẳng thức Jensen cho $\varphi(x) = e^x$ và $X$ có phân phối đ�
 1. $\varphi(x) = x^2$: $\mathbb{E}[X]^2 \le \mathbb{E}[X^2]$, tức là phương sai không âm.
 2. $\varphi(x) = |x|$: $|\mathbb{E}[X]| \le \mathbb{E}[|X|]$, như trong @sec:exp-linearity.
 3. $\varphi(x) = e^{tx}$: $e^{t \, \mathbb{E}[X]} \le \mathbb{E}[e^{tX}]$. Chương 10 dùng dạng này để có các cận dạng mũ cho đuôi.
-4. $\varphi(x) = \frac1x$ trên $(0, \infty)$: với $X > 0$, $\frac{1}{\mathbb{E}[X]} \le \mathbb{E}\big[\frac1X\big]$. Điều này giải thích chiếc xe của @pit:exp-g-of-mean: thời gian trung bình cho mỗi kilômét không nhỏ hơn thời gian ứng với vận tốc trung bình.
+4. $\varphi(x) = \frac1x$ trên $(0, \infty)$: với $X > 0$, $\frac{1}{\mathbb{E}[X]} \le \mathbb{E}\big[\frac1X\big]$. Điều này giải thích chiếc xe của @pit:exp-g-of-mean: thời gian trung bình cho mỗi kilômét không nhỏ hơn thời gian ứng với tốc độ trung bình.
 :::
 
 ::: example ex:exp-am-gm (Ví dụ mẫu: các trung bình của những số dương)

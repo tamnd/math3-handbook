@@ -10,7 +10,7 @@ Một cuốc taxi lúc bắt đầu tính 12, rồi tính thêm 3 cho mỗi ki-l
 
 ## Vì sao nên đọc
 
-Trong S9, bạn đã gặp các đại lượng tăng với một tốc độ không đổi, như quãng đường của một chiếc xe đi với vận tốc đều. Trong S11, bạn đã viết các quy tắc bằng chữ và giải phương trình. Cuốn sách này đặt hai ý đó cạnh nhau trên mặt phẳng tọa độ của S10. Một quy tắc như “12 cộng 3 cho mỗi ki-lô-mét” trở thành phương trình $y = 3x + 12$, và đồ thị của nó là một đường thẳng. @fig:front-two-rules cho thấy hai quy tắc ở những dòng đầu của trang này.
+Trong S9, bạn đã gặp các đại lượng tăng với một tốc độ không đổi, như quãng đường của một chiếc xe đi với tốc độ đều. Trong S11, bạn đã viết các quy tắc bằng chữ và giải phương trình. Cuốn sách này đặt hai ý đó cạnh nhau trên mặt phẳng tọa độ của S10. Một quy tắc như “12 cộng 3 cho mỗi ki-lô-mét” trở thành phương trình $y = 3x + 12$, và đồ thị của nó là một đường thẳng. @fig:front-two-rules cho thấy hai quy tắc ở những dòng đầu của trang này.
 
 ::: figure fig:front-two-rules {fig=s14-front-two-rules width=1}
 Hai quy tắc dưới dạng đường thẳng. (a) Tiền taxi: 12 lúc bắt đầu và 3 cho mỗi ki-lô-mét. Đường thẳng đi lên. (b) Cây nến: 20 cm lúc bắt đầu, và mỗi giờ ngắn đi 2 cm. Đường thẳng đi xuống và gặp trục thời gian sau 10 giờ.

@@ -61,7 +61,7 @@ Ta chứng minh rằng có nhiều nhất một dạng như vậy. Giả sử $x
 Để nhân hay chia các số viết dưới dạng ký hiệu khoa học, ta xử lý riêng các số $a$ và các lũy thừa của mười, theo tính chất giao hoán và các [[laws-of-exponents|quy tắc tính lũy thừa]]. Cuối cùng ta viết lại kết quả dưới dạng ký hiệu khoa học.
 
 ::: example ex:exp-sci-product
-Ánh sáng đi với vận tốc khoảng $3 \times 10^8$ m/s. Ánh sáng cần bao lâu để đi từ Mặt Trời đến Trái Đất, cách đó $1.5 \times 10^{11}$ m?
+Ánh sáng đi với tốc độ khoảng $3 \times 10^8$ m/s. Ánh sáng cần bao lâu để đi từ Mặt Trời đến Trái Đất, cách đó $1.5 \times 10^{11}$ m?
 $$ \frac{1.5 \times 10^{11}}{3 \times 10^8} = \frac{1.5}{3} \times 10^{11 - 8} = 0.5 \times 10^3 = 500. $$
 Vậy ánh sáng cần khoảng 500 s, tức là hơn 8 phút một chút. Dưới dạng ký hiệu khoa học, $500 = 5 \times 10^2$.
 :::

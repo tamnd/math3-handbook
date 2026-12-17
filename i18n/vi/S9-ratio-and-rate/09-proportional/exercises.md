@@ -75,7 +75,7 @@ Một công thức cho 6 người dùng 450 g thịt và 3 củ hành. Lượng 
 :::
 
 ::: exercise exr:prp-two-runners {level=2}
-Mai chạy 5 km trong 25 phút, và Leo chạy 3 km trong 12 phút, cả hai với vận tốc đều. Hãy viết quãng đường của mỗi bạn dưới dạng một bội của thời gian tính bằng phút. Ai nhanh hơn? Trên một đồ thị quãng đường theo thời gian, đường thẳng của ai dốc hơn?
+Mai chạy 5 km trong 25 phút, và Leo chạy 3 km trong 12 phút, cả hai với tốc độ đều. Hãy viết quãng đường của mỗi bạn dưới dạng một bội của thời gian tính bằng phút. Ai nhanh hơn? Trên một đồ thị quãng đường theo thời gian, đường thẳng của ai dốc hơn?
 :::
 
 ::: exercise exr:prp-graph-points {level=2}

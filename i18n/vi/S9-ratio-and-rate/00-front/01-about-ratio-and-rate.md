@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một công thức làm bánh cần 3 cốc bột mì cho mỗi 2 quả trứng. Bạn có 6 quả trứng. Bạn cần bao nhiêu bột mì? Một ô tô đi với vận tốc 60 km/h. Ô tô đi 150 km mất bao lâu? Một giá tiền tăng từ 80 lên 92. Giá đã tăng bao nhiêu phần trăm? Cuốn sách này dạy bạn trả lời những câu hỏi như vậy, và biết vì sao mỗi câu trả lời là đúng.
+Một công thức làm bánh cần 3 cốc bột mì cho mỗi 2 quả trứng. Bạn có 6 quả trứng. Bạn cần bao nhiêu bột mì? Một ô tô đi với tốc độ 60 km/h. Ô tô đi 150 km mất bao lâu? Một giá tiền tăng từ 80 lên 92. Giá đã tăng bao nhiêu phần trăm? Cuốn sách này dạy bạn trả lời những câu hỏi như vậy, và biết vì sao mỗi câu trả lời là đúng.
 
 ## Vì sao nên đọc
 
-Công thức nấu ăn, bản đồ, vận tốc, giá tiền cho mỗi ki-lô-gam và sự thay đổi của giá cả đều dùng tỉ số. Người lớn dùng phần toán học này trong đời sống hằng ngày nhiều hơn mọi phần khác. Đây cũng là chiếc cầu nối từ số học sang đại số. Trong số học, bạn làm việc với từng số một. Trong cuốn sách này, bạn làm việc với hai đại lượng cùng thay đổi, và bạn tìm quy tắc nối chúng với nhau.
+Công thức nấu ăn, bản đồ, tốc độ, giá tiền cho mỗi ki-lô-gam và sự thay đổi của giá cả đều dùng tỉ số. Người lớn dùng phần toán học này trong đời sống hằng ngày nhiều hơn mọi phần khác. Đây cũng là chiếc cầu nối từ số học sang đại số. Trong số học, bạn làm việc với từng số một. Trong cuốn sách này, bạn làm việc với hai đại lượng cùng thay đổi, và bạn tìm quy tắc nối chúng với nhau.
 
 Khi học xong cuốn sách, bạn giải được mọi bài toán về tỉ số, tỉ suất và phần trăm thay đổi. Bạn có thể giải theo ba cách: bằng một bảng, bằng một trục số kép, hoặc bằng phương trình $y = kx$. @fig:front-three-tools cho thấy một tỉ số theo ba cách này. Bảng, trục số và đồ thị cho thấy cùng những cặp số.
 
@@ -58,6 +58,6 @@ Bạn có thể tự đọc cuốn sách, nhưng bạn sẽ học được nhi�
 
 ## Thứ tự các chương
 
-Các chương 1 và 2 xây dựng khái niệm tỉ số và các tỉ số bằng nhau. Mọi chương sau đều dùng chúng, vì vậy hãy đọc chúng trước. Các chương 3, 4 và 5 nói về tỉ suất, như giá tiền cho mỗi ki-lô-gam và vận tốc, và về trục số kép. Các chương 6, 7 và 8 nói về phần trăm: phần trăm của một lượng, phần trăm thay đổi, và tiền lãi. Chương 9 gộp tất cả những ý này thành một quy tắc, $y = kx$. Các chương 10 và 11 dùng quy tắc đó cho bản đồ và mô hình, và cho những đại lượng mà khi đại lượng này nhiều hơn thì đại lượng kia ít hơn.
+Các chương 1 và 2 xây dựng khái niệm tỉ số và các tỉ số bằng nhau. Mọi chương sau đều dùng chúng, vì vậy hãy đọc chúng trước. Các chương 3, 4 và 5 nói về tỉ suất, như giá tiền cho mỗi ki-lô-gam và tốc độ, và về trục số kép. Các chương 6, 7 và 8 nói về phần trăm: phần trăm của một lượng, phần trăm thay đổi, và tiền lãi. Chương 9 gộp tất cả những ý này thành một quy tắc, $y = kx$. Các chương 10 và 11 dùng quy tắc đó cho bản đồ và mô hình, và cho những đại lượng mà khi đại lượng này nhiều hơn thì đại lượng kia ít hơn.
 
 Ở cuối sách có một bài kiểm tra cuối sách cùng cỡ với bài kiểm tra “Bạn đã sẵn sàng chưa?”. Nếu bạn làm được bài đó, bạn đã sẵn sàng cho những cuốn sách tiếp theo: S11 *Biểu thức và phương trình* và S13 *Dữ liệu và xác suất*.

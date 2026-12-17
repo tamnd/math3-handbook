@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đường cong tham số biết thời gian, nên ta có thể hỏi điểm chuyển động nhanh đến đâu và theo hướng nào. Trong S9, vận tốc trung bình là quãng đường chia cho thời gian. Với một điểm trong mặt phẳng, ta giữ lại cả hướng, và chia độ thay đổi vị trí cho thời gian.
+Một đường cong tham số biết thời gian, nên ta có thể hỏi điểm chuyển động nhanh đến đâu và theo hướng nào. Trong S9, tốc độ trung bình là quãng đường chia cho thời gian. Với một điểm trong mặt phẳng, ta giữ lại cả hướng, và chia độ thay đổi vị trí cho thời gian.
 
 ## Vận tốc trung bình
 
@@ -31,7 +31,7 @@ Các vận tốc trung bình trên đường tròn đơn vị tại $t = 0.6$, v
 ::: proposition prop:pmc-circle (Vận tốc trên một đường tròn)
 Điểm $x = r\cos\omega t$, $y = r\sin\omega t$, với $r > 0$ và $\omega > 0$, có vận tốc
 $$ (-r\omega\sin\omega t,\ r\omega\cos\omega t) $$
-tại thời điểm $t$. Vận tốc vuông góc với bán kính, và tốc độ bằng $r\omega$.
+tại thời điểm $t$. Tốc độ vuông góc với bán kính, và tốc độ bằng $r\omega$.
 :::
 
 ::: proof

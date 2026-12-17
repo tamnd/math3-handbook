@@ -36,7 +36,7 @@ reviewed_by: ""
 
 ::: solution exr:fn-name
 1. Đầu vào là khối lượng, và đầu ra là giá tiền.
-2. Đầu vào là vận tốc, và đầu ra là thời gian.
+2. Đầu vào là tốc độ, và đầu ra là thời gian.
 3. Đầu vào là cạnh, và đầu ra là chu vi.
 4. Đầu vào là số tuần, và đầu ra là chiều cao.
 :::

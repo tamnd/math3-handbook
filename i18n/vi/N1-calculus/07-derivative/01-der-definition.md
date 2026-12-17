@@ -29,7 +29,7 @@ Hàm $f$ **khả vi** tại $a$ khi giới hạn trong @eq:der-derivative tồn 
 
 Đặt $x = a + h$, giới hạn trên trở thành
 $$ f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} , $$
-và ta dùng song song cả hai dạng. Đạo hàm là một số. Nó là hệ số góc của đồ thị tại điểm $(a, f(a))$, và là tốc độ biến thiên của $f$ tại $a$. Khi $f(t)$ là vị trí của một vật tại thời điểm $t$, đạo hàm $f'(t)$ là vận tốc của vật.
+và ta dùng song song cả hai dạng. Đạo hàm là một số. Nó là hệ số góc của đồ thị tại điểm $(a, f(a))$, và là tốc độ biến thiên của $f$ tại $a$. Khi $f(t)$ là vị trí của một vật tại thời điểm $t$, đạo hàm $f'(t)$ là tốc độ của vật.
 
 ::: example ex:der-from-definition (Tính đạo hàm từ định nghĩa)
 1. Hàm hằng $f(x) = c$ có tỉ sai phân $(c - c)/h = 0$ với mỗi $h \ne 0$, nên $f'(a) = 0$.
@@ -52,7 +52,7 @@ Trong trường hợp thứ tư, tại $a = 1$, tỉ sai phân là $3 + 3h + h^2
 
 Các giá trị tiến gần 3 từ phía trên khi $h > 0$ và từ phía dưới khi $h < 0$. Một bảng như vậy gợi ý giới hạn, còn phép biến đổi đại số trong ví dụ thì chứng minh nó. Với một hàm cho bởi một chương trình, ta chỉ có bảng; @exr:der-quotient-compute chỉ ra rằng khi đó sai số làm tròn không cho phép chọn bước nhỏ tùy ý.
 
-Với hòn đá rơi ở phần mở đầu, $s(t) = 5t^2$ cho $s'(t) = 10t$ theo trường hợp thứ ba. Vậy vận tốc tại thời điểm 1 là 10 mét trên giây, đúng như các vận tốc trung bình đã gợi ý.
+Với hòn đá rơi ở phần mở đầu, $s(t) = 5t^2$ cho $s'(t) = 10t$ theo trường hợp thứ ba. Vậy tốc độ tại thời điểm 1 là 10 mét trên giây, đúng như các tốc độ trung bình đã gợi ý.
 
 ::: definition def:tangent-line (Tiếp tuyến)
 Cho $f$ khả vi tại $a$. **Tiếp tuyến** của đồ thị $f$ tại $(a, f(a))$ là đường thẳng đi qua điểm này với hệ số góc $f'(a)$:

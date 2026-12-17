@@ -24,7 +24,7 @@ Với mỗi câu chuyện, hãy nói hai đại lượng tỉ lệ thuận, tỉ
 :::
 
 ::: exercise exr:ivp-trip-table {level=1}
-Một chuyến đi dài 240 km. Hãy lập một bảng thời gian với các vận tốc 30, 40, 60, 80 và 120 km/h. Hãy kiểm tra rằng vận tốc nhân thời gian là như nhau ở mỗi cột.
+Một chuyến đi dài 240 km. Hãy lập một bảng thời gian với các tốc độ 30, 40, 60, 80 và 120 km/h. Hãy kiểm tra rằng tốc độ nhân thời gian là như nhau ở mỗi cột.
 :::
 
 ::: exercise exr:ivp-rectangles {level=1}
@@ -62,9 +62,9 @@ Với mỗi bảng, hãy quyết định $x$ và $y$ tỉ lệ thuận, tỉ l�
 ::: exercise exr:ivp-what-is-fixed {level=2}
 Hãy nói đại lượng nào không đổi, và hai đại lượng kia tỉ lệ thuận hay tỉ lệ nghịch.
 
-1. Một người đi xe đạp luôn đạp xe đến trường, cách nhà 6 km, nhưng với các vận tốc khác nhau.
-2. Một người đi bộ đi với vận tốc 5 km/h vào các ngày khác nhau, trong các khoảng thời gian khác nhau.
-3. Một người bơi bơi 30 phút mỗi ngày, với các vận tốc khác nhau.
+1. Một người đi xe đạp luôn đạp xe đến trường, cách nhà 6 km, nhưng với các tốc độ khác nhau.
+2. Một người đi bộ đi với tốc độ 5 km/h vào các ngày khác nhau, trong các khoảng thời gian khác nhau.
+3. Một người bơi bơi 30 phút mỗi ngày, với các tốc độ khác nhau.
 :::
 
 ::: exercise exr:ivp-tiles-room {level=2}

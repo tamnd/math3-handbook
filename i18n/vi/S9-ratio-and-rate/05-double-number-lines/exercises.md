@@ -15,7 +15,7 @@ Một trục số kép có số ki-lô-gam táo trên trục trên và giá ti�
 :::
 
 ::: exercise exr:dnl-draw {level=1}
-Một chiếc ô tô đi được 150 km trong 2 giờ với vận tốc đều. Hãy vẽ một trục số kép với số giờ trên trục trên và số ki-lô-mét trên trục dưới. Đánh dấu 1, 2, 3 và 4 giờ, và viết các quãng đường dưới chúng.
+Một chiếc ô tô đi được 150 km trong 2 giờ với tốc độ đều. Hãy vẽ một trục số kép với số giờ trên trục trên và số ki-lô-mét trên trục dưới. Đánh dấu 1, 2, 3 và 4 giờ, và viết các quãng đường dưới chúng.
 :::
 
 ::: exercise exr:dnl-steps {level=1}
@@ -79,7 +79,7 @@ Một bộ phim dài 1.85 giờ. Leo nói phim dài 1 giờ 85 phút, tức là 
 :::
 
 ::: exercise exr:dnl-speed-units {level=2}
-Hãy viết mỗi vận tốc theo đơn vị trong ngoặc.
+Hãy viết mỗi tốc độ theo đơn vị trong ngoặc.
 
 1. 54 km/h (m/s)
 2. 25 m/s (km/h)
@@ -116,7 +116,7 @@ Hệ số đổi đơn vị từ đơn vị A sang đơn vị B là $f$, và h�
 :::
 
 ::: exercise exr:dnl-snail {level=3}
-Một con ốc sên bò với vận tốc đều 6 m trong mỗi giờ. Vận tốc của nó theo mm/s là bao nhiêu? Hãy viết các hệ số đổi đơn vị mà bạn dùng.
+Một con ốc sên bò với tốc độ đều 6 m trong mỗi giờ. Tốc độ của nó theo mm/s là bao nhiêu? Hãy viết các hệ số đổi đơn vị mà bạn dùng.
 :::
 
 ::: exercise exr:dnl-two-lines {level=3}

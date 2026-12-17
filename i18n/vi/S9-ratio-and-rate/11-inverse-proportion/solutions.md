@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: answer chk:ivp-product
 1. Tích không đổi là $6 \times 8 = 48$. Với $x = 4$, $y = 12$. Với $x = 12$, $y = 4$. Với $x = 16$, $y = 3$.
-2. Tích không đổi là $80 \times 3 = 240$. Đó là độ dài của chuyến đi, 240 km. Với vận tốc 60 km/h chuyến đi mất $240 \div 60 = 4$ giờ.
+2. Tích không đổi là $80 \times 3 = 240$. Đó là độ dài của chuyến đi, 240 km. Với tốc độ 60 km/h chuyến đi mất $240 \div 60 = 4$ giờ.
 3. Cắt hình chữ nhật ngang qua cạnh dài của nó thành hai mảnh 3 ô và 4 ô. Đặt chúng cạnh nhau để được hình 6 ô và 4 ô. Chiều rộng 3 gấp đôi thành 6, và chiều cao 8 giảm một nửa thành 4. Đây là @prop:ivp-double-half với $n = 2$.
 :::
 
@@ -33,7 +33,7 @@ reviewed_by: ""
 
 ::: answer chk:ivp-problems
 1. Tổng lượng là $8 \times 15 = 120$ ngày công. Mười hai người công nhân mất $120 \div 12 = 10$ ngày. Giả thiết là mọi người công nhân đào với cùng một tỉ suất.
-2. Quãng đường là $75 \times 2 = 150$ km. Để mất 1.5 giờ, xe buýt phải đi với vận tốc $150 \div 1.5 = 100$ km/h.
+2. Quãng đường là $75 \times 2 = 150$ km. Để mất 1.5 giờ, xe buýt phải đi với tốc độ $150 \div 1.5 = 100$ km/h.
 3. Tổng lượng là $20 \times 30 = 600$ suất ăn một ngày. Trong 10 ngày, 20 thủy thủ ăn 200 suất, nên còn lại 400 suất. Bây giờ có 16 thủy thủ, nên lương thực còn đủ dùng thêm $400 \div 16 = 25$ ngày.
 4. Bức tường có diện tích $72 \times 100 = 7200$ xăng-ti-mét vuông. Một viên gạch 20 cm có diện tích 400 xăng-ti-mét vuông, nên $7200 \div 400 = 18$ viên gạch phủ kín bức tường.
 :::
@@ -58,7 +58,7 @@ Tích không đổi là $5 \times 12 = 60$. Vậy $y = 60 \div 2 = 30$, $y = 60 
 :::
 
 ::: solution exr:ivp-trip-table
-| Vận tốc (km/h) | 30 | 40 | 60 | 80 | 120 |
+| Tốc độ (km/h) | 30 | 40 | 60 | 80 | 120 |
 | --- | --- | --- | --- | --- | --- |
 | Thời gian (h) | 8 | 6 | 4 | 3 | 2 |
 
@@ -98,9 +98,9 @@ Các tích là 0, 320, 480, 480 và 0. Chúng không như nhau, nên hai đại 
 :::
 
 ::: solution exr:ivp-what-is-fixed
-1. Quãng đường, 6 km, không đổi. Vận tốc và thời gian tỉ lệ nghịch.
-2. Vận tốc, 5 km/h, không đổi. Thời gian và quãng đường tỉ lệ thuận.
-3. Thời gian, 30 phút, không đổi. Vận tốc và quãng đường tỉ lệ thuận.
+1. Quãng đường, 6 km, không đổi. Tốc độ và thời gian tỉ lệ nghịch.
+2. Tốc độ, 5 km/h, không đổi. Thời gian và quãng đường tỉ lệ thuận.
+3. Thời gian, 30 phút, không đổi. Tốc độ và quãng đường tỉ lệ thuận.
 :::
 
 ::: solution exr:ivp-tiles-room

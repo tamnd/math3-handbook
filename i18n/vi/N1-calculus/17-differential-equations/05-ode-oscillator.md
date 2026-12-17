@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một vật khối lượng $m$ treo trên một lò xo. Cho $y(x)$ là khoảng cách của nó tới vị trí cân bằng tại thời điểm $x$. Lò xo kéo nó trở lại với lực $-\kappa y$, trong đó $\kappa > 0$ đo độ cứng của lò xo, nên định luật Newton cho $m y'' = -\kappa y$. Với các đơn vị sao cho $m = \kappa = 1$, phương trình này là
 $$ y'' + y = 0 . $$ {#eq:ode-oscillator}
-Phương trình này có cấp 2. Một nghiệm cần hai số lúc ban đầu, vị trí $y(0)$ và vận tốc $y'(0)$. Theo @thm:sin-cos-derivatives, $\sin'' = -\sin$ và $\cos'' = -\cos$, nên $a \cos x + b \sin x$ là nghiệm của @eq:ode-oscillator với mọi số thực $a$ và $b$. Không có nghiệm nào khác.
+Phương trình này có cấp 2. Một nghiệm cần hai số lúc ban đầu, vị trí $y(0)$ và tốc độ $y'(0)$. Theo @thm:sin-cos-derivatives, $\sin'' = -\sin$ và $\cos'' = -\cos$, nên $a \cos x + b \sin x$ là nghiệm của @eq:ode-oscillator với mọi số thực $a$ và $b$. Không có nghiệm nào khác.
 
 ::: theorem thm:sin-cos-ode (Các nghiệm của y'' + y = 0)
 Cho $y : \mathbb{R} \to \mathbb{R}$ khả vi hai lần với $y'' + y = 0$ trên $\mathbb{R}$. Khi đó

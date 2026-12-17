@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Để dịch chuyển một đồ thị, trước hết ta cần có đồ thị. Vào thế kỷ thứ mười bốn, Nicole Oresme đề xuất dùng đồ thị để biểu diễn một đại lượng biến thiên có giá trị phụ thuộc vào một biến khác. Trong cuốn sách De configurationibus qualitatum et motuum của mình, ông nhận thấy rằng một bảng giá trị và một đồ thị mang cùng một thông tin [@oconnor2003o].
 
-Oresme dùng các hình vẽ của mình để chứng minh một quy tắc về chuyển động. Ông là người đầu tiên chứng minh định lý của trường phái Merton. Khi vận tốc tăng đều, một vật đi được quãng đường bằng quãng đường của một vật chuyển động với vận tốc không đổi bằng vận tốc tại thời điểm chính giữa [@oconnor2003o]. @exr:tr-merton chứng minh quy tắc này bằng phép quay nửa vòng của Mục 4.
+Oresme dùng các hình vẽ của mình để chứng minh một quy tắc về chuyển động. Ông là người đầu tiên chứng minh định lý của trường phái Merton. Khi tốc độ tăng đều, một vật đi được quãng đường bằng quãng đường của một vật chuyển động với tốc độ không đổi bằng tốc độ tại thời điểm chính giữa [@oconnor2003o]. @exr:tr-merton chứng minh quy tắc này bằng phép quay nửa vòng của Mục 4.
 
 Các đồ thị của chương này nằm trong một mặt phẳng tọa độ. Trong La Géométrie, một phụ lục của cuốn Discours de la méthode xuất bản ở Leiden năm 1637, Descartes đã áp dụng đại số vào hình học [@oconnor1997d]. Một đường cong trở thành một phương trình, và một phép dịch chuyển đường cong trở thành một thay đổi của phương trình. Chương này dùng ý tưởng đó cho mọi phép biến đổi.
 

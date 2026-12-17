@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-N1 đã nghiên cứu [[initial-value-problem|bài toán giá trị ban đầu]] @eq:ode-ivp cho một hàm ẩn. Phần lớn các bài toán thực tế có nhiều ẩn: vị trí và vận tốc của các vật, kích thước của các quần thể, nồng độ trong một phản ứng. Vì vậy trong chương này ẩn là một hàm $y : [t_0, T] \to \mathbb{R}^{n}$, và bài toán là
+N1 đã nghiên cứu [[initial-value-problem|bài toán giá trị ban đầu]] @eq:ode-ivp cho một hàm ẩn. Phần lớn các bài toán thực tế có nhiều ẩn: vị trí và tốc độ của các vật, kích thước của các quần thể, nồng độ trong một phản ứng. Vì vậy trong chương này ẩn là một hàm $y : [t_0, T] \to \mathbb{R}^{n}$, và bài toán là
 $$ y'(t) = f(t, y(t)), \qquad y(t_0) = y_0 , $$ {#eq:osm-ivp}
 với $f : [t_0, T] \times \mathbb{R}^{n} \to \mathbb{R}^{n}$ và $y_0 \in \mathbb{R}^{n}$. Ta viết biến là $t$, chỉ thời gian, ở chỗ N1 viết $x$.
 

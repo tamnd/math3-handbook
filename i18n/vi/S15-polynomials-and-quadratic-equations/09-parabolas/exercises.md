@@ -91,7 +91,7 @@ Một quả bóng được ném lên từ độ cao 2 m. Độ cao của nó sau
 :::
 
 ::: exercise exr:par-galileo {level=2 source=galilei1914}
-Galileo đã giải thích quỹ đạo của một vật bị ném theo phương ngang. Chuyển động theo phương ngang của nó là đều, và chuyển động rơi theo phương thẳng đứng của nó giống như của một vật rơi từ trạng thái đứng yên. Một quả bóng lăn ra khỏi một cái bàn cao 0.8 m với vận tốc theo phương ngang 2 m/s. Sau $t$ giây, nó cách cái bàn $x = 2t$ mét, và độ cao của nó là $y = 0.8 - 5t^2$ mét.
+Galileo đã giải thích quỹ đạo của một vật bị ném theo phương ngang. Chuyển động theo phương ngang của nó là đều, và chuyển động rơi theo phương thẳng đứng của nó giống như của một vật rơi từ trạng thái đứng yên. Một quả bóng lăn ra khỏi một cái bàn cao 0.8 m với tốc độ theo phương ngang 2 m/s. Sau $t$ giây, nó cách cái bàn $x = 2t$ mét, và độ cao của nó là $y = 0.8 - 5t^2$ mét.
 
 (a) Thay $t = \frac{x}{2}$ vào phương trình thứ hai. Chứng minh rằng quỹ đạo là một phần của một parabol, và tìm đỉnh của parabol đó.
 

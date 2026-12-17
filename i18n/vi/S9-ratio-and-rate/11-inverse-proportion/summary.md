@@ -13,7 +13,7 @@ reviewed_by: ""
 - Không phải mọi câu chuyện “nhiều hơn thì ít hơn” đều là tỉ lệ nghịch. Lượng nước còn lại trong một bể đang chảy ra giảm theo phép trừ, và tích không phải là hằng số.
 - Đồ thị của một quan hệ tỉ lệ nghịch là một đường cong, không phải một đường thẳng. Nó không bao giờ cắt một trục, vì $x = 0$ hay $y = 0$ cho tích bằng 0, không phải $c$.
 - Để kiểm tra một bảng, hãy tính $y \div x$ và $x \times y$ với mỗi cặp. Nếu $y \div x$ là hằng số, hai đại lượng tỉ lệ thuận. Nếu $x \times y$ là hằng số, chúng tỉ lệ nghịch. Nếu không cái nào là hằng số, chúng không phải cả hai.
-- Với một chuyến đi có độ dài cố định, vận tốc và thời gian tỉ lệ nghịch. Với một thời gian cố định, vận tốc và quãng đường tỉ lệ thuận.
+- Với một chuyến đi có độ dài cố định, tốc độ và thời gian tỉ lệ nghịch. Với một thời gian cố định, tốc độ và quãng đường tỉ lệ thuận.
 - Để giải một bài toán tỉ lệ nghịch, hãy tìm tổng lượng trước, gọi tên đơn vị của nó (như suất ăn một ngày), và chia tổng lượng cho giá trị mới.
 - Mỗi bài toán dựa trên một giả thiết, như “mọi người làm việc với cùng một tỉ suất”. Hãy nói giả thiết cùng với kết quả.
 

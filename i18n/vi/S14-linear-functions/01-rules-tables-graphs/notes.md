@@ -13,7 +13,7 @@ Nicole Oresme (1323 đến 1382), một học giả người Pháp, đề xuất
 Từ “hàm số” đến muộn hơn. Gottfried Leibniz dùng từ này năm 1673, theo nghĩa thông thường của nó. Trong một bức thư năm 1694, Johann Bernoulli gọi hàm số là một đại lượng được tạo nên từ các đại lượng biến đổi và các đại lượng không đổi. Năm 1748, Leonhard Euler định nghĩa hàm số là một biểu thức của một biến và các hằng số [@oconnor2005fn]. Với Euler, hàm số là một công thức. Các nhà toán học sau này chấp nhận mọi quy tắc, kể cả một quy tắc không có công thức, miễn là mỗi đầu vào có một đầu ra. Đó là ý tưởng của chương này, và S17 đưa ra dạng chính xác của nó.
 
 ::: note {for=history}
-Bạn có biết? Oresme cũng dùng các hình vẽ của ông để nghiên cứu chuyển động. Ông vẽ vận tốc của một vật tăng tốc đều thành một đường đi lên với một tốc độ đều. Rồi ông chỉ ra rằng quãng đường vật đi được trong một khoảng thời gian cho trước bằng quãng đường của một vật luôn chuyển động với vận tốc mà vật thứ nhất có ở thời điểm chính giữa [@oconnor2003o]. Hình vẽ của một tốc độ đều là một đường thẳng, như trong chương này.
+Bạn có biết? Oresme cũng dùng các hình vẽ của ông để nghiên cứu chuyển động. Ông vẽ tốc độ của một vật tăng tốc đều thành một đường đi lên với một tốc độ đều. Rồi ông chỉ ra rằng quãng đường vật đi được trong một khoảng thời gian cho trước bằng quãng đường của một vật luôn chuyển động với tốc độ mà vật thứ nhất có ở thời điểm chính giữa [@oconnor2003o]. Hình vẽ của một tốc độ đều là một đường thẳng, như trong chương này.
 :::
 
 ## Kiến thức này dẫn tới đâu

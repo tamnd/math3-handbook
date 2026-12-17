@@ -26,4 +26,4 @@ Các quan hệ tỉ lệ thuận trở lại trong S14 *Hàm số bậc nhất*,
 
 ## Dành cho người lớn học lại toán
 
-Nếu bạn đến với cuốn sách này để học lại toán, bây giờ bạn đã có phần toán học ở trường mà người lớn dùng nhiều nhất trong đời sống hằng ngày: giá cả, công thức nấu ăn, bản đồ, vận tốc, giảm giá và khoản vay. Một bước tiếp theo tốt là S11, vì đại số là ngôn ngữ của mọi cuốn sách sau. Hãy đọc nó cùng một người bạn, và để bút chì và giấy kẻ ô vuông bên cạnh, như bạn đã làm ở đây.
+Nếu bạn đến với cuốn sách này để học lại toán, bây giờ bạn đã có phần toán học ở trường mà người lớn dùng nhiều nhất trong đời sống hằng ngày: giá cả, công thức nấu ăn, bản đồ, tốc độ, giảm giá và khoản vay. Một bước tiếp theo tốt là S11, vì đại số là ngôn ngữ của mọi cuốn sách sau. Hãy đọc nó cùng một người bạn, và để bút chì và giấy kẻ ô vuông bên cạnh, như bạn đã làm ở đây.

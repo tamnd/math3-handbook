@@ -55,7 +55,7 @@ Vậy những từ “nhiều hơn thì ít hơn” là chưa đủ. Bạn phả
 Với mỗi câu chuyện, hãy cho biết đại lượng thứ nhất nhiều hơn thì đại lượng thứ hai nhiều hơn hay ít hơn.
 
 1. Số xe buýt cho một chuyến đi của trường, và số học sinh trên mỗi xe. Nhiều xe hơn nghĩa là ít học sinh hơn trên mỗi xe.
-2. Vận tốc của một chiếc ô tô, và thời gian cho một chuyến đi 100 km. Vận tốc lớn hơn nghĩa là ít thời gian hơn.
+2. Tốc độ của một chiếc ô tô, và thời gian cho một chuyến đi 100 km. Tốc độ lớn hơn nghĩa là ít thời gian hơn.
 3. Số trang bạn đã đọc trong một cuốn sách, và số trang còn lại. Đọc nhiều trang hơn nghĩa là còn lại ít trang hơn.
 4. Số vé bạn mua, và chi phí. Nhiều vé hơn nghĩa là chi phí nhiều hơn.
 

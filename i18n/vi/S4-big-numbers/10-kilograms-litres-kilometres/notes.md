@@ -16,7 +16,7 @@ Năm 1901, hội nghị nói rằng một lít là thể tích mà 1 kg nước 
 
 ## Kiến thức này dẫn tới đâu
 
-Ở S6, Chương 8, bạn làm quen với toàn bộ hệ mét, với đề-xi-mét và các đơn vị khác, và bạn viết 1 km 250 m thành 1.25 km với một dấu thập phân. S9 dùng gam, lít và ki-lô-mét cho các tỉ số như giá của 1 kg và vận tốc tính bằng ki-lô-mét mỗi giờ. Các tập sau đo lượng mà một cái hộp chứa được, và nối lít với hình lập phương.
+Ở S6, Chương 8, bạn làm quen với toàn bộ hệ mét, với đề-xi-mét và các đơn vị khác, và bạn viết 1 km 250 m thành 1.25 km với một dấu thập phân. S9 dùng gam, lít và ki-lô-mét cho các tỉ số như giá của 1 kg và tốc độ tính bằng ki-lô-mét mỗi giờ. Các tập sau đo lượng mà một cái hộp chứa được, và nối lít với hình lập phương.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

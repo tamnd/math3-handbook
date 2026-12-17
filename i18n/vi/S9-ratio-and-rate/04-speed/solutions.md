@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 ::: answer chk:spd-how-fast
-1. Trong một giờ người đi xe đạp đi được $45 \div 3 = 15$ km, nên vận tốc là 15 km/h.
-2. Trong một phút con rùa bò được $12 \div 4 = 3$ m, nên vận tốc của nó là 3 m/phút.
+1. Trong một giờ người đi xe đạp đi được $45 \div 3 = 15$ km, nên tốc độ là 15 km/h.
+2. Trong một phút con rùa bò được $12 \div 4 = 3$ m, nên tốc độ của nó là 3 m/phút.
 3. Vận động viên A chạy $400 \div 2 = 200$ m trong mỗi phút, và vận động viên B chạy $1000 \div 4 = 250$ m trong mỗi phút. Vậy vận động viên B nhanh hơn.
 4. Không. Trong 30 giây dừng, thang máy đi 0 tầng, và trong 30 giây khác nó chuyển động. Những thời gian bằng nhau không cho những quãng đường bằng nhau.
 :::
@@ -17,22 +17,22 @@ reviewed_by: ""
 1. $24 \times 5 = 120$ km.
 2. $54 \div 18 = 3$ giờ.
 3. 1 giờ 45 phút là $1 + \tfrac{45}{60} = 1.75$ h. 40 phút là $\tfrac{40}{60} = \tfrac{2}{3}$ h.
-4. 2 giờ 30 phút là 2.5 h, và $210 \div 2.5 = 84$, nên vận tốc là 84 km/h.
+4. 2 giờ 30 phút là 2.5 h, và $210 \div 2.5 = 84$, nên tốc độ là 84 km/h.
 5. 0.2 h là $0.2 \times 60 = 12$ phút, nên 3.2 h là 3 giờ 12 phút.
 :::
 
 ::: answer chk:spd-units
 1. $90 \div 3.6 = 25$ m/s.
 2. $25 \times 3.6 = 90$ km/h.
-3. Người bơi đi với vận tốc $1.2 \times 3.6 = 4.32$ km/h, lớn hơn 4 km/h. Vậy người bơi nhanh hơn.
+3. Người bơi đi với tốc độ $1.2 \times 3.6 = 4.32$ km/h, lớn hơn 4 km/h. Vậy người bơi nhanh hơn.
 4. 3 km trong 1 h là 3000 m trong 60 phút. Trong một phút đó là $3000 \div 60 = 50$ m, nên 3 km/h là 50 m/phút.
 :::
 
 ::: answer chk:spd-average
-1. Tổng quãng đường là $150 + 50 = 200$ km. Tổng thời gian là $2 + 0.5 + 0.5 = 3$ h, tính cả lần dừng. Vận tốc trung bình là $200 \div 3 = 66\tfrac{2}{3}$ km/h, khoảng 66.7 km/h.
-2. Thuyền đi $10 + 20 = 30$ km trong 2 giờ, nên vận tốc trung bình là 15 km/h.
-3. Chặng thứ nhất mất $20 \div 10 = 2$ h và chặng thứ hai mất $20 \div 20 = 1$ h. Thuyền đi 40 km trong 3 h, nên vận tốc trung bình là $40 \div 3 = 13\tfrac{1}{3}$ km/h, khoảng 13.3 km/h.
-4. Ở câu 2 các thời gian bằng nhau, nên vận tốc trung bình là trung bình cộng của các vận tốc. Ở câu 3 thuyền đi 2 giờ với vận tốc chậm và chỉ 1 giờ với vận tốc nhanh, nên vận tốc trung bình nhỏ hơn trung bình cộng.
+1. Tổng quãng đường là $150 + 50 = 200$ km. Tổng thời gian là $2 + 0.5 + 0.5 = 3$ h, tính cả lần dừng. Tốc độ trung bình là $200 \div 3 = 66\tfrac{2}{3}$ km/h, khoảng 66.7 km/h.
+2. Thuyền đi $10 + 20 = 30$ km trong 2 giờ, nên tốc độ trung bình là 15 km/h.
+3. Chặng thứ nhất mất $20 \div 10 = 2$ h và chặng thứ hai mất $20 \div 20 = 1$ h. Thuyền đi 40 km trong 3 h, nên tốc độ trung bình là $40 \div 3 = 13\tfrac{1}{3}$ km/h, khoảng 13.3 km/h.
+4. Ở câu 2 các thời gian bằng nhau, nên tốc độ trung bình là trung bình cộng của các tốc độ. Ở câu 3 thuyền đi 2 giờ với tốc độ chậm và chỉ 1 giờ với tốc độ nhanh, nên tốc độ trung bình nhỏ hơn trung bình cộng.
 :::
 
 ::: answer chk:spd-graphs
@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:spd-steady-or-not
-Người A đi 300 m trong mỗi phút, nên A đi với vận tốc đều 300 m/phút. Người B đi 400, 200, 400 và 200 m, nên B không đi với vận tốc đều.
+Người A đi 300 m trong mỗi phút, nên A đi với tốc độ đều 300 m/phút. Người B đi 400, 200, 400 và 200 m, nên B không đi với tốc độ đều.
 :::
 
 ::: solution exr:spd-who-faster
@@ -79,7 +79,7 @@ Người A: $36 \div 2 = 18$ km/h. Người B: $50 \div 2.5 = 20$ km/h. Người
 :::
 
 ::: solution exr:spd-timetable
-Từ 09:40 đến 12:10 là 2 giờ 30 phút, tức là 2.5 h. Vận tốc trung bình là $200 \div 2.5 = 80$ km/h.
+Từ 09:40 đến 12:10 là 2 giờ 30 phút, tức là 2.5 h. Tốc độ trung bình là $200 \div 2.5 = 80$ km/h.
 :::
 
 ::: solution exr:spd-two-forty-five
@@ -92,21 +92,21 @@ Leo đã viết 2 giờ 45 phút thành 2.45 h. Nhưng 0.45 h là $0.45 \times 6
 :::
 
 ::: solution exr:spd-bus-average
-Tổng quãng đường là $4 + 6 = 10$ km. Tổng thời gian là $10 + 5 + 15 = 30$ phút, tức là 0.5 h. Vận tốc trung bình là $10 \div 0.5 = 20$ km/h. Trong lúc chuyển động, xe buýt đi 10 km trong 25 phút, tức là $\tfrac{25}{60} = \tfrac{5}{12}$ h. Khi đó vận tốc trung bình là $10 \div \tfrac{5}{12} = 24$ km/h.
+Tổng quãng đường là $4 + 6 = 10$ km. Tổng thời gian là $10 + 5 + 15 = 30$ phút, tức là 0.5 h. Tốc độ trung bình là $10 \div 0.5 = 20$ km/h. Trong lúc chuyển động, xe buýt đi 10 km trong 25 phút, tức là $\tfrac{25}{60} = \tfrac{5}{12}$ h. Khi đó tốc độ trung bình là $10 \div \tfrac{5}{12} = 24$ km/h.
 :::
 
 ::: solution exr:spd-there-back-again
-Lượt đi mất $90 \div 45 = 2$ h. Lượt về mất $90 \div 90 = 1$ h. Xe đi 180 km trong 3 h, nên vận tốc trung bình là $180 \div 3 = 60$ km/h. Trung bình cộng của hai vận tốc là $(45 + 90) \div 2 = 67.5$ km/h. Vận tốc trung bình nhỏ hơn trung bình cộng, đúng như @prop:spd-equal-distances nói.
+Lượt đi mất $90 \div 45 = 2$ h. Lượt về mất $90 \div 90 = 1$ h. Xe đi 180 km trong 3 h, nên tốc độ trung bình là $180 \div 3 = 60$ km/h. Trung bình cộng của hai tốc độ là $(45 + 90) \div 2 = 67.5$ km/h. Tốc độ trung bình nhỏ hơn trung bình cộng, đúng như @prop:spd-equal-distances nói.
 :::
 
 ::: solution exr:spd-draw-graph
 1. Trong 30 phút, tức là 0.5 h, Mai đi bộ $4 \times 0.5 = 2$ km. Bạn ấy dừng từ phút 30 đến phút 45. Trong 15 phút cuối bạn ấy đi bộ $4 \times 0.25 = 1$ km. Các điểm gấp khúc là $(0, 0)$, $(30, 2)$, $(45, 2)$ và $(60, 3)$.
 2. Nối các điểm gấp khúc bằng các đoạn thẳng. Đoạn từ $(30, 2)$ đến $(45, 2)$ nằm ngang.
-3. Bạn ấy đi bộ 3 km trong 1 giờ, nên vận tốc trung bình của bạn ấy là 3 km/h.
+3. Bạn ấy đi bộ 3 km trong 1 giờ, nên tốc độ trung bình của bạn ấy là 3 km/h.
 :::
 
 ::: solution exr:spd-tell-story
-Đoạn thứ nhất đi từ $(0, 0)$ đến $(20, 8)$: 8 km trong 20 phút, tức là $\tfrac{1}{3}$ h, nên vận tốc là $8 \div \tfrac{1}{3} = 24$ km/h. Đoạn thứ hai nằm ngang trong 30 phút: một lần dừng. Đoạn thứ ba đi xuống từ $(50, 8)$ đến $(80, 0)$: 8 km về nhà trong 30 phút, nên vận tốc là $8 \div 0.5 = 16$ km/h. Một câu chuyện có thể là: Leo đạp xe 8 km đến một cửa hàng, ở đó 30 phút, và đạp xe về nhà chậm hơn với những túi đồ nặng.
+Đoạn thứ nhất đi từ $(0, 0)$ đến $(20, 8)$: 8 km trong 20 phút, tức là $\tfrac{1}{3}$ h, nên tốc độ là $8 \div \tfrac{1}{3} = 24$ km/h. Đoạn thứ hai nằm ngang trong 30 phút: một lần dừng. Đoạn thứ ba đi xuống từ $(50, 8)$ đến $(80, 0)$: 8 km về nhà trong 30 phút, nên tốc độ là $8 \div 0.5 = 16$ km/h. Một câu chuyện có thể là: Leo đạp xe 8 km đến một cửa hàng, ở đó 30 phút, và đạp xe về nhà chậm hơn với những túi đồ nặng.
 :::
 
 ::: solution exr:spd-catch-up
@@ -118,12 +118,12 @@ Khoảng cách giữa hai đoàn tàu giảm $80 + 120 = 200$ km trong mỗi gi�
 :::
 
 ::: solution exr:spd-needed-speed
-1. Vận tốc trung bình 15 km/h trên 30 km nghĩa là tổng thời gian $30 \div 15 = 2$ h. 15 km đầu mất $15 \div 10 = 1.5$ h. Vậy 15 km sau phải mất $2 - 1.5 = 0.5$ h, và vận tốc phải là $15 \div 0.5 = 30$ km/h.
-2. Không. Vận tốc trung bình 20 km/h trên 30 km nghĩa là tổng thời gian $30 \div 20 = 1.5$ h, nhưng nửa đầu đã mất 1.5 h rồi. Không có vận tốc nào đi 15 km mà không mất thời gian.
+1. Tốc độ trung bình 15 km/h trên 30 km nghĩa là tổng thời gian $30 \div 15 = 2$ h. 15 km đầu mất $15 \div 10 = 1.5$ h. Vậy 15 km sau phải mất $2 - 1.5 = 0.5$ h, và tốc độ phải là $15 \div 0.5 = 30$ km/h.
+2. Không. Tốc độ trung bình 20 km/h trên 30 km nghĩa là tổng thời gian $30 \div 20 = 1.5$ h, nhưng nửa đầu đã mất 1.5 h rồi. Không có tốc độ nào đi 15 km mà không mất thời gian.
 :::
 
 ::: solution exr:spd-any-distance
 Với 60 km mỗi chiều: các thời gian là $60 \div 60 = 1$ h và $60 \div 40 = 1.5$ h. Chuyến đi là 120 km trong 2.5 h, và $120 \div 2.5 = 48$ km/h. Với 240 km mỗi chiều: các thời gian là 4 h và 6 h. Chuyến đi là 480 km trong 10 h, và $480 \div 10 = 48$ km/h.
 
-Lý do: nếu mỗi chiều dài gấp $n$ lần, thì mỗi chặng mất thời gian gấp $n$ lần, với cùng vận tốc. Vậy tổng quãng đường và tổng thời gian đều được nhân với $n$. Chúng giữ cùng một tỉ số, như ở Chương 1, nên tổng quãng đường chia cho tổng thời gian không thay đổi.
+Lý do: nếu mỗi chiều dài gấp $n$ lần, thì mỗi chặng mất thời gian gấp $n$ lần, với cùng tốc độ. Vậy tổng quãng đường và tổng thời gian đều được nhân với $n$. Chúng giữ cùng một tỉ số, như ở Chương 1, nên tổng quãng đường chia cho tổng thời gian không thay đổi.
 :::

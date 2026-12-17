@@ -17,11 +17,11 @@ Nếu bạn làm đúng từ 13 câu trở lên, bạn đã sẵn sàng cho nh�
 3. Viết tỉ số của 1.2 kg với 400 g dưới dạng tối giản.
 4. Hai tỉ số $6 : 9$ và $10 : 15$ có bằng nhau không? Tìm số còn thiếu trong $4 : 7 = \square : 35$.
 
-## Tỉ suất và vận tốc
+## Tỉ suất và tốc độ
 
 5. Một cửa hàng bán 5 kg khoai tây giá 35. Một cửa hàng khác bán 3 kg giá 24. Mua ở đâu lợi hơn? Hãy cho biết đơn giá.
-6. Một đoàn tàu đi 150 km trong 1 giờ 15 phút với vận tốc không đổi. Vận tốc của đoàn tàu là bao nhiêu km/h?
-7. Leo đạp xe 12 km với vận tốc 24 km/h, rồi đi bộ 3 km với vận tốc 6 km/h. Vận tốc trung bình của bạn ấy trên cả quãng đường là bao nhiêu?
+6. Một đoàn tàu đi 150 km trong 1 giờ 15 phút với tốc độ không đổi. Tốc độ của đoàn tàu là bao nhiêu km/h?
+7. Leo đạp xe 12 km với tốc độ 24 km/h, rồi đi bộ 3 km với tốc độ 6 km/h. Tốc độ trung bình của bạn ấy trên cả quãng đường là bao nhiêu?
 8. Bốn lít sơn quét được $30\ \text{m}^2$ tường. Hãy vẽ một trục số kép và tìm diện tích mà 7 lít sơn quét được.
 
 ## Phần trăm

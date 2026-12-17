@@ -52,7 +52,7 @@ Chiều ngược lại cũng làm như vậy. Để viết 45 phút theo giờ, 
 
 ## Đơn vị của một tỉ suất
 
-Một [[speed]] có hai đơn vị, một cho quãng đường và một cho thời gian. Một chiếc ô tô với vận tốc 36 km/h đi được 36 km trong mỗi giờ. Trong mỗi giây xe đi được bao nhiêu mét? Hãy đổi từng đơn vị một.
+Một [[speed]] có hai đơn vị, một cho quãng đường và một cho thời gian. Một chiếc ô tô với tốc độ 36 km/h đi được 36 km trong mỗi giờ. Trong mỗi giây xe đi được bao nhiêu mét? Hãy đổi từng đơn vị một.
 
 - 36 km là $36 \times 1000 = 36{,}000$ m.
 - 1 h là $60 \times 60 = 3600$ s.
@@ -61,15 +61,15 @@ Một [[speed]] có hai đơn vị, một cho quãng đường và một cho th�
 Vậy 36 km/h là 10 m/s. @fig:dnl-speed cho thấy thêm các cặp của hai đơn vị.
 
 ::: figure fig:dnl-speed {fig=s9-dnl-speed width=1}
-Vận tốc theo km/h trên trục trên và theo m/s trên trục dưới. 36 km/h nằm trên 10 m/s, và mỗi bước 18 km/h nằm trên một bước 5 m/s. Vậy 72 km/h là 20 m/s và 90 km/h là 25 m/s.
+Tốc độ theo km/h trên trục trên và theo m/s trên trục dưới. 36 km/h nằm trên 10 m/s, và mỗi bước 18 km/h nằm trên một bước 5 m/s. Vậy 72 km/h là 20 m/s và 90 km/h là 25 m/s.
 :::
 
-Các bước cho thấy 18 km/h là 5 m/s. Mọi vận tốc theo km/h đều gấp $18 \div 5 = 3.6$ lần giá trị của nó theo m/s. Vậy hệ số đổi đơn vị từ m/s sang km/h là 3.6, và hệ số đổi đơn vị từ km/h sang m/s là $\tfrac{1}{3.6}$.
+Các bước cho thấy 18 km/h là 5 m/s. Mọi tốc độ theo km/h đều gấp $18 \div 5 = 3.6$ lần giá trị của nó theo m/s. Vậy hệ số đổi đơn vị từ m/s sang km/h là 3.6, và hệ số đổi đơn vị từ km/h sang m/s là $\tfrac{1}{3.6}$.
 
 ::: example ex:dnl-sprinter (Một vận động viên chạy nước rút)
-Một vận động viên chạy nước rút chạy 100 m trong 10 s. Vận tốc của cô ấy theo km/h là bao nhiêu?
+Một vận động viên chạy nước rút chạy 100 m trong 10 s. Tốc độ của cô ấy theo km/h là bao nhiêu?
 
-Vận tốc của cô ấy là $100 \div 10 = 10$ m/s. Hệ số đổi đơn vị từ m/s sang km/h là 3.6, nên vận tốc của cô ấy là $10 \times 3.6 = 36$ km/h. Kiểm tra bằng các đơn vị: trong 1 giờ cô ấy sẽ chạy được $10 \times 3600 = 36{,}000$ m, tức là 36 km.
+Tốc độ của cô ấy là $100 \div 10 = 10$ m/s. Hệ số đổi đơn vị từ m/s sang km/h là 3.6, nên tốc độ của cô ấy là $10 \times 3.6 = 36$ km/h. Kiểm tra bằng các đơn vị: trong 1 giờ cô ấy sẽ chạy được $10 \times 3600 = 36{,}000$ m, tức là 36 km.
 :::
 
 ::: example ex:dnl-fabric (Giá cho mỗi mét)
@@ -81,6 +81,6 @@ Giá tiền tính theo mét, nên hãy viết độ dài theo mét. Hệ số đ
 ::: check chk:dnl-units
 1. Hãy viết 3.75 km theo mét, và 420 m theo ki-lô-mét.
 2. Hãy viết 0.2 h theo phút, và 50 phút theo giờ dưới dạng phân số.
-3. Một đoàn tàu đi với vận tốc 30 m/s. Vận tốc của nó theo km/h là bao nhiêu?
+3. Một đoàn tàu đi với tốc độ 30 m/s. Tốc độ của nó theo km/h là bao nhiêu?
 4. Hệ số đổi đơn vị từ gam sang ki-lô-gam là bao nhiêu?
 :::

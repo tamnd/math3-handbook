@@ -26,7 +26,7 @@ Không tổng $S_n$ nào bằng 1, vì khoảng cách $\frac1{2^n}$ không bao g
 
 ## Achilles và con rùa
 
-Câu hỏi thứ hai có một người chạy nhanh, Achilles, và một con rùa chậm. Achilles chạy với vận tốc $10$ m/s và con rùa đi với vận tốc $1$ m/s. Con rùa xuất phát ở phía trước $10$ m. Zeno lập luận rằng Achilles không bao giờ đuổi kịp con rùa. Khi Achilles đến chỗ con rùa xuất phát, con rùa đã đi tiếp. Khi ông đến chỗ mới đó, con rùa lại đã đi tiếp, và cứ thế mãi không dừng [@huggett2024, section 3.2].
+Câu hỏi thứ hai có một người chạy nhanh, Achilles, và một con rùa chậm. Achilles chạy với tốc độ $10$ m/s và con rùa đi với tốc độ $1$ m/s. Con rùa xuất phát ở phía trước $10$ m. Zeno lập luận rằng Achilles không bao giờ đuổi kịp con rùa. Khi Achilles đến chỗ con rùa xuất phát, con rùa đã đi tiếp. Khi ông đến chỗ mới đó, con rùa lại đã đi tiếp, và cứ thế mãi không dừng [@huggett2024, section 3.2].
 
 Hãy tính thời gian của mỗi chặng. Achilles chạy $10$ m đầu tiên trong $1$ s. Trong giây đó, con rùa đi được $1$ m, và Achilles chạy hết mét này trong $0.1$ s. Trong thời gian đó, con rùa đi được $0.1$ m, quãng này Achilles chạy mất $0.01$ s. Mỗi chặng mất $\frac1{10}$ thời gian của chặng trước nó. Tổng thời gian là
 $$ 1 + 0.1 + 0.01 + 0.001 + \dots $$
@@ -54,6 +54,6 @@ Không phải mọi tổng không có điểm kết thúc đều như vậy. T�
 ::: check chk:inf-zeno
 1. Viết năm tổng đầu tiên $S_1, \dots, S_5$ của $\frac12 + \frac14 + \frac18 + \dots$ dưới dạng phân số.
 2. Từ $n$ nào trở đi thì khoảng cách $1 - S_n$ nhỏ hơn $0.0001$?
-3. Một con rùa xuất phát ở phía trước Minh $20$ m, Minh chạy với vận tốc $10$ m/s. Con rùa đi với vận tốc $1$ m/s. Viết thời gian của ba chặng đầu tiên của cuộc đuổi, và tìm thời điểm Minh đuổi kịp con rùa.
+3. Một con rùa xuất phát ở phía trước Minh $20$ m, Minh chạy với tốc độ $10$ m/s. Con rùa đi với tốc độ $1$ m/s. Viết thời gian của ba chặng đầu tiên của cuộc đuổi, và tìm thời điểm Minh đuổi kịp con rùa.
 4. Viết sáu tổng hữu hạn đầu tiên của $2 - 2 + 2 - 2 + \dots$. Chúng có ổn định gần một số không?
 :::

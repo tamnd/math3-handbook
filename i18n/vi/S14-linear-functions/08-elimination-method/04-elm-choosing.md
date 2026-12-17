@@ -41,16 +41,16 @@ Bước 4. Khi đó $3n + 8 = 26$, nên $n = 6$.
 Thử lại: $18 + 8 = 26$ và $12 + 20 = 32$. Một quyển vở giá 6 và một cây bút giá 4.
 :::
 
-Một chiếc thuyền trên sông đi xuôi dòng nhanh hơn đi ngược dòng, vì nước đẩy nó đi. @fig:elm-boat cho thấy hai vận tốc.
+Một chiếc thuyền trên sông đi xuôi dòng nhanh hơn đi ngược dòng, vì nước đẩy nó đi. @fig:elm-boat cho thấy hai tốc độ.
 
 ::: figure fig:elm-boat {fig=s14-elm-boat width=0.7}
-Một chiếc thuyền có vận tốc $b$ km/h khi nước yên lặng, trên một con sông có dòng nước chảy với vận tốc $c$ km/h. Khi xuôi dòng, vận tốc của thuyền là $b + c$, và khi ngược dòng là $b - c$.
+Một chiếc thuyền có tốc độ $b$ km/h khi nước yên lặng, trên một con sông có dòng nước chảy với tốc độ $c$ km/h. Khi xuôi dòng, tốc độ của thuyền là $b + c$, và khi ngược dòng là $b - c$.
 :::
 
 ::: example ex:elm-boat (Chiếc thuyền)
-Một chiếc thuyền đi xuôi dòng 24 km trong 2 giờ, và quay về ngược dòng 24 km trong 3 giờ. Tìm vận tốc của thuyền khi nước yên lặng và vận tốc của dòng nước.
+Một chiếc thuyền đi xuôi dòng 24 km trong 2 giờ, và quay về ngược dòng 24 km trong 3 giờ. Tìm tốc độ của thuyền khi nước yên lặng và tốc độ của dòng nước.
 
-Bước 1. Gọi vận tốc của thuyền khi nước yên lặng là $b$ km/h, và vận tốc của dòng nước là $c$ km/h. Khi xuôi dòng, vận tốc là $24 \div 2 = 12$ km/h, và khi ngược dòng là $24 \div 3 = 8$ km/h. Vậy $b + c = 12$ và $b - c = 8$.
+Bước 1. Gọi tốc độ của thuyền khi nước yên lặng là $b$ km/h, và tốc độ của dòng nước là $c$ km/h. Khi xuôi dòng, tốc độ là $24 \div 2 = 12$ km/h, và khi ngược dòng là $24 \div 3 = 8$ km/h. Vậy $b + c = 12$ và $b - c = 8$.
 
 Bước 2. Cộng: $2b = 20$.
 
@@ -65,13 +65,13 @@ Thử lại: $10 + 2 = 12$ và $10 - 2 = 8$. Thuyền đi 10 km/h khi nước y�
 Hai cây bút mực và bốn cây bút chì giá 10. Một cây bút mực và hai cây bút chì giá 5. Phương pháp cộng đại số cho $0 = 0$: dữ kiện thứ hai là dữ kiện thứ nhất chia cho 2. Câu chuyện có nhiều đáp số, chẳng hạn bút mực giá 3 và bút chì giá 1, hoặc bút mực giá 1 và bút chì giá 2. Một câu chuyện cần hai dữ kiện khác nhau để có đúng một đáp số.
 :::
 
-::: pitfall pit:elm-speed (Quãng đường không phải là vận tốc)
-Trong @ex:elm-boat, Tuan viết $b + c = 24$ và $b - c = 24$. Nhưng 24 là một quãng đường, không phải một vận tốc. Bạn ấy được $c = 0$, tức là dòng sông không chảy, trái với câu chuyện. Trước hết hãy đổi mỗi cặp quãng đường và thời gian thành một vận tốc: $24 \div 2 = 12$ và $24 \div 3 = 8$. Kiểm tra rằng mỗi phương trình có cùng một đơn vị ở cả hai vế.
+::: pitfall pit:elm-speed (Quãng đường không phải là tốc độ)
+Trong @ex:elm-boat, Tuan viết $b + c = 24$ và $b - c = 24$. Nhưng 24 là một quãng đường, không phải một tốc độ. Bạn ấy được $c = 0$, tức là dòng sông không chảy, trái với câu chuyện. Trước hết hãy đổi mỗi cặp quãng đường và thời gian thành một tốc độ: $24 \div 2 = 12$ và $24 \div 3 = 8$. Kiểm tra rằng mỗi phương trình có cùng một đơn vị ở cả hai vế.
 :::
 
 ::: check chk:elm-choosing
 1. Chọn một phương pháp, và giải hệ $y = 2x - 1$, $3x + 2y = 12$.
 2. Dùng @prop:elm-swap để giải hệ $5x + 4y = 22$, $4x + 5y = 23$.
-3. Một chiếc máy bay bay 600 km xuôi gió trong 2 giờ, và 600 km ngược gió trong 3 giờ. Tìm vận tốc của máy bay khi không có gió và vận tốc của gió.
+3. Một chiếc máy bay bay 600 km xuôi gió trong 2 giờ, và 600 km ngược gió trong 3 giờ. Tìm tốc độ của máy bay khi không có gió và tốc độ của gió.
 4. Hai quả táo và ba quả lê giá 19. Ba quả táo và hai quả lê giá 21. Tìm giá của mỗi loại quả.
 :::

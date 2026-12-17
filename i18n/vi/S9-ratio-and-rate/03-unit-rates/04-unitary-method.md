@@ -70,7 +70,7 @@ Phương pháp rút về đơn vị dùng được với mọi tỉ suất đề
 - Dòng chảy. Một vòi tưới cho 12 L mỗi phút. Một bể bơi 900 L đầy sau $900 \div 12 = 75$ phút.
 :::
 
-Một vận tốc, như 60 km mỗi giờ, cũng là một tỉ suất loại này. Chương 4 nói về vận tốc, quãng đường và thời gian, và nó dùng cùng hai bước đó.
+Một tốc độ, như 60 km mỗi giờ, cũng là một tỉ suất loại này. Chương 4 nói về tốc độ, quãng đường và thời gian, và nó dùng cùng hai bước đó.
 
 ## Khi phương pháp không dùng được
 

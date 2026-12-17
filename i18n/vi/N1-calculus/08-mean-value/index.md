@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc ô tô đi được 150 kilômét trong 2 giờ, nên vận tốc trung bình của nó là 75 kilômét mỗi giờ. Có thời điểm nào đồng hồ tốc độ chỉ đúng 75 không? Câu trả lời là có. Nếu lúc nào vận tốc cũng dưới 75, chiếc xe không thể đi được 150 kilômét trong 2 giờ, và điều tương tự đúng khi vận tốc luôn trên 75. Định lý giá trị trung bình làm cho lập luận này trở nên chính xác. Với một hàm khả vi $f$ trên $[a, b]$, tại một điểm $c$ nào đó nằm giữa $a$ và $b$, tiếp tuyến song song với dây cung nối $(a, f(a))$ với $(b, f(b))$, như trong @fig:mvt-slope.
+Một chiếc ô tô đi được 150 kilômét trong 2 giờ, nên tốc độ trung bình của nó là 75 kilômét mỗi giờ. Có thời điểm nào đồng hồ tốc độ chỉ đúng 75 không? Câu trả lời là có. Nếu lúc nào tốc độ cũng dưới 75, chiếc xe không thể đi được 150 kilômét trong 2 giờ, và điều tương tự đúng khi tốc độ luôn trên 75. Định lý giá trị trung bình làm cho lập luận này trở nên chính xác. Với một hàm khả vi $f$ trên $[a, b]$, tại một điểm $c$ nào đó nằm giữa $a$ và $b$, tiếp tuyến song song với dây cung nối $(a, f(a))$ với $(b, f(b))$, như trong @fig:mvt-slope.
 
 ::: figure fig:mvt-slope {fig=n1-mvt-slope width=0.8}
 Đồ thị của $\sqrt x$ trên $[0, 4]$ và dây cung của nó từ $(0, 0)$ đến $(4, 2)$, với hệ số góc $\tfrac12$. Tại $c = 1$, đạo hàm $1/(2\sqrt c)$ cũng bằng $\tfrac12$, nên tiếp tuyến tại $(1, 1)$, được vẽ bằng màu, song song với dây cung.

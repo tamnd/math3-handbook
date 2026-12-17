@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một người đi xe đạp đi 120 km từ thị trấn này đến thị trấn kế tiếp. Với vận tốc 20 km/h chuyến đi mất 6 giờ. Với vận tốc 40 km/h nó mất 3 giờ. Với vận tốc 60 km/h nó mất 2 giờ. Trong mỗi trường hợp vận tốc nhân với thời gian bằng $120$, là quãng đường. Quãng đường không đổi khi người đi xe đạp đi nhanh hơn: nó được chia cho ít giờ hơn. @fig:ivp-trip cho thấy các vận tốc và thời gian trong một bảng.
+Một người đi xe đạp đi 120 km từ thị trấn này đến thị trấn kế tiếp. Với tốc độ 20 km/h chuyến đi mất 6 giờ. Với tốc độ 40 km/h nó mất 3 giờ. Với tốc độ 60 km/h nó mất 2 giờ. Trong mỗi trường hợp tốc độ nhân với thời gian bằng $120$, là quãng đường. Quãng đường không đổi khi người đi xe đạp đi nhanh hơn: nó được chia cho ít giờ hơn. @fig:ivp-trip cho thấy các tốc độ và thời gian trong một bảng.
 
 ::: figure fig:ivp-trip {fig=s9-ivp-trip width=0.9}
-Một chuyến đi 120 km với bốn vận tốc. Khi vận tốc được nhân với một số (các mũi tên phía trên bảng), thời gian được chia cho cùng số đó (các mũi tên phía dưới bảng). Vận tốc nhân với thời gian bằng 120 ở mỗi cột.
+Một chuyến đi 120 km với bốn tốc độ. Khi tốc độ được nhân với một số (các mũi tên phía trên bảng), thời gian được chia cho cùng số đó (các mũi tên phía dưới bảng). Tốc độ nhân với thời gian bằng 120 ở mỗi cột.
 :::
 
 Những người thợ sơn, những cái bánh và chuyến đi có cùng một quy luật. Trong mỗi câu chuyện có hai đại lượng, và tích của chúng là một tổng lượng cố định: 24 giờ công sơn, 12 cái bánh, 120 km. Quy luật này có một cái tên.
@@ -38,7 +38,7 @@ Ana 4 tuổi và chị của bạn ấy 10 tuổi. Năm sau họ 5 và 11 tuổi
 
 ## Gấp đôi thì giảm một nửa
 
-Các mũi tên của @fig:ivp-trip cho thấy một quy tắc. Từ 20 km/h đến 40 km/h vận tốc được nhân với 2, và thời gian đi từ 6 giờ xuống 3 giờ: nó được chia cho 2. Từ 40 km/h đến 60 km/h vận tốc được nhân với $1.5$, và thời gian đi từ 3 xuống 2 giờ: nó được chia cho $1.5$.
+Các mũi tên của @fig:ivp-trip cho thấy một quy tắc. Từ 20 km/h đến 40 km/h tốc độ được nhân với 2, và thời gian đi từ 6 giờ xuống 3 giờ: nó được chia cho 2. Từ 40 km/h đến 60 km/h tốc độ được nhân với $1.5$, và thời gian đi từ 3 xuống 2 giờ: nó được chia cho $1.5$.
 
 ::: proposition prop:ivp-double-half (Nhân một đại lượng, chia đại lượng kia)
 Giả sử $x$ và $y$ tỉ lệ nghịch. Nếu $x$ được nhân với một số $n$ lớn hơn 0, thì $y$ được chia cho $n$. Đặc biệt, nếu $x$ gấp đôi, thì $y$ giảm một nửa.
@@ -82,6 +82,6 @@ Bước 5. Kiểm tra mỗi cột: $2 \times 15$, $3 \times 10$, $5 \times 6$ v�
 
 ::: check chk:ivp-product
 1. Các đại lượng $x$ và $y$ tỉ lệ nghịch, và $y = 8$ khi $x = 6$. Hãy tìm $y$ khi $x = 4$, $x = 12$ và $x = 16$.
-2. Một chiếc ô tô mất 3 giờ cho một chuyến đi với vận tốc 80 km/h. Với vận tốc 60 km/h nó mất bao lâu? Tích không đổi là bao nhiêu, và nó có nghĩa gì trong câu chuyện?
+2. Một chiếc ô tô mất 3 giờ cho một chuyến đi với tốc độ 80 km/h. Với tốc độ 60 km/h nó mất bao lâu? Tích không đổi là bao nhiêu, và nó có nghĩa gì trong câu chuyện?
 3. Hãy vẽ một hình chữ nhật 3 và 8 ô vuông. Hãy cắt nó và ghép các mảnh lại thành một hình chữ nhật 6 và 4. Nó cho thấy quy tắc nào của mục này?
 :::

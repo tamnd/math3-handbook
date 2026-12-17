@@ -18,7 +18,7 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu từ Chương
 
 ## Tỉ số và tỉ lệ
 
-4. Một chiếc xe đi 180 km trong 2 giờ với vận tốc đều. Trong 5 giờ, xe đi được bao xa?
+4. Một chiếc xe đi 180 km trong 2 giờ với tốc độ đều. Trong 5 giờ, xe đi được bao xa?
 5. Một túi gạo 3 kg giá 12, và một túi 5 kg giá 15. Túi nào mua lợi hơn? Hãy nói vì sao.
 6. Bảng sau cho một quan hệ tỉ lệ thuận. Tìm hệ số tỉ lệ và số còn thiếu.
 

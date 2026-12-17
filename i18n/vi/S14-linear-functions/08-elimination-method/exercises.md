@@ -66,7 +66,7 @@ Bốn quyển vở và ba cây bút giá 37. Hai quyển vở và năm cây bút
 :::
 
 ::: exercise exr:elm-boat {level=2}
-Một chiếc thuyền đi xuôi dòng 36 km trong 2 giờ, và ngược dòng 36 km trong 3 giờ. Tìm vận tốc của thuyền khi nước yên lặng và vận tốc của dòng nước.
+Một chiếc thuyền đi xuôi dòng 36 km trong 2 giờ, và ngược dòng 36 km trong 3 giờ. Tìm tốc độ của thuyền khi nước yên lặng và tốc độ của dòng nước.
 :::
 
 ::: exercise exr:elm-tickets {level=2}
@@ -110,4 +110,4 @@ Với những số tự nhiên $k$ nào thì hệ $x + y = k$, $2x - y = 1$ có 
 - Hãy dạy một người bạn phương pháp cộng đại số với hai số ở phần mở đầu. Giải thích vì sao ta được phép cộng hai phương trình.
 - Khi nào bạn thích phương pháp thế hơn, và khi nào thích phương pháp cộng đại số hơn? Cho một hệ thuộc mỗi loại.
 - Vì sao @prop:elm-multiply cần $h \neq 0$? Điều gì sai khi $h = 0$?
-- Dự án nhỏ: tìm một câu chuyện có hai vận tốc, chẳng hạn một chiếc thuyền trên sông, một chiếc máy bay trong gió, hay một người trên băng chuyền đi bộ. Đo hoặc tự đặt ra các khoảng thời gian, viết một hệ, và giải nó bằng phương pháp cộng đại số.
+- Dự án nhỏ: tìm một câu chuyện có hai tốc độ, chẳng hạn một chiếc thuyền trên sông, một chiếc máy bay trong gió, hay một người trên băng chuyền đi bộ. Đo hoặc tự đặt ra các khoảng thời gian, viết một hệ, và giải nó bằng phương pháp cộng đại số.

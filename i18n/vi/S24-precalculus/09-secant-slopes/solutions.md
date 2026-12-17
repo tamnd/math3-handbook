@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:sec-shrinking
 1. Hệ số góc của cát tuyến là $6 + h$: bảng cho $6.1$, $5.9$, $6.01$ và $5.99$, gợi ý số 6. Với các bước $h_n \to 0$, $6 + h_n \to 6$, nên hệ số góc là $6 = 2 \cdot 3$.
-2. $\frac{5(2 + h)^2 - 20}{h} = \frac{20h + 5h^2}{h} = 20 + 5h$, dần tới 20. Hòn đá rơi với vận tốc 20 mét trên giây.
+2. $\frac{5(2 + h)^2 - 20}{h} = \frac{20h + 5h^2}{h} = 20 + 5h$, dần tới 20. Hòn đá rơi với tốc độ 20 mét trên giây.
 3. Hệ số góc là $-4$, và tiếp tuyến là $y = 4 - 4(x + 2)$, tức là $y = -4x - 4$.
 4. Tại $(2, 0)$ hệ số góc các cát tuyến là $\frac{|h|}{h} = \pm 1$, như với $|x|$ tại 0, nên không có hệ số góc. Tại $(5, 3)$, với $|h| < 3$ số $5 + h - 2$ dương và mọi hệ số góc của cát tuyến đều bằng 1. Hệ số góc là 1.
 :::
@@ -62,7 +62,7 @@ Hệ số góc là $6a^2 - 5$: bằng $-5$ tại 0, $1$ tại 1, và $19$ tại 
 :::
 
 ::: solution exr:sec-train
-60 km đầu mất $\frac{60}{80} = 0.75$ giờ và 60 km tiếp theo mất $0.5$ giờ. Vận tốc trung bình là $\frac{120}{1.25} = 96$ km/h. Đoàn tàu chạy lâu hơn ở vận tốc thấp hơn, nên vận tốc thấp hơn có trọng số lớn hơn, như trong @pit:sec-average-of-rates.
+60 km đầu mất $\frac{60}{80} = 0.75$ giờ và 60 km tiếp theo mất $0.5$ giờ. Tốc độ trung bình là $\frac{120}{1.25} = 96$ km/h. Đoàn tàu chạy lâu hơn ở tốc độ thấp hơn, nên tốc độ thấp hơn có trọng số lớn hơn, như trong @pit:sec-average-of-rates.
 :::
 
 ::: solution exr:sec-reciprocal-square
@@ -91,7 +91,7 @@ $\frac{b^2 - a^2}{b - a} = a + b$, và hệ số góc tại $\frac{a + b}{2}$ l�
 :::
 
 ::: solution exr:sec-ball
-Hàm hệ số góc là $20 - 10t$. Tại $t = 1$ quả bóng đi lên với vận tốc 10 m/s, và tại $t = 3$ nó rơi xuống với vận tốc 10 m/s. Hệ số góc bằng 0 tại $t = 2$, nơi parabol có đỉnh, nên độ cao lớn nhất là $40 - 20 = 20$ mét. Quả bóng chạm đất khi $20t - 5t^2 = 0$, tại $t = 4$, khi đang rơi với vận tốc 20 m/s.
+Hàm hệ số góc là $20 - 10t$. Tại $t = 1$ quả bóng đi lên với tốc độ 10 m/s, và tại $t = 3$ nó rơi xuống với tốc độ 10 m/s. Hệ số góc bằng 0 tại $t = 2$, nơi parabol có đỉnh, nên độ cao lớn nhất là $40 - 20 = 20$ mét. Quả bóng chạm đất khi $20t - 5t^2 = 0$, tại $t = 4$, khi đang rơi với tốc độ 20 m/s.
 :::
 
 ::: solution exr:sec-symmetric

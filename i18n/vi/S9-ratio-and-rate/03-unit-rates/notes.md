@@ -18,7 +18,7 @@ Bạn có biết? Khi nghỉ ngơi, tim người đập khoảng 70 lần mỗi 
 
 ## Kiến thức này dẫn tới đâu
 
-Chương này dùng tỉ suất đơn vị cho giá tiền, dòng chảy, lượng xăng và tiền công. Chương 4 dùng cùng những ý này cho vận tốc, quãng đường và thời gian, với tỉ suất đơn vị tính bằng ki-lô-mét mỗi giờ hay mét mỗi giây. Chương 5 trình bày đầy đủ trục số kép, công cụ mà @fig:urt-to-one chỉ cho xem trước. Trong Chương 9, một tỉ suất đều trở thành một quy tắc có dạng $y = kx$, trong đó $k$ là tỉ suất đơn vị: giá $y$ của $x$ kg cam với giá 4 mỗi kg là $y = 4x$.
+Chương này dùng tỉ suất đơn vị cho giá tiền, dòng chảy, lượng xăng và tiền công. Chương 4 dùng cùng những ý này cho tốc độ, quãng đường và thời gian, với tỉ suất đơn vị tính bằng ki-lô-mét mỗi giờ hay mét mỗi giây. Chương 5 trình bày đầy đủ trục số kép, công cụ mà @fig:urt-to-one chỉ cho xem trước. Trong Chương 9, một tỉ suất đều trở thành một quy tắc có dạng $y = kx$, trong đó $k$ là tỉ suất đơn vị: giá $y$ của $x$ kg cam với giá 4 mỗi kg là $y = 4x$.
 
 ## Sách tham khảo
 

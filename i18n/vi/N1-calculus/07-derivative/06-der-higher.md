@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đạo hàm $f'$ của một hàm khả vi là một hàm mới, và hàm này có thể có đạo hàm của chính nó. Với hòn đá rơi, $s(t) = 5t^2$ cho vận tốc $s'(t) = 10t$, và đạo hàm của vận tốc là gia tốc $10$, tính bằng mét trên giây bình phương.
+Đạo hàm $f'$ của một hàm khả vi là một hàm mới, và hàm này có thể có đạo hàm của chính nó. Với hòn đá rơi, $s(t) = 5t^2$ cho tốc độ $s'(t) = 10t$, và đạo hàm của tốc độ là gia tốc $10$, tính bằng mét trên giây bình phương.
 
 ::: definition def:higher-derivative (Đạo hàm cấp cao)
 Cho $f$ khả vi trên một khoảng mở $I$. Nếu $f'$ khả vi tại $a \in I$, đạo hàm của nó tại đó là **đạo hàm cấp hai** $f''(a) = (f')'(a)$. Tương tự, đạo hàm cấp $n$ là $f^{(n)} = \big(f^{(n - 1)}\big)'$, với $f^{(0)} = f$, $f^{(1)} = f'$ và $f^{(2)} = f''$. Ta nói $f$ khả vi $n$ lần trên $I$ khi $f^{(n)}$ tồn tại tại mọi điểm của $I$. Đây là các **đạo hàm cấp cao** của $f$.

@@ -51,7 +51,7 @@ Một hội trường dài 30 m và rộng 18 m. Khoảng trống cho sơ đồ 
 :::
 
 ::: exercise exr:scl-walk-time {level=2}
-Trên một bản đồ tỉ lệ $1 : 25{,}000$, một con đường dài 14 cm. Con đường thật dài bao nhiêu? Leo đi bộ với vận tốc 5 km/h. Chuyến đi bộ mất bao nhiêu phút?
+Trên một bản đồ tỉ lệ $1 : 25{,}000$, một con đường dài 14 cm. Con đường thật dài bao nhiêu? Leo đi bộ với tốc độ 5 km/h. Chuyến đi bộ mất bao nhiêu phút?
 :::
 
 ::: exercise exr:scl-two-maps {level=2}

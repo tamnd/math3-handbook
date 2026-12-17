@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một quả bóng được ném thẳng lên chậm dần, dừng lại trong một khoảnh khắc ở điểm cao nhất, rồi rơi trở lại. Ở gần mặt đất của Trái Đất, độ cao của nó sau $t$ giây xấp xỉ bằng
 $$ h(t) = h_0 + vt - 5t^2 \ \text{mét}. $$
-Ở đây $h_0$ là độ cao, tính bằng mét, tại đó quả bóng rời tay, và $v$ là vận tốc hướng lên của nó tại thời điểm đó, tính bằng mét trên giây. Số $5$ là một nửa gia tốc của một vật rơi, khoảng $10\ \text{m}/\text{s}^2$, và mô hình này không tính đến không khí. Chương 9 đã gặp cùng mô hình này với vòi phun nước.
+Ở đây $h_0$ là độ cao, tính bằng mét, tại đó quả bóng rời tay, và $v$ là tốc độ hướng lên của nó tại thời điểm đó, tính bằng mét trên giây. Số $5$ là một nửa gia tốc của một vật rơi, khoảng $10\ \text{m}/\text{s}^2$, và mô hình này không tính đến không khí. Chương 9 đã gặp cùng mô hình này với vòi phun nước.
 
 ## Điểm cao nhất
 
@@ -28,7 +28,7 @@ Với phần 2, viết $h$ ở dạng đỉnh: $h(t) = -5\left(t - \frac{v}{10}\
 Phần 2 nói rằng quả bóng cần cùng một khoảng thời gian để đi lên từ một độ cao tới điểm cao nhất và để rơi từ điểm cao nhất trở lại độ cao đó.
 
 ::: example ex:mm-throw
-Một quả bóng rời tay ở độ cao 1.5 m với vận tốc 20 m/s hướng lên. Khi đó $h(t) = 1.5 + 20t - 5t^2$ (@fig:mm-ball).
+Một quả bóng rời tay ở độ cao 1.5 m với tốc độ 20 m/s hướng lên. Khi đó $h(t) = 1.5 + 20t - 5t^2$ (@fig:mm-ball).
 
 Điểm cao nhất: $t = \frac{20}{10} = 2$ s, và $h = 1.5 + \frac{400}{20} = 21.5$ m.
 
@@ -45,14 +45,14 @@ Chạm đất: $1.5 + 20t - 5t^2 = 0$, tức là $5t^2 - 20t - 1.5 = 0$. Dạng 
 @fig:mm-ball không phải là hình vẽ đường đi của quả bóng. Quả bóng chuyển động thẳng lên và xuống trên một đường thẳng đứng. Parabol là đồ thị của độ cao theo thời gian.
 :::
 
-## Vận tốc và độ cao
+## Tốc độ và độ cao
 
-Độ cao lớn nhất so với bàn tay là $\frac{v^2}{20}$. Nó tăng theo bình phương của vận tốc.
+Độ cao lớn nhất so với bàn tay là $\frac{v^2}{20}$. Nó tăng theo bình phương của tốc độ.
 
 ::: example ex:mm-speed
-(a) Quả bóng phải rời tay với vận tốc bao nhiêu để lên cao 5 m so với bàn tay? Ta cần $\frac{v^2}{20} = 5$, nên $v^2 = 100$ và $v = 10$ m/s.
+(a) Quả bóng phải rời tay với tốc độ bao nhiêu để lên cao 5 m so với bàn tay? Ta cần $\frac{v^2}{20} = 5$, nên $v^2 = 100$ và $v = 10$ m/s.
 
-(b) Với vận tốc gấp đôi, 20 m/s, quả bóng lên cao $\frac{400}{20} = 20$ m so với bàn tay. Vận tốc gấp đôi cho độ cao gấp bốn lần.
+(b) Với tốc độ gấp đôi, 20 m/s, quả bóng lên cao $\frac{400}{20} = 20$ m so với bàn tay. Tốc độ gấp đôi cho độ cao gấp bốn lần.
 :::
 
 ::: example ex:mm-time-above
@@ -66,7 +66,7 @@ Phương trình $h(t) = 0$ trong @ex:mm-throw còn có nghiệm $2 - \sqrt{4.3} 
 :::
 
 ::: check chk:mm-throws
-1. Một hòn đá được ném lên từ mặt đất với vận tốc 15 m/s. Tìm độ cao lớn nhất của nó và thời điểm nó chạm đất.
-2. Một quả bóng có độ cao lớn nhất là 45 m so với bàn tay. Nó đã rời tay với vận tốc bao nhiêu?
+1. Một hòn đá được ném lên từ mặt đất với tốc độ 15 m/s. Tìm độ cao lớn nhất của nó và thời điểm nó chạm đất.
+2. Một quả bóng có độ cao lớn nhất là 45 m so với bàn tay. Nó đã rời tay với tốc độ bao nhiêu?
 3. Quả bóng của @ex:mm-throw ở độ cao 16.5 m tại $t = 1$. Khi nào nó lại ở độ cao này, mà không cần tính toán?
 :::

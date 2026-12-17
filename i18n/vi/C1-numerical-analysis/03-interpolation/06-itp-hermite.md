@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc xe đi qua hai cột mốc. Tại mỗi cột mốc, ta biết vị trí và vận tốc của nó. Một quỹ đạo khớp với các vị trí nhưng không khớp với các vận tốc sẽ làm vận tốc của xe nhảy vọt tại các cột mốc. Với hai giá trị và hai hệ số góc, ta có bốn điều kiện, và một đa thức bậc ba có bốn hệ số. Phép nội suy đồng thời các giá trị và các đạo hàm là nội suy Hermite.
+Một chiếc xe đi qua hai cột mốc. Tại mỗi cột mốc, ta biết vị trí và tốc độ của nó. Một quỹ đạo khớp với các vị trí nhưng không khớp với các tốc độ sẽ làm tốc độ của xe nhảy vọt tại các cột mốc. Với hai giá trị và hai hệ số góc, ta có bốn điều kiện, và một đa thức bậc ba có bốn hệ số. Phép nội suy đồng thời các giá trị và các đạo hàm là nội suy Hermite.
 
 ## Bài toán
 

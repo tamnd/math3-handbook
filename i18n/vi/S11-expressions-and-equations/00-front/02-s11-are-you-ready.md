@@ -31,7 +31,7 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu từ Chương
 
 9. Một loại nước uống pha 2 cốc nước quả với mỗi 3 cốc nước lọc. Với 12 cốc nước lọc thì cần bao nhiêu nước quả?
 10. Tìm 30 % của 70. Một giá 80 tăng thêm 15 %. Giá mới là bao nhiêu?
-11. Một đoàn tàu đi 240 km trong 3 giờ với vận tốc không đổi. Vận tốc của tàu là bao nhiêu? Với vận tốc này, tàu đi 200 km mất bao lâu?
+11. Một đoàn tàu đi 240 km trong 3 giờ với tốc độ không đổi. Tốc độ của tàu là bao nhiêu? Với tốc độ này, tàu đi 200 km mất bao lâu?
 12. Số $y$ tỉ lệ thuận với $x$, và $y = 10$ khi $x = 4$. Tìm hằng số $k$ trong $y = kx$, và tìm $y$ khi $x = 7$.
 
 ## Quy tắc, hình và lưới ô vuông

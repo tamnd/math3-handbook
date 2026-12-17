@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một xích Markov chuyển động theo từng bước. Nhiều quá trình chuyển động liên tục: lượng của hai chất hóa học biến đổi qua lại thành nhau, vị trí và vận tốc của các vật nặng gắn trên lò xo, số lượng thú săn mồi và con mồi gần một trạng thái cân bằng. Các định luật của chúng cho tốc độ thay đổi của các đại lượng, và với những thay đổi nhỏ, các tốc độ này tuyến tính theo các đại lượng. Điều này dẫn tới một hệ phương trình vi phân $\mathbf{x}' = A\mathbf{x}$. Mục này giải hệ đó bằng các vectơ riêng của $A$, như @sec:recurrences đã giải $\mathbf{u}_{k+1} = A\mathbf{u}_k$.
+Một xích Markov chuyển động theo từng bước. Nhiều quá trình chuyển động liên tục: lượng của hai chất hóa học biến đổi qua lại thành nhau, vị trí và tốc độ của các vật nặng gắn trên lò xo, số lượng thú săn mồi và con mồi gần một trạng thái cân bằng. Các định luật của chúng cho tốc độ thay đổi của các đại lượng, và với những thay đổi nhỏ, các tốc độ này tuyến tính theo các đại lượng. Điều này dẫn tới một hệ phương trình vi phân $\mathbf{x}' = A\mathbf{x}$. Mục này giải hệ đó bằng các vectơ riêng của $A$, như @sec:recurrences đã giải $\mathbf{u}_{k+1} = A\mathbf{u}_k$.
 
 Mục này và mục sau dùng một ít giải tích. Nếu bạn chưa học đạo hàm, bạn có thể đọc các phát biểu và các hình vẽ, rồi quay lại các chứng minh sau. Ta dùng các sự kiện sau về đạo hàm $f'$ của một hàm số $f$ theo biến thực $t$:
 
@@ -85,7 +85,7 @@ là nghiệm của $\mathbf{y}' = C\mathbf{y}$ với $\mathbf{y}(0) = \mathbf{y}
 Ký hiệu $R(t)$ là ma trận quay, và đặt $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$, khi đó $C = aI + bJ$. Đạo hàm của $R(t)$, lấy theo từng phần tử, là $b\begin{bmatrix} -\sin bt & -\cos bt \\ \cos bt & -\sin bt \end{bmatrix} = bJR(t)$. Theo quy tắc đạo hàm của tích, $\mathbf{y}' = ae^{at}R(t)\mathbf{y}_0 + e^{at}bJR(t)\mathbf{y}_0 = (aI + bJ)\mathbf{y}$.
 :::
 
-Nghiệm quay với vận tốc góc $b$ và độ dài của nó thay đổi theo hệ số $e^{at}$. @sec:matrix-exponential chỉ ra rằng đây là nghiệm duy nhất. Trong tọa độ $\mathbf{x} = P\mathbf{y}$, các đường tròn của $\mathbf{y}$ trở thành elip, và các đường cong của $\mathbf{x}$ là elip hoặc đường xoắn ốc.
+Nghiệm quay với tốc độ góc $b$ và độ dài của nó thay đổi theo hệ số $e^{at}$. @sec:matrix-exponential chỉ ra rằng đây là nghiệm duy nhất. Trong tọa độ $\mathbf{x} = P\mathbf{y}$, các đường tròn của $\mathbf{y}$ trở thành elip, và các đường cong của $\mathbf{x}$ là elip hoặc đường xoắn ốc.
 
 ## Chân dung pha
 
