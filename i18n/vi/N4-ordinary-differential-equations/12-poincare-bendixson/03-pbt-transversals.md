@@ -1,7 +1,7 @@
 ---
 title: "Đoạn cắt ngang"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/03-pbt-transversals.md
-source_hash: ""
+source_hash: "cf59835e"
 translator: agent
 reviewed_by: ""
 ---

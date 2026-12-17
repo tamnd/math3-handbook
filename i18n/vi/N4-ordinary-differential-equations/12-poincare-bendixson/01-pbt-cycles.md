@@ -1,7 +1,7 @@
 ---
 title: "Quỹ đạo tuần hoàn và chu trình giới hạn"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/01-pbt-cycles.md
-source_hash: ""
+source_hash: "9f51f547"
 translator: agent
 reviewed_by: ""
 ---

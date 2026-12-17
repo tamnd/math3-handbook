@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/summary.md
-source_hash: ""
+source_hash: "f5462069"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Miền bẫy"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/05-pbt-trapping.md
-source_hash: ""
+source_hash: "76c33694"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ là compact. Biên của nó gồm hai nửa quỹ đạo và hai đoạn $\{0\}
 :::
 
 ::: figure fig:pbt-trapping {fig=n4-pbt-trapping width=0.7}
-Miền bẫy $K$ (màu xám) trong chứng minh của @prop:pbt-van-der-pol với $\mu = 1$ trong mặt phẳng Liénard, với $\alpha = 4$. Nửa quỹ đạo từ $(0, 4)$ cắt đường bậc ba $y = F(x)$ (nét đứt) và tới trục $y$ tại $(0, -\beta)$ với $\beta < 4$; ảnh đối xứng của nó khép kín miền. Chu trình (màu nhấn) nằm bên trong. Các chặn thô của chứng minh ở đây cần $\alpha > 18.3$.
+Miền bẫy $K$ (màu xám) trong chứng minh của @prop:pbt-van-der-pol với $\mu = 1$ trong mặt phẳng Liénard, với $\alpha = 4$. Nửa quỹ đạo từ $(0, 4)$ cắt đường bậc ba $y = F(x)$ (nét đứt) và tới trục $y$ tại $(0, -\beta)$ với $\beta < 4$; ảnh đối xứng của nó khép miền lại. Chu trình (màu nhấn) nằm bên trong. Các chặn thô của chứng minh ở đây cần $\alpha > 18.3$.
 :::
 
 Ánh xạ $\alpha \mapsto \beta$ cho một cách nhìn thứ hai về chứng minh. Với $\alpha$ nhỏ, nửa quỹ đạo ở lại trong dải $|x| < \sqrt 3$, ở đó $dE/dt = -x F(x) > 0$, nên $\beta > \alpha$. Với $\alpha$ lớn, chứng minh cho $\beta < \alpha$. Ánh xạ này liên tục, nên nó có một điểm bất động $\alpha^*$, và nửa quỹ đạo từ $(0, \alpha^*)$ cùng với ảnh đối xứng của nó là một quỹ đạo đóng. Chứng minh chỉ cho sự tồn tại. Tính duy nhất cần một nghiên cứu kỹ hơn về ánh xạ này, và @sec:pbt-poincare-map phát biểu kết quả.

@@ -1,7 +1,7 @@
 ---
 title: "Quỹ đạo tuần hoàn và định lý Poincaré-Bendixson"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/index.md
-source_hash: ""
+source_hash: "d0aab266"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/solutions.md
-source_hash: ""
+source_hash: "c3bbb768"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Poincaré-Bendixson"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/04-pbt-theorem.md
-source_hash: ""
+source_hash: "c70ef6c9"
 translator: agent
 reviewed_by: ""
 ---

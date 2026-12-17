@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài mặt phẳng"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/07-pbt-next.md
-source_hash: ""
+source_hash: "162ad2e6"
 translator: agent
 reviewed_by: ""
 ---

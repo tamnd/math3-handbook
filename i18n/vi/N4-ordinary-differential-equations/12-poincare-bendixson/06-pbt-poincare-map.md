@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Poincaré và tính ổn định của chu trình"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/06-pbt-poincare-map.md
-source_hash: ""
+source_hash: "d3467bf7"
 translator: agent
 reviewed_by: ""
 ---

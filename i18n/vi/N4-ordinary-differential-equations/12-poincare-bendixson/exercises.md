@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/exercises.md
-source_hash: ""
+source_hash: "f9264b91"
 translator: agent
 reviewed_by: ""
 ---
