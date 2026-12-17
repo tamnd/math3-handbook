@@ -33,7 +33,7 @@ assert max(abs(first_integral(x[0], x[1]) - first_integral(0.99, 0.01)) for x in
 K = int(np.argmax(XS[:, 1]))
 assert abs(XS[K, 0] - RHO) < 2e-3 and abs(XS[K, 1] - 0.3038) < 1e-4
 S_END = float(XS[-1, 0])
-assert abs(S_END - RHO * math.log(S_END) - (1 - RHO * math.log(0.99))) < 1e-6
+assert abs(S_END - RHO * math.log(S_END) - (1 - RHO * math.log(0.99))) < 2e-5  # I(160) is still about 1e-5
 assert abs(S_END - 0.0588) < 1e-4
 N100 = 10001
 SAMPLES = [(float(TS[k]), XS[k]) for k in range(0, N100, 50)]
@@ -57,11 +57,11 @@ H_IN = 2.2
 @figure("n4-lzn-sir", size=(FULL, H_IN), panels=2, aspect="auto", share=False, alt=ALT)
 def sir(a, b):
     a.view(-8, 106, -0.08, 1.08)
-    a.axes(0, 100, 0, 1, xlabel="t", xticks=[0, 50, 100], yticks=[0, 0.5, 1], yticklabels=["0", "0.5", "1"])
-    for j, name, col in ((0, "S", "series1"), (1, "I", "accent"), (2, "R", "series2")):
+    a.axes(0, 100, 0, 1, xlabel="t", ylabel="", xticks=[0, 50, 100], yticks=[0, 0.5, 1], yticklabels=["0", "0.5", "1"])
+    for j, name, col in ((0, "S", "series1"), (1, "I", "series3"), (2, "R", "series2")):
         a.path([(t, float(x[j])) for t, x in SAMPLES], color=col, width=style.CURVE)
     a.label((12, 0.93), "S", pos="right", color="series1", size="footnotesize")
-    a.label((27, 0.31), "I", pos="above", color="accent", size="footnotesize")
+    a.label((34, 0.27), "I", pos="right", color="series3", size="footnotesize")
     a.label((60, 0.9), "R", pos="above", color="series2", size="footnotesize")
     a.caption = r"$S$, $I$ and $R$ against $t$"
     box = (0.0, 1.0, 0.0, 1.0)
