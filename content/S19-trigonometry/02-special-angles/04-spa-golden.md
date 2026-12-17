@@ -72,7 +72,7 @@ The diagonal is the side times the golden ratio. There is a second way to see th
 
 ## Which angles have exact values
 
-We now have exact values for all multiples of $15^\circ$ and of $18^\circ$ between $0^\circ$ and $90^\circ$, and for $22.5^\circ$ and $67.5^\circ$. Chapter 9 gives a rule for the sine of a difference. With it, $\sin 3^\circ = \sin(18^\circ - 15^\circ)$ also has an exact value with square roots, and so has every multiple of $3^\circ$. The angle $1^\circ$ is different: its sine has no expression with whole numbers and square roots. For such angles, the calculator gives the only practical value.
+We now have exact values for all multiples of $15^\circ$ and of $18^\circ$ between $0^\circ$ and $90^\circ$, and for $22.5^\circ$ and $67.5^\circ$. Chapter 9 gives a rule for the sine of a difference. With it, $\sin 3^\circ = \sin(18^\circ - 15^\circ)$ also has an exact value with square roots, and so has every multiple of $3^\circ$. The angle $1^\circ$ is different: its sine has no expression with integers and square roots. For such angles, the calculator gives the only practical value.
 
 ::: check chk:spa-golden
 1. Why are the base angles of a golden triangle $72^\circ$?

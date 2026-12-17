@@ -3,7 +3,7 @@ title: Summary
 ---
 
 1. An angle in standard position has its vertex at $O$ and its initial side on the positive $x$-axis. It measures a turn: positive counterclockwise, negative clockwise, and of any size.
-2. Two angles are coterminal when they differ by a whole number of full turns, $\theta + k \cdot 360^\circ$. Coterminal angles have the same terminal side.
+2. Two angles are coterminal when they differ by an integer number of full turns, $\theta + k \cdot 360^\circ$. Coterminal angles have the same terminal side.
 3. The unit circle has its centre at $O$ and the radius 1. The terminal side of $\theta$ meets it at the point $P(\theta) = (\cos\theta, \sin\theta)$. This defines the cosine and the sine of every angle.
 4. The tangent is $\tan\theta = \frac{\sin\theta}{\cos\theta}$, where $\cos\theta \ne 0$. It does not exist for $90^\circ$, $270^\circ$ and the angles coterminal with them.
 5. For acute angles the new definitions give the ratios of Chapter 1.

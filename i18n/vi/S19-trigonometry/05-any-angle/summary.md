@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S19-trigonometry/05-any-angle/summary.md
-source_hash: "dcfc4329"
+source_hash: "af96c4d7"
 translator: agent
 reviewed_by: ""
 ---

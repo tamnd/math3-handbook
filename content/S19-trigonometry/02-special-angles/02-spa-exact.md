@@ -6,7 +6,7 @@ A number such as $\frac{\sqrt3}{2}$ is exact, and a number such as 0.8660 is rou
 
 ## Exact values and approximations
 
-An **exact value** is a number written with whole numbers, fractions and roots, with no rounding. The numbers $\frac12$, $\sqrt3$ and $\frac{\sqrt2}{2}$ are exact values. A decimal such as 0.8660 is an approximation of $\frac{\sqrt3}{2}$: it agrees with the exact value to four digits, and the error is less than 0.00005.
+An **exact value** is a number written with integers, fractions and roots, with no rounding. The numbers $\frac12$, $\sqrt3$ and $\frac{\sqrt2}{2}$ are exact values. A decimal such as 0.8660 is an approximation of $\frac{\sqrt3}{2}$: it agrees with the exact value to four digits, and the error is less than 0.00005.
 
 Exact values follow the rules of square roots from S15. For example, $\left(\frac{\sqrt3}{2}\right)^2 = \frac{3}{4}$ exactly, but $0.8660^2 = 0.74995600$, which is not $\frac34$. Errors of rounding grow when we compute with approximations. With exact values there are no such errors, and we round only once, at the end, if we need a decimal.
 

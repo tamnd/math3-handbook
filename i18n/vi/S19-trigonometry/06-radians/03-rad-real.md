@@ -1,7 +1,7 @@
 ---
 title: "Sin và côsin của một số thực"
 source: content/S19-trigonometry/06-radians/03-rad-real.md
-source_hash: "c7be3e92"
+source_hash: "e0e3e613"
 translator: agent
 reviewed_by: ""
 ---

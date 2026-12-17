@@ -38,7 +38,7 @@ The sine and the cosine are periodic, and $2\pi$ is the period of each.
 :::
 
 ::: proof
-By @prop:rad-repeat, $2\pi$ is a period of both functions. Let $p > 0$ be a period of the sine. Then $\sin\left(\frac{\pi}{2} + p\right) = \sin\frac{\pi}{2} = 1$. The only point of the unit circle with the height 1 is $(0, 1)$. So $P\left(\frac{\pi}{2} + p\right) = P\left(\frac{\pi}{2}\right)$, and the two angles are coterminal. By @prop:uci-coterminal in radians, $p = 2k\pi$ for a whole number $k$. As $p > 0$, $k \ge 1$ and $p \ge 2\pi$.
+By @prop:rad-repeat, $2\pi$ is a period of both functions. Let $p > 0$ be a period of the sine. Then $\sin\left(\frac{\pi}{2} + p\right) = \sin\frac{\pi}{2} = 1$. The only point of the unit circle with the height 1 is $(0, 1)$. So $P\left(\frac{\pi}{2} + p\right) = P\left(\frac{\pi}{2}\right)$, and the two angles are coterminal. By @prop:uci-coterminal in radians, $p = 2k\pi$ for an integer $k$. As $p > 0$, $k \ge 1$ and $p \ge 2\pi$.
 
 For the cosine, let $p > 0$ be a period. Then $\cos p = \cos 0 = 1$. The only point of the unit circle with $x = 1$ is $(1, 0)$, so $P(p) = P(0)$ and again $p = 2k\pi$ with $k \ge 1$.
 :::
@@ -56,7 +56,7 @@ Let $Q = \left(\sqrt{1 - c^2}, c\right)$. By the distance formula, $OQ = \sqrt{1
 By @prop:uci-bounds the values never leave $[-1, 1]$. So the set of values of the sine is the interval $[-1, 1]$, and so is the set of values of the cosine.
 
 ::: proposition prop:wav-zeros (Zeros and extreme values)
-Let $k$ be any whole number.
+Let $k$ be any integer.
 
 (a) $\sin x = 0$ exactly when $x = k\pi$, and $\cos x = 0$ exactly when $x = \frac{\pi}{2} + k\pi$.
 

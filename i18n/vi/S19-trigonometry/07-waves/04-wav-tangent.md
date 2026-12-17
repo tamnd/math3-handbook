@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị của tang"
 source: content/S19-trigonometry/07-waves/04-wav-tangent.md
-source_hash: "b35083ad"
+source_hash: "67e6d4c0"
 translator: agent
 reviewed_by: ""
 ---

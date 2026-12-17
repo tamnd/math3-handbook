@@ -13,7 +13,7 @@ Một đường cong chuẩn là một mô hình. Một số phân phối bám s
 Cho $X$ là số lần ngửa trong 100 lần tung một đồng xu cân đối. Theo S21, $X$ có trung bình $np = 50$ và độ lệch chuẩn $\sqrt{np(1 - p)} = \sqrt{25} = 5$. Trong @fig:nor-opening, cột của mỗi số đếm $k$ đứng trên khoảng từ $k - \frac12$ đến $k + \frac12$, với chiều cao $P(X = k)$.
 
 ::: proposition prop:nor-bars (Xác suất là diện tích của các cột)
-Cho $X$ nhận các giá trị nguyên, và vẽ trên mỗi $k$ một cột từ $k - \frac12$ đến $k + \frac12$ với chiều cao $P(X = k)$. Khi đó với các số nguyên $a \le b$, xác suất $P(a \le X \le b)$ là diện tích của các cột trên khoảng từ $a - \frac12$ đến $b + \frac12$.
+Cho $X$ nhận các giá trị nguyên, và vẽ trên mỗi $k$ một cột từ $k - \frac12$ đến $k + \frac12$ với chiều cao $P(X = k)$. Khi đó với các số tự nhiên $a \le b$, xác suất $P(a \le X \le b)$ là diện tích của các cột trên khoảng từ $a - \frac12$ đến $b + \frac12$.
 :::
 
 ::: proof

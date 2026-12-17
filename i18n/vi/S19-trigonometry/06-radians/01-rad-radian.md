@@ -1,7 +1,7 @@
 ---
 title: "Đo góc bằng cung"
 source: content/S19-trigonometry/06-radians/01-rad-radian.md
-source_hash: "0f2a722e"
+source_hash: "cc7a1633"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ s = \frac{a}{360} \cdot 2\pi r = \frac{\pi a}{180}\, r . $$
 :::
 
 ::: proof
-Chứng minh này là chứng minh của @prop:disc-sector, với cung thay cho diện tích. Nếu $n$ bản sao của góc lấp đầy một vòng quay trọn, thì $n$ bản sao của cung lấp đầy đường tròn, không có khe hở và không chồng lên nhau. Các bản sao có độ dài bằng nhau, vì một phép quay quanh tâm biến bản sao này thành bản sao kế tiếp và bảo toàn độ dài. Vậy mỗi cung bằng $\frac1n$ chu vi $2\pi r$ của @prop:circum-formula, và $\frac1n = \frac{a}{360}$. Với các góc khác, hãy chia đường tròn thành 360 cung bằng nhau, mỗi cung $1^\circ$, và lấy $a$ cung trong số đó. Nếu $a$ không phải là số nguyên, hãy dùng các cung $0.1^\circ$, $0.01^\circ$, và cứ thế tiếp tục.
+Chứng minh này là chứng minh của @prop:disc-sector, với cung thay cho diện tích. Nếu $n$ bản sao của góc lấp đầy một vòng quay trọn, thì $n$ bản sao của cung lấp đầy đường tròn, không có khe hở và không chồng lên nhau. Các bản sao có độ dài bằng nhau, vì một phép quay quanh tâm biến bản sao này thành bản sao kế tiếp và bảo toàn độ dài. Vậy mỗi cung bằng $\frac1n$ chu vi $2\pi r$ của @prop:circum-formula, và $\frac1n = \frac{a}{360}$. Với các góc khác, hãy chia đường tròn thành 360 cung bằng nhau, mỗi cung $1^\circ$, và lấy $a$ cung trong số đó. Nếu $a$ không phải là số tự nhiên, hãy dùng các cung $0.1^\circ$, $0.01^\circ$, và cứ thế tiếp tục.
 :::
 
 Công thức này có một hệ quả bất ngờ. Chia cả hai vế cho $r$:

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:nor-data
 1. “Nhiều nhất 90” là diện tích bên trái 90.5, với $z = \frac{90.5 - 100}{9.13} \approx -1.04$. Bảng cho $\Phi(1.04) \approx 0.851$, nên xác suất khoảng $1 - 0.851 = 0.149$. Máy tính cho giá trị chính xác 0.1487.
 2. Giá trị 100 có $z = \frac{100 - 85}{12} = 1.25$. Đường cong chuẩn đặt $1 - \Phi(1.25) = 0.1056$ diện tích của nó trên 100, nơi không thể có điểm nào. Vậy biểu đồ tần số ghép nhóm không gần chuẩn; nó có một đuôi dài về bên trái.
-3. Một số đếm có xác suất dương tại mỗi số nguyên, và cột của nó phủ nửa đơn vị về mỗi phía. Với một đường cong mật độ, một số riêng lẻ có diện tích 0, nên không có gì phải hiệu chỉnh.
+3. Một số đếm có xác suất dương tại mỗi số tự nhiên, và cột của nó phủ nửa đơn vị về mỗi phía. Với một đường cong mật độ, một số riêng lẻ có diện tích 0, nên không có gì phải hiệu chỉnh.
 :::
 
 ## Bài tập

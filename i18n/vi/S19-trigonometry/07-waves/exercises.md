@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S19-trigonometry/07-waves/exercises.md
-source_hash: "64333616"
+source_hash: "c05af232"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Cho $f$ là một hàm số tuần hoàn với chu kỳ $T$, chu kỳ dương nh
 :::
 
 ::: exercise exr:wav-sin-square {level=4}
-Chứng minh rằng $f(x) = \sin(x^2)$ không phải là hàm số tuần hoàn. Dùng các nghiệm $x = \sqrt{k\pi}$ với các số nguyên $k \ge 0$: chứng tỏ rằng khoảng cách giữa hai nghiệm dương liền nhau trở nên nhỏ tùy ý, trong khi các nghiệm của một hàm số tuần hoàn lặp lại với cùng các khoảng cách.
+Chứng minh rằng $f(x) = \sin(x^2)$ không phải là hàm số tuần hoàn. Dùng các nghiệm $x = \sqrt{k\pi}$ với các số tự nhiên $k \ge 0$: chứng tỏ rằng khoảng cách giữa hai nghiệm dương liền nhau trở nên nhỏ tùy ý, trong khi các nghiệm của một hàm số tuần hoàn lặp lại với cùng các khoảng cách.
 :::
 
 ## Cùng trao đổi

@@ -62,7 +62,7 @@ $$ b = 0.9 \cdot \frac{5\sqrt{2}}{\sqrt{2}} = 4.5 , \qquad a = 60 - 4.5 \cdot 3 
 ::: example ex:lsl-drinks (Đường thẳng cho đồ uống)
 Với 12 ngày, $\bar{x} = 28.5$, $\sigma_x = 3.731$, $\bar{y} = 139.33$, $\sigma_y = 27.97$ và $r = 0.9662$. Khi đó
 $$ b = 0.9662 \cdot \frac{27.97}{3.731} = 7.25 , \qquad a = 139.33 - 7.2455 \cdot 28.5 = -67.2 . $$
-Đường thẳng bình phương tối thiểu là $y = -67.2 + 7.25x$. Vào một ngày 30 độ, nó dự đoán $-67.2 + 7.25 \cdot 30 = 150$ đồ uống, làm tròn đến số nguyên gần nhất.
+Đường thẳng bình phương tối thiểu là $y = -67.2 + 7.25x$. Vào một ngày 30 độ, nó dự đoán $-67.2 + 7.25 \cdot 30 = 150$ đồ uống, làm tròn đến số tự nhiên gần nhất.
 :::
 
 ## Đường thẳng theo điểm z

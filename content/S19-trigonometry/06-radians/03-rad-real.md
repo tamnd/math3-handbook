@@ -20,7 +20,7 @@ $$ P(t) = (\cos t, \sin t) . $$
 Where $\cos t \ne 0$, let $\tan t = \frac{\sin t}{\cos t}$. The sine, the cosine and the tangent, as functions of a real number, are the **trigonometric functions**.
 :::
 
-The sine and the cosine are defined for every real number. The cosine is 0 exactly at the points $(0, 1)$ and $(0, -1)$, that is, for $t = \frac{\pi}{2} + k\pi$ with a whole number $k$. So the domain of the tangent is the set of all real numbers except $\frac{\pi}{2} + k\pi$. By @prop:uci-bounds, the sine and the cosine take values from $-1$ to 1.
+The sine and the cosine are defined for every real number. The cosine is 0 exactly at the points $(0, 1)$ and $(0, -1)$, that is, for $t = \frac{\pi}{2} + k\pi$ with an integer $k$. So the domain of the tangent is the set of all real numbers except $\frac{\pi}{2} + k\pi$. By @prop:uci-bounds, the sine and the cosine take values from $-1$ to 1.
 
 ::: example ex:rad-values (Exact values)
 (a) $\frac{5\pi}{6}$ is $150^\circ$, with the reference angle $\frac{\pi}{6}$ in the second quadrant. So $\sin\frac{5\pi}{6} = \frac12$ and $\cos\frac{5\pi}{6} = -\frac{\sqrt3}{2}$.
@@ -35,7 +35,7 @@ The sine and the cosine are defined for every real number. The cosine is 0 exact
 In radians a full turn is $2\pi$, a half turn is $\pi$ and a quarter turn is $\frac{\pi}{2}$. With these values the rules of Chapter 5 read as follows.
 
 ::: proposition prop:rad-repeat (Repetition)
-For every real number $t$ and every whole number $k$,
+For every real number $t$ and every integer $k$,
 $$ \sin(t + 2k\pi) = \sin t, \qquad \cos(t + 2k\pi) = \cos t , $$
 and $\tan(t + k\pi) = \tan t$ wherever $\tan t$ is defined.
 :::

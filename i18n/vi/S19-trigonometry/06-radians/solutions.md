@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S19-trigonometry/06-radians/solutions.md
-source_hash: "cadb36d4"
+source_hash: "9565cb07"
 translator: agent
 reviewed_by: ""
 ---

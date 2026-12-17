@@ -85,7 +85,7 @@ The vertical stick in Alexandria and the vertical line in Syene meet at the cent
 ::: solution exr:rad-solve
 (a) $\sin t = -\frac{\sqrt3}{2}$ for $t = \frac{4\pi}{3}$ and $\frac{5\pi}{3}$. $\cos t = 0$ for $t = \frac{\pi}{2}$ and $\frac{3\pi}{2}$. $\tan t = \sqrt3$ for $t = \frac{\pi}{3}$ and $\frac{4\pi}{3}$.
 
-(b) $\cos t = 1$ exactly when $P(t) = (1, 0)$, that is, for $t = 2k\pi$ with a whole number $k$.
+(b) $\cos t = 1$ exactly when $P(t) = (1, 0)$, that is, for $t = 2k\pi$ with an integer $k$.
 :::
 
 ::: solution exr:rad-track

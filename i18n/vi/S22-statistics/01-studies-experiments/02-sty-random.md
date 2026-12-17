@@ -58,7 +58,7 @@ Một tổng thể 60 phần tử trong ba tầng có 10, 20 và 30 phần tử,
 :::
 
 ::: proposition prop:sty-strata (Phân bổ theo tỉ lệ)
-Một tổng thể có $N$ phần tử được chia thành các tầng có $N_1, \ldots, N_k$ phần tử. Một mẫu phân tầng với phân bổ theo tỉ lệ lấy $n_h = \frac{n N_h}{N}$ phần tử từ tầng $h$, trong đó $n = n_1 + \cdots + n_k$ và mỗi $n_h$ là một số nguyên. Khi đó:
+Một tổng thể có $N$ phần tử được chia thành các tầng có $N_1, \ldots, N_k$ phần tử. Một mẫu phân tầng với phân bổ theo tỉ lệ lấy $n_h = \frac{n N_h}{N}$ phần tử từ tầng $h$, trong đó $n = n_1 + \cdots + n_k$ và mỗi $n_h$ là một số tự nhiên. Khi đó:
 
 1. mỗi phần tử của tổng thể nằm trong mẫu với xác suất $\frac{n}{N}$;
 2. nếu $\bar{x}_h$ là trung bình của một biến trong phần của mẫu lấy từ tầng $h$, thì trung bình của cả mẫu là $\sum_{h=1}^{k} \frac{N_h}{N}\, \bar{x}_h$.

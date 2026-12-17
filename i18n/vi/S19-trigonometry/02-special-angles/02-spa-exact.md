@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với giá trị chính xác"
 source: content/S19-trigonometry/02-special-angles/02-spa-exact.md
-source_hash: "8a99ae0e"
+source_hash: "914c8ba4"
 translator: agent
 reviewed_by: ""
 ---

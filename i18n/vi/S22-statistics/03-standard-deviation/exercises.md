@@ -71,7 +71,7 @@ Cho một dãy có giá trị nhỏ nhất $a$ và giá trị lớn nhất $b$. 
 :::
 
 ::: exercise exr:sdv-sharp {level=3}
-Cho $k \geq 1$ là một số sao cho $2k^2$ là số nguyên. Tìm một dãy mà phần các giá trị cách trung bình ít nhất $k$ độ lệch chuẩn đúng bằng $\frac{1}{k^2}$.
+Cho $k \geq 1$ là một số sao cho $2k^2$ là số tự nhiên. Tìm một dãy mà phần các giá trị cách trung bình ít nhất $k$ độ lệch chuẩn đúng bằng $\frac{1}{k^2}$.
 :::
 
 ::: exercise exr:sdv-largest {level=3}

@@ -58,7 +58,7 @@ It helps to think of $\pi$ as a half turn. Then $\frac{\pi}{2}$ is a quarter tur
 
 From now on we write a radian measure with no unit. The angle $\frac{\pi}{2}$ is the angle of $\frac{\pi}{2}$ radians, and $\sin 2$ is the sine of the angle of 2 radians. An angle in degrees always has the sign $^\circ$. So $\sin 30^\circ = \frac12$, but $\sin 30$ is the sine of 30 radians, which is about $-0.988$.
 
-Two angles are coterminal when they differ by a whole number of full turns. In radians this is a multiple of $2\pi$. For example, $\frac{13\pi}{6} = \frac{\pi}{6} + 2\pi$, so $\frac{13\pi}{6}$ and $\frac{\pi}{6}$ are coterminal.
+Two angles are coterminal when they differ by an integer number of full turns. In radians this is a multiple of $2\pi$. For example, $\frac{13\pi}{6} = \frac{\pi}{6} + 2\pi$, so $\frac{13\pi}{6}$ and $\frac{\pi}{6}$ are coterminal.
 
 ::: example ex:rad-coterminal (The angle 10)
 Where is the terminal side of the angle 10? We have $\frac{10}{2\pi} \approx 1.59$, so the angle is one full turn and a further $10 - 2\pi \approx 3.717$. This is more than $\pi \approx 3.142$ and less than $\frac{3\pi}{2} \approx 4.712$. So the terminal side lies in the third quadrant. In degrees, $10 \approx 572.96^\circ$, coterminal with about $212.96^\circ$.

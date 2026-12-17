@@ -1,7 +1,7 @@
 ---
 title: "Tam giác vàng: 18°, 36°, 54° và 72°"
 source: content/S19-trigonometry/02-special-angles/04-spa-golden.md
-source_hash: "064c18e8"
+source_hash: "0915d3b7"
 translator: agent
 reviewed_by: ""
 ---

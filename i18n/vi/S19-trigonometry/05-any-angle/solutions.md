@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S19-trigonometry/05-any-angle/solutions.md
-source_hash: "f6e744cc"
+source_hash: "cd8c1a4c"
 translator: agent
 reviewed_by: ""
 ---

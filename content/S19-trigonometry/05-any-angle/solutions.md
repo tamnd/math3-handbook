@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:uci-standard
 1. $200^\circ$ lies in the third quadrant and $-30^\circ$ in the fourth. $480^\circ = 120^\circ + 360^\circ$ lies in the second quadrant. $-400^\circ = -40^\circ - 360^\circ$ lies in the fourth quadrant.
 2. $-1000^\circ + 3 \cdot 360^\circ = 80^\circ$.
-3. Yes. $645^\circ - (-75^\circ) = 720^\circ = 2 \cdot 360^\circ$, a whole number of full turns.
+3. Yes. $645^\circ - (-75^\circ) = 720^\circ = 2 \cdot 360^\circ$, an integer number of full turns.
 :::
 
 ::: answer chk:uci-unit-circle

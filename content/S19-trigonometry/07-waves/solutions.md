@@ -123,7 +123,7 @@ The heights go from 20 to 50, so $A = 15$ and $D = 35$. The wave comes back to 3
 :::
 
 ::: hint exr:wav-not-periodic
-If $p > 0$ were a period of $f$, then $f(p) = f(0) = 0$, so $\sin p = -p$. But $|\sin p| < p$ by @cor:rad-sin-bound. For $g$: on $[0, p]$, $|g(x)| \le |x| \le p$. Every $x$ is $x_0 + np$ with $0 \le x_0 < p$ and a whole number $n$, so $|g(x)| \le p$ for every $x$. But $g\left(\frac{\pi}{2} + 2k\pi\right) = \frac{\pi}{2} + 2k\pi$ is larger than $p$ for large $k$.
+If $p > 0$ were a period of $f$, then $f(p) = f(0) = 0$, so $\sin p = -p$. But $|\sin p| < p$ by @cor:rad-sin-bound. For $g$: on $[0, p]$, $|g(x)| \le |x| \le p$. Every $x$ is $x_0 + np$ with $0 \le x_0 < p$ and an integer $n$, so $|g(x)| \le p$ for every $x$. But $g\left(\frac{\pi}{2} + 2k\pi\right) = \frac{\pi}{2} + 2k\pi$ is larger than $p$ for large $k$.
 :::
 
 ::: hint exr:wav-line

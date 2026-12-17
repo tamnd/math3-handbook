@@ -31,7 +31,7 @@ Theo @lem:cfi-quarter, $z^{*}\sqrt{\frac{p(1 - p)}{n}} \le \frac{z^{*}}{2\sqrt{n
 :::
 
 ::: example ex:cfi-size-3 (Một biên 3 điểm)
-Với mức 95% và $m = 0.03$, $\left(\frac{1.96}{0.06}\right)^2 \approx 1067.1$. Cỡ mẫu phải là một số nguyên ít nhất bằng 1067.1, nên một mẫu cỡ $n = 1068$ là đủ. Đó là lý do vì sao rất nhiều cuộc thăm dò hỏi khoảng 1000 người và báo cáo “$\pm$ 3 điểm”.
+Với mức 95% và $m = 0.03$, $\left(\frac{1.96}{0.06}\right)^2 \approx 1067.1$. Cỡ mẫu phải là một số tự nhiên ít nhất bằng 1067.1, nên một mẫu cỡ $n = 1068$ là đủ. Đó là lý do vì sao rất nhiều cuộc thăm dò hỏi khoảng 1000 người và báo cáo “$\pm$ 3 điểm”.
 :::
 
 @fig:cfi-size cho thấy cỡ mẫu cần thiết cho các biên từ 1% đến 10%. Theo luật căn bậc hai của Chương 8, biên bằng một nửa cần mẫu gấp bốn lần. Một biên 1% cần 9604 người, và một biên 5% chỉ cần 385 người.

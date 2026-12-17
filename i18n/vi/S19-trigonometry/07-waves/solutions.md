@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S19-trigonometry/07-waves/solutions.md
-source_hash: "151433ed"
+source_hash: "55898a12"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,7 +139,7 @@ Cho $0 < |x - \pi| < \frac{\pi}{3}$. Khi đó theo quy tắc (c) của @prop:rad
 :::
 
 ::: hint exr:wav-multiples
-(a) Nếu $x$ thuộc tập xác định thì $x - q$ và $x - q + p$ cũng vậy, và $f(x + p - q) = f(x - q) = f(x)$. Làm tương tự với $x - (p - q)$. (b) Cho $p$ là một chu kỳ, và $n$ là số nguyên với $nT \le p < (n + 1)T$. Dùng (a) $n$ lần, $p - nT$ là một chu kỳ nếu nó dương. Nó nhỏ hơn $T$, nên nó không dương, và $p = nT$. (c) Các chu kỳ của sin là $2k\pi$ với $k = 1, 2, 3, \ldots$
+(a) Nếu $x$ thuộc tập xác định thì $x - q$ và $x - q + p$ cũng vậy, và $f(x + p - q) = f(x - q) = f(x)$. Làm tương tự với $x - (p - q)$. (b) Cho $p$ là một chu kỳ, và $n$ là số tự nhiên với $nT \le p < (n + 1)T$. Dùng (a) $n$ lần, $p - nT$ là một chu kỳ nếu nó dương. Nó nhỏ hơn $T$, nên nó không dương, và $p = nT$. (c) Các chu kỳ của sin là $2k\pi$ với $k = 1, 2, 3, \ldots$
 :::
 
 ::: hint exr:wav-sin-square

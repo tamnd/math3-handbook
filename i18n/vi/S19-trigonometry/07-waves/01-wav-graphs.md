@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị của sin và côsin"
 source: content/S19-trigonometry/07-waves/01-wav-graphs.md
-source_hash: "d2813eed"
+source_hash: "c9d6fe0e"
 translator: agent
 reviewed_by: ""
 ---

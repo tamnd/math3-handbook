@@ -7,7 +7,7 @@ The tangent $\tan x = \frac{\sin x}{\cos x}$ is not defined where $\cos x = 0$, 
 ## Period, zeros and symmetry
 
 ::: proposition prop:wav-tan-period (The tangent has the period $\pi$)
-The tangent is an odd periodic function with the period $\pi$. It is 0 exactly at the points $x = k\pi$ with a whole number $k$.
+The tangent is an odd periodic function with the period $\pi$. It is 0 exactly at the points $x = k\pi$ with an integer $k$.
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ In degrees, part (a) says that the tangent increases on $(-90^\circ, 90^\circ)$.
 ## The asymptotes
 
 ::: theorem thm:wav-asymptote (Asymptotes of the tangent)
-For every whole number $k$, the line $x = \frac{\pi}{2} + k\pi$ is a vertical asymptote of the graph of $y = \tan x$.
+For every integer $k$, the line $x = \frac{\pi}{2} + k\pi$ is a vertical asymptote of the graph of $y = \tan x$.
 :::
 
 ::: proof
@@ -61,7 +61,7 @@ The graph of $y = \tan x$ for $-\frac{3\pi}{2} < x < \frac{3\pi}{2}$, with the a
 ::: example ex:wav-tan-solve (All solutions)
 Find all $x$ with $\tan x = 1$.
 
-By @thm:wav-tangent there is exactly one solution in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, and it is $\frac{\pi}{4}$. By the period $\pi$, the solutions are $x = \frac{\pi}{4} + k\pi$ for whole numbers $k$. Each branch of the graph meets the line $y = 1$ exactly once.
+By @thm:wav-tangent there is exactly one solution in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, and it is $\frac{\pi}{4}$. By the period $\pi$, the solutions are $x = \frac{\pi}{4} + k\pi$ for integers $k$. Each branch of the graph meets the line $y = 1$ exactly once.
 :::
 
 ::: pitfall pit:wav-tan-connect (Do not join the branches)

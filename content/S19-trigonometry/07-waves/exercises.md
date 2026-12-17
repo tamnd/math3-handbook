@@ -97,7 +97,7 @@ Let $f(x) = \sin 2x + \sin 3x$.
 
 (b) Prove that $\pi$ is not a period of $f$. Find one $x$ with $f(x + \pi) \ne f(x)$.
 
-(c) Let $a$ and $b$ be positive whole numbers. Prove that $\sin ax + \sin bx$ is periodic.
+(c) Let $a$ and $b$ be positive integers. Prove that $\sin ax + \sin bx$ is periodic.
 :::
 
 ::: exercise exr:wav-not-periodic {level=3}

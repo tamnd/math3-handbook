@@ -107,7 +107,7 @@ Như trong chứng minh của @prop:mis-regression, các học sinh có $t_1 = t
 :::
 
 ::: solution exr:mis-small-luck
-Năng lực của nhóm có $t_1 = t$ là các số nguyên từ $u = \max(1, t - 1)$ đến $v = \min(5, t + 1)$, mỗi năng lực có 3 học sinh, và trung bình của $\ell_2$ là 0. Vì vậy trung bình điểm thứ hai là $\frac{u + v}{2}$. Điều này cho 1, 1.5, 2, 3, 4, 4.5 và 5 với $t = 0, 1, \ldots, 6$. Với $t = 2$, 3 và 4, trung bình điểm thứ hai bằng $t$, nên không có hồi quy. Trong @prop:mis-regression, chỉ $t = 3$ là không có hồi quy. Bây giờ khoảng năng lực quanh $t$ có độ rộng 3, và hai đầu 1 và 5 chỉ cắt nó khi $t \leq 1$ và $t \geq 5$. May rủi càng nhỏ so với năng lực, hồi quy càng yếu.
+Năng lực của nhóm có $t_1 = t$ là các số tự nhiên từ $u = \max(1, t - 1)$ đến $v = \min(5, t + 1)$, mỗi năng lực có 3 học sinh, và trung bình của $\ell_2$ là 0. Vì vậy trung bình điểm thứ hai là $\frac{u + v}{2}$. Điều này cho 1, 1.5, 2, 3, 4, 4.5 và 5 với $t = 0, 1, \ldots, 6$. Với $t = 2$, 3 và 4, trung bình điểm thứ hai bằng $t$, nên không có hồi quy. Trong @prop:mis-regression, chỉ $t = 3$ là không có hồi quy. Bây giờ khoảng năng lực quanh $t$ có độ rộng 3, và hai đầu 1 và 5 chỉ cắt nó khi $t \leq 1$ và $t \geq 5$. May rủi càng nhỏ so với năng lực, hồi quy càng yếu.
 :::
 
 ::: hint exr:mis-falls
