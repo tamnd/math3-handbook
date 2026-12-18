@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="140.73pt" viewBox="0 0 374.29 140.73">
-<!-- figure p3-wconv-mapping from figs/P3/p3-wconv-mapping.py, function mapping; no label -->
-<metadata id="m3-figure">{"name": "p3-wconv-mapping", "source": "figs/P3/p3-wconv-mapping.py", "function": "mapping", "labels": [], "sha256": "53b986ed6e7a4f7d3df5c74e931e2a657410c634d4fc00ef553e8f0726928b0e", "alt": "Two panels over 0 to 6, each with a rising step curve and a dashed smooth curve that rises from 0 toward 1. For n = 10 the steps are few and large and stray from the smooth curve. For n = 100 the steps are small and follow it closely."}</metadata>
+<!-- figure p3-wconv-mapping from figs/P3/p3-wconv-mapping.py, function mapping; fig:wconv-mapping -->
+<metadata id="m3-figure">{"name": "p3-wconv-mapping", "source": "figs/P3/p3-wconv-mapping.py", "function": "mapping", "labels": ["fig:wconv-mapping"], "sha256": "53b986ed6e7a4f7d3df5c74e931e2a657410c634d4fc00ef553e8f0726928b0e", "alt": "Two panels over 0 to 6, each with a rising step curve and a dashed smooth curve that rises from 0 toward 1. For n = 10 the steps are few and large and stray from the smooth curve. For n = 100 the steps are small and follow it closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

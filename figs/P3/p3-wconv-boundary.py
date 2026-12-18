@@ -38,5 +38,5 @@ def boundary(a, b):
         b.point((n, 1), color="series2", r=1.6)
         b.point((n, f), color="series1", r=1.4, hollow=True)
     b.label((8.2, 1), r"\delta_{1/n}(A)", pos="above left", size="footnotesize")
-    b.label((8.2, 0.75), r"f(1/n)", pos="below left", size="footnotesize")
+    b.label((8, 0.68), r"f(1/n)", pos="below", size="footnotesize")
     b.caption = r"$\delta_{1/n}(A) = 1$, $\delta_0(A) = 0$"

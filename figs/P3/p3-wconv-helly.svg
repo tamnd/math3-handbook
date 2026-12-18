@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="140.54pt" viewBox="0 0 374.29 140.54">
-<!-- figure p3-wconv-helly from figs/P3/p3-wconv-helly.py, function helly; no label -->
-<metadata id="m3-figure">{"name": "p3-wconv-helly", "source": "figs/P3/p3-wconv-helly.py", "function": "helly", "labels": [], "sha256": "b053bda1418187cc8192d236779993a996d83cd70bd03318af4831a0801385b0", "alt": "Two panels of S-shaped curves over -5 to 5. (a) Ten curves whose centres are scattered between -2 and 2. (b) Five curves of a subsequence that crowd onto a dashed curve centred at 2."}</metadata>
+<!-- figure p3-wconv-helly from figs/P3/p3-wconv-helly.py, function helly; fig:wconv-helly -->
+<metadata id="m3-figure">{"name": "p3-wconv-helly", "source": "figs/P3/p3-wconv-helly.py", "function": "helly", "labels": ["fig:wconv-helly"], "sha256": "b053bda1418187cc8192d236779993a996d83cd70bd03318af4831a0801385b0", "alt": "Two panels of S-shaped curves over -5 to 5. (a) Ten curves whose centres are scattered between -2 and 2. (b) Five curves of a subsequence that crowd onto a dashed curve centred at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

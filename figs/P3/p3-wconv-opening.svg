@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.26pt" height="133.23pt" viewBox="0 0 374.26 133.23">
-<!-- figure p3-wconv-opening from figs/P3/p3-wconv-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p3-wconv-opening", "source": "figs/P3/p3-wconv-opening.py", "function": "opening", "labels": [], "sha256": "a2ebbb3f4affc8a270cee68e5cf91b45c0f3fc66f3f153feb4ef19bd07584cf6", "alt": "Three histograms over -3.5 to 3.5 with a dashed bell curve. For n = 5 there are six wide bars that are skewed and fit the curve badly. For n = 20 the bars are narrower and closer. For n = 100 the narrow bars almost follow the curve."}</metadata>
+<!-- figure p3-wconv-opening from figs/P3/p3-wconv-opening.py, function opening; fig:wconv-opening -->
+<metadata id="m3-figure">{"name": "p3-wconv-opening", "source": "figs/P3/p3-wconv-opening.py", "function": "opening", "labels": ["fig:wconv-opening"], "sha256": "646ea012c1515e4b87750d88571b809508a5f512eca76f0cf362b2b97a0cd5b7", "alt": "Three histograms over -3.5 to 3.5 with a dashed bell curve. For n = 5 there are five wide bars that are skewed and fit the curve badly. For n = 20 the bars are narrower and closer. For n = 100 the narrow bars almost follow the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

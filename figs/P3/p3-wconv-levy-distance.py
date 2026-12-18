@@ -59,7 +59,7 @@ def levy_distance(a, b):
     a.function(shift, -3, 4, n=300, color="series2", width=0.8)
     y = shift(X1)
     sq = [(X1 - L1, y), (X1, y), (X1, y + L1), (X1 - L1, y + L1)]
-    a.region(sq, color="series2", k=0.25)
+    a.region(sq, color="series2", k=0.6)
     a.path(sq, color="ink", width=0.5, closed=True)
     a.label((X1, y), rf"L = {L1:.3f}", pos="right", size="footnotesize")
     a.caption = r"$N(0,1)$ and $N(1,1)$"
