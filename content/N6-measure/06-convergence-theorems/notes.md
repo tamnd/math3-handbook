@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Lebesgue's lectures of 1904 [@lebesgue1904] already pass to the limit under the integral sign for a sequence of functions with a common bound, and this was one of the first gains of the new integral over Riemann's. Beppo Levi proved in 1906 that a series of nonnegative functions may be integrated term by term [@levi1906], which is @prop:mct-series and so the monotone convergence theorem. In the same year Pierre Fatou, in his thesis on trigonometric series and power series, proved the inequality of @thm:mct-fatou [@fatou1906].
+Lebesgue's lectures of 1904 [@lebesgue1904] already pass to the limit under the integral sign for a sequence of functions with a common bound. This was one of the first gains of the new integral over Riemann's. Beppo Levi proved in 1906 that a series of nonnegative functions may be integrated term by term [@levi1906], which is @prop:mct-series and so the monotone convergence theorem. In the same year Pierre Fatou, in his thesis on trigonometric series and power series, proved the inequality of @thm:mct-fatou [@fatou1906].
 
-Giuseppe Vitali asked in 1907 when a series may be integrated term by term with no bound on the terms [@vitali1907]. His answer was a condition of uniform absolute continuity of the integrals, which @exr:mct-ui-equivalent shows to be uniform integrability on a finite measure space, and the convergence theorem @thm:mct-vitali.
+Giuseppe Vitali asked in 1907 when a series may be integrated term by term with no bound on the terms [@vitali1907]. His answer was a condition of uniform absolute continuity of the integrals, which @exr:mct-ui-equivalent shows to be uniform integrability on a finite measure space, and the convergence result of @thm:mct-vitali.
 
 Émile Borel proved the first lemma that now carries his name in 1909, for independent events [@borel1909], and Francesco Paolo Cantelli proved it in 1917 with no condition of independence [@cantelli1917]. The proof of @prop:mct-borel-cantelli shows why independence is not needed: the lemma is a statement about the integral of a sum.
 
