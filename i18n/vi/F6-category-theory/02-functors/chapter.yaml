@@ -1,0 +1,9 @@
+title: "Hàm tử và phép biến đổi tự nhiên"
+budget: 32
+concepts: [functor, forgetful-functor, free-functor, contravariant-functor, hom-functor, faithful-functor, full-functor, fully-faithful-functor, concrete-category, natural-transformation, natural-isomorphism, functor-category, horizontal-composition, category-of-categories]
+figures: [f6-fnt-functor, f6-fnt-dual, f6-fnt-power-set, f6-fnt-action, f6-fnt-naturality, f6-fnt-double-dual, f6-fnt-determinant, f6-fnt-interchange, f6-fnt-hom-bifunctor]
+sources: [eilenbergmaclane1945, maclane1998, riehl2016, leinster2014, mathlib2026]
+source: content/F6-category-theory/02-functors/chapter.yaml
+source_hash: "f94603ec"
+translator: agent
+reviewed_by: ""

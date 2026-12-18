@@ -1,0 +1,10 @@
+key: tonelli1909
+type: article
+authors: [Leonida Tonelli]
+title: Sull'integrazione per parti
+journal: Atti della Reale Accademia dei Lincei, Rendiconti, Classe di Scienze Fisiche, Matematiche e Naturali, serie 5
+volume: 18
+year: 1909
+pages: 246-253
+open: true
+note: In Italian. Proves that for a nonnegative measurable function of two variables the iterated integrals in both orders equal the double integral, with no integrability assumption, and applies this to integration by parts.

@@ -1,0 +1,5 @@
+title: Classical iterative methods
+budget: 24
+concepts: [m-matrix, regular-splitting, property-a, consistently-ordered, red-black-ordering, richardson-iteration, chebyshev-semi-iteration, ssor-method]
+figures: [c3-cit-opening, c3-cit-jacobi-spectrum, c3-cit-m-matrix, c3-cit-red-black, c3-cit-young-map, c3-cit-omega, c3-cit-richardson, c3-cit-chebyshev, c3-cit-smoothing]
+sources: [varga2000, young1954, stein1948, ostrowski1937, sheldon1955, frankel1950, richardson1911, golubvarga1961, hagemanyoung1981, saad2003, greenbaum1997]

@@ -20,7 +20,7 @@ Conversely, let $g$ be monic irreducible of degree $d$ dividing $n$. Then $\math
 
 Comparing degrees gives Gauss's formula $\sum_{d \mid n} d\,N_p(d) = p^n$ of @thm:irrt-count, where $N_p(d)$ is the number of monic irreducible polynomials of degree $d$. Möbius inversion solves it:
 $$ N_p(n) = \frac{1}{n} \sum_{d \mid n} \mu(d)\, p^{n/d} . $$
-For $p = 2$ and $n = 10$ the divisors with $\mu(d) \neq 0$ are 1, 2, 5 and 10, so $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. For $p = 3$ and $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. The main term $p^n/n$ dominates, and @fig:ffld-irreducible-count shows how fast the other terms fade.
+Here $\mu$ is the Möbius function: $\mu(d) = 0$ when $d$ has a square factor other than 1, and $\mu(d) = (-1)^k$ when $d$ is a product of $k$ distinct primes. For $p = 2$ and $n = 10$ the divisors with $\mu(d) \neq 0$ are 1, 2, 5 and 10, so $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. For $p = 3$ and $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. The main term $p^n/n$ dominates, and @fig:ffld-irreducible-count shows how fast the other terms fade.
 
 ::: figure fig:ffld-irreducible-count {fig=a5-ffld-irreducible-count width=0.95}
 The number $N_2(n)$ of monic irreducible polynomials of degree $n$ over $\mathbb{F}_2$, for $n = 1, \dots, 20$. Left: $\log_2 N_2(n)$ as dots, against the curve $\log_2(2^n/n)$. Right: the ratio $nN_2(n)/2^n$, which is $1/2$ at $n = 2$ and tends to 1. For example $N_2(10) = 99$ and $N_2(20) = 52377$.
@@ -38,7 +38,7 @@ Over $\mathbb{F}_2$, $x^{16} - x$ has the six factors of @fig:ffld-xq-factor. Ov
 
 ## Rabin's test
 
-A polynomial $f$ of degree $n$ is irreducible exactly when it has no factor of degree at most $n/2$. Trial division by all such factors takes exponential time. The theorem gives a better way: the factors of $f$ of degree dividing $k$ are the factors of $\gcd(f, x^{p^k} - x)$. And $x^{p^k}$ modulo $f$ costs $k$ powerings by $p$, each a few multiplications modulo $f$.
+A polynomial $f$ of degree $n$ is irreducible exactly when it has no factor of degree between 1 and $n/2$. Trial division by all such factors takes exponential time. The theorem gives a better way: the factors of $f$ of degree dividing $k$ are the factors of $\gcd(f, x^{p^k} - x)$. And $x^{p^k}$ modulo $f$ costs $k$ powerings by $p$, each a few multiplications modulo $f$.
 
 ::: proposition prop:ffld-rabin (Rabin's test)
 Let $f \in \mathbb{F}_p[x]$ be monic of degree $n \geq 1$. Then $f$ is irreducible exactly when

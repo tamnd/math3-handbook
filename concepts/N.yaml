@@ -6103,6 +6103,63 @@
   home: N6/04-measurable-functions/07-mfn-image
   prerequisites: [measurable-map, measure-on-sigma-algebra]
   mathlib: MeasureTheory.Measure.map
+- id: measurable-rectangle
+  term:
+    en: measurable rectangle
+    vi: hình chữ nhật đo được
+  forms:
+    en: [measurable rectangles]
+    vi: [các hình chữ nhật đo được]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [cartesian-product, measurable-space]
+- id: product-sigma-algebra
+  term:
+    en: product σ-algebra
+    vi: σ-đại số tích
+  forms:
+    en: [product σ-algebras, product sigma-algebra]
+    vi: [các σ-đại số tích]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [measurable-rectangle, sigma-algebra]
+- id: section-of-set
+  term:
+    en: section of a set
+    vi: lát cắt của tập hợp
+  forms:
+    en: [sections of a set, sections of sets]
+    vi: [các lát cắt của tập hợp]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [cartesian-product]
+- id: product-measure
+  term:
+    en: product measure
+    vi: độ đo tích
+  forms:
+    en: [product measures]
+    vi: [các độ đo tích]
+  home: N6/07-fubini-tonelli/02-fub-product-measure
+  prerequisites: [product-sigma-algebra, sigma-finite-measure]
+  mathlib: MeasureTheory.Measure.prod
+- id: layer-cake-formula
+  term:
+    en: layer-cake formula
+    vi: công thức bánh nhiều tầng
+  forms:
+    en: [layer-cake formulas]
+    vi: [các công thức bánh nhiều tầng]
+  home: N6/07-fubini-tonelli/06-fub-uses
+  prerequisites: [product-measure, lebesgue-integral]
+  mathlib: MeasureTheory.lintegral_eq_lintegral_meas_lt
+- id: convolution-of-functions
+  term:
+    en: convolution of integrable functions
+    vi: tích chập của các hàm khả tích
+  forms:
+    en: [convolutions of integrable functions]
+    vi: [các tích chập của hàm khả tích]
+  home: N6/07-fubini-tonelli/06-fub-uses
+  prerequisites: [convolution, product-measure, lebesgue-integral]
+  mathlib: MeasureTheory.convolution
 - id: graph-transform
   term:
     en: graph transform
@@ -6302,3 +6359,66 @@
   home: N6/06-convergence-theorems/02-mct-monotone
   prerequisites: [measure-on-sigma-algebra, integral-against-measure]
   mathlib: MeasureTheory.Measure.withDensity
+- id: c1-distance
+  term:
+    en: C^1 distance
+    vi: khoảng cách C^1
+  forms:
+    en: [C1 distance]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [diffeomorphism]
+  mathlib: none
+- id: structurally-stable
+  term:
+    en: structurally stable
+    vi: ổn định cấu trúc
+  forms:
+    en: [structural stability]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [c1-distance, conjugacy-of-maps]
+  mathlib: none
+- id: hyperbolic-toral-automorphism
+  term:
+    en: hyperbolic toral automorphism
+    vi: tự đẳng cấu hyperbolic của xuyến
+  forms:
+    en: [hyperbolic toral automorphisms, cat map]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [torus, hyperbolic-fixed-point]
+  mathlib: none
+- id: expansive-map
+  term:
+    en: expansive map
+    vi: ánh xạ giãn cách
+  forms:
+    en: [expansive maps, expansive]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: expanding-map
+  term:
+    en: expanding map
+    vi: ánh xạ giãn
+  forms:
+    en: [expanding maps]
+  home: N10/04-structural-stability/04-sst-expanding
+  prerequisites: [circle-map-lift, degree-of-circle-map]
+  mathlib: none
+- id: saddle-connection
+  term:
+    en: saddle connection
+    vi: đường nối yên ngựa
+  forms:
+    en: [saddle connections]
+  home: N10/04-structural-stability/05-sst-peixoto
+  prerequisites: [saddle-equilibrium, stable-manifold]
+  mathlib: none
+- id: morse-smale-system
+  term:
+    en: Morse-Smale system
+    vi: hệ Morse-Smale
+  forms:
+    en: [Morse-Smale systems, Morse-Smale]
+  home: N10/04-structural-stability/06-sst-morse-smale
+  prerequisites: [transverse-intersection, gradient-system, structurally-stable]
+  mathlib: none

@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/A5-galois-theory/05-finite-fields/02-ffld-exist.md
-source_hash: "8f3e291d"
+source_hash: "dea8c57a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $p$ là một số nguyên tố, $n \geq 1$ và $q = p^n$. Cho $L$ là một
 ::: proof
 Đặt $f = x^q - x$. Đạo hàm hình thức của nó là $f' = qx^{q-1} - 1 = -1$, vì $q = 0$ trong $\mathbb{F}_p$. Vậy $\gcd(f, f') = 1$, và $f$ có $q$ nghiệm phân biệt trong $L$ theo @thm:sepn-multiple-root. Gọi $R$ là tập các nghiệm này.
 
-$R$ là một trường con của $L$. Ánh xạ $\phi(a) = a^q$ là $\operatorname{Fr}$ áp dụng $n$ lần, nên nó là một đồng cấu vành theo @prop:idom-frobenius-hom. Tập $R$ là tập các $a$ với $\phi(a) = a$. Nếu $a, b \in R$ thì $\phi(a \pm b) = a \pm b$ và $\phi(ab) = ab$. Nếu $a \neq 0$ thì $\phi(a^{-1}) = \phi(a)^{-1} = a^{-1}$. Ngoài ra $0, 1 \in R$.
+$R$ là một trường con của $L$. Ánh xạ $\psi(a) = a^q$ là ánh xạ Frobenius $a \mapsto a^p$ của A4 áp dụng $n$ lần, nên nó là một đồng cấu vành theo @prop:idom-frobenius-hom. Tập $R$ là tập các $a$ với $\psi(a) = a$. Nếu $a, b \in R$ thì $\psi(a \pm b) = a \pm b$ và $\psi(ab) = ab$. Nếu $a \neq 0$ thì $\psi(a^{-1}) = \psi(a)^{-1} = a^{-1}$. Ngoài ra $0, 1 \in R$.
 
 Vậy $R$ là một trường chứa $\mathbb{F}_p$, và $f$ phân rã trên $R$. Một trường phân rã được sinh bởi các nghiệm, nên $L = R$, và $L$ có $q$ phần tử.
 :::

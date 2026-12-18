@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.36pt" height="165.92pt" viewBox="0 0 303.36 165.92">
 <!-- figure c3-cond-perturbation from figs/C3/c3-cond-perturbation.py, function perturbation; fig:cond-perturbation -->
-<metadata id="m3-figure">{"name": "c3-cond-perturbation", "source": "figs/C3/c3-cond-perturbation.py", "function": "perturbation", "labels": ["fig:cond-perturbation"], "sha256": "284d538ee6880c6bd499d12169147eba578049499c16f1009487e2d4db3a41b0", "alt": "A plot on scales of powers of ten of the ratio of the relative change in x to eps against kappa from 1 to about 10^8. A dashed line marks 2 kappa, the largest value the bound can take, and a solid line marks kappa. The worst pairs (accent dots) lie on the solid line, where the bound for their right side is kappa + 1. The random pairs (grey circles) lie below it, most of them by a factor between 3 and 100."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cond-perturbation", "source": "figs/C3/c3-cond-perturbation.py", "function": "perturbation", "labels": ["fig:cond-perturbation"], "sha256": "e3ba48163cabd24dd9df6af9821160a6021fd85df34464a4eb0b384da04bb9d2", "alt": "A plot on scales of powers of ten of the ratio of the relative change in x to eps against kappa from 1 to about 10^8. A dashed line marks 2 kappa, the largest value the bound can take, and a solid line marks kappa. The worst pairs (accent dots) lie on the solid line, where the bound for their right side is kappa + 1. The random pairs (grey circles) lie below it, most of them by a factor between 3 and 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

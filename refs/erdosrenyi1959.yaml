@@ -1,0 +1,10 @@
+key: erdosrenyi1959
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: On Cantor's series with convergent ∑1/q_n
+journal: Annales Universitatis Scientiarum Budapestinensis de Rolando Eötvös Nominatae, Sectio Mathematica
+volume: 2
+pages: 93-109
+year: 1959
+open: false
+note: A study of the digits of the Cantor series of a random number. As a tool, it proves the second lemma of Borel and Cantelli for events that are only pairwise independent, by Chebyshev's inequality.

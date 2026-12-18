@@ -16,7 +16,7 @@ P1 đã rút ra cùng kết luận như @sec:riem-plan: [[uniform-probability|x�
 
 1. Chương 3 chứng minh @thm:uniform-interval-exists: độ đo Lebesgue trên các tập Borel của $[0, 1]$ là xác suất đều.
 2. Chương 2 chứng minh rằng một hàm phân phối xác định một xác suất trên $\mathbb{R}$ (@thm:rv-uniqueness) và một hàm phân phối đồng thời xác định luật đồng thời (@thm:jd-joint-cdf-determines), cùng khẳng định về việc gộp nhóm của P1, Chương 7.
-3. Chương 7 dựng phép tung đồng xu vô hạn lần (@thm:cp-coin-tossing) và các dãy độc lập với các luật cho trước bất kỳ, và chứng minh công thức đuôi $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$, chính là công thức bánh nhiều lớp của @eq:riem-layer-cake cho một xác suất.
+3. Chương 7 dựng phép tung đồng xu vô hạn lần (@thm:cp-coin-tossing) và các dãy độc lập với các luật cho trước bất kỳ, và chứng minh công thức đuôi $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$, chính là công thức bánh nhiều tầng của @eq:riem-layer-cake cho một xác suất.
 4. Chương 5 và 6 chứng minh @thm:exp-general-agrees và định lý hội tụ đơn điệu cho kỳ vọng.
 5. Chương 9 chứng minh @thm:conditional-expectation-exists bằng định lý Radon và Nikodym.
 6. Chương 7 và 8 chứng minh luật mạnh số lớn (@thm:strong-law).

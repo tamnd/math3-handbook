@@ -1,0 +1,12 @@
+key: stein1948
+type: article
+authors: [P. Stein, R. L. Rosenberg]
+title: On the solution of linear simultaneous equations by iteration
+journal: Journal of the London Mathematical Society
+volume: s1-23
+number: 2
+year: 1948
+pages: 111-118
+doi: 10.1112/jlms/s1-23.2.111
+open: false
+note: Compares the Jacobi and the Gauss-Seidel iterations when the Jacobi matrix is nonnegative, and shows that they converge or diverge together, with Gauss-Seidel the faster.

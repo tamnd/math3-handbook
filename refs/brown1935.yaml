@@ -1,0 +1,11 @@
+key: brown1935
+type: article
+authors: [Arthur B. Brown]
+title: Functional dependence
+journal: Transactions of the American Mathematical Society
+volume: 38
+year: 1935
+pages: 379-394
+doi: 10.1090/S0002-9947-1935-1501816-5
+open: true
+note: Proves that the critical values of a smooth map contain no open set, so that the regular values are dense, the first form of the theorem that Sard later sharpened to measure zero.

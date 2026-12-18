@@ -1275,62 +1275,146 @@
     vi: [chọn phần tử trụ theo ngưỡng]
   home: C3/08-sparse-direct/07-spm-nested-dissection
   prerequisites: [partial-pivoting, sparse-matrix, lu-factorization]
+- id: m-matrix
+  term:
+    en: M-matrix
+    vi: ma trận M
+  forms:
+    en: [M-matrices, Z-matrix, Z-matrices]
+    vi: [các ma trận M, ma trận Z]
+  home: C3/09-classical-iteration/02-cit-m-matrices
+  prerequisites: [spectral-radius, perron-root]
+- id: regular-splitting
+  term:
+    en: regular splitting
+    vi: phép tách chính quy
+  forms:
+    en: [regular splittings]
+    vi: [các phép tách chính quy]
+  home: C3/09-classical-iteration/03-cit-regular
+  prerequisites: [matrix-splitting, m-matrix]
+- id: property-a
+  term:
+    en: property A
+    vi: tính chất A
+  home: C3/09-classical-iteration/04-cit-young
+  prerequisites: [matrix-graph, bipartite-graph]
+- id: consistently-ordered
+  term:
+    en: consistently ordered matrix
+    vi: ma trận sắp thứ tự nhất quán
+  forms:
+    en: [consistently ordered, consistent ordering, consistently ordered matrices]
+    vi: [sắp thứ tự nhất quán, thứ tự nhất quán]
+  home: C3/09-classical-iteration/04-cit-young
+  prerequisites: [property-a, jacobi-iteration]
+- id: red-black-ordering
+  term:
+    en: red-black ordering
+    vi: thứ tự đỏ đen
+  forms:
+    en: [red-black order]
+    vi: [cách đánh số đỏ đen]
+  home: C3/09-classical-iteration/04-cit-young
+  prerequisites: [property-a, discrete-laplacian]
+- id: richardson-iteration
+  term:
+    en: Richardson iteration
+    vi: phép lặp Richardson
+  forms:
+    en: [Richardson method]
+    vi: [phương pháp Richardson]
+  home: C3/09-classical-iteration/05-cit-chebyshev
+  prerequisites: [matrix-splitting]
+- id: chebyshev-semi-iteration
+  term:
+    en: Chebyshev semi-iteration
+    vi: phép bán lặp Chebyshev
+  forms:
+    en: [Chebyshev semi-iterative method, Chebyshev acceleration, Chebyshev iteration]
+    vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev]
+  home: C3/09-classical-iteration/05-cit-chebyshev
+  prerequisites: [richardson-iteration, chebyshev-polynomial]
+- id: ssor-method
+  term:
+    en: symmetric successive over-relaxation
+    vi: giảm dư liên tiếp đối xứng
+  forms:
+    en: [SSOR, SSOR method]
+    vi: [SSOR, phương pháp SSOR]
+  home: C3/09-classical-iteration/06-cit-ssor
+  prerequisites: [successive-over-relaxation]
 
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:
     en: fused multiply-add
+    vi: phép nhân cộng hợp nhất
   forms:
     en: [FMA, fused multiply-adds]
+    vi: [FMA, các phép nhân cộng hợp nhất]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [standard-model-floating-point]
 - id: half-precision
   term:
     en: half precision
+    vi: độ chính xác nửa
   forms:
     en: [bfloat16, half-precision]
+    vi: [bfloat16]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [floating-point-number, unit-roundoff]
 - id: forward-stability
   term:
     en: forward stable
+    vi: ổn định thuận
   forms:
     en: [forward stability]
+    vi: [tính ổn định thuận]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, relative-condition-number]
 - id: mixed-stability
   term:
     en: mixed forward-backward stable
+    vi: ổn định hỗn hợp thuận ngược
   forms:
     en: [mixed stability, mixed stable]
+    vi: [tính ổn định hỗn hợp, ổn định hỗn hợp]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, forward-stability]
 - id: normwise-backward-error
   term:
     en: normwise backward error
+    vi: sai số ngược theo chuẩn
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [backward-error, condition-number]
 - id: componentwise-backward-error
   term:
     en: componentwise backward error
+    vi: sai số ngược theo thành phần
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [normwise-backward-error, componentwise-condition-number]
 - id: running-error-bound
   term:
     en: running error bound
+    vi: cận sai số chạy cùng phép tính
   forms:
     en: [running error bounds, running bound]
+    vi: [các cận sai số chạy cùng phép tính, cận chạy cùng phép tính]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point]
 - id: stochastic-rounding
   term:
     en: stochastic rounding
+    vi: làm tròn ngẫu nhiên
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point, unit-roundoff]
 - id: mixed-precision
   term:
     en: mixed precision
+    vi: độ chính xác hỗn hợp
   forms:
     en: [Mixed precision, mixed-precision]
+    vi: [Độ chính xác hỗn hợp]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [half-precision, iterative-refinement]

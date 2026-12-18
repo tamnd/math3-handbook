@@ -9,7 +9,7 @@ lean_lib: P3
 chapters:
   - 01-measure-foundations
   - 02-expectation-integral
-  - 03-independence
+  - 03-independence-zero-one
   - 04-strong-law
   - 05-weak-convergence
   - 06-characteristic-functions

@@ -3449,6 +3449,131 @@
     en: [locally small categories, locally small]
   home: F6/01-categories/07-cat-size
   prerequisites: [category, hom-set]
+# F6 Chapter 2: functors and natural transformations
+- id: functor
+  term:
+    en: functor
+    vi: hàm tử
+  forms:
+    en: [functors]
+  home: F6/02-functors/01-fnt-functors
+  prerequisites: [category, morphism, identity-morphism]
+  mathlib: CategoryTheory.Functor
+- id: forgetful-functor
+  term:
+    en: forgetful functor
+    vi: hàm tử quên
+  forms:
+    en: [forgetful functors]
+  home: F6/02-functors/01-fnt-functors
+  prerequisites: [functor]
+  mathlib: CategoryTheory.forget
+- id: free-functor
+  term:
+    en: free functor
+    vi: hàm tử tự do
+  forms:
+    en: [free functors]
+  home: F6/02-functors/01-fnt-functors
+  prerequisites: [functor, forgetful-functor]
+- id: contravariant-functor
+  term:
+    en: contravariant functor
+    vi: hàm tử phản biến
+  forms:
+    en: [contravariant functors]
+  home: F6/02-functors/02-fnt-contravariant
+  prerequisites: [functor, opposite-category]
+- id: hom-functor
+  term:
+    en: hom-functor
+    vi: hàm tử Hom
+  forms:
+    en: [hom-functors, hom functor, hom functors]
+  home: F6/02-functors/02-fnt-contravariant
+  prerequisites: [functor, contravariant-functor, hom-set]
+  mathlib: CategoryTheory.Functor.hom
+- id: faithful-functor
+  term:
+    en: faithful functor
+    vi: hàm tử trung thành
+  forms:
+    en: [faithful functors]
+  home: F6/02-functors/03-fnt-full-faithful
+  prerequisites: [functor, hom-set]
+  mathlib: CategoryTheory.Functor.Faithful
+- id: full-functor
+  term:
+    en: full functor
+    vi: hàm tử đầy
+  forms:
+    en: [full functors]
+  home: F6/02-functors/03-fnt-full-faithful
+  prerequisites: [functor, hom-set]
+  mathlib: CategoryTheory.Functor.Full
+- id: fully-faithful-functor
+  term:
+    en: fully faithful functor
+    vi: hàm tử đầy đủ và trung thành
+  forms:
+    en: [fully faithful functors, fully faithful]
+  home: F6/02-functors/03-fnt-full-faithful
+  prerequisites: [full-functor, faithful-functor]
+  mathlib: CategoryTheory.Functor.FullyFaithful
+- id: concrete-category
+  term:
+    en: concrete category
+    vi: phạm trù cụ thể
+  forms:
+    en: [concrete categories]
+  home: F6/02-functors/03-fnt-full-faithful
+  prerequisites: [faithful-functor, forgetful-functor]
+  mathlib: CategoryTheory.ConcreteCategory
+- id: natural-transformation
+  term:
+    en: natural transformation
+    vi: phép biến đổi tự nhiên
+  forms:
+    en: [natural transformations]
+  home: F6/02-functors/05-fnt-natural
+  prerequisites: [functor, commutative-diagram]
+  mathlib: CategoryTheory.NatTrans
+- id: natural-isomorphism
+  term:
+    en: natural isomorphism
+    vi: đẳng cấu tự nhiên
+  forms:
+    en: [natural isomorphisms, naturally isomorphic]
+  home: F6/02-functors/05-fnt-natural
+  prerequisites: [natural-transformation, category-isomorphism]
+  mathlib: CategoryTheory.NatIso.ofComponents
+- id: functor-category
+  term:
+    en: functor category
+    vi: phạm trù hàm tử
+  forms:
+    en: [functor categories]
+  home: F6/02-functors/06-fnt-functor-categories
+  prerequisites: [natural-transformation]
+  mathlib: CategoryTheory.Functor.category
+- id: horizontal-composition
+  term:
+    en: horizontal composition
+    vi: phép hợp thành ngang
+  forms:
+    en: [horizontal composite, horizontal composites]
+  home: F6/02-functors/06-fnt-functor-categories
+  prerequisites: [natural-transformation, functor-category]
+  mathlib: CategoryTheory.NatTrans.hcomp
+- id: category-of-categories
+  term:
+    en: category of small categories
+    vi: phạm trù các phạm trù nhỏ
+  forms:
+    en: [category of categories]
+  home: F6/02-functors/07-fnt-cat
+  prerequisites: [functor, small-category]
+  mathlib: CategoryTheory.Cat
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

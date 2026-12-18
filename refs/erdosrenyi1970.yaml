@@ -1,0 +1,11 @@
+key: erdosrenyi1970
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: On a new law of large numbers
+journal: Journal d'Analyse Mathématique
+volume: 23
+pages: 103-111
+year: 1970
+doi: 10.1007/BF02795493
+open: false
+note: Proves that the largest mean of a block of c log n consecutive terms of an independent sequence has an almost sure limit, given by the rate function of the terms. For fair coin tossing it gives the length log2 n of the longest run of heads.

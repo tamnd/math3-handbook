@@ -1,0 +1,12 @@
+key: sheldon1955
+type: article
+authors: [John W. Sheldon]
+title: On the numerical solution of elliptic difference equations
+journal: Mathematics of Computation
+volume: 9
+number: 51
+year: 1955
+pages: 101-112
+doi: 10.1090/S0025-5718-1955-0074929-1
+open: false
+note: Proposes the symmetric form of successive over-relaxation, a forward sweep followed by a backward sweep.

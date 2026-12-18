@@ -1,0 +1,9 @@
+title: "Động lực ký hiệu"
+budget: 26
+concepts: [shift-map, two-sided-shift, cylinder-set, subshift, subshift-of-finite-type, golden-mean-shift, itinerary, topologically-transitive, topologically-mixing, markov-partition, artin-mazur-zeta]
+figures: [n10-symb-opening, n10-symb-cylinders, n10-symb-shift, n10-symb-graphs, n10-symb-growth, n10-symb-logistic-cantor, n10-symb-markov, n10-symb-cat-markov, n10-symb-zeta]
+sources: [hadamard1898, morse1938, hedlund1969, parry1964, artin1965, bowen1970, adler1970, lind1995, devaney2003, mathlib2026]
+source: content/N10-dynamical-systems/08-symbolic-dynamics/chapter.yaml
+source_hash: "c84b571f"
+translator: agent
+reviewed_by: ""

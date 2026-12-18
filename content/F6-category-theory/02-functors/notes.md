@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+The paper of Eilenberg and Mac Lane of 1945 is called "General theory of natural equivalences" [@eilenbergmaclane1945]. Its subject is the natural transformation, and categories and functors come in as the tools needed to state it. Their first examples were the ones of @thm:fnt-double-dual and @exr:fnt-character-dual: a finite dimensional space and its double dual, a finite abelian group and the group of characters of its characters. These are isomorphic in a way that needs no choice, while a space and its dual are isomorphic only after a choice of basis. They also had the category of functors from one category to another, with the natural transformations as morphisms.
+
+In 1945 contravariant functors were defined separately from covariant ones. The paper already introduced the dual category, and it noted that a contravariant functor is a covariant functor on the dual category, as in @def:fnt-contravariant. The hom-functors and the functors of two variables of @thm:fnt-bifunctor are also in the first paper. The tensor product and the group of homomorphisms of algebraic topology were the examples that Eilenberg and Mac Lane needed. The rules for composing natural transformations with functors, and the interchange law of @thm:fnt-interchange, became standard tools in the following years. Mac Lane's book [@maclane1998] is the classical account of all of this material.
+
+## Where it goes
+
+Chapter 3 asks when a functor makes two categories the same up to natural isomorphism. The functor $\mathrm{Mat}_K \to \mathsf{Vect}_K$ of @prop:fnt-mat-vect is the first example: it is fully faithful, it is not an isomorphism of categories, and Chapter 3 shows that it is an equivalence. Chapter 4 studies the hom-functors of @def:fnt-hom-functors and proves the Yoneda lemma, which describes the natural transformations out of a hom-functor. The functor category $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ of presheaves is the setting of that chapter. Chapter 5 defines a limit as a natural cone over a functor from a small category, a diagram as in @ex:fnt-diagrams. Chapter 6 defines adjoint functors, such as the free functors and the forgetful functors of @sec:fnt-functors. Chapter 13 returns to the 2-category of categories, functors and natural transformations.
+
+The package `functors` checks the laws of a functor between finite categories, counts natural transformations, and decides whether a functor is full or faithful. The later chapters use it for representable functors, limits and adjunctions of finite categories.
+
+In Mathlib [@mathlib2026] a functor is `CategoryTheory.Functor`, written `C ⥤ D`, with `F.obj` and `F.map` and the laws `Functor.map_id` and `Functor.map_comp`. A natural transformation is `CategoryTheory.NatTrans`, a morphism `F ⟶ G` of the functor category `CategoryTheory.Functor.category`, with the law `NatTrans.naturality`. A natural isomorphism is an isomorphism `F ≅ G` of the functor category, and `NatIso.ofComponents` builds it from components as in @thm:fnt-componentwise-iso. The horizontal composite is `NatTrans.hcomp`, and the interchange law is `NatTrans.exchange`. Faithful and full functors are the classes `Functor.Faithful` and `Functor.Full`, and `Functor.FullyFaithful` is the structure that gives the inverse maps on hom-sets. A concrete category is `CategoryTheory.ConcreteCategory`, the forgetful functor is `CategoryTheory.forget`, the hom bifunctor of @ex:fnt-hom-bifunctor is `Functor.hom`, and the category of small categories is `CategoryTheory.Cat`. The category $\mathsf{B}M$ of a monoid is `CategoryTheory.SingleObj`, the category of actions of a group is `Action`. The natural map of a space to its double dual is `Module.Dual.eval`, and in finite dimension it is the isomorphism `Module.evalEquiv`.
+
+## Other books
+
+[@maclane1998, Chapters I and II] defines functors and natural transformations, the category of categories and the functor categories, and it has many examples from algebra and topology. [@riehl2016, Chapter 1] has the same material with more examples, and it presents the double dual and other examples of naturality in detail. [@leinster2014, Chapter 1] is the gentlest of the three, with many short exercises on functors and naturality.

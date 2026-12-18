@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/05-finite-fields/exercises.md
-source_hash: "a2f9bd7b"
+source_hash: "7bbe2722"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Chạy thanh ghi với đa thức phản hồi $x^4 + x^3 + x^2 + x + 1$ từ tr
 Một đa thức bất khả quy monic $f$ bậc $n$ trên $\mathbb{F}_2$ là nguyên thủy khi lớp của $x$ sinh ra $(\mathbb{F}_2[x]/(f))^\times$. Đây không phải là nghĩa của A4, trong đó một đa thức nguyên bản có các hệ số với ước chung lớn nhất bằng 1. Dùng `Irreducibles` và `IsGenerator` của gói `examples/A5/gf` để đếm các đa thức nguyên thủy của mỗi bậc $n \leq 8$. So sánh các số đếm với $\varphi(2^n - 1)/n$.
 :::
 
-::: exercise exr:ffld-lean-generator {level=2 lean=true}
+::: exercise exr:ffld-lean-generator {level=1 lean=true}
 Chứng minh trong Lean rằng 3 sinh ra $\mathbb{F}_7^\times$, theo dạng của @prop:ffld-generators: $3^6 = 1$, trong khi $3^{6/2} \neq 1$ và $3^{6/3} \neq 1$. Trong `ZMod 7`, tactic `decide` có thể kiểm tra từng lũy thừa.
 
 ```lean
@@ -76,7 +76,7 @@ Cho $q$ là một lũy thừa của số nguyên tố, $n \geq 1$, và $\operato
 :::
 
 ::: exercise exr:ffld-closure {level=3}
-Chứng tỏ rằng một trường đóng đại số là vô hạn. (Với một trường hữu hạn $K$, xét $1 + \prod_{a \in K}(x - a)$.) Sau đó cho $\Omega$ là hợp của dây chuyền $\mathbb{F}_{p^{1!}} \subset \mathbb{F}_{p^{2!}} \subset \mathbb{F}_{p^{3!}} \subset \cdots$, mỗi trường được đặt bên trong trường kế tiếp theo @thm:ffld-subfields. Chứng tỏ rằng mọi đa thức trên $\Omega$ có một nghiệm trong $\Omega$.
+Chứng tỏ rằng một trường đóng đại số là vô hạn. (Với một trường hữu hạn $K$, xét $1 + \prod_{a \in K}(x - a)$.) Sau đó cho $\Omega$ là hợp của dây chuyền $\mathbb{F}_{p^{1!}} \subset \mathbb{F}_{p^{2!}} \subset \mathbb{F}_{p^{3!}} \subset \cdots$, mỗi trường được đặt bên trong trường kế tiếp theo @thm:ffld-subfields. Chứng tỏ rằng mọi đa thức khác hằng trên $\Omega$ có một nghiệm trong $\Omega$.
 :::
 
 ::: exercise exr:ffld-galois-imaginaries {level=4 source=galois1830}

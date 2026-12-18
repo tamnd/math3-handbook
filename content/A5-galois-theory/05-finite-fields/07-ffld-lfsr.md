@@ -37,7 +37,7 @@ Let $f \in \mathbb{F}_2[x]$ have degree $n$ and $f(0) = 1$.
 
 ::: algorithm alg:ffld-lfsr (One step of a register)
 1. $t \gets s_{n-1}$, the bit that leaves the register
-2. for $i = 0, \dots, n - 1$: $s'_i \gets s_{i-1} - t\,f_i$, with $s_{-1} = 0$
+2. for $i = 0, \dots, n - 1$: $s'_i \gets s_{i-1} - t\,f_i$, with $s_{-1} = 0$, where $f_i$ is the coefficient of $x^i$ in $f$
 3. return $s'$
 :::
 

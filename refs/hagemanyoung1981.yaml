@@ -1,0 +1,9 @@
+key: hagemanyoung1981
+type: book
+authors: [Louis A. Hageman, David M. Young]
+title: Applied Iterative Methods
+publisher: Academic Press
+year: 1981
+isbn: 978-0-12-313340-3
+open: false
+note: Jacobi, SOR and SSOR with Chebyshev and conjugate gradient acceleration, with the estimation of the parameters during the iteration.

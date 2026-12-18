@@ -1,0 +1,12 @@
+key: golubvarga1961
+type: article
+authors: [Gene H. Golub, Richard S. Varga]
+title: "Chebyshev semi-iterative methods, successive overrelaxation iterative methods, and second order Richardson iterative methods. Part I"
+journal: Numerische Mathematik
+volume: 3
+number: 1
+year: 1961
+pages: 147-156
+doi: 10.1007/BF01386013
+open: false
+note: Derives the three-term recurrence of the Chebyshev semi-iterative method and compares it with SOR and with second order Richardson iteration. Part II follows on pages 157-168 of the same volume.

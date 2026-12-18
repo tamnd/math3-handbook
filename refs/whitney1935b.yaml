@@ -1,0 +1,12 @@
+key: whitney1935b
+type: article
+authors: [Hassler Whitney]
+title: A function not constant on a connected set of critical points
+journal: Duke Mathematical Journal
+volume: 1
+number: 4
+year: 1935
+pages: 514-517
+doi: 10.1215/S0012-7094-35-00138-7
+open: false
+note: Builds a C^1 function on the plane that is not constant on an arc of its critical points, so that its critical values fill an interval; Sard's theorem fails without enough derivatives.

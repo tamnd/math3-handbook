@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.56pt" height="157.97pt" viewBox="0 0 299.56 157.97">
 <!-- figure c3-cond-scaling from figs/C3/c3-cond-scaling.py, function scaling; fig:cond-scaling -->
-<metadata id="m3-figure">{"name": "c3-cond-scaling", "source": "figs/C3/c3-cond-scaling.py", "function": "scaling", "labels": ["fig:cond-scaling"], "sha256": "040c9a2ab75d8c340dcdd1b32d3939757a32d618a84278829743c8a72706adc8", "alt": "A plot on a scale of powers of ten against k from 0 to 10. The condition number kappa infinity of the scaled matrix (accent dots) rises from 4 at k = 0 on a line of slope 1 to about 2.8 times 10^10. Skeel's condition number (black line) and kappa infinity of the equilibrated matrix (grey circles) stay on one flat line at 101/29, about 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cond-scaling", "source": "figs/C3/c3-cond-scaling.py", "function": "scaling", "labels": ["fig:cond-scaling"], "sha256": "c3572257c1fcf1b27664fbd54db68cbb89cf846de29973a3aa99209270d15865", "alt": "A plot on a scale of powers of ten against k from 0 to 10. The condition number kappa infinity of the scaled matrix (accent dots) rises from 4 at k = 0 on a line of slope 1 to about 2.8 times 10^10. Skeel's condition number (black line) and kappa infinity of the equilibrated matrix (grey circles) stay on one flat line at 101/29, about 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

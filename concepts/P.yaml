@@ -2176,3 +2176,53 @@
     en: [changes of probability]
   home: P3/02-expectation-integral/07-pexp-change-measure
   prerequisites: [probability-space, expectation, density]
+
+# P3 Probability Theory, Chapter 3
+- id: independent-sigma-algebras
+  term:
+    en: independent σ-algebras
+    vi: các σ-đại số độc lập
+  forms:
+    en: [independent σ-algebra, independence of σ-algebras]
+  home: P3/03-independence-zero-one/01-indep-generators
+  prerequisites: [sigma-algebra, mutually-independent]
+- id: tail-sigma-algebra
+  term:
+    en: tail σ-algebra
+    vi: σ-đại số đuôi
+  forms:
+    en: [tail σ-algebras]
+  home: P3/03-independence-zero-one/05-indep-tail
+  prerequisites: [sigma-algebra, random-variable]
+- id: tail-event
+  term:
+    en: tail event
+    vi: biến cố đuôi
+  forms:
+    en: [tail events]
+  home: P3/03-independence-zero-one/05-indep-tail
+  prerequisites: [tail-sigma-algebra]
+- id: kolmogorov-zero-one-law
+  term:
+    en: Kolmogorov's 0-1 law
+    vi: luật 0-1 Kolmogorov
+  forms:
+    en: [Kolmogorov 0-1 law, 0-1 law of Kolmogorov]
+  home: P3/03-independence-zero-one/05-indep-tail
+  prerequisites: [tail-event, independent-sigma-algebras]
+- id: exchangeable-sigma-algebra
+  term:
+    en: exchangeable σ-algebra
+    vi: σ-đại số khả hoán
+  forms:
+    en: [exchangeable event, exchangeable events]
+  home: P3/03-independence-zero-one/06-indep-hewitt-savage
+  prerequisites: [sigma-algebra, random-variable, permutation]
+- id: hewitt-savage-zero-one-law
+  term:
+    en: Hewitt-Savage 0-1 law
+    vi: luật 0-1 Hewitt-Savage
+  forms:
+    en: [0-1 law of Hewitt and Savage]
+  home: P3/03-independence-zero-one/06-indep-hewitt-savage
+  prerequisites: [exchangeable-sigma-algebra, independent-sigma-algebras]

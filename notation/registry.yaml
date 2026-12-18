@@ -245,6 +245,8 @@ symbols:
         scope: T1/09-diophantine
       - meaning: a confidence set, a set of parameter values computed from the data X, as C(X)
         scope: P2/05-interval-estimation
+      - meaning: the ring of the continuous real functions on a space X, as C(X, R)
+        scope: F6/02-functors
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -932,6 +934,9 @@ symbols:
     meaning: if ... then, the implication between two statements
     concept: implication
     volume: F1
+    local:
+      - meaning: a natural transformation from a functor F to a functor G, as F => G
+        scope: F6
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1160,6 +1165,8 @@ symbols:
     local:
       - scope: A3
         meaning: the commutator a b a^(-1) b^(-1) of two elements of a group
+      - meaning: the functor category of two categories C and D, with the functors from C to D as objects
+        scope: F6
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -2198,6 +2205,9 @@ symbols:
     meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
     concept: tensor-product
     volume: A2
+    local:
+      - scope: N6
+        meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -2484,6 +2494,9 @@ symbols:
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
+    local:
+      - scope: C3/09-classical-iteration
+        meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -4045,6 +4058,26 @@ symbols:
     meaning: the measure with density g with respect to mu, which gives a set A the measure of the integral of g over A
     concept: measure-with-density
     volume: N6
+  # N6 Measure, Chapter 7
+  - latex: 'E_x'
+    meaning: the vertical section at x of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'E^y'
+    meaning: the horizontal section at y of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'f_x'
+    meaning: the section y ↦ f(x, y) at x of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'f^y'
+    meaning: the section x ↦ f(x, y) at y of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'd_k(.)'
+    meaning: the k-th binary digit of a number x in [0, 1)
+    volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'
     meaning: the class of the objects of a category C
@@ -4134,6 +4167,19 @@ symbols:
     meaning: the slice category of a category C over an object X, as C/X
     concept: slice-category
     volume: F6
+  # F6 Category Theory, Chapter 2
+  - latex: '\mathsf{Cat}'
+    meaning: the category of small categories and functors
+    concept: category-of-categories
+    volume: F6
+  - latex: '\pi_0(.)'
+    meaning: the set of the path components of a space X, as pi_0(X)
+    concept: path-component
+    volume: F6
+  - latex: '. \ast .'
+    meaning: the horizontal composite of two natural transformations
+    concept: horizontal-composition
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
@@ -4152,6 +4198,32 @@ symbols:
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
     concept: rank-of-smooth-map
+    volume: G4
+  # C3 Numerical Linear Algebra, Chapter 9
+  - latex: 'G_{J}'
+    meaning: the Jacobi iteration matrix D^(-1)(L + U) of A = D - L - U
+    concept: jacobi-iteration
+    volume: C3
+  - latex: 'G_{GS}'
+    meaning: the Gauss-Seidel iteration matrix (D - L)^(-1) U of A = D - L - U
+    concept: gauss-seidel-iteration
+    volume: C3
+  - latex: 'G_{\omega}'
+    meaning: the SOR iteration matrix with the relaxation parameter omega
+    concept: successive-over-relaxation
+    volume: C3
+  - latex: '\omega_{\mathrm{opt}}'
+    meaning: the relaxation parameter of SOR with the least spectral radius
+    concept: consistently-ordered
+    volume: C3
+  # G4 Manifolds, Chapter 4
+  - latex: '\deg_2 f'
+    meaning: the degree modulo 2 of a smooth map f between compact manifolds of the same dimension
+    concept: mod-2-degree
+    volume: G4
+  - latex: 'f \pitchfork Z'
+    meaning: the smooth map f is transverse to the submanifold Z
+    concept: transverse-maps
     volume: G4
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'

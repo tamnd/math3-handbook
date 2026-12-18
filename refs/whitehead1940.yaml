@@ -1,0 +1,12 @@
+key: whitehead1940
+type: article
+authors: [J. H. C. Whitehead]
+title: On C^1-complexes
+journal: Annals of Mathematics
+volume: 41
+number: 4
+year: 1940
+pages: 809-824
+doi: 10.2307/1968861
+open: false
+note: Proves that each smooth manifold has a smooth triangulation, unique up to a piecewise linear homeomorphism.
