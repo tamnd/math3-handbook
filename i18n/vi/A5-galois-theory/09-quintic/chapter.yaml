@@ -1,0 +1,9 @@
+title: Phương trình bậc năm và định lý Abel-Ruffini
+budget: 28
+concepts: [general-polynomial, abel-ruffini-theorem, transitive-subgroup, bring-form]
+figures: [a5-quin-opening, a5-quin-general, a5-quin-tower-fails, a5-quin-x5-roots, a5-quin-generate, a5-quin-prime-degree, a5-quin-s5-transitive, a5-quin-cos11, a5-quin-icosahedron]
+sources: [ruffini1799, abel1826b, galois1846, hermite1858, klein1884, sturm1835, dummitfoote2004, tignol2016, mathlib2026]
+source: content/A5-galois-theory/09-quintic/chapter.yaml
+source_hash: "eb8ad106"
+translator: agent
+reviewed_by: ""
