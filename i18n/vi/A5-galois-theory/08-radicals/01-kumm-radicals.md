@@ -39,7 +39,19 @@ trong đó hai căn bậc ba phải có tích bằng $-p/3$. Thuật toán dư�
 4. trả về $u + v$, $\omega u + \omega^2 v$, $\omega^2 u + \omega v$
 :::
 
-@@CODE@@
+```go file=examples/A5/radicals/radicals.go region=cardano
+d := cmplx.Sqrt(q*q/4 + p*p*p/27) // the square root in the formula
+u := Cbrt(-q/2 + d)
+if cmplx.Abs(u) < 1e-12 {
+    u = Cbrt(-q/2 - d) // use the other sign when this cube root is 0
+}
+var v complex128
+if u != 0 {
+    v = -p / (3 * u) // choose v so that uv = -p/3
+}
+w := Omega
+return [3]complex128{u + v, w*u + w*w*v, w*w*u + w*v}
+```
 
 ::: example ex:kumm-bombelli (Ba nghiệm thực từ các căn bậc ba phức)
 Lấy $x^3 - 15x - 4$, nên $p = -15$ và $q = -4$. Khi đó $q^2/4 + p^3/27 = 4 - 125 = -121$, và $d = 11i$. Một căn bậc ba của $2 + 11i$ là $u = 2 + i$, vì

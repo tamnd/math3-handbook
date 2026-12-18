@@ -104,7 +104,27 @@ $$ x^2 - sx + \frac p2 + m + t = 0, \qquad x^2 + sx + \frac p2 + m - t = 0 . $$
 4. trả về các nghiệm của $x^2 - sx + (p/2 + m + t)$ và của $x^2 + sx + (p/2 + m - t)$
 :::
 
-@@CODE@@
+```go file=examples/A5/radicals/radicals.go region=ferrari
+// the resolvent cubic 8m^3 + 8pm^2 + (2p^2 - 8r)m - q^2 = 0
+ms := Cubic(p, (p*p-4*r)/4, -q*q/8)
+m := ms[0]
+for _, x := range ms[1:] {
+    if cmplx.Abs(x) > cmplx.Abs(m) {
+        m = x // a root m != 0, the largest one for accuracy
+    }
+}
+s := cmplx.Sqrt(2 * m)
+var t complex128 // then y^4 + py^2 + qy + r = (y^2 + p/2 + m)^2 - (sy - t)^2
+if s != 0 {
+    t = q / (2 * s)
+} else {
+    t = cmplx.Sqrt(p*p/4 - r) // q = 0, a quadratic in y^2
+}
+y := [4]complex128{}
+// y^2 - sy + (p/2 + m + t) = 0 and y^2 + sy + (p/2 + m - t) = 0
+y[0], y[1] = quadratic(-s, p/2+m+t)
+y[2], y[3] = quadratic(s, p/2+m-t)
+```
 
 Nghiệm có môđun lớn nhất khác 0 trừ khi $p = q = r = 0$. Chọn nó tránh việc chia cho một $s$ nhỏ.
 

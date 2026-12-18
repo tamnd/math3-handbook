@@ -56,7 +56,15 @@ Thuật toán dưới đây tính các giải thức của các nghiệm dạng 
 4. trả về $s$ và $s^n$
 :::
 
-@@CODE@@
+```go file=examples/A5/radicals/radicals.go region=resolvent
+var s complex128
+zk := complex(1, 0)
+for _, x := range r {
+    s += zk * x // the weight z^k on the k-th root
+    zk *= z
+}
+return s
+```
 
 Lagrange phát minh ra các giải thức năm 1771 để giải thích vì sao đa thức bậc ba và đa thức bậc bốn giải được [@lagrange1771]. Với đa thức bậc ba, lập phương $r_1^3$ của giải thức chỉ nhận hai giá trị, $r_1^3$ và $r_2^3$, dưới sáu hoán vị của các nghiệm (@exr:splf-lagrange). Hai giá trị này là các nghiệm của một đa thức bậc hai. Với đa thức bậc năm, giải thức tương tự nhận quá nhiều giá trị, và Lagrange ngờ rằng không có công thức nào.
 
