@@ -481,6 +481,9 @@ symbols:
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
     volume: A1
+    local:
+      - meaning: the resolvent cubic of a quartic
+        scope: A5/10-computing-galois-groups
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1592,6 +1595,9 @@ symbols:
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
     volume: D1
+    local:
+      - meaning: the discriminant Delta(f) of a polynomial f
+        scope: A5/10-computing-galois-groups
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -2049,6 +2055,9 @@ symbols:
     meaning: the Laplacian of a function, the trace of its Hessian matrix
     concept: laplacian
     volume: N2
+    local:
+      - meaning: the discriminant of a polynomial f, when f is clear
+        scope: A5/10-computing-galois-groups
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3952,6 +3961,15 @@ symbols:
   - latex: 'L^{H}'
     meaning: the fixed field of a group H of automorphisms of a field L
     concept: fixed-field
+    volume: A5
+  # A5 Galois Theory, Chapter 10
+  - latex: '\delta'
+    meaning: the product of the differences alpha_i - alpha_j with i < j of the roots of a polynomial, whose square is the discriminant up to a factor
+    concept: polynomial-discriminant
+    volume: A5
+  - latex: '\tau F'
+    meaning: the polynomial F with its variables permuted by a permutation tau
+    concept: resolvent-polynomial
     volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'

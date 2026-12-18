@@ -1,0 +1,141 @@
+"""A5, Chapter 10, fig:cgal-s4-lattices. The eleven conjugacy classes of subgroups of S_4 and the matching fields of
+x^4 - x - 1, whose group is S_4.
+
+One representative per class, on the roots alpha_1, ..., alpha_4: <(34)>, <(12)(34)>, <(234)>, V' = <(12), (34)>,
+V_4, C_4 = <(1324)>, S_3 = the stabilizer of alpha_1, D_4 = <(1324), (12)>, A_4. The fields are the fixed fields:
+<(34)> fixes Q(alpha_1, alpha_2); <(234)> fixes alpha_1 and sqrt(Delta), Delta = -283; V' fixes alpha_1 + alpha_2;
+V_4 fixes the three roots theta_i of the resolvent cubic; D_4 fixes theta_1 = alpha_1 alpha_2 + alpha_3 alpha_4.
+Heights are proportional to log(order), so the height of an edge is the log of its index. An edge joins two
+classes when some member of the lower one is a maximal subgroup of the upper representative. The transitive
+subgroups and their fields are in the accent colour. The program generates the groups, checks the edges, the
+orders and the transitivity, and checks numerically that Delta = -283 and that alpha_1 + alpha_2 and theta_1 have
+6 and 3 distinct conjugates.
+"""
+
+import itertools
+import math
+
+import numpy as np
+
+from mhb.figlib import figure
+
+S4 = list(itertools.permutations(range(4)))
+
+
+def mul(p, q):  # p after q
+    return tuple(p[q[i]] for i in range(4))
+
+
+def inv(p):
+    r = [0] * 4
+    for i, j in enumerate(p):
+        r[j] = i
+    return tuple(r)
+
+
+def cyc(*cs):
+    p = list(range(4))
+    for c in cs:
+        for a, b in zip(c, c[1:] + c[:1]):
+            p[a - 1] = b - 1
+    return tuple(p)
+
+
+def gen(*gs):
+    H = {tuple(range(4))}
+    while True:
+        new = H | {mul(a, b) for a in H for b in gs}
+        if new == H:
+            return frozenset(H)
+        H = new
+
+
+G = {"1": gen(), "C2t": gen(cyc((3, 4))), "C2d": gen(cyc((1, 2), (3, 4))), "C3": gen(cyc((2, 3, 4))),
+     "V'": gen(cyc((1, 2)), cyc((3, 4))), "V4": gen(cyc((1, 2), (3, 4)), cyc((1, 3), (2, 4))),
+     "C4": gen(cyc((1, 3, 2, 4))), "S3": gen(cyc((2, 3)), cyc((2, 3, 4))), "D4": gen(cyc((1, 3, 2, 4)), cyc((1, 2))),
+     "A4": gen(cyc((1, 2, 3)), cyc((1, 2), (3, 4))), "S4": frozenset(S4)}
+ORDER = {"1": 1, "C2t": 2, "C2d": 2, "C3": 3, "V'": 4, "V4": 4, "C4": 4, "S3": 6, "D4": 8, "A4": 12, "S4": 24}
+assert all(len(G[k]) == n for k, n in ORDER.items())
+
+
+def conj(H, g):
+    return frozenset(mul(mul(g, h), inv(g)) for h in H)
+
+
+# the classes are pairwise non-conjugate and there are 30 subgroups in all
+classes = {k: {conj(H, g) for g in S4} for k, H in G.items()}
+assert sum(len(v) for v in classes.values()) == 30
+assert len({frozenset(v) for v in classes.values()}) == 11
+
+
+def below(a, b):  # some conjugate of G[a] lies in G[b]
+    return any(K <= G[b] for K in classes[a]) and a != b
+
+
+EDGES = {(a, b) for a in G for b in G if below(a, b)
+         and not any(below(a, m) and below(m, b) for m in G)}
+assert EDGES == {("1", "C2t"), ("1", "C2d"), ("1", "C3"), ("C2t", "V'"), ("C2t", "S3"), ("C2d", "V'"), ("C2d", "V4"),
+                 ("C2d", "C4"), ("C3", "S3"), ("C3", "A4"), ("V'", "D4"), ("V4", "D4"), ("V4", "A4"), ("C4", "D4"),
+                 ("S3", "S4"), ("D4", "S4"), ("A4", "S4")}
+# the drawn edges join the chosen representatives themselves
+assert all(G[a] <= G[b] for a, b in EDGES)
+TRANS = {k for k, H in G.items() if {h[0] for h in H} == {0, 1, 2, 3}}
+assert TRANS == {"V4", "C4", "D4", "A4", "S4"}
+
+r = np.roots([1, 0, 0, -1, -1])
+d = np.prod([(r[i] - r[j]) ** 2 for i in range(4) for j in range(i + 1, 4)])
+assert abs(d - (-283)) < 1e-8
+sums = {complex(round((r[i] + r[j]).real, 6), round((r[i] + r[j]).imag, 6)) for i, j in itertools.combinations(range(4), 2)}
+assert len(sums) == 6
+th = [r[0] * r[1] + r[2] * r[3], r[0] * r[2] + r[1] * r[3], r[0] * r[3] + r[1] * r[2]]
+assert min(abs(th[i] - th[j]) for i, j in ((0, 1), (0, 2), (1, 2))) > 0.1
+assert abs(np.prod([t ** 3 + 4 * t - 1 for t in th])) < 1e-8  # theta_i are the roots of R = x^3 + 4x - 1
+
+GROUPS = {"1": r"\{1\}", "C2t": r"\langle(34)\rangle", "C2d": r"\langle(12)(34)\rangle", "C3": r"\langle(234)\rangle",
+          "V'": r"V'", "V4": r"V_4", "C4": r"C_4", "S3": r"S_3", "D4": r"D_4", "A4": r"A_4", "S4": r"S_4"}
+FIELDS = {"1": r"L", "C2t": r"\mathbb{Q}(\alpha_1,\alpha_2)", "C2d": r"L^{\langle(12)(34)\rangle}",
+          "C3": r"\mathbb{Q}(\alpha_1,\sqrt{-283})", "V'": r"\mathbb{Q}(\alpha_1+\alpha_2)",
+          "V4": r"\mathbb{Q}(\theta_1,\theta_2)", "C4": r"L^{C_4}", "S3": r"\mathbb{Q}(\alpha_1)",
+          "D4": r"\mathbb{Q}(\theta_1)", "A4": r"\mathbb{Q}(\sqrt{-283})", "S4": r"\mathbb{Q}"}
+X = {"1": 0, "C2t": -0.5, "C2d": 0.45, "C3": -1.15, "V'": -0.3, "V4": 0.45, "C4": 1.1, "S3": -0.95, "D4": 0.55,
+     "A4": -0.25, "S4": 0}
+HY = 4.2
+
+
+def y(k):
+    return HY * (1 - math.log(ORDER[k]) / math.log(24))
+
+
+ALT = ("Two lattices side by side, drawn with heights proportional to the logarithm of the order. Left, the eleven "
+       "classes of subgroups of S_4: the trivial group at the top; the subgroups generated by (34), by (12)(34) and "
+       "by (234); the non-normal Klein group V prime generated by (12) and (34), the normal Klein group V_4 and the "
+       "cyclic group C_4 generated by (1324); S_3, the stabilizer of alpha_1; D_4; A_4; and S_4 at the bottom. "
+       "Right, the matching fields of x to the 4 minus x minus 1: L; Q of alpha_1 and alpha_2; the fixed field of "
+       "(12)(34); Q of alpha_1 and the square root of minus 283; Q of alpha_1 plus alpha_2; Q of theta_1 and "
+       "theta_2, the splitting field of the resolvent cubic; the fixed field of C_4; Q of alpha_1; Q of theta_1; Q "
+       "of the square root of minus 283; and Q. The transitive subgroups V_4, C_4, D_4, A_4 and S_4 and their "
+       "fields are in the accent colour.")
+
+XL, XR, PAD = -1.45, 1.45, 0.13
+
+
+def draw(c, x0, names):
+    for a, b in EDGES:
+        pa, pb = (x0 + X[a], y(a)), (x0 + X[b], y(b))
+        v = np.subtract(pb, pa)
+        u = v / np.hypot(*v)
+        c.segment(np.add(pa, PAD * u), np.subtract(pb, PAD * u), color="muted", width=0.45)
+    for k in G:
+        c.label((x0 + X[k], y(k)), names[k], pos="center", size="scriptsize",
+                color="accent" if k in TRANS else "ink", halo=True)
+
+
+@figure("a5-cgal-s4-lattices", size=(5.3, 3.4), alt=ALT)
+def lattices(c):
+    draw(c, XL, GROUPS)
+    draw(c, XR, FIELDS)
+    for k in ("1", "C2t", "C3", "V'", "S3", "D4", "A4", "S4"):
+        c.label((XL - 1.45, y(k)), str(ORDER[k]), pos="center", size="tiny", color="muted")
+        c.label((XR + 1.5, y(k)), str(24 // ORDER[k]), pos="center", size="tiny", color="muted")
+    c.text((XL - 1.45, HY + 0.4), "order", size="tiny", color="muted")
+    c.text((XR + 1.5, HY + 0.4), "degree", size="tiny", color="muted")
