@@ -1,0 +1,55 @@
+---
+title: Restarts and short recurrences
+---
+
+Step $k$ of GMRES needs all $k$ basis vectors, and $k$ steps cost about $2 n k^2$ operations. For a large matrix and a slow convergence this is too much, so in practice one restarts.
+
+::: definition def:gmr-restarted (Restarted GMRES)
+**Restarted GMRES**, or GMRES($m$), runs $m$ steps of GMRES from $x_0$, replaces $x_0$ by $x_m$, and repeats. Each $m$ steps form a cycle.
+:::
+
+The storage is $m + 1$ vectors, and a cycle costs about $2 n m^2$ operations besides the $m$ products. The residual still does not increase, since each cycle starts from the last iterate. But each cycle forgets the Krylov space of the one before, and the method can stall.
+
+::: proposition prop:gmr-stagnation (Stagnation on the cyclic shift)
+Let $S$ be the cyclic shift of order $n$, with $S e_j = e_{j + 1}$ for $j < n$ and $S e_n = e_1$, and let $b = e_1$, $x_0 = 0$. Then GMRES has $r_k = e_1$ for $k < n$ and $r_n = 0$. GMRES($m$) with $m < n$ never changes $x_0$.
+:::
+
+::: proof
+$\mathcal{K}_k(S, e_1)$ is spanned by $e_1, \dots, e_k$, so $S \mathcal{K}_k$ is spanned by $e_2, \dots, e_{k + 1}$. For $k < n$ this space is orthogonal to $b = e_1$. So the best $S x$ is 0, $x_k = 0$ and $r_k = e_1$. At $k = n$, $S \mathcal{K}_n = \mathbb{R}^n$ and $r_n = 0$. A cycle of GMRES($m$) ends with $x_m = 0$, so the next cycle starts from the same point.
+:::
+
+All eigenvalues of $S$ are $n$th roots of unity. They surround 0 on the unit circle, so every $p \in \mathcal{P}_k^0$ with $k < n$ has $\max \lvert p(\lambda_i) \rvert \ge 1$. Here the eigenvalue bound is sharp, and $S$ is even normal.
+
+::: figure fig:gmr-restart {fig=c3-gmr-restart width=0.85}
+GMRES($m$) for $m = 5, 10, 20$ and full GMRES on the convection-diffusion matrix of the $30 \times 30$ grid with $w = 5$, against the number of products with $A$. The labels sit where each curve reaches $10^{-6}$.
+:::
+
+@fig:gmr-restart shows a typical case. The matrix is $h^2$ times the centered difference matrix of $-\Delta u + w (u_x + u_y)$ on the $30 \times 30$ grid, $n = 900$. To reduce the residual by $10^{-6}$, full GMRES needs 77 products, GMRES(20) needs 127, GMRES(10) needs 189 and GMRES(5) needs 244. Full GMRES stores 78 vectors and GMRES(5) stores 6. The best $m$ trades storage and orthogonalization against products, and it depends on the problem; a smaller $m$ is sometimes even faster.
+
+## The full orthogonalization method
+
+A second way to choose $x_k \in x_0 + \mathcal{K}_k$ is the Galerkin condition $r_k \perp \mathcal{K}_k$.
+
+::: definition def:gmr-fom (Full orthogonalization method)
+The **full orthogonalization method**, FOM, takes $x_k = x_0 + V_k y_k$ with $H_k y_k = \beta e_1$, when $H_k$ is nonsingular.
+:::
+
+Then $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ by @eq:gmr-residual. FOM is the Arnoldi analogue of conjugate gradients, and for symmetric positive definite $A$ it is conjugate gradients. Its residual norm is $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$, and it is linked to GMRES by the cosines of @prop:gmr-givens-residual [@saad2003]:
+$$ \lVert r_k^{\mathrm{F}} \rVert = \frac{\lVert r_k^{\mathrm{G}} \rVert}{\lvert c_k \rvert} , \qquad \lvert c_k \rvert = \Bigl( 1 - \frac{\lVert r_k^{\mathrm{G}} \rVert^2}{\lVert r_{k - 1}^{\mathrm{G}} \rVert^2} \Bigr)^{1/2} . $$ {#eq:gmr-fom}
+When GMRES stagnates, $c_k = 0$, $H_k$ is singular and FOM has no iterate. When GMRES makes good progress, the two are close. The Go test `TestFOM` checks @eq:gmr-fom.
+
+## Short recurrences
+
+Conjugate gradients uses three terms and stores a few vectors, yet it is optimal. Is there such a method for every matrix? Faber and Manteuffel answered no [@faber1984]. Let $d(A)$ be the degree of the minimal polynomial of $A$, and let $A^{\dagger}$ be the adjoint of $A$ in an inner product $\langle \cdot , \cdot \rangle$ on $\mathbb{C}^n$.
+
+::: theorem thm:gmr-faber-manteuffel (Faber and Manteuffel)
+Let $s \ge 0$. For every $r_0$, the iterates that minimize the error in the norm of $\langle \cdot , \cdot \rangle$ over $x_0 + \mathcal{K}_k(A, r_0)$ satisfy a recurrence with $s + 2$ terms if and only if $d(A) \le s + 2$ or $A^{\dagger} = q(A)$ for a polynomial $q$ of degree at most $s$.
+:::
+
+For $s = 1$ the second condition says $A^{\dagger} = \alpha A + \gamma I$. In the Euclidean inner product this means that $A$ is normal with its eigenvalues on a line, such as a shifted multiple of a Hermitian matrix. For a general nonsymmetric matrix one must choose: optimal with long recurrences, as GMRES, or short recurrences without a minimum, as the methods of @sec:gmr-bicg [@liesen2013].
+
+::: check chk:gmr-restart
+1. Why does GMRES($m$) never move on the cyclic shift when $m < n$?
+2. What happens to FOM when GMRES stagnates?
+3. What does the Faber-Manteuffel theorem say for a nonnormal matrix?
+:::
