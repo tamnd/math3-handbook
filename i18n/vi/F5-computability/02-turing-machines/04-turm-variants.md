@@ -85,6 +85,6 @@ Một máy với nhiều đầu đọc trên một băng được mô phỏng th
 
 ::: check chk:turm-variants
 1. Trong phần 2 của @thm:turm-one-way, ô nào của $M'$ và rãnh nào chứa ô $-3$ của $M$? Một bước sang trái của $M$ từ ô $-3$ đưa đầu đọc của $M'$ tới đâu?
-2. Một máy có $5$ ký hiệu. @prop:turm-two-symbols dùng $\ell$ nào, và một bước của $M$ có thể tốn bao nhiêu bước của $M_2$?
+2. Một máy có $5$ ký hiệu. @prop:turm-two-symbols dùng $\ell$ nào, và có thể cần bao nhiêu bước của $M_2$ cho một bước của $M$?
 3. Tính cận @eq:turm-square-bound với $k = 2$, $n = 8$ và $t = 28$, lần chạy của Pal2 trên $0^8$, và so sánh nó với $651$ bước mà gói đếm được.
 :::
