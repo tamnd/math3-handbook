@@ -1,7 +1,7 @@
 ---
 title: Biến cố đuôi và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "f7298354"
+source_hash: "86af4752"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Với một dãy độc lập, $\limsup_n X_n$ và $\limsup_n \frac1n (X_1 + \cd
 Một chuỗi lũy thừa $\sum_n a_n z^n$ có bán kính hội tụ $R = 1 / \limsup_n |a_n|^{1/n}$, theo công thức Cauchy-Hadamard ([[radius-of-convergence]]). Với các hệ số ngẫu nhiên $X_n$, bán kính là một biến đuôi của dãy, như trong mục 1 của danh sách trên. Vì vậy nếu các $X_n$ độc lập thì mọi mẫu đều cho cùng một bán kính. Một mô phỏng và một phép tính cho thấy đó là bán kính nào.
 
 ::: example ex:indep-radius (Các hệ số chuẩn)
-Cho $X_1, X_2, \ldots$ là các biến chuẩn tắc độc lập. Chương trình ước lượng bán kính bằng $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, giá trị lớn nhất trên nửa sau của các số hạng. Với $N = 10^4$ và hai mươi hạt giống từ $101$ đến $120$, các ước lượng nằm giữa $0.9997$ và $0.9998$. Hình vẽ $R_N$ theo $N$ cho hai mươi mẫu.
+Cho $X_1, X_2, \ldots$ là các biến chuẩn tắc độc lập. Chương trình ước lượng bán kính bằng $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, giá trị lớn nhất trên nửa sau của các số hạng. Với $N = 10^4$ và hai mươi hạt giống từ $101$ đến $120$, các ước lượng nằm giữa $0.9997$ và $0.9998$. Hình vẽ $R_N$ theo $\log_{10} N$ cho hai mươi mẫu.
 :::
 
 ```go file=examples/P3/zeroone/zeroone.go region=radius

@@ -5,7 +5,7 @@ title: Independence, product measures and Kolmogorov's 0-1 law
 Toss a fair coin $n$ times and let $L_n$ be the longest run of heads. In the first $64$ tosses of the sequence that the figure program draws with seed $6$ the longest run has $5$ heads, and in the first $2^{14} = 16384$ tosses it has $13$. @fig:indep-opening draws all the runs of this sequence against $\log_2 n$. The longest run follows the line $\log_2 n$ closely, and no run comes near the line $2 \log_2 n$. Each new seed gives another sequence and the same picture.
 
 ::: figure fig:indep-opening {fig=p3-indep-opening width=1.0 panels=2}
-The runs of heads in fair tosses with seed $6$. (a) The first $64$ tosses, a head filled, with the longest run framed. (b) The $2^{14}$ tosses against $\log_2 n$: each run of heads that ends at toss $n$ is a dot at the height of its length, and the staircase is the longest run $L_n$. The solid line is $\log_2 n$ and the dashed line is $2 \log_2 n$.
+The runs of heads in fair tosses with seed $6$. (a) The first $64$ tosses, where a filled cell is a head, with the longest run framed. (b) The $2^{14}$ tosses against $\log_2 n$: each run of heads that ends at toss $n$ is a dot at the height of its length, and the staircase is the longest run $L_n$. The solid line is $\log_2 n$ and the dashed line is $2 \log_2 n$.
 :::
 
 So the ratio $L_n / \log_2 n$ seems to tend to $1$ for each sequence. This is a statement with the probability $1$, and the chapter proves it (@prop:indep-longest-run). The proof uses the two lemmas of Borel and Cantelli of P1. The second lemma needs independence, and the events "a long run starts here" overlap, so the chapter first makes independence precise for σ-algebras and proves a second lemma with less independence.

@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập, độ đo tích và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/index.md
-source_hash: "1827a994"
+source_hash: "08492aaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Tung một đồng xu cân đối $n$ lần và gọi $L_n$ là chuỗi mặt ngửa liên tiếp dài nhất. Trong $64$ lần tung đầu tiên của dãy mà chương trình vẽ hình tạo ra với hạt giống $6$, chuỗi dài nhất có $5$ mặt ngửa, và trong $2^{14} = 16384$ lần tung đầu tiên nó có $13$ mặt ngửa. @fig:indep-opening vẽ mọi chuỗi liên tiếp của dãy này theo $\log_2 n$. Chuỗi dài nhất bám sát đường $\log_2 n$, và không chuỗi nào đến gần đường $2 \log_2 n$. Mỗi hạt giống mới cho một dãy khác nhưng cùng một bức tranh.
 
 ::: figure fig:indep-opening {fig=p3-indep-opening width=1.0 panels=2}
-Các chuỗi mặt ngửa liên tiếp trong các lần tung cân đối với hạt giống $6$. (a) $64$ lần tung đầu tiên, mặt ngửa được tô kín, chuỗi dài nhất được đóng khung. (b) $2^{14}$ lần tung theo $\log_2 n$: mỗi chuỗi mặt ngửa kết thúc ở lần tung thứ $n$ là một chấm ở độ cao bằng độ dài của nó, và đường bậc thang là chuỗi dài nhất $L_n$. Đường liền là $\log_2 n$ và đường nét đứt là $2 \log_2 n$.
+Các chuỗi mặt ngửa liên tiếp trong các lần tung cân đối với hạt giống $6$. (a) $64$ lần tung đầu tiên, trong đó một ô tô kín là một mặt ngửa, chuỗi dài nhất được đóng khung. (b) $2^{14}$ lần tung theo $\log_2 n$: mỗi chuỗi mặt ngửa kết thúc ở lần tung thứ $n$ là một chấm ở độ cao bằng độ dài của nó, và đường bậc thang là chuỗi dài nhất $L_n$. Đường liền là $\log_2 n$ và đường nét đứt là $2 \log_2 n$.
 :::
 
 Vậy tỉ số $L_n / \log_2 n$ dường như tiến tới $1$ với mỗi dãy. Đây là một khẳng định với xác suất $1$, và chương này chứng minh nó (@prop:indep-longest-run). Chứng minh dùng hai bổ đề Borel và Cantelli của P1. Bổ đề thứ hai cần tính độc lập, mà các biến cố “một chuỗi dài bắt đầu ở đây” chồng lên nhau, nên trước hết chương này làm chính xác khái niệm độc lập cho các σ-đại số và chứng minh một bổ đề thứ hai chỉ cần ít độc lập hơn.
