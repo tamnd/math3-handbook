@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.55pt" height="182.4pt" viewBox="0 0 342.55 182.4">
 <!-- figure f5-turm-opening from figs/F5/f5-turm-opening.py, function opening; fig:turm-opening -->
-<metadata id="m3-figure">{"name": "f5-turm-opening", "source": "figs/F5/f5-turm-opening.py", "function": "opening", "labels": ["fig:turm-opening"], "sha256": "b331c9e0fba932490ae80e285486ee9907038285b31ad7649bb867513de2910b", "alt": "A grid of 11 rows and 6 columns. Row 0 shows the tape _1011_ with the head on the first 1, state right. In rows 1 to 4 the head moves right one cell a row until it reaches the blank after the input; in rows 5 to 7 it moves left, turning 1, 1 into 0, 0 and then the 0 into 1 (state carry); in rows 8 and 9 it walks back left (state back) to the blank before the word, and row 10 shows 1100 with the head on the first 1 in the state h."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-opening", "source": "figs/F5/f5-turm-opening.py", "function": "opening", "labels": ["fig:turm-opening"], "sha256": "364f124f6cef6091db568ad839c7635063d55677638cd19f689fa316796c0e71", "alt": "A grid of 11 rows and 6 columns. Row 0 shows the tape _1011_ with the head on the first 1, state right. In rows 1 to 4 the head moves right one cell a row until it reaches the blank after the input; in rows 5 to 7 it moves left, turning 1, 1 into 0, 0 and then the 0 into 1 (state carry); in rows 8 and 9 it walks back left (state back) to the blank before the word, and row 10 shows 1100 with the head on the first 1 in the state h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
