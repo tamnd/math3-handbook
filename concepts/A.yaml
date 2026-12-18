@@ -4124,3 +4124,25 @@
   home: A5/08-radicals/05-kumm-criterion
   prerequisites: [solvable-by-radicals, solvable-group, galois-group]
   mathlib: isSolvable_gal_of_irreducible
+- id: hermite-normal-form
+  term:
+    en: Hermite normal form
+    vi: dạng chuẩn Hermite
+  home: A6/04-pid-modules-at-work/03-pidm-hermite
+  prerequisites: [smith-normal-form]
+- id: critical-group
+  term:
+    en: critical group
+    vi: nhóm tới hạn
+  forms:
+    en: [sandpile group]
+  home: A6/04-pid-modules-at-work/04-pidm-critical
+  prerequisites: [graph-laplacian, smith-normal-form]
+- id: chip-firing
+  term:
+    en: chip firing
+    vi: bắn chip
+  forms:
+    en: [fire]
+  home: A6/04-pid-modules-at-work/04-pidm-critical
+  prerequisites: [graph-laplacian]
