@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.85pt" height="141.6pt" viewBox="0 0 351.85 141.6">
 <!-- figure n6-riem-milestone from figs/N6/n6-riem-milestone.py, function milestone; fig:riem-milestone -->
-<metadata id="m3-figure">{"name": "n6-riem-milestone", "source": "figs/N6/n6-riem-milestone.py", "function": "milestone", "labels": ["fig:riem-milestone"], "sha256": "9899412a90b972b09ebc7f86447fd79cffceee6455616cd3fbcfe92256c67863", "alt": "Two panels. Left: the graph of a function that is 1 on [0, 1] and 0 elsewhere, with three short windows drawn below the axis around -1/4, 0 and 1/2. Right: three curves of the window average against the half width h, for h up to 0.9. As h goes to 0 the curves tend to 0, 1/2 and 1, marked by open dots on the vertical axis."}</metadata>
+<metadata id="m3-figure">{"name": "n6-riem-milestone", "source": "figs/N6/n6-riem-milestone.py", "function": "milestone", "labels": ["fig:riem-milestone"], "sha256": "39f165e43dfbe9b45b593cfe6c0600c0240c41169df0357db08d4c6e8ae79918", "alt": "Two panels. Left: the graph of a function that is 1 on [0, 1] and 0 elsewhere, with three short windows drawn below the axis around -1/4, 0 and 1/2. Right: three curves of the window average against the half width h, for h up to 0.9. As h goes to 0 the curves tend to 0, 1/2 and 1, marked by open dots on the vertical axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -259,42 +259,42 @@
 <use xlink:href="#glyph-1-0" x="194.328" y="23.389"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-3" x="221.698" y="99.022"/>
+<use xlink:href="#glyph-1-3" x="207.564" y="99.022"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-4" x="228.199" y="99.022"/>
+<use xlink:href="#glyph-1-4" x="214.065" y="99.022"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-1" x="235.558" y="99.022"/>
+<use xlink:href="#glyph-1-1" x="221.425" y="99.022"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-0" x="241.905" y="95.207"/>
+<use xlink:href="#glyph-2-0" x="227.772" y="95.207"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#0d9488" stroke-miterlimit="10" d="M -60.06 71.83 L -57.28 71.83 " transform="matrix(0.997, 0, 0, -0.997, 301.795, 168.584)"/>
+<path fill="none" stroke-width="0.518" stroke="#0d9488" stroke-miterlimit="10" d="M -60.06 71.83 L -57.28 71.83 " transform="matrix(0.997, 0, 0, -0.997, 287.661, 168.584)"/>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-1" x="241.905" y="102.837"/>
+<use xlink:href="#glyph-2-1" x="227.772" y="102.837"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-3" x="221.698" y="60.228"/>
+<use xlink:href="#glyph-1-3" x="207.564" y="60.228"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="228.199" y="60.228"/>
+<use xlink:href="#glyph-1-4" x="214.065" y="60.228"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="235.558" y="60.228"/>
+<use xlink:href="#glyph-1-2" x="221.425" y="60.228"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-3" x="221.698" y="13.91"/>
+<use xlink:href="#glyph-1-3" x="207.564" y="13.91"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-4" x="228.199" y="13.91"/>
+<use xlink:href="#glyph-1-4" x="214.065" y="13.91"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-0" x="236.755" y="10.095"/>
+<use xlink:href="#glyph-2-0" x="222.622" y="10.095"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1d4ed8" stroke-miterlimit="10" d="M -65.22 71.83 L -62.44 71.83 " transform="matrix(0.997, 0, 0, -0.997, 301.795, 83.472)"/>
+<path fill="none" stroke-width="0.518" stroke="#1d4ed8" stroke-miterlimit="10" d="M -65.22 71.83 L -62.44 71.83 " transform="matrix(0.997, 0, 0, -0.997, 287.661, 83.472)"/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="236.755" y="17.725"/>
+<use xlink:href="#glyph-2-2" x="222.622" y="17.725"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="228.697" y="132.918"/>

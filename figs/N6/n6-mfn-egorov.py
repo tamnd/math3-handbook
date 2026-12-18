@@ -28,4 +28,4 @@ def egorov(p):
         p.function(lambda x, n=n: x ** n, 0, 1, n=200, color="accent", width=0.9)
         p.point((0.9, 0.9 ** n), color="ink", r=1.3)
     p.label((0.62, 0.62), "x", pos="above left", size="footnotesize")
-    p.label((0.97, 0.38), "x^{32}", pos="left", size="footnotesize")
+    p.label((0.952, 0.16), "x^{32}", pos="right", size="footnotesize")

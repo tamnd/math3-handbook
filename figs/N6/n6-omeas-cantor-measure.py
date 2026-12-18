@@ -53,7 +53,7 @@ def cantor_measure(a, b):
            xticklabels=[r"\tfrac13", r"\tfrac23", "1"], yticklabels=[r"\tfrac12", "1"], over=0.1)
     xs = [j / 2000 for j in range(2001)]
     a.curve([(x, c(x)) for x in xs], color="accent", width=1.0)
-    b.axes(0, 1.05, 0, 5.6, xlabel="x", ylabel="", xticks=[1 / 3, 2 / 3, 1], yticks=[1, float(HEIGHT)],
+    b.axes(0, 1.05, 0, 6.1, xlabel="x", ylabel="", xticks=[1 / 3, 2 / 3, 1], yticks=[1, float(HEIGHT)],
            xticklabels=[r"\tfrac13", r"\tfrac23", "1"], yticklabels=["1", r"\tfrac{81}{16}"], over=0.1)
     for lo, hi in STAGE:
         b.region([(float(lo), 0), (float(hi), 0), (float(hi), float(HEIGHT)), (float(lo), float(HEIGHT))],

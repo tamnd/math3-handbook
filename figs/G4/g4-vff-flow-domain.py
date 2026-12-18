@@ -13,6 +13,7 @@ of the domain where both sides are defined, and that each flow is the integral c
 import numpy as np
 
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import BACK, tint
 
 
 def th1(t, x):
@@ -42,8 +43,10 @@ ALT = ("Two panels with t across and x upward. On the left, a slanted band betwe
 @figure("g4-vff-flow-domain", size=(FULL, 2.3), panels=2, share=False, alt=ALT)
 def flow_domain(a, b):
     a.view(-1.4, 1.4, -0.25, 1.3)
-    a.region([(0, 0), (1, 0), (0, 1), (-1, 1)], color="series3", k=0.75)
-    a.axes(-1.2, 1.2, 0, 1.05, xlabel="t", ylabel="x", xticks=[-1, 1], yticks=[1])
+    # the tint goes on the back layer before the axes, so that the axes stay visible over it
+    a.path([(0, 0), (1, 0), (0, 1), (-1, 1)], color=None, closed=True, fill=tint("series3", 0.75), layer=BACK)
+    a.axes(-1.2, 1.2, 0, 1.05, xlabel="t", ylabel="x", xticks=[-1, 1], yticks=[1], yticklabels=[""])
+    a.label((0, 1), "1", pos="above right", size="footnotesize", gap=2.6)
     a.segment((0, 0), (1, 0), color="series3", width=0.8)
     a.segment((-1, 1), (0, 1), color="series3", width=0.8)
     a.segment((0, 0), (-1, 1), color="series3", width=0.8, dash="dashed")
@@ -55,8 +58,9 @@ def flow_domain(a, b):
     ts = np.linspace(1 / 3.0, 3.0, 120)
     upper = [(t, 1 / t) for t in ts]
     lower = [(-t, -1 / t) for t in ts]
-    b.region([(-3, 3)] + upper + [(3, -3)] + lower, color="series3", k=0.75)
-    b.axes(-3, 3, -3, 3, xlabel="t", ylabel="x", xticks=[-2, 2], yticks=[-2, 2])
+    b.path([(-3, 3)] + upper + [(3, -3)] + lower, color=None, closed=True, fill=tint("series3", 0.75), layer=BACK)
+    b.axes(-3, 3, -3, 3, xlabel="t", ylabel="x", xticks=[-2, 2], yticks=[-2, 2], yticklabels=["", "2"])
+    b.label((0, -2), "-2", pos="right", size="footnotesize", gap=2.6)
     b.path(upper, color="series3", width=0.8, dash="dashed")
     b.path(lower, color="series3", width=0.8, dash="dashed")
     b.segment((-3, 0.8), (1 / 0.8, 0.8), color="series1", width=1.4)

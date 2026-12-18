@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.17pt" height="196.67pt" viewBox="0 0 202.17 196.67">
 <!-- figure g4-tgt-coordinate-change from figs/G4/g4-tgt-coordinate-change.py, function coordinate_change; fig:tgt-coordinate-change -->
-<metadata id="m3-figure">{"name": "g4-tgt-coordinate-change", "source": "figs/G4/g4-tgt-coordinate-change.py", "function": "coordinate_change", "labels": ["fig:tgt-coordinate-change"], "sha256": "457731ea2a1df4902aee0df04a16ab434ab0107ebe33ee335b8f46fe71e882a5", "alt": "A shaded sphere with a point p in the upper front. Through p pass a meridian and a parallel, and two other circles that come from the stereographic chart. At p four arrows: d by d theta along the parallel, d by d phi along the meridian, and the two shorter arrows d by d u 1 and d by d u 2 along the other circles."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-coordinate-change", "source": "figs/G4/g4-tgt-coordinate-change.py", "function": "coordinate_change", "labels": ["fig:tgt-coordinate-change"], "sha256": "dba0ebca147b97cb7b9276b1a162cb1fad7d4695d6bb3a28919f5dda6f64fe27", "alt": "A shaded sphere with a point p in the upper front. Through p pass a meridian and a parallel, and two other circles that come from the stereographic chart. At p four arrows: d by d theta along the parallel, d by d phi along the meridian, and the two shorter arrows d by d u 1 and d by d u 2 along the other circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1632,8 +1632,9 @@
 <path fill="#1f2328" d="M 109.48 100 L 109.32 99.01 L 108.75 98.19 L 107.9 97.63 L 106.92 97.43 L 105.96 97.63 L 105.11 98.19 L 104.54 99.01 L 104.35 100 L 104.54 100.98 L 105.11 101.83 L 105.96 102.37 L 106.92 102.57 L 107.9 102.37 L 108.75 101.83 L 109.32 100.98 Z M 109.48 100 "/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 158.43 -98.65 L 127.6 -73.88 " transform="matrix(0.996, 0, 0, -0.996, -50.867, 1.755)"/>
 <path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.776, -0.624, -0.624, 0.776, 77.836, 76.636)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 102.48 106.32 L 96.41 106.32 C 95.87 106.32 95.42 106.77 95.42 107.32 L 95.42 114.82 C 95.42 115.36 95.87 115.81 96.41 115.81 L 102.48 115.81 C 103.03 115.81 103.47 115.36 103.47 114.82 L 103.47 107.32 C 103.47 106.77 103.03 106.32 102.48 106.32 Z M 102.48 106.32 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="104.38" y="108.272"/>
+<use xlink:href="#glyph-0-0" x="96.91" y="112.196"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-0" x="182.483" y="93.96"/>

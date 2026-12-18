@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.94pt" height="131.65pt" viewBox="0 0 377.94 131.65">
 <!-- figure g4-sie-opening from figs/G4/g4-sie-opening.py, function opening; fig:sie-opening -->
-<metadata id="m3-figure">{"name": "g4-sie-opening", "source": "figs/G4/g4-sie-opening.py", "function": "opening", "labels": ["fig:sie-opening"], "sha256": "ffe957ac36d4030e0000e14148980d4367f5a0527b35be26c623bc633654f777", "alt": "Three panels. On the left, a figure eight curve whose two ends run into its crossing point. In the middle, a unit square crossed by many parallel segments of one slope, the pieces of one line wound around a torus. On the right, six linked circles on a torus around a horizontal unit circle, with a vertical axis through the middle."}</metadata>
+<metadata id="m3-figure">{"name": "g4-sie-opening", "source": "figs/G4/g4-sie-opening.py", "function": "opening", "labels": ["fig:sie-opening"], "sha256": "288a8885352d1c2e1ceecb0164d27feaf5d894643c27a390d859c0a019649a3a", "alt": "Three panels. On the left, a figure eight curve whose two ends run into its crossing point. In the middle, a unit square crossed by many parallel segments of one slope, the pieces of one line wound around a torus. On the right, six linked circles on a torus around a horizontal unit circle, with a vertical axis through the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -203,12 +203,12 @@
 </g>
 <path fill="#1f2328" d="M 59.08 56.92 C 59.08 55.99 58.32 55.23 57.39 55.23 C 56.46 55.23 55.7 55.99 55.7 56.92 C 55.7 57.86 56.46 58.61 57.39 58.61 C 58.32 58.61 59.08 57.86 59.08 56.92 Z M 59.08 56.92 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="60.637" y="65.968"/>
+<use xlink:href="#glyph-0-0" x="65.048" y="58.888"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="65.168" y="65.968"/>
-<use xlink:href="#glyph-0-2" x="67.998" y="65.968"/>
-<use xlink:href="#glyph-0-3" x="71.694" y="65.968"/>
+<use xlink:href="#glyph-0-1" x="69.578" y="58.888"/>
+<use xlink:href="#glyph-0-2" x="72.408" y="58.888"/>
+<use xlink:href="#glyph-0-3" x="76.105" y="58.888"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="52.738" y="124.179"/>

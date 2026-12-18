@@ -55,7 +55,7 @@ def image(a, b):
         x = QX[i + 1]
         a.path([(x, 0), (x, x * x), (0, x * x)], color="muted", width=0.4, dash="dashed")
     a.caption = r"$y = x^2$"
-    b.axes(0, 1.05, 0, CAP, xlabel="y", ylabel="", xticks=[0.25, 1], yticks=[1, 2, 3], over=0.1)
+    b.axes(0, 1.05, 0, CAP, xlabel="y", ylabel="", xticks=[0.25, 1], yticks=[1, 2, 3], over=0.4)
     for i in range(4):
         b.region(strip(QY[i], QY[i + 1]), color=COLOURS[i], k=0.65, edge=COLOURS[i], width=0.4)
     b.function(density, 1 / (4 * CAP * CAP), 1, n=200, color="ink", width=1.2)

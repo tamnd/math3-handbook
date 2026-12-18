@@ -47,7 +47,7 @@ def coordinate_change(a):
         s.arrow(P, P + d, color=col, width=1.1)
     s.dot(P, r=0.03)
     s.draw()
-    a.label(P, "p", pos="below")
+    a.label(P, "p", pos=-118, gap=7, halo=True)
     a.label(P + D_TH, r"\partial/\partial\theta", pos="right", color="series1", size="footnotesize")
     a.label(P + D_PH, r"\partial/\partial\phi", pos="above", color="series1", size="footnotesize")
     a.label(P + D_U1, r"\partial/\partial u^1", pos="below left", color="series2", size="footnotesize")

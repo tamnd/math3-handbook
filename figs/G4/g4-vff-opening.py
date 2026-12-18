@@ -64,7 +64,7 @@ def opening(a, b, c):
     s = Scene(a)
     s.dot(np.array([0, 0, 1.01]), r=0.04)
     s.draw()
-    a.label((0, 0, -1.05), "S^2", pos="below")
+    a.label((0, 0, -1.05), "S^2", pos="below", gap=8, halo=True)
     s = Scene(b)
     s.surface(T, color="series3", edge="series3", width=0.04, k=(0.35, 0.88))
     for p, w in TP:

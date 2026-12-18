@@ -67,10 +67,10 @@ def smooth_in_charts(a, b, c, d):
             s.curve([M @ q for q in ln], color="series1", width=0.6, bias=0.06)
         s.dot(M @ p, r=0.035)
         s.draw()
-        ax.label(1.05 * (M @ sphere(LON + 0.4, LAT - 0.3)), name, pos="below right", color="series1")
+        ax.label(1.05 * (M @ sphere(LON + 0.4, LAT - 0.3)), name, pos="below right", color="series1", gap=6, halo=True)
         ax.label((0, 0, -1.05), "S^2", pos="below")
     a.label(sphere(LON - 0.42, LAT), "p", pos="left")
-    d.label(R @ sphere(LON - 0.42, LAT), "F(p)", pos="left")
+    d.label(R @ sphere(LON - 0.42, LAT), "F(p)", pos="left", gap=9, halo=True)
     for ax, M in ((b, np.eye(3)), (c, R)):
         for ln in lines():
             ax.path([stereo_north(M @ q) for q in ln], color="series1", width=0.6)

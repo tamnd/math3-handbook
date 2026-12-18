@@ -36,7 +36,7 @@ ALT = ("Two panels. Left: on the interval from 0 to 1, two decreasing curves tha
 
 @figure("n6-lsp-inclusions", size=(FULL * 0.95, 1.8), panels=2, share=False, aspect="auto", alt=ALT)
 def inclusions(left, right):
-    left.axes(0, 1.1, 0, YMAX, xlabel="x", ylabel="", xticks=[1], yticks=[1, 2, 4, 6], over=0.08)
+    left.axes(0, 1.1, 0, YMAX + 0.8, xlabel="x", ylabel="", xticks=[1], yticks=[1, 2, 4, 6], over=0.08)
     left.function(lambda x: x ** -0.5, 1 / YMAX ** 2, 1, n=300, color="series1", width=1.2)
     left.function(lambda x: 1 / x, 1 / YMAX, 1, n=300, color="series2", width=1.2, dash="dashed")
     left.label((0.45, 0.45 ** -0.5), "x^{-1/2}", pos="below left", size="footnotesize", color="series1")

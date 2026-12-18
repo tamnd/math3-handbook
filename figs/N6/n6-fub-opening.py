@@ -61,7 +61,7 @@ def opening(a, b):
             a.segment((x, lo), (x, hi), color="accent", width=2.0)
         a.helper((x, -1.15), (x, pieces(x)[0][0]))
         a.label((x, -1.15), "x" if x > 0 else "x'", pos="below", size="footnotesize")
-    a.label((0.4, -0.78), "E_x", pos="left", size="small")
+    a.label((0.4, -0.83), "E_x", pos="left", size="small")
     a.caption = r"$E$ and two sections"
     xs = [-1 + 2 * i / 400 for i in range(401)]
     b.axes(-1.05, 1.1, 0, 2.1, xlabel="x", ylabel="", xticks=[-1, -0.7, 0.4, 1],

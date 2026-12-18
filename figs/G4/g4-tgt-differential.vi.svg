@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.32pt" height="169.01pt" viewBox="0 0 354.32 169.01">
 <!-- figure g4-tgt-differential from figs/G4/g4-tgt-differential.py, function differential; fig:tgt-differential -->
-<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "308514070cdf9904e5223f150b1057552e038272bf78919e64671405cb4408d1", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "44f786688eafbdd65c4e848afbf47f76553e04b40123cca2e935e24aa53e6986", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -818,8 +818,9 @@
 <path fill="#1f2328" d="M 81.38 125.14 L 81.21 124.32 L 80.76 123.61 L 80.06 123.16 L 79.24 123 L 78.43 123.16 L 77.72 123.61 L 77.27 124.32 L 77.1 125.14 L 77.27 125.95 L 77.72 126.63 L 78.43 127.11 L 79.24 127.28 L 80.06 127.11 L 80.76 126.63 L 81.21 125.95 Z M 81.38 125.14 "/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 97.46 -123.85 L 121.71 -106.5 " transform="matrix(0.994, 0, 0, -0.994, -17.648, 2.01)"/>
 <path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.809, -0.578, -0.578, -0.809, 101.667, 109.104)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.27 128.12 L 83.22 128.12 C 82.67 128.12 82.23 128.57 82.23 129.11 L 82.23 136.61 C 82.23 137.15 82.67 137.59 83.22 137.59 L 89.27 137.59 C 89.82 137.59 90.27 137.15 90.27 136.61 L 90.27 129.11 C 90.27 128.57 89.82 128.12 89.27 128.12 Z M 89.27 128.12 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="70.944" y="132.719"/>
+<use xlink:href="#glyph-0-0" x="83.715" y="133.987"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="97.13" y="100.109"/>
@@ -861,6 +862,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-3" x="271.022" y="116.485"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 349.98 104.09 L 304.67 104.09 C 304.12 104.09 303.68 104.53 303.68 105.07 L 303.68 114.93 C 303.68 115.48 304.12 115.92 304.67 115.92 L 349.98 115.92 C 350.53 115.92 350.97 115.48 350.97 114.93 L 350.97 105.07 C 350.97 104.53 350.53 104.09 349.98 104.09 Z M 349.98 104.09 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-3-4" x="305.167" y="111.356"/>
 </g>
@@ -893,16 +895,16 @@
 <use xlink:href="#glyph-3-3" x="346.664" y="111.356"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="237.948" y="104.17"/>
+<use xlink:href="#glyph-3-0" x="225.036" y="91.718"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="241.807" y="105.834"/>
+<use xlink:href="#glyph-1-1" x="228.894" y="93.382"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-7" x="248.912" y="104.17"/>
+<use xlink:href="#glyph-3-7" x="236" y="91.718"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-5" x="253.445" y="104.17"/>
+<use xlink:href="#glyph-3-5" x="240.532" y="91.718"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="265.575" y="160.927"/>

@@ -67,6 +67,6 @@ def velocities(a):
     s.arrow(P, P + 0.6 * E1, color="series2", width=1.1)
     s.dot(P, r=0.03)
     s.draw()
-    a.label(P, r"\mathbf{p}", pos="below left")
-    a.label(P + 0.6 * V, r"\mathbf{v}", pos="above", color="series1")
+    a.label(P, r"\mathbf{p}", pos="below right", gap=5, halo=True)
+    a.label(P + 0.6 * V, r"\mathbf{v}", pos="left", gap=5, color="series1", halo=True)
     a.label((0, 0, -1.05), "S^2", pos="below")

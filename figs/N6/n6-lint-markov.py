@@ -27,6 +27,6 @@ def markov(p):
     p.region([(1, 0), (2, 0), (2, 1), (1, 1)], color="accent", k=0.5, edge="accent", width=0.6)
     p.segment((0, 1), (2.1, 1), color="muted", width=0.6, dash="dashed")
     p.function(f, 0, 2, n=200, color="ink", width=1.2)
-    p.label((0, 1), "t", pos="left", size="footnotesize")
+    p.label((2.1, 1), "t", pos="right", size="footnotesize")
     p.label((1.5, 0.5), r"t\, m\{f \ge t\}", pos="center", size="footnotesize")
     p.label((1.9, f(1.9)), "x^2", pos="left", size="footnotesize")

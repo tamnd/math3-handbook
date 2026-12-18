@@ -34,7 +34,11 @@ ALT = ("A graph with the time t across and x upward. Seven curves cross the vert
 @figure("g4-vff-escape", size=(FULL * 0.7, 2.4), alt=ALT)
 def escape(a):
     a.view(-3.2, 3.2, -YMAX - 0.2, YMAX + 0.4)
-    a.axes(-3, 3, -YMAX, YMAX, xlabel="t", ylabel="x", xticks=[-2, -1, 1, 2], yticks=[-2, 2])
+    a.axes(-3, 3, -YMAX, YMAX, xlabel="t", ylabel="x", xticks=[-2, -1, 1, 2], yticks=[-2, 2],
+           xticklabels=["-2", "-1", "", ""])
+    # the labels 1 and 2 go above the axis, where no curve passes
+    for t in (1, 2):
+        a.label((t, 0), str(t), pos="above right", size="footnotesize", gap=2.6)
     for x0 in X0:
         if x0 > 0:
             ts = np.linspace(-3, (1 - x0 / (YMAX + 0.3)) / x0, 300)

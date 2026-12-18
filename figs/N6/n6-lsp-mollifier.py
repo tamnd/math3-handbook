@@ -70,7 +70,7 @@ ALT = ("Two panels. Left: three bell-shaped curves centred at 0, of total widths
 
 @figure("n6-lsp-mollifier", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def mollifier(left, right):
-    left.axes(-0.6, 0.6, 0, 7, xlabel="x", ylabel="", xticks=[-0.5, 0.5], yticks=[2, 4, 6], over=0.05)
+    left.axes(-0.6, 0.6, 0, 7, xlabel="x", ylabel="", xticks=[-0.5, 0.5], yticks=[2, 4, 6], over=0.05, origin=(-0.6, 0))
     for i, e in enumerate(EPS):
         left.function(lambda x, e=e: phi_eps(x, e), -e, e, n=300, color=COLOURS[i], width=1.1, dash=DASH[i])
     left.label((0.5, 0.3), r"\varepsilon = \tfrac12", pos="above", size="scriptsize", color=COLOURS[0])

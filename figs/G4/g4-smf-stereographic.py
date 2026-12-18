@@ -57,7 +57,7 @@ def stereo(a, b):
     a.label(So, "S", pos="below")
     a.label(p3, "p", pos="above right")
     a.label(qN, r"\varphi_N(p)", pos="below right", color="series1")
-    a.label(qS, r"\varphi_S(p)", pos="below", color="series3")
+    a.label(qS, r"\varphi_S(p)", pos="left", color="series3", gap=5, halo=True)
     b.circle((0, 0), 1, color="series4", width=1.0)
     b.segment((-0.6, 0), (UN + 0.4, 0), color="ink", width=0.5)
     b.segment((0, 1), (UN, 0), color="series1", width=0.8)
