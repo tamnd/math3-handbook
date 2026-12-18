@@ -11,7 +11,7 @@ import numpy as np
 from mhb.figlib import WIDE, figure
 
 V = (1, 2, 6)
-X0, X1, Y1 = -0.3, 7.3, 11.0
+X0, X1, Y1 = 0.0, 6.6, 11.0
 SLOPES = (-1, -0.5, 0, 0.5, 1)
 
 
@@ -19,9 +19,9 @@ def f(x):
     return sum(abs(x - v) for v in V)
 
 
-assert f(2) == 5 and min(f(x) for x in np.linspace(X0, X1, 7601)) == 5
+assert f(2) == 5 and abs(min(f(x) for x in np.linspace(X0, X1, 6601)) - 5) < 1e-12
 assert [f(b) - f(a) for a, b in ((0, 1), (1, 2), (2, 3), (6, 7))] == [-3, -1, 1, 3]
-GRID = np.linspace(X0, X1, 7601)
+GRID = np.linspace(X0, X1, 6601)
 for s in SLOPES:
     assert all(f(x) >= 5 + s * (x - 2) - 1e-12 for x in GRID)
 
@@ -32,12 +32,18 @@ ALT = ("A broken line, the graph of the sum of the distances to 1, 2 and 6, with
 
 @figure("c4-cvxf-opening", size=(WIDE, 2.6), aspect="auto", alt=ALT)
 def opening(c):
-    c.view(X0, X1 + 0.4, -0.6, Y1 + 0.4)
+    c.view(X0 - 0.4, X1 + 0.6, -0.8, Y1 + 0.4)
     c.axes(X0, X1, 0, Y1, xlabel="x", ylabel="", xticks=[1, 2, 6], yticks=[5, 10], origin=(0, 0))
     pts = [(x, f(x)) for x in (X0, 1, 2, 6, X1)]
     c.region(pts + [(X1, Y1), (X0, Y1)], color="accent", k=0.88)
     for s in SLOPES:
-        c.line((2, 5), (3, 5 + s), color="ink" if s == 0 else "muted", width=0.8 if s == 0 else 0.5)
+        # each line from the y-axis to x = X1 + 0.4, cut where it leaves the strip 0 <= y <= Y1
+        xa, xb = X0, X1 + 0.4
+        if s < 0:
+            xb = min(xb, 2 + 5 / -s)
+        ends = [(x, 5 + s * (x - 2)) for x in (xa, xb)]
+        assert all(0 <= y <= Y1 for _, y in ends)
+        c.segment(*ends, color="ink" if s == 0 else "muted", width=0.8 if s == 0 else 0.5)
     c.curve(pts)
     for v in V:
         c.point((v, 0), color="ink", r=1.6)
