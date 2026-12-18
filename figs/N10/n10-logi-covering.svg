@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.52pt" height="175.32pt" viewBox="0 0 343.52 175.32">
 <!-- figure n10-logi-covering from figs/N10/n10-logi-covering.py, function covering; fig:logi-covering -->
-<metadata id="m3-figure">{"name": "n10-logi-covering", "source": "figs/N10/n10-logi-covering.py", "function": "covering", "labels": ["fig:logi-covering"], "sha256": "17396f7dd2018c2ac140ac88a2ac88bdf7ec2a26e6aec1e26785622b3ab06cc8", "alt": "Two panels. Left: the logistic hump at the period-three parameter with the dashed diagonal and the cobweb of the 3-cycle a, b, c, a closed loop of three steps; braces under the x axis mark I from a to b and J from b to c. Right: two nodes, I and J, with an arrow from I to J, an arrow from J back to I and a loop from J to itself."}</metadata>
+<metadata id="m3-figure">{"name": "n10-logi-covering", "source": "figs/N10/n10-logi-covering.py", "function": "covering", "labels": ["fig:logi-covering"], "sha256": "4e758e9a579113c159ff5c5972d21d98fff48cb2bf038f5781e012b87c15194e", "alt": "Two panels. Left: the logistic hump at the period-three parameter with the dashed diagonal and the cobweb of the 3-cycle a, b, c, a closed loop of three steps; braces under the x axis mark I from a to b and J from b to c. Right: two nodes, I and J, with an arrow from I to J, an arrow from J back to I and a loop from J to itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

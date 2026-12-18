@@ -10,7 +10,7 @@ The logistic equation @eq:ode-logistic of N1, $y' = r y (1 - y/K)$, describes a 
 $$ y_{n+1} = y_n + h r y_n \left( 1 - \frac{y_n}{K} \right) . $$
 Put $\mu = 1 + hr$ and $x_n = \dfrac{hr}{\mu K} \, y_n$. A short computation gives
 $$ x_{n+1} = \mu x_n (1 - x_n) . $$ {#eq:logi-euler}
-So the Euler scheme is the logistic map with $\mu = 1 + hr$, in a rescaled variable. The capacity $y = K$ becomes the fixed point $x = hr/\mu = 1 - 1/\mu$. When the step $h$ is small, $\mu$ is close to $1$ and the scheme follows the solutions. When $hr > 2$ it oscillates around the capacity, as the next section shows, although the equation it comes from never does. A population of insects that breed once a year is better described by the recursion than by the equation, and May proposed @eq:logi-euler as such a model [@may1976].
+So the Euler scheme is the logistic map with $\mu = 1 + hr$, in a rescaled variable. The capacity $y = K$ becomes the fixed point $x = hr/\mu = 1 - 1/\mu$. When the step $h$ is small, $\mu$ is close to $1$ and the scheme follows the solutions. When $hr > 2$ it settles into a lasting oscillation around the capacity, as the next section shows, although the equation it comes from never does. A population of insects that breed once a year is better described by the recursion than by the equation, and May proposed @eq:logi-euler as such a model [@may1976].
 
 ::: definition def:logi-logistic-map (The logistic map)
 For $0 < \mu \le 4$, the **logistic map** is $f_\mu \colon [0, 1] \to [0, 1]$, $f_\mu(x) = \mu x (1 - x)$. The maps $f_\mu$ form the *logistic family*.

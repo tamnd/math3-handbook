@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.37pt" height="169.85pt" viewBox="0 0 374.37 169.85">
 <!-- figure n10-logi-self-similar from figs/N10/n10-logi-self-similar.py, function self_similar; fig:logi-self-similar -->
-<metadata id="m3-figure">{"name": "n10-logi-self-similar", "source": "figs/N10/n10-logi-self-similar.py", "function": "self_similar", "labels": ["fig:logi-self-similar"], "sha256": "632e7babec7fb508e0b678973588d8d2bdbd0cf7920fe407712de624315c7a2f", "alt": "Two bifurcation diagrams side by side that look nearly the same: a branch that splits in two, each half splitting again, faster and faster, up to the right edge. Left: mu from 3 to the limit of the cascade. Right: mu from 3.448 to the same limit, magnified by delta across and by alpha up and turned upside down."}</metadata>
+<metadata id="m3-figure">{"name": "n10-logi-self-similar", "source": "figs/N10/n10-logi-self-similar.py", "function": "self_similar", "labels": ["fig:logi-self-similar"], "sha256": "91a5f0d8e1d1e60552120faac81ef538ccd68390c97009b94192005205465186", "alt": "Two bifurcation diagrams side by side that look nearly the same: a branch that splits in two, each half splitting again, faster and faster, up to the right edge. Left: mu from 3 to the limit of the cascade. Right: mu from 3.448 to the same limit, magnified by delta across and by alpha up and turned upside down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: Kneading sequences
 ---
 
-The superstable words of @sec:logi-feigenbaum, and the periods that appear as $\mu$ grows, depend on the order of points along the interval and on little else. This section records that order in words over three letters. The idea goes back to Metropolis, Stein and Stein [@metropolis1973], who found that the superstable cycles of many families appear in the same order. Milnor and Thurston built a theory on it [@milnor1988].
+The superstable cycles of @sec:logi-feigenbaum, and the periods that appear as $\mu$ grows, depend on the order of points along the interval and on little else. This section records that order in words over three letters. The idea goes back to Metropolis, Stein and Stein [@metropolis1973], who found that the superstable cycles of many families appear in the same order. Milnor and Thurston built a theory on it [@milnor1988].
 
 ## Unimodal maps and itineraries
 

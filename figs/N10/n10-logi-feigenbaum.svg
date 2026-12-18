@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377pt" height="155.48pt" viewBox="0 0 377 155.48">
 <!-- figure n10-logi-feigenbaum from figs/N10/n10-logi-feigenbaum.py, function feigenbaum; fig:logi-feigenbaum -->
-<metadata id="m3-figure">{"name": "n10-logi-feigenbaum", "source": "figs/N10/n10-logi-feigenbaum.py", "function": "feigenbaum", "labels": ["fig:logi-feigenbaum"], "sha256": "b42d4acfa11db0fb8f869098a8fa1731c0b682c313ae8dc3e74544fb238b7299", "alt": "Two plots against n. Left: the gaps between consecutive superstable parameters on a logarithmic scale, nine dots on a falling straight line from about 1 down to a few millionths. Right: the ratios of consecutive gaps, eight dots that start at 4.7 and level off on a dashed line at delta = 4.669."}</metadata>
+<metadata id="m3-figure">{"name": "n10-logi-feigenbaum", "source": "figs/N10/n10-logi-feigenbaum.py", "function": "feigenbaum", "labels": ["fig:logi-feigenbaum"], "sha256": "3e763bbd281b6c116f47d0b14198d31d61df10a315fd7474c080a05ddcadb987", "alt": "Two plots against n. Left: the gaps between consecutive superstable parameters on a logarithmic scale, nine dots on a falling straight line from about 1 down to a few millionths. Right: the ratios of consecutive gaps, eight dots that start at 4.7 and level off on a dashed line at delta = 4.669."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -98,7 +98,10 @@ def newton(mu, m, steps=60):
 
 
 def superstable(k):
-    """s_0, ..., s_k: s_n is the parameter where 1/2 lies on an attracting cycle of period 2^n."""
+    """s_0, ..., s_k: s_n is the parameter where 1/2 lies on an attracting cycle of period 2^n.
+
+    Newton starts from the last gap divided by a fixed ratio, 4 and then 4.6692, in place of the running delta.
+    """
     s = [2.0, 1 + math.sqrt(5)]
     while len(s) <= k:
         n = len(s)

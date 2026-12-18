@@ -64,7 +64,7 @@ Let $G(\mu) = f_\mu^2(\frac12) - \frac12$.
 ::: exercise exr:logi-doubling-operator {level=2}
 Let $D$ be the operator of @eq:logi-doubling.
 
-1. Write down $D(\mathrm{id})$ on the three thirds of $[0, 1]$. Find its fixed point, and show that every other point of $[0, \frac13]$ has prime period $2$.
+1. Write down $D(\mathrm{id})$ on the three thirds of $[0, 1]$. Find its fixed point, and show that every point of $[0, \frac13]$ has prime period $2$.
 2. Let $g$ have the prime periods of the tail of $5$, as the map of @exr:logi-period-five does after a change of scale. Which of $3$, $6$, $10$, $12$ and $20$ are prime periods of $D g$?
 3. Show directly from the proof of @prop:logi-tails that $D g$ has exactly one fixed point and no other odd prime period.
 :::

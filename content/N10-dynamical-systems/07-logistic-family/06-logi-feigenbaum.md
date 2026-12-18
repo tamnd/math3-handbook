@@ -27,7 +27,7 @@ Along the cascade, the cycle of period $2^n$ is born at $\mu_n$ with multiplier 
 
 The parameter $s_n$ is a root of $G(\mu) = f_\mu^m(\frac12) - \frac12$ with $m = 2^n$. Newton's method finds it fast, provided that it starts close. The derivative of $G$ comes from the chain rule along the orbit: if $x_k = f_\mu^k(\frac12)$ and $x_k'$ is its derivative in $\mu$, then
 $$ x_{k+1} = \mu x_k (1 - x_k) , \qquad x_{k+1}' = x_k (1 - x_k) + \mu (1 - 2 x_k) \, x_k' , $$ {#eq:logi-parameter-derivative}
-with $x_0 = \frac12$ and $x_0' = 0$. For the start we use the shrinking of the gaps itself. If the last two gaps had the ratio $\delta_{n-1}$, the next gap should be about $(s_{n-1} - s_{n-2})/\delta_{n-1}$.
+with $x_0 = \frac12$ and $x_0' = 0$. For the start we use the shrinking of the gaps itself. If the next ratio of gaps is close to the last one, $\delta_{n-2}$, the next gap should be about $(s_{n-1} - s_{n-2})/\delta_{n-2}$.
 
 ::: algorithm alg:logi-superstable (Superstable parameters)
 1. input: a number $k \ge 1$
@@ -79,7 +79,7 @@ The superstable parameters. (a) The gaps $s_n - s_{n-1}$ for $n = 1, \ldots, 9$ 
 
 ## Feigenbaum's theorem
 
-A second number appears in the picture. At $s_n$ the critical point $\frac12$ lies on the cycle of period $2^n$. Let $d_n = f_{s_n}^{2^{n-1}}(\frac12) - \frac12$ be the distance from $\frac12$ to the point of the cycle halfway round. The values are $0.30902$, $-0.11640$, $0.045975$, $-0.018326$, $0.0073184$, and the ratios $d_n/d_{n+1}$ are $-2.6547$, $-2.5318$, $-2.5087$, $-2.5041$, $-2.5032$, and then $-2.5029$ from $n = 6$ on. At each step the picture near $\frac12$ shrinks by a factor of about $2.5$ and turns over.
+A second number appears in the picture. At $s_n$ the critical point $\frac12$ lies on the cycle of period $2^n$. Let $d_n = f_{s_n}^{2^{n-1}}(\frac12) - \frac12$ be the distance from $\frac12$ to the point of the cycle halfway round. The values are $0.30902$, $-0.11640$, $0.045975$, $-0.018326$, $0.0073184$, and the ratios $d_n/d_{n+1}$ are $-2.6547$, $-2.5318$, $-2.5087$, $-2.5041$, $-2.5032$, $-2.5030$, and then $-2.5029$ from $n = 7$ on. At each step the picture near $\frac12$ shrinks by a factor of about $2.5$ and turns over.
 
 ::: theorem thm:logi-feigenbaum (Feigenbaum scaling)
 There are constants

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.47pt" height="163.86pt" viewBox="0 0 374.47 163.86">
 <!-- figure n10-logi-window from figs/N10/n10-logi-window.py, function window; fig:logi-window -->
-<metadata id="m3-figure">{"name": "n10-logi-window", "source": "figs/N10/n10-logi-window.py", "function": "window", "labels": ["fig:logi-window"], "sha256": "9b9f0907e17497442cbb58fd45f86963cb6ef0b790114c426ecdaabdd4702491", "alt": "Two bifurcation diagrams. Left: the parameter from 3.82 to 3.86; shaded bands on the left stop at 1 plus the square root of 8, where three thin branches start; each branch splits in two and then again, and near 3.857 the shaded bands return. Right: the middle branch magnified, which splits in the same way as the whole diagram of the opening figure."}</metadata>
+<metadata id="m3-figure">{"name": "n10-logi-window", "source": "figs/N10/n10-logi-window.py", "function": "window", "labels": ["fig:logi-window"], "sha256": "12289266fe3f3448a3587532600b5785ec4750025f7aba72125c91b930c4632f", "alt": "Two bifurcation diagrams. Left: the parameter from 3.82 to 3.86; shaded bands on the left stop at 1 plus the square root of 8, where three thin branches start; each branch splits in two and then again, and near 3.857 the shaded bands return. Right: the middle branch magnified, which splits in the same way as the whole diagram of the opening figure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -3,9 +3,9 @@
 Row k of the picture, counted from the top, shows the k-th symbol of the itinerary of the critical point 1/2, that
 is, whether f^k(1/2) lies right of 1/2 (R, in the accent) or left of it (L, light), for 2.9 <= mu <= 4 in 440
 columns. The first symbol is R for every mu > 2. The superstable parameters s_1, s_2 and s_3 of the cascade and the
-superstable parameter p_3 of period 3 are marked: there 1/2 returns to itself, and the symbols change as mu
-crosses. The program checks the first symbols on both sides of s_1, s_2 and p_3 (RRRR and RLRL at s_1, RLRL and
-RLRR at s_2, RLRRLR and RLLRLL at p_3), and that row k changes colour at most 2^k times across the picture.
+superstable parameter s^(3) of period 3 are marked: there 1/2 returns to itself, and the symbols change as mu
+crosses. The program checks the first symbols on both sides of s_1, s_2 and s^(3) (RRRR and RLRL at s_1, RLRL and
+RLRR at s_2, RLRRLR and RLLRLL at s^(3)), and that row k, counted from 0, has at most 2^(k+1) runs of one colour.
 """
 
 from logikit import newton, superstable
@@ -60,7 +60,7 @@ def kneading(c):
     for k in (1, 6, 12):
         c.label((SX * M0, -(k - 0.5) * DY), str(k), pos="left", gap=3, size="small")
     c.label((SX * M0 - 0.3, -K * DY / 2), "k", pos="center")
-    for mu, lab in [(S[1], "s_1"), (S[2], "s_2"), (S[3], "s_3"), (P3, "p_3"), (M1, "4")]:
+    for mu, lab in [(S[1], "s_1"), (S[2], "s_2"), (S[3], "s_3"), (P3, "s^{(3)}"), (M1, "4")]:
         c.tick((SX * mu, -K * DY), (0, 1), length=4)
         c.label((SX * mu, -K * DY), lab, pos="below", gap=3, size="small")
     c.label((SX * M1 + 0.08, -K * DY), r"\mu", pos="right", gap=2)

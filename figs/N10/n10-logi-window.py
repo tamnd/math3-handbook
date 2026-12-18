@@ -1,7 +1,7 @@
 """N10, Chapter 7, fig:logi-window. The window of period three of the logistic family, magnified.
 
 (a) The bifurcation diagram on 3.82 <= mu <= 3.86, drawn as in fig:logi-opening (alg:logi-diagram). At
-mu = 1 + sqrt 8 = 3.82884 the graph of f^3 touches the diagonal and a pair of 3-cycles is born, one attracting. The
+mu = 1 + sqrt 8 = 3.82843 the graph of f^3 touches the diagonal and a pair of 3-cycles is born, one attracting. The
 attracting cycle doubles to period 6 near 3.8415, a cascade follows, and near 3.857 the bands open out again.
 (b) The middle branch of the window, 0.44 <= x <= 0.56, which repeats the cascade of fig:logi-opening in small.
 The program checks that the orbit of 1/2 settles on period 3 at mu = 3.835 and on period 6 at 3.845, and that just

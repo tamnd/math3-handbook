@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:logi-family
-1. The fixed point $p_\mu$ attracts for $1 < \mu < 3$. With $\mu = 1 + hr$ this means $0 < h < 2/r$.
+1. The fixed point $p_\mu$ attracts for $1 < \mu \le 3$, with a multiplier in $(-1, 1)$ for $\mu < 3$ and by @thm:logi-global at $\mu = 3$. With $\mu = 1 + hr$ this means $0 < h \le 2/r$.
 2. For $\mu = 2.5$, $p_\mu = 0.6$ with the multiplier $2 - \mu = -0.5$. For $\mu = 4$, $p_\mu = \frac34$ with the multiplier $-2$.
 3. On $I$ the map $f$ decreases, so its orbits jump from one side of $p_\mu$ to the other, and @lem:logi-monotone does not apply to it. The map $f^2$ increases on $I$, and the lemma applies.
 :::
@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:logi-li-yorke
 1. Since $3.835 > 1 + \sqrt8$, the map has a $3$-cycle and so every period. Only the $3$-cycle attracts, by @cor:logi-one-cycle.
 2. No. The distance $|f^n(x) - f^n(y)|$ equals $q_2 - q_1$ for every $n$, so its lower limit is positive.
-3. No. The hypothesis asks for a point of period $3$, and a point of prime period $5$ does not force one (@exr:logi-period-five).
+3. Not necessarily. The hypothesis asks for a point of period $3$, and a point of prime period $5$ does not force one (@exr:logi-period-five).
 :::
 
 ::: answer chk:logi-schwarzian
@@ -161,7 +161,7 @@ The file was checked against Mathlib.
 ::: solution exr:logi-two-cycle-global
 1. The map $f_\mu$ decreases on $I$, with $f_\mu(\frac12) = \frac{\mu}{4}$ and $f_\mu(\frac{\mu}{4}) = \mu^2 (4 - \mu)/16$. By @exr:logi-superstable-two, this is at least $\frac12$ exactly when $(\mu - 2)(\mu^2 - 2\mu - 4) \le 0$, which holds for $2 \le \mu \le 1 + \sqrt5$. So $f_\mu(I) \subseteq I$, and $f_\mu^2$, a composition of two decreasing maps of $I$, increases on $I$.
 2. $q_1 \ge \frac12$ means $1 \ge \sqrt{(\mu + 1)(\mu - 3)}$, that is, $\mu^2 - 2\mu - 4 \le 0$. Also $q_2 = f_\mu(q_1) \le \frac{\mu}{4}$, and $q_1 < p_\mu < q_2$ by @prop:logi-two-cycle. The fixed points of $f_\mu^2$ are $0$, $p_\mu$, $q_1$ and $q_2$, and $0 \notin I$.
-3. The four roots of $f_\mu^2(x) - x$ are distinct, so each is simple, and the sign changes at each. At $p_\mu$ the slope of $f_\mu^2$ is $(2 - \mu)^2 > 1$, so $f_\mu^2(x) - x$ goes from negative to positive there. So it is positive on $[\frac12, q_1)$, negative on $(q_1, p_\mu)$, positive on $(p_\mu, q_2)$ and negative on $(q_2, \frac{\mu}{4}]$. By @lem:logi-monotone, applied to $f_\mu^2$ on the invariant intervals $[\frac12, p_\mu)$ and $(p_\mu, \frac{\mu}{4}]$, the orbits tend to $q_1$ and to $q_2$.
+3. The four roots of $f_\mu^2(x) - x$ are distinct, so each is simple, and the sign changes at each. At $p_\mu$ the slope of $f_\mu^2$ is $(2 - \mu)^2 > 1$, so $f_\mu^2(x) - x$ goes from negative to positive there. So it is positive on $[\frac12, q_1)$, negative on $(q_1, p_\mu)$, positive on $(p_\mu, q_2)$ and negative on $(q_2, \frac{\mu}{4}]$. Since $f_\mu^2$ increases on $I$ and fixes $q_1$, $p_\mu$ and $q_2$, it maps each of $[\frac12, q_1]$, $[q_1, p_\mu]$, $[p_\mu, q_2]$ and $[q_2, \frac{\mu}{4}]$ into itself. By @lem:logi-monotone, applied on each of them, and by the signs above, the orbits of points of $[\frac12, p_\mu)$ tend to $q_1$ and those of $(p_\mu, \frac{\mu}{4}]$ to $q_2$.
 4. For $x \in (0, 1)$, $f_\mu(x) \in (0, \frac{\mu}{4}]$. If it lies below $\frac12$, the orbit increases while it stays below $\frac12$, since $f_\mu(t) > t$ on $(0, p_\mu)$, and it cannot converge below $\frac12$, as there is no fixed point there. So some $f_\mu^k(x)$ lies in $I$. By part 3 the orbit of that point under $f_\mu^2$ tends to $q_1$ or to $q_2$, unless it is $p_\mu$, and then $f_\mu^{2n+1}$ of it tends to the other point of the cycle.
 :::
 
@@ -181,7 +181,7 @@ The file was checked against Mathlib.
 ::: solution exr:logi-sharkovskii-full
 1. Let $x_1 < \cdots < x_n$ be the cycle and $j$ the largest index with $f(x_j) > x_j$, so that $I = [x_j, x_{j+1}]$ covers itself. Sharkovskii's argument finds a second interval $K$ between points of the cycle with $I \to K \to I$. The loop gives $y \in I$ with $f(y) \in K$ and $f^2(y) = y$. If $y$ were fixed, it would lie in $I \cap K$, which is empty or a point of the cycle, and the points of the cycle have prime period $n \ge 2$. So $y$ has prime period $2$.
 2. Take $m$ to be the least odd period greater than $1$. One shows by induction that the intervals covered from $I_1$ in $k$ steps grow by one at each step, which gives the loop $I_1 \to \cdots \to I_{m-1}$. One also shows that $I_{m-1}$ covers every $I_j$ with $j$ odd. Consider a loop of length $k$ that is not a repetition of a shorter loop and is not $I_1 \to I_1 \to \cdots$. As in the proof of @thm:logi-period-three, the point it gives does not lie on the cycle, and so it has prime period $k$.
-3. For $b = a$ and $m' > m$, apply the odd case to $g = f^{2^a}$, which has a point of prime period $m'$. By @lem:logi-iterate-period its prime period under $f$ is $2^c m'$ with $c \le a$. If $c < a$, then $f$ has the prime period $2^c m'$, and the case $b > a$, applied to $2^c m'$ and $2^a m'$, gives the prime period $2^a m'$.
+3. For $b = a$ and $m' > m$, use $g = f^{2^a}$. Under $g$ the point has the prime period $m$, and the odd case gives a point of prime period $m'$ under $g$. By @lem:logi-iterate-period its prime period under $f$ is $2^c m'$ with $c \le a$. If $c < a$, then $f$ has the prime period $2^c m'$, and the case $b > a$, applied to $2^c m'$ and $2^a m'$, gives the prime period $2^a m'$.
 :::
 
 ::: solution exr:logi-li-yorke-chaos
