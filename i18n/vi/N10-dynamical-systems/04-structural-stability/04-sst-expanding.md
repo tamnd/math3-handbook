@@ -1,7 +1,7 @@
 ---
 title: Các ánh xạ giãn của đường tròn
 source: content/N10-dynamical-systems/04-structural-stability/04-sst-expanding.md
-source_hash: ""
+source_hash: "1c69518d"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,27 @@ Các chữ số $b_k$ ghi lại quỹ đạo đi qua cung nào trong hai cung ng
 4. trả về $h$, cách $h(x)$ không quá $2^{-n}$
 :::
 
-@@CODE@@
+```go file=examples/N10/torus/torus.go region=conjugacy
+lo, hi := 0.0, 1.0
+for k := 0; k < 100; k++ {
+    m := (lo + hi) / 2
+    if F(m) < 1 {
+        lo = m
+    } else {
+        hi = m
+    }
+}
+c := (lo + hi) / 2
+y, h, w := x-math.Floor(x), 0.0, 0.5
+for k := 0; k < n; k++ {
+    if y >= c {
+        h += w
+    }
+    y = F(y)
+    y -= math.Floor(y)
+    w /= 2
+}
+```
 
 Với $F(x) = 2x + 0.12 \sin 2\pi x$ ta có $F(\frac12) = 1$, nên $c = \frac12$. @fig:sst-expanding cho thấy phép liên hợp tính bằng @alg:sst-circle-conjugacy, trùng với giới hạn @eq:sst-expanding-limit tới $10^{-12}$. Vì $F(1 - x) = 2 - F(x)$, phép liên hợp thỏa $h(1 - x) = 1 - h(x)$. Nó luôn cách ánh xạ đồng nhất không quá $0.0635$, nhưng hiệu $h(x) - x$ là một hàm gồ ghề: một thay đổi nhỏ của $x$ làm thay đổi các chữ số xa $b_k$, và mỗi thay đổi dời $h$ đi một lũy thừa của $\frac12$.
 

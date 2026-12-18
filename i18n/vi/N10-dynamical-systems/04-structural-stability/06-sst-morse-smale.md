@@ -1,7 +1,7 @@
 ---
 title: Các hệ Morse-Smale
 source: content/N10-dynamical-systems/04-structural-stability/06-sst-morse-smale.md
-source_hash: ""
+source_hash: "2524ef23"
 translator: agent
 reviewed_by: ""
 ---

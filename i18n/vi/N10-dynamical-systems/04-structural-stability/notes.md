@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N10-dynamical-systems/04-structural-stability/notes.md
-source_hash: ""
+source_hash: "aaa32e81"
 translator: agent
 reviewed_by: ""
 ---

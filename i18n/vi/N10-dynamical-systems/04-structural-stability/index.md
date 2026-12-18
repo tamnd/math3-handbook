@@ -1,7 +1,7 @@
 ---
 title: Ổn định cấu trúc
 source: content/N10-dynamical-systems/04-structural-stability/index.md
-source_hash: ""
+source_hash: "4ff66fa6"
 translator: agent
 reviewed_by: ""
 ---

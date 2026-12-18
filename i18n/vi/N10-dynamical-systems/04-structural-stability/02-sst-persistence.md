@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại tiếp của các điểm bất động hyperbolic
 source: content/N10-dynamical-systems/04-structural-stability/02-sst-persistence.md
-source_hash: ""
+source_hash: "7a039f05"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Những ánh xạ nào là ổn định
 source: content/N10-dynamical-systems/04-structural-stability/01-sst-idea.md
-source_hash: ""
+source_hash: "3bcf5041"
 translator: agent
 reviewed_by: ""
 ---

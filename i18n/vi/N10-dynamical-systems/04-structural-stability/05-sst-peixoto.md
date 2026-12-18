@@ -1,7 +1,7 @@
 ---
 title: Các dòng trong mặt phẳng
 source: content/N10-dynamical-systems/04-structural-stability/05-sst-peixoto.md
-source_hash: ""
+source_hash: "516f3b9b"
 translator: agent
 reviewed_by: ""
 ---

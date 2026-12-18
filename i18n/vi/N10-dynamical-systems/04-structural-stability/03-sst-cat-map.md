@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ con mèo
 source: content/N10-dynamical-systems/04-structural-stability/03-sst-cat-map.md
-source_hash: ""
+source_hash: "aa767845"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,27 @@ với các số Fibonacci $F_0 = 0$, $F_1 = 1$, $F_{k+1} = F_k + F_{k-1}$. Vậy
 3. trả về bội chung nhỏ nhất của các độ dài đã ghi, và số quỹ đạo của mỗi độ dài
 :::
 
-@@CODE@@
+```go file=examples/N10/torus/torus.go region=period
+seen := make([]bool, n*n)
+lengths := map[int]int{}
+period := 1
+for s := 0; s < n*n; s++ {
+    if seen[s] {
+        continue
+    }
+    i, j, k := s/n, s%n, 0
+    for {
+        seen[i*n+j] = true
+        i, j = Cat(i, j, n)
+        k++
+        if i*n+j == s {
+            break
+        }
+    }
+    lengths[k]++
+    period = period / gcd(period, k) * k
+}
+```
 
 Gói `torus` cũng tính cấp của $A$ modulo $N$ và chu kỳ Pisano, và các bài kiểm thử của nó kiểm tra rằng ba giá trị trùng nhau với $3 \le N \le 120$. Trên lưới $5 \times 5$ điểm, điểm bất động $0$ là một quỹ đạo, và $24$ điểm còn lại tạo thành hai quỹ đạo độ dài $2$ và hai quỹ đạo độ dài $10$, nên chu kỳ là $10$. Một bức ảnh $101 \times 101$ điểm ảnh trở lại sau $25$ bước, còn một bức ảnh $100 \times 100$ điểm ảnh chỉ trở lại sau $150$ bước.
 

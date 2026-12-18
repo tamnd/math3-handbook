@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N10-dynamical-systems/04-structural-stability/summary.md
-source_hash: ""
+source_hash: "a69c01a9"
 translator: agent
 reviewed_by: ""
 ---
