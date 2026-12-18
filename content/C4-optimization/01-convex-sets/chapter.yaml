@@ -1,0 +1,5 @@
+title: Convex sets and separation
+budget: 34
+concepts: [convex-combination, convex-hull-rn, affine-hull-rn, relative-interior, caratheodory-theorem, convex-cone, conic-combination, dual-cone, self-dual-cone, convex-projection, separating-hyperplane, supporting-hyperplane, farkas-lemma-cones, theorem-of-the-alternative, polyhedron-convex, polytope, extreme-point]
+figures: [c4-cvxs-opening, c4-cvxs-convex-nonconvex, c4-cvxs-hull-caratheodory, c4-cvxs-cones, c4-cvxs-dual-cone, c4-cvxs-projection, c4-cvxs-separation, c4-cvxs-supporting, c4-cvxs-farkas, c4-cvxs-polytope]
+sources: [minkowski1896, caratheodory1907, farkas1902, gordan1873, fourier1826, motzkin1936, rockafellar1970, held1974, andrew1979, radon1921, helly1923, boyd2004]

@@ -280,3 +280,81 @@ func TestNNLSConditions(t *testing.T) {
 		}
 	}
 }
+
+// The unit cube cut by x + y + z ≤ 2 (exr:cvxs-vertices-compute): the plane goes through three corners, so it
+// removes (1, 1, 1) and adds no vertex. There are 7 vertices and 7 facets, and the three corners on the plane have 4
+// active constraints each, so 4 of the 35 triples give each of them and 16 triples give a vertex.
+func TestExerciseCornerCut(t *testing.T) {
+	A := [][]int64{{1, 0, 0}, {-1, 0, 0}, {0, 1, 0}, {0, -1, 0}, {0, 0, 1}, {0, 0, -1}, {1, 1, 1}}
+	b := []int64{1, 0, 1, 0, 1, 0, 2}
+	V := Vertices(A, b)
+	if len(V) != 7 {
+		t.Fatalf("%d vertices", len(V))
+	}
+	degenerate := 0
+	for _, v := range V {
+		if len(Active(A, b, v)) == 4 {
+			degenerate++
+		}
+	}
+	if degenerate != 3 {
+		t.Errorf("%d vertices with 4 active constraints, want 3", degenerate)
+	}
+	hits := 0
+	for i := 0; i < 7; i++ {
+		for j := i + 1; j < 7; j++ {
+			for k := j + 1; k < 7; k++ {
+				if x := solveRows(A, b, []int{i, j, k}); x != nil && feasible(A, b, x) {
+					hits++
+				}
+			}
+		}
+	}
+	if hits != 16 {
+		t.Errorf("%d triples give a vertex, want 16", hits)
+	}
+	want := []int{3, 4, 3, 4, 3, 4, 3}
+	inc := 0
+	for i := range A {
+		c := 0
+		for _, v := range V {
+			for _, a := range Active(A, b, v) {
+				if a == i {
+					c++
+				}
+			}
+		}
+		if c != want[i] {
+			t.Errorf("facet %d has %d vertices, want %d", i, c, want[i])
+		}
+		inc += c
+	}
+	if E := inc / 2; E != 12 || len(V)-E+len(A) != 2 {
+		t.Errorf("Euler: V = %d, E = %d, F = %d", len(V), E, len(A))
+	}
+}
+
+// The certificate of exr:cvxs-farkas-compute: b = (0, −1, 0) is outside the cone of the four columns. NNLS gives
+// x = (0, 0, 5/9, 1/9), the projection p = (2/9, −5/9, 4/9) and y = p − b = (2/9)(1, 2, 2), with Aᵀy = (10/9, 2/3, 0, 0)
+// and bᵀy = −4/9.
+func TestExerciseFarkasCertificate(t *testing.T) {
+	A := [][]float64{{1, -1, 0, 2}, {2, 1, -1, 0}, {0, 1, 1, -1}}
+	b := []float64{0, -1, 0}
+	ok, _, y := Farkas(A, b, 1e-12)
+	if ok {
+		t.Fatal("found a solution")
+	}
+	if !nearVec(y, []float64{2.0 / 9, 4.0 / 9, 4.0 / 9}, 1e-12) {
+		t.Errorf("y = %v", y)
+	}
+	x, _ := NNLS(A, b, 1e-12)
+	if !nearVec(x, []float64{0, 0, 5.0 / 9, 1.0 / 9}, 1e-12) {
+		t.Errorf("x = %v", x)
+	}
+	if !nearVec([]float64{Dot(col(A, 0), y), Dot(col(A, 1), y), Dot(col(A, 2), y), Dot(col(A, 3), y)}, []float64{10.0 / 9, 2.0 / 3, 0, 0}, 1e-12) {
+		t.Error("Aᵀy")
+	}
+	if !near(Dot(b, y), -4.0/9, 1e-12) {
+		t.Errorf("bᵀy = %v", Dot(b, y))
+	}
+}

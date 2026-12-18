@@ -1418,3 +1418,164 @@
     vi: [Độ chính xác hỗn hợp]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [half-precision, iterative-refinement]
+# C4 Optimization
+# Chapter 1 Convex sets and separation
+- id: convex-combination
+  term:
+    en: convex combination
+    vi: tổ hợp lồi
+  forms:
+    en: [convex combinations]
+    vi: [các tổ hợp lồi]
+  home: C4/01-convex-sets/01-cvxs-sets
+  prerequisites: [convex-set, linear-combination]
+- id: convex-hull-rn
+  term:
+    en: convex hull
+    vi: bao lồi
+  forms:
+    en: [convex hulls]
+    vi: [các bao lồi]
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-set, convex-combination]
+  mathlib: convexHull
+- id: caratheodory-theorem
+  term:
+    en: Carathéodory's theorem
+    vi: định lý Carathéodory
+  forms:
+    en: [theorem of Carathéodory]
+    vi: []
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-hull-rn, linear-independence]
+- id: affine-hull-rn
+  term:
+    en: affine hull
+    vi: bao afin
+  forms:
+    en: [affine hulls]
+    vi: [các bao afin]
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-hull-rn, span]
+  mathlib: affineSpan
+- id: relative-interior
+  term:
+    en: relative interior
+    vi: phần trong tương đối
+  forms:
+    en: [relative interiors]
+    vi: []
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [affine-hull-rn, interior]
+  mathlib: intrinsicInterior
+- id: convex-cone
+  term:
+    en: convex cone
+    vi: nón lồi
+  forms:
+    en: [convex cones]
+    vi: [các nón lồi]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-set]
+  mathlib: ConvexCone
+- id: conic-combination
+  term:
+    en: conic combination
+    vi: tổ hợp nón
+  forms:
+    en: [conic combinations]
+    vi: [các tổ hợp nón]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-cone, linear-combination]
+- id: dual-cone
+  term:
+    en: dual cone
+    vi: nón đối ngẫu
+  forms:
+    en: [dual cones]
+    vi: [các nón đối ngẫu]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-cone, inner-product]
+  mathlib: ProperCone.innerDual
+- id: self-dual-cone
+  term:
+    en: self-dual cone
+    vi: nón tự đối ngẫu
+  forms:
+    en: [self-dual cones, self-dual]
+    vi: [các nón tự đối ngẫu, tự đối ngẫu]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [dual-cone]
+- id: convex-projection
+  term:
+    en: projection onto a convex set
+    vi: phép chiếu lên tập lồi
+  forms:
+    en: [metric projection, projections onto convex sets]
+    vi: [phép chiếu mêtric]
+  home: C4/01-convex-sets/04-cvxs-projection
+  prerequisites: [convex-set, closed-set, euclidean-distance, orthogonal-projection]
+- id: separating-hyperplane
+  term:
+    en: separating hyperplane
+    vi: siêu phẳng tách
+  forms:
+    en: [separating hyperplanes]
+    vi: [các siêu phẳng tách]
+  home: C4/01-convex-sets/05-cvxs-separation
+  prerequisites: [hyperplane, convex-set]
+- id: supporting-hyperplane
+  term:
+    en: supporting hyperplane
+    vi: siêu phẳng tựa
+  forms:
+    en: [supporting hyperplanes, supporting line, supporting lines]
+    vi: [các siêu phẳng tựa, đường thẳng tựa]
+  home: C4/01-convex-sets/05-cvxs-separation
+  prerequisites: [hyperplane, convex-set, boundary]
+- id: farkas-lemma-cones
+  term:
+    en: Farkas's lemma
+    vi: bổ đề Farkas về nón
+  forms:
+    en: []
+    vi: []
+  home: C4/01-convex-sets/06-cvxs-farkas
+  prerequisites: [convex-cone, separating-hyperplane]
+- id: theorem-of-the-alternative
+  term:
+    en: theorem of the alternative
+    vi: định lý luân phiên
+  forms:
+    en: [theorems of the alternative]
+    vi: [các định lý luân phiên]
+  home: C4/01-convex-sets/06-cvxs-farkas
+  prerequisites: [farkas-lemma-cones, linear-inequality]
+- id: polyhedron-convex
+  term:
+    en: polyhedron
+    vi: tập đa diện
+  forms:
+    en: [polyhedra, polyhedral set, polyhedral sets]
+    vi: [các tập đa diện]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [hyperplane, linear-inequality, convex-set]
+- id: polytope
+  term:
+    en: polytope
+    vi: đa diện lồi
+  forms:
+    en: [polytopes]
+    vi: [các đa diện lồi]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [convex-hull-rn]
+- id: extreme-point
+  term:
+    en: extreme point
+    vi: điểm cực biên
+  forms:
+    en: [extreme points]
+    vi: [các điểm cực biên]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [convex-set, convex-combination]
+  mathlib: Set.extremePoints
