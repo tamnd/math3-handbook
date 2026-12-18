@@ -6,7 +6,7 @@ N3 showed that the continuous functions on $[0, 1]$ are not complete for the dis
 
 ## A fast Cauchy sequence
 
-Let $h_1, h_2, \dots$ be functions with $\lVert h_{k+1} - h_k \rVert_1 \le 2^{-k}$. Then $h_k = h_1 + \sum_{j < k} (h_{j+1} - h_j)$, and every $|h_k|$ lies under the envelope
+Let $h_1, h_2, \dots$ be functions in $L^1$ with $\lVert h_{k+1} - h_k \rVert_1 \le 2^{-k}$. Then $h_k = h_1 + \sum_{j < k} (h_{j+1} - h_j)$, and every $|h_k|$ lies under the envelope
 $$ G = |h_1| + \sum_{j=1}^{\infty} |h_{j+1} - h_j| . $$ {#eq:lsp-envelope}
 By @prop:mct-series, $\int G \le \int |h_1| + \sum_j 2^{-j} < \infty$. So $G$ is finite almost everywhere, and where it is finite the series converges absolutely. @fig:lsp-fast-cauchy shows such a sequence.
 
@@ -21,13 +21,13 @@ Let $1 \le p \le \infty$. Then $L^p(\mu)$ is complete, so it is a Banach space (
 :::
 
 ::: proof
-Let $p < \infty$, and let $(f_n)$ be a Cauchy sequence in $L^p$. Choose $n_1 < n_2 < \cdots$ with $\lVert f_m - f_n \rVert_p \le 2^{-k}$ for $m, n \ge n_k$, and put $h_k = f_{n_k}$. Let $G$ be as in @eq:lsp-envelope, and let $G_K$ be its partial sum up to $j = K$. By Minkowski's inequality, $\lVert G_K \rVert_p \le \lVert h_1 \rVert_p + 1$. Since $G_K^p \uparrow G^p$, the monotone convergence theorem gives $\lVert G \rVert_p \le \lVert h_1 \rVert_p + 1 < \infty$. So $G < \infty$ almost everywhere.
+Let $p < \infty$, and let $(f_n)$ be a Cauchy sequence in $L^p$. Choose $n_1 < n_2 < \cdots$ with $\lVert f_m - f_n \rVert_p \le 2^{-k}$ for $m, n \ge n_k$, and put $h_k = f_{n_k}$. Let $G$ be as in @eq:lsp-envelope, and let $G_K = |h_1| + \sum_{j < K} |h_{j+1} - h_j|$ be its partial sums, as in @fig:lsp-fast-cauchy. By Minkowski's inequality, $\lVert G_K \rVert_p \le \lVert h_1 \rVert_p + 1$. Since $G_K^p \uparrow G^p$, the monotone convergence theorem gives $\lVert G \rVert_p \le \lVert h_1 \rVert_p + 1 < \infty$. So $G < \infty$ almost everywhere.
 
 Where $G$ is finite, the series $h_1 + \sum_j (h_{j+1} - h_j)$ converges absolutely, so $h_k(x)$ has a limit $f(x)$. Put $f = 0$ on the null set where $G = \infty$. Then $f$ is measurable (@thm:mfn-limits), and $|f| \le G$ because each $|h_k| \le G$. So $f \in L^p$, and $|h_k - f|^p \le (2G)^p$, which is integrable. By the dominated convergence theorem, $\lVert h_k - f \rVert_p \to 0$. Finally, for $n \ge n_k$,
 $$ \lVert f_n - f \rVert_p \le \lVert f_n - h_k \rVert_p + \lVert h_k - f \rVert_p \le 2^{-k} + \lVert h_k - f \rVert_p , $$
 so $f_n \to f$ in $L^p$. If $f_n \to f$ in $L^p$ to begin with, then $(f_n)$ is a Cauchy sequence, and the subsequence $(h_k)$ above converges almost everywhere to a limit that equals $f$ in $L^p$, that is, almost everywhere.
 
-Let $p = \infty$. The sets $\{|f_n| > \lVert f_n \rVert_\infty\}$ and $\{|f_m - f_n| > \lVert f_m - f_n \rVert_\infty\}$ are null, and so is their union $N$. Off $N$ the sequence is a uniform Cauchy sequence, so it converges uniformly to a bounded function $f$, and $\lVert f_n - f \rVert_\infty \le \sup_{x \notin N} |f_n(x) - f(x)| \to 0$.
+Let $p = \infty$. The sets $\{|f_n| > \lVert f_n \rVert_\infty\}$ and $\{|f_m - f_n| > \lVert f_m - f_n \rVert_\infty\}$ are null, and so is their union $N$. Off $N$ the sequence is a uniform Cauchy sequence, so it converges uniformly to a bounded function $f$. Put $f = 0$ on $N$. Then $f$ is measurable (@thm:mfn-limits), and $\lVert f_n - f \rVert_\infty \le \sup_{x \notin N} |f_n(x) - f(x)| \to 0$. If $f_n \to f$ in $L^\infty$ to begin with, then $|f_n - f| \le \lVert f_n - f \rVert_\infty$ almost everywhere for each $n$, so the whole sequence converges to $f$ almost everywhere.
 :::
 
 The subsequence is needed. @sec:lsp-modes gives a sequence with $\lVert f_n \rVert_p \to 0$ that converges at no point. For counting measure on $\mathbb{N}$ the theorem says that each $\ell^p$ is complete, which N3 proved for $\ell^2$ (@prop:cmpl-l2-complete).

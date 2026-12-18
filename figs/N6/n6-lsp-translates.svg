@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.07pt" height="131.69pt" viewBox="0 0 320.07 131.69">
 <!-- figure n6-lsp-translates from figs/N6/n6-lsp-translates.py, function translates; fig:lsp-translates -->
-<metadata id="m3-figure">{"name": "n6-lsp-translates", "source": "figs/N6/n6-lsp-translates.py", "function": "translates", "labels": ["fig:lsp-translates"], "sha256": "548287f2e3abad1cc2d2d5c4671a7fa577fd42094cb0588366c70087b1e35058", "alt": "Three curves over h from 0 to 1/2, each starting at 0. The curve for k = 1 rises steadily to about 1.27 at h = 1/2. The curve for k = 2 rises to 1.27 at h = 1/4 and falls back. The curve for k = 4 rises to 1.27 at h = 1/8, falls, and rises to 1.27 again at h = 3/8."}</metadata>
+<metadata id="m3-figure">{"name": "n6-lsp-translates", "source": "figs/N6/n6-lsp-translates.py", "function": "translates", "labels": ["fig:lsp-translates"], "sha256": "e49f9fda9cfc9268d9f45edcfb10f5f1b43d4475b600d5cd19a45aa898bdf1c2", "alt": "Three curves over h from 0 to 1/2, each starting at 0. The curve for k = 1 rises steadily to about 1.27 at h = 1/2. The curve for k = 2 rises to 1.27 at h = 1/4 and falls back. The curve for k = 4 rises to 1.27 at h = 1/8, falls, and rises to 1.27 again at h = 3/8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

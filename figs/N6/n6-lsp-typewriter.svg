@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.84pt" height="180.03pt" viewBox="0 0 252.84 180.03">
 <!-- figure n6-lsp-typewriter from figs/N6/n6-lsp-typewriter.py, function typewriter; fig:lsp-typewriter -->
-<metadata id="m3-figure">{"name": "n6-lsp-typewriter", "source": "figs/N6/n6-lsp-typewriter.py", "function": "typewriter", "labels": ["fig:lsp-typewriter"], "sha256": "062ce74f93ee6418a50bcd6b47f541e4f76898d1588d4c73553f6b3da31c97f7", "alt": "Fourteen short rows, one above the other, each with a thin line from 0 to 1 and a thick piece on it. The first two rows hold the two halves of the interval, the next four the four quarters from left to right, and the last eight the eight eighths. A dashed vertical line at x = 0.3 crosses one thick piece in each group."}</metadata>
+<metadata id="m3-figure">{"name": "n6-lsp-typewriter", "source": "figs/N6/n6-lsp-typewriter.py", "function": "typewriter", "labels": ["fig:lsp-typewriter"], "sha256": "c7cdc639f83f21ed5379614ab75c30da7a45dcac937709e8864c9cb2dccddffd", "alt": "Fourteen short rows, one above the other, each with a thin line from 0 to 1 and a thick piece on it. The first two rows hold the two halves of the interval, the next four the four quarters from left to right, and the last eight the eight eighths. A dashed vertical line at x = 0.3 crosses one thick piece in each group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.56pt" height="226.34pt" viewBox="0 0 334.56 226.34">
 <!-- figure n6-lsp-modes from figs/N6/n6-lsp-modes.py, function modes; fig:lsp-modes -->
-<metadata id="m3-figure">{"name": "n6-lsp-modes", "source": "figs/N6/n6-lsp-modes.py", "function": "modes", "labels": ["fig:lsp-modes"], "sha256": "ed87d2b3fdad1296affcbb2e07aa6bf2bc43adcf095a299433f83777a73fb2fe", "alt": "A diamond of four boxes: uniformly at the top, a.e. on the left, in L^p on the right and in measure at the bottom. Solid arrows: uniformly to a.e.; uniformly to L^p if the measure is finite; a.e. to L^p if dominated; L^p to in measure; a.e. to in measure if the measure is finite; in measure to a.e. for a subsequence. Crossed arrows with counterexamples: uniformly to L^p, the plateaus; a.e. to L^p, the spikes; L^p to a.e., the typewriter; a.e. to in measure, the bumps."}</metadata>
+<metadata id="m3-figure">{"name": "n6-lsp-modes", "source": "figs/N6/n6-lsp-modes.py", "function": "modes", "labels": ["fig:lsp-modes"], "sha256": "7f145d8126219295994e8b503ac3b190efe576470961e01cd3bc7a170ef9e260", "alt": "A diamond of four boxes: uniformly at the top, a.e. on the left, in L^p on the right and in measure at the bottom. Solid arrows: uniformly to a.e.; uniformly to L^p if the measure is finite; a.e. to L^p if dominated; L^p to in measure; a.e. to in measure if the measure is finite; in measure to a.e. for a subsequence. Crossed arrows with counterexamples: uniformly to L^p, the plateaus; a.e. to L^p, the spikes; L^p to a.e., the typewriter; a.e. to in measure, the bumps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

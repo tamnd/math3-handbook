@@ -62,7 +62,7 @@ for e in EPS:
               for i in range(n)) * 3 / n
     assert abs(err - 2 * e * ABS) < 2e-3
 
-ALT = ("Two panels. Left: three bell-shaped curves centred at 0, of widths 1, 1/2 and 1/4 on each side and heights "
+ALT = ("Two panels. Left: three bell-shaped curves centred at 0, of total widths 1, 1/2 and 1/4 and heights "
        "about 1.7, 3.3 and 6.6; the narrower ones are taller. Right: the dashed indicator of the interval from 0 to "
        "1, and three smooth curves that rise from 0 to 1 near x = 0 and fall back to 0 near x = 1; the narrower the "
        "bump, the steeper the rise and the fall.")

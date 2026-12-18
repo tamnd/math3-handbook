@@ -22,7 +22,7 @@ Show that $(1 + |x|)^{-1}$ is in $L^p(\mathbb{R})$ exactly for $1 < p \le \infty
 Let $1 \le p < r \le \infty$. Show that $(k^{-1/p})_{k \ge 1}$ is in $\ell^r$ but not in $\ell^p$, so the inclusion of @prop:lsp-inclusions is strict.
 :::
 
-::: exercise exr:lsp-typewriter {level=2}
+::: exercise exr:lsp-typewriter {level=1}
 Let $f_n$ be the typewriter of @fig:lsp-typewriter. Show that $f_n \to 0$ in $L^p$ for $p < \infty$ and in measure, but not in $L^\infty$. Find a subsequence that converges to $0$ almost everywhere, as @prop:lsp-riesz-subsequence promises.
 :::
 
@@ -38,7 +38,7 @@ Let $f \in L^r(\mu)$ for some $r < \infty$. Show that $\lVert f \rVert_p \to \lV
 Let $1 \le p_0 < p < p_1 < \infty$ and $\frac1p = \frac{\theta}{p_0} + \frac{1 - \theta}{p_1}$ with $0 < \theta < 1$. Show that $\lVert f \rVert_p \le \lVert f \rVert_{p_0}^\theta \lVert f \rVert_{p_1}^{1 - \theta}$.
 :::
 
-::: exercise exr:lsp-escape {level=2}
+::: exercise exr:lsp-escape {level=1}
 Let $f_k = \mathbf{1}_{[k, k + 1]}$ on $\mathbb{R}$. Show that $f_k \to 0$ at every point, but not in measure and in no $L^p$. Which condition of part 2 of @prop:lsp-modes fails?
 :::
 

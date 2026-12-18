@@ -14,7 +14,7 @@ A **Hilbert space** is an inner product space (@def:inner-product-space) that is
 
 Expanding $\langle x \pm y, x \pm y \rangle$ gives the parallelogram law
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$ {#eq:lsp-parallelogram}
-The other norms $\lVert \cdot \rVert_p$ do not satisfy it. For $f = \mathbf{1}_{[0, 1]}$ and $g = \mathbf{1}_{[1, 2]}$ in $L^1(\mathbb{R})$, the left side is $2^2 + 2^2 = 8$ and the right side is $2 + 2 = 4$. So the norm of $L^1$ comes from no inner product.
+For $p \ne 2$ the norm $\lVert \cdot \rVert_p$ fails it as soon as there are two disjoint sets of finite positive measure. For $f = \mathbf{1}_{[0, 1]}$ and $g = \mathbf{1}_{[1, 2]}$ in $L^1(\mathbb{R})$, the left side is $2^2 + 2^2 = 8$ and the right side is $2 + 2 = 4$. So the norm of $L^1$ comes from no inner product.
 
 ## The nearest point
 
@@ -29,7 +29,7 @@ Let $H$ be a Hilbert space, $C \subseteq H$ a nonempty closed convex set and $x 
 
 1. There is exactly one $y_0 \in C$ with $\lVert x - y_0 \rVert = \inf_{y \in C} \lVert x - y \rVert$.
 2. It is the one point of $C$ with $\langle x - y_0, y - y_0 \rangle \le 0$ for all $y \in C$.
-3. If $C$ is a closed subspace $M$, then $y_0$ is the one point of $M$ with $x - y_0 \in M^{\perp}$.
+3. If $C$ is a closed subspace $M$, then $y_0$ is the one point of $M$ with $x - y_0 \in M^{\perp}$, where $M^\perp = \{ z \in H : \langle z, u \rangle = 0 \text{ for all } u \in M \}$.
 :::
 
 ::: proof
@@ -49,7 +49,7 @@ In part 3, $y_0$ is the orthogonal projection of $x$ on $M$, and $x = y_0 + (x -
 Fix $g \in L^2$. Then $\Lambda f = \langle f, g \rangle$ is linear in $f$, and $|\Lambda f| \le \lVert g \rVert_2 \lVert f \rVert_2$. For example, $\Lambda f = \int_0^{1/2} f$ on $L^2[0, 1]$ comes from $g = \mathbf{1}_{[0, 1/2]}$. Every bounded linear functional arises in this way.
 
 ::: proposition prop:lsp-l2-functional (Riesz representation on $L^2$)
-Let $H$ be a Hilbert space, and let $\Lambda : H \to \mathbb{R}$ be linear with $|\Lambda x| \le C \lVert x \rVert$ for all $x$. Then there is exactly one $g \in H$ with $\Lambda x = \langle x, g \rangle$ for all $x \in H$. For $H = L^2(\mu)$ this says $\Lambda f = \int f g \, d\mu$.
+Let $H$ be a Hilbert space, and let $\Lambda : H \to \mathbb{R}$ be linear with $|\Lambda x| \le A \lVert x \rVert$ for all $x$. Then there is exactly one $g \in H$ with $\Lambda x = \langle x, g \rangle$ for all $x \in H$. For $H = L^2(\mu)$ this says $\Lambda f = \int f g \, d\mu$.
 :::
 
 ::: proof
@@ -63,5 +63,5 @@ This is the **Riesz representation of a functional on $L^2$**. Chapter 9 uses it
 ::: check chk:lsp-hilbert
 1. Find the constant closest to $x^2$ in $L^2[0, 1]$, and the distance.
 2. Check that @eq:lsp-parallelogram fails for $x = (1, 0)$ and $y = (0, 1)$ with the norm $\lVert \cdot \rVert_\infty$ of $\mathbb{R}^2$.
-3. Which $g$ represents $\Lambda f = \int_0^1 x f(x) \, dx$ on $L^2[0, 1]$? Find the best $C$ for this $\Lambda$.
+3. Which $g$ represents $\Lambda f = \int_0^1 x f(x) \, dx$ on $L^2[0, 1]$? Find the best $A$ for this $\Lambda$.
 :::

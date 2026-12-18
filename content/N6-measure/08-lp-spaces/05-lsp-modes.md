@@ -37,7 +37,7 @@ Let $f_n$ and $f$ be functions that are finite almost everywhere.
 3. Then $|f| \le g$ almost everywhere, and $|f_n - f|^p \le 2^p g^p$. Apply the dominated convergence theorem.
 :::
 
-The converse of part 1 fails, and a subsequence is the most we can get back.
+The converse of part 2 fails (the typewriter), and a subsequence is the most we can get back.
 
 ::: proposition prop:lsp-riesz-subsequence (Riesz's subsequence theorem)
 If $f_n \to f$ in measure, then a subsequence of $(f_n)$ converges to $f$ almost everywhere.
@@ -49,7 +49,7 @@ Choose $n_1 < n_2 < \cdots$ such that the set $A_k = \{|f_{n_k} - f| > 2^{-k}\}$
 
 ## The diagram of the modes
 
-@fig:lsp-modes collects the implications. The three sequences of Chapter 6 that lose their mass show that the other arrows are missing. The spikes $n \mathbf{1}_{(0, 1/n)}$ converge to $0$ almost everywhere and in measure, but $\lVert f_n \rVert_1 = 1$. The plateaus $\frac1n \mathbf{1}_{[0, n]}$ converge to $0$ uniformly, but $\lVert f_n \rVert_1 = 1$. The bumps $\mathbf{1}_{[n, n + 1]}$ on $\mathbb{R}$ converge to $0$ at every point, but $m\{f_n > \frac12\} = 1$, so they do not converge in measure. The typewriter converges in $L^p$ and in measure, but at no point.
+@fig:lsp-modes collects the implications. Uniform convergence gives convergence at every point, and if $\mu(X) < \infty$ also convergence in $L^p$, since $\lVert f_n - f \rVert_p \le \mu(X)^{1/p} \sup |f_n - f|$. The three sequences of Chapter 6 that lose their mass show that the other arrows are missing. The spikes $n \mathbf{1}_{(0, 1/n)}$ converge to $0$ almost everywhere and in measure, but $\lVert f_n \rVert_1 = 1$. The plateaus $\frac1n \mathbf{1}_{[0, n]}$ converge to $0$ uniformly, but $\lVert f_n \rVert_1 = 1$. The bumps $\mathbf{1}_{[n, n + 1]}$ on $\mathbb{R}$ converge to $0$ at every point, but $m\{f_n > \frac12\} = 1$, so they do not converge in measure. The typewriter converges in $L^p$ and in measure, but at no point.
 
 ::: figure fig:lsp-modes {fig=n6-lsp-modes width=0.95}
 The modes of convergence. A solid arrow is an implication, with its condition. Each crossed arrow is false, and its label names a counterexample: the spikes $n \mathbf{1}_{(0, 1/n)}$, the plateaus $\frac1n \mathbf{1}_{[0, n]}$, the bumps $\mathbf{1}_{[n, n + 1]}$ on $\mathbb{R}$, and the typewriter.

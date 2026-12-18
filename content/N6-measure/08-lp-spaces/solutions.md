@@ -18,14 +18,14 @@ title: Solutions
 
 ::: answer chk:lsp-complete
 1. $h_{k+1} - h_k = 2^{-k} \mathbf{1}_{[0, 2^{-k}]}$, so its norm is $4^{-k}$. The envelope is $G = \sum_{j \ge 1} 2^{-j} \mathbf{1}_{[0, 2^{-j}]}$, which is $1 - 2^{-m}$ on $(2^{-m-1}, 2^{-m}]$, with $\int G = \sum_j 4^{-j} = \frac13$.
-2. By Minkowski's inequality, $\lVert G_K \rVert_p \le \lVert h_1 \rVert_p + \sum_{j \le K} \lVert h_{j+1} - h_j \rVert_p$, and each term of the sum is at most $2^{-j}$.
+2. By Minkowski's inequality, $\lVert G_K \rVert_p \le \lVert h_1 \rVert_p + \sum_{j < K} \lVert h_{j+1} - h_j \rVert_p$, and each term of the sum is at most $2^{-j}$.
 3. Yes, since $\lVert f_m - f_n \rVert_\infty \le \sup |f_m - f_n|$.
 :::
 
 ::: answer chk:lsp-dense
 1. $\frac{1}{2n} \le 0.01$ needs $n \ge 50$.
 2. The intervals $[0, 2]$ and $[-h, 2 - h]$ differ by two pieces of length $|h|$, so the norm is $2|h|$.
-3. Since $a^+ - a^- = a$, the difference is $h_1 + \sum_{j < k} (h_{j+1} - h_j) = h_k$.
+3. Since $a^+ - a^- = a$, the difference is $t_1 + \sum_{j < k} (t_{j+1} - t_j) = t_k$.
 :::
 
 ::: answer chk:lsp-modes
@@ -43,12 +43,12 @@ title: Solutions
 ::: answer chk:lsp-hilbert
 1. The constant is $\int_0^1 x^2 \, dx = \frac13$. The squared distance is $\frac15 - \frac19 = \frac{4}{45}$, so the distance is $\frac{2}{3 \sqrt 5} \approx 0.298$.
 2. $\lVert x + y \rVert_\infty = \lVert x - y \rVert_\infty = 1$, so the left side is $2$. The right side is $4$.
-3. $g(x) = x$. The best $C$ is $\lVert g \rVert_2 = \frac{1}{\sqrt 3}$, reached at $f = g$.
+3. $g(x) = x$. The best $A$ is $\lVert g \rVert_2 = \frac{1}{\sqrt 3}$, reached at $f = g$.
 :::
 
 ::: answer chk:lsp-compact
 1. They are bounded, and $\lVert \tau_h f - f \rVert_1 = 2|h|$ for $|h| \le 1$ and each of them. The tails fail: for $k > R$ the whole mass $1$ lies in $|x| > R$.
-2. On $[0, 1 - h]$, $\sin(2 \pi k (x + h)) = -\sin(2 \pi k x)$, so the difference is $-2 s_k$ there. Its squared norm is about $4 \cdot \frac12 = 2$, so the norm is about $\sqrt 2$.
+2. On $[0, 1 - h]$, $\sin(2 \pi k (x + h)) = -\sin(2 \pi k x)$, so the difference is $-2 w_k$ there. Its squared norm is about $4 \cdot \frac12 = 2$, so the norm is about $\sqrt 2$.
 3. Yes. The map $t \mapsto \mathbf{1}_{[0, t]}$ is continuous into $L^1$, since $\lVert \mathbf{1}_{[0, s]} - \mathbf{1}_{[0, t]} \rVert_1 = |s - t|$. So the set is the image of the compact $[0, 1]$, and it is compact.
 :::
 
@@ -81,7 +81,7 @@ $\sum_k k^{-r/p} < \infty$ for $r < \infty$, since $\frac rp > 1$, and $k^{-1/p}
 :::
 
 ::: solution exr:lsp-typewriter
-The function $f_n$ is the indicator of a piece of length $2^{-k}$, with $2^k \le n + 1 < 2^{k+1}$. So $\lVert f_n \rVert_p = 2^{-k/p} \to 0$, and $m\{f_n > \varepsilon\} \le 2^{-k} \to 0$. But $\lVert f_n \rVert_\infty = 1$. The first piece of generation $k$ is $[0, 2^{-k}]$, and these indicators tend to $0$ at every $x > 0$.
+The function $f_n$ is the indicator of a piece of length $2^{-k}$, with $2^k \le n + 1 < 2^{k+1}$. So $\lVert f_n \rVert_p = 2^{-k/p} \to 0$, and $m\{f_n > \varepsilon\} \le 2^{-k} \to 0$. But $\lVert f_n \rVert_\infty = 1$. The first piece of the sweep with pieces of length $2^{-k}$ is $[0, 2^{-k}]$, and these indicators tend to $0$ at every $x > 0$.
 :::
 
 ::: solution exr:lsp-three-holder
@@ -111,7 +111,7 @@ $V_n$ has finite dimension, so it is closed. Let $P f$ be $c_j = n \int_{I_j} f$
 ::: solution exr:lsp-mollify-error
 Let $u = \mathbf{1}_{[0, 1]} * \varphi_\varepsilon$, so $u(x) = \int_{x - 1}^x \varphi_\varepsilon$, and let $\Phi(x) = \int_{-\infty}^x \varphi_\varepsilon$. For $x \le 1 - \varepsilon$, $u(x) = \Phi(x)$, and $\Phi = 1$ on $[\varepsilon, \infty)$. So on $(-\infty, 1 - \varepsilon]$ the error is $\Phi$ for $x < 0$ and $1 - \Phi$ for $x \ge 0$. By Tonelli's theorem,
 $$ \int_{-\infty}^0 \Phi + \int_0^\infty (1 - \Phi) = \int y^- \varphi_\varepsilon(y) \, dy + \int y^+ \varphi_\varepsilon(y) \, dy = \int |y| \varphi_\varepsilon(y) \, dy = \varepsilon \int |y| \varphi(y) \, dy . $$
-Since $\varphi$ is even, $u(1 - x) = u(x)$, and the error on $[\varepsilon, \infty)$ is the same. The two pieces meet only at $\frac12$ when $\varepsilon = \frac12$.
+Since $\varphi$ is even, $u(1 - x) = u(x)$, and the error on $[\varepsilon, \infty)$ is the same. The two pieces $(-\infty, 1 - \varepsilon]$ and $[\varepsilon, \infty)$ cover $\mathbb{R}$ and overlap on $[\varepsilon, 1 - \varepsilon]$, where $u = 1$ and the error is $0$. So the total error is $2 \varepsilon \int |y| \varphi(y) \, dy$.
 :::
 
 ::: solution exr:lsp-compute
@@ -129,7 +129,7 @@ h = Norm(prod, 1) / (Norm(a, p) * Norm(b, q))
 m = Norm(sum, p) / (Norm(a, p) + Norm(b, p))
 ```
 
-For $p = \frac32, 2, 3, 6$ the largest $H$ were $0.980$, $0.989$, $0.984$ and $0.960$, and the largest $M$ were $0.981$, $0.974$, $0.987$ and $0.998$. All are below $1$, as Hölder and Minkowski say, and random vectors rarely come close. Equality in Hölder's inequality holds for $b_i = |a_i|^{p - 1} \operatorname{sign} a_i$, since then $|b|^q = |a|^p$. Equality in Minkowski's inequality holds for $b = 2a$. The tests of the package check both.
+For $p = \frac32, 2, 3, 6$ the largest $H$ were $0.979$, $0.989$, $0.984$ and $0.960$, and the largest $M$ were $0.981$, $0.974$, $0.987$ and $0.998$. All are below $1$, as Hölder and Minkowski say. $H$ stays below $0.99$, while $M$ comes close to $1$ for large $p$. Equality in Hölder's inequality holds for $b_i = |a_i|^{p - 1} \operatorname{sign} a_i$, since then $|b|^q = |a|^p$. Equality in Minkowski's inequality holds for $b = 2a$. The tests of the package check both.
 :::
 
 ::: solution exr:lsp-lean

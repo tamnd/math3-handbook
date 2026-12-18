@@ -7,7 +7,7 @@ n 1_(0, 1/n), the bumps 1_[n, n+1] on R, and the typewriter.
 
 The program checks each counterexample at a large n: the plateaus have sup 1/n and L^1 norm 1; the spikes tend to 0
 at each x in (0, 1] and have L^1 norm 1; the bumps tend to 0 at each x and m{f_n > 1/2} = 1; the typewriter has small
-norms and takes the value 1 at x = 0.3 again in each generation.
+norms and takes the value 1 at x = 0.3 again in each sweep.
 """
 
 from mhb.figlib import FULL, figure

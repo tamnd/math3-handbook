@@ -44,7 +44,7 @@ Let $1 \le p \le \infty$. Call two functions equivalent when they are equal almo
 
 Equivalent functions have the same norm: for $p < \infty$ by @prop:lint-zero-ae applied to $|f|^p$, and for $p = \infty$ because the sets $\{|f| > M\}$ change by a null set. As N3 did for $L^1[a, b]$, we treat a class as a function, and we write $f \in L^p$. We write $L^p(\mathbb{R}^n)$ for Lebesgue measure $m$ on $\mathbb{R}^n$, and $L^p(E)$ for $m$ on a measurable set $E$. Then $L^1(\mu)$ is the space of integrable functions (@def:lint-integrable), with $\lVert f \rVert_1 = \int |f| \, d\mu$.
 
-A function $f \in L^p$ is finite almost everywhere, by @prop:lint-finite-ae applied to $|f|^p$. So the sum $f + g$ of two functions of $L^p$ is defined almost everywhere. It lies in $L^p$: for $p < \infty$,
+A function $f \in L^p$ is finite almost everywhere: for $p < \infty$ by @prop:lint-finite-ae applied to $|f|^p$, and for $p = \infty$ because $|f| \le \lVert f \rVert_\infty$ almost everywhere. So the sum $f + g$ of two functions of $L^p$ is defined almost everywhere. It lies in $L^p$: for $p < \infty$,
 $$ |f + g|^p \le \big( 2 \max(|f|, |g|) \big)^p \le 2^p \big( |f|^p + |g|^p \big) , $$ {#eq:lsp-sum-bound}
 and for $p = \infty$, $|f + g| \le \lVert f \rVert_\infty + \lVert g \rVert_\infty$ almost everywhere. Also $\lVert c f \rVert_p = |c| \, \lVert f \rVert_p$. So $L^p(\mu)$ is a vector space. Finally, $\lVert f \rVert_p = 0$ exactly when $f = 0$ almost everywhere (@prop:lint-zero-ae), that is, when $f$ is the zero of $L^p$. The triangle inequality is the one property of a norm still missing. @sec:lsp-holder proves it, and then $L^p(\mu)$ is a normed space (@def:nsp-normed-space).
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.5pt" height="134.4pt" viewBox="0 0 358.5 134.4">
 <!-- figure n6-lsp-mollifier from figs/N6/n6-lsp-mollifier.py, function mollifier; fig:lsp-mollifier -->
-<metadata id="m3-figure">{"name": "n6-lsp-mollifier", "source": "figs/N6/n6-lsp-mollifier.py", "function": "mollifier", "labels": ["fig:lsp-mollifier"], "sha256": "6418a3f986dd7a6d8015ec0c79359ad33dc8fbdc85221f78d48a69fd3237db43", "alt": "Two panels. Left: three bell-shaped curves centred at 0, of widths 1, 1/2 and 1/4 on each side and heights about 1.7, 3.3 and 6.6; the narrower ones are taller. Right: the dashed indicator of the interval from 0 to 1, and three smooth curves that rise from 0 to 1 near x = 0 and fall back to 0 near x = 1; the narrower the bump, the steeper the rise and the fall."}</metadata>
+<metadata id="m3-figure">{"name": "n6-lsp-mollifier", "source": "figs/N6/n6-lsp-mollifier.py", "function": "mollifier", "labels": ["fig:lsp-mollifier"], "sha256": "27a275adc7303d2bfc8c6f94b04105b80dbb54a4dc8228a4747247cc80b28334", "alt": "Two panels. Left: three bell-shaped curves centred at 0, of total widths 1, 1/2 and 1/4 and heights about 1.7, 3.3 and 6.6; the narrower ones are taller. Right: the dashed indicator of the interval from 0 to 1, and three smooth curves that rise from 0 to 1 near x = 0 and fall back to 0 near x = 1; the narrower the bump, the steeper the rise and the fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

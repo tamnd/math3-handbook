@@ -76,8 +76,8 @@ Let $\varphi$ be a mollifier, $1 \le p < \infty$ and $g \in L^p(\mathbb{R}^n)$. 
 
 ::: proof
 Let $q$ be the conjugate of $p$. By Hölder's inequality, $\int |g(x - y)| \varphi_\varepsilon(y) \, dy \le \lVert g \rVert_p \lVert \varphi_\varepsilon \rVert_q$, which is finite. So $g * \varphi_\varepsilon(x)$ is defined at every $x$, and in the same way
-$$ |g * \varphi_\varepsilon(x + h) - g * \varphi_\varepsilon(x)| \le \int |g(x + h - y) - g(x - y)| \, \varphi_\varepsilon(y) \, dy \le \lVert \tau_h g - g \rVert_p \lVert \varphi_\varepsilon \rVert_q , $$
-which tends to $0$ as $h \to 0$ by @prop:lsp-translation.
+$$ |g * \varphi_\varepsilon(x + z) - g * \varphi_\varepsilon(x)| \le \int |g(x + z - y) - g(x - y)| \, \varphi_\varepsilon(y) \, dy \le \lVert \tau_z g - g \rVert_p \lVert \varphi_\varepsilon \rVert_q , $$
+which tends to $0$ as $z \to 0$ by @prop:lsp-translation.
 
 For the second claim, $g * \varphi_\varepsilon(x) - g(x) = \int \big( g(x - y) - g(x) \big) \varphi_\varepsilon(y) \, dy$, since $\int \varphi_\varepsilon = 1$. The measure $\varphi_\varepsilon(y) \, dy$ is a probability measure, and $t \mapsto |t|^p$ is convex. So Jensen's inequality gives, for almost every $x$,
 $$ |g * \varphi_\varepsilon(x) - g(x)|^p \le \int |g(x - y) - g(x)|^p \, \varphi_\varepsilon(y) \, dy . $$

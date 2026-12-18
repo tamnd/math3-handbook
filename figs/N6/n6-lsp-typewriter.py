@@ -4,8 +4,8 @@ The pieces of [0, 1] are listed as [0, 1/2], [1/2, 1], [0, 1/4], [1/4, 1/2], ...
 length 2^(-k) with 2^k <= n + 1 < 2^(k+1). The figure draws f_1 to f_14, the indicators of the halves, the quarters
 and the eighths, one row for each n from the top, and the dashed line x = 0.3.
 
-The program checks the lengths, that each generation covers [0, 1] once, and that 0.3 lies in exactly one piece of
-each generation.
+The program checks the lengths, that each sweep covers [0, 1] once, and that 0.3 lies in exactly one piece of
+each sweep.
 """
 
 from mhb.figlib import figure

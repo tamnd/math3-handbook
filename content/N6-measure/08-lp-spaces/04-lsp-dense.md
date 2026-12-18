@@ -2,7 +2,7 @@
 title: Dense classes
 ---
 
-The function $f(x) = x$ on $[0, 1]$ is close in $L^1$ to the step function $s$ that is $\frac{i}{n}$ on $[\frac{i}{n}, \frac{i + 1}{n})$. On each piece, $f - s$ rises from $0$ to $\frac1n$, so $\lVert f - s \rVert_1 = n \cdot \frac{1}{2n^2} = \frac{1}{2n}$. This section shows that every function of $L^p$ with $p < \infty$ can be approximated in this way.
+The function $f(x) = x$ on $[0, 1]$ is close in $L^1$ to the step function $s$ that is $\frac{i}{n}$ on $[\frac{i}{n}, \frac{i + 1}{n})$. On each piece, $f - s$ rises from $0$ to $\frac1n$, so $\lVert f - s \rVert_1 = n \cdot \frac{1}{2n^2} = \frac{1}{2n}$. This section shows that every function of $L^p(\mathbb{R}^n)$ with $p < \infty$ can be approximated in this way.
 
 ## The dense classes
 
@@ -26,9 +26,9 @@ For $p = \infty$ the theorem fails. A step function $s$ is $0$ outside a bounded
 
 ## The space $L^1$ of N3
 
-*Proof of @thm:leb-l1-complete.* First, the space $L^1[a, b]$ of N3 is $L^1$ of Lebesgue measure on $[a, b]$. By @sec:lint-riemann, each Lebesgue integrable function of N3 lies in $L^1[a, b]$ with the same integral. Conversely, let $f \in L^1[a, b]$. Extend $f$ by $0$ to $\mathbb{R}$, and cut the step functions of @thm:lsp-dense down to $[a, b]$. With the proof of @thm:lsp-riesz-fischer this gives step functions $h_k$ on $[a, b]$ with $\lVert h_{k+1} - h_k \rVert_1 \le 2^{-k}$ and $h_k \to f$ almost everywhere. Put
-$$ u_k = h_1^+ + \sum_{j < k} (h_{j+1} - h_j)^+ , \qquad v_k = h_1^- + \sum_{j < k} (h_{j+1} - h_j)^- . $$
-These are step functions that increase with $k$, and their integrals are at most $\int |h_1| + 1$. So their limits $u$ and $v$ are upper functions (@def:leb-upper-function), and $f = u - v$ almost everywhere. So $f$ is Lebesgue integrable in the sense of N3 (@def:leb-integrable).
+*Proof of @thm:leb-l1-complete.* First, the space $L^1[a, b]$ of N3 is $L^1$ of Lebesgue measure on $[a, b]$. By @sec:lint-riemann, each Lebesgue integrable function of N3 lies in $L^1[a, b]$ with the same integral. Conversely, let $f \in L^1[a, b]$. Extend $f$ by $0$ to $\mathbb{R}$, and cut the step functions of @thm:lsp-dense down to $[a, b]$. With the proof of @thm:lsp-riesz-fischer this gives step functions $t_k$ on $[a, b]$ with $\lVert t_{k+1} - t_k \rVert_1 \le 2^{-k}$ and $t_k \to f$ almost everywhere. Put
+$$ u_k = t_1^+ + \sum_{j < k} (t_{j+1} - t_j)^+ , \qquad v_k = t_1^- + \sum_{j < k} (t_{j+1} - t_j)^- . $$
+These are step functions that increase with $k$, and their integrals are at most $\int |t_1| + 1$. So their limits $u$ and $v$ are upper functions (@def:leb-upper-function), and $f = u - v$ almost everywhere. So $f$ is Lebesgue integrable in the sense of N3 (@def:leb-integrable).
 
 The two spaces are the same, so @thm:lsp-riesz-fischer says that $L^1[a, b]$ is complete for $d_1(f, g) = \lVert f - g \rVert_1$, and @thm:lsp-dense says that the step functions on $[a, b]$ are dense in it. So $L^1[a, b]$ is a completion of the step functions (@def:cmpl-completion), as N3 stated. $\square$
 
@@ -42,7 +42,7 @@ Let $1 \le p < \infty$ and $f \in L^p(\mathbb{R}^n)$. Then $\lVert \tau_h f - f 
 :::
 
 ::: proof
-Let $g$ be continuous and $0$ outside the ball $|x| \le R$. It is uniformly continuous, so $\omega(\delta) = \sup \{ |g(x) - g(y)| : |x - y| \le \delta \} \to 0$ as $\delta \to 0$. For $|h| \le 1$, the function $\tau_h g - g$ is $0$ outside the ball $|x| \le R + 1$, of measure $c$ say, and $|\tau_h g - g| \le \omega(|h|)$. So $\lVert \tau_h g - g \rVert_p \le \omega(|h|) \, c^{1/p} \to 0$. Now let $\varepsilon > 0$, and choose such a $g$ with $\lVert f - g \rVert_p < \varepsilon$ (@thm:lsp-dense). By Minkowski's inequality,
+Let $g$ be continuous and $0$ outside the ball $|x| \le R$. It is uniformly continuous, so $\omega(\delta) = \sup \{ |g(x) - g(y)| : |x - y| \le \delta \} \to 0$ as $\delta \to 0$. For $|h| \le 1$, the function $\tau_h g - g$ is $0$ outside the ball $B = \{|x| \le R + 1\}$, and $|\tau_h g - g| \le \omega(|h|)$. So $\lVert \tau_h g - g \rVert_p \le \omega(|h|) \, m(B)^{1/p} \to 0$. Now let $\varepsilon > 0$, and choose such a $g$ with $\lVert f - g \rVert_p < \varepsilon$ (@thm:lsp-dense). By Minkowski's inequality,
 $$ \lVert \tau_h f - f \rVert_p \le \lVert \tau_h (f - g) \rVert_p + \lVert \tau_h g - g \rVert_p + \lVert g - f \rVert_p < 2 \varepsilon + \lVert \tau_h g - g \rVert_p , $$
 which is less than $3 \varepsilon$ for small $|h|$.
 :::
@@ -50,5 +50,5 @@ which is less than $3 \varepsilon$ for small $|h|$.
 ::: check chk:lsp-dense
 1. For $f(x) = x$ on $[0, 1]$, how many pieces does the step function of the first paragraph need for $\lVert f - s \rVert_1 \le 0.01$?
 2. Find $\lVert \tau_h f - f \rVert_1$ for $f = \mathbf{1}_{[0, 2]}$ and $|h| \le 2$.
-3. In the proof of @thm:leb-l1-complete, why is $u_k - v_k = h_k$?
+3. In the proof of @thm:leb-l1-complete, why is $u_k - v_k = t_k$?
 :::

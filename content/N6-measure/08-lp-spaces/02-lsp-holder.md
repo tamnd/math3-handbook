@@ -15,11 +15,11 @@ The curve $y = x^{p - 1}$ for $p = 3$, with $a = 1.2$. The area under the curve 
 ::: proposition prop:lsp-young-ab (Young's inequality for products)
 Let $1 < p < \infty$, let $q$ be its conjugate, and let $a, b \ge 0$. Then
 $$ ab \le \frac{a^p}{p} + \frac{b^q}{q} , $$ {#eq:lsp-young-ab}
-with equality only when $b = a^{p - 1}$.
+with equality exactly when $b = a^{p - 1}$.
 :::
 
 ::: proof
-The areas are $\int_0^a x^{p - 1} \, dx = \frac{a^p}{p}$ and $\int_0^b y^{q - 1} \, dy = \frac{b^q}{q}$. Each point $(x, y)$ of the rectangle $[0, a] \times [0, b]$ has $y \le x^{p - 1}$, so it lies under the curve, or $y > x^{p - 1}$, that is, $x < y^{q - 1}$, so it lies to the left of the curve. Hence $ab \le \frac{a^p}{p} + \frac{b^q}{q}$. The difference is the area of the part of the two regions outside the rectangle, and it is $0$ only when the curve passes through the corner $(a, b)$.
+The areas are $\int_0^a x^{p - 1} \, dx = \frac{a^p}{p}$ and $\int_0^b y^{q - 1} \, dy = \frac{b^q}{q}$. Each point $(x, y)$ of the rectangle $[0, a] \times [0, b]$ has $y \le x^{p - 1}$, so it lies under the curve, or $y > x^{p - 1}$, that is, $x < y^{q - 1}$, so it lies to the left of the curve. Hence $ab \le \frac{a^p}{p} + \frac{b^q}{q}$. The two regions meet only on the curve, which has area $0$, so the difference of the two sides is the area of the parts of the regions outside the rectangle. If $b = a^{p - 1}$, the curve passes through the corner $(a, b)$. Then the region under the curve lies below the height $b$, and the region to the left of the curve lies to the left of $x = a$, so the difference is $0$. If $b < a^{p - 1}$, then $b^{q - 1} < a$, and the region under the curve contains the points with $b^{q - 1} < x < a$ and $b < y < x^{p - 1}$. This set has positive area and lies above the rectangle. If $b > a^{p - 1}$, the region to the left of the curve contains in the same way a set of positive area to the right of the rectangle. In both cases the inequality is strict.
 :::
 
 ## Hölder's inequality
@@ -82,7 +82,7 @@ On $(0, 1)$ the function $x^{-a}$ with $a > 0$ lies in $L^p$ exactly when $a p <
 Left: $x^{-1/2}$ on $(0, 1]$ (blue) has area $2$, but its square $x^{-1}$ (orange) has infinite area, so $x^{-1/2}$ lies in $L^1(0, 1)$ and not in $L^2(0, 1)$. Right: $x^{-1}$ on $[1, \infty)$ (blue) has infinite area, but its square $x^{-2}$ (orange) has area $1$, so $x^{-1}$ lies in $L^2(1, \infty)$ and not in $L^1(1, \infty)$.
 :::
 
-On $\mathbb{R}$ neither space contains the other. A finite measure has no tails, and counting measure has no peaks, so in these two cases one inclusion holds.
+Neither of $L^1(\mathbb{R})$ and $L^2(\mathbb{R})$ contains the other. A finite measure has no tails, and counting measure has no peaks, so in these two cases one inclusion holds.
 
 ::: proposition prop:lsp-inclusions (Inclusions)
 Let $1 \le p < r \le \infty$.
@@ -92,7 +92,7 @@ Let $1 \le p < r \le \infty$.
 :::
 
 ::: proof
-1. For $r = \infty$, $\int |f|^p \le \lVert f \rVert_\infty^p \, \mu(X)$. For $r < \infty$, apply Hölder's inequality to $|f|^p \cdot 1$ with the exponent $\frac{r}{p}$ and its conjugate $s$, where $\frac1s = 1 - \frac{p}{r}$:
+1. For $r = \infty$, $\int |f|^p \le \lVert f \rVert_\infty^p \, \mu(X)$. For $r < \infty$, apply Hölder's inequality to $|f|^p \cdot 1$ with the exponent $\frac{r}{p}$ and its conjugate $\frac{r}{r - p}$:
 $$ \int |f|^p \le \Big( \int |f|^r \Big)^{p/r} \mu(X)^{1 - p/r} . $$
 Take the power $\frac1p$ of both sides.
 2. Both sides scale with $x$, so let $\lVert x \rVert_p = 1$. Then each $|x_k| \le 1$, so $|x_k|^r \le |x_k|^p$ and $\sum_k |x_k|^r \le 1$. For $r = \infty$, each $|x_k| \le \lVert x \rVert_p$.

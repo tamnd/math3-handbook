@@ -1,6 +1,6 @@
 // Package lp computes the numbers of N6 Chapter 8: the L^p norms of step
 // functions with the inequalities of Hoelder and Minkowski tested on random
-// pairs (alg:lsp-norms), and the L^1 error of a step function smoothed by a
+// pairs (exr:lsp-compute), and the L^1 error of a step function smoothed by a
 // mollifier (alg:lsp-mollify).
 package lp
 

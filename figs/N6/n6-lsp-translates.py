@@ -1,6 +1,6 @@
 """N6, Chapter 8, fig:lsp-translates. Translates of fast sines.
 
-s_k(x) = sin(2 pi k x) on [0, 1] and 0 elsewhere. The curves are D_k(h) = ||tau_h s_k - s_k||_1 for h in [0, 1/2] and
+w_k(x) = sin(2 pi k x) on [0, 1] and 0 elsewhere. The curves are D_k(h) = ||tau_h w_k - w_k||_1 for h in [0, 1/2] and
 k = 1, 2, 4 (series1 to series3), computed by the midpoint rule on [-h, 1] with 3000 points. Each D_k starts at 0
 and reaches 4/pi at h = 1/(2k).
 
