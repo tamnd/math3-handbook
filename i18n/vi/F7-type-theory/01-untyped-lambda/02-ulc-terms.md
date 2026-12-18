@@ -30,7 +30,7 @@ Cây của $\lambda x.x(\lambda y.yx)z$. Một nút áp dụng @ có hàm ở b�
 
 ## Biến tự do và biến ràng buộc
 
-Một lần xuất hiện của $x$ trong một hạng thức là ràng buộc khi nó nằm trong thân của một $\lambda x$ nào đó phía trên nó trong cây, và là tự do trong trường hợp ngược lại. $\lambda x$ ràng buộc nó là $\lambda x$ gần nhất phía trên nó. Đây là [[bound-variable|biến ràng buộc]] của F1 cho một toán tử ràng buộc mới, và là [[free-occurrence|xuất hiện tự do]] của F2.
+Một lần xuất hiện của $x$ trong một hạng thức là ràng buộc khi nó nằm trong thân của một $\lambda x$ nào đó phía trên nó trong cây, và là tự do trong trường hợp ngược lại. $\lambda x$ ràng buộc nó là toán tử gần nhất phía trên nó. Đây là [[bound-variable|biến ràng buộc]] của F1 cho một toán tử ràng buộc mới, và là [[free-occurrence|xuất hiện tự do]] của F2.
 
 ::: definition def:ulc-free-variables (Biến tự do)
 Tập $\operatorname{FV}(M)$ các biến tự do của một hạng thức $M$ được định nghĩa bằng đệ quy theo $M$:
@@ -38,7 +38,7 @@ $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname
 Một hạng thức $M$ là đóng khi $\operatorname{FV}(M) = \varnothing$.
 :::
 
-Với hạng thức của @fig:ulc-tree, $\operatorname{FV}(\lambda y.yx) = \{ x \}$ và $\operatorname{FV}(\lambda x.x(\lambda y.yx)z) = \{ z \}$. Một biến có thể vừa xuất hiện tự do vừa xuất hiện ràng buộc trong cùng một hạng thức: trong $x(\lambda x.x)$, $x$ thứ nhất là tự do và $x$ thứ hai là ràng buộc.
+Với hạng thức của @fig:ulc-tree, $\operatorname{FV}(\lambda y.yx) = \{ x \}$ và $\operatorname{FV}(\lambda x.x(\lambda y.yx)z) = \{ z \}$. Một biến có thể vừa xuất hiện tự do vừa xuất hiện ràng buộc trong cùng một hạng thức: trong $x(\lambda x.x)$, biến $x$ thứ nhất là tự do và biến thứ hai là ràng buộc.
 
 ## Đổi tên biến ràng buộc
 

@@ -10,7 +10,7 @@ Tên của các biến ràng buộc gây ra toàn bộ công việc của hai m�
 
 ## Chỉ số
 
-Trong cây của một hạng thức, đường đi từ một lần xuất hiện ràng buộc lên tới $\lambda$ của nó đi qua một số nút $\lambda$ khác. Số lượng của chúng xác định toán tử ràng buộc: $0$ cho $\lambda$ gần nhất phía trên lần xuất hiện, $1$ cho $\lambda$ kế tiếp, và cứ thế.
+Trong cây của một hạng thức, đường đi từ một lần xuất hiện ràng buộc lên tới $\lambda$ của nó đi qua một số nút $\lambda$ khác. Số lượng của chúng xác định toán tử ràng buộc: $0$ cho $\lambda$ gần nhất phía trên lần xuất hiện, $1$ cho nút kế tiếp, và cứ thế.
 
 ::: definition def:ulc-de-bruijn (Chỉ số de Bruijn)
 Các hạng thức có chỉ số được định nghĩa bởi các quy tắc sau: mỗi số tự nhiên $i$ là một hạng thức, mỗi biến $x$ là một hạng thức, và nếu $M$ và $N$ là các hạng thức, thì $\lambda.M$ và $M N$ là các hạng thức. Phép dịch $\ulcorner M \urcorner_\Gamma$ của một hạng thức có tên $M$ dưới một danh sách tên $\Gamma = x_{n-1}, \dots, x_1, x_0$, với $x_0$ là tên cuối, được định nghĩa bằng đệ quy theo $M$:
@@ -24,7 +24,7 @@ Phép dịch của $M$ là $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varn
 
 Danh sách $\Gamma$ chứa tên của các nút $\lambda$ phía trên vị trí hiện tại, nút gần nhất ở cuối. Một biến tự do giữ tên của nó, như trong Lean, hệ lưu các biến ràng buộc bằng chỉ số và các biến tự do bằng tên. Các chỉ số bắt đầu từ $0$, như các chỉ số của Lean. Chính de Bruijn bắt đầu từ $1$ [@debruijn1972]. Ví dụ,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
-$x$ thứ nhất nằm dưới một $\lambda$, $\lambda$ của chính nó, nên nó nhận $0$; $x$ thứ hai nằm dưới $\lambda y$ rồi tới $\lambda x$, nên nó nhận $1$. @fig:ulc-de-bruijn cho thấy hạng thức này và một hạng thức tương đương α với nó, có cùng phép dịch. Thêm các ví dụ, như gói in ra:
+Biến $x$ thứ nhất nằm dưới một $\lambda$, của chính nó, nên nó nhận $0$; $x$ thứ hai nằm dưới $\lambda y$ rồi tới $\lambda x$, nên nó nhận $1$. @fig:ulc-de-bruijn cho thấy hạng thức này và một hạng thức tương đương α với nó, có cùng phép dịch. Thêm các ví dụ, như gói in ra:
 
 ```text
 S = λx.λy.λz.xz(yz)   λ.λ.λ.2 0 (1 0)
