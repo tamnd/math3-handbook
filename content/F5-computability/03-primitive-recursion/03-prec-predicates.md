@@ -63,7 +63,7 @@ a bounded minimization with a primitive recursive bound. Then $p_0 = 2$ and $p_{
 @fig:prec-bounded draws the search for $\operatorname{next}(7)$. The bound $7! + 1 = 5041$ is far above the answer $11$, but the bound only has to exist: the search stops at the first hit.
 
 ::: figure fig:prec-bounded {fig=f5-prec-bounded width=1.0}
-The bounded minimization $\mu y \le 7! + 1 \, [\, y > 7 \wedge y \text{ prime} \,]$ as a scan of $y = 0, 1, 2, \dots$. The primes $2$, $3$, $5$ and $7$ fail the test $y > 7$, the numbers $8$, $9$ and $10$ are not prime, and the scan stops at $11$. The bound $5041 = 71^2$ is reached only when the search fails; its prime factor $71$ is larger than $7$, as the proof of @prop:prec-nth-prime promises.
+The bounded minimization $\mu y \le 7! + 1 \, [\, y > 7 \wedge y \text{ prime} \,]$ as a scan of $y = 0, 1, 2, \dots$. The primes $2$, $3$, $5$ and $7$ fail the test $y > 7$, the numbers $8$, $9$ and $10$ are not prime, and the scan stops at $11$. The scan would reach the bound $5041 = 71^2$ only if every smaller $y$ failed; its prime factor $71$ is larger than $7$, as the proof of @prop:prec-nth-prime promises.
 :::
 
 ## Codes are primitive recursive
@@ -86,7 +86,7 @@ $$ \operatorname{lh}(z) = \mu i \le z \, [\, \operatorname{tl}^{(i)}(z) = 0 \,],
 and $\operatorname{entry}(z, i)$ is $\operatorname{hd}(\operatorname{tl}^{(i - 1)}(z))$ when $1 \le i \le \operatorname{lh}(z)$ and $0$ otherwise, a definition by cases.
 :::
 
-F2 numbered the formulas of arithmetic (@def:inc-godel-number), and checked by bounded loops whether a number codes a formula or a derivation. With @thm:prec-closure and @prop:prec-coding, each such check is a primitive recursive predicate. This is the form in which Gödel used it, and Chapter 9 comes back to it.
+F2 numbered the formulas of arithmetic (@def:inc-godel-number), and checked by bounded loops whether a number codes a formula or a derivation. Its codes are products of powers of primes, with the primes counted from $p_1 = 2$ as in Chapter 1, one place later than here. With @thm:prec-closure, @prop:prec-nth-prime and @prop:prec-coding, each such check is a primitive recursive predicate. This is the form in which Gödel used it, and Chapter 9 comes back to it.
 
 ::: check chk:prec-predicates
 1. Compute $\mu y \le 10 \, [\, y^2 > 30 \,]$ and $\mu y \le 4 \, [\, y^2 > 30 \,]$.

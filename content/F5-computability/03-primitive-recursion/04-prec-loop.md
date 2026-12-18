@@ -58,7 +58,7 @@ func RunLoop(p []LInstr, r []int) int {
 The program AddL is $R_0 \leftarrow R_1$ followed by $\mathrm{LOOP}\ R_2\ \mathrm{DO}\ R_0 \leftarrow R_0 + 1\ \mathrm{END}$, of depth $1$. MultL clears $R_0$ and nests a loop on $R_1$ inside a loop on $R_2$, of depth $2$. @fig:prec-loop sets the program FactL for the factorial beside the recursion of @prop:prec-arithmetic. Its outer loop is the recursion on $y$, and the two inner loops are the multiplication. On the input $4$ it carries out $63$ instructions: $4$ outside the outer loop, and $4 + y\bigl(1 + (y - 1)!\bigr)$ in pass $y$, which is $6$, $8$, $13$ and $32$ for $y = 1, 2, 3, 4$.
 
 ::: figure fig:prec-loop {fig=f5-prec-loop width=1.0}
-Left, the LOOP program FactL, of depth $3$. Before pass $y$ of the outer loop, $R_0 = (y - 1)!$. The pass adds $1$ to $R_2$, so $R_2 = y$, saves $R_0$ in $R_3$, and adds $R_3$ to $R_0$ $R_2$ times, so $R_0 = y \cdot (y - 1)! = y!$. Right, the recursion that the program follows, and the registers $R_2$ and $R_0$ after each pass on the input $4$. The run carries out $63$ instructions.
+Left, the LOOP program FactL, of depth $3$. Before pass $y$ of the outer loop, $R_0 = (y - 1)!$. The pass adds $1$ to $R_2$, so $R_2 = y$, saves $R_0$ in $R_3$, clears $R_0$, and adds $R_3$ to $R_0$ $R_2$ times, so $R_0 = y \cdot (y - 1)! = y!$. Right, the recursion that the program follows, and the registers $R_2$ and $R_0$ after each pass on the input $4$. The run carries out $63$ instructions.
 :::
 
 ## LOOP computes the primitive recursive functions
@@ -82,6 +82,7 @@ In each case the program writes only to $R_0$ and to fresh registers, so it does
 *LOOP programs compute primitive recursive functions.* Let $P$ compute $f$, and let it name only registers among $R_0, \dots, R_m$, with $m \ge k$. Write a vector of register values $r = (r_0, \dots, r_m)$, and let $P(r)$ be the vector at the end of the run of $P$ from $r$. We show by induction on $P$ that each component $r \mapsto P(r)_j$, a function of $m + 1$ arguments, is primitive recursive.
 
 - The three simple instructions change one component, to $0$, to $r_i + 1$ or to $r_j$, and keep the others: each component is a projection, a constant or a successor of a projection.
+- The empty program keeps every component, so each component is a projection.
 - A list $I_1 \cdots I_n$ with $n \ge 2$ runs $I_1$ and then the rest, so each component of the result is a composition of the components of the parts.
 - For $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$, let $Q$ have the primitive recursive components $q_0, \dots, q_m$. Code a vector as one number with @prop:prec-coding, $c(r) = \operatorname{code}(r_0, \dots, r_m)$. The iteration $G(r, 0) = c(r)$ and
 $$ G(r, t + 1) = \operatorname{code}\bigl(q_0(e_1, \dots, e_{m + 1}), \dots, q_m(e_1, \dots, e_{m + 1})\bigr), \quad e_j = \operatorname{entry}(G(r, t), j), $$

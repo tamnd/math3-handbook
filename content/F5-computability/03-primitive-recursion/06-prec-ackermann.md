@@ -13,7 +13,7 @@ The equations define a function. Order the pairs lexicographically: $(m', n') < 
 
 ## The rows
 
-Fix $m$ and write $A_m$ for the row $n \mapsto A(m, n)$; this name is used only here. By the last two equations,
+Fix $m$ and write $A_m$ for the row $n \mapsto A(m, n)$. By the last two equations,
 $$ A(m + 1, n) = A_m^{(n + 1)}(1), $$ {#eq:prec-ackermann-iterate}
 the row $A_m$ applied $n + 1$ times to $1$, by induction on $n$. So each row iterates the row before it. From $A_0(n) = n + 1$ we get $A(1, n) = 1 + (n + 1) = n + 2$. Then $A(2, n)$ is $1$ with $2$ added $n + 1$ times, so $A(2, n) = 2n + 3$. In the same way $A(3, n) = 2^{n + 3} - 3$, and $A(4, n)$ is a tower of $n + 3$ twos less $3$ (@exr:prec-row-three, @exr:prec-ackermann-rows). @fig:prec-growth draws the rows on a scale of $\log_2$.
 
@@ -86,7 +86,7 @@ The stack of @alg:prec-ackermann on the input $2, 1$, one column for each step $
 2. $A$ is total by its definition. A register program can keep the stack $a_1, \dots, a_k$, with $a_k$ on top, in one register as the number $\operatorname{code}(a_k, \dots, a_1)$ of @prop:prec-coding, top first. Then popping is $\operatorname{hd}$ and $\operatorname{tl}$, pushing $a$ is $z \mapsto \operatorname{cons}(a, z)$, and the test for two numbers is $\operatorname{lh}(z) \ge 2$. These are computable by @prop:prec-coding and @thm:prec-computable. So @alg:prec-ackermann is a macro program with a loop, and @prop:rgm-macro turns it into a register program. By part 1 it computes $A$.
 :::
 
-The number of passes of the loop of this program is not known in advance; it is $A$ itself that bounds it. Let $N(m, n)$ be the number of steps. By the proof of part 1,
+The number of passes of the loop of this program is not known in advance, and it grows with $A$: a step raises the largest number on the stack by at most $1$, so the run takes at least $A(m, n) - \max(m, n)$ steps (@exr:prec-compute). Let $N(m, n)$ be the number of steps. By the proof of part 1,
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 So $N(1, n) = 2n + 2$, and the rows $m = 2$ and $m = 3$ begin
 
@@ -95,7 +95,7 @@ So $N(1, n) = 2n + 2$, and the rows $m = 2$ and $m = 3$ begin
 | $N(2, n)$ | $5$ | $14$ | $27$ | $44$ | $65$ | $90$ |
 | $N(3, n)$ | $15$ | $106$ | $541$ | $2432$ | $10\,307$ | $42\,438$ |
 
-In these runs the highest stack holds $A(m, n)$ numbers, for instance $5$ for $A(2, 1)$ and $253$ for $A(3, 5)$. The run for $A(4, 1) = 65\,533$ takes $2\,862\,984\,010$ steps. The function `AckSteps` computes $N$ by the recursion, and the test `TestStackTrace` checks it against `AckStack`.
+In these runs the highest stack holds $A(m, n)$ numbers, for instance $5$ for $A(2, 1)$ and $253$ for $A(3, 5)$. The run for $A(4, 1) = 65\,533$ takes $2\,862\,984\,010$ steps. The function `AckSteps` computes $N$ by the recursion, and the test `TestAckermann` checks it against `AckStack`.
 
 ## Growth
 

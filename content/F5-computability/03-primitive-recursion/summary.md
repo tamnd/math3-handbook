@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The initial functions are $\operatorname{zero}$, $\operatorname{succ}$ and the projections $\operatorname{proj}^k_i$. Composition by itself gives only constants and the functions $x_i + c$ (@def:prec-initial).
+- The initial functions are $\operatorname{zero}$, $\operatorname{succ}$ and the projections $\operatorname{proj}^k_i$. Composition by itself gives only constants and the functions $x_i + c$ (@def:prec-initial, @sec:prec-initial).
 - Primitive recursion defines $h(x, 0) = f(x)$ and $h(x, y + 1) = g(x, y, h(x, y))$, a loop that runs $y$ times (@def:prec-primitive-recursion, @eq:prec-schema, @fig:prec-schema). The primitive recursive functions are those that a term built by composition and recursion denotes (@def:prec-primitive-recursive, @fig:prec-tree). They include addition, multiplication, powers, the factorial and truncated subtraction (@prop:prec-arithmetic), and they are total and computable (@alg:prec-eval, @thm:prec-computable).
 - The primitive recursive predicates are closed under the connectives, bounded quantifiers, definition by cases and bounded minimization (@def:prec-bounded-minimization, @thm:prec-closure, @fig:prec-bounded). The primes, $p_n$, the exponents and the codes of sequences of Chapter 1 are primitive recursive (@prop:prec-nth-prime, @prop:prec-coding).
 - LOOP programs, in which the count of passes of each loop is fixed on entry, compute exactly the primitive recursive functions (@def:prec-loop-program, @alg:prec-loop, @thm:prec-loop, @fig:prec-loop). The depth of the loops bounds the growth.

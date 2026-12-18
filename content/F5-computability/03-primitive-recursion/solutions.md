@@ -93,7 +93,7 @@ $g(y, z) = y$ for $y \le 1$, and $g(y, z) = \operatorname{entry}(z, 1) + \operat
 
 ::: solution exr:prec-rows-pr
 1. The row $0$ is $\operatorname{succ}$. If the row $A_m$ has a term $t_m$, then the row $m + 1$ is $t_{m + 1} = \operatorname{Rec}(A(m, 1), t_m \circ \operatorname{proj}^2_2)$: it starts at $A(m + 1, 0) = A(m, 1)$, a fixed number, and its step is $h(n + 1) = A_m(h(n))$, which is @eq:prec-ackermann.
-2. Each row has its own term, and $t_{m + 1}$ contains $t_m$, so the terms grow with $m$. A primitive recursive function of two arguments must be given by one term, in which $m$ is an argument, not a part of the term. @thm:prec-ackermann-dominates shows that no single term will do.
+2. Each row has its own term, and $t_{m + 1}$ contains $t_m$, so the terms grow with $m$. A primitive recursive function of two arguments must be given by one term, in which $m$ is an argument, not a part of the term. @thm:prec-ackermann-not-pr shows that no single term will do.
 :::
 
 ::: solution exr:prec-ackermann-steps
@@ -121,19 +121,19 @@ At the start the registers hold $x_1, \dots, x_k$ and zeros, all at most $B = \m
 ::: solution exr:prec-ackermann-graph
 1. A step changes only the innermost application $A(a_j, b)$. If $a_j = 0$ it replaces it by $b + 1 = A(0, b)$. If $a_j > 0$ and $b = 0$, by $A(a_j - 1, 1) = A(a_j, 0)$. Otherwise by $A(a_j - 1, A(a_j, b - 1)) = A(a_j, b)$. Each is an equation of @eq:prec-ackermann, so the value does not change. By part 1 of @prop:prec-ackermann-monotone each of the $j$ applications adds at least $1$, so the value is at least $b + j$.
 2. The first stack $m, n$ has the value $A(m, n) = v$, and so has every later stack. So $b + j \le v$: the stack has $j + 1 \le v + 1$ numbers, and $b \le v$. The numbers $a_i$ below the top are at most $m$, since a step pushes below the top only $m' - 1$ and $m'$, where $m'$ was there before. A stack with $j$ numbers below the top can be chosen in at most $(m + 1)^j (v + 1)$ ways, and $\sum_{j \le v} (m + 1)^j (v + 1) \le (v + 1)^2 (m + 1)^v$. The run halts, so no stack occurs twice: a repeated stack would repeat the whole run after it. So the run takes fewer than $K(m, v)$ steps.
-3. Code the stack $a_1, \dots, a_j, b$ as $z = \operatorname{code}(b, a_j, \dots, a_1)$. With $b = \operatorname{hd}(z)$, $a = \operatorname{hd}(\operatorname{tl}(z))$ and $r = \operatorname{tl}(\operatorname{tl}(z))$, let $\operatorname{step}(z)$ be $\operatorname{cons}(b + 1, r)$ if $a = 0$, $\operatorname{cons}(1, \operatorname{cons}(a - 1, r))$ if $a > 0 = b$, $\operatorname{cons}(b - 1, \operatorname{cons}(a, \operatorname{cons}(a - 1, r)))$ if $a, b > 0$, and $z$ if $\operatorname{lh}(z) < 2$. This is a definition by cases, so it is primitive recursive, and so is $\operatorname{run}(z, t)$, the step applied $t$ times, by a primitive recursion on $t$. Now
+3. Code the stack $a_1, \dots, a_j, b$ as $z = \operatorname{code}(b, a_j, \dots, a_1)$. With $b = \operatorname{hd}(z)$, $a = \operatorname{hd}(\operatorname{tl}(z))$ and $r = \operatorname{tl}(\operatorname{tl}(z))$, let $\operatorname{step}(z)$ be $z$ if $\operatorname{lh}(z) < 2$, and otherwise $\operatorname{cons}(b + 1, r)$ if $a = 0$, $\operatorname{cons}(1, \operatorname{cons}(a - 1, r))$ if $a > 0 = b$, $\operatorname{cons}(b - 1, \operatorname{cons}(a, \operatorname{cons}(a - 1, r)))$ if $a, b > 0$. This is a definition by cases, so it is primitive recursive, and so is $\operatorname{run}(z, t)$, the step applied $t$ times, by a primitive recursion on $t$. Now
 $$ A(m, n) = v \iff \operatorname{run}\bigl(\operatorname{code}(n, m), K(m, v)\bigr) = \operatorname{code}(v). $$
 If the left side holds, the run ends with $v$ within $K(m, v)$ steps by part 2, and then stays. If the right side holds, the run has ended with $v$, so $A(m, n) = v$. The right side is a primitive recursive predicate of $m, n, v$.
 4. A search $\mu v \le b(m, n) \, [A(m, n) = v]$ needs a primitive recursive bound $b(m, n) \ge A(m, n)$. With such a bound, $n \mapsto A(n, n)$ would be primitive recursive, against @thm:prec-ackermann-not-pr. So no primitive recursive function bounds $A$, and the graph is easy while the function is not.
 :::
 
 ::: solution exr:prec-ackermann1928
-1. In the form in which the paper is usually quoted, $\varphi(a, b, 0) = a + b$, $\varphi(a, 0, 1) = 0$, $\varphi(a, 0, 2) = 1$, $\varphi(a, 0, n) = a$ for $n \ge 3$, and $\varphi(a, b + 1, n + 1) = \varphi(a, \varphi(a, b, n + 1), n)$. Level $1$ adds $a$ to the previous value, starting from $0$, so $\varphi(a, b, 1) = a \cdot b$. Level $2$ multiplies by $a$, starting from $1$, so $\varphi(a, b, 2) = a^b$. Level $3$ raises $a$ to the previous value, starting from $a$, so $\varphi(a, b, 3)$ is a tower of $b + 1$ copies of $a$.
+1. The paper defines $\varphi(a, b, 0) = a + b$, $\varphi(a, 0, 1) = 0$, $\varphi(a, 0, 2) = 1$, $\varphi(a, 0, n) = a$ for $n \ge 3$, and $\varphi(a, b + 1, n + 1) = \varphi(a, \varphi(a, b, n + 1), n)$. Level $1$ adds $a$ to the previous value, starting from $0$, so $\varphi(a, b, 1) = a \cdot b$. Level $2$ multiplies by $a$, starting from $1$, so $\varphi(a, b, 2) = a^b$. Level $3$ raises $a$ to the previous value, starting from $a$, so $\varphi(a, b, 3)$ is a tower of $b + 1$ copies of $a$.
 2. In outline, Ackermann shows that every function built by the recursions of this chapter is bounded by a fixed level of $\varphi$, by induction on its definition, and that $\varphi$ itself is not, since its level is an argument. This is the plan of @thm:prec-ackermann-dominates, with the levels of $\varphi$ in place of the rows of $A$.
 :::
 
 ::: solution exr:prec-peter1935
-1. Accounts of Péter's paper differ on its exact first row, so check it in the paper itself. Robinson starts from $A(0, n) = n + 1$ and $A(m + 1, 0) = A(m, 1)$ [@robinson1948]. With these choices each row is the iterate of the one before, started at $1$, as in @eq:prec-ackermann-iterate, the rows $1$ and $2$ come out as $n + 2$ and $2n + 3$, and the proofs of @sec:prec-ackermann need only the three equations.
+1. Péter writes the rows as functions $\varphi_m$ and starts from $\varphi_0(n) = 2n + 1$, with $\varphi_{m + 1}(0) = \varphi_m(1)$ and $\varphi_{m + 1}(n + 1) = \varphi_m(\varphi_{m + 1}(n))$ [@peter1935, p. 56]. Robinson keeps the last two equations, writes the rows as one function of two arguments, and replaces the first row by $A(0, n) = n + 1$ [@robinson1948]. With these choices each row is the iterate of the one before, started at $1$, as in @eq:prec-ackermann-iterate, the rows $1$ and $2$ come out as $n + 2$ and $2n + 3$, and the proofs of @sec:prec-ackermann need only the three equations.
 2. A diagonal argument needs a list of the primitive recursive functions and a way to evaluate the $e$-th one at $x$. @thm:prec-diagonal takes the list from the codes of terms and evaluates by a program with a stack. Péter wrote before the definitions of computability of 1936, so she could not appeal to a program: she had to show that her diagonal function is given by equations of a recursion, of a kind more general than primitive recursion. The idea, change the $e$-th value of the $e$-th function, is the same.
 :::
 
@@ -144,13 +144,13 @@ If the left side holds, the run ends with $v$ within $K(m, v)$ steps by part 2, 
 :::
 
 ::: solution exr:prec-lean
-`exists_lt_ack_of_nat_primrec` says: if `Nat.Primrec f` for `f : ℕ → ℕ`, then `∃ m, ∀ n, f n < ack m n`. This is @thm:prec-ackermann-dominates for $k = 1$. Mathlib's `Nat.Primrec` works with functions of one argument and codes several arguments by a pairing, which is why one argument suffices. `ack_three` says `ack 3 n = 2 ^ (n + 3) - 3`, and `simp` finishes the arithmetic.
+`exists_lt_ack_of_nat_primrec` says: if `Nat.Primrec f` for `f : ℕ → ℕ`, then `∃ m, ∀ n, f n < ack m n`. This is @thm:prec-ackermann-dominates for $k = 1$. Mathlib's `Nat.Primrec` works with functions of one argument and codes several arguments by a pairing, which is why one argument suffices. `ack_three` says `ack 3 n = 2 ^ (n + 3) - 3`, and `norm_num` rewrites with it and finishes the arithmetic. (`ack_three` is a `simp` lemma, so `simp` by itself also closes the goal.)
 
 ```lean
 import Mathlib
 
 example : ack 3 2 = 29 := by
-  simp [ack_three]
+  norm_num [ack_three]
 
 #check @exists_lt_ack_of_nat_primrec
 #check @not_primrec₂_ack

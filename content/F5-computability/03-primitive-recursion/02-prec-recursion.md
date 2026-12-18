@@ -25,7 +25,7 @@ The **primitive recursive functions** form the smallest class of functions that 
 ## Arithmetic
 
 ::: proposition prop:prec-arithmetic (Arithmetic is primitive recursive)
-The following functions are primitive recursive: $x + y$, $x \cdot y$, $x^y$ with $x^0 = 1$, $x!$, the predecessor $\operatorname{pred}(x) = x \mathbin{\dot -} 1$, the truncated subtraction $x \mathbin{\dot -} y$, the sign $\operatorname{sg}(x)$, which is $0$ for $x = 0$ and $1$ otherwise, $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ and $\max(x, y)$.
+The following functions are primitive recursive: $x + y$, $x \cdot y$, $x^y$ with $x^0 = 1$, $x!$, the predecessor $\operatorname{pred}(x) = x \mathbin{\dot -} 1$, the truncated subtraction $x \mathbin{\dot -} y$, which is $x - y$ if $x \ge y$ and $0$ otherwise, the sign $\operatorname{sg}(x)$, which is $0$ for $x = 0$ and $1$ otherwise, $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ and $\max(x, y)$.
 :::
 
 ::: proof
@@ -46,7 +46,7 @@ Each equation holds by the definition of the function on the left, for instance 
 A term is a tree, and @fig:prec-tree draws the term for $\operatorname{mult}$. Its inner nodes are the rules, and its leaves are initial functions. The same function has other terms; for instance $\operatorname{mult} \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)$ also denotes $x \cdot y$, by the commutative law, but it computes it in another way.
 
 ::: figure fig:prec-tree {fig=f5-prec-tree width=1.0}
-The term $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_3, \operatorname{proj}^3_1))$ as a tree, with the arity of each node in brackets. The subtree $\operatorname{add} = \operatorname{Rec}(\operatorname{proj}^1_1, \operatorname{succ} \circ \operatorname{proj}^3_3)$ has $5$ nodes and the whole tree has $10$. A composition node lists $g$ first and then $f_1, \dots, f_l$.
+The term $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_3, \operatorname{proj}^3_1))$ as a tree, with the arity of each rule node in brackets. The subtree $\operatorname{add} = \operatorname{Rec}(\operatorname{proj}^1_1, \operatorname{succ} \circ \operatorname{proj}^3_3)$ has $5$ nodes and the whole tree has $10$. A composition node lists $g$ first and then $f_1, \dots, f_l$.
 :::
 
 ## Evaluation

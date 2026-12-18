@@ -35,7 +35,7 @@ The function $d(e) = f_e(e) + 1$ is total and computable, and it is not primitiv
 The table $f_e(x)$ for the first seven terms of arity $1$ in the order of their codes, and $x = 0, \dots, 6$. The diagonal cells are tinted, with the values $0, 2, 2, 0, 1, 0, 8$. The last row is $d(x) = f_x(x) + 1$, that is $1, 3, 3, 1, 2, 1, 9$, and it differs from each row $e$ in the column $e$. The full table has a row for every unary primitive recursive function, and $d$ is in none of them.
 :::
 
-The program `TestDiagonal` of the Go package decodes the numbers in order and checks this table.
+The test `TestDiagonal` of the Go package decodes the numbers in order, checks that $d(e) \ne f_e(e)$ and logs the values for $x \le 3$; the figure program computes the columns $x = 4, 5, 6$.
 
 ## What the argument shows
 

@@ -4276,3 +4276,56 @@ symbols:
     meaning: the Lie bracket of the vector fields X and Y
     concept: lie-bracket-vector-fields
     volume: G4
+  # F5 Computability, Chapter 3
+  - latex: '\operatorname{zero}'
+    meaning: the zero function
+    concept: initial-function
+    volume: F5
+  - latex: '\operatorname{succ}'
+    meaning: the successor
+    concept: initial-function
+    volume: F5
+  - latex: '\operatorname{proj}^k_i'
+    meaning: the projection of k arguments onto the i-th
+    concept: initial-function
+    volume: F5
+  - latex: '\operatorname{Rec}(f, g)'
+    meaning: the function given by primitive recursion from f or from the number a, with the step g
+    concept: primitive-recursion
+    volume: F5
+  - latex: 'x \mathbin{\dot -} y'
+    meaning: truncated subtraction, x - y if x >= y and 0 otherwise
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\operatorname{sg}'
+    meaning: the sign, 0 at 0 and 1 elsewhere
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\overline{\operatorname{sg}}'
+    meaning: 1 minus the sign, truncated
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\operatorname{cons}'
+    meaning: putting a number in front of a code
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\operatorname{hd}'
+    meaning: the first entry of a code
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\operatorname{tl}'
+    meaning: the rest of a code, without its first entry
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: '\overline{h}(x, y)'
+    meaning: the history, the code of h(x, y - 1), ..., h(x, 0)
+    concept: course-of-values-recursion
+    volume: F5
+  - latex: '[t]'
+    meaning: the code of the term t
+    concept: primitive-recursive-function
+    volume: F5
+  - latex: 'f_e'
+    meaning: the e-th term of arity 1 in the order of codes
+    concept: primitive-recursive-function
+    volume: F5
