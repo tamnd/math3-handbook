@@ -435,6 +435,28 @@ G4 Chapter 3 chose these words. They are not registry concepts.
 | ambient space | không gian bao quanh |
 | open map | ánh xạ mở |
 
+G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch đơn vị trơn, hàm vét cạn, độ đo không trong đa tạp, định lý Sard, định lý nhúng Whitney, đồng luân trơn, hoành, bậc modulo 2, phép co rút, định lý điểm bất động Brouwer and phép tam giác phân đa tạp.
+
+| English | Vietnamese |
+|---|---|
+| subordinate to (a cover) | phụ thuộc (một phủ), as in G1 |
+| locally finite open refinement | phủ mịn hơn mở hữu hạn địa phương |
+| smooth step, flat function | hàm bậc thang trơn, hàm phẳng |
+| cut-off function | hàm cắt |
+| compact exhaustion | dãy vét cạn compact |
+| zero set, sublevel set | tập không điểm, tập mức dưới |
+| long line | đường thẳng dài |
+| Whitney immersion theorem, Whitney approximation theorem | định lý dìm Whitney, định lý xấp xỉ Whitney |
+| transversality | tính hoành |
+| parity, signed count | tính chẵn lẻ, số đếm có dấu |
+| smooth retract (noun) | co rút trơn |
+| antipodal map | ánh xạ đối tâm |
+| trefoil, crossing (of a knot projection) | nút ba lá, điểm bắt chéo |
+| Whitney trick, double point | thủ thuật Whitney, điểm kép |
+| simplicial approximation | xấp xỉ đơn hình |
+| smooth Urysohn lemma | bổ đề Urysohn trơn |
+| preimage (a point of $F^{-1}(y)$) | tạo ảnh, as in G4 Chapter 2; nghịch ảnh for the set |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
