@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "ce09db98"
+source_hash: "3552050c"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Nhóm $O(2, 1)$ là một đa tạp con nhúng đóng của $M(3, \mathbb{R})$ c
 ::: proof
 Cho $F(A) = A^{\mathsf{T}} J A$, từ $M(3, \mathbb{R})$ vào $\mathrm{Sym}(3)$. Khi đó $dF_A(B) = B^{\mathsf{T}} J A + A^{\mathsf{T}} J B$. Với $A \in O(2, 1)$ và $C \in \mathrm{Sym}(3)$, đặt $B = AJC/2$. Vì $J^2 = I$ và $A^{\mathsf{T}} J A = J$,
 $$ B^{\mathsf{T}} J A + A^{\mathsf{T}} J B = \tfrac12 C J A^{\mathsf{T}} J A + \tfrac12 A^{\mathsf{T}} J A J C = \tfrac12 C J^2 + \tfrac12 J^2 C = C . $$
-Vậy $J$ là một giá trị chính quy của $F$, và $O(2, 1) = F^{-1}(J)$ có số chiều $9 - 6 = 3$. Các ma trận
+Vậy $J$ là một giá trị chính quy của $F$, và $O(2, 1) = F^{-1}(J)$ có số chiều $9 - 6 = 3$. Không gian tiếp xúc của nó tại $I$ là hạt nhân của $dF_I$, tức là không gian các ma trận $B$ với $B^{\mathsf{T}} J + J B = 0$. Các ma trận
 $$ \begin{pmatrix} \cosh s & 0 & \sinh s \\ 0 & 1 & 0 \\ \sinh s & 0 & \cosh s \end{pmatrix} $$
 nằm trong $O(2, 1)$ với mọi $s$, nên nhóm này không bị chặn. Cột thứ ba của $A \in O(2, 1)$ thỏa mãn $a_{13}^2 + a_{23}^2 - a_{33}^2 = -1$, nên $a_{33}^2 \ge 1$. Vậy $O(2, 1)$ là hợp của hai tập đóng $\{ a_{33} \ge 1 \}$ và $\{ a_{33} \le -1 \}$, hai tập này rời nhau, và mỗi tập mở trong $O(2, 1)$.
 :::

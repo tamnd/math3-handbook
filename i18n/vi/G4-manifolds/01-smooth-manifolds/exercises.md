@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/01-smooth-manifolds/exercises.md
-source_hash: "bb5e009f"
+source_hash: "e9b36805"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Cho $V$ là một không gian vectơ thực và $A, B$ là các không gian con 
 :::
 
 ::: exercise exr:smf-gr-dual {level=2}
-Cho $D(S) = S^\perp$ với $S$ là một mặt phẳng qua $0$ trong $\mathbb{R}^3$. Chứng minh rằng $D$ là một song ánh từ $\mathrm{Gr}(2, \mathbb{R}^3)$ lên $\mathbb{R}P^2$. Trong bản đồ của các mặt phẳng $z = ax + by$ (phân tích với $P$ là mặt phẳng $xy$ và $Q$ là trục $z$), hãy biểu diễn $D$ trong bản đồ afin $\varphi_3$, và chứng minh rằng nó trơn với nghịch đảo trơn.
+Cho $D(S) = S^\perp$ với $S$ là một mặt phẳng qua $0$ trong $\mathbb{R}^3$. Chứng minh rằng $D$ là một song ánh từ $\mathrm{Gr}(2, \mathbb{R}^3)$ lên $\mathbb{R}P^2$. Dùng bản đồ của các mặt phẳng $z = ax + by$, lấy từ phân tích với $P$ là mặt phẳng $xy$ và $Q$ là trục $z$. Hãy biểu diễn $D$ trong bản đồ afin $\varphi_3$, và chứng minh rằng nó trơn với nghịch đảo trơn.
 :::
 
 ::: exercise exr:smf-chart-lemma-conditions {level=3}

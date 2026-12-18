@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/02-tangent-spaces/solutions.md
-source_hash: "597a84ab"
+source_hash: "3832ba18"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Với mặt xuyến, $T_{(p, q)}(S^1 \times S^1) \cong T_pS^1 \oplus T_qS^1$, v�
 :::
 
 ::: solution exr:tgt-boundary-diffeo
-Cho $p \in \operatorname{Int} M$, với một bản đồ $\varphi$ biến một lân cận của $p$ vào $\{ x^m > 0 \}$. Giả sử $F(p) \in \partial N$, với một bản đồ $\psi$ sao cho $\psi(F(p)) \in \partial\mathbb{H}^n$. Đặt $\tau = \psi \circ F \circ \varphi^{-1}$ gần $\varphi(p)$, và $\sigma = \varphi \circ F^{-1} \circ \psi^{-1}$ gần $\psi(F(p))$. Cả hai đều trơn, và $\sigma$ mở rộng được thành một ánh xạ trơn $\tilde{\sigma}$ trên một tập mở của $\mathbb{R}^n$. Từ $\tilde{\sigma} \circ \tau = \mathrm{id}$ và $\tau \circ \sigma = \mathrm{id}$, quy tắc dây chuyền cho $D\tilde{\sigma} \, D\tau = I_m$ và $D\tau \, D\tilde{\sigma} = I_n$ tại hai điểm. Vậy $m = n$ và $D\tau(\varphi(p))$ khả nghịch. Chứng minh phần 2 của @thm:tgt-invariance bây giờ áp dụng được từng chữ một: $\tau$ biến một lân cận của $\varphi(p)$ lên một tập mở của $\mathbb{R}^n$ chứa một điểm của $\partial\mathbb{H}^n$, nhưng các giá trị của nó nằm trong $\mathbb{H}^n$.
+Cho $p \in \operatorname{Int} M$, với một bản đồ $\varphi$ biến một lân cận của $p$ vào $\{ x^m > 0 \}$. Giả sử $F(p) \in \partial N$, với một bản đồ $\psi$ sao cho $\psi(F(p)) \in \partial\mathbb{H}^n$. Đặt $\tau = \psi \circ F \circ \varphi^{-1}$ gần $\varphi(p)$, và $\sigma = \varphi \circ F^{-1} \circ \psi^{-1}$ gần $\psi(F(p))$. Cả hai đều trơn, và $\sigma$ mở rộng được thành một ánh xạ trơn $\tilde{\sigma}$ trên một tập mở của $\mathbb{R}^n$. Từ $\tilde{\sigma} \circ \tau = \mathrm{id}$ và $\tau \circ \sigma = \mathrm{id}$, quy tắc dây chuyền cho $D\tilde{\sigma} \, D\tau = I_m$ và $D\tau \, D\tilde{\sigma} = I_n$ tại hai điểm. Vậy $m = n$ và $D\tau(\varphi(p))$ khả nghịch. Chứng minh phần 2 của @thm:tgt-invariance bây giờ áp dụng được từng chữ một. Ánh xạ $\tau$ biến một lân cận của $\varphi(p)$ lên một tập mở của $\mathbb{R}^n$ chứa một điểm của $\partial\mathbb{H}^n$, nhưng các giá trị của nó nằm trong $\mathbb{H}^n$.
 
 Vậy $F(\operatorname{Int} M) \subseteq \operatorname{Int} N$, và cùng lập luận cho $F^{-1}$ cho $F^{-1}(\operatorname{Int} N) \subseteq \operatorname{Int} M$. Do đó $F(\operatorname{Int} M) = \operatorname{Int} N$. Theo @thm:tgt-invariance, $\partial M$ và $\partial N$ là các phần bù, nên $F(\partial M) = \partial N$. Theo @ex:smf-closed-ball, biên của $\bar B^n$ là $S^{n-1}$, nên mỗi vi phôi của $\bar B^n$ biến $S^{n-1}$ lên chính nó.
 :::

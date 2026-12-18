@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "6e365ba3"
+source_hash: "19dc64cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cả hai nhân tử đều trơn, theo giả thiết. Vậy $\psi \circ \varphi^
 Nói chung, tính tương thích không có tính bắc cầu: các bản đồ $t \mapsto t^3$ và $t \mapsto t$ của $\mathbb{R}$ đều tương thích với bản đồ $t \mapsto t^3$ của tập mở $(1, 2)$, nhưng chúng không tương thích với nhau. Bổ đề cần miền của các bản đồ ở giữa phủ $M$.
 
 ::: definition def:smf-maximal-atlas (Tập bản đồ cực đại)
-Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ cực đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn: mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
+Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ cực đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn. Khi đó mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
 :::
 
 ::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ cực đại)

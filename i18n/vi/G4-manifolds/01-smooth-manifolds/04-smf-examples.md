@@ -1,7 +1,7 @@
 ---
 title: Những ví dụ đầu tiên
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "d89ecfa9"
+source_hash: "24653611"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Theo @prop:smf-graph-charts, mỗi $\gamma_i^\pm$ là một phép đồng phôi 
 Hai tập bản đồ có một đặc điểm chung. Mỗi bản đồ là thu hẹp trên $S^n$ của một ánh xạ trơn trên một tập mở của $\mathbb{R}^{n+1}$, và mỗi bản đồ ngược trơn khi xem là ánh xạ vào $\mathbb{R}^{n+1}$. Điều này đủ cho tính tương thích.
 
 ::: lemma lem:smf-ambient-charts (Các bản đồ đến từ không gian bao quanh)
-Cho $M \subseteq \mathbb{R}^N$ là một $n$-đa tạp tôpô với tôpô con. Cho $(U, \varphi)$ và $(V, \psi)$ là các bản đồ của $M$ sao cho $\varphi^{-1}$ và $\psi^{-1}$ trơn khi xem là ánh xạ vào $\mathbb{R}^N$, và $\varphi$ và $\psi$ là thu hẹp của các ánh xạ trơn $\Phi$ và $\Psi$ xác định trên các tập mở $O_\varphi \supseteq U$ và $O_\psi \supseteq V$ của $\mathbb{R}^N$. Khi đó hai bản đồ tương thích trơn.
+Cho $M \subseteq \mathbb{R}^N$ là một $n$-đa tạp tôpô với tôpô con. Cho $(U, \varphi)$ và $(V, \psi)$ là các bản đồ của $M$ sao cho $\varphi^{-1}$ và $\psi^{-1}$ trơn khi xem là ánh xạ vào $\mathbb{R}^N$. Giả sử thêm rằng $\varphi$ và $\psi$ là thu hẹp của các ánh xạ trơn $\Phi$ và $\Psi$ xác định trên các tập mở $O_\varphi \supseteq U$ và $O_\psi \supseteq V$ của $\mathbb{R}^N$. Khi đó hai bản đồ tương thích trơn.
 :::
 
 ::: proof

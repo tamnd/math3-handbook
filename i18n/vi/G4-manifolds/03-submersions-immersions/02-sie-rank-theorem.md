@@ -1,7 +1,7 @@
 ---
 title: Định lý hạng
 source: content/G4-manifolds/03-submersions-immersions/02-sie-rank-theorem.md
-source_hash: "8232a3df"
+source_hash: "42d3c9d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Theo quy tắc dây chuyền, nó bằng $DF$ nhân với ma trận khả nghị
 
 *Bước 4: làm thẳng $S$.* Đặt $\psi(\mathbf{v}, \mathbf{w}) = \big( \mathbf{v}, \mathbf{w} - S(\mathbf{v}) \big)$ trên tập mở $V = W' \times \mathbb{R}^{n-r}$ của $\mathbb{R}^n$. Nó là một vi phôi từ $V$ lên chính nó, với ánh xạ ngược $(\mathbf{v}, \mathbf{w}) \mapsto \big( \mathbf{v}, \mathbf{w} + S(\mathbf{v}) \big)$, nên nó là một bản đồ. Với $(\mathbf{u}, \mathbf{y}) \in W' \times W''$, điểm $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) \big)$ nằm trong $V$, và
 $$ \psi \circ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) - S(\mathbf{u}) \big) = (\mathbf{u}, \mathbf{0}) . $$
-Với $U = \varphi^{-1}(W' \times W'')$, hợp với các bản đồ ban đầu, đây chính là @eq:sie-rank-form.
+Cho $Z \subseteq \mathbb{R}^n$ là ảnh của bản đồ của $N$ tại $F(p)$ ở Bước 1. Các điểm $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y})$ nằm trong $V \cap Z$, và $\psi$ thu hẹp trên tập mở $V \cap Z$ vẫn là một bản đồ. Với $U = \varphi^{-1}(W' \times W'')$, hợp với các bản đồ ban đầu, đây chính là @eq:sie-rank-form.
 :::
 
 ## Phép dìm và phép ngập

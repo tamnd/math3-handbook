@@ -1,7 +1,7 @@
 ---
 title: Vectơ tiếp xúc như vận tốc
 source: content/G4-manifolds/02-tangent-spaces/02-tgt-velocities.md
-source_hash: "c2270aae"
+source_hash: "d521627b"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Có ba lối ra, và cả ba đều xuất hiện trong các sách.
 2. *Vectơ trong bản đồ.* Một vectơ tiếp xúc là một quy tắc cho một vectơ $\mathbf{v}_\varphi \in \mathbb{R}^n$ với mỗi bản đồ $\varphi$ tại $p$, với $\mathbf{v}_\psi = D(\psi \circ \varphi^{-1})(\varphi(p)) \, \mathbf{v}_\varphi$. Đây là định nghĩa của các sách vật lý.
 3. *Đạo hàm tại một điểm.* Một vectơ tiếp xúc là một ánh xạ tuyến tính trên các hàm trơn tuân theo quy tắc tích @eq:tgt-product-rule tại $p$. Nó chỉ dùng $C^\infty(M)$, không cần bản đồ và không cần đường cong.
 
-Ta đi theo lối thứ ba, như Chevalley đã làm [@chevalley1946], vì nó không cần chọn lựa gì. @sec:tgt-derivations định nghĩa đạo hàm tại một điểm và chứng minh rằng chúng tạo thành một không gian vectơ có số chiều $n$. Sau đó @sec:tgt-differential cho thấy hai lối kia cho cùng một không gian: mỗi vận tốc của một đường cong là một đạo hàm tại một điểm, và mỗi đạo hàm tại một điểm có một vectơ trong mỗi bản đồ thay đổi theo quy tắc của lối thứ hai. Với $S^2$, ta được lại mặt phẳng $\mathbf{p}^\perp$.
+Ta đi theo lối thứ ba, như Chevalley đã làm [@chevalley1946], vì nó không cần chọn lựa gì. @sec:tgt-derivations định nghĩa đạo hàm tại một điểm và chứng minh rằng chúng tạo thành một không gian vectơ có số chiều $n$. Sau đó @sec:tgt-differential cho thấy hai lối kia cho cùng một không gian. Mỗi vận tốc của một đường cong là một đạo hàm tại một điểm, và mỗi đạo hàm tại một điểm có một vectơ trong mỗi bản đồ thay đổi theo quy tắc của lối thứ hai. Với $S^2$, ta được lại mặt phẳng $\mathbf{p}^\perp$.
 
 ::: check chk:tgt-velocities
 1. Tìm không gian tiếp xúc của đường tròn $x^2 + y^2 = 1$ tại $(0, 1)$, và một đường cong có vận tốc $(3, 0)$ tại đó.
