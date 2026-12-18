@@ -1,0 +1,9 @@
+title: "Tính độc lập, độ đo tích và luật 0-1 Kolmogorov"
+budget: 30
+concepts: [independent-sigma-algebras, tail-sigma-algebra, tail-event, kolmogorov-zero-one-law, exchangeable-sigma-algebra, hewitt-savage-zero-one-law]
+figures: [p3-indep-opening, p3-indep-generators, p3-indep-grouping, p3-indep-xor, p3-indep-runs, p3-indep-tail, p3-indep-radius, p3-indep-exchange, p3-indep-percolation]
+sources: [borel1909, cantelli1917, kolmogorov1933, erdosrenyi1959, erdosrenyi1970, hewittsavage1955, etemadi1981, harris1960, kesten1980, broadbent1957, durrett2019, williams1991, billingsley1995, mathlib2026]
+source: content/P3-probability-theory/03-independence-zero-one/chapter.yaml
+source_hash: "d0601779"
+translator: agent
+reviewed_by: ""

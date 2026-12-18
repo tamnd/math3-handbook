@@ -523,6 +523,28 @@ P3 Chapter 2 chose these words. They are not registry concepts.
 | line of support | đường thẳng tựa |
 | law of the unconscious statistician | luật của nhà thống kê vô thức, as in P1 |
 
+P3 Chapter 3 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| pairwise independent, mutually independent | độc lập đôi một, độc lập toàn phần |
+| outcome, equally likely | kết cục, đồng khả năng |
+| fair coin, fair bit, fair signs | đồng xu cân đối, bit cân đối, các dấu cân đối |
+| head, tail (of a coin) | mặt ngửa, mặt sấp |
+| longest run (of heads) | chuỗi (mặt ngửa) liên tiếp dài nhất |
+| derandomization | khử ngẫu nhiên |
+| cut (of a graph), max cut | lát cắt, lát cắt lớn |
+| tail variable | biến đuôi |
+| exchangeable event, symmetric set | biến cố khả hoán, tập đối xứng |
+| recurrence (of a random walk) | tính hồi quy |
+| centred terms, three series theorem | các số hạng đã quy tâm, định lý ba chuỗi |
+| bond percolation, square lattice, open cluster | thấm cạnh, lưới vuông, cụm mở |
+| crossing (a box) | băng qua |
+| normal number, normal in base 2 | số chuẩn tắc, chuẩn tắc trong cơ số $2$ |
+| Pólya urn | bình Pólya |
+| backward martingale | martingale ngược |
+| union bound | cận hợp, as in P1 |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

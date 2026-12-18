@@ -1,0 +1,5 @@
+# The labels of figs/P3/p3-indep-opening.py in Vietnamese.
+'toss 1': 'lần tung 1'
+'toss 64': 'lần tung 64'
+'(b)~$2^{14}$ tosses, seed $6$': '(b)~$2^{14}$ lần tung, hạt giống $6$'
+'(a)~the first $64$ tosses, longest run $5$': '(a)~$64$ lần tung đầu, chuỗi liên tiếp dài nhất $5$'
