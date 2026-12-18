@@ -713,6 +713,31 @@ F6 Chapter 3 (Equivalences of categories) chose these words. The registry gives 
 | conjugation (in a group) | phép liên hợp (as in A3; adjunction also reads phép liên hợp, and the context tells them apart) |
 | character group | nhóm các đặc trưng |
 
+F6 Chapter 4 (The Yoneda lemma) chose these words. The registry gives tiền bó, hàm tử biểu diễn được (biểu diễn được), bổ đề Yoneda, phép nhúng Yoneda, phần tử phổ dụng, tính chất phổ dụng and phạm trù các phần tử.
+
+| English | Vietnamese |
+|---|---|
+| morphism of presheaves | cấu xạ tiền bó |
+| representing object | vật biểu diễn |
+| Yoneda map | ánh xạ Yoneda |
+| universal arrow | mũi tên phổ dụng |
+| down-set, down-set embedding | tập dưới, phép nhúng tập dưới |
+| locally small | nhỏ địa phương |
+| proper class | lớp thực sự |
+| test element, test map | phần tử thử, ánh xạ thử |
+| action groupoid | grupoit tác động |
+| right action, left/right multiplication | tác động phải, phép nhân trái/phải |
+| regular representation | biểu diễn chính quy |
+| directed graph, vertex, edge, loop, ends | đồ thị có hướng, đỉnh, cạnh, khuyên, đầu mút |
+| cycle (of a permutation) | chu trình (xích is chain) |
+| word (a string of letters) | xâu |
+| covariant form | dạng hiệp biến |
+| enriched category, linear category | phạm trù làm giàu, phạm trù tuyến tính |
+| functor of points | hàm tử các điểm |
+| gluing condition | điều kiện dán |
+| respects (maps) | tương thích với |
+| Talk about it (exercise heading) | Cùng trao đổi, as in F6 Chapters 1 to 3 |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.

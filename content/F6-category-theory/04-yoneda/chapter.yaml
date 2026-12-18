@@ -1,0 +1,5 @@
+title: The Yoneda lemma
+budget: 30
+concepts: [presheaf, representable-functor, yoneda-lemma, yoneda-embedding, universal-element, universal-property, category-of-elements]
+figures: [f6-yon-cayley, f6-yon-down-sets, f6-yon-representable, f6-yon-sierpinski, f6-yon-lemma, f6-yon-naturality, f6-yon-embedding, f6-yon-universal, f6-yon-elements]
+sources: [cayley1854, yoneda1954, kelly1982, maclane1998, riehl2016, leinster2014, mathlib2026]

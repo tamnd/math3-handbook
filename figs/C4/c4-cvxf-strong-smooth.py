@@ -61,6 +61,6 @@ def strong_smooth(c):
     c.function(low, -4, 5, ymax=YMAX, color="ink", width=0.8, dash="dashed")
     c.function(f, -4, 5, ymax=YMAX)
     c.point((X0, F0), color="accent")
-    c.label((-1.6, up(-1.6)), r"L", pos="left", size="footnotesize")
+    c.label((-3.7, up(-3.7)), r"L", pos="above", size="footnotesize")
     c.label((-3.0, low(-3.0)), r"\mu", pos="below left", size="footnotesize")
-    c.label((4.2, f(4.2)), "f", pos="below right", color="accent")
+    c.label((-3.0, f(-3.0)), "f", pos="below", color="accent")

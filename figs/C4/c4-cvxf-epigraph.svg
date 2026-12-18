@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="164.83pt" viewBox="0 0 377.92 164.83">
 <!-- figure c4-cvxf-epigraph from figs/C4/c4-cvxf-epigraph.py, function epigraph; fig:cvxf-epigraph -->
-<metadata id="m3-figure">{"name": "c4-cvxf-epigraph", "source": "figs/C4/c4-cvxf-epigraph.py", "function": "epigraph", "labels": ["fig:cvxf-epigraph"], "sha256": "b1ee9761288e819debbeef725f3484b51a3fbb79a74a7e5ef1a62632559a4698", "alt": "Two panels. (a) A parabola with its lowest point at height one half, and the region above it tinted. (b) A curve shaped like the letter W, with zeros at -1 and 1 and the height 1 at 0, and the region above it tinted. A dashed segment joins the two zeros; its midpoint, the origin, lies outside the tinted region."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxf-epigraph", "source": "figs/C4/c4-cvxf-epigraph.py", "function": "epigraph", "labels": ["fig:cvxf-epigraph"], "sha256": "f9ee5bd3f60562393a8afa4a788aa6018530a67d3c648c4fd55af6436cf79c6a", "alt": "Two panels. (a) A parabola with its lowest point at height one half, and the region above it tinted. (b) A curve shaped like the letter W, with zeros at -1 and 1 and the height 1 at 0, and the region above it tinted. A dashed segment joins the two zeros; its midpoint, the origin, lies outside the tinted region."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,7 +234,6 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 237.6 -123.25 L 325.76 -123.25 " transform="matrix(0.999, 0, 0, -0.999, -1.593, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 237.6 -124.76 L 237.6 -121.78 " transform="matrix(0.999, 0, 0, -0.999, -1.593, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 325.76 -124.76 L 325.76 -121.78 " transform="matrix(0.999, 0, 0, -0.999, -1.593, 2.553)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 280.18 -82.18 L 283.16 -82.18 " transform="matrix(0.999, 0, 0, -0.999, -1.593, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 280.18 -41.1 L 283.16 -41.1 " transform="matrix(0.999, 0, 0, -0.999, -1.593, 2.553)"/>
 <path fill="#1f2328" d="M 237.46 125.68 C 237.46 124.74 236.7 123.98 235.77 123.98 C 234.83 123.98 234.07 124.74 234.07 125.68 C 234.07 126.61 234.83 127.37 235.77 127.37 C 236.7 127.37 237.46 126.61 237.46 125.68 Z M 237.46 125.68 "/>
 <path fill="#1f2328" d="M 325.52 125.68 C 325.52 124.74 324.77 123.98 323.83 123.98 C 322.9 123.98 322.14 124.74 322.14 125.68 C 322.14 126.61 322.9 127.37 323.83 127.37 C 324.77 127.37 325.52 126.61 325.52 125.68 Z M 325.52 125.68 "/>
@@ -249,9 +248,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="321.982" y="134.815"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="271.8" y="87.057"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="271.8" y="46.033"/>

@@ -1,0 +1,11 @@
+key: kelly1982
+type: book
+authors: [G. M. Kelly]
+title: Basic Concepts of Enriched Category Theory
+publisher: Cambridge University Press
+series: London Mathematical Society Lecture Note Series 64
+year: 1982
+isbn: 978-0-521-28702-9
+url: http://www.tac.mta.ca/tac/reprints/articles/10/tr10.pdf
+open: true
+note: The standard account of categories whose hom-sets are objects of a monoidal category. It was reprinted in 2005 as Reprints in Theory and Applications of Categories 10, free online.

@@ -3628,6 +3628,68 @@
     en: [dual equivalences, dually equivalent]
   home: F6/03-equivalences/06-eqv-duality
   prerequisites: [equivalence-of-categories, opposite-category, contravariant-functor]
+# F6 Chapter 4: The Yoneda lemma
+- id: presheaf
+  term:
+    en: presheaf
+    vi: tiền bó
+  forms:
+    en: [presheaves]
+  home: F6/04-yoneda/02-yon-representable
+  prerequisites: [contravariant-functor, functor-category]
+- id: representable-functor
+  term:
+    en: representable functor
+    vi: hàm tử biểu diễn được
+  forms:
+    en: [representable functors, representable, representable presheaf, representable presheaves]
+    vi: [biểu diễn được]
+  home: F6/04-yoneda/02-yon-representable
+  prerequisites: [presheaf, hom-functor, natural-isomorphism]
+  mathlib: CategoryTheory.Functor.RepresentableBy
+- id: yoneda-lemma
+  term:
+    en: Yoneda lemma
+    vi: bổ đề Yoneda
+  forms:
+    en: [lemma of Yoneda]
+  home: F6/04-yoneda/03-yon-lemma
+  prerequisites: [presheaf, hom-functor, natural-transformation]
+  mathlib: CategoryTheory.yonedaEquiv
+- id: yoneda-embedding
+  term:
+    en: Yoneda embedding
+    vi: phép nhúng Yoneda
+  forms:
+    en: [Yoneda embeddings]
+  home: F6/04-yoneda/04-yon-embedding
+  prerequisites: [yoneda-lemma, fully-faithful-functor, functor-category]
+  mathlib: CategoryTheory.yoneda
+- id: universal-element
+  term:
+    en: universal element
+    vi: phần tử phổ dụng
+  forms:
+    en: [universal elements]
+  home: F6/04-yoneda/05-yon-universal
+  prerequisites: [presheaf, representable-functor]
+- id: universal-property
+  term:
+    en: universal property
+    vi: tính chất phổ dụng
+  forms:
+    en: [universal properties]
+  home: F6/04-yoneda/05-yon-universal
+  prerequisites: [universal-element]
+- id: category-of-elements
+  term:
+    en: category of elements
+    vi: phạm trù các phần tử
+  forms:
+    en: [categories of elements]
+  home: F6/04-yoneda/06-yon-elements
+  prerequisites: [presheaf, category]
+  mathlib: CategoryTheory.Functor.Elements
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

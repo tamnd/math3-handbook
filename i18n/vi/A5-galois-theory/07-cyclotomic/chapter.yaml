@@ -1,0 +1,9 @@
+title: Mở rộng chia đường tròn
+budget: 30
+concepts: [cyclotomic-field, field-cyclotomic-polynomial, gauss-period, abelian-extension, kronecker-weber-theorem]
+figures: [a5-cycl-opening, a5-cycl-phi-table, a5-cycl-divisors, a5-cycl-zeta7-lattices, a5-cycl-zeta8-lattices, a5-cycl-zeta17-chain, a5-cycl-periods-17, a5-cycl-17-gon, a5-cycl-quadratic-period, a5-cycl-mod-q]
+sources: [gauss1801, wantzel1837, kronecker1853, weber1886, kummer1847, dummitfoote2004, irelandrosen1990, cox2011, mathlib2026]
+source: content/A5-galois-theory/07-cyclotomic/chapter.yaml
+source_hash: "d3d9c13c"
+translator: agent
+reviewed_by: ""
