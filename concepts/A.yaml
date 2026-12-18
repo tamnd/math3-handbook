@@ -4188,3 +4188,50 @@
     vi: định lý Kronecker-Weber
   home: A5/07-cyclotomic/06-cycl-quadratic
   prerequisites: [abelian-extension, cyclotomic-field]
+- id: polynomial-discriminant
+  term:
+    en: discriminant of a polynomial
+    vi: biệt thức của đa thức
+  forms:
+    en: [discriminants of polynomials, polynomial discriminant]
+  home: A5/10-computing-galois-groups/01-cgal-discriminant
+  prerequisites: [discriminant, splitting-field, resultant, permutation-sign]
+  mathlib: Cubic.discr
+- id: resolvent-cubic
+  term:
+    en: resolvent cubic
+    vi: giải thức bậc ba
+  forms:
+    en: [resolvent cubics, cubic resolvent]
+  home: A5/10-computing-galois-groups/03-cgal-quartics
+  prerequisites: [polynomial-discriminant, galois-group-of-polynomial]
+- id: resolvent-polynomial
+  term:
+    en: resolvent polynomial
+    vi: giải thức của đa thức
+  forms:
+    en: [resolvent polynomials, resolvent]
+  home: A5/10-computing-galois-groups/06-cgal-resolvents
+  prerequisites: [resolvent-cubic, stabilizer, galois-group-of-polynomial]
+- id: dedekind-reduction-theorem
+  term:
+    en: Dedekind's theorem on reduction modulo p
+    vi: định lý Dedekind về rút gọn modulo p
+  forms:
+    en: [Dedekind's theorem]
+  home: A5/10-computing-galois-groups/04-cgal-reduction
+  prerequisites: [galois-group-of-polynomial, finite-field, frobenius-automorphism, cycle-type]
+- id: chebotarev-density-theorem
+  term:
+    en: Chebotarev's density theorem
+    vi: định lý mật độ Chebotarev
+  forms:
+    en: [Chebotarev density theorem]
+  home: A5/10-computing-galois-groups/05-cgal-chebotarev
+  prerequisites: [dedekind-reduction-theorem, conjugacy-class]
+- id: inverse-galois-problem
+  term:
+    en: inverse Galois problem
+    vi: bài toán Galois ngược
+  home: A5/10-computing-galois-groups/07-cgal-inverse
+  prerequisites: [galois-group, galois-extension]

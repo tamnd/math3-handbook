@@ -481,6 +481,9 @@ symbols:
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
     volume: A1
+    local:
+      - meaning: the resolvent cubic of a quartic
+        scope: A5/10-computing-galois-groups
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -543,6 +546,9 @@ symbols:
     meaning: the sample covariance matrix of a data matrix
     concept: sample-covariance
     volume: A1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -558,6 +564,9 @@ symbols:
     meaning: the line m is perpendicular to the line l, as in m \perp l
     concept: perpendicular
     volume: S12
+    local:
+      - meaning: the measures are mutually singular, as \mu \perp \nu
+        scope: N6/09-radon-nikodym
 
   # S12 Chapter 2
 
@@ -698,6 +707,9 @@ symbols:
     meaning: the significance level of a test
     concept: significance-level-school
     volume: S22
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
 
   # S22 Chapter 11
 
@@ -784,6 +796,8 @@ symbols:
         scope: F3
       - meaning: the matrix or vector of the moduli of the entries, as |A|, with inequalities between such matrices entry by entry
         scope: C3
+      - meaning: the total variation measure \nu^+ + \nu^- of a signed measure, as \lvert \nu \rvert
+        scope: N6/09-radon-nikodym
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -965,6 +979,9 @@ symbols:
     meaning: the value of f at an element, or the image of a set under f
     concept: function
     volume: F1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1241,6 +1258,9 @@ symbols:
     meaning: the derivative in the notation of Leibniz, as df/dx for f'
     concept: derivative
     volume: N1
+    local:
+      - meaning: the Radon-Nikodym derivative of \nu with respect to \mu, as d\nu/d\mu
+        scope: N6/09-radon-nikodym
   # S5 Fractions
   # a form with a dot finds the first entry that matches: the fraction \frac{.}{.} comes after the forms that start
   # with \frac, as \frac{d.}{d.} of N1 above, and not in shelf order
@@ -1313,6 +1333,9 @@ symbols:
     meaning: Euler's constant, the limit of H_n - ln n, about 0.5772
     concept: euler-constant
     volume: N1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -1595,6 +1618,9 @@ symbols:
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
     volume: D1
+    local:
+      - meaning: the discriminant Delta(f) of a polynomial f
+        scope: A5/10-computing-galois-groups
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -1728,6 +1754,9 @@ symbols:
     meaning: the expectation of the random variable X; with a bar, as \mathbb{E}[Y \mid X], the conditional expectation of Y given X (Chapter 8)
     concept: expectation
     volume: P1
+    local:
+      - meaning: the conditional expectation of f given a σ-algebra, as \mathbb{E}[f \mid \mathcal{G}]
+        scope: N6/09-radon-nikodym
   - latex: '\operatorname{Var}(.)'
     meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
@@ -1737,6 +1766,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C3/03-lu-cholesky
+        meaning: the largest entry off the diagonal in column r of the active block, in Bunch-Kaufman pivoting
       - scope: S22/03-standard-deviation
         meaning: the standard deviation of a list, with the divisor n
       - scope: S22/04-normal-curve
@@ -2055,6 +2086,9 @@ symbols:
     meaning: the Laplacian of a function, the trace of its Hessian matrix
     concept: laplacian
     volume: N2
+    local:
+      - meaning: the discriminant of a polynomial f, when f is clear
+        scope: A5/10-computing-galois-groups
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -2287,6 +2321,8 @@ symbols:
     local:
       - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
         scope: A2/06-jordan-form
+      - scope: C3/10-arnoldi-lanczos
+        meaning: the Chebyshev polynomial C_k = T_k of degree k, renamed because T_k is the Lanczos matrix
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -3370,6 +3406,23 @@ symbols:
     local:
       - scope: C3/10-arnoldi-lanczos
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
+  # C3 Numerical Linear Algebra, Chapter 3
+  - latex: 'W_{.}'
+    meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
+    concept: pivot-growth-factor
+    volume: C3
+  - latex: 'b'
+    meaning: the block size of a blocked algorithm
+    concept: blocked-algorithm
+    volume: C3
+  - latex: '\lambda'
+    meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
+    concept: bunch-kaufman-pivoting
+    volume: C3
+  - latex: 'u_f'
+    meaning: the unit roundoff of the precision in which the factors are computed
+    concept: iterative-refinement
+    volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'
     meaning: the normal distribution N_p(mu, Sigma) on R^p with the mean vector mu and the covariance matrix Sigma
@@ -3962,6 +4015,15 @@ symbols:
     meaning: the fixed field of a group H of automorphisms of a field L
     concept: fixed-field
     volume: A5
+  # A5 Galois Theory, Chapter 10
+  - latex: '\delta'
+    meaning: the product of the differences alpha_i - alpha_j with i < j of the roots of a polynomial, whose square is the discriminant up to a factor
+    concept: polynomial-discriminant
+    volume: A5
+  - latex: '\tau F'
+    meaning: the polynomial F with its variables permuted by a permutation tau
+    concept: resolvent-polynomial
+    volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
@@ -4286,6 +4348,23 @@ symbols:
     meaning: the category of finite Boolean algebras and their homomorphisms
     concept: dual-equivalence
     volume: F6
+  # F6 Category Theory, Chapter 4
+  - latex: '\operatorname{Nat}(., .)'
+    meaning: the set of the natural transformations from a functor F to a functor G, as Nat(F, G)
+    concept: yoneda-lemma
+    volume: F6
+  - latex: '\mathsf{y}'
+    meaning: the Yoneda embedding of a category C into the presheaves on C
+    concept: yoneda-embedding
+    volume: F6
+  - latex: '\mathord{\downarrow} .'
+    meaning: the down-set of an element x of a poset, the set of the y with y ≤ x
+    concept: yoneda-embedding
+    volume: F6
+  - latex: '\operatorname{el}(.)'
+    meaning: the category of elements of a presheaf F, as el(F)
+    concept: category-of-elements
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
@@ -4555,3 +4634,40 @@ symbols:
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
     volume: C4
+  # N6 Measure, Chapter 9
+  - latex: '. \cdot \mu'
+    meaning: the signed measure A \mapsto \int_A f \, d\mu, as f \cdot \mu
+    concept: signed-measure
+    volume: N6
+  - latex: '\nu^+'
+    meaning: the positive part of a signed measure \nu
+    concept: jordan-decomposition-of-measure
+    volume: N6
+  - latex: '\nu^-'
+    meaning: the negative part of a signed measure \nu
+    concept: jordan-decomposition-of-measure
+    volume: N6
+  - latex: '. \ll .'
+    meaning: the measure \nu is absolutely continuous with respect to \mu, as \nu \ll \mu
+    concept: absolutely-continuous-measure
+    volume: N6
+  - latex: '\nu_{a}'
+    meaning: the absolutely continuous part of \nu in its Lebesgue decomposition
+    concept: lebesgue-decomposition
+    volume: N6
+  - latex: '\nu_{s}'
+    meaning: the singular part of \nu in its Lebesgue decomposition
+    concept: lebesgue-decomposition
+    volume: N6
+  - latex: '\nu_{ac}'
+    meaning: the absolutely continuous part of a measure on \mathbb{R}
+    concept: lebesgue-decomposition
+    volume: N6
+  - latex: '\nu_{sc}'
+    meaning: the singular continuous part of a measure on \mathbb{R}
+    concept: singular-continuous-measure
+    volume: N6
+  - latex: '\nu_{d}'
+    meaning: the atomic part of a measure on \mathbb{R}
+    concept: lebesgue-decomposition
+    volume: N6

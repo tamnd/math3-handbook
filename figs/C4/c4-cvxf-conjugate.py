@@ -40,15 +40,15 @@ ALT = ("Two panels. (a) The exponential curve with a straight line of slope 2 th
 @figure("c4-cvxf-conjugate", size=(FULL, 2.3), panels=2, aspect="auto", alt=ALT)
 def conjugate(a, b):
     a.view(-2.2, 1.6, -2.0, 4.4)
-    a.axes(-2.0, 1.2, -1.8, 4.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1, 2, 3])
+    a.axes(-2.0, 1.2, -1.8, 4.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[2, 3])
     a.function(lambda x: 2 * x + B, -1.2, 1.2, n=2, color="ink", width=0.7)
     a.function(math.exp, -2.0, 1.2, ymax=4.0)
     a.point((XT, 2), color="accent")
-    a.point((0, B), label=r"2 - 2\log 2", pos="left", size="footnotesize")
+    a.point((0, B), label=r"2 - 2\log 2", pos="below right", size="footnotesize")
     a.label((-1.0, 2 * -1.0 + B), "slope 2", pos="right", size="footnotesize", math=False)
     a.caption = r"$f(x) = e^x$: $f^*(2) = 2 \log 2 - 2$"
     b.view(-1.8, 1.9, -0.4, 2.3)
-    b.axes(-1.6, 1.6, 0, 2.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1])
+    b.axes(-1.6, 1.6, 0, 2.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=())
     b.function(g, -1.6, 1.6, ymax=2.0, color="accent", width=0.8)
     b.function(env, -1.6, 1.6, n=321, ymax=2.0, color="ink", width=1.4)
     b.label((0, 1), "g", pos="above right", color="accent")

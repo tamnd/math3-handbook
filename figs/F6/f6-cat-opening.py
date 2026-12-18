@@ -95,6 +95,7 @@ def opening(pa, pb, pc, pd):
     c = Diagram(pc)
     c.obj("Z", (0.0, 0.0))
     c.obj("P", (0.0, -1.2), r"X \times Y")
+    c.half["P"] = (0.45, c.half["P"][1])       # the estimate counts \times as one character
     c.obj("X", (-1.4, -1.2), "X")
     c.obj("Y", (1.4, -1.2), "Y")
     c.arr("Z", "X", "f", side="right")
@@ -107,6 +108,7 @@ def opening(pa, pb, pc, pd):
     d.obj("a", (-1.3, -1.2), "a")
     d.obj("b", (1.3, -1.2), "b")
     d.obj("j", (0.0, -1.2), r"a \vee b")
+    d.half["j"] = (0.42, d.half["j"][1])       # the estimate counts \vee as one character
     d.obj("c", (0.0, 0.0), "c")
     d.arr("a", "j", "")
     d.arr("b", "j", "")

@@ -17,7 +17,7 @@ ROOTS = [Z ** k * A for k in range(5)]
 assert all(abs(r ** 5 - 2) < 1e-12 for r in ROOTS)
 assert all(abs(ROOTS[k].conjugate() - ROOTS[(-k) % 5]) < 1e-12 for k in range(5))
 
-POS = ["right", "above right", "above left", "below left", "below right"]
+POS = ["above right", "above right", "above left", "below left", "below right"]
 
 ALT = ("The complex plane with a dashed circle of radius about 1.15. Five dots on it form a regular pentagon: alpha 0 "
        "on the positive real axis, alpha 1 and alpha 2 above, alpha 3 and alpha 4 below. Dashed vertical lines join "

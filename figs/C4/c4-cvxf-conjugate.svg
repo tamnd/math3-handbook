@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="162.65pt" viewBox="0 0 377.92 162.65">
 <!-- figure c4-cvxf-conjugate from figs/C4/c4-cvxf-conjugate.py, function conjugate; fig:cvxf-conjugate -->
-<metadata id="m3-figure">{"name": "c4-cvxf-conjugate", "source": "figs/C4/c4-cvxf-conjugate.py", "function": "conjugate", "labels": ["fig:cvxf-conjugate"], "sha256": "18e895eee5d07a6669392cbed45725914619f4daf4ba558fc5b3413ad7b46416", "alt": "Two panels. (a) The exponential curve with a straight line of slope 2 that touches it at x = log 2 and crosses the vertical axis at about 0.61, marked by a dot. (b) A W-shaped curve with zeros at -1 and 1, and a thick curve under it that follows it outside [-1, 1] and runs flat along the horizontal axis between -1 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxf-conjugate", "source": "figs/C4/c4-cvxf-conjugate.py", "function": "conjugate", "labels": ["fig:cvxf-conjugate"], "sha256": "8ad4e4542d6143b4a0f48a466f8543e30f9a476a1779a7967fd0abdc63c65ac0", "alt": "Two panels. (a) The exponential curve with a straight line of slope 2 that touches it at x = log 2 and crosses the vertical axis at about 0.61, marked by a dot. (b) A W-shaped curve with zeros at -1 and 1, and a thick curve under it that follows it outside [-1, 1] and runs flat along the horizontal axis between -1 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,7 +162,6 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 59.59 -97.54 L 59.59 -94.54 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 151.65 -97.54 L 151.65 -94.54 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 104.12 -74.21 L 107.09 -74.21 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 104.12 -52.38 L 107.09 -52.38 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 104.12 -30.56 L 107.09 -30.56 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <path fill="#422c96" d="M 137.55 54.82 C 137.55 53.89 136.8 53.13 135.86 53.13 C 134.93 53.13 134.17 53.89 134.17 54.82 C 134.17 55.76 134.93 56.52 135.86 56.52 C 136.8 56.52 137.55 55.76 137.55 54.82 Z M 137.55 54.82 "/>
@@ -178,9 +177,6 @@
 <use xlink:href="#glyph-1-1" x="148.101" y="107.512"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="96.023" y="79.014"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="96.023" y="57.242"/>
 </g>
 <g fill="#1f2328">
@@ -190,21 +186,21 @@
 <use xlink:href="#glyph-1-4" x="96.787" y="106.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="66.523" y="86.863"/>
+<use xlink:href="#glyph-1-2" x="108.023" y="94.595"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="71.987" y="86.863"/>
+<use xlink:href="#glyph-1-0" x="113.487" y="94.595"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="78.906" y="86.863"/>
+<use xlink:href="#glyph-1-2" x="120.406" y="94.595"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="83.934" y="86.863"/>
-<use xlink:href="#glyph-2-1" x="86.034" y="86.863"/>
-<use xlink:href="#glyph-2-2" x="90.042" y="86.863"/>
+<use xlink:href="#glyph-2-0" x="125.434" y="94.595"/>
+<use xlink:href="#glyph-2-1" x="127.533" y="94.595"/>
+<use xlink:href="#glyph-2-2" x="131.542" y="94.595"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="95.344" y="86.863"/>
+<use xlink:href="#glyph-1-2" x="136.844" y="94.595"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="61.945" y="130.411"/>
@@ -300,7 +296,6 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 237.6 -120.5 L 237.6 -117.5 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 325.76 -120.5 L 325.76 -117.5 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 280.18 -67.27 L 283.16 -67.27 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="369.159" y="123.216"/>
 </g>
@@ -310,9 +305,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="321.833" y="130.396"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="271.707" y="72.084"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-0-8" x="282.915" y="64.299"/>

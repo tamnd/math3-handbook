@@ -75,14 +75,14 @@ def chapter_graph(c):
     c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent", width=0.6, fill=tint("accent", 0.88))
     c.text((x0 + 0.2, y1 - 0.3), PARTS["I"][0], pos="right", color="accent")
     for i, ch in enumerate(PARTS["I"][1]):
-        c.text((x0 + 0.2 + 4.0 * i, y0 + 0.3), ch, pos="right")
+        c.text((x0 + 0.2 + 4.0 * i, y0 + 0.3), r"\strut " + ch, pos="right")
     for p in X:
         name, chapters = PARTS[p]
         x0, y0, x1, y1 = BOX[p]
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="ink", width=0.6, fill="white")
         c.text((x0 + 0.2, y1 - 0.3), name, pos="right", color="accent")
         for i, ch in enumerate(chapters):
-            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), ch, pos="right")
+            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), r"\strut " + ch, pos="right")
     gap = 0.08
     # Part II to Part V, straight up
     xv = BOX["II"][0] + 5.5

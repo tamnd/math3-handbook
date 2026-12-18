@@ -1,0 +1,25 @@
+code: C4
+title: Tối ưu hóa
+slug: optimization
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [N2, N3, A2]
+lean_lib: C4
+chapters:
+  - 01-convex-sets
+  - 02-convex-functions
+  - 03-optimality-kkt
+  - 04-lagrange-duality
+  - 05-linear-programming
+  - 06-gradient-descent
+  - 07-acceleration
+  - 08-newton-quasi-newton
+  - 09-interior-point
+  - 10-proximal-methods
+  - 11-stochastic-gradient
+  - 12-nonconvex
+source: content/C4-optimization/volume.yaml
+source_hash: "e588004d"
+translator: agent
+reviewed_by: ""

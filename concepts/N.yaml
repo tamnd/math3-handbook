@@ -6781,3 +6781,120 @@
     vi: [định lý compact Kolmogorov-Riesz]
   home: N6/08-lp-spaces/08-lsp-compact
   prerequisites: [lp-space, totally-bounded, mollifier]
+- id: signed-measure
+  term:
+    en: signed measure
+    vi: độ đo có dấu
+  forms:
+    en: [signed measures]
+    vi: [các độ đo có dấu]
+  home: N6/09-radon-nikodym/01-radn-signed
+  prerequisites: [measure-on-sigma-algebra, measure-with-density]
+  mathlib: MeasureTheory.SignedMeasure
+- id: positive-set
+  term:
+    en: positive set
+    vi: tập dương
+  forms:
+    en: [positive sets]
+    vi: [các tập dương]
+  home: N6/09-radon-nikodym/01-radn-signed
+  prerequisites: [signed-measure]
+- id: negative-set
+  term:
+    en: negative set
+    vi: tập âm
+  forms:
+    en: [negative sets]
+    vi: [các tập âm]
+  home: N6/09-radon-nikodym/01-radn-signed
+  prerequisites: [signed-measure]
+- id: hahn-decomposition
+  term:
+    en: Hahn decomposition
+    vi: phân tích Hahn
+  forms:
+    en: [Hahn decompositions]
+    vi: [các phân tích Hahn]
+  home: N6/09-radon-nikodym/02-radn-hahn
+  prerequisites: [signed-measure, positive-set, negative-set]
+  mathlib: MeasureTheory.SignedMeasure.exists_compl_positive_negative
+- id: jordan-decomposition-of-measure
+  term:
+    en: Jordan decomposition of a signed measure
+    vi: phân tích Jordan của độ đo có dấu
+  forms:
+    en: [Jordan decomposition of the signed measure]
+    vi: [phân tích Jordan của một độ đo có dấu]
+  home: N6/09-radon-nikodym/03-radn-jordan
+  prerequisites: [signed-measure, hahn-decomposition, mutually-singular-measures, jordan-decomposition]
+  mathlib: MeasureTheory.SignedMeasure.toJordanDecomposition
+- id: total-variation-measure
+  term:
+    en: total variation measure
+    vi: độ đo biến phân toàn phần
+  forms:
+    en: [total variation measures]
+    vi: [các độ đo biến phân toàn phần]
+  home: N6/09-radon-nikodym/03-radn-jordan
+  prerequisites: [jordan-decomposition-of-measure, total-variation]
+  mathlib: MeasureTheory.SignedMeasure.totalVariation
+- id: mutually-singular-measures
+  term:
+    en: mutually singular
+    vi: kỳ dị lẫn nhau
+  forms:
+    en: [mutually singular measures]
+    vi: [các độ đo kỳ dị lẫn nhau]
+  home: N6/09-radon-nikodym/03-radn-jordan
+  prerequisites: [measure-space]
+  mathlib: MeasureTheory.Measure.MutuallySingular
+- id: absolutely-continuous-measure
+  term:
+    en: absolutely continuous measure
+    vi: độ đo liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous, absolutely continuous measures]
+    vi: [liên tục tuyệt đối, các độ đo liên tục tuyệt đối]
+  home: N6/09-radon-nikodym/04-radn-absolute
+  prerequisites: [measure-space, signed-measure]
+  mathlib: MeasureTheory.Measure.AbsolutelyContinuous
+- id: radon-nikodym-derivative
+  term:
+    en: Radon-Nikodym derivative
+    vi: đạo hàm Radon-Nikodym
+  forms:
+    en: [Radon-Nikodym derivatives]
+    vi: [các đạo hàm Radon-Nikodym]
+  home: N6/09-radon-nikodym/05-radn-theorem
+  prerequisites: [absolutely-continuous-measure, sigma-finite-measure, measure-with-density, almost-everywhere]
+  mathlib: MeasureTheory.Measure.rnDeriv
+- id: lebesgue-decomposition
+  term:
+    en: Lebesgue decomposition
+    vi: phân tích Lebesgue
+  forms:
+    en: [Lebesgue decompositions]
+    vi: [các phân tích Lebesgue]
+  home: N6/09-radon-nikodym/06-radn-lebesgue-decomposition
+  prerequisites: [absolutely-continuous-measure, mutually-singular-measures, radon-nikodym-derivative]
+  mathlib: MeasureTheory.Measure.HaveLebesgueDecomposition
+- id: singular-continuous-measure
+  term:
+    en: singular continuous measure
+    vi: độ đo kỳ dị liên tục
+  forms:
+    en: [singular continuous measures, singular continuous]
+    vi: [các độ đo kỳ dị liên tục, kỳ dị liên tục]
+  home: N6/09-radon-nikodym/06-radn-lebesgue-decomposition
+  prerequisites: [mutually-singular-measures, lebesgue-measure, cantor-function]
+- id: conditional-expectation-sigma-algebra
+  term:
+    en: conditional expectation given a σ-algebra
+    vi: kỳ vọng có điều kiện theo một σ-đại số
+  forms:
+    en: [conditional expectations given a σ-algebra]
+    vi: [các kỳ vọng có điều kiện theo một σ-đại số]
+  home: N6/09-radon-nikodym/07-radn-conditional
+  prerequisites: [radon-nikodym-derivative, integrable-function-measure, conditional-expectation]
+  mathlib: MeasureTheory.condExp

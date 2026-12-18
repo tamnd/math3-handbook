@@ -38,7 +38,7 @@ for _ in ORDER:
     REACH |= {(a, d) for a, b in REACH for c, d in REACH if b == c}
 assert USED <= REACH
 
-W, LINE, TOP, GAP, XGAP = 8.6, 0.5, 0.62, 0.8, 0.8
+W, LINE, TOP, GAP, XGAP = 8.6, 0.5, 0.7, 0.8, 0.8
 
 
 def height(p):
@@ -69,9 +69,9 @@ def chapter_graph(c):
         x0, y0, x1, y1 = BOX[p]
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if p == "I" else "ink", width=0.6,
                        fill=tint("accent", 0.88) if p == "I" else "white")
-        c.text((x0 + 0.2, y1 - 0.3), name, pos="right", color="accent")
+        c.text((x0 + 0.2, y1 - 0.36), r"\strut " + name, pos="right", color="accent")
         for i, ch in enumerate(chapters):
-            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), ch, pos="right")
+            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), r"\strut " + ch, pos="right")
     gap = 0.08
     for a, b in ARROWS:
         (ax0, ay0, ax1, ay1), (bx0, by0, bx1, by1) = BOX[a], BOX[b]

@@ -2,7 +2,7 @@
 title: Restarting and interior eigenvalues
 ---
 
-The Arnoldi process stores $k$ vectors and spends $2 n k^{2}$ flops on orthogonalization, and full reorthogonalization gives Lanczos the same costs. For $n = 10^{6}$ the storage limits $k$ to a few hundred. When the wanted Ritz values have not converged by then, we must restart. This section shows how to restart without losing what the basis has found, and how to reach eigenvalues inside the spectrum.
+The Arnoldi process stores $k$ vectors and spends $2 n k^{2}$ flops on orthogonalization, and full reorthogonalization gives Lanczos the same storage and, with two passes, twice the flops. For $n = 10^{6}$ the storage limits $k$ to a few hundred. When the wanted Ritz values have not converged by then, we must restart. This section shows how to restart without losing what the basis has found, and how to reach eigenvalues inside the spectrum.
 
 ## Restarting with a polynomial filter
 
@@ -19,7 +19,7 @@ where $q_{mk}$ is the entry $(m, k)$ of $Q$. Then it runs $p$ more Arnoldi steps
 The exact shifts are the $p$ unwanted Ritz values, the eigenvalues of $H_m$ farthest from the wanted part of the spectrum. They are the usual choice.
 
 ::: theorem thm:arn-implicit-restart (Implicit restart)
-In the setting of @def:arn-implicit-restart, let $\psi(t) = (t - \mu_1) \cdots (t - \mu_p)$, and suppose that $\psi(A) v_1 \ne 0$. Then
+In the setting of @def:arn-implicit-restart, let $\psi(t) = (t - \mu_1) \cdots (t - \mu_p)$. Since $H_m$ is unreduced, $v_1, \dots, A^{m - 1} v_1$ are independent and $\psi(A) v_1 \ne 0$. Then
 
 1. $A V_k^{+} = V_k^{+} H_k^{+} + f_k^{+} e_k^{\mathsf T}$, with $(V_k^{+})^{\mathsf T} V_k^{+} = I$ and $(V_k^{+})^{\mathsf T} f_k^{+} = 0$, so this is an Arnoldi factorization of length $k$;
 2. the first column of $V_k^{+}$ is $v_1^{+} = \pm \psi(A) v_1 / \lVert \psi(A) v_1 \rVert$.
@@ -37,7 +37,7 @@ $$ (A - \mu_{j + 1} I) W_j = W_j Q_{j + 1} R_{j + 1} + f_m b_j^{\mathsf T} = W_{
 The first column gives $(A - \mu_{j + 1} I) w_1^{(j)} = \rho_{j + 1} w_1^{(j + 1)}$, where $\rho_{j + 1}$ is the entry $(1, 1)$ of $R_{j + 1}$ and $w_1^{(j)}$ is the first column of $W_j$. By induction, $\psi(A) v_1 = \rho_1 \cdots \rho_p \, v_1^{+}$. Since $\psi(A) v_1 \ne 0$, the product $\rho_1 \cdots \rho_p$ is not zero, and $v_1^{+}$ is a unit vector. This is part 2.
 :::
 
-If $\psi(A) v_1 = 0$, the start vector lies in a space spanned by eigenvectors for the shifts, and the Krylov space is invariant. With exact shifts, @exr:arn-restart-exact-shift shows that the eigenvalues of $H_k^{+}$ are the $k$ wanted Ritz values of $H_m$.
+With exact shifts, @exr:arn-restart-exact-shift shows that the eigenvalues of $H_k^{+}$ are the $k$ wanted Ritz values of $H_m$.
 
 For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR steps keep it tridiagonal. This is the implicitly restarted Lanczos method of @alg:arn-irlm. The Go function `IRLM` uses full reorthogonalization, which costs little for $m = k + p$ small. The test is $\lVert f_m \rVert \lvert s_{mi} \rvert \le \mathrm{tol} \cdot \lvert \theta_i \rvert$ for each wanted Ritz pair, by @prop:arn-residual.
 
@@ -45,8 +45,8 @@ For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR 
 1. run $m = k + p$ Lanczos steps with full reorthogonalization: $A V_m = V_m T_m + f e_m^{\mathsf T}$
 2. repeat
 3. | find the eigenpairs $(\theta_i, s_i)$ of $T_m$; if the $k$ largest have $\lVert f \rVert \lvert s_{mi} \rvert \le \mathrm{tol} \cdot \lvert \theta_i \rvert$, stop
-4. | $Q \leftarrow I$; for each of the $p$ smallest Ritz values $\mu$
-5. | | factor $T_m - \mu I = Q_j R_j$; $T_m \leftarrow Q_j^{\mathsf T} T_m Q_j$; $Q \leftarrow Q Q_j$
+4. | $Q \leftarrow I$; for $j = 1, \dots, p$, with $\mu_j$ the $j$-th smallest Ritz value
+5. | | factor $T_m - \mu_j I = Q_j R_j$; $T_m \leftarrow Q_j^{\mathsf T} T_m Q_j$; $Q \leftarrow Q Q_j$
 6. | $f \leftarrow t_{k + 1, k} V_m Q e_{k + 1} + q_{mk} f$; $V_k \leftarrow$ the first $k$ columns of $V_m Q$
 7. | extend $V_k$, $T_k$ and $f$ by $p$ Lanczos steps to length $m$
 :::

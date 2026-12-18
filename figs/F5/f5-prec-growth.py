@@ -32,8 +32,9 @@ def growth(c):
         c.path(pts, color=cols[m], width=0.9)
         for p in pts:
             c.point(p, color=cols[m], r=1.1)
-        c.label((pts[-1][0], pts[-1][1] + {0: -0.08, 1: 0.06, 2: 0.04, 3: 0}[m]), f"m = {m}", pos="right",
-                size="footnotesize", color=cols[m])
+        if m != 0:  # the rows m = 0 and m = 1 end 0.01 apart, so they share one label
+            c.label((pts[-1][0], pts[-1][1] + {1: -0.05, 2: 0.07, 3: 0}[m]), "m = 0, 1" if m == 1 else f"m = {m}",
+                    pos="right", size="footnotesize", color=cols[m])
     for n in (0, 1):
         c.point((n * sx, math.log2(ack(4, n)) * sy), color="accent", r=1.6, hollow=True)
     c.label((1 * sx, math.log2(65533) * sy), r"A(4, 1) = 65\,533", pos="right", size="footnotesize",

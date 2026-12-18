@@ -5,10 +5,10 @@ title: Arnoldi and Lanczos
 @fig:arn-opening shows how 30 steps of the Lanczos process find both ends of the spectrum of a sparse matrix of order 10,000.
 
 ::: figure fig:arn-opening {fig=c3-arn-opening width=0.85}
-The Ritz values of $k$ Lanczos steps for the 5-point matrix of the $100 \times 100$ grid, $n = 10{,}000$, for $k = 1, \dots, 30$, from a start vector with pseudo-random entries. The spectrum fills $[0.0019, 7.9981]$, marked at the right. The hollow dot at step 30 marks the Rayleigh quotient of 30 steps of the power method.
+The Ritz values of $k$ Lanczos steps for the 5-point matrix of the $100 \times 100$ grid, $n = 10{,}000$, for $k = 1, \dots, 30$, from a start vector with pseudo-random entries. The spectrum fills $[0.0019, 7.9981]$, marked at the right. The hollow dot right after step 30 marks the Rayleigh quotient of the power method after 30 products.
 :::
 
-A2 introduced the Krylov subspace and the Arnoldi relation. This chapter uses them to find a few eigenvalues of a large sparse matrix. The Arnoldi process builds an orthonormal basis of the Krylov subspace, and the Rayleigh-Ritz procedure takes the eigenvalues of a small matrix as estimates. For a symmetric matrix the small matrix is tridiagonal, the recurrence has three terms, and it is a Gauss quadrature rule. Chebyshev polynomials explain why the ends of the spectrum come first. In floating point the Lanczos vectors lose their orthogonality, and Paige's theory tells how. Restarts keep the storage small. The programs are in `examples/C3/krylov/`.
+A2 introduced the Krylov subspace and the Arnoldi relation. This chapter uses them to find a few eigenvalues of a large sparse matrix. The Arnoldi process builds an orthonormal basis of the Krylov subspace, and the Rayleigh-Ritz procedure takes the eigenvalues of a small matrix as estimates. For a symmetric matrix the small matrix is tridiagonal, the recurrence has three terms, and the small matrix gives a Gauss quadrature rule. Chebyshev polynomials explain why the ends of the spectrum come first. In floating point the Lanczos vectors lose their orthogonality, and Paige's theory tells how. Restarts keep the storage small. The programs are in `examples/C3/krylov/`.
 
 ## Goals
 

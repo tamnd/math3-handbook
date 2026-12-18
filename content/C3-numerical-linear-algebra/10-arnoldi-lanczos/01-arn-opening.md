@@ -8,7 +8,7 @@ They fill the interval $[4 - 4 \cos \pi h, \, 4 + 4 \cos \pi h] = [0.0019, 7.998
 
 The QR algorithm of Chapter 7 finds all of them. It stores $A$ as a dense array of 800 megabytes, and the first stage, the reduction to tridiagonal form, costs about $\frac{4}{3} n^{3} \approx 1.3 \cdot 10^{12}$ flops. A method for a large sparse matrix must use $A$ only through products $x \mapsto Ax$. For this matrix one product costs $2 \cdot 49{,}600$ flops.
 
-The power method of C1 uses only products. From a start vector $x_0$ it forms $x_k = A x_{k - 1} / \lVert A x_{k - 1} \rVert$ and the Rayleigh quotient $x_k^{\mathsf T} A x_k$. Its rate depends on $\lambda_2 / \lambda_1$ (@thm:evc-power-rate). Here the two largest eigenvalues are $\lambda_1 = 7.998065$ and $\lambda_2 = 7.995164$, so $\lambda_2 / \lambda_1 = 0.99964$. After 30 steps the Rayleigh quotient is still 0.142 below $\lambda_1$.
+The power method of C1 uses only products. From a start vector $x_0$ it forms $x_k = A x_{k - 1} / \lVert A x_{k - 1} \rVert$ and the Rayleigh quotient $x_k^{\mathsf T} A x_k$. Its rate depends on $\lambda_2 / \lambda_1$ (@thm:evc-power-rate). Here the two largest eigenvalues are $\lambda_1 = 7.998065$ and $\lambda_2 = 7.995164$, so $\lambda_2 / \lambda_1 = 0.99964$. After 30 products the Rayleigh quotient is still 0.142 below $\lambda_1$.
 
 The power method keeps only the last vector $x_{30}$, but the 30 products span a whole space. The Krylov subspace
 $$ \mathcal{K}_k(A, v) = \operatorname{span} \{ v, A v, \dots, A^{k - 1} v \} $$

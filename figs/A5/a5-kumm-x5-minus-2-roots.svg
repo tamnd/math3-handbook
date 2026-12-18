@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.91pt" height="183.04pt" viewBox="0 0 202.91 183.04">
 <!-- figure a5-kumm-x5-minus-2-roots from figs/A5/a5-kumm-x5-minus-2-roots.py, function roots; fig:kumm-x5-minus-2-roots -->
-<metadata id="m3-figure">{"name": "a5-kumm-x5-minus-2-roots", "source": "figs/A5/a5-kumm-x5-minus-2-roots.py", "function": "roots", "labels": ["fig:kumm-x5-minus-2-roots"], "sha256": "c407a853073f45e6a733b390a1bf731b30e375661802df344f8393e56479ae65", "alt": "The complex plane with a dashed circle of radius about 1.15. Five dots on it form a regular pentagon: alpha 0 on the positive real axis, alpha 1 and alpha 2 above, alpha 3 and alpha 4 below. Dashed vertical lines join alpha 1 to alpha 4 and alpha 2 to alpha 3, the pairs swapped by complex conjugation."}</metadata>
+<metadata id="m3-figure">{"name": "a5-kumm-x5-minus-2-roots", "source": "figs/A5/a5-kumm-x5-minus-2-roots.py", "function": "roots", "labels": ["fig:kumm-x5-minus-2-roots"], "sha256": "b1ec5745aa23ac81113929566a7ed2c9b662987117357fd48e646a38a0386991", "alt": "The complex plane with a dashed circle of radius about 1.15. Five dots on it form a regular pentagon: alpha 0 on the positive real axis, alpha 1 and alpha 2 above, alpha 3 and alpha 4 below. Dashed vertical lines join alpha 1 to alpha 4 and alpha 2 to alpha 3, the pairs swapped by complex conjugation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,10 +64,10 @@
 <use xlink:href="#glyph-0-3" x="79.99" y="11.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="160.565" y="101.905"/>
+<use xlink:href="#glyph-1-0" x="159.409" y="94.491"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="164.811" y="103.779"/>
+<use xlink:href="#glyph-2-0" x="163.655" y="96.364"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="114.629" y="32.924"/>

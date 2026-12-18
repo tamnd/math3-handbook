@@ -68,7 +68,7 @@ def slice_(pa, pb, pc):
     base(pb)
     th = np.linspace(-3 * math.pi, 3 * math.pi, 600)
     curve(pb, th, 1.4 + 0.12 * th / math.pi, color="accent", width=1.1)
-    pb.arrow((0.0, 0.95), (0.0, 0.45), color="ink", label=r"e^{2\pi i t}", pos="right", at=0.45)
+    pb.arrow((0.0, 0.95), (0.0, 0.45), color="ink", label=r"e^{2\pi i t}", pos="right", at=0.7)
     pb.caption = r"$\mathbb{R}$ over $S^1$"
     base(pc)
     th = np.linspace(0, 4 * math.pi, 600)

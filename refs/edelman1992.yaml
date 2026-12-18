@@ -1,0 +1,12 @@
+key: edelman1992
+type: article
+authors: [Alan Edelman]
+title: The complete pivoting conjecture for Gaussian elimination is false
+journal: The Mathematica Journal
+volume: 2
+number: 2
+year: 1992
+pages: 58-61
+url: https://math.mit.edu/~edelman/publications/complete_pivoting.pdf
+open: true
+note: Checks in exact arithmetic, after a small change of the data, that the matrix of order 13 found by Gould has a growth factor larger than 13 under complete pivoting.

@@ -8,7 +8,7 @@ remainder 2 in R3. The program checks the run against the machine of f5kit: 124 
 
 from f5kit import DIV, trace
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FILL, FULL, figure
 
 TR = trace(DIV, 17, 5)
 assert len(TR) == 125 and TR[-1] == (9, (3, 0, 2, 2, 0))
@@ -31,6 +31,7 @@ def division(c):
     c.axes(0, 5.0, 0, 2.15, xlabel="t", ylabel="", xticks=[k / SX for k in range(0, 125, 25)] + [124 / SX],
            xticklabels=[str(k) for k in range(0, 125, 25)] + ["124"], yticks=[k / SY for k in (0, 5, 10, 15)],
            yticklabels=["0", "5", "10", "15"], grid=True)
+    c.rounded_rect(2.45, 1.6, 5.35, 2.42, 0.05, color="white", width=0.1, fill="white", layer=FILL)
     for r in range(4):
         pts = []
         for t, (_, regs) in enumerate(TR):

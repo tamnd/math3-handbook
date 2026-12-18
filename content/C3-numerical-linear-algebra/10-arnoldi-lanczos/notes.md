@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-C. Lanczos published his method in 1950 [@lanczos1950], for symmetric and for nonsymmetric matrices, as a way to find the characteristic polynomial and the eigenvalues of operators. W. E. Arnoldi [@arnoldi1951] gave the orthogonal form for nonsymmetric matrices the next year, and he saw that a few steps can give good approximations to some eigenvalues. For two decades both methods were used as reductions to a small matrix of order $n$, and the loss of orthogonality made Lanczos look unstable. Householder reflections took their place for dense matrices.
+C. Lanczos published his method in 1950 [@lanczos1950], for symmetric and for nonsymmetric matrices, as a way to find the characteristic polynomial and the eigenvalues of operators. W. E. Arnoldi [@arnoldi1951] gave the orthogonal form for nonsymmetric matrices the next year, and he saw that a few steps can give good approximations to some eigenvalues. For two decades both methods were used as reductions to a tridiagonal or Hessenberg matrix of full order $n$, and the loss of orthogonality made Lanczos look unstable. Householder reflections took their place for dense matrices.
 
 C. C. Paige changed this in his thesis of 1971 [@paige1971]. He proved the relations of @thm:arn-paige and showed that the method is useful as an iterative method that stops well before step $n$. He returned to it in 1980 [@paige1980] with the proof that a converged Ritz value lies close to an eigenvalue even after the loss of orthogonality. S. Kaniel [@kaniel1966] gave the first convergence bounds in 1966, and Paige corrected them. Y. Saad [@saad1980] extended them to the other Ritz values and to block methods. B. N. Parlett and D. S. Scott [@parlettscott1979] introduced selective reorthogonalization, and H. D. Simon [@simon1984] partial reorthogonalization.
 
-G. H. Golub and W. Kahan [@golub1965] gave the bidiagonalization for the singular value decomposition. D. C. Sorensen [@sorensen1992] introduced implicit restarts in 1992, and with R. B. Lehoucq and C. Yang he wrote ARPACK [@lehoucq1998]. G. W. Stewart [@stewart2002] proposed the Krylov-Schur method ten years later.
+G. H. Golub and W. Kahan [@golub1965] gave the bidiagonalization for the singular value decomposition, which Chapter 12 uses for LSQR. D. C. Sorensen [@sorensen1992] introduced implicit restarts in 1992, and with R. B. Lehoucq and C. Yang he wrote ARPACK [@lehoucq1998]. G. W. Stewart [@stewart2002] proposed the Krylov-Schur method ten years later.
 
 ## Where it goes
 

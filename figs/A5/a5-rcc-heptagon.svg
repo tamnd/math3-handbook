@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.77pt" height="187.25pt" viewBox="0 0 211.77 187.25">
 <!-- figure a5-rcc-heptagon from figs/A5/a5-rcc-heptagon.py, function heptagon; fig:rcc-heptagon -->
-<metadata id="m3-figure">{"name": "a5-rcc-heptagon", "source": "figs/A5/a5-rcc-heptagon.py", "function": "heptagon", "labels": ["fig:rcc-heptagon"], "sha256": "19ad9608740a909db6f295bea68cc6cc9f43f508be3f5f5e2edcb6b85aefb3a8", "alt": "The unit circle with the seven corners zeta to the k of the regular heptagon, starting at 1 on the right. Three vertical dashed chords join zeta to the k and zeta to the 7 minus k for k = 1, 2, 3 and cross the real axis at the marked points eta 1 over 2, eta 2 over 2 and eta 3 over 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-rcc-heptagon", "source": "figs/A5/a5-rcc-heptagon.py", "function": "heptagon", "labels": ["fig:rcc-heptagon"], "sha256": "93d6ac1058d0f04e5ec1ff3c7211abaae8676587314cc5d77f5691ff95d2ec3a", "alt": "The unit circle with the seven corners zeta to the k of the regular heptagon, starting at 1 on the right. Three vertical dashed chords join zeta to the k and zeta to the 7 minus k for k = 1, 2, 3 and cross the real axis at the marked points eta 1 over 2, eta 2 over 2 and eta 3 over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -73,27 +73,27 @@
 <use xlink:href="#glyph-0-1" x="159.002" y="107.857"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="75.816" y="99.937"/>
+<use xlink:href="#glyph-0-0" x="91.736" y="99.937"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="78.406" y="101.188"/>
+<use xlink:href="#glyph-1-1" x="94.326" y="101.188"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.92 71.77 L -67.5 71.77 " transform="matrix(0.996, 0, 0, -0.996, 148.446, 173.465)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.92 71.77 L -67.51 71.77 " transform="matrix(0.996, 0, 0, -0.996, 164.366, 173.465)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="77.128" y="107.857"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="22.934" y="99.937"/>
+<use xlink:href="#glyph-0-1" x="93.048" y="107.857"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="25.524" y="101.188"/>
-</g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.92 71.77 L -67.51 71.77 " transform="matrix(0.996, 0, 0, -0.996, 95.564, 173.465)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="24.246" y="107.857"/>
+<use xlink:href="#glyph-0-0" x="38.854" y="99.937"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="187.217" y="95.671"/>
+<use xlink:href="#glyph-1-2" x="41.444" y="101.188"/>
+</g>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.92 71.77 L -67.51 71.77 " transform="matrix(0.996, 0, 0, -0.996, 111.484, 173.465)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="40.166" y="107.857"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="186.342" y="89.134"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="156.442" y="25.867"/>

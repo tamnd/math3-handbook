@@ -63,11 +63,11 @@ def opening(a, b, c, d):
 
     c.segment((-0.3, 0), (1.5, 0), color="muted", width=0.4)
     c.segment((0, -0.3), (0, 1.5), color="muted", width=0.4)
-    c.arrow((0, 0), (1, 0), color="ink", width=0.9, label="e_1", pos="below")
+    c.arrow((0, 0), (1, 0), color="ink", width=0.9, label="e_1", pos="above left")
     c.arrow((0, 0), (0, 1), color="ink", width=0.9, label="e_2", pos="left")
     c.path([(0.08, 1.0), (0.75, 0.75), (1.0, 0.1)], smooth=True, color="accent", width=0.8, arrow="->")
     c.path([(0.95, -0.1), (0.5, -0.3), (0.08, -0.08)], smooth=True, color="accent", width=0.8, arrow="->")
-    c.label((0.65, 0.7), "E_{12}", pos="above right", color="accent", size="footnotesize")
+    c.label((1.02, 0.75), "E_{12}", pos="right", color="accent", size="footnotesize")
     c.caption = r"$M_2(k)$ on $k^2$"
 
     rows = [["1", "i", "-1"], ["j", "k", "-j"]]

@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:arn-finite
 1. The component is at most about $\varepsilon_{\mathrm{mach}} \lVert A \rVert / 10^{-10} = 2.2 \cdot 10^{-16} \cdot 8 / 10^{-10} \approx 1.8 \cdot 10^{-5}$.
-2. In exact arithmetic $T_k$ has positive $\beta_j$, and an unreduced symmetric tridiagonal matrix has distinct eigenvalues. Also $\mathcal{K}_k$ holds only one direction of each eigenspace, so one eigenvalue cannot be found twice.
+2. In exact arithmetic $\mathcal{K}_k$ holds only one direction of each eigenspace, so by interlacing one eigenvalue cannot be found twice.
 3. By @eq:arn-paige, the new vector gains components only along the converged Ritz vectors, and there are few of them.
 :::
 
@@ -57,7 +57,7 @@ title: Solutions
 ::: solution exr:arn-arnoldi-cost
 1. Products: $300 \cdot 10^{7} = 3 \cdot 10^{9}$ flops. Gram-Schmidt: $2 n k (k + 1) = 1.806 \cdot 10^{11}$ flops. Storage: 301 vectors of 8 megabytes, 2408 megabytes.
 2. Each step costs $10 n + 9 n$ flops, so $300 \cdot 1.9 \cdot 10^{7} = 5.7 \cdot 10^{9}$ flops. The process keeps three vectors, 24 megabytes.
-3. The 31 vectors of $V_{31}$ and the residual take about 248 megabytes.
+3. The 30 vectors of $V_{30}$ and the residual, 31 vectors in all, take about 248 megabytes.
 :::
 
 ::: solution exr:arn-breakdown
@@ -80,8 +80,8 @@ $T_k$ is the leading $k \times k$ block of the symmetric $T_{k + 1}$, so @cor:ma
 :::
 
 ::: solution exr:arn-kaniel-paige-vector
-1. $\tan^{2} \angle(y, u_1) = \sum_{i \ge 2} c_i^{2} p(\lambda_i)^{2} / (c_1^{2} p(\lambda_1)^{2}) \le \tan^{2} \phi_1 / T_{k - 1}(1 + 2 \gamma)^{2}$, since $\lvert p(\lambda_i) \rvert \le 1$ for $i \ge 2$.
-2. $\tan \phi_1 = \sqrt{99}$ and $T_{29}(1 + 2/98) = 173.44$, so the bound is $0.0574$.
+1. $\tan^{2} \angle(y, u_1) = \sum_{i \ge 2} c_i^{2} p(\lambda_i)^{2} / (c_1^{2} p(\lambda_1)^{2}) \le \tan^{2} \phi_1 / C_{k - 1}(1 + 2 \gamma)^{2}$, since $\lvert p(\lambda_i) \rvert \le 1$ for $i \ge 2$.
+2. $\tan \phi_1 = \sqrt{99}$ and $C_{29}(1 + 2/98) = 173.44$, so the bound is $0.0574$.
 3. This is the computation of the proof of @thm:arn-kaniel-paige. With part 1 it gives the bound $99 \cdot 0.0574^{2} = 0.33$ for the example.
 :::
 
@@ -99,7 +99,7 @@ $T_k$ is the leading $k \times k$ block of the symmetric $T_{k + 1}$, so @cor:ma
 
 ::: solution exr:arn-compute-laplacian
 1. The eigenvalues are $4 - 2 \cos(i \pi / 31) - 2 \cos(j \pi / 31)$. The ten largest distinct ones are 7.979477, 7.948799, 7.918120, 7.898017, 7.867338, 7.827654, 7.816557, 7.796976, 7.746194 and 7.738432. Those with $i \ne j$ are double.
-2. With the start vector of the package, both modes give the same counts: 2 at $k = 80$, 4 at $k = 100$, 6 at $k = 120$ and 10 at $k = 150$. Up to $k = 150$ the loss of orthogonality does not change the Ritz values that matter.
+2. With the start vector `lcg(900, 1)` of `krylov_test.go`, both modes give the same counts: 2 at $k = 80$, 4 at $k = 100$, 6 at $k = 120$ and 10 at $k = 150$. Up to $k = 150$ the loss of orthogonality does not change the Ritz values that matter.
 3. Without reorthogonalization there are 2 copies of 7.979477 and 2 of 7.948799. With full reorthogonalization there is 1 copy of 7.979477 and 2 of 7.948799. The eigenvalue 7.979477 is simple, so its second copy is a ghost. The eigenvalue 7.948799 is double, and rounding errors bring in the second eigenvector of its eigenspace. Without the full run we could not tell the two cases apart. The Go test `TestComputeExercise` checks these numbers.
 :::
 

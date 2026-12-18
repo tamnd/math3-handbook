@@ -1,0 +1,10 @@
+key: malle1999
+type: book
+authors: [Gunter Malle, B. Heinrich Matzat]
+title: Inverse Galois Theory
+publisher: Springer
+series: Springer Monographs in Mathematics
+year: 1999
+isbn: 3-540-62890-8
+open: false
+note: The standard monograph on the inverse Galois problem. It treats rigidity, the realization of many finite simple groups over the rationals, embedding problems and Shafarevich's theorem on solvable groups.

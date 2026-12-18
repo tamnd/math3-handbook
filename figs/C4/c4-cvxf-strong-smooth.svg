@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="174.46pt" viewBox="0 0 302.5 174.46">
 <!-- figure c4-cvxf-strong-smooth from figs/C4/c4-cvxf-strong-smooth.py, function strong_smooth; fig:cvxf-strong-smooth -->
-<metadata id="m3-figure">{"name": "c4-cvxf-strong-smooth", "source": "figs/C4/c4-cvxf-strong-smooth.py", "function": "strong_smooth", "labels": ["fig:cvxf-strong-smooth"], "sha256": "8910a76c19615fb27c4e3676e61881ae55c908a4d20da9ce4cbc8145511838b9", "alt": "A convex curve, rising from left to right, with two parabolas that touch it at x = 1. The wider parabola lies below the curve and the narrower one above it. A dashed straight line, the tangent at x = 1, lies below all three."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxf-strong-smooth", "source": "figs/C4/c4-cvxf-strong-smooth.py", "function": "strong_smooth", "labels": ["fig:cvxf-strong-smooth"], "sha256": "6aa97a80966f2e293ca45e2c14e1f75002518cf06915009fb45fe013bf05812e", "alt": "A convex curve, rising from left to right, with two parabolas that touch it at x = 1. The wider parabola lies below the curve and the narrower one above it. A dashed straight line, the tangent at x = 1, lies below all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,12 +106,12 @@
 <use xlink:href="#glyph-1-4" x="126.983" y="153.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="77.155" y="135.869"/>
+<use xlink:href="#glyph-1-5" x="18.976" y="96.222"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="35.092" y="167.223"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-1" x="265.8" y="21.358"/>
+<use xlink:href="#glyph-0-1" x="39.869" y="133.746"/>
 </g>
 </svg>

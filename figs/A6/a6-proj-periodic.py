@@ -38,7 +38,7 @@ def periodic(c):
         c.point((x, 0.0), "x", pos="right", color="accent", lcolor="accent", r=2.0)
         c.label((x, -0.75), "R", pos="center")
         if k + 1 < len(xs):
-            c.arrow((x + 0.12, 0.92), (xs[k + 1] - 0.12, 0.08), color="accent", width=0.8)
+            c.arrow((x + 0.15, 0.82), (xs[k + 1] - 0.12, 0.08), color="accent", width=0.8)
             c.label((x + STEP / 2, 0.5), r"\cdot x", pos="above right", color="accent", size="footnotesize")
     c.label((-1.25, 0.75), r"\cdots", pos="center")
     c.arrow((-0.95, 0.6), (-0.12, 0.08), width=0.8, color="accent")
@@ -46,7 +46,7 @@ def periodic(c):
     c.rounded_rect(xk - 0.45, 0.6, xk + 0.45, 1.4, 0.15, color="muted", width=0.5)
     c.point((xk, 1.0), "1", pos="right", r=2.0)
     c.label((xk, -0.75), "k", pos="center")
-    c.arrow((xs[-1] + 0.3, 1.0), (xk - 0.12, 1.0), width=0.8)
+    c.arrow((xs[-1] + 0.5, 1.0), (xk - 0.12, 1.0), width=0.8)
     c.label((xs[-1] + STEP / 2, 1.15), r"\varepsilon", pos="above", size="footnotesize")
     c.label((xk + 1.2, 1.0), "0", pos="center")
     c.arrow((xk + 0.55, 1.0), (xk + 1.0, 1.0), width=0.6)

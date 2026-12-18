@@ -16,7 +16,8 @@ ROOTS = [T, W * T, W * W * T]
 assert all(abs(z ** 3 - 2) < 1e-12 for z in ROOTS)
 assert [abs(z.imag) < 1e-12 for z in ROOTS] == [True, False, False]
 NAMES = [r"\theta", r"\omega\theta", r"\omega^2\theta"]
-POS = ["above right", "above right", "below right"]
+# omega theta and omega^2 theta are labelled outside the circle: to their right the labels lay on it.
+POS = ["above right", "above left", "below left"]
 
 ALT = ("Two copies of the complex plane with the three cube roots of 2: theta on the positive real axis, omega "
        "theta up and to the left, omega squared theta down and to the left. Left, for Q of the cube root of 2: the "

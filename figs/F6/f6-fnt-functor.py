@@ -26,7 +26,7 @@ for (a, b) in THREE:
         if b == c:
             assert F((a, d)) == (F((a, b))[0], F((c, d))[1])            # composites go to composites
 
-ALT = ("Left: three dots 0, 1, 2 in a row with arrows 0 to 1, 1 to 2 and a bent arrow 0 to 2. Right: two dots 0 "
+ALT = ("Left: the objects 0, 1, 2 in a column with arrows 0 to 1, 1 to 2 and a bent arrow 0 to 2. Right: the objects 0 "
        "and 1 with an arrow 0 to 1 and a loop at 1. Dashed grey arrows send 0 to 0, and 1 and 2 to 1.")
 
 
@@ -34,12 +34,12 @@ ALT = ("Left: three dots 0, 1, 2 in a row with arrows 0 to 1, 1 to 2 and a bent 
 def functor(c):
     d = Diagram(c)
     for k in range(3):
-        d.obj(f"a{k}", (0.0, 1.0 - 1.0 * k), str(k), dot=True)
-    d.arr("a0", "a1", "f", side="right")
-    d.arr("a1", "a2", "g", side="right")
-    d.arr("a0", "a2", r"g \circ f", bend=-0.3, side="left", color="accent")
-    d.obj("b0", (3.0, 1.0), "0", dot=True)
-    d.obj("b1", (3.0, -0.5), "1", dot=True)
+        d.obj(f"a{k}", (0.0, 1.0 - 1.0 * k), str(k))
+    d.arr("a0", "a1", "f", side="left")
+    d.arr("a1", "a2", "g", side="left")
+    d.arr("a0", "a2", r"g \circ f", bend=-0.45, side="right", color="accent")
+    d.obj("b0", (3.0, 1.0), "0")
+    d.obj("b1", (3.0, -0.5), "1")
     d.arr("b0", "b1", r"F(f) = F(g \circ f)", side="left", color="accent")
     d.loop("b1", r"F(g) = 1_1", angle=0.0)
     for s, t in (("a0", "b0"), ("a1", "b1"), ("a2", "b1")):

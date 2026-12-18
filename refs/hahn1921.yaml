@@ -1,0 +1,11 @@
+key: hahn1921
+type: book
+authors: [Hans Hahn]
+title: Theorie der reellen Funktionen. Erster Band
+publisher: Springer
+address: Berlin
+year: 1921
+isbn: 978-3-642-52570-4
+doi: 10.1007/978-3-642-52624-4
+open: false
+note: In German. A treatise on sets, real functions and integrals. It splits the space for a countably additive set function into a part where the function is positive and a part where it is negative.

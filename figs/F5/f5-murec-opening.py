@@ -34,14 +34,14 @@ ALT = ("Three rounded boxes in a triangle: register programs at the top left, Tu
 @figure("f5-murec-opening", size=(FULL, 2.5), alt=ALT)
 def opening(c):
     c.view(-0.3, 6.3, -2.45, 0.55)
-    B = {"reg": (0.0, 0.0, 2.0, 0.45, "register programs"), "tm": (4.0, 0.0, 6.0, 0.45, "Turing machines"),
+    B = {"reg": (0.0, 0.0, 1.8, 0.45, "register programs"), "tm": (4.2, 0.0, 6.0, 0.45, "Turing machines"),
          "rec": (1.6, -2.2, 4.4, -1.75, "partial recursive functions")}
     for key, (x0, y0, x1, y1, words) in B.items():
         c.rounded_rect(x0, y0, x1, y1, 0.1, color="accent", width=0.6)
         c.text(((x0 + x1) / 2, (y0 + y1) / 2), words, pos="center", size="small")
-    c.arrow((2.05, 0.3), (3.95, 0.3), width=0.6)
+    c.arrow((1.85, 0.3), (4.15, 0.3), width=0.6)
     c.text((3.0, 0.32), "Chapter 2: the registers on a tape", pos="above", size="scriptsize", color="muted")
-    c.arrow((3.95, 0.15), (2.05, 0.15), width=0.6)
+    c.arrow((4.15, 0.15), (1.85, 0.15), width=0.6)
     c.text((3.0, 0.13), "Chapter 2: the tape in registers", pos="below", size="scriptsize", color="muted")
     c.arrow((2.2, -1.7), (0.9, -0.05), width=0.6, color="accent")
     c.text((1.45, -0.9), "compiler", pos="left", size="footnotesize", color="accent")

@@ -46,17 +46,19 @@ ALT = ("Two panels with the same integer points, x from -1 to 4 and y from -1 to
        "8.")
 
 
-def panel(c, p, q, color):
+def panel(c, p, q, color, where):
+    """Draw one basis; where gives the label places, chosen so that no grid point lies under a label."""
     c.region([(0, 0), p, (p[0] + q[0], p[1] + q[1]), q], color=color)
     for z in PTS:
         big = member(z)
         c.point(z, r=2.0 if big else 0.9, color="ink" if big else "muted")
-    for z in (p, q):
+    for z, pos in zip((p, q), where):
         c.arrow((0, 0), z, color=color, width=0.8)
-        c.label(z, f"({z[0]}, {z[1]})", pos="right" if z[0] > 0 else "left", size="scriptsize", color=color)
+        c.label(z, f"({z[0]}, {z[1]})", pos=pos, size="scriptsize", color=color)
+    c.view(X0 - 0.5, X1 + 0.5, Y0 - 0.5, Y1 + 0.5)
 
 
 @figure("a6-pidm-hermite", size=(FULL, 3.4), panels=2, alt=ALT)
 def hermite(left, right):
-    panel(left, U, V, "series1")
-    panel(right, H1, H2, "series2")
+    panel(left, U, V, "series1", ("below right", "above left"))
+    panel(right, H1, H2, "series2", ("below right", "above left"))

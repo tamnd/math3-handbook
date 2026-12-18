@@ -55,7 +55,7 @@ The bundle $\gamma^k(\mathbb{R}^n)$ over $\mathrm{Gr}(k, \mathbb{R}^n)$ is a sub
 The tautological bundles are universal in the following sense. Let $M \subseteq \mathbb{R}^n$ be an embedded submanifold of dimension $k$. The Gauss map $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, is smooth, and $G^*\gamma^k(\mathbb{R}^n) \cong TM$, since both have the fibre $T_pM$ at $p$. In the same way $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. For a surface in $\mathbb{R}^3$, the plane $T_pM$ is fixed by its unit normal up to sign, and $G$ is the Gauss map of G3, read in $\mathbb{R}P^2 = \mathrm{Gr}(1, \mathbb{R}^3)$ through the normal line. Each vector bundle over a compact manifold is a pullback of some $\gamma^k(\mathbb{R}^n)$, for $n$ large, by a map that is unique up to homotopy when $n$ is large enough. This is the start of the theory of characteristic classes, in [@milnorstasheff1974].
 
 ::: check chk:vbd-tautological
-1. Give the transition function $g_{12}$ of $\gamma^1_2$ at the point $[1 : -2 : 3]$.
+1. Give the transition function $g_{12}$ of $\gamma^1_2$, as in @eq:vbd-tautological-transition, at the point $[1 : -2 : 3]$.
 2. Is the section $[\mathbf{x}] \mapsto ([\mathbf{x}], \, x^1 \mathbf{x} / \lvert \mathbf{x} \rvert^2)$ of $\gamma^1_n$ well defined? Where is it zero?
 3. What is the rank of $\gamma^2(\mathbb{R}^4)$, and the dimension of its base?
 :::

@@ -1,0 +1,12 @@
+key: foster1997
+type: article
+authors: [Leslie V. Foster]
+title: The growth factor and efficiency of Gaussian elimination with rook pivoting
+journal: Journal of Computational and Applied Mathematics
+volume: 86
+number: 1
+year: 1997
+pages: 177-194
+doi: 10.1016/S0377-0427(97)00154-4
+open: false
+note: Bounds the growth factor of rook pivoting by a bound of the form of Wilkinson's bound for complete pivoting, and shows that the search costs little more than partial pivoting on average.

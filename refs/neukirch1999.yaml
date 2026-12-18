@@ -1,0 +1,11 @@
+key: neukirch1999
+type: book
+authors: [Jürgen Neukirch]
+title: Algebraic Number Theory
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften
+volume: 322
+year: 1999
+isbn: 3-540-65399-6
+open: false
+note: A graduate text on number fields, local fields, class field theory and zeta functions. Section 13 of Chapter VII proves Chebotarev's density theorem with Dirichlet densities.
