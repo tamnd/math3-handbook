@@ -964,6 +964,8 @@ symbols:
         scope: F6
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F7/01-untyped-lambda
+      - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
+        scope: F5/05-lambda-calculus
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1467,6 +1469,9 @@ symbols:
     meaning: the sample space, the set of all outcomes
     concept: sample-space
     volume: P1
+    local:
+      - meaning: the term (λx. x x)(λx. x x), which reduces only to itself
+        scope: F5/05-lambda-calculus
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -4215,14 +4220,6 @@ symbols:
     meaning: the term with d added to each index of M that is at least c
     concept: de-bruijn-index
     volume: F7
-  - latex: '. \to_\beta .'
-    meaning: one step of β-reduction
-    concept: pure-lambda-term
-    volume: F7
-  - latex: '. \twoheadrightarrow_\beta .'
-    meaning: β-reduction in zero or more steps
-    concept: pure-lambda-term
-    volume: F7
   - latex: '. \to_\eta .'
     meaning: one step of η-reduction
     concept: eta-reduction
@@ -4837,6 +4834,49 @@ symbols:
   - latex: 'T_k(e, x, s)'
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
+    volume: F5
+  # F5 Computability, Chapter 5
+  - latex: '. \to_\beta .'
+    meaning: one step of β-reduction
+    concept: beta-reduction
+    volume: F5
+    local:
+      - meaning: one step of β-reduction
+        scope: F7
+  - latex: '. \twoheadrightarrow_\beta .'
+    meaning: β-reduction in zero or more steps
+    concept: beta-reduction
+    volume: F5
+    local:
+      - meaning: β-reduction in zero or more steps
+        scope: F7
+  - latex: '. =_\beta .'
+    meaning: β-conversion, the least equivalence relation that contains β-reduction
+    concept: beta-reduction
+    volume: F5
+  - latex: '. =_\alpha .'
+    meaning: α-equivalence, equality up to the names of bound variables
+    concept: alpha-equivalence
+    volume: F5
+  - latex: 'c_{.}'
+    meaning: the Church numeral of n, the term λf x. f^n x
+    concept: church-numeral
+    volume: F5
+  - latex: '\mathsf{Y}'
+    meaning: Curry's fixed point combinator λf. (λx. f (x x))(λx. f (x x))
+    concept: fixed-point-combinator
+    volume: F5
+  - latex: '\Theta'
+    meaning: Turing's fixed point combinator A A, with A = λx f. f (x x f)
+    concept: fixed-point-combinator
+    volume: F5
+  - latex: '\mathsf{S}'
+    meaning: the combinator λx y z. x z (y z)
+    concept: combinator
+    volume: F5
+  - latex: '\mathsf{K}'
+    meaning: the combinator λx y. x
+    concept: combinator
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
