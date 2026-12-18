@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu Frobenius
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: "638181b4"
+source_hash: "dc57ba7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Lũy thừa $\operatorname{Fr}^k$ là ánh xạ $a \mapsto a^{p^k}$. Theo @prop:
 
 Mặt khác, $\mathbb{F}_q$ là trường phân rã của $x^q - x$, đa thức có các nghiệm phân biệt. Theo @thm:splf-aut-bound, $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert \leq [\mathbb{F}_q : \mathbb{F}_p] = n$. $n$ lũy thừa của $\operatorname{Fr}$ lấp đầy nhóm.
 
-Với khẳng định thứ hai, một tự đẳng cấu giữ cố định $\mathbb{F}_{p^m}$ đúng khi nó là $\operatorname{Fr}^k$ với $a^{p^k} = a$ với mọi $a \in \mathbb{F}_{p^m}$, tức là với $m \mid k$. Các lũy thừa của $\operatorname{Fr}$ với $m \mid k$ tạo thành nhóm con sinh bởi $\operatorname{Fr}^m$, có cấp $n/m$.
+Với khẳng định thứ hai, một tự đẳng cấu giữ cố định $\mathbb{F}_{p^m}$ đúng khi nó là $\operatorname{Fr}^k$ với $a^{p^k} = a$ với mọi $a \in \mathbb{F}_{p^m}$, tức là với $m \mid k$. Bước cuối đúng vì $\operatorname{Fr}$ có cấp $m$ trên $\mathbb{F}_{p^m}$, theo khẳng định thứ nhất áp dụng cho $\mathbb{F}_{p^m}$. Các lũy thừa của $\operatorname{Fr}$ với $m \mid k$ tạo thành nhóm con sinh bởi $\operatorname{Fr}^m$, có cấp $n/m$.
 :::
 
 Vậy $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert = [\mathbb{F}_q : \mathbb{F}_p]$, và theo @prop:sepn-aut-equality, mở rộng $\mathbb{F}_q/\mathbb{F}_p$ chuẩn tắc và tách được. Ta cũng có thể thấy điều này trực tiếp: $\mathbb{F}_q$ là một trường phân rã, và $\mathbb{F}_p$ hoàn chỉnh. Chương 6 sẽ gọi một mở rộng như vậy là mở rộng Galois, và định lý này nói rằng nhóm Galois của nó là $\mathbb{Z}/n\mathbb{Z}$.

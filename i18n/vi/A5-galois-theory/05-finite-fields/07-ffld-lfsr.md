@@ -1,7 +1,7 @@
 ---
 title: Thanh ghi dịch và trường có 256 phần tử
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: "78103825"
+source_hash: "76a01d9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cho $f \in \mathbb{F}_2[x]$ có bậc $n$ và $f(0) = 1$.
 
 ::: algorithm alg:ffld-lfsr (Một bước của một thanh ghi)
 1. $t \gets s_{n-1}$, bit rời khỏi thanh ghi
-2. với $i = 0, \dots, n - 1$: $s'_i \gets s_{i-1} - t\,f_i$, với $s_{-1} = 0$
+2. với $i = 0, \dots, n - 1$: $s'_i \gets s_{i-1} - t\,f_i$, với $s_{-1} = 0$, trong đó $f_i$ là hệ số của $x^i$ trong $f$
 3. trả về $s'$
 :::
 

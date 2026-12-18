@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/05-finite-fields/summary.md
-source_hash: "0503e1e7"
+source_hash: "5cfe01c7"
 translator: agent
 reviewed_by: ""
 ---
 
-- Một trường hữu hạn có $p^n$ phần tử, trong đó $p$ là đặc số của nó và $n$ là bậc của nó trên $\mathbb{F}_p$ (@def:ffld-finite-field). Nếu $f$ bất khả quy bậc $n$ trên $\mathbb{F}_p$ thì $\mathbb{F}_p[x]/(f)$ là một trường có $p^n$ phần tử, chẳng hạn $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ (@ex:ffld-f8) và $\mathbb{F}_9 = \mathbb{F}_3[i]$ (@ex:ffld-f9). $\mathbb{F}_4$ không phải là $\mathbb{Z}/4$ (@pit:ffld-not-zmod).
+- Một trường hữu hạn có $p^n$ phần tử, trong đó $p$ là đặc số của nó và $n$ là bậc của nó trên $\mathbb{F}_p$ (@prop:fld-finite-field-size). Nếu $f$ bất khả quy bậc $n$ trên $\mathbb{F}_p$ thì $\mathbb{F}_p[x]/(f)$ là một trường có $p^n$ phần tử, chẳng hạn $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ (@ex:ffld-f8) và $\mathbb{F}_9 = \mathbb{F}_3[i]$ (@ex:ffld-f9). $\mathbb{F}_4$ không phải là $\mathbb{Z}/4$ (@pit:ffld-not-zmod).
 - Mọi phần tử của một trường có $q$ phần tử thỏa $a^q = a$, và $x^q - x = \prod_a (x - a)$ (@prop:ffld-roots-xq). Với mỗi lũy thừa nguyên tố $q$, một trường có $q$ phần tử tồn tại (@thm:ffld-existence), và hai trường như vậy bất kỳ đều đẳng cấu (@thm:ffld-uniqueness).
 - Nhóm $\mathbb{F}_q^\times$ là nhóm cyclic, có $\varphi(q - 1)$ phần tử sinh, và $a$ là một phần tử sinh đúng khi $a^{(q-1)/\ell} \neq 1$ với mọi số nguyên tố $\ell \mid q - 1$ (@prop:ffld-generators). Số mũ $\operatorname{ind}_g(a)$ là lôgarit rời rạc (@def:ffld-generator). Trong $\mathbb{F}_{16} = \mathbb{F}_2[x]/(x^4 + x + 1)$, lớp của $x$ là một phần tử sinh (@ex:ffld-f16).
 - Các trường con của $\mathbb{F}_{p^n}$ là các trường $\{a : a^{p^m} = a\}$ có $p^m$ phần tử, mỗi trường ứng với một $m \mid n$ (@thm:ffld-subfields). Dàn của chúng là dàn các ước của $n$.

@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bất khả quy
 source: content/A5-galois-theory/05-finite-fields/06-ffld-irreducible.md
-source_hash: "953ca67c"
+source_hash: "ebbff3eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Ngược lại, cho $g$ bất khả quy monic bậc $d$ chia hết $n$. Khi đó
 
 So sánh bậc cho công thức Gauss $\sum_{d \mid n} d\,N_p(d) = p^n$ của @thm:irrt-count, trong đó $N_p(d)$ là số các đa thức bất khả quy monic bậc $d$. Nghịch đảo Möbius giải nó:
 $$ N_p(n) = \frac{1}{n} \sum_{d \mid n} \mu(d)\, p^{n/d} . $$
-Với $p = 2$ và $n = 10$, các ước có $\mu(d) \neq 0$ là 1, 2, 5 và 10, nên $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. Với $p = 3$ và $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. Số hạng chính $p^n/n$ chiếm ưu thế, và @fig:ffld-irreducible-count cho thấy các số hạng khác mờ đi nhanh đến mức nào.
+Ở đây $\mu$ là hàm Möbius: $\mu(d) = 0$ khi $d$ có một nhân tử chính phương khác 1, và $\mu(d) = (-1)^k$ khi $d$ là tích của $k$ số nguyên tố phân biệt. Với $p = 2$ và $n = 10$, các ước có $\mu(d) \neq 0$ là 1, 2, 5 và 10, nên $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. Với $p = 3$ và $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. Số hạng chính $p^n/n$ chiếm ưu thế, và @fig:ffld-irreducible-count cho thấy các số hạng khác mờ đi nhanh đến mức nào.
 
 ::: figure fig:ffld-irreducible-count {fig=a5-ffld-irreducible-count width=0.95}
 Số $N_2(n)$ các đa thức bất khả quy monic bậc $n$ trên $\mathbb{F}_2$, với $n = 1, \dots, 20$. Trái: $\log_2 N_2(n)$ dưới dạng các chấm, so với đường cong $\log_2(2^n/n)$. Phải: tỉ số $nN_2(n)/2^n$, bằng $1/2$ tại $n = 2$ và dần tới 1. Chẳng hạn $N_2(10) = 99$ và $N_2(20) = 52377$.
@@ -42,7 +42,7 @@ Trên $\mathbb{F}_2$, $x^{16} - x$ có sáu nhân tử của @fig:ffld-xq-factor
 
 ## Phép thử Rabin
 
-Một đa thức $f$ bậc $n$ là bất khả quy đúng khi nó không có nhân tử nào bậc không quá $n/2$. Phép chia thử cho mọi nhân tử như vậy mất thời gian mũ. Định lý cho một cách tốt hơn: các nhân tử của $f$ có bậc chia hết $k$ là các nhân tử của $\gcd(f, x^{p^k} - x)$. Và $x^{p^k}$ modulo $f$ tốn $k$ lần nâng lên lũy thừa $p$, mỗi lần là vài phép nhân modulo $f$.
+Một đa thức $f$ bậc $n$ là bất khả quy đúng khi nó không có nhân tử nào có bậc từ 1 đến $n/2$. Phép chia thử cho mọi nhân tử như vậy mất thời gian mũ. Định lý cho một cách tốt hơn: các nhân tử của $f$ có bậc chia hết $k$ là các nhân tử của $\gcd(f, x^{p^k} - x)$. Và $x^{p^k}$ modulo $f$ tốn $k$ lần nâng lên lũy thừa $p$, mỗi lần là vài phép nhân modulo $f$.
 
 ::: proposition prop:ffld-rabin (Phép thử Rabin)
 Cho $f \in \mathbb{F}_p[x]$ monic bậc $n \geq 1$. Khi đó $f$ bất khả quy đúng khi

@@ -1,7 +1,7 @@
 ---
 title: Các trường con
 source: content/A5-galois-theory/05-finite-fields/04-ffld-subfields.md
-source_hash: "177413a0"
+source_hash: "55669365"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \{a \in \mathbb{F}_{p^n} : a^{p^m} = a\} . $$
 
 ::: proof
 1. $E$ chứa trường nguyên tố $\mathbb{F}_p$, và $E$ hữu hạn, nên $E$ có $p^m$ phần tử với $m = [E : \mathbb{F}_p]$. Theo công thức tháp, $n = [\mathbb{F}_{p^n} : E] \cdot m$, nên $m$ chia hết $n$ (@cor:fext-degree-divides).
-2. Cho $m$ chia hết $n$, chẳng hạn $n = mk$. Khi đó $p^m - 1$ chia hết $p^n - 1 = (p^m)^k - 1$, với thương $1 + p^m + \dots + p^{m(k-1)}$. Theo cùng đẳng thức đó với $x^{p^m - 1}$ thay cho $p^m$, đa thức $x^{p^m - 1} - 1$ chia hết $x^{p^n - 1} - 1$. Vậy $x^{p^m} - x$ chia hết $x^{p^n} - x$.
+2. Cho $m$ chia hết $n$, chẳng hạn $n = mk$. Khi đó $p^m - 1$ chia hết $p^n - 1 = (p^m)^k - 1$, với thương $s = 1 + p^m + \dots + p^{m(k-1)}$. Theo đẳng thức $y^s - 1 = (y - 1)(1 + y + \dots + y^{s-1})$ với $y = x^{p^m - 1}$, đa thức $x^{p^m - 1} - 1$ chia hết $x^{(p^m - 1)s} - 1 = x^{p^n - 1} - 1$. Vậy $x^{p^m} - x$ chia hết $x^{p^n} - x$.
 
 Theo @prop:ffld-roots-xq, $x^{p^n} - x$ phân rã trên $\mathbb{F}_{p^n}$ với các nghiệm phân biệt. Vậy nhân tử $x^{p^m} - x$ của nó có $p^m$ nghiệm phân biệt trong $\mathbb{F}_{p^n}$. Như trong chứng minh của @thm:ffld-existence, các nghiệm này tạo thành một trường con $E$ có $p^m$ phần tử.
 
@@ -48,7 +48,7 @@ Chương 6 sẽ vẽ một hình thứ hai bên cạnh các trường con: các 
 Trường con $\mathbb{F}_{p^m}$ là tập các điểm cố định bởi ánh xạ $a \mapsto a^{p^m}$. Tập các điểm bất động có nghĩa với mọi $m$, không chỉ với các ước của $n$.
 
 ::: example ex:ffld-fixed-points (Các điểm bất động của a ↦ a^(2^m) trong trường có 4096 phần tử)
-Trong $\mathbb{F}_{2^{12}}$, các nghiệm của $a^{2^5} = a$ là các nghiệm của $x^{32} - x$ nằm trong trường. Theo @thm:ffld-subfields, chúng tạo thành một trường con, có $2^d$ phần tử với một $d$ nào đó chia hết cả 5 và 12. Vậy $d = 1$, trường con là $\mathbb{F}_2$, và chỉ có $0$ và $1$ thỏa $a^{32} = a$. Tổng quát, các nghiệm của $a^{2^m} = a$ trong $\mathbb{F}_{2^{12}}$ tạo thành $\mathbb{F}_{2^{\gcd(m, 12)}}$. Gói `gf` đếm chúng với $m = 1, \dots, 12$.
+Trong $\mathbb{F}_{2^{12}}$, các nghiệm của $a^{2^5} = a$ là các nghiệm của $x^{32} - x$ nằm trong trường. Chúng là các điểm bất động của đồng cấu $\operatorname{Fr}^5$, nên chúng tạo thành một trường con $E$. Cả $\operatorname{Fr}^5$ và $\operatorname{Fr}^{12}$ đều là ánh xạ đồng nhất trên $E$, và $1 = 5 \cdot 5 - 2 \cdot 12$. Vậy $\operatorname{Fr} = (\operatorname{Fr}^5)^5 \circ (\operatorname{Fr}^{12})^{-2}$ cũng là ánh xạ đồng nhất trên $E$. Do đó $E = \mathbb{F}_2$, và chỉ có $0$ và $1$ thỏa $a^{32} = a$. Tổng quát, các nghiệm của $a^{2^m} = a$ trong $\mathbb{F}_{2^{12}}$ tạo thành $\mathbb{F}_{2^{\gcd(m, 12)}}$. Gói `gf` đếm chúng với $m = 1, 2, 3, 4, 5, 6, 8$ và $12$.
 :::
 
 ::: check chk:ffld-subfields

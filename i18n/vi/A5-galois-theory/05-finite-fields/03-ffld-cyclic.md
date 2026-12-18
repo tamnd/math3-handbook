@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhân
 source: content/A5-galois-theory/05-finite-fields/03-ffld-cyclic.md
-source_hash: "eb41103c"
+source_hash: "e735b20d"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Bảng này là một bảng lôgarit rời rạc. Để nhân $\alpha^2 + 1$ v�
 Mười lăm phần tử $\alpha^k$ của $\mathbb{F}_{16}^\times$ quanh một đường tròn, với các hệ số của mỗi phần tử viết thành một vectơ 4 bit, hệ số tự do trước, đánh số theo chiều kim đồng hồ từ đỉnh. Nhân với $\alpha$ quay đường tròn đi một bước. Tam giác nối $1$, $\alpha^5$ và $\alpha^{10}$, nhóm con cấp 3, nhóm này cùng với 0 là trường con $\mathbb{F}_4$.
 :::
 
-Tìm $\operatorname{ind}_g(a)$ với một $a$ cho trước là bài toán lôgarit rời rạc. Với $\mathbb{F}_{16}$, bảng trả lời ngay. Với một trường có $2^{256}$ phần tử, không bảng nào vừa trong một máy tính nào, và không có phương pháp nhanh nào được biết với các trường được chọn tốt. Giao thức trao đổi khóa Diffie-Hellman của T1 dựa vào điều này, với $\mathbb{F}_q$ thay cho $\mathbb{F}_p$.
+Tìm $\operatorname{ind}_g(a)$ với một $a$ cho trước là bài toán lôgarit rời rạc. Với $\mathbb{F}_{16}$, bảng trả lời ngay. Với một trường nguyên tố có $p$ khoảng 600 chữ số, không bảng nào vừa trong một máy tính nào, và không có phương pháp nhanh nào được biết. Các trường $\mathbb{F}_{2^n}$ có đặc số nhỏ yếu hơn nhiều, nên giao thức trao đổi khóa Diffie-Hellman của T1 dùng các trường nguyên tố lớn.
 
 ::: pitfall pit:ffld-generator-words (Một phần tử sinh của trường không phải lúc nào cũng là một phần tử sinh của nhóm)
 Lớp $\beta$ của $x$ trong $\mathbb{F}_2[x]/(x^4 + x^3 + x^2 + x + 1)$ sinh ra $\mathbb{F}_{16}$ như một trường trên $\mathbb{F}_2$, vì đa thức này bất khả quy bậc 4. Nhưng $\beta^5 = 1$, vì $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$. Vậy $\beta$ có cấp 5, và nó không sinh ra $\mathbb{F}_{16}^\times$. Các sách về mã gọi một phần tử sinh của $\mathbb{F}_q^\times$ là một phần tử nguyên thủy. Một phần tử như vậy cũng là một phần tử nguyên thủy theo nghĩa của Chương 4, nhưng chiều ngược lại sai, như $\beta$ cho thấy.
