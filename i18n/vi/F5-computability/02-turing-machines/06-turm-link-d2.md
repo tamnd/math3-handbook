@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: ôtômat hữu hạn"
 source: content/F5-computability/02-turing-machines/06-turm-link-d2.md
-source_hash: ""
+source_hash: "d0818a04"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Hải ly bận rộn
 source: content/F5-computability/02-turing-machines/07-turm-busy-beaver.md
-source_hash: ""
+source_hash: "2e526a6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,26 @@ Cả hai đều xác định với mọi $n$: máy có hàng đầu tiên đi t�
 
 Đầu ra là một cận dưới: $\sigma \le \Sigma(n)$ và $s \le S(n)$. Nó đúng bằng giá trị khi mỗi máy chưa dừng sau $N$ bước không bao giờ dừng, và phép tìm kiếm không kiểm tra điều đó. Hàm Go `Search` thực hiện @alg:turm-busy-beaver. Vòng lặp trong của nó giữ băng như một mảng $2N + 3$ ô và đếm các chữ số $1$ khi nó viết chúng:
 
-@@CODE@@
+```go file=examples/F5/tm/beaver.go region=beaver
+// run runs the machine on the blank tape for at most limit steps, and returns
+// the steps, the ones on the tape at the end, and whether it halted.
+func (b BB) run(limit int, tape []uint8) (steps, ones int, halted bool) {
+    clear(tape)
+    pos, q := len(tape)/2, 0
+    for steps < limit {
+        i := 2*q + int(tape[pos])
+        ones += int(b.W[i]) - int(tape[pos])
+        tape[pos] = b.W[i]
+        pos += int(b.M[i])
+        q = int(b.N2[i])
+        steps++
+        if q == b.N {
+            return steps, ones, true
+        }
+    }
+    return steps, ones, false
+}
+```
 
 Với $N = 50$, phép tìm kiếm tìm được $\Sigma(2) \ge 4$ và $S(2) \ge 6$ trong $9784$ máy dừng, và $\Sigma(3) \ge 6$ và $S(3) \ge 21$ trong $7\,571\,840$ máy, trong vài giây. @fig:turm-busy-beaver chạy hai máy vô địch với ba trạng thái.
 

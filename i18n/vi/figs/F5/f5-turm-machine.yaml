@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-turm-machine.py in Vietnamese.
+'$\text{state } \mathit{right}$': '$\text{trạng thái } \mathit{right}$'
+'tape: cells without end, all but finitely many blank': 'băng: các ô không có điểm cuối, mọi ô trừ hữu hạn ô đều trống'
+'head: reads and writes one cell': 'đầu đọc: đọc và viết một ô'
+'finite control: one of finitely many states;': 'bộ điều khiển hữu hạn: một trong hữu hạn trạng thái;'
+'a step reads, writes, moves L or R, changes state': 'một bước đọc, viết, dịch L hoặc R, đổi trạng thái'

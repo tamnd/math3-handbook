@@ -1,7 +1,7 @@
 ---
 title: "Máy Turing"
 source: content/F5-computability/02-turing-machines/index.md
-source_hash: ""
+source_hash: "5d42e3b9"
 translator: agent
 reviewed_by: ""
 ---

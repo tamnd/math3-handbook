@@ -1,7 +1,7 @@
 ---
 title: Phân tích của Turing
 source: content/F5-computability/02-turing-machines/01-turm-analysis.md
-source_hash: ""
+source_hash: "d12d77df"
 translator: agent
 reviewed_by: ""
 ---

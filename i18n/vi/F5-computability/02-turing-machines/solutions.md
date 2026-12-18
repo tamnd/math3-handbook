@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computability/02-turing-machines/solutions.md
-source_hash: ""
+source_hash: "53e3d34f"
 translator: agent
 reviewed_by: ""
 ---
@@ -140,5 +140,15 @@ Băng chứa $\$$, các chữ số $1$ của các thanh ghi và $m + 1$ dấu ph
 ::: solution exr:turm-lean
 `Turing.Tape Γ` là một cấu trúc với ký hiệu `head` dưới đầu đọc và hai danh sách `left` và `right` đi ra phía ngoài từ nó, mỗi danh sách được theo sau bởi các ký hiệu trống mãi mãi. Ký hiệu trống là phần tử mặc định của `Γ`, lý do của giả thiết `[Inhabited Γ]`. Vậy một băng Mathlib là băng của ta sai khác một phép dịch, như các từ $u\,q\,v$: đầu đọc luôn ở gốc, và một bước dịch dịch các danh sách. `Turing.Tape.move_left_right` nói rằng một bước sang trái rồi sang phải cho lại băng, và `Turing.Tape.move_right_left`, một bổ đề simp, nói điều ngược lại.
 
-@@CODE@@
+```lean
+import Mathlib
+
+example {Γ : Type} [Inhabited Γ] (T : Turing.Tape Γ) :
+    (T.move Turing.Dir.left).move Turing.Dir.right = T :=
+  Turing.Tape.move_left_right T
+
+example {Γ : Type} [Inhabited Γ] (T : Turing.Tape Γ) :
+    (T.move Turing.Dir.right).move Turing.Dir.left = T := by
+  simp
+```
 :::
