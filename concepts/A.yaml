@@ -4235,3 +4235,34 @@
     vi: bài toán Galois ngược
   home: A5/10-computing-galois-groups/07-cgal-inverse
   prerequisites: [galois-group, galois-extension]
+# A5 Galois Theory, Chapter 9: The quintic and the Abel-Ruffini theorem.
+- id: general-polynomial
+  term:
+    en: general polynomial
+    vi: đa thức tổng quát
+  forms:
+    en: [general polynomials]
+  home: A5/09-quintic/01-quin-general
+  prerequisites: [elementary-symmetric-polynomial, galois-group-of-polynomial]
+- id: abel-ruffini-theorem
+  term:
+    en: Abel-Ruffini theorem
+    vi: định lý Abel-Ruffini
+  home: A5/09-quintic/02-quin-abel-ruffini
+  prerequisites: [general-polynomial, galois-criterion, solvable-group]
+- id: transitive-subgroup
+  term:
+    en: transitive subgroup
+    vi: nhóm con bắc cầu
+  forms:
+    en: [transitive subgroups]
+  home: A5/09-quintic/05-quin-solvable
+  prerequisites: [transitive-action, symmetric-group]
+- id: bring-form
+  term:
+    en: Bring's form
+    vi: dạng Bring
+  forms:
+    en: [Bring form]
+  home: A5/09-quintic/06-quin-beyond
+  prerequisites: [general-polynomial]

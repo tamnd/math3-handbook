@@ -1,0 +1,10 @@
+---
+title: Summary
+---
+
+- The general polynomial $\prod_i (x - t_i)$ has coefficients $\pm e_i$ in $E = K(e_1, \dots, e_n)$. Its splitting field is $F = K(t_1, \dots, t_n)$, and $\operatorname{Gal}(F/E) = S_n$ by Artin's theorem (@thm:quin-general-group). The $e_i$ behave like independent letters, so the polynomial with letters as coefficients has the same group (@def:quin-general-polynomial).
+- For $n \ge 5$ the group $S_n$ is not solvable, so the general polynomial of degree $n$ is not solvable by radicals: the Abel-Ruffini theorem (@thm:quin-abel-ruffini). It says nothing about one polynomial with numerical coefficients, and many quintics are solvable (@pit:quin-one-polynomial).
+- The quintic $x^5 - 4x + 2$ is Eisenstein at 2 and has three real roots (@prop:quin-real-roots). Complex conjugation gives a transposition (@prop:quin-conjugation), and 5 divides the order of the group. A $p$-cycle and a transposition generate $S_p$ (@prop:quin-cycle-transposition). So the group is $S_5$ (@thm:quin-example). Sturm sequences count real roots exactly (@alg:quin-sturm).
+- An irreducible polynomial of prime degree $p$ with exactly two nonreal roots has group $S_p$ (@thm:quin-prime-two-nonreal). The polynomials $N g - 2$ with $g = (x^2 + 2)\,x \prod (x^2 - (2n)^2)$ give one in each prime degree (@prop:quin-build-prime).
+- The transitive subgroups of $S_5$ up to conjugacy are $C_5$, $D_5$, $F_{20}$, $A_5$ and $S_5$ (@thm:quin-transitive-s5). An irreducible quintic is solvable by radicals exactly when its group lies in $F_{20}$ (@prop:quin-f20-solvable), and then every root is a rational function of any two (@thm:quin-galois-prime). The quintics $x^5 - 2$, $x^5 - 5x + 12$ and the minimal polynomial of $2\cos(2\pi/11)$ have the groups $F_{20}$, $D_5$ and $C_5$.
+- A substitution $y = g(x)$ keeps the splitting field (@prop:quin-bring), and brings every quintic to Bring's form $x^5 + x + a$ with square, cube and fourth roots (@def:quin-bring-form). Hermite solved that form with modular functions, and Klein explained the solution by the icosahedron, whose rotation group is $A_5$.

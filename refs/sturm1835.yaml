@@ -1,0 +1,10 @@
+key: sturm1835
+type: article
+authors: [Charles Sturm]
+title: Mémoire sur la résolution des équations numériques
+journal: Mémoires présentés par divers savants à l'Académie royale des sciences de l'Institut de France
+volume: 6
+year: 1835
+pages: 271-318
+open: true
+note: In French. Read to the Academy in 1829. Counts the real roots of a polynomial in an interval by the sign changes of the sequence now named after Sturm.
