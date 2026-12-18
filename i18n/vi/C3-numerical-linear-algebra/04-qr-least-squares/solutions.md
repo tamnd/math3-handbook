@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:qrl-stability
 1. Ma trận $\hat{P}$ không trực giao, vì nói chung $\hat{\beta} \ne 2/(\hat{v}^{\mathsf T} \hat{v})$. Chứng minh cần một ánh xạ trực giao chính xác, để một dãy các bước có thể được hoàn tác mà sai số không tăng. $P$ chính xác cho $x$ là một ánh xạ như vậy, và kết quả được tính khác $P b$ một lượng $f$ nhỏ.
 2. Các phép phản xạ $P_k$ được xác định bởi các cột $k$ được tính của ma trận làm việc, mỗi bước một phép, và mọi cột $j$ đều đi qua cùng các bước đó. Chúng không phụ thuộc vào $j$.
-3. Không. Nó nói rằng $\hat{R}$ là thừa số chính xác của một ma trận ở gần. Sai số tiến $\hat{R} - R$ còn phụ thuộc vào điều kiện của ánh xạ từ $A$ tới $R$.
+3. Không. Nó nói rằng $\hat{R}$ là thừa số chính xác của một ma trận ở gần. Sai số thuận $\hat{R} - R$ còn phụ thuộc vào điều kiện của ánh xạ từ $A$ tới $R$.
 :::
 
 ::: answer chk:qrl-gram-schmidt
