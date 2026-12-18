@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="174.38pt" viewBox="0 0 378.1 174.38">
-<!-- figure f5-prec-loop from figs/F5/f5-prec-loop.py, function loop; no label -->
-<metadata id="m3-figure">{"name": "f5-prec-loop", "source": "figs/F5/f5-prec-loop.py", "function": "loop", "labels": [], "sha256": "5fc01afd70d8c08eea5ee16d1d5e888ef6ad6c890b0ea66004defbb29a511d5b", "alt": "Left, a LOOP program of 13 lines: R0 gets 1, R2 gets 0, and a loop on R1 adds 1 to R2, copies R0 to R3, sets R0 to 0, and adds R2 times R3 to R0 by two nested loops. Right, the definition fact(0) = 1, fact(y + 1) = mult(y + 1, fact(y)), and a table of R2 and R0 after each pass on the input 4: 1 and 1, 2 and 2, 3 and 6, 4 and 24."}</metadata>
+<!-- figure f5-prec-loop from figs/F5/f5-prec-loop.py, function loop; fig:prec-loop -->
+<metadata id="m3-figure">{"name": "f5-prec-loop", "source": "figs/F5/f5-prec-loop.py", "function": "loop", "labels": ["fig:prec-loop"], "sha256": "5fc01afd70d8c08eea5ee16d1d5e888ef6ad6c890b0ea66004defbb29a511d5b", "alt": "Left, a LOOP program of 13 lines: R0 gets 1, R2 gets 0, and a loop on R1 adds 1 to R2, copies R0 to R3, sets R0 to 0, and adds R2 times R3 to R0 by two nested loops. Right, the definition fact(0) = 1, fact(y + 1) = mult(y + 1, fact(y)), and a table of R2 and R0 after each pass on the input 4: 1 and 1, 2 and 2, 3 and 6, 4 and 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

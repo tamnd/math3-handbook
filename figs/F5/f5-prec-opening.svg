@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.16pt" viewBox="0 0 378.1 133.16">
-<!-- figure f5-prec-opening from figs/F5/f5-prec-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f5-prec-opening", "source": "figs/F5/f5-prec-opening.py", "function": "opening", "labels": [], "sha256": "2bca918506c25cbd7fd83524b5dfe2254bc95cc73240f1a2056cbb94f80f47ea", "alt": "A table with rows m = 0 to 4 and columns n = 0 to 4. Row 0: 1, 2, 3, 4, 5. Row 1: 2, 3, 4, 5, 6. Row 2: 3, 5, 7, 9, 11. Row 3: 5, 13, 29, 61, 125. Row 4: 13, 65533, then a tower of five 2s minus 3, a tower of six 2s minus 3, and a tower of seven 2s minus 3. Each row has its formula on the right."}</metadata>
+<!-- figure f5-prec-opening from figs/F5/f5-prec-opening.py, function opening; fig:prec-opening -->
+<metadata id="m3-figure">{"name": "f5-prec-opening", "source": "figs/F5/f5-prec-opening.py", "function": "opening", "labels": ["fig:prec-opening"], "sha256": "2bca918506c25cbd7fd83524b5dfe2254bc95cc73240f1a2056cbb94f80f47ea", "alt": "A table with rows m = 0 to 4 and columns n = 0 to 4. Row 0: 1, 2, 3, 4, 5. Row 1: 2, 3, 4, 5, 6. Row 2: 3, 5, 7, 9, 11. Row 3: 5, 13, 29, 61, 125. Row 4: 13, 65533, then a tower of five 2s minus 3, a tower of six 2s minus 3, and a tower of seven 2s minus 3. Each row has its formula on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

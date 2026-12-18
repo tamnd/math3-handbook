@@ -1881,6 +1881,8 @@ symbols:
     local:
       - meaning: the distance between two vertices of a graph, the length of a shortest path
         scope: D1
+      - meaning: the diagonal function d(e) = f_e(e) + 1 of the unary primitive recursive terms
+        scope: F5/03-primitive-recursion
       - meaning: the distance between two points of a metric space, the value of its metric; d(x, A) is the distance from a point x to a set A, the infimum of the distances d(x, a) over a in A
         scope: N3
       - meaning: the distance from a point P to a line, the least distance from P to a point of the line
@@ -2800,6 +2802,9 @@ symbols:
     meaning: the Eulerian number, the number of permutations of [n] with k - 1 descents
     concept: eulerian-number
     volume: D2
+    local:
+      - scope: F5/03-primitive-recursion
+        meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -2807,6 +2812,8 @@ symbols:
     local:
       - scope: D12
         meaning: Ackermann's function in the form A_0(j) = j + 1, A_k(j) = A_{k-1} applied j + 1 times to j
+      - scope: F5/03-primitive-recursion
+        meaning: the row n -> A(m, n) of the Ackermann-Péter function, as A_m(n)
   # D3 Graph Theory, Chapter 1
   - latex: "\\kappa'(.)"
     meaning: the edge connectivity of a graph G, the least number of edges whose removal disconnects G
@@ -2983,6 +2990,9 @@ symbols:
     meaning: the extremal number ex(n, H), the largest number of edges of a graph on n vertices with no copy of H
     concept: extremal-number
     volume: D3
+    local:
+      - scope: F5/03-primitive-recursion
+        meaning: the exponent ex(p, x) of a prime p in x, the largest e such that p^e divides x
   - latex: 't_{.}(.)'
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph

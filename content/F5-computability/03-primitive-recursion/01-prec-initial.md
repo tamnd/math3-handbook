@@ -13,7 +13,7 @@ The **initial functions** are:
 2. the successor $\operatorname{succ} \colon \mathbb{N} \to \mathbb{N}$, with $\operatorname{succ}(x) = x + 1$;
 3. for $1 \le i \le k$, the projection $\operatorname{proj}^k_i \colon \mathbb{N}^k \to \mathbb{N}$, with $\operatorname{proj}^k_i(x_1, \dots, x_k) = x_i$.
 
-Let $l, k \ge 1$, let $g \colon \mathbb{N}^l \to \mathbb{N}$, and let $f_1, \dots, f_l \colon \mathbb{N}^k \to \mathbb{N}$. The **composition** $g \circ (f_1, \dots, f_l)$ is the function $h \colon \mathbb{N}^k \to \mathbb{N}$ with
+Let $l, k \ge 1$, let $g \colon \mathbb{N}^l \to \mathbb{N}$, and let $f_1, \dots, f_l \colon \mathbb{N}^k \to \mathbb{N}$. The [[composition]] $g \circ (f_1, \dots, f_l)$ is the function $h \colon \mathbb{N}^k \to \mathbb{N}$ with
 $$ h(x) = g(f_1(x), \dots, f_l(x)). $$
 :::
 
@@ -29,7 +29,7 @@ The constants come from zero and the successor. The constant function $c$ of $k$
 $$ \underbrace{\operatorname{succ} \circ \cdots \circ \operatorname{succ}}_{c} \circ \operatorname{zero} \circ \operatorname{proj}^k_1 . $$
 We write it as $c$ too.
 
-Composition alone does not get far. Every function built from the initial functions by composition is a constant $c$ or has the form $x_i + c$, by induction on the construction: the initial functions have these forms, and putting such functions into such a function gives such a function again. Addition $x + y$ is not of either form. The second rule, in @sec:prec-recursion, is a loop.
+Composition by itself does not get far. Every function built from the initial functions by composition is a constant $c$ or has the form $x_i + c$, by induction on the construction: the initial functions have these forms, and putting such functions into such a function gives such a function again. Addition $x + y$ is not of either form. The second rule, in @sec:prec-recursion, is a loop.
 
 ## Terms
 
@@ -40,5 +40,5 @@ The Go package stores a term as a struct with a kind and a list of children, bui
 ::: check chk:prec-initial
 1. Write the function $(x, y, z) \mapsto y$ and the constant $2$ of two arguments as compositions of initial functions.
 2. Let $h = \operatorname{succ} \circ (\operatorname{succ} \circ \operatorname{proj}^2_2)$. What is $h(5, 7)$?
-3. Why is $(x, y) \mapsto x + y$ not built from the initial functions by composition alone?
+3. Why is $(x, y) \mapsto x + y$ not built from the initial functions by composition only?
 :::

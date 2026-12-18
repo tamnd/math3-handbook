@@ -13,10 +13,11 @@ from mhb.figlib import FULL, figure, tint
 ST = ack_stack(2, 1)
 assert len(ST) - 1 == 14 and max(map(len, ST)) == 5 and ST[-1] == [5]
 assert ST[:3] == [[2, 1], [1, 2, 0], [1, 1, 1]]
+assert [t for t, s in enumerate(ST) if len(s) == 5] == [9, 10] and ST[9] == [0, 0, 0, 1, 0]
 
 ALT = ("Fifteen columns of stacked cells, for the steps 0 to 14, with the bottom of each stack at the bottom. The first "
-       "column holds 2, 1; the stacks grow to five cells at step 7, holding 1, 0, 0, 0, 1, and shrink to the single "
-       "cell 5 at step 14. The top two cells of each column are tinted.")
+       "column holds 2, 1; the stacks grow to five cells at steps 9 and 10, holding 0, 0, 0, 1, 0 and 0, 0, 0, 0, 1, and "
+       "shrink to the single cell 5 at step 14. The top two cells of each column are tinted.")
 
 
 @figure("f5-prec-ackermann-stack", size=(FULL, 2.1), alt=ALT)

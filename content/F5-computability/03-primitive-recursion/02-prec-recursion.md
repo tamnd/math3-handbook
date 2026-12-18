@@ -114,7 +114,7 @@ A composition $g \circ (f_1, \dots, f_l)$ of total computable functions is total
 Let $h = \operatorname{Rec}(f, g)$ with $f$ and $g$ total and computed by programs $F$ and $G$. The function $h$ is total: for each $x$, induction on $y$ shows that $h(x, y)$ is defined. Take three fresh registers $c$, $d$ and $e$. The macro program first sets $R_c \leftarrow F(R_1, \dots, R_k)$, $R_d \leftarrow 0$ and $R_e \leftarrow R_{k + 1}$. Then it runs a loop: if $R_e = 0$, leave the loop; otherwise subtract $1$ from $R_e$, set $R_c \leftarrow G(R_1, \dots, R_k, R_d, R_c)$, add $1$ to $R_d$, and go back. After the loop it sets $R_0 \leftarrow R_c$ and halts. The test and the subtraction are one instruction $\mathrm{dec}(e, \cdot)$. By induction on the passes, after pass $i$ the register $R_c$ holds $h(x, i)$ and $R_d$ holds $i$, and the loop makes $y$ passes. So the program halts with $h(x, y)$ in $R_0$, and @prop:rgm-macro turns it into a register program. The form $\operatorname{Rec}(a, g)$ is the same with $R_c \leftarrow a$ at the start.
 :::
 
-Every primitive recursive function is total because the loop of a recursion runs a number of times known when it starts. This is the property that the register programs of Chapter 1 lack: a loop with $\mathrm{dec}$ and a jump may run for ever.
+Every primitive recursive function is total because the number of passes of the loop of a recursion is known when it starts. This is the property that the register programs of Chapter 1 lack: a loop with $\mathrm{dec}$ and a jump may run for ever.
 
 ::: check chk:prec-recursion
 1. Write $\operatorname{pow}$ as a term, in the style of the term for $\operatorname{mult}$.

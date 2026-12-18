@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.48pt" height="97.43pt" viewBox="0 0 377.48 97.43">
-<!-- figure f5-prec-bounded from figs/F5/f5-prec-bounded.py, function bounded; no label -->
-<metadata id="m3-figure">{"name": "f5-prec-bounded", "source": "figs/F5/f5-prec-bounded.py", "function": "bounded", "labels": [], "sha256": "3f01af7935ccfb3450439b3172dc0b28521dac817963d14d4f02970fc13786be", "alt": "A row of cells for y = 0 to 13, then dots and a last cell 5041. Cells 2, 3, 5 and 7 are marked prime but fail y &gt; 7; cells 8, 9 and 10 fail; cell 11 is filled as the first hit, and the scan stops there. An arrow points from the bound 5041 to the words: the scan stops by here at the latest."}</metadata>
+<!-- figure f5-prec-bounded from figs/F5/f5-prec-bounded.py, function bounded; fig:prec-bounded -->
+<metadata id="m3-figure">{"name": "f5-prec-bounded", "source": "figs/F5/f5-prec-bounded.py", "function": "bounded", "labels": ["fig:prec-bounded"], "sha256": "3f01af7935ccfb3450439b3172dc0b28521dac817963d14d4f02970fc13786be", "alt": "A row of cells for y = 0 to 13, then dots and a last cell 5041. Cells 2, 3, 5 and 7 are marked prime but fail y &gt; 7; cells 8, 9 and 10 fail; cell 11 is filled as the first hit, and the scan stops there. An arrow points from the bound 5041 to the words: the scan stops by here at the latest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -71,14 +71,23 @@ func TestCalls(t *testing.T) {
 			}
 		}
 	}
+	for x := 0; x <= 5; x++ {
+		for y := 0; y <= 5; y++ {
+			var c int
+			if v := Mult.Eval(&c, x, y); v != x*y || c != 2+y*(3*x+5) {
+				t.Fatalf("mult(%d, %d) = %d with %d calls", x, y, v, c)
+			}
+		}
+	}
 	for _, xy := range [][2]int{{3, 4}, {2, 3}} {
 		var c int
 		v := Mult.Eval(&c, xy[0], xy[1])
 		t.Logf("mult(%d, %d) = %d with %d calls", xy[0], xy[1], v, c)
 	}
 	var c int
-	v := Fact.Eval(&c, 4)
-	t.Logf("fact(4) = %d with %d calls", v, c)
+	if v := Fact.Eval(&c, 4); v != 24 || c != 178 {
+		t.Fatalf("fact(4) = %d with %d calls", v, c)
+	}
 }
 
 // TestLoop checks the LOOP programs and their depths.
@@ -168,8 +177,8 @@ func TestDiagonal(t *testing.T) {
 	}
 }
 
-// TestDominate checks part of thm:prec-ackermann-dominates on small values:
-// |x| + f(x) < A(m, |x|) for the terms of the text with the m of the proof.
+// TestDominate checks fig:prec-domination, n! < A(3, n) exactly for n <= 5,
+// and the step 2t < A(2, t) of the proof of thm:prec-ackermann-dominates.
 func TestDominate(t *testing.T) {
 	for n := 0; n <= 6; n++ {
 		if fact(n) >= AckRow(3, n) && n < 6 {
