@@ -1,0 +1,9 @@
+title: "Trường vectơ và dòng"
+budget: 36
+concepts: [vector-field-on-manifold, integral-curve-manifold, kronecker-flow, flow-of-vector-field, complete-vector-field, one-parameter-group, related-vector-fields, pushforward-vector-field, lie-bracket-vector-fields, jacobi-identity, flow-box]
+figures: [g4-vff-opening, g4-vff-odd-sphere, g4-vff-sphere-rotation, g4-vff-kronecker, g4-vff-escape, g4-vff-flow-domain, g4-vff-stereographic-rotation, g4-vff-bracket-gap, g4-vff-flow-box, g4-vff-singular-points]
+sources: [jacobi1862, lie1888, poincare1885, hopf1927, lee2013, tu2011, mathlib2026]
+source: content/G4-manifolds/05-vector-fields-flows/chapter.yaml
+source_hash: "bf8eb17e"
+translator: agent
+reviewed_by: ""

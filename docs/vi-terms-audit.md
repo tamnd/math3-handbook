@@ -457,6 +457,26 @@ G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch �
 | smooth Urysohn lemma | bổ đề Urysohn trơn |
 | preimage (a point of $F^{-1}(y)$) | tạo ảnh, as in G4 Chapter 2; nghịch ảnh for the set |
 
+G4 Chapter 5 chose these words. The registry gives trường vectơ trên đa tạp, đường cong tích phân, dòng Kronecker, dòng của trường vectơ, trường vectơ đầy đủ, nhóm một tham số các vi phôi, liên hệ $F$, đẩy tiến của trường vectơ, móc Lie, đồng nhất thức Jacobi and hộp dòng. The registry "đẩy tiến" (of a vector field) differs from "ánh xạ đẩy tới" (the map $dF$) of G4 Chapter 2.
+
+| English | Vietnamese |
+|---|---|
+| rotation field, constant field, coordinate field | trường quay, trường hằng, trường tọa độ |
+| nowhere zero | không triệt tiêu tại điểm nào |
+| odd sphere, even sphere | mặt cầu lẻ chiều, mặt cầu chẵn chiều |
+| derivation (of $C^\infty(M)$) | phép lấy đạo hàm |
+| local flow, fundamental theorem on flows | dòng địa phương, định lý cơ bản về dòng |
+| uniform time, escape lemma | thời gian đều, bổ đề thoát |
+| gap (of four flows), leg (of the path) | độ hở, chặng |
+| second order defect | sai lệch cấp hai |
+| group law | luật nhóm |
+| infinitesimal transformation | phép biến đổi vô cùng bé |
+| structure constants | hằng số cấu trúc |
+| canonical form, straightening theorem | dạng chính tắc, định lý nắn thẳng |
+| source, sink, saddle, centre (of a planar field) | điểm đẩy, điểm hút, điểm yên ngựa, tâm, as in N4 and N10 |
+| isolated zero | không điểm cô lập |
+| Hartman-Grobman theorem | định lý Hartman-Grobman |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
