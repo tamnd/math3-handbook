@@ -1612,6 +1612,8 @@ symbols:
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
         scope: S21
+      - meaning: the set of the type equations of a pure term M
+        scope: F7/02-simple-types
       - scope: G2
         meaning: the Euclidean group of the plane, as E(2)
   - latex: '\delta(.)'
@@ -2053,6 +2055,8 @@ symbols:
         meaning: the number of the positive divisors of n
       - scope: N6/06-convergence-theorems
         meaning: the tail function of a family of functions at the level M
+      - scope: F7/02-simple-types
+        meaning: the type with type variables of a pure term M, from which its type equations start
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -4182,6 +4186,23 @@ symbols:
   - latex: '\ulcorner . \urcorner'
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
+    volume: F7
+  # F7 Type Theory, Chapter 2
+  - latex: 'o'
+    meaning: a base type of the simply typed λ-calculus, with o', o'' for others
+    concept: simple-type
+    volume: F7
+  - latex: 'N_A'
+    meaning: the type (A → A) → A → A of the Church numerals at the type A, with N for N_o
+    concept: simply-typed-lambda-calculus
+    volume: F7
+  - latex: '\mathrm{Red}_A'
+    meaning: the set of the reducible terms of the type A
+    concept: tait-reducibility
+    volume: F7
+  - latex: '\overline{n}_A'
+    meaning: the Church numeral of n at the type A, of the type N_A
+    concept: simply-typed-lambda-calculus
     volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M

@@ -1,0 +1,13 @@
+key: girard1989
+type: book
+authors: [Jean-Yves Girard, Yves Lafont, Paul Taylor]
+title: Proofs and Types
+publisher: Cambridge University Press
+series: Cambridge Tracts in Theoretical Computer Science
+volume: 7
+year: 1989
+isbn: 0-521-37181-3
+open: true
+url: https://www.paultaylor.eu/stable/Proofs+Types
+accessed: 2026-12-18
+note: Short lectures on the simply typed calculus, the proof of weak normalization by degrees (Chapter 4), Tait's proof of strong normalization by reducibility (Chapter 6), System T and System F.

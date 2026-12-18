@@ -1,0 +1,13 @@
+key: robinson1965
+type: article
+authors: [J. A. Robinson]
+last_names: [Robinson]
+title: A machine-oriented logic based on the resolution principle
+venue: Journal of the ACM
+volume: 12
+issue: 1
+pages: 23-41
+year: 1965
+doi: 10.1145/321250.321253
+open: false
+note: The resolution rule of automated proof, and the unification algorithm that finds a most general unifier of two terms or shows that none exists.

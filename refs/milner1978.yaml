@@ -1,0 +1,13 @@
+key: milner1978
+type: article
+authors: [Robin Milner]
+last_names: [Milner]
+title: A theory of type polymorphism in programming
+venue: Journal of Computer and System Sciences
+volume: 17
+issue: 3
+pages: 348-375
+year: 1978
+doi: 10.1016/0022-0000(78)90014-4
+open: true
+note: The type system of the language ML, with let-polymorphism, and the inference algorithm W built on unification; well-typed programs do not go wrong.

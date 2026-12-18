@@ -1,0 +1,13 @@
+key: curry1942
+type: article
+authors: [H. B. Curry]
+last_names: [Curry]
+title: The inconsistency of certain formal logics
+venue: Journal of Symbolic Logic
+volume: 7
+issue: 3
+pages: 115-117
+year: 1942
+doi: 10.2307/2269292
+open: false
+note: A short proof that a system with a fixed point combinator and the usual rules of implication proves every formula. It needs no negation, and is known as Curry's paradox.

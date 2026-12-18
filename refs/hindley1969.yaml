@@ -1,0 +1,12 @@
+key: hindley1969
+type: article
+authors: [R. Hindley]
+last_names: [Hindley]
+title: The principal type-scheme of an object in combinatory logic
+venue: Transactions of the American Mathematical Society
+volume: 146
+pages: 29-60
+year: 1969
+doi: 10.2307/1995158
+open: false
+note: Proves that every typable term of combinatory logic has a principal type scheme, of which all its types are instances, and computes it by unification.
