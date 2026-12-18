@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.07pt" height="136.41pt" viewBox="0 0 282.07 136.41">
 <!-- figure n6-mct-tails from figs/N6/n6-mct-tails.py, function tails; fig:mct-tails -->
-<metadata id="m3-figure">{"name": "n6-mct-tails", "source": "figs/N6/n6-mct-tails.py", "function": "tails", "labels": ["fig:mct-tails"], "sha256": "a5129e4cb014126bccc37d49d932d8256ddc956252d89289d2e8e529d6d5e264", "alt": "A horizontal dashed line at height 1 for the spikes, and a decreasing staircase for the sequence u_n: height 1 up to M = 2, then one half, one third and so on, down to one seventh at M = 7."}</metadata>
+<metadata id="m3-figure">{"name": "n6-mct-tails", "source": "figs/N6/n6-mct-tails.py", "function": "tails", "labels": ["fig:mct-tails"], "sha256": "40affc288e5a4302952726e3152a80ae437bb72d444148037bdf0b4afd44c76c", "alt": "A horizontal dashed line at height 1 for the spikes, and a decreasing staircase for the sequence u_n: height 1 up to M = 2, then one half, one third and so on, down to one eighth at M = 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

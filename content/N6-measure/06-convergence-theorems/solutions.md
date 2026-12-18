@@ -97,7 +97,7 @@ so $0 \le a_{n, k} \le \frac{1}{k!}$ and $a_{n, k} \to \frac{1}{k!}$. With $b_k 
 ::: solution exr:mct-second-dream
 On $(0, 1]$, $x^x = e^{x \ln x} = \sum_{k \ge 0} \frac{(x \ln x)^k}{k!}$. As in the proof of @prop:mct-sophomore, $\int_0^1 \frac{|x \ln x|^k}{k!} \, dx = \frac{1}{(k + 1)^{k + 1}}$, and these have a finite sum. By @cor:mct-series-signed, since $(x \ln x)^k = (-1)^k |x \ln x|^k$,
 $$ \int_0^1 x^x \, dx = \sum_{k \ge 0} \frac{(-1)^k}{(k + 1)^{k + 1}} = \sum_{n \ge 1} \frac{(-1)^{n + 1}}{n^n} . $$
-The terms decrease to $0$ in absolute value, so the error after $N$ terms is at most the next term $(N + 1)^{-(N + 1)}$. For $N = 8$ it is $10^{-10}$. The partial sum is $0.7834305082$ for $N = 8$ and $0.7834305108$ for $N = 9$, so $\int_0^1 x^x \, dx = 0.78343051$ to eight digits.
+The terms decrease to $0$ in absolute value, so the error after $N$ terms is at most the next term $(N + 1)^{-(N + 1)}$. For $N = 8$ it is $9^{-9} \approx 2.6 \cdot 10^{-9}$, and for $N = 9$ it is $10^{-10}$. The partial sum is $0.7834305082$ for $N = 8$ and $0.7834305108$ for $N = 9$, so $\int_0^1 x^x \, dx = 0.78343051$ to eight digits.
 :::
 
 ::: solution exr:mct-lean

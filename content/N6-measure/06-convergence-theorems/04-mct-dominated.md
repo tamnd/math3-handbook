@@ -2,7 +2,7 @@
 title: The dominated convergence theorem
 ---
 
-All three sequences of @sec:mct-escape lose their mass because they have no integrable envelope. @fig:mct-no-envelope draws the smallest envelope of the plateaus, and @ex:mct-envelopes computed that its integral is the harmonic series.
+All three sequences of @sec:mct-escape lose their mass, and none of them has an integrable envelope. @fig:mct-no-envelope draws the smallest envelope of the plateaus, and @ex:mct-envelopes computed that its integral is the harmonic series.
 
 ::: figure fig:mct-no-envelope {fig=n6-mct-no-envelope width=0.85}
 The plateaus $\frac1n \mathbf{1}_{[0, n]}$ for $n = 1, \dots, 6$ (thin lines) and their smallest envelope $\sup_n \frac1n \mathbf{1}_{[0, n]}$ (thick), which is $\frac1k$ on $(k - 1, k]$. The area under the envelope up to $K$ is $1 + \frac12 + \dots + \frac1K$, which grows without bound.
@@ -37,7 +37,7 @@ The proof uses Fatou's lemma once, on functions that cannot lose mass to infinit
 $$ \lim_{n \to \infty} \int_0^\infty \frac{n \sin(x/n)}{x(1 + x^2)} \, dx = \int_0^\infty \frac{dx}{1 + x^2} = \frac{\pi}{2} . $$
 
 ::: corollary cor:mct-bounded
-Let $\mu(X) < \infty$, and let $f_n \to f$ almost everywhere with $|f_n| \le C$ for a constant $C$. Then $\int f_n \to \int f$.
+Let $\mu(X) < \infty$, and let $f_n$ and $f$ be measurable, with $f_n \to f$ almost everywhere and $|f_n| \le C$ for a constant $C$. Then $\int f_n \to \int f$.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ This is the bounded convergence theorem. It needs $\mu(X) < \infty$: the plateau
 
 N3 stated the monotone and the dominated convergence theorems for its integral on $[a, b]$ and left the proofs to this volume. By @sec:lint-riemann, the integral of N3 is the integral against Lebesgue measure on $[a, b]$, so we can prove them now.
 
-*Proof of @thm:leb-dominated-convergence.* It is @thm:mct-dominated for $\mu = m$ on $[a, b]$.
+*Proof of @thm:leb-dominated-convergence.* The limit $f$ is measurable because Lebesgue measure is complete (@prop:mfn-ae-change). So this is @thm:mct-dominated for $\mu = m$ on $[a, b]$.
 
 *Proof of @thm:leb-monotone-convergence.* Let $f_1 \le f_2 \le \cdots$ almost everywhere with $\int f_n \le C$. The functions $f_n - f_1$ are at least $0$ almost everywhere and increase, so by @thm:mct-monotone their limit $h$ has $\int h = \lim_n \int (f_n - f_1) \le C - \int f_1 < \infty$. So $h$ is integrable and finite almost everywhere (@prop:lint-finite-ae). There $f_n(x)$ converges to the finite number $f(x) = f_1(x) + h(x)$, and $\int f_n \to \int f_1 + \int h = \int f$.
 

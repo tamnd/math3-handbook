@@ -39,4 +39,4 @@ def no_envelope(p):
         if k < N:
             pts += [(k, 1 / (k + 1))]
     p.path(pts, color="series1", width=2.0)
-    p.label((3.5, 1 / 4), r"\sup_n f_n", pos="above", size="footnotesize", color="series1")
+    p.label((3.5, 1 / 4), r"\sup_n w_n", pos="above", size="footnotesize", color="series1")

@@ -26,12 +26,12 @@ $$ \mathbb{E}[N] = \sum_{i=1}^{\infty} \mathbb{P}(N \ge i) . $$
 P1 proved Wald's identity (@thm:wald-identity) for discrete terms, and stated Wald's version with a stopping time. Here is a proof of both with no condition on the law of the terms.
 
 ::: example ex:mct-wald
-Let $X_1, X_2, \dots$ be independent with one law and $\mathbb{E}[|X_1|] < \infty$, with mean $\mu$. Let $N$ take values in $\{0, 1, 2, \dots\}$ with $\mathbb{E}[N] < \infty$. Suppose that, for each $i$, the event $\{N \ge i\}$ is independent of $X_i$. This holds if $N$ is independent of the sequence, and also if $N$ is a stopping time, because then $\{N \ge i\}$ is decided by $X_1, \dots, X_{i-1}$. Let
+Let $X_1, X_2, \dots$ be independent with one law and $\mathbb{E}[|X_1|] < \infty$, with mean $m = \mathbb{E}[X_1]$. Let $N$ take values in $\{0, 1, 2, \dots\}$ with $\mathbb{E}[N] < \infty$. Suppose that, for each $i$, the event $\{N \ge i\}$ is independent of $X_i$. This holds if $N$ is independent of the sequence, and also if $N$ is a stopping time, because then $\{N \ge i\}$ is decided by $X_1, \dots, X_{i-1}$. Let
 $$ S = X_1 + \cdots + X_N = \sum_{i=1}^{\infty} X_i \mathbf{1}_{\{N \ge i\}} . $$
-For each $\omega$ only the first $N(\omega)$ terms are not zero. First take absolute values. Let $T = \sum_i |X_i| \mathbf{1}_{\{N \ge i\}}$. By @prop:mct-series, independence (@thm:expectation-product-independent) and the tail formula,
+For each $\omega$, all terms after the first $N(\omega)$ are zero. First take absolute values. Let $T = \sum_i |X_i| \mathbf{1}_{\{N \ge i\}}$. By @prop:mct-series, independence (@thm:expectation-product-independent) and the tail formula,
 $$ \mathbb{E}[T] = \sum_{i=1}^{\infty} \mathbb{E}[|X_i|] \, \mathbb{P}(N \ge i) = \mathbb{E}[|X_1|] \, \mathbb{E}[N] < \infty . $$
 So $T$ is an integrable envelope of the partial sums $\sum_{i \le n} X_i \mathbf{1}_{\{N \ge i\}}$, which tend to $S$. By @thm:mct-dominated, or directly by @cor:mct-series-signed,
-$$ \mathbb{E}[S] = \sum_{i=1}^{\infty} \mathbb{E}[X_i] \, \mathbb{P}(N \ge i) = \mu \, \mathbb{E}[N] . $$
+$$ \mathbb{E}[S] = \sum_{i=1}^{\infty} \mathbb{E}[X_i] \, \mathbb{P}(N \ge i) = m \, \mathbb{E}[N] . $$
 :::
 
 This finishes the proof that P1 left to @exr:ce-wald-proof, without a bound on $N$ and without a sign condition on the $X_i$.

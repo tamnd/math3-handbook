@@ -31,7 +31,7 @@ In words: in the limit, mass can be lost but not gained. The three sequences of 
 The lemma is often used in this form.
 
 ::: corollary cor:mct-fatou-bound
-Let $f_n \ge 0$ be measurable with $f_n \to f$ almost everywhere and $\int f_n \le C$ for all $n$. Then $\int f \le C$.
+Let $f_n \ge 0$ and $f$ be measurable, with $f_n \to f$ almost everywhere and $\int f_n \le C$ for all $n$. Then $\int f \le C$.
 :::
 
 ::: proof

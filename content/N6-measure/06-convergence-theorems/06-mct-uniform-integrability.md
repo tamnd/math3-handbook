@@ -33,7 +33,7 @@ The spikes show that a bound on $\int |f|$ does not give uniform integrability.
 ## Vitali's theorem
 
 ::: theorem thm:mct-vitali (Vitali's convergence theorem)
-Let $\mu(X) < \infty$, and let $(f_n)$ be a uniformly integrable sequence of measurable functions with $f_n \to f$ almost everywhere. Then $f$ is integrable, and
+Let $\mu(X) < \infty$, and let $(f_n)$ be a uniformly integrable sequence of measurable functions, and let $f$ be measurable with $f_n \to f$ almost everywhere. Then $f$ is integrable, and
 $$ \int |f_n - f| \, d\mu \to 0, \qquad \text{so} \qquad \int f_n \, d\mu \to \int f \, d\mu . $$
 :::
 

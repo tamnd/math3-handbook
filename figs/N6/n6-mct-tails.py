@@ -29,7 +29,7 @@ for i in range(0, 800):
     assert abs(tail_u(M) - want) < 1e-12
 
 ALT = ("A horizontal dashed line at height 1 for the spikes, and a decreasing staircase for the sequence u_n: height "
-       "1 up to M = 2, then one half, one third and so on, down to one seventh at M = 7.")
+       "1 up to M = 2, then one half, one third and so on, down to one eighth at M = 8.")
 
 
 @figure("n6-mct-tails", size=(FULL * 0.75, 2.0), aspect="auto", alt=ALT)

@@ -29,7 +29,7 @@ Each $\psi_k$ is a simple function, and $\psi_k \le \psi_{k + 1}$, since each $\
 So the simple functions $\psi_k$ increase to $f$. By @thm:lint-simple-increasing, $\int \psi_k \to \int f$. Since $\int \psi_k \le \int f_k \le L$, we get $\int f \le L$.
 :::
 
-Only the increasing order matters, not the size of the steps. If the $f_n$ increase only almost everywhere, set all of them to $0$ on the null set where the order fails. By @prop:lint-zero-ae no integral changes, so @eq:mct-monotone still holds for $f = \lim_n f_n$ almost everywhere.
+The theorem needs only that the $f_n$ increase; they may increase by any amount. If the $f_n$ increase only almost everywhere, set all of them to $0$ on the null set where the order fails. By @prop:lint-zero-ae no integral changes, so @eq:mct-monotone still holds for any measurable $f$ with $f = \lim_n f_n$ almost everywhere.
 
 The sequences of @sec:mct-escape do not increase, and the theorem does not apply to them. A decreasing sequence can also lose mass: $\mathbf{1}_{[n, \infty)}$ decreases to $0$, but every integral is $\infty$ (@exr:mct-decreasing).
 

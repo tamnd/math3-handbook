@@ -18,7 +18,7 @@ So $\int \lim_n f_n = 0$ but $\lim_n \int f_n = 1$ for each of them. The mass go
 
 ## Envelopes
 
-A function $g$ is an envelope of a sequence $(f_n)$ if $|f_n| \le g$ for all $n$. The smallest envelope is $\sup_n |f_n|$. If some envelope is integrable, then so is the smallest one, and @sec:mct-dominated shows that then no mass can be lost. The three envelopes above are not integrable, and @fig:mct-no-envelope in @sec:mct-dominated draws the third.
+A function $g$ is an envelope of a sequence $(f_n)$ if $|f_n| \le g$ for all $n$. The smallest envelope is $\sup_n |f_n|$. If some envelope is integrable, then so is the smallest one, and @sec:mct-dominated shows that then no mass can be lost. The three envelopes in the next example are not integrable, and @fig:mct-no-envelope in @sec:mct-dominated draws the third.
 
 ::: example ex:mct-envelopes
 1. The bumps cover $[0, \infty)$, so $\sup_n s_n = 1$ on $[0, \infty)$, with integral $\infty$.
@@ -54,7 +54,7 @@ For $K = 4$ it returns $4$, $\frac{25}{12}$ and $\frac{77}{60}$, and for $K = 10
 
 ## What the theorems rule out
 
-Each theorem of this chapter forbids some of the three escapes.
+Each theorem of this chapter forbids some of the three escapes. The last row uses uniform integrability, which @sec:mct-uniform-integrability defines.
 
 | Theorem | Hypothesis | Bump | Spike | Plateau |
 | --- | --- | --- | --- | --- |

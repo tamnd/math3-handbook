@@ -38,12 +38,12 @@ Let $g, h \ge 0$ be measurable, let $\nu = g \cdot \mu$ and let $\rho = h \cdot 
 Let $a_{n, k}$ be numbers with $a_{n, k} \to a_k$ as $n \to \infty$ for each $k$, and $|a_{n, k}| \le b_k$ with $\sum_k b_k < \infty$. Use @thm:mct-dominated with counting measure on $\mathbb{N}$ to prove that $\sum_k a_{n, k} \to \sum_k a_k$. Then show $\sum_{k=0}^{n} \binom{n}{k} n^{-k} \to e$.
 :::
 
-::: exercise exr:mct-second-dream {level=2}
-Prove that $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ with @cor:mct-series-signed. (Compute) Find the sum to eight digits with the partial sums and the error bound of an alternating series.
+::: exercise exr:mct-second-dream {level=2 compute=true}
+Prove that $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ with @cor:mct-series-signed. Then find the sum to eight digits with the partial sums and the error bound of an alternating series.
 :::
 
 ::: exercise exr:mct-lean {level=2 lean=true}
-In Lean with Mathlib, prove the first lemma of Borel and Cantelli (@prop:mct-borel-cantelli): for sets `s : ℕ → Set α` with `∑' i, μ (s i) ≠ ∞`, show `μ (Filter.limsup s Filter.atTop) = 0`. Use `MeasureTheory.measure_limsup_atTop_eq_zero`.
+In Lean with Mathlib, prove the first lemma of Borel and Cantelli (@prop:mct-borel-cantelli). For sets `s : ℕ → Set α` with `∑' i, μ (s i) ≠ ∞`, show `μ (Filter.limsup s Filter.atTop) = 0`. Use `MeasureTheory.measure_limsup_atTop_eq_zero`.
 :::
 
 ::: exercise exr:mct-sinc-limit {level=3}
@@ -69,6 +69,6 @@ Let $\mu(X) < \infty$. Prove that a family $\mathcal{F}$ of integrable functions
 Let $f_n \ge 0$ and $f \ge 0$ be integrable, with $f_n \to f$ almost everywhere and $\int f_n \to \int f$. Prove that $\int |f_n - f| \to 0$. Apply @thm:mct-dominated to $(f - f_n)^+ \le f$, and use $|f_n - f| = 2 (f - f_n)^+ + (f_n - f)$. Why does this not contradict the spikes of @sec:mct-escape?
 :::
 
-::: exercise exr:mct-levi {level=4}
+::: exercise exr:mct-levi {level=2}
 Beppo Levi stated the monotone convergence theorem in 1906 for series of nonnegative integrable functions [@levi1906]. Prove his form: if $g_k \ge 0$ are integrable and $\sum_k \int g_k < \infty$, then $\sum_k g_k$ is finite almost everywhere and integrable. Then show that the condition on the integrals cannot be dropped: find $g_k \ge 0$ on $[0, 1]$ with $\int g_k \to 0$ but $\sum_k g_k = \infty$ on a set of positive measure.
 :::

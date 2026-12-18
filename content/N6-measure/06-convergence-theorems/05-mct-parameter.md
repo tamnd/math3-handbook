@@ -10,7 +10,7 @@ $$ F(t) = \int_0^\infty e^{-tx} \, \frac{\sin x}{x} \, dx \qquad (t > 0). $$ {#e
 Left: the functions $x \mapsto e^{-tx} \frac{\sin x}{x}$ for $t = 0.2, 0.5, 1$ on $(0, 12]$. A larger $t$ damps the waves faster. Right: the integral $F(t)$ of @eq:mct-sinc-laplace for $0 < t \le 4$, which @prop:mct-sinc-laplace shows to be $\frac{\pi}{2} - \arctan t$.
 :::
 
-In this section $T$ is a metric space or an interval of $\mathbb{R}$, and $f : T \times X \to \mathbb{R}$ is a function such that $f(t, \cdot)$ is measurable for every $t \in T$.
+In this section $T$ is a metric space, such as an interval of $\mathbb{R}$, and $f : T \times X \to \mathbb{R}$ is a function such that $f(t, \cdot)$ is measurable for every $t \in T$.
 
 ## Continuity
 

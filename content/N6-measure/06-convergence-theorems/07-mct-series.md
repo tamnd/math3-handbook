@@ -61,7 +61,7 @@ Let $A_1, A_2, \dots \in \mathcal{A}$ with $\sum_n \mu(A_n) < \infty$. Then $\mu
 Let $C = \sum_n \mathbf{1}_{A_n}$. Then $C(x)$ counts the sets $A_n$ that contain $x$, and $\limsup_n A_n = \{C = \infty\}$. By @prop:mct-series, $\int C \, d\mu = \sum_n \mu(A_n) < \infty$. So $C < \infty$ almost everywhere, by @prop:lint-finite-ae.
 :::
 
-The proof gives more than P1 did: the mean number of sets that contain a point is $\sum_n \mu(A_n)$. @fig:mct-borel-cantelli shows the count for two sequences of arcs laid end to end around the circle $[0, 1)$.
+The proof gives more than P1 did: the integral of the count, $\int C \, d\mu$, is $\sum_n \mu(A_n)$. For a probability it is the mean number of sets that contain a point. @fig:mct-borel-cantelli shows the count for two sequences of arcs laid end to end around the circle $[0, 1)$.
 
 ::: figure fig:mct-borel-cantelli {fig=n6-mct-borel-cantelli width=0.95}
 The count $C_K(x) = \sum_{n \le K} \mathbf{1}_{A_n}(x)$ for $K = 5, 20, 60$, for arcs $A_n$ laid end to end around $[0, 1)$, the first from $0$. Left: arcs of length $\frac{1}{n^2}$. Their total length is $\frac{\pi^2}{6} \approx 1.64$, so they go once around and stop, and $C_K \le 2$ for every $K$. Right: arcs of length $\frac1n$. Their total length is infinite, so they go around again and again, and $C_K$ grows like $\ln K$ at every point.
