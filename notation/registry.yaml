@@ -4249,3 +4249,20 @@ symbols:
     meaning: the negative part max(-f, 0) of a function f
     concept: negative-part-of-function
     volume: N6
+  # G4 Manifolds, Chapter 5
+  - latex: '\mathfrak{X}(M)'
+    meaning: the vector space of the smooth vector fields on a manifold M
+    concept: vector-field-on-manifold
+    volume: G4
+  - latex: '\theta_t'
+    meaning: the flow of a vector field at the time t, a map from M_t to M_{-t}
+    concept: flow-of-vector-field
+    volume: G4
+  - latex: 'F_*X'
+    meaning: the pushforward of a vector field X by a diffeomorphism F
+    concept: pushforward-vector-field
+    volume: G4
+  - latex: '[X, Y]'
+    meaning: the Lie bracket of the vector fields X and Y
+    concept: lie-bracket-vector-fields
+    volume: G4

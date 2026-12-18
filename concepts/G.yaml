@@ -3997,3 +3997,106 @@
     vi: [tam giác phân đa tạp]
   home: G4/04-partitions-whitney/08-pou-link-g3
   prerequisites: [smooth-manifold, top-compact-space]
+# G4 Manifolds, Chapter 5: Vector fields and flows.
+- id: vector-field-on-manifold
+  term:
+    en: vector field on a manifold
+    vi: trường vectơ trên đa tạp
+  forms:
+    en: [vector fields on a manifold, smooth vector field, smooth vector fields]
+    vi: [các trường vectơ trên đa tạp, trường vectơ trơn]
+  home: G4/05-vector-fields-flows/01-vff-fields
+  prerequisites: [tangent-bundle, vector-field]
+- id: integral-curve-manifold
+  term:
+    en: integral curve
+    vi: đường cong tích phân
+  forms:
+    en: [integral curves, maximal integral curve, maximal integral curves]
+    vi: [các đường cong tích phân, đường cong tích phân cực đại]
+  home: G4/05-vector-fields-flows/02-vff-integral-curves
+  prerequisites: [vector-field-on-manifold, velocity-of-curve-manifold, initial-value-problem]
+  mathlib: IsMIntegralCurve
+- id: kronecker-flow
+  term:
+    en: Kronecker flow
+    vi: dòng Kronecker
+  forms:
+    en: [Kronecker flows, linear flow on the torus]
+    vi: [dòng tuyến tính trên xuyến]
+  home: G4/05-vector-fields-flows/02-vff-integral-curves
+  prerequisites: [integral-curve-manifold]
+- id: flow-of-vector-field
+  term:
+    en: flow of a vector field
+    vi: dòng của trường vectơ
+  forms:
+    en: [flows of vector fields, maximal flow, flow domain]
+    vi: [dòng cực đại, miền của dòng]
+  home: G4/05-vector-fields-flows/03-vff-flows
+  prerequisites: [integral-curve-manifold]
+- id: complete-vector-field
+  term:
+    en: complete vector field
+    vi: trường vectơ đầy đủ
+  forms:
+    en: [complete vector fields, complete]
+    vi: [các trường vectơ đầy đủ]
+  home: G4/05-vector-fields-flows/04-vff-complete
+  prerequisites: [flow-of-vector-field]
+- id: one-parameter-group
+  term:
+    en: one-parameter group of diffeomorphisms
+    vi: nhóm một tham số các vi phôi
+  forms:
+    en: [one-parameter groups of diffeomorphisms, one-parameter group]
+    vi: [nhóm một tham số]
+  home: G4/05-vector-fields-flows/04-vff-complete
+  prerequisites: [flow-of-vector-field, manifold-diffeomorphism]
+- id: related-vector-fields
+  term:
+    en: F-related
+    vi: liên hệ F
+  forms:
+    en: [related vector fields, related]
+    vi: [các trường vectơ liên hệ]
+  home: G4/05-vector-fields-flows/05-vff-related
+  prerequisites: [vector-field-on-manifold, differential-of-manifold-map]
+- id: pushforward-vector-field
+  term:
+    en: pushforward of a vector field
+    vi: đẩy tiến của trường vectơ
+  forms:
+    en: [pushforwards of vector fields]
+    vi: [đẩy tiến]
+  home: G4/05-vector-fields-flows/05-vff-related
+  prerequisites: [related-vector-fields, manifold-diffeomorphism]
+  mathlib: VectorField.mpullback
+- id: lie-bracket-vector-fields
+  term:
+    en: Lie bracket of vector fields
+    vi: móc Lie của các trường vectơ
+  forms:
+    en: [Lie bracket, Lie brackets, bracket of vector fields]
+    vi: [móc Lie]
+  home: G4/05-vector-fields-flows/06-vff-bracket
+  prerequisites: [vector-field-on-manifold, derivation-at-point]
+  mathlib: VectorField.mlieBracket
+- id: jacobi-identity
+  term:
+    en: Jacobi identity
+    vi: đồng nhất thức Jacobi
+  forms:
+    en: [identity of Jacobi]
+    vi: []
+  home: G4/05-vector-fields-flows/06-vff-bracket
+  prerequisites: [lie-bracket-vector-fields]
+- id: flow-box
+  term:
+    en: flow box theorem
+    vi: định lý hộp dòng
+  forms:
+    en: [flow box, flow boxes, straightening theorem]
+    vi: [hộp dòng]
+  home: G4/05-vector-fields-flows/07-vff-canonical
+  prerequisites: [flow-of-vector-field, coordinate-tangent-vectors]

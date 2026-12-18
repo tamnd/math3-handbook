@@ -1,0 +1,9 @@
+key: lie1888
+type: book
+authors: [Sophus Lie, Friedrich Engel]
+title: Theorie der Transformationsgruppen. Erster Abschnitt
+publisher: B. G. Teubner
+address: Leipzig
+year: 1888
+open: true
+note: In German. The first volume of the theory of continuous groups of transformations. Each one-parameter group comes from an infinitesimal transformation, a vector field, and the brackets of these fields describe the group.

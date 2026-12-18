@@ -1,0 +1,11 @@
+key: jacobi1862
+type: article
+authors: [Carl Gustav Jacob Jacobi]
+title: Nova methodus, aequationes differentiales partiales primi ordinis inter numerum variabilium quemcunque propositas integrandi
+journal: Journal für die reine und angewandte Mathematik
+volume: 60
+year: 1862
+pages: 1-181
+doi: 10.1515/crll.1862.60.1
+open: true
+note: In Latin. Published after Jacobi's death by Clebsch. A method for partial differential equations of the first order, built on the brackets of functions of Poisson; it contains the identity of Jacobi for these brackets.
