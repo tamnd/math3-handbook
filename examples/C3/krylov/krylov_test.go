@@ -268,3 +268,64 @@ func TestGKL(t *testing.T) {
 		}
 	}
 }
+
+// TestComputeExercise checks the numbers of the solution of exr:arn-compute-laplacian: Lanczos on the 5-point
+// matrix of the 30 by 30 grid from lcg(900, 1), without and with full reorthogonalization.
+func TestComputeExercise(t *testing.T) {
+	m := 30
+	G := sparse.Grid(m)
+	var ev []float64
+	for i := 1; i <= m; i++ {
+		for j := 1; j <= m; j++ {
+			ev = append(ev, 4-2*math.Cos(float64(i)*math.Pi/float64(m+1))-2*math.Cos(float64(j)*math.Pi/float64(m+1)))
+		}
+	}
+	sort.Sort(sort.Reverse(sort.Float64Slice(ev)))
+	var top []float64 // the ten largest distinct eigenvalues
+	for _, x := range ev {
+		if len(top) == 0 || top[len(top)-1]-x > 1e-9 {
+			top = append(top, x)
+		}
+		if len(top) == 10 {
+			break
+		}
+	}
+	want := []float64{7.979477, 7.948799, 7.91812, 7.898017, 7.867338, 7.827654, 7.816557, 7.796976, 7.746194, 7.738432}
+	for i := range want {
+		if !close(top[i], want[i], 5e-7) {
+			t.Fatalf("eigenvalue %d = %.7f", i, top[i])
+		}
+	}
+	copies := func(r []float64, x float64) int {
+		c := 0
+		for _, y := range r {
+			if math.Abs(y-x) < 1e-8 {
+				c++
+			}
+		}
+		return c
+	}
+	for _, mode := range []Reorth{None, Full} {
+		for _, kc := range [][2]int{{80, 2}, {100, 4}, {120, 6}, {150, 10}} {
+			alpha, beta, _, _ := Lanczos(G.MatVec, lcg(m*m, 1), kc[0], mode)
+			r := Ritz(alpha, beta)
+			conv := 0
+			for _, x := range top {
+				if copies(r, x) > 0 {
+					conv++
+				}
+			}
+			if conv != kc[1] {
+				t.Fatalf("mode %d, k = %d: %d converged", mode, kc[0], conv)
+			}
+		}
+	}
+	// at k = 200 the ghost of the simple top eigenvalue, against the true double eigenvalue 7.948799
+	for _, mc := range [][3]int{{int(None), 2, 2}, {int(Full), 1, 2}} {
+		alpha, beta, _, _ := Lanczos(G.MatVec, lcg(m*m, 1), 200, Reorth(mc[0]))
+		r := Ritz(alpha, beta)
+		if c0, c1 := copies(r, top[0]), copies(r, top[1]); c0 != mc[1] || c1 != mc[2] {
+			t.Fatalf("mode %d, k = 200: %d and %d copies", mc[0], c0, c1)
+		}
+	}
+}
