@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.06pt" height="156.61pt" viewBox="0 0 347.06 156.61">
-<!-- figure n10-logi-schwarzian from figs/N10/n10-logi-schwarzian.py, function schwarzian; no label -->
-<metadata id="m3-figure">{"name": "n10-logi-schwarzian", "source": "figs/N10/n10-logi-schwarzian.py", "function": "schwarzian", "labels": [], "sha256": "0f1cb16b7b0d193eefad0e866809dcf78581d114311728a12d17b27dafbe4f0f", "alt": "Two graphs over [0, 1] on a logarithmic scale going down from minus 1 to minus 10 to the 4. Left: the Schwarzian derivative of the logistic map, a single trough that plunges to minus infinity at x = 1/2 and is minus 6 at the ends. Right: the Schwarzian derivative of the second iterate at mu = 3.2, with three troughs, at 1/2 and at the two points that the map sends to 1/2. Both curves stay below the axis."}</metadata>
+<!-- figure n10-logi-schwarzian from figs/N10/n10-logi-schwarzian.py, function schwarzian; fig:logi-schwarzian -->
+<metadata id="m3-figure">{"name": "n10-logi-schwarzian", "source": "figs/N10/n10-logi-schwarzian.py", "function": "schwarzian", "labels": ["fig:logi-schwarzian"], "sha256": "0f1cb16b7b0d193eefad0e866809dcf78581d114311728a12d17b27dafbe4f0f", "alt": "Two graphs over [0, 1] on a logarithmic scale going down from minus 1 to minus 10 to the 4. Left: the Schwarzian derivative of the logistic map, a single trough that plunges to minus infinity at x = 1/2 and is minus 6 at the ends. Right: the Schwarzian derivative of the second iterate at mu = 3.2, with three troughs, at 1/2 and at the two points that the map sends to 1/2. Both curves stay below the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

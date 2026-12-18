@@ -30,7 +30,7 @@ The birth of the $2$-cycle. (a) The graph of $f_\mu^2$ near $p_\mu$ for $\mu = 2
 
 At $\mu_2 = 1 + \sqrt6$ the multiplier of the $2$-cycle passes through $-1$, and the story repeats for $f_\mu^2$. Each point $q_j$ of the cycle is a fixed point of $f_\mu^2$ whose multiplier passes through $-1$. Near $q_j$ the graph of $f_\mu^2$ turns as the graph of $f_\mu$ did near $p_\mu$, and a $2$-cycle of $f_\mu^2$ appears around $q_j$. Together they form a cycle of $f_\mu$ of prime period $4$, which attracts while the $2$-cycle repels. Numerically, the $4$-cycle loses its stability at $\mu_3 = 3.544090$, where an attracting cycle of period $8$ appears, and so on.
 
-This sequence is the **period-doubling cascade** of the logistic family: a sequence $\mu_1 < \mu_2 < \mu_3 < \cdots$ of parameters such that for $\mu_n < \mu < \mu_{n+1}$ the map $f_\mu$ has an attracting cycle of period $2^n$, born at $\mu_n$ from the cycle of period $2^{n-1}$ when its multiplier passes through $-1$. The first values are
+This sequence is the **period-doubling cascade** of the logistic family: a sequence $\mu_1 < \mu_2 < \mu_3 < \cdots$ of parameters such that for $\mu_n < \mu < \mu_{n+1}$ the map $f_\mu$ has an attracting cycle of period $2^n$. This cycle is born at $\mu_n$ from the cycle of period $2^{n-1}$, when the multiplier of that cycle passes through $-1$. The first values are
 
 | $n$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -54,12 +54,35 @@ A bifurcation diagram, as for the equations of N4, plots the attractor against t
 Step 3 detects a cycle when the orbit has come within $\varepsilon$ of it, and then it returns the least period $p$ with $|f_\mu^p(x) - x| < \varepsilon$. The function `Attractor` of the Go package `logistic` follows the algorithm.
 
 ```go file=examples/N10/logistic/logistic.go region=diagram
+x := 0.5
+for k := 0; k < transient; k++ {
+    x = F(mu, x)
+}
+y := x
+for p := 1; p <= maxPeriod; p++ {
+    y = F(mu, y)
+    if math.Abs(y-x) < tol {
+        pts := make([]float64, p)
+        for i := range pts {
+            pts[i] = y
+            y = F(mu, y)
+        }
+        sort.Float64s(pts)
+        return pts, p
+    }
+}
+pts := make([]float64, samples)
+for i := range pts {
+    x = F(mu, x)
+    pts[i] = x
+}
+return pts, 0
 ```
 
 The tests run it with $T = 5000$, $P = 64$ and $\varepsilon = 10^{-9}$. They find the periods $1$, $2$, $4$ and $8$ at $\mu = 2.5$, $3.2$, $3.5$ and $3.55$, the periods $3$ and $5$ at $\mu = 3.83$ and $3.74$, and no period at $\mu = 3.9$. @fig:logi-opening repeats the computation at $260$ values of $\mu$, with $5000$ samples in place of a detected period, and shades the cells of a grid by the number of samples that fall in them.
 
 ::: pitfall pit:logi-near-flip
-Near a flip the attracting cycle has a multiplier close to $-1$ before it, and the new cycle has a multiplier close to $1$ after it, so the orbits approach it slowly and a transient of fixed length may not be enough. At $\mu = 3.45$, just above $\mu_2$, the $4$-cycle has the multiplier $0.99$. After $T = 1000$ steps from $\frac12$ the point $x$ has $|f_\mu^4(x) - x| = 3 \cdot 10^{-6}$, far above $\varepsilon = 10^{-9}$. The algorithm then reports no period, though an attracting cycle exists. Near $\mu_n$ the diagram shows a branch that is thicker than the cycle.
+Near a flip the attracting cycle has a multiplier close to $-1$ before it, and the new cycle has a multiplier close to $1$ after it. So the orbits approach the cycle slowly, and a transient of fixed length may not be enough. At $\mu = 3.45$, slightly above $\mu_2$, the $4$-cycle has the multiplier $0.99$. After $T = 1000$ steps from $\frac12$ the point $x$ has $|f_\mu^4(x) - x| = 3 \cdot 10^{-6}$, far above $\varepsilon = 10^{-9}$. The algorithm then reports no period, though an attracting cycle exists. Near $\mu_n$ the diagram shows a branch that is thicker than the cycle.
 :::
 
 ::: check chk:logi-period-doubling

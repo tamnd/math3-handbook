@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.27pt" height="98pt" viewBox="0 0 377.27 98">
-<!-- figure n10-logi-cobwebs from figs/N10/n10-logi-cobwebs.py, function cobwebs; no label -->
-<metadata id="m3-figure">{"name": "n10-logi-cobwebs", "source": "figs/N10/n10-logi-cobwebs.py", "function": "cobwebs", "labels": [], "sha256": "f49c4d4557eef811d6e191bb1264ee58fe0d0234c56a4d168848a51c7854add2", "alt": "Four small square graphs of the logistic hump with the dashed diagonal, each with a cobweb from x = 0.2. At mu = 2.5 the cobweb closes in on the marked point where the hump meets the diagonal. At 3.2 it settles on a square. At 3.5 it settles on a loop with four corners on the hump. At 3.9 it wanders over most of the square."}</metadata>
+<!-- figure n10-logi-cobwebs from figs/N10/n10-logi-cobwebs.py, function cobwebs; fig:logi-cobwebs -->
+<metadata id="m3-figure">{"name": "n10-logi-cobwebs", "source": "figs/N10/n10-logi-cobwebs.py", "function": "cobwebs", "labels": ["fig:logi-cobwebs"], "sha256": "f49c4d4557eef811d6e191bb1264ee58fe0d0234c56a4d168848a51c7854add2", "alt": "Four small square graphs of the logistic hump with the dashed diagonal, each with a cobweb from x = 0.2. At mu = 2.5 the cobweb closes in on the marked point where the hump meets the diagonal. At 3.2 it settles on a square. At 3.5 it settles on a loop with four corners on the hump. At 3.9 it wanders over most of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

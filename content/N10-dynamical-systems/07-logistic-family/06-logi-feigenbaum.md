@@ -42,6 +42,18 @@ with $x_0 = \frac12$ and $x_0' = 0$. For the start we use the shrinking of the g
 The start matters. The polynomial $G$ has degree $2^m - 1$, and beyond $\mu_\infty$ it oscillates fast, with roots at the superstable parameters of the windows. From a poor start, Newton's method can land on one of these. The function `Superstable` of the package `logistic` follows the algorithm.
 
 ```go file=examples/N10/logistic/logistic.go region=superstable
+s := []float64{2, 1 + math.Sqrt(5)}
+delta := 4.0
+for n := 2; n <= k; n++ {
+    gap := s[n-1] - s[n-2]
+    mu, err := Newton(s[n-1]+gap/delta, 1<<n)
+    if err != nil {
+        return s, err
+    }
+    s = append(s, mu)
+    delta = gap / (mu - s[n-1])
+}
+return s[:k+1], nil
 ```
 
 The tests compare $s_0, \ldots, s_7$ with published values to $10^{-10}$ and check that $\frac12$ has prime period $2^n$ at $s_n$. They give the following values.
@@ -59,7 +71,7 @@ The tests compare $s_0, \ldots, s_7$ with published values to $10^{-10}$ and che
 | $8$ | $3.5699387742$ | $4.669199$ |
 | $9$ | $3.5699441946$ | |
 
-The ratios settle at $4.6692$. If the gaps shrink by the factor $\delta$ from some point on, the remaining gaps after $s_n$ add up to $(s_n - s_{n-1})/(\delta - 1)$. With $n = 9$ this gives $\mu_\infty \approx 3.56994567$, in agreement with @eq:logi-mu-infinity.
+The ratios settle at $4.6692$, as @fig:logi-feigenbaum shows. If the gaps shrink by the factor $\delta$ from some point on, the remaining gaps after $s_n$ add up to $(s_n - s_{n-1})/(\delta - 1)$. With $n = 9$ this gives $\mu_\infty \approx 3.56994567$, in agreement with @eq:logi-mu-infinity.
 
 ::: figure fig:logi-feigenbaum {fig=n10-logi-feigenbaum panels=2 width=1.0}
 The superstable parameters. (a) The gaps $s_n - s_{n-1}$ for $n = 1, \ldots, 9$ on a logarithmic scale. They fall on a line of slope $-\log_{10} \delta$. (b) The ratios $\delta_n$ of consecutive gaps, which level off at $\delta = 4.6692$ (dashed).

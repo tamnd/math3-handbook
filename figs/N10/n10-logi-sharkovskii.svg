@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.04pt" height="128.31pt" viewBox="0 0 337.04 128.31">
-<!-- figure n10-logi-sharkovskii from figs/N10/n10-logi-sharkovskii.py, function order; no label -->
-<metadata id="m3-figure">{"name": "n10-logi-sharkovskii", "source": "figs/N10/n10-logi-sharkovskii.py", "function": "order", "labels": [], "sha256": "a3980e528484492ddb176b8619a9ec36a28b490e3882aaee0f251527330b6d52", "alt": "Four rows of numbers joined by small triangles pointing right. First row: 3, 5, 7, 9, 11 and dots. Second row: 2 times 3, 2 times 5, and so on. Third row: 4 times 3, 4 times 5, and so on. A row of dots stands for the rows of 8, 16 and higher powers of 2 times the odd numbers. Last row: dots, then 16, 8, 4, 2, 1. Dashed arrows lead from the end of each row to the start of the next."}</metadata>
+<!-- figure n10-logi-sharkovskii from figs/N10/n10-logi-sharkovskii.py, function order; fig:logi-sharkovskii -->
+<metadata id="m3-figure">{"name": "n10-logi-sharkovskii", "source": "figs/N10/n10-logi-sharkovskii.py", "function": "order", "labels": ["fig:logi-sharkovskii"], "sha256": "a3980e528484492ddb176b8619a9ec36a28b490e3882aaee0f251527330b6d52", "alt": "Four rows of numbers joined by small triangles pointing right. First row: 3, 5, 7, 9, 11 and dots. Second row: 2 times 3, 2 times 5, and so on. Third row: 4 times 3, 4 times 5, and so on. A row of dots stands for the rows of 8, 16 and higher powers of 2 times the odd numbers. Last row: dots, then 16, 8, 4, 2, 1. Dashed arrows lead from the end of each row to the start of the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

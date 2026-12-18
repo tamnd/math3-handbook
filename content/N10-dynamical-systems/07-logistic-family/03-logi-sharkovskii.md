@@ -7,7 +7,7 @@ The logistic family meets its periods in a curious order. The periods $1, 2, 4, 
 ## The Sharkovskii order
 
 ::: definition def:logi-sharkovskii-order (Sharkovskii order)
-The **Sharkovskii order** $\triangleright$ of the positive integers lists first the odd numbers from $3$ up, then their doubles, then $4$ times the odd numbers, and so on, and finally the powers of $2$ in decreasing order:
+The **Sharkovskii order** $\triangleright$ of the positive integers lists the odd numbers from $3$ up, then their doubles, then $4$ times them, and so on, and last the powers of $2$ in decreasing order:
 $$ 3 \triangleright 5 \triangleright 7 \triangleright \cdots \triangleright 2 \cdot 3 \triangleright 2 \cdot 5 \triangleright \cdots \triangleright 2^2 \cdot 3 \triangleright 2^2 \cdot 5 \triangleright \cdots \triangleright 2^3 \triangleright 2^2 \triangleright 2 \triangleright 1 . $$ {#eq:logi-sharkovskii}
 :::
 
@@ -96,13 +96,13 @@ $$ D g(x) = \frac23 + \frac{g(3x)}{3} \quad \left( 0 \le x \le \frac13 \right) ,
 and linear on $[\frac13, \frac23]$.
 
 ::: proposition prop:logi-tails (Doubling the periods)
-Let $g \colon [0, 1] \to [0, 1]$ be continuous with the set $S$ of prime periods. Then $D g$ has the set of prime periods $\{ 1 \} \cup 2S$. In particular the map $D^a(\mathrm{id})$ has the prime periods $1, 2, \ldots, 2^a$, and if $g$ has exactly the prime periods of the tail of an odd number $m$, then $D^a g$ has exactly the prime periods of the tail of $2^a m$.
+Let $g \colon [0, 1] \to [0, 1]$ be continuous with the set $S$ of prime periods. Then $D g$ has the set of prime periods $\{ 1 \} \cup 2S$. In particular the map $D^a(\mathrm{id})$ has the prime periods $1, 2, \ldots, 2^a$. If $g$ has exactly the prime periods of the tail of an odd number $m$, then $D^a g$ has exactly the prime periods of the tail of $2^a m$.
 :::
 
 ::: proof
 Write $F = D g$. It maps $[0, \frac13]$ into $[\frac23, 1]$ and $[\frac23, 1]$ onto $[0, \frac13]$, and for $x \in [0, \frac13]$
 $$ F^2(x) = \frac{g(3x)}{3} . $$
-So the map $h(x) = 3x$ conjugates $F^2$ on $[0, \frac13]$ to $g$ on $[0, 1]$. On the middle third, $F$ decreases linearly from $F(\frac13) \ge \frac23$ to $F(\frac23) = 0$, with a slope at most $-2$. It has one fixed point $z$ there, and every other point of the middle third leaves it, since the distance to $z$ at least doubles at each step. An orbit that enters the outer thirds stays in them and alternates between them. So every periodic point other than $z$ lies in the outer thirds and has an even prime period $2k$, and $x \in [0, \frac13]$ has the prime period $2k$ under $F$ exactly when $3x$ has the prime period $k$ under $g$. The points of $[\frac23, 1]$ are images of points of $[0, \frac13]$. This proves the first claim.
+So the map $h(x) = 3x$ conjugates $F^2$ on $[0, \frac13]$ to $g$ on $[0, 1]$. On the middle third, $F$ decreases linearly from $F(\frac13) \ge \frac23$ to $F(\frac23) = 0$, with a slope at most $-2$. It has one fixed point $z$ there, and every other point of the middle third leaves it, since the distance to $z$ at least doubles at each step. An orbit that enters the outer thirds stays in them and alternates between them. So every periodic point other than $z$ lies in the outer thirds and has an even prime period $2k$. A point $x \in [0, \frac13]$ has the prime period $2k$ under $F$ exactly when $3x$ has the prime period $k$ under $g$. The points of $[\frac23, 1]$ are images of points of $[0, \frac13]$. This proves the first claim.
 
 The identity has the prime periods $\{ 1 \}$, and induction gives $1, 2, \ldots, 2^a$ for $D^a(\mathrm{id})$. Let the prime periods of $g$ be the tail of the odd number $m$: the odd numbers $m' \ge m$, all numbers $2^b m'$ with $b \ge 1$ and $m' > 1$ odd, and all powers of $2$. Then $D^a g$ has the prime periods $1, 2, \ldots, 2^{a-1}$ together with $2^a$ times these, which is the tail of $2^a m$.
 :::

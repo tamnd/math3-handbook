@@ -6422,3 +6422,84 @@
   home: N10/04-structural-stability/06-sst-morse-smale
   prerequisites: [transverse-intersection, gradient-system, structurally-stable]
   mathlib: none
+- id: logistic-map
+  term:
+    en: logistic map
+    vi: ánh xạ logistic
+  forms:
+    en: [logistic maps, logistic family]
+  home: N10/07-logistic-family/01-logi-family
+  prerequisites: [logistic-equation, periodic-point]
+  mathlib: none
+- id: period-doubling-cascade
+  term:
+    en: period-doubling cascade
+    vi: thác nhân đôi chu kỳ
+  forms:
+    en: [period-doubling cascades, cascade of period doublings]
+  home: N10/07-logistic-family/02-logi-period-doubling
+  prerequisites: [logistic-map, prime-period, bifurcation-diagram]
+  mathlib: none
+- id: sharkovskii-order
+  term:
+    en: Sharkovskii order
+    vi: thứ tự Sharkovskii
+  forms:
+    en: [Sharkovskii ordering]
+  home: N10/07-logistic-family/03-logi-sharkovskii
+  prerequisites: [prime-period]
+  mathlib: none
+- id: scrambled-set
+  term:
+    en: scrambled set
+    vi: tập xáo trộn
+  forms:
+    en: [scrambled sets]
+  home: N10/07-logistic-family/04-logi-li-yorke
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: schwarzian-derivative
+  term:
+    en: Schwarzian derivative
+    vi: đạo hàm Schwarz
+  forms:
+    en: [Schwarzian derivatives]
+  home: N10/07-logistic-family/05-logi-schwarzian
+  prerequisites: [derivative, chain-rule]
+  mathlib: none
+- id: superstable-cycle
+  term:
+    en: superstable cycle
+    vi: chu trình siêu ổn định
+  forms:
+    en: [superstable cycles]
+  home: N10/07-logistic-family/06-logi-feigenbaum
+  prerequisites: [periodic-point, critical-point, logistic-map]
+  mathlib: none
+- id: feigenbaum-constant
+  term:
+    en: Feigenbaum constant
+    vi: hằng số Feigenbaum
+  forms:
+    en: [Feigenbaum constants]
+  home: N10/07-logistic-family/06-logi-feigenbaum
+  prerequisites: [period-doubling-cascade, superstable-cycle]
+  mathlib: none
+- id: unimodal-map
+  term:
+    en: unimodal map
+    vi: ánh xạ đơn đỉnh
+  forms:
+    en: [unimodal maps]
+  home: N10/07-logistic-family/07-logi-kneading
+  prerequisites: [critical-point, logistic-map]
+  mathlib: none
+- id: kneading-sequence
+  term:
+    en: kneading sequence
+    vi: dãy nhào trộn
+  forms:
+    en: [kneading sequences]
+  home: N10/07-logistic-family/07-logi-kneading
+  prerequisites: [unimodal-map, periodic-point]
+  mathlib: none

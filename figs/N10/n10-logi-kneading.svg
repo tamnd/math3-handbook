@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure n10-logi-kneading from figs/N10/n10-logi-kneading.py, function kneading; no label -->
-<metadata id="m3-figure">{"name": "n10-logi-kneading", "source": "figs/N10/n10-logi-kneading.py", "function": "kneading", "labels": [], "sha256": "8fdbb776db16d2e875a1eb4a243c9d984794f6a6cb1c90feb8a72bdcfb9818e9", "alt": "A strip picture: twelve rows of colour against mu from 2.9 to 4. The top row is all dark (R); the second is dark up to s1 and light after. Lower rows change between dark and light more and more often towards the right, and the pattern of changes repeats on smaller and smaller scales towards the limit of the cascade. Ticks mark the superstable parameters of periods 2, 4 and 8 and of period 3."}</metadata>
+<!-- figure n10-logi-kneading from figs/N10/n10-logi-kneading.py, function kneading; fig:logi-kneading -->
+<metadata id="m3-figure">{"name": "n10-logi-kneading", "source": "figs/N10/n10-logi-kneading.py", "function": "kneading", "labels": ["fig:logi-kneading"], "sha256": "8fdbb776db16d2e875a1eb4a243c9d984794f6a6cb1c90feb8a72bdcfb9818e9", "alt": "A strip picture: twelve rows of colour against mu from 2.9 to 4. The top row is all dark (R); the second is dark up to s1 and light after. Lower rows change between dark and light more and more often towards the right, and the pattern of changes repeats on smaller and smaller scales towards the limit of the cascade. Ticks mark the superstable parameters of periods 2, 4 and 8 and of period 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

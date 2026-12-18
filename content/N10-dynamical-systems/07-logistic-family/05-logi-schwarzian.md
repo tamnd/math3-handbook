@@ -13,7 +13,7 @@ $$ S f(x) = \frac{f'''(x)}{f'(x)} - \frac32 \left( \frac{f''(x)}{f'(x)} \right)^
 
 For the logistic map, $f_\mu'(x) = \mu (1 - 2x)$, $f_\mu'' = -2\mu$ and $f_\mu''' = 0$, so
 $$ S f_\mu(x) = -\frac32 \cdot \frac{4}{(1 - 2x)^2} = -\frac{6}{(1 - 2x)^2} < 0 $$
-for $x \ne \frac12$, for every $\mu$. Every polynomial whose derivative has only real roots has $S f < 0$ (@exr:logi-schwarzian-examples). A Möbius map $(ax + b)/(cx + d)$ has $S f = 0$, and $S f$ measures how far $f$ is from such a map.
+for $x \ne \frac12$, for every $\mu$. Every polynomial of degree at least $2$ whose derivative has only real roots has $S f < 0$ (@exr:logi-schwarzian-examples). A Möbius map $(ax + b)/(cx + d)$ has $S f = 0$, and $S f$ measures how far $f$ is from such a map.
 
 With $N = f''/f' = (\log |f'|)'$ the definition reads
 $$ S f = N' - \tfrac12 N^2 , $$ {#eq:logi-schwarzian-n}

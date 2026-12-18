@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.47pt" height="177.93pt" viewBox="0 0 374.47 177.93">
-<!-- figure n10-logi-opening from figs/N10/n10-logi-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n10-logi-opening", "source": "figs/N10/n10-logi-opening.py", "function": "opening", "labels": [], "sha256": "0fbbec5009400dbe942a2fbe4475ed7765a0473b05913f6d4b0d320a4e0ee94d", "alt": "The bifurcation diagram of the logistic family: the parameter mu from 2.8 to 4 across, the points of the attractor up. One branch splits in two at mu = 3, each branch splits again at 1 plus the square root of 6, the splittings crowd towards 3.57, after which the points fill bands, broken by white windows; the widest window, of period three, opens at 1 plus the square root of 8."}</metadata>
+<!-- figure n10-logi-opening from figs/N10/n10-logi-opening.py, function opening; fig:logi-opening -->
+<metadata id="m3-figure">{"name": "n10-logi-opening", "source": "figs/N10/n10-logi-opening.py", "function": "opening", "labels": ["fig:logi-opening"], "sha256": "0fbbec5009400dbe942a2fbe4475ed7765a0473b05913f6d4b0d320a4e0ee94d", "alt": "The bifurcation diagram of the logistic family: the parameter mu from 2.8 to 4 across, the points of the attractor up. One branch splits in two at mu = 3, each branch splits again at 1 plus the square root of 6, the splittings crowd towards 3.57, after which the points fill bands, broken by white windows; the widest window, of period three, opens at 1 plus the square root of 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
