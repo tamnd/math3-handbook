@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.55pt" height="180.13pt" viewBox="0 0 199.55 180.13">
-<!-- figure c4-cvxs-dual-cone from figs/C4/c4-cvxs-dual-cone.py, function dual_cone; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-dual-cone", "source": "figs/C4/c4-cvxs-dual-cone.py", "function": "dual_cone", "labels": [], "sha256": "9e82f12499fb7cd987ae77a7b04aac7bb4b34c8f79ed9f85bee680ae9c24b76b", "alt": "A narrow accent cone K between the rays through (2, 1) and (1, 2), inside a wider grey cone K* between the rays through (2, -1) and (-1, 2). Right-angle marks at the origin show that the ray (-1, 2) is perpendicular to the ray (2, 1), and the ray (2, -1) is perpendicular to the ray (1, 2)."}</metadata>
+<!-- figure c4-cvxs-dual-cone from figs/C4/c4-cvxs-dual-cone.py, function dual_cone; fig:cvxs-dual-cone -->
+<metadata id="m3-figure">{"name": "c4-cvxs-dual-cone", "source": "figs/C4/c4-cvxs-dual-cone.py", "function": "dual_cone", "labels": ["fig:cvxs-dual-cone"], "sha256": "9e82f12499fb7cd987ae77a7b04aac7bb4b34c8f79ed9f85bee680ae9c24b76b", "alt": "A narrow accent cone K between the rays through (2, 1) and (1, 2), inside a wider grey cone K* between the rays through (2, -1) and (-1, 2). Right-angle marks at the origin show that the ray (-1, 2) is perpendicular to the ray (2, 1), and the ray (2, -1) is perpendicular to the ray (1, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

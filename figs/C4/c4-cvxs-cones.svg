@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.94pt" height="127.27pt" viewBox="0 0 362.94 127.27">
-<!-- figure c4-cvxs-cones from figs/C4/c4-cvxs-cones.py, function cones; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-cones", "source": "figs/C4/c4-cvxs-cones.py", "function": "cones", "labels": [], "sha256": "cfb12938a6e47b8fa99e112f421c270fa87be8da9a178d20eab02af73314aa65", "alt": "Three panels in space with a vertical third axis. (a) Three tinted quarter squares on the coordinate planes meet at the origin and bound the nonnegative orthant. (b) An upright round cone with its tip at the origin and the unit disc at height 1 as its top. (c) An upright pyramid with its tip at the origin and a square top at height 1; four accent arrows run from the origin to the corners of the square."}</metadata>
+<!-- figure c4-cvxs-cones from figs/C4/c4-cvxs-cones.py, function cones; fig:cvxs-cones -->
+<metadata id="m3-figure">{"name": "c4-cvxs-cones", "source": "figs/C4/c4-cvxs-cones.py", "function": "cones", "labels": ["fig:cvxs-cones"], "sha256": "cfb12938a6e47b8fa99e112f421c270fa87be8da9a178d20eab02af73314aa65", "alt": "Three panels in space with a vertical third axis. (a) Three tinted quarter squares on the coordinate planes meet at the origin and bound the nonnegative orthant. (b) An upright round cone with its tip at the origin and the unit disc at height 1 as its top. (c) An upright pyramid with its tip at the origin and a square top at height 1; four accent arrows run from the origin to the corners of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

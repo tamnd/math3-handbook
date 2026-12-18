@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.26pt" height="165.75pt" viewBox="0 0 198.26 165.75">
-<!-- figure c4-cvxs-hull-caratheodory from figs/C4/c4-cvxs-hull-caratheodory.py, function hull; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-hull-caratheodory", "source": "figs/C4/c4-cvxs-hull-caratheodory.py", "function": "hull", "labels": [], "sha256": "556237a6306505c627c3773531ccd4816b6ced0941f8e628be0dd9695fb591c2", "alt": "Twelve black dots in the plane. The convex hull, a hexagon with six of the dots as corners, is tinted. An accent triangle joins three corners, (0, 0), (4, 2) and (1, 3.5), and an accent point p = (2, 2) inside it is labelled with its weights 1/4, 5/12 and 1/3."}</metadata>
+<!-- figure c4-cvxs-hull-caratheodory from figs/C4/c4-cvxs-hull-caratheodory.py, function hull; fig:cvxs-hull-caratheodory -->
+<metadata id="m3-figure">{"name": "c4-cvxs-hull-caratheodory", "source": "figs/C4/c4-cvxs-hull-caratheodory.py", "function": "hull", "labels": ["fig:cvxs-hull-caratheodory"], "sha256": "556237a6306505c627c3773531ccd4816b6ced0941f8e628be0dd9695fb591c2", "alt": "Twelve black dots in the plane. The convex hull, a hexagon with six of the dots as corners, is tinted. An accent triangle joins three corners, (0, 0), (4, 2) and (1, 3.5), and an accent point p = (2, 2) inside it is labelled with its weights 1/4, 5/12 and 1/3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

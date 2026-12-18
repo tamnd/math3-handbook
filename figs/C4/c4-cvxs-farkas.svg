@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.43pt" height="169.82pt" viewBox="0 0 332.43 169.82">
-<!-- figure c4-cvxs-farkas from figs/C4/c4-cvxs-farkas.py, function farkas; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-farkas", "source": "figs/C4/c4-cvxs-farkas.py", "function": "farkas", "labels": [], "sha256": "49adf6832a5fcb4da4b61b16da65a135e728ce77451a055859a2dbf690168ca0", "alt": "Two panels, each with a tinted quarter plane, the cone of the three arrows a1 = (1, 0), a2 = (1, 1) and a3 = (0, 1). (a) The point b = (2, 3) lies in the cone; dashed arrows go from the origin to 2 a2 = (2, 2) and on by a3 to b. (b) The point b = (1, -1) lies below the cone. A dashed segment joins b to its projection p = (1, 0), and an accent arrow y = (0, 1) stands on the horizontal line, left of the cone; the accent horizontal line &lt;y, z&gt; = 0 has the cone above it and b below it."}</metadata>
+<!-- figure c4-cvxs-farkas from figs/C4/c4-cvxs-farkas.py, function farkas; fig:cvxs-farkas -->
+<metadata id="m3-figure">{"name": "c4-cvxs-farkas", "source": "figs/C4/c4-cvxs-farkas.py", "function": "farkas", "labels": ["fig:cvxs-farkas"], "sha256": "49adf6832a5fcb4da4b61b16da65a135e728ce77451a055859a2dbf690168ca0", "alt": "Two panels, each with a tinted quarter plane, the cone of the three arrows a1 = (1, 0), a2 = (1, 1) and a3 = (0, 1). (a) The point b = (2, 3) lies in the cone; dashed arrows go from the origin to 2 a2 = (2, 2) and on by a3 to b. (b) The point b = (1, -1) lies below the cone. A dashed segment joins b to its projection p = (1, 0), and an accent arrow y = (0, 1) stands on the horizontal line, left of the cone; the accent horizontal line &lt;y, z&gt; = 0 has the cone above it and b below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

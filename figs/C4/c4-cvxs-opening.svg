@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.21pt" height="183.35pt" viewBox="0 0 277.21 183.35">
-<!-- figure c4-cvxs-opening from figs/C4/c4-cvxs-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-opening", "source": "figs/C4/c4-cvxs-opening.py", "function": "opening", "labels": [], "sha256": "4dac5aaef5411a7b8110314ac99b2894b58506083d890204f817219c0949ceea", "alt": "The first quadrant with three lines: 2x + y = 4, x + y = 3 and x + 3y = 6. The region above all three lines is tinted; its corners (0, 4), (1, 2), (3/2, 3/2) and (6, 0) are marked. A dashed accent line 3x + 2y = 7 touches the region only at the corner (1, 2)."}</metadata>
+<!-- figure c4-cvxs-opening from figs/C4/c4-cvxs-opening.py, function opening; fig:cvxs-opening -->
+<metadata id="m3-figure">{"name": "c4-cvxs-opening", "source": "figs/C4/c4-cvxs-opening.py", "function": "opening", "labels": ["fig:cvxs-opening"], "sha256": "4dac5aaef5411a7b8110314ac99b2894b58506083d890204f817219c0949ceea", "alt": "The first quadrant with three lines: 2x + y = 4, x + y = 3 and x + 3y = 6. The region above all three lines is tinted; its corners (0, 4), (1, 2), (3/2, 3/2) and (6, 0) are marked. A dashed accent line 3x + 2y = 7 touches the region only at the corner (1, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

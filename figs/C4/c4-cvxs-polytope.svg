@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.33pt" height="139.46pt" viewBox="0 0 362.33 139.46">
-<!-- figure c4-cvxs-polytope from figs/C4/c4-cvxs-polytope.py, function polytope; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-polytope", "source": "figs/C4/c4-cvxs-polytope.py", "function": "polytope", "labels": [], "sha256": "20d30250807233826311a03c4e036beca2290bfa9f17b4dc322cb3281dbcb44c", "alt": "Two panels in space showing the same solid: a unit cube with one corner cut off by a plane. (a) Its ten vertices as dots joined by its fifteen edges; the three vertices on the cut are accent dots. (b) Its seven faces as tinted polygons: three squares, three pentagons and the accent triangle of the cut."}</metadata>
+<!-- figure c4-cvxs-polytope from figs/C4/c4-cvxs-polytope.py, function polytope; fig:cvxs-polytope -->
+<metadata id="m3-figure">{"name": "c4-cvxs-polytope", "source": "figs/C4/c4-cvxs-polytope.py", "function": "polytope", "labels": ["fig:cvxs-polytope"], "sha256": "20d30250807233826311a03c4e036beca2290bfa9f17b4dc322cb3281dbcb44c", "alt": "Two panels in space showing the same solid: a unit cube with one corner cut off by a plane. (a) Its ten vertices as dots joined by its fifteen edges; the three vertices on the cut are accent dots. (b) Its seven faces as tinted polygons: three squares, three pentagons and the accent triangle of the cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

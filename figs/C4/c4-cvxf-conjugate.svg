@@ -120,7 +120,7 @@
 <path clip-rule="nonzero" d="M 96 1.98 L 112 1.98 L 112 14 L 96 14 Z M 96 1.98 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 39 22 L 169 22 L 169 142.51 L 39 142.51 Z M 39 22 "/>
+<path clip-rule="nonzero" d="M 39 22 L 170 22 L 170 142.51 L 39 142.51 Z M 39 22 "/>
 </clipPath>
 <clipPath id="clip-3">
 <path clip-rule="nonzero" d="M 2.36 9 L 177 9 L 177 113 L 2.36 113 Z M 2.36 9 "/>
@@ -141,7 +141,7 @@
 <path clip-rule="nonzero" d="M 271 1.98 L 288 1.98 L 288 11 L 271 11 Z M 271 1.98 "/>
 </clipPath>
 <clipPath id="clip-9">
-<path clip-rule="nonzero" d="M 199.93 1.98 L 363.85 1.98 L 363.85 141 L 199.93 141 Z M 199.93 1.98 "/>
+<path clip-rule="nonzero" d="M 199.93 1.98 L 363.85 1.98 L 363.85 142 L 199.93 142 Z M 199.93 1.98 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 13.52 -96.04 L 174.39 -96.04 " transform="matrix(0.998, 0, 0, -0.998, -1.38, 2.552)"/>
