@@ -1,0 +1,11 @@
+key: lebesgue1910
+type: article
+authors: [Henri Lebesgue]
+title: "Sur l'intégration des fonctions discontinues"
+journal: Annales scientifiques de l'École normale supérieure
+volume: 27
+year: 1910
+pages: 361-450
+doi: 10.24033/asens.624
+open: true
+note: In French. Extends the integral and its differentiation to functions of several variables, with averages over families of sets that shrink regularly to a point.

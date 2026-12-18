@@ -1,0 +1,10 @@
+key: stein1970
+type: book
+authors: [Elias M. Stein]
+title: Singular integrals and differentiability properties of functions
+publisher: Princeton University Press
+series: Princeton Mathematical Series
+year: 1970
+doi: 10.1515/9781400883882
+open: false
+note: Chapter 1 proves the maximal theorem on ℝ^n with a covering lemma, and the differentiation theorem, and uses them for approximate identities and singular integrals.

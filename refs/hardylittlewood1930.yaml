@@ -1,0 +1,11 @@
+key: hardylittlewood1930
+type: article
+authors: [G. H. Hardy, J. E. Littlewood]
+title: A maximal theorem with function-theoretic applications
+journal: Acta Mathematica
+volume: 54
+year: 1930
+pages: 81-116
+doi: 10.1007/BF02547518
+open: false
+note: Introduces the maximal function of a function on an interval, the supremum of its averages over the intervals that end at a point, and proves the bounds in L^p for p > 1 by rearranging the function in decreasing order, with applications to the boundary values of analytic functions.
