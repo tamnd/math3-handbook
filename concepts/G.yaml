@@ -4243,3 +4243,134 @@
     vi: [các hàm dán]
   home: G4/06-vector-bundles/07-vbd-clutching
   prerequisites: [vector-bundle, bundle-transition-function, winding-number]
+# G4 Manifolds, Chapter 7: Tensors, Riemannian metrics and the Lie derivative.
+- id: covector-field
+  term:
+    en: covector field
+    vi: trường đối vectơ
+  forms:
+    en: [covector fields, smooth covector field, smooth covector fields]
+    vi: [các trường đối vectơ, trường đối vectơ trơn]
+  home: G4/07-tensors-lie-derivative/01-tlie-covectors
+  prerequisites: [covector, cotangent-bundle, section-of-bundle]
+- id: covariant-tensor
+  term:
+    en: covariant tensor
+    vi: tenxơ hiệp biến
+  forms:
+    en: [covariant tensors, covariant k-tensor, covariant k-tensors]
+    vi: [các tenxơ hiệp biến]
+  home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
+  prerequisites: [multilinear-map, dual-space, tensor-product]
+  mathlib: ContinuousMultilinearMap
+- id: tensor-bundle
+  term:
+    en: tensor bundle
+    vi: phân thớ tenxơ
+  forms:
+    en: [tensor bundles]
+    vi: [các phân thớ tenxơ]
+  home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
+  prerequisites: [covariant-tensor, cotangent-bundle, vector-bundle]
+- id: tensor-field
+  term:
+    en: tensor field
+    vi: trường tenxơ
+  forms:
+    en: [tensor fields, covariant tensor field, covariant tensor fields]
+    vi: [các trường tenxơ]
+  home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
+  prerequisites: [tensor-bundle, section-of-bundle]
+- id: riemannian-metric
+  term:
+    en: Riemannian metric
+    vi: mêtric Riemann
+  forms:
+    en: [Riemannian metrics, metric tensor]
+    vi: [các mêtric Riemann]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [tensor-field, inner-product, smooth-manifold]
+  mathlib: Bundle.RiemannianMetric
+- id: riemannian-manifold
+  term:
+    en: Riemannian manifold
+    vi: đa tạp Riemann
+  forms:
+    en: [Riemannian manifolds]
+    vi: [các đa tạp Riemann]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [riemannian-metric, smooth-manifold]
+  mathlib: IsRiemannianManifold
+- id: induced-metric
+  term:
+    en: induced metric
+    vi: mêtric cảm sinh
+  forms:
+    en: [induced metrics, pullback metric]
+    vi: [các mêtric cảm sinh]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [riemannian-metric, immersion, embedded-submanifold]
+- id: round-metric
+  term:
+    en: round metric
+    vi: mêtric tròn
+  forms:
+    en: [round metrics]
+    vi: [các mêtric tròn]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [induced-metric]
+- id: riemannian-distance
+  term:
+    en: Riemannian distance
+    vi: khoảng cách Riemann
+  forms:
+    en: [Riemannian distances]
+    vi: [các khoảng cách Riemann]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [riemannian-metric, metrizable-space]
+  mathlib: Manifold.riemannianEDist
+- id: riemannian-isometry
+  term:
+    en: isometry of Riemannian manifolds
+    vi: phép đẳng cự giữa các đa tạp Riemann
+  forms:
+    en: [isometries of Riemannian manifolds, Riemannian isometry, Riemannian isometries]
+    vi: [phép đẳng cự Riemann]
+  home: G4/07-tensors-lie-derivative/03-tlie-metrics
+  prerequisites: [riemannian-metric, induced-metric]
+- id: musical-isomorphism
+  term:
+    en: musical isomorphisms
+    vi: các đẳng cấu nhạc
+  forms:
+    en: [musical isomorphism]
+    vi: [đẳng cấu nhạc]
+  home: G4/07-tensors-lie-derivative/04-tlie-gradient
+  prerequisites: [riemannian-metric, covector-field]
+- id: riemannian-gradient
+  term:
+    en: gradient on a Riemannian manifold
+    vi: građien trên đa tạp Riemann
+  forms:
+    en: [Riemannian gradient, Riemannian gradients]
+    vi: [građien Riemann]
+  home: G4/07-tensors-lie-derivative/04-tlie-gradient
+  prerequisites: [musical-isomorphism, gradient]
+- id: lie-derivative
+  term:
+    en: Lie derivative
+    vi: đạo hàm Lie
+  forms:
+    en: [Lie derivatives]
+    vi: [các đạo hàm Lie]
+  home: G4/07-tensors-lie-derivative/05-tlie-lie-derivative
+  prerequisites: [flow-of-vector-field, tensor-field, lie-bracket-vector-fields]
+- id: killing-field
+  term:
+    en: Killing field
+    vi: trường Killing
+  forms:
+    en: [Killing fields, Killing vector field, Killing vector fields]
+    vi: [các trường Killing]
+  home: G4/07-tensors-lie-derivative/07-tlie-killing
+  prerequisites: [lie-derivative, riemannian-metric]

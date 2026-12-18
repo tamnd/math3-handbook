@@ -34,6 +34,6 @@ def opening(c):
         step = max(1, len(pts) // 300)
         c.polyline(pts[::step] + [pts[-1]], color=COLS[key], width=0.9)
         c.point(pts[-1], r=1.6, color=COLS[key])
-        lev, side = {"sor": (-4, "left"), "cheb": (-4, "right"), "gs": (-3, "left"), "jacobi": (-1.5, "right")}[key]
+        lev, side = {"sor": (-4, "left"), "cheb": (-4, "right"), "gs": (-5.2, "left"), "jacobi": (-1.5, "right")}[key]
         at = next(p for p in pts if p[1] <= lev)
         c.label(at, NAMES[key] + f"\\ {STEPS[key]}", pos=side, size="footnotesize", color=COLS[key], gap=4)

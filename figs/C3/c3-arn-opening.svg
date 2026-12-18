@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.08pt" height="169.27pt" viewBox="0 0 309.08 169.27">
 <!-- figure c3-arn-opening from figs/C3/c3-arn-opening.py, function opening; fig:arn-opening -->
-<metadata id="m3-figure">{"name": "c3-arn-opening", "source": "figs/C3/c3-arn-opening.py", "function": "opening", "labels": ["fig:arn-opening"], "sha256": "9ed63d12c4ca9702e5c8d8f45949dc90927b59999f513bb48428762371844f4e", "alt": "The Ritz values of Lanczos as dots, with the step k from 1 to 30 across and the value from 0 to 8 up. At step k there are k dots. The dots fan out from near 4 at step 1: the top and bottom dots move quickly to the ends of the spectrum, 0 and 8, marked by a bar on the right, while the dots in the middle stay spread out. A hollow dot at step 30 marks the Rayleigh quotient of 30 power steps, visibly lower than the top Ritz value."}</metadata>
+<metadata id="m3-figure">{"name": "c3-arn-opening", "source": "figs/C3/c3-arn-opening.py", "function": "opening", "labels": ["fig:arn-opening"], "sha256": "f9aaea5d0f8e7250bdcde54f6486937aae01a889c3726106bfdfc08d360d30ab", "alt": "The Ritz values of Lanczos as dots, with the step k from 1 to 30 across and the value from 0 to 8 up. At step k there are k dots. The dots fan out from near 4 at step 1: the top and bottom dots move quickly to the ends of the spectrum, 0 and 8, marked by a bar on the right, while the dots in the middle stay spread out. A hollow dot at step 30 marks the Rayleigh quotient of 30 power steps, visibly lower than the top Ritz value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -599,16 +599,16 @@
 <use xlink:href="#glyph-2-4" x="299.973" y="159.467"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="250.693" y="33.966"/>
+<use xlink:href="#glyph-3-0" x="250.693" y="19.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="254.868" y="33.966"/>
+<use xlink:href="#glyph-3-1" x="254.868" y="19.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="258.82" y="33.966"/>
+<use xlink:href="#glyph-3-2" x="258.82" y="19.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="264.676" y="33.966"/>
-<use xlink:href="#glyph-3-4" x="268.224" y="33.966"/>
+<use xlink:href="#glyph-3-3" x="264.676" y="19.273"/>
+<use xlink:href="#glyph-3-4" x="268.224" y="19.273"/>
 </g>
 </svg>

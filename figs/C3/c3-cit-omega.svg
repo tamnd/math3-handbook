@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.47pt" height="157.21pt" viewBox="0 0 299.47 157.21">
 <!-- figure c3-cit-omega from figs/C3/c3-cit-omega.py, function omega; fig:cit-omega -->
-<metadata id="m3-figure">{"name": "c3-cit-omega", "source": "figs/C3/c3-cit-omega.py", "function": "omega", "labels": ["fig:cit-omega"], "sha256": "2a55bb66aa1a9a0a3c27efe40078eed28cddbd6103fff19027d879406d02ff53", "alt": "Three curves of the spectral radius of SOR against omega from 1 to 2, for m = 15, 31 and 63. Each curve falls slowly from near 1 at omega = 1, then steeply to a sharp corner, and rises along the line omega - 1 to 1 at omega = 2. The corners are at omega 1.67, 1.82 and 1.91, lower and further left for the smaller grid. Dots on the curve of m = 15 are computed eigenvalues."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cit-omega", "source": "figs/C3/c3-cit-omega.py", "function": "omega", "labels": ["fig:cit-omega"], "sha256": "46e9935c2c29b1de5433206c3db41562171a451c6b52cf0233f6e4261dd0e9d5", "alt": "Three curves of the spectral radius of SOR against omega from 1 to 2, for m = 15, 31 and 63. Each curve falls slowly from near 1 at omega = 1, then steeply to a sharp corner, and rises along the line omega - 1 to 1 at omega = 2. The corners are at omega 1.67, 1.82 and 1.91, lower and further left for the smaller grid. Dots on the curve of m = 15 are computed eigenvalues."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,13 +162,13 @@
 <use xlink:href="#glyph-2-0" x="248.001" y="82.873"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-8" x="211.986" y="65.106"/>
+<use xlink:href="#glyph-2-8" x="250.631" y="61.135"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-9" x="219.845" y="65.106"/>
+<use xlink:href="#glyph-2-9" x="258.49" y="61.135"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-6" x="227.189" y="65.106"/>
-<use xlink:href="#glyph-2-10" x="230.876" y="65.106"/>
+<use xlink:href="#glyph-2-6" x="265.834" y="61.135"/>
+<use xlink:href="#glyph-2-10" x="269.521" y="61.135"/>
 </g>
 </svg>

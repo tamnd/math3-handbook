@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.83pt" height="165.97pt" viewBox="0 0 295.83 165.97">
 <!-- figure c3-cit-opening from figs/C3/c3-cit-opening.py, function opening; fig:cit-opening -->
-<metadata id="m3-figure">{"name": "c3-cit-opening", "source": "figs/C3/c3-cit-opening.py", "function": "opening", "labels": ["fig:cit-opening"], "sha256": "12dc3bd486fb67505289dd379050697acd60026061ce36d806e708c975956bdf", "alt": "A plot on log scales of the relative residual against the step, from step 1 to 3000 and from 1 down to 10 to the -6. All four curves start near 1. The curve of SOR with the best omega falls first and reaches 10 to the -6 at step 94, Chebyshev acceleration at step 147, Gauss-Seidel at step 1414 and Jacobi at step 2825. The curves of Jacobi and Gauss-Seidel stay near 1 for the first hundred steps."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cit-opening", "source": "figs/C3/c3-cit-opening.py", "function": "opening", "labels": ["fig:cit-opening"], "sha256": "fb7ebead0e10635fe40f73bcba26141079d254be3c060111b67ec24f5958562c", "alt": "A plot on log scales of the relative residual against the step, from step 1 to 3000 and from 1 down to 10 to the -6. All four curves start near 1. The curve of SOR with the best omega falls first and reaches 10 to the -6 at step 94, Chebyshev acceleration at step 147, Gauss-Seidel at step 1414 and Jacobi at step 2825. The curves of Jacobi and Gauss-Seidel stay near 1 for the first hundred steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -233,24 +233,24 @@
 <use xlink:href="#glyph-2-4" x="250.943" y="57.752"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-6" x="149.255" y="88.302"/>
-<use xlink:href="#glyph-3-1" x="154.712" y="88.302"/>
-<use xlink:href="#glyph-3-7" x="158.352" y="88.302"/>
-<use xlink:href="#glyph-3-8" x="162.581" y="88.302"/>
-<use xlink:href="#glyph-3-8" x="165.688" y="88.302"/>
-<use xlink:href="#glyph-3-9" x="168.795" y="88.302"/>
-<use xlink:href="#glyph-3-10" x="171.487" y="88.302"/>
-<use xlink:href="#glyph-3-11" x="175.35" y="88.302"/>
-<use xlink:href="#glyph-3-5" x="178.911" y="88.302"/>
-<use xlink:href="#glyph-3-12" x="181.069" y="88.302"/>
-<use xlink:href="#glyph-3-11" x="185.1" y="88.302"/>
-<use xlink:href="#glyph-3-13" x="188.661" y="88.302"/>
+<use xlink:href="#glyph-3-6" x="165.602" y="132.243"/>
+<use xlink:href="#glyph-3-1" x="171.058" y="132.243"/>
+<use xlink:href="#glyph-3-7" x="174.698" y="132.243"/>
+<use xlink:href="#glyph-3-8" x="178.928" y="132.243"/>
+<use xlink:href="#glyph-3-8" x="182.035" y="132.243"/>
+<use xlink:href="#glyph-3-9" x="185.141" y="132.243"/>
+<use xlink:href="#glyph-3-10" x="187.834" y="132.243"/>
+<use xlink:href="#glyph-3-11" x="191.697" y="132.243"/>
+<use xlink:href="#glyph-3-5" x="195.257" y="132.243"/>
+<use xlink:href="#glyph-3-12" x="197.416" y="132.243"/>
+<use xlink:href="#glyph-3-11" x="201.447" y="132.243"/>
+<use xlink:href="#glyph-3-13" x="205.007" y="132.243"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="192.755" y="88.302"/>
-<use xlink:href="#glyph-2-5" x="196.459" y="88.302"/>
-<use xlink:href="#glyph-2-0" x="200.163" y="88.302"/>
-<use xlink:href="#glyph-2-5" x="203.867" y="88.302"/>
+<use xlink:href="#glyph-2-0" x="209.102" y="132.243"/>
+<use xlink:href="#glyph-2-5" x="212.806" y="132.243"/>
+<use xlink:href="#glyph-2-0" x="216.509" y="132.243"/>
+<use xlink:href="#glyph-2-5" x="220.213" y="132.243"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-3-10" x="116.558" y="108.743"/>

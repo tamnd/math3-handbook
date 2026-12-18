@@ -53,16 +53,15 @@ ALT = ("The square with corners (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ba
 @figure("c3-luc-hager", size=(WIDE * 0.8, 2.6), alt=ALT)
 def hager_fig(c):
     c.axes(-1.45, 1.45, -1.45, 1.45, xlabel="x_1", ylabel="x_2", xticks=[-1, 1], yticks=[-1, 1], zero="",
-           over=0.12)
+           yticklabels=["", ""], over=0.12)
     for t in (1, 2, 3):
         a, b = [float(t * v) for v in V[0]], [float(t * v) for v in V[1]]
         c.path([(a[0], a[1]), (b[0], b[1]), (-a[0], -a[1]), (-b[0], -b[1])], color="muted", width=0.5,
                closed=True)
-        if t == 1:
-            c.label((-b[0], -b[1]), "f = 1", pos="right", size="scriptsize", color="muted", gap=2)
-        else:
-            c.label((-a[0], -a[1]), f"f = {t}", pos="below left", size="scriptsize", color="muted", gap=2)
+        c.label((-a[0], -a[1]), f"f = {t}", pos="below", size="scriptsize", color="muted", gap=2, halo=True)
     c.path([(1, 0), (0, 1), (-1, 0), (0, -1)], color="ink", width=1.0, closed=True)
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6, halo=True)
+    c.label((0, -1), "-1", pos="below left", size="footnotesize", gap=2.6, halo=True)
     c.arrow((0.5, 0.5), (0.95, 0.05), color="accent", width=0.8)
     c.point((0.5, 0.5), r=2.4, color="accent", hollow=True)
     c.label((0.5, 0.5), r"f = \tfrac52", pos="above right", size="footnotesize", gap=3)

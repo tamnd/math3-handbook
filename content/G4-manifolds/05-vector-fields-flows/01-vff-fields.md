@@ -17,7 +17,7 @@ The functions $X^i \colon U \to \mathbb{R}$ are the component functions of $X$ i
 ## First examples
 
 ::: example ex:vff-coordinate-fields (Coordinate fields)
-Let $(U, (x^i))$ be a smooth chart of $M$. The open set $U$ is a manifold, and $p \mapsto \partial/\partial x^i|_p$ is a smooth vector field on $U$, with the components $\delta^i_j$. It is the coordinate vector field $\partial/\partial x^i$. Every field on $U$ is $X = \sum_i X^i \, \partial/\partial x^i$, by @eq:vff-components. A coordinate field lives on $U$ only, and whether it extends beyond $U$ is a real question. On $S^2$ the field $\partial/\partial u^1$ of the chart $\varphi_N$ extends to a smooth field on all of $S^2$, with the value $0$ at the north pole, as @exr:vff-stereographic-coordinate shows.
+Let $(U, (x^i))$ be a smooth chart of $M$. The open set $U$ is a manifold, and $p \mapsto \partial/\partial x^i|_p$ is a smooth vector field on $U$, with the components $X^j = \delta^j_i$ for $j = 1, \dots, n$. It is the coordinate vector field $\partial/\partial x^i$. Every field on $U$ is $X = \sum_i X^i \, \partial/\partial x^i$, by @eq:vff-components. A coordinate field lives on $U$ only, and whether it extends beyond $U$ is a real question. On $S^2$ the field $\partial/\partial u^1$ of the chart $\varphi_N$ extends to a smooth field on all of $S^2$, with the value $0$ at the north pole, as @exr:vff-stereographic-coordinate shows.
 :::
 
 ::: example ex:vff-circle (The rotation field of the circle)

@@ -57,5 +57,5 @@ def oettli_prager(c):
     c.label((11, math.log10(U * 1e11)), r"u/e", pos="above left", size="footnotesize", color="accent", gap=4)
     c.label((0.2, math.log10(U)), r"u", pos="above", size="footnotesize", gap=3)
     c.text((4.5, L(OM[5])), r"$\omega$, elimination", pos="above left", size="footnotesize", color="accent", gap=5)
-    c.text((10.6, -15.6), r"$\eta$, elimination", pos="right", size="footnotesize", color="muted")
+    c.text((10.6, -15.2), r"$\eta$, elimination", pos="right", size="footnotesize", color="muted")
     c.text((10.2, L(OM1[10])), r"$\omega$, one refinement", pos="right", size="footnotesize", gap=4)

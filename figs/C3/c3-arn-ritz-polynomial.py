@@ -50,7 +50,9 @@ ALT = ("Two quartic curves over t from 0 to 21, with the eigenvalues 1 to 20 mar
 @figure("c3-arn-ritz-polynomial", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def ritz_polynomial(c):
     c.axes(0, 21, -YM, YM, xlabel="t", ylabel="p(t)", xticks=[1, 5, 10, 15, 20], yticks=[-2000, 0, 2000],
-           origin=(0, 0), zero="", grid=False, over=0.4)
+           origin=(0, -YM), zero="", grid=False, over=0.4)
+    # The t axis is at the bottom, so that no curve crosses its tick labels; the line p = 0 is drawn on its own.
+    c.path([(0, 0), (21, 0)], color="ink", width=0.5)
     for f, col, dash in ((Q, "muted", "dashed"), (P, "accent", "solid")):
         ts = [0.6 + 19.8 * i / 800 for i in range(801)]
         run = []

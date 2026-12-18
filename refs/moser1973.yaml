@@ -1,0 +1,9 @@
+key: moser1973
+type: book
+authors: [Jürgen Moser]
+title: "Stable and Random Motions in Dynamical Systems: With Special Emphasis on Celestial Mechanics"
+publisher: Princeton University Press
+year: 1973
+doi: 10.1515/9781400882694
+open: false
+note: Lectures that prove the theorem of Smale and Birkhoff by a conjugacy to the shift on sequences, and apply it to the three-body problem.

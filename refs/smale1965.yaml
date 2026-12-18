@@ -1,0 +1,12 @@
+key: smale1965
+type: incollection
+authors: [Stephen Smale]
+title: Diffeomorphisms with many periodic points
+booktitle: "Differential and Combinatorial Topology: A Symposium in Honor of Marston Morse"
+editors: [Stewart S. Cairns]
+publisher: Princeton University Press
+year: 1965
+pages: 63-80
+doi: 10.1515/9781400874842-006
+open: false
+note: Introduces the horseshoe, proves that a transverse homoclinic point gives an iterate with an invariant Cantor set conjugate to a shift, and deduces that such a diffeomorphism has infinitely many periodic points.

@@ -1,0 +1,12 @@
+key: levinson1949
+type: article
+authors: [Norman Levinson]
+title: A second order differential equation with singular solutions
+journal: Annals of Mathematics
+volume: 50
+number: 1
+year: 1949
+pages: 127-153
+doi: 10.2307/1969357
+open: false
+note: Simplifies the forced van der Pol equation of Cartwright and Littlewood to a piecewise linear one and finds infinitely many periodic solutions coded by sequences of symbols; Smale's horseshoe grew out of reading this paper.

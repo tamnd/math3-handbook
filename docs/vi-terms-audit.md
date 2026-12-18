@@ -841,3 +841,31 @@ A6 Chapter 4 chose these words. The registry gives dạng chuẩn Hermite, nhóm
 | rational form, Jordan form | dạng hữu tỉ, dạng Jordan (as in A4 Chapter 10) |
 | shift operator | toán tử dịch chuyển |
 | Lucas numbers | số Lucas |
+
+A6 Chapter 5 chose these words. The registry gives ánh xạ cân bằng, tích tensor của các môđun, mở rộng vô hướng, đổi vành cơ sở (base change; "đổi cơ sở" stays change of basis), $R$-đại số, tích tensor của các đại số, đại số nhóm and ước của không.
+
+| English | Vietnamese |
+|---|---|
+| additive in each variable | cộng tính theo từng biến |
+| well defined | xác định tốt |
+| tensoring, tensor with | phép lấy tích tensor, lấy tích tensor với |
+| move (a scalar) across the tensor sign | chuyển (vô hướng) qua dấu tensor |
+| formal sum | tổng hình thức |
+| tensor map, tensor square | ánh xạ tensor, bình phương tensor |
+| opposite ring | vành đối (as in A6 Chapter 1) |
+| torsion group, torsion part | nhóm xoắn, phần xoắn |
+| divisible group | nhóm chia được |
+| direct summand | hạng tử trực tiếp |
+| evaluation (at a root) | phép thế giá trị |
+| adjoin, adjoined root | ghép thêm, nghiệm ghép thêm |
+| splitting field, number field | trường phân rã, trường số |
+| repeated root, conjugate roots | nghiệm bội, nghiệm liên hợp |
+| product of fields | tích các trường |
+| standard idempotent | phần tử lũy đẳng chuẩn |
+| $k$-embedding | phép $k$-nhúng |
+| monomial basis | cơ sở đơn thức |
+| Kronecker sum | tổng Kronecker |
+| shift (in the field algorithm) | độ dịch |
+| exact division | phép chia chính xác |
+| multilinear algebra, tensor algebra | đại số đa tuyến tính, đại số tensor |
+| left adjoint | liên hợp trái |

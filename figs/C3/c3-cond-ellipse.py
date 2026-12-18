@@ -33,7 +33,12 @@ ALT = ("Two panels. In (a) a grey unit circle, its image under A, a tilted accen
 @figure("c3-cond-ellipse", size=(FULL * 0.85, 2.3), panels=2, alt=ALT)
 def ellipse(a, b):
     for c in (a, b):
-        c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.15)
+        c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.15,
+               xticklabels=["", ""], yticklabels=["", ""])
+        # The tick labels sit in the corners that no curve crosses.
+        for p, t, pos in (((1, 0), "1", "below right"), ((-1, 0), "-1", "above left"),
+                          ((0, 1), "1", "above left"), ((0, -1), "-1", "below right")):
+            c.label(p, t, pos=pos, size="footnotesize", gap=2.6)
     a.curve(CIRCLE, color="muted", width=0.6)
     a.curve(ELLIPSE, color="accent")
     a.circle((0, 0), S1, color="ink", width=0.5, dash="dashed")

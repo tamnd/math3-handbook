@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:arn-opening
-1. Each product costs about $2 \cdot 49{,}600$ flops, so 30 products cost $2{,}976{,}000$ flops, about $3 \cdot 10^{6}$. This is about $4.5 \cdot 10^{5}$ times less than $1.3 \cdot 10^{12}$.
+1. Each product costs about $2 \cdot 49{,}600$ flops, so 30 products cost $2{,}976{,}000$ flops, about $3 \cdot 10^{6}$. This is about $4.4 \cdot 10^{5}$ times less than $1.3 \cdot 10^{12}$.
 2. By @thm:man-courant-fischer, $\lambda_{\max}$ is the largest value of $x^{\mathsf T} A x / x^{\mathsf T} x$ over $x \ne 0$.
 3. The best Rayleigh quotient over $\mathcal{K}_{30}$ is a maximum over a set that contains $x_{29}$.
 :::

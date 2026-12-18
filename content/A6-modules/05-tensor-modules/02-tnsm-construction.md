@@ -23,7 +23,7 @@ $$ (m + m') \otimes n = m \otimes n + m' \otimes n, \qquad m \otimes (n + n') = 
 So the tensor map is balanced, and as after @def:tnsm-balanced-map, $0 \otimes n = m \otimes 0 = 0$ and $(km) \otimes n = k(m \otimes n) = m \otimes (kn)$ for each integer $k$. Since $-(m \otimes n) = (-m) \otimes n$, each element is a finite sum $\sum_i m_i \otimes n_i$.
 
 ::: example ex:tnsm-z2-z2 (The group $\mathbb{Z}/2 \otimes_{\mathbb{Z}} \mathbb{Z}/2$)
-Here $F \cong \mathbb{Z}^4$ has the basis $[a, b]$ with $a, b \in \{0, 1\}$, and over $\mathbb{Z}$ the third kind of relation follows from the first two (case 3 of @ex:tnsm-balanced). The relation $[0 + 0, b] - [0, b] - [0, b] = -[0, b]$ puts $[0, b]$ in $K$, and in the same way $[1, 0] \in K$. Then $[1 + 1, 1] - [1, 1] - [1, 1] = [0, 1] - 2[1, 1]$ puts $2[1, 1]$ in $K$. These four span a subgroup $L \subseteq K$ of index $2$. Modulo $L$, each $[a, b]$ is $ab\,[1, 1]$, so each relation is an even multiple of $[1, 1]$, since $(a + a') \bmod 2 - a - a'$ is even. So $K = L$ and $\mathbb{Z}/2 \otimes \mathbb{Z}/2 = \{0, 1 \otimes 1\} \cong \mathbb{Z}/2$ (@fig:tnsm-construction).
+Here $F \cong \mathbb{Z}^4$ has the basis $[a, b]$ with $a, b \in \{0, 1\}$, and over $\mathbb{Z}$ the third kind of relation follows from the first two (case 3 of @ex:tnsm-balanced). The relation $[0 + 0, b] - [0, b] - [0, b] = -[0, b]$ puts $[0, b]$ in $K$, and in the same way $[1, 0] \in K$. Then $[1 + 1, 1] - [1, 1] - [1, 1] = [0, 1] - 2[1, 1]$ puts $2[1, 1]$ in $K$. These four span a subgroup $L \subseteq K$ of index $2$. Modulo $L$, each $[a, b]$ is $ab\,[1, 1]$, so each relation of the first or second kind is an even multiple of $[1, 1]$, since $(a + a') \bmod 2 - a - a'$ and $(b + b') \bmod 2 - b - b'$ are even. So $K = L$ and $\mathbb{Z}/2 \otimes \mathbb{Z}/2 = \{0, 1 \otimes 1\} \cong \mathbb{Z}/2$ (@fig:tnsm-construction).
 :::
 
 ::: figure fig:tnsm-construction {fig=a6-tnsm-construction width=0.95}
@@ -48,7 +48,7 @@ $$ \tilde\beta(m \otimes n) = \beta(m, n) \qquad \text{for all } m \in M, \ n \i
 2. Item 1 gives $\varphi$, and the property of $T$ gives $\psi : T \to M \otimes_R N$ with $\psi(\tau(m, n)) = m \otimes n$. Then $\psi\varphi$ fixes each $m \otimes n$, so $\psi\varphi = \mathrm{id}$ by the uniqueness in item 1. In the same way, $\varphi\psi = \mathrm{id}$.
 :::
 
-Item 2 has the proof of @thm:tp-universal. For example, the balanced map $(a, b) \mapsto ab$ from $\mathbb{Z}/2 \times \mathbb{Z}/2$ to $\mathbb{Z}/2$ sends $(1, 1)$ to $1$, so $1 \otimes 1 \neq 0$, as @ex:tnsm-z2-z2 found.
+Item 2 has the same proof as @thm:tp-universal. For example, the balanced map $(a, b) \mapsto ab$ from $\mathbb{Z}/2 \times \mathbb{Z}/2$ to $\mathbb{Z}/2$ sends $(1, 1)$ to $1$, so $1 \otimes 1 \neq 0$, as @ex:tnsm-z2-z2 found.
 
 ## Over a commutative ring
 
