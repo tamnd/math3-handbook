@@ -49,7 +49,7 @@ Hàm của @fig:riem-opening với các mức $y_k = k/10$. Bên trái: các c�
 
 Hai hình cho cùng một số. Cho $y_0 = 0 \le f$. Khi đó $y_{k-1} = \sum_{j=1}^{k-1} (y_j - y_{j-1})$, và đổi thứ tự của hai tổng hữu hạn cho
 $$ \sum_{k=1}^{m} y_{k-1} \, |E_k| = \sum_{k=1}^{m} \sum_{j=1}^{k-1} (y_j - y_{j-1}) \, |E_k| = \sum_{j=1}^{m-1} (y_j - y_{j-1}) \, |\{ f \ge y_j \}| , $$ {#eq:riem-layer-cake}
-vì các tập $E_k$ với $k > j$ hợp thành $\{f \ge y_j\}$. Khi các mức mịn dần, vế phải dần tới công thức bánh nhiều lớp $\int f = \int_0^\infty |\{f > t\}| \, dt$, mà Chương 7 chứng minh cho mọi độ đo.
+vì các tập $E_k$ với $k > j$ hợp thành $\{f \ge y_j\}$. Khi các mức mịn dần, vế phải dần tới công thức bánh nhiều tầng $\int f = \int_0^\infty |\{f > t\}| \, dt$, mà Chương 7 chứng minh cho mọi độ đo.
 
 Chương trình `slices` đo các tập $E_k$ trên một lưới gồm $n$ ô, đưa một ô vào $E_k$ khi giá trị của $f$ tại trung điểm của ô nằm trong $[y_{k-1}, y_k)$.
 

@@ -1,0 +1,12 @@
+key: shub1969
+type: article
+authors: [Michael Shub]
+title: Endomorphisms of compact differentiable manifolds
+journal: American Journal of Mathematics
+volume: 91
+number: 1
+year: 1969
+pages: 175-199
+doi: 10.2307/2373276
+open: false
+note: Defines expanding maps of compact manifolds and proves that they are structurally stable and determined up to conjugacy by their action on the fundamental group. On the circle this is the theorem of Section 4.4.

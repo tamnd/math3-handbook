@@ -1,0 +1,9 @@
+title: "Môđun tự do và môđun xạ ảnh"
+budget: 26
+concepts: [projective-module, stably-free-module, projective-resolution, koszul-complex]
+figures: [a6-proj-opening, a6-proj-lifting, a6-proj-crt, a6-proj-columns, a6-proj-ideal, a6-proj-idempotent, a6-proj-sphere, a6-proj-koszul, a6-proj-periodic]
+sources: [steinitz1911, hilbert1890, cartaneilenberg1956, kaplansky1958, serre1955, quillen1976, suslin1976, lam1999, andersonfuller1992, mathlib2026]
+source: content/A6-modules/03-projective-modules/chapter.yaml
+source_hash: "dd2c8ff5"
+translator: agent
+reviewed_by: ""

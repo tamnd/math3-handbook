@@ -1,0 +1,12 @@
+key: oettli1964
+type: article
+authors: [W. Oettli, W. Prager]
+title: Compatibility of approximate solution of linear equations with given error bounds for coefficients and right-hand sides
+journal: Numerische Mathematik
+volume: 6
+number: 1
+year: 1964
+pages: 405-409
+doi: 10.1007/BF01386090
+open: false
+note: Gives the condition, a test on the residual entry by entry, under which an approximate solution solves a system whose coefficients and right side lie within given bounds of the data.

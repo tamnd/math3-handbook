@@ -1,0 +1,11 @@
+key: sierpinski1920
+type: article
+authors: [Wacław Sierpiński]
+title: Sur un problème concernant les ensembles mesurables superficiellement
+journal: Fundamenta Mathematicae
+volume: 1
+year: 1920
+pages: 112-115
+doi: 10.4064/fm-1-1-112-115
+open: true
+note: In French. Uses the continuum hypothesis to build a set in the plane whose vertical sections are all countable and whose horizontal sections all have countable complements, so the two iterated integrals of its indicator are 0 and 1.

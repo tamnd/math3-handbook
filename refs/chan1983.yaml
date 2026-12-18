@@ -1,0 +1,12 @@
+key: chan1983
+type: article
+authors: [Tony F. Chan, Gene H. Golub, Randall J. LeVeque]
+title: "Algorithms for computing the sample variance: analysis and recommendations"
+journal: The American Statistician
+volume: 37
+number: 3
+year: 1983
+pages: 242-247
+doi: 10.1080/00031305.1983.10483115
+open: false
+note: Compares the error bounds of the algorithms for the variance, one pass, two passes and updating, in terms of a condition number of the data, and recommends which to use.

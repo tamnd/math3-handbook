@@ -1,0 +1,6 @@
+# The labels of figs/C3/c3-bks-backward-forward.py in Vietnamese.
+'data': 'dữ liệu'
+'results': 'kết quả'
+'algorithm': 'thuật toán'
+'backward error': 'sai số ngược'
+'forward error': 'sai số thuận'

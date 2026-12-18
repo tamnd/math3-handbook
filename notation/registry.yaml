@@ -245,6 +245,8 @@ symbols:
         scope: T1/09-diophantine
       - meaning: a confidence set, a set of parameter values computed from the data X, as C(X)
         scope: P2/05-interval-estimation
+      - meaning: the ring of the continuous real functions on a space X, as C(X, R)
+        scope: F6/02-functors
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -932,6 +934,9 @@ symbols:
     meaning: if ... then, the implication between two statements
     concept: implication
     volume: F1
+    local:
+      - meaning: a natural transformation from a functor F to a functor G, as F => G
+        scope: F6
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1160,6 +1165,8 @@ symbols:
     local:
       - scope: A3
         meaning: the commutator a b a^(-1) b^(-1) of two elements of a group
+      - meaning: the functor category of two categories C and D, with the functors from C to D as objects
+        scope: F6
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -1981,6 +1988,8 @@ symbols:
         meaning: the number of spanning trees of a graph
       - scope: T1
         meaning: the number of the positive divisors of n
+      - scope: N6/06-convergence-theorems
+        meaning: the tail function of a family of functions at the level M
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -2196,6 +2205,9 @@ symbols:
     meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
     concept: tensor-product
     volume: A2
+    local:
+      - scope: N6
+        meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -2630,6 +2642,8 @@ symbols:
     local:
       - meaning: the clique number of the graph G, the largest size of a clique
         scope: D3
+      - meaning: the componentwise backward error omega(y) of an approximate solution y of Ax = b
+        scope: C3
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -3299,6 +3313,15 @@ symbols:
   - latex: '\operatorname{cond}(.)'
     meaning: Skeel's condition number of a matrix A, and cond(A, x) the componentwise condition number at x
     concept: skeel-condition-number
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 2
+  - latex: '\eta(.)'
+    meaning: the normwise backward error eta(y) of an approximate solution y of Ax = b
+    concept: normwise-backward-error
+    volume: C3
+  - latex: '\theta_{.}'
+    meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
+    concept: standard-model-floating-point
     volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'
@@ -4030,6 +4053,31 @@ symbols:
     meaning: the image measure of a measure under a measurable map T
     concept: image-measure
     volume: N6
+  # N6 Measure, Chapter 6
+  - latex: 'g \cdot \mu'
+    meaning: the measure with density g with respect to mu, which gives a set A the measure of the integral of g over A
+    concept: measure-with-density
+    volume: N6
+  # N6 Measure, Chapter 7
+  - latex: 'E_x'
+    meaning: the vertical section at x of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'E^y'
+    meaning: the horizontal section at y of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'f_x'
+    meaning: the section y ↦ f(x, y) at x of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'f^y'
+    meaning: the section x ↦ f(x, y) at y of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'd_k(.)'
+    meaning: the k-th binary digit of a number x in [0, 1)
+    volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'
     meaning: the class of the objects of a category C
@@ -4119,6 +4167,19 @@ symbols:
     meaning: the slice category of a category C over an object X, as C/X
     concept: slice-category
     volume: F6
+  # F6 Category Theory, Chapter 2
+  - latex: '\mathsf{Cat}'
+    meaning: the category of small categories and functors
+    concept: category-of-categories
+    volume: F6
+  - latex: '\pi_0(.)'
+    meaning: the set of the path components of a space X, as pi_0(X)
+    concept: path-component
+    volume: F6
+  - latex: '. \ast .'
+    meaning: the horizontal composite of two natural transformations
+    concept: horizontal-composition
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
@@ -4155,3 +4216,25 @@ symbols:
     meaning: the relaxation parameter of SOR with the least spectral radius
     concept: consistently-ordered
     volume: C3
+  # G4 Manifolds, Chapter 4
+  - latex: '\deg_2 f'
+    meaning: the degree modulo 2 of a smooth map f between compact manifolds of the same dimension
+    concept: mod-2-degree
+    volume: G4
+  - latex: 'f \pitchfork Z'
+    meaning: the smooth map f is transverse to the submanifold Z
+    concept: transverse-maps
+    volume: G4
+  # N6 Measure, Chapter 5
+  - latex: '\int . \, d\mu'
+    meaning: the integral of a function with respect to a measure mu
+    concept: integral-against-measure
+    volume: N6
+  - latex: 'f^{+}'
+    meaning: the positive part max(f, 0) of a function f
+    concept: positive-part-of-function
+    volume: N6
+  - latex: 'f^{-}'
+    meaning: the negative part max(-f, 0) of a function f
+    concept: negative-part-of-function
+    volume: N6

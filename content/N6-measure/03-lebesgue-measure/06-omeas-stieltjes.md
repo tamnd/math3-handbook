@@ -55,7 +55,7 @@ Let $\varepsilon \to 0$. If $a = -\infty$ or $b = \infty$, apply the bounded cas
 1. $F(x) = x$ gives Lebesgue measure on the Borel sets, by @cor:omeas-length-unique.
 2. $F = 1_{[0, \infty)}$ gives the Dirac measure $\delta_0$: by @eq:omeas-atom it gives the point $0$ the mass $1$, and $\mu_F((a, b]) = 0$ for every interval that misses $0$.
 3. $F(x) = \lfloor x \rfloor$ gives the counting measure on $\mathbb{Z}$: each integer has mass $1$ and the open intervals $(n, n + 1)$ have mass $0$.
-4. If $F$ has a continuous derivative $f \ge 0$, then $\mu_F((a, b]) = \int_a^b f$. Chapter 5 shows that $\mu_F(B) = \int_B f \, dm$ for every Borel set $B$.
+4. If $F$ has a continuous derivative $f \ge 0$, then $\mu_F((a, b]) = \int_a^b f$. Chapter 6 shows that $B \mapsto \int_B f \, dm$ is a measure. It agrees with $\mu_F$ on the intervals $(a, b]$, so the two are equal on every Borel set (@prop:salg-sigma-finite-uniqueness).
 :::
 
 The Cantor function gives an example of a new kind. Extend the Cantor function $c$ of N3 (@prop:bv-cantor-function) by $0$ to the left of $0$ and by $1$ to the right of $1$. It is increasing and continuous, so it has a Lebesgue-Stieltjes measure $\mu_c$. @fig:omeas-cantor-measure shows $c$ and how $\mu_c$ spreads its mass.

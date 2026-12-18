@@ -83,7 +83,7 @@ An open set of finite measure is a countable disjoint union of open intervals, a
 The fat Cantor set $S$ has measure $\frac12$. The stage $S_k$ is a union of $2^k$ closed intervals of total length $\frac12 + 2^{-k-1}$, and $S \subseteq S_k$. So $m(S_k \triangle S) = m(S_k \setminus S) = 2^{-k-1}$, and $S$ is within $2^{-k-1}$ of a union of $2^k$ intervals. To get the error below $0.001$ we need $k = 9$, that is $512$ intervals.
 :::
 
-The general statement is @exr:omeas-finite-union. In Chapter 5 the same idea shows that step functions are dense among integrable functions.
+The general statement is @exr:omeas-finite-union. In Chapter 8 the same idea shows that step functions are dense among integrable functions.
 
 Inner regularity needs compact sets, not open ones: the fat Cantor set $S$ has $m(S) = \frac12$, but it contains no interval, so the only open set inside it is empty.
 

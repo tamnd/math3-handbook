@@ -1,7 +1,7 @@
 ---
 title: Phạm trù và biểu đồ giao hoán
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "319ad770"
+source_hash: "6709861a"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Mỗi ví dụ sau đây là một phạm trù. Trong mỗi ví dụ, phép hợ
 4. $\mathsf{Ring}$: các vành có $1$ và các đồng cấu vành, tức các đồng cấu biến $1$ thành $1$ (A4). $\mathsf{CRing}$: các vành giao hoán và các đồng cấu vành.
 5. $\mathsf{Vect}_K$: các không gian vectơ trên một trường $K$ và các ánh xạ $K$-tuyến tính (A1). Tổng quát hơn, $\mathsf{Mod}_R$: các môđun trên một vành $R$ và các đồng cấu môđun (A4).
 6. $\mathsf{Top}$: các không gian tôpô và các ánh xạ liên tục. Hợp thành của các ánh xạ liên tục là liên tục, vì $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ (G1).
-7. $\mathsf{Pos}$: các tập sắp thứ tự bộ phận và các ánh xạ đơn điệu, tức các ánh xạ có $x \le y \Rightarrow f(x) \le f(y)$.
+7. $\mathsf{Pos}$: các tập sắp thứ tự bộ phận và các ánh xạ đơn điệu, tức các ánh xạ $f$ có $f(x) \le f(y)$ mỗi khi $x \le y$.
 8. $\mathsf{Mon}$: các vị nhóm và các đồng cấu vị nhóm, tức các ánh xạ bảo toàn phép nhân và biến $1$ thành $1$.
 :::
 

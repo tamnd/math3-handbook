@@ -11,7 +11,7 @@ $$ \bigl(4(n + 1)\bigr)^{2n} $$ {#eq:turm-beaver-count}
 machines with $n$ states: $64$ for $n = 1$, $20\,736$ for $n = 2$ and $16\,777\,216$ for $n = 3$.
 
 ::: definition def:turm-busy-beaver (Busy beaver functions)
-Let $n \ge 1$. Consider the machines with $n$ states above that halt when started in $A$ on the blank tape. Among them, $\Sigma(n)$ is the largest number of $1$s left on the tape at the halt, and $S(n)$ is the largest number of steps before the halt. The function $n \mapsto \Sigma(n)$ is the **busy beaver function**.
+Let $n \ge 1$. Consider the machines with $n$ states above that halt when started in $A$ on the blank tape. Among them, $\Sigma(n)$ is the largest number of $1$s left on the tape at the halt, and $S(n)$ is the largest number of steps before the halt. The function $n \mapsto \Sigma(n)$ is the **busy beaver function**. The letter $\Sigma$ here is a function of $n$, not the input alphabet $\Sigma$ of @def:turm-machine.
 :::
 
 Both are defined for every $n$: the machine whose first row goes to $H$ halts after $1$ step, and there are finitely many machines, so each maximum is over a finite nonempty set. A machine that leaves $\Sigma(n)$ ones writes each of them in a step of its own, so $\Sigma(n) \le S(n)$. With one state, the machine $A, \sqcup \mapsto 1, \mathrm{R}, H$ gives $\Sigma(1) = S(1) = 1$; a machine with one state whose first row does not go to $H$ comes back to $A$ for ever, since it only meets blanks.
@@ -53,17 +53,17 @@ func (b BB) run(limit int, tape []uint8) (steps, ones int, halted bool) {
 With $N = 50$ the search finds $\Sigma(2) \ge 4$ and $S(2) \ge 6$ among $9784$ machines that halt, and $\Sigma(3) \ge 6$ and $S(3) \ge 21$ among $7\,571\,840$, in a few seconds. @fig:turm-busy-beaver runs the two champions with three states.
 
 ::: figure fig:turm-busy-beaver {fig=f5-turm-busy-beaver width=1.0}
-The champions with three states as space-time diagrams, time going down. A filled cell holds $1$, and the framed cell is under the head. Left, the machine that runs longest, $21$ steps, so $S(3) = 21$; it leaves $4$ ones. Right, a machine that leaves $6$ ones, so $\Sigma(3) = 6$, after $14$ steps. The tables are below the diagrams.
+The champions with three states as space-time diagrams, time going down. A filled cell holds $1$, and the framed cell is under the head. Left, a machine that runs longest, $21$ steps, so $S(3) = 21$; it leaves $4$ ones. Right, a machine that leaves $6$ ones, so $\Sigma(3) = 6$, after $14$ steps. The tables are to the right of the diagrams.
 :::
 
 To prove that the bounds are the values, one must show that every machine that runs past $50$ steps runs for ever. Lin did this for $n = 3$, with a program that sorted the remaining machines by the patterns of their runs and checked the few that were left by hand [@lin1965]. Brady did it for $n = 4$ [@brady1983]. The known values are
 
 | $n$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|
-| $\Sigma(n)$ | $1$ | $4$ | $6$ | $13$ | $\ge 4098$ |
+| $\Sigma(n)$ | $1$ | $4$ | $6$ | $13$ | $4098$ |
 | $S(n)$ | $1$ | $6$ | $21$ | $107$ | $47\,176\,870$ |
 
-The value $S(5)$ was settled in 2024 by a collaboration, bbchallenge, which proved that every one of the remaining machines with five states never halts, with the proof checked in Coq [@bbchallenge2026]. The machine that runs longest, found by Marxen and Buntrock in 1989, leaves $4098$ ones. For $n = 6$ there are machines whose number of steps is a tower of powers of $2$ far too tall to write in decimal, and no one knows $\Sigma(6)$ or $S(6)$.
+The values $\Sigma(5)$ and $S(5)$ were settled in 2024 by a collaboration, bbchallenge, which proved that every one of the remaining machines with five states never halts, with the proof checked in Coq [@bbchallenge2026]. The machine that runs longest, found by Marxen and Buntrock in 1989, leaves $4098$ ones. For $n = 6$ there are machines whose number of steps is a tower of powers of $2$ far too tall to write in decimal, and no one knows $\Sigma(6)$ or $S(6)$.
 
 ## Why no program computes $\Sigma$
 

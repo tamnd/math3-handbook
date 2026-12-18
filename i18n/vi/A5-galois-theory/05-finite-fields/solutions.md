@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/05-finite-fields/solutions.md
-source_hash: "b43d3bdd"
+source_hash: "013f6915"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:ffld-irreducible
 1. $N_2(6) = (2^6 - 2^3 - 2^2 + 2)/6 = 54/6 = 9$ và $N_3(4) = (3^4 - 3^2)/4 = 72/4 = 18$.
 2. Các nhân tử bậc 3 là $x^3 + x + 1$ và $x^3 + x^2 + 1$. Theo bậc 1, 2, 3, 6 có 2, 1, 2, 9 nhân tử, và $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 + 9 \cdot 6 = 64$.
-3. Mọi ước thực sự $m$ của $n$ chia hết $n/\ell$ với một số nguyên tố $\ell$ nào đó chia hết $n$. Khi đó một nhân tử bậc $m$ cũng chia hết $x^{p^{n/\ell}} - x$, nên ước chung lớn nhất với $n/\ell$ đã phát hiện ra nó.
+3. Mọi ước thực sự $m$ của $n$ chia hết $n/\ell$ với một số nguyên tố $\ell$ nào đó chia hết $n$. Khi đó một nhân tử bậc $m$ cũng chia hết $x^{p^{n/\ell}} - x$, nên ước chung lớn nhất với $x^{p^{n/\ell}} - x$ đã phát hiện ra nó.
 :::
 
 ::: answer chk:ffld-lfsr
@@ -61,7 +61,7 @@ $\alpha^2 + \alpha + 1 = \alpha^5$, nên nghịch đảo của nó là $\alpha^2
 :::
 
 ::: solution exr:ffld-f64-subfields
-Các trường con của $\mathbb{F}_{64}$ là $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$, một hình thoi như trong @fig:ffld-lattices. Các trường con của $\mathbb{F}_{4096}$ là $\mathbb{F}_{2^m}$ với $m = 1, 2, 3, 4, 6, 12$, với các bao hàm $1 \to 2 \to 4 \to 12$, $1 \to 3 \to 6 \to 12$ và $2 \to 6$. Một phần tử cấp $d$ nằm trong $\mathbb{F}_{2^m}$ đúng khi $d$ chia hết $2^m - 1$. Vì $7 \mid 2^m - 1$ đúng khi $3 \mid m$, các phần tử cấp 7 nằm trong $\mathbb{F}_8$ và $\mathbb{F}_{64}$. Vì 2 có cấp 6 modulo 9, các phần tử cấp 9 chỉ nằm trong $\mathbb{F}_{64}$.
+Các trường con của $\mathbb{F}_{64}$ là $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$, hình thoi $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$ trong @fig:ffld-lattices. Các trường con của $\mathbb{F}_{4096}$ là $\mathbb{F}_{2^m}$ với $m = 1, 2, 3, 4, 6, 12$, với các bao hàm $1 \to 2 \to 4 \to 12$, $1 \to 3 \to 6 \to 12$ và $2 \to 6$. Một phần tử cấp $d$ nằm trong $\mathbb{F}_{2^m}$ đúng khi $d$ chia hết $2^m - 1$. Vì $7 \mid 2^m - 1$ đúng khi $3 \mid m$, các phần tử cấp 7 nằm trong $\mathbb{F}_8$ và $\mathbb{F}_{64}$. Vì 2 có cấp 6 modulo 9, các phần tử cấp 9 chỉ nằm trong $\mathbb{F}_{64}$.
 :::
 
 ::: solution exr:ffld-frobenius-f27
@@ -79,7 +79,7 @@ Các lôgarit là $\operatorname{ind}_\alpha(\alpha^3 + \alpha + 1) = 7$, $\oper
 ::: solution exr:ffld-count-degree-six
 Theo công thức Möbius, với $\mu(1) = 1$, $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$ và $\mu(4) = \mu(12) = 0$,
 $$ N_3(6) = \frac{3^6 - 3^3 - 3^2 + 3}{6} = \frac{696}{6} = 116 , \qquad N_2(12) = \frac{2^{12} - 2^6 - 2^4 + 2^2}{12} = \frac{4020}{12} = 335 . $$
-Các số hạng với $d = 1$ và $d = 3$ trong tổng thứ hai biến mất, vì $\mu(12) = \mu(4) = 0$.
+Các số hạng với $d = 4$ và $d = 12$ trong tổng thứ hai biến mất, vì $\mu(4) = \mu(12) = 0$. Chúng sẽ mang $2^3$ và $2^1$.
 :::
 
 ::: solution exr:ffld-sum-two-squares

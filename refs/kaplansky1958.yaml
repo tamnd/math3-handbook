@@ -1,0 +1,12 @@
+key: kaplansky1958
+type: article
+authors: [Irving Kaplansky]
+title: Projective modules
+journal: Annals of Mathematics
+volume: 68
+number: 2
+year: 1958
+pages: 372-377
+doi: 10.2307/1970252
+open: false
+note: Proves that every projective module is a direct sum of countably generated ones, and that every projective module over a local ring is free, also when it is not finitely generated.

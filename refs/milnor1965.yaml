@@ -1,0 +1,10 @@
+key: milnor1965
+type: book
+authors: [John W. Milnor]
+title: Topology from the Differentiable Viewpoint
+publisher: University Press of Virginia
+address: Charlottesville
+year: 1965
+isbn: 978-0-691-04833-8
+open: false
+note: A short book on smooth maps, with a proof of Sard's theorem, the degree modulo 2, Brouwer's fixed point theorem and the theorem of Hopf on the degree. The ISBN is that of the Princeton reprint of 1997.

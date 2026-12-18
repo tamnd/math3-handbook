@@ -5938,6 +5938,104 @@
     en: [Arnold tongues]
   home: N10/06-circle-homeomorphisms/06-rotn-staircase
   prerequisites: [rotation-number, arnold-family]
+- id: shift-map
+  term:
+    en: shift map
+    vi: ánh xạ dịch chuyển
+  forms:
+    en: [shift maps]
+  home: N10/08-symbolic-dynamics/02-symb-shift
+  prerequisites: [sequence-space, discrete-dynamical-system]
+  mathlib: SymbolicDynamics.FullShift.shift
+- id: two-sided-shift
+  term:
+    en: two-sided shift
+    vi: phép dịch hai phía
+  forms:
+    en: [two-sided shifts]
+  home: N10/08-symbolic-dynamics/02-symb-shift
+  prerequisites: [shift-map, homeomorphism]
+  mathlib: none
+- id: cylinder-set
+  term:
+    en: cylinder set
+    vi: tập trụ
+  forms:
+    en: [cylinder sets]
+  home: N10/08-symbolic-dynamics/01-symb-sequences
+  prerequisites: [sequence-space, word, product-topology]
+  mathlib: SymbolicDynamics.FullShift.cylinder
+- id: subshift
+  term:
+    en: subshift
+    vi: dịch con
+  forms:
+    en: [subshifts]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [shift-map, cylinder-set]
+  mathlib: SymbolicDynamics.FullShift.Subshift
+- id: subshift-of-finite-type
+  term:
+    en: subshift of finite type
+    vi: dịch con kiểu hữu hạn
+  forms:
+    en: [subshifts of finite type]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [subshift, adjacency-matrix, directed-graph]
+  mathlib: none
+- id: golden-mean-shift
+  term:
+    en: golden mean shift
+    vi: phép dịch tỉ lệ vàng
+  forms:
+    en: [golden mean shifts]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [subshift-of-finite-type, golden-ratio, fibonacci-number]
+  mathlib: none
+- id: topologically-transitive
+  term:
+    en: topologically transitive
+    vi: bắc cầu tô pô
+  forms:
+    en: [topological transitivity]
+  home: N10/08-symbolic-dynamics/04-symb-perron
+  prerequisites: [discrete-dynamical-system, dense-set]
+  mathlib: AddAction.IsTopologicallyTransitive
+- id: topologically-mixing
+  term:
+    en: topologically mixing
+    vi: trộn tô pô
+  forms:
+    en: [topological mixing]
+  home: N10/08-symbolic-dynamics/04-symb-perron
+  prerequisites: [topologically-transitive]
+  mathlib: none
+- id: itinerary
+  term:
+    en: itinerary
+    vi: hành trình
+  forms:
+    en: [itineraries]
+  home: N10/08-symbolic-dynamics/05-symb-logistic
+  prerequisites: [shift-map, cantor-set, conjugacy-of-maps]
+  mathlib: none
+- id: markov-partition
+  term:
+    en: Markov partition
+    vi: phân hoạch Markov
+  forms:
+    en: [Markov partitions]
+  home: N10/08-symbolic-dynamics/06-symb-markov
+  prerequisites: [subshift-of-finite-type, semiconjugacy, tent-map, doubling-map]
+  mathlib: none
+- id: artin-mazur-zeta
+  term:
+    en: Artin-Mazur zeta function
+    vi: hàm zeta Artin-Mazur
+  forms:
+    en: [Artin-Mazur zeta functions]
+  home: N10/08-symbolic-dynamics/07-symb-zeta
+  prerequisites: [periodic-point, power-series, determinant, subshift-of-finite-type]
   mathlib: none
 # N6 Measure, Chapter 4
 - id: measurable-map
@@ -6005,6 +6103,63 @@
   home: N6/04-measurable-functions/07-mfn-image
   prerequisites: [measurable-map, measure-on-sigma-algebra]
   mathlib: MeasureTheory.Measure.map
+- id: measurable-rectangle
+  term:
+    en: measurable rectangle
+    vi: hình chữ nhật đo được
+  forms:
+    en: [measurable rectangles]
+    vi: [các hình chữ nhật đo được]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [cartesian-product, measurable-space]
+- id: product-sigma-algebra
+  term:
+    en: product σ-algebra
+    vi: σ-đại số tích
+  forms:
+    en: [product σ-algebras, product sigma-algebra]
+    vi: [các σ-đại số tích]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [measurable-rectangle, sigma-algebra]
+- id: section-of-set
+  term:
+    en: section of a set
+    vi: lát cắt của tập hợp
+  forms:
+    en: [sections of a set, sections of sets]
+    vi: [các lát cắt của tập hợp]
+  home: N6/07-fubini-tonelli/01-fub-rectangles
+  prerequisites: [cartesian-product]
+- id: product-measure
+  term:
+    en: product measure
+    vi: độ đo tích
+  forms:
+    en: [product measures]
+    vi: [các độ đo tích]
+  home: N6/07-fubini-tonelli/02-fub-product-measure
+  prerequisites: [product-sigma-algebra, sigma-finite-measure]
+  mathlib: MeasureTheory.Measure.prod
+- id: layer-cake-formula
+  term:
+    en: layer-cake formula
+    vi: công thức bánh nhiều tầng
+  forms:
+    en: [layer-cake formulas]
+    vi: [các công thức bánh nhiều tầng]
+  home: N6/07-fubini-tonelli/06-fub-uses
+  prerequisites: [product-measure, lebesgue-integral]
+  mathlib: MeasureTheory.lintegral_eq_lintegral_meas_lt
+- id: convolution-of-functions
+  term:
+    en: convolution of integrable functions
+    vi: tích chập của các hàm khả tích
+  forms:
+    en: [convolutions of integrable functions]
+    vi: [các tích chập của hàm khả tích]
+  home: N6/07-fubini-tonelli/06-fub-uses
+  prerequisites: [convolution, product-measure, lebesgue-integral]
+  mathlib: MeasureTheory.convolution
 - id: graph-transform
   term:
     en: graph transform
@@ -6076,4 +6231,194 @@
     en: [centre manifolds, center manifold, center manifolds]
   home: N10/03-stable-manifolds/07-stm-center
   prerequisites: [hyperbolic-equilibrium, stable-manifold]
+  mathlib: none
+# N6 Measure, Chapter 5
+- id: integral-of-simple-function
+  term:
+    en: integral of a simple function
+    vi: tích phân của hàm đơn giản
+  forms:
+    en: [integrals of simple functions]
+    vi: [các tích phân của hàm đơn giản]
+  home: N6/05-lebesgue-integral/01-lint-simple
+  prerequisites: [simple-function, measure-space]
+  mathlib: MeasureTheory.SimpleFunc.lintegral
+- id: integral-against-measure
+  term:
+    en: integral with respect to μ
+    vi: tích phân theo μ
+  forms:
+    en: [integral with respect to a measure, integrals with respect to a measure]
+    vi: [tích phân theo một độ đo]
+  home: N6/05-lebesgue-integral/02-lint-nonnegative
+  prerequisites: [integral-of-simple-function, measurable-map]
+  mathlib: MeasureTheory.lintegral
+- id: integrable-function-measure
+  term:
+    en: integrable function
+    vi: hàm khả tích
+  forms:
+    en: [integrable functions]
+    vi: [các hàm khả tích]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [integral-against-measure]
+  mathlib: MeasureTheory.Integrable
+- id: positive-part-of-function
+  term:
+    en: positive part
+    vi: phần dương
+  forms:
+    en: [positive parts]
+    vi: [các phần dương]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [measurable-map]
+- id: negative-part-of-function
+  term:
+    en: negative part
+    vi: phần âm
+  forms:
+    en: [negative parts]
+    vi: [các phần âm]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [measurable-map]
+- id: markov-inequality-measure
+  term:
+    en: Markov's inequality for a measure
+    vi: bất đẳng thức Markov cho độ đo
+  forms:
+    en: [Markov's inequality]
+    vi: [bất đẳng thức Markov]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [integral-against-measure]
+  mathlib: MeasureTheory.mul_meas_ge_le_lintegral
+- id: absolute-continuity-of-integral
+  term:
+    en: absolute continuity of the integral
+    vi: tính liên tục tuyệt đối của tích phân
+  forms:
+    en: []
+    vi: []
+  home: N6/05-lebesgue-integral/06-lint-functional
+  prerequisites: [integrable-function-measure]
+- id: monotone-convergence-theorem
+  term:
+    en: monotone convergence theorem
+    vi: định lý hội tụ đơn điệu
+  forms:
+    en: [monotone convergence]
+    vi: [hội tụ đơn điệu]
+  home: N6/06-convergence-theorems/02-mct-monotone
+  prerequisites: [integral-against-measure, measurable-map]
+  mathlib: MeasureTheory.lintegral_iSup
+- id: fatou-lemma
+  term:
+    en: Fatou's lemma
+    vi: bổ đề Fatou
+  forms:
+    en: [lemma of Fatou]
+    vi: [bổ đề của Fatou]
+  home: N6/06-convergence-theorems/03-mct-fatou
+  prerequisites: [monotone-convergence-theorem]
+  mathlib: MeasureTheory.lintegral_liminf_le
+- id: dominated-convergence-theorem
+  term:
+    en: dominated convergence theorem
+    vi: định lý hội tụ bị chặn
+  forms:
+    en: [dominated convergence]
+    vi: [hội tụ bị chặn]
+  home: N6/06-convergence-theorems/04-mct-dominated
+  prerequisites: [fatou-lemma, integrable-function-measure]
+  mathlib: MeasureTheory.tendsto_integral_of_dominated_convergence
+- id: dominating-function
+  term:
+    en: dominating function
+    vi: hàm trội
+  forms:
+    en: [dominating functions]
+    vi: [các hàm trội]
+  home: N6/06-convergence-theorems/04-mct-dominated
+  prerequisites: [integrable-function-measure]
+- id: uniformly-integrable-family
+  term:
+    en: uniformly integrable
+    vi: khả tích đều
+  forms:
+    en: [uniform integrability, uniformly integrable family]
+    vi: [tính khả tích đều, họ khả tích đều]
+  home: N6/06-convergence-theorems/06-mct-uniform-integrability
+  prerequisites: [integrable-function-measure, measure-on-sigma-algebra]
+  mathlib: MeasureTheory.UnifIntegrable
+- id: measure-with-density
+  term:
+    en: measure with density
+    vi: độ đo có mật độ
+  forms:
+    en: [measures with density]
+    vi: [các độ đo có mật độ]
+  home: N6/06-convergence-theorems/02-mct-monotone
+  prerequisites: [measure-on-sigma-algebra, integral-against-measure]
+  mathlib: MeasureTheory.Measure.withDensity
+- id: c1-distance
+  term:
+    en: C^1 distance
+    vi: khoảng cách C^1
+  forms:
+    en: [C1 distance]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [diffeomorphism]
+  mathlib: none
+- id: structurally-stable
+  term:
+    en: structurally stable
+    vi: ổn định cấu trúc
+  forms:
+    en: [structural stability]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [c1-distance, conjugacy-of-maps]
+  mathlib: none
+- id: hyperbolic-toral-automorphism
+  term:
+    en: hyperbolic toral automorphism
+    vi: tự đẳng cấu hyperbolic của xuyến
+  forms:
+    en: [hyperbolic toral automorphisms, cat map]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [torus, hyperbolic-fixed-point]
+  mathlib: none
+- id: expansive-map
+  term:
+    en: expansive map
+    vi: ánh xạ giãn cách
+  forms:
+    en: [expansive maps, expansive]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: expanding-map
+  term:
+    en: expanding map
+    vi: ánh xạ giãn
+  forms:
+    en: [expanding maps]
+  home: N10/04-structural-stability/04-sst-expanding
+  prerequisites: [circle-map-lift, degree-of-circle-map]
+  mathlib: none
+- id: saddle-connection
+  term:
+    en: saddle connection
+    vi: đường nối yên ngựa
+  forms:
+    en: [saddle connections]
+  home: N10/04-structural-stability/05-sst-peixoto
+  prerequisites: [saddle-equilibrium, stable-manifold]
+  mathlib: none
+- id: morse-smale-system
+  term:
+    en: Morse-Smale system
+    vi: hệ Morse-Smale
+  forms:
+    en: [Morse-Smale systems, Morse-Smale]
+  home: N10/04-structural-stability/06-sst-morse-smale
+  prerequisites: [transverse-intersection, gradient-system, structurally-stable]
   mathlib: none

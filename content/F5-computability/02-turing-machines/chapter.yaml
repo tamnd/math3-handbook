@@ -2,4 +2,4 @@ title: "Turing machines"
 budget: 31
 concepts: [turing-machine-model, turing-machine-configuration, turing-computable, space-time-diagram, multitape-turing-machine, busy-beaver-function]
 figures: [f5-turm-opening, f5-turm-machine, f5-turm-trace, f5-turm-state-diagram, f5-turm-copy, f5-turm-multitape, f5-turm-slowdown, f5-turm-regm-on-tape, f5-turm-tape-as-numbers, f5-turm-automaton, f5-turm-busy-beaver]
-sources: [turing1937, post1936, minsky1961, minsky1967, hennie1965, rabinscott1959, cutland1980, rado1962, lin1965, brady1983, bbchallenge2026, mathlib2026]
+sources: [turing1937, post1936, minsky1961, minsky1967, hennie1965, rabinscott1959, shepherdson1959, cutland1980, rado1962, lin1965, brady1983, bbchallenge2026, mathlib2026]

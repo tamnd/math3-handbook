@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:ffld-irreducible
 1. $N_2(6) = (2^6 - 2^3 - 2^2 + 2)/6 = 54/6 = 9$ and $N_3(4) = (3^4 - 3^2)/4 = 72/4 = 18$.
 2. The degree 3 factors are $x^3 + x + 1$ and $x^3 + x^2 + 1$. By degree 1, 2, 3, 6 there are 2, 1, 2, 9 factors, and $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 + 9 \cdot 6 = 64$.
-3. Every proper divisor $m$ of $n$ divides $n/\ell$ for some prime $\ell$ dividing $n$. A factor of degree $m$ then divides $x^{p^{n/\ell}} - x$ too, so the gcd with $n/\ell$ already detects it.
+3. Every proper divisor $m$ of $n$ divides $n/\ell$ for some prime $\ell$ dividing $n$. A factor of degree $m$ then divides $x^{p^{n/\ell}} - x$ too, so the gcd with $x^{p^{n/\ell}} - x$ already detects it.
 :::
 
 ::: answer chk:ffld-lfsr
@@ -57,7 +57,7 @@ Here $q - 1 = 12 = 2^2 \cdot 3$. By @prop:ffld-generators, test $2^6 = 64 = 12 \
 :::
 
 ::: solution exr:ffld-f64-subfields
-The subfields of $\mathbb{F}_{64}$ are $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$, a diamond as in @fig:ffld-lattices. The subfields of $\mathbb{F}_{4096}$ are $\mathbb{F}_{2^m}$ for $m = 1, 2, 3, 4, 6, 12$, with inclusions $1 \to 2 \to 4 \to 12$, $1 \to 3 \to 6 \to 12$ and $2 \to 6$. An element of order $d$ lies in $\mathbb{F}_{2^m}$ exactly when $d$ divides $2^m - 1$. Since $7 \mid 2^m - 1$ exactly when $3 \mid m$, the elements of order 7 lie in $\mathbb{F}_8$ and $\mathbb{F}_{64}$. Since 2 has order 6 modulo 9, the elements of order 9 lie in $\mathbb{F}_{64}$ only.
+The subfields of $\mathbb{F}_{64}$ are $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$, the diamond $\mathbb{F}_2, \mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{64}$ inside @fig:ffld-lattices. The subfields of $\mathbb{F}_{4096}$ are $\mathbb{F}_{2^m}$ for $m = 1, 2, 3, 4, 6, 12$, with inclusions $1 \to 2 \to 4 \to 12$, $1 \to 3 \to 6 \to 12$ and $2 \to 6$. An element of order $d$ lies in $\mathbb{F}_{2^m}$ exactly when $d$ divides $2^m - 1$. Since $7 \mid 2^m - 1$ exactly when $3 \mid m$, the elements of order 7 lie in $\mathbb{F}_8$ and $\mathbb{F}_{64}$. Since 2 has order 6 modulo 9, the elements of order 9 lie in $\mathbb{F}_{64}$ only.
 :::
 
 ::: solution exr:ffld-frobenius-f27
@@ -75,7 +75,7 @@ The logarithms are $\operatorname{ind}_\alpha(\alpha^3 + \alpha + 1) = 7$, $\ope
 ::: solution exr:ffld-count-degree-six
 By the Möbius formula, with $\mu(1) = 1$, $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$ and $\mu(4) = \mu(12) = 0$,
 $$ N_3(6) = \frac{3^6 - 3^3 - 3^2 + 3}{6} = \frac{696}{6} = 116 , \qquad N_2(12) = \frac{2^{12} - 2^6 - 2^4 + 2^2}{12} = \frac{4020}{12} = 335 . $$
-The terms for $d = 1$ and $d = 3$ in the second sum drop out, since $\mu(12) = \mu(4) = 0$.
+The terms for $d = 4$ and $d = 12$ in the second sum drop out, since $\mu(4) = \mu(12) = 0$. They would carry $2^3$ and $2^1$.
 :::
 
 ::: solution exr:ffld-sum-two-squares

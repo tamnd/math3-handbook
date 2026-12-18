@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:turm-variants
 1. The cell $-3 = -2 - 1$ is held by cell $2$ of $M'$, on the lower track. A move left of $M$ takes it to $-4 = -3 - 1$, on the lower track of cell $3$, so the head of $M'$ moves right.
 2. $\ell = 3$, since $2^2 = 4 < 5 \le 8 = 2^3$. A step of $M$ costs at most $3 \cdot 3 + 2 = 11$ steps of $M_2$.
-3. $(28 + 1)(2 \cdot 8 + 2 \cdot 28 + 2 \cdot 2 + 5) + 2 \cdot 8 + 3 = 29 \cdot 81 + 19 = 2368$. The package counts $651$, less than a third of the bound: most rounds do not move the markers, and the heads of Pal2 stay close together.
+3. $(28 + 1)(2 \cdot 8 + 2 \cdot 28 + 2 \cdot 2 + 5) + 2 \cdot 8 + 3 = 29 \cdot 81 + 19 = 2368$. The package counts $651$, less than a third of the bound: the heads of Pal2 stay inside the cells of the input, so most rounds do not move the end markers outwards.
 :::
 
 ::: answer chk:turm-equivalence
@@ -89,7 +89,7 @@ In $q_0$, an $a$ is erased and the machine walks right in $r$ to the end, turns 
 :::
 
 ::: solution exr:turm-two-tapes-copy
-In $c$, copy each symbol of tape $1$ onto tape $2$, moving both heads right; on the blank, move head $1$ right onto the cell after the gap and head $2$ left, and enter $d$. In $d$, move head $2$ left to the blank before its word and back onto the first symbol. In $e$, copy tape $2$ onto tape $1$, moving both heads right; on the blank, walk head $1$ back to cell $0$. Each phase passes the word once or twice, and the machine halts after at most $5n + 5$ steps. The simulation with $k = 2$ then takes at most $(5n + 6)(12n + 19) + 2n + 3$ steps by @eq:turm-square-bound, about $60 n^2$, plus $O(n)$ for the output. Copy takes $2(n + 1)^2$, about $2 n^2$. Both are squares; the direct machine has the smaller constant, since it carries one symbol per round rather than sweeping all the columns at every step.
+In $c$, copy each symbol of tape $1$ onto tape $2$, moving both heads right; on the blank, move head $1$ right onto the cell after the gap and head $2$ left, and enter $d$. In $d$, move head $2$ left to the blank before its word and back onto the first symbol. In $e$, copy tape $2$ onto tape $1$, moving both heads right; on the blank, walk head $1$ back to cell $0$, over the copy, the gap and the word, $2n + 1$ cells. Each phase passes the word once or twice, and the machine halts after at most $5n + 5$ steps. The simulation with $k = 2$ then takes at most $(5n + 6)(12n + 19) + 2n + 3$ steps by @eq:turm-square-bound, about $60 n^2$, plus $O(n)$ for the output. Copy takes $2(n + 1)^2$, about $2 n^2$. Both are squares; the direct machine has the smaller constant, since it carries one symbol per round rather than sweeping all the columns at every step.
 :::
 
 ::: solution exr:turm-beaver-bounds
@@ -129,12 +129,12 @@ The tape holds $\$$, the $1$s of the registers and $m + 1$ separators. Each regi
 
 ::: solution exr:turm-compute
 1. The test `TestStatedCounts` checks the counts $2n + 2$ and $2n + 3$ of Succ, $2(n + 1)^2$ of Copy and the bound $\frac{(n + 1)(n + 2)}{2} + 1$ of Pal on all words over $\{ 0, 1 \}$ of length at most $10$. It checks that Pal meets the bound on the palindromes, and the counts of Add for $x, y \le 10$.
-2. The test `TestSearch3` finds $\Sigma \ge 1, 4, 6$ and $S \ge 1, 6, 21$ for $n = 1, 2, 3$, with $32$, $9784$ and $7\,571\,840$ machines that halt within $50$ steps out of $64$, $20\,736$ and $16\,777\,216$. It takes about ten seconds for $n = 3$.
+2. The test `TestSearch3` finds $\Sigma \ge 1, 4, 6$ and $S \ge 1, 6, 21$ for $n = 1, 2, 3$, with $32$, $9784$ and $7\,571\,840$ machines that halt within $50$ steps out of $64$, $20\,736$ and $16\,777\,216$. It takes a few seconds for $n = 3$.
 3. `FromRegm(Mult, 2)` has $78$ states. On $2, 3$ it halts after $1277$ steps, against $49$ for Mult, and on $3, 4$ after $3496$, against $94$. Each instruction costs a walk over the tape, which grows with the registers.
 :::
 
 ::: solution exr:turm-lean
-`Turing.Tape Γ` is a structure with the symbol `head` under the head and two lists `left` and `right` that go outwards from it, each followed by blanks for ever. The blank is the default element of `Γ`, the reason for the hypothesis `[Inhabited Γ]`. So a Mathlib tape is our tape up to a shift, as the words $u\,q\,v$ are: the head is always at the origin, and a move shifts the lists. `Turing.Tape.move_left_right` says that a move left and then right gives back the tape, and `Turing.Tape.move_right_left`, a simp lemma, says the converse.
+`Turing.Tape Γ` is a structure with the symbol `head` under the head and two lists `left` and `right` of type `Turing.ListBlank Γ` that go outwards from it, each a list followed by blanks for ever. The blank is the default element of `Γ`, the reason for the hypothesis `[Inhabited Γ]`. So a Mathlib tape is our tape up to a shift, as the words $u\,q\,v$ are: the head is always at the origin, and a move shifts the lists. `Turing.Tape.move_left_right` says that a move left and then right gives back the tape, and `Turing.Tape.move_right_left`, a simp lemma, says the converse.
 
 ```lean
 import Mathlib

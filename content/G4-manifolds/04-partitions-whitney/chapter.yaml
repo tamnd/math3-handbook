@@ -1,0 +1,5 @@
+title: Partitions of unity, Sard and the Whitney embedding theorem
+budget: 40
+concepts: [bump-function, smooth-partition-of-unity, exhaustion-function, measure-zero-manifold, sard-theorem, whitney-embedding-theorem, smooth-homotopy, transverse-maps, mod-2-degree, smooth-retraction, brouwer-fixed-point-theorem, smooth-triangulation]
+figures: [g4-pou-opening, g4-pou-bump, g4-pou-sphere-partition, g4-pou-sard, g4-pou-mini-sard, g4-pou-whitney-projection, g4-pou-boy, g4-pou-transverse, g4-pou-degree, g4-pou-retraction]
+sources: [sard1942, brown1935, whitney1935b, whitney1936, whitney1944, milnor1965, brouwer1911, cairns1935, whitehead1940, boy1903, guillemin1974, lee2013, tu2011, mathlib2026]

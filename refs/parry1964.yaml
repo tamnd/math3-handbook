@@ -1,0 +1,11 @@
+key: parry1964
+type: article
+authors: [William Parry]
+title: Intrinsic Markov chains
+journal: Transactions of the American Mathematical Society
+volume: 112
+year: 1964
+pages: 55-66
+doi: 10.1090/S0002-9947-1964-0161372-1
+open: true
+note: Shows that an irreducible shift of finite type carries a unique invariant measure of maximal entropy, built from the Perron eigenvectors of the transition matrix.

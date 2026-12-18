@@ -1,0 +1,12 @@
+key: shepherdson1959
+type: article
+authors: [J. C. Shepherdson]
+title: The Reduction of Two-Way Automata to One-Way Automata
+journal: IBM Journal of Research and Development
+volume: 3
+number: 2
+year: 1959
+pages: 198-200
+doi: 10.1147/rd.32.0198
+open: false
+note: Proves that a finite automaton whose head moves both ways over its input, without writing, accepts only the languages that one-way automata accept.

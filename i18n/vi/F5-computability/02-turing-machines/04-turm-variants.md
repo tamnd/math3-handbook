@@ -1,7 +1,7 @@
 ---
 title: Các biến thể
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "c1ed1a4f"
+source_hash: "ffdae7fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,12 +13,12 @@ reviewed_by: ""
 Máy của D12 (@def:npc-turing-machine) có một băng với các ô $0, 1, 2, \dots$, và một bước sang trái tại ô $0$ giữ đầu đọc ở ô $0$. Gọi một máy của @def:turm-machine với một băng như vậy là một *máy một chiều*. Các lần chạy của nó được định nghĩa như trong @def:turm-configuration, với $i - 1$ được thay bằng $\max(i - 1, 0)$ cho một bước sang trái.
 
 ::: theorem thm:turm-one-way (Băng một chiều và băng hai chiều)
-1. Với mọi máy một chiều $M$, có một máy $M'$ với một băng hai chiều sao cho, trên mọi đầu vào, $M'$ dừng đúng khi $M$ dừng. Khi đó nó có cùng băng trên các ô $0, 1, 2, \dots$, và các ký hiệu trống trên các ô $-1, -2, \dots$. Nếu $M$ dừng sau $t$ bước, thì $M'$ dừng sau nhiều nhất $2t + 2$ bước.
+1. Với mọi máy một chiều $M$, có một máy $M'$ với một băng hai chiều sao cho, trên mọi đầu vào, $M'$ dừng đúng khi $M$ dừng. Khi đó nó có cùng băng trên các ô $0, 1, 2, \dots$, một dấu $\triangleright$ trên ô $-1$, và các ký hiệu trống trên các ô $-2, -3, \dots$. Nếu $M$ dừng sau $t$ bước, thì $M'$ dừng sau nhiều nhất $2t + 2$ bước.
 2. Với mọi máy $M$ với một băng hai chiều, có một máy một chiều $M'$ sao cho, trên mọi đầu vào, $M'$ dừng đúng khi $M$ dừng, và sau cùng số bước. Băng của $M'$ chứa băng của $M$ được gấp lại tại ô $0$.
 :::
 
 ::: proof
-1. Trước tiên $M'$ viết một ký hiệu mới $\triangleright$ vào ô $-1$ và quay lại ô $0$, trong $2$ bước. Sau đó nó chạy các hàng của $M$. Khi một bước sang trái rơi vào $\triangleright$, nó lại dịch sang phải, thêm một bước, và điều này đặt đầu đọc lên ô $0$, như bước của $M$. Mỗi bước của $M$ tốn nhiều nhất $2$ bước của $M'$.
+1. Trước tiên $M'$ viết một ký hiệu mới $\triangleright$ vào ô $-1$ và quay lại ô $0$, trong $2$ bước. Sau đó nó chạy các hàng của $M$. Khi một bước sang trái rơi vào $\triangleright$, nó lại dịch sang phải, thêm một bước, và điều này đặt đầu đọc lên ô $0$, như bước của $M$. Mỗi bước của $M$ tốn nhiều nhất $2$ bước của $M'$. Dấu đó ở lại trên ô $-1$; một máy phải để lại một băng sạch có thể xóa nó ở cuối, với cái giá là một lần đi tới đó và quay về.
 
 2. Ô $i \ge 0$ của $M'$ chứa một cặp $(\tau(i), \tau(-i - 1))$: rãnh trên chứa các ô $0, 1, 2, \dots$ của $M$ và rãnh dưới chứa các ô $-1, -2, \dots$, được gấp xuống dưới chúng. Một ký hiệu $a$ của đầu vào được đọc thành cặp $(a, \sqcup)$. Các trạng thái của $M'$ là các cặp $(q, s)$, với $s \in \{ \mathrm{up}, \mathrm{down} \}$ là rãnh mà đầu đọc của $M$ đang ở trên đó. Trên rãnh trên, một bước dịch của $M$ là cùng bước dịch đó của $M'$. Trên rãnh dưới, nó là bước dịch ngược lại: một bước sang trái của $M$, từ $-i - 1$ tới $-i - 2$, là một bước sang phải của $M'$. Chỗ gấp ở ô $0$. Một bước sang trái của $M$ từ ô $0$ đi tới ô $-1$, tức là rãnh dưới của cùng ô đó. $M'$ thực hiện nó bằng một bước sang trái tại ô $0$, bước này giữ đầu đọc ở đó, và một lần đổi rãnh trong trạng thái. Một bước sang phải từ $-1$ quay lại theo cùng cách. Để biết rằng nó đang ở ô $0$, $M'$ đánh dấu ô đó trong bước đầu tiên của nó, khi trạng thái bắt đầu cho nó biết nó ở đâu, và đọc dấu đó sau này. Vậy mỗi bước của $M$ là một bước của $M'$.
 :::

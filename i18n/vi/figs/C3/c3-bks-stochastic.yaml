@@ -1,0 +1,4 @@
+# The labels of figs/C3/c3-bks-stochastic.py in Vietnamese.
+'half, to nearest': 'nửa, đến số gần nhất'
+'bfloat16, to nearest': 'bfloat16, đến số gần nhất'
+'half, stochastic': 'nửa, ngẫu nhiên'

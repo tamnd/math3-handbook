@@ -1,0 +1,10 @@
+key: adler1970
+type: book
+authors: [Roy L. Adler, Benjamin Weiss]
+title: Similarity of automorphisms of the torus
+publisher: American Mathematical Society
+series: Memoirs of the American Mathematical Society 98
+year: 1970
+doi: 10.1090/memo/0098
+open: false
+note: Builds Markov partitions for the hyperbolic automorphisms of the two-torus and uses them to show that two such automorphisms with the same entropy are measure-theoretically isomorphic.

@@ -1,0 +1,11 @@
+key: morse1938
+type: article
+authors: [Marston Morse, Gustav A. Hedlund]
+title: Symbolic Dynamics
+journal: American Journal of Mathematics
+volume: 60
+year: 1938
+pages: 815-866
+doi: 10.2307/2371264
+open: false
+note: The paper that names the subject. It codes geodesics on a surface of negative curvature by sequences of symbols and studies the shift on those sequences.

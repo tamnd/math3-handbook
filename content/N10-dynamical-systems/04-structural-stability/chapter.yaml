@@ -1,0 +1,5 @@
+title: Structural stability
+budget: 24
+concepts: [c1-distance, structurally-stable, hyperbolic-toral-automorphism, expansive-map, expanding-map, saddle-connection, morse-smale-system]
+figures: [n10-sst-opening, n10-sst-persistence, n10-sst-cat-map, n10-sst-cat-periods, n10-sst-cat-lines, n10-sst-expanding, n10-sst-center, n10-sst-morse-smale]
+sources: [andronov1937, peixoto1962, anosov1967, arnoldavez1968, smale1967, shub1969, palis1970, palis1982, guckenheimer1983, mathlib2026]

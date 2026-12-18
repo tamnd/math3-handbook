@@ -1,0 +1,12 @@
+key: bowen1970
+type: inproceedings
+authors: [Rufus Bowen, Oscar E. Lanford III]
+title: Zeta functions of restrictions of the shift transformation
+booktitle: Global Analysis
+series: Proceedings of Symposia in Pure Mathematics 14
+publisher: American Mathematical Society
+year: 1970
+pages: 43-49
+doi: 10.1090/pspum/014/9985
+open: false
+note: Proves that the Artin-Mazur zeta function of a shift of finite type with transition matrix A is 1/det(I - tA), and shows that the zeta function of a general subshift can fail to be rational.

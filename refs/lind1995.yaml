@@ -1,0 +1,10 @@
+key: lind1995
+type: book
+authors: [Douglas Lind, Brian Marcus]
+title: An Introduction to Symbolic Dynamics and Coding
+publisher: Cambridge University Press
+year: 1995
+isbn: 978-0-521-55900-3
+doi: 10.1017/CBO9780511626302
+open: false
+note: The standard textbook on shifts of finite type, their entropy, the Perron-Frobenius theory behind it, zeta functions and coding. Chapters 1 to 4 cover the material of this chapter.

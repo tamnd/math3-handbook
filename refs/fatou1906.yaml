@@ -1,0 +1,11 @@
+key: fatou1906
+type: article
+authors: [Pierre Fatou]
+title: Séries trigonométriques et séries de Taylor
+venue: Acta Mathematica
+volume: "30"
+pages: 335-400
+year: 1906
+doi: 10.1007/BF02418579
+open: false
+note: In French. Fatou's thesis on trigonometric series and power series. It uses the integral of Lebesgue and proves the inequality now called Fatou's lemma.

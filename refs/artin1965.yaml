@@ -1,0 +1,11 @@
+key: artin1965
+type: article
+authors: [Michael Artin, Barry Mazur]
+title: On Periodic Points
+journal: Annals of Mathematics
+volume: 81
+year: 1965
+pages: 82-99
+doi: 10.2307/1970384
+open: false
+note: Introduces the zeta function exp of the sum of N_n t^n / n, where N_n counts the points of period n, and proves that for a dense set of diffeomorphisms the counts N_n grow at most exponentially.

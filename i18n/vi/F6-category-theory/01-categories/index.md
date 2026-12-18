@@ -1,7 +1,7 @@
 ---
 title: Phạm trù từ nhóm, vành, không gian và thứ tự
 source: content/F6-category-theory/01-categories/index.md
-source_hash: "cabadb20"
+source_hash: "af910c91"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ F1, bạn cần [[function|hàm]], [[composition|hàm hợp]] và [[identity-function|hàm đồng nhất]], các ánh xạ [[injective|đơn ánh]], [[surjective|toàn ánh]] và [[bijective|song ánh]], [[partial-order|thứ tự bộ phận]] cùng [[hasse-diagram|biểu đồ Hasse]] của chúng (Chương 6), và [[least-upper-bound|cận trên nhỏ nhất]]. Từ A3, bạn cần nhóm và đồng cấu nhóm (A3, các Chương 1 và 3) và nhóm tự do (A3, Chương 11). Từ A4, bạn cần vành và đồng cấu vành (A4, Chương 1), vành đa thức (A4, Chương 5), vành các thương (A4, Chương 3) và môđun (A4, Chương 8). Từ A1, bạn cần không gian vectơ, ánh xạ tuyến tính và ma trận (A1, các Chương 3, 4 và 6). Từ G1, bạn cần không gian tôpô, ánh xạ liên tục và phép đồng phôi (G1, các Chương 1 và 2), tôpô tích (G1, Chương 3) và không gian Hausdorff (G1, Chương 5). Từ F3, bạn cần [[class-of-sets|lớp]], [[axiom-of-choice|tiên đề chọn]], [[inaccessible-cardinal|bản số không đạt tới được]] và [[universe-level|cấp vũ trụ]].
+Từ F1, bạn cần [[function|hàm]], [[composition|hàm hợp]] và [[identity-function|hàm đồng nhất]], các ánh xạ [[injective|đơn ánh]], [[surjective|toàn ánh]] và [[bijective|song ánh]], [[partial-order|thứ tự bộ phận]] cùng [[hasse-diagram|biểu đồ Hasse]] của chúng (Chương 6), và [[least-upper-bound|cận trên nhỏ nhất]]. Từ A3, bạn cần [[group|nhóm]] và [[group-homomorphism|đồng cấu nhóm]] (A3, các Chương 1 và 3) và [[free-group|nhóm tự do]] (A3, Chương 11). Từ A4, bạn cần [[ring|vành]] và [[ring-homomorphism|đồng cấu vành]] (A4, Chương 1), [[polynomial-ring|vành đa thức]] (A4, Chương 5), [[ring-of-fractions|vành các thương]] (A4, Chương 3) và [[module|môđun]] (A4, Chương 8). Từ A1, bạn cần [[vector-space|không gian vectơ]], [[linear-map|ánh xạ tuyến tính]] và [[matrix|ma trận]] (A1, các Chương 3, 4 và 6). Từ G1, bạn cần [[topological-space|không gian tôpô]], [[continuous-map|ánh xạ liên tục]] và [[homeomorphism|phép đồng phôi]] (G1, các Chương 1 và 2), [[product-topology|tôpô tích]] (G1, Chương 3) và [[hausdorff-space|không gian Hausdorff]] (G1, Chương 5). Từ F3, bạn cần [[class-of-sets|lớp]], [[axiom-of-choice|tiên đề chọn]], [[inaccessible-cardinal|bản số không đạt tới được]] và [[universe-level|cấp vũ trụ]].

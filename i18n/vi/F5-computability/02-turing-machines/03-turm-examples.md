@@ -1,7 +1,7 @@
 ---
 title: Ví dụ và biểu đồ không-thời gian
 source: content/F5-computability/02-turing-machines/03-turm-examples.md
-source_hash: "65e6576f"
+source_hash: "560fcfcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một cấu hình là một hàng ô với một đầu đọc ở trên một �
 Một biểu đồ cũng cho thấy chi phí của một lần chạy. Chiều cao của nó là số bước, và chiều rộng của nó là số ô mà lần chạy ghé qua. @fig:turm-copy là biểu đồ của máy Copy, máy biến một từ $w$ trên $\{ 0, 1 \}$ thành $w \sqcup w$. Trong mỗi vòng, nó đánh dấu ký hiệu tiếp theo của $w$ bằng $X$ cho $0$ hoặc $Y$ cho $1$, và mang ký hiệu đó trong trạng thái của nó tới cuối bản sao. Nó viết ký hiệu vào đó rồi đi ngược lại tới dấu đánh dấu, và khôi phục dấu đó. Mỗi vòng vượt qua khoảng trống giữa từ và bản sao của nó hai lần, nên đầu đọc đi zíc zắc qua biểu đồ, và mỗi vòng trên một từ độ dài $n$ tốn $2n + 3$ bước. Với $n$ vòng và một lần đi ngược lại ở cuối, lần chạy mất $2(n + 1)^2$ bước (@exr:turm-copy-count).
 
 ::: figure fig:turm-copy {fig=f5-turm-copy width=1.0}
-Biểu đồ không-thời gian của Copy trên $011$, chia thành hai cột: các bước từ $0$ tới $16$ và từ $17$ tới $32$. Mỗi vòng đánh dấu một ký hiệu của $w$ bằng $X$ hoặc $Y$ (các hàng $0$, $9$ và $18$) và mang nó sang phải qua khoảng trống. Nó viết ký hiệu đó ở cuối bản sao, đi ngược lại và khôi phục dấu đánh dấu. Lần chạy dừng sau $32 = 2 (3 + 1)^2$ bước với $011 \sqcup 011$, đầu đọc ở trên ký hiệu đầu tiên.
+Biểu đồ không-thời gian của Copy trên $011$, chia thành hai cột: các bước từ $0$ tới $16$ và từ $17$ tới $32$. Mỗi vòng bắt đầu ở $q_0$, tại các hàng $0$, $9$ và $18$, đánh dấu một ký hiệu của $w$ bằng $X$ hoặc $Y$ và mang nó sang phải qua khoảng trống. Nó viết ký hiệu đó ở cuối bản sao, đi ngược lại và khôi phục dấu đánh dấu. Lần chạy dừng sau $32 = 2 (3 + 1)^2$ bước với $011 \sqcup 011$, đầu đọc ở trên ký hiệu đầu tiên.
 :::
 
 ## Các xâu đối xứng

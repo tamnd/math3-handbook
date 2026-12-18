@@ -1,0 +1,9 @@
+title: Số học dấu phẩy động và tính ổn định ngược
+budget: 28
+concepts: [forward-stability, mixed-stability, normwise-backward-error, componentwise-backward-error, fused-multiply-add, half-precision, mixed-precision, stochastic-rounding, running-error-bound]
+figures: [c3-bks-variance, c3-bks-floats, c3-bks-formats, c3-bks-dot-error, c3-bks-matmul, c3-bks-strassen, c3-bks-backward-forward, c3-bks-oettli-prager, c3-bks-stochastic]
+sources: [higham2002, ieee2019, wilkinson1961, wilkinson1963, oettli1964, rigal1967, welford1962, chan1983, strassen1969, highammary2019, connollyhighammary2021, golubvanloan2013, trefethenbau1997]
+source: content/C3-numerical-linear-algebra/02-backward-stability/chapter.yaml
+source_hash: "379cbf4a"
+translator: agent
+reviewed_by: ""

@@ -29,7 +29,7 @@ Let $M$ be a Turing machine.
 
 1. A **configuration of a Turing machine** is a triple $(q, \tau, i)$: the state $q$, the tape $\tau$ and the cell $i$ under the head.
 2. The configuration is *halting* if $\delta(q, \tau(i))$ is undefined. Otherwise, with $\delta(q, \tau(i)) = (b, D, p)$, one *step* leads to $(p, \tau', i \pm 1)$, where $\tau'$ is $\tau$ with $b$ in the cell $i$, and the sign is $-$ for $\mathrm{L}$ and $+$ for $\mathrm{R}$.
-3. The *run* of $M$ on the word $w = a_0 a_1 \cdots a_{n - 1}$ over $\Sigma$ starts from $(q_0, \tau_w, 0)$, where $\tau_w(j) = a_j$ for $0 \le j < n$ and $\tau_w(j) = \sqcup$ elsewhere. It takes steps as long as it can, and it halts after $t$ steps if the configuration after $t$ steps is halting. The list of its configurations is its trace.
+3. The *run* of $M$ on the word $w = a_0 a_1 \cdots a_{n - 1}$ over $\Sigma \cup \{ \sqcup \}$ starts from $(q_0, \tau_w, 0)$, where $\tau_w(j) = a_j$ for $0 \le j < n$ and $\tau_w(j) = \sqcup$ elsewhere. It takes steps as long as it can, and it halts after $t$ steps if the configuration after $t$ steps is halting. The list of its configurations is its trace.
 :::
 
 A configuration is written as a word $u\,q\,v$. Here $q$ is the state, and $v$ is the content of the tape from the head to the last cell that is not blank. The word $u$ is the content from the first cell that is not blank to the cell left of the head. So the start on $1011$ is $q_0\,1011$, and $10\,q\,11$ says that the head is on the third symbol. The word $v$ starts with the symbol under the head, even when that symbol is blank. A configuration is fixed by its word up to a shift of the tape, which changes nothing in the run.

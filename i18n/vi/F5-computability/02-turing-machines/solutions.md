@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computability/02-turing-machines/solutions.md
-source_hash: "53e3d34f"
+source_hash: "1394e756"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:turm-variants
 1. Ô $-3 = -2 - 1$ được giữ bởi ô $2$ của $M'$, trên rãnh dưới. Một bước sang trái của $M$ đưa nó tới $-4 = -3 - 1$, trên rãnh dưới của ô $3$, nên đầu đọc của $M'$ dịch sang phải.
 2. $\ell = 3$, vì $2^2 = 4 < 5 \le 8 = 2^3$. Một bước của $M$ tốn nhiều nhất $3 \cdot 3 + 2 = 11$ bước của $M_2$.
-3. $(28 + 1)(2 \cdot 8 + 2 \cdot 28 + 2 \cdot 2 + 5) + 2 \cdot 8 + 3 = 29 \cdot 81 + 19 = 2368$. Gói đếm được $651$, ít hơn một phần ba của cận: phần lớn các vòng không dịch các dấu đầu mút, và các đầu đọc của Pal2 ở gần nhau.
+3. $(28 + 1)(2 \cdot 8 + 2 \cdot 28 + 2 \cdot 2 + 5) + 2 \cdot 8 + 3 = 29 \cdot 81 + 19 = 2368$. Gói đếm được $651$, ít hơn một phần ba của cận: các đầu đọc của Pal2 ở lại trong các ô của đầu vào, nên phần lớn các vòng không dịch các dấu đầu mút ra phía ngoài.
 :::
 
 ::: answer chk:turm-equivalence
@@ -93,7 +93,7 @@ Trong $q_0$, một $a$ bị xóa và máy đi sang phải trong $r$ tới cuối
 :::
 
 ::: solution exr:turm-two-tapes-copy
-Trong $c$, chép mỗi ký hiệu của băng $1$ lên băng $2$, dịch cả hai đầu đọc sang phải; trên ký hiệu trống, dịch đầu đọc $1$ sang phải lên ô sau khoảng trống và đầu đọc $2$ sang trái, và chuyển sang $d$. Trong $d$, dịch đầu đọc $2$ sang trái tới ký hiệu trống trước từ của nó và quay lại lên ký hiệu đầu tiên. Trong $e$, chép băng $2$ lên băng $1$, dịch cả hai đầu đọc sang phải; trên ký hiệu trống, đưa đầu đọc $1$ quay lại ô $0$. Mỗi giai đoạn đi qua từ một hoặc hai lần, và máy dừng sau nhiều nhất $5n + 5$ bước. Khi đó phép mô phỏng với $k = 2$ mất nhiều nhất $(5n + 6)(12n + 19) + 2n + 3$ bước theo @eq:turm-square-bound, khoảng $60 n^2$, cộng $O(n)$ cho đầu ra. Copy mất $2(n + 1)^2$, khoảng $2 n^2$. Cả hai đều là bình phương; máy trực tiếp có hằng số nhỏ hơn, vì nó mang một ký hiệu mỗi vòng thay vì quét mọi cột ở mỗi bước.
+Trong $c$, chép mỗi ký hiệu của băng $1$ lên băng $2$, dịch cả hai đầu đọc sang phải; trên ký hiệu trống, dịch đầu đọc $1$ sang phải lên ô sau khoảng trống và đầu đọc $2$ sang trái, và chuyển sang $d$. Trong $d$, dịch đầu đọc $2$ sang trái tới ký hiệu trống trước từ của nó và quay lại lên ký hiệu đầu tiên. Trong $e$, chép băng $2$ lên băng $1$, dịch cả hai đầu đọc sang phải; trên ký hiệu trống, đưa đầu đọc $1$ quay lại ô $0$, qua bản sao, khoảng trống và từ, tức $2n + 1$ ô. Mỗi giai đoạn đi qua từ một hoặc hai lần, và máy dừng sau nhiều nhất $5n + 5$ bước. Khi đó phép mô phỏng với $k = 2$ mất nhiều nhất $(5n + 6)(12n + 19) + 2n + 3$ bước theo @eq:turm-square-bound, khoảng $60 n^2$, cộng $O(n)$ cho đầu ra. Copy mất $2(n + 1)^2$, khoảng $2 n^2$. Cả hai đều là bình phương; máy trực tiếp có hằng số nhỏ hơn, vì nó mang một ký hiệu mỗi vòng thay vì quét mọi cột ở mỗi bước.
 :::
 
 ::: solution exr:turm-beaver-bounds
@@ -133,12 +133,12 @@ Băng chứa $\$$, các chữ số $1$ của các thanh ghi và $m + 1$ dấu ph
 
 ::: solution exr:turm-compute
 1. Phép thử `TestStatedCounts` kiểm tra các số bước $2n + 2$ và $2n + 3$ của Succ, $2(n + 1)^2$ của Copy và cận $\frac{(n + 1)(n + 2)}{2} + 1$ của Pal trên mọi từ trên $\{ 0, 1 \}$ độ dài nhiều nhất $10$. Nó kiểm tra rằng Pal đạt cận trên các xâu đối xứng, và các số bước của Add với $x, y \le 10$.
-2. Phép thử `TestSearch3` tìm được $\Sigma \ge 1, 4, 6$ và $S \ge 1, 6, 21$ với $n = 1, 2, 3$, với $32$, $9784$ và $7\,571\,840$ máy dừng trong vòng $50$ bước trên tổng số $64$, $20\,736$ và $16\,777\,216$. Nó mất khoảng mười giây với $n = 3$.
+2. Phép thử `TestSearch3` tìm được $\Sigma \ge 1, 4, 6$ và $S \ge 1, 6, 21$ với $n = 1, 2, 3$, với $32$, $9784$ và $7\,571\,840$ máy dừng trong vòng $50$ bước trên tổng số $64$, $20\,736$ và $16\,777\,216$. Nó mất vài giây với $n = 3$.
 3. `FromRegm(Mult, 2)` có $78$ trạng thái. Trên $2, 3$, nó dừng sau $1277$ bước, so với $49$ của Mult, và trên $3, 4$ sau $3496$, so với $94$. Mỗi lệnh tốn một lần đi qua băng, và băng lớn lên cùng các thanh ghi.
 :::
 
 ::: solution exr:turm-lean
-`Turing.Tape Γ` là một cấu trúc với ký hiệu `head` dưới đầu đọc và hai danh sách `left` và `right` đi ra phía ngoài từ nó, mỗi danh sách được theo sau bởi các ký hiệu trống mãi mãi. Ký hiệu trống là phần tử mặc định của `Γ`, lý do của giả thiết `[Inhabited Γ]`. Vậy một băng Mathlib là băng của ta sai khác một phép dịch, như các từ $u\,q\,v$: đầu đọc luôn ở gốc, và một bước dịch dịch các danh sách. `Turing.Tape.move_left_right` nói rằng một bước sang trái rồi sang phải cho lại băng, và `Turing.Tape.move_right_left`, một bổ đề simp, nói điều ngược lại.
+`Turing.Tape Γ` là một cấu trúc với ký hiệu `head` dưới đầu đọc và hai danh sách `left` và `right` kiểu `Turing.ListBlank Γ` đi ra phía ngoài từ nó, mỗi cái là một danh sách được theo sau bởi các ký hiệu trống mãi mãi. Ký hiệu trống là phần tử mặc định của `Γ`, lý do của giả thiết `[Inhabited Γ]`. Vậy một băng Mathlib là băng của ta sai khác một phép dịch, như các từ $u\,q\,v$: đầu đọc luôn ở gốc, và một bước dịch dịch các danh sách. `Turing.Tape.move_left_right` nói rằng một bước sang trái rồi sang phải cho lại băng, và `Turing.Tape.move_right_left`, một bổ đề simp, nói điều ngược lại.
 
 ```lean
 import Mathlib
