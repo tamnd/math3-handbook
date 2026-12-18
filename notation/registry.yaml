@@ -2910,6 +2910,9 @@ symbols:
     meaning: the Lindenbaum algebra of the formulas in a set of variables, modulo logical equivalence
     concept: lindenbaum-algebra
     volume: F2
+    local:
+      - meaning: the Lie derivative along a vector field, as L_X
+        scope: G4
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -4481,6 +4484,55 @@ symbols:
   - latex: '[X, Y]'
     meaning: the Lie bracket of the vector fields X and Y
     concept: lie-bracket-vector-fields
+    volume: G4
+  # G4 Manifolds, Chapter 7
+  - latex: '\mathfrak{X}^*(M)'
+    meaning: the vector space of the smooth covector fields on a manifold M
+    concept: covector-field
+    volume: G4
+  - latex: 'T^k(V^*)'
+    meaning: the vector space of the covariant k-tensors on a vector space V
+    concept: covariant-tensor
+    volume: G4
+  - latex: 'T^kT^*M'
+    meaning: the bundle of the covariant k-tensors on the tangent spaces of a manifold M
+    concept: tensor-bundle
+    volume: G4
+  - latex: 'F^*A'
+    meaning: the pullback of a covariant tensor field A by a smooth map F
+    concept: tensor-field
+    volume: G4
+  - latex: '\langle ., . \rangle_g'
+    meaning: the inner product of a Riemannian metric g on a tangent space
+    concept: riemannian-metric
+    volume: G4
+  - latex: '\lvert . \rvert_g'
+    meaning: the length of a tangent vector in a Riemannian metric g
+    concept: riemannian-metric
+    volume: G4
+  - latex: 'v^\flat'
+    meaning: the covector g(v, .) obtained by lowering a tangent vector v with a metric g
+    concept: musical-isomorphism
+    volume: G4
+  - latex: '\omega^\sharp'
+    meaning: the tangent vector obtained by raising a covector omega with a metric g
+    concept: musical-isomorphism
+    volume: G4
+  - latex: '\operatorname{grad} f'
+    meaning: the gradient of a function f on a Riemannian manifold, the field (df)^sharp
+    concept: riemannian-gradient
+    volume: G4
+  - latex: 'L_g(\gamma)'
+    meaning: the length of a piecewise smooth curve gamma in a Riemannian metric g
+    concept: riemannian-distance
+    volume: G4
+  - latex: 'd_g(., .)'
+    meaning: the Riemannian distance of a metric g, the infimum of the lengths of curves
+    concept: riemannian-distance
+    volume: G4
+  - latex: '\theta_t^*'
+    meaning: the pullback of tensor fields by the flow of a vector field at the time t
+    concept: lie-derivative
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
