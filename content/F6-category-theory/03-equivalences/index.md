@@ -2,7 +2,7 @@
 title: Equivalences of categories
 ---
 
-When are two categories the same? Chapter 2 gave a first answer: an isomorphism in $\mathsf{Cat}$, a functor with an inverse functor. That answer is too strict for most of the cases that matter. @fig:eqv-opening shows the main example. The category $\mathrm{Mat}_K$ has one object $n$ for each dimension, and a matrix is a morphism. The category $\mathsf{FinVect}_K$ of the spaces of finite dimension has many objects of each dimension, all isomorphic. A functor from the first to the second cannot have an inverse functor, and still both categories describe the same linear algebra.
+When are two categories the same? Chapter 2 gave a first answer: an isomorphism of categories, a functor with an inverse functor. For small categories it is an isomorphism in $\mathsf{Cat}$. That answer is too strict for most of the cases that matter. @fig:eqv-opening shows the main example. The category $\mathrm{Mat}_K$ has one object $n$ for each dimension, and a matrix is a morphism. The category $\mathsf{FinVect}_K$ of the spaces of finite dimension has many objects of each dimension, all isomorphic. A functor from the first to the second cannot have an inverse functor, and still both categories describe the same linear algebra.
 
 ::: figure fig:eqv-opening {fig=f6-eqv-opening width=0.85}
 Left: the category $\mathrm{Mat}_K$, with one object $n$ for each dimension. Right: the category $\mathsf{FinVect}_K$, where each dimension has many objects, here grouped in classes of isomorphic spaces. The dashed arrows send $n$ to $K^n$. The program counts, over the field with two elements and for $m, n \le 2$, the linear maps $K^m \to K^n$, and checks that there are $2^{mn}$ of them, one for each matrix.

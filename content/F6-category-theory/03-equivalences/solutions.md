@@ -43,13 +43,13 @@ title: Solutions
 ::: answer chk:eqv-invariance
 1. Yes: the empty map is the only map from $\varnothing$ to a set. In the skeleton it is the object $0$, the empty set $\{0, \dots, -1\}$. In $\mathsf{FinBool}$ it is $\mathcal{P}(\varnothing)$, the algebra with one element. A dual equivalence reverses the arrows, so this algebra is terminal: every Boolean algebra has exactly one homomorphism to it.
 2. Yes. Its skeleton has one object for each natural number, and each hom-set is a set, so the skeleton is small. By @thm:eqv-skeleton, $\mathsf{FinSet}$ is equivalent to it.
-3. The number of objects, or being skeletal. The categories $\mathsf{1}$ and the category with two objects and one morphism between any two of them are equivalent, and they differ in both.
+3. The number of objects, or being skeletal. The category $\mathsf{1}$ and the category with two objects and one morphism between any two of them are equivalent, and they differ in both.
 :::
 
 ## Exercises
 
 ::: solution exr:eqv-exponent-two
-A vector space over $\mathbb{F}_2$ needs $0 \cdot a = 0$ and $1 \cdot a = a$, so the scalar product is fixed by the group. This product satisfies the axioms: the only one to check is $(1 + 1) a = a + a = 0 = 0 \cdot a$, which holds since $a + a = 0$. So the passage from these groups to the spaces over $\mathbb{F}_2$ is a bijection on objects, with the forgetful map as inverse. A homomorphism $f$ satisfies $f(0 \cdot a) = 0$ and $f(1 \cdot a) = f(a)$, so it is linear, and a linear map is a homomorphism. The hom-sets are equal, and @prop:eqv-iso-bijective gives the isomorphism.
+A vector space over $\mathbb{F}_2$ needs $0 \cdot a = 0$ and $1 \cdot a = a$, so the scalar multiplication is fixed by the group. This multiplication satisfies the axioms: the only one to check is $(1 + 1) a = a + a = 0 = 0 \cdot a$, which holds since $a + a = 0$. So the passage from these groups to the spaces over $\mathbb{F}_2$ is a bijection on objects, with the forgetful map as inverse. A homomorphism $f$ satisfies $f(0 \cdot a) = 0$ and $f(1 \cdot a) = f(a)$, so it is linear, and a linear map is a homomorphism. The hom-sets are equal, and @prop:eqv-iso-bijective gives the isomorphism.
 :::
 
 ::: solution exr:eqv-two-one

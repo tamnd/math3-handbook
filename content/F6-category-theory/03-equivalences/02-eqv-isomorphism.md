@@ -27,7 +27,7 @@ The categories $\mathsf{Ab}$ and $\mathsf{Mod}_{\mathbb{Z}}$ are isomorphic.
 :::
 
 ::: proof
-An abelian group $A$ is a $\mathbb{Z}$-module for exactly one scalar product: $n a = a + \dots + a$ with $n$ terms for $n > 0$, $0 a = 0$, and $(-n) a = -(n a)$. Indeed, the axioms of a module force $1 a = a$ and $(m + n) a = m a + n a$, and these fix $n a$ for all $n$ by induction. Conversely, this product satisfies the axioms; for example $n(a + b) = n a + n b$ holds because $A$ is commutative. So the rule that sends $A$ to this module is a bijection from the abelian groups to the $\mathbb{Z}$-modules, with inverse the forgetful map. A homomorphism of groups $f$ satisfies $f(n a) = n f(a)$, by induction on $n$, so it is $\mathbb{Z}$-linear. A $\mathbb{Z}$-linear map is a homomorphism. So the hom-sets are equal, and @prop:eqv-iso-bijective applies.
+An abelian group $A$ is a $\mathbb{Z}$-module for exactly one scalar multiplication: $n a = a + \dots + a$ with $n$ terms for $n > 0$, $0 a = 0$, and $(-n) a = -(n a)$. Indeed, the axioms of a module force $1 a = a$ and $(m + n) a = m a + n a$, and these fix $n a$ for all $n$ by induction. Conversely, this multiplication satisfies the axioms; for example $n(a + b) = n a + n b$ holds because $A$ is commutative. So the rule that sends $A$ to this module is a bijection from the abelian groups to the $\mathbb{Z}$-modules, with inverse the forgetful map. A homomorphism of groups $f$ satisfies $f(n a) = n f(a)$, by induction on $n$, so it is $\mathbb{Z}$-linear. A $\mathbb{Z}$-linear map is a homomorphism. So the hom-sets are equal, and @prop:eqv-iso-bijective applies.
 :::
 
 ::: example ex:eqv-isomorphisms (More isomorphisms of categories)
