@@ -74,7 +74,7 @@ Let $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ on $\mathbb{R}^2 \setminus \{0\}
 1. $\partial_y(-y/r^2) = (y^2 - x^2)/r^4 = \partial_x(x/r^2)$, with $r^2 = x^2 + y^2$. The second claim is @ex:tgt-polar-covectors.
 2. $c = P \circ \sigma$ with $\sigma(t) = (1, t)$, so by rule 3 and @ex:tlie-polar-pullback the integral is $\int_\sigma dt = \int_0^{2\pi} dt = 2\pi$.
 3. If $df = \omega$, rule 2 gives $\int_c \omega = f(c(2\pi)) - f(c(0)) = 0$, against item 2.
-4. The angle chart of $S^1$ is a parametrization $t \mapsto c(t)$, and $c^*\omega = dt$ by item 2. So $(\iota^*\omega)(\partial_t) = 1$ at each point, and $\iota^*\omega$ has no zero. Let $f$ be a smooth function on $S^1$. Since $S^1$ is compact, $f$ has a maximum at some point $p$. In the angle chart, $f \circ c$ has a maximum at the angle of $p$, so its derivative is $0$ there, and $df_p = 0$. So $df \ne \iota^*\omega$.
+4. The angle chart of $S^1$ is a parametrization $t \mapsto c(t)$, and $c^*\omega = dt$ by the proof of item 2. So $(\iota^*\omega)(\partial_t) = 1$ at each point, and $\iota^*\omega$ has no zero. Let $f$ be a smooth function on $S^1$. Since $S^1$ is compact, $f$ has a maximum at some point $p$. In the angle chart, $f \circ c$ has a maximum at the angle of $p$, so its derivative is $0$ there, and $df_p = 0$. So $df \ne \iota^*\omega$.
 :::
 
 The proof of item 4 shows more: on a compact manifold, the differential of each function has a zero. The covector field $\iota^*\omega$ is the field $d\theta$ of the angle on the circle. Every covector field on $S^1$ is a constant multiple of $\iota^*\omega$ plus a differential, by @exr:tlie-angle-closed. Chapter 10 turns this into the first group of de Rham cohomology, $H^1(S^1) \cong \mathbb{R}$.

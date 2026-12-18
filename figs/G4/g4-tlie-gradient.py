@@ -126,6 +126,7 @@ def gradient(a, b):
         g = 0.22 * g / np.linalg.norm(g)
         b.arrow(p, (p[0] + g[0], p[1] + g[1]), color="series1", width=0.6)
     for (u, v), c, pos in zip(CRIT, (3, 1, -1, -3), ("above right", "below right", "below right", "above left")):
-        b.point((u, v), label=str(c), pos=pos, size="footnotesize", lcolor="ink")
+        b.point((u, v))
+        b.label((u, v), str(c), pos=pos, gap=3.5, halo=True, size="footnotesize")
     b.label((math.pi, -math.pi), "u", pos="below", size="footnotesize")
     b.label((-math.pi, math.pi), "v", pos="left", size="footnotesize")

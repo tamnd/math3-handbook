@@ -56,7 +56,7 @@ The function $A(X_1, \dots, X_k)$ is linear over $C^\infty(M)$ in each field: $A
 
 Let $F \colon M \to N$ be a smooth map, and let $A$ be a covariant $k$-tensor field on $N$. Its pullback is the tensor field on $M$ with
 $$ (F^*A)_p(v_1, \dots, v_k) = A_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_k) \big) . $$ {#eq:tlie-pullback-tensor}
-For $k = 1$ this is @eq:tlie-pullback-covector. The definition gives $F^*(A \otimes B) = F^*A \otimes F^*B$ and $F^*(hA) = (h \circ F) \, F^*A$. With @eq:tlie-pullback-rules, the pullback in coordinates is a substitution: replace $y^j$ by $F^j(\mathbf{x})$ and each $dy^j$ by $\sum_i (\partial F^j/\partial x^i) \, dx^i$, and multiply out. So $F^*A$ is smooth when $A$ is. For a diffeomorphism and $k = 2$, the matrix of $F^*A$ is $DF^{\mathsf T} \, (A \circ F) \, DF$, which is @prop:tlie-change-of-components when $F$ is a change of chart.
+For $k = 1$ this is @eq:tlie-pullback-covector. The definition gives $F^*(A \otimes B) = F^*A \otimes F^*B$ and $F^*(hA) = (h \circ F) \, F^*A$. With @eq:tlie-pullback-rules, the pullback in coordinates is a substitution: replace $y^j$ by $F^j(\mathbf{x})$ and each $dy^j$ by $\sum_i (\partial F^j/\partial x^i) \, dx^i$, and multiply out. So $F^*A$ is smooth when $A$ is. For $k = 2$, the matrix of $F^*A$ is $DF^{\mathsf T} \, (A \circ F) \, DF$, which is @prop:tlie-change-of-components when $F$ is a change of chart.
 
 ::: example ex:tlie-polar-metric (The plane in polar coordinates)
 Let $g = dx^2 + dy^2$ on $\mathbb{R}^2$, and let $P(r, t) = (r\cos t, r\sin t)$ as in @ex:tlie-polar-pullback. With $dx = \cos t \, dr - r\sin t \, dt$ and $dy = \sin t \, dr + r\cos t \, dt$, the terms with $dr \, dt$ cancel, and

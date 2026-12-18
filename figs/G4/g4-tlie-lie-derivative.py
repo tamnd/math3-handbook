@@ -83,12 +83,12 @@ def lie_derivative(a, b):
         a.arrow(P, P + 0.6 * carried(t), color=COL[t], width=0.8, dash="dashed")
         a.point(q, r=1.2)
     a.label(P, "p", pos="below left", size="footnotesize")
-    a.label(flow(P, 1.0), r"\theta_1(p)", pos="left", size="footnotesize")
+    a.label(flow(P, 1.0), r"\theta_1(p)", pos="below left", gap=3.0, size="footnotesize")
     b.circle(P, 1.0, color="light", width=0.5)
     b.arc(P, 1.0, -60, 0, color="muted", width=0.9)
     for t in TS:
         b.arrow(P, P + carried(t), color=COL[t], width=0.8)
-        b.label(P + carried(t), f"t = {t:g}", pos={0.0: "above right", 0.5: "below left", 1.0: "below left"}[t],
+        b.label(P + carried(t), f"t = {t:g}", pos={0.0: "above right", 0.5: "left", 1.0: "below right"}[t], gap=4.0,
                 size="footnotesize")
     b.arrow(P + carried(0.0), P + carried(0.0) + 0.5 * LIE, color="ink", width=1.1)
     b.label(P + carried(0.0) + 0.3 * LIE, r"(\mathcal{L}_X Y)_p", pos="right", size="footnotesize")

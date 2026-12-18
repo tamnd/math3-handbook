@@ -77,5 +77,6 @@ def round_metric(a, b):
     b.line((-0.5, 0), (5.3, 0), color="light")
     for c, r in IMAGES:
         b.circle(c, r, color="series1", width=0.9)
-    b.point((0, 0), label="0", pos="below left", r=1.2)
+    b.point((0, 0), r=1.2)
+    b.label((0, -0.151), "0", pos="below", gap=2.5, size="footnotesize")
     b.label((5.2, 0), "u", pos="below", size="footnotesize")

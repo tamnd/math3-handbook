@@ -51,7 +51,7 @@ title: Solutions
 ::: solution exr:tlie-dtheta-components
 With $dx = \cos t \, dr - r\sin t \, dt$ and $dy = \sin t \, dr + r\cos t \, dt$,
 $$ x \, dy - y \, dx = r\cos t \, (\sin t \, dr + r\cos t \, dt) - r\sin t \, (\cos t \, dr - r\sin t \, dt) = r^2 \, dt . $$
-So the components are $0$ and $r^2$. For the rotation field, $\eta(X) = x \cdot x - y \cdot (-y) = x^2 + y^2$. For the scaling field, $\eta = x \cdot y - y \cdot x = 0$. The test @eq:tlie-closed fails, since $\partial(-y)/\partial y = -1$ and $\partial x/\partial x = 1$. So $\eta$ is not a differential on any open set. Note that $\eta/(x^2 + y^2)$ is the angle form $\omega$.
+So the components are $0$ and $r^2$. For the rotation field, $\eta(X) = x \cdot x - y \cdot (-y) = x^2 + y^2$. For the scaling field, $\eta(S) = x \cdot y - y \cdot x = 0$. The test @eq:tlie-closed fails, since $\partial(-y)/\partial y = -1$ and $\partial x/\partial x = 1$. So $\eta$ is not a differential on any open set. Note that $\eta/(x^2 + y^2)$ is the angle form $\omega$.
 :::
 
 ::: solution exr:tlie-equator-length
@@ -115,8 +115,8 @@ In the chart, $h = 1 - 2/D$ with $D = 1 + u^2 + v^2$. So $dh = (4u/D^2) \, du + 
 :::
 
 ::: solution exr:tlie-tori-not-isometric
-1. The angle chart maps a small open square in $\mathbb{R}^2$ onto an open set of the flat torus, and the metric pulls back to $du^2 + dv^2$. So the chart is an isometry from an open set of the plane, with the Euclidean metric.
-2. Suppose that $F$ is an isometry from the flat torus onto the torus of revolution. Let $q$ lie on the outer circle, and $p = F^{-1}(q)$. By item 1, a neighbourhood of $q$ is isometric to an open set of the plane. The plane has $K = 0$. By @thm:egr-theorema-egregium, a local isometry keeps $K$, so $K(q) = 0$. But $K(q) = 1/(b(a + b)) > 0$.
+1. The parametrization by the angles maps a small open square in $\mathbb{R}^2$ onto an open set of the flat torus, and the metric pulls back to $du^2 + dv^2$. So it is an isometry from an open set of the plane, with the Euclidean metric.
+2. Suppose that $F$ is an isometry from the flat torus onto the torus of revolution. Let $q$ lie on the outer circle, and $p = F^{-1}(q)$. By item 1, a neighbourhood $U$ of $p$ is isometric to an open set of the plane. Then $F(U)$ is a neighbourhood of $q$, and $F$ maps $U$ isometrically onto it, so $F(U)$ is isometric to an open set of the plane too. The plane has $K = 0$. By @thm:egr-theorema-egregium, a local isometry keeps $K$, so $K(q) = 0$. But $K(q) = 1/(b(a + b)) > 0$.
 3. On the circles $v = \pm\pi/2$, $K = \cos v/(b(a + b\cos v)) = 0$. So the value of $K$ at a point gives no contradiction there. Any point with $\cos v \ne 0$ works.
 :::
 
@@ -162,17 +162,17 @@ example {B : Type*} [TopologicalSpace B] {F : Type*} [NormedAddCommGroup F] [Nor
             symm := fun b v w => by simp [g.symm b v w]
             pos := fun b v hv => by
               have := g.pos b v hv
-              simp only [ContinuousLinearMap.smul_apply, smul_eq_mul]
+              simp only [smul_apply, smul_eq_mul]
               positivity
             continuousAt := fun b => by
-              simpa [ContinuousLinearMap.smul_apply, smul_eq_mul] using
+              simpa [smul_apply, smul_eq_mul] using
                 (g.continuousAt b).const_mul (2 : ℝ)
             isVonNBounded := fun b => by
               refine (g.isVonNBounded b).subset ?_
               intro v hv
-              simp only [Set.mem_setOf_eq, ContinuousLinearMap.smul_apply, smul_eq_mul] at hv ⊢
+              simp only [Set.mem_ofPred_eq, smul_apply, smul_eq_mul] at hv ⊢
               by_contra h
-              push_neg at h
+              push Not at h
               linarith }, ?_⟩
   intro b v w
   simp

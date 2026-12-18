@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="135.87pt" viewBox="0 0 378.07 135.87">
 <!-- figure g4-tlie-opening from figs/G4/g4-tlie-opening.py, function opening; fig:tlie-opening -->
-<metadata id="m3-figure">{"name": "g4-tlie-opening", "source": "figs/G4/g4-tlie-opening.py", "function": "opening", "labels": ["fig:tlie-opening"], "sha256": "e020bdb4cd92105ccabb07ff673a6029abd9da4b1e8bae1311cdcb5b1e48a025", "alt": "Three panels. On the left, a plane with circles along a horizontal line: a small circle at the centre and larger circles farther out. In the middle, a square with a grid of equal circles. On the right, a square with a grid of ellipses, all taller than wide, which are widest along the middle row."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-opening", "source": "figs/G4/g4-tlie-opening.py", "function": "opening", "labels": ["fig:tlie-opening"], "sha256": "b2ff6bfac7b9e6239c12e1b150be28e584fe5d3dfba42543810bbfa5c7567a1c", "alt": "Three panels. On the left, a plane with circles along a horizontal line: a small circle at the centre and larger circles farther out. In the middle, a square with a grid of equal circles. On the right, a square with a grid of ellipses, all taller than wide, which are widest along the middle row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <path fill="#1f2328" d="M 94.12 58.53 C 94.12 57.98 93.68 57.54 93.12 57.54 C 92.57 57.54 92.13 57.98 92.13 58.53 C 92.13 59.08 92.57 59.52 93.12 59.52 C 93.68 59.52 94.12 59.08 94.12 58.53 Z M 94.12 58.53 "/>
 <path fill="#1f2328" d="M 21.7 58.53 C 21.7 57.98 21.26 57.54 20.71 57.54 C 20.16 57.54 19.71 57.98 19.71 58.53 C 19.71 59.08 20.16 59.52 20.71 59.52 C 21.26 59.52 21.7 59.08 21.7 58.53 Z M 21.7 58.53 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="49.989" y="66.624"/>
+<use xlink:href="#glyph-0-0" x="55.054" y="71.12"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="52.247" y="128.515"/>

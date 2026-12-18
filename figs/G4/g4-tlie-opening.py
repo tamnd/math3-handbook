@@ -71,7 +71,7 @@ def opening(a, b, c):
     for cen, r in CIRCLES:
         a.circle(cen, r, color="series1", width=0.8)
         a.point(cen, r=1.0)
-    a.label((0, 0), "0", pos="below left", size="footnotesize")
+    a.label((0, -0.151), "0", pos="below", gap=2.5, size="footnotesize")
     square(b)
     us = [math.pi / 4 + k * math.pi / 2 for k in range(4)]
     for u in us:

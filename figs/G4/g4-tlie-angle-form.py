@@ -51,9 +51,10 @@ def angle_form(a, b):
                 pos={0: "above", 2: "right", -3: "below"}[k], size="footnotesize")
     a.point((0, 0), r=1.4)
     b.axes(0, 2 * math.pi + 0.4, -math.pi, math.pi, xlabel="s", ylabel=r"\theta", xticks=(math.pi, 2 * math.pi),
-           yticks=(-math.pi, math.pi), xticklabels=(r"\pi", r"2\pi"), yticklabels=(r"-\pi", r"\pi"))
+           yticks=(-math.pi, math.pi), xticklabels=(r"\pi", ""), yticklabels=(r"-\pi", r"\pi"))
     b.path([(0, 0), (math.pi, math.pi)], color="series1", width=1.0)
     b.path([(math.pi, -math.pi), (2 * math.pi, 0)], color="series1", width=1.0)
+    b.label((2 * math.pi, 0), r"2\pi", pos="above", gap=3.0, size="footnotesize")
     b.point((math.pi, math.pi), hollow=True, r=1.6)
     b.point((math.pi, -math.pi), hollow=True, r=1.6)
     b.segment((math.pi, -math.pi), (math.pi, math.pi), color="muted", dash="dashed", width=0.5)

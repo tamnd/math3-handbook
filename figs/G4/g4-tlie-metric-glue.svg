@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.38pt" height="154.83pt" viewBox="0 0 377.38 154.83">
 <!-- figure g4-tlie-metric-glue from figs/G4/g4-tlie-metric-glue.py, function metric_glue; fig:tlie-metric-glue -->
-<metadata id="m3-figure">{"name": "g4-tlie-metric-glue", "source": "figs/G4/g4-tlie-metric-glue.py", "function": "metric_glue", "labels": ["fig:tlie-metric-glue"], "sha256": "7da7fc34737b610d3c47311b4b1eee665a377f850f93bc8d25efd3934be27e31", "alt": "Two panels over one interval of angles. On the left, two smooth curves that add up to one: one is zero around a point on the right, and the other is zero around a point on the left. On the right, two curves that each shoot up at one of these points, and a third curve between them that stays low and positive everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-metric-glue", "source": "figs/G4/g4-tlie-metric-glue.py", "function": "metric_glue", "labels": ["fig:tlie-metric-glue"], "sha256": "03c0a3761d4c2a90ccb4aaba2103e006f06ec38ed029233d77418965b7ad96d3", "alt": "Two panels over one interval of angles. On the left, two smooth curves that add up to one: one is zero around a point on the right, and the other is zero around a point on the left. On the right, two curves that each shoot up at one of these points, and a third curve between them that stays low and positive everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,7 +184,7 @@
 <use xlink:href="#glyph-2-1" x="264.854" y="29.458"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="341.897" y="97.577"/>
+<use xlink:href="#glyph-1-7" x="317.162" y="107.567"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="282.892" y="147.49"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.02pt" height="162.35pt" viewBox="0 0 344.02 162.35">
 <!-- figure g4-tlie-angle-form from figs/G4/g4-tlie-angle-form.py, function angle_form; fig:tlie-angle-form -->
-<metadata id="m3-figure">{"name": "g4-tlie-angle-form", "source": "figs/G4/g4-tlie-angle-form.py", "function": "angle_form", "labels": ["fig:tlie-angle-form"], "sha256": "904b25d45efac8d42b01980e49c3e950a812438086b59f7a0620dffd1fd913c9", "alt": "Two panels. On the left, eleven rays leave the origin at equal angles, and a dashed ray goes to the left along the negative x-axis; the rays crowd together near the origin. On the right, the graph of a rising line on an interval, which jumps down by two pi in the middle and rises again."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-angle-form", "source": "figs/G4/g4-tlie-angle-form.py", "function": "angle_form", "labels": ["fig:tlie-angle-form"], "sha256": "773d58d344a5823b53a5a6dc7ee7e7c50b58e127c2c9f22b5d29d9972baa5678", "alt": "Two panels. On the left, eleven rays leave the origin at equal angles, and a dashed ray goes to the left along the negative x-axis; the rays crowd together near the origin. On the right, the graph of a rising line on an interval, which jumps down by two pi in the middle and rises again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,15 +124,15 @@
 <use xlink:href="#glyph-0-3" x="268.396" y="87.292"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="322.962" y="88.729"/>
-<use xlink:href="#glyph-0-3" x="326.653" y="88.729"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="200.211" y="137.696"/>
 <use xlink:href="#glyph-0-3" x="205.355" y="137.696"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="205.355" y="24.846"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-7" x="322.962" y="74.855"/>
+<use xlink:href="#glyph-0-3" x="326.653" y="74.855"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="265.656" y="154.591"/>

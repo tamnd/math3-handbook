@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="183.38pt" viewBox="0 0 357.18 183.38">
 <!-- figure g4-tlie-gradient from figs/G4/g4-tlie-gradient.py, function gradient; fig:tlie-gradient -->
-<metadata id="m3-figure">{"name": "g4-tlie-gradient", "source": "figs/G4/g4-tlie-gradient.py", "function": "gradient", "labels": ["fig:tlie-gradient"], "sha256": "72883c36696a1901c8ff31a362437142702a7594560999f50d6e51a5b54322f5", "alt": "Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its surface, with four dots on its vertical axis. On the right, a square with curves that carry arrows; most curves run from one dot at the left middle to one dot at the right middle, and straight lines through the dots on the top and bottom edges split the square."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-gradient", "source": "figs/G4/g4-tlie-gradient.py", "function": "gradient", "labels": ["fig:tlie-gradient"], "sha256": "4dbf0aed88d1d3bae09c5be167fb80aff26fca79b938e6ca1dc527f343ea076b", "alt": "Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its surface, with four dots on its vertical axis. On the right, a square with curves that carry arrows; most curves run from one dot at the left middle to one dot at the right middle, and straight lines through the dots on the top and bottom edges split the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1768,19 +1768,23 @@
 <path fill="#1f2328" d="M 317.04 7.66 C 317.04 6.73 316.28 5.98 315.35 5.98 C 314.42 5.98 313.66 6.73 313.66 7.66 C 313.66 8.6 314.42 9.35 315.35 9.35 C 316.28 9.35 317.04 8.6 317.04 7.66 Z M 317.04 7.66 "/>
 <path fill="#1f2328" d="M 246.24 7.66 C 246.24 6.73 245.48 5.98 244.55 5.98 C 243.62 5.98 242.86 6.73 242.86 7.66 C 242.86 8.6 243.62 9.35 244.55 9.35 C 245.48 9.35 246.24 8.6 246.24 7.66 Z M 246.24 7.66 "/>
 <path fill="#1f2328" d="M 246.24 78.43 C 246.24 77.5 245.48 76.75 244.55 76.75 C 243.62 76.75 242.86 77.5 242.86 78.43 C 242.86 79.37 243.62 80.12 244.55 80.12 C 245.48 80.12 246.24 79.37 246.24 78.43 Z M 246.24 78.43 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 323.69 67.88 L 319 67.88 C 318.45 67.88 318.01 68.32 318.01 68.87 L 318.01 74.79 C 318.01 75.33 318.45 75.78 319 75.78 L 323.69 75.78 C 324.23 75.78 324.68 75.33 324.68 74.79 L 324.68 68.87 C 324.68 68.32 324.23 67.88 323.69 67.88 Z M 323.69 67.88 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="319.355" y="74.35"/>
+<use xlink:href="#glyph-1-0" x="319.496" y="74.208"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 323.69 10.32 L 319 10.32 C 318.45 10.32 318.01 10.77 318.01 11.31 L 318.01 17.15 C 318.01 17.7 318.45 18.14 319 18.14 L 323.69 18.14 C 324.23 18.14 324.68 17.7 324.68 17.15 L 324.68 11.31 C 324.68 10.77 324.23 10.32 323.69 10.32 Z M 323.69 10.32 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="319.355" y="16.498"/>
+<use xlink:href="#glyph-1-1" x="319.496" y="16.64"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 258.04 10.32 L 248.2 10.32 C 247.65 10.32 247.21 10.77 247.21 11.31 L 247.21 17.15 C 247.21 17.7 247.65 18.14 248.2 18.14 L 258.04 18.14 C 258.58 18.14 259.03 17.7 259.03 17.15 L 259.03 11.31 C 259.03 10.77 258.58 10.32 258.04 10.32 Z M 258.04 10.32 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="248.557" y="16.498"/>
-<use xlink:href="#glyph-1-1" x="253.704" y="16.498"/>
+<use xlink:href="#glyph-1-2" x="248.698" y="16.64"/>
+<use xlink:href="#glyph-1-1" x="253.845" y="16.64"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 240.9 67.88 L 231.07 67.88 C 230.52 67.88 230.08 68.32 230.08 68.87 L 230.08 74.79 C 230.08 75.33 230.52 75.78 231.07 75.78 L 240.9 75.78 C 241.45 75.78 241.89 75.33 241.89 74.79 L 241.89 68.87 C 241.89 68.32 241.45 67.88 240.9 67.88 Z M 240.9 67.88 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="231.707" y="74.35"/>
-<use xlink:href="#glyph-1-0" x="236.854" y="74.35"/>
+<use xlink:href="#glyph-1-2" x="231.566" y="74.208"/>
+<use xlink:href="#glyph-1-0" x="236.713" y="74.208"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="348.795" y="156.582"/>

@@ -106,4 +106,4 @@ def metric_glue(a, b):
     b.function(glued, -math.pi, math.pi, n=800, color="ink", width=1.1)
     b.label((math.pi / 2 - 0.55, 3.6), "g_1", pos="left", color="series1", size="footnotesize")
     b.label((-math.pi / 2 + 0.55, 3.6), "g_2", pos="right", color="series2", size="footnotesize")
-    b.label((2.6, glued(2.6)), "g", pos="above", size="footnotesize")
+    b.label((math.pi / 2, glued(math.pi / 2)), "g", pos="above", gap=3.0, size="footnotesize")
