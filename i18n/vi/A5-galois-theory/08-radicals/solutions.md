@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/08-radicals/solutions.md
-source_hash: ""
+source_hash: "04210d12"
 translator: agent
 reviewed_by: ""
 ---

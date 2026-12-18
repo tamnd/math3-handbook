@@ -1,7 +1,7 @@
 ---
 title: Lại phương trình bậc ba và bậc bốn
 source: content/A5-galois-theory/08-radicals/06-kumm-cubic-quartic.md
-source_hash: ""
+source_hash: "831a4acc"
 translator: agent
 reviewed_by: ""
 ---

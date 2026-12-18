@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kummer và tính giải được bằng căn thức
 source: content/A5-galois-theory/08-radicals/index.md
-source_hash: ""
+source_hash: "e7551b30"
 translator: agent
 reviewed_by: ""
 ---

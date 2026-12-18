@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A5-galois-theory/08-radicals/notes.md
-source_hash: ""
+source_hash: "f5142713"
 translator: agent
 reviewed_by: ""
 ---

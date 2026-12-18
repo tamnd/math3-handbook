@@ -1,7 +1,7 @@
 ---
 title: Định lý 90 của Hilbert
 source: content/A5-galois-theory/08-radicals/04-kumm-hilbert90.md
-source_hash: ""
+source_hash: "cf3b893e"
 translator: agent
 reviewed_by: ""
 ---

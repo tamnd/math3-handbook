@@ -4,6 +4,6 @@ concepts: [cardano-formula, radical-tower, radical-extension, solvable-by-radica
 figures: [a5-kumm-opening, a5-kumm-x5-minus-2-roots, a5-kumm-f20-lattices, a5-kumm-resolvent, a5-kumm-hilbert90, a5-kumm-criterion, a5-kumm-radical-tower, a5-kumm-cubic, a5-kumm-quartic]
 sources: [cardano1545, lagrange1771, vandermonde1771, galois1846, kummer1847, hilbert1897, artin1944, dummitfoote2004, mathlib2026]
 source: content/A5-galois-theory/08-radicals/chapter.yaml
-source_hash: ""
+source_hash: "b9c14fbc"
 translator: agent
 reviewed_by: ""

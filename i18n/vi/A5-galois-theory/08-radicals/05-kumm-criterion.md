@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Galois
 source: content/A5-galois-theory/08-radicals/05-kumm-criterion.md
-source_hash: ""
+source_hash: "be351e21"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ là một dãy á chuẩn tắc với các nhân tử abel, và $G$ giải đư�
 
 Phép thu hẹp $\tau \mapsto \tau|_L$ ánh xạ $H$ vào $\operatorname{Gal}(L/K)$, vì $L/K$ chuẩn tắc. Nó là đơn ánh: $L'$ sinh trên $K'$ bởi các nghiệm của $f$, vốn nằm trong $L$, nên một phần tử của $H$ giữ cố định $L$ là phần tử đơn vị. Vậy $H$ đẳng cấu với một nhóm con của $\operatorname{Gal}(L/K)$. Do đó $H$ giải được theo @thm:solv-closure, và $\lvert H\rvert$ chia hết $n$ theo định lý Lagrange.
 
-Theo @prop:solv-composition, $H$ có một dãy $H = H_0 \supseteq H_1 \supseteq \dots \supseteq H_s = 1$, mỗi nhóm chuẩn tắc trong nhóm đứng trước, với các thương cyclic có cấp nguyên tố $p_1, \dots, p_s$. Cho $E_i$ là trường cố định của $H_i$, để $K' = E_0 \subseteq E_1 \subseteq \dots \subseteq E_s = L'$ theo định lý cơ bản áp dụng cho $L'/K'$. Áp dụng nó lần nữa cho $L'/E_{i-1}$, có nhóm là $H_{i-1}$. Vì $H_i$ chuẩn tắc trong $H_{i-1}$, mở rộng $E_i/E_{i-1}$ là Galois với nhóm $H_{i-1}/H_i$, cyclic cấp $p_i$. Mỗi $p_i$ chia hết $\lvert H\rvert$, mà $\lvert H\rvert$ chia hết $n$, nên $E_{i-1}$ chứa căn nguyên thủy bậc $p_i$ của đơn vị $\zeta^{n/p_i}$. Theo @thm:kumm-cyclic, $E_i = E_{i-1}(\beta_i)$ với $\beta_i^{p_i} \in E_{i-1}$. Vậy
+Theo @prop:solv-composition, $H$ có một dãy $H = H_0 \supseteq H_1 \supseteq \dots \supseteq H_s = 1$, mỗi nhóm chuẩn tắc trong nhóm đứng trước, với các thương cyclic có cấp nguyên tố $p_1, \dots, p_s$. Cho $E_i$ là trường cố định của $H_i$, để $K' = E_0 \subseteq E_1 \subseteq \dots \subseteq E_s = L'$ theo định lý cơ bản áp dụng cho $L'/K'$. Áp dụng nó lần nữa cho $L'/E_{i-1}$, có nhóm là $H_{i-1}$. Vì $H_i$ chuẩn tắc trong $H_{i-1}$, mở rộng $E_i/E_{i-1}$ là Galois với nhóm $H_{i-1}/H_i$, cyclic cấp $p_i$. Mỗi $p_i$ chia hết $\lvert H\rvert$, và số này chia hết $n$, nên $E_{i-1}$ chứa căn nguyên thủy bậc $p_i$ của đơn vị $\zeta^{n/p_i}$. Theo @thm:kumm-cyclic, $E_i = E_{i-1}(\beta_i)$ với $\beta_i^{p_i} \in E_{i-1}$. Vậy
 $$ K \subseteq K(\zeta) \subseteq E_1 \subseteq \dots \subseteq E_s = L' $$
 là một tháp căn, vì $\zeta^n = 1 \in K$. Nó kết thúc ở $L'$, trường chứa $L$. Vậy $f$ giải được bằng căn thức.
 :::

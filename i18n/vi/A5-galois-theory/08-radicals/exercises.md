@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/08-radicals/exercises.md
-source_hash: ""
+source_hash: "0aad1f74"
 translator: agent
 reviewed_by: ""
 ---

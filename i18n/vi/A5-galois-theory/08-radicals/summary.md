@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/08-radicals/summary.md
-source_hash: ""
+source_hash: "10eb91b7"
 translator: agent
 reviewed_by: ""
 ---

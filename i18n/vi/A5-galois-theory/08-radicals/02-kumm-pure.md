@@ -1,7 +1,7 @@
 ---
 title: Phương trình thuần túy
 source: content/A5-galois-theory/08-radicals/02-kumm-pure.md
-source_hash: ""
+source_hash: "b5adc446"
 translator: agent
 reviewed_by: ""
 ---

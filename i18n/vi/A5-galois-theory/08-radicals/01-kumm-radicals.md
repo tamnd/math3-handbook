@@ -1,7 +1,7 @@
 ---
 title: Giải bằng căn thức
 source: content/A5-galois-theory/08-radicals/01-kumm-radicals.md
-source_hash: ""
+source_hash: "cc594710"
 translator: agent
 reviewed_by: ""
 ---

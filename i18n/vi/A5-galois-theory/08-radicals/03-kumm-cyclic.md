@@ -1,7 +1,7 @@
 ---
 title: Mở rộng cyclic
 source: content/A5-galois-theory/08-radicals/03-kumm-cyclic.md
-source_hash: ""
+source_hash: "f3caae3a"
 translator: agent
 reviewed_by: ""
 ---
