@@ -1,0 +1,12 @@
+key: businger1965
+type: article
+authors: [Peter Businger, Gene H. Golub]
+title: Linear least squares solutions by Householder transformations
+journal: Numerische Mathematik
+volume: 7
+number: 3
+year: 1965
+pages: 269-276
+doi: 10.1007/BF01436084
+open: false
+note: An ALGOL procedure for least squares by Householder QR with the column of largest remaining norm moved to the front at each step, the column pivoting of rank-revealing factorizations.

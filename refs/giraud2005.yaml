@@ -1,0 +1,12 @@
+key: giraud2005
+type: article
+authors: [Luc Giraud, Julien Langou, Miroslav Rozložník, Jasper van den Eshof]
+title: Rounding error analysis of the classical Gram-Schmidt orthogonalization process
+journal: Numerische Mathematik
+volume: 101
+number: 1
+year: 2005
+pages: 87-100
+doi: 10.1007/s00211-005-0615-4
+open: false
+note: Proves that the loss of orthogonality of classical Gram-Schmidt is bounded by a multiple of the unit roundoff times the square of the condition number, when this product is small.

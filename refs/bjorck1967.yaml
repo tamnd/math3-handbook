@@ -1,0 +1,12 @@
+key: bjorck1967
+type: article
+authors: [Åke Björck]
+title: Solving linear least squares problems by Gram-Schmidt orthogonalization
+journal: BIT Numerical Mathematics
+volume: 7
+number: 1
+year: 1967
+pages: 1-21
+doi: 10.1007/BF01934122
+open: false
+note: The rounding error analysis of modified Gram-Schmidt; the loss of orthogonality is bounded by a multiple of the unit roundoff times the condition number.
