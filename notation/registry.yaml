@@ -783,6 +783,8 @@ symbols:
         scope: A4/05-polynomial-rings
       - meaning: the reduction modulo a prime p of a polynomial f with integer coefficients, as \overline{f}
         scope: A4/06-irreducibility
+      - meaning: an algebraic closure of a field K, as \overline{K}
+        scope: A5/11-algebraic-closure
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -4063,6 +4065,11 @@ symbols:
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
+    volume: A5
+  # A5 Galois Theory, Chapter 11
+  - latex: '\operatorname{trdeg}_{.} .'
+    meaning: the transcendence degree of an extension L/K, as trdeg_K L, the size of a transcendence basis
+    concept: transcendence-degree
     volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
