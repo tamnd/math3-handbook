@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.97pt" height="169.27pt" viewBox="0 0 127.97 169.27">
 <!-- figure g4-vff-escape from figs/G4/g4-vff-escape.py, function escape; fig:vff-escape -->
-<metadata id="m3-figure">{"name": "g4-vff-escape", "source": "figs/G4/g4-vff-escape.py", "function": "escape", "labels": ["fig:vff-escape"], "sha256": "9211b3534f452b042b3deeadc66b722c6af6c7328e7605ba45c50e8ab7c50b42", "alt": "A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 to 2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; the curves below the axis climb slowly toward zero from the left and level off toward it on the right."}</metadata>
+<metadata id="m3-figure">{"name": "g4-vff-escape", "source": "figs/G4/g4-vff-escape.py", "function": "escape", "labels": ["fig:vff-escape"], "sha256": "4a0d9727294ed1576134b15ac2c99ddc1429221cd5a11a3d73dfb9c0d7aad3b7", "alt": "A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 to 2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; the curves below the axis climb slowly toward zero from the left and level off toward it on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,12 +113,6 @@
 <use xlink:href="#glyph-1-2" x="45.365" y="95.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="80.784" y="95.256"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="99.808" y="95.272"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="50.547" y="126.608"/>
 <use xlink:href="#glyph-1-1" x="55.689" y="126.608"/>
 </g>
@@ -127,5 +121,11 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="56.423" y="94.51"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="86.151" y="82.639"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="105.146" y="82.639"/>
 </g>
 </svg>

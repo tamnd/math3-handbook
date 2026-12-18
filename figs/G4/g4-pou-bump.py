@@ -66,12 +66,12 @@ ALT = ("Three panels. On the left, three curves over t from -1 to 3, all zero fo
 
 @figure("g4-pou-bump", size=(FULL, 2.3), panels=3, share=False, ratios=(1.15, 0.95, 1.1), alt=ALT)
 def bump_fig(a, b, c):
-    a.axes(-1, 3, -0.5, 2.6, xlabel="t", ylabel="", xticks=(1, 2, 3), yticks=(1, 2))
+    a.axes(-1, 3, -0.5, 2.6, xlabel="t", ylabel="", xticks=(1, 2), yticks=(1, 2))
     a.function(g, -1, 3, n=400, color="series1")
     a.function(g1, -1, 3, n=400, color="series2")
     a.function(g2, -1, 3, n=800, color="series3")
     a.label((2.6, g(2.6)), "g", pos="above", color="series1")
-    a.label((1.4, g1(1.4)), "g'", pos="above right", color="series2")
+    a.label((0.7, g1(0.7)), "g'", pos="above right", color="series2", gap=3)
     a.label((0.24, g2(0.24)), "g''", pos="right", color="series3")
     b.axes(-0.5, 1.5, -0.2, 2.2, xlabel="t", ylabel="", xticks=(1,), yticks=(1, 2))
     b.function(h, -0.5, 1.5, n=400, color="series1")

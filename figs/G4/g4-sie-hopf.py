@@ -48,8 +48,8 @@ def hopf_fig(a, b):
     s.dot(NP * 1.01, r=0.05, color="series1")
     s.dot(SP * 1.01, r=0.05, color="series2")
     s.draw()
-    a.label(NP, "N", pos="above", color="series1", size="footnotesize")
-    a.label(SP, "S", pos="below", color="series2", size="footnotesize")
+    a.label(NP, "N", pos="above", color="series1", size="footnotesize", gap=7)
+    a.label(SP, "S", pos="below", color="series2", size="footnotesize", gap=7)
     s = Scene(b)
     for i, f in enumerate(FIB):
         s.curve(f, color=COL[i % 2], width=0.8)

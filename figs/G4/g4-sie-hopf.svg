@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.62pt" height="183.98pt" viewBox="0 0 355.62 183.98">
 <!-- figure g4-sie-hopf from figs/G4/g4-sie-hopf.py, function hopf_fig; fig:sie-hopf -->
-<metadata id="m3-figure">{"name": "g4-sie-hopf", "source": "figs/G4/g4-sie-hopf.py", "function": "hopf_fig", "labels": ["fig:sie-hopf"], "sha256": "ba160db855e0d36e1385572c5bf1baedb2a1bf16b53b466fedb432c728d10b15", "alt": "Two panels. On the left, a sphere with dots at the north pole, the south pole and six points on a circle of latitude. On the right, six linked circles lying on a torus around a horizontal unit circle, with a vertical line through the middle of the unit circle."}</metadata>
+<metadata id="m3-figure">{"name": "g4-sie-hopf", "source": "figs/G4/g4-sie-hopf.py", "function": "hopf_fig", "labels": ["fig:sie-hopf"], "sha256": "ef40fa451add57cc06a48d8e21f9369cced7bb74ff17bd5c9fbc3d589a343195", "alt": "Two panels. On the left, a sphere with dots at the north pole, the south pole and six points on a circle of latitude. On the right, six linked circles lying on a torus around a horizontal unit circle, with a vertical line through the middle of the unit circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -945,10 +945,10 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 70.3 -83.03 L 73.45 -83.06 " transform="matrix(0.999, 0, 0, -0.999, -2.289, 2.678)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 73.45 -83.06 L 76.57 -83.03 " transform="matrix(0.999, 0, 0, -0.999, -2.289, 2.678)"/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="67.831" y="20.728"/>
+<use xlink:href="#glyph-0-0" x="67.831" y="15.942"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="69.161" y="150.908"/>
+<use xlink:href="#glyph-0-1" x="69.161" y="155.693"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="66.418" y="176.739"/>

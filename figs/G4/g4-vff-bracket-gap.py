@@ -83,9 +83,10 @@ def bracket_gap(a, b):
     ly = [math.log10(g) for g in GAPS]
     b.view(-2.45, -0.35, -5.1, -1.0)
     b.axes(-2.3, -0.6, -4.9, -1.4, xlabel=r"\log_{10} t", ylabel=r"\log_{10} |\mathrm{gap}|",
-           xticks=[-2, -1.5, -1], yticks=[-4, -3, -2], origin=(-2.3, -4.9), zero="")
+           xticks=[-2, -1], yticks=[-4, -3, -2], origin=(-2.3, -4.9), zero="")
     c = ly[-1] - 2 * lx[-1]
-    b.segment((-2.3, c - 4.6), (-0.6, c - 1.2), color="muted", width=0.5, dash="dashed")
+    x0 = max(-2.3, -2.3 + (-4.9 - (c - 4.6)) / 2)   # the dashed line starts where it enters the axes
+    b.segment((x0, c + 2 * x0), (-0.6, c - 1.2), color="muted", width=0.5, dash="dashed")
     for x, y in zip(lx, ly):
         b.point((x, y), color="series1", r=1.6)
     b.label((-1.1, c - 2.2), r"\text{slope } 2", pos="below right", size="footnotesize")

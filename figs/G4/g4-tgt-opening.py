@@ -50,10 +50,13 @@ def opening(a, b):
     a.label((0, 0, -1.05), "S^2", pos="below")
     b.region([(math.cos(t), math.sin(t)) for t in np.linspace(0, 2 * math.pi, 120)], color="series3", k=0.75)
     b.circle((0, 0), 1, color="ink", width=0.8)
+    def along(t0, t1, **kw):
+        """An arrow that runs along the unit circle from the angle t0 to t1, not across it."""
+        b.path([(math.cos(t), math.sin(t)) for t in np.linspace(t0, t1, 16)], arrow="->", width=0.8, **kw)
+
     for t0 in (0.35, 0.35 + math.pi):
-        b.arrow((math.cos(t0), math.sin(t0)), (math.cos(t0 + 0.5), math.sin(t0 + 0.5)), color="ink", width=0.8)
+        along(t0, t0 + 0.5, color="ink")
     for t0 in (1.95, 1.95 + math.pi):
-        b.arrow((math.cos(t0), math.sin(t0)), (math.cos(t0 + 0.45), math.sin(t0 + 0.45)), color="series4", width=0.8)
-        b.arrow((math.cos(t0 + 0.2), math.sin(t0 + 0.2)), (math.cos(t0 + 0.6), math.sin(t0 + 0.6)), color="series4",
-                width=0.8)
+        along(t0, t0 + 0.45, color="series4")
+        along(t0 + 0.2, t0 + 0.6, color="series4")
     b.label((0, -1.15), r"\mathbb{R}P^2", pos="below")

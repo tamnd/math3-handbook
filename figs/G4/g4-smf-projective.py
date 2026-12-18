@@ -57,5 +57,5 @@ def projective(ax):
     ax.label(1.15 * HITS[2], r"\ell", pos="right")
     ax.label(2.6 * E, r"\ell'", pos="above")
     ax.label(HITS[0] + np.array([0, 0, H]), "x = 1", pos="above", color="series1", math=False)
-    ax.label(HITS[1] + np.array([0, 0, -H]), "y = 1", pos="below", color="series2", math=False)
-    ax.label(HITS[2] + np.array([H, 0, 0]), "z = 1", pos="left", color="series3", math=False)
+    ax.label(HITS[1] + np.array([0, 0, -H]), "y = 1", pos="below", color="series2", math=False, gap=14)
+    ax.label(HITS[2] + np.array([-H, 0, 0]), "z = 1", pos="above", color="series3", math=False, gap=4)

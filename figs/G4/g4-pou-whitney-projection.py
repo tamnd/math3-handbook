@@ -109,7 +109,7 @@ def whitney_projection(a, b, c):
     s.curve(list(-TAN) + [-TAN[0]], bias=0.02, color="series2", width=0.9)
     s.dot(A, r=0.05, bias=0.2)
     s.draw()
-    b.label(A, r"\mathbf{a}", pos="above")
+    b.label(A, r"\mathbf{a}", pos="above", gap=7)
     for run in pieces():
         c.path(run, color="series1", width=1.2)
     c.label((0, -3.05), r"\text{projection along } \mathbf{a}", pos="below", size="footnotesize")

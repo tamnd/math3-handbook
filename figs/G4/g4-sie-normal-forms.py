@@ -87,5 +87,5 @@ def normal_forms(a, b, c, d):
         for r in clip([(s, v + 0.4 * s * s) for s in S]):
             c.path(r, color=col, width=w)
         d.segment((X0, v), (X1, v), color=col, width=w)
-    a.label((1.6, bump(1.6)), "c", pos="above", color="series1", size="footnotesize")
-    c.label((0, 0), "F = 0", pos="below", color="series1", size="footnotesize")
+    a.label((1.6, bump(1.6)), "c", pos="above", color="series1", size="footnotesize", gap=4, halo=True)
+    c.label((0, 0), "F = 0", pos="below", color="series1", size="footnotesize", halo=True)

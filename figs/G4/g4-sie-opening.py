@@ -56,7 +56,7 @@ ALT = ("Three panels. On the left, a figure eight curve whose two ends run into 
 def opening(a, b, c):
     a.curve(B, color="series1")
     a.point((0, 0), hollow=False)
-    a.label((0, 0), r"\beta(0)", pos="below right", size="footnotesize")
+    a.label((0, 0), r"\beta(0)", pos="right", size="footnotesize", gap=6)
     sq = [(0, 0), (1, 0), (1, 1), (0, 1)]
     b.path(sq, color="muted", width=0.5, closed=True)
     for r in dense(10):
