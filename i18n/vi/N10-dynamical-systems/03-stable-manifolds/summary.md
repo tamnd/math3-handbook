@@ -1,0 +1,17 @@
+---
+title: Tóm tắt
+source: content/N10-dynamical-systems/03-stable-manifolds/summary.md
+source_hash: "1622547c"
+translator: agent
+reviewed_by: ""
+---
+
+- Tập ổn định của một điểm bất động là tập các điểm có quỹ đạo tiến dần tới nó, và tập không ổn định được định nghĩa tương tự với quỹ đạo lùi. Cả hai đều bất biến, và với một điểm bất động hyperbolic chúng là hợp các ảnh của các mảnh địa phương (@prop:stm-global). Với ánh xạ @eq:stm-parabola-map, tập ổn định là parabol $y = x^2$, tiếp xúc với $E^s$ (@prop:stm-parabola, @fig:stm-parabola).
+- Một nhiễu Lipschitz nhỏ của một ánh xạ tuyến tính hyperbolic giữ nón không ổn định bất biến và kéo giãn các hiệu trong nó, và làm co các hiệu có ảnh nằm trong nón ổn định (@def:stm-cone, @prop:stm-cone-invariant, @fig:stm-cones). Nó biến một đồ thị trên $E^u$ có hằng số Lipschitz $1$ thành một đồ thị khác cùng loại, và điều này định nghĩa biến đổi đồ thị (@lem:stm-graph-image, @def:stm-graph-transform).
+- Biến đổi đồ thị là một ánh xạ co, và điểm bất động của nó là tập các điểm có quỹ đạo lùi bị chặn (@prop:stm-global-graph, @fig:stm-graph-transform). Một phép cắt cho định lý đa tạp không ổn định: gần một điểm bất động hyperbolic, tập không ổn định địa phương và tập ổn định địa phương là các đồ thị Lipschitz trên $E^u$ và $E^s$, trên đó các quỹ đạo hội tụ nhanh như cấp số nhân (@thm:stm-unstable-manifold).
+- Các đa tạp địa phương trơn như ánh xạ và tiếp xúc với $E^u$ và $E^s$ (@thm:stm-smooth). Chứng minh ghép biến đổi đồ thị với một biến đổi các mặt phẳng tiếp xúc và dùng bổ đề ánh xạ co theo thớ (@lem:stm-fiber-contraction). Các đa tạp toàn cục là hợp các ảnh của các đa tạp địa phương (@eq:stm-global-manifolds), và @alg:stm-unstable tính chúng bằng cách lặp một đoạn cơ bản (@fig:stm-opening).
+- Phương pháp của Perron viết các quỹ đạo có một phần ổn định cho trước dưới dạng các điểm bất động của @eq:stm-sum, và giải nó bằng một ánh xạ co (@prop:stm-perron, @fig:stm-perron). Dạng tích phân @eq:stm-perron-flow của nó chứng minh định lý đa tạp ổn định cho dòng (@thm:stm-stable-manifold-flows).
+- Một quỹ đạo tuần hoàn hyperbolic của một dòng có đa tạp ổn định và đa tạp không ổn định tạo bởi các đa tạp ổn định và không ổn định của các điểm của nó, và mọi điểm của đa tạp ổn định có một pha tiệm cận (@thm:stm-periodic-orbit). Trong $\mathbb{R}^3$, chúng cùng là hình vành khăn hoặc cùng là dải Möbius (@ex:stm-twisted-cycle, @fig:stm-saddle-cycle).
+- Một điểm đồng luân nằm trên cả hai đa tạp của cùng một điểm bất động, một điểm dị luân nằm trên các đa tạp của hai điểm bất động khác nhau (@def:stm-homoclinic-point). Một điểm đồng luân hoành có vô hạn ảnh đồng luân, các ảnh này tích tụ tại điểm bất động và gấp các đa tạp thành một mớ rối (@def:stm-transverse, @prop:stm-homoclinic-accumulates, @fig:stm-homoclinic, @fig:stm-tangle).
+- Với một nhiễu tuần hoàn của một hệ Hamilton phẳng có một vòng lặp đồng luân, các không điểm đơn của hàm Melnikov @eq:stm-melnikov cho các điểm đồng luân hoành (@thm:stm-melnikov, @alg:stm-melnikov). Phương trình Duffing có cản và bị cưỡng bức có một mớ rối khi $\gamma / \delta$ vượt quá @eq:stm-duffing-threshold (@ex:stm-duffing, @fig:stm-melnikov).
+- Khi đạo hàm có giá trị riêng trên trục ảo, một đa tạp tâm tiếp xúc với $E^c$ mang động lực quyết định, và nó được tìm bằng chuỗi lũy thừa từ @eq:stm-center-equation (@def:stm-center-manifold, @thm:stm-center-manifold). Phương trình thu gọn @eq:stm-reduced quyết định tính ổn định (@ex:stm-center-reduction, @fig:stm-center). Đa tạp tâm không nhất thiết duy nhất (@prop:stm-center-nonunique).
