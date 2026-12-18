@@ -46,7 +46,7 @@ Compute the first Lyapunov coefficient @eq:bif-lyapunov-coefficient of:
 1. $x' = -y + x^2$, $y' = x + x^2$;
 2. $u' = y$, $y' = -u - u^2 + uy$, after bringing it to the form @eq:bif-hopf-coordinates.
 
-For the first system, @alg:bif-lyapunov-coefficient gives $a = -0.25$, and the displacement after one turn from $(0.01, 0)$ is about $-1.562 \cdot 10^{-6}$. Compare this with @eq:bif-hopf-displacement.
+For the first system, @alg:bif-lyapunov-coefficient gives $a = -0.25$, and in the coordinates of its function `Normal` the displacement after one turn from $(0.01, 0)$ is about $-1.56 \cdot 10^{-6}$. Compare this with @eq:bif-hopf-displacement.
 :::
 
 ::: exercise exr:bif-flip-cubic {level=2}

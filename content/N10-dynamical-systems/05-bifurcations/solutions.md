@@ -81,7 +81,7 @@ This matches the resonance count: with $\lambda = 1$ every monomial is resonant,
 :::
 
 ::: solution exr:bif-lyapunov-system
-1. Here $\omega = 1$, $f = x^2$ and $g = x^2$. The only nonzero derivatives are $f_{xx} = g_{xx} = 2$, so $a = \frac{1}{16}(-f_{xx} g_{xx}) = -\frac14$. By @eq:bif-hopf-displacement the displacement is about $2\pi a r_0^3/\omega = -\frac{\pi}{2} \cdot 10^{-6} = -1.571 \cdot 10^{-6}$. The computed $-1.562 \cdot 10^{-6}$ differs by the terms of order $r_0^4$.
+1. Here $\omega = 1$, $f = x^2$ and $g = x^2$. The only nonzero derivatives are $f_{xx} = g_{xx} = 2$, so $a = \frac{1}{16}(-f_{xx} g_{xx}) = -\frac14$. By @eq:bif-hopf-displacement the displacement is about $2\pi a r_0^3/\omega = -\frac{\pi}{2} \cdot 10^{-6} = -1.571 \cdot 10^{-6}$. The computed $-1.56 \cdot 10^{-6}$ differs by the terms of order $r_0^4$.
 2. The rotation $u' = y$, $y' = -u$ is clockwise. With $v = -y$ the system is $u' = -v$, $v' = u + u^2 + uv$. So $f = 0$, $g = u^2 + uv$, with $g_{uu} = 2$, $g_{uv} = 1$, $g_{vv} = 0$ and no third derivatives. Then $a = \frac{1}{16}\big( -g_{uv}(g_{uu} + g_{vv}) \big) = -\frac{2}{16} = -\frac18$.
 :::
 

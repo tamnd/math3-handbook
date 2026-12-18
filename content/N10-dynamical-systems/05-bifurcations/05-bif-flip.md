@@ -55,7 +55,7 @@ So $g(0, \nu) = 0$, $\lambda(\nu) = -1 - \nu$ with $\lambda'(0) = -1$, $g_{yy}(0
 
 For the logistic map everything is explicit. In @ex:orb-logistic-two-cycle the cycle is
 $$ q_{1,2} = \frac{(\mu + 1) \mp \sqrt{(\mu + 1)(\mu - 3)}}{2\mu} , $$
-whose distance from $p_\mu$ is $\sqrt{(\mu + 1)(\mu - 3)}/(2\mu) = \frac13 \sqrt\nu \, (1 + O(\nu))$, and whose multiplier is $4 + 2\mu - \mu^2 = 1 - 4\nu - \nu^2$. The theorem gets the first terms right. The exact multiplier reaches $-1$ at $\mu = 1 + \sqrt6$, where the cycle has a flip of its own. Chapter 7 follows the cascade of flips that continues from there. @fig:bif-flip shows the second iterate as the first flip happens.
+whose points lie at the distance $\sqrt{(\mu + 1)(\mu - 3)}/(2\mu)$ from their midpoint $(\mu + 1)/(2\mu)$. The midpoint is $\nu/(2\mu)$ from $p_\mu$, so the distances from $p_\mu$ are $\frac13 \sqrt\nu \, (1 + O(\sqrt\nu))$. The cycle has the multiplier $4 + 2\mu - \mu^2 = 1 - 4\nu - \nu^2$. The theorem gets the first terms right. The exact multiplier reaches $-1$ at $\mu = 1 + \sqrt6$, where the cycle has a flip of its own. Chapter 7 follows the cascade of flips that continues from there. @fig:bif-flip shows the second iterate as the first flip happens.
 
 ::: figure fig:bif-flip {fig=n10-bif-flip panels=3 width=1.0}
 The second iterate $f_\mu^2$ of the logistic map (accent) and the diagonal, near the fixed point $p_\mu$. (a) $\mu = 2.9$: the graph crosses the diagonal once, at $p_\mu = 0.6552$, with slope $(2 - \mu)^2 = 0.81$. (b) $\mu = 3$: it touches the diagonal at $p_3 = \frac23$ with slope $1$, and crosses it there because of the cubic term. (c) $\mu = 3.2$: the slope at $p_\mu = 0.6875$ is $1.44$, and two new crossings at $0.5130$ and $0.7995$ form the attracting $2$-cycle.
