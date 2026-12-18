@@ -1,0 +1,12 @@
+key: ashcraft1998
+type: article
+authors: [Cleve Ashcraft, Roger G. Grimes, John G. Lewis]
+title: Accurate symmetric indefinite linear equation solvers
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 20
+number: 2
+year: 1998
+pages: 513-561
+doi: 10.1137/S0895479896296921
+open: false
+note: Shows that the entries of L in the pivoting of Bunch and Kaufman can be unbounded, which spoils the accuracy of the solution, and proposes the bounded form of the pivoting, a rook search for the 2 by 2 pivot, which LAPACK later adopted.
