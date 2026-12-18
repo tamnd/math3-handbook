@@ -60,6 +60,8 @@ The 5-point matrix of the $m \times m$ grid is an M-matrix, and every entry of i
 We saw that $A = 4I - B$ with $\rho(B) < 4$. By the proof of @thm:cit-m-matrix, $A^{-1} = \frac{1}{4} \sum_{k} (B/4)^{k}$. The entry $(B^{k})_{ij}$ is the number of walks of length $k$ from point $i$ to point $j$ along grid edges. The grid is connected, so for every $i, j$ some power has $(B^{k})_{ij} > 0$.
 :::
 
+@fig:cit-m-matrix shows $A$ and $A^{-1}$ for $m = 3$.
+
 ::: figure fig:cit-m-matrix {fig=c3-cit-m-matrix width=0.85}
 The 5-point matrix of the $3 \times 3$ grid, $n = 9$. (a) The sign pattern: 4 on the diagonal (accent) and $-1$ for the 24 entries of neighbours (grey). (b) The inverse as a heat map: every entry is positive, from $3/224 \approx 0.013$ to $3/8$ at the centre.
 :::

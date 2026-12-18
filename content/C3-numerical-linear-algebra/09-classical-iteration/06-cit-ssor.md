@@ -79,13 +79,13 @@ The gap is twice the Jacobi gap $\frac{1}{2} \pi^{2} h^{2}$. For $h = 1/32$, lin
 
 ## The smooth error
 
-The classical methods do not reduce all parts of the error at the same speed. The eigenvalue $\mu_{kl}$ of @eq:cit-jacobi-eig is near 1 when $k$ and $l$ are small, so the smooth eigenvectors decay slowly. Gauss-Seidel damps the oscillating eigenvectors, with large $k$ or $l$, fast.
+The classical methods do not reduce all parts of the error at the same speed. The eigenvalue $\mu_{kl}$ of @eq:cit-jacobi-eig is near 1 when $k$ and $l$ are small, so the smooth eigenvectors decay slowly. Gauss-Seidel damps the oscillating eigenvectors, with large $k$ or $l$, fast. @fig:cit-smoothing shows the effect.
 
 ::: figure fig:cit-smoothing {fig=c3-cit-smoothing width=0.85}
 The error of Gauss-Seidel for the 5-point matrix of the $31 \times 31$ grid, each picture scaled by its largest value. (a) A rough start. (b) The error after 10 sweeps, a few smooth patches. The first 10 sweeps divide the norm of the error by 10.0, and the next 100 sweeps divide it only by 15.8.
 :::
 
-@fig:cit-smoothing shows the effect. After a few sweeps the error is smooth, and a smooth error can be represented on a coarser grid, where it is less smooth and the sweeps work again. This is the idea of multigrid, which C10 Numerical PDE develops. There a few Gauss-Seidel sweeps are the smoother, and the number of steps does not grow with $1/h$.
+After a few sweeps the error is smooth, and a smooth error can be represented on a coarser grid, where it is less smooth and the sweeps work again. This is the idea of multigrid, which C10 Numerical PDE develops. There a few Gauss-Seidel sweeps are the smoother, and the number of steps does not grow with $1/h$.
 
 ::: check chk:cit-ssor
 1. For which $\omega$ is SSOR the same as one Gauss-Seidel sweep forward and one backward?

@@ -32,6 +32,8 @@ The spectral radius of $I - \alpha A$ is $\max(\lvert 1 - \alpha \lambda_{\min} 
 The eigenvalues $1 - \alpha \lambda$ lie between $1 - \alpha \lambda_{\max}$ and $1 - \alpha \lambda_{\min}$. For $\alpha \le 2/(\lambda_{\min} + \lambda_{\max})$ the larger absolute value is $1 - \alpha \lambda_{\min}$, which decreases with $\alpha$. For larger $\alpha$ it is $\alpha \lambda_{\max} - 1$, which increases. This gives the value of $\alpha$, and $1 - \alpha \lambda_{\min} = (\lambda_{\max} - \lambda_{\min}) / (\lambda_{\max} + \lambda_{\min})$.
 :::
 
+@fig:cit-richardson shows three steps $\alpha$ for the $7 \times 7$ grid.
+
 ::: figure fig:cit-richardson {fig=c3-cit-richardson width=0.85}
 The 49 eigenvalues of $I - \alpha A$ for the 5-point matrix of the $7 \times 7$ grid, whose eigenvalues fill $[0.304, 7.696]$. For $\alpha = 0.15$ the radius is 0.954. The best step $\alpha = 0.25$ centres the set at 0 and gives 0.924. For $\alpha = 0.28$ the radius is 1.155, and the iteration diverges.
 :::
@@ -44,6 +46,7 @@ Any method that forms $x_{k+1}$ from $x_0$ and the residuals $r_0, \dots, r_k$ b
 $$ \lVert e_k \rVert_2 \le \max_{a \le \lambda \le b} \lvert p_k(\lambda) \rvert \, \lVert e_0 \rVert_2 . $$
 So we want the polynomial with $p(0) = 1$ that is smallest on $[a, b]$. The map $y(\lambda) = (b + a - 2\lambda)/(b - a)$ sends $[a, b]$ onto $[-1, 1]$ and 0 to $\sigma = (b + a)/(b - a) > 1$. By the minimal property of the Chebyshev polynomial (@thm:bap-chebyshev-minimal, @exr:cit-chebyshev-optimal), the best choice is
 $$ p_k(\lambda) = \frac{T_k(y(\lambda))}{T_k(\sigma)} , \qquad \max_{a \le \lambda \le b} \lvert p_k(\lambda) \rvert = \frac{1}{T_k(\sigma)} . $$ {#eq:cit-chebyshev-p}
+@fig:cit-chebyshev compares this polynomial with five Richardson steps.
 
 ::: figure fig:cit-chebyshev {fig=c3-cit-chebyshev width=0.8}
 Two polynomials of degree 5 with $p(0) = 1$ on the interval $[1, 9]$ (shaded). Five Richardson steps with the best step $1/5$ give $(1 - t/5)^{5}$, which reaches 0.328 in absolute value at $t = 9$. The scaled Chebyshev polynomial $T_5((10 - 2t)/8)/T_5(5/4)$ stays below $1/T_5(5/4) = 1/16.015625 = 0.0624$ on the interval.

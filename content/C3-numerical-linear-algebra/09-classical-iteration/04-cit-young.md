@@ -10,7 +10,7 @@ C1 gave the best SOR parameter for the model problem (@prop:itm-optimal-omega). 
 A square matrix $A$ has **property A** if its indices split into two sets $S_1$ and $S_2$ such that $a_{ij} \ne 0$ with $i \ne j$ implies that $i$ and $j$ lie in different sets.
 :::
 
-So $A$ has property A when the graph of $A$ is bipartite (@def:bipartite). For the grid, colour the point $(i, j)$ red when $i + j$ is even and black when $i + j$ is odd, as on a chessboard. Each neighbour of a red point is black, so the 5-point matrix has property A.
+So $A$ has property A when the graph of $A$ is bipartite (@def:bipartite-graph). For the grid, colour the point $(i, j)$ red when $i + j$ is even and black when $i + j$ is odd, as on a chessboard. Each neighbour of a red point is black, so the 5-point matrix has property A.
 
 ::: definition def:cit-consistently-ordered (Consistent ordering)
 Let $A = D - L - U$ with $D$ invertible. For $\alpha \ne 0$ let
@@ -31,6 +31,8 @@ An entry $a_{ij} \ne 0$ with $i \ne j$ joins $S_1$ and $S_2$, so the two diagona
 $$ S \, G_J \, S^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2^{-1} E & 0 \end{pmatrix} = J(\alpha) , $$
 so $J(\alpha)$ is similar to $G_J$.
 :::
+
+@fig:cit-red-black shows the red-black order of the $7 \times 7$ grid.
 
 ::: figure fig:cit-red-black {fig=c3-cit-red-black width=0.85}
 The red-black order on the $7 \times 7$ grid. (a) The 25 red points, where $i + j$ is even (filled), and the 24 black points (hollow); each edge joins a red point to a black point. (b) The 5-point matrix in the red-black order, with the red points first. The two diagonal blocks, of sizes 25 and 24, are diagonal.

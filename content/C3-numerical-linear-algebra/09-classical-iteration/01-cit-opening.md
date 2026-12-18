@@ -10,12 +10,13 @@ of Jacobi, Gauss-Seidel and SOR (@def:itm-sor). Each converges for every start e
 
 Our test matrix is the 5-point matrix $A$ of the $m \times m$ grid with the points numbered row by row. It has 4 on the diagonal and $-1$ for each pair of neighbours, so it is $h^{2}$ times the discrete Laplacian $A_2$ of @def:itm-discrete-laplacian, with $h = 1/(m + 1)$. Scaling does not change any of the iterations. By @prop:itm-laplacian-eigen, the eigenvalues of $A$ are $4 - 2\cos k\pi h - 2\cos l\pi h$ for $1 \le k, l \le m$. Here $D = 4I$, so $G_J = I - A/4$ has the eigenvalues
 $$ \mu_{kl} = \tfrac{1}{2} (\cos k\pi h + \cos l\pi h) , \qquad \rho(G_J) = \cos \pi h . $$ {#eq:cit-jacobi-eig}
+@fig:cit-jacobi-spectrum shows them for $m = 7$.
 
 ::: figure fig:cit-jacobi-spectrum {fig=c3-cit-jacobi-spectrum width=0.85}
 The 49 eigenvalues $\mu_{kl}$ of $G_J$ for the $7 \times 7$ grid, $h = 1/8$. A column of dots is an eigenvalue of higher multiplicity, and 0 has multiplicity 7. The set is symmetric about 0, and $\rho(G_J) = \cos(\pi/8) = 0.924$.
 :::
 
-@fig:cit-jacobi-spectrum shows that the spectrum is symmetric: $\mu_{m + 1 - k, m + 1 - l} = -\mu_{kl}$. @sec:cit-young shows that this symmetry holds for a whole class of matrices, and that it fixes the eigenvalues of SOR.
+The spectrum is symmetric: $\mu_{m + 1 - k, m + 1 - l} = -\mu_{kl}$. @sec:cit-young shows that this symmetry holds for a whole class of matrices, and that it fixes the eigenvalues of SOR.
 
 ## Four rates
 
