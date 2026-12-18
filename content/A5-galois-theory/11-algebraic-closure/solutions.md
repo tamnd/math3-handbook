@@ -147,5 +147,5 @@ For density, let $x$ be a Liouville number and $r = a/b$ rational with $b \geq 1
 ::: solution exr:aclo-cantor-1874
 A polynomial of height $N$ has $n \leq N$ and $|a_i| \leq N$, so there are finitely many of them. The roots of the polynomials of height at most $N$ form a finite set, and listing these sets for $N = 1, 2, \dots$ lists all real algebraic numbers.
 
-Height 1: $x$, with root 0. Height 2: $x - 1$ and $x + 1$, with roots $\pm 1$; the polynomial $x^2$ is reducible. Height 3: $x \pm 2$ and $2x \pm 1$, with roots $\pm 2$ and $\pm 1/2$, and $x^2 + 1$ with no real root. The polynomials $x^2 - 1$, $x^2 \pm x$ and $x^3$ are reducible. Height 4 has 12 real numbers: $\pm 3$ and $\pm 1/3$ from $x \pm 3$ and $3x \pm 1$, $\pm\sqrt 2$ from $x^2 - 2$, $\pm \sqrt 2/2$ from $2x^2 - 1$, and $(\pm 1 \pm \sqrt 5)/2$ from $x^2 \pm x - 1$.
+Height 1: $x$, with root 0. Height 2: $x - 1$ and $x + 1$, with roots $\pm 1$; the polynomial $x^2$ is reducible. Height 3: $x \pm 2$ and $2x \pm 1$, with roots $\pm 2$ and $\pm 1/2$, and $x^2 + 1$ with no real root. The polynomials $x^2 - 1$, $x^2 \pm x$ and $x^3$ are reducible, and $2x^2$ is not primitive. Height 4 has 12 real numbers: $\pm 3$ and $\pm 1/3$ from $x \pm 3$ and $3x \pm 1$, $\pm\sqrt 2$ from $x^2 - 2$, $\pm \sqrt 2/2$ from $2x^2 - 1$, and $(\pm 1 \pm \sqrt 5)/2$ from $x^2 \pm x - 1$.
 :::

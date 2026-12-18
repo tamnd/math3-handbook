@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="190.7pt" viewBox="0 0 327.7 190.7">
 <!-- figure a5-aclo-liouville from figs/A5/a5-aclo-liouville.py, function liouville; fig:aclo-liouville -->
-<metadata id="m3-figure">{"name": "a5-aclo-liouville", "source": "figs/A5/a5-aclo-liouville.py", "function": "liouville", "labels": ["fig:aclo-liouville"], "sha256": "48fa37ee5c518ce8492dff25fcfab5cb2404e96b5d860f3c9249c6cffd53f91e", "alt": "Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three lines through the origin with slopes 2, 3 and 4 are drawn in grey. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) and (24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24."}</metadata>
+<metadata id="m3-figure">{"name": "a5-aclo-liouville", "source": "figs/A5/a5-aclo-liouville.py", "function": "liouville", "labels": ["fig:aclo-liouville"], "sha256": "03a6a6ac26b201de21b5467595bdea2ffbcf69508b39ad0c031158074a149b22", "alt": "Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three lines through the origin with slopes 2, 3 and 4 are drawn in grey. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) and (24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -226,13 +226,13 @@
 <use xlink:href="#glyph-3-1" x="50.166" y="160.532"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-11" x="98.714" y="152.25"/>
+<use xlink:href="#glyph-3-11" x="73.664" y="139.293"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-9" x="104.666" y="152.25"/>
+<use xlink:href="#glyph-3-9" x="79.616" y="139.293"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-10" x="112.035" y="152.25"/>
+<use xlink:href="#glyph-3-10" x="86.985" y="139.293"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-11" x="239.289" y="20.678"/>

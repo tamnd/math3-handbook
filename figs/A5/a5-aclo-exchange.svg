@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.7pt" height="92.77pt" viewBox="0 0 363.7 92.77">
 <!-- figure a5-aclo-exchange from figs/A5/a5-aclo-exchange.py, function exchange; fig:aclo-exchange -->
-<metadata id="m3-figure">{"name": "a5-aclo-exchange", "source": "figs/A5/a5-aclo-exchange.py", "function": "exchange", "labels": ["fig:aclo-exchange"], "sha256": "c82065dcd0ea818bc9f21265af5af83c81174ec25f4726073a16bff5ec010406", "alt": "Three rounded boxes. The middle box holds the set x, y. An arrow to the right, labelled exchange x for t, leads to a box with t, y, where t is x squared plus y squared, and the note that x is a root of X squared minus (t minus y squared). An arrow to the left, labelled exchange y for x plus 1, leads to a crossed box with x, x plus 1, and the note that x plus 1 is algebraic over Q of x."}</metadata>
+<metadata id="m3-figure">{"name": "a5-aclo-exchange", "source": "figs/A5/a5-aclo-exchange.py", "function": "exchange", "labels": ["fig:aclo-exchange"], "sha256": "ca8c90282ba06528413a40c116dfe3e590e91b490e4e29fb8d6204c9fbdb7b9f", "alt": "Three rounded boxes. The middle box holds the set x, y. An arrow to the right, labelled exchange x for t, leads to a box with t, y, where t is x squared plus y squared, and the note that x is a root of X squared minus (t minus y squared). An arrow to the left, labelled exchange y for x plus 1, leads to a crossed box with x, x plus 1, and the note that x plus 1 is algebraic over Q of x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

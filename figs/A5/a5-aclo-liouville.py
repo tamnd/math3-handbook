@@ -39,6 +39,6 @@ def liouville(c):
         c.label((26, 26 * d), rf"d = {d}", pos="right", size="footnotesize", color=col)
     for n, (x, y) in enumerate(PTS, start=1):
         lab = {2: r"n = 1, 2", 3: r"n = 3", 4: r"n = 4"}.get(n)
-        c.point((x, y), lab, pos={2: "above left", 3: "below right", 4: "above left"}.get(n, "auto"), color="accent",
+        c.point((x, y), lab, pos={2: "above left", 3: "above left", 4: "above left"}.get(n, "auto"), color="accent",
                 size="footnotesize")
     c.view(-4, 31, -12, 138)

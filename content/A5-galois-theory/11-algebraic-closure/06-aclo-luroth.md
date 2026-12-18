@@ -49,7 +49,7 @@ be the minimal polynomial of $t$ over $M$.
 
 **Step 4: a polynomial in two variables.** Let
 $$ G(t, X) = f(X)g(t) - f(t)g(X) = g(t)\big(f(X) - u\,g(X)\big) . $$
-As a polynomial in $X$ over $M$ it has the root $t$, so $P$ divides it in $M[X]$, and $Q$ divides it in $K(t)[X]$. By @lem:pring-divides-primitive over the ring $K[t]$, $G = QR$ with $R \in K[t][X]$. The degree of $G$ in $t$ is at most $m$, and $\deg_t Q \geq m$, so $R$ does not involve $t$: $R \in K[X]$.
+The polynomial $f(X) - u\,g(X) \in M[X]$ has the root $t$, so $P$ divides it in $M[X]$. Hence $Q$ divides $G = g(t)\bigl(f(X) - u\,g(X)\bigr)$ in $K(t)[X]$. By @lem:pring-divides-primitive over the ring $K[t]$, $G = QR$ with $R \in K[t][X]$. The degree of $G$ in $t$ is at most $m$, and $\deg_t Q \geq m$, so $R$ does not involve $t$: $R \in K[X]$.
 
 **Step 5: compare degrees in $X$.** Suppose that $R$ has a root $\alpha$ in an algebraic closure $\overline{K}$. Then $G(t, \alpha) = f(\alpha)g(t) - f(t)g(\alpha) = 0$. If $g(\alpha) \neq 0$, then $u = f(t)/g(t) = f(\alpha)/g(\alpha)$ is a constant, against $u \notin K$. If $g(\alpha) = 0$, then $f(\alpha) = 0$ too, against $\gcd(f, g) = 1$. So $R$ is a nonzero constant, and $G$ and $Q$ have the same degree in $X$. The degree of $G$ in $X$ is $m$, by the computation in the proof of @lem:aclo-rational-degree, and the degree of $Q$ in $X$ is $n$. So $m = n$, and $[K(t) : K(u)] = [K(t) : M]$. Since $K(u) \subseteq M$, the tower law gives $M = K(u)$.
 :::

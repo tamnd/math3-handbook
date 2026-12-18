@@ -18,8 +18,8 @@ for _ in range(20):
     assert x * x - (t - y * y) == 0  # x is a root of X^2 - (t - y^2)
     assert (x + 1) - x - 1 == 0  # x + 1 is a root of X - x - 1
     jac_ty = (2 * x) * 1 - (2 * y) * 0  # rows (dt/dx, dt/dy) = (2x, 2y) and (dy/dx, dy/dy) = (0, 1)
-    jac_x1 = 1 * 1 - 0 * 1  # rows (1, 0) and (1, 0): determinant 0
-    assert jac_ty == 2 * x and 1 * 0 - 0 * 1 == 0 and jac_x1 == 1
+    jac_x1 = 1 * 0 - 0 * 1  # rows (1, 0) and (1, 0): determinant 0
+    assert jac_ty == 2 * x and jac_x1 == 0
 
 ALT = ("Three rounded boxes. The middle box holds the set x, y. An arrow to the right, labelled exchange x for t, "
        "leads to a box with t, y, where t is x squared plus y squared, and the note that x is a root of X squared "

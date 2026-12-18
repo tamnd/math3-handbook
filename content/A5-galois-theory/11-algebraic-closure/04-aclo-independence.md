@@ -18,8 +18,8 @@ So algebraically independent elements behave exactly like variables. For one ele
 1. In $K(x_1, \dots, x_n)$ the variables $x_1, \dots, x_n$ are algebraically independent over $K$, by the definition of the polynomial ring.
 2. In $\mathbb{Q}(x)$ the elements $x$ and $x^2$ are algebraically dependent, since $f = x_1^2 - x_2$ is a nonzero polynomial with $f(x, x^2) = 0$. In the same way $e$ and $e^2$ are dependent over $\mathbb{Q}$.
 3. Let $z = \sqrt{x^2 + y^2}$ in an extension of $\mathbb{Q}(x, y)$. Then $x$, $y$ and $z$ are dependent, since $z^2 - x^2 - y^2 = 0$. But $x$ and $z$ are independent, by the test that follows @lem:aclo-adjoin.
-4. The elements $x + y$ and $xy$ of $\mathbb{Q}(x, y)$ are independent. They are the coefficients of $(T - x)(T - y)$, and @exr:aclo-symmetric-independent shows that a relation between them gives one between $x$ and $y$.
-5. Over $\mathbb{Q}$, any list that contains an algebraic number is dependent: if $\alpha$ is a root of $m$, then $f = m(x_1)$ is a nonzero polynomial that vanishes. So $\sqrt 2$ and $\pi$ are dependent.
+4. The elements $x + y$ and $xy$ of $\mathbb{Q}(x, y)$ are independent. They are the coefficients of $(T - x)(T - y)$, and @exr:aclo-symmetric-independent proves their independence by comparing transcendence degrees.
+5. Over $\mathbb{Q}$, any list that contains an algebraic number is dependent: if $\alpha$ is a root of $m$, then $f = m(x_i)$, with $x_i$ the variable of $\alpha$, is a nonzero polynomial that vanishes. So $\sqrt 2$ and $\pi$ are dependent.
 :::
 
 It is not known whether $e$ and $\pi$ are algebraically independent over $\mathbb{Q}$. It is not even known whether $e + \pi$ is irrational. Nesterenko proved in 1996 that $\pi$ and $e^\pi$ are independent, but such results are rare.
@@ -42,7 +42,7 @@ The lemma gives a test that works one element at a time. The list $x$, $x^2$ fai
 
 ## The exchange lemma
 
-In A1 the exchange lemma (@thm:exchange) swaps a vector of a spanning list for a new vector. Its algebraic form swaps an element of $S$ for a new element $t$.
+In A1, Steinitz's exchange (see the discussion after @thm:exchange) swaps a vector of a spanning list for a new vector. Its algebraic form swaps an element of $S$ for a new element $t$.
 
 ::: proposition prop:aclo-exchange (Exchange lemma)
 Let $S \subseteq L$, let $s \in S$, and let $S' = S \setminus \{s\}$. Suppose that $t \in L$ is algebraic over $K(S)$ and transcendental over $K(S')$. Then $s$ is algebraic over $K(S' \cup \{t\})$.
@@ -67,7 +67,7 @@ The two results say that "algebraic over $K(S)$" behaves like "in the span of $S
 3. If $t \in \operatorname{cl}(S)$, then $t \in \operatorname{cl}(S_0)$ for a finite $S_0 \subseteq S$, since a polynomial has finitely many coefficients.
 4. The exchange property of @prop:aclo-exchange.
 
-The span in a vector space has the same four properties, and the proofs in the next section use only them. So the next section can follow the proof that all bases of a vector space have the same size (@thm:dimension-well-defined) almost word for word.
+The span in a vector space has the same four properties, and the proofs in the next section use only them. So the next section can follow the proof that all bases of a vector space have the same size (@thm:dimension-well-defined) with the same strategy.
 
 ::: check chk:aclo-independence
 1. Show that $x^2$ and $y^3$ are algebraically independent in $\mathbb{Q}(x, y)$, and that $x^2$, $y^3$ and $xy$ are not.

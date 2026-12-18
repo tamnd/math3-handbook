@@ -22,7 +22,7 @@ Clearing denominators, every algebraic number is a root of a nonzero polynomial 
 The set $\mathbb{R}$ is uncountable (@ex:card-reals-uncountable), and it is the union of $\mathbb{R} \cap \overline{\mathbb{Q}}$ and the real transcendental numbers. If both were countable, then $\mathbb{R}$ would be countable. So the real transcendental numbers form an uncountable set.
 :::
 
-The proof is a proof of existence. It does not name a single transcendental number. It can be made into a construction. List the real algebraic numbers by height, and then build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The list is effective, by the following algorithm.
+The proof is a proof of existence. It does not name a single transcendental number. It can be made into a construction. The height of an integer polynomial is the largest absolute value of a coefficient. List the real algebraic numbers by the heights of their polynomials, and then build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The list is effective, by the following algorithm.
 
 ::: algorithm alg:aclo-enumerate (List the real algebraic numbers)
 1. for $h = 1, 2, 3, \dots$:
@@ -74,7 +74,7 @@ func RealRoots(f Poly) []float64 {
 
 // AlgebraicPoints returns the distinct real roots of the polynomials of
 // degree at most d and height at most h, in increasing order. These are the
-// real algebraic numbers of degree at most d and height at most h.
+// real roots of the integer polynomials of degree at most d and height at most h.
 func AlgebraicPoints(d, h int) []float64 {
     var all []float64
     for _, f := range Polys(d, h) {
@@ -94,7 +94,7 @@ The first eight algebraic numbers between 0 and 1 in the order of @alg:aclo-enum
 
 ## Liouville's theorem
 
-An irrational number $\alpha$ can be approximated by fractions $p/q$ as closely as we like. The question is how close a fraction with denominator $q$ can come. For $\sqrt 2$ the answer is "not closer than about $0.35/q^2$". The reason is algebraic: $p^2 - 2q^2$ is a nonzero integer, so it is at least 1 in absolute value.
+An irrational number $\alpha$ can be approximated by fractions $p/q$ as closely as we like. The question is how close a fraction with denominator $q$ can come. For $\sqrt 2$ the answer is "not closer than about $0.34/q^2$, and provably not closer than $0.26/q^2$". The reason is algebraic: $p^2 - 2q^2$ is a nonzero integer, so it is at least 1 in absolute value.
 
 ::: example ex:aclo-sqrt2 (How well fractions approach the square root of 2)
 Let $p/q$ be a fraction with $|\sqrt 2 - p/q| < 1$. Then
@@ -147,7 +147,7 @@ $$ 0 < L - \frac{p_n}{q_n} < 2 \cdot 10^{-(n+1)!} = \frac{2}{q_n^{\,n+1}} . $$
 Given $m$, take $n \geq m$. Since $q_n \geq 10$, we get $2/q_n^{n+1} < 1/q_n^n \leq 1/q_n^m$. So $L$ is a Liouville number, and it is transcendental by @cor:aclo-liouville-transcendental.
 :::
 
-The size of the error is easy to read off. The number $q_n^d\,|L - p_n/q_n|$ is about $10^{d \cdot n! - (n+1)!}$. For $n = 3$ the exponents are $-12$, $-6$ and $0$ for $d = 2, 3, 4$. So $q_3^3|L - p_3/q_3| \approx 10^{-6}$, far below any constant $c$ that a cubic irrational could allow. For each $d$ the exponent tends to $-\infty$ as $n$ grows, which is why no degree $d$ is possible (@fig:aclo-liouville).
+The size of the error is easy to read off. The number $q_n^d\,|L - p_n/q_n|$ is about $10^{d \cdot n! - (n+1)!}$. For $n = 3$ the exponents are $-12$, $-6$ and $0$ for $d = 2, 3, 4$. So $q_3^3|L - p_3/q_3| \approx 10^{-6}$, and as $n$ grows, $q_n^3|L - p_n/q_n|$ tends to 0. So it falls below the constant $c$ of any cubic irrational. For each $d$ the exponent tends to $-\infty$ as $n$ grows, which is why no degree $d$ is possible (@fig:aclo-liouville).
 
 ::: algorithm alg:aclo-liouville (Partial sums of Liouville's number and their errors)
 1. $q \gets 10^{n!}$, and $p \gets \sum_{k=1}^{n} 10^{n! - k!}$, so that $p/q = \sum_{k=1}^{n} 10^{-k!}$
@@ -178,7 +178,7 @@ func LogScaledError(n, d int) float64 {
 ```
 
 ::: figure fig:aclo-liouville {fig=a5-aclo-liouville width=0.9}
-The partial sums $p_n/q_n$ of Liouville's number for $n = 1, \dots, 4$. The horizontal axis is $\log_{10} q_n = n!$, and the vertical axis is $-\log_{10}|L - p_n/q_n|$, which is about $(n+1)!$. The lines of slope $d = 2, 3, 4$ are the limits that Liouville's theorem allows for an algebraic number of degree $d$. The height $(n+1)! - d \cdot n!$ of a point above the line of slope $d$ tends to infinity, and the point for $n = 4$ lies above all three lines.
+The partial sums $p_n/q_n$ of Liouville's number for $n = 1, \dots, 4$. The horizontal axis is $\log_{10} q_n = n!$, and the vertical axis is $-\log_{10}|L - p_n/q_n|$, which is about $(n+1)!$. The lines of slope $d = 2, 3, 4$, shifted down by $\log_{10}$ of the constant $c$, are the limits that Liouville's theorem allows for an algebraic number of degree $d$. The height $(n+1)! - d \cdot n!$ of a point above the line of slope $d$ tends to infinity, and the point for $n = 4$ lies above all three lines.
 :::
 
 ::: pitfall pit:aclo-not-liouville (Most transcendental numbers are not Liouville numbers)
@@ -196,7 +196,7 @@ The numbers $e$ and $\pi$ are transcendental. More generally, if $\alpha \neq 0$
 The second sentence gives the first: take $\alpha = 1$. For $\pi$, take $\alpha = i\pi$: then $e^{i\pi} = -1$ is algebraic, so $i\pi$ is not algebraic, and neither is $\pi$, since $i$ is algebraic. The same statement shows that $\ln 2$ is transcendental, since $e^{\ln 2} = 2$, and that $\sin 1$ is, by @exr:aclo-sin-one.
 
 ::: check chk:aclo-countable
-1. Which numbers does stage 2 of @alg:aclo-enumerate output between 0 and 1? List the polynomials of degree at most 2 with coefficients in $\{-2, \dots, 2\}$ that give them.
+1. Which numbers does stage 2 of @alg:aclo-enumerate output between 0 and 1? For each, give a polynomial of degree at most 2 with coefficients in $\{-2, \dots, 2\}$ that has it as a root.
 2. Find the constant $c$ of the proof of @thm:aclo-liouville for $\alpha = 1/2$, and check the inequality for $p/q = 1/3$.
 3. Write the first 30 digits of $L$, and compute the exponent $d \cdot n! - (n+1)!$ for $n = 4$ and $d = 4, 5$.
 :::

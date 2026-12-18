@@ -96,5 +96,5 @@ Liouville built transcendental numbers from fast converging series. Show that fo
 :::
 
 ::: exercise exr:aclo-cantor-1874 {level=4 source=cantor1874}
-Cantor gave the irreducible polynomial $a_nx^n + \dots + a_0$ with integer coefficients, $\gcd(a_0, \dots, a_n) = 1$ and $a_n > 0$ the height $N = n - 1 + |a_0| + \dots + |a_n|$. Show that only finitely many polynomials have a given height, so that the real algebraic numbers can be listed by height. List the real algebraic numbers of heights 1, 2 and 3, and count those of height 4.
+Cantor gave the irreducible polynomial $a_nx^n + \dots + a_0$ with integer coefficients, $\gcd(a_0, \dots, a_n) = 1$ and $a_n > 0$ the height $N = n - 1 + |a_0| + \dots + |a_n|$. This differs from the height of @alg:aclo-enumerate, which is the largest $|a_i|$. Show that only finitely many polynomials have a given height, so that the real algebraic numbers can be listed by height. List the real algebraic numbers of heights 1, 2 and 3, and count those of height 4.
 :::

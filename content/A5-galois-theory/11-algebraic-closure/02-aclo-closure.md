@@ -2,7 +2,7 @@
 title: Existence and uniqueness of an algebraic closure
 ---
 
-The field $\overline{\mathbb{Q}}$ was found inside $\mathbb{C}$. A field such as $\mathbb{F}_p$ or $\mathbb{Q}(t)$ lies in no known algebraically closed field, so we have to build one. This section builds it from a polynomial ring in one variable for each polynomial, and then shows that the result is unique up to isomorphism.
+The field $\overline{\mathbb{Q}}$ was found inside $\mathbb{C}$. A field such as $\mathbb{F}_p$ or $\mathbb{F}_p(t)$ lies in no known algebraically closed field, so we have to build one. This section builds it from a polynomial ring in one variable for each polynomial, and then shows that the result is unique up to isomorphism.
 
 ## Algebraic closures
 
@@ -14,7 +14,7 @@ The two conditions pull in opposite directions. Algebraic over $K$ keeps $L$ sma
 
 ## Artin's construction
 
-A splitting field gives a root of one polynomial (@cor:rquo-root-exists). To get a root of every polynomial at once, Artin took one variable for each polynomial.
+A root field gives a root of one polynomial (@cor:rquo-root-exists). To get a root of every polynomial at once, Artin took one variable for each polynomial.
 
 ::: theorem thm:aclo-existence (Every field has an algebraic closure)
 Let $K$ be a field. Then $K$ has an algebraic closure.
@@ -62,7 +62,7 @@ In particular, if $L$ and $L'$ are two algebraic closures of $K$, there is an is
 ::: proof
 1. Let $P$ be the set of pairs $(M, \rho)$ with $K \subseteq M \subseteq L$ an intermediate field and $\rho \colon M \to C$ a homomorphism that extends $\sigma$. Order $P$ by $(M, \rho) \leq (M', \rho')$ when $M \subseteq M'$ and $\rho'$ extends $\rho$. The set $P$ is not empty, since it contains $(K, \sigma)$. A chain $(M_i, \rho_i)$ has an upper bound: the union $M$ of the $M_i$ is a field, and $\rho(a) = \rho_i(a)$ for $a \in M_i$ is a well defined homomorphism on it. By Zorn's lemma (@thm:fld-zorn), $P$ has a maximal element $(M, \rho)$.
 
-Suppose that $M \neq L$, and let $\alpha \in L \setminus M$. It is algebraic over $M$, with minimal polynomial $m$. The polynomial $m^\rho$ has a root $\beta$ in $C$, since $C$ is algebraically closed. By @thm:splf-extension, $\rho$ extends to a homomorphism $M(\alpha) \to C$ with $\alpha \mapsto \beta$. This contradicts the maximality of $(M, \rho)$. So $M = L$, and $\tau = \rho$.
+Suppose that $M \neq L$, and let $\alpha \in L \setminus M$. It is algebraic over $M$, with minimal polynomial $m$. The polynomial $m^\rho$, obtained by applying $\rho$ to the coefficients of $m$ as in Chapter 2, has a root $\beta$ in $C$, since $C$ is algebraically closed. By @thm:splf-extension, $\rho$ extends to a homomorphism $M(\alpha) \to C$ with $\alpha \mapsto \beta$. This contradicts the maximality of $(M, \rho)$. So $M = L$, and $\tau = \rho$.
 
 2. The image $\tau(L)$ is a field isomorphic to $L$, so it is algebraically closed. Let $c \in C$. It is algebraic over $\sigma(K) \subseteq \tau(L)$, so its minimal polynomial over $\tau(L)$ has degree 1 by @thm:aclo-closed-equiv. So $c \in \tau(L)$, and $\tau$ is onto. A field homomorphism is injective, so $\tau$ is an isomorphism.
 
@@ -99,7 +99,7 @@ Left: the chain $\mathbb{F}_p \subset \mathbb{F}_{p^2} \subset \mathbb{F}_{p^6} 
 
 The proposition also counts elements. An element of $\Omega$ has degree exactly 6 over $\mathbb{F}_2$ when it lies in $\mathbb{F}_{64}$ but in none of the proper subfields $\mathbb{F}_8$, $\mathbb{F}_4$ and $\mathbb{F}_2$. Since $\mathbb{F}_8 \cap \mathbb{F}_4 = \mathbb{F}_2$, there are $64 - 8 - 4 + 2 = 54$ such elements. Each irreducible sextic over $\mathbb{F}_2$ has 6 of them as roots, so there are $54/6 = 9$ irreducible sextics.
 
-The field $\Omega$ is infinite, as every algebraically closed field is. It is countable, as a countable union of finite sets (@prop:card-countable-union). Its elements are all roots of unity, since each nonzero $a \in \mathbb{F}_{p^m}$ has $a^{p^m - 1} = 1$.
+The field $\Omega$ is infinite, as every algebraically closed field is. It is countable, as a countable union of finite sets (@prop:card-countable-union). Its nonzero elements are all roots of unity, since each nonzero $a \in \mathbb{F}_{p^m}$ has $a^{p^m - 1} = 1$.
 
 ## Toward infinite Galois theory
 

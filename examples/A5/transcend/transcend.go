@@ -79,7 +79,7 @@ func RealRoots(f Poly) []float64 {
 
 // AlgebraicPoints returns the distinct real roots of the polynomials of
 // degree at most d and height at most h, in increasing order. These are the
-// real algebraic numbers of degree at most d and height at most h.
+// real roots of the integer polynomials of degree at most d and height at most h.
 func AlgebraicPoints(d, h int) []float64 {
 	var all []float64
 	for _, f := range Polys(d, h) {
