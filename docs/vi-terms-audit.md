@@ -604,6 +604,27 @@ P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất 
 | entropy of a source | entropy của một nguồn |
 | spread, standard deviation | độ phân tán, độ lệch chuẩn |
 
+P3 Chapter 5 chose these words. The registry gives tập liên tục, định lý portmanteau, định lý ánh xạ liên tục, định lý chọn Helly, chặt (tính chặt, họ chặt), định lý Prokhorov, định lý biểu diễn Skorokhod, bổ đề Slutsky and mêtric Lévy-Prokhorov (forms khoảng cách Lévy, khoảng cách Lévy-Prokhorov).
+
+| English | Vietnamese |
+|---|---|
+| weak convergence, convergence in distribution | hội tụ yếu, hội tụ theo phân phối |
+| histogram | biểu đồ tần suất |
+| strict (inequality) | ngặt (not chặt, which means tight here) |
+| defective distribution function, defective limit | hàm phân phối khuyết, giới hạn khuyết |
+| right continuous, left continuous | liên tục bên phải, liên tục bên trái |
+| open ball, closed ball | hình cầu mở, hình cầu đóng |
+| point mass, atom, jump | khối lượng điểm, nguyên tử, bước nhảy |
+| closed set form, open set form (of the portmanteau theorem) | dạng tập đóng, dạng tập mở |
+| Kolmogorov distance, uniform distance | khoảng cách Kolmogorov, khoảng cách đều |
+| quantile coupling, mean gap | phép ghép cặp phân vị, khoảng cách trung bình |
+| lattice law | phân phối lưới |
+| equicontinuity, totally bounded | tính đồng liên tục, hoàn toàn bị chặn |
+| second countable, Urysohn's metrization theorem | đếm được thứ hai, định lý mêtric hóa Urysohn |
+| path (of a process), Donsker's theorem | quỹ đạo, định lý Donsker |
+| t statistic, level (of a test) | thống kê t, mức ý nghĩa |
+| bisection | phương pháp chia đôi |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

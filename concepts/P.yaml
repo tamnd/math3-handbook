@@ -2338,9 +2338,10 @@
 - id: levy-prokhorov-metric
   term:
     en: Lévy-Prokhorov metric
-    vi: metric Lévy-Prokhorov
+    vi: mêtric Lévy-Prokhorov
   forms:
     en: [Lévy distance]
+    vi: [khoảng cách Lévy, khoảng cách Lévy-Prokhorov]
   home: P3/05-weak-convergence/07-wconv-slutsky
   prerequisites: [convergence-in-distribution, metric-space]
   mathlib: MeasureTheory.LevyProkhorov
