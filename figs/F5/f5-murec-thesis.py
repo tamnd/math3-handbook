@@ -13,12 +13,12 @@ from f5kit import box
 from mhb.figlib import FULL, figure
 
 MODELS = [  # (name, year, who proved it gives the class, solid?, centre)
-    (r"general recursive", "1934", "Kleene 1936", True, (0.95, 0.95)),
-    (r"$\lambda$-definable", "1936", "Kleene 1936", True, (0.95, 0.0)),
-    (r"Post's processes", "1936", "close to Turing's", False, (0.95, -0.95)),
-    (r"Turing machines", "1936", "Turing 1937", True, (5.45, 0.95)),
-    (r"register programs", "1961, 1963", "Chapter 2", True, (5.45, 0.0)),
-    (r"partial recursive", "1936", r"Section 4.5", True, (5.45, -0.95)),
+    (r"general recursive", "1934", "Kleene 1936", True, (0.6, 0.95)),
+    (r"$\lambda$-definable", "1936", "Kleene 1936", True, (0.6, 0.0)),
+    (r"Post's processes", "1936", "close to Turing's", False, (0.6, -0.95)),
+    (r"Turing machines", "1936", "Turing 1937", True, (5.8, 0.95)),
+    (r"register programs", "1961, 1963", "Chapter 2", True, (5.8, 0.0)),
+    (r"partial recursive", "1936", r"Section 4.5", True, (5.8, -0.95)),
 ]
 assert len({m[0] for m in MODELS}) == 6
 assert sum(1 for m in MODELS if not m[3]) == 1          # only Post's line is not a theorem
@@ -34,13 +34,13 @@ ALT = ("A box in the middle, the computable partial functions, with six model bo
 
 @figure("f5-murec-thesis", size=(FULL, 2.6), alt=ALT)
 def thesis(c):
-    c.view(-0.25, 6.65, -1.35, 1.9)
+    c.view(-0.3, 6.7, -1.35, 1.9)
     mid = (3.2, 0.0)
     box(c, 2.1, -0.3, 4.3, 0.3, "computable partial functions", accent=True, size="footnotesize")
-    box(c, 2.45, 1.25, 3.95, 1.75, "algorithm (informal)", size="footnotesize")
+    box(c, 2.1, 1.25, 4.3, 1.75, "algorithm (informal)", size="footnotesize")
     c.arrow((3.2, 0.31), (3.2, 1.24), dash="dashed", width=0.6, color="accent")
     c.text((3.25, 0.78), "the thesis", pos="right", size="scriptsize", color="accent")
-    w, h = 1.25, 0.24
+    w, h = 1.55, 0.24
     for name, year, who, solid, (x, y) in MODELS:
         box(c, x - w / 2, y - h, x + w / 2, y + h, name, size="scriptsize")
         c.text((x, y - h), year, pos="below", size="tiny", color="muted")
@@ -49,4 +49,4 @@ def thesis(c):
         q = (2.1, mid[1] + 0.12 * y) if left else (4.3, mid[1] + 0.12 * y)
         c.path([p, q], width=0.5, color="ink" if solid else "muted", dash="solid" if solid else "dashed")
         m = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
-        c.text(m, who, pos="above", size="tiny", color="ink" if solid else "muted")
+        c.text(m, who, pos="center", size="tiny", color="ink" if solid else "muted", halo=True)

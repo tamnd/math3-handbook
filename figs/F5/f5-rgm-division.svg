@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.94pt" height="169.27pt" viewBox="0 0 337.94 169.27">
 <!-- figure f5-rgm-division from figs/F5/f5-rgm-division.py, function division; fig:rgm-division -->
-<metadata id="m3-figure">{"name": "f5-rgm-division", "source": "figs/F5/f5-rgm-division.py", "function": "division", "labels": ["fig:rgm-division"], "sha256": "f7de8a7dc1ce1580c820d81de748afb035868fa6e8a725bca574e9dc4ced05da", "alt": "A plot of four registers against the step t from 0 to 124. R1 falls in steps from 17 to 0. R2 falls from 5 to 0 and climbs back three times, and R3 does the opposite. R0 climbs from 0 to 3, one unit each time R2 runs out. At the end R0 is 3 and R3 is 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-division", "source": "figs/F5/f5-rgm-division.py", "function": "division", "labels": ["fig:rgm-division"], "sha256": "1d37b78a80514504a051f4c09edebe3856765eef6d526a6173d7e69655a81b1d", "alt": "A plot of four registers against the step t from 0 to 124. R1 falls in steps from 17 to 0. R2 falls from 5 to 0 and climbs back three times, and R3 does the opposite. R0 climbs from 0 to 3, one unit each time R2 runs out. At the end R0 is 3 and R3 is 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,6 +140,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.996, -0.996, 0, 25.796, 9.485)"/>
 </g>
+<path fill="#ffffff" stroke-width="0.1" stroke="#ffffff" stroke-miterlimit="10" d="M 343.68 -53.78 L 344.39 -53.69 L 345.09 -53.41 L 345.66 -52.95 L 346.11 -52.36 L 346.4 -51.68 L 346.48 -50.94 L 346.48 -10.18 L 346.4 -9.44 L 346.11 -8.76 L 345.66 -8.19 L 345.09 -7.74 L 344.39 -7.46 L 343.68 -7.34 L 185.16 -7.34 L 184.42 -7.46 L 183.74 -7.74 L 183.15 -8.19 L 182.72 -8.76 L 182.44 -9.44 L 182.33 -10.18 L 182.33 -50.94 L 182.44 -51.68 L 182.72 -52.36 L 183.15 -52.95 L 183.74 -53.41 L 184.42 -53.69 L 185.16 -53.78 Z M 343.68 -53.78 " transform="matrix(0.996, 0, 0, -0.996, -17.67, 2.545)"/>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 43.65 -144.34 L 93.46 -144.34 L 93.46 -137.26 L 179.49 -137.26 L 179.49 -130.2 L 265.55 -130.2 L 265.55 -123.11 L 324.43 -123.11 " transform="matrix(0.996, 0, 0, -0.996, -17.67, 2.545)"/>
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 188 -14.14 L 202.14 -14.14 " transform="matrix(0.996, 0, 0, -0.996, -17.67, 2.545)"/>
 <path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 43.65 -24.07 L 48.16 -24.07 L 48.16 -31.12 L 57.23 -31.12 L 57.23 -38.21 L 66.28 -38.21 L 66.28 -45.27 L 75.35 -45.27 L 75.35 -52.36 L 84.39 -52.36 L 84.39 -59.44 L 134.22 -59.44 L 134.22 -66.5 L 143.27 -66.5 L 143.27 -73.59 L 152.34 -73.59 L 152.34 -80.64 L 161.38 -80.64 L 161.38 -87.73 L 170.45 -87.73 L 170.45 -94.82 L 220.26 -94.82 L 220.26 -101.88 L 229.33 -101.88 L 229.33 -108.97 L 238.37 -108.97 L 238.37 -116.05 L 247.44 -116.05 L 247.44 -123.11 L 256.48 -123.11 L 256.48 -130.2 L 306.32 -130.2 L 306.32 -137.26 L 315.36 -137.26 L 315.36 -144.34 L 324.43 -144.34 " transform="matrix(0.996, 0, 0, -0.996, -17.67, 2.545)"/>

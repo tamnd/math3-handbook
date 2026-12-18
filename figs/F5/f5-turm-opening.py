@@ -9,6 +9,7 @@ and checks the 10 steps and the output 1100 that the text states.
 from f5kit import SUCC, spacetime, tm_output, tm_run, tm_span
 
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import text_size
 
 RUN = tm_run(SUCC, "right", "1011")
 assert len(RUN) - 1 == 10 and tm_output(RUN[-1]) == ("1100", True)
@@ -25,8 +26,9 @@ ALT = ("A grid of 11 rows and 6 columns. Row 0 shows the tape _1011_ with the he
 def opening(c):
     c.text((0.0, 0.2), "the tape after t steps, time going down", pos="right", color="accent", size="small")
     spacetime(c, RUN, 0.3, 0.0, 0.32, 0.2, LO, HI)
-    c.text((3.0, -0.4), "walk right to the end", pos="right", size="small")
-    c.text((3.0, -1.2), "add 1 from the right, with a carry", pos="right", size="small")
-    c.text((3.0, -1.8), "walk back to the first symbol", pos="right", size="small")
+    for y, words in ((-0.4, "walk right to the end"), (-1.2, "add 1 from the right, with a carry"),
+                     (-1.8, "walk back to the first symbol")):
+        w, h = text_size(words, "small")   # a fifth more room, for the longer translations
+        c.text((3.0, y), words, pos="right", size="small", box=(1.2 * w, h))
     for y0, y1 in ((-0.0, -0.98), (-1.0, -1.58), (-1.6, -2.18)):
         c.path([(2.85, y0 - 0.02), (2.9, y0 - 0.02), (2.9, y1), (2.85, y1)], color="muted", width=0.4)
