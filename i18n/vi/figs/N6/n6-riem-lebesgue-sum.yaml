@@ -1,0 +1,3 @@
+# The labels of figs/N6/n6-riem-lebesgue-sum.py in Vietnamese.
+'(a)~bars $y_{k-1} |E_k|$': '(a)~các cột $y_{k-1} |E_k|$'
+'(b)~slabs $(y_j - y_{j-1}) |\{f \ge y_j\}|$': '(b)~các lớp $(y_j - y_{j-1}) |\{f \ge y_j\}|$'

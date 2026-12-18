@@ -1,0 +1,9 @@
+title: "Vì sao tích phân Riemann chưa đủ"
+budget: 28
+concepts: [lebesgue-sum, translation-invariant-measure, countable-additivity, vitali-set-of-reals, paradoxical-decomposition]
+figures: [n6-riem-opening, n6-riem-rational-spikes, n6-riem-volterra, n6-riem-lebesgue-sum, n6-riem-slices, n6-riem-vitali-circle, n6-riem-vitali-tiles, n6-riem-free-group, n6-riem-milestone]
+sources: [riemann1867, smith1875, volterra1881, lebesgue1902, lebesgue1904, vitali1905, banach1923, banachtarski1924, hausdorff1914, hawkins1970, tao2011, tomkowiczwagon2016, mathlib2026]
+source: content/N6-measure/01-riemann-not-enough/chapter.yaml
+source_hash: "54d8d856"
+translator: agent
+reviewed_by: ""
