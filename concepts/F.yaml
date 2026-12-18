@@ -3574,6 +3574,59 @@
   home: F6/02-functors/07-fnt-cat
   prerequisites: [functor, small-category]
   mathlib: CategoryTheory.Cat
+# F6 Chapter 3: equivalences of categories
+- id: isomorphism-of-categories
+  term:
+    en: isomorphism of categories
+    vi: đẳng cấu phạm trù
+  forms:
+    en: [isomorphisms of categories, isomorphic categories]
+  home: F6/03-equivalences/02-eqv-isomorphism
+  prerequisites: [functor, category-of-categories]
+- id: equivalence-of-categories
+  term:
+    en: equivalence of categories
+    vi: tương đương phạm trù
+  forms:
+    en: [equivalences of categories, equivalent categories]
+  home: F6/03-equivalences/03-eqv-equivalence
+  prerequisites: [functor, natural-isomorphism]
+  mathlib: CategoryTheory.Equivalence
+- id: essentially-surjective-functor
+  term:
+    en: essentially surjective
+    vi: toàn ánh cốt yếu
+  forms:
+    en: [essentially surjective functor, essentially surjective functors]
+  home: F6/03-equivalences/04-eqv-criterion
+  prerequisites: [functor, category-isomorphism]
+  mathlib: CategoryTheory.Functor.EssSurj
+- id: skeletal-category
+  term:
+    en: skeletal category
+    vi: phạm trù khung
+  forms:
+    en: [skeletal categories, skeletal]
+  home: F6/03-equivalences/05-eqv-skeleton
+  prerequisites: [category-isomorphism]
+  mathlib: CategoryTheory.Skeletal
+- id: skeleton-of-category
+  term:
+    en: skeleton
+    vi: khung
+  forms:
+    en: [skeletons]
+  home: F6/03-equivalences/05-eqv-skeleton
+  prerequisites: [skeletal-category, full-subcategory, equivalence-of-categories]
+  mathlib: CategoryTheory.Skeleton
+- id: dual-equivalence
+  term:
+    en: dual equivalence
+    vi: tương đương đối ngẫu
+  forms:
+    en: [dual equivalences, dually equivalent]
+  home: F6/03-equivalences/06-eqv-duality
+  prerequisites: [equivalence-of-categories, opposite-category, contravariant-functor]
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

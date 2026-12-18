@@ -4201,6 +4201,19 @@ symbols:
     meaning: the horizontal composite of two natural transformations
     concept: horizontal-composition
     volume: F6
+  # F6 Category Theory, Chapter 3
+  - latex: '. \simeq .'
+    meaning: two categories C and D are equivalent, as C ≃ D
+    concept: equivalence-of-categories
+    volume: F6
+  - latex: '\mathsf{FinVect}_{.}'
+    meaning: the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K
+    concept: equivalence-of-categories
+    volume: F6
+  - latex: '\mathsf{FinBool}'
+    meaning: the category of finite Boolean algebras and their homomorphisms
+    concept: dual-equivalence
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
