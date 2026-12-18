@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:fub-tonelli
-1. $\int_0^1 (x + y)^2 \, dx = \frac{(1 + y)^3 - y^3}{3} = \frac13 + y + y^2$, and its integral over $y$ is $\frac13 + \frac12 + \frac13 = \frac76$. The function is symmetric in $x$ and $y$, so the other order gives the same steps and $\frac76$.
+1. $\int_0^1 (x + y)^2 \, dx = \frac{(1 + y)^3 - y^3}{3} = \frac13 + y + y^2$, and its integral over $y$ is $\frac13 + \frac12 + \frac13 = \frac76$. By symmetry the other order also gives $\frac76$.
 2. The integrand is positive and continuous, so Tonelli's theorem applies. The inner integral is $\int_0^1 (x + y)^{-3/2} \, dx = 2 y^{-1/2} - 2 (1 + y)^{-1/2}$, and its integral over $y$ is $\big[ 4 \sqrt y - 4 \sqrt{1 + y} \big]_0^1 = 8 - 4 \sqrt 2 \approx 2.34$.
 3. The proof uses simple functions $\varphi_n \ge 0$ that increase to $f$, and the monotone convergence theorem. Both need $f \ge 0$. For a function with both signs, the integrals can also be $\infty - \infty$.
 :::
