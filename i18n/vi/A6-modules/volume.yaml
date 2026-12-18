@@ -11,7 +11,7 @@ chapters:
   - 02-exact-sequences
   - 03-projective-modules
   - 04-pid-modules-at-work
-  - 05-tensor-products
+  - 05-tensor-modules
   - 06-hom-adjunction
   - 07-injective-flat
   - 08-tensor-algebras

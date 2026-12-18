@@ -97,14 +97,6 @@ $$ \rho(1) = I_2, \quad \rho(i) = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},
 3. Show that $h$ is an isomorphism, so that $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H} \cong M_2(\mathbb{C})$.
 :::
 
-::: exercise exr:tnsm-associative {level=3}
-Let $R$ be a commutative ring and $M$, $N$, $P$ be $R$-modules.
-
-1. Show that there is exactly one $R$-linear map $\alpha : (M \otimes N) \otimes P \to M \otimes (N \otimes P)$ with $\alpha((m \otimes n) \otimes p) = m \otimes (n \otimes p)$. Fix $p$ first.
-2. Show that $\alpha$ is an isomorphism.
-3. Show that $M \otimes N \cong N \otimes M$ by $m \otimes n \mapsto n \otimes m$.
-:::
-
 ::: exercise exr:tnsm-hom {level=3}
 Let $R$ be a commutative ring and $M$, $N$, $P$ be $R$-modules.
 
@@ -117,14 +109,13 @@ Let $f \in \mathbb{Q}[x]$ be monic and irreducible of degree $n$, with $r$ real 
 
 1. Show that $K \otimes_{\mathbb{Q}} \mathbb{R} \cong \mathbb{R}^r \times \mathbb{C}^c$ as rings.
 2. Find $r$ and $c$ for $x^3 - 2$, $x^4 - 2$ and $x^4 + 1$.
-3. Show that $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R}$ is not a field: find two nonzero elements whose product is $0$.
 :::
 
 ::: exercise exr:tnsm-whitney1938 {level=4 source=whitney1938}
 Whitney defined the tensor product of two abelian groups by generators and relations, as in @def:tnsm-tensor-product. An abelian group is torsion-free when its only element of finite order is $0$.
 
 1. Let $A$ and $B$ be finitely generated abelian groups with ranks $r$ and $s$ and torsion parts $A_t$ and $B_t$. Show that $A \otimes B \cong \mathbb{Z}^{rs} \oplus B_t^r \oplus A_t^s \oplus (A_t \otimes B_t)$.
-2. Let $x \in A \otimes B$ for any abelian groups $A$ and $B$. Show that there are finitely generated subgroups $A' \subseteq A$ and $B' \subseteq B$ and an element $x' \in A' \otimes B'$ that goes to $x$. Show also that if $x' \in A' \otimes B'$ goes to $0$ in $A \otimes B$, then $x'$ goes to $0$ in $A'' \otimes B''$ for some finitely generated subgroups $A' \subseteq A'' \subseteq A$ and $B' \subseteq B'' \subseteq B$.
+2. Let $A$ and $B$ be any abelian groups and $x \in A \otimes B$. Show that $x$ is the image of some $x' \in A' \otimes B'$, with $A' \subseteq A$ and $B' \subseteq B$ finitely generated. Show also that if $x'$ goes to $0$ in $A \otimes B$, then it goes to $0$ in $A'' \otimes B''$ for some finitely generated $A'' \supseteq A'$ and $B'' \supseteq B'$ in $A$ and $B$.
 3. Use part 2 to show that $A \otimes B$ is torsion-free when $A$ and $B$ are torsion-free.
 :::
 

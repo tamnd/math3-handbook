@@ -4272,13 +4272,13 @@
     vi: ánh xạ cân bằng
   forms:
     en: [balanced maps]
-  home: A6/05-tensor-products/01-tnsm-balanced
+  home: A6/05-tensor-modules/01-tnsm-balanced
   prerequisites: [right-module, left-module]
 - id: tensor-product-modules
   term:
     en: tensor product of modules
     vi: tích tensor của các môđun
-  home: A6/05-tensor-products/02-tnsm-construction
+  home: A6/05-tensor-modules/02-tnsm-construction
   prerequisites: [balanced-map, free-abelian-group, tensor-product]
   mathlib: TensorProduct
 - id: extension-of-scalars
@@ -4288,7 +4288,7 @@
   forms:
     en: [base change]
     vi: [đổi cơ sở]
-  home: A6/05-tensor-products/05-tnsm-scalars
+  home: A6/05-tensor-modules/05-tnsm-scalars
   prerequisites: [tensor-product-modules]
   mathlib: LinearMap.baseChange
 - id: algebra-over-ring
@@ -4298,13 +4298,13 @@
   forms:
     en: [$R$-algebra, algebras over a ring]
     vi: [$R$-đại số]
-  home: A6/05-tensor-products/06-tnsm-algebras
+  home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [ring, left-module]
   mathlib: Algebra
 - id: tensor-product-algebras
   term:
     en: tensor product of algebras
     vi: tích tensor của các đại số
-  home: A6/05-tensor-products/06-tnsm-algebras
+  home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [algebra-over-ring, tensor-product-modules]
   mathlib: Algebra.TensorProduct

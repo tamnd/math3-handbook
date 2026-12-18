@@ -39,7 +39,7 @@ title: Solutions
 :::
 
 ::: answer chk:tnsm-algebras
-1. The inclusions $\mathbb{Q} \to \mathbb{Q}[x]$ and $\mathbb{Z}[x] \to \mathbb{Q}[x]$ give, by part 3 of @thm:tnsm-algebra, a ring homomorphism $h$ with $h(q \otimes p) = qp$. The group $\mathbb{Z}[x]$ is free on the powers $x^j$, so the elements $1 \otimes x^j$ are a basis of $\mathbb{Q} \otimes \mathbb{Z}[x]$ over $\mathbb{Q}$ (@thm:tnsm-free, for any rank). They go to the basis $x^j$ of $\mathbb{Q}[x]$, so $h$ is an isomorphism. This is the case $A = \mathbb{Q}$, $R = \mathbb{Z}$ of the last remark of @ex:tnsm-polynomials.
+1. The inclusions $\mathbb{Q} \to \mathbb{Q}[x]$ and $\mathbb{Z}[x] \to \mathbb{Q}[x]$ give, by part 3 of @thm:tnsm-algebra, a ring homomorphism $h$ with $h(q \otimes p) = qp$. The elements $1 \otimes x^j$ are a basis of $\mathbb{Q} \otimes \mathbb{Z}[x]$ over $\mathbb{Q}$ (@thm:tnsm-free, for any rank), and they go to the basis $x^j$ of $\mathbb{Q}[x]$. So $h$ is an isomorphism, as in the last remark of @ex:tnsm-polynomials.
 2. The row is $(2 - 1) \cdot 2 + 1 = 3$ and the column is $(1 - 1) \cdot 2 + 2 = 2$, so $\kappa(E_{21} \otimes E_{12}) = E_{32}$.
 3. $\psi(i \otimes 1 - 1 \otimes i) = (i, i) - (i, -i) = (0, 2i)$ and $\psi(i \otimes 1 + 1 \otimes i) = (2i, 0)$. The product is $(0 \cdot 2i, 2i \cdot 0) = (0, 0)$.
 :::
@@ -64,8 +64,8 @@ title: Solutions
 :::
 
 ::: solution exr:tnsm-reals
-1. By Zorn's lemma, $\mathbb{R}$ has a basis $(b_\lambda)$ over $\mathbb{Q}$. It is infinite: with $n$ elements, $\mathbb{R}$ would be $\mathbb{Q}^n$ as a $\mathbb{Q}$-space, which is countable. As a $\mathbb{Q}$-space, $\mathbb{R} = \bigoplus_\lambda \mathbb{Q} b_\lambda$, so @prop:tnsm-direct-sums and @prop:tnsm-unit give $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R} \cong \bigoplus_\lambda \mathbb{R}$ over $\mathbb{R}$, of infinite dimension.
-2. The numbers $1$ and $\sqrt 2$ are independent over $\mathbb{Q}$, since $\sqrt 2$ is irrational, so we can choose the basis with $b_1 = 1$ and $b_2 = \sqrt 2$. The tensors $b_\lambda \otimes b_\mu$ are a basis of $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R}$ over $\mathbb{Q}$ (@thm:tnsm-free), and $\sqrt 2 \otimes 1 = b_2 \otimes b_1$ and $1 \otimes \sqrt 2 = b_1 \otimes b_2$ are two different elements of it. The scalar $2$ lies in $\mathbb{Q}$, so it moves across: $2 \otimes 1 = 1 \otimes 2$.
+1. By Zorn's lemma, $\mathbb{R}$ has a basis $(b_\lambda)$ over $\mathbb{Q}$, and it is infinite, since $\mathbb{Q}^n$ is countable. Then $\mathbb{R} = \bigoplus_\lambda \mathbb{Q} b_\lambda$, so @prop:tnsm-direct-sums and @prop:tnsm-unit give $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R} \cong \bigoplus_\lambda \mathbb{R}$, of infinite dimension.
+2. Since $\sqrt 2$ is irrational, we can choose $b_1 = 1$ and $b_2 = \sqrt 2$. The tensors $b_\lambda \otimes b_\mu$ are a basis over $\mathbb{Q}$ (@thm:tnsm-free), and $\sqrt 2 \otimes 1 = b_2 \otimes b_1$ and $1 \otimes \sqrt 2 = b_1 \otimes b_2$ are two different basis elements. The scalar $2$ lies in $\mathbb{Q}$, so $2 \otimes 1 = 1 \otimes 2$.
 :::
 
 ::: solution exr:tnsm-pure-tensor
@@ -79,7 +79,7 @@ Over $\mathbb{Q}$ the torsion goes, so the dimension is $2$. Over $\mathbb{F}_p$
 :::
 
 ::: solution exr:tnsm-poly-mod-n
-1. By @thm:tnsm-quotient with $R = \mathbb{Z}$ and $I = n\mathbb{Z}$, $\mathbb{Z}/n \otimes \mathbb{Z}[x] \cong \mathbb{Z}[x]/n\mathbb{Z}[x]$, and reducing the coefficients gives $\mathbb{Z}[x]/n\mathbb{Z}[x] \cong (\mathbb{Z}/n)[x]$. The composite sends $\bar r \otimes p$ to $r\bar p$, which is multiplicative on pure tensors, so it is a ring isomorphism. The order of the factors does not matter, by $a \otimes b \mapsto b \otimes a$.
+1. By @thm:tnsm-quotient with $R = \mathbb{Z}$ and $I = n\mathbb{Z}$, $\mathbb{Z}/n \otimes \mathbb{Z}[x] \cong \mathbb{Z}[x]/n\mathbb{Z}[x]$, and reducing the coefficients gives $\mathbb{Z}[x]/n\mathbb{Z}[x] \cong (\mathbb{Z}/n)[x]$. The composite $\bar r \otimes p \mapsto r\bar p$ is multiplicative on pure tensors, so it is a ring isomorphism. Swap the factors by $a \otimes b \mapsto b \otimes a$.
 2. As in @ex:tnsm-gaussian-mod-p, $A \otimes \mathbb{F}_p \cong \mathbb{F}_p[x]/(x^2 + x + 1)$. For $p = 2$ the polynomial has no root, so the ring is a field with $4$ elements. For $p = 3$, $x^2 + x + 1 = (x - 1)^2$, and the class of $x - 1$ is a nonzero nilpotent. For $p = 7$, $x^2 + x + 1 = (x - 2)(x - 4)$, and the ring is $\mathbb{F}_7 \times \mathbb{F}_7$ by $a + b\bar x \mapsto (a + 2b, a + 4b)$. The idempotents are $e = 2 + 3\bar x \mapsto (1, 0)$ and $1 - e = 6 + 4\bar x \mapsto (0, 1)$.
 :::
 
@@ -90,8 +90,8 @@ Over $\mathbb{Q}$ the torsion goes, so the dimension is $2$. Over $\mathbb{F}_p$
 :::
 
 ::: solution exr:tnsm-qi-qi
-1. Over $L = \mathbb{Q}(i)$, $x^2 + 1 = (x - i)(x + i)$, so @thm:tnsm-fields gives $\mathbb{Q}(i) \otimes \mathbb{Q}(i) \cong \mathbb{Q}(i) \times \mathbb{Q}(i)$ by $a \otimes b \mapsto (ab, \bar a b)$, as in @ex:tnsm-sqrt2. Then $1 \otimes 1 \mapsto (1, 1)$ and $i \otimes i \mapsto (-1, 1)$, so the idempotents are $\frac12(1 \otimes 1 - i \otimes i) \mapsto (1, 0)$ and $\frac12(1 \otimes 1 + i \otimes i) \mapsto (0, 1)$.
-2. $\mathbb{Q}(\sqrt 2)$ lies in $\mathbb{R}$, so $x^2 + 1$ has no root there and is irreducible. The tensor product is the field $\mathbb{Q}(\sqrt 2)[x]/(x^2 + 1)$, of degree $2 \cdot 2 = 4$ over $\mathbb{Q}$. @alg:tnsm-fields finds $h = t^4 - 2t^2 + 9$ with $s = 1$, irreducible.
+1. Over $\mathbb{Q}(i)$, $x^2 + 1 = (x - i)(x + i)$, so @thm:tnsm-fields gives $\mathbb{Q}(i) \otimes \mathbb{Q}(i) \cong \mathbb{Q}(i) \times \mathbb{Q}(i)$ by $a \otimes b \mapsto (ab, \bar a b)$, as in @ex:tnsm-sqrt2. Then $1 \otimes 1 \mapsto (1, 1)$ and $i \otimes i \mapsto (-1, 1)$, so the idempotents are $\frac12(1 \otimes 1 - i \otimes i) \mapsto (1, 0)$ and $\frac12(1 \otimes 1 + i \otimes i) \mapsto (0, 1)$.
+2. $\mathbb{Q}(\sqrt 2) \subseteq \mathbb{R}$, so $x^2 + 1$ is irreducible over it, and the tensor product is the field $\mathbb{Q}(\sqrt 2)[x]/(x^2 + 1)$, of degree $4$. @alg:tnsm-fields finds the irreducible $h = t^4 - 2t^2 + 9$ with $s = 1$.
 3. $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$, and $\mathbb{C}[x]/((x - i)(x + i)) \cong \mathbb{C} \times \mathbb{C}$.
 :::
 
@@ -109,10 +109,10 @@ Over $\mathbb{Q}$ the torsion goes, so the dimension is $2$. Over $\mathbb{F}_p$
 ::: solution exr:tnsm-compute
 `FieldFactors` gives the following, and the test `TestExercises` checks the degrees.
 
-1. With $s = 2$, $h = (t^4 - 2)(t^4 - 162)(t^8 + 28t^4 + 2500)$, so $K \otimes K \cong K \times K \times F$ with $[F : \mathbb{Q}] = 8$. The roots $\alpha_i + 2\alpha_j$ explain the factors: $j = i$ gives $3\alpha_i$, the roots of $t^4 - 162$; $\alpha_j = -\alpha_i$ gives $-\alpha_i$, the roots of $t^4 - 2$; and $\alpha_j = \pm i\alpha_i$ gives $(1 \pm 2i)\alpha_i$. The field $F$ contains $\sqrt[4]{2}$ and $i$, and it is the splitting field of $x^4 - 2$.
+1. With $s = 2$, $h = (t^4 - 2)(t^4 - 162)(t^8 + 28t^4 + 2500)$, so $K \otimes K \cong K \times K \times F$ with $[F : \mathbb{Q}] = 8$. The roots $\alpha_i + 2\alpha_j$ explain this: $\alpha_j = \alpha_i$ gives $3\alpha_i$, the roots of $t^4 - 162$; $\alpha_j = -\alpha_i$ gives $-\alpha_i$; and $\alpha_j = \pm i\alpha_i$ gives $(1 \pm 2i)\alpha_i$, which generate the splitting field $F$ of $x^4 - 2$.
 2. With $s = 2$, $h = (t^4 + 1)(t^4 + 81)(t^4 - 8t^2 + 25)(t^4 + 8t^2 + 25)$, so $K \otimes K \cong K^4$.
 3. With $s = 1$, $h = t^6 + 9t^4 - 4t^3 + 27t^2 + 36t + 31$ is irreducible, so $\mathbb{Q}(\sqrt[3]{2}) \otimes \mathbb{Q}(\sqrt{-3})$ is a field of degree $6$. With $s = 1$, $h = t^8 + 4t^6 + 2t^4 + 28t^2 + 1$ is irreducible, so $\mathbb{Q}(i) \otimes \mathbb{Q}(\sqrt[4]{2})$ is a field of degree $8$.
-4. Both products in part 3 are fields. In part 2 the product is $K^4$, four copies of $K$. In part 1 there are two copies of $K$ and a larger field, as for $x^3 - 2$ in @ex:tnsm-cube-root.
+4. Both products in part 3 are fields. Part 2 gives four copies of $K$. Part 1 gives two copies of $K$ and a larger field, as in @ex:tnsm-cube-root.
 :::
 
 ::: solution exr:tnsm-lean
@@ -131,38 +131,31 @@ example (M : Type*) [AddCommGroup M] (m : M) :
 :::
 
 ::: solution exr:tnsm-quaternions
-1. $\rho$ is $\mathbb{R}$-linear and $\rho(1) = I_2$. We compute $\rho(i)^2 = \rho(j)^2 = -I_2$, $\rho(k) = \rho(i)\rho(j) = \begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}$ and $\rho(j)\rho(i) = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix} = -\rho(k)$. All products of $1, i, j, k$ in $\mathbb{H}$ follow from $i^2 = j^2 = -1$, $k = ij = -ji$ and the associative law, and so do the products of their images. So $\rho(qq') = \rho(q)\rho(q')$ for basis elements, and by bilinearity for all $q, q'$.
+1. $\rho$ is $\mathbb{R}$-linear and $\rho(1) = I_2$. We compute $\rho(i)^2 = \rho(j)^2 = -I_2$, $\rho(k) = \rho(i)\rho(j) = \begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}$ and $\rho(j)\rho(i) = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix} = -\rho(k)$. The products of $1, i, j, k$ follow from $i^2 = j^2 = -1$, $k = ij = -ji$ and the associative law, and the images obey the same rules. So $\rho(qq') = \rho(q)\rho(q')$ on basis elements, and by bilinearity everywhere.
 2. The map $(z, q) \mapsto z\rho(q)$ is $\mathbb{R}$-bilinear, so @thm:tnsm-universal gives an $\mathbb{R}$-linear $h$. A scalar matrix $z'I_2$ commutes with every matrix, so
 $$ h\bigl((z \otimes q)(z' \otimes q')\bigr) = zz'\rho(q)\rho(q') = z\rho(q)\, z'\rho(q') = h(z \otimes q)\, h(z' \otimes q') . $$
-Both sides of $h(ww') = h(w)h(w')$ are bilinear, so the rule holds for all $w, w'$, and $h(1 \otimes 1) = I_2$.
-3. For $a, b \in \mathbb{C}$, $a\rho(1) + b\rho(i) = \operatorname{diag}(a + bi, a - bi)$, which is any diagonal matrix, and $c\rho(j) + d\rho(k) = \begin{pmatrix} 0 & -c - di \\ c - di & 0 \end{pmatrix}$, which is any matrix with zero diagonal. So the image of $h$, which contains these, is $M_2(\mathbb{C})$. Both sides have dimension $2 \cdot 4 = 8$ over $\mathbb{R}$ (@thm:tp-basis), so $h$ is an isomorphism.
-:::
-
-::: solution exr:tnsm-associative
-1. For fixed $p$, $(m, n) \mapsto m \otimes (n \otimes p)$ is bilinear, so it gives a linear $\lambda_p : M \otimes N \to M \otimes (N \otimes P)$. The map $(x, p) \mapsto \lambda_p(x)$ is bilinear, since both sides of each rule agree on pure tensors $x$, so it gives $\alpha$. The elements $(m \otimes n) \otimes p$ generate the source, so $\alpha$ is unique.
-2. In the same way there is a linear $\beta$ with $\beta(m \otimes (n \otimes p)) = (m \otimes n) \otimes p$. Then $\beta\alpha$ and $\alpha\beta$ are the identity on generators, hence everywhere.
-3. $(m, n) \mapsto n \otimes m$ is bilinear and gives $\sigma : M \otimes N \to N \otimes M$. The same map in the other direction is inverse to $\sigma$ on pure tensors.
+Both sides of $h(ww') = h(w)h(w')$ are bilinear, so the rule holds for all $w, w'$. Also $h(1 \otimes 1) = I_2$.
+3. For $a, b \in \mathbb{C}$, $a\rho(1) + b\rho(i) = \operatorname{diag}(a + bi, a - bi)$, any diagonal matrix, and $c\rho(j) + d\rho(k) = \begin{pmatrix} 0 & -c - di \\ c - di & 0 \end{pmatrix}$, any matrix with zero diagonal. So $h$ is onto. Both sides have dimension $2 \cdot 4 = 8$ over $\mathbb{R}$ (@thm:tp-basis), so $h$ is an isomorphism.
 :::
 
 ::: solution exr:tnsm-hom
-1. By @thm:tnsm-universal and part 2 of @prop:tnsm-commutative, $R$-linear maps $f : M \otimes N \to P$ match the bilinear maps $\beta : M \times N \to P$, by $\beta(m, n) = f(m \otimes n)$. A bilinear $\beta$ matches the linear map $m \mapsto \beta(m, -)$ from $M$ to $\operatorname{Hom}_R(N, P)$: linearity in $n$ says that $\beta(m, -)$ lies in $\operatorname{Hom}_R(N, P)$, and linearity in $m$ says that $m \mapsto \beta(m, -)$ is linear. Both matches are bijective and additive.
-2. A homomorphism $\mathbb{Z}/6 \to \mathbb{Q}/\mathbb{Z}$ sends $1$ to an element killed by $6$, one of $k/6 + \mathbb{Z}$, so $\operatorname{Hom}(\mathbb{Z}/6, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/6$. A homomorphism $\mathbb{Z}/4 \to \mathbb{Z}/6$ sends $1$ to an element killed by $4$, which is $0$ or $3$. So the group is $\mathbb{Z}/2$. Directly, $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$, and $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/2$, with images $0$ and $\frac12 + \mathbb{Z}$.
+1. By @thm:tnsm-universal and part 2 of @prop:tnsm-commutative, $R$-linear maps $f : M \otimes N \to P$ match the bilinear maps $\beta : M \times N \to P$, by $\beta(m, n) = f(m \otimes n)$. A bilinear $\beta$ matches the map $m \mapsto \beta(m, -)$: linearity in $n$ puts $\beta(m, -)$ in $\operatorname{Hom}_R(N, P)$, and linearity in $m$ makes $m \mapsto \beta(m, -)$ linear. Both matches are additive bijections.
+2. A homomorphism $\mathbb{Z}/6 \to \mathbb{Q}/\mathbb{Z}$ sends $1$ to one of the $k/6 + \mathbb{Z}$, so $\operatorname{Hom}(\mathbb{Z}/6, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/6$. A homomorphism $\mathbb{Z}/4 \to \mathbb{Z}/6$ sends $1$ to $0$ or $3$, so the answer is $\mathbb{Z}/2$. Directly, $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$, and $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/2$.
 :::
 
 ::: solution exr:tnsm-number-fields-reals
-1. By @thm:tnsm-fields, $K \otimes \mathbb{R} \cong \mathbb{R}[x]/(f)$. Over $\mathbb{R}$, $f$ is a product of $r$ linear factors and $c$ irreducible quadratics, one for each pair of conjugate roots. The factors are distinct, since an irreducible $f$ over $\mathbb{Q}$ is coprime to $f'$ and has no repeated root. Part 3 of @thm:tnsm-fields gives $\mathbb{R}^r \times \mathbb{C}^c$, since $\mathbb{R}[x]/(q) \cong \mathbb{C}$ for an irreducible quadratic $q$.
+1. By @thm:tnsm-fields, $K \otimes \mathbb{R} \cong \mathbb{R}[x]/(f)$. Over $\mathbb{R}$, $f$ is a product of $r$ linear factors and $c$ irreducible quadratics, one for each pair of conjugate roots. The factors are distinct, since $f$ is irreducible over $\mathbb{Q}$ and so coprime to $f'$. Part 3 of @thm:tnsm-fields and $\mathbb{R}[x]/(q) \cong \mathbb{C}$ give $\mathbb{R}^r \times \mathbb{C}^c$.
 2. $x^3 - 2$: $r = 1$, $c = 1$. $x^4 - 2$: $r = 2$, $c = 1$. $x^4 + 1$: $r = 0$, $c = 2$.
-3. $(\sqrt 2 \otimes 1 - 1 \otimes \sqrt 2)(\sqrt 2 \otimes 1 + 1 \otimes \sqrt 2) = 2 \otimes 1 - 1 \otimes 2 = 0$. Neither factor is $0$, since $\sqrt 2 \otimes 1$ and $1 \otimes \sqrt 2$ are different elements of a basis (@exr:tnsm-reals).
 :::
 
 ::: solution exr:tnsm-whitney1938
 1. By @cor:snf-abelian-groups, $A \cong \mathbb{Z}^r \oplus A_t$ and $B \cong \mathbb{Z}^s \oplus B_t$. Expand with @prop:tnsm-direct-sums, and use $\mathbb{Z}^r \otimes \mathbb{Z}^s \cong \mathbb{Z}^{rs}$, $\mathbb{Z}^r \otimes B_t \cong B_t^r$ and $A_t \otimes \mathbb{Z}^s \cong A_t^s$ (@thm:tnsm-free).
-2. Write $x = \sum_i a_i \otimes b_i$, and let $A'$ and $B'$ be generated by the $a_i$ and the $b_i$. For the second claim, let $y'$ in the free group $F'$ on $A' \times B'$ represent $x'$. In the free group $F$ on $A \times B$, which contains $F'$, $y'$ lies in $K$, so it is a finite integer combination of generators @eq:tnsm-relations. These involve finitely many elements of $A$ and of $B$. Let $A''$ and $B''$ be generated by $A'$, $B'$ and these elements. Each of the generators is then a generator of the subgroup $K''$ for $A'' \otimes B''$, so $y' \in K''$, and $x'$ goes to $0$ in $A'' \otimes B''$.
-3. Let $nx = 0$ with $n \geq 1$. Choose $x' \in A' \otimes B'$ as in part 2. Then $nx'$ goes to $0$ in $A \otimes B$, so it goes to $0$ in some $A'' \otimes B''$. The groups $A''$ and $B''$ are finitely generated and torsion-free, so they are free, and $A'' \otimes B'' \cong \mathbb{Z}^{r''s''}$ has no torsion. So the image $x''$ of $x'$ in $A'' \otimes B''$, with $nx'' = 0$, is $0$, and $x$, the image of $x''$, is $0$.
+2. Write $x = \sum_i a_i \otimes b_i$, and let $A'$ and $B'$ be generated by the $a_i$ and the $b_i$. For the second claim, let $y'$ in the free group on $A' \times B'$ represent $x'$. In the free group on $A \times B$, $y'$ lies in $K$, so it is a finite combination of generators @eq:tnsm-relations. These involve finitely many elements of $A$ and $B$. Let $A''$ and $B''$ be generated by $A'$, $B'$ and these elements. The same generators lie in the subgroup $K''$ for $A'' \otimes B''$, so $y' \in K''$.
+3. Let $nx = 0$ with $n \geq 1$. Choose $x' \in A' \otimes B'$ as in part 2. Then $nx'$ goes to $0$ in $A \otimes B$, so it goes to $0$ in some $A'' \otimes B''$. There $A''$ and $B''$ are finitely generated and torsion-free, so free, and $A'' \otimes B''$ is free by part 1. So the image $x''$ of $x'$, with $nx'' = 0$, is $0$, and so is its image $x$.
 :::
 
 ::: solution exr:tnsm-lam1999
 1. Write $\sum_i q_i \otimes y_i$ with $q_i = c_i/n$ over a common denominator. Then $q_i \otimes y_i = \frac1n \otimes c_iy_i$, and the sum is $\frac1n \otimes \sum_i c_i y_i$.
-2. If $ky = 0$, then $\frac1n \otimes y = \frac{k}{kn} \otimes y = \frac{1}{kn} \otimes ky = 0$, as in @prop:tnsm-q-torsion. Conversely, let $N_{\mathbb{Q}}$ be the set of pairs $(y, n)$ with $n \geq 1$, written $y/n$, where $y/n = y'/n'$ when $k(n'y - ny') = 0$ for some $k \geq 1$, with $y/n + y'/n' = (n'y + ny')/(nn')$. The checks are those for the fractions of a domain, with the extra factor $k$. The map $(c/e, y) \mapsto cy/e$ from $\mathbb{Q} \times N$ to $N_{\mathbb{Q}}$ is well defined and additive in each variable, and it sends $(\frac1n, y)$ to $y/n$. If $\frac1n \otimes y = 0$, then $y/n = 0/1$, that is, $ky = 0$ for some $k \geq 1$.
+2. If $ky = 0$, then $\frac1n \otimes y = \frac{k}{kn} \otimes y = \frac{1}{kn} \otimes ky = 0$, as in @prop:tnsm-q-torsion. Conversely, let $N_{\mathbb{Q}}$ be the pairs $y/n$ with $n \geq 1$, where $y/n = y'/n'$ when $k(n'y - ny') = 0$ for some $k \geq 1$, and $y/n + y'/n' = (n'y + ny')/(nn')$. The checks are those for fractions, with the extra factor $k$. The map $(c/e, y) \mapsto cy/e$ is well defined and additive in each variable, and it sends $(\frac1n, y)$ to $y/n$. So $\frac1n \otimes y = 0$ gives $y/n = 0/1$, that is, $ky = 0$ for some $k \geq 1$.
 3. By part 1 an element of $\mathbb{Q} \otimes M$ is $\frac1n \otimes m$. If $(1 \otimes f)(\frac1n \otimes m) = \frac1n \otimes f(m) = 0$, then $k f(m) = f(km) = 0$ for some $k \geq 1$ by part 2. Since $f$ is one to one, $km = 0$, and part 2 gives $\frac1n \otimes m = 0$.
 :::
