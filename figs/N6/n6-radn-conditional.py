@@ -42,4 +42,4 @@ def conditional(p):
     for (a, b), v in zip(CELLS, AV):
         p.segment((a, v), (b, v), color="accent", width=1.8)
     p.label((1, f(1)), "f", pos="right", size="small")
-    p.label((0.85, AV[3]), r"\mathbb{E}[f \mid \mathcal{G}]", pos="below", size="small")
+    p.label((0.79, AV[3]), r"\mathbb{E}[f \mid \mathcal{G}]", pos="above", size="small")

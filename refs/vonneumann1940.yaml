@@ -1,0 +1,11 @@
+key: vonneumann1940
+type: article
+authors: [John von Neumann]
+title: On Rings of Operators. III
+journal: Annals of Mathematics
+volume: 41
+year: 1940
+pages: 94-161
+doi: 10.2307/1968823
+open: false
+note: Continues the theory of rings of operators. Along the way it proves the Radon-Nikodym theorem with a bounded linear functional on a Hilbert space L^2, the proof used in most books today.

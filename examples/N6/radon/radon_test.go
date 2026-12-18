@@ -44,8 +44,10 @@ func TestRatioSquare(t *testing.T) {
 
 func TestCantor(t *testing.T) {
 	cases := map[float64]float64{0.25: 1.0 / 3, 0.5: 0.5, 0.75: 2.0 / 3, 1.0 / 3: 0.5, 0.1: 0.2}
+	// The float64 nearest 1/3 or 0.1 is not 1/3 or 0.1, and c moves by
+	// about 1e-11 over the gap, so the test allows 1e-9.
 	for x, want := range cases {
-		if got := Cantor(x); math.Abs(got-want) > 1e-12 {
+		if got := Cantor(x); math.Abs(got-want) > 1e-9 {
 			t.Errorf("c(%v) = %v, want %v", x, got, want)
 		}
 	}

@@ -35,10 +35,10 @@ So the positive set $P$ gives the largest value of $\nu$, and $N$ gives the smal
 ```go file=examples/N6/radon/radon.go region=hahn
 pos = make([]bool, len(w))
 for i, x := range w {
-	if x > 0 { // the point i is in P
-		pos[i] = true
-		top += x
-	}
+    if x > 0 { // the point i is in P
+        pos[i] = true
+        top += x
+    }
 }
 return pos, top
 ```

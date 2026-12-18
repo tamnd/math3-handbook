@@ -54,8 +54,9 @@ type Dist func(x float64) float64
 // Ratio returns nu(I)/mu(I) for the dyadic interval of level n that holds x.
 func Ratio(F, G Dist, x float64, n int) float64 {
 	// region dyadic
-	w := math.Ldexp(1, -n) // the length 2^-n
-	k := math.Ceil(x/w) - 1 // x lies in (k w, (k+1) w]
+	// x lies in (k w, (k+1) w], with w = 2^-n
+	w := math.Ldexp(1, -n)
+	k := math.Ceil(x/w) - 1
 	s, t := k*w, (k+1)*w
 	return (F(t) - F(s)) / (G(t) - G(s))
 	// endregion

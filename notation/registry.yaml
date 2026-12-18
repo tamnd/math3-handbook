@@ -564,6 +564,9 @@ symbols:
     meaning: the line m is perpendicular to the line l, as in m \perp l
     concept: perpendicular
     volume: S12
+    local:
+      - meaning: the measures are mutually singular, as \mu \perp \nu
+        scope: N6/09-radon-nikodym
 
   # S12 Chapter 2
 
@@ -793,6 +796,8 @@ symbols:
         scope: F3
       - meaning: the matrix or vector of the moduli of the entries, as |A|, with inequalities between such matrices entry by entry
         scope: C3
+      - meaning: the total variation measure \nu^+ + \nu^- of a signed measure, as \lvert \nu \rvert
+        scope: N6/09-radon-nikodym
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1253,6 +1258,9 @@ symbols:
     meaning: the derivative in the notation of Leibniz, as df/dx for f'
     concept: derivative
     volume: N1
+    local:
+      - meaning: the Radon-Nikodym derivative of \nu with respect to \mu, as d\nu/d\mu
+        scope: N6/09-radon-nikodym
   # S5 Fractions
   # a form with a dot finds the first entry that matches: the fraction \frac{.}{.} comes after the forms that start
   # with \frac, as \frac{d.}{d.} of N1 above, and not in shelf order
@@ -1740,6 +1748,9 @@ symbols:
     meaning: the expectation of the random variable X; with a bar, as \mathbb{E}[Y \mid X], the conditional expectation of Y given X (Chapter 8)
     concept: expectation
     volume: P1
+    local:
+      - meaning: the conditional expectation of f given a σ-algebra, as \mathbb{E}[f \mid \mathcal{G}]
+        scope: N6/09-radon-nikodym
   - latex: '\operatorname{Var}(.)'
     meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
@@ -4603,3 +4614,28 @@ symbols:
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
     volume: C4
+  # N6 Measure, Chapter 9
+  - latex: '. \cdot \mu'
+    meaning: the signed measure A \mapsto \int_A f \, d\mu, as f \cdot \mu
+    concept: signed-measure
+    volume: N6
+  - latex: '\nu^{+}'
+    meaning: the positive part of a signed measure \nu
+    concept: jordan-decomposition-of-measure
+    volume: N6
+  - latex: '\nu^{-}'
+    meaning: the negative part of a signed measure \nu
+    concept: jordan-decomposition-of-measure
+    volume: N6
+  - latex: '. \ll .'
+    meaning: the measure \nu is absolutely continuous with respect to \mu, as \nu \ll \mu
+    concept: absolutely-continuous-measure
+    volume: N6
+  - latex: '\nu_{a}'
+    meaning: the absolutely continuous part of \nu in its Lebesgue decomposition
+    concept: lebesgue-decomposition
+    volume: N6
+  - latex: '\nu_{s}'
+    meaning: the singular part of \nu in its Lebesgue decomposition
+    concept: lebesgue-decomposition
+    volume: N6
