@@ -104,7 +104,8 @@ The terms decrease to $0$ in absolute value, so the error after $N$ terms is at 
 Mathlib states the lemma for any measure, with the sum of the measures in $[0, \infty]$.
 
 ```lean
-import Mathlib
+import Mathlib.MeasureTheory.Measure.Basic
+import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 
 open MeasureTheory Filter ENNReal
 
@@ -114,7 +115,7 @@ theorem borel_cantelli_one {α : Type*} [MeasurableSpace α] (μ : Measure α)
   measure_limsup_atTop_eq_zero hs
 ```
 
-LEANSTATUS
+The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:mct-sinc-limit
