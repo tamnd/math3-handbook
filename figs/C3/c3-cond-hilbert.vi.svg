@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="164.25pt" viewBox="0 0 299.44 164.25">
 <!-- figure c3-cond-hilbert from figs/C3/c3-cond-hilbert.py, function hilbert_fig; fig:cond-hilbert -->
-<metadata id="m3-figure">{"name": "c3-cond-hilbert", "source": "figs/C3/c3-cond-hilbert.py", "function": "hilbert_fig", "labels": ["fig:cond-hilbert"], "sha256": "1632c81678a5844a033b12806b04185548e94c2730b31ddd9a17127c4ee35d02", "alt": "A plot of the condition number of the Hilbert matrix against n from 1 to 13, on a scale of powers of ten. The exact values (black dots) rise on a nearly straight line, by a factor of about 34 for each step in n, and pass 1/u near n = 12. The values computed in double precision (accent circles) sit on the dots up to n = 11 and fall below them at n = 12 and 13. A dashed line marks 1/u."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cond-hilbert", "source": "figs/C3/c3-cond-hilbert.py", "function": "hilbert_fig", "labels": ["fig:cond-hilbert"], "sha256": "3fe8df93e18c82d94e94828f0a11815062347a2bd4632ff8137e8e86a2ccf557", "alt": "A plot of the condition number of the Hilbert matrix against n from 1 to 13, on a scale of powers of ten. The exact values (black dots) rise on a nearly straight line, by a factor of about 34 for each step in n, and pass 1/u near n = 12. The values computed in double precision (accent circles) sit on the dots up to n = 11 and fall below them at n = 12 and 13. A dashed line marks 1/u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
