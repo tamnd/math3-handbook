@@ -68,7 +68,7 @@ Both $\int (\sin x / x)^+ \, dm$ and $\int (\sin x / x)^- \, dm$ are $\infty$. S
 3. return the Lebesgue sum $\sum_k k \, 2^{-n} \cdot (\text{measure of slab } k)$ and the Riemann sum $\frac1M \sum_i f(x_i)$
 :::
 
-The measures of the slabs in step 2 are estimated on the grid, so this is the integral of the simple function $2^{-n} \lfloor 2^n f \rfloor$, which rounds $f$ down to the grid of slabs, for the measure that puts the weight $1/M$ on each midpoint. Step 2 and step 3 are
+The measures of the slabs in step 2 are estimated on the grid. So the Lebesgue sum is the integral of the simple function $2^{-n} \lfloor 2^n f \rfloor$, which rounds $f$ down to the grid of slabs. The measure puts the weight $1/M$ on each midpoint. Step 2 and step 3 are
 
 ```go file=examples/N6/integral/integral.go region=levels
 h := math.Ldexp(1, -n) // the height 2^-n of a slab
