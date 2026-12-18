@@ -1332,7 +1332,7 @@
     vi: phép bán lặp Chebyshev
   forms:
     en: [Chebyshev semi-iterative method, Chebyshev acceleration, Chebyshev iteration]
-    vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev]
+    vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev, phép lặp Chebyshev]
   home: C3/09-classical-iteration/05-cit-chebyshev
   prerequisites: [richardson-iteration, chebyshev-polynomial]
 - id: ssor-method
