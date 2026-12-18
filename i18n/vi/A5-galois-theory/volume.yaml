@@ -20,6 +20,6 @@ chapters:
   - 11-algebraic-closure
   - 12-infinite-galois
 source: content/A5-galois-theory/volume.yaml
-source_hash: "b8235a32"
+source_hash: "cddc8f1e"
 translator: agent
 reviewed_by: ""
