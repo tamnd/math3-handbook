@@ -51,7 +51,31 @@ Input: a term $t$ and a strategy, normal or applicative. Output: the term after 
 :::
 
 ```go file=examples/F5/lambda/reduce.go region=reduce
-@@REGION reduce.go reduce@@
+// Step contracts one redex of t, chosen by s, and reports false when t is
+// in β-normal form. A redex is a term (λx. M) N, and its contractum is M
+// with N for x.
+func Step(t *Term, s Strategy) (*Term, bool) {
+    switch t.Kind {
+    case KLam:
+        if b, ok := Step(t.F, s); ok {
+            return Lam(t.Name, b), true
+        }
+    case KApp:
+        if s == Normal && t.F.Kind == KLam {
+            return inst(t.F.F, 0, t.A), true
+        }
+        if f, ok := Step(t.F, s); ok {
+            return App(f, t.A), true
+        }
+        if a, ok := Step(t.A, s); ok {
+            return App(t.F, a), true
+        }
+        if t.F.Kind == KLam {
+            return inst(t.F.F, 0, t.A), true
+        }
+    }
+    return t, false
+}
 ```
 
 The two strategies differ only in when they contract a redex at the top: before looking inside it, or after. `Normalize` repeats the step up to a limit, and reports whether a normal form was reached. A limit is needed, since no program decides whether a term has a normal form (@exr:lcalc-undecidable).

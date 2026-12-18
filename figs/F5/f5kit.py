@@ -1054,10 +1054,10 @@ def l_str(t, tex=False, mark=None):
         return base + ("'" * primes)
 
     def go(t, names, pos, path):
-        s = go_(t, names, pos, path)
         if tex and mark is not None and path == mark:
-            return r"\underline{\color{accent}" + s + "}"
-        return s
+            s = r"\underline{\color{accent}" + go_(t, names, 0, path) + "}"
+            return f"({s})" if pos == 2 or (pos and t[0] == "l") else s
+        return go_(t, names, pos, path)
 
     def go_(t, names, pos, path):
         if t[0] == "v":
@@ -1218,7 +1218,7 @@ def l_layout(t, dx=1.0, dy=1.0):
             nodes[i] = (nodes[j][0], nodes[i][1], "l", nodes[i][3])
             return i
         j, k = go(t[1], lams, depth + 1), go(t[2], lams, depth + 1)
-        edges += [(i, j), (i, k)]
+        edges.extend([(i, j), (i, k)])
         nodes[i] = ((nodes[j][0] + nodes[k][0]) / 2, -depth * dy, "a", "@")
         return i
 

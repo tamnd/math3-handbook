@@ -37,7 +37,28 @@ Input: $n \in \mathbb{N}$, or a term $t$. Output: the term $c_n$, or the number 
 :::
 
 ```go file=examples/F5/lambda/church.go region=church
-@@REGION church.go church@@
+// Numeral returns the Church numeral c_n = λf x. f (f (... (f x))), with
+// n applications of f (def:lcalc-church-numeral).
+func Numeral(n int) *Term {
+    body := Var(0)
+    for range n {
+        body = App(Var(1), body)
+    }
+    return Lam("f", Lam("x", body))
+}
+
+// Int returns n when t is the numeral c_n, up to α-equivalence, and false
+// when t is not a numeral.
+func Int(t *Term) (int, bool) {
+    if t.Kind != KLam || t.F.Kind != KLam {
+        return 0, false
+    }
+    n, u := 0, t.F.F
+    for ; u.Kind == KApp && u.F.Kind == KVar && u.F.I == 1; u = u.A {
+        n++
+    }
+    return n, u.Kind == KVar && u.I == 0
+}
 ```
 
 ## Truth values and pairs

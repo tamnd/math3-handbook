@@ -33,7 +33,18 @@ Input: a λ-term $M$. Output: a term of combinatory logic with the same free var
 :::
 
 ```go file=examples/F5/lambda/ski.go region=ski
-@@REGION ski.go ski@@
+// Bracket returns [x] c, a term with no x such that ([x] c) a reduces to
+// c with a for x (thm:lcalc-bracket): [x] x = S K K, [x] c = K c when x
+// does not occur in c, and [x] (c d) = S ([x] c) ([x] d).
+func Bracket(x string, c *CL) *CL {
+    switch {
+    case c.Op == 'v' && c.Name == x:
+        return CApp(CS, CK, CK)
+    case !c.occurs(x):
+        return CApp(CK, c)
+    }
+    return CApp(CS, Bracket(x, c.F), Bracket(x, c.A))
+}
 ```
 
 The translation is short to write and long to run. $\mathsf{K}$ itself becomes $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$, with $6$ letters, $c_0$ becomes $\mathsf{K}\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$, with $4$, $c_1$ has $14$ letters, $c_2$ has $24$, $\mathsf{S}$ has $39$ and $\mathsf{succ}$ has $45$. The translation of $c_2$ applied to $f$ and $x$ takes $21$ weak steps to $f (f x)$, where the λ-term takes $2$. @fig:lcalc-ski draws it. A fourth rule, $[x]\, (c\, x) = c$ when $x$ does not occur in $c$, shortens the output, and the translation of $\mathsf{K}$ becomes $\mathsf{K}$.
