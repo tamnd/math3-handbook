@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.86pt" height="176.21pt" viewBox="0 0 353.86 176.21">
-<!-- figure g4-vff-sphere-rotation from figs/G4/g4-vff-sphere-rotation.py, function sphere_rotation; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-sphere-rotation", "source": "figs/G4/g4-vff-sphere-rotation.py", "function": "sphere_rotation", "labels": [], "sha256": "fb2d3da3cbab19548f7f6d419cf8ad9b9e1137bb5d077b3e32ea76e81f85ab32", "alt": "Two panels showing the same sphere. On the left, arrows run around five horizontal circles of the sphere, with dots at the top and bottom poles. On the right, a small dark square on the sphere and a copy of it turned around the vertical axis, joined by an arc of a horizontal circle."}</metadata>
+<!-- figure g4-vff-sphere-rotation from figs/G4/g4-vff-sphere-rotation.py, function sphere_rotation; fig:vff-sphere-rotation -->
+<metadata id="m3-figure">{"name": "g4-vff-sphere-rotation", "source": "figs/G4/g4-vff-sphere-rotation.py", "function": "sphere_rotation", "labels": ["fig:vff-sphere-rotation"], "sha256": "fb2d3da3cbab19548f7f6d419cf8ad9b9e1137bb5d077b3e32ea76e81f85ab32", "alt": "Two panels showing the same sphere. On the left, arrows run around five horizontal circles of the sphere, with dots at the top and bottom poles. On the right, a small dark square on the sphere and a copy of it turned around the vertical axis, joined by an arc of a horizontal circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

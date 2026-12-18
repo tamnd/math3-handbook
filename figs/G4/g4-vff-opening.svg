@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="131.5pt" viewBox="0 0 377.9 131.5">
-<!-- figure g4-vff-opening from figs/G4/g4-vff-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-opening", "source": "figs/G4/g4-vff-opening.py", "function": "opening", "labels": [], "sha256": "9ee6b30555be10665246d76439472cbe75011a7489b1adb1768d438ca27b3690", "alt": "Three panels. On the left, a sphere covered with arrows that circle around its vertical axis, longer near the equator and shorter near the poles. In the middle, a doughnut with arrows that wind around it in a slanted direction. On the right, a square with many parallel slanted arrows and the slanted pieces of one line crossing it."}</metadata>
+<!-- figure g4-vff-opening from figs/G4/g4-vff-opening.py, function opening; fig:vff-opening -->
+<metadata id="m3-figure">{"name": "g4-vff-opening", "source": "figs/G4/g4-vff-opening.py", "function": "opening", "labels": ["fig:vff-opening"], "sha256": "9ee6b30555be10665246d76439472cbe75011a7489b1adb1768d438ca27b3690", "alt": "Three panels. On the left, a sphere covered with arrows that circle around its vertical axis, longer near the equator and shorter near the poles. In the middle, a doughnut with arrows that wind around it in a slanted direction. On the right, a square with many parallel slanted arrows and the slanted pieces of one line crossing it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

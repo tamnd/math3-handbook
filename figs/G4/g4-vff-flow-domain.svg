@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.91pt" height="162.35pt" viewBox="0 0 358.91 162.35">
-<!-- figure g4-vff-flow-domain from figs/G4/g4-vff-flow-domain.py, function flow_domain; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-flow-domain", "source": "figs/G4/g4-vff-flow-domain.py", "function": "flow_domain", "labels": [], "sha256": "2c760a98e9a16027194180d593322d461e8543c4b924219b01627d83a7815317", "alt": "Two panels with t across and x upward. On the left, a slanted band between two parallel lines, over the heights from 0 to 1, with one horizontal segment across the band. On the right, the region between the two branches of a hyperbola, which contains both axes, with one horizontal segment from the left edge to the upper branch."}</metadata>
+<!-- figure g4-vff-flow-domain from figs/G4/g4-vff-flow-domain.py, function flow_domain; fig:vff-flow-domain -->
+<metadata id="m3-figure">{"name": "g4-vff-flow-domain", "source": "figs/G4/g4-vff-flow-domain.py", "function": "flow_domain", "labels": ["fig:vff-flow-domain"], "sha256": "2c760a98e9a16027194180d593322d461e8543c4b924219b01627d83a7815317", "alt": "Two panels with t across and x upward. On the left, a slanted band between two parallel lines, over the heights from 0 to 1, with one horizontal segment across the band. On the right, the region between the two branches of a hyperbola, which contains both axes, with one horizontal segment from the left edge to the upper branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

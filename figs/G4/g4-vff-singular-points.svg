@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.87pt" height="111.95pt" viewBox="0 0 377.87 111.95">
-<!-- figure g4-vff-singular-points from figs/G4/g4-vff-singular-points.py, function singular_points; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-singular-points", "source": "figs/G4/g4-vff-singular-points.py", "function": "singular_points", "labels": [], "sha256": "4779ff3898fde9f6f0bfa7a11272d81085bda30395ea1c254ea5b9faf8d96b0c", "alt": "Four small square panels. The first has arrows pointing straight out from the centre, the second arrows pointing straight in, the third arrows that come in along the vertical axis and leave along the horizontal axis, and the fourth arrows that circle around the centre on three circles."}</metadata>
+<!-- figure g4-vff-singular-points from figs/G4/g4-vff-singular-points.py, function singular_points; fig:vff-singular-points -->
+<metadata id="m3-figure">{"name": "g4-vff-singular-points", "source": "figs/G4/g4-vff-singular-points.py", "function": "singular_points", "labels": ["fig:vff-singular-points"], "sha256": "4779ff3898fde9f6f0bfa7a11272d81085bda30395ea1c254ea5b9faf8d96b0c", "alt": "Four small square panels. The first has arrows pointing straight out from the centre, the second arrows pointing straight in, the third arrows that come in along the vertical axis and leave along the horizontal axis, and the fourth arrows that circle around the centre on three circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

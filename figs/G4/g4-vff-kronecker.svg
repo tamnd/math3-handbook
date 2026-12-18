@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.68pt" height="140.52pt" viewBox="0 0 347.68 140.52">
-<!-- figure g4-vff-kronecker from figs/G4/g4-vff-kronecker.py, function kronecker; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-kronecker", "source": "figs/G4/g4-vff-kronecker.py", "function": "kronecker", "labels": [], "sha256": "7ba10372421e61a44af7307a1d37cec056d09b03eb98a43c9d7dfa718fd6c6b1", "alt": "Two doughnuts. On the left, one closed curve winds three times around the doughnut and twice around its tube. On the right, one curve winds many times around and does not close; its turns begin to cover the surface."}</metadata>
+<!-- figure g4-vff-kronecker from figs/G4/g4-vff-kronecker.py, function kronecker; fig:vff-kronecker -->
+<metadata id="m3-figure">{"name": "g4-vff-kronecker", "source": "figs/G4/g4-vff-kronecker.py", "function": "kronecker", "labels": ["fig:vff-kronecker"], "sha256": "7ba10372421e61a44af7307a1d37cec056d09b03eb98a43c9d7dfa718fd6c6b1", "alt": "Two doughnuts. On the left, one closed curve winds three times around the doughnut and twice around its tube. On the right, one curve winds many times around and does not close; its turns begin to cover the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

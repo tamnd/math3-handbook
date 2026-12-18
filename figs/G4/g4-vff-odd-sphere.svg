@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.71pt" height="165.42pt" viewBox="0 0 377.71 165.42">
-<!-- figure g4-vff-odd-sphere from figs/G4/g4-vff-odd-sphere.py, function odd_sphere; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-odd-sphere", "source": "figs/G4/g4-vff-odd-sphere.py", "function": "odd_sphere", "labels": [], "sha256": "ac201de28007904cdbc8d3ef7c8a2bdd3ade4a3314925acfd252de63739ebc57", "alt": "Two panels. On the left, a circle with arrows that go around it counterclockwise. On the right, five closed curves in space that loop through each other, a flat circle in the middle and four tilted loops around it, each carrying arrows along its direction."}</metadata>
+<!-- figure g4-vff-odd-sphere from figs/G4/g4-vff-odd-sphere.py, function odd_sphere; fig:vff-odd-sphere -->
+<metadata id="m3-figure">{"name": "g4-vff-odd-sphere", "source": "figs/G4/g4-vff-odd-sphere.py", "function": "odd_sphere", "labels": ["fig:vff-odd-sphere"], "sha256": "ac201de28007904cdbc8d3ef7c8a2bdd3ade4a3314925acfd252de63739ebc57", "alt": "Two panels. On the left, a circle with arrows that go around it counterclockwise. On the right, five closed curves in space that loop through each other, a flat circle in the middle and four tilted loops around it, each carrying arrows along its direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

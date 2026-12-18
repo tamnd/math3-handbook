@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.99pt" height="169.38pt" viewBox="0 0 338.99 169.38">
-<!-- figure g4-vff-stereographic-rotation from figs/G4/g4-vff-stereographic-rotation.py, function stereographic_rotation; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-stereographic-rotation", "source": "figs/G4/g4-vff-stereographic-rotation.py", "function": "stereographic_rotation", "labels": [], "sha256": "08100554113b927dec6439612f0d7d09b8354bf6114d4603095102294771548b", "alt": "Two panels. On the left, a sphere with arrows around four horizontal circles, in four colours. On the right, four circles about the origin of a plane in the same four colours, with arrows going counterclockwise around each; the arrows are longer on the larger circles."}</metadata>
+<!-- figure g4-vff-stereographic-rotation from figs/G4/g4-vff-stereographic-rotation.py, function stereographic_rotation; fig:vff-stereographic-rotation -->
+<metadata id="m3-figure">{"name": "g4-vff-stereographic-rotation", "source": "figs/G4/g4-vff-stereographic-rotation.py", "function": "stereographic_rotation", "labels": ["fig:vff-stereographic-rotation"], "sha256": "08100554113b927dec6439612f0d7d09b8354bf6114d4603095102294771548b", "alt": "Two panels. On the left, a sphere with arrows around four horizontal circles, in four colours. On the right, four circles about the origin of a plane in the same four colours, with arrows going counterclockwise around each; the arrows are longer on the larger circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

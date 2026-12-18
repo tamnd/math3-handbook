@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.14pt" height="162.35pt" viewBox="0 0 352.14 162.35">
-<!-- figure g4-vff-flow-box from figs/G4/g4-vff-flow-box.py, function flow_box; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-flow-box", "source": "figs/G4/g4-vff-flow-box.py", "function": "flow_box", "labels": [], "sha256": "d5871ef9097109e6c06e1b8ca6f8ac0fab717c44b00e48f3c928dec293083caa", "alt": "Two panels. On the left, a curved box between two circular arcs about the origin, crossed by arcs of circles with arrows that turn counterclockwise, and by straight rays from the origin. On the right, a rectangle crossed by horizontal lines with arrows pointing right, and by vertical lines."}</metadata>
+<!-- figure g4-vff-flow-box from figs/G4/g4-vff-flow-box.py, function flow_box; fig:vff-flow-box -->
+<metadata id="m3-figure">{"name": "g4-vff-flow-box", "source": "figs/G4/g4-vff-flow-box.py", "function": "flow_box", "labels": ["fig:vff-flow-box"], "sha256": "d5871ef9097109e6c06e1b8ca6f8ac0fab717c44b00e48f3c928dec293083caa", "alt": "Two panels. On the left, a curved box between two circular arcs about the origin, crossed by arcs of circles with arrows that turn counterclockwise, and by straight rays from the origin. On the right, a rectangle crossed by horizontal lines with arrows pointing right, and by vertical lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

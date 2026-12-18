@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.97pt" height="169.27pt" viewBox="0 0 127.97 169.27">
-<!-- figure g4-vff-escape from figs/G4/g4-vff-escape.py, function escape; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-escape", "source": "figs/G4/g4-vff-escape.py", "function": "escape", "labels": [], "sha256": "9211b3534f452b042b3deeadc66b722c6af6c7328e7605ba45c50e8ab7c50b42", "alt": "A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 to 2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; the curves below the axis climb slowly toward zero from the left and level off toward it on the right."}</metadata>
+<!-- figure g4-vff-escape from figs/G4/g4-vff-escape.py, function escape; fig:vff-escape -->
+<metadata id="m3-figure">{"name": "g4-vff-escape", "source": "figs/G4/g4-vff-escape.py", "function": "escape", "labels": ["fig:vff-escape"], "sha256": "9211b3534f452b042b3deeadc66b722c6af6c7328e7605ba45c50e8ab7c50b42", "alt": "A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 to 2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; the curves below the axis climb slowly toward zero from the left and level off toward it on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
