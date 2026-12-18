@@ -1,0 +1,11 @@
+key: paige1980
+type: article
+authors: [C. C. Paige]
+title: Accuracy and effectiveness of the Lanczos algorithm for the symmetric eigenproblem
+journal: Linear Algebra and its Applications
+volume: 34
+year: 1980
+pages: 235-258
+doi: 10.1016/0024-3795(80)90167-6
+open: false
+note: Proves that the Lanczos method in floating point finds every eigenvalue in the end, with the identity between the loss of orthogonality and the convergence of the Ritz values.

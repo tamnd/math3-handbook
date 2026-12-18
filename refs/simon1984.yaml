@@ -1,0 +1,12 @@
+key: simon1984
+type: article
+authors: [Horst D. Simon]
+title: The Lanczos algorithm with partial reorthogonalization
+journal: Mathematics of Computation
+volume: 42
+number: 165
+year: 1984
+pages: 115-142
+doi: 10.1090/S0025-5718-1984-0725988-X
+open: false
+note: Estimates the loss of orthogonality by a recurrence and reorthogonalizes only when it passes the square root of the unit roundoff.

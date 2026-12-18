@@ -1,0 +1,8 @@
+key: paige1971
+type: thesis
+authors: [C. C. Paige]
+title: The computation of eigenvalues and eigenvectors of very large sparse matrices
+school: University of London
+year: 1971
+open: false
+note: The PhD thesis that analysed the Lanczos method in floating point and showed that the loss of orthogonality comes with the convergence of a Ritz value.

@@ -1,0 +1,10 @@
+key: lehoucq1998
+type: book
+authors: [R. B. Lehoucq, D. C. Sorensen, C. Yang]
+title: "ARPACK Users' Guide: Solution of Large-Scale Eigenvalue Problems with Implicitly Restarted Arnoldi Methods"
+publisher: SIAM
+series: Software, Environments, and Tools
+year: 1998
+doi: 10.1137/1.9780898719628
+open: false
+note: The guide to ARPACK, the library of the implicitly restarted Arnoldi and Lanczos methods behind many eigenvalue routines of today.
