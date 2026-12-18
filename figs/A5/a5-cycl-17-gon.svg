@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.55pt" height="219.95pt" viewBox="0 0 357.55 219.95">
 <!-- figure a5-cycl-17-gon from figs/A5/a5-cycl-17-gon.py, function gon; fig:cycl-17-gon -->
-<metadata id="m3-figure">{"name": "a5-cycl-17-gon", "source": "figs/A5/a5-cycl-17-gon.py", "function": "gon", "labels": ["fig:cycl-17-gon"], "sha256": "427d1e5b5ff53b7360a361ca923cf783ca5b26fbec52ebf9e8c9f1f6ce8ec2a8", "alt": "Left: a horizontal axis with four circles. Each circle has a diameter from the point (0, 1) to a point (s, c), and crosses the axis at the two roots of x squared minus s x plus c. The first, large and grey, crosses at eta 0, about 1.56, and eta 1, about minus 2.56. Two black circles cross at xi 0, about 2.05, and at xi 1, about 0.34, with their partners. A small red circle crosses at lambda 0, about 1.86. Right: a unit circle with a regular 17-gon inscribed in red. A dashed vertical line at x = lambda 0 over 2 meets the circle at the first corner zeta."}</metadata>
+<metadata id="m3-figure">{"name": "a5-cycl-17-gon", "source": "figs/A5/a5-cycl-17-gon.py", "function": "gon", "labels": ["fig:cycl-17-gon"], "sha256": "26e72b74a5c6abd9521609464e89fd4ba3cb39926bfb18da3cf16ecd4b201647", "alt": "Left: a horizontal axis with four circles. Each circle has a diameter from the point (0, 1) to a point (s, c), and crosses the axis at the two roots of x squared minus s x plus c. The first, large and grey, crosses at eta 0, about 1.56, and eta 1, about minus 2.56. Two black circles cross at xi 0, about 2.05, and at xi 1, about 0.34, with their partners. A small red circle crosses at lambda 0, about 1.86. Right: a unit circle with a regular 17-gon inscribed in red. A dashed vertical line at x = lambda 0 over 2 meets the circle at the first corner zeta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,7 +134,7 @@
 <use xlink:href="#glyph-0-5" x="339.056" y="76.449"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="343.614" y="103.306"/>
+<use xlink:href="#glyph-0-6" x="342.651" y="97.168"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="282.012" y="212.656"/>

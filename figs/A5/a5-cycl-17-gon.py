@@ -81,5 +81,5 @@ def gon(a, b):
     b.point((x, 0))
     b.label((x, 0), r"\lambda_0/2", pos="below left", size="scriptsize", halo=True)
     b.point(pts[1], r"\zeta", pos="above right", color="accent", size="scriptsize")
-    b.point(pts[0], "1", pos="right", size="scriptsize")
+    b.point(pts[0], "1", pos="above right", size="scriptsize")   # above right, off the real axis
     b.view(-1.25, 1.3, -1.3, 1.3)
