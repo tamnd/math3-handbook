@@ -9,7 +9,7 @@ A natural transformation out of a hom-functor looks like a large object: a map a
 Let $F$ be a presheaf on $\mathcal{C}$, and let $X$ be an object. A natural transformation $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow F$ has a component $\alpha_X \colon \operatorname{Hom}(X, X) \to F(X)$, and $\operatorname{Hom}(X, X)$ has a special element, $1_X$.
 
 ::: theorem thm:yon-lemma (The Yoneda lemma)
-Let $\mathcal{C}$ be locally small, let $F$ be a presheaf on $\mathcal{C}$, and let $X$ be an object of $\mathcal{C}$.
+Let $\mathcal{C}$ be a locally small category, let $F$ be a presheaf on $\mathcal{C}$, and let $X$ be an object of $\mathcal{C}$.
 
 1. The map
 $$ \theta \colon \operatorname{Nat}(\operatorname{Hom}(-, X), F) \to F(X) , \qquad \alpha \mapsto \alpha_X(1_X) , $$
@@ -59,7 +59,7 @@ The lemma takes a different form in each category.
 The case $F = \operatorname{Hom}(-, Y)$ is important enough to state apart. It is the base of the next section.
 
 ::: corollary cor:yon-hom (Transformations between hom-functors)
-Let $\mathcal{C}$ be locally small. Each natural transformation $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, Y)$ is $\operatorname{Hom}(-, h)$, the composite with $h$, for exactly one morphism $h \colon X \to Y$, namely $h = \alpha_X(1_X)$.
+Let $\mathcal{C}$ be a locally small category. Each natural transformation $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, Y)$ is $\operatorname{Hom}(-, h)$, the composite with $h$, for exactly one morphism $h \colon X \to Y$, namely $h = \alpha_X(1_X)$.
 :::
 
 ::: proof
@@ -71,7 +71,7 @@ By @thm:yon-lemma, $\alpha = \alpha^h$ for exactly one $h \in \operatorname{Hom}
 Every statement about $\mathcal{C}$ has a dual statement about $\mathcal{C}^{\mathrm{op}}$ (@thm:cat-duality). A functor $G \colon \mathcal{C} \to \mathsf{Set}$ is a presheaf on $\mathcal{C}^{\mathrm{op}}$, and $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. So the lemma has a second form.
 
 ::: corollary cor:yon-covariant (The covariant Yoneda lemma)
-Let $\mathcal{C}$ be locally small, let $G \colon \mathcal{C} \to \mathsf{Set}$ be a functor, and let $A$ be an object. The map $\alpha \mapsto \alpha_A(1_A)$ is a bijection from $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ to $G(A)$. Its inverse sends $a \in G(A)$ to the transformation with the components $f \mapsto G(f)(a)$, for $f \colon A \to Y$.
+Let $\mathcal{C}$ be a locally small category, let $G \colon \mathcal{C} \to \mathsf{Set}$ be a functor, and let $A$ be an object. The map $\alpha \mapsto \alpha_A(1_A)$ is a bijection from $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ to $G(A)$. Its inverse sends $a \in G(A)$ to the transformation with the components $f \mapsto G(f)(a)$, for $f \colon A \to Y$.
 :::
 
 ::: proof

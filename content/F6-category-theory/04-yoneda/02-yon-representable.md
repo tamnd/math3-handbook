@@ -23,7 +23,7 @@ So a presheaf gives a set $F(X)$ for each object $X$, and for each $f \colon Y \
 ## Representable functors
 
 ::: definition def:yon-representable (Representable functor)
-Let $\mathcal{C}$ be locally small. A presheaf $F$ on $\mathcal{C}$ is **representable** when there are an object $A$ and a natural isomorphism $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$. The pair $(A, \alpha)$ is a representation of $F$, and $A$ represents $F$. In the same way, a functor $G \colon \mathcal{C} \to \mathsf{Set}$ is representable when it is naturally isomorphic to $\operatorname{Hom}(A, -)$ for some object $A$.
+Let $\mathcal{C}$ be a locally small category. A presheaf $F$ on $\mathcal{C}$ is **representable** when there are an object $A$ and a natural isomorphism $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$. The pair $(A, \alpha)$ is a representation of $F$, and $A$ represents $F$. In the same way, a functor $G \colon \mathcal{C} \to \mathsf{Set}$ is representable when it is naturally isomorphic to $\operatorname{Hom}(A, -)$ for some object $A$.
 :::
 
 The hom-functors are representable, with $\alpha$ the identity. The first interesting example is the power set.
@@ -49,7 +49,7 @@ The presheaf $\mathcal{T}$ of open sets on $\mathsf{Top}$ is represented by the 
 :::
 
 ::: proof
-Let $\chi \colon X \to S$ be any map. The inverse images of the open sets $\varnothing$ and $S$ are $\varnothing$ and $X$, which are open. So $\chi$ is continuous exactly when $\chi^{-1}(\{1\})$ is open. Hence $\chi \mapsto \chi^{-1}(1)$ is a bijection from the continuous maps $X \to S$ to the open sets of $X$, with the indicator function of $U$ as the inverse. The naturality is the computation in the proof of @prop:yon-power-set.
+Let $\chi \colon X \to S$ be any map. The inverse images of the open sets $\varnothing$ and $S$ are $\varnothing$ and $X$, which are open. So $\chi$ is continuous exactly when $\chi^{-1}(1)$ is open. Hence $\chi \mapsto \chi^{-1}(1)$ is a bijection from the continuous maps $X \to S$ to the open sets of $X$, with the indicator function of $U$ as the inverse. The naturality is the computation in the proof of @prop:yon-power-set.
 :::
 
 @fig:yon-sierpinski shows a space with three points and one of its open sets as a map to $S$.
@@ -58,7 +58,7 @@ Let $\chi \colon X \to S$ be any map. The inverse images of the open sets $\varn
 Left: the space $X = \{a, b, c\}$ with the open sets $\varnothing$, $\{a\}$, $\{a, b\}$ and $X$, drawn as nested boxes. Right: the Sierpiński space $S$, with its one open point $1$. The open set $U = \{a, b\}$ is the map $\chi_U$ with $\chi_U(a) = \chi_U(b) = 1$ and $\chi_U(c) = 0$, in the accent colour. The program lists the $29$ topologies on a set with three elements, and checks for each one that the continuous maps to $S$ and the open sets match by $\chi \mapsto \chi^{-1}(1)$.
 :::
 
-Representable functors are as common on both sides. In the next example, items 1 to 3 are covariant, and item 4 is a presheaf.
+Representable functors are as common among covariant functors as among presheaves. In the next example, items 1 to 3 are covariant functors, and item 4 is a presheaf.
 
 ::: example ex:yon-representable (Representable functors)
 1. *Groups.* The forgetful functor $U \colon \mathsf{Grp} \to \mathsf{Set}$ is represented by $\mathbb{Z}$. The map $\operatorname{Hom}(\mathbb{Z}, G) \to U(G)$, $\varphi \mapsto \varphi(1)$, is a bijection, since a homomorphism $\varphi$ is determined by $\varphi(1)$, and each $g \in G$ gives $n \mapsto g^n$. It is natural, since $\psi(\varphi(1)) = (\psi \circ \varphi)(1)$ for each homomorphism $\psi \colon G \to G'$.

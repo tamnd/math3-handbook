@@ -20,9 +20,9 @@ Let $\mathcal{C}$ be small. The functor $\mathsf{y}$ is fully faithful: for all 
 By @cor:yon-hom, each natural transformation $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ is $\operatorname{Hom}(-, h)$ for exactly one $h \colon X \to X'$. This says that the map is surjective and injective.
 :::
 
-So $\mathcal{C}$ is equivalent to the full subcategory of $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ on the presheaves isomorphic to some $\operatorname{Hom}(-, X)$, by @chk:eqv-criterion. These are the representable presheaves. A small category is, up to equivalence, a full subcategory of a category of functors to $\mathsf{Set}$, as a group is a group of permutations.
+So $\mathcal{C}$ is equivalent to the full subcategory of $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ on the presheaves isomorphic to some $\operatorname{Hom}(-, X)$, which are the representable presheaves. This follows from @thm:eqv-criterion, since $\mathsf{y}$ is fully faithful and each such presheaf is isomorphic to an object in its image. A small category is, up to equivalence, a full subcategory of a category of functors to $\mathsf{Set}$, as a group is a group of permutations.
 
-@fig:yon-embedding draws $\mathsf{y}$ for the category $\mathsf{2}$, with one morphism $a \colon 0 \to 1$. A presheaf on $\mathsf{2}$ is a map $F(a) \colon F(1) \to F(0)$. The presheaf $\mathsf{y}(0)$ is the map from $\operatorname{Hom}(1, 0) = \varnothing$ to $\operatorname{Hom}(0, 0) = \{1_0\}$, and $\mathsf{y}(1)$ is the map from $\{1_1\}$ to $\{a\}$. There is one natural transformation from $\mathsf{y}(0)$ to $\mathsf{y}(1)$, and none back, since no map goes from $\{1_1\}$ to $\varnothing$. These counts are the hom-sets of $\mathsf{2}$, as @thm:yon-embedding says.
+@fig:yon-embedding draws $\mathsf{y}$ for the category $\mathsf{2}$, with one morphism $a \colon 0 \to 1$. A presheaf on $\mathsf{2}$ is a map $F(a) \colon F(1) \to F(0)$. The presheaf $\mathsf{y}(0)$ is the map from $\operatorname{Hom}(1, 0) = \varnothing$ to $\operatorname{Hom}(0, 0) = \{1_0\}$, and $\mathsf{y}(1)$ is the map from $\{1_1\}$ to $\{a\}$. There is one natural transformation from $\mathsf{y}(0)$ to $\mathsf{y}(1)$, and none back, since no map goes from $\{1_1\}$ to $\varnothing$. These counts are the sizes of the hom-sets of $\mathsf{2}$, as @thm:yon-embedding says.
 
 ::: figure fig:yon-embedding {fig=f6-yon-embedding width=0.85}
 The Yoneda embedding of the category $\mathsf{2}$. Left: the category $\mathsf{2}$, with $a \colon 0 \to 1$. Right: its image. Each presheaf is drawn as two sets, $F(1)$ above and $F(0)$ below, with the map $F(a)$ down. The accent arrow is $\mathsf{y}(a)$, with the component $1_0 \mapsto a$ at the object $0$. The program lists the natural transformations between $\mathsf{y}(0)$ and $\mathsf{y}(1)$, in both directions and from each to itself, and finds $1$, $0$, $1$ and $1$, the sizes of the hom-sets of $\mathsf{2}$.
@@ -33,7 +33,7 @@ The Yoneda embedding of the category $\mathsf{2}$. Left: the category $\mathsf{2
 A fully faithful functor reflects isomorphisms (@lem:eqv-reflect). For the Yoneda embedding the proof works without any condition of size.
 
 ::: corollary cor:yon-iso (Objects with isomorphic hom-functors)
-Let $\mathcal{C}$ be locally small, and let $X$ and $X'$ be objects. Then $X \cong X'$ exactly when $\operatorname{Hom}(-, X) \cong \operatorname{Hom}(-, X')$. More precisely, each natural isomorphism $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ is $\operatorname{Hom}(-, h)$ for exactly one isomorphism $h \colon X \to X'$.
+Let $\mathcal{C}$ be a locally small category, and let $X$ and $X'$ be objects. Then $X \cong X'$ exactly when $\operatorname{Hom}(-, X) \cong \operatorname{Hom}(-, X')$. More precisely, each natural isomorphism $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ is $\operatorname{Hom}(-, h)$ for exactly one isomorphism $h \colon X \to X'$.
 :::
 
 ::: proof
@@ -42,11 +42,11 @@ If $h$ is an isomorphism, $\operatorname{Hom}(-, h^{-1})$ is an inverse of $\ope
 
 So an object is fixed up to isomorphism by the morphisms into it, with their composites. The morphisms out of it do the same, by @cor:yon-covariant applied in the same way. This is the precise form of the sentence at the start of the chapter.
 
-## Groups and posets
+## Groups, posets and graphs
 
 For the two categories of @sec:yon-cayley, the theorem gives back the two embeddings.
 
-::: example ex:yon-embedding (The embedding for groups and posets)
+::: example ex:yon-embedding (The embedding for groups, posets and graphs)
 1. *Groups.* Let $\mathcal{C} = \mathsf{B}G$. Then $\mathsf{y}(\ast)$ is $G$ with $G$ acting on the right by multiplication, and the natural transformations $\mathsf{y}(\ast) \Rightarrow \mathsf{y}(\ast)$ are the maps $\sigma \colon G \to G$ with $\sigma(h g) = \sigma(h) g$. By @thm:yon-embedding they are the maps $\mathsf{y}(g) = \lambda_g$, one for each $g$, and $\mathsf{y}$ preserves composites, so $g \mapsto \lambda_g$ is an isomorphism onto them. This is @thm:yon-cayley. Each $\lambda_g$ is a bijection of $G$, so $G$ is isomorphic to a subgroup of $S_G$, which is Cayley's theorem.
 2. *Posets.* Let $\mathcal{C}$ be the category of a poset $P$. Then $\mathsf{y}(x)(y)$ has one element when $y \le x$ and none otherwise. So $\mathsf{y}(x)$ is the down-set $\mathord{\downarrow} x$, written as a presheaf as in @ex:yon-lemma. Between two such presheaves there is at most one natural transformation, and there is one exactly when the first down-set lies in the second. So @thm:yon-embedding says that $x \le x'$ exactly when $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$. This is @prop:yon-down-sets.
 3. *Graphs.* On the parallel pair, $\mathsf{y}(0)$ is one vertex and $\mathsf{y}(1)$ is one edge with two different ends. There are two morphisms of graphs from $\mathsf{y}(0)$ to $\mathsf{y}(1)$, which send the vertex to the source or to the target of the edge. They are $\mathsf{y}(u)$ and $\mathsf{y}(v)$.

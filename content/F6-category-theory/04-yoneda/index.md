@@ -2,7 +2,7 @@
 title: The Yoneda lemma
 ---
 
-An object of a category has no inside. A set has elements and a group has a multiplication table, but an object $X$ of an abstract category is only a point that arrows enter and leave. This chapter shows that the arrows are enough. An object is known, up to isomorphism, by the morphisms into it from all the other objects. @fig:yon-cayley draws the idea for a group, where it is Cayley's theorem.
+An object of a category has no inside. A set has elements and a group has a multiplication table, but an object $X$ of an abstract category is only a point that arrows enter and leave. This chapter shows that the arrows are enough. An object is known, up to isomorphism, by the morphisms into it from all objects, itself included. @fig:yon-cayley draws the idea for a group, where it is Cayley's theorem.
 
 ::: figure fig:yon-cayley {fig=f6-yon-cayley width=0.85}
 The group $S_3$, with $s = (1\,2)$ and $t = (1\,2\,3)$, acts on its own six elements by left multiplication. Left: the permutation $h \mapsto s h$. Right: the permutation $h \mapsto t h$. Each element is a permutation of the six elements, as in Cayley's theorem. The program computes all six permutations, and checks that $g \mapsto (h \mapsto g h)$ is an injective homomorphism $S_3 \to S_6$ and that each left multiplication commutes with each right multiplication.

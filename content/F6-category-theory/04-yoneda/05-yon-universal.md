@@ -9,7 +9,7 @@ Earlier volumes defined several objects by what maps out of them or into them do
 By the Yoneda lemma, a natural transformation $\operatorname{Hom}(-, A) \Rightarrow F$ is one element $a \in F(A)$. The transformation $\alpha^a$ sends $f \colon Y \to A$ to $F(f)(a)$. It is an isomorphism exactly when each of its maps is a bijection, and this is a property of the pair $(A, a)$.
 
 ::: definition def:yon-universal-element (Universal element)
-Let $\mathcal{C}$ be locally small, and let $F$ be a presheaf on $\mathcal{C}$. A **universal element** of $F$ is a pair $(A, a)$ of an object $A$ and an element $a \in F(A)$ such that for each object $Y$ and each $y \in F(Y)$ there is exactly one morphism $f \colon Y \to A$ with $F(f)(a) = y$. For a functor $G \colon \mathcal{C} \to \mathsf{Set}$, a universal element is a pair $(A, a)$ with $a \in G(A)$ such that for each $Y$ and $y \in G(Y)$ there is exactly one $f \colon A \to Y$ with $G(f)(a) = y$.
+Let $\mathcal{C}$ be a locally small category, and let $F$ be a presheaf on $\mathcal{C}$. A **universal element** of $F$ is a pair $(A, a)$ of an object $A$ and an element $a \in F(A)$ such that for each object $Y$ and each $y \in F(Y)$ there is exactly one morphism $f \colon Y \to A$ with $F(f)(a) = y$. For a functor $G \colon \mathcal{C} \to \mathsf{Set}$, a universal element is a pair $(A, a)$ with $a \in G(A)$ such that for each $Y$ and $y \in G(Y)$ there is exactly one $f \colon A \to Y$ with $G(f)(a) = y$.
 :::
 
 ::: proposition prop:yon-universal (Universal elements are representations)
