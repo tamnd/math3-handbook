@@ -2,7 +2,7 @@
 title: Vector bundles
 ---
 
-Stand a copy of the real line upright at each point of a circle. The lines fill a cylinder, panel (a) of @fig:vbd-opening. Now let the lines turn slowly as we go round, so that after one turn each line has turned upside down. They fill a Möbius band, panel (b). Near each point the two pictures look alike: a short arc of the circle with a line over each point, that is, a strip. The difference is global. On the cylinder the line at height $1$ runs once round without meeting the circle. On the band each line that we draw round must cross the circle, as the curve in panel (b) does.
+Stand a copy of the real line upright at each point of a circle. The lines fill a cylinder, panel (a) of @fig:vbd-opening. Now let the lines turn slowly as we go round, so that after one turn each line has turned upside down. They fill a Möbius band, panel (b). Near each point the two pictures look alike: a short arc of the circle with a line over each point, that is, a strip. The difference is global. On the cylinder the line at height $1$ runs once round without meeting the circle. On the band each curve that runs once round and meets each line once must cross the circle, as the curve in panel (b) does.
 
 ::: figure fig:vbd-opening {fig=g4-vbd-opening width=1.0}
 (a) The cylinder $S^1 \times \mathbb{R}$ as a family of lines over the circle, with the section at height $1$, which has no zero. (b) The Möbius band, in which the line turns over once as we go round, with a section that crosses the zero section, the circle in the middle.

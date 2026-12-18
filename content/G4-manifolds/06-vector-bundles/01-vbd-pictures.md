@@ -31,7 +31,7 @@ A section of $E_0$ or $E_1$ is a map $s \colon S^1 \to E$ with $\pi(s(p)) = p$ f
 ::: example ex:vbd-mobius-section (Each section of the band vanishes)
 Let $s \colon S^1 \to E_1$ be a continuous section. For each $t$ write $s(\cos t, \sin t) = [t, f(t)]$, with the height $f(t)$ taken at the angle $t$. Near each $t$ the function $f$ is the second component of $\Phi_J \circ s$ for an arc $J$, so $f$ is continuous. The angle $t + 2\pi$ names the same point, so $[t + 2\pi, f(t + 2\pi)] = [t, f(t)] = [t + 2\pi, -f(t)]$, and
 $$ f(t + 2\pi) = -f(t) . $$
-If $f(0) = 0$, then $s$ vanishes at $(1, 0)$. If not, $f(0)$ and $f(2\pi)$ have opposite signs, and $f$ has a zero in $(0, 2\pi)$ by the intermediate value theorem. In both cases $s(p) = 0$ at some point $p$. In panel (b) of @fig:vbd-opening, $f(t) = \cos(t/2)$, which vanishes at $t = \pi$.
+If $f(0) = 0$, then $s$ vanishes at $(1, 0)$. If not, $f(0)$ and $f(2\pi)$ have opposite signs, and $f$ has a zero in $(0, 2\pi)$ by the intermediate value theorem. In both cases $s(p) = 0$ at some point $p$. In panel (b) of @fig:vbd-opening, $f(t) = 0.8\cos(t/2)$, which vanishes at $t = \pi$.
 :::
 
 So the cylinder and the band are different, though they agree near each point. A map $F \colon E_0 \to E_1$ with $\pi \circ F = \pi$ that is a linear isomorphism on each fibre would send the section $(p, 1)$ to a section of $E_1$ with no zero. So there is no such map, even a merely continuous one.

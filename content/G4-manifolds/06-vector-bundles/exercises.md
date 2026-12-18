@@ -103,7 +103,7 @@ Replace the chart $\varphi_S$ of $S^2$ by $\bar\varphi_S = \rho \circ \varphi_S$
 :::
 
 ::: exercise exr:vbd-steenrod {level=4 source=steenrod1951}
-Read the first sections of Part I of Steenrod's *The Topology of Fibre Bundles* [@steenrod1951], on coordinate bundles, and the section on bundles over spheres. How does Steenrod write the coordinate transformations $g_{ji}$, and which conditions does he ask of them? Compare them with @eq:vbd-cocycle. How does he build a bundle from given coordinate transformations? What is his characteristic map of a bundle over $S^n$, and how is it related to the clutching function of @def:vbd-clutching?
+Read the first sections of Part I of Steenrod's *The Topology of Fibre Bundles* [@steenrod1951], on coordinate bundles, and the section of Part II on bundles over spheres. How does Steenrod write the coordinate transformations $g_{ji}$, and which conditions does he ask of them? Compare them with @eq:vbd-cocycle. How does he build a bundle from given coordinate transformations? What is his characteristic map of a bundle over $S^n$, and how is it related to the clutching function of @def:vbd-clutching?
 :::
 
 ::: exercise exr:vbd-milnorstasheff {level=4 source=milnorstasheff1974}

@@ -7,4 +7,4 @@ publisher: Princeton University Press
 address: Princeton
 year: 1951
 open: false
-note: The first book on fibre bundles. Part I defines coordinate bundles with their coordinate transformations, builds a bundle from given transformations, and classifies the bundles over spheres by their characteristic maps.
+note: The first book on fibre bundles. Part I defines coordinate bundles with their coordinate transformations and builds a bundle from given transformations. Part II classifies the bundles over spheres by their characteristic maps.
