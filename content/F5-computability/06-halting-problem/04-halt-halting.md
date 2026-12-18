@@ -39,7 +39,7 @@ $e \in K$ exactly when $\pi(e, e) \in K_0$. If $\chi_{K_0}$ were computable, so 
 
 The proof of @prop:halt-pairs is the first reduction of the volume: a question about $K$ becomes a question about $K_0$ through a computable map, and an answer for $K_0$ would give an answer for $K$. Chapter 7 makes this into the theory of reductions.
 
-By @thm:turm-equivalence the same holds for Turing machines. Whether a Turing machine halts on a given tape is not decidable by a Turing machine, nor by any register program, nor, by the Church-Turing thesis of Chapter 4, by any algorithm. Each fixed program has a decidable halting set in a trivial sense: $\{ x : \varphi_e(x) \downarrow \}$ is either decidable or not, and for many $e$ it is, for instance for every $e$ whose program has no backward jump. What the theorem rules out is one algorithm for all $e$. It does not say that some particular $e$ and $x$ have no answer: the run of $P_e$ on $x$ either halts or not. It says that no single method finds the answer in every case.
+By @thm:turm-equivalence the same holds for Turing machines. Whether a Turing machine halts on a given tape is not decidable by a Turing machine, nor by any register program, nor, by the Church-Turing thesis of Chapter 4, by any algorithm. For a fixed $e$ the set $W_e$ may well be decidable, for instance when $P_e$ has no backward jump. What the theorem rules out is one algorithm for all $e$. It does not say that some particular $e$ and $x$ have no answer: the run of $P_e$ on $x$ either halts or not. It says that no single method finds the answer in every case.
 
 Mathlib proves the form for codes and the fixed input $n$: `ComputablePred.halting_problem n` states that the predicate "the code $c$ halts on $n$" is not computable.
 

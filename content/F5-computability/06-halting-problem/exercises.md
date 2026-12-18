@@ -48,7 +48,7 @@ Section 8 of Turing's paper proves that no machine decides whether a machine is 
 :::
 
 ::: exercise exr:halt-rado1962 {level=4 source=rado1962}
-Radó's paper proves that $\Sigma$ is not computable. Give a short proof of this fact alone. Suppose that $\Sigma$ is computable, take a machine with $C$ states that computes $x \mapsto \Sigma(2x) + 1$, put $\mathrm{Wr}_x$ of @thm:halt-busy-beaver in front of it, and use $\Sigma(n + 1) > \Sigma(n)$ (@chk:turm-busy-beaver) for a suitable $x$.
+Radó's paper proves that $\Sigma$ is not computable. Give a short proof of this weaker fact. Suppose that $\Sigma$ is computable, take a machine with $C$ states that computes $x \mapsto \Sigma(2x) + 1$, put $\mathrm{Wr}_x$ of @thm:halt-busy-beaver in front of it, and choose $x$ well.
 :::
 
 ::: exercise exr:halt-compute {level=2 compute=true}

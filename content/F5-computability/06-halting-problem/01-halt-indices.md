@@ -28,7 +28,7 @@ Let $\operatorname{pad}(e)$ be the number of $P_e$ followed by one $\mathrm{halt
 On codes, $\operatorname{pad}$ replaces the innermost $0$ of $e = 1 + \pi(a_1, 1 + \pi(a_2, \dots 1 + \pi(a_n, 0)))$ by $\operatorname{code}(0) = 1$. Since $\pi(m, n)$ increases with $n$, each level of the nesting increases, and $\operatorname{pad}(e) > e$. The function is primitive recursive by @prop:prec-coding: it decodes $e$, appends $0$ and codes again, with loops bounded by the length of $e$.
 :::
 
-Chapter 1 asked for infinitely many indices in @exr:rgm-padding; the lemma adds that a primitive recursive function produces them, and that it increases. Chapter 8 uses this form in the recursion theorem.
+Chapter 1 asked for infinitely many indices in @exr:rgm-padding; the **padding lemma** adds that a primitive recursive function produces them, and that it increases. Chapter 8 uses this form in the recursion theorem.
 
 ::: check chk:halt-indices
 1. Which programs of @fig:halt-numbering compute the constant $0$, and which the constant $1$?

@@ -6,7 +6,7 @@ Programmers meet the halting problem every day, in a weaker form. A compiler wou
 
 ## Rules of shape
 
-The first way is a rule about the shape of the code, which the tool checks without running it. Go rejects a function with a result whose body can reach its end without a `return`. The language specification decides this by the shape of the statements alone: a `for` loop with no condition and no `break` counts as an end, and an `if` that returns in both branches counts too. The rule is safe, since a function it accepts never falls off its end, and it is incomplete. It rejects `for i := 0; i < 1; i++ { return i }` at the end of a body, although that loop always returns, since the reason lies in the values and not in the shape. No rule could be safe and complete at once. It would decide whether the end of a body can be reached, and with it the halting problem: put any program before the end.
+The first way is a rule about the shape of the code, which the tool checks without running it. Go rejects a function with a result whose body can reach its end without a `return`. The language specification decides this by the shape of the statements: a `for` loop with no condition and no `break` counts as an end, and an `if` that returns in both branches counts too. The rule is safe, since a function it accepts never falls off its end, and it is incomplete. It rejects `for i := 0; i < 1; i++ { return i }` at the end of a body, although that loop always returns, since the reason lies in the values and not in the shape. No rule could be safe and complete at once. It would decide whether the end of a body can be reached, and with it the halting problem: put any program before the end.
 
 ## Termination checkers
 

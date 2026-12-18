@@ -1586,6 +1586,9 @@ symbols:
     meaning: the complete graph on n vertices, as K_n
     concept: complete-graph
     volume: D1
+    local:
+      - scope: F5/06-halting-problem
+        meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -1826,6 +1829,8 @@ symbols:
         meaning: the potential of a data structure D, a number that is at least 0 and is 0 for the start state
       - scope: C1/10-one-step-methods
         meaning: the increment function of a one-step method, as Phi(t, y; h)
+      - scope: F5/06-halting-problem
+        meaning: the universal function of one argument, Phi_1(e, x)
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -3411,6 +3416,9 @@ symbols:
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
     concept: pivot-growth-factor
     volume: C3
+    local:
+      - scope: F5
+        meaning: the domain of phi_e, the set of inputs on which P_e halts, as W_e
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -4612,6 +4620,23 @@ symbols:
   - latex: 'T_k(e, x, s)'
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
+    volume: F5
+  # F5 Computability, Chapter 6
+  - latex: '\operatorname{pad}(e)'
+    meaning: the number of P_e followed by one halt, an index of the same function
+    concept: padding-lemma
+    volume: F5
+  - latex: '\Phi_k(e, x)'
+    meaning: the universal function of k arguments, phi^(k)_e(x)
+    concept: universal-function
+    volume: F5
+  - latex: 's^m_n(e, a)'
+    meaning: the number of P_e with its first m inputs fixed to a
+    concept: smn-theorem
+    volume: F5
+  - latex: 'K'
+    meaning: the halting set, the numbers e with phi_e(e) defined
+    concept: halting-set
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
