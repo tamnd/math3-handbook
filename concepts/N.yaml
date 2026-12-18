@@ -6555,6 +6555,7 @@
     vi: hàm dịch chuyển
   forms:
     en: [displacement]
+    vi: [độ dịch chuyển]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [poincare-map]
   mathlib: none
@@ -6573,6 +6574,7 @@
     vi: rẽ nhánh trên tới hạn
   forms:
     en: [supercritical, supercritical bifurcations]
+    vi: [trên tới hạn]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [first-lyapunov-coefficient]
   mathlib: none
@@ -6582,6 +6584,7 @@
     vi: rẽ nhánh dưới tới hạn
   forms:
     en: [subcritical, subcritical bifurcations]
+    vi: [dưới tới hạn]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [first-lyapunov-coefficient]
   mathlib: none
@@ -6600,6 +6603,7 @@
     vi: rẽ nhánh nhân đôi chu kỳ
   forms:
     en: [flip bifurcations, period-doubling bifurcation, period-doubling bifurcations]
+    vi: [rẽ nhánh lật]
   home: N10/05-bifurcations/05-bif-flip
   prerequisites: [bifurcation, periodic-point]
   mathlib: none
@@ -6618,6 +6622,7 @@
     vi: cộng hưởng mạnh
   forms:
     en: [strong resonances]
+    vi: [các cộng hưởng mạnh]
   home: N10/05-bifurcations/06-bif-neimark-sacker
   prerequisites: [neimark-sacker-bifurcation]
   mathlib: none
@@ -6627,6 +6632,7 @@
     vi: rẽ nhánh toàn cục
   forms:
     en: [global bifurcations, global]
+    vi: [toàn cục]
   home: N10/05-bifurcations/07-bif-global
   prerequisites: [bifurcation, periodic-orbit]
   mathlib: none
