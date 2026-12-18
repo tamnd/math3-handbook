@@ -1,0 +1,9 @@
+title: Tích tensor của các môđun
+budget: 28
+concepts: [balanced-map, tensor-product-modules, extension-of-scalars, algebra-over-ring, tensor-product-algebras]
+figures: [a6-tnsm-opening, a6-tnsm-construction, a6-tnsm-cyclic, a6-tnsm-torsion, a6-tnsm-not-left-exact, a6-tnsm-scalars, a6-tnsm-kronecker, a6-tnsm-cc, a6-tnsm-fields, a6-tnsm-inseparable]
+sources: [whitney1938, grassmann1844, lang2002, lam1999, dummitfoote2004, mathlib2026]
+source: content/A6-modules/05-tensor-modules/chapter.yaml
+source_hash: "313b28d8"
+translator: agent
+reviewed_by: ""

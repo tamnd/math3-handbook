@@ -4287,7 +4287,7 @@
     vi: mở rộng vô hướng
   forms:
     en: [base change]
-    vi: [đổi cơ sở]
+    vi: [đổi vành cơ sở]
   home: A6/05-tensor-modules/05-tnsm-scalars
   prerequisites: [tensor-product-modules]
   mathlib: LinearMap.baseChange
