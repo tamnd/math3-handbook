@@ -4,7 +4,7 @@ title: The Hermite normal form
 
 ## Row moves only
 
-The Smith normal form uses moves on rows and on columns. Row moves keep the subgroup spanned by the rows: if $H = UA$ with $U$ invertible over $\mathbb{Z}$, each row of $H$ is an integer combination of the rows of $A$, and each row of $A = U^{-1}H$ is one of the rows of $H$. With row moves only we cannot reach a diagonal matrix in general, but we can reach a staircase, and with one more rule the staircase is unique. A2 met the staircase over $F[x]$ in @sec:rcf-smith, and Chapter 8 of A4 used an unreduced one to find orders in @alg:modh-quotient-order.
+The Smith normal form uses moves on rows and on columns. Row moves keep the subgroup spanned by the rows: if $H = UA$ with $U$ invertible over $\mathbb{Z}$, each row of $H$ is an integer combination of the rows of $A$, and each row of $A = U^{-1}H$ is an integer combination of the rows of $H$. With row moves only we cannot reach a diagonal matrix in general, but we can reach a staircase, and with one more rule the staircase is unique. A2 met the staircase over $F[x]$ in @sec:rcf-smith, and Chapter 8 of A4 used an unreduced one to find orders in @alg:modh-quotient-order.
 
 ::: definition def:pidm-hermite-form (Hermite normal form)
 An $m \times n$ integer matrix $H$ is in **Hermite normal form** when, for some $r \geq 0$:
@@ -152,7 +152,7 @@ for i := range c {
 }
 ```
 
-The tests check @ex:pidm-system with the matrices $P$ and $Q$ found by hand. On a few more systems they check that $x_0$ solves the system and that $A$ kills each vector of the kernel basis, and on $200$ random systems of size $2 \times 2$ they compare the answer with a search for solutions in a box.
+The tests check @ex:pidm-system with the matrices $P$ and $Q$ found by hand. On a few more systems they check that $x_0$ solves the system and that $A$ kills each vector of the kernel basis, and on $200$ random systems of size $2 \times 2$ with nonzero determinant they compare the answer with a search for solutions in a box.
 
 ::: check chk:pidm-hermite
 1. Find the Hermite normal form of $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$.

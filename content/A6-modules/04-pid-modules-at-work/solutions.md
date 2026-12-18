@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:pidm-abelian
-1. Use $e_3 = -e_1 - e_2$. Then $6e_3 = 0$ gives $6e_1 + 6e_2 = 0$, that is, $2e_2 = 0$, since $6e_1 = 0$ and $4e_2 = 0$. So the group is $\langle e_1, e_2 \mid 2e_1, 2e_2 \rangle = \mathbb{Z}/2 \oplus \mathbb{Z}/2$, and the Smith normal form of the $4 \times 3$ relations matrix is $\operatorname{diag}(1, 2, 2)$.
+1. Use $e_3 = -e_1 - e_2$. Then $6e_3 = 0$ gives $6e_1 + 6e_2 = 0$, that is, $2e_2 = 0$, since $6e_1 = 0$ and $4e_2 = 0$. So the group is $\langle e_1, e_2 \mid 2e_1, 2e_2 \rangle = \mathbb{Z}/2 \oplus \mathbb{Z}/2$, and the Smith normal form of the $3 \times 4$ relations matrix is $\operatorname{diag}(1, 2, 2)$ followed by a column of zeros.
 2. $(16)$, $(2, 8)$, $(4, 4)$, $(2, 2, 4)$ and $(2, 2, 2, 2)$, one for each partition of $4$.
 3. The elements of order dividing $2$ form $(\mathbb{Z}/2)^3$, so $7$ have order $2$. Only $\mathbb{Z}/30$ has elements of order $5$, and it has $4$ of them.
 :::
@@ -59,7 +59,7 @@ Subtract twice column $1$ from columns $2$ and $3$, then add $3$ times row $1$ t
 :::
 
 ::: solution exr:pidm-relations-two
-The relations matrix $\begin{pmatrix} 2 & 4 \\ 6 & 2 \end{pmatrix}$ has $\Delta_1 = 2$ and $|\det| = 20$, so its form is $\operatorname{diag}(2, 10)$ and the group is $\mathbb{Z}/2 \oplus \mathbb{Z}/10$.
+The relations matrix $\begin{pmatrix} 2 & 6 \\ 4 & 2 \end{pmatrix}$, with one column for each relation, has $\Delta_1 = 2$ and $|\det| = 20$, so its form is $\operatorname{diag}(2, 10)$ and the group is $\mathbb{Z}/2 \oplus \mathbb{Z}/10$.
 :::
 
 ::: solution exr:pidm-hermite-two

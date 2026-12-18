@@ -74,7 +74,7 @@ For $n \geq 3$, $K(C_n) \cong \mathbb{Z}/n$.
 :::
 
 ::: proof
-Delete the vertex $n$ of the cycle $1, 2, \dots, n$. The matrix $L_n$ is the $(n-1) \times (n-1)$ matrix with $2$ on the diagonal, $-1$ just above and below it, and $0$ elsewhere, since the vertices $1, \dots, n - 1$ form a path. Delete its first row and its last column. What remains is upper triangular with $-1$ on the diagonal, so it has determinant $\pm 1$, and $\Delta_{n-2} = 1$. So $d_1 = \dots = d_{n-2} = 1$. Expanding along the last row shows that the determinant $t_m$ of this tridiagonal matrix of size $m$ satisfies $t_m = 2t_{m-1} - t_{m-2}$, with $t_1 = 2$ and $t_2 = 3$, so $t_m = m + 1$ and $\det L_n = n$. Hence $d_{n-1} = n$ and $K(C_n) \cong \mathbb{Z}/n$.
+Delete the vertex $n$ of the cycle $1, 2, \dots, n$. The matrix $L_n$ is the $(n-1) \times (n-1)$ matrix with $2$ on the diagonal, $-1$ directly above and below it, and $0$ elsewhere, since the vertices $1, \dots, n - 1$ form a path. Delete its first row and its last column. What remains is upper triangular with $-1$ on the diagonal, so it has determinant $\pm 1$, and $\Delta_{n-2} = 1$. So $d_1 = \dots = d_{n-2} = 1$. Expanding along the last row shows that the determinant $t_m$ of this tridiagonal matrix of size $m$ satisfies $t_m = 2t_{m-1} - t_{m-2}$, with $t_1 = 2$ and $t_2 = 3$, so $t_m = m + 1$ and $\det L_n = n$. Hence $d_{n-1} = n$ and $K(C_n) \cong \mathbb{Z}/n$.
 :::
 
 ::: proposition prop:pidm-complete (The critical group of a complete graph)
@@ -109,7 +109,7 @@ The stable configuration that a run ends at does not depend on the order of the 
 A stable configuration $c$ on the vertices $v \neq q$ is **recurrent** when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
 :::
 
-This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when the fire has reached more of its edges than it has chips, and $c$ is recurrent when the fire reaches every vertex. Dhar showed that these are the configurations that return again and again when chips are added at random and the result is stabilized, which explains the name.
+This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when it has at least as many chips as it has edges that the fire has not yet reached, and $c$ is recurrent when the fire reaches every vertex. Dhar showed that these are the configurations that return again and again when chips are added at random and the result is stabilized, which explains the name.
 
 ::: theorem thm:pidm-recurrent-group (The recurrent configurations)
 Let $G$ be connected, with a sink $q$. Each coset of $L_q\mathbb{Z}^{n-1}$ in $\mathbb{Z}^{n-1}$ contains exactly one recurrent configuration. So the number of recurrent configurations is $|K(G)| = \det L_q$.

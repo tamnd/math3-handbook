@@ -41,7 +41,7 @@ Let $G$ be the square $1, 2, 3, 4$ with the diagonal $13$.
 :::
 
 ::: exercise exr:pidm-jordan-four {level=2}
-A $4 \times 4$ complex matrix $A$ has the invariant factors $1, 1, x - 2, (x - 2)(x - 3)^2$.
+For a $4 \times 4$ complex matrix $A$, the Smith normal form of $xI - A$ is $\operatorname{diag}(1, 1, x - 2, (x - 2)(x - 3)^2)$.
 
 1. Find the characteristic and the minimal polynomial of $A$.
 2. Find the rational form and the Jordan form of $A$.

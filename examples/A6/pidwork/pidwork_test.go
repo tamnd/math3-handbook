@@ -251,6 +251,7 @@ func TestSolveRandom(t *testing.T) {
 				}
 			}
 		}
+		// Only for det != 0: then every solution lies in the box, since |x|, |y| <= 2 * 4 * 4.
 		if found != (err == nil) && Det(Ints(a)).Sign() != 0 {
 			t.Errorf("%v x = %v: search %v, Solve error %v", a, b, found, err)
 		}
@@ -296,7 +297,7 @@ func TestCritical(t *testing.T) {
 func TestWheels(t *testing.T) {
 	F := []int64{0, 1}
 	L := []int64{2, 1}
-	for i := 2; i <= 13; i++ {
+	for i := 2; i <= 24; i++ {
 		F = append(F, F[i-1]+F[i-2])
 		L = append(L, L[i-1]+L[i-2])
 	}
@@ -312,7 +313,7 @@ func TestWheels(t *testing.T) {
 		if len(got) != 2 || got[0] != want[0] || got[1] != want[1] {
 			t.Errorf("K(W_%d) = %v, want %v", n, got, want)
 		}
-		if order.Int64() != L[2*n%len(L)]-2 && 2*n < len(L) {
+		if order.Int64() != L[2*n]-2 {
 			t.Errorf("W_%d: order %v", n, order)
 		}
 		t.Logf("K(W_%d) = %v, order %v", n, got, order)
@@ -377,6 +378,10 @@ func TestChipFiring(t *testing.T) {
 	}
 }
 
+var want360 = map[string][2]int64{
+	"[360]": {1, 2}, "[3 120]": {1, 8}, "[2 180]": {3, 2}, "[6 60]": {3, 8}, "[2 2 90]": {7, 2}, "[2 6 30]": {7, 8},
+}
+
 func TestAbelianGroups(t *testing.T) {
 	g := AbelianGroups(360)
 	if len(g) != 6 {
@@ -396,10 +401,15 @@ func TestAbelianGroups(t *testing.T) {
 		if p != 360 {
 			t.Errorf("%v: order %d", d, p)
 		}
-		// Against the Smith form of the diagonal matrix.
-		st := smith.StructureOf([][]int64{{d[len(d)-1]}})
-		_ = st
-		t.Logf("%v: %v", d, OrderCounts(d))
+		// The lists and the counts of prop:pidm-count-360.
+		want, ok := want360[fmt.Sprint(d)]
+		if !ok {
+			t.Errorf("%v: not one of the six lists", d)
+			continue
+		}
+		if c := OrderCounts(d); c[2] != want[0] || c[3] != want[1] {
+			t.Errorf("%v: %d elements of order 2 and %d of order 3, want %v", d, c[2], c[3], want)
+		}
 	}
 	// Z/2 + Z/2 + Z/90 has 7 elements of order 2; Z/360 has 1.
 	if c := OrderCounts([]int64{2, 2, 90}); c[2] != 7 || c[1] != 1 {

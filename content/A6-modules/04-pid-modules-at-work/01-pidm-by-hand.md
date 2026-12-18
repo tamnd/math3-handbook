@@ -8,7 +8,7 @@ Let $R$ be a principal ideal domain. By @thm:snf-smith every $n \times k$ matrix
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 where $r$ is the rank of $D$. A summand $R/(d_i)$ with $d_i$ a unit is $0$.
 
-This section runs the algorithm by hand on five matrices. We use the moves of @def:snf-equivalent: swap two rows or two columns, add a multiple of one row (or column) to another, and multiply a row or a column by a unit. We write $R_i$ for row $i$ and $C_j$ for column $j$, so that $R_2 - 4R_1$ means "subtract $4$ times row $1$ from row $2$". The product of the row moves, applied to $I_n$ in the same order, is $P$, and the product of the column moves, applied to $I_k$, is $Q$. Keep the two lists apart, since row moves and column moves act on different sides.
+This section runs the algorithm by hand on five matrices. We use the elementary operations of A4, which give a matrix equivalent to the first in the sense of @def:snf-equivalent: swap two rows or two columns, add a multiple of one row (or column) to another, and multiply a row or a column by a unit. We write $R_i$ for row $i$ and $C_j$ for column $j$, so that $R_2 - 4R_1$ means "subtract $4$ times row $1$ from row $2$". The product of the row moves, applied to $I_n$ in the same order, is $P$, and the product of the column moves, applied to $I_k$, is $Q$. Keep the two lists apart, since row moves and column moves act on different sides.
 
 To check a result, use @prop:snf-minors. Let $\Delta_j(A)$ be a gcd of the $j \times j$ minors of $A$. Then $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, so $d_1 \sim \Delta_1$ and $d_j \sim \Delta_j / \Delta_{j-1}$ while $\Delta_{j-1} \neq 0$. @fig:pidm-opening shows the first run.
 
@@ -26,7 +26,7 @@ $$ P = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 1 \\ 0 & -3 & 2 \end{pmatrix}, \qqu
 The minors agree: $\Delta_1 = 2$, the $2 \times 2$ minors are $8$, $12$ and $24$ with gcd $4 = 2 \cdot 2$, and $\Delta_3 = 48 = 2 \cdot 2 \cdot 12$. So $\mathbb{Z}/2 \oplus \mathbb{Z}/4 \oplus \mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12$.
 :::
 
-The move $C_2 + C_3$ brings $4$ and $6$ into one column, so that Euclid's algorithm can work on them. A diagonal matrix that is not in Smith form always needs such a move, since no other nonzero entry shares a row or a column with a diagonal entry.
+The move $C_2 + C_3$ brings $4$ and $6$ into one column, so that Euclid's algorithm can work on them. A diagonal matrix such as $\operatorname{diag}(2, 3)$, whose entries cannot be put in a chain of divisors by swaps and sign changes, always needs such a move, since no other nonzero entry shares a row or a column with a diagonal entry.
 
 ::: example ex:pidm-unimodular-block (A matrix with a unit entry)
 Let $A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$. The entry $1$ in the corner clears its row and its column: $R_2 - 4R_1$, $R_3 - 7R_1$, $C_2 - 2C_1$, $C_3 - 3C_1$. What remains is the block $\begin{pmatrix} -3 & -6 \\ -6 & -11 \end{pmatrix}$, and $R_3 - 2R_2$ turns its second row into $(0, 1)$. Swap $R_2$ and $R_3$, swap $C_2$ and $C_3$, clear with $R_3 + 6R_2$, and change the sign of $R_3$:

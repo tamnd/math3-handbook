@@ -23,7 +23,7 @@ Let $R = k[x, y]$ and $\mathfrak{m} = (x, y)$.
 
 2. Let $\mathfrak{m} = N_1 \oplus N_2$, and suppose that $a \in N_1$ and $b \in N_2$ are both nonzero. The product $ab$ is $b \cdot a \in N_1$ and also $a \cdot b \in N_2$, so $ab \in N_1 \cap N_2 = 0$. But $R$ is a domain, so $ab \neq 0$. So $N_1 = 0$ or $N_2 = 0$.
 
-3. By part 2, a direct sum of cyclic modules equal to $\mathfrak{m}$ has one summand, so $\mathfrak{m}$ would be cyclic, $\mathfrak{m} = Rc$. Part 1 showed that this fails.
+3. By part 2, a direct sum of cyclic modules equal to $\mathfrak{m}$ has one nonzero summand, so $\mathfrak{m}$ would be cyclic, $\mathfrak{m} = Rc$. Part 1 showed that this fails.
 :::
 
 The proof uses only that $R$ is a domain and that the ideal is not principal. So every ideal of a domain that is not principal is indecomposable and not free. The ideal $I = (2, 1 + \sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}]$ is an example, and @thm:proj-ideal-not-free showed that it is projective. The ideal $\mathfrak{m}$ is not even projective (@exr:proj-not-projective-m).
