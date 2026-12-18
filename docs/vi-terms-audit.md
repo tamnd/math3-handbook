@@ -565,7 +565,7 @@ P3 Chapter 3 chose these words. They are not registry concepts.
 | backward martingale | martingale ngược |
 | union bound | cận hợp, as in P1 |
 
-P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất đẳng thức cực đại Kolmogorov, định lý ba chuỗi, bổ đề Kronecker, luật mạnh Kolmogorov and luật logarit lặp. This chapter writes i.i.d. as độc lập cùng phân phối, as the registry term mẫu độc lập cùng phân phối does; Chapters 1 to 3 mostly keep i.i.d.
+P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất đẳng thức cực đại Kolmogorov, định lý ba chuỗi, bổ đề Kronecker, luật mạnh Kolmogorov and luật logarit lặp. The whole volume writes i.i.d. in prose as độc lập cùng phân phối, as the registry term mẫu độc lập cùng phân phối does.
 
 | English | Vietnamese |
 |---|---|

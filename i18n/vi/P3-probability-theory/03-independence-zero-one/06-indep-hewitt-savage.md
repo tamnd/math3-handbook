@@ -94,7 +94,7 @@ Cho $X_1, X_2, \ldots$ độc lập và cùng phân phối. Khi đó mỗi biế
 Cho $A = \{X \in B\}$ với $B$ là một tập đối xứng. Ta chỉ ra rằng $A$ độc lập với chính nó, sai khác một lượng tiến tới $0$.
 
 1. Theo @lem:indep-approximation với $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$, có các tập Borel $C_n \subseteq \mathbb{R}^n$ sao cho các biến cố $A_n = \{(X_1, \ldots, X_n) \in C_n\}$ thỏa $\varepsilon_n = \mathbb{P}(A \mathbin{\triangle} A_n) \to 0$.
-2. Gọi $\pi_n$ là hoán vị hữu hạn đổi chỗ các vị trí $1, \ldots, n$ với các vị trí $n + 1, \ldots, 2n$: $\pi_n(i) = i + n$ và $\pi_n(i + n) = i$ với $i \le n$. Đặt $A'_n = \{(X_{n+1}, \ldots, X_{2n}) \in C_n\}$. Các dãy $X$ và $X \circ \pi_n$ có cùng phân phối, vì cả hai đều là dãy i.i.d. với cùng một phân phối cho mỗi số hạng (@thm:pspace-law-unique). Tập $B$ đối xứng, nên $\{X \circ \pi_n \in B\} = A$. Do đó
+2. Gọi $\pi_n$ là hoán vị hữu hạn đổi chỗ các vị trí $1, \ldots, n$ với các vị trí $n + 1, \ldots, 2n$: $\pi_n(i) = i + n$ và $\pi_n(i + n) = i$ với $i \le n$. Đặt $A'_n = \{(X_{n+1}, \ldots, X_{2n}) \in C_n\}$. Các dãy $X$ và $X \circ \pi_n$ có cùng phân phối, vì cả hai đều là dãy độc lập cùng phân phối, với cùng một phân phối cho mỗi số hạng (@thm:pspace-law-unique). Tập $B$ đối xứng, nên $\{X \circ \pi_n \in B\} = A$. Do đó
 $$ \mathbb{P}(A \mathbin{\triangle} A'_n) = \mathbb{P}\big( \{X \circ \pi_n \in B\} \mathbin{\triangle} \{(X \circ \pi_n)_{1..n} \in C_n\} \big) = \mathbb{P}\big( \{X \in B\} \mathbin{\triangle} \{X_{1..n} \in C_n\} \big) = \varepsilon_n , $$
 trong đó bước ở giữa dùng việc biến cố là cùng một hàm của $X \circ \pi_n$ như vế phải là hàm của $X$.
 3. Các biến cố $A_n$ và $A'_n$ dùng các khối rời nhau $\{1, \ldots, n\}$ và $\{n + 1, \ldots, 2n\}$, nên chúng độc lập theo @thm:indep-grouping, và chúng có cùng xác suất. Do đó $\mathbb{P}(A_n \cap A'_n) = \mathbb{P}(A_n)^2$.
@@ -106,7 +106,7 @@ Luật này cần một phân phối chung cho mọi số hạng. Trong bước 
 ## Bước ngẫu nhiên
 
 ::: proposition prop:indep-walk-return-01 (Các luật 0-1 cho một bước ngẫu nhiên)
-Cho $S_n = X_1 + \cdots + X_n$ với các bước thực i.i.d. $X_n$.
+Cho $S_n = X_1 + \cdots + X_n$ với các bước thực $X_n$ độc lập cùng phân phối.
 
 1. $\mathbb{P}(S_n = 0 \text{ với vô hạn } n)$ bằng $0$ hoặc $1$.
 2. $\limsup_n S_n$ hầu chắc chắn bằng một hằng số $c \in [-\infty, \infty]$. Nếu $X_1$ không hầu chắc chắn bằng $0$ thì $c = +\infty$ hoặc $c = -\infty$.
