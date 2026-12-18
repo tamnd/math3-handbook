@@ -1,7 +1,7 @@
 ---
 title: Các dòng trong mặt phẳng
 source: content/N10-dynamical-systems/04-structural-stability/05-sst-peixoto.md
-source_hash: "516f3b9b"
+source_hash: "5d597465"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,11 +54,13 @@ Với $\varepsilon = 0$, mọi quỹ đạo khác $0$ là một đường tròn.
 Trong tọa độ cực, hệ là $r' = \varepsilon r$, $\theta' = 1$, nên $r(t) = r_0 e^{\varepsilon t}$. Với $\varepsilon = 0$, bán kính không đổi và mọi quỹ đạo là một đường tròn. Với $\varepsilon \ne 0$, bán kính đơn điệu ngặt dọc mọi quỹ đạo khác $0$, nên không quỹ đạo nào như vậy trở về điểm xuất phát. Hiệu của các trường là $\varepsilon(x, y)$, có chuẩn không quá $|\varepsilon| R$ trên hình tròn, và đạo hàm của nó là $\varepsilon I$, có chuẩn $|\varepsilon|$. Một phép tương đương ánh xạ quỹ đạo đóng thành quỹ đạo đóng, nên các dòng không tương đương.
 :::
 
+@fig:sst-center cho thấy ba chân dung pha.
+
 ::: figure fig:sst-center {fig=n10-sst-center panels=3 width=1.0}
-Họ @eq:sst-center-family. (b) Với $\varepsilon = 0$, một tâm: các đường tròn bán kính $0.3$, $0.6$ và $0.9$. (a) Với $\varepsilon = -0.1$, một điểm tiêu ổn định: hai quỹ đạo xoắn vào từ bán kính $1$ trong bốn vòng. (c) Với $\varepsilon = 0.1$, một điểm tiêu không ổn định: hai quỹ đạo xoắn ra tới bán kính $1$ trong bốn vòng.
+Họ @eq:sst-center-family. (a) Với $\varepsilon = -0.1$, một điểm tiêu ổn định: hai quỹ đạo xoắn vào từ bán kính $1$ trong bốn vòng. (b) Với $\varepsilon = 0$, một tâm: các đường tròn bán kính $0.3$, $0.6$ và $0.9$. (c) Với $\varepsilon = 0.1$, một điểm tiêu không ổn định: hai quỹ đạo xoắn ra tới bán kính $1$ trong bốn vòng.
 :::
 
-@fig:sst-center cho thấy ba chân dung pha. Điều tương tự xảy ra với các tâm phi tuyến. Các chu trình Lotka-Volterra của N4 bao quanh một tâm, và thêm sự cạnh tranh giữa các con mồi phá hủy tất cả chúng (@pit:phpl-lv-fragile). Trong @prop:lzn-center-fails, một số hạng phi tuyến cỡ $\varepsilon$ biến một tâm thành một điểm tiêu; ở đó phép tuyến tính hóa vẫn là một tâm, còn ở đây chính phần tuyến tính thay đổi.
+Điều tương tự xảy ra với các tâm phi tuyến. Các chu trình Lotka-Volterra của N4 bao quanh một tâm, và thêm sự cạnh tranh giữa các con mồi phá hủy tất cả chúng (@pit:phpl-lv-fragile). Trong @prop:lzn-center-fails, một số hạng phi tuyến cỡ $\varepsilon$ biến một tâm thành một điểm tiêu; ở đó phép tuyến tính hóa vẫn là một tâm, còn ở đây chính phần tuyến tính thay đổi.
 
 ## Định lý Andronov, Pontryagin và Peixoto
 
