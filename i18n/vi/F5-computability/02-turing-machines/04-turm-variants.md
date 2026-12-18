@@ -1,7 +1,7 @@
 ---
 title: Các biến thể
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: ""
+source_hash: "c1ed1a4f"
 translator: agent
 reviewed_by: ""
 ---

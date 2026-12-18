@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/02-turing-machines/summary.md
-source_hash: ""
+source_hash: "31e42992"
 translator: agent
 reviewed_by: ""
 ---

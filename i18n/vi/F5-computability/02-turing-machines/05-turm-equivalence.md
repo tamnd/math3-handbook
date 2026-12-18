@@ -1,7 +1,7 @@
 ---
 title: Máy Turing và máy thanh ghi
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: ""
+source_hash: "c73f4639"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Ta viết một chương trình macro, mà @prop:rgm-macro biến thành một c
 2. *Một bước.* Với mỗi trạng thái $q$ có một khối các dòng. Nó tính $a = R \bmod d$ và đi, bằng một phép thử $a$ với $0, 1, \dots, d - 1$, tới một khối cho cặp $(q, a)$. Nếu $\delta(q, a) = (b, D, p)$, khối đó tính @eq:turm-move-numbers cho $b$ và $D$ và đi tới khối của $p$. Nếu $\delta(q, a)$ không xác định, nó đi tới phần đầu ra.
 3. *Đầu ra.* Khi $M$ dừng với $1^y$ từ đầu đọc trở đi và mọi ô khác trống, các chữ số của $R$ là $y$ chữ số một rồi đến các chữ số không. Chương trình đếm các chữ số $1$ ở phần thấp của $R$, mỗi lần chia cho $d$, và dừng với $y$ trong $R_0$.
 
-Bằng quy nạp theo $t$, khi chương trình đi vào khối của một trạng thái lần thứ $t+1$ tính trên toàn bộ lần chạy, $L$ và $R$ là hai nửa của băng của $M$ sau $t$ bước, và trạng thái đó là trạng thái của $M$. Vậy chương trình dừng đúng khi $M$ dừng, với $f(x_1, \dots, x_k)$ trong $R_0$.
+Bằng quy nạp theo $t$, khi chương trình đi vào khối của một trạng thái lần thứ $(t+1)$ tính trên toàn bộ lần chạy, $L$ và $R$ là hai nửa của băng của $M$ sau $t$ bước, và trạng thái đó là trạng thái của $M$. Vậy chương trình dừng đúng khi $M$ dừng, với $f(x_1, \dots, x_k)$ trong $R_0$.
 :::
 
 ::: theorem thm:turm-equivalence (Máy Turing và máy thanh ghi trùng khớp)

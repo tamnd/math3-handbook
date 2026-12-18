@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/02-turing-machines/exercises.md
-source_hash: ""
+source_hash: "742ede86"
 translator: agent
 reviewed_by: ""
 ---

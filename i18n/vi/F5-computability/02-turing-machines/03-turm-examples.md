@@ -1,7 +1,7 @@
 ---
 title: Ví dụ và biểu đồ không-thời gian
 source: content/F5-computability/02-turing-machines/03-turm-examples.md
-source_hash: ""
+source_hash: "65e6576f"
 translator: agent
 reviewed_by: ""
 ---

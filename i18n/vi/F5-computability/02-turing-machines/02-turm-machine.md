@@ -1,7 +1,7 @@
 ---
 title: Máy
 source: content/F5-computability/02-turing-machines/02-turm-machine.md
-source_hash: ""
+source_hash: "adf5823a"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,16 @@ Giống như một lần chạy của một chương trình thanh ghi, một l�
 
 Gói này giữ băng dưới dạng một slice lớn lên theo cả hai hướng, và hàm `Step` của nó thực hiện một phép chuyển tại chỗ:
 
-@@CODE@@
+```go file=examples/F5/tm/tm.go region=step
+a, ok := m.Delta[Key{c.State, c.Tape.Get(c.Head)}]
+if !ok {
+    return false
+}
+c.Tape.Set(c.Head, a.Write)
+c.Head += int(a.Move)
+c.State = a.Next
+return true
+```
 
 ## Một máy cộng
 

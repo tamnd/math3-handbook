@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computability/02-turing-machines/notes.md
-source_hash: ""
+source_hash: "446d5ceb"
 translator: agent
 reviewed_by: ""
 ---
