@@ -6898,3 +6898,124 @@
   home: N6/09-radon-nikodym/07-radn-conditional
   prerequisites: [radon-nikodym-derivative, integrable-function-measure, conditional-expectation]
   mathlib: MeasureTheory.condExp
+# N10 Dynamical Systems, Chapter 10
+- id: devaney-chaos
+  term:
+    en: chaotic in the sense of Devaney
+    vi: hỗn loạn theo nghĩa Devaney
+  forms:
+    en: [Devaney chaos]
+    vi: [hỗn loạn Devaney]
+  home: N10/10-chaos/01-chao-definition
+  prerequisites: [topologically-transitive, periodic-point, sensitive-dependence]
+  mathlib: none
+- id: separated-set
+  term:
+    en: separated set
+    vi: tập tách
+  forms:
+    en: [separated sets, $(n, \varepsilon)$-separated set]
+    vi: [các tập tách]
+  home: N10/10-chaos/02-chao-entropy
+  prerequisites: [metric-space, discrete-dynamical-system]
+  mathlib: Metric.IsSeparated
+- id: spanning-set
+  term:
+    en: spanning set
+    vi: tập phủ
+  forms:
+    en: [spanning sets, $(n, \varepsilon)$-spanning set]
+    vi: [các tập phủ]
+  home: N10/10-chaos/02-chao-entropy
+  prerequisites: [metric-space, discrete-dynamical-system]
+  mathlib: none
+- id: topological-entropy
+  term:
+    en: topological entropy
+    vi: entropy tô pô
+  forms:
+    en: [entropy of a map]
+    vi: [entropy của ánh xạ]
+  home: N10/10-chaos/02-chao-entropy
+  prerequisites: [separated-set, spanning-set]
+  mathlib: coverEntropy
+- id: lap-number
+  term:
+    en: lap number
+    vi: số khúc
+  forms:
+    en: [lap numbers]
+    vi: [các số khúc]
+  home: N10/10-chaos/03-chao-interval-entropy
+  prerequisites: [continuous-map]
+  mathlib: none
+- id: lyapunov-exponent
+  term:
+    en: Lyapunov exponent
+    vi: số mũ Lyapunov
+  forms:
+    en: [Lyapunov exponents]
+    vi: [các số mũ Lyapunov]
+  home: N10/10-chaos/04-chao-lyapunov
+  prerequisites: [forward-orbit, derivative]
+  mathlib: none
+- id: attracting-set
+  term:
+    en: attracting set
+    vi: tập hút
+  forms:
+    en: [attracting sets]
+    vi: [các tập hút]
+  home: N10/10-chaos/05-chao-attractors
+  prerequisites: [trapping-region, discrete-dynamical-system]
+  mathlib: none
+- id: strange-attractor
+  term:
+    en: strange attractor
+    vi: tập hút lạ
+  forms:
+    en: [strange attractors]
+    vi: [các tập hút lạ]
+  home: N10/10-chaos/05-chao-attractors
+  prerequisites: [attracting-set, sensitive-dependence]
+  mathlib: none
+- id: lorenz-system
+  term:
+    en: Lorenz system
+    vi: hệ Lorenz
+  forms:
+    en: [Lorenz equations]
+    vi: [phương trình Lorenz]
+  home: N10/10-chaos/05-chao-attractors
+  prerequisites: [ode-flow]
+  mathlib: none
+- id: pseudo-orbit
+  term:
+    en: pseudo-orbit
+    vi: giả quỹ đạo
+  forms:
+    en: [pseudo-orbits, $\delta$-pseudo-orbit]
+    vi: [các giả quỹ đạo]
+  home: N10/10-chaos/06-chao-shadowing
+  prerequisites: [forward-orbit, metric-space]
+  mathlib: none
+- id: shadowing
+  term:
+    en: shadowing
+    vi: tính bám đuổi
+  forms:
+    en: [shadowing orbit]
+    vi: [quỹ đạo bám đuổi]
+  home: N10/10-chaos/06-chao-shadowing
+  prerequisites: [pseudo-orbit]
+  mathlib: none
+- id: box-counting-dimension
+  term:
+    en: box-counting dimension
+    vi: số chiều đếm hộp
+  forms:
+    en: [box dimension]
+    vi: [số chiều hộp]
+  home: N10/10-chaos/07-chao-dimension
+  prerequisites: [metric-space]
+  mathlib: none

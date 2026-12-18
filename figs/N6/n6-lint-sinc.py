@@ -30,7 +30,7 @@ ALT = ("The graph of sin x over x from 0 to 4 pi. It starts at height 1 and swin
 @figure("n6-lint-sinc", size=(FULL * 0.9, 2.2), aspect="auto", alt=ALT)
 def sinc(p):
     T = 4 * math.pi
-    p.axes(0, T + 0.3, -0.3, 1.1, xlabel="x", ylabel="", xticks=[math.pi * k for k in range(1, 5)],
+    p.axes(0, T + 0.8, -0.3, 1.1, xlabel="x", ylabel="", xticks=[math.pi * k for k in range(1, 5)],
            xticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], yticks=[1], over=0.2)
     for n in range(1, 5):
         a, b = (n - 1) * math.pi, n * math.pi

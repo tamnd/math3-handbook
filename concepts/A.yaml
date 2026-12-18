@@ -4235,3 +4235,76 @@
     vi: bài toán Galois ngược
   home: A5/10-computing-galois-groups/07-cgal-inverse
   prerequisites: [galois-group, galois-extension]
+# A5 Galois Theory, Chapter 9: The quintic and the Abel-Ruffini theorem.
+- id: general-polynomial
+  term:
+    en: general polynomial
+    vi: đa thức tổng quát
+  forms:
+    en: [general polynomials]
+  home: A5/09-quintic/01-quin-general
+  prerequisites: [elementary-symmetric-polynomial, galois-group-of-polynomial]
+- id: abel-ruffini-theorem
+  term:
+    en: Abel-Ruffini theorem
+    vi: định lý Abel-Ruffini
+  home: A5/09-quintic/02-quin-abel-ruffini
+  prerequisites: [general-polynomial, galois-criterion, solvable-group]
+- id: transitive-subgroup
+  term:
+    en: transitive subgroup
+    vi: nhóm con bắc cầu
+  forms:
+    en: [transitive subgroups]
+  home: A5/09-quintic/05-quin-solvable
+  prerequisites: [transitive-action, symmetric-group]
+- id: bring-form
+  term:
+    en: Bring's form
+    vi: dạng Bring
+  forms:
+    en: [Bring form]
+  home: A5/09-quintic/06-quin-beyond
+  prerequisites: [general-polynomial]
+- id: balanced-map
+  term:
+    en: balanced map
+    vi: ánh xạ cân bằng
+  forms:
+    en: [balanced maps]
+  home: A6/05-tensor-modules/01-tnsm-balanced
+  prerequisites: [right-module, left-module]
+- id: tensor-product-modules
+  term:
+    en: tensor product of modules
+    vi: tích tensor của các môđun
+  home: A6/05-tensor-modules/02-tnsm-construction
+  prerequisites: [balanced-map, free-abelian-group, tensor-product]
+  mathlib: TensorProduct
+- id: extension-of-scalars
+  term:
+    en: extension of scalars
+    vi: mở rộng vô hướng
+  forms:
+    en: [base change]
+    vi: [đổi cơ sở]
+  home: A6/05-tensor-modules/05-tnsm-scalars
+  prerequisites: [tensor-product-modules]
+  mathlib: LinearMap.baseChange
+- id: algebra-over-ring
+  term:
+    en: algebra over a ring
+    vi: đại số trên một vành
+  forms:
+    en: [$R$-algebra, algebras over a ring]
+    vi: [$R$-đại số]
+  home: A6/05-tensor-modules/06-tnsm-algebras
+  prerequisites: [ring, left-module]
+  mathlib: Algebra
+- id: tensor-product-algebras
+  term:
+    en: tensor product of algebras
+    vi: tích tensor của các đại số
+  home: A6/05-tensor-modules/06-tnsm-algebras
+  prerequisites: [algebra-over-ring, tensor-product-modules]
+  mathlib: Algebra.TensorProduct

@@ -61,7 +61,7 @@ def bad(a, b):
         a.path(level(c), color="series1", width=0.8)
         a.path(level(-c), color="series2", width=0.8)
     a.label((0.75, 0.25), "f > 0", pos="center", size="footnotesize")
-    a.label((0.25, 0.75), "f < 0", pos="center", size="footnotesize")
+    a.label((0.17, 0.8), "f < 0", pos="center", size="footnotesize")
     a.caption = "level curves of $f$"
     xs = [k / 200 for k in range(201)]
     b.axes(0, 1.05, -1.05, 1.05, xlabel="", ylabel="", xticks=[1], yticks=[-1, -0.5, 0.5, 1],

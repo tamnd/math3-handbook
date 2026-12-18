@@ -1,0 +1,11 @@
+key: chan1987
+type: article
+authors: [Tony F. Chan]
+title: Rank revealing QR factorizations
+journal: Linear Algebra and its Applications
+volume: 88-89
+year: 1987
+pages: 67-82
+doi: 10.1016/0024-3795(87)90103-0
+open: false
+note: Names the rank-revealing QR factorization and gives an algorithm that finds one by inverse iteration after column pivoting.

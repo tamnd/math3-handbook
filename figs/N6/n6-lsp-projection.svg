@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.75pt" height="140.6pt" viewBox="0 0 197.75 140.6">
 <!-- figure n6-lsp-projection from figs/N6/n6-lsp-projection.py, function projection; fig:lsp-projection -->
-<metadata id="m3-figure">{"name": "n6-lsp-projection", "source": "figs/N6/n6-lsp-projection.py", "function": "projection", "labels": ["fig:lsp-projection"], "sha256": "dd1f4e2331d01375d68abf40d3e202938fb496512a7fa76d81a1f3e23298a8de", "alt": "A shaded ellipse C, a point x above it to the right, and the point y0 on the edge of C nearest to x. Segments join y0 to x and y0 to a point y inside C, and an arc marks the obtuse angle between them at y0. A dashed arc of the circle about x through y0 touches C at y0 and passes outside C."}</metadata>
+<metadata id="m3-figure">{"name": "n6-lsp-projection", "source": "figs/N6/n6-lsp-projection.py", "function": "projection", "labels": ["fig:lsp-projection"], "sha256": "8ab8c95787800392d49dd40cd5cc4ec98524766975f7f67c563f292b13c27270", "alt": "A shaded ellipse C, a point x above it to the right, and the point y0 on the edge of C nearest to x. Segments join y0 to x and y0 to a point y inside C, and an arc marks the obtuse angle between them at y0. A dashed arc of the circle about x through y0 touches C at y0 and passes outside C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -44,10 +44,10 @@
 <use xlink:href="#glyph-0-1" x="189.035" y="7.4"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="142.565" y="71.975"/>
+<use xlink:href="#glyph-0-2" x="134.939" y="72.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="146.535" y="73.853"/>
+<use xlink:href="#glyph-1-0" x="138.909" y="74.814"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="40.515" y="122.346"/>

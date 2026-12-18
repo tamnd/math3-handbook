@@ -48,5 +48,5 @@ def projection(c):
     c.segment(Y0, Y, color="ink", width=0.9)
     c.angle(Y0, X, Y, r=9)
     c.point(X, "x", pos="above right")
-    c.point(Y0, "y_0", pos="below right")
+    c.point(Y0, "y_0", pos="below")
     c.point(Y, "y", pos="below left")

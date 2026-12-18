@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.95pt" height="157.97pt" viewBox="0 0 297.95 157.97">
 <!-- figure n6-mfn-egorov from figs/N6/n6-mfn-egorov.py, function egorov; fig:mfn-egorov -->
-<metadata id="m3-figure">{"name": "n6-mfn-egorov", "source": "figs/N6/n6-mfn-egorov.py", "function": "egorov", "labels": ["fig:mfn-egorov"], "sha256": "c4973784bf9eae2ded608d2d7d6e5e2b5dac2d99ca6579ad45d7c055e0b31dae", "alt": "The curves x to the power n on the unit interval for n = 1, 2, 4, 8, 16 and 32, all from 0 to 1, each steeper near 1 than the last. The strip from 0.9 to 1 is shaded. A dot marks each curve at x = 0.9, at heights 0.9, 0.81, 0.66, 0.43, 0.19 and 0.03, and a dashed line runs at height 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "n6-mfn-egorov", "source": "figs/N6/n6-mfn-egorov.py", "function": "egorov", "labels": ["fig:mfn-egorov"], "sha256": "174512ea699834471e7211e7b2d5d77c0fc8bb60d47bf1ab408549512e462489", "alt": "The curves x to the power n on the unit interval for n = 1, 2, 4, 8, 16 and 32, all from 0 to 1, each steeper near 1 than the last. The strip from 0.9 to 1 is shaded. A dot marks each curve at x = 0.9, at heights 0.9, 0.81, 0.66, 0.43, 0.19 and 0.03, and a dashed line runs at height 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -95,10 +95,10 @@
 <use xlink:href="#glyph-1-5" x="154.386" y="64.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="229.528" y="101.259"/>
+<use xlink:href="#glyph-1-5" x="243.48" y="128.608"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="233.839" y="98.27"/>
-<use xlink:href="#glyph-2-1" x="236.618" y="98.27"/>
+<use xlink:href="#glyph-2-0" x="247.791" y="125.62"/>
+<use xlink:href="#glyph-2-1" x="250.57" y="125.62"/>
 </g>
 </svg>

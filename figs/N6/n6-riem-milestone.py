@@ -46,5 +46,5 @@ def milestone(a, b):
     for x, name, col in XS:
         b.path([(h, avg(x, h)) for h in HS], color=col, width=1.1)
         b.point((0, avg(x, 1e-9)), color=col, hollow=True, r=1.7)
-        b.label((0.12, avg(x, 0.12)), f"x = {name}", pos="above right", color=col, size="footnotesize")
+        b.label((0.015, avg(x, 0.015)), f"x = {name}", pos="above right", color=col, size="footnotesize")
     b.caption = r"$A_h f(x)$ as $h \to 0$"

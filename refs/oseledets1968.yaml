@@ -1,0 +1,10 @@
+key: oseledets1968
+type: article
+authors: [Valery I. Oseledets]
+title: "A multiplicative ergodic theorem. Lyapunov characteristic numbers for dynamical systems"
+journal: Transactions of the Moscow Mathematical Society
+volume: 19
+year: 1968
+pages: 197-231
+open: false
+note: Proves that for a measure-preserving map and a measurable family of matrices along its orbits the products have Lyapunov exponents and a filtration of subspaces with these rates of growth at almost every point. Translated from the Russian of Trudy Moskovskogo Matematicheskogo Obshchestva 19 (1968), 179-210; zbMATH 0236.93034.

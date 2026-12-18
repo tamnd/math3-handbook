@@ -1563,46 +1563,58 @@
 - id: blocked-algorithm
   term:
     en: blocked algorithm
+    vi: thuật toán khối
   forms:
     en: [blocked algorithms, blocked LU]
+    vi: [các thuật toán khối, LU khối]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [lu-factorization, matrix-product]
 - id: blas
   term:
     en: BLAS
+    vi: BLAS
   forms:
     en: [level-3 BLAS, level 3 BLAS, Basic Linear Algebra Subprograms]
+    vi: [BLAS cấp 3, các chương trình con đại số tuyến tính cơ bản]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [matrix-product]
 - id: rook-pivoting
   term:
     en: rook pivoting
+    vi: chọn trụ kiểu quân xe
   home: C3/03-lu-cholesky/03-luc-pivoting
   prerequisites: [partial-pivoting, complete-pivoting, pivot-growth-factor]
 - id: schur-complement
   term:
     en: Schur complement
+    vi: phần bù Schur
   forms:
     en: [Schur complements]
+    vi: [các phần bù Schur]
   home: C3/03-lu-cholesky/04-luc-schur
   prerequisites: [lu-factorization]
 - id: ldlt-factorization
   term:
     en: LDLᵀ factorization
+    vi: phân tích LDLᵀ
   forms:
     en: [LDLT factorization, LDLᵀ factorizations]
+    vi: [phân tích LDLT, các phân tích LDLᵀ]
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [symmetric-matrix, cholesky-factorization]
 - id: bunch-kaufman-pivoting
   term:
     en: Bunch-Kaufman pivoting
+    vi: chọn trụ Bunch-Kaufman
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [ldlt-factorization, pivot-growth-factor]
 - id: condition-estimator
   term:
     en: condition estimator
+    vi: bộ ước lượng số điều kiện
   forms:
     en: [condition estimators, condition estimation]
+    vi: [các bộ ước lượng số điều kiện, ước lượng số điều kiện]
   home: C3/03-lu-cholesky/06-luc-estimate
   prerequisites: [condition-number, lu-factorization]
 # C4 Optimization
@@ -1766,6 +1778,59 @@
   home: C4/01-convex-sets/07-cvxs-polyhedra
   prerequisites: [convex-set, convex-combination]
   mathlib: Set.extremePoints
+- id: givens-rotation
+  term:
+    en: Givens rotation
+  forms:
+    en: [Givens rotations]
+  home: C3/04-qr-least-squares/03-qrl-givens
+  prerequisites: [orthogonal-matrix, qr-factorization]
+- id: wy-representation
+  term:
+    en: WY representation
+  home: C3/04-qr-least-squares/02-qrl-householder
+  prerequisites: [householder-reflection]
+- id: classical-gram-schmidt
+  term:
+    en: classical Gram-Schmidt
+  home: C3/04-qr-least-squares/01-qrl-opening
+  prerequisites: [gram-schmidt]
+- id: modified-gram-schmidt
+  term:
+    en: modified Gram-Schmidt
+  home: C3/04-qr-least-squares/01-qrl-opening
+  prerequisites: [gram-schmidt]
+- id: loss-of-orthogonality
+  term:
+    en: loss of orthogonality
+  home: C3/04-qr-least-squares/01-qrl-opening
+  prerequisites: [orthogonal-matrix, condition-number]
+- id: column-pivoting
+  term:
+    en: column pivoting
+  home: C3/04-qr-least-squares/07-qrl-pivoting
+  prerequisites: [qr-factorization, householder-reflection]
+- id: rank-revealing-qr
+  term:
+    en: rank-revealing QR factorization
+  forms:
+    en: [rank-revealing QR factorizations]
+  home: C3/04-qr-least-squares/07-qrl-pivoting
+  prerequisites: [column-pivoting]
+- id: augmented-system
+  term:
+    en: augmented system
+  forms:
+    en: [augmented systems]
+  home: C3/04-qr-least-squares/06-qrl-ls-condition
+  prerequisites: [least-squares-solution, normal-equations]
+- id: kahan-matrix
+  term:
+    en: Kahan matrix
+  forms:
+    en: [Kahan matrices]
+  home: C3/04-qr-least-squares/07-qrl-pivoting
+  prerequisites: [column-pivoting]
 # Chapter 2 Convex functions
 - id: epigraph
   term:

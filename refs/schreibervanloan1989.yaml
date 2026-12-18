@@ -1,0 +1,12 @@
+key: schreibervanloan1989
+type: article
+authors: [Robert Schreiber, Charles Van Loan]
+title: A storage-efficient WY representation for products of Householder transformations
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 10
+number: 1
+year: 1989
+pages: 53-57
+doi: 10.1137/0910005
+open: false
+note: The compact WY form I - Y T Yᵀ with a small upper triangular T, the form that LAPACK uses for blocked QR.

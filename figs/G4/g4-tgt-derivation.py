@@ -58,10 +58,10 @@ def derivation(a, b):
     s.draw()
     a.label((*A, 0), r"\mathbf{a}", pos="below")
     a.label((*(A + T1 * V), 0), r"\mathbf{a} + t\mathbf{v}", pos="right", color="series2", size="footnotesize")
-    b.axes(-1.5, 1.2, 0, 1.8, xlabel="t", ylabel="", xticks=(-1, 1), yticks=(1,))
+    b.axes(-1.5, 1.2, 0, 1.8, xlabel="t", ylabel="", xticks=(-1, 1), yticks=(0.5,))
     b.function(lambda t: f(*(A + t * V)), T0, T1, color="series1", width=1.0)
     b.segment((-0.9, FA - 0.9 * SLOPE), (0.9, FA + 0.9 * SLOPE), color="ink", width=0.8)
     b.point((0, FA))
-    b.label((0.9, FA + 0.9 * SLOPE), r"\text{slope } D_{\mathbf{v}} f(\mathbf{a}) = 0.5", pos="above left",
+    b.label((-0.08, 1.72), r"\text{slope } D_{\mathbf{v}} f(\mathbf{a}) = 0.5", pos="left",
             size="footnotesize")
     b.label((T1, f(*(A + T1 * V))), r"f(\mathbf{a} + t\mathbf{v})", pos="right", color="series1", size="footnotesize")

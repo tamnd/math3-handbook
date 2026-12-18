@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.2pt" height="194.84pt" viewBox="0 0 184.2 194.84">
 <!-- figure g4-tgt-velocities from figs/G4/g4-tgt-velocities.py, function velocities; fig:tgt-velocities -->
-<metadata id="m3-figure">{"name": "g4-tgt-velocities", "source": "figs/G4/g4-tgt-velocities.py", "function": "velocities", "labels": ["fig:tgt-velocities"], "sha256": "a0b6a76ccf6cc8512b99de95b67ff365cdf7662a682176114c96eea230222807", "alt": "A shaded sphere with a point p in its upper front part and a flat square of the tangent plane at p. Three curves pass through p: a great circle, a circle of latitude, and a curve that starts along the great circle and then bends away. Two arrows at p lie in the square: one along the great circle, the other along the circle of latitude."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-velocities", "source": "figs/G4/g4-tgt-velocities.py", "function": "velocities", "labels": ["fig:tgt-velocities"], "sha256": "e5cd799260e6f362356fe3b384641eb44eb961080e82d878a22337b1cd8b8b40", "alt": "A shaded sphere with a point p in its upper front part and a flat square of the tangent plane at p. Three curves pass through p: a great circle, a circle of latitude, and a curve that starts along the great circle and then bends away. Two arrows at p lie in the square: one along the great circle, the other along the circle of latitude."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1516,11 +1516,13 @@
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 165.52 -69.56 L 215.78 -66.23 " transform="matrix(0.996, 0, 0, -0.996, -60.281, 2.355)"/>
 <path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.993, -0.066, -0.066, -0.993, 152.487, 68.437)"/>
 <path fill="#1f2328" d="M 107.2 71.62 L 107 70.57 L 106.41 69.7 L 105.54 69.11 L 104.52 68.91 L 103.48 69.11 L 102.6 69.7 L 102.01 70.57 L 101.81 71.62 L 102.01 72.63 L 102.6 73.54 L 103.48 74.1 L 104.52 74.33 L 105.54 74.1 L 106.41 73.54 L 107 72.63 Z M 107.2 71.62 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.39 75.32 L 109.21 75.32 C 108.66 75.32 108.22 75.76 108.22 76.31 L 108.22 83.35 C 108.22 83.9 108.66 84.34 109.21 84.34 L 115.39 84.34 C 115.94 84.34 116.38 83.9 116.38 83.35 L 116.38 76.31 C 116.38 75.76 115.94 75.32 115.39 75.32 Z M 115.39 75.32 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.094" y="78.82"/>
+<use xlink:href="#glyph-0-0" x="109.706" y="80.767"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 127.21 24.83 L 121.49 24.83 C 120.95 24.83 120.5 25.28 120.5 25.82 L 120.5 30.82 C 120.5 31.37 120.95 31.81 121.49 31.81 L 127.21 31.81 C 127.75 31.81 128.2 31.37 128.2 30.82 L 128.2 25.82 C 128.2 25.28 127.75 24.83 127.21 24.83 Z M 127.21 24.83 "/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="131.003" y="24.355"/>
+<use xlink:href="#glyph-0-1" x="121.988" y="30.214"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="87.923" y="190.78"/>

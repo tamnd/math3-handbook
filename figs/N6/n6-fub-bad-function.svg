@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.38pt" height="147.93pt" viewBox="0 0 346.38 147.93">
 <!-- figure n6-fub-bad-function from figs/N6/n6-fub-bad-function.py, function bad; fig:fub-bad-function -->
-<metadata id="m3-figure">{"name": "n6-fub-bad-function", "source": "figs/N6/n6-fub-bad-function.py", "function": "bad", "labels": ["fig:fub-bad-function"], "sha256": "a60bc435dde92d3814d60ecb09a9dd5b0c14a57063ac70691192f00f00e21351", "alt": "Two panels. Left: the unit square with its diagonal, and four curves below the diagonal and four above it, mirror images of each other, which wrap tighter and tighter around the corner at the origin. Right: two graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its mirror image below the axis, rising from -1 to -1/2, with the area above it shaded."}</metadata>
+<metadata id="m3-figure">{"name": "n6-fub-bad-function", "source": "figs/N6/n6-fub-bad-function.py", "function": "bad", "labels": ["fig:fub-bad-function"], "sha256": "1bc3879272b52ba9cdd6d9445fa683eb522c1cc1eb048ecd310c3d0a170ed518", "alt": "Two panels. Left: the unit square with its diagonal, and four curves below the diagonal and four above it, mirror images of each other, which wrap tighter and tighter around the corner at the origin. Right: two graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its mirror image below the axis, rising from -1 to -1/2, with the area above it shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,13 +167,13 @@
 <use xlink:href="#glyph-1-3" x="81.521" y="93.718"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="24.056" y="50.51"/>
+<use xlink:href="#glyph-1-1" x="17.151" y="46.18"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="30.945" y="50.51"/>
+<use xlink:href="#glyph-1-4" x="24.041" y="46.18"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="38.313" y="50.51"/>
+<use xlink:href="#glyph-1-3" x="31.408" y="46.18"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="23.885" y="140.331"/>

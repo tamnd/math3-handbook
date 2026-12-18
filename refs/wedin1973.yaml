@@ -1,0 +1,12 @@
+key: wedin1973
+type: article
+authors: [Per-Åke Wedin]
+title: Perturbation theory for pseudo-inverses
+journal: BIT Numerical Mathematics
+volume: 13
+number: 2
+year: 1973
+pages: 217-232
+doi: 10.1007/BF01933494
+open: false
+note: Bounds for the change of the pseudoinverse and of the least squares solution under a change of the matrix, with the term in the square of the condition number times the residual.

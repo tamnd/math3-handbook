@@ -1,0 +1,12 @@
+key: bischofvanloan1987
+type: article
+authors: [Christian Bischof, Charles Van Loan]
+title: The WY representation for products of Householder matrices
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 8
+number: 1
+year: 1987
+pages: s2-s13
+doi: 10.1137/0908009
+open: false
+note: Writes a product of Householder reflections as I + W Yᵀ, so that it can be applied with matrix products.

@@ -92,6 +92,6 @@ def torus_height(a, b):
         for r in branches(c):
             b.path(r, color="series1", width=w)
     for (u, v), c in zip(CRIT, (3, 1, -1, -3)):
-        b.point((u, v), label=str(c), pos="right", size="footnotesize")
+        b.point((u, v), label=str(c), pos="above", size="footnotesize")
     b.label((math.pi, -math.pi), "u", pos="below", size="footnotesize")
     b.label((-math.pi, math.pi), "v", pos="left", size="footnotesize")

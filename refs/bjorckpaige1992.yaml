@@ -1,0 +1,12 @@
+key: bjorckpaige1992
+type: article
+authors: [Åke Björck, Christopher C. Paige]
+title: Loss and recapture of orthogonality in the modified Gram-Schmidt algorithm
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 13
+number: 1
+year: 1992
+pages: 176-190
+doi: 10.1137/0613015
+open: false
+note: Shows that modified Gram-Schmidt on a matrix is Householder QR on the same matrix with a block of zeros on top, in exact and in floating point arithmetic, and uses this to analyse its errors.

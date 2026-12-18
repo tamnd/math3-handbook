@@ -1,0 +1,11 @@
+key: bowen1971
+type: article
+authors: [Rufus Bowen]
+title: Entropy for group endomorphisms and homogeneous spaces
+journal: Transactions of the American Mathematical Society
+volume: 153
+year: 1971
+pages: 401-414
+doi: 10.1090/S0002-9947-1971-0274707-X
+open: true
+note: Defines the topological entropy of a uniformly continuous map of a metric space by separated and spanning sets, shows that it agrees with the entropy of Adler, Konheim and McAndrew on compact spaces, and computes it for endomorphisms of Lie groups, among them the automorphisms of tori.

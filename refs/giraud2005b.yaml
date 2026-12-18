@@ -1,0 +1,12 @@
+key: giraud2005b
+type: article
+authors: [Luc Giraud, Julien Langou, Miroslav Rozložník]
+title: The loss of orthogonality in the Gram-Schmidt orthogonalization process
+journal: Computers & Mathematics with Applications
+volume: 50
+number: 7
+year: 2005
+pages: 1069-1075
+doi: 10.1016/j.camwa.2005.08.009
+open: false
+note: Compares the loss of orthogonality of classical and modified Gram-Schmidt with that of Gram-Schmidt with reorthogonalization, which gives vectors orthogonal to the level of the unit roundoff.
