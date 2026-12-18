@@ -5,7 +5,7 @@ title: Box-counting dimension
 The Hausdorff dimension takes the infimum over all covers, so a computer cannot find it from data. A simpler count uses one grid. For $\delta > 0$, the grid cubes of side $\delta$ in $\mathbb{R}^n$ are the sets $[k_1 \delta, (k_1 + 1)\delta) \times \dots \times [k_n \delta, (k_n + 1)\delta)$ with $k_1, \dots, k_n \in \mathbb{Z}$.
 
 ::: definition def:haus-box-dimension (Box-counting dimension)
-Let $E \subseteq \mathbb{R}^n$ be nonempty and bounded, and let $N_\delta(E)$ be the number of grid cubes of side $\delta$ that meet $E$. The lower and upper **box-counting dimensions** of $E$ are
+Let $E \subseteq \mathbb{R}^n$ be nonempty and bounded, and let $N_\delta(E)$ be the number of grid cubes of side $\delta$ that meet $E$. The **lower and upper box-counting dimensions** of $E$ are
 $$ \underline{\dim}_B E = \liminf_{\delta \to 0} \frac{\log N_\delta(E)}{\log(1/\delta)} , \qquad \overline{\dim}_B E = \limsup_{\delta \to 0} \frac{\log N_\delta(E)}{\log(1/\delta)} . $$
 If they are equal, their common value is the box-counting dimension $\dim_B E$.
 :::

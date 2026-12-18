@@ -6564,13 +6564,13 @@
   home: N6/13-hausdorff/05-haus-self-similar
   prerequisites: [iterated-function-system, attractor]
   mathlib: none
-- id: box-counting-dimension
+- id: upper-box-counting-dimension
   term:
-    en: box-counting dimension
-    vi: số chiều đếm hộp
+    en: upper box-counting dimension
+    vi: số chiều đếm hộp trên
   forms:
-    en: [box-counting dimensions, box dimension, box dimensions, lower box-counting dimension, upper box-counting dimension]
-    vi: [các số chiều đếm hộp]
+    en: [upper box-counting dimensions, lower box-counting dimension, lower box-counting dimensions, lower and upper box-counting dimensions]
+    vi: [số chiều đếm hộp dưới, các số chiều đếm hộp dưới và trên]
   home: N6/13-hausdorff/06-haus-box
   prerequisites: [hausdorff-dimension]
   mathlib: none

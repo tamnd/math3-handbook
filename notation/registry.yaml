@@ -4263,11 +4263,11 @@ symbols:
     volume: N6
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
-    concept: box-counting-dimension
+    concept: upper-box-counting-dimension
     volume: N6
   - latex: '\overline{\dim}_B .'
     meaning: the upper box-counting dimension of a bounded set
-    concept: box-counting-dimension
+    concept: upper-box-counting-dimension
     volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'
