@@ -2274,3 +2274,73 @@
     en: [laws of the iterated logarithm]
   home: P3/04-strong-law/07-slaw-uses
   prerequisites: [kolmogorov-strong-law, standard-deviation]
+- id: continuity-set
+  term:
+    en: continuity set
+    vi: tập liên tục
+  forms:
+    en: [continuity sets]
+  home: P3/05-weak-convergence/02-wconv-portmanteau
+  prerequisites: [boundary, probability-measure]
+- id: portmanteau-theorem
+  term:
+    en: portmanteau theorem
+    vi: định lý portmanteau
+  home: P3/05-weak-convergence/02-wconv-portmanteau
+  prerequisites: [convergence-in-distribution, continuity-set, closed-set, open-set]
+  mathlib: MeasureTheory.ProbabilityMeasure.limsup_measure_closed_le_of_tendsto
+- id: continuous-mapping-theorem
+  term:
+    en: continuous mapping theorem
+    vi: định lý ánh xạ liên tục
+  home: P3/05-weak-convergence/03-wconv-mapping
+  prerequisites: [convergence-in-distribution, continuous-function]
+- id: helly-selection-theorem
+  term:
+    en: Helly's selection theorem
+    vi: định lý chọn Helly
+  forms:
+    en: [Helly selection theorem]
+  home: P3/05-weak-convergence/04-wconv-helly
+  prerequisites: [distribution-function, convergence-in-distribution]
+- id: tight-family
+  term:
+    en: tight
+    vi: chặt
+  forms:
+    en: [tight family, tightness]
+  home: P3/05-weak-convergence/05-wconv-prokhorov
+  prerequisites: [probability-measure, compact-set]
+  mathlib: MeasureTheory.IsTightMeasureSet
+- id: prokhorov-theorem
+  term:
+    en: Prokhorov's theorem
+    vi: định lý Prokhorov
+  forms:
+    en: [Prokhorov theorem]
+  home: P3/05-weak-convergence/05-wconv-prokhorov
+  prerequisites: [tight-family, helly-selection-theorem, polish-space]
+  mathlib: MeasureTheory.isCompact_closure_of_isTightMeasureSet
+- id: skorokhod-representation-theorem
+  term:
+    en: Skorokhod's representation theorem
+    vi: định lý biểu diễn Skorokhod
+  forms:
+    en: [Skorokhod representation]
+  home: P3/05-weak-convergence/06-wconv-skorokhod
+  prerequisites: [convergence-in-distribution, quantile-function]
+- id: slutsky-lemma
+  term:
+    en: Slutsky's lemma
+    vi: bổ đề Slutsky
+  home: P3/05-weak-convergence/07-wconv-slutsky
+  prerequisites: [convergence-in-distribution, convergence-in-probability, continuous-mapping-theorem]
+- id: levy-prokhorov-metric
+  term:
+    en: Lévy-Prokhorov metric
+    vi: metric Lévy-Prokhorov
+  forms:
+    en: [Lévy distance]
+  home: P3/05-weak-convergence/07-wconv-slutsky
+  prerequisites: [convergence-in-distribution, metric-space]
+  mathlib: MeasureTheory.LevyProkhorov

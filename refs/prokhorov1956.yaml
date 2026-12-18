@@ -1,0 +1,12 @@
+key: prokhorov1956
+type: article
+authors: [Yu. V. Prokhorov]
+title: Convergence of random processes and limit theorems in probability theory
+journal: Theory of Probability and Its Applications
+volume: 1
+number: 2
+year: 1956
+pages: 157-214
+doi: 10.1137/1101016
+open: false
+note: Proves that a family of laws on a complete separable metric space is relatively compact if and only if it is tight, defines the metric on laws that now has his name, and applies both to random processes.
