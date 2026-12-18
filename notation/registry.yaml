@@ -4057,6 +4057,14 @@ symbols:
     meaning: the horizontal section at y of a set E in a product X × Y
     concept: section-of-set
     volume: N6
+  - latex: 'f_x'
+    meaning: the section y ↦ f(x, y) at x of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'f^y'
+    meaning: the section x ↦ f(x, y) at y of a function f on a product X × Y
+    concept: section-of-set
+    volume: N6
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6

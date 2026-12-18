@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.33pt" height="130.55pt" viewBox="0 0 279.33 130.55">
-<!-- figure n6-fub-diagonal from figs/N6/n6-fub-diagonal.py, function diagonal; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-diagonal", "source": "figs/N6/n6-fub-diagonal.py", "function": "diagonal", "labels": [], "sha256": "24dadc7220300ab8581dbc6d4d246eda8edfa97df0515d9983cdefb682a69dac", "alt": "Two panels, each the unit square with its diagonal drawn thick. Left: a dashed vertical line through x meets the diagonal in one point, which is marked on the y axis and labelled with Lebesgue measure 0. Right: a dashed horizontal line through y meets the diagonal in one point, marked on the x axis and labelled with counting measure 1."}</metadata>
+<!-- figure n6-fub-diagonal from figs/N6/n6-fub-diagonal.py, function diagonal; fig:fub-diagonal -->
+<metadata id="m3-figure">{"name": "n6-fub-diagonal", "source": "figs/N6/n6-fub-diagonal.py", "function": "diagonal", "labels": ["fig:fub-diagonal"], "sha256": "24dadc7220300ab8581dbc6d4d246eda8edfa97df0515d9983cdefb682a69dac", "alt": "Two panels, each the unit square with its diagonal drawn thick. Left: a dashed vertical line through x meets the diagonal in one point, which is marked on the y axis and labelled with Lebesgue measure 0. Right: a dashed horizontal line through y meets the diagonal in one point, marked on the x axis and labelled with counting measure 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

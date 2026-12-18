@@ -9,7 +9,7 @@ Each condition of the two theorems is needed. This section gives three examples 
 Let $a_{mn} = 1$ when $m = n$, $a_{mn} = -1$ when $m = n + 1$, and $a_{mn} = 0$ otherwise, for $m, n \ge 1$, as in @fig:fub-double-series.
 
 ::: figure fig:fub-double-series {fig=n6-fub-double-series width=0.55}
-The corner $m, n \le 5$ of the array $a_{mn}$: $1$ on the diagonal, $-1$ just below it, $0$ elsewhere. The row sums at the right are $1, 0, 0, 0, 0$, and the column sums at the bottom are all $0$.
+The corner $m, n \le 5$ of the array $a_{mn}$: $1$ on the diagonal, $-1$ in the place below it, $0$ elsewhere. The row sums at the right are $1, 0, 0, 0, 0$. The column sums at the bottom are all $0$; column $5$ also holds the $-1$ in row $6$.
 :::
 
 ::: proposition prop:fub-double-series
@@ -35,13 +35,13 @@ The Go package computes in exact fractions:
 ```go file=examples/N6/fubini/fubini.go region=series
 byRows, byCols = new(big.Rat), new(big.Rat)
 for i := 1; i <= M; i++ {
-	row, col := new(big.Rat), new(big.Rat)
-	for j := 1; j <= K; j++ {
-		row.Add(row, a(i, j)) // row i, column j
-		col.Add(col, a(j, i)) // row j, column i
-	}
-	byRows.Add(byRows, row)
-	byCols.Add(byCols, col)
+    row, col := new(big.Rat), new(big.Rat)
+    for j := 1; j <= K; j++ {
+        row.Add(row, a(i, j)) // row i, column j
+        col.Add(col, a(j, i)) // row j, column i
+    }
+    byRows.Add(byRows, row)
+    byCols.Add(byCols, col)
 }
 return byRows, byCols
 ```
@@ -61,7 +61,7 @@ For fixed $x > 0$, $\frac{\partial}{\partial y} \frac{y}{x^2 + y^2} = f(x, y)$, 
 $$ \int |f| \ge \int_0^1 \frac{x}{2} \cdot \frac{12}{25 x^2} \, dx = \frac{6}{25} \int_0^1 \frac{dx}{x} = \infty . $$
 :::
 
-@fig:fub-bad-function shows why. Near the origin $f$ is very large, positive below the diagonal and negative above it. The two orders cancel these parts in different ways.
+@fig:fub-bad-function shows why. Near the origin $|f|$ is large: for $y$ near $0$, $f(x, y)$ is near $\frac{1}{x^2}$, and for $x$ near $0$ it is near $-\frac{1}{y^2}$. It is positive below the diagonal and negative above it. The two orders cancel these parts in different ways.
 
 ::: figure fig:fub-bad-function {fig=n6-fub-bad-function width=0.95}
 Left: the level curves $f = c$ for $c = \pm 1, \pm 2, \pm 4, \pm 8$ on the unit square, with $f > 0$ below the diagonal and $f < 0$ above it. Right: the inner integrals $\int_0^1 f(x, y) \, dy = \frac{1}{1 + x^2}$ and $\int_0^1 f(x, y) \, dx = -\frac{1}{1 + y^2}$, with the areas $\frac{\pi}{4}$ and $-\frac{\pi}{4}$.

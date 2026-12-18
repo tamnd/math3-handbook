@@ -50,12 +50,12 @@ So $U_0$ takes the digits $d_1, d_3, d_5, \dots$, $U_1$ takes $d_2, d_6, d_{10},
 ```go file=examples/N6/fubini/fubini.go region=digits
 u := make([]float64, k)
 for i := 0; i < k; i++ {
-	w := 0.5
-	for j := 0; j < b; j++ {
-		r := (1 << i) * (2*j + 1) // the digit d_r goes to U_i
-		u[i] += float64(d[r-1]) * w
-		w /= 2
-	}
+    w := 0.5
+    for j := 0; j < b; j++ {
+        r := (1 << i) * (2*j + 1) // the digit d_r goes to U_i
+        u[i] += float64(d[r-1]) * w
+        w /= 2
+    }
 }
 return u
 ```
@@ -72,7 +72,7 @@ $$ m\{U_0 \in I_0, \dots, U_n \in I_n\} = 2^{-(n + 1) b} = m(I_0) \cdots m(I_n) 
 The boxes $I_0 \times \cdots \times I_n$ of dyadic intervals, with the empty set, form a π-system that generates the Borel sets of $[0, 1)^{n+1}$. So by @thm:salg-uniqueness the joint law of $U_0, \dots, U_n$ is $m \otimes \cdots \otimes m$. Each $U_i$ is uniform, and $U_0, U_1, \dots$ are independent. Last, let $G_i$ be the quantile function of $F_i$, and put $X_i = G_i(U_{i-1})$. Then $X_i$ has the law $F_i$ by @prop:omeas-quantile. The $X_i$ are independent, since $\{X_i \in B\} = \{U_{i-1} \in G_i^{-1}(B)\}$ and $G_i^{-1}(B)$ is a Borel set.
 :::
 
-With $F_i$ the distribution function of a coin with $\mathbb{P}(1) = p$, the proposition gives the model of infinite coin tossing of @thm:cp-coin-tossing for each $p$. Its uniqueness follows from @thm:salg-uniqueness, since the sets $[a_1 \dots a_n]$ with the empty set form a π-system.
+Let each $F_i$ be the distribution function of a coin with $\mathbb{P}(1) = p$. The map $x \mapsto (X_1(x), X_2(x), \dots)$ carries $m$ to a probability on $\{0, 1\}^{\mathbb{N}_{\ge 1}}$ with the values of @thm:cp-coin-tossing. So the model of infinite coin tossing exists for each $p$. Its uniqueness follows from @thm:salg-uniqueness, since the sets $[a_1 \dots a_n]$ with the empty set form a π-system.
 
 ### The tail formula
 

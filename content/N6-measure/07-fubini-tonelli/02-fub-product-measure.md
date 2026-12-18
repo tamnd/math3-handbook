@@ -16,14 +16,14 @@ The common value $(\mu \otimes \nu)(E)$ is a measure on $\mathcal{A} \otimes \ma
 Step 1: finite measures. Let $\mathcal{D}$ be the family of the sets $E \in \mathcal{A} \otimes \mathcal{B}$ for which both functions are measurable and @eq:fub-cavalieri holds. It contains the rectangles, which form a π-system. It is a Dynkin system (@def:salg-dynkin):
 
 - $X \times Y$ is a rectangle;
-- if $E \subseteq F$ are in $\mathcal{D}$, then $\nu((F \setminus E)_x) = \nu(F_x) - \nu(E_x)$, a difference of measurable functions with finite values, and the integrals subtract;
-- if $E_1 \subseteq E_2 \subseteq \cdots$ are in $\mathcal{D}$ with union $E$, then $\nu((E_n)_x)$ increases to $\nu(E_x)$ (@thm:salg-continuity), so $x \mapsto \nu(E_x)$ is measurable, and the integrals increase to its integral by @thm:mct-monotone. The same holds for the horizontal sections.
+- if $E \in \mathcal{D}$, then $\nu\big(((X \times Y) \setminus E)_x\big) = \nu(Y) - \nu(E_x)$, a difference of measurable functions with finite values. Both integrals for the complement are $\mu(X) \nu(Y)$ minus the integrals for $E$, so they are equal;
+- if $E_1, E_2, \dots$ are disjoint and in $\mathcal{D}$, with union $E$, then the sections $(E_n)_x$ are disjoint, and $\nu(E_x) = \sum_n \nu((E_n)_x)$ is measurable. Integrate term by term (@prop:mct-series). The same holds for the horizontal sections.
 
 By the π-λ theorem (@thm:salg-pi-lambda), $\mathcal{D} = \mathcal{A} \otimes \mathcal{B}$.
 
-Step 2: σ-finite measures. Let $X_n \uparrow X$ and $Y_n \uparrow Y$ with finite measures, and put $\mu_n(A) = \mu(A \cap X_n)$ and $\nu_n(B) = \nu(B \cap Y_n)$. Step 1 holds for $\mu_n$ and $\nu_n$. As $n \to \infty$, $\nu_n(E_x)$ increases to $\nu(E_x)$, and @thm:mct-monotone, used on both sides, gives @eq:fub-cavalieri.
+Step 2: σ-finite measures. Let $X_n \uparrow X$ and $Y_n \uparrow Y$ with finite measures, and put $\mu_n(A) = \mu(A \cap X_n)$ and $\nu_n(B) = \nu(B \cap Y_n)$. Step 1 holds for $\mu_n$ and $\nu_n$. As $n \to \infty$, $\nu_n(E_x)$ increases to $\nu(E_x)$ (@thm:salg-continuity), so $x \mapsto \nu(E_x)$ is measurable (@thm:mfn-limits). Also $\int g \, d\mu_n = \int g \mathbf{1}_{X_n} \, d\mu$ for $g \ge 0$, and @thm:mct-monotone, used on both sides, gives @eq:fub-cavalieri.
 
-Step 3: a measure. If $E_1, E_2, \dots$ are disjoint, then so are their sections, and $\nu((\bigcup_k E_k)_x) = \sum_k \nu((E_k)_x)$. Integrate term by term (@prop:mct-series). Uniqueness follows from @prop:salg-sigma-finite-uniqueness, with the π-system of rectangles and the rectangles $X_n \times Y_n$.
+Step 3: a measure. Countable additivity is the computation of the third point of Step 1, now with $\mu$ and $\nu$ σ-finite. Uniqueness follows from @prop:salg-sigma-finite-uniqueness, with the π-system of rectangles and the rectangles $X_n \times Y_n$.
 :::
 
 ::: definition def:fub-product-measure (Product measure)

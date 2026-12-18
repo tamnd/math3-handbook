@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.08pt" height="90.14pt" viewBox="0 0 377.08 90.14">
-<!-- figure n6-fub-binary-digits from figs/N6/n6-fub-binary-digits.py, function digits; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-binary-digits", "source": "figs/N6/n6-fub-binary-digits.py", "function": "digits", "labels": [], "sha256": "7bd6758631e3a64f73d219b0a0ca1b4e746e51a9ea2f66b68a8c654da9bdf071", "alt": "Three panels, each a step function on [0, 1) with values 0 and 1. The first is 0 on the left half and 1 on the right half. The second alternates on quarters: 0, 1, 0, 1. The third alternates on eighths."}</metadata>
+<!-- figure n6-fub-binary-digits from figs/N6/n6-fub-binary-digits.py, function digits; fig:fub-binary-digits -->
+<metadata id="m3-figure">{"name": "n6-fub-binary-digits", "source": "figs/N6/n6-fub-binary-digits.py", "function": "digits", "labels": ["fig:fub-binary-digits"], "sha256": "7bd6758631e3a64f73d219b0a0ca1b4e746e51a9ea2f66b68a8c654da9bdf071", "alt": "Three panels, each a step function on [0, 1) with values 0 and 1. The first is 0 on the left half and 1 on the right half. The second alternates on quarters: 0, 1, 0, 1. The third alternates on eighths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

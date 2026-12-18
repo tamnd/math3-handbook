@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.24pt" height="169.45pt" viewBox="0 0 352.24 169.45">
-<!-- figure n6-fub-tonelli from figs/N6/n6-fub-tonelli.py, function tonelli; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-tonelli", "source": "figs/N6/n6-fub-tonelli.py", "function": "tonelli", "labels": [], "sha256": "e2f8565550cf8e65a5b451c3ba2ca4a69d5b15c76d017b1dbd33bb9d149f7c43", "alt": "Two views in space of a solid over the unit square whose top surface rises from height 1/2 toward the corner where x and y are 1. Left: the solid is cut by five planes across the x direction; each cut is a shaded slice with a curved top. Right: the same solid cut by five planes across the y direction; each slice has a straight top edge that tilts up."}</metadata>
+<!-- figure n6-fub-tonelli from figs/N6/n6-fub-tonelli.py, function tonelli; fig:fub-tonelli -->
+<metadata id="m3-figure">{"name": "n6-fub-tonelli", "source": "figs/N6/n6-fub-tonelli.py", "function": "tonelli", "labels": ["fig:fub-tonelli"], "sha256": "e2f8565550cf8e65a5b451c3ba2ca4a69d5b15c76d017b1dbd33bb9d149f7c43", "alt": "Two views in space of a solid over the unit square whose top surface rises from height 1/2 toward the corner where x and y are 1. Left: the solid is cut by five planes across the x direction; each cut is a shaded slice with a curved top. Right: the same solid cut by five planes across the y direction; each slice has a straight top edge that tilts up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.66pt" height="129.15pt" viewBox="0 0 369.66 129.15">
-<!-- figure n6-fub-strong-law from figs/N6/n6-fub-strong-law.py, function strong_law; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-strong-law", "source": "figs/N6/n6-fub-strong-law.py", "function": "strong_law", "labels": [], "sha256": "4c3b1307838ba8cffb3e838aeacd4ef5b6d3f164a51e2593000c0a5855b85e07", "alt": "Three jagged paths of running means plotted against n on a logarithmic scale from 1 to 4000. At the left they jump between 0 and 1; to the right they settle into a band around 1/2 that narrows like two dashed curves at 1/2 plus and minus one over the square root of n."}</metadata>
+<!-- figure n6-fub-strong-law from figs/N6/n6-fub-strong-law.py, function strong_law; fig:fub-strong-law -->
+<metadata id="m3-figure">{"name": "n6-fub-strong-law", "source": "figs/N6/n6-fub-strong-law.py", "function": "strong_law", "labels": ["fig:fub-strong-law"], "sha256": "4c3b1307838ba8cffb3e838aeacd4ef5b6d3f164a51e2593000c0a5855b85e07", "alt": "Three jagged paths of running means plotted against n on a logarithmic scale from 1 to 4000. At the left they jump between 0 and 1; to the right they settle into a band around 1/2 that narrows like two dashed curves at 1/2 plus and minus one over the square root of n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.86pt" height="167.29pt" viewBox="0 0 178.86 167.29">
-<!-- figure n6-fub-double-series from figs/N6/n6-fub-double-series.py, function double_series; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-double-series", "source": "figs/N6/n6-fub-double-series.py", "function": "double_series", "labels": [], "sha256": "44be0d9c2ba513485176a176436f528a5fdc9c5c40f6ef59ebb53af47891db5f", "alt": "A five by five table of numbers with dots to the right and below. The diagonal holds 1, the places just below the diagonal hold -1, and the rest are 0, drawn light. A column on the right gives the row sums 1, 0, 0, 0, 0, which add up to 1. A row at the bottom gives the column sums 0, 0, 0, 0, 0, which add up to 0."}</metadata>
+<!-- figure n6-fub-double-series from figs/N6/n6-fub-double-series.py, function double_series; fig:fub-double-series -->
+<metadata id="m3-figure">{"name": "n6-fub-double-series", "source": "figs/N6/n6-fub-double-series.py", "function": "double_series", "labels": ["fig:fub-double-series"], "sha256": "44be0d9c2ba513485176a176436f528a5fdc9c5c40f6ef59ebb53af47891db5f", "alt": "A five by five table of numbers with dots to the right and below. The diagonal holds 1, the places just below the diagonal hold -1, and the rest are 0, drawn light. A column on the right gives the row sums 1, 0, 0, 0, 0, which add up to 1. A row at the bottom gives the column sums 0, 0, 0, 0, 0, which add up to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

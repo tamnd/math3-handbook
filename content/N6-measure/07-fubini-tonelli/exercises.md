@@ -41,7 +41,7 @@ Let $\mu$ be σ-finite, $f$ measurable and $0 < p < \infty$. Show that $\int |f|
 :::
 
 ::: exercise exr:fub-uniform-pair {level=2}
-Let $X$ and $Y$ be independent and uniform on $[0, 1]$. Find $\mathbb{E}[|X - Y|]$ with @thm:fub-fubini, and find the density of $X + Y$ with @def:fub-convolution.
+Let $X$ and $Y$ be independent and uniform on $[0, 1]$. Find $\mathbb{E}[|X - Y|]$ with @thm:fub-tonelli, and find the density of $X + Y$ with @def:fub-convolution.
 :::
 
 ::: exercise exr:fub-graph-null {level=2}

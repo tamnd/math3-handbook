@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.61pt" height="133.55pt" viewBox="0 0 345.61 133.55">
-<!-- figure n6-fub-rectangles from figs/N6/n6-fub-rectangles.py, function rectangles; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-rectangles", "source": "figs/N6/n6-fub-rectangles.py", "function": "rectangles", "labels": [], "sha256": "503470eea1df5a039e144255b253098e502ba2fa19c25d2f66c099923d0f1dea", "alt": "Two panels. Left: two overlapping rectangles, outlined, whose union is cut by dashed lines into three rectangles in three tints that do not overlap. Right: a square with a smaller square in its middle left white. The rest of the big square is split into a left and a right strip of full height, in one tint, and a piece below and a piece above the small square, in a second tint."}</metadata>
+<!-- figure n6-fub-rectangles from figs/N6/n6-fub-rectangles.py, function rectangles; fig:fub-rectangles -->
+<metadata id="m3-figure">{"name": "n6-fub-rectangles", "source": "figs/N6/n6-fub-rectangles.py", "function": "rectangles", "labels": ["fig:fub-rectangles"], "sha256": "c8efb7e1385fc5a4b994c21497efff6c1a8781bc102174ae9b688264b76da7b1", "alt": "Two panels. Left: two overlapping rectangles, outlined, whose union is cut by dashed lines into three rectangles in three tints that do not overlap. Right: a square with a smaller square in its middle left white. The rest of the big square is split into a left and a right strip of full height, in one tint, and a piece below and a piece above the small square, in a second tint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

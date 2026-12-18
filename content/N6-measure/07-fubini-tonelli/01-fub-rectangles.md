@@ -35,7 +35,7 @@ Each open set of $\mathbb{R}^2$ is a countable union of open boxes $(a, b) \time
 To cut a set by a vertical line we fix $x$ and keep the points $y$ above it.
 
 ::: definition def:fub-section (Section)
-Let $E \subseteq X \times Y$, $x \in X$ and $y \in Y$. The **section of a set** $E$ at $x$ and at $y$ are
+Let $E \subseteq X \times Y$, $x \in X$ and $y \in Y$. The **sections of a set** $E$ at $x$ and at $y$ are
 $$ E_x = \{ y \in Y : (x, y) \in E \}, \qquad E^y = \{ x \in X : (x, y) \in E \} . $$
 For a function $f$ on $X \times Y$, the sections are $f_x(y) = f(x, y)$ and $f^y(x) = f(x, y)$.
 :::

@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:fub-product-measure
 1. Each point has the mass $\frac12 \cdot \frac12 = \frac14$, so the answer is $\frac34$.
-2. In the step for $F \setminus E$. The difference $\nu(F_x) - \nu(E_x)$ needs finite values, and the integrals can be subtracted only when they are finite. So both $\nu$ and $\mu$ must be finite there.
+2. In the step for complements. The difference $\nu(Y) - \nu(E_x)$ needs $\nu(Y) < \infty$, and the integrals can be subtracted only when they are finite. So $\mu$ must be finite there too.
 3. $\int_0^1 m(E_x) \, dx = \int_0^1 x \, dx = \frac12$, and $\int_0^1 m(E^y) \, dy = \int_0^1 (1 - y) \, dy = \frac12$.
 :::
 
@@ -114,7 +114,7 @@ For $p = 1$ this is @eq:fub-layer-cake for $|f|$.
 :::
 
 ::: solution exr:fub-uniform-pair
-The joint law of $(X, Y)$ is $m \otimes m$ on $[0, 1]^2$, by @sec:fub-probability. The function $|x - y|$ is symmetric, so
+Since $X$ and $Y$ are independent, the joint law of $(X, Y)$ is $m \otimes m$ on $[0, 1]^2$. The function $|x - y|$ is symmetric, so
 $$ \mathbb{E}[|X - Y|] = 2 \int_0^1 \int_0^x (x - y) \, dy \, dx = 2 \int_0^1 \frac{x^2}{2} \, dx = \frac13 . $$
 The density of $X + Y$ is $(\mathbf{1}_{[0, 1]} * \mathbf{1}_{[0, 1]})(s) = m\big([0, 1] \cap [s - 1, s]\big)$. It is $s$ on $[0, 1]$, $2 - s$ on $[1, 2]$ and $0$ elsewhere: the tent of @sec:fub-uses.
 :::
@@ -169,20 +169,7 @@ $$ \int f = \int_0^\infty \frac{x}{(1 + x^2)^2} \, dx = \Big[ -\frac{1}{2 (1 + x
 :::
 
 ::: solution exr:fub-compute
-Each $X_i$ has the exponential law with mean $1$, by @prop:omeas-quantile. Since $X_0$ and $X_1$ are independent, $\mathbb{E}[X_0 X_1] = 1$ by @thm:expectation-product-independent. Their standard deviations are $1$ and $\sqrt 3$, so with $10\,000$ samples the means should be within about $0.03$ and $0.05$ of $1$. This program uses the seeds $1, \dots, 10\,000$:
-
-```go
-need := (1 << (k - 1)) * (2*b - 1)
-for s := 0; s < runs; s++ {
-	u := fubini.Split(fubini.Digits(need, uint64(s+1)), k, b)
-	for i := range u {
-		x[i] = -math.Log(1 - u[i])
-		mean[i] += x[i] / runs
-	}
-	prod += x[0] * x[1] / runs
-	x0[s] = x[0]
-}
-```
+Each $X_i$ has the exponential law with mean $1$, by @prop:omeas-quantile. Since $X_0$ and $X_1$ are independent, $\mathbb{E}[X_0 X_1] = 1$ by @thm:expectation-product-independent. Their standard deviations are $1$ and $\sqrt 3$, so with $10\,000$ samples the means should be within about $0.03$ and $0.05$ of $1$. One run used the digits from `Digits(n, s)` with the seeds $s = 1, \dots, 10\,000$, one seed for each sample, and `Split` with $k = 4$ and $b = 30$.
 
 It gave the means $1.004$, $1.018$, $1.020$ and $0.985$, and $1.020$ for $X_0 X_1$. The running means of $X_0$ after $10$, $100$, $1000$ and $10\,000$ samples were $2.12$, $1.14$, $1.000$ and $1.004$. With $b = 30$ digits, $U_i \le 1 - 2^{-30}$, so $X_i \le 30 \ln 2 \approx 20.8$ is always finite.
 :::

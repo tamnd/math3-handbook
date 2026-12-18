@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.25pt" height="144.19pt" viewBox="0 0 341.25 144.19">
-<!-- figure n6-fub-sections from figs/N6/n6-fub-sections.py, function sections; no label -->
-<metadata id="m3-figure">{"name": "n6-fub-sections", "source": "figs/N6/n6-fub-sections.py", "function": "sections", "labels": [], "sha256": "43f5ff03dfbde33c8774793887a68cdc170ce8cffd5697d3f2ecf6059b35a3da", "alt": "Two panels. Left: a region between a lower curve with a bump and an arched upper curve. A vertical line through x meets it in one thick segment, which is copied onto the y axis, and a horizontal line through y meets it in two thick segments, copied onto the x axis. Right: two rectangles side by side with the same height, the product of a set A of two intervals and an interval B. A vertical line meets them in B or not at all; a horizontal line meets them in A or not at all."}</metadata>
+<!-- figure n6-fub-sections from figs/N6/n6-fub-sections.py, function sections; fig:fub-sections -->
+<metadata id="m3-figure">{"name": "n6-fub-sections", "source": "figs/N6/n6-fub-sections.py", "function": "sections", "labels": ["fig:fub-sections"], "sha256": "43f5ff03dfbde33c8774793887a68cdc170ce8cffd5697d3f2ecf6059b35a3da", "alt": "Two panels. Left: a region between a lower curve with a bump and an arched upper curve. A vertical line through x meets it in one thick segment, which is copied onto the y axis, and a horizontal line through y meets it in two thick segments, copied onto the x axis. Right: two rectangles side by side with the same height, the product of a set A of two intervals and an interval B. A vertical line meets them in B or not at all; a horizontal line meets them in A or not at all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
