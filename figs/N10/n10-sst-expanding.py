@@ -5,7 +5,7 @@ The program computes the conjugacy h with h(f(x)) = 2 h(x) mod 1 of thm:sst-expa
 digits of alg:sst-circle-conjugacy (digit k is 1 when f^k(x) lies in [1/2, 1)), and as the limit of F^n(x)/2^n. It
 checks that the two agree to 1e-12, that h is strictly increasing on a grid of 2001 points, that h(f(x)) = 2 h(x)
 mod 1, and that h(1 - x) = 1 - h(x). Panel (a) draws h with the diagonal, panel (b) the difference h(x) - x, whose
-largest value 0.0633 the text quotes.
+largest value 0.0635 the text quotes.
 """
 
 import math
@@ -50,7 +50,7 @@ for x, hx in zip(XS[:-1], H[:-1]):
     assert min(abs(d), abs(abs(d) - 1)) < 1e-12
 assert all(b > a for a, b in zip(H, H[1:]))
 D = [hx - x for x, hx in zip(XS, H)]
-assert abs(max(D) - 0.0633) < 5e-4 and abs(min(D) + 0.0633) < 5e-4
+assert abs(max(D) - 0.0635) < 5e-4 and abs(min(D) + 0.0635) < 5e-4
 
 ALT = ("Two panels. On the left, the graph of the conjugacy h on the unit interval, an increasing curve from (0, 0) "
        "to (1, 1) that wiggles slightly around the grey diagonal. On the right, the difference h(x) minus x, a "

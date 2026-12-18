@@ -79,8 +79,17 @@ def outer(eps, side):
     if side < 0:
         s = (-1 - 1e-6, eps)
         return rk4(s, eps, 0.002, 4000)[::5]
-    # by the symmetry (x, y, t) -> (-x, -y, -t)
-    return [(-x, -y) for x, y in rk4((-1 - 1e-6, -eps), -eps, 0.002, 4000)][::5]
+    # the symmetry (x, y, t) -> (-x, -y, -t) keeps the system and swaps the saddles, so it takes the left branch
+    # of the unstable manifold of (-1, eps) to the right branch of the stable manifold of (1, -eps)
+    return [(-x, -y) for x, y in rk4((-1 - 1e-6, eps), eps, 0.002, 4000)][::5]
+
+
+# the right outer branch ends at the right saddle: forward RK4 from a point on it comes close to (1, -eps)
+for eps in EPS:
+    r = outer(eps, 1)
+    assert abs(r[0][0] - 1) < 1e-5 and abs(r[0][1] + eps) < 1e-5
+    q = rk4(r[len(r) // 4], eps, 0.002, 3000)
+    assert min(math.hypot(x - 1, y + eps) for x, y in q) < 0.02
 
 
 GREY = [(-1.6, 1.0), (-1.6, -1.0), (1.6, 1.0), (1.6, -1.0), (-0.6, 1.2), (0.6, -1.2), (-0.6, -1.2), (0.6, 1.2),

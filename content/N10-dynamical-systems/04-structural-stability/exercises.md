@@ -51,7 +51,7 @@ Let $F_\varepsilon(x) = 2x + \varepsilon \sin 2\pi x$ for small $\varepsilon$, a
 
 1. Write $u_\varepsilon = \varepsilon u_1 + O(\varepsilon^2)$, and show from @eq:sst-expanding-equation that $2u_1(x) - u_1(2x) = \sin 2\pi x$.
 2. Solve this equation by the series $u_1(x) = \sum_{k \ge 0} 2^{-k-1} \sin(2^{k+1} \pi x)$, and show that the series converges uniformly.
-3. The maximum of $u_1$ is about $0.665$. Compare $0.12 \cdot 0.665$ with the maximum $0.0633$ of $h(x) - x$ in @fig:sst-expanding, and explain the difference.
+3. The maximum of $u_1$ is about $0.665$. Compare $0.12 \cdot 0.665$ with the maximum $0.0635$ of $h(x) - x$ in @fig:sst-expanding, and explain the difference.
 :::
 
 ::: exercise exr:sst-gradient-torus {level=2}
@@ -121,7 +121,7 @@ Peixoto's paper [@peixoto1962] proves the theorem stated as @thm:sst-peixoto.
 Use the package `torus`, or your own program of @alg:sst-cat-period, for the following.
 
 1. Compute the period of the cat map on the $N \times N$ grid for $2 \le N \le 200$. Check that it equals half the Pisano period $\pi(N)$ for $N \ge 3$, and find the largest period and the $N$ where it occurs.
-2. Show that $F_{m-1}^2 \equiv (-1)^m$ modulo $F_m$, from Cassini's identity $F_{m+1}F_{m-1} - F_m^2 = (-1)^m$. Deduce that $M^m \equiv F_{m-1} I$ modulo $F_m$, and that the period on the grid of $F_m$ points divides $m$ if $m$ is even and $2m$ if $m$ is odd.
+2. Show that $F_{m-1}^2 \equiv (-1)^m$ modulo $F_m$, from Cassini's identity $F_{m+1}F_{m-1} - F_m^2 = (-1)^m$. Deduce that $M^m \equiv F_{m-1} I$ modulo $F_m$, and that the period on the $F_m \times F_m$ grid divides $m$ if $m$ is even and $2m$ if $m$ is odd.
 3. Compute the periods for $N = 55$, $89$, $144$, $233$ and $377$, and compare with part 2.
 :::
 

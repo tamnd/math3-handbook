@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:sst-peixoto
-1. $\operatorname{gd}(0) = 2\arctan 1 = \frac{\pi}{2}$. The line $x = 0$ is $t = 0$, where $\cosh t = 1$. So the unstable branch crosses at $y = 0.15 \cdot \frac{\pi}{2} = 0.236$ and the stable branch at $y = -0.15(\pi - \frac{\pi}{2}) = -0.236$.
+1. $\gamma(0) = 2\arctan 1 = \frac{\pi}{2}$. The line $x = 0$ is $t = 0$, where $\cosh t = 1$. So the unstable branch crosses at $y = 0.15 \cdot \frac{\pi}{2} = 0.236$ and the stable branch at $y = -0.15(\pi - \frac{\pi}{2}) = -0.236$.
 2. Every orbit other than $0$ is a circle in both systems, run in the same direction, with the period $2\pi$ for the first and $\pi$ for the second. A conjugacy keeps periods, so they are not conjugate. The identity maps each orbit of the first onto an orbit of the second with the same direction, so they are topologically equivalent.
 3. The equilibria are $(0, 0)$ and $(\pm 1, 0)$, with the linearizations $\operatorname{diag}(1, -1)$ and $\operatorname{diag}(-2, -1)$. So $(0, 0)$ is a hyperbolic saddle and $(\pm 1, 0)$ are hyperbolic sinks. Since $y = y_0 e^{-t}$, an orbit with $y_0 \ne 0$ is not closed, and on $y = 0$ there are no closed orbits but the equilibria. The only saddle is $(0, 0)$. The orbits leaving it are the segments $0 < x < 1$ and $-1 < x < 0$ of the $x$-axis, which tend to the sinks. So there is no saddle connection, and conditions 1 and 2 hold. On the boundary of the square the field points inwards, since $x' = \mp 6$ at $x = \pm 2$ and $y' = \mp 2$ at $y = \pm 2$.
 :::
@@ -77,7 +77,7 @@ and then $(1, 0)$ again. So the prime period is $10$, and $10$ of the $25$ point
 ::: solution exr:sst-pendulum-connection
 1. Along a solution, $\frac{d}{dt} E = y y' + \sin x \cdot x' = y(-\sin x) + y \sin x = 0$ for $\varepsilon = 0$. The saddles $(\pm\pi, 0)$ have $E = 1$, and $E = 1$ means $y^2 = 2(1 + \cos x) = 4\cos^2(x/2)$. On $-\pi < x < \pi$ the level set consists of the two curves $y = \pm 2\cos(x/2)$, which contain no equilibrium, so each is an orbit. On the upper curve $x' = y > 0$, so $x$ increases from $-\pi$ to $\pi$: the orbit runs from $(-\pi, 0)$ to $(\pi, 0)$. On the lower curve it runs back. Both are saddle connections.
 2. $\frac{d}{dt} E = y(-\sin x - \varepsilon y) + y \sin x = -\varepsilon y^2$. Along an orbit that is not an equilibrium, $y$ vanishes only at isolated times, since $y \equiv 0$ on an interval forces $\sin x = 0$. So $E$ decreases strictly. An orbit from $(-\pi, 0)$ to $(\pi, 0)$ would have $E \to 1$ at both ends, which is impossible, and the same holds for the orbit back.
-3. No. The damped fields are within $d_1 \le 3\varepsilon$ of the undamped one on the region, they have no saddle connection, and an equivalence maps saddle connections to saddle connections. The centre at $0$ breaks too, as in @prop:sst-center.
+3. No. The damped fields are within $d_1 \le 3\varepsilon$ of the undamped one on the region $[-\pi, \pi] \times [-2, 2]$, they have no saddle connection, and an equivalence maps saddle connections to saddle connections. The centre at $0$ breaks too, as in @prop:sst-center.
 :::
 
 ::: solution exr:sst-doubling-first-order
@@ -85,7 +85,7 @@ and then $(1, 0)$ again. So the prime period is $10$, and $10$ of the $25$ point
 2. The terms have the bounds $2^{-k-1}$, so the series converges uniformly by the Weierstrass test, and $u_1$ is continuous and periodic. Then
 $$ 2u_1(x) - u_1(2x) = \sum_{k \ge 0} 2^{-k} \sin(2^{k+1}\pi x) - \sum_{k \ge 0} 2^{-k-1} \sin(2^{k+2}\pi x) = \sin 2\pi x , $$
 since the second sum is the first without its term $k = 0$. The solution in $P$ is unique, since the equation is the fixed point equation of the contraction $u \mapsto \frac12(\sin 2\pi x + u(2x))$.
-3. $0.12 \cdot 0.665 = 0.080$, against the true $0.0633$. The value $\varepsilon = 0.12$ is not small, and the terms of higher order lower the first-order value by about $20$ per cent. The derivative of the term $k$ of $u_1$ has the size $\pi$ for every $k$, so the series of derivatives diverges. This is the roughness of $h - x$ in @fig:sst-expanding.
+3. $0.12 \cdot 0.665 = 0.080$, against the true $0.0635$. The value $\varepsilon = 0.12$ is not small, and the terms of higher order lower the first-order value by about $20$ per cent. The derivative of the term $k$ of $u_1$ has the size $\pi$ for every $k$, so the series of derivatives diverges. This is the roughness of $h - x$ in @fig:sst-expanding.
 :::
 
 ::: solution exr:sst-gradient-torus
@@ -108,7 +108,7 @@ since the second sum is the first without its term $k = 0$. The solution in $P$ 
 ::: solution exr:sst-homoclinic-dense
 1. $a(m) e_u = m - b(m) e_s$, which modulo $\mathbb{Z}^2$ is the point $-b(m) e_s$ of the stable line. A point on both lines has its forward orbit and its backward orbit tending to $0$, so it is homoclinic unless it is $0$. The unstable line meets $\mathbb{Z}^2$ only at $0$, since its slope is irrational, so $a(m) e_u \ne 0$ in $T^2$ for $m \ne 0$.
 2. From $m_1 = a + b$ and $m_2 = as - b/s$ we get $a(m) = (m_1 + s m_2)/(1 + s^2)$, so $\alpha = 1/(1 + s^2)$ and $\beta = s/(1 + s^2)$, with $\alpha/\beta = 1/s$ irrational. The numbers $m_1 + s m_2$ are dense in $\mathbb{R}$: for any $t$, choose $m_2$ with $s m_2 \bmod 1$ within $\varepsilon$ of $t \bmod 1$ by @thm:orb-irrational-rotation, and then $m_1$ to fix the integer part. So the $a(m)$ are dense.
-3. The map $t \mapsto t e_u$ from $\mathbb{R}$ to $T^2$ is continuous, so it maps the dense set $\{a(m)\}$ to a dense subset of the image of the line. That image is dense in $T^2$ by @prop:sst-cat-dense-lines and its proof, which uses both directions of $t$. So the homoclinic points are dense in $T^2$.
+3. The map $t \mapsto t e_u$ from $\mathbb{R}$ to $T^2$ is continuous, so it maps the dense set $\{a(m)\}$ to a dense subset of the image of the line. That image is dense in $T^2$ by @prop:sst-cat-dense-lines. So the homoclinic points are dense in $T^2$.
 :::
 
 ::: solution exr:sst-expanding-reversing
@@ -126,7 +126,7 @@ since the second sum is the first without its term $k = 0$. The solution in $P$ 
 ::: solution exr:sst-anosov
 1. A diffeomorphism $f$ of a closed manifold is a U-system if the tangent space at every point splits continuously as $E^s_x \oplus E^u_x$, invariant under $Df$, with $\lVert Df^n v \rVert \le C\lambda^n \lVert v \rVert$ on $E^s$ and $\lVert Df^{-n} v \rVert \le C\lambda^n \lVert v \rVert$ on $E^u$ for some $\lambda < 1$. For a flow the splitting has a third summand, the direction of the field. For the cat map, $E^s_x$ and $E^u_x$ are the lines through $e_s$ and $e_u$ at every point, with $C = 1$ and $\lambda = (3 - \sqrt5)/2$.
 2. He proves that the geodesic flow of a closed Riemannian manifold whose sectional curvatures are negative is a U-system. Negative curvature makes the Jacobi fields orthogonal to a geodesic grow or decay exponentially, and these give the stable and unstable directions.
-3. He proves that such a geodesic flow is ergodic for the Liouville measure. This extends the work of Hopf, who proved ergodicity for surfaces of negative curvature and for manifolds of constant negative curvature. The reader should check the precise statements against the monograph.
+3. In the proof of @thm:sst-cat-map the perturbations are $\mathbb{Z}^2$-periodic maps of the plane, and periodicity makes them bounded and puts them in one Banach space with the sup norm. On a general closed manifold there is no covering by a linear space. Anosov works with continuous sections along orbits, written in local charts through the exponential map, and the compactness of the manifold gives the uniform bounds that periodicity gave. The continuity of the splitting and the uniform constants $C$ and $\lambda$ replace the fixed eigenlines of $A$. He also proves that these geodesic flows are ergodic, extending Hopf's work on surfaces. The reader should check the precise statements against the monograph.
 :::
 
 ::: solution exr:sst-peixoto-paper
@@ -142,10 +142,13 @@ since the second sum is the first without its term $k = 0$. The solution in $P$ 
 :::
 
 ::: solution exr:sst-lean
-`Matrix.det_fin_two_of` computes the determinant of a matrix written as `!![a, b; c, d]`, `Matrix.mul_fin_two` multiplies two such matrices, and `Matrix.one_fin_two` writes the identity in the same form. `norm_num` finishes the arithmetic, and the difference of two explicit matrices is computed entry by entry. The Mathlib names were checked against the Mathlib source; a compiled check of the file is still to come.
+For a matrix written as `!![a, b; c, d]`, the lemma `Matrix.det_fin_two_of` computes the determinant. The lemma `Matrix.mul_fin_two` multiplies two such matrices, and `Matrix.one_fin_two` writes the identity in the same form. `norm_num` finishes the arithmetic, and the difference of two explicit matrices is computed entry by entry. The file below compiles against Mathlib with the narrow imports shown.
 
 ```lean
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
 
 /-- The matrix of the cat map. -/
 def catA : Matrix (Fin 2) (Fin 2) ℤ := !![2, 1; 1, 1]

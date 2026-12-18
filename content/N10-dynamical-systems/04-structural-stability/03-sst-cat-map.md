@@ -81,7 +81,7 @@ for s := 0; s < n*n; s++ {
 }
 ```
 
-The package `torus` also computes the order of $A$ modulo $N$ and the Pisano period, and its tests check that the three agree for $2 \le N \le 120$. On the grid of $5 \times 5$ points the fixed point $0$ is one orbit, and the other $24$ points form two orbits of length $2$ and two of length $10$, so the period is $10$. A picture of $101 \times 101$ pixels returns after $25$ steps, and one of $100 \times 100$ pixels only after $150$.
+The package `torus` also computes the order of $A$ modulo $N$ and the Pisano period, and its tests check that the three agree for $3 \le N \le 120$. On the grid of $5 \times 5$ points the fixed point $0$ is one orbit, and the other $24$ points form two orbits of length $2$ and two of length $10$, so the period is $10$. A picture of $101 \times 101$ pixels returns after $25$ steps, and one of $100 \times 100$ pixels only after $150$.
 
 ::: figure fig:sst-cat-periods {fig=n10-sst-cat-periods width=0.7}
 The period of the cat map on the grid of $N \times N$ points, computed by @alg:sst-cat-period, for $N = 2, \ldots, 120$, with the line $3N$ (dashed). The period never exceeds $3N$, and it equals $3N$ only at $N = 10$ and $N = 50$. It can be much smaller: $25$ for $N = 101$ and $12$ for $N = 144$.
@@ -100,10 +100,10 @@ Take the unstable line, with the slope $s = (\sqrt5 - 1)/2$, which is irrational
 :::
 
 ::: figure fig:sst-cat-lines {fig=n10-sst-cat-lines panels=2 width=1.0}
-The unstable line $t e_u$ (accent) and the stable line $t e_s$ (dashed) of the cat map through $0$, wrapped on the torus. (a) For $0 \le t \le 3$ a few pieces; some points of the square are farther than $0.25$ from the unstable piece. (b) For $0 \le t \le 30$ every point of a $20 \times 20$ grid of the square lies within $0.07$ of the unstable piece.
+The unstable line $t e_u$ (accent) and the stable line $t e_s$ (dashed) of the cat map through $0$, wrapped on the torus. (a) For $0 \le t \le 3$ a few pieces; some points of the square are farther than $0.2$ from the unstable piece. (b) For $0 \le t \le 30$ every point of a $20 \times 20$ grid of the square lies within $0.03$ of the unstable piece. The stable line is drawn for $0 \le t \le 1.2$ in (a) and $0 \le t \le 6$ in (b).
 :::
 
-So the stable and unstable sets of $0$ cross each other at a dense set of points. Each crossing other than $0$ is a homoclinic point of $0$ in the sense of Chapter 3, and the crossings are transverse, since $e_u$ and $e_s$ are not parallel.
+The stable and unstable sets of $0$ cross each other at a dense set of points (@exr:sst-homoclinic-dense). Each crossing other than $0$ is a homoclinic point of $0$ in the sense of Chapter 3, and the crossings are transverse, since $e_u$ and $e_s$ are not parallel.
 
 ## Structural stability
 

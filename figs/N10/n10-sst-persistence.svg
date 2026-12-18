@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.7pt" height="175.84pt" viewBox="0 0 233.7 175.84">
 <!-- figure n10-sst-persistence from figs/N10/n10-sst-persistence.py, function persistence; fig:sst-persistence -->
-<metadata id="m3-figure">{"name": "n10-sst-persistence", "source": "figs/N10/n10-sst-persistence.py", "function": "persistence", "labels": ["fig:sst-persistence"], "sha256": "12dd8e5913a0bc937cff5bfe1d524d2e70e1384f43fbc9e8fedefbf6de692576", "alt": "A cubic curve in the plane of the parameter mu (across) and the fixed point x (up). The upper and lower branches, drawn solid in the accent colour, are attracting fixed points; the middle branch, dashed, is repelling. The middle branch meets the upper one at a fold near mu = -0.385 and the lower one at a fold near mu = 0.385, marked by hollow dots."}</metadata>
+<metadata id="m3-figure">{"name": "n10-sst-persistence", "source": "figs/N10/n10-sst-persistence.py", "function": "persistence", "labels": ["fig:sst-persistence"], "sha256": "c5499ab3ba7686b04cfa446d7e18fc86c63441a209827b5d4da2a3a700f8203a", "alt": "A cubic curve in the plane of the parameter mu (across) and the fixed point x (up). The upper and lower branches, drawn solid in the accent colour, are attracting fixed points; the middle branch, dashed, is repelling. The middle branch meets the upper one at a fold near mu = -0.385 and the lower one at a fold near mu = 0.385, marked by hollow dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

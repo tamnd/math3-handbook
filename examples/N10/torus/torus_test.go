@@ -8,7 +8,7 @@ import (
 // The period on the grid is the order of A modulo N, and half the Pisano
 // period for N >= 3; it is at most 3N, with equality at N = 10 and 50.
 func TestPeriods(t *testing.T) {
-	for n := 1; n <= 60; n++ {
+	for n := 1; n <= 120; n++ {
 		p, _ := GridPeriod(n)
 		o := Order(n)
 		if p != o {

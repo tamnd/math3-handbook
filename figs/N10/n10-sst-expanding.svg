@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="158.89pt" viewBox="0 0 374.15 158.89">
 <!-- figure n10-sst-expanding from figs/N10/n10-sst-expanding.py, function expanding; fig:sst-expanding -->
-<metadata id="m3-figure">{"name": "n10-sst-expanding", "source": "figs/N10/n10-sst-expanding.py", "function": "expanding", "labels": ["fig:sst-expanding"], "sha256": "443a8a8a5d611e249f988de254045a9c82c173817f733e9159b1d59e14c8d0f8", "alt": "Two panels. On the left, the graph of the conjugacy h on the unit interval, an increasing curve from (0, 0) to (1, 1) that wiggles slightly around the grey diagonal. On the right, the difference h(x) minus x, a rough wave, mostly positive on the first half of the interval and mostly negative on the second, with extremes of about plus and minus 0.063."}</metadata>
+<metadata id="m3-figure">{"name": "n10-sst-expanding", "source": "figs/N10/n10-sst-expanding.py", "function": "expanding", "labels": ["fig:sst-expanding"], "sha256": "7c49b368c32265602f700e53a541bfe59a861c554ef9dcdcc5b4c95f6e9aadc9", "alt": "Two panels. On the left, the graph of the conjugacy h on the unit interval, an increasing curve from (0, 0) to (1, 1) that wiggles slightly around the grey diagonal. On the right, the difference h(x) minus x, a rough wave, mostly positive on the first half of the interval and mostly negative on the second, with extremes of about plus and minus 0.063."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

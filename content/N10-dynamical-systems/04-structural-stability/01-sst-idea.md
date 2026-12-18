@@ -38,7 +38,7 @@ $$ g_\varepsilon(x) = \frac x2 + \varepsilon \sin \frac{x}{\varepsilon^2} . $$
 Then $\sup |g_\varepsilon - f| = \varepsilon$, so $g_\varepsilon \to f$ in the $C^0$ distance. The map $f$ has one fixed point, the sink $0$. A fixed point of $g_\varepsilon$ solves $\frac x2 = \varepsilon \sin(x/\varepsilon^2)$, so it lies in $[-2\varepsilon, 2\varepsilon]$. On this interval the sine runs through about $4\varepsilon / (2\pi\varepsilon^2) = 2/(\pi\varepsilon)$ periods. The line $\frac x2$ crosses each period twice, apart from the periods at the ends, so $g_\varepsilon$ has about $4/(\pi\varepsilon)$ fixed points. A conjugacy keeps the number of fixed points, so $g_\varepsilon$ is not conjugate to $f$. The derivative $g_\varepsilon'(x) = \frac12 + \varepsilon^{-1} \cos(x/\varepsilon^2)$ is as large as $\varepsilon^{-1}$, and $d_1(f, g_\varepsilon) = \varepsilon + \varepsilon^{-1}$ is large.
 :::
 
-So no map is stable for the $C^0$ distance: near every map are maps with as many new fixed points as we like. The $C^1$ distance forbids this, because a small change of the derivative cannot turn a map with $|f'| \le \frac12$ into a map with slopes $\pm\varepsilon^{-1}$.
+So the $C^0$ distance is too weak for stability: near every map with a fixed point, the same construction gives maps with as many new fixed points as we like. The $C^1$ distance forbids this, because a small change of the derivative cannot turn a map with $|f'| \le \frac12$ into a map with slopes $\pm\varepsilon^{-1}$.
 
 ## The plan of the chapter
 

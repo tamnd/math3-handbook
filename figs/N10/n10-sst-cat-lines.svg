@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.98pt" height="169.55pt" viewBox="0 0 349.98 169.55">
 <!-- figure n10-sst-cat-lines from figs/N10/n10-sst-cat-lines.py, function cat_lines; fig:sst-cat-lines -->
-<metadata id="m3-figure">{"name": "n10-sst-cat-lines", "source": "figs/N10/n10-sst-cat-lines.py", "function": "cat_lines", "labels": ["fig:sst-cat-lines"], "sha256": "ca597c6143c56c338641ab313dd0b3e7a038142a478d347ffcb47ba092cf350e", "alt": "Two unit squares, the torus. In each, the unstable line of the cat map through the corner, of slope about 0.618, is drawn in the accent colour, and the stable line, of slope about -1.618, in grey dashes; each line leaves the square at one edge and comes back at the opposite edge. On the left the pieces are short and leave gaps; on the right the unstable line has run ten times as far and its parallel strands fill the square evenly."}</metadata>
+<metadata id="m3-figure">{"name": "n10-sst-cat-lines", "source": "figs/N10/n10-sst-cat-lines.py", "function": "cat_lines", "labels": ["fig:sst-cat-lines"], "sha256": "e792e8d7112c694c01ade985f0a49999be528f42c94f563398337981de3ca72b", "alt": "Two unit squares, the torus. In each, the unstable line of the cat map through the corner, of slope about 0.618, is drawn in the accent colour, and the stable line, of slope about -1.618, in grey dashes; each line leaves the square at one edge and comes back at the opposite edge. On the left the pieces are short and leave gaps; on the right the unstable line has run ten times as far and its parallel strands fill the square evenly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

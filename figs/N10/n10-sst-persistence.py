@@ -5,8 +5,10 @@ The family f_mu(x) = x + 0.2 (mu + x - x^3) has the fixed points x with mu = x^3
 hyperbolic fixed point in mu by the contraction Phi(x) = x - (a - 1)^{-1} (f_mu(x) - x) of thm:sst-persistence,
 started from the fixed point at the previous mu with a = f'(p) at the previous point, and checks that the result
 lies on the cubic mu = x^3 - x, which it draws, and that its derivative is p'(mu) = 1/(3p^2 - 1) (exr:sst-persistence-family). It
-checks that the fixed points with |x| > 1/sqrt(3) attract and those with |x| < 1/sqrt(3) repel, and draws them in
-the (mu, x)-plane: attracting (accent), repelling (dashed), and the two folds where they collide (hollow dots).
+checks that the fixed points with 1/sqrt(3) < |x| <= 1.45 attract and those with |x| < 1/sqrt(3) repel. (At
+|x| = sqrt(11/3), outside the drawn range, f' = -1 and the fixed points stop attracting.) It draws the cubic in the
+(mu, x)-plane: attracting (accent), repelling (dashed), the two folds where they collide (hollow dots), and dashed
+verticals at the fold values mu = -+2/(3 sqrt 3).
 """
 
 import math

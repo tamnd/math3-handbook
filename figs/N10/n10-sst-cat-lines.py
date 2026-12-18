@@ -4,8 +4,9 @@ The cat matrix A with rows (2, 1) and (1, 1) has the eigenvalues lam = (3 + sqrt
 (1, s) of slope s = (sqrt 5 - 1)/2 and (1, -1/s). The program checks these, wraps the lines t (1, s) and t (1, -1/s)
 into the unit square, cutting them where they cross an edge, and checks that A maps the unstable line into itself
 modulo Z^2. For panel (b) it checks prop:sst-cat-dense-lines numerically: every point of a 20 by 20 grid of the square
-lies within 0.07 of the unstable piece 0 <= t <= 30, while for 0 <= t <= 3 (panel (a)) some point is farther than
-0.25 from it.
+lies within 0.03 of the unstable piece 0 <= t <= 30, while for 0 <= t <= 3 (panel (a)) some point is farther than
+0.2 from it. The stable line is drawn for 0 <= t <= 1.2 in (a) and 0 <= t <= 6 in (b). Pieces of one point are kept
+for the distances and skipped in the drawing.
 """
 
 import math
@@ -35,7 +36,7 @@ def wrap(v, t1, n):
         cur.append(q)
         last = q
     pieces.append(cur)
-    return [p for p in pieces if len(p) > 1]
+    return pieces
 
 
 def gap(pieces):
@@ -51,7 +52,7 @@ def gap(pieces):
 
 SHORT_U, SHORT_S = wrap(VU, 3, 1500), wrap(VS, 1.2, 600)
 LONG_U, LONG_S = wrap(VU, 30, 6000), wrap(VS, 6, 1200)
-assert gap(SHORT_U) > 0.25 and gap(LONG_U) < 0.07
+assert gap(SHORT_U) > 0.2 and gap(LONG_U) < 0.03
 # A maps a point t (1, s) of the unstable line to lam t (1, s): the line is invariant
 for t in (0.3, 1.7, 2.9):
     p = (t, t * S)
@@ -69,9 +70,9 @@ ALT = ("Two unit squares, the torus. In each, the unstable line of the cat map t
 def cat_lines(a, b):
     for c, us, ss in ((a, SHORT_U, SHORT_S), (b, LONG_U, LONG_S)):
         c.view(-0.02, 1.02, -0.02, 1.02)
-        for p in ss:
+        for p in [p for p in ss if len(p) > 1]:
             c.path(p[::4], color="muted", width=style.CONSTR, dash="dashed")
-        for p in us:
+        for p in [p for p in us if len(p) > 1]:
             c.path([p[0], p[-1]], color="accent", width=style.VECTOR if c is a else style.CONSTR)
         c.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], color="ink", width=style.VECTOR)
         c.point((0, 0), r=1.6)
