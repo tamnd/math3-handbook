@@ -2198,6 +2198,9 @@ symbols:
     meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
     concept: tensor-product
     volume: A2
+    local:
+      - scope: N6
+        meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -4044,6 +4047,18 @@ symbols:
   - latex: 'g \cdot \mu'
     meaning: the measure with density g with respect to mu, which gives a set A the measure of the integral of g over A
     concept: measure-with-density
+    volume: N6
+  # N6 Measure, Chapter 7
+  - latex: 'E_x'
+    meaning: the vertical section at x of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'E^y'
+    meaning: the horizontal section at y of a set E in a product X × Y
+    concept: section-of-set
+    volume: N6
+  - latex: 'd_k(.)'
+    meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'
