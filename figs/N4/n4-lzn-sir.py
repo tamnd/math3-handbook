@@ -67,7 +67,7 @@ def sir(a, b):
     box = (0.0, 1.0, 0.0, 1.0)
     b.view(-0.08, 1.08, -0.08, 1.08)
     b.axes(0, 1, 0, 1, xlabel="S", ylabel="I", xticks=[RHO, 1], xticklabels=[r"\gamma/\beta", "1"], yticks=[1],
-           yticklabels=["1"])
+           yticklabels=["1"], over=0.06)
     b.segment((0, 1), (1, 0), color="muted", width=style.GRID)
     b.segment((RHO, 0), (RHO, 1 - RHO), color="muted", width=style.VECTOR, dash="dashed")
     for o in ORB:

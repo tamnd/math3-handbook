@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.55pt" height="123.83pt" viewBox="0 0 381.55 123.83">
 <!-- figure n4-phpl-opening from figs/N4/n4-phpl-opening.py, function opening; fig:phpl-opening -->
-<metadata id="m3-figure">{"name": "n4-phpl-opening", "source": "figs/N4/n4-phpl-opening.py", "function": "opening", "labels": ["fig:phpl-opening"], "sha256": "3db83c0c40a65a04ed44b7ae96a56bc18b6fbb3ea49a5b416a0ffd0f575f4c6f", "alt": "A wide strip of curves. Three nested closed loops sit around each of the points at 0 and plus or minus two pi on the horizontal axis. Above and below them wavy curves run across the whole strip. Accent curves shaped like eyes join the open circles at the odd multiples of pi and separate the loops from the wavy curves."}</metadata>
+<metadata id="m3-figure">{"name": "n4-phpl-opening", "source": "figs/N4/n4-phpl-opening.py", "function": "opening", "labels": ["fig:phpl-opening"], "sha256": "706faa6d0d80a9dedc667159b1287e3013b04b256146da87d55cb26664cf0322", "alt": "A wide strip of curves. Three nested closed loops sit around each of the points at 0 and plus or minus two pi on the horizontal axis. Above and below them wavy curves run across the whole strip. Accent curves shaped like eyes join the open circles at the odd multiples of pi and separate the loops from the wavy curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,13 +161,13 @@
 <g clip-path="url(#clip-14)">
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 379.29 -59.36 C 379.29 -58.26 378.4 -57.37 377.3 -57.37 C 376.19 -57.37 375.3 -58.26 375.3 -59.36 C 375.3 -60.46 376.19 -61.35 377.3 -61.35 C 378.4 -61.35 379.29 -60.46 379.29 -59.36 Z M 379.29 -59.36 " transform="matrix(0.999, 0, 0, -0.999, 0.012, 2.552)"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 261.62 64.15 L 255.92 64.15 C 255.37 64.15 254.93 64.6 254.93 65.14 L 254.93 69.65 C 254.93 70.2 255.37 70.64 255.92 70.64 L 261.62 70.64 C 262.17 70.64 262.61 70.2 262.61 69.65 L 262.61 65.14 C 262.61 64.6 262.17 64.15 261.62 64.15 Z M 261.62 64.15 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 255.48 67.01 L 249.78 67.01 C 249.23 67.01 248.79 67.46 248.79 68 L 248.79 72.51 C 248.79 73.06 249.23 73.5 249.78 73.5 L 255.48 73.5 C 256.03 73.5 256.48 73.06 256.48 72.51 L 256.48 68 C 256.48 67.46 256.03 67.01 255.48 67.01 Z M 255.48 67.01 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="256.419" y="69.058"/>
+<use xlink:href="#glyph-0-0" x="250.28" y="71.917"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 125.18 64.15 L 114.33 64.15 C 113.78 64.15 113.33 64.6 113.33 65.14 L 113.33 69.65 C 113.33 70.2 113.78 70.64 114.33 70.64 L 125.18 70.64 C 125.73 70.64 126.18 70.2 126.18 69.65 L 126.18 65.14 C 126.18 64.6 125.73 64.15 125.18 64.15 Z M 125.18 64.15 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 133.9 67.01 L 123.05 67.01 C 122.5 67.01 122.05 67.46 122.05 68 L 122.05 72.51 C 122.05 73.06 122.5 73.5 123.05 73.5 L 133.9 73.5 C 134.45 73.5 134.9 73.06 134.9 72.51 L 134.9 68 C 134.9 67.46 134.45 67.01 133.9 67.01 Z M 133.9 67.01 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="114.826" y="69.058"/>
-<use xlink:href="#glyph-0-0" x="119.984" y="69.058"/>
+<use xlink:href="#glyph-0-1" x="123.543" y="71.917"/>
+<use xlink:href="#glyph-0-0" x="128.7" y="71.917"/>
 </g>
 </svg>

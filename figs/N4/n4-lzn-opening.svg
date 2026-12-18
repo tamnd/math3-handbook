@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.19pt" height="127.01pt" viewBox="0 0 387.19 127.01">
-<!-- figure n4-lzn-opening from figs/N4/n4-lzn-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n4-lzn-opening", "source": "figs/N4/n4-lzn-opening.py", "function": "opening", "labels": [], "sha256": "4b2273fff41ffb256ee324f77250c01fb991c720f24986e08ed45c64494a3562", "alt": "Three panels. Left, a wide picture of the plane of x1 and x2: curves spiral into the point (0, 0) or into the edge points near (plus or minus 2 pi, 0). Through the points (minus pi, 0) and (pi, 0), drawn as open circles, run accent curves that come in from the upper left and lower right, and dashed accent curves that leave and spiral into the neighbouring rest points. Middle, a small square with curves that spiral into its centre. Right, a small square with two straight accent lines through the centre and hyperbola-like curves between them."}</metadata>
+<!-- figure n4-lzn-opening from figs/N4/n4-lzn-opening.py, function opening; fig:lzn-opening -->
+<metadata id="m3-figure">{"name": "n4-lzn-opening", "source": "figs/N4/n4-lzn-opening.py", "function": "opening", "labels": ["fig:lzn-opening"], "sha256": "afc938ed86d122b0d98d4ef644e2c757e59369b73059107a15d2ac74d5d29137", "alt": "Three panels. Left, a wide picture of the plane of x1 and x2: curves spiral into the point (0, 0) or into the edge points near (plus or minus 2 pi, 0). Through the points (minus pi, 0) and (pi, 0), drawn as open circles, run accent curves that come in from the upper left and lower right, and dashed accent curves that leave and spiral into the neighbouring rest points. Middle, a small square with curves that spiral into its centre. Right, a small square with two straight accent lines through the centre and hyperbola-like curves between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -358,12 +358,14 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 31.5 -52.05 C 31.5 -50.94 30.61 -50.05 29.51 -50.05 C 28.41 -50.05 27.52 -50.94 27.52 -52.05 C 27.52 -53.14 28.41 -54.04 29.51 -54.04 C 30.61 -54.04 31.5 -53.14 31.5 -52.05 Z M 31.5 -52.05 " transform="matrix(0.992, 0, 0, -0.992, -0.64, 2.537)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 157.27 -52.05 C 157.27 -50.94 156.38 -50.05 155.28 -50.05 C 154.18 -50.05 153.29 -50.94 153.29 -52.05 C 153.29 -53.14 154.18 -54.04 155.28 -54.04 C 156.38 -54.04 157.27 -53.14 157.27 -52.05 Z M 157.27 -52.05 " transform="matrix(0.992, 0, 0, -0.992, -0.64, 2.537)"/>
 <path fill="#1f2328" d="M 93.03 54.18 C 93.03 53.09 92.15 52.2 91.05 52.2 C 89.96 52.2 89.08 53.09 89.08 54.18 C 89.08 55.27 89.96 56.16 91.05 56.16 C 92.15 56.16 93.03 55.27 93.03 54.18 Z M 93.03 54.18 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 34.54 44.6 L 23.75 44.6 C 23.21 44.6 22.77 45.05 22.77 45.59 L 22.77 50.07 C 22.77 50.61 23.21 51.05 23.75 51.05 L 34.54 51.05 C 35.09 51.05 35.53 50.61 35.53 50.07 L 35.53 45.59 C 35.53 45.05 35.09 44.6 34.54 44.6 Z M 34.54 44.6 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="23.741" y="61.418"/>
-<use xlink:href="#glyph-0-1" x="28.866" y="61.418"/>
+<use xlink:href="#glyph-0-0" x="24.248" y="49.478"/>
+<use xlink:href="#glyph-0-1" x="29.372" y="49.478"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 156.81 44.6 L 151.14 44.6 C 150.6 44.6 150.16 45.05 150.16 45.59 L 150.16 50.07 C 150.16 50.61 150.6 51.05 151.14 51.05 L 156.81 51.05 C 157.36 51.05 157.8 50.61 157.8 50.07 L 157.8 45.59 C 157.8 45.05 157.36 44.6 156.81 44.6 Z M 156.81 44.6 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="151.105" y="61.418"/>
+<use xlink:href="#glyph-0-1" x="151.64" y="49.478"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="44.488" y="118.675"/>

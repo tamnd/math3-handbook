@@ -80,7 +80,8 @@ def potential(a, b):
             b.arrow((top[0] - 0.08, top[1]), (top[0] + 0.12, top[1]), color=col, width=style.CTRL)
     for x in (-1, 2):
         b.point((x, 0), color="ink", r=2.0)
-        b.label((x, 0), str(x), pos="below", size="footnotesize", halo=True, gap=3)
+        b.label((x + 0.05, -0.25) if x < 0 else (x, 0), str(x), pos="center" if x < 0 else "below", size="scriptsize",
+                halo=True, gap=3)
         a.point((x, V(x)), color="ink", r=1.7)
         a.label((x, V(x)), str(x), pos="below", size="footnotesize", gap=3)
     b.point((0, 0), hollow=True, r=2.0)

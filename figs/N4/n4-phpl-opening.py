@@ -76,5 +76,5 @@ def opening(c):
         c.point((2 * kk * math.pi, 0), color="ink", r=2.0)
     for kk in (-3, -1, 1, 3):
         c.point((kk * math.pi, 0), hollow=True, r=2.0)
-    c.label((math.pi, 0), r"\pi", pos="below right", size="footnotesize", halo=True, gap=3)
-    c.label((-math.pi, 0), r"-\pi", pos="below left", size="footnotesize", halo=True, gap=3)
+    c.label((math.pi, 0), r"\pi", pos="below", size="footnotesize", halo=True, gap=5)
+    c.label((-math.pi, 0), r"-\pi", pos="below", size="footnotesize", halo=True, gap=5)
