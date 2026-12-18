@@ -1,0 +1,13 @@
+key: takahashi1995
+type: article
+authors: [Masako Takahashi]
+last_names: [Takahashi]
+title: Parallel reductions in λ-calculus
+venue: Information and Computation
+volume: 118
+issue: 1
+pages: 120-127
+year: 1995
+doi: 10.1006/inco.1995.1057
+open: true
+note: Short proofs of the Church-Rosser theorem and of the standardization theorem with parallel reduction and the complete development M* of a term.

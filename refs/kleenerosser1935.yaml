@@ -1,0 +1,13 @@
+key: kleenerosser1935
+type: article
+authors: [Stephen Cole Kleene, J. Barkley Rosser]
+last_names: [Kleene, Rosser]
+title: The inconsistency of certain formal logics
+venue: Annals of Mathematics
+volume: 36
+issue: 3
+pages: 630-636
+year: 1935
+doi: 10.2307/1968646
+open: false
+note: The proof that the systems of logic of Church and of Curry, built on the untyped λ-calculus and on combinators, are inconsistent.

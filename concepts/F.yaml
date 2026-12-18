@@ -3745,3 +3745,79 @@
   home: F5/03-primitive-recursion/06-prec-ackermann
   prerequisites: [primitive-recursive-function, ackermann-function]
   mathlib: ack
+- id: pure-lambda-term
+  term:
+    en: pure λ-term
+    vi: λ-hạng thức thuần
+  forms:
+    en: [pure λ-terms]
+  home: F7/01-untyped-lambda/02-ulc-terms
+  prerequisites: [bound-variable, lambda-abstraction]
+- id: capture-avoiding-substitution
+  term:
+    en: capture-avoiding substitution
+    vi: phép thế tránh bắt biến
+  forms:
+    en: [capture-avoiding substitutions]
+  home: F7/01-untyped-lambda/03-ulc-substitution
+  prerequisites: [pure-lambda-term, term-substitution]
+- id: de-bruijn-index
+  term:
+    en: de Bruijn index
+    vi: chỉ số de Bruijn
+  forms:
+    en: [de Bruijn indices]
+  home: F7/01-untyped-lambda/04-ulc-de-bruijn
+  prerequisites: [pure-lambda-term, natural-number]
+- id: eta-reduction
+  term:
+    en: η-reduction
+    vi: phép rút gọn η
+  forms:
+    en: [η-reductions]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [pure-lambda-term, capture-avoiding-substitution]
+- id: beta-eta-conversion
+  term:
+    en: βη-conversion
+    vi: phép chuyển đổi βη
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [eta-reduction, equivalence-relation]
+- id: weakly-normalizing
+  term:
+    en: weakly normalizing
+    vi: chuẩn hóa yếu
+  forms:
+    en: [weak normalization]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [pure-lambda-term, normal-form]
+- id: strongly-normalizing
+  term:
+    en: strongly normalizing
+    vi: chuẩn hóa mạnh
+  forms:
+    en: [strong normalization]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [weakly-normalizing]
+- id: diamond-property
+  term:
+    en: diamond property
+    vi: tính chất kim cương
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [relation]
+- id: confluent-relation
+  term:
+    en: confluent
+    vi: hợp lưu
+  forms:
+    en: [confluence]
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [relation, diamond-property]
+- id: complete-development
+  term:
+    en: complete development
+    vi: khai triển đầy đủ
+  forms:
+    en: [complete developments]
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [pure-lambda-term, capture-avoiding-substitution]

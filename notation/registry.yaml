@@ -937,6 +937,8 @@ symbols:
     local:
       - meaning: a natural transformation from a functor F to a functor G, as F => G
         scope: F6
+      - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
+        scope: F7/01-untyped-lambda
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1334,6 +1336,8 @@ symbols:
     local:
       - scope: C1/09-eigenvalue-computation
         meaning: the Sturm count nu(x), the number of eigenvalues of a symmetric tridiagonal matrix less than x
+      - scope: F7/01-untyped-lambda
+        meaning: the length of the longest reduction of a strongly normalizing term M
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3072,6 +3076,9 @@ symbols:
     meaning: the set of the variables that have a free occurrence in a formula
     concept: free-occurrence
     volume: F2
+    local:
+      - meaning: the set of the free variables of a λ-term
+        scope: F7/01-untyped-lambda
   # S19 Trigonometry, Chapter 11
   - latex: '\arcsin .'
     meaning: the arcsine of y, the angle in [-pi/2, pi/2] whose sine is y
@@ -4016,6 +4023,43 @@ symbols:
     meaning: is undefined, said of the value of a partial function
     concept: partial-function
     volume: F5
+  # F7 Type Theory, Chapter 1
+  - latex: '.[. := .]'
+    meaning: the term M with N put for the free occurrences of x, renaming bound variables to avoid capture
+    concept: capture-avoiding-substitution
+    volume: F7
+  - latex: '\mathrm{shift}^d_c(.)'
+    meaning: the term with d added to each index of M that is at least c
+    concept: de-bruijn-index
+    volume: F7
+  - latex: '. \to_\beta .'
+    meaning: one step of β-reduction
+    concept: pure-lambda-term
+    volume: F7
+  - latex: '. \twoheadrightarrow_\beta .'
+    meaning: β-reduction in zero or more steps
+    concept: pure-lambda-term
+    volume: F7
+  - latex: '. \to_\eta .'
+    meaning: one step of η-reduction
+    concept: eta-reduction
+    volume: F7
+  - latex: '. \twoheadrightarrow_\eta .'
+    meaning: η-reduction in zero or more steps
+    concept: eta-reduction
+    volume: F7
+  - latex: '. \twoheadrightarrow_{\beta\eta} .'
+    meaning: βη-reduction in zero or more steps
+    concept: beta-eta-conversion
+    volume: F7
+  - latex: 'M^*'
+    meaning: the complete development of M, with every redex of M contracted
+    concept: complete-development
+    volume: F7
+  - latex: '\ulcorner . \urcorner'
+    meaning: the translation of a named λ-term to de Bruijn indices
+    concept: de-bruijn-index
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module

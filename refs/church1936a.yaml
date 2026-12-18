@@ -1,0 +1,13 @@
+key: church1936a
+type: article
+authors: [Alonzo Church]
+last_names: [Church]
+title: An unsolvable problem of elementary number theory
+venue: American Journal of Mathematics
+volume: 58
+issue: 2
+pages: 345-363
+year: 1936
+doi: 10.2307/2371045
+open: false
+note: Church's thesis, and the proof that no λ-definable function decides whether a λ-term has a normal form.
