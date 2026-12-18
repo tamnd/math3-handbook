@@ -1,0 +1,5 @@
+title: Infinite Galois theory
+budget: 30
+concepts: [profinite-integers, inverse-limit, profinite-group, krull-topology, maximal-abelian-extension, absolute-galois-group]
+figures: [a5-igal-opening, a5-igal-match, a5-igal-tree, a5-igal-cosets, a5-igal-lattices, a5-igal-zeta3-tower, a5-igal-quadratic-lattice]
+sources: [krull1928, steinitz1910, kronecker1853, weber1886, dummitfoote2004, neukirch1999, ribeszalesskii2010, mathlib2026]

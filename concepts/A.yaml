@@ -4386,3 +4386,48 @@
     vi: định lý Lüroth
   home: A5/11-algebraic-closure/06-aclo-luroth
   prerequisites: [purely-transcendental-extension, extension-degree]
+- id: profinite-integers
+  term:
+    en: profinite integers
+    vi: số nguyên profinite
+  home: A5/12-infinite-galois/01-igal-closure-fp
+  prerequisites: [chinese-remainder-theorem, finite-field, frobenius-automorphism]
+- id: inverse-limit
+  term:
+    en: inverse limit
+    vi: giới hạn ngược
+  forms:
+    en: [inverse limits, projective limit]
+  home: A5/12-infinite-galois/02-igal-limits
+  prerequisites: [group-homomorphism, profinite-integers]
+- id: profinite-group
+  term:
+    en: profinite group
+    vi: nhóm profinite
+  forms:
+    en: [profinite groups]
+  home: A5/12-infinite-galois/02-igal-limits
+  prerequisites: [inverse-limit, subgroup]
+  mathlib: ProfiniteGrp
+- id: krull-topology
+  term:
+    en: Krull topology
+    vi: tôpô Krull
+  home: A5/12-infinite-galois/03-igal-krull
+  prerequisites: [galois-group, galois-extension, profinite-group]
+  mathlib: krullTopology
+- id: maximal-abelian-extension
+  term:
+    en: maximal abelian extension
+    vi: mở rộng abel cực đại
+  home: A5/12-infinite-galois/05-igal-cyclotomic
+  prerequisites: [cyclotomic-field, kronecker-weber-theorem, abelian-group]
+- id: absolute-galois-group
+  term:
+    en: absolute Galois group
+    vi: nhóm Galois tuyệt đối
+  forms:
+    en: [absolute Galois groups]
+  home: A5/12-infinite-galois/07-igal-absolute
+  prerequisites: [krull-topology, separable-extension, profinite-group]
+  mathlib: Field.absoluteGaloisGroup
