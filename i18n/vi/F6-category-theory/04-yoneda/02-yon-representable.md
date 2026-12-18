@@ -1,7 +1,7 @@
 ---
 title: Tiền bó và hàm tử biểu diễn được
 source: content/F6-category-theory/04-yoneda/02-yon-representable.md
-source_hash: "547b1b2f"
+source_hash: "1568fcad"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Tiền bó $\mathcal{T}$ các tập mở trên $\mathsf{Top}$ được biểu di
 :::
 
 ::: proof
-Cho $\chi \colon X \to S$ là một ánh xạ bất kỳ. Nghịch ảnh của các tập mở $\varnothing$ và $S$ là $\varnothing$ và $X$, đều là tập mở. Vậy $\chi$ liên tục đúng khi $\chi^{-1}(\{1\})$ mở. Do đó $\chi \mapsto \chi^{-1}(1)$ là một song ánh từ các ánh xạ liên tục $X \to S$ đến các tập mở của $X$, với ánh xạ ngược gửi $U$ đến hàm chỉ thị của nó. Tính tự nhiên chính là phép tính trong chứng minh của @prop:yon-power-set.
+Cho $\chi \colon X \to S$ là một ánh xạ bất kỳ. Nghịch ảnh của các tập mở $\varnothing$ và $S$ là $\varnothing$ và $X$, đều là tập mở. Vậy $\chi$ liên tục đúng khi $\chi^{-1}(1)$ mở. Do đó $\chi \mapsto \chi^{-1}(1)$ là một song ánh từ các ánh xạ liên tục $X \to S$ đến các tập mở của $X$, với ánh xạ ngược gửi $U$ đến hàm chỉ thị của nó. Tính tự nhiên chính là phép tính trong chứng minh của @prop:yon-power-set.
 :::
 
 @fig:yon-sierpinski cho thấy một không gian có ba điểm và một tập mở của nó dưới dạng một ánh xạ đến $S$.
@@ -62,7 +62,7 @@ Cho $\chi \colon X \to S$ là một ánh xạ bất kỳ. Nghịch ảnh của c
 Bên trái: không gian $X = \{a, b, c\}$ với các tập mở $\varnothing$, $\{a\}$, $\{a, b\}$ và $X$, vẽ thành các hộp lồng nhau. Bên phải: không gian Sierpiński $S$, với điểm mở duy nhất $1$ của nó. Tập mở $U = \{a, b\}$ là ánh xạ $\chi_U$ với $\chi_U(a) = \chi_U(b) = 1$ và $\chi_U(c) = 0$, tô bằng màu nhấn. Chương trình liệt kê $29$ tôpô trên một tập có ba phần tử, và với mỗi tôpô kiểm tra rằng các ánh xạ liên tục đến $S$ và các tập mở khớp nhau qua $\chi \mapsto \chi^{-1}(1)$.
 :::
 
-Hàm tử biểu diễn được phổ biến như nhau ở cả hai phía. Trong ví dụ tiếp theo, các mục 1 đến 3 là hiệp biến, còn mục 4 là một tiền bó.
+Hàm tử biểu diễn được phổ biến trong các hàm tử hiệp biến cũng như trong các tiền bó. Trong ví dụ tiếp theo, các mục 1 đến 3 là các hàm tử hiệp biến, còn mục 4 là một tiền bó.
 
 ::: example ex:yon-representable (Hàm tử biểu diễn được)
 1. *Nhóm.* Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ được biểu diễn bởi $\mathbb{Z}$. Ánh xạ $\operatorname{Hom}(\mathbb{Z}, G) \to U(G)$, $\varphi \mapsto \varphi(1)$, là một song ánh, vì một đồng cấu $\varphi$ được xác định bởi $\varphi(1)$, và mỗi $g \in G$ cho $n \mapsto g^n$. Nó tự nhiên, vì $\psi(\varphi(1)) = (\psi \circ \varphi)(1)$ với mỗi đồng cấu $\psi \colon G \to G'$.

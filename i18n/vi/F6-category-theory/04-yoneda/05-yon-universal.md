@@ -1,7 +1,7 @@
 ---
 title: Tính chất phổ dụng
 source: content/F6-category-theory/04-yoneda/05-yon-universal.md
-source_hash: "6a430274"
+source_hash: "03e50b4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các tập trước đã định nghĩa nhiều vật qua việc các ánh xạ 
 Theo bổ đề Yoneda, một phép biến đổi tự nhiên $\operatorname{Hom}(-, A) \Rightarrow F$ chính là một phần tử $a \in F(A)$. Phép biến đổi $\alpha^a$ biến $f \colon Y \to A$ thành $F(f)(a)$. Nó là một đẳng cấu khi và chỉ khi mỗi ánh xạ của nó là một song ánh, và đây là một tính chất của cặp $(A, a)$.
 
 ::: definition def:yon-universal-element (Phần tử phổ dụng)
-Cho $\mathcal{C}$ nhỏ địa phương, và cho $F$ là một tiền bó trên $\mathcal{C}$. Một **phần tử phổ dụng** của $F$ là một cặp $(A, a)$ gồm một vật $A$ và một phần tử $a \in F(A)$ sao cho với mỗi vật $Y$ và mỗi $y \in F(Y)$ có đúng một cấu xạ $f \colon Y \to A$ với $F(f)(a) = y$. Với một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$, một phần tử phổ dụng là một cặp $(A, a)$ với $a \in G(A)$ sao cho với mỗi $Y$ và $y \in G(Y)$ có đúng một $f \colon A \to Y$ với $G(f)(a) = y$.
+Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $F$ là một tiền bó trên $\mathcal{C}$. Một **phần tử phổ dụng** của $F$ là một cặp $(A, a)$ gồm một vật $A$ và một phần tử $a \in F(A)$ sao cho với mỗi vật $Y$ và mỗi $y \in F(Y)$ có đúng một cấu xạ $f \colon Y \to A$ với $F(f)(a) = y$. Với một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$, một phần tử phổ dụng là một cặp $(A, a)$ với $a \in G(A)$ sao cho với mỗi $Y$ và $y \in G(Y)$ có đúng một $f \colon A \to Y$ với $G(f)(a) = y$.
 :::
 
 ::: proposition prop:yon-universal (Phần tử phổ dụng là phép biểu diễn)

@@ -1,12 +1,12 @@
 ---
 title: Bổ đề Yoneda
 source: content/F6-category-theory/04-yoneda/index.md
-source_hash: "395417c3"
+source_hash: "4cdbb39b"
 translator: agent
 reviewed_by: ""
 ---
 
-Một vật của một phạm trù không có bên trong. Một tập có các phần tử và một nhóm có một bảng nhân, nhưng một vật $X$ của một phạm trù trừu tượng chỉ là một điểm mà các mũi tên đi vào và đi ra. Chương này chỉ ra rằng các mũi tên là đủ. Một vật được xác định, sai khác một đẳng cấu, bởi các cấu xạ đi vào nó từ tất cả các vật khác. @fig:yon-cayley vẽ ý tưởng này cho một nhóm, và khi đó nó là định lý Cayley.
+Một vật của một phạm trù không có bên trong. Một tập có các phần tử và một nhóm có một bảng nhân, nhưng một vật $X$ của một phạm trù trừu tượng chỉ là một điểm mà các mũi tên đi vào và đi ra. Chương này chỉ ra rằng các mũi tên là đủ. Một vật được xác định, sai khác một đẳng cấu, bởi các cấu xạ đi vào nó từ mọi vật, kể cả chính nó. @fig:yon-cayley vẽ ý tưởng này cho một nhóm, và khi đó nó là định lý Cayley.
 
 ::: figure fig:yon-cayley {fig=f6-yon-cayley width=0.85}
 Nhóm $S_3$, với $s = (1\,2)$ và $t = (1\,2\,3)$, tác động lên sáu phần tử của chính nó bằng phép nhân trái. Bên trái: hoán vị $h \mapsto s h$. Bên phải: hoán vị $h \mapsto t h$. Mỗi phần tử là một hoán vị của sáu phần tử, như trong định lý Cayley. Chương trình tính cả sáu hoán vị, và kiểm tra rằng $g \mapsto (h \mapsto g h)$ là một đồng cấu đơn ánh $S_3 \to S_6$ và rằng mỗi phép nhân trái giao hoán với mỗi phép nhân phải.

@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng Yoneda
 source: content/F6-category-theory/04-yoneda/04-yon-embedding.md
-source_hash: "f25dae17"
+source_hash: "28bc97a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,9 @@ Cho $\mathcal{C}$ nhỏ. Hàm tử $\mathsf{y}$ đầy đủ và trung thành: v
 Theo @cor:yon-hom, mỗi phép biến đổi tự nhiên $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ là $\operatorname{Hom}(-, h)$ với đúng một $h \colon X \to X'$. Điều này nói rằng ánh xạ trên là toàn ánh và đơn ánh.
 :::
 
-Vậy $\mathcal{C}$ tương đương với phạm trù con đầy của $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ gồm các tiền bó đẳng cấu với một $\operatorname{Hom}(-, X)$ nào đó, theo @chk:eqv-criterion. Đó là các tiền bó biểu diễn được. Sai khác một tương đương, một phạm trù nhỏ là một phạm trù con đầy của một phạm trù các hàm tử vào $\mathsf{Set}$, cũng như một nhóm là một nhóm các hoán vị.
+Vậy $\mathcal{C}$ tương đương với phạm trù con đầy của $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ gồm các tiền bó đẳng cấu với một $\operatorname{Hom}(-, X)$ nào đó, tức là các tiền bó biểu diễn được. Điều này suy ra từ @thm:eqv-criterion, vì $\mathsf{y}$ đầy đủ và trung thành và mỗi tiền bó như vậy đẳng cấu với một vật trong ảnh của nó. Sai khác một tương đương, một phạm trù nhỏ là một phạm trù con đầy của một phạm trù các hàm tử vào $\mathsf{Set}$, cũng như một nhóm là một nhóm các hoán vị.
 
-@fig:yon-embedding vẽ $\mathsf{y}$ cho phạm trù $\mathsf{2}$, với một cấu xạ $a \colon 0 \to 1$. Một tiền bó trên $\mathsf{2}$ là một ánh xạ $F(a) \colon F(1) \to F(0)$. Tiền bó $\mathsf{y}(0)$ là ánh xạ từ $\operatorname{Hom}(1, 0) = \varnothing$ vào $\operatorname{Hom}(0, 0) = \{1_0\}$, và $\mathsf{y}(1)$ là ánh xạ từ $\{1_1\}$ vào $\{a\}$. Có một phép biến đổi tự nhiên từ $\mathsf{y}(0)$ đến $\mathsf{y}(1)$, và không có phép nào theo chiều ngược lại, vì không có ánh xạ nào từ $\{1_1\}$ vào $\varnothing$. Các số đếm này ứng với các tập hom của $\mathsf{2}$, như @thm:yon-embedding khẳng định.
+@fig:yon-embedding vẽ $\mathsf{y}$ cho phạm trù $\mathsf{2}$, với một cấu xạ $a \colon 0 \to 1$. Một tiền bó trên $\mathsf{2}$ là một ánh xạ $F(a) \colon F(1) \to F(0)$. Tiền bó $\mathsf{y}(0)$ là ánh xạ từ $\operatorname{Hom}(1, 0) = \varnothing$ vào $\operatorname{Hom}(0, 0) = \{1_0\}$, và $\mathsf{y}(1)$ là ánh xạ từ $\{1_1\}$ vào $\{a\}$. Có một phép biến đổi tự nhiên từ $\mathsf{y}(0)$ đến $\mathsf{y}(1)$, và không có phép nào theo chiều ngược lại, vì không có ánh xạ nào từ $\{1_1\}$ vào $\varnothing$. Các số đếm này là cỡ của các tập hom của $\mathsf{2}$, như @thm:yon-embedding khẳng định.
 
 ::: figure fig:yon-embedding {fig=f6-yon-embedding width=0.85}
 Phép nhúng Yoneda của phạm trù $\mathsf{2}$. Bên trái: phạm trù $\mathsf{2}$, với $a \colon 0 \to 1$. Bên phải: ảnh của nó. Mỗi tiền bó được vẽ thành hai tập, $F(1)$ ở trên và $F(0)$ ở dưới, với ánh xạ $F(a)$ đi xuống. Mũi tên màu nhấn là $\mathsf{y}(a)$, với thành phần $1_0 \mapsto a$ tại vật $0$. Chương trình liệt kê các phép biến đổi tự nhiên giữa $\mathsf{y}(0)$ và $\mathsf{y}(1)$, theo cả hai chiều và từ mỗi tiền bó vào chính nó, và tìm được $1$, $0$, $1$ và $1$, là kích thước của các tập hom của $\mathsf{2}$.
@@ -37,7 +37,7 @@ Phép nhúng Yoneda của phạm trù $\mathsf{2}$. Bên trái: phạm trù $\ma
 Một hàm tử đầy đủ và trung thành phản ánh đẳng cấu (@lem:eqv-reflect). Với phép nhúng Yoneda, chứng minh có hiệu lực mà không cần điều kiện nào về kích thước.
 
 ::: corollary cor:yon-iso (Các vật có hàm tử Hom đẳng cấu)
-Cho $\mathcal{C}$ nhỏ địa phương, và cho $X$ và $X'$ là các vật. Khi đó $X \cong X'$ khi và chỉ khi $\operatorname{Hom}(-, X) \cong \operatorname{Hom}(-, X')$. Chính xác hơn, mỗi đẳng cấu tự nhiên $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ là $\operatorname{Hom}(-, h)$ với đúng một đẳng cấu $h \colon X \to X'$.
+Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $X$ và $X'$ là các vật. Khi đó $X \cong X'$ khi và chỉ khi $\operatorname{Hom}(-, X) \cong \operatorname{Hom}(-, X')$. Chính xác hơn, mỗi đẳng cấu tự nhiên $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ là $\operatorname{Hom}(-, h)$ với đúng một đẳng cấu $h \colon X \to X'$.
 :::
 
 ::: proof
@@ -46,11 +46,11 @@ Nếu $h$ là một đẳng cấu thì $\operatorname{Hom}(-, h^{-1})$ là một
 
 Vậy một vật được xác định sai khác một đẳng cấu bởi các cấu xạ đi vào nó, cùng với các hợp thành của chúng. Các cấu xạ đi ra từ nó cũng làm được như vậy, khi ta áp dụng @cor:yon-covariant theo cùng cách. Đây là dạng chính xác của câu nói ở đầu chương.
 
-## Nhóm và tập sắp thứ tự bộ phận
+## Nhóm, tập sắp thứ tự bộ phận và đồ thị
 
 Với hai phạm trù của @sec:yon-cayley, định lý cho lại hai phép nhúng.
 
-::: example ex:yon-embedding (Phép nhúng cho nhóm và tập sắp thứ tự bộ phận)
+::: example ex:yon-embedding (Phép nhúng cho nhóm, tập sắp thứ tự bộ phận và đồ thị)
 1. *Nhóm.* Cho $\mathcal{C} = \mathsf{B}G$. Khi đó $\mathsf{y}(\ast)$ là $G$ với $G$ tác động bên phải bằng phép nhân, và các phép biến đổi tự nhiên $\mathsf{y}(\ast) \Rightarrow \mathsf{y}(\ast)$ là các ánh xạ $\sigma \colon G \to G$ với $\sigma(h g) = \sigma(h) g$. Theo @thm:yon-embedding, chúng là các ánh xạ $\mathsf{y}(g) = \lambda_g$, mỗi $g$ một ánh xạ, và $\mathsf{y}$ giữ các hợp thành, nên $g \mapsto \lambda_g$ là một đẳng cấu lên tập các ánh xạ đó. Đây là @thm:yon-cayley. Mỗi $\lambda_g$ là một song ánh của $G$, nên $G$ đẳng cấu với một nhóm con của $S_G$, và đây là định lý Cayley.
 2. *Tập sắp thứ tự bộ phận.* Cho $\mathcal{C}$ là phạm trù của một tập sắp thứ tự bộ phận $P$. Khi đó $\mathsf{y}(x)(y)$ có một phần tử khi $y \le x$ và không có phần tử nào trong trường hợp còn lại. Vậy $\mathsf{y}(x)$ là tập dưới $\mathord{\downarrow} x$, viết thành một tiền bó như trong @ex:yon-lemma. Giữa hai tiền bó như vậy có nhiều nhất một phép biến đổi tự nhiên, và có một phép biến đổi đúng khi tập dưới thứ nhất nằm trong tập dưới thứ hai. Vậy @thm:yon-embedding nói rằng $x \le x'$ khi và chỉ khi $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$. Đây là @prop:yon-down-sets.
 3. *Đồ thị.* Trên cặp song song, $\mathsf{y}(0)$ là một đỉnh và $\mathsf{y}(1)$ là một cạnh có hai đầu mút khác nhau. Có hai cấu xạ đồ thị từ $\mathsf{y}(0)$ đến $\mathsf{y}(1)$, biến đỉnh thành nguồn hoặc thành đích của cạnh. Chúng là $\mathsf{y}(u)$ và $\mathsf{y}(v)$.

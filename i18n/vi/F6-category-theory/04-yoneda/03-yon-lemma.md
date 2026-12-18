@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Yoneda
 source: content/F6-category-theory/04-yoneda/03-yon-lemma.md
-source_hash: "c3ff3254"
+source_hash: "7af5e5f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một phép biến đổi tự nhiên đi ra từ một hàm tử Hom trông nh�
 Cho $F$ là một tiền bó trên $\mathcal{C}$, và cho $X$ là một vật. Một phép biến đổi tự nhiên $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow F$ có một thành phần $\alpha_X \colon \operatorname{Hom}(X, X) \to F(X)$, và $\operatorname{Hom}(X, X)$ có một phần tử đặc biệt, $1_X$.
 
 ::: theorem thm:yon-lemma (Bổ đề Yoneda)
-Cho $\mathcal{C}$ nhỏ địa phương, cho $F$ là một tiền bó trên $\mathcal{C}$, và cho $X$ là một vật của $\mathcal{C}$.
+Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, cho $F$ là một tiền bó trên $\mathcal{C}$, và cho $X$ là một vật của $\mathcal{C}$.
 
 1. Ánh xạ
 $$ \theta \colon \operatorname{Nat}(\operatorname{Hom}(-, X), F) \to F(X) , \qquad \alpha \mapsto \alpha_X(1_X) , $$
@@ -63,7 +63,7 @@ Bổ đề có một dạng khác trong mỗi phạm trù.
 Trường hợp $F = \operatorname{Hom}(-, Y)$ đủ quan trọng để phát biểu riêng. Nó là nền tảng của mục sau.
 
 ::: corollary cor:yon-hom (Phép biến đổi giữa các hàm tử Hom)
-Cho $\mathcal{C}$ nhỏ địa phương. Mỗi phép biến đổi tự nhiên $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, Y)$ là $\operatorname{Hom}(-, h)$, phép hợp thành với $h$, với đúng một cấu xạ $h \colon X \to Y$, cụ thể là $h = \alpha_X(1_X)$.
+Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương. Mỗi phép biến đổi tự nhiên $\alpha \colon \operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, Y)$ là $\operatorname{Hom}(-, h)$, phép hợp thành với $h$, với đúng một cấu xạ $h \colon X \to Y$, cụ thể là $h = \alpha_X(1_X)$.
 :::
 
 ::: proof
@@ -75,7 +75,7 @@ Theo @thm:yon-lemma, $\alpha = \alpha^h$ với đúng một $h \in \operatorname
 Mỗi phát biểu về $\mathcal{C}$ có một phát biểu đối ngẫu về $\mathcal{C}^{\mathrm{op}}$ (@thm:cat-duality). Một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$ là một tiền bó trên $\mathcal{C}^{\mathrm{op}}$, và $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Vậy bổ đề có một dạng thứ hai.
 
 ::: corollary cor:yon-covariant (Bổ đề Yoneda hiệp biến)
-Cho $\mathcal{C}$ nhỏ địa phương, cho $G \colon \mathcal{C} \to \mathsf{Set}$ là một hàm tử, và cho $A$ là một vật. Ánh xạ $\alpha \mapsto \alpha_A(1_A)$ là một song ánh từ $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ lên $G(A)$. Nghịch đảo của nó biến $a \in G(A)$ thành phép biến đổi với các thành phần $f \mapsto G(f)(a)$, với $f \colon A \to Y$.
+Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, cho $G \colon \mathcal{C} \to \mathsf{Set}$ là một hàm tử, và cho $A$ là một vật. Ánh xạ $\alpha \mapsto \alpha_A(1_A)$ là một song ánh từ $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ lên $G(A)$. Nghịch đảo của nó biến $a \in G(A)$ thành phép biến đổi với các thành phần $f \mapsto G(f)(a)$, với $f \colon A \to Y$.
 :::
 
 ::: proof
