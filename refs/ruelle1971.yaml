@@ -1,0 +1,12 @@
+key: ruelle1971
+type: article
+authors: [David Ruelle, Floris Takens]
+title: On the nature of turbulence
+journal: Communications in Mathematical Physics
+volume: 20
+number: 3
+year: 1971
+pages: 167-192
+doi: 10.1007/BF01646553
+open: false
+note: Proposes that turbulence in a fluid starts with a strange attractor of a flow in a space of few dimensions after a few Hopf bifurcations, in place of the quasi-periodic motion with many frequencies of Landau, and introduces the term strange attractor.

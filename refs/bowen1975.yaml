@@ -1,0 +1,12 @@
+key: bowen1975
+type: article
+authors: [Rufus Bowen]
+title: "ω-limit sets for Axiom A diffeomorphisms"
+journal: Journal of Differential Equations
+volume: 18
+number: 2
+year: 1975
+pages: 333-339
+doi: 10.1016/0022-0396(75)90065-0
+open: false
+note: Proves that near a hyperbolic set every pseudo-orbit with small enough jumps is shadowed by a true orbit, and uses this to describe the sets that can be ω-limit sets of an Axiom A diffeomorphism.

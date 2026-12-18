@@ -1,0 +1,12 @@
+key: misiurewicz1980
+type: article
+authors: [Michał Misiurewicz, Wiesław Szlenk]
+title: Entropy of piecewise monotone mappings
+journal: Studia Mathematica
+volume: 67
+number: 1
+year: 1980
+pages: 45-63
+doi: 10.4064/sm-67-1-45-63
+open: true
+note: Proves that the topological entropy of a continuous piecewise monotone map of an interval is the exponential growth rate of the number of monotone pieces of its iterates, and relates it to the growth of the variation of the iterates.

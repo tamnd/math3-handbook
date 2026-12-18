@@ -1,0 +1,12 @@
+key: tucker2002
+type: article
+authors: [Warwick Tucker]
+title: "A rigorous ODE solver and Smale's 14th problem"
+journal: Foundations of Computational Mathematics
+volume: 2
+number: 1
+year: 2002
+pages: 53-117
+doi: 10.1007/s002080010018
+open: false
+note: Proves with a computer, by interval arithmetic and the theory of normal forms near the origin, that the Lorenz equations with the classical parameters have a strange attractor of the geometric Lorenz model, which answers the fourteenth of Smale's problems for the next century.
