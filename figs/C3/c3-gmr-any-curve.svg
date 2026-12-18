@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.65pt" height="136.41pt" viewBox="0 0 300.65 136.41">
-<!-- figure c3-gmr-any-curve from figs/C3/c3-gmr-any-curve.py, function any_curve_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-gmr-any-curve", "source": "figs/C3/c3-gmr-any-curve.py", "function": "any_curve_fig", "labels": [], "sha256": "ecdcd08b6e7250c0c3444be6ca4a9d3f11de0144c046ce9383a45ca40f3c4083", "alt": "A plot on a log scale of the residual against the step k from 0 to 10 for two matrices with the eigenvalues 1 to 10. Open circles mark the prescribed values and lines join the computed GMRES residuals, which pass through every circle. The first curve stays at 1 for five steps, at 0.5 for four, and drops to 10^{-3} at step 9; the second falls in a straight line like 0.3^k. Both end at step 10."}</metadata>
+<!-- figure c3-gmr-any-curve from figs/C3/c3-gmr-any-curve.py, function any_curve_fig; fig:gmr-any-curve -->
+<metadata id="m3-figure">{"name": "c3-gmr-any-curve", "source": "figs/C3/c3-gmr-any-curve.py", "function": "any_curve_fig", "labels": ["fig:gmr-any-curve"], "sha256": "ecdcd08b6e7250c0c3444be6ca4a9d3f11de0144c046ce9383a45ca40f3c4083", "alt": "A plot on a log scale of the residual against the step k from 0 to 10 for two matrices with the eigenvalues 1 to 10. Open circles mark the prescribed values and lines join the computed GMRES residuals, which pass through every circle. The first curve stays at 1 for five steps, at 0.5 for four, and drops to 10^{-3} at step 9; the second falls in a straight line like 0.3^k. Both end at step 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

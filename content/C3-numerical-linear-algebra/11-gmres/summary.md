@@ -15,8 +15,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $r_k$ | the residual $b - A x_k$ of step $k$ | @sec:gmr-algorithm |
-| $\beta$ | the norm $\lVert r_0 \rVert$ | @sec:gmr-algorithm |
-| $c_k$, $s_k$ | the cosine and sine of the Givens rotation $G_k$ | @sec:gmr-algorithm |
+| $c_k$ | the cosine of the Givens rotation $G_k$ | @sec:gmr-algorithm |
+| $s_k$ | the sine of the Givens rotation $G_k$ | @sec:gmr-algorithm |
 | $\gamma_k$ | the last entry of the rotated $\beta e_1$, with $\lVert r_k \rVert = \lvert \gamma_{k + 1} \rvert$ | @sec:gmr-algorithm |
 | $R_k$ | the upper triangular matrix of the rotated $\tilde{H}_k$ | @sec:gmr-algorithm |
 | $\mathcal{P}_k^0$ | the polynomials of degree at most $k$ with $p(0) = 1$ | @sec:gmr-polynomial |

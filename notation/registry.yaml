@@ -224,6 +224,9 @@ symbols:
     meaning: the vector space of the polynomials of degree at most n with real coefficients
     concept: vector-space
     volume: A1
+    local:
+      - scope: C3/11-gmres
+        meaning: the set P_k^0 of the real polynomials p of degree at most k with p(0) = 1
   - latex: '\mathcal{P}'
     meaning: the vector space of all polynomials with real coefficients
     concept: vector-space
@@ -1413,6 +1416,8 @@ symbols:
     local:
       - scope: C3/10-arnoldi-lanczos
         meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
+      - scope: C3/11-gmres
+        meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1697,6 +1702,8 @@ symbols:
     local:
       - scope: C3/10-arnoldi-lanczos
         meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
+      - scope: C3/11-gmres
+        meaning: the k by k tridiagonal matrix T_k of the Lanczos process or of the Lanczos biorthogonalization
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -1708,6 +1715,8 @@ symbols:
         scope: G2/10-hyperboloid
       - scope: G2/03-space-isometries
         meaning: the rotation of space by the angle theta about the unit vector u, as R_{\mathbf{u}, \theta}
+      - scope: C3/11-gmres
+        meaning: the k by k upper triangular matrix R_k of the rotated tilde H_k in GMRES
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2323,6 +2332,8 @@ symbols:
         scope: A2/06-jordan-form
       - scope: C3/10-arnoldi-lanczos
         meaning: the Chebyshev polynomial C_k = T_k of degree k, renamed because T_k is the Lanczos matrix
+      - scope: C3/11-gmres
+        meaning: the Chebyshev polynomial C_l = T_l of degree l, renamed because T_k is the Lanczos matrix
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -3007,6 +3018,9 @@ symbols:
     meaning: the Lambert W function, the solution of W e^W = x with W(0) = 0, as W(x)
     concept: lambert-w-function
     volume: D2
+    local:
+      - scope: C3/11-gmres
+        meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -3380,6 +3394,9 @@ symbols:
     meaning: the constant gamma_n = nu/(1 - nu) that bounds the product of n rounding factors
     concept: standard-model-floating-point
     volume: C1
+    local:
+      - scope: C3/11-gmres
+        meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -3411,6 +3428,9 @@ symbols:
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
     concept: pivot-growth-factor
     volume: C3
+    local:
+      - scope: C3/11-gmres
+        meaning: the matrix W_k of the left vectors w_1, ..., w_k of the Lanczos biorthogonalization
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -3472,6 +3492,8 @@ symbols:
     local:
       - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
         scope: P2/06-hypothesis-tests
+      - scope: C3/11-gmres
+        meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -4409,6 +4431,23 @@ symbols:
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 11
+  - latex: 'c_{.}'
+    meaning: the cosine c_k of the Givens rotation G_k in GMRES
+    concept: gmres-method
+    volume: C3
+  - latex: 's_{.}'
+    meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
+    concept: gmres-method
+    volume: C3
+  - latex: '\tilde{T}_{.}'
+    meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
+    concept: lanczos-biorthogonalization
+    volume: C3
+  - latex: '\tilde{r}_{.}'
+    meaning: the shadow residual tilde r_k of BiCG, which spans the second Krylov space with A^T
+    concept: biconjugate-gradient
     volume: C3
   # G4 Manifolds, Chapter 4
   - latex: '\deg_2 f'

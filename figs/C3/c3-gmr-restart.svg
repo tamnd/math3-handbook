@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.29pt" height="143.57pt" viewBox="0 0 302.29 143.57">
-<!-- figure c3-gmr-restart from figs/C3/c3-gmr-restart.py, function restart; no label -->
-<metadata id="m3-figure">{"name": "c3-gmr-restart", "source": "figs/C3/c3-gmr-restart.py", "function": "restart", "labels": [], "sha256": "147059759a82f7490d81b391441406c64f8dae3e04b3d2678c1a48937397c9f2", "alt": "A plot on a log scale of the residual against the number of products with A, from 0 to 260, for four methods on a convection-diffusion matrix of order 900. Full GMRES reaches 10^{-6} after 77 products, GMRES(20) after 127, GMRES(10) after 189 and GMRES(5) after 244; the restarted curves bend at each restart, and the smaller m, the slower the descent."}</metadata>
+<!-- figure c3-gmr-restart from figs/C3/c3-gmr-restart.py, function restart; fig:gmr-restart -->
+<metadata id="m3-figure">{"name": "c3-gmr-restart", "source": "figs/C3/c3-gmr-restart.py", "function": "restart", "labels": ["fig:gmr-restart"], "sha256": "147059759a82f7490d81b391441406c64f8dae3e04b3d2678c1a48937397c9f2", "alt": "A plot on a log scale of the residual against the number of products with A, from 0 to 260, for four methods on a convection-diffusion matrix of order 900. Full GMRES reaches 10^{-6} after 77 products, GMRES(20) after 127, GMRES(10) after 189 and GMRES(5) after 244; the restarted curves bend at each restart, and the smaller m, the slower the descent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

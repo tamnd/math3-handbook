@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.76pt" height="154.95pt" viewBox="0 0 298.76 154.95">
-<!-- figure c3-gmr-bicg from figs/C3/c3-gmr-bicg.py, function bicg_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-gmr-bicg", "source": "figs/C3/c3-gmr-bicg.py", "function": "bicg_fig", "labels": [], "sha256": "26ad47bffa1564b65ce0b9068641ecacd292a5804ad5e9916a7519513d38ed44", "alt": "A plot on a log scale of the residual against the number of products with A or A^T, from 0 to 120. GMRES falls smoothly and reaches 10^{-6} after 46 products. BiCGSTAB falls with small jumps and reaches it after 76. BiCG jumps up and down by large factors, rising above 10^2 near the start, and reaches 10^{-6} after 106. QMR follows the same trend as BiCG but smoothly, and reaches it after 104."}</metadata>
+<!-- figure c3-gmr-bicg from figs/C3/c3-gmr-bicg.py, function bicg_fig; fig:gmr-bicg -->
+<metadata id="m3-figure">{"name": "c3-gmr-bicg", "source": "figs/C3/c3-gmr-bicg.py", "function": "bicg_fig", "labels": ["fig:gmr-bicg"], "sha256": "5fedfc8e6feee628afa75317a413129847fc6a5297e806bd7f91d4d374c8210e", "alt": "A plot on a log scale of the residual against the number of products with A or A^T, from 0 to 120. GMRES falls smoothly and reaches 10^{-6} after 46 products. BiCGSTAB falls with small jumps and reaches it after 76. BiCG jumps up and down by large factors, rising above 10^2 near the start, and reaches 10^{-6} after 106. QMR follows the same trend as BiCG but smoothly, and reaches it after 104."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,16 +238,16 @@
 <use xlink:href="#glyph-2-6" x="139.062" y="33.067"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-2-0" x="165.563" y="74.324"/>
-<use xlink:href="#glyph-2-1" x="170.246" y="74.324"/>
-<use xlink:href="#glyph-2-2" x="172.404" y="74.324"/>
-<use xlink:href="#glyph-2-3" x="177.549" y="74.324"/>
-<use xlink:href="#glyph-2-7" x="183.004" y="74.324"/>
-<use xlink:href="#glyph-2-8" x="186.866" y="74.324"/>
+<use xlink:href="#glyph-2-0" x="203.036" y="127.148"/>
+<use xlink:href="#glyph-2-1" x="207.719" y="127.148"/>
+<use xlink:href="#glyph-2-2" x="209.877" y="127.148"/>
+<use xlink:href="#glyph-2-3" x="215.021" y="127.148"/>
+<use xlink:href="#glyph-2-7" x="220.477" y="127.148"/>
+<use xlink:href="#glyph-2-8" x="224.339" y="127.148"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-2-9" x="191.238" y="74.324"/>
-<use xlink:href="#glyph-2-0" x="196.773" y="74.324"/>
+<use xlink:href="#glyph-2-9" x="228.711" y="127.148"/>
+<use xlink:href="#glyph-2-0" x="234.246" y="127.148"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-2-3" x="84.216" y="103.328"/>

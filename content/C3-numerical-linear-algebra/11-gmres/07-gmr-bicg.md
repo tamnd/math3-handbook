@@ -35,7 +35,7 @@ QMR, the **quasi-minimal residual method** of Freund and Nachtigal, treats @eq:g
 $$ \lVert r_k \rVert \le \sqrt{k + 1} \, \min_y \lVert \beta e_1 - \tilde{T}_k y \rVert . $$
 The quasi-residual does not increase, and the true residual is smooth in practice.
 
-BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k(A) r_0$ for a polynomial $\varphi_k \in \mathcal{P}_k^0$, and its coefficients use only inner products $\tilde{r}_0^{\mathsf T} \varphi_j(A)^2 r_0$. Sonneveld's CGS computes $\varphi_k(A)^2 r_0$ directly, with two products with $A$ per step [@sonneveld1989]. It often converges twice as fast as BiCG, but it squares the bumps too. Van der Vorst's BiCGSTAB takes $r_k = \psi_k(A) \varphi_k(A) r_0$ instead, where $\psi_k(z) = (1 - \omega_1 z) \cdots (1 - \omega_k z)$ and each $\omega_j$ minimizes the residual of its step [@vandervorst1992].
+BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k(A) r_0$ for a polynomial $\varphi_k \in \mathcal{P}_k^0$, and its coefficients use only inner products $\tilde{r}_0^{\mathsf T} \varphi_j(A)^2 r_0$. Sonneveld's CGS computes $\varphi_k(A)^2 r_0$ directly, with two products with $A$ per step [@sonneveld1989]. It often converges twice as fast as BiCG, but it squares the bumps too. Van der Vorst's **BiCGSTAB** takes $r_k = \psi_k(A) \varphi_k(A) r_0$ instead, where $\psi_k(z) = (1 - \omega_1 z) \cdots (1 - \omega_k z)$ and each $\omega_j$ minimizes the residual of its step [@vandervorst1992].
 
 ::: algorithm alg:gmr-bicgstab (BiCGSTAB)
 1. $r_0 \leftarrow b - A x_0$, $\hat{r} \leftarrow r_0$, $p_0 \leftarrow r_0$
@@ -46,11 +46,11 @@ BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
+@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products, BiCGSTAB 76, QMR 104 and BiCG 106. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend smoothly. GMRES uses the fewest products, but its storage and work grow with $k$.
+
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 BiCG, QMR, BiCGSTAB and full GMRES on the convection-diffusion matrix of the $20 \times 20$ grid with $w = 20$, against the number of products with $A$ or $A^{\mathsf T}$. For QMR the curve is the true residual.
 :::
-
-@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products, BiCGSTAB 76, QMR 104 and BiCG 106. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend smoothly. GMRES uses the fewest products, but its storage and work grow with $k$.
 
 ## How to choose
 

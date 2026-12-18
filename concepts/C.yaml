@@ -1413,6 +1413,79 @@
   home: C3/10-arnoldi-lanczos/07-arn-restart
   prerequisites: [arnoldi-iteration, hessenberg-matrix]
 
+# Chapter 11 GMRES and its relatives
+- id: residual-polynomial
+  term:
+    en: residual polynomial
+    vi: đa thức phần dư
+  forms:
+    en: [residual polynomials]
+    vi: [các đa thức phần dư]
+  home: C3/11-gmres/03-gmr-polynomial
+  prerequisites: [gmres-method, polynomial-of-operator, residual]
+- id: restarted-gmres
+  term:
+    en: restarted GMRES
+    vi: GMRES khởi động lại
+  forms:
+    en: ["GMRES(m)"]
+    vi: ["GMRES(m)"]
+  home: C3/11-gmres/05-gmr-restart
+  prerequisites: [gmres-method]
+- id: full-orthogonalization-method
+  term:
+    en: full orthogonalization method
+    vi: phương pháp trực giao hóa đầy đủ
+  forms:
+    en: [FOM]
+    vi: [FOM]
+  home: C3/11-gmres/05-gmr-restart
+  prerequisites: [arnoldi-iteration, krylov-subspace]
+- id: minres-method
+  term:
+    en: MINRES
+    vi: MINRES
+  forms:
+    en: [MINRES method, minimal residual method]
+    vi: [phương pháp MINRES, phương pháp phần dư cực tiểu]
+  home: C3/11-gmres/06-gmr-minres
+  prerequisites: [gmres-method, lanczos-iteration, symmetric-matrix]
+- id: lanczos-biorthogonalization
+  term:
+    en: Lanczos biorthogonalization
+    vi: song trực giao hóa Lanczos
+  forms:
+    en: [nonsymmetric Lanczos process, two-sided Lanczos process]
+    vi: [quá trình Lanczos không đối xứng, quá trình Lanczos hai phía]
+  home: C3/11-gmres/07-gmr-bicg
+  prerequisites: [lanczos-iteration, transpose, krylov-subspace]
+- id: biconjugate-gradient
+  term:
+    en: biconjugate gradient method
+    vi: phương pháp gradient song liên hợp
+  forms:
+    en: [BiCG, biconjugate gradients]
+    vi: [BiCG]
+  home: C3/11-gmres/07-gmr-bicg
+  prerequisites: [lanczos-biorthogonalization, conjugate-gradient]
+- id: qmr-method
+  term:
+    en: quasi-minimal residual method
+    vi: phương pháp phần dư tựa cực tiểu
+  forms:
+    en: [QMR]
+    vi: [QMR]
+  home: C3/11-gmres/07-gmr-bicg
+  prerequisites: [lanczos-biorthogonalization, minres-method]
+- id: bicgstab
+  term:
+    en: BiCGSTAB
+    vi: BiCGSTAB
+  forms:
+    en: [Bi-CGSTAB, stabilized biconjugate gradient method]
+    vi: [Bi-CGSTAB, phương pháp gradient song liên hợp ổn định hóa]
+  home: C3/11-gmres/07-gmr-bicg
+  prerequisites: [biconjugate-gradient, residual-polynomial]
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:

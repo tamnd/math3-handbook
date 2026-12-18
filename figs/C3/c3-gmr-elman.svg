@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.17pt" height="169.23pt" viewBox="0 0 299.17 169.23">
-<!-- figure c3-gmr-elman from figs/C3/c3-gmr-elman.py, function elman; no label -->
-<metadata id="m3-figure">{"name": "c3-gmr-elman", "source": "figs/C3/c3-gmr-elman.py", "function": "elman", "labels": [], "sha256": "713a11b5b23d9636e1449b5237d2971f76a3c81ca2daa7c7a08f85133bfb6ae2", "alt": "Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 about 1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed vertical line at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: the GMRES residual falls from 1 to about 10^{-15} by step 40; Elman's bound is a line that falls only to about 0.5 by step 40; the eigenvalue bound starts at 204 and falls parallel to the residual."}</metadata>
+<!-- figure c3-gmr-elman from figs/C3/c3-gmr-elman.py, function elman; fig:gmr-elman -->
+<metadata id="m3-figure">{"name": "c3-gmr-elman", "source": "figs/C3/c3-gmr-elman.py", "function": "elman", "labels": ["fig:gmr-elman"], "sha256": "713a11b5b23d9636e1449b5237d2971f76a3c81ca2daa7c7a08f85133bfb6ae2", "alt": "Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 about 1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed vertical line at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: the GMRES residual falls from 1 to about 10^{-15} by step 40; Elman's bound is a line that falls only to about 0.5 by step 40; the eigenvalue bound starts at 204 and falls parallel to the residual."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

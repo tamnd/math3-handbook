@@ -56,11 +56,11 @@ Here $r^{\mathsf T} A r = r^{\mathsf T} M r \ge \mu \lVert r \rVert^2$ and $\lVe
 
 Elman proved this bound in his thesis [@elman1982]. The proof uses one step at a time, so the bound also holds for restarted GMRES (@exr:gmr-elman-restart). The number $\mu$ is the distance from 0 to the left side of $W(A)$ when $W(A)$ lies in the right half plane.
 
+@fig:gmr-elman shows a typical case. Here $\mu = 0.313$ and $\lVert A \rVert = 1.715$, so Elman's rate is $0.983$ per step. The measured residual is $7.2 \cdot 10^{-4}$ at step 10 and $2.6 \cdot 10^{-7}$ at step 20, a rate near $0.5$. The disc bound with $\kappa(X) = 204$ has the right rate. Elman's bound is safe but far from sharp.
+
 ::: figure fig:gmr-elman {fig=c3-gmr-elman width=0.9}
 The matrix $A = I + 0.5 G$ of order 100, where $G$ has random entries of variance $1/100$. (a) The field of values, the 100 eigenvalues in the disc $\lvert z - 1 \rvert \le 0.52$, and the line $\operatorname{Re} z = \mu$. (b) The GMRES residuals against Elman's bound and the bound $\kappa(X) \, 0.52^k$ of @prop:gmr-disc.
 :::
-
-@fig:gmr-elman shows a typical case. Here $\mu = 0.313$ and $\lVert A \rVert = 1.715$, so Elman's rate is $0.983$ per step. The measured residual is $7.2 \cdot 10^{-4}$ at step 10 and $2.6 \cdot 10^{-7}$ at step 20, a rate near $0.5$. The disc bound with $\kappa(X) = 204$ has the right rate. Elman's bound is safe but far from sharp.
 
 ## Pseudospectra
 
@@ -79,11 +79,11 @@ The norm of an integral is at most the integral of the norm, so $\lVert p(A) \rV
 
 A small $\varepsilon$ makes the constant large, and a large $\varepsilon$ makes the set large. The two terms must be balanced [@trefethenbau1997].
 
+@fig:gmr-pseudospectra shows a matrix of convection-diffusion type. Its eigenvalues $2 + 1.6 \cos(j \pi / 41)$ are real and lie in $[0.4, 3.6]$. The Chebyshev polynomial of that interval gives the rate $0.5$ (@thm:itm-cg-chebyshev), but $\kappa(X) > 10^{11}$. The residual stays above $0.45$ for 30 steps. The pseudospectra explain this: $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}$ reaches from $0.1$ to $3.9$, and it fills the disc $\lvert z - 2 \rvert \le 1.92$ nearly to the edge. With $p(z) = (1 - z / 2)^k$ the bound decays like $0.96^k$, close to what GMRES does.
+
 ::: figure fig:gmr-pseudospectra {fig=c3-gmr-pseudospectra width=0.9}
 The matrix $\operatorname{tridiag}(-1.6, 2, -0.4)$ of order 40. (a) Its eigenvalues in $[0.4, 3.6]$ and the boundaries of $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}, 10^{-4}, 10^{-6}, 10^{-8}$. (b) The GMRES residuals against $0.5^k$, the rate that the eigenvalues suggest.
 :::
-
-@fig:gmr-pseudospectra shows a matrix of convection-diffusion type. Its eigenvalues $2 + 1.6 \cos(j \pi / 41)$ are real and lie in $[0.4, 3.6]$. The Chebyshev polynomial of that interval gives the rate $0.5$ (@thm:itm-cg-chebyshev), but $\kappa(X) > 10^{11}$. The residual stays above $0.45$ for 30 steps. The pseudospectra explain this: $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}$ reaches from $0.1$ to $3.9$, and it fills the disc $\lvert z - 2 \rvert \le 1.92$ nearly to the edge. With $p(z) = (1 - z / 2)^k$ the bound decays like $0.96^k$, close to what GMRES does.
 
 ::: check chk:gmr-polynomial
 1. Why is every residual of $x_0 + \mathcal{K}_k(A, r_0)$ of the form $p(A) r_0$ with $p(0) = 1$?

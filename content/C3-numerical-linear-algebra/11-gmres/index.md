@@ -2,7 +2,11 @@
 title: GMRES and its relatives
 ---
 
-Two matrices with the same eigenvalues can make GMRES converge in 14 steps or not at all in 60 (@fig:gmr-opening). This chapter explains why.
+@fig:gmr-opening shows GMRES on three matrices with the same eigenvalues. It converges in 14 steps, in 33 steps, or not at all in 60. This chapter explains why.
+
+::: figure fig:gmr-opening {fig=c3-gmr-opening width=0.85}
+The relative residual $\lVert r_k \rVert / \lVert r_0 \rVert$ of GMRES on $A_\beta x = b$ for $\beta = 0$, $1$ and $2$. The three matrices have the same eigenvalues.
+:::
 
 C1 defined GMRES as the Krylov method with the smallest residual. Here we build it from the Arnoldi relation and Givens rotations, so that each step costs one product and knows its residual. We read GMRES as a problem of polynomial approximation and bound it by the eigenvalues, the field of values and the pseudospectra. A theorem of Greenbaum, Pták and Strakoš shows that for a nonnormal matrix the eigenvalues by themselves say nothing. Restarts limit the cost, and the Faber-Manteuffel theorem shows why short recurrences need special matrices. MINRES is the symmetric case, and BiCG, QMR and BiCGSTAB trade the minimum for a short recurrence. The programs are in `examples/C3/gmres/`.
 

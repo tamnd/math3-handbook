@@ -47,11 +47,11 @@ Now use @thm:gmr-diagonalizable with $\kappa(X) = 1$.
 The substitution $x \mapsto x^2$ maps both intervals onto $[a^2, b^2]$, whose condition number is $\kappa^2$. So two steps on two intervals gain what one step gains on one interval with the condition number $\kappa^2$. For a positive definite matrix with eigenvalues in $[a, b]$, the rate per step is $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$; on two intervals it is about $((\kappa - 1) / (\kappa + 1))^{1/2}$, much slower. For two intervals of the same length, $[\alpha, \beta] \cup [\gamma, \delta]$ with $\alpha < \beta < 0 < \gamma < \delta$, the same idea gives the rate [@greenbaum1997]
 $$ 2 \Bigl( \frac{\sqrt{\lvert \alpha \delta \rvert} - \sqrt{\lvert \beta \gamma \rvert}}{\sqrt{\lvert \alpha \delta \rvert} + \sqrt{\lvert \beta \gamma \rvert}} \Bigr)^{\lfloor k / 2 \rfloor} . $$
 
+@fig:gmr-minres-intervals shows the case $a = 1$, $b = 2$, where the bound is $2 (1/3)^{\lfloor k / 2 \rfloor}$. The residual follows the bound closely, and it does not move at odd steps. The spectrum is symmetric about 0 and $r_0$ has equal weights on $\pm \lambda$, so the even part $(p(x) + p(-x))/2$ of a polynomial is as good as the polynomial. MINRES needs 26 steps to reduce the residual by $10^{-6}$. On $[1, 2]$ it needs 8.
+
 ::: figure fig:gmr-minres-intervals {fig=c3-gmr-minres-intervals width=0.9}
 MINRES on a diagonal matrix with 100 eigenvalues equally spaced in each of $[-2, -1]$ and $[1, 2]$. (a) The polynomial $q$ of the proof for $k = 6$. (b) The residuals, the bound $2 (1/3)^{\lfloor k / 2 \rfloor}$, and MINRES on 200 eigenvalues in $[1, 2]$.
 :::
-
-@fig:gmr-minres-intervals shows the case $a = 1$, $b = 2$, where the bound is $2 (1/3)^{\lfloor k / 2 \rfloor}$. The residual follows the bound closely, and it does not move at odd steps. The spectrum is symmetric about 0 and $r_0$ has equal weights on $\pm \lambda$, so the even part $(p(x) + p(-x))/2$ of a polynomial is as good as the polynomial. MINRES needs 26 steps to reduce the residual by $10^{-6}$. On $[1, 2]$ it needs 8.
 
 ::: check chk:gmr-minres
 1. Why is $H_k$ tridiagonal when $A$ is symmetric?

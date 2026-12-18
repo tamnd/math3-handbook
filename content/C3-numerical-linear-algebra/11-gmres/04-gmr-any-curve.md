@@ -20,11 +20,11 @@ Then $A^j b = w_j$ for $j < n$, and $A^n b = -a_0 b - \sum_{i \ge 1} a_i A^i b$,
 
 The proof gives $A = W R K^{-1} W^{\mathsf T}$, where $K = [g, e_1, \dots, e_{n - 1}]$ and $R$ is upper triangular: the identity in its first $n - 1$ columns, then the column $-a_0 g - \sum_i a_i e_i$. The Go function `AnyCurve` scales $e_j$ by $c^j$ for some $c > 0$, which changes nothing in exact arithmetic but keeps the numbers of moderate size.
 
+@fig:gmr-any-curve shows two curves with the same eigenvalues. One stays at 1 for five steps and at $0.5$ for four. The other falls like $0.3^k$. GMRES reproduces both to $10^{-7}$. On $[1, 10]$ the Chebyshev polynomial gives $\min_p \max_i \lvert p(\lambda_i) \rvert \le 2 \cdot 0.52^k$, which is $0.0106$ at $k = 8$. The first matrix has $\lVert r_8 \rVert = 0.5$, so by @thm:gmr-diagonalizable its $\kappa(X)$ is at least 47.
+
 ::: figure fig:gmr-any-curve {fig=c3-gmr-any-curve width=0.85}
 Two matrices of order 10 with the eigenvalues $1, 2, \dots, 10$, built as in the proof of @thm:gmr-any-curve. Open circles mark the prescribed residuals and the lines join the residuals that GMRES computes. Both reach 0 at step 10.
 :::
-
-@fig:gmr-any-curve shows two curves with the same eigenvalues. One stays at 1 for five steps and at $0.5$ for four. The other falls like $0.3^k$. GMRES reproduces both to $10^{-7}$. On $[1, 10]$ the Chebyshev polynomial gives $\min_p \max_i \lvert p(\lambda_i) \rvert \le 2 \cdot 0.52^k$, which is $0.0106$ at $k = 8$. The first matrix has $\lVert r_8 \rVert = 0.5$, so by @thm:gmr-diagonalizable its $\kappa(X)$ is at least 47.
 
 So a bound for GMRES that uses only the eigenvalues cannot hold for all matrices. It must also use $\kappa(X)$, or a set such as $W(A)$ or $\Lambda_\varepsilon(A)$ that sees the nonnormality. The theorem also allows $f_0 = \dots = f_{n - 1}$: GMRES can make no progress at all until step $n$. Arioli, Pták and Strakoš describe all the pairs $A$, $b$ with a given curve and given eigenvalues [@arioli1998]. @sec:gmr-restart gives a simple matrix that does this.
 

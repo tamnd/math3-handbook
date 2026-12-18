@@ -20,11 +20,11 @@ $\mathcal{K}_k(S, e_1)$ is spanned by $e_1, \dots, e_k$, so $S \mathcal{K}_k$ is
 
 All eigenvalues of $S$ are $n$th roots of unity. They surround 0 on the unit circle, so every $p \in \mathcal{P}_k^0$ with $k < n$ has $\max \lvert p(\lambda_i) \rvert \ge 1$. Here the eigenvalue bound is sharp, and $S$ is even normal.
 
+@fig:gmr-restart shows a typical case. The matrix is $h^2$ times the centered difference matrix of $-\Delta u + w (u_x + u_y)$ on the $30 \times 30$ grid, $n = 900$. To reduce the residual by $10^{-6}$, full GMRES needs 77 products, GMRES(20) needs 127, GMRES(10) needs 189 and GMRES(5) needs 244. Full GMRES stores 78 vectors and GMRES(5) stores 6. The best $m$ trades storage and orthogonalization against products, and it depends on the problem; a smaller $m$ is sometimes even faster.
+
 ::: figure fig:gmr-restart {fig=c3-gmr-restart width=0.85}
 GMRES($m$) for $m = 5, 10, 20$ and full GMRES on the convection-diffusion matrix of the $30 \times 30$ grid with $w = 5$, against the number of products with $A$. The labels sit where each curve reaches $10^{-6}$.
 :::
-
-@fig:gmr-restart shows a typical case. The matrix is $h^2$ times the centered difference matrix of $-\Delta u + w (u_x + u_y)$ on the $30 \times 30$ grid, $n = 900$. To reduce the residual by $10^{-6}$, full GMRES needs 77 products, GMRES(20) needs 127, GMRES(10) needs 189 and GMRES(5) needs 244. Full GMRES stores 78 vectors and GMRES(5) stores 6. The best $m$ trades storage and orthogonalization against products, and it depends on the problem; a smaller $m$ is sometimes even faster.
 
 ## The full orthogonalization method
 
@@ -43,7 +43,7 @@ When GMRES stagnates, $c_k = 0$, $H_k$ is singular and FOM has no iterate. When 
 Conjugate gradients uses three terms and stores a few vectors, yet it is optimal. Is there such a method for every matrix? Faber and Manteuffel answered no [@faber1984]. Let $d(A)$ be the degree of the minimal polynomial of $A$, and let $A^{\dagger}$ be the adjoint of $A$ in an inner product $\langle \cdot , \cdot \rangle$ on $\mathbb{C}^n$.
 
 ::: theorem thm:gmr-faber-manteuffel (Faber and Manteuffel)
-Let $s \ge 0$. For every $r_0$, the iterates that minimize the error in the norm of $\langle \cdot , \cdot \rangle$ over $x_0 + \mathcal{K}_k(A, r_0)$ satisfy a recurrence with $s + 2$ terms if and only if $d(A) \le s + 2$ or $A^{\dagger} = q(A)$ for a polynomial $q$ of degree at most $s$.
+Let $s \ge 0$. Consider the iterates that minimize the error in the norm of $\langle \cdot , \cdot \rangle$ over $x_0 + \mathcal{K}_k(A, r_0)$. They satisfy a recurrence with $s + 2$ terms for every $r_0$ if and only if $d(A) \le s + 2$ or $A^{\dagger} = q(A)$ for a polynomial $q$ of degree at most $s$.
 :::
 
 For $s = 1$ the second condition says $A^{\dagger} = \alpha A + \gamma I$. In the Euclidean inner product this means that $A$ is normal with its eigenvalues on a line, such as a shifted multiple of a Hermitian matrix. For a general nonsymmetric matrix one must choose: optimal with long recurrences, as GMRES, or short recurrences without a minimum, as the methods of @sec:gmr-bicg [@liesen2013].

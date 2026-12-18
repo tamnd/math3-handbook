@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="169.23pt" viewBox="0 0 302.02 169.23">
-<!-- figure c3-gmr-pseudospectra from figs/C3/c3-gmr-pseudospectra.py, function pseudospectra; no label -->
-<metadata id="m3-figure">{"name": "c3-gmr-pseudospectra", "source": "figs/C3/c3-gmr-pseudospectra.py", "function": "pseudospectra", "labels": [], "sha256": "b90f9fa9927e025da673fdf47327ac911f41d3393a25fb39692e34b48b5d1a42", "alt": "Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalues as dots on the real axis between 0.4 and 3.6, and four nested closed curves around them, the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}; the outer one is an oval from 0.1 to 3.9 that reaches height 1. (b) On a log scale against k from 0 to 40: the GMRES residual stays above 0.45 for 30 steps and then drops to 0 at step 40, while the line 0.5^k falls to 10^{-12}."}</metadata>
+<!-- figure c3-gmr-pseudospectra from figs/C3/c3-gmr-pseudospectra.py, function pseudospectra; fig:gmr-pseudospectra -->
+<metadata id="m3-figure">{"name": "c3-gmr-pseudospectra", "source": "figs/C3/c3-gmr-pseudospectra.py", "function": "pseudospectra", "labels": ["fig:gmr-pseudospectra"], "sha256": "b90f9fa9927e025da673fdf47327ac911f41d3393a25fb39692e34b48b5d1a42", "alt": "Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalues as dots on the real axis between 0.4 and 3.6, and four nested closed curves around them, the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}; the outer one is an oval from 0.1 to 3.9 that reaches height 1. (b) On a log scale against k from 0 to 40: the GMRES residual stays above 0.45 for 30 steps and then drops to 0 at step 40, while the line 0.5^k falls to 10^{-12}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

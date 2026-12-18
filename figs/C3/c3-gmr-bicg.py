@@ -38,7 +38,7 @@ def bicg_fig(c):
     ylog_axes(c, 0, 122, -10, 3, "", "", [0, 20, 40, 60, 80, 100, 120], [-10, -8, -6, -4, -2, 0, 2], over=0.3)
     for h, per, col, dash, name, at, pos in ((RB, 2, "muted", "solid", "BiCG", (34, 2.5), "above"),
                                              (RQ, 2, "ink", "solid", "QMR", (50, 0), "above"),
-                                             (RS, 2, "accent", "dashed", "BiCGSTAB", (66, -6.5), "left"),
+                                             (RS, 2, "accent", "dashed", "BiCGSTAB", (79, -8.3), "right"),
                                              (RG, 1, "accent", "solid", "GMRES", (40, -6), "left")):
         h = h / h[0]
         pts = []
