@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:slaw-variance-series
 1. The variances are $1/(n \log^2 n)$ and $1/(n \log n)$. The first sum is finite and the second is infinite, by the integral test, since $\int dx / (x \log^2 x) = -1/\log x$ and $\int dx / (x \log x) = \log \log x$. By @prop:slaw-rademacher the first series converges almost surely and the second diverges almost surely.
-2. A bound on $\mathbb{P}(|S_n - S_m| > \varepsilon)$ controls each $n$ on its own. It gives the convergence in probability, not the convergence of almost every path: a path may leave the band at times that move to infinity. The maximal inequality controls all $n$ between $m$ and $N$ at once, and this gives the Cauchy property of the path.
+2. A bound on $\mathbb{P}(|S_n - S_m| > \varepsilon)$ controls each $n$ on its own. It gives the convergence in probability, not the convergence of almost every path: a path may leave the band at times that move to infinity. The maximal inequality controls all $k$ between $m$ and $n$ at once, and this gives the Cauchy property of the path.
 3. Write $X_n = 1/n + Z_n$ with $Z_n = X_n - 1/n$. The $Z_n$ are independent, with the mean $0$ and $\sum_n \operatorname{Var}(Z_n) = \sum_n 1/n^2 < \infty$, so $\sum_n Z_n$ converges almost surely. Since $\sum_n 1/n = \infty$, the series $\sum_n X_n$ diverges to $\infty$ almost surely.
 :::
 
@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:slaw-kolmogorov
 1. $\sum_n (-1)^n / n$ converges, so $\frac1n \sum_{k \le n} (-1)^k \to 0$. This is easy to see directly: the sum is $0$ or $-1$.
 2. Yes. $\sum_n \operatorname{Var}(X_n) / n^2 = \sum_n n^{-3/2} < \infty$, so @thm:slaw-kolmogorov applies.
-3. Step 2 still works with a fixed level $c$: the variances are at most $c^2$. Step 1 fails. Unless $X_1$ is bounded, $\sum_n \mathbb{P}(|X_n| > c) = \infty$, so $X_n \ne Y_n$ infinitely often. The averages of $X_k - Y_k$ do not tend to $0$, and to find their limit one needs the strong law for the unbounded variables $X_k \mathbf{1}\{|X_k| > c\}$, which is what we want to prove. The level $n$ makes $\sum_n \mathbb{P}(|X_n| > n) \le \mathbb{E}[|X_1|]$ finite.
+3. Step 2 still works with a fixed level $c$: the variances are at most $c^2$. Step 1 fails. Unless $|X_1| \le c$ almost surely, $\sum_n \mathbb{P}(|X_n| > c) = \infty$, so $X_n \ne Y_n$ infinitely often. The averages of $X_k - Y_k$ do not tend to $0$, and to find their limit one needs the strong law for the unbounded variables $X_k \mathbf{1}\{|X_k| > c\}$, which is what we want to prove. The level $n$ makes $\sum_n \mathbb{P}(|X_n| > n) \le \mathbb{E}[|X_1|]$ finite.
 :::
 
 ::: answer chk:slaw-converse
@@ -116,7 +116,7 @@ The second term tends to $0$ as $m \to \infty$. For the first, fix $K < m$. Then
 :::
 
 ::: solution exr:slaw-levy-equivalence
-1. Let $S$ be the limit in probability. For $m, n$ large, $\mathbb{P}(|S_n - S_m| \ge \varepsilon) \le \mathbb{P}(|S_n - S| \ge \varepsilon/2) + \mathbb{P}(|S_m - S| \ge \varepsilon/2) \le \varepsilon$.
+1. Let $S$ be the limit in probability. Choose $m_0$ with $\mathbb{P}(|S_n - S| \ge \varepsilon/2) \le \varepsilon/2$ for all $n \ge m_0$. For $m, n \ge m_0$, $\mathbb{P}(|S_n - S_m| \ge \varepsilon) \le \mathbb{P}(|S_n - S| \ge \varepsilon/2) + \mathbb{P}(|S_m - S| \ge \varepsilon/2) \le \varepsilon$.
 2. The terms $X_{m+1}, \ldots, X_n$ are independent and symmetric, with the partial sums $S_k - S_m$. By @prop:slaw-levy-inequality, $\mathbb{P}(\max_{m < k \le n} |S_k - S_m| \ge \varepsilon) \le 2 \, \mathbb{P}(|S_n - S_m| \ge \varepsilon) \le 2 \varepsilon$.
 3. Let $n \to \infty$. The events increase, so $\mathbb{P}(\sup_{k > m} |S_k - S_m| \ge \varepsilon) \le 2 \varepsilon$. Let $W = \lim_m \sup_{k, l > m} |S_k - S_l|$. Since $|S_k - S_l| \le |S_k - S_m| + |S_l - S_m|$, we get $\mathbb{P}(W \ge 2\varepsilon) \le 2\varepsilon$ for each $\varepsilon > 0$. So $W = 0$ almost surely, the path is a Cauchy sequence, and $S_n$ converges almost surely.
 :::
@@ -146,7 +146,9 @@ So $D_n \le \max_{j \le m} |G_n(j/m) - j/m| + 1/m$, and the maximum over $m + 1$
 ::: solution exr:slaw-kolmogorov-1928
 The paper proves two inequalities for independent variables with the mean $0$ and finite variances: the upper bound of @thm:slaw-maximal, and a lower bound for bounded terms of the form of @lem:slaw-lower-maximal. With them it proves the three series theorem: the series converges almost surely if and only if the three series of @thm:slaw-three-series converge, and otherwise it diverges almost surely. The sufficiency is the same as here, through the result of Khinchin and Kolmogorov for series with summable variances [@khinchinkolmogorov1925].
 
-For the necessity this chapter first symmetrizes, with an independent copy, so that the series (ii) plays no role, and uses the lower maximal inequality to show that the series (iii) converges. The series (ii) then follows from @thm:slaw-variance-series. The condition $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ of @thm:slaw-kolmogorov is from the note of 1930 [@kolmogorov1930]. It follows from the series theorem through @lem:slaw-kronecker, as in the proof of @thm:slaw-kolmogorov.
+This chapter proves the series theorem as @thm:slaw-three-series. For the necessity it first symmetrizes, with an independent copy, so that the series (ii) plays no role, and uses the lower maximal inequality to show that the series (iii) converges. The series (ii) then follows from @thm:slaw-variance-series.
+
+For the note of 1930 [@kolmogorov1930], put $Z_n = (X_n - \mathbb{E}[X_n]) / n$. The $Z_n$ are independent and centred, with $\sum_n \operatorname{Var}(Z_n) = \sum_n \operatorname{Var}(X_n) / n^2 < \infty$. So $\sum_n Z_n$ converges almost surely, by the sufficiency half of the series theorem (@thm:slaw-variance-series). On each path where it converges, @lem:slaw-kronecker with $b_n = n$ gives $(S_n - \mathbb{E}[S_n]) / n \to 0$. This is @thm:slaw-kolmogorov.
 :::
 
 ::: solution exr:slaw-khinchin-1924

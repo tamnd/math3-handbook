@@ -53,7 +53,7 @@ def renewal(a, b):
         pts += [(s, k), (s, k + 1)]
         k += 1
     pts.append((20, k))
-    a.path(pts, color="accent", width=0.9)
+    a.path(pts, color="series1", width=0.9)
     for s in STEPS:
         a.tick((s, 0), length=3.0, color="series2")
     a.caption = r"$N_t$ for $t \le 20$"
@@ -61,5 +61,5 @@ def renewal(a, b):
            origin=(0.5, 0), over=0.05)
     b.segment((0.5, 0.5), (5.0, 0.5), color="ink", width=0.6, dash="dashed")
     for p in RATES:
-        b.curve(p, color="accent", width=0.6)
+        b.curve(p, color="series1", width=0.6)
     b.caption = r"$N_t / t$"

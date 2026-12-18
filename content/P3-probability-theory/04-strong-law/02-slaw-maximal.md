@@ -10,7 +10,7 @@ Let $S_k = \varepsilon_1 + \cdots + \varepsilon_k$ for three fair signs. The eig
 - $\max_{k \le 3} |S_k| \ge 2$ holds when $\varepsilon_1 = \varepsilon_2$, since then $|S_2| = 2$. If $\varepsilon_1 \ne \varepsilon_2$, then $S_2 = 0$ and $|S_3| = 1$. So the probability is $\frac12$, and the bound $3 / 2^2 = \frac34$ holds.
 - $\max_{k \le 3} |S_k| \ge 3$ holds only for the two paths with three equal signs. So the probability is $\frac14$, against the bound $\frac13$.
 
-For $\lambda = 2$ the bound for the maximum is the same as the bound of Chebyshev for $S_3$. For ten signs and $\lambda = 5$ the program counts the $2^{10}$ paths and finds $\mathbb{P}(\max_{k \le 10} |S_k| \ge 5) = 0.2188$, against the bound $10/25 = 0.4$.
+For $\lambda = 2$ the maximum reaches the level with the probability $\frac12$, while $\mathbb{P}(|S_3| \ge 2) = \frac14$. Both are below the bound $\frac34$. For ten signs and $\lambda = 5$ the program counts the $2^{10}$ paths and finds $\mathbb{P}(\max_{k \le 10} |S_k| \ge 5) = 0.2188$, against the bound $10/25 = 0.4$.
 :::
 
 ## The inequality
@@ -37,7 +37,7 @@ So $\mathbb{E}[S_n^2 \mathbf{1}_{A_k}] \ge \mathbb{E}[S_k^2 \mathbf{1}_{A_k}] \g
 $$ \operatorname{Var}(S_n) = \mathbb{E}[S_n^2] \ge \sum_{k \le n} \mathbb{E}[S_n^2 \mathbf{1}_{A_k}] \ge \lambda^2 \sum_{k \le n} \mathbb{P}(A_k) = \lambda^2 \, \mathbb{P}(A) . $$
 :::
 
-The inequality is **Kolmogorov's maximal inequality**. The variable $\tau$ is the first stopping time of this volume: the event $\{\tau = k\}$ is decided by the first $k$ terms. Chapter 10 studies such times, and Doob's inequality there extends @thm:slaw-maximal to martingales.
+The inequality is **Kolmogorov's maximal inequality**. The variable $\tau$ is a stopping time, as in Chapter 2: the event $\{\tau = k\}$ is decided by the first $k$ terms. Chapter 10 studies such times, and Doob's inequality there extends @thm:slaw-maximal to martingales.
 
 ::: pitfall pit:slaw-maximal-dependent (The maximal inequality needs independence)
 Let $\varepsilon$ be a fair sign, and put $X_1 = \varepsilon$ and $X_2 = -\varepsilon$. Both have the mean $0$. Then $S_2 = 0$, so $\operatorname{Var}(S_2) = 0$, but $|S_1| = 1$ for each outcome. The bound $\mathbb{P}(\max_{k \le 2} |S_k| \ge 1) \le 0$ fails. In the proof, $S_2 - S_1 = -\varepsilon$ is not independent of $S_1$.
@@ -82,7 +82,7 @@ For $16$ fair signs the program counts the $2^{16}$ paths. For $\lambda = 2, 4, 
 The last inequality goes the other way. For bounded terms, a path that stays in a band for a long time must have a small variance.
 
 ::: lemma lem:slaw-lower-maximal (A lower bound for bounded terms)
-Let $X_1, \ldots, X_n$ be independent with the mean $0$ and $|X_k| \le c$ for all $k$. Then for each $\lambda > 0$,
+Let $X_1, \ldots, X_n$ be independent with the mean $0$, $|X_k| \le c$ for all $k$ and $\operatorname{Var}(S_n) > 0$. Then for each $\lambda > 0$,
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{(\lambda + c)^2}{\operatorname{Var}(S_n)} . $$
 :::
 

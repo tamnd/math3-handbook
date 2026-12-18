@@ -36,22 +36,22 @@ hi = max(max(y for _, y in U), max(y for _, y in V))
 Y0, Y1 = math.floor(lo * 2) / 2, math.ceil(hi * 2) / 2
 
 ALT = ("Two panels. (a) Against log10 n from 0 to 5, a solid curve of the partial sums and a dashed curve of their "
-       f"running average; both move at first and then meet near {LIM:.2f}. (b) Two step functions of k: height "
-       "0.1 for k from 0 to 9, and height 0.025 for k from 0 to 39, then 0.")
+       f"running average; both move at first and then meet near {LIM:.2f}. (b) Ten dots at height "
+       "0.1 at k = 0 to 9, and forty dots at height 0.025 at k = 0 to 39.")
 
 
 @figure("p3-slaw-kronecker", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def kronecker(a, b):
     a.axes(0, 5.2, Y0, Y1, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[Y0, Y1],
            origin=(0, Y0), over=0.08)
-    a.curve(U, color="accent", width=0.9)
+    a.curve(U, color="series1", width=0.9)
     a.curve(V, color="series2", width=0.9, dash="dashed")
-    a.label((5.0, LIM), r"u_n", pos="above", size="footnotesize", color="accent")
+    a.label((5.0, LIM), r"u_n", pos="above", size="footnotesize", color="series1")
     a.caption = r"$u_n$ and $\frac1n \sum_{k<n} u_k$"
-    b.axes(0, 50, 0, 0.12, xlabel="k", ylabel="", xticks=[10, 20, 30, 40], yticks=[0.025, 0.1],
-           yticklabels=["0.025", "0.1"], origin=(0, 0), over=0.01)
-    b.path([(0, 0.1), (10, 0.1), (10, 0), (48, 0)], color="accent", width=0.9)
-    b.path([(0, 0.025), (40, 0.025), (40, 0)], color="series2", width=0.9)
-    b.label((10, 0.1), "n = 10", pos="right", size="footnotesize", color="accent")
-    b.label((40, 0.025), "n = 40", pos="above right", size="footnotesize", color="series2")
+    b.axes(0, 45, 0, 0.12, xlabel="k", ylabel="", xticks=[10, 20, 30, 40], yticks=[0.025, 0.1],
+           yticklabels=["0.025", "0.1"], origin=(-1, 0), over=0.01)
+    b.points([(k, 0.1) for k in range(10)], color="series1", r=1.2)
+    b.points([(k, 0.025) for k in range(40)], color="series2", r=1.2)
+    b.label((9, 0.1), "n = 10", pos="right", size="footnotesize", color="series1")
+    b.label((39, 0.025), "n = 40", pos="above", size="footnotesize", color="series2")
     b.caption = r"the weights $1/n$ on $u_0, \ldots, u_{n-1}$"

@@ -45,7 +45,7 @@ def truncation(c):
         xs = [s * (C + i * 4 / 80) for i in range(81)]
         c.region([(s * C, 0)] + [(x, f(x)) for x in xs] + [(s * 6, 0)], color="series2")
     c.function(f, -6, 6, color="ink", width=0.8)
-    c.segment((-SD, 0.05), (SD, 0.05), color="accent", width=1.2)
-    c.point((0, 0.05), color="accent")
-    c.label((SD, 0.05), r"\pm\,\mathrm{sd}(Y)", pos="right", size="footnotesize", color="accent")
+    c.segment((-SD, 0.05), (SD, 0.05), color="series1", width=1.2)
+    c.point((0, 0.05), color="series1")
+    c.label((SD, 0.05), r"\pm\,\mathrm{sd}(Y)", pos="right", size="footnotesize", color="series1")
     c.label((4.2, f(4.2)), r"\mathbb{P}(\lvert X\rvert > c)", pos="above", size="footnotesize")

@@ -19,7 +19,7 @@ Let $W_m = \sup_{j, k > m} |S_j - S_k|$. Then $W_m \le 2 M_m$, and $W_m$ decreas
 $$ \mathbb{P}(W > 2 \varepsilon) \le \mathbb{P}(W_m > 2 \varepsilon) \le \mathbb{P}(M_m > \varepsilon) \le \frac{1}{\varepsilon^2} \sum_{k > m} \operatorname{Var}(X_k) , $$
 and the right side tends to $0$ as $m \to \infty$, since the series of variances converges. So $\mathbb{P}(W > 2\varepsilon) = 0$ for each $\varepsilon$, and $W = 0$ almost surely, as a countable union over $\varepsilon = 1/j$ shows. On $\{W = 0\}$ the sequence $(S_n)$ is a Cauchy sequence of real numbers, so it converges.
 
-For the second part, $\mathbb{E}[(S_n - S_m)^2] = \sum_{m < k \le n} \operatorname{Var}(X_k)$ for $m < n$. So $(S_n)$ is a Cauchy sequence in $L^2$, and it has a limit in $L^2$. A subsequence converges almost surely to this limit (@prop:pexp-subsequence), so the limit is $S$. Then $\mathbb{E}[S] = \lim \mathbb{E}[S_n] = 0$ and $\operatorname{Var}(S) = \lim \operatorname{Var}(S_n) = \sum_n \operatorname{Var}(X_n)$.
+For the second part, $\mathbb{E}[(S_n - S_m)^2] = \sum_{m < k \le n} \operatorname{Var}(X_k)$ for $m < n$. So $(S_n)$ is a Cauchy sequence in $L^2$, and it has a limit in $L^2$. By Chebyshev's inequality, convergence in $L^2$ gives convergence in probability. So a subsequence converges almost surely to this limit (@prop:pexp-subsequence), and the limit is $S$. Then $\mathbb{E}[S] = \lim \mathbb{E}[S_n] = 0$ and $\operatorname{Var}(S) = \lim \operatorname{Var}(S_n) = \sum_n \operatorname{Var}(X_n)$.
 :::
 
 The theorem answers the first question of the chapter: the harmonic series with signs converges almost surely, since $\sum_k 1/k^2 < \infty$. Its sum has the variance $\pi^2/6$, as in @ex:slaw-harmonic-law. If the terms do not have the mean $0$, the theorem applies to $X_n - \mathbb{E}[X_n]$. So $\sum_n X_n$ converges almost surely when $\sum_n \mathbb{E}[X_n]$ converges and $\sum_n \operatorname{Var}(X_n) < \infty$.
@@ -47,7 +47,7 @@ The right side tends to $0$ when $\sum_k a_k^2 = \infty$. This is a contradictio
 ::: example ex:slaw-power-signs (The series of the terms $\pm n^{-a}$)
 By @prop:slaw-rademacher, $\sum_n \varepsilon_n n^{-a}$ converges almost surely for $a > \frac12$ and diverges almost surely for $a \le \frac12$. The program computes the sum of the variances $\sum_{n \le N} n^{-2a}$ up to $N = 10^6$: it is $74.8071$ for $a = 0.4$, $5.2761$ for $a = 0.6$ and $1.6449$ for $a = 1$. For $a = 0.4$ it grows like $N^{0.2}/0.2$. For $a = 0.6$ it tends to $\zeta(1.2) = 5.5916$, but slowly: the rest after $N$ is about $N^{-0.2}/0.2 = 0.32$.
 
-At $a = \frac12$ the variance grows like $\log N$, and @fig:slaw-opening shows the spread of the paths growing in the same way. A simulation up to $10^6$ terms cannot tell $a = 0.5$ from $a = 0.6$ with certainty, but the theorem can.
+At $a = \frac12$ the variance grows like $\log N$, and @fig:slaw-opening shows the spread of the paths growing like $\sqrt{\log N}$. A simulation up to $10^6$ terms cannot tell $a = 0.5$ from $a = 0.6$ with certainty, but the theorem can.
 :::
 
 ::: algorithm alg:slaw-random-series (Paths and tails of a random series)

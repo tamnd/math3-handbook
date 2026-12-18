@@ -34,7 +34,7 @@ ALT = ("A histogram over -4 to 4 that is flat at height about " + f"{near0:.2f}"
 @figure("p3-slaw-harmonic", size=(FULL * 0.8, 2.0), aspect="auto", alt=ALT)
 def harmonic(c):
     c.axes(-4, 4, 0, 0.36, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.1, 0.2, 0.3],
-           origin=(0, 0), over=0.02)
+           origin=(-4, 0), over=0.02)
     pts = [(float(edges[0]), 0.0)]
     for i, h in enumerate(dens):
         pts += [(float(edges[i]), float(h)), (float(edges[i + 1]), float(h))]

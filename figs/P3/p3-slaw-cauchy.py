@@ -38,13 +38,13 @@ def clip(pts):
 
 @figure("p3-slaw-cauchy", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def cauchy(a, b):
-    a.axes(0, 5.2, -ZM, ZM, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-ZM, ZM],
-           origin=(0, 0), over=0.08)
+    a.axes(0, 5.2, -ZM, ZM, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-ZM, 0, ZM],
+           origin=(0, -ZM), over=0.45)
     for z in NORM:
-        a.curve(list(zip(LX, z)), color="accent", width=0.6)
+        a.curve(list(zip(LX, z)), color="series1", width=0.6)
     a.caption = "normal"
-    b.axes(0, 5.2, -CLIP, CLIP, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-10, -5, 5, 10],
-           origin=(0, 0), over=0.08)
+    b.axes(0, 5.2, -CLIP, CLIP, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-10, -5, 0, 5, 10],
+           origin=(0, -CLIP), over=0.45)
     for c in CAUCHY:
         b.curve(clip(zip(LX, c)), color="series2", width=0.6)
     b.caption = r"Cauchy, clipped at $\pm 10$"

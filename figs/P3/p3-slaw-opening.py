@@ -44,13 +44,13 @@ ALT = ("Two panels against log10 n from 0 to 5. (a) Twenty curves of the series 
 
 @figure("p3-slaw-opening", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(a, b):
-    a.axes(0, 5.2, -YA, YA, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-YA, YA],
-           origin=(0, 0), over=0.08)
+    a.axes(0, 5.2, -YA, YA, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-YA, 0, YA],
+           origin=(0, -YA), over=0.45)
     for p in A:
-        a.curve(p, color="accent", width=0.45)
+        a.curve(p, color="series1", width=0.45)
     a.caption = r"$\sum_{k \le n} \varepsilon_k / k$"
-    b.axes(0, 5.2, -YB, YB, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-YB, YB],
-           origin=(0, 0), over=0.08)
+    b.axes(0, 5.2, -YB, YB, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-YB, 0, YB],
+           origin=(0, -YB), over=0.45)
     for p in B:
         b.curve(p, color="series2", width=0.45)
     b.caption = r"$\sum_{k \le n} \varepsilon_k / \sqrt{k}$"

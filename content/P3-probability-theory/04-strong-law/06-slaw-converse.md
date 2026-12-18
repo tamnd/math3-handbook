@@ -34,12 +34,12 @@ Fix $C > 0$ and let $Y = |X_1| / C$, so that $\mathbb{E}[Y] = \infty$. By @prop:
 $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \ge 0} \mathbb{P}(Y > n) , $$
 since $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ for $n \le t < n + 1$. The events $A_n = \{|X_n| > C n\}$ have $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$, so $\sum_n \mathbb{P}(A_n) = \infty$. They are independent, so by @thm:borel-cantelli-second, infinitely many of them occur, almost surely.
 
-Now $X_n = S_n - S_{n-1}$, so $|X_n| \le |S_n| + |S_{n-1}|$. On $A_n$ one of the two terms is more than $C n / 2$. So $|S_n| / n > C/2$, or $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$. Hence $\limsup_n |S_n| / n \ge C/2$ almost surely. Take $C = 1, 2, 3, \ldots$ and intersect the countably many events of probability $1$.
+Now $X_n = S_n - S_{n-1}$, so $|X_n| \le |S_n| + |S_{n-1}|$. On $A_n$ one of the two terms is more than $C n / 2$. So $|S_n| / n > C/2$, or $n \ge 2$ and $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$, since $S_0 = 0$. Hence $\limsup_n |S_n| / n \ge C/2$ almost surely. Take $C = 1, 2, 3, \ldots$ and intersect the countably many events of probability $1$.
 :::
 
 With @prop:slaw-iid-truncation, the theorem gives a complete answer for i.i.d. sequences. If $S_n / n$ converges almost surely to a finite limit $c$, then $\mathbb{E}[|X_1|] < \infty$, and then $c = \mathbb{E}[X_1]$. The Cauchy law fails the test, and its running means behave as @ex:slaw-cauchy-means shows.
 
-::: pitfall pit:slaw-symmetric-centre
+::: pitfall pit:slaw-symmetric-centre (A symmetric law need not have a mean)
 A symmetric law has the centre $0$, and it is tempting to estimate the centre by the sample mean. For the Cauchy law this fails, by @thm:slaw-converse. The sample median does converge to the centre for the Cauchy law, by @exr:slaw-cauchy-median. The strong law needs a finite mean, not a symmetric law.
 :::
 

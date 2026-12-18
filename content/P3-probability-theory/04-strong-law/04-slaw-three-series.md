@@ -29,7 +29,7 @@ Sufficiency. Suppose that the three series converge. By (iii) and @thm:slaw-vari
 
 Necessity. Suppose that $\sum_n X_n$ converges almost surely. Then $X_n \to 0$ almost surely, so the event $\{|X_n| > c \text{ for infinitely many } n\}$ has the probability $0$. These events are independent, so by the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) the series (i) converges. As in the sufficiency part, $X_n = Y_n$ for all large $n$, so $\sum_n Y_n$ converges almost surely.
 
-For (iii), we make the means $0$ by a copy. On the product space $(\Omega \times \Omega, \mathbb{P} \otimes \mathbb{P})$ of N6 (@def:fub-product-measure), put $Y_n(\omega, \omega') = Y_n(\omega)$ and $Y'_n(\omega, \omega') = Y_n(\omega')$, and let $Z_n = Y_n - Y'_n$. The $Z_n$ are independent, with the mean $0$, the bound $|Z_n| \le 2c$ and $\operatorname{Var}(Z_n) = 2 \operatorname{Var}(Y_n)$. Both $\sum_n Y_n$ and $\sum_n Y'_n$ converge almost surely, so $\sum_n Z_n$ converges almost surely, and its partial sums $T_n$ are bounded. Choose $\lambda$ with $\mathbb{P}(\sup_n |T_n| \le \lambda) \ge \frac12$. By @lem:slaw-lower-maximal, for each $n$,
+For (iii), we make the means $0$ by a copy. On the product space $(\Omega \times \Omega, \mathbb{P} \otimes \mathbb{P})$ of N6 (@def:fub-product-measure), put $Y_n(\omega, \omega') = Y_n(\omega)$ and $Y'_n(\omega, \omega') = Y_n(\omega')$, and let $Z_n = Y_n - Y'_n$. The $Z_n$ are independent: for finitely many $k$ and $A_k, B_k \in \sigma(X_k)$, the measure $\mathbb{P} \otimes \mathbb{P}$ of $\bigcap_k (A_k \times B_k)$ is $\prod_k \mathbb{P}(A_k) \, \mathbb{P}(B_k)$, and these rectangles form π-systems that generate $\sigma(X_k) \otimes \sigma(X_k)$ (@thm:indep-pi-system). They have the mean $0$, the bound $|Z_n| \le 2c$ and $\operatorname{Var}(Z_n) = 2 \operatorname{Var}(Y_n)$. Both $\sum_n Y_n$ and $\sum_n Y'_n$ converge almost surely, so $\sum_n Z_n$ converges almost surely, and its partial sums $T_n$ are bounded. Choose $\lambda$ with $\mathbb{P}(\sup_n |T_n| \le \lambda) \ge \frac12$. By @lem:slaw-lower-maximal, for each $n$ with $\sum_{k \le n} \operatorname{Var}(Y_k) > 0$,
 $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |T_k| \le \lambda \Big) \le \frac{(\lambda + 2c)^2}{2 \sum_{k \le n} \operatorname{Var}(Y_k)} . $$
 So $\sum_k \operatorname{Var}(Y_k) \le (\lambda + 2c)^2$, and (iii) converges.
 
@@ -41,7 +41,7 @@ The copy $Y'_n$ is a symmetrization: $Z_n = Y_n - Y'_n$ is symmetric, and it has
 ## Worked series
 
 ::: example ex:slaw-random-exponents (Random exponents)
-Let $U_n$ be uniform on $[0, 1]$ and $\varepsilon_n$ fair signs, all independent, and let $X_n = \varepsilon_n n^{-1/2 - U_n}$. Each term lies between $\pm n^{-3/2}$ and $\pm n^{-1/2}$, so the series lies between two series of @ex:slaw-power-signs, one convergent and one divergent.
+Let $U_n$ be uniform on $[0, 1]$ and $\varepsilon_n$ fair signs, all independent, and let $X_n = \varepsilon_n n^{-1/2 - U_n}$. The size of each term lies between $n^{-3/2}$ and $n^{-1/2}$, the terms of two series of @ex:slaw-power-signs, one convergent and one divergent.
 
 Take $c = 1$. Then $|X_n| \le 1$, so (i) is $0$. The law of $X_n$ is symmetric, so $\mathbb{E}[Y_n] = 0$ and (ii) is $0$. For (iii),
 $$ \operatorname{Var}(Y_n) = \mathbb{E}[n^{-1 - 2U_n}] = \int_0^1 n^{-1-2u} \, du = \frac{1 - n^{-2}}{2 n \log n} \quad (n \ge 2) , $$

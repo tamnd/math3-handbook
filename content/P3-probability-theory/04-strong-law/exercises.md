@@ -54,7 +54,7 @@ Let $X_n$ be independent, with $X_n = n^2$ and $X_n = -n^2$ with the probability
 :::
 
 ::: exercise exr:slaw-cauchy-median {level=2}
-Let $X_1, X_2, \ldots$ be i.i.d. standard Cauchy variables, and let $M_n$ be a median of $X_1, \ldots, X_n$: at least half of the values are at most $M_n$, and at least half are at least $M_n$.
+Let $X_1, X_2, \ldots$ be i.i.d. standard Cauchy variables, and let $M_n$ be a median of $X_1, \ldots, X_n$. So at least half of the values are at most $M_n$, and at least half are at least $M_n$.
 
 1. Let $\varepsilon > 0$. Use the strong law for the indicators $\mathbf{1}\{X_k \le \varepsilon\}$ to show that $M_n \le \varepsilon$ for all large $n$, almost surely.
 2. Conclude that $M_n \to 0$ almost surely. Which property of the Cauchy law near $0$ did you use?
@@ -91,7 +91,7 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the mean $0$ and $\mathbb{E}[|X_1|^p] < \i
 :::
 
 ::: exercise exr:slaw-glivenko-free {level=3}
-Let $F$ be a continuous distribution function and $U_1, U_2, \ldots$ i.i.d. uniform on $[0, 1]$.
+Let $F$ be a continuous distribution function and $U_1, U_2, \ldots$ i.i.d. uniform on $(0, 1)$.
 
 1. Use the quantile transform (@prop:pspace-quantile-sample) to show that $X_k = F^{-1}(U_k)$ has the distribution function $F$, and that $X_k \le x$ if and only if $U_k \le F(x)$.
 2. Show that $D_n$ for the $X_k$ and $F$ equals $D_n$ for the $U_k$ and the uniform law, so that the law of $D_n$ does not depend on $F$.
@@ -99,7 +99,7 @@ Let $F$ be a continuous distribution function and $U_1, U_2, \ldots$ i.i.d. unif
 :::
 
 ::: exercise exr:slaw-kolmogorov-1928 {level=4 source=kolmogorov1928}
-Kolmogorov's paper "Über die Summen durch den Zufall bestimmter unabhängiger Größen" of 1928 proves the maximal inequality and the three series theorem. Read it and state its main theorems in the language of this chapter. Compare his proof of the necessity of the three series with the proof of @thm:slaw-three-series by symmetrization. Then state his condition for the strong law of a sequence with different laws, and compare it with @thm:slaw-kolmogorov, which is from his note of 1930.
+Kolmogorov's paper "Über die Summen durch den Zufall bestimmter unabhängiger Größen" of 1928 proves the maximal inequality and the three series theorem. Read it and state its two inequalities and the three series theorem in the language of this chapter. Which statements of this chapter do they become? Then show that the condition $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ of his note of 1930 (@thm:slaw-kolmogorov) gives the strong law through the series theorem.
 :::
 
 ::: exercise exr:slaw-khinchin-1924 {level=4 source=khinchin1924}

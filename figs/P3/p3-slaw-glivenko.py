@@ -45,7 +45,7 @@ def glivenko(a, b, c):
             pts += [(x, k / n), (x, (k + 1) / n)]
             k += 1
         pts.append((1, 1))
-        cv.path(pts, color="accent", width=0.7 if n < 1000 else 0.5)
+        cv.path(pts, color="series1", width=0.7 if n < 1000 else 0.5)
         _, x, y0, y1 = best
         cv.segment((x, x), (x, y1), color="series2", width=1.4)
         cv.caption = rf"$n = {n}$, $D_n = {best[0]:.3f}$"
