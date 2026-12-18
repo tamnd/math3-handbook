@@ -1,0 +1,3 @@
+# The labels of figs/F5/f5-prec-bounded.py in Vietnamese.
+'$\text{first } y > 7 \text{ that is prime: } 11$': '$\text{số nguyên tố đầu tiên } y > 7\text{: } 11$'
+'$\mu y \le 7! + 1\, [\, y > 7 \wedge y \text{ prime} \,] = 11; \quad \text{shaded: primes;} \quad \times\text{: the test fails}$': '$\mu y \le 7! + 1\, [\, y > 7 \wedge y \text{ nguyên tố} \,] = 11; \quad \text{tô màu: số nguyên tố;} \quad \times\text{: phép thử thất bại}$'

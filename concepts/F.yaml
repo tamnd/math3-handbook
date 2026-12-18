@@ -3702,6 +3702,7 @@
     vi: hàm đệ quy nguyên thủy
   forms:
     en: [primitive recursive functions]
+    vi: [các hàm đệ quy nguyên thủy]
   home: F5/03-primitive-recursion/02-prec-recursion
   prerequisites: [initial-function, primitive-recursion]
   mathlib: Nat.Primrec

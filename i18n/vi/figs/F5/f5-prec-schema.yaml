@@ -1,0 +1,2 @@
+# The labels of figs/F5/f5-prec-schema.py in Vietnamese.
+'$h(x, 0) = f(x), \quad h(x, y + 1) = g(x, y, h(x, y)); \quad \text{here } f = \operatorname{zero},\ g(x, y, z) = \operatorname{add}(z, x)$': '$h(x, 0) = f(x), \quad h(x, y + 1) = g(x, y, h(x, y)); \quad \text{ở đây } f = \operatorname{zero},\ g(x, y, z) = \operatorname{add}(z, x)$'
