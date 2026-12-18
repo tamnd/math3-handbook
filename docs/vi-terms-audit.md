@@ -756,3 +756,24 @@ A6 Chapter 3 chose these words. The registry gives môđun xạ ảnh, môđun t
 | projective dimension, derived functor | chiều xạ ảnh, hàm tử dẫn xuất |
 | syzygy theorem | định lý syzygy |
 | flat | phẳng |
+
+A6 Chapter 4 chose these words. The registry gives dạng chuẩn Hermite, nhóm tới hạn and bắn chip (with the form bắn for "fire"), and trị riêng and đa thức monic, as in A2 and A4.
+
+| English | Vietnamese |
+|---|---|
+| row move, column move | phép biến đổi hàng, phép biến đổi cột |
+| minor | định thức con |
+| relation matrix | ma trận quan hệ |
+| lattice (a subgroup of $\mathbb{Z}^n$), sublattice | lưới, lưới con |
+| staircase (shape), pivot column | dạng bậc thang, cột trụ |
+| circulant (matrix) | ma trận tuần hoàn |
+| reduced Laplacian | ma trận Laplace rút gọn |
+| configuration, stable, stabilization | cấu hình, ổn định, phép ổn định hóa |
+| sink (vertex $q$) | đỉnh hút |
+| sandpile | đống cát |
+| recurrent configuration | cấu hình hồi quy |
+| burning test | phép thử đốt cháy |
+| abelian property | tính chất abel |
+| rational form, Jordan form | dạng hữu tỉ, dạng Jordan (as in A4 Chapter 10) |
+| shift operator | toán tử dịch chuyển |
+| Lucas numbers | số Lucas |

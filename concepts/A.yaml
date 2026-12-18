@@ -4144,5 +4144,6 @@
     vi: bắn chip
   forms:
     en: [fire]
+    vi: [bắn]
   home: A6/04-pid-modules-at-work/04-pidm-critical
   prerequisites: [graph-laplacian]
