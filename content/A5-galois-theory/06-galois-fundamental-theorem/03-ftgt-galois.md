@@ -34,7 +34,7 @@ Each $\sigma \in G$ permutes the $\alpha_i$, so it permutes the factors of $g$ a
 :::
 
 ::: figure fig:ftgt-galois-diamond {fig=a5-ftgt-galois-diamond width=0.95}
-The four conditions of @thm:ftgt-galois-equiv and the cycle of implications in its proof. Each arrow uses one earlier result: the bound on automorphisms for (a) ⇒ (c), Artin's theorem for (c) ⇒ (d), a product over an orbit for (d) ⇒ (b), and the product of minimal polynomials for (b) ⇒ (a).
+The four conditions of @thm:ftgt-galois-equiv and the cycle of implications in its proof. Each arrow uses one earlier result. The bound on automorphisms gives (a) ⇒ (c), and Artin's theorem gives (c) ⇒ (d). A product over an orbit gives (d) ⇒ (b), and the product of minimal polynomials gives (b) ⇒ (a).
 :::
 
 Each condition has its use. Condition (a) is how Galois extensions are built: take a polynomial with distinct roots and adjoin them. Condition (c) is a count, and the easiest to check in examples. Condition (d) says that an element fixed by every automorphism lies in $K$, which is how one proves that a number is rational. In characteristic 0 every extension is separable, so there "Galois" means "normal".
@@ -80,7 +80,7 @@ The field $E$ itself need not be Galois over $K$: $\mathbb{Q}(\sqrt[3]{2})$ lies
 If $L/E$ and $E/K$ are Galois, $L/K$ need not be. In $\mathbb{Q} \subset \mathbb{Q}(\sqrt 2) \subset \mathbb{Q}(\sqrt[4]{2})$, both steps have degree 2 and so are Galois, but $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ is not normal (@ex:sepn-not-transitive). It has only two automorphisms, $\sqrt[4]{2} \mapsto \pm\sqrt[4]{2}$, and its degree is 4.
 :::
 
-Every finite separable extension $L/K$ lies in a Galois extension: its normal closure $M$ (@def:sepn-normal-closure) is the splitting field of the product of the minimal polynomials of the generators, which are separable. So $M/K$ is Galois by (a). This is how questions about a field like $\mathbb{Q}(\sqrt[3]{2})$ are answered: we pass to $\mathbb{Q}(\sqrt[3]{2}, \omega)$ and use its group.
+Every finite separable extension $L/K$ lies in a Galois extension. Its normal closure $M$ (@def:sepn-normal-closure) is the splitting field of the product of the minimal polynomials of the generators, which are separable. So $M/K$ is Galois by (a). This is how questions about a field like $\mathbb{Q}(\sqrt[3]{2})$ are answered: we pass to $\mathbb{Q}(\sqrt[3]{2}, \omega)$ and use its group.
 
 ::: check chk:ftgt-galois
 1. Is $\mathbb{Q}(\sqrt 2, i)/\mathbb{Q}$ Galois? Give a polynomial whose splitting field it is.

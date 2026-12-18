@@ -13,7 +13,7 @@ $$ L^H = \{ a \in L : h(a) = a \text{ for every } h \in H \} . $$
 
 $L^H$ is a subfield of $L$. It contains 0 and 1, and if $h(a) = a$ and $h(b) = b$, then $h(a - b) = a - b$, $h(ab) = ab$ and $h(a^{-1}) = a^{-1}$ for $a \neq 0$. If $H \subseteq \operatorname{Gal}(L/K)$, then $K \subseteq L^H$, so $L^H$ is an intermediate field of $L/K$. The fixed field of a set is the fixed field of the subgroup it generates, so we may take $H$ to be a subgroup.
 
-Fixing elements is the same idea as the fixed points of a group action (A3, @def:act-fixed-points): the group $H$ acts on the set $L$, and $L^H$ is the set of points fixed by all of $H$. What is new is that the set of fixed points is a field.
+Fixing elements is the same idea as the fixed points of a group action (A3, @def:act-fixed-points). The group $H$ acts on the set $L$, and $L^H$ is the set of points fixed by all of $H$. What is new is that the set of fixed points is a field.
 
 We now have two maps between the subgroups $H$ of $G = \operatorname{Gal}(L/K)$ and the intermediate fields $E$ of $L/K$:
 $$ H \longmapsto L^H, \qquad E \longmapsto \operatorname{Gal}(L/E) . $$
@@ -50,7 +50,7 @@ Is $L^H$ larger than $\mathbb{Q}(\sqrt{-7})$? Its degree over $\mathbb{Q}$ is no
 The proof of Artin's theorem uses linear algebra over $L$, and it starts from a statement about maps from a group to a field.
 
 ::: definition def:ftgt-character (Character)
-Let $G$ be a group and $L$ a field. A **character of a group into a field** $L$ is a group homomorphism $\chi \colon G \to L^\times$ to the multiplicative group of $L$.
+Let $G$ be a group and $L$ a field. A **character of a group** $G$ into $L$ is a group homomorphism $\chi \colon G \to L^\times$ to the multiplicative group of $L$.
 :::
 
 Every field homomorphism $\sigma \colon L \to M$ restricts to a character $L^\times \to M^\times$, since $\sigma(ab) = \sigma(a)\sigma(b)$ and $\sigma(a) \neq 0$ for $a \neq 0$. Characters with values in $L$ can be added and multiplied by elements of $L$, as functions $G \to L$. A relation among characters is an equation $c_1\chi_1 + \dots + c_n\chi_n = 0$ with $c_i \in L$, which means $\sum c_i\chi_i(g) = 0$ for every $g \in G$. The next theorem, the **independence of characters**, says that there is no relation but the trivial one.

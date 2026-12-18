@@ -41,7 +41,7 @@ Conversely, suppose $H$ is normal, and let $\sigma \in G$. By @prop:ftgt-conjuga
 In either case $\sigma(E) = E$ for every $\sigma \in G$, so the restriction $\sigma|_E$ lies in $\operatorname{Gal}(E/K)$. Restriction respects composition, so it is a homomorphism $G \to \operatorname{Gal}(E/K)$. Its kernel is the set of $\sigma$ that fix $E$, which is $H$. By the first isomorphism theorem (A3, @thm:hom-first-isomorphism), the image has order $\lvert G\rvert/\lvert H\rvert = [E : K]$. Since $E/K$ is Galois, $\lvert\operatorname{Gal}(E/K)\rvert = [E : K]$ too, so restriction is onto, and $\operatorname{Gal}(E/K) \cong G/H$.
 :::
 
-The theorem turns the lattice of intermediate fields into the [[subgroup-lattice|lattice of subgroups]] of $G$ (A3, @def:cos-subgroup-lattice), turned upside down. The trivial group goes to $L$ and $G$ goes to $K$. A field of degree $d$ over $K$ goes to a subgroup of index $d$, and a step of degree $d$ in a chain of fields becomes a step of index $d$ in the chain of subgroups.
+The theorem turns the lattice of intermediate fields into the [[subgroup-lattice|lattice of subgroups]] of $G$ (A3, @def:cos-subgroup-lattice), turned upside down. The trivial group goes to $L$ and $G$ goes to $K$. A field of degree $d$ over $K$ goes to a subgroup of index $d$. A step of degree $d$ in a chain of fields becomes a step of index $d$ in the chain of subgroups.
 
 ## The quotient
 
@@ -66,7 +66,7 @@ For the first, an automorphism fixes $E_1E_2$ exactly when it fixes $E_1$ and $E
 For example, in $\mathbb{Q}(\theta, \omega)$ the fields $\mathbb{Q}(\theta)$ and $\mathbb{Q}(\omega)$ have the groups $\langle\kappa\rangle$ and $\langle\rho\rangle$. These intersect in $\{1\}$ and generate $S_3$, so $\mathbb{Q}(\theta)\mathbb{Q}(\omega) = L$ and $\mathbb{Q}(\theta) \cap \mathbb{Q}(\omega) = \mathbb{Q}$.
 
 ::: pitfall pit:ftgt-needs-galois (The correspondence needs a Galois extension)
-For an extension that is not Galois, the two maps are not inverse bijections. $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ has two intermediate fields, $\mathbb{Q}$ and $\mathbb{Q}(\sqrt[3]{2})$, but its group is trivial, with one subgroup. The cure is to pass to the normal closure, here $\mathbb{Q}(\sqrt[3]{2}, \omega)$, and to read off the fields of $\mathbb{Q}(\sqrt[3]{2})$ as the fields that contain $\mathbb{Q}$ and lie in it, that is the subgroups that contain $\langle\kappa\rangle$.
+For an extension that is not Galois, the two maps are not inverse bijections. $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ has two intermediate fields, $\mathbb{Q}$ and $\mathbb{Q}(\sqrt[3]{2})$, but its group is trivial, with one subgroup. The cure is to pass to the normal closure, here $\mathbb{Q}(\sqrt[3]{2}, \omega)$. The fields of $\mathbb{Q}(\sqrt[3]{2})$ are then the fields that lie in it, and they match the subgroups that contain $\langle\kappa\rangle$.
 :::
 
 ::: check chk:ftgt-fundamental
