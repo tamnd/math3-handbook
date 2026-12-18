@@ -1,0 +1,12 @@
+key: trefethenschreiber1990
+type: article
+authors: [Lloyd N. Trefethen, Robert S. Schreiber]
+title: Average-case stability of Gaussian elimination
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 11
+number: 3
+year: 1990
+pages: 335-360
+doi: 10.1137/0611023
+open: false
+note: Measures the growth factor of random matrices under partial and complete pivoting, about n^(2/3) and n^(1/2), and explains why large growth is rare.

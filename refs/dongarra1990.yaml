@@ -1,0 +1,12 @@
+key: dongarra1990
+type: article
+authors: [Jack J. Dongarra, Jeremy Du Croz, Sven Hammarling, Iain S. Duff]
+title: A set of level 3 basic linear algebra subprograms
+journal: ACM Transactions on Mathematical Software
+volume: 16
+number: 1
+year: 1990
+pages: 1-17
+doi: 10.1145/77626.79170
+open: false
+note: The level-3 BLAS, the matrix-matrix operations on which blocked LU, Cholesky and QR are built.

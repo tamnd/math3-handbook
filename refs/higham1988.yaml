@@ -1,0 +1,12 @@
+key: higham1988
+type: article
+authors: [Nicholas J. Higham]
+title: FORTRAN codes for estimating the one-norm of a real or complex matrix, with applications to condition estimation
+journal: ACM Transactions on Mathematical Software
+volume: 14
+number: 4
+year: 1988
+pages: 381-396
+doi: 10.1145/50063.214386
+open: false
+note: Algorithm 674, the form of Hager's estimator with an extra test vector that LAPACK uses.
