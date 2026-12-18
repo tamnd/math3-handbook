@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/03-submersions-immersions/exercises.md
-source_hash: "c8449ec1"
+source_hash: "744c69b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,14 +63,14 @@ Không gian xạ ảnh phức $\mathbb{C}P^n$ là tập các đường thẳng p
 :::
 
 ::: exercise exr:sie-compact-no-submersion {level=3}
-Cho $M$ compact và $N$ liên thông, với $\dim M = \dim N$, và cho $F \colon M \to N$ là một phép dìm. Chứng minh rằng $F$ là toàn ánh, $N$ compact, và mỗi thớ $F^{-1}(q)$ là hữu hạn. Suy ra không có phép dìm nào từ $S^2$ vào $\mathbb{R}^2$, và không có phép dìm nào từ $T^2$ vào $S^1 \times \mathbb{R}$.
+Cho $M$ compact, khác rỗng và $N$ liên thông, với $\dim M = \dim N$, và cho $F \colon M \to N$ là một phép dìm. Chứng minh rằng $F$ là toàn ánh, $N$ compact, và mỗi thớ $F^{-1}(q)$ là hữu hạn. Suy ra không có phép dìm nào từ $S^2$ vào $\mathbb{R}^2$, và không có phép dìm nào từ $T^2$ vào $S^1 \times \mathbb{R}$.
 :::
 
 ::: exercise exr:sie-hopf {level=4 source=hopf1931}
 Hopf đã chứng minh rằng hai thớ bất kỳ của $H$ móc vào nhau. Làm việc trong hình chiếu nổi của @fig:sie-hopf. Cho $D$ là đĩa đơn vị mở của mặt phẳng $x_3 = 0$, có biên là thớ trên $N$.
 
 1. Chứng minh rằng thớ trên cực nam cắt $D$ đúng một lần, tại gốc tọa độ.
-2. Cho $q \ne N$ và $\varphi_N(q) = a$. Thớ trên $q$ là $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$. Chứng minh rằng nó cắt mặt phẳng $x_3 = 0$ tại $t = \pm\pi/2$, và đúng một trong hai điểm này nằm trong $D$.
+2. Cho $q$ khác $N$ và khác cực nam, và cho $\varphi_N(q) = a$. Thớ trên $q$ là $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$. Chứng minh rằng nó cắt mặt phẳng $x_3 = 0$ tại $t = \pm\pi/2$, và đúng một trong hai điểm này nằm trong $D$.
 3. Số móc nối của hai đường tròn rời nhau trong $\mathbb{R}^3$ đếm có dấu các điểm mà một đường cắt qua một mặt có biên là đường kia. Chứng minh rằng giao điểm ở phần 2 là giao hoành, và suy ra thớ trên $q$ và thớ trên $N$ có số móc nối $\pm 1$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "2ff17568"
+source_hash: "ce09db98"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,8 @@ Máy tính tìm hạng của $dF_p$ từ ma trận Jacobi trong bản đồ. H�
 :::
 
 ```go file=examples/G4/rank/rank.go region=rank
-// Rank returns the numerical rank of a: the number of its singular values above tol times the largest one.
+// Rank returns the numerical rank of a: the number of its singular values above tol times the larger of 1 and the
+// largest singular value.
 func Rank(a [][]float64, tol float64) int {
     sv := SingularValues(a)
     r := 0
