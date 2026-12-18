@@ -4,7 +4,7 @@ title: The critical group of a graph
 
 ## Chips on a graph
 
-Let $G$ be a connected graph with the vertices $1, \dots, n$, without loops, and let $L$ be its [[graph-laplacian|Laplacian matrix]] (@def:graph-laplacian): $L = D - A$, with the degrees on the diagonal and $-1$ for each edge. Place a number of chips on each vertex. A vector $c \in \mathbb{Z}^n$ records the numbers, and we call it a configuration.
+Let $G$ be a connected graph with the vertices $1, \dots, n$, without loops, and let $L$ be its [[graph-laplacian|Laplacian matrix]] (@def:graph-laplacian): $L = D - A$, with the degrees on the diagonal and $-1$ for each edge. Place some chips on each vertex. A vector $c \in \mathbb{Z}^n$ records the numbers, and we call it a configuration.
 
 ::: definition def:pidm-chip-firing (Chip firing)
 To **fire** a vertex $v$ of $G$ is to move one chip from $v$ along each edge at $v$: $v$ loses $\deg v$ chips, and each neighbour of $v$ gains one. On configurations, firing $v$ is the map $c \mapsto c - Le_v$. A process of repeated firing is called **chip firing**.
@@ -106,7 +106,7 @@ Suppose that a run goes on forever. The vertices other than $q$ hold at most the
 The stable configuration that a run ends at does not depend on the order of the firings, and neither does the number of times each vertex fires. This is the abelian property of Dhar [@dhar1990], and we do not prove it here.
 
 ::: definition def:pidm-recurrent (Recurrent configuration)
-A stable configuration $c$ on the vertices $v \neq q$ is **recurrent** when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
+A stable configuration $c$ on the vertices $v \neq q$ is *recurrent* when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
 :::
 
 This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when it has at least as many chips as it has edges that the fire has not yet reached, and $c$ is recurrent when the fire reaches every vertex. Dhar showed that these are the configurations that return again and again when chips are added at random and the result is stabilized, which explains the name.

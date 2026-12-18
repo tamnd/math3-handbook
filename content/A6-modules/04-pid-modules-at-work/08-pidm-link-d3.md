@@ -2,9 +2,9 @@
 title: Spanning trees in D3
 ---
 
-## Spanning trees in D3 {#sec:pidm-link-d3 link=D3}
+## Spanning trees in D3 {#sec:pidm-d3-link link=D3}
 
-This section links the chapter to the graph theory volume, and the rest of the book does not depend on it. D3, Chapter 10 proves the [[matrix-tree-theorem|matrix-tree theorem]] of Kirchhoff (@thm:gmx-matrix-tree): for a connected graph $G$ and any vertex $v$, the determinant $\det L_v$ of the reduced Laplacian is the number $\tau(G)$ of [[spanning-tree|spanning trees]] of $G$, the trees inside $G$ that contain all its vertices. With @thm:pidm-critical-order this gives
+This section links the chapter to the graph theory volume, and the rest of the book does not depend on it. D3, Chapter 10 proves the [[matrix-tree-theorem|matrix-tree theorem]] of Kirchhoff (@thm:gmx-matrix-tree): for a connected graph $G$ and any vertex $v$, the determinant $\det L_v$ of the reduced Laplacian is the number $\tau(G)$ of spanning trees of $G$, the trees inside $G$ that contain all its vertices. With @thm:pidm-critical-order this gives
 $$ |K(G)| = \det L_q = \tau(G) . $$
 So the critical group is a group whose order is the number of spanning trees, and by @thm:pidm-recurrent-group the recurrent configurations of the sandpile are as many as the spanning trees.
 

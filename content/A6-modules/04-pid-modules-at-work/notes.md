@@ -12,7 +12,7 @@ The critical group came from physics. Dhar studied in 1990 a model of a sandpile
 
 ## Where it goes
 
-Chapter 5 computes tensor products of abelian groups from their invariant factors. A7 proves @thm:proj-steinitz for every Dedekind domain, which completes the picture of @sec:pidm-beyond, and T2 uses it for rings of integers. D3 proves the matrix-tree theorem, which @sec:pidm-link-d3 joins to this chapter.
+Chapter 5 computes tensor products of abelian groups from their invariant factors. A7 proves @thm:proj-steinitz for every Dedekind domain, which completes the picture of @sec:pidm-beyond, and T2 uses it for rings of integers. D3 proves the matrix-tree theorem, which the last section of this chapter joins to the critical group.
 
 In Mathlib [@mathlib2026], `Module.Basis.SmithNormalForm` and `Submodule.smithNormalForm` give a basis of a free module over a principal ideal domain that is adapted to a submodule, the content of @thm:snf-smith. `ZMod.chineseRemainder` is the ring isomorphism of @exr:pidm-lean, and `Matrix.aeval_self_charpoly` is the Cayley-Hamilton theorem. The Hermite normal form and the critical group of a graph are not in Mathlib yet.
 

@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:pidm-critical
 1. With the vertices $1, 2, 3$ in a row and $q = 3$, $L_q = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$ has determinant $1$, so $K = 0$.
-2. $L_q = \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$, with determinant $3$. Both vertices have degree $2$, so the stable configurations are $(0, 0)$, $(1, 0)$, $(0, 1)$ and $(1, 1)$. The test adds $(1, 1)$. From $(1, 1)$ we get $(2, 2)$, then $(0, 3)$, then $(1, 1)$, each vertex fires once. From $(0, 1)$ we get $(1, 2)$, $(2, 0)$, $(0, 1)$. The case $(1, 0)$ is the same, and $(0, 0)$ gives $(1, 1)$, which is stable. So $3$ are recurrent, as $|K(K_3)| = 3$.
+2. $L_q = \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$, with determinant $3$. Both vertices have degree $2$, so the stable configurations are $(0, 0)$, $(1, 0)$, $(0, 1)$ and $(1, 1)$. The test adds $(1, 1)$. From $(1, 1)$ we get $(2, 2)$, then $(0, 3)$, then $(1, 1)$, and each vertex fires once. From $(0, 1)$ we get $(1, 2)$, $(2, 0)$, $(0, 1)$. The case $(1, 0)$ is the same, and $(0, 0)$ gives $(1, 1)$, which is stable. So $3$ are recurrent, as $|K(K_3)| = 3$.
 3. Firing $v$ changes $c$ by $-Le_v$, so firing all vertices changes it by $-L\mathbf{1} = 0$, since each row of $L$ adds up to $0$.
 :::
 
@@ -127,7 +127,7 @@ An integer solution is a solution modulo every $N$. Conversely, let $D = PAQ$ be
 :::
 
 ::: solution exr:pidm-recurrence-module
-1. $(x^j \cdot u)_i = u_{i+j}$. For $i, j < d$ this is $0$ when $i + j < d - 1$ and $1$ when $i + j = d - 1$. So the $d \times d$ matrix of the first $d$ terms of $u, x \cdot u, \dots, x^{d-1} \cdot u$ is triangular with $1$ on the antidiagonal, and it is invertible. A sequence in $S_f$ is fixed by its first $d$ terms, so these $d$ vectors are a basis.
+1. $(x^j \cdot u)_i = u_{i+j}$. For $i, j < d$ this is $0$ when $i + j < d - 1$ and $1$ when $i + j = d - 1$. So the $d \times d$ matrix of the first $d$ terms of $u, x \cdot u, \dots, x^{d-1} \cdot u$ has $1$ on the antidiagonal and $0$ above it, so its determinant is $\pm 1$ and it is invertible. A sequence in $S_f$ is fixed by its first $d$ terms, so these $d$ vectors are a basis.
 2. The map $g \mapsto g \cdot u$ is $k[x]$-linear and onto $S_f$ by part 1. It kills $f$, since $u \in S_f$, so it factors through $k[x]/(f)$. Both spaces have dimension $d$, so the map $k[x]/(f) \to S_f$ is an isomorphism.
 3. The annihilator of $k[x]/(f)$ is $(f)$.
 :::
