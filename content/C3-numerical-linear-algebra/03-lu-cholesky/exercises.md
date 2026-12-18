@@ -11,7 +11,7 @@ Let $A = \begin{pmatrix} 4 & 3 \\ 6 & 3 \end{pmatrix}$.
 :::
 
 ::: exercise exr:luc-blocked-cost {level=1}
-Let $n = k b$, and count the flops of right-looking blocked LU of @sec:luc-lu to leading order. At the step that starts with an active block of order $m$, the panel has $m$ rows and $b$ columns, the solve for $U_{12}$ has $m - b$ right sides, and the update is a product with inner dimension $b$.
+Let $n = k b$, and count the flops of right-looking blocked LU of @sec:luc-lu to leading order. Consider the step that starts with an active block of order $m$. The panel has $m$ rows and $b$ columns, the solve for $U_{12}$ has $m - b$ right sides, and the update is a product with inner dimension $b$.
 
 1. Show that the panels cost about $\frac{1}{2} n^{2} b$ flops in all, and that the solves cost about the same.
 2. Show that the updates cost $\frac{2}{3} n^{3} - n^{2} b$ flops up to terms of order $n b^{2}$.
@@ -115,7 +115,7 @@ Consider the right-looking blocked LU of @sec:luc-lu with partial pivoting insid
 ::: exercise exr:luc-rook-search {level=3}
 1. Let $B$ be the upper bidiagonal matrix of order 4 with $b_{ii} = 2i - 1$ and $b_{i, i + 1} = 2i$. Run the rook search of @def:luc-rook at the first step, counting the first scan of column 1 as one scan. Show that it needs 8 scans.
 2. Prove that the search at a step with an active block of order $m$ needs at most $2m$ scans.
-3. Deduce that rook pivoting needs at most about $\frac{2}{3} n^{3}$ comparisons for a matrix of order $n$, and give the order $n$ case of the matrix of part 1 that attains $2n$ scans at the first step.
+3. Deduce that rook pivoting needs at most about $\frac{2}{3} n^{3}$ comparisons for a matrix of order $n$. Give the order $n$ case of the matrix of part 1 that attains $2n$ scans at the first step.
 :::
 
 ::: exercise exr:luc-complete-conjecture {level=4 source=higham2002}

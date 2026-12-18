@@ -11,7 +11,7 @@ $$ A = \begin{pmatrix} a_{11} & w^{\mathsf T} \\ v & A_{22} \end{pmatrix} = \beg
 Multiply out to check: the block $(2, 2)$ of the product is $v w^{\mathsf T}/a_{11} + A_{22} - v w^{\mathsf T}/a_{11} = A_{22}$. The first column of $L$ is $(1, v/a_{11})$, the first row of $U$ is $(a_{11}, w^{\mathsf T})$, and the rest of the factorization is the factorization of the matrix $A_{22} - v w^{\mathsf T}/a_{11}$ of order $n - 1$. This matrix is the Schur complement of $a_{11}$, the subject of @sec:luc-schur. Each step subtracts an outer product, a matrix of rank one, from the active block. @fig:luc-outer-product shows the active block shrinking.
 
 ::: figure fig:luc-outer-product {fig=c3-luc-outer-product width=0.95}
-Three steps of the outer product form on a matrix of order 6. At step $k$ the pivot (accent) is $u_{kk}$, the column below it becomes column $k$ of $L$ (light), the row to its right becomes row $k$ of $U$ (light), and the active block below and to the right (grey) receives the update $-\ell_k u_k^{\mathsf T}$ of rank one. The entries in white are final.
+Three steps of the outer product form on a matrix of order 6. At step $k$ the pivot (accent) is $u_{kk}$. The column below it becomes column $k$ of $L$ (light), and the row to its right becomes row $k$ of $U$ (light). The active block below and to the right (grey) receives the update $-\ell_k u_k^{\mathsf T}$ of rank one. The entries in white are final.
 :::
 
 In code the step is two loops over the active block. The function `Factor` of the package `lu` runs them for every pivoting strategy, after the row and column exchanges of the step, and keeps the largest entry for the growth factor.

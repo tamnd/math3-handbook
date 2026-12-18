@@ -14,7 +14,7 @@ The estimators in use give a lower bound. A lower bound that is often exact is g
 
 W. Hager found that the 1-norm suits the task [@hager1984]. Let $B$ be a matrix of order $n$, in our use $B = A^{-1}$, and consider the function
 $$ f(x) = \lVert B x \rVert_1 \quad \text{on the ball} \quad \lVert x \rVert_1 \le 1 . $$
-The function $f$ is convex, and its largest value on the ball is $\lVert B \rVert_1$. The ball is the convex hull of the $2n$ vectors $\pm e_j$, a convex function on a polytope has its largest value at a vertex, and $f(\pm e_j) = \lVert B e_j \rVert_1$ is the sum of the absolute values of column $j$. So the task is to maximize a convex function on a polytope. Hager climbs it by its gradient. Let $y = B x$, let $\xi$ be the vector of the signs of $y$, with $\xi_i = 1$ when $y_i = 0$, and let $z = B^{\mathsf T} \xi$. Then $\lVert \xi \rVert_\infty = 1$, so for every $x'$
+The function $f$ is convex, and its largest value on the ball is $\lVert B \rVert_1$. The ball is the convex hull of the $2n$ vectors $\pm e_j$, and a convex function on a polytope has its largest value at a vertex. Here $f(\pm e_j) = \lVert B e_j \rVert_1$ is the sum of the absolute values of column $j$. So the task is to maximize a convex function on a polytope. Hager climbs it by its gradient. Let $y = B x$, let $\xi$ be the vector of the signs of $y$, with $\xi_i = 1$ when $y_i = 0$, and let $z = B^{\mathsf T} \xi$. Then $\lVert \xi \rVert_\infty = 1$, so for every $x'$
 $$ f(x') \ge \xi^{\mathsf T} B x' = z^{\mathsf T} x' , \qquad f(x) = \xi^{\mathsf T} B x = z^{\mathsf T} x . $$ {#eq:luc-hager-linear}
 The linear function $z^{\mathsf T} x'$ lies below $f$ and touches it at $x$. Its largest value on the ball is $\lVert z \rVert_\infty$, at a vertex $e_j$ or $-e_j$.
 
@@ -76,7 +76,7 @@ In exact arithmetic, @alg:luc-hager has these properties.
 3. If no entry of $y = B x$ is 0, the signs of $B x'$ equal those of $y$ for every $x'$ near $x$, and then $f(x') = \xi^{\mathsf T} B x' = z^{\mathsf T} x'$. By the stop test, $z^{\mathsf T} x' \le \lVert z \rVert_\infty \lVert x' \rVert_1 \le z^{\mathsf T} x = f(x)$ for every such $x'$ in the ball.
 :::
 
-A local maximum need not be the global one, and part 3 says nothing when $B x$ has a zero entry. So the estimate can be too small. N. Higham refined the method for LAPACK: he stops when the vector of signs repeats, and he compares the result with $\lVert B v \rVert_1 / \lVert v \rVert_1$ for one more vector $v$ with entries of alternating sign and growing size, which guards against the known bad cases [@higham1988].
+A local maximum need not be the global one, and part 3 says nothing when $B x$ has a zero entry. So the estimate can be too small. N. Higham refined the method for LAPACK. He stops when the vector of signs repeats. He also compares the result with $\lVert B v \rVert_1 / \lVert v \rVert_1$ for one more vector $v$ with entries of alternating sign and growing size, which guards against the known bad cases [@higham1988].
 
 @fig:luc-hager shows the method on the matrix $B = \begin{pmatrix} 1 & 2 \\ -3 & 1 \end{pmatrix}$, with $\lVert B \rVert_1 = 4$. From $x = (\frac12, \frac12)$ we get $y = (\frac32, -1)$, $\gamma = \frac52$, $\xi = (1, -1)$ and $z = (4, 1)$. Since $\lVert z \rVert_\infty = 4 > z^{\mathsf T} x = \frac52$, the method moves to $e_1$. There $y = (1, -3)$, $\gamma = 4$, $\xi = (1, -1)$ and $z = (4, 1)$ again, and $z^{\mathsf T} e_1 = 4 = \lVert z \rVert_\infty$, so it stops with the exact norm.
 

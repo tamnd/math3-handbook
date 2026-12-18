@@ -1418,3 +1418,49 @@
     vi: [Độ chính xác hỗn hợp]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [half-precision, iterative-refinement]
+# Chapter 3 LU factorization, pivoting and Cholesky
+- id: blocked-algorithm
+  term:
+    en: blocked algorithm
+  forms:
+    en: [blocked algorithms, blocked LU]
+  home: C3/03-lu-cholesky/02-luc-lu
+  prerequisites: [lu-factorization, matrix-product]
+- id: blas
+  term:
+    en: BLAS
+  forms:
+    en: [level-3 BLAS, level 3 BLAS, Basic Linear Algebra Subprograms]
+  home: C3/03-lu-cholesky/02-luc-lu
+  prerequisites: [matrix-product]
+- id: rook-pivoting
+  term:
+    en: rook pivoting
+  home: C3/03-lu-cholesky/03-luc-pivoting
+  prerequisites: [partial-pivoting, complete-pivoting, pivot-growth-factor]
+- id: schur-complement
+  term:
+    en: Schur complement
+  forms:
+    en: [Schur complements]
+  home: C3/03-lu-cholesky/04-luc-schur
+  prerequisites: [lu-factorization]
+- id: ldlt-factorization
+  term:
+    en: LDLᵀ factorization
+  forms:
+    en: [LDLT factorization, LDLᵀ factorizations]
+  home: C3/03-lu-cholesky/05-luc-symmetric
+  prerequisites: [symmetric-matrix, cholesky-factorization]
+- id: bunch-kaufman-pivoting
+  term:
+    en: Bunch-Kaufman pivoting
+  home: C3/03-lu-cholesky/05-luc-symmetric
+  prerequisites: [ldlt-factorization, pivot-growth-factor]
+- id: condition-estimator
+  term:
+    en: condition estimator
+  forms:
+    en: [condition estimators, condition estimation]
+  home: C3/03-lu-cholesky/06-luc-estimate
+  prerequisites: [condition-number, lu-factorization]

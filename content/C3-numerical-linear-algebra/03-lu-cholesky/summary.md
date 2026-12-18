@@ -8,7 +8,7 @@ title: Summary
 - The Schur complement $S = A_{22} - A_{21} A_{11}^{-1} A_{12}$ is the active block after $k$ steps of elimination. It gives $\det A = \det A_{11} \det S$, and it keeps positive definiteness and strict diagonal dominance (@def:luc-schur-complement, @prop:luc-schur-det, @thm:luc-schur-spd, @prop:luc-dominance-kept).
 - A symmetric indefinite matrix has the factorization $P A P^{\mathsf T} = L D L^{\mathsf T}$ with blocks of order 1 and 2 in $D$. Bunch-Kaufman pivoting chooses them with the constant $\alpha = (1 + \sqrt{17})/8$, searches at most two columns at each step, and has $\rho_n \le 2.57^{n - 1}$ (@def:luc-ldlt, @def:luc-bunch-kaufman, @eq:luc-alpha, @thm:luc-bunch-kaufman-growth).
 - A condition estimator gives a lower bound for $\lVert A^{-1} \rVert$ in $O(n^{2})$ operations once $A$ is factored. Hager's method climbs a convex function over the unit ball of the 1-norm and is often exact (@def:luc-condition-estimator, @alg:luc-hager, @thm:luc-hager).
-- Iterative refinement with LU factors in the precision $u_f$ and residuals in the precision $u$ converges when $u_f \kappa(A)$ is well below 1, and it reaches the accuracy of a backward stable solve in the precision $u$ (@alg:luc-mixed-refinement, @thm:luc-mixed-refinement, @fig:luc-refinement).
+- Iterative refinement with LU factors in the precision $u_f$ and residuals in the precision $u$ converges when $u_f \kappa(A)$ is well below 1. It reaches the accuracy of a backward stable solve in the precision $u$ (@alg:luc-mixed-refinement, @thm:luc-mixed-refinement, @fig:luc-refinement).
 
 ## Symbols
 
@@ -22,4 +22,3 @@ title: Summary
 | $\lambda$, $\sigma$ | the largest entries off the diagonal in column $k$ and in column $r$ of the active block, in Bunch-Kaufman pivoting | @sec:luc-symmetric |
 | $\gamma$ | the estimate of $\lVert B \rVert_1$ in Hager's method | @sec:luc-estimate |
 | $u_f$ | the unit roundoff of the precision in which the factors are computed | @sec:luc-refinement |
-| $\eta$, $\varphi$, $\psi$ | the bounds on the errors of the solve, the residual and the update in one step of refinement | @sec:luc-refinement |

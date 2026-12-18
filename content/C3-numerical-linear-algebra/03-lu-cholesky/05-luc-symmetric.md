@@ -6,7 +6,7 @@ A symmetric matrix has half as many independent entries as a general one, and it
 
 ## The LDLᵀ factorization
 
-Row exchanges alone destroy the symmetry. A symmetric exchange, of rows $i$ and $j$ together with columns $i$ and $j$, keeps it: $P A P^{\mathsf T}$ is symmetric for every permutation matrix $P$.
+Row exchanges without the matching column exchanges destroy the symmetry. A symmetric exchange, of rows $i$ and $j$ together with columns $i$ and $j$, keeps it: $P A P^{\mathsf T}$ is symmetric for every permutation matrix $P$.
 
 ::: definition def:luc-ldlt (LDLᵀ factorization)
 An **LDLᵀ factorization** of a symmetric matrix $A$ is $P A P^{\mathsf T} = L D L^{\mathsf T}$, where $P$ is a permutation matrix, $L$ is unit lower triangular, and $D$ is symmetric and block diagonal with blocks of order 1 or 2. When $D$ has a block of order 2 in rows $k$ and $k + 1$, the entry $l_{k + 1, k}$ of $L$ is 0.
@@ -34,7 +34,7 @@ J. R. Bunch and L. Kaufman found a strategy that searches at most two columns at
 $$ \alpha = \frac{1 + \sqrt{17}}{8} \approx 0.6404 . $$ {#eq:luc-alpha}
 
 ::: definition def:luc-bunch-kaufman (Bunch-Kaufman pivoting)
-At step $k$ of the LDLᵀ factorization of a symmetric matrix, let $\lambda$ be the largest absolute value of the entries below the diagonal in column $k$ of the active block, and let $r$ be the row of such an entry. If $\lambda = 0$, the column is already eliminated, and $a_{kk}$ is a pivot of order 1. Otherwise let $\sigma$ be the largest absolute value of the entries off the diagonal in column $r$. **Bunch-Kaufman pivoting** takes:
+At step $k$ of the LDLᵀ factorization of a symmetric matrix, let $\lambda$ be the largest absolute value of the entries below the diagonal in column $k$ of the active block. Let $r$ be the row of such an entry. If $\lambda = 0$, the column is already eliminated, and $a_{kk}$ is a pivot of order 1. Otherwise let $\sigma$ be the largest absolute value of the entries off the diagonal in column $r$. **Bunch-Kaufman pivoting** takes:
 
 1. the pivot $a_{kk}$ of order 1 if $\lvert a_{kk} \rvert \ge \alpha \lambda$;
 2. else the pivot $a_{kk}$ of order 1 if $\lvert a_{kk} \rvert \sigma \ge \alpha \lambda^{2}$;
@@ -94,7 +94,7 @@ The number $\alpha$ of @eq:luc-alpha solves $4 \alpha^{2} - \alpha - 1 = 0$, and
 The bound is larger than the $2^{n - 1}$ of partial pivoting, and, as there, the matrices of practice stay far from it. The test `TestBunchKaufman` factors random symmetric matrices $B + B^{\mathsf T}$, with $B$ standard normal. For $n = 5$, 20 and 100 it finds 1, 4 and 25 pivots of order 2, the growth factors 2.18, 2.78 and 11.4, and $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ equal to $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ and $3.5 \cdot 10^{-14}$. @fig:luc-bunch-kaufman shows where the steps of the factorization of order 100 fall among the four cases. N. Higham proved that the factorization with this pivoting is normwise backward stable [@higham2002, Chapter 11].
 
 ::: figure fig:luc-bunch-kaufman {fig=c3-luc-bunch-kaufman width=0.9}
-The steps of Bunch-Kaufman pivoting on a random symmetric matrix of order 100, in the plane of $\lambda/\sigma$ (horizontal) and $\lvert a_{kk} \rvert/\lambda$ (vertical). Above the line at $\alpha$ the step takes case 1. Between that line and the line $\lvert a_{kk} \rvert/\lambda = \alpha \lambda/\sigma$ it takes case 2. Below both lines it takes case 3 (grey circles) or case 4 (accent dots), according to $a_{rr}$.
+The steps of Bunch-Kaufman pivoting on a random symmetric matrix of order 100, in the plane of $\lambda/\sigma$ (horizontal) and $\lvert a_{kk} \rvert/\lambda$ (vertical). Above the line at $\alpha$ the step takes case 1. Between that line and the line $\lvert a_{kk} \rvert/\lambda = \alpha \lambda/\sigma$ it takes case 2. Below both lines it takes case 3 (grey circles) or case 4 (accent dots), according to $a_{rr}$. The black dots are the steps of cases 1 and 2.
 :::
 
 One weakness remains. The bound concerns the entries of the Schur complements, not the entries of $L$. In case 2 the multipliers $a_{ik}/a_{kk}$ can be as large as $\sigma/(\alpha \lambda)$, which has no bound. C. Ashcraft, R. Grimes and J. Lewis showed that large entries of $L$ can spoil the solution, and they proposed a rook search for the pivot of order 2, which bounds the entries of $L$ by $\max(1/\alpha, 1/(1 - \alpha))$ [@ashcraft1998]. LAPACK offers both forms.

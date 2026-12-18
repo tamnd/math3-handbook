@@ -541,6 +541,9 @@ symbols:
     meaning: the sample covariance matrix of a data matrix
     concept: sample-covariance
     volume: A1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -696,6 +699,9 @@ symbols:
     meaning: the significance level of a test
     concept: significance-level-school
     volume: S22
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
 
   # S22 Chapter 11
 
@@ -961,6 +967,9 @@ symbols:
     meaning: the value of f at an element, or the image of a set under f
     concept: function
     volume: F1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1302,6 +1311,9 @@ symbols:
     meaning: Euler's constant, the limit of H_n - ln n, about 0.5772
     concept: euler-constant
     volume: N1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
