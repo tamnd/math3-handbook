@@ -10,7 +10,7 @@ func r(a, b int64) *big.Rat { return big.NewRat(a, b) }
 
 func iv(a, b int64) Interval { return Interval{r(a, 1), r(b, 1)} }
 
-// The two forms of the text: 1_[0,2) + 2 * 1_[1,3) and its standard form.
+// The two forms of the text, with half-open intervals: 1_[0,2) + 2 * 1_[1,3) and its standard form.
 func TestTwoForms(t *testing.T) {
 	form := []Term{
 		{C: r(1, 1), Set: []Interval{iv(0, 2)}},

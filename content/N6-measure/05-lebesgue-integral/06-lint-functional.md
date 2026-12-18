@@ -38,7 +38,7 @@ $$ \int_0^\delta x^{-1/2} \, dx = 2 \sqrt{\delta} , $$
 which tends to $0$ with $\delta$. The same holds for every integrable function.
 
 ::: figure fig:lint-absolute-continuity {fig=n6-lint-absolute-continuity width=0.8}
-The function $x^{-1/2}$ on $(0, 1]$, with the area over $(0, \delta)$ shaded for $\delta = 0.04$ and $\delta = 0.01$. The function is not bounded near $0$, but the areas are $0.4$ and $0.2$, and they tend to $0$ with $\delta$.
+The function $x^{-1/2}$, drawn on $(0, 0.2]$ and cut off at the height $8$, with the area over $(0, \delta)$ shaded for $\delta = 0.04$ and $\delta = 0.01$. The function is not bounded near $0$, but the areas are $0.4$ and $0.2$, and they tend to $0$ with $\delta$.
 :::
 
 ::: theorem thm:lint-absolute-continuity (Absolute continuity of the integral)
@@ -46,7 +46,7 @@ Let $f$ be integrable. For each $\varepsilon > 0$ there is a $\delta > 0$ such t
 :::
 
 ::: proof
-By @def:lint-nonnegative there is a simple $\varphi$ with $0 \le \varphi \le |f|$ and $\int \varphi \, d\mu > \int |f| \, d\mu - \varepsilon/2$. Then $\int (|f| - \varphi) \, d\mu < \varepsilon/2$ by @thm:lint-linear. A simple function takes finitely many values, so $\varphi \le M$ for some $M > 0$. Let $\delta = \varepsilon / (2M)$. If $\mu(A) < \delta$, then
+By @def:lint-nonnegative there is a simple $\varphi$ with $0 \le \varphi \le |f|$ and $\int \varphi \, d\mu > \int |f| \, d\mu - \varepsilon/2$. Then $\int (|f| - \varphi) \, d\mu < \varepsilon/2$, since $\int |f| = \int (|f| - \varphi) + \int \varphi$ by @thm:lint-additive. A simple function takes finitely many values, so $\varphi \le M$ for some $M > 0$. Let $\delta = \varepsilon / (2M)$. If $\mu(A) < \delta$, then
 $$ \int_A |f| \, d\mu = \int_A (|f| - \varphi) \, d\mu + \int_A \varphi \, d\mu < \frac{\varepsilon}{2} + M \mu(A) < \varepsilon . $$
 :::
 

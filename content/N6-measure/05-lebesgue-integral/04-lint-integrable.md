@@ -10,7 +10,7 @@ Left: $f(x) = \cos x + 0.4$ on $[0, 2\pi]$. Middle: its positive part $f^+ = \ma
 
 ## The definition
 
-For a measurable $f : X \to \overline{\mathbb{R}}$, the **positive part** of $f$ is $f^+ = \max(f, 0)$ and the **negative part** is $f^- = \max(-f, 0)$. Both are measurable and at least $0$ (@thm:mfn-operations), and at each point one of them is $0$. So
+For a measurable $f : X \to \overline{\mathbb{R}}$, the **positive part** of $f$ is $f^+ = \max(f, 0)$ and the **negative part** is $f^- = \max(-f, 0)$. Both are at least $0$, and they are measurable, since $\{f^+ > t\}$ is $\{f > t\}$ for $t \ge 0$ and $X$ for $t < 0$, and $f^- = (-f)^+$, and at each point one of them is $0$. So
 $$ f = f^+ - f^- , \qquad |f| = f^+ + f^- . $$
 
 ::: definition def:lint-integrable (Integrable function)
@@ -71,13 +71,13 @@ For each $n$, $\{|f| = \infty\} \subseteq \{|f| \ge n\}$, so its measure is at m
 
 ::: proposition prop:lint-zero-ae (Zero integral)
 1. Let $f \ge 0$ be measurable. Then $\int f \, d\mu = 0$ if and only if $f = 0$ almost everywhere.
-2. If $f$ and $g$ are measurable, $f = g$ almost everywhere, and $f \ge 0$ or $f$ is integrable, then the same holds for $g$, and $\int f \, d\mu = \int g \, d\mu$.
+2. Let $f$ and $g$ be measurable with $f = g$ almost everywhere. If $f, g \ge 0$, then $\int f \, d\mu = \int g \, d\mu$. If $f$ is integrable, then $g$ is integrable and $\int g \, d\mu = \int f \, d\mu$.
 :::
 
 ::: proof
 1. If $\int f = 0$, then $\mu\{f \ge 1/n\} \le n \int f = 0$ for each $n$ by @prop:lint-markov, and $\{f > 0\}$ is the union of these sets. Conversely, let $\mu\{f > 0\} = 0$ and let $0 \le \varphi \le f$ be simple. Each nonzero value of $\varphi$ is taken on a subset of $\{f > 0\}$, so $\int \varphi = 0$. So $\int f = 0$.
 
-2. Let $N$ be a null set with $f = g$ off $N$. First let $f, g \ge 0$. Then $f = f \mathbf{1}_{N^c} + f \mathbf{1}_N$, and $f \mathbf{1}_N = 0$ off $N$, so its integral is $0$ by part 1. By @thm:lint-additive, $\int f = \int f \mathbf{1}_{N^c} = \int g \mathbf{1}_{N^c} = \int g$. In general, $f^\pm = g^\pm$ off $N$, and we apply this to the parts.
+2. Let $N$ be a null set with $f = g$ off $N$. First let $f, g \ge 0$. Then $f = f \mathbf{1}_{N^c} + f \mathbf{1}_N$, and $f \mathbf{1}_N = 0$ off $N$, so its integral is $0$ by part 1. By @thm:lint-additive, $\int f = \int f \mathbf{1}_{N^c} = \int g \mathbf{1}_{N^c} = \int g$. In general, $f^\pm = g^\pm$ off $N$. So $\int |g| = \int |f| < \infty$, and we apply the first case to the parts.
 :::
 
 So we can change an integrable function on a null set, or leave it undefined there, and the integral does not change. With @prop:lint-finite-ae, each integrable function is equal almost everywhere to a function with real values, and @thm:lint-linear applies to those. In particular $\int |f| \, d\mu = 0$ if and only if $f = 0$ almost everywhere. Chapter 8 turns this into the space $L^1$, whose elements are classes of functions that agree almost everywhere.

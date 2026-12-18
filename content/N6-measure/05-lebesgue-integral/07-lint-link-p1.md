@@ -20,7 +20,7 @@ Part 1 of @thm:exp-general-agrees says that $\mathbb{E}[Y_n] \to \mathbb{E}[X]$ 
 
 The [[distribution]] $\mu_X$ of $X$ is the image measure $X_*\mathbb{P}$ of @def:mfn-image. Part 1 of @prop:lint-translation gives
 $$ \mathbb{E}[g(X)] = \int_\Omega g(X) \, d\mathbb{P} = \int_{\mathbb{R}} g \, d\mu_X $$
-for measurable $g \ge 0$, and for every $g$ with $\mathbb{E}[|g(X)|] < \infty$. So the expectation of $g(X)$ depends only on the distribution of $X$, as P1 noted. Markov's inequality of P1 (@thm:markov-inequality) is @prop:lint-markov with $\mu = \mathbb{P}$, and a random variable with $\mathbb{E}[|X|] < \infty$ is finite almost surely by @prop:lint-finite-ae.
+for measurable $g \ge 0$, and for every $g$ with $\mathbb{E}[|g(X)|] < \infty$. So the expectation of $g(X)$ depends only on the distribution of $X$, as P1 noted. Markov's inequality of P1 (@thm:markov-inequality) is @prop:lint-markov with $\mu = \mathbb{P}$. A random variable with values in $[-\infty, \infty]$ and $\mathbb{E}[|X|] < \infty$ is finite almost surely by @prop:lint-finite-ae.
 
 ::: check chk:lint-link-p1
 1. Let $X$ take the values $1, 2, 3$ with probabilities $\frac12, \frac13, \frac16$. Write $\mathbb{E}[X]$ as the integral of a simple function.

@@ -31,7 +31,7 @@ The function $f$ is measurable by @thm:mfn-limits. The integrals $\int \varphi_n
 
 For the other direction, fix a simple $\psi$ with $0 \le \psi \le f$ and a number $t \in (0, 1)$. Let $E_n = \{x : \varphi_n(x) \ge t \psi(x)\}$. These sets are measurable, and they increase with $n$, since the $\varphi_n$ increase. Their union is $X$. Indeed, if $\psi(x) = 0$ then $x \in E_1$. If $\psi(x) > 0$ then $t \psi(x) < \psi(x) \le f(x)$, and $\varphi_n(x) \to f(x)$, so $\varphi_n(x) \ge t \psi(x)$ for large $n$.
 
-Since $\varphi_n \ge t \psi \mathbf{1}_{E_n}$, part 3 of @prop:lint-well-defined gives
+Since $\varphi_n \ge t \psi \mathbf{1}_{E_n}$, parts 2 and 3 of @prop:lint-well-defined give
 $$ \int \varphi_n \, d\mu \ge t \int \psi \mathbf{1}_{E_n} \, d\mu = t \, \nu(E_n) , $$
 where $\nu(E) = \int \psi \mathbf{1}_E \, d\mu$ is the measure of @sec:lint-simple. By the continuity of $\nu$ (@thm:salg-continuity), $\nu(E_n) \to \nu(X) = \int \psi \, d\mu$. So $L \ge t \int \psi \, d\mu$. Let $t \to 1$, and then take the supremum over $\psi$: $L \ge \int f \, d\mu$.
 :::

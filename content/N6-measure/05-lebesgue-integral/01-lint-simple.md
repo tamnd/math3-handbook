@@ -67,7 +67,7 @@ for _, t := range form {
 return s
 ```
 
-For the function of @fig:lint-refinement both ways give $6$. For $\frac12 \mathbf{1}_{[0, 1/3) \cup [1/2, 1)} - \frac34 \mathbf{1}_{[1/4, 3/4)} + \frac13 \mathbf{1}_{[0, 1)}$ both give $\frac38$. This form has a negative coefficient. Such functions are integrable in the sense of @sec:lint-integrable, and the algorithm works for them too.
+For the function of @fig:lint-refinement, with half-open intervals in place of the closed ones, both ways give $6$. The ends of the intervals have measure $0$, so they do not change the integral. For $\frac12 \mathbf{1}_{[0, 1/3) \cup [1/2, 1)} - \frac34 \mathbf{1}_{[1/4, 3/4)} + \frac13 \mathbf{1}_{[0, 1)}$ both give $\frac38$. This form has a negative coefficient. Such functions are integrable in the sense of @sec:lint-integrable, and the algorithm works for them too.
 
 ::: check chk:lint-simple
 1. Compute $\int \varphi \, dm$ for $\varphi = 3 \cdot \mathbf{1}_{[0, 1]} + \mathbf{1}_{[0, 4]}$ in two ways.

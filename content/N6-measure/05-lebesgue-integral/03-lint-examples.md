@@ -5,7 +5,7 @@ title: Sums and point masses
 The definition of the integral works on every measure space, not only on the line. On the set $\mathbb{N} = \{1, 2, 3, \dots\}$ with the counting measure, each point has the measure $1$. A function $a : \mathbb{N} \to [0, \infty]$ is a sequence, and the area under its graph is a row of columns of width $1$, as in @fig:lint-counting. So the integral of $a$ should be the sum of the series $\sum a_n$.
 
 ::: figure fig:lint-counting {fig=n6-lint-counting width=0.8}
-The sequence $a_n = 1/n^2$ as a function on $\mathbb{N}$ with the counting measure. Each point $n$ carries the mass $1$, drawn as a column of width $1$ and height $a_n$. The total area of the columns is $\sum a_n = \pi^2/6 \approx 1.645$.
+The sequence $a_n = 1/n^2$ as a function on $\mathbb{N}$ with the counting measure. Each point $n$ carries the mass $1$, drawn as a column of width $1$ and height $a_n$ for $n \le 12$. The total area of all the columns is $\sum a_n = \pi^2/6 \approx 1.645$.
 :::
 
 ## One formula for three cases
@@ -29,7 +29,7 @@ $$ \lim_n \sum_k b_{n,k} = \sup_n \sup_K \sum_{k \le K} b_{n,k} = \sup_K \sup_n 
 The last step uses that a finite sum of convergent sequences converges to the sum of the limits. The right side is $\sum_k w_k f(x_k)$. The counting measure on $\mathbb{N}$ is the case $x_k = k$ and $w_k = 1$, and $\delta_x$ is the case of one point with weight $1$.
 :::
 
-Every σ-algebra here is $\mathcal{P}(X)$, so each function is measurable. For a series of nonnegative terms, @thm:lint-additive is the rule $\sum (a_n + b_n) = \sum a_n + \sum b_n$, and @thm:lint-simple-increasing contains the fact that the partial sums of $\sum a_n$ reach its sum: take $\varphi_N = a \mathbf{1}_{\{1, \dots, N\}}$.
+Every σ-algebra here is $\mathcal{P}(X)$, so each function is measurable. For a series of nonnegative terms, @thm:lint-additive is the rule $\sum (a_n + b_n) = \sum a_n + \sum b_n$, and @thm:lint-simple-increasing contains the fact that the partial sums of $\sum a_n$ reach its sum: take $\varphi_N = a \mathbf{1}_{\{1, \dots, N\}}$ when all $a_n$ are finite.
 
 ## Examples
 

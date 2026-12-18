@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:lint-nonnegative
-1. For $n \ge 2$ the cap at $n$ plays no part, and $\varphi_n = 2^{-n} k$ on $[k/2^{n+1}, (k + 1)/2^{n+1})$ for $k = 0, \dots, 2^{n+1} - 1$. So $\int \varphi_n \, dm = 2^{-n} \cdot 2^{-n-1} \sum k = 1 - 2^{-n-1}$, and the limit is $1 = \int_0^1 2x \, dx$.
+1. For $n = 1$ the cap at $1$ acts: $\varphi_1$ takes the values $0$, $\frac12$ and $1$ on $[0, \frac14)$, $[\frac14, \frac12)$ and $[\frac12, 1]$, so $\int \varphi_1 \, dm = \frac58$. For $n \ge 2$ the cap at $n$ plays no part, and $\varphi_n = 2^{-n} k$ on $[k/2^{n+1}, (k + 1)/2^{n+1})$ for $k = 0, \dots, 2^{n+1} - 1$. So $\int \varphi_n \, dm = 2^{-n} \cdot 2^{-n-1} \sum k = 1 - 2^{-n-1}$, and the limit is $1 = \int_0^1 2x \, dx$.
 2. $0 \le \int g \le \int f = 0$, so $\int g \, d\mu = 0$.
 3. The $\varphi_n$ increase to $\mathbf{1}_{[0, \infty)}$, so $\int \mathbf{1}_{[0, \infty)} \, dm = \lim n = \infty$.
 :::

@@ -5,7 +5,7 @@ title: The Riemann integral and the integral of N3
 Riemann cuts the domain into small intervals and adds value times length. Lebesgue cuts the range into small slabs and adds height times measure. @fig:lint-riemann-lebesgue shows both sums for one function. For a continuous function on $[a, b]$ both sums tend to the same number. This section proves that the two integrals agree whenever the Riemann integral exists.
 
 ::: figure fig:lint-riemann-lebesgue {fig=n6-lint-riemann-lebesgue width=0.95}
-The function $f(x) = 1 + \sin(3x)/2 + x/4$ on $[0, 3]$. Left: a Riemann sum with $12$ columns of width $\frac14$, each at the lowest value of $f$ on its column. Right: a Lebesgue sum with the slabs of height $\frac14$. The set under each slab is the set where $f$ is above its bottom, so it can be a union of several intervals.
+The function $f(x) = 1 + \sin(3x)/2 + x/4$ on $[0, 3]$. Left: a Riemann sum with $12$ columns of width $\frac14$, each at the lowest value of $f$ on its column. Right: a Lebesgue sum with the slabs of height $\frac14$. The set under each slab is the set where $f$ is above its top, so the slabs lie under the graph, and some of these sets are unions of two intervals.
 :::
 
 ## Riemann integrable functions
@@ -37,7 +37,7 @@ The same holds at an end where $f$ is not bounded, such as $\int_0^1$ for $f$ on
 :::
 
 ::: proof
-First let $g \ge 0$ be measurable on $[a, \infty)$. We show $\int g \, dm = \lim_{b \to \infty} \int g \mathbf{1}_{[a, b]} \, dm$. The right side is at most the left side, and it is the limit of an increasing function of $b$. Let $\varphi \le g$ be simple. The measure $\nu(E) = \int \varphi \mathbf{1}_E \, dm$ of @sec:lint-simple is continuous, so $\int \varphi \mathbf{1}_{[a, b]} \, dm \to \int \varphi \, dm$ as $b \to \infty$ along the integers. Each term is at most $\int g \mathbf{1}_{[a, b]} \, dm$. So $\int \varphi \, dm$ is at most the right side, and so is the supremum $\int g \, dm$.
+The function $f$ is measurable on each $[a, n]$ by @thm:lint-riemann, so it is measurable on their union $[a, \infty)$. First let $g \ge 0$ be measurable on $[a, \infty)$. We show $\int g \, dm = \lim_{b \to \infty} \int g \mathbf{1}_{[a, b]} \, dm$. The right side is at most the left side, and it is the limit of an increasing function of $b$. Let $\varphi \le g$ be simple. The measure $\nu(E) = \int \varphi \mathbf{1}_E \, dm$ of @sec:lint-simple is continuous, so $\int \varphi \mathbf{1}_{[a, b]} \, dm \to \int \varphi \, dm$ as $b \to \infty$ along the integers. Each term is at most $\int g \mathbf{1}_{[a, b]} \, dm$. So $\int \varphi \, dm$ is at most the right side, and so is the supremum $\int g \, dm$.
 
 Apply this to $g = |f|$, using @thm:lint-riemann on each $[a, b]$: $\int |f| \, dm = \lim_b \int_a^b |f(x)| \, dx$. This is finite exactly when the improper integral of $|f|$ converges. In that case apply the same step to $f^+$ and $f^-$, and subtract. The function $f^+ = \max(f, 0)$ is continuous wherever $f$ is, so it is Riemann integrable on each $[a, b]$ by @thm:leb-criterion, and so is $f^-$. The case of an end where $f$ is not bounded is the same, with $[c, 1]$ and $c \to 0^+$ in place of $[a, b]$.
 :::
@@ -68,7 +68,7 @@ Both $\int (\sin x / x)^+ \, dm$ and $\int (\sin x / x)^- \, dm$ are $\infty$. S
 3. return the Lebesgue sum $\sum_k k \, 2^{-n} \cdot (\text{measure of slab } k)$ and the Riemann sum $\frac1M \sum_i f(x_i)$
 :::
 
-The measures of the slabs in step 2 are estimated on the grid, so this is the integral of the staircase of $f$ for the measure that puts the weight $1/M$ on each midpoint. Step 2 and step 3 are
+The measures of the slabs in step 2 are estimated on the grid, so this is the integral of the simple function $2^{-n} \lfloor 2^n f \rfloor$, which rounds $f$ down to the grid of slabs, for the measure that puts the weight $1/M$ on each midpoint. Step 2 and step 3 are
 
 ```go file=examples/N6/integral/integral.go region=levels
 h := math.Ldexp(1, -n) // the height 2^-n of a slab
