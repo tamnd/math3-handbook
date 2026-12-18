@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.37pt" height="170.75pt" viewBox="0 0 298.37 170.75">
 <!-- figure c3-bks-oettli-prager from figs/C3/c3-bks-oettli-prager.py, function oettli_prager; fig:bks-oettli-prager -->
-<metadata id="m3-figure">{"name": "c3-bks-oettli-prager", "source": "figs/C3/c3-bks-oettli-prager.py", "function": "oettli_prager", "labels": ["fig:bks-oettli-prager"], "sha256": "032136900d28f10e12fd26bbab0f9bc3299820b8620848e15b40c2bc49a4a96f", "alt": "A plot on scales of powers of ten of three backward errors against the parameter e, from 1 on the left to 10^-14 on the right. The componentwise backward error of Gaussian elimination (accent dots) rises along the dashed line u/e from about 10^-16 to about 10^-4. The normwise backward error (grey circles) stays at or below u. The componentwise backward error after one step of refinement (black squares) stays near u down to e = 10^-8 and then rises."}</metadata>
+<metadata id="m3-figure">{"name": "c3-bks-oettli-prager", "source": "figs/C3/c3-bks-oettli-prager.py", "function": "oettli_prager", "labels": ["fig:bks-oettli-prager"], "sha256": "40e74131674dd9d268994316b36d567bbac963eefa2f94001afdd7fbe0fc88c5", "alt": "A plot on scales of powers of ten of three backward errors against the parameter e, from 1 on the left to 10^-14 on the right. The componentwise backward error of Gaussian elimination (accent dots) rises along the dashed line u/e from about 10^-16 to about 10^-4. The normwise backward error (grey circles) stays at or below u. The componentwise backward error after one step of refinement (black squares) stays near u down to e = 10^-8 and then rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -328,21 +328,21 @@
 <use xlink:href="#glyph-3-5" x="96.417" y="92.477"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-6" x="219.234" y="136.821"/>
+<use xlink:href="#glyph-1-6" x="219.234" y="133.313"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-0" x="222.694" y="136.821"/>
+<use xlink:href="#glyph-3-0" x="222.694" y="133.313"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-1" x="226.432" y="136.821"/>
-<use xlink:href="#glyph-3-2" x="230.56" y="136.821"/>
-<use xlink:href="#glyph-3-3" x="234.839" y="136.821"/>
-<use xlink:href="#glyph-3-1" x="238.394" y="136.821"/>
+<use xlink:href="#glyph-3-1" x="226.432" y="133.313"/>
+<use xlink:href="#glyph-3-2" x="230.56" y="133.313"/>
+<use xlink:href="#glyph-3-3" x="234.839" y="133.313"/>
+<use xlink:href="#glyph-3-1" x="238.394" y="133.313"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-4" x="244.51" y="136.821"/>
-<use xlink:href="#glyph-3-2" x="248.582" y="136.821"/>
-<use xlink:href="#glyph-3-5" x="252.861" y="136.821"/>
+<use xlink:href="#glyph-3-4" x="244.51" y="133.313"/>
+<use xlink:href="#glyph-3-2" x="248.582" y="133.313"/>
+<use xlink:href="#glyph-3-5" x="252.861" y="133.313"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="213.831" y="122.926"/>

@@ -45,7 +45,7 @@ def vandermonde(c):
     c.curve([(0, -math.log10(U)), (21, -math.log10(U))], color="ink", width=0.5, dash="dashed")
     c.label((0.3, -math.log10(U)), "1/u", pos="above right", size="footnotesize")
     for k, (vals, name, at, pos) in enumerate([(UNIT, "points in [0, 1]", 8, "above left"),
-                                               (SYM, "points in [-1, 1]", 17, "above left"),
+                                               (SYM, "points in [-1, 1]", 19, "above left"),
                                                (CHEB, "Chebyshev zeros", 16, "below right")]):
         col = f"series{k + 1}"
         pts = [(n, math.log10(v)) for n, v in zip(NS, vals)]
