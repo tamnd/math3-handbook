@@ -14,7 +14,7 @@ The BLAS of level 1 appeared in 1979 [@lawson1979], those of level 2 in 1988 [@d
 
 ## Where it goes
 
-Chapter 4 replaces elimination by orthogonal transformations, which have no growth factor, at twice the cost. The Schur complement returns in Chapter 8, where the multifrontal method of @sec:spm-nested-dissection eliminates blocks of a sparse matrix and passes their Schur complements up a tree. Chapter 11 completes the story of @sec:luc-refinement: GMRES preconditioned by low precision factors solves the correction equation for matrices with $u_f \kappa(A) > 1$. Chapter 13 uses incomplete LU and incomplete Cholesky factors as preconditioners, and the Schur complements of @sec:luc-schur tell when such factors exist.
+Chapter 4 replaces elimination by orthogonal transformations, which have no growth factor, at twice the cost. Chapter 11 completes the story of @sec:luc-refinement: GMRES preconditioned by low precision factors solves the correction equation for matrices with $u_f \kappa(A) > 1$. Chapter 13 uses incomplete LU and incomplete Cholesky factors as preconditioners, and the Schur complements of @sec:luc-schur tell when such factors exist.
 
 ## Other books
 

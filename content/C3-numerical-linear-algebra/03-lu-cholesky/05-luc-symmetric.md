@@ -26,7 +26,7 @@ The left side is symmetric. The right side is upper triangular, since $M^{\maths
 
 The factorization costs about $\frac{1}{3} n^{3}$ flops, since the update of each Schur complement needs only its lower triangle. But the hypothesis of @prop:luc-ldlt-exists can fail, and symmetric exchanges cannot always repair it. The matrix
 $$ J = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} $$
-is invertible and symmetric. Both permutations give $P J P^{\mathsf T} = J$, and $J = L D L^{\mathsf T}$ with a diagonal $D$ would need $d_1 = j_{11} = 0$ and then $l_{21} d_1 = j_{21} = 1$. So $J$ has no factorization with a diagonal $D$. A symmetric exchange can only move a diagonal entry to the pivot position, and here every diagonal entry is 0. The block $J$ itself must be the pivot, a block of order 2 in $D$. The same problem appears in a weaker form when every diagonal entry is small next to the entries off the diagonal: the pivots of order 1 are then small, and the growth is large.
+is invertible and symmetric. Both permutations give $P J P^{\mathsf T} = J$, and $J = L D L^{\mathsf T}$ with a diagonal $D$ would need $d_1 = j_{11} = 0$ and then $l_{21} d_1 = j_{21} = 1$. So $J$ itself must be the pivot, a block of order 2 in $D$. When every diagonal entry is small next to the entries off the diagonal, the pivots of order 1 are small and the growth is large.
 
 ## The pivoting of Bunch and Kaufman
 
@@ -42,34 +42,7 @@ At step $k$ of the LDLᵀ factorization of a symmetric matrix, let $\lambda$ be 
 4. else the pivot $\begin{pmatrix} a_{kk} & a_{rk} \\ a_{rk} & a_{rr} \end{pmatrix}$ of order 2, after the symmetric exchange of $k + 1$ and $r$.
 :::
 
-The function `BunchKaufman` makes this choice and then eliminates one or two columns:
-
-```go file=examples/C3/lu/lu.go region=bunch-kaufman
-lambda, r := 0.0, k // the largest entry below the diagonal in column k, and its row
-for i := k + 1; i < n; i++ {
-    if math.Abs(F.At(i, k)) > lambda {
-        lambda, r = math.Abs(F.At(i, k)), i
-    }
-}
-s := 1
-if lambda > 0 && math.Abs(F.At(k, k)) < Alpha*lambda {
-    sigma := 0.0 // the largest entry off the diagonal in column r
-    for i := k; i < n; i++ {
-        if i != r {
-            sigma = math.Max(sigma, math.Abs(F.At(i, r)))
-        }
-    }
-    switch {
-    case math.Abs(F.At(k, k))*sigma >= Alpha*lambda*lambda:
-        // case 2: a 1 by 1 pivot a_kk
-    case math.Abs(F.At(r, r)) >= Alpha*sigma:
-        sym(k, r) // case 3: a 1 by 1 pivot a_rr
-    default:
-        sym(k+1, r) // case 4: a 2 by 2 pivot from rows k and r
-        s = 2
-    }
-}
-```
+The function `BunchKaufman` makes this choice and then eliminates one or two columns.
 
 A pivot of order 1 with the entries $a_{ik}$ below it replaces the active block by its Schur complement, $a_{ij} \leftarrow a_{ij} - a_{ik} a_{kj} / a_{kk}$. A pivot $E$ of order 2 with the block $C$ of two columns below it replaces the active block by $A_{22} - C E^{-1} C^{\mathsf T}$, again a Schur complement. The growth factor $\rho_n$ is the ratio of the largest entry of all these blocks to the largest entry of $A$, as in C1.
 
@@ -91,11 +64,7 @@ $$ \frac{\lambda^{2} \alpha \sigma + 2 \lambda \sigma \lambda + \sigma^{2} \alph
 The number $\alpha$ of @eq:luc-alpha solves $4 \alpha^{2} - \alpha - 1 = 0$, and this equation is equivalent to $(1 + 1/\alpha)^{2} = 1 + 2/(1 - \alpha)$ (@exr:luc-alpha). So a step of order 2, which eliminates two columns, grows $\mu$ by at most $(1 + 1/\alpha)^{2}$, the same as two steps of order 1. Every step that changes the active block leaves at least one column after it, so at most $n - 1$ columns are eliminated with an update, and @eq:luc-bk-growth follows.
 :::
 
-The bound is larger than the $2^{n - 1}$ of partial pivoting, and, as there, the matrices of practice stay far from it. The test `TestBunchKaufman` factors random symmetric matrices $B + B^{\mathsf T}$, with $B$ standard normal. For $n = 5$, 20 and 100 it finds 1, 4 and 25 pivots of order 2, the growth factors 2.18, 2.78 and 11.4, and $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ equal to $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ and $3.5 \cdot 10^{-14}$. @fig:luc-bunch-kaufman shows where the steps fall among the four cases for another random symmetric matrix of order 100, with 23 pivots of order 2. N. Higham proved that the factorization with this pivoting is normwise backward stable [@higham2002, Chapter 11].
-
-::: figure fig:luc-bunch-kaufman {fig=c3-luc-bunch-kaufman width=0.9}
-The steps of Bunch-Kaufman pivoting on a random symmetric matrix of order 100, in the plane of $\lambda/\sigma$ (horizontal) and $\lvert a_{kk} \rvert/\lambda$ (vertical). Above the line at $\alpha$ the step takes case 1. Between that line and the line $\lvert a_{kk} \rvert/\lambda = \alpha \lambda/\sigma$ it takes case 2. Below both lines it takes case 3 (grey circles) or case 4 (accent dots), according to $a_{rr}$. The black dots are the steps of cases 1 and 2.
-:::
+The bound is larger than the $2^{n - 1}$ of partial pivoting, and, as there, the matrices of practice stay far from it. The test `TestBunchKaufman` factors random symmetric matrices $B + B^{\mathsf T}$, with $B$ standard normal. For $n = 5$, 20 and 100 it finds 1, 4 and 25 pivots of order 2, the growth factors 2.18, 2.78 and 11.4, and $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ equal to $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ and $3.5 \cdot 10^{-14}$. N. Higham proved that the factorization with this pivoting is normwise backward stable [@higham2002, Chapter 11].
 
 One weakness remains. The bound concerns the entries of the Schur complements, not the entries of $L$. In case 2 the multipliers $a_{ik}/a_{kk}$ can be as large as $\sigma/(\alpha \lambda)$, which has no bound. C. Ashcraft, R. Grimes and J. Lewis showed that large entries of $L$ can spoil the solution. They proposed a rook search for the pivot of order 2, which bounds the entries of $L$ by $\max(1/\alpha, 1/(1 - \alpha))$ [@ashcraft1998]. LAPACK offers both forms.
 

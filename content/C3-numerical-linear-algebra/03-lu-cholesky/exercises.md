@@ -145,6 +145,4 @@ Write a program that runs LU with partial, rook and complete pivoting on random 
 ## Talk about it
 
 - Partial pivoting has a worst case growth of $2^{n - 1}$, yet LAPACK uses it by default. Is a method with an exponential worst case and a small typical case acceptable? Discuss with @fig:luc-growth-wilkinson and @fig:luc-growth-random.
-- A blocked algorithm does the same arithmetic as the unblocked one and runs many times faster. What does this say about counting flops as the measure of cost?
 - A condition estimator can be wrong by a large factor, as @exr:luc-hager-sign shows. Should a library report an estimate that it cannot guarantee?
-- Small project: extend the package `lu` with refinement in three precisions, with the factors in single precision, the working values in double precision and the residual in a double-double sum. Measure the limit of the error for $\kappa = 10^{6}$ and compare with @fig:luc-refinement.

@@ -8,9 +8,7 @@ Gaussian elimination with partial pivoting is the method of every library for a 
 The growth factor of Wilkinson's matrix $W_n$ against $n$, on a scale of powers of ten. Partial pivoting (accent dots) follows the line $2^{n - 1}$ and reaches $1/u = 2^{53}$ at $n = 54$. Rook pivoting and complete pivoting (grey) have the growth 2 for every $n$.
 :::
 
-@fig:luc-growth-wilkinson shows the gap between the bound and the other strategies. This chapter looks at elimination as an engineer and as an analyst. First we organize the loops: the outer product form, blocks, and the BLAS that make blocked LU run near the peak speed of a computer. Then we compare partial, rook and complete pivoting and prove the facts about the Schur complement that hold elimination together. We treat symmetric matrices: Cholesky for positive definite ones, and the pivoting of Bunch and Kaufman for indefinite ones. The last two sections use the factors once they are known. Hager's method estimates the condition number in $O(n^{2})$ operations, and iterative refinement with the factors in single precision gives a solution to double precision.
-
-The programs are in `examples/C3/lu/`, and each figure is drawn by a program in `figs/C3/` that checks its numbers.
+@fig:luc-growth-wilkinson shows the gap between the bound and the other strategies. This chapter organizes the loops into blocks and the BLAS, compares three pivoting strategies, and studies the Schur complement. It treats symmetric indefinite matrices, estimates the condition number in $O(n^{2})$ operations, and refines a solution with factors in single precision. The programs are in `examples/C3/lu/`.
 
 ## Goals
 

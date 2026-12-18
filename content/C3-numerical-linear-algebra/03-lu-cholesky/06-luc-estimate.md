@@ -28,39 +28,7 @@ The method needs only products with $B$ and with $B^{\mathsf T}$, and it returns
 5. | $x \leftarrow e_j$, where $\lvert z_j \rvert = \lVert z \rVert_\infty$
 :::
 
-For $B = A^{-1}$, a product $B x$ is a solve with the factors of $A$ and $B^{\mathsf T} \xi$ is a solve with the transposed factors, so each step costs about $4 n^{2}$ flops. The function `Hager` of the package `lu` stops after at most five steps:
-
-```go file=examples/C3/lu/lu.go region=hager
-x := make([]float64, n)
-for i := range x {
-    x[i] = 1 / float64(n) // the centre of the face of the unit ball
-}
-for steps = 1; steps <= 5; steps++ {
-    y := mul(x)
-    est = mat.Norm1Vec(y)
-    xi := make([]float64, n)
-    for i, v := range y {
-        xi[i] = 1
-        if v < 0 {
-            xi[i] = -1
-        }
-    }
-    z := mulT(xi) // a gradient of f(x) = ||Bx||_1 at x
-    j := 0
-    for i := range z {
-        if math.Abs(z[i]) > math.Abs(z[j]) {
-            j = i
-        }
-    }
-    if math.Abs(z[j]) <= mat.Dot(z, x) {
-        return est, steps // no vertex gives a larger value to first order: stop
-    }
-    for i := range x {
-        x[i] = 0
-    }
-    x[j] = 1 // climb to the vertex e_j
-}
-```
+For $B = A^{-1}$, a product $B x$ is a solve with the factors of $A$ and $B^{\mathsf T} \xi$ is a solve with the transposed factors, so each step costs about $4 n^{2}$ flops. The function `Hager` of the package `lu` stops after at most five steps.
 
 ::: theorem thm:luc-hager (Hager's method)
 In exact arithmetic, @alg:luc-hager has these properties.
@@ -86,9 +54,9 @@ Hager's method on $B = \begin{pmatrix} 1 & 2 \\ -3 & 1 \end{pmatrix}$. The unit 
 
 ## How good is the estimate?
 
-The test `TestHager` applies the method to the inverse of the Hilbert matrix $H_n$ from the factors of $H_n$, and compares with $\lVert H_n^{-1} \rVert_1$ computed in rational arithmetic. For $n \le 8$ the estimate agrees with the exact norm to six digits, and for $n = 9$, 10, 11 and 12 the ratios are 0.999997, 0.999897, 0.9975 and 0.931. Every run stops after two steps. The small losses for large $n$ come from the factors, since $\kappa_1(H_{12})$ is about $4 \cdot 10^{16}$ and the computed solves then carry relative errors near 1 in some entries. The exactness for small $n$ is no accident. The entries of $H_n^{-1}$ alternate in sign like a checkerboard, and so do the entries of the first vector $y = H_n^{-1} x$. @exr:luc-hager-sign shows that the method is then exact after at most two steps, and that a checkerboard matrix without the second property can defeat it.
+The test `TestHager` applies the method to the inverse of the Hilbert matrix $H_n$ from the factors of $H_n$, and compares with $\lVert H_n^{-1} \rVert_1$ computed in rational arithmetic. For $n \le 8$ the estimate agrees with the exact norm to six digits, and for $n = 9$, 10, 11 and 12 the ratios are 0.999997, 0.999897, 0.9975 and 0.931. Every run stops after two steps. The losses for large $n$ come from the factors, since $\kappa_1(H_{12}) \approx 4 \cdot 10^{16}$. The exactness for small $n$ comes from the checkerboard signs of $H_n^{-1}$ (@exr:luc-hager-sign).
 
-For 200 random matrices of order 20 with standard normal entries, the estimate of $\lVert A^{-1} \rVert_1$ is exact in 166 cases. The mean ratio of the estimate to the norm is 0.970, the smallest is 0.206, and no estimate exceeds the norm. An estimate within a factor of 5 is good enough to decide how many digits of $\hat{x}$ to trust. LAPACK reports the reciprocal of the estimate of $\kappa_1(A)$ with every solve of the expert drivers, and MATLAB warns when it is near $u$.
+For 200 random matrices of order 20 with standard normal entries, the estimate of $\lVert A^{-1} \rVert_1$ is exact in 166 cases. The mean ratio of the estimate to the norm is 0.970, the smallest is 0.206, and no estimate exceeds the norm. An estimate within a factor of 5 is good enough to decide how many digits of $\hat{x}$ to trust.
 
 ::: check chk:luc-estimate
 1. Run @alg:luc-hager by hand on $B = \begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$.

@@ -38,11 +38,7 @@ Take the matrix
 $$ A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix} . $$
 The Schur complement of $a_{11} = 2$ is
 $$ S_1 = \begin{pmatrix} 3 & 3 \\ 7 & 9 \end{pmatrix} - \frac{1}{2} \begin{pmatrix} 4 \\ 8 \end{pmatrix} \begin{pmatrix} 1 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 3 & 5 \end{pmatrix} , $$
-with $\det S_1 = 2$, so $\det A = 2 \cdot 2 = 4$. With $k = 2$, the block $A_{11} = \begin{pmatrix} 2 & 1 \\ 4 & 3 \end{pmatrix}$ has $A_{11}^{-1} \begin{pmatrix} 1 \\ 3 \end{pmatrix} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$, and the Schur complement is $S_2 = 9 - (8, 7) \cdot (0, 1)^{\mathsf T} = 2$. It is also the Schur complement of the entry 1 in $S_1$, namely $5 - 3 \cdot 1 = 2$. @fig:luc-schur shows the chain. The test `TestSchur` computes both complements and the determinant.
-
-::: figure fig:luc-schur {fig=c3-luc-schur width=0.95}
-Elimination as a chain of Schur complements. The matrix $A$ of order 3 (left) has the pivot 2 (accent). Its Schur complement $S_1$ of order 2 (middle) has the pivot 1, and the Schur complement of that pivot is $S_2 = 2$ (right). The pivots $2$, $1$ and $2$ are the diagonal of $U$, and their product is $\det A = 4$.
-:::
+with $\det S_1 = 2$, so $\det A = 2 \cdot 2 = 4$. With $k = 2$, the block $A_{11} = \begin{pmatrix} 2 & 1 \\ 4 & 3 \end{pmatrix}$ has $A_{11}^{-1} \begin{pmatrix} 1 \\ 3 \end{pmatrix} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$, and the Schur complement is $S_2 = 9 - (8, 7) \cdot (0, 1)^{\mathsf T} = 2$. It is also the Schur complement of the entry 1 in $S_1$, namely $5 - 3 \cdot 1 = 2$. The test `TestSchur` computes both complements and the determinant.
 
 ## What the Schur complement keeps
 
@@ -68,7 +64,7 @@ If $A$ is [[strictly-diagonally-dominant|strictly diagonally dominant]] by rows,
 By @thm:dls-diagonal-dominance, elimination without pivoting runs $k$ steps with nonzero pivots, and each active block is strictly diagonally dominant by rows. By part 3 of @prop:luc-schur-det, $A_{11}$ is invertible and the active block after $k$ steps is $S$. For columns, apply this to $A^{\mathsf T}$: the Schur complement of $A_{11}^{\mathsf T}$ in $A^{\mathsf T}$ is $A_{22}^{\mathsf T} - A_{12}^{\mathsf T} A_{11}^{-\mathsf T} A_{21}^{\mathsf T} = S^{\mathsf T}$.
 :::
 
-The Schur complement returns in later chapters. A sparse direct solver eliminates groups of unknowns and passes the Schur complements up a tree, the multifrontal method of @sec:spm-nested-dissection. Domain decomposition eliminates the unknowns inside each subdomain and solves a Schur complement system on the interfaces. Both rely on @prop:luc-schur-det and @thm:luc-schur-spd.
+The multifrontal method of @sec:spm-nested-dissection passes Schur complements up a tree, and domain decomposition solves a Schur complement system on the interfaces.
 
 ::: check chk:luc-schur
 1. Compute the Schur complement of $a_{11} = 4$ in $\begin{pmatrix} 4 & 2 \\ 2 & 5 \end{pmatrix}$, and the determinant from it.

@@ -12,41 +12,9 @@ limits its growth [@wilkinson1961]. The bound gives $f(10) = 19.3$, $f(100) = 35
 At step $k$ of elimination, **rook pivoting** takes as the pivot an entry of the active block that is largest in absolute value in its row and also in its column of the block. It finds one by a search that alternates between columns and rows. Start with column $k$ and its largest entry. Then take the largest entry in the row of that entry, then the largest in the column of the new entry. Go on in this way until an entry is largest in both its row and its column. Rows and columns are exchanged to bring the pivot to position $(k, k)$. So the result is $PAQ = LU$ as for complete pivoting.
 :::
 
-The name comes from chess: the search moves like a rook, along a row or a column at a time. The entry with which the search stops need not be the largest of the block, but it is the largest in its row and in its column. So the multipliers in its column satisfy $\lvert l_{ik} \rvert \le 1$, as for partial pivoting, and the ratios $u_{kj}/u_{kk}$ in its row also have size at most 1.
+The name comes from chess: the search moves like a rook. The pivot need not be the largest entry of the block. Still, the multipliers in its column satisfy $\lvert l_{ik} \rvert \le 1$, as for partial pivoting, and the ratios $u_{kj}/u_{kk}$ in its row also have size at most 1.
 
-The search stops, and its cost is bounded. Each move goes to an entry strictly larger than the last one. So the search never returns to a row or a column that it has scanned, because the largest entry of that row or column is smaller than the current one. So at step $k$ it scans at most the $n - k + 1$ rows and $n - k + 1$ columns of the block, and the worst case is about $\frac{2}{3} n^{3}$ comparisons in all. This is the order of complete pivoting. In practice the search stops after a few scans. The function `Factor` counts them:
-
-```go file=examples/C3/lu/lu.go region=rook
-for i := k + 1; i < n; i++ { // the largest entry of column k
-    if math.Abs(F.At(i, k)) > math.Abs(F.At(r, k)) {
-        r = i
-    }
-}
-for {
-    scans++
-    c2 := c // the largest entry of row r
-    for j := k; j < n; j++ {
-        if math.Abs(F.At(r, j)) > math.Abs(F.At(r, c2)) {
-            c2 = j
-        }
-    }
-    if c2 == c {
-        return r, c, scans // the largest in its row and in its column
-    }
-    c = c2
-    scans++
-    r2 := r // the largest entry of column c
-    for i := k; i < n; i++ {
-        if math.Abs(F.At(i, c)) > math.Abs(F.At(r2, c)) {
-            r2 = i
-        }
-    }
-    if r2 == r {
-        return r, c, scans
-    }
-    r = r2
-}
-```
+Each move goes to an entry strictly larger than the last one, so the search never returns to a row or a column that it has scanned. At step $k$ it scans at most the $n - k + 1$ rows and $n - k + 1$ columns of the block, and the worst case is about $\frac{2}{3} n^{3}$ comparisons in all. This is the order of complete pivoting. In practice the search stops after a few scans.
 
 The test `TestRandomGrowth` factors random matrices with independent standard normal entries. On average rook pivoting scans 2.53 rows and columns per step for $n = 10$, 2.86 for $n = 50$, 3.02 for $n = 100$ and 3.14 for $n = 200$. Partial pivoting scans one column per step, and rook pivoting always scans at least the column and one row. So rook pivoting costs about three times the comparisons of partial pivoting.
 
@@ -72,7 +40,7 @@ The mean growth factor of elimination on random matrices with independent standa
 
 On scales of powers of ten the means lie near straight lines, so the growth behaves like a power $n^{\alpha}$, with $\alpha \approx 0.55$ for partial, $0.46$ for rook and $0.39$ for complete pivoting over this range. L. N. Trefethen and R. S. Schreiber measured larger matrices and found the rates of about $n^{2/3}$ for partial and $n^{1/2}$ for complete pivoting [@trefethenschreiber1990]. These rates are observations, not theorems. The test `TestRandomGrowth` finds the same order of the three strategies with its own random matrices, for example the means 5.5, 3.25 and 2.29 at $n = 100$.
 
-For a dense system the choice is therefore partial pivoting, with its small search and its small growth in practice. Rook pivoting is the choice when a guarantee is needed at a small cost, and LAPACK uses a form of it for symmetric indefinite matrices (@sec:luc-symmetric). Complete pivoting is the choice when the factorization must also reveal the rank, a use that Chapter 4 takes up with QR.
+For a dense system the choice is therefore partial pivoting. Rook pivoting gives a guarantee at a small cost, and complete pivoting also reveals the rank, a use that Chapter 4 takes up with QR.
 
 ::: check chk:luc-pivoting
 1. Compute the growth factors of $\begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$ under partial and under complete pivoting.

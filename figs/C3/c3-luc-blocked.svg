@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.84pt" height="162.29pt" viewBox="0 0 159.84 162.29">
 <!-- figure c3-luc-blocked from figs/C3/c3-luc-blocked.py, function blocked; fig:luc-blocked -->
-<metadata id="m3-figure">{"name": "c3-luc-blocked", "source": "figs/C3/c3-luc-blocked.py", "function": "blocked", "labels": ["fig:luc-blocked"], "sha256": "3cf789a834ba8cabd8c5ef39fb1f7a0ae41f061eea6da41ecdd9a360b770a1b2", "alt": "A square matrix divided into parts. The first block row and block column, along the top and the left, are white and marked final. Below and right of them, a narrow column of width b is shaded in the accent colour and holds L_11 on top of L_21. To its right, a strip of height b is a light tint of the accent and holds U_12. The remaining square at the bottom right is grey and holds A_22 - L_21 U_12."}</metadata>
+<metadata id="m3-figure">{"name": "c3-luc-blocked", "source": "figs/C3/c3-luc-blocked.py", "function": "blocked", "labels": ["fig:luc-blocked"], "sha256": "8e740562a344bbd51d21ed7da261c2119adb57dbe08bf1fb95c32b9c34942ff2", "alt": "A square matrix divided into parts. The first block row and block column, along the top and the left, are white and marked final. Below and right of them, a narrow column of width b is shaded in the accent colour and holds L_11 on top of L_21. To its right, a strip of height b is a light tint of the accent and holds U_12. The remaining square at the bottom right is grey and holds A_22 - L_21 U_12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

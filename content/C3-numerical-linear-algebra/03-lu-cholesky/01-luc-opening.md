@@ -4,7 +4,7 @@ title: A matrix that grows
 
 C1 met the matrix $W_n$ with 1 on the diagonal and in the last column, $-1$ below the diagonal and 0 elsewhere. For $n = 4$,
 $$ W_4 = \begin{pmatrix} 1 & 0 & 0 & 1 \\ -1 & 1 & 0 & 1 \\ -1 & -1 & 1 & 1 \\ -1 & -1 & -1 & 1 \end{pmatrix} . $$
-We call it Wilkinson's matrix, after the author who used it to show that the bound $2^{n - 1}$ of @prop:dls-growth-bound is sharp [@wilkinson1961]. Here we look at it again, for two reasons. The matrix is well conditioned, so its failure is the fault of the algorithm and not of the problem. And the failure can be seen digit by digit.
+We call it Wilkinson's matrix, after the author who used it to show that the bound $2^{n - 1}$ of @prop:dls-growth-bound is sharp [@wilkinson1961]. The matrix is well conditioned, so its failure is the fault of the algorithm, and the failure can be seen digit by digit.
 
 ## The factors
 
@@ -40,7 +40,7 @@ The same test factors $W_{60}$ with complete pivoting and gets every entry right
 
 ## Why the practice ignores the example
 
-The example is not a trick of the right side. For the solution with the entries $x_i = \sin i$, the relative error of the computed solution in the $\infty$-norm is $10^{-11}$ for $n = 20$, $1.1 \cdot 10^{-5}$ for $n = 40$, $5.2 \cdot 10^{-3}$ for $n = 50$ and 1 for $n = 60$. It grows roughly like $2^n u$, as the growth factor predicts. So why does every library still use partial pivoting? There are two answers. Matrices with large growth are rare: C1 measured the growth of random matrices in @fig:dls-growth and found it far below $2^{n - 1}$, and @sec:luc-pivoting compares the three strategies on random matrices. And the cost of complete pivoting is a search over the whole remaining block at every step, about $n^{3}/3$ comparisons, which is half the cost of the arithmetic. The sections that follow show how the loops are organized, and why a search of the whole block fits that organization badly.
+The example is not a trick of the right side. For the solution with the entries $x_i = \sin i$, the relative error of the computed solution in the $\infty$-norm is $10^{-11}$ for $n = 20$, $1.1 \cdot 10^{-5}$ for $n = 40$, $5.2 \cdot 10^{-3}$ for $n = 50$ and 1 for $n = 60$. It grows roughly like $2^n u$. So why does every library still use partial pivoting? Matrices with large growth are rare (@fig:dls-growth, @sec:luc-pivoting). And complete pivoting searches the whole remaining block at every step, about $n^{3}/3$ comparisons, half the cost of the arithmetic.
 
 ::: check chk:luc-opening
 1. Write down $L$ and $U$ for $W_3$, and check that $LU = W_3$.

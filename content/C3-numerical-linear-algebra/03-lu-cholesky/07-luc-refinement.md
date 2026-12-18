@@ -2,9 +2,9 @@
 title: Iterative refinement in mixed precision
 ---
 
-C1 proved that [[iterative-refinement|iterative refinement]] converges when the computed corrections are good to a fixed relative accuracy (@thm:dls-refinement). It also noted that the factors can come from a lower precision than the rest. This section makes that remark exact. The point is speed. The factorization costs $\frac{2}{3} n^{3}$ flops and each step of refinement costs $O(n^{2})$. So a factorization in a fast low precision followed by a few cheap steps in double precision can give a double precision answer in less time.
+C1 proved that [[iterative-refinement|iterative refinement]] converges when the computed corrections are good to a fixed relative accuracy (@thm:dls-refinement). It also noted that the factors can come from a lower precision than the rest. This section makes that remark exact. The point is speed: the factorization costs $\frac{2}{3} n^{3}$ flops, and each step of refinement only $O(n^{2})$.
 
-Single precision has the unit roundoff $u_f = 2^{-24} \approx 6.0 \cdot 10^{-8}$ (@sec:bks-precision). A vector register holds twice as many single precision numbers as double precision numbers, and a matrix in single precision takes half the memory traffic. So LU in single precision runs about twice as fast on most processors, and half precision on hardware built for it is faster again.
+Single precision has the unit roundoff $u_f = 2^{-24} \approx 6.0 \cdot 10^{-8}$ (@sec:bks-precision). LU in single precision runs about twice as fast on most processors, and half precision on hardware built for it is faster again.
 
 ## The method
 
@@ -17,27 +17,7 @@ Single precision has the unit roundoff $u_f = 2^{-24} \approx 6.0 \cdot 10^{-8}$
 6. | $x_{k + 1} \leftarrow x_k + d_k$ in the working precision $u$
 :::
 
-The function `Refine` of the package `lu` takes $u_f$ as single and $u$ as double precision. It rounds $A$ to single precision, factors it with partial pivoting in single precision, and keeps $A$, $b$ and the iterates in double precision:
-
-```go file=examples/C3/lu/lu.go region=refine
-x := f.solve32(b)
-xs := [][]float64{append([]float64(nil), x...)}
-for k := 0; k < steps; k++ {
-    r := make([]float64, n) // the residual b - Ax in double precision
-    for i := 0; i < n; i++ {
-        s := b[i]
-        for j := 0; j < n; j++ {
-            s -= A.At(i, j) * x[j]
-        }
-        r[i] = s
-    }
-    d := f.solve32(r) // the correction, from the factors in single precision
-    for i := range x {
-        x[i] += d[i] // the update in double precision
-    }
-    xs = append(xs, append([]float64(nil), x...))
-}
-```
+The function `Refine` of the package `lu` takes $u_f$ as single and $u$ as double precision. It rounds $A$ to single precision, factors it with partial pivoting in single precision, and keeps $A$, $b$ and the iterates in double precision.
 
 ## Convergence
 
@@ -78,10 +58,10 @@ The test `TestRefine` builds three matrices of order 100 as $A = H_1 \Sigma H_2$
 In the first two runs each step gains a factor of about $2 \cdot 10^{-6}$ and about $2 \cdot 10^{-4}$. Both are smaller than $u_f \kappa_2(A)$, as the bound of the theorem allows. LU with partial pivoting in double precision gives the errors $1.7 \cdot 10^{-15}$ and $6.7 \cdot 10^{-12}$ on the same systems, so refinement reaches the accuracy of double precision at the cost of a factorization in single precision. In the third run the hypothesis $\eta < \frac{1}{2}$ fails, and the theorem promises nothing. LU in double precision gives the error $1.5 \cdot 10^{-7}$ there.
 
 ::: figure fig:luc-refinement {fig=c3-luc-refinement width=0.85}
-The relative error of refinement with LU in single precision and the residual in double precision, against the step $k$. The matrices have order 100 and $\kappa_2 = 10^{2}$ (accent), $10^{6}$ (black) and $10^{10}$ (grey), and the errors are on a scale of powers of ten. The first two runs reach the level of a double precision solve in two and three steps and then stay there. The third run starts with an error above 1 and is still above 1 after ten steps. The dashed line is the unit roundoff $u$ of double precision.
+The relative error of refinement with LU in single precision and the residual in double precision, against the step $k$. The matrices have order 100 and $\kappa_2 = 10^{2}$ (accent), $10^{6}$ (black) and $10^{10}$ (grey), and the errors are on a scale of powers of ten.  The dashed line is the unit roundoff $u$ of double precision.
 :::
 
-For matrices beyond $1/u_f$ there is a better use of the low precision factors. Instead of a solve with $L U$, one solves the equation for the correction with GMRES, preconditioned by $L U$. The residual of that equation is then reduced by a method that does not need $u_f \kappa(A) < 1$, and refinement converges for much larger $\kappa(A)$. Carson and Higham analysed this method with three precisions, for the factors, the working values and the residual [@carsonhigham2018]. Chapter 11 returns to it after GMRES has been analysed.
+For matrices beyond $1/u_f$ there is a better use of the low precision factors. Instead of a solve with $L U$, one solves the equation for the correction with GMRES, preconditioned by $L U$. Refinement then converges for much larger $\kappa(A)$, as Carson and Higham showed with three precisions [@carsonhigham2018]. Chapter 11 returns to it after GMRES has been analysed.
 
 ::: check chk:luc-refinement
 1. In @thm:luc-mixed-refinement, what is the limit of the error for $\eta = \frac{1}{4}$, $\varphi = 10^{-15}$ and $\psi = 10^{-16}$?
