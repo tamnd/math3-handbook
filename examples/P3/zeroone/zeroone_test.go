@@ -162,8 +162,16 @@ func TestWalk(t *testing.T) {
 		t.Fatalf("p=0.6: %.4f %.4f", ever, late)
 	}
 	ever, late, mean = WalkReturns(newRNG(7), 0.5, 10000, 1000, 10000)
-	t.Logf("p=0.5: back to 0 by step 10^4 %.4f, back after step 1000 %.4f, mean returns %.3f (sqrt(2n/pi) = %.2f)",
-		ever, late, mean, math.Sqrt(2*10000/math.Pi))
+	exact, u := 0.0, 1.0 // the mean number of returns, the sum of u_k = P(S_{2k} = 0) for k <= 5000
+	for k := 1; k <= 5000; k++ {
+		u *= float64(2*k-1) / float64(2*k)
+		exact += u
+	}
+	t.Logf("p=0.5: back to 0 by step 10^4 %.4f, back after step 1000 %.4f, mean returns %.3f (exact %.3f)",
+		ever, late, mean, exact)
+	if math.Abs(mean-exact) > 3 {
+		t.Fatalf("p=0.5: mean returns %.3f, exact %.3f", mean, exact)
+	}
 	if ever < 0.98 || late < 0.7 {
 		t.Fatalf("p=0.5: %.4f %.4f", ever, late)
 	}
@@ -200,5 +208,24 @@ func TestTwoDice(t *testing.T) {
 	t.Logf("σ(X), σ(Y): %d of %d pairs independent; σ(X), σ(X+Y): %d of %d pairs", ind, tot, sind, stot)
 	if ind != 4096 || tot != 4096 || sind == stot {
 		t.Fatalf("%d %d %d %d", ind, tot, sind, stot)
+	}
+}
+
+func TestLongestRunCompute(t *testing.T) {
+	ns := []int{1000, 10000, 100000, 1000000, 10000000}
+	for seed := uint64(2); seed <= 11; seed++ {
+		ls := LongestRunPrefixes(Tosses(newRNG(seed), ns[len(ns)-1]), ns)
+		d := make([]float64, len(ns))
+		for i, n := range ns {
+			d[i] = float64(ls[i]) - math.Log2(float64(n))
+		}
+		t.Logf("seed %2d: L_n %v, L_n - log2 n %.2f", seed, ls, d)
+	}
+	for _, n := range []int{1000, 10000, 100000} {
+		e := MeanLongestRun(n)
+		t.Logf("n=%d: E L_n = %.4f, log2 n - 2/3 = %.4f", n, e, math.Log2(float64(n))-2.0/3)
+		if math.Abs(e-(math.Log2(float64(n))-2.0/3)) > 0.05 {
+			t.Fatalf("E L_n = %.4f far from log2 n - 2/3", e)
+		}
 	}
 }

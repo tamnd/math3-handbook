@@ -1,6 +1,6 @@
 """P3, Chapter 3, fig:indep-opening. The runs of heads in 2^14 fair tosses, against the curves log2 n and 2 log2 n.
 
-(a) The first 64 tosses (Python's random with seed 1) as a strip of squares, a head filled; the longest run of heads
+(a) The first 64 tosses (Python's random with seed 6) as a strip of squares, a head filled; the longest run of heads
 among them is marked. (b) The same sequence of N = 2^14 = 16384 tosses, drawn against log2 n. Each run of heads that
 ends at toss n is a dot at height its length; the staircase is the longest run L_n of the first n tosses. The line
 log2 n is solid and the line 2 log2 n dashed: the staircase follows the first, and no run comes near the second. The
@@ -13,7 +13,7 @@ import random
 from mhb.figlib import FULL, figure
 
 N = 1 << 14
-rng = random.Random(1)
+rng = random.Random(6)
 xs = [rng.random() < 0.5 for _ in range(N)]
 runs = []            # (n, r): a run of r heads ends at toss n
 cur, best, stair = 0, 0, []
@@ -68,9 +68,9 @@ def opening(a, b):
             last = stair[n - 1]
     pts.append((14, last))
     b.path(pts, color="accent", width=1.0)
-    b.line((0, 0), (14, 14), color="ink", width=0.6)
-    b.line((0, 0), (14, 28), color="ink", width=0.6, dash="dashed")
+    b.segment((0, 0), (14, 14), color="ink", width=0.6)
+    b.segment((0, 0), (14, 28), color="ink", width=0.6, dash="dashed")
     b.label((14, 14), r"\log_2 n", pos="right", size="footnotesize")
     b.label((14, 28), r"2\log_2 n", pos="right", size="footnotesize")
     b.label((10, stair[1023]), "L_n", pos="above left", size="footnotesize", color="accent")
-    b.caption = r"$2^{14}$ tosses, seed $1$"
+    b.caption = r"$2^{14}$ tosses, seed $6$"

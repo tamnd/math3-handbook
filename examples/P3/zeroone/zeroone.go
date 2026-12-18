@@ -111,16 +111,13 @@ func LongestRunLaw(n int) []float64 {
 }
 
 // MeanLongestRun is the exact mean of L_n, the sum of P(L_n >= m) over m >= 1.
-// The terms fall fast once m passes log2 n, so the sum stops when they are
-// below 1e-17.
+// By the union bound P(L_n >= m) <= n 2^{-m}, so the terms with m above
+// log2 n + 50 add less than 2^{-49} and the sum stops there.
 func MeanLongestRun(n int) float64 {
+	top := min(n, bits.Len(uint(n))+50)
 	s := 0.0
-	for m := 1; m <= n; m++ {
-		t := 1 - NoRunProb(n, m)
-		s += t
-		if t < 1e-17 && m > 1 {
-			break
-		}
+	for m := 1; m <= top; m++ {
+		s += 1 - NoRunProb(n, m)
 	}
 	return s
 }
@@ -200,8 +197,8 @@ func CutBySeeds(k int, edges [][2]int) []int {
 func Petersen() [][2]int {
 	var e [][2]int
 	for i := range 5 {
-		e = append(e, [2]int{i, (i + 1) % 5})      // the outer cycle
-		e = append(e, [2]int{i, i + 5})            // the spokes
+		e = append(e, [2]int{i, (i + 1) % 5})     // the outer cycle
+		e = append(e, [2]int{i, i + 5})           // the spokes
 		e = append(e, [2]int{i + 5, (i+2)%5 + 5}) // the inner star
 	}
 	return e
@@ -232,7 +229,7 @@ func RunEvents(rng *rand.Rand, ns []int, c float64) []int {
 	// region runs
 	nmax := ns[len(ns)-1]
 	xs := Tosses(rng, nmax+RunLength(nmax, c)+2) // xs[i] is toss i+1
-	h := make([]int, len(xs)+1)                    // h[i]: the run of heads from toss i+1
+	h := make([]int, len(xs)+1)                  // h[i]: the run of heads from toss i+1
 	for i := len(xs) - 1; i >= 0; i-- {
 		if xs[i] {
 			h[i] = h[i+1] + 1

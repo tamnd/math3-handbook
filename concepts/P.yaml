@@ -2184,7 +2184,7 @@
     vi: các σ-đại số độc lập
   forms:
     en: [independent σ-algebra, independence of σ-algebras]
-  home: P3/03-independence/01-indep-generators
+  home: P3/03-independence-zero-one/01-indep-generators
   prerequisites: [sigma-algebra, mutually-independent]
 - id: tail-sigma-algebra
   term:
@@ -2192,7 +2192,7 @@
     vi: σ-đại số đuôi
   forms:
     en: [tail σ-algebras]
-  home: P3/03-independence/05-indep-tail
+  home: P3/03-independence-zero-one/05-indep-tail
   prerequisites: [sigma-algebra, random-variable]
 - id: tail-event
   term:
@@ -2200,7 +2200,7 @@
     vi: biến cố đuôi
   forms:
     en: [tail events]
-  home: P3/03-independence/05-indep-tail
+  home: P3/03-independence-zero-one/05-indep-tail
   prerequisites: [tail-sigma-algebra]
 - id: kolmogorov-zero-one-law
   term:
@@ -2208,7 +2208,7 @@
     vi: luật 0-1 Kolmogorov
   forms:
     en: [Kolmogorov 0-1 law, 0-1 law of Kolmogorov]
-  home: P3/03-independence/05-indep-tail
+  home: P3/03-independence-zero-one/05-indep-tail
   prerequisites: [tail-event, independent-sigma-algebras]
 - id: exchangeable-sigma-algebra
   term:
@@ -2216,7 +2216,7 @@
     vi: σ-đại số khả hoán
   forms:
     en: [exchangeable event, exchangeable events]
-  home: P3/03-independence/06-indep-hewitt-savage
+  home: P3/03-independence-zero-one/06-indep-hewitt-savage
   prerequisites: [sigma-algebra, random-variable, permutation]
 - id: hewitt-savage-zero-one-law
   term:
@@ -2224,5 +2224,5 @@
     vi: luật 0-1 Hewitt-Savage
   forms:
     en: [0-1 law of Hewitt and Savage]
-  home: P3/03-independence/06-indep-hewitt-savage
+  home: P3/03-independence-zero-one/06-indep-hewitt-savage
   prerequisites: [exchangeable-sigma-algebra, independent-sigma-algebras]

@@ -31,10 +31,10 @@ ALT = ("Two panels. (a) Two rows of 40 squares, filled for heads; the first eigh
 
 @figure("p3-indep-tail", size=(FULL, 2.0), panels=2, share=False, aspect="auto", ratios=(1.15, 1), alt=ALT)
 def tail(a, b):
-    for row, seq in ((1.3, xs), (0, ys)):
+    for row, seq, col in ((1.3, xs, "series1"), (0, ys, "series2")):
         for i in range(SHOW):
             a.polygon([(i, row), (i + 0.8, row), (i + 0.8, row + 0.8), (i, row + 0.8)],
-                      fill="accent" if seq[i] else None, color="muted", width=0.4)
+                      fill=col if seq[i] else None, color="muted", width=0.4)
     a.polygon([(-0.25, -0.25), (K - 0.05, -0.25), (K - 0.05, 2.35), (-0.25, 2.35)], color="ink", width=0.9)
     a.text((K / 2, 2.75), f"first ${K}$ places changed", size="footnotesize")
     a.text((K + (SHOW - K) / 2, 2.75), "equal after", size="footnotesize")
