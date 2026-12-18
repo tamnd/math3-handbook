@@ -85,7 +85,7 @@ $$ \mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > t) \, dt . $$
 This is the layer-cake formula @eq:fub-layer-cake for the finite measure $\mathbb{P}$.
 :::
 
-So part 2 of @prop:tail-formula holds for every $X \ge 0$, with or without a density.
+Chapter 6 proved part 1 of @prop:tail-formula. Now part 2 holds for every $X \ge 0$, with or without a density.
 
 ::: check chk:fub-link-p1
 1. Which digits of $x$ make up $U_3$? Find the first three.

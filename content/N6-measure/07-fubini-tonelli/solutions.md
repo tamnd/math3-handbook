@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:fub-counterexamples
 1. Row $m$ holds $b_{mm} = 1$ and $b_{m, m+1} = -1$, with the sum $0$. Column $1$ holds only $b_{11} = 1$, and column $n \ge 2$ holds $b_{n-1, n} = -1$ and $b_{nn} = 1$. So the sum by rows is $0$, and the sum by columns is $1$. The array is the transpose of $a_{mn}$, and the results change places.
 2. By the rule for quotients, $\frac{\partial}{\partial y} \frac{y}{x^2 + y^2} = \frac{(x^2 + y^2) - 2 y^2}{(x^2 + y^2)^2} = \frac{x^2 - y^2}{(x^2 + y^2)^2}$.
-3. Neither. Each one is a fair answer for one order, and no measure on the plane gives both. The product measure of @thm:fub-product-measure needs both measures σ-finite, and counting measure on $[0, 1]$ is not.
+3. Neither. Each one is a fair answer for one order, and the two differ. The product measure of @thm:fub-product-measure needs both measures σ-finite, and counting measure on $[0, 1]$ is not.
 :::
 
 ::: answer chk:fub-uses

@@ -2,7 +2,7 @@
 title: Rectangles and sections
 ---
 
-In this chapter $(X, \mathcal{A}, \mu)$ and $(Y, \mathcal{B}, \nu)$ are measure spaces. On $X \times Y$ the simplest sets are the rectangles $A \times B$, and the area of a rectangle should be $\mu(A) \nu(B)$. We start with the σ-algebra that the rectangles generate.
+In this chapter $(X, \mathcal{A}, \mu)$ and $(Y, \mathcal{B}, \nu)$ are measure spaces. On $X \times Y$ the simplest sets are the rectangles $A \times B$, and the area of a rectangle should be $\mu(A) \nu(B)$.
 
 ## The product σ-algebra
 
@@ -17,7 +17,7 @@ $$ (X \times Y) \setminus (A \times B) = \big((X \setminus A) \times Y\big) \cup
 So the finite disjoint unions of rectangles form an algebra (@exr:fub-rectangle-algebra).
 
 ::: figure fig:fub-rectangles {fig=n6-fub-rectangles width=0.95}
-Left: the rectangles $[0, 2] \times [0, 1.2]$ and $[1.2, 3] \times [0.6, 1.8]$. Their union is cut into three disjoint rectangles, with the areas that add up to $2.4 + 2.16 - 0.48 = 4.08$. Right: in the square $X \times Y = [0, 3]^2$, the complement of $A \times B = [1, 2]^2$ is the disjoint union of $(X \setminus A) \times Y$, in one tint, and $A \times (Y \setminus B)$, in the other.
+Left: the rectangles $[0, 2] \times [0, 1.2]$ and $[1.2, 3] \times [0.6, 1.8]$. Their union is cut into three disjoint rectangles, whose areas add up to $2.4 + 2.16 - 0.48 = 4.08$. Right: in the square $X \times Y = [0, 3]^2$, the complement of $A \times B = [1, 2]^2$ is the disjoint union of $(X \setminus A) \times Y$, in one tint, and $A \times (Y \setminus B)$, in the other.
 :::
 
 For the line and the plane the product σ-algebra is the familiar one.

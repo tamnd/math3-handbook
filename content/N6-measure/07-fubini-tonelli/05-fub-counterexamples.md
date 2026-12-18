@@ -77,7 +77,7 @@ Tonelli's theorem fails for $f = \mathbf{1}_D \ge 0$. The condition that fails i
 The diagonal of the unit square. Left: the vertical line through $x$ meets it in one point of the $y$ axis, which has Lebesgue measure $0$. Right: the horizontal line through $y$ meets it in one point of the $x$ axis, which has counting measure $1$.
 :::
 
-A fourth example is deeper. Sierpiński built, under the continuum hypothesis, a set $E \subseteq [0, 1]^2$ whose vertical sections are all countable and whose horizontal sections all have countable complements [@sierpinski1920]. The two iterated integrals of $\mathbf{1}_E$ for $m$ and $m$ are $0$ and $1$. Here both measures are finite, and every section is measurable. So $E$ is not Lebesgue measurable in the plane, by @thm:fub-complete.
+A fourth example is deeper. Sierpiński built, under the continuum hypothesis, a set $E \subseteq [0, 1]^2$ whose vertical sections are all countable and whose horizontal sections all have countable complements [@sierpinski1920]. With Lebesgue measure on both factors, the two iterated integrals of $\mathbf{1}_E$ are $0$ and $1$. Here both measures are finite, and every section is measurable. So $E$ is not Lebesgue measurable in the plane, by @thm:fub-complete.
 
 ::: check chk:fub-counterexamples
 1. Change the array to $b_{mn} = 1$ when $m = n$, $b_{mn} = -1$ when $n = m + 1$. Find both iterated sums.

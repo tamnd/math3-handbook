@@ -29,7 +29,7 @@ For $0 \le a < b$, show that $\displaystyle\int_0^1 \frac{x^b - x^a}{\ln x} \, d
 ::: exercise exr:fub-sinc {level=2}
 Let $R > 0$. Apply Fubini's theorem to $e^{-xy} \sin x$ on $(0, R) \times (0, \infty)$ to show that
 $$ \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} - \int_0^\infty e^{-Ry} \, \frac{y \sin R + \cos R}{1 + y^2} \, dy . $$
-Deduce that $\int_0^R \frac{\sin x}{x} \, dx \to \frac{\pi}{2}$ as $R \to \infty$.
+Deduce that $\int_0^R \frac{\sin x}{x} \, dx \to \frac{\pi}{2}$ as $R \to \infty$. This is a second proof of @exr:mct-sinc-limit.
 :::
 
 ::: exercise exr:fub-layer-exp {level=2}
