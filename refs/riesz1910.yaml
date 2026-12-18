@@ -1,0 +1,12 @@
+key: riesz1910
+type: article
+authors: [Frigyes Riesz]
+title: Untersuchungen über Systeme integrierbarer Funktionen
+journal: Mathematische Annalen
+volume: 69
+number: 4
+year: 1910
+pages: 449-497
+doi: 10.1007/BF01457637
+open: false
+note: In German. Introduces the spaces of functions whose p-th power is integrable, proves Hölder's and Minkowski's inequalities for integrals, and finds the dual of each of these spaces for 1 < p < ∞.

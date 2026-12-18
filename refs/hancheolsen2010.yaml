@@ -1,0 +1,12 @@
+key: hancheolsen2010
+type: article
+authors: [Harald Hanche-Olsen, Helge Holden]
+title: The Kolmogorov-Riesz compactness theorem
+journal: Expositiones Mathematicae
+volume: 28
+number: 4
+year: 2010
+pages: 385-394
+doi: 10.1016/j.exmath.2010.03.001
+open: false
+note: A short account of the theorem that characterizes the compact sets of L^p, with a proof from a lemma on finite nets and with the history of the result.
