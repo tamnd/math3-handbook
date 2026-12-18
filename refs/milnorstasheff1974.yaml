@@ -1,0 +1,10 @@
+key: milnorstasheff1974
+type: book
+authors: [John W. Milnor, James D. Stasheff]
+title: Characteristic Classes
+series: Annals of Mathematics Studies 76
+publisher: Princeton University Press
+address: Princeton
+year: 1974
+open: false
+note: Lectures of 1957 by Milnor, written up with Stasheff. The first sections define vector bundles with the tangent, normal and canonical line bundles as examples, and build induced bundles, Whitney sums and tensor products, before the Stiefel-Whitney, Chern and Pontrjagin classes.

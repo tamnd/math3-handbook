@@ -1315,6 +1315,9 @@ symbols:
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
     volume: N1
+    local:
+      - scope: G4
+        meaning: the vector space of the smooth sections of a vector bundle E
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -4438,3 +4441,36 @@ symbols:
     meaning: the translate x \mapsto f(x + h) of a function f, as \tau_h f
     concept: translation
     volume: N6
+  # G4 Manifolds, Chapter 6
+  - latex: 'g_{\alpha\beta}'
+    meaning: the transition function of two local trivializations of a vector bundle, with values in the invertible matrices
+    concept: bundle-transition-function
+    volume: G4
+  - latex: '\varepsilon^k'
+    meaning: the trivial bundle M × R^k of rank k over a manifold M
+    concept: trivial-bundle
+    volume: G4
+  - latex: 'f^*E'
+    meaning: the pullback of a vector bundle E by a smooth map f
+    concept: pullback-bundle
+    volume: G4
+  - latex: 'NM'
+    meaning: the normal bundle of a submanifold M of R^n
+    concept: normal-bundle
+    volume: G4
+  - latex: 'N_pM'
+    meaning: the normal space of a submanifold M of R^n at the point p, the orthogonal complement of T_pM
+    concept: normal-bundle
+    volume: G4
+  - latex: '\gamma^1_n'
+    meaning: the tautological line bundle over RP^n, whose fibre over a line is the line itself
+    concept: tautological-bundle
+    volume: G4
+  - latex: '\gamma^k(\mathbb{R}^n)'
+    meaning: the tautological bundle over the Grassmannian Gr(k, R^n), whose fibre over a subspace is the subspace itself
+    concept: tautological-bundle
+    volume: G4
+  - latex: 'E_c'
+    meaning: the bundle over S^2 with the clutching function c
+    concept: clutching-function
+    volume: G4

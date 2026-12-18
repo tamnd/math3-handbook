@@ -1,0 +1,10 @@
+key: steenrod1951
+type: book
+authors: [Norman Steenrod]
+title: The Topology of Fibre Bundles
+series: Princeton Mathematical Series 14
+publisher: Princeton University Press
+address: Princeton
+year: 1951
+open: false
+note: The first book on fibre bundles. Part I defines coordinate bundles with their coordinate transformations, builds a bundle from given transformations, and classifies the bundles over spheres by their characteristic maps.
