@@ -3906,6 +3906,15 @@ symbols:
     meaning: the separable degree of a finite extension L/K, the number of its K-embeddings into a large field
     concept: separable-degree
     volume: A5
+  # A5 Galois Theory, Chapter 6
+  - latex: '\operatorname{Gal}(.)'
+    meaning: the Galois group of an extension L/K, as Gal(L/K), or of a separable polynomial f, as Gal(f)
+    concept: galois-group
+    volume: A5
+  - latex: 'L^{H}'
+    meaning: the fixed field of a group H of automorphisms of a field L
+    concept: fixed-field
+    volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$

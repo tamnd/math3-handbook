@@ -3989,3 +3989,61 @@
     vi: phức Koszul
   home: A6/03-projective-modules/07-proj-resolutions
   prerequisites: [chain-complex, exterior-power, projective-resolution]
+
+# A5 Galois Theory, Chapter 6: The fundamental theorem of Galois theory.
+- id: galois-group
+  term:
+    en: Galois group
+    vi: nhóm Galois
+  forms:
+    en: [Galois groups]
+  home: A5/06-fundamental-theorem/01-ftgt-group
+  prerequisites: [extension-automorphism, field-extension]
+  mathlib: AlgEquiv
+- id: galois-group-of-polynomial
+  term:
+    en: Galois group of a polynomial
+    vi: nhóm Galois của một đa thức
+  home: A5/06-fundamental-theorem/01-ftgt-group
+  prerequisites: [galois-group, splitting-field, separable-polynomial]
+  mathlib: Polynomial.Gal
+- id: fixed-field
+  term:
+    en: fixed field
+    vi: trường cố định
+  forms:
+    en: [fixed fields]
+  home: A5/06-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [galois-group, intermediate-field]
+  mathlib: IntermediateField.fixedField
+- id: character-of-group
+  term:
+    en: character of a group into a field
+    vi: đặc trưng của một nhóm vào một trường
+  home: A5/06-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [group-homomorphism, field]
+- id: independence-of-characters
+  term:
+    en: independence of characters
+    vi: tính độc lập của các đặc trưng
+  home: A5/06-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [character-of-group, linear-independence]
+  mathlib: linearIndependent_monoidHom
+- id: galois-extension
+  term:
+    en: Galois extension
+    vi: mở rộng Galois
+  forms:
+    en: [Galois extensions]
+  home: A5/06-fundamental-theorem/03-ftgt-galois
+  prerequisites: [normal-extension, separable-extension, fixed-field]
+  mathlib: IsGalois
+- id: galois-correspondence
+  term:
+    en: Galois correspondence
+    vi: tương ứng Galois
+  forms:
+    en: [fundamental theorem of Galois theory]
+  home: A5/06-fundamental-theorem/04-ftgt-fundamental
+  prerequisites: [galois-extension, fixed-field, subgroup-lattice, normal-subgroup]
+  mathlib: IsGalois.intermediateFieldEquivSubgroup
