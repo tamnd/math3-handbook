@@ -1,7 +1,7 @@
 ---
 title: Một vài trị riêng của một ma trận lớn
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/01-arn-opening.md
-source_hash: ""
+source_hash: "5bfe15ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Phương pháp lũy thừa của C1 chỉ dùng các phép nhân. Từ một vec
 
 Phương pháp lũy thừa chỉ giữ vectơ cuối $x_{30}$, nhưng 30 phép nhân sinh ra cả một không gian. Không gian con Krylov
 $$ \mathcal{K}_k(A, v) = \operatorname{span} \{ v, A v, \dots, A^{k - 1} v \} $$
-của @def:nla-krylov-subspace chứa $x_{k - 1}$ và mọi tổ hợp khác của các vectơ. Xấp xỉ tốt nhất trong không gian này tốt hơn nhiều. @fig:arn-opening cho thấy kết quả của quá trình Lanczos, mà @sec:arn-lanczos sẽ suy ra. Sau 30 phép nhân, ước lượng lớn nhất là 7.9855, với sai số 0.0126, nhỏ hơn sai số của phương pháp lũy thừa mười một lần. Ước lượng nhỏ nhất lớn hơn $\lambda_{\min}$ một lượng 0.0111, trong khi phương pháp lũy thừa hoàn toàn không tìm được $\lambda_{\min}$ nếu không có phép dịch.
+của @def:nla-krylov-subspace chứa $x_{k - 1}$ và mọi tổ hợp khác của các vectơ. Xấp xỉ tốt nhất trong không gian này tốt hơn nhiều. @fig:arn-opening cho thấy kết quả của quá trình Lanczos, mà @sec:arn-lanczos sẽ suy ra. Sau 30 phép nhân, ước lượng lớn nhất là 7.9855, với sai số 0.0126, nhỏ hơn sai số của phương pháp lũy thừa mười một lần. Ước lượng nhỏ nhất lớn hơn $\lambda_{\min}$ một lượng 0.0111, trong khi phương pháp lũy thừa hoàn toàn không tìm được trị riêng này nếu không có phép dịch.
 
 Ở bước $k$, phương pháp cho $k$ ước lượng, gọi là các giá trị Ritz. Giá trị lớn nhất và nhỏ nhất di chuyển nhanh về hai đầu phổ, còn các giá trị ở bên trong di chuyển chậm. Chi phí nhỏ: 30 phép nhân và khoảng $9n$ flop mỗi bước cho hệ thức truy hồi, tổng cộng ít hơn $10^{7}$ flop, và ba vectơ bộ nhớ nếu ta chỉ muốn các trị riêng.
 

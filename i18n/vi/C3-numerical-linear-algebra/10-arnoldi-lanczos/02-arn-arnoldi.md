@@ -1,7 +1,7 @@
 ---
 title: Quá trình Arnoldi
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/02-arn-arnoldi.md
-source_hash: ""
+source_hash: "44f5cd1b"
 translator: agent
 reviewed_by: ""
 ---

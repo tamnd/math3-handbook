@@ -1,7 +1,7 @@
 ---
 title: Arnoldi và Lanczos
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/index.md
-source_hash: ""
+source_hash: "742c0a6d"
 translator: agent
 reviewed_by: ""
 ---

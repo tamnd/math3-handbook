@@ -1,7 +1,7 @@
 ---
 title: Giá trị Ritz
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/03-arn-ritz.md
-source_hash: ""
+source_hash: "8dd20bb4"
 translator: agent
 reviewed_by: ""
 ---
