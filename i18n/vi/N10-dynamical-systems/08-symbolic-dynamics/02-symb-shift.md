@@ -35,7 +35,7 @@ $$ d(\sigma(s), \sigma(t)) = \sum_{i \ge 0} \frac{\delta(s_{i+1}, t_{i+1})}{2^i}
 Với phần 3, $\sigma^n(s) = s$ nghĩa là $s_{i + n} = s_i$ với mọi $i$. Khi đó $s$ là từ $s_0 \ldots s_{n-1}$ lặp lại mãi mãi, $s = \overline{s_0 \ldots s_{n-1}}$, và mỗi từ trong $N^n$ từ cho một điểm như vậy. Với phần 4, cho $s \in \Sigma_N$ và $n \ge 1$. Điểm $t = \overline{s_0 \ldots s_{n-1}}$ tuần hoàn và nằm trong $[s_0 \ldots s_{n-1}]$, nên $d(s, t) \le 2^{-(n-1)}$ theo @prop:symb-cylinders. Phần 2 và phần 5 là @exr:symb-shift-proof.
 :::
 
-Phần 5 nói rằng hai quỹ đạo khác nhau tách xa nhau một khoảng cố định, một tính chất gọi là tính giãn nở. Phần 1 nói rằng trong một bước chúng tách xa nhau nhiều nhất theo thừa số $2$. Các điểm của $[s_0 \ldots s_{n-1}]$ ở cách nhau không quá $2^{-(n-1-k)}$ trong $k < n$ bước, và sau đó chúng có thể ở bất cứ đâu. Đây là sự phụ thuộc nhạy cảm của ánh xạ nhân đôi ở Chương 1, viết bằng ký hiệu.
+Phần 5 nói rằng hai quỹ đạo khác nhau tách xa nhau một khoảng cố định, một tính chất gọi là tính giãn cách. Phần 1 nói rằng trong một bước chúng tách xa nhau nhiều nhất theo thừa số $2$. Các điểm của $[s_0 \ldots s_{n-1}]$ ở cách nhau không quá $2^{-(n-1-k)}$ trong $k < n$ bước, và sau đó chúng có thể ở bất cứ đâu. Đây là sự phụ thuộc nhạy cảm của ánh xạ nhân đôi ở Chương 1, viết bằng ký hiệu.
 
 Theo phần 3 và @eq:orb-divisor-sum, phép dịch đầy đủ trên $\Sigma_2$ có $P_1 = 2$, $P_2 = 2$, $P_3 = 6$ và $P_4 = 12$ điểm có chu kỳ nguyên tố $1, 2, 3, 4$. Hai điểm bất động là $\overline{0}$ và $\overline{1}$, và các điểm có chu kỳ nguyên tố $2$ là $\overline{01}$ và $\overline{10}$, chúng tạo thành một quỹ đạo. Tổng quát, $P_n = \sum_{d \mid n} \mu_M(n/d) N^d$, với hàm Möbius $\mu_M$.
 
