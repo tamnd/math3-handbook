@@ -29,7 +29,7 @@ A configuration is a row of cells with a head over one of them, so a run is a li
 A diagram also shows the cost of a run. Its height is the number of steps, and its width is the number of cells that the run visits. @fig:turm-copy is the diagram of the machine Copy, which turns a word $w$ over $\{ 0, 1 \}$ into $w \sqcup w$. In each round it marks the next symbol of $w$ by $X$ for $0$ or $Y$ for $1$, and carries the symbol in its state to the end of the copy. It writes the symbol there and walks back to the mark, which it restores. Each round crosses the gap between the word and its copy twice, so the head zigzags across the diagram, and each round on a word of length $n$ costs $2n + 3$ steps. With $n$ rounds and a walk back at the end, the run takes $2(n + 1)^2$ steps (@exr:turm-copy-count).
 
 ::: figure fig:turm-copy {fig=f5-turm-copy width=1.0}
-The space-time diagram of Copy on $011$, in two columns: steps $0$ to $16$ and $17$ to $32$. Each round marks a symbol of $w$ with $X$ or $Y$ (rows $0$, $9$ and $18$) and carries it right past the gap. It writes the symbol at the end of the copy, walks back and restores the mark. The run halts after $32 = 2 (3 + 1)^2$ steps with $011 \sqcup 011$, the head on the first symbol.
+The space-time diagram of Copy on $011$, in two columns: steps $0$ to $16$ and $17$ to $32$. Each round starts in $q_0$, at rows $0$, $9$ and $18$, marks a symbol of $w$ with $X$ or $Y$ and carries it right past the gap. It writes the symbol at the end of the copy, walks back and restores the mark. The run halts after $32 = 2 (3 + 1)^2$ steps with $011 \sqcup 011$, the head on the first symbol.
 :::
 
 ## The palindromes

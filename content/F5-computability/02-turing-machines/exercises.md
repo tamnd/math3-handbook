@@ -92,7 +92,7 @@ Read Minsky's paper on Post's problem of tag [@minsky1961].
 ::: exercise exr:turm-compute {level=2 compute=true}
 Use the Go package `examples/F5/tm`, with `go test ./F5/tm` from `examples`, or your own simulator.
 
-1. Check the step counts of Succ, Add, Copy and Pal stated in @sec:turm-examples on all words of length at most $10$.
+1. Check the step counts of Add, stated in @sec:turm-machine, and of Succ, Copy and Pal, stated in @sec:turm-examples, on all words of length at most $10$.
 2. Run `Search(n, 50)` for $n = 1, 2, 3$, and check the lower bounds of @sec:turm-busy-beaver. Run the champions and draw their space-time diagrams with `Diagram`.
 3. Compile Mult with `FromRegm`, count the states and the steps on a few inputs, and compare with the steps of Mult in Chapter 1.
 :::
