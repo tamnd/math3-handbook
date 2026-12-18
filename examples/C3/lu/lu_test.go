@@ -195,17 +195,17 @@ func TestBlocked(t *testing.T) {
 		}
 		d := maxAbsDiff(f.F, g.F) / f.F.NormMax()
 		t.Logf("nb=%d: largest difference of the factors %.2g", nb, d)
-		if d > 1e-12 {
+		if d != 0 {
 			t.Fatalf("nb=%d: %g", nb, d)
 		}
 	}
 }
 
 // TestBlasRatio checks prop:luc-blas-ratio: operations per number moved for axpy, the matrix-vector product and
-// the matrix product of order n are 2n/(3n), 2n^2/(n^2 + 2n) and 2n^3/(4n^2).
+// the matrix product of order n are 2n/(3n), 2n^2/(n^2 + 3n) and 2n^3/(4n^2).
 func TestBlasRatio(t *testing.T) {
 	for _, n := range []float64{10, 100, 1000} {
-		r1, r2, r3 := 2*n/(3*n), 2*n*n/(n*n+2*n), 2*n*n*n/(4*n*n)
+		r1, r2, r3 := 2*n/(3*n), 2*n*n/(n*n+3*n), 2*n*n*n/(4*n*n)
 		t.Logf("n=%g: %.3g %.3g %.3g", n, r1, r2, r3)
 		if r1 != 2.0/3 || r2 >= 2 || r3 != n/2 {
 			t.Fatal(n)

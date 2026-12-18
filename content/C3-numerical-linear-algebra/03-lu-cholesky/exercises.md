@@ -121,7 +121,7 @@ Consider the right-looking blocked LU of @sec:luc-lu with partial pivoting insid
 ::: exercise exr:luc-complete-conjecture {level=4 source=higham2002}
 For complete pivoting on real matrices it was conjectured that $\rho_n \le n$, and the conjecture stood for more than twenty years.
 
-1. A Hadamard matrix $H$ of order $n$ has entries $\pm 1$ and $H^{\mathsf T} H = n I$. Show that the last pivot of elimination on $H$ is $\pm n$ for every choice of row and column exchanges, so that $\rho_n \ge n$ for $H$. Check the cases $n = 2$ and $n = 4$.
+1. A Hadamard matrix $H$ of order $n$ has entries $\pm 1$ and $H^{\mathsf T} H = n I$. Show that the last pivot of elimination on $H$ is $\pm n$ for every choice of row and column exchanges with which elimination runs to the end, for example complete pivoting, so that $\rho_n \ge n$ for $H$. Check the cases $n = 2$ and $n = 4$.
 2. Read Section 9.4 of [@higham2002] and the paper [@gould1991] cited there. Explain how a matrix of order 13 with $\rho_{13} > 13$ was found, and why a result found in floating point arithmetic needed a further check.
 3. Compare the size of the known counterexamples with Wilkinson's bound $f(n)$ of @eq:luc-complete-bound for $n = 13$.
 :::

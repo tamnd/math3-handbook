@@ -48,11 +48,11 @@ for {
 }
 ```
 
-The test `TestRandomGrowth` factors random matrices with independent standard normal entries. On average rook pivoting scans 2.53 rows and columns per step for $n = 10$, 2.86 for $n = 50$, 3.02 for $n = 100$ and 3.14 for $n = 200$. Partial pivoting scans one column per step, and rook pivoting always scans at least the column and one row. So rook pivoting costs about three times the comparisons of partial pivoting. Its search stays within one row and one column at a time, which suits blocked algorithms better than a search of the whole block.
+The test `TestRandomGrowth` factors random matrices with independent standard normal entries. On average rook pivoting scans 2.53 rows and columns per step for $n = 10$, 2.86 for $n = 50$, 3.02 for $n = 100$ and 3.14 for $n = 200$. Partial pivoting scans one column per step, and rook pivoting always scans at least the column and one row. So rook pivoting costs about three times the comparisons of partial pivoting.
 
 On Wilkinson's matrix, rook pivoting stops the growth. At step 1 every entry of column 1 has size 1, and the row search finds no larger entry, so the pivot is $w_{11}$. At step 2 the last column holds the entries of size 2 that step 1 created, so the row search moves the pivot there. From then on the doubling stops, and @fig:luc-growth-wilkinson shows the growth 2 for every $n$, as for complete pivoting.
 
-For rook pivoting the worst case lies between the two others. The bound $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$ was proved in 1997 [@foster1997]. It grows a little faster than Wilkinson's bound @eq:luc-complete-bound, but much more slowly than $2^{n - 1}$.
+For rook pivoting the worst case lies between the two others. The bound $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$ was proved in 1997 [@foster1997]. Its exponent is three times that of Wilkinson's bound @eq:luc-complete-bound, $1.2 \cdot 10^{7}$ against 3570 at $n = 100$, but it grows much more slowly than $2^{n - 1}$.
 
 ## Growth in practice
 

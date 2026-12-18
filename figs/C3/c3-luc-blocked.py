@@ -2,7 +2,7 @@
 size b, after one earlier step.
 
 The picture is drawn to scale with n = 12 and b = 3, so the finished part has width b = 3. The program checks
-the areas: the panel has (n - 2b) b entries, U_12 has b (n - 3b) and the trailing block (n - 3b)^2, and with the
+the areas: the panel has (n - b) b entries, U_12 has b (n - 2b) and the trailing block (n - 2b)^2, and with the
 finished part they cover the n^2 entries."""
 
 from mhb.figlib import WIDE, figure

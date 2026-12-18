@@ -2,7 +2,7 @@
 title: Symmetric matrices
 ---
 
-A symmetric matrix has half as many independent entries as a general one, and its factorization should cost half as much. For a positive definite matrix this is the Cholesky factorization $A = R^{\mathsf T} R$ of A1 (@thm:cholesky, @alg:cholesky). It costs about $\frac{1}{3} n^{3}$ flops, it needs no pivoting, and C1 proved it backward stable without a growth factor (@thm:dls-cholesky-stable). @thm:luc-schur-spd is the reason: every Schur complement is positive definite, so every pivot is positive. For a symmetric matrix that is not definite, none of this holds.
+A symmetric matrix has half as many independent entries as a general one, and its factorization should cost half as much. For a positive definite matrix this is the Cholesky factorization $A = L L^{\mathsf T}$ of A1 (@thm:cholesky, @alg:cholesky). It costs about $\frac{1}{3} n^{3}$ flops, it needs no pivoting, and C1 proved it backward stable without a growth factor (@thm:dls-cholesky-stable). @thm:luc-schur-spd is the reason: every Schur complement is positive definite, so every pivot is positive. For a symmetric matrix that is not definite, none of this holds.
 
 ## The LDLᵀ factorization
 
@@ -75,7 +75,7 @@ A pivot of order 1 with the entries $a_{ik}$ below it replaces the active block 
 
 ::: theorem thm:luc-bunch-kaufman-growth (Growth of Bunch-Kaufman pivoting)
 Let $A$ be symmetric and invertible. Then every pivot that Bunch-Kaufman pivoting chooses is invertible, and
-$$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.57^{\, n - 1} . $$ {#eq:luc-bk-growth}
+$$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.56^{\, n - 1} . $$ {#eq:luc-bk-growth}
 :::
 
 ::: proof
@@ -91,13 +91,13 @@ $$ \frac{\lambda^{2} \alpha \sigma + 2 \lambda \sigma \lambda + \sigma^{2} \alph
 The number $\alpha$ of @eq:luc-alpha solves $4 \alpha^{2} - \alpha - 1 = 0$, and this equation is equivalent to $(1 + 1/\alpha)^{2} = 1 + 2/(1 - \alpha)$ (@exr:luc-alpha). So a step of order 2, which eliminates two columns, grows $\mu$ by at most $(1 + 1/\alpha)^{2}$, the same as two steps of order 1. Every step that changes the active block leaves at least one column after it, so at most $n - 1$ columns are eliminated with an update, and @eq:luc-bk-growth follows.
 :::
 
-The bound is larger than the $2^{n - 1}$ of partial pivoting, and, as there, the matrices of practice stay far from it. The test `TestBunchKaufman` factors random symmetric matrices $B + B^{\mathsf T}$, with $B$ standard normal. For $n = 5$, 20 and 100 it finds 1, 4 and 25 pivots of order 2, the growth factors 2.18, 2.78 and 11.4, and $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ equal to $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ and $3.5 \cdot 10^{-14}$. @fig:luc-bunch-kaufman shows where the steps of the factorization of order 100 fall among the four cases. N. Higham proved that the factorization with this pivoting is normwise backward stable [@higham2002, Chapter 11].
+The bound is larger than the $2^{n - 1}$ of partial pivoting, and, as there, the matrices of practice stay far from it. The test `TestBunchKaufman` factors random symmetric matrices $B + B^{\mathsf T}$, with $B$ standard normal. For $n = 5$, 20 and 100 it finds 1, 4 and 25 pivots of order 2, the growth factors 2.18, 2.78 and 11.4, and $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ equal to $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ and $3.5 \cdot 10^{-14}$. @fig:luc-bunch-kaufman shows where the steps fall among the four cases for another random symmetric matrix of order 100, with 23 pivots of order 2. N. Higham proved that the factorization with this pivoting is normwise backward stable [@higham2002, Chapter 11].
 
 ::: figure fig:luc-bunch-kaufman {fig=c3-luc-bunch-kaufman width=0.9}
 The steps of Bunch-Kaufman pivoting on a random symmetric matrix of order 100, in the plane of $\lambda/\sigma$ (horizontal) and $\lvert a_{kk} \rvert/\lambda$ (vertical). Above the line at $\alpha$ the step takes case 1. Between that line and the line $\lvert a_{kk} \rvert/\lambda = \alpha \lambda/\sigma$ it takes case 2. Below both lines it takes case 3 (grey circles) or case 4 (accent dots), according to $a_{rr}$. The black dots are the steps of cases 1 and 2.
 :::
 
-One weakness remains. The bound concerns the entries of the Schur complements, not the entries of $L$. In case 2 the multipliers $a_{ik}/a_{kk}$ can be as large as $\sigma/(\alpha \lambda)$, which has no bound. C. Ashcraft, R. Grimes and J. Lewis showed that large entries of $L$ can spoil the solution, and they proposed a rook search for the pivot of order 2, which bounds the entries of $L$ by $\max(1/\alpha, 1/(1 - \alpha))$ [@ashcraft1998]. LAPACK offers both forms.
+One weakness remains. The bound concerns the entries of the Schur complements, not the entries of $L$. In case 2 the multipliers $a_{ik}/a_{kk}$ can be as large as $\sigma/(\alpha \lambda)$, which has no bound. C. Ashcraft, R. Grimes and J. Lewis showed that large entries of $L$ can spoil the solution. They proposed a rook search for the pivot of order 2, which bounds the entries of $L$ by $\max(1/\alpha, 1/(1 - \alpha))$ [@ashcraft1998]. LAPACK offers both forms.
 
 ::: check chk:luc-symmetric
 1. Which case of @def:luc-bunch-kaufman applies to $J$, and what are $L$ and $D$?

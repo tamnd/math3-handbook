@@ -32,7 +32,7 @@ where $L_{11}$ is unit lower triangular, $U_{11}$ is upper triangular with the $
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
 :::
 
-Part 3 says that elimination does not depend on the way it is grouped. Eliminate one column at a time or a block of $k$ columns at once, as the blocked algorithm does, and the same matrix remains. It also gives the pivots in terms of determinants. Let $A_k$ be the leading block of order $k$. By part 1, $\det A_k$ is the product of the first $k$ pivots, so the pivot of step $k$ is $\det A_k / \det A_{k - 1}$. This is the formula on which Wilkinson built the bound @eq:luc-complete-bound.
+Part 3 says that elimination does not depend on the way it is grouped. Eliminate one column at a time or a block of $k$ columns at once, as the blocked algorithm does, and the same matrix remains. It also gives the pivots in terms of determinants. Let $A_k$ be the leading block of order $k$. By parts 1 and 3, $\det A_k$ is the product of the first $k$ pivots, so the pivot of step $k$ is $\det A_k / \det A_{k - 1}$. This is the formula on which Wilkinson built the bound @eq:luc-complete-bound.
 
 Take the matrix
 $$ A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix} . $$

@@ -2,7 +2,7 @@
 title: LU organized
 ---
 
-A1 defined the LU factorization (@def:lu-factorization), proved that elimination without row exchanges produces it (@thm:lu) and wrote it as @alg:lu. Elimination on an $n \times n$ matrix costs about $\frac{2}{3} n^{3}$ flops (@prop:elimination-count). This section keeps the arithmetic and changes the order in which it is done. The order does not change the result, even in floating point, but it changes the speed.
+A1 defined the LU factorization (@def:lu-factorization), proved that elimination without row exchanges produces it (@thm:lu) and wrote it as @alg:lu. Elimination on an $n \times n$ matrix costs about $\frac{2}{3} n^{3}$ flops (@prop:elimination-count). This section keeps the arithmetic and changes the order in which it is done. The order does not change the result, even in floating point when no fused multiply-adds are used, but it changes the speed.
 
 ## The outer product form
 
@@ -11,7 +11,7 @@ $$ A = \begin{pmatrix} a_{11} & w^{\mathsf T} \\ v & A_{22} \end{pmatrix} = \beg
 Multiply out to check: the block $(2, 2)$ of the product is $v w^{\mathsf T}/a_{11} + A_{22} - v w^{\mathsf T}/a_{11} = A_{22}$. The first column of $L$ is $(1, v/a_{11})$, the first row of $U$ is $(a_{11}, w^{\mathsf T})$, and the rest of the factorization is the factorization of the matrix $A_{22} - v w^{\mathsf T}/a_{11}$ of order $n - 1$. This matrix is the Schur complement of $a_{11}$, the subject of @sec:luc-schur. Each step subtracts an outer product, a matrix of rank one, from the active block. @fig:luc-outer-product shows the active block shrinking.
 
 ::: figure fig:luc-outer-product {fig=c3-luc-outer-product width=0.95}
-Three steps of the outer product form on a matrix of order 6. At step $k$ the pivot (accent) is $u_{kk}$. The column below it becomes column $k$ of $L$ (light), and the row to its right becomes row $k$ of $U$ (light). The active block below and to the right (grey) receives the update $-\ell_k u_k^{\mathsf T}$ of rank one. The entries in white are final.
+Three steps of the outer product form on a matrix of order 6. At step $k$ the pivot (accent) is $u_{kk}$. The column below it becomes column $k$ of $L$ (light), and the row to its right becomes row $k$ of $U$ (light). The active block below and to the right (grey) receives the update $-\ell_k u_k^{\mathsf T}$ of rank one, where $\ell_k$ is column $k$ of $L$ below the diagonal and $u_k^{\mathsf T}$ is row $k$ of $U$ to the right of the diagonal. The entries in white are final.
 :::
 
 In code the step is two loops over the active block. The function `Factor` of the package `lu` runs them for every pivoting strategy, after the row and column exchanges of the step, and keeps the largest entry for the growth factor.
@@ -58,7 +58,7 @@ where $A_{11}$ is $b \times b$. The algorithm has three parts.
 @fig:luc-blocked shows one step. The function `Blocked` runs the three parts. Its last two parts are below; the panel is the loop of `Factor` restricted to $b$ columns.
 
 ::: figure fig:luc-blocked {fig=c3-luc-blocked width=0.9}
-One step of right-looking blocked LU with block size $b$. The panel (accent) is factored by the unblocked loops. The block row $U_{12}$ (light) comes from a triangular solve with $L_{11}$. The trailing block $A_{22}$ (grey) receives the update $-L_{21} U_{12}$, a matrix product with an inner dimension $b$. The left part (white) is final.
+One step of right-looking blocked LU with block size $b$. The panel (accent) is factored by the unblocked loops. The block row $U_{12}$ (light) comes from a triangular solve with $L_{11}$. The trailing block $A_{22}$ (grey) receives the update $-L_{21} U_{12}$, a matrix product with an inner dimension $b$. The first block row and block column (white) are final.
 :::
 
 ```go file=examples/C3/lu/lu.go region=blocked
