@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kummer và tính giải được bằng căn thức
 source: content/A5-galois-theory/08-radicals/index.md
-source_hash: "e7551b30"
+source_hash: "3af9f820"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,4 +36,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 6, bạn cần [[galois-group|nhóm Galois]], các mở rộng Galois và các đặc trưng hóa của chúng (@thm:ftgt-galois-equiv), định lý Dedekind về [[independence-of-characters|tính độc lập của các đặc trưng]] (@thm:ftgt-dedekind) và định lý cơ bản (@thm:ftgt-fundamental). Từ Chương 1, bạn cần [[field-norm|chuẩn của mở rộng]] và [[field-trace|vết của mở rộng]] (@def:fext-norm-trace). Từ Chương 2 và Chương 4, bạn cần [[splitting-field|trường phân rã]], [[normal-closure|bao đóng chuẩn tắc]] và sự kiện mọi mở rộng trong đặc số 0 đều tách được (@thm:sepn-char-zero). Từ A3, bạn cần [[solvable-group|nhóm giải được]] và các tính chất đóng của chúng (@thm:solv-closure), [[derived-series|dãy dẫn xuất]] và sự kiện $S_n$ giải được đúng khi $n \leq 4$ (@thm:solv-sn).
+Từ Chương 6, bạn cần [[galois-group|nhóm Galois]], các mở rộng Galois và các đặc trưng hóa của chúng (@thm:ftgt-galois-equiv), định lý Dedekind về [[independence-of-characters|tính độc lập của các đặc trưng]] (@thm:ftgt-dedekind) và định lý cơ bản (@thm:ftgt-fundamental). Từ Chương 1, bạn cần [[field-norm|chuẩn của mở rộng]] và [[field-trace|vết của mở rộng]] (@def:fext-norm-trace). Từ Chương 2 và Chương 4, bạn cần [[splitting-field|trường phân rã]], [[normal-closure-field|bao đóng chuẩn tắc của một mở rộng]] và sự kiện mọi mở rộng trong đặc số 0 đều tách được (@thm:sepn-char-zero). Từ A3, bạn cần [[solvable-group|nhóm giải được]] và các tính chất đóng của chúng (@thm:solv-closure), [[derived-series|dãy dẫn xuất]] và sự kiện $S_n$ giải được đúng khi $n \leq 4$ (@thm:solv-sn).
