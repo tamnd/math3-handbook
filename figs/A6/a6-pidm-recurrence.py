@@ -37,5 +37,5 @@ def recurrence(c):
     for n in range(9):
         c.point((n, float(QA[n])), color="series1", r=1.8)
         c.point((n, float(QB[n])), color="series2", r=1.8)
-    c.label((8.4, 9.4), "1 + n", pos="left", size="scriptsize", color="series1")
+    c.label((8.4, 9.4), "1 + n", pos="right", size="scriptsize", color="series1")
     c.label((8.4, 8.4), "n", pos="right", size="scriptsize", color="series2")
