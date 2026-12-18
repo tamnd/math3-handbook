@@ -6077,3 +6077,71 @@
   home: N10/03-stable-manifolds/07-stm-center
   prerequisites: [hyperbolic-equilibrium, stable-manifold]
   mathlib: none
+# N6 Measure, Chapter 5
+- id: integral-of-simple-function
+  term:
+    en: integral of a simple function
+    vi: tích phân của hàm đơn giản
+  forms:
+    en: [integrals of simple functions]
+    vi: [các tích phân của hàm đơn giản]
+  home: N6/05-lebesgue-integral/01-lint-simple
+  prerequisites: [simple-function, measure-space]
+  mathlib: MeasureTheory.SimpleFunc.lintegral
+- id: integral-against-measure
+  term:
+    en: integral with respect to μ
+    vi: tích phân theo μ
+  forms:
+    en: [integral with respect to a measure, integrals with respect to a measure]
+    vi: [tích phân theo một độ đo]
+  home: N6/05-lebesgue-integral/02-lint-nonnegative
+  prerequisites: [integral-of-simple-function, measurable-map]
+  mathlib: MeasureTheory.lintegral
+- id: integrable-function-measure
+  term:
+    en: integrable function
+    vi: hàm khả tích
+  forms:
+    en: [integrable functions]
+    vi: [các hàm khả tích]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [integral-against-measure]
+  mathlib: MeasureTheory.Integrable
+- id: positive-part-of-function
+  term:
+    en: positive part
+    vi: phần dương
+  forms:
+    en: [positive parts]
+    vi: [các phần dương]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [measurable-map]
+- id: negative-part-of-function
+  term:
+    en: negative part
+    vi: phần âm
+  forms:
+    en: [negative parts]
+    vi: [các phần âm]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [measurable-map]
+- id: markov-inequality-measure
+  term:
+    en: Markov's inequality for a measure
+    vi: bất đẳng thức Markov cho độ đo
+  forms:
+    en: [Markov's inequality]
+    vi: [bất đẳng thức Markov]
+  home: N6/05-lebesgue-integral/04-lint-integrable
+  prerequisites: [integral-against-measure]
+  mathlib: MeasureTheory.mul_meas_ge_le_lintegral
+- id: absolute-continuity-of-integral
+  term:
+    en: absolute continuity of the integral
+    vi: tính liên tục tuyệt đối của tích phân
+  forms:
+    en: []
+    vi: []
+  home: N6/05-lebesgue-integral/06-lint-functional
+  prerequisites: [integrable-function-measure]

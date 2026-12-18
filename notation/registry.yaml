@@ -4135,3 +4135,16 @@ symbols:
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
     concept: rank-of-smooth-map
     volume: G4
+  # N6 Measure, Chapter 5
+  - latex: '\int . \, d\mu'
+    meaning: the integral of a function with respect to a measure mu
+    concept: integral-against-measure
+    volume: N6
+  - latex: 'f^{+}'
+    meaning: the positive part max(f, 0) of a function f
+    concept: positive-part-of-function
+    volume: N6
+  - latex: 'f^{-}'
+    meaning: the negative part max(-f, 0) of a function f
+    concept: negative-part-of-function
+    volume: N6
