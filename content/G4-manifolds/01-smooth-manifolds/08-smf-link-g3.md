@@ -6,7 +6,7 @@ Readers of G3 have met smooth surfaces before, as subsets of $\mathbb{R}^3$. Thi
 
 ## Regular surfaces are manifolds {#sec:smf-link-g3-surfaces link=G3}
 
-G3 defined a [[regular-surface|regular surface]] $S \subseteq \mathbb{R}^3$ by local parametrizations (@def:rsf-regular-surface). Each point $\mathbf{p} \in S$ lies in the image of a smooth map $\mathbf{x} \colon U \to S$, defined on an open set $U$ of $\mathbb{R}^2$, which is a homeomorphism onto an open set $\mathbf{x}(U)$ of $S$, and whose differential is one to one at each point (@def:rsf-parametrization).
+G3 defined a [[regular-surface|regular surface]] $S \subseteq \mathbb{R}^3$ by local parametrizations (@def:rsf-regular-surface). Each point $\mathbf{p} \in S$ lies in the image of a smooth map $\mathbf{x} \colon U \to S$, defined on an open set $U$ of $\mathbb{R}^2$, which is a homeomorphism onto an open set $\mathbf{x}(U)$ of $S$. The differential of $\mathbf{x}$ is one to one at each point (@def:rsf-parametrization).
 
 ::: proposition prop:smf-regular-surface (Regular surfaces are smooth manifolds)
 Let $S$ be a regular surface. The pairs $\big( \mathbf{x}(U), \mathbf{x}^{-1} \big)$, for the parametrizations $\mathbf{x} \colon U \to S$, form a smooth atlas of $S$. So $S$ is a smooth $2$-manifold.

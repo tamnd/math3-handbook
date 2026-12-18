@@ -31,7 +31,7 @@ By the chain rule it is $DF$ times the invertible matrix $D\varphi^{-1}$, so its
 
 *Step 4: straighten $S$.* Let $\psi(\mathbf{v}, \mathbf{w}) = \big( \mathbf{v}, \mathbf{w} - S(\mathbf{v}) \big)$ on the open set $V = W' \times \mathbb{R}^{n-r}$ of $\mathbb{R}^n$. It is a diffeomorphism of $V$ onto itself, with the inverse $(\mathbf{v}, \mathbf{w}) \mapsto \big( \mathbf{v}, \mathbf{w} + S(\mathbf{v}) \big)$, so it is a chart. For $(\mathbf{u}, \mathbf{y}) \in W' \times W''$ the point $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) \big)$ lies in $V$, and
 $$ \psi \circ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) - S(\mathbf{u}) \big) = (\mathbf{u}, \mathbf{0}) . $$
-With $U = \varphi^{-1}(W' \times W'')$, composed with the first charts, this is @eq:sie-rank-form.
+Let $Z \subseteq \mathbb{R}^n$ be the image of the chart of $N$ at $F(p)$ from Step 1. The points $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y})$ lie in $V \cap Z$, and $\psi$ restricted to the open set $V \cap Z$ is still a chart. With $U = \varphi^{-1}(W' \times W'')$, composed with the first charts, this is @eq:sie-rank-form.
 :::
 
 ## Immersions and submersions
