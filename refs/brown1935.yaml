@@ -8,4 +8,4 @@ year: 1935
 pages: 379-394
 doi: 10.1090/S0002-9947-1935-1501816-5
 open: true
-note: Proves that the critical values of a smooth map are nowhere dense, the first form of the theorem that Sard later sharpened to measure zero.
+note: Proves that the critical values of a smooth map contain no open set, so that the regular values are dense, the first form of the theorem that Sard later sharpened to measure zero.
