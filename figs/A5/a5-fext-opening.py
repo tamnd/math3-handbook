@@ -25,7 +25,11 @@ ALT = ("Left: a seven by seven grid of dots, the pairs of integers a and b from 
 
 @figure("a5-fext-opening", size=(FULL, 2.3), panels=2, ratios=(1, 2.1), share=False, alt=ALT)
 def opening(a, b):
-    a.axes(-3.4, 4.0, -3.4, 4.0, xlabel="a", ylabel="b", xticks=(-3, 3), yticks=(-3, 3), zero="")
+    a.axes(-3.4, 4.0, -3.4, 4.0, xlabel="a", ylabel="b", xticks=(-3, 3), yticks=(-3, 3),
+           yticklabels=("", ""), zero="")
+    # The b ticks are labelled outside the grid: beside the axis, the label -3 ran into a dot of the bottom row.
+    for y, side in ((-3, "below right"), (3, "above right")):
+        a.label((0, y), str(y), pos=side, size="footnotesize", gap=2.6)
     for p in PAIRS:
         if p in MARK:
             a.point(p, color=MARK[p], r=2.6)

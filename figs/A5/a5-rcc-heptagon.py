@@ -35,9 +35,11 @@ def heptagon(c):
     c.polygon(pts, color="accent", width=1.0)
     for k in (1, 2, 3):
         c.helper(pts[k], pts[7 - k])
-        c.point((ETA[k - 1] / 2, 0), rf"\tfrac{{\eta_{k}}}{{2}}", pos="below right" if k == 1 else "below left",
-                r=1.8, size="footnotesize")
+        # All three labels sit below right: below left, the label of eta_3/2 lay on the circle.
+        c.point((ETA[k - 1] / 2, 0), rf"\tfrac{{\eta_{k}}}{{2}}", pos="below right", r=1.8, size="footnotesize")
     for k, q in enumerate(pts):
         ang = math.degrees(math.atan2(q[1], q[0]))
-        c.point(q, r"1" if k == 0 else rf"\zeta^{{{k}}}" if k > 1 else r"\zeta", pos=ang, color="accent", r=2.2,
+        # The label 1 goes above right, off the real axis.
+        c.point(q, r"1" if k == 0 else rf"\zeta^{{{k}}}" if k > 1 else r"\zeta", pos=40 if k == 0 else ang,
+                color="accent", r=2.2,
                 lcolor="ink", size="footnotesize")

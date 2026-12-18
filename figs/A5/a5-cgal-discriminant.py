@@ -54,6 +54,8 @@ def plane(c):
     for (p, q), (name, d) in PTS.items():
         c.point((p, q * S))
         side = {(-3, 1): "below", (-7, 7): "left", (0, -2): "left", (1, 1): "above right"}[(p, q)]
-        c.label((p, q * S), name, pos=side, size="scriptsize")
+        # The label of (-7, 7) sits left of the shaded region, which ends at p = -3 * 1.55^2 = -7.21.
+        at = (-7.45, q * S) if (p, q) == (-7, 7) else (p, q * S)
+        c.label(at, name, pos=side, size="scriptsize")
     c.text((-5.3, -1.0), "$\\Delta > 0$: three real roots", pos="center", size="footnotesize", color="accent")
     c.text((-4.0, -3.4), "$\\Delta < 0$: one real root", pos="center", size="footnotesize")

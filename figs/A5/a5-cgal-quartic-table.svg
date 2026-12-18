@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.87pt" height="146.91pt" viewBox="0 0 373.87 146.91">
 <!-- figure a5-cgal-quartic-table from figs/A5/a5-cgal-quartic-table.py, function tree; fig:cgal-quartic-table -->
-<metadata id="m3-figure">{"name": "a5-cgal-quartic-table", "source": "figs/A5/a5-cgal-quartic-table.py", "function": "tree", "labels": ["fig:cgal-quartic-table"], "sha256": "0675f677cc6c0a4c417276838974845befb936b45a0ac1980655a1efe36b0af5", "alt": "A decision tree. At the top: f an irreducible quartic with resolvent cubic R and discriminant Delta. Three branches by the number of rational roots of R. No rational root: if Delta is a square the group is A_4, of order 12, for example x to the 4 plus 8x plus 12; otherwise S_4, of order 24, for example x to the 4 minus x minus 1. Three roots: V_4, of order 4, for example x to the 4 plus 1. One root: if f factors over Q of the square root of Delta the group is C_4, of order 4, for example x to the 4 minus 4x squared plus 2; otherwise D_4, of order 8, for example x to the 4 minus 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-cgal-quartic-table", "source": "figs/A5/a5-cgal-quartic-table.py", "function": "tree", "labels": ["fig:cgal-quartic-table"], "sha256": "e1b6f622608870c517c6e3fa84b44821617b8eb5ce8e5b9d0bfd8168f92dbd12", "alt": "A decision tree. At the top: f an irreducible quartic with resolvent cubic R and discriminant Delta. Three branches by the number of rational roots of R. No rational root: if Delta is a square the group is A_4, of order 12, for example x to the 4 plus 8x plus 12; otherwise S_4, of order 24, for example x to the 4 minus x minus 1. Three roots: V_4, of order 4, for example x to the 4 plus 1. One root: if f factors over Q of the square root of Delta the group is C_4, of order 4, for example x to the 4 minus 4x squared plus 2; otherwise D_4, of order 8, for example x to the 4 minus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -417,38 +417,38 @@
 <use xlink:href="#glyph-0-12" x="195.009" y="143.219"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="230.097" y="94.12"/>
+<use xlink:href="#glyph-0-0" x="225.196" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-12" x="235.944" y="94.12"/>
-<use xlink:href="#glyph-1-10" x="238.105" y="94.12"/>
-<use xlink:href="#glyph-1-5" x="241.29" y="94.12"/>
-<use xlink:href="#glyph-1-11" x="244.273" y="94.12"/>
-<use xlink:href="#glyph-1-9" x="246.475" y="94.12"/>
-<use xlink:href="#glyph-1-1" x="249.988" y="94.12"/>
-<use xlink:href="#glyph-1-14" x="252.581" y="94.12"/>
+<use xlink:href="#glyph-1-12" x="231.044" y="94.12"/>
+<use xlink:href="#glyph-1-10" x="233.204" y="94.12"/>
+<use xlink:href="#glyph-1-5" x="236.389" y="94.12"/>
+<use xlink:href="#glyph-1-11" x="239.372" y="94.12"/>
+<use xlink:href="#glyph-1-9" x="241.575" y="94.12"/>
+<use xlink:href="#glyph-1-1" x="245.087" y="94.12"/>
+<use xlink:href="#glyph-1-14" x="247.68" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-9" x="257.041" y="94.12"/>
+<use xlink:href="#glyph-1-9" x="252.14" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-17" x="260.512" y="94.12"/>
+<use xlink:href="#glyph-1-17" x="255.611" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-2" x="263.92" y="94.12"/>
-<use xlink:href="#glyph-1-1" x="267.035" y="94.12"/>
+<use xlink:href="#glyph-1-2" x="259.019" y="94.12"/>
+<use xlink:href="#glyph-1-1" x="262.135" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-17" x="271.364" y="94.12"/>
-<use xlink:href="#glyph-0-6" x="276.256" y="94.12"/>
+<use xlink:href="#glyph-0-17" x="266.463" y="94.12"/>
+<use xlink:href="#glyph-0-6" x="271.356" y="94.12"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-18" x="278.737" y="94.486"/>
+<use xlink:href="#glyph-0-18" x="273.837" y="94.486"/>
 </g>
-<path fill="none" stroke-width="0.279" stroke="#6b7280" stroke-miterlimit="10" d="M -24.83 75.57 L -20.4 75.57 " transform="matrix(0.999, 0, 0, -0.999, 307.788, 163.786)"/>
+<path fill="none" stroke-width="0.279" stroke="#6b7280" stroke-miterlimit="10" d="M -24.84 75.57 L -20.4 75.57 " transform="matrix(0.999, 0, 0, -0.999, 302.887, 163.786)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="282.968" y="94.12"/>
-<use xlink:href="#glyph-0-9" x="287.401" y="94.12"/>
+<use xlink:href="#glyph-0-4" x="278.067" y="94.12"/>
+<use xlink:href="#glyph-0-9" x="282.5" y="94.12"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-9" x="334.431" y="94.202"/>

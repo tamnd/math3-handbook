@@ -54,10 +54,10 @@ def leaf(c, x, y, g, n, ex):
     c.label((x, y - 0.55), ex, pos="center", size="scriptsize", color="muted")
 
 
-def edge(c, p, q, lab=None, side="left"):
+def edge(c, p, q, lab=None, side="left", dx=0.0):
     c.arrow((p[0], p[1] - HB), (q[0], q[1] + HB), color="muted", width=0.6)
     if lab:
-        m = ((p[0] + q[0]) / 2, (p[1] + q[1] - 0.02) / 2)
+        m = ((p[0] + q[0]) / 2 + dx, (p[1] + q[1] - 0.02) / 2)
         c.label(m, lab, pos=side, size="scriptsize", color="muted")
 
 
@@ -80,7 +80,7 @@ def tree(c):
     edge(c, m3, lv)
     leaf(c, *lv, "V_4", 4, r"x^4+1")
     r1, r2 = (2.1, low), (3.9, low)
-    edge(c, m1, r1, r"f\text{ factors over }\mathbb{Q}(\sqrt{\Delta})", "left")
+    edge(c, m1, r1, r"f\text{ factors over }\mathbb{Q}(\sqrt{\Delta})", "left", dx=-0.12)
     edge(c, m1, r2, r"\text{otherwise}", "right")
     leaf(c, *r1, "C_4", 4, r"x^4-4x^2+2")
     leaf(c, *r2, "D_4", 8, r"x^4-2")

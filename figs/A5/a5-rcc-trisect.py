@@ -39,7 +39,8 @@ def trisect(a, b):
     a.view(-0.15, 1.55, -0.2, 1.15)
 
     # the graph is drawn at half height, so that the panel is not too tall; the y ticks carry the true values
-    b.axes(-2.2, 2.3, -2.1, 2.1, xlabel="x", ylabel="", xticks=(), yticks=(-1.5, 1.5), yticklabels=("-3", "3"))
+    b.axes(-2.2, 2.3, -2.1, 2.1, xlabel="x", ylabel="", xticks=(), yticks=(-1.5, 1.5), yticklabels=("-3", "3"),
+           zero="")   # no 0 label: it sat on the curve
     b.function(lambda x: f(x) / 2, -2.2, 2.3, ymax=2.1)
     for r, pos in zip(ROOTS, ("above left", "above left", "below left")):
         b.point((r, 0), f"{r:.3f}", pos=pos, color="accent", r=2.2, lcolor="ink", size="footnotesize")

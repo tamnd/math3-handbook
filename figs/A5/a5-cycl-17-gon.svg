@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.55pt" height="219.95pt" viewBox="0 0 357.55 219.95">
 <!-- figure a5-cycl-17-gon from figs/A5/a5-cycl-17-gon.py, function gon; fig:cycl-17-gon -->
-<metadata id="m3-figure">{"name": "a5-cycl-17-gon", "source": "figs/A5/a5-cycl-17-gon.py", "function": "gon", "labels": ["fig:cycl-17-gon"], "sha256": "512b3d2302e0c0340bce11e9caed4e46d3e3ebe613c25773e5e321be6b434b4e", "alt": "Left: a horizontal axis with four circles. Each circle has a diameter from the point (0, 1) to a point (s, c), and crosses the axis at the two roots of x squared minus s x plus c. The first, large and grey, crosses at eta 0, about 1.56, and eta 1, about minus 2.56. Two black circles cross at xi 0, about 2.05, and at xi 1, about 0.34, with their partners. A small red circle crosses at lambda 0, about 1.86. Right: a unit circle with a regular 17-gon inscribed in red. A dashed vertical line at x = lambda 0 over 2 meets the circle at the first corner zeta."}</metadata>
+<metadata id="m3-figure">{"name": "a5-cycl-17-gon", "source": "figs/A5/a5-cycl-17-gon.py", "function": "gon", "labels": ["fig:cycl-17-gon"], "sha256": "427d1e5b5ff53b7360a361ca923cf783ca5b26fbec52ebf9e8c9f1f6ce8ec2a8", "alt": "Left: a horizontal axis with four circles. Each circle has a diameter from the point (0, 1) to a point (s, c), and crosses the axis at the two roots of x squared minus s x plus c. The first, large and grey, crosses at eta 0, about 1.56, and eta 1, about minus 2.56. Two black circles cross at xi 0, about 2.05, and at xi 1, about 0.34, with their partners. A small red circle crosses at lambda 0, about 1.86. Right: a unit circle with a regular 17-gon inscribed in red. A dashed vertical line at x = lambda 0 over 2 meets the circle at the first corner zeta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,12 +70,12 @@
 <path fill="#1f2328" d="M 174.68 63.68 C 174.68 62.75 173.93 61.99 172.99 61.99 C 172.05 61.99 171.3 62.75 171.3 63.68 C 171.3 64.62 172.05 65.38 172.99 65.38 C 173.93 65.38 174.68 64.62 174.68 63.68 Z M 174.68 63.68 "/>
 <path fill="#1f2328" d="M 121.34 63.68 C 121.34 62.75 120.59 61.99 119.65 61.99 C 118.72 61.99 117.96 62.75 117.96 63.68 C 117.96 64.62 118.72 65.38 119.65 65.38 C 120.59 65.38 121.34 64.62 121.34 63.68 Z M 121.34 63.68 "/>
 <path fill="#962c54" d="M 168.91 63.68 C 168.91 62.75 168.15 61.99 167.21 61.99 C 166.28 61.99 165.52 62.75 165.52 63.68 C 165.52 64.62 166.28 65.38 167.21 65.38 C 168.15 65.38 168.91 64.62 168.91 63.68 Z M 168.91 63.68 "/>
-<path fill="#ffffff" fill-opacity="0.85" d="M 155.6 65.86 L 148.77 65.86 C 148.21 65.86 147.77 66.31 147.77 66.86 L 147.77 72.55 C 147.77 73.1 148.21 73.54 148.77 73.54 L 155.6 73.54 C 156.15 73.54 156.6 73.1 156.6 72.55 L 156.6 66.86 C 156.6 66.31 156.15 65.86 155.6 65.86 Z M 155.6 65.86 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 161.15 77.3 L 154.31 77.3 C 153.76 77.3 153.32 77.75 153.32 78.3 L 153.32 83.98 C 153.32 84.54 153.76 84.98 154.31 84.98 L 161.15 84.98 C 161.7 84.98 162.14 84.54 162.14 83.98 L 162.14 78.3 C 162.14 77.75 161.7 77.3 161.15 77.3 Z M 161.15 77.3 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="149.263" y="70.414"/>
+<use xlink:href="#glyph-0-0" x="154.81" y="81.852"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="152.293" y="71.877"/>
+<use xlink:href="#glyph-1-0" x="157.84" y="83.315"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 37.91 65.78 L 31.07 65.78 C 30.52 65.78 30.07 66.22 30.07 66.77 L 30.07 72.46 C 30.07 73.01 30.52 73.46 31.07 73.46 L 37.91 73.46 C 38.46 73.46 38.9 73.01 38.9 72.46 L 38.9 66.77 C 38.9 66.22 38.46 65.78 37.91 65.78 Z M 37.91 65.78 "/>
 <g fill="#6b7280">
@@ -91,12 +91,12 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="178.613" y="73.228"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 128.13 65.78 L 121.95 65.78 C 121.4 65.78 120.95 66.22 120.95 66.77 L 120.95 74.22 C 120.95 74.77 121.4 75.21 121.95 75.21 L 128.13 75.21 C 128.68 75.21 129.12 74.77 129.12 74.22 L 129.12 66.77 C 129.12 66.22 128.68 65.78 128.13 65.78 Z M 128.13 65.78 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 129.32 52.12 L 123.14 52.12 C 122.59 52.12 122.14 52.57 122.14 53.12 L 122.14 60.56 C 122.14 61.11 122.59 61.56 123.14 61.56 L 129.32 61.56 C 129.87 61.56 130.32 61.11 130.32 60.56 L 130.32 53.12 C 130.32 52.57 129.87 52.12 129.32 52.12 Z M 129.32 52.12 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="122.447" y="72.133"/>
+<use xlink:href="#glyph-0-1" x="123.636" y="58.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="124.822" y="73.596"/>
+<use xlink:href="#glyph-1-1" x="126.011" y="59.941"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 165.09 52.11 L 157.85 52.11 C 157.3 52.11 156.85 52.56 156.85 53.11 L 156.85 60.48 C 156.85 61.03 157.3 61.47 157.85 61.47 L 165.09 61.47 C 165.64 61.47 166.08 61.03 166.08 60.48 L 166.08 53.11 C 166.08 52.56 165.64 52.11 165.09 52.11 Z M 165.09 52.11 "/>
 <g fill="#962c54">

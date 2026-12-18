@@ -40,8 +40,9 @@ def roots(a, b):
     b.axes(-1.1, 0.9, -0.3, 2.3, xlabel="", ylabel="", xticks=(), yticks=(), zero="0")
     b.segment((0, 0), (Z.real, Z.imag), color="ink", width=0.7)
     b.segment((0, 0), (W.real, W.imag), color="accent", width=1.0)
-    b.arc((0, 0), 0.5, 0, math.degrees(PHI), color="ink", width=0.5)
-    b.label((0.5 * math.cos(math.radians(92)), 0.5 * math.sin(math.radians(92))), r"\varphi", pos="above left")
+    # The arc of phi has radius 0.8, outside the label of phi/2, and phi sits on it between sqrt z and the axis.
+    b.arc((0, 0), 0.8, 0, math.degrees(PHI), color="ink", width=0.5)
+    b.label((0.8 * math.cos(math.radians(72)), 0.8 * math.sin(math.radians(72))), r"\varphi", pos=72)
     b.angle((0, 0), (1, 0), (W.real, W.imag), r=14, color="accent", label=r"\varphi/2")
     b.point((Z.real, Z.imag), "z", pos="left", r=2.0)
     b.point((W.real, W.imag), r"\sqrt{z}", pos="right", color="accent", r=2.4, lcolor="ink")

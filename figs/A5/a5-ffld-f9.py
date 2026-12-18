@@ -51,7 +51,10 @@ def bent(c, p, q, bend=0.22, shrink=0.17):
     c.path(pts, color="accent", width=0.8, arrow="->", smooth=True)
 
 
-BEND = [-0.22, 0.22, 0.22, -0.3, -0.4, 0.22, 0.42, 0.22]
+# The arrow from 2 + i to 1 bends down (0.35) so that it leaves below the label 2 + i, not through it.
+BEND = [-0.22, 0.22, 0.22, -0.3, -0.4, 0.22, 0.42, 0.35]
+# The label 2 + 2i sits above left: below left, the arrow to i started on it.
+NAMEPOS = {(2, 2): 135}
 
 
 @figure("a5-ffld-f9", size=(5.3, 2.9), panels=2, share=False, ratios=(1.25, 1), alt=ALT)
@@ -70,7 +73,7 @@ def f9(a, b):
     for k in range(8):
         x, y = POW[k][0] * S, POW[k][1] * S
         a.point((x, y), color="ink")
-        a.label((x, y), name(POW[k]), pos=225, size="footnotesize")
+        a.label((x, y), name(POW[k]), pos=NAMEPOS.get(POW[k], 225), size="footnotesize")
         a.label((x, y), str(k), pos=45, size="footnotesize", color="accent")
     a.view(-1.15, 3.1, -1.05, 3.05)
     for k in range(8):

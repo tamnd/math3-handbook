@@ -39,6 +39,7 @@ def pentagon(c):
     c.point((ETA, 0), r"\eta", pos="below right", r=2.0)
     c.point((ETA / 2, 0), r"\tfrac{\eta}{2}", pos="below left", r=1.6, size="footnotesize")
     names = ["1", r"\zeta", r"\zeta^2", r"\zeta^3", r"\zeta^4"]
-    poss = ["right", "above right", "above left", "below left", "below right"]
+    # the label 1 sits above right, off the real axis
+    poss = ["above right", "above right", "above left", "below left", "below right"]
     for q, nm, pos in zip(pts, names, poss):
         c.point(q, nm, pos=pos, color="accent", r=2.2, lcolor="ink")

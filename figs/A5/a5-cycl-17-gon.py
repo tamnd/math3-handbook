@@ -63,11 +63,13 @@ def gon(a, b):
         a.circle((cx, cy), rad, color=col, width=0.6 if col != "accent" else 0.9)
         a.segment((0, 1), (s, c), color=col, width=0.35, dash="dashed")
         a.point((s, c), color=col, r=1.4)
-    marks = [(ETA0, r"\eta_0", -115, "muted"), (ETA1, r"\eta_1", -60, "muted"), (XI0, r"\xi_0", -45, "ink"),
-             (XI1, r"\xi_1", -60, "ink"), (LAM0, r"\lambda_0", 115, "accent")]
-    for x, name, ang, col in marks:
+    # eta_0 and xi_1 sit inside the red circle: eta_0 is labelled below the arc, xi_1 above the axis inside it.
+    marks = [(ETA0, r"\eta_0", -90, "muted", 13.5), (ETA1, r"\eta_1", -60, "muted", 2.2),
+             (XI0, r"\xi_0", -45, "ink", 2.2), (XI1, r"\xi_1", 40, "ink", 3.0),
+             (LAM0, r"\lambda_0", 115, "accent", 2.2)]
+    for x, name, ang, col, gap in marks:
         a.point((x, 0), color=col)
-        a.label((x, 0), name, pos=ang, color=col, size="scriptsize", halo=True)
+        a.label((x, 0), name, pos=ang, color=col, size="scriptsize", halo=True, gap=gap)
     a.view(-3.4, 2.6, -4.35, 1.95)
 
     b.circle((0, 0), 1.0, color="muted", width=0.5)
