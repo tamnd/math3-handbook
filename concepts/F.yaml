@@ -3589,6 +3589,7 @@
     vi: tương đương phạm trù
   forms:
     en: [equivalences of categories, equivalent categories]
+    vi: [các phạm trù tương đương]
   home: F6/03-equivalences/03-eqv-equivalence
   prerequisites: [functor, natural-isomorphism]
   mathlib: CategoryTheory.Equivalence

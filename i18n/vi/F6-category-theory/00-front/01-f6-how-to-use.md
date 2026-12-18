@@ -20,7 +20,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 - nhận ra một phạm trù, một hàm tử và một phép biến đổi tự nhiên trong đại số, tôpô và thứ tự, và kiểm tra các tiên đề trên một ví dụ hữu hạn;
 - xác định những cấu xạ nào là đơn cấu, toàn cấu và đẳng cấu trong Set, Grp, Ring, Top và trong một tập sắp thứ tự bộ phận, và dùng tính đối ngẫu để giảm một nửa công việc;
-- chứng minh rằng một hàm tử là một tương đương bằng cách chứng minh nó đầy và trung thành, và toàn ánh trên các vật sai khác đẳng cấu, và tính một bộ khung;
+- chứng minh rằng một hàm tử là một tương đương bằng cách chứng minh nó đầy và trung thành, và toàn ánh trên các vật sai khác đẳng cấu, và tính một khung;
 - phát biểu và chứng minh bổ đề Yoneda, và dùng nó để chứng minh rằng một vật có một tính chất phổ dụng là duy nhất sai khác một đẳng cấu duy nhất;
 - tính giới hạn và đối giới hạn trong Set, Grp, Top và trong một tập sắp thứ tự bộ phận, dựng mọi giới hạn từ tích và bộ cân bằng, và đọc các tích, không gian con, thương và phép dán của G1 như giới hạn và đối giới hạn;
 - tìm các hàm tử liên hợp của một hàm tử, chứng minh rằng liên hợp phải bảo toàn giới hạn, và đọc nhóm tự do, abel hóa, compact hóa Stone-Čech và luật mũ như các phép liên hợp;

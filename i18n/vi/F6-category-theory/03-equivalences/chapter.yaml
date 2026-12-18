@@ -1,0 +1,9 @@
+title: "Tương đương phạm trù"
+budget: 28
+concepts: [isomorphism-of-categories, equivalence-of-categories, essentially-surjective-functor, skeletal-category, skeleton-of-category, dual-equivalence]
+figures: [f6-eqv-opening, f6-eqv-equivalence, f6-eqv-preorder, f6-eqv-criterion, f6-eqv-skeleton, f6-eqv-dual-vect, f6-eqv-boolean, f6-eqv-galois]
+sources: [eilenbergmaclane1945, stone1936, stone1937, maclane1998, riehl2016, leinster2014, andersonfuller1992, mathlib2026]
+source: content/F6-category-theory/03-equivalences/chapter.yaml
+source_hash: "85c01f8c"
+translator: agent
+reviewed_by: ""

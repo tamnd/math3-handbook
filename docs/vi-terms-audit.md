@@ -575,7 +575,7 @@ The F6 front matter chose these words. The registry has no category theory conce
 | functor, endofunctor | hàm tử, tự hàm tử |
 | natural transformation, natural isomorphism | phép biến đổi tự nhiên, đẳng cấu tự nhiên |
 | full, faithful | đầy, trung thành |
-| equivalence of categories, skeleton | tương đương phạm trù, bộ khung |
+| equivalence of categories, skeleton | tương đương phạm trù, khung (the registry term; the front matter first had bộ khung) |
 | opposite category | phạm trù đối |
 | monomorphism, epimorphism | đơn cấu, toàn cấu |
 | universal property | tính chất phổ dụng |
@@ -645,6 +645,27 @@ F6 Chapter 2 (Functors and natural transformations) chose these words. The regis
 | G-set, equivariant map | G-tập, ánh xạ đẳng biến |
 | isomorphism of categories | đẳng cấu phạm trù |
 | discrete category, 2-category | phạm trù rời rạc, 2-phạm trù |
+
+F6 Chapter 3 (Equivalences of categories) chose these words. The registry gives đẳng cấu phạm trù, tương đương phạm trù (with the form các phạm trù tương đương for "equivalent categories"), toàn ánh cốt yếu, phạm trù khung, khung and tương đương đối ngẫu.
+
+| English | Vietnamese |
+|---|---|
+| inverse equivalence | tương đương nghịch đảo |
+| unit, counit (of an equivalence) | đơn vị, đối đơn vị |
+| adjoint equivalence | tương đương liên hợp |
+| criterion (for an equivalence) | tiêu chuẩn |
+| essential surjectivity | tính toàn ánh cốt yếu |
+| (a class of) isomorphic objects | lớp các vật đẳng cấu với nhau |
+| axiom of global choice | tiên đề chọn toàn cục |
+| reflect (isomorphisms) | phản ánh |
+| principle of invariance | nguyên lý bất biến |
+| order isomorphism | đẳng cấu thứ tự |
+| chain | xích |
+| pointed set | tập có điểm gốc |
+| Boolean ring, symmetric difference | vành Boole, hiệu đối xứng |
+| commutative C*-algebra with a unit | C*-đại số giao hoán có đơn vị |
+| Stone, Gelfand, Pontryagin duality | đối ngẫu Stone, đối ngẫu Gelfand, đối ngẫu Pontryagin |
+| Galois correspondence | tương ứng Galois |
 | category of arrows | phạm trù các mũi tên |
 | representable functor, adjoint functor | hàm tử biểu diễn được, hàm tử liên hợp |
 | presheaf | tiền bó |
