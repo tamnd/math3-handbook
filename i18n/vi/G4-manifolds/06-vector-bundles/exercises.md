@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/06-vector-bundles/exercises.md
-source_hash: "3493c9f8"
+source_hash: "224f50af"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Cho $f \colon S^1 \to S^1$ là $f(z) = z^2$. Viết $q = (\cos s, \sin s)$.
 Cho $F \colon \mathbb{R}^n \to \mathbb{R}^{n - m}$ trơn với giá trị chính quy $c$, và $M = F^{-1}(c)$.
 
 1. Chứng minh rằng các gradient $\nabla F^1, \dots, \nabla F^{n - m}$ là một khung toàn cục của $NM$, nên $NM$ tầm thường.
-2. Cho biết khung này với $S^n$, và với mặt xuyến $(\sqrt{x^2 + y^2} - 2)^2 + z^2 = 1$.
+2. Cho biết khung này với $S^{n-1} \subseteq \mathbb{R}^n$, và với mặt xuyến $(\sqrt{x^2 + y^2} - 2)^2 + z^2 = 1$.
 3. Cho $\mathbf{N}(t)$ là vectơ pháp tuyến đơn vị $\mathbf{x}_t \times \mathbf{x}_s / \lvert \mathbf{x}_t \times \mathbf{x}_s \rvert$ của mặt Möbius @eq:vbd-mobius-surface tại $(t, 0)$. Chứng minh rằng $\mathbf{N}(t + 2\pi) = -\mathbf{N}(t)$, và suy ra mặt này không phải là một tập mức chính quy của một hàm $\mathbb{R}^3 \to \mathbb{R}$.
 :::
 
@@ -115,7 +115,7 @@ Hãy đọc Mục 2 và 3 trong cuốn *Characteristic Classes* của Milnor và
 :::
 
 ::: exercise exr:vbd-compute {level=2 compute=true}
-Gói `examples/G4/bundle` có `Transition`, `CocycleDefect`, `Winding`, `TS2Clutching` và `Rotation`.
+Gói `examples/G4/bundle` có `Transition`, `CocycleDefect`, `Mul`, `Winding`, `TS2Clutching` và `Rotation`.
 
 1. Chạy `Winding(TS2Clutching(1), n)` với $n = 3, 4, 5, 8$ và $100$. Giải thích mỗi kết quả từ bước góc thật $4\pi/n$. Vì sao $n = 4$ là một trường hợp ranh giới?
 2. Tính số vòng quấn của hàm dán của @exr:vbd-clutching-ts2 bằng `Winding`, dùng `Mul`.

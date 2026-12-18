@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/06-vector-bundles/solutions.md
-source_hash: "73a985a5"
+source_hash: "8a03438c"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,11 +83,11 @@ Vậy hai trường, vốn trơn trên $M$, là một cơ sở tại mỗi đi�
 ::: solution exr:vbd-tm-cocycle
 1. Trên $U_\alpha \cap U_\beta \cap U_\gamma$, $\varphi_\alpha \circ \varphi_\gamma^{-1} = (\varphi_\alpha \circ \varphi_\beta^{-1}) \circ (\varphi_\beta \circ \varphi_\gamma^{-1})$ gần $\varphi_\gamma(p)$. Quy tắc dây chuyền cho thấy ma trận Jacobi tại $\varphi_\gamma(p)$ bằng tích của ma trận Jacobi của thừa số thứ nhất tại $\varphi_\beta(p)$ và ma trận Jacobi của thừa số thứ hai tại $\varphi_\gamma(p)$, tức là $g_{\alpha\gamma} = g_{\alpha\beta} \, g_{\beta\gamma}$. Ngoài ra $g_{\alpha\alpha}$ là ma trận Jacobi của ánh xạ đồng nhất, tức là $I$.
 2. $h_{\alpha\beta} h_{\beta\gamma} = (g_{\alpha\beta}^{-1})^{\mathsf T}(g_{\beta\gamma}^{-1})^{\mathsf T} = \big( g_{\beta\gamma}^{-1} g_{\alpha\beta}^{-1} \big)^{\mathsf T} = \big( (g_{\alpha\beta} g_{\beta\gamma})^{-1} \big)^{\mathsf T} = h_{\alpha\gamma}$.
-3. $\det$ có tính nhân, nên $\det g_{\alpha\beta} \det g_{\beta\gamma} = \det g_{\alpha\gamma}$. Với các bản đồ chiếu nổi, $\det g_{SN} = -1/\lVert \mathbf{u} \rVert^4$ theo @chk:vbd-definition và cách nó biến đổi khi co giãn: ma trận $\lVert \mathbf{u} \rVert^2 I - 2\mathbf{u}\mathbf{u}^{\mathsf T}$ có các trị riêng $\lVert \mathbf{u} \rVert^2$ và $-\lVert \mathbf{u} \rVert^2$. Vậy định thức âm trên toàn bộ phần giao. Chương 9 đọc dấu này: hai bản đồ có định hướng ngược nhau.
+3. $\det$ có tính nhân, nên $\det g_{\alpha\beta} \det g_{\beta\gamma} = \det g_{\alpha\gamma}$. Với các bản đồ chiếu nổi, $\det g_{SN} = -1/\lVert \mathbf{u} \rVert^4$ tại mỗi $\mathbf{u} \ne \mathbf{0}$, không chỉ tại điểm của @chk:vbd-definition. Thật vậy, $g_{SN} = (\lVert \mathbf{u} \rVert^2 I - 2\mathbf{u}\mathbf{u}^{\mathsf T})/\lVert \mathbf{u} \rVert^4$ theo @eq:vbd-ts2-transition. Ma trận ở tử số có trị riêng $-\lVert \mathbf{u} \rVert^2$ trên $\mathbf{u}$ và $\lVert \mathbf{u} \rVert^2$ trên $\mathbf{u}^\perp$, nên định thức của nó là $-\lVert \mathbf{u} \rVert^4$. Chia một ma trận $2 \times 2$ cho $\lVert \mathbf{u} \rVert^4$ thì định thức bị chia cho $\lVert \mathbf{u} \rVert^8$. Vậy định thức âm trên toàn bộ phần giao. Chương 9 đọc dấu này: hai bản đồ có định hướng ngược nhau.
 :::
 
 ::: solution exr:vbd-tautological-rp1
-1. $U_1 = \{ [x^1 : x^2] : x^1 \ne 0 \}$ và $U_2 = \{ x^2 \ne 0 \}$. Phần giao của chúng là tập các đường thẳng không trùng với trục nào. Hàm $x^1/x^2$ liên tục trên đó và không có không điểm. Nó nhận cả hai dấu, tại $[1 : 1]$ và $[1 : -1]$, nên phần giao không liên thông. Nó có hai thành phần liên thông $\{ x^1/x^2 > 0 \}$ và $\{ x^1/x^2 < 0 \}$, mỗi thành phần là một bản sao của một khoảng mở các góc.
+1. $U_1 = \{ [x^1 : x^2] : x^1 \ne 0 \}$ và $U_2 = \{ x^2 \ne 0 \}$. Phần giao của chúng là tập các đường thẳng không phải trục $x^1$ cũng không phải trục $x^2$. Hàm $x^1/x^2$ liên tục trên đó và không có không điểm. Nó nhận cả hai dấu, tại $[1 : 1]$ và $[1 : -1]$, nên phần giao không liên thông. Nó có hai thành phần liên thông $\{ x^1/x^2 > 0 \}$ và $\{ x^1/x^2 < 0 \}$, mỗi thành phần là một bản sao của một khoảng mở các góc.
 2. Đây là mô tả các thành phần liên thông trong 1.
 3. Qua $h$, điểm $(\cos t, \sin t)$ đi tới $[\cos\tfrac{t}{2} : \sin\tfrac{t}{2}]$, và $x^1/x^2 = \cot\tfrac{t}{2}$. Giá trị này dương khi $0 < t < \pi$, tức là trên cung trên $A$, và âm khi $\pi < t < 2\pi$, tức là trên cung dưới $B$. Ngoài ra $h^{-1}(U_1) = \{ t \ne \pi \}$ và $h^{-1}(U_2) = \{ t \ne 0 \}$, tức là các tập $U_2$ và $U_1$ của @prop:vbd-mobius theo thứ tự ngược lại. Với các dấu $+$ trên $A$ và $-$ trên $B$, đối chu trình kéo lùi là @eq:vbd-mobius-cocycle sai khác các thừa số dương, như @prop:vbd-tautological-mobius dự đoán.
 :::
@@ -100,7 +100,7 @@ Vậy hai trường, vốn trơn trên $M$, là một cơ sở tại mỗi đi�
 
 ::: solution exr:vbd-normal-level-set
 1. Đây là chứng minh của @prop:vbd-normal-subbundle với ánh xạ toàn cục $F$ thay cho ánh xạ địa phương. Vì $c$ là một giá trị chính quy, các hàng của $DF(p)$ độc lập tuyến tính tại mỗi $p \in M$, và chúng sinh ra $(\ker dF_p)^\perp = N_pM$.
-2. Với $S^n = F^{-1}(1)$ và $F = \lvert \mathbf{x} \rvert^2$, khung là $\nabla F = 2p$. Với mặt xuyến, đặt $\rho = \sqrt{x^2 + y^2}$ và $F = (\rho - 2)^2 + z^2$, khung là $\nabla F = 2\big( (\rho - 2)x/\rho, \ (\rho - 2)y/\rho, \ z \big)$, vectơ này khác không trên mặt xuyến.
+2. Với $S^{n-1} = F^{-1}(1)$ và $F = \lvert \mathbf{x} \rvert^2$ trên $\mathbb{R}^n$, khung là $\nabla F = 2p$. Với mặt xuyến, đặt $\rho = \sqrt{x^2 + y^2}$ và $F = (\rho - 2)^2 + z^2$, khung là $\nabla F = 2\big( (\rho - 2)x/\rho, \ (\rho - 2)y/\rho, \ z \big)$, vectơ này khác không trên mặt xuyến.
 3. Tại $s = 0$,
 $$ \mathbf{x}_t \times \mathbf{x}_s = 2\big( \cos t \sin\tfrac{t}{2}, \ \sin t \sin\tfrac{t}{2}, \ -\cos\tfrac{t}{2} \big) , $$
 một vectơ có độ dài $2$. Phép đổi $t \mapsto t + 2\pi$ đổi dấu của $\sin\tfrac{t}{2}$ và $\cos\tfrac{t}{2}$, nên $\mathbf{N}(t + 2\pi) = -\mathbf{N}(t)$. Nếu mặt này là $F^{-1}(c)$ với một giá trị chính quy $c$, thì $\nabla F / \lvert \nabla F \rvert$ sẽ là một pháp tuyến đơn vị liên tục trên nó. Hàm $t \mapsto \mathbf{N}(t) \cdot \nabla F / \lvert \nabla F \rvert$ tại $\mathbf{x}(t, 0)$ nhận các giá trị $\pm 1$ và liên tục, nên nó là hằng số. Nhưng các giá trị của nó tại $t$ và $t + 2\pi$, tại cùng một điểm, lại đối nhau.

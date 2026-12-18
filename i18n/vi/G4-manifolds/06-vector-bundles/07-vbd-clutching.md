@@ -1,7 +1,7 @@
 ---
 title: Phép dán
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "938cfe94"
+source_hash: "1216a5bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Bây giờ ta co xích đạo về các cực. Với $0 \le s \le 1$, đặt
 $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varphi_N^{-1}((1 - s)\mathbf{u}) \big)^{-1} , \qquad \mathbf{u} = (\cos\theta, \sin\theta) . $$
 Điểm $\varphi_S^{-1}((1 - s)\mathbf{u})$ di chuyển từ xích đạo đến $N$, nơi $b$ xác định, và $\varphi_N^{-1}((1 - s)\mathbf{u})$ di chuyển đến $S$, nơi $a$ xác định. Do đó $A_s(\theta)$ khả nghịch và trơn theo $(s, \theta)$. Tại $s = 0$, cả hai điểm đều là điểm $\mathbf{u}$ của xích đạo, và $A_0 = c_{TS^2}$ theo @eq:vbd-frame-split. Tại $s = 1$, vòng $A_1(\theta) = b(N) \, a(S)^{-1}$ là hằng. Theo @lem:vbd-winding-homotopy, $w(c_{TS^2}) = w(A_1) = 0$. Điều này mâu thuẫn với @prop:vbd-clutching-degree, nên không có khung toàn cục nào.
 
-Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S^2$ với các tầm thường hóa trên hai chỏm là tầm thường, thì hàm dán của nó có thể biến dạng về một vòng hằng, và số vòng quấn của nó bằng $0$. Do đó $E_{R_m}$ không tầm thường khi $m \ne 0$. Người ta có thể chứng minh rằng các phân thớ hạng $2$ trên $S^2$ có định hướng tương ứng với các số nguyên, thông qua số vòng quấn của một hàm dán có định thức dương [@steenrod1951]. Nếu ta thay bản đồ $\varphi_S$ bằng cách hợp với phép phản xạ $(u^1, u^2) \mapsto (u^1, -u^2)$, thì hàm dán của $TS^2$ trở thành một vòng các phép quay với số vòng quấn $-2$ (@exr:vbd-clutching-ts2). Con số $2$, sai khác một dấu do các bản đồ quyết định, không phải là ngẫu nhiên: nó là đặc trưng Euler của $S^2$, mà Chương 10 sẽ gặp lại.
+Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S^2$ với các tầm thường hóa trên hai chỏm là tầm thường, thì hàm dán của nó có thể biến dạng về một vòng hằng, và số vòng quấn của nó bằng $0$. Do đó $E_{R_m}$ không tầm thường khi $m \ne 0$. Người ta có thể chứng minh rằng các lớp đẳng cấu của các phân thớ có định hướng hạng $2$ trên $S^2$ tương ứng với các số nguyên, thông qua số vòng quấn của một hàm dán có định thức dương [@steenrod1951]. Nếu ta thay bản đồ $\varphi_S$ bằng cách hợp với phép phản xạ $(u^1, u^2) \mapsto (u^1, -u^2)$, thì hàm dán của $TS^2$ trở thành một vòng các phép quay với số vòng quấn $-2$ (@exr:vbd-clutching-ts2). Con số $2$, sai khác một dấu do các bản đồ quyết định, không phải là ngẫu nhiên: nó là đặc trưng Euler của $S^2$, mà Chương 10 sẽ gặp lại.
 
 ## Phân thớ đường thẳng trên đường tròn
 

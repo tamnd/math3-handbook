@@ -1,7 +1,7 @@
 ---
 title: Phân thớ chính tắc
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "26c32993"
+source_hash: "81684d27"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Phân thớ $\gamma^k(\mathbb{R}^n)$ trên $\mathrm{Gr}(k, \mathbb{R}^n)$ là m�
 Các phân thớ chính tắc là phổ dụng theo nghĩa sau. Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $k$. Ánh xạ Gauss $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, là trơn, và $G^*\gamma^k(\mathbb{R}^n) \cong TM$, vì cả hai đều có thớ $T_pM$ tại $p$. Tương tự, $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. Với một mặt trong $\mathbb{R}^3$, mặt phẳng $T_pM$ được xác định bởi pháp tuyến đơn vị của nó sai khác dấu, và $G$ là ánh xạ Gauss của G3, đọc trong $\mathbb{R}P^2 = \mathrm{Gr}(1, \mathbb{R}^3)$ thông qua đường thẳng pháp. Mỗi phân thớ vectơ trên một đa tạp compact là kéo lùi của một $\gamma^k(\mathbb{R}^n)$ nào đó, với $n$ lớn, bởi một ánh xạ duy nhất sai khác đồng luân khi $n$ đủ lớn. Đây là khởi đầu của lý thuyết các lớp đặc trưng, trong [@milnorstasheff1974].
 
 ::: check chk:vbd-tautological
-1. Cho biết hàm chuyển $g_{12}$ của $\gamma^1_2$ tại điểm $[1 : -2 : 3]$.
+1. Cho biết hàm chuyển $g_{12}$ của $\gamma^1_2$, như trong @eq:vbd-tautological-transition, tại điểm $[1 : -2 : 3]$.
 2. Lát cắt $[\mathbf{x}] \mapsto ([\mathbf{x}], \, x^1 \mathbf{x} / \lvert \mathbf{x} \rvert^2)$ của $\gamma^1_n$ có xác định tốt không? Nó bằng không ở đâu?
 3. Hạng của $\gamma^2(\mathbb{R}^4)$ là bao nhiêu, và số chiều của không gian đáy của nó là bao nhiêu?
 :::
