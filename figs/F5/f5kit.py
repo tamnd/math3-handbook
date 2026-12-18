@@ -465,3 +465,124 @@ def simulate_one_tape(delta, k, start, w, limit=10 ** 6):
             a -= 1
         q, steps = nq, steps + 1
     return steps, one
+
+
+# ---------------------------------------------------------------------------------------------- primitive recursion
+# Terms of Chapter 3 as tuples, after examples/F5/prec: ("zero",), ("succ",), ("proj", k, i), ("comp", g, f1, ...),
+# ("rec", f, g) and ("rec0", a, g).
+
+def p_arity(t):
+    kind = t[0]
+    if kind in ("zero", "succ"):
+        return 1
+    if kind == "proj":
+        return t[1] if 1 <= t[2] <= t[1] else -1
+    if kind == "comp":
+        k = p_arity(t[2]) if len(t) > 2 else -1
+        ok = p_arity(t[1]) == len(t) - 2 and k >= 1 and all(p_arity(f) == k for f in t[2:])
+        return k if ok else -1
+    if kind == "rec":
+        k = p_arity(t[1])
+        return k + 1 if k >= 1 and p_arity(t[2]) == k + 2 else -1
+    return 1 if p_arity(t[2]) == 2 else -1
+
+
+def p_eval(t, *x, calls=None):
+    """t(x), with calls[0] counting one call for each node visited, as Eval of the Go package."""
+    if calls is not None:
+        calls[0] += 1
+    kind = t[0]
+    if kind == "zero":
+        return 0
+    if kind == "succ":
+        return x[0] + 1
+    if kind == "proj":
+        return x[t[2] - 1]
+    if kind == "comp":
+        return p_eval(t[1], *[p_eval(f, *x, calls=calls) for f in t[2:]], calls=calls)
+    if kind == "rec":
+        h = p_eval(t[1], *x[:-1], calls=calls)
+        for y in range(x[-1]):
+            h = p_eval(t[2], *x[:-1], y, h, calls=calls)
+        return h
+    h = t[1]
+    for y in range(x[0]):
+        h = p_eval(t[2], y, h, calls=calls)
+    return h
+
+
+def p_code(t):
+    kind = t[0]
+    if kind == "zero":
+        return seq_code(0)
+    if kind == "succ":
+        return seq_code(1)
+    if kind == "proj":
+        return seq_code(2, t[1], t[2])
+    if kind == "comp":
+        return seq_code(3, *[p_code(f) for f in t[1:]])
+    if kind == "rec":
+        return seq_code(4, p_code(t[1]), p_code(t[2]))
+    return seq_code(5, t[1], p_code(t[2]))
+
+
+def p_decode(e):
+    s = seq_decode(e)
+    t = None
+    if s == [0]:
+        t = ("zero",)
+    elif s == [1]:
+        t = ("succ",)
+    elif len(s) == 3 and s[0] == 2:
+        t = ("proj", s[1], s[2])
+    elif len(s) >= 3 and s[0] == 3:
+        parts = [p_decode(c) for c in s[1:]]
+        t = None if None in parts else ("comp", *parts)
+    elif len(s) == 3 and s[0] == 4:
+        f, g = p_decode(s[1]), p_decode(s[2])
+        t = None if f is None or g is None else ("rec", f, g)
+    elif len(s) == 3 and s[0] == 5:
+        g = p_decode(s[2])
+        t = None if g is None else ("rec0", s[1], g)
+    return t if t is not None and p_arity(t) >= 0 else None
+
+
+def p_unary(n):
+    """The first n terms of arity 1 in the order of their codes, with the codes."""
+    out, e = [], 0
+    while len(out) < n:
+        t = p_decode(e)
+        if t is not None and p_arity(t) == 1:
+            out.append((e, t))
+        e += 1
+    return out
+
+
+P_ADD = ("rec", ("proj", 1, 1), ("comp", ("succ",), ("proj", 3, 3)))
+P_MULT = ("rec", ("zero",), ("comp", P_ADD, ("proj", 3, 3), ("proj", 3, 1)))
+P_FACT = ("rec0", 1, ("comp", P_MULT, ("comp", ("succ",), ("proj", 2, 1)), ("proj", 2, 2)))
+
+
+def ack(m, n):
+    """A(m, n), with the rows m <= 3 in closed form."""
+    if m <= 3:
+        return [n + 1, n + 2, 2 * n + 3, 2 ** (n + 3) - 3][m]
+    if n == 0:
+        return ack(m - 1, 1)
+    return ack(m - 1, ack(m, n - 1))
+
+
+def ack_stack(m, n):
+    """The stacks of alg:prec-ackermann, from (m, n) to the single value, bottom first."""
+    s, out = [m, n], []
+    while len(s) > 1:
+        out.append(list(s))
+        b, a = s.pop(), s.pop()
+        if a == 0:
+            s.append(b + 1)
+        elif b == 0:
+            s += [a - 1, 1]
+        else:
+            s += [a - 1, a, b - 1]
+    out.append(list(s))
+    return out

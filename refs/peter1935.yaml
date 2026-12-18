@@ -1,0 +1,11 @@
+key: peter1935
+type: article
+authors: [Rózsa Péter]
+title: Konstruktion nichtrekursiver Funktionen
+journal: Mathematische Annalen
+volume: 111
+year: 1935
+pages: 42-60
+doi: 10.1007/BF01472200
+open: false
+note: In German. Builds functions of two arguments by nested recursion that are computable but not primitive recursive, by a diagonal argument and by bounds on growth; the function of two arguments now called the Ackermann-Péter function descends from this paper.

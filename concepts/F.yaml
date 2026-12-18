@@ -3626,3 +3626,69 @@
     en: [busy beaver functions]
   home: F5/02-turing-machines/07-turm-busy-beaver
   prerequisites: [turing-machine-model]
+# F5 Chapter 3: Primitive recursive functions and the Ackermann function
+- id: initial-function
+  term:
+    en: initial functions
+    vi: các hàm ban đầu
+  forms:
+    en: [initial function]
+  home: F5/03-primitive-recursion/01-prec-initial
+  prerequisites: [function]
+- id: primitive-recursion
+  term:
+    en: primitive recursion
+    vi: đệ quy nguyên thủy
+  forms:
+    en: [schema of primitive recursion]
+  home: F5/03-primitive-recursion/02-prec-recursion
+  prerequisites: [recursive-definition, initial-function]
+- id: primitive-recursive-function
+  term:
+    en: primitive recursive function
+    vi: hàm đệ quy nguyên thủy
+  forms:
+    en: [primitive recursive functions]
+  home: F5/03-primitive-recursion/02-prec-recursion
+  prerequisites: [initial-function, primitive-recursion]
+  mathlib: Nat.Primrec
+- id: primitive-recursive-predicate
+  term:
+    en: primitive recursive predicate
+    vi: vị từ đệ quy nguyên thủy
+  forms:
+    en: [primitive recursive predicates, primitive recursive set, primitive recursive sets]
+  home: F5/03-primitive-recursion/03-prec-predicates
+  prerequisites: [primitive-recursive-function, indicator-function]
+  mathlib: PrimrecPred
+- id: bounded-minimization
+  term:
+    en: bounded minimization
+    vi: cực tiểu hóa bị chặn
+  forms:
+    en: [bounded search, bounded μ-operator]
+  home: F5/03-primitive-recursion/03-prec-predicates
+  prerequisites: [primitive-recursive-predicate]
+- id: loop-program
+  term:
+    en: LOOP program
+    vi: chương trình LOOP
+  forms:
+    en: [LOOP programs]
+  home: F5/03-primitive-recursion/04-prec-loop
+  prerequisites: [register-program, primitive-recursive-function]
+- id: course-of-values-recursion
+  term:
+    en: course-of-values recursion
+    vi: đệ quy theo toàn bộ giá trị trước
+  forms:
+    en: [recursion on the course of values]
+  home: F5/03-primitive-recursion/05-prec-course-of-values
+  prerequisites: [primitive-recursion]
+- id: ackermann-peter-function
+  term:
+    en: Ackermann-Péter function
+    vi: hàm Ackermann-Péter
+  home: F5/03-primitive-recursion/06-prec-ackermann
+  prerequisites: [primitive-recursive-function, ackermann-function]
+  mathlib: ack

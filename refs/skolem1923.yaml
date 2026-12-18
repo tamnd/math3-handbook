@@ -1,0 +1,9 @@
+key: skolem1923
+type: article
+authors: [Thoralf Skolem]
+title: Begründung der elementaren Arithmetik durch die rekurrierende Denkweise ohne Anwendung scheinbarer Veränderlichen mit unendlichem Ausdehnungsbereich
+journal: Videnskapsselskapets Skrifter, I. Matematisk-naturvidenskabelig Klasse
+volume: 6
+year: 1923
+open: false
+note: In German. Builds the arithmetic of the natural numbers from definitions by recursion and proofs by induction, with no quantifiers over all numbers; the start of primitive recursive arithmetic. An English translation is in van Heijenoort's From Frege to Gödel (1967).

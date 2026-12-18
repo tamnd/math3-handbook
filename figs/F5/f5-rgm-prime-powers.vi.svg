@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="103.53pt" viewBox="0 0 370.9 103.53">
 <!-- figure f5-rgm-prime-powers from figs/F5/f5-rgm-prime-powers.py, function prime_powers; fig:rgm-prime-powers -->
-<metadata id="m3-figure">{"name": "f5-rgm-prime-powers", "source": "figs/F5/f5-rgm-prime-powers.py", "function": "prime_powers", "labels": ["fig:rgm-prime-powers"], "sha256": "ef78c9c48c292239695b03b8f9a6ffd72618392cc4b4af7a6fa0fb687c5d8f8f", "alt": "The sequence 1, 0, 2 on the left. An upper arrow leads to 2 squared times 3 times 5 cubed, equal to 1500. A lower row of three boxes builds the second code from the end: 1 plus pi of 2 and 0 is 4, 1 plus pi of 0 and 4 is 15, 1 plus pi of 1 and 15 is 152."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-prime-powers", "source": "figs/F5/f5-rgm-prime-powers.py", "function": "prime_powers", "labels": ["fig:rgm-prime-powers"], "sha256": "6454fad5e17e5c81c26a96a32aa3ce7c2032a3c1023f16f327febd26788de04d", "alt": "The sequence 1, 0, 2 on the left. An upper arrow leads to 2 squared times 3 times 5 cubed, equal to 1500. A lower row of three boxes builds the second code from the end: 1 plus pi of 2 and 0 is 4, 1 plus pi of 0 and 4 is 15, 1 plus pi of 1 and 15 is 152."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,10 @@
+key: meyer1967
+type: inproceedings
+authors: [Albert R. Meyer, Dennis M. Ritchie]
+title: The complexity of loop programs
+venue: Proceedings of the 22nd National Conference of the ACM
+year: 1967
+pages: 465-469
+doi: 10.1145/800196.806014
+open: false
+note: Defines LOOP programs, proves that they compute exactly the primitive recursive functions, and sorts them by the depth of nested loops into a hierarchy, with a bound on the running time at each depth.

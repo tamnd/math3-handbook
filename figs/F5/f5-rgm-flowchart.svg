@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.07pt" height="114.05pt" viewBox="0 0 305.07 114.05">
 <!-- figure f5-rgm-flowchart from figs/F5/f5-rgm-flowchart.py, function flowchart; fig:rgm-flowchart -->
-<metadata id="m3-figure">{"name": "f5-rgm-flowchart", "source": "figs/F5/f5-rgm-flowchart.py", "function": "flowchart", "labels": ["fig:rgm-flowchart"], "sha256": "69fe6ef223de181be4d16ba2cbc57ff225325d069c21fa94730809175b73bc68", "alt": "A flowchart. From start, an arrow goes to a test box R1 = 0?. Its arrow yes goes down to halt; its arrow no, subtract 1 from R1, goes right to a test box R2 = 0?. From there no goes down to a box add 1 to R0 and R3, which goes back up; yes goes right to a test box R3 = 0?. From there no goes down to a box add 1 to R2, which goes back up; yes goes along the top back to the first test."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-flowchart", "source": "figs/F5/f5-rgm-flowchart.py", "function": "flowchart", "labels": ["fig:rgm-flowchart"], "sha256": "4af22ed7b56ec4c90a1c349b3a3a612b7e0bb5ce4ff5cdb980e561ee9ed1a1d8", "alt": "A flowchart. From start, an arrow goes to a test box R1 = 0?. Its arrow yes goes down to halt; its arrow no, subtract 1 from R1, goes right to a test box R2 = 0?. From there no goes down to a box add 1 to R0 and R3, which goes back up; yes goes right to a test box R3 = 0?. From there no goes down to a box add 1 to R2, which goes back up; yes goes along the top back to the first test."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

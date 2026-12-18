@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.01pt" height="210.73pt" viewBox="0 0 360.01 210.73">
 <!-- figure f5-turm-copy from figs/F5/f5-turm-copy.py, function copy; fig:turm-copy -->
-<metadata id="m3-figure">{"name": "f5-turm-copy", "source": "figs/F5/f5-turm-copy.py", "function": "copy", "labels": ["fig:turm-copy"], "sha256": "43627bff35a040dd92e9bb54a5e5da5205595339150e346e3457375e5f1f5d24", "alt": "Two grids side by side, the steps 0 to 16 and 17 to 32 of the run of Copy on 011, one row a step, eight cells wide, the cell under the head framed and the state on the right. The head goes back and forth between the marked symbol on the left (X or Y) and the end of the copy on the right, in longer and longer trips, and the last row shows 011, a blank, 011."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-copy", "source": "figs/F5/f5-turm-copy.py", "function": "copy", "labels": ["fig:turm-copy"], "sha256": "85ed35fceb8b40ea69a3ba59cada3257eacf4a7ad97ab75c4929821926f52a45", "alt": "Two grids side by side, the steps 0 to 16 and 17 to 32 of the run of Copy on 011, one row a step, eight cells wide, the cell under the head framed and the state on the right. The head goes back and forth between the marked symbol on the left (X or Y) and the end of the copy on the right, in longer and longer trips, and the last row shows 011, a blank, 011."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
