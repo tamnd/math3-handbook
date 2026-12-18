@@ -25,7 +25,7 @@ Khi học xong cuốn sách, bạn có thể:
 - dùng định lý hạng và giá trị chính quy để chứng minh rằng một tập mức như $O(n)$ hay $SO(3)$ là một đa tạp con, và phân biệt một phép nhúng với một phép dìm đơn ánh;
 - dán các đối tượng địa phương bằng phân hoạch đơn vị, chứng minh định lý Sard và nhúng một đa tạp compact có số chiều $n$ vào $\mathbb{R}^{2n+1}$;
 - tìm dòng của một trường vectơ, tính móc Lie và đạo hàm Lie, và dùng chúng để kiểm tra xem hai dòng có giao hoán hay không;
-- làm việc với phân thớ vectơ, phân thớ tiếp xúc và phân thớ pháp tuyến, và mêtric Riemann;
+- làm việc với phân thớ vectơ, phân thớ tiếp xúc và phân thớ pháp, và mêtric Riemann;
 - tính toán với dạng vi phân trên đa tạp: tích ngoài, kéo lùi, đạo hàm ngoài, phép co và công thức Cartan;
 - xác định một đa tạp có định hướng được hay không, tích phân một dạng trên một đa tạp định hướng, và chứng minh và dùng định lý Stokes;
 - tính đối đồng điều de Rham của các mặt cầu, các mặt xuyến và $\mathbb{R}P^n$, và dùng bậc của một ánh xạ;

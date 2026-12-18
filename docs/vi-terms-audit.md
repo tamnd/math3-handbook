@@ -477,6 +477,25 @@ G4 Chapter 5 chose these words. The registry gives trường vectơ trên đa t�
 | isolated zero | không điểm cô lập |
 | Hartman-Grobman theorem | định lý Hartman-Grobman |
 
+G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ chính tắc and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
+
+| English | Vietnamese |
+|---|---|
+| base (space), total space | không gian đáy, không gian toàn phần |
+| line bundle, rank | phân thớ đường thẳng, hạng |
+| global frame, global trivialization | khung toàn cục, tầm thường hóa toàn cục |
+| dual bundle, Hom bundle, tensor bundle | phân thớ đối ngẫu, phân thớ Hom, phân thớ tensor |
+| subbundle, sphere bundle, coordinate bundle | phân thớ con, phân thớ cầu, phân thớ tọa độ |
+| bundle metric | mêtric phân thớ |
+| zero section | lát cắt không |
+| stably trivial | tầm thường ổn định |
+| loop (of matrices), constant loop | vòng (ma trận), vòng hằng |
+| cylinder, core circle | mặt trụ, đường tròn lõi |
+| stereographic charts | bản đồ chiếu nổi, as in G4 Chapter 1 |
+| imaginary quaternions, octonions | quaternion thuần ảo, octonion |
+| characteristic map, characteristic class | ánh xạ đặc trưng, lớp đặc trưng |
+| sign product | tích dấu |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
