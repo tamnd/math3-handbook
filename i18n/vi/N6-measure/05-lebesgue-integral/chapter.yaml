@@ -1,0 +1,9 @@
+title: "Tích phân Lebesgue"
+budget: 32
+concepts: [integral-of-simple-function, integral-against-measure, integrable-function-measure, positive-part-of-function, negative-part-of-function, markov-inequality-measure, absolute-continuity-of-integral]
+figures: [n6-lint-opening, n6-lint-refinement, n6-lint-sup, n6-lint-counting, n6-lint-parts, n6-lint-markov, n6-lint-riemann-lebesgue, n6-lint-sinc, n6-lint-absolute-continuity]
+sources: [lebesgue1902, lebesgue1904, daniell1918, riesz1920, hawkins1970, kolmogorov1933, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]
+source: content/N6-measure/05-lebesgue-integral/chapter.yaml
+source_hash: "c66efb13"
+translator: agent
+reviewed_by: ""
