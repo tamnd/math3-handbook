@@ -126,7 +126,7 @@ Let $X$ and $Y$ be complete smooth fields on $M$ with the flows $\theta$ and $\p
 3 implies 2. Differentiate $\theta_t(\psi_s(p)) = \psi_s(\theta_t(p))$ with respect to $s$ at $s = 0$. The chain rule gives $d(\theta_t)_p(Y_p) = Y_{\theta_t(p)}$.
 :::
 
-For $\partial/\partial x$ and $\partial/\partial y$ the flows are the translations, which commute. For $\partial/\partial x$ and $x \, \partial/\partial y$ they do not, and for the rotations about two axes of $\mathbb{R}^3$ they do not either: turning a book a quarter turn about one axis and then about another gives a different position than the other order.
+For $\partial/\partial x$ and $\partial/\partial y$ the flows are the translations, which commute. For $\partial/\partial x$ and $x \, \partial/\partial y$ they do not, and for the rotations about two axes of $\mathbb{R}^3$ they do not either. Turning a book a quarter turn about one axis and then about another gives a different position than the other order.
 
 ## Computing a bracket
 

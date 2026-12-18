@@ -8,7 +8,7 @@ The bracket is older than the manifold. Jacobi worked around 1840 on systems of 
 
 Lie turned these operators into geometry. An infinitesimal transformation $Xf = \sum_i \xi_i \, \partial f/\partial x_i$ is a vector field, its one-parameter group is the flow, and a family of fields generates a group when it is closed under the bracket. Lie and Engel set out the theory in the three volumes of the *Theorie der Transformationsgruppen*, the first of 1888 [@lie1888] (@exr:vff-lie). The commuting flows of @thm:vff-commuting-flows and the rotation brackets of @prop:vff-rotation-brackets are among their first examples.
 
-Poincaré studied the curves of a field in the plane and on surfaces for their shape, not their formulas. In the third part of his memoir on the curves defined by differential equations he counted the singular points of a field on a surface by their type and found the relation with the genus that @sec:vff-link-g3 recalls [@poincare1885]. Hopf proved the general theorem in 1927 [@hopf1927]. The Kronecker flows of @prop:vff-kronecker are named after Kronecker's theorem of 1884 on the density of the multiples of an irrational number modulo $1$.
+Poincaré studied the curves of a field in the plane and on surfaces for their shape, not their formulas. In the third part of his memoir on the curves defined by differential equations he counted the singular points of a field on a surface by their type. He found the relation with the genus that @sec:vff-link-g3 recalls [@poincare1885]. Hopf proved the general theorem in 1927 [@hopf1927]. The Kronecker flows of @prop:vff-kronecker are named after Kronecker's theorem of 1884 on the density of the multiples of an irrational number modulo $1$.
 
 ## Where it goes
 

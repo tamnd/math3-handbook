@@ -34,7 +34,7 @@ $$ \frac{\partial}{\partial u^1} = \big( (w^2)^2 - (w^1)^2 \big) \frac{\partial}
 :::
 
 ::: exercise exr:vff-bracket-derivation {level=2}
-Let $X$ and $Y$ be smooth fields on $M$, and let $f, g \in C^\infty(M)$. Show that $[X, Y](fg) = f \, [X, Y]g + g \, [X, Y]f$. Then show by an example on $\mathbb{R}$ that the operator $f \mapsto X(Yf)$ alone does not obey this product rule.
+Let $X$ and $Y$ be smooth fields on $M$, and let $f, g \in C^\infty(M)$. Show that $[X, Y](fg) = f \, [X, Y]g + g \, [X, Y]f$. Then show by an example on $\mathbb{R}$ that the operator $f \mapsto X(Yf)$ by itself does not obey this product rule.
 :::
 
 ::: exercise exr:vff-s3-frame {level=2}
