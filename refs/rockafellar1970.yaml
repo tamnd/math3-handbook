@@ -8,4 +8,4 @@ year: 1970
 series: Princeton Mathematical Series 28
 doi: 10.1515/9781400873173
 open: false
-note: The standard reference on convex sets and convex functions in finite dimensions. Part I treats convex sets, relative interiors and separation, and Part V the conjugate functions and subdifferentials.
+note: The standard reference on convex sets and convex functions in finite dimensions. Parts I and II treat convex sets, convex functions and relative interiors, Part III separation and the conjugate functions, Part IV Carathéodory's theorem, extreme points, polyhedral sets and Helly's theorem, and Part V subdifferentials.

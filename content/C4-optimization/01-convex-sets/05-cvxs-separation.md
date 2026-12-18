@@ -10,7 +10,7 @@ $$ \langle a, x \rangle \le \beta \ \text{ for all } x \in A \qquad \text{and} \
 It separates them strictly when there is $\varepsilon > 0$ with $\langle a, x \rangle \le \beta - \varepsilon$ on $A$ and $\langle a, x \rangle \ge \beta + \varepsilon$ on $B$.
 :::
 
-By @prop:dual-hyperplane each hyperplane of $\mathbb{R}^n$ is a level set $\{ f = \beta \}$ of a nonzero [[linear-functional|linear functional]] $f$, and on $\mathbb{R}^n$ each linear functional has the form $f(x) = \langle a, x \rangle$. So a separating hyperplane is a nonzero linear functional that is at most $\beta$ on one set and at least $\beta$ on the other.
+By @prop:dual-hyperplane each hyperplane of $\mathbb{R}^n$ through 0 is the kernel of a nonzero [[linear-functional|linear functional]] $f$. So by a translation each hyperplane is a level set $\{ f = \beta \}$, and on $\mathbb{R}^n$ each linear functional has the form $f(x) = \langle a, x \rangle$. So a separating hyperplane is a nonzero linear functional that is at most $\beta$ on one set and at least $\beta$ on the other.
 
 ## Separating a point from a closed convex set
 
@@ -96,9 +96,9 @@ Let $C \subseteq \mathbb{R}^n$ be convex, and let $x_0$ be a point that is not a
 ::: proof
 First let $C$ have no interior points. Then $\operatorname{aff} C \ne \mathbb{R}^n$, since otherwise $C$ contains $n + 1$ affinely independent points, and the points with positive weights in their hull form an open set inside $C$, as at the end of @sec:cvxs-hulls. So $\operatorname{aff} C$ lies in a hyperplane $\{ x : \langle a, x \rangle = \gamma \}$. If $\langle a, x_0 \rangle \ge \gamma$, the vector $a$ works, and otherwise $-a$ works.
 
-Now let $C$ have an interior point $c$. We show first that $x_0$ is not an interior point of $\operatorname{cl} C$. If it were, then $w = x_0 + \varepsilon (x_0 - c) \in \operatorname{cl} C$ for some $\varepsilon > 0$, and
+Now let $C$ have an interior point $c$. We show first that $x_0$ is not an interior point of $\overline{C}$. If it were, then $w = x_0 + \varepsilon (x_0 - c) \in \overline{C}$ for some $\varepsilon > 0$, and
 $$ x_0 = \frac{1}{1 + \varepsilon} \, w + \frac{\varepsilon}{1 + \varepsilon} \, c $$
-is a point of the segment from $c$ to $w$, other than $w$. By @lem:cvxs-segment it would be an interior point of $C$. So there are points $y_k \notin \operatorname{cl} C$ with $y_k \to x_0$. The closure is closed and convex, and @thm:cvxs-separation gives $a_k \ne 0$ with $\langle a_k, z \rangle < \langle a_k, y_k \rangle$ for all $z \in \operatorname{cl} C$. Scale so that $\lVert a_k \rVert = 1$. By @thm:bolzano-weierstrass-rn a subsequence of the $a_k$ converges to some $a$ with $\lVert a \rVert = 1$. In the limit, $\langle a, z \rangle \le \langle a, x_0 \rangle$ for all $z \in C$.
+is a point of the segment from $c$ to $w$, other than $w$. By @lem:cvxs-segment it would be an interior point of $C$. So there are points $y_k \notin \overline{C}$ with $y_k \to x_0$. The closure is closed and convex, and @thm:cvxs-separation gives $a_k \ne 0$ with $\langle a_k, z \rangle < \langle a_k, y_k \rangle$ for all $z \in \overline{C}$. Scale so that $\lVert a_k \rVert = 1$. By @thm:bolzano-weierstrass-rn a subsequence of the $a_k$ converges to some $a$ with $\lVert a \rVert = 1$. In the limit, $\langle a, z \rangle \le \langle a, x_0 \rangle$ for all $z \in C$.
 :::
 
 The supporting hyperplane at a boundary point need not be unique, and it need not touch the set at one point only: a face of a cube touches its supporting plane along a whole square. From the supporting hyperplane theorem we get separation of any two disjoint convex sets, not strict and without any condition of closedness.

@@ -25,10 +25,10 @@ Subtract $\lVert y - x \rVert^2$, divide by $2t$ and let $t \to 0$: this gives @
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
-The proof of existence used only that closed bounded sets of $\mathbb{R}^n$ are compact. In a [[complete-metric-space|complete]] space with an inner product, such as the spaces of N6, the same nearest point is found as the limit of a minimizing sequence. There the parallelogram law shows that the sequence is a Cauchy sequence.
+The proof of existence used only that closed bounded sets of $\mathbb{R}^n$ are compact. In a [[complete-metric-space|complete]] space with an inner product, such as the space $L^2$ of N6, Chapter 8, the same nearest point is found as the limit of a minimizing sequence. There the parallelogram law shows that the sequence is a Cauchy sequence.
 
 ::: definition def:cvxs-projection (Projection onto a closed convex set)
-Let $C \subseteq \mathbb{R}^n$ be nonempty, closed and convex. The map $P_C \colon \mathbb{R}^n \to C$ that sends $y$ to its nearest point in $C$ is the **projection onto a convex set** $C$, also called the metric projection.
+Let $C \subseteq \mathbb{R}^n$ be nonempty, closed and convex. The map $P_C \colon \mathbb{R}^n \to C$ that sends $y$ to its nearest point in $C$ is the **projection onto a convex set** $C$, here a closed one, also called the metric projection.
 :::
 
 The condition @eq:cvxs-obtuse says that the angle at $P_C(y)$ between the directions to $y$ and to any point of $C$ is at least a right angle. @fig:cvxs-projection shows this obtuse angle. If $y \in C$, then $P_C(y) = y$.
@@ -106,7 +106,7 @@ Example: for $y = (0.6, 0.6, 0)$ the values $(S_k - 1)/k$ are $-0.4$, $0.1$ and 
 5. return $x$ with $x_i = \max(y_i - \tau, 0)$
 :::
 
-The sort costs $O(n \log n)$ operations and the rest $O(n)$. Since the $k$ with $u_k > t$ come first, the last $t$ kept is $\tau$. The function `ProjectSimplex` runs the algorithm, and the test `TestProjectSimplex` checks the two examples above. The test `TestProjectSimplexCriterion` checks @eq:cvxs-obtuse at the corners $e_1, \dots, e_n$ for 200 random points; this is enough, since every $z \in \Delta_n$ is a convex combination of the corners and @eq:cvxs-obtuse is linear in $z$.
+The sort costs $O(n \log n)$ operations and the rest $O(n)$. Since the $k$ with $u_k > t$ come first, the last $t$ kept is $\tau$. The function `ProjectSimplex` runs the algorithm, and the test `TestProjectSimplex` checks the two examples above. The test `TestProjectSimplexCriterion` checks @eq:cvxs-obtuse at the corners $e_1, \dots, e_n$ for 200 random points; this is enough, since every $z \in \Delta_n$ is a convex combination of the corners and @eq:cvxs-obtuse is affine in $z$.
 
 ```go file=examples/C4/convex/convex.go region=project-simplex
 n := len(y)

@@ -37,7 +37,7 @@ To find the hull of finitely many points in the plane, sort the points by their 
 6. return $h$ without its last point, which is $p_1$ again
 :::
 
-The sort costs $O(m \log m)$ operations, and each point is appended twice and removed at most twice, so the walks cost $O(m)$. This is A. Andrew's method [@andrew1979]. The function `Hull2D` of the package `convex` returns the corners in counterclockwise order, and leaves out the points that lie on an edge between two corners. The test `TestHull2D` checks it on seven points, one of which lies inside the hull and one on an edge.
+The sort costs $O(m \log m)$ operations, and each point is appended at most twice and removed at most twice, so the walks cost $O(m)$. This is A. Andrew's method [@andrew1979]. The function `Hull2D` of the package `convex` returns the corners in counterclockwise order, and leaves out the points that lie on an edge between two corners. The test `TestHull2D` checks it on seven points, one of which lies inside the hull and one on an edge.
 
 ```go file=examples/C4/convex/convex.go region=hull-2d
 p := append([]Point(nil), pts...)
@@ -102,11 +102,11 @@ In particular the hull of finitely many points is compact, so it is closed and b
 The affine dependence in the proof of Carathéodory's theorem gives two more theorems on points and convex sets.
 
 ::: proposition prop:cvxs-radon (Radon's theorem)
-Any $n + 2$ points of $\mathbb{R}^n$ can be split into two sets whose convex hulls meet.
+Any $m \ge n + 2$ points of $\mathbb{R}^n$ can be split into two sets whose convex hulls meet.
 :::
 
 ::: proof
-Let the points be $x_1, \dots, x_{n+2}$. As in the proof of @thm:cvxs-caratheodory there are $\mu_i$, not all 0, with $\sum_i \mu_i x_i = 0$ and $\sum_i \mu_i = 0$. Let $I = \{ i : \mu_i > 0 \}$ and $J = \{ i : \mu_i \le 0 \}$. Both sums $s = \sum_{i \in I} \mu_i$ and $\sum_{j \in J} (-\mu_j)$ are equal, and $s > 0$ since the $\mu_i$ are not all 0. So
+Let the points be $x_1, \dots, x_m$. Since $m \ge n + 2$, as in the proof of @thm:cvxs-caratheodory there are $\mu_i$, not all 0, with $\sum_i \mu_i x_i = 0$ and $\sum_i \mu_i = 0$. Let $I = \{ i : \mu_i > 0 \}$ and $J = \{ i : \mu_i \le 0 \}$. Both sums $s = \sum_{i \in I} \mu_i$ and $\sum_{j \in J} (-\mu_j)$ are equal, and $s > 0$ since the $\mu_i$ are not all 0. So
 $$ \sum_{i \in I} \frac{\mu_i}{s} x_i = \sum_{j \in J} \frac{-\mu_j}{s} x_j , $$
 and both sides are convex combinations. The point lies in the hull of $\{ x_i : i \in I \}$ and in the hull of $\{ x_j : j \in J \}$.
 :::

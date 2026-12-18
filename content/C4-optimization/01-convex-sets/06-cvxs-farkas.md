@@ -31,7 +31,7 @@ Example: let the columns of $A$ be $(1, 0)$, $(1, 1)$ and $(0, 1)$, which genera
 
 The proof finds the certificate by projecting $b$ onto the cone of the columns. The projection is a least squares problem with the condition $x \ge 0$:
 $$ \text{minimize } \lVert Ax - b \rVert \quad \text{subject to } x \ge 0 . $$ {#eq:cvxs-nnls}
-By @lem:cvxs-cone-projection, with $z = Aw$ for $w \ge 0$, a point $x \ge 0$ solves @eq:cvxs-nnls exactly when the residual $r = b - Ax$ satisfies $A^{\mathsf T} r \le 0$ and $x^{\mathsf T} A^{\mathsf T} r = 0$. Each term $x_j (A^{\mathsf T} r)_j$ of the last sum is $\le 0$, so each is 0: a column with $x_j > 0$ has $(A^{\mathsf T} r)_j = 0$. The method of C. Lawson and R. Hanson keeps a set $P$ of the columns in use. It adds the column that most decreases $\lVert Ax - b \rVert$, solves a least squares problem on the columns of $P$, and steps back to the boundary of $x \ge 0$ when a weight would become negative.
+By @lem:cvxs-cone-projection, with $z = Aw$ for $w \ge 0$, a point $x \ge 0$ solves @eq:cvxs-nnls exactly when the residual $r = b - Ax$ satisfies $A^{\mathsf T} r \le 0$ and $x^{\mathsf T} A^{\mathsf T} r = 0$. Each term $x_j (A^{\mathsf T} r)_j$ of the last sum is $\le 0$, so each is 0: a column with $x_j > 0$ has $(A^{\mathsf T} r)_j = 0$. The method of C. Lawson and R. Hanson keeps a set $P$ of the columns in use. It adds the column $j$ with the largest $(A^{\mathsf T} r)_j > 0$, the direction in which $\lVert Ax - b \rVert$ falls fastest [@lawson1974], solves a least squares problem on the columns of $P$, and steps back to the boundary of $x \ge 0$ when a weight would become negative.
 
 ::: algorithm alg:cvxs-nnls-cone (Projection onto a finitely generated cone by nonnegative least squares)
 1. $x \leftarrow 0$, $P \leftarrow \emptyset$
@@ -133,7 +133,7 @@ Let $A$ be an $m \times n$ matrix. Exactly one of the following two systems has 
 The first system has a solution exactly when $Ax \le -\mathbf{1}$ has one. By @cor:cvxs-farkas-inequalities with $b = -\mathbf{1}$, this fails exactly when some $y \ge 0$ has $A^{\mathsf T} y = 0$ and $-\mathbf{1}^{\mathsf T} y < 0$. For $y \ge 0$ the last condition says $y \ne 0$.
 :::
 
-P. Gordan proved this in 1873, before Farkas [@gordan1873]. In Chapter 3 it gives the condition of Fritz John: at a local minimum with inequality constraints, some nonnegative combination of the gradients, not all of its weights 0, is zero. @exr:cvxs-gordan derives the theorem from @thm:cvxs-farkas directly. T. Motzkin joined strict and weak inequalities in one theorem [@motzkin1936].
+P. Gordan proved this in 1873, before Farkas [@gordan1873]. In Chapter 3 it gives the condition of Fritz John: at a local minimum with inequality constraints, some nonnegative combination of the gradients of the objective and of the active constraints, not all of its weights 0, is zero. @exr:cvxs-gordan derives the theorem from @thm:cvxs-farkas directly. T. Motzkin joined strict and weak inequalities in one theorem [@motzkin1936].
 
 ::: corollary cor:cvxs-motzkin (Motzkin's transposition theorem)
 Let $A$ be an $m \times n$ matrix and $B$ a $p \times n$ matrix. Exactly one of the following two systems has a solution.

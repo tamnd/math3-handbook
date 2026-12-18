@@ -65,7 +65,7 @@ Identify the symmetric matrix $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ wit
 
 1. Show that the matrix is positive semidefinite exactly when $a \ge 0$, $c \ge 0$ and $ac \ge b^2$, and that the set $\mathbb{S}^2_+$ of these points is a closed convex cone.
 2. Show that the slice of $\mathbb{S}^2_+$ by the plane $a + c = 2$ is the set of the points $(1 + u, b, 1 - u)$ with $u^2 + b^2 \le 1$, the image of a disc under an injective affine map.
-3. A polyhedral cone $\{ z : Mz \le 0 \}$ meets the plane in a polyhedron. Use @prop:cvxs-extreme-active to show that $\mathbb{S}^2_+$ is not a polyhedral cone.
+3. A polyhedral cone $\{ z : Gz \le 0 \}$ meets the plane in a polyhedron. Use @prop:cvxs-extreme-active to show that $\mathbb{S}^2_+$ is not a polyhedral cone.
 :::
 
 ::: exercise exr:cvxs-caratheodory-boundary {level=3}
@@ -160,4 +160,4 @@ theorem convex_triangle :
 - A friend says: "A set is convex when it has no holes." Find a set with no holes that is not convex. Then find a convex set in the plane that you would describe as having no corners. Which part of the definition does each example test?
 - @thm:cvxs-separation needs the set to be closed. Discuss what goes wrong for the open half-plane $y > 0$ and the point $(0, 0)$, and for the set $\{ (x, y) : y > 0 \} \cup \{ (0, 0) \}$ and the point $(1, 0)$.
 - The certificate of Farkas's lemma can be checked with a few multiplications, while finding it may be hard. Compare this with the multipliers $(1, 1, 0)$ of the diet problem at the opening of the chapter, and with other places where checking an answer is easier than finding it.
-- Small project: write a Go program that computes the convex hull of points in $\mathbb{R}^3$ from the facets. For each triple, the program tests of points whether all other points lie on one side of their plane. Run it on the vertices of the cut cube of @sec:cvxs-polyhedra, and compare the facets with the 7 inequalities.
+- Small project: write a Go program that computes the convex hull of points in $\mathbb{R}^3$ from the facets. For each triple of points, the program tests whether all other points lie on one side of their plane. Run it on the vertices of the cut cube of @sec:cvxs-polyhedra, and compare the facets with the 7 inequalities.

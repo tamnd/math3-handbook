@@ -64,7 +64,7 @@ is the intersection of $n$ half-spaces and one hyperplane. Its points are the pr
 4. Ellipsoids. Let $A$ be an invertible $n \times n$ matrix and $c \in \mathbb{R}^n$. The set $E = \{ c + Au : \lVert u \rVert \le 1 \}$ is the image of the Euclidean unit ball under an affine map, so it is convex. With $P = A A^{\mathsf T}$, which is positive definite, $E = \{ x : (x - c)^{\mathsf T} P^{-1} (x - c) \le 1 \}$, since $u = A^{-1}(x - c)$ and $\lVert u \rVert^2 = (x - c)^{\mathsf T} (A A^{\mathsf T})^{-1} (x - c)$.
 5. The second-order cone. The set
 $$ \mathcal{Q}_n = \{ (x, t) \in \mathbb{R}^{n} \times \mathbb{R} : \lVert x \rVert \le t \} $$ {#eq:cvxs-soc}
-is convex: if $\lVert x \rVert \le t$ and $\lVert y \rVert \le s$, then $\lVert (1 - \lambda) x + \lambda y \rVert \le (1 - \lambda) t + \lambda s$. For $n = 2$ it is the solid cone of ice cream over the disc, drawn in @fig:cvxs-cones. Its name comes from the constraint $\lVert x \rVert \le t$, which is of the second order in $x$.
+is convex: if $\lVert x \rVert \le t$ and $\lVert y \rVert \le s$, then $\lVert (1 - \lambda) x + \lambda y \rVert \le (1 - \lambda) t + \lambda s$. For $n = 2$ it is the solid cone of ice cream over the disc, drawn in @fig:cvxs-cones. Its name comes from the constraint $\lVert x \rVert \le t$, which is the same as $x^{\mathsf T} x \le t^2$ with $t \ge 0$, a constraint of the second order.
 6. The positive semidefinite cone. Let $\mathbb{S}^n$ be the space of symmetric $n \times n$ matrices, and $\mathbb{S}^n_+$ the set of its [[positive-semidefinite|positive semidefinite]] matrices, those with $v^{\mathsf T} X v \ge 0$ for all $v$ (@def:positive-semidefinite). For each $v$ the condition $v^{\mathsf T} X v \ge 0$ is a linear inequality in the entries of $X$, so $\mathbb{S}^n_+$ is an intersection of half-spaces of $\mathbb{S}^n$, one for each $v$, and it is convex by @prop:cvxs-operations. For $n = 2$ the matrix with the rows $(a, b)$ and $(b, c)$ is positive semidefinite exactly when $a \ge 0$, $c \ge 0$ and $ac \ge b^2$.
 
 The last two sets are cones in the sense of @sec:cvxs-cones, and the last one is cut out by infinitely many half-spaces. @exr:cvxs-psd-not-polyhedral shows that finitely many half-spaces cannot cut it out.
@@ -74,7 +74,7 @@ The last two sets are cones in the sense of @sec:cvxs-cones, and the last one is
 A convex set can be open, closed or neither. Its [[interior|interior]] and its [[closure|closure]] are again convex, and the reason is a lemma on segments that the later sections use.
 
 ::: lemma lem:cvxs-segment (The segment principle)
-Let $C \subseteq \mathbb{R}^n$ be convex, let $x$ be an interior point of $C$, and let $y \in \operatorname{cl} C$. Then every point $(1 - t) x + t y$ with $0 \le t < 1$ is an interior point of $C$.
+Let $C \subseteq \mathbb{R}^n$ be convex, let $x$ be an interior point of $C$, and let $y \in \overline{C}$. Then every point $(1 - t) x + t y$ with $0 \le t < 1$ is an interior point of $C$.
 :::
 
 ::: proof
@@ -83,7 +83,7 @@ $$ \lVert x' - x \rVert = \frac{\lVert w - z + t (y - y') \rVert}{1 - t} \le \fr
 So $x' \in B(x, r) \subseteq C$, and $w$ is on the segment $[x', y']$ between two points of $C$. Hence $w \in C$.
 :::
 
-If $x, y \in \operatorname{int} C$, the lemma puts the whole segment $[x, y]$ in $\operatorname{int} C$, so the interior is convex. If $x_k \to x$ and $y_k \to y$ with $x_k, y_k \in C$, then $(1 - t) x_k + t y_k \in C$ tends to $(1 - t) x + t y$, so the closure is convex. The lemma also shows that a convex set with a nonempty interior has the same closure as its interior: each $y \in \operatorname{cl} C$ is the limit of the points $(1 - t) x + t y$ of $\operatorname{int} C$ as $t \to 1$.
+If $x, y \in \operatorname{int} C$, the lemma puts the whole segment $[x, y]$ in $\operatorname{int} C$, so the interior is convex. If $x_k \to x$ and $y_k \to y$ with $x_k, y_k \in C$, then $(1 - t) x_k + t y_k \in C$ tends to $(1 - t) x + t y$, so the closure is convex. The lemma also shows that a convex set with a nonempty interior has the same closure as its interior: each $y \in \overline{C}$ is the limit of the points $(1 - t) x + t y$ of $\operatorname{int} C$ as $t \to 1$.
 
 ::: check chk:cvxs-sets
 1. Write $(2, 1)$ as a convex combination of $(0, 0)$, $(4, 0)$ and $(0, 4)$.

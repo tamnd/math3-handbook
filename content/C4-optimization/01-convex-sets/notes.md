@@ -10,7 +10,7 @@ C. Carathéodory proved his theorem in a paper on power series, to describe the 
 
 Theorems of the alternative are older than the word convex. P. Gordan proved his theorem in 1873, in a paper on linear equations with real coefficients [@gordan1873]. J. Farkas came to his lemma from mechanics, from Fourier's principle of equilibrium under constraints that are inequalities. He published versions in 1894 and 1898 and a complete proof in 1902 [@farkas1902]. J. Fourier had described the elimination of variables from inequalities in 1826 [@fourier1826], and T. Motzkin took it up again in his thesis of 1936, which proves the transposition theorem @cor:cvxs-motzkin [@motzkin1936]. After 1947 linear programming made these results the core of a new subject. R. Rockafellar's book [@rockafellar1970] gave convex analysis in finite dimensions the form that this chapter follows.
 
-The algorithms are newer. The projection onto the simplex by sorting appears in the work of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974], and A. Andrew's monotone chain [@andrew1979] is one of many algorithms for the convex hull in the plane. The method for nonnegative least squares of @alg:cvxs-nnls-cone is that of C. Lawson and R. Hanson, from 1974.
+The algorithms are newer. The projection onto the simplex by sorting appears in the work of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974], and A. Andrew's monotone chain [@andrew1979] is one of many algorithms for the convex hull in the plane. The method for nonnegative least squares of @alg:cvxs-nnls-cone is that of C. Lawson and R. Hanson, from 1974 [@lawson1974].
 
 ## Where it goes
 
@@ -20,4 +20,4 @@ The projection of @sec:cvxs-projection is the step of projected gradient in Chap
 
 ## Other books
 
-R. Rockafellar [@rockafellar1970, Parts I to III] treats convex sets, relative interiors, separation and polyhedral sets in full, with the theorems of Carathéodory, Helly and Minkowski. S. Boyd and L. Vandenberghe [@boyd2004, Chapter 2] give convex sets and cones with many examples, generalized inequalities and dual cones, and the separating and supporting hyperplane theorems, in the language that later chapters of this volume use.
+R. Rockafellar [@rockafellar1970, Parts I to IV] treats convex sets, relative interiors, separation and polyhedral sets in full, with the theorems of Carathéodory, Helly and Minkowski. S. Boyd and L. Vandenberghe [@boyd2004, Chapter 2] give convex sets and cones with many examples, generalized inequalities and dual cones, and the separating and supporting hyperplane theorems, in the language that later chapters of this volume use.

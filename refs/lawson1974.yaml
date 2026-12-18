@@ -1,0 +1,10 @@
+key: lawson1974
+type: book
+authors: [Charles L. Lawson, Richard J. Hanson]
+title: Solving Least Squares Problems
+publisher: Prentice-Hall
+address: Englewood Cliffs
+year: 1974
+doi: 10.1137/1.9781611971217
+open: false
+note: The DOI is that of the SIAM reprint of 1995. Chapter 23 gives the active set method for nonnegative least squares that C4 uses in Chapter 1.
