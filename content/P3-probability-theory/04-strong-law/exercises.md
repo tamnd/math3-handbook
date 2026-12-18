@@ -99,7 +99,7 @@ Let $F$ be a continuous distribution function and $U_1, U_2, \ldots$ i.i.d. unif
 :::
 
 ::: exercise exr:slaw-kolmogorov-1928 {level=4 source=kolmogorov1928}
-Kolmogorov's paper "Über die Summen durch den Zufall bestimmter unabhängiger Größen" of 1928 proves the maximal inequality and the three series theorem. Read it and state its two inequalities and the three series theorem in the language of this chapter. Which statements of this chapter do they become? Then show that the condition $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ of his note of 1930 (@thm:slaw-kolmogorov) gives the strong law through the series theorem.
+Kolmogorov's paper "Über die Summen durch den Zufall bestimmter unabhängiger Größen" of 1928 proves the maximal inequality and the three series theorem. Read it and state its two inequalities and the three series theorem in the language of this chapter. Which statements of this chapter do they become? Then show that the condition $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ of his note of 1930 (@thm:slaw-kolmogorov) gives the strong law through @thm:slaw-variance-series and @lem:slaw-kronecker.
 :::
 
 ::: exercise exr:slaw-khinchin-1924 {level=4 source=khinchin1924}

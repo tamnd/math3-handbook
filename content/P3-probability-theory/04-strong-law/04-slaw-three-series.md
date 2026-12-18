@@ -27,7 +27,7 @@ The last sentence comes from the 0-1 law: the series converges with the probabil
 ::: proof
 Sufficiency. Suppose that the three series converge. By (iii) and @thm:slaw-variance-series applied to $Y_n - \mathbb{E}[Y_n]$, the series $\sum_n (Y_n - \mathbb{E}[Y_n])$ converges almost surely. With (ii), $\sum_n Y_n$ converges almost surely. By (i) and the first lemma of Borel and Cantelli (@thm:borel-cantelli-first), almost surely $|X_n| > c$ for only finitely many $n$. So $X_n = Y_n$ for all large $n$, and $\sum_n X_n$ converges almost surely.
 
-Necessity. Suppose that $\sum_n X_n$ converges almost surely. Then $X_n \to 0$ almost surely, so the event $\{|X_n| > c \text{ for infinitely many } n\}$ has the probability $0$. These events are independent, so by the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) the series (i) converges. As in the sufficiency part, $X_n = Y_n$ for all large $n$, so $\sum_n Y_n$ converges almost surely.
+Necessity. Suppose that $\sum_n X_n$ converges almost surely. Then $X_n \to 0$ almost surely, so the event $\{|X_n| > c \text{ for infinitely many } n\}$ has the probability $0$. The events $\{|X_n| > c\}$ are independent, so by the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) the series (i) converges. As in the sufficiency part, $X_n = Y_n$ for all large $n$, so $\sum_n Y_n$ converges almost surely.
 
 For (iii), we make the means $0$ by a copy. On the product space $(\Omega \times \Omega, \mathbb{P} \otimes \mathbb{P})$ of N6 (@def:fub-product-measure), put $Y_n(\omega, \omega') = Y_n(\omega)$ and $Y'_n(\omega, \omega') = Y_n(\omega')$, and let $Z_n = Y_n - Y'_n$. The $Z_n$ are independent: for finitely many $k$ and $A_k, B_k \in \sigma(X_k)$, the measure $\mathbb{P} \otimes \mathbb{P}$ of $\bigcap_k (A_k \times B_k)$ is $\prod_k \mathbb{P}(A_k) \, \mathbb{P}(B_k)$, and these rectangles form π-systems that generate $\sigma(X_k) \otimes \sigma(X_k)$ (@thm:indep-pi-system). They have the mean $0$, the bound $|Z_n| \le 2c$ and $\operatorname{Var}(Z_n) = 2 \operatorname{Var}(Y_n)$. Both $\sum_n Y_n$ and $\sum_n Y'_n$ converge almost surely, so $\sum_n Z_n$ converges almost surely, and its partial sums $T_n$ are bounded. Choose $\lambda$ with $\mathbb{P}(\sup_n |T_n| \le \lambda) \ge \frac12$. By @lem:slaw-lower-maximal, for each $n$ with $\sum_{k \le n} \operatorname{Var}(Y_k) > 0$,
 $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |T_k| \le \lambda \Big) \le \frac{(\lambda + 2c)^2}{2 \sum_{k \le n} \operatorname{Var}(Y_k)} . $$
@@ -54,7 +54,7 @@ The program sums the variances: $2.2447$ up to $N = 10^3$ and $2.5912$ up to $N 
 For the series of @chk:slaw-random-series, take $c = 1$. Then (i) is $\sum_k 2^{-k} = 1$, and $Y_k = 0$ for each $k$, so (ii) and (iii) are $0$. The theorem confirms that the series converges almost surely, although the sum of the variances is infinite.
 :::
 
-::: example ex:slaw-positive-terms (Series of positive terms)
+::: example ex:slaw-positive-terms (Series of nonnegative terms)
 Let $X_n \ge 0$ be independent. Take $c = 1$. The variance of $Y_n$ is at most $\mathbb{E}[Y_n^2] \le \mathbb{E}[Y_n]$, since $0 \le Y_n \le 1$. So (iii) converges when (ii) does. Since $\min(X_n, 1) = \mathbf{1}\{X_n > 1\} + X_n \mathbf{1}\{X_n \le 1\}$, the series (i) and (ii) add up to
 $$ \sum_n \Big( \mathbb{P}(X_n > 1) + \mathbb{E}[X_n \mathbf{1}\{X_n \le 1\}] \Big) = \sum_n \mathbb{E}[\min(X_n, 1)] . $$
 In short, $\sum_n X_n < \infty$ almost surely if and only if $\sum_n \mathbb{E}[\min(X_n, 1)] < \infty$.

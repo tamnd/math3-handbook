@@ -82,7 +82,7 @@ The series converges almost surely if and only if $a > \frac12$. Take $c = 1$. T
 1. $N_t \ge n$ means that the $n$th replacement comes by the time $t$, that is $T_1 + \cdots + T_n \le t$. The sum has the gamma law of shape $n$, and integration by parts gives
 $$ \mathbb{P}(T_1 + \cdots + T_n \le t) = 1 - \sum_{j < n} e^{-t} \frac{t^j}{j!} . $$
 So $\mathbb{P}(N_t = n) = \mathbb{P}(N_t \ge n) - \mathbb{P}(N_t \ge n + 1) = e^{-t} t^n / n!$, the Poisson law with the mean $t$.
-2. $\mathbb{E}[N_t / t] = 1$ and $\operatorname{Var}(N_t / t) = t / t^2 = 1/t$. The standard deviations are $0.1$, $0.032$, $0.01$ and $0.0032$ at $t = 10^2, \ldots, 10^5$. The deviations $0.2$, $0.054$, $0.019$ and $0.002$ of the simulation are of this size: about $2$, $1.7$, $1.9$ and $0.7$ standard deviations.
+2. $\mathbb{E}[N_t / t] = 1$ and $\operatorname{Var}(N_t / t) = t / t^2 = 1/t$. The standard deviations are $0.1$, $0.032$, $0.01$ and $0.0032$ at $t = 10^2, \ldots, 10^5$. The deviations $0.2$, $0.054$, $0.019$ and $0.002$ of the simulation are of this size: about $2$, $1.7$, $1.9$ and $0.6$ standard deviations.
 3. By @prop:slaw-infinite-mean, $S_n / n \to \infty$ almost surely. As in the proof of @prop:slaw-renewal, $S_{N_t} \le t$, so $t / N_t \ge S_{N_t} / N_t \to \infty$ when $N_t \to \infty$. If $N_t$ stays bounded, then $N_t / t \to 0$ at once.
 :::
 
@@ -144,7 +144,7 @@ So $D_n \le \max_{j \le m} |G_n(j/m) - j/m| + 1/m$, and the maximum over $m + 1$
 :::
 
 ::: solution exr:slaw-kolmogorov-1928
-The paper proves two inequalities for independent variables with the mean $0$ and finite variances: the upper bound of @thm:slaw-maximal, and a lower bound for bounded terms of the form of @lem:slaw-lower-maximal. With them it proves the three series theorem: the series converges almost surely if and only if the three series of @thm:slaw-three-series converge, and otherwise it diverges almost surely. The sufficiency is the same as here, through the result of Khinchin and Kolmogorov for series with summable variances [@khinchinkolmogorov1925].
+The paper proves two inequalities for independent variables with the mean $0$ and finite variances: the upper bound of @thm:slaw-maximal, and the bound from below for bounded terms of @lem:slaw-lower-maximal. With them it proves the three series theorem: the series converges almost surely if and only if the three series of @thm:slaw-three-series converge, and otherwise it diverges almost surely. The sufficiency is the same as here, through the result of Khinchin and Kolmogorov for series with summable variances [@khinchinkolmogorov1925].
 
 This chapter proves the series theorem as @thm:slaw-three-series. For the necessity it first symmetrizes, with an independent copy, so that the series (ii) plays no role, and uses the lower maximal inequality to show that the series (iii) converges. The series (ii) then follows from @thm:slaw-variance-series.
 

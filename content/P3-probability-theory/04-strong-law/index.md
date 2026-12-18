@@ -18,7 +18,7 @@ After this chapter you can:
 
 - compute the variance of a random series and decide with it whether the series converges;
 - prove Kolmogorov's maximal inequality with the first time a path leaves a band, and use Lévy's inequality for symmetric terms;
-- prove that a series of independent centred terms with a summable sum of variances converges almost surely;
+- prove that a series of independent centred terms with summable variances converges almost surely;
 - state and use the three series theorem, with sufficiency and necessity, for series with signs and with heavy tails;
 - prove Kronecker's lemma, and derive Kolmogorov's strong law and the strong law for an i.i.d. sequence with a finite mean by truncation;
 - show that the averages of an i.i.d. sequence without a finite mean do not converge;

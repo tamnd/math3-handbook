@@ -79,11 +79,12 @@ For the second inequality use the first $k$ with $|S_k| \ge \lambda$, and the ev
 For $16$ fair signs the program counts the $2^{16}$ paths. For $\lambda = 2, 4, 6$ it finds $\mathbb{P}(\max_{k \le 16} S_k \ge \lambda) = 0.6291, 0.3323, 0.1435$, against $2 \, \mathbb{P}(S_{16} \ge \lambda) = 0.8036, 0.4545, 0.2101$. For fair signs, a reflection of the path after the time $\tau$ of the proof gives $\mathbb{P}(\max_{k \le n} S_k \ge \lambda) = \mathbb{P}(S_n \ge \lambda) + \mathbb{P}(S_n > \lambda)$ for whole numbers $\lambda \ge 1$, so the bound loses only the term $\mathbb{P}(S_n = \lambda)$.
 :::
 
-The last inequality goes the other way. For bounded terms, a path that stays in a band for a long time must have a small variance.
+The next lemma bounds the same probability from below. For bounded terms with a large variance, a path is unlikely to stay in a narrow band for a long time.
 
-::: lemma lem:slaw-lower-maximal (A lower bound for bounded terms)
+::: lemma lem:slaw-lower-maximal (The maximal inequality from below)
 Let $X_1, \ldots, X_n$ be independent with the mean $0$, $|X_k| \le c$ for all $k$ and $\operatorname{Var}(S_n) > 0$. Then for each $\lambda > 0$,
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{(\lambda + c)^2}{\operatorname{Var}(S_n)} . $$
+Equivalently, $\mathbb{P}(\max_{k \le n} |S_k| > \lambda) \ge 1 - (\lambda + c)^2 / \operatorname{Var}(S_n)$.
 :::
 
 ::: proof

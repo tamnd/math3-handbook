@@ -32,7 +32,7 @@ $$ \limsup_{n \to \infty} \frac{|S_n|}{n} = \infty \quad \text{almost surely.} $
 ::: proof
 Fix $C > 0$ and let $Y = |X_1| / C$, so that $\mathbb{E}[Y] = \infty$. By @prop:fub-tail-formula,
 $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \ge 0} \mathbb{P}(Y > n) , $$
-since $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ for $n \le t < n + 1$. The events $A_n = \{|X_n| > C n\}$ have $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$, so $\sum_n \mathbb{P}(A_n) = \infty$. They are independent, so by @thm:borel-cantelli-second, infinitely many of them occur, almost surely.
+since $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ for $n \le t < n + 1$. The events $A_n = \{|X_n| > C n\}$ have $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$, so $\sum_{n \ge 1} \mathbb{P}(A_n) = \infty$, since the term $n = 0$ of the sum above is at most $1$. They are independent, so by @thm:borel-cantelli-second, infinitely many of them occur, almost surely.
 
 Now $X_n = S_n - S_{n-1}$, so $|X_n| \le |S_n| + |S_{n-1}|$. On $A_n$ one of the two terms is more than $C n / 2$. So $|S_n| / n > C/2$, or $n \ge 2$ and $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$, since $S_0 = 0$. Hence $\limsup_n |S_n| / n \ge C/2$ almost surely. Take $C = 1, 2, 3, \ldots$ and intersect the countably many events of probability $1$.
 :::
