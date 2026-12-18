@@ -565,6 +565,26 @@ P3 Chapter 3 chose these words. They are not registry concepts.
 | backward martingale | martingale ngược |
 | union bound | cận hợp, as in P1 |
 
+P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất đẳng thức cực đại Kolmogorov, định lý ba chuỗi, bổ đề Kronecker, luật mạnh Kolmogorov and luật logarit lặp. This chapter writes i.i.d. as độc lập cùng phân phối, as the registry term mẫu độc lập cùng phân phối does; Chapters 1 to 3 mostly keep i.i.d.
+
+| English | Vietnamese |
+|---|---|
+| path (of partial sums), band | đường đi, dải |
+| series with (random) signs | chuỗi có dấu ngẫu nhiên |
+| summable variances | tổng các phương sai hữu hạn |
+| truncation, level (of truncation) | phép cắt cụt, mức |
+| symmetrization, independent copy | phép đối xứng hóa, bản sao độc lập |
+| sufficiency, necessity | điều kiện đủ, điều kiện cần |
+| lower maximal inequality, Lévy's inequality | bất đẳng thức cực đại dưới, bất đẳng thức Lévy |
+| sum by parts | phép lấy tổng từng phần |
+| running mean, weighted average | trung bình chạy, trung bình có trọng số |
+| the converse (of the strong law) | định lý đảo |
+| renewal counts, renewal theory | số lần đổi mới, lý thuyết đổi mới |
+| lifetime, spare parts | tuổi thọ, phụ tùng thay thế |
+| sup distance | khoảng cách sup |
+| entropy of a source | entropy của một nguồn |
+| spread, standard deviation | độ phân tán, độ lệch chuẩn |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
