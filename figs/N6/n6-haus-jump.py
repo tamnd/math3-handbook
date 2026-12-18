@@ -33,7 +33,7 @@ ALT = ("Five decreasing curves over s from 0 to 1, cut off at height 3. All pass
 
 @figure("n6-haus-jump", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def jump(c):
-    c.axes(0, 1, 0, TOP, xlabel="s", ylabel="", xticks=[0.5, 1], yticks=[1, 2, 3], over=0.06)
+    c.axes(0, 1, 0, TOP + 0.3, xlabel="s", ylabel="", xticks=[0.5, 1], yticks=[1, 2, 3], over=0.06)
     c.segment((S0, 0), (S0, TOP), color="muted", width=0.5, dash="dashed")
     c.label((S0, 0), r"s_0", pos="below", size="footnotesize")
     for i, k in enumerate(KS):
@@ -45,4 +45,4 @@ def jump(c):
         else:
             c.label(pts[0], str(k), pos="above", size="footnotesize")
     c.point((S0, 1))
-    c.view(-0.08, 1.2, -0.3, 3.3)
+    c.view(-0.08, 1.2, -0.3, 3.45)

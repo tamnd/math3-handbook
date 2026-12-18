@@ -42,7 +42,7 @@ ALT = ("Three decreasing curves of phi of s against s from 0 to 2.2, starting at
 
 @figure("n6-haus-similarity", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def similarity(c):
-    c.axes(0, 2.2, 0, 3, xlabel="s", ylabel=r"\varphi(s)", xticks=[1, 2], yticks=[1, 2, 3], over=0.1)
+    c.axes(0, 2.2, 0, 3.3, xlabel="s", ylabel=r"\varphi(s)", xticks=[1, 2], yticks=[1, 2, 3], over=0.1)
     c.segment((0, 1), (2.2, 1), color="muted", width=0.5, dash="dashed")
     for i, ((r, _, text), x) in enumerate(zip(CASES, ROOTS)):
         col = f"series{i + 1}"
@@ -52,4 +52,4 @@ def similarity(c):
         y = 2.8 - 0.35 * i
         c.segment((1.45, y), (1.65, y), color=col, width=0.9)
         c.label((1.65, y), r"\text{ratios }" + text, pos="right", size="footnotesize")
-    c.view(-0.1, 2.4, -0.25, 3.2)
+    c.view(-0.1, 2.4, -0.25, 3.6)

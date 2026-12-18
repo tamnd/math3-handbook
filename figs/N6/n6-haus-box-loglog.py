@@ -66,7 +66,7 @@ ALT = ("On axes of log N against log of 1 over delta, three rows of dots in thre
 
 @figure("n6-haus-box-loglog", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def box_loglog(c):
-    c.axes(0, 8, 0, 10, xlabel=r"\log(1/\delta)", ylabel=r"\log N_\delta", xticks=[2, 4, 6, 8], yticks=[2, 4, 6, 8, 10],
+    c.axes(0, 8, 0, 10.8, xlabel=r"\log(1/\delta)", ylabel=r"\log N_\delta", xticks=[2, 4, 6, 8], yticks=[2, 4, 6, 8, 10],
            over=0.3)
     for i, (name, xs, ys, m, b, x0, x1) in enumerate(DATA):
         col = f"series{i + 1}"
@@ -74,4 +74,4 @@ def box_loglog(c):
         for x, y in zip(xs, ys):
             c.point((x, y), color=col, r=1.4)
         c.label((x1 + 0.3, m * (x1 + 0.3) + b), rf"\text{{{name}: }}{m:.2f}", pos="right", size="footnotesize")
-    c.view(-0.3, 10.5, -0.6, 10.6)
+    c.view(-0.3, 10.5, -0.6, 11.5)
