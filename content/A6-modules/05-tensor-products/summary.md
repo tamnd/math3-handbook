@@ -1,0 +1,11 @@
+---
+title: Summary
+---
+
+- A balanced map $M \times N \to A$, with $M$ a right and $N$ a left $R$-module, is additive in each variable and moves scalars across: $\beta(mr, n) = \beta(m, rn)$ (@def:tnsm-balanced-map). With two left modules over a ring that is not commutative, such maps can all be $0$.
+- $M \otimes_R N$ is the free abelian group on $M \times N$ modulo the relations of a balanced map (@def:tnsm-tensor-product). Each balanced map factors through it by exactly one homomorphism (@thm:tnsm-universal). Over a commutative ring it is an $R$-module, and bimodules give modules (@prop:tnsm-commutative, @prop:tnsm-bimodule). $R \otimes_R N \cong N$ (@prop:tnsm-unit).
+- Over $\mathbb{Z}$: $\mathbb{Z}/m \otimes \mathbb{Z}/n \cong \mathbb{Z}/\gcd(m, n)$, $\mathbb{Q} \otimes T = 0$ for a torsion group $T$, and $\mathbb{Q} \otimes \mathbb{Q} \cong \mathbb{Q}$. In general $R/I \otimes_R M \cong M/IM$ (@thm:tnsm-quotient). The invariant factors of $A \otimes B$ come from the numbers $\gcd(a_i, b_j)$ (@alg:tnsm-groups).
+- Tensoring is right exact but not left exact: $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ becomes $0$ after tensoring with $\mathbb{Z}/2$ (@thm:tnsm-right-exact). It keeps direct sums, and $R^m \otimes R^n \cong R^{mn}$ over a commutative ring (@prop:tnsm-direct-sums, @thm:tnsm-free).
+- Extension of scalars $S \otimes_R M$ moves a module to a bigger ring. On free modules it applies $R \to S$ to the entries of a matrix, and it keeps cokernels but not kernels (@def:tnsm-extension-of-scalars).
+- The tensor product of two $R$-algebras is an algebra with $(a \otimes b)(a' \otimes b') = aa' \otimes bb'$ (@thm:tnsm-algebra). $k[x] \otimes k[y] \cong k[x, y]$, $M_m(k) \otimes M_n(k) \cong M_{mn}(k)$ and $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \times \mathbb{C}$ (@prop:tnsm-matrix-algebras, @prop:tnsm-cc).
+- $k[x]/(f) \otimes_k L \cong L[x]/(f)$, a product of the rings $L[x]/(g_i^{e_i})$ for the factors of $f$ over $L$ (@thm:tnsm-fields). It is a product of fields when the $e_i$ are $1$, and has nilpotents otherwise. Over $\mathbb{Q}$ the factors come from one polynomial, the characteristic polynomial of a Kronecker sum (@lem:tnsm-kronecker-sum, @alg:tnsm-fields).
