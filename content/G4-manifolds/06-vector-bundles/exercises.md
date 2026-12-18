@@ -62,7 +62,7 @@ Let $f \colon S^1 \to S^1$ be $f(z) = z^2$. Write $q = (\cos s, \sin s)$.
 Let $F \colon \mathbb{R}^n \to \mathbb{R}^{n - m}$ be smooth with the regular value $c$, and $M = F^{-1}(c)$.
 
 1. Show that the gradients $\nabla F^1, \dots, \nabla F^{n - m}$ are a global frame of $NM$, so that $NM$ is trivial.
-2. Give the frame for $S^n$, and for the torus $(\sqrt{x^2 + y^2} - 2)^2 + z^2 = 1$.
+2. Give the frame for $S^{n-1} \subseteq \mathbb{R}^n$, and for the torus $(\sqrt{x^2 + y^2} - 2)^2 + z^2 = 1$.
 3. Let $\mathbf{N}(t)$ be the unit normal $\mathbf{x}_t \times \mathbf{x}_s / \lvert \mathbf{x}_t \times \mathbf{x}_s \rvert$ of the Möbius surface @eq:vbd-mobius-surface at $(t, 0)$. Show that $\mathbf{N}(t + 2\pi) = -\mathbf{N}(t)$, and deduce that this surface is not a regular level set of a function $\mathbb{R}^3 \to \mathbb{R}$.
 :::
 
@@ -111,7 +111,7 @@ Read Sections 2 and 3 of Milnor and Stasheff's *Characteristic Classes* [@milnor
 :::
 
 ::: exercise exr:vbd-compute {level=2 compute=true}
-The package `examples/G4/bundle` has `Transition`, `CocycleDefect`, `Winding`, `TS2Clutching` and `Rotation`.
+The package `examples/G4/bundle` has `Transition`, `CocycleDefect`, `Mul`, `Winding`, `TS2Clutching` and `Rotation`.
 
 1. Run `Winding(TS2Clutching(1), n)` for $n = 3, 4, 5, 8$ and $100$. Explain each output from the true step $4\pi/n$ of the angle. Why is $n = 4$ a borderline case?
 2. Compute the winding number of the clutching function of @exr:vbd-clutching-ts2 with `Winding`, using `Mul`.
