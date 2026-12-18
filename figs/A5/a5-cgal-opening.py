@@ -3,7 +3,7 @@
 For each prime p that does not divide the discriminant -212144 = -2^4 * 13259, the program factors x^5 - 4x + 2
 over F_p by distinct-degree factorization and records the degrees of the factors. Only p = 2 is left out, so 199
 primes remain. The bars are the shares of the seven patterns; the outlined bars are the shares of the seven cycle
-types in S_5: 1, 10, 20, 15, 30, 20 and 24 elements of 120. The counts agree with examples/A5/galoisgroup.
+types in S_5: 1, 10, 15, 20, 20, 30 and 24 elements of 120. The counts agree with examples/A5/galoisgroup.
 """
 
 from fractions import Fraction

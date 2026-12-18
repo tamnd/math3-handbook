@@ -25,7 +25,7 @@ since each $(\mathbb{Z}/p_j)^\times$ is cyclic (@prop:fab-field-cyclic). Since $
 2. For $A = C_2 \times C_2$, take $p_1 = 3$ and $p_2 = 5$. Then $G \cong C_2 \times C_4$, and $E$ is the fixed field of the squares. It is $\mathbb{Q}(\sqrt{-3}, \sqrt 5)$, since $\sqrt{-3} \in \mathbb{Q}(\zeta_3)$ and $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ by @prop:cycl-quadratic-subfield.
 :::
 
-The Kronecker-Weber theorem (@thm:cycl-kronecker-weber) adds the converse: every abelian extension of $\mathbb{Q}$ lies in a cyclotomic field. So the proof above finds all of them.
+The Kronecker-Weber theorem (@thm:cycl-kronecker-weber) adds the converse: every abelian extension of $\mathbb{Q}$ lies in a cyclotomic field. So every abelian extension of $\mathbb{Q}$ lies in some cyclotomic field, though not always in one of the fields $\mathbb{Q}(\zeta_m)$ with $m$ odd and squarefree that the proof uses; $\mathbb{Q}(i)$, for example, does not.
 
 ## Beyond abelian groups
 
@@ -60,7 +60,7 @@ Every group of order at most 8 occurs as the group of a polynomial in this volum
 | 8 | $C_4 \times C_2$ | $\Phi_{15}$ | @thm:cycl-galois-group |
 | 8 | $C_2^3$ | $x^8 - 40x^6 + 352x^4 - 960x^2 + 576$ | $\sqrt 2 + \sqrt 3 + \sqrt 5$ |
 | 8 | $D_4$ | $x^4 - 2$ | @prop:ftgt-d4 |
-| 8 | $Q_8$ | $x^8 - 24x^6 + 144x^4 - 288x^2 + 144$ | $\sqrt{(2 + \sqrt 2)(3 + \sqrt 3)}$ |
+| 8 | $Q_8$ (@def:cos-quaternion) | $x^8 - 24x^6 + 144x^4 - 288x^2 + 144$ | $\sqrt{(2 + \sqrt 2)(3 + \sqrt 3)}$ |
 
 The $C_7$ row is the minimal polynomial of the Gauss period $\zeta + \zeta^{12} + \zeta^{17} + \zeta^{28}$ for $\zeta = \zeta_{29}$, the sum over the subgroup of order 4 of $(\mathbb{Z}/29)^\times$ (@def:cycl-gauss-period). Its field is the fixed field of that subgroup, cyclic of degree 7. The $C_8$ row is the real subfield of $\mathbb{Q}(\zeta_{17})$. The $Q_8$ row is the hardest. The field $\mathbb{Q}(\sqrt{(2 + \sqrt 2)(3 + \sqrt 3)})$ is a classical example: it is Galois over $\mathbb{Q}$, of degree 8, and its group is the quaternion group (@exr:cgal-q8).
 

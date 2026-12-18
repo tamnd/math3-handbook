@@ -4196,7 +4196,7 @@
     en: [discriminants of polynomials, polynomial discriminant]
   home: A5/10-computing-galois-groups/01-cgal-discriminant
   prerequisites: [discriminant, splitting-field, resultant, permutation-sign]
-  mathlib: Cubic.disc
+  mathlib: Cubic.discr
 - id: resolvent-cubic
   term:
     en: resolvent cubic

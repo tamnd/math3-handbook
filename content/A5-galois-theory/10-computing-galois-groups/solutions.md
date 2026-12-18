@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:cgal-quartics
-1. Here $a = c = 0$, $b = 4$ and $d = 2$, so $R = x^3 - 4x^2 - 8x + 32 = (x - 4)(x^2 - 8)$ and $\Delta = 16 \cdot 2 \cdot 8^2 = 2048$. The quartic is irreducible by Eisenstein at 2. The cubic $R$ has one rational root $t = 4$. Then $t^2 - 4d = 8$ and $8 \cdot 2048 = 128^2$, and $a^2 - 4(b - t) = 0$. Both are good, so $G = C_4$ by @prop:cgal-c4-d4.
+1. Here $a = c = 0$, $b = 4$ and $d = 2$, so $R = x^3 - 4x^2 - 8x + 32 = (x - 4)(x^2 - 8)$ and $\Delta = \Delta(R) = (4 - 2\sqrt2)^2(4 + 2\sqrt2)^2(4\sqrt2)^2 = 64 \cdot 32 = 2048$ by @thm:cgal-quartic. The quartic is irreducible by Eisenstein at 2. The cubic $R$ has one rational root $t = 4$. Then $t^2 - 4d = 8$ and $8 \cdot 2048 = 128^2$, and $a^2 - 4(b - t) = 0$. Both are good, so $G = C_4$ by @prop:cgal-c4-d4.
 2. The roots are $\pm\beta, \pm\gamma$ with $\beta^2 + \gamma^2 = -b$. Pairing $\beta$ with $-\beta$ gives $\theta = -\beta^2 - \gamma^2 = b$, a root of $R$ in $K$. So $R$ has a root in $K$, and @thm:cgal-quartic puts $G$ inside $V_4$ or a conjugate of $D_4$.
 3. The five transitive subgroups are $S_4$, $A_4$, $D_4$, $C_4$ and $V_4$, up to conjugacy. A 4-cycle is odd, so $D_4$ and $C_4$ are not in $A_4$. The ones inside $A_4$ are $A_4$ and $V_4$.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:cgal-inverse
 1. Here $A = C_5$, so $r = 1$ and $n_1 = 5$. The smallest prime $p \equiv 1 \pmod 5$ is $p = 11$. The proof uses $\mathbb{Q}(\zeta_{11})$, with group $(\mathbb{Z}/11)^\times \cong C_{10}$, and takes $E$ to be the fixed field of its subgroup of order 2. That field is $\mathbb{Q}(\zeta_{11} + \zeta_{11}^{-1})$, of degree 5.
 2. With $p_1 = p_2 = p$ the group would be $(\mathbb{Z}/p)^\times$ or $(\mathbb{Z}/p^2)^\times$, which is cyclic for an odd prime $p$. A quotient of a cyclic group is cyclic, so $C_2 \times C_2$ is not a quotient. The proof needs the product of two groups, which the distinct primes give through @prop:rcrt-units-product.
-3. Yes. It comes from the general quartic $x^4 + t_1x^3 + t_2x^2 + t_3x + t_4$ at $t = (0, 0, 0, 1)$, and its group is $V_4$. This is no contradiction. Hilbert's theorem says that the group stays $S_4$ for many specializations, not for all of them.
+3. Yes. It comes from the general quartic $x^4 - t_1x^3 + t_2x^2 - t_3x + t_4$ at $t = (0, 0, 0, 1)$, and its group is $V_4$. This is no contradiction. Hilbert's theorem says that the group stays $S_4$ for many specializations, not for all of them.
 :::
 
 ## Exercises
@@ -83,7 +83,7 @@ Next, $c_1^2 - 2 = \zeta^2 + \zeta^{-2} = c_2$, and likewise $c_2^2 - 2 = \zeta^
 ::: solution exr:cgal-c3-c3
 The discriminant of $f_1f_2$ is $\Delta(f_1)\Delta(f_2)\operatorname{Res}(f_1, f_2)^2 = 49 \cdot 81$, since its $\delta$ is the product of the root differences of $f_1$, those of $f_2$, and the differences $\alpha_i - \beta_j$ across. So 13 does not divide it, and $f_1f_2$ has distinct roots. The pattern of $f_1f_2$ modulo 13 is $1\,1\,1\,3$. By @thm:cgal-dedekind the group of $f_1f_2$ contains an element $\sigma$ that fixes the three roots of $f_1$ and moves the roots of $f_2$ in a 3-cycle.
 
-If $L_1 = L_2$, then $\sigma$ fixes $L_1$, so it fixes $L_2$ and the roots of $f_2$. That is false, so $L_1 \neq L_2$. Then $L_1 \cap L_2$ is a proper subfield of $L_1$, and $[L_1 : \mathbb{Q}] = 3$ is prime, so $L_1 \cap L_2 = \mathbb{Q}$. The splitting field of $f_1f_2$ is $L_1L_2$. Its group maps to $\operatorname{Gal}(L_1/\mathbb{Q}) \times \operatorname{Gal}(L_2/\mathbb{Q}) \cong C_3 \times C_3$ by restriction, and the map is injective. The order is $[L_1L_2 : \mathbb{Q}] = 9$, since $[L_1L_2 : L_2] \leq 3$ and $L_1L_2$ is not $L_2$. So the group is $C_3 \times C_3$.
+If $L_1 = L_2$, then $\sigma$ fixes $L_1$, so it fixes $L_2$ and the roots of $f_2$. That is false, so $L_1 \neq L_2$. Then $L_1 \cap L_2$ is a proper subfield of $L_1$, and $[L_1 : \mathbb{Q}] = 3$ is prime, so $L_1 \cap L_2 = \mathbb{Q}$. The splitting field of $f_1f_2$ is $L_1L_2$. Its group maps to $\operatorname{Gal}(L_1/\mathbb{Q}) \times \operatorname{Gal}(L_2/\mathbb{Q}) \cong C_3 \times C_3$ by restriction, and the map is injective. The order $[L_1L_2 : \mathbb{Q}]$ divides 9, since the restriction map is injective, and exceeds 3, since $L_1L_2 \neq L_2$. So it is 9. So the group is $C_3 \times C_3$.
 :::
 
 ::: solution exr:cgal-a4-patterns
@@ -105,14 +105,14 @@ Scaled to a total of 24, the shares of the cycle types are these. $S_4$ gives 1,
 :::
 
 ::: solution exr:cgal-lean-cubic-disc
-The definition `Cubic.disc` is the formula of @prop:cgal-cubic-formula in the four fields. Unfolding it leaves arithmetic, which `norm_num` does.
+The definition `Cubic.discr` is the formula of @prop:cgal-cubic-formula in the four fields. Unfolding it leaves arithmetic, which `norm_num` does.
 
 ```lean
-example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).disc = 81 := by
-  norm_num [Cubic.disc]
+example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).discr = 81 := by
+  norm_num [Cubic.discr]
 ```
 
-Mathlib also proves that `Cubic.disc` equals the product of the squared root differences, in `Cubic.disc_eq_prod_three_roots`. That is the link to @def:cgal-discriminant.
+Mathlib also proves that `Cubic.discr` equals the product of the squared root differences, in `Cubic.discr_eq_prod_three_roots`. That is the link to @def:cgal-discriminant.
 :::
 
 ::: solution exr:cgal-biquadratic

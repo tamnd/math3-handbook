@@ -28,11 +28,11 @@ For $\sigma \in G$, applying $\sigma$ to $(\tau F)(\alpha) = F(\alpha_{\tau(1)},
 2. Let $c = (\tau F)(\alpha) \in K$. Every $\sigma \in G$ fixes $c$, so $(\sigma\tau F)(\alpha) = c$. This is the root of $R_F$ that belongs to the coset $\sigma\tau H$. Since $c$ is a simple root, only one coset gives it, so $\sigma\tau H = \tau H$ and $\tau^{-1}\sigma\tau \in H$.
 :::
 
-The second part needs a simple root. If $R_F$ has a repeated root, one changes the roots: put $\beta_i = h(\alpha_i)$ for some $h \in K[x]$ such that the $\beta_i$ are distinct. Then $\sigma(\beta_i) = \beta_{\sigma(i)}$ for $\sigma \in G$, so the proposition applies to the $\beta_i$ as well. In practice a random $h$ makes the new resolvent separable.
+The second part needs a simple root. If $R_F$ has a repeated root, one changes the roots: put $\beta_i = T(\alpha_i)$ for some $T \in K[x]$ such that the $\beta_i$ are distinct. Then $\sigma(\beta_i) = \beta_{\sigma(i)}$ for $\sigma \in G$, so the proposition applies to the $\beta_i$ as well. In practice a random $T$ makes the new resolvent separable.
 
 ## Quintics and the group of order 20
 
-Number the roots of a quintic by $\mathbb{Z}/5$, as $\alpha_0, \dots, \alpha_4$. Chapter 8 met the group $F_{20}$ of the maps $k \mapsto ak + b$ of $\mathbb{Z}/5$ with $a \neq 0$, as the group of $x^5 - 2$ (@prop:kumm-x5-minus-2). It is solvable: the translations $k \mapsto k + b$ form a normal subgroup $C_5$ with quotient $(\mathbb{Z}/5)^\times \cong C_4$.
+Number the roots of a quintic by $\mathbb{Z}/5$, as $\alpha_0, \dots, \alpha_4$. Chapter 8 met the group $F_{20}$ of the maps $k \mapsto ak + b$ of $\mathbb{Z}/5$ with $a \neq 0$, as the group of $x^5 - 2$ (@prop:kumm-x5-minus-2). It is solvable: the translations $k \mapsto k + b$ form a normal subgroup $C_5$ with quotient $(\mathbb{Z}/5)^\times \cong C_4$. Its subgroup $D_5$ of the maps $k \mapsto \pm k + b$ has order 10.
 
 ::: proposition prop:cgal-quintic-f20 (The solvable transitive groups of degree 5)
 A transitive subgroup of $S_5$ other than $A_5$ and $S_5$ lies in a conjugate of $F_{20}$. In particular, an irreducible quintic over a field of characteristic 0 is solvable by radicals exactly when its group lies in a conjugate of $F_{20}$.
@@ -73,7 +73,7 @@ $$ R_F = y^6 + 160y^5 + 14080y^4 + 573440y^3 + 11468800y^2 + 59949056y + 4194304
 which has no rational root, so $x^5 - 4x + 2$ is not solvable by radicals.
 :::
 
-In the middle rows the discriminant is a square, so $G \subseteq F_{20} \cap A_5$. This group is the dihedral group $D_5$ of order 10, made of the maps $k \mapsto \pm k + b$. Its transitive subgroups are $D_5$ and $C_5$. For $x^5 - 5x + 12$, the pattern modulo 3 is $1\,2\,2$, so $G$ contains an element of order 2, and $G = D_5$. The last quintic has the root $2\cos(2\pi/11)$, and its splitting field is the real subfield of $\mathbb{Q}(\zeta_{11})$, of degree 5. So its group is $C_5$, and its patterns are only $1^5$ and $5$.
+In the middle rows the discriminant is a square, so $G$ lies in a conjugate of $F_{20} \cap A_5$. This group is the dihedral group $D_5$. Its transitive subgroups are $D_5$ and $C_5$. For $x^5 - 5x + 12$, the pattern modulo 3 is $1\,2\,2$, so $G$ contains an element of order 2, and $G = D_5$. The last quintic has the root $2\cos(2\pi/11)$, and its splitting field is the real subfield of $\mathbb{Q}(\zeta_{11})$, of degree 5. So its group is $C_5$, and its patterns are only $1^5$ and $5$.
 
 The method generalizes. Stauduhar's method walks down the lattice of transitive subgroups of $S_n$. At each step it computes a resolvent for a maximal subgroup and tests it for a root, with the roots of $f$ known to high precision. Computer algebra systems use refinements of this method, together with Dedekind's theorem.
 

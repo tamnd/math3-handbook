@@ -23,7 +23,7 @@ So for a cubic the test is short: check that $f$ has no root in $K$, compute $\D
 In Chapter 2, @sec:splf-splitting compared $x^3 - 2$ with $x^3 - 3x + 1$ and promised that the discriminant tells them apart. Both are irreducible over $\mathbb{Q}$: they have no root among $\pm 1, \pm 2$.
 
 1. $x^3 - 3x + 1$ has $\Delta = 81 = 9^2$, so its group is $A_3$ and $L = \mathbb{Q}(\alpha_1)$ has degree 3. The roots are $2\cos(2\pi k/9)$ for $k = 1, 2, 4$, since $(2\cos t)^3 - 3(2\cos t) = 2\cos 3t$ and $2\cos(2\pi k/3) = -1$. The map $\alpha \mapsto \alpha^2 - 2$ sends $2\cos t$ to $2\cos 2t$, so it sends each root to another root, and it generates the group. The field $L$ is the real subfield $\mathbb{Q}(\zeta_9 + \zeta_9^{-1})$ of the ninth cyclotomic field (@thm:cycl-galois-group).
-2. $x^3 - 2$ has $\Delta = -108 = (6\sqrt{-3})^2$. This is not a square in $\mathbb{Q}$, so its group is $S_3$, as @prop:splf-cbrt2-s3 found by hand. The fixed field of $A_3$ is $\mathbb{Q}(\sqrt{-3}) = \mathbb{Q}(\omega)$, the field that @prop:ftgt-s3 attached to $\langle\rho\rangle$.
+2. $x^3 - 2$ has $\Delta = -108 = (6\sqrt{-3})^2$. This is not a square in $\mathbb{Q}$, so its group is $S_3$, as @prop:splf-cbrt2-s3 found by hand. The fixed field of $A_3$ is $\mathbb{Q}(\sqrt{-3}) = \mathbb{Q}(\omega)$, with $\omega = e^{2\pi i/3}$, the field that @prop:ftgt-s3 attached to $\langle\rho\rangle$.
 :::
 
 The number of real roots does not decide the group: $x^3 - 3x + 1$ has three real roots, and $x^3 - 2$ has one. Both groups, with their subfield lattices, are in @fig:cgal-cubic-lattices. In each case $\sqrt\Delta$ marks the fixed field of $G \cap A_3$.
@@ -38,7 +38,7 @@ A positive discriminant gives three real roots but need not be a square. The cub
 The test needs $f$ irreducible. The cubic $x^3 - x = x(x - 1)(x + 1)$ has $\Delta = -4(-1)^3 = 4 = 2^2$, a square, but its group is trivial, not $A_3$. The cubic $x(x^2 - 2)$ has $\Delta = 32$, not a square, and its group has order 2, not 6. For a reducible cubic the group is the group of its quadratic factor.
 :::
 
-The more examples there are, the more the cyclic cubics stand out. Of the five cubics of @ex:cgal-cubic-discriminants, three have a square discriminant: $x^3 - 3x + 1$, $x^3 - 7x + 7$ and $x^3 + x^2 - 2x - 1$. Each of them has three real roots, as it must: a cyclic cubic field contains one root, so it contains all three, and a real root makes it a real field.
+The more examples there are, the more the cyclic cubics stand out. Of the six cubics of @ex:cgal-cubic-discriminants, three have a square discriminant: $x^3 - 3x + 1$, $x^3 - 7x + 7$ and $x^3 + x^2 - 2x - 1$. Each of them has three real roots, as it must: a cyclic cubic field contains one root, so it contains all three, and a real root makes it a real field.
 
 ::: check chk:cgal-cubics
 1. Find the group of $x^3 - 3x - 1$ over $\mathbb{Q}$.

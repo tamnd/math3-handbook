@@ -34,7 +34,7 @@ The **resolvent cubic** of $f$ is $R = (x - \theta_1)(x - \theta_2)(x - \theta_3
 
 A permutation of the roots permutes the three pairings, so it permutes the $\theta_i$. So the coefficients of $R$ are symmetric in the roots, and by @cor:splf-symmetric-roots they lie in $K$. Expanding them in the elementary symmetric polynomials gives
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
-For $x^4 + px^2 + qx + r$ this is $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic of Chapter 8 met the same cubic with the roots $p - \theta_i$.
+For $x^4 + px^2 + qx + r$ this is $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic of Chapter 8 met the same cubic, with the same roots, written there as $p - \theta_i$ for the $\theta_i$ of @thm:kumm-quartic.
 
 ::: theorem thm:cgal-quartic (The group of a quartic)
 Let $K$ have characteristic 0, and let $f \in K[x]$ be a monic irreducible quartic with discriminant $\Delta$, resolvent cubic $R$ and group $G$. Then $R$ has distinct roots, $\Delta(R) = \Delta$, and:
@@ -67,7 +67,7 @@ In case 3 of @thm:cgal-quartic, let $t \in K$ be the root of $R$. Then $\Delta$ 
 ::: proof
 The group $G$ is not inside $A_4$, since $D_4$ and $C_4$ contain 4-cycles. So $\Delta$ is not a square, by @thm:cgal-discriminant-square, and $K(\sqrt\Delta)$ has degree 2, with $\operatorname{Gal}(L/K(\sqrt\Delta)) = G \cap A_4$ by @thm:cgal-discriminant-square. Number the roots so that $t = \theta_1$. The pairs $\alpha_1\alpha_2, \alpha_3\alpha_4$ and $\alpha_1 + \alpha_2, \alpha_3 + \alpha_4$ are the roots of
 $$ y^2 - ty + d \quad \text{and} \quad y^2 + ay + (b - t) , $$
-since $\alpha_1\alpha_2 + \alpha_3\alpha_4 = t$, the product of all four roots is $d$, their sum is $-a$, and $(\alpha_1 + \alpha_2)(\alpha_3 + \alpha_4) = b - t$. An element $u \in K$ is a square in $K(\sqrt\Delta)$ exactly when it is good: if $(x + y\sqrt\Delta)^2 = u$ with $x, y \in K$, then $2xy = 0$, so $u = x^2$ or $u\Delta = (y\Delta)^2$. So both quadratics split over $K(\sqrt\Delta)$ exactly when both discriminants are good.
+since $\alpha_1\alpha_2 + \alpha_3\alpha_4 = t$, the product of all four roots is $d$, their sum is $-a$, and $(\alpha_1 + \alpha_2)(\alpha_3 + \alpha_4) = b - t$. An element $u \in K$ is a square in $K(\sqrt\Delta)$ exactly when it is good: if $(x + y\sqrt\Delta)^2 = u$ with $x, y \in K$, then $2xy = 0$, so $u = x^2$ or $u\Delta = (y\Delta)^2$. Conversely, 0 and squares are squares, and if $u\Delta = s^2$ then $u = (s/\sqrt\Delta)^2$. So both quadratics split over $K(\sqrt\Delta)$ exactly when both discriminants are good.
 
 If $G = C_4$, then $G \cap A_4 = \langle (12)(34) \rangle$. This group fixes $\alpha_1\alpha_2$ and $\alpha_1 + \alpha_2$, so both lie in $K(\sqrt\Delta)$, and both quadratics split there. Also $\alpha_1, \alpha_2$ are the roots of $x^2 - (\alpha_1 + \alpha_2)x + \alpha_1\alpha_2$, so $f$ has this quadratic factor over $K(\sqrt\Delta)$.
 
@@ -77,13 +77,13 @@ If $G = D_4$, then $G \cap A_4 = V_4$, which is transitive, so $f$ is irreducibl
 The whole test fits in @fig:cgal-quartic-table, with one example at each leaf.
 
 ::: figure fig:cgal-quartic-table {fig=a5-cgal-quartic-table width=0.95}
-The group of an irreducible quartic $f$ from its resolvent cubic $R$ and its discriminant $\Delta$. The number of roots of $R$ in $K$ picks a branch. On the outer branches $\Delta$ decides; on the middle branch $G = V_4$. With one root, $G = C_4$ when $f$ factors over $K(\sqrt\Delta)$ (@prop:cgal-c4-d4), and $G = D_4$ otherwise.
+The group of an irreducible quartic $f$ from its resolvent cubic $R$ and its discriminant $\Delta$. The number of roots of $R$ in $K$ picks a branch. On the left branch $\Delta$ decides; on the middle branch $G = V_4$. With one root, $G = C_4$ when $f$ factors over $K(\sqrt\Delta)$ (@prop:cgal-c4-d4), and $G = D_4$ otherwise.
 :::
 
 ::: algorithm alg:cgal-quartic (The group of an irreducible quartic over Q)
 1. input a monic irreducible $f = x^4 + ax^3 + bx^2 + cx + d \in \mathbb{Z}[x]$
 2. $\Delta \gets \Delta(f)$ by @alg:cgal-discriminant, and $R \gets$ the resolvent cubic
-3. find the rational roots of $R$; they are integers that divide its constant term
+3. find the rational roots of $R$; they are 0 or integers that divide its lowest nonzero coefficient
 4. if there are none, return $A_4$ if $\Delta$ is a square and $S_4$ otherwise
 5. if there are three, return $V_4$
 6. let $t$ be the one root; if $t^2 - 4d$ and $a^2 - 4(b - t)$ are both good, return $C_4$
@@ -140,7 +140,7 @@ The roots of $x^4 - 4x^2 + 2$ are $\pm\sqrt{2 \pm \sqrt 2}$. Since $\sqrt{2 + \s
 For $x^4 - x - 1$ the group is $S_4$, and the fundamental theorem gives a field for each of its 30 subgroups. Conjugate subgroups give conjugate fields (@prop:ftgt-conjugate-fields), so one field per conjugacy class tells the whole story. @fig:cgal-s4-lattices draws the 11 classes of subgroups next to the 11 matching fields.
 
 ::: figure fig:cgal-s4-lattices {fig=a5-cgal-s4-lattices width=0.95}
-Left: the conjugacy classes of subgroups of $S_4$, one representative each, with the height proportional to the log of the order. Right: the fixed fields for $f = x^4 - x - 1$, with $\alpha_1, \dots, \alpha_4$ its roots and $\theta_1, \theta_2, \theta_3$ the roots of $R = x^3 + 4x - 1$. The transitive subgroups and their fields are in accent. A line joins two classes when a member of the lower one is a maximal subgroup of the upper one.
+Left: the conjugacy classes of subgroups of $S_4$, one representative each, with the height proportional to the log of the index, so that $\{1\}$ is at the top. Right: the fixed fields for $f = x^4 - x - 1$, with $\alpha_1, \dots, \alpha_4$ its roots and $\theta_1, \theta_2, \theta_3$ the roots of $R = x^3 + 4x - 1$. The transitive subgroups and their fields are in accent. A line joins two classes when a member of the upper one is a maximal subgroup of the lower one.
 :::
 
 Some of the fields have names from this section. The fixed field of $D_4$ is $\mathbb{Q}(\theta_1)$, of degree $[S_4 : D_4] = 3$. The fixed field of $V_4$ is $\mathbb{Q}(\theta_1, \theta_2, \theta_3)$, the splitting field of $R$, of degree 6. The fixed field of $A_4$ is $\mathbb{Q}(\sqrt{-283})$. The stabilizer $S_3$ of $\alpha_1$ fixes $\mathbb{Q}(\alpha_1)$, of degree 4.

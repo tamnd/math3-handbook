@@ -39,10 +39,10 @@ Use `Shares` of the package `examples/A5/galoisgroup` to count the patterns of t
 :::
 
 ::: exercise exr:cgal-lean-cubic-disc {level=2 lean=true}
-Mathlib defines a cubic $ax^3 + bx^2 + cx + d$ as a structure `Cubic` with four fields, and its discriminant `Cubic.disc` by the formula of @prop:cgal-cubic-formula. Prove that the discriminant of $x^3 - 3x + 1$ is 81.
+Mathlib defines a cubic $ax^3 + bx^2 + cx + d$ as a structure `Cubic` with four fields, and its discriminant `Cubic.discr` by the formula of @prop:cgal-cubic-formula. Prove that the discriminant of $x^3 - 3x + 1$ is 81.
 
 ```lean
-example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).disc = 81 := by
+example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).discr = 81 := by
   sorry
 ```
 :::

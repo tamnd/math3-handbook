@@ -8,7 +8,7 @@ Dedekind's theorem says which cycle types can occur as patterns. The next theore
 Let $f \in \mathbb{Z}[x]$ be monic and separable with group $G$ over $\mathbb{Q}$, and let $C$ be a conjugacy class of $G$. Then the primes $p \nmid \Delta(f)$ whose Frobenius class is $C$ have density $\lvert C\rvert / \lvert G\rvert$.
 :::
 
-We do not prove the theorem. Its proof uses complex analysis, through the $L$-functions of Dirichlet, and it lies beyond this volume. The notes of the chapter give the sources.
+We do not prove the theorem. Its proof uses complex analysis, through the zeta functions and $L$-functions of number fields, and it lies beyond this volume. The notes of the chapter give the sources.
 
 A pattern sees only the cycle type of the Frobenius class, and a cycle type can contain several classes of $G$. Adding over those classes gives a coarser form. It already follows from the theorem that Frobenius proved in 1896 [@frobenius1896].
 
@@ -25,7 +25,7 @@ The primes with pattern $\lambda$ are the primes whose Frobenius class is one of
 For $x^3 - 2$ the group is $S_3$, with one identity, three transpositions and two 3-cycles. So the corollary predicts the patterns $1\,1\,1$, $1\,2$ and $3$ with the densities $1/6$, $1/2$ and $1/3$. The primes 2 and 3 divide $\Delta = -108$, and among the next 9998 primes the counts are 1634, 5010 and 3354. @fig:cgal-chebotarev follows the three shares as more primes come in.
 
 ::: figure fig:cgal-chebotarev {fig=a5-cgal-chebotarev width=0.95}
-The shares of the three patterns of $x^3 - 2$ among the first $n$ primes, for $n$ up to 10000 on a log scale. The dashed lines are the densities $1/6$, $1/2$ and $1/3$ of @cor:cgal-frobenius-density.
+The shares of the three patterns of $x^3 - 2$ among the first $n$ primes other than 2 and 3, for $n$ up to 9998 on a log scale. The dashed lines are the densities $1/6$, $1/2$ and $1/3$ of @cor:cgal-frobenius-density.
 :::
 
 Here the theorem can be checked by hand, in part. If $p \equiv 2 \pmod 3$, then 3 does not divide $p - 1$, so $a \mapsto a^3$ is a bijection of $\mathbb{F}_p^\times$. Then 2 has exactly one cube root, and the pattern is $1\,2$. These primes have density $1/2$, by Dirichlet's theorem on primes in progressions. If $p \equiv 1 \pmod 3$, the cube roots of 2 in $\mathbb{F}_p$ number 3 or 0. The theorem gives these two cases the densities $1/6$ and $1/3$, since $S_3$ has one identity and two 3-cycles. The prime 31 has three roots, and 7 and 13 have none.
