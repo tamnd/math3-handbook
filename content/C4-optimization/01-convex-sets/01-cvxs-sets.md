@@ -6,11 +6,7 @@ Recall from N2 that a set $C \subseteq \mathbb{R}^n$ is a [[convex-set|convex se
 $$ [x, y] = \{ (1 - t) x + t y : 0 \le t \le 1 \} . $$
 The empty set and a single point are convex. In this volume vectors are not bold, and $\langle x, y \rangle = x^{\mathsf T} y$ is the inner product of $\mathbb{R}^n$.
 
-@fig:cvxs-convex-nonconvex shows two convex sets and two that are not. To show that a set is not convex, one segment with its ends in the set that leaves the set is enough.
-
-::: figure fig:cvxs-convex-nonconvex {fig=c4-cvxs-convex-nonconvex width=0.95}
-(a) An ellipse and (b) a pentagon are convex. (c) An arch and (d) an L-shaped set are not convex: the accent segment has both ends in the set, but its midpoint is outside.
-:::
+A disc and a polygon with no inward corner are convex, and an L-shaped set is not. To show that a set is not convex, one segment with its ends in the set that leaves the set is enough.
 
 ## Convex combinations
 
@@ -53,10 +49,10 @@ The union of two convex sets need not be convex (two disjoint discs), and neithe
 3. The standard simplex. The set
 $$ \Delta_n = \{ x \in \mathbb{R}^n : x \ge 0 , \ x_1 + \dots + x_n = 1 \} $$ {#eq:cvxs-simplex}
 is the intersection of $n$ half-spaces and one hyperplane. Its points are the probability vectors on $n$ outcomes and the weights of convex combinations of $n$ points. Each $x \in \Delta_n$ is the convex combination $\sum_i x_i e_i$ of the unit vectors.
-4. Ellipsoids. Let $A$ be an invertible $n \times n$ matrix and $c \in \mathbb{R}^n$. The set $E = \{ c + Au : \lVert u \rVert \le 1 \}$ is an affine image of the Euclidean unit ball, so it is convex. With $P = A A^{\mathsf T}$, which is positive definite, $E = \{ x : (x - c)^{\mathsf T} P^{-1} (x - c) \le 1 \}$, since $u = A^{-1}(x - c)$ and $\lVert u \rVert^2 = (x - c)^{\mathsf T} (A A^{\mathsf T})^{-1} (x - c)$.
+4. Ellipsoids. Let $A$ be an invertible $n \times n$ matrix and $c \in \mathbb{R}^n$. The set $E = \{ c + Au : \lVert u \rVert \le 1 \}$ is an affine image of the Euclidean unit ball, so it is convex. With $P = A A^{\mathsf T}$, which is positive definite, $E = \{ x : (x - c)^{\mathsf T} P^{-1} (x - c) \le 1 \}$, since $u = A^{-1}(x - c)$.
 5. The second-order cone. The set
 $$ \mathcal{Q}_n = \{ (x, t) \in \mathbb{R}^{n} \times \mathbb{R} : \lVert x \rVert \le t \} $$ {#eq:cvxs-soc}
-is convex: if $\lVert x \rVert \le t$ and $\lVert y \rVert \le s$, then $\lVert (1 - \lambda) x + \lambda y \rVert \le (1 - \lambda) t + \lambda s$. For $n = 2$ it is the solid cone of ice cream over the disc, drawn in @fig:cvxs-cones. The name comes from the equivalent constraint $x^{\mathsf T} x \le t^2$, $t \ge 0$, which is of the second order.
+is convex: if $\lVert x \rVert \le t$ and $\lVert y \rVert \le s$, then $\lVert (1 - \lambda) x + \lambda y \rVert \le (1 - \lambda) t + \lambda s$. For $n = 2$ it is the solid cone of ice cream over the disc, drawn in @fig:cvxs-cones.
 6. The positive semidefinite cone. Let $\mathbb{S}^n$ be the space of symmetric $n \times n$ matrices, and $\mathbb{S}^n_+$ the set of its [[positive-semidefinite|positive semidefinite]] matrices, those with $v^{\mathsf T} X v \ge 0$ for all $v$ (@def:positive-semidefinite). For each $v$ the condition $v^{\mathsf T} X v \ge 0$ is linear in the entries of $X$, so $\mathbb{S}^n_+$ is an intersection of half-spaces of $\mathbb{S}^n$ and is convex. For $n = 2$ the matrix with the rows $(a, b)$ and $(b, c)$ is positive semidefinite exactly when $a \ge 0$, $c \ge 0$ and $ac \ge b^2$.
 
 The last two sets are cones in the sense of @sec:cvxs-cones. @exr:cvxs-psd-not-polyhedral shows that finitely many half-spaces cannot cut out the last one.
@@ -75,7 +71,7 @@ $$ \lVert x' - x \rVert = \frac{\lVert w - z + t (y - y') \rVert}{1 - t} \le \fr
 So $x' \in B(x, r) \subseteq C$, and $w \in [x', y'] \subseteq C$. Hence $B(z, (1 - t) r/2) \subseteq C$.
 :::
 
-If $x, y \in \operatorname{int} C$, the lemma puts the whole segment $[x, y]$ in $\operatorname{int} C$, so the interior is convex. If $x_k \to x$ and $y_k \to y$ with $x_k, y_k \in C$, then $(1 - t) x_k + t y_k \in C$ tends to $(1 - t) x + t y$, so the closure is convex. The lemma also shows that a convex set with a nonempty interior has the same closure as its interior: each $y \in \overline{C}$ is the limit of the points $(1 - t) x + t y$ of $\operatorname{int} C$ as $t \to 1$.
+If $x, y \in \operatorname{int} C$, the lemma puts the whole segment $[x, y]$ in $\operatorname{int} C$, so the interior is convex. If $x_k \to x$ and $y_k \to y$ with $x_k, y_k \in C$, then $(1 - t) x_k + t y_k \in C$ tends to $(1 - t) x + t y$, so the closure is convex.
 
 ::: check chk:cvxs-sets
 1. Write $(2, 1)$ as a convex combination of $(0, 0)$, $(4, 0)$ and $(0, 4)$.

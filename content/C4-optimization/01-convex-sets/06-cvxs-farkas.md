@@ -49,54 +49,6 @@ By @lem:cvxs-cone-projection, with $z = Aw$ for $w \ge 0$, a point $x \ge 0$ sol
 
 The function `NNLS` of the package `convex` runs the algorithm, and `Farkas` returns either a solution $x$ or the certificate $y = -r = p - b$. The least squares step uses the normal equations, which is safe for the small examples of this chapter; C3, Chapter 4, gives the stable methods with the QR factorization. The test `TestNNLSConditions` checks $x \ge 0$, $A^{\mathsf T} r \le 0$ and $x_j (A^{\mathsf T} r)_j = 0$ on 200 random problems, and the test `TestFarkasCertificate` finds the certificate $y = (0, 1)$ of the example above.
 
-```go file=examples/C4/convex/convex.go region=nnls-cone
-inP := make([]bool, k)
-for iter := 0; iter < 3*k+10; iter++ {
-    r = sub(b, mulVec(A, x))
-    w := make([]float64, k) // w = Aᵀr, the slopes of ‖Ax − b‖²/2 downhill
-    for j := range w {
-        w[j] = Dot(col(A, j), r)
-    }
-    j, best := -1, tol
-    for i := range w {
-        if !inP[i] && w[i] > best {
-            j, best = i, w[i]
-        }
-    }
-    if j < 0 {
-        break // Aᵀr ≤ tol: x is optimal
-    }
-    inP[j] = true // free the column with the steepest slope
-    for {
-        P := members(inP)
-        z := lsq(A, b, P, k) // the best point with only the columns of P
-        ok := true
-        for _, i := range P {
-            if z[i] <= tol {
-                ok = false
-            }
-        }
-        if ok {
-            x = z
-            break
-        }
-        alpha := 1.0 // step from x toward z until a coordinate reaches 0
-        for _, i := range P {
-            if z[i] <= tol {
-                alpha = math.Min(alpha, x[i]/(x[i]-z[i]))
-            }
-        }
-        for _, i := range P {
-            x[i] += alpha * (z[i] - x[i])
-            if x[i] <= tol {
-                x[i], inP[i] = 0, false
-            }
-        }
-    }
-}
-r = sub(b, mulVec(A, x))
-```
-
 ## Inequalities
 
 Most systems in this volume are inequalities $Ax \le b$ with $x$ free. They reduce to the lemma.
@@ -118,7 +70,7 @@ Example: add to the diet problem of @eq:cvxs-diet a budget. The farm can spend a
 $$ -2x - y \le -4 , \quad -x - y \le -3 , \quad -x - 3y \le -6 , \quad 3x + 2y \le 6 , \quad -x \le 0 , \quad -y \le 0 . $$
 The vector $u = (1, 1, 0, 1, 0, 0)$ is $\ge 0$, and $A^{\mathsf T} u = (-2 - 1 + 3, \ -1 - 1 + 2) = (0, 0)$ and $b^{\mathsf T} u = -4 - 3 + 6 = -1 < 0$. In words: the first two demands add up to $3x + 2y \ge 7$, and the budget says $3x + 2y \le 6$. This is the bound of the opening read the other way. The test `TestDietBudgetCertificate` checks $u$, and finds a certificate with `Farkas` from the system $A^{\mathsf T} u = 0$, $b^{\mathsf T} u = -1$, $u \ge 0$.
 
-## Gordan's theorem and Motzkin's theorem
+## Gordan's theorem
 
 Strict inequalities need one more step: $Ax < 0$ has a solution exactly when $Ax \le -\mathbf{1}$ has one, where $\mathbf{1}$ is the vector of ones. Indeed, if $Ax < 0$, then $tx$ satisfies $A(tx) \le -\mathbf{1}$ for a large $t > 0$.
 
@@ -133,20 +85,7 @@ Let $A$ be an $m \times n$ matrix. Exactly one of the following two systems has 
 The first system has a solution exactly when $Ax \le -\mathbf{1}$ has one. By @cor:cvxs-farkas-inequalities with $b = -\mathbf{1}$, this fails exactly when some $y \ge 0$ has $A^{\mathsf T} y = 0$ and $-\mathbf{1}^{\mathsf T} y < 0$. For $y \ge 0$ the last condition says $y \ne 0$.
 :::
 
-P. Gordan proved this in 1873, before Farkas [@gordan1873]. In Chapter 3 it gives the condition of Fritz John: at a local minimum with inequality constraints, some nonnegative combination of the gradients of the objective and of the active constraints, not all of its weights 0, is zero. @exr:cvxs-gordan derives the theorem from @thm:cvxs-farkas directly. T. Motzkin joined strict and weak inequalities in one theorem [@motzkin1936].
-
-::: corollary cor:cvxs-motzkin (Motzkin's transposition theorem)
-Let $A$ be an $m \times n$ matrix and $B$ a $p \times n$ matrix. Exactly one of the following two systems has a solution.
-
-1. $Ax < 0$ and $Bx \le 0$, with $x \in \mathbb{R}^n$.
-2. $y \ge 0$, $y \ne 0$, $z \ge 0$ and $A^{\mathsf T} y + B^{\mathsf T} z = 0$, with $y \in \mathbb{R}^m$ and $z \in \mathbb{R}^p$.
-:::
-
-::: proof
-If $Ax < 0$ and $Bx \le 0$, then $tx$ for a large $t > 0$ satisfies $A(tx) \le -\mathbf{1}$ and $B(tx) \le 0$, and the converse is clear. Apply @cor:cvxs-farkas-inequalities to the matrix with the blocks $A$ and $B$ on top of each other and the right side $(-\mathbf{1}, 0)$. Its second system asks for $(y, z) \ge 0$ with $A^{\mathsf T} y + B^{\mathsf T} z = 0$ and $-\mathbf{1}^{\mathsf T} y < 0$, that is, $y \ne 0$.
-:::
-
-Gordan's theorem is the case with no matrix $B$. With no matrix $A$ the first system has the solution $x = 0$, and the second system has no solution because it needs $y \ne 0$.
+P. Gordan proved this in 1873, before Farkas [@gordan1873]. In Chapter 3 it gives the condition of Fritz John: at a local minimum with inequality constraints, some nonnegative combination of the gradients of the objective and of the active constraints, not all of its weights 0, is zero. T. Motzkin joined strict and weak inequalities in one theorem of the same kind [@motzkin1936].
 
 ::: check chk:cvxs-farkas
 1. Show that $x_1 + 2x_2 = -1$, $x \ge 0$ has no solution, and give a certificate $y$.

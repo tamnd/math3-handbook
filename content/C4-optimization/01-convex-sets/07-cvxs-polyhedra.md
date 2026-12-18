@@ -45,29 +45,6 @@ So the extreme points of a polyhedron can be found by enumeration. For each set 
 
 The function `Vertices` of the package `convex` runs the algorithm on integer data in exact rational arithmetic, with Gauss-Jordan elimination for each system. The work is $\binom{m}{n}$ small solves, so the method suits small polyhedra only. Chapter 5 walks from vertex to vertex instead, and visits only a few of them. For the diet region, $m = 5$ and $n = 2$, the test `TestVerticesDiet` finds the four vertices $(0, 4)$, $(1, 2)$, $(\frac32, \frac32)$ and $(6, 0)$ among the $\binom52 = 10$ pairs of rows. For the cube $[-1, 1]^3$ the test `TestVerticesCube` finds 8 vertices among the $\binom63 = 20$ triples, each with 3 active constraints.
 
-```go file=examples/C4/convex/convex.go region=vertices
-idx := make([]int, n)
-var choose func(start, depth int)
-choose = func(start, depth int) {
-    if depth == n {
-        x := solveRows(A, b, idx) // the point where the n chosen constraints are active
-        if x == nil || !feasible(A, b, x) {
-            return // the rows are dependent, or the point is outside the polyhedron
-        }
-        if k := key(x); !seen[k] {
-            seen[k] = true
-            out = append(out, x)
-        }
-        return
-    }
-    for i := start; i < m; i++ {
-        idx[depth] = i
-        choose(i+1, depth+1)
-    }
-}
-choose(0, 0)
-```
-
 A polyhedron can have no extreme point at all. A half-plane is an example, and the reason is that it contains a line. That is the only obstacle.
 
 ::: proposition prop:cvxs-pointed (Polyhedra without lines have extreme points)
@@ -78,14 +55,9 @@ Let $P = \{ x : Ax \le b \}$ be nonempty, and assume that $P$ contains no line $
 Choose $x \in P$ for which the active rows span a subspace of the largest dimension $r$. Suppose that $r < n$, and choose $d \ne 0$ with $a_i^{\mathsf T} d = 0$ for all $i \in I(x)$. If also $a_i^{\mathsf T} d = 0$ for all other $i$, then every point $x + td$ satisfies $Ax \le b$, and $P$ contains a line. So some $i \notin I(x)$ has $a_i^{\mathsf T} d \ne 0$. Replace $d$ by $-d$ if needed, so that $a_i^{\mathsf T} d > 0$ for some such $i$, and let $t > 0$ be the largest number with $x + td \in P$. It is the smallest of the numbers $(b_i - a_i^{\mathsf T} x)/(a_i^{\mathsf T} d)$ over the $i$ with $a_i^{\mathsf T} d > 0$. At $x + td$ the constraints of $I(x)$ are still active, since $a_i^{\mathsf T} d = 0$ for them, and one more constraint $k$ is active. Its row $a_k$ is not in the span of the rows of $I(x)$, because $a_k^{\mathsf T} d > 0$ while those rows are orthogonal to $d$. So the active rows at $x + td$ span a subspace of dimension $r + 1$, against the choice of $x$. Hence $r = n$, and $x$ is extreme by @prop:cvxs-extreme-active.
 :::
 
-If the columns of $A$ are linearly independent, then $Ad = 0$ only for $d = 0$, so $P$ contains no line. This holds for every polyhedron with the constraints $x \ge 0$, as in the standard form of a linear program. So a linear program in standard form whose feasible set is not empty has a vertex.
+If the columns of $A$ are linearly independent, then $Ad = 0$ only for $d = 0$, so $P$ contains no line. This holds for every polyhedron with the constraints $x \ge 0$, as in the constraints $Ax = b$, $x \ge 0$ of Chapter 5. So a nonempty polyhedron of this kind has a vertex.
 
 ## Minkowski's theorem
-
-A compact convex set is the convex hull of its extreme points. The plan of the proof has two steps.
-
-1. A point on the boundary lies on a supporting hyperplane $H$, by @thm:cvxs-supporting. The set $K \cap H$ has a smaller dimension, and its extreme points are extreme points of $K$. Induction on the dimension does the rest.
-2. A point inside lies on a segment between two boundary points.
 
 ::: theorem thm:cvxs-minkowski (Minkowski's theorem)
 Every compact convex set $K \subseteq \mathbb{R}^n$ is the convex hull of its extreme points.
@@ -99,7 +71,7 @@ First let $x$ be a point of $K$ that is not in the relative interior. Inside the
 Now let $x \in \operatorname{ri} K$. Choose a line through $x$ inside $\operatorname{aff} K$. Since $K$ is compact and convex, the line meets $K$ in a segment $[y, z]$ that contains $x$. The end points $y$ and $z$ are not in the relative interior, since points of the line beyond them are not in $K$. By the first case $y, z \in \operatorname{conv}(\operatorname{ext} K)$, and so is $x$.
 :::
 
-The theorem carries the name of H. Minkowski, whose geometry of numbers made convex bodies a subject of their own [@minkowski1896]. For the disc it says that each point of the disc is a convex combination of points of the circle. Compactness is needed: a closed half-plane has no extreme points, and an open disc has none either. Together with @thm:cvxs-caratheodory the theorem says that each point of a compact convex set in $\mathbb{R}^n$ is a convex combination of at most $n + 1$ extreme points.
+The theorem is due to H. Minkowski [@minkowski1896]. Compactness is needed: a closed half-plane has no extreme points, and an open disc has none either. Together with @thm:cvxs-caratheodory the theorem says that each point of a compact convex set in $\mathbb{R}^n$ is a convex combination of at most $n + 1$ extreme points.
 
 ::: proposition prop:cvxs-minkowski-weyl-bounded (Minkowski and Weyl for bounded sets)
 A bounded polyhedron is a polytope, and a polytope is a bounded polyhedron.
@@ -108,22 +80,20 @@ A bounded polyhedron is a polytope, and a polytope is a bounded polyhedron.
 ::: proof
 Let $P$ be a bounded polyhedron. It is closed and bounded, so it is compact, and by @thm:cvxs-minkowski it is the hull of its extreme points. By @prop:cvxs-extreme-active there are finitely many of them. So $P$ is a polytope.
 
-Conversely, let $Q = \operatorname{conv} \{ v_1, \dots, v_N \}$, and let $V$ be the $n \times N$ matrix with the columns $v_j$. Call $(a, \beta) \in \mathbb{R}^n \times \mathbb{R}$ valid when $\langle a, v_j \rangle \le \beta$ for all $j$. Then $\langle a, x \rangle \le \beta$ holds on all of $Q$, since it holds for convex combinations of the $v_j$. A point $x$ is in $Q$ exactly when $V \lambda = x$, $\mathbf{1}^{\mathsf T} \lambda = 1$ has a solution $\lambda \ge 0$. If $x \notin Q$, @thm:cvxs-farkas gives $(y, \eta)$ with $V^{\mathsf T} y + \eta \mathbf{1} \ge 0$ and $\langle y, x \rangle + \eta < 0$. With $a = -y$ and $\beta = \eta$ this says that $(a, \beta)$ is valid and $\langle a, x \rangle > \beta$. Here $a \ne 0$, since a valid pair $(0, \beta)$ has $\beta \ge 0$. So $Q$ is the set of points that satisfy all valid inequalities.
-
-It remains to choose finitely many of them. Let $R = \max_j \lVert v_j \rVert_1$, and let $\Lambda$ be the set of valid $(a, \beta)$ with $-1 \le a_i \le 1$ for each $i$ and $\beta \le R$. It is a polyhedron in $\mathbb{R}^{n+1}$, and it is bounded, since $\beta \ge \langle a, v_1 \rangle \ge -R$. Each valid $(a, \beta)$ with $a \ne 0$ can be scaled so that $\max_i |a_i| = 1$, and then $\beta$ can be lowered to $\max_j \langle a, v_j \rangle \le R$. Neither step changes the property that a point $x$ violates it, in the sense that $\langle a, x \rangle > \beta$ stays true after the steps. So $Q$ is the set of points that satisfy the inequalities of $\Lambda$. By the first part $\Lambda$ is a polytope, the hull of finitely many points $(a^1, \beta^1), \dots, (a^M, \beta^M)$. If $x$ satisfies $\langle a^l, x \rangle \le \beta^l$ for $l = 1, \dots, M$, and $(a, \beta) = \sum_l \mu_l (a^l, \beta^l)$ is in $\Lambda$, then $\langle a, x \rangle - \beta = \sum_l \mu_l (\langle a^l, x \rangle - \beta^l) \le 0$. So $Q = \{ x : \langle a^l, x \rangle \le \beta^l , \ l = 1, \dots, M \}$, a polyhedron, and it is bounded.
+Conversely, let $Q = \operatorname{conv} \{ v_1, \dots, v_N \}$. We sketch the proof [@rockafellar1970, Section 19]. For $x \notin Q$ the system $\sum_j \lambda_j v_j = x$, $\sum_j \lambda_j = 1$, $\lambda \ge 0$ has no solution, and @thm:cvxs-farkas gives $(a, \beta)$ with $\langle a, v_j \rangle \le \beta$ for all $j$ and $\langle a, x \rangle > \beta$. The pairs $(a, \beta)$ of this kind, scaled so that $\max_i \lvert a_i \rvert = 1$ and with $\beta \le \max_j \lVert v_j \rVert_1$, form a bounded polyhedron in $\mathbb{R}^{n+1}$. By the first part it is the hull of finitely many points, and their inequalities cut out $Q$.
 :::
 
 The first half of the statement goes back to Minkowski, and the second half to H. Weyl [@weyl1935]. For unbounded sets the statement becomes: a polyhedron is the sum of a polytope and a finitely generated cone. Chapter 5 uses the bounded case and the vertices of @prop:cvxs-extreme-active.
 
 ## Three polytopes
 
-The theorem gives each polytope two descriptions: by its vertices and by its facets, the faces of dimension $n - 1$, which correspond to the inequalities that cannot be left out. The numbers of the two kinds differ greatly.
+The theorem gives each polytope two descriptions: by its vertices and by its facets. For a polytope of dimension $n$, a facet is a set $P \cap \{ x : a_i^{\mathsf T} x = b_i \}$ of dimension $n - 1$, and the facets correspond to the inequalities that cannot be left out. The numbers of the two kinds differ greatly.
 
 1. The cube $[-1, 1]^n$ has the $2n$ facets $x_i = \pm 1$ and the $2^n$ vertices $(\pm 1, \dots, \pm 1)$. Each vertex has $n$ active constraints, one for each coordinate.
 2. The cross-polytope $\{ x : \lVert x \rVert_1 \le 1 \} = \operatorname{conv} \{ \pm e_1, \dots, \pm e_n \}$ has the $2n$ vertices $\pm e_i$ and the $2^n$ facets $s_1 x_1 + \dots + s_n x_n \le 1$, one for each choice of signs $s_i = \pm 1$. For $n = 3$ it is the octahedron, with 6 vertices and 8 triangles.
 3. The simplex $\operatorname{conv} \{ 0, e_1, \dots, e_n \} = \{ x : x \ge 0 , \ x_1 + \dots + x_n \le 1 \}$ has $n + 1$ vertices and $n + 1$ facets.
 
-The cube and the cross-polytope are dual: the vertices of one correspond to the facets of the other. In $\mathbb{R}^3$, Euler's formula $V - E + F = 2$ relates the numbers of vertices, edges and facets: $8 - 12 + 6 = 2$ for the cube and $6 - 12 + 8 = 2$ for the octahedron. Cut the cube $[0, 1]^3$ by the plane $x + y + z = \frac52$, and keep the part with $x + y + z \le \frac52$. The corner $(1, 1, 1)$ goes, and a triangle with the corners $(1, 1, \frac12)$, $(1, \frac12, 1)$ and $(\frac12, 1, 1)$ comes in its place. So the cut cube has 7 facets and $7 + 3 = 10$ vertices. The test `TestVerticesCutCube` finds the 10 vertices among the $\binom73 = 35$ triples of rows. It also counts the vertices on each facet: 5 on each of the three facets $x_i = 1$, which lose a corner and gain two, 4 on each facet $x_i = 0$, and 3 on the triangle. Each edge lies on two facets, so $E = \frac12 (3 \cdot 5 + 3 \cdot 4 + 3) = 15$, and $10 - 15 + 7 = 2$. @fig:cvxs-polytope shows the cut cube with both of its descriptions.
+The cube and the cross-polytope are dual: the vertices of one correspond to the facets of the other. In $\mathbb{R}^3$, Euler's formula $V - E + F = 2$ relates the numbers of vertices, edges and facets. Cut the cube $[0, 1]^3$ by the plane $x + y + z = \frac52$, and keep the part with $x + y + z \le \frac52$. The corner $(1, 1, 1)$ goes, and a triangle with the corners $(1, 1, \frac12)$, $(1, \frac12, 1)$ and $(\frac12, 1, 1)$ comes in its place. So the cut cube has 7 facets and $7 + 3 = 10$ vertices. The test `TestVerticesCutCube` finds the 10 vertices among the $\binom73 = 35$ triples of rows. It has 15 edges, and $10 - 15 + 7 = 2$. @fig:cvxs-polytope shows the cut cube with both of its descriptions.
 
 ::: figure fig:cvxs-polytope {fig=c4-cvxs-polytope width=0.95}
 The unit cube cut by $x + y + z \le \frac52$, given by 7 inequalities. (a) Its 10 vertices, found by solving all 35 systems of three rows, and its 15 edges. The cut gives the vertices $(1, 1, \frac12)$, $(1, \frac12, 1)$ and $(\frac12, 1, 1)$. (b) Its 7 facets: three squares, three pentagons and the triangle of the cut. Here $V - E + F = 10 - 15 + 7 = 2$.

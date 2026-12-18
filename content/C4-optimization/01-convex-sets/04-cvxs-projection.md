@@ -25,10 +25,10 @@ Subtract $\lVert y - x \rVert^2$, divide by $2t$ and let $t \to 0$: this gives @
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
-The proof of existence used only that closed bounded sets of $\mathbb{R}^n$ are compact. In a [[complete-metric-space|complete]] space with an inner product, such as the space $L^2$ of N6, Chapter 8, the same nearest point is found as the limit of a minimizing sequence. There the parallelogram law shows that the sequence is a Cauchy sequence.
+In a [[complete-metric-space|complete]] space with an inner product, such as $L^2$ of N6, Chapter 8, closed bounded sets need not be compact. There the nearest point is the limit of a minimizing sequence, which the parallelogram law shows to be a Cauchy sequence.
 
 ::: definition def:cvxs-projection (Projection onto a closed convex set)
-Let $C \subseteq \mathbb{R}^n$ be nonempty, closed and convex. The map $P_C \colon \mathbb{R}^n \to C$ that sends $y$ to its nearest point in $C$ is the **projection onto a convex set** $C$, here a closed one, also called the metric projection.
+Let $C \subseteq \mathbb{R}^n$ be nonempty, closed and convex. The map $P_C \colon \mathbb{R}^n \to C$ that sends $y$ to its nearest point in $C$ is the **projection onto a convex set**, here onto $C$. It is also called the metric projection.
 :::
 
 The condition @eq:cvxs-obtuse says that the angle at $P_C(y)$ between the directions to $y$ and to any point of $C$ is at least a right angle. @fig:cvxs-projection shows this obtuse angle. If $y \in C$, then $P_C(y) = y$.
@@ -54,14 +54,14 @@ So $P_C$ is a [[lipschitz-map|Lipschitz map]] with the constant 1, and in partic
 
 For the sets of the catalogue in @sec:cvxs-sets the projection has a formula. In each case @eq:cvxs-obtuse proves it.
 
-1. A box $\{ x : l \le x \le u \}$ with $l \le u$. The projection clips each coordinate: $P(y)_i = \min(\max(y_i, l_i), u_i)$. For $z$ in the box, each term $(y_i - x_i)(z_i - x_i)$ of @eq:cvxs-obtuse is $\le 0$. If $y_i > u_i$, then $x_i = u_i$, $y_i - x_i > 0$ and $z_i - x_i \le 0$. The case $y_i < l_i$ is the same with the signs changed, and if $l_i \le y_i \le u_i$ the term is 0. Example: $(2, -1, 0.5)$ projects onto $(1, 0, 0.5)$ in the cube $[0, 1]^3$.
+1. A box $\{ x : l \le x \le u \}$ with $l \le u$. The projection clips each coordinate: $P(y)_i = \min(\max(y_i, l_i), u_i)$. For $z$ in the box, each term $(y_i - x_i)(z_i - x_i)$ of @eq:cvxs-obtuse is $\le 0$. Example: $(2, -1, 0.5)$ projects onto $(1, 0, 0.5)$ in the cube $[0, 1]^3$.
 2. A ball $\{ x : \lVert x - c \rVert \le r \}$. If $y$ is outside, then $P(y) = c + r d / \lVert d \rVert$ with $d = y - c$, the point where the segment from $c$ to $y$ meets the sphere. Here $y - x = (\lVert d \rVert - r) d / \lVert d \rVert$, and for $z$ in the ball
 $$ \Big\langle \frac{d}{\lVert d \rVert}, z - x \Big\rangle = \Big\langle \frac{d}{\lVert d \rVert}, z - c \Big\rangle - r \le \lVert z - c \rVert - r \le 0 . $$
 3. A half-space $\{ x : \langle a, x \rangle \le \beta \}$ with $a \ne 0$. If $\langle a, y \rangle > \beta$, then $P(y) = y - \frac{\langle a, y \rangle - \beta}{\lVert a \rVert^2} \, a$, the foot of the perpendicular from $y$ to the hyperplane. The distance is $(\langle a, y \rangle - \beta)/\lVert a \rVert$, as in @prop:rn-distance-hyperplane. Here $y - x$ is a positive multiple of $a$, and $\langle a, z - x \rangle = \langle a, z \rangle - \beta \le 0$.
-4. An affine set $\{ x : Ax = b \}$, where the $m \times n$ matrix $A$ has linearly independent rows. Then $P(y) = y - A^{\mathsf T} (A A^{\mathsf T})^{-1} (Ay - b)$. Here $y - x = A^{\mathsf T} w$ for a vector $w$, and $A(z - x) = b - b = 0$, so $\langle y - x, z - x \rangle = \langle w, A(z - x) \rangle = 0$.
+4. An affine set $\{ x : Ax = b \}$, where the $m \times n$ matrix $A$ has linearly independent rows. Then $P(y) = y - A^{\mathsf T} (A A^{\mathsf T})^{-1} (Ay - b)$. Here $y - x = A^{\mathsf T} w$ and $A(z - x) = 0$, so $\langle y - x, z - x \rangle = 0$.
 5. A subspace $V$. With $z$ and $2x - z$ both in $V$, @eq:cvxs-obtuse becomes $\langle y - x, z - x \rangle = 0$ for all $z \in V$, that is, $y - x \perp V$. This is the [[orthogonal-projection|orthogonal projection]] of A1 (@def:orthogonal-projection).
 
-The first two cases are a few lines of code. The function `ProjectBall` of the package `convex` does the second, and the test `TestNonexpansive` checks @prop:cvxs-nonexpansive on 500 random pairs of points for the ball, a box and the simplex below.
+The first two cases are a few lines of code. The functions `ProjectBox` and `ProjectBall` of the package `convex` do them, and the test `TestNonexpansive` checks @prop:cvxs-nonexpansive on 500 random pairs of points for the ball, a box and the simplex below.
 
 ::: algorithm alg:cvxs-project-box-ball (The projections onto a box and onto a ball)
 1. box: for $i = 1, \dots, n$: $x_i \leftarrow \min(\max(y_i, l_i), u_i)$
@@ -96,7 +96,7 @@ $$ h(k + 1) - h(k) = (k + 1) u_{k+1} - u_{k+1} - k u_k = k (u_{k+1} - u_k) \le 0
 so $h$ is nonincreasing, and the $k$ with $h(k) > 0$ are $1, \dots, k^*$. Let $\tau = (S_{k^*} - 1)/k^*$. Then $h(k^*) > 0$ gives $u_{k^*} > \tau$. If $k^* < n$, then $h(k^* + 1) \le 0$ gives $k^* u_{k^*+1} \le S_{k^*} - 1$, that is, $u_{k^*+1} \le \tau$. So exactly the $k^*$ largest coordinates exceed $\tau$, and $g(\tau) = S_{k^*} - k^* \tau = 1$.
 :::
 
-Example: for $y = (0.6, 0.6, 0)$ the values $(S_k - 1)/k$ are $-0.4$, $0.1$ and $\frac{0.2}{3}$. The first two are below $u_1 = u_2 = 0.6$, and the third is above $u_3 = 0$. So $k^* = 2$, $\tau = 0.1$ and $P(y) = (0.5, 0.5, 0)$. For $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ and $P(y) = (\frac13, \frac13, \frac13)$. The rule appeared in a paper of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974].
+For $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ and $P(y) = (\frac13, \frac13, \frac13)$. The rule appeared in a paper of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974].
 
 ::: algorithm alg:cvxs-project-simplex (The projection onto the standard simplex by sorting)
 1. sort the coordinates of $y$ into $u_1 \ge \dots \ge u_n$; $S \leftarrow 0$
