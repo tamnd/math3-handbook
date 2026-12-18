@@ -1,0 +1,13 @@
+key: turing1937a
+type: article
+authors: [Alan M. Turing]
+last_names: [Turing]
+title: Computability and λ-definability
+venue: Journal of Symbolic Logic
+volume: 2
+issue: 4
+pages: 153-163
+year: 1937
+doi: 10.2307/2268280
+open: false
+note: The proof that the functions computed by Turing machines are exactly the λ-definable functions.

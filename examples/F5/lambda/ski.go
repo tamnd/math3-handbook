@@ -50,6 +50,8 @@ func Bracket(x string, c *CL) *CL {
 	return CApp(CS, Bracket(x, c.F), Bracket(x, c.A))
 }
 
+// endregion ski
+
 // ToCL translates a λ-term into a combinatory term, inside out: each
 // abstraction becomes a bracket abstraction of its translated body.
 func ToCL(t *Term) *CL { return toCL(t, 0) }
@@ -89,8 +91,6 @@ func CStep(c *CL) (*CL, bool) {
 	}
 	return c, false
 }
-
-// endregion ski
 
 // CNormalize applies CStep until no redex is left or limit steps are
 // done, and returns the term, the steps, and false when the limit ran out.

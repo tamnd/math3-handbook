@@ -1,0 +1,13 @@
+key: curry1930
+type: article
+authors: [H. B. Curry]
+last_names: [Curry]
+title: Grundlagen der kombinatorischen Logik
+venue: American Journal of Mathematics
+volume: 52
+issue: 3
+pages: 509-536
+year: 1930
+doi: 10.2307/2370619
+open: false
+note: Curry's thesis, which builds combinatory logic as a formal system with S and K and proves its combinatory completeness.

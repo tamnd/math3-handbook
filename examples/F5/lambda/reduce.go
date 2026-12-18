@@ -37,6 +37,8 @@ func Step(t *Term, s Strategy) (*Term, bool) {
 	return t, false
 }
 
+// endregion reduce
+
 // Normalize applies Step until the term is in normal form or limit steps
 // are done. It returns the last term, the number of steps, and false when
 // the limit ran out first.
@@ -56,8 +58,6 @@ func Normalize(t *Term, s Strategy, limit int) (*Term, int, bool) {
 	_, more := Step(t, s)
 	return t, limit, !more
 }
-
-// endregion reduce
 
 // Trace returns the terms of the reduction of t by s: t, then one term
 // for each step, at most limit steps.
