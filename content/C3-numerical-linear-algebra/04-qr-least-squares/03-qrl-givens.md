@@ -19,7 +19,7 @@ A rotation and a reflection can both send $(3, 4)$ to $(5, 0)$, but they are dif
 
 ## Computing c and s without overflow
 
-The formula @eq:qrl-givens-cs squares $a$ and $b$. In double precision $a^{2}$ overflows when $\lvert a \rvert > 1.3 \cdot 10^{154}$ and underflows when $\lvert a \rvert < 1.5 \cdot 10^{-162}$, even when $r$ is a normal number. The cure is to divide by the larger number first.
+The formula @eq:qrl-givens-cs squares $a$ and $b$. In double precision $a^{2}$ overflows when $\lvert a \rvert > 1.3 \cdot 10^{154}$ and underflows to 0 when $\lvert a \rvert < 1.5 \cdot 10^{-162}$, even when $r$ is a normal number. The cure is to divide by the larger number first.
 
 ::: algorithm alg:qrl-givens (A Givens rotation without overflow)
 1. if $b = 0$: return $c = 1$, $s = 0$, $r = a$
@@ -30,7 +30,7 @@ The formula @eq:qrl-givens-cs squares $a$ and $b$. In double precision $a^{2}$ o
 :::
 
 ::: proposition prop:qrl-givens-safe (The rotation is safe)
-In exact arithmetic @alg:qrl-givens returns $c$, $s$ and $r$ with $c^{2} + s^{2} = 1$ and $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, and $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Every intermediate quantity is bounded in absolute value by $\sqrt{2}$ or by $\lvert r \rvert$. So in floating point no intermediate result overflows unless $r$ does.
+In exact arithmetic @alg:qrl-givens returns $c$, $s$ and $r$ with $c^{2} + s^{2} = 1$ and $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, and $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Every intermediate quantity is bounded in absolute value by 2 or by $\lvert r \rvert$. So in floating point no intermediate result overflows unless $r$ does.
 :::
 
 ::: proof

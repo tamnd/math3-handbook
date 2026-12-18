@@ -13,7 +13,7 @@ QR with **column pivoting** computes $A \Pi = Q R$ with a permutation matrix $\P
 The method is due to Businger and Golub [@businger1965].
 
 ::: algorithm alg:qrl-column-pivoting (Householder QR with column pivoting)
-1. for $k = 1, \dots, n$:
+1. $W \leftarrow A$; for $k = 1, \dots, n$:
 2. | find $p \ge k$ with $\lVert W_{k : m, p} \rVert_2$ largest
 3. | exchange the columns $k$ and $p$ of $W$, and record the exchange in $\Pi$
 4. | apply the reflection that makes $W_{k + 1 : m, k}$ zero to the columns $k$ to $n$ of $W$

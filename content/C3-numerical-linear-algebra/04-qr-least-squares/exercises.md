@@ -106,7 +106,7 @@ $$ A = \begin{bmatrix} 1 & 0 \\ 0 & \varepsilon \\ 0 & 0 \end{bmatrix} , \qquad 
 ::: exercise exr:qrl-augmented-scaling {level=3}
 Let $A$ have the singular values $\sigma_1 \ge \dots \ge \sigma_n > 0$, and let $\kappa = \sigma_1 / \sigma_n$.
 
-1. Use @prop:qrl-augmented to show that the eigenvalue of $K_\alpha$ of least size is $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, and that the one of largest size is $\lambda_1^{+}$.
+1. For $m > n$, use @prop:qrl-augmented to show that the eigenvalue of $K_\alpha$ of least size is $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, and that the one of largest size is $\lambda_1^{+}$.
 2. For $\alpha = \sigma_n / \sqrt{2}$, show that $\kappa_2(K_\alpha) = \tfrac12 + \sqrt{\tfrac14 + 2 \kappa^{2}} \le 1 + \sqrt{2} \kappa$.
 3. For $\sigma_1 = 1$ and $\alpha = 1$, show that $\kappa_2(K_1) \ge 1.618 \kappa^{2}$. So $K_1$ is as badly conditioned as $A^{\mathsf T} A$.
 :::

@@ -24,7 +24,7 @@ $$ \frac{\lVert \delta x \rVert_2}{\lVert x \rVert_2} \le \varepsilon \Bigl( \fr
 :::
 
 ::: proof
-For small $t$ the matrix $A + t E$ has full column rank, so the solution $x(t)$ for $A + t E$ and $b + t f$ is unique. It solves the normal equations $(A + t E)^{\mathsf T} (A + t E) x(t) = (A + t E)^{\mathsf T} (b + t f)$, whose coefficients are polynomials in $t$, so $x(t)$ is a smooth function of $t$ near 0. Differentiating at $t = 0$ gives
+For $0 \le t \le 1$ and small $\varepsilon$ the matrix $A + t E$ has full column rank, so the solution $x(t)$ for $A + t E$ and $b + t f$ is unique. It solves the normal equations $(A + t E)^{\mathsf T} (A + t E) x(t) = (A + t E)^{\mathsf T} (b + t f)$, whose coefficients are polynomials in $t$, so $x(t)$ is a smooth function of $t$ near 0. Differentiating at $t = 0$ gives
 $$ A^{\mathsf T} A \, x'(0) + (E^{\mathsf T} A + A^{\mathsf T} E) x = A^{\mathsf T} f + E^{\mathsf T} b . $$
 Since $b - A x = r$, this is $A^{\mathsf T} A \, x'(0) = A^{\mathsf T} (f - E x) + E^{\mathsf T} r$, and $\delta x = x(1) - x(0) = x'(0) + O(\varepsilon^{2})$ gives @eq:qrl-ls-first-order.
 

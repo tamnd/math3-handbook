@@ -43,6 +43,6 @@ def kahan_fig(c):
         c.point((i + 1, math.log10(SV[i])), r=1.4, color="accent")
         c.point((i + 1, math.log10(D[i])), r=1.1, color="ink")
     c.label((50, math.log10(SV[-1])), r"\sigma_{50}", pos="left", size="footnotesize", color="accent", gap=4)
-    c.label((50, math.log10(D[-1])), r"\lvert r_{50, 50} \rvert", pos="above left", size="footnotesize", gap=4)
+    c.label((50, math.log10(D[-1])), r"\lvert r_{50, 50} \rvert", pos="below", size="footnotesize", gap=4)
     c.label((8, math.log10(SV[7])), r"\sigma_i", pos="above", size="footnotesize", color="accent", gap=4)
     c.label((20, math.log10(D[19])), r"\lvert r_{ii} \rvert", pos="below left", size="footnotesize", gap=4)

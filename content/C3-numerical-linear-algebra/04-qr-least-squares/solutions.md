@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:qrl-pivoting
-1. At step $k$ the program takes the column with the largest norm in rows $k$ to $m$, and later reflections do not change the norms of rows $k$ to $m$. Column $k + 1$ of the final $R$ has the norm $\sqrt{r_{k, k + 1}^{2} + r_{k + 1, k + 1}^{2}}$ in these rows, which is at most $\lvert r_{kk} \rvert$. So $\lvert r_{k + 1, k + 1} \rvert \le \lvert r_{kk} \rvert$.
+1. At step $k$ the program takes the column with the largest norm in rows $k$ to $m$, and later reflections do not change the norms of the columns in rows $k$ to $m$. Column $k + 1$ of the final $R$ has the norm $\sqrt{r_{k, k + 1}^{2} + r_{k + 1, k + 1}^{2}}$ in these rows, which is at most $\lvert r_{kk} \rvert$. So $\lvert r_{k + 1, k + 1} \rvert \le \lvert r_{kk} \rvert$.
 2. $U^{-1} = \begin{pmatrix} 1 & c & c + c^{2} \\ 0 & 1 & c \\ 0 & 0 & 1 \end{pmatrix}$, and $c + c^{2} = c (1 + c)$. Multiply by $U$ to check: row 1 of $U$ times column 3 of $U^{-1}$ is $(c + c^{2}) - c \cdot c - c \cdot 1 = 0$.
 3. The solutions are the $x$ with $T y_{1 : k} = c_{1 : k}$, and $y_{k + 1 : n}$ is free. Since $x = \Pi Z y$ and $\Pi Z$ is orthogonal, $\lVert x \rVert_2^{2} = \lVert y_{1 : k} \rVert_2^{2} + \lVert y_{k + 1 : n} \rVert_2^{2}$, which is least for $y_{k + 1 : n} = 0$.
 :::
@@ -73,7 +73,7 @@ title: Solutions
 ::: solution exr:qrl-reflection-product
 1. $H v = v - 2 v = -v$, and $H w = w$ for every $w$ orthogonal to $v$. These are $1 + (m - 1)$ independent eigenvectors, and the determinant is the product of the eigenvalues, $-1$.
 2. A product of orthogonal matrices is orthogonal, since $(H_1 H_2)^{\mathsf T} H_1 H_2 = H_2^{\mathsf T} H_2 = I$. The determinant is multiplicative, so the product of $k$ reflections has determinant $(-1)^{k}$.
-3. $A = Q R$ with $Q$ the product of the $k$ reflections used, so $\det A = (-1)^{k} r_{11} \cdots r_{nn}$. A step with $\beta = 0$ uses no reflection and does not count.
+3. $A = Q R$ with $Q$ the product of the $k$ reflections used, so $\det A = (-1)^{k} r_{11} \cdots r_{nn}$. A step with $x = 0$, where `House` returns $\beta = 0$, uses no reflection and does not count.
 :::
 
 ::: solution exr:qrl-cgs-mgs-same
@@ -96,17 +96,18 @@ Let $K_\alpha (y, z) = 0$, that is, $\alpha y + A z = 0$ and $A^{\mathsf T} y = 
 :::
 
 ::: solution exr:qrl-lean-rotation
-After `Matrix.mem_orthogonalGroup_iff` the goal is $A \cdot \operatorname{star} A = 1$. Over $\mathbb{R}$ the star is the transpose, `Matrix.transpose_fin_two` writes the transpose of a matrix of order 2, and `Matrix.mul_fin_two` writes the product. Then the four entries are $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ and $s^{2} + c^{2} = 1$. The off-diagonal ones are closed by `simp` with ring arithmetic, and the diagonal ones by the hypothesis.
+After `Matrix.mem_orthogonalGroup_iff` the goal is $A \cdot \operatorname{star} A = 1$. The tactics `ext` and `fin_cases` split it into the four entries, and `simp` with `Matrix.mul_apply` and `Fin.sum_univ_two` writes each entry as a sum of two products; over $\mathbb{R}$ the star of a number is the number. The entries are $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ and $s^{2} + c^{2} = 1$. The diagonal ones follow from the hypothesis by `linear_combination h`, and the off-diagonal ones by `ring`.
 
 ```lean
 import Mathlib
 
 theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
     !![c, -s; s, c] ∈ Matrix.orthogonalGroup (Fin 2) ℝ := by
-  rw [Matrix.mem_orthogonalGroup_iff, Matrix.star_eq_conjTranspose,
-    Matrix.conjTranspose_eq_transpose_of_trivial, Matrix.transpose_fin_two, Matrix.mul_fin_two]
+  rw [Matrix.mem_orthogonalGroup_iff]
   ext i j
-  fin_cases i <;> fin_cases j <;> simp <;> linear_combination h
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_apply] <;>
+    first | linear_combination h | ring
 ```
 :::
 
