@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do và số cơ sở bất biến
 source: content/A6-modules/01-modules-over-rings/07-lmod-free.md
-source_hash: "98c5e698"
+source_hash: "b8bf640c"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mọi vành giao hoán khác không đều có số cơ sở bất biến.
 Cho $\mathfrak{m}$ là một iđêan tối đại của $R$, tồn tại theo @prop:rquo-maximal-exists. Khi đó $R \to R/\mathfrak{m}$ là một đồng cấu tới một trường. Áp dụng @thm:lmod-ibn-division.
 :::
 
-Đây là chứng minh của @thm:modh-rank trong A4, với các ma trận của @prop:lmod-iso-matrices thay cho thương $R^n/\mathfrak{m}R^n$, và ở dạng này nó không còn cần tính giao hoán. Định lý cũng bao gồm các vành chia và các đại số nhóm $k[G]$ (gửi mọi $g$ thành $1$ trong $k$). Nó bao gồm vành tam giác $T_2(k)$ (gửi một ma trận thành phần tử $a_{11}$ của nó) và mọi đại số đường đi (gửi mọi mũi tên thành $0$ và $e_1$ thành $1$). Các vành ma trận $M_d(D)$ không có đồng cấu nào tới một vành chia khi $d \geq 2$, vì chúng có ước của không và không có iđêan hai phía nào ngoài $0$ và cả vành. Chúng vẫn có số cơ sở bất biến, nhờ phép đếm số chiều ở cuối mục này.
+Đây là chứng minh của @thm:modh-rank trong A4, với các ma trận của @prop:lmod-iso-matrices thay cho thương $R^n/\mathfrak{m}R^n$, và ở dạng này nó không còn cần tính giao hoán. Định lý cũng bao gồm các vành chia và các đại số nhóm $k[G]$ (gửi mọi $g$ thành $1$ trong $k$). Nó bao gồm vành tam giác $T_2(k)$ (gửi một ma trận thành phần tử $a_{11}$ của nó) và mọi đại số đường đi (gửi mọi mũi tên thành $0$, $e_1$ thành $1$ và mọi $e_i$ khác thành $0$). Các vành ma trận $M_d(D)$ không có đồng cấu nào tới một vành chia khi $d \geq 2$, vì chúng có ước của không và không có iđêan hai phía nào ngoài $0$ và cả vành. Chúng vẫn có số cơ sở bất biến, nhờ phép đếm số chiều ở cuối mục này.
 
 ## Một vành không có số cơ sở bất biến
 

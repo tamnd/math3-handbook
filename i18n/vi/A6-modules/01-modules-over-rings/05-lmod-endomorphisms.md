@@ -1,7 +1,7 @@
 ---
 title: Vành tự đồng cấu
 source: content/A6-modules/01-modules-over-rings/05-lmod-endomorphisms.md
-source_hash: "5343bbba"
+source_hash: "17152f10"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Cho $M$ là một $R$-môđun trái.
 :::
 
 ::: proof
-1. Mỗi $m$ bằng $em + (1 - e)m$, nên $M = eM + (1 - e)M$. Nếu $m = ex = (1 - e)y$, thì $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. Vậy tổng này là trực tiếp. Các môđun con $eM$ và $(1 - e)M$ là ảnh của các đồng cấu, nên chúng là các môđun con. Cuối cùng, $e(1 - e) = 0$ cho $(1 - e)M \subseteq \ker e$, và $m \in \ker e$ cho $m = (1 - e)m$.
+1. Các tập $eM$ và $(1 - e)M$ là ảnh của các đồng cấu $e$ và $1 - e$, nên chúng là các môđun con. Mỗi $m$ bằng $em + (1 - e)m$, nên $M = eM + (1 - e)M$. Nếu $m = ex = (1 - e)y$, thì $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. Vậy tổng này là trực tiếp. Cuối cùng, $e(1 - e) = 0$ cho $(1 - e)M \subseteq \ker e$, và $m \in \ker e$ cho $m = (1 - e)m$.
 2. Phép chiếu $e(n + k) = n$ là một đồng cấu, và $e^2 = e$ vì $e(n) = n$ với $n \in N$. Ảnh của nó là $N$ và hạt nhân của nó là $K$.
 3. Xuất phát từ $e$, phần 1 cho cặp $(eM, \ker e)$, và phép chiếu lên $eM$ dọc theo $\ker e$ lại là $e$. Xuất phát từ $(N, K)$, phần 2 cho $e$ với $eM = N$ và $\ker e = K$.
 :::
@@ -102,11 +102,11 @@ Phần tử lũy đẳng $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ tác
 Trên $R = k$, mọi không gian con là một hạng tử trực tiếp, và có nhiều phần tử lũy đẳng. Với các môđun khác, các phần tử lũy đẳng có thể ít, và khi đó môđun có ít hạng tử trực tiếp.
 
 ::: example ex:lmod-few-idempotents (Môđun không có hạng tử trực tiếp)
-1. $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/4) \cong \mathbb{Z}/4$ theo @thm:lmod-end-of-r, và các phần tử lũy đẳng duy nhất của nó là $0$ và $1$. Vậy $\mathbb{Z}/4$ không là tổng trực tiếp của hai môđun con khác không. Ngược lại, $\mathbb{Z}/6$ có các phần tử lũy đẳng $0, 1, 3, 4$, và $\mathbb{Z}/6 = 3\mathbb{Z}/6 \oplus 4\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$.
+1. Một ánh xạ $\mathbb{Z}$-tuyến tính của $\mathbb{Z}/4$ cũng là $\mathbb{Z}/4$-tuyến tính, vì tác động của $\mathbb{Z}/4$ đến từ tác động của $\mathbb{Z}$. Vậy $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/4) = \operatorname{End}_{\mathbb{Z}/4}(\mathbb{Z}/4) \cong \mathbb{Z}/4$ theo @thm:lmod-end-of-r, và các phần tử lũy đẳng duy nhất của nó là $0$ và $1$. Vậy $\mathbb{Z}/4$ không là tổng trực tiếp của hai môđun con khác không. Tương tự, $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/6) \cong \mathbb{Z}/6$, vành này có các phần tử lũy đẳng $0, 1, 3, 4$, và $\mathbb{Z}/6 = 3\mathbb{Z}/6 \oplus 4\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$.
 2. $k[x]$-môđun của ma trận lũy linh $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ có tâm hóa tử $\{aI + bN\}$. Các phần tử lũy đẳng của nó thỏa mãn $(aI + bN)^2 = a^2I + 2abN = aI + bN$, nên $a \in \{0, 1\}$ và $b = 0$. Môđun này không có hạng tử trực tiếp nào ngoài $0$ và chính nó, như @sec:lmod-concrete đã thấy từ ba môđun con của nó.
 :::
 
-Một môđun khác không và không có hạng tử trực tiếp nào ngoài $0$ và chính nó được gọi là không phân tích được. Chương 9 chứng minh rằng mọi môđun có độ dài hữu hạn là tổng trực tiếp của các môđun không phân tích được theo đúng một cách, và chứng minh đó dựa trên @thm:lmod-summands-idempotents.
+Một môđun khác không và không có hạng tử trực tiếp nào ngoài $0$ và chính nó được gọi là không phân tích được. Chương 9 chứng minh rằng mọi môđun có độ dài hữu hạn là tổng trực tiếp của các môđun không phân tích được, và các hạng tử là duy nhất nếu không kể đẳng cấu và thứ tự (định lý Krull-Schmidt). Chứng minh đó dựa trên @thm:lmod-summands-idempotents.
 
 ## Tâm hóa tử
 

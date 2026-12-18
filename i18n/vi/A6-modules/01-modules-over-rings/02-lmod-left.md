@@ -1,7 +1,7 @@
 ---
 title: Môđun trái trên một vành bất kỳ
 source: content/A6-modules/01-modules-over-rings/02-lmod-left.md
-source_hash: "1c0db4e3"
+source_hash: "69521949"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,8 +57,8 @@ Ngược lại, cho trước $\rho$, ta định nghĩa $\bigl(\sum a_g g\bigr)v 
 Một đồng cấu $\rho: G \to \mathrm{GL}(V)$ là một biểu diễn của $G$, chủ đề của A8. Vậy các biểu diễn của $G$ trên $k$ chính là các $k[G]$-môđun, và các môđun con là các không gian con mà mọi $\rho(g)$ đều biến vào chính nó.
 
 ::: example ex:lmod-group-modules (Môđun trên các đại số nhóm nhỏ)
-1. $C_2 = \{1, g\}$. Một $k[C_2]$-môđun là một không gian vectơ $V$ cùng một ánh xạ tuyến tính $T = \rho(g)$ thỏa mãn $T^2 = I$. Trên $\mathbb{F}_2$, chính môđun $k[C_2]$, với $T$ là phép đổi chỗ hai tọa độ, chỉ có một đường thẳng $\langle 1 + g \rangle$ mà $T$ giữ cố định, và đường thẳng đó không có phần bù. Ở các đặc số khác, $V$ tách thành các không gian riêng (@exr:lmod-c2-modules).
-2. $C_3 = \langle g \rangle$ tác động lên $\mathbb{R}^2$, với $g$ là phép quay một góc $2\pi/3$, chỉ có các môđun con $0$ và $\mathbb{R}^2$ (@exr:lmod-rotation-c3). Chính môđun $\mathbb{R}[C_3]$ có môđun con $\langle 1 + g + g^2 \rangle$, một đường thẳng mà trên đó mỗi phần tử của $C_3$ tác động như ánh xạ đồng nhất, và có một mặt phẳng mà trên đó $g$ tác động như phép quay này (@fig:lmod-group-action).
+1. $C_2 = \{1, g\}$. Một $k[C_2]$-môđun là một không gian vectơ $V$ cùng một ánh xạ tuyến tính $T = \rho(g)$ thỏa mãn $T^2 = I$. Trên $k = \mathbb{F}_2$, chính môđun $k[C_2]$, với $T$ là phép đổi chỗ hai tọa độ, chỉ có một đường thẳng $\langle 1 + g \rangle$ mà $T$ giữ cố định, và đường thẳng đó không có phần bù. Ở các đặc số khác, $V$ tách thành các không gian riêng (@exr:lmod-c2-modules).
+2. $C_3 = \langle g \rangle$ tác động lên $\mathbb{R}^2$, với $g$ là phép quay một góc $2\pi/3$, chỉ có các môđun con $0$ và $\mathbb{R}^2$ (@exr:lmod-rotation-c3). Chính môđun $\mathbb{R}[C_3]$ có hai môđun con đáng chú ý ở đây: đường thẳng $\langle 1 + g + g^2 \rangle$, mà trên đó mỗi phần tử của $C_3$ tác động như ánh xạ đồng nhất, và mặt phẳng $\{a_0 + a_1 g + a_2 g^2 : a_0 + a_1 + a_2 = 0\}$, mà trên đó $g$ tác động như phép quay này trong một cơ sở thích hợp (@fig:lmod-group-action). Mỗi tập này là một môđun con, vì phép nhân với $g$ biến nó vào chính nó.
 3. $S_3$ tác động lên $k^3$ bằng cách hoán vị các tọa độ, và điều này biến $k^3$ thành một $k[S_3]$-môđun. Đường thẳng $L = \langle (1, 1, 1) \rangle$ và mặt phẳng $P = \{v : v_1 + v_2 + v_3 = 0\}$ là các môđun con. Nếu đặc số của $k$ khác 3, thì $k^3 = L \oplus P$. Nếu đặc số bằng 3, thì $(1, 1, 1)$ nằm trong $P$, nên $L \subset P$, và $k^3$ không là $L \oplus P$.
 :::
 

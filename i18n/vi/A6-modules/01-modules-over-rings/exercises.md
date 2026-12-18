@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/01-modules-over-rings/exercises.md
-source_hash: "7c91323b"
+source_hash: "9f0a0d15"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $A = \begin{pmatrix} 1 & -1 \\ 1 & -1 \end{pmatrix}$ trên $\mathbb{Q}$, và
 Cho $W$ là một không gian con của không gian các hàng $k^2$, và cho $L_W$ là tập các ma trận trong $M_2(k)$ có cả hai hàng nằm trong $W$.
 
 1. Chứng minh rằng $L_W$ là một iđêan trái của $M_2(k)$ có số chiều $2\dim W$.
-2. Chứng minh rằng mọi iđêan trái của $M_2(k)$ có số chiều $2$ đều là $L_W$ với một đường thẳng $W$ nào đó. (Gợi ý: một ma trận khác không $A$ trong iđêan có một hàng $w \neq 0$, và $E_{11}A$ và $E_{21}A$ đặt hàng đó vào hàng này hoặc hàng kia.)
+2. Chứng minh rằng mọi iđêan trái của $M_2(k)$ có số chiều $2$ đều là $L_W$ với một đường thẳng $W$ nào đó. (Gợi ý: một ma trận khác không $A$ trong iđêan có một hàng $w \neq 0$, chẳng hạn hàng $i$, và $E_{1i}A$ và $E_{2i}A$ đặt hàng đó vào hàng này hoặc hàng kia.)
 3. $M_2(\mathbb{F}_2)$ có bao nhiêu iđêan trái có số chiều $2$?
 :::
 

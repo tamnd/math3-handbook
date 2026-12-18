@@ -43,7 +43,7 @@ At $\operatorname{coker} a$. If $\delta(z)$ is the class of $x$, then $f'(x) = b
 
 ## An example over the integers
 
-Let $m, n \geq 1$, and let $d = \gcd(m, n)$. Multiplication by $n$ on the sequence $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$ is a map of short exact sequences (@ex:exsq-multiplication). On $\mathbb{Z}$ it has kernel $0$ and cokernel $\mathbb{Z}/n$. On $\mathbb{Z}/m$ its kernel is the set of $x$ with $m \mid nx$, which has $d$ elements, and its image $n\mathbb{Z}/m\mathbb{Z} = d\mathbb{Z}/m\mathbb{Z}$ has $m/d$ elements, so its cokernel is $\mathbb{Z}/d$. The snake sequence is
+Let $m, n \geq 1$, and let $d = \gcd(m, n)$. Multiplication by $n$ on the sequence $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$ is a map of short exact sequences (@ex:exsq-multiplication). On $\mathbb{Z}$ it has kernel $0$ and cokernel $\mathbb{Z}/n$. On $\mathbb{Z}/m$ its kernel is the set of $x$ with $m \mid nx$, which has $d$ elements, and its image $(n\mathbb{Z} + m\mathbb{Z})/m\mathbb{Z} = d\mathbb{Z}/m\mathbb{Z}$ has $m/d$ elements, so its cokernel is $\mathbb{Z}/d$. The snake sequence is
 $$ 0 \to 0 \to 0 \to \mathbb{Z}/d \xrightarrow{\ \delta\ } \mathbb{Z}/n \xrightarrow{\ m\ } \mathbb{Z}/n \to \mathbb{Z}/d \to 0 . $$
 The middle map is multiplication by $m$, since $\bar f'$ is induced by the first map of the row. So the snake lemma says that $\delta$ is one to one, with image the kernel of multiplication by $m$ on $\mathbb{Z}/n$. @fig:exsq-snake-example draws the case $m = 4$, $n = 2$.
 

@@ -42,7 +42,7 @@ Every nonzero commutative ring has invariant basis number.
 Let $\mathfrak{m}$ be a maximal ideal of $R$, which exists by @prop:rquo-maximal-exists. Then $R \to R/\mathfrak{m}$ is a homomorphism to a field. Apply @thm:lmod-ibn-division.
 :::
 
-This is the proof of @thm:modh-rank in A4, with the matrices of @prop:lmod-iso-matrices in place of the quotient $R^n/\mathfrak{m}R^n$, and in this form it no longer needs commutativity. The theorem also covers division rings and the group algebras $k[G]$ (map every $g$ to $1$ in $k$). It covers the triangular ring $T_2(k)$ (map a matrix to its entry $a_{11}$) and every path algebra (map every arrow to $0$ and $e_1$ to $1$). Matrix rings $M_d(D)$ have no homomorphism to a division ring when $d \geq 2$, since they have zero divisors and no two-sided ideals other than $0$ and the whole ring. They still have invariant basis number, by the count of dimensions at the end of this section.
+This is the proof of @thm:modh-rank in A4, with the matrices of @prop:lmod-iso-matrices in place of the quotient $R^n/\mathfrak{m}R^n$, and in this form it no longer needs commutativity. The theorem also covers division rings and the group algebras $k[G]$ (map every $g$ to $1$ in $k$). It covers the triangular ring $T_2(k)$ (map a matrix to its entry $a_{11}$) and every path algebra (map every arrow to $0$, $e_1$ to $1$ and every other $e_i$ to $0$). Matrix rings $M_d(D)$ have no homomorphism to a division ring when $d \geq 2$, since they have zero divisors and no two-sided ideals other than $0$ and the whole ring. They still have invariant basis number, by the count of dimensions at the end of this section.
 
 ## A ring without invariant basis number
 

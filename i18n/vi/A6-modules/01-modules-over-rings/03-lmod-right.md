@@ -1,7 +1,7 @@
 ---
 title: Môđun phải và song môđun
 source: content/A6-modules/01-modules-over-rings/03-lmod-right.md
-source_hash: "09b708d8"
+source_hash: "fd62a0ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $R$ và $S$ là các vành. Một **song môđun** trên $R$ và $S$, hay m�
 3. Nếu $R \subseteq S$ là một vành con, thì $S$ là một $(S, R)$-song môđun và là một $(R, S)$-song môđun. Chẳng hạn $\mathbb{H}$ là một $(\mathbb{H}, \mathbb{C})$-song môđun, với $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ tác động bên phải. Vành con $\mathbb{C}$ không là một $(\mathbb{H}, \mathbb{C})$-song môđun, vì $j \cdot 1 = j$ không nằm trong $\mathbb{C}$.
 :::
 
-Ví dụ cuối cho thấy một công dụng của song môđun. $\mathbb{H}$-môđun trái $\mathbb{H}$ là một không gian vectơ trên $\mathbb{C}$ thông qua tác động phải, với cơ sở $1$ và $j$, vì mọi quaternion đều có dạng $z + jw$ với $z, w \in \mathbb{C}$. Phép nhân bên trái với một quaternion là $\mathbb{C}$-tuyến tính đối với tác động phải, nhờ điều kiện $(rm)s = r(ms)$, nên nó có một ma trận phức $2 \times 2$. Điều này cho ta các quaternion dưới dạng các ma trận phức $2 \times 2$, rất giống các ma trận của @sec:lmod-left (@exr:lmod-hamilton), và Chương 13 sẽ trở lại với chúng.
+Ví dụ cuối cho thấy một công dụng của song môđun. $\mathbb{H}$-môđun trái $\mathbb{H}$ là một không gian vectơ trên $\mathbb{C}$ thông qua tác động phải, với cơ sở $1$ và $j$, vì mọi quaternion đều có dạng $z + jw$ với $z, w \in \mathbb{C}$. Đây là dạng $z + wj$ của @sec:lmod-left với vô hướng được chuyển sang bên phải $j$, nhờ $wj = j\bar w$. Phép nhân bên trái với một quaternion là $\mathbb{C}$-tuyến tính đối với tác động phải, nhờ điều kiện $(rm)s = r(ms)$, nên nó có một ma trận phức $2 \times 2$. Điều này cho ta các quaternion dưới dạng các ma trận phức $2 \times 2$, rất giống các ma trận của @sec:lmod-left (@exr:lmod-hamilton), và Chương 13 sẽ trở lại với chúng.
 
 Tâm của một vành, $Z(R) = \{z : zr = rz \text{ với mọi } r \in R\}$ (A4, @def:rng-center), là một vành con giao hoán. Mọi $R$-môđun trái đều là một môđun trên $Z(R)$, và vì các phần tử của tâm giao hoán với mọi phần tử của $R$, ánh xạ $m \mapsto zm$ là một đồng cấu $R$-môđun trái với mỗi $z \in Z(R)$. Với $M_n(k)$, tâm là tập các ma trận vô hướng, và với $\mathbb{H}$, tâm là $\mathbb{R}$.
 

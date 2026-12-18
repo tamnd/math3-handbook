@@ -22,7 +22,7 @@ Let $A = \begin{pmatrix} 1 & -1 \\ 1 & -1 \end{pmatrix}$ over $\mathbb{Q}$, and 
 Let $W$ be a subspace of the rows $k^2$, and let $L_W$ be the set of matrices in $M_2(k)$ whose two rows lie in $W$.
 
 1. Show that $L_W$ is a left ideal of $M_2(k)$ of dimension $2\dim W$.
-2. Show that every left ideal of $M_2(k)$ of dimension $2$ is $L_W$ for a line $W$. (Hint: a nonzero matrix $A$ in the ideal has a row $w \neq 0$, and $E_{11}A$ and $E_{21}A$ put it in either row.)
+2. Show that every left ideal of $M_2(k)$ of dimension $2$ is $L_W$ for a line $W$. (Hint: a nonzero matrix $A$ in the ideal has a row $w \neq 0$, say row $i$, and $E_{1i}A$ and $E_{2i}A$ put it in either row.)
 3. How many left ideals of dimension $2$ does $M_2(\mathbb{F}_2)$ have?
 :::
 

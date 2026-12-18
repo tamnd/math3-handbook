@@ -10,7 +10,7 @@ Extensions are older. Baer studied the extensions of groups in 1934 and defined 
 
 ## Where it goes
 
-Chapter 3 uses the splitting lemma to describe projective modules, and Chapters 5 and 6 ask which exact sequences stay exact after a tensor product or after $\operatorname{Hom}$. Chapter 9 uses short exact sequences to define the length of a module, which adds along them as the order does in @lem:exsq-alternating-product. A10 turns the classes of @prop:exsq-zp-extensions into the group $\operatorname{Ext}^1$, and G5 computes the homology of spaces with @alg:exsq-homology.
+Chapter 3 uses the splitting lemma to describe projective modules, and Chapters 5 and 6 ask which exact sequences stay exact after a tensor product or after $\operatorname{Hom}$. Chapter 9 uses short exact sequences to define the length of a module, which adds along them where the order multiplies in @lem:exsq-alternating-product. A10 turns the classes of @prop:exsq-zp-extensions into the group $\operatorname{Ext}^1$, and G5 computes the homology of spaces with @alg:exsq-homology.
 
 In Mathlib [@mathlib2026], `Function.Exact f g` says that the range of `f` is the kernel of `g`, and `LinearMap.exact_iff` turns it into `LinearMap.ker g = LinearMap.range f` for linear maps. `LinearMap.exact_subtype_mkQ` is the exact sequence $0 \to N \to M \to M/N \to 0$. The snake lemma is `CategoryTheory.ShortComplex.SnakeInput`, with the connecting map `SnakeInput.δ`, stated in any abelian category. The five lemma is `CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono`, and the first half of the four lemma is `CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono`. Mathlib has no index of a map in the sense of @def:exsq-index.
 

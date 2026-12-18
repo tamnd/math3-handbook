@@ -1,7 +1,7 @@
 ---
 title: Bổ đề con rắn
 source: content/A6-modules/02-exact-sequences/03-exsq-snake.md
-source_hash: "bec81e7e"
+source_hash: "79c29659"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Tại $\operatorname{coker} a$. Nếu $\delta(z)$ là lớp của $x$, thì $f'(
 
 ## Một ví dụ trên các số nguyên
 
-Cho $m, n \geq 1$, và đặt $d = \gcd(m, n)$. Phép nhân với $n$ trên dãy $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$ là một ánh xạ giữa các dãy khớp ngắn (@ex:exsq-multiplication). Trên $\mathbb{Z}$ nó có hạt nhân $0$ và đối hạt nhân $\mathbb{Z}/n$. Trên $\mathbb{Z}/m$, hạt nhân của nó là tập các $x$ với $m \mid nx$, tập này có $d$ phần tử, và ảnh $n\mathbb{Z}/m\mathbb{Z} = d\mathbb{Z}/m\mathbb{Z}$ của nó có $m/d$ phần tử, nên đối hạt nhân của nó là $\mathbb{Z}/d$. Dãy của con rắn là
+Cho $m, n \geq 1$, và đặt $d = \gcd(m, n)$. Phép nhân với $n$ trên dãy $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$ là một ánh xạ giữa các dãy khớp ngắn (@ex:exsq-multiplication). Trên $\mathbb{Z}$ nó có hạt nhân $0$ và đối hạt nhân $\mathbb{Z}/n$. Trên $\mathbb{Z}/m$, hạt nhân của nó là tập các $x$ với $m \mid nx$, tập này có $d$ phần tử, và ảnh $(n\mathbb{Z} + m\mathbb{Z})/m\mathbb{Z} = d\mathbb{Z}/m\mathbb{Z}$ của nó có $m/d$ phần tử, nên đối hạt nhân của nó là $\mathbb{Z}/d$. Dãy của con rắn là
 $$ 0 \to 0 \to 0 \to \mathbb{Z}/d \xrightarrow{\ \delta\ } \mathbb{Z}/n \xrightarrow{\ m\ } \mathbb{Z}/n \to \mathbb{Z}/d \to 0 . $$
 Ánh xạ ở giữa là phép nhân với $m$, vì $\bar f'$ được cảm sinh bởi ánh xạ thứ nhất của hàng. Vậy bổ đề con rắn nói rằng $\delta$ là đơn ánh, và ảnh của nó là hạt nhân của phép nhân với $m$ trên $\mathbb{Z}/n$. @fig:exsq-snake-example vẽ trường hợp $m = 4$, $n = 2$.
 

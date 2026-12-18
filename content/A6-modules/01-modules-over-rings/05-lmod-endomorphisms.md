@@ -86,7 +86,7 @@ Let $M$ be a left $R$-module.
 :::
 
 ::: proof
-1. Each $m$ is $em + (1 - e)m$, so $M = eM + (1 - e)M$. If $m = ex = (1 - e)y$, then $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. So the sum is direct. The submodules $eM$ and $(1 - e)M$ are images of homomorphisms, so they are submodules. Finally $e(1 - e) = 0$ gives $(1 - e)M \subseteq \ker e$, and $m \in \ker e$ gives $m = (1 - e)m$.
+1. The sets $eM$ and $(1 - e)M$ are the images of the homomorphisms $e$ and $1 - e$, so they are submodules. Each $m$ is $em + (1 - e)m$, so $M = eM + (1 - e)M$. If $m = ex = (1 - e)y$, then $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. So the sum is direct. Finally $e(1 - e) = 0$ gives $(1 - e)M \subseteq \ker e$, and $m \in \ker e$ gives $m = (1 - e)m$.
 2. The projection $e(n + k) = n$ is a homomorphism, and $e^2 = e$ since $e(n) = n$ for $n \in N$. Its image is $N$ and its kernel is $K$.
 3. Starting from $e$, part 1 gives the pair $(eM, \ker e)$, and the projection onto $eM$ along $\ker e$ is $e$ again. Starting from $(N, K)$, part 2 gives $e$ with $eM = N$ and $\ker e = K$.
 :::
@@ -98,11 +98,11 @@ The idempotent $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ acting on $\ma
 Over $R = k$, every subspace is a direct summand, and there are many idempotents. For other modules the idempotents can be few, and then the module has few summands.
 
 ::: example ex:lmod-few-idempotents (Modules with no summands)
-1. $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/4) \cong \mathbb{Z}/4$ by @thm:lmod-end-of-r, and its only idempotents are $0$ and $1$. So $\mathbb{Z}/4$ is not a direct sum of two nonzero submodules. In contrast $\mathbb{Z}/6$ has the idempotents $0, 1, 3, 4$, and $\mathbb{Z}/6 = 3\mathbb{Z}/6 \oplus 4\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$.
+1. A $\mathbb{Z}$-linear map of $\mathbb{Z}/4$ is also $\mathbb{Z}/4$-linear, since the action of $\mathbb{Z}/4$ comes from that of $\mathbb{Z}$. So $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/4) = \operatorname{End}_{\mathbb{Z}/4}(\mathbb{Z}/4) \cong \mathbb{Z}/4$ by @thm:lmod-end-of-r, and its only idempotents are $0$ and $1$. So $\mathbb{Z}/4$ is not a direct sum of two nonzero submodules. In the same way $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/6) \cong \mathbb{Z}/6$, which has the idempotents $0, 1, 3, 4$, and $\mathbb{Z}/6 = 3\mathbb{Z}/6 \oplus 4\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$.
 2. The $k[x]$-module of the nilpotent matrix $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ has the commutant $\{aI + bN\}$. Its idempotents satisfy $(aI + bN)^2 = a^2I + 2abN = aI + bN$, so $a \in \{0, 1\}$ and $b = 0$. The module has no summands other than $0$ and itself, as @sec:lmod-concrete found from its three submodules.
 :::
 
-A module that is not zero and has no direct summands other than $0$ and itself is called indecomposable. Chapter 9 shows that every module of finite length is a direct sum of indecomposable modules in only one way, and its proof rests on @thm:lmod-summands-idempotents.
+A module that is not zero and has no direct summands other than $0$ and itself is called indecomposable. Chapter 9 shows that every module of finite length is a direct sum of indecomposable modules, and that the summands are unique up to isomorphism and order (the Krull-Schmidt theorem). Its proof rests on @thm:lmod-summands-idempotents.
 
 ## The commutant
 

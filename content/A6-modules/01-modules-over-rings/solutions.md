@@ -129,7 +129,7 @@ Both proofs were checked against Mathlib.
 :::
 
 ::: solution exr:lmod-end-right
-An endomorphism $\varphi$ of $R_R$ has $\varphi(r) = \varphi(1 \cdot r) = \varphi(1)r = ar$, so $\varphi = \lambda_a$, and each $\lambda_a$ is a homomorphism since $\lambda_a(rs) = ars = \lambda_a(r)s$. Now $\lambda_a\lambda_b(r) = abr = \lambda_{ab}(r)$, so the order is kept. The endomorphisms act on the left and the scalars on the right, so they do not interfere; for a left module both act on the left, and the reversal appears. If $R$ is commutative, then $R^{\mathrm{op}} = R$ and both say $\operatorname{End}_R(R) \cong R$.
+Let $\varphi$ be an endomorphism of $R_R$, and put $a = \varphi(1)$. Then $\varphi(r) = \varphi(1 \cdot r) = \varphi(1)r = ar$, so $\varphi = \lambda_a$, and each $\lambda_a$ is a homomorphism since $\lambda_a(rs) = ars = \lambda_a(r)s$. Now $\lambda_a\lambda_b(r) = abr = \lambda_{ab}(r)$, so the order is kept. The endomorphisms act on the left and the scalars on the right, so they do not interfere; for a left module both act on the left, and the reversal appears. If $R$ is commutative, then $R^{\mathrm{op}} = R$ and both say $\operatorname{End}_R(R) \cong R$.
 :::
 
 ::: solution exr:lmod-t2-summands
@@ -151,7 +151,7 @@ An endomorphism $\varphi$ of $R_R$ has $\varphi(r) = \varphi(1 \cdot r) = \varph
 :::
 
 ::: solution exr:lmod-kronecker
-1. A morphism is a pair of nonzero scalars $(f_1, f_2)$ with $f_2a = a'f_1$ and $f_2b = b'f_1$, so $(a', b') = (f_2/f_1)(a, b)$.
+1. An isomorphism is a pair of nonzero scalars $(f_1, f_2)$ with $f_2a = a'f_1$ and $f_2b = b'f_1$, so $(a', b') = (f_2/f_1)(a, b)$.
 2. $(0, 0) = (k \rightrightarrows 0) \oplus (0 \rightrightarrows k)$. A splitting of $(a, b)$ into nonzero summands must split the dimension vector $(1, 1)$ as $(1, 0) + (0, 1)$, and then both maps are $0$. So $(a, b) \neq (0, 0)$ is indecomposable, and by part 1 the classes are the points $(a : b)$ of the projective line.
 3. Over an infinite field the projective line is infinite. The graph of the Kronecker quiver has a double edge, so it is not a Dynkin diagram [@gabriel1972].
 :::

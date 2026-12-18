@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/01-modules-over-rings/solutions.md
-source_hash: "7b7c505e"
+source_hash: "9f0125e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Cả hai chứng minh đã được kiểm tra với Mathlib.
 :::
 
 ::: solution exr:lmod-end-right
-Một tự đồng cấu $\varphi$ của $R_R$ có $\varphi(r) = \varphi(1 \cdot r) = \varphi(1)r = ar$, nên $\varphi = \lambda_a$, và mỗi $\lambda_a$ là một đồng cấu vì $\lambda_a(rs) = ars = \lambda_a(r)s$. Lại có $\lambda_a\lambda_b(r) = abr = \lambda_{ab}(r)$, nên thứ tự được giữ nguyên. Các tự đồng cấu tác động từ bên trái còn các vô hướng tác động từ bên phải, nên chúng không vướng vào nhau; với một môđun trái, cả hai đều tác động từ bên trái, và sự đảo thứ tự xuất hiện. Nếu $R$ giao hoán thì $R^{\mathrm{op}} = R$ và cả hai định lý đều nói rằng $\operatorname{End}_R(R) \cong R$.
+Cho $\varphi$ là một tự đồng cấu của $R_R$, và đặt $a = \varphi(1)$. Khi đó $\varphi(r) = \varphi(1 \cdot r) = \varphi(1)r = ar$, nên $\varphi = \lambda_a$, và mỗi $\lambda_a$ là một đồng cấu vì $\lambda_a(rs) = ars = \lambda_a(r)s$. Lại có $\lambda_a\lambda_b(r) = abr = \lambda_{ab}(r)$, nên thứ tự được giữ nguyên. Các tự đồng cấu tác động từ bên trái còn các vô hướng tác động từ bên phải, nên chúng không vướng vào nhau; với một môđun trái, cả hai đều tác động từ bên trái, và sự đảo thứ tự xuất hiện. Nếu $R$ giao hoán thì $R^{\mathrm{op}} = R$ và cả hai định lý đều nói rằng $\operatorname{End}_R(R) \cong R$.
 :::
 
 ::: solution exr:lmod-t2-summands
@@ -155,7 +155,7 @@ Một tự đồng cấu $\varphi$ của $R_R$ có $\varphi(r) = \varphi(1 \cdot
 :::
 
 ::: solution exr:lmod-kronecker
-1. Một cấu xạ là một cặp vô hướng khác không $(f_1, f_2)$ với $f_2a = a'f_1$ và $f_2b = b'f_1$, nên $(a', b') = (f_2/f_1)(a, b)$.
+1. Một đẳng cấu là một cặp vô hướng khác không $(f_1, f_2)$ với $f_2a = a'f_1$ và $f_2b = b'f_1$, nên $(a', b') = (f_2/f_1)(a, b)$.
 2. $(0, 0) = (k \rightrightarrows 0) \oplus (0 \rightrightarrows k)$. Một cách tách $(a, b)$ thành các hạng tử khác không phải tách vectơ số chiều $(1, 1)$ thành $(1, 0) + (0, 1)$, và khi đó cả hai ánh xạ đều bằng $0$. Vậy $(a, b) \neq (0, 0)$ không phân tích được, và theo phần 1, các lớp là các điểm $(a : b)$ của đường thẳng xạ ảnh.
 3. Trên một trường vô hạn, đường thẳng xạ ảnh có vô hạn điểm. Đồ thị của quiver Kronecker có một cạnh kép, nên nó không phải là một sơ đồ Dynkin [@gabriel1972].
 :::
