@@ -622,3 +622,26 @@ A6 Chapter 2 chose these words. The registry gives phức xích, đồng cấu n
 | alternating product | tích đan dấu |
 | Betti number | số Betti |
 | up to equivalence | sai khác tương đương |
+
+A6 Chapter 3 chose these words. The registry gives môđun xạ ảnh, môđun tự do ổn định, giải thức xạ ảnh and phức Koszul.
+
+| English | Vietnamese |
+|---|---|
+| presentation, finitely presented | biểu diễn, có biểu diễn hữu hạn (as in A4 Chapter 9) |
+| generator, relation (of a presentation) | phần tử sinh, quan hệ |
+| preimage (of an element) | tạo ảnh (as in A4) |
+| inclusion, projection (of a direct sum) | phép nhúng, phép chiếu |
+| matrix unit | ma trận đơn vị cơ sở |
+| projectivity, freeness | tính xạ ảnh, tính tự do |
+| column module | môđun cột |
+| lift (noun) | ánh xạ nâng |
+| augmentation (map $\varepsilon$) | ánh xạ bổ sung |
+| free resolution, to resolve a module | giải thức tự do, dựng giải thức cho một môđun |
+| invariant basis number | số cơ sở bất biến |
+| exterior power | lũy thừa ngoài |
+| Steinitz's theorem | định lý Steinitz |
+| unimodular row | hàng unimodular |
+| hairy ball theorem | định lý quả cầu lông |
+| projective dimension, derived functor | chiều xạ ảnh, hàm tử dẫn xuất |
+| syzygy theorem | định lý syzygy |
+| flat | phẳng |
