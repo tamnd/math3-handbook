@@ -19,7 +19,7 @@ Use the table of @sec:bks-model.
 ::: exercise exr:bks-variance-decimal {level=1}
 Work in decimal arithmetic with 4 significant digits, where every operation rounds its exact result to 4 digits. Let the data be $101$, $102$ and $103$, with the sample variance 1.
 
-1. Compute the variance by the one-pass formula of @eq:bks-variance.
+1. Compute the variance by the one-pass formula of @eq:bks-variance, with $n m^2$ computed as $n \cdot \operatorname{fl}(m^2)$.
 2. Compute it by two passes and by Welford's update @eq:bks-welford.
 3. Compute $\kappa$ of @eq:bks-variance-kappa, and compare the three errors with $\kappa u$ and $\kappa^2 u$ for $u = \frac12 10^{-3}$.
 :::

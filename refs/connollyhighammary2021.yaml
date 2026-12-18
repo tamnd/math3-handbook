@@ -1,0 +1,12 @@
+key: connollyhighammary2021
+type: article
+authors: [Michael P. Connolly, Nicholas J. Higham, Theo Mary]
+title: Stochastic rounding and its probabilistic backward error analysis
+journal: SIAM Journal on Scientific Computing
+volume: 43
+number: 1
+year: 2021
+pages: A566-A585
+doi: 10.1137/20M1334796
+open: false
+note: Shows that the rounding errors of stochastic rounding are mean independent, though not independent, and proves probabilistic bounds with a constant of about the square root of n times u for them by a martingale argument, without any assumption on the data.

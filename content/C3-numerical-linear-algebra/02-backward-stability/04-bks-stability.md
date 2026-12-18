@@ -12,12 +12,12 @@ Backward stability is a strong demand, and some good algorithms do not meet it. 
 Let an algorithm compute $\hat{y}$ for $y = f(x)$, and let $\kappa_f(x)$ be the relative condition number of $f$ at $x$ (@def:flp-condition-number).
 1. The algorithm is **forward stable** if $\lVert \hat{y} - y \rVert \le c \, \kappa_f(x) \, u \lVert y \rVert$ for all $x$.
 2. The algorithm is **mixed forward-backward stable** if for all $x$
-$$ \hat{y} + \Delta y = f(x + \Delta x) , \qquad \lVert \Delta y \rVert \le c u \lVert \hat{y} \rVert , \quad \lVert \Delta x \rVert \le c u \lVert x \rVert . $$ {#eq:bks-mixed}
+$$ \hat{y} + \Delta y = f(x + \Delta x) , \qquad \lVert \Delta y \rVert \le c u \lVert y \rVert , \quad \lVert \Delta x \rVert \le c u \lVert x \rVert . $$ {#eq:bks-mixed}
 
 Here $c$ depends on the size of the problem but not on $x$.
 :::
 
-So a [[forward-stability|forward stable]] algorithm has the forward error that a backward stable one would have, without the backward error. An algorithm that is [[mixed-stability|mixed forward-backward stable]] gives almost the right answer for almost the right data. Backward stability is the case $\Delta y = 0$ of mixed stability, and the next theorem shows that mixed stability implies forward stability. Most algorithms of this volume are backward stable, and the analysis is then a matter of two steps: find the backward error, and multiply it by the condition number.
+So a [[forward-stability|forward stable]] algorithm has the forward error that a backward stable one would have, without the backward error. An algorithm that is [[mixed-stability|mixed forward-backward stable]] gives almost the right answer for almost the right data. Backward stability is the case $\Delta y = 0$ of mixed stability, and the next theorem shows that mixed stability implies forward stability when $\kappa_f(x) \ge 1$. Most algorithms of this volume are backward stable, and the analysis is then a matter of two steps: find the backward error, and multiply it by the condition number.
 
 ## From backward error to forward error
 
@@ -36,7 +36,7 @@ $$ \lVert \hat{y} - y \rVert \le \lVert f(x + \Delta x) - f(x) \rVert + \lVert \
 Insert $\lVert \Delta x \rVert \le \varepsilon \lVert x \rVert$ and divide by $\lVert y \rVert = \lVert f(x) \rVert$. This gives @eq:bks-forward-from-backward with $C = K \lVert x \rVert^2 / \lVert f(x) \rVert$.
 :::
 
-The number $\kappa$ of @eq:bks-kappa-jacobian is the relative condition number of $f$ at $x$ for the chosen norms. For $f(b) = A^{-1} b$ it is $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert A^{-1} b \rVert$, the number of @prop:cond-matvec. For $\Delta y = 0$ the theorem is the rule of thumb of A2 (@eq:nla-rule). With $\Delta y \ne 0$ it shows that a mixed stable algorithm is forward stable with a constant of about $c$, as long as $\kappa \ge 1$.
+The number $\kappa$ of @eq:bks-kappa-jacobian is the relative condition number of $f$ at $x$ for the chosen norms. For $f(b) = A^{-1} b$ it is $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert A^{-1} b \rVert$, the number of @prop:cond-matvec. For $\Delta y = 0$ the theorem is the rule of thumb of A2 (@eq:nla-rule). With $\Delta y \ne 0$ it shows that a mixed stable algorithm is forward stable with a constant of about $2c$ to first order in $u$, as long as $\kappa \ge 1$.
 
 ## The outer product
 
@@ -47,7 +47,7 @@ The computed outer product satisfies $\lvert \hat{A} - x y^{\mathsf T} \rvert \l
 :::
 
 ::: proof
-The first statement is $\lvert \hat{a}_{ij} - x_i y_j \rvert = \lvert \delta_{ij} \rvert \, \lvert x_i y_j \rvert$. It gives @eq:bks-mixed with $\Delta x = 0$ and $\Delta y$ the matrix $x y^{\mathsf T} - \hat{A}$. For the second, take double precision and $x = y = (1, a)$ with $a = 1 + 2^{-52}$. Then $a^2 = 1 + 2^{-51} + 2^{-104}$, which rounds to $1 + 2^{-51}$. The other three products are exact, so
+The first statement is $\lvert \hat{a}_{ij} - x_i y_j \rvert = \lvert \delta_{ij} \rvert \, \lvert x_i y_j \rvert$. It gives @eq:bks-mixed with $\Delta x = 0$, and with the matrix $E = x y^{\mathsf T} - \hat{A}$ in the role of the output perturbation $\Delta y$. For the second, take double precision and $x = y = (1, a)$ with $a = 1 + 2^{-52}$. Then $a^2 = 1 + 2^{-51} + 2^{-104}$, which rounds to $1 + 2^{-51}$. The other three products are exact, so
 $$ \hat{A} = \begin{bmatrix} 1 & a \\ a & 1 + 2^{-51} \end{bmatrix} , \qquad \det \hat{A} = 1 + 2^{-51} - a^2 = -2^{-104} \ne 0 . $$
 A matrix $(x + \Delta x)(y + \Delta y)^{\mathsf T}$ has rank at most one, and so determinant 0 when it is $2 \times 2$. So $\hat{A}$ is not of this form.
 :::

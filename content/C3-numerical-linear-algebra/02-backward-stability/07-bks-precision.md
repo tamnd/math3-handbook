@@ -86,7 +86,7 @@ With [[stochastic-rounding|stochastic rounding]] the sum of ones no longer stagn
 The sum of $n$ ones for $n$ up to 4096. With rounding to nearest the sum in half precision stops at 2048, and the sum in bfloat16 at 256. With stochastic rounding in half precision the sum stays close to the exact value $n$.
 :::
 
-The errors of stochastic rounding have mean 0 by construction, so a probabilistic bound of the kind of @prop:bks-probabilistic holds for it without any assumption on the data. Some hardware for machine learning offers it for this reason.
+The errors of stochastic rounding have mean 0 by construction, and they satisfy the model with $2u$ in place of $u$ (@exr:bks-stochastic-mean). They are not independent, but each has mean 0 given the earlier ones. M. Connolly, N. Higham and T. Mary showed with a martingale argument that a bound of the kind of @prop:bks-probabilistic, with $2u$, then holds without any assumption on the data [@connollyhighammary2021]. Some hardware for machine learning offers it for this reason.
 
 ## Mixed precision
 

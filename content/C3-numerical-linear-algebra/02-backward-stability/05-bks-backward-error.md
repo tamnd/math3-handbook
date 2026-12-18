@@ -98,7 +98,7 @@ for i := range r {
 return w
 ```
 
-The residual is computed in floating point, so it has an error of about $\gamma_{n + 1} (\lvert A \rvert \, \lvert y \rvert + \lvert b \rvert)$ by @prop:bks-dot-order, since each $r_i$ is an inner product of length $n + 1$. Hence values of $\omega$ near $u$ are only accurate to their order of magnitude. That is enough for a test.
+The residual is computed in floating point, so it has an error of about $\gamma_{n + 1} (\lvert A \rvert \, \lvert y \rvert + \lvert b \rvert)$ by @prop:bks-dot-order, since each $r_i$ is an inner product of length $n + 1$. Hence for modest $n$ values of $\omega$ near $u$ are only accurate to their order of magnitude. That is enough for a test.
 
 Example: let $A$ have the rows $(1, 2)$ and $(3, 4)$, let $b = (3, 7)$, so that $x = (1, 1)$, and let $y = (1.01, 0.99)$. Then $Ay = (2.99, 6.99)$ and $r = (0.01, 0.01)$. In the $\infty$-norm $\lVert A \rVert_\infty = 7$, so $\eta(y) = 0.01/(7 \cdot 1.01 + 7) = 0.01/14.07 \approx 7.11 \cdot 10^{-4}$. The vector $\lvert A \rvert \, \lvert y \rvert + \lvert b \rvert$ is $(5.99, 13.99)$, so $\omega(y) = 0.01/5.99 \approx 1.67 \cdot 10^{-3}$. The test `TestBackwardErrors` computes both values. The forward error $\lVert x - y \rVert_\infty / \lVert x \rVert_\infty = 0.01$ is within the bound @eq:bks-eta-forward with $\kappa_\infty(A) = 21$.
 
@@ -106,7 +106,7 @@ Example: let $A$ have the rows $(1, 2)$ and $(3, 4)$, let $b = (3, 7)$, so that 
 
 Gaussian elimination with partial pivoting has a small normwise backward error in practice, but its componentwise backward error can be large. Take
 $$ A = \begin{bmatrix} 1 & 1 & \frac12 \\ 1 & e & e \\ \frac12 & e & 2e \end{bmatrix} , \qquad x = (e, 1, 1) , \qquad b = Ax , $$ {#eq:bks-eps-family}
-with $e = 10^{-k}$. The last two rows are tiny next to the first, and elimination mixes them with it. @fig:bks-oettli-prager shows the result: $\eta(y) \le 0.4 u$ for all $k$, while $\omega(y)$ grows like $u/e$. One step of iterative refinement (@def:dls-refinement), in the same precision, brings $\omega$ back to about $u$ for $k \le 8$.
+with $e = 10^{-k}$. The last two rows are tiny except in the first column, and elimination mixes them with it. @fig:bks-oettli-prager shows the result: $\eta(y) \le 0.4 u$ for all $k$, while $\omega(y)$ grows like $u/e$. One step of iterative refinement (@def:dls-refinement), in the same precision, brings $\omega$ back to about $u$ for $k \le 8$.
 
 ::: figure fig:bks-oettli-prager {fig=c3-bks-oettli-prager width=0.95}
 The backward errors of the solution of @eq:bks-eps-family computed by elimination with partial pivoting in double precision, against $e = 10^{-k}$. The normwise $\eta$ stays below $u$. The componentwise $\omega$ rises roughly along the line $u/e$ and reaches $3.8 \cdot 10^{12} u$ at $e = 10^{-14}$. After one step of refinement $\omega$ is about $u$ for $e \ge 10^{-8}$ and grows for smaller $e$.

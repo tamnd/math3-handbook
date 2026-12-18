@@ -23,7 +23,7 @@ Take the $\infty$-norm, which is monotone. This gives $\lVert x - \hat{x} \rVert
 
 ## More accurate than $\kappa$ predicts
 
-The bound @eq:bks-triangular-forward contains $\operatorname{cond}(T, x)$, which can be far below $\kappa_\infty(T)$. Then substitution is far more accurate than the normwise rule $\kappa_\infty(T) u$ predicts. N. Higham showed that this happens often in practice [@higham2002, Chapter 8]. For the triangular factors of a factorization with pivoting, such as $L$ of LU with partial pivoting, the number $\operatorname{cond}(T, x)$ is often small even when $\kappa(T)$ is huge.
+The bound @eq:bks-triangular-forward contains $\operatorname{cond}(T, x)$, which can be far below $\kappa_\infty(T)$. Then substitution is far more accurate than the normwise rule $\kappa_\infty(T) u$ predicts. N. Higham showed that this happens often in practice [@higham2002, Chapter 8]. This holds for the triangular factors of some factorizations with pivoting, such as $R$ of QR with column pivoting or the factor of Cholesky with complete pivoting. For them $\operatorname{cond}(T, x)$ is often small even when $\kappa(T)$ is huge.
 
 The test `TestTriangular` shows the effect with lower triangular matrices with independent normal entries. These matrices are badly conditioned, and their condition grows fast with $n$. For each $n$ the test computes $\kappa_\infty(L)$, $\operatorname{cond}(L)$ and $\operatorname{cond}(L, x)$ with an inverse in 512-bit arithmetic, and the relative error of forward substitution in double precision.
 

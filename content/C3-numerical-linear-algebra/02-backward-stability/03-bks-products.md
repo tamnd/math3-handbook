@@ -57,13 +57,13 @@ Let $n = 2^k$ and let $\hat{C}$ be the product $AB$ of $n \times n$ matrices com
 $$ \lVert C - \hat{C} \rVert_{\max} \le \Bigl[ \Bigl( \frac{n}{n_0} \Bigr)^{\log_2 12} (n_0^2 + 5 n_0) - 5n \Bigr] u \, \lVert A \rVert_{\max} \lVert B \rVert_{\max} + O(u^2) . $$ {#eq:bks-strassen}
 :::
 
-For $n_0 = n$ the bracket is $n^2$, which is the bound $n \gamma_n \approx n^2 u$ that @thm:bks-matmul gives in this norm. Each further level of the recursion multiplies the bound by 3 to 4, and it saves one block product in eight. The proof follows the error through one level of the recursion and solves the recurrence [@higham2002, Theorem 23.2]. @exr:bks-strassen-error asks for it. The bound has no componentwise form, and @fig:bks-strassen shows that the growth with the depth of the recursion is real, though much slower than the bound.
+For $n_0 = n$ the bracket is $n^2$, which is the bound $n \gamma_n \approx n^2 u$ that @thm:bks-matmul gives in this norm. Each further level of the recursion multiplies the bound by about 3 to 4, and it saves one block product in eight. The proof follows the error through one level of the recursion and solves the recurrence [@higham2002, Theorem 23.2]. @exr:bks-strassen-error asks for it. The bound has no componentwise form, and @fig:bks-strassen shows that the growth with the depth of the recursion is real, though much slower than the bound.
 
 ::: figure fig:bks-strassen {fig=c3-bks-strassen width=0.95}
 The error $\lVert C - \hat{C} \rVert_{\max} / (u \lVert A \rVert_{\max} \lVert B \rVert_{\max})$ of Strassen's method for random matrices of order 256 in single precision, against the number of levels of recursion. The depth 0 is the classical method. The bound @eq:bks-strassen (dashed) rises by about 3 powers of ten, the observed error by about 1.
 :::
 
-The test `TestStrassen` finds the errors $1.16 \cdot 10^3$ at the depth 0 and $2.25 \cdot 10^4$ at the depth 6, in units of $u \lVert A \rVert_{\max} \lVert B \rVert_{\max}$, against the bounds $6.55 \cdot 10^4$ and $1.07 \cdot 10^8$. So in this test the error grows by a factor of 19 while the work falls by a factor of $(8/7)^6 \approx 2.2$. Strassen's method is stable in the normwise sense but not in the componentwise sense. Libraries use it only when this is acceptable.
+The test `TestStrassen` finds the errors $1.16 \cdot 10^3$ at the depth 0 and $2.25 \cdot 10^4$ at the depth 6, in units of $u \lVert A \rVert_{\max} \lVert B \rVert_{\max}$, against the bounds $6.55 \cdot 10^4$ and $1.07 \cdot 10^8$. So in this test the error grows by a factor of 19 while the number of scalar multiplications falls by a factor of $(8/7)^6 \approx 2.2$. With the block additions counted, the total number of flops falls by a factor of about 1.4. Strassen's method is stable in the normwise sense but not in the componentwise sense. Libraries use it only when this is acceptable.
 
 ::: check chk:bks-products
 1. In a sum of $n = 8$ terms from left to right, how many additions does each term pass through? What is the constant for the last term?

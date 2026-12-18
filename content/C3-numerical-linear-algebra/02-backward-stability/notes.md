@@ -10,7 +10,7 @@ W. Oettli and W. Prager asked when an approximate solution is compatible with da
 
 B. Welford gave his update for the variance in a short note [@welford1962]. T. Chan, G. Golub and R. LeVeque compared the algorithms for the variance, defined the condition number @eq:bks-variance-kappa and recommended the corrected two-pass algorithm [@chan1983]. V. Strassen published his method in 1969 [@strassen1969]. Its error analysis came later, from R. Brent and W. Miller among others, and @prop:bks-strassen is the form in Higham's book.
 
-The IEEE standard of 1985, with W. Kahan as its main architect, fixed the binary formats and the rounding to nearest with ties to even. Its revision of 2008 added the FMA and the half precision format, and the version of 2019 is the current one [@ieee2019]. Bfloat16 came from machine learning hardware. N. Higham and T. Mary proved the probabilistic bounds of @prop:bks-probabilistic [@highammary2019], and with the new hardware they renewed the interest in stochastic rounding, which goes back to the 1950s.
+The IEEE standard of 1985, with W. Kahan as its main architect, fixed the binary formats and the rounding to nearest with ties to even. Its revision of 2008 added the FMA and the half precision format, and the version of 2019 is the current one [@ieee2019]. Bfloat16 came from machine learning hardware. N. Higham and T. Mary proved the probabilistic bounds of @prop:bks-probabilistic [@highammary2019]. Stochastic rounding goes back to the 1950s. Training of neural networks in low precision renewed the interest in it, and M. Connolly, N. Higham and T. Mary gave its probabilistic error analysis [@connollyhighammary2021].
 
 ## Where it goes
 

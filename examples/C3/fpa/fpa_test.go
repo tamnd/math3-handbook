@@ -111,6 +111,9 @@ func TestGammaRules(t *testing.T) {
 				if float64(m)*gn > Gamma(m*n, u)*(1+1e-12) && float64(m*n)*u < 1 {
 					t.Errorf("m gamma_n: u=%v m=%d n=%d", u, m, n)
 				}
+				if gn+u > Gamma(n+1, u)*(1+1e-12) {
+					t.Errorf("gamma_n + u: u=%v n=%d", u, n)
+				}
 			}
 		}
 	}
@@ -419,7 +422,7 @@ func TestExerciseNumbers(t *testing.T) {
 	}
 	// exr:bks-kahan-determinant: ad − bc with a = 1 + 2^-30, d = 1 − 2^-30, b = c = 1.
 	a, d := 1+math.Ldexp(1, -30), 1-math.Ldexp(1, -30)
-	naive := a*d - 1*1
+	naive := float64(a*d) - 1 // the conversion forbids a fused multiply-add
 	w := 1.0 * 1.0
 	e := math.FMA(-1, 1, w)
 	kahan := math.FMA(a, d, -w) + e

@@ -4,13 +4,13 @@ title: Two ways to compute a variance
 
 The four numbers $10^8 + 4$, $10^8 + 7$, $10^8 + 13$ and $10^8 + 16$ have the mean $m = 10^8 + 10$ and the deviations $-6$, $-3$, $3$ and $6$. So their sample variance is $s^2 = (36 + 9 + 9 + 36)/3 = 30$. Two textbook formulas give this value:
 $$ s^2 = \frac{1}{n - 1} \sum_{i = 1}^{n} (x_i - m)^2 = \frac{1}{n - 1} \Bigl( \sum_{i = 1}^{n} x_i^2 - n m^2 \Bigr) . $$ {#eq:bks-variance}
-The first formula needs two passes through the data, one for $m$ and one for the deviations. The second needs one pass, since it can add $x_i$ and $x_i^2$ at the same time. In double precision the two passes give 30. The one pass gives $29.333\ldots$, and after a shift of the data to $10^9$ it gives $-170.67$, a negative variance. C1 met this example in @sec:flp-cancellation and blamed catastrophic cancellation: $\sum x_i^2$ and $n m^2$ agree in their first 16 digits.
+The first formula needs two passes through the data, one for $m$ and one for the deviations. The second needs one pass, since it can add $x_i$ and $x_i^2$ at the same time. In double precision the two passes give 30. The one pass gives $29.333\ldots$, and after a shift of the data to $10^9$ it gives $-170.67$, a negative variance. C1 met this example in @sec:flp-cancellation and blamed catastrophic cancellation: $\sum x_i^2$ and $n m^2$ agree in their first 15 digits.
 
-The formula is the same, but the algorithm is not. This chapter is about the difference. It asks which errors an algorithm makes, how to measure them, and which of them the data can explain. The answer of the second formula is not the variance of any data near $x$, since no data have a negative variance. The answer of the first formula is the exact variance of data that differ from $x$ in the last digits. This second kind of statement is called backward stability, and it is the main tool of numerical linear algebra.
+The formula is the same, but the algorithm is not. This chapter is about the difference. It asks which errors an algorithm makes, how to measure them, and which of them the data can explain. The answer of the second formula is not the variance of any data near $x$, since no data have a negative variance. An answer that is the exact result for data near the given data is called backward stable, and this idea is the main tool of numerical linear algebra. The first formula is not backward stable in this strict sense, but its relative error is small for these data [@chan1983].
 
 ## A third algorithm
 
-A program that sees the data once, as a stream, cannot use the two passes. B. Welford found an update in one pass that is as accurate as the two passes in practice [@welford1962]. Let $m_k$ be the mean of $x_1, \dots, x_k$ and $S_k = \sum_{i \le k} (x_i - m_k)^2$, so that $s^2 = S_n/(n - 1)$.
+A program that sees the data once, as a stream, cannot use the two passes. B. Welford found an update in one pass whose relative error is about $u$ times the condition number of @eq:bks-variance-kappa below [@welford1962]. Let $m_k$ be the mean of $x_1, \dots, x_k$ and $S_k = \sum_{i \le k} (x_i - m_k)^2$, so that $s^2 = S_n/(n - 1)$.
 
 ::: proposition prop:bks-welford (Welford's update)
 Let $m_1 = x_1$ and $S_1 = 0$. For $k = 2, \dots, n$ let $d_k = x_k - m_{k - 1}$. Then

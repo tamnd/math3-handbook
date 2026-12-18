@@ -4,7 +4,7 @@ For e = 10^-k, k = 0 to 14, the matrix is A = [1 1 1/2; 1 e e; 1/2 e 2e] and the
 b = Ax computed in double. The program solves Ax = b by Gaussian elimination with partial pivoting (the Python copy
 of mat.Factor and Solve), does one step of iterative refinement in working precision, and computes the backward
 errors eta (Rigal and Gaches, inf-norm) and omega (Oettli and Prager) with the copies of the programs of
-examples/C3/fpa. It checks that eta stays below u, that omega of elimination is above 0.05 u/e for k = 3 to 10,
+examples/C3/fpa. It checks that eta stays below u, that omega of elimination is above 0.05 u/e for k = 3 to 9,
 and that omega after refinement is at most 2u for k up to 8. A backward error 0 is drawn on the bottom line."""
 
 import math
