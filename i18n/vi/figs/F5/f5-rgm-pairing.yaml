@@ -1,2 +1,11 @@
 # The labels of figs/F5/f5-rgm-pairing.py in Vietnamese.
 'UnpairFst: $z$ in $R_1$, the point in $R_0, R_2$': 'UnpairFst: $z$ trong $R_1$, điểm trong $R_0, R_2$'
+'$1\quad \mathrm{dec}(1, 9)$': '$1\quad \mathrm{dec}(1, 9)$'
+'$2\quad \mathrm{dec}(0, 5)$': '$2\quad \mathrm{dec}(0, 5)$'
+'$3\quad \mathrm{inc}(2)$': '$3\quad \mathrm{inc}(2)$'
+'$4\quad \mathrm{dec}(3, 1)$': '$4\quad \mathrm{dec}(3, 1)$'
+'$5\quad \mathrm{inc}(2)$': '$5\quad \mathrm{inc}(2)$'
+'$6\quad \mathrm{dec}(2, 1)$': '$6\quad \mathrm{dec}(2, 1)$'
+'$7\quad \mathrm{inc}(0)$': '$7\quad \mathrm{inc}(0)$'
+'$8\quad \mathrm{dec}(3, 6)$': '$8\quad \mathrm{dec}(3, 6)$'
+'$9\quad \mathrm{halt}$': '$9\quad \mathrm{halt}$'

@@ -62,4 +62,4 @@ def schlafli(*cs):
             c.angle((0, 0), d(t0 + q * a), d(t0 + 2 * math.pi), r=8, color="series2")
             c.label((0, -0.68 if g >= 90 else -1.12), r"%d^\circ" % g, pos="center", color="series2")
         c.point((0, 0), r=1.3)
-        c.label((0, -1.62), r"\{%d, %d\}" % (p, q), pos="center")
+        c.label((0, -1.85), r"\{%d, %d\}" % (p, q), pos="center")

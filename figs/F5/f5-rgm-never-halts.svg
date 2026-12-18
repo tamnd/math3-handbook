@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.44pt" height="168.88pt" viewBox="0 0 364.44 168.88">
 <!-- figure f5-rgm-never-halts from figs/F5/f5-rgm-never-halts.py, function never_halts; fig:rgm-never-halts -->
-<metadata id="m3-figure">{"name": "f5-rgm-never-halts", "source": "figs/F5/f5-rgm-never-halts.py", "function": "never_halts", "labels": ["fig:rgm-never-halts"], "sha256": "f3ad66061daa03f4e6b201444114e455a8d24e88ea77a63608d2e81dc16d0fdf", "alt": "Left: the six instructions of the program. Right: eight configurations on a ring, c_0 = (1; 0, 1, 0, 0) at the top, joined by arrows clockwise; the arrow from c_7 goes back to c_0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-never-halts", "source": "figs/F5/f5-rgm-never-halts.py", "function": "never_halts", "labels": ["fig:rgm-never-halts"], "sha256": "9c96147b1f1c8ecc10e4c73f51535de28da26a75630640fd188974befbd05acd", "alt": "Left: the six instructions of the program. Right: eight configurations on a ring, c_0 = (1; 0, 1, 0, 0) at the top, joined by arrows clockwise; the arrow from c_7 goes back to c_0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

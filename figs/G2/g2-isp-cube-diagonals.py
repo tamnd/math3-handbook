@@ -55,6 +55,9 @@ def diagonals(a, b):
         for i, d in enumerate(D):
             e = R @ d
             c.segment3(-e, e, color=COL[i], width=0.9)
-            c.label(1.15 * e, str(i + 1), pos="above", color=COL[i])
+            if np.allclose(e, D[2]):      # the front upper corner: edges run up and down, so the label goes below right
+                c.label(e, str(i + 1), pos="below right", color=COL[i])
+            else:
+                c.label(1.3 * e, str(i + 1), pos="above", color=COL[i])
     b.segment3((0, 0, 1), (0, 0, 1.75), color="muted", width=0.5)
     spin(b, (0, 0, 1.6), (0, 0, 1), 0.4, math.pi / 2, start=-math.pi, label=r"\tfrac{\pi}{2}", pos="below right", gap=4)

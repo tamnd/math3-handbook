@@ -1,0 +1,11 @@
+key: khinchin1924
+type: article
+authors: [Aleksandr Khinchin]
+title: Über einen Satz der Wahrscheinlichkeitsrechnung
+journal: Fundamenta Mathematicae
+volume: 6
+pages: 9-20
+year: 1924
+doi: 10.4064/fm-6-1-9-20
+open: true
+note: In German, under the name A. Khintchine. Proves the law of the iterated logarithm for the number of successes in Bernoulli trials, the first exact rate of the strong law.

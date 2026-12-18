@@ -1,0 +1,3 @@
+# The labels of figs/P3/p3-slaw-kronecker.py in Vietnamese.
+'(a)~$u_n$ and $\frac1n \sum_{k<n} u_k$': '(a)~$u_n$ và $\frac1n \sum_{k<n} u_k$'
+'(b)~the weights $1/n$ on $u_0, \ldots, u_{n-1}$': '(b)~các trọng số $1/n$ trên $u_0, \ldots, u_{n-1}$'

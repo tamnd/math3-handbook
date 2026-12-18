@@ -1,0 +1,12 @@
+key: saad1980
+type: article
+authors: [Y. Saad]
+title: On the rates of convergence of the Lanczos and the block-Lanczos methods
+journal: SIAM Journal on Numerical Analysis
+volume: 17
+number: 5
+year: 1980
+pages: 687-706
+doi: 10.1137/0717059
+open: false
+note: Bounds by Chebyshev polynomials for every Ritz value of the Lanczos method, not only the largest, and for the block method.

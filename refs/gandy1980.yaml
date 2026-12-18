@@ -1,0 +1,13 @@
+key: gandy1980
+type: incollection
+authors: [Robin Gandy]
+last_names: [Gandy]
+title: Church's thesis and principles for mechanisms
+booktitle: The Kleene Symposium
+editors: [J. Barwise, H. J. Keisler, K. Kunen]
+publisher: North-Holland
+year: 1980
+pages: 123-148
+doi: 10.1016/S0049-237X(08)71257-6
+open: false
+note: States four principles for discrete deterministic machines that may act in parallel, among them a bound on the parts and local causation, and proves that a machine that satisfies them computes only Turing computable functions.

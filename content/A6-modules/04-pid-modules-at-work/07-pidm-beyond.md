@@ -4,7 +4,7 @@ title: Beyond principal ideal domains
 
 ## Where the structure theorem stops
 
-The structure theorem @thm:snf-structure has two hypotheses: the ring is a principal ideal domain, and the module is finitely generated. This section drops each in turn and shows a module that is not a direct sum of cyclic modules. Each example rests on one idea: in a domain, two nonzero elements always meet.
+The structure theorem (@thm:snf-structure) has two hypotheses: the ring is a principal ideal domain, and the module is finitely generated. This section drops each in turn and shows a module that is not a direct sum of cyclic modules. Each example rests on one idea: in a domain, two nonzero elements always meet.
 
 ## Two variables
 
@@ -44,11 +44,11 @@ The product $\mathbb{Z}^{\mathbb{N}}$ of countably many copies of $\mathbb{Z}$ i
 3. Every homomorphism $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ is zero on the sequences that start with $N$ zeros, for some $N$. So $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$, by restriction to the $e_n$ [@specker1950].
 :::
 
-Part 2 shows that no countable test can see the failure in part 1: every countable piece of $\mathbb{Z}^{\mathbb{N}}$ is free, but the whole is not. Part 3 gives part 1. If $\mathbb{Z}^{\mathbb{N}}$ had a basis $B$, then $B$ would be uncountable, since $\mathbb{Z}^{\mathbb{N}}$ is uncountable and a free group on a countable set is countable. By @thm:modh-free-universal the homomorphisms to $\mathbb{Z}$ would match the maps $B \to \mathbb{Z}$, and there are uncountably many of them. Part 3 says that there are only countably many.
+Part 2 shows that no countable test can see the failure in part 1: every countable piece of $\mathbb{Z}^{\mathbb{N}}$ is free, but the whole is not. Part 3 gives part 1. If $\mathbb{Z}^{\mathbb{N}}$ had a basis $B$, then $B$ would be uncountable, since $\mathbb{Z}^{\mathbb{N}}$ is uncountable and a free abelian group on a countable set is countable. By @thm:modh-free-universal the homomorphisms to $\mathbb{Z}$ would match the maps $B \to \mathbb{Z}$, and there are uncountably many of them. Part 3 says that there are only countably many.
 
 ## Dedekind domains
 
-Between the principal ideal domains and $k[x, y]$ lie the rings of integers of number fields, such as $\mathbb{Z}[\sqrt{-5}]$. There, ideals need not be principal, but every nonzero ideal is projective, and Steinitz's theorem @thm:proj-steinitz describes the finitely generated projective modules: each is $R^{n-1} \oplus J$ for an ideal $J$, and $J$ matters only up to multiplication by a nonzero element of the field of fractions. Over such a ring a finitely generated module without torsion is a direct sum of ideals, so it is projective [@steinitz1911]. For a finitely generated module $M$ with torsion submodule $T$, the quotient $M/T$ has no torsion, so it is projective, and the sequence $0 \to T \to M \to M/T \to 0$ splits by @thm:proj-equivalent. So $M \cong T \oplus R^{n-1} \oplus J$ when $M \neq T$, and the structure theorem survives with one change: the free part $R^n$ becomes $R^{n-1} \oplus J$, and the class of $J$ is a new invariant. A7 proves these results for all Dedekind domains.
+Between the principal ideal domains and $k[x, y]$ lie the rings of integers of number fields, such as $\mathbb{Z}[\sqrt{-5}]$. There, ideals need not be principal, but every nonzero ideal is projective, and Steinitz's theorem (@thm:proj-steinitz) describes the finitely generated projective modules: each nonzero one is $R^{n-1} \oplus J$ for an ideal $J$, where $n \geq 1$ is its rank, and $J$ matters only up to multiplication by a nonzero element of the field of fractions. Over such a ring a finitely generated module without torsion is a direct sum of ideals, so it is projective [@steinitz1911]. For a finitely generated module $M$ with torsion submodule $T$, the quotient $M/T$ has no torsion, so it is projective, and the sequence $0 \to T \to M \to M/T \to 0$ splits by @thm:proj-equivalent. So $M \cong T \oplus R^{n-1} \oplus J$ when $M \neq T$, and the structure theorem survives with one change: the free part $R^n$ becomes $R^{n-1} \oplus J$, and the class of $J$ is a new invariant. A7 proves these results for all Dedekind domains.
 
 ::: check chk:pidm-beyond
 1. Find $r, s \in k[x, y]$, not both $0$, with $r \cdot x^2 + s \cdot (xy + y^2) = 0$.

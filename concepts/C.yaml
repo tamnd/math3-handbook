@@ -1345,6 +1345,74 @@
   home: C3/09-classical-iteration/06-cit-ssor
   prerequisites: [successive-over-relaxation]
 
+# Chapter 10 Arnoldi and Lanczos
+- id: arnoldi-iteration
+  term:
+    en: Arnoldi process
+    vi: quá trình Arnoldi
+  forms:
+    en: [Arnoldi iteration, Arnoldi method, Arnoldi algorithm]
+    vi: [phép lặp Arnoldi, phương pháp Arnoldi]
+  home: C3/10-arnoldi-lanczos/02-arn-arnoldi
+  prerequisites: [krylov-subspace, hessenberg-matrix, gram-schmidt]
+- id: rayleigh-ritz
+  term:
+    en: Rayleigh-Ritz procedure
+    vi: thủ tục Rayleigh-Ritz
+  forms:
+    en: [Rayleigh-Ritz method]
+    vi: [phương pháp Rayleigh-Ritz]
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-quotient, eigenvalue]
+- id: ritz-value
+  term:
+    en: Ritz value
+    vi: giá trị Ritz
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-ritz]
+- id: ritz-vector
+  term:
+    en: Ritz vector
+    vi: vectơ Ritz
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-ritz, eigenvector]
+- id: harmonic-ritz-value
+  term:
+    en: harmonic Ritz value
+    vi: giá trị Ritz điều hòa
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [ritz-value]
+- id: lanczos-iteration
+  term:
+    en: Lanczos process
+    vi: quá trình Lanczos
+  forms:
+    en: [Lanczos iteration, Lanczos method, Lanczos algorithm]
+    vi: [phép lặp Lanczos, phương pháp Lanczos]
+  home: C3/10-arnoldi-lanczos/04-arn-lanczos
+  prerequisites: [arnoldi-iteration, tridiagonal-matrix, orthogonal-polynomial]
+- id: ghost-eigenvalue
+  term:
+    en: ghost eigenvalue
+    vi: trị riêng ma
+  home: C3/10-arnoldi-lanczos/06-arn-finite
+  prerequisites: [lanczos-iteration, machine-epsilon]
+- id: selective-reorthogonalization
+  term:
+    en: selective reorthogonalization
+    vi: trực giao hóa lại chọn lọc
+  home: C3/10-arnoldi-lanczos/06-arn-finite
+  prerequisites: [lanczos-iteration, ritz-vector]
+- id: implicit-restart
+  term:
+    en: implicit restart
+    vi: khởi động lại ẩn
+  forms:
+    en: [implicitly restarted Arnoldi method, implicitly restarted Lanczos method]
+    vi: [phương pháp Arnoldi khởi động lại ẩn, phương pháp Lanczos khởi động lại ẩn]
+  home: C3/10-arnoldi-lanczos/07-arn-restart
+  prerequisites: [arnoldi-iteration, hessenberg-matrix]
+
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:
@@ -1418,6 +1486,52 @@
     vi: [Độ chính xác hỗn hợp]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [half-precision, iterative-refinement]
+# Chapter 3 LU factorization, pivoting and Cholesky
+- id: blocked-algorithm
+  term:
+    en: blocked algorithm
+  forms:
+    en: [blocked algorithms, blocked LU]
+  home: C3/03-lu-cholesky/02-luc-lu
+  prerequisites: [lu-factorization, matrix-product]
+- id: blas
+  term:
+    en: BLAS
+  forms:
+    en: [level-3 BLAS, level 3 BLAS, Basic Linear Algebra Subprograms]
+  home: C3/03-lu-cholesky/02-luc-lu
+  prerequisites: [matrix-product]
+- id: rook-pivoting
+  term:
+    en: rook pivoting
+  home: C3/03-lu-cholesky/03-luc-pivoting
+  prerequisites: [partial-pivoting, complete-pivoting, pivot-growth-factor]
+- id: schur-complement
+  term:
+    en: Schur complement
+  forms:
+    en: [Schur complements]
+  home: C3/03-lu-cholesky/04-luc-schur
+  prerequisites: [lu-factorization]
+- id: ldlt-factorization
+  term:
+    en: LDLᵀ factorization
+  forms:
+    en: [LDLT factorization, LDLᵀ factorizations]
+  home: C3/03-lu-cholesky/05-luc-symmetric
+  prerequisites: [symmetric-matrix, cholesky-factorization]
+- id: bunch-kaufman-pivoting
+  term:
+    en: Bunch-Kaufman pivoting
+  home: C3/03-lu-cholesky/05-luc-symmetric
+  prerequisites: [ldlt-factorization, pivot-growth-factor]
+- id: condition-estimator
+  term:
+    en: condition estimator
+  forms:
+    en: [condition estimators, condition estimation]
+  home: C3/03-lu-cholesky/06-luc-estimate
+  prerequisites: [condition-number, lu-factorization]
 # C4 Optimization
 # Chapter 1 Convex sets and separation
 - id: convex-combination
@@ -1632,3 +1746,123 @@
     en: [Kahan matrices]
   home: C3/04-qr-least-squares/07-qrl-pivoting
   prerequisites: [column-pivoting]
+# Chapter 2 Convex functions
+- id: epigraph
+  term:
+    en: epigraph
+    vi: trên đồ thị
+  forms:
+    en: [epigraphs]
+    vi: [các trên đồ thị]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, convex-set]
+- id: sublevel-set
+  term:
+    en: sublevel set
+    vi: tập mức dưới
+  forms:
+    en: [sublevel sets]
+    vi: [các tập mức dưới]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn]
+- id: strongly-convex-function
+  term:
+    en: strongly convex
+    vi: lồi mạnh
+  forms:
+    en: [strongly convex function, strongly convex functions, strong convexity]
+    vi: [hàm lồi mạnh, các hàm lồi mạnh, tính lồi mạnh]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [convex-function-rn]
+  mathlib: StrongConvexOn
+- id: l-smooth-function
+  term:
+    en: L-smooth
+    vi: L-trơn
+  forms:
+    en: [L-smooth function, L-smooth functions, Lipschitz gradient]
+    vi: [hàm L-trơn, các hàm L-trơn, gradient Lipschitz]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [lipschitz-map, gradient]
+- id: descent-lemma
+  term:
+    en: descent lemma
+    vi: bổ đề giảm
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [l-smooth-function]
+- id: subgradient
+  term:
+    en: subgradient
+    vi: dưới gradient
+  forms:
+    en: [subgradients]
+    vi: [các dưới gradient]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [convex-function-rn, supporting-hyperplane]
+- id: subdifferential
+  term:
+    en: subdifferential
+    vi: dưới vi phân
+  forms:
+    en: [subdifferentials]
+    vi: [các dưới vi phân]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [subgradient]
+- id: indicator-function-set
+  term:
+    en: indicator function of a set
+    vi: hàm chỉ của một tập
+  forms:
+    en: [indicator functions of sets]
+    vi: [các hàm chỉ của tập]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-set]
+- id: convex-conjugate
+  term:
+    en: convex conjugate
+    vi: liên hợp lồi
+  forms:
+    en: [Fenchel conjugate, conjugate function, conjugate functions]
+    vi: [liên hợp Fenchel, hàm liên hợp, các hàm liên hợp]
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-function-rn, supremum]
+- id: fenchel-young-inequality
+  term:
+    en: Fenchel-Young inequality
+    vi: bất đẳng thức Fenchel-Young
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-conjugate]
+- id: log-sum-exp
+  term:
+    en: log-sum-exp
+    vi: log-sum-exp
+  forms:
+    en: [log-sum-exp function]
+    vi: [hàm log-sum-exp]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, logarithm]
+- id: quasiconvex-function
+  term:
+    en: quasiconvex
+    vi: tựa lồi
+  forms:
+    en: [quasiconvex function, quasiconvex functions]
+    vi: [hàm tựa lồi, các hàm tựa lồi]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [sublevel-set]
+  mathlib: QuasiconvexOn
+- id: log-concave-function
+  term:
+    en: log-concave
+    vi: lõm loga
+  forms:
+    en: [log-concave function, log-concave functions]
+    vi: [hàm lõm loga, các hàm lõm loga]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [quasiconvex-function, logarithm]

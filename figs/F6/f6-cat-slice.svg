@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.93pt" height="111.9pt" viewBox="0 0 358.93 111.9">
 <!-- figure f6-cat-slice from figs/F6/f6-cat-slice.py, function slice_; fig:cat-slice -->
-<metadata id="m3-figure">{"name": "f6-cat-slice", "source": "figs/F6/f6-cat-slice.py", "function": "slice_", "labels": ["fig:cat-slice"], "sha256": "883cf57c1748a4b80dbc74d5dd85d5e4985b7f1e79fa5a733fe91c18b5f9b4a1", "alt": "Three panels. (a) A triangle: A goes to B by f, A goes down to X by p, B goes down to X by q. (b) A helix that winds three times above a circle, with an arrow down to the circle. (c) A closed curve that goes twice round above a circle, with an arrow down labelled z goes to z squared."}</metadata>
+<metadata id="m3-figure">{"name": "f6-cat-slice", "source": "figs/F6/f6-cat-slice.py", "function": "slice_", "labels": ["fig:cat-slice"], "sha256": "cabb774e3b769ce7179cab8e190b964da3033d990eead88a10bbf6404e0b541f", "alt": "Three panels. (a) A triangle: A goes to B by f, A goes down to X by p, B goes down to X by q. (b) A helix that winds three times above a circle, with an arrow down to the circle. (c) A closed curve that goes twice round above a circle, with an arrow down labelled z goes to z squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -183,15 +183,15 @@
 <use xlink:href="#glyph-3-0" x="220.112" y="78.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="177.275" y="55.001"/>
+<use xlink:href="#glyph-0-5" x="177.275" y="59.646"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="180.688" y="51.641"/>
-<use xlink:href="#glyph-3-2" x="183.465" y="51.641"/>
+<use xlink:href="#glyph-3-1" x="180.688" y="56.286"/>
+<use xlink:href="#glyph-3-2" x="183.465" y="56.286"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="186.989" y="51.641"/>
-<use xlink:href="#glyph-3-4" x="188.357" y="51.641"/>
+<use xlink:href="#glyph-3-3" x="186.989" y="56.286"/>
+<use xlink:href="#glyph-3-4" x="188.357" y="56.286"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="157.486" y="104.397"/>

@@ -10,11 +10,8 @@ where $r$ is the rank of $D$. A summand $R/(d_i)$ with $d_i$ a unit is $0$.
 
 This section runs the algorithm by hand on five matrices. We use the elementary operations of A4, which give a matrix equivalent to the first in the sense of @def:snf-equivalent: swap two rows or two columns, add a multiple of one row (or column) to another, and multiply a row or a column by a unit. We write $R_i$ for row $i$ and $C_j$ for column $j$, so that $R_2 - 4R_1$ means "subtract $4$ times row $1$ from row $2$". The product of the row moves, applied to $I_n$ in the same order, is $P$, and the product of the column moves, applied to $I_k$, is $Q$. Keep the two lists apart, since row moves and column moves act on different sides.
 
-To check a result, use @prop:snf-minors. Let $\Delta_j(A)$ be a gcd of the $j \times j$ minors of $A$. Then $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, so $d_1 \sim \Delta_1$ and $d_j \sim \Delta_j / \Delta_{j-1}$ while $\Delta_{j-1} \neq 0$. @fig:pidm-opening shows the first run.
+To check a result, use @prop:snf-minors. Let $\Delta_j(A)$ be a gcd of the $j \times j$ minors of $A$. Then $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, so $d_1 \sim \Delta_1$ and $d_j \sim \Delta_j / \Delta_{j-1}$ while $\Delta_{j-1} \neq 0$. @fig:pidm-opening shows the first run, on the matrix of @ex:pidm-diag-246.
 
-::: figure fig:pidm-opening {fig=a6-pidm-opening width=0.95}
-The six moves that take $\operatorname{diag}(2, 4, 6)$ to its Smith normal form $\operatorname{diag}(2, 2, 12)$. Each arrow is labelled by its move: a move on rows multiplies on the left, a move on columns on the right. The gcd of the $2 \times 2$ minors is $4$ before and after, and the determinant changes only in sign.
-:::
 
 ## Three integer matrices
 

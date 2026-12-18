@@ -1,0 +1,5 @@
+title: LU factorization, pivoting and Cholesky
+budget: 28
+concepts: [blocked-algorithm, blas, schur-complement, rook-pivoting, ldlt-factorization, bunch-kaufman-pivoting, condition-estimator]
+figures: [c3-luc-growth-wilkinson, c3-luc-wilkinson-solve, c3-luc-blocked, c3-luc-growth-random, c3-luc-hager, c3-luc-refinement]
+sources: [higham2002, golubvanloan2013, trefethenbau1997, wilkinson1961, turing1948, benoit1924, bunch1977, dongarra1990, hager1984, higham1988, trefethenschreiber1990, carsonhigham2018, gould1991, foster1997, moler1967, ashcraft1998, edelman1992]

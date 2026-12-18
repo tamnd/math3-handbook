@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-murec-code-tree.py in Vietnamese.
+'$\texttt{prec}$': '$\texttt{prec}$'
+'$\texttt{pair}$': '$\texttt{pair}$'
+'$\texttt{comp}$': '$\texttt{comp}$'
+'$\texttt{left}$': '$\texttt{left}$'
+'$\texttt{right}$': '$\texttt{right}$'
+'$\texttt{succ}$': '$\texttt{succ}$'
+'Code.id': 'Code.id'
+'$\texttt{eval}\ (\texttt{Nat.pair 3 4} = 19) = 7$': '$\texttt{eval}\ (\texttt{Nat.pair 3 4} = 19) = 7$'

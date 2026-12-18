@@ -1,0 +1,12 @@
+key: kaniel1966
+type: article
+authors: [Shmuel Kaniel]
+title: Estimates for some computational techniques in linear algebra
+journal: Mathematics of Computation
+volume: 20
+number: 95
+year: 1966
+pages: 369-378
+doi: 10.1090/S0025-5718-1966-0234618-4
+open: false
+note: The first bounds by Chebyshev polynomials for the error of the Ritz values of the Lanczos method and of conjugate gradients.

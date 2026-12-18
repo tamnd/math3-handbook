@@ -40,10 +40,12 @@ ALT = ("Two panels. Left: the graph of x cubed minus 15 x minus 4, an S-shaped c
 
 @figure("a5-kumm-opening", size=(FULL, 2.5), panels=2, share=False, ratios=(1.15, 1), alt=ALT)
 def opening(a, b):
-    a.axes(-4.6, 4.8, -3.2, 3.6, xlabel="x", ylabel="y", xticks=(-4, -2, 2, 4), yticks=(), zero="0")
+    a.axes(-4.6, 4.8, -3.2, 3.6, xlabel="x", ylabel="y", xticks=(-2, 2), yticks=(), zero="")
     a.function(lambda x: f(x) / 10, -4.4, 4.62, n=300, ymax=3.6)
     for r in ROOTS:
         a.point((r, 0), color="accent", r=2.2)
+    # Ticks at -4, 0 and 4 would sit under the roots and the curve; label the root 4 where the curve leaves room.
+    a.label((4, 0), "4", pos="above left", size="footnotesize")
     a.label((1.4, -2.9), r"y = (x^3 - 15x - 4)/10", pos="right", size="footnotesize")
     a.caption = r"three real roots"
 

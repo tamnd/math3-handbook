@@ -1,0 +1,10 @@
+key: golubmeurant2010
+type: book
+authors: [Gene H. Golub, Gérard Meurant]
+title: Matrices, Moments and Quadrature with Applications
+publisher: Princeton University Press
+series: Princeton Series in Applied Mathematics
+year: 2010
+doi: 10.1515/9781400833887
+open: false
+note: The links between the Lanczos method, orthogonal polynomials and Gauss quadrature, with bounds for quadratic forms u^T f(A) u.

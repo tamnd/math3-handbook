@@ -9,6 +9,7 @@ next. The tape shown is the configuration 10 right 11 of the run of Succ on 1011
 from f5kit import SUCC, box, tape_row, tm_run, tm_uqv
 
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import text_size
 
 RUN = tm_run(SUCC, "right", "1011")
 assert tm_uqv(RUN[2]) == "10 right 11"
@@ -29,9 +30,10 @@ def machine(c):
     hx = x0 + HEAD * cw + cw / 2
     c.polygon([(hx, 0.6), (hx - 0.12, 0.42), (hx + 0.12, 0.42)], fill="accent", color="accent")
     c.segment((hx, 0.42), (hx, 0.2), color="ink", width=0.6)
-    box(c, hx - 0.85, -0.45, hx + 0.85, 0.2, r"\text{state } \mathit{right}", accent=True, math=True)
-    c.text((x0 + len(CELLS) * cw + 0.55, 0.83), "tape: cells without end, all but finitely many blank",
-           pos="right", size="small")
-    c.text((hx + 0.25, 0.5), "head: reads and writes one cell", pos="right", size="small")
-    c.text((hx + 1.0, -0.05), "finite control: one of finitely many states;", pos="right", size="small")
-    c.text((hx + 1.0, -0.3), "a step reads, writes, moves L or R, changes state", pos="right", size="small")
+    box(c, hx - 1.0, -0.45, hx + 1.0, 0.2, r"\text{state } \mathit{right}", accent=True, math=True)
+    for p, words in (((x0 - 0.45, 1.3), "tape: cells without end, all but finitely many blank"),
+                     ((hx + 0.25, 0.5), "head: reads and writes one cell"),
+                     ((hx + 1.15, 0.0), "finite control: one of finitely many states;"),
+                     ((hx + 1.15, -0.36), "a step reads, writes, moves L or R, changes state")):
+        w, h = text_size(words, "small")   # a fifth more room, for the longer translations
+        c.text(p, words, pos="right", size="small", box=(1.2 * w, h))

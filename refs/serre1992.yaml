@@ -1,0 +1,9 @@
+key: serre1992
+type: book
+authors: [Jean-Pierre Serre]
+title: Topics in Galois Theory
+publisher: Jones and Bartlett
+series: Research Notes in Mathematics
+year: 1992
+open: false
+note: Lecture notes on the inverse Galois problem. Chapter 3 proves Hilbert's irreducibility theorem, and later chapters treat the rigidity method.

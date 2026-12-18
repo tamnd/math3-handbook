@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.78pt" height="169.19pt" viewBox="0 0 363.78 169.19">
 <!-- figure a5-sepn-normal from figs/A5/a5-sepn-normal.py, function normal; fig:sepn-normal -->
-<metadata id="m3-figure">{"name": "a5-sepn-normal", "source": "figs/A5/a5-sepn-normal.py", "function": "normal", "labels": ["fig:sepn-normal"], "sha256": "0aaca5500290ad582ea31d5e70bfc936cc9f4e0245d43a52cb33a60aa86704e9", "alt": "Two copies of the complex plane with the three cube roots of 2: theta on the positive real axis, omega theta up and to the left, omega squared theta down and to the left. Left, for Q of the cube root of 2: the real axis is drawn heavy, theta is a filled dot and the two other roots are hollow grey dots. Right, for Q of the cube root of 2 and omega: all three roots are filled dots."}</metadata>
+<metadata id="m3-figure">{"name": "a5-sepn-normal", "source": "figs/A5/a5-sepn-normal.py", "function": "normal", "labels": ["fig:sepn-normal"], "sha256": "ccc503d01ce13daff6b81ca0a54cf65544a2f8cade2f9f81da0eee4b22591a9c", "alt": "Two copies of the complex plane with the three cube roots of 2: theta on the positive real axis, omega theta up and to the left, omega squared theta down and to the left. Left, for Q of the cube root of 2: the real axis is drawn heavy, theta is a filled dot and the two other roots are hollow grey dots. Right, for Q of the cube root of 2 and omega: all three roots are filled dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,19 +99,19 @@
 <use xlink:href="#glyph-1-5" x="136.15" y="77.84"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-6" x="48.383" y="27.397"/>
+<use xlink:href="#glyph-1-6" x="29.724" y="27.397"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-5" x="53.987" y="27.397"/>
+<use xlink:href="#glyph-1-5" x="35.328" y="27.397"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-6" x="48.383" y="144.633"/>
+<use xlink:href="#glyph-1-6" x="26.462" y="144.633"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-0" x="53.987" y="141.286"/>
+<use xlink:href="#glyph-3-0" x="32.066" y="141.286"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-5" x="57.249" y="144.633"/>
+<use xlink:href="#glyph-1-5" x="35.328" y="144.633"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="78.869" y="161.278"/>
@@ -164,19 +164,19 @@
 <use xlink:href="#glyph-1-5" x="333.209" y="77.756"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="245.583" y="27.172"/>
+<use xlink:href="#glyph-1-6" x="226.643" y="27.172"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="251.187" y="27.172"/>
+<use xlink:href="#glyph-1-5" x="232.247" y="27.172"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="245.583" y="144.689"/>
+<use xlink:href="#glyph-1-6" x="223.38" y="144.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="251.187" y="141.343"/>
+<use xlink:href="#glyph-3-0" x="228.984" y="141.343"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="254.449" y="144.689"/>
+<use xlink:href="#glyph-1-5" x="232.247" y="144.689"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="275.689" y="161.278"/>

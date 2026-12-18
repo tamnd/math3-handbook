@@ -1,0 +1,9 @@
+key: kleene1952
+type: book
+authors: [S. C. Kleene]
+last_names: [Kleene]
+title: Introduction to Metamathematics
+publisher: North-Holland
+year: 1952
+open: false
+note: The standard text of recursive function theory for decades. It treats the partial recursive functions, the T predicate and the normal form, and introduces the names Church's thesis and Turing's thesis.

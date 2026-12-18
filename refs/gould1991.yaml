@@ -1,0 +1,12 @@
+key: gould1991
+type: article
+authors: [Nick Gould]
+title: On growth in Gaussian elimination with complete pivoting
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 12
+number: 2
+year: 1991
+pages: 354-361
+doi: 10.1137/0612025
+open: false
+note: A matrix of order 13 whose growth factor under complete pivoting is larger than 13, found by numerical optimization, against the conjecture that the growth is at most n.

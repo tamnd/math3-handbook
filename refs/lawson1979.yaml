@@ -1,0 +1,12 @@
+key: lawson1979
+type: article
+authors: [Charles L. Lawson, Richard J. Hanson, David R. Kincaid, Fred T. Krogh]
+title: Basic linear algebra subprograms for Fortran usage
+journal: ACM Transactions on Mathematical Software
+volume: 5
+number: 3
+year: 1979
+pages: 308-323
+doi: 10.1145/355841.355847
+open: false
+note: The level-1 BLAS, the vector operations such as the dot product and the update y = αx + y.

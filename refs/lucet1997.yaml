@@ -1,0 +1,12 @@
+key: lucet1997
+type: article
+authors: [Yves Lucet]
+title: Faster than the fast Legendre transform, the linear-time Legendre transform
+journal: Numerical Algorithms
+volume: 16
+number: 2
+year: 1997
+pages: 171-185
+doi: 10.1023/A:1019191114493
+open: false
+note: Computes the discrete conjugate of a function on a grid in linear time, from the lower convex hull of its graph and a merge of slopes.

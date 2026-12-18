@@ -1,7 +1,7 @@
 ---
 title: Macro và lưu đồ
 source: content/F5-computability/01-register-machines/04-rgm-macros.md
-source_hash: "6617f38b"
+source_hash: "13f01e93"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một *chương trình macro* là một danh sách được đánh số các dò
 
 Như với các lệnh, một bước nhảy của một dòng tới một số không phải là số thứ tự của một dòng làm chương trình macro dừng, và dòng $\mathrm{halt}$ cũng vậy. Chương trình mà một dòng gọi chỉ thấy các thanh ghi riêng của nó, nên nó không thể thay đổi các thanh ghi của chương trình macro ngoại trừ $R_s$. Ta gọi nó là một chương trình con.
 
-Phần khai triển của mỗi macro dùng các thanh ghi mà chương trình macro không nêu tên. Cho $m$ là thanh ghi lớn nhất mà chương trình macro nêu tên, bên ngoài các chương trình mà nó gọi. Phần khai triển lấy $z = m + 1$, thanh ghi mà không lệnh nào làm tăng, để $\mathrm{dec}(z, k)$ là “đi tới $k$”, và $t = m + 2$ làm thanh ghi nháp để sao chép. Mỗi dòng gọi lấy một khối thanh ghi mới riêng $u_0, u_1, \dots, u_q$ sau các thanh ghi này, mỗi thanh ghi cho một thanh ghi của chương trình con và của đầu vào của nó.
+Phần khai triển của mỗi macro dùng các thanh ghi mà chương trình macro không nêu tên. Cho $m$ là thanh ghi lớn nhất mà chương trình macro nêu tên, bên ngoài các chương trình mà nó gọi, hoặc là số đầu vào của nó nếu số này lớn hơn. Một thanh ghi đầu vào chứa đầu vào của nó ngay cả khi không dòng nào nêu tên nó, nên nó không thể dùng làm một thanh ghi mới. Phần khai triển lấy $z = m + 1$, thanh ghi mà không lệnh nào làm tăng, để $\mathrm{dec}(z, k)$ là “đi tới $k$”, và $t = m + 2$ làm thanh ghi nháp để sao chép. Mỗi dòng gọi lấy một khối thanh ghi mới riêng $u_0, u_1, \dots, u_q$ sau các thanh ghi này, mỗi thanh ghi cho một thanh ghi của chương trình con và của đầu vào của nó.
 
 - $\mathrm{goto}\ k$ trở thành $\mathrm{dec}(z, k)$.
 - $\mathrm{clear}(r)$ trở thành hai lệnh: $\mathrm{dec}(r, \cdot)$ nhảy ra khỏi khối khi $R_r = 0$, và $\mathrm{dec}(z, \cdot)$ quay lại nó.
@@ -37,7 +37,7 @@ Khối của một macro tốn nhiều hơn một bước. Nếu $R_r$ chứa $x
 Bản thân việc khai triển là một thuật toán, một thuật toán mà đầu ra là một chương trình. Nó thay mỗi dòng bởi khối của dòng đó, rồi tính vị trí bắt đầu của mỗi khối, rồi gửi mỗi bước nhảy tới một dòng tới vị trí bắt đầu của khối của dòng đó.
 
 ::: algorithm alg:rgm-expand (Khai triển một chương trình macro)
-1. đầu vào: một chương trình macro $L_1, \dots, L_n$, nêu tên các thanh ghi $R_0, \dots, R_m$
+1. đầu vào: một chương trình macro $L_1, \dots, L_n$; cho $m$ là thanh ghi lớn nhất mà nó nêu tên, hoặc là số đầu vào của nó nếu số này lớn hơn
 2. $z \leftarrow m + 1$, $t \leftarrow m + 2$, và cho các thanh ghi mới của các lời gọi bắt đầu tại $m + 3$
 3. với $j = 1, \dots, n$: cho $B_j$ là khối của $L_j$, với các bước nhảy tới các dòng của chương trình macro được đánh dấu như vậy và các bước nhảy bên trong khối được đánh dấu bởi vị trí của chúng trong khối
 4. $a_1 \leftarrow 1$, và $a_{j + 1} \leftarrow a_j + |B_j|$ với $j = 1, \dots, n$, để $B_j$ bắt đầu tại lệnh $a_j$
@@ -46,7 +46,7 @@ Bản thân việc khai triển là một thuật toán, một thuật toán mà
 7. trả về chương trình $B_1 B_2 \dots B_n$
 :::
 
-Hàm `Expand` của gói thực hiện thuật toán này, với `clearBlock`, `copyBlock` và `callBlock` cho các khối của bước 3.
+Hàm `ExpandK` của gói thực hiện thuật toán này khi số đầu vào được cho trước, với `clearBlock`, `copyBlock` và `callBlock` cho các khối của bước 3. `Expand` là trường hợp không có đầu vào nào ngoài các thanh ghi được nêu tên.
 
 ::: proposition prop:rgm-macro (Macro)
 1. Với mọi chương trình macro $M$, chương trình $\operatorname{Expand}(M)$ của @alg:rgm-expand có cùng các lần chạy trên các thanh ghi của $M$. Trên mọi đầu vào, nó dừng đúng khi $M$ dừng, và khi đó các thanh ghi mà $M$ nêu tên chứa cùng các số trong cả hai.

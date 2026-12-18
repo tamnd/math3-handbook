@@ -1,0 +1,12 @@
+key: bunch1977
+type: article
+authors: [James R. Bunch, Linda Kaufman]
+title: Some stable methods for calculating inertia and solving symmetric linear systems
+journal: Mathematics of Computation
+volume: 31
+number: 137
+year: 1977
+pages: 163-179
+doi: 10.1090/S0025-5718-1977-0428694-0
+open: true
+note: The pivoting with blocks of order 1 and 2 and the constant (1 + √17)/8 for the LDLᵀ factorization of a symmetric indefinite matrix.
