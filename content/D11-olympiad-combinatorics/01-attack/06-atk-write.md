@@ -51,6 +51,9 @@ The set $\{1, 2, \dots, n\}$ can be split into two sets with the same sum if and
 Now let $n = 4q + 3$ with $q \ge 0$. Put 1 and 2 into $A$ and 3 into $B$; both get the sum 3. Cut the rest, $\{4, \dots, n\}$, into the $q$ blocks $\{a, \dots, a + 3\}$ with $a = 4, 8, \dots, n - 3$, and split each block as before. Again the sums of $A$ and $B$ are equal.
 :::
 
+::: lean prop:atk-equal-split
+:::
+
 @fig:atk-split shows the construction for $n = 8$ and $n = 11$.
 
 ::: figure fig:atk-split {fig=d11-atk-split}

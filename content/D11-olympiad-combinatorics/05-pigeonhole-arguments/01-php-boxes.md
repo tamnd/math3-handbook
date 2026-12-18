@@ -36,6 +36,9 @@ $$ 90 + 91 + \dots + 99 = 945 . $$
 That gives $945 - 10 + 1 = 936$ boxes for 1023 objects. So two different subsets $S$ and $T$ have the same sum. Remove the common elements: the sets $S \setminus T$ and $T \setminus S$ are disjoint, and their sums are equal, since we took the same numbers from both sums. If $S \setminus T$ were empty, then $S$ would be a part of $T$, and $T \setminus S$ would be a nonempty set of positive numbers with sum 0, since $S \ne T$. That is impossible, so $S \setminus T$ is not empty, and in the same way $T \setminus S$ is not empty.
 :::
 
+::: lean prop:php-equal-sums
+:::
+
 The last step matters. Two subsets with equal sums may overlap, and the problem asks for disjoint ones. Removing the common part keeps the sums equal and keeps both sets nonempty.
 
 ## The proof as a program

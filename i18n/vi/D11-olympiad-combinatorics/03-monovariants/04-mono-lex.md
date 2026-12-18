@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự từ điển"
 source: content/D11-olympiad-combinatorics/03-monovariants/04-mono-lex.md
-source_hash: "7cc3f374"
+source_hash: "a8f4d33c"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Ta dùng [[proof-by-induction|quy nạp]] theo $k$. Với $k = 1$, các danh sá
 Cho $k \ge 1$, giả sử khẳng định đúng cho các danh sách độ dài $k$, và giả sử $t_1 > t_2 > \cdots$ là một dãy giảm vô hạn trong $\mathbb{N}^{k+1}$. Viết $a_n$ cho phần tử đầu tiên của $t_n$. Nếu $a_{n+1} > a_n$ với một $n$ nào đó, thì $t_{n+1} > t_n$, vì phần tử đầu tiên quyết định. Vậy $a_1 \ge a_2 \ge a_3 \ge \cdots$. Một dãy số tự nhiên không bao giờ tăng chỉ có thể giảm hữu hạn lần, mỗi lần ít nhất 1, nên sau một chỉ số $N$ nào đó mọi $a_n$ đều bằng nhau.
 
 Từ $N$ trở đi, các danh sách $t_N > t_{N+1} > \cdots$ trùng nhau ở phần tử đầu tiên. Hai danh sách như vậy so sánh với nhau như $k$ phần tử cuối của chúng so sánh với nhau. Vậy $k$ phần tử cuối tạo thành một dãy giảm vô hạn trong $\mathbb{N}^k$. Điều này mâu thuẫn với khẳng định cho $k$, và do đó khẳng định đúng cho $k + 1$.
+:::
+
+::: lean thm:mono-lex-wellfounded
 :::
 
 Với định lý này, nửa đầu của chứng minh của @thm:mono-stops dùng được cho các danh sách. Nếu một nước đi luôn làm giảm một danh sách số tự nhiên theo thứ tự từ điển, mọi dãy nước đi đều dừng. Cái túi trở nên rỗng, bất kể các nước đi.

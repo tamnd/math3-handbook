@@ -20,6 +20,9 @@ We use induction on the number $n$ of players. A tournament with one player is a
 If $v \to p_1$, then $v, p_1, \dots, p_{n-1}$ is a path. If $p_{n-1} \to v$, then $p_1, \dots, p_{n-1}, v$ is a path. In the remaining case $p_1 \to v$ and $v \to p_{n-1}$. Let $i$ be the largest index with $p_i \to v$. Then $i < n - 1$, and $v$ beats $p_{i+1}$ by the choice of $i$. So $p_1, \dots, p_i, v, p_{i+1}, \dots, p_{n-1}$ is a path through all $n$ players.
 :::
 
+::: lean thm:ogr-redei
+:::
+
 The proof uses only one place where the arrows change direction: a player $p_i$ that beats $v$, followed by a player $p_{i+1}$ that loses to $v$. Any such place will do, and @fig:ogr-insert finds one by halving.
 
 ::: figure fig:ogr-insert {fig=d11-ogr-insert}

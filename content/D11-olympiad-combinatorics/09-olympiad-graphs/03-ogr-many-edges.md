@@ -17,6 +17,9 @@ No vertex is joined to both $u$ and $v$, since such a vertex would close a trian
 $$ e \le \frac{(n - 2)^2}{4} + n - 1 = \frac{n^2 - 4n + 4 + 4n - 4}{4} = \frac{n^2}{4} . $$
 :::
 
+::: lean prop:ogr-triangle
+:::
+
 For even $n$ the bound is attained by the [[complete-bipartite-graph|complete bipartite graph]] $K_{n/2, n/2}$. It has no triangle, because its two sides have no edges inside them, and a triangle would need two of its three vertices on one side. @fig:ogr-triangle-free shows this graph for $n = 8$, and the step of the proof.
 
 ::: figure fig:ogr-triangle-free {fig=d11-ogr-triangle-free}

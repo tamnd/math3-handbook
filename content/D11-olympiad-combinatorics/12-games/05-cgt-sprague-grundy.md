@@ -50,6 +50,9 @@ A position $x$ is a P-position exactly when $\mathcal{G}(x) = 0$.
 Let $P$ be the set of positions of value 0. If $\mathcal{G}(x) = 0$, then by fact 2 no option has value 0, so no move leads from $P$ to $P$. If $\mathcal{G}(x) > 0$, then by fact 1 some option has value 0, and a move leads into $P$. By the argument of Section 1, $P$ is the set of P-positions.
 :::
 
+::: lean lem:cgt-grundy-zero
+:::
+
 ## The theorem
 
 ::: theorem thm:cgt-sprague-grundy (The Sprague-Grundy theorem)

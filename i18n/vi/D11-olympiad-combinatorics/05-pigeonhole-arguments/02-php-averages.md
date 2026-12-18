@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/02-php-averages.md
-source_hash: "84a0ed35"
+source_hash: "49032ce5"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $P_0 = 0$ và $P_k = a_0 + \dots + a_{k-1}$ với $k \ge 1$, trong đó $a_{
 Gọi $L$ là giá trị nhỏ nhất trong $P_0, \dots, P_{n-1}$, và gọi $s$ là chỉ số cuối cùng trong $0, \dots, n-1$ với $P_s = L$. Với $s + m \le n - 1$ ta có $P_{s+m} \ge L$, và $P_{s+m} \ne L$ vì $s$ là chỉ số cuối cùng có giá trị $L$. Với $s + m \ge n$ ta có $P_{s+m} = P_{s+m-n} + 1 \ge L + 1$. Vậy $P_{s+m} > P_s$ trong cả hai trường hợp, và $s$ là một điểm xuất phát tốt.
 
 Cho $t$ trong $0, \dots, n-1$ là một điểm xuất phát tốt bất kỳ. Với $t < j \le n - 1$ ta có $P_j > P_t$. Với $0 \le j < t$ ta có $P_j + 1 = P_{j+n} > P_t$, và vì đây là các số nguyên, $P_j \ge P_t$. Vậy $P_t$ là giá trị nhỏ nhất $L$, và không chỉ số nào sau nó có giá trị $L$. Tức là, $t = s$.
+:::
+
+::: lean lem:php-cycle
 :::
 
 @fig:php-circle minh họa chứng minh. Đường đi của các tổng riêng đạt giá trị thấp nhất của nó hai lần. Từ lần thứ hai, mọi điểm về sau của đường đi nằm trên đường thấp, và sau một vòng đầy đủ đường đi kết thúc cao hơn lúc bắt đầu một bước.

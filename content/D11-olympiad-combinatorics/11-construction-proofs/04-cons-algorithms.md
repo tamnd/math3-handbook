@@ -27,6 +27,9 @@ Let $a \ge 1$ and $k \le 4$. The state $(a, 0, 0)$ of the boxes $B_k, B_{k+1}, B
 A type 1 move on $B_k$ gives $(a - 1, 2, 0)$. Now suppose the state is $(a - j, 2^j, 0)$ with $a - j \ge 1$. Use $2^j$ type 1 moves on $B_{k+1}$ to get $(a - j, 0, 2^{j+1})$. Then a type 2 move on $B_k$ swaps the last two boxes and gives $(a - j - 1, 2^{j+1}, 0)$. After $a - 1$ such rounds the state is $(0, 2^a, 0)$.
 :::
 
+::: lean lem:cons-double
+:::
+
 Let $P_1 = 2$ and $P_{j+1} = 2^{P_j}$, so $P_2 = 4$, $P_3 = 16$ and $P_4 = 65536$. The numbers $P_j$ are towers of 2s.
 
 ::: lemma lem:cons-tower (Towers)

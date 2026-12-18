@@ -60,6 +60,9 @@ First kind: $\sigma(j) = n$. Then $(j \, n)$ is a cycle of $\sigma$, and $\sigma
 Second kind: $\sigma(j) \ne n$. Take $n$ out of its cycle: let $\tau(i) = \sigma(i)$ for $i \ne \sigma^{-1}(n)$, and $\tau(\sigma^{-1}(n)) = j$. The cycle of $n$ has length at least 3, so $\tau$ is a derangement of $[n - 1]$. Conversely, from a derangement $\tau$ of $[n - 1]$ we get $\sigma$ back by putting $n$ into the cycle of $j$, directly before $j$: $\sigma(\tau^{-1}(j)) = n$, $\sigma(n) = j$, and $\sigma(i) = \tau(i)$ for the other $i$. Then $\sigma(j) = \tau(j) \ne n$, so $\sigma$ is of the second kind, and the two maps are inverse to each other. So there are $D_{n-1}$ derangements of this kind.
 :::
 
+::: lean prop:bij-derangement-recurrence
+:::
+
 For example, $D_2 = 1 \cdot (0 + 1) = 1$, $D_3 = 2 \cdot (1 + 0) = 2$ and $D_4 = 3 \cdot (2 + 1) = 9$. The recurrence of D1 follows from this one. Subtract $n D_{n-1}$ from both sides:
 $$ D_n - n D_{n-1} = -\bigl( D_{n-1} - (n - 1) D_{n-2} \bigr) . $$
 So the difference $D_n - n D_{n-1}$ changes its sign at each step and keeps its size. It starts at $D_1 - D_0 = -1$, so $D_n = n D_{n-1} + (-1)^n$, which is @prop:ie-derangement-step. The bijection also follows the sign of a permutation, and @exr:bij-even-derangements uses it to compare the even and the odd derangements.

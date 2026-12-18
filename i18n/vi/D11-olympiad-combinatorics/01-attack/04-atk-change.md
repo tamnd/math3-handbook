@@ -1,7 +1,7 @@
 ---
 title: "Thay đổi bài toán"
 source: content/D11-olympiad-combinatorics/01-attack/04-atk-change.md
-source_hash: "5b47c85a"
+source_hash: "cf47b5a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Như một mệnh đề về tính chia hết, điều này đòi ta đếm các
 Cho các số nguyên là $m + 1, m + 2, \dots, m + k$. Nếu một trong số chúng bằng 0, tích bằng 0, chia hết cho $k!$. Nếu tất cả đều dương, thì $m \ge 0$ và
 $$ (m + 1)(m + 2) \cdots (m + k) = k! \cdot \frac{(m + k)!}{m! \, k!} = k! \binom{m + k}{k} . $$
 [[binomial-coefficient|Hệ số nhị thức]] $\binom{m+k}{k}$ đếm các tập con cỡ $k$ của một tập có $m + k$ phần tử, nên nó là một số nguyên, và tích chia hết cho $k!$. Nếu mọi số nguyên đều âm, tích bằng $(-1)^k$ nhân với tích các giá trị tuyệt đối của chúng, là $k$ số nguyên dương liên tiếp.
+:::
+
+::: lean prop:atk-consecutive-product
 :::
 
 Phép chuyển đổi đã biến một câu hỏi về thừa số thành sự kiện rằng một số đếm là một số tự nhiên. Khuôn mẫu này lặp lại trong Chương 6 và 7: một số là số nguyên, hay chẵn, hay chia hết cho $p$, vì nó đếm các đối tượng đi theo nhóm 1, 2 hay $p$.

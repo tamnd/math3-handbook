@@ -1,7 +1,7 @@
 ---
 title: Điểm lưới
 source: content/D11-olympiad-combinatorics/10-combinatorial-geometry/05-cgeo-lattice.md
-source_hash: "cfa50de1"
+source_hash: "8d52f123"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Một điểm lưới $(a, b) \ne (0, 0)$ nhìn thấy được từ gốc tọa
 
 ::: proof
 Theo @lem:cgeo-segment, đoạn thẳng từ gốc tọa độ đến $(a, b)$ chứa $\gcd(a, b) + 1$ điểm lưới. Hai đầu mút của nó là hai trong số đó, nên đoạn thẳng mở chứa $\gcd(a, b) - 1$ cây. Số này bằng không đúng khi $\gcd(a, b) = 1$.
+:::
+
+::: lean prop:cgeo-visible
 :::
 
 ::: example ex:cgeo-hidden-block (Một khối bị che)

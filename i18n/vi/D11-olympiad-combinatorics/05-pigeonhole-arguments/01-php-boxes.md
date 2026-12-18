@@ -1,7 +1,7 @@
 ---
 title: "Lại là những chiếc hộp"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/01-php-boxes.md
-source_hash: "71b4601a"
+source_hash: "5df7c9b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Từ một tập bất kỳ gồm mười số có hai chữ số khác nhau, c�
 Các đối tượng là $2^{10} - 1 = 1023$ tập con khác rỗng của mười số. Hộp của một tập con là tổng của nó. Một số có hai chữ số ít nhất là 10, và mười số nhiều nhất là $90, 91, \dots, 99$, nên mọi tổng nằm giữa 10 và
 $$ 90 + 91 + \dots + 99 = 945 . $$
 Như vậy có $945 - 10 + 1 = 936$ hộp cho 1023 đối tượng. Vậy có hai tập con khác nhau $S$ và $T$ có cùng tổng. Bỏ đi các phần tử chung: các tập $S \setminus T$ và $T \setminus S$ rời nhau, và tổng của chúng bằng nhau, vì ta đã lấy đi cùng các số khỏi cả hai tổng. Nếu $S \setminus T$ rỗng, thì $S$ là một phần của $T$, và $T \setminus S$ sẽ là một tập khác rỗng các số dương có tổng 0, vì $S \ne T$. Điều đó là không thể, nên $S \setminus T$ khác rỗng, và tương tự $T \setminus S$ khác rỗng.
+:::
+
+::: lean prop:php-equal-sums
 :::
 
 Bước cuối cùng là quan trọng. Hai tập con có tổng bằng nhau có thể giao nhau, và bài toán đòi hỏi hai tập rời nhau. Bỏ đi phần chung giữ cho các tổng bằng nhau và giữ cho cả hai tập khác rỗng.

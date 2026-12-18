@@ -8,6 +8,9 @@ Dominoes and bars are the first members of a large family. S. W. Golomb named th
 A **polyomino** is a finite nonempty set of cells that is connected: any two of its cells are joined by a sequence of its cells in which consecutive cells have a common side. A polyomino of $k$ cells is a $k$-omino.
 :::
 
+::: lean def:tile-polyomino
+:::
+
 Two polyominoes count as the same shape when a move, a rotation or a reflection takes one to the other. There is one monomino, the single cell, and one domino. There are two trominoes, the straight bar of three cells and the L-tromino. There are five tetrominoes: the bar of four, the $2 \times 2$ square, the T, the L and the S. There are twelve pentominoes. The number of $k$-ominoes grows fast with $k$, and no formula for it is known.
 
 ## L-trominoes on a board of side a power of 2

@@ -1,7 +1,7 @@
 ---
 title: "Phép đối hợp"
 source: content/D11-olympiad-combinatorics/07-bijections/03-bij-involutions.md
-source_hash: "4567e8dc"
+source_hash: "fa62a4b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Cho $\sigma$ là một hoán vị không điểm cố định của $[n]$, và �
 Loại thứ nhất: $\sigma(j) = n$. Khi đó $(j \, n)$ là một chu trình của $\sigma$, và $\sigma$ thu hẹp trên $n - 2$ phần tử còn lại là một hoán vị không điểm cố định của chúng. Ngược lại, một hoán vị không điểm cố định của $[n] \setminus \{j, n\}$ cùng với chu trình $(j \, n)$ là một hoán vị không điểm cố định loại này. Vậy có $D_{n-2}$ hoán vị như vậy.
 
 Loại thứ hai: $\sigma(j) \ne n$. Lấy $n$ ra khỏi chu trình của nó: đặt $\tau(i) = \sigma(i)$ với $i \ne \sigma^{-1}(n)$, và $\tau(\sigma^{-1}(n)) = j$. Chu trình của $n$ có độ dài ít nhất 3, nên $\tau$ là một hoán vị không điểm cố định của $[n - 1]$. Ngược lại, từ một hoán vị không điểm cố định $\tau$ của $[n - 1]$ ta lấy lại $\sigma$ bằng cách chèn $n$ vào chu trình của $j$, ngay trước $j$: $\sigma(\tau^{-1}(j)) = n$, $\sigma(n) = j$, và $\sigma(i) = \tau(i)$ với các $i$ khác. Khi đó $\sigma(j) = \tau(j) \ne n$, nên $\sigma$ thuộc loại thứ hai, và hai ánh xạ là ngược của nhau. Vậy có $D_{n-1}$ hoán vị không điểm cố định loại này.
+:::
+
+::: lean prop:bij-derangement-recurrence
 :::
 
 Chẳng hạn, $D_2 = 1 \cdot (0 + 1) = 1$, $D_3 = 2 \cdot (1 + 0) = 2$ và $D_4 = 3 \cdot (2 + 1) = 9$. Hệ thức truy hồi của D1 suy ra từ hệ thức này. Trừ $n D_{n-1}$ khỏi cả hai vế:

@@ -30,6 +30,9 @@ By rows: a permutation with $k$ fixed points gives $k$ pairs, and $p_n(k)$ permu
 By columns: the permutations that fix $i$ are the permutations of the other $n - 1$ numbers, with $i$ kept in its place. There are $(n - 1)!$ of them. So the number of pairs is $n \cdot (n - 1)! = n!$.
 :::
 
+::: lean prop:dbc-fixed-points
+:::
+
 With $p_n(k) = \binom{n}{k} D_{n-k}$, the proposition is the identity $\sum_k k \binom{n}{k} D_{n-k} = n!$. A proof from a formula for $D_n$ is possible, but it is longer, and it hides why the answer is $n!$.
 
 ## The same count as an expectation

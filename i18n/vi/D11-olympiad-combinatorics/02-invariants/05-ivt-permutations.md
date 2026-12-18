@@ -1,7 +1,7 @@
 ---
 title: "Tính chẵn lẻ của một hoán vị"
 source: content/D11-olympiad-combinatorics/02-invariants/05-ivt-permutations.md
-source_hash: "b5105032"
+source_hash: "fb2d0d53"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Bản thân cặp $\{i, j\}$ chứa $a, b$ trong $p$ và $b, a$ trong $q$. Nó l
 Lấy một vị trí $k$ với $i < k < j$ và giá trị $c = p_k$. Trong $p$, các cặp $\{i, k\}$ và $\{k, j\}$ so sánh $a$ đứng trước $c$ và $c$ đứng trước $b$. Trong $q$, chúng so sánh $b$ đứng trước $c$ và $c$ đứng trước $a$. Nếu $c$ nằm giữa $a$ và $b$ về độ lớn, cả hai cặp đều là nghịch thế trong một danh sách và không cặp nào là nghịch thế trong danh sách kia, nên số đếm thay đổi $\pm 2$. Nếu $c$ nhỏ hơn cả hai hoặc lớn hơn cả hai, đúng một trong hai cặp là nghịch thế trong mỗi danh sách, và số đếm không thay đổi.
 
 Tổng thay đổi là $\pm 1$ cộng với một tổng các số hạng trong $\{-2, 0, 2\}$, nên nó là số lẻ.
+:::
+
+::: lean thm:ivt-swap-parity
 :::
 
 @fig:ivt-swap cho thấy phép đếm của chứng minh với một phép đổi chỗ.

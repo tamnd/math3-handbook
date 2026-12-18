@@ -1,7 +1,7 @@
 ---
 title: "Số dư và trọng số"
 source: content/D11-olympiad-combinatorics/02-invariants/03-ivt-remainders.md
-source_hash: "b014da16"
+source_hash: "4aeb80cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Với mọi xâu tạo ra từ MI bằng bốn quy tắc, số chữ cái I khô
 
 ::: proof
 Cho $n$ là số chữ cái I. Các quy tắc 1 và 4 không thay đổi $n$. Quy tắc 3 giảm $n$ đi 3. Quy tắc 2 nhân đôi $n$. Vậy $n \bmod 3$ không phải là một bất biến, nhưng tính chất “$n$ không chia hết cho 3” được mọi quy tắc giữ nguyên: nếu $3 \nmid n$, thì $3 \nmid n - 3$, và $3 \nmid 2n$ vì 3 là số nguyên tố và $3 \nmid 2$. MI có $n = 1$, nên mọi xâu tạo ra từ nó có $3 \nmid n$. MU có $n = 0$.
+:::
+
+::: lean prop:ivt-miu
 :::
 
 Bất biến ở đây là giá trị chân lý của một mệnh đề, “$3 \nmid n$”, chứ không phải một số. Bất kỳ hàm nào của trạng thái cũng dùng được, miễn là không nước đi nào làm thay đổi nó, ít nhất là trên các trạng thái có thể xảy ra.

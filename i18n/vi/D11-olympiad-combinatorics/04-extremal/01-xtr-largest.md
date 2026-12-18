@@ -1,7 +1,7 @@
 ---
 title: "Lấy cái lớn nhất"
 source: content/D11-olympiad-combinatorics/04-extremal/01-xtr-largest.md
-source_hash: "d201da9a"
+source_hash: "33c3b9a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Hai sự thật làm cho phương pháp của chương này hoạt động. Mộ
 1. Chọn một đại lượng đo các đối tượng: một kích thước, một độ dài, một khoảng cách, một số đếm.
 2. Kiểm tra rằng có một đối tượng làm cho đại lượng lớn nhất, hoặc nhỏ nhất. Điều này đúng khi có hữu hạn đối tượng, hoặc khi đại lượng nhận giá trị trong các số tự nhiên.
 3. Lấy một đối tượng cực hạn như vậy, và chứng minh rằng nó có tính chất đó. Chứng minh thường dùng là phản chứng: nếu đối tượng cực hạn không có tính chất đó, một thay đổi nhỏ sẽ cho một đối tượng có giá trị lớn hơn, hoặc nhỏ hơn.
+:::
+
+::: lean def:xtr-extremal-principle
 :::
 
 Phương pháp này được gọi là **nguyên lý cực hạn**. Bước 2 là bước mà người ta hay quên. Một lập luận lấy “phần tử lớn nhất” của một tập vô hạn các số thực không chứng minh được gì, vì phần tử lớn nhất có thể không tồn tại. Bước 1 là nơi chứa các ý tưởng. Cùng một bài toán có thể chịu khuất phục trước một lựa chọn đại lượng và kháng cự trước một lựa chọn khác, và phần lớn chương này nói về việc chọn đại lượng nào.

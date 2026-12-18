@@ -1,7 +1,7 @@
 ---
 title: "Trọng số và giá trị trung bình"
 source: content/D11-olympiad-combinatorics/06-counting-twice/03-dbc-weights.md
-source_hash: "9777fe1e"
+source_hash: "44b97a32"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \sum_{k=0}^{n} k \, p_n(k) = n! $$
 Theo hàng: một hoán vị có $k$ điểm cố định cho $k$ cặp, và có $p_n(k)$ hoán vị có $k$ điểm cố định. Vậy số cặp là $\sum_k k \, p_n(k)$.
 
 Theo cột: các hoán vị giữ cố định $i$ là các hoán vị của $n - 1$ số còn lại, với $i$ giữ nguyên chỗ. Có $(n - 1)!$ hoán vị như vậy. Vậy số cặp là $n \cdot (n - 1)! = n!$.
+:::
+
+::: lean prop:dbc-fixed-points
 :::
 
 Với $p_n(k) = \binom{n}{k} D_{n-k}$, mệnh đề là đẳng thức $\sum_k k \binom{n}{k} D_{n-k} = n!$. Một chứng minh từ một công thức cho $D_n$ là có thể, nhưng nó dài hơn, và nó che giấu lý do vì sao đáp số là $n!$.

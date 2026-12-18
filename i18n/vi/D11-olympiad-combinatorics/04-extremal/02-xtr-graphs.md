@@ -1,7 +1,7 @@
 ---
 title: "Các đối tượng cực hạn trong đồ thị"
 source: content/D11-olympiad-combinatorics/04-extremal/02-xtr-graphs.md
-source_hash: "827c7fa1"
+source_hash: "0edf9d30"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $G$ là một đồ thị với $\delta(G) = d \ge 2$. Khi đó $G$ có mộ
 
 ::: proof
 Lấy một đường đi dài nhất $v_0 v_1 \dots v_m$. Theo @lem:xtr-end, ít nhất $d$ láng giềng của $v_0$ nằm trong số $v_1, \dots, v_m$. Gọi $v_j$ là láng giềng có chỉ số lớn nhất. Chỉ số của $d$ láng giềng là $d$ số khác nhau từ 1 tới $j$, nên $j \ge d$. Các đỉnh $v_0, v_1, \dots, v_j$ cùng cạnh $v_j v_0$ tạo thành một chu trình độ dài $j + 1 \ge d + 1$. Đó là một chu trình vì $j \ge d \ge 2$, nên nó có ít nhất ba đỉnh.
+:::
+
+::: lean prop:xtr-long-cycle
 :::
 
 Cận này là tốt nhất có thể. Trong đồ thị đầy đủ $K_{d+1}$ mọi đỉnh có bậc $d$, và không chu trình nào có quá $d + 1$ đỉnh. Trường hợp $d = 2$ đáng được phát biểu: một đồ thị trong đó mọi đỉnh có bậc ít nhất 2 thì có một chu trình. Mệnh đề phản đảo của nó cho sự thật từ D1 Chương 11 rằng một cây có ít nhất hai đỉnh thì có một đỉnh bậc 1. Đầu mút của một đường đi dài nhất trong một cây là một đỉnh như vậy.

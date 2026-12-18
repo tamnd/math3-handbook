@@ -14,6 +14,9 @@ To prove that an object with a property exists, or that a configuration cannot e
 3. Take such an extremal object, and show that it has the property. The usual proof is by contradiction: if the extremal object did not have the property, a small change would give an object with a larger, or a smaller, value.
 :::
 
+::: lean def:xtr-extremal-principle
+:::
+
 The method is called the **extremal principle**. Step 2 is the one that people forget. An argument that takes "the largest" of an infinite set of real numbers proves nothing, since the largest may not exist. Step 1 is where the ideas are. The same problem may yield to one choice of quantity and resist another, and much of this chapter is about which quantity to choose.
 
 The principle is close to the monovariants of Chapter 3. There we ran a process and watched a quantity fall until it stopped. Here we jump straight to an object where the quantity is already least, and show that a step from it would lower the quantity further. Section 5 shows the same proof told in both ways.

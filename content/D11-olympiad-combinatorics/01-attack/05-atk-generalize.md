@@ -29,6 +29,9 @@ $$ \frac{1}{(n+1)^2} \le \frac{1}{n} - \frac{1}{n+1} = \frac{1}{n(n+1)} , $$
 which holds since $n(n+1) \le (n+1)^2$. So the bound holds for $n + 1$.
 :::
 
+::: lean prop:atk-inverse-squares
+:::
+
 The stronger statement was easier to prove, because the hypothesis was stronger. @fig:atk-strengthen compares the sums with the bound $2 - 1/n$. Finding the right strengthening takes some trying. Write the step you need, see what it asks of the hypothesis, and choose the hypothesis to fit; here the step needed $\frac{1}{(n+1)^2} \le g(n) - g(n+1)$, and $g(n) = 1/n$ was the simplest choice.
 
 ::: figure fig:atk-strengthen {fig=d11-atk-strengthen}

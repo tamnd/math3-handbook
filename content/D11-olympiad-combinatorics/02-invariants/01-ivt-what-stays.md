@@ -40,6 +40,9 @@ Let $f$ be an invariant of a process. If $t$ is reachable from $s$, then $f(t) =
 Let $s = s_0, s_1, \dots, s_k = t$ be the states along a sequence of moves from $s$ to $t$. We show $f(s_i) = f(s)$ by [[proof-by-induction|induction]] on $i$. For $i = 0$ it holds since $s_0 = s$. If $f(s_i) = f(s)$, then $f(s_{i+1}) = f(s_i) = f(s)$, since a move takes $s_i$ to $s_{i+1}$. For $i = k$ we get $f(t) = f(s)$.
 :::
 
+::: lean prop:ivt-unreachable
+:::
+
 The proof is the proof that a [[loop-invariant|loop invariant]] holds when the loop stops, as in D1 Chapter 16: think of a program whose loop makes one move per pass.
 
 For a small process we can draw the whole state graph. Put three coins on a table, and let a move turn over any two of them. The eight states are the strings of H and T, and @fig:ivt-state-graph shows the graph. A move changes the number of heads by $-2$, $0$ or $+2$, so the parity of the number of heads is an invariant. It splits the states into two groups of four, and the picture shows that inside each group every state can reach every other.

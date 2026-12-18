@@ -20,6 +20,9 @@ A part $q$ of $g(\lambda)$ has the form $p k^j$ with $k \nmid p$, and this form 
 For the inverse, let $\mu$ be a partition of $n$ in which each part occurs fewer than $k$ times. Write each part $q$ as $p k^j$ with $k \nmid p$, and replace the $d$ copies of $q$ by $d k^j$ copies of $p$. The result has no part divisible by $k$. The part $p$ now occurs $\sum_j d_j k^j$ times, where $d_j < k$ is the number of times that $p k^j$ occurs in $\mu$. By the uniqueness of the base-$k$ form, the digits of this number are the $d_j$, so $g$ of the result is $\mu$. In the same way the inverse of $g(\lambda)$ is $\lambda$.
 :::
 
+::: lean thm:bij-glaisher
+:::
+
 For $k = 2$ the theorem matches odd parts with distinct parts, as in D1. @fig:bij-glaisher shows the map on a partition of 20.
 
 ::: figure fig:bij-glaisher {fig=d11-bij-glaisher}

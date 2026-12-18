@@ -24,6 +24,9 @@ $$ \sum_{i=1}^{n} (x_i - \bar{x})^2 = \sum_{i=1}^{n} x_i^2 - 2 \bar{x} \sum_{i=1
 since $\sum x_i = n \bar{x}$. So $\sum x_i^2 \ge n \bar{x}^2$, with equality exactly when every $x_i$ equals $\bar{x}$. Subtract $\sum x_i = n \bar{x}$ from both sides and divide by 2.
 :::
 
+::: lean lem:dbc-convex
+:::
+
 The form $\sum x_i^2 \ge (\sum x_i)^2 / n$ of the same inequality comes up again in Section 4. For integers there is a sharper statement: with a fixed sum, the least value of $\sum \binom{x_i}{2}$ comes when any two of the $x_i$ differ by at most 1 (@exr:dbc-balanced). For most problems the real form is enough.
 
 ::: example ex:dbc-overlap (Two committees with three common members)

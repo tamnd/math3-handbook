@@ -1,7 +1,7 @@
 ---
 title: Thuật toán chứng minh sự tồn tại
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "cd7d9065"
+source_hash: "da55077e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $a \ge 1$ và $k \le 4$. Trạng thái $(a, 0, 0)$ của các hộp $B_k, B_
 
 ::: proof
 Một thao tác loại 1 trên $B_k$ cho $(a - 1, 2, 0)$. Bây giờ giả sử trạng thái là $(a - j, 2^j, 0)$ với $a - j \ge 1$. Dùng $2^j$ thao tác loại 1 trên $B_{k+1}$ để được $(a - j, 0, 2^{j+1})$. Sau đó một thao tác loại 2 trên $B_k$ đổi chỗ hai hộp cuối và cho $(a - j - 1, 2^{j+1}, 0)$. Sau $a - 1$ vòng như vậy, trạng thái là $(0, 2^a, 0)$.
+:::
+
+::: lean lem:cons-double
 :::
 
 Cho $P_1 = 2$ và $P_{j+1} = 2^{P_j}$, nên $P_2 = 4$, $P_3 = 16$ và $P_4 = 65536$. Các số $P_j$ là các tháp lũy thừa của 2.

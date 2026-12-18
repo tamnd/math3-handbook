@@ -24,6 +24,9 @@ Start with a table of integers, and let a move change the signs of a row or a co
 The entries are integers, so a negative row or column sum is at most $-1$, and each move raises $T$ by at least 2. After $m$ moves, $T \ge T_0 + 2m$. Since $T \le A$, we get $T_0 + 2m \le A$, so $m \le (A - T_0)/2$. The process stops when no move is possible, that is, when no row or column has a negative sum.
 :::
 
+::: lean prop:mono-signs
+:::
+
 For the table of @fig:mono-signs the bound is $(22 + 2)/2 = 12$ moves, and the process takes 4. A bound from a monovariant is often far from the truth, but it is a bound.
 
 The proposition says more than "the process stops". It proves a fact about tables: the signs of any table of integers can be changed, by rows and columns, so that all row sums and all column sums are at least 0. We proved that the state exists by showing that a process reaches it. @exr:mono-signs-real does the same for a table of real numbers.

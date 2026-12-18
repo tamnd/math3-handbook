@@ -26,6 +26,9 @@ For every $d \ge 1$, the list $G_d$ contains each binary word of length $d$ exac
 We use [[proof-by-induction|induction]] on $d$. For $d = 1$ the list is $0, 1$, and the claims hold. Assume them for $G_d$. The first half of $G_{d+1}$ holds each word that starts with 0 once, and the second half holds each word that starts with 1 once. Inside each half, two neighbours have the same first bit, and the rest of the words are neighbours in $G_d$, so they differ in one place. Where the halves meet, the words are $0w$ and $1w$, where $w$ is the last word of $G_d$. They differ only in the first place. The last word of $G_{d+1}$ is $1u$ and the first is $0u$, where $u$ is the first word of $G_d$, and again they differ only in the first place.
 :::
 
+::: lean prop:cons-gray
+:::
+
 The program in examples/D11/debruijn builds the code with the bits stored as an integer. The new bit is the bit of value $2^i$, and the mirror image is the list read backwards.
 
 ```go file=examples/D11/debruijn/debruijn.go region=reflect

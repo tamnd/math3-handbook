@@ -40,6 +40,9 @@ Let $r(x) \ge 1$. By induction each option of $x$ is a P-position or an N-positi
 Suppose instead that every option of $x$ is an N-position. Whatever move the player to move makes, the other player is then the next player at an N-position, and has a winning strategy there. So $x$ is a P-position, and as before it is not an N-position.
 :::
 
+::: lean thm:cgt-zermelo
+:::
+
 The proof is an algorithm. Label the terminal positions P. Then label a position N as soon as one of its options has the label P, and label it P as soon as all its options have the label N. The positions with the smallest $r(x)$ get their labels first. In @fig:cgt-opening the labels go up the tree from the leaves.
 
 A winning strategy also comes out of the proof. From an N-position, move to a P-position. The other player then moves to an N-position, since every option of a P-position is an N-position, and you move again to a P-position. The play ends at a terminal position, which is a P-position, and the player who reaches it with the last move wins.

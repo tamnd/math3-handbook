@@ -1,7 +1,7 @@
 ---
 title: Xây dựng bằng quy nạp
 source: content/D11-olympiad-combinatorics/11-construction-proofs/02-cons-induction.md
-source_hash: "963991ec"
+source_hash: "7a58f6ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Với mọi $d \ge 1$, danh sách $G_d$ chứa mỗi từ nhị phân độ dài
 
 ::: proof
 Ta dùng [[proof-by-induction|quy nạp]] theo $d$. Với $d = 1$ danh sách là $0, 1$, và các khẳng định đúng. Giả sử chúng đúng với $G_d$. Nửa đầu của $G_{d+1}$ chứa mỗi từ bắt đầu bằng 0 một lần, và nửa sau chứa mỗi từ bắt đầu bằng 1 một lần. Trong mỗi nửa, hai từ kề nhau có cùng bit đầu tiên, và phần còn lại của các từ là hai từ kề nhau trong $G_d$, nên chúng khác nhau ở một vị trí. Ở chỗ hai nửa gặp nhau, các từ là $0w$ và $1w$, trong đó $w$ là từ cuối cùng của $G_d$. Chúng chỉ khác nhau ở vị trí đầu tiên. Từ cuối cùng của $G_{d+1}$ là $1u$ và từ đầu tiên là $0u$, trong đó $u$ là từ đầu tiên của $G_d$, và một lần nữa chúng chỉ khác nhau ở vị trí đầu tiên.
+:::
+
+::: lean prop:cons-gray
 :::
 
 Chương trình trong examples/D11/debruijn xây dựng mã với các bit được lưu dưới dạng một số nguyên. Bit mới là bit có giá trị $2^i$, và ảnh phản chiếu là danh sách đọc ngược.

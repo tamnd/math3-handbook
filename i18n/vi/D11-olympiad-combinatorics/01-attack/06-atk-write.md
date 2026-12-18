@@ -1,7 +1,7 @@
 ---
 title: "Viết lời giải"
 source: content/D11-olympiad-combinatorics/01-attack/06-atk-write.md
-source_hash: "22323e5a"
+source_hash: "6b53e86b"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Tập $\{1, 2, \dots, n\}$ có thể được chia thành hai tập có cùng t�
 **Các giá trị này thỏa mãn.** Trước hết cho $n = 4q$ với $q \ge 1$. Cắt $\{1, \dots, n\}$ thành $q$ khối $\{a, a + 1, a + 2, a + 3\}$ với $a = 1, 5, 9, \dots, n - 3$. Trong mỗi khối, đặt $a$ và $a + 3$ vào $A$, và $a + 1$ và $a + 2$ vào $B$. Cả hai cặp có tổng $2a + 3$, nên mỗi khối thêm cùng một lượng vào $A$ và vào $B$, và tổng của $A$ và $B$ bằng nhau.
 
 Bây giờ cho $n = 4q + 3$ với $q \ge 0$. Đặt 1 và 2 vào $A$ và 3 vào $B$; cả hai nhận tổng 3. Cắt phần còn lại, $\{4, \dots, n\}$, thành $q$ khối $\{a, \dots, a + 3\}$ với $a = 4, 8, \dots, n - 3$, và chia mỗi khối như trước. Một lần nữa, tổng của $A$ và $B$ bằng nhau.
+:::
+
+::: lean prop:atk-equal-split
 :::
 
 @fig:atk-split cho thấy cách xây dựng với $n = 8$ và $n = 11$.

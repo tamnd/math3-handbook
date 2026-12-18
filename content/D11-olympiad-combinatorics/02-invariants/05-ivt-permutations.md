@@ -34,6 +34,9 @@ Take a place $k$ with $i < k < j$ and value $c = p_k$. In $p$ the pairs $\{i, k\
 The total change is $\pm 1$ plus a sum of terms in $\{-2, 0, 2\}$, so it is odd.
 :::
 
+::: lean thm:ivt-swap-parity
+:::
+
 @fig:ivt-swap shows the count of the proof for one swap.
 
 ::: figure fig:ivt-swap {fig=d11-ivt-swap}

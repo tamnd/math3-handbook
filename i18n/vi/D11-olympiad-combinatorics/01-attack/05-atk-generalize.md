@@ -1,7 +1,7 @@
 ---
 title: "Tổng quát hóa để dễ hơn"
 source: content/D11-olympiad-combinatorics/01-attack/05-atk-generalize.md
-source_hash: "6f8b9a5f"
+source_hash: "7030dcbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ s(n + 1) \le 2 - \frac{1}{n} + \frac{1}{(n+1)^2} , $$
 và ta muốn biểu thức này không vượt quá $2 - \frac{1}{n+1}$. Điều đó tương đương với
 $$ \frac{1}{(n+1)^2} \le \frac{1}{n} - \frac{1}{n+1} = \frac{1}{n(n+1)} , $$
 đúng vì $n(n+1) \le (n+1)^2$. Vậy cận đúng với $n + 1$.
+:::
+
+::: lean prop:atk-inverse-squares
 :::
 
 Mệnh đề mạnh hơn dễ chứng minh hơn, vì giả thiết mạnh hơn. @fig:atk-strengthen so sánh các tổng với cận $2 - 1/n$. Tìm ra cách làm mạnh đúng đắn cần vài lần thử. Hãy viết ra bước bạn cần, xem nó đòi hỏi gì ở giả thiết, và chọn giả thiết cho phù hợp; ở đây bước quy nạp cần $\frac{1}{(n+1)^2} \le g(n) - g(n+1)$, và $g(n) = 1/n$ là lựa chọn đơn giản nhất.

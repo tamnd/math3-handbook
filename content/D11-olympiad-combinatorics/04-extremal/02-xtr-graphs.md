@@ -30,6 +30,9 @@ Let $G$ be a graph with $\delta(G) = d \ge 2$. Then $G$ has a cycle of length at
 Take a longest path $v_0 v_1 \dots v_m$. By @lem:xtr-end, the at least $d$ neighbours of $v_0$ lie among $v_1, \dots, v_m$. Let $v_j$ be the neighbour with the largest index. The indices of the $d$ neighbours are $d$ different numbers from 1 to $j$, so $j \ge d$. The vertices $v_0, v_1, \dots, v_j$ with the edge $v_j v_0$ form a cycle of length $j + 1 \ge d + 1$. It is a cycle because $j \ge d \ge 2$, so it has at least three vertices.
 :::
 
+::: lean prop:xtr-long-cycle
+:::
+
 The bound is the best possible. In the complete graph $K_{d+1}$ every vertex has degree $d$, and no cycle has more than $d + 1$ vertices. The case $d = 2$ is worth stating: a graph in which every vertex has degree at least 2 has a cycle. Its contrapositive gives the fact from D1 Chapter 11 that a tree with at least two vertices has a vertex of degree 1. The end of a longest path in a tree is such a vertex.
 
 The choice "longest" was step 1, and it did all the work. Other choices fail. A longest cycle is the natural first guess, but we know nothing about a longest cycle until we know that a cycle exists. A path is a safer object, since every graph with an edge has one.

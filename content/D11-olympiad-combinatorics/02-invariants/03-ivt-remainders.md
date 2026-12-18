@@ -67,6 +67,9 @@ For every string made from MI by the four rules, the number of letters I is not 
 Let $n$ be the number of letters I. Rules 1 and 4 do not change $n$. Rule 3 lowers $n$ by 3. Rule 2 doubles $n$. So $n \bmod 3$ is not an invariant, but the property "$n$ is not divisible by 3" is kept by every rule: if $3 \nmid n$, then $3 \nmid n - 3$, and $3 \nmid 2n$ since 3 is prime and $3 \nmid 2$. MI has $n = 1$, so every string made from it has $3 \nmid n$. MU has $n = 0$.
 :::
 
+::: lean prop:ivt-miu
+:::
+
 The invariant here is the truth value of a statement, "$3 \nmid n$", rather than a number. Any function of the state will do, as long as no move changes it, at least on the states that can occur.
 
 ::: check chk:ivt-remainders

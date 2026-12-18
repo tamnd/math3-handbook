@@ -56,6 +56,9 @@ $$ (m + 1)(m + 2) \cdots (m + k) = k! \cdot \frac{(m + k)!}{m! \, k!} = k! \bino
 The [[binomial-coefficient|binomial coefficient]] $\binom{m+k}{k}$ counts the subsets of size $k$ of a set of $m + k$ elements, so it is an integer, and the product is divisible by $k!$. If all the integers are negative, the product is $(-1)^k$ times the product of their absolute values, which are $k$ consecutive positive integers.
 :::
 
+::: lean prop:atk-consecutive-product
+:::
+
 The translation turned a question about factors into the fact that a count is a whole number. The pattern recurs in Chapters 6 and 7: a number is an integer, or even, or divisible by $p$, because it counts objects that come in groups of 1, 2 or $p$.
 
 ## Add or drop a condition

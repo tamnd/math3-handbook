@@ -52,6 +52,9 @@ Let $a' = kb - a = (b^2 - k)/a$, the other root, an integer. We look at its sign
 Each case gives a contradiction, so $k$ is a square.
 :::
 
+::: lean prop:xtr-imo1988
+:::
+
 The proof is a least counterexample: we chose the pair with the least sum among the pairs that would make $k$ a non-square. The same jump also gives the descent form. Start at any pair, jump the larger number down, and repeat. The sum falls at each jump, so the jumps stop, and by the cases of the proof they stop only when one number is 0 and the other is $\sqrt k$. For $(30, 8)$ the descent ends at $(0, 2)$, as @fig:xtr-descent shows. Run backwards, the jumps climb from $(\sqrt k, 0)$ or $(0, \sqrt k)$ and give every pair with quotient $k$.
 
 ## How descent goes wrong

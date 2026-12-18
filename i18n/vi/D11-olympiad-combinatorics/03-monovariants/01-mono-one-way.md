@@ -1,7 +1,7 @@
 ---
 title: "Một đại lượng chỉ đi theo một chiều"
 source: content/D11-olympiad-combinatorics/03-monovariants/01-mono-one-way.md
-source_hash: "2b2c2b5b"
+source_hash: "046a7637"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Bắt đầu với một bảng số nguyên, và cho một nước đi đổi d
 
 ::: proof
 Các phần tử là số nguyên, nên một tổng hàng hay tổng cột âm thì không quá $-1$, và mỗi nước đi làm tăng $T$ ít nhất 2. Sau $m$ nước đi, $T \ge T_0 + 2m$. Vì $T \le A$, ta được $T_0 + 2m \le A$, nên $m \le (A - T_0)/2$. Quá trình dừng khi không nước đi nào khả thi, tức là khi không hàng hay cột nào có tổng âm.
+:::
+
+::: lean prop:mono-signs
 :::
 
 Với bảng của @fig:mono-signs, cận là $(22 + 2)/2 = 12$ nước đi, và quá trình thực hiện 4. Một cận từ một đơn biến thường còn xa sự thật, nhưng nó vẫn là một cận.

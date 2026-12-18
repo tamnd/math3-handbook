@@ -52,6 +52,9 @@ Let $R$ be a bounded convex region of the plane, symmetric about the origin, wit
 Let $\frac12 R$ be the region of all points $\frac12 p$ with $p$ in $R$. Its area is a quarter of the area of $R$, so it is more than 1. By @thm:php-blichfeldt, $\frac12 R$ holds two different points $\frac12 p$ and $\frac12 q$ whose difference is a lattice point $w$. Here $p$ and $q$ are in $R$, and so is $-q$, by symmetry. The midpoint of $p$ and $-q$ is $\frac12 p - \frac12 q = w$, and it lies in $R$ by convexity. Since $\frac12 p \ne \frac12 q$, the lattice point $w$ is not the origin.
 :::
 
+::: lean thm:php-minkowski
+:::
+
 The open square of all points $(x, y)$ with $\lvert x \rvert < 1$ and $\lvert y \rvert < 1$ has area 4, and its only lattice point is the origin. So the bound 4 is the best possible. The proof combines three things: Blichfeldt's lemma for the existence of two points, symmetry to turn $q$ into $-q$, and convexity to take a midpoint. Each is needed, as @chk:php-area asks.
 
 Minkowski used the theorem to study numbers, not points. A region defined by inequalities in $x$ and $y$ holds a point with integers $x$ and $y$, and that point solves the inequalities in integers. @exr:php-dirichlet-minkowski proves in this way a form of the approximation theorem of Dirichlet from D1 Chapter 4 (@thm:dirichlet-approximation), with the bound $\frac1N$ in place of $\frac{1}{N+1}$.
