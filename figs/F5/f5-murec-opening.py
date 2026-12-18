@@ -5,10 +5,11 @@ another when every partial function computed in the first is computed in the sec
 proves it: thm:turm-simulates-regm and thm:turm-regm-simulates of Chapter 2, thm:murec-recursive-computable and
 thm:murec-normal-form of Chapter 4. A dashed box for the λ-calculus, with dashed arrows, is Chapter 5. The program
 checks one turn of the circle on small inputs: the term for addition, compiled into a register program (f5kit, after
-examples/F5/mu), computes x + y, and so does the term U(mu s T(e, x, s)) read off the runs of that program.
+examples/F5/mu), computes x + y, and U(s) read off the code s of a run of the program Add of Chapter 1 gives x + y. The run of the
+compiled program is too long to code: the code of a run grows about twice as long with each configuration.
 """
 
-from f5kit import M_ADD, m_compile, run, seq_code, seq_decode, trace
+from f5kit import ADD, M_ADD, m_compile, run, seq_code, seq_decode, trace
 
 from mhb.figlib import FULL, figure
 
@@ -17,8 +18,10 @@ for x in range(3):
     for y in range(3):
         ok, steps, out = run(PROG, x, y)
         assert ok and out == x + y
-        tr = trace(PROG, x, y)
-        s = seq_code(*[seq_code(l, *regs) for l, regs in tr])
+# The code of a run grows about twice as long with each configuration, so U(s) is checked on the short runs of Add.
+for x in range(2):
+    for y in range(2):
+        s = seq_code(*[seq_code(l, *regs) for l, regs in trace(ADD, x, y)])
         assert seq_decode(seq_decode(s)[-1])[1] == x + y      # U(s) reads R0 in the last configuration
 
 ALT = ("Three rounded boxes in a triangle: register programs at the top left, Turing machines at the top right, and "

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.11pt" height="142.4pt" viewBox="0 0 333.11 142.4">
 <!-- figure f5-turm-tape-as-numbers from figs/F5/f5-turm-tape-as-numbers.py, function tape_as_numbers; fig:turm-tape-as-numbers -->
-<metadata id="m3-figure">{"name": "f5-turm-tape-as-numbers", "source": "figs/F5/f5-turm-tape-as-numbers.py", "function": "tape_as_numbers", "labels": ["fig:turm-tape-as-numbers"], "sha256": "1754eb17f09fa71666bb26934d338cf515d86611570f367799dfe48f46b0e002", "alt": "Two tapes over the cells -3 to 3. Above, the tape 1 2 [1] 0 2 with the head on the middle 1: the cells left of the head give L = 5, the cells from the head on give R = 19, and the head reads R mod 3 = 1. Below, after writing 2 and moving right, the tape 1 2 2 [0] 2 gives L = 17 = 3 times 5 plus 2 and R = 6 = (19 - 1 + 2) div 3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-tape-as-numbers", "source": "figs/F5/f5-turm-tape-as-numbers.py", "function": "tape_as_numbers", "labels": ["fig:turm-tape-as-numbers"], "sha256": "b04c1d9c9b7febe9b2536ee0f838b5eb74eee52d07e29c9612b8e15c78fdaf88", "alt": "Two tapes over the cells -3 to 3. Above, the tape 1 2 [1] 0 2 with the head on the middle 1: the cells left of the head give L = 5, the cells from the head on give R = 19, and the head reads R mod 3 = 1. Below, after writing 2 and moving right, the tape 1 2 2 [0] 2 gives L = 17 = 3 times 5 plus 2 and R = 6 = (19 - 1 + 2) div 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

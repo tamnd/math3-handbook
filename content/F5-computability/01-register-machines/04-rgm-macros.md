@@ -42,7 +42,7 @@ Expansion is itself an algorithm, one whose output is a program. It replaces eac
 7. return the program $B_1 B_2 \dots B_n$
 :::
 
-The function `ExpandK` of the package carries this out for a given number of inputs, and `Expand` is the case of no inputs beyond the registers named, with `clearBlock`, `copyBlock` and `callBlock` for the blocks of step 3.
+The function `ExpandK` of the package carries this out when the count of inputs is given, with `clearBlock`, `copyBlock` and `callBlock` for the blocks of step 3. `Expand` is the case of no inputs beyond the registers named.
 
 ::: proposition prop:rgm-macro (Macros)
 1. For every macro program $M$, the program $\operatorname{Expand}(M)$ of @alg:rgm-expand has the same runs on the registers of $M$. On every input, it halts exactly when $M$ halts, and then the registers that $M$ names hold the same numbers for both.

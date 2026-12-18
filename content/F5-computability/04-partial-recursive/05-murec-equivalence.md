@@ -20,7 +20,7 @@ Moreover $f$ is total recursive exactly when it is total and computable.
 
 Each arrow of @fig:murec-opening is a compiler: it turns a description in one model into a description in another, with the same function. The compilers of Chapter 2 and of @sec:murec-to-machines are programs that one can run, as the packages `tm` and `mu` do. The arrow from register programs to recursive terms is a compiler too: the term $U(\mu s \, [\, T_k(e, x, s) \,])$ is written down from $e$, with $T_k$ and $U$ fixed once for all programs.
 
-Since the three classes agree, the volume uses the words *computable*, *partial recursive* and *Turing computable* for the same partial functions, and picks the model that makes an argument shortest. A total computable function is the same as a total recursive function. A set is *decidable* when its characteristic function is computable (@def:rgm-decidable), which is the same as *recursive* in the sense of @def:murec-total-recursive.
+Since the three classes agree, the volume uses the words *computable*, *partial recursive* and *Turing computable* for the same partial functions, and picks the model that makes an argument shortest. A total computable function is the same as a total recursive function. A set is *decidable* when its indicator function is computable (@def:rgm-decidable), which is the same as *recursive* in the sense of @def:murec-total-recursive.
 
 ## Strings, integers and lists
 
@@ -42,7 +42,7 @@ The following functions of the codes are primitive recursive.
 4. The length, the entries and $\operatorname{cons}$ are primitive recursive by @prop:prec-coding. The concatenation of the lists $u$ and $v$ is $C(u, v, \operatorname{lh}(u))$ with $C(u, v, 0) = v$ and $C(u, v, n + 1) = \operatorname{cons}(\operatorname{entry}(u, \operatorname{lh}(u) \mathbin{\dot -} n), C(u, v, n))$, which puts the entries of $u$ in front of $v$ from the last to the first. The reversal of $u$ is $R(u, \operatorname{lh}(u))$ with $R(u, 0) = 0$ and $R(u, n + 1) = \operatorname{cons}(\operatorname{entry}(u, n + 1), R(u, n))$.
 :::
 
-Part 2 is why the choice of code does not matter: a function on strings is computable for one code exactly when it is computable for the other, since the two differ by primitive recursive changes on both sides. The same argument works for any two codes that are computable from each other. A Turing machine computes on words directly, and @thm:turm-equivalence, with the conversions between unary numerals and words, says that this gives the same functions on strings as computing on the codes.
+Part 2 is why the choice of code does not matter: a function on strings is computable for one code exactly when it is computable for the other, since the two differ by primitive recursive changes on both sides. The same argument works for any two codes that are computable from each other. A Turing machine computes on words directly. It gives the same functions on strings as computing on the codes. This follows from @thm:turm-equivalence and from Turing machines that change a word into the unary numeral of its code and back. Such machines can be built with the methods of Chapter 2, and the volume does not use this fact.
 
 ::: check chk:murec-equivalence
 1. Compute $\zeta(-3)$, $\zeta(3)$, and the integer with the code $8$.

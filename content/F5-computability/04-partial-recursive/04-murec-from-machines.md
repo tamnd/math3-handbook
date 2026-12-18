@@ -34,10 +34,10 @@ For each $k \ge 1$ there are primitive recursive functions $\operatorname{init}_
 :::
 
 ::: proof
-The instructions are numbered as in @prop:rgm-numbering: $\mathrm{halt}$ is $0$, $\mathrm{inc}(r)$ is $2r + 1$ and $\mathrm{dec}(r, j)$ is $2\pi(r, j) + 2$, and $e$ is the code of the list of the numbers of the instructions. So the number of the $\ell$-th instruction is $a = \operatorname{entry}(e, \ell)$, its register is $\operatorname{reg}(a) = \operatorname{quot}(a \mathbin{\dot -} 1, 2)$ for odd $a$ and $\pi_1(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$ for even $a \ge 2$, and the target of a $\mathrm{dec}$ is $\pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$. These are definitions by cases from primitive recursive functions.
+The instructions are numbered as in @prop:rgm-numbering: $\mathrm{halt}$ is $0$, $\mathrm{inc}(r)$ is $2r + 1$ and $\mathrm{dec}(r, j)$ is $2\pi(r, j) + 2$, and $e$ is the code of the list of the numbers of the instructions. So the number of the $\ell$-th instruction is $a = \operatorname{entry}(e, \ell)$, its register is $\operatorname{reg}(a) = \operatorname{quot}(a \mathbin{\dot -} 1, 2)$ for odd $a$ and $\pi_1(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$ for even $a \ge 2$, with $\operatorname{reg}(0) = 0$, and the target of a $\mathrm{dec}$ is $\pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$. These are definitions by cases from primitive recursive functions.
 
 1. The largest register that $P_e$ names is the bounded maximum of $\operatorname{reg}(\operatorname{entry}(e, i))$ over $1 \le i \le \operatorname{lh}(e)$, which is a primitive recursion on the bound. So $m(e, k)$ is primitive recursive, and
-$$ \operatorname{init}_k(e, x) = \operatorname{cons}(1, \operatorname{cons}(0, \operatorname{cons}(x_1, \dots \operatorname{cons}(x_k, \operatorname{rep}(0, m(e, k) - k)) \dots))) $$
+$$ \operatorname{init}_k(e, x) = \operatorname{cons}(1, \operatorname{cons}(0, \operatorname{cons}(x_1, \dots \operatorname{cons}(x_k, \operatorname{rep}(0, m(e, k) \mathbin{\dot -} k)) \dots))) $$
 with $\operatorname{rep}$ from the proof of @lem:murec-set.
 2. Let $\ell = \operatorname{entry}(c, 1)$ and $a = \operatorname{entry}(e, \ell)$. The configuration is halting when $\ell = 0$, or $\ell > \operatorname{lh}(e)$, or $a = 0$; that is $\operatorname{Halt}(e, c)$. Let $r = \operatorname{reg}(a)$ and $v = \operatorname{entry}(c, r + 2)$, the content of $R_r$. Define $\operatorname{step}(e, c)$ by cases:
    - if $\operatorname{Halt}(e, c)$: $c$;
@@ -45,7 +45,7 @@ with $\operatorname{rep}$ from the proof of @lem:murec-set.
    - if $a$ is even and $v > 0$: $\operatorname{set}(\operatorname{set}(c, r + 2, v \mathbin{\dot -} 1), 1, \ell + 1)$;
    - if $a$ is even and $v = 0$: $\operatorname{set}(c, 1, \pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2)))$.
 
-   These are the three cases of @def:rgm-configuration. The register $r$ is named by $P_e$, so $r \le m(e, k)$ and $r + 2 \le \operatorname{lh}(c)$. The functions are compositions of primitive recursive functions and definitions by cases, so they are primitive recursive by @thm:prec-closure and @lem:murec-set.
+   These are the three cases of @def:rgm-program. The register $r$ is named by $P_e$, so $r \le m(e, k)$ and $r + 2 \le \operatorname{lh}(c)$. The functions are compositions of primitive recursive functions and definitions by cases, so they are primitive recursive by @thm:prec-closure and @lem:murec-set.
 :::
 
 ## Kleene's predicate
@@ -124,7 +124,7 @@ func U(s *big.Int) int {
 @fig:murec-t-predicate shows the run of Add on $1, 0$ and its code. The codes of the configurations have four digits, and the code $s$ of the run has $210$. Each pairing roughly squares the size of a number, so the code of a run of $t$ steps has about $2^t$ times as many digits as the code of one configuration. The test `TestKleene` checks $T$ on the runs of Add with $x + y \le 2$, which have at most nine configurations, and checks that $T$ fails at $s \pm 1$, $s \pm 2$ and $s \pm 3$.
 
 ::: figure fig:murec-t-predicate {fig=f5-murec-t-predicate width=1.0}
-The run of Add on the input $1, 0$: six configurations, from $(1; 0, 1, 0, 0)$ to the halting $(7; 1, 0, 0, 0)$, with the codes $7\,502$, $2\,413$, $3\,318$, $3\,159$, $3\,399$ and $3\,648$. The code $s$ of the run is the code of these six numbers, a number of $210$ digits. $T(e, (1, 0), s)$ checks the first code against $\operatorname{init}_2$, each arrow against $\operatorname{step}$, and that only the last configuration halts. $U(s) = 1$ reads $R_0$ in the last code.
+The run of Add on the input $1, 0$: six configurations, from $(1; 0, 1, 0, 0)$ to the halting $(7; 1, 0, 0, 0)$, with the codes $7\,502$, $2\,413$, $3\,318$, $3\,159$, $3\,399$ and $3\,648$. The code $s$ of the run is the code of these six numbers, a number with $210$ digits. $T_2(e, (1, 0), s)$ checks the first code against $\operatorname{init}_2$, each arrow against $\operatorname{step}$, and that only the last configuration halts. $U(s) = 1$ reads $R_0$ in the last code.
 :::
 
 ::: theorem thm:murec-normal-form (Kleene normal form)
@@ -143,7 +143,7 @@ The function inside the search, $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s
 A computable $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is $\varphi^{(k)}_e$ for some $e$. Fix that $e$. Then the right side of @eq:murec-normal-form is a composition of primitive recursive functions with one minimization, so $f$ is partial recursive.
 :::
 
-The search is the whole difference between the primitive recursive functions and the partial recursive ones. @fig:murec-normal-form draws the shape. The search is hopeless as a way to compute: to find the run of Add on $1, 0$ it would test every number below a number of $210$ digits. The theorem is about what can be defined, not about speed.
+The right side of @eq:murec-normal-form is the **Kleene normal form** of $\varphi^{(k)}_e$. The search is the whole difference between the primitive recursive functions and the partial recursive ones. @fig:murec-normal-form draws the shape. The search is hopeless as a way to compute: to find the run of Add on $1, 0$ it would test every number below a number with $210$ digits. The theorem is about what can be defined, not about speed.
 
 ::: figure fig:murec-normal-form {fig=f5-murec-normal-form width=1.0}
 The normal form $U(\mu s \, [\, T_k(e, x, s) \,])$ as a pipeline. The search feeds $s = 0, 1, 2, \dots$ with the fixed $e$ and $x$ into the primitive recursive test $T_k$, stops at the first $s$ that passes, and hands it to the primitive recursive $U$, which reads off the value. Everything except the loop around $T_k$ is primitive recursive.

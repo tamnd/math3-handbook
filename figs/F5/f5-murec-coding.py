@@ -44,6 +44,6 @@ def coding(c):
     for i, r in enumerate(rows):
         c.label((0.3, -0.3 - 0.3 * i), r, pos="right", size="footnotesize",
                 color="accent" if i == len(rows) - 1 else "ink")
-    c.text((5.0, -0.9), "built from the right:", pos="right", size="scriptsize", color="muted")
-    c.text((5.0, -1.1), "one entry more", pos="right", size="scriptsize", color="muted")
-    c.text((5.0, -1.3), "in each row", pos="right", size="scriptsize", color="muted")
+    c.text((3.7, -0.9), "built from the right:", pos="right", size="scriptsize", color="muted")
+    c.text((3.7, -1.1), "one entry more", pos="right", size="scriptsize", color="muted")
+    c.text((3.7, -1.3), "in each row", pos="right", size="scriptsize", color="muted")

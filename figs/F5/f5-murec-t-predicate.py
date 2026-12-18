@@ -72,5 +72,5 @@ def tpred(c):
                     pos="above", size="tiny", color="muted")
     c.label((0.0, -0.75), rf"s = \operatorname{{code}}({', '.join(map(str, CODES))}) = "
             rf"{str(S)[:12]}\ldots{str(S)[-6:]}\quad (210 \text{{ digits}})", pos="right", size="footnotesize")
-    c.label((0.0, -1.1), r"T(e, (1, 0), s) \text{ holds, and } U(s) = 1", pos="right", size="footnotesize",
+    c.label((0.0, -1.1), r"T_2(e, (1, 0), s) \text{ holds, and } U(s) = 1", pos="right", size="footnotesize",
             color="accent")

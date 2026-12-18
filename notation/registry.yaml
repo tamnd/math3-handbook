@@ -1276,6 +1276,8 @@ symbols:
     local:
       - scope: A3
         meaning: the units modulo n under multiplication, the group of units
+      - scope: F5/04-partial-recursive
+        meaning: the output function, the content of R_0 in the last configuration coded in s
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2931,6 +2933,9 @@ symbols:
     meaning: the zeta function of a locally finite poset, equal to 1 when s <= t, as zeta(s, t)
     concept: zeta-function-poset
     volume: D2
+    local:
+      - scope: F5/04-partial-recursive
+        meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
   - latex: '\Pi_{.}'
     meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
     concept: partition-lattice
@@ -4510,12 +4515,4 @@ symbols:
   - latex: 'T_k(e, x, s)'
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
-    volume: F5
-  - latex: 'U(s)'
-    meaning: the output function, the content of R_0 in the last configuration coded in s
-    concept: kleene-normal-form
-    volume: F5
-  - latex: '\zeta(n)'
-    meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
-    concept: partial-recursive-function
     volume: F5

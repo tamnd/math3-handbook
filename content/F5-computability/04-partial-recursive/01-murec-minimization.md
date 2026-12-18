@@ -10,12 +10,12 @@ $$ x \mapsto \mu y \, [\, f(x, y) = 0 \,], $$ {#eq:murec-mu}
 whose value at $x = (x_1, \dots, x_k)$ is the number $y$ such that $f(x, y) = 0$ and $f(x, z)$ is defined and nonzero for every $z < y$. If there is no such $y$, the value is undefined. For a relation $P \subseteq \mathbb{N}^{k + 1}$ we write $\mu y \, [\, P(x, y) \,]$ for $\mu y \, [\, \overline{\operatorname{sg}}(\chi_P(x, y)) = 0 \,]$, the least $y$ with $P(x, y)$.
 :::
 
-The operator $\mu$ is also called the μ operator, or unbounded search. The value is found by the obvious algorithm: compute $f(x, 0)$, $f(x, 1)$, $f(x, 2)$, … in turn, and stop at the first value $0$. The definition says exactly what this algorithm returns. Its value is undefined in two cases, drawn in @fig:murec-search:
+The operator $\mu$ is also called the μ operator, or unbounded search. The value is found by the obvious algorithm: compute $f(x, 0)$, $f(x, 1)$, $f(x, 2)$, and so on in turn, and stop at the first value $0$. The definition says exactly what this algorithm returns. Its value is undefined in two cases, drawn in @fig:murec-search:
 
 1. every $f(x, y)$ is defined and none is $0$, so the search never stops;
 2. some $f(x, z)$ is undefined before the first $0$ is reached, so the computation of $f(x, z)$ never stops and the search never gets past $z$.
 
-The second case is not a technicality. An algorithm cannot skip $f(x, z)$, because it cannot know that the computation of $f(x, z)$ will never end. A $\mu$ that looked past undefined values would decide whether a program halts. Let $g(e, 0)$ be $0$ when the program $P_e$ halts on the input $e$ and undefined otherwise, which a program computes by running $P_e$ on $e$ and then writing $0$, and let $g(e, 1) = 0$. A search that skipped undefined values would return $0$ when $P_e$ halts on $e$ and $1$ when it does not, and Chapter 6 proves that no program does that.
+The second case is not a technicality. An algorithm cannot skip $f(x, z)$, because it cannot know that the computation of $f(x, z)$ will never end. A $\mu$ that looked past undefined values would decide whether a program halts. Let $g(e, 0)$ be $0$ when the program $P_e$ halts on the input $e$ and undefined otherwise, which a program computes by running $P_e$ on $e$ and then writing $0$, and let $g(e, 1) = 0$. (Chapter 6 builds the universal program that runs $P_e$.) A search that skipped undefined values would return $0$ when $P_e$ halts on $e$ and $1$ when it does not, and Chapter 6 proves that no program does that.
 
 ::: figure fig:murec-search {fig=f5-murec-search width=1.0}
 Two searches. Above, $\mu y \, [\, (x + 1) \mathbin{\dot -} (y + 1)^2 = 0 \,]$ at $x = 10$: the values $10$, $7$, $2$, $0$ for $y = 0, 1, 2, 3$, so the search stops at $3$, the integer square root of $10$. Below, a function that is $2$ at $y = 0$, undefined at $y = 1$ and $0$ at $y = 2$: the search waits for ever at $y = 1$, and the minimization is undefined, although $f(x, 2) = 0$.

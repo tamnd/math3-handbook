@@ -5,6 +5,7 @@ The machine follows alg:rgm-run of the Go package examples/F5/regm, and the prog
 figures check the numbers they show (steps, values, codes) against the numbers the text states.
 """
 
+import math
 import re
 
 from mhb.figlib import style, tint
@@ -141,9 +142,7 @@ def pair(m, n):
 
 
 def unpair(z):
-    d = 0
-    while T(d + 1) <= z:
-        d += 1
+    d = (math.isqrt(8 * z + 1) - 1) // 2          # the largest d with T(d) <= z
     n = z - T(d)
     return d - n, n
 

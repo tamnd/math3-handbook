@@ -20,7 +20,7 @@ The search is `Nat.rfind : (ℕ →. Bool) → Part ℕ`. Its value is the least
 - `prec`: primitive recursion on the second half of a pair, with the step applied to `Nat.pair a (Nat.pair y h)`;
 - `rfind`: the search `Nat.rfind` for the first zero of `f (Nat.pair a n)`.
 
-So the projections are built from `left` and `right`, and composition with several functions is built from `pair`. The class is the one of @def:murec-partial-recursive, read through the pairing. `Nat.Partrec'` works on vectors of $k$ arguments, with the rules of this chapter as they stand, and `Nat.Partrec'.part_iff` proves that it gives the same functions as `Partrec`, the version for any types with a coding into $\mathbb{N}$. Total functions get `Computable f`, which says that `f`, seen as a partial function, is `Partrec`, and `Primrec` is the primitive recursive class of Chapter 3.
+So the projections are built from `left` and `right`, and composition with several functions is built from `pair`. The class is the one of @def:murec-partial-recursive, read through the pairing. `Nat.Partrec'` works on vectors of $k$ arguments, with rules close to those of this chapter: every primitive recursive function, composition, and the search over a total function, with the search variable first. It has no rule of primitive recursion for partial functions, and `Nat.Partrec'.part_iff` proves that it gives the same functions as `Partrec`, the version for any types with a coding into $\mathbb{N}$. Total functions get `Computable f`, which says that `f`, seen as a partial function, is `Partrec`, and `Primrec` is the primitive recursive class of Chapter 3.
 
 ## Codes as a programming language
 

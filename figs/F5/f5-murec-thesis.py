@@ -36,7 +36,7 @@ ALT = ("A box in the middle, the computable partial functions, with six model bo
 def thesis(c):
     c.view(-0.25, 6.65, -1.35, 1.9)
     mid = (3.2, 0.0)
-    box(c, 2.35, -0.3, 4.05, 0.3, "computable partial functions", accent=True, size="footnotesize")
+    box(c, 2.1, -0.3, 4.3, 0.3, "computable partial functions", accent=True, size="footnotesize")
     box(c, 2.45, 1.25, 3.95, 1.75, "algorithm (informal)", size="footnotesize")
     c.arrow((3.2, 0.31), (3.2, 1.24), dash="dashed", width=0.6, color="accent")
     c.text((3.25, 0.78), "the thesis", pos="right", size="scriptsize", color="accent")
@@ -46,7 +46,7 @@ def thesis(c):
         c.text((x, y - h), year, pos="below", size="tiny", color="muted")
         left = x < mid[0]
         p = (x + w / 2, y) if left else (x - w / 2, y)
-        q = (2.35, mid[1] + 0.12 * y) if left else (4.05, mid[1] + 0.12 * y)
+        q = (2.1, mid[1] + 0.12 * y) if left else (4.3, mid[1] + 0.12 * y)
         c.path([p, q], width=0.5, color="ink" if solid else "muted", dash="solid" if solid else "dashed")
         m = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
         c.text(m, who, pos="above", size="tiny", color="ink" if solid else "muted")

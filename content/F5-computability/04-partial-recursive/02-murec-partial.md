@@ -26,10 +26,10 @@ The **partial recursive functions** are the partial functions $\mathbb{N}^k \rig
 As in Chapter 3, a function is partial recursive exactly when some term denotes it. The terms are those of Chapter 3 with one more rule, $\operatorname{Mu}(f)$, for $\mu y \, [\, f(x, y) = 0 \,]$, where $f$ has $k + 1 \ge 2$ arguments. The constant recursion $\operatorname{Rec}(a, g)$ of Chapter 3 is not needed. Since $\operatorname{zero}$ and the projections take at least one argument, a recursion in one argument can carry a dummy first argument, as the term for $\operatorname{pred}$ in the package `mu` does.
 
 ::: definition def:murec-total-recursive (Total recursive function)
-A **total recursive function** is a partial recursive function that is total. A predicate is *recursive* when its characteristic function is total recursive.
+A **total recursive function** is a partial recursive function that is total. A predicate is *recursive* when its indicator function is total recursive.
 :::
 
-Many books say *recursive function* for total recursive function, and *recursive set* for a set with a recursive characteristic function. Every primitive recursive function is total recursive, since the rules of Chapter 3 are among the rules here. The Ackermann-Péter function is total recursive by the search at the end of @sec:murec-minimization, and not primitive recursive. So the total recursive functions are a larger class.
+Many books say *recursive function* for total recursive function, and *recursive set* for a set with a recursive indicator function. Every primitive recursive function is total recursive, since the rules of Chapter 3 are among the rules here. The Ackermann-Péter function is total recursive by the search at the end of @sec:murec-minimization, and not primitive recursive. So the total recursive functions are a larger class.
 
 ## Examples
 
@@ -49,11 +49,11 @@ For $f(x) = x^2$ this gives the exact square root on the squares. For $f(n) = p_
 
 The next example shows a partial recursive function that nobody can yet compute by hand. Goldbach's conjecture says that every even number $2n \ge 4$ is a sum of two primes. Let
 $$ \gamma(x) = \mu n \, [\, n \ge 2 \text{ and } 2n \text{ is not the sum of two primes} \,]. $$ {#eq:murec-goldbach}
-The predicate in the brackets is primitive recursive, with quantifiers bounded by $2n$. So $\gamma$ is partial recursive. It does not depend on $x$: either it is the constant function with the value of the least counterexample, or it is the empty function, as the conjecture claims. Both are partial recursive, and nobody knows which one $\gamma$ is. A definition by a search tells us that a function is partial recursive. It does not tell us its domain.
+The predicate in the brackets is primitive recursive, with quantifiers bounded by $2n$. So $\gamma$ is partial recursive. It does not depend on $x$: either it is the constant function whose value is $n$, where $2n$ is the least counterexample, or it is the empty function, as the conjecture claims. Both are partial recursive, and nobody knows which one $\gamma$ is. A definition by a search tells us that a function is partial recursive. It does not tell us its domain.
 
 ## Evaluation with a budget
 
-A term with $\mu$ cannot be evaluated by the recursion of @alg:prec-eval alone, since the evaluation may run for ever. The evaluator of the package carries a budget of calls. When the budget runs out it reports "undefined so far": the value may be undefined, or it may need a larger budget, and no budget tells the two apart.
+A term with $\mu$ cannot be evaluated by the recursion of @alg:prec-eval and nothing more, since the evaluation may run for ever. The evaluator of the package carries a budget of calls. When the budget runs out it reports "undefined so far": the value may be undefined, or it may need a larger budget, and no budget tells the two apart.
 
 ::: algorithm alg:murec-eval (Evaluate a partial recursive term with a budget)
 Input: a term $t$ of $k$ arguments, $x \in \mathbb{N}^k$ and a budget $b$. Output: $t(x)$, or "undefined so far".

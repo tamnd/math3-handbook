@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:murec-from-machines
-1. Built from the right, $\operatorname{code}(0) = 1$, $\operatorname{code}(0, 0) = 3$, $\operatorname{code}(0, 0, 0) = 1 + \pi(0, 3) = 10$, $\operatorname{code}(0, 0, 0, 0) = 1 + \pi(0, 10) = 66$, and $\operatorname{code}(2, 0, 0, 0, 0) = 1 + \pi(2, 66) = 1 + T(68) + 66 = 2\,413$, the second code of the figure.
+1. Built from the right, $\operatorname{code}(0) = 1$, $\operatorname{code}(0, 0) = 3$, $\operatorname{code}(0, 0, 0) = 1 + \pi(0, 3) = 10$, $\operatorname{code}(0, 0, 0, 0) = 1 + \pi(0, 10) = 66$, and $\operatorname{code}(2, 0, 0, 0, 0) = 1 + \pi(2, 66) = 1 + 2\,346 + 66 = 2\,413$, the second code of the figure.
 2. From $(3; 1, 0, 0, 0)$ to $(1; 1, 0, 0, 0)$: the instruction $3$ of Add, $\mathrm{dec}(3, 1)$, with $R_3 = 0$, so it jumps to $1$. It is the last case of the proof, $a$ even and $v = 0$.
 3. The function in the search, $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$, is primitive recursive, so it is defined for every $s$.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:murec-mathlib
 1. `Code.id = pair left right` returns `Nat.pair 5 2` itself, which is the number $5^2 + 5 + 2 = 32$ in Mathlib's pairing.
 2. The rule `pair`: $g \circ (f_1, f_2)$ is `comp g (pair f1 f2)`, with $g$ reading its two arguments as the halves of a pair.
-3. The budget of `evaln` also bounds the inputs of the calls: `evaln (k + 1) c n` is `none` unless `n ≤ k`. The step is called on `Nat.pair 3 (Nat.pair 3 6)` = $1\,524$, far above $20$.
+3. The budget of `evaln` also bounds the inputs of the calls: `evaln (k + 1) c n` is `none` unless `n ≤ k`. Every call of the step has an input above $19$: the first is on `Nat.pair 3 (Nat.pair 0 3)` = $84$, and the last on `Nat.pair 3 (Nat.pair 3 6)` = $1\,524$.
 :::
 
 ## Exercises
@@ -85,7 +85,7 @@ The run is $(1; 0, 0, 1, 0)$, $(4; 0, 0, 1, 0)$, $(5; 0, 0, 0, 0)$, $(6; 1, 0, 0
 
 ::: solution exr:murec-goldbach
 1. $G(n)$ is $n \ge 2 \wedge \neg \exists p \le 2n \, \exists q \le 2n \, [\, p \text{ prime} \wedge q \text{ prime} \wedge p + q = 2n \,]$. The primes are a primitive recursive predicate (@prop:prec-nth-prime), and bounded quantifiers keep the class (@thm:prec-closure).
-2. $\gamma'$ is the minimization of the characteristic function of a primitive recursive predicate, so it is partial recursive. $\gamma'(x)$ is defined exactly when some counterexample $n \ge x$ exists. So the domain is empty when there is no counterexample, it is $\{0, 1, \dots, n_{\max}\}$ when the largest counterexample is $n_{\max}$, and it is all of $\mathbb{N}$ when there are infinitely many.
+2. $\gamma'$ is defined by a search $\mu$ over a primitive recursive predicate, so it is partial recursive. $\gamma'(x)$ is defined exactly when some counterexample $n \ge x$ exists. So the domain is empty when there is no counterexample, it is $\{0, 1, \dots, n_{\max}\}$ when the largest counterexample is $n_{\max}$, and it is all of $\mathbb{N}$ when there are infinitely many.
 3. Running the search finds a counterexample if there is one, but no finite part of the run shows that none exists: while the search runs, nothing tells whether it will stop. Writing $\gamma'$ as a term turns the question into "is the domain of this function empty?", and Chapter 7 shows, by Rice's theorem, that no program answers this question for every partial recursive function. So the definition gives no method. (The conjecture is one question with a fixed answer, so one of the two programs that print "yes" and "no" is right; the trouble is that nobody knows which.)
 :::
 

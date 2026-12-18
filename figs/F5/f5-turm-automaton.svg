@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.89pt" height="94.14pt" viewBox="0 0 376.89 94.14">
 <!-- figure f5-turm-automaton from figs/F5/f5-turm-automaton.py, function automaton; fig:turm-automaton -->
-<metadata id="m3-figure">{"name": "f5-turm-automaton", "source": "figs/F5/f5-turm-automaton.py", "function": "automaton", "labels": ["fig:turm-automaton"], "sha256": "b773632c1713ca9043b04dd56989a25cbf22cf73ccbdd47885567b550b836532", "alt": "Left, a diagram with two circles e and o, e marked as the start and as accepting: each state loops on 0, and 1 leads from e to o and from o to e. Right, five rows of the tape 1001: the head steps one cell to the right in each row, the tape never changes, and the states are e, o, o, o, e."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-automaton", "source": "figs/F5/f5-turm-automaton.py", "function": "automaton", "labels": ["fig:turm-automaton"], "sha256": "3d2761b15fa8f94e6c963ec2013d9a956e04656d64e2881b3a19030682a1077d", "alt": "Left, a diagram with two circles e and o, e marked as the start and as accepting: each state loops on 0, and 1 leads from e to o and from o to e. Right, five rows of the tape 1001: the head steps one cell to the right in each row, the tape never changes, and the states are e, o, o, o, e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
