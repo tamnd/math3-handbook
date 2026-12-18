@@ -70,7 +70,7 @@ Let $\theta : \mathbb{Q}[t] \to A = K \otimes_{\mathbb{Q}} L$, of dimension $mn$
 Irreducible polynomials over $\mathbb{Q}$ have distinct roots, as they are coprime to their derivatives. So $\gamma_{ij} = \gamma_{kl}$ with $(i, j) \neq (k, l)$ forces $j \neq l$ and $s = (\alpha_k - \alpha_i)/(\beta_j - \beta_l)$. This excludes finitely many $s$.
 :::
 
-So $K \otimes_{\mathbb{Q}} L \cong \prod_i \mathbb{Q}[t]/(h_i)$ for the monic irreducible factors $h_i$ of $h$ (@thm:rcrt-crt). When $f, g \in \mathbb{Z}[x]$ and $s \in \mathbb{Z}$, $h \in \mathbb{Z}[t]$. By Gauss's lemma (@thm:pring-gauss-lemma), its monic factors in $\mathbb{Q}[t]$ have integer coefficients. So we can find each $h_i$ from approximate roots and check it exactly.
+So $K \otimes_{\mathbb{Q}} L \cong \prod_i \mathbb{Q}[t]/(h_i)$ for the monic irreducible factors $h_i$ of $h$ (@thm:rcrt-crt). When $f, g \in \mathbb{Z}[x]$ and $s \in \mathbb{Z}$, $h \in \mathbb{Z}[t]$. By Gauss's lemma (@thm:pring-gauss-lemma) in the form of @prop:pring-irreducible-over-fraction-field, its monic factors in $\mathbb{Q}[t]$ have integer coefficients. So we can find each $h_i$ from approximate roots and check it exactly.
 
 ::: algorithm alg:tnsm-fields (The factors of a tensor product of number fields)
 Input: monic irreducible $f, g \in \mathbb{Z}[x]$ of degrees $m$ and $n$. Output: the monic irreducible factors $h_1, \dots, h_r$ of $h$, with $\mathbb{Q}[x]/(f) \otimes_{\mathbb{Q}} \mathbb{Q}[y]/(g) \cong \prod_i \mathbb{Q}[t]/(h_i)$.

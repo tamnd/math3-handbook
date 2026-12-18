@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.93pt" height="160.33pt" viewBox="0 0 300.93 160.33">
 <!-- figure a6-tnsm-kronecker from figs/A6/a6-tnsm-kronecker.py, function kronecker; fig:tnsm-kronecker -->
-<metadata id="m3-figure">{"name": "a6-tnsm-kronecker", "source": "figs/A6/a6-tnsm-kronecker.py", "function": "kronecker", "labels": ["fig:tnsm-kronecker"], "sha256": "47a812a920dba500ed0872375c6cb3d1bb16df5bb68f2aae333b3b03888a386b", "alt": "A 4 by 4 grid of cells, cut by heavy lines into four 2 by 2 blocks, each block tinted in its own colour. The block in place (i, j) holds the four cells E_ij ⊗ E_kl, with k giving the row and l the column inside the block. Each cell is labelled with its pair of matrix units, so the 16 products of matrix units fill the 16 places of a 4 by 4 matrix, once each."}</metadata>
+<metadata id="m3-figure">{"name": "a6-tnsm-kronecker", "source": "figs/A6/a6-tnsm-kronecker.py", "function": "kronecker", "labels": ["fig:tnsm-kronecker"], "sha256": "d52eaa7a2001f1ae481da31bb1b11e71cc07601c94c1a439a8630bc207cd9f80", "alt": "A 4 by 4 grid of cells, cut by heavy lines into four 2 by 2 blocks, each block tinted in its own colour. The block in place (i, j) holds the four cells E_ij ⊗ E_kl, with k giving the row and l the column inside the block. Each cell is labelled with its pair of matrix units, so the 16 tensors of matrix units fill the 16 places of a 4 by 4 matrix, once each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

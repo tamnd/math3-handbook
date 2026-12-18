@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Grassmann built in 1844 a calculus of quantities of many dimensions, with products that are additive in each factor [@grassmann1844]. His outer product is the exterior product of A2, and his products are an early form of multilinear algebra. The tensor product of modules came much later. Whitney defined the tensor product of two abelian groups in 1938, as a quotient of the free group on the pairs by the relations of additivity [@whitney1938]. This is the construction of @def:tnsm-tensor-product over $\mathbb{Z}$, and he studied these products in the setting of @sec:tnsm-over-z. Later authors made the construction for modules over any ring, with the universal property as its main tool, and this is the form in which textbooks such as [@lang2002] and [@dummitfoote2004] give it.
+Grassmann built in 1844 a calculus of quantities of many dimensions, with products that are additive in each factor [@grassmann1844]. His outer product is the exterior product of A2, and his products are an early form of multilinear algebra. The tensor product of modules came much later. Whitney defined the tensor product of two abelian groups in 1938, as a quotient of the free abelian group on the pairs by the relations of additivity [@whitney1938]. This is the construction of @def:tnsm-tensor-product over $\mathbb{Z}$, and he studied these products in the setting of @sec:tnsm-over-z. Later authors made the construction for modules over any ring, with the universal property as its main tool, and this is the form in which textbooks such as [@lang2002] and [@dummitfoote2004] give it.
 
 ## Where it goes
 

@@ -36,7 +36,7 @@ func TestGroups(t *testing.T) {
 		{[]int64{4, 4}, []int64{2, 8}, "[2 2 4 4]"},
 		{[]int64{3, 9}, []int64{9}, "[3 9]"},
 		{[]int64{5}, []int64{7}, "[]"},
-		// Section 5.3: the worked example, chk:tnsm-over-z and the presentation example.
+		// Sections 5.3 and 5.4: the worked example, chk:tnsm-over-z and the presentation example.
 		{[]int64{2, 12}, []int64{4, 18}, "[2 2 2 12]"},
 		{[]int64{6}, []int64{15}, "[3]"},
 		{[]int64{2, 4}, []int64{6}, "[2 2]"},

@@ -37,7 +37,7 @@ assert kron(unit(1, 1, 2), unit(2, 1, 2)) == unit(2, 1, 4)
 
 ALT = ("A 4 by 4 grid of cells, cut by heavy lines into four 2 by 2 blocks, each block tinted in its own colour. The "
        "block in place (i, j) holds the four cells E_ij ⊗ E_kl, with k giving the row and l the column inside the "
-       "block. Each cell is labelled with its pair of matrix units, so the 16 products of matrix units fill the 16 "
+       "block. Each cell is labelled with its pair of matrix units, so the 16 tensors of matrix units fill the 16 "
        "places of a 4 by 4 matrix, once each.")
 
 COL = {(1, 1): "series1", (1, 2): "series2", (2, 1): "series3", (2, 2): "series4"}

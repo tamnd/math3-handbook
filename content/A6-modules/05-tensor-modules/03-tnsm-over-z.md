@@ -21,7 +21,7 @@ So the group has at most $d$ elements, and the onto map $\tilde\mu$ is a bijecti
 In $\mathbb{Z}/4 \otimes \mathbb{Z}/6$, $d = 2$, so a pure tensor $a \otimes b$ is $1 \otimes 1$ when $ab$ is odd and $0$ otherwise (@fig:tnsm-cyclic).
 
 ::: figure fig:tnsm-cyclic {fig=a6-tnsm-cyclic width=0.95}
-The $24$ pure tensors $a \otimes b$ in $\mathbb{Z}/4 \otimes \mathbb{Z}/6$, with $a$ along the rows and $b$ along the columns. Each is $ab\,(1 \otimes 1)$, and $2\,(1 \otimes 1) = 0$, so the six shaded cells with $a$ and $b$ odd are $1 \otimes 1$ and the other $18$ cells are $0$.
+The pure tensors $a \otimes b$ for the $24$ pairs $(a, b)$ in $\mathbb{Z}/4 \otimes \mathbb{Z}/6$, with $a$ along the rows and $b$ along the columns. Each is $ab\,(1 \otimes 1)$, and $2\,(1 \otimes 1) = 0$, so the six shaded cells with $a$ and $b$ odd are $1 \otimes 1$ and the other $18$ cells are $0$.
 :::
 
 For coprime orders, as in $\mathbb{Z}/4 \otimes \mathbb{Z}/9$, the result is $0$. Also $\mathbb{Z} \otimes \mathbb{Z}/n \cong \mathbb{Z}/n$ by @prop:tnsm-unit, which is the proposition with $\mathbb{Z}$ read as $\mathbb{Z}/0$.
@@ -57,7 +57,7 @@ In $\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$, $1 \otimes 1 \neq 0$, b
 In $\mathbb{Z} \otimes \mathbb{Z}/2$, $2 \otimes 1 = 1 \otimes 2 = 1 \otimes 0 = 0$. In $2\mathbb{Z} \otimes \mathbb{Z}/2$ this fails, since $1 \notin 2\mathbb{Z}$, and $2 \otimes 1 \neq 0$: the map $(2k, b) \mapsto kb \bmod 2$ on $2\mathbb{Z} \times \mathbb{Z}/2$ is balanced and sends $(2, 1)$ to $1$.
 :::
 
-So the inclusion $2\mathbb{Z} \to \mathbb{Z}$ is one to one but sends the nonzero $2 \otimes 1$ to $0$ (@sec:tnsm-right-exact).
+So the inclusion $\iota : 2\mathbb{Z} \to \mathbb{Z}$ is one to one, but $\iota \otimes \mathrm{id}$ sends the nonzero $2 \otimes 1$ to $0$ (@sec:tnsm-right-exact).
 
 ## Quotients by an ideal
 
@@ -75,11 +75,11 @@ The left side is a left $R$-module by @prop:tnsm-bimodule. The map $\beta(r + I,
 For the inverse, let $\psi(m) = (1 + I) \otimes m$. For $a \in I$, $\psi(am) = (a + I) \otimes m = 0$, so $\psi$ induces $\bar\psi : M/IM \to R/I \otimes_R M$. Then $\varphi\bar\psi(m + IM) = m + IM$, and $\bar\psi\varphi((r + I) \otimes m) = (1 + I) \otimes rm = (r + I) \otimes m$. So $\bar\psi\varphi$ is the identity on pure tensors, hence everywhere.
 :::
 
-For ideals $I$ and $J$ of a commutative ring, $M = R/J$ gives $IM = (I + J)/J$, and so $R/I \otimes_R R/J \cong R/(I + J)$ (@thm:modh-isomorphism-theorems). For example, $\mathbb{Q}[x]/(x - 1) \otimes \mathbb{Q}[x]/(x + 1) = 0$, since $(x + 1) - (x - 1) = 2$ is a unit of $\mathbb{Q}[x]$.
+For ideals $I$ and $J$ of a commutative ring, $M = R/J$ gives $IM = (I + J)/J$, and so $R/I \otimes_R R/J \cong R/(I + J)$ (@thm:modh-isomorphism-theorems). For example, $\mathbb{Q}[x]/(x - 1) \otimes_{\mathbb{Q}[x]} \mathbb{Q}[x]/(x + 1) = 0$, since $(x + 1) - (x - 1) = 2$ is a unit of $\mathbb{Q}[x]$.
 
 ## Finite abelian groups
 
-A finite abelian group has the form $A \cong \mathbb{Z}/a_1 \oplus \dots \oplus \mathbb{Z}/a_s$ with invariant factors $1 < a_1 \mid \dots \mid a_s$ (@cor:snf-abelian-groups). With $B \cong \bigoplus_j \mathbb{Z}/b_j$, @prop:tnsm-direct-sums and @prop:tnsm-cyclic-groups give
+A finite abelian group has the form $A \cong \mathbb{Z}/a_1 \oplus \dots \oplus \mathbb{Z}/a_s$ with invariant factors $1 < a_1 \mid \dots \mid a_s$ (@cor:snf-abelian-groups). With $B \cong \bigoplus_j \mathbb{Z}/b_j$, @prop:tnsm-cyclic-groups and @prop:tnsm-direct-sums (proved in @sec:tnsm-right-exact) give
 $$ A \otimes B \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:tnsm-groups}
 
 ::: algorithm alg:tnsm-groups (The tensor product of two finite abelian groups)
@@ -120,7 +120,7 @@ for i := range m {
 return smith.StructureOf(m).Invariant
 ```
 
-Its tests check the examples above against @alg:tnsm-groups. A free part adds copies of the other group: $\mathbb{Z}^r \otimes B \cong B^r$, by @thm:tnsm-free.
+Its tests check that the program gives the groups found above. A free part adds copies of the other group: $\mathbb{Z}^r \otimes B \cong B^r$, by @thm:tnsm-free.
 
 ::: check chk:tnsm-over-z
 1. Find $\mathbb{Z}/6 \otimes \mathbb{Z}/15$ and the order of $2 \otimes 5$ in it.

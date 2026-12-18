@@ -14,9 +14,9 @@ Checking on pure tensors gives $(f'f) \otimes (g'g) = (f' \otimes g')(f \otimes 
 
 The sequence
 $$ 0 \to \mathbb{Z} \xrightarrow{\ 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}/2 \to 0 $$
-is exact (@def:quo-exact-sequence). Tensor it with $\mathbb{Z}/2$. By @prop:tnsm-unit and @prop:tnsm-cyclic-groups, each term becomes $\mathbb{Z}/2$, and the first map becomes
-$$ (2 \otimes 1)(k \otimes b) = 2k \otimes b = k \otimes 2b = k \otimes 0 = 0 , $$
-and $\pi \otimes 1$ is an isomorphism. The new sequence
+is exact (@ex:exsq-two). Tensor it with $\mathbb{Z}/2$. By @prop:tnsm-unit and @prop:tnsm-cyclic-groups, each term becomes $\mathbb{Z}/2$, and the first map becomes
+$$ (2 \otimes \mathrm{id})(k \otimes b) = 2k \otimes b = k \otimes 2b = k \otimes 0 = 0 , $$
+and $\pi \otimes \mathrm{id}$ is an isomorphism. The new sequence
 $$ \mathbb{Z}/2 \xrightarrow{\ 0\ } \mathbb{Z}/2 \xrightarrow{\ \cong\ } \mathbb{Z}/2 \to 0 $$
 is exact, but not with $0 \to$ in front (@fig:tnsm-not-left-exact). Up to $2\mathbb{Z} \cong \mathbb{Z}$, this is @ex:tnsm-2z.
 
@@ -72,17 +72,17 @@ A [[free-module|free module]] is a direct sum of copies of $R$ (@def:modh-free).
 Let $R$ be a ring.
 
 1. For each left $R$-module $M$, $R^n \otimes_R M \cong M^n$ as left $R$-modules, by $(r_1, \dots, r_n) \otimes m \mapsto (r_1 m, \dots, r_n m)$.
-2. If $R$ is commutative, $R^m \otimes_R R^n \cong R^{mn}$. If $e_1, \dots, e_m$ and $f_1, \dots, f_n$ are the standard bases, the $mn$ tensors $e_i \otimes f_j$ are a basis of $R^m \otimes_R R^n$.
+2. Let $R$ be commutative, and let $E$ and $F$ be free $R$-modules with bases $(e_i)_{i \in I}$ and $(f_j)_{j \in J}$. Then the tensors $e_i \otimes f_j$ are a basis of $E \otimes_R F$. So $R^m \otimes_R R^n \cong R^{mn}$.
 :::
 
 ::: proof
 1. By @prop:tnsm-direct-sums and @prop:tnsm-unit,
 $$ R^n \otimes_R M \cong \bigoplus_{i = 1}^n (R \otimes_R M) \cong M^n, \qquad (r_i)_i \otimes m \mapsto (r_i \otimes m)_i \mapsto (r_i m)_i . $$
 Both maps are $R$-linear for the action of @prop:tnsm-bimodule.
-2. With $M = R^n$ in item 1, $e_i \otimes f_j$ goes to the element of $(R^n)^m = R^{mn}$ with $f_j$ in place $i$ and $0$ elsewhere. These form the standard basis of $R^{mn}$.
+2. Write $E = \bigoplus_i R e_i$. As in item 1, @prop:tnsm-direct-sums and @prop:tnsm-unit give $E \otimes_R F \cong \bigoplus_{i \in I} F$, and $e_i \otimes f_j$ goes to $f_j$ in place $i$. These elements are a basis of $\bigoplus_i F$.
 :::
 
-For $x = \sum_i x_i e_i$ and $y = \sum_j y_j f_j$, $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$, with the coefficient matrix $x y^{\mathsf T}$. In $\mathbb{Z}^2 \otimes \mathbb{Z}^3$, for example, $(1, 2) \otimes (3, -1, 4)$ has the coefficients $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$. A pure tensor has a coefficient matrix of rank at most $1$, so $e_1 \otimes f_1 + e_2 \otimes f_2$ is not a pure tensor. Free modules of any rank behave in the same way: $R^{(I)} \otimes_R R^{(J)}$ is free on the $e_i \otimes f_j$.
+For $x = \sum_i x_i e_i$ and $y = \sum_j y_j f_j$, $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$, with the coefficient matrix $x y^{\mathsf T}$. In $\mathbb{Z}^2 \otimes \mathbb{Z}^3$, for example, $(1, 2) \otimes (3, -1, 4)$ has the coefficients $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$. A pure tensor has a coefficient matrix of rank at most $1$, so $e_1 \otimes f_1 + e_2 \otimes f_2$ is not a pure tensor.
 
 ## Tensor products from a presentation
 

@@ -184,7 +184,9 @@ func Norm(f, g []int64, s int64) smith.Poly {
 // and by the Chinese remainder theorem it is the product of the fields
 // Q[t]/(h_k) for the factors h_k. The factors are found by grouping the
 // complex roots of h into sets whose polynomial has integer coefficients and
-// divides h exactly.
+// divides h exactly. Each set contains the first root, which is enough, since
+// the factor through that root is found first and then removed. The search
+// stops at s = 20; the examples of the chapter need s = 1 or s = 2.
 func FieldFactors(f, g []int64) ([]smith.Poly, int64, error) {
 	for s := int64(1); s <= 20; s++ {
 		h := Norm(f, g, s)

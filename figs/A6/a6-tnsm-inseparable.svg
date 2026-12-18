@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="96.2pt" viewBox="0 0 377.47 96.2">
 <!-- figure a6-tnsm-inseparable from figs/A6/a6-tnsm-inseparable.py, function inseparable; fig:tnsm-inseparable -->
-<metadata id="m3-figure">{"name": "a6-tnsm-inseparable", "source": "figs/A6/a6-tnsm-inseparable.py", "function": "inseparable", "labels": ["fig:tnsm-inseparable"], "sha256": "9f9694bf248e209da5345532b6cf853a9e31bc197fcb2dbe41812602a87dc932", "alt": "Three rows of dots joined by arrows, for p = 2, 3 and 5. Each row starts at 1 and runs through the powers of ε up to ε^(p - 1), and the last arrow ends at a hollow dot 0. Every arrow is multiplication by ε, so ε^p = 0 while the powers before it are not 0."}</metadata>
+<metadata id="m3-figure">{"name": "a6-tnsm-inseparable", "source": "figs/A6/a6-tnsm-inseparable.py", "function": "inseparable", "labels": ["fig:tnsm-inseparable"], "sha256": "cc9cb8de50a5507841614f8149440bfa70d48b9aed6e6de49294247c50d655c4", "alt": "Three rows of dots joined by arrows, for p = 2, 3 and 5. Each row starts at 1 and runs through the powers of ε up to ε^(p - 1), and the last arrow ends at a hollow dot 0. Every arrow is multiplication by ε, so ε^p = 0 while the powers before it are not 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

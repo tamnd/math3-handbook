@@ -2,8 +2,8 @@
 
 K ⊗_k K is K[x]/((x - u)^p), and ε is the class of x - u. The program checks, for p = 2, 3, 5, 7, that the binomial
 coefficients C(p, j) with 0 < j < p are divisible by p, so (x - u)^p = x^p - u^p over F_p; it expands (x - u)^p as a
-polynomial in x and u with coefficients mod p to confirm this; and it checks that in K[x]/((x - u)^p), written in the
-basis 1, ε, ..., ε^(p - 1), multiplication by ε moves each basis vector one step and sends ε^(p - 1) to 0.
+polynomial in x and u with coefficients mod p to confirm this. So ε^p = (x - u)^p = 0, while 1, ε, ..., ε^(p - 1)
+are a basis of K[x]/((x - u)^p). The rows draw this basis, with multiplication by ε as a shift of coordinates.
 """
 
 from math import comb
@@ -22,7 +22,7 @@ for p in (2, 3, 5, 7):
 
 
 def times_eps(v, p):
-    """Multiply by ε in the basis 1, ε, ..., ε^(p - 1): the coordinates move one place, the last falls off."""
+    """Multiply by ε in the basis 1, ε, ..., ε^(p - 1), using ε^p = 0: the coordinates move one place."""
     return [0] + v[:-1]
 
 

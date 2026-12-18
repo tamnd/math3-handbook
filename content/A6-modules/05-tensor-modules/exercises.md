@@ -49,21 +49,6 @@ Let $M = \mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}^2$. Find the dimensi
 3. Find $\mathbb{Q}(i) \otimes_{\mathbb{Q}} \mathbb{R}$ and $\mathbb{Q}(i) \otimes_{\mathbb{Q}} \mathbb{C}$.
 :::
 
-::: exercise exr:tnsm-presentation {level=2}
-Let $M = \mathbb{Z}^2/A\mathbb{Z}^2$ with $A = \begin{pmatrix} 3 & 6 \\ 9 & 12 \end{pmatrix}$.
-
-1. Find $M \otimes \mathbb{Z}/2$, $M \otimes \mathbb{Z}/3$ and $M \otimes \mathbb{Z}/4$ from $A$ with its entries read modulo $2$, $3$ and $4$, as at the end of @sec:tnsm-right-exact.
-2. Find the Smith normal form of $A$, and check the three answers with @eq:tnsm-groups.
-:::
-
-::: exercise exr:tnsm-ranks {level=2}
-Let $A$ be a finitely generated abelian group of rank $r$ whose torsion part has the invariant factors $a_1 \mid \dots \mid a_s$.
-
-1. Show that $\dim_{\mathbb{Q}} (\mathbb{Q} \otimes A) = r$.
-2. Show that $\dim_{\mathbb{F}_p} (\mathbb{F}_p \otimes A) = r + {}$ the number of $a_i$ that $p$ divides.
-3. Find two abelian groups $A \not\cong B$ with $\mathbb{Q} \otimes A \cong \mathbb{Q} \otimes B$ and $\mathbb{F}_p \otimes A \cong \mathbb{F}_p \otimes B$ for every prime $p$.
-:::
-
 ::: exercise exr:tnsm-compute {level=2 compute=true}
 With `FieldFactors` of `examples/A6/tensor`, or with a program of your own that follows @alg:tnsm-fields, write each tensor product as a product of fields, and give the shift $s$ and the factors $h_i$.
 

@@ -39,7 +39,7 @@ title: Solutions
 :::
 
 ::: answer chk:tnsm-algebras
-1. The inclusions $\mathbb{Q} \to \mathbb{Q}[x]$ and $\mathbb{Z}[x] \to \mathbb{Q}[x]$ give, by part 3 of @thm:tnsm-algebra, a ring homomorphism $h$ with $h(q \otimes p) = qp$. The elements $1 \otimes x^j$ are a basis of $\mathbb{Q} \otimes \mathbb{Z}[x]$ over $\mathbb{Q}$ (@thm:tnsm-free, for any rank), and they go to the basis $x^j$ of $\mathbb{Q}[x]$. So $h$ is an isomorphism, as in the last remark of @ex:tnsm-polynomials.
+1. The inclusions $\mathbb{Q} \to \mathbb{Q}[x]$ and $\mathbb{Z}[x] \to \mathbb{Q}[x]$ give, by part 3 of @thm:tnsm-algebra, a ring homomorphism $h$ with $h(q \otimes p) = qp$. The elements $1 \otimes x^j$ are a basis of $\mathbb{Q} \otimes \mathbb{Z}[x]$ over $\mathbb{Q}$ (@thm:tnsm-free), and they go to the basis $x^j$ of $\mathbb{Q}[x]$. So $h$ is an isomorphism, as in the last remark of @ex:tnsm-polynomials.
 2. The row is $(2 - 1) \cdot 2 + 1 = 3$ and the column is $(1 - 1) \cdot 2 + 2 = 2$, so $\kappa(E_{21} \otimes E_{12}) = E_{32}$.
 3. $\psi(i \otimes 1 - 1 \otimes i) = (i, i) - (i, -i) = (0, 2i)$ and $\psi(i \otimes 1 + 1 \otimes i) = (2i, 0)$. The product is $(0 \cdot 2i, 2i \cdot 0) = (0, 0)$.
 :::
@@ -93,17 +93,6 @@ Over $\mathbb{Q}$ the torsion goes, so the dimension is $2$. Over $\mathbb{F}_p$
 1. Over $\mathbb{Q}(i)$, $x^2 + 1 = (x - i)(x + i)$, so @thm:tnsm-fields gives $\mathbb{Q}(i) \otimes \mathbb{Q}(i) \cong \mathbb{Q}(i) \times \mathbb{Q}(i)$ by $a \otimes b \mapsto (ab, \bar a b)$, as in @ex:tnsm-sqrt2. Then $1 \otimes 1 \mapsto (1, 1)$ and $i \otimes i \mapsto (-1, 1)$, so the idempotents are $\frac12(1 \otimes 1 - i \otimes i) \mapsto (1, 0)$ and $\frac12(1 \otimes 1 + i \otimes i) \mapsto (0, 1)$.
 2. $\mathbb{Q}(\sqrt 2) \subseteq \mathbb{R}$, so $x^2 + 1$ is irreducible over it, and the tensor product is the field $\mathbb{Q}(\sqrt 2)[x]/(x^2 + 1)$, of degree $4$. @alg:tnsm-fields finds the irreducible $h = t^4 - 2t^2 + 9$ with $s = 1$.
 3. $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$, and $\mathbb{C}[x]/((x - i)(x + i)) \cong \mathbb{C} \times \mathbb{C}$.
-:::
-
-::: solution exr:tnsm-presentation
-1. Modulo $2$, $A$ is $\begin{pmatrix} 1 & 0 \\ 1 & 0 \end{pmatrix}$, of rank $1$, so $M \otimes \mathbb{Z}/2 \cong \mathbb{Z}/2$. Modulo $3$, $A$ is $0$, so $M \otimes \mathbb{Z}/3 \cong (\mathbb{Z}/3)^2$. Modulo $4$, $A$ is $\begin{pmatrix} 3 & 2 \\ 1 & 0 \end{pmatrix}$. The first column gives $3e_1 + e_2 = 0$, so $e_2 = e_1$, and the second gives $2e_1 = 0$. So $M \otimes \mathbb{Z}/4 \cong \mathbb{Z}/2$.
-2. The gcd of the entries is $3$ and $\det A = 36 - 54 = -18$, so the Smith normal form is $\operatorname{diag}(3, 6)$ and $M \cong \mathbb{Z}/3 \oplus \mathbb{Z}/6$. Then @eq:tnsm-groups gives $0 \oplus \mathbb{Z}/2$, $\mathbb{Z}/3 \oplus \mathbb{Z}/3$ and $0 \oplus \mathbb{Z}/2$.
-:::
-
-::: solution exr:tnsm-ranks
-1. $A \cong \mathbb{Z}^r \oplus \bigoplus_i \mathbb{Z}/a_i$, and $\mathbb{Q} \otimes A \cong \mathbb{Q}^r$ by @prop:tnsm-direct-sums and @prop:tnsm-q-torsion.
-2. $\mathbb{F}_p \otimes A \cong \mathbb{F}_p^r \oplus \bigoplus_i \mathbb{Z}/\gcd(p, a_i)$, and $\gcd(p, a_i)$ is $p$ when $p \mid a_i$ and $1$ otherwise.
-3. $A = \mathbb{Z}/2$ and $B = \mathbb{Z}/4$: both give $0$ over $\mathbb{Q}$ and over $\mathbb{F}_p$ for $p$ odd, and $\mathbb{F}_2$ over $\mathbb{F}_2$.
 :::
 
 ::: solution exr:tnsm-compute

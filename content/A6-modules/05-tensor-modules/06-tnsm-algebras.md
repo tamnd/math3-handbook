@@ -61,7 +61,7 @@ so $\kappa$ is multiplicative by bilinearity, and $\kappa(I_m \otimes I_n) = I_{
 For example, $(E_{12} \otimes E_{21})(E_{21} \otimes E_{11}) = E_{11} \otimes E_{21}$. In @fig:tnsm-kronecker this reads $E_{23}E_{31} = E_{21}$ in $M_4(k)$.
 
 ::: figure fig:tnsm-kronecker {fig=a6-tnsm-kronecker width=0.8}
-The isomorphism $M_2(k) \otimes M_2(k) \cong M_4(k)$ on matrix units. The cell in row $r$ and column $c$ of a $4 \times 4$ matrix is the image of the label in it. The block in place $(i, j)$, in its own tint, holds the four products $E_{ij} \otimes E_{kl}$.
+The isomorphism $M_2(k) \otimes M_2(k) \cong M_4(k)$ on matrix units. The cell in row $r$ and column $c$ of a $4 \times 4$ matrix is the image of the label in it. The block in place $(i, j)$, in its own tint, holds the four tensors $E_{ij} \otimes E_{kl}$.
 :::
 
 ## Two copies of the complex numbers
@@ -80,7 +80,7 @@ $$ \psi(1 \otimes 1) = (1, 1), \quad \psi(1 \otimes i) = (i, -i), \quad \psi(i \
 Half the difference and half the sum of the first and last give $\psi(e_1) = (1, 0)$ and $\psi(e_2) = (0, 1)$. The middle two give $(i, 0)$ and $(0, i)$ in the same way. So $\psi$ is onto, hence an isomorphism, as both sides have dimension $4$ over $\mathbb{R}$. Then $e_1$ and $e_2$ have the stated properties, since their images do.
 :::
 
-@fig:tnsm-cc shows the two coordinates of $\psi$. As a ring map, $\psi$ shows zero divisors: $(i \otimes 1 - 1 \otimes i)(i \otimes 1 + 1 \otimes i) = -1 \otimes 1 + 1 \otimes 1 = 0$.
+@fig:tnsm-cc shows the two coordinates of $\psi$. Since $\psi$ is a ring isomorphism onto $\mathbb{C} \times \mathbb{C}$, $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ has zero divisors: $(i \otimes 1 - 1 \otimes i)(i \otimes 1 + 1 \otimes i) = -1 \otimes 1 + 1 \otimes 1 = 0$.
 
 ::: figure fig:tnsm-cc {fig=a6-tnsm-cc width=0.9}
 The coordinates of $\psi(z \otimes w) = (zw, z\bar w)$ for the four basis tensors and the two idempotents. (a) The first coordinate $zw$. (b) The second coordinate $z\bar w$. The tensors $1 \otimes 1$ and $i \otimes i$ agree in (b) and are opposite in (a), so half their difference is $e_1$, which is $1$ in (a) and $0$ in (b). Half their sum is $e_2$.
