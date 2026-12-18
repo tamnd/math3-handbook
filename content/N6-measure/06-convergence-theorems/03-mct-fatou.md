@@ -17,6 +17,8 @@ Let $f_1, f_2, \dots$ be measurable functions $X \to [0, \infty]$. Then
 $$ \int \liminf_{n \to \infty} f_n \, d\mu \le \liminf_{n \to \infty} \int f_n \, d\mu . $$ {#eq:mct-fatou}
 :::
 
+This inequality is **Fatou's lemma**. It needs no convergence: the lim inf exists for every sequence.
+
 ::: proof
 Put $g_k = \inf_{n \ge k} f_n$. These are measurable by @thm:mfn-limits, and they increase to $\liminf_n f_n$. For every $n \ge k$ we have $g_k \le f_n$, so $\int g_k \le \int f_n$, and hence $\int g_k \le \inf_{n \ge k} \int f_n$. By @thm:mct-monotone,
 $$ \int \liminf_n f_n = \lim_k \int g_k \le \lim_k \inf_{n \ge k} \int f_n = \liminf_n \int f_n . $$

@@ -23,6 +23,8 @@ Let $f_1, f_2, \dots$ and $f$ be measurable functions on $X$ with values in $\ma
 $$ \lim_{n \to \infty} \int |f_n - f| \, d\mu = 0 , \qquad \text{and} \qquad \lim_{n \to \infty} \int f_n \, d\mu = \int f \, d\mu . $$ {#eq:mct-dominated}
 :::
 
+This is the **dominated convergence theorem**. An integrable $g$ with $|f_n| \le g$ for all $n$ is a **dominating function** for the sequence, an integrable envelope in the words of @sec:mct-escape.
+
 ::: proof
 The countably many conditions hold together off one null set $N$. On $N$, set all the functions to $0$; by @prop:lint-zero-ae no integral changes. Now $f_n \to f$ and $|f_n| \le g$ at every point, so $|f| \le g$, and $f$ is integrable.
 

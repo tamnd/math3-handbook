@@ -47,19 +47,7 @@ $$ \sum_{n > N} \frac{1}{n^n} \le \sum_{n > N} \frac{1}{(N + 1)^n} = \frac{1}{N 
 4. return $S$, the bound $T$ on $\sum_n n^{-n} - S$, and the midpoint sum $Q$
 :::
 
-```go file=examples/N6/limits/limits.go region=sophomore
-for k := 1; k <= n; k++ {
-	sum += math.Pow(float64(k), -float64(k))
-}
-tail = math.Pow(float64(n+1), -float64(n)) / float64(n)
-h := 1 / float64(m)
-for i := 0; i < m; i++ {
-	x := (float64(i) + 0.5) * h
-	quad += math.Pow(x, -x) * h
-}
-```
-
-The partial sums for $N = 1, \dots, 6$ are $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ and $1.291285$. With $N = 12$ the bound $T$ is below $10^{-14}$. The midpoint sums are slower: their errors for $M = 10, 100, 1000$ are about $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ and $3.8 \cdot 10^{-7}$. The derivative of $x^{-x}$ has a logarithmic singularity at $0$, so the error falls by a factor near $70$ for each factor $10$ in $M$, not $100$. The tests of the package check both sides against $1.2912859970626636$.
+The partial sums for $N = 1, \dots, 6$ are $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ and $1.291285$. With $N = 12$ the bound $T$ is below $10^{-14}$. The midpoint sums are slower: their errors for $M = 10, 100, 1000$ are about $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ and $3.8 \cdot 10^{-7}$. The derivative of $x^{-x}$ has a logarithmic singularity at $0$, so the error falls by a factor near $70$ for each factor $10$ in $M$, not $100$. The Go package `limits` runs these steps, and its tests check both sides against $1.2912859970626636$.
 
 ## The first lemma of Borel and Cantelli
 
@@ -76,7 +64,7 @@ Let $C = \sum_n \mathbf{1}_{A_n}$. Then $C(x)$ counts the sets $A_n$ that contai
 The proof gives more than P1 did: the mean number of sets that contain a point is $\sum_n \mu(A_n)$. @fig:mct-borel-cantelli shows the count for two sequences of arcs laid end to end around the circle $[0, 1)$.
 
 ::: figure fig:mct-borel-cantelli {fig=n6-mct-borel-cantelli width=0.95}
-The count $C_K(x) = \sum_{n \le K} \mathbf{1}_{A_n}(x)$ for arcs $A_n$ laid end to end around $[0, 1)$, the first from $0$. Left: arcs of length $\frac{1}{n^2}$. Their total length is $\frac{\pi^2}{6} \approx 1.64$, so they go once around and stop, and $C_K \le 2$ for every $K$. Right: arcs of length $\frac1n$. Their total length is infinite, so they go around again and again, and $C_K$ grows like $\ln K$ at every point.
+The count $C_K(x) = \sum_{n \le K} \mathbf{1}_{A_n}(x)$ for $K = 5, 20, 60$, for arcs $A_n$ laid end to end around $[0, 1)$, the first from $0$. Left: arcs of length $\frac{1}{n^2}$. Their total length is $\frac{\pi^2}{6} \approx 1.64$, so they go once around and stop, and $C_K \le 2$ for every $K$. Right: arcs of length $\frac1n$. Their total length is infinite, so they go around again and again, and $C_K$ grows like $\ln K$ at every point.
 :::
 
 ::: check chk:mct-series

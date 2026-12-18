@@ -1,0 +1,5 @@
+title: "The monotone and dominated convergence theorems"
+budget: 30
+concepts: [monotone-convergence-theorem, fatou-lemma, dominated-convergence-theorem, dominating-function, uniformly-integrable-family, measure-with-density]
+figures: [n6-mct-opening, n6-mct-monotone, n6-mct-fatou, n6-mct-dominated, n6-mct-no-envelope, n6-mct-parameter, n6-mct-tails, n6-mct-sophomore, n6-mct-borel-cantelli]
+sources: [lebesgue1904, levi1906, fatou1906, vitali1907, borel1909, cantelli1917, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]

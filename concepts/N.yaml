@@ -6243,3 +6243,62 @@
     vi: []
   home: N6/05-lebesgue-integral/06-lint-functional
   prerequisites: [integrable-function-measure]
+- id: monotone-convergence-theorem
+  term:
+    en: monotone convergence theorem
+    vi: định lý hội tụ đơn điệu
+  forms:
+    en: [monotone convergence]
+    vi: [hội tụ đơn điệu]
+  home: N6/06-convergence-theorems/02-mct-monotone
+  prerequisites: [integral-against-measure, measurable-map]
+  mathlib: MeasureTheory.lintegral_iSup
+- id: fatou-lemma
+  term:
+    en: Fatou's lemma
+    vi: bổ đề Fatou
+  forms:
+    en: [lemma of Fatou]
+    vi: [bổ đề của Fatou]
+  home: N6/06-convergence-theorems/03-mct-fatou
+  prerequisites: [monotone-convergence-theorem]
+  mathlib: MeasureTheory.lintegral_liminf_le
+- id: dominated-convergence-theorem
+  term:
+    en: dominated convergence theorem
+    vi: định lý hội tụ bị chặn
+  forms:
+    en: [dominated convergence]
+    vi: [hội tụ bị chặn]
+  home: N6/06-convergence-theorems/04-mct-dominated
+  prerequisites: [fatou-lemma, integrable-function-measure]
+  mathlib: MeasureTheory.tendsto_integral_of_dominated_convergence
+- id: dominating-function
+  term:
+    en: dominating function
+    vi: hàm trội
+  forms:
+    en: [dominating functions]
+    vi: [các hàm trội]
+  home: N6/06-convergence-theorems/04-mct-dominated
+  prerequisites: [integrable-function-measure]
+- id: uniformly-integrable-family
+  term:
+    en: uniformly integrable
+    vi: khả tích đều
+  forms:
+    en: [uniform integrability, uniformly integrable family]
+    vi: [tính khả tích đều, họ khả tích đều]
+  home: N6/06-convergence-theorems/06-mct-uniform-integrability
+  prerequisites: [integrable-function-measure, measure-on-sigma-algebra]
+  mathlib: MeasureTheory.UnifIntegrable
+- id: measure-with-density
+  term:
+    en: measure with density
+    vi: độ đo có mật độ
+  forms:
+    en: [measures with density]
+    vi: [các độ đo có mật độ]
+  home: N6/06-convergence-theorems/02-mct-monotone
+  prerequisites: [measure-on-sigma-algebra, integral-against-measure]
+  mathlib: MeasureTheory.Measure.withDensity

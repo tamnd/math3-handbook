@@ -17,7 +17,7 @@ Let $f_1, f_2, \dots$ be measurable functions $X \to [0, \infty]$ with $f_1 \le 
 $$ \int f \, d\mu = \lim_{n \to \infty} \int f_n \, d\mu . $$ {#eq:mct-monotone}
 :::
 
-The limit $f$ exists at every point, as the limit of an increasing sequence in $[0, \infty]$, and it is measurable by @thm:mfn-limits. Both sides of @eq:mct-monotone may be $\infty$.
+This is the **monotone convergence theorem**. The limit $f$ exists at every point, as the limit of an increasing sequence in $[0, \infty]$, and it is measurable by @thm:mfn-limits. Both sides of @eq:mct-monotone may be $\infty$.
 
 ::: proof
 Since $f_n \le f_{n + 1} \le f$, the integrals $\int f_n$ increase and are at most $\int f$. So $L = \lim_n \int f_n$ exists in $[0, \infty]$, and $L \le \int f$.

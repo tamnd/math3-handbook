@@ -61,7 +61,7 @@ The gamma function is differentiable on $(0, \infty)$, with
 $$ \Gamma'(s) = \int_0^\infty x^{s - 1} \ln x \, e^{-x} \, dx . $$
 Let $0 < a < b$. For $s \in (a, b)$ and $x > 0$ we have $x^{s - 1} \le x^{a - 1} + x^{b - 1}$, since $x^{s - 1} \le x^{a - 1}$ for $x \le 1$ and $x^{s - 1} \le x^{b - 1}$ for $x \ge 1$. So $\partial_s (x^{s - 1} e^{-x}) = x^{s - 1} \ln x \, e^{-x}$ has the envelope
 $$ g(x) = (x^{a - 1} + x^{b - 1}) \, |\ln x| \, e^{-x} . $$
-Near $0$, $|\ln x| \le C_\varepsilon x^{-\varepsilon}$ for each $\varepsilon > 0$, and with $\varepsilon = \frac{a}{2}$ the function $g$ is at most a constant times $x^{a/2 - 1}$, which is integrable on $(0, 1]$. Near $\infty$, $e^{-x}$ beats every power and the logarithm. So $g$ is integrable, and @thm:mct-parameter-derivative applies on $(a, b)$. The same argument gives all higher derivatives.
+Near $0$, $|\ln x| \le C_\varepsilon x^{-\varepsilon}$ for each $\varepsilon > 0$, and with $\varepsilon = \frac{a}{2}$ the function $g$ is at most a constant times $x^{a/2 - 1}$, which is integrable on $(0, 1]$. Near $\infty$, $e^{-x}$ beats every power and the logarithm. So $g$ is integrable, and @thm:mct-parameter-derivative applies on $(a, b)$.
 :::
 
 ::: check chk:mct-parameter
