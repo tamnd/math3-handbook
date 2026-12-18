@@ -1,0 +1,5 @@
+title: Weak convergence, tightness and Prokhorov's theorem
+budget: 32
+concepts: [continuity-set, portmanteau-theorem, continuous-mapping-theorem, helly-selection-theorem, tight-family, prokhorov-theorem, skorokhod-representation-theorem, slutsky-lemma, levy-prokhorov-metric]
+figures: [p3-wconv-opening, p3-wconv-portmanteau, p3-wconv-boundary, p3-wconv-mapping, p3-wconv-helly, p3-wconv-escape, p3-wconv-tight, p3-wconv-skorokhod, p3-wconv-levy-distance, p3-wconv-slutsky]
+sources: [helly1912, levy1925, slutsky1925, aleksandrov1943, prokhorov1956, skorokhod1956, billingsley1968, durrett2019, billingsley1995, mathlib2026]

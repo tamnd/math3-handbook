@@ -1,0 +1,12 @@
+key: skorokhod1956
+type: article
+authors: [A. V. Skorokhod]
+title: Limit theorems for stochastic processes
+journal: Theory of Probability and Its Applications
+volume: 1
+number: 3
+year: 1956
+pages: 261-290
+doi: 10.1137/1101022
+open: false
+note: Introduces the topologies on paths with jumps, and shows that weak convergence on a complete separable metric space can be realized by almost sure convergence on one probability space.

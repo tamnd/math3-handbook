@@ -1,0 +1,12 @@
+key: gu1996
+type: article
+authors: [Ming Gu, Stanley C. Eisenstat]
+title: Efficient algorithms for computing a strong rank-revealing QR factorization
+journal: SIAM Journal on Scientific Computing
+volume: 17
+number: 4
+year: 1996
+pages: 848-869
+doi: 10.1137/0917055
+open: false
+note: A strong rank-revealing QR factorization exists for every matrix and can be found in about the cost of QR with column pivoting, by exchanges of columns that raise the determinant of the leading block.

@@ -1,0 +1,12 @@
+key: givens1958
+type: article
+authors: [Wallace Givens]
+title: Computation of plane unitary rotations transforming a general matrix to triangular form
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 6
+number: 1
+year: 1958
+pages: 26-50
+doi: 10.1137/0106004
+open: false
+note: Reduces a matrix to triangular form by a sequence of plane rotations, each of which makes one entry zero.
