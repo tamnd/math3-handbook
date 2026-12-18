@@ -1,0 +1,10 @@
+key: anosov1967
+type: book
+authors: [D. V. Anosov]
+title: Geodesic flows on closed Riemannian manifolds with negative curvature
+publisher: American Mathematical Society
+series: Proceedings of the Steklov Institute of Mathematics
+volume: 90
+year: 1967
+open: false
+note: Translated from the Russian Trudy Matematicheskogo Instituta imeni V. A. Steklova 90 (1967); the English translation appeared in 1969. Introduces the U-systems, now called Anosov systems, proves that they are structurally stable, and proves that geodesic flows in negative curvature are U-systems and ergodic.

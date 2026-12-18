@@ -6302,3 +6302,66 @@
   home: N6/06-convergence-theorems/02-mct-monotone
   prerequisites: [measure-on-sigma-algebra, integral-against-measure]
   mathlib: MeasureTheory.Measure.withDensity
+- id: c1-distance
+  term:
+    en: C^1 distance
+    vi: khoảng cách C^1
+  forms:
+    en: [C1 distance]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [diffeomorphism]
+  mathlib: none
+- id: structurally-stable
+  term:
+    en: structurally stable
+    vi: ổn định cấu trúc
+  forms:
+    en: [structural stability]
+  home: N10/04-structural-stability/01-sst-idea
+  prerequisites: [c1-distance, conjugacy-of-maps]
+  mathlib: none
+- id: hyperbolic-toral-automorphism
+  term:
+    en: hyperbolic toral automorphism
+    vi: tự đẳng cấu hyperbolic của xuyến
+  forms:
+    en: [hyperbolic toral automorphisms, cat map]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [torus, hyperbolic-fixed-point]
+  mathlib: none
+- id: expansive-map
+  term:
+    en: expansive map
+    vi: ánh xạ giãn cách
+  forms:
+    en: [expansive maps, expansive]
+  home: N10/04-structural-stability/03-sst-cat-map
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: expanding-map
+  term:
+    en: expanding map
+    vi: ánh xạ giãn
+  forms:
+    en: [expanding maps]
+  home: N10/04-structural-stability/04-sst-expanding
+  prerequisites: [circle-map-lift, degree-of-circle-map]
+  mathlib: none
+- id: saddle-connection
+  term:
+    en: saddle connection
+    vi: đường nối yên ngựa
+  forms:
+    en: [saddle connections]
+  home: N10/04-structural-stability/05-sst-peixoto
+  prerequisites: [saddle-equilibrium, stable-manifold]
+  mathlib: none
+- id: morse-smale-system
+  term:
+    en: Morse-Smale system
+    vi: hệ Morse-Smale
+  forms:
+    en: [Morse-Smale systems, Morse-Smale]
+  home: N10/04-structural-stability/06-sst-morse-smale
+  prerequisites: [transverse-intersection, gradient-system, structurally-stable]
+  mathlib: none

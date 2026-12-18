@@ -1,0 +1,12 @@
+key: peixoto1962
+type: article
+authors: [M. M. Peixoto]
+title: Structural stability on two-dimensional manifolds
+journal: Topology
+volume: 1
+number: 2
+year: 1962
+pages: 101-120
+doi: 10.1016/0040-9383(65)90018-2
+open: false
+note: Proves that a C^1 vector field on a compact orientable surface is structurally stable exactly when its equilibria and closed orbits are hyperbolic and finite in number, no orbit joins two saddles, and every limit set is an equilibrium or a closed orbit, and that such fields are open and dense. This is the theorem of Section 4.5.

@@ -1,0 +1,12 @@
+key: smale1967
+type: article
+authors: [S. Smale]
+title: Differentiable dynamical systems
+journal: Bulletin of the American Mathematical Society
+volume: 73
+number: 6
+year: 1967
+pages: 747-817
+doi: 10.1090/S0002-9904-1967-11798-1
+open: true
+note: The survey that set the programme of hyperbolic dynamics. It introduces the horseshoe and Axiom A, and proposes hyperbolicity of the nonwandering set as the condition for structural stability, as in Section 4.6.
