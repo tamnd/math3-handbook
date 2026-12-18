@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-murec-search.py in Vietnamese.
+'the first 0: the search stops, the value is 3': 'số 0 đầu tiên: phép tìm kiếm dừng, giá trị là 3'
+'the search waits at y = 1 for ever:': 'phép tìm kiếm chờ mãi tại y = 1:'
+'the value is undefined, although f(x, 2) = 0': 'giá trị không xác định, mặc dù f(x, 2) = 0'
