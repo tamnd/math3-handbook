@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.4pt" height="155.42pt" viewBox="0 0 349.4 155.42">
 <!-- figure n10-hgr-resonance from figs/N10/n10-hgr-resonance.py, function resonance; fig:hgr-resonance -->
-<metadata id="m3-figure">{"name": "n10-hgr-resonance", "source": "figs/N10/n10-hgr-resonance.py", "function": "resonance", "labels": ["fig:hgr-resonance"], "sha256": "b375316e471de026c62a94a57fe35e6b14a26a405f1ccd99dc263fe4ca538377", "alt": "Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. Right: nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = plus and minus 0.6 and come back to their level at 0 and at plus and minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hgr-resonance", "source": "figs/N10/n10-hgr-resonance.py", "function": "resonance", "labels": ["fig:hgr-resonance"], "sha256": "ff0f184694626c75ce6c32e71cac3cc64a430614a63c5481aeefcad788b91296", "alt": "Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. Right: nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = plus and minus 0.6 and come back to their level at 0 and at plus and minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -166,17 +166,21 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="249.512" y="9.259"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 214.37 79.42 L 204.54 79.42 C 203.99 79.42 203.55 79.87 203.55 80.41 L 203.55 86.25 C 203.55 86.8 203.99 87.25 204.54 87.25 L 214.37 87.25 C 214.92 87.25 215.36 86.8 215.36 86.25 L 215.36 80.41 C 215.36 79.87 214.92 79.42 214.37 79.42 Z M 214.37 79.42 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="205.034" y="85.739"/>
 <use xlink:href="#glyph-1-1" x="210.179" y="85.739"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 307.79 79.42 L 303.1 79.42 C 302.55 79.42 302.11 79.87 302.11 80.41 L 302.11 86.25 C 302.11 86.8 302.55 87.25 303.1 87.25 L 307.79 87.25 C 308.34 87.25 308.78 86.8 308.78 86.25 L 308.78 80.41 C 308.78 79.87 308.34 79.42 307.79 79.42 Z M 307.79 79.42 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="303.599" y="85.739"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 253.68 120.73 L 243.84 120.73 C 243.3 120.73 242.85 121.17 242.85 121.72 L 242.85 127.55 C 242.85 128.1 243.3 128.55 243.84 128.55 L 253.68 128.55 C 254.22 128.55 254.67 128.1 254.67 127.55 L 254.67 121.72 C 254.67 121.17 254.22 120.73 253.68 120.73 Z M 253.68 120.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="244.34" y="127.042"/>
 <use xlink:href="#glyph-1-1" x="249.485" y="127.042"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 253.68 24.73 L 248.99 24.73 C 248.44 24.73 248 25.18 248 25.73 L 248 31.56 C 248 32.11 248.44 32.55 248.99 32.55 L 253.68 32.55 C 254.22 32.55 254.67 32.11 254.67 31.56 L 254.67 25.73 C 254.67 25.18 254.22 24.73 253.68 24.73 Z M 253.68 24.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="249.485" y="31.05"/>
 </g>

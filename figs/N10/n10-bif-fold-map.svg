@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.99pt" height="208.63pt" viewBox="0 0 207.99 208.63">
 <!-- figure n10-bif-fold-map from figs/N10/n10-bif-fold-map.py, function fold_map; fig:bif-fold-map -->
-<metadata id="m3-figure">{"name": "n10-bif-fold-map", "source": "figs/N10/n10-bif-fold-map.py", "function": "fold_map", "labels": ["fig:bif-fold-map"], "sha256": "8052c643132d806b312bd864ca98f8f4b4d8292d924f66777ca324b4fc1522cc", "alt": "The diagonal and three increasing exponential curves on the square from 0 to 2.2. The lowest curve crosses the diagonal twice, at a solid dot near 0.49 and a hollow dot near 1.78. The middle curve touches the diagonal at x = 1. The highest curve lies above the diagonal, and a staircase from 0 climbs between it and the diagonal, with small steps near x = 1 and large ones after."}</metadata>
+<metadata id="m3-figure">{"name": "n10-bif-fold-map", "source": "figs/N10/n10-bif-fold-map.py", "function": "fold_map", "labels": ["fig:bif-fold-map"], "sha256": "5a0d05e2f2a7f2dcff5638e841d2b7ae58bcb774e622d5a270aa30a371d16759", "alt": "The diagonal and three increasing exponential curves on the square from 0 to 2.2. The lowest curve crosses the diagonal twice, at a solid dot near 0.49 and a hollow dot near 1.78. The middle curve touches the diagonal at x = 1. The highest curve lies above the diagonal, and a staircase from 0 climbs between it and the diagonal, with small steps near x = 1 and large ones after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,15 +80,15 @@
 <use xlink:href="#glyph-1-1" x="4.192" y="40.454"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="172.111" y="25.888"/>
+<use xlink:href="#glyph-1-2" x="143.729" y="85.226"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="178.515" y="25.888"/>
+<use xlink:href="#glyph-1-3" x="150.134" y="85.226"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="185.883" y="25.888"/>
-<use xlink:href="#glyph-1-5" x="189.582" y="25.888"/>
-<use xlink:href="#glyph-1-6" x="191.332" y="25.888"/>
+<use xlink:href="#glyph-1-4" x="157.501" y="85.226"/>
+<use xlink:href="#glyph-1-5" x="161.2" y="85.226"/>
+<use xlink:href="#glyph-1-6" x="162.951" y="85.226"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="93.575" y="69.975"/>

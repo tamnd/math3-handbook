@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.59pt" height="154.72pt" viewBox="0 0 229.59 154.72">
 <!-- figure n10-orb-poincare-section from figs/N10/n10-orb-poincare-section.py, function section; fig:orb-poincare-section -->
-<metadata id="m3-figure">{"name": "n10-orb-poincare-section", "source": "figs/N10/n10-orb-poincare-section.py", "function": "section", "labels": ["fig:orb-poincare-section"], "sha256": "532f63a269def3ba2608dd79344d5a9e520b55e1302124b599bcdaf70b58e892", "alt": "A picture in space. A grey vertical square, the section, stands on the positive x axis. An accent circle of radius 1 in the horizontal plane passes through the square. An ink orbit starts on the square above and inside the circle, winds around three times, coming down and out towards the circle, and crosses the square at three more points. Arrows on the square join each crossing to the next."}</metadata>
+<metadata id="m3-figure">{"name": "n10-orb-poincare-section", "source": "figs/N10/n10-orb-poincare-section.py", "function": "section", "labels": ["fig:orb-poincare-section"], "sha256": "efc48c30a47d7ac8548869f1e5946199f8ad18be67609baa7b708df5e840efb3", "alt": "A picture in space. A grey vertical square, the section, stands on the positive x axis. An accent circle of radius 1 in the horizontal plane passes through the square. An ink orbit starts on the square above and inside the circle, winds around three times, coming down and out towards the circle, and crosses the square at three more points. Arrows on the square join each crossing to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,9 +90,11 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="95.703" y="7.451"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 114.86 36.92 L 109.7 36.92 C 109.16 36.92 108.71 37.36 108.71 37.91 L 108.71 47.2 C 108.71 47.74 109.16 48.19 109.7 48.19 L 114.86 48.19 C 115.41 48.19 115.86 47.74 115.86 47.2 L 115.86 37.91 C 115.86 37.36 115.41 36.92 114.86 36.92 Z M 114.86 36.92 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="110.825" y="37.265"/>
+<use xlink:href="#glyph-0-3" x="110.202" y="44.656"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 152.01 67.53 L 135.13 67.53 C 134.58 67.53 134.14 67.98 134.14 68.53 L 134.14 78.09 C 134.14 78.64 134.58 79.09 135.13 79.09 L 152.01 79.09 C 152.56 79.09 153.01 78.64 153.01 78.09 L 153.01 68.53 C 153.01 67.98 152.56 67.53 152.01 67.53 Z M 152.01 67.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="135.628" y="75.557"/>
 </g>

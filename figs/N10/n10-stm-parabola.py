@@ -66,7 +66,7 @@ ALT = ("A parabola opening upwards through the origin, drawn in the accent colou
 @figure("n10-stm-parabola", size=(3.3, 2.7), aspect="auto", alt=ALT)
 def parabola(c):
     c.axes(X0, X1, Y0, Y1, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3, 4], over=0.1)
-    c.function(lambda x: x * x, -2.14, 2.14, color="accent", width=style.CURVE)
+    c.function(lambda x: x * x, -2.1, 2.1, color="accent", width=style.CURVE)
     for o in OFF:
         c.path(o, color="muted", width=style.VECTOR, dash="dashed")
         for p in o:

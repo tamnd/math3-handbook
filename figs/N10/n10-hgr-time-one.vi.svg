@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.29pt" height="191.13pt" viewBox="0 0 371.29 191.13">
 <!-- figure n10-hgr-time-one from figs/N10/n10-hgr-time-one.py, function time_one; fig:hgr-time-one -->
-<metadata id="m3-figure">{"name": "n10-hgr-time-one", "source": "figs/N10/n10-hgr-time-one.py", "function": "time_one", "labels": ["fig:hgr-time-one"], "sha256": "d55bb3769f4fb5ba1a6357dc73c00bf12e33a9f9a3f9edbc63874cb2d91780af", "alt": "Two square panels over the same window. Left: the saddle of x' = -x, y' = y + x squared. The vertical axis is the unstable curve, a parabola opening downward through the origin is the stable curve, and grey curves of the form (y + x squared over 3) times x = const run in along the parabola and out along the axis, with arrows. Right: the same curves dashed, with dots marking the points that eight solutions pass at whole times; consecutive dots grow farther apart as they leave along the vertical axis."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hgr-time-one", "source": "figs/N10/n10-hgr-time-one.py", "function": "time_one", "labels": ["fig:hgr-time-one"], "sha256": "f5be31651609d6980a02ab9ff61dbb74dfd0d1f12371d2863f74747a599c97d5", "alt": "Two square panels over the same window. Left: the saddle of x' = -x, y' = y + x squared. The vertical axis is the unstable curve, a parabola opening downward through the origin is the stable curve, and grey curves of the form (y + x squared over 3) times x = const run in along the parabola and out along the axis, with arrows. Right: the same curves dashed, with dots marking the points that eight solutions pass at whole times; consecutive dots grow farther apart as they leave along the vertical axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -168,17 +168,21 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="70.239" y="9.243"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 33.01 97.63 L 23.18 97.63 C 22.64 97.63 22.2 98.08 22.2 98.62 L 22.2 104.46 C 22.2 105 22.64 105.45 23.18 105.45 L 33.01 105.45 C 33.55 105.45 34 105 34 104.46 L 34 98.62 C 34 98.08 33.55 97.63 33.01 97.63 Z M 33.01 97.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="23.681" y="103.946"/>
 <use xlink:href="#glyph-1-1" x="28.822" y="103.946"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 130.55 97.63 L 125.88 97.63 C 125.33 97.63 124.88 98.08 124.88 98.62 L 124.88 104.46 C 124.88 105 125.33 105.45 125.88 105.45 L 130.55 105.45 C 131.1 105.45 131.55 105 131.55 104.46 L 131.55 98.62 C 131.55 98.08 131.1 97.63 130.55 97.63 Z M 130.55 97.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="126.37" y="103.946"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 74.4 141.02 L 64.57 141.02 C 64.03 141.02 63.58 141.46 63.58 142.01 L 63.58 147.84 C 63.58 148.39 64.03 148.84 64.57 148.84 L 74.4 148.84 C 74.95 148.84 75.39 148.39 75.39 147.84 L 75.39 142.01 C 75.39 141.46 74.95 141.02 74.4 141.02 Z M 74.4 141.02 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="65.071" y="147.332"/>
 <use xlink:href="#glyph-1-1" x="70.212" y="147.332"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 74.4 40.87 L 69.71 40.87 C 69.17 40.87 68.73 41.32 68.73 41.86 L 68.73 47.7 C 68.73 48.24 69.17 48.69 69.71 48.69 L 74.4 48.69 C 74.95 48.69 75.39 48.24 75.39 47.7 L 75.39 41.86 C 75.39 41.32 74.95 40.87 74.4 40.87 Z M 74.4 40.87 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="70.212" y="47.184"/>
 </g>
@@ -266,17 +270,21 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="267.344" y="9.243"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 230.11 97.63 L 220.29 97.63 C 219.74 97.63 219.3 98.08 219.3 98.62 L 219.3 104.46 C 219.3 105 219.74 105.45 220.29 105.45 L 230.11 105.45 C 230.66 105.45 231.11 105 231.11 104.46 L 231.11 98.62 C 231.11 98.08 230.66 97.63 230.11 97.63 Z M 230.11 97.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="220.786" y="103.946"/>
 <use xlink:href="#glyph-1-1" x="225.928" y="103.946"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 327.66 97.63 L 322.98 97.63 C 322.43 97.63 321.99 98.08 321.99 98.62 L 321.99 104.46 C 321.99 105 322.43 105.45 322.98 105.45 L 327.66 105.45 C 328.21 105.45 328.65 105 328.65 104.46 L 328.65 98.62 C 328.65 98.08 328.21 97.63 327.66 97.63 Z M 327.66 97.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="323.475" y="103.946"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 271.5 141.02 L 261.68 141.02 C 261.13 141.02 260.69 141.46 260.69 142.01 L 260.69 147.84 C 260.69 148.39 261.13 148.84 261.68 148.84 L 271.5 148.84 C 272.05 148.84 272.5 148.39 272.5 147.84 L 272.5 142.01 C 272.5 141.46 272.05 141.02 271.5 141.02 Z M 271.5 141.02 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="262.176" y="147.332"/>
 <use xlink:href="#glyph-1-1" x="267.318" y="147.332"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 271.5 40.87 L 266.82 40.87 C 266.27 40.87 265.83 41.32 265.83 41.86 L 265.83 47.7 C 265.83 48.24 266.27 48.69 266.82 48.69 L 271.5 48.69 C 272.05 48.69 272.5 48.24 272.5 47.7 L 272.5 41.86 C 272.5 41.32 272.05 40.87 271.5 40.87 Z M 271.5 40.87 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="267.318" y="47.184"/>
 </g>

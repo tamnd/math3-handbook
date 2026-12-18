@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="159.95pt" viewBox="0 0 376.74 159.95">
 <!-- figure n10-stm-homoclinic from figs/N10/n10-stm-homoclinic.py, function homoclinic; fig:stm-homoclinic -->
-<metadata id="m3-figure">{"name": "n10-stm-homoclinic", "source": "figs/N10/n10-stm-homoclinic.py", "function": "homoclinic", "labels": ["fig:stm-homoclinic"], "sha256": "ce2bbab7e5ecbd168ba1f196fa654a6f27c5c17110a37790d14aca94f25835e3", "alt": "The (theta, v) plane from -3.5 to 3.5. An accent curve leaves the saddle at the left, rises in an arch to v about 2, and comes down at the right; a grey curve leaves the saddle at the right and arches back to the left a little lower. They cross twice, near theta = -2.4 and theta = 2.2. An open circle marks the left crossing x, and dots close to the two saddles mark its image and its preimage."}</metadata>
+<metadata id="m3-figure">{"name": "n10-stm-homoclinic", "source": "figs/N10/n10-stm-homoclinic.py", "function": "homoclinic", "labels": ["fig:stm-homoclinic"], "sha256": "ad23d7bfab3ad99ff6aa49012b63154050d5de03988da1c082e52c67ae634571", "alt": "The (theta, v) plane from -3.5 to 3.5. An accent curve leaves the saddle at the left, rises in an arch to v about 2, and comes down at the right; a grey curve leaves the saddle at the right and arches back to the left a little lower. They cross twice, near theta = -2.4 and theta = 2.2. An open circle marks the left crossing x, and dots close to the two saddles mark its image and its preimage."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,33 +98,42 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="175.696" y="12.211"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 33.29 134.31 L 23.43 134.31 C 22.88 134.31 22.44 134.76 22.44 135.31 L 22.44 141.24 C 22.44 141.79 22.88 142.24 23.43 142.24 L 33.29 142.24 C 33.84 142.24 34.29 141.79 34.29 141.24 L 34.29 135.31 C 34.29 134.76 33.84 134.31 33.29 134.31 Z M 33.29 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="23.932" y="140.665"/>
 <use xlink:href="#glyph-1-1" x="29.093" y="140.665"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 84.88 134.31 L 75.02 134.31 C 74.47 134.31 74.02 134.76 74.02 135.31 L 74.02 141.18 C 74.02 141.73 74.47 142.18 75.02 142.18 L 84.88 142.18 C 85.43 142.18 85.88 141.73 85.88 141.18 L 85.88 135.31 C 85.88 134.76 85.43 134.31 84.88 134.31 Z M 84.88 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.516" y="140.665"/>
 <use xlink:href="#glyph-1-2" x="80.677" y="140.665"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 136.43 134.31 L 126.57 134.31 C 126.02 134.31 125.58 134.76 125.58 135.31 L 125.58 141.16 C 125.58 141.71 126.02 142.16 126.57 142.16 L 136.43 142.16 C 136.98 142.16 137.43 141.71 137.43 141.16 L 137.43 135.31 C 137.43 134.76 136.98 134.31 136.43 134.31 Z M 136.43 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="127.071" y="140.649"/>
 <use xlink:href="#glyph-1-3" x="132.232" y="140.649"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 237.02 134.31 L 232.32 134.31 C 231.77 134.31 231.33 134.76 231.33 135.31 L 231.33 141.16 C 231.33 141.71 231.77 142.16 232.32 142.16 L 237.02 142.16 C 237.57 142.16 238.02 141.71 238.02 141.16 L 238.02 135.31 C 238.02 134.76 237.57 134.31 237.02 134.31 Z M 237.02 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="232.82" y="140.649"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 288.58 134.31 L 283.88 134.31 C 283.33 134.31 282.88 134.76 282.88 135.31 L 282.88 141.18 C 282.88 141.73 283.33 142.18 283.88 142.18 L 288.58 142.18 C 289.12 142.18 289.57 141.73 289.57 141.18 L 289.57 135.31 C 289.57 134.76 289.12 134.31 288.58 134.31 Z M 288.58 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="284.375" y="140.665"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 340.16 134.31 L 335.46 134.31 C 334.91 134.31 334.46 134.76 334.46 135.31 L 334.46 141.24 C 334.46 141.79 334.91 142.24 335.46 142.24 L 340.16 142.24 C 340.71 142.24 341.16 141.79 341.16 141.24 L 341.16 135.31 C 341.16 134.76 340.71 134.31 340.16 134.31 Z M 340.16 134.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="335.959" y="140.665"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 179.32 76.03 L 174.62 76.03 C 174.07 76.03 173.62 76.48 173.62 77.02 L 173.62 82.88 C 173.62 83.43 174.07 83.88 174.62 83.88 L 179.32 83.88 C 179.86 83.88 180.31 83.43 180.31 82.88 L 180.31 77.02 C 180.31 76.48 179.86 76.03 179.32 76.03 Z M 179.32 76.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="175.114" y="82.366"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 179.32 24.44 L 174.62 24.44 C 174.07 24.44 173.62 24.88 173.62 25.43 L 173.62 31.3 C 173.62 31.85 174.07 32.3 174.62 32.3 L 179.32 32.3 C 179.86 32.3 180.31 31.85 180.31 31.3 L 180.31 25.43 C 180.31 24.88 179.86 24.44 179.32 24.44 Z M 179.32 24.44 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="175.114" y="30.79"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 180.05 133.55 L 175.35 133.55 C 174.8 133.55 174.36 134 174.36 134.54 L 174.36 140.48 C 174.36 141.03 174.8 141.47 175.35 141.47 L 180.05 141.47 C 180.6 141.47 181.05 141.03 181.05 140.48 L 181.05 134.54 C 181.05 134 180.6 133.55 180.05 133.55 Z M 180.05 133.55 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="175.85" y="139.9"/>
 </g>

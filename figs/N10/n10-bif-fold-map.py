@@ -54,5 +54,5 @@ def fold_map(c):
     c.point((P1, P1), r=1.7)
     c.point((P2, P2), r=1.7, hollow=True)
     c.point((1, 1), r=1.7, hollow=True)
-    c.label((1.98, 0.3 * math.exp(1.98)), r"\mu = 0.3", pos="right", size="footnotesize")
+    c.label((1.62, 1.42), r"\mu = 0.3", pos="right", size="footnotesize")
     c.label((1.42, 0.39 * math.exp(1.42)), r"\mu = 0.39", pos="left", size="footnotesize")

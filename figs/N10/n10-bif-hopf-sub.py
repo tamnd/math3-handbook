@@ -71,8 +71,8 @@ def hopf_sub(a, b):
     a.caption = r"$\mu = -0.15$"
     M0, M1 = -0.4, 0.3
     b.view(M0 - 0.03, M1 + 0.08, -0.08, 1.25)
-    b.axes(M0, M1, 0, 1.12, xlabel=r"\mu", ylabel="r", xticks=(-0.25,), yticks=(0.5, 1), zero="", over=0.04,
-           origin=(0, 0))
+    b.axes(M0, M1, 0, 1.12, xlabel=r"\mu", ylabel="r", xticks=(-0.25,), yticks=(0.5, 1), yticklabels=("0.5", ""),
+           zero="", over=0.04, origin=(0, 0))
     b.path([(M0, 0), (0, 0)], color="accent", width=style.CURVE)
     b.path([(0, 0), (M1, 0)], color="ink", width=style.VECTOR, dash="dashed")
     b.path([(m, radii(m)[0]) for m in (-0.25 + 0.25 * k / 200 for k in range(201))], color="ink",
