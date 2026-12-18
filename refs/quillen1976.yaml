@@ -1,0 +1,12 @@
+key: quillen1976
+type: article
+authors: [Daniel Quillen]
+title: Projective modules over polynomial rings
+journal: Inventiones Mathematicae
+volume: 36
+number: 1
+year: 1976
+pages: 167-171
+doi: 10.1007/BF01390008
+open: false
+note: Proves that every finitely generated projective module over a polynomial ring over a field, or over a principal ideal domain, is free, by a patching argument from the local case.

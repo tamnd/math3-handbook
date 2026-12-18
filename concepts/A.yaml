@@ -3958,3 +3958,34 @@
     en: [linear feedback shift registers]
   home: A5/05-finite-fields/07-ffld-lfsr
   prerequisites: [finite-field, quotient-ring, order-of-element]
+- id: projective-module
+  term:
+    en: projective module
+    vi: môđun xạ ảnh
+  forms:
+    en: [projective modules, projective]
+  home: A6/03-projective-modules/02-proj-lifting
+  prerequisites: [free-module, split-exact-sequence]
+  mathlib: Module.Projective
+- id: stably-free-module
+  term:
+    en: stably free module
+    vi: môđun tự do ổn định
+  forms:
+    en: [stably free modules, stably free]
+  home: A6/03-projective-modules/06-proj-stably-free
+  prerequisites: [projective-module, free-module]
+- id: projective-resolution
+  term:
+    en: projective resolution
+    vi: giải thức xạ ảnh
+  forms:
+    en: [projective resolutions, free resolution, free resolutions]
+  home: A6/03-projective-modules/07-proj-resolutions
+  prerequisites: [projective-module, exact-sequence, chain-complex]
+- id: koszul-complex
+  term:
+    en: Koszul complex
+    vi: phức Koszul
+  home: A6/03-projective-modules/07-proj-resolutions
+  prerequisites: [chain-complex, exterior-power, projective-resolution]
