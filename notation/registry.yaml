@@ -4295,6 +4295,23 @@ symbols:
     meaning: the category of finite Boolean algebras and their homomorphisms
     concept: dual-equivalence
     volume: F6
+  # F6 Category Theory, Chapter 4
+  - latex: '\operatorname{Nat}(., .)'
+    meaning: the set of the natural transformations from a functor F to a functor G, as Nat(F, G)
+    concept: yoneda-lemma
+    volume: F6
+  - latex: '\mathsf{y}'
+    meaning: the Yoneda embedding of a category C into the presheaves on C
+    concept: yoneda-embedding
+    volume: F6
+  - latex: '\mathord{\downarrow} .'
+    meaning: the down-set of an element x of a poset, the set of the y with y ≤ x
+    concept: yoneda-embedding
+    volume: F6
+  - latex: '\operatorname{el}(.)'
+    meaning: the category of elements of a presheaf F, as el(F)
+    concept: category-of-elements
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
