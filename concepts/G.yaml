@@ -4256,29 +4256,29 @@
 - id: covariant-tensor
   term:
     en: covariant tensor
-    vi: tenxơ hiệp biến
+    vi: tensor hiệp biến
   forms:
     en: [covariant tensors, covariant k-tensor, covariant k-tensors]
-    vi: [các tenxơ hiệp biến]
+    vi: [các tensor hiệp biến]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [multilinear-map, dual-space, tensor-product]
   mathlib: ContinuousMultilinearMap
 - id: tensor-bundle
   term:
     en: tensor bundle
-    vi: phân thớ tenxơ
+    vi: phân thớ tensor
   forms:
     en: [tensor bundles]
-    vi: [các phân thớ tenxơ]
+    vi: [các phân thớ tensor]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [covariant-tensor, cotangent-bundle, vector-bundle]
 - id: tensor-field
   term:
     en: tensor field
-    vi: trường tenxơ
+    vi: trường tensor
   forms:
     en: [tensor fields, covariant tensor field, covariant tensor fields]
-    vi: [các trường tenxơ]
+    vi: [các trường tensor]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [tensor-bundle, section-of-bundle]
 - id: riemannian-metric
@@ -4350,10 +4350,10 @@
 - id: riemannian-gradient
   term:
     en: gradient on a Riemannian manifold
-    vi: građien trên đa tạp Riemann
+    vi: gradient trên đa tạp Riemann
   forms:
     en: [Riemannian gradient, Riemannian gradients]
-    vi: [građien Riemann]
+    vi: [gradient Riemann]
   home: G4/07-tensors-lie-derivative/04-tlie-gradient
   prerequisites: [musical-isomorphism, gradient]
 - id: lie-derivative
