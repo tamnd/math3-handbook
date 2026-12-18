@@ -66,7 +66,7 @@ Divide by $\mathcal{H}^t(F) \in (0, \infty)$. Then $\varphi(t) = 1$, and $\varph
 :::
 
 ::: solution exr:haus-even-digits
-Let $f_d(x) = (x + d)/10$ for $d \in \{0, 2, 4, 6, 8\}$, similarities of ratio $\frac1{10}$. The set $E$ is compact, as the image of the compact space $\{0, 2, 4, 6, 8\}^{\mathbb{N}}$ under the continuous map $(d_k) \mapsto \sum_k d_k 10^{-k}$. A number is in $E$ if and only if it is $(d_1 + y)/10$ with $y \in E$, so $E = \bigcup_d f_d(E)$, and $E$ is the attractor by @thm:cmap-hutchinson. With $V = (0, 1)$ the images $(\frac{d}{10}, \frac{d + 1}{10})$ are disjoint, so the open set condition holds. Then $5 \cdot 10^{-s} = 1$ and $\dim_H E = \log 5/\log 10 \approx 0.6990$. The Go tests find $0.698970004336$ by bisection.
+Let $f_a(x) = (x + a)/10$ for $a \in \{0, 2, 4, 6, 8\}$, similarities of ratio $\frac1{10}$. The set $E$ is compact, as the image of the compact space $\{0, 2, 4, 6, 8\}^{\mathbb{N}}$ under the continuous map $(a_k) \mapsto \sum_k a_k 10^{-k}$. A number is in $E$ if and only if it is $(a_1 + y)/10$ with $y \in E$, so $E = \bigcup_a f_a(E)$, and $E$ is the attractor by @thm:cmap-hutchinson. With $V = (0, 1)$ the images $(\frac{a}{10}, \frac{a + 1}{10})$ are disjoint, so the open set condition holds. Then $5 \cdot 10^{-s} = 1$ and $\dim_H E = \log 5/\log 10 \approx 0.6990$. The Go tests find $0.698970004336$ by bisection.
 :::
 
 ::: solution exr:haus-carpet
@@ -80,7 +80,7 @@ and two points in one grid interval differ by less than $\delta$. So the points 
 :::
 
 ::: solution exr:haus-cantor-box
-The intervals of $C_k$ are $[a, a + 3^{-k}]$, where $a = \sum_{j \le k} d_j 3^{-j}$ with $d_j \in \{0, 2\}$ is a multiple of $3^{-k}$. Both endpoints lie in $C$. So each of the $2^k$ intervals puts its own point $a$ in its own grid interval $[a, a + 3^{-k})$, and $N_{3^{-k}}(C) \ge 2^k$. Each interval meets only the grid intervals that start at $a$ and at $a + 3^{-k}$, so $N_{3^{-k}}(C) \le 2^{k+1}$. Then
+The intervals of $C_k$ are $[a, a + 3^{-k}]$, where $a = \sum_{j \le k} e_j 3^{-j}$ with $e_j \in \{0, 2\}$ is a multiple of $3^{-k}$. Both endpoints lie in $C$. So each of the $2^k$ intervals puts its own point $a$ in its own grid interval $[a, a + 3^{-k})$, and $N_{3^{-k}}(C) \ge 2^k$. Each interval meets only the grid intervals that start at $a$ and at $a + 3^{-k}$, so $N_{3^{-k}}(C) \le 2^{k+1}$. Then
 $$ \frac{k \log 2}{k \log 3} \le \frac{\log N_{3^{-k}}(C)}{\log 3^k} \le \frac{(k + 1) \log 2}{k \log 3} , $$
 and by @sec:haus-box the powers $\delta = 3^{-k}$ are enough. The Go tests check the two bounds for $k = 1, \dots, 7$ on points of the chaos game.
 :::
@@ -94,7 +94,7 @@ The map $g(x) = (x, f(x))$ has $|g(x) - g(y)| \le \sqrt{1 + L^2} \, |x - y|$. So
 :::
 
 ::: solution exr:haus-metric-converse
-Let $\operatorname{dist}(A, B) > 0$ and let $F = \overline{A}$, a closed set. Each point of $F$ has distance $0$ from $A$, so $F \cap B = \varnothing$. Use $E = A \cup B$ as a test set for $F$: $E \cap F = A$ and $E \setminus F = B$. So $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$.
+Let $\operatorname{dist}(A, B) > 0$ and let $K = \overline{A}$, a closed set. Each point of $K$ has distance $0$ from $A$, so $K \cap B = \varnothing$. Use $E = A \cup B$ as a test set for $K$: $E \cap K = A$ and $E \setminus K = B$. So $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$.
 :::
 
 ::: solution exr:haus-content

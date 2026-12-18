@@ -1,5 +1,5 @@
 title: "Hausdorff measure and dimension"
 budget: 28
 concepts: [metric-outer-measure, hausdorff-measure, hausdorff-dimension, similarity-dimension, mass-distribution-principle, open-set-condition, box-counting-dimension]
-figures: [n6-haus-opening, n6-haus-cantor-covers, n6-haus-delta, n6-haus-jump, n6-haus-sierpinski, n6-haus-koch, n6-haus-similarity, n6-haus-mass, n6-haus-box-loglog, n6-haus-dimensions]
+figures: [n6-haus-opening, n6-haus-delta, n6-haus-jump, n6-haus-sierpinski, n6-haus-similarity, n6-haus-mass, n6-haus-cantor-covers, n6-haus-koch, n6-haus-box-loglog, n6-haus-dimensions]
 sources: [caratheodory1914, hausdorff1918, moran1946, hutchinson1981, falconer2014, mattila1995, folland1999, steinshakarchi2005, mathlib2026]

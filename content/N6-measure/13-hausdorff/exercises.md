@@ -19,7 +19,7 @@ Let $F$ be the attractor of similarities $f_1, \dots, f_q$ of $\mathbb{R}^n$ wit
 :::
 
 ::: exercise exr:haus-even-digits {level=2}
-Let $E$ be the set of numbers $\sum_{k \ge 1} d_k 10^{-k}$ with every $d_k \in \{0, 2, 4, 6, 8\}$. Show that $E$ is self-similar, and find $\dim_H E$.
+Let $E$ be the set of numbers $\sum_{k \ge 1} a_k 10^{-k}$ with every $a_k \in \{0, 2, 4, 6, 8\}$. Show that $E$ is self-similar, and find $\dim_H E$.
 :::
 
 ::: exercise exr:haus-carpet {level=2}
@@ -53,7 +53,7 @@ Let $\mathcal{H}^s_\infty(E)$ be the infimum of $\sum_j (\operatorname{diam} U_j
 ::: exercise exr:haus-hausdorff {level=4 source=hausdorff1918}
 Hausdorff's paper [@hausdorff1918] showed that the Cantor set has a positive and finite measure of order $s = \log 2/\log 3$. Prove that $\mathcal{H}^s(C) = 1$ as follows.
 
-1. Show that $c(y) - c(x) \le (y - x)^s$ for endpoints $x \le y$ of the intervals of $C_k$, by induction on $k$. For $x \le \frac13$ and $y \ge \frac23$, put $a = \frac13 - x$ and $b = y - \frac23$, and use that $t^s$ is concave and $2^{1/s} = 3$.
+1. Show that $c(y) - c(x) \le (y - x)^s$ for endpoints $x \le y$ of the intervals of $C_k$, by induction on $k$. For $x \le \frac13$ and $y \ge \frac23$, put $u = \frac13 - x$ and $v = y - \frac23$, and use that $t^s$ is concave and $2^{1/s} = 3$.
 2. Extend this to all $0 \le x \le y \le 1$, and finish with @thm:haus-mass-distribution.
 :::
 

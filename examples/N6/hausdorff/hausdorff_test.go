@@ -63,8 +63,11 @@ func TestBoxDim(t *testing.T) {
 }
 
 func TestCantorCounts(t *testing.T) {
-	// Boxes of side 3^-k: the 2^k intervals of level k lie in 2^k boxes
-	// (exr:haus-cantor-box gives 2^k <= N <= 2^(k+1) for any grid).
+	// Boxes of side 3^-k: the points of the chaos game lie in the 2^k
+	// intervals of level k, one box each, but they never hit a right end
+	// point of an interval, so they miss the boxes that meet C only there.
+	// So the count is 2^k, not the true 2^(k+1). The test accepts the
+	// range 2^k <= N <= 2^(k+1) that exr:haus-cantor-box gives.
 	pts := ChaosGame(CantorMaps(), 200000, 100, 2)
 	for k := 1; k <= 7; k++ {
 		n := BoxCount(pts, math.Pow(3, -float64(k)))

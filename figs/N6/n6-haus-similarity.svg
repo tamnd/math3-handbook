@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.66pt" viewBox="0 0 378.1 135.66">
 <!-- figure n6-haus-similarity from figs/N6/n6-haus-similarity.py, function similarity; fig:haus-similarity -->
-<metadata id="m3-figure">{"name": "n6-haus-similarity", "source": "figs/N6/n6-haus-similarity.py", "function": "similarity", "labels": ["fig:haus-similarity"], "sha256": "19302a7ee3608648645f35f5f55fe583b0f1cf823c88c2479165089dca68e14c", "alt": "Three decreasing curves of phi of s against s from 0 to 2.2, starting at heights 2, 2 and 3, with a dashed horizontal line at height 1, and a key of the three lists of ratios at the top right. Each curve crosses this line at a marked dot: at about 0.63, 0.69 and 1.58."}</metadata>
+<metadata id="m3-figure">{"name": "n6-haus-similarity", "source": "figs/N6/n6-haus-similarity.py", "function": "similarity", "labels": ["fig:haus-similarity"], "sha256": "b18b94b63ffef526782dbaa02e26d5b9ceb347d4a246834ce56eb021bfb53663", "alt": "Three decreasing curves of phi of s against s from 0 to 2.2, starting at heights 2, 2 and 3. A dashed horizontal line is at height 1, and a key of the three lists of ratios is at the top right. Each curve crosses this line at a marked dot: at about 0.63, 0.69 and 1.58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

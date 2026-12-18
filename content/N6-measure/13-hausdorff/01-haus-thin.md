@@ -4,7 +4,7 @@ title: Measuring thin sets
 
 Let us do the three computations of @fig:haus-opening with $k$ pieces in place of the numbers in the figure. For each set we cover it by small sets $U_1, U_2, \dots$ of diameters $d_j$, and we look at the sum $\sum_j d_j^{\,s}$ for an exponent $s \ge 0$.
 
-The quarter circle. Cut it into $k$ arcs of angle $\pi/(2k)$. Each arc lies in the disc whose diameter is its chord, of length $d = 2 \sin(\pi/(4k))$. So
+The quarter circle. Cut it into $k$ arcs of angle $\pi/(2k)$. Each arc lies in the disc whose diameter is its chord, of length $2 \sin(\pi/(4k))$. So
 $$ \sum_j d_j = 2k \sin\frac{\pi}{4k} \to \frac{\pi}{2}, \qquad \sum_j d_j^{\,2} = 4k \sin^2 \frac{\pi}{4k} \to 0 . $$
 With $s = 1$ the sums tend to the length of the arc, and with $s = 2$ they tend to $0$, the area of the arc.
 

@@ -16,7 +16,7 @@ A smaller $\delta$ allows fewer covers, so $\mathcal{H}^s_\delta(E)$ increases a
 Why must $\delta$ tend to $0$? A large set can cut across the bends of a curve, as in @fig:haus-delta. Small sets must follow every bend, so the sums grow towards the length.
 
 ::: figure fig:haus-delta {fig=n6-haus-delta width=0.95}
-The graph of $g(x) = 0.25 \sin 3x + 0.08 \sin 11x$ on $[0, 3]$, of length $L \approx 3.737$. Left: the curve cut into pieces of diameter at most $\delta = 0.5$, from left to right, each piece as long as it can be. Right: the sum of the diameters of such pieces against $\delta$, from $\delta = 1$ to $\delta = 0.01$. It is an upper bound for $\mathcal{H}^1_\delta$ of the curve. It rises, with one small dip, from $3.04$ to $3.736$, close to $L$ (dashed).
+The graph of $g(x) = 0.25 \sin 3x + 0.08 \sin 11x$ on $[0, 3]$, of length about $3.737$. Left: the curve cut into pieces of diameter at most $\delta = 0.5$, from left to right, each piece as long as it can be. Right: the sum of the diameters of such pieces against $\delta$, from $\delta = 1$ to $\delta = 0.01$. It is an upper bound for $\mathcal{H}^1_\delta$ of the curve. It rises, with one small dip, from $3.04$ to $3.736$, close to the length (dashed).
 :::
 
 ::: theorem thm:haus-properties (Hausdorff measures are Borel measures)
@@ -78,7 +78,7 @@ Now we compare $\mathcal{H}^n$ with Lebesgue measure $m_n$. Let $\alpha_n = \pi^
 
 The exact constant is $\kappa_n = 2^n/\alpha_n$, so $\kappa_1 = 1$ and $\kappa_2 = 4/\pi \approx 1.273$. We state this without proof. One half follows from the isodiametric inequality, which we also state without proof [@mattila1995, Chapter 4]: a Borel set $U \subseteq \mathbb{R}^n$ has $m_n(U) \le \alpha_n (\operatorname{diam} U/2)^n$, the volume of a ball of the same diameter. For a cover by closed sets $U_j$ it gives $\sum_j (\operatorname{diam} U_j)^n \ge \frac{2^n}{\alpha_n} \sum_j m_n(U_j)$, so $\kappa_n \ge 2^n/\alpha_n$. The other half needs a covering theorem of the kind proved in Chapter 10. Books that want $\mathcal{H}^n = m_n$ on $\mathbb{R}^n$ multiply @def:haus-measure by $\alpha_n/2^n$, as [@mattila1995] does.
 
-The constant depends on the distance. With $d_\infty(x, y) = \max_i |x_i - y_i|$ on $\mathbb{R}^n$, a set of diameter $d$ still lies in a cube of side $d$, and a cube of side $1/k$ has diameter $1/k$. The proof of (2) then gives $1 \le \kappa_n \le 1$, so $\mathcal{H}^n = m_n$ exactly. This is the case that Mathlib proves (see the notes).
+The constant depends on the distance. With $d_\infty(x, y) = \max_i |x_i - y_i|$ on $\mathbb{R}^n$, a set of diameter $t$ still lies in a cube of side $t$, and a cube of side $1/k$ has diameter $1/k$. The proof of (2) then gives $1 \le \kappa_n \le 1$, so $\mathcal{H}^n = m_n$ exactly. This is the case that Mathlib proves (see the notes).
 
 ::: example ex:haus-segment
 A segment $S$ of length $\ell$ in $\mathbb{R}^n$ is the image of $[0, \ell]$ under an isometry. By @prop:haus-lipschitz and @prop:haus-lebesgue-line, $\mathcal{H}^1(S) = m([0, \ell]) = \ell$.

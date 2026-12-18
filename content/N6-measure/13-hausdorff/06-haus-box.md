@@ -49,13 +49,13 @@ return len(seen)
 A set of $P$ points has $N_\delta \le P$, so the levels must stop while each box of the attractor still holds many points. The Go tests use $2 \times 10^5$ to $10^6$ points. They find the slopes $0.6309$ for the Cantor set ($\delta = 3^{-k}$, $k = 2, \dots, 7$) and $1.6091$ for the Sierpiński triangle ($\delta = 2^{-k}$, $k = 3, \dots, 8$). The slope is $1.2956$ for the Koch curve and $1.8928$ for the Sierpiński carpet of @exr:haus-carpet. Each is within $0.05$ of the similarity dimension. @fig:haus-box-loglog shows such fits.
 
 ::: figure fig:haus-box-loglog {fig=n6-haus-box-loglog width=0.8}
-$\log N_\delta$ against $\log(1/\delta)$ for $2 \times 10^5$ points of the chaos game, with $\delta = 3^{-k}$ for the Cantor set and the Koch curve and $\delta = 2^{-k}$ for the Sierpiński triangle. This run uses another random generator than the Go tests. The fitted slopes are $0.63$, $1.29$ and $1.60$, against the dimensions $0.6309$, $1.2619$ and $1.5850$.
+$\log N_\delta$ against $\log(1/\delta)$ for $2 \times 10^5$ points of the chaos game, with $\delta = 3^{-k}$ for the Cantor set and the Koch curve and $\delta = 2^{-k}$ for the Sierpiński triangle. This run uses another random generator than the Go tests. The fits leave out the first levels and use $k \ge 2$ for the Cantor set and the Koch curve and $k \ge 3$ for the Sierpiński triangle. The fitted slopes are $0.63$, $1.29$ and $1.60$, against the dimensions $0.6309$, $1.2619$ and $1.5850$.
 :::
 
 @fig:haus-dimensions collects the dimensions of the chapter.
 
 ::: figure fig:haus-dimensions {fig=n6-haus-dimensions width=0.8}
-The Hausdorff dimensions of the sets of the chapter (bars), and the box-counting dimension where it differs (circles): $\{1/n : n \ge 1\}$ has box-counting dimension $\frac12$ (@exr:haus-one-over-n) and $\mathbb{Q} \cap [0, 1]$ has $1$.
+The Hausdorff dimensions of the sets of the chapter (bars, or a filled dot at $0$ for the three countable sets). Circles mark the box-counting dimension where it differs: $\{1/n : n \ge 1\}$ has box-counting dimension $\frac12$ (@exr:haus-one-over-n) and $\mathbb{Q} \cap [0, 1]$ has $1$.
 :::
 
 ::: check chk:haus-box

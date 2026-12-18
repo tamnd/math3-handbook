@@ -66,7 +66,7 @@ Let $\delta \le \varepsilon$, and let $\{U_j\}$ be a δ-cover of $E$ by closed s
 For the Cantor set, the measure is the Cantor measure $\mu_c$ of Chapter 3, with $\mu_c(C) = 1$ (@prop:omeas-cantor-measure). The Cantor function rises by $2^{-k}$ on each interval of $C_k$, so each has the mass $2^{-k}$. @fig:haus-mass shows that a short interval never holds much of this mass.
 
 ::: figure fig:haus-mass {fig=n6-haus-mass width=0.95}
-Left: the Cantor function $c$, an interval $U = [0.6, 0.8]$ and its mass $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Right: the largest mass $\mu_c([x, x + d])$ of an interval of length $d$, on logarithmic axes. The dots lie below the line $d^{\,s}$ and touch it at $d = 3^{-k}$. The proof of @prop:haus-cantor uses the weaker bound $2 d^{\,s}$ (dashed).
+Left: the Cantor function $c$, an interval $U = [0.6, 0.8]$ and its mass $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Right: the largest mass $\mu_c([x, x + h])$ of an interval of length $h$, on logarithmic axes. The dots lie below the line $h^{\,s}$, and the larger dots, at $h = 3^{-k}$, lie on it. The proof of @prop:haus-cantor uses the weaker bound $2 h^{\,s}$ (dashed).
 :::
 
 ::: proposition prop:haus-cantor

@@ -35,8 +35,8 @@ def root(r, tol=1e-14):
 ROOTS = [root(r) for r, _, _ in CASES]
 assert all(abs(x - want) < 1e-12 for x, (_, want, _) in zip(ROOTS, CASES))
 
-ALT = ("Three decreasing curves of phi of s against s from 0 to 2.2, starting at heights 2, 2 and 3, with a "
-       "dashed horizontal line at height 1, and a key of the three lists of ratios at the top right. Each curve "
+ALT = ("Three decreasing curves of phi of s against s from 0 to 2.2, starting at heights 2, 2 and 3. A dashed "
+       "horizontal line is at height 1, and a key of the three lists of ratios is at the top right. Each curve "
        "crosses this line at a marked dot: at about 0.63, 0.69 and 1.58.")
 
 

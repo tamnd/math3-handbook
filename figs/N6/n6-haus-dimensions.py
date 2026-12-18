@@ -40,8 +40,9 @@ assert abs(root([1 / 2] * 4) - 2) < 1e-12
 
 ALT = ("A horizontal bar chart with eight rows: a finite set, the set of reciprocals 1 over n, the rationals in "
        "the unit interval, the Cantor set, the Koch curve, the Sierpinski triangle, the Sierpinski carpet and "
-       "the unit square. The bars grow from 0 to 2 down the rows; the first three rows have no bar, and the "
-       "second and third rows carry hollow markers at 1/2 and at 1 for the box-counting dimension.")
+       "the unit square. The bars grow from 0 to 2 down the rows. The first three rows have no bar but a filled "
+       "dot at 0. The second and third rows also carry hollow markers at 1/2 and at 1 for the box-counting "
+       "dimension.")
 
 
 @figure("n6-haus-dimensions", size=(FULL, 2.4), aspect="auto", alt=ALT)
