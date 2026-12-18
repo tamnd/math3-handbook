@@ -1,0 +1,12 @@
+key: prigogine1968
+type: article
+authors: [I. Prigogine, R. Lefever]
+title: Symmetry breaking instabilities in dissipative systems. II
+journal: The Journal of Chemical Physics
+volume: 48
+number: 4
+year: 1968
+pages: 1695-1700
+doi: 10.1063/1.1668896
+open: false
+note: Introduces the reaction scheme now called the Brusselator, and shows that its steady state loses stability to sustained oscillations.

@@ -1,0 +1,10 @@
+key: hopf1942
+type: article
+authors: [Eberhard Hopf]
+title: Abzweigung einer periodischen Lösung von einer stationären Lösung eines Differentialsystems
+journal: Berichte der Mathematisch-Physischen Klasse der Sächsischen Akademie der Wissenschaften zu Leipzig
+volume: 94
+year: 1942
+pages: 1-22
+open: false
+note: In German. Proves that a periodic solution branches off from an equilibrium of an analytic system in any dimension when a pair of eigenvalues crosses the imaginary axis. An English translation with notes is Section 5 of Marsden and McCracken's book [@marsden1976].

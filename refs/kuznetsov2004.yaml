@@ -1,0 +1,12 @@
+key: kuznetsov2004
+type: book
+authors: [Yuri A. Kuznetsov]
+title: Elements of Applied Bifurcation Theory
+publisher: Springer
+series: Applied Mathematical Sciences
+volume: 112
+edition: 3
+year: 2004
+doi: 10.1007/978-1-4757-3978-7
+open: false
+note: The standard text on the bifurcations of equilibria and fixed points in one and two parameters, with the normal forms, the formulas for the first Lyapunov coefficient and its analogues for maps, the Neimark-Sacker bifurcation in Chapter 4 and numerical continuation in Chapter 10.
