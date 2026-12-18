@@ -16,7 +16,7 @@ Let $F$ be a free left $R$-module, let $p: M \to N$ be an onto homomorphism, and
 Let $(b_j)$ be a basis of $F$. Since $p$ is onto, for each $j$ choose $m_j \in M$ with $p(m_j) = f(b_j)$. Let $g: F \to M$ be the homomorphism with $g(b_j) = m_j$. Then $pg$ and $f$ agree on the basis, so $pg = f$ by the uniqueness in @thm:modh-free-universal.
 :::
 
-The lift $g$ is not unique: any $m_j$ in the right coset of $\ker p$ will do. @fig:proj-lifting shows one case.
+The lift $g$ is not unique: any element of the coset $m_j + \ker p$ will do. @fig:proj-lifting shows one case.
 
 ::: figure fig:proj-lifting {fig=a6-proj-lifting width=0.95}
 A lift for the free module $F = \mathbb{Z}^2$ through the surjection $p: \mathbb{Z}^3 \to \mathbb{Z}^2$, $p(a, b, c) = (a + c, b + c)$, of the map $f$ with matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$. It is enough to send each basis vector $e_i$ to a preimage of $f(e_i)$. Here $g(e_1) = (1, 0, 1)$ and $g(e_2) = (0, 0, 1)$. Adding a multiple of $(1, 1, -1)$, which spans $\ker p$, gives another lift.

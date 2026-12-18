@@ -50,7 +50,7 @@ Let $R$ be a principal ideal domain. Every finitely generated projective $R$-mod
 Let $P$ be finitely generated and projective. By @thm:proj-equivalent, $P$ is a direct summand of some $R^n$, so it is a submodule of $R^n$. A submodule of $R^n$ over a principal ideal domain is free (@thm:snf-submodule-free).
 :::
 
-So over $\mathbb{Z}$, over $k[x]$ and over a field, the finitely generated projective modules are the free ones, and a module such as $\mathbb{Z}/n$ with $n \geq 2$ is not projective. The theorem holds without the condition "finitely generated", since a submodule of any free module over a principal ideal domain is free, but A4 proved the finite case only. The examples above show that the theorem fails once $R$ has idempotents other than $0$ and $1$, or is not commutative. The next section shows that it also fails for a domain that is not a principal ideal domain.
+So over $\mathbb{Z}$, over $k[x]$ and over a field, the finitely generated projective modules are the free ones, and a module such as $\mathbb{Z}/n$ with $n \geq 2$ is not projective. The theorem holds without the condition "finitely generated", since a submodule of any free module over a principal ideal domain is free, but A4 proved the finite case only. The examples above show that the theorem can fail when $R$ has idempotents other than $0$ and $1$, for instance in a product of rings or in a matrix ring. The next section shows that it also fails for a domain that is not a principal ideal domain.
 
 ::: check chk:proj-examples
 1. List the idempotents of $\mathbb{Z}/10$, and write $\mathbb{Z}/10$ as a sum of two projective modules that are not free.

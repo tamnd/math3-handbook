@@ -17,8 +17,8 @@ Leave out $M$. Then $P$ is a chain complex in the sense of @def:exsq-chain-compl
 Every module has a free resolution. Choose an onto map $\varepsilon: F_0 \to M$ from a free module (@prop:modh-quotient-of-free). Choose an onto map from a free module $F_1$ to $\ker \varepsilon$, and let $d_1$ be its composite with the inclusion $\ker \varepsilon \to F_0$. Then $\operatorname{im} d_1 = \ker \varepsilon$. Go on with $\ker d_1$, and so on. If $R$ is commutative and Noetherian and $M$ is finitely generated, each kernel is finitely generated, so each $F_i$ can be $R^{n_i}$.
 
 ::: example ex:proj-resolution-zn (Over the integers)
-The sequence $0 \to \mathbb{Z} \xrightarrow{\ n\ } \mathbb{Z} \to \mathbb{Z}/n \to 0$ is a free resolution of $\mathbb{Z}/n$ of length $1$. More generally, let $R$ be a principal ideal domain and $M = R^n / AR^m$. The image $AR^m$ is a submodule of $R^n$, so it is free (@thm:snf-submodule-free), say of rank $r$. A basis of it gives a one to one map $d_1: R^r \to R^n$ with image $AR^m$, and
-$$ 0 \to R^r \xrightarrow{d_1} R^n \to M \to 0 $$
+For $n \geq 1$ the sequence $0 \to \mathbb{Z} \xrightarrow{\ n\ } \mathbb{Z} \to \mathbb{Z}/n \to 0$ is a free resolution of $\mathbb{Z}/n$ of length $1$. More generally, let $R$ be a principal ideal domain and $M = R^p / AR^q$. The image $AR^q$ is a submodule of $R^p$, so it is free (@thm:snf-submodule-free), say of rank $r$. A basis of it gives a one to one map $d_1: R^r \to R^p$ with image $AR^q$, and
+$$ 0 \to R^r \xrightarrow{d_1} R^p \to M \to 0 $$
 is a free resolution of length at most $1$. So over a principal ideal domain every finitely generated module has a free resolution of length at most $1$.
 :::
 
@@ -64,13 +64,13 @@ is exact. So it is a free resolution of $k$ of length $2$.
 The map $\varepsilon$ is onto, and its kernel is the set of polynomials with constant term $0$, which is the ideal $(x, y) = \operatorname{im} d_1$. The map $d_2$ is one to one, since $xr = 0$ forces $r = 0$ in the domain $R$. Also $d_1d_2(r) = -xyr + yxr = 0$, so $\operatorname{im} d_2 \subseteq \ker d_1$. Conversely, let $xa + yb = 0$. The ring $R$ is a unique factorization domain (@thm:pring-ufd), and $y$ is a prime element that does not divide $x$. Since $y$ divides $xa = -yb$, it divides $a$: $a = yc$. Then $xyc = -yb$ gives $b = -xc$, and $(a, b) = (yc, -xc) = d_2(-c)$.
 :::
 
-@fig:proj-koszul shows the resolution on the monomials. Neither $x$ nor $y$ generates $\ker \varepsilon$ by itself, so $P_1$ needs rank $2$; the overlap of $xR$ and $yR$ is what $d_2$ records.
+@fig:proj-koszul shows the resolution on the monomials. The ideal $\ker \varepsilon = (x, y)$ is not principal, since a generator would divide both $x$ and $y$ and so be a nonzero constant. So $P_1$ needs rank $2$; the overlap of $xR$ and $yR$ is what $d_2$ records.
 
 ::: figure fig:proj-koszul {fig=a6-proj-koszul width=0.95}
 The Koszul complex $0 \to R \to R^2 \to R \to k \to 0$ over $R = k[x, y]$, with the maps $(-y, x)^{\mathsf{T}}$ and $(x\ y)$. The images $xR$ and $yR$ cover every monomial except $1$, which gives the cokernel $k$. They overlap in $xyR$, which is isomorphic to $\ker (x\ y) = R(-y, x)$, and that is the image of the first map.
 :::
 
-The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. For elements $x_1, \dots, x_n$ of a commutative ring $R$, the **Koszul complex** has the exterior power $\Lambda^p R^n$ (A2, @thm:wedge-basis) in degree $p$, and its differential is
+The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. For elements $x_1, \dots, x_n$ of a commutative ring $R$, the **Koszul complex** has the exterior power $\Lambda^p R^n$ in degree $p$, defined as in A2 for vector spaces (the proof of @thm:wedge-basis gives the basis $e_S$ of $\Lambda^p R^n$ word for word),, and its differential is
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 where the hat marks the factor that is left out. For $n = 2$ it sends $e_1 \wedge e_2$ to $x_1e_2 - x_2e_1$ and $e_i$ to $x_i$, which is @eq:proj-koszul. For $R = k[x_1, \dots, x_n]$ the Koszul complex of $x_1, \dots, x_n$ is a free resolution of $k$ of length $n$. Hilbert proved that no module needs more [@hilbert1890].
 
@@ -92,14 +92,14 @@ Let $k$ be a field, $R = k[x]/(x^2)$, and $\varepsilon: R \to k$, $a + bx \mapst
 ::: proof
 1. Multiplication by $x$ sends $a + bx$ to $ax$. So its kernel and its image are both the line $kx$, and $kx$ is also the kernel of $\varepsilon$. So the sequence is exact at every place.
 
-2. Suppose $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ is exact. Each term is a vector space over $k$ of finite dimension, and $\dim_k R^{n_i} = 2n_i$. The alternating sum of the dimensions in an exact sequence is $0$ (A2, @cor:quo-alternating-sum), so $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. The right side is even, which is impossible.
+2. Suppose $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ is exact. Each term is a vector space over $k$ of finite dimension, and $\dim_k R^{n_i} = 2n_i$. The alternating sum of the dimensions in an exact sequence is $0$ (@exr:exsq-alternating), so $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. The right side is even, which is impossible.
 :::
 
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 Over $R = k[x]/(x^2)$, multiplication by $x$ sends $1 \mapsto x$ and $x \mapsto 0$. Its kernel and its image are both the line $kx$, which is also the kernel of the augmentation $\varepsilon: R \to k$. So $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ is a free resolution of $k$ that never stops.
 :::
 
-@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ has only the idempotents $0$ and $1$, and every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
+@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ is local (@exr:proj-kaplansky, part 4), so every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
 
 ::: check chk:proj-resolutions
 1. Write a free resolution of $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ over $\mathbb{Z}$.

@@ -8,7 +8,7 @@ title: Stably free modules
 A left $R$-module $P$ is a **stably free module** when $P \oplus R^m \cong R^n$ for some $m$ and $n$.
 :::
 
-A free module of finite rank is stably free, with $m = 0$, and a stably free module is projective, as a direct summand of $R^n$. The ideal $I$ of @sec:proj-ideal is projective and not stably free. By @thm:proj-steinitz, $I \oplus R^m \cong R^{m - 1} \oplus R \oplus I$ is not isomorphic to $R^{m + 1}$, since $I$ is not of the form $\lambda R$. So the three classes are different:
+A free module of finite rank is stably free, with $m = 0$, and a stably free module is projective, as a direct summand of $R^n$. The ideal $I$ of @sec:proj-ideal is projective and not stably free. By part 3 of @thm:proj-steinitz, applied to $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ and $R^n = R^{n - 1} \oplus R$, an isomorphism $I \oplus R^m \cong R^n$ would need $n = m + 1$ and $I = \lambda R$, and $I$ is not principal. So the three classes are different:
 $$ \text{free of finite rank} \subsetneq \text{stably free} \subsetneq \text{finitely generated projective} , $$
 and this section shows that the first inclusion is strict.
 
@@ -27,7 +27,7 @@ Let $R$, $w$ and $K$ be as above. Then $R^3 = K \oplus Rw$, so $K \oplus R \cong
 ::: proof
 The first part is @eq:proj-unimodular with $b = w$: each $v \in R^3$ is $(v - (w \cdot v)w) + (w \cdot v)w$, with the first term in $K$.
 
-Suppose that $K$ is free. It is finitely generated, as a quotient of $R^3$, so a basis of $K$ is finite, say with $m$ elements. Then $R^{m + 1} \cong R^3$, and $m = 2$ since commutative rings have invariant basis number (@cor:lmod-ibn-commutative). Let $u$, $v$ be a basis of $K$. Each constant vector $c \in \mathbb{R}^3$ is an element of $R^3 = K \oplus Rw$, so $c = \alpha u + \beta v + \gamma w$ with $\alpha, \beta, \gamma \in R$. At a point $p$ of the sphere this reads $c = \alpha(p)u(p) + \beta(p)v(p) + \gamma(p)p$. So the three vectors $u(p)$, $v(p)$ and $p$ span $\mathbb{R}^3$, and in particular $u(p) \neq 0$. Then $p \mapsto u(p)$ is a continuous tangent vector field on $S^2$ that is nowhere $0$. The hairy ball theorem says that there is no such field. So $K$ is not free.
+Suppose that $K$ is free. It is finitely generated, as a quotient of $R^3$, so a basis of $K$ is finite, say with $m$ elements. Then $R^{m + 1} \cong R^3$, and $m = 2$ since commutative rings have invariant basis number (@cor:lmod-ibn-commutative). Let $u$, $v$ be a basis of $K$. Each constant vector $c \in \mathbb{R}^3$ is an element of $R^3 = K \oplus Rw$, so $c = \alpha u + \beta v + \gamma w$ with $\alpha, \beta, \gamma \in R$. At a point $p$ of the sphere this reads $c = \alpha(p)u(p) + \beta(p)v(p) + \gamma(p)p$. So the three vectors $u(p)$, $v(p)$ and $p$ span $\mathbb{R}^3$, and in particular $u(p) \neq 0$. Then $p \mapsto u(p)$ is a tangent vector field on $S^2$ that is nowhere $0$, and its coordinates are polynomials, so it is smooth. The hairy ball theorem says that there is no such field. So $K$ is not free.
 :::
 
 The hairy ball theorem is a result of topology, which G3 proves from the Poincaré-Hopf theorem; we use it here without proof. @fig:proj-sphere draws the module.

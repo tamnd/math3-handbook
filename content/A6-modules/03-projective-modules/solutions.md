@@ -110,7 +110,7 @@ Suppose $F = i(\mathbb{Q}) \oplus Q'$ with $F$ free on $(b_j)$ and $i$ one to on
 1. If $v = c + d\sqrt{-5}$, then $3u + (1 + \sqrt{-5})v$ has $a - b = 3(u_1 - u_2) - 6d$ for $u = u_1 + u_2\sqrt{-5}$, so $a \equiv b \pmod 3$. Conversely, $a + b\sqrt{-5} = b(1 + \sqrt{-5}) + (a - b)$ with $3 \mid a - b$.
 2. For $x = 3u + (1 + \sqrt{-5})v$, $\tfrac{-1 + \sqrt{-5}}{3}x = (-1 + \sqrt{-5})u - 2v \in R$, since $(1 + \sqrt{-5})(-1 + \sqrt{-5}) = -6$. Then $\psi\varphi(x) = 3x + (1 + \sqrt{-5})\tfrac{-1 + \sqrt{-5}}{3}x = 3x - 2x = x$.
 3. The columns are $\varphi(3) = (3, -1 + \sqrt{-5})$ and $\varphi(1 + \sqrt{-5}) = (1 + \sqrt{-5}, -2)$, so $e = \begin{pmatrix} 3 & 1 + \sqrt{-5} \\ -1 + \sqrt{-5} & -2 \end{pmatrix}$. The entries of $e^2$ are $9 - 6 = 3$, $(3 - 2)(1 + \sqrt{-5})$, $(3 - 2)(-1 + \sqrt{-5})$ and $-6 + 4 = -2$, so $e^2 = e$, and $\operatorname{tr} e = 1$. `TestIdealThree` checks these and the rank $1$.
-4. $e = 1 - e_I$, where $e_I$ is the matrix of @eq:proj-ideal-idempotent. So the image of $e$, which is $\varphi(Q) \cong Q$, is the image of $1 - e_I$, which is $\ker \psi \cong I$ by @thm:proj-ideal-not-free. So $Q \cong I$, as @exr:proj-ideal-three shows by hand.
+4. $e = 1 - e_I$, where $e_I$ is the matrix of @eq:proj-ideal-idempotent. So the image of $e$, which is $\varphi(Q) \cong Q$, is the image of $1 - e_I$, which is the kernel of the map $\psi$ of @eq:proj-psi-phi, isomorphic to $I$ by @thm:proj-ideal-not-free. So $Q \cong I$, as @exr:proj-ideal-three shows by hand.
 :::
 
 ::: solution exr:proj-lean-projective
