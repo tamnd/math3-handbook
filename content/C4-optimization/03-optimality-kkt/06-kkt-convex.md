@@ -46,10 +46,10 @@ The proof has four steps. Write $g(x) = (g_1(x), \dots, g_m(x))$, and $u \le v$ 
 @fig:kkt-slater-separation draws the proof for one variable. The slope of the separating line is $-\lambda^*$, and Slater's condition keeps the line from being vertical. Affine equality constraints $Ax = b$ can be added, with $\mathcal{G}$ in $\mathbb{R}^m \times \mathbb{R}^p \times \mathbb{R}$ and a Slater point that satisfies the equations. Step 3 then also needs the rows of $A$ to be independent. S. Boyd and L. Vandenberghe give the details [@boyd2004, Section 5.3.2].
 
 ::: figure fig:kkt-slater-separation {fig=c4-kkt-slater-separation width=0.75}
-The problem "minimize $x^2 + 1$ subject to $(x - 2)(x - 4) \le 0$", with $p^* = 5$ at $x^* = 2$. The curve is the set of the pairs $(g(x), f(x))$, and the tinted set $\mathcal{G}$ lies above and to the right of it. The line $t = 5 - 2u$ through $(0, 5)$ supports $\mathcal{G}$, and its slope gives $\lambda^* = 2$.
+The problem "minimize $x^2 + 1$ subject to $(x - 2)(x - 4) \le 0$", with $p^* = 5$ at $x^* = 2$. The curve is the set of the pairs $(g(x), f(x))$ for $0 \le x \le 3$, and the tinted set $\mathcal{G}$ lies above and to the right of it. The line $t = 5 - 2u$ through $(0, 5)$ supports $\mathcal{G}$, and its slope gives $\lambda^* = 2$.
 :::
 
-Compare this with @thm:kkt-licq. There the multipliers came from a local linearization at $x^*$. Here they come from a global separation, and they exist even when the functions are not differentiable. The theorem is the first half of the milestone of Part II. Chapter 4 reads @eq:kkt-slater-value as strong duality: the best lower bound $\inf_x \mathcal{L}(x, \lambda)$ over all $\lambda \ge 0$ equals $p^*$.
+Compare this with @thm:kkt-licq. There the multipliers came from a local linearization at $x^*$. Here they come from a global separation, and they exist even when the functions are not differentiable. The theorem is the first half of the milestone of this book. Chapter 4 reads @eq:kkt-slater-value as strong duality: the best lower bound $\inf_x \mathcal{L}(x, \lambda)$ over all $\lambda \ge 0$ equals $p^*$.
 
 One more consequence: the multipliers belong to the problem, not to one minimizer.
 

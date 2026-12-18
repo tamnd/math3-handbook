@@ -29,7 +29,8 @@ for x in np.linspace(-3, 7, 201):
 assert g(2) == 0 and f(2) == 5 and g(3) == -1 and f(3) == 10 and g(0) == 8 and f(0) == 1
 U0, U1, T0, T1 = -2.2, 9.6, -0.6, 12.4
 CURVE = [(g(x), f(x)) for x in np.linspace(0, 3, 121)]
-REGION = [(-1.0, T1)] + CURVE[::-1] + [(U1, 1.0), (U1, T1)]
+TOP = T1 - 0.8
+REGION = [(-1.0, TOP)] + CURVE[::-1] + [(U1, 1.0), (U1, TOP)]
 
 ALT = ("Axes u and t. A tinted convex set G fills the upper right part. Its lower left boundary is a curve that runs "
        "from (8, 1) up to (-1, 10), continued by a horizontal ray to the right and a vertical ray upward. A straight "
@@ -40,9 +41,9 @@ ALT = ("Axes u and t. A tinted convex set G fills the upper right part. Its lowe
 def slater_separation(c):
     c.view(U0, U1 + 0.4, T0, T1)
     c.region(REGION, color="accent", k=0.8)
-    c.axes(U0, U1, T0, T1, xlabel="u", ylabel="t", xticks=[-1, 4, 8], yticks=[1, 5, 10])
+    c.axes(U0, U1, T0, TOP, xlabel="u", ylabel="t", xticks=[-1, 4, 8], yticks=[1, 5, 10])
     c.polyline(CURVE, color="ink", width=0.8)
-    c.segment((-1.0, 10.0), (-1.0, T1), color="ink", width=0.8)
+    c.segment((-1.0, 10.0), (-1.0, TOP), color="ink", width=0.8)
     c.segment((8.0, 1.0), (U1, 1.0), color="ink", width=0.8)
     c.segment((-2.0, 9.0), (2.8, -0.6), color="accent", width=0.8)
     c.label((2.3, 0.4), "t = 5 - 2u", pos="right", size="footnotesize", color="accent")

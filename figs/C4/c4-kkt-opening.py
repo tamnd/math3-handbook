@@ -51,7 +51,7 @@ def ends(cv):
 @figure("c4-kkt-opening", size=(WIDE, 2.9), alt=ALT)
 def opening(c):
     c.view(X0, X1, Y0, Y1)
-    c.axes(-2.7, 2.9, -2.6, 2.6, xlabel="x", ylabel="y", xticks=[-2, 2], yticks=[-2, 1, 2])
+    c.axes(-2.7, 2.9, -2.6, 2.6, xlabel="x", ylabel="y", xticks=[-2, 2], yticks=[-2])
     c.region(REGION, color="accent", edge="ink")
     c.arc((0, 0), R, A0, 180 - A0, color="muted", width=0.5, dash="dashed")
     for cv in LEVELS:

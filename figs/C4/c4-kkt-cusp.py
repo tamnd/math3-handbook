@@ -40,7 +40,7 @@ ALT = ("A thin tinted region in the right half-plane between the x-axis and the 
 def cusp(c):
     c.view(-1.5, 1.6, -1.4, 2.3)
     c.axes(-1.4, 1.5, -1.3, 2.2, xlabel="x", ylabel="y", xticks=[], yticks=[])
-    c.region(REGION, color="accent", k=0.75, edge="ink")
+    c.region(REGION, color="accent", k=0.75)
     c.function(lambda x: x ** 3, 0, X1, color="ink", width=0.8)
     c.arrow((0, 0), (0, -1), label="\\nabla g_1", pos="right")
     c.arrow((0, 0), (0, 1), label="\\nabla g_2", pos="left")

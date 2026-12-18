@@ -8,7 +8,7 @@ J. Jensen made convex functions a subject of their own in 1906, with the midpoin
 
 ## Where it goes
 
-The constants $\mu$ and $L$ of @sec:cvxf-strong-smooth give the rates of the gradient method in Chapter 6, and the descent lemma is the first step of each of its proofs. Chapter 3 writes the conditions for a minimum under constraints as $0 \in \partial f(x) + N_C(x)$. Chapter 4 builds the dual problem from conjugates, and the exchange of $\mu$ and $\frac1L$ by conjugation makes the dual of a strongly convex problem smooth. Chapter 10 uses subgradients in the subgradient method and in the proximal methods.
+The constants $\mu$ and $L$ of @sec:cvxf-strong-smooth give the rates of the gradient method in Chapter 6, and the descent lemma is the first step of each of its proofs. Chapter 3 writes the condition for a minimum over a convex set $C$ as $-\nabla f(x) \in N_C(x)$, which for a differentiable convex $f$ is $0 \in \partial f(x) + N_C(x)$. Chapter 4 builds the dual problem from conjugates, and the exchange of $\mu$ and $\frac1L$ by conjugation makes the dual of a strongly convex problem smooth. Chapter 10 uses subgradients in the subgradient method and in the proximal methods.
 
 ## Other books
 

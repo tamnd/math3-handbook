@@ -19,4 +19,4 @@ title: Summary
 | $N_C(x)$ | the normal cone of a convex set $C$ at a point $x$ | @sec:kkt-convex-set |
 | $\mathcal{A}(x)$ | the active set of a feasible point $x$, the indices $i$ with $g_i(x) = 0$ | @sec:kkt-theorem |
 | $\mathcal{L}(x, \lambda, \nu)$ | the Lagrange function of a problem with constraints, $\mathcal{L}(x, \lambda, \nu) = f(x) + \sum_i \lambda_i g_i(x) + \sum_j \nu_j h_j(x)$ | @sec:kkt-theorem |
-| $\mathcal{C}(x^*, \lambda^*)$ | the critical cone $\mathcal{C}(x, \lambda)$ of a KKT point $x$ with the multipliers $\lambda$ | @sec:kkt-second-order |
+| $\mathcal{C}(x^*, \lambda^*)$ | the critical cone of a KKT point $x^*$ with the multipliers $\lambda^*$ | @sec:kkt-second-order |

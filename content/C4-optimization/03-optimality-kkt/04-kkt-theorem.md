@@ -11,7 +11,7 @@ Let $x \in S$. The constraint $g_i(x) \le 0$ is an **active constraint** at $x$ 
 $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ for } i \in \mathcal{A}(x) , \ \langle \nabla h_j(x), d \rangle = 0 \text{ for all } j \} . $$
 :::
 
-An inactive constraint has $g_i(x) < 0$, and by continuity it still holds near $x$, so it has no effect on the local shape of $S$. The linearized cone replaces each active constraint by its tangent half-space. It is a polyhedral cone, and unlike $T_S(x)$ it is computed from the gradients alone. At the corner $(2, 1)$ of the opening problem both constraints are active, and $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, the cone of @fig:kkt-tangent-cone.
+An inactive constraint has $g_i(x) < 0$, and by continuity it still holds near $x$, so it has no effect on the local shape of $S$. The linearized cone replaces each active constraint by its tangent half-space. It is a polyhedral cone, and unlike $T_S(x)$ it is computed from the gradients only. At the corner $(2, 1)$ of the opening problem both constraints are active, and $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, the cone of @fig:kkt-tangent-cone.
 
 ::: proposition prop:kkt-tangent-linearized (Tangent directions are linearized directions)
 Let $x \in S$. Then $T_S(x) \subseteq \mathcal{F}(x)$. If the gradients $\nabla g_i(x)$ for $i \in \mathcal{A}(x)$ and $\nabla h_j(x)$ for all $j$ are linearly independent, then $T_S(x) = \mathcal{F}(x)$.
@@ -20,7 +20,7 @@ Let $x \in S$. Then $T_S(x) \subseteq \mathcal{F}(x)$. If the gradients $\nabla 
 ::: proof
 Let $d \in T_S(x)$, with $x_k = x + t_k d_k \in S$ and $d_k \to d$. For $i \in \mathcal{A}(x)$,
 $$ 0 \ge g_i(x_k) = g_i(x) + t_k \langle \nabla g_i(x), d_k \rangle + o(t_k) = t_k \langle \nabla g_i(x), d_k \rangle + o(t_k) . $$
-Divide by $t_k$ and let $k \to \infty$ to get $\langle \nabla g_i(x), d \rangle \le 0$. The same argument with $h_j(x_k) = 0$ gives $\langle \nabla h_j(x), d \rangle = 0$. So $d \in \mathcal{F}(x)$. The second claim is @exr:kkt-licq-proof. Given $d \in \mathcal{F}(x)$, it builds a curve in $S$ with the velocity $d$ by @lem:lag-tangent-curves.
+Divide by $t_k$ and let $k \to \infty$ to get $\langle \nabla g_i(x), d \rangle \le 0$. The same argument with $h_j(x_k) = 0$ gives $\langle \nabla h_j(x), d \rangle = 0$. So $d \in \mathcal{F}(x)$. The second claim is @exr:kkt-licq-proof. Given $d \in \mathcal{F}(x)$, it builds curves in $S$ with the velocities $d + \varepsilon u$ by @lem:lag-tangent-curves, and it lets $\varepsilon \to 0$.
 :::
 
 The inclusion can be strict. Take the constraints $-y \le 0$ and $y - x^3 \le 0$, so that $S$ is the region $0 \le y \le x^3$ of @fig:kkt-cusp, and the point $(0, 0)$. Both constraints are active, with the gradients $(0, -1)$ and $(0, 1)$. So $\mathcal{F}(0, 0)$ is the whole $x$-axis. But $S$ lies in the half-plane $x \ge 0$, and $T_S(0, 0)$ is only the ray $\{ (s, 0) : s \ge 0 \}$. The linearization has lost the cusp.
@@ -69,13 +69,13 @@ With the Lagrange function
 $$ \mathcal{L}(x, \lambda, \nu) = f(x) + \sum_{i=1}^m \lambda_i g_i(x) + \sum_{j=1}^p \nu_j h_j(x) , $$ {#eq:kkt-lagrange-function}
 the first line of @eq:kkt-conditions says $\nabla_x \mathcal{L}(x^*, \lambda, \nu) = 0$. For equality constraints only, this is the theorem of Lagrange of N2 (@thm:lagrange-several-constraints), with the sign of the multipliers changed. The new parts are the sign $\lambda_i \ge 0$ and complementary slackness. The theorem keeps the promise of N2, Section 9.5 (@rem:lag-kkt), and it needs only LICQ at $x^*$.
 
-The sign has a picture. With inequalities only, the condition says $-\nabla f(x^*) = \sum_{i \in \mathcal{A}} \lambda_i \nabla g_i(x^*)$ with $\lambda_i \ge 0$. So $-\nabla f(x^*)$ lies in the cone spanned by the outer normals of the active constraints, as in @fig:kkt-gradient-cone. This cone is the normal cone of the linearized set. If $-\nabla f(x^*)$ were outside it, Farkas's lemma would give a direction into $S$ that goes downhill.
+The sign has a picture. With inequalities only, the condition says $-\nabla f(x^*) = \sum_{i \in \mathcal{A}} \lambda_i \nabla g_i(x^*)$ with $\lambda_i \ge 0$. So $-\nabla f(x^*)$ lies in the cone spanned by the outer normals of the active constraints, as in @fig:kkt-gradient-cone. This cone is the normal cone of the linearized set. If $-\nabla f(x^*)$ were outside it, Farkas's lemma would give a direction in $\mathcal{F}(x^*)$ that goes downhill. Under a constraint qualification, such a direction is tangent to $S$.
 
 ::: figure fig:kkt-gradient-cone {fig=c4-kkt-gradient-cone width=0.7}
 The corner $(2, 1)$ of the opening region. The gradients $(4, 2)$ and $(0, 1)$ of the two active constraints span the tinted cone, and $-\nabla f = (1, 2)$ lies inside it, as $\frac14 (4, 2) + \frac32 (0, 1)$.
 :::
 
-The multipliers also measure prices. By @prop:lag-multiplier-rate of N2, if the constraint $g_i(x) \le 0$ is relaxed to $g_i(x) \le \varepsilon$, the optimal value changes at the rate $-\lambda_i$. In the opening problem $\lambda = (\frac14, \frac32)$. Relaxing the cut $y \le 1$ is worth six times as much as enlarging the disc by the same amount. An inactive constraint has the price $0$, which is complementary slackness again.
+The multipliers also measure prices. Relax the constraint $g_i(x) \le 0$ to $g_i(x) \le \varepsilon$. If the minimizer moves differentiably with $\varepsilon$ and the active set does not change, the argument of @prop:lag-multiplier-rate of N2 shows that the optimal value changes at the rate $-\lambda_i$. In the opening problem $\lambda = (\frac14, \frac32)$. Relaxing the cut to $y \le 1 + \varepsilon$ is worth six times as much as relaxing the disc to $x^2 + y^2 \le 5 + \varepsilon$, and @exr:kkt-price checks the first rate exactly. An inactive constraint has the price $0$, which is complementary slackness again.
 
 ## Without a qualification
 

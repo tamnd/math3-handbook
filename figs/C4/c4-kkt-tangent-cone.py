@@ -17,7 +17,7 @@ REGION = [(R * math.cos(math.radians(A0 - t)), R * math.sin(math.radians(A0 - t)
           for t in [k * SWEEP / 300 for k in range(301)]]
 P_IN, P_EDGE, P_CORNER = (-1, -0.5), (-1, -2), (2, 1)
 assert (-1) ** 2 + 0.25 < 5 and -0.5 < 1 and 1 + 4 == 5 and 4 + 1 == 5
-RHO = 0.75
+RHO = 0.65
 
 
 def in_cone(p, d):

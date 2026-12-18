@@ -2,7 +2,7 @@
 title: Conditions of the second order
 ---
 
-A KKT point need not be a minimizer, just as a critical point need not be one. Without constraints, the Hessian decides. With constraints, two changes are needed. The Hessian of $f$ is replaced by the Hessian of the Lagrange function, which carries the curvature of the constraints. And only the directions where the first order says nothing are tested. In this section $f$, $g_i$ and $h_j$ are of class $C^2$.
+A KKT point need not be a minimizer, in the same way as a critical point need not be one. Without constraints, the Hessian decides. With constraints, two changes are needed. The Hessian of $f$ is replaced by the Hessian of the Lagrange function, which carries the curvature of the constraints. And only the directions where the first order says nothing are tested. In this section $f$, $g_i$ and $h_j$ are of class $C^2$.
 
 ## The critical cone
 
@@ -34,7 +34,7 @@ $$ \mathcal{L}(x^*) + \tfrac12 t_k^2 \, d_k^{\mathsf T} H d_k + o(t_k^2) = \math
 Divide by $t_k^2$ and let $k \to \infty$: $d^{\mathsf T} H d \le 0$. This contradicts the hypothesis, since $d \ne 0$ lies in the critical cone.
 :::
 
-The Hessian of the Lagrange function is $H = \nabla^2 f(x^*) + \sum_i \lambda^*_i \nabla^2 g_i(x^*) + \sum_j \nu^*_j \nabla^2 h_j(x^*)$. With linear constraints it is the Hessian of $f$. With curved constraints the extra terms matter, and the Hessian of $f$ alone can give the wrong answer.
+The Hessian of the Lagrange function is $H = \nabla^2 f(x^*) + \sum_i \lambda^*_i \nabla^2 g_i(x^*) + \sum_j \nu^*_j \nabla^2 h_j(x^*)$. With linear constraints it is the Hessian of $f$. With curved constraints the extra terms matter, and the Hessian of $f$ without them can give the wrong answer.
 
 ::: example ex:kkt-saddle-minimizer (A saddle that becomes a minimizer)
 Minimize $f(x, y) = y^2 + 2y - x^2$ subject to $h(x, y) = x^2 - y = 0$. The Hessian of $f$ has the eigenvalues $-2$ and $2$, and $f$ has a saddle point at $(0, -1)$. At $(0, 0)$, $\nabla f = (0, 2)$ and $\nabla h = (0, -1)$, so $(0, 0)$ is a KKT point with $\nu^* = 2$. LICQ holds, and $\mathcal{C} = \{ d : d_2 = 0 \}$, the $x$-axis. The Hessian of $f$ gives $d^{\mathsf T} \nabla^2 f \, d = -2 d_1^2 < 0$ there. But
@@ -48,7 +48,7 @@ The level curves of $f(x, y) = y^2 + 2y - x^2$, hyperbolas around the saddle poi
 
 ## Equality constraints and the reduced Hessian
 
-If all constraints are equations, or if LICQ holds and $\lambda^*_i > 0$ for every active $i$, the critical cone is the subspace
+If all constraints are equations, or if $\lambda^*_i > 0$ for every active $i$, the critical cone is the subspace
 $$ \mathcal{C} = \{ d : \langle \nabla g_i(x^*), d \rangle = 0 \text{ for } i \in \mathcal{A}(x^*) , \ \langle \nabla h_j(x^*), d \rangle = 0 \text{ for all } j \} . $$
 Let the columns of an $n \times k$ matrix $Z$ be a basis of $\mathcal{C}$. Each $d \in \mathcal{C}$ is $Z u$ for one $u \in \mathbb{R}^k$, and $d^{\mathsf T} H d = u^{\mathsf T} (Z^{\mathsf T} H Z) u$. So the test of @thm:kkt-second-order is a test of the *reduced Hessian* $Z^{\mathsf T} H Z$. Part 2 asks that it be positive definite, and part 1 that it be positive semidefinite. Another basis gives $Z' = Z B$ with an invertible $B$ and the matrix $B^{\mathsf T} (Z^{\mathsf T} H Z) B$. By Sylvester's law of inertia (@thm:form-sylvester) it has the same numbers of positive, negative and zero eigenvalues. So the test does not depend on the basis. Many books test the same thing by the signs of the minors of a bordered Hessian.
 

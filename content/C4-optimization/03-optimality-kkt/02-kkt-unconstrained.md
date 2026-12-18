@@ -36,11 +36,11 @@ of H. Rosenbrock [@rosenbrock1960] is a standard test for the methods of Chapter
 $$ \nabla f(x, y) = \big( -2(1 - x) - 400 x (y - x^2) , \ 200 (y - x^2) \big) . $$
 The second coordinate is zero only on the parabola $y = x^2$, and there the first is $-2(1 - x)$. So $(1, 1)$ is the only critical point. It is the global minimizer, since $f \ge 0 = f(1, 1)$. The Hessian there has the rows $(802, -400)$ and $(-400, 200)$, with the eigenvalues about $1001.6$ and $0.3994$. Both are positive, as part 2 of @prop:kkt-second-order-unconstrained needs, but their ratio is about $2508$.
 
+The ratio of the eigenvalues is the condition number $\kappa$ of Chapter 2. The level curves near $(1, 1)$ are ellipses about $50$ times longer than they are wide, and away from $(1, 1)$ they bend along the parabola, as @fig:kkt-rosenbrock shows. The gradient points across the valley, not along it. So the conditions of this section find the minimizer at once by algebra, but a method that only follows $-\nabla f$ moves slowly along the valley. Chapter 6 measures how slowly.
+
 ::: figure fig:kkt-rosenbrock {fig=c4-kkt-rosenbrock width=0.75}
 The level curves of Rosenbrock's function @eq:kkt-rosenbrock for the values $0.5$, $2$, $8$, $32$ and $128$, with the parabola $y = x^2$ dashed. The level curves are long and bent around the parabola, and the minimizer $(1, 1)$ lies at the bottom of the curved valley.
 :::
-
-The ratio of the eigenvalues is the condition number $\kappa$ of Chapter 2. The level curves near $(1, 1)$ are ellipses about $50$ times longer than they are wide, and away from $(1, 1)$ they bend along the parabola, as @fig:kkt-rosenbrock shows. The gradient points across the valley, not along it. So the conditions of this section find the minimizer at once by algebra, but a method that only follows $-\nabla f$ moves very slowly along the valley. Chapter 6 measures how slowly.
 
 ::: check chk:kkt-unconstrained
 Find the critical points of $f(x, y) = x^3 - 3x + y^2$, and decide the type of each by the eigenvalues of the Hessian. Is the local minimizer global?

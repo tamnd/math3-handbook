@@ -78,24 +78,25 @@ type Solution struct {
 	Active        []int
 }
 
-// ActiveSet tries the subsets S of the inequalities, in the order of their size, as the active set. For each S it
-// solves the linear KKT system with the rows of S as equations, and it returns the first solution that is feasible
+// ActiveSet tries the subsets W of the inequalities, in the order of their size, as the active set. For each W it
+// solves the linear KKT system with the rows of W as equations, and it returns the first solution that is feasible
 // and has nonnegative multipliers, up to tol. Since Q is positive semidefinite, that point is a minimizer. It
-// returns false when no subset works, which happens when the problem is infeasible or unbounded below. The work
+// returns false when no subset works. When Q is positive definite and the rows of E are independent, this happens
+// only for an infeasible problem. The work
 // grows like 2^m for m inequalities, so the method is meant for m ≤ 20.
 func ActiveSet(p QP, tol float64) (Solution, bool) {
 	m := len(p.A)
 	for size := 0; size <= m; size++ {
 		var found *Solution
-		eachSubset(m, size, func(S []int) bool {
+		eachSubset(m, size, func(W []int) bool {
 			// region active-set
-			x, lam, nu, ok := solveKKT(p, S) // the linear system with the rows of S as equations
+			x, lam, nu, ok := solveKKT(p, W) // the linear system with the rows of W as equations
 			if !ok {
 				return true // a singular system: try the next set
 			}
 			for i := range p.A {
 				if dot(p.A[i], x) > p.B[i]+tol {
-					return true // x breaks an inequality that S left out
+					return true // x breaks an inequality that W left out
 				}
 			}
 			for _, v := range lam {
@@ -103,7 +104,7 @@ func ActiveSet(p QP, tol float64) (Solution, bool) {
 					return true // a negative multiplier: x is not a minimizer
 				}
 			}
-			found = &Solution{X: x, Lambda: lam, Nu: nu, Active: append([]int(nil), S...)}
+			found = &Solution{X: x, Lambda: lam, Nu: nu, Active: append([]int(nil), W...)}
 			return false
 			// endregion
 		})
@@ -117,14 +118,14 @@ func ActiveSet(p QP, tol float64) (Solution, bool) {
 // eachSubset calls visit with each subset of {0, ..., m-1} of the given size, in lexicographic order, until visit
 // returns false.
 func eachSubset(m, size int, visit func([]int) bool) {
-	S := make([]int, size)
+	W := make([]int, size)
 	var rec func(start, k int) bool
 	rec = func(start, k int) bool {
 		if k == size {
-			return visit(S)
+			return visit(W)
 		}
 		for i := start; i <= m-(size-k); i++ {
-			S[k] = i
+			W[k] = i
 			if !rec(i+1, k+1) {
 				return false
 			}
@@ -134,9 +135,9 @@ func eachSubset(m, size int, visit func([]int) bool) {
 	rec(0, 0)
 }
 
-// solveKKT solves Qx + A_Sᵀλ_S + Eᵀν = -c, A_S x = b_S, Ex = d. It returns λ with zeros outside S.
-func solveKKT(p QP, S []int) (x, lam, nu []float64, ok bool) {
-	n, k, e := len(p.C), len(S), len(p.E)
+// solveKKT solves Qx + A_Wᵀλ_W + Eᵀν = -c, A_W x = b_W, Ex = d. It returns λ with zeros outside W.
+func solveKKT(p QP, W []int) (x, lam, nu []float64, ok bool) {
+	n, k, e := len(p.C), len(W), len(p.E)
 	N := n + k + e
 	M := make([][]float64, N)
 	rhs := make([]float64, N)
@@ -147,7 +148,7 @@ func solveKKT(p QP, S []int) (x, lam, nu []float64, ok bool) {
 		copy(M[i], p.Q[i])
 		rhs[i] = -p.C[i]
 	}
-	for r, i := range S {
+	for r, i := range W {
 		for j := 0; j < n; j++ {
 			M[j][n+r], M[n+r][j] = p.A[i][j], p.A[i][j]
 		}
@@ -170,7 +171,7 @@ func solveKKT(p QP, S []int) (x, lam, nu []float64, ok bool) {
 		}
 	}
 	lam = make([]float64, len(p.A))
-	for r, i := range S {
+	for r, i := range W {
 		lam[i] = sol[n+r]
 	}
 	return sol[:n], lam, sol[n+k:], true

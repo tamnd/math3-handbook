@@ -8,19 +8,21 @@ This section solves four problems with the KKT conditions. Each time, a guess of
 
 Find the point of the triangle $x \ge 0$, $y \ge 0$, $x + y \le 1$ nearest to $z = (3, -1)$. Minimize $f(x, y) = \frac12 (x - 3)^2 + \frac12 (y + 1)^2$ subject to $g_1 = -x \le 0$, $g_2 = -y \le 0$ and $g_3 = x + y - 1 \le 0$. The point $z$ itself breaks $g_2$ and $g_3$. Try the active set $\{2, 3\}$: then $y = 0$ and $x = 1$, and stationarity reads
 $$ (1 - 3, \ 0 + 1) + \lambda_2 (0, -1) + \lambda_3 (1, 1) = 0 , $$
-so $\lambda_3 = 2$ and $\lambda_2 = 3$. Both are positive, so $(1, 0)$ is the nearest point. The other guesses fail. With $\{1, 2\}$ the point $(0, 0)$ needs $\lambda_1 = -3$, and with $\{3\}$ alone the point $(2.5, -1.5)$ is not feasible.
+so $\lambda_3 = 2$ and $\lambda_2 = 3$. Both are positive, so $(1, 0)$ is the nearest point. The other guesses fail. With $\{1, 2\}$ the point $(0, 0)$ needs $\lambda_1 = -3$, and with the guess $\{3\}$ the point $(2.5, -1.5)$ is not feasible.
 
 For a convex quadratic objective with linear constraints, each guess gives a linear system. The next algorithm tries all guesses in turn.
 
 ::: algorithm alg:kkt-active-set-qp (An active-set method by enumeration)
-1. for each subset $S$ of the inequalities, in the order of size:
-2. | solve $Qx + c + \sum_{i \in S} \lambda_i a_i + E^{\mathsf T} \nu = 0$, $a_i^{\mathsf T} x = b_i$ for $i \in S$, $Ex = d$
-3. | if the system is singular: go on to the next $S$
-4. | if $a_i^{\mathsf T} x \le b_i$ for all $i$ and $\lambda_i \ge 0$ for $i \in S$: return $x, \lambda, \nu$
+1. for each subset $W$ of the inequalities, in the order of size:
+2. | solve $Qx + c + \sum_{i \in W} \lambda_i a_i + E^{\mathsf T} \nu = 0$, $a_i^{\mathsf T} x = b_i$ for $i \in W$, $Ex = d$
+3. | if the system is singular: go on to the next $W$
+4. | if $a_i^{\mathsf T} x \le b_i$ for all $i$ and $\lambda_i \ge 0$ for $i \in W$: return $x, \lambda, \nu$
 5. return "no KKT point"
 :::
 
-Here the problem is "minimize $\frac12 x^{\mathsf T} Q x + c^{\mathsf T} x$ subject to $a_i^{\mathsf T} x \le b_i$ and $Ex = d$", with $Q$ positive semidefinite, and $\lambda_i = 0$ for $i \notin S$. The point returned satisfies @eq:kkt-conditions, so it is a minimizer. The function `ActiveSet` runs the loop, and `solveKKT` solves step 2 by Gaussian elimination with pivoting. With $m$ inequalities there are $2^m$ subsets, so the method suits only small problems. The simplex method of Chapter 5 instead moves from one active set to a neighbouring one. The test `TestActiveSetCorner` finds $(1, 0)$ and the multipliers $(0, 3, 2)$.
+Here the problem is "minimize $\frac12 x^{\mathsf T} Q x + c^{\mathsf T} x$ subject to $a_i^{\mathsf T} x \le b_i$ and $Ex = d$", with $Q$ positive semidefinite, and $\lambda_i = 0$ for $i \notin W$. The point returned satisfies @eq:kkt-conditions, so it is a minimizer. The function `ActiveSet` runs the loop, and `solveKKT` solves step 2 by Gaussian elimination with pivoting. With $m$ inequalities there are $2^m$ subsets, so the method suits only small problems. The simplex method of Chapter 5 instead moves from one active set to a neighbouring one. The test `TestActiveSetCorner` finds $(1, 0)$ and the multipliers $(0, 3, 2)$.
+
+Now let $Q$ be positive definite, let the rows of $E$ be linearly independent, and let the problem be feasible. For linear constraints $\mathcal{F}(x) = T_S(x)$, since $x + td \in S$ for $d \in \mathcal{F}(x)$ and small $t \ge 0$. So steps 1 to 3 of the proof of @thm:kkt-licq give multipliers at the minimizer. Project the stationarity equation onto the orthogonal complement of the rows of $E$, and apply @lem:cvxs-caratheodory-cone. This gives multipliers whose set $W$ of positive $\lambda_i$ makes the rows $a_i$, $i \in W$, and the rows of $E$ independent. For this $W$ the system of step 2 is nonsingular, so the method returns a point. With a singular $Q$ the method can fail: for "minimize $x_1$ subject to $-x_1 \le 0$" in $\mathbb{R}^2$ both systems are singular.
 
 ```go file=examples/C4/kkt/kkt.go region=active-set
 x, lam, nu, ok := solveKKT(p, S) // the linear system with the rows of S as equations
@@ -87,9 +89,9 @@ The problem is a convex program, so a KKT point is a minimizer by @thm:kkt-suffi
 
 The formula can be written $\sigma^2 - \frac{A}{D} (r - \frac{B}{A})^2 = \frac1A$. In the plane of the risk $\sigma$ and the return $r$, the portfolios of least risk lie on a hyperbola. Only its upper half is of interest, the *efficient frontier*: below $r = B/A$, a portfolio with the same risk has a larger return.
 
-Take three assets with the mean returns $\mu = (0.06, 0.10, 0.14)$, the risks $0.2$, $0.3$ and $0.4$, and the covariance matrix with the rows $(0.04, 0.006, 0)$, $(0.006, 0.09, 0.018)$ and $(0, 0.018, 0.16)$. Then $A \approx 37.50$, $B \approx 3.012$, $C \approx 0.2775$ and $D \approx 1.332$. The portfolio of least risk has $r \approx 0.0803$, $\sigma \approx 0.163$ and $w \approx (0.633, 0.226, 0.141)$. Its risk is less than that of each asset alone, since the assets partly cancel. For $r = 0.10$, $w \approx (0.336, 0.328, 0.336)$ and $\sigma \approx 0.194$.
+Take three assets with the mean returns $\mu = (0.06, 0.10, 0.14)$, the risks $0.2$, $0.3$ and $0.4$, and the covariance matrix with the rows $(0.04, 0.006, 0)$, $(0.006, 0.09, 0.018)$ and $(0, 0.018, 0.16)$. Then $A \approx 37.50$, $B \approx 3.012$, $C \approx 0.2775$ and $D \approx 1.332$. The portfolio of least risk has $r \approx 0.0803$, $\sigma \approx 0.163$ and $w \approx (0.633, 0.226, 0.141)$. Its risk is less than that of each single asset, since the assets partly cancel. For $r = 0.10$, $w \approx (0.336, 0.328, 0.336)$ and $\sigma \approx 0.194$.
 
-The weights are affine in $r$. The weight $w_3$ is negative for $r < 0.0661$ and $w_1$ is negative for $r > 0.1223$. With the signs $w \ge 0$, the formula still gives the minimizer for $0.0661 \le r \le 0.1223$: it is a KKT point with all $\lambda_i = 0$. Outside this range one sign constraint is active, and the minimizer uses only two assets. The returns $r < 0.06$ and $r > 0.14$ are not feasible. The function `Portfolio` solves both versions with `ActiveSet`, and @fig:kkt-markowitz shows the two frontiers.
+The weights are affine in $r$. The weight $w_3$ is negative for $r < 0.0661$ and $w_1$ is negative for $r > 0.1223$. With the signs $w \ge 0$, the formula still gives the minimizer for $0.0661 \le r \le 0.1223$: it is a KKT point with all $\lambda_i = 0$. For $0.06 < r < 0.0661$ and for $0.1223 < r < 0.14$ one sign constraint is active, and the minimizer uses only two assets. At $r = 0.06$ and $r = 0.14$ it holds one asset. The returns $r < 0.06$ and $r > 0.14$ are not feasible. The function `Portfolio` solves both versions with `ActiveSet`, and @fig:kkt-markowitz shows the two frontiers.
 
 ::: figure fig:kkt-markowitz {fig=c4-kkt-markowitz width=0.8}
 The portfolios of least risk for the three assets, in the plane of the risk $\sigma$ and the return $r$. The thin curve is the hyperbola for short positions allowed. The thick curve is the frontier for $w \ge 0$, from asset 1 at $(0.2, 0.06)$ to asset 3 at $(0.4, 0.14)$. It follows the hyperbola between the dashed lines at $r = 0.0661$ and $r = 0.1223$.

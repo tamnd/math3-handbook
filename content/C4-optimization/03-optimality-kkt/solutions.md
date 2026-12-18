@@ -71,7 +71,7 @@ With the multipliers $\eta$ and $\beta$ of the two equations, stationarity reads
 :::
 
 ::: solution exr:kkt-portfolio-compute
-Write $-w_i \le 0$ with the multiplier $\lambda_i$. Without active signs, the formula of @prop:kkt-markowitz gives $w \approx (-0.116, 0.483, 0.634)$, which is not feasible. With $w_1 = 0$ active, $w = (0, 0.25, 0.75)$ and $\lambda_1 \approx 0.108 \ge 0$, so this is the minimizer, with $\sigma \approx 0.320$. With $w_2 = 0$, $w = (0.125, 0, 0.875)$ is feasible but $\lambda_2 \approx -0.112 < 0$. With $w_3 = 0$, $w = (-0.75, 1.75, 0)$ is not feasible. With two or three active signs the system is singular, since one asset alone cannot have the return $0.13$.
+Write $-w_i \le 0$ with the multiplier $\lambda_i$. Without active signs, the formula of @prop:kkt-markowitz gives $w \approx (-0.116, 0.483, 0.634)$, which is not feasible. With $w_1 = 0$ active, $w = (0, 0.25, 0.75)$ and $\lambda_1 \approx 0.108 \ge 0$, so this is the minimizer, with $\sigma \approx 0.320$. With $w_2 = 0$, $w = (0.125, 0, 0.875)$ is feasible but $\lambda_2 \approx -0.112 < 0$. With $w_3 = 0$, $w = (-0.75, 1.75, 0)$ is not feasible. With two or three active signs, four or five constraint rows lie in $\mathbb{R}^3$, so they are dependent and the system is singular for every $r$. A portfolio of one asset cannot have the return $0.13$ anyway.
 :::
 
 ::: solution exr:kkt-frontier-compute

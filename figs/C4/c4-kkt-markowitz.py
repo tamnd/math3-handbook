@@ -80,14 +80,14 @@ ALT = ("Axes risk sigma from 0.1 to 0.45 and return r from 0.03 to 0.16. A thin 
 
 @figure("c4-kkt-markowitz", size=(WIDE, 2.9), aspect="auto", alt=ALT)
 def markowitz(c):
-    c.view(S0 - 0.02, S1 + 0.02, R0 - 0.012, R1 + 0.006)
+    c.view(S0 - 0.02, S1 + 0.08, R0 - 0.012, R1 + 0.012)
     c.axes(S0, S1, R0, R1, xlabel="\\sigma", ylabel="r", xticks=[0.2, 0.3, 0.4], yticks=[0.06, 0.1, 0.14],
-           origin=(S0, R0))
+           origin=(S0, R0), over=0.012)
     for r in (LO, HI):
         c.segment((S0, r), (S1, r), color="muted", width=0.4, dash="dashed")
     c.curve(HYP, color="muted", width=0.6)
     c.curve(FRONT, color="accent", width=1.4)
     for i in range(3):
-        c.point((np.sqrt(SIGMA[i, i]), MU[i]), label=str(i + 1), pos="below right")
-    c.label((S1, LO), "0.0661", pos="above left", size="footnotesize")
-    c.label((S1, HI), "0.1223", pos="above left", size="footnotesize")
+        c.point((np.sqrt(SIGMA[i, i]), MU[i]), label=str(i + 1), pos="above left" if i == 2 else "below right")
+    c.label((S1, LO), "0.0661", pos="right", size="footnotesize")
+    c.label((S1, HI), "0.1223", pos="right", size="footnotesize")
