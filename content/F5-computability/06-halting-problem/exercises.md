@@ -10,10 +10,6 @@ Find the number of the program $\mathrm{dec}(1, 3), \mathrm{inc}(0)$ and the fun
 Using @fig:halt-numbering, show that $\varphi_e$ is total for every $e < 20$. Which is the least $e$ with $W_e \ne \mathbb{N}$?
 :::
 
-::: exercise exr:halt-successor {level=1}
-Write two different programs that compute $x \mapsto x + 1$. Why does the padding lemma give infinitely many more?
-:::
-
 ::: exercise exr:halt-universal-loop {level=2}
 Follow the interpreter of @alg:halt-universal on $P_{22} = \mathrm{dec}(0, 1)$ and the input $0$. Give the first three rows $(L, C, G)$ of its trace, and say why it never halts.
 :::
@@ -23,7 +19,7 @@ Prove that $\{ e : \varphi_e(0) \downarrow \}$ is not decidable. Use the s-m-n t
 :::
 
 ::: exercise exr:halt-total-set {level=2}
-Use the function $g(a) = s^1_1(e, a)$ of @sec:halt-smn to prove again that $\{ e : \varphi_e \text{ total} \}$ is not decidable.
+Use the function $g(a) = s^1_1(e, a)$ of @sec:halt-smn to prove that $\{ e : \varphi_e \text{ total} \}$ is not decidable.
 :::
 
 ::: exercise exr:halt-k-range {level=2}

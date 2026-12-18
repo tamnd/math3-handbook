@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-halt-universal.py in Vietnamese.
+'yes': 'đúng'
+'no': 'sai'
+'$\text{return } R_0$': '$\text{trả về } R_0$'
+'$c\ \text{odd}?$': '$c\ \text{lẻ}?$'

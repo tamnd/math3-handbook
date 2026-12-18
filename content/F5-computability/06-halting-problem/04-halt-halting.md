@@ -23,7 +23,7 @@ Suppose that $K$ is decidable, so that its characteristic function $\chi_K$ is c
 $D$ is a program, so $D = P_d$ for some $d$, and $P_d$ halts on $e$ exactly when $e \notin K$. Take $e = d$: $P_d$ halts on $d$ exactly when $d \notin K$, that is, when $P_d$ does not halt on $d$. This is a contradiction, so $K$ is not decidable.
 :::
 
-@fig:halt-diagonal draws $D$ and its run on its own number. The proof is the diagonal argument of @thm:rgm-uncomputable-exists, run on the table of @fig:halt-opening: $D$ turns the diagonal of the table into its own row, with every cell changed, so its row is not in the table. What is new is that $D$ would be a program, if $K$ were decidable. So the contradiction falls on the decider and not on $D$.
+@fig:halt-diagonal draws $D$ and its run on its own number. The proof is the diagonal argument of @thm:rgm-uncomputable-exists, run on the table of @fig:halt-opening. $D$ turns the diagonal of the table into its own row, with every cell changed, so its row is not in the table. What is new is that $D$ would be a program, if $K$ were decidable. So the contradiction falls on the decider and not on $D$.
 
 ::: figure fig:halt-diagonal {fig=f5-halt-diagonal width=1.0}
 The program $D$ of the proof. It asks the supposed decider whether $P_e$ halts on $e$, and does the opposite: it loops on "yes" and halts on "no". Given its own number $d$, both answers of the decider are wrong.
@@ -37,9 +37,9 @@ $K_0$ is not decidable. So no program decides, for all $e$ and $x$, whether $P_e
 $e \in K$ exactly when $\pi(e, e) \in K_0$. If $\chi_{K_0}$ were computable, so would be $\chi_K(e) = \chi_{K_0}(\pi(e, e))$, by @thm:rgm-pairing-computable and composition. This contradicts @thm:halt-halting.
 :::
 
-The proof of @prop:halt-pairs is the first reduction of the volume: a question about $K$ becomes a question about $K_0$ through a computable map, and an answer for $K_0$ would give an answer for $K$. Chapter 7 makes this into the theory of reductions.
+This is the first reduction of the volume: a computable map turns a question about $K$ into one about $K_0$. Chapter 7 makes this into the theory of reductions.
 
-By @thm:turm-equivalence the same holds for Turing machines. Whether a Turing machine halts on a given tape is not decidable by a Turing machine, nor by any register program, nor, by the Church-Turing thesis of Chapter 4, by any algorithm. For a fixed $e$ the set $W_e$ may well be decidable, for instance when $P_e$ has no backward jump. What the theorem rules out is one algorithm for all $e$. It does not say that some particular $e$ and $x$ have no answer: the run of $P_e$ on $x$ either halts or not. It says that no single method finds the answer in every case.
+By @thm:turm-equivalence and the Church-Turing thesis, no algorithm decides whether a Turing machine halts on a given tape. For a fixed $e$ the set $W_e$ may well be decidable, for instance when $P_e$ has no backward jump. The theorem rules out one method for all $e$, although each single run either halts or not.
 
 Mathlib proves the form for codes and the fixed input $n$: `ComputablePred.halting_problem n` states that the predicate "the code $c$ halts on $n$" is not computable.
 

@@ -18,7 +18,7 @@ For each $k \ge 1$ the universal function $\Phi_k$ is computable. So there is on
 By @thm:murec-normal-form, $\Phi_k(e, x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$, with $T_k$ and $U$ primitive recursive. The right side is built by composition and one minimization from primitive recursive functions of $(e, x)$, so it is a partial recursive function of $k + 1$ arguments (@def:murec-partial-recursive). By @thm:murec-recursive-computable it is computable.
 :::
 
-That proof is short, and the program it produces searches through all numbers $s$ until it meets the code of the run. A universal program can also do what a computer does: hold the program and the registers, and carry out one instruction after another.
+The program of that proof searches through all numbers $s$ for the code of the run. A universal program can also do what a computer does: carry out one instruction after another.
 
 ## An interpreter
 
@@ -36,49 +36,14 @@ with the primes counted from $p_1 = 2$ as in Chapter 1. By unique factorization,
 Step 2 uses that $\operatorname{entry}(e, \ell) = 0$ when $\ell = 0$ or $\ell$ is larger than the length of $e$ (@thm:rgm-sequence-coding). So one test covers the three ways a run halts: at $\mathrm{halt}$, whose number is $0$, and at an instruction number below $1$ or past the end. @fig:halt-universal draws the loop. Each round of it carries out one step of $P_e$, so the interpreter makes one round for each step of the run, and one more round in which it fetches $0$.
 
 ::: figure fig:halt-universal {fig=f5-halt-universal width=1.0}
-The universal program as a loop. It fetches the number $c$ of instruction $\ell$ from $e$, decodes it, and changes $G$ and $\ell$ as the instruction would change the registers and the instruction number. The fetch of $0$ ends the loop, and the output is read off the exponent of $2$ in $G$.
+The universal program as a loop. It fetches the number $c$ of instruction $\ell$ from $e$, decodes it, and changes $G$ and $\ell$ as the instruction would change the registers and the instruction number. The fetch of $0$ ends the loop, and the output $R_0$ is read off as the exponent of $2$ in $G$.
 :::
 
 ::: proof (of @thm:halt-universal, by the interpreter)
 Each line of @alg:halt-universal is a macro of Chapter 1: $\operatorname{entry}$, $\pi_1$, $\pi_2$, the $n$-th prime, products, quotients and remainders are computed by the programs of @sec:rgm-coding, and the tests are $\mathrm{dec}$ instructions. By @prop:rgm-macro the macro program expands into a plain register program. By induction on $t$, after round $t$ the pair $(\ell, G)$ is the instruction number and the code @eq:halt-registers of the configuration $c_t$ of the run of $P_e$ on $x$. So the loop ends exactly when the run halts, with $R_0 = \varphi^{(k)}_e(x)$ as the exponent of $2$.
 :::
 
-The Go function `UniversalTrace` carries out @alg:halt-universal on big integers:
-
-```go file=examples/F5/univ/univ.go region=universal
-g := big.NewInt(1)
-for i, xi := range x {
-    p := big.NewInt(int64(Prime(i + 2)))
-    g.Mul(g, new(big.Int).Exp(p, big.NewInt(int64(xi)), nil))
-}
-var rows []Row
-l := 1
-for len(rows) < limit {
-    c := Entry(e, l)
-    rows = append(rows, Row{L: l, C: c, G: new(big.Int).Set(g)})
-    if c.Sign() == 0 { // halt, or l is not an instruction
-        return rows, true
-    }
-    if c.Bit(0) == 1 { // inc(r): c = 2r + 1
-        r := new(big.Int).Rsh(c, 1).Int64()
-        g.Mul(g, big.NewInt(int64(Prime(int(r)+1))))
-        l++
-        continue
-    }
-    // dec(r, j): c = 2 pi(r, j) + 2
-    r, j := mu.Unpair(new(big.Int).Rsh(new(big.Int).Sub(c, two), 1))
-    p := big.NewInt(int64(Prime(int(r.Int64()) + 1)))
-    if q, m := new(big.Int).QuoRem(g, p, new(big.Int)); m.Sign() == 0 {
-        g = q // R_r > 0: take one away
-        l++
-    } else {
-        l = int(j.Int64()) // R_r = 0: jump
-    }
-}
-return rows, false
-```
-
-@fig:halt-universal-trace runs it on Add with the input $1, 1$. The tests of the package compare it with direct runs of $P_e$ for every $e < 3000$ and $x \le 3$: the outputs agree, and the rounds are the steps plus one. The function `UniversalMacro` writes the same interpreter as a macro program of $40$ lines. Its expansion is a plain register program $U_1$ with $1234$ instructions and $137$ registers, and it agrees with the direct runs on $1068$ short runs. It is slow: on $P_{24}$, which computes the sign of $x$ in at most $2$ steps, $U_1$ takes $1988$ steps for $x = 0$ and $6460$ steps for $x = 3$. On Add it cannot finish in practice, since it would unpair a number with $99$ digits one unit at a time.
+The Go function `UniversalTrace` carries out @alg:halt-universal on big integers, and @fig:halt-universal-trace runs it on Add with the input $1, 1$. The tests of the package compare it with direct runs of $P_e$ for every $e < 3000$ and $x \le 3$. The function `UniversalMacro` writes the interpreter as a macro program, whose expansion $U_1$ has $1234$ instructions and $137$ registers. It is slow: on $P_{24}$, which computes the sign of $x$ in at most $2$ steps, $U_1$ takes $6460$ steps for $x = 3$.
 
 ::: figure fig:halt-universal-trace {fig=f5-halt-universal-trace width=1.0}
 The interpreter running Add on $1, 1$. Each row is one round: the instruction number $\ell$, the number $c$ fetched from $e$, the instruction it codes, and $G$ before the instruction, with the registers $R_0, R_1, R_2$ that $G$ codes. The run of Add takes $8$ steps; the ninth round fetches $c = 0$ and returns $2$, the exponent of $2$ in $G = 4$.
@@ -86,7 +51,7 @@ The interpreter running Add on $1, 1$. Each row is one round: the instruction nu
 
 ## A universal Turing machine
 
-A **universal Turing machine** is a Turing machine that computes the universal function: on the input $1^e \sqcup 1^x$ it halts exactly when $\varphi_e(x) \downarrow$, and then with output $\varphi_e(x)$. By @thm:turm-equivalence, $U_1$ gives one. Turing machines can be numbered as programs are, by coding their tables, and the compilation of @thm:turm-regm-simulates is an algorithm on these numbers. So one Turing machine also runs every Turing machine from its number. Turing built his universal machine directly, with the table of the machine to be run written on its tape [@turing1937]. Small universal machines exist, such as Minsky's with $7$ states and $4$ symbols [@minsky1967].
+A **universal Turing machine** is a Turing machine that computes the universal function: on the input $1^e \sqcup 1^x$ it halts exactly when $\varphi_e(x) \downarrow$, and then with output $\varphi_e(x)$. By @thm:turm-equivalence, $U_1$ gives one, and since the compilations of Chapter 2 are algorithms on numbered tables, one Turing machine also runs every Turing machine from its number. Turing built his universal machine directly, with the table to be run written on its tape [@turing1937]. Small universal machines exist, such as Minsky's with $7$ states and $4$ symbols [@minsky1967].
 
 Mathlib states @thm:halt-universal as `Nat.Partrec.Code.eval_part : Partrec₂ Nat.Partrec.Code.eval`: the evaluation of codes, a function of the code and the input, is itself partial recursive.
 

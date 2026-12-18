@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:halt-consequences
 1. $A_1, \sqcup \mapsto 1, \mathrm{L}, A_2$; $A_2, \sqcup \mapsto 1, \mathrm{L}, B$; $B, \sqcup \mapsto \sqcup, \mathrm{R}, h$. The run writes $1$ in the cells $0$ and $-1$, moves to $-2$, steps back to $-1$ and enters $h$ after $3$ steps, with the head on the first $1$ of $11$.
-2. $g$ is partial computable, so $g = \varphi_i$ for some $i$. Then $g(i) \simeq g(i) + 1$ holds when both sides are undefined, and it shows only that $i \notin K$.
+2. $\psi = \varphi_i$ for some $i$. Then $\psi(i) \simeq \varphi_i(i) + 1 = \psi(i) + 1$ holds when both sides are undefined, and it shows only that $i \notin K$.
 3. $f$ may be small or not increasing. For $f = 0$ the bound says $\Sigma(x + 1 + 2C) \ge 0$. $F$ is at least $x^2$ and increasing, which makes $F(F(x))$ beat $f$ at the number of states used.
 :::
 
@@ -58,10 +58,6 @@ $99 = \pi(5, 8)$, so the first instruction is $5 = \#\mathrm{inc}(2)$ and the re
 Each $P_e$ with $e < 20$ consists of $\mathrm{halt}$, $\mathrm{inc}$, $\mathrm{dec}(0, 0)$ and $\mathrm{dec}(1, 0)$. The two $\mathrm{dec}$ instructions leave the program or go on to the next line, so every run moves forward and ends. $P_{20}$ and $P_{21}$ halt on every input too, and $P_{22} = \mathrm{dec}(0, 1)$ loops on every input. So $22$ is the least, with $W_{22} = \emptyset$.
 :::
 
-::: solution exr:halt-successor
-$\mathrm{inc}(0), \mathrm{dec}(1, 5), \mathrm{inc}(0), \mathrm{dec}(2, 2)$ adds $1$ first and then moves $R_1$ into $R_0$, with $\mathrm{dec}(2, 2)$ as "go to $2$". $\mathrm{dec}(1, 4), \mathrm{inc}(0), \mathrm{dec}(2, 1), \mathrm{inc}(0)$ moves first and adds $1$ at the end. If $e$ is either number, $e < \operatorname{pad}(e) < \operatorname{pad}(\operatorname{pad}(e)) < \cdots$ are indices of the successor by @prop:halt-padding.
-:::
-
 ::: solution exr:halt-universal-loop
 $\#\mathrm{dec}(0, 1) = 2\pi(0, 1) + 2 = 6$, and all registers are $0$, so $G = 1$. Each round fetches $L = 1$, $C = 6$, finds that $p_1 = 2$ does not divide $G = 1$, and jumps to $1$. The rows are $(1, 6, 1)$, $(1, 6, 1)$, $(1, 6, 1)$, and so on. The state of the interpreter comes back after each round, so it never halts.
 :::
@@ -80,7 +76,7 @@ $K$ is infinite by @chk:halt-dovetail. Let $f(n)$ be the $(n + 1)$-th number tha
 
 ::: solution exr:halt-s-blank
 1. Given a machine with $n$ states, run it on the blank tape for $S(n)$ steps. If it halts, it halts within $S(n)$ steps, by the definition of $S$. So it halts exactly when it has halted by then.
-2. Let $g$ be as in @exr:halt-zero-input, so that $P_{g(e)}$ halts on $0$ exactly when $e \in K$. The proof of @thm:turm-equivalence compiles $P_{g(e)}$ into a Turing machine by an algorithm, and the steps of @exr:turm-two-symbols-proof and of the proof of @thm:halt-busy-beaver put it into the form of @def:turm-busy-beaver. Its run on the blank tape, the input $0$ in unary, halts exactly when $e \in K$. A decision for the blank tape would decide $K$.
+2. Let $g$ be as in @exr:halt-zero-input, so that $P_{g(e)}$ halts on $0$ exactly when $e \in K$. The proofs of @thm:turm-equivalence and @thm:halt-busy-beaver turn $P_{g(e)}$, by an algorithm, into a machine in the form of @def:turm-busy-beaver whose run on the blank tape, the input $0$, halts exactly when $e \in K$. A decision for the blank tape would decide $K$.
 :::
 
 ::: solution exr:halt-two-values
@@ -88,13 +84,13 @@ $\psi$ is computed by evaluating $\Phi(e, e)$ and returning $1$ if the value is 
 :::
 
 ::: solution exr:halt-smn-length
-The program of $s^m_n(e, a)$ has $3n$ moving instructions, then $a_1$ copies of $\mathrm{inc}(1)$, up to $a_m$ copies of $\mathrm{inc}(m)$, then $P_e$ shifted by $h = 3n + \sum a_j$. If $\sum a_j \ne \sum a'_j$, the programs have different lengths. Otherwise they first differ at the block of the first $j$ with $a_j \ne a'_j$. Different programs have different numbers (@prop:rgm-numbering).
+The program of $s^m_n(e, a)$ has $3n$ moving instructions, then $a_j$ copies of $\mathrm{inc}(j)$ for $j = 1, \dots, m$, then $P_e$ shifted. Different $a$ give different programs, either of different lengths or with a first difference in the block of the first $j$ with $a_j \ne a'_j$, and so different numbers (@prop:rgm-numbering).
 
-Shifting a jump target $k \ge 1$ to $k + h$ increases $\#\mathrm{dec}(r, k)$, since $\pi$ increases in each argument. So the shifted $P_e$ has a number at least $e$, as $1 + \pi(a, c)$ increases in $a$ and $c$. Each instruction put in front raises the number, since $1 + \pi(b, c) > c$, and $n \ge 1$ puts some in front. If $f$ has index $e$, let $e'$ be an index of $(a, y) \mapsto f(y)$. Then the numbers $s^1_1(e', a)$ for $a = 0, 1, 2, \dots$ are distinct indices of $f$.
+Shifting jump targets raises each $\#\mathrm{dec}(r, k)$, since $\pi$ increases in each argument, and each instruction put in front raises the number, since $1 + \pi(b, c) > c$. So $s^m_n(e, a) > e$. If $f$ has index $e$ and $e'$ is an index of $(a, y) \mapsto f(y)$, the numbers $s^1_1(e', a)$ are distinct indices of $f$.
 :::
 
 ::: solution exr:halt-turing1937
-Turing's machines compute real numbers by printing digits for ever, so the useful ones are those that never stop printing. A machine that halts, or runs without printing, is "circular". He supposes a machine $\mathcal{D}$ that decides circle-freeness from a description number. He then builds $\mathcal{H}$, which goes through $N = 1, 2, \dots$, uses $\mathcal{D}$ to keep the circle-free machines, and prints the $R(N)$-th digit of the $R(N)$-th of them, where $R(N)$ counts the circle-free machines up to $N$. $\mathcal{H}$ is circle-free. At its own number $K$, it must compute the first $R(K)$ digits of its own output and print the $R(K)$-th, and that digit is never found. So $\mathcal{H}$ is circular, a contradiction. Like $D$, $\mathcal{H}$ asks the supposed decider about itself. The roles of halting and not halting are exchanged, since for Turing a machine that halts is the one that fails.
+Turing's machines compute real numbers by printing digits for ever, so the useful machines are the circle-free ones; a machine that halts has failed. He supposes a machine $\mathcal{D}$ that decides circle-freeness and builds $\mathcal{H}$, which runs through $N = 1, 2, \dots$ and prints the $R(N)$-th digit of the $R(N)$-th circle-free machine. At its own number $\mathcal{H}$ would have to compute its own digit before printing it, and it never finds it. Like $D$, $\mathcal{H}$ asks the decider about itself, with halting and running for ever exchanged.
 :::
 
 ::: solution exr:halt-rado1962

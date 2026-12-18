@@ -23,7 +23,7 @@ There is a primitive recursive function $\operatorname{pad}$ with $\varphi^{(k)}
 :::
 
 ::: proof
-Let $\operatorname{pad}(e)$ be the number of $P_e$ followed by one $\mathrm{halt}$. If $P_e$ has $n$ instructions, the new program has $\mathrm{halt}$ as instruction $n + 1$. A run of $P_e$ stops at a $\mathrm{halt}$ or at an instruction number outside $1, \dots, n$, and in the new program each of these stops too: the number $n + 1$ now holds $\mathrm{halt}$, and the others are still outside. The steps before are the same, so the runs agree step for step. The halt does not count as a step, so even the step counts agree.
+Let $\operatorname{pad}(e)$ be the number of $P_e$ followed by one $\mathrm{halt}$. If $P_e$ has $n$ instructions, the new program has $\mathrm{halt}$ as instruction $n + 1$. A run of $P_e$ stops at a $\mathrm{halt}$ or at an instruction number outside $1, \dots, n$, and the new program stops at each of these too, since instruction $n + 1$ is $\mathrm{halt}$. So the runs agree step for step.
 
 On codes, $\operatorname{pad}$ replaces the innermost $0$ of $e = 1 + \pi(a_1, 1 + \pi(a_2, \dots 1 + \pi(a_n, 0)))$ by $\operatorname{code}(0) = 1$. Since $\pi(m, n)$ increases with $n$, each level of the nesting increases, and $\operatorname{pad}(e) > e$. The function is primitive recursive by @prop:prec-coding: it decodes $e$, appends $0$ and codes again, with loops bounded by the length of $e$.
 :::

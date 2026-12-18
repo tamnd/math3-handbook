@@ -2,7 +2,7 @@
 title: Consequences
 ---
 
-The halting problem has many faces. Each result of this section says that some natural object cannot be computed, and each proof reduces it to @thm:halt-halting or repeats the diagonal argument.
+Each result of this section says that some natural object cannot be computed, by a reduction to @thm:halt-halting or by the diagonal argument.
 
 ## No bound on running times
 
@@ -16,7 +16,7 @@ There is no total computable function $b$ such that for every $e \in K$ the run 
 Suppose that $b$ is such a function. To decide whether $e \in K$, compute $b(e)$, run $P_e$ on $e$ for $b(e)$ steps, and answer $1$ if the run has halted by then and $0$ if not. The run of $b(e)$ steps is computable: start from $\operatorname{init}_1(e, e)$ and apply $\operatorname{step}$ at most $b(e)$ times, testing $\operatorname{Halt}$ each time (@thm:murec-step-primitive). If $e \in K$, the run halts within $b(e)$ steps and the answer is $1$. If $e \notin K$, the run never halts and the answer is $0$. So $\chi_K$ is computable, which contradicts @thm:halt-halting.
 :::
 
-The running time $t(e)$ of $P_e$ on $e$ is itself a partial computable function with domain $K$: run $P_e$ on $e$ and count. What the proposition rules out is a total computable function above it. Nor is there a total computable $b$ that works for all but finitely many $e \in K$: changing $b$ at those finitely many places gives a total computable function that works for all $e \in K$.
+The running time of $P_e$ on $e$ is itself partial computable, with domain $K$; what the proposition rules out is a total computable bound.
 
 ## The busy beaver
 
@@ -42,13 +42,11 @@ With @eq:halt-beaver-bound this gives $\Sigma(n) > f(n)$ for $n = x + 1 + 2C$, f
 If $\Sigma$ were computable, the theorem with $f = \Sigma$ would give $\Sigma(n) > \Sigma(n)$. Since $S(n) \ge \Sigma(n)$, the function $S$ also outgrows every total computable function, and it is not computable.
 :::
 
-@fig:halt-busy-beaver compares the known values with two fast functions. Up to $n = 4$ the values are small: $\Sigma(4) = 13$ is less than $2^4 = 16$. At $n = 5$, $\Sigma(5) = 4098$ is more than $34$ times $5! = 120$, and $S(5)$ is about $390\,000$ times it. The theorem says more than the picture can: whatever total computable $f$ is drawn beside $\Sigma$, the curve of $\Sigma$ ends above it.
+@fig:halt-busy-beaver compares the known values with two fast functions. Up to $n = 4$ the values are small: $\Sigma(4) = 13$ is less than $2^4 = 16$. At $n = 5$, $\Sigma(5) = 4098$ is more than $34$ times $5! = 120$, and $S(5)$ is about $393\,000$ times it.
 
 ::: figure fig:halt-busy-beaver {fig=f5-halt-busy-beaver width=0.85}
 The busy beaver functions $\Sigma(n)$ and $S(n)$ for $n \le 5$, beside $2^n$ and $n!$, on a logarithmic scale. The values of $\Sigma$ and $S$ are those of the table in Chapter 2. From $n = 4$ to $n = 5$, $S$ grows from $107$ to $47\,176\,870$.
 :::
-
-The theorem also shows that no algorithm decides whether a Turing machine halts on the blank tape. If one did, a program could list the machines with $n$ states, keep those that halt on the blank tape, run them to the end and count their $1$s. That program would compute $\Sigma$.
 
 ## Functions with no total extension
 
@@ -62,22 +60,10 @@ The partial function $\psi(e) \simeq \varphi_e(e) + 1$ is partial computable, it
 $\psi(e) \simeq \Phi(e, e) + 1$ is partial computable by @thm:halt-universal, and it is defined exactly when $\varphi_e(e) \downarrow$. Let $g$ be total computable, and let $d$ be an index of $g$. Then $\varphi_d(d) = g(d)$ is defined, so $d \in K$. If $g$ extended $\psi$, then $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$, which is false.
 :::
 
-The theorem implies @thm:halt-halting. If $K$ were decidable, the function $g(e) = \psi(e)$ for $e \in K$ and $g(e) = 0$ otherwise would be a total computable extension.
-
-The same argument shows that the total computable functions cannot be listed by a program. The primitive recursive functions can be listed, by their terms, and Chapter 3 diagonalized out of that list (@thm:prec-diagonal). The list of all programs contains every total computable function, but it also contains partial ones, and no program can sort them out.
-
-::: proposition prop:halt-total-not-listable (The total functions cannot be listed)
-There is no total computable function $h$ such that $\varphi_{h(i)}$ is total for every $i$ and every total computable function of one argument is $\varphi_{h(i)}$ for some $i$.
-:::
-
-::: proof
-Suppose that $h$ is such a function, and let $g(x) = \Phi(h(x), x) + 1 = \varphi_{h(x)}(x) + 1$. Since each $\varphi_{h(x)}$ is total, $g$ is total, and it is computable by @thm:halt-universal. So $g = \varphi_{h(i)}$ for some $i$, and $g(i) = \varphi_{h(i)}(i) + 1 = g(i) + 1$, which is false.
-:::
-
-So the set $\{ e : \varphi_e \text{ total} \}$ is not decidable: if it were, a program could run through $e = 0, 1, 2, \dots$, keep the indices of total functions, and list them, against the proposition. Chapter 8 shows that it is not even listable.
+The set $\{ e : \varphi_e \text{ total} \}$ is not decidable either (@exr:halt-total-set), and Chapter 8 shows that it is not even listable.
 
 ::: check chk:halt-consequences
 1. Write the rows of the machine $\mathrm{Wr}_2$ in the proof of @thm:halt-busy-beaver, and its run on the blank tape.
-2. The proof of @prop:halt-total-not-listable, applied to the list $\varphi_0, \varphi_1, \dots$ of all programs, gives $g(x) \simeq \varphi_x(x) + 1$. Why is there no contradiction?
+2. Apply the proof of @thm:halt-no-extension to $\psi$ itself, which is partial computable. Why is there no contradiction?
 3. In the proof of @thm:halt-busy-beaver, why is $F$ needed? What goes wrong with $\Sigma(x + 1 + 2C) \ge f(f(x))$ for $f(x) = 0$?
 :::
