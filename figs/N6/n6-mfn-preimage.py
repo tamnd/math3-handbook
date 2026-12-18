@@ -64,7 +64,10 @@ def preimage(a, b):
     a.segment((LEFT[0], 0), (LEFT[1], 0), color="accent", width=2.2)
     a.segment((LEFT[2], 0), (LEFT[3], 0), color="accent", width=2.2)
     a.caption = r"$f(x, 0)$ and the height $t = 0.5$"
-    b.axes(-1.8, 3.0, -1.3, 1.3, xlabel="x", ylabel="y", xticks=[-1, 1, 2], yticks=[-1, 1], zero="", over=0.2)
+    b.axes(-1.8, 3.0, -1.3, 1.3, xlabel="x", ylabel="y", xticks=[-1, 1, 2], yticks=[-1, 1], zero="", over=0.2,
+           xticklabels=["", "", ""])
+    for x, pos in ((-1, "below left"), (1, "below right"), (2, "below right")):
+        b.label((x, 0), str(x), pos=pos, size="footnotesize", gap=2.6)
     b.region(BIG, color="accent", k=0.65, edge="accent", width=0.8)
     b.region(SMALL, color="accent", k=0.65, edge="accent", width=0.8)
     b.caption = r"the set $\{f > 0.5\}$"

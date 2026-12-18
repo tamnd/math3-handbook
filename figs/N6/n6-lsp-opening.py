@@ -38,13 +38,13 @@ def opening(a, b, c):
            over=0.12)
     a.region(STEP, color="accent", k=0.8)
     a.path(STEP[1:-1], color="accent", width=1.2)
-    a.label((0.6, 0.5), r"\text{area } 1.25", size="footnotesize")
+    a.label((0.6, 0.5), r"\text{area } 1.25", pos="center", size="footnotesize")
     a.caption = r"$\lVert f \rVert_1$"
     b.axes(0, 1.1, 0, 4.6, xlabel="x", ylabel="", xticks=[0.25, 1], xticklabels=["1/4", "1"], yticks=[1, 4],
            over=0.2)
     b.region(SQUARE, color="accent", k=0.8)
     b.path(SQUARE[1:-1], color="accent", width=1.2)
-    b.label((0.6, 0.5), r"\text{area } \tfrac74", size="footnotesize")
+    b.label((0.6, 0.5), r"\text{area } \tfrac74", pos="center", size="footnotesize")
     b.caption = r"$\lVert f \rVert_2^2$"
     c.axes(0, 1.1, 0, 2.4, xlabel="x", ylabel="", xticks=[0.25, 1], xticklabels=["1/4", "1"], yticks=[1, 2],
            over=0.12)

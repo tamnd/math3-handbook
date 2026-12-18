@@ -44,7 +44,7 @@ ALT = ("Three panels. Left: a cosine wave shifted up by 0.4 over the interval fr
 @figure("n6-lint-parts", size=(FULL * 0.95, 1.7), panels=3, aspect="auto", alt=ALT)
 def parts(a, b, c):
     for p in (a, b, c):
-        p.axes(0, T + 0.2, -0.8, 1.5, xlabel="x", ylabel="", xticks=[math.pi, T], xticklabels=[r"\pi", r"2\pi"],
+        p.axes(0, T + 1.3, -0.8, 1.5, xlabel="x", ylabel="", xticks=[math.pi, T], xticklabels=[r"\pi", r"2\pi"],
                yticks=[-0.6, 1], over=0.2)
     for g, lo, hi, col in ((f, 0, R1, "series1"), (f, R2, T, "series1"), (f, R1, R2, "series2")):
         a.region(under(g, lo, hi), color=col, k=0.6)

@@ -35,7 +35,7 @@ ALT = ("Two panels. Left: three damped waves that start at height 1 at x = 0 and
 
 @figure("n6-mct-parameter", size=(FULL * 0.95, 2.0), panels=2, aspect="auto", alt=ALT)
 def parameter(left, right):
-    left.axes(0, 13, -0.3, 1.1, xlabel="x", ylabel="", xticks=[3, 6, 9, 12], yticks=[0.5, 1], over=0.3)
+    left.axes(0, 14, -0.3, 1.1, xlabel="x", ylabel="", xticks=[3, 6, 9, 12], yticks=[0.5, 1], over=0.3)
     for i, t in enumerate(TS):
         left.function(lambda x, t=t: h(t, x), 1e-6, 12, n=300, color=COLOURS[i], width=1.1)
     left.label((1.6, 0.9), "t = 0.2, 0.5, 1", pos="right", size="footnotesize", math=False)

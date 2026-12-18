@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.04pt" height="133.53pt" viewBox="0 0 355.04 133.53">
 <!-- figure n6-mfn-preimage from figs/N6/n6-mfn-preimage.py, function preimage; fig:mfn-preimage -->
-<metadata id="m3-figure">{"name": "n6-mfn-preimage", "source": "figs/N6/n6-mfn-preimage.py", "function": "preimage", "labels": ["fig:mfn-preimage"], "sha256": "ca63cb51206854b8cd87194deec4090e4643593c71d15f73b0d1e843787e0ebf", "alt": "Two panels. Left: a curve over the x-axis with a tall hump at 0 and a lower hump near 1.8, cut by a dashed horizontal line at height 0.5; the two intervals of the axis under the parts of the curve above the line are drawn thick. Right: the plane with two shaded regions on the x-axis, an oval around the origin and a smaller oval around 1.8; together they are the set where f is greater than 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "n6-mfn-preimage", "source": "figs/N6/n6-mfn-preimage.py", "function": "preimage", "labels": ["fig:mfn-preimage"], "sha256": "37b5bef58f83ac26e784757ac948619ad153071cac831a6368ae9907fbf3242d", "alt": "Two panels. Left: a curve over the x-axis with a tall hump at 0 and a lower hump near 1.8, cut by a dashed horizontal line at height 0.5; the two intervals of the axis under the parts of the curve above the line are drawn thick. Right: the plane with two shaded regions on the x-axis, an oval around the origin and a smaller oval around 1.8; together they are the set where f is greater than 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -219,21 +219,21 @@
 <use xlink:href="#glyph-0-10" x="238.313" y="9.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="208.826" y="70.523"/>
-<use xlink:href="#glyph-1-1" x="213.972" y="70.523"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="277.328" y="70.523"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="310.293" y="70.539"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="233.112" y="103.304"/>
 <use xlink:href="#glyph-1-1" x="238.259" y="103.304"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="238.259" y="24.381"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="200.882" y="69.788"/>
+<use xlink:href="#glyph-1-1" x="206.028" y="69.788"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="282.699" y="69.788"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="315.663" y="69.804"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="240.342" y="125.642"/>
