@@ -1,0 +1,12 @@
+key: hausdorff1918
+type: article
+authors: [Felix Hausdorff]
+title: Dimension und äußeres Maß
+journal: Mathematische Annalen
+volume: 79
+number: 1-2
+year: 1918
+pages: 157-179
+doi: 10.1007/BF01457179
+open: false
+note: In German. Hausdorff extends Carathéodory's construction of linear measure to measures of non-integer order, and shows that the Cantor middle-thirds set has positive finite measure of order log 2/log 3.
