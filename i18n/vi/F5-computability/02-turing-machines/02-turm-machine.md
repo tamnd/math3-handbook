@@ -1,7 +1,7 @@
 ---
 title: Máy
 source: content/F5-computability/02-turing-machines/02-turm-machine.md
-source_hash: "adf5823a"
+source_hash: "ca0d5107"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $M$ là một máy Turing.
 
 1. Một **cấu hình của máy Turing** là một bộ ba $(q, \tau, i)$: trạng thái $q$, băng $\tau$ và ô $i$ dưới đầu đọc.
 2. Cấu hình là *cấu hình dừng* nếu $\delta(q, \tau(i))$ không xác định. Trong trường hợp ngược lại, với $\delta(q, \tau(i)) = (b, D, p)$, một *bước* dẫn tới $(p, \tau', i \pm 1)$, trong đó $\tau'$ là $\tau$ với $b$ trong ô $i$, và dấu là $-$ với $\mathrm{L}$ và $+$ với $\mathrm{R}$.
-3. *Lần chạy* của $M$ trên từ $w = a_0 a_1 \cdots a_{n - 1}$ trên $\Sigma$ bắt đầu từ $(q_0, \tau_w, 0)$, trong đó $\tau_w(j) = a_j$ với $0 \le j < n$ và $\tau_w(j) = \sqcup$ ở mọi chỗ khác. Nó thực hiện các bước chừng nào còn có thể, và nó dừng sau $t$ bước nếu cấu hình sau $t$ bước là cấu hình dừng. Danh sách các cấu hình của nó là vết của nó.
+3. *Lần chạy* của $M$ trên từ $w = a_0 a_1 \cdots a_{n - 1}$ trên $\Sigma \cup \{ \sqcup \}$ bắt đầu từ $(q_0, \tau_w, 0)$, trong đó $\tau_w(j) = a_j$ với $0 \le j < n$ và $\tau_w(j) = \sqcup$ ở mọi chỗ khác. Nó thực hiện các bước chừng nào còn có thể, và nó dừng sau $t$ bước nếu cấu hình sau $t$ bước là cấu hình dừng. Danh sách các cấu hình của nó là vết của nó.
 :::
 
 Một cấu hình được viết thành một từ $u\,q\,v$. Ở đây $q$ là trạng thái, và $v$ là nội dung của băng từ đầu đọc tới ô cuối cùng không trống. Từ $u$ là nội dung từ ô đầu tiên không trống tới ô bên trái đầu đọc. Vậy lúc bắt đầu trên $1011$ là $q_0\,1011$, và $10\,q\,11$ nói rằng đầu đọc ở trên ký hiệu thứ ba. Từ $v$ bắt đầu bằng ký hiệu dưới đầu đọc, kể cả khi ký hiệu đó là ký hiệu trống. Một cấu hình được xác định bởi từ của nó, sai khác một phép dịch băng, và phép dịch này không thay đổi gì trong lần chạy.

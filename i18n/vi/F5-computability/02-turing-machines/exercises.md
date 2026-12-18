@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/02-turing-machines/exercises.md
-source_hash: "742ede86"
+source_hash: "9ed5e25b"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Hoàn thành chứng minh của @prop:turm-two-counters.
 ::: exercise exr:turm-compute {level=2 compute=true}
 Dùng gói Go `examples/F5/tm`, với `go test ./F5/tm` từ `examples`, hoặc trình mô phỏng của riêng bạn.
 
-1. Kiểm tra số bước của Succ, Add, Copy và Pal nêu trong @sec:turm-examples trên mọi từ độ dài nhiều nhất $10$.
+1. Kiểm tra số bước của Add, nêu trong @sec:turm-machine, và của Succ, Copy và Pal, nêu trong @sec:turm-examples, trên mọi từ độ dài nhiều nhất $10$.
 2. Chạy `Search(n, 50)` với $n = 1, 2, 3$, và kiểm tra các cận dưới của @sec:turm-busy-beaver. Chạy các máy vô địch và vẽ biểu đồ không-thời gian của chúng bằng `Diagram`.
 3. Dịch Mult bằng `FromRegm`, đếm số trạng thái và số bước trên vài đầu vào, và so sánh với số bước của Mult trong Chương 1.
 :::

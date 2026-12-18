@@ -1,7 +1,7 @@
 ---
 title: Máy Turing và máy thanh ghi
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "c73f4639"
+source_hash: "01ecad57"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các thanh ghi $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ và $R_3 = 1$ trên một băng, 
 1. đầu vào: một chương trình $P = I_1, \dots, I_n$ cho các hàm $k$ biến, nêu tên các thanh ghi $R_0, \dots, R_m$
 2. chuẩn bị: trên $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$, viết $\#$ lên mỗi ký hiệu trống giữa các khối và sau khối cuối cùng; thêm $\#$ cho các thanh ghi $R_{k + 1}, \dots, R_m$; đi ngược lại và viết $\#\$$ ở bên trái, khối rỗng của $R_0$; chuyển sang trạng thái của $I_1$ trên ô bên phải $\$$
 3. $\mathrm{inc}(r)$: đi qua $r$ dấu phân cách; viết $1$ lên ô đầu tiên của khối của $R_r$ và dịch phần còn lại của băng sang phải một ô, mang một ký hiệu trong trạng thái; đi ngược lại tới $\$$ và chuyển sang trạng thái của lệnh tiếp theo
-4. $\mathrm{dec}(r, k)$: đi qua $r$ dấu phân cách; trên một $\#$ thì khối rỗng, nên đi ngược lại và chuyển sang trạng thái của $I_k$; trên một $1$ thì đánh dấu nó là $X$, đi ngược lại tới $\$$, dịch băng từ $\$$ tới dấu đánh dấu sang phải một ô, việc này xóa số $1$, và chuyển sang trạng thái của lệnh tiếp theo
+4. $\mathrm{dec}(r, j)$: đi qua $r$ dấu phân cách; trên một $\#$ thì khối rỗng, nên đi ngược lại và chuyển sang trạng thái của $I_j$; trên một $1$ thì đánh dấu nó là $X$, đi ngược lại tới $\$$, dịch băng từ $\$$ tới dấu đánh dấu sang phải một ô, việc này xóa số $1$, và chuyển sang trạng thái của lệnh tiếp theo
 5. $\mathrm{halt}$, hoặc một số nằm ngoài $1, \dots, n$: xóa mọi khối trừ khối của $R_0$, xóa $\$$ và các dấu phân cách, và dừng trên số $1$ đầu tiên của $R_0$
 :::
 
@@ -33,12 +33,12 @@ Với mọi chương trình $P$ và mọi $k$, máy $M_P$ của @alg:turm-from-r
 ::: proof
 Gọi một cấu hình của $M_P$ là *khớp* với cấu hình $(\ell; r_0, \dots, r_m)$ của $P$ nếu băng chứa @eq:turm-registers và không gì khác. Trạng thái của nó phải là trạng thái bắt đầu $I_\ell$, với đầu đọc trên ô bên phải $\$$. Sau phần chuẩn bị, $M_P$ khớp với lúc bắt đầu $(1; 0, x_1, \dots, x_k, 0, \dots, 0)$ của lần chạy của $P$.
 
-Giả sử $M_P$ khớp với $c$, và $c$ không là cấu hình dừng. Nếu $I_\ell = \mathrm{inc}(r)$, các trạng thái đếm các dấu phân cách dừng lại trên ô đầu tiên của khối của $R_r$. Phép dịch viết $1$ vào đó và dịch mọi ký hiệu phía sau sang phải một ô, nên khối của $R_r$ có thêm một số $1$ và các khối khác giữ nguyên độ dài. Lần đi ngược lại dừng trên $\$$ và máy chuyển sang trạng thái của $I_{\ell + 1}$: nó khớp với cấu hình tiếp theo $c'$. Nếu $I_\ell = \mathrm{dec}(r, k)$ và $r_r = 0$, máy thấy $\#$ ở chỗ khối của $R_r$ bắt đầu, và chuyển sang trạng thái của $I_k$ với băng không đổi. Nếu $r_r > 0$, nó đánh dấu một số $1$ của khối, và phép dịch đưa $\$$ và mọi ô cho tới dấu đánh dấu sang phải một ô. Ô được đánh dấu nhận ký hiệu ở bên trái nó, và khối mất một số $1$. Mỗi trường hợp mất hữu hạn bước, nên bằng quy nạp, $M_P$ đi qua các cấu hình khớp với $c_0, c_1, c_2, \dots$.
+Giả sử $M_P$ khớp với $c$, và $c$ không là cấu hình dừng. Nếu $I_\ell = \mathrm{inc}(r)$, các trạng thái đếm các dấu phân cách dừng lại trên ô đầu tiên của khối của $R_r$. Phép dịch viết $1$ vào đó và dịch mọi ký hiệu phía sau sang phải một ô, nên khối của $R_r$ có thêm một số $1$ và các khối khác giữ nguyên độ dài. Lần đi ngược lại dừng trên $\$$ và máy chuyển sang trạng thái của $I_{\ell + 1}$: nó khớp với cấu hình tiếp theo $c'$. Nếu $I_\ell = \mathrm{dec}(r, j)$ và $r_r = 0$, máy thấy $\#$ ở chỗ khối của $R_r$ bắt đầu, và chuyển sang trạng thái của $I_j$ với băng không đổi. Nếu $r_r > 0$, nó đánh dấu một số $1$ của khối, và phép dịch đưa $\$$ và mọi ô cho tới dấu đánh dấu sang phải một ô. Ô được đánh dấu nhận ký hiệu ở bên trái nó, và khối mất một số $1$. Mỗi trường hợp mất hữu hạn bước, nên bằng quy nạp, $M_P$ đi qua các cấu hình khớp với $c_0, c_1, c_2, \dots$.
 
 Nếu lần chạy của $P$ dừng với $r_0$ trong $R_0$, thì $M_P$ tới phần dọn dẹp và dừng với $1^{r_0}$ dưới đầu đọc và mọi ô khác trống. Nếu lần chạy của $P$ là vô hạn, thì lần chạy của $M_P$ cũng vậy. Đây là @def:turm-computable.
 :::
 
-Hàm Go `FromRegm` thực hiện @alg:turm-from-regm. Trên Add, nó dựng một máy với $56$ trạng thái và $140$ hàng, máy này dừng trên $111 \sqcup 11$ sau $328$ bước với $11111$. Phép thử `TestFromRegm` dịch mười hai chương trình của Chương 1, trong đó có Mult, Div, Rem và hai phần của phép tách cặp. Nó kiểm tra mọi đầu vào tới một cận, cùng với Loop và HaltsIfEven, các chương trình có lần chạy không phải lúc nào cũng dừng. Mỗi lệnh tốn số bước cỡ độ dài của băng, nên phép mô phỏng chậm, nhưng tốc độ của nó không quan trọng ở đây.
+Hàm Go `FromRegm` thực hiện @alg:turm-from-regm. Trên Add, nó dựng một máy với $56$ trạng thái và $140$ hàng, máy này dừng trên $111 \sqcup 11$ sau $328$ bước với $11111$. Phép thử `TestFromRegm` dịch mười hai chương trình của Chương 1, trong đó có Mult, Div, Rem và hai phần của phép tách cặp. Nó kiểm tra mọi đầu vào tới một cận. Hai trong mười hai chương trình, Loop và HaltsIfEven, có các lần chạy không phải lúc nào cũng dừng. Mỗi lệnh tốn số bước cỡ độ dài của băng, nên phép mô phỏng chậm, nhưng tốc độ của nó không quan trọng ở đây.
 
 ## Một băng trong hai số
 
@@ -84,10 +84,10 @@ Chương trình của @thm:turm-regm-simulates dùng một số cố định cá
 Với mọi hàm bộ phận tính được $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$, có một chương trình có tính chất sau. Nó chỉ nêu tên $R_0$, $R_1$ và một thanh ghi $z$ cho goto mà nó không bao giờ tăng, và lần chạy của nó trên đầu vào $2^x$ dừng đúng khi $f(x) \downarrow$, khi đó với $2^{f(x)}$ trong $R_0$.
 :::
 
-Ta phác thảo chứng minh. Cho $P$ tính $f$ với các thanh ghi $R_0, \dots, R_m$, và cho $p_0 = 2$, $p_1 = 3$, $p_2 = 5$, ... là các số nguyên tố. Chương trình hai thanh ghi giữ số $N = p_0^{r_0} p_1^{r_1} \cdots p_m^{r_m}$ trong một thanh ghi, và dùng thanh ghi kia làm nháp. $\mathrm{inc}(i)$ nhân $N$ với $p_i$: nó chuyển $N$ sang thanh ghi nháp, cộng $p_i$ vào đó cho mỗi đơn vị nó lấy đi. $\mathrm{dec}(i, k)$ kiểm tra xem $p_i$ có chia hết $N$ không: nó chuyển $N$ sang thanh ghi nháp trong khi chia cho $p_i$, và giữ số dư trong dòng mà nó đang ở, việc này chỉ cần $p_i$ dòng. Nếu số dư là $0$, thương là $N / p_i$; trong trường hợp ngược lại, nó nhân trở lại và nhảy. Lúc bắt đầu, chương trình biến $2^x$ thành $3^x$, mã của $r_1 = x$, và ở cuối nó biến mã của các thanh ghi cuối cùng thành $2^{r_0}$. @exr:turm-minsky yêu cầu các chi tiết. Việc mã hóa là quan trọng: một chương trình với hai thanh ghi bắt đầu từ chính $x$ thì yếu hơn nhiều. Tập sách không dùng lại dạng hai thanh ghi, nhưng nó cho thấy một máy cần ít đến thế nào.
+Ta phác thảo chứng minh. Cho $P$ tính $f$ với các thanh ghi $R_0, \dots, R_m$, và cho $p_0 = 2$, $p_1 = 3$, $p_2 = 5$, ... là các số nguyên tố. Chương trình hai thanh ghi giữ số $N = p_0^{r_0} p_1^{r_1} \cdots p_m^{r_m}$ trong một thanh ghi, và dùng thanh ghi kia làm nháp. $\mathrm{inc}(i)$ nhân $N$ với $p_i$: nó chuyển $N$ sang thanh ghi nháp, cộng $p_i$ vào đó cho mỗi đơn vị nó lấy đi. $\mathrm{dec}(i, j)$ kiểm tra xem $p_i$ có chia hết $N$ không: nó chuyển $N$ sang thanh ghi nháp trong khi chia cho $p_i$, và giữ số dư trong dòng mà nó đang ở, việc này chỉ cần $p_i$ dòng. Nếu số dư là $0$, thương là $N / p_i$; trong trường hợp ngược lại, nó nhân trở lại, cộng thêm số dư, và nhảy. Lúc bắt đầu, chương trình biến $2^x$ thành $3^x$, mã của $r_1 = x$, và ở cuối nó biến mã của các thanh ghi cuối cùng thành $2^{r_0}$. @exr:turm-minsky yêu cầu các chi tiết. Việc mã hóa là quan trọng: một chương trình với hai thanh ghi bắt đầu từ chính $x$ thì yếu hơn nhiều. Tập sách không dùng lại dạng hai thanh ghi, nhưng nó cho thấy một máy cần ít đến thế nào.
 
 ::: check chk:turm-equivalence
-1. Viết băng @eq:turm-registers cho các thanh ghi $R_0 = 0$, $R_1 = 2$, $R_2 = 1$. Nó là gì sau $\mathrm{dec}(1, k)$?
+1. Viết băng @eq:turm-registers cho các thanh ghi $R_0 = 0$, $R_1 = 2$, $R_2 = 1$. Nó là gì sau $\mathrm{dec}(1, j)$?
 2. Trong cơ số $3$, với $L = 5$ và $R = 19$ như trong @fig:turm-tape-as-numbers, máy viết $0$ và dịch sang trái. Tính $L'$ và $R'$ theo @eq:turm-move-numbers, và kiểm tra chúng trên băng.
 3. Chương trình hai thanh ghi giữ mã $N$ nào cho các thanh ghi $r_0 = 1$, $r_1 = 0$, $r_2 = 2$? $N$ là bao nhiêu sau $\mathrm{inc}(1)$?
 :::
