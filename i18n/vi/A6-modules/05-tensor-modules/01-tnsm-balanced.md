@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ cân bằng
 source: content/A6-modules/05-tensor-modules/01-tnsm-balanced.md
-source_hash: "f9417865"
+source_hash: "557f8db0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Quy tắc 1 và 2 nói rằng $\beta$ cộng tính theo từng biến. Chúng ch
 
 ::: example ex:tnsm-balanced (Bốn ánh xạ cân bằng)
 1. Tác động. Cho $R$ tác động lên chính nó từ bên phải, và cho $N$ là một $R$-môđun trái. Ánh xạ $R \times N \to N$, $(r, n) \mapsto rn$, là cân bằng: quy tắc 1 và 2 là các luật phân phối của $N$, và quy tắc 3 là $(rs)n = r(sn)$.
-2. Hàng và cột. Cho $M = R^{1 \times k}$ là các vectơ hàng trên $R$, một môđun phải với $(x_1, \dots, x_k)r = (x_1 r, \dots, x_k r)$, và cho $N = R^{k \times 1}$ là các vectơ cột, một môđun trái. Tích $\beta(x, y) = \sum_i x_i y_i$ là cân bằng, vì $\sum_i (x_i r) y_i = \sum_i x_i (r y_i)$. Điều này đúng trên mọi vành, chẳng hạn vành quaternion $\mathbb{H}$.
+2. Hàng và cột. Cho $M = R^{1 \times d}$ là các vectơ hàng trên $R$, một môđun phải với $(x_1, \dots, x_d)r = (x_1 r, \dots, x_d r)$, và cho $N = R^{d \times 1}$ là các vectơ cột, một môđun trái. Tích $\beta(x, y) = \sum_i x_i y_i$ là cân bằng, vì $\sum_i (x_i r) y_i = \sum_i x_i (r y_i)$. Điều này đúng trên mọi vành, chẳng hạn vành quaternion $\mathbb{H}$.
 3. Trên $\mathbb{Z}$. Quy tắc 3 với $r = k$ suy ra từ quy tắc 1 và 2. Vậy một ánh xạ $\mathbb{Z}$-cân bằng là một ánh xạ cộng tính theo từng biến, chẳng hạn $\mu$ ở trên.
 4. Một đích không có tác động. Ánh xạ $\beta : \mathbb{C} \times \mathbb{C} \to \mathbb{R}$, $\beta(z, w) = \operatorname{Re}(zw)$, là $\mathbb{C}$-cân bằng, vì $\operatorname{Re}((zr)w) = \operatorname{Re}(z(rw))$. Nhưng không có thừa số $i$ nào được đưa ra ngoài: $\beta(i, 1) = 0$, trong khi $i\,\beta(1, 1) = i$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Phép dựng
 source: content/A6-modules/05-tensor-modules/02-tnsm-construction.md
-source_hash: "9c273efc"
+source_hash: "a49b7906"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ (m + m') \otimes n = m \otimes n + m' \otimes n, \qquad m \otimes (n + n') = 
 Vậy ánh xạ tensor là cân bằng, và như sau @def:tnsm-balanced-map, $0 \otimes n = m \otimes 0 = 0$ và $(km) \otimes n = k(m \otimes n) = m \otimes (kn)$ với mỗi số nguyên $k$. Vì $-(m \otimes n) = (-m) \otimes n$, mỗi phần tử là một tổng hữu hạn $\sum_i m_i \otimes n_i$.
 
 ::: example ex:tnsm-z2-z2 (Nhóm $\mathbb{Z}/2 \otimes_{\mathbb{Z}} \mathbb{Z}/2$)
-Ở đây $F \cong \mathbb{Z}^4$ có cơ sở $[a, b]$ với $a, b \in \{0, 1\}$, và trên $\mathbb{Z}$ loại quan hệ thứ ba suy ra từ hai loại đầu (trường hợp 3 của @ex:tnsm-balanced). Quan hệ $[0 + 0, b] - [0, b] - [0, b] = -[0, b]$ đưa $[0, b]$ vào $K$, và tương tự $[1, 0] \in K$. Khi đó $[1 + 1, 1] - [1, 1] - [1, 1] = [0, 1] - 2[1, 1]$ đưa $2[1, 1]$ vào $K$. Bốn phần tử này sinh ra một nhóm con $L \subseteq K$ có chỉ số $2$. Modulo $L$, mỗi $[a, b]$ bằng $ab\,[1, 1]$, nên mỗi quan hệ là một bội chẵn của $[1, 1]$, vì $(a + a') \bmod 2 - a - a'$ là số chẵn. Vậy $K = L$ và $\mathbb{Z}/2 \otimes \mathbb{Z}/2 = \{0, 1 \otimes 1\} \cong \mathbb{Z}/2$ (@fig:tnsm-construction).
+Ở đây $F \cong \mathbb{Z}^4$ có cơ sở $[a, b]$ với $a, b \in \{0, 1\}$, và trên $\mathbb{Z}$ loại quan hệ thứ ba suy ra từ hai loại đầu (trường hợp 3 của @ex:tnsm-balanced). Quan hệ $[0 + 0, b] - [0, b] - [0, b] = -[0, b]$ đưa $[0, b]$ vào $K$, và tương tự $[1, 0] \in K$. Khi đó $[1 + 1, 1] - [1, 1] - [1, 1] = [0, 1] - 2[1, 1]$ đưa $2[1, 1]$ vào $K$. Bốn phần tử này sinh ra một nhóm con $L \subseteq K$ có chỉ số $2$. Modulo $L$, mỗi $[a, b]$ bằng $ab\,[1, 1]$, nên mỗi quan hệ loại thứ nhất hay thứ hai là một bội chẵn của $[1, 1]$, vì $(a + a') \bmod 2 - a - a'$ và $(b + b') \bmod 2 - b - b'$ là các số chẵn. Vậy $K = L$ và $\mathbb{Z}/2 \otimes \mathbb{Z}/2 = \{0, 1 \otimes 1\} \cong \mathbb{Z}/2$ (@fig:tnsm-construction).
 :::
 
 ::: figure fig:tnsm-construction {fig=a6-tnsm-construction width=0.95}

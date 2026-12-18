@@ -29,7 +29,7 @@ Rules 1 and 2 say that $\beta$ is additive in each variable. They give $\beta(0,
 
 ::: example ex:tnsm-balanced (Four balanced maps)
 1. The action. Let $R$ act on itself from the right, and let $N$ be a left $R$-module. The map $R \times N \to N$, $(r, n) \mapsto rn$, is balanced: rules 1 and 2 are the distributive laws of $N$, and rule 3 is $(rs)n = r(sn)$.
-2. Rows and columns. Let $M = R^{1 \times k}$ be the row vectors over $R$, a right module by $(x_1, \dots, x_k)r = (x_1 r, \dots, x_k r)$, and let $N = R^{k \times 1}$ be the column vectors, a left module. The product $\beta(x, y) = \sum_i x_i y_i$ is balanced, since $\sum_i (x_i r) y_i = \sum_i x_i (r y_i)$. This holds over any ring, such as the quaternions $\mathbb{H}$.
+2. Rows and columns. Let $M = R^{1 \times d}$ be the row vectors over $R$, a right module by $(x_1, \dots, x_d)r = (x_1 r, \dots, x_d r)$, and let $N = R^{d \times 1}$ be the column vectors, a left module. The product $\beta(x, y) = \sum_i x_i y_i$ is balanced, since $\sum_i (x_i r) y_i = \sum_i x_i (r y_i)$. This holds over any ring, such as the quaternions $\mathbb{H}$.
 3. Over $\mathbb{Z}$. Rule 3 for $r = k$ follows from rules 1 and 2. So a $\mathbb{Z}$-balanced map is a map that is additive in each variable, such as $\mu$ above.
 4. A target with no action. The map $\beta : \mathbb{C} \times \mathbb{C} \to \mathbb{R}$, $\beta(z, w) = \operatorname{Re}(zw)$, is $\mathbb{C}$-balanced, since $\operatorname{Re}((zr)w) = \operatorname{Re}(z(rw))$. But no factor $i$ comes out: $\beta(i, 1) = 0$, while $i\,\beta(1, 1) = i$.
 :::

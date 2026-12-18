@@ -1,7 +1,7 @@
 ---
 title: Tính toán trên các số nguyên
 source: content/A6-modules/05-tensor-modules/03-tnsm-over-z.md
-source_hash: "748d9890"
+source_hash: "77eca361"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ x \otimes \frac{c}{e} = \Bigl(e \cdot \frac{x}{e}\Bigr) \otimes \frac{c}{e} =
 Vậy mỗi tensor có dạng $z \otimes 1$ với một $z$ nào đó, và $\psi(z) = z \otimes 1$ là toàn ánh. Vì $\tilde\mu\psi(z) = z$, $\psi$ là một đẳng cấu với nghịch đảo $\tilde\mu$.
 :::
 
-Trong $\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$ thì $1 \otimes 1 \neq 0$, nhưng trong $\mathbb{Q} \otimes \mathbb{Z}/3$ thì $1 \otimes 1 = 0$. Vậy việc $m \otimes n$ có bằng $0$ hay không phụ thuộc vào toàn bộ $M$.
+Trong $\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$ thì $1 \otimes 1 \neq 0$, nhưng trong $\mathbb{Q} \otimes \mathbb{Z}/3$ thì $1 \otimes 1 = 0$. Vậy việc $1 \otimes 1$ có bằng $0$ hay không phụ thuộc vào môđun chứa nhân tử thứ nhất $1$, là $\mathbb{Z}$ hay $\mathbb{Q}$, chứ không phụ thuộc vào phần tử $1$.
 
 ::: example ex:tnsm-2z (Tensor $2 \otimes 1$)
 Trong $\mathbb{Z} \otimes \mathbb{Z}/2$ ta có $2 \otimes 1 = 1 \otimes 2 = 1 \otimes 0 = 0$. Trong $2\mathbb{Z} \otimes \mathbb{Z}/2$, lập luận này không dùng được, vì $1 \notin 2\mathbb{Z}$, và $2 \otimes 1 \neq 0$: ánh xạ $(2k, b) \mapsto kb \bmod 2$ trên $2\mathbb{Z} \times \mathbb{Z}/2$ là cân bằng và biến $(2, 1)$ thành $1$.
@@ -65,7 +65,7 @@ Vậy phép nhúng $\iota : 2\mathbb{Z} \to \mathbb{Z}$ là đơn ánh, nhưng $
 
 ## Thương theo một iđêan
 
-@prop:tnsm-cyclic-groups mở rộng từ $\mathbb{Z}/m\mathbb{Z}$ sang mọi vành thương. Với một iđêan $I$ của $R$ và một $R$-môđun trái $M$, gọi $IM$ là nhóm con sinh bởi các phần tử $am$ với $a \in I$ và $m \in M$. Đây là một môđun con, vì $r(am) = (ra)m$.
+@prop:tnsm-cyclic-groups mở rộng từ $\mathbb{Z}/m\mathbb{Z}$ sang mọi vành thương. Với một iđêan hai phía $I$ của $R$ và một $R$-môđun trái $M$, gọi $IM$ là nhóm con sinh bởi các phần tử $am$ với $a \in I$ và $m \in M$. Đây là một môđun con, vì $r(am) = (ra)m$.
 
 ::: theorem thm:tnsm-quotient (Tích tensor với một vành thương)
 Cho $R$ là một vành, $I$ là một iđêan hai phía và $M$ là một $R$-môđun trái. Khi đó
