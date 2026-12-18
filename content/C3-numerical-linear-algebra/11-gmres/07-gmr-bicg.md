@@ -63,15 +63,15 @@ The preconditioner matters more than the choice among these methods (C1, @sec:it
 
 ## GMRES in floating point
 
-With modified Gram-Schmidt the Arnoldi vectors lose their orthogonality, as the Lanczos vectors do (@sec:arn-finite). For GMRES this does no harm. Let $\mathbf{u}$ be the unit roundoff.
+With modified Gram-Schmidt the Arnoldi vectors lose their orthogonality, as the Lanczos vectors do (@sec:arn-finite). For GMRES this does no harm. Let $\varepsilon_{\mathrm{mach}}$ be the machine epsilon.
 
 ::: theorem thm:gmr-mgs-stable (Paige, Rozložník and Strakoš)
-Let $A$ be nonsingular with $\mathbf{u} \, \kappa(A) \, n^{c}$ small enough for a modest constant $c$. GMRES with modified Gram-Schmidt in floating point computes, at some step $k \le n$, an $x_k$ with normwise backward error
-$$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \mathbf{u} , $$
+Let $A$ be nonsingular with $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$ small enough for a modest constant $c$. GMRES with modified Gram-Schmidt in floating point computes, at some step $k \le n$, an $x_k$ with normwise backward error
+$$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 where $\pi(n)$ is a polynomial of low degree in $n$.
 :::
 
-So MGS-GMRES is backward stable [@paige2006]. The orthogonality is lost only when the residual has reached the level of rounding.
+So MGS-GMRES is backward stable [@paige2006]. The orthogonality is lost only when the backward error has reached the level of rounding. Up to that point the true residual follows $\lvert \gamma_{k + 1} \rvert$. After it, $\lvert \gamma_{k + 1} \rvert$ keeps falling, but the true residual stays at the level of $\varepsilon_{\mathrm{mach}} \lVert A \rVert \lVert x \rVert$.
 
 ::: check chk:gmr-bicg
 1. Why do the terms with $w_i$, $i < j - 1$, drop out of the biorthogonalization?

@@ -1,0 +1,12 @@
+key: vandervorst1992
+type: article
+authors: [H. A. van der Vorst]
+title: "Bi-CGSTAB: a fast and smoothly converging variant of Bi-CG for the solution of nonsymmetric linear systems"
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 13
+number: 2
+year: 1992
+pages: 631-644
+doi: 10.1137/0913035
+open: false
+note: The BiCGSTAB method, which multiplies the BiCG polynomial by a product of local minimal residual steps.

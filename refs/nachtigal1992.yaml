@@ -1,0 +1,12 @@
+key: nachtigal1992
+type: article
+authors: [Noël M. Nachtigal, Satish C. Reddy, Lloyd N. Trefethen]
+title: How fast are nonsymmetric matrix iterations?
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 13
+number: 3
+year: 1992
+pages: 778-795
+doi: 10.1137/0613049
+open: false
+note: Compares GMRES, CGNR and CGS on examples built so that each method wins on one and loses on another.

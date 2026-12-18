@@ -1,0 +1,9 @@
+key: trefethen2005
+type: book
+authors: [Lloyd N. Trefethen, Mark Embree]
+title: "Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators"
+publisher: Princeton University Press
+year: 2005
+isbn: 978-0-691-11946-5
+open: false
+note: The standard text on pseudospectra, with a part on the convergence of GMRES and many examples of nonnormal matrices.

@@ -1,0 +1,12 @@
+key: greenbaum1996
+type: article
+authors: [Anne Greenbaum, Vlastimil Pták, Zdeněk Strakoš]
+title: Any nonincreasing convergence curve is possible for GMRES
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 17
+number: 3
+year: 1996
+pages: 465-469
+doi: 10.1137/S0895479894275030
+open: false
+note: Proves that every nonincreasing sequence of residual norms occurs for GMRES with every set of nonzero eigenvalues.

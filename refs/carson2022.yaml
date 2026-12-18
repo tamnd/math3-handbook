@@ -1,0 +1,9 @@
+key: carson2022
+type: preprint
+authors: [Erin Carson, Jörg Liesen, Zdeněk Strakoš]
+title: Towards understanding CG and GMRES through examples
+year: 2022
+arxiv: "2211.00953"
+url: https://arxiv.org/abs/2211.00953
+open: true
+note: A survey through computed examples of the behavior of CG and GMRES, with the limits of bounds from eigenvalues and of restarted GMRES.

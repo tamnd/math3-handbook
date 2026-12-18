@@ -1,0 +1,12 @@
+key: arioli1998
+type: article
+authors: [Mario Arioli, Vlastimil Pták, Zdeněk Strakoš]
+title: Krylov sequences of maximal length and convergence of GMRES
+journal: BIT Numerical Mathematics
+volume: 38
+number: 4
+year: 1998
+pages: 636-643
+doi: 10.1007/BF02510405
+open: false
+note: Describes all pairs of a matrix and a right side with a given GMRES residual curve and given eigenvalues.

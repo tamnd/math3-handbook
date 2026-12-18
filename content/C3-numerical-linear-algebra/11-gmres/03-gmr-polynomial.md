@@ -54,7 +54,7 @@ $$ \lVert r_k \rVert^2 \le \lVert r - \alpha A r \rVert^2 = \lVert r \rVert^2 - 
 Here $r^{\mathsf T} A r = r^{\mathsf T} M r \ge \mu \lVert r \rVert^2$ and $\lVert A r \rVert \le \lVert A \rVert \lVert r \rVert$. With $\alpha = \mu / \lVert A \rVert^2$ the right side is at most $(1 - 2 \mu^2 / \lVert A \rVert^2 + \mu^2 / \lVert A \rVert^2) \lVert r \rVert^2$.
 :::
 
-The proof uses one step at a time, so the bound also holds for restarted GMRES (@exr:gmr-elman-restart). The number $\mu$ is the distance from 0 to the left side of $W(A)$ when $W(A)$ lies in the right half plane.
+Elman proved this bound in his thesis [@elman1982]. The proof uses one step at a time, so the bound also holds for restarted GMRES (@exr:gmr-elman-restart). The number $\mu$ is the distance from 0 to the left side of $W(A)$ when $W(A)$ lies in the right half plane.
 
 ::: figure fig:gmr-elman {fig=c3-gmr-elman width=0.9}
 The matrix $A = I + 0.5 G$ of order 100, where $G$ has random entries of variance $1/100$. (a) The field of values, the 100 eigenvalues in the disc $\lvert z - 1 \rvert \le 0.52$, and the line $\operatorname{Re} z = \mu$. (b) The GMRES residuals against Elman's bound and the bound $\kappa(X) \, 0.52^k$ of @prop:gmr-disc.

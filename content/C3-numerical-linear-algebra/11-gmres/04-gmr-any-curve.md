@@ -2,7 +2,7 @@
 title: Any curve is possible
 ---
 
-@prop:gmr-finite says that the residuals of GMRES do not increase. The next theorem says that this is the only rule that holds for every matrix: the eigenvalues put no further limit on the curve.
+@prop:gmr-finite says that the residuals of GMRES do not increase. The next theorem [@greenbaum1996] says that this is the only rule that holds for every matrix: the eigenvalues put no further limit on the curve.
 
 ::: theorem thm:gmr-any-curve (Greenbaum, Pták and Strakoš)
 Let $f_0 \ge f_1 \ge \dots \ge f_{n - 1} > 0$, and let $\lambda_1, \dots, \lambda_n$ be nonzero real numbers. There are a matrix $A$ with the eigenvalues $\lambda_1, \dots, \lambda_n$ and a vector $b$ such that GMRES on $A x = b$ from $x_0 = 0$ has $\lVert r_k \rVert = f_k$ for $k = 0, \dots, n - 1$.
@@ -26,7 +26,7 @@ Two matrices of order 10 with the eigenvalues $1, 2, \dots, 10$, built as in the
 
 @fig:gmr-any-curve shows two curves with the same eigenvalues. One stays at 1 for five steps and at $0.5$ for four. The other falls like $0.3^k$. GMRES reproduces both to $10^{-7}$. On $[1, 10]$ the Chebyshev polynomial gives $\min_p \max_i \lvert p(\lambda_i) \rvert \le 2 \cdot 0.52^k$, which is $0.0106$ at $k = 8$. The first matrix has $\lVert r_8 \rVert = 0.5$, so by @thm:gmr-diagonalizable its $\kappa(X)$ is at least 47.
 
-So a bound for GMRES that uses only the eigenvalues cannot hold for all matrices. It must also use $\kappa(X)$, or a set such as $W(A)$ or $\Lambda_\varepsilon(A)$ that sees the nonnormality. The theorem also allows $f_0 = \dots = f_{n - 1}$: GMRES can make no progress at all until step $n$. @sec:gmr-restart gives a simple matrix that does this.
+So a bound for GMRES that uses only the eigenvalues cannot hold for all matrices. It must also use $\kappa(X)$, or a set such as $W(A)$ or $\Lambda_\varepsilon(A)$ that sees the nonnormality. The theorem also allows $f_0 = \dots = f_{n - 1}$: GMRES can make no progress at all until step $n$. Arioli, Pták and Strakoš describe all the pairs $A$, $b$ with a given curve and given eigenvalues [@arioli1998]. @sec:gmr-restart gives a simple matrix that does this.
 
 ::: check chk:gmr-any-curve
 1. Why is $\lVert r_k \rVert = f_k$ once $A \mathcal{K}_k(A, b)$ is spanned by $w_1, \dots, w_k$?

@@ -1,0 +1,12 @@
+key: sonneveld1989
+type: article
+authors: [Peter Sonneveld]
+title: "CGS, a fast Lanczos-type solver for nonsymmetric linear systems"
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 10
+number: 1
+year: 1989
+pages: 36-52
+doi: 10.1137/0910004
+open: false
+note: The conjugate gradient squared method, which applies the square of the BiCG polynomial and needs no product with the transpose.

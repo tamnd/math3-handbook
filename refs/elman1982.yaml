@@ -1,0 +1,8 @@
+key: elman1982
+type: thesis
+authors: [Howard C. Elman]
+title: Iterative methods for large sparse nonsymmetric systems of linear equations
+school: Yale University
+year: 1982
+open: false
+note: The PhD thesis that proves the residual bound of minimal residual methods from the smallest eigenvalue of the symmetric part.

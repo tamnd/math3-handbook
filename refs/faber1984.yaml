@@ -1,0 +1,12 @@
+key: faber1984
+type: article
+authors: [Vance Faber, Thomas Manteuffel]
+title: Necessary and sufficient conditions for the existence of a conjugate gradient method
+journal: SIAM Journal on Numerical Analysis
+volume: 21
+number: 2
+year: 1984
+pages: 352-362
+doi: 10.1137/0721026
+open: false
+note: Proves that an optimal Krylov method with a short recurrence exists only for matrices whose adjoint is a low degree polynomial in the matrix.

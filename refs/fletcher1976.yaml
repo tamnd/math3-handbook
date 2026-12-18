@@ -1,0 +1,13 @@
+key: fletcher1976
+type: incollection
+authors: [R. Fletcher]
+title: Conjugate gradient methods for indefinite systems
+booktitle: Numerical Analysis, Dundee 1975
+series: Lecture Notes in Mathematics
+volume: 506
+publisher: Springer
+year: 1976
+pages: 73-89
+doi: 10.1007/BFb0080116
+open: false
+note: Gives the biconjugate gradient method with coupled two-term recurrences, a form of the Lanczos biorthogonalization for linear systems.

@@ -1,0 +1,9 @@
+key: liesen2013
+type: book
+authors: [Jörg Liesen, Zdeněk Strakoš]
+title: "Krylov Subspace Methods: Principles and Analysis"
+publisher: Oxford University Press
+year: 2013
+isbn: 978-0-19-965541-0
+open: false
+note: A full treatment of Krylov methods through moments and orthogonal polynomials, with a chapter on short recurrences and the Faber-Manteuffel theorem.

@@ -1,0 +1,12 @@
+key: paige1975
+type: article
+authors: [C. C. Paige, M. A. Saunders]
+title: Solution of sparse indefinite systems of linear equations
+journal: SIAM Journal on Numerical Analysis
+volume: 12
+number: 4
+year: 1975
+pages: 617-629
+doi: 10.1137/0712047
+open: false
+note: Introduces MINRES and SYMMLQ for symmetric indefinite systems, both built on the Lanczos process and Givens rotations.

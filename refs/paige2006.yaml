@@ -1,0 +1,12 @@
+key: paige2006
+type: article
+authors: [Christopher C. Paige, Miroslav Rozložník, Zdeněk Strakoš]
+title: Modified Gram-Schmidt (MGS), least squares, and backward stability of MGS-GMRES
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 28
+number: 1
+year: 2006
+pages: 264-284
+doi: 10.1137/050630416
+open: false
+note: Proves that GMRES with modified Gram-Schmidt is backward stable, by reading MGS as Householder QR of an augmented matrix.

@@ -1,0 +1,12 @@
+key: freund1991
+type: article
+authors: [Roland W. Freund, Noël M. Nachtigal]
+title: "QMR: a quasi-minimal residual method for non-Hermitian linear systems"
+journal: Numerische Mathematik
+volume: 60
+number: 1
+year: 1991
+pages: 315-339
+doi: 10.1007/BF01385726
+open: false
+note: The QMR method, built on a look-ahead Lanczos biorthogonalization, with the bound of the true residual by the quasi-residual.
