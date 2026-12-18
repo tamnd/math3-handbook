@@ -97,13 +97,6 @@ $$ \rho(1) = I_2, \quad \rho(i) = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},
 3. Show that $h$ is an isomorphism, so that $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H} \cong M_2(\mathbb{C})$.
 :::
 
-::: exercise exr:tnsm-hom {level=3}
-Let $R$ be a commutative ring and $M$, $N$, $P$ be $R$-modules.
-
-1. Show that $\operatorname{Hom}_R(M \otimes_R N, P) \cong \operatorname{Hom}_R(M, \operatorname{Hom}_R(N, P))$, by $f \mapsto (m \mapsto (n \mapsto f(m \otimes n)))$.
-2. Use part 1 to find $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/4 \otimes \mathbb{Z}/6, \mathbb{Q}/\mathbb{Z})$, and check the answer with @prop:tnsm-cyclic-groups.
-:::
-
 ::: exercise exr:tnsm-number-fields-reals {level=3}
 Let $f \in \mathbb{Q}[x]$ be monic and irreducible of degree $n$, with $r$ real roots and $2c$ roots that are not real, and let $K = \mathbb{Q}[x]/(f)$.
 

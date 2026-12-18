@@ -138,11 +138,6 @@ Both sides of $h(ww') = h(w)h(w')$ are bilinear, so the rule holds for all $w, w
 3. For $a, b \in \mathbb{C}$, $a\rho(1) + b\rho(i) = \operatorname{diag}(a + bi, a - bi)$, any diagonal matrix, and $c\rho(j) + d\rho(k) = \begin{pmatrix} 0 & -c - di \\ c - di & 0 \end{pmatrix}$, any matrix with zero diagonal. So $h$ is onto. Both sides have dimension $2 \cdot 4 = 8$ over $\mathbb{R}$ (@thm:tp-basis), so $h$ is an isomorphism.
 :::
 
-::: solution exr:tnsm-hom
-1. By @thm:tnsm-universal and part 2 of @prop:tnsm-commutative, $R$-linear maps $f : M \otimes N \to P$ match the bilinear maps $\beta : M \times N \to P$, by $\beta(m, n) = f(m \otimes n)$. A bilinear $\beta$ matches the map $m \mapsto \beta(m, -)$: linearity in $n$ puts $\beta(m, -)$ in $\operatorname{Hom}_R(N, P)$, and linearity in $m$ makes $m \mapsto \beta(m, -)$ linear. Both matches are additive bijections.
-2. A homomorphism $\mathbb{Z}/6 \to \mathbb{Q}/\mathbb{Z}$ sends $1$ to one of the $k/6 + \mathbb{Z}$, so $\operatorname{Hom}(\mathbb{Z}/6, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/6$. A homomorphism $\mathbb{Z}/4 \to \mathbb{Z}/6$ sends $1$ to $0$ or $3$, so the answer is $\mathbb{Z}/2$. Directly, $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$, and $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Q}/\mathbb{Z}) \cong \mathbb{Z}/2$.
-:::
-
 ::: solution exr:tnsm-number-fields-reals
 1. By @thm:tnsm-fields, $K \otimes \mathbb{R} \cong \mathbb{R}[x]/(f)$. Over $\mathbb{R}$, $f$ is a product of $r$ linear factors and $c$ irreducible quadratics, one for each pair of conjugate roots. The factors are distinct, since $f$ is irreducible over $\mathbb{Q}$ and so coprime to $f'$. Part 3 of @thm:tnsm-fields and $\mathbb{R}[x]/(q) \cong \mathbb{C}$ give $\mathbb{R}^r \times \mathbb{C}^c$.
 2. $x^3 - 2$: $r = 1$, $c = 1$. $x^4 - 2$: $r = 2$, $c = 1$. $x^4 + 1$: $r = 0$, $c = 2$.

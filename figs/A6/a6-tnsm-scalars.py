@@ -44,19 +44,19 @@ def grid(c, p, special):
         else:
             c.point(z, color=special.get(z, "ink"), r=2.0)
     c.label(((p - 1) / 2, -0.9), f"p = {p}", pos="center", size="scriptsize", gap=0)
-    c.view(-0.6, p + 0.2, -1.2, 4.4)
+    c.view(-0.9, p - 0.1, -1.4, 4.6)
 
 
 @figure("a6-tnsm-scalars", size=(FULL, 2.3), panels=3, ratios=(2.8, 3.8, 5.8), alt=ALT)
 def scalars(c2, c3, c5):
     grid(c2, 2, {(1, 1): "series1"})
     c2.label((1, 1), "1 + i", pos="above", size="scriptsize", color="series1")
-    c2.label((0, 1), "i", pos="above", size="scriptsize")
-    c2.label((1, 0), "1", pos="right", size="scriptsize")
+    c2.label((0, 1), "i", pos="left", size="scriptsize")
+    c2.label((1, 0), "1", pos="below", size="scriptsize")
     grid(c3, 3, {})
     c3.label((0, 1), "i", pos="left", size="scriptsize")
     c3.label((1, 0), "1", pos="below", size="scriptsize")
     grid(c5, 5, {**{z: "series1" for z in LINE1}, **{z: "series2" for z in LINE2}})
     c5.label(E, "e", pos="right", size="scriptsize", color="series2")
-    c5.label(F, "1 - e", pos="right", size="scriptsize", color="series1")
+    c5.label(F, "1 - e", pos="below", size="scriptsize", color="series1")
     c5.label((1, 0), "1", pos="below", size="scriptsize")

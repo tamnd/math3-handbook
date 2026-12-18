@@ -70,6 +70,7 @@ def plane(c):
     c.circle((0, 0), 1, color="light", width=0.5)
     c.segment((-1.5, 0), (1.5, 0), color="muted", width=0.4)
     c.segment((0, -1.5), (0, 1.5), color="muted", width=0.4)
+    c.view(-1.8, 2.4, -2.0, 1.6)
 
 
 @figure("a6-tnsm-cc", size=(FULL, 2.6), panels=2, alt=ALT)

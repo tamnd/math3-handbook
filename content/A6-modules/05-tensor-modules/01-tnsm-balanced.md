@@ -10,7 +10,7 @@ A module usually has no basis, and its tensor product can be far smaller. For a 
 
 The map $\mu(a, b) = ab \bmod 2$ from $\mathbb{Z}/4 \times \mathbb{Z}/6$ to $\mathbb{Z}/2$ is well defined, since a change of $a$ by a multiple of $4$, or of $b$ by a multiple of $6$, changes $ab$ by an even number. It is additive in each variable. Each $\beta$ is $h \circ \mu$, where $h : \mathbb{Z}/2 \to A$ is the homomorphism with $h(1) = g$, which exists since $2g = 0$. So $\mu$ is the most general map of its kind, and the tensor product of $\mathbb{Z}/4$ and $\mathbb{Z}/6$ will be $\mathbb{Z}/2$, although $4 \cdot 6 = 24$ (@prop:tnsm-cyclic-groups in @sec:tnsm-over-z).
 
-This chapter carries the construction of A2 over to modules over a ring $R$. Two things change. First, the maps on $M \times N$ move a scalar from one factor to the other, but their values lie in an abelian group. Second, when $R$ is not commutative, $R$ must act on $M$ from the right and on $N$ from the left. @fig:tnsm-opening shows the shape of the universal property that @sec:tnsm-construction proves.
+Over a ring $R$, two things change. The maps on $M \times N$ take values in an abelian group. When $R$ is not commutative, $R$ must act on $M$ from the right and on $N$ from the left. @fig:tnsm-opening shows the universal property that @sec:tnsm-construction proves.
 
 
 ## Balanced maps
@@ -25,7 +25,7 @@ Let $R$ be a ring, $M$ a right $R$-module, $N$ a left $R$-module and $A$ an abel
 3. $\beta(mr, n) = \beta(m, rn)$.
 :::
 
-Rules 1 and 2 say that $\beta$ is additive in each variable. They give $\beta(0, n) = \beta(m, 0) = 0$ and $\beta(km, n) = k\, \beta(m, n) = \beta(m, kn)$ for each integer $k$. Rule 3 moves a scalar across the comma, and in both places the scalar stands between the two arguments.
+Rules 1 and 2 say that $\beta$ is additive in each variable. They give $\beta(0, n) = \beta(m, 0) = 0$ and $\beta(km, n) = k\, \beta(m, n) = \beta(m, kn)$ for each integer $k$. Rule 3 moves a scalar across the comma.
 
 ::: example ex:tnsm-balanced (Four balanced maps)
 1. The action. Let $R$ act on itself from the right, and let $N$ be a left $R$-module. The map $R \times N \to N$, $(r, n) \mapsto rn$, is balanced: rules 1 and 2 are the distributive laws of $N$, and rule 3 is $(rs)n = r(sn)$.
@@ -34,7 +34,7 @@ Rules 1 and 2 say that $\beta$ is additive in each variable. They give $\beta(0,
 4. A target with no action. The map $\beta : \mathbb{C} \times \mathbb{C} \to \mathbb{R}$, $\beta(z, w) = \operatorname{Re}(zw)$, is $\mathbb{C}$-balanced, since $\operatorname{Re}((zr)w) = \operatorname{Re}(z(rw))$. But no factor $i$ comes out: $\beta(i, 1) = 0$, while $i\,\beta(1, 1) = i$.
 :::
 
-When $R$ is commutative, a [[bilinear-map|bilinear map]] $\beta : M \times N \to P$ into an $R$-module $P$ is balanced, because $\beta(mr, n) = r\beta(m, n) = \beta(m, rn)$. Case 4 shows that the converse fails. Over a commutative ring the tensor product is still an $R$-module with the universal property of A2 (@sec:tnsm-construction).
+When $R$ is commutative, a [[bilinear-map|bilinear map]] $\beta : M \times N \to P$ into an $R$-module $P$ is balanced, because $\beta(mr, n) = r\beta(m, n) = \beta(m, rn)$. Case 4 shows that the converse fails.
 
 ## Why the sides matter
 
@@ -48,7 +48,7 @@ With $M$ on the right, the same computation gives no condition:
 $$ \beta(m(rs), n) = \beta((mr)s, n) = \beta(mr, sn) = \beta(m, r(sn)) = \beta(m, (rs)n), $$
 which is rule 3 for the scalar $rs$. Write $\beta(m, n)$ as a product $m \cdot n$. Then rule 3 is the associative law $(m r) n = m (r n)$, as for row times column in case 2. The tensor product $M \otimes_R N$ is where these products live.
 
-For $R$ not commutative, $m \cdot n$ has in general no scalar multiple from the outside, so the target is an abelian group. An $(S, R)$-bimodule $M$ (@def:lmod-bimodule) lets $S$ act on the left (@sec:tnsm-construction).
+In general $m \cdot n$ has no scalar multiple from the outside, unless $M$ is a bimodule (@def:lmod-bimodule).
 
 ::: check chk:tnsm-balanced
 1. Is the map $\mathbb{Z}/4 \times \mathbb{Z}/6 \to \mathbb{Z}/3$, $(a, b) \mapsto ab \bmod 3$, well defined?

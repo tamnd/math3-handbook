@@ -126,4 +126,7 @@ def fields(left, right):
     for (i, j), z in OFF.items():
         ang = cmath.phase(z) * 180 / cmath.pi
         right.point(pt(z), r=2.2, color="series2")
+        if abs(abs(ang) - 90) < 1:
+            ang = "above right" if ang > 0 else "below right"
         right.label(pt(z), f"\\alpha_{i + 1} + 2\\alpha_{j + 1}", pos=ang, size="scriptsize", color="series2")
+    right.view(-4.9, 4.9, -4.6, 4.6)
