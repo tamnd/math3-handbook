@@ -1,0 +1,12 @@
+key: cartwright1945
+type: article
+authors: [M. L. Cartwright, J. E. Littlewood]
+title: "On non-linear differential equations of the second order: I. The equation y'' − k(1 − y²)y' + y = bλk cos(λt + a), k large"
+journal: Journal of the London Mathematical Society
+volume: s1-20
+number: 3
+year: 1945
+pages: 180-189
+doi: 10.1112/jlms/s1-20.3.180
+open: false
+note: Finds, in the forced van der Pol equation with a large parameter, periodic solutions of two widely different periods side by side, the first sign of the horseshoe in a differential equation.

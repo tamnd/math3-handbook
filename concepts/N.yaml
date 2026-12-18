@@ -6037,6 +6037,61 @@
   home: N10/08-symbolic-dynamics/07-symb-zeta
   prerequisites: [periodic-point, power-series, determinant, subshift-of-finite-type]
   mathlib: none
+# N10 Dynamical Systems, Chapter 9
+- id: smale-horseshoe
+  term:
+    en: Smale horseshoe
+    vi: móng ngựa Smale
+  forms:
+    en: [horseshoe map, horseshoe maps, horseshoe, horseshoes]
+  home: N10/09-horseshoe/01-hors-horseshoe
+  prerequisites: [diffeomorphism, cantor-set, two-sided-shift, conjugacy-of-maps]
+  mathlib: none
+- id: hyperbolic-set
+  term:
+    en: hyperbolic set
+    vi: tập hyperbolic
+  forms:
+    en: [hyperbolic sets]
+  home: N10/09-horseshoe/03-hors-hyperbolic-sets
+  prerequisites: [diffeomorphism, invariant-set, hyperbolic-fixed-point]
+  mathlib: none
+- id: anosov-diffeomorphism
+  term:
+    en: Anosov diffeomorphism
+    vi: vi phôi Anosov
+  forms:
+    en: [Anosov diffeomorphisms]
+  home: N10/09-horseshoe/03-hors-hyperbolic-sets
+  prerequisites: [hyperbolic-set, torus, hyperbolic-toral-automorphism]
+  mathlib: none
+- id: local-product-structure
+  term:
+    en: local product structure
+    vi: cấu trúc tích địa phương
+  forms:
+    en: [local product structures]
+  home: N10/09-horseshoe/04-hors-properties
+  prerequisites: [hyperbolic-set, stable-manifold, unstable-manifold, expansive-map]
+  mathlib: none
+- id: henon-map
+  term:
+    en: Hénon map
+    vi: ánh xạ Hénon
+  forms:
+    en: [Hénon maps, Henon map]
+  home: N10/09-horseshoe/05-hors-henon
+  prerequisites: [diffeomorphism, smale-horseshoe, shift-map]
+  mathlib: none
+- id: lambda-lemma
+  term:
+    en: lambda lemma
+    vi: bổ đề lambda
+  forms:
+    en: [inclination lemma]
+  home: N10/09-horseshoe/06-hors-smale-birkhoff
+  prerequisites: [stable-manifold, unstable-manifold, transverse-intersection, homoclinic-point, poincare-map]
+  mathlib: none
 # N6 Measure, Chapter 4
 - id: measurable-map
   term:

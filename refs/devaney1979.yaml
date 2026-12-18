@@ -1,0 +1,12 @@
+key: devaney1979
+type: article
+authors: [Robert Devaney, Zbigniew Nitecki]
+title: Shift automorphisms in the Hénon mapping
+journal: Communications in Mathematical Physics
+volume: 67
+number: 2
+year: 1979
+pages: 137-146
+doi: 10.1007/BF01221362
+open: false
+note: Proves that for a large enough the Hénon map has an invariant Cantor set on which it is conjugate to the two-sided shift on two symbols, with the bound a > (5 + 2 sqrt 5)(1 + |b|)^2 / 4 used in Section 9.5.
