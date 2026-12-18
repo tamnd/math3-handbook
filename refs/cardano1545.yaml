@@ -1,0 +1,9 @@
+key: cardano1545
+type: book
+authors: [Girolamo Cardano]
+title: Artis Magnae, sive de regulis algebraicis, liber unus
+publisher: Johannes Petreius
+address: Nuremberg
+year: 1545
+open: true
+note: In Latin. The Ars Magna gives the solution of the cubic, found by del Ferro and Tartaglia, and the solution of the quartic found by Cardano's student Ferrari, each with worked numerical problems.

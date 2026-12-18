@@ -1,0 +1,10 @@
+key: hilbert1897
+type: article
+authors: [David Hilbert]
+title: Die Theorie der algebraischen Zahlkörper
+journal: Jahresbericht der Deutschen Mathematiker-Vereinigung
+volume: 4
+year: 1897
+pages: 175-546
+open: true
+note: In German. Hilbert's report on algebraic number theory, which organized the work of Kummer, Dedekind and Kronecker. Its Satz 90 says that in a cyclic extension every element of norm 1 is a quotient of an element by its conjugate.

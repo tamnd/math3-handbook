@@ -4047,3 +4047,80 @@
   home: A5/06-galois-fundamental-theorem/04-ftgt-fundamental
   prerequisites: [galois-extension, fixed-field, subgroup-lattice, normal-subgroup]
   mathlib: IsGalois.intermediateFieldEquivSubgroup
+# A5 Galois Theory, Chapter 8: Kummer extensions and solvability by radicals.
+- id: cardano-formula
+  term:
+    en: Cardano's formula
+    vi: công thức Cardano
+  forms:
+    en: [Cardano formula]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [quadratic-formula, root-of-unity]
+- id: radical-tower
+  term:
+    en: radical tower
+    vi: tháp căn
+  forms:
+    en: [radical towers]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [simple-extension, field-extension]
+- id: radical-extension
+  term:
+    en: radical extension
+    vi: mở rộng căn
+  forms:
+    en: [radical extensions]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [radical-tower]
+- id: solvable-by-radicals
+  term:
+    en: solvable by radicals
+    vi: giải được bằng căn thức
+  forms:
+    en: [solvability by radicals]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [radical-extension, splitting-field]
+  mathlib: solvableByRad
+- id: kummer-extension
+  term:
+    en: Kummer extension
+    vi: mở rộng Kummer
+  forms:
+    en: [Kummer extensions]
+  home: A5/08-radicals/02-kumm-pure
+  prerequisites: [primitive-root-of-unity, simple-extension, galois-group]
+  mathlib: isCyclic_tfae
+- id: lagrange-resolvent
+  term:
+    en: Lagrange resolvent
+    vi: giải thức Lagrange
+  forms:
+    en: [Lagrange resolvents]
+  home: A5/08-radicals/03-kumm-cyclic
+  prerequisites: [galois-group, cyclic-group, root-of-unity]
+- id: hilbert-90
+  term:
+    en: Hilbert's Theorem 90
+    vi: Định lý 90 của Hilbert
+  forms:
+    en: [Hilbert 90, Satz 90]
+  home: A5/08-radicals/04-kumm-hilbert90
+  prerequisites: [field-norm, field-trace, galois-group, independence-of-characters]
+  mathlib: groupCohomology.isMulCoboundary₁_of_isMulCocycle₁_of_aut_to_units
+- id: artin-schreier-extension
+  term:
+    en: Artin-Schreier extension
+    vi: mở rộng Artin-Schreier
+  forms:
+    en: [Artin-Schreier extensions]
+  home: A5/08-radicals/04-kumm-hilbert90
+  prerequisites: [hilbert-90, characteristic]
+- id: galois-criterion
+  term:
+    en: Galois's criterion
+    vi: tiêu chuẩn Galois
+  forms:
+    en: [Galois criterion]
+  home: A5/08-radicals/05-kumm-criterion
+  prerequisites: [solvable-by-radicals, solvable-group, galois-group]
+  mathlib: isSolvable_gal_of_irreducible

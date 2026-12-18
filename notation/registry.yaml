@@ -3212,6 +3212,8 @@ symbols:
     local:
       - scope: A5/01-field-extensions
         meaning: the field norm of β, the determinant of multiplication by β
+      - scope: A5/08-radicals
+        meaning: the field norm of β, the determinant of multiplication by β
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
