@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:symb-zeta
 1. $\Sigma_A$ has the two points $\overline{01}$ and $\overline{10}$, so $N_n = 0$ for odd $n$ and $N_n = 2$ for even $n$. The definition gives $\exp(\sum_k t^{2k}/k) = 1/(1 - t^2)$, and $\det(I - tA) = 1 - t^2$.
 2. Here $N_n = 3^n$, so $N_1 = 3$ and $N_2 = 9$, and there are $9 - 3 = 6$ points of prime period $2$.
-3. The coefficients are $1, 1, 1$. The shift of $B$ has one fixed point $\overline{0}$ and no orbit of length $2$, since $N_2 = 1$. So the only products of orbit lengths are the empty one for $t^0$, $\overline{0}$ for $t^1$ and $\overline{0}$ twice for $t^2$.
+3. The coefficients are $1, 1, 1$. The shift of $B$ has one fixed point $\overline{0}$ and no orbit of length $2$, since $N_2 = 1$. So the only sums of orbit lengths are the empty one for $t^0$, $\overline{0}$ for $t^1$ and $\overline{0}$ twice for $t^2$.
 :::
 
 ## Exercises
@@ -62,7 +62,7 @@ title: Solutions
 
 ::: solution exr:symb-golden-trace
 1. $A^2 = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$, $A^4 = \begin{bmatrix} 5 & 3 \\ 3 & 2 \end{bmatrix}$ and $A^5 = \begin{bmatrix} 8 & 5 \\ 5 & 3 \end{bmatrix}$, so $\operatorname{tr} A^5 = 11$.
-2. The points are $\overline{w}$ for the cyclic words $w$ of length $5$ without two neighboring $1$s. They are $00000$; the five words with one $1$, from $10000$ to $00001$; and the five words with two $1$s, $10100$, $01010$, $00101$, $10010$ and $01001$. Three $1$s cannot be placed on a cycle of length $5$ without two of them adjacent.
+2. The points are $\overline{w}$ for the cyclic words $w$ of length $5$ without two neighbouring $1$s. They are $00000$; the five words with one $1$, from $10000$ to $00001$; and the five words with two $1$s, $10100$, $01010$, $00101$, $10010$ and $01001$. Three $1$s cannot be placed on a cycle of length $5$ without two of them adjacent.
 3. $A$ has the eigenvalues $\varphi$ and $-1/\varphi$, and the trace of $A^n$ is the sum of their $n$th powers. At $n = 5$, $\varphi^5 = 11.0902$ and $(-1/\varphi)^5 = -0.0902$.
 :::
 
@@ -118,15 +118,18 @@ $$ M = \begin{bmatrix} 1 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 1 \\ 1 & 1 
 
 ::: solution exr:symb-lean
 ```lean
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.Trace
+import Mathlib.LinearAlgebra.Matrix.Notation
 
 def goldenMean : Matrix (Fin 2) (Fin 2) ℕ := !![1, 1; 1, 0]
 
 theorem goldenMean_trace_pow_five : Matrix.trace (goldenMean ^ 5) = 11 := by
-  decide
+  rw [show (5 : ℕ) = 0 + 1 + 1 + 1 + 1 + 1 from rfl]
+  simp only [pow_succ, pow_zero, one_mul]
+  simp [goldenMean, Matrix.trace_fin_two]
 ```
 
-The tactic `decide` evaluates the power and the trace of a matrix over `ℕ` with entries indexed by `Fin 2`. The file was checked against Mathlib.
+The first two lines write the fifth power as a product of five copies of the matrix. Then `simp` multiplies the $2 \times 2$ matrices of the notation `!![...]` entry by entry and adds the diagonal by `Matrix.trace_fin_two`. The file was checked against Mathlib.
 :::
 
 ::: solution exr:symb-shift-proof
@@ -139,7 +142,7 @@ The tactic `decide` evaluates the power and the trace of a matrix over `ℕ` wit
 ::: solution exr:symb-edge-shift
 1. The edges are the symbols, and $A_{ef} = 1$ exactly when the edge $e$ ends at the vertex where $f$ begins. Then the sequences of $\Sigma_A$ are the walks of edges.
 2. A point with $\sigma^n(s) = s$ is a closed walk of $n$ edges, and $(M^n)_{ii}$ counts the closed walks of $n$ edges at $i$, counting parallel edges separately. The sum is $\operatorname{tr} M^n$.
-3. By part 2 and @thm:symb-trace, $\operatorname{tr} A^n = \operatorname{tr} M^n$ for all $n$. So both determinants equal $1/\zeta(t)$ by @eq:symb-zeta-det, as power series, and they are polynomials.
+3. By part 2 and @thm:symb-trace, $\operatorname{tr} A^n = \operatorname{tr} M^n$ for all $n$. So $\det(I - tA) = 1/\zeta(t)$ by @eq:symb-zeta-det. The proof of @thm:symb-zeta uses only the traces of the powers, so it gives $\det(I - tM) = 1/\zeta(t)$ for the matrix $M$ of nonnegative integers too. Both hold as power series, and both determinants are polynomials.
 4. Let $a, b$ be the two loops at $1$, $c$ the edge $1 \to 2$, $d$ the edge $2 \to 1$ and $e$ the loop at $2$. The edges that may follow $a$, $b$ or $d$ are $a, b, c$, and those that may follow $c$ or $e$ are $d, e$. So
 $$ A = \begin{bmatrix} 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 & 1 \end{bmatrix} , $$
 and $\operatorname{tr} A^n = \operatorname{tr} M^n = \lambda^n + \lambda^{-n}$ with $\lambda = \varphi^2$.
@@ -168,5 +171,5 @@ and $\operatorname{tr} A^n = \operatorname{tr} M^n = \lambda^n + \lambda^{-n}$ w
 ::: solution exr:symb-bowen-source
 1. Bowen and Lanford treat the restrictions of the shift to closed invariant subsets, and they prove that $\zeta = 1/\det(I - tA)$ for a subshift of finite type with the matrix $A$.
 2. Their argument counts. They show that the zeta functions of subshifts take uncountably many values, while there are only countably many rational functions with rational coefficients. So some subshifts have zeta functions that are not rational.
-3. By the Cayley-Hamilton theorem $A^N = c_1 A^{N-1} + \cdots + c_N I$, where $\det(tI - A) = t^N - c_1 t^{N-1} - \cdots - c_N$. Multiplying by $A^{n-N}$ and taking traces gives $N_n = c_1 N_{n-1} + \cdots + c_N N_{n-N}$ for $n > N$. For $B$ this is $N_n = N_{n-1} + N_{n-3}$. Then $q(t) \sum_n N_n t^{n-1}$ is a polynomial for $q(t) = 1 - c_1 t - \cdots - c_N t^N$. So $\frac{d}{dt} \log \zeta$ is rational with simple poles, and $\zeta$ is a product of powers $(1 - \lambda_k t)^{-1}$, as in the proof of @thm:symb-zeta.
+3. By the Cayley-Hamilton theorem $A^N = c_1 A^{N-1} + \cdots + c_N I$, where $\det(tI - A) = t^N - c_1 t^{N-1} - \cdots - c_N$. Multiplying by $A^{n-N}$ and taking traces gives $N_n = c_1 N_{n-1} + \cdots + c_N N_{n-N}$ for $n > N$. For $B$ this is $N_n = N_{n-1} + N_{n-3}$. Then $q(t) \sum_n N_n t^{n-1}$ is a polynomial for $q(t) = 1 - c_1 t - \cdots - c_N t^N$. So $\frac{d}{dt} \log \zeta$ is rational. That $\zeta$ itself is rational needs more, the eigenvalues of the proof of @thm:symb-zeta.
 :::

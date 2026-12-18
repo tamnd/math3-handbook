@@ -2,7 +2,7 @@
 
 (a) The sequence s = 1011 0010 ... and its image sigma(s): each symbol moves one place to the left and the first is
 lost. (b) Through the homeomorphism h(s) = sum 2 s_k 3^-(k+1) of thm:tych-cantor-cube, the shift becomes the map
-g(x) = 3x mod 1 of the Cantor set C. Its graph is drawn over the 16 intervals of the fourth stage of C: on the left
+g of the Cantor set C, with g(x) = 3x on [0, 1/3] and g(x) = 3x - 2 on [2/3, 1]. Its graph is drawn over the 16 intervals of the fourth stage of C: on the left
 eight it is y = 3x and on the right eight y = 3x - 2. Each piece covers an interval of the third stage, so g is two
 to one. The program checks h(sigma(s)) = g(h(s)) for 200 random sequences of 40 symbols.
 """

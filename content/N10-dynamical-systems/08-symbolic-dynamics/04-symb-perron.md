@@ -2,7 +2,7 @@
 title: Growth and the theorem of Perron and Frobenius
 ---
 
-The full shift on $N$ symbols has $N^n$ words of length $n$. A subshift of finite type has fewer, and the counts of @sec:symb-sft show how many: the golden mean shift has $F_{n+2}$ words, which grow as $\varphi^n$. This section finds the rate of growth for every irreducible matrix, as the Perron root of A2, and it reads off from the matrix whether the shift mixes its points.
+The full shift on $N$ symbols has $N^n$ words of length $n$. A subshift of finite type has fewer, and the counts of @sec:symb-sft show how many: the golden mean shift has $F_{n+2}$ words, which grow as $\varphi^n$. This section finds the rate of growth for every irreducible matrix, as the Perron root (A2, @thm:man-perron-frobenius), and it reads off from the matrix whether the shift mixes its points.
 
 ## The rate of growth
 
@@ -23,10 +23,10 @@ If $A$ is primitive, the eigenvalue $\lambda$ is simple and the other eigenvalue
 The number $\log \lambda$ measures how fast the choices multiply: after $n$ symbols there are about $\lambda^n$ possible continuations. Chapter 10 calls it the topological entropy of the shift of $\Sigma_A$. For the golden mean shift, $\lambda = \varphi$ and $W_n = F_{n+2}$, close to $\varphi^{n+2}/\sqrt5$. For the matrix $B$ of @eq:symb-matrix-b, $\lambda = 1.4656$, the real root of $t^3 - t^2 - 1$. @fig:symb-growth compares the three rates.
 
 ::: figure fig:symb-growth {fig=n10-symb-growth panels=1 width=0.8}
-The numbers $W_n$ of allowed words of length $n$, for $n = 1, \ldots, 16$, on a logarithmic scale: the full shift on two symbols ($W_n = 2^n$), the golden mean shift ($W_n = F_{n+2}$, with $W_{16} = 2584$) and the shift of the matrix $B$ ($W_{16} = 872$). The dashed lines have the slopes $\log \lambda$ for $\lambda = 2$, $\varphi = 1.6180$ and $1.4656$, the Perron roots. The counts come from @alg:symb-count and agree with a search of all words for $n \le 10$.
+The numbers $W_n$ of allowed words of length $n$, for $n = 1, \ldots, 16$, on a logarithmic scale. They are shown for the full shift on two symbols ($W_n = 2^n$), the golden mean shift ($W_n = F_{n+2}$, with $W_{16} = 2584$) and the shift of the matrix $B$ ($W_{16} = 872$). The dashed lines have the slopes $\log \lambda$ for $\lambda = 2$, $\varphi = 1.6180$ and $1.4656$, the Perron roots. The counts come from @alg:symb-count and agree with a search of all words for $n \le 10$.
 :::
 
-The growth rate does not change under conjugacy. If $h$ is a conjugacy from the shift of $\Sigma_A$ to the shift of $\Sigma_{A'}$, then $h$ maps the points with $\sigma^n(s) = s$ one to one onto those of $\Sigma_{A'}$, so $\operatorname{tr} A^n = \operatorname{tr} A'^n$ for all $n$, and for primitive matrices the Perron roots agree. So the full shift on two symbols, the golden mean shift and the shift of $B$ are three different systems.
+The growth rate does not change under conjugacy. If $h$ is a conjugacy from the shift of $\Sigma_A$ to the shift of $\Sigma_{A'}$, then $h$ maps the points with $\sigma^n(s) = s$ one to one onto those of $\Sigma_{A'}$. So $\operatorname{tr} A^n = \operatorname{tr} A'^n$ for all $n$, and for primitive matrices the Perron roots agree. So the full shift on two symbols, the golden mean shift and the shift of $B$ are three different systems.
 
 ## Transitive and mixing shifts
 
@@ -36,7 +36,7 @@ How well does the shift mix the points of $\Sigma_A$? Two properties measure it,
 The map $f$ is **topologically transitive** if for every two nonempty open sets $U$ and $V$ of $X$ there is an $n \ge 1$ with $f^n(U) \cap V \ne \emptyset$. It is **topologically mixing** if for every two nonempty open sets $U$ and $V$ there is an $n_0$ with $f^n(U) \cap V \ne \emptyset$ for all $n \ge n_0$.
 :::
 
-A mixing map is transitive. A map with a dense orbit, on a space without isolated points, is transitive: if the orbit of $x$ meets $U$ at the time $k$, it meets $V$ at some later time $m > k$, because a dense orbit visits each open set infinitely often, and then $f^{m-k}(U) \cap V$ contains $f^m(x)$. So the full shift is transitive by @prop:symb-dense-orbit. It is also mixing: if $U \supseteq [u]$ and $V \supseteq [v]$, then the sequence $u\, w\, v\, 000\ldots$ lies in $U$ and is mapped into $V$ by $\sigma^{|u| + |w|}$ for every word $w$, so every $n \ge |u|$ works.
+A mixing map is transitive. A map with a dense orbit, on a space without isolated points, is transitive. A dense orbit visits each open set $V$ infinitely often there, since $V$ minus the first $k$ points of the orbit is still open and nonempty. So if the orbit of $x$ meets $U$ at the time $k$, it meets $V$ at some later time $m > k$, and $f^{m-k}(U) \cap V$ contains $f^m(x)$. So the full shift is transitive by @prop:symb-dense-orbit. It is also mixing: if $U \supseteq [u]$ and $V \supseteq [v]$, then the sequence $u\, w\, v\, 000\ldots$ lies in $U$ and is mapped into $V$ by $\sigma^{|u| + |w|}$ for every word $w$, so every $n \ge |u|$ works.
 
 ::: theorem thm:symb-transitive (Transitive and mixing subshifts)
 Let $A$ be a matrix of $0$s and $1$s with a $1$ in every row and every column.
@@ -53,7 +53,7 @@ Let $A$ be irreducible. There is a path of some length $\ell \ge 1$ from $u_{k-1
 Let $A$ be primitive, with $A^m > 0$. Then $A^n > 0$ for all $n \ge m$: the entry $(A^{n+1})_{ij} = \sum_q A_{iq} (A^n)_{qj}$ is positive, since row $i$ of $A$ has a $1$. So there are paths of every length $\ell \ge m$ from $u_{k-1}$ to $v_0$, and the construction gives $\sigma^n(U) \cap V \ne \emptyset$ for every $n \ge k - 1 + m$. So the shift is mixing.
 :::
 
-Both examples of @fig:symb-graphs are mixing. The matrix $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ is irreducible and not primitive: $\Sigma_A$ consists of the two points $\overline{01}$ and $\overline{10}$, which the shift exchanges, so it is transitive and not mixing. In general an irreducible matrix that is not primitive has a period $p \ge 2$, as an irreducible Markov chain of P1 has (@prop:markov-period-class). Its closed walks have lengths divisible by $p$, so its shift returns to a cylinder $[i]$ only at the multiples of $p$.
+Both examples of @fig:symb-graphs are mixing. The matrix $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ is irreducible and not primitive: $\Sigma_A$ consists of the two points $\overline{01}$ and $\overline{10}$, which the shift exchanges, so it is transitive and not mixing. In general let $p$ be the greatest common divisor of the lengths of the closed walks at a vertex $i$ of an irreducible graph. It is the same for every vertex. Let walks of lengths $a$ from $i$ to $j$ and $b$ from $j$ to $i$ exist. A closed walk of length $c$ at $j$ gives closed walks of lengths $a + b$ and $a + b + c$ at $i$, so $p$ divides $c$. An irreducible matrix that is not primitive has $p \ge 2$, and its shift returns to a cylinder $[i]$ only at the multiples of $p$.
 
 ::: check chk:symb-perron
 1. Find the Perron root of $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ and the number of words of length $n$ of its shift.

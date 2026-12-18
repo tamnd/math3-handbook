@@ -14,7 +14,7 @@ $$ \Sigma_A = \{ s \in \Sigma_N : A_{s_i s_{i+1}} = 1 \text{ for all } i \ge 0 \
 This is $X_F$ for the set $F$ of the words $ij$ of length $2$ with $A_{ij} = 0$.
 :::
 
-The set $X_F$ is a subshift for every $F$: if no word of $F$ appears in $s$, none appears in $\sigma(s)$, and the complement of $X_F$ is the union of the open sets $\sigma^{-k}([w])$ with $w \in F$ and $k \ge 0$. A subshift of finite type with forbidden words of length at most $m + 1$ becomes some $\Sigma_A$ if its symbols are taken to be its allowed words of length $m$, so the matrices $A$ describe all subshifts of finite type. We work with $\Sigma_A$, and we always assume that every row and every column of $A$ contains a $1$, so that every symbol can be followed and can be preceded.
+The set $X_F$ is a subshift for every $F$. If no word of $F$ appears in $s$, none appears in $\sigma(s)$, and the complement of $X_F$ is the union of the open sets $\sigma^{-k}([w])$ with $w \in F$ and $k \ge 0$. Take a subshift of finite type with forbidden words of length at most $m + 1$. It becomes some $\Sigma_A$ if its symbols are taken to be its allowed words of length $m$, so the matrices $A$ describe all subshifts of finite type. We work with $\Sigma_A$, and we always assume that every row and every column of $A$ contains a $1$, so that every symbol can be followed and can be preceded.
 
 A matrix is drawn as a graph. Its vertices are the symbols, with an edge from $i$ to $j$ when $A_{ij} = 1$, that is, when $j$ may follow $i$. The points of $\Sigma_A$ are the infinite walks in the graph, read as the sequences of their vertices. The graph of A2 has an edge from $j$ to $i$ when $A_{ij} > 0$; it is the graph of the transpose $A^{\mathsf T}$, with the edges reversed, and it has the same paths read backwards. In particular $A$ is irreducible in the sense of @def:man-irreducible exactly when there is a path from each vertex to each vertex in our graph, and primitive when $A^m > 0$ for some $m$.
 
@@ -47,13 +47,13 @@ $$ N_n = \operatorname{tr} A^n . $$ {#eq:symb-trace}
 A point with $\sigma^n(s) = s$ is $s = \overline{s_0 \ldots s_{n-1}}$, by the proof of @thm:symb-shift. It lies in $\Sigma_A$ exactly when all its consecutive pairs are allowed: $A_{s_0 s_1} = \cdots = A_{s_{n-2} s_{n-1}} = 1$ and $A_{s_{n-1} s_0} = 1$. These are the closed walks $s_0 \to s_1 \to \cdots \to s_{n-1} \to s_0$ of $n$ edges. The number of closed walks from $i$ back to $i$ is $(A^n)_{ii}$, and the sum over $i$ is $\operatorname{tr} A^n$.
 :::
 
-For the golden mean shift, the traces of $A^n$ are $1, 3, 4, 7, 11, 18, 29$ for $n = 1, \ldots, 7$, the Lucas numbers, and the numbers of words are the Fibonacci numbers $W_n = F_{n+2}$: $2, 3, 5, 8, 13, \ldots$. The fixed point is $\overline{0}$, and the three points of period $2$ are $\overline{0}$, $\overline{01}$ and $\overline{10}$. By @eq:orb-divisor-sum there are $P_n = \sum_{d \mid n} \mu(n/d) \operatorname{tr} A^d$ points of prime period $n$.
+For the golden mean shift, the traces of $A^n$ are $1, 3, 4, 7, 11, 18, 29$ for $n = 1, \ldots, 7$, the Lucas numbers, and the numbers of words are the Fibonacci numbers $W_n = F_{n+2}$: $2, 3, 5, 8, 13, \ldots$. The fixed point is $\overline{0}$, and the three points of period $2$ are $\overline{0}$, $\overline{01}$ and $\overline{10}$. By @eq:orb-divisor-sum there are $P_n = \sum_{d \mid n} \mu_M(n/d) \operatorname{tr} A^d$ points of prime period $n$.
 
-The counts can be checked against a direct search, which lists all $N^n$ words and tests each pair. The search takes $N^n$ steps, while the powers of $A$ take $O(N^3 \log n)$ steps, or $O(N^3 n)$ by repeated multiplication.
+The counts can be checked against a direct search, which lists all $N^n$ words and tests each pair. The search takes about $n N^n$ steps. The powers of $A$ take $O(N^3 \log n)$ steps by repeated squaring, which is what the program does.
 
 ::: algorithm alg:symb-count (Words and periodic points of a subshift of finite type)
 1. input: an $N \times N$ matrix $A$ of $0$s and $1$s and a length $n \ge 1$
-2. compute $A^{n-1}$ and $A^n$ by repeated multiplication
+2. compute $A^{n-1}$ and $A^n$ by repeated squaring
 3. $W_n \leftarrow$ the sum of the entries of $A^{n-1}$, the allowed words of length $n$
 4. $N_n \leftarrow \operatorname{tr} A^n$, the points with $\sigma^n(s) = s$
 5. for small $n$, check: list all words $w$ of length $n$, count those with $A_{w_i w_{i+1}} = 1$ for $i < n - 1$, and among them those with $A_{w_{n-1} w_0} = 1$

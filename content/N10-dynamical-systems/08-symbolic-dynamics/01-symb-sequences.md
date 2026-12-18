@@ -66,7 +66,7 @@ Let $s \ne t$, and let $n$ be a place where they differ. The cylinder $U = [s_0 
 The statement about $h$ is @thm:tych-cantor-cube, together with @prop:cpt-cantor-digits: the sequences in $[w]$ go to the numbers of $C$ whose first $n$ ternary digits are $2 w_0, \ldots, 2 w_{n-1}$.
 :::
 
-By the same argument with the digits $0, 2, \ldots, 2N - 2$ in base $2N - 1$, the space $\Sigma_N$ is homeomorphic to a subset of $[0, 1]$ built like the Cantor set, by keeping $N$ equal intervals out of $2N - 1$ at each stage. A theorem of Brouwer says that every compact metric space that is totally disconnected and has no isolated points is homeomorphic to the Cantor set. So every $\Sigma_N$ is a copy of $C$. For $N = 4$ a direct homeomorphism writes each symbol in two binary digits (@exr:symb-distance).
+The same argument works with the digits $0, 2, \ldots, 2N - 2$ in base $2N - 1$. So $\Sigma_N$ is homeomorphic to a subset of $[0, 1]$ built like the Cantor set, by keeping $N$ equal intervals out of $2N - 1$ at each stage. A theorem of Brouwer says that every compact metric space that is totally disconnected and has no isolated points is homeomorphic to the Cantor set. So every $\Sigma_N$ is a copy of $C$. For $N = 4$ a direct homeomorphism writes each symbol in two binary digits (@exr:symb-distance).
 
 ::: check chk:symb-sequences
 1. Find $d(s, t)$ for $s = 0101\,0000\ldots$ and $t = 0110\,0000\ldots$ in $\Sigma_2$, both $0$ from the place $4$ on.

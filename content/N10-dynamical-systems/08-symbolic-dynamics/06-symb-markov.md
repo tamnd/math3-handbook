@@ -2,13 +2,13 @@
 title: Markov partitions
 ---
 
-For the logistic map beyond $4$ the coding was a conjugacy. For maps that keep the whole interval, such as the doubling map and the tent map, the coding is only a semiconjugacy: a few points have two names. This section codes a map by a partition of the interval whose pieces are mapped onto unions of pieces, and it shows the same idea for the cat map of the torus of Chapter 4.
+For the logistic map beyond $4$ the coding was a conjugacy. For maps that keep the whole interval, such as the doubling map and the tent map, the coding is only a semiconjugacy: a countable set of points, the dyadic rationals, has two names. This section codes a map by a partition of the interval whose pieces are mapped onto unions of pieces, and it shows the same idea for the cat map of the torus of Chapter 4.
 
 ## The doubling map
 
 Let $D(x) = 2x \bmod 1$ be the doubling map on the circle $\mathbb{R}/\mathbb{Z}$, and let
 $$ \pi(s) = \sum_{k = 0}^{\infty} \frac{s_k}{2^{k+1}} \bmod 1 $$
-for $s \in \Sigma_2$, the number with the binary digits $s_0 s_1 s_2 \ldots$. Then $\pi(\sigma(s)) = 2 \pi(s) - s_0 \equiv D(\pi(s)) \pmod 1$, which is @eq:orb-doubling-binary. The map $\pi$ is continuous, since sequences in one cylinder of length $n$ go to numbers within $2^{-n}$ of each other. It is onto, since every number has a binary expansion. It is one to one except at the dyadic rationals $j/2^m$, which have two expansions, such as $0111\ldots$ and $1000\ldots$ for $\frac12$, and at $0$, which is $\pi(\overline{0}) = \pi(\overline{1})$. So $\pi$ is a semiconjugacy from the shift on $\Sigma_2$ to $D$ in the sense of @def:orb-conjugacy, and not a conjugacy: the circle is connected and $\Sigma_2$ is not. The symbol $s_k$ records whether $D^k(x)$ lies in $[0, \frac12]$ or in $[\frac12, 1]$.
+for $s \in \Sigma_2$, the number with the binary digits $s_0 s_1 s_2 \ldots$. Then $\pi(\sigma(s)) = 2 \pi(s) - s_0 \equiv D(\pi(s)) \pmod 1$, which is @eq:orb-doubling-binary. The map $\pi$ is continuous, since sequences in one cylinder of length $n$ go to numbers within $2^{-n}$ of each other. It is onto, since every number has a binary expansion. It is one to one except at the dyadic rationals $j/2^m$ of the circle, which have two expansions, such as $0111\ldots$ and $1000\ldots$ for $\frac12$, and $\overline{0}$ and $\overline{1}$ for $0$. So $\pi$ is a semiconjugacy from the shift on $\Sigma_2$ to $D$ in the sense of @def:orb-conjugacy, and not a conjugacy: the circle is connected and $\Sigma_2$ is not. The symbol $s_k$ records whether $D^k(x)$ lies in $[0, \frac12]$ or in $[\frac12, 1]$.
 
 ## Markov partitions of the interval
 
@@ -28,7 +28,7 @@ Let $s \in \Sigma_M$ and $n \ge 0$. Put $K_n = J_{s_n}$, and for $k = n - 1, \ld
 Let $x \in [0, 1]$. Choose $s_0$ with $x \in J_{s_0}$. Once $s_n$ is chosen with $f^n(x) \in J_{s_n}$, the point $f^{n+1}(x)$ lies in $f(J_{s_n})$, a union of intervals $J_j$ with $M_{s_n j} = 1$, so we can choose $s_{n+1}$ among them with $f^{n+1}(x) \in J_{s_{n+1}}$. This gives $s \in \Sigma_M$ with $\pi(s) = x$. If the orbit of $x$ meets no $c_j$, each $f^n(x)$ lies inside exactly one $J_i$, so the choices are forced.
 :::
 
-For the tent map $T(x) = 1 - |2x - 1|$ with the points $0, \frac12, 1$, both intervals are mapped onto $[0, 1]$, the transition matrix has only $1$s, and $T$ is expanding with $c = 2$. So the full shift on two symbols is a semiconjugacy onto the tent map, and through @prop:orb-tent-logistic onto the logistic map with $\mu = 4$. The points $0, \frac12, \frac23, 1$ give a finer Markov partition, since $T(\frac12) = 1$, $T(1) = 0$ and $T(\frac23) = \frac23$. It is drawn in @fig:symb-markov.
+For the tent map $T(x) = 1 - |2x - 1|$ with the points $0, \frac12, 1$, both intervals are mapped onto $[0, 1]$, the transition matrix has only $1$s, and $T$ is expanding with $c = 2$. So the coding map $\pi$ is a semiconjugacy from the full shift on $\Sigma_2$ onto $T$, and through @prop:orb-tent-logistic onto the logistic map with $\mu = 4$. The points $0, \frac12, \frac23, 1$ give a finer Markov partition, since $T(\frac12) = 1$, $T(1) = 0$ and $T(\frac23) = \frac23$. It is drawn in @fig:symb-markov.
 
 ::: figure fig:symb-markov {fig=n10-symb-markov panels=2 width=1.0}
 A Markov partition of the tent map. (a) The graph of $T$ with the points $0, \frac12, \frac23, 1$ on both axes, which cut $[0, 1]$ into $J_1 = [0, \frac12]$, $J_2 = [\frac12, \frac23]$ and $J_3 = [\frac23, 1]$. Then $T(J_1) = J_1 \cup J_2 \cup J_3$, $T(J_2) = J_3$ and $T(J_3) = J_1 \cup J_2$. (b) The graph of the transition matrix $M$ of @eq:symb-tent-matrix.
@@ -48,7 +48,7 @@ The Markov partition of the cat map. (a) The squares $R_1$ and $R_2$, with sides
 
 The translates of $R_1$ and $R_2$ by $\mathbb{Z}^2$ tile the plane, so the two squares project to a partition of the torus. As @fig:symb-cat-markov shows, each image $A(R_i)$ crosses the projected rectangles $R_j$ in full strips from one side to the other along $u$, in $M_{ij}$ strips with
 $$ M = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix} . $$
-This is the Markov property in two dimensions: the images cross the pieces completely along the expanding direction. Coding a point by the sequence of strips that its orbit visits, forward and backward in time, gives a two-sided subshift of finite type on the five strips and a semiconjugacy onto the torus, one to one off the orbits of the boundaries [@adler1970]. The proof is the one of @prop:symb-markov-semiconjugacy in two directions, with nested rectangles in the place of nested intervals; Chapter 9 gives it for the horseshoe. The traces of $M^n$ are $\lambda^n + \lambda^{-n}$, while the cat map has $\lambda^n + \lambda^{-n} - 2$ points with $A^n x = x$; as for the tent map, the boundaries make the difference.
+This is the Markov property in two dimensions: the images cross the pieces completely along the expanding direction. Code a point by the sequence of strips that its orbit visits, forward and backward in time. This gives the two-sided edge shift of $M$ (@exr:symb-edge-shift), whose five edges label the five strips. It also gives a semiconjugacy onto the torus, one to one off the orbits of the boundaries [@adler1970]. The proof is the one of @prop:symb-markov-semiconjugacy in two directions, with nested rectangles in the place of nested intervals; Chapter 9 gives it for the horseshoe. The traces of $M^n$ are $\lambda^n + \lambda^{-n}$, while the cat map has $\lambda^n + \lambda^{-n} - 2$ points with $A^n x = x$; as for the tent map, the boundaries make the difference.
 
 ::: check chk:symb-markov
 1. Find the point $\pi(s)$ of the doubling map for $s = \overline{01}$, and check that $D$ maps it to $\pi(\overline{10})$.

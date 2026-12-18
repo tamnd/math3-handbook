@@ -27,7 +27,7 @@ Let $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$ be the matrix of the gold
 ::: exercise exr:symb-prime-six {level=2}
 1. Use @eq:orb-divisor-sum and @thm:symb-shift to find the number of points of prime period $6$ of the shift of $\Sigma_2$, and the number of their orbits.
 2. Do the same for the golden mean shift, with @thm:symb-trace.
-3. Show that the number of orbits of prime period $n$ in $\Sigma_2$ is $\frac1n \sum_{d \mid n} \mu(n/d) 2^d$, with the Möbius function $\mu$, and that this is the number of binary necklaces of length $n$ that are not a repetition of a shorter word.
+3. Show that the number of orbits of prime period $n$ in $\Sigma_2$ is $\frac1n \sum_{d \mid n} \mu_M(n/d) 2^d$, with the Möbius function $\mu_M$. Show that this is the number of binary necklaces of length $n$ that are not a repetition of a shorter word.
 :::
 
 ::: exercise exr:symb-not-mixing {level=2}
@@ -85,7 +85,7 @@ compute $W_n$ and $N_n$ for $n \le 12$ from the powers, and check them against `
 :::
 
 ::: exercise exr:symb-lean {level=2 lean=true}
-In Lean, define the matrix of the golden mean shift as `!![1, 1; 1, 0]` of type `Matrix (Fin 2) (Fin 2) ℕ`, and prove that the trace of its fifth power is $11$, the number of points of period $5$ of @exr:symb-golden-trace. Use `Matrix.trace`, and let `decide` evaluate the power.
+In Lean, define the matrix of the golden mean shift as `!![1, 1; 1, 0]` of type `Matrix (Fin 2) (Fin 2) ℕ`. Prove that the trace of its fifth power is $11$, the number of points of period $5$ of @exr:symb-golden-trace. Unfold the power with `pow_succ`, and then let `simp` with `Matrix.trace_fin_two` compute the entries.
 :::
 
 ::: exercise exr:symb-shift-proof {level=3}

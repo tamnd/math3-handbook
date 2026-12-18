@@ -11,7 +11,7 @@ The **shift map** $\sigma \colon \Sigma_N \to \Sigma_N$ deletes the first symbol
 $$ \sigma(s_0 s_1 s_2 \ldots) = s_1 s_2 s_3 \ldots . $$
 :::
 
-So $\sigma^n(s)_i = s_{i + n}$: the iterate $\sigma^n$ deletes the first $n$ symbols. The binary form @eq:orb-doubling-binary of the doubling map of Chapter 1 is the shift on $\Sigma_2$, read through the binary digits; @sec:symb-markov makes this precise. Through the homeomorphism $h$ of @prop:symb-cantor, the shift on $\Sigma_2$ becomes the map $g(x) = 3x \bmod 1$ on the Cantor set, as in @fig:symb-shift. Indeed, $h(\sigma(s)) = 3 h(s) - 2 s_0$.
+So $\sigma^n(s)_i = s_{i + n}$: the iterate $\sigma^n$ deletes the first $n$ symbols. The binary form @eq:orb-doubling-binary of the doubling map of Chapter 1 is the shift on $\Sigma_2$, read through the binary digits; @sec:symb-markov makes this precise. Through the homeomorphism $h$ of @prop:symb-cantor, the shift on $\Sigma_2$ becomes the map $g$ of the Cantor set with $g(x) = 3x$ on $[0, \frac13]$ and $g(x) = 3x - 2$ on $[\frac23, 1]$, as in @fig:symb-shift. Indeed, $h(\sigma(s)) = 3 h(s) - 2 s_0$.
 
 ::: figure fig:symb-shift {fig=n10-symb-shift panels=2 width=1.0}
 The shift on a sequence and on the Cantor set. (a) The sequence $s = 10110010\ldots$ and its image $\sigma(s) = 0110010\ldots$: every symbol moves one place to the left, and the first one is lost. (b) Through $h$ of @prop:symb-cantor, $\sigma$ becomes $g(x) = 3x \bmod 1$ on the Cantor set $C$, drawn over the $16$ intervals of the fourth stage of $C$. On $C \cap [0, \frac13]$ it is $y = 3x$, and on $C \cap [\frac23, 1]$ it is $y = 3x - 2$. Each interval of the third stage is the image of two intervals of the fourth, so $g$ is two to one.
@@ -33,7 +33,7 @@ For part 3, $\sigma^n(s) = s$ means $s_{i + n} = s_i$ for all $i$. Then $s$ is t
 
 Part 5 says that two different orbits separate by a fixed distance, a property called expansiveness. Part 1 says that they separate at most by the factor $2$ in one step. Points of $[s_0 \ldots s_{n-1}]$ stay within $2^{-(n-1-k)}$ of each other for $k < n$ steps, and then they can be anywhere. This is the sensitive dependence of the doubling map of Chapter 1, in symbols.
 
-By part 3 and @eq:orb-divisor-sum, the full shift on $\Sigma_2$ has $P_1 = 2$, $P_2 = 2$, $P_3 = 6$ and $P_4 = 12$ points of prime period $1, 2, 3, 4$. The two fixed points are $\overline{0}$ and $\overline{1}$, and the points of prime period $2$ are $\overline{01}$ and $\overline{10}$, which form one orbit. In general $P_n = \sum_{d \mid n} \mu(n/d) N^d$, with the Möbius function $\mu$.
+By part 3 and @eq:orb-divisor-sum, the full shift on $\Sigma_2$ has $P_1 = 2$, $P_2 = 2$, $P_3 = 6$ and $P_4 = 12$ points of prime period $1, 2, 3, 4$. The two fixed points are $\overline{0}$ and $\overline{1}$, and the points of prime period $2$ are $\overline{01}$ and $\overline{10}$, which form one orbit. In general $P_n = \sum_{d \mid n} \mu_M(n/d) N^d$, with the Möbius function $\mu_M$.
 
 ## A dense orbit
 

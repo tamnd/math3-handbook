@@ -28,7 +28,7 @@ a nonempty closed interval, and $f^n$ maps it onto $[0, 1]$. The $2^n$ intervals
 By induction on $n$. For $n = 1$ the interval $I_{w_0} = g_{w_0}([0, 1])$ is mapped onto $[0, 1]$ by $f$. For a longer word $w = w_0 w'$, a point $x$ lies in $I_w$ exactly when $x \in I_{w_0}$ and $f(x) \in I_{w'}$, that is, $x = g_{w_0}(y)$ with $y \in I_{w'}$. So $I_w = g_{w_0}(I_{w'})$, a closed interval since $g_{w_0}$ is a homeomorphism onto its image, and $f^n = f^{n-1} \circ f$ maps it onto $f^{n-1}(I_{w'}) = [0, 1]$. Two different words of length $n$ first differ at some place $k$, and then their points have $f^k(x)$ in the disjoint sets $I_0$ and $I_1$. The inclusion $I_{wj} \subseteq I_w$ is the definition.
 :::
 
-@fig:symb-logistic-cantor shows the first four stages for $\mu = 5$. The order of the intervals $I_w$ along the line is not the order of the binary numbers $w$, because $g_1$ reverses the orientation: of the two subintervals of $I_1$, the one in $I_{10}$ lies to the right.
+@fig:symb-logistic-cantor shows the first four stages for $\mu = 5$. The order of the intervals $I_w$ along the line is not the order of the binary numbers $w$, because $g_1$ reverses the orientation. Of the two subintervals of $I_1$, the one in $I_{10}$ lies to the right.
 
 ::: figure fig:symb-logistic-cantor {fig=n10-symb-logistic-cantor panels=2 width=1.0}
 The set $\Lambda$ for $\mu = 5$, with $a = 0.2764$. (a) The graph of $f^2$ over $\Lambda_1$, cut at the height $1$: four steep branches, each of which maps an interval $I_w$ with $w$ of length $2$ onto $[0, 1]$. (b) The stages $\Lambda_n$ for $n = 1, \ldots, 4$, with $2^n$ intervals each. Here $|f'| \ge \sqrt5$ on $\Lambda_1$, and the intervals of $\Lambda_n$ have lengths at most $a \cdot 5^{-(n-1)/2}$.
@@ -90,7 +90,7 @@ for k := len(s) - 1; k >= 0; k-- {
 return lo, hi
 ```
 
-The itinerary in floating point is reliable only for a limited number of steps: by @eq:symb-expansion the error of $f^k(x)$ grows like $c^k$, so in double precision about $52 \log 2/\log c$ symbols are correct, $89$ for $\mu = 4.5$. The way back has no such limit, since the branches $g_j$ contract.
+The itinerary in floating point is reliable only for a limited number of steps. By @eq:symb-expansion the error of $f^k(x)$ grows like $c^k$, so in double precision at most about $52 \log 2/\log c$ symbols are correct, $89$ for $\mu = 4.5$. Since $c$ is only a lower bound for $|f'|$, the true count is smaller, about $33$ for $\mu = 4.5$. The way back has no such limit, since for $c > 1$ the branches $g_j$ contract.
 
 ::: check chk:symb-logistic
 1. For $\mu = 4.5$, find $a$, and check that $I_0 = [0, \frac13]$ and $I_1 = [\frac23, 1]$.
