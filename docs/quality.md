@@ -43,7 +43,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | --- | --- | --- |
 | C001 | Each bold term is the term of a concept whose home is that section | fault |
 | C002 | Each concept homed in a volume has its bold term at its home and is in the `concepts` of its chapter; a home that is not written yet is a warning | fault, warning |
-| C003 | No concept used with `[[...]]` before its home in the reading order, unless marked forward | fault |
+| C003 | No concept used with `[[...]]` before its home in the same volume, unless marked forward; a prerequisite volume counts as read first wherever it stands in series.yaml | fault |
 | C004 | The prerequisites of a chapter in the text match the concept graph | planned |
 | C005 | The concept graph has no cycle, and each prerequisite concept exists | fault |
 | C006 | A volume uses only concepts from itself and its prerequisite volumes (forward references excepted), and no reference names a Link section | fault |
