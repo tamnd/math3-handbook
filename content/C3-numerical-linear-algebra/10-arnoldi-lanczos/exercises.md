@@ -42,7 +42,7 @@ Prove @prop:arn-ritz-interlace with @cor:man-interlacing. Why are the inequaliti
 ::: exercise exr:arn-kaniel-paige-vector {level=3}
 In the setting of @thm:arn-kaniel-paige, let $y = p(A) v_1$ with the polynomial $p$ of the proof.
 
-1. Show that $\tan \angle(y, u_1) \le \tan \phi_1 / T_{k - 1}(1 + 2 \gamma)$. So $\mathcal{K}_k(A, v_1)$ contains a vector this close to $u_1$.
+1. Show that $\tan \angle(y, u_1) \le \tan \phi_1 / C_{k - 1}(1 + 2 \gamma)$. So $\mathcal{K}_k(A, v_1)$ contains a vector this close to $u_1$.
 2. Evaluate the bound for $A = \operatorname{diag}(1, \dots, 100)$, $v_1$ with equal entries and $k = 30$.
 3. Show that $\lambda_1 - y^{\mathsf T} A y / y^{\mathsf T} y \le (\lambda_1 - \lambda_n) \tan^{2} \angle(y, u_1)$, and recover @eq:arn-kaniel-paige.
 :::

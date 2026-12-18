@@ -2278,6 +2278,8 @@ symbols:
     local:
       - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
         scope: A2/06-jordan-form
+      - scope: C3/10-arnoldi-lanczos
+        meaning: the Chebyshev polynomial C_k = T_k of degree k, renamed because T_k is the Lanczos matrix
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates

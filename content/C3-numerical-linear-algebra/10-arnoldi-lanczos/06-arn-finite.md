@@ -41,7 +41,7 @@ By @prop:arn-residual, $\beta_k \lvert s_{ki} \rvert$ is the residual of the Rit
 
 ## Ghost eigenvalues
 
-When $v_{k + 1}$ has a large component along a converged Ritz vector $y_1 \approx u_1$, the process works as if it had a new start vector with a component along $u_1$, and it finds $\lambda_1$ again. A Ritz value that converges to an eigenvalue for which an earlier Ritz value has already converged is a **ghost eigenvalue**. In exact arithmetic it cannot occur, since the Ritz values of a symmetric tridiagonal matrix with positive $\beta_j$ are distinct.
+When $v_{k + 1}$ has a large component along a converged Ritz vector $y_1 \approx u_1$, the process works as if it had a new start vector with a component along $u_1$, and it finds $\lambda_1$ again. A Ritz value that converges to an eigenvalue for which an earlier Ritz value has already converged is a **ghost eigenvalue**. In exact arithmetic it cannot occur. The space $\mathcal{K}_k$ holds only one direction of each eigenspace, and by interlacing the $i$-th Ritz value is at most the $i$-th distinct eigenvalue that $v_1$ sees, so $\theta_2$ stays below $\lambda_2$.
 
 @fig:arn-ghosts shows the ghosts for the diagonal matrix of Strakoš of order 30, with the entries
 $$ \lambda_i = 0.1 + \frac{i - 1}{29} (100 - 0.1) \, 0.9^{30 - i} , \qquad i = 1, \dots, 30 . $$
@@ -57,11 +57,11 @@ The ghosts do not make the eigenvalues wrong. Paige [@paige1980] proved that a R
 
 There are three remedies. They differ in what they keep orthogonal and in what they cost.
 
-- Full reorthogonalization orthogonalizes $w$ against all earlier vectors, as the Arnoldi process does. With two passes of Gram-Schmidt it keeps $\lVert V_k^{\mathsf T} V_k - I \rVert$ near $\varepsilon_{\mathrm{mach}}$, at the cost $2 n k^{2}$ flops and the storage of $V_k$ of @sec:arn-arnoldi.
+- Full reorthogonalization orthogonalizes $w$ against all earlier vectors, as the Arnoldi process does. With two passes of Gram-Schmidt it keeps $\lVert V_k^{\mathsf T} V_k - I \rVert$ near $\varepsilon_{\mathrm{mach}}$, at the cost of about $4 n k^{2}$ flops (two passes of $2 n k^{2}$) and the storage of $V_k$ of @sec:arn-arnoldi.
 - **Selective reorthogonalization**, due to Parlett and Scott [@parlettscott1979], orthogonalizes $w$ only against the Ritz vectors that have converged, those with $\beta_k \lvert s_{ki} \rvert \le \sqrt{\varepsilon_{\mathrm{mach}}} \lVert T_k \rVert$. By @eq:arn-paige these are the only directions in which the new vector can lose orthogonality. The Ritz vectors are formed only when they converge.
 - Partial reorthogonalization, due to Simon [@simon1984], estimates the inner products $v_i^{\mathsf T} v_{k + 1}$ by a recurrence derived from part 1 of @thm:arn-paige. When an estimate passes $\sqrt{\varepsilon_{\mathrm{mach}}}$, it orthogonalizes against the earlier Lanczos vectors. Simon proved that this semi-orthogonality is enough: the Ritz values are then as accurate as with full reorthogonalization.
 
-The Go function `Lanczos` has the modes `None`, `Full` and `Selective`. The test `TestDiagHundred` runs 99 steps on $\operatorname{diag}(1, \dots, 100)$ from the vector of ones. With `None` the largest entry of $V^{\mathsf T} V - I$ exceeds 0.1, with `Full` it is below $10^{-13}$, and with `Selective` it is below $10^{-6}$ after a few orthogonalizations against Ritz vectors. @exr:arn-compute-laplacian compares the modes on the 5-point matrix.
+The Go function `Lanczos` has the modes `None`, `Full` and `Selective`. The test `TestDiagHundred` runs 99 steps on $\operatorname{diag}(1, \dots, 100)$ from the vector of ones. With `None` the largest entry of $V^{\mathsf T} V - I$ exceeds 0.1, with `Full` it is below $10^{-13}$, and with `Selective` it is below $10^{-6}$, with each new vector orthogonalized against the Ritz vectors that have converged. @exr:arn-compute-laplacian compares the modes on the 5-point matrix.
 
 ::: check chk:arn-finite
 1. After $k$ steps a Ritz pair has the residual $10^{-10}$, and $\lVert A \rVert = 8$. About how large can the component of $v_{k + 1}$ along its Ritz vector be, by @eq:arn-paige with $c = 1$?

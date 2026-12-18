@@ -63,7 +63,7 @@ The right side is the Gauss rule with $k$ nodes for the spectral measure @eq:arn
 :::
 
 ::: proof
-The proof of @thm:arn-minimal, with $H_k = T_k$, shows that $A^{a} v_1 = V_k T_k^{a} e_1$ for $a \le k - 1$, and that $A^{k} v_1 = V_k T_k^{k} e_1 + c \, v_{k + 1}$ with $v_{k + 1} \perp V_k$. Let $m \le 2k - 1$, and write $m = a + b$ with $0 \le a \le k - 1$ and $0 \le b \le k$. Then
+The proof of @thm:arn-minimal, with $H_k = T_k$, shows that $A^{a} v_1 = V_k T_k^{a} e_1$ for $a \le k - 1$, and that $A^{k} v_1 = V_k T_k^{k} e_1 + c \, v_{k + 1}$ with $v_{k + 1} \perp V_k$ (if $\beta_k = 0$, take $c = 0$). Let $m \le 2k - 1$, and write $m = a + b$ with $0 \le a \le k - 1$ and $0 \le b \le k$. Then
 $$ v_1^{\mathsf T} A^{m} v_1 = (A^{a} v_1)^{\mathsf T} (A^{b} v_1) = e_1^{\mathsf T} T_k^{a} V_k^{\mathsf T} \bigl( V_k T_k^{b} e_1 + c' v_{k + 1} \bigr) = e_1^{\mathsf T} T_k^{m} e_1 , $$
 where $c' = 0$ unless $b = k$. Both sides of @eq:arn-gauss are linear in $p$, so the first equation holds. For the second, $e_1^{\mathsf T} p(T_k) e_1 = e_1^{\mathsf T} S p(\Theta) S^{\mathsf T} e_1 = \sum_i s_{1i}^{2} p(\theta_i)$.
 

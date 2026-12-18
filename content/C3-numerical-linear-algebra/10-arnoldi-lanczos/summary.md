@@ -19,3 +19,4 @@ title: Summary
 | $H_k$ | the $k \times k$ upper Hessenberg matrix $V_k^{\mathsf T} A V_k$ | @sec:arn-arnoldi |
 | $\theta_i$ | a Ritz value, an eigenvalue of $H_k$ or $T_k$ | @sec:arn-ritz |
 | $T_k$ | the Lanczos matrix, symmetric tridiagonal with the $\alpha_j$ and $\beta_j$ | @sec:arn-lanczos |
+| $C_k$ | the Chebyshev polynomial of degree $k$, written $T_k$ in C1 | @sec:arn-convergence |
