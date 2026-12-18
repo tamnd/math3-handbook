@@ -96,7 +96,7 @@ $$ h(k + 1) - h(k) = (k + 1) u_{k+1} - u_{k+1} - k u_k = k (u_{k+1} - u_k) \le 0
 so $h$ is nonincreasing, and the $k$ with $h(k) > 0$ are $1, \dots, k^*$. Let $\tau = (S_{k^*} - 1)/k^*$. Then $h(k^*) > 0$ gives $u_{k^*} > \tau$. If $k^* < n$, then $h(k^* + 1) \le 0$ gives $k^* u_{k^*+1} \le S_{k^*} - 1$, that is, $u_{k^*+1} \le \tau$. So exactly the $k^*$ largest coordinates exceed $\tau$, and $g(\tau) = S_{k^*} - k^* \tau = 1$.
 :::
 
-For $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ and $P(y) = (\frac13, \frac13, \frac13)$. The rule appeared in a paper of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974].
+For $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ and $P(y) = (\frac13, \frac13, \frac13)$. For $y = (0.5, 1.5, -1)$, $k^* = 1$, $\tau = \frac12$ and $P(y) = (0, 1, 0)$. The rule appeared in a paper of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974].
 
 ::: algorithm alg:cvxs-project-simplex (The projection onto the standard simplex by sorting)
 1. sort the coordinates of $y$ into $u_1 \ge \dots \ge u_n$; $S \leftarrow 0$
