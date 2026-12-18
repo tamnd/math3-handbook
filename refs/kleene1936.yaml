@@ -1,0 +1,12 @@
+key: kleene1936
+type: article
+authors: [S. C. Kleene]
+last_names: [Kleene]
+title: General recursive functions of natural numbers
+venue: Mathematische Annalen
+volume: 112
+pages: 727-742
+year: 1936
+doi: 10.1007/BF01565439
+open: false
+note: Introduces the minimization operator into the definition of the recursive functions and proves the normal form theorem, that every general recursive function is obtained from primitive recursive functions by one minimization.

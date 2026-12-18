@@ -1,0 +1,10 @@
+key: yoneda1954
+type: article
+authors: [Nobuo Yoneda]
+title: On the homology theory of modules
+venue: Journal of the Faculty of Science, University of Tokyo, Section I
+volume: 7
+year: 1954
+pages: 193-227
+open: false
+note: Studies the groups Ext of modules by classes of extensions, without resolutions. The lemma that carries Yoneda's name appeared in this setting, for the functors of modules to abelian groups.

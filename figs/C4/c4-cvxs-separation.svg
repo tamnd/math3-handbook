@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.29pt" height="176.29pt" viewBox="0 0 176.29 176.29">
-<!-- figure c4-cvxs-separation from figs/C4/c4-cvxs-separation.py, function separation; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-separation", "source": "figs/C4/c4-cvxs-separation.py", "function": "separation", "labels": [], "sha256": "86353c7d1f7e8ee9a127fe1a9f87a98e00c516fac2f8523ffdb073c05b253cc4", "alt": "A tinted unit disc C and an accent point y = (2.4, 1.8) outside it. A segment joins y to its nearest point P(y) = (0.8, 0.6) on the circle. A line through the midpoint (1.6, 1.2) of the segment meets it at a right angle and is labelled &lt;a, x&gt; = 4; the disc lies on one side of the line and y on the other."}</metadata>
+<!-- figure c4-cvxs-separation from figs/C4/c4-cvxs-separation.py, function separation; fig:cvxs-separation -->
+<metadata id="m3-figure">{"name": "c4-cvxs-separation", "source": "figs/C4/c4-cvxs-separation.py", "function": "separation", "labels": ["fig:cvxs-separation"], "sha256": "86353c7d1f7e8ee9a127fe1a9f87a98e00c516fac2f8523ffdb073c05b253cc4", "alt": "A tinted unit disc C and an accent point y = (2.4, 1.8) outside it. A segment joins y to its nearest point P(y) = (0.8, 0.6) on the circle. A line through the midpoint (1.6, 1.2) of the segment meets it at a right angle and is labelled &lt;a, x&gt; = 4; the disc lies on one side of the line and y on the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

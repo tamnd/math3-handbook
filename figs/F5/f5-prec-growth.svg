@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="179.08pt" viewBox="0 0 372.58 179.08">
-<!-- figure f5-prec-growth from figs/F5/f5-prec-growth.py, function growth; no label -->
-<metadata id="m3-figure">{"name": "f5-prec-growth", "source": "figs/F5/f5-prec-growth.py", "function": "growth", "labels": [], "sha256": "442aa3228274a733fad0980fdc745a30e9af91701096a47c05dfc6b510475ee9", "alt": "A plot of log base 2 of A(m, n) against n from 0 to 12, for m = 0, 1, 2, 3. Rows 0, 1 and 2 rise slowly to below 5; row 3 is nearly a straight line from about 2.3 to 15. Two points for row 4 at n = 0 and 1, at heights 3.7 and 16, with an arrow up at n = 2."}</metadata>
+<!-- figure f5-prec-growth from figs/F5/f5-prec-growth.py, function growth; fig:prec-growth -->
+<metadata id="m3-figure">{"name": "f5-prec-growth", "source": "figs/F5/f5-prec-growth.py", "function": "growth", "labels": ["fig:prec-growth"], "sha256": "0b390fd89a08f40e578fa4d51082cb5cf8b744b37774579b0b1c026ebd053d3c", "alt": "A plot of log base 2 of A(m, n) against n from 0 to 12, for m = 0, 1, 2, 3. Rows 0, 1 and 2 rise slowly to below 5; row 3 is nearly a straight line from about 2.3 to 15. Two points for row 4 at n = 0 and 1, at heights 3.7 and 16, with an arrow up at n = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

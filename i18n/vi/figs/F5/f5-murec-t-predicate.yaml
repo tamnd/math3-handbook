@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-murec-t-predicate.py in Vietnamese.
+'$T_2(e, (1, 0), s) \text{ holds, and } U(s) = 1$': '$T_2(e, (1, 0), s) \text{ đúng, và } U(s) = 1$'
+'$s = \operatorname{code}(7502, 2413, 3318, 3159, 3399, 3648) = 104118775254\ldots164599\quad (210 \text{ digits})$': '$s = \operatorname{code}(7502, 2413, 3318, 3159, 3399, 3648) = 104118775254\ldots164599\quad (210 \text{ chữ số})$'
+'$\mathrm{dec}(1, 4)$': '$\mathrm{dec}(1, 4)$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\mathrm{dec}(3, 1)$': '$\mathrm{dec}(3, 1)$'
+'$\mathrm{dec}(2, 7)$': '$\mathrm{dec}(2, 7)$'

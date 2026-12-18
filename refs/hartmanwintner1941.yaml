@@ -1,0 +1,12 @@
+key: hartmanwintner1941
+type: article
+authors: [Philip Hartman, Aurel Wintner]
+title: On the law of the iterated logarithm
+journal: American Journal of Mathematics
+volume: 63
+number: 1
+pages: 169-176
+year: 1941
+doi: 10.2307/2371287
+open: false
+note: Proves the law of the iterated logarithm for independent identically distributed variables with a finite variance.

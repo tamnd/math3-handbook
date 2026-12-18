@@ -1,0 +1,12 @@
+key: carsonhigham2018
+type: article
+authors: [Erin Carson, Nicholas J. Higham]
+title: Accelerating the solution of linear systems by iterative refinement in three precisions
+journal: SIAM Journal on Scientific Computing
+volume: 40
+number: 2
+year: 2018
+pages: A817-A847
+doi: 10.1137/17M1140819
+open: false
+note: Iterative refinement with the factorization, the working precision and the residual in three precisions, with the corrections by LU or by GMRES.

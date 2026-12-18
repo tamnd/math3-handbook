@@ -97,7 +97,7 @@ Trong phần 3, một biến cố của $\sigma(X_{n+1}, \ldots)$ có dạng $\{
 1. Với mỗi $m$, $\limsup_n X_n = \limsup_{n \ge m} X_n$ đo được đối với $\sigma(X_m, X_{m+1}, \ldots)$. Với các trung bình, $S_n / n = S_{m-1} / n + (S_n - S_{m-1}) / n$, và số hạng thứ nhất dần tới $0$, vì $S_{m-1}$ hữu hạn. Vậy $\limsup_n S_n / n = \limsup_n (S_n - S_{m-1}) / n$, và biến này đo được đối với $\sigma(X_m, X_{m+1}, \ldots)$.
 2. Chứng minh tương tự vẫn đúng, vì $S_{m-1} / \sqrt{n} \to 0$.
 3. Lấy $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Khi đó $\limsup_n S_n = X_1$, trong khi σ-đại số đuôi là tầm thường, nên $X_1$ không phải là một biến đuôi. Trong trường hợp tổng quát, một hoán vị hữu hạn giữ nguyên $S_n$ với $n$ lớn, nên mỗi biến cố $\{\limsup_n S_n > a\}$ có dạng $\{X \in B\}$ với một tập đối xứng $B$, và nó khả hoán.
-4. Với các bước i.i.d., @prop:indep-tail-constant làm cho các biến của phần 1 và phần 2 là hằng số hầu chắc chắn. @thm:indep-hewitt-savage làm cho $\limsup_n S_n$ là hằng số hầu chắc chắn, như trong @prop:indep-walk-return-01.
+4. Với các bước độc lập cùng phân phối, @prop:indep-tail-constant làm cho các biến của phần 1 và phần 2 là hằng số hầu chắc chắn. @thm:indep-hewitt-savage làm cho $\limsup_n S_n$ là hằng số hầu chắc chắn, như trong @prop:indep-walk-return-01.
 :::
 
 ::: solution exr:indep-max-cut
@@ -158,9 +158,9 @@ Chứng minh của @thm:indep-hewitt-savage xấp xỉ biến cố bằng một 
 
 Với các bit, định lý de Finetti, mà Hewitt và Savage mở rộng, phát biểu như sau. Nếu $X_1, X_2, \ldots$ là một dãy bit khả hoán thì có một phân phối $\mu$ trên $[0, 1]$ với
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \int_0^1 \theta^{s} (1 - \theta)^{n - s} \, \mu(d\theta), \quad s = x_1 + \cdots + x_n , $$
-với mọi $n$ và mọi $x \in \{0, 1\}^n$. Vậy khi biết một tham số ngẫu nhiên $\Theta$ có phân phối $\mu$, dãy là i.i.d.
+với mọi $n$ và mọi $x \in \{0, 1\}^n$. Vậy khi biết một tham số ngẫu nhiên $\Theta$ có phân phối $\mu$, dãy là độc lập cùng phân phối.
 
-Với $X_n = B$, trong đó $B$ là một bit cân đối, dãy là khả hoán, và $\mu$ đặt $\frac12$ tại $0$ và $\frac12$ tại $1$. Tập $\{x : x_n = 1 \text{ với mọi } n\}$ đối xứng, và biến cố tương ứng $\{B = 1\}$ có xác suất $\frac12$. Với bình Pólya, bắt đầu với một bi đỏ và một bi đen và thêm một bi cùng màu với bi được rút, $\mu$ là phân phối đều. Biến cố giới hạn của tỉ lệ các lần rút được bi đỏ không vượt quá $\frac12$ là khả hoán, và xác suất của nó bằng $\frac12$. Vậy một dãy khả hoán không i.i.d. có thể có các biến cố khả hoán với xác suất nằm ngặt giữa $0$ và $1$.
+Với $X_n = B$, trong đó $B$ là một bit cân đối, dãy là khả hoán, và $\mu$ đặt $\frac12$ tại $0$ và $\frac12$ tại $1$. Tập $\{x : x_n = 1 \text{ với mọi } n\}$ đối xứng, và biến cố tương ứng $\{B = 1\}$ có xác suất $\frac12$. Với bình Pólya, bắt đầu với một bi đỏ và một bi đen và thêm một bi cùng màu với bi được rút, $\mu$ là phân phối đều. Biến cố giới hạn của tỉ lệ các lần rút được bi đỏ không vượt quá $\frac12$ là khả hoán, và xác suất của nó bằng $\frac12$. Vậy một dãy khả hoán không độc lập cùng phân phối có thể có các biến cố khả hoán với xác suất nằm ngặt giữa $0$ và $1$.
 :::
 
 ::: solution exr:indep-longest-run-compute

@@ -1,0 +1,9 @@
+# The labels of figs/A5/a5-cgal-quartic-table.py in Vietnamese.
+'$f\text{ irreducible};\ R,\ \Delta$': '$f\text{ bất khả quy};\ R,\ \Delta$'
+'$\text{no rational root of }R$': '$R\text{ không có nghiệm hữu tỉ}$'
+'$\text{3 rational roots of }R$': '$R\text{ có 3 nghiệm hữu tỉ}$'
+'$\text{1 rational root of }R$': '$R\text{ có 1 nghiệm hữu tỉ}$'
+'$\Delta\text{ not a square}$': '$\Delta\text{ không là bình phương}$'
+'$\Delta\text{ a square}$': '$\Delta\text{ là bình phương}$'
+'$f\text{ factors over }\mathbb{Q}(\sqrt{\Delta})$': '$f\text{ khả quy trên }\mathbb{Q}(\sqrt{\Delta})$'
+'$\text{otherwise}$': '$\text{trường hợp khác}$'

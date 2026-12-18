@@ -1,0 +1,13 @@
+# The labels of figs/F5/f5-murec-compile.py in Vietnamese.
+'line of the macro program': 'dòng của chương trình macro'
+'instructions': 'các lệnh'
+'share of the 583 instructions': 'phần trong 583 lệnh'
+'$1 \text{ to } 23$': '$1 \text{ tới } 23$'
+'$25 \text{ to } 571$': '$25 \text{ tới } 571$'
+'$574 \text{ to } 582$': '$574 \text{ tới } 582$'
+'$5\quad \mathrm{goto}\ 2$': '$5\quad \mathrm{goto}\ 2$'
+'Line 3 calls the step, whose program itself calls the program for addition.': 'Dòng 3 gọi bước, chương trình của bước này lại gọi chương trình cho phép cộng.'
+'$2\quad \mathrm{dec}(2, 6)$': '$2\quad \mathrm{dec}(2, 6)$'
+'$4\quad \mathrm{inc}(3)$': '$4\quad \mathrm{inc}(3)$'
+'$6\quad \mathrm{copy}(4, 0)$': '$6\quad \mathrm{copy}(4, 0)$'
+'$7\quad \mathrm{halt}$': '$7\quad \mathrm{halt}$'

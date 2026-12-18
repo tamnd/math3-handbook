@@ -1,0 +1,12 @@
+key: bunchparlett1971
+type: article
+authors: [James R. Bunch, Beresford N. Parlett]
+title: Direct methods for solving symmetric indefinite systems of linear equations
+journal: SIAM Journal on Numerical Analysis
+volume: 8
+number: 4
+year: 1971
+pages: 639-655
+doi: 10.1137/0708060
+open: false
+note: The LDLᵀ factorization with pivots of order 1 and 2 chosen by a search of the whole active block.

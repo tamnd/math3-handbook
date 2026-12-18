@@ -1,0 +1,11 @@
+key: moreau1965
+type: article
+authors: [Jean-Jacques Moreau]
+title: Proximité et dualité dans un espace hilbertien
+journal: Bulletin de la Société Mathématique de France
+volume: 93
+year: 1965
+pages: 273-299
+doi: 10.24033/bsmf.1625
+open: true
+note: In French. Moreau studies conjugate functions, subgradients and the proximal map of a convex function in a Hilbert space.

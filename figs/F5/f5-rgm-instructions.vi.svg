@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="95.31pt" viewBox="0 0 378.07 95.31">
 <!-- figure f5-rgm-instructions from figs/F5/f5-rgm-instructions.py, function instructions; fig:rgm-instructions -->
-<metadata id="m3-figure">{"name": "f5-rgm-instructions", "source": "figs/F5/f5-rgm-instructions.py", "function": "instructions", "labels": ["fig:rgm-instructions"], "sha256": "9086fb649861441ee880f10b94305e6345ca7dd9e9d6adac12aa9ddfc4b0ff4b", "alt": "Three panels. Left: a box inc(r) at place j, with one arrow down to place j + 1 labelled R_r plus 1. Middle: a box dec(r, k) at place j with two arrows, one down to j + 1 labelled R_r greater than 0, subtract 1, and one to the right to k labelled R_r equal to 0. Right: a box halt with no arrow out, labelled stop."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-instructions", "source": "figs/F5/f5-rgm-instructions.py", "function": "instructions", "labels": ["fig:rgm-instructions"], "sha256": "59d6bbe269a6cbe143207fa4a9b0077f87c80eaa42a1c5a5c0e8561d0f4ffe41", "alt": "Three panels. Left: a box inc(r) at place j, with one arrow down to place j + 1 labelled R_r plus 1. Middle: a box dec(r, k) at place j with two arrows, one down to j + 1 labelled R_r greater than 0, subtract 1, and one to the right to k labelled R_r equal to 0. Right: a box halt with no arrow out, labelled stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

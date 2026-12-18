@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.4pt" height="182.22pt" viewBox="0 0 186.4 182.22">
-<!-- figure c4-cvxs-supporting from figs/C4/c4-cvxs-supporting.py, function supporting; no label -->
-<metadata id="m3-figure">{"name": "c4-cvxs-supporting", "source": "figs/C4/c4-cvxs-supporting.py", "function": "supporting", "labels": [], "sha256": "6aaf4524dfa127bf48d59de6f7d7ab5e7daca22db200b39991a0d0f3768fc9e9", "alt": "A tinted convex set C: a disc with its right side cut off by a vertical line, which leaves two corners. At the upper corner three dashed accent lines pass through the corner and touch C there. At the leftmost point of C, where the boundary is smooth, one ink line, the tangent, touches C."}</metadata>
+<!-- figure c4-cvxs-supporting from figs/C4/c4-cvxs-supporting.py, function supporting; fig:cvxs-supporting -->
+<metadata id="m3-figure">{"name": "c4-cvxs-supporting", "source": "figs/C4/c4-cvxs-supporting.py", "function": "supporting", "labels": ["fig:cvxs-supporting"], "sha256": "6aaf4524dfa127bf48d59de6f7d7ab5e7daca22db200b39991a0d0f3768fc9e9", "alt": "A tinted convex set C: a disc with its right side cut off by a vertical line, which leaves two corners. At the upper corner three dashed accent lines pass through the corner and touch C there. At the leftmost point of C, where the boundary is smooth, one ink line, the tangent, touches C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

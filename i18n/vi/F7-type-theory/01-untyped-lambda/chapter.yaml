@@ -1,0 +1,9 @@
+title: "Phép tính λ không định kiểu"
+budget: 24
+concepts: [pure-lambda-term, capture-avoiding-substitution, de-bruijn-index, eta-reduction, beta-eta-conversion, weakly-normalizing, strongly-normalizing, diamond-property, confluent-relation, complete-development]
+figures: [f7-ulc-opening, f7-ulc-tree, f7-ulc-capture, f7-ulc-de-bruijn, f7-ulc-omega, f7-ulc-diamond, f7-ulc-development, f7-ulc-triangle, f7-ulc-strategies]
+sources: [church1932, church1936a, church1941, churchrosser1936, kleenerosser1935, turing1937, curry1958, debruijn1972, takahashi1995, barendregt1984, hindley2008, demoura2021, mathlib2026]
+source: content/F7-type-theory/01-untyped-lambda/chapter.yaml
+source_hash: "95c156be"
+translator: agent
+reviewed_by: ""

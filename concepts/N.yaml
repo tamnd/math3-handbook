@@ -6555,6 +6555,7 @@
     vi: hàm dịch chuyển
   forms:
     en: [displacement]
+    vi: [độ dịch chuyển]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [poincare-map]
   mathlib: none
@@ -6573,6 +6574,7 @@
     vi: rẽ nhánh trên tới hạn
   forms:
     en: [supercritical, supercritical bifurcations]
+    vi: [trên tới hạn]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [first-lyapunov-coefficient]
   mathlib: none
@@ -6582,6 +6584,7 @@
     vi: rẽ nhánh dưới tới hạn
   forms:
     en: [subcritical, subcritical bifurcations]
+    vi: [dưới tới hạn]
   home: N10/05-bifurcations/04-bif-hopf
   prerequisites: [first-lyapunov-coefficient]
   mathlib: none
@@ -6600,6 +6603,7 @@
     vi: rẽ nhánh nhân đôi chu kỳ
   forms:
     en: [flip bifurcations, period-doubling bifurcation, period-doubling bifurcations]
+    vi: [rẽ nhánh lật]
   home: N10/05-bifurcations/05-bif-flip
   prerequisites: [bifurcation, periodic-point]
   mathlib: none
@@ -6618,6 +6622,7 @@
     vi: cộng hưởng mạnh
   forms:
     en: [strong resonances]
+    vi: [các cộng hưởng mạnh]
   home: N10/05-bifurcations/06-bif-neimark-sacker
   prerequisites: [neimark-sacker-bifurcation]
   mathlib: none
@@ -6627,6 +6632,7 @@
     vi: rẽ nhánh toàn cục
   forms:
     en: [global bifurcations, global]
+    vi: [toàn cục]
   home: N10/05-bifurcations/07-bif-global
   prerequisites: [bifurcation, periodic-orbit]
   mathlib: none
@@ -6657,3 +6663,121 @@
   home: N10/05-bifurcations/07-bif-global
   prerequisites: [global-bifurcation]
   mathlib: none
+- id: lp-norm
+  term:
+    en: $L^p$ norm
+    vi: chuẩn $L^p$
+  forms:
+    en: [$L^p$ norms]
+    vi: [các chuẩn $L^p$]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [lebesgue-integral, measure-space]
+  mathlib: MeasureTheory.eLpNorm
+- id: essential-supremum
+  term:
+    en: essential supremum
+    vi: cận trên cốt yếu
+  forms:
+    en: [essential suprema, ess sup]
+    vi: [các cận trên cốt yếu]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [null-set-of-measure, measurable-function]
+  mathlib: essSup
+- id: lp-space
+  term:
+    en: $L^p$ space
+    vi: không gian $L^p$
+  forms:
+    en: [$L^p$ spaces]
+    vi: [các không gian $L^p$]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [lp-norm, essential-supremum, almost-everywhere, normed-space]
+  mathlib: MeasureTheory.Lp
+- id: conjugate-exponents
+  term:
+    en: conjugate exponents
+    vi: số mũ liên hợp
+  forms:
+    en: [conjugate exponent, Hölder conjugates]
+    vi: [các số mũ liên hợp]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [lp-norm]
+  mathlib: Real.HolderConjugate
+- id: holder-inequality
+  term:
+    en: Hölder's inequality
+    vi: bất đẳng thức Hölder
+  forms:
+    en: [Hölder inequality, inequality of Hölder]
+    vi: [bất đẳng thức của Hölder]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [conjugate-exponents, lp-norm]
+  mathlib: ENNReal.lintegral_mul_le_Lp_mul_Lq
+- id: minkowski-inequality
+  term:
+    en: Minkowski's inequality
+    vi: bất đẳng thức Minkowski
+  forms:
+    en: [Minkowski inequality, inequality of Minkowski]
+    vi: [bất đẳng thức của Minkowski]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [holder-inequality, lp-norm]
+  mathlib: MeasureTheory.eLpNorm_add_le
+- id: jensen-inequality-measure
+  term:
+    en: Jensen's inequality
+    vi: bất đẳng thức Jensen
+  forms:
+    en: [Jensen inequality, inequality of Jensen]
+    vi: [bất đẳng thức của Jensen]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [convex-function, lebesgue-integral]
+  mathlib: ConvexOn.map_integral_le
+- id: convergence-in-measure
+  term:
+    en: convergence in measure
+    vi: hội tụ theo độ đo
+  forms:
+    en: [converges in measure, converge in measure, convergent in measure]
+    vi: [sự hội tụ theo độ đo]
+  home: N6/08-lp-spaces/05-lsp-modes
+  prerequisites: [measurable-function, measure-space]
+  mathlib: MeasureTheory.TendstoInMeasure
+- id: mollifier
+  term:
+    en: mollifier
+    vi: hàm làm trơn
+  forms:
+    en: [mollifiers]
+    vi: [các hàm làm trơn]
+  home: N6/08-lp-spaces/06-lsp-convolution
+  prerequisites: [convolution-of-functions, lebesgue-measure]
+  mathlib: ContDiffBump
+- id: hilbert-space
+  term:
+    en: Hilbert space
+    vi: không gian Hilbert
+  forms:
+    en: [Hilbert spaces]
+    vi: [các không gian Hilbert]
+  home: N6/08-lp-spaces/07-lsp-hilbert
+  prerequisites: [inner-product-space, banach-space]
+- id: hilbert-riesz-representation
+  term:
+    en: Riesz representation of a functional on $L^2$
+    vi: biểu diễn Riesz của phiếm hàm trên $L^2$
+  forms:
+    en: [Riesz representation on $L^2$]
+    vi: [biểu diễn Riesz trên $L^2$]
+  home: N6/08-lp-spaces/07-lsp-hilbert
+  prerequisites: [hilbert-space, orthogonal-projection, riesz-representation]
+  mathlib: InnerProductSpace.toDual
+- id: kolmogorov-riesz-theorem
+  term:
+    en: Kolmogorov-Riesz theorem
+    vi: định lý Kolmogorov-Riesz
+  forms:
+    en: [Kolmogorov-Riesz compactness theorem]
+    vi: [định lý compact Kolmogorov-Riesz]
+  home: N6/08-lp-spaces/08-lsp-compact
+  prerequisites: [lp-space, totally-bounded, mollifier]

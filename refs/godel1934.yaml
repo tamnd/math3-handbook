@@ -1,0 +1,8 @@
+key: godel1934
+type: report
+authors: [Kurt Gödel]
+last_names: [Gödel]
+title: On undecidable propositions of formal mathematical systems
+publisher: Institute for Advanced Study, Princeton
+year: 1934
+note: Lecture notes taken by S. C. Kleene and J. B. Rosser, reprinted in M. Davis (ed.), The Undecidable, 1965. Section 9 defines the general recursive functions by systems of equations, after a suggestion of Herbrand.

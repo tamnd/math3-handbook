@@ -1,0 +1,12 @@
+key: dongarra1988
+type: article
+authors: [Jack J. Dongarra, Jeremy Du Croz, Sven Hammarling, Richard J. Hanson]
+title: An extended set of FORTRAN basic linear algebra subprograms
+journal: ACM Transactions on Mathematical Software
+volume: 14
+number: 1
+year: 1988
+pages: 1-17
+doi: 10.1145/42288.42291
+open: false
+note: The level-2 BLAS, the matrix-vector operations such as y = Ax + y and the rank-one update.

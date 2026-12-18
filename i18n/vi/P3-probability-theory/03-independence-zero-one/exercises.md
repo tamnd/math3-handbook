@@ -55,7 +55,7 @@ Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên thực, với $S_n = X_1 + 
 1. Chứng minh rằng $\limsup_n X_n$ và $\limsup_n S_n / n$ là các biến đuôi.
 2. Chứng minh rằng $\limsup_n S_n / \sqrt{n}$ là một biến đuôi. Gợi ý: với $k$ cố định, $S_k / \sqrt{n} \to 0$.
 3. Chứng minh rằng $\limsup_n S_n$ không phải lúc nào cũng là một biến đuôi, và rằng nó đo được đối với σ-đại số khả hoán.
-4. Với các $X_n$ i.i.d., biến nào trong các biến này là hằng số hầu chắc chắn?
+4. Với các $X_n$ độc lập cùng phân phối, biến nào trong các biến này là hằng số hầu chắc chắn?
 :::
 
 ::: exercise exr:indep-max-cut {level=2}
@@ -72,7 +72,7 @@ Tìm bán kính hội tụ hầu chắc chắn của $\sum_n X_n z^n$ với các
 :::
 
 ::: exercise exr:indep-infinite-mean {level=2}
-Cho $X_1, X_2, \ldots$ i.i.d. với $\mathbb{E}|X_1| = \infty$.
+Cho $X_1, X_2, \ldots$ độc lập cùng phân phối, với $\mathbb{E}|X_1| = \infty$.
 
 1. Chứng minh rằng $\sum_n \mathbb{P}(|X_n| > Kn) = \infty$ với mỗi $K > 0$.
 2. Suy ra $\limsup_n |X_n| / n = \infty$ hầu chắc chắn.
@@ -96,7 +96,7 @@ Cho $A_1, A_2, \ldots$ là các biến cố, $N_n = \sum_{k \le n} \mathbf{1}_{A
 ::: exercise exr:indep-hewitt-savage-iid {level=3}
 1. Cho $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Chứng minh rằng các $X_n$ độc lập, rằng $\{X_n = 1 \text{ với ít nhất một } n\}$ khả hoán, và rằng xác suất của nó bằng $\frac12$. Giả thiết nào của @thm:indep-hewitt-savage không thỏa mãn?
 2. Tìm bước trong chứng minh của @thm:indep-hewitt-savage dùng giả thiết này.
-3. Với các bước thực i.i.d., chứng minh rằng $\{|S_n| \le 1 \text{ với vô hạn } n\}$ có xác suất $0$ hoặc $1$.
+3. Với các bước thực độc lập cùng phân phối, chứng minh rằng $\{|S_n| \le 1 \text{ với vô hạn } n\}$ có xác suất $0$ hoặc $1$.
 :::
 
 ::: exercise exr:indep-longest-run-biased {level=3}
@@ -108,7 +108,7 @@ Kolmogorov chứng minh luật 0-1 của ông trong một phụ lục của cu�
 :::
 
 ::: exercise exr:indep-hewitt-savage-1955 {level=4 source=hewittsavage1955}
-Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy khả hoán là một hỗn hợp của các dãy i.i.d. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy khả hoán không nhất thiết có σ-đại số khả hoán tầm thường.
+Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy khả hoán là một hỗn hợp của các dãy độc lập cùng phân phối. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy khả hoán không nhất thiết có σ-đại số khả hoán tầm thường.
 :::
 
 ::: exercise exr:indep-longest-run-compute {level=2 compute=true}
