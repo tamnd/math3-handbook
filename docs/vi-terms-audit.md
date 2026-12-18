@@ -563,6 +563,32 @@ F6 Chapter 1 (Categories) chose these words. The registry gives grupoit (groupoi
 | Grothendieck universe | vũ trụ Grothendieck |
 | evaluation (at a point) | phép thế giá trị |
 
+F6 Chapter 2 (Functors and natural transformations) chose these words. The registry gives hàm tử, hàm tử quên, hàm tử tự do, hàm tử phản biến, hàm tử Hom, hàm tử trung thành, hàm tử đầy, hàm tử đầy đủ và trung thành, phép biến đổi tự nhiên, đẳng cấu tự nhiên, phạm trù hàm tử, phép hợp thành ngang and phạm trù các phạm trù nhỏ.
+
+| English | Vietnamese |
+|---|---|
+| covariant | hiệp biến |
+| bifunctor, functor of two variables | song hàm tử, hàm tử hai biến |
+| partial functor | hàm tử riêng phần |
+| identity functor, constant functor | hàm tử đồng nhất, hàm tử hằng |
+| component (of a natural transformation) | thành phần |
+| naturality, naturality square | tính tự nhiên, hình vuông tự nhiên |
+| vertical composite, horizontal composite | hợp thành dọc, hợp thành ngang |
+| whiskering | phép ghép râu |
+| interchange law | luật hoán đổi |
+| identity transformation | phép biến đổi đồng nhất |
+| direct image, inverse image | ảnh trực tiếp, nghịch ảnh |
+| G-set, equivariant map | G-tập, ánh xạ đẳng biến |
+| isomorphism of categories | đẳng cấu phạm trù |
+| discrete category, 2-category | phạm trù rời rạc, 2-phạm trù |
+| category of arrows | phạm trù các mũi tên |
+| representable functor, adjoint functor | hàm tử biểu diễn được, hàm tử liên hợp |
+| presheaf | tiền bó |
+| singleton map $x \mapsto \{x\}$ | ánh xạ tập một phần tử (not đơn tử, which is monad) |
+| reflects isomorphisms | phản ánh đẳng cấu |
+| conjugation (in a group) | phép liên hợp (as in A3; adjunction also reads phép liên hợp, and the context tells them apart) |
+| character group | nhóm các đặc trưng |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
