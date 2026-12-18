@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Galois
 source: content/A5-galois-theory/06-galois-fundamental-theorem/03-ftgt-galois.md
-source_hash: "00000000"
+source_hash: "10e04234"
 translator: agent
 reviewed_by: ""
 ---

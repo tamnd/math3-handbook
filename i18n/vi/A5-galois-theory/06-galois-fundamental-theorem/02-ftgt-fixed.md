@@ -1,7 +1,7 @@
 ---
 title: Trường cố định
 source: content/A5-galois-theory/06-galois-fundamental-theorem/02-ftgt-fixed.md
-source_hash: "00000000"
+source_hash: "8fd25b6b"
 translator: agent
 reviewed_by: ""
 ---

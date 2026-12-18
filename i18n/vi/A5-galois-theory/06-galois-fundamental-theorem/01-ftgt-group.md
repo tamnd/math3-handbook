@@ -1,7 +1,7 @@
 ---
 title: Nhóm Galois
 source: content/A5-galois-theory/06-galois-fundamental-theorem/01-ftgt-group.md
-source_hash: "00000000"
+source_hash: "6195019b"
 translator: agent
 reviewed_by: ""
 ---

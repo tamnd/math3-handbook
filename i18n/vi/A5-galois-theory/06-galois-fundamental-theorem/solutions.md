@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/06-galois-fundamental-theorem/solutions.md
-source_hash: "00000000"
+source_hash: "2f72e41b"
 translator: agent
 reviewed_by: ""
 ---
@@ -176,7 +176,7 @@ Ngược lại, cho $\pi$ chấp nhận được. Mọi phần tử của $L = K
 :::
 
 ::: solution exr:ftgt-artin1944
-Mỗi $h' \in H$ hoán vị các nhân tử $x - h(\gamma)$, vì $h'h$ chạy qua $H$ khi $h$ chạy qua $H$. Vậy $h'$ giữ cố định các hệ số của $g_H$, và trường $F$ mà các hệ số này sinh ra trên $K$ nằm trong $L^H$. Phần tử $\gamma$ là một nghiệm của $g_H \in F[x]$, đa thức có bậc $\lvert H\rvert$, và $L = F(\gamma)$. Vậy $[L : F] \leq \lvert H\rvert = [L : L^H]$, theo @thm:ftgt-artin. Vì $F \subseteq L^H$, công thức tháp cho $F = L^H$.
+Mỗi $h' \in H$ hoán vị các nhân tử $x - h(\gamma)$, vì $h'h$ chạy qua $H$ giống như $h$. Vậy $h'$ giữ cố định các hệ số của $g_H$, và trường $F$ mà các hệ số này sinh ra trên $K$ nằm trong $L^H$. Phần tử $\gamma$ là một nghiệm của $g_H \in F[x]$, đa thức có bậc $\lvert H\rvert$, và $L = F(\gamma)$. Vậy $[L : F] \leq \lvert H\rvert = [L : L^H]$, theo @thm:ftgt-artin. Vì $F \subseteq L^H$, công thức tháp cho $F = L^H$.
 
 Mọi trường trung gian $E$ đều là $L^H$ với $H = \operatorname{Gal}(L/E)$, theo @thm:ftgt-fundamental, nên nó được sinh bởi các hệ số của $g_H$. Các $\sigma(\gamma)$, $\sigma \in G$, là phân biệt, vì $\gamma$ sinh ra $L$. Theo @prop:ftgt-orbit-minpoly, $m_\gamma = \prod_{\sigma \in G}(x - \sigma(\gamma))$, và $g_H$ là tích của một số trong $n = [L : K]$ nhân tử tuyến tính này. Có $2^n$ tích như vậy, và các trường phân biệt cần các $g_H$ phân biệt. Vậy có nhiều nhất $2^n$ trường trung gian.
 :::

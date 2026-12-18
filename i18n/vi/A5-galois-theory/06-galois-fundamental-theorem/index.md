@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản của lý thuyết Galois
 source: content/A5-galois-theory/06-galois-fundamental-theorem/index.md
-source_hash: "00000000"
+source_hash: "ffcc2e33"
 translator: agent
 reviewed_by: ""
 ---

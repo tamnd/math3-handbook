@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản
 source: content/A5-galois-theory/06-galois-fundamental-theorem/04-ftgt-fundamental.md
-source_hash: "00000000"
+source_hash: "92fd010e"
 translator: agent
 reviewed_by: ""
 ---

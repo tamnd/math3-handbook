@@ -1,7 +1,7 @@
 ---
 title: Trường phân rã của x⁴ − 2
 source: content/A5-galois-theory/06-galois-fundamental-theorem/06-ftgt-x4-minus-2.md
-source_hash: "00000000"
+source_hash: "a2aed941"
 translator: agent
 reviewed_by: ""
 ---

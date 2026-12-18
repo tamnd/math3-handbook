@@ -1,7 +1,7 @@
 ---
 title: Những hệ quả đầu tiên
 source: content/A5-galois-theory/06-galois-fundamental-theorem/07-ftgt-consequences.md
-source_hash: "00000000"
+source_hash: "8e6ab845"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A5-galois-theory/06-galois-fundamental-theorem/notes.md
-source_hash: "00000000"
+source_hash: "06d0bb04"
 translator: agent
 reviewed_by: ""
 ---

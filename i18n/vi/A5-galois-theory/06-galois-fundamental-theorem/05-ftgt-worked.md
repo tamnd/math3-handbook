@@ -1,7 +1,7 @@
 ---
 title: Hai ví dụ chi tiết
 source: content/A5-galois-theory/06-galois-fundamental-theorem/05-ftgt-worked.md
-source_hash: "00000000"
+source_hash: "6c9a45ad"
 translator: agent
 reviewed_by: ""
 ---
