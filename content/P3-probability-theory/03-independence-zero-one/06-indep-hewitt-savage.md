@@ -5,9 +5,9 @@ title: Exchangeable events and the Hewitt-Savage law
 Kolmogorov's law covers the events that do not see the first terms of a sequence. Some events see each term and still have the probability $0$ or $1$. The random walk $S_n = X_1 + \cdots + X_n$ is the main example: whether it comes back to $0$ infinitely often depends on each step, but not on the order of the first steps.
 
 ::: example ex:indep-walk-returns (Returns of a random walk)
-Let the steps $X_n$ be $+1$ with probability $p$ and $-1$ with probability $1 - p$, independent. The program runs $10000$ walks of $10^4$ steps each, and it records whether each walk comes back to $0$ at some time, and whether it comes back at some time after step $1000$.
+Let the steps $X_n$ be $+1$ with probability $p$ and $-1$ with probability $1 - p$, independent. The program runs $10000$ walks of $10^4$ steps each, and it records whether each walk comes back to $0$ at some time, and whether it comes back at some time at or after step $1000$.
 
-For $p = 0.6$ with seed $6$, the fraction of walks that come back to $0$ at least once is $0.7955$, near the exact value $1 - |2p - 1| = 0.8$ for the infinite walk. The fraction that come back after step $1000$ is $0$, and the mean number of returns is $3.91$, near the exact value $1/|2p - 1| - 1 = 4$. For $p = \frac12$ with seed $7$, the fraction that come back at least once is $0.9918$, the fraction that come back after step $1000$ is $0.7978$, and the mean number of returns is $77.96$. The exact mean for $10^4$ steps is $\sum_{k \le 5000} \mathbb{P}(S_{2k} = 0) = 78.79$, and it grows like $\sqrt{n}$.
+For $p = 0.6$ with seed $6$, the fraction of walks that come back to $0$ at least once is $0.7955$, near the exact value $1 - |2p - 1| = 0.8$ for the infinite walk. The fraction that come back at or after step $1000$ is $0$, and the mean number of returns is $3.91$, near the exact value $1/|2p - 1| - 1 = 4$. For $p = \frac12$ with seed $7$, the fraction that come back at least once is $0.9918$, the fraction that come back at or after step $1000$ is $0.7978$, and the mean number of returns is $77.96$. The exact mean for $10^4$ steps is $\sum_{k \le 5000} \mathbb{P}(S_{2k} = 0) = 78.79$, and it grows like $\sqrt{n}$.
 
 The event "the walk comes back to $0$ infinitely often" looks like an event of probability $0$ for $p = 0.6$ and of probability $1$ for $p = \frac12$. It is not a tail event of the steps: change $X_1$ from $+1$ to $-1$, and all the later sums move by $2$. If the walk visits $0$ infinitely often, the new walk visits $-2$ infinitely often, and it need not visit $0$ at all. So Kolmogorov's law does not apply.
 :::
@@ -56,13 +56,13 @@ A finite permutation of $\mathbb{N} = \{1, 2, \ldots\}$ is a bijection $\pi$ of 
 Let $X = (X_1, X_2, \ldots)$ be a sequence of real random variables, a random element of $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra. A set $B$ of the product σ-algebra is symmetric when $x \circ \pi \in B$ exactly when $x \in B$, for each finite permutation $\pi$ and each $x \in \mathbb{R}^{\mathbb{N}}$. An event $\{X \in B\}$ with a symmetric set $B$ is an exchangeable event. These events form the **exchangeable σ-algebra** of $X$.
 :::
 
-The symmetric sets form a σ-algebra, since the conditions are kept under complements and countable unions. So the exchangeable events form a σ-algebra. Each tail event is exchangeable. Indeed, a tail event has the form $\{X \in B\}$ with $B$ in $\sigma(x_{n+1}, x_{n+2}, \ldots)$ for each $n$, the σ-algebra of the coordinates after $n$. A finite permutation $\pi$ fixes all places after some $n$, and such a set $B$ depends only on these places. So $x \circ \pi \in B$ exactly when $x \in B$.
+The symmetric sets form a σ-algebra, since the conditions are kept under complements and countable unions. So the exchangeable events form a σ-algebra. Each tail event is exchangeable. Indeed, for each $n$ a tail event $A$ has the form $\{X \in B_n\}$ with $B_n$ in $\sigma(x_{n+1}, x_{n+2}, \ldots)$, the σ-algebra of the coordinates after $n$. The set $B_n$ can change with $n$, so let $B = \limsup_n B_n$. Then $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, and $B = \limsup_{n \ge m} B_n$ is in $\sigma(x_{m+1}, x_{m+2}, \ldots)$ for each $m$. A finite permutation $\pi$ fixes all places after some $m$, and $B$ depends only on these places. So $x \circ \pi \in B$ exactly when $x \in B$.
 
 The exchangeable σ-algebra is larger. Here are exchangeable events that are not tail events:
 
 1. $\{S_n = 0 \text{ for infinitely many } n\}$, and $\{S_n > 0 \text{ for infinitely many } n\}$;
-2. $\{\limsup_n S_n = \infty\}$, and the variable $\limsup_n S_n$;
-3. $\{S_n \in B \text{ for infinitely many } n\}$ for each Borel set $B$.
+2. $\{\limsup_n S_n > 0\}$, and the variable $\limsup_n S_n$;
+3. $\{S_n \in C \text{ for infinitely many } n\}$ for a bounded Borel set $C$ such as $[-1, 1]$.
 
 In each case a permutation of the first $k$ places does not change $S_n$ for $n \ge k$.
 

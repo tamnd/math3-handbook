@@ -1,0 +1,12 @@
+key: harris1960
+type: article
+authors: [Theodore E. Harris]
+title: A lower bound for the critical probability in a certain percolation process
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 56
+number: 1
+pages: 13-20
+year: 1960
+doi: 10.1017/S0305004100034241
+open: false
+note: Shows that bond percolation on the square lattice has no infinite open cluster at p = 1/2, so the critical value is at least 1/2.

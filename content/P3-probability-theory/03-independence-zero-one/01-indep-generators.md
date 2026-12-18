@@ -70,8 +70,8 @@ Fix a finite set $J \subseteq I$. We show @eq:indep-product-rule for $A_j \in \s
 Fix $j_0 \in J$ and events $A_j \in \mathcal{P}_j$ for $j \in J \setminus \{j_0\}$, and put $C = \bigcap_{j \ne j_0} A_j$. Let $\mathcal{D}$ be the class of the events $A$ with $\mathbb{P}(A \cap C) = \mathbb{P}(A) \prod_{j \ne j_0} \mathbb{P}(A_j)$. Then:
 
 1. $\Omega \in \mathcal{D}$, since the classes $\mathcal{P}_j$ with $j \in J \setminus \{j_0\}$ satisfy @eq:indep-product-rule, as a smaller finite family;
-2. if $A \subseteq B$ are in $\mathcal{D}$, then $\mathbb{P}((B \setminus A) \cap C) = \mathbb{P}(B \cap C) - \mathbb{P}(A \cap C)$, and so $B \setminus A \in \mathcal{D}$;
-3. if $A_1 \subseteq A_2 \subseteq \cdots$ are in $\mathcal{D}$, then $A = \bigcup_n A_n \in \mathcal{D}$, by continuity from below on both sides.
+2. if $A \in \mathcal{D}$, then $\mathbb{P}(A^c \cap C) = \mathbb{P}(C) - \mathbb{P}(A \cap C)$, and step 1 gives $\mathbb{P}(C) = \prod_{j \ne j_0} \mathbb{P}(A_j)$, so $A^c \in \mathcal{D}$;
+3. if $A_1, A_2, \ldots$ are disjoint and in $\mathcal{D}$, then $A = \bigcup_n A_n \in \mathcal{D}$, by countable additivity on both sides.
 
 So $\mathcal{D}$ is a Dynkin system, or λ-system (@def:salg-dynkin). It contains the π-system $\mathcal{P}_{j_0}$ by the hypothesis. By the π-λ theorem, $\mathcal{D}$ contains $\sigma(\mathcal{P}_{j_0})$.
 
@@ -82,11 +82,11 @@ The hypothesis is needed for each finite subfamily, and not only for the whole f
 
 The events $\{X \le x\}$, $x \in \mathbb{R}$, form a π-system that generates $\sigma(X)$. So the theorem gives the criterion of P1 for independence in terms of distribution functions, @exr:indep-joint-cdf: real random variables $X_1, \ldots, X_n$ are independent if and only if
 $$ \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n) = \prod_{k=1}^{n} \mathbb{P}(X_k \le x_k) \quad \text{for all } x_1, \ldots, x_n \in \mathbb{R} . $$
-For the coin tosses of Chapter 1, the cylinders $\{X_1 = b_1, \ldots, X_n = b_n\}$ have the probability $2^{-n}$, and with the empty set they form a π-system. So the tosses of the three models of @prop:pspace-three-models are independent.
+For the coin tosses of Chapter 1, the cylinders $\{X_1 = b_1, \ldots, X_n = b_n\}$ have the probability $2^{-n}$, so $\mathbb{P}(X_1 = b_1, \ldots, X_n = b_n) = \prod_{i \le n} \mathbb{P}(X_i = b_i)$. For a subfamily $J \subseteq \{1, \ldots, n\}$, sum over the values of the coordinates outside $J$, and the product rule holds for $J$ too. Each class $\{\varnothing, \{X_i = 0\}, \{X_i = 1\}, \Omega\}$ is a π-system that generates $\sigma(X_i)$. So by the theorem the tosses of the three models of @prop:pspace-three-models are independent.
 
 ## Blocks of an independent family
 
-An independent sequence can be cut into blocks, as in the proof of the second lemma of Borel and Cantelli in P1 (@ex:cp-monkey). Each block gives a σ-algebra. The next theorem says that these σ-algebras are again independent. It is used in almost every proof of this chapter.
+An independent sequence can be cut into blocks, as in the monkey example of P1 (@ex:cp-monkey). Each block gives a σ-algebra. The next theorem says that these σ-algebras are again independent. It is used in almost every proof of this chapter.
 
 @fig:indep-grouping shows such blocks for twelve variables.
 

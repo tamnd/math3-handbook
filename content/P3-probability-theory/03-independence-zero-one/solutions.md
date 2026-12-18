@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:indep-generators
 1. Yes. $\mathbb{P}(X \text{ even}) = \frac12$ and $\mathbb{P}(X + Y = 7) = \frac16$, and the three outcomes $(2, 5)$, $(4, 3)$, $(6, 1)$ give $\mathbb{P}(\text{both}) = \frac{3}{36} = \frac12 \cdot \frac16$. The σ-algebras are also independent. Let $D = \{X + Y = 7\}$. For each event $E = \{X \in B\}$, exactly one outcome of $D$ has $X = x$ for each $x \in B$, so $\mathbb{P}(E \cap D) = \lvert B \rvert / 36 = \mathbb{P}(E) \cdot \frac16$. The product rule for $D^c$, $\varnothing$ and $\Omega$ follows.
-2. The proof extends the product rule from $\mathcal{P}_i$ to $\sigma(\mathcal{P}_i)$ with the π-λ theorem, which needs a π-system. With the events of @ex:indep-xor, the classes $\{A, B\}$ and $\{C\}$ are independent, since $\mathbb{P}(A \cap C) = \mathbb{P}(B \cap C) = \frac14$. But $A \cap B$ is in $\sigma(\{A, B\})$, and $\mathbb{P}(A \cap B \cap C) = 0 \ne \frac14 \cdot \frac12$. The class $\{A, B\}$ is not a π-system.
+2. The proof extends the product rule from $\mathcal{P}_i$ to $\sigma(\mathcal{P}_i)$ with the π-λ theorem, which needs a π-system. With the events of @ex:indep-xor, the classes $\{E_1, E_2\}$ and $\{E_3\}$ are independent, since $\mathbb{P}(E_1 \cap E_3) = \mathbb{P}(E_2 \cap E_3) = \frac14$. But $E_1 \cap E_2$ is in $\sigma(\{E_1, E_2\})$, and $\mathbb{P}(E_1 \cap E_2 \cap E_3) = 0 \ne \frac14 \cdot \frac12$. The class $\{E_1, E_2\}$ is not a π-system.
 3. Yes. By @thm:indep-grouping, $\sigma(X_2, X_4, \ldots)$ and $\sigma(X_1, X_3, \ldots)$ are independent. The first sum is a limit of measurable functions of $X_2, X_4, \ldots$, so it is measurable for the first σ-algebra, and the second sum for the second one.
 :::
 
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:indep-uses
 1. It is not a tail event: a change of $\varepsilon_1$ changes the sum by $2$. Let $Z = \sum_n \varepsilon_n / n$. Its law is symmetric, so $\mathbb{P}(Z \le 1) \ge \mathbb{P}(Z \le 0) \ge \frac12$. Choose $k$ with $\sum_{n \le k} 1/n > 2$. The first $k$ signs are $+$ with the probability $2^{-k}$, and the rest $R_k = \sum_{n > k} \varepsilon_n / n$ is independent of them and symmetric, so $\mathbb{P}(R_k \ge 0) \ge \frac12$. On both events $Z > 2$, so $\mathbb{P}(Z > 1) \ge 2^{-k-1} > 0$.
-2. If the four edges at $0$ are closed, the event fails, whatever the other edges are. So the event depends on the edges at $0$, and it is not in the σ-algebra of the edges outside a finite set. The event "there is an infinite open cluster" is a tail event.
+2. If the four edges at $0$ are closed, the event fails, whatever the other edges are. Now take the configuration in which the edges from $(k, 0)$ to $(k + 1, 0)$ are open for $k \ge 1$ and all other edges are closed. The event fails, but it holds when the one edge from $0$ to $(1, 0)$ is opened. So a change of one edge changes the event, and it is not a tail event. Also, for $p_c < p < 1$ its probability $\theta(p)$ lies strictly between $0$ and $1$, which a tail event cannot do. The event "there is an infinite open cluster" is a tail event.
 3. The tail σ-algebra of the binary digits $D_1, D_2, \ldots$ of $U$. Normality does not depend on a finite number of digits, and the digits are independent fair bits, so its probability is $0$ or $1$. Borel's theorem says that it is $1$.
 :::
 
@@ -50,7 +50,7 @@ title: Solutions
 
 ::: solution exr:indep-two-events
 1. The product rule is clear when one of the two events is $\varnothing$ or $\Omega$. For the others, $\mathbb{P}(A \cap B^c) = \mathbb{P}(A) - \mathbb{P}(A \cap B) = \mathbb{P}(A)(1 - \mathbb{P}(B)) = \mathbb{P}(A) \, \mathbb{P}(B^c)$. Apply this to $B$ and $A$ for $A^c \cap B$, and twice for $A^c \cap B^c$.
-2. Each two of the events have $\mathbb{P}(A \cap B) = \frac14 = \mathbb{P}(A) \, \mathbb{P}(B)$, so part 1 gives the three pairs. The three σ-algebras are not independent, since $\mathbb{P}(A \cap B \cap C) = 0 \ne \frac18$.
+2. Each two of the events have $\mathbb{P}(E_i \cap E_j) = \frac14 = \mathbb{P}(E_i) \, \mathbb{P}(E_j)$, so part 1 gives the three pairs. The three σ-algebras are not independent, since $\mathbb{P}(E_1 \cap E_2 \cap E_3) = 0 \ne \frac18$.
 :::
 
 ::: solution exr:indep-xor-family
@@ -150,7 +150,7 @@ The event that $\sum_n X_n$ converges does not change when a finite number of te
 :::
 
 ::: solution exr:indep-hewitt-savage-1955
-The proof of @thm:indep-hewitt-savage approximates the event by an event of finitely many places and exchanges two blocks. This short proof is the one of the later textbooks, for example [@durrett2019, Section 4.1].
+The proof of @thm:indep-hewitt-savage approximates the event by an event of finitely many places and exchanges two blocks. This short proof is the one of the later textbooks, for example [@durrett2019, Section 4.1]. Hewitt and Savage argue in another way, through convex sets of measures. The symmetric laws on the product space form a convex set, and its extreme points are exactly the product laws $\nu^{\mathbb{N}}$. Let $A$ be a symmetric set with $0 < \nu^{\mathbb{N}}(A) < 1$. Then the laws of $X$ given $A$ and given $A^c$ are symmetric, and $\nu^{\mathbb{N}}$ is a mixture of them with the weights $\nu^{\mathbb{N}}(A)$ and $\nu^{\mathbb{N}}(A^c)$. These two laws are different, so $\nu^{\mathbb{N}}$ is not extreme, which is false. So the 0-1 law comes out of the structure theorem, while the approximation proof uses only independence and one law for all terms.
 
 For bits, the theorem of de Finetti, which Hewitt and Savage extend, reads as follows. If $X_1, X_2, \ldots$ is an exchangeable sequence of bits, then there is a law $\mu$ on $[0, 1]$ with
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \int_0^1 \theta^{s} (1 - \theta)^{n - s} \, \mu(d\theta), \quad s = x_1 + \cdots + x_n , $$

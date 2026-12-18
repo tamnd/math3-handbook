@@ -4,7 +4,7 @@ title: Exercises
 
 ::: exercise exr:indep-two-events {level=1}
 1. Let $A$ and $B$ be events with $\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$. Show that the σ-algebras $\sigma(A) = \{\varnothing, A, A^c, \Omega\}$ and $\sigma(B)$ are independent.
-2. For the events $A$, $B$ and $C$ of @ex:indep-xor, show that each two of the σ-algebras $\sigma(A)$, $\sigma(B)$ and $\sigma(C)$ are independent, and that the three are not.
+2. For the events $E_1$, $E_2$ and $E_3$ of @ex:indep-xor, show that each two of the σ-algebras $\sigma(E_1)$, $\sigma(E_2)$ and $\sigma(E_3)$ are independent, and that the three are not.
 :::
 
 ::: exercise exr:indep-xor-family {level=1}

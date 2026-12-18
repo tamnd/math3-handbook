@@ -5,7 +5,7 @@ title: The lemmas of Borel and Cantelli
 The two lemmas of Borel and Cantelli of P1 decide whether infinitely many of a sequence of events happen. The first lemma needs no independence. The second one needs mutual independence in P1, and this section shows that pairwise independence is enough, and even less. The example is the one of the opening: long runs of heads.
 
 ::: example ex:indep-run-events (Runs that start at $n$)
-Toss a fair coin forever. For $c > 0$ and $n \ge 2$ put $r_n = \lceil c \log_2 n \rceil$, and let $A_n$ be the event that the tosses $n, n + 1, \ldots, n + r_n - 1$ are all heads: a run of at least $r_n$ heads starts at $n$. Then $\mathbb{P}(A_n) = 2^{-r_n}$, and
+Toss a fair coin forever. For $c > 0$ and $n \ge 2$ put $r_n = \lceil c \log_2 n \rceil$, and let $A_n$ be the event that the tosses $n, n + 1, \ldots, n + r_n - 1$ are all heads: a run of at least $r_n$ heads starts at $n$. Put $A_1 = \varnothing$. Then $\mathbb{P}(A_n) = 2^{-r_n}$, and
 $$ n^{-c} / 2 \le 2^{-r_n} \le n^{-c} . $$
 So $\sum_n \mathbb{P}(A_n)$ is finite for $c > 1$ and infinite for $c \le 1$.
 
@@ -26,10 +26,10 @@ For $c = 1.2$ the count stops at $6$ after $N = 1000$, and the mean converges. F
 @fig:indep-runs draws the two counts against $\log_2 N$, with their means.
 
 ::: figure fig:indep-runs {fig=p3-indep-runs width=0.8}
-The number of $n \le N$ for which a run of $r_n = \lceil c \log_2 n \rceil$ heads starts at $n$, against $\log_2 N$, on one sequence of tosses with seed $5$, for $c = 0.8$ and $c = 1.2$. The dashed curves are the means $\sum_{n \le N} 2^{-r_n}$. For $c = 0.8$ the count follows its mean upwards. For $c = 1.2$ the count stops after a few events.
+The number of $n \le N$ for which a run of $r_n = \lceil c \log_2 n \rceil$ heads starts at $n$, against $\log_2 N$, for $c = 0.8$ and $c = 1.2$. The tosses come from the generator of Python with seed $5$, so they differ from the tosses of the table. The dashed curves are the means $\sum_{n \le N} 2^{-r_n}$. For $c = 0.8$ the count follows its mean upwards. For $c = 1.2$ the count stops after a few events.
 :::
 
-For $c > 1$ the first lemma explains the table. P1 proved it, @thm:borel-cantelli-first, and N6 has it for each measure (@prop:mct-borel-cantelli): if $\sum_n \mathbb{P}(A_n) < \infty$, then $\mathbb{P}(\limsup_n A_n) = 0$. The proof is one line. The number of events that happen is $N = \sum_n \mathbf{1}_{A_n}$, and by monotone convergence $\mathbb{E}[N] = \sum_n \mathbb{P}(A_n) < \infty$, so $N < \infty$ almost surely.
+For $c > 1$ the first lemma explains the table. P1 proved it, @thm:borel-cantelli-first, and N6 has it for each measure (@prop:mct-borel-cantelli): if $\sum_n \mathbb{P}(A_n) < \infty$, then $\mathbb{P}(\limsup_n A_n) = 0$. The proof is one line. The number of events that happen is $N_\infty = \sum_n \mathbf{1}_{A_n}$, and by monotone convergence $\mathbb{E}[N_\infty] = \sum_n \mathbb{P}(A_n) < \infty$, so $N_\infty < \infty$ almost surely.
 
 For $c \le 1$ the series diverges, but the second lemma of P1 does not apply: the events $A_n$ and $A_{n+1}$ use overlapping tosses, and they are not independent. The two events of @pit:indep-overlap overlap in the same way.
 
@@ -54,7 +54,7 @@ $$ \operatorname{Var}(N_n) = \sum_{k \le n} \mathbb{P}(A_k) \big(1 - \mathbb{P}(
 So $\operatorname{Var}(N_n) / m_n^2 \le 1 / m_n \to 0$, and part 1 applies.
 :::
 
-Part 1 does not need any independence; it needs only that the count $N_n$ is close to its mean. In @ex:indep-run-events the program computes the exact variance of the count for $c = 0.8$. The ratio $\operatorname{Var}(N_n) / m_n^2$ is $0.228$ at $n = 10^3$, $0.142$ at $n = 10^4$ and $0.087$ at $n = 10^5$, and it falls to $0$. The next proposition proves this.
+Part 1 does not need any independence; it needs only that the count $N_n$ is close to its mean. In @ex:indep-run-events the program computes the exact variance of the count for $c = 0.8$. The ratio $\operatorname{Var}(N_n) / m_n^2$ is $0.228$ at $n = 10^3$, $0.141$ at $n = 10^4$ and $0.087$ at $n = 10^5$, and it falls to $0$. The next proposition proves this.
 
 ::: proposition prop:indep-runs-io (Runs of length $c \log_2 n$)
 Let $A_n$ be the events of @ex:indep-run-events. With probability $1$, infinitely many $A_n$ happen for $c < 1$, and only finitely many for $c > 1$.
@@ -81,9 +81,9 @@ Fix $\varepsilon \in (0, 1)$.
 
 The upper bound. Suppose that $L_n \ge (1 + \varepsilon) \log_2 n$ for infinitely many $n$. For each such $n$, a run of at least $\lceil (1 + \varepsilon) \log_2 n \rceil$ heads starts at some place $k_n \le n$. Since $\log_2 k_n \le \log_2 n$, the event $A_{k_n}$ of @ex:indep-run-events with $c = 1 + \varepsilon$ happens. The runs get longer as $n$ grows, and a run that starts at a fixed place is finite with probability $1$. So infinitely many distinct places $k_n$ appear, and infinitely many $A_k$ happen. By @prop:indep-runs-io this has the probability $0$. So $\limsup_n L_n / \log_2 n \le 1 + \varepsilon$ almost surely.
 
-The lower bound. Let $m = \lceil (1 - \varepsilon) \log_2 n \rceil$, and cut the first $n$ tosses into $\lfloor n / m \rfloor$ disjoint blocks of length $m$. If $L_n < m$, no block is all heads. The blocks are independent by @thm:indep-grouping, so
-$$ \mathbb{P}(L_n < m) \le (1 - 2^{-m})^{\lfloor n/m \rfloor} \le \exp\big( - 2^{-m} \lfloor n/m \rfloor \big) . $$
-Now $2^{-m} \ge n^{-(1 - \varepsilon)} / 2$ and $\lfloor n/m \rfloor \ge n / (2m)$ for large $n$, so the exponent is at most $-n^{\varepsilon} / (4m)$. Since $m \le \log_2 n + 1$, these bounds have a finite sum over $n$. By @thm:borel-cantelli-first, $L_n \ge (1 - \varepsilon) \log_2 n$ for all large $n$, almost surely.
+The lower bound. Let $\ell = \lceil (1 - \varepsilon) \log_2 n \rceil$, and cut the first $n$ tosses into $\lfloor n / \ell \rfloor$ disjoint blocks of length $\ell$. If $L_n < \ell$, no block is all heads. The blocks are independent by @thm:indep-grouping, so
+$$ \mathbb{P}(L_n < \ell) \le (1 - 2^{-\ell})^{\lfloor n/\ell \rfloor} \le \exp\big( - 2^{-\ell} \lfloor n/\ell \rfloor \big) . $$
+Now $2^{-\ell} \ge n^{-(1 - \varepsilon)} / 2$ and $\lfloor n/\ell \rfloor \ge n / (2\ell)$ for large $n$, so the exponent is at most $-n^{\varepsilon} / (4\ell)$. Since $\ell \le \log_2 n + 1$, these bounds have a finite sum over $n$. By @thm:borel-cantelli-first, $L_n \ge (1 - \varepsilon) \log_2 n$ for all large $n$, almost surely.
 
 Take $\varepsilon = 1/j$ for $j = 2, 3, \ldots$; a countable intersection of events of probability $1$ has probability $1$.
 :::

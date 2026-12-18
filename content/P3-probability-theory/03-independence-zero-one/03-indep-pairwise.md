@@ -7,13 +7,13 @@ The definition of independent σ-algebras asks for the product rule for each fin
 ::: example ex:indep-xor (The XOR of two bits)
 Let $B_1$ and $B_2$ be independent fair bits, and let $B_3 = B_1 \oplus B_2$ be their sum modulo $2$, the XOR. The four outcomes $(B_1, B_2) = (0, 0), (0, 1), (1, 0), (1, 1)$ have the probability $\frac14$ each, and $B_3$ takes the values $0, 1, 1, 0$ on them.
 
-Take the events $A = \{B_1 = 1\}$, $B = \{B_2 = 1\}$ and $C = \{B_3 = 1\}$. Each has two of the four outcomes, so its probability is $\frac12$. Each two of them share exactly one outcome, so the probability of each intersection of two is $\frac14 = \frac12 \cdot \frac12$. But $A \cap B \cap C$ is empty, since $B_1 = B_2 = 1$ gives $B_3 = 0$. So $\mathbb{P}(A \cap B \cap C) = 0 \ne \frac18$. The event "the two coins agree" of P1 is the complement $C^c$.
+Take the events $E_1 = \{B_1 = 1\}$, $E_2 = \{B_2 = 1\}$ and $E_3 = \{B_3 = 1\}$. Each has two of the four outcomes, so its probability is $\frac12$. Each two of them share exactly one outcome, so the probability of each intersection of two is $\frac14 = \frac12 \cdot \frac12$. But $E_1 \cap E_2 \cap E_3$ is empty, since $B_1 = B_2 = 1$ gives $B_3 = 0$. So $\mathbb{P}(E_1 \cap E_2 \cap E_3) = 0 \ne \frac18$. The event "the two coins agree" of P1 is the complement $E_3^c$.
 :::
 
 @fig:indep-xor draws the three events on the four outcomes.
 
 ::: figure fig:indep-xor {fig=p3-indep-xor width=1.0 panels=3}
-The four outcomes of two fair bits. (a) The event $A = \{B_1 = 1\}$. (b) The event $B = \{B_2 = 1\}$. (c) The event $C = \{B_1 \oplus B_2 = 1\}$. Each two events share exactly one outcome, and the three share none.
+The four outcomes of two fair bits. (a) The event $E_1 = \{B_1 = 1\}$. (b) The event $E_2 = \{B_2 = 1\}$. (c) The event $E_3 = \{B_1 \oplus B_2 = 1\}$. Each two events share exactly one outcome, and the three share none.
 :::
 
 So $B_1$, $B_2$ and $B_3$ are pairwise independent, and each of them is a function of the other two. The same construction works with more bits.
@@ -40,7 +40,7 @@ For part 2, the sets differ, so one of them has an element that the other one do
 For part 3, each $B_i$ with $i \in S \cap T$ appears twice in $Y_S + Y_T$, so $Y_S \oplus Y_T = Y_U$. If $Y_S = Y_T = 1$ then $Y_U = 0$. The set $U$ is nonempty, since $S \ne T$.
 :::
 
-The program checks the three parts by counting the seeds, for $k = 2, \ldots, 6$. For $k$ bits it uses the mask of $S$, a number from $1$ to $2^k - 1$, and the parity of the bits of $x$ in $S$.
+The program checks part 2, and so part 1, by counting the seeds, for $k = 2, \ldots, 6$. It checks part 3 for one triple of masks with $k = 3$. For $k$ bits it uses the mask of $S$, a number from $1$ to $2^k - 1$, and the parity of the bits of $x$ in $S$.
 
 ::: algorithm alg:indep-pairwise-bits (The pairwise independent bits)
 Input: a seed $x \in \{0, 1\}^k$, coded as a number from $0$ to $2^k - 1$, and a mask $s$ from $1$ to $2^k - 1$.

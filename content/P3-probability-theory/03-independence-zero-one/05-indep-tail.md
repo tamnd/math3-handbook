@@ -67,7 +67,7 @@ For an independent sequence, $\limsup_n X_n$ and $\limsup_n \frac1n (X_1 + \cdot
 
 ## The radius of a random power series
 
-A power series $\sum_n a_n z^n$ has the radius of convergence $R = 1 / \limsup_n |a_n|^{1/n}$, by the formula of Cauchy and Hadamard ([[radius-of-convergence]]). For random coefficients $X_n$ the radius is a tail variable of the sequence, by item 1 of the list above. So if the $X_n$ are independent, all samples give one radius. A simulation and a computation show which one.
+A power series $\sum_n a_n z^n$ has the radius of convergence $R = 1 / \limsup_n |a_n|^{1/n}$, by the formula of Cauchy and Hadamard ([[radius-of-convergence]]). For random coefficients $X_n$ the radius is a tail variable of the sequence, as in item 1 of the list above. So if the $X_n$ are independent, all samples give one radius. A simulation and a computation show which one.
 
 ::: example ex:indep-radius (Normal coefficients)
 Let $X_1, X_2, \ldots$ be independent standard normal variables. The program estimates the radius by $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, the largest of the last half of the terms. For $N = 10^4$ and the twenty seeds $101$ to $120$, the estimates lie between $0.9997$ and $0.9998$. The figure draws $R_N$ against $N$ for twenty samples.

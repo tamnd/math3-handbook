@@ -16,7 +16,7 @@ Chapter 4 proves the strong law of large numbers in general and Kolmogorov's thr
 
 ## Further reading
 
-Rick Durrett (2019) treats independence, the lemmas of Borel and Cantelli, and both 0-1 laws in his second and fourth chapters, with the longest run of heads as an example [@durrett2019, Sections 2.1, 2.3 and 4.1]. David Williams (1991) gives a short and clear account of the π-system lemma, of independence and of Kolmogorov's law [@williams1991, Chapter 4]. Patrick Billingsley (1995) builds infinite sequences of independent variables on the unit interval and proves both lemmas and the 0-1 law with many examples on runs [@billingsley1995, Sections 4 and 5].
+Rick Durrett (2019) treats independence, the lemmas of Borel and Cantelli, and both 0-1 laws in his second and fourth chapters [@durrett2019, Sections 2.1, 2.3, 2.5 and 4.1]. The longest run of heads is one of his examples. David Williams (1991) gives a short and clear account of the π-system lemma, of independence and of Kolmogorov's law [@williams1991, Chapter 4]. Patrick Billingsley (1995) builds infinite sequences of independent variables on the unit interval and proves both lemmas and the 0-1 law with many examples on runs [@billingsley1995, Sections 4 and 5].
 
 ## Lean
 

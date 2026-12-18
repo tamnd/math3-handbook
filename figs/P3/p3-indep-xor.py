@@ -36,6 +36,6 @@ def panel(c, name, cap):
 
 @figure("p3-indep-xor", size=(FULL, 1.7), panels=3, alt=ALT)
 def xor(a, b, c):
-    panel(a, "A", r"$A = \{B_1 = 1\}$")
-    panel(b, "B", r"$B = \{B_2 = 1\}$")
-    panel(c, "C", r"$C = \{B_1 \oplus B_2 = 1\}$")
+    panel(a, "A", r"$E_1 = \{B_1 = 1\}$")
+    panel(b, "B", r"$E_2 = \{B_2 = 1\}$")
+    panel(c, "C", r"$E_3 = \{B_1 \oplus B_2 = 1\}$")
