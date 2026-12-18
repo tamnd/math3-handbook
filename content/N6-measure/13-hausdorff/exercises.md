@@ -15,7 +15,7 @@ Show that $\mathcal{H}^0_1$ is not a metric outer measure on $\mathbb{R}$. Use $
 :::
 
 ::: exercise exr:haus-heuristic {level=2}
-Let $F$ be the attractor of similarities $f_1, \dots, f_m$ of $\mathbb{R}^n$ with ratios $r_i \in (0, 1)$. Suppose that the sets $f_i(F)$ are disjoint and that $0 < \mathcal{H}^t(F) < \infty$ for some $t$. Show that $t$ is the similarity dimension.
+Let $F$ be the attractor of similarities $f_1, \dots, f_q$ of $\mathbb{R}^n$ with ratios $r_i \in (0, 1)$. Suppose that the sets $f_i(F)$ are disjoint and that $0 < \mathcal{H}^t(F) < \infty$ for some $t$. Show that $t$ is the similarity dimension.
 :::
 
 ::: exercise exr:haus-even-digits {level=2}

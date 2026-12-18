@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:haus-metric-outer
 1. The diameter is $\sqrt2$, the distance between two opposite corners. The distance is $1$.
 2. No. Their distance is $0$, so the definition asks nothing of them.
-3. In the step $\operatorname{dist}(x, F) > 0$ for $x \notin F$. It makes $E \setminus F$ the union of $E_k$ and the rings $R_j$ with $j \ge k$.
+3. In the step $\operatorname{dist}(x, A) > 0$ for $x \notin A$. It makes $E \setminus A$ the union of $E_k$ and the rings $R_j$ with $j \ge k$.
 :::
 
 ::: answer chk:haus-measure
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:haus-box
 1. $5$: the squares $[\frac j4, \frac{j+1}4) \times [0, \frac14)$ for $j = 0, \dots, 4$. The last one meets the segment only at $(1, 0)$.
 2. $0$. A set of $k$ points has $N_\delta \le k$, so $\log N_\delta / \log(1/\delta) \to 0$.
-3. $N$ points meet at most $N$ boxes, so $N_\delta \le N$. For small $\delta$ the count stops growing and the slope falls towards $0$.
+3. $P$ points meet at most $P$ boxes, so $N_\delta \le P$. For small $\delta$ the count stops growing and the slope falls towards $0$.
 :::
 
 ::: answer chk:haus-next
@@ -70,7 +70,7 @@ Let $f_d(x) = (x + d)/10$ for $d \in \{0, 2, 4, 6, 8\}$, similarities of ratio $
 :::
 
 ::: solution exr:haus-carpet
-The carpet is the attractor of the $8$ maps $x/3 + a$ with $a \in \{0, \frac13, \frac23\}^2$ and $a \ne (\frac13, \frac13)$. Indeed the stages are $H^k([0, 1]^2)$ in the notation of @thm:cmap-hutchinson, they decrease, and so they converge to their intersection. With $V = (0, 1)^2$ the images are disjoint open squares in $V$. So $8 \cdot 3^{-s} = 1$ gives $\dim_H = \log 8/\log 3 \approx 1.8928$.
+The carpet is the attractor of the $8$ maps $x/3 + a$ with $a \in \{0, \frac13, \frac23\}^2$ and $a \ne (\frac13, \frac13)$. Indeed the stages are the images of $[0, 1]^2$ under the powers of the Hutchinson operator of @thm:cmap-hutchinson. They decrease, and so they converge to their intersection. With $V = (0, 1)^2$ the images are disjoint open squares in $V$. So $8 \cdot 3^{-s} = 1$ gives $\dim_H = \log 8/\log 3 \approx 1.8928$.
 :::
 
 ::: solution exr:haus-one-over-n
@@ -104,12 +104,12 @@ Since $\mathcal{H}^s_\infty \le \mathcal{H}^s_\delta \le \mathcal{H}^s$, one dir
 ::: solution exr:haus-hausdorff
 The Cantor function has $c(x/3) = c(x)/2$ and $c(\frac23 + \frac{x}{3}) = \frac12 + c(x)/2$ for $x \in [0, 1]$, and $3^s = 2$.
 
-1. For $k = 0$ the endpoints are $0$ and $1$, and $c(1) - c(0) = 1 = 1^s$. The endpoints of $C_{k+1}$ are $x'/3$ and $\frac23 + x'/3$ for endpoints $x'$ of $C_k$. If $x = x'/3$ and $y = y'/3$, then $c(y) - c(x) = \frac12 (c(y') - c(x')) \le \frac12 (3(y - x))^s = (y - x)^s$. The case $x, y \ge \frac23$ is the same. If $x = x'/3$ and $y = \frac23 + y'/3$, then in the same way $c(\frac13) - c(x) = \frac12 (c(1) - c(x')) \le a^s$ and $c(y) - c(\frac23) = \frac12 (c(y') - c(0)) \le b^s$, with $a, b \in [0, \frac13]$. Since $c(\frac13) = c(\frac23)$ and $t^s$ is concave,
-$$ c(y) - c(x) \le a^s + b^s \le 2 \Big( \frac{a + b}{2} \Big)^s = \Big( \frac{3 (a + b)}{2} \Big)^s \le \Big( a + b + \frac13 \Big)^s = (y - x)^s , $$
-where $2 = 3^s$ was used, and $\frac32 (a + b) \le a + b + \frac13$ because $a + b \le \frac23$.
+1. For $k = 0$ the endpoints are $0$ and $1$, and $c(1) - c(0) = 1 = 1^s$. The endpoints of $C_{k+1}$ are $x'/3$ and $\frac23 + x'/3$ for endpoints $x'$ of $C_k$. If $x = x'/3$ and $y = y'/3$, then $c(y) - c(x) = \frac12 (c(y') - c(x')) \le \frac12 (3(y - x))^s = (y - x)^s$. The case $x, y \ge \frac23$ is the same. If $x = x'/3$ and $y = \frac23 + y'/3$, then in the same way $c(\frac13) - c(x) = \frac12 (c(1) - c(x')) \le u^s$ and $c(y) - c(\frac23) = \frac12 (c(y') - c(0)) \le v^s$, with $u = \frac13 - x$ and $v = y - \frac23$ in $[0, \frac13]$. Since $c(\frac13) = c(\frac23)$ and $t^s$ is concave,
+$$ c(y) - c(x) \le u^s + v^s \le 2 \Big( \frac{u + v}{2} \Big)^s = \Big( \frac{3 (u + v)}{2} \Big)^s \le \Big( u + v + \frac13 \Big)^s = (y - x)^s , $$
+where $2 = 3^s$ was used, and $\frac32 (u + v) \le u + v + \frac13$ because $u + v \le \frac23$.
 2. The endpoints are dense in $C$ and $c$ is continuous, so the bound holds for $x \le y$ in $C$. For $0 \le x \le y \le 1$, if $[x, y]$ misses $C$, then $c(x) = c(y)$. Otherwise let $x^*$ and $y^*$ be the least and the largest points of $C \cap [x, y]$. Then $c(x) = c(x^*)$, $c(y) = c(y^*)$ and $y^* - x^* \le y - x$.
 
-Now let $U \subseteq \mathbb{R}$ be closed and $[a', b'] = [\inf U, \sup U] \cap [0, 1]$. Then $\mu_c(U) \le \mu_c([a', b']) = c(b') - c(a') \le (\operatorname{diam} U)^s$, and $\mu_c(U) = 0$ if $U$ misses $[0, 1]$. @thm:haus-mass-distribution with $b = 1$ gives $\mathcal{H}^s(C) \ge 1$, and @prop:haus-cantor gives $\mathcal{H}^s(C) \le 1$.
+Now let $U \subseteq \mathbb{R}$ be closed and $[x_0, x_1] = [\inf U, \sup U] \cap [0, 1]$. Then $\mu_c(U) \le \mu_c([x_0, x_1]) = c(x_1) - c(x_0) \le (\operatorname{diam} U)^s$, and $\mu_c(U) = 0$ if $U$ misses $[0, 1]$. @thm:haus-mass-distribution with $b = 1$ gives $\mathcal{H}^s(C) \ge 1$, and @prop:haus-cantor gives $\mathcal{H}^s(C) \le 1$.
 :::
 
 ::: solution exr:haus-hutchinson

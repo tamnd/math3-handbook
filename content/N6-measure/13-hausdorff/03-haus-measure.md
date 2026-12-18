@@ -11,7 +11,7 @@ where only nonempty $U_j$ count, $(\operatorname{diam} U)^0 = 1$ for nonempty $U
 $$ \mathcal{H}^s(E) = \lim_{\delta \to 0} \mathcal{H}^s_\delta(E) = \sup_{\delta > 0} \mathcal{H}^s_\delta(E) . $$
 :::
 
-A smaller $\delta$ allows fewer covers, so $\mathcal{H}^s_\delta(E)$ increases as $\delta$ decreases, and the limit exists in $[0, \infty]$. We use no constant in front of the sum, as [@falconer2014] and Mathlib do. Some books multiply by a constant so that $\mathcal{H}^n$ is Lebesgue measure on $\mathbb{R}^n$; @prop:haus-lebesgue-line finds it.
+A smaller $\delta$ allows fewer covers, so $\mathcal{H}^s_\delta(E)$ increases as $\delta$ decreases, and the limit exists in $[0, \infty]$. We use no constant in front of the sum, as [@falconer2014] and Mathlib do. Some books multiply by a constant so that $\mathcal{H}^n$ is Lebesgue measure on $\mathbb{R}^n$. @prop:haus-lebesgue-line bounds this constant; its exact value needs the isodiametric inequality, which we state without proof.
 
 Why must $\delta$ tend to $0$? A large set can cut across the bends of a curve, as in @fig:haus-delta. Small sets must follow every bend, so the sums grow towards the length.
 
@@ -63,7 +63,7 @@ If $f : E \to Y$ is a similarity of ratio $r$, then $\mathcal{H}^s(f(E)) = r^s \
 Use @prop:haus-lipschitz for $f$ with $L = r$, and for its inverse with $L = 1/r$.
 :::
 
-Now we compare $\mathcal{H}^n$ with Lebesgue measure $m_n$. Let $\alpha_n = \pi^{n/2}/\Gamma(\frac n2 + 1)$ be the volume of the unit ball in $\mathbb{R}^n$, so $\alpha_1 = 2$ and $\alpha_2 = \pi$.
+Now we compare $\mathcal{H}^n$ with Lebesgue measure $m_n$. Let $\alpha_n = \pi^{n/2}/\Gamma(\frac n2 + 1)$ be the volume of the unit ball in $\mathbb{R}^n$ ($\Gamma$ is Euler's gamma function), so $\alpha_1 = 2$ and $\alpha_2 = \pi$.
 
 ::: proposition prop:haus-lebesgue-line
 1. On $\mathbb{R}$, $\mathcal{H}^1(E) = m^*(E)$ for every set $E$.

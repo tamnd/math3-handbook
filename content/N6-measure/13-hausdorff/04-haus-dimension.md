@@ -27,9 +27,9 @@ with $\sup \varnothing = 0$ and $\inf \varnothing = \infty$.
 The two formulas agree by @thm:haus-jump. At $s = \dim_H E$ itself, $\mathcal{H}^s(E)$ can be $0$, $\infty$ or a number in between. If $0 < \mathcal{H}^s(E) < \infty$, then $\dim_H E = s$.
 
 ::: proposition prop:haus-countable-stability
-Let $E, F, E_1, E_2, \dots \subseteq X$.
+Let $A, E, E_1, E_2, \dots \subseteq X$.
 
-1. If $E \subseteq F$, then $\dim_H E \le \dim_H F$.
+1. If $A \subseteq E$, then $\dim_H A \le \dim_H E$.
 2. $\dim_H \bigcup_i E_i = \sup_i \dim_H E_i$.
 3. A countable set has Hausdorff dimension $0$.
 4. If $f : E \to Y$ is Lipschitz with constant $L$, then $\dim_H f(E) \le \dim_H E$.

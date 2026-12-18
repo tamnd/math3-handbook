@@ -4,9 +4,9 @@ The Cantor function c is computed at the points i/3^12 from the ternary digits o
 first digit 1, a digit 2 gives a binary digit 1, and a 1 ends the expansion with a binary 1. The Cantor measure mu_c
 of an interval [x, x + d] is c(x + d) - c(x). Left: the graph of c, an interval U = [0.6, 0.8] on the x-axis, and
 its measure c(0.8) - c(0.6) = 3/4 - 1/2 = 1/4 on the y-axis. Right: for d = 10^(-e/8), e = 0, ..., 32 (each d
-rounded to the grid), the largest measure M(d) of an interval of length d, on logarithmic axes, with the lines d^s
-and 2 d^s for s = log 2/log 3. The proof of prop:haus-cantor gives mu_c(U) <= 2 (diam U)^s; the points lie below
-d^s, and touch it at d = 3^(-k).
+rounded to the grid), and for d = 3^(-k), k = 0, ..., 8, the largest measure M(d) of an interval of length d, on
+logarithmic axes, with the lines d^s and 2 d^s for s = log 2/log 3. The proof of prop:haus-cantor gives mu_c(U) <= 2
+(diam U)^s; the points lie below d^s, and the points at d = 3^(-k) lie on it, since M(3^(-k)) = 2^(-k) = (3^(-k))^s.
 
 The program checks c(1/3) = c(2/3) = 1/2 and c(1/9) = 1/4, the measure of U, and that M(d) <= d^s for every d (to
 1e-12), with equality at d = 3^(-k) for k = 1, ..., 8.
@@ -46,15 +46,15 @@ def M(n):
     return float((F[n:] - F[:-n]).max())
 
 
-DS = sorted({max(1, round(N * 10 ** (-e / 8))) for e in range(33)})
+DS = sorted({max(1, round(N * 10 ** (-e / 8))) for e in range(33)} | {3 ** (K - k) for k in range(9)})
 PTS = [(n / N, M(n)) for n in DS]
 assert all(m <= d ** S + 1e-12 for d, m in PTS)
-assert all(abs(M(3 ** (K - k)) - 2.0 ** -k) < 1e-12 for k in range(1, 9))
+assert all(abs(M(3 ** (K - k)) - 2.0 ** -k) < 1e-12 for k in range(9))
 
-ALT = ("Two panels. Left: the Cantor function, a staircase that rises from 0 to 1 with flat steps, an interval U"
-       " marked on the x-axis and its measure marked by a brace on the y-axis. Right: on logarithmic axes, dots "
-       "for the largest measure of an interval of length d, lying below a solid line for d to the power s and a "
-       "dashed line for twice that, and touching the solid line at some points.")
+ALT = ("Two panels. Left: the Cantor function, a staircase that rises from 0 to 1 with flat steps. An interval U "
+       "is marked on the x-axis, and its measure by a bar on the y-axis. Right: on logarithmic axes, dots show the "
+       "largest measure of an interval of length d. They lie below a solid line for d to the power s and a dashed "
+       "line for twice that. The dots at d equal to a power of 1/3 lie on the solid line.")
 
 
 @figure("n6-haus-mass", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

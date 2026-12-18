@@ -4253,6 +4253,14 @@ symbols:
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
     volume: N6
+  - latex: '\alpha_n'
+    meaning: the volume pi^(n/2)/Gamma(n/2 + 1) of the unit ball of the Euclidean space R^n
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\kappa_n'
+    meaning: the constant with H^n = kappa_n m_n on the Borel sets of the Euclidean space R^n, equal to 2^n/alpha_n
+    concept: hausdorff-measure
+    volume: N6
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: box-counting-dimension
