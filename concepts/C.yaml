@@ -1490,46 +1490,58 @@
 - id: blocked-algorithm
   term:
     en: blocked algorithm
+    vi: thuật toán khối
   forms:
     en: [blocked algorithms, blocked LU]
+    vi: [các thuật toán khối, LU khối]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [lu-factorization, matrix-product]
 - id: blas
   term:
     en: BLAS
+    vi: BLAS
   forms:
     en: [level-3 BLAS, level 3 BLAS, Basic Linear Algebra Subprograms]
+    vi: [BLAS cấp 3, các chương trình con đại số tuyến tính cơ bản]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [matrix-product]
 - id: rook-pivoting
   term:
     en: rook pivoting
+    vi: chọn trụ kiểu quân xe
   home: C3/03-lu-cholesky/03-luc-pivoting
   prerequisites: [partial-pivoting, complete-pivoting, pivot-growth-factor]
 - id: schur-complement
   term:
     en: Schur complement
+    vi: phần bù Schur
   forms:
     en: [Schur complements]
+    vi: [các phần bù Schur]
   home: C3/03-lu-cholesky/04-luc-schur
   prerequisites: [lu-factorization]
 - id: ldlt-factorization
   term:
     en: LDLᵀ factorization
+    vi: phân tích LDLᵀ
   forms:
     en: [LDLT factorization, LDLᵀ factorizations]
+    vi: [phân tích LDLT, các phân tích LDLᵀ]
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [symmetric-matrix, cholesky-factorization]
 - id: bunch-kaufman-pivoting
   term:
     en: Bunch-Kaufman pivoting
+    vi: chọn trụ Bunch-Kaufman
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [ldlt-factorization, pivot-growth-factor]
 - id: condition-estimator
   term:
     en: condition estimator
+    vi: bộ ước lượng số điều kiện
   forms:
     en: [condition estimators, condition estimation]
+    vi: [các bộ ước lượng số điều kiện, ước lượng số điều kiện]
   home: C3/03-lu-cholesky/06-luc-estimate
   prerequisites: [condition-number, lu-factorization]
 # C4 Optimization
