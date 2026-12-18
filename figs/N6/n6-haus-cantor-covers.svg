@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.23pt" viewBox="0 0 378.1 122.23">
-<!-- figure n6-haus-cantor-covers from figs/N6/n6-haus-cantor-covers.py, function cantor_covers; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-cantor-covers", "source": "figs/N6/n6-haus-cantor-covers.py", "function": "cantor_covers", "labels": [], "sha256": "592147b8b6af4bbc6099e77dc6de2264d7b722d346c86271411288fbd5a15ef8", "alt": "Five rows of intervals, the stages 0 to 4 of the Cantor set, each row with a label giving its number of intervals. A thin shaded vertical strip crosses all rows near 0.65; in the third row it meets just one interval."}</metadata>
+<!-- figure n6-haus-cantor-covers from figs/N6/n6-haus-cantor-covers.py, function cantor_covers; fig:haus-cantor-covers -->
+<metadata id="m3-figure">{"name": "n6-haus-cantor-covers", "source": "figs/N6/n6-haus-cantor-covers.py", "function": "cantor_covers", "labels": ["fig:haus-cantor-covers"], "sha256": "592147b8b6af4bbc6099e77dc6de2264d7b722d346c86271411288fbd5a15ef8", "alt": "Five rows of intervals, the stages 0 to 4 of the Cantor set, each row with a label giving its number of intervals. A thin shaded vertical strip crosses all rows near 0.65; in the third row it meets just one interval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

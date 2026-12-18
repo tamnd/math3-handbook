@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="50.2pt" viewBox="0 0 378.1 50.2">
-<!-- figure n6-haus-koch from figs/N6/n6-haus-koch.py, function koch; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-koch", "source": "figs/N6/n6-haus-koch.py", "function": "koch", "labels": [], "sha256": "5c4bfdd73bef24309a4e3007a531e24a1a1cc6f7cdf795c0b7775bb3dc36760f", "alt": "Four panels side by side. First: a segment under a flat shaded triangle. Second: the first stage, four segments with a peak in the middle, over the same triangle with four smaller darker triangles inside it. Third and fourth: the stages 2 and 4, a curve with more and more small peaks."}</metadata>
+<!-- figure n6-haus-koch from figs/N6/n6-haus-koch.py, function koch; fig:haus-koch -->
+<metadata id="m3-figure">{"name": "n6-haus-koch", "source": "figs/N6/n6-haus-koch.py", "function": "koch", "labels": ["fig:haus-koch"], "sha256": "5c4bfdd73bef24309a4e3007a531e24a1a1cc6f7cdf795c0b7775bb3dc36760f", "alt": "Four panels side by side. First: a segment under a flat shaded triangle. Second: the first stage, four segments with a peak in the middle, over the same triangle with four smaller darker triangles inside it. Third and fourth: the stages 2 and 4, a curve with more and more small peaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

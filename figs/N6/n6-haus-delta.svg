@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="133.82pt" viewBox="0 0 377.42 133.82">
-<!-- figure n6-haus-delta from figs/N6/n6-haus-delta.py, function delta_fig; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-delta", "source": "figs/N6/n6-haus-delta.py", "function": "delta_fig", "labels": [], "sha256": "af7aac9b095d6438df7c7f2a387d74c637241f345bb1b4acb8edf6b28edad859", "alt": "Two panels. Left: a wavy curve cut into a few pieces in two alternating colours, with dots where the pieces meet. Right: a sequence of points that mostly rises, the sum of the diameters of the pieces against the bound delta on a logarithmic axis that runs from 1 on the left to 0.01 on the right, approaching a dashed horizontal line at the length of the curve."}</metadata>
+<!-- figure n6-haus-delta from figs/N6/n6-haus-delta.py, function delta_fig; fig:haus-delta -->
+<metadata id="m3-figure">{"name": "n6-haus-delta", "source": "figs/N6/n6-haus-delta.py", "function": "delta_fig", "labels": ["fig:haus-delta"], "sha256": "af7aac9b095d6438df7c7f2a387d74c637241f345bb1b4acb8edf6b28edad859", "alt": "Two panels. Left: a wavy curve cut into a few pieces in two alternating colours, with dots where the pieces meet. Right: a sequence of points that mostly rises, the sum of the diameters of the pieces against the bound delta on a logarithmic axis that runs from 1 on the left to 0.01 on the right, approaching a dashed horizontal line at the length of the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -50,6 +50,7 @@ func TestBoxDim(t *testing.T) {
 		{"Sierpinski triangle", SierpinskiMaps(), 2, []int{3, 4, 5, 6, 7, 8}, 500000, math.Log(3) / math.Log(2)},
 		{"Sierpinski carpet", CarpetMaps(), 3, []int{1, 2, 3, 4, 5}, 1000000, math.Log(8) / math.Log(3)},
 		{"Koch curve", KochMaps(), 3, []int{2, 3, 4, 5, 6}, 500000, math.Log(4) / math.Log(3)},
+		{"ratios 1/2, 1/4", []Map{Scale(0.5, 0, 0), Scale(0.25, 0.75, 0)}, 2, []int{4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}, 1000000, math.Log((1+math.Sqrt(5))/2) / math.Log(2)},
 	}
 	for _, c := range cases {
 		pts := ChaosGame(c.maps, c.n, 100, 1)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="123.98pt" viewBox="0 0 369.2 123.98">
-<!-- figure n6-haus-opening from figs/N6/n6-haus-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-opening", "source": "figs/N6/n6-haus-opening.py", "function": "opening", "labels": [], "sha256": "d6ad8684bdf2b0c24106ae58372d99664eacad7717b75378b83a8030c85680f0", "alt": "Three panels. Left: a quarter circle covered by 12 small overlapping discs along it. Middle: four rows of intervals, the first four stages of the Cantor set, and the eight short intervals of the last row each inside a small box. Right: a unit square cut into a 4 by 4 grid, with a disc around each small square."}</metadata>
+<!-- figure n6-haus-opening from figs/N6/n6-haus-opening.py, function opening; fig:haus-opening -->
+<metadata id="m3-figure">{"name": "n6-haus-opening", "source": "figs/N6/n6-haus-opening.py", "function": "opening", "labels": ["fig:haus-opening"], "sha256": "d6ad8684bdf2b0c24106ae58372d99664eacad7717b75378b83a8030c85680f0", "alt": "Three panels. Left: a quarter circle covered by 12 small overlapping discs along it. Middle: four rows of intervals, the first four stages of the Cantor set, and the eight short intervals of the last row each inside a small box. Right: a unit square cut into a 4 by 4 grid, with a disc around each small square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

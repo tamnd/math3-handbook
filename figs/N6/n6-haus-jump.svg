@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.14pt" viewBox="0 0 378.1 135.14">
-<!-- figure n6-haus-jump from figs/N6/n6-haus-jump.py, function jump; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-jump", "source": "figs/N6/n6-haus-jump.py", "function": "jump", "labels": [], "sha256": "d6f2cbb67df599d006ceb3b9286a2790fc3f4beb753fc217a1ac21308460bad2", "alt": "Five decreasing curves over s from 0 to 1, cut off at height 3. All pass through one point at s about 0.63 and height 1, marked by a dot and a dashed vertical line. The steeper curves, for larger k, are above 3 to the left of that point and near 0 to the right."}</metadata>
+<!-- figure n6-haus-jump from figs/N6/n6-haus-jump.py, function jump; fig:haus-jump -->
+<metadata id="m3-figure">{"name": "n6-haus-jump", "source": "figs/N6/n6-haus-jump.py", "function": "jump", "labels": ["fig:haus-jump"], "sha256": "d6f2cbb67df599d006ceb3b9286a2790fc3f4beb753fc217a1ac21308460bad2", "alt": "Five decreasing curves over s from 0 to 1, cut off at height 3. All pass through one point at s about 0.63 and height 1, marked by a dot and a dashed vertical line. The steeper curves, for larger k, are above 3 to the left of that point and near 0 to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

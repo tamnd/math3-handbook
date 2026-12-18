@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="171.87pt" viewBox="0 0 378.1 171.87">
-<!-- figure n6-haus-dimensions from figs/N6/n6-haus-dimensions.py, function dimensions; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-dimensions", "source": "figs/N6/n6-haus-dimensions.py", "function": "dimensions", "labels": [], "sha256": "59fd4046b53e57f000bfd41e09fecb16da5da49feeb06ce978a5a32f5b1e2d31", "alt": "A horizontal bar chart with eight rows: a finite set, the set of reciprocals 1 over n, the rationals in the unit interval, the Cantor set, the Koch curve, the Sierpinski triangle, the Sierpinski carpet and the unit square. The bars grow from 0 to 2 down the rows; the first three rows have no bar, and the second and third rows carry hollow markers at 1/2 and at 1 for the box-counting dimension."}</metadata>
+<!-- figure n6-haus-dimensions from figs/N6/n6-haus-dimensions.py, function dimensions; fig:haus-dimensions -->
+<metadata id="m3-figure">{"name": "n6-haus-dimensions", "source": "figs/N6/n6-haus-dimensions.py", "function": "dimensions", "labels": ["fig:haus-dimensions"], "sha256": "59fd4046b53e57f000bfd41e09fecb16da5da49feeb06ce978a5a32f5b1e2d31", "alt": "A horizontal bar chart with eight rows: a finite set, the set of reciprocals 1 over n, the rationals in the unit interval, the Cantor set, the Koch curve, the Sierpinski triangle, the Sierpinski carpet and the unit square. The bars grow from 0 to 2 down the rows; the first three rows have no bar, and the second and third rows carry hollow markers at 1/2 and at 1 for the box-counting dimension."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

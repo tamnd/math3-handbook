@@ -1074,6 +1074,8 @@ symbols:
         meaning: the standard normal density, e^(-x^2/2) divided by the square root of 2 pi
       - scope: S22
         meaning: the height of the standard normal curve at z
+      - scope: N6/13-hausdorff
+        meaning: the sum of the powers r_i^s of the ratios of a family of similarities
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2226,6 +2228,9 @@ symbols:
     meaning: the dimension of a space over a given field
     concept: dimension
     volume: A2
+    local:
+      - scope: N6/13-hausdorff
+        meaning: the Hausdorff dimension dim_H E and the box-counting dimension dim_B E of a set E
   - latex: '\operatorname{Hom}(., .)'
     meaning: the space of linear maps from one space to another
     concept: hom-space
@@ -3292,6 +3297,8 @@ symbols:
         meaning: the field norm of β, the determinant of multiplication by β
       - scope: A5/08-radicals
         meaning: the field norm of β, the determinant of multiplication by β
+      - scope: N6/13-hausdorff
+        meaning: the number N_delta(E) of the grid cubes of side delta that meet a set E
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -4232,6 +4239,27 @@ symbols:
     volume: N6
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
+    volume: N6
+  # N6 Measure, Chapter 13
+  - latex: '\operatorname{dist}(., .)'
+    meaning: the distance between two sets A and B of a metric space, the infimum of d(a, b) over a in A and b in B
+    concept: metric-outer-measure
+    volume: N6
+  - latex: '\mathcal{H}^{.}'
+    meaning: the s-dimensional Hausdorff measure on a metric space
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\mathcal{H}^{.}_{.}'
+    meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\underline{\dim}_B .'
+    meaning: the lower box-counting dimension of a bounded set
+    concept: box-counting-dimension
+    volume: N6
+  - latex: '\overline{\dim}_B .'
+    meaning: the upper box-counting dimension of a bounded set
+    concept: box-counting-dimension
     volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'

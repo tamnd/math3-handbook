@@ -1,14 +1,14 @@
 """N6, Chapter 13, fig:haus-mass. The Cantor measure of small sets, against the mass distribution bound.
 
-The Cantor function F is computed at the points i/3^12 from the ternary digits of i: the digits are read until the
-first digit 1, a digit 2 gives a binary digit 1, and a 1 ends the expansion with a binary 1. The Cantor measure mu
-of an interval [x, x + d] is F(x + d) - F(x). Left: the graph of F, an interval U = [0.6, 0.8] on the x-axis, and
-its measure F(0.8) - F(0.6) = 3/4 - 1/2 = 1/4 on the y-axis. Right: for d = 10^(-e/8), e = 0, ..., 32 (each d
+The Cantor function c is computed at the points i/3^12 from the ternary digits of i: the digits are read until the
+first digit 1, a digit 2 gives a binary digit 1, and a 1 ends the expansion with a binary 1. The Cantor measure mu_c
+of an interval [x, x + d] is c(x + d) - c(x). Left: the graph of c, an interval U = [0.6, 0.8] on the x-axis, and
+its measure c(0.8) - c(0.6) = 3/4 - 1/2 = 1/4 on the y-axis. Right: for d = 10^(-e/8), e = 0, ..., 32 (each d
 rounded to the grid), the largest measure M(d) of an interval of length d, on logarithmic axes, with the lines d^s
-and 2 d^s for s = log 2/log 3. The proof of prop:haus-cantor gives mu(U) <= 2 (diam U)^s; the points lie below d^s,
-and touch it at d = 3^(-k).
+and 2 d^s for s = log 2/log 3. The proof of prop:haus-cantor gives mu_c(U) <= 2 (diam U)^s; the points lie below
+d^s, and touch it at d = 3^(-k).
 
-The program checks F(1/3) = F(2/3) = 1/2 and F(1/9) = 1/4, the measure of U, and that M(d) <= d^s for every d (to
+The program checks c(1/3) = c(2/3) = 1/2 and c(1/9) = 1/4, the measure of U, and that M(d) <= d^s for every d (to
 1e-12), with equality at d = 3^(-k) for k = 1, ..., 8.
 """
 
@@ -70,8 +70,8 @@ def mass(a, b):
     a.helper((0, lo), (U[0], lo))
     a.helper((0, hi), (U[1], hi))
     a.segment((0, lo), (0, hi), color="accent", width=2.0)
-    a.label((0, (lo + hi) / 2), r"\mu(U)", pos="right", size="footnotesize")
-    a.caption = r"the Cantor function $F$"
+    a.label((0, (lo + hi) / 2), r"\mu_c(U)", pos="right", size="footnotesize")
+    a.caption = r"the Cantor function $c$"
     b.axes(-4, 0, -3, 0.5, xlabel=r"d", ylabel="", xticks=[-4, -3, -2, -1, 0],
            xticklabels=[r"10^{-4}", r"10^{-3}", r"10^{-2}", r"10^{-1}", "1"], yticks=[-3, -2, -1, 0],
            yticklabels=[r"10^{-3}", r"10^{-2}", r"10^{-1}", "1"], origin=(-4, -3), over=0.2, zero="")
@@ -82,4 +82,4 @@ def mass(a, b):
     b.label(top, r"2d^{\,s}", pos="above left", size="footnotesize")
     for d, m in PTS:
         b.point((math.log10(d), math.log10(m)), color="accent", r=1.3)
-    b.caption = r"largest $\mu([x, x + d])$"
+    b.caption = r"largest $\mu_c([x, x + d])$"

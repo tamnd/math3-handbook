@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.85pt" height="157pt" viewBox="0 0 376.85 157">
-<!-- figure n6-haus-box-loglog from figs/N6/n6-haus-box-loglog.py, function box_loglog; no label -->
-<metadata id="m3-figure">{"name": "n6-haus-box-loglog", "source": "figs/N6/n6-haus-box-loglog.py", "function": "box_loglog", "labels": [], "sha256": "1b1a79a0c9e876d5d772d729c3eb20acf117696276409270afaac6467d690a7c", "alt": "On axes of log N against log of 1 over delta, three rows of dots in three colours, each close to a straight fitted line. The line for the Sierpinski triangle is steepest, then the Koch curve, then the Cantor set; a label at the right end of each line gives the set and the fitted slope."}</metadata>
+<!-- figure n6-haus-box-loglog from figs/N6/n6-haus-box-loglog.py, function box_loglog; fig:haus-box-loglog -->
+<metadata id="m3-figure">{"name": "n6-haus-box-loglog", "source": "figs/N6/n6-haus-box-loglog.py", "function": "box_loglog", "labels": ["fig:haus-box-loglog"], "sha256": "1b1a79a0c9e876d5d772d729c3eb20acf117696276409270afaac6467d690a7c", "alt": "On axes of log N against log of 1 over delta, three rows of dots in three colours, each close to a straight fitted line. The line for the Sierpinski triangle is steepest, then the Koch curve, then the Cantor set; a label at the right end of each line gives the set and the fitted slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
