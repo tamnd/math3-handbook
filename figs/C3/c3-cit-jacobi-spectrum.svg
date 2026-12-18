@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.89pt" height="100.37pt" viewBox="0 0 301.89 100.37">
-<!-- figure c3-cit-jacobi-spectrum from figs/C3/c3-cit-jacobi-spectrum.py, function spectrum; no label -->
-<metadata id="m3-figure">{"name": "c3-cit-jacobi-spectrum", "source": "figs/C3/c3-cit-jacobi-spectrum.py", "function": "spectrum", "labels": [], "sha256": "56007ec6d62fbd0f943c11c1227d61824e9406d47c62099e4ae667a58a4a3483", "alt": "Dots on a real line from -1 to 1. There are 49 dots in columns: one column of 7 dots at 0, shorter columns at other values, and single dots at the two ends, -0.924 and 0.924, which are marked. The picture is symmetric about 0."}</metadata>
+<!-- figure c3-cit-jacobi-spectrum from figs/C3/c3-cit-jacobi-spectrum.py, function spectrum; fig:cit-jacobi-spectrum -->
+<metadata id="m3-figure">{"name": "c3-cit-jacobi-spectrum", "source": "figs/C3/c3-cit-jacobi-spectrum.py", "function": "spectrum", "labels": ["fig:cit-jacobi-spectrum"], "sha256": "56007ec6d62fbd0f943c11c1227d61824e9406d47c62099e4ae667a58a4a3483", "alt": "Dots on a real line from -1 to 1. There are 49 dots in columns: one column of 7 dots at 0, shorter columns at other values, and single dots at the two ends, -0.924 and 0.924, which are marked. The picture is symmetric about 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

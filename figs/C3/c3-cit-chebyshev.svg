@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.41pt" height="160.87pt" viewBox="0 0 279.41 160.87">
-<!-- figure c3-cit-chebyshev from figs/C3/c3-cit-chebyshev.py, function chebyshev; no label -->
-<metadata id="m3-figure">{"name": "c3-cit-chebyshev", "source": "figs/C3/c3-cit-chebyshev.py", "function": "chebyshev", "labels": [], "sha256": "be8607f4c5f32461e78f8c71898c917c12a04762f835ec46583db580af1a4fe9", "alt": "Two curves over t from 0 to 9.5, both equal to 1 at t = 0. The Richardson polynomial (1 - t/5)^5 falls to 0 at t = 5 and dips to -0.328 at t = 9. The Chebyshev polynomial falls fast and then waves between -0.0624 and 0.0624 on the shaded interval [1, 9], touching these levels six times."}</metadata>
+<!-- figure c3-cit-chebyshev from figs/C3/c3-cit-chebyshev.py, function chebyshev; fig:cit-chebyshev -->
+<metadata id="m3-figure">{"name": "c3-cit-chebyshev", "source": "figs/C3/c3-cit-chebyshev.py", "function": "chebyshev", "labels": ["fig:cit-chebyshev"], "sha256": "be8607f4c5f32461e78f8c71898c917c12a04762f835ec46583db580af1a4fe9", "alt": "Two curves over t from 0 to 9.5, both equal to 1 at t = 0. The Richardson polynomial (1 - t/5)^5 falls to 0 at t = 5 and dips to -0.328 at t = 9. The Chebyshev polynomial falls fast and then waves between -0.0624 and 0.0624 on the shaded interval [1, 9], touching these levels six times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

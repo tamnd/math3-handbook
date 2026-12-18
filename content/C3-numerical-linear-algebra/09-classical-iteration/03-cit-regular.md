@@ -5,7 +5,7 @@ title: Regular splittings
 A splitting $A = M - N$ gives the iteration $M x_{k+1} = N x_k + b$ with the matrix $G = M^{-1} N$. Varga found a class of splittings for which the sign of $A^{-1}$ decides convergence.
 
 ::: definition def:cit-regular-splitting (Regular splitting)
-A splitting $A = M - N$ is **regular** if $M$ is invertible, $M^{-1} \ge 0$ and $N \ge 0$.
+A splitting $A = M - N$ is a **regular splitting** if $M$ is invertible, $M^{-1} \ge 0$ and $N \ge 0$.
 :::
 
 If $A = D - L - U$ with $D > 0$ diagonal and $L, U \ge 0$, then Jacobi ($M = D$, $N = L + U$) and Gauss-Seidel ($M = D - L$, $N = U$) are regular. For Gauss-Seidel, $D^{-1} L$ is strictly lower triangular, so $(D^{-1} L)^{n} = 0$ and

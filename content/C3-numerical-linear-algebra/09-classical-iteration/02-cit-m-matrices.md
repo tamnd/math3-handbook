@@ -66,7 +66,7 @@ We saw that $A = 4I - B$ with $\rho(B) < 4$. By the proof of @thm:cit-m-matrix, 
 The 5-point matrix of the $3 \times 3$ grid, $n = 9$. (a) The sign pattern: 4 on the diagonal (accent) and $-1$ for the 24 entries of neighbours (grey). (b) The inverse as a heat map: every entry is positive, from $3/224 \approx 0.013$ to $3/8$ at the centre.
 :::
 
-Non-example: the Z-matrix $\begin{pmatrix} 1 & -2 \\ -2 & 1 \end{pmatrix}$ is not an M-matrix. Its inverse is $\frac{1}{3} \begin{pmatrix} -1 & -2 \\ -2 & -1 \end{pmatrix}$, and $Ax = (x_1 - 2x_2, x_2 - 2x_1)$ cannot have two positive entries.
+Non-example: the Z-matrix $\begin{pmatrix} 1 & -2 \\ -2 & 1 \end{pmatrix}$ is not an M-matrix. Its inverse is $\frac{1}{3} \begin{pmatrix} -1 & -2 \\ -2 & -1 \end{pmatrix}$, and for $x > 0$ the vector $Ax = (x_1 - 2x_2, x_2 - 2x_1)$ cannot have two positive entries.
 
 ## Nonnegative matrices in A2 {#sec:cit-link-a2 link=A2}
 

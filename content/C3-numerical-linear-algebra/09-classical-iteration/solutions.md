@@ -6,13 +6,13 @@ title: Solutions
 
 ::: answer chk:cit-opening
 1. Here $h = 1/4$, so the largest eigenvalue is $\cos(\pi/4) = 0.7071$ and the smallest is $-0.7071$.
-2. $\rho_J = \cos(\pi/64)$, and $6 \ln 10 / (-\ln \cos(\pi/64)) \approx 11{,}463$ steps, about 4 times the 2,862 of $m = 31$.
+2. $\rho_J = \cos(\pi/64)$, and $6 \ln 10 / (-\ln \cos(\pi/64)) \approx 11{,}463$ steps, about 4 times the 2,863 of $m = 31$.
 3. $\rho(G_{GS}) = \rho(G_J)^{2}$, so $-\ln \rho$ is twice as large.
 :::
 
 ::: answer chk:cit-m-matrices
 1. Yes. It is a Z-matrix, $s = 3$, $B = \begin{pmatrix} 0 & 1 \\ 2 & 0 \end{pmatrix}$ and $\rho(B) = \sqrt{2} < 3$.
-2. $a_{ii} = s - b_{ii}$, and $b_{ii} \le \rho(B) < s$ by @lem:cit-nonnegative, since $B \ge b_{ii} E_{ii}$.
+2. $a_{ii} = s - b_{ii}$, and $b_{ii} \le \rho(B) < s$ by @lem:cit-nonnegative, since $B \ge b_{ii} E_{ii}$, where $E_{ii}$ is the matrix with 1 at $(i, i)$ and 0 elsewhere.
 3. No. The identity is an M-matrix, and its inverse has zeros. The inverse is positive when $B$ is irreducible.
 :::
 
@@ -70,7 +70,7 @@ With $c = \cos(\pi/16)$:
 
 ::: solution exr:cit-gs-square-2x2
 1. $G_J = \begin{pmatrix} 0 & -a \\ -b & 0 \end{pmatrix}$ has the eigenvalues $\pm \sqrt{ab}$, so $\rho(G_J) = \sqrt{\lvert ab \rvert}$. $(D - L)^{-1} = \begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$ and $G_{GS} = \begin{pmatrix} 0 & -a \\ 0 & ab \end{pmatrix}$, so $\rho(G_{GS}) = \lvert ab \rvert$.
-2. $J(\alpha) = \begin{pmatrix} 0 & \alpha^{-1} u \\ \alpha l & 0 \end{pmatrix}$ has the characteristic polynomial $\lambda^{2} - ul$, which does not depend on $\alpha$.
+2. Let $u$ and $l$ be the entries off the diagonal of $D^{-1} U$ and $D^{-1} L$. Then $J(\alpha) = \begin{pmatrix} 0 & \alpha^{-1} u \\ \alpha l & 0 \end{pmatrix}$ has the characteristic polynomial $\lambda^{2} - ul$, which does not depend on $\alpha$.
 :::
 
 ::: solution exr:cit-tridiagonal
@@ -110,11 +110,11 @@ If $A = sI - B$ with $\rho(B) < s$, a real eigenvalue of $A$ is $s - \beta$ with
 :::
 
 ::: solution exr:cit-chebyshev-optimal
-Let $E = 1/T_k(\sigma)$. At the $k + 1$ points $\lambda_j$ with $y(\lambda_j) = \cos(j\pi/k)$, $p_k$ takes the values $\pm E$ with alternating signs. Let $q$ have degree at most $k$, $q(0) = 1$ and $\lvert q \rvert \le E$ on $[a, b]$. Then $d = p_k - q$ has $d(\lambda_j) \ge 0$ where $p_k(\lambda_j) = E$ and $d(\lambda_j) \le 0$ where $p_k(\lambda_j) = -E$. As in the proof of @thm:bap-chebyshev-minimal, $d$ has $k$ zeros in $[a, b]$, counted with multiplicity. With $d(0) = 0$ that gives $k + 1$ zeros, so $d = 0$.
+Let $E = 1/T_k(\sigma)$. At the $k + 1$ points $\lambda_j$ with $y(\lambda_j) = \cos(j\pi/k)$, $p_k$ takes the values $\pm E$ with alternating signs. Let $q$ have degree at most $k$, $q(0) = 1$ and $\lvert q \rvert \le E$ on $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$. Then $d = p_k - q$ has $d(\lambda_j) \ge 0$ where $p_k(\lambda_j) = E$ and $d(\lambda_j) \le 0$ where $p_k(\lambda_j) = -E$. As in the proof of @thm:bap-chebyshev-minimal, $d$ has $k$ zeros in $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$, counted with multiplicity. With $d(0) = 0$ that gives $k + 1$ zeros, so $d = 0$.
 :::
 
 ::: solution exr:cit-compute-omega
-The search gives the fewest steps, 92, at $\omega = 1.83$. The formula gives $\omega_{\mathrm{opt}} = 1.8215$ and 94 steps. The formula minimizes the asymptotic rate. At $\omega_{\mathrm{opt}}$ the matrix $G_\omega$ has a Jordan block and the error decays like $k \rho^{k}$. A slightly larger $\omega$ has a slightly larger radius but no Jordan block, and for six digits that wins. The curve of @fig:cit-omega is flat to the right of $\omega_{\mathrm{opt}}$, so the loss is small.
+The search gives the fewest steps, 92, at $\omega = 1.83$. The formula gives $\omega_{\mathrm{opt}} = 1.8215$ and 94 steps. The formula minimizes the asymptotic rate. At $\omega_{\mathrm{opt}}$ the matrix $G_\omega$ has a Jordan block and the error decays like $k \rho^{k}$. A slightly larger $\omega$ has a slightly larger radius but no Jordan block, and for six digits that wins. The curve of @fig:cit-omega rises only with slope 1 to the right of $\omega_{\mathrm{opt}}$, so the loss is small.
 :::
 
 ::: solution exr:cit-lean-omega

@@ -2482,6 +2482,9 @@ symbols:
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
+    local:
+      - scope: C3/09-classical-iteration
+        meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -4136,6 +4139,18 @@ symbols:
     concept: rank-of-smooth-map
     volume: G4
   # C3 Numerical Linear Algebra, Chapter 9
+  - latex: 'G_{J}'
+    meaning: the Jacobi iteration matrix D^(-1)(L + U) of A = D - L - U
+    concept: jacobi-iteration
+    volume: C3
+  - latex: 'G_{GS}'
+    meaning: the Gauss-Seidel iteration matrix (D - L)^(-1) U of A = D - L - U
+    concept: gauss-seidel-iteration
+    volume: C3
+  - latex: 'G_{\omega}'
+    meaning: the SOR iteration matrix with the relaxation parameter omega
+    concept: successive-over-relaxation
+    volume: C3
   - latex: '\omega_{\mathrm{opt}}'
     meaning: the relaxation parameter of SOR with the least spectral radius
     concept: consistently-ordered

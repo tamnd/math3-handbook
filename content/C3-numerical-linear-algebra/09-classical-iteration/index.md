@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From C1: [[matrix-splitting|splittings]] (@def:itm-splitting) and their convergence (@thm:itm-splitting-converges), [[jacobi-iteration|Jacobi]], [[gauss-seidel-iteration|Gauss-Seidel]] and [[successive-over-relaxation|SOR]] (@def:itm-sor), the [[discrete-laplacian|discrete Laplacian]] and its eigenvalues (@prop:itm-laplacian-eigen), and the [[chebyshev-polynomial|Chebyshev polynomials]] (@def:bap-chebyshev-t). From A2: the [[spectral-radius|spectral radius]], Gelfand's formula (@thm:man-gelfand) and the Perron-Frobenius theorem (@thm:man-perron-frobenius).
+From C1: [[matrix-splitting|splittings]] (@def:itm-splitting) and their convergence (@thm:itm-splitting-converges), [[jacobi-iteration|Jacobi]], [[gauss-seidel-iteration|Gauss-Seidel]] and [[successive-over-relaxation|SOR]] (@def:itm-sor), the [[discrete-laplacian|discrete Laplacian]] and its eigenvalues (@prop:itm-laplacian-eigen), and the Chebyshev polynomials (@def:bap-chebyshev-t). From A2: the [[spectral-radius|spectral radius]], Gelfand's formula (@thm:man-gelfand) and the Perron-Frobenius theorem (@thm:man-perron-frobenius).

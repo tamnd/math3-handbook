@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.27pt" height="157.01pt" viewBox="0 0 299.27 157.01">
-<!-- figure c3-cit-red-black from figs/C3/c3-cit-red-black.py, function redblack; no label -->
-<metadata id="m3-figure">{"name": "c3-cit-red-black", "source": "figs/C3/c3-cit-red-black.py", "function": "redblack", "labels": [], "sha256": "402a43b3f1e0d2120dbf6166f1d10fb4f17e130209544d12c809d518e9bb5dd7", "alt": "Left: a 7 by 7 grid of points joined to their neighbours, coloured like a chessboard, filled accent points (red) where i + j is even and hollow points (black) where it is odd; every edge joins a filled and a hollow point. Right: the spy plot of the 49 by 49 matrix in the red-black order: two diagonal lines in the diagonal blocks of sizes 25 and 24, and scattered entries in the two blocks off the diagonal."}</metadata>
+<!-- figure c3-cit-red-black from figs/C3/c3-cit-red-black.py, function redblack; fig:cit-red-black -->
+<metadata id="m3-figure">{"name": "c3-cit-red-black", "source": "figs/C3/c3-cit-red-black.py", "function": "redblack", "labels": ["fig:cit-red-black"], "sha256": "402a43b3f1e0d2120dbf6166f1d10fb4f17e130209544d12c809d518e9bb5dd7", "alt": "Left: a 7 by 7 grid of points joined to their neighbours, coloured like a chessboard, filled accent points (red) where i + j is even and hollow points (black) where it is odd; every edge joins a filled and a hollow point. Right: the spy plot of the 49 by 49 matrix in the red-black order: two diagonal lines in the diagonal blocks of sizes 25 and 24, and scattered entries in the two blocks off the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

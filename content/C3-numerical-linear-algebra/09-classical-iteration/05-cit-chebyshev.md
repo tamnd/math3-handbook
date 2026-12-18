@@ -2,7 +2,7 @@
 title: Chebyshev acceleration
 ---
 
-In this section $A$ is symmetric and its eigenvalues lie in an interval $[a, b]$ with $0 < a < b$. We write $\kappa = b/a$.
+In this section $A$ is symmetric and its eigenvalues lie in an interval $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ with $0 < \lambda_{\mathrm{lo}} < \lambda_{\mathrm{hi}}$. We write $\kappa = \lambda_{\mathrm{hi}}/\lambda_{\mathrm{lo}}$.
 
 ## Richardson iteration
 
@@ -25,7 +25,7 @@ for i := range x {
 ```
 
 ::: proposition prop:cit-richardson-optimal (The best step)
-The spectral radius of $I - \alpha A$ is $\max(\lvert 1 - \alpha \lambda_{\min} \rvert, \lvert 1 - \alpha \lambda_{\max} \rvert)$. It is least for $\alpha = 2/(\lambda_{\min} + \lambda_{\max})$, and then it is $(\kappa - 1)/(\kappa + 1)$ with $\kappa = \lambda_{\max} / \lambda_{\min}$.
+The spectral radius of $I - \alpha A$ is $\max(\lvert 1 - \alpha \lambda_{\min} \rvert, \lvert 1 - \alpha \lambda_{\max} \rvert)$. It is least for $\alpha = 2/(\lambda_{\min} + \lambda_{\max})$, and then it is $(\kappa - 1)/(\kappa + 1)$, with $\kappa$ for the interval $[\lambda_{\min}, \lambda_{\max}]$.
 :::
 
 ::: proof
@@ -42,14 +42,14 @@ For the model problem $\kappa \approx 4/(\pi h)^{2}$, so the best Richardson ste
 
 ## Polynomial acceleration
 
-Any method that forms $x_{k+1}$ from $x_0$ and the residuals $r_0, \dots, r_k$ by fixed linear combinations has the error $e_k = x_k - x^{*} = p_k(A) e_0$, with a polynomial $p_k$ of degree $k$ and $p_k(0) = 1$. For Richardson $p_k(\lambda) = (1 - \alpha \lambda)^{k}$. Since $A$ is symmetric,
-$$ \lVert e_k \rVert_2 \le \max_{a \le \lambda \le b} \lvert p_k(\lambda) \rvert \, \lVert e_0 \rVert_2 . $$
-So we want the polynomial with $p(0) = 1$ that is smallest on $[a, b]$. The map $y(\lambda) = (b + a - 2\lambda)/(b - a)$ sends $[a, b]$ onto $[-1, 1]$ and 0 to $\sigma = (b + a)/(b - a) > 1$. By the minimal property of the Chebyshev polynomial (@thm:bap-chebyshev-minimal, @exr:cit-chebyshev-optimal), the best choice is
-$$ p_k(\lambda) = \frac{T_k(y(\lambda))}{T_k(\sigma)} , \qquad \max_{a \le \lambda \le b} \lvert p_k(\lambda) \rvert = \frac{1}{T_k(\sigma)} . $$ {#eq:cit-chebyshev-p}
+Any method that forms $x_{k+1}$ from $x_0$ and the residuals $r_0, \dots, r_k$ by fixed linear combinations has the error $e_k = x_k - x^{*} = p_k(A) e_0$, with a polynomial $p_k$ of degree at most $k$ and $p_k(0) = 1$. For Richardson $p_k(\lambda) = (1 - \alpha \lambda)^{k}$. Since $A$ is symmetric,
+$$ \lVert e_k \rVert_2 \le \max_{\lambda_{\mathrm{lo}} \le \lambda \le \lambda_{\mathrm{hi}}} \lvert p_k(\lambda) \rvert \, \lVert e_0 \rVert_2 . $$
+So we want the polynomial with $p(0) = 1$ that is smallest on $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$. The map $y(\lambda) = (\lambda_{\mathrm{hi}} + \lambda_{\mathrm{lo}} - 2\lambda)/(\lambda_{\mathrm{hi}} - \lambda_{\mathrm{lo}})$ sends $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ onto $[-1, 1]$ and 0 to $\sigma = (\lambda_{\mathrm{hi}} + \lambda_{\mathrm{lo}})/(\lambda_{\mathrm{hi}} - \lambda_{\mathrm{lo}}) > 1$. By the minimal property of the Chebyshev polynomial (@thm:bap-chebyshev-minimal, @exr:cit-chebyshev-optimal), the best choice is
+$$ p_k(\lambda) = \frac{T_k(y(\lambda))}{T_k(\sigma)} , \qquad \max_{\lambda_{\mathrm{lo}} \le \lambda \le \lambda_{\mathrm{hi}}} \lvert p_k(\lambda) \rvert = \frac{1}{T_k(\sigma)} . $$ {#eq:cit-chebyshev-p}
 @fig:cit-chebyshev compares this polynomial with five Richardson steps.
 
 ::: figure fig:cit-chebyshev {fig=c3-cit-chebyshev width=0.8}
-Two polynomials of degree 5 with $p(0) = 1$ on the interval $[1, 9]$ (shaded). Five Richardson steps with the best step $1/5$ give $(1 - t/5)^{5}$, which reaches 0.328 in absolute value at $t = 9$. The scaled Chebyshev polynomial $T_5((10 - 2t)/8)/T_5(5/4)$ stays below $1/T_5(5/4) = 1/16.015625 = 0.0624$ on the interval.
+Two polynomials of degree 5 with $p(0) = 1$ on the interval $[1, 9]$ (shaded). Five Richardson steps with the best step $1/5$ give $(1 - t/5)^{5}$, which reaches 0.328 in absolute value at $t = 9$. The scaled Chebyshev polynomial $T_5((10 - 2t)/8)/T_5(5/4)$ is at most $1/T_5(5/4) = 1/16.015625 = 0.0624$ on the interval.
 :::
 
 ## The Chebyshev iteration
@@ -57,7 +57,7 @@ Two polynomials of degree 5 with $p(0) = 1$ on the interval $[1, 9]$ (shaded). F
 The polynomials $p_k$ do not form a product of fixed factors, but they satisfy a three-term recurrence. That gives an iteration with two vectors.
 
 ::: definition def:cit-chebyshev-iteration (Chebyshev iteration)
-Let $\gamma = 2/(a + b)$ and $\sigma = (b + a)/(b - a)$. The **Chebyshev iteration** is $x_1 = x_0 + \gamma r_0$ and
+Let $\gamma = 2/(\lambda_{\mathrm{lo}} + \lambda_{\mathrm{hi}})$ and $\sigma = (\lambda_{\mathrm{hi}} + \lambda_{\mathrm{lo}})/(\lambda_{\mathrm{hi}} - \lambda_{\mathrm{lo}})$. The **Chebyshev iteration** is $x_1 = x_0 + \gamma r_0$ and
 $$ x_{k+1} = \omega_{k+1} \bigl( x_k + \gamma r_k - x_{k-1} \bigr) + x_{k-1} , \qquad k \ge 1 , $$
 where $r_k = b - A x_k$, $\omega_2 = 1/\bigl( 1 - 1/(2\sigma^{2}) \bigr)$ and $\omega_{k+1} = 1/\bigl( 1 - \omega_k/(4\sigma^{2}) \bigr)$.
 :::
@@ -80,7 +80,7 @@ For the bound, @eq:bap-chebyshev-outside gives $T_k(\sigma) \ge \frac{1}{2} (\si
 On $[1, 9]$ we have $\sigma = 5/4$, $\kappa = 9$, and the rate $1/(\sigma + \sqrt{\sigma^{2} - 1}) = 1/2$ per step, against $(\kappa - 1)/(\kappa + 1) = 0.8$ for Richardson. The number of steps falls from the order of $\kappa$ to the order of $\sqrt{\kappa}$.
 
 ::: algorithm alg:cit-chebyshev (Chebyshev iteration with a preconditioner $M$)
-1. $\gamma \leftarrow 2/(a + b)$, $\sigma \leftarrow (b + a)/(b - a)$, $x_{\mathrm{old}} \leftarrow x$
+1. $\gamma \leftarrow 2/(\lambda_{\mathrm{lo}} + \lambda_{\mathrm{hi}})$, $\sigma \leftarrow (\lambda_{\mathrm{hi}} + \lambda_{\mathrm{lo}})/(\lambda_{\mathrm{hi}} - \lambda_{\mathrm{lo}})$, $x_{\mathrm{old}} \leftarrow x$
 2. for $k = 1, 2, \dots$
 3. | $z \leftarrow M^{-1} (b - A x)$
 4. | if $k = 1$, $\omega \leftarrow 1$; if $k = 2$, $\omega \leftarrow 1/(1 - 1/(2\sigma^{2}))$; else $\omega \leftarrow 1/(1 - \omega/(4\sigma^{2}))$
@@ -116,14 +116,14 @@ for k := 1; k <= maxit; k++ {
 }
 ```
 
-With a preconditioner $M$, the iteration works on $M^{-1} A$, and $[a, b]$ must hold the eigenvalues of $M^{-1} A$. For Jacobi, $M = D$ and $M^{-1} A = I - G_J$. When $G_J$ has a real spectrum in $[-\rho_J, \rho_J]$, we take $a = 1 - \rho_J$ and $b = 1 + \rho_J$, so $\gamma = 1$ and $\sigma = 1/\rho_J$.
+With a preconditioner $M$, the iteration works on $M^{-1} A$, and $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ must hold the eigenvalues of $M^{-1} A$. For Jacobi, $M = D$ and $M^{-1} A = I - G_J$. When $G_J$ has a real spectrum in $[-\rho_J, \rho_J]$, we take $\lambda_{\mathrm{lo}} = 1 - \rho_J$ and $\lambda_{\mathrm{hi}} = 1 + \rho_J$, so $\gamma = 1$ and $\sigma = 1/\rho_J$.
 
 From $\omega_2$ on, the parameters $\omega_k$ decrease to the fixed point of $\omega = 1/(1 - \omega/(4\sigma^{2}))$, which is $2/(1 + \sqrt{1 - \rho_J^{2}}) = \omega_{\mathrm{opt}}$ of @eq:cit-omega-opt (@exr:cit-chebyshev-omegas). The rate per step is $1/(\sigma + \sqrt{\sigma^{2} - 1}) = \rho_J / (1 + \sqrt{1 - \rho_J^{2}})$, and that equals $\sqrt{\omega_{\mathrm{opt}} - 1}$. This is the Chebyshev rate 0.9063 of the table in @sec:cit-opening. Chebyshev acceleration of Jacobi is slower than SOR by a factor of about 2 in the steps. But it needs no ordering, every step is parallel, and it works for any symmetric splitting with a known interval.
 
-The method needs the end points $a$ and $b$. A poor $b$ can make it diverge, and a poor $a$ makes it slow. The conjugate gradient method of Chapter 12 gets the same rate with no knowledge of the interval, and C1 proved its bound with the same polynomial (@thm:itm-cg-chebyshev).
+The method needs the end points $\lambda_{\mathrm{lo}}$ and $\lambda_{\mathrm{hi}}$. A poor $\lambda_{\mathrm{hi}}$ can make it diverge, and a poor $\lambda_{\mathrm{lo}}$ makes it slow. The conjugate gradient method of Chapter 12 gets the same rate with no knowledge of the interval, and C1 proved its bound with the same polynomial (@thm:itm-cg-chebyshev).
 
 ::: check chk:cit-chebyshev
-1. What is the best Richardson step for a matrix with eigenvalues in $[2, 10]$, and what is its rate?
+1. What is the best Richardson step for a symmetric matrix whose eigenvalues fill $[2, 10]$, with 2 and 10 among them, and what is its rate?
 2. For the same interval, what are $\sigma$ and the Chebyshev rate per step?
 3. Why does the Chebyshev iteration need two earlier vectors and Richardson only one?
 :::

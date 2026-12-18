@@ -75,7 +75,7 @@ Show that a Z-matrix is an M-matrix if and only if every real eigenvalue of it i
 :::
 
 ::: exercise exr:cit-chebyshev-optimal {level=3}
-Let $0 < a < b$. Show that $p_k$ of @eq:cit-chebyshev-p is the only polynomial of degree at most $k$ with $p(0) = 1$ that has the least maximum of $\lvert p \rvert$ on $[a, b]$.
+Let $0 < \lambda_{\mathrm{lo}} < \lambda_{\mathrm{hi}}$. Show that $p_k$ of @eq:cit-chebyshev-p is the only polynomial of degree at most $k$ with $p(0) = 1$ that has the least maximum of $\lvert p \rvert$ on $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$.
 :::
 
 ::: exercise exr:cit-ordering-vector {level=4 source=young1954}

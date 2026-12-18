@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.09pt" height="154.78pt" viewBox="0 0 297.09 154.78">
-<!-- figure c3-cit-young-map from figs/C3/c3-cit-young-map.py, function young_map; no label -->
-<metadata id="m3-figure">{"name": "c3-cit-young-map", "source": "figs/C3/c3-cit-young-map.py", "function": "young_map", "labels": [], "sha256": "034118d30969eb23af05ca9b6396009f055d1c2ac0a3883b3d70395526a05b97", "alt": "Two pictures of the complex plane with the unit circle. Left, omega = 1.2: most eigenvalues lie on a dashed circle of radius 0.2, and 13 lie on the real axis, the largest at 0.778. Right, omega = 1.7: all 49 eigenvalues lie on the dashed circle of radius 0.7."}</metadata>
+<!-- figure c3-cit-young-map from figs/C3/c3-cit-young-map.py, function young_map; fig:cit-young-map -->
+<metadata id="m3-figure">{"name": "c3-cit-young-map", "source": "figs/C3/c3-cit-young-map.py", "function": "young_map", "labels": ["fig:cit-young-map"], "sha256": "034118d30969eb23af05ca9b6396009f055d1c2ac0a3883b3d70395526a05b97", "alt": "Two pictures of the complex plane with the unit circle. Left, omega = 1.2: most eigenvalues lie on a dashed circle of radius 0.2, and 13 lie on the real axis, the largest at 0.778. Right, omega = 1.7: all 49 eigenvalues lie on the dashed circle of radius 0.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

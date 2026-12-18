@@ -20,14 +20,14 @@ The spectrum is symmetric: $\mu_{m + 1 - k, m + 1 - l} = -\mu_{kl}$. @sec:cit-yo
 
 ## Four rates
 
-C1 found the rates of Jacobi and Gauss-Seidel on the model problem (@prop:itm-model-rates) and the best SOR parameter (@prop:itm-optimal-omega). @sec:cit-chebyshev adds Chebyshev acceleration. With $d = 6$ digits, @eq:itm-steps predicts $6 \ln 10 / (-\ln \rho)$ steps. For $m = 31$:
+C1 found the rates of Jacobi and Gauss-Seidel on the model problem (@prop:itm-model-rates) and the best SOR parameter (@prop:itm-optimal-omega). @sec:cit-chebyshev adds Chebyshev acceleration. With $d = 6$ digits, @eq:itm-steps predicts $6 \ln 10 / (-\ln \rho)$ steps, which we round up. For $m = 31$:
 
 | Method | $\rho$ | for $h = 1/32$ | predicted | measured |
 | --- | --- | --- | --- | --- |
-| Jacobi | $\cos \pi h$ | 0.99518 | 2,862 | 2,825 |
-| Gauss-Seidel | $\cos^{2} \pi h$ | 0.99039 | 1,431 | 1,414 |
-| SOR, $\omega_{\mathrm{opt}} = 1.8215$ | $\omega_{\mathrm{opt}} - 1$ | 0.8215 | 70 | 94 |
-| Chebyshev | $\sqrt{\omega_{\mathrm{opt}} - 1}$ | 0.9063 | 140 | 147 |
+| Jacobi | $\cos \pi h$ | 0.99518 | 2,863 | 2,825 |
+| Gauss-Seidel | $\cos^{2} \pi h$ | 0.99039 | 1,432 | 1,414 |
+| SOR, $\omega_{\mathrm{opt}} = 1.8215$ | $\omega_{\mathrm{opt}} - 1$ | 0.8215 | 71 | 94 |
+| Chebyshev | $\sqrt{\omega_{\mathrm{opt}} - 1}$ | 0.9063 | 141 | 147 |
 
 The predictions are close, except for SOR. At $\omega_{\mathrm{opt}}$ two eigenvalues of $G_\omega$ meet and $G_\omega$ has a Jordan block, so the error behaves like $k \rho^{k}$ and not like $\rho^{k}$. The gaps $1 - \rho$ are of the order $h^{2}$ for Jacobi and Gauss-Seidel, and of the order $h$ for the other two. When $h$ is halved, the first two need 4 times as many steps and the other two need twice as many.
 

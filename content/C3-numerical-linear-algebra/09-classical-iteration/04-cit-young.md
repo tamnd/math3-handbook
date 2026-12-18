@@ -10,10 +10,10 @@ C1 gave the best SOR parameter for the model problem (@prop:itm-optimal-omega). 
 A square matrix $A$ has **property A** if its indices split into two sets $S_1$ and $S_2$ such that $a_{ij} \ne 0$ with $i \ne j$ implies that $i$ and $j$ lie in different sets.
 :::
 
-So $A$ has property A when the graph of $A$ is bipartite (@def:bipartite-graph). For the grid, colour the point $(i, j)$ red when $i + j$ is even and black when $i + j$ is odd, as on a chessboard. Each neighbour of a red point is black, so the 5-point matrix has property A.
+So $A$ has property A when the graph of $A$ is bipartite (@def:bipartite-graph). For the grid, colour the point $(i, j)$ red when $i + j$ is even and black when $i + j$ is odd, as on a chessboard. Each neighbour of a red point is black, so the 5-point matrix has property A. The **red-black ordering** numbers all the red points first and then all the black points.
 
 ::: definition def:cit-consistently-ordered (Consistent ordering)
-Let $A = D - L - U$ with $D$ invertible. For $\alpha \ne 0$ let
+Let $A = D - L - U$ with $D$ invertible. For every complex $\alpha \ne 0$ let
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
 The matrix $A$ is **consistently ordered** if the eigenvalues of $J(\alpha)$, with their multiplicities, do not depend on $\alpha$.
 :::
@@ -21,14 +21,14 @@ The matrix $A$ is **consistently ordered** if the eigenvalues of $J(\alpha)$, wi
 Here $J(1) = G_J$. With $\alpha = -1$ we get $J(-1) = -G_J$, so the eigenvalues of $G_J$ come in pairs $\pm \mu$ for a consistently ordered matrix. That is the symmetry of @fig:cit-jacobi-spectrum. Unlike property A, consistent ordering depends on the order of the unknowns.
 
 ::: proposition prop:cit-red-black (Red-black order)
-Let $A$ have property A, and number the indices of $S_1$ first. Then
+Let $A$ have property A and a nonzero diagonal, and number the indices of $S_1$ first. Then
 $$ A = \begin{pmatrix} D_1 & -C \\ -E & D_2 \end{pmatrix} $$
 with $D_1$ and $D_2$ diagonal, and $A$ is consistently ordered.
 :::
 
 ::: proof
-An entry $a_{ij} \ne 0$ with $i \ne j$ joins $S_1$ and $S_2$, so the two diagonal blocks are diagonal. Then $D^{-1} L$ is the block $D_2^{-1} E$ below the diagonal and $D^{-1} U$ is the block $D_1^{-1} C$ above it. With $S = \operatorname{diag}(I, \alpha I)$,
-$$ S \, G_J \, S^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2^{-1} E & 0 \end{pmatrix} = J(\alpha) , $$
+An entry $a_{ij} \ne 0$ with $i \ne j$ joins $S_1$ and $S_2$, so the two diagonal blocks are diagonal. Then $D^{-1} L$ is the block $D_2^{-1} E$ below the diagonal and $D^{-1} U$ is the block $D_1^{-1} C$ above it. With $P = \operatorname{diag}(I, \alpha I)$,
+$$ P \, G_J \, P^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2^{-1} E & 0 \end{pmatrix} = J(\alpha) , $$
 so $J(\alpha)$ is similar to $G_J$.
 :::
 
@@ -38,7 +38,7 @@ so $J(\alpha)$ is similar to $G_J$.
 The red-black order on the $7 \times 7$ grid. (a) The 25 red points, where $i + j$ is even (filled), and the 24 black points (hollow); each edge joins a red point to a black point. (b) The 5-point matrix in the red-black order, with the red points first. The two diagonal blocks, of sizes 25 and 24, are diagonal.
 :::
 
-The natural row-by-row order of the grid is also consistently ordered. Give the point $(i, j)$ the level $t = i + j$. The lower neighbours $(i - 1, j)$ and $(i, j - 1)$ have the level $t - 1$, and the upper neighbours have the level $t + 1$. With $S$ the diagonal matrix of the numbers $\alpha^{i + j}$, the entries of $S G_J S^{-1}$ below the diagonal are multiplied by $\alpha$ and the entries above it by $\alpha^{-1}$. So again $J(\alpha) = S G_J S^{-1}$. @exr:cit-tridiagonal applies the same idea to tridiagonal matrices.
+The natural row-by-row order of the grid is also consistently ordered. Give the point $(i, j)$ the level $t = i + j$. The lower neighbours $(i - 1, j)$ and $(i, j - 1)$ have the level $t - 1$, and the upper neighbours have the level $t + 1$. With $P$ the diagonal matrix of the numbers $\alpha^{i + j}$, the entries of $P G_J P^{-1}$ below the diagonal are multiplied by $\alpha$ and the entries above it by $\alpha^{-1}$. So again $J(\alpha) = P G_J P^{-1}$. @exr:cit-tridiagonal applies the same idea to tridiagonal matrices.
 
 ## Young's relation
 
@@ -125,7 +125,7 @@ for _, i := range order {
 }
 ```
 
-With $\omega = 1$ the sweep is Gauss-Seidel. In the red-black order the red unknowns do not depend on each other, so they can be updated in parallel, and then the black ones. On the $31 \times 31$ grid with the tolerance of @fig:cit-opening, red-black SOR with $\omega_{\mathrm{opt}}$ needs 100 steps and red-black Gauss-Seidel needs 1,449, against 94 and 1,414 in the natural order. Both orders are consistently ordered with the same $G_J$, so the rates are the same.
+With $\omega = 1$ the sweep is Gauss-Seidel. In the red-black order the red unknowns do not depend on each other, so they can be updated in parallel, and then the black ones. On the $31 \times 31$ grid with the tolerance of @fig:cit-opening, red-black SOR with $\omega_{\mathrm{opt}}$ needs 100 steps and red-black Gauss-Seidel needs 1,449, against 94 and 1,414 in the natural order. Both orders are consistently ordered with a similar $G_J$ (the same eigenvalues), so the rates are the same.
 
 ::: check chk:cit-young
 1. If $\rho_J = 0.6$ for a consistently ordered matrix, what are $\omega_{\mathrm{opt}}$ and $\rho(G_{\omega_{\mathrm{opt}}})$?
