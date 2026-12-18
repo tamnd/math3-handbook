@@ -245,6 +245,8 @@ symbols:
         scope: T1/09-diophantine
       - meaning: a confidence set, a set of parameter values computed from the data X, as C(X)
         scope: P2/05-interval-estimation
+      - meaning: the ring of the continuous real functions on a space X, as C(X, R)
+        scope: F6/02-functors
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -932,6 +934,9 @@ symbols:
     meaning: if ... then, the implication between two statements
     concept: implication
     volume: F1
+    local:
+      - meaning: a natural transformation from a functor F to a functor G, as F => G
+        scope: F6
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1160,6 +1165,8 @@ symbols:
     local:
       - scope: A3
         meaning: the commutator a b a^(-1) b^(-1) of two elements of a group
+      - meaning: the functor category of two categories C and D, with the functors from C to D as objects
+        scope: F6
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -4156,6 +4163,19 @@ symbols:
   - latex: '\mathcal{C}/.'
     meaning: the slice category of a category C over an object X, as C/X
     concept: slice-category
+    volume: F6
+  # F6 Category Theory, Chapter 2
+  - latex: '\mathsf{Cat}'
+    meaning: the category of small categories and functors
+    concept: category-of-categories
+    volume: F6
+  - latex: '\pi_0(.)'
+    meaning: the set of the path components of a space X, as pi_0(X)
+    concept: path-component
+    volume: F6
+  - latex: '. \ast .'
+    meaning: the horizontal composite of two natural transformations
+    concept: horizontal-composition
     volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'

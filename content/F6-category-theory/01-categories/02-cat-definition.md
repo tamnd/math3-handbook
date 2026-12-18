@@ -55,7 +55,7 @@ Each of the following is a category. In each, the composition is the composition
 4. $\mathsf{Ring}$: rings with $1$ and ring homomorphisms, which send $1$ to $1$ (A4). $\mathsf{CRing}$: commutative rings and ring homomorphisms.
 5. $\mathsf{Vect}_K$: vector spaces over a field $K$ and $K$-linear maps (A1). More generally $\mathsf{Mod}_R$: modules over a ring $R$ and module homomorphisms (A4).
 6. $\mathsf{Top}$: topological spaces and continuous maps. A composite of continuous maps is continuous, since $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ (G1).
-7. $\mathsf{Pos}$: partially ordered sets and monotone maps, the maps with $x \le y \Rightarrow f(x) \le f(y)$.
+7. $\mathsf{Pos}$: partially ordered sets and monotone maps, the maps $f$ with $f(x) \le f(y)$ whenever $x \le y$.
 8. $\mathsf{Mon}$: monoids and monoid homomorphisms, which respect the product and send $1$ to $1$.
 :::
 
