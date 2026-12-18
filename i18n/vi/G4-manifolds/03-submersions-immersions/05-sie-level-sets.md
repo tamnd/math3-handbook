@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "ad5f8d80"
+source_hash: "2ff17568"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ $$ \begin{pmatrix} \cosh s & 0 & \sinh s \\ 0 & 1 & 0 \\ \sinh s & 0 & \cosh s \
 nằm trong $O(2, 1)$ với mọi $s$, nên nhóm này không bị chặn. Cột thứ ba của $A \in O(2, 1)$ thỏa mãn $a_{13}^2 + a_{23}^2 - a_{33}^2 = -1$, nên $a_{33}^2 \ge 1$. Vậy $O(2, 1)$ là hợp của hai tập đóng $\{ a_{33} \ge 1 \}$ và $\{ a_{33} \le -1 \}$, hai tập này rời nhau, và mỗi tập mở trong $O(2, 1)$.
 :::
 
-Các ma trận của $O(2, 1)$ biến mỗi tập mức $g = c$ của @fig:sie-level-sets thành chính nó, và $O^+(2, 1)$ giữ nguyên mỗi tầng của $g = -1$. G2 nghiên cứu nhóm này với tư cách nhóm Lorentz của một mặt phẳng.
+Các ma trận của $O(2, 1)$ biến mỗi tập mức $g = c$ của @fig:sie-level-sets thành chính nó, và $O^+(2, 1)$ giữ nguyên mỗi tầng của $g = -1$. Nhóm này giữ nguyên dạng $x^2 + y^2 - z^2$ trên $\mathbb{R}^3$, và G2 nghiên cứu nó với tư cách nhóm Lorentz của dạng đó.
 
 ## Tính hạng
 

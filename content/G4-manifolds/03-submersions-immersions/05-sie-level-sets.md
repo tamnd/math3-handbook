@@ -95,7 +95,7 @@ $$ \begin{pmatrix} \cosh s & 0 & \sinh s \\ 0 & 1 & 0 \\ \sinh s & 0 & \cosh s \
 lie in $O(2, 1)$ for all $s$, so the group is not bounded. The third column of $A \in O(2, 1)$ satisfies $a_{13}^2 + a_{23}^2 - a_{33}^2 = -1$, so $a_{33}^2 \ge 1$. So $O(2, 1)$ is the union of the two closed sets $\{ a_{33} \ge 1 \}$ and $\{ a_{33} \le -1 \}$, which are disjoint, and each is open in $O(2, 1)$.
 :::
 
-The matrices of $O(2, 1)$ map each level set $g = c$ of @fig:sie-level-sets to itself, and $O^+(2, 1)$ keeps each sheet of $g = -1$ in place. G2 studies this group as the Lorentz group of a plane.
+The matrices of $O(2, 1)$ map each level set $g = c$ of @fig:sie-level-sets to itself, and $O^+(2, 1)$ keeps each sheet of $g = -1$ in place. This group keeps the form $x^2 + y^2 - z^2$ on $\mathbb{R}^3$, and G2 studies it as the Lorentz group of that form.
 
 ## Computing the rank
 
