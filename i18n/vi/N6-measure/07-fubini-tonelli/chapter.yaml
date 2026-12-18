@@ -1,0 +1,9 @@
+title: "Độ đo tích và định lý Fubini-Tonelli"
+budget: 34
+concepts: [product-sigma-algebra, measurable-rectangle, section-of-set, product-measure, layer-cake-formula, convolution-of-functions]
+figures: [n6-fub-opening, n6-fub-sections, n6-fub-rectangles, n6-fub-tonelli, n6-fub-double-series, n6-fub-bad-function, n6-fub-diagonal, n6-fub-layer-cake, n6-fub-binary-digits, n6-fub-strong-law]
+sources: [lebesgue1902, fubini1907, tonelli1909, sierpinski1920, borel1909, kolmogorov1933, etemadi1981, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]
+source: content/N6-measure/07-fubini-tonelli/chapter.yaml
+source_hash: "74bec11a"
+translator: agent
+reviewed_by: ""
