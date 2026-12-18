@@ -16,4 +16,5 @@ title: Summary
 | --- | --- | --- |
 | $\int f \, d\mu$ | the integral of $f$ with respect to $\mu$ | @sec:lint-nonnegative |
 | $\int_A f \, d\mu$ | the integral of $f$ over a measurable set $A$ | @sec:lint-functional |
-| $f^+$, $f^-$ | the positive part $\max(f, 0)$ and the negative part $\max(-f, 0)$ | @sec:lint-integrable |
+| $f^+$ | the positive part $\max(f, 0)$ | @sec:lint-integrable |
+| $f^-$ | the negative part $\max(-f, 0)$ | @sec:lint-integrable |

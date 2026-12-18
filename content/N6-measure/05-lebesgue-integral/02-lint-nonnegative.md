@@ -17,7 +17,7 @@ $$ \int f \, d\mu = \sup \Big\{ \int \varphi \, d\mu : \varphi \text{ simple}, \
 
 We also write $\int_X f \, d\mu$ or $\int f(x) \, d\mu(x)$, and for Lebesgue measure $\int f \, dm$ or $\int f(x) \, dx$. If $f$ is simple, the supremum is attained at $\varphi = f$, by part 3 of @prop:lint-well-defined, so the two definitions agree. Two rules follow at once. If $0 \le f \le g$, then each simple $\varphi \le f$ is also below $g$, so $\int f \, d\mu \le \int g \, d\mu$. For a constant $c > 0$, the simple functions below $cf$ are the functions $c\varphi$ with $\varphi \le f$, so $\int cf \, d\mu = c \int f \, d\mu$.
 
-The definition is not easy to use as it stands: the supremum runs over a very large family. The next theorem says that one sequence is enough.
+The definition is not easy to use as it stands: the supremum runs over a large family. The next theorem says that one sequence is enough.
 
 ## The main lemma
 

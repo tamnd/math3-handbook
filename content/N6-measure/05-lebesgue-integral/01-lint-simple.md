@@ -62,7 +62,7 @@ Step 2 is
 ```go file=examples/N6/integral/integral.go region=form
 s := new(big.Rat)
 for _, t := range form {
-	s.Add(s, new(big.Rat).Mul(t.C, Measure(t.Set)))
+    s.Add(s, new(big.Rat).Mul(t.C, Measure(t.Set)))
 }
 return s
 ```

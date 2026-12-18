@@ -74,12 +74,12 @@ The measures of the slabs in step 2 are estimated on the grid, so this is the in
 h := math.Ldexp(1, -n) // the height 2^-n of a slab
 count := map[int]int{} // slab k = [k h, (k + 1) h) -> number of cells
 for i := 0; i < m; i++ {
-	x := (float64(i) + 0.5) / float64(m)
-	count[int(math.Floor(f(x)/h))]++
+    x := (float64(i) + 0.5) / float64(m)
+    count[int(math.Floor(f(x)/h))]++
 }
 sum := 0.0
 for k, c := range count {
-	sum += float64(k) * h * float64(c) / float64(m)
+    sum += float64(k) * h * float64(c) / float64(m)
 }
 return sum
 ```
