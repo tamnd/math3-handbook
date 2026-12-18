@@ -1,7 +1,7 @@
 ---
 title: Khung
 source: content/F6-category-theory/03-equivalences/05-eqv-skeleton.md
-source_hash: "9f6dd71c"
+source_hash: "f24dddb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho $\mathcal{S}'$ là một khung thứ hai, với phép nhúng $I'$. Theo @pro
 Cùng lập luận đó chứng minh một sự kiện tổng quát: một tương đương giữa hai phạm trù khung là một đẳng cấu. Tiếp theo, @exr:eqv-skeletons-iso chỉ ra rằng hai phạm trù tương đương khi và chỉ khi các khung của chúng đẳng cấu. Vậy, sai khác tương đương, một phạm trù được xác định bởi một khung, và một khung được xác định sai khác đẳng cấu. @fig:eqv-skeleton cho thấy một khung của các tập hữu hạn.
 
 ::: figure fig:eqv-skeleton {fig=f6-eqv-skeleton width=0.85}
-Một khung của các tập hữu hạn có nhiều nhất ba phần tử. Bên trái: một số tập hữu hạn, xếp theo số phần tử của chúng. Bên phải: khung, với một tập $\{0, \dots, n - 1\}$ cho mỗi $n$, ghi kèm số ánh xạ từ $m$ đến $n$, tức là $n^m$. Chương trình dựng mọi ánh xạ giữa các tập $\{0, \dots, n - 1\}$ với $n \le 4$, kiểm tra rằng có $n^m$ ánh xạ từ $m$ đến $n$ và tổng cộng $499$ ánh xạ, và kiểm tra rằng không có hai tập nào trong số này đẳng cấu với nhau.
+Một khung của các tập hữu hạn, vẽ cho các tập có nhiều nhất ba phần tử. Bên trái: một số tập hữu hạn, xếp theo số phần tử của chúng. Bên phải: khung, với một tập $\{0, \dots, n - 1\}$ cho mỗi $n$, ghi kèm số ánh xạ từ $m$ đến $n$, tức là $n^m$. Chương trình dựng mọi ánh xạ giữa các tập $\{0, \dots, n - 1\}$ với $n \le 4$, kiểm tra rằng có $n^m$ ánh xạ từ $m$ đến $n$ và tổng cộng $499$ ánh xạ, và kiểm tra rằng không có hai tập nào trong số này đẳng cấu với nhau.
 :::
 
 Một khung nhỏ hơn phạm trù, và thường nhỏ hơn rất nhiều. $\mathsf{FinSet}$ có một lớp thực sự các vật, còn khung của nó có một vật cho mỗi số tự nhiên. Một khung cũng giúp ta đếm được. Trong khung của $\mathsf{FinSet}$ có $n^m$ cấu xạ từ $m$ đến $n$, với $0^0 = 1$ ứng với ánh xạ rỗng.

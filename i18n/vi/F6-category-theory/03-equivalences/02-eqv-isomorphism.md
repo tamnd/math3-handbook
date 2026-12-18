@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu phạm trù
 source: content/F6-category-theory/03-equivalences/02-eqv-isomorphism.md
-source_hash: "85903f5f"
+source_hash: "f6f7759c"
 translator: agent
 reviewed_by: ""
 ---

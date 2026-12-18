@@ -1,12 +1,12 @@
 ---
 title: Tương đương phạm trù
 source: content/F6-category-theory/03-equivalences/index.md
-source_hash: "edda7b3b"
+source_hash: "7ce81994"
 translator: agent
 reviewed_by: ""
 ---
 
-Khi nào hai phạm trù là như nhau? Chương 2 đã cho một câu trả lời đầu tiên: một đẳng cấu trong $\mathsf{Cat}$, tức một hàm tử có một hàm tử nghịch đảo. Câu trả lời này quá chặt đối với phần lớn các trường hợp quan trọng. @fig:eqv-opening cho thấy ví dụ chính. Phạm trù $\mathrm{Mat}_K$ có một vật $n$ cho mỗi số chiều, và mỗi ma trận là một cấu xạ. Phạm trù $\mathsf{FinVect}_K$ của các không gian hữu hạn chiều có nhiều vật ở mỗi số chiều, và tất cả đều đẳng cấu với nhau. Một hàm tử từ phạm trù thứ nhất đến phạm trù thứ hai không thể có hàm tử nghịch đảo, vậy mà cả hai phạm trù đều mô tả cùng một đại số tuyến tính.
+Khi nào hai phạm trù là như nhau? Chương 2 đã cho một câu trả lời đầu tiên: một đẳng cấu phạm trù, tức một hàm tử có một hàm tử nghịch đảo. Với các phạm trù nhỏ, đó là một đẳng cấu trong $\mathsf{Cat}$. Câu trả lời này quá chặt đối với phần lớn các trường hợp quan trọng. @fig:eqv-opening cho thấy ví dụ chính. Phạm trù $\mathrm{Mat}_K$ có một vật $n$ cho mỗi số chiều, và mỗi ma trận là một cấu xạ. Phạm trù $\mathsf{FinVect}_K$ của các không gian hữu hạn chiều có nhiều vật ở mỗi số chiều, và tất cả đều đẳng cấu với nhau. Một hàm tử từ phạm trù thứ nhất đến phạm trù thứ hai không thể có hàm tử nghịch đảo, vậy mà cả hai phạm trù đều mô tả cùng một đại số tuyến tính.
 
 ::: figure fig:eqv-opening {fig=f6-eqv-opening width=0.85}
 Bên trái: phạm trù $\mathrm{Mat}_K$, với một vật $n$ cho mỗi số chiều. Bên phải: phạm trù $\mathsf{FinVect}_K$, trong đó mỗi số chiều có nhiều vật, ở đây được gom thành các lớp không gian đẳng cấu với nhau. Các mũi tên nét đứt biến $n$ thành $K^n$. Chương trình đếm, trên trường có hai phần tử và với $m, n \le 2$, các ánh xạ tuyến tính $K^m \to K^n$, và kiểm tra rằng có $2^{mn}$ ánh xạ như vậy, mỗi ma trận ứng với một ánh xạ.

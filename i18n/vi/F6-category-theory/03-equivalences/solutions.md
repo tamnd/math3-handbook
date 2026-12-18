@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-category-theory/03-equivalences/solutions.md
-source_hash: "7c7e4c18"
+source_hash: "4fa247e2"
 translator: agent
 reviewed_by: ""
 ---
