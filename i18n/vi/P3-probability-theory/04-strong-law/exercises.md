@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P3-probability-theory/04-strong-law/exercises.md
-source_hash: "8f47c13c"
+source_hash: "5209d659"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Cho $F$ là một hàm phân phối liên tục và $U_1, U_2, \ldots$ độc l�
 :::
 
 ::: exercise exr:slaw-kolmogorov-1928 {level=4 source=kolmogorov1928}
-Bài báo “Über die Summen durch den Zufall bestimmter unabhängiger Größen” năm 1928 của Kolmogorov chứng minh bất đẳng thức cực đại và định lý ba chuỗi. Hãy đọc bài báo và phát biểu hai bất đẳng thức của nó cùng định lý ba chuỗi bằng ngôn ngữ của chương này. Chúng trở thành những phát biểu nào của chương này? Sau đó chứng minh rằng điều kiện $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ trong ghi chú năm 1930 của ông (@thm:slaw-kolmogorov) cho luật mạnh thông qua định lý về chuỗi.
+Bài báo “Über die Summen durch den Zufall bestimmter unabhängiger Größen” năm 1928 của Kolmogorov chứng minh bất đẳng thức cực đại và định lý ba chuỗi. Hãy đọc bài báo và phát biểu hai bất đẳng thức của nó cùng định lý ba chuỗi bằng ngôn ngữ của chương này. Chúng trở thành những phát biểu nào của chương này? Sau đó chứng minh rằng điều kiện $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ trong ghi chú năm 1930 của ông (@thm:slaw-kolmogorov) cho luật mạnh thông qua @thm:slaw-variance-series và @lem:slaw-kronecker.
 :::
 
 ::: exercise exr:slaw-khinchin-1924 {level=4 source=khinchin1924}

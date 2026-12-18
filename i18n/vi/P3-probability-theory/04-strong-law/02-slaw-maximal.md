@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức cực đại Kolmogorov
 source: content/P3-probability-theory/04-strong-law/02-slaw-maximal.md
-source_hash: "4f1d0133"
+source_hash: "eed16072"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,11 +83,12 @@ Với bất đẳng thức thứ hai, dùng số $k$ đầu tiên với $|S_k| \
 Với $16$ dấu cân đối, chương trình đếm $2^{16}$ đường đi. Với $\lambda = 2, 4, 6$, nó tìm được $\mathbb{P}(\max_{k \le 16} S_k \ge \lambda) = 0.6291, 0.3323, 0.1435$, so với $2 \, \mathbb{P}(S_{16} \ge \lambda) = 0.8036, 0.4545, 0.2101$. Với các dấu cân đối, phép phản xạ đường đi sau thời điểm $\tau$ của chứng minh cho $\mathbb{P}(\max_{k \le n} S_k \ge \lambda) = \mathbb{P}(S_n \ge \lambda) + \mathbb{P}(S_n > \lambda)$ với các số nguyên $\lambda \ge 1$, nên cận chỉ mất số hạng $\mathbb{P}(S_n = \lambda)$.
 :::
 
-Bất đẳng thức cuối cùng đi theo chiều ngược lại. Với các số hạng bị chặn, một đường đi ở lại trong một dải trong thời gian dài phải có phương sai nhỏ.
+Bổ đề tiếp theo chặn cùng xác suất đó từ phía dưới. Với các số hạng bị chặn có phương sai lớn, một đường đi khó có thể ở lại trong một dải hẹp trong thời gian dài.
 
-::: lemma lem:slaw-lower-maximal (Một cận dưới cho các số hạng bị chặn)
+::: lemma lem:slaw-lower-maximal (Bất đẳng thức cực đại từ phía dưới)
 Cho $X_1, \ldots, X_n$ độc lập, có kỳ vọng $0$, $|X_k| \le c$ với mọi $k$, và $\operatorname{Var}(S_n) > 0$. Khi đó với mỗi $\lambda > 0$,
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{(\lambda + c)^2}{\operatorname{Var}(S_n)} . $$
+Một cách tương đương, $\mathbb{P}(\max_{k \le n} |S_k| > \lambda) \ge 1 - (\lambda + c)^2 / \operatorname{Var}(S_n)$.
 :::
 
 ::: proof

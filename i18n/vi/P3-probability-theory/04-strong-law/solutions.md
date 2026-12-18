@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P3-probability-theory/04-strong-law/solutions.md
-source_hash: "5a142cb7"
+source_hash: "236e476c"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Chuỗi hội tụ hầu chắc chắn khi và chỉ khi $a > \frac12$. Lấy $c
 1. $N_t \ge n$ nghĩa là lần thay thế thứ $n$ xảy ra không muộn hơn thời điểm $t$, tức là $T_1 + \cdots + T_n \le t$. Tổng này có phân phối gamma với tham số hình dạng $n$, và tích phân từng phần cho
 $$ \mathbb{P}(T_1 + \cdots + T_n \le t) = 1 - \sum_{j < n} e^{-t} \frac{t^j}{j!} . $$
 Vậy $\mathbb{P}(N_t = n) = \mathbb{P}(N_t \ge n) - \mathbb{P}(N_t \ge n + 1) = e^{-t} t^n / n!$, tức là phân phối Poisson với kỳ vọng $t$.
-2. $\mathbb{E}[N_t / t] = 1$ và $\operatorname{Var}(N_t / t) = t / t^2 = 1/t$. Các độ lệch chuẩn là $0.1$, $0.032$, $0.01$ và $0.0032$ tại $t = 10^2, \ldots, 10^5$. Các độ lệch $0.2$, $0.054$, $0.019$ và $0.002$ của mô phỏng có cỡ như vậy: khoảng $2$, $1.7$, $1.9$ và $0.7$ độ lệch chuẩn.
+2. $\mathbb{E}[N_t / t] = 1$ và $\operatorname{Var}(N_t / t) = t / t^2 = 1/t$. Các độ lệch chuẩn là $0.1$, $0.032$, $0.01$ và $0.0032$ tại $t = 10^2, \ldots, 10^5$. Các độ lệch $0.2$, $0.054$, $0.019$ và $0.002$ của mô phỏng có cỡ như vậy: khoảng $2$, $1.7$, $1.9$ và $0.6$ độ lệch chuẩn.
 3. Theo @prop:slaw-infinite-mean, $S_n / n \to \infty$ hầu chắc chắn. Như trong chứng minh của @prop:slaw-renewal, $S_{N_t} \le t$, nên $t / N_t \ge S_{N_t} / N_t \to \infty$ khi $N_t \to \infty$. Nếu $N_t$ bị chặn thì $N_t / t \to 0$ ngay lập tức.
 :::
 
@@ -148,7 +148,7 @@ Vậy $D_n \le \max_{j \le m} |G_n(j/m) - j/m| + 1/m$, và giá trị lớn nh�
 :::
 
 ::: solution exr:slaw-kolmogorov-1928
-Bài báo chứng minh hai bất đẳng thức cho các biến độc lập có kỳ vọng $0$ và phương sai hữu hạn: cận trên của @thm:slaw-maximal, và một cận dưới cho các số hạng bị chặn, có dạng như @lem:slaw-lower-maximal. Với hai bất đẳng thức này, bài báo chứng minh định lý ba chuỗi: chuỗi hội tụ hầu chắc chắn khi và chỉ khi ba chuỗi của @thm:slaw-three-series hội tụ, và trong trường hợp ngược lại nó phân kỳ hầu chắc chắn. Phần điều kiện đủ giống như ở đây, qua kết quả của Khinchin và Kolmogorov cho các chuỗi có tổng các phương sai hữu hạn [@khinchinkolmogorov1925].
+Bài báo chứng minh hai bất đẳng thức cho các biến độc lập có kỳ vọng $0$ và phương sai hữu hạn: cận trên của @thm:slaw-maximal, và cận từ phía dưới cho các số hạng bị chặn của @lem:slaw-lower-maximal. Với hai bất đẳng thức này, bài báo chứng minh định lý ba chuỗi: chuỗi hội tụ hầu chắc chắn khi và chỉ khi ba chuỗi của @thm:slaw-three-series hội tụ, và trong trường hợp ngược lại nó phân kỳ hầu chắc chắn. Phần điều kiện đủ giống như ở đây, qua kết quả của Khinchin và Kolmogorov cho các chuỗi có tổng các phương sai hữu hạn [@khinchinkolmogorov1925].
 
 Chương này chứng minh định lý chuỗi dưới dạng @thm:slaw-three-series. Với điều kiện cần, trước hết chương này đối xứng hóa bằng một bản sao độc lập, để chuỗi (ii) không còn vai trò gì, và dùng bất đẳng thức cực đại dưới để chỉ ra rằng chuỗi (iii) hội tụ. Sau đó chuỗi (ii) suy ra từ @thm:slaw-variance-series.
 

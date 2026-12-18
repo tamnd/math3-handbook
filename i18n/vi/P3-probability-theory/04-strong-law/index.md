@@ -1,7 +1,7 @@
 ---
 title: Luật mạnh trong trường hợp tổng quát
 source: content/P3-probability-theory/04-strong-law/index.md
-source_hash: "6c92fcc9"
+source_hash: "f4b65aca"
 translator: agent
 reviewed_by: ""
 ---

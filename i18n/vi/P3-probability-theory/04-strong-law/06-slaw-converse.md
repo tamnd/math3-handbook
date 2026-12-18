@@ -1,7 +1,7 @@
 ---
 title: Định lý đảo và kỳ vọng vô hạn
 source: content/P3-probability-theory/04-strong-law/06-slaw-converse.md
-source_hash: "b03b3e7d"
+source_hash: "3e995e74"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ \limsup_{n \to \infty} \frac{|S_n|}{n} = \infty \quad \text{hầu chắc ch�
 ::: proof
 Cố định $C > 0$ và đặt $Y = |X_1| / C$, khi đó $\mathbb{E}[Y] = \infty$. Theo @prop:fub-tail-formula,
 $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \ge 0} \mathbb{P}(Y > n) , $$
-vì $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ với $n \le t < n + 1$. Các biến cố $A_n = \{|X_n| > C n\}$ có $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$, nên $\sum_n \mathbb{P}(A_n) = \infty$. Chúng độc lập, nên theo @thm:borel-cantelli-second, vô hạn biến cố trong số đó xảy ra, hầu chắc chắn.
+vì $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ với $n \le t < n + 1$. Các biến cố $A_n = \{|X_n| > C n\}$ có $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$, nên $\sum_{n \ge 1} \mathbb{P}(A_n) = \infty$, vì số hạng $n = 0$ của tổng ở trên không vượt quá $1$. Chúng độc lập, nên theo @thm:borel-cantelli-second, vô hạn biến cố trong số đó xảy ra, hầu chắc chắn.
 
 Ta có $X_n = S_n - S_{n-1}$, nên $|X_n| \le |S_n| + |S_{n-1}|$. Trên $A_n$, một trong hai số hạng lớn hơn $C n / 2$. Do đó $|S_n| / n > C/2$, hoặc $n \ge 2$ và $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$, vì $S_0 = 0$. Vậy $\limsup_n |S_n| / n \ge C/2$ hầu chắc chắn. Lấy $C = 1, 2, 3, \ldots$ và lấy giao đếm được của các biến cố có xác suất $1$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Định lý ba chuỗi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "110627ba"
+source_hash: "198d5f2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Câu cuối suy ra từ luật 0-1: chuỗi hội tụ với xác suất $0$ ho�
 ::: proof
 Điều kiện đủ. Giả sử ba chuỗi hội tụ. Theo (iii) và @thm:slaw-variance-series áp dụng cho $Y_n - \mathbb{E}[Y_n]$, chuỗi $\sum_n (Y_n - \mathbb{E}[Y_n])$ hội tụ hầu chắc chắn. Cùng với (ii), $\sum_n Y_n$ hội tụ hầu chắc chắn. Theo (i) và bổ đề thứ nhất của Borel và Cantelli (@thm:borel-cantelli-first), hầu chắc chắn $|X_n| > c$ chỉ với hữu hạn $n$. Vậy $X_n = Y_n$ với mọi $n$ đủ lớn, và $\sum_n X_n$ hội tụ hầu chắc chắn.
 
-Điều kiện cần. Giả sử $\sum_n X_n$ hội tụ hầu chắc chắn. Khi đó $X_n \to 0$ hầu chắc chắn, nên biến cố $\{|X_n| > c \text{ với vô hạn } n\}$ có xác suất $0$. Các biến cố này độc lập, nên theo bổ đề thứ hai của Borel và Cantelli (@thm:borel-cantelli-second), chuỗi (i) hội tụ. Như trong phần điều kiện đủ, $X_n = Y_n$ với mọi $n$ đủ lớn, nên $\sum_n Y_n$ hội tụ hầu chắc chắn.
+Điều kiện cần. Giả sử $\sum_n X_n$ hội tụ hầu chắc chắn. Khi đó $X_n \to 0$ hầu chắc chắn, nên biến cố $\{|X_n| > c \text{ với vô hạn } n\}$ có xác suất $0$. Các biến cố $\{|X_n| > c\}$ độc lập, nên theo bổ đề thứ hai của Borel và Cantelli (@thm:borel-cantelli-second), chuỗi (i) hội tụ. Như trong phần điều kiện đủ, $X_n = Y_n$ với mọi $n$ đủ lớn, nên $\sum_n Y_n$ hội tụ hầu chắc chắn.
 
 Với (iii), ta đưa các kỳ vọng về $0$ nhờ một bản sao. Trên không gian tích $(\Omega \times \Omega, \mathbb{P} \otimes \mathbb{P})$ của N6 (@def:fub-product-measure), đặt $Y_n(\omega, \omega') = Y_n(\omega)$ và $Y'_n(\omega, \omega') = Y_n(\omega')$, và đặt $Z_n = Y_n - Y'_n$. Các $Z_n$ độc lập: với hữu hạn $k$ và $A_k, B_k \in \sigma(X_k)$, độ đo $\mathbb{P} \otimes \mathbb{P}$ của $\bigcap_k (A_k \times B_k)$ bằng $\prod_k \mathbb{P}(A_k) \, \mathbb{P}(B_k)$, và các hình chữ nhật này tạo thành các π-hệ sinh ra $\sigma(X_k) \otimes \sigma(X_k)$ (@thm:indep-pi-system). Các biến đó có kỳ vọng $0$, cận $|Z_n| \le 2c$ và $\operatorname{Var}(Z_n) = 2 \operatorname{Var}(Y_n)$. Cả $\sum_n Y_n$ và $\sum_n Y'_n$ đều hội tụ hầu chắc chắn, nên $\sum_n Z_n$ hội tụ hầu chắc chắn, và các tổng riêng $T_n$ của nó bị chặn. Chọn $\lambda$ sao cho $\mathbb{P}(\sup_n |T_n| \le \lambda) \ge \frac12$. Theo @lem:slaw-lower-maximal, với mỗi $n$ có $\sum_{k \le n} \operatorname{Var}(Y_k) > 0$,
 $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |T_k| \le \lambda \Big) \le \frac{(\lambda + 2c)^2}{2 \sum_{k \le n} \operatorname{Var}(Y_k)} . $$
@@ -58,7 +58,7 @@ Chương trình cộng các phương sai: $2.2447$ tới $N = 10^3$ và $2.5912$
 Với chuỗi của @chk:slaw-random-series, lấy $c = 1$. Khi đó (i) bằng $\sum_k 2^{-k} = 1$, và $Y_k = 0$ với mỗi $k$, nên (ii) và (iii) bằng $0$. Định lý xác nhận rằng chuỗi hội tụ hầu chắc chắn, dù tổng các phương sai là vô hạn.
 :::
 
-::: example ex:slaw-positive-terms (Chuỗi các số hạng dương)
+::: example ex:slaw-positive-terms (Chuỗi các số hạng không âm)
 Cho các $X_n \ge 0$ độc lập. Lấy $c = 1$. Phương sai của $Y_n$ không vượt quá $\mathbb{E}[Y_n^2] \le \mathbb{E}[Y_n]$, vì $0 \le Y_n \le 1$. Vậy (iii) hội tụ khi (ii) hội tụ. Vì $\min(X_n, 1) = \mathbf{1}\{X_n > 1\} + X_n \mathbf{1}\{X_n \le 1\}$, hai chuỗi (i) và (ii) cộng lại thành
 $$ \sum_n \Big( \mathbb{P}(X_n > 1) + \mathbb{E}[X_n \mathbf{1}\{X_n \le 1\}] \Big) = \sum_n \mathbb{E}[\min(X_n, 1)] . $$
 Tóm lại, $\sum_n X_n < \infty$ hầu chắc chắn khi và chỉ khi $\sum_n \mathbb{E}[\min(X_n, 1)] < \infty$.
