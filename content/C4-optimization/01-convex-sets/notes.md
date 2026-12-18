@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Convex sets became a subject of their own with H. Minkowski. His geometry of numbers [@minkowski1896] studies the points of a lattice in a convex body with a centre, and it finds that each such body is the unit ball of a norm (@exr:cvxs-minkowski-bodies). Minkowski's later work on convex bodies contains the supporting planes and the extreme points of @sec:cvxs-separation and @sec:cvxs-polyhedra. H. Weyl proved in 1935 that a finitely generated cone is polyhedral, the second half of @prop:cvxs-minkowski-weyl-bounded.
+Convex sets became a subject of their own with H. Minkowski. His geometry of numbers [@minkowski1896] studies the points of a lattice in a convex body with a centre, and it finds that each such body is the unit ball of a norm (@exr:cvxs-minkowski-bodies). Minkowski's later work on convex bodies contains the supporting planes and the extreme points of @sec:cvxs-separation and @sec:cvxs-polyhedra. H. Weyl proved in 1935 that a finitely generated cone is polyhedral, the second half of @prop:cvxs-minkowski-weyl-bounded [@weyl1935].
 
 C. Carathéodory proved his theorem in a paper on power series, to describe the set of their possible coefficients [@caratheodory1907]. E. Helly found his theorem in 1913, but J. Radon published first, with the short proof through the partition of @prop:cvxs-radon [@radon1921], and Helly's own note followed [@helly1923].
 
