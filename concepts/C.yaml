@@ -1579,3 +1579,123 @@
   home: C4/01-convex-sets/07-cvxs-polyhedra
   prerequisites: [convex-set, convex-combination]
   mathlib: Set.extremePoints
+# Chapter 2 Convex functions
+- id: epigraph
+  term:
+    en: epigraph
+    vi: trên đồ thị
+  forms:
+    en: [epigraphs]
+    vi: [các trên đồ thị]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, convex-set]
+- id: sublevel-set
+  term:
+    en: sublevel set
+    vi: tập mức dưới
+  forms:
+    en: [sublevel sets]
+    vi: [các tập mức dưới]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn]
+- id: strongly-convex-function
+  term:
+    en: strongly convex
+    vi: lồi mạnh
+  forms:
+    en: [strongly convex function, strongly convex functions, strong convexity]
+    vi: [hàm lồi mạnh, các hàm lồi mạnh, tính lồi mạnh]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [convex-function-rn]
+  mathlib: StrongConvexOn
+- id: l-smooth-function
+  term:
+    en: L-smooth
+    vi: L-trơn
+  forms:
+    en: [L-smooth function, L-smooth functions, Lipschitz gradient]
+    vi: [hàm L-trơn, các hàm L-trơn, gradient Lipschitz]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [lipschitz-map, gradient]
+- id: descent-lemma
+  term:
+    en: descent lemma
+    vi: bổ đề giảm
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [l-smooth-function]
+- id: subgradient
+  term:
+    en: subgradient
+    vi: dưới gradient
+  forms:
+    en: [subgradients]
+    vi: [các dưới gradient]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [convex-function-rn, supporting-hyperplane]
+- id: subdifferential
+  term:
+    en: subdifferential
+    vi: dưới vi phân
+  forms:
+    en: [subdifferentials]
+    vi: [các dưới vi phân]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [subgradient]
+- id: indicator-function-set
+  term:
+    en: indicator function of a set
+    vi: hàm chỉ của một tập
+  forms:
+    en: [indicator functions of sets]
+    vi: [các hàm chỉ của tập]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-set]
+- id: convex-conjugate
+  term:
+    en: convex conjugate
+    vi: liên hợp lồi
+  forms:
+    en: [Fenchel conjugate, conjugate function, conjugate functions]
+    vi: [liên hợp Fenchel, hàm liên hợp, các hàm liên hợp]
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-function-rn, supremum]
+- id: fenchel-young-inequality
+  term:
+    en: Fenchel-Young inequality
+    vi: bất đẳng thức Fenchel-Young
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-conjugate]
+- id: log-sum-exp
+  term:
+    en: log-sum-exp
+    vi: log-sum-exp
+  forms:
+    en: [log-sum-exp function]
+    vi: [hàm log-sum-exp]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, logarithm]
+- id: quasiconvex-function
+  term:
+    en: quasiconvex
+    vi: tựa lồi
+  forms:
+    en: [quasiconvex function, quasiconvex functions]
+    vi: [hàm tựa lồi, các hàm tựa lồi]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [sublevel-set]
+  mathlib: QuasiconvexOn
+- id: log-concave-function
+  term:
+    en: log-concave
+    vi: lõm loga
+  forms:
+    en: [log-concave function, log-concave functions]
+    vi: [hàm lõm loga, các hàm lõm loga]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [quasiconvex-function, logarithm]

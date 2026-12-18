@@ -1,0 +1,12 @@
+key: fenchel1949
+type: article
+authors: [Werner Fenchel]
+title: On conjugate convex functions
+journal: Canadian Journal of Mathematics
+volume: 1
+number: 1
+year: 1949
+pages: 73-77
+doi: 10.4153/CJM-1949-007-x
+open: true
+note: The paper that defines the conjugate of a convex function as a supremum of affine functions and proves that the conjugate of the conjugate gives the function back.

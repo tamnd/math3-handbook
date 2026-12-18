@@ -4516,3 +4516,24 @@ symbols:
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
     volume: F5
+  # C4 Optimization, Chapter 2
+  - latex: '\operatorname{epi} .'
+    meaning: the epigraph of a function f, the set of the points (x, s) with f(x) <= s
+    concept: epigraph
+    volume: C4
+  - latex: '\operatorname{lse}'
+    meaning: the log-sum-exp function, lse(x) = log(e^{x_1} + ... + e^{x_n})
+    concept: log-sum-exp
+    volume: C4
+  - latex: '\partial .(.)'
+    meaning: the subdifferential of a convex function f at a point x, the set of its subgradients
+    concept: subdifferential
+    volume: C4
+  - latex: 'f^*'
+    meaning: the convex conjugate of a function f, f^*(y) = sup_x (<y, x> - f(x))
+    concept: convex-conjugate
+    volume: C4
+  - latex: 'f^{**}'
+    meaning: the biconjugate of a function f, the conjugate of f^*
+    concept: convex-conjugate
+    volume: C4
