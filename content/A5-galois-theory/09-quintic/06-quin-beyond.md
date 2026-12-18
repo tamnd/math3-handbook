@@ -13,7 +13,7 @@ Let $K$ be a field of characteristic 0, let $f \in K[x]$ be irreducible of degre
 :::
 
 ::: proof
-Since $\beta = g(\alpha)$, we have $K(\beta) \subseteq K(\alpha)$. Both have degree $n$ over $K$, so they are equal by the tower law. Let $L$ be a splitting field of $f$, and $G = \operatorname{Gal}(L/K)$. Every root of the minimal polynomial $h$ of $\beta$ is $\sigma(\beta) = g(\sigma(\alpha))$ for some $\sigma \in G$ (@prop:ftgt-transitive), so it lies in $L$. Thus the splitting field $M$ of $h$ inside $L$ satisfies $M \subseteq L$. Applying $\sigma$ to $K(\beta) = K(\alpha)$ gives $K(\sigma\beta) = K(\sigma\alpha)$, so $M$ contains every root $\sigma(\alpha)$ of $f$. So $M = L$.
+Since $\beta = g(\alpha)$, we have $K(\beta) \subseteq K(\alpha)$. Both have degree $n$ over $K$, so they are equal by the tower law. Let $L$ be a splitting field of $f$, and $G = \operatorname{Gal}(L/K)$. The polynomial $\prod_{\sigma \in G} (x - \sigma(\beta))$ has coefficients in $L^G = K$ (@thm:ftgt-fundamental) and has $\beta$ as a root, so the minimal polynomial $h$ of $\beta$ divides it. Hence every root of $h$ is $\sigma(\beta) = g(\sigma(\alpha))$ for some $\sigma \in G$, and it lies in $L$. Thus the splitting field $M$ of $h$ inside $L$ satisfies $M \subseteq L$. Applying $\sigma$ to $K(\beta) = K(\alpha)$ gives $K(\sigma\beta) = K(\sigma\alpha)$, so $M$ contains every root $\sigma(\alpha)$ of $f$. So $M = L$.
 :::
 
 ::: definition def:quin-bring-form (Bring's form)
@@ -24,7 +24,7 @@ Bring in 1786 and Jerrard in 1834 found a substitution $y = g(x)$ with $g$ of de
 
 ## Modular functions and the icosahedron
 
-Hermite in 1858 solved Bring's form with elliptic modular functions [@hermite1858]. The cubic $x^3 - 3x + 2\cos 3\theta$ has the roots $2\cos\theta$, $2\cos(\theta + 2\pi/3)$ and $2\cos(\theta + 4\pi/3)$. So a trigonometric function solves the cubic in the case of three real roots. Hermite found the same for the quintic, one level up. A modular function and its transform of order 5 satisfy an equation of degree 6, the modular equation. Hermite matched a resolvent of it to Bring's form. Kronecker found another route in the same year, and Brioschi a third.
+Hermite in 1858 solved Bring's form with elliptic modular functions [@hermite1858]. The cubic $x^3 - 3x - 2\cos 3\theta$ has the roots $2\cos\theta$, $2\cos(\theta + 2\pi/3)$ and $2\cos(\theta + 4\pi/3)$. So a trigonometric function solves the cubic in the case of three real roots. Hermite found the same for the quintic, one level up. A modular function and its transform of order 5 satisfy an equation of degree 6, the modular equation. Hermite matched a resolvent of it to Bring's form. Kronecker found another route in the same year, and Brioschi a third.
 
 Klein explained these solutions by geometry in his lectures on the icosahedron [@klein1884]. The rotations of the regular icosahedron form a group isomorphic to $A_5$ (@exr:alt-icosahedron-a5). It has 60 elements: the identity, 24 rotations about the 6 axes through opposite vertices, 20 about the 10 axes through opposite faces, and 15 about the 15 axes through opposite edges (@fig:quin-icosahedron). These counts are the class sizes $1, 12, 12, 20, 15$ of $A_5$. Klein projected the icosahedron onto the Riemann sphere. The function that takes the same value on each orbit of the 60 rotations is a rational function of degree 60. Solving the icosahedral equation, the inverse of that function, solves every quintic, once some square roots are adjoined, among them the square root of the discriminant.
 

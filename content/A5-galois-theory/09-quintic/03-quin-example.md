@@ -25,6 +25,8 @@ The roots of $x^5 - 4x + 2$. Left: the graph crosses the axis three times, and t
 Counting real roots by the derivative works when the derivative is simple. Sturm sequences count them for any polynomial with rational coefficients, exactly. Let $p$ be a polynomial over $\mathbb{Q}$ without repeated roots. Put $p_0 = p$ and $p_1 = p'$, and let $p_{k+1}$ be minus the remainder of $p_{k-1}$ on division by $p_k$, until the remainder is 0. For $a \in \mathbb{R}$ let $V(a)$ be the number of sign changes in $p_0(a), p_1(a), \dots$, skipping zeros. Sturm's theorem [@sturm1835] says that if $a < b$ and neither is a root, then $p$ has exactly $V(a) - V(b)$ roots in $(a, b)$. With the signs of the leading coefficients it counts all real roots.
 
 ::: algorithm alg:quin-sturm (Count real roots by a Sturm sequence)
+Input: $p$ without repeated roots, and $a < b$ that are not roots of $p$.
+
 1. $p_0 \gets p$ and $p_1 \gets p'$
 2. while the remainder $r$ of $p_{k-1}$ on division by $p_k$ is not 0, put $p_{k+1} \gets -r$
 3. return $V(a) - V(b)$, the drop in the number of sign changes
@@ -70,7 +72,7 @@ Let $p$ be a prime. A $p$-cycle and any transposition generate $S_p$.
 :::
 
 ::: proof
-Let $\sigma$ be a $p$-cycle and $\tau = (a\ b)$ a transposition. The powers of $\sigma$ act transitively on $\{1, \dots, p\}$, so $\sigma^k(a) = b$ for some $k$ with $0 < k < p$. Since $p$ is prime, $\sigma^k$ has order $p$, so it is again a $p$-cycle. It generates the same cyclic group as $\sigma$, so $\sigma$ and $\tau$ generate the same group as $\sigma^k$ and $\tau$. Relabel the points so that $\sigma^k = (1\ 2\ \dots\ p)$, with $a = 1$ and $b = 2$. Conjugation gives $\sigma^{kj}(1\ 2)\sigma^{-kj} = (1 + j\ \ 2 + j)$ (@thm:alt-conjugacy). So the group contains all the adjacent transpositions $(1\ 2), (2\ 3), \dots, (p - 1\ \ p)$, and these generate $S_p$ (@prop:alt-transpositions-generate).
+Let $\sigma$ be a $p$-cycle and $\tau = (a\ b)$ a transposition. The powers of $\sigma$ act transitively on $\{1, \dots, p\}$, so $\sigma^k(a) = b$ for some $k$ with $0 < k < p$. Since $p$ is prime, $\sigma^k$ has order $p$, so it is again a $p$-cycle. It generates the same cyclic group as $\sigma$, so $\sigma$ and $\tau$ generate the same group as $\sigma^k$ and $\tau$. Relabel the points so that $\sigma^k = (1\ 2\ \dots\ p)$, with $a = 1$ and $b = 2$. Conjugation gives $\sigma^{kj}(1\ 2)\sigma^{-kj} = (1 + j\ \ 2 + j)$ (@eq:alt-relabel). So the group contains all the adjacent transpositions $(1\ 2), (2\ 3), \dots, (p - 1\ \ p)$, and these generate $S_p$ (@prop:alt-transpositions-generate).
 :::
 
 The primality matters. In $S_4$ the 4-cycle $(1\ 2\ 3\ 4)$ and the transposition $(1\ 3)$ generate the dihedral group of order 8, the symmetries of a square with vertices $1, 2, 3, 4$ (@exr:quin-s4-not-generated). @fig:quin-generate shows the proof for $p = 5$.
@@ -107,7 +109,7 @@ The Galois group of $f = x^5 - 4x + 2$ over $\mathbb{Q}$ is $S_5$, acting on the
 Let $G = \operatorname{Gal}(L/\mathbb{Q})$, viewed as a group of permutations of the five roots. Since $f$ is irreducible of degree 5, 5 divides $\lvert G\rvert$ (@prop:ftgt-transitive). By Cauchy's theorem (@thm:act-cauchy), $G$ has an element of order 5. In $S_5$ an element of order 5 is a 5-cycle, since its cycle lengths have least common multiple 5. By @prop:quin-real-roots, $f$ has exactly two nonreal roots, so by @prop:quin-conjugation, $G$ contains a transposition. By @prop:quin-cycle-transposition, $G = S_5$. Since $S_5$ is not solvable (@thm:solv-sn), $f$ is not solvable by radicals by Galois's criterion (@thm:kumm-criterion).
 :::
 
-So $[L : \mathbb{Q}] = 120$. The field $\mathbb{Q}(\alpha_1)$ of one root has degree 5, and $L$ is much larger. Each element of $L$ is a polynomial in the roots, and no tower of radicals over $\mathbb{Q}$ contains $\alpha_1$.
+So $[L : \mathbb{Q}] = 120$. The field $\mathbb{Q}(\alpha_1)$ of one root has degree 5, and $L$ is much larger. Each element of $L$ is a polynomial in the roots, and no tower of radicals over $\mathbb{Q}$ contains $\alpha_1$. A radical extension containing $\alpha_1$ would lie in a Galois radical extension (@prop:kumm-radical-galois-closure), which contains every root of $f$ and so $L$.
 
 ::: pitfall pit:quin-one-real-root (One real root is not enough)
 The argument needs exactly two nonreal roots. The quintic $x^5 - x - 1$ has one real root and two conjugate pairs, so conjugation is a product of two transpositions. Its group is $S_5$ all the same, but the proof needs another tool, reduction modulo a prime (@thm:cgal-dedekind, @exr:quin-x5-x-1).

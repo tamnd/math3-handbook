@@ -21,13 +21,13 @@ Each $\pi \in S_n$ permutes the indeterminates, and so gives a ring automorphism
 ::: theorem thm:quin-general-group (The group of the general polynomial)
 Let $K$ be a field, $F = K(t_1, \dots, t_n)$ and $E = K(e_1, \dots, e_n)$. Then:
 
-1. $F$ is a splitting field of $f = \prod_i (x - t_i)$ over $E$, and $[F : E] = n!$;
-2. $E$ is the fixed field $F^{S_n}$, and $\operatorname{Gal}(F/E) = S_n$, acting on the roots $t_1, \dots, t_n$ by all permutations;
+1. $F$ is a splitting field of $f = \prod_i (x - t_i)$ over $E$;
+2. $E$ is the fixed field $F^{S_n}$, $[F : E] = n!$ and $\operatorname{Gal}(F/E) = S_n$, acting on the roots $t_1, \dots, t_n$ by all permutations;
 3. the $e_i$ are algebraically independent over $K$: if $q \in K[y_1, \dots, y_n]$ and $q(e_1, \dots, e_n) = 0$, then $q = 0$.
 :::
 
 ::: proof
-1. The roots of $f$ are $t_1, \dots, t_n$, and they generate $F$ over $K$, so also over $E$. So $F$ is a splitting field of $f$ over $E$, and $[F : E] \leq n!$ by @prop:splf-degree-bound.
+1. The roots of $f$ are $t_1, \dots, t_n$, and they generate $F$ over $K$, so also over $E$. So $F$ is a splitting field of $f$ over $E$, and $[F : E] \leq n!$ by @prop:splf-degree-bound. Part 2 shows that equality holds.
 
 2. The group $S_n$ acts faithfully on $F$, so it is a finite group of automorphisms of $F$. Let $F^{S_n}$ be its fixed field. By Artin's theorem (@thm:ftgt-artin), $[F : F^{S_n}] = n!$ and $\operatorname{Gal}(F/F^{S_n}) = S_n$. Each $e_i$ is fixed by $S_n$, so $E \subseteq F^{S_n}$. By the tower law,
 $$ n! \geq [F : E] = [F : F^{S_n}]\,[F^{S_n} : E] = n!\,[F^{S_n} : E] . $$

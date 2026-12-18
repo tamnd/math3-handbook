@@ -35,7 +35,7 @@ Next, $f$ has at most $p - 2$ real roots. Write $\alpha_1, \dots, \alpha_p$ for 
 $$
 \sum_k \alpha_k = \sum_j \beta_j = 0, \qquad \sum_k \alpha_k^2 = \sum_j \beta_j^2 = 2\sum_{n=1}^{m} (2n)^2 - 4.
 $$
-Here $p \ge 5$ is used: the constant term $-2$ sits in degree 0, below degree $p - 2 \ge 3$. As $N \to \infty$ the roots of $f$ tend to the roots of $g$, since $f/N \to g$ coefficientwise. So for large $N$ the $p - 2$ real roots found above lie within a small distance $\eta$ of the even integers. Their squares then sum to at least $2\sum (2n)^2 - \varepsilon$, where $\varepsilon$ is small with $\eta$. If all $p$ roots were real, the two remaining roots would have squares summing to at most $-4 + \varepsilon < 0$. That is impossible for real numbers. So exactly two roots are nonreal.
+Here $p - 2 \ge 1$ is used: the constant term $-2$ sits in degree 0, below degree $p - 2$. As $N \to \infty$ the roots of $f$ tend to the roots of $g$, since $f/N \to g$ coefficientwise. So for large $N$ the $p - 2$ real roots found above lie within a small distance $\eta$ of the even integers. Their squares then sum to at least $2\sum (2n)^2 - \varepsilon$, where $\varepsilon$ is small with $\eta$. If all $p$ roots were real, the two remaining roots would have squares summing to at most $-4 + \varepsilon < 0$. That is impossible for real numbers. So exactly two roots are nonreal.
 
 Finally, $f = N g - 2$ is Eisenstein at 2 when $N$ is odd. Every coefficient of $g$ below the top is even, since each factor $x^2 - (2n)^2$ and $x^2 + 2$ has even lower coefficients. The leading coefficient $N$ is odd, and the constant term $N g(0) - 2 = -2$ is not divisible by 4. So $f$ is irreducible (@thm:irrt-eisenstein), and @thm:quin-prime-two-nonreal gives the group.
 :::

@@ -14,7 +14,7 @@ The field $K(s_1, \dots, s_n)$ has characteristic 0, since it contains $K$. By @
 
 The statement is the **Abel-Ruffini theorem**. For $n \leq 4$ the same argument runs the other way: $S_n$ is solvable, so the general polynomial is solvable by radicals, and Chapter 8 found the formulas.
 
-@fig:quin-tower-fails shows where a radical tower gets stuck. A tower gives a chain of subgroups in which each step has an abelian quotient. Its first step can reach $A_n$, the fixed group of $\sqrt{\Delta}$, where $\Delta$ is the discriminant. Below $A_n$ no step is possible. For $n \geq 5$ the group $A_n$ is simple, so its only normal subgroups are $1$ and $A_n$, and $A_n$ is not abelian.
+@fig:quin-tower-fails shows where a radical tower gets stuck. A tower gives a chain of subgroups in which each step has an abelian quotient. Its first step can reach $A_n$, the fixed group of $\sqrt{\Delta}$, where $\Delta = \delta^2$ with $\delta = \prod_{i<j} (t_i - t_j)$ (@exr:quin-general-discriminant). Below $A_n$ no step is possible. For $n \geq 5$ the group $A_n$ is simple, so its only normal subgroups are $1$ and $A_n$, and $A_n$ is not abelian.
 
 ::: figure fig:quin-tower-fails {fig=a5-quin-tower-fails width=0.9}
 The general quintic. Left: the derived series of $S_5$ stops at $A_5$, since $A_5' = A_5$; the edges carry the indices. Right: the matching fields. The step $E \subset E(\sqrt\Delta)$ is a square root. The step from $E(\sqrt\Delta)$ to $F$ has the simple group $A_5$ of order 60, and no radical step leads into it.
@@ -34,7 +34,7 @@ The theorem also says nothing against other methods. The roots of every polynomi
 
 ## Ruffini and Abel
 
-Ruffini gave the first proof in 1799 [@ruffini1799], in a book of over 500 pages. He showed that the functions of five letters take few values under the permutations, a counting argument in the spirit of Lagrange. His proof had a gap: he assumed that every radical in a formula is a rational function of the roots (@exr:quin-ruffini1799). Abel closed the gap in 1824 and published the full proof in 1826 [@abel1826b]. Galois's criterion explains both proofs, and it reaches the individual equations that they did not.
+Ruffini gave the first proof in 1799 [@ruffini1799], in a book of over 500 pages. He showed that the functions of five letters take few values under the permutations, a counting argument in the spirit of Lagrange. His proof had a gap: he assumed that every radical in a formula is a rational function of the roots (@exr:quin-ruffini1799). Abel gave a proof in a pamphlet of 1824 and closed the gap in the full proof of 1826 [@abel1826b]. Galois's criterion explains both proofs, and it reaches the individual equations that they did not.
 
 ::: check chk:quin-abel-ruffini
 1. Is the general polynomial of degree 4 over $\mathbb{Q}$ solvable by radicals? Which result of Chapter 8 says so?

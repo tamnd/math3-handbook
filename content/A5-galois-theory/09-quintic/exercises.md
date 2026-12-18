@@ -34,7 +34,7 @@ Let $f = x^5 - x - 1$.
 
 1. Show that $f$ has exactly one real root.
 2. Explain why the proof of @thm:quin-example gives no transposition for $f$.
-3. Modulo 2, check that $f = (x^2 + x + 1)(x^3 + x^2 + 1)$. Dedekind's theorem (@thm:cgal-dedekind) then gives an element of the group with cycle type $(2, 3)$. Assuming this and that $f$ is irreducible, show that the group of $f$ is $S_5$.
+3. Modulo 2, check that $f = (x^2 + x + 1)(x^3 + x^2 + 1)$. Since $f$ is squarefree mod 2, Dedekind's theorem (@thm:cgal-dedekind) then gives an element of the group with cycle type $(2, 3)$. Assuming this and that $f$ is irreducible, show that the group of $f$ is $S_5$.
 :::
 
 ::: exercise exr:quin-x5-2-two-roots {level=2}

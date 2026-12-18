@@ -124,7 +124,7 @@ If $e = \gcd(d, n) > 1$, split the points into the $e$ classes modulo $e$. Since
 ::: solution exr:quin-solvable-prime
 1. The derived subgroup $N'$ is characteristic in $N$, so it is normal in $G$. Since $N$ is solvable and not trivial, $N' \neq N$, and minimality gives $N' = \{e\}$. So $N$ is abelian. Let $q$ be a prime dividing $\lvert N\rvert$. The elements $x$ with $x^q = e$ form a characteristic subgroup of $N$, not trivial by Cauchy's theorem. By minimality it is $N$.
 2. For $g \in G$, $g$ maps the $N$-orbit of $i$ onto the $N$-orbit of $g(i)$, because $gNg^{-1} = N$. Since $G$ is transitive, all $N$-orbits have the same size, which divides $p$. It is not 1, since $N \ne \{e\}$ moves some point. So $N$ is transitive, $p$ divides $\lvert N\rvert$ and $q = p$. In an abelian transitive group, the stabilizer of $i$ also fixes $n(i)$ for each $n \in N$, so it fixes every point and is trivial. Then $\lvert N\rvert = p$ by the orbit-stabilizer theorem.
-3. Number the points by $\mathbb{Z}/p$ so that a generator of $N$ is $k \mapsto k + 1$. For $\pi \in G$, $\pi\sigma\pi^{-1} = \sigma^a$ for some $a \neq 0$, that is $\pi(k + 1) = \pi(k) + a$. With $b = \pi(0)$ this gives $\pi(k) = ak + b$. As in the proof of @thm:quin-galois-prime, such a map with two fixed points is the identity.
+3. Number the points by $\mathbb{Z}/p$ so that a generator $\sigma$ of $N$ is $k \mapsto k + 1$. For $\pi \in G$, $\pi\sigma\pi^{-1} = \sigma^a$ for some $a \neq 0$, that is $\pi(k + 1) = \pi(k) + a$. With $b = \pi(0)$ this gives $\pi(k) = ak + b$. As in the proof of @thm:quin-galois-prime, such a map with two fixed points is the identity.
 :::
 
 ::: solution exr:quin-general-discriminant
