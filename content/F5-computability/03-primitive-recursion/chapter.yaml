@@ -1,0 +1,5 @@
+title: "Primitive recursive functions and the Ackermann function"
+budget: 33
+concepts: [initial-function, primitive-recursion, primitive-recursive-function, primitive-recursive-predicate, bounded-minimization, loop-program, course-of-values-recursion, ackermann-peter-function]
+figures: [f5-prec-opening, f5-prec-schema, f5-prec-tree, f5-prec-bounded, f5-prec-loop, f5-prec-growth, f5-prec-ackermann-stack, f5-prec-domination, f5-prec-diagonal]
+sources: [dedekind1888, skolem1923, ackermann1928, peter1935, robinson1948, godel1931, meyer1967, cutland1980, mathlib2026]

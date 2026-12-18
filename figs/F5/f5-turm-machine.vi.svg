@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.36pt" height="54.59pt" viewBox="0 0 387.36 54.59">
 <!-- figure f5-turm-machine from figs/F5/f5-turm-machine.py, function machine; fig:turm-machine -->
-<metadata id="m3-figure">{"name": "f5-turm-machine", "source": "figs/F5/f5-turm-machine.py", "function": "machine", "labels": ["fig:turm-machine"], "sha256": "cdb7e75737ae4cfdb53df812a2f5f0a0e8f769d6a034d5ae594aa0b3ddffd908", "alt": "A row of eight cells, with dots at both ends to show that the tape goes on: blank, blank, 1, 0, 1, 1, blank, blank. A triangle below the fifth cell, the head, is joined to a box below it, the finite control, which shows the state right and the transition: read a symbol, write a symbol, move L or R, go to a state."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-machine", "source": "figs/F5/f5-turm-machine.py", "function": "machine", "labels": ["fig:turm-machine"], "sha256": "cf9d7fd6178598fb2452c7970aefd40b8f0d99a2531166698f0251102ab27771", "alt": "A row of eight cells, with dots at both ends to show that the tape goes on: blank, blank, 1, 0, 1, 1, blank, blank. A triangle below the fifth cell, the head, is joined to a box below it, the finite control, which shows the state right and the transition: read a symbol, write a symbol, move L or R, go to a state."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/01-smooth-manifolds/notes.md
-source_hash: "2dfa6fb7"
+source_hash: "385adbd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bài giảng năm 1854 của Riemann, công bố năm 1868, đã cho từ đa tạp ý nghĩa của nó trong hình học [@riemann1868]. Ông dựng một đa tạp mở rộng $n$ lần từng bước từ các đa tạp có ít chiều hơn, và ông quy một vị trí về $n$ số. Ông không có tôpô và không có điều kiện nào trên các phép đổi tọa độ (@exr:smf-riemann). Công trình Analysis situs năm 1895 của Poincaré mô tả các đa tạp trong một không gian Euclid theo hai cách: bằng các phương trình và bất phương trình, và bằng các mảnh cho bởi tham số khớp với nhau nơi chúng chồng lên nhau [@poincare1895]. Cách thứ hai gần với một tập bản đồ, nhưng các mảnh nằm trong một không gian bao quanh.
 
-Hai câu hỏi phải được giải quyết trước khi các bản đồ có thể mang theo số chiều. Năm 1911, Brouwer chứng minh rằng một tập mở của $\mathbb{R}^n$ và một tập mở của $\mathbb{R}^m$ không đồng phôi khi $m \ne n$ [@brouwer1911b], nên số chiều của một đa tạp được xác định tốt. Cuốn sách năm 1913 của Weyl về mặt Riemann đưa ra định nghĩa đầu tiên của đa tạp bằng các lân cận được ánh xạ một đối một lên các đĩa, không cần không gian bao quanh [@weyl1913]. Bài báo năm 1936 của Whitney đưa ra định nghĩa của chương này cho mỗi lớp $C^r$ và mỗi số chiều, với điều kiện tách $(\gamma)$, và chứng minh rằng mỗi đa tạp như vậy là một đa tạp con của một không gian Euclid [@whitney1936] (@exr:smf-whitney). Đa tạp Grassmann xuất hiện trong các chú thích của ông như một ví dụ.
+Hai câu hỏi phải được giải quyết trước khi các bản đồ có thể mang theo số chiều. Năm 1911, Brouwer chứng minh rằng một tập mở của $\mathbb{R}^n$ và một tập mở của $\mathbb{R}^m$ không đồng phôi khi $m \ne n$ [@brouwer1911b], nên số chiều của một đa tạp được xác định tốt. Cuốn sách năm 1913 của Weyl về mặt Riemann đưa ra định nghĩa đầu tiên của đa tạp bằng các lân cận được ánh xạ một đối một lên các đĩa, không cần không gian bao quanh [@weyl1913]. Bài báo năm 1936 của Whitney đưa ra định nghĩa của chương này cho mỗi lớp $C^r$ và mỗi số chiều, với điều kiện tách $(\gamma)$. Ông chứng minh rằng mỗi đa tạp như vậy là một đa tạp con của một không gian Euclid [@whitney1936] (@exr:smf-whitney). Đa tạp Grassmann xuất hiện trong các chú thích của ông như một ví dụ.
 
 ## Đi tiếp từ đây
 

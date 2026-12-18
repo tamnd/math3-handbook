@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và đa tạp Grassmann
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "8d42c5ed"
+source_hash: "1d4fe50d"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cho $0 < k < n$. **Đa tạp Grassmann** $\mathrm{Gr}(k, \mathbb{R}^n)$ là tậ
 
 Vậy $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ là tập $\mathbb{R}P^n$. Để tìm các bản đồ, ta cố định một phân tích $\mathbb{R}^n = P \oplus Q$ với $\dim P = k$ và $\dim Q = n - k$. Cho $U_Q$ là tập các không gian con $k$ chiều $S$ với $S \cap Q = \{ \mathbf{0} \}$. Mỗi $S$ như vậy là đồ thị của đúng một ánh xạ tuyến tính $A \colon P \to Q$:
 $$ S = \{ \mathbf{p} + A\mathbf{p} : \mathbf{p} \in P \} . $$ {#eq:smf-grassmann-graph}
-Thật vậy, phép chiếu $S$ lên $P$ dọc theo $Q$ là đơn ánh, vì hạt nhân của nó là $S \cap Q = \{ \mathbf{0} \}$, nên theo số chiều nó là toàn ánh lên $P$, và $A$ đưa $\mathbf{p}$ tới phần $Q$ của điểm của $S$ nằm trên $\mathbf{p}$. Ngược lại, đồ thị của mỗi ánh xạ tuyến tính $A \colon P \to Q$ nằm trong $U_Q$. Cho $\varphi_{P,Q}(S) = A$, và đồng nhất không gian các ánh xạ tuyến tính từ $P$ vào $Q$ với $\mathbb{R}^{k(n-k)}$ nhờ các cơ sở của $P$ và $Q$.
+Thật vậy, phép chiếu $S$ lên $P$ dọc theo $Q$ là đơn ánh, vì hạt nhân của nó là $S \cap Q = \{ \mathbf{0} \}$, nên theo số chiều nó là toàn ánh lên $P$. Ánh xạ $A$ đưa $\mathbf{p}$ tới phần $Q$ của điểm của $S$ nằm trên $\mathbf{p}$. Ngược lại, đồ thị của mỗi ánh xạ tuyến tính $A \colon P \to Q$ nằm trong $U_Q$. Cho $\varphi_{P,Q}(S) = A$, và đồng nhất không gian các ánh xạ tuyến tính từ $P$ vào $Q$ với $\mathbb{R}^{k(n-k)}$ nhờ các cơ sở của $P$ và $Q$.
 
 Trong tọa độ, ta chọn $k$ trong $n$ chỉ số, một tập $I$, và cho $P$ được sinh bởi các vectơ tọa độ $\mathbf{e}_i$ với $i \in I$, còn $Q$ được sinh bởi các vectơ còn lại. Một không gian con $S$ là không gian cột của một ma trận $X$ cỡ $n \times k$ có hạng $k$. Khi đó $S \in U_Q$ khi và chỉ khi ma trận $X_I$ cỡ $k \times k$ gồm các hàng có chỉ số trong $I$ là khả nghịch. Ma trận $X X_I^{-1}$ cũng sinh ra $S$, và các hàng có chỉ số trong $I$ của nó tạo thành ma trận đơn vị. $n - k$ hàng còn lại của nó tạo thành ma trận cỡ $(n - k) \times k$ của $A$.
 

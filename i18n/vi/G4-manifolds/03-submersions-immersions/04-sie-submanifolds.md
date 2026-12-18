@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con nhúng
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "dcafda62"
+source_hash: "cfa58ebe"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ một hợp của các ánh xạ trơn. Vậy các ánh xạ $\hat\varphi$ tạo
 *Phần 2, tính duy nhất.* Cho $\mathcal{A}$ là một cấu trúc trơn trên $S$, với tôpô không gian con, làm cho $\iota$ là một phép nhúng có số chiều $k$. Cho $(U, \varphi)$ là một bản đồ lát cắt. Ánh xạ $\hat\varphi = \pi \circ \varphi \circ \iota$ trên $U \cap S$ trơn đối với $\mathcal{A}$, vì là hợp của các ánh xạ trơn. Vi phân của nó tại một điểm $q$ là $d\pi \circ d\varphi_q \circ d\iota_q$. Ở đây $d\iota_q$ là đơn ánh, và $d\varphi_q$ cũng vậy. Ảnh của $d(\varphi \circ \iota)_q$ nằm trong $\mathbb{R}^k \times 0$, vì $\varphi \circ \iota$ nhận giá trị trong $\mathbb{R}^k \times 0$, và $\pi$ là đơn ánh trên đó. Vậy $d\hat\varphi_q$ là một đẳng cấu giữa các không gian $k$ chiều. Theo định lý hàm ngược (@thm:tgt-inverse-function), $\hat\varphi$ là một vi phôi địa phương. Nó cũng là một phép đồng phôi lên $\hat{A}$, nên ánh xạ ngược của nó trơn, và $\hat\varphi$ là một bản đồ của $\mathcal{A}$. Vậy $\mathcal{A}$ chứa tập bản đồ của phần tồn tại, và hai tập bản đồ cực đại bằng nhau.
 :::
 
-Vậy “đa tạp con nhúng” là một tính chất của tập con, không phải dữ liệu thêm vào: có nhiều nhất một cấu trúc. Ta nói một tập con $S$ là một đa tạp con nhúng khi nó có các bản đồ lát cắt, và ta dùng cấu trúc duy nhất đó. Trong cấu trúc này, một ánh xạ $G \colon P \to S$ trơn khi và chỉ khi $\iota \circ G$ trơn như một ánh xạ vào $M$, theo @thm:sie-immersed-smooth ở phần sau. Các bản đồ $\hat\varphi$ cũng cho thấy $S$ đóng địa phương: trong $U$, nó là tập đóng $\varphi^{-1}(\mathbb{R}^k \times 0)$.
+Vậy “đa tạp con nhúng” là một tính chất của tập con, không phải dữ liệu thêm vào: có nhiều nhất một cấu trúc. Ta nói một tập con $S$ là một đa tạp con nhúng khi nó có các bản đồ lát cắt, và ta dùng cấu trúc duy nhất đó. Trong cấu trúc này, một ánh xạ $G \colon P \to S$ trơn khi và chỉ khi $\iota \circ G$ trơn như một ánh xạ vào $M$, theo @thm:sie-immersed-smooth ở phần sau. Các bản đồ lát cắt cũng cho thấy $S$ đóng địa phương: trong miền $U$ của một bản đồ lát cắt $(U, \varphi)$, nó là tập $\varphi^{-1}(\mathbb{R}^k \times 0)$, một tập đóng trong $U$.
 
 ## Ví dụ
 

@@ -27,11 +27,11 @@ $$ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, \tilde{R}(\m
 
 *Step 3: use the constant rank.* The Jacobian matrix of $F \circ \varphi^{-1}$ is
 $$ \begin{pmatrix} I_r & 0 \\ \partial \tilde{R} / \partial \mathbf{u} & \partial \tilde{R} / \partial \mathbf{y} \end{pmatrix} . $$
-By the chain rule it is $DF$ times the invertible matrix $D\varphi^{-1}$, so its rank is $r$ on $W$. Column operations with the first $r$ columns clear the block $\partial \tilde{R} / \partial \mathbf{u}$ and do not change the rank. So the rank is $r + \operatorname{rank}(\partial \tilde{R} / \partial \mathbf{y})$, and $\partial \tilde{R} / \partial \mathbf{y} = 0$ on $W$. Shrink $W$ to a product $W' \times W''$ of open balls about $\mathbf{0}$. Along each segment in the $\mathbf{y}$-directions $\tilde{R}$ is constant, so $\tilde{R}(\mathbf{u}, \mathbf{y}) = S(\mathbf{u})$ with $S(\mathbf{u}) = \tilde{R}(\mathbf{u}, \mathbf{0})$, a smooth map on $W'$.
+By the chain rule it is $DF$ times the invertible matrix $D\varphi^{-1}$, so its rank is $r$ on $W$. Row operations with the first $r$ rows clear the block $\partial \tilde{R} / \partial \mathbf{u}$ and do not change the rank. So the rank is $r + \operatorname{rank}(\partial \tilde{R} / \partial \mathbf{y})$, and $\partial \tilde{R} / \partial \mathbf{y} = 0$ on $W$. Shrink $W$ to a product $W' \times W''$ of open balls about $\mathbf{0}$. Along each segment in the $\mathbf{y}$-directions $\tilde{R}$ is constant, so $\tilde{R}(\mathbf{u}, \mathbf{y}) = S(\mathbf{u})$ with $S(\mathbf{u}) = \tilde{R}(\mathbf{u}, \mathbf{0})$, a smooth map on $W'$.
 
 *Step 4: straighten $S$.* Let $\psi(\mathbf{v}, \mathbf{w}) = \big( \mathbf{v}, \mathbf{w} - S(\mathbf{v}) \big)$ on the open set $V = W' \times \mathbb{R}^{n-r}$ of $\mathbb{R}^n$. It is a diffeomorphism of $V$ onto itself, with the inverse $(\mathbf{v}, \mathbf{w}) \mapsto \big( \mathbf{v}, \mathbf{w} + S(\mathbf{v}) \big)$, so it is a chart. For $(\mathbf{u}, \mathbf{y}) \in W' \times W''$ the point $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) \big)$ lies in $V$, and
 $$ \psi \circ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) - S(\mathbf{u}) \big) = (\mathbf{u}, \mathbf{0}) . $$
-With $U = \varphi^{-1}(W' \times W'')$, composed with the first charts, this is @eq:sie-rank-form.
+Let $Z \subseteq \mathbb{R}^n$ be the image of the chart of $N$ at $F(p)$ from Step 1. The points $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y})$ lie in $V \cap Z$, and $\psi$ restricted to the open set $V \cap Z$ is still a chart. With $U = \varphi^{-1}(W' \times W'')$, composed with the first charts, this is @eq:sie-rank-form.
 :::
 
 ## Immersions and submersions

@@ -1,0 +1,5 @@
+title: Bifurcations of equilibria and periodic orbits
+budget: 30
+concepts: [transcritical-bifurcation, fold-bifurcation, locally-topologically-equivalent, bifurcation-normal-form, homological-equation, first-lyapunov-coefficient, displacement-function, supercritical-bifurcation, subcritical-bifurcation, hysteresis, flip-bifurcation, neimark-sacker-bifurcation, strong-resonance, global-bifurcation, homoclinic-bifurcation, saddle-node-on-invariant-circle, infinite-period-bifurcation]
+figures: [n10-bif-opening, n10-bif-transcritical, n10-bif-fold-map, n10-bif-normal-form, n10-bif-hopf-super, n10-bif-hopf-sub, n10-bif-flip, n10-bif-neimark-sacker, n10-bif-homoclinic, n10-bif-snic]
+sources: [poincare1885a, andronov1966, hopf1942, neimark1959, sacker1965, marsden1976, prigogine1968, guckenheimer1983, kuznetsov2004, strogatz2018, mathlib2026]

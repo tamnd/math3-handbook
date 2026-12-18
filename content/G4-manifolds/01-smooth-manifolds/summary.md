@@ -11,7 +11,7 @@ title: Summary
 - The rotation group $SO(3)$ is the closed ball of radius $\pi$ with opposite boundary points glued, which is $\mathbb{R}P^3$ (@prop:smf-so3-ball). The Cayley charts make it a compact smooth manifold of dimension $3$, and four of them cover it (@thm:smf-so3).
 - A manifold with boundary has charts into the closed upper half-space $\mathbb{H}^n$. Its boundary $\partial M$ is a manifold of dimension $n - 1$ without boundary, and its interior is a manifold of dimension $n$ (@thm:smf-boundary-manifold). The closed ball has the boundary $S^{n-1}$, and the square has corners that these charts do not allow.
 - Each regular surface of G3 is a smooth $2$-manifold, with its parametrizations as the inverses of charts (@prop:smf-regular-surface).
-- By computer, a transition map and its Jacobian can be tested at many points, and the axis and the angle of a rotation, its point of the ball and its Cayley vector can be computed (@alg:smf-transition, @alg:smf-axis-angle).
+- By computer, a transition map and its Jacobian can be tested at many points. The axis and the angle of a rotation, its point of the ball and its Cayley vector can be computed (@alg:smf-transition, @alg:smf-axis-angle).
 
 ## Symbols
 

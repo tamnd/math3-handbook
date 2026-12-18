@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-murec-normal-form.py in Vietnamese.
+'yes': 'có'
+'no: try s + 1': 'không: thử s + 1'
+'shaded: primitive recursive; only the loop is unbounded': 'tô màu: đệ quy nguyên thủy; chỉ vòng lặp là không bị chặn'

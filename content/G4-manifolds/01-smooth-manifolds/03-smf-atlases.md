@@ -60,7 +60,7 @@ Both factors are smooth, by the hypothesis. So $\psi \circ \varphi^{-1}$ is smoo
 Compatibility is not transitive in general: the charts $t \mapsto t^3$ and $t \mapsto t$ of $\mathbb{R}$ are each compatible with the chart $t \mapsto t^3$ of the open set $(1, 2)$, and they are not compatible with each other. The lemma needs the domains of the middle charts to cover $M$.
 
 ::: definition def:smf-maximal-atlas (Maximal atlas)
-A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contained in a larger smooth atlas: each chart that is smoothly compatible with all the charts of $\mathcal{A}$ already lies in $\mathcal{A}$.
+A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contained in a larger smooth atlas. Then each chart that is smoothly compatible with all the charts of $\mathcal{A}$ already lies in $\mathcal{A}$.
 :::
 
 ::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)

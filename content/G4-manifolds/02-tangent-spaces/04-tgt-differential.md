@@ -154,7 +154,7 @@ So the first way of @sec:tgt-velocities also gives $T_pM$. Two curves through $p
 We now compare $T_pM$ with the tangent space of N2 when $M$ is a set in $\mathbb{R}^N$. The inclusion $\iota \colon M \to \mathbb{R}^N$ has a differential $d\iota_p \colon T_pM \to T_p\mathbb{R}^N = \mathbb{R}^N$.
 
 ::: proposition prop:tgt-level-set (Derivations and velocities agree)
-Let $M \subseteq \mathbb{R}^N$ be a smooth $n$-manifold whose charts satisfy the conditions of @lem:smf-ambient-charts: each inverse chart is smooth into $\mathbb{R}^N$, and each chart is the restriction of a smooth map on an open set of $\mathbb{R}^N$. Then $d\iota_p$ is one to one, and its image is the tangent space $T_pM$ of the set $M$ in the sense of N2 (@def:tangent-space-level-set). If $M$ is the level set $\mathbf{G} = \mathbf{c}$ of a smooth map $\mathbf{G}$, and $p$ is a regular point of $\mathbf{G}$, then this image is $\ker D\mathbf{G}(p)$.
+Let $M \subseteq \mathbb{R}^N$ be a smooth $n$-manifold whose charts satisfy the conditions of @lem:smf-ambient-charts. That is, each inverse chart is smooth into $\mathbb{R}^N$, and each chart is the restriction of a smooth map on an open set of $\mathbb{R}^N$. Then $d\iota_p$ is one to one, and its image is the tangent space $T_pM$ of the set $M$ in the sense of N2 (@def:tangent-space-level-set). If $M$ is the level set $\mathbf{G} = \mathbf{c}$ of a smooth map $\mathbf{G}$, and $p$ is a regular point of $\mathbf{G}$, then this image is $\ker D\mathbf{G}(p)$.
 :::
 
 ::: proof

@@ -1,0 +1,9 @@
+title: "Hàm đệ quy bộ phận và luận đề Church-Turing"
+budget: 30
+concepts: [minimization, partial-recursive-function, total-recursive-function, kleene-t-predicate, kleene-normal-form, church-turing-thesis]
+figures: [f5-murec-opening, f5-murec-search, f5-murec-compile, f5-murec-coding, f5-murec-t-predicate, f5-murec-normal-form, f5-murec-thesis, f5-murec-gandy, f5-murec-code-tree]
+sources: [godel1934, kleene1936, church1936a, turing1937, post1936, kleene1952, minsky1961, shepherdson1963, gandy1980, cook2004, soare1996, cutland1980, mathlib2026]
+source: content/F5-computability/04-partial-recursive/chapter.yaml
+source_hash: "1fb86dd8"
+translator: agent
+reviewed_by: ""

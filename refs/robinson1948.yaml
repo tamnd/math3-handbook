@@ -1,0 +1,11 @@
+key: robinson1948
+type: article
+authors: [Raphael M. Robinson]
+title: Recursion and double recursion
+journal: Bulletin of the American Mathematical Society
+volume: 54
+year: 1948
+pages: 987-993
+doi: 10.1090/S0002-9904-1948-09121-2
+open: true
+note: Simplifies the function of Péter to the form A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n)), which is the one most books now use.

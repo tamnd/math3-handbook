@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G4-manifolds/01-smooth-manifolds/summary.md
-source_hash: "ee8beefa"
+source_hash: "98b01baf"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 - Nhóm các phép quay $SO(3)$ là quả cầu đóng bán kính $\pi$ với các điểm biên đối nhau được dán lại, tức là $\mathbb{R}P^3$ (@prop:smf-so3-ball). Các bản đồ Cayley biến nó thành một đa tạp trơn compact có số chiều $3$, và bốn bản đồ trong số đó phủ nó (@thm:smf-so3).
 - Một đa tạp có biên có các bản đồ vào nửa không gian trên đóng $\mathbb{H}^n$. Biên $\partial M$ của nó là một đa tạp không có biên với số chiều $n - 1$, và phần trong của nó là một đa tạp có số chiều $n$ (@thm:smf-boundary-manifold). Quả cầu đóng có biên $S^{n-1}$, còn hình vuông có các góc mà những bản đồ này không cho phép.
 - Mỗi mặt chính quy của G3 là một $2$-đa tạp trơn, với các tham số hóa của nó là nghịch đảo của các bản đồ (@prop:smf-regular-surface).
-- Bằng máy tính, ta có thể kiểm tra một ánh xạ chuyển và ma trận Jacobi của nó tại nhiều điểm, và tính trục và góc của một phép quay, điểm của nó trong quả cầu và vectơ Cayley của nó (@alg:smf-transition, @alg:smf-axis-angle).
+- Bằng máy tính, ta có thể kiểm tra một ánh xạ chuyển và ma trận Jacobi của nó tại nhiều điểm. Ta cũng có thể tính trục và góc của một phép quay, điểm của nó trong quả cầu và vectơ Cayley của nó (@alg:smf-transition, @alg:smf-axis-angle).
 
 ## Ký hiệu
 

@@ -1,0 +1,9 @@
+title: Định lý cơ bản của lý thuyết Galois
+budget: 34
+concepts: [galois-group, galois-group-of-polynomial, fixed-field, character-of-group, independence-of-characters, galois-extension, galois-correspondence]
+figures: [a5-ftgt-opening, a5-ftgt-fixed-field, a5-ftgt-artin, a5-ftgt-galois-diamond, a5-ftgt-quotient, a5-ftgt-sqrt2-sqrt3-lattices, a5-ftgt-cbrt2-lattices, a5-ftgt-zeta7-preview, a5-ftgt-x4-minus-2-square, a5-ftgt-x4-minus-2-lattices, a5-ftgt-fta]
+sources: [galois1846, dedekind1894, artin1944, kleiner2007, tignol2016, dummitfoote2004, mathlib2026]
+source: content/A5-galois-theory/06-galois-fundamental-theorem/chapter.yaml
+source_hash: "e831b4cd"
+translator: agent
+reviewed_by: ""

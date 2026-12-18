@@ -3574,6 +3574,60 @@
   home: F6/02-functors/07-fnt-cat
   prerequisites: [functor, small-category]
   mathlib: CategoryTheory.Cat
+# F6 Chapter 3: equivalences of categories
+- id: isomorphism-of-categories
+  term:
+    en: isomorphism of categories
+    vi: đẳng cấu phạm trù
+  forms:
+    en: [isomorphisms of categories, isomorphic categories]
+  home: F6/03-equivalences/02-eqv-isomorphism
+  prerequisites: [functor, category-of-categories]
+- id: equivalence-of-categories
+  term:
+    en: equivalence of categories
+    vi: tương đương phạm trù
+  forms:
+    en: [equivalences of categories, equivalent categories]
+    vi: [các phạm trù tương đương]
+  home: F6/03-equivalences/03-eqv-equivalence
+  prerequisites: [functor, natural-isomorphism]
+  mathlib: CategoryTheory.Equivalence
+- id: essentially-surjective-functor
+  term:
+    en: essentially surjective
+    vi: toàn ánh cốt yếu
+  forms:
+    en: [essentially surjective functor, essentially surjective functors]
+  home: F6/03-equivalences/04-eqv-criterion
+  prerequisites: [functor, category-isomorphism]
+  mathlib: CategoryTheory.Functor.EssSurj
+- id: skeletal-category
+  term:
+    en: skeletal category
+    vi: phạm trù khung
+  forms:
+    en: [skeletal categories, skeletal]
+  home: F6/03-equivalences/05-eqv-skeleton
+  prerequisites: [category-isomorphism]
+  mathlib: CategoryTheory.Skeletal
+- id: skeleton-of-category
+  term:
+    en: skeleton
+    vi: khung
+  forms:
+    en: [skeletons]
+  home: F6/03-equivalences/05-eqv-skeleton
+  prerequisites: [skeletal-category, full-subcategory, equivalence-of-categories]
+  mathlib: CategoryTheory.Skeleton
+- id: dual-equivalence
+  term:
+    en: dual equivalence
+    vi: tương đương đối ngẫu
+  forms:
+    en: [dual equivalences, dually equivalent]
+  home: F6/03-equivalences/06-eqv-duality
+  prerequisites: [equivalence-of-categories, opposite-category, contravariant-functor]
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -3626,3 +3680,198 @@
     en: [busy beaver functions]
   home: F5/02-turing-machines/07-turm-busy-beaver
   prerequisites: [turing-machine-model]
+# F5 Chapter 3: Primitive recursive functions and the Ackermann function
+- id: initial-function
+  term:
+    en: initial functions
+    vi: các hàm ban đầu
+  forms:
+    en: [initial function]
+  home: F5/03-primitive-recursion/01-prec-initial
+  prerequisites: [function]
+- id: primitive-recursion
+  term:
+    en: primitive recursion
+    vi: đệ quy nguyên thủy
+  forms:
+    en: [schema of primitive recursion]
+  home: F5/03-primitive-recursion/02-prec-recursion
+  prerequisites: [recursive-definition, initial-function]
+- id: primitive-recursive-function
+  term:
+    en: primitive recursive function
+    vi: hàm đệ quy nguyên thủy
+  forms:
+    en: [primitive recursive functions]
+    vi: [các hàm đệ quy nguyên thủy]
+  home: F5/03-primitive-recursion/02-prec-recursion
+  prerequisites: [initial-function, primitive-recursion]
+  mathlib: Nat.Primrec
+- id: primitive-recursive-predicate
+  term:
+    en: primitive recursive predicate
+    vi: vị từ đệ quy nguyên thủy
+  forms:
+    en: [primitive recursive predicates, primitive recursive set, primitive recursive sets]
+  home: F5/03-primitive-recursion/03-prec-predicates
+  prerequisites: [primitive-recursive-function, indicator-function]
+  mathlib: PrimrecPred
+- id: bounded-minimization
+  term:
+    en: bounded minimization
+    vi: cực tiểu hóa bị chặn
+  forms:
+    en: [bounded search, bounded μ-operator]
+  home: F5/03-primitive-recursion/03-prec-predicates
+  prerequisites: [primitive-recursive-predicate]
+- id: loop-program
+  term:
+    en: LOOP program
+    vi: chương trình LOOP
+  forms:
+    en: [LOOP programs]
+  home: F5/03-primitive-recursion/04-prec-loop
+  prerequisites: [register-program, primitive-recursive-function]
+- id: course-of-values-recursion
+  term:
+    en: course-of-values recursion
+    vi: đệ quy theo toàn bộ giá trị trước
+  forms:
+    en: [recursion on the course of values]
+  home: F5/03-primitive-recursion/05-prec-course-of-values
+  prerequisites: [primitive-recursion]
+- id: ackermann-peter-function
+  term:
+    en: Ackermann-Péter function
+    vi: hàm Ackermann-Péter
+  home: F5/03-primitive-recursion/06-prec-ackermann
+  prerequisites: [primitive-recursive-function, ackermann-function]
+  mathlib: ack
+- id: pure-lambda-term
+  term:
+    en: pure λ-term
+    vi: λ-hạng thức thuần
+  forms:
+    en: [pure λ-terms]
+  home: F7/01-untyped-lambda/02-ulc-terms
+  prerequisites: [bound-variable, lambda-abstraction]
+- id: capture-avoiding-substitution
+  term:
+    en: capture-avoiding substitution
+    vi: phép thế tránh bắt biến
+  forms:
+    en: [capture-avoiding substitutions]
+  home: F7/01-untyped-lambda/03-ulc-substitution
+  prerequisites: [pure-lambda-term, term-substitution]
+- id: de-bruijn-index
+  term:
+    en: de Bruijn index
+    vi: chỉ số de Bruijn
+  forms:
+    en: [de Bruijn indices]
+  home: F7/01-untyped-lambda/04-ulc-de-bruijn
+  prerequisites: [pure-lambda-term, natural-number]
+- id: eta-reduction
+  term:
+    en: η-reduction
+    vi: phép rút gọn η
+  forms:
+    en: [η-reductions]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [pure-lambda-term, capture-avoiding-substitution]
+- id: beta-eta-conversion
+  term:
+    en: βη-conversion
+    vi: phép chuyển đổi βη
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [eta-reduction, equivalence-relation]
+- id: weakly-normalizing
+  term:
+    en: weakly normalizing
+    vi: chuẩn hóa yếu
+  forms:
+    en: [weak normalization]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [pure-lambda-term, normal-form]
+- id: strongly-normalizing
+  term:
+    en: strongly normalizing
+    vi: chuẩn hóa mạnh
+  forms:
+    en: [strong normalization]
+  home: F7/01-untyped-lambda/05-ulc-beta-eta
+  prerequisites: [weakly-normalizing]
+- id: diamond-property
+  term:
+    en: diamond property
+    vi: tính chất kim cương
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [relation]
+- id: confluent-relation
+  term:
+    en: confluent
+    vi: hợp lưu
+  forms:
+    en: [confluence]
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [relation, diamond-property]
+- id: complete-development
+  term:
+    en: complete development
+    vi: khai triển đầy đủ
+  forms:
+    en: [complete developments]
+  home: F7/01-untyped-lambda/06-ulc-confluence
+  prerequisites: [pure-lambda-term, capture-avoiding-substitution]
+# F5 Chapter 4: Partial recursive functions and the Church-Turing thesis
+- id: minimization
+  term:
+    en: minimization
+    vi: phép cực tiểu hóa
+  forms:
+    en: [unbounded search, μ operator, unbounded minimization]
+  home: F5/04-partial-recursive/01-murec-minimization
+  prerequisites: [partial-function, bounded-minimization]
+  mathlib: Nat.rfind
+- id: partial-recursive-function
+  term:
+    en: partial recursive function
+    vi: hàm đệ quy bộ phận
+  forms:
+    en: [partial recursive functions, μ-recursive function, μ-recursive functions]
+  home: F5/04-partial-recursive/02-murec-partial
+  prerequisites: [initial-function, primitive-recursion, minimization, partial-function]
+  mathlib: Nat.Partrec
+- id: total-recursive-function
+  term:
+    en: total recursive function
+    vi: hàm đệ quy toàn phần
+  forms:
+    en: [total recursive functions]
+  home: F5/04-partial-recursive/02-murec-partial
+  prerequisites: [partial-recursive-function]
+  mathlib: Computable
+- id: kleene-t-predicate
+  term:
+    en: Kleene's T predicate
+    vi: vị từ T của Kleene
+  forms:
+    en: [T predicate]
+  home: F5/04-partial-recursive/04-murec-from-machines
+  prerequisites: [machine-configuration, primitive-recursive-predicate, register-program]
+- id: kleene-normal-form
+  term:
+    en: Kleene normal form
+    vi: dạng chuẩn Kleene
+  forms:
+    en: [normal form theorem]
+  home: F5/04-partial-recursive/04-murec-from-machines
+  prerequisites: [kleene-t-predicate, minimization, computable-function]
+- id: church-turing-thesis
+  term:
+    en: Church-Turing thesis
+    vi: luận đề Church-Turing
+  forms:
+    en: [Church's thesis, Turing's thesis]
+  home: F5/04-partial-recursive/06-murec-church-turing
+  prerequisites: [algorithm, computable-function, turing-computable, partial-recursive-function]

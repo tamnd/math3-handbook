@@ -1,0 +1,9 @@
+key: curry1958
+type: book
+authors: [Haskell B. Curry, Robert Feys]
+title: Combinatory Logic, Volume I
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+year: 1958
+open: false
+note: The treatise on combinatory logic and the λ-calculus. It gives the definition of substitution with renaming by cases that most later books use, and it states the standardization theorem.

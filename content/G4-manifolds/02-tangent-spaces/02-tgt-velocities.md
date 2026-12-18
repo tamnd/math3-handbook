@@ -50,7 +50,7 @@ There are three ways out, and all three appear in the books.
 2. *Vectors in charts.* A tangent vector is a rule that gives a vector $\mathbf{v}_\varphi \in \mathbb{R}^n$ for each chart $\varphi$ at $p$, with $\mathbf{v}_\psi = D(\psi \circ \varphi^{-1})(\varphi(p)) \, \mathbf{v}_\varphi$. This is the definition of the physics books.
 3. *Derivations.* A tangent vector is a linear map on the smooth functions that obeys the product rule @eq:tgt-product-rule at $p$. It uses only $C^\infty(M)$, with no charts and no curves.
 
-We take the third way, as Chevalley did [@chevalley1946], because it needs no choices. @sec:tgt-derivations defines derivations and proves that they form a vector space of dimension $n$. @sec:tgt-differential then shows that the other two ways give the same space: each velocity of a curve is a derivation, and each derivation has a vector in each chart that changes by the rule of the second way. For $S^2$ we recover the plane $\mathbf{p}^\perp$.
+We take the third way, as Chevalley did [@chevalley1946], because it needs no choices. @sec:tgt-derivations defines derivations and proves that they form a vector space of dimension $n$. @sec:tgt-differential then shows that the other two ways give the same space. Each velocity of a curve is a derivation, and each derivation has a vector in each chart that changes by the rule of the second way. For $S^2$ we recover the plane $\mathbf{p}^\perp$.
 
 ::: check chk:tgt-velocities
 1. Find the tangent space of the circle $x^2 + y^2 = 1$ at $(0, 1)$, and a curve with the velocity $(3, 0)$ there.

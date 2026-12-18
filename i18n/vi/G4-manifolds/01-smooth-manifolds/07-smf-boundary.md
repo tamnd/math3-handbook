@@ -1,7 +1,7 @@
 ---
 title: Đa tạp có biên
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "991baeba"
+source_hash: "494355e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ với tôpô con. Phần trong của nó trong $\mathbb{R}^n$ là tập $x^n > 0
 
 Các tập mở của $\mathbb{H}^n$ là các tập $O \cap \mathbb{H}^n$ với $O$ mở trong $\mathbb{R}^n$. Một tập như vậy có thể chứa các điểm của $\partial \mathbb{H}^n$, như nửa đĩa $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$. Một ánh xạ trên tập đó cần một nghĩa của tính trơn tại các điểm này, nơi không có quả cầu nhỏ nào nằm gọn trong miền.
 
-Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}^k$ là trơn khi mỗi điểm của $A$ có một lân cận mở $O$ trong $\mathbb{R}^n$ và một ánh xạ trơn $\tilde F \colon O \to \mathbb{R}^k$ trùng với $F$ trên $O \cap A$. Với một tập mở $A$ của $\mathbb{R}^n$, đây là nghĩa thông thường. Với một ánh xạ trên một tập mở của $\mathbb{H}^n$, các đạo hàm riêng của $\tilde F$ tại một điểm của $\partial \mathbb{H}^n$ là giới hạn của các tỉ sai phân của $F$ từ bên trong $\mathbb{H}^n$, nên chúng không phụ thuộc vào cách mở rộng.
+Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}^k$ là trơn khi mỗi điểm của $A$ có một lân cận mở $O$ trong $\mathbb{R}^n$ và một ánh xạ trơn $\tilde F \colon O \to \mathbb{R}^k$ trùng với $F$ trên $O \cap A$. Với một tập mở $A$ của $\mathbb{R}^n$, đây là nghĩa thông thường. Với một ánh xạ trên một tập mở của $\mathbb{H}^n$, các đạo hàm riêng của $\tilde F$ tại một điểm của $\partial \mathbb{H}^n$ là giới hạn của các tỉ sai phân của $F$ từ bên trong $\mathbb{H}^n$. Vì vậy chúng không phụ thuộc vào cách mở rộng.
 
 ## Bản đồ có mép
 
 ::: definition def:smf-manifold-with-boundary (Đa tạp có biên)
-Về mặt tôpô, một **đa tạp có biên** có số chiều $n$ là một không gian Hausdorff, đếm được thứ hai $M$, trong đó mỗi điểm có một lân cận mở $U$ với một phép đồng phôi $\varphi$ từ $U$ lên một tập mở của $\mathbb{H}^n$. Một cặp $(U, \varphi)$ như vậy là một bản đồ của $M$. Một tập bản đồ trơn của $M$ là một họ các bản đồ phủ $M$, với các ánh xạ chuyển trơn theo nghĩa trên. Một đa tạp trơn có biên là một không gian như vậy cùng với một tập bản đồ trơn cực đại.
+Về mặt tôpô, một **đa tạp có biên** có số chiều $n$ là một không gian Hausdorff, đếm được thứ hai $M$ trông giống $\mathbb{H}^n$ về mặt địa phương. Nghĩa là, mỗi điểm của $M$ có một lân cận mở $U$ với một phép đồng phôi $\varphi$ từ $U$ lên một tập mở của $\mathbb{H}^n$. Một cặp $(U, \varphi)$ như vậy là một bản đồ của $M$. Một tập bản đồ trơn của $M$ là một họ các bản đồ phủ $M$, với các ánh xạ chuyển trơn theo nghĩa trên. Một đa tạp trơn có biên là một không gian như vậy cùng với một tập bản đồ trơn cực đại.
 :::
 
 Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ cực đại.
@@ -71,7 +71,7 @@ Dưới đây là thêm vài ví dụ, phần chi tiết để lại cho bài t�
 3. Xuyến đặc $S^1 \times \bar B^2$. Biên của nó là mặt xuyến $S^1 \times S^1$.
 
 ::: pitfall
-Hình vuông đóng $[0, 1]^2$ là một đa tạp tôpô có biên, vì nó đồng phôi với đĩa đóng. Nhưng trong $\mathbb{R}^2$, nó không phải là một đa tạp trơn có biên theo cách tự nhiên. Tại một góc, nó trông như một phần tư mặt phẳng $\{ x \ge 0, y \ge 0 \}$, và không có vi phôi nào của một lân cận của $0$ trong $\mathbb{R}^2$ đưa một phần tư mặt phẳng lên một nửa mặt phẳng: vi phân của nó tại $0$ sẽ đưa phần tư mặt phẳng lên một nửa mặt phẳng, trong khi một ánh xạ tuyến tính khả nghịch đưa phần tư mặt phẳng lên một hình quạt có góc nhỏ hơn $\pi$. Tích của hai đa tạp có biên, chẳng hạn $[0, 1] \times [0, 1]$, cũng có góc theo cách đó. Một số sách, và Mathlib, dùng đa tạp có góc, với các bản đồ đi vào các tập $\{ x^1 \ge 0, \dots, x^k \ge 0 \}$. G4 không phát triển chúng. Chương 9 phát biểu dạng của định lý Stokes cho phép có góc, để nó áp dụng được cho một hình lập phương.
+Hình vuông đóng $[0, 1]^2$ là một đa tạp tôpô có biên, vì nó đồng phôi với đĩa đóng. Nhưng trong $\mathbb{R}^2$, nó không phải là một đa tạp trơn có biên theo cách tự nhiên. Tại một góc, nó trông như một phần tư mặt phẳng $\{ x \ge 0, y \ge 0 \}$, và không có vi phôi nào của một lân cận của $0$ trong $\mathbb{R}^2$ đưa một phần tư mặt phẳng lên một nửa mặt phẳng. Vi phân của nó tại $0$ sẽ đưa phần tư mặt phẳng lên một nửa mặt phẳng. Nhưng một ánh xạ tuyến tính khả nghịch đưa phần tư mặt phẳng lên một hình quạt có góc nhỏ hơn $\pi$. Tích của hai đa tạp có biên, chẳng hạn $[0, 1] \times [0, 1]$, cũng có góc theo cách đó. Một số sách, và Mathlib, dùng đa tạp có góc, với các bản đồ đi vào các tập $\{ x^1 \ge 0, \dots, x^k \ge 0 \}$. G4 không phát triển chúng. Chương 9 phát biểu dạng của định lý Stokes cho phép có góc, để nó áp dụng được cho một hình lập phương.
 :::
 
 ::: check chk:smf-boundary

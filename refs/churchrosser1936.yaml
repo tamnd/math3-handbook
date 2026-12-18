@@ -1,0 +1,13 @@
+key: churchrosser1936
+type: article
+authors: [Alonzo Church, J. Barkley Rosser]
+last_names: [Church, Rosser]
+title: Some properties of conversion
+venue: Transactions of the American Mathematical Society
+volume: 39
+issue: 3
+pages: 472-482
+year: 1936
+doi: 10.1090/s0002-9947-1936-1501858-0
+open: true
+note: The proof that conversion in the λ-calculus is confluent, so that a term has at most one normal form.

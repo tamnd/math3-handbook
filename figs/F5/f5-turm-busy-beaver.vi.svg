@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.41pt" height="207.07pt" viewBox="0 0 385.41 207.07">
 <!-- figure f5-turm-busy-beaver from figs/F5/f5-turm-busy-beaver.py, function beaver; fig:turm-busy-beaver -->
-<metadata id="m3-figure">{"name": "f5-turm-busy-beaver", "source": "figs/F5/f5-turm-busy-beaver.py", "function": "beaver", "labels": ["fig:turm-busy-beaver"], "sha256": "47fa67a6dc17c5deb790683417b9a9eddc925106fc432e6b2b349d4c53927341", "alt": "Two space-time diagrams with filled cells for 1. Left, 22 rows (steps 0 to 21) of the machine that runs longest: the block of 1s grows and shrinks as the head sweeps left and right, and it halts with four 1s. Right, 15 rows (steps 0 to 14) of the machine that leaves six 1s in a row."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-busy-beaver", "source": "figs/F5/f5-turm-busy-beaver.py", "function": "beaver", "labels": ["fig:turm-busy-beaver"], "sha256": "5608a9b1a287696511c85c4a1effddae1e2d5def55a25dce123f8b2c253bc05b", "alt": "Two space-time diagrams with filled cells for 1. Left, 22 rows (steps 0 to 21) of the machine that runs longest: the block of 1s grows and shrinks as the head sweeps left and right, and it halts with four 1s. Right, 15 rows (steps 0 to 14) of the machine that leaves six 1s in a row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

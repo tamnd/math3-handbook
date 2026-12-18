@@ -5,6 +5,7 @@ The machine follows alg:rgm-run of the Go package examples/F5/regm, and the prog
 figures check the numbers they show (steps, values, codes) against the numbers the text states.
 """
 
+import math
 import re
 
 from mhb.figlib import style, tint
@@ -141,9 +142,7 @@ def pair(m, n):
 
 
 def unpair(z):
-    d = 0
-    while T(d + 1) <= z:
-        d += 1
+    d = (math.isqrt(8 * z + 1) - 1) // 2          # the largest d with T(d) <= z
     n = z - T(d)
     return d - n, n
 
@@ -465,3 +464,365 @@ def simulate_one_tape(delta, k, start, w, limit=10 ** 6):
             a -= 1
         q, steps = nq, steps + 1
     return steps, one
+
+
+# ---------------------------------------------------------------------------------------------- primitive recursion
+# Terms of Chapter 3 as tuples, after examples/F5/prec: ("zero",), ("succ",), ("proj", k, i), ("comp", g, f1, ...),
+# ("rec", f, g) and ("rec0", a, g).
+
+def p_arity(t):
+    kind = t[0]
+    if kind in ("zero", "succ"):
+        return 1
+    if kind == "proj":
+        return t[1] if 1 <= t[2] <= t[1] else -1
+    if kind == "comp":
+        k = p_arity(t[2]) if len(t) > 2 else -1
+        ok = p_arity(t[1]) == len(t) - 2 and k >= 1 and all(p_arity(f) == k for f in t[2:])
+        return k if ok else -1
+    if kind == "rec":
+        k = p_arity(t[1])
+        return k + 1 if k >= 1 and p_arity(t[2]) == k + 2 else -1
+    return 1 if p_arity(t[2]) == 2 else -1
+
+
+def p_eval(t, *x, calls=None):
+    """t(x), with calls[0] counting one call for each node visited, as Eval of the Go package."""
+    if calls is not None:
+        calls[0] += 1
+    kind = t[0]
+    if kind == "zero":
+        return 0
+    if kind == "succ":
+        return x[0] + 1
+    if kind == "proj":
+        return x[t[2] - 1]
+    if kind == "comp":
+        return p_eval(t[1], *[p_eval(f, *x, calls=calls) for f in t[2:]], calls=calls)
+    if kind == "rec":
+        h = p_eval(t[1], *x[:-1], calls=calls)
+        for y in range(x[-1]):
+            h = p_eval(t[2], *x[:-1], y, h, calls=calls)
+        return h
+    h = t[1]
+    for y in range(x[0]):
+        h = p_eval(t[2], y, h, calls=calls)
+    return h
+
+
+def p_code(t):
+    kind = t[0]
+    if kind == "zero":
+        return seq_code(0)
+    if kind == "succ":
+        return seq_code(1)
+    if kind == "proj":
+        return seq_code(2, t[1], t[2])
+    if kind == "comp":
+        return seq_code(3, *[p_code(f) for f in t[1:]])
+    if kind == "rec":
+        return seq_code(4, p_code(t[1]), p_code(t[2]))
+    return seq_code(5, t[1], p_code(t[2]))
+
+
+def p_decode(e):
+    s = seq_decode(e)
+    t = None
+    if s == [0]:
+        t = ("zero",)
+    elif s == [1]:
+        t = ("succ",)
+    elif len(s) == 3 and s[0] == 2:
+        t = ("proj", s[1], s[2])
+    elif len(s) >= 3 and s[0] == 3:
+        parts = [p_decode(c) for c in s[1:]]
+        t = None if None in parts else ("comp", *parts)
+    elif len(s) == 3 and s[0] == 4:
+        f, g = p_decode(s[1]), p_decode(s[2])
+        t = None if f is None or g is None else ("rec", f, g)
+    elif len(s) == 3 and s[0] == 5:
+        g = p_decode(s[2])
+        t = None if g is None else ("rec0", s[1], g)
+    return t if t is not None and p_arity(t) >= 0 else None
+
+
+def p_unary(n):
+    """The first n terms of arity 1 in the order of their codes, with the codes."""
+    out, e = [], 0
+    while len(out) < n:
+        t = p_decode(e)
+        if t is not None and p_arity(t) == 1:
+            out.append((e, t))
+        e += 1
+    return out
+
+
+P_ADD = ("rec", ("proj", 1, 1), ("comp", ("succ",), ("proj", 3, 3)))
+P_MULT = ("rec", ("zero",), ("comp", P_ADD, ("proj", 3, 3), ("proj", 3, 1)))
+P_FACT = ("rec0", 1, ("comp", P_MULT, ("comp", ("succ",), ("proj", 2, 1)), ("proj", 2, 2)))
+
+
+def ack(m, n):
+    """A(m, n), with the rows m <= 3 in closed form."""
+    if m <= 3:
+        return [n + 1, n + 2, 2 * n + 3, 2 ** (n + 3) - 3][m]
+    if n == 0:
+        return ack(m - 1, 1)
+    return ack(m - 1, ack(m, n - 1))
+
+
+def ack_stack(m, n):
+    """The stacks of alg:prec-ackermann, from (m, n) to the single value, bottom first."""
+    s, out = [m, n], []
+    while len(s) > 1:
+        out.append(list(s))
+        b, a = s.pop(), s.pop()
+        if a == 0:
+            s.append(b + 1)
+        elif b == 0:
+            s += [a - 1, 1]
+        else:
+            s += [a - 1, a, b - 1]
+    out.append(list(s))
+    return out
+
+
+# ---------------------------------------------------------------------------------------------- partial recursion
+# Terms of Chapter 4 as tuples, after examples/F5/mu: the terms of Chapter 3 without "rec0", and ("mu", f). The
+# macro programs and their expansion follow examples/F5/regm/macro.go: a line is ("plain", instruction),
+# ("goto", k), ("clear", r), ("copy", r, s) or ("call", s, program, args).
+
+def m_arity(t):
+    if t[0] == "mu":
+        k = m_arity(t[1])
+        return k - 1 if k >= 2 else -1
+    if t[0] == "comp":
+        k = m_arity(t[2]) if len(t) > 2 else -1
+        ok = m_arity(t[1]) == len(t) - 2 and k >= 1 and all(m_arity(f) == k for f in t[2:])
+        return k if ok else -1
+    if t[0] == "rec":
+        k = m_arity(t[1])
+        return k + 1 if k >= 1 and m_arity(t[2]) == k + 2 else -1
+    return p_arity(t)
+
+
+class OutOfBudget(Exception):
+    pass
+
+
+def m_eval(t, x, budget):
+    """t(x) by alg:murec-eval, with budget a one-element list of the calls left; raises OutOfBudget."""
+    if budget[0] == 0:
+        raise OutOfBudget
+    budget[0] -= 1
+    kind = t[0]
+    if kind == "zero":
+        return 0
+    if kind == "succ":
+        return x[0] + 1
+    if kind == "proj":
+        return x[t[2] - 1]
+    if kind == "comp":
+        return m_eval(t[1], [m_eval(f, x, budget) for f in t[2:]], budget)
+    if kind == "rec":
+        h = m_eval(t[1], x[:-1], budget)
+        for y in range(x[-1]):
+            h = m_eval(t[2], list(x[:-1]) + [y, h], budget)
+        return h
+    y = 0
+    while m_eval(t[1], list(x) + [y], budget) != 0:
+        y += 1
+    return y
+
+
+def least_budget(t, x):
+    """The least budget with which m_eval returns a value (the value must be defined)."""
+    b = [10 ** 9]
+    v = m_eval(t, x, b)
+    need = 10 ** 9 - b[0]
+    return v, need
+
+
+def macro_max_reg(m):
+    r = -1
+    for line in m:
+        if line[0] == "plain":
+            if line[1][0] != "halt":
+                r = max(r, line[1][1])
+        elif line[0] == "clear":
+            r = max(r, line[1])
+        elif line[0] == "copy":
+            r = max(r, line[1], line[2])
+        elif line[0] == "call":
+            r = max(r, line[1], *line[3])
+    return r
+
+
+def _clear_block(r, z, o):
+    return [("dec", r, ("local", o + 2)), ("dec", z, ("local", o))]
+
+
+def _copy_block(r, s, t, z, o):
+    if r == s:
+        return []
+    return [("dec", s, ("local", o + 2)), ("dec", z, ("local", o)), ("dec", r, ("local", o + 6)), ("inc", s),
+            ("inc", t), ("dec", z, ("local", o + 2)), ("dec", t, ("local", o + 9)), ("inc", r),
+            ("dec", z, ("local", o + 6))]
+
+
+def _call_block(s, sub, args, z, t, nxt):
+    q = max(max_reg(sub), len(args), 0)
+    b = []
+    for r in range(q + 1):
+        b += _clear_block(nxt + r, z, len(b))
+    for i, a in enumerate(args):
+        b += _copy_block(a, nxt + i + 1, t, z, len(b))
+    start = len(b)
+    end = start + len(sub)
+    for ins in sub:
+        if ins[0] == "inc":
+            b.append(("inc", nxt + ins[1]))
+        elif ins[0] == "dec":
+            k = start + ins[2] - 1 if 1 <= ins[2] <= len(sub) else end
+            b.append(("dec", nxt + ins[1], ("local", k)))
+        else:
+            b.append(("dec", z, ("local", end)))
+    b += _copy_block(nxt, s, t, z, len(b))
+    return b, nxt + q + 1
+
+
+def expand_blocks(m, k=0):
+    """The blocks of the expansion of the macro program m run on k arguments (alg:rgm-expand, ExpandK)."""
+    z = max(macro_max_reg(m), k) + 1
+    t, nxt = z + 1, z + 2
+    blocks = []
+    for line in m:
+        if line[0] == "plain":
+            ins = line[1]
+            blocks.append([(ins[0], ins[1], ("line", ins[2]))] if ins[0] == "dec" else [ins])
+        elif line[0] == "goto":
+            blocks.append([("dec", z, ("line", line[1]))])
+        elif line[0] == "clear":
+            blocks.append(_clear_block(line[1], z, 0))
+        elif line[0] == "copy":
+            blocks.append(_copy_block(line[1], line[2], t, z, 0))
+        else:
+            b, nxt = _call_block(line[1], line[2], line[3], z, t, nxt)
+            blocks.append(b)
+    addr = [1]
+    for b in blocks:
+        addr.append(addr[-1] + len(b))
+    out = []
+    for j, b in enumerate(blocks):
+        block = []
+        for ins in b:
+            if ins[0] == "dec":
+                kind, n = ins[2]
+                if kind == "line":
+                    tgt = addr[n - 1] if 1 <= n <= len(m) else addr[len(m)]
+                else:
+                    tgt = addr[j] + n
+                block.append(("dec", ins[1], tgt))
+            else:
+                block.append(ins)
+        out.append(block)
+    return out
+
+
+def expand(m, k=0):
+    return [ins for b in expand_blocks(m, k) for ins in b]
+
+
+def m_macro(t):
+    """The macro program of alg:murec-compile for the term t."""
+    k = m_arity(t)
+    args = list(range(1, k + 1))
+    kind = t[0]
+    if kind == "zero":
+        return [("plain", ("halt",))]
+    if kind == "succ":
+        return [("copy", 1, 0), ("plain", ("inc", 0)), ("plain", ("halt",))]
+    if kind == "proj":
+        return [("copy", t[2], 0), ("plain", ("halt",))]
+    if kind == "comp":
+        m = [("call", k + 1 + j, m_compile(f), args) for j, f in enumerate(t[2:])]
+        return m + [("call", 0, m_compile(t[1]), [k + 1 + j for j in range(len(t) - 2)]), ("plain", ("halt",))]
+    if kind == "rec":
+        c, h = k + 1, k + 2
+        return [("call", h, m_compile(t[1]), args[:-1]), ("plain", ("dec", k, 6)),
+                ("call", h, m_compile(t[2]), args[:-1] + [c, h]), ("plain", ("inc", c)), ("goto", 2),
+                ("copy", h, 0), ("plain", ("halt",))]
+    y, v = k + 1, k + 2
+    return [("call", v, m_compile(t[1]), args + [y]), ("plain", ("dec", v, 5)), ("plain", ("inc", y)), ("goto", 1),
+            ("copy", y, 0), ("plain", ("halt",))]
+
+
+_COMPILED = {}
+
+
+def m_compile(t):
+    if t not in _COMPILED:
+        _COMPILED[t] = expand(m_macro(t), m_arity(t))
+    return _COMPILED[t]
+
+
+M_ADD = ("rec", ("proj", 1, 1), ("comp", ("succ",), ("proj", 3, 3)))
+M_MULT = ("rec", ("zero",), ("comp", M_ADD, ("proj", 3, 1), ("proj", 3, 3)))
+M_PRED = ("comp", ("rec", ("zero",), ("proj", 3, 2)), ("proj", 1, 1), ("proj", 1, 1))
+M_MONUS = ("rec", ("proj", 1, 1), ("comp", M_PRED, ("proj", 3, 3)))
+M_SQ = ("comp", M_MONUS, ("comp", ("succ",), ("proj", 2, 1)),
+        ("comp", M_MULT, ("comp", ("succ",), ("proj", 2, 2)), ("comp", ("succ",), ("proj", 2, 2))))
+M_ISQRT = ("mu", M_SQ)
+
+
+# ---------------------------------------------------------------------------------------------- Mathlib's codes
+def nat_pair(a, b):
+    """Mathlib's Nat.pair: b * b + a if a < b, else a * a + a + b."""
+    return b * b + a if a < b else a * a + a + b
+
+
+def nat_unpair(n):
+    s = int(n ** 0.5)
+    while s * s > n:
+        s -= 1
+    while (s + 1) * (s + 1) <= n:
+        s += 1
+    return (n - s * s, s) if n - s * s < s else (s, n - s * s - s)
+
+
+def encode_code(c):
+    """Nat.Partrec.Code.encodeCode on codes written as tuples ("zero",), ("succ",), ("left",), ("right",),
+    ("pair", a, b), ("comp", a, b), ("prec", a, b) and ("rfind'", a)."""
+    kind = c[0]
+    base = {"zero": 0, "succ": 1, "left": 2, "right": 3}
+    if kind in base:
+        return base[kind]
+    if kind == "rfind'":
+        return 2 * (2 * encode_code(c[1]) + 1) + 1 + 4
+    p = nat_pair(encode_code(c[1]), encode_code(c[2]))
+    return {"pair": 2 * (2 * p) + 4, "comp": 2 * (2 * p + 1) + 4, "prec": 2 * (2 * p) + 1 + 4}[kind]
+
+
+def code_eval(c, n, calls=None):
+    """Code.eval for codes without rfind' (all such codes are total), with calls recording the inputs of prec steps."""
+    kind = c[0]
+    if kind == "zero":
+        return 0
+    if kind == "succ":
+        return n + 1
+    if kind == "left":
+        return nat_unpair(n)[0]
+    if kind == "right":
+        return nat_unpair(n)[1]
+    if kind == "pair":
+        return nat_pair(code_eval(c[1], n, calls), code_eval(c[2], n, calls))
+    if kind == "comp":
+        return code_eval(c[1], code_eval(c[2], n, calls), calls)
+    a, m = nat_unpair(n)
+    h = code_eval(c[1], a, calls)
+    for y in range(m):
+        arg = nat_pair(a, nat_pair(y, h))
+        if calls is not None:
+            calls.append(arg)
+        h = code_eval(c[2], arg, calls)
+    return h

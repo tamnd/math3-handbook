@@ -1,0 +1,9 @@
+key: dedekind1894
+type: book
+authors: [Peter Gustav Lejeune Dirichlet, Richard Dedekind]
+title: Vorlesungen über Zahlentheorie
+publisher: Vieweg
+edition: 4
+year: 1894
+open: true
+note: In German. Dirichlet's lectures edited by Dedekind, with Dedekind's Supplement XI on the theory of algebraic integers. The supplement treats a finite field of numbers and the group of its permutations, proves that distinct permutations are linearly independent, and states the correspondence between subgroups and subfields.

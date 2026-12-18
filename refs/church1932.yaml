@@ -1,0 +1,13 @@
+key: church1932
+type: article
+authors: [Alonzo Church]
+last_names: [Church]
+title: A set of postulates for the foundation of logic
+venue: Annals of Mathematics
+volume: 33
+issue: 2
+pages: 346-366
+year: 1932
+doi: 10.2307/1968337
+open: false
+note: The paper that introduced the notation λx.M for a function given by a rule, as part of a system of logic that later proved inconsistent.

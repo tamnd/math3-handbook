@@ -1,7 +1,7 @@
 ---
 title: Định lý hạng
 source: content/G4-manifolds/03-submersions-immersions/02-sie-rank-theorem.md
-source_hash: "c782e321"
+source_hash: "42d3c9d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,11 +31,11 @@ $$ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, \tilde{R}(\m
 
 *Bước 3: dùng hạng không đổi.* Ma trận Jacobi của $F \circ \varphi^{-1}$ là
 $$ \begin{pmatrix} I_r & 0 \\ \partial \tilde{R} / \partial \mathbf{u} & \partial \tilde{R} / \partial \mathbf{y} \end{pmatrix} . $$
-Theo quy tắc dây chuyền, nó bằng $DF$ nhân với ma trận khả nghịch $D\varphi^{-1}$, nên hạng của nó bằng $r$ trên $W$. Các phép biến đổi cột dùng $r$ cột đầu khử khối $\partial \tilde{R} / \partial \mathbf{u}$ và không làm thay đổi hạng. Vậy hạng bằng $r + \operatorname{rank}(\partial \tilde{R} / \partial \mathbf{y})$, và $\partial \tilde{R} / \partial \mathbf{y} = 0$ trên $W$. Thu nhỏ $W$ thành một tích $W' \times W''$ của các hình cầu mở tâm $\mathbf{0}$. Dọc theo mỗi đoạn thẳng theo các hướng $\mathbf{y}$, $\tilde{R}$ không đổi, nên $\tilde{R}(\mathbf{u}, \mathbf{y}) = S(\mathbf{u})$ với $S(\mathbf{u}) = \tilde{R}(\mathbf{u}, \mathbf{0})$, một ánh xạ trơn trên $W'$.
+Theo quy tắc dây chuyền, nó bằng $DF$ nhân với ma trận khả nghịch $D\varphi^{-1}$, nên hạng của nó bằng $r$ trên $W$. Các phép biến đổi hàng dùng $r$ hàng đầu khử khối $\partial \tilde{R} / \partial \mathbf{u}$ và không làm thay đổi hạng. Vậy hạng bằng $r + \operatorname{rank}(\partial \tilde{R} / \partial \mathbf{y})$, và $\partial \tilde{R} / \partial \mathbf{y} = 0$ trên $W$. Thu nhỏ $W$ thành một tích $W' \times W''$ của các hình cầu mở tâm $\mathbf{0}$. Dọc theo mỗi đoạn thẳng theo các hướng $\mathbf{y}$, $\tilde{R}$ không đổi, nên $\tilde{R}(\mathbf{u}, \mathbf{y}) = S(\mathbf{u})$ với $S(\mathbf{u}) = \tilde{R}(\mathbf{u}, \mathbf{0})$, một ánh xạ trơn trên $W'$.
 
 *Bước 4: làm thẳng $S$.* Đặt $\psi(\mathbf{v}, \mathbf{w}) = \big( \mathbf{v}, \mathbf{w} - S(\mathbf{v}) \big)$ trên tập mở $V = W' \times \mathbb{R}^{n-r}$ của $\mathbb{R}^n$. Nó là một vi phôi từ $V$ lên chính nó, với ánh xạ ngược $(\mathbf{v}, \mathbf{w}) \mapsto \big( \mathbf{v}, \mathbf{w} + S(\mathbf{v}) \big)$, nên nó là một bản đồ. Với $(\mathbf{u}, \mathbf{y}) \in W' \times W''$, điểm $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) \big)$ nằm trong $V$, và
 $$ \psi \circ F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y}) = \big( \mathbf{u}, S(\mathbf{u}) - S(\mathbf{u}) \big) = (\mathbf{u}, \mathbf{0}) . $$
-Với $U = \varphi^{-1}(W' \times W'')$, hợp với các bản đồ ban đầu, đây chính là @eq:sie-rank-form.
+Cho $Z \subseteq \mathbb{R}^n$ là ảnh của bản đồ của $N$ tại $F(p)$ ở Bước 1. Các điểm $F \circ \varphi^{-1}(\mathbf{u}, \mathbf{y})$ nằm trong $V \cap Z$, và $\psi$ thu hẹp trên tập mở $V \cap Z$ vẫn là một bản đồ. Với $U = \varphi^{-1}(W' \times W'')$, hợp với các bản đồ ban đầu, đây chính là @eq:sie-rank-form.
 :::
 
 ## Phép dìm và phép ngập

@@ -1,0 +1,12 @@
+key: held1974
+type: article
+authors: [Michael Held, Philip Wolfe, Harlan P. Crowder]
+title: Validation of subgradient optimization
+journal: Mathematical Programming
+volume: 6
+number: 1
+year: 1974
+pages: 62-88
+doi: 10.1007/BF01580223
+open: false
+note: A study of subgradient methods on large problems. Its projection onto a simplex sorts the coordinates and finds the threshold in one pass, the method that C4 uses in Chapter 1.

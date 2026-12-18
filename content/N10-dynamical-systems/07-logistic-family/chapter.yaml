@@ -1,0 +1,5 @@
+title: "The logistic family and period doubling"
+budget: 30
+concepts: [logistic-map, period-doubling-cascade, sharkovskii-order, scrambled-set, schwarzian-derivative, superstable-cycle, feigenbaum-constant, unimodal-map, kneading-sequence]
+figures: [n10-logi-opening, n10-logi-cobwebs, n10-logi-two-cycle, n10-logi-sharkovskii, n10-logi-covering, n10-logi-window, n10-logi-schwarzian, n10-logi-feigenbaum, n10-logi-self-similar, n10-logi-kneading]
+sources: [may1976, metropolis1973, sharkovskii1964, li1975, singer1978, feigenbaum1978, lanford1982, milnor1988, demelo1993, devaney2003, strogatz2018, mathlib2026]

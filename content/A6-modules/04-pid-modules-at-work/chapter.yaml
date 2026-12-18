@@ -1,0 +1,5 @@
+title: The structure theorem at work
+budget: 28
+concepts: [hermite-normal-form, critical-group, chip-firing]
+figures: [a6-pidm-opening, a6-pidm-relations, a6-pidm-groups-360, a6-pidm-hermite, a6-pidm-sublattices, a6-pidm-critical, a6-pidm-chip-firing, a6-pidm-jordan, a6-pidm-recurrence, a6-pidm-xy]
+sources: [hermite1851, smith1861, frobenius1879, kaplansky1949, baer1937, specker1950, steinitz1911, dhar1990, biggs1999, dummitfoote2004, godsil2001, mathlib2026]

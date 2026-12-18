@@ -1,0 +1,11 @@
+key: khinchinkolmogorov1925
+type: article
+authors: [Aleksandr Khinchin, Andrey N. Kolmogorov]
+title: Über Konvergenz von Reihen, deren Glieder durch den Zufall bestimmt werden
+journal: Matematicheskii Sbornik
+volume: 32
+number: 4
+pages: 668-677
+year: 1925
+open: true
+note: In German. Proves that a series of independent centred terms with a summable sum of variances converges almost surely, and that the signed series of the a_n converges if and only if the sum of the squares is finite.

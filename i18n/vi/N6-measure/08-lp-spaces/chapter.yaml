@@ -1,0 +1,9 @@
+title: "Không gian $L^p$"
+budget: 34
+concepts: [lp-norm, essential-supremum, lp-space, conjugate-exponents, holder-inequality, minkowski-inequality, jensen-inequality-measure, convergence-in-measure, mollifier, hilbert-space, hilbert-riesz-representation, kolmogorov-riesz-theorem]
+figures: [n6-lsp-opening, n6-lsp-unit-balls, n6-lsp-young, n6-lsp-inclusions, n6-lsp-fast-cauchy, n6-lsp-typewriter, n6-lsp-modes, n6-lsp-mollifier, n6-lsp-projection, n6-lsp-translates]
+sources: [holder1889a, minkowski1896, jensen1906, riesz1907, riesz1907a, fischer1907, riesz1910, young1912, kolmogorov1931, riesz1933, hancheolsen2010, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]
+source: content/N6-measure/08-lp-spaces/chapter.yaml
+source_hash: "37c80c36"
+translator: agent
+reviewed_by: ""

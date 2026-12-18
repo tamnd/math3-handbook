@@ -50,11 +50,13 @@ For $\varepsilon = 0$ every orbit other than $0$ is a circle. For $\varepsilon \
 In polar coordinates the system is $r' = \varepsilon r$, $\theta' = 1$, so $r(t) = r_0 e^{\varepsilon t}$. For $\varepsilon = 0$ the radius is constant and every orbit is a circle. For $\varepsilon \ne 0$ the radius is strictly monotone along every orbit other than $0$, so no such orbit returns to its starting point. The difference of the fields is $\varepsilon(x, y)$, of norm at most $|\varepsilon| R$ on the disc, and its derivative is $\varepsilon I$, of norm $|\varepsilon|$. An equivalence maps closed orbits to closed orbits, so the flows are not equivalent.
 :::
 
+@fig:sst-center shows the three portraits.
+
 ::: figure fig:sst-center {fig=n10-sst-center panels=3 width=1.0}
-The family @eq:sst-center-family. (b) For $\varepsilon = 0$ a centre: circles of the radii $0.3$, $0.6$ and $0.9$. (a) For $\varepsilon = -0.1$ a stable focus: two orbits spiral in from radius $1$ in four turns. (c) For $\varepsilon = 0.1$ an unstable focus: two orbits spiral out to radius $1$ in four turns.
+The family @eq:sst-center-family. (a) For $\varepsilon = -0.1$ a stable focus: two orbits spiral in from radius $1$ in four turns. (b) For $\varepsilon = 0$ a centre: circles of the radii $0.3$, $0.6$ and $0.9$. (c) For $\varepsilon = 0.1$ an unstable focus: two orbits spiral out to radius $1$ in four turns.
 :::
 
-@fig:sst-center shows the three portraits. The same happens for nonlinear centres. The Lotka-Volterra cycles of N4 surround a centre, and adding competition among the prey destroys all of them (@pit:phpl-lv-fragile). In @prop:lzn-center-fails a nonlinear term of size $\varepsilon$ turns a centre into a focus; there the linearization stays a centre, and here the linear part itself changes.
+The same happens for nonlinear centres. The Lotka-Volterra cycles of N4 surround a centre, and adding competition among the prey destroys all of them (@pit:phpl-lv-fragile). In @prop:lzn-center-fails a nonlinear term of size $\varepsilon$ turns a centre into a focus; there the linearization stays a centre, and here the linear part itself changes.
 
 ## The theorem of Andronov, Pontryagin and Peixoto
 

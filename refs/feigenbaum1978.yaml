@@ -1,0 +1,11 @@
+key: feigenbaum1978
+type: article
+authors: [Mitchell J. Feigenbaum]
+title: Quantitative universality for a class of nonlinear transformations
+journal: Journal of Statistical Physics
+volume: 19
+year: 1978
+pages: 25-52
+doi: 10.1007/BF01020332
+open: false
+note: Finds that the parameters of the period doubling cascade of one-hump maps approach their limit geometrically with the ratio 4.6692..., the same for all maps with a quadratic maximum, and explains the universality by a fixed point of a doubling operator on functions.

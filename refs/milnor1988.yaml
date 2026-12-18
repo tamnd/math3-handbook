@@ -1,0 +1,12 @@
+key: milnor1988
+type: inproceedings
+authors: [John Milnor, William Thurston]
+title: On iterated maps of the interval
+booktitle: Dynamical Systems
+series: Lecture Notes in Mathematics 1342
+publisher: Springer
+year: 1988
+pages: 465-563
+doi: 10.1007/BFb0082847
+open: false
+note: The kneading theory of piecewise monotone maps of the interval. The kneading sequences determine the numbers of periodic points and the entropy, and for the quadratic family they move monotonically with the parameter.

@@ -1,0 +1,11 @@
+key: barendregt1984
+type: book
+authors: [Henk P. Barendregt]
+title: "The Lambda Calculus: Its Syntax and Semantics"
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics 103
+edition: revised
+year: 1984
+isbn: 0-444-87508-5
+open: false
+note: "The reference work on the untyped λ-calculus, with conversion, reduction, confluence, strategies, standardization, combinators and models."

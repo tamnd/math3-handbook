@@ -3989,3 +3989,249 @@
     vi: phức Koszul
   home: A6/03-projective-modules/07-proj-resolutions
   prerequisites: [chain-complex, exterior-power, projective-resolution]
+
+# A5 Galois Theory, Chapter 6: The fundamental theorem of Galois theory.
+- id: galois-group
+  term:
+    en: Galois group
+    vi: nhóm Galois
+  forms:
+    en: [Galois groups]
+  home: A5/06-galois-fundamental-theorem/01-ftgt-group
+  prerequisites: [extension-automorphism, field-extension]
+  mathlib: AlgEquiv
+- id: galois-group-of-polynomial
+  term:
+    en: Galois group of a polynomial
+    vi: nhóm Galois của một đa thức
+  home: A5/06-galois-fundamental-theorem/01-ftgt-group
+  prerequisites: [galois-group, splitting-field, separable-polynomial]
+  mathlib: Polynomial.Gal
+- id: fixed-field
+  term:
+    en: fixed field
+    vi: trường cố định
+  forms:
+    en: [fixed fields]
+  home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [galois-group, intermediate-field]
+  mathlib: IntermediateField.fixedField
+- id: character-of-group
+  term:
+    en: character of a group
+    vi: đặc trưng của một nhóm
+  home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [group-homomorphism, field]
+- id: independence-of-characters
+  term:
+    en: independence of characters
+    vi: tính độc lập của các đặc trưng
+  home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
+  prerequisites: [character-of-group, linear-independence]
+  mathlib: linearIndependent_monoidHom
+- id: galois-extension
+  term:
+    en: Galois extension
+    vi: mở rộng Galois
+  forms:
+    en: [Galois extensions]
+  home: A5/06-galois-fundamental-theorem/03-ftgt-galois
+  prerequisites: [normal-extension, separable-extension, fixed-field]
+  mathlib: IsGalois
+- id: galois-correspondence
+  term:
+    en: Galois correspondence
+    vi: tương ứng Galois
+  forms:
+    en: [fundamental theorem of Galois theory]
+  home: A5/06-galois-fundamental-theorem/04-ftgt-fundamental
+  prerequisites: [galois-extension, fixed-field, subgroup-lattice, normal-subgroup]
+  mathlib: IsGalois.intermediateFieldEquivSubgroup
+# A5 Galois Theory, Chapter 8: Kummer extensions and solvability by radicals.
+- id: cardano-formula
+  term:
+    en: Cardano's formula
+    vi: công thức Cardano
+  forms:
+    en: [Cardano formula]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [quadratic-formula, root-of-unity]
+- id: radical-tower
+  term:
+    en: radical tower
+    vi: tháp căn
+  forms:
+    en: [radical towers]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [simple-extension, field-extension]
+- id: radical-extension
+  term:
+    en: radical extension
+    vi: mở rộng căn
+  forms:
+    en: [radical extensions]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [radical-tower]
+- id: solvable-by-radicals
+  term:
+    en: solvable by radicals
+    vi: giải được bằng căn thức
+  forms:
+    en: [solvability by radicals]
+  home: A5/08-radicals/01-kumm-radicals
+  prerequisites: [radical-extension, splitting-field]
+  mathlib: solvableByRad
+- id: kummer-extension
+  term:
+    en: Kummer extension
+    vi: mở rộng Kummer
+  forms:
+    en: [Kummer extensions]
+  home: A5/08-radicals/02-kumm-pure
+  prerequisites: [primitive-root-of-unity, simple-extension, galois-group]
+  mathlib: isCyclic_tfae
+- id: lagrange-resolvent
+  term:
+    en: Lagrange resolvent
+    vi: giải thức Lagrange
+  forms:
+    en: [Lagrange resolvents]
+  home: A5/08-radicals/03-kumm-cyclic
+  prerequisites: [galois-group, cyclic-group, root-of-unity]
+- id: hilbert-90
+  term:
+    en: Hilbert's Theorem 90
+    vi: Định lý 90 của Hilbert
+  forms:
+    en: [Hilbert 90, Satz 90]
+  home: A5/08-radicals/04-kumm-hilbert90
+  prerequisites: [field-norm, field-trace, galois-group, independence-of-characters]
+  mathlib: groupCohomology.isMulCoboundary₁_of_isMulCocycle₁_of_aut_to_units
+- id: artin-schreier-extension
+  term:
+    en: Artin-Schreier extension
+    vi: mở rộng Artin-Schreier
+  forms:
+    en: [Artin-Schreier extensions]
+  home: A5/08-radicals/04-kumm-hilbert90
+  prerequisites: [hilbert-90, characteristic]
+- id: galois-criterion
+  term:
+    en: Galois's criterion
+    vi: tiêu chuẩn Galois
+  forms:
+    en: [Galois criterion]
+  home: A5/08-radicals/05-kumm-criterion
+  prerequisites: [solvable-by-radicals, solvable-group, galois-group]
+  mathlib: isSolvable_gal_of_irreducible
+- id: hermite-normal-form
+  term:
+    en: Hermite normal form
+    vi: dạng chuẩn Hermite
+  home: A6/04-pid-modules-at-work/03-pidm-hermite
+  prerequisites: [smith-normal-form]
+- id: critical-group
+  term:
+    en: critical group
+    vi: nhóm tới hạn
+  forms:
+    en: [sandpile group]
+  home: A6/04-pid-modules-at-work/04-pidm-critical
+  prerequisites: [graph-laplacian, smith-normal-form]
+- id: chip-firing
+  term:
+    en: chip firing
+    vi: bắn chip
+  forms:
+    en: [fire]
+    vi: [bắn]
+  home: A6/04-pid-modules-at-work/04-pidm-critical
+  prerequisites: [graph-laplacian]
+# A5 Galois Theory, Chapter 7: Cyclotomic extensions.
+- id: cyclotomic-field
+  term:
+    en: cyclotomic field
+    vi: trường chia đường tròn
+  forms:
+    en: [cyclotomic fields]
+  home: A5/07-cyclotomic/01-cycl-roots
+  prerequisites: [root-of-unity, splitting-field]
+  mathlib: CyclotomicField
+- id: field-cyclotomic-polynomial
+  term:
+    en: cyclotomic polynomial
+    vi: đa thức chia đường tròn
+  forms:
+    en: [cyclotomic polynomials]
+  home: A5/07-cyclotomic/02-cycl-polynomials
+  prerequisites: [primitive-root-of-unity, euler-phi, cyclotomic-field]
+  mathlib: Polynomial.cyclotomic
+- id: gauss-period
+  term:
+    en: Gauss period
+    vi: chu kỳ Gauss
+  forms:
+    en: [Gauss periods]
+  home: A5/07-cyclotomic/05-cycl-periods
+  prerequisites: [cyclotomic-field, galois-group]
+- id: abelian-extension
+  term:
+    en: abelian extension
+    vi: mở rộng abel
+  forms:
+    en: [abelian extensions]
+  home: A5/07-cyclotomic/06-cycl-quadratic
+  prerequisites: [galois-extension, abelian-group]
+- id: kronecker-weber-theorem
+  term:
+    en: Kronecker-Weber theorem
+    vi: định lý Kronecker-Weber
+  home: A5/07-cyclotomic/06-cycl-quadratic
+  prerequisites: [abelian-extension, cyclotomic-field]
+- id: polynomial-discriminant
+  term:
+    en: discriminant of a polynomial
+    vi: biệt thức của đa thức
+  forms:
+    en: [discriminants of polynomials, polynomial discriminant]
+  home: A5/10-computing-galois-groups/01-cgal-discriminant
+  prerequisites: [discriminant, splitting-field, resultant, permutation-sign]
+  mathlib: Cubic.discr
+- id: resolvent-cubic
+  term:
+    en: resolvent cubic
+    vi: giải thức bậc ba
+  forms:
+    en: [resolvent cubics, cubic resolvent]
+  home: A5/10-computing-galois-groups/03-cgal-quartics
+  prerequisites: [polynomial-discriminant, galois-group-of-polynomial]
+- id: resolvent-polynomial
+  term:
+    en: resolvent polynomial
+    vi: giải thức của đa thức
+  forms:
+    en: [resolvent polynomials, resolvent]
+  home: A5/10-computing-galois-groups/06-cgal-resolvents
+  prerequisites: [resolvent-cubic, stabilizer, galois-group-of-polynomial]
+- id: dedekind-reduction-theorem
+  term:
+    en: Dedekind's theorem on reduction modulo p
+    vi: định lý Dedekind về rút gọn modulo p
+  forms:
+    en: [Dedekind's theorem]
+  home: A5/10-computing-galois-groups/04-cgal-reduction
+  prerequisites: [galois-group-of-polynomial, finite-field, frobenius-automorphism, cycle-type]
+- id: chebotarev-density-theorem
+  term:
+    en: Chebotarev's density theorem
+    vi: định lý mật độ Chebotarev
+  forms:
+    en: [Chebotarev density theorem]
+  home: A5/10-computing-galois-groups/05-cgal-chebotarev
+  prerequisites: [dedekind-reduction-theorem, conjugacy-class]
+- id: inverse-galois-problem
+  term:
+    en: inverse Galois problem
+    vi: bài toán Galois ngược
+  home: A5/10-computing-galois-groups/07-cgal-inverse
+  prerequisites: [galois-group, galois-extension]

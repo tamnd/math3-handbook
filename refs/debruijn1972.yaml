@@ -1,0 +1,13 @@
+key: debruijn1972
+type: article
+authors: [Nicolaas G. de Bruijn]
+last_names: [de Bruijn]
+title: "Lambda calculus notation with nameless dummies, a tool for automatic formula manipulation, with application to the Church-Rosser theorem"
+venue: Indagationes Mathematicae (Proceedings)
+volume: 75
+issue: 5
+pages: 381-392
+year: 1972
+doi: 10.1016/1385-7258(72)90034-0
+open: false
+note: The paper that replaces bound variables by numbers that count binders, written for the proof checker Automath.

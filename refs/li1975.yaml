@@ -1,0 +1,11 @@
+key: li1975
+type: article
+authors: [Tien-Yien Li, James A. Yorke]
+title: Period three implies chaos
+journal: The American Mathematical Monthly
+volume: 82
+year: 1975
+pages: 985-992
+doi: 10.1080/00029890.1975.11994008
+open: false
+note: Shows that a continuous map of an interval with a point of period 3 has points of every period and an uncountable scrambled set, whose orbits come together and separate again without end. The paper gave the word chaos its mathematical use.

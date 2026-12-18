@@ -1,0 +1,12 @@
+key: gordan1873
+type: article
+authors: [Paul Gordan]
+title: Ueber die Auflösung linearer Gleichungen mit reellen Coefficienten
+journal: Mathematische Annalen
+volume: 6
+number: 1
+year: 1873
+pages: 23-28
+doi: 10.1007/BF01442864
+open: false
+note: In German. Gordan proves that a homogeneous system of linear equations with real coefficients has a nonzero nonnegative solution exactly when a related system of strict linear inequalities has no solution. It is one of the first theorems of the alternative.

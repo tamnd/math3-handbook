@@ -90,7 +90,7 @@ The group $O(2, 1)$ is a closed embedded submanifold of $M(3, \mathbb{R})$ of di
 ::: proof
 Let $F(A) = A^{\mathsf{T}} J A$, from $M(3, \mathbb{R})$ to $\mathrm{Sym}(3)$. Then $dF_A(B) = B^{\mathsf{T}} J A + A^{\mathsf{T}} J B$. For $A \in O(2, 1)$ and $C \in \mathrm{Sym}(3)$, let $B = AJC/2$. With $J^2 = I$ and $A^{\mathsf{T}} J A = J$,
 $$ B^{\mathsf{T}} J A + A^{\mathsf{T}} J B = \tfrac12 C J A^{\mathsf{T}} J A + \tfrac12 A^{\mathsf{T}} J A J C = \tfrac12 C J^2 + \tfrac12 J^2 C = C . $$
-So $J$ is a regular value of $F$, and $O(2, 1) = F^{-1}(J)$ has the dimension $9 - 6 = 3$. The matrices
+So $J$ is a regular value of $F$, and $O(2, 1) = F^{-1}(J)$ has the dimension $9 - 6 = 3$. Its tangent space at $I$ is the kernel of $dF_I$, the space of matrices $B$ with $B^{\mathsf{T}} J + J B = 0$. The matrices
 $$ \begin{pmatrix} \cosh s & 0 & \sinh s \\ 0 & 1 & 0 \\ \sinh s & 0 & \cosh s \end{pmatrix} $$
 lie in $O(2, 1)$ for all $s$, so the group is not bounded. The third column of $A \in O(2, 1)$ satisfies $a_{13}^2 + a_{23}^2 - a_{33}^2 = -1$, so $a_{33}^2 \ge 1$. So $O(2, 1)$ is the union of the two closed sets $\{ a_{33} \ge 1 \}$ and $\{ a_{33} \le -1 \}$, which are disjoint, and each is open in $O(2, 1)$.
 :::
@@ -112,7 +112,8 @@ Output: the count, the numerical rank of $F$ at $\mathbf{x}$.
 :::
 
 ```go file=examples/G4/rank/rank.go region=rank
-// Rank returns the numerical rank of a: the number of its singular values above tol times the largest one.
+// Rank returns the numerical rank of a: the number of its singular values above tol times the larger of 1 and the
+// largest singular value.
 func Rank(a [][]float64, tol float64) int {
     sv := SingularValues(a)
     r := 0

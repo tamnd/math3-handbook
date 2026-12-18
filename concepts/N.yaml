@@ -6383,6 +6383,7 @@
     vi: tự đẳng cấu hyperbolic của xuyến
   forms:
     en: [hyperbolic toral automorphisms, cat map]
+    vi: [các tự đẳng cấu hyperbolic của xuyến, ánh xạ con mèo]
   home: N10/04-structural-stability/03-sst-cat-map
   prerequisites: [torus, hyperbolic-fixed-point]
   mathlib: none
@@ -6422,3 +6423,361 @@
   home: N10/04-structural-stability/06-sst-morse-smale
   prerequisites: [transverse-intersection, gradient-system, structurally-stable]
   mathlib: none
+- id: logistic-map
+  term:
+    en: logistic map
+    vi: ánh xạ logistic
+  forms:
+    en: [logistic maps, logistic family]
+  home: N10/07-logistic-family/01-logi-family
+  prerequisites: [logistic-equation, periodic-point]
+  mathlib: none
+- id: period-doubling-cascade
+  term:
+    en: period-doubling cascade
+    vi: thác nhân đôi chu kỳ
+  forms:
+    en: [period-doubling cascades, cascade of period doublings]
+  home: N10/07-logistic-family/02-logi-period-doubling
+  prerequisites: [logistic-map, prime-period, bifurcation-diagram]
+  mathlib: none
+- id: sharkovskii-order
+  term:
+    en: Sharkovskii order
+    vi: thứ tự Sharkovskii
+  forms:
+    en: [Sharkovskii ordering]
+  home: N10/07-logistic-family/03-logi-sharkovskii
+  prerequisites: [prime-period]
+  mathlib: none
+- id: scrambled-set
+  term:
+    en: scrambled set
+    vi: tập xáo trộn
+  forms:
+    en: [scrambled sets]
+  home: N10/07-logistic-family/04-logi-li-yorke
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: schwarzian-derivative
+  term:
+    en: Schwarzian derivative
+    vi: đạo hàm Schwarz
+  forms:
+    en: [Schwarzian derivatives]
+  home: N10/07-logistic-family/05-logi-schwarzian
+  prerequisites: [derivative, chain-rule]
+  mathlib: none
+- id: superstable-cycle
+  term:
+    en: superstable cycle
+    vi: chu trình siêu ổn định
+  forms:
+    en: [superstable cycles]
+  home: N10/07-logistic-family/06-logi-feigenbaum
+  prerequisites: [periodic-point, critical-point, logistic-map]
+  mathlib: none
+- id: feigenbaum-constant
+  term:
+    en: Feigenbaum constant
+    vi: hằng số Feigenbaum
+  forms:
+    en: [Feigenbaum constants]
+  home: N10/07-logistic-family/06-logi-feigenbaum
+  prerequisites: [period-doubling-cascade, superstable-cycle]
+  mathlib: none
+- id: unimodal-map
+  term:
+    en: unimodal map
+    vi: ánh xạ đơn đỉnh
+  forms:
+    en: [unimodal maps]
+  home: N10/07-logistic-family/07-logi-kneading
+  prerequisites: [critical-point, logistic-map]
+  mathlib: none
+- id: kneading-sequence
+  term:
+    en: kneading sequence
+    vi: dãy nhào trộn
+  forms:
+    en: [kneading sequences]
+  home: N10/07-logistic-family/07-logi-kneading
+  prerequisites: [unimodal-map, periodic-point]
+# N10 Dynamical Systems, Chapter 5
+- id: transcritical-bifurcation
+  term:
+    en: transcritical bifurcation
+    vi: rẽ nhánh xuyên tới hạn
+  forms:
+    en: [transcritical bifurcations]
+  home: N10/05-bifurcations/01-bif-families
+  prerequisites: [bifurcation, equilibrium-point]
+  mathlib: none
+- id: fold-bifurcation
+  term:
+    en: fold bifurcation
+    vi: rẽ nhánh gấp
+  forms:
+    en: [fold bifurcations]
+  home: N10/05-bifurcations/02-bif-saddle-node
+  prerequisites: [saddle-node-bifurcation, hyperbolic-fixed-point]
+  mathlib: none
+- id: locally-topologically-equivalent
+  term:
+    en: locally topologically equivalent
+    vi: tương đương tô pô địa phương
+  forms:
+    en: []
+  home: N10/05-bifurcations/03-bif-normal-forms
+  prerequisites: [conjugacy-of-maps, bifurcation]
+  mathlib: none
+- id: bifurcation-normal-form
+  term:
+    en: normal form of a bifurcation
+    vi: dạng chuẩn của rẽ nhánh
+  forms:
+    en: [normal forms of bifurcations]
+  home: N10/05-bifurcations/03-bif-normal-forms
+  prerequisites: [locally-topologically-equivalent, bifurcation]
+  mathlib: none
+- id: homological-equation
+  term:
+    en: homological equation
+    vi: phương trình đồng điều
+  forms:
+    en: [homological equations]
+  home: N10/05-bifurcations/03-bif-normal-forms
+  prerequisites: [resonant-eigenvalues]
+  mathlib: none
+- id: displacement-function
+  term:
+    en: displacement function
+    vi: hàm dịch chuyển
+  forms:
+    en: [displacement]
+    vi: [độ dịch chuyển]
+  home: N10/05-bifurcations/04-bif-hopf
+  prerequisites: [poincare-map]
+  mathlib: none
+- id: first-lyapunov-coefficient
+  term:
+    en: first Lyapunov coefficient
+    vi: hệ số Lyapunov thứ nhất
+  forms:
+    en: [first Lyapunov coefficients]
+  home: N10/05-bifurcations/04-bif-hopf
+  prerequisites: [hopf-bifurcation, bifurcation-normal-form]
+  mathlib: none
+- id: supercritical-bifurcation
+  term:
+    en: supercritical bifurcation
+    vi: rẽ nhánh trên tới hạn
+  forms:
+    en: [supercritical, supercritical bifurcations]
+    vi: [trên tới hạn]
+  home: N10/05-bifurcations/04-bif-hopf
+  prerequisites: [first-lyapunov-coefficient]
+  mathlib: none
+- id: subcritical-bifurcation
+  term:
+    en: subcritical bifurcation
+    vi: rẽ nhánh dưới tới hạn
+  forms:
+    en: [subcritical, subcritical bifurcations]
+    vi: [dưới tới hạn]
+  home: N10/05-bifurcations/04-bif-hopf
+  prerequisites: [first-lyapunov-coefficient]
+  mathlib: none
+- id: hysteresis
+  term:
+    en: hysteresis
+    vi: hiện tượng trễ
+  forms:
+    en: []
+  home: N10/05-bifurcations/04-bif-hopf
+  prerequisites: [subcritical-bifurcation]
+  mathlib: none
+- id: flip-bifurcation
+  term:
+    en: flip bifurcation
+    vi: rẽ nhánh nhân đôi chu kỳ
+  forms:
+    en: [flip bifurcations, period-doubling bifurcation, period-doubling bifurcations]
+    vi: [rẽ nhánh lật]
+  home: N10/05-bifurcations/05-bif-flip
+  prerequisites: [bifurcation, periodic-point]
+  mathlib: none
+- id: neimark-sacker-bifurcation
+  term:
+    en: Neimark-Sacker bifurcation
+    vi: rẽ nhánh Neimark-Sacker
+  forms:
+    en: [Neimark-Sacker bifurcations]
+  home: N10/05-bifurcations/06-bif-neimark-sacker
+  prerequisites: [bifurcation, rotation-number]
+  mathlib: none
+- id: strong-resonance
+  term:
+    en: strong resonance
+    vi: cộng hưởng mạnh
+  forms:
+    en: [strong resonances]
+    vi: [các cộng hưởng mạnh]
+  home: N10/05-bifurcations/06-bif-neimark-sacker
+  prerequisites: [neimark-sacker-bifurcation]
+  mathlib: none
+- id: global-bifurcation
+  term:
+    en: global bifurcation
+    vi: rẽ nhánh toàn cục
+  forms:
+    en: [global bifurcations, global]
+    vi: [toàn cục]
+  home: N10/05-bifurcations/07-bif-global
+  prerequisites: [bifurcation, periodic-orbit]
+  mathlib: none
+- id: homoclinic-bifurcation
+  term:
+    en: homoclinic bifurcation
+    vi: rẽ nhánh đồng luân
+  forms:
+    en: [homoclinic bifurcations]
+  home: N10/05-bifurcations/07-bif-global
+  prerequisites: [homoclinic-point, limit-cycle]
+  mathlib: none
+- id: saddle-node-on-invariant-circle
+  term:
+    en: saddle-node on an invariant circle
+    vi: rẽ nhánh yên-nút trên đường tròn bất biến
+  forms:
+    en: [saddle-node on invariant circle bifurcation]
+  home: N10/05-bifurcations/07-bif-global
+  prerequisites: [saddle-node-bifurcation, periodic-orbit]
+  mathlib: none
+- id: infinite-period-bifurcation
+  term:
+    en: infinite-period bifurcation
+    vi: rẽ nhánh chu kỳ vô hạn
+  forms:
+    en: [infinite-period bifurcations]
+  home: N10/05-bifurcations/07-bif-global
+  prerequisites: [global-bifurcation]
+  mathlib: none
+- id: lp-norm
+  term:
+    en: $L^p$ norm
+    vi: chuẩn $L^p$
+  forms:
+    en: [$L^p$ norms]
+    vi: [các chuẩn $L^p$]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [lebesgue-integral, measure-space]
+  mathlib: MeasureTheory.eLpNorm
+- id: essential-supremum
+  term:
+    en: essential supremum
+    vi: cận trên cốt yếu
+  forms:
+    en: [essential suprema, ess sup]
+    vi: [các cận trên cốt yếu]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [null-set-of-measure, measurable-function]
+  mathlib: essSup
+- id: lp-space
+  term:
+    en: $L^p$ space
+    vi: không gian $L^p$
+  forms:
+    en: [$L^p$ spaces]
+    vi: [các không gian $L^p$]
+  home: N6/08-lp-spaces/01-lsp-norms
+  prerequisites: [lp-norm, essential-supremum, almost-everywhere, normed-space]
+  mathlib: MeasureTheory.Lp
+- id: conjugate-exponents
+  term:
+    en: conjugate exponents
+    vi: số mũ liên hợp
+  forms:
+    en: [conjugate exponent, Hölder conjugates]
+    vi: [các số mũ liên hợp]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [lp-norm]
+  mathlib: Real.HolderConjugate
+- id: holder-inequality
+  term:
+    en: Hölder's inequality
+    vi: bất đẳng thức Hölder
+  forms:
+    en: [Hölder inequality, inequality of Hölder]
+    vi: [bất đẳng thức của Hölder]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [conjugate-exponents, lp-norm]
+  mathlib: ENNReal.lintegral_mul_le_Lp_mul_Lq
+- id: minkowski-inequality
+  term:
+    en: Minkowski's inequality
+    vi: bất đẳng thức Minkowski
+  forms:
+    en: [Minkowski inequality, inequality of Minkowski]
+    vi: [bất đẳng thức của Minkowski]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [holder-inequality, lp-norm]
+  mathlib: MeasureTheory.eLpNorm_add_le
+- id: jensen-inequality-measure
+  term:
+    en: Jensen's inequality
+    vi: bất đẳng thức Jensen
+  forms:
+    en: [Jensen inequality, inequality of Jensen]
+    vi: [bất đẳng thức của Jensen]
+  home: N6/08-lp-spaces/02-lsp-holder
+  prerequisites: [convex-function, lebesgue-integral]
+  mathlib: ConvexOn.map_integral_le
+- id: convergence-in-measure
+  term:
+    en: convergence in measure
+    vi: hội tụ theo độ đo
+  forms:
+    en: [converges in measure, converge in measure, convergent in measure]
+    vi: [sự hội tụ theo độ đo]
+  home: N6/08-lp-spaces/05-lsp-modes
+  prerequisites: [measurable-function, measure-space]
+  mathlib: MeasureTheory.TendstoInMeasure
+- id: mollifier
+  term:
+    en: mollifier
+    vi: hàm làm trơn
+  forms:
+    en: [mollifiers]
+    vi: [các hàm làm trơn]
+  home: N6/08-lp-spaces/06-lsp-convolution
+  prerequisites: [convolution-of-functions, lebesgue-measure]
+  mathlib: ContDiffBump
+- id: hilbert-space
+  term:
+    en: Hilbert space
+    vi: không gian Hilbert
+  forms:
+    en: [Hilbert spaces]
+    vi: [các không gian Hilbert]
+  home: N6/08-lp-spaces/07-lsp-hilbert
+  prerequisites: [inner-product-space, banach-space]
+- id: hilbert-riesz-representation
+  term:
+    en: Riesz representation of a functional on $L^2$
+    vi: biểu diễn Riesz của phiếm hàm trên $L^2$
+  forms:
+    en: [Riesz representation on $L^2$]
+    vi: [biểu diễn Riesz trên $L^2$]
+  home: N6/08-lp-spaces/07-lsp-hilbert
+  prerequisites: [hilbert-space, orthogonal-projection, riesz-representation]
+  mathlib: InnerProductSpace.toDual
+- id: kolmogorov-riesz-theorem
+  term:
+    en: Kolmogorov-Riesz theorem
+    vi: định lý Kolmogorov-Riesz
+  forms:
+    en: [Kolmogorov-Riesz compactness theorem]
+    vi: [định lý compact Kolmogorov-Riesz]
+  home: N6/08-lp-spaces/08-lsp-compact
+  prerequisites: [lp-space, totally-bounded, mollifier]

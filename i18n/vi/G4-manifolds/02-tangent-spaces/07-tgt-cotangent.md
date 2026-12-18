@@ -1,7 +1,7 @@
 ---
 title: Đối vectơ
 source: content/G4-manifolds/02-tangent-spaces/07-tgt-cotangent.md
-source_hash: "84ec7802"
+source_hash: "63df9570"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ chỉ bằng không tại $\mathbf{u} = \mathbf{0}$, tức là cực nam. Trong 
 
 ## Đối vectơ như một chồng đường thẳng
 
-Một vectơ tiếp xúc là một mũi tên. Một đối vectơ được vẽ tốt nhất như một họ các đường thẳng song song. Trong $\mathbb{R}^2$, đối vectơ $\omega = a \, dx + b \, dy \ne 0$ có các đường mức $ax + by = k$ với $k \in \mathbb{Z}$. Số $\omega(\mathbf{v})$ đếm xem mũi tên $\mathbf{v}$ cắt qua bao nhiêu đường trong số này, có tính dấu. Một đối vectơ lớn hơn có các đường dày hơn. Với $df_p$, các đường là các đường mức của phần tuyến tính của $f$ tại $p$: chúng là tiếp tuyến của các đường mức của $f$, với khoảng cách cho bởi tốc độ biến thiên của $f$. @fig:tgt-covector cho thấy một chồng như vậy với $f(x, y) = x^2 + 2y^2$.
+Một vectơ tiếp xúc là một mũi tên. Một đối vectơ được vẽ tốt nhất như một họ các đường thẳng song song. Trong $\mathbb{R}^2$, đối vectơ $\omega = a \, dx + b \, dy \ne 0$ có các đường mức $ax + by = k$ với $k \in \mathbb{Z}$. Số $\omega(\mathbf{v})$ đếm xem mũi tên $\mathbf{v}$ cắt qua bao nhiêu đường trong số này, có tính dấu. Một đối vectơ lớn hơn có các đường dày hơn. Với $df_p$, các đường là các đường mức của phần tuyến tính của $f$ tại $p$. Chúng là tiếp tuyến của các đường mức của $f$, với khoảng cách cho bởi tốc độ biến thiên của $f$. @fig:tgt-covector cho thấy một chồng như vậy với $f(x, y) = x^2 + 2y^2$.
 
 ::: figure fig:tgt-covector {fig=g4-tgt-covector width=1.0}
 Đối vectơ như một chồng đường thẳng. (a) Các đường mức $f = 0.25k$ của $f(x, y) = x^2 + 2y^2$ gần điểm $p = (1, 0.5)$. (b) Đối vectơ $df_p = 2 \, dx + 2 \, dy$ được vẽ bằng các đường mức $2x + 2y = 0.25k$ của nó trong vùng gần $p$, cùng một vectơ tiếp xúc $\mathbf{v} = (0.25, 0.125)$ tại $p$ có điểm cuối nằm trên đường thứ ba kể từ đường qua $p$, vì $df_p(\mathbf{v}) = 0.75$.

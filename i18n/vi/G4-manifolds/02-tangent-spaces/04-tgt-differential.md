@@ -1,7 +1,7 @@
 ---
 title: Vi phân trong tọa độ
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "5e48bdd3"
+source_hash: "73ff970f"
 translator: agent
 reviewed_by: ""
 ---
@@ -158,7 +158,7 @@ Vậy lối thứ nhất của @sec:tgt-velocities cũng cho $T_pM$. Hai đườ
 Bây giờ ta so sánh $T_pM$ với không gian tiếp xúc của N2 khi $M$ là một tập trong $\mathbb{R}^N$. Ánh xạ bao hàm $\iota \colon M \to \mathbb{R}^N$ có vi phân $d\iota_p \colon T_pM \to T_p\mathbb{R}^N = \mathbb{R}^N$.
 
 ::: proposition prop:tgt-level-set (Đạo hàm tại một điểm và vận tốc là một)
-Cho $M \subseteq \mathbb{R}^N$ là một đa tạp trơn $n$ chiều có các bản đồ thỏa mãn các điều kiện của @lem:smf-ambient-charts: mỗi bản đồ ngược trơn khi xem là ánh xạ vào $\mathbb{R}^N$, và mỗi bản đồ là thu hẹp của một ánh xạ trơn trên một tập mở của $\mathbb{R}^N$. Khi đó $d\iota_p$ là đơn ánh, và ảnh của nó là không gian tiếp xúc $T_pM$ của tập $M$ theo nghĩa của N2 (@def:tangent-space-level-set). Nếu $M$ là tập mức $\mathbf{G} = \mathbf{c}$ của một ánh xạ trơn $\mathbf{G}$, và $p$ là một điểm chính quy của $\mathbf{G}$, thì ảnh này là $\ker D\mathbf{G}(p)$.
+Cho $M \subseteq \mathbb{R}^N$ là một đa tạp trơn $n$ chiều có các bản đồ thỏa mãn các điều kiện của @lem:smf-ambient-charts. Nghĩa là, mỗi bản đồ ngược trơn khi xem là ánh xạ vào $\mathbb{R}^N$, và mỗi bản đồ là thu hẹp của một ánh xạ trơn trên một tập mở của $\mathbb{R}^N$. Khi đó $d\iota_p$ là đơn ánh, và ảnh của nó là không gian tiếp xúc $T_pM$ của tập $M$ theo nghĩa của N2 (@def:tangent-space-level-set). Nếu $M$ là tập mức $\mathbf{G} = \mathbf{c}$ của một ánh xạ trơn $\mathbf{G}$, và $p$ là một điểm chính quy của $\mathbf{G}$, thì ảnh này là $\ker D\mathbf{G}(p)$.
 :::
 
 ::: proof

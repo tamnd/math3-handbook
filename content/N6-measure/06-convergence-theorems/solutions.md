@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:mct-link-p1
 1. Dominated convergence, with the envelope $|X|$: $|X_n| \le |X|$, and $X_n \to X$ at every outcome.
-2. $\mathbb{E}[N] = 6$ and $\mu = \frac72$, so the mean of the sum is $21$. The die rolls are independent and $N$ is a stopping time.
+2. $\mathbb{E}[N] = 6$ and $m = \frac72$, so the mean of the sum is $21$. The die rolls are independent and $N$ is a stopping time.
 3. There $\{N \ge 2\} = \{X_2 = 1\}$. This event is not independent of $X_2$.
 :::
 

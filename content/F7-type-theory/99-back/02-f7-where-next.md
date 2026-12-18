@@ -26,4 +26,4 @@ The Link section of Chapter 1 named the λ-calculus as a model of computation. F
 
 ## Other books
 
-The notes at the end of each chapter name the books and papers that go further on its topic. The book of Girard, Lafont and Taylor is a short and deep companion to Part II. The book of Sørensen and Urzyczyn covers Parts I and II and the λ-cube in more detail, and the book of Nederpelt and Geuvers is a gentle second view of Part III. Barendregt's book is the reference on the untyped λ-calculus. The book on homotopy type theory, written by many authors in 2013, is the base of F11.
+The notes at the end of each chapter name the books and papers that go further on its topic. The book of Girard, Lafont and Taylor is a short companion to Part II. The book of Sørensen and Urzyczyn covers Parts I and II and the λ-cube in more detail, and the book of Nederpelt and Geuvers is a gentle second view of Part III. Barendregt's book is the reference on the untyped λ-calculus. The book on homotopy type theory, written by many authors in 2013, is the base of F11.

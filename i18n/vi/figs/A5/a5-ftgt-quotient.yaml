@@ -1,0 +1,3 @@
+# The labels of figs/A5/a5-ftgt-quotient.py in Vietnamese.
+'restrict to $\mathbb{Q}(\omega)$': 'thu hẹp lên $\mathbb{Q}(\omega)$'
+'kernel $A_3 = \mathrm{Gal}(L/\mathbb{Q}(\omega))$, so $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3$': 'hạt nhân $A_3 = \mathrm{Gal}(L/\mathbb{Q}(\omega))$, nên $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3$'

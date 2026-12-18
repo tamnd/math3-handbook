@@ -45,7 +45,7 @@ Cho $f_\mu$ là hàm mật độ của phân phối chuẩn với kỳ vọng $\
 
 1. Chứng minh rằng $f_\mu(x) > f_0(x)$ khi và chỉ khi $x > \mu/2$.
 2. Suy ra $\int |f_\mu - f_0| \, dx = 2\big(2\Phi(\mu/2) - 1\big)$, và tìm biến cố $A$ mà tại đó $|P_\mu(A) - P_0(A)|$ lớn nhất.
-3. Ví dụ @ex:pexp-scheffe-normal lấy $\mu = \frac1n$. Kiểm tra các giá trị của nó với $n = 1$ và $n = 16$ bằng một bảng giá trị của $\Phi$ hoặc bằng một chương trình.
+3. @ex:pexp-scheffe-normal lấy $\mu = \frac1n$. Kiểm tra các giá trị của nó với $n = 1$ và $n = 16$ bằng một bảng giá trị của $\Phi$ hoặc bằng một chương trình.
 :::
 
 ::: exercise exr:pexp-wald-stopping {level=2}

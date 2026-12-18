@@ -59,14 +59,14 @@ The complex projective space $\mathbb{C}P^n$ is the set of complex lines through
 :::
 
 ::: exercise exr:sie-compact-no-submersion {level=3}
-Let $M$ be compact and $N$ connected, with $\dim M = \dim N$, and let $F \colon M \to N$ be an immersion. Show that $F$ is onto, that $N$ is compact, and that each fibre $F^{-1}(q)$ is finite. Conclude that there is no immersion of $S^2$ into $\mathbb{R}^2$, and no immersion of $T^2$ into $S^1 \times \mathbb{R}$.
+Let $M$ be compact and not empty and $N$ connected, with $\dim M = \dim N$, and let $F \colon M \to N$ be an immersion. Show that $F$ is onto, that $N$ is compact, and that each fibre $F^{-1}(q)$ is finite. Conclude that there is no immersion of $S^2$ into $\mathbb{R}^2$, and no immersion of $T^2$ into $S^1 \times \mathbb{R}$.
 :::
 
 ::: exercise exr:sie-hopf {level=4 source=hopf1931}
 Hopf showed that each two fibres of $H$ are linked. Work in the stereographic picture of @fig:sie-hopf. Let $D$ be the open unit disc of the plane $x_3 = 0$, bounded by the fibre over $N$.
 
 1. Show that the fibre over the south pole meets $D$ once, at the origin.
-2. Let $q \ne N$ and $\varphi_N(q) = a$. The fibre over $q$ is $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$. Show that it meets the plane $x_3 = 0$ at $t = \pm\pi/2$, and that exactly one of these two points lies in $D$.
+2. Let $q$ be neither $N$ nor the south pole, and let $\varphi_N(q) = a$. The fibre over $q$ is $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$. Show that it meets the plane $x_3 = 0$ at $t = \pm\pi/2$, and that exactly one of these two points lies in $D$.
 3. The linking number of two disjoint circles in $\mathbb{R}^3$ counts, with signs, the points where one of them crosses a surface bounded by the other. Show that the crossing in part 2 is transversal, and conclude that the fibre over $q$ and the fibre over $N$ have the linking number $\pm 1$.
 :::
 

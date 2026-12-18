@@ -1,0 +1,5 @@
+title: Computing Galois groups
+budget: 32
+concepts: [polynomial-discriminant, resolvent-cubic, resolvent-polynomial, dedekind-reduction-theorem, chebotarev-density-theorem, inverse-galois-problem]
+figures: [a5-cgal-opening, a5-cgal-discriminant, a5-cgal-cubic-lattices, a5-cgal-quartic-table, a5-cgal-s4-lattices, a5-cgal-frobenius, a5-cgal-chebotarev]
+sources: [frobenius1896, chebotarev1926, hilbert1892, malle1999, serre1992, neukirch1999, dummitfoote2004, mathlib2026]

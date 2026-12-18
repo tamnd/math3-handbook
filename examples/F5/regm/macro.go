@@ -94,8 +94,16 @@ type binstr struct {
 // that no instruction increases, so that dec(z, k) always jumps, then a
 // register t for copying, then a block of registers for each call.
 func Expand(m MacroProgram) Program {
+	return ExpandK(m, 0)
+}
+
+// ExpandK is Expand for a macro program that is run on k arguments: its
+// fresh registers come after R_k as well, so that no argument lands in z
+// or t when the program names fewer registers than it has arguments, as
+// copy(2, 0) does for the projection proj^3_2.
+func ExpandK(m MacroProgram, k int) Program {
 	// region expand
-	z := m.MaxReg() + 1
+	z := max(m.MaxReg(), k) + 1
 	t := z + 1
 	next := t + 1
 	blocks := make([][]binstr, len(m))

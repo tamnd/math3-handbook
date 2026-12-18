@@ -1,0 +1,11 @@
+key: singer1978
+type: article
+authors: [David Singer]
+title: Stable orbits and bifurcation of maps of the interval
+journal: SIAM Journal on Applied Mathematics
+volume: 35
+year: 1978
+pages: 260-267
+doi: 10.1137/0135020
+open: false
+note: Introduces the Schwarzian derivative into interval dynamics. A map with negative Schwarzian derivative has an attracting cycle only if a critical point or an endpoint is attracted to it, so a map with one critical point has at most one attracting cycle besides the endpoints.

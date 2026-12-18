@@ -1,0 +1,9 @@
+title: "Phân thớ vectơ"
+budget: 32
+concepts: [vector-bundle, local-trivialization, bundle-transition-function, cocycle-condition, bundle-homomorphism, section-of-bundle, local-frame, trivial-bundle, parallelizable-manifold, whitney-sum, pullback-bundle, normal-bundle, tubular-neighbourhood, tautological-bundle, clutching-function]
+figures: [g4-vbd-opening, g4-vbd-trivialization, g4-vbd-mobius-cocycle, g4-vbd-ts3-frame, g4-vbd-whitney-sum, g4-vbd-normal, g4-vbd-tubular, g4-vbd-tautological, g4-vbd-clutching]
+sources: [whitney1936, hopf1931, steenrod1951, milnorstasheff1974, lee2013, tu2011, mathlib2026]
+source: content/G4-manifolds/06-vector-bundles/chapter.yaml
+source_hash: "deaa96f4"
+translator: agent
+reviewed_by: ""

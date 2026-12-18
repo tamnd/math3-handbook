@@ -1,7 +1,7 @@
 ---
 title: Phép ngập và ánh xạ Hopf
 source: content/G4-manifolds/03-submersions-immersions/06-sie-submersions.md
-source_hash: "1ea74684"
+source_hash: "dcc61e82"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,14 +29,14 @@ Một lát cắt địa phương. (a) Các đường mức $x + y^2/4 = c$ của
 :::
 
 ::: proposition prop:sie-open-map (Phép ngập là ánh xạ mở)
-Một phép ngập $\pi \colon M \to N$ biến tập mở thành tập mở. Nếu $M$ compact và $N$ liên thông thì một phép ngập $\pi \colon M \to N$ là toàn ánh, và $N$ compact.
+Một phép ngập $\pi \colon M \to N$ biến tập mở thành tập mở. Nếu $M$ compact, khác rỗng và $N$ liên thông thì một phép ngập $\pi \colon M \to N$ là toàn ánh, và $N$ compact.
 :::
 
 ::: proof
 Cho $W \subseteq M$ là một tập mở và $p \in W$. Lấy một lát cắt địa phương $\sigma \colon V \to M$ với $\sigma(\pi(p)) = p$. Tập $\sigma^{-1}(W)$ mở, chứa $\pi(p)$, và nằm trong $\pi(W)$, vì $q = \pi(\sigma(q))$ với $\sigma(q) \in W$. Vậy $\pi(W)$ mở. Nếu $M$ compact thì $\pi(M)$ compact, nên đóng trong không gian Hausdorff $N$, và nó cũng mở. Nếu $N$ liên thông và $M$ khác rỗng thì $\pi(M) = N$.
 :::
 
-Vậy không có phép ngập nào từ một đa tạp compact vào $\mathbb{R}^n$ với $n \ge 1$, vì $\mathbb{R}^n$ liên thông và không compact. Nói riêng, mỗi hàm trơn trên một đa tạp compact có một điểm tới hạn, điều này cũng suy ra từ sự tồn tại của giá trị lớn nhất.
+Vậy không có phép ngập nào từ một đa tạp compact khác rỗng vào $\mathbb{R}^n$ với $n \ge 1$, vì $\mathbb{R}^n$ liên thông và không compact. Nói riêng, mỗi hàm trơn trên một đa tạp compact khác rỗng có một điểm tới hạn, điều này cũng suy ra từ sự tồn tại của giá trị lớn nhất.
 
 ## Ánh xạ đi ra từ một thương
 
@@ -101,7 +101,7 @@ Thuật toán dưới đây kiểm tra mệnh đề bằng số tại các đi�
 Đầu vào: một điểm $z = (z_1, z_2)$ của $S^3$ và một bước $h$.
 
 1. Lập cơ sở $iz$, $\mathbf{v} = (-\bar{z}_2, \bar{z}_1)$, $i\mathbf{v}$ của $T_zS^3$, dưới dạng các vectơ của $\mathbb{R}^4$.
-2. Với mỗi vectơ cơ sở $\mathbf{u}$, tính $dH_z(\mathbf{u})$ bằng sai phân trung tâm $\big( H(z + h\mathbf{u}) - H(z - h\mathbf{u}) \big)/2h$ của công thức đa thức @eq:sie-hopf trên $\mathbb{R}^4$.
+2. Với mỗi vectơ cơ sở $\mathbf{u}$, tính $dH_z(\mathbf{u}) = J\mathbf{u}$, trong đó $J$ là ma trận Jacobi cỡ $3 \times 4$ của công thức đa thức @eq:sie-hopf trên $\mathbb{R}^4$, tìm bằng sai phân trung tâm với bước $h$ như trong @alg:tgt-pushforward.
 3. Đặt ba kết quả làm các cột của một ma trận $3 \times 3$, và tính các giá trị kỳ dị của nó bằng @alg:sie-rank.
 
 Đầu ra: ma trận của $dH_z$ và các giá trị kỳ dị của nó.

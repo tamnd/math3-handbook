@@ -3997,3 +3997,249 @@
     vi: [tam giác phân đa tạp]
   home: G4/04-partitions-whitney/08-pou-link-g3
   prerequisites: [smooth-manifold, top-compact-space]
+# G4 Manifolds, Chapter 5: Vector fields and flows.
+- id: vector-field-on-manifold
+  term:
+    en: vector field on a manifold
+    vi: trường vectơ trên đa tạp
+  forms:
+    en: [vector fields on a manifold, smooth vector field, smooth vector fields]
+    vi: [các trường vectơ trên đa tạp, trường vectơ trơn]
+  home: G4/05-vector-fields-flows/01-vff-fields
+  prerequisites: [tangent-bundle, vector-field]
+- id: integral-curve-manifold
+  term:
+    en: integral curve
+    vi: đường cong tích phân
+  forms:
+    en: [integral curves, maximal integral curve, maximal integral curves]
+    vi: [các đường cong tích phân, đường cong tích phân cực đại]
+  home: G4/05-vector-fields-flows/02-vff-integral-curves
+  prerequisites: [vector-field-on-manifold, velocity-of-curve-manifold, initial-value-problem]
+  mathlib: IsMIntegralCurve
+- id: kronecker-flow
+  term:
+    en: Kronecker flow
+    vi: dòng Kronecker
+  forms:
+    en: [Kronecker flows, linear flow on the torus]
+    vi: [dòng tuyến tính trên xuyến]
+  home: G4/05-vector-fields-flows/02-vff-integral-curves
+  prerequisites: [integral-curve-manifold]
+- id: flow-of-vector-field
+  term:
+    en: flow of a vector field
+    vi: dòng của trường vectơ
+  forms:
+    en: [flows of vector fields, maximal flow, flow domain]
+    vi: [dòng cực đại, miền của dòng]
+  home: G4/05-vector-fields-flows/03-vff-flows
+  prerequisites: [integral-curve-manifold]
+- id: complete-vector-field
+  term:
+    en: complete vector field
+    vi: trường vectơ đầy đủ
+  forms:
+    en: [complete vector fields, complete]
+    vi: [các trường vectơ đầy đủ]
+  home: G4/05-vector-fields-flows/04-vff-complete
+  prerequisites: [flow-of-vector-field]
+- id: one-parameter-group
+  term:
+    en: one-parameter group of diffeomorphisms
+    vi: nhóm một tham số các vi phôi
+  forms:
+    en: [one-parameter groups of diffeomorphisms, one-parameter group]
+    vi: [nhóm một tham số]
+  home: G4/05-vector-fields-flows/04-vff-complete
+  prerequisites: [flow-of-vector-field, manifold-diffeomorphism]
+- id: related-vector-fields
+  term:
+    en: F-related
+    vi: liên hệ F
+  forms:
+    en: [related vector fields, related]
+    vi: [các trường vectơ liên hệ, liên hệ]
+  home: G4/05-vector-fields-flows/05-vff-related
+  prerequisites: [vector-field-on-manifold, differential-of-manifold-map]
+- id: pushforward-vector-field
+  term:
+    en: pushforward of a vector field
+    vi: đẩy tiến của trường vectơ
+  forms:
+    en: [pushforwards of vector fields]
+    vi: [đẩy tiến]
+  home: G4/05-vector-fields-flows/05-vff-related
+  prerequisites: [related-vector-fields, manifold-diffeomorphism]
+  mathlib: VectorField.mpullback
+- id: lie-bracket-vector-fields
+  term:
+    en: Lie bracket of vector fields
+    vi: móc Lie của các trường vectơ
+  forms:
+    en: [Lie bracket, Lie brackets, bracket of vector fields]
+    vi: [móc Lie]
+  home: G4/05-vector-fields-flows/06-vff-bracket
+  prerequisites: [vector-field-on-manifold, derivation-at-point]
+  mathlib: VectorField.mlieBracket
+- id: jacobi-identity
+  term:
+    en: Jacobi identity
+    vi: đồng nhất thức Jacobi
+  forms:
+    en: [identity of Jacobi]
+    vi: []
+  home: G4/05-vector-fields-flows/06-vff-bracket
+  prerequisites: [lie-bracket-vector-fields]
+- id: flow-box
+  term:
+    en: flow box theorem
+    vi: định lý hộp dòng
+  forms:
+    en: [flow box, flow boxes, straightening theorem]
+    vi: [hộp dòng]
+  home: G4/05-vector-fields-flows/07-vff-canonical
+  prerequisites: [flow-of-vector-field, coordinate-tangent-vectors]
+# G4 Manifolds, Chapter 6: Vector bundles.
+- id: vector-bundle
+  term:
+    en: vector bundle
+    vi: phân thớ vectơ
+  forms:
+    en: [vector bundles, smooth vector bundle, smooth vector bundles, line bundle, line bundles, rank of a vector bundle]
+    vi: [các phân thớ vectơ, phân thớ đường thẳng]
+  home: G4/06-vector-bundles/02-vbd-definition
+  prerequisites: [smooth-manifold, tangent-bundle]
+  mathlib: VectorBundle
+- id: local-trivialization
+  term:
+    en: local trivialization
+    vi: tầm thường hóa địa phương
+  forms:
+    en: [local trivializations, trivialization, trivializations]
+    vi: [các tầm thường hóa địa phương]
+  home: G4/06-vector-bundles/02-vbd-definition
+  prerequisites: [vector-bundle, manifold-diffeomorphism]
+  mathlib: Bundle.Trivialization
+- id: bundle-transition-function
+  term:
+    en: transition function
+    vi: hàm chuyển
+  forms:
+    en: [transition functions]
+    vi: [các hàm chuyển]
+  home: G4/06-vector-bundles/02-vbd-definition
+  prerequisites: [local-trivialization, general-linear-group]
+- id: cocycle-condition
+  term:
+    en: cocycle condition
+    vi: điều kiện đối chu trình
+  forms:
+    en: [cocycle, cocycles]
+    vi: [đối chu trình]
+  home: G4/06-vector-bundles/02-vbd-definition
+  prerequisites: [bundle-transition-function]
+  mathlib: VectorBundleCore
+- id: bundle-homomorphism
+  term:
+    en: bundle homomorphism
+    vi: đồng cấu phân thớ
+  forms:
+    en: [bundle homomorphisms, bundle map, bundle maps, bundle isomorphism, bundle isomorphisms]
+    vi: [các đồng cấu phân thớ, đẳng cấu phân thớ]
+  home: G4/06-vector-bundles/02-vbd-definition
+  prerequisites: [vector-bundle]
+- id: section-of-bundle
+  term:
+    en: section of a bundle
+    vi: lát cắt của phân thớ
+  forms:
+    en: [sections of a bundle, section, sections, smooth section, smooth sections]
+    vi: [các lát cắt của phân thớ, lát cắt]
+  home: G4/06-vector-bundles/03-vbd-sections
+  prerequisites: [vector-bundle]
+  mathlib: ContMDiffSection
+- id: local-frame
+  term:
+    en: local frame
+    vi: khung địa phương
+  forms:
+    en: [local frames, global frame, global frames]
+    vi: [các khung địa phương, khung toàn cục]
+  home: G4/06-vector-bundles/03-vbd-sections
+  prerequisites: [section-of-bundle]
+  mathlib: IsLocalFrameOn
+- id: trivial-bundle
+  term:
+    en: trivial bundle
+    vi: phân thớ tầm thường
+  forms:
+    en: [trivial bundles, product bundle, product bundles]
+    vi: [các phân thớ tầm thường, phân thớ tích]
+  home: G4/06-vector-bundles/03-vbd-sections
+  prerequisites: [vector-bundle, bundle-homomorphism]
+  mathlib: Bundle.Trivial
+- id: parallelizable-manifold
+  term:
+    en: parallelizable
+    vi: khả song
+  forms:
+    en: [parallelizable manifold, parallelizable manifolds]
+    vi: [đa tạp khả song]
+  home: G4/06-vector-bundles/03-vbd-sections
+  prerequisites: [tangent-bundle, trivial-bundle, local-frame]
+- id: whitney-sum
+  term:
+    en: Whitney sum
+    vi: tổng Whitney
+  forms:
+    en: [Whitney sums]
+    vi: [các tổng Whitney]
+  home: G4/06-vector-bundles/04-vbd-constructions
+  prerequisites: [vector-bundle, direct-sum]
+- id: pullback-bundle
+  term:
+    en: pullback bundle
+    vi: phân thớ kéo lùi
+  forms:
+    en: [pullback bundles, pullback of a bundle]
+    vi: [các phân thớ kéo lùi]
+  home: G4/06-vector-bundles/04-vbd-constructions
+  prerequisites: [vector-bundle, smooth-map-of-manifolds]
+  mathlib: Bundle.Pullback
+- id: normal-bundle
+  term:
+    en: normal bundle
+    vi: phân thớ pháp
+  forms:
+    en: [normal bundles, normal space, normal spaces]
+    vi: [các phân thớ pháp, không gian pháp]
+  home: G4/06-vector-bundles/05-vbd-normal
+  prerequisites: [embedded-submanifold, vector-bundle, orthogonal-complement]
+- id: tubular-neighbourhood
+  term:
+    en: tubular neighbourhood
+    vi: lân cận ống
+  forms:
+    en: [tubular neighbourhoods, tubular neighbourhood theorem]
+    vi: [các lân cận ống, định lý lân cận ống]
+  home: G4/06-vector-bundles/05-vbd-normal
+  prerequisites: [normal-bundle]
+- id: tautological-bundle
+  term:
+    en: tautological bundle
+    vi: phân thớ chính tắc
+  forms:
+    en: [tautological bundles, canonical line bundle]
+    vi: [các phân thớ chính tắc]
+  home: G4/06-vector-bundles/06-vbd-tautological
+  prerequisites: [real-projective-space, grassmannian, vector-bundle]
+- id: clutching-function
+  term:
+    en: clutching function
+    vi: hàm dán
+  forms:
+    en: [clutching functions, clutching map]
+    vi: [các hàm dán]
+  home: G4/06-vector-bundles/07-vbd-clutching
+  prerequisites: [vector-bundle, bundle-transition-function, winding-number]

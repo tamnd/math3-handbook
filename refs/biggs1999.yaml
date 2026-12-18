@@ -1,0 +1,11 @@
+key: biggs1999
+type: article
+authors: [Norman L. Biggs]
+title: Chip-firing and the critical group of a graph
+journal: Journal of Algebraic Combinatorics
+volume: 9
+year: 1999
+pages: 25-45
+doi: 10.1023/A:1018611014097
+open: false
+note: Names the critical group of a graph, proves that the recurrent configurations of chip firing form a group isomorphic to it, and computes it for families of graphs, among them the wheels.

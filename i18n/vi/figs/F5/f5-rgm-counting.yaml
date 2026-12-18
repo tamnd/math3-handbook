@@ -1,2 +1,13 @@
 # The labels of figs/F5/f5-rgm-counting.py in Vietnamese.
 '$\text{empty}$': '$\text{rỗng}$'
+'$\mathrm{halt}$': '$\mathrm{halt}$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\mathrm{halt},\ \mathrm{halt}$': '$\mathrm{halt},\ \mathrm{halt}$'
+'$\mathrm{dec}(0, 0)$': '$\mathrm{dec}(0, 0)$'
+'$\mathrm{inc}(0),\ \mathrm{halt}$': '$\mathrm{inc}(0),\ \mathrm{halt}$'
+'$\mathrm{halt},\ \mathrm{inc}(0)$': '$\mathrm{halt},\ \mathrm{inc}(0)$'
+'$\mathrm{inc}(1)$': '$\mathrm{inc}(1)$'
+'$\mathrm{dec}(0, 0),\ \mathrm{halt}$': '$\mathrm{dec}(0, 0),\ \mathrm{halt}$'
+'$\mathrm{inc}(0),\ \mathrm{inc}(0)$': '$\mathrm{inc}(0),\ \mathrm{inc}(0)$'
+'$\mathrm{dec}(0, 1)$': '$\mathrm{dec}(0, 1)$'
+'$\mathrm{dec}(1, 0),\ \mathrm{inc}(0)$': '$\mathrm{dec}(1, 0),\ \mathrm{inc}(0)$'

@@ -1,0 +1,9 @@
+key: church1941
+type: book
+authors: [Alonzo Church]
+title: The Calculi of Lambda-Conversion
+publisher: Princeton University Press
+series: Annals of Mathematics Studies 6
+year: 1941
+open: false
+note: Church's own account of the λ-calculus as a calculus of conversion, with the λI-calculus, in which the variable of each λ must occur in its body, as the main system.

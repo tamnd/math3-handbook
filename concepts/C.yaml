@@ -1332,7 +1332,7 @@
     vi: phép bán lặp Chebyshev
   forms:
     en: [Chebyshev semi-iterative method, Chebyshev acceleration, Chebyshev iteration]
-    vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev]
+    vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev, phép lặp Chebyshev]
   home: C3/09-classical-iteration/05-cit-chebyshev
   prerequisites: [richardson-iteration, chebyshev-polynomial]
 - id: ssor-method
@@ -1464,3 +1464,284 @@
     en: [condition estimators, condition estimation]
   home: C3/03-lu-cholesky/06-luc-estimate
   prerequisites: [condition-number, lu-factorization]
+# C4 Optimization
+# Chapter 1 Convex sets and separation
+- id: convex-combination
+  term:
+    en: convex combination
+    vi: tổ hợp lồi
+  forms:
+    en: [convex combinations]
+    vi: [các tổ hợp lồi]
+  home: C4/01-convex-sets/01-cvxs-sets
+  prerequisites: [convex-set, linear-combination]
+- id: convex-hull-rn
+  term:
+    en: convex hull
+    vi: bao lồi
+  forms:
+    en: [convex hulls]
+    vi: [các bao lồi]
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-set, convex-combination]
+  mathlib: convexHull
+- id: caratheodory-theorem
+  term:
+    en: Carathéodory's theorem
+    vi: định lý Carathéodory
+  forms:
+    en: [theorem of Carathéodory]
+    vi: []
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-hull-rn, linear-independence]
+- id: affine-hull-rn
+  term:
+    en: affine hull
+    vi: bao afin
+  forms:
+    en: [affine hulls]
+    vi: [các bao afin]
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [convex-hull-rn, span]
+  mathlib: affineSpan
+- id: relative-interior
+  term:
+    en: relative interior
+    vi: phần trong tương đối
+  forms:
+    en: [relative interiors]
+    vi: []
+  home: C4/01-convex-sets/02-cvxs-hulls
+  prerequisites: [affine-hull-rn, interior]
+  mathlib: intrinsicInterior
+- id: convex-cone
+  term:
+    en: convex cone
+    vi: nón lồi
+  forms:
+    en: [convex cones]
+    vi: [các nón lồi]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-set]
+  mathlib: ConvexCone
+- id: conic-combination
+  term:
+    en: conic combination
+    vi: tổ hợp nón
+  forms:
+    en: [conic combinations]
+    vi: [các tổ hợp nón]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-cone, linear-combination]
+- id: dual-cone
+  term:
+    en: dual cone
+    vi: nón đối ngẫu
+  forms:
+    en: [dual cones]
+    vi: [các nón đối ngẫu]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [convex-cone, inner-product]
+  mathlib: ProperCone.innerDual
+- id: self-dual-cone
+  term:
+    en: self-dual cone
+    vi: nón tự đối ngẫu
+  forms:
+    en: [self-dual cones, self-dual]
+    vi: [các nón tự đối ngẫu, tự đối ngẫu]
+  home: C4/01-convex-sets/03-cvxs-cones
+  prerequisites: [dual-cone]
+- id: convex-projection
+  term:
+    en: projection onto a convex set
+    vi: phép chiếu lên tập lồi
+  forms:
+    en: [metric projection, projections onto convex sets]
+    vi: [phép chiếu mêtric]
+  home: C4/01-convex-sets/04-cvxs-projection
+  prerequisites: [convex-set, closed-set, euclidean-distance, orthogonal-projection]
+- id: separating-hyperplane
+  term:
+    en: separating hyperplane
+    vi: siêu phẳng tách
+  forms:
+    en: [separating hyperplanes]
+    vi: [các siêu phẳng tách]
+  home: C4/01-convex-sets/05-cvxs-separation
+  prerequisites: [hyperplane, convex-set]
+- id: supporting-hyperplane
+  term:
+    en: supporting hyperplane
+    vi: siêu phẳng tựa
+  forms:
+    en: [supporting hyperplanes, supporting line, supporting lines]
+    vi: [các siêu phẳng tựa, đường thẳng tựa]
+  home: C4/01-convex-sets/05-cvxs-separation
+  prerequisites: [hyperplane, convex-set, boundary]
+- id: farkas-lemma-cones
+  term:
+    en: Farkas's lemma
+    vi: bổ đề Farkas về nón
+  forms:
+    en: []
+    vi: []
+  home: C4/01-convex-sets/06-cvxs-farkas
+  prerequisites: [convex-cone, separating-hyperplane]
+- id: theorem-of-the-alternative
+  term:
+    en: theorem of the alternative
+    vi: định lý luân phiên
+  forms:
+    en: [theorems of the alternative]
+    vi: [các định lý luân phiên]
+  home: C4/01-convex-sets/06-cvxs-farkas
+  prerequisites: [farkas-lemma-cones, linear-inequality]
+- id: polyhedron-convex
+  term:
+    en: polyhedron
+    vi: tập đa diện
+  forms:
+    en: [polyhedra, polyhedral set, polyhedral sets]
+    vi: [các tập đa diện]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [hyperplane, linear-inequality, convex-set]
+- id: polytope
+  term:
+    en: polytope
+    vi: đa diện lồi
+  forms:
+    en: [polytopes]
+    vi: [các đa diện lồi]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [convex-hull-rn]
+- id: extreme-point
+  term:
+    en: extreme point
+    vi: điểm cực biên
+  forms:
+    en: [extreme points]
+    vi: [các điểm cực biên]
+  home: C4/01-convex-sets/07-cvxs-polyhedra
+  prerequisites: [convex-set, convex-combination]
+  mathlib: Set.extremePoints
+# Chapter 2 Convex functions
+- id: epigraph
+  term:
+    en: epigraph
+    vi: trên đồ thị
+  forms:
+    en: [epigraphs]
+    vi: [các trên đồ thị]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, convex-set]
+- id: sublevel-set
+  term:
+    en: sublevel set
+    vi: tập mức dưới
+  forms:
+    en: [sublevel sets]
+    vi: [các tập mức dưới]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn]
+- id: strongly-convex-function
+  term:
+    en: strongly convex
+    vi: lồi mạnh
+  forms:
+    en: [strongly convex function, strongly convex functions, strong convexity]
+    vi: [hàm lồi mạnh, các hàm lồi mạnh, tính lồi mạnh]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [convex-function-rn]
+  mathlib: StrongConvexOn
+- id: l-smooth-function
+  term:
+    en: L-smooth
+    vi: L-trơn
+  forms:
+    en: [L-smooth function, L-smooth functions, Lipschitz gradient]
+    vi: [hàm L-trơn, các hàm L-trơn, gradient Lipschitz]
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [lipschitz-map, gradient]
+- id: descent-lemma
+  term:
+    en: descent lemma
+    vi: bổ đề giảm
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/04-cvxf-strong-smooth
+  prerequisites: [l-smooth-function]
+- id: subgradient
+  term:
+    en: subgradient
+    vi: dưới gradient
+  forms:
+    en: [subgradients]
+    vi: [các dưới gradient]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [convex-function-rn, supporting-hyperplane]
+- id: subdifferential
+  term:
+    en: subdifferential
+    vi: dưới vi phân
+  forms:
+    en: [subdifferentials]
+    vi: [các dưới vi phân]
+  home: C4/02-convex-functions/05-cvxf-subgradients
+  prerequisites: [subgradient]
+- id: indicator-function-set
+  term:
+    en: indicator function of a set
+    vi: hàm chỉ của một tập
+  forms:
+    en: [indicator functions of sets]
+    vi: [các hàm chỉ của tập]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-set]
+- id: convex-conjugate
+  term:
+    en: convex conjugate
+    vi: liên hợp lồi
+  forms:
+    en: [Fenchel conjugate, conjugate function, conjugate functions]
+    vi: [liên hợp Fenchel, hàm liên hợp, các hàm liên hợp]
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-function-rn, supremum]
+- id: fenchel-young-inequality
+  term:
+    en: Fenchel-Young inequality
+    vi: bất đẳng thức Fenchel-Young
+  forms:
+    en: []
+    vi: []
+  home: C4/02-convex-functions/06-cvxf-conjugate
+  prerequisites: [convex-conjugate]
+- id: log-sum-exp
+  term:
+    en: log-sum-exp
+    vi: log-sum-exp
+  forms:
+    en: [log-sum-exp function]
+    vi: [hàm log-sum-exp]
+  home: C4/02-convex-functions/01-cvxf-definition
+  prerequisites: [convex-function-rn, logarithm]
+- id: quasiconvex-function
+  term:
+    en: quasiconvex
+    vi: tựa lồi
+  forms:
+    en: [quasiconvex function, quasiconvex functions]
+    vi: [hàm tựa lồi, các hàm tựa lồi]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [sublevel-set]
+  mathlib: QuasiconvexOn
+- id: log-concave-function
+  term:
+    en: log-concave
+    vi: lõm loga
+  forms:
+    en: [log-concave function, log-concave functions]
+    vi: [hàm lõm loga, các hàm lõm loga]
+  home: C4/02-convex-functions/07-cvxf-quasiconvex
+  prerequisites: [quasiconvex-function, logarithm]

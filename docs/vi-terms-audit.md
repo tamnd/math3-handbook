@@ -435,6 +435,67 @@ G4 Chapter 3 chose these words. They are not registry concepts.
 | ambient space | không gian bao quanh |
 | open map | ánh xạ mở |
 
+G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch đơn vị trơn, hàm vét cạn, độ đo không trong đa tạp, định lý Sard, định lý nhúng Whitney, đồng luân trơn, hoành, bậc modulo 2, phép co rút, định lý điểm bất động Brouwer and phép tam giác phân đa tạp.
+
+| English | Vietnamese |
+|---|---|
+| subordinate to (a cover) | phụ thuộc (một phủ), as in G1 |
+| locally finite open refinement | phủ mịn hơn mở hữu hạn địa phương |
+| smooth step, flat function | hàm bậc thang trơn, hàm phẳng |
+| cut-off function | hàm cắt |
+| compact exhaustion | dãy vét cạn compact |
+| zero set, sublevel set | tập không điểm, tập mức dưới |
+| long line | đường thẳng dài |
+| Whitney immersion theorem, Whitney approximation theorem | định lý dìm Whitney, định lý xấp xỉ Whitney |
+| transversality | tính hoành |
+| parity, signed count | tính chẵn lẻ, số đếm có dấu |
+| smooth retract (noun) | co rút trơn |
+| antipodal map | ánh xạ đối tâm |
+| trefoil, crossing (of a knot projection) | nút ba lá, điểm bắt chéo |
+| Whitney trick, double point | thủ thuật Whitney, điểm kép |
+| simplicial approximation | xấp xỉ đơn hình |
+| smooth Urysohn lemma | bổ đề Urysohn trơn |
+| preimage (a point of $F^{-1}(y)$) | tạo ảnh, as in G4 Chapter 2; nghịch ảnh for the set |
+
+G4 Chapter 5 chose these words. The registry gives trường vectơ trên đa tạp, đường cong tích phân, dòng Kronecker, dòng của trường vectơ, trường vectơ đầy đủ, nhóm một tham số các vi phôi, liên hệ $F$, đẩy tiến của trường vectơ, móc Lie, đồng nhất thức Jacobi and hộp dòng. The registry "đẩy tiến" (of a vector field) differs from "ánh xạ đẩy tới" (the map $dF$) of G4 Chapter 2.
+
+| English | Vietnamese |
+|---|---|
+| rotation field, constant field, coordinate field | trường quay, trường hằng, trường tọa độ |
+| nowhere zero | không triệt tiêu tại điểm nào |
+| odd sphere, even sphere | mặt cầu lẻ chiều, mặt cầu chẵn chiều |
+| derivation (of $C^\infty(M)$) | phép lấy đạo hàm |
+| local flow, fundamental theorem on flows | dòng địa phương, định lý cơ bản về dòng |
+| uniform time, escape lemma | thời gian đều, bổ đề thoát |
+| gap (of four flows), leg (of the path) | độ hở, chặng |
+| second order defect | sai lệch cấp hai |
+| group law | luật nhóm |
+| infinitesimal transformation | phép biến đổi vô cùng bé |
+| structure constants | hằng số cấu trúc |
+| canonical form, straightening theorem | dạng chính tắc, định lý nắn thẳng |
+| source, sink, saddle, centre (of a planar field) | điểm đẩy, điểm hút, điểm yên ngựa, tâm, as in N4 and N10 |
+| isolated zero | không điểm cô lập |
+| Hartman-Grobman theorem | định lý Hartman-Grobman |
+
+G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ chính tắc and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
+
+| English | Vietnamese |
+|---|---|
+| base (space), total space | không gian đáy, không gian toàn phần |
+| line bundle, rank | phân thớ đường thẳng, hạng |
+| global frame, global trivialization | khung toàn cục, tầm thường hóa toàn cục |
+| dual bundle, Hom bundle, tensor bundle | phân thớ đối ngẫu, phân thớ Hom, phân thớ tensor |
+| subbundle, sphere bundle, coordinate bundle | phân thớ con, phân thớ cầu, phân thớ tọa độ |
+| bundle metric | mêtric phân thớ |
+| zero section | lát cắt không |
+| stably trivial | tầm thường ổn định |
+| loop (of matrices), constant loop | vòng (ma trận), vòng hằng |
+| cylinder, core circle | mặt trụ, đường tròn lõi |
+| stereographic charts | bản đồ chiếu nổi, as in G4 Chapter 1 |
+| imaginary quaternions, octonions | quaternion thuần ảo, octonion |
+| characteristic map, characteristic class | ánh xạ đặc trưng, lớp đặc trưng |
+| sign product | tích dấu |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
@@ -501,6 +562,48 @@ P3 Chapter 2 chose these words. They are not registry concepts.
 | line of support | đường thẳng tựa |
 | law of the unconscious statistician | luật của nhà thống kê vô thức, as in P1 |
 
+P3 Chapter 3 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| pairwise independent, mutually independent | độc lập đôi một, độc lập toàn phần |
+| outcome, equally likely | kết cục, đồng khả năng |
+| fair coin, fair bit, fair signs | đồng xu cân đối, bit cân đối, các dấu cân đối |
+| head, tail (of a coin) | mặt ngửa, mặt sấp |
+| longest run (of heads) | chuỗi (mặt ngửa) liên tiếp dài nhất |
+| derandomization | khử ngẫu nhiên |
+| cut (of a graph), max cut | lát cắt, lát cắt lớn |
+| tail variable | biến đuôi |
+| exchangeable event, symmetric set | biến cố khả hoán, tập đối xứng |
+| recurrence (of a random walk) | tính hồi quy |
+| centred terms, three series theorem | các số hạng đã quy tâm, định lý ba chuỗi |
+| bond percolation, square lattice, open cluster | thấm cạnh, lưới vuông, cụm mở |
+| crossing (a box) | băng qua |
+| normal number, normal in base 2 | số chuẩn tắc, chuẩn tắc trong cơ số $2$ |
+| Pólya urn | bình Pólya |
+| backward martingale | martingale ngược |
+| union bound | cận hợp, as in P1 |
+
+P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất đẳng thức cực đại Kolmogorov, định lý ba chuỗi, bổ đề Kronecker, luật mạnh Kolmogorov and luật logarit lặp. The whole volume writes i.i.d. in prose as độc lập cùng phân phối, as the registry term mẫu độc lập cùng phân phối does.
+
+| English | Vietnamese |
+|---|---|
+| path (of partial sums), band | đường đi, dải |
+| series with (random) signs | chuỗi có dấu ngẫu nhiên |
+| summable variances | tổng các phương sai hữu hạn |
+| truncation, level (of truncation) | phép cắt cụt, mức |
+| symmetrization, independent copy | phép đối xứng hóa, bản sao độc lập |
+| sufficiency, necessity | điều kiện đủ, điều kiện cần |
+| lower maximal inequality, Lévy's inequality | bất đẳng thức cực đại dưới, bất đẳng thức Lévy |
+| sum by parts | phép lấy tổng từng phần |
+| running mean, weighted average | trung bình chạy, trung bình có trọng số |
+| the converse (of the strong law) | định lý đảo |
+| renewal counts, renewal theory | số lần đổi mới, lý thuyết đổi mới |
+| lifetime, spare parts | tuổi thọ, phụ tùng thay thế |
+| sup distance | khoảng cách sup |
+| entropy of a source | entropy của một nguồn |
+| spread, standard deviation | độ phân tán, độ lệch chuẩn |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -511,7 +614,7 @@ The F6 front matter chose these words. The registry has no category theory conce
 | functor, endofunctor | hàm tử, tự hàm tử |
 | natural transformation, natural isomorphism | phép biến đổi tự nhiên, đẳng cấu tự nhiên |
 | full, faithful | đầy, trung thành |
-| equivalence of categories, skeleton | tương đương phạm trù, bộ khung |
+| equivalence of categories, skeleton | tương đương phạm trù, khung (the registry term; the front matter first had bộ khung) |
 | opposite category | phạm trù đối |
 | monomorphism, epimorphism | đơn cấu, toàn cấu |
 | universal property | tính chất phổ dụng |
@@ -581,6 +684,27 @@ F6 Chapter 2 (Functors and natural transformations) chose these words. The regis
 | G-set, equivariant map | G-tập, ánh xạ đẳng biến |
 | isomorphism of categories | đẳng cấu phạm trù |
 | discrete category, 2-category | phạm trù rời rạc, 2-phạm trù |
+
+F6 Chapter 3 (Equivalences of categories) chose these words. The registry gives đẳng cấu phạm trù, tương đương phạm trù (with the form các phạm trù tương đương for "equivalent categories"), toàn ánh cốt yếu, phạm trù khung, khung and tương đương đối ngẫu.
+
+| English | Vietnamese |
+|---|---|
+| inverse equivalence | tương đương nghịch đảo |
+| unit, counit (of an equivalence) | đơn vị, đối đơn vị |
+| adjoint equivalence | tương đương liên hợp |
+| criterion (for an equivalence) | tiêu chuẩn |
+| essential surjectivity | tính toàn ánh cốt yếu |
+| (a class of) isomorphic objects | lớp các vật đẳng cấu với nhau |
+| axiom of global choice | tiên đề chọn toàn cục |
+| reflect (isomorphisms) | phản ánh |
+| principle of invariance | nguyên lý bất biến |
+| order isomorphism | đẳng cấu thứ tự |
+| chain | xích |
+| pointed set | tập có điểm gốc |
+| Boolean ring, symmetric difference | vành Boole, hiệu đối xứng |
+| commutative C*-algebra with a unit | C*-đại số giao hoán có đơn vị |
+| Stone, Gelfand, Pontryagin duality | đối ngẫu Stone, đối ngẫu Gelfand, đối ngẫu Pontryagin |
+| Galois correspondence | tương ứng Galois |
 | category of arrows | phạm trù các mũi tên |
 | representable functor, adjoint functor | hàm tử biểu diễn được, hàm tử liên hợp |
 | presheaf | tiền bó |
@@ -671,3 +795,24 @@ A6 Chapter 3 chose these words. The registry gives môđun xạ ảnh, môđun t
 | projective dimension, derived functor | chiều xạ ảnh, hàm tử dẫn xuất |
 | syzygy theorem | định lý syzygy |
 | flat | phẳng |
+
+A6 Chapter 4 chose these words. The registry gives dạng chuẩn Hermite, nhóm tới hạn and bắn chip (with the form bắn for "fire"), and trị riêng and đa thức monic, as in A2 and A4.
+
+| English | Vietnamese |
+|---|---|
+| row move, column move | phép biến đổi hàng, phép biến đổi cột |
+| minor | định thức con |
+| relation matrix | ma trận quan hệ |
+| lattice (a subgroup of $\mathbb{Z}^n$), sublattice | lưới, lưới con |
+| staircase (shape), pivot column | dạng bậc thang, cột trụ |
+| circulant (matrix) | ma trận tuần hoàn |
+| reduced Laplacian | ma trận Laplace rút gọn |
+| configuration, stable, stabilization | cấu hình, ổn định, phép ổn định hóa |
+| sink (vertex $q$) | đỉnh hút |
+| sandpile | đống cát |
+| recurrent configuration | cấu hình hồi quy |
+| burning test | phép thử đốt cháy |
+| abelian property | tính chất abel |
+| rational form, Jordan form | dạng hữu tỉ, dạng Jordan (as in A4 Chapter 10) |
+| shift operator | toán tử dịch chuyển |
+| Lucas numbers | số Lucas |

@@ -50,7 +50,7 @@ Let $V$ be a real vector space and $A, B$ proper subspaces. Show that $A \cup B 
 :::
 
 ::: exercise exr:smf-gr-dual {level=2}
-Let $D(S) = S^\perp$ for a plane $S$ through $0$ in $\mathbb{R}^3$. Show that $D$ is a bijection of $\mathrm{Gr}(2, \mathbb{R}^3)$ onto $\mathbb{R}P^2$. In the chart of the planes $z = ax + by$ (the splitting with $P$ the $xy$-plane and $Q$ the $z$-axis), express $D$ in the affine chart $\varphi_3$, and show that it is smooth with a smooth inverse.
+Let $D(S) = S^\perp$ for a plane $S$ through $0$ in $\mathbb{R}^3$. Show that $D$ is a bijection of $\mathrm{Gr}(2, \mathbb{R}^3)$ onto $\mathbb{R}P^2$. Use the chart of the planes $z = ax + by$, from the splitting with $P$ the $xy$-plane and $Q$ the $z$-axis. Express $D$ in the affine chart $\varphi_3$, and show that it is smooth with a smooth inverse.
 :::
 
 ::: exercise exr:smf-chart-lemma-conditions {level=3}

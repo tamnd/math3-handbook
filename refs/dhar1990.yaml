@@ -1,0 +1,11 @@
+key: dhar1990
+type: article
+authors: [Deepak Dhar]
+title: Self-organized critical state of sandpile automaton models
+journal: Physical Review Letters
+volume: 64
+year: 1990
+pages: 1613-1616
+doi: 10.1103/PhysRevLett.64.1613
+open: false
+note: Proves that the sandpile model is abelian, gives the burning test for recurrent configurations, and shows that their number is the determinant of the reduced Laplacian.
