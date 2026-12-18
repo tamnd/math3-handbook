@@ -34,7 +34,7 @@ Let $y$ be a regular value of $F$. Then $F^{-1}(y)$ is finite, say $\{ p_1, \dot
 At each $p \in F^{-1}(y)$ the differential $dF_p$ is onto, so it is an isomorphism between spaces of dimension $n$. By the inverse function theorem (@thm:tgt-inverse-function), $F$ maps an open neighbourhood of $p$ diffeomorphically onto an open neighbourhood of $y$. In particular $p$ is the only point of $F^{-1}(y)$ near $p$. So $F^{-1}(y)$ is a closed subset of the compact space $M$ whose points are isolated, and it is finite. Take such neighbourhoods $U'_i$ of the $p_i$, pairwise disjoint, mapped onto $V_i$. The set $F(M \setminus \bigcup_i U'_i)$ is compact and does not contain $y$. Let $V$ be the intersection of the $V_i$ with the complement of this compact set, and $U_i = U'_i \cap F^{-1}(V)$.
 :::
 
-So the number $\# F^{-1}(y)$ is locally constant on the regular values. It can change at a critical value: for the height of the torus in @fig:pou-sard, the number of preimages jumps by $2$ at each critical value. The parity does not change, and the next lemma shows why.
+So the number $\# F^{-1}(y)$ is locally constant on the regular values. It can change at a critical value. For the height $(x, y) \mapsto y$ of the circle $S^1$, the number of preimages is $2$ between the critical values $\pm 1$ and $0$ outside them. So it jumps by $2$ at each critical value. The parity does not change, and the next lemma shows why.
 
 ::: lemma lem:pou-homotopy-count (Homotopy invariance of the parity)
 Let $F, G \colon M \to N$ be smoothly homotopic, and let $y$ be a regular value of both. Then $\# F^{-1}(y) \equiv \# G^{-1}(y) \pmod 2$.
@@ -71,7 +71,7 @@ Let $M$ be a compact smooth $n$-manifold without boundary, $N$ a connected smoot
 :::
 
 ::: proof
-Let $y$ and $z$ be regular values of $F$. Take $\phi$ as in @lem:pou-homogeneity with $\phi(y) = z$. If $K$ is a smooth homotopy from the identity of $N$ to $\phi$, then $(p, t) \mapsto K\big( F(p), t \big)$ is a smooth homotopy from $F$ to $\phi \circ F$. Its preimage of $z$ is $F^{-1}(y)$, and $z$ is a regular value of $\phi \circ F$, since $\phi$ is a diffeomorphism. By @lem:pou-homotopy-count applied to $F$ and $\phi \circ F$ at the value $z$,
+Let $y$ and $z$ be regular values of $F$. Take $\phi$ as in @lem:pou-homogeneity with $\phi(y) = z$. If $K$ is a smooth homotopy from the identity of $N$ to $\phi$, then $(p, t) \mapsto K\big( F(p), t \big)$ is a smooth homotopy from $F$ to $\phi \circ F$. The preimage of $z$ under $\phi \circ F$ is $F^{-1}(y)$, and $z$ is a regular value of $\phi \circ F$, since $\phi$ is a diffeomorphism. By @lem:pou-homotopy-count applied to $F$ and $\phi \circ F$ at the value $z$,
 $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
 For the second statement, take a value $y$ that is regular for both $F$ and $G$; it exists by @thm:pou-sard, since the union of two sets of measure zero has measure zero. Then @lem:pou-homotopy-count applies.
 :::
@@ -84,7 +84,7 @@ Some examples, with $n \ge 1$:
 
 1. The identity of $M$, for $M$ compact and connected, has $\deg_2 = 1$: each point is a regular value with one preimage.
 2. A constant map $F = c$ has $\deg_2 F = 0$: each point $y \ne c$ is a regular value with no preimage.
-3. The map $z \mapsto z^k$ of $S^1$ has $\deg_2 = k \bmod 2$: each point has $k$ preimages, all regular for $k \ne 0$.
+3. The map $z \mapsto z^k$ of $S^1$ has $\deg_2 = k \bmod 2$: each point has $\lvert k \rvert$ preimages, all regular for $k \ne 0$.
 4. The quotient map $S^2 \to \mathbb{R}P^2$ has $\deg_2 = 0$: each point has two preimages.
 
 By examples 1 and 2, the identity of a compact connected manifold of positive dimension is not smoothly homotopic to a constant map.
