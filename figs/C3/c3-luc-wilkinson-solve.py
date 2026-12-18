@@ -37,5 +37,5 @@ def wilkinson_solve(c):
         c.point((i, v), r=2.4, color="muted", hollow=True)
     for i, v in enumerate(X[60], start=1):
         c.point((i, v), r=1.3, color="accent")
-    c.label((25, 1), "n = 50 and n = 60", pos="above", math=False, size="footnotesize", gap=5)
-    c.label((56.5, 0), "n = 60", pos="above", math=False, size="footnotesize", color="accent", gap=5)
+    c.label((25, 1), r"n = 50 \text{ and } n = 60", pos="above", size="footnotesize", gap=5)
+    c.label((56.5, 0), r"n = 60", pos="above", size="footnotesize", color="accent", gap=5)

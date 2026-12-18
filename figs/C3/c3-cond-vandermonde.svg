@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="165.17pt" viewBox="0 0 299.44 165.17">
 <!-- figure c3-cond-vandermonde from figs/C3/c3-cond-vandermonde.py, function vandermonde; fig:cond-vandermonde -->
-<metadata id="m3-figure">{"name": "c3-cond-vandermonde", "source": "figs/C3/c3-cond-vandermonde.py", "function": "vandermonde", "labels": ["fig:cond-vandermonde"], "sha256": "ec0e028fb02812d6a9655c8573fcbf7fd69168c9a6cd7638ba2324ffcc2525c0", "alt": "A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced points in [-1, 1] (series 2) grow more slowly, and Chebyshev zeros (series 3) grow slowest."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cond-vandermonde", "source": "figs/C3/c3-cond-vandermonde.py", "function": "vandermonde", "labels": ["fig:cond-vandermonde"], "sha256": "76755fc6f3d53bc730500d839e92876323f43a8a1a88ebf1f2d42ed385ffe188", "alt": "A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced points in [-1, 1] (series 2) grow more slowly, and Chebyshev zeros (series 3) grow slowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,53 +227,53 @@
 <use xlink:href="#glyph-1-5" x="36.404" y="16.491"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="105.661" y="83.297"/>
+<use xlink:href="#glyph-3-0" x="69.445" y="97.072"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-1" x="109.832" y="83.297"/>
-<use xlink:href="#glyph-3-2" x="113.829" y="83.297"/>
-<use xlink:href="#glyph-3-3" x="115.978" y="83.297"/>
-<use xlink:href="#glyph-3-4" x="120.276" y="83.297"/>
-<use xlink:href="#glyph-3-5" x="122.782" y="83.297"/>
+<use xlink:href="#glyph-3-1" x="73.617" y="97.072"/>
+<use xlink:href="#glyph-3-2" x="77.614" y="97.072"/>
+<use xlink:href="#glyph-3-3" x="79.763" y="97.072"/>
+<use xlink:href="#glyph-3-4" x="84.061" y="97.072"/>
+<use xlink:href="#glyph-3-5" x="86.567" y="97.072"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-2" x="127.857" y="83.297"/>
-<use xlink:href="#glyph-3-3" x="130.007" y="83.297"/>
+<use xlink:href="#glyph-3-2" x="91.642" y="97.072"/>
+<use xlink:href="#glyph-3-3" x="93.791" y="97.072"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-6" x="136.287" y="83.297"/>
-<use xlink:href="#glyph-3-7" x="139.11" y="83.297"/>
-<use xlink:href="#glyph-3-8" x="142.798" y="83.297"/>
+<use xlink:href="#glyph-3-6" x="100.072" y="97.072"/>
+<use xlink:href="#glyph-3-7" x="102.895" y="97.072"/>
+<use xlink:href="#glyph-3-8" x="106.583" y="97.072"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-9" x="146.525" y="83.297"/>
-<use xlink:href="#glyph-3-10" x="150.213" y="83.297"/>
+<use xlink:href="#glyph-3-9" x="110.31" y="97.072"/>
+<use xlink:href="#glyph-3-10" x="113.998" y="97.072"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="141.83" y="94.308"/>
+<use xlink:href="#glyph-3-0" x="179.23" y="81.982"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-1" x="146.001" y="94.308"/>
-<use xlink:href="#glyph-3-2" x="149.998" y="94.308"/>
-<use xlink:href="#glyph-3-3" x="152.147" y="94.308"/>
-<use xlink:href="#glyph-3-4" x="156.446" y="94.308"/>
-<use xlink:href="#glyph-3-5" x="158.951" y="94.308"/>
+<use xlink:href="#glyph-3-1" x="183.401" y="81.982"/>
+<use xlink:href="#glyph-3-2" x="187.398" y="81.982"/>
+<use xlink:href="#glyph-3-3" x="189.547" y="81.982"/>
+<use xlink:href="#glyph-3-4" x="193.845" y="81.982"/>
+<use xlink:href="#glyph-3-5" x="196.351" y="81.982"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-2" x="164.027" y="94.308"/>
-<use xlink:href="#glyph-3-3" x="166.176" y="94.308"/>
+<use xlink:href="#glyph-3-2" x="201.426" y="81.982"/>
+<use xlink:href="#glyph-3-3" x="203.576" y="81.982"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-6" x="172.457" y="94.308"/>
+<use xlink:href="#glyph-3-6" x="209.856" y="81.982"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-11" x="174.994" y="94.308"/>
-<use xlink:href="#glyph-3-9" x="177.675" y="94.308"/>
-<use xlink:href="#glyph-3-8" x="181.362" y="94.308"/>
+<use xlink:href="#glyph-3-11" x="212.394" y="81.982"/>
+<use xlink:href="#glyph-3-9" x="215.074" y="81.982"/>
+<use xlink:href="#glyph-3-8" x="218.762" y="81.982"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-9" x="185.082" y="94.308"/>
-<use xlink:href="#glyph-3-10" x="188.769" y="94.308"/>
+<use xlink:href="#glyph-3-9" x="222.481" y="81.982"/>
+<use xlink:href="#glyph-3-10" x="226.169" y="81.982"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-3-12" x="225.509" y="110.767"/>
