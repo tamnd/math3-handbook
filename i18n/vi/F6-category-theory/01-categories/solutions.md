@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-category-theory/01-categories/solutions.md
-source_hash: "5aee06da"
+source_hash: "4e02708d"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Nếu $e \colon X \to Y$ là toàn ánh và $g \circ e = h \circ e$, thì mỗi 
 :::
 
 ::: solution exr:cat-gaussian
-Một đồng cấu vành toàn ánh giản ước được bên phải, như một hàm toàn ánh. Với phép nhúng $i \colon \mathbb{Z} \to \mathbb{Z}[i]$, cho $g$ là ánh xạ đồng nhất của $\mathbb{Z}[i]$ và cho $h$ là phép liên hợp phức, $h(a + bi) = a - bi$. Cả hai đều là đồng cấu vành, chúng trùng nhau trên $\mathbb{Z}$, và $g(i) \neq h(i)$. Vậy $i$ không phải là một toàn cấu. Điểm khác với $\mathbb{Z} \to \mathbb{Q}$ là $1/n$ được xác định bởi $n$ như nghịch đảo của nó, còn $i$ chỉ được xác định bởi $\mathbb{Z}$ sai khác việc chọn một căn bậc hai của $-1$.
+Một đồng cấu vành toàn ánh giản ước được bên phải, như một hàm toàn ánh. Với phép nhúng $\iota \colon \mathbb{Z} \to \mathbb{Z}[i]$, cho $g$ là ánh xạ đồng nhất của $\mathbb{Z}[i]$ và cho $h$ là phép liên hợp phức, $h(a + bi) = a - bi$. Cả hai đều là đồng cấu vành, chúng trùng nhau trên $\mathbb{Z}$, và $g(i) \neq h(i)$. Vậy $\iota$ không phải là một toàn cấu. Điểm khác với $\mathbb{Z} \to \mathbb{Q}$ là $1/n$ được xác định bởi $n$ như nghịch đảo của nó, còn $i$ chỉ được xác định bởi $\mathbb{Z}$ sai khác việc chọn một căn bậc hai của $-1$.
 :::
 
 ::: solution exr:cat-split-ab
@@ -159,5 +159,5 @@ Bây giờ $i_1 \circ e = i_2 \circ e$, vì $e(X) \subseteq C$. Vì $e$ là mộ
 ::: solution exr:cat-freyd-outline
 1. Gửi mỗi tập có cấu trúc đến tập nền của nó và mỗi cấu xạ đến ánh xạ nền của nó. Các cấu xạ khác nhau có cùng hai đầu là các ánh xạ khác nhau.
 2. Cho $\mathcal{C}$ là một phạm trù nhỏ. Gửi $X$ đến tập $U(X)$ gồm mọi cấu xạ có đích $X$, và gửi $f \colon X \to Y$ đến hàm $U(X) \to U(Y)$, $a \mapsto f \circ a$. Theo các tiên đề, phép gán này tôn trọng phép hợp thành và các cấu xạ đồng nhất. Nếu $f \neq f'$ thì $f \circ 1_X \neq f' \circ 1_X$, nên hai hàm khác nhau tại $1_X$.
-3. Với một cấu xạ $f \colon X \to Y$, ta gọi lớp các cặp $a, b \colon W \to X$ với $f \circ a = f \circ b$ là *hạt nhân suy rộng* của $f$. Trong một phạm trù cụ thể, lớp này được xác định bởi quan hệ tương đương “có cùng ảnh qua $f$” trên tập mà $X$ được gửi đến. Vậy các hạt nhân suy rộng của các cấu xạ đi ra từ $X$ tạo thành một tập. Freyd dựng một vật của $\mathsf{hTop}_*$ mà các cấu xạ đi ra từ nó có một lớp thực sự các hạt nhân suy rộng khác nhau. Vậy không tồn tại hàm tử trung thành nào đến $\mathsf{Set}$. Phần 2 cho thấy vì sao kích thước là điểm mấu chốt: lập luận phải dùng việc $\mathsf{hTop}_*$ là phạm trù lớn.
+3. Với một cấu xạ $f \colon X \to Y$, ta gọi lớp các cặp $a, b \colon W \to X$ với $f \circ a = f \circ b$ là *hạt nhân suy rộng* của $f$. Trong một phạm trù cụ thể, lớp này được xác định bởi quan hệ tương đương “có cùng ảnh qua $f$” trên tập mà $X$ được gửi đến. Vậy các hạt nhân suy rộng của các cấu xạ đi ra từ $X$ tạo thành một tập. Freyd dựng một vật $X$ của $\mathsf{hTop}_*$ sao cho các cấu xạ đi ra từ $X$ có một lớp thực sự các hạt nhân suy rộng khác nhau. Vậy không tồn tại hàm tử trung thành nào đến $\mathsf{Set}$. Phần 2 cho thấy vì sao kích thước là điểm mấu chốt: lập luận phải dùng việc $\mathsf{hTop}_*$ là phạm trù lớn.
 :::

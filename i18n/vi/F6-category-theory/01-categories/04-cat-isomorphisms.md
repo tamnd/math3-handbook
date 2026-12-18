@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu và grupoit
 source: content/F6-category-theory/01-categories/04-cat-isomorphisms.md
-source_hash: "c8e4684b"
+source_hash: "b7bcc609"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Một grupoit là một nhóm có nhiều vật. Trong một grupoit, mỗi vậ
 Grupoit xuất hiện trong tôpô. Các điểm của một không gian và các đường đi giữa chúng, lấy sai khác đồng luân (G1, @def:fsp-homotopy), tạo thành một grupoit, gọi là grupoit cơ bản. Nhóm tự đẳng cấu của một điểm là nhóm cơ bản tại điểm đó.
 
 ::: check chk:cat-isomorphisms
-1. Trong $\mathsf{B}(\mathbb{Z}/6, \cdot)$, ứng với vị nhóm nhân của $\mathbb{Z}/6$, những cấu xạ nào là đẳng cấu?
+1. Trong $\mathsf{B}(\mathbb{Z}/6, \cdot)$, phạm trù của vị nhóm nhân của $\mathbb{Z}/6$, những cấu xạ nào là đẳng cấu?
 2. Ánh xạ $x \mapsto x^3$ có phải là một đẳng cấu của $\mathsf{Set}$ từ $\mathbb{R}$ đến $\mathbb{R}$ không? Của $\mathsf{Top}$? Của $\mathsf{Vect}_{\mathbb{R}}$?
 3. Hãy cho một cấu xạ $f$ và một cấu xạ $g$ với $g \circ f = 1$ nhưng $f \circ g \neq 1$ trong $\mathsf{B}\,\mathsf{Set}(\mathbb{N}, \mathbb{N})$.
 :::

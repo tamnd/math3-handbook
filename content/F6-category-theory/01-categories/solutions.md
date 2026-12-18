@@ -84,7 +84,7 @@ If $e \colon X \to Y$ is surjective and $g \circ e = h \circ e$, then each $y$ i
 :::
 
 ::: solution exr:cat-gaussian
-A surjective ring homomorphism cancels on the right, as a surjective function does. For the inclusion $i \colon \mathbb{Z} \to \mathbb{Z}[i]$, let $g$ be the identity of $\mathbb{Z}[i]$ and let $h$ be complex conjugation, $h(a + bi) = a - bi$. Both are ring homomorphisms, they agree on $\mathbb{Z}$, and $g(i) \neq h(i)$. So $i$ is not an epimorphism. The difference from $\mathbb{Z} \to \mathbb{Q}$ is that $1/n$ is fixed by $n$ as its inverse, while $i$ is fixed by $\mathbb{Z}$ only up to the choice of a square root of $-1$.
+A surjective ring homomorphism cancels on the right, as a surjective function does. For the inclusion $\iota \colon \mathbb{Z} \to \mathbb{Z}[i]$, let $g$ be the identity of $\mathbb{Z}[i]$ and let $h$ be complex conjugation, $h(a + bi) = a - bi$. Both are ring homomorphisms, they agree on $\mathbb{Z}$, and $g(i) \neq h(i)$. So $\iota$ is not an epimorphism. The difference from $\mathbb{Z} \to \mathbb{Q}$ is that $1/n$ is fixed by $n$ as its inverse, while $i$ is fixed by $\mathbb{Z}$ only up to the choice of a square root of $-1$.
 :::
 
 ::: solution exr:cat-split-ab
@@ -155,5 +155,5 @@ The map is injective, since $a/1 = 0$ in the field of fractions only when $a = 0
 ::: solution exr:cat-freyd-outline
 1. Send each set with structure to its underlying set and each morphism to its underlying map. Different morphisms with the same ends are different maps.
 2. Let $\mathcal{C}$ be small. Send $X$ to the set $U(X)$ of all morphisms with target $X$, and $f \colon X \to Y$ to the function $U(X) \to U(Y)$, $a \mapsto f \circ a$. This respects composites and identities by the axioms. If $f \neq f'$, then $f \circ 1_X \neq f' \circ 1_X$, so the two functions differ at $1_X$.
-3. For a morphism $f \colon X \to Y$, call the class of pairs $a, b \colon W \to X$ with $f \circ a = f \circ b$ the *generalized kernel* of $f$. In a concrete category this class is fixed by the equivalence relation "same image under $f$" on the set that $X$ is sent to. So the generalized kernels of the morphisms out of $X$ form a set. Freyd builds an object of $\mathsf{hTop}_*$ whose morphisms have a proper class of different generalized kernels. So no faithful functor to $\mathsf{Set}$ exists. Part 2 shows why size is the point: the argument must use that $\mathsf{hTop}_*$ is large.
+3. For a morphism $f \colon X \to Y$, call the class of pairs $a, b \colon W \to X$ with $f \circ a = f \circ b$ the *generalized kernel* of $f$. In a concrete category this class is fixed by the equivalence relation "same image under $f$" on the set that $X$ is sent to. So the generalized kernels of the morphisms out of $X$ form a set. Freyd builds an object $X$ of $\mathsf{hTop}_*$ such that the morphisms out of $X$ have a proper class of different generalized kernels. So no faithful functor to $\mathsf{Set}$ exists. Part 2 shows why size is the point: the argument must use that $\mathsf{hTop}_*$ is large.
 :::

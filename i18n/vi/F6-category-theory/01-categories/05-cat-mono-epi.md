@@ -1,7 +1,7 @@
 ---
 title: Đơn cấu và toàn cấu
 source: content/F6-category-theory/01-categories/05-cat-mono-epi.md
-source_hash: "5d2b6396"
+source_hash: "5e719234"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Trong $\mathsf{Ring}$, phép nhúng $i \colon \mathbb{Z} \to \mathbb{Q}$ là m�
 ::: proof
 Nó là đơn ánh, nên nó là một đơn cấu theo @thm:cat-mono-concrete. Nó không là toàn ánh, nên nó không có hàm ngược và không phải là một đẳng cấu.
 
-Cho $f, g \colon \mathbb{Q} \to R$ là các đồng cấu vành với $f \circ i = g \circ i$, tức là $f$ và $g$ bằng nhau trên $\mathbb{Z}$. Cho $n \neq 0$ là một số nguyên. Khi đó $f(n) f(1/n) = f(1) = 1$, nên $f(n)$ khả nghịch trong $R$ với nghịch đảo $f(1/n)$. Điều tương tự đúng với $g$, và $f(n) = g(n)$. Một phần tử chỉ có một nghịch đảo, nên $f(1/n) = g(1/n)$. Khi đó
+Cho $f, g \colon \mathbb{Q} \to R$ là các đồng cấu vành với $f \circ i = g \circ i$, tức là $f$ và $g$ bằng nhau trên $\mathbb{Z}$. Cho $n \neq 0$ là một số nguyên. Khi đó $f(n) f(1/n) = f(n \cdot 1/n) = f(1) = 1$, và tương tự $f(1/n) f(n) = 1$, vì $n$ và $1/n$ giao hoán trong $\mathbb{Q}$. Vậy $f(n)$ khả nghịch trong $R$ với nghịch đảo $f(1/n)$, kể cả khi $R$ không giao hoán. Điều tương tự đúng với $g$, và $f(n) = g(n)$. Một phần tử chỉ có một nghịch đảo, nên $f(1/n) = g(1/n)$. Khi đó
 $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 với mọi $m$ và mọi $n \neq 0$. Vậy $f = g$. @fig:cat-z-to-q vẽ hai nửa của lập luận này.
 :::

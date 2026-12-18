@@ -82,7 +82,7 @@ A groupoid is a group with many objects. In a groupoid, each object $X$ has the 
 Groupoids appear in topology. The points of a space and the paths between them, taken up to homotopy (G1, @def:fsp-homotopy), form a groupoid, the fundamental groupoid. The automorphism group of a point is the fundamental group at that point.
 
 ::: check chk:cat-isomorphisms
-1. In $\mathsf{B}(\mathbb{Z}/6, \cdot)$, the multiplicative monoid of $\mathbb{Z}/6$, which morphisms are isomorphisms?
+1. In $\mathsf{B}(\mathbb{Z}/6, \cdot)$, the category of the multiplicative monoid of $\mathbb{Z}/6$, which morphisms are isomorphisms?
 2. Is the map $x \mapsto x^3$ an isomorphism of $\mathsf{Set}$ from $\mathbb{R}$ to $\mathbb{R}$? Of $\mathsf{Top}$? Of $\mathsf{Vect}_{\mathbb{R}}$?
 3. Give a morphism $f$ and a morphism $g$ with $g \circ f = 1$ but $f \circ g \neq 1$ in $\mathsf{B}\,\mathsf{Set}(\mathbb{N}, \mathbb{N})$.
 :::

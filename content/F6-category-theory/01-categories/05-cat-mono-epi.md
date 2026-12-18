@@ -72,7 +72,7 @@ In $\mathsf{Ring}$ the inclusion $i \colon \mathbb{Z} \to \mathbb{Q}$ is a monom
 ::: proof
 It is injective, so it is a monomorphism by @thm:cat-mono-concrete. It is not surjective, so it has no inverse function and is not an isomorphism.
 
-Let $f, g \colon \mathbb{Q} \to R$ be ring homomorphisms with $f \circ i = g \circ i$, so $f$ and $g$ agree on $\mathbb{Z}$. Let $n \neq 0$ be an integer. Then $f(n) f(1/n) = f(1) = 1$, so $f(n)$ is invertible in $R$ with inverse $f(1/n)$. The same holds for $g$, and $f(n) = g(n)$. An element has one inverse, so $f(1/n) = g(1/n)$. Then
+Let $f, g \colon \mathbb{Q} \to R$ be ring homomorphisms with $f \circ i = g \circ i$, so $f$ and $g$ agree on $\mathbb{Z}$. Let $n \neq 0$ be an integer. Then $f(n) f(1/n) = f(n \cdot 1/n) = f(1) = 1$, and $f(1/n) f(n) = 1$ in the same way, since $n$ and $1/n$ commute in $\mathbb{Q}$. So $f(n)$ is invertible in $R$ with inverse $f(1/n)$, also when $R$ is not commutative. The same holds for $g$, and $f(n) = g(n)$. An element has one inverse, so $f(1/n) = g(1/n)$. Then
 $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 for all $m$ and $n \neq 0$. So $f = g$. @fig:cat-z-to-q draws the two halves of this argument.
 :::

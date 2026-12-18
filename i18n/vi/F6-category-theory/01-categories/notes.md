@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-category-theory/01-categories/notes.md
-source_hash: "4975af06"
+source_hash: "34fd3c4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,4 +24,4 @@ Gói `fincat` được dùng trong các chương trình của các chương sau;
 
 ## Sách khác
 
-[@maclane1998, Chapter I] là nguồn kinh điển cho chương này. Sách viết ngắn gọn, giả định người đọc đã biết nhóm, vành và không gian, và có nhiều ví dụ. [@riehl2016, Chapter 1] trình bày cùng nội dung với nhiều ví dụ từ tôpô hơn, và bàn kỹ về kích thước. [@leinster2014, Chapter 1] viết cho người đọc lần đầu gặp phạm trù, và có một bộ bài tập tốt. Cả ba cuốn đều có các bài tập về toàn cấu của vành và của nhóm như trong chương này.
+[@maclane1998, Chapter I] là nguồn kinh điển cho chương này. Sách viết ngắn gọn, giả định người đọc đã biết nhóm, vành và không gian, và có nhiều ví dụ. [@riehl2016, Chapter 1] trình bày cùng nội dung với nhiều ví dụ từ tôpô hơn, và bàn kỹ về kích thước. [@leinster2014, Chapter 1] viết cho người đọc lần đầu gặp phạm trù, và có một bộ bài tập tốt. Cả ba cuốn đều chứa các sự kiện về toàn cấu của vành và của nhóm mà các bài tập của chương này cần đến.

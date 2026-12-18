@@ -20,4 +20,4 @@ The package `fincat` is used by the programs of the later chapters, which add fu
 
 ## Other books
 
-[@maclane1998, Chapter I] is the classical source for this chapter. It is short, it assumes a reader who knows groups, rings and spaces, and it has many examples. [@riehl2016, Chapter 1] covers the same ground with more examples from topology, and discusses size in detail. [@leinster2014, Chapter 1] is written for a reader who meets categories for the first time and has a good set of exercises. All three name the exercises on epimorphisms of rings and groups of this chapter.
+[@maclane1998, Chapter I] is the classical source for this chapter. It is short, it assumes a reader who knows groups, rings and spaces, and it has many examples. [@riehl2016, Chapter 1] covers the same ground with more examples from topology, and discusses size in detail. [@leinster2014, Chapter 1] is written for a reader who meets categories for the first time and has a good set of exercises. All three contain the facts about epimorphisms of rings and groups that the exercises of this chapter ask for.
