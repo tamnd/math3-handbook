@@ -6383,6 +6383,7 @@
     vi: tự đẳng cấu hyperbolic của xuyến
   forms:
     en: [hyperbolic toral automorphisms, cat map]
+    vi: [các tự đẳng cấu hyperbolic của xuyến, ánh xạ con mèo]
   home: N10/04-structural-stability/03-sst-cat-map
   prerequisites: [torus, hyperbolic-fixed-point]
   mathlib: none
