@@ -1,0 +1,12 @@
+key: parlettscott1979
+type: article
+authors: [B. N. Parlett, D. S. Scott]
+title: The Lanczos algorithm with selective orthogonalization
+journal: Mathematics of Computation
+volume: 33
+number: 145
+year: 1979
+pages: 217-238
+doi: 10.1090/S0025-5718-1979-0514820-3
+open: false
+note: Keeps the Lanczos vectors orthogonal to the Ritz vectors that have converged, which is enough to stop the copies of eigenvalues.

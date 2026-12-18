@@ -1,0 +1,12 @@
+key: stewart2002
+type: article
+authors: [G. W. Stewart]
+title: A Krylov-Schur algorithm for large eigenproblems
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 23
+number: 3
+year: 2002
+pages: 601-614
+doi: 10.1137/S0895479800371529
+open: false
+note: Restarts the Arnoldi method through a Schur form of the small matrix, which is simpler and more stable than the implicit restart.

@@ -1345,6 +1345,74 @@
   home: C3/09-classical-iteration/06-cit-ssor
   prerequisites: [successive-over-relaxation]
 
+# Chapter 10 Arnoldi and Lanczos
+- id: arnoldi-iteration
+  term:
+    en: Arnoldi process
+    vi: quá trình Arnoldi
+  forms:
+    en: [Arnoldi iteration, Arnoldi method, Arnoldi algorithm]
+    vi: [phép lặp Arnoldi, phương pháp Arnoldi]
+  home: C3/10-arnoldi-lanczos/02-arn-arnoldi
+  prerequisites: [krylov-subspace, hessenberg-matrix, gram-schmidt]
+- id: rayleigh-ritz
+  term:
+    en: Rayleigh-Ritz procedure
+    vi: thủ tục Rayleigh-Ritz
+  forms:
+    en: [Rayleigh-Ritz method]
+    vi: [phương pháp Rayleigh-Ritz]
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-quotient, eigenvalue]
+- id: ritz-value
+  term:
+    en: Ritz value
+    vi: giá trị Ritz
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-ritz]
+- id: ritz-vector
+  term:
+    en: Ritz vector
+    vi: vectơ Ritz
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [rayleigh-ritz, eigenvector]
+- id: harmonic-ritz-value
+  term:
+    en: harmonic Ritz value
+    vi: giá trị Ritz điều hòa
+  home: C3/10-arnoldi-lanczos/03-arn-ritz
+  prerequisites: [ritz-value]
+- id: lanczos-iteration
+  term:
+    en: Lanczos process
+    vi: quá trình Lanczos
+  forms:
+    en: [Lanczos iteration, Lanczos method, Lanczos algorithm]
+    vi: [phép lặp Lanczos, phương pháp Lanczos]
+  home: C3/10-arnoldi-lanczos/04-arn-lanczos
+  prerequisites: [arnoldi-iteration, tridiagonal-matrix, orthogonal-polynomial]
+- id: ghost-eigenvalue
+  term:
+    en: ghost eigenvalue
+    vi: trị riêng ma
+  home: C3/10-arnoldi-lanczos/06-arn-finite
+  prerequisites: [lanczos-iteration, machine-epsilon]
+- id: selective-reorthogonalization
+  term:
+    en: selective reorthogonalization
+    vi: trực giao hóa lại chọn lọc
+  home: C3/10-arnoldi-lanczos/06-arn-finite
+  prerequisites: [lanczos-iteration, ritz-vector]
+- id: implicit-restart
+  term:
+    en: implicit restart
+    vi: khởi động lại ẩn
+  forms:
+    en: [implicitly restarted Arnoldi method, implicitly restarted Lanczos method]
+    vi: [phương pháp Arnoldi khởi động lại ẩn, phương pháp Lanczos khởi động lại ẩn]
+  home: C3/10-arnoldi-lanczos/07-arn-restart
+  prerequisites: [arnoldi-iteration, hessenberg-matrix]
+
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:

@@ -1,0 +1,12 @@
+key: sorensen1992
+type: article
+authors: [D. C. Sorensen]
+title: Implicit application of polynomial filters in a k-step Arnoldi method
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 13
+number: 1
+year: 1992
+pages: 357-385
+doi: 10.1137/0613025
+open: false
+note: The implicitly restarted Arnoldi method, which applies a filter polynomial to the start vector by shifted QR steps on the small Hessenberg matrix.
