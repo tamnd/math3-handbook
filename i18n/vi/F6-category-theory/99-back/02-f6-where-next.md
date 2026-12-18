@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể nhìn thấy một phạm trù, một hàm tử và một phép biến đổi tự nhiên trong đại số, tôpô và thứ tự, và bạn có thể kiểm tra các tiên đề trên một ví dụ nhỏ. Bạn có thể chứng minh rằng một hàm tử là một tương đương, và bạn có thể dùng bổ đề Yoneda để chứng minh rằng một tính chất phổ dụng xác định một vật sai khác một đẳng cấu duy nhất. Bạn có thể tính giới hạn, đối giới hạn và hàm tử liên hợp, và bạn biết các định lý hàm tử liên hợp của Freyd, các định lý cho nhóm tự do và compact hóa Stone-Čech mà không cần một cách dựng. Bạn đã gặp đơn tử và các đại số trên đơn tử, phạm trù abel với bổ đề năm và bổ đề con rắn, phạm trù monoid và phạm trù đóng Descartes, mở rộng Kan, và các bó trên một không gian tôpô. Bạn có thể đọc các định nghĩa của lý thuyết phạm trù trong Mathlib. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể nhìn thấy một phạm trù, một hàm tử và một phép biến đổi tự nhiên trong đại số, tôpô và thứ tự, và bạn có thể kiểm tra các tiên đề trên một ví dụ nhỏ. Bạn có thể chứng minh rằng một hàm tử là một tương đương, và bạn có thể dùng bổ đề Yoneda để chứng minh rằng một tính chất phổ dụng xác định một vật sai khác một đẳng cấu duy nhất. Bạn có thể tính giới hạn, đối giới hạn và hàm tử liên hợp, và bạn biết các định lý hàm tử liên hợp của Freyd, các định lý cho nhóm tự do và compact hóa Stone-Čech mà không cần một cách dựng. Bạn đã gặp đơn tử và các đại số trên đơn tử, phạm trù abel với bổ đề năm và bổ đề con rắn, phạm trù monoidal và phạm trù đóng Descartes, mở rộng Kan, và các bó trên một không gian tôpô. Bạn có thể đọc các định nghĩa của lý thuyết phạm trù trong Mathlib. Các kỹ năng này mở ra nhiều con đường.
 
 ## A10 Đại số đồng điều
 
@@ -20,9 +20,9 @@ Chương 12 đã định nghĩa các bó trên một không gian tôpô, các th
 
 Các tiền bó trên một phạm trù nhỏ và các bó trên một không gian tạo thành các phạm trù đóng Descartes, như Chương 10 đã chỉ ra cho các tiền bó. F10 nghiên cứu các phạm trù bó trên một site, gọi là topos, những phạm trù hành xử như một vũ trụ các tập hợp biến thiên. Mỗi topos có một logic nội tại, và lý thuyết bó trong hình học và phương pháp forcing trong lý thuyết tập hợp hóa ra là cùng một cách dựng. Cột mốc của nó là topos phân loại của một lý thuyết hình học. Nó cần F2 Logic cùng với cuốn sách này.
 
-## F14 Phạm trù monoid
+## F14 Phạm trù monoidal
 
-Chương 10 đã đưa ra các định nghĩa của phạm trù monoid và định lý nhất quán. F14 phát triển chúng: phạm trù monoid bện và phạm trù monoid đối xứng, vật đối ngẫu và phạm trù cứng, và các biểu đồ dây dùng để tính toán với chúng bằng hình vẽ. Cột mốc của nó là phép tái dựng Tannaka: một nhóm hữu hạn được khôi phục từ phạm trù các biểu diễn của nó cùng với hàm tử quên. Nó cần A8 Biểu diễn nhóm hữu hạn cùng với cuốn sách này.
+Chương 10 đã đưa ra các định nghĩa của phạm trù monoidal và định lý nhất quán. F14 phát triển chúng: phạm trù monoidal bện và phạm trù monoidal đối xứng, vật đối ngẫu và phạm trù cứng, và các biểu đồ dây dùng để tính toán với chúng bằng hình vẽ. Cột mốc của nó là phép tái dựng Tannaka: một nhóm hữu hạn được khôi phục từ phạm trù các biểu diễn của nó cùng với hàm tử quên. Nó cần A8 Biểu diễn nhóm hữu hạn cùng với cuốn sách này.
 
 ## F15 Lịch sử toán học hiện đại
 

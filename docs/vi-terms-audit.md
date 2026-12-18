@@ -415,6 +415,26 @@ G4 Chapter 2 chose these words. They are not registry concepts.
 | height function | hàm độ cao |
 | model with corners (Mathlib) | mô hình có góc |
 
+G4 Chapter 3 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| inclusion (map) | phép bao hàm |
+| normal form (of a map of constant rank) | dạng chuẩn |
+| self-crossing | điểm tự cắt |
+| linked (circles) | móc vào nhau |
+| level curve | đường mức |
+| locally closed | đóng địa phương |
+| regular submanifold | đa tạp con chính quy |
+| topological embedding | phép nhúng tôpô |
+| hyperboloid of one sheet, of two sheets | hyperboloid một tầng, hai tầng |
+| numerical rank | hạng số |
+| tolerance | ngưỡng sai số |
+| stereographic projection | phép chiếu nổi |
+| circle of latitude | vĩ tuyến |
+| ambient space | không gian bao quanh |
+| open map | ánh xạ mở |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
@@ -508,7 +528,7 @@ The F6 front matter chose these words. The registry has no category theory conce
 | monad, monadic | đơn tử, có tính đơn tử |
 | additive category, abelian category | phạm trù cộng tính, phạm trù abel |
 | five lemma, snake lemma | bổ đề năm, bổ đề con rắn |
-| monoidal category | phạm trù monoid |
+| monoidal category | phạm trù monoidal (not phạm trù vị nhóm, which reads as the category of monoids) |
 | cartesian closed | đóng Descartes |
 | Kan extension | mở rộng Kan |
 | presheaf, sheaf, stalk | tiền bó, bó, thớ |

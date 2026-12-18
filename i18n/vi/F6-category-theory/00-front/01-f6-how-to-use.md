@@ -14,7 +14,7 @@ Mười ba chương của cuốn sách này trong năm phần, với tên rút g
 
 ## Vì sao nên đọc
 
-Những cách dựng giống nhau xuất hiện lặp lại trong đại số, tôpô và logic: tích, thương, vật tự do, đối ngẫu, hạt nhân, việc dán các mảnh lại với nhau. Lý thuyết phạm trù gọi tên mỗi cách dựng một lần, bằng tính chất làm cho nó duy nhất, và chứng minh các sự kiện về nó một lần. Nhóm tự do trên một tập, abel hóa của một nhóm, môđun tự do trên một tập và compact hóa Stone-Čech của một không gian đều là các liên hợp trái. Vì vậy chúng đều bảo toàn đối giới hạn, và một định lý thay cho bốn chứng minh. Bổ đề Yoneda nói rằng ta biết một vật khi ta biết các ánh xạ vào nó, và đó là lý do vì sao một tính chất phổ dụng xác định một vật sai khác đúng một đẳng cấu. Lý thuyết phạm trù cũng là ngôn ngữ của các cuốn sách đi sau cuốn này. Đại số đồng điều (A10), lược đồ (G13), lý thuyết topos (F10) và phạm trù monoid (F14) được viết bằng ngôn ngữ đó, và phần lớn toán học nghiên cứu cũng vậy. Thư viện Mathlib của Lean có một phần lớn về lý thuyết phạm trù, với các phạm trù nhóm, vành, môđun và không gian, và Chương 13 đọc phần đó.
+Những cách dựng giống nhau xuất hiện lặp lại trong đại số, tôpô và logic: tích, thương, vật tự do, đối ngẫu, hạt nhân, việc dán các mảnh lại với nhau. Lý thuyết phạm trù gọi tên mỗi cách dựng một lần, bằng tính chất làm cho nó duy nhất, và chứng minh các sự kiện về nó một lần. Nhóm tự do trên một tập, abel hóa của một nhóm, môđun tự do trên một tập và compact hóa Stone-Čech của một không gian đều là các liên hợp trái. Vì vậy chúng đều bảo toàn đối giới hạn, và một định lý thay cho bốn chứng minh. Bổ đề Yoneda nói rằng ta biết một vật khi ta biết các ánh xạ vào nó, và đó là lý do vì sao một tính chất phổ dụng xác định một vật sai khác đúng một đẳng cấu. Lý thuyết phạm trù cũng là ngôn ngữ của các cuốn sách đi sau cuốn này. Đại số đồng điều (A10), lược đồ (G13), lý thuyết topos (F10) và phạm trù monoidal (F14) được viết bằng ngôn ngữ đó, và phần lớn toán học nghiên cứu cũng vậy. Thư viện Mathlib của Lean có một phần lớn về lý thuyết phạm trù, với các phạm trù nhóm, vành, môđun và không gian, và Chương 13 đọc phần đó.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -27,14 +27,14 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh định lý hàm tử liên hợp tổng quát của Freyd và dùng nó để có nhóm tự do và compact hóa Stone-Čech mà không cần một cách dựng;
 - tính các đại số trên đơn tử danh sách, đơn tử tập lũy thừa và đơn tử siêu lọc, và dùng định lý Beck để xác định một hàm tử có tính đơn tử hay không;
 - săn biểu đồ trong một phạm trù abel: chứng minh bổ đề năm và bổ đề con rắn, và kiểm tra các hàm tử có khớp trái và khớp phải hay không;
-- đưa ra các cấu trúc monoid trên Set, trên các không gian vectơ và trên các tự hàm tử của một phạm trù, và xác định một phạm trù có đóng Descartes hay không;
+- đưa ra các cấu trúc monoidal trên Set, trên các không gian vectơ và trên các tự hàm tử của một phạm trù, và xác định một phạm trù có đóng Descartes hay không;
 - tính một mở rộng Kan bằng công thức theo từng điểm, và viết một tiền bó thành một đối giới hạn của các tiền bó biểu diễn được;
 - kiểm tra điều kiện bó, tính các thớ, bó hóa một tiền bó, và chuyển qua lại giữa bó và không gian étalé;
 - đọc và viết các định nghĩa cơ bản của lý thuyết phạm trù trong Mathlib.
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong A4 Vành và G1 Tôpô. Nó cũng dành cho người lớn tự học muốn nắm ngôn ngữ mà các cuốn sách sau năm thứ ba dùng để viết. Đây là cuốn sách về lý thuyết phạm trù của bộ sách. A10 Đại số đồng điều, G13 Lược đồ, F10 Lý thuyết topos, F14 Phạm trù monoid và F15 Lịch sử toán học hiện đại bắt đầu từ nó.
+Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong A4 Vành và G1 Tôpô. Nó cũng dành cho người lớn tự học muốn nắm ngôn ngữ mà các cuốn sách sau năm thứ ba dùng để viết. Đây là cuốn sách về lý thuyết phạm trù của bộ sách. A10 Đại số đồng điều, G13 Lược đồ, F10 Lý thuyết topos, F14 Phạm trù monoidal và F15 Lịch sử toán học hiện đại bắt đầu từ nó.
 
 Cuốn sách không bắt đầu từ con số không. Nhiều ví dụ của nó là các định lý bạn đã biết, và cuốn sách nhắc lại chúng bằng nhãn của chúng mà không chứng minh lại. Bạn cần những điều sau.
 
@@ -80,7 +80,7 @@ $F \dashv G$ nói rằng $F$ là liên hợp trái của $G$, và $\eta$ và $\v
 
 ## Năm phần
 
-Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ. Nó bắt đầu với các phạm trù dựng từ nhóm, vành, không gian và thứ tự, cùng với đơn cấu, toàn cấu và tính đối ngẫu. Nó tiếp tục với hàm tử, phép biến đổi tự nhiên, tương đương phạm trù và bổ đề Yoneda. Phần II, các Chương 5 đến 7, là phần cốt lõi của lý thuyết: giới hạn và đối giới hạn, phép liên hợp, và định lý rằng liên hợp phải bảo toàn giới hạn. Phần này kết thúc với định lý hàm tử liên hợp tổng quát của Freyd ở Chương 7, định lý chính của cuốn sách. Phần III, các Chương 8 đến 10, đưa ra ba loại cấu trúc trên một phạm trù. Đó là đơn tử và các đại số trên đơn tử, với định lý Beck; phạm trù cộng tính và phạm trù abel, với bổ đề năm và bổ đề con rắn; và phạm trù monoid và phạm trù đóng Descartes. Phần IV, các Chương 11 và 12, đưa ra mở rộng Kan và định lý trù mật, cùng tiền bó và bó trên một không gian tôpô. Phần V, Chương 13, đọc các định nghĩa của cuốn sách trong Mathlib.
+Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ. Nó bắt đầu với các phạm trù dựng từ nhóm, vành, không gian và thứ tự, cùng với đơn cấu, toàn cấu và tính đối ngẫu. Nó tiếp tục với hàm tử, phép biến đổi tự nhiên, tương đương phạm trù và bổ đề Yoneda. Phần II, các Chương 5 đến 7, là phần cốt lõi của lý thuyết: giới hạn và đối giới hạn, phép liên hợp, và định lý rằng liên hợp phải bảo toàn giới hạn. Phần này kết thúc với định lý hàm tử liên hợp tổng quát của Freyd ở Chương 7, định lý chính của cuốn sách. Phần III, các Chương 8 đến 10, đưa ra ba loại cấu trúc trên một phạm trù. Đó là đơn tử và các đại số trên đơn tử, với định lý Beck; phạm trù cộng tính và phạm trù abel, với bổ đề năm và bổ đề con rắn; và phạm trù monoidal và phạm trù đóng Descartes. Phần IV, các Chương 11 và 12, đưa ra mở rộng Kan và định lý trù mật, cùng tiền bó và bó trên một không gian tôpô. Phần V, Chương 13, đọc các định nghĩa của cuốn sách trong Mathlib.
 
 ## Các lộ trình đọc
 
@@ -90,6 +90,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình hướng tới đại số đồng điều (A10): phần cốt lõi, rồi các Chương 3 và 9.
 - Lộ trình hướng tới lược đồ (G13): phần cốt lõi, rồi các Chương 10 và 12.
 - Lộ trình hướng tới lý thuyết topos và logic (F10): phần cốt lõi, rồi các Chương 7, 8, 10 và 12.
-- Lộ trình hướng tới phạm trù monoid (F14): phần cốt lõi, rồi các Chương 8, 10 và 11.
+- Lộ trình hướng tới phạm trù monoidal (F14): phần cốt lõi, rồi các Chương 8, 10 và 11.
 - Lộ trình hướng tới toán học hình thức (F7 và F24): các Chương 1, 2, 4, 5, 6 và 13.
 - Một khóa học một học kỳ: các Chương 1 đến 7 và 9.
