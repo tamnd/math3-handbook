@@ -10,7 +10,7 @@ Guido Fubini extended this in 1907 to every integrable function, in a short note
 
 Wacław Sierpiński built his set of @sec:fub-counterexamples in 1920 [@sierpinski1920]. Under the continuum hypothesis, it shows that measurable sections and finite iterated integrals do not make a set measurable in the plane. Without the continuum hypothesis, the usual axioms of set theory do not decide if such a set exists.
 
-Émile Borel proved in 1909 that almost every number is normal [@borel1909], and so started the study of infinite sequences of independent trials. He did not yet have the product measure of this chapter. The digits of @thm:fub-binary-digits give a model of such trials on $[0, 1)$ with Lebesgue measure. Kolmogorov's book of 1933 [@kolmogorov1933] built probabilities on spaces of infinite sequences from their finite-dimensional laws. Nasrollah Etemadi gave the short proof of @thm:fub-strong-law in 1981 [@etemadi1981]. It needs only pairwise independence, and Mathlib follows it.
+Émile Borel proved in 1909 that almost every number is normal [@borel1909], and so started the study of infinite sequences of independent trials. The digits of @thm:fub-binary-digits give a model of such trials on $[0, 1)$ with Lebesgue measure. Kolmogorov's book of 1933 [@kolmogorov1933] built probabilities on spaces of infinite sequences from their finite-dimensional laws. Nasrollah Etemadi gave the short proof of @thm:fub-strong-law in 1981 [@etemadi1981]. It needs only pairwise independence, and Mathlib follows it.
 
 ## Where it goes
 
