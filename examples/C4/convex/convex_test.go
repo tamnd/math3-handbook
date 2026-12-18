@@ -155,6 +155,27 @@ func TestVerticesCutCube(t *testing.T) {
 	if binom(7, 3) != 35 {
 		t.Error("binomial")
 	}
+	// The check against the hull: each of the 7 inequalities is active at the vertices of one face, with 5, 4 and 3
+	// vertices, so each is a facet; the faces have 3·5 + 3·4 + 3 = 30 vertex incidences, so E = 15 and V − E + F = 2.
+	want := []int{5, 4, 5, 4, 5, 4, 3}
+	inc := 0
+	for i := range A {
+		c := 0
+		for _, v := range V {
+			for _, a := range Active(A, b, v) {
+				if a == i {
+					c++
+				}
+			}
+		}
+		if c != want[i] {
+			t.Errorf("facet %d has %d vertices, want %d", i, c, want[i])
+		}
+		inc += c
+	}
+	if E := inc / 2; len(V)-E+len(A) != 2 {
+		t.Errorf("Euler: V = %d, E = %d, F = %d", len(V), E, len(A))
+	}
 }
 
 func binom(n, k int) int {
