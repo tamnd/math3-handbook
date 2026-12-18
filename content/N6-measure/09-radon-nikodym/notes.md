@@ -6,7 +6,7 @@ title: Notes
 
 Camille Jordan wrote a function of bounded variation as a difference of two increasing functions in 1881 [@jordan1881]. @prop:radn-distribution-jordan shows that this is the Jordan decomposition of a signed measure. Johann Radon built the integral with respect to a countably additive set function on the Borel sets of $\mathbb{R}^n$ in 1913 [@radon1913]. He proved that a set function which is zero on the null sets of another has a density with respect to it. Hans Hahn split the space into a positive and a negative part in his book of 1921 [@hahn1921].
 
-Otton Nikodym extended Radon's theorem to an abstract σ-algebra in 1930 [@nikodym1930], and the theorem now carries both names. Andrey Kolmogorov used it in 1933 to define the conditional expectation given a σ-algebra, as in @sec:radn-conditional [@kolmogorov1933]. The short proof with $L^2$ in @sec:radn-theorem is due to John von Neumann [@vonneumann1940].
+Otton Nikodym extended Radon's theorem to an abstract σ-algebra in 1930 [@nikodym1930], and the theorem now carries both names. Andrey Kolmogorov used it in 1933 to define conditional probability and expectation given a random variable [@kolmogorov1933]. Joseph Doob put it in the σ-algebra form of @sec:radn-conditional [@doob1953]. The short proof with $L^2$ in @sec:radn-theorem is due to John von Neumann [@vonneumann1940].
 
 ## Where it goes
 

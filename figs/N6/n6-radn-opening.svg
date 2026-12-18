@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="140.73pt" viewBox="0 0 377.99 140.73">
 <!-- figure n6-radn-opening from figs/N6/n6-radn-opening.py, function opening; fig:radn-opening -->
-<metadata id="m3-figure">{"name": "n6-radn-opening", "source": "figs/N6/n6-radn-opening.py", "function": "opening", "labels": ["fig:radn-opening"], "sha256": "f2b08ab72de2956329d22fc1fa3fbf7ca7aff0c5377a5290510431b714d00eeb", "alt": "Two panels. Left: a wave that starts at about 3.6, falls below zero near x = 0.55, rises above zero near x = 1.45 and falls below again near x = 2.55, on the interval from 0 to 3. The parts above the axis are shaded dark and the parts below are shaded grey. Right: the curve sin(pi x) + x/2, which rises to about 1.26, falls to about -0.26, rises to about 2.26 and ends at 1.5."}</metadata>
+<metadata id="m3-figure">{"name": "n6-radn-opening", "source": "figs/N6/n6-radn-opening.py", "function": "opening", "labels": ["fig:radn-opening"], "sha256": "0d26c21caa95233c873a4c28c16d397c378f817e0dfdf40490f7ad4ea72a2dd9", "alt": "Two panels. Left: a wave that starts at about 3.6, falls below zero near x = 0.55, rises above zero near x = 1.45 and falls below again near x = 2.55, on the interval from 0 to 3. The parts above the axis are shaded dark and the parts below are shaded grey. Right: the curve sin(pi x) + x/2, which rises to about 1.26, falls to about -0.26, rises to about 2.26 and ends at 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

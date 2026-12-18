@@ -6,14 +6,14 @@ title: Solutions
 
 ::: answer chk:radn-signed
 1. The set $P = \mathbb{R} \setminus \{1\}$ is positive, since a subset gets $1$ or $0$. The set $N = \{1\}$ is negative.
-2. $\nu([2, 3]) = F(3) - F(2) = \frac32 - 1 = \frac12$. It is not a positive set: $f < 0$ on $(2 + a, 3]$, so this subset has a negative value.
+2. $\nu([2, 3]) = F(3) - F(2) = \frac32 - 1 = \frac12$. It is not a positive set: $f < 0$ on $(2 + x_0, 3]$, so this subset has a negative value.
 3. For disjoint $A_1, \dots, A_n$, put $A_k = \emptyset$ for $k > n$. Countable additivity and $\nu(\emptyset) = 0$ give $\nu(A_1 \cup \dots \cup A_n) = \sum_{k \le n} \nu(A_k)$.
 :::
 
 ::: answer chk:radn-hahn
 1. $P = \mathbb{R} \setminus \{1\}$ and $N = \{1\}$. The largest value is $\nu(P) = 1 + \frac12 = \frac32$.
-2. The positive set $P = [0, a] \cup [2 - a, 2 + a]$, with $\nu(P) = 3 \sin \pi a + \frac32 a \approx 3.788$.
-3. In continuity from above, for $\nu(B_n)$, and in continuity from below, for $\nu(P)$. Both rest on countable additivity.
+2. The positive set $P = [0, x_0] \cup [2 - x_0, 2 + x_0]$, with $\nu(P) = 3 \sin \pi x_0 + \frac32 x_0 \approx 3.788$.
+3. In continuity from above, for $\nu(B_n)$, and in continuity from below, for $\nu(P)$. Both rest on countable additivity. The bound $s < \infty$ of @exr:radn-hahn-proof uses it too.
 :::
 
 ::: answer chk:radn-jordan
@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:radn-absolute
 1. No: $\delta_0([1, 2]) = 0$ but $m([1, 2]) = 1$. No again: $m(\{0\}) = 0$ but the counting measure gives $\{0\}$ the value $1$.
-2. If $m(A) = 0$, then $\int_A f \, dm = 0$ by @prop:lint-zero-ae, so $\nu \ll m$. With $E = C$, $\nu(C) = 0$ since $m(C) = 0$, and $\mu_c(\mathbb{R} \setminus C) = 0$. So $\nu \perp \mu_c$.
+2. If $m(A) = 0$, then $\int_A f \, dm = 0$ by @prop:lint-zero-ae, so $\nu \ll m$. Since $f \ge 0$, $\nu$ is a measure. With $E = C$, $\nu(C) = 0$ since $m(C) = 0$, and $\mu_c(\mathbb{R} \setminus C) = 0$. So $\nu \perp \mu_c$.
 3. The Cantor set $C$ carries $\mu_c$, and $m(C) = 0$. Its complement carries $m$, and $\mu_c(\mathbb{R} \setminus C) = 0$.
 :::
 
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:radn-lebesgue-decomposition
 1. A $\mu$-null set does not contain $0$, so $\delta_0 \ll \mu$. Also $\mu(\{1\}) = 0$ and $\delta_1$ lives on $\{1\}$, so $\delta_1 \perp \mu$. Hence $\nu_a = \delta_0$ and $\nu_s = \delta_1$.
 2. $\nu_{ac}([0, \frac12]) = 0.4 \cdot \frac14 = 0.1$, $\nu_{sc}([0, \frac12]) = 0.35 \, c(\frac12) = 0.175$ and $\nu_d([0, \frac12]) = 0.15$.
-3. Because $\nu \le \rho = \mu + \nu$.
+3. Because $\nu(A) \le \mu(A) + \nu(A) = \rho(A)$ for every $A$.
 :::
 
 ::: answer chk:radn-conditional
@@ -77,7 +77,7 @@ Also $\mu \ll \nu$. The chain rule for $\mu \ll \nu \ll \mu$ gives $1 = \frac{d\
 :::
 
 ::: solution exr:radn-dirac-plus-lebesgue
-Let $\nu = \delta_0 + m$. Then $m \ll m$ and $\delta_0 \perp m$, with $E = \{0\}$. By the uniqueness in @thm:radn-lebesgue-decomposition, $\nu_a = m$, with the density $1$, and $\nu_s = \delta_0$.
+Let $\nu = \delta_0 + m$. Then $m \ll m$ and $\delta_0 \perp m$, since $m(\{0\}) = 0$ and $\delta_0(\mathbb{R} \setminus \{0\}) = 0$. By the uniqueness in @thm:radn-lebesgue-decomposition, $\nu_a = m$, with the density $1$, and $\nu_s = \delta_0$.
 
 If $\delta_0(A) + m(A) = 0$, then $m(A) = 0$, so $m \ll \delta_0 + m$. Let $g = \mathbf{1}_{\mathbb{R} \setminus \{0\}}$. Then $\int_A g \, d(\delta_0 + m) = \delta_0(A \setminus \{0\}) + m(A \setminus \{0\}) = 0 + m(A)$. So $\frac{dm}{d(\delta_0 + m)} = g$. It is $0$ at the atom of $\delta_0$.
 :::
@@ -111,11 +111,11 @@ The measure $\nu(A) = \int_A \frac{dx}{x}$ is absolutely continuous with respect
 :::
 
 ::: solution exr:radn-radon1913
-If $\nu = g \cdot m$ with $0 \le g \le C$, then $\nu(I) = \int_I g \, dm \le C m(I)$.
+If $\nu = g \cdot m$ with $0 \le g \le K$, then $\nu(I) = \int_I g \, dm \le K m(I)$.
 
-Conversely, an open set of $\mathbb{R}$ is a disjoint countable union of open intervals. So for each relatively open $U \subseteq [0, 1]$, adding over these intervals gives $\nu(U) \le C m(U)$. For a Borel set $A$ and $\varepsilon > 0$, @thm:omeas-regularity gives an open $U \supseteq A$ with $m(U \cap [0, 1]) < m(A) + \varepsilon$. Then $\nu(A) \le \nu(U \cap [0, 1]) \le C m(A) + C \varepsilon$. So $\nu(A) \le C m(A)$ for all Borel $A$, and $\nu \ll m$.
+Conversely, an open set of $\mathbb{R}$ is a disjoint countable union of open intervals. So for each relatively open $U \subseteq [0, 1]$, adding over these intervals gives $\nu(U) \le K m(U)$. For a Borel set $A$ and $\varepsilon > 0$, @thm:omeas-regularity gives an open $U \supseteq A$ with $m(U \cap [0, 1]) < m(A) + \varepsilon$. Then $\nu(A) \le \nu(U \cap [0, 1]) \le K m(A) + K \varepsilon$. So $\nu(A) \le K m(A)$ for all Borel $A$, and $\nu \ll m$.
 
-Let $g = \frac{d\nu}{dm}$, and $A = \{g > C\}$. Then $\int_A g \, dm = \nu(A) \le C m(A)$, so $\int_A (g - C) \, dm \le 0$ with $g - C > 0$ on $A$. Hence $m(A) = 0$, and we may take $0 \le g \le C$.
+Let $g = \frac{d\nu}{dm}$, and $A = \{g > K\}$. Then $\int_A g \, dm = \nu(A) \le K m(A)$, so $\int_A (g - K) \, dm \le 0$ with $g - K > 0$ on $A$. Hence $m(A) = 0$, and we may take $0 \le g \le K$.
 :::
 
 ::: solution exr:radn-nikodym1930

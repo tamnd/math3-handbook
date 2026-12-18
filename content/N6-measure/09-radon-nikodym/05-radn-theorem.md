@@ -9,9 +9,9 @@ The measure $\nu = g \cdot m$ on $[0, 1]$, with $g(x) = 1 + 0.8 \sin 2\pi x$. Th
 :::
 
 ::: algorithm alg:radn-dyadic (Dyadic ratios of two measures)
-1. given the distribution functions $F$ of $\nu$ and $G$ of $\mu$ on $[0, 1]$, a point $x \in (0, 1]$ and a level $n$
+1. given the distribution functions $F$ of $\nu$ and $M$ of $\mu$ on $[0, 1]$, a point $x \in (0, 1]$ and a level $n$
 2. set $k = \lceil 2^n x \rceil - 1$, $s = k 2^{-n}$ and $t = (k + 1) 2^{-n}$
-3. return $(F(t) - F(s)) / (G(t) - G(s))$, the ratio $\nu(I) / \mu(I)$ on $I = (s, t]$
+3. return $(F(t) - F(s)) / (M(t) - M(s))$, the ratio $\nu(I) / \mu(I)$ on $I = (s, t]$
 :::
 
 ```go file=examples/N6/radon/radon.go region=dyadic
@@ -19,10 +19,10 @@ The measure $\nu = g \cdot m$ on $[0, 1]$, with $g(x) = 1 + 0.8 \sin 2\pi x$. Th
 w := math.Ldexp(1, -n)
 k := math.Ceil(x/w) - 1
 s, t := k*w, (k+1)*w
-return (F(t) - F(s)) / (G(t) - G(s))
+return (F(t) - F(s)) / (M(t) - M(s))
 ```
 
-For a continuous density the ratios tend to $g(x)$ at every point, by the mean value theorem for integrals. For a general integrable density this is Lebesgue's differentiation theorem, which Chapter 10 proves. Here we prove that the density exists, by a different road.
+For $\mu = m$ and a continuous density the ratios tend to $g(x)$ at every point, by the mean value theorem for integrals. For $\mu = m$ and an integrable density they tend to $g(x)$ at almost every point. This is Lebesgue's differentiation theorem, which Chapter 10 proves. Here we prove that the density exists, by a different road.
 
 ::: theorem thm:radn-radon-nikodym (Radon-Nikodym theorem)
 Let $\mu$ and $\nu$ be σ-finite measures on $(X, \mathcal{A})$ with $\nu \ll \mu$. Then there is a measurable $g : X \to [0, \infty)$ with

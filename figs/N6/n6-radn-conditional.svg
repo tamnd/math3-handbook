@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.61pt" height="143.61pt" viewBox="0 0 262.61 143.61">
 <!-- figure n6-radn-conditional from figs/N6/n6-radn-conditional.py, function conditional; fig:radn-conditional -->
-<metadata id="m3-figure">{"name": "n6-radn-conditional", "source": "figs/N6/n6-radn-conditional.py", "function": "conditional", "labels": ["fig:radn-conditional"], "sha256": "9706776c65489a415d7c4ba3ec5a5ee2f60bacae5936ccf619d95eed09784b04", "alt": "A graph on [0, 1] of a wave that rises to about 2.2 near x = 0.27, falls to about 0.8 near x = 0.73 and rises to 2 at x = 1. Dashed lines cut the interval into four cells, and on each cell a flat thick segment is drawn at the height of the average of the wave on that cell."}</metadata>
+<metadata id="m3-figure">{"name": "n6-radn-conditional", "source": "figs/N6/n6-radn-conditional.py", "function": "conditional", "labels": ["fig:radn-conditional"], "sha256": "c921afd9ae613863cd3ef0cc9588184ef24ad873f92d6fcb4855310e5db772b1", "alt": "A graph on [0, 1] of a wave that rises to about 2.3 near x = 0.28, falls to about 0.7 near x = 0.72 and rises to 2 at x = 1. Dashed lines cut the interval into four cells, and on each cell a flat thick segment is drawn at the height of the average of the wave on that cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

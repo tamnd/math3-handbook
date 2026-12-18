@@ -7,7 +7,7 @@
 // positive set P holds the points with w_i > 0, and nu(P) is the largest
 // value of nu. Largest checks this by trying all 2^n subsets.
 //
-// Ratio takes the distribution functions F of nu and G of mu, with
+// Ratio takes the distribution functions F of nu and M of mu, with
 // nu((s, t]) = F(t) - F(s), a point x in (0, 1] and a level n. It returns
 // nu(I)/mu(I) for the dyadic interval I = (k 2^-n, (k+1) 2^-n] that holds x.
 package radon
@@ -52,13 +52,13 @@ func Largest(w []float64) float64 {
 type Dist func(x float64) float64
 
 // Ratio returns nu(I)/mu(I) for the dyadic interval of level n that holds x.
-func Ratio(F, G Dist, x float64, n int) float64 {
+func Ratio(F, M Dist, x float64, n int) float64 {
 	// region dyadic
 	// x lies in (k w, (k+1) w], with w = 2^-n
 	w := math.Ldexp(1, -n)
 	k := math.Ceil(x/w) - 1
 	s, t := k*w, (k+1)*w
-	return (F(t) - F(s)) / (G(t) - G(s))
+	return (F(t) - F(s)) / (M(t) - M(s))
 	// endregion
 }
 

@@ -1,8 +1,9 @@
 """N6, Chapter 9, fig:radn-singular. Three mutually singular measures on [0, 1].
 
 The distribution functions x -> lambda([0, x]) of Lebesgue measure m, of the point mass at 1/2 and of the Cantor
-measure, with a thick line under each graph for a set that carries the measure: [0, 1] minus the Cantor set and
-1/2, the point 1/2, and the Cantor set C (drawn at the level 4 of its construction).
+measure, with a mark under each graph for a set that carries the measure: [0, 1] for m (which also lives on [0, 1] minus
+C and 1/2, a set of full measure), the point 1/2, and the Cantor set C (drawn at level 4 of its construction, 16
+intervals).
 
 The program computes the Cantor function from ternary digits, checks c(1/4) = 1/3 and c(1/3) = 1/2, checks that
 1/2 is not in C, and checks that the 16 intervals of the level 4 have total length (2/3)^4.
@@ -44,7 +45,7 @@ ALT = ("Three small graphs on [0, 1]. Left: the diagonal line y = x, with a thic
        "a step from 0 to 1 at x = 1/2, with a dot under x = 1/2. Right: the Cantor staircase, with sixteen short "
        "thick pieces under it that mark the Cantor set.")
 
-YB = -0.16
+YB = -0.32
 
 
 @figure("n6-radn-singular", size=(FULL, 1.8), panels=3, share=False, aspect="auto", alt=ALT)

@@ -47,7 +47,7 @@ Prove @thm:radn-epsilon-delta. Then show that it fails for the measure $\nu(A) =
 :::
 
 ::: exercise exr:radn-radon1913 {level=4 source=radon1913}
-Radon's memoir [@radon1913] proved that an absolutely continuous set function on $\mathbb{R}^n$ has a density. Let $\nu$ be a finite Borel measure on $[0, 1]$, and $C > 0$. Show that $\nu(I) \le C m(I)$ for every interval $I \subseteq [0, 1]$ if and only if $\nu = g \cdot m$ with $0 \le g \le C$.
+Radon's memoir [@radon1913] proved that an absolutely continuous set function on $\mathbb{R}^n$ has a density. Let $\nu$ be a finite Borel measure on $[0, 1]$, and $K > 0$. Show that $\nu(I) \le K m(I)$ for every interval $I \subseteq [0, 1]$ if and only if $\nu = g \cdot m$ with $0 \le g \le K$.
 :::
 
 ::: exercise exr:radn-nikodym1930 {level=4 source=nikodym1930}
@@ -55,7 +55,7 @@ Nikodym [@nikodym1930] proved the theorem for abstract measure spaces. Let $\mu$
 :::
 
 ::: exercise exr:radn-compute {level=2 compute=true}
-With the package of @alg:radn-dyadic, take $\mu = m$ on $[0, 1]$, and find the ratios at the levels $n = 4$, $8$, $16$ and $24$.
+With the Go package `radon`, which implements @alg:radn-dyadic, take $\mu = m$ on $[0, 1]$, and find the ratios at the levels $n = 4$, $8$, $16$ and $24$.
 
 1. For $\nu$ with $F(x) = x^2$, at the points $x = 0.3$ and $x = 0.5$. Which limits do you expect?
 2. For the Cantor measure, with $F = c$, at the points $x = 0.5$ and $x = \frac14$.

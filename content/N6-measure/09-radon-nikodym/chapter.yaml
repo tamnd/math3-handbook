@@ -2,4 +2,4 @@ title: "Signed measures and the Radon-Nikodym theorem"
 budget: 28
 concepts: [signed-measure, positive-set, negative-set, hahn-decomposition, jordan-decomposition-of-measure, total-variation-measure, mutually-singular-measures, absolutely-continuous-measure, radon-nikodym-derivative, lebesgue-decomposition, singular-continuous-measure, conditional-expectation-sigma-algebra]
 figures: [n6-radn-opening, n6-radn-hahn, n6-radn-jordan, n6-radn-singular, n6-radn-ratios, n6-radn-von-neumann, n6-radn-decomposition, n6-radn-conditional, n6-radn-density]
-sources: [jordan1881, radon1913, hahn1921, nikodym1930, kolmogorov1933, vonneumann1940, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]
+sources: [jordan1881, radon1913, hahn1921, nikodym1930, kolmogorov1933, doob1953, vonneumann1940, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]

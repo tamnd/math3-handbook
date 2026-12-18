@@ -13,7 +13,7 @@ If $\mu(A) = 0$, then every measurable subset of $A$ is also $\mu$-null. So for 
 Absolute continuity and mutual singularity are opposites. If $\nu \ll \mu$ and $\nu \perp \mu$, take $E$ with $\mu(E) = 0$ and $\nu(X \setminus E) = 0$. Then $\nu(E) = 0$ too, so $\nu = 0$. @fig:radn-singular shows three measures on $[0, 1]$, each singular to the other two.
 
 ::: figure fig:radn-singular {fig=n6-radn-singular width=0.95}
-The distribution functions $x \mapsto \lambda([0, x])$ of three measures on $[0, 1]$. Left: Lebesgue measure $m$, the line $y = x$. Middle: the point mass $\delta_{1/2}$, a single jump. Right: the Cantor measure $\mu_c$, the Cantor function $c$. Below each graph, a thick line marks a set that carries the whole measure: $[0, 1]$ minus $C \cup \{\frac12\}$, then $\{\frac12\}$, then the Cantor set $C$.
+The distribution functions $x \mapsto \lambda([0, x])$ of three measures on $[0, 1]$. Left: Lebesgue measure $m$, the line $y = x$. Middle: the point mass $\delta_{1/2}$, a single jump. Right: the Cantor measure $\mu_c$, the Cantor function $c$. Below each graph, a thick line or a dot marks a set that carries the whole measure: $[0, 1]$ for $m$, then $\{\frac12\}$, then the Cantor set $C$. The set $C$ is drawn at level 4 of its construction, as 16 intervals. Since $m(C \cup \{\frac12\}) = 0$, the set $[0, 1] \setminus (C \cup \{\frac12\})$ also carries $m$.
 :::
 
 ::: example ex:radn-lebesgue-dirac-cantor (Three singular measures)
@@ -32,6 +32,6 @@ Let $\mu$ be a measure, and let $\nu$ be a signed measure with $\nu \ll \mu$. Fo
 
 ::: check chk:radn-absolute
 1. Is $m$ absolutely continuous with respect to $\delta_0$ on $\mathcal{B}(\mathbb{R})$? Is the counting measure on $\mathcal{B}(\mathbb{R})$ absolutely continuous with respect to $m$?
-2. Let $\nu = f \cdot m$ with $f$ integrable. Show that $\nu \ll m$ and that $\nu \perp \mu_c$.
+2. Let $\nu = f \cdot m$ with $f \ge 0$ integrable. Show that $\nu \ll m$ and that $\nu \perp \mu_c$.
 3. Give a set that carries $\mu_c$ and has Lebesgue measure $0$, and a set that carries $m$ and has $\mu_c$-measure $0$.
 :::

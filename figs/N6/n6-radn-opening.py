@@ -1,8 +1,9 @@
 """N6, Chapter 9, fig:radn-opening. A density that changes sign and its distribution function.
 
-The density f(x) = pi cos(pi x) + 1/2 on [0, 3] is positive on [0, a], [2 - a, 2 + a] and negative on (a, 2 - a),
-(2 + a, 3], where a = arccos(-1/(2 pi)) / pi, about 0.551. Left: f, with the parts where f > 0 shaded in the accent
-and the parts where f < 0 shaded grey. Right: F(x) = sin(pi x) + x/2, the value of nu on [0, x].
+The density f(x) = pi cos(pi x) + 1/2 on [0, 3] is positive on [0, x0], [2 - x0, 2 + x0] and negative on (x0, 2 - x0),
+(2 + x0, 3], where x0 = arccos(-1/(2 pi)) / pi, about 0.551. Left: f, with the parts where f > 0 shaded in the accent
+and the parts where f < 0 shaded grey. Right: F(x) = sin(pi x) + x/2, the value of nu on [0, x],
+with dashed lines at the three zeros of f.
 
 The program checks the zeros of f and checks F against a midpoint sum of f.
 """

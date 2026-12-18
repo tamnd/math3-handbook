@@ -15,7 +15,7 @@ Let $\nu$ be a signed measure on $(X, \mathcal{A})$. There is a positive set $P$
 The pair $(P, N)$ is a **Hahn decomposition** of $\nu$. The proof finds $P$ as a set with the largest value of $\nu$.
 
 ::: proof
-Let $s = \sup \{\nu(A) : A \in \mathcal{A}\}$. Then $s \ge \nu(\emptyset) = 0$, and $s < \infty$ by @exr:radn-hahn-proof. For any $A, B \in \mathcal{A}$, $\nu(A \cup B) \le s$, so
+Let $s = \sup \{\nu(A) : A \in \mathcal{A}\}$. Then $s \ge \nu(\emptyset) = 0$. That $s < \infty$ needs an argument of its own, which @exr:radn-hahn-proof gives. Here we use it. For any $A, B \in \mathcal{A}$, $\nu(A \cup B) \le s$, so
 $$ \nu(A \cap B) = \nu(A) + \nu(B) - \nu(A \cup B) \ge \nu(A) + \nu(B) - s . $$ {#eq:radn-meet}
 Take $A_k \in \mathcal{A}$ with $\nu(A_k) > s - 2^{-k}$. Fix $n$. By @eq:radn-meet and induction on $j \ge n$, $\nu(A_n \cap \dots \cap A_j) \ge s - 2^{-n} - \dots - 2^{-j} > s - 2^{1 - n}$. These sets decrease to $B_n = \bigcap_{k \ge n} A_k$, so continuity from above gives $\nu(B_n) \ge s - 2^{1 - n}$. The sets $B_n$ increase to a set $P$, and continuity from below gives $\nu(P) \ge s$. So $\nu(P) = s$.
 

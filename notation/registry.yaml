@@ -4639,3 +4639,15 @@ symbols:
     meaning: the singular part of \nu in its Lebesgue decomposition
     concept: lebesgue-decomposition
     volume: N6
+  - latex: '\nu_{ac}'
+    meaning: the absolutely continuous part of a measure on \mathbb{R}
+    concept: lebesgue-decomposition
+    volume: N6
+  - latex: '\nu_{sc}'
+    meaning: the singular continuous part of a measure on \mathbb{R}
+    concept: singular-continuous-measure
+    volume: N6
+  - latex: '\nu_{d}'
+    meaning: the atomic part of a measure on \mathbb{R}
+    concept: lebesgue-decomposition
+    volume: N6

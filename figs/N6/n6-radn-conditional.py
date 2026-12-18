@@ -28,7 +28,7 @@ for (a, b), v, want in zip(CELLS, AV, (1.650, 2.044, 1.050, 1.156)):
     assert abs(s - v) < 1e-8 and abs(v - want) < 5e-4, (a, v)
     assert abs(sum(f(a + (b - a) * (i + 0.5) / n) - v for i in range(n)) * (b - a) / n) < 1e-8
 
-ALT = ("A graph on [0, 1] of a wave that rises to about 2.2 near x = 0.27, falls to about 0.8 near x = 0.73 and "
+ALT = ("A graph on [0, 1] of a wave that rises to about 2.3 near x = 0.28, falls to about 0.7 near x = 0.72 and "
        "rises to 2 at x = 1. Dashed lines cut the interval into four cells, and on each cell a flat thick segment "
        "is drawn at the height of the average of the wave on that cell.")
 
