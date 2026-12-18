@@ -4147,3 +4147,44 @@
     vi: [bắn]
   home: A6/04-pid-modules-at-work/04-pidm-critical
   prerequisites: [graph-laplacian]
+# A5 Galois Theory, Chapter 7: Cyclotomic extensions.
+- id: cyclotomic-field
+  term:
+    en: cyclotomic field
+    vi: trường chia đường tròn
+  forms:
+    en: [cyclotomic fields]
+  home: A5/07-cyclotomic/01-cycl-roots
+  prerequisites: [root-of-unity, splitting-field]
+  mathlib: CyclotomicField
+- id: field-cyclotomic-polynomial
+  term:
+    en: cyclotomic polynomial
+    vi: đa thức chia đường tròn
+  forms:
+    en: [cyclotomic polynomials]
+  home: A5/07-cyclotomic/02-cycl-polynomials
+  prerequisites: [primitive-root-of-unity, euler-phi, cyclotomic-field]
+  mathlib: Polynomial.cyclotomic
+- id: gauss-period
+  term:
+    en: Gauss period
+    vi: chu kỳ Gauss
+  forms:
+    en: [Gauss periods]
+  home: A5/07-cyclotomic/05-cycl-periods
+  prerequisites: [cyclotomic-field, galois-group]
+- id: abelian-extension
+  term:
+    en: abelian extension
+    vi: mở rộng abel
+  forms:
+    en: [abelian extensions]
+  home: A5/07-cyclotomic/06-cycl-quadratic
+  prerequisites: [galois-extension, abelian-group]
+- id: kronecker-weber-theorem
+  term:
+    en: Kronecker-Weber theorem
+    vi: định lý Kronecker-Weber
+  home: A5/07-cyclotomic/06-cycl-quadratic
+  prerequisites: [abelian-extension, cyclotomic-field]

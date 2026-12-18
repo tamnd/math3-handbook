@@ -1,0 +1,10 @@
+key: weber1886
+type: article
+authors: [Heinrich Weber]
+title: Theorie der Abel'schen Zahlkörper
+journal: Acta Mathematica
+volume: 8
+year: 1886
+pages: 193-263
+open: false
+note: In German. The first part of a long paper on the number fields with abelian Galois group. Weber gives the first published proof that every such field lies in a cyclotomic field, a proof with a gap at the prime 2 that Hilbert later closed.
