@@ -46,14 +46,14 @@ return (m*sxy - sx*sy) / (m*sxx - sx*sx)
 @fig:chao-box-counting shows the fit for both sets. For the Hénon attractor, $10^6$ points and the boxes of side $2^{-3}$ to $2^{-10}$ give the counts $63, 148, 349, 833, 1930, 4548, 10551, 25457$ and the slope $1.23$.
 
 ::: figure fig:chao-box-counting {fig=n10-chao-box-counting panels=1 width=0.8}
-$\log N(\varepsilon)$ against $\log(1/\varepsilon)$. Lower row: the Cantor set, from the left ends of the $2^{14}$ intervals of its $14$th stage, with the triadic boxes of side $3^{-k}$ for $k = 1, \ldots, 8$. The counts are $2^k$, on a line of slope $0.6309$. Upper row: the Hénon attractor, from $10^6$ points, with the boxes of side $2^{-k}$ for $k = 3, \ldots, 10$; the fitted slope is $1.23$.
+$\log N(\varepsilon)$ against $\log(1/\varepsilon)$. Lower line: the Cantor set, from the left ends of the $2^{14}$ intervals of its $14$th stage, with the triadic boxes of side $3^{-k}$ for $k = 1, \ldots, 8$. The counts are $2^k$, on a line of slope $0.6309$. Upper line: the Hénon attractor, from $10^6$ points, with the boxes of side $2^{-k}$ for $k = 3, \ldots, 10$; the fitted slope is $1.23$.
 :::
 
 ::: pitfall pit:chao-box-range
-A finite set of points has the box-counting dimension $0$. The fit only means something over a range of sizes where the boxes are large compared with the spacing of the points and small compared with the set. With $10^6$ points, boxes of side $2^{-12}$ would already count many cells that the orbit has not yet visited, and the slope would fall.
+A finite set of points has the box-counting dimension $0$. The fit only means something over a range of sizes where the boxes are large compared with the spacing of the points and small compared with the set. With $10^6$ points, the counts grow by the factors $2.1$ and $1.7$ from the side $2^{-12}$ to $2^{-13}$ and on to $2^{-14}$, not by $2^{1.23} = 2.3$. The orbit has not yet visited many cells that the attractor meets, and the slope falls.
 :::
 
-Kaplan and Yorke proposed a dimension computed from the Lyapunov exponents [@kaplan1979]. Let $\lambda_1 \ge \cdots \ge \lambda_d$, and let $j$ be the largest index with $\lambda_1 + \cdots + \lambda_j \ge 0$. Then
+Kaplan and Yorke proposed a dimension computed from the Lyapunov exponents [@kaplan1979]. Let $\lambda_1 \ge \cdots \ge \lambda_d$, and let $j$ be the largest index with $\lambda_1 + \cdots + \lambda_j \ge 0$. If $j = d$, then $D_{KY} = d$. Otherwise
 $$ D_{KY} = j + \frac{\lambda_1 + \cdots + \lambda_j}{|\lambda_{j+1}|} . $$ {#eq:chao-kaplan-yorke}
 The reason in the plane is as follows. A small square of side $\varepsilon$ on the attractor becomes after $n$ steps a thin strip of length $e^{n\lambda_1} \varepsilon$ and width $e^{n\lambda_2} \varepsilon$. The attractor is invariant, so its cover by $N(\varepsilon)$ squares becomes a cover by strips, and so by $N(\varepsilon) e^{n(\lambda_1 - \lambda_2)}$ boxes of side $e^{n\lambda_2} \varepsilon$. If $N(\varepsilon) \approx \varepsilon^{-D}$, comparing the counts gives $D = 1 + \lambda_1/|\lambda_2|$. For the Hénon attractor $D_{KY} = 1 + 0.4195/1.6235 = 1.258$, near the box count. For the Lorenz attractor $D_{KY} = 2 + 0.908/14.57 = 2.06$: the attractor is nearly a surface. The function `KaplanYorke` computes @eq:chao-kaplan-yorke.
 

@@ -29,13 +29,13 @@ which is negative outside the ellipsoid $E = \{ \sigma x^2 + y^2 + \beta (z - \f
 For the standard values the volume shrinks by the factor $e^{-41/3}$ in each unit of time, and yet @fig:chao-opening shows a positive exponent on $\Lambda$. The set is flat in one direction and stretched in another. Lorenz found a way to see the stretching in one variable. He recorded the successive maxima $z_1, z_2, \ldots$ of $z(t)$ along a solution and plotted $z_{n+1}$ against $z_n$. @fig:chao-lorenz-map shows the result: the points lie on a thin curve, the graph of a map like the tent map.
 
 ::: figure fig:chao-lorenz-map {fig=n10-chao-lorenz-map panels=1 width=0.55}
-The Lorenz map: $400$ pairs $(z_n, z_{n+1})$ of successive maxima of $z(t)$ on the solution from $(1, 1, 1)$, after $t = 20$. The points lie on a thin curve with its peak near $(38.6, 46.3)$, between the values $31.1$ and $46.3$. Lines fitted to its two sides have the slopes $1.48$ and $-1.51$. The diagonal is dashed.
+The Lorenz map: the first $400$ of the $800$ pairs $(z_n, z_{n+1})$ of successive maxima of $z(t)$ on the solution from $(1, 1, 1)$ for $20 < t \le 620$. All $800$ pairs lie on a thin curve with its peak near $(38.6, 46.3)$, between the values $31.1$ and $46.3$. Lines fitted to its two sides have the slopes $1.48$ and $-1.51$. The diagonal is dashed.
 :::
 
-Both sides of the curve are steeper than $1$. So, like the tent map, the Lorenz map stretches every small interval, and all its cycles repel. Lorenz used this to argue that the solutions on the attractor are not periodic [@lorenz1963]. The argument is not a proof: the curve has a small width, and the map is defined only by the computation. It took forty years to make it rigorous.
+Both sides of the curve are steeper than $1$. So, like the tent map, the Lorenz map stretches every small interval, and all its cycles repel. Lorenz used this to argue that the solutions on the attractor are not periodic [@lorenz1963]. The argument is not a proof: the curve has a small width, and the map is defined only by the computation. It took nearly forty years to make it rigorous.
 
 ::: theorem thm:chao-tucker (Tucker)
-For $\sigma = 10$, $\rho = 28$ and $\beta = \frac83$, the attracting set of the Lorenz system contains the origin and a dense orbit, and the system has sensitive dependence on initial conditions on it. The same holds for all parameters close to these.
+Let $\sigma = 10$, $\rho = 28$ and $\beta = \frac83$. The Lorenz system has a trapping region that contains the origin but not the equilibria $C_\pm$. Its attracting set contains a dense orbit, and the system has sensitive dependence on initial conditions on it. The same holds for all parameters close to these.
 :::
 
 Tucker's proof [@tucker2002] uses a computer to follow sets of solutions with rigorous bounds on all errors, and a normal form near the origin, where the computer cannot follow the solutions. It answered the fourteenth of the problems that Smale posed for the new century.

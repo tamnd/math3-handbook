@@ -67,7 +67,7 @@ A faster method for the logistic family uses the kneading sequence of @def:logi-
 The topological entropy $h(f_\mu)$ for $3.4 \le \mu \le 4$, from $400$ terms of the kneading series at $301$ parameters. It is $0$ up to $\mu_\infty = 3.5699$, the limit of the cascade, and then it grows to $\log 2$ at $\mu = 4$. It is flat at $\log \frac{1 + \sqrt5}{2}$ across the window of period three, which opens at $1 + \sqrt8$. At $\mu = 3.7, 3.83, 3.9$ and $4$ the lap numbers agree with it to $10^{-3}$.
 :::
 
-The entropy never decreases as $\mu$ grows, by @thm:logi-monotone-kneading. It is $0$ exactly up to $\mu_\infty$, where the periods are powers of $2$. This is a case of a general theorem, stated here without proof. A continuous map of an interval has positive entropy if and only if it has a periodic point whose prime period is not a power of $2$ [@demelo1993]. By @thm:logi-sharkovskii, such a map has points of the period $2^k \cdot 3$ for every large $k$.
+The entropy never decreases as $\mu$ grows. The kneading sequence does not decrease (@thm:logi-monotone-kneading), and the entropy is a monotone function of it [@milnor1988]. It is $0$ exactly up to $\mu_\infty$, where the periods are powers of $2$. This is a case of a general theorem, stated here without proof. A continuous map of an interval has positive entropy if and only if it has a periodic point whose prime period is not a power of $2$ [@demelo1993]. By @thm:logi-sharkovskii, such a map has points of the period $2^k \cdot 3$ for every large $k$.
 
 ::: check chk:chao-interval-entropy
 1. Find $\ell(f^n)$ for $f(x) = x^2$ and for $f(x) = 1 - x$ on $[0, 1]$, and the entropy of each.

@@ -85,7 +85,7 @@ title: Solutions
 ::: solution exr:chao-two-cycle-exponent
 1. The exponent of a $2$-cycle is $\frac12 \log |(f^2)'(q_1)|$, and $(f^2)'(q_1) = 5 - (\mu - 1)^2 = 4 + 2\mu - \mu^2$.
 2. The multiplier is $1$ at $\mu = 3$ and $-1$ at $\mu = 1 + \sqrt6$, so the exponent is $0$ there. It is $-\infty$ where the multiplier is $0$, at $\mu = 1 + \sqrt5$.
-3. In the figure the exponent rises from $0$ at $\mu = 3$ to a downward spike at $3.236$ and back to $0$ at $3.449$.
+3. In the figure the exponent falls from $0$ at $\mu = 3$ to a downward spike at $3.236$ and rises back to $0$ at $3.449$.
 :::
 
 ::: solution exr:chao-middle-half
@@ -107,7 +107,7 @@ title: Solutions
 
 ::: solution exr:chao-lyapunov-compute
 1. From $(0, 0)$ after $1000$ steps the first exponent is $0.4083, 0.4267, 0.4180, 0.4195$ for $n = 10^3, \ldots, 10^6$. It settles slowly, like $n^{-1/2}$, the rate of a random average. The sum differs from $\log 0.3$ only by rounding, below $10^{-13}$, by @exr:chao-henon-basics.
-2. With $h = 0.01$ and $T = 1000$: $0.9053, -0.0008, -14.571$. With $h = 0.005$: $0.9019, -0.0012, -14.567$ for $T = 1000$ and $0.9080, -0.0001, -14.5745$ for $T = 4000$. Only the first decimal of $\lambda_1$ and two of $\lambda_3$ are stable. The sum is $-13.6667 = -\frac{41}{3}$ to $10^{-5}$, much better, since the error of the sum comes only from the Runge-Kutta step.
+2. With $h = 0.01$ and $T = 1000$: $0.9053, -0.0008, -14.571$. With $h = 0.005$: $0.9019, -0.0012, -14.567$ for $T = 1000$ and $0.9080, -0.0001, -14.5745$ for $T = 4000$. Only the first decimal of $\lambda_1$ and two of $\lambda_3$ are stable. The sum is $-\frac{41}{3} = -13.6667$ to $10^{-5}$ with $h = 0.005$ and to $2 \cdot 10^{-4}$ with $h = 0.01$, much better, since the error of the sum comes only from the Runge-Kutta step.
 3. $D_{KY} = 1.258$ for the Hénon map and $2.062$ for the Lorenz system. The box count $1.23$ is lower than $1.258$. Box counts approach their limit slowly, and @eq:chao-kaplan-yorke is a conjecture for this attractor.
 :::
 
@@ -153,13 +153,13 @@ The file was checked against Mathlib. `HasDerivAt.iterate` needs a fixed point, 
 
 ::: solution exr:chao-entropy-power
 1. Fix $m$ and write $n = qm + r$ with $0 \le r < m$. Then $a_n \le q a_m + a_r$ (with $a_0 = 0$), and $\limsup a_n/n \le a_m/m$. Taking the infimum over $m$ gives $\limsup a_n / n \le \inf a_m/m \le \liminf a_n/n$.
-2. Write $g = f^k$, with the metrics $d^g_n$ and $d^f_n$. Since $d^g_n \le d^f_{nk}$, an $(n, \varepsilon)$-separated set of $g$ is $(nk, \varepsilon)$-separated for $f$, so $h(g) \le k h(f)$. Conversely, by uniform continuity there is an $\eta$ with $d(f^i x, f^i y) < \varepsilon$ for $i < k$ when $d(x, y) < \eta$. Then an $(n, \eta)$-spanning set of $g$ is $(nk, \varepsilon)$-spanning for $f$, and $k h(f, \varepsilon) \le h(g, \eta) \le h(g)$.
+2. Write $g = f^k$, with the metrics $d^g_n$ and $d^f_n$. Since $d^g_n \le d^f_{nk}$, an $(n, \varepsilon)$-separated set of $g$ is $(nk, \varepsilon)$-separated for $f$, so $h(g) \le k h(f)$. Conversely, by uniform continuity there is an $\eta$ with $d(f^i x, f^i y) < \varepsilon$ for $i < k$ when $d(x, y) < \eta$. Then an $(n, \eta)$-spanning set of $g$ is $(nk, \varepsilon)$-spanning for $f$. With @eq:chao-r-s, $s_f(nk, 2\varepsilon) \le r_f(nk, \varepsilon) \le r_g(n, \eta) \le s_g(n, \eta)$, so $k h(f, 2\varepsilon) \le h(g, \eta) \le h(g)$.
 3. $h(f_\mu^2) = 2 h(f_\mu)$ is a case of part 2, and $h(L^3) = 3 \log 2$.
 :::
 
 ::: solution exr:chao-doubling-shadowing
 1. Choose lifts as in @thm:chao-shadowing and let $e_k = 0$ for $k \ge N$. Then $2u_k - e_k = \sum_{j \ge 1} 2^{-j} e_{k+j} = u_{k+1}$, so $\tilde x_k = \tilde y_k + u_k$ satisfies $\tilde x_{k+1} = 2 \tilde x_k$, and $|u_k| \le \delta \sum_{j \ge 0} 2^{-(j+1)} = \delta$.
-2. For a finite pseudo-orbit, the points within $2^{-N} \delta$ of a shadowing point $x_0$ stay within $\delta$ of its orbit for $N$ steps. So they all $2\delta$-shadow the pseudo-orbit, and the shadowing point is not unique. For $k \ge 0$, two shadowing points stay within $2\delta < \frac14$ of each other for ever, and $D$ doubles such distances, so they agree.
+2. For a finite pseudo-orbit the shadow of part 1 has $|u_k| \le (1 - 2^{k-N}) \delta$, since $e_j = 0$ for $j \ge N$. A point within $2^{-N} \delta$ of $x_0$ moves at most $2^{k-N} \delta$ further from $y_k$ by the step $k \le N$. So it also $\delta$-shadows the pseudo-orbit, and the shadowing point is not unique. For $k \ge 0$, two shadowing points stay within $2\delta < \frac14$ of each other for ever, and $D$ doubles such distances, so they agree.
 3. Doubling a binary floating point number and dropping the integer part is exact. So the program computes the true orbit of the stored number, a dyadic rational, which reaches $0$ after as many steps as it has binary digits. This orbit shadows itself, and it is not typical.
 :::
 
@@ -177,6 +177,6 @@ The file was checked against Mathlib. `HasDerivAt.iterate` needs a fixed point, 
 
 ::: solution exr:chao-lorenz-paper
 1. Let $x_0, \ldots, x_{p-1}$ be a cycle. By the chain rule with one-sided derivatives at the corners, $|(g^p)'| > 1$ on each side of $x_0$, so nearby points move away, and the cycle repels. Every cycle of the Lorenz map then repels, which suggests that the solutions on the attractor are not periodic, as Lorenz argued.
-2. From $(1, 1, 1)$ the Euler method differs from the Runge-Kutta solution by more than $1$ already at $t = 0.23$, in the fast first swing. The method of Heun, of order two like Lorenz's, stays within $1$ up to $t = 10.5$. Each step makes an error, and the errors grow like perturbations of the start, at the rate $\lambda_1$.
+2. From $(1, 1, 1)$ the coordinate $x$ of the Euler solution differs from that of the Runge-Kutta solution by more than $1$ already at $t = 0.23$, in the fast first swing. The method of Heun, of order two like Lorenz's, stays within $1$ up to $t = 10.5$. Each step makes an error, and the errors grow like perturbations of the start, at the rate $\lambda_1$.
 3. A computed solution is a pseudo-orbit of the time-$0.01$ map with small errors. If shadowing held, it would be close to a true solution, and the shape of the attractor would be right. The Lorenz attractor contains the equilibrium at the origin and is not a hyperbolic set, so @thm:chao-shadowing and Bowen's lemma do not apply directly.
 :::

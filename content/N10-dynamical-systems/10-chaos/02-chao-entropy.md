@@ -34,13 +34,13 @@ On the circle with $d(x, y) = \min(|x - y|, 1 - |x - y|)$, the doubling map doub
 The entropy depends only on the topology. The reason is that it does not grow under a semiconjugacy, and a different metric with the same topology gives a conjugacy, the identity map.
 
 ::: theorem thm:chao-entropy-conjugacy (Entropy and semiconjugacy)
-Let $f \colon X \to X$ and $g \colon Y \to Y$ be continuous maps of compact metric spaces, and let $h$ be a semiconjugacy from $f$ to $g$. Then $h(g) \le h(f)$. If $h$ is a conjugacy, then $h(g) = h(f)$.
+Let $f \colon X \to X$ and $g \colon Y \to Y$ be continuous maps of compact metric spaces, and let $\varphi$ be a semiconjugacy from $f$ to $g$. Then $h(g) \le h(f)$. If $\varphi$ is a conjugacy, then $h(g) = h(f)$.
 :::
 
 ::: proof
-Let $\varepsilon > 0$. The map $h$ is uniformly continuous, so there is an $\eta > 0$ with $d(h(x), h(x')) < \varepsilon$ whenever $d(x, x') < \eta$. Let $F$ be an $(n, \eta)$-spanning set for $f$. Each $y \in Y$ is $h(x)$ for some $x$, and there is an $x' \in F$ with $d(f^i x, f^i x') < \eta$ for $i < n$. Then
-$$ d(g^i(h(x)), g^i(h(x'))) = d(h(f^i x), h(f^i x')) < \varepsilon \qquad (0 \le i < n) . $$
-So $h(F)$ is $(n, \varepsilon)$-spanning for $g$, and $r_g(n, \varepsilon) \le r_f(n, \eta)$. This gives $h(g, \varepsilon) \le h(f, \eta) \le h(f)$ for each $\varepsilon$. For a conjugacy, apply the same to $h^{-1}$.
+Let $\varepsilon > 0$. The map $\varphi$ is uniformly continuous, so there is an $\eta > 0$ with $d(\varphi(x), \varphi(x')) < \varepsilon$ whenever $d(x, x') < \eta$. Let $F$ be an $(n, \eta)$-spanning set for $f$. Each $y \in Y$ is $\varphi(x)$ for some $x$, and there is an $x' \in F$ with $d(f^i x, f^i x') < \eta$ for $i < n$. Then
+$$ d(g^i(\varphi(x)), g^i(\varphi(x'))) = d(\varphi(f^i x), \varphi(f^i x')) < \varepsilon \qquad (0 \le i < n) . $$
+So $\varphi(F)$ is $(n, \varepsilon)$-spanning for $g$, and $r_g(n, \varepsilon) \le r_f(n, \eta)$. With @eq:chao-r-s this gives $s_g(n, 2\varepsilon) \le r_g(n, \varepsilon) \le r_f(n, \eta) \le s_f(n, \eta)$, so $h(g, 2\varepsilon) \le h(f, \eta) \le h(f)$ for each $\varepsilon$. For a conjugacy, apply the same to $\varphi^{-1}$.
 :::
 
 So the logistic map $L$ has the entropy of the tent map, by @prop:orb-tent-logistic. Isometries are at the other extreme.

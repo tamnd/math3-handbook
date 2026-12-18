@@ -17,7 +17,7 @@ Let $f_A$ be the cat map on $T^2$ with the distance of @prop:sst-expansive, and 
 ::: proof
 Choose a lift $\tilde y_0 \in \mathbb{R}^2$ of $y_0$, and then lifts $\tilde y_{k+1}$ one by one with $\tilde y_{k+1} = A \tilde y_k + e_k$, where $|e_k| = d(f_A(y_k), y_{k+1}) \le \delta$. For a pseudo-orbit indexed by $\mathbb{Z}$, choose the lifts backwards from $\tilde y_0$ in the same way. For a finite one, let $e_k = 0$ for $k < 0$ and $k \ge N$ and extend the sequence by $\tilde y_{k+1} = A \tilde y_k$. We look for a true orbit $\tilde x_k = \tilde y_k + u_k$ with $\tilde x_{k+1} = A \tilde x_k$, that is,
 $$ u_{k+1} = A u_k - e_k . $$ {#eq:chao-shadow-u}
-Write $u_k = u_k^u e_u + u_k^s e_s$, and similarly for $e_k$. Then @eq:chao-shadow-u splits into $u^u_{k+1} = \lambda u^u_k - e^u_k$ and $u^s_{k+1} = \lambda^{-1} u^s_k - e^s_k$. The unstable part is solved forwards and the stable part backwards:
+Write $u_k = u_k^u e_u + u_k^s e_s$, and similarly for $e_k$. Then @eq:chao-shadow-u splits into $u^u_{k+1} = \lambda u^u_k - e^u_k$ and $u^s_{k+1} = \lambda^{-1} u^s_k - e^s_k$. The unstable part is solved backwards in time, from the later errors, and the stable part forwards, from the earlier ones:
 $$ u^u_k = \sum_{j \ge 0} \lambda^{-(j+1)} e^u_{k+j} , \qquad u^s_k = -\sum_{j \ge 1} \lambda^{-(j-1)} e^s_{k-j} . $$ {#eq:chao-shadow-series}
 Both series converge, and substituting them checks @eq:chao-shadow-u. Since $|e^u_k|, |e^s_k| \le \delta$,
 $$ |u^u_k| \le \frac{\delta}{\lambda - 1} , \qquad |u^s_k| \le \frac{\lambda \delta}{\lambda - 1} , \qquad |u_k| \le \frac{\sqrt{1 + \lambda^2}}{\lambda - 1} \, \delta = \sqrt3 \, \delta , $$
@@ -41,5 +41,5 @@ Shadowing says that a computed orbit is close to a true orbit. It does not say t
 ::: check chk:chao-shadowing
 1. Check that the series @eq:chao-shadow-series satisfy $u^u_{k+1} = \lambda u^u_k - e^u_k$ and $u^s_{k+1} = \lambda^{-1} u^s_k - e^s_k$.
 2. A $\delta$-pseudo-orbit of the cat map has $e_k = \delta e_u$ for all $k$. Find the shadowing orbit and $|u_k|$.
-3. Why does the proof solve the unstable part forwards and not backwards?
+3. Why does the proof solve the unstable part backwards in time and not forwards?
 :::
