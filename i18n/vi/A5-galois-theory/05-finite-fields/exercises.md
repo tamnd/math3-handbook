@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/05-finite-fields/exercises.md
-source_hash: ""
+source_hash: "a2f9bd7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,10 @@ Một đa thức bất khả quy monic $f$ bậc $n$ trên $\mathbb{F}_2$ là ng
 ::: exercise exr:ffld-lean-generator {level=2 lean=true}
 Chứng minh trong Lean rằng 3 sinh ra $\mathbb{F}_7^\times$, theo dạng của @prop:ffld-generators: $3^6 = 1$, trong khi $3^{6/2} \neq 1$ và $3^{6/3} \neq 1$. Trong `ZMod 7`, tactic `decide` có thể kiểm tra từng lũy thừa.
 
-@@CODE@@
+```lean
+example : (3 : ZMod 7) ^ 6 = 1 ∧ (3 : ZMod 7) ^ 2 ≠ 1 ∧ (3 : ZMod 7) ^ 3 ≠ 1 := by
+  sorry
+```
 :::
 
 ::: exercise exr:ffld-wilson {level=3}

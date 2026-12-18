@@ -1,7 +1,7 @@
 ---
 title: Các trường con
 source: content/A5-galois-theory/05-finite-fields/04-ffld-subfields.md
-source_hash: ""
+source_hash: "177413a0"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Trường hữu hạn
 source: content/A5-galois-theory/05-finite-fields/index.md
-source_hash: ""
+source_hash: "00a4c1a3"
 translator: agent
 reviewed_by: ""
 ---

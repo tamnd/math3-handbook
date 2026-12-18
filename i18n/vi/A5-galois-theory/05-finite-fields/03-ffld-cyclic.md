@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhân
 source: content/A5-galois-theory/05-finite-fields/03-ffld-cyclic.md
-source_hash: ""
+source_hash: "eb41103c"
 translator: agent
 reviewed_by: ""
 ---

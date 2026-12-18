@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/05-finite-fields/summary.md
-source_hash: ""
+source_hash: "0503e1e7"
 translator: agent
 reviewed_by: ""
 ---

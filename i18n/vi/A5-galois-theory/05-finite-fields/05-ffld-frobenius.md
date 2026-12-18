@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu Frobenius
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: ""
+source_hash: "638181b4"
 translator: agent
 reviewed_by: ""
 ---

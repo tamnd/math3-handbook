@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/A5-galois-theory/05-finite-fields/02-ffld-exist.md
-source_hash: ""
+source_hash: "8f3e291d"
 translator: agent
 reviewed_by: ""
 ---

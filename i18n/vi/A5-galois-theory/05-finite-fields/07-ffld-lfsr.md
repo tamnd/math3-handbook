@@ -1,7 +1,7 @@
 ---
 title: Thanh ghi dịch và trường có 256 phần tử
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: ""
+source_hash: "78103825"
 translator: agent
 reviewed_by: ""
 ---

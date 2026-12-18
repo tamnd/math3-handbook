@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A5-galois-theory/05-finite-fields/notes.md
-source_hash: ""
+source_hash: "5e184596"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bất khả quy
 source: content/A5-galois-theory/05-finite-fields/06-ffld-irreducible.md
-source_hash: ""
+source_hash: "953ca67c"
 translator: agent
 reviewed_by: ""
 ---

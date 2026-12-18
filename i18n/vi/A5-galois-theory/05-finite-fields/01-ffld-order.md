@@ -1,7 +1,7 @@
 ---
 title: Các trường có p^n phần tử
 source: content/A5-galois-theory/05-finite-fields/01-ffld-order.md
-source_hash: ""
+source_hash: "07ad26d1"
 translator: agent
 reviewed_by: ""
 ---
