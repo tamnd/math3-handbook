@@ -1,5 +1,5 @@
 title: "The untyped λ-calculus"
-budget: 24
+budget: 32
 concepts: [pure-lambda-term, capture-avoiding-substitution, de-bruijn-index, eta-reduction, beta-eta-conversion, weakly-normalizing, strongly-normalizing, diamond-property, confluent-relation, complete-development]
 figures: [f7-ulc-opening, f7-ulc-tree, f7-ulc-capture, f7-ulc-de-bruijn, f7-ulc-omega, f7-ulc-diamond, f7-ulc-development, f7-ulc-triangle, f7-ulc-strategies]
 sources: [church1932, church1936a, church1941, churchrosser1936, kleenerosser1935, turing1937, curry1958, debruijn1972, takahashi1995, barendregt1984, hindley2008, demoura2021, mathlib2026]

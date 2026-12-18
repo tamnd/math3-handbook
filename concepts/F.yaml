@@ -3937,3 +3937,63 @@
     en: [Church's thesis, Turing's thesis]
   home: F5/04-partial-recursive/06-murec-church-turing
   prerequisites: [algorithm, computable-function, turing-computable, partial-recursive-function]
+- id: simple-type
+  term:
+    en: simple type
+    vi: kiểu đơn
+  forms:
+    en: [simple types]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [function-type]
+- id: typing-context
+  term:
+    en: typing context
+    vi: ngữ cảnh định kiểu
+  forms:
+    en: [typing contexts]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [simple-type]
+- id: typing-judgement
+  term:
+    en: typing judgement
+    vi: phán đoán định kiểu
+  forms:
+    en: [typing judgements]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [typing-context, pure-lambda-term]
+- id: simply-typed-lambda-calculus
+  term:
+    en: simply typed λ-calculus
+    vi: λ-phép tính định kiểu đơn
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [typing-judgement, natural-deduction]
+- id: subject-reduction
+  term:
+    en: subject reduction
+    vi: tính bảo toàn kiểu qua rút gọn
+  home: F7/02-simple-types/03-stlc-properties
+  prerequisites: [simply-typed-lambda-calculus, capture-avoiding-substitution]
+- id: unifier
+  term:
+    en: unifier
+    vi: phép hợp nhất
+  forms:
+    en: [unifiers]
+  home: F7/02-simple-types/04-stlc-inference
+  prerequisites: [simple-type]
+- id: principal-type
+  term:
+    en: principal type
+    vi: kiểu chính
+  forms:
+    en: [principal types]
+  home: F7/02-simple-types/04-stlc-inference
+  prerequisites: [unifier, simply-typed-lambda-calculus]
+- id: tait-reducibility
+  term:
+    en: reducible term
+    vi: hạng thức khả quy
+  forms:
+    en: [reducible terms]
+  home: F7/02-simple-types/06-stlc-tait
+  prerequisites: [strongly-normalizing, simply-typed-lambda-calculus]

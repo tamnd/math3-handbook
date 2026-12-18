@@ -783,6 +783,8 @@ symbols:
         scope: A4/05-polynomial-rings
       - meaning: the reduction modulo a prime p of a polynomial f with integer coefficients, as \overline{f}
         scope: A4/06-irreducibility
+      - meaning: an algebraic closure of a field K, as \overline{K}
+        scope: A5/11-algebraic-closure
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1078,6 +1080,8 @@ symbols:
         meaning: the standard normal density, e^(-x^2/2) divided by the square root of 2 pi
       - scope: S22
         meaning: the height of the standard normal curve at z
+      - scope: N6/13-hausdorff
+        meaning: the sum of the powers r_i^s of the ratios of a family of similarities
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -1612,6 +1616,8 @@ symbols:
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
         scope: S21
+      - meaning: the set of the type equations of a pure term M
+        scope: F7/02-simple-types
       - scope: G2
         meaning: the Euclidean group of the plane, as E(2)
   - latex: '\delta(.)'
@@ -2053,6 +2059,8 @@ symbols:
         meaning: the number of the positive divisors of n
       - scope: N6/06-convergence-theorems
         meaning: the tail function of a family of functions at the level M
+      - scope: F7/02-simple-types
+        meaning: the type with type variables of a pure term M, from which its type equations start
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -2230,6 +2238,9 @@ symbols:
     meaning: the dimension of a space over a given field
     concept: dimension
     volume: A2
+    local:
+      - scope: N6/13-hausdorff
+        meaning: the Hausdorff dimension dim_H E and the box-counting dimension dim_B E of a set E
   - latex: '\operatorname{Hom}(., .)'
     meaning: the space of linear maps from one space to another
     concept: hom-space
@@ -2910,6 +2921,9 @@ symbols:
     meaning: the Lindenbaum algebra of the formulas in a set of variables, modulo logical equivalence
     concept: lindenbaum-algebra
     volume: F2
+    local:
+      - meaning: the Lie derivative along a vector field, as L_X
+        scope: G4
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -3296,6 +3310,8 @@ symbols:
         meaning: the field norm of β, the determinant of multiplication by β
       - scope: A5/08-radicals
         meaning: the field norm of β, the determinant of multiplication by β
+      - scope: N6/13-hausdorff
+        meaning: the number N_delta(E) of the grid cubes of side delta that meet a set E
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -4057,6 +4073,11 @@ symbols:
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
     volume: A5
+  # A5 Galois Theory, Chapter 11
+  - latex: '\operatorname{trdeg}_{.} .'
+    meaning: the transcendence degree of an extension L/K, as trdeg_K L, the size of a transcendence basis
+    concept: transcendence-degree
+    volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
@@ -4183,6 +4204,23 @@ symbols:
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
     volume: F7
+  # F7 Type Theory, Chapter 2
+  - latex: 'o'
+    meaning: a base type of the simply typed λ-calculus, with o', o'' for others
+    concept: simple-type
+    volume: F7
+  - latex: 'N_A'
+    meaning: the type (A → A) → A → A of the Church numerals at the type A, with N for N_o
+    concept: simply-typed-lambda-calculus
+    volume: F7
+  - latex: '\mathrm{Red}_A'
+    meaning: the set of the reducible terms of the type A
+    concept: tait-reducibility
+    volume: F7
+  - latex: '\overline{n}_A'
+    meaning: the Church numeral of n at the type A, of the type N_A
+    concept: simply-typed-lambda-calculus
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module
@@ -4265,6 +4303,35 @@ symbols:
     volume: N6
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
+    volume: N6
+  # N6 Measure, Chapter 13
+  - latex: '\operatorname{dist}(., .)'
+    meaning: the distance between two sets A and B of a metric space, the infimum of d(a, b) over a in A and b in B
+    concept: metric-outer-measure
+    volume: N6
+  - latex: '\mathcal{H}^{.}'
+    meaning: the s-dimensional Hausdorff measure on a metric space
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\mathcal{H}^{.}_{.}'
+    meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\alpha_n'
+    meaning: the volume pi^(n/2)/Gamma(n/2 + 1) of the unit ball of the Euclidean space R^n
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\kappa_n'
+    meaning: the constant with H^n = kappa_n m_n on the Borel sets of the Euclidean space R^n, equal to 2^n/alpha_n
+    concept: hausdorff-measure
+    volume: N6
+  - latex: '\underline{\dim}_B .'
+    meaning: the lower box-counting dimension of a bounded set
+    concept: upper-box-counting-dimension
+    volume: N6
+  - latex: '\overline{\dim}_B .'
+    meaning: the upper box-counting dimension of a bounded set
+    concept: upper-box-counting-dimension
     volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'
@@ -4481,6 +4548,55 @@ symbols:
   - latex: '[X, Y]'
     meaning: the Lie bracket of the vector fields X and Y
     concept: lie-bracket-vector-fields
+    volume: G4
+  # G4 Manifolds, Chapter 7
+  - latex: '\mathfrak{X}^*(M)'
+    meaning: the vector space of the smooth covector fields on a manifold M
+    concept: covector-field
+    volume: G4
+  - latex: 'T^k(V^*)'
+    meaning: the vector space of the covariant k-tensors on a vector space V
+    concept: covariant-tensor
+    volume: G4
+  - latex: 'T^kT^*M'
+    meaning: the bundle of the covariant k-tensors on the tangent spaces of a manifold M
+    concept: tensor-bundle
+    volume: G4
+  - latex: 'F^*A'
+    meaning: the pullback of a covariant tensor field A by a smooth map F
+    concept: tensor-field
+    volume: G4
+  - latex: '\langle ., . \rangle_g'
+    meaning: the inner product of a Riemannian metric g on a tangent space
+    concept: riemannian-metric
+    volume: G4
+  - latex: '\lvert . \rvert_g'
+    meaning: the length of a tangent vector in a Riemannian metric g
+    concept: riemannian-metric
+    volume: G4
+  - latex: 'v^\flat'
+    meaning: the covector g(v, .) obtained by lowering a tangent vector v with a metric g
+    concept: musical-isomorphism
+    volume: G4
+  - latex: '\omega^\sharp'
+    meaning: the tangent vector obtained by raising a covector omega with a metric g
+    concept: musical-isomorphism
+    volume: G4
+  - latex: '\operatorname{grad} f'
+    meaning: the gradient of a function f on a Riemannian manifold, the field (df)^sharp
+    concept: riemannian-gradient
+    volume: G4
+  - latex: 'L_g(\gamma)'
+    meaning: the length of a piecewise smooth curve gamma in a Riemannian metric g
+    concept: riemannian-distance
+    volume: G4
+  - latex: 'd_g(., .)'
+    meaning: the Riemannian distance of a metric g, the infimum of the lengths of curves
+    concept: riemannian-distance
+    volume: G4
+  - latex: '\theta_t^*'
+    meaning: the pullback of tensor fields by the flow of a vector field at the time t
+    concept: lie-derivative
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'

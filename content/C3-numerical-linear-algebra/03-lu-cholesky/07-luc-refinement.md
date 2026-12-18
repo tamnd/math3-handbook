@@ -58,7 +58,7 @@ The test `TestRefine` builds three matrices of order 100 as $A = H_1 \Sigma H_2$
 In the first two runs each step gains a factor of about $2 \cdot 10^{-6}$ and about $2 \cdot 10^{-4}$. Both are smaller than $u_f \kappa_2(A)$, as the bound of the theorem allows. LU with partial pivoting in double precision gives the errors $1.7 \cdot 10^{-15}$ and $6.7 \cdot 10^{-12}$ on the same systems, so refinement reaches the accuracy of double precision at the cost of a factorization in single precision. In the third run the hypothesis $\eta < \frac{1}{2}$ fails, and the theorem promises nothing. LU in double precision gives the error $1.5 \cdot 10^{-7}$ there.
 
 ::: figure fig:luc-refinement {fig=c3-luc-refinement width=0.85}
-The relative error of refinement with LU in single precision and the residual in double precision, against the step $k$. The matrices have order 100 and $\kappa_2 = 10^{2}$ (accent), $10^{6}$ (black) and $10^{10}$ (grey), and the errors are on a scale of powers of ten.  The dashed line is the unit roundoff $u$ of double precision.
+The relative error of refinement with LU in single precision and the residual in double precision, against the step $k$. The matrices have order 100 and $\kappa_2 = 10^{2}$ (accent), $10^{6}$ (black) and $10^{10}$ (grey), and the errors are on a scale of powers of ten. The dashed line is the unit roundoff $u$ of double precision.
 :::
 
 For matrices beyond $1/u_f$ there is a better use of the low precision factors. Instead of a solve with $L U$, one solves the equation for the correction with GMRES, preconditioned by $L U$. Refinement then converges for much larger $\kappa(A)$, as Carson and Higham showed with three precisions [@carsonhigham2018]. Chapter 11 returns to it after GMRES has been analysed.

@@ -1,0 +1,13 @@
+key: tait1967
+type: article
+authors: [W. W. Tait]
+last_names: [Tait]
+title: Intensional interpretations of functionals of finite type I
+venue: Journal of Symbolic Logic
+volume: 32
+issue: 2
+pages: 198-212
+year: 1967
+doi: 10.2307/2271658
+open: false
+note: Introduces the method of computable (reducible) terms, defined by induction on types, and proves with it that the terms of finite type normalize.

@@ -4308,3 +4308,81 @@
   home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [algebra-over-ring, tensor-product-modules]
   mathlib: Algebra.TensorProduct
+# A5 Galois Theory, Chapter 11: Algebraic closure and transcendence bases.
+- id: algebraically-closed-field
+  term:
+    en: algebraically closed field
+    vi: trường đóng đại số
+  forms:
+    en: [algebraically closed fields, algebraically closed]
+    vi: [đóng đại số]
+  home: A5/11-algebraic-closure/01-aclo-closed
+  prerequisites: [field, algebraic-extension, splitting-field]
+  mathlib: IsAlgClosed
+- id: algebraic-closure
+  term:
+    en: algebraic closure
+    vi: bao đóng đại số
+  forms:
+    en: [algebraic closures]
+  home: A5/11-algebraic-closure/02-aclo-closure
+  prerequisites: [algebraically-closed-field, algebraic-extension, maximal-ideal, zorns-lemma]
+  mathlib: AlgebraicClosure
+- id: transcendental-number
+  term:
+    en: transcendental number
+    vi: số siêu việt
+  forms:
+    en: [transcendental numbers]
+  home: A5/11-algebraic-closure/03-aclo-countable
+  prerequisites: [algebraic-number, transcendental-element]
+- id: liouville-number
+  term:
+    en: Liouville number
+    vi: số Liouville
+  forms:
+    en: [Liouville numbers]
+  home: A5/11-algebraic-closure/03-aclo-countable
+  prerequisites: [transcendental-number, algebraic-number]
+  mathlib: Liouville
+- id: algebraically-independent
+  term:
+    en: algebraically independent
+    vi: độc lập đại số
+  forms:
+    en: [algebraic independence, algebraically dependent]
+    vi: [phụ thuộc đại số]
+  home: A5/11-algebraic-closure/04-aclo-independence
+  prerequisites: [transcendental-element, multivariate-polynomial-ring, linear-independence]
+  mathlib: AlgebraicIndependent
+- id: transcendence-basis
+  term:
+    en: transcendence basis
+    vi: cơ sở siêu việt
+  forms:
+    en: [transcendence bases]
+  home: A5/11-algebraic-closure/05-aclo-bases
+  prerequisites: [algebraically-independent, algebraic-extension, basis]
+  mathlib: IsTranscendenceBasis
+- id: transcendence-degree
+  term:
+    en: transcendence degree
+    vi: bậc siêu việt
+  home: A5/11-algebraic-closure/05-aclo-bases
+  prerequisites: [transcendence-basis, cardinality]
+  mathlib: Algebra.trdeg
+- id: purely-transcendental-extension
+  term:
+    en: purely transcendental extension
+    vi: mở rộng siêu việt thuần túy
+  forms:
+    en: [purely transcendental extensions, purely transcendental]
+    vi: [siêu việt thuần túy]
+  home: A5/11-algebraic-closure/06-aclo-luroth
+  prerequisites: [algebraically-independent, field-extension]
+- id: luroth-theorem
+  term:
+    en: Lüroth's theorem
+    vi: định lý Lüroth
+  home: A5/11-algebraic-closure/06-aclo-luroth
+  prerequisites: [purely-transcendental-extension, extension-degree]

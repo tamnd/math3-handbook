@@ -1,0 +1,11 @@
+key: damasmilner1982
+type: inproceedings
+authors: [Luis Damas, Robin Milner]
+last_names: [Damas, Milner]
+title: Principal type-schemes for functional programs
+venue: Proceedings of the 9th ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL '82)
+pages: 207-212
+year: 1982
+doi: 10.1145/582153.582176
+open: false
+note: Proves that the algorithm W of Milner finds a principal type scheme for each typable term of ML with let-polymorphism, and that every type of the term is an instance of it.

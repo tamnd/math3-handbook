@@ -106,7 +106,7 @@ theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
   rw [Matrix.mem_orthogonalGroup_iff]
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_apply] <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two] <;>
     first | linear_combination h | ring
 ```
 :::

@@ -38,7 +38,6 @@ def omega(c):
         c.polyline([(w, young_radius(MUS[m], w)) for w in ws if young_radius(MUS[m], w) >= 0.55], color=col,
                    width=0.9)
         c.point((OPT[m], OPT[m] - 1), r=1.8, color=col)
-        at = (OPT[m], OPT[m] - 1) if m < 63 else (OPT[m] - 0.03, OPT[m] - 1.04)
-        c.label(at, rf"m = {m}", pos="below right" if m < 63 else "left", size="footnotesize", color=col, gap=3)
+        c.label((OPT[m], OPT[m] - 1), rf"m = {m}", pos="below right", size="footnotesize", color=col, gap=3)
     for p in PTS:
         c.point(p, r=1.4, color="series1", hollow=True)

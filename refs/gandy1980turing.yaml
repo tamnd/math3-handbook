@@ -1,0 +1,12 @@
+key: gandy1980turing
+type: incollection
+authors: [R. O. Gandy]
+last_names: [Gandy]
+title: An early proof of normalization by A. M. Turing
+booktitle: "To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism"
+publisher: Academic Press
+year: 1980
+pages: 453-455
+isbn: 0-12-349050-2
+open: false
+note: The book is edited by J. P. Seldin and J. R. Hindley. Gandy publishes and explains an unpublished note of Turing that proves weak normalization of the simply typed calculus by contracting redexes of the largest degree, so that a measure built from the degrees of the redexes goes down.

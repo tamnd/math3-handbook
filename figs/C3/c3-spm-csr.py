@@ -62,7 +62,7 @@ def csr(c):
     for t in range(NNZ):
         c.label((x0 + t + 0.5, 2.2), str(t), pos="above", size="scriptsize", color="muted")
     for r in range(N + 1):
-        c.arrow((x0 + r + 0.5, 3.4), (x0 + PTR[r] + 0.08, 2.65), color="accent", width=0.6)
+        c.arrow((x0 + r + 0.5, 3.4), (x0 + PTR[r], 2.8), color="accent", width=0.6)
     for i in range(N):
         c.brace((x0 + PTR[i + 1] - 0.05, -0.1), (x0 + PTR[i] + 0.05, -0.1), r"\text{row } " + str(i),
                 size="scriptsize", amplitude=3)

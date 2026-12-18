@@ -44,8 +44,8 @@ def vandermonde(c):
     logaxes(c, 0, 21, 0, 18, xlabel="n", xticks=[5, 10, 15, 20], xlog=False, yticks=[0, 5, 10, 15])
     c.curve([(0, -math.log10(U)), (21, -math.log10(U))], color="ink", width=0.5, dash="dashed")
     c.label((0.3, -math.log10(U)), "1/u", pos="above right", size="footnotesize")
-    for k, (vals, name, at, pos) in enumerate([(UNIT, "points in [0, 1]", 11, "left"),
-                                               (SYM, "points in [-1, 1]", 14, "above left"),
+    for k, (vals, name, at, pos) in enumerate([(UNIT, "points in [0, 1]", 8, "above left"),
+                                               (SYM, "points in [-1, 1]", 19, "above left"),
                                                (CHEB, "Chebyshev zeros", 16, "below right")]):
         col = f"series{k + 1}"
         pts = [(n, math.log10(v)) for n, v in zip(NS, vals)]

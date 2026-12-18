@@ -31,7 +31,9 @@ ALT = ("Two lines in the plane that are almost parallel: x1 + x2 = 2 in black an
 
 @figure("c3-cond-opening", size=(WIDE, 2.4), alt=ALT)
 def opening(c):
-    c.axes(-0.6, 2.6, -0.4, 2.5, xlabel="x_1", ylabel="x_2", xticks=[1, 2], yticks=[1, 2])
+    c.axes(-0.6, 2.6, -0.4, 2.5, xlabel="x_1", ylabel="x_2", xticks=[1, 2], yticks=[1],
+           xticklabels=["1", ""])
+    c.label((2, 0), "2", pos="below left", size="footnotesize", gap=2.6)
     x0, x1 = -0.5, 2.5
     c.curve([(x0, 2 - x0), (x1, 2 - x1)], color="ink")
     c.curve([(x0, (2.2 - x0) / 1.2), (x1, (2.2 - x1) / 1.2)], color="accent")

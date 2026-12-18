@@ -40,8 +40,10 @@ ALT = ("The complex plane from about -0.7 to 3 across and -3.2 to 3.2 up. A clos
 
 @figure("c3-arn-nonsymmetric", size=(WIDE, 3.0), alt=ALT)
 def nonsymmetric(c):
-    c.axes(-0.8, 3.35, -3.3, 3.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2, 3],
-           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), zero="0", grid=False, over=0.25)
+    c.axes(-0.8, 3.35, -3.3, 3.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[0, 1, 2],
+           yticks=[-3, -2, -1, 1, 2, 3], origin=(-0.8, 0), zero="", grid=False, over=0.25)
+    # The Im axis stands left of W(A), so that its tick labels stay clear; the Re axis is drawn again over the fill.
+    c.path([(-0.8, 0), (3.6, 0)], color="ink", width=0.5, arrow="->")
     c.path([(p.real, p.imag) for p, _ in SUP], color="ink", width=0.7, closed=True)
     c.region([(p.real, p.imag) for p, _ in SUP], color="accent", k=0.93)
     for z in EV:

@@ -44,4 +44,4 @@ def opening(c):
     c.label((34, EV[-1]), r"\lambda_{\max}", pos="right", size="footnotesize", gap=3)
     c.label((34, EV[0]), r"\lambda_{\min}", pos="right", size="footnotesize", gap=3)
     c.point((K + 1, EV[-1] - POWER), r=1.6, color="ink", hollow=True)
-    c.label((K + 1, EV[-1] - POWER), r"\text{power}", pos="below", size="footnotesize", gap=3)
+    c.label((K + 1, EV[-1] - POWER), r"\text{power}", pos="above", size="footnotesize", gap=3)

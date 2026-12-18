@@ -6558,6 +6558,77 @@
     en: [kneading sequences]
   home: N10/07-logistic-family/07-logi-kneading
   prerequisites: [unimodal-map, periodic-point]
+# N6 Measure, Chapter 13
+- id: metric-outer-measure
+  term:
+    en: metric outer measure
+    vi: độ đo ngoài metric
+  forms:
+    en: [metric outer measures]
+    vi: [các độ đo ngoài metric]
+  home: N6/13-hausdorff/02-haus-metric-outer
+  prerequisites: [outer-measure, metric-space, caratheodory-measurable]
+  mathlib: MeasureTheory.OuterMeasure.IsMetric
+- id: hausdorff-measure
+  term:
+    en: Hausdorff measure
+    vi: độ đo Hausdorff
+  forms:
+    en: [Hausdorff measures]
+    vi: [các độ đo Hausdorff]
+  home: N6/13-hausdorff/03-haus-measure
+  prerequisites: [metric-outer-measure, set-diameter]
+  mathlib: MeasureTheory.Measure.hausdorffMeasure
+- id: hausdorff-dimension
+  term:
+    en: Hausdorff dimension
+    vi: số chiều Hausdorff
+  forms:
+    en: [Hausdorff dimensions]
+    vi: [các số chiều Hausdorff]
+  home: N6/13-hausdorff/04-haus-dimension
+  prerequisites: [hausdorff-measure]
+  mathlib: dimH
+- id: similarity-dimension
+  term:
+    en: similarity dimension
+    vi: số chiều đồng dạng
+  forms:
+    en: [similarity dimensions]
+    vi: [các số chiều đồng dạng]
+  home: N6/13-hausdorff/05-haus-self-similar
+  prerequisites: [iterated-function-system]
+  mathlib: none
+- id: mass-distribution-principle
+  term:
+    en: mass distribution principle
+    vi: nguyên lý phân bố khối lượng
+  forms:
+    en: [mass distribution principles]
+    vi: [các nguyên lý phân bố khối lượng]
+  home: N6/13-hausdorff/05-haus-self-similar
+  prerequisites: [hausdorff-measure, measure-on-sigma-algebra]
+  mathlib: none
+- id: open-set-condition
+  term:
+    en: open set condition
+    vi: điều kiện tập mở
+  forms:
+    en: [open set conditions]
+    vi: [các điều kiện tập mở]
+  home: N6/13-hausdorff/05-haus-self-similar
+  prerequisites: [iterated-function-system, attractor]
+  mathlib: none
+- id: upper-box-counting-dimension
+  term:
+    en: upper box-counting dimension
+    vi: số chiều đếm hộp trên
+  forms:
+    en: [upper box-counting dimensions, lower box-counting dimension, lower box-counting dimensions, lower and upper box-counting dimensions]
+    vi: [số chiều đếm hộp dưới, các số chiều đếm hộp dưới và trên]
+  home: N6/13-hausdorff/06-haus-box
+  prerequisites: [hausdorff-dimension]
+  mathlib: none
 # N10 Dynamical Systems, Chapter 5
 - id: transcritical-bifurcation
   term:

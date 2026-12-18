@@ -29,15 +29,15 @@ ALT = ("Four horizontal bars on a scale of powers of ten from 10^-45 to 10^45. D
 
 @figure("c3-bks-formats", size=(WIDE, 1.9), aspect="auto", alt=ALT)
 def formats(c):
-    logaxes(c, -CUT, CUT, 0, 4.4, xlabel="", ylabel="", xticks=[-40, -20, 0, 20, 40], yticks=[], grid=False)
+    logaxes(c, -CUT - 3, CUT + 3, 0, 4.4, xlabel="", ylabel="", xticks=[-40, -20, 0, 20, 40], yticks=[], grid=False)
     for i, (name, p, lo, hi) in enumerate(ROWS):
         y = 3.6 - i
         a, b = max(lo, -CUT), min(hi, CUT)
         c.polygon([(a, y - 0.22), (b, y - 0.22), (b, y + 0.22), (a, y + 0.22)], fill="accent" if i != 0 else "muted",
                   color="ink", width=0.3)
         if lo < -CUT:
-            c.arrow((a + 3, y), (a - 1.5, y), color="ink")
-            c.arrow((b - 3, y), (b + 1.5, y), color="ink")
-        c.text((-CUT, y), name, pos="left", size="footnotesize", gap=4)
+            c.arrow((a + 4, y), (a - 1.8, y), color="ink")
+            c.arrow((b - 4, y), (b + 1.8, y), color="ink")
+        c.text((-CUT - 3, y), name, pos="left", size="footnotesize", gap=4)
         c.label((b if i else 0, y + (0.22 if i == 0 else 0)), rf"u = 2^{{-{p}}}", pos="right" if i else "above",
                 size="footnotesize", gap=4)
