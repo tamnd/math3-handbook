@@ -282,7 +282,7 @@ type Found struct{ X, Steps, Stage int }
 // for a program with one input: at stage s it runs the program on x for
 // s - x steps, for x = 0, 1, ..., s, and reports each x whose run halts,
 // the first time it does. So it visits the pairs (x, t) diagonal by
-// diagonal, in the order of the pairing of Chapter 1.
+// diagonal, in the order of the numbers pi(t, x) of Chapter 1.
 func Dovetail(p regm.Program, stages int) []Found {
 	return dovetail(stages, func(x, t int) (int, bool) {
 		r := regm.Run(p, t, x)

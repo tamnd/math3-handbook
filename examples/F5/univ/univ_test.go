@@ -242,4 +242,7 @@ func TestNumbers(t *testing.T) {
 	for _, f := range Dovetail(regm.HaltsIfEven, 30) {
 		t.Logf("%+v", f)
 	}
+	for _, f := range DovetailK(60) {
+		t.Logf("K: %+v", f)
+	}
 }

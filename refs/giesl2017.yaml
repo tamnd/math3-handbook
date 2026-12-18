@@ -1,0 +1,13 @@
+key: giesl2017
+type: article
+authors: [Jürgen Giesl, Cornelius Aschermann, Marc Brockschmidt, Fabian Emmes, Florian Frohn, Carsten Fuhs, Jera Hensel, Carsten Otto, Martin Plücker, Peter Schneider-Kamp, Thomas Ströder, Stephanie Swiderski, René Thiemann]
+last_names: [Giesl, Aschermann, Brockschmidt, Emmes, Frohn, Fuhs, Hensel, Otto, Plücker, Schneider-Kamp, Ströder, Swiderski, Thiemann]
+title: Analyzing program termination and complexity automatically with AProVE
+venue: Journal of Automated Reasoning
+volume: "58"
+number: "1"
+pages: 3-31
+year: 2017
+doi: 10.1007/s10817-016-9388-y
+open: false
+note: Describes AProVE, a tool that tries to prove or disprove the termination of programs in Java, C, Haskell and Prolog and of term rewrite systems, by translating them into rewrite systems or integer transition systems and searching for ranking functions.
