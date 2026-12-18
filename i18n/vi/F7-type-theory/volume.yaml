@@ -1,0 +1,26 @@
+code: F7
+title: Lý thuyết kiểu
+slug: type-theory
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [F2, F4]
+lean_lib: F7
+chapters:
+  - 01-untyped-lambda
+  - 02-simple-types
+  - 03-curry-howard
+  - 04-cut-elimination
+  - 05-system-f
+  - 06-girard-normalization
+  - 07-dependent-types
+  - 08-inductive-types
+  - 09-inductive-constructions
+  - 10-universes
+  - 11-identity-types
+  - 12-lean-kernel
+  - 13-strength
+source: content/F7-type-theory/volume.yaml
+source_hash: "5d14c5f1"
+translator: agent
+reviewed_by: ""
