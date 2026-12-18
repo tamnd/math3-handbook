@@ -1,0 +1,12 @@
+key: cook2004
+type: article
+authors: [Matthew Cook]
+last_names: [Cook]
+title: Universality in elementary cellular automata
+venue: Complex Systems
+volume: 15
+issue: 1
+pages: 1-40
+year: 2004
+open: true
+note: Proves that the elementary cellular automaton rule 110 can simulate any Turing machine, through cyclic tag systems.

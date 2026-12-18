@@ -4474,3 +4474,48 @@ symbols:
     meaning: the bundle over S^2 with the clutching function c
     concept: clutching-function
     volume: G4
+  # F5 Computability, Chapter 4
+  - latex: '\mu y \, [\, f(x, y) = 0 \,]'
+    meaning: the least y with f(x, y) = 0 and f(x, z) defined for every z < y, undefined if there is none
+    concept: minimization
+    volume: F5
+  - latex: '\operatorname{Mu}(f)'
+    meaning: the term for the minimization of f
+    concept: partial-recursive-function
+    volume: F5
+  - latex: '\ulcorner c \urcorner'
+    meaning: the code of a configuration c of a register program
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: '\operatorname{set}(z, i, a)'
+    meaning: the code z with its i-th entry replaced by a
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: '\operatorname{rep}(v, n)'
+    meaning: the code of n copies of v
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: '\operatorname{init}_k(e, x)'
+    meaning: the code of the first configuration of the run of the program e on x
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: '\operatorname{step}(e, c)'
+    meaning: the code of the configuration after the one with the code c
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: '\operatorname{Halt}(e, c)'
+    meaning: the configuration with the code c is halting
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: 'T_k(e, x, s)'
+    meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
+    concept: kleene-t-predicate
+    volume: F5
+  - latex: 'U(s)'
+    meaning: the output function, the content of R_0 in the last configuration coded in s
+    concept: kleene-normal-form
+    volume: F5
+  - latex: '\zeta(n)'
+    meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
+    concept: partial-recursive-function
+    volume: F5

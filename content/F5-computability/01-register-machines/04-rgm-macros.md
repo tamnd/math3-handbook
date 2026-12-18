@@ -15,7 +15,7 @@ A *macro program* is a numbered list of lines, where a line is an instruction or
 
 As for instructions, a jump of a line to a number that is not the number of a line halts the macro program, and so does the line $\mathrm{halt}$. The program that a line calls sees only its own registers, so it cannot change the registers of the macro program except $R_s$. We call it a subroutine.
 
-The expansion of each macro uses registers that the macro program does not name. Let $m$ be the largest register that the macro program names, outside the programs that it calls. The expansion takes $z = m + 1$, which no instruction increases, so that $\mathrm{dec}(z, k)$ is "go to $k$", and $t = m + 2$ as a scratch register for copying. Each call line takes its own block of fresh registers $u_0, u_1, \dots, u_q$ after these, one for each register of the subroutine and of its input.
+The expansion of each macro uses registers that the macro program does not name. Let $m$ be the largest register that the macro program names, outside the programs that it calls, or the number of its inputs if that is larger. An input register holds its input even when no line names it, so it cannot serve as a fresh register. The expansion takes $z = m + 1$, which no instruction increases, so that $\mathrm{dec}(z, k)$ is "go to $k$", and $t = m + 2$ as a scratch register for copying. Each call line takes its own block of fresh registers $u_0, u_1, \dots, u_q$ after these, one for each register of the subroutine and of its input.
 
 - $\mathrm{goto}\ k$ becomes $\mathrm{dec}(z, k)$.
 - $\mathrm{clear}(r)$ becomes two instructions: $\mathrm{dec}(r, \cdot)$ jumps out of the block when $R_r = 0$, and $\mathrm{dec}(z, \cdot)$ goes back to it.
@@ -33,7 +33,7 @@ The block of a macro costs more than one step. If $R_r$ holds $x$ and $R_s$ hold
 Expansion is itself an algorithm, one whose output is a program. It replaces each line by its block, then computes where each block starts, and then sends each jump to a line to the start of that line's block.
 
 ::: algorithm alg:rgm-expand (Expand a macro program)
-1. input: a macro program $L_1, \dots, L_n$, which names the registers $R_0, \dots, R_m$
+1. input: a macro program $L_1, \dots, L_n$; let $m$ be the largest register that it names, or the number of its inputs if that is larger
 2. $z \leftarrow m + 1$, $t \leftarrow m + 2$, and let the fresh registers of the calls start at $m + 3$
 3. for $j = 1, \dots, n$: let $B_j$ be the block of $L_j$, with its jumps to lines of the macro program marked as such and its jumps inside the block marked by their place in the block
 4. $a_1 \leftarrow 1$, and $a_{j + 1} \leftarrow a_j + |B_j|$ for $j = 1, \dots, n$, so that $B_j$ starts at instruction $a_j$
@@ -42,7 +42,7 @@ Expansion is itself an algorithm, one whose output is a program. It replaces eac
 7. return the program $B_1 B_2 \dots B_n$
 :::
 
-The function `Expand` of the package carries this out, with `clearBlock`, `copyBlock` and `callBlock` for the blocks of step 3.
+The function `ExpandK` of the package carries this out for a given number of inputs, and `Expand` is the case of no inputs beyond the registers named, with `clearBlock`, `copyBlock` and `callBlock` for the blocks of step 3.
 
 ::: proposition prop:rgm-macro (Macros)
 1. For every macro program $M$, the program $\operatorname{Expand}(M)$ of @alg:rgm-expand has the same runs on the registers of $M$. On every input, it halts exactly when $M$ halts, and then the registers that $M$ names hold the same numbers for both.

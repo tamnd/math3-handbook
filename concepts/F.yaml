@@ -3823,3 +3823,55 @@
     en: [complete developments]
   home: F7/01-untyped-lambda/06-ulc-confluence
   prerequisites: [pure-lambda-term, capture-avoiding-substitution]
+# F5 Chapter 4: Partial recursive functions and the Church-Turing thesis
+- id: minimization
+  term:
+    en: minimization
+    vi: phép cực tiểu hóa
+  forms:
+    en: [unbounded search, μ operator, unbounded minimization]
+  home: F5/04-partial-recursive/01-murec-minimization
+  prerequisites: [partial-function, bounded-minimization]
+  mathlib: Nat.rfind
+- id: partial-recursive-function
+  term:
+    en: partial recursive function
+    vi: hàm đệ quy bộ phận
+  forms:
+    en: [partial recursive functions, μ-recursive function, μ-recursive functions]
+  home: F5/04-partial-recursive/02-murec-partial
+  prerequisites: [initial-function, primitive-recursion, minimization, partial-function]
+  mathlib: Nat.Partrec
+- id: total-recursive-function
+  term:
+    en: total recursive function
+    vi: hàm đệ quy toàn phần
+  forms:
+    en: [total recursive functions]
+  home: F5/04-partial-recursive/02-murec-partial
+  prerequisites: [partial-recursive-function]
+  mathlib: Computable
+- id: kleene-t-predicate
+  term:
+    en: Kleene's T predicate
+    vi: vị từ T của Kleene
+  forms:
+    en: [T predicate]
+  home: F5/04-partial-recursive/04-murec-from-machines
+  prerequisites: [machine-configuration, primitive-recursive-predicate, register-program]
+- id: kleene-normal-form
+  term:
+    en: Kleene normal form
+    vi: dạng chuẩn Kleene
+  forms:
+    en: [normal form theorem]
+  home: F5/04-partial-recursive/04-murec-from-machines
+  prerequisites: [kleene-t-predicate, minimization, computable-function]
+- id: church-turing-thesis
+  term:
+    en: Church-Turing thesis
+    vi: luận đề Church-Turing
+  forms:
+    en: [Church's thesis, Turing's thesis]
+  home: F5/04-partial-recursive/06-murec-church-turing
+  prerequisites: [algorithm, computable-function, turing-computable, partial-recursive-function]
