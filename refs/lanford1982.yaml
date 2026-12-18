@@ -1,0 +1,11 @@
+key: lanford1982
+type: article
+authors: [Oscar E. Lanford III]
+title: A computer-assisted proof of the Feigenbaum conjectures
+journal: Bulletin of the American Mathematical Society
+volume: 6
+year: 1982
+pages: 427-435
+doi: 10.1090/S0273-0979-1982-15008-X
+open: false
+note: Proves with rigorous interval arithmetic on a computer that the doubling operator has a fixed point with one unstable eigenvalue, 4.6692..., which gives Feigenbaum's universality for maps near the fixed point.

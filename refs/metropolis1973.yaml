@@ -1,0 +1,11 @@
+key: metropolis1973
+type: article
+authors: [Nicholas Metropolis, Myron L. Stein, Paul R. Stein]
+title: On finite limit sets for transformations on the unit interval
+journal: Journal of Combinatorial Theory, Series A
+volume: 15
+year: 1973
+pages: 25-44
+doi: 10.1016/0097-3165(73)90033-2
+open: false
+note: Studies the stable periodic orbits of one-hump maps of the unit interval through the patterns of right and left steps of the orbit of the maximum. The order in which the patterns appear as the parameter grows is the same for a whole class of maps, the first sign of universality.
