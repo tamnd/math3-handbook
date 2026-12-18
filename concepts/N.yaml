@@ -6962,10 +6962,10 @@
 - id: attracting-set
   term:
     en: attracting set
-    vi: tập hút
+    vi: tập thu hút
   forms:
     en: [attracting sets]
-    vi: [các tập hút]
+    vi: [các tập thu hút]
   home: N10/10-chaos/05-chao-attractors
   prerequisites: [trapping-region, discrete-dynamical-system]
   mathlib: none

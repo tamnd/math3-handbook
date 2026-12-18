@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/02-hartman-grobman/solutions.md
-source_hash: "617fe9b9"
+source_hash: "4db379c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,13 +133,13 @@ Vì $f'(0) \ne 0$, định lý hàm ngược cho một nghịch đảo $C^2$ là
 :::
 
 ::: solution exr:hgr-lean
-Định thức của một ma trận $2 \times 2$ cho bởi `!![a, b; c, d]` là $ad - bc$ (`Matrix.det_fin_two_of`), và vết của nó là $a + d$ (`Matrix.trace_fin_two_of`). Với $A$, chúng bằng $2 \cdot \frac12 - 0 = 1$ và $2 + \frac12 = \frac52$, và `norm_num` đóng cả hai mục tiêu. Đa thức đặc trưng là $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$. Các tên Mathlib đã được kiểm tra với mã nguồn Mathlib; việc kiểm tra tệp bằng trình biên dịch vẫn còn phải làm.
+Định thức của một ma trận $2 \times 2$ cho bởi `!![a, b; c, d]` là $ad - bc$ (`Matrix.det_fin_two_of`), và vết của nó là $a + d$ (`Matrix.trace_fin_two_of`). Với $A$, chúng bằng $2 \cdot \frac12 - 0 = 1$ và $2 + \frac12 = \frac52$, và `norm_num` đóng cả hai mục tiêu. Đa thức đặc trưng là $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$. Định nghĩa này là `noncomputable`, vì phép chia số thực là như vậy. Tệp đã được kiểm tra với Mathlib.
 
 ```lean
 import Mathlib
 
 /-- The diagonal matrix with the entries 2 and 1/2. -/
-def hgrA : Matrix (Fin 2) (Fin 2) ℝ := !![2, 0; 0, 1 / 2]
+noncomputable def hgrA : Matrix (Fin 2) (Fin 2) ℝ := !![2, 0; 0, 1 / 2]
 
 theorem hgrA_det : hgrA.det = 1 := by
   rw [hgrA, Matrix.det_fin_two_of]
