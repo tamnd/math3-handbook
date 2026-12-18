@@ -1,0 +1,5 @@
+title: The strong law in general
+budget: 30
+concepts: [random-series, kolmogorov-maximal-inequality, three-series-theorem, kronecker-lemma, kolmogorov-strong-law, law-of-iterated-logarithm]
+figures: [p3-slaw-opening, p3-slaw-harmonic, p3-slaw-maximal, p3-slaw-truncation, p3-slaw-kronecker, p3-slaw-cauchy, p3-slaw-renewal, p3-slaw-glivenko, p3-slaw-lil]
+sources: [borel1909, cantelli1917, khinchin1924, khinchinkolmogorov1925, kolmogorov1928, kolmogorov1930, kolmogorov1933, glivenko1933, cantelli1933, shannon1948, hartmanwintner1941, etemadi1981, durrett2019, williams1991, billingsley1995, mathlib2026]
