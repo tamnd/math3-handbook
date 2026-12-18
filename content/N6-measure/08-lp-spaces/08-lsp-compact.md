@@ -9,7 +9,7 @@ In $\mathbb{R}^n$ a set is compact when it is closed and bounded. In $L^p$ this 
 A small translation changes each single function little in $L^p$ (@prop:lsp-translation). For the $s_k$ it does not do so uniformly. @fig:lsp-translates plots $\lVert \tau_h s_k - s_k \rVert_1$ against $h$.
 
 ::: figure fig:lsp-translates {fig=n6-lsp-translates width=0.85}
-The distance $\lVert \tau_h s_k - s_k \rVert_1$ against $h \in [0, \frac12]$, for $s_k(x) = \sin(2 \pi k x)$ on $[0, 1]$ and $k = 1, 2, 4, 8$. Each curve starts at $0$ and reaches $\frac{4}{\pi} \approx 1.27$ at $h = \frac{1}{2k}$. This peak moves towards $h = 0$ as $k$ grows. So no single $\delta$ makes the distance small for all $k$ when $|h| < \delta$.
+The distance $\lVert \tau_h s_k - s_k \rVert_1$ against $h \in [0, \frac12]$, for $s_k(x) = \sin(2 \pi k x)$ on $[0, 1]$ and $k = 1, 2, 4$. Each curve starts at $0$ and reaches $\frac{4}{\pi} \approx 1.27$ at $h = \frac{1}{2k}$. This peak moves towards $h = 0$ as $k$ grows. So no single $\delta$ makes the distance small for all $k$ when $|h| < \delta$.
 :::
 
 ::: theorem thm:lsp-kolmogorov-riesz (Kolmogorov-Riesz theorem)

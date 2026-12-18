@@ -30,7 +30,7 @@ Let $\mu$ be counting measure on $\{1, 2\}$. A function is a pair $(x, y)$, and
 $$ \lVert (x, y) \rVert_p = \big( |x|^p + |y|^p \big)^{1/p}, \qquad \lVert (x, y) \rVert_\infty = \max(|x|, |y|) , $$
 since the only null set is $\varnothing$. The case $p = 2$ is the length of a vector in the plane. @fig:lsp-unit-balls draws the unit balls $\{\lVert (x, y) \rVert_p \le 1\}$.
 
-::: figure fig:lsp-unit-balls {fig=n6-lsp-unit-balls width=0.6}
+::: figure fig:lsp-unit-balls {fig=n6-lsp-unit-balls width=0.7}
 The unit balls $\lVert (x, y) \rVert_p \le 1$ of the plane for $p = 1, 1.5, 2, 4$ and $\infty$, from the inside out. For $p = 1$ the ball is a square on its corner, for $p = 2$ the disc and for $p = \infty$ the square $[-1, 1]^2$. The balls grow with $p$.
 :::
 

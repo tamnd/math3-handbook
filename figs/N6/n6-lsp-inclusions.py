@@ -12,14 +12,19 @@ import math
 from mhb.figlib import FULL, figure
 
 
-def area(f, a, b, n=200000):
-    h = (b - a) / n
-    return sum(f(a + (i + 0.5) * h) for i in range(n)) * h
+def area_power(a, lo, hi):
+    """The area under x^(-a) on [lo, hi], from the antiderivative."""
+    if a == 1:
+        return math.log(hi / lo)
+    return (hi ** (1 - a) - lo ** (1 - a)) / (1 - a)
 
 
-assert abs(area(lambda x: x ** -0.5, 1e-6, 1) - (2 - 2e-3)) < 1e-3
-assert abs(area(lambda x: x ** -2, 1, 1000) - (1 - 1e-3)) < 1e-6
-assert area(lambda x: 1 / x, 1e-4, 1) > 9 and area(lambda x: 1 / x, 1, 1e4, 400000) > 9
+assert abs(area_power(0.5, 1e-12, 1) - 2) < 1e-5            # x^(-1/2) on (0, 1]: area 2
+assert abs(area_power(2, 1, 1e12) - 1) < 1e-11              # x^(-2) on [1, infinity): area 1
+assert area_power(1, 1e-9, 1) > 20 and area_power(1, 1, 1e9) > 20   # x^(-1) grows like log on both sides
+mid = sum((0.001 * (i + 0.5)) ** -2 for i in range(1000, 8000)) * 0.001
+assert abs(mid - area_power(2, 1, 8)) < 1e-6                # a midpoint sum agrees on [1, 8]
+
 
 YMAX = 6.0
 
@@ -34,7 +39,7 @@ def inclusions(left, right):
     left.axes(0, 1.1, 0, YMAX, xlabel="x", ylabel="", xticks=[1], yticks=[1, 2, 4, 6], over=0.08)
     left.function(lambda x: x ** -0.5, 1 / YMAX ** 2, 1, n=300, color="series1", width=1.2)
     left.function(lambda x: 1 / x, 1 / YMAX, 1, n=300, color="series2", width=1.2, dash="dashed")
-    left.label((0.6, 0.6 ** -0.5), "x^{-1/2}", pos="above right", size="footnotesize", color="series1")
+    left.label((0.45, 0.45 ** -0.5), "x^{-1/2}", pos="below left", size="footnotesize", color="series1")
     left.label((0.3, 1 / 0.3), "x^{-1}", pos="above right", size="footnotesize", color="series2")
     left.caption = r"near $0$"
     right.axes(0, 8.5, 0, 1.2, xlabel="x", ylabel="", xticks=[1, 4, 8], yticks=[0.5, 1], over=0.4)

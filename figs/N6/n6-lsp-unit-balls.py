@@ -44,14 +44,14 @@ ALT = ("Five closed curves around the origin of the plane, all through the point
 LABELS = ["1", "1.5", "2", "4", r"\infty"]
 
 
-@figure("n6-lsp-unit-balls", size=(2.6, 2.6), alt=ALT)
+@figure("n6-lsp-unit-balls", size=(3.5, 2.6), aspect="equal", alt=ALT)
 def unit_balls(c):
-    c.axes(-1.25, 1.25, -1.25, 1.25, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-1, 1], zero="", over=0.1)
+    c.axes(-1.25, 1.25, -1.25, 1.25, xlabel="x", ylabel="y", xticks=[], yticks=[], zero="", over=0.1)
+    c.label((1, 0), "1", pos="below right", size="scriptsize", gap=1.5)
+    c.label((0, 1), "1", pos="above left", size="scriptsize", gap=1.5)
     for i, p in enumerate(PS):
         c.path(ball(p), color=COLOURS[i], width=1.1, dash=DASH[i], closed=True)
     for i in range(5):
-        d = DIAG[i]
-        if i % 2 == 0:
-            c.label((d, d), f"p = {LABELS[i]}", pos="above right", size="scriptsize", color=COLOURS[i], gap=1.2)
-        else:
-            c.label((-d, d), f"p = {LABELS[i]}", pos="above left", size="scriptsize", color=COLOURS[i], gap=1.2)
+        y = -0.8 + 0.4 * i                       # a legend to the right, p = 1 at the bottom
+        c.segment((1.6, y), (1.95, y), color=COLOURS[i], width=1.1, dash=DASH[i])
+        c.label((1.95, y), f"p = {LABELS[i]}", pos="right", size="scriptsize", color=COLOURS[i], gap=2)

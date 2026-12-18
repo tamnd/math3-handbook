@@ -1408,6 +1408,8 @@ symbols:
         meaning: a norm of a vector of F^n or the operator norm of a matrix named by its subscript, 1, 2 or \infty
       - scope: C3
         meaning: a norm named by its subscript, the p-norm of a vector, the operator norm of a matrix, the Frobenius norm with F, a Schatten norm with S_p, a Ky Fan norm with (k) and the dual norm with D
+      - scope: N6/08-lp-spaces
+        meaning: the L^p norm of a function f named by its subscript, with \infty the essential supremum of |f|
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1916,6 +1918,8 @@ symbols:
     local:
       - meaning: the partial function computed by the program with the number e
         scope: F5
+      - meaning: the mollifier \varepsilon^{-n} \varphi(x / \varepsilon), as \varphi_\varepsilon
+        scope: N6/08-lp-spaces
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4421,3 +4425,16 @@ symbols:
     meaning: the set of the extreme points of a convex set
     concept: extreme-point
     volume: C4
+  # N6 Measure, Chapter 8
+  - latex: '\operatorname*{ess\,sup} .'
+    meaning: the essential supremum of a function, the least bound that holds almost everywhere
+    concept: essential-supremum
+    volume: N6
+  - latex: 'L^p(.)'
+    meaning: the space of functions with \lVert f \rVert_p < \infty, up to equality almost everywhere
+    concept: lp-space
+    volume: N6
+  - latex: '\tau_{.} .'
+    meaning: the translate x \mapsto f(x + h) of a function f, as \tau_h f
+    concept: translation
+    volume: N6
