@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="200.09pt" viewBox="0 0 378.1 200.09">
 <!-- figure f5-prec-tree from figs/F5/f5-prec-tree.py, function tree; fig:prec-tree -->
-<metadata id="m3-figure">{"name": "f5-prec-tree", "source": "figs/F5/f5-prec-tree.py", "function": "tree", "labels": ["fig:prec-tree"], "sha256": "f63a00864ab33968f22cfdd840ba0b1d1d14bd6fe6579d32f9dee5f1d397beac", "alt": "A tree with root Rec, arity 2, labelled mult. Its left child is zero, arity 1; its right child is a composition, arity 3, whose children are add, proj 3 3 and proj 3 1. The node add is Rec, arity 2, with children proj 1 1 and a composition of succ with proj 3 3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-prec-tree", "source": "figs/F5/f5-prec-tree.py", "function": "tree", "labels": ["fig:prec-tree"], "sha256": "b73197532a0a30211c3c538599dda4a977ea2636db7274c3510bf01b3bd9d20a", "alt": "A tree with root Rec, arity 2, labelled mult. Its left child is zero, arity 1; its right child is a composition, arity 3, whose children are add, proj 3 3 and proj 3 1. The node add is Rec, arity 2, with children proj 1 1 and a composition of succ with proj 3 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
