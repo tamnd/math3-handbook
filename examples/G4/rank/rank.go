@@ -68,7 +68,8 @@ func SingularValues(a [][]float64) []float64 {
 
 // region rank
 
-// Rank returns the numerical rank of a: the number of its singular values above tol times the largest one.
+// Rank returns the numerical rank of a: the number of its singular values above tol times the larger of 1 and the
+// largest singular value.
 func Rank(a [][]float64, tol float64) int {
 	sv := SingularValues(a)
 	r := 0

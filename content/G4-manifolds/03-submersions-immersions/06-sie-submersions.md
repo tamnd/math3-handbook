@@ -25,14 +25,14 @@ A local section. (a) The level curves $x + y^2/4 = c$ of the submersion $F(x, y)
 :::
 
 ::: proposition prop:sie-open-map (Submersions are open maps)
-A submersion $\pi \colon M \to N$ maps open sets to open sets. If $M$ is compact and $N$ is connected, a submersion $\pi \colon M \to N$ is onto, and $N$ is compact.
+A submersion $\pi \colon M \to N$ maps open sets to open sets. If $M$ is compact and not empty and $N$ is connected, a submersion $\pi \colon M \to N$ is onto, and $N$ is compact.
 :::
 
 ::: proof
 Let $W \subseteq M$ be open and $p \in W$. Take a local section $\sigma \colon V \to M$ with $\sigma(\pi(p)) = p$. The set $\sigma^{-1}(W)$ is open, it contains $\pi(p)$, and it lies in $\pi(W)$, because $q = \pi(\sigma(q))$ with $\sigma(q) \in W$. So $\pi(W)$ is open. If $M$ is compact, $\pi(M)$ is compact, so closed in the Hausdorff space $N$, and it is open. If $N$ is connected and $M$ is not empty, $\pi(M) = N$.
 :::
 
-So there is no submersion of a compact manifold into $\mathbb{R}^n$ for $n \ge 1$, since $\mathbb{R}^n$ is connected and not compact. In particular, each smooth function on a compact manifold has a critical point, which also follows from the existence of a maximum.
+So there is no submersion of a nonempty compact manifold into $\mathbb{R}^n$ for $n \ge 1$, since $\mathbb{R}^n$ is connected and not compact. In particular, each smooth function on a nonempty compact manifold has a critical point, which also follows from the existence of a maximum.
 
 ## Maps out of a quotient
 
@@ -97,7 +97,7 @@ The algorithm below checks the proposition numerically at random points of $S^3$
 Input: a point $z = (z_1, z_2)$ of $S^3$ and a step $h$.
 
 1. Form the basis $iz$, $\mathbf{v} = (-\bar{z}_2, \bar{z}_1)$, $i\mathbf{v}$ of $T_zS^3$, as vectors of $\mathbb{R}^4$.
-2. For each basis vector $\mathbf{u}$, compute $dH_z(\mathbf{u})$ by the central difference $\big( H(z + h\mathbf{u}) - H(z - h\mathbf{u}) \big)/2h$ of the polynomial formula @eq:sie-hopf on $\mathbb{R}^4$.
+2. For each basis vector $\mathbf{u}$, compute $dH_z(\mathbf{u}) = J\mathbf{u}$, where $J$ is the $3 \times 4$ Jacobian matrix of the polynomial formula @eq:sie-hopf on $\mathbb{R}^4$, found by central differences with the step $h$ as in @alg:tgt-pushforward.
 3. Put the three results as the columns of a $3 \times 3$ matrix, and compute its singular values by @alg:sie-rank.
 
 Output: the matrix of $dH_z$ and its singular values.

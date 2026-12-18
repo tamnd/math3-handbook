@@ -112,7 +112,8 @@ Output: the count, the numerical rank of $F$ at $\mathbf{x}$.
 :::
 
 ```go file=examples/G4/rank/rank.go region=rank
-// Rank returns the numerical rank of a: the number of its singular values above tol times the largest one.
+// Rank returns the numerical rank of a: the number of its singular values above tol times the larger of 1 and the
+// largest singular value.
 func Rank(a [][]float64, tol float64) int {
     sv := SingularValues(a)
     r := 0
