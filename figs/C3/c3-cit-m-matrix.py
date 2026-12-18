@@ -16,6 +16,7 @@ assert (B > 0).all()
 assert abs(B.min() - 3 / 224) < 1e-12 and abs(B.max() - 3 / 8) < 1e-12 and abs(B[4, 4] - 3 / 8) < 1e-12
 assert np.allclose(224 * B, np.round(224 * B), atol=1e-9)
 assert round(B.min(), 3) == 0.013
+assert A.shape == (9, 9) and (np.diag(A) == 4).all() and np.count_nonzero(A < 0) == 24 and (A[A < 0] == -1).all()
 
 ALT = ("Two 9 by 9 grids of squares. Left: the matrix A, with 4 on the diagonal in accent, -1 in grey squares for "
        "the 24 pairs of neighbours, and white squares for the zeros. Right: the inverse of A, every square shaded, "

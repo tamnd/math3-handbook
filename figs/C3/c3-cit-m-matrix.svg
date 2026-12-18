@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.46pt" height="153.54pt" viewBox="0 0 278.46 153.54">
-<!-- figure c3-cit-m-matrix from figs/C3/c3-cit-m-matrix.py, function mmatrix; no label -->
-<metadata id="m3-figure">{"name": "c3-cit-m-matrix", "source": "figs/C3/c3-cit-m-matrix.py", "function": "mmatrix", "labels": [], "sha256": "dfe6b1ae35aeadedf73ba25217da107a57c5adc02e87dc9f66f06743bf2e0647", "alt": "Two 9 by 9 grids of squares. Left: the matrix A, with 4 on the diagonal in accent, -1 in grey squares for the 24 pairs of neighbours, and white squares for the zeros. Right: the inverse of A, every square shaded, dark on the diagonal and darkest at the centre entry 3/8, light far from the diagonal, the lightest 3/224."}</metadata>
+<!-- figure c3-cit-m-matrix from figs/C3/c3-cit-m-matrix.py, function mmatrix; fig:cit-m-matrix -->
+<metadata id="m3-figure">{"name": "c3-cit-m-matrix", "source": "figs/C3/c3-cit-m-matrix.py", "function": "mmatrix", "labels": ["fig:cit-m-matrix"], "sha256": "94c6de3452bd3e807ea9a546ebd64a9a220ac43080800e575e0c062e0cf6e678", "alt": "Two 9 by 9 grids of squares. Left: the matrix A, with 4 on the diagonal in accent, -1 in grey squares for the 24 pairs of neighbours, and white squares for the zeros. Right: the inverse of A, every square shaded, dark on the diagonal and darkest at the centre entry 3/8, light far from the diagonal, the lightest 3/224."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

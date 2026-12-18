@@ -71,7 +71,7 @@ Non-example: the Z-matrix $\begin{pmatrix} 1 & -2 \\ -2 & 1 \end{pmatrix}$ is no
 A2 proves the Perron-Frobenius theorem for [[irreducible-matrix|irreducible]] matrices (@def:man-irreducible), with a positive eigenvector for the [[perron-root|Perron root]]. @lem:cit-nonnegative is its limit for all nonnegative matrices: the eigenvector can have zero entries. Item 3 of the lemma is one half of the bounds of Collatz and Wielandt (@cor:man-collatz-wielandt). An M-matrix $sI - B$ with $B$ irreducible has an inverse with positive entries, by the argument of @prop:cit-five-point-m.
 
 ::: check chk:cit-m-matrices
-1. Is $\begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$ an M-matrix? Give $s$, $B$ and $\rho(B)$.
+1. Is $\begin{pmatrix} 3 & -1 \\ -2 & 3 \end{pmatrix}$ an M-matrix? Give $s$, $B$ and $\rho(B)$.
 2. Why does an M-matrix have a positive diagonal?
 3. Is the inverse of an M-matrix always positive in every entry?
 :::
