@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A6-modules/02-exact-sequences/notes.md
-source_hash: "f42d22ec"
+source_hash: "e136072e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mở rộng có lịch sử lâu hơn. Năm 1934, Baer nghiên cứu các mở r
 
 ## Đi tiếp từ đây
 
-Chương 3 dùng bổ đề chẻ ra để mô tả môđun xạ ảnh, và các Chương 5 và 6 hỏi những dãy khớp nào vẫn còn khớp sau khi lấy tích tensor hoặc lấy $\operatorname{Hom}$. Chương 9 dùng dãy khớp ngắn để định nghĩa độ dài của một môđun, và độ dài cộng lại dọc theo các dãy này, ở chỗ cấp nhân lại trong @lem:exsq-alternating-product. A10 biến các lớp của @prop:exsq-zp-extensions thành nhóm $\operatorname{Ext}^1$, và G5 tính đồng điều của các không gian bằng @alg:exsq-homology.
+Chương 3 dùng bổ đề chẻ ra để mô tả môđun xạ ảnh, và các Chương 5 và 6 hỏi những dãy khớp nào vẫn còn khớp sau khi lấy tích tensor hoặc lấy $\operatorname{Hom}$. Chương 9 dùng dãy khớp ngắn để định nghĩa độ dài của một môđun, và độ dài cộng lại dọc theo các dãy này, giống như cấp nhân lại dọc theo chúng trong @lem:exsq-alternating-product. A10 biến các lớp của @prop:exsq-zp-extensions thành nhóm $\operatorname{Ext}^1$, và G5 tính đồng điều của các không gian bằng @alg:exsq-homology.
 
 Trong Mathlib [@mathlib2026], `Function.Exact f g` nói rằng miền giá trị của `f` là hạt nhân của `g`, và `LinearMap.exact_iff` biến điều đó thành `LinearMap.ker g = LinearMap.range f` cho các ánh xạ tuyến tính. `LinearMap.exact_subtype_mkQ` là dãy khớp $0 \to N \to M \to M/N \to 0$. Bổ đề con rắn là `CategoryTheory.ShortComplex.SnakeInput`, với ánh xạ nối `SnakeInput.δ`, được phát biểu trong một phạm trù abel bất kỳ. Bổ đề năm là `CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono`, và nửa đầu của bổ đề bốn là `CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono`. Mathlib chưa có chỉ số của một ánh xạ theo nghĩa của @def:exsq-index.
 

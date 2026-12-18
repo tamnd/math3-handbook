@@ -106,7 +106,7 @@ Trên $R = k$, mọi không gian con là một hạng tử trực tiếp, và c�
 2. $k[x]$-môđun của ma trận lũy linh $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ có tâm hóa tử $\{aI + bN\}$. Các phần tử lũy đẳng của nó thỏa mãn $(aI + bN)^2 = a^2I + 2abN = aI + bN$, nên $a \in \{0, 1\}$ và $b = 0$. Môđun này không có hạng tử trực tiếp nào ngoài $0$ và chính nó, như @sec:lmod-concrete đã thấy từ ba môđun con của nó.
 :::
 
-Một môđun khác không và không có hạng tử trực tiếp nào ngoài $0$ và chính nó được gọi là không phân tích được. Chương 9 chứng minh rằng mọi môđun có độ dài hữu hạn là tổng trực tiếp của các môđun không phân tích được, và các hạng tử là duy nhất nếu không kể đẳng cấu và thứ tự (định lý Krull-Schmidt). Chứng minh đó dựa trên @thm:lmod-summands-idempotents.
+Một môđun khác không và không có hạng tử trực tiếp nào ngoài $0$ và chính nó được gọi là không phân tích được. Chương 9 chứng minh rằng mọi môđun có độ dài hữu hạn là tổng trực tiếp của các môđun không phân tích được, và các hạng tử là duy nhất sai khác đẳng cấu và thứ tự (định lý Krull-Schmidt). Chứng minh đó dựa trên @thm:lmod-summands-idempotents.
 
 ## Tâm hóa tử
 
