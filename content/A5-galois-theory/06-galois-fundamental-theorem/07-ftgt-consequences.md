@@ -30,7 +30,7 @@ Now let $H = \operatorname{Gal}(L/\mathbb{C})$, a subgroup of $G$ of order $2^{k
 @fig:ftgt-fta draws the two halves of the proof. Analysis appears only in the two facts. Sylow's theorem pushes the odd part of the degree down to $\mathbb{R}$, where it must vanish, and the 2-group that is left would need a quadratic extension of $\mathbb{C}$.
 
 ::: figure fig:ftgt-fta {fig=a5-ftgt-fta width=0.7}
-The proof of @thm:ftgt-fta as two towers over $\mathbb{R}$ inside a Galois extension $L$ with $\lvert\operatorname{Gal}(L/\mathbb{R})\rvert = 2^km$, $m$ odd. Right: the fixed field $L^P$ of a Sylow 2-subgroup has odd degree $m$ over $\mathbb{R}$, so $m = 1$. Left: a field $E$ of degree 2 over $\mathbb{C}$ would come from a subgroup of index 2, and it cannot exist, so $L = \mathbb{C}$.
+The proof of @thm:ftgt-fta as two towers over $\mathbb{R}$ inside a Galois extension $L$ with $\lvert\operatorname{Gal}(L/\mathbb{R})\rvert = 2^km$, $m$ odd. Right: the fixed field $L^P$ of a Sylow 2-subgroup has odd degree $m$ over $\mathbb{R}$, so $m = 1$. Left: a field $E'$ of degree 2 over $\mathbb{C}$ would come from a subgroup of index 2, and it cannot exist, so $L = \mathbb{C}$.
 :::
 
 ## Constructible numbers

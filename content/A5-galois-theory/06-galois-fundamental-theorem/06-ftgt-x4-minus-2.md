@@ -98,7 +98,7 @@ for i, h := range subs {
 return out, subgroups.Hasse(subs), nil
 ```
 
-For $x^4 - 2$, with the roots numbered $\delta, i\delta, -\delta, -i\delta$, the generators are $\sigma = (0\,1\,2\,3)$ and $\tau = (1\,3)$. The tests of the package check the ten minimal polynomials. Most are the ones in the table, but for $\langle\sigma^2\rangle$ the search finds $\sqrt 2 + i\sqrt 2$, a root of $x^4 + 16$, and for $\langle\sigma\rangle$ it finds $2i$. For the whole field it finds $(1 + 2i)\delta$, with minimal polynomial
+For $x^4 - 2$, with the roots numbered $\delta, i\delta, -\delta, -i\delta$, the generators are $\sigma = (0\,1\,2\,3)$ and $\tau = (1\,3)$. The tests of the package check the minimal polynomials for the nine nontrivial subgroups. Most are the ones in the table, but for $\langle\sigma^2\rangle$ the search finds $\sqrt 2 + i\sqrt 2$, a root of $x^4 + 16$, and for $\langle\sigma\rangle$ it finds $2i$. For the whole field it finds $(1 + 2i)\delta$, with minimal polynomial
 $$ x^8 + 28x^4 + 2500 . $$
 So $L = \mathbb{Q}((1 + 2i)\sqrt[4]{2})$, a primitive element as @thm:sepn-primitive-element promises.
 

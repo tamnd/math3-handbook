@@ -94,7 +94,7 @@ $\zeta$ is a root of $x^4 + 1$, which is irreducible over $\mathbb{Q}$, so $[\ma
 
 - $\sigma_7$ is complex conjugation. The orbit sum of $\zeta$ is $\zeta + \zeta^7 = 2\cos(\pi/4) = \sqrt 2$. Fixed field $\mathbb{Q}(\sqrt 2)$.
 - $\sigma_3$: the orbit sum of $\zeta$ is $\zeta + \zeta^3 = e^{i\pi/4} + e^{3i\pi/4} = i\sqrt 2$. Fixed field $\mathbb{Q}(\sqrt{-2})$.
-- $\sigma_5$ sends $\zeta$ to $\zeta^5 = -\zeta$, so the orbit sum of $\zeta$ is 0, which generates nothing. The next power works: $\sigma_5(\zeta^2) = \zeta^{10} = \zeta^2 = i$, so the orbit sum of $\zeta^2$ is $2i$. Fixed field $\mathbb{Q}(i)$.
+- $\sigma_5$ sends $\zeta$ to $\zeta^5 = -\zeta$, so the orbit sum of $\zeta$ is 0, which generates nothing. The next power works: $\sigma_5(\zeta^2) = \zeta^{10} = \zeta^2 = i$, so the orbit of $\zeta^2$ is $\{i\}$, and its orbit sum is $i$. Fixed field $\mathbb{Q}(i)$.
 
 Each generator has two conjugates, $\pm$ itself, so each field has degree 2, the index of its subgroup.
 :::

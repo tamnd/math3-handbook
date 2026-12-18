@@ -45,7 +45,7 @@ The theorem turns the lattice of intermediate fields into the [[subgroup-lattice
 
 ## The quotient
 
-Part 3 is clearest in an example. Take $L = \mathbb{Q}(\theta, \omega)$ with $\theta = \sqrt[3]{2}$, $G = S_3$, and $E = \mathbb{Q}(\omega)$. The automorphism $\rho$ fixes $\omega$, so $\operatorname{Gal}(L/E) = \langle\rho\rangle = A_3$. It has index 2, so it is normal, and $E/\mathbb{Q}$ is Galois, as the splitting field of $x^2 + x + 1$. Restricting to $E$ sends the three elements of $A_3$ to the identity and the three reflections $\kappa, \rho\kappa, \rho^2\kappa$ to complex conjugation on $\mathbb{Q}(\omega)$ (@fig:ftgt-quotient).
+Part 3 is clearest in an example. Take $L = \mathbb{Q}(\theta, \omega)$ with $\theta = \sqrt[3]{2}$, $G = S_3$, and $E = \mathbb{Q}(\omega)$. The automorphism $\rho$ fixes $\omega$, so $\operatorname{Gal}(L/E) = \langle\rho\rangle = A_3$, the alternating group of the even permutations. It has index 2, so it is normal, and $E/\mathbb{Q}$ is Galois, as the splitting field of $x^2 + x + 1$. Restricting to $E$ sends the three elements of $A_3$ to the identity and the three reflections $\kappa, \rho\kappa, \rho^2\kappa$ to complex conjugation on $\mathbb{Q}(\omega)$ (@fig:ftgt-quotient).
 
 ::: figure fig:ftgt-quotient {fig=a5-ftgt-quotient width=0.8}
 Restriction from $S_3 = \operatorname{Gal}(\mathbb{Q}(\theta, \omega)/\mathbb{Q})$ to $\mathbb{Q}(\omega)$. The coset $A_3 = \{1, \rho, \rho^2\}$ fixes $\omega$ and goes to the identity; the coset $\kappa A_3$ sends $\omega$ to $\omega^2$ and goes to complex conjugation. The kernel is $A_3 = \operatorname{Gal}(L/\mathbb{Q}(\omega))$.

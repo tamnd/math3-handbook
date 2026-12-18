@@ -80,7 +80,7 @@ The field $E$ itself need not be Galois over $K$: $\mathbb{Q}(\sqrt[3]{2})$ lies
 If $L/E$ and $E/K$ are Galois, $L/K$ need not be. In $\mathbb{Q} \subset \mathbb{Q}(\sqrt 2) \subset \mathbb{Q}(\sqrt[4]{2})$, both steps have degree 2 and so are Galois, but $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ is not normal (@ex:sepn-not-transitive). It has only two automorphisms, $\sqrt[4]{2} \mapsto \pm\sqrt[4]{2}$, and its degree is 4.
 :::
 
-Every finite separable extension $L/K$ lies in a Galois extension. Its normal closure $M$ (@def:sepn-normal-closure) is the splitting field of the product of the minimal polynomials of the generators, which are separable. So $M/K$ is Galois by (a). This is how questions about a field like $\mathbb{Q}(\sqrt[3]{2})$ are answered: we pass to $\mathbb{Q}(\sqrt[3]{2}, \omega)$ and use its group.
+Every finite separable extension $L/K$ lies in a Galois extension. Its normal closure $M$ (@def:sepn-normal-closure) is the splitting field of the product of the distinct minimal polynomials of the generators, which is separable. So $M/K$ is Galois by (a). This is how questions about a field like $\mathbb{Q}(\sqrt[3]{2})$ are answered: we pass to $\mathbb{Q}(\sqrt[3]{2}, \omega)$ and use its group.
 
 ::: check chk:ftgt-galois
 1. Is $\mathbb{Q}(\sqrt 2, i)/\mathbb{Q}$ Galois? Give a polynomial whose splitting field it is.
