@@ -51,9 +51,6 @@ title: Solutions
 ::: solution exr:qrl-house-34
 1. $\alpha = -5$, $v_1 = 3 + 5 = 8$, $v = (1, \tfrac12)$, and $\beta = 2/(1 + \tfrac14) = \tfrac85$. Then $v^{\mathsf T} x = 3 + 2 = 5$, and $x - \tfrac85 \cdot 5 \, v = (3, 4) - 8 (1, \tfrac12) = (-5, 0)$.
 2. $\alpha = 5$, $v_1 = -3 - 5 = -8$, $v = (1, -\tfrac12)$, and $\beta = \tfrac85$. Then $v^{\mathsf T} x = -3 - 2 = -5$, and $x + 8 v = (-3, 4) + (8, -4) = (5, 0)$.
-3. For $v = (1, \pm \tfrac12)$ and $\beta = \tfrac85$, $\beta v v^{\mathsf T} = \tfrac85 \begin{pmatrix} 1 & \pm \frac12 \\ \pm \frac12 & \frac14 \end{pmatrix}$, so
-$$ I - \beta v v^{\mathsf T} = \begin{pmatrix} -\frac35 & \mp \frac45 \\ \mp \frac45 & \frac35 \end{pmatrix} . $$
-Both are symmetric. The columns have length $\sqrt{9 + 16}/5 = 1$ and are orthogonal, since $-\tfrac35 \cdot (\mp \tfrac45) + (\mp \tfrac45) \cdot \tfrac35 = 0$.
 :::
 
 ::: solution exr:qrl-givens-34
@@ -63,9 +60,8 @@ Both are symmetric. The columns have length $\sqrt{9 + 16}/5 = 1$ and are orthog
 :::
 
 ::: solution exr:qrl-cost-2n
-1. $R$ alone costs $2 (2n) n^{2} - \tfrac23 n^{3} = \tfrac{10}{3} n^{3}$ flops, and $R$ with $Q(:, 1{:}n)$ costs $\tfrac{20}{3} n^{3}$.
-2. $A^{\mathsf T} A$ costs $m n^{2} = 2 n^{3}$ with symmetry, $A^{\mathsf T} b$ costs $2 m n = 4 n^{2}$, and Cholesky $\tfrac13 n^{3}$. The total is $\tfrac73 n^{3}$ to leading order.
-3. Givens QR costs $3 m n^{2} - n^{3} = 5 n^{3}$. For $R$ the order is: normal equations $\tfrac73 n^{3}$, Householder $\tfrac{10}{3} n^{3}$, Givens $5 n^{3}$.
+1. $R$ only costs $2 (2n) n^{2} - \tfrac23 n^{3} = \tfrac{10}{3} n^{3}$ flops, and $R$ with $Q(:, 1{:}n)$ costs $\tfrac{20}{3} n^{3}$.
+2. $A^{\mathsf T} A$ costs $m n^{2} = 2 n^{3}$ with symmetry, $A^{\mathsf T} b$ costs $2 m n = 4 n^{2}$, and Cholesky $\tfrac13 n^{3}$. The total is $\tfrac73 n^{3}$ to leading order, less than the $\tfrac{10}{3} n^{3}$ of Householder QR for $R$.
 :::
 
 ::: solution exr:qrl-pivot-hand
@@ -118,8 +114,7 @@ theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
 1. $H_1 H_2 = I - \beta_1 v_1 v_1^{\mathsf T} - \beta_2 v_2 v_2^{\mathsf T} + \beta_1 \beta_2 (v_1^{\mathsf T} v_2) v_1 v_2^{\mathsf T}$. This is $I - Y T Y^{\mathsf T}$ with
 $$ T = \begin{pmatrix} \beta_1 & -\beta_1 \beta_2 v_1^{\mathsf T} v_2 \\ 0 & \beta_2 \end{pmatrix} , $$
 which is @eq:qrl-wy for $k = 2$.
-2. $W = Y T = [\beta_1 v_1 \;\; \beta_2 v_2 - \beta_1 \beta_2 (v_1^{\mathsf T} v_2) v_1]$.
-3. $v_1^{\mathsf T} v_2 = 1$, so $T = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}$. Directly, $H_2 e_1 = e_1$ and $H_1 e_1 = e_1 - v_1 = (0, -1, 0)$. By the formula, $Y^{\mathsf T} e_1 = (1, 0)$, $T (1, 0) = (1, 0)$, $Y (1, 0) = v_1$, and $e_1 - v_1 = (0, -1, 0)$.
+2. $v_1^{\mathsf T} v_2 = 1$, so $T = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}$. Directly, $H_2 e_1 = e_1$ and $H_1 e_1 = e_1 - v_1 = (0, -1, 0)$. By the formula, $Y^{\mathsf T} e_1 = (1, 0)$, $T (1, 0) = (1, 0)$, $Y (1, 0) = v_1$, and $e_1 - v_1 = (0, -1, 0)$.
 :::
 
 ::: solution exr:qrl-rotation-error
@@ -163,5 +158,4 @@ The test `TestOrthogonality` of the package `qr` does part 1. It prints, for exa
 
 1. The classical method follows $u \kappa^{2}$ up to $\kappa = 10^{7}$ and is of order 1 from $10^{9}$ on. The modified method follows $u \kappa$ over the whole range. The other two stay below $10^{-15}$.
 2. A fit of $\log_{10}$ of the loss against $\log_{10} \kappa$ over $\kappa \le 10^{7}$ gives a slope near 2 for the classical method. Over the whole range the modified method gives a slope near 1, with scatter from one matrix to the next.
-3. Modified Gram-Schmidt run twice also keeps the loss near $u$: the second pass removes the components along earlier columns that the first pass left, as for the classical method. It costs as much as classical Gram-Schmidt run twice and has less parallelism.
 :::

@@ -2,7 +2,7 @@
 title: The conditioning of least squares
 ---
 
-Let $A$ be $m \times n$ with full column rank, and let $x$ minimize $\lVert b - A x \rVert_2$. A1 showed that $x$ solves the [[normal-equations|normal equations]] $A^{\mathsf T} A x = A^{\mathsf T} b$ (@thm:normal-equations) and the triangular system $R x = Q^{\mathsf T} b$ (@thm:least-squares-qr). It also bounded the change of $x$ when only $b$ changes (@prop:lsq-sensitivity). This section adds changes of $A$, proves that least squares by Householder QR is backward stable, and compares three ways to compute $x$.
+Let $A$ be $m \times n$ with full column rank, and let $x$ minimize $\lVert b - A x \rVert_2$. By A1, $x$ solves the [[normal-equations|normal equations]] $A^{\mathsf T} A x = A^{\mathsf T} b$ (@thm:normal-equations) and $R x = Q^{\mathsf T} b$ (@thm:least-squares-qr), and @prop:lsq-sensitivity bounded the change of $x$ when $b$ changes. This section adds changes of $A$ and compares three ways to compute $x$.
 
 ## The angle between b and the range
 
@@ -33,11 +33,7 @@ $$ \lVert x'(0) \rVert_2 \le \frac{\varepsilon \lVert b \rVert_2 + \varepsilon \
 Divide by $\lVert x \rVert_2$ and use $\kappa = \lVert A \rVert_2 / \sigma_n$. By @eq:qrl-theta, $\lVert b \rVert_2 \cos \theta = \lVert A x \rVert_2 \le \lVert A \rVert_2 \lVert x \rVert_2$ and $\lVert r \rVert_2 = \lVert b \rVert_2 \sin \theta$. So the three terms are at most $\varepsilon \kappa / \cos \theta$, $\varepsilon \kappa$ and $\varepsilon \kappa^{2} \tan \theta$. Since $\kappa \le \kappa / \cos \theta$, the sum is at most the right side of @eq:qrl-ls-perturbation.
 :::
 
-The term $\kappa^{2} \tan \theta$ is new. It comes from $E^{\mathsf T} r$: a change of $A$ turns the range, and the residual, which is orthogonal to the old range, gains a component in the new one. When the fit is good, $\tan \theta$ is small and the bound is about $\kappa \varepsilon$. When the residual is large, the square of the condition number appears for every method, because it is in the problem.
-
-The first-order bound has a counterpart that holds for every $\varepsilon$ with $\kappa \varepsilon < 1$. It is due to Wedin [@wedin1973], in the form of [@higham2002], Chapter 20:
-$$ \frac{\lVert \delta x \rVert_2}{\lVert x \rVert_2} \le \frac{\kappa \varepsilon}{1 - \kappa \varepsilon} \Bigl( 2 + (\kappa + 1) \frac{\lVert r \rVert_2}{\lVert A \rVert_2 \lVert x \rVert_2} \Bigr) , \qquad \frac{\lVert \delta r \rVert_2}{\lVert b \rVert_2} \le (1 + 2 \kappa) \varepsilon , $$ {#eq:qrl-wedin}
-where $\delta r$ is the change of the residual. The bound on $\delta x$ has the same two terms, $\kappa$ and $\kappa^{2}$ times the size of the residual. The residual itself is better conditioned than $x$: its bound has no $\kappa^{2}$ term.
+The term $\kappa^{2} \tan \theta$ comes from $E^{\mathsf T} r$: a change of $A$ turns the range, and the residual gains a component in the new range. When the fit is good the bound is about $\kappa \varepsilon$. When the residual is large, $\kappa^{2}$ appears for every method, because it is in the problem.
 
 ## Least squares by Householder QR
 
@@ -48,7 +44,7 @@ where $\delta r$ is the change of the residual. The bound on $\delta x$ has the 
 4. the norm of the residual is $\lVert c_{n + 1 : m} \rVert_2$
 :::
 
-The matrix $Q$ is never formed. Step 2 costs about $4 m n - 2 n^{2}$ flops, and the whole computation costs $2 m n^{2} - \tfrac23 n^{3}$ flops to leading order. The normal equations cost $m n^{2}$ flops for $A^{\mathsf T} A$ and $\tfrac13 n^{3}$ for Cholesky, about half as much when $m \gg n$.
+The matrix $Q$ is never formed, and the cost is $2 m n^{2} - \tfrac23 n^{3}$ flops to leading order. The normal equations cost $m n^{2} + \tfrac13 n^{3}$, about half as much when $m \gg n$.
 
 ::: theorem thm:qrl-ls-backward-stable (Least squares by Householder QR is backward stable)
 Let $A \in \mathbb{R}^{m \times n}$ have full column rank, and let $\hat{x}$ be computed by @alg:qrl-lsq under @eq:bks-model. Then $\hat{x}$ is the exact least squares solution of
@@ -62,26 +58,19 @@ with $\lVert \Delta a_j^{(1)} \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert
 $$ \Delta A = \Delta A_1 + Q \begin{bmatrix} \Delta R \\ 0 \end{bmatrix} , \qquad \text{so} \qquad A + \Delta A = Q \begin{bmatrix} \hat{R} + \Delta R \\ 0 \end{bmatrix} . $$
 For every $y$,
 $$ \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2^{2} = \lVert \hat{c}_{1 : n} - (\hat{R} + \Delta R) y \rVert_2^{2} + \lVert \hat{c}_{n + 1 : m} \rVert_2^{2} , $$
-because $Q$ is orthogonal. The first term is 0 for $y = \hat{x}$, so $\hat{x}$ is the minimizer. Finally, column $j$ of $Q [\Delta R; 0]$ has norm at most $\gamma_n \lVert \hat{r}_j \rVert_2$, and $\lVert \hat{r}_j \rVert_2 = \lVert a_j + \Delta a_j^{(1)} \rVert_2 \le (1 + \tilde{\gamma}_{mn}) \lVert a_j \rVert_2$. Adding this to $\lVert \Delta a_j^{(1)} \rVert_2$ gives a bound of the form $\tilde{\gamma}_{mn} \lVert a_j \rVert_2$.
+because $Q$ is orthogonal, and the first term is 0 for $y = \hat{x}$. Column $j$ of $Q [\Delta R; 0]$ has norm at most $\gamma_n \lVert \hat{r}_j \rVert_2 \le \gamma_n (1 + \tilde{\gamma}_{mn}) \lVert a_j \rVert_2$, which gives the bound on $\Delta a_j$.
 :::
 
-With @eq:qrl-wedin, the theorem bounds the error of $\hat{x}$ by a multiple of $u (\kappa + \kappa^{2} \tan \theta)$. The normal equations do worse when the residual is small. Forming $A^{\mathsf T} A$ in floating point makes an error of relative size $u$ in a matrix of condition $\kappa^{2}$ (@prop:dls-normal-equations-condition), so their error is of order $u \kappa^{2}$ whatever $\theta$ is.
+With @eq:qrl-ls-perturbation, the theorem bounds the error of $\hat{x}$ by a multiple of $u (\kappa / \cos \theta + \kappa^{2} \tan \theta)$ to first order. The normal equations do worse when the residual is small. Forming $A^{\mathsf T} A$ in floating point makes an error of relative size $u$ in a matrix of condition $\kappa^{2}$ (@prop:dls-normal-equations-condition), so their error is of order $u \kappa^{2}$ whatever $\theta$ is.
 
 ## The experiment
 
-The test `TestLeastSquares` builds problems with $m = 40$, $n = 10$, $\lVert A \rVert_2 = 1$, $\kappa_2(A) = \kappa$, a solution $x$ of norm 1, and a residual $r$ of norm $\rho$, orthogonal to the range of $A$. It sets $b = A x + r$, so the exact solution is known. The vector $r$ is built from the part of a random orthogonal matrix that is orthogonal to the range, independent of the Householder vectors of $A$. @fig:qrl-ls-sensitivity shows the relative errors for $\rho = 10^{-10}$ and $\rho = 1$. Some of the numbers:
+The test `TestLeastSquares` builds problems with $m = 40$, $n = 10$, $\lVert A \rVert_2 = 1$, $\kappa_2(A) = \kappa$, a solution $x$ of norm 1, and a residual $r$ of norm $\rho$, orthogonal to the range of $A$. It sets $b = A x + r$, so the exact solution is known. @fig:qrl-ls-sensitivity shows the relative errors for $\rho = 10^{-10}$ and $\rho = 1$.
 
-| $\kappa$ | $10^{2}$ | $10^{4}$ | $10^{6}$ | $10^{8}$ |
-| --- | --- | --- | --- | --- |
-| QR, $\rho = 10^{-10}$ | $2.3 \cdot 10^{-15}$ | $4.2 \cdot 10^{-14}$ | $4.0 \cdot 10^{-12}$ | $8.4 \cdot 10^{-10}$ |
-| normal equations, $\rho = 10^{-10}$ | $1.8 \cdot 10^{-13}$ | $2.5 \cdot 10^{-10}$ | $1.3 \cdot 10^{-5}$ | $2.0 \cdot 10^{-1}$ |
-| QR, $\rho = 1$ | $2.9 \cdot 10^{-14}$ | $9.7 \cdot 10^{-10}$ | $2.1 \cdot 10^{-6}$ | $7.7 \cdot 10^{-3}$ |
-| normal equations, $\rho = 1$ | $3.9 \cdot 10^{-13}$ | $1.8 \cdot 10^{-9}$ | $1.1 \cdot 10^{-5}$ | $1.5 \cdot 10^{-1}$ |
-
-With the small residual, QR follows $u \kappa$ and the normal equations follow $u \kappa^{2}$. At $\kappa = 10^{9}$, $u \kappa^{2} \approx 10^{2}$, the computed $A^{\mathsf T} A$ is not positive definite, and Cholesky stops. With the large residual both methods follow $u \kappa^{2}$, and QR is better by a factor between 1.3 and 20. The test checks that the QR error stays below $100 u (\kappa + \kappa^{2} \rho)$.
+With the small residual, QR follows $u \kappa$ and the normal equations follow $u \kappa^{2}$: at $\kappa = 10^{6}$ the errors are $4.0 \cdot 10^{-12}$ and $1.3 \cdot 10^{-5}$. At $\kappa = 10^{9}$, $u \kappa^{2} \approx 10^{2}$, the computed $A^{\mathsf T} A$ is not positive definite, and Cholesky stops. With the large residual both methods follow $u \kappa^{2}$, and QR is better by a factor between 1.3 and 20. The test checks that the QR error stays below $100 u (\kappa + \kappa^{2} \rho)$.
 
 ::: figure fig:qrl-ls-sensitivity {fig=c3-qrl-ls-sensitivity width=0.95}
-Relative error of the least squares solution against $\kappa_2(A)$, both on a scale of powers of ten, for $m = 40$ and $n = 10$. (a) Residual of norm $10^{-10}$. (b) Residual of norm 1. Black dots: Householder QR. Accent dots: the normal equations with Cholesky. The grey lines are $u \kappa$ and $u \kappa^{2}$. In (a) QR follows the lower line and the normal equations the upper one. In (b) both rise with the upper line and stay near or below it. Missing accent dots mark matrices where Cholesky failed.
+Relative error of the least squares solution against $\kappa_2(A)$, both on a scale of powers of ten, for $m = 40$ and $n = 10$. (a) Residual of norm $10^{-10}$. (b) Residual of norm 1. Black dots: Householder QR. Accent dots: the normal equations with Cholesky. The grey lines are $u \kappa$ and $u \kappa^{2}$. Missing accent dots mark matrices where Cholesky failed.
 :::
 
 ## The augmented system
@@ -107,9 +96,9 @@ $$ K_\alpha \begin{bmatrix} s u_i \\ t v_i \end{bmatrix} = \begin{bmatrix} (\alp
 This is $\lambda (s u_i, t v_i)$ when $\alpha s + \sigma_i t = \lambda s$ and $\sigma_i s = \lambda t$, that is, when $(s, t)$ is an eigenvector of $\begin{bmatrix} \alpha & \sigma_i \\ \sigma_i & 0 \end{bmatrix}$. Its eigenvalues are the roots of $\lambda^{2} - \alpha \lambda - \sigma_i^{2} = 0$, which are @eq:qrl-augmented-eigenvalues. The $m - n + 2n = m + n$ eigenvectors found are orthogonal, so they are all of them. The root $\lambda_i^{-}$ is 0 exactly when $\sigma_i = 0$, and otherwise $\lambda_i^{-} < 0 < \alpha < \lambda_i^{+}$.
 :::
 
-The choice of $\alpha$ matters. For $\alpha = 1$ and $\lVert A \rVert_2 = 1$ the eigenvalue of largest size is $\lambda_1^{+} \approx 1.618$ and the smallest is $\lvert \lambda_n^{-} \rvert \approx \sigma_n^{2}$, so $\kappa_2(K_1) \approx 1.618 \kappa^{2}$: as bad as the normal equations. For $\alpha = \sigma_n / \sqrt{2}$, $\lambda_n^{-} = -\alpha$, and $\kappa_2(K_\alpha) \approx \sigma_1 / \alpha = \sqrt{2} \kappa$ [@bjorck1996, Chapter 2]. The test `TestAugmentedEigenvalues` takes $m = 8$, $n = 3$ and $\kappa = 100$, and finds $\kappa_2(K_1) = 1.618 \cdot 10^{4}$ and $\kappa_2(K_\alpha) = 141.9$ against $\sqrt{2} \kappa = 141.4$. In `TestLeastSquares`, LU with partial pivoting on $K_\alpha$ with this $\alpha$ comes within a factor of 10 of QR, while $\alpha = 1$ is about as accurate as the normal equations.
+The choice of $\alpha$ matters. For $\alpha = 1$ and $\lVert A \rVert_2 = 1$, $\lambda_1^{+} \approx 1.618$ and $\lvert \lambda_n^{-} \rvert \approx \sigma_n^{2}$, so $\kappa_2(K_1) \approx 1.618 \kappa^{2}$, as bad as the normal equations. For $\alpha = \sigma_n / \sqrt{2}$, $\lambda_n^{-} = -\alpha$ and $\kappa_2(K_\alpha) \approx \sqrt{2} \kappa$ [@bjorck1996, Chapter 2]. The test `TestAugmentedEigenvalues` finds $\kappa_2(K_\alpha) = 141.9$ for $\kappa = 100$.
 
-The augmented system is larger than the normal equations, but it does not form $A^{\mathsf T} A$. When $A$ is large and sparse, $A^{\mathsf T} A$ can be much denser than $A$, while $K_\alpha$ has the nonzeros of $A$ twice and a diagonal. A sparse $L D L^{\mathsf T}$ factorization with the pivoting of Chapter 3 then solves it. The value $\sigma_n$ is not known in advance, but an estimate of its order is enough.
+The augmented system does not form $A^{\mathsf T} A$. For sparse $A$, $K_\alpha$ stays sparse, and a sparse $L D L^{\mathsf T}$ factorization with the pivoting of Chapter 3 solves it.
 
 ::: check chk:qrl-ls-condition
 1. For $b \in \operatorname{range}(A)$, what are $\theta$ and the bound @eq:qrl-ls-perturbation?

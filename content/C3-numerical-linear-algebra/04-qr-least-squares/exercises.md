@@ -7,7 +7,6 @@ Use the sign rule of @sec:qrl-householder.
 
 1. For $x = (3, 4)$ find $\alpha$, the vector $v$ with $v_1 = 1$, and $\beta$. Check that $(I - \beta v v^{\mathsf T}) x = \alpha e_1$.
 2. Do the same for $x = (-3, 4)$.
-3. Write out the two matrices $I - \beta v v^{\mathsf T}$, and check that each is symmetric and orthogonal.
 :::
 
 ::: exercise exr:qrl-givens-34 {level=1}
@@ -19,9 +18,8 @@ Use the sign rule of @sec:qrl-householder.
 ::: exercise exr:qrl-cost-2n {level=1}
 Let $m = 2n$.
 
-1. Use @prop:qrl-householder-cost to count the flops of Householder QR for $R$ alone, and for $R$ and the first $n$ columns of $Q$.
-2. Count the flops of the normal equations: $A^{\mathsf T} A$ (use symmetry), $A^{\mathsf T} b$ and Cholesky.
-3. Count the flops of QR by Givens rotations, from @sec:qrl-givens. Rank the three methods for $R$ by cost.
+1. Use @prop:qrl-householder-cost to count the flops of Householder QR for $R$ only, and for $R$ and the first $n$ columns of $Q$.
+2. Count the flops of the normal equations: $A^{\mathsf T} A$ (use symmetry), $A^{\mathsf T} b$ and Cholesky. Which is cheaper?
 :::
 
 ::: exercise exr:qrl-pivot-hand {level=1}
@@ -77,8 +75,7 @@ theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
 Let $H_1 = I - \beta_1 v_1 v_1^{\mathsf T}$ and $H_2 = I - \beta_2 v_2 v_2^{\mathsf T}$.
 
 1. Expand $H_1 H_2$ and find $T$ with $H_1 H_2 = I - Y T Y^{\mathsf T}$ for $Y = [v_1 \; v_2]$. Compare with @eq:qrl-wy.
-2. Find $W$ with $H_1 H_2 = I - W Y^{\mathsf T}$.
-3. For $m = 3$, $v_1 = (1, 1, 0)$ and $v_2 = (0, 1, 1)$, with $\beta_1 = \beta_2 = 1$, compute $T$ and check the formula on the vector $e_1$.
+2. For $m = 3$, $v_1 = (1, 1, 0)$ and $v_2 = (0, 1, 1)$, with $\beta_1 = \beta_2 = 1$, compute $T$ and check the formula on the vector $e_1$.
 :::
 
 ::: exercise exr:qrl-rotation-error {level=3}
@@ -136,12 +133,9 @@ Repeat the experiment of @fig:qrl-orthogonality.
 
 1. For $\kappa = 10, 10^{2}, \dots, 10^{14}$, build a $60 \times 12$ matrix $A = U \Sigma V^{\mathsf T}$ with $\kappa_2(A) = \kappa$, and compute $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2$ for @alg:qrl-cgs, @alg:qrl-mgs, @alg:qrl-cgs2 and Householder QR.
 2. Fit the slopes of the classical and modified methods on the scale of powers of ten, and compare with 2 and 1.
-3. Run modified Gram-Schmidt twice, and compare it with classical Gram-Schmidt run twice.
 :::
 
 ## Talk about it
 
 - Classical Gram-Schmidt loses orthogonality as $u \kappa^{2}$, yet Krylov solvers use it, run twice. When is a cheaper or more parallel method worth twice the arithmetic?
-- @thm:qrl-mgs-householder says that modified Gram-Schmidt computes the same numbers as Householder QR on a larger matrix. Is $\hat{Q}$ from modified Gram-Schmidt a bad answer or a different answer?
 - The term $\kappa^{2} \tan \theta$ belongs to the problem, not to the method. If the data do not fit, what does it mean to compute the least squares solution to full accuracy?
-- Column pivoting fails on the Kahan matrix and works on almost every matrix in practice. Compare with partial pivoting and the growth factor of Chapter 3.

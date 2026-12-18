@@ -2,13 +2,13 @@
 title: Householder QR is backward stable
 ---
 
-A2 stated that Householder QR is backward stable (@prop:nla-householder-stable) and left the proof to this volume. The proof has three steps, each a lemma: the computed reflection is close to an exact one, one computed reflection applied to a vector is an exact reflection of a nearby vector, and errors of a sequence of reflections add up. We follow [@higham2002], Chapter 19.
+A2 stated that Householder QR is backward stable (@prop:nla-householder-stable) and left the proof to this volume. The proof has three lemmas, and we follow [@higham2002], Chapter 19.
 
 ## Constants that we do not track
 
-The constants in these bounds depend on details such as the way the norm is computed. They do not matter for the conclusion, so we hide them. For an integer $k$ let
+The constants in these bounds depend on details such as the way the norm is computed, so we hide them. For an integer $k$ let
 $$ \tilde{\gamma}_k = \frac{c k u}{1 - c k u} , $$ {#eq:qrl-gamma-tilde}
-where $c$ is a small integer constant whose value we do not state, and which may change from one line to the next. The rules of @lem:bks-gamma-rules hold for $\tilde{\gamma}_k$ as for $\gamma_k$, with $c$ enlarged where needed. In particular $(1 + \tilde{\gamma}_k)(1 + \tilde{\gamma}_j) \le 1 + \tilde{\gamma}_{k + j}$ and $j \tilde{\gamma}_k \le \tilde{\gamma}_{jk}$. Throughout, the reflection for a vector $x \in \mathbb{R}^m$ is $P = I - \beta v v^{\mathsf T}$ with $v = x - \alpha e_1$, $\alpha = -\operatorname{sign}(x_1) \lVert x \rVert_2$ and $\beta = 2/(v^{\mathsf T} v)$. Scaling $v$ to $v_1 = 1$, as `House` does, adds one rounding to each entry and changes nothing below.
+where $c$ is a small integer constant whose value we do not state, and which may change from one line to the next. The rules of @lem:bks-gamma-rules hold for $\tilde{\gamma}_k$, with $c$ enlarged where needed; in particular $(1 + \tilde{\gamma}_k)(1 + \tilde{\gamma}_j) \le 1 + \tilde{\gamma}_{k + j}$ and $j \tilde{\gamma}_k \le \tilde{\gamma}_{jk}$. Throughout, the reflection for a vector $x \in \mathbb{R}^m$ is $P = I - \beta v v^{\mathsf T}$ with $v = x - \alpha e_1$, $\alpha = -\operatorname{sign}(x_1) \lVert x \rVert_2$ and $\beta = 2/(v^{\mathsf T} v)$. Scaling $v$ to $v_1 = 1$, as `House` does, adds one rounding to each entry and changes nothing below.
 
 ## One reflection
 
@@ -60,22 +60,22 @@ Each column $\hat{q}_j$ that the program forms from the stored reflections satis
 :::
 
 ::: proof
-Step $k$ of the algorithm computes $\hat{v}_k$ and $\hat{\beta}_k$ from column $k$ of the computed matrix $\hat{A}^{(k)}$. Let $P_k$ be the exact reflection, of order $m$, for that computed column: the identity in the first $k - 1$ coordinates and $I - \beta v v^{\mathsf T}$ for the exact $v$ and $\beta$ of the vector $\hat{A}^{(k)}(k \colon m, k)$. The matrices $P_1, \dots, P_n$ depend on the rounding errors, but they are fixed once the program has run, and they are exact reflections. Let $Q = P_1 P_2 \cdots P_n$.
+Step $k$ of the algorithm computes $\hat{v}_k$ and $\hat{\beta}_k$ from column $k$ of the computed matrix $\hat{A}^{(k)}$. Let $P_k$ be the exact reflection, of order $m$, for that computed column: the identity in the first $k - 1$ coordinates and $I - \beta v v^{\mathsf T}$ for the exact $v$ and $\beta$ of the vector $\hat{A}^{(k)}(k \colon m, k)$. The matrices $P_1, \dots, P_n$ depend on the rounding errors, but they are fixed and exact. Let $Q = P_1 P_2 \cdots P_n$.
 
-Column $j$ of $A$ passes through the steps $1, \dots, n$. At step $k$ it is changed only in the rows $k$ to $m$, by the computed reflection, so by @lem:qrl-apply-reflection the new column is $P_k$ times the old one plus a vector $f_k$ with $\lVert f_k \rVert_2 \le \tilde{\gamma}_m$ times the norm of the old column. For $k = j$ the entries that the program sets, $\hat{\alpha}$ and the zeros, are covered by the second part of that lemma. For $k > j$ the column is not changed, and $f_k = 0$ is consistent with $P_k$, which leaves the zero entries below row $j$ alone. So @lem:qrl-sequence applies with $r = n$, and column $j$ of the final matrix is $\hat{r}_j = Q^{\mathsf T} (a_j + \Delta a_j)$ with $\lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{nm} \lVert a_j \rVert_2$. Multiplying by $Q$ gives @eq:qrl-householder-stable.
+Column $j$ of $A$ passes through the steps $1, \dots, n$. At step $k$ the computed reflection changes it in the rows $k$ to $m$. By @lem:qrl-apply-reflection the new column is $P_k$ times the old one plus a vector $f_k$ with $\lVert f_k \rVert_2 \le \tilde{\gamma}_m$ times the norm of the old column. For $k = j$ the entries that the program sets, $\hat{\alpha}$ and the zeros, are covered by the second part of that lemma. For $k > j$ the column is not changed, and $f_k = 0$, since $P_k$ does not change the zero entries below row $j$. So @lem:qrl-sequence applies with $r = n$, and column $j$ of the final matrix is $\hat{r}_j = Q^{\mathsf T} (a_j + \Delta a_j)$ with $\lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{nm} \lVert a_j \rVert_2$. Multiplying by $Q$ gives @eq:qrl-householder-stable.
 
 The program forms $\hat{Q}$ by applying the stored reflections in the order $n, \dots, 1$ to the columns $e_j$ of the identity. The same argument with the order reversed gives $\hat{q}_j = P_1 \cdots P_n (e_j + \Delta e_j) = Q (e_j + \Delta e_j)$ with $\lVert \Delta e_j \rVert_2 \le \tilde{\gamma}_{mn}$. The bound in the Frobenius norm follows by summing the squares over the $n$ columns.
 :::
 
-Two consequences matter in practice. First, $\hat{Q}$ is orthogonal to working accuracy: $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert$ is of order $\tilde{\gamma}_{mn}$, whatever the condition of $A$. Second, the residual is small: with $Q_1$ the first $n$ columns of $Q$, $\hat{Q} \hat{R} = Q_1 \hat{R} + (\hat{Q} - Q_1) \hat{R}$ differs from $A$ by $\Delta A$ plus a term of order $\sqrt{n} \, \tilde{\gamma}_{mn} \lVert A \rVert_F$. Neither statement says that $\hat{R}$ is close to the exact $R$. That error depends on the condition of $A$, as for any backward stable method (@thm:bks-forward-from-backward).
+So $\hat{Q}$ is orthogonal to working accuracy whatever the condition of $A$, and $\hat{Q} \hat{R}$ differs from $A$ by a term of order $\sqrt{n} \, \tilde{\gamma}_{mn} \lVert A \rVert_F$. Neither statement says that $\hat{R}$ is close to the exact $R$; that error depends on the condition of $A$ (@thm:bks-forward-from-backward).
 
-The bound $\tilde{\gamma}_{mn}$ is a worst case. The test `TestHouseholderQR` factors 10 random Gaussian matrices, from $30 \times 10$ to $75 \times 28$, and finds at most
+The bound $\tilde{\gamma}_{mn}$ is a worst case. On 10 random Gaussian matrices, from $30 \times 10$ to $75 \times 28$, the test `TestHouseholderQR` finds at most
 $$ \frac{\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2}{n u} = 0.68 , \qquad \frac{\lVert A - \hat{Q} \hat{R} \rVert_F}{n u \lVert A \rVert_F} = 0.28 , $$
-where $\hat{Q}$ is the $m \times n$ matrix of the first $n$ columns. The test fails if either ratio is above 10. The constants $c m n$ of the bound are far larger, because rounding errors of random sign partly cancel, as @prop:bks-probabilistic explains.
+where $\hat{Q}$ has the first $n$ columns. The constants $c m n$ of the bound are far larger, because rounding errors of random sign partly cancel (@prop:bks-probabilistic).
 
 ## Givens QR
 
-The proof uses only three facts: each computed transformation is an exact orthogonal map of the vector plus a small error, the exact maps do not depend on the column, and the errors add up as in @lem:qrl-sequence. All three hold for rotations. A computed rotation changes two entries, and the error is $c u$ times the norm of those two entries for a small $c$. So Givens QR is backward stable as well, with a constant that grows with the number of rotations that touch a column. Grouping rotations that act on disjoint pairs of rows lowers the count, and with it the constant [@higham2002, Chapter 19]. For a Hessenberg matrix each entry is changed by at most two rotations, and the test of @sec:qrl-givens found a residual of $1.7 \cdot 10^{-16}$.
+The three lemmas hold for rotations too (@exr:qrl-rotation-error), so Givens QR is backward stable as well, with a constant that grows with the number of rotations that touch a column [@higham2002, Chapter 19].
 
 ::: check chk:qrl-stability
 1. Why does @lem:qrl-apply-reflection compare $\hat{y}$ with the exact $P$ for $x$, and not with the matrix $\hat{P}$ built from $\hat{v}$ and $\hat{\beta}$?

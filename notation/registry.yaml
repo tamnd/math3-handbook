@@ -619,6 +619,8 @@ symbols:
     local:
       - meaning: the successor function n \mapsto S(n) on \omega
         scope: F3/02-relations-naturals
+      - meaning: the sine of a Givens rotation
+        scope: C3/04-qr-least-squares
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -698,6 +700,9 @@ symbols:
     meaning: the significance level of a test
     concept: significance-level-school
     volume: S22
+    local:
+      - scope: C3/04-qr-least-squares
+        meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
 
   # S22 Chapter 11
 
@@ -3352,6 +3357,35 @@ symbols:
   - latex: '\theta_{.}'
     meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
     concept: standard-model-floating-point
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 4
+  - latex: '\beta'
+    meaning: the number 2/(v^T v) stored with a Householder vector v
+    concept: householder-reflection
+    volume: C3
+  - latex: 'Y'
+    meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
+    concept: wy-representation
+    volume: C3
+  - latex: 'T'
+    meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
+    concept: wy-representation
+    volume: C3
+  - latex: 'c'
+    meaning: the cosine of a Givens rotation
+    concept: givens-rotation
+    volume: C3
+  - latex: '\tilde{\gamma}_{.}'
+    meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
+    concept: standard-model-floating-point
+    volume: C3
+  - latex: '\theta'
+    meaning: the angle between b and the range of A in a least squares problem
+    concept: least-squares-solution
+    volume: C3
+  - latex: '\Pi'
+    meaning: the permutation matrix of the columns in QR with column pivoting
+    concept: column-pivoting
     volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'
