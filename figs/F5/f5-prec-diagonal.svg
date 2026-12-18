@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.79pt" viewBox="0 0 378.1 165.79">
 <!-- figure f5-prec-diagonal from figs/F5/f5-prec-diagonal.py, function diagonal; fig:prec-diagonal -->
-<metadata id="m3-figure">{"name": "f5-prec-diagonal", "source": "figs/F5/f5-prec-diagonal.py", "function": "diagonal", "labels": ["fig:prec-diagonal"], "sha256": "f956174999b7f67aa390b633c62b4f78b801b4d4dfaed0de0172e699e0afc4f5", "alt": "A table with rows f_0 to f_6, the terms zero, succ, proj 1 1, zero after zero, succ after zero, zero after succ and succ after succ, with their codes 1, 2, 76, 88, 150, 297, 462, and columns x = 0 to 6. The diagonal cells are shaded: 0, 2, 2, 0, 1, 0, 8. A last row d gives 1, 3, 3, 1, 2, 1, 9, each one more than the diagonal cell above it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-prec-diagonal", "source": "figs/F5/f5-prec-diagonal.py", "function": "diagonal", "labels": ["fig:prec-diagonal"], "sha256": "4d74887c6ca1de9a81b835c7773fc02e160a0e2cff2ebd020f0b576466e81b64", "alt": "A table with rows f_0 to f_6, the terms zero, succ, proj 1 1, zero after zero, succ after zero, zero after succ and succ after succ, with their codes 1, 2, 76, 88, 150, 297, 462, and columns x = 0 to 6. The diagonal cells are shaded: 0, 2, 2, 0, 1, 0, 8. A last row d gives 1, 3, 3, 1, 2, 1, 9, each one more than the diagonal cell above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

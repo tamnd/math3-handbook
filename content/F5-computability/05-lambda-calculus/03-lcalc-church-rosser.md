@@ -10,7 +10,7 @@ If $M \twoheadrightarrow_\beta N_1$ and $M \twoheadrightarrow_\beta N_2$, then t
 
 The **Church-Rosser theorem** is also called the confluence of β-reduction. If one step closed a diamond, $N_1 \to_\beta P$ and $N_2 \to_\beta P$, the diamonds would tile any two reductions together. But a step can copy a redex, and then two steps are needed to meet the other side (@fig:lcalc-diamond, left). The cure, due to Tait and Martin-Löf, contracts the copies together.
 
-**Parallel reduction** $M \Rightarrow N$ is defined by four rules:
+*Parallel reduction* $M \Rightarrow N$ is defined by four rules:
 
 1. $x \Rightarrow x$;
 2. if $M \Rightarrow M'$, then $\lambda x.\, M \Rightarrow \lambda x.\, M'$;

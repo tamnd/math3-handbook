@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="119.24pt" viewBox="0 0 378.1 119.24">
 <!-- figure f5-murec-t-predicate from figs/F5/f5-murec-t-predicate.py, function tpred; fig:murec-t-predicate -->
-<metadata id="m3-figure">{"name": "f5-murec-t-predicate", "source": "figs/F5/f5-murec-t-predicate.py", "function": "tpred", "labels": ["fig:murec-t-predicate"], "sha256": "7867e76237095961fa8e721ddfc1652ba5dc45f97c703660be42a679dc1bcb18", "alt": "Six boxes in a row, the configurations of the run of Add on 1, 0: (1; 0, 1, 0, 0) with code 7502, (2; 0, 0, 0, 0) with code 2413, (3; 1, 0, 0, 0) with code 3318, (1; 1, 0, 0, 0) with code 3159, (4; 1, 0, 0, 0) with code 3399, and the halting (7; 1, 0, 0, 0) with code 3648. Each arrow is labelled by the instruction carried out. Below, the code s of the run, the code of the six numbers, has 210 digits, and U(s) = 1."}</metadata>
+<metadata id="m3-figure">{"name": "f5-murec-t-predicate", "source": "figs/F5/f5-murec-t-predicate.py", "function": "tpred", "labels": ["fig:murec-t-predicate"], "sha256": "aa28a20b28c105a88ce7b63fe24b8aa2d8027f870c006886a540e67a35391422", "alt": "Six boxes in a row, the configurations of the run of Add on 1, 0: (1; 0, 1, 0, 0) with code 7502, (2; 0, 0, 0, 0) with code 2413, (3; 1, 0, 0, 0) with code 3318, (1; 1, 0, 0, 0) with code 3159, (4; 1, 0, 0, 0) with code 3399, and the halting (7; 1, 0, 0, 0) with code 3648. Each arrow is labelled by the instruction carried out. Below, the code s of the run, the code of the six numbers, has 210 digits, and U(s) = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

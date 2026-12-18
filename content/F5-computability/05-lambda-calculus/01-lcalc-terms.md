@@ -16,15 +16,15 @@ There are no other λ-terms. In this chapter "term" means λ-term.
 
 The application $M N$ is $M$ applied to $N$, and $\lambda x.\, M$ is the function that sends $x$ to $M$. Application groups to the left, so $M N P$ is $((M N) P)$, the body of a $\lambda$ goes as far right as it can, and $\lambda x y.\, M$ is $\lambda x.\, \lambda y.\, M$.
 
-A term is a tree, as @fig:lcalc-tree draws, and functions on terms are defined by recursion on this tree.
+A term is a tree, as @fig:lcalc-tree draws, and we define functions on terms by recursion on this tree.
 
 ## Free and bound variables
 
-An occurrence of $x$ is bound by the nearest $\lambda x$ above it in the tree, and free if there is none. This is the [[bound-variable|bound variable]] of F1, with $\lambda$ as the binder in place of $\forall$. A variable $x$ is a **free variable of a λ-term** $M$ when $x$ has a free occurrence in $M$. The set $\operatorname{FV}(M)$ of these variables is given by
+An occurrence of $x$ is bound by the nearest $\lambda x$ above it in the tree, and free if there is none. This is the [[bound-variable|bound variable]] of F1, with $\lambda$ as the binder in place of $\forall$. A variable $x$ is a **free variable of a λ-term** $M$ when $x$ has a free occurrence in $M$. The set $\operatorname{FV}(M)$ of these variables satisfies
 $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname{FV}(M) \cup \operatorname{FV}(N), \qquad \operatorname{FV}(\lambda x.\, M) = \operatorname{FV}(M) \setminus \{ x \}. $$ {#eq:lcalc-fv}
 A term with no free variables is closed. In $x (\lambda x.\, x y)$ the first $x$ is free and the second is bound.
 
-Two terms that differ only in the names of their bound variables are said to be equal up to **α-equivalence**, written $M =_\alpha N$. Precisely, $=_\alpha$ is the least equivalence relation that contains $\lambda x.\, M =_\alpha \lambda y.\, M[y/x]$, for $y$ not in $M$, and is preserved by the term-building rules. From here on α-equivalent terms are treated as equal.
+Two terms that differ only in the names of their bound variables are said to be equal up to **α-equivalence**, written $M =_\alpha N$. Precisely, $=_\alpha$ is the least equivalence relation that contains $\lambda x.\, M =_\alpha \lambda y.\, M[y/x]$, for $y$ not in $M$, and is preserved by the term-building rules. From here on we treat α-equivalent terms as equal.
 
 ::: figure fig:lcalc-tree {fig=f5-lcalc-tree width=1.0}
 The tree of $c_2 = \lambda f x.\, f (f x)$, left, and of $(\lambda x.\, x x)(\lambda y.\, y)$, right. A node $@$ is an application, with the function on the left and the argument on the right. A dashed arc joins each bound occurrence to its $\lambda$, and the number under a leaf is its de Bruijn index.
@@ -35,7 +35,7 @@ The numbers in @fig:lcalc-tree drop names altogether. Replace each bound occurre
 ::: algorithm alg:lcalc-parse (Read a term)
 Input: a string such as `\x y. x (y z)`, with `\` for $\lambda$, and a table of named terms. Output: the tree of the term, with de Bruijn indices for the bound variables.
 
-1. read a term as a list of atoms joined by application from the left; an atom is a name, a bracketed term, or `\x1 ... xk.` followed by a term that extends to the end of the enclosing bracket
+1. read a term as a list of atoms, applied from the left. An atom is a name, a bracketed term, or `\x1 ... xk.` followed by a term that extends to the end of the enclosing bracket
 2. keep the list of the names bound around the current position, innermost first
 3. replace a name by its position in that list, else by the term of the table, else by a free variable
 :::

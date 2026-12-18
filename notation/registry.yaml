@@ -4850,11 +4850,11 @@ symbols:
     local:
       - meaning: β-reduction in zero or more steps
         scope: F7
-  - latex: '. =_\beta .'
+  - latex: '. \mathrel{=_\beta} .'
     meaning: β-conversion, the least equivalence relation that contains β-reduction
     concept: beta-reduction
     volume: F5
-  - latex: '. =_\alpha .'
+  - latex: '. \mathrel{=_\alpha} .'
     meaning: α-equivalence, equality up to the names of bound variables
     concept: alpha-equivalence
     volume: F5

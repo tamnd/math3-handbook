@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.22pt" height="190.29pt" viewBox="0 0 287.22 190.29">
 <!-- figure f5-turm-multitape from figs/F5/f5-turm-multitape.py, function multitape; fig:turm-multitape -->
-<metadata id="m3-figure">{"name": "f5-turm-multitape", "source": "figs/F5/f5-turm-multitape.py", "function": "multitape", "labels": ["fig:turm-multitape"], "sha256": "dfdca8a577c5beff41098334680afba18c81358dd912538e3c816df11aa4236f", "alt": "Above, three tapes holding 0110, 01 and 1, with their heads on cells 2, 0 and 3. Below, one tape whose cells are split into six tracks, two for each tape: the symbols of tape i and, under them, a dot in the column of the head of tape i. End markers frame the columns on the left and on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-multitape", "source": "figs/F5/f5-turm-multitape.py", "function": "multitape", "labels": ["fig:turm-multitape"], "sha256": "ef8875ef1dcf75bc83cdc4d8ab418ea335dcb7fb13cc4860c8b2f193e7f4597a", "alt": "Above, three tapes holding 0110, 01 and 1, with their heads on cells 2, 0 and 3. Below, one tape whose cells are split into six tracks, two for each tape: the symbols of tape i and, under them, a dot in the column of the head of tape i. End markers frame the columns on the left and on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

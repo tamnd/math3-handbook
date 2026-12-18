@@ -71,5 +71,5 @@ Use the Go package `examples/F5/lambda`, with `go test ./F5/lambda` from `exampl
 :::
 
 ::: exercise exr:lcalc-lean {level=2 lean=true}
-In Lean, define the product of two numerals of type `Church α` of @sec:lcalc-link-f4, and check $2 \cdot 3 = 6$ by `rfl`. Define the map `ofNat` from `ℕ` to `Church α`, and prove that `Church.add (ofNat m) (ofNat n) = ofNat (m + n)`.
+In Lean, with `Church α := (α → α) → α → α`, define the product of two numerals and check $2 \cdot 3 = 6$ by `rfl`. Define the map `ofNat` from `ℕ` to `Church α`, and prove that `Church.add (ofNat m) (ofNat n) = ofNat (m + n)`.
 :::

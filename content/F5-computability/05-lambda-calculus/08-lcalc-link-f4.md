@@ -2,7 +2,7 @@
 title: "Link: typed terms in Lean"
 ---
 
-## λ-terms with types {#sec:lcalc-link-f4 link=F4}
+## λ-terms with types {#sec:lcalc-typed-link link=F4}
 
 This section links the chapter to the [[typed-term|typed terms]] of F4 (@def:typ-typed-term), and the rest of the volume does not depend on it. A term of Lean such as `fun x => x + 1` is a [[lambda-abstraction|lambda abstraction]], $\lambda x.\, x + 1$, and applying it to `3` and computing is a β-step. Lean's definitional equality (@def:typ-definitional-equality) includes β-conversion, so `rfl` proves $(\lambda x.\, M) N = M[N/x]$.
 

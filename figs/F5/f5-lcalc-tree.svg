@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.89pt" height="166.07pt" viewBox="0 0 289.89 166.07">
 <!-- figure f5-lcalc-tree from figs/F5/f5-lcalc-tree.py, function tree; fig:lcalc-tree -->
-<metadata id="m3-figure">{"name": "f5-lcalc-tree", "source": "figs/F5/f5-lcalc-tree.py", "function": "tree", "labels": ["fig:lcalc-tree"], "sha256": "e7fa3374164708f93bed34e64ed441d01f4fd6a1692a569beaa6565be7a8daaf", "alt": "Two trees. Left: the numeral two, a node lambda f above a node lambda x above an application node whose children are the leaf f and another application of f to x. Dashed arcs join the two leaves f to lambda f and the leaf x to lambda x; the indices under the leaves are 1, 1 and 0. Right: an application node with the trees of lambda x. x x and lambda y. y; each leaf has index 0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-lcalc-tree", "source": "figs/F5/f5-lcalc-tree.py", "function": "tree", "labels": ["fig:lcalc-tree"], "sha256": "5f8b785f9a31e9cb049888efb6af3f85735a90bb3151ac3e7f3b435848e07fd5", "alt": "Two trees. Left: the numeral two, a node lambda f above a node lambda x above an application node whose children are the leaf f and another application of f to x. Dashed arcs join the two leaves f to lambda f and the leaf x to lambda x; the indices under the leaves are 1, 1 and 0. Right: an application node with the trees of lambda x. x x and lambda y. y; each leaf has index 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.71pt" height="150.64pt" viewBox="0 0 233.71 150.64">
 <!-- figure f5-turm-trace from figs/F5/f5-turm-trace.py, function trace; fig:turm-trace -->
-<metadata id="m3-figure">{"name": "f5-turm-trace", "source": "figs/F5/f5-turm-trace.py", "function": "trace", "labels": ["fig:turm-trace"], "sha256": "f16b3abdc5726b59af3726661a5e46fa60756e44da1321bad0b2a0442548812a", "alt": "Left, the seven transitions of the machine Add. Right, eleven lines numbered 0 to 10, each a configuration: q0 11_1; 1 q0 1_1; 11 q0 _1; 111 q1 1; 1111 q1 _; 111 q2 1; 11 q3 1; 1 q3 11; q3 111; q3 _111; h 111."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-trace", "source": "figs/F5/f5-turm-trace.py", "function": "trace", "labels": ["fig:turm-trace"], "sha256": "2dd153b5a51058ef75cdc97530e3e41f2e465a2d31ae6d6b9cefdcb6a487cb54", "alt": "Left, the seven transitions of the machine Add. Right, eleven lines numbered 0 to 10, each a configuration: q0 11_1; 1 q0 1_1; 11 q0 _1; 111 q1 1; 1111 q1 _; 111 q2 1; 11 q3 1; 1 q3 11; q3 111; q3 _111; h 111."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

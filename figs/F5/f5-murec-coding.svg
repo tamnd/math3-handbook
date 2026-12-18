@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.4pt" viewBox="0 0 378.1 146.4">
 <!-- figure f5-murec-coding from figs/F5/f5-murec-coding.py, function coding; fig:murec-coding -->
-<metadata id="m3-figure">{"name": "f5-murec-coding", "source": "figs/F5/f5-murec-coding.py", "function": "coding", "labels": ["fig:murec-coding"], "sha256": "075829881cc28056fc684acb737c1fb149e3f00af1a8435fa2dcd9f75eea10a4", "alt": "The configuration (1; 0, 1, 0, 0) written as the five entries l = 1, R0 = 0, R1 = 1, R2 = 0, R3 = 0. Below, a chain of codes from the right: code(0) = 1 + pi(0, 0) = 1, code(0, 0) = 1 + pi(0, 1) = 3, code(1, 0, 0) = 1 + pi(1, 3) = 14, code(0, 1, 0, 0) = 1 + pi(0, 14) = 120, and code(1, 0, 1, 0, 0) = 1 + pi(1, 120) = 7502."}</metadata>
+<metadata id="m3-figure">{"name": "f5-murec-coding", "source": "figs/F5/f5-murec-coding.py", "function": "coding", "labels": ["fig:murec-coding"], "sha256": "37c8d5f621bb2f689a6f226e794b10af2b81fdab4996594e1f34ef365847cfc5", "alt": "The configuration (1; 0, 1, 0, 0) written as the five entries l = 1, R0 = 0, R1 = 1, R2 = 0, R3 = 0. Below, a chain of codes from the right: code(0) = 1 + pi(0, 0) = 1, code(0, 0) = 1 + pi(0, 1) = 3, code(1, 0, 0) = 1 + pi(1, 3) = 14, code(0, 1, 0, 0) = 1 + pi(0, 14) = 120, and code(1, 0, 1, 0, 0) = 1 + pi(1, 120) = 7502."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
