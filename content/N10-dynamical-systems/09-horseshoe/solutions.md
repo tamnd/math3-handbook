@@ -147,7 +147,7 @@ theorem henonInv_henon (a b : ℝ) (hb : b ≠ 0) (p : ℝ × ℝ) :
     ring
 ```
 
-The pair is split into its two coordinates by `Prod.mk.injEq`. In each coordinate `field_simp` clears the denominators $b$ and $b^2$, using `hb`, and `ring` closes what is left.
+The pair is split into its two coordinates by `Prod.mk.injEq`. In each coordinate `field_simp` clears the denominators $b$ and $b^2$, using `hb`, and `ring` closes what is left. The file was checked against Mathlib.
 :::
 
 ::: solution exr:hors-two-branches
