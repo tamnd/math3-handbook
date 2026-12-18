@@ -1,5 +1,5 @@
 title: Arnoldi and Lanczos
 budget: 28
-concepts: [arnoldi-iteration, rayleigh-ritz, ritz-value, ritz-vector, harmonic-ritz-value, lanczos-iteration, ghost-eigenvalue, selective-reorthogonalization, implicit-restart, golub-kahan-lanczos]
-figures: [c3-arn-opening, c3-arn-arnoldi-shape, c3-arn-ritz-polynomial, c3-arn-nonsymmetric, c3-arn-lanczos-tridiagonal, c3-arn-gauss, c3-arn-kaniel-paige, c3-arn-orthogonality, c3-arn-ghosts, c3-arn-restart]
+concepts: [arnoldi-iteration, rayleigh-ritz, ritz-value, ritz-vector, harmonic-ritz-value, lanczos-iteration, ghost-eigenvalue, selective-reorthogonalization, implicit-restart]
+figures: [c3-arn-opening, c3-arn-arnoldi-shape, c3-arn-ritz-polynomial, c3-arn-nonsymmetric, c3-arn-gauss, c3-arn-kaniel-paige, c3-arn-orthogonality, c3-arn-ghosts, c3-arn-restart]
 sources: [lanczos1950, arnoldi1951, kaniel1966, paige1971, paige1980, parlettscott1979, simon1984, saad1980, sorensen1992, lehoucq1998, stewart2002, golub1965, golubmeurant2010, meurantstrakos2006, parlett1998, saad2003, golubvanloan2013, trefethenbau1997, greenbaum1997]

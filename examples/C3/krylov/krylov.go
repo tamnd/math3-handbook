@@ -1,8 +1,7 @@
 // Package krylov has the programs of Chapter 10 of C3: the Arnoldi process with modified Gram-Schmidt, the
 // Lanczos process with no reorthogonalization, with full reorthogonalization and with selective
 // reorthogonalization, the eigenvalues and eigenvectors of a symmetric tridiagonal matrix by the implicit QL
-// method, the implicitly restarted Lanczos method of Sorensen for a few of the largest eigenvalues, and
-// Golub-Kahan-Lanczos bidiagonalization for a few of the largest singular values.
+// method, and the implicitly restarted Lanczos method of Sorensen for a few of the largest eigenvalues.
 //
 // A matrix enters each program only through a function that returns the product with a vector.
 package krylov
@@ -376,61 +375,6 @@ func givensQR(H [][]float64) [][]float64 {
 		}
 	}
 	return G
-}
-
-// GKL runs k steps of Golub-Kahan-Lanczos bidiagonalization of the m by n matrix A, given by A and its transpose
-// At, from the unit vector v in R^n, with full reorthogonalization. It returns the diagonal alpha and the
-// superdiagonal beta of the upper bidiagonal B_k with A V_k = U_k B_k and A^T U_k = V_k B_k^T + beta_k v_{k+1} e_k^T,
-// and the vectors U and V.
-func GKL(A, At Op, v []float64, k int) (alpha, beta []float64, U, V [][]float64) {
-	V = [][]float64{scaled(1/norm(v), v)}
-	// region gkl
-	for j := 0; j < k; j++ {
-		u := A(V[j])
-		if j > 0 {
-			axpy(-beta[j-1], U[j-1], u)
-		}
-		for _, q := range U { // reorthogonalize against the earlier u
-			axpy(-dot(q, u), q, u)
-		}
-		alpha = append(alpha, norm(u))
-		U = append(U, scaled(1/alpha[j], u))
-		w := At(U[j])
-		axpy(-alpha[j], V[j], w)
-		for _, q := range V { // and against the earlier v
-			axpy(-dot(q, w), q, w)
-		}
-		beta = append(beta, norm(w))
-		if beta[j] == 0 {
-			return alpha, beta, U, V
-		}
-		V = append(V, scaled(1/beta[j], w))
-	}
-	// endregion
-	return alpha, beta, U, V
-}
-
-// SingularValues returns the singular values of the k by k upper bidiagonal matrix with diagonal alpha and
-// superdiagonal beta[0..k-2], largest first. They are the positive eigenvalues of the 2k by 2k symmetric
-// tridiagonal matrix with zero diagonal and off-diagonal alpha_1, beta_1, alpha_2, ..., alpha_k.
-func SingularValues(alpha, beta []float64) ([]float64, error) {
-	k := len(alpha)
-	e := make([]float64, 2*k)
-	for i := 0; i < k; i++ {
-		e[2*i] = alpha[i]
-		if i+1 < k {
-			e[2*i+1] = beta[i]
-		}
-	}
-	ev, _, err := TridiagEig(make([]float64, 2*k), e)
-	if err != nil {
-		return nil, err
-	}
-	s := make([]float64, k)
-	for i := range s {
-		s[i] = ev[2*k-1-i]
-	}
-	return s, nil
 }
 
 // Orthogonality returns max |v_i^T v_j - δ_ij| over the vectors V.

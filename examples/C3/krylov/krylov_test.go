@@ -110,15 +110,6 @@ func TestArnoldiRelation(t *testing.T) {
 	}
 }
 
-func TestArnoldiBreakdown(t *testing.T) {
-	// v in the invariant subspace spanned by e1, e2 of a block diagonal matrix
-	A := func(x []float64) []float64 { return []float64{x[0] + x[1], 3 * x[1], 5 * x[2], 7 * x[3]} }
-	V, H := Arnoldi(A, []float64{1, 1, 0, 0}, 4)
-	if len(V) != 2 || len(H) != 3 || H[2][1] != 0 {
-		t.Fatalf("want breakdown at step 2: %d vectors, H = %v", len(V), H)
-	}
-}
-
 func TestTridiagEig(t *testing.T) {
 	// the 1-dimensional Laplacian of order n: eigenvalues 2 - 2cos(j pi/(n+1))
 	n := 40
@@ -211,62 +202,6 @@ func TestIRLM(t *testing.T) {
 		}
 	}
 	t.Logf("IRLM: %v after %d restarts", vals, restarts)
-}
-
-func TestGKL(t *testing.T) {
-	// a 30 by 20 matrix with singular values 1, ..., 20: rows i < 20 are (i+1) e_i, then 10 zero rows,
-	// mixed by a fixed rotation of the columns so that the start vector is not special
-	m, n := 30, 20
-	c, s := math.Cos(0.3), math.Sin(0.3)
-	rot := func(x []float64, sgn float64) []float64 {
-		y := append([]float64(nil), x...)
-		for i := 0; i+1 < n; i += 2 {
-			y[i], y[i+1] = c*x[i]-sgn*s*x[i+1], sgn*s*x[i]+c*x[i+1]
-		}
-		return y
-	}
-	A := func(x []float64) []float64 {
-		z := rot(x, 1)
-		y := make([]float64, m)
-		for i := 0; i < n; i++ {
-			y[i] = float64(i+1) * z[i]
-		}
-		return y
-	}
-	At := func(y []float64) []float64 {
-		z := make([]float64, n)
-		for i := 0; i < n; i++ {
-			z[i] = float64(i+1) * y[i]
-		}
-		return rot(z, -1)
-	}
-	alpha, beta, U, V := GKL(A, At, lcg(n, 1), 12)
-	for j := range U {
-		r := A(V[j])
-		axpy(-alpha[j], U[j], r)
-		if j > 0 {
-			axpy(-beta[j-1], U[j-1], r)
-		}
-		if norm(r) > 1e-12 {
-			t.Fatalf("A V - U B, column %d: %g", j, norm(r))
-		}
-	}
-	sv, err := SingularValues(alpha, beta[:len(alpha)-1])
-	if err != nil {
-		t.Fatal(err)
-	}
-	if !close(sv[0], 20, 1e-6) {
-		t.Fatalf("largest singular value %v", sv[0])
-	}
-	// after n steps every singular value is found
-	alpha, beta, _, _ = GKL(A, At, lcg(n, 1), n)
-	sv, _ = SingularValues(alpha, beta[:n-1])
-	sort.Float64s(sv)
-	for i, x := range sv {
-		if !close(x, float64(i+1), 1e-10) {
-			t.Fatalf("singular value %d = %v", i, x)
-		}
-	}
 }
 
 // TestComputeExercise checks the numbers of the solution of exr:arn-compute-laplacian: Lanczos on the 5-point

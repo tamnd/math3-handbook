@@ -2,7 +2,7 @@
 title: The Arnoldi process
 ---
 
-The vectors $v, Av, A^{2} v, \dots$ turn toward the dominant eigenvector, as in the power method, so they are a poor basis of $\mathcal{K}_k(A, v)$. A2 built an orthonormal basis instead, by Gram-Schmidt (@prop:nla-arnoldi). We recall the method and name its basis $v_1, \dots, v_k$, since the letter $Q$ will denote the orthogonal factors of QR steps in @sec:arn-restart.
+The vectors $v, Av, A^{2} v, \dots$ turn toward the dominant eigenvector, as in the power method, so they are a poor basis of $\mathcal{K}_k(A, v)$. A2 built an orthonormal basis instead, by Gram-Schmidt (@prop:nla-arnoldi). We recall the method and name its basis $v_1, \dots, v_k$, since $Q$ will denote the factors of QR steps.
 
 ## The process and its relation
 
@@ -19,26 +19,7 @@ Let $A$ be a real $n \times n$ matrix and $v \ne 0$. Each step multiplies the ne
 8. | $v_{j + 1} \leftarrow w / h_{j + 1, j}$
 :::
 
-```go file=examples/C3/krylov/krylov.go region=arnoldi
-for j := 0; j < k; j++ {
-    w := A(V[j])
-    for i := 0; i <= j; i++ { // modified Gram-Schmidt
-        H[i][j] = dot(V[i], w)
-        axpy(-H[i][j], V[i], w)
-    }
-    H[j+1][j] = norm(w)
-    if H[j+1][j] <= 1e-12*hnorm(H, j) { // breakdown: an invariant subspace
-        H[j+1][j] = 0
-        for i := range H[:j+2] {
-            H[i] = H[i][:j+1]
-        }
-        return V, H[:j+2]
-    }
-    V = append(V, scaled(1/H[j+1][j], w))
-}
-```
-
-In floating point the program treats $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ as zero. The numbers $h_{ij}$ with $i \le j + 1$ form a $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$, and $H_k$ is its square part, the first $k$ rows. The next theorem is @prop:nla-arnoldi with $Q_k$ renamed $V_k$, and with the form of the relation that uses $\tilde{H}_k$.
+The Go function `Arnoldi` of `examples/C3/krylov` treats $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ as zero. The numbers $h_{ij}$ with $i \le j + 1$ form a $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$, and $H_k$ is its square part, the first $k$ rows. The next theorem is @prop:nla-arnoldi with $Q_k$ renamed $V_k$, and with the form of the relation that uses $\tilde{H}_k$.
 
 ::: theorem thm:arn-arnoldi-relation (The Arnoldi relation)
 Suppose the Arnoldi process runs $k$ steps without stopping. Then $v_1, \dots, v_k$ is an orthonormal basis of $\mathcal{K}_k(A, v)$, and with $V_k = [v_1 \cdots v_k]$,
@@ -58,10 +39,10 @@ The definition of $v_{j + 1}$ gives $A v_j = \sum_{i = 1}^{j + 1} h_{ij} v_i$. T
 @fig:arn-arnoldi-shape shows the shapes in @eq:arn-arnoldi. The large matrix $A$ appears only in the product with the tall thin $V_k$. The small Hessenberg matrix $H_k$ is the matrix of the operator $A$ restricted to $\mathcal{K}_k$ and followed by the orthogonal projection onto $\mathcal{K}_k$, in the basis $v_1, \dots, v_k$.
 
 ::: figure fig:arn-arnoldi-shape {fig=c3-arn-arnoldi-shape width=0.85}
-The shapes in the Arnoldi relation $A V_k = V_{k + 1} \tilde{H}_k$ for $k = 4$. The $n \times n$ matrix $A$ times the $n \times k$ matrix $V_k$ equals the $n \times (k + 1)$ matrix $V_{k + 1}$ times the $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$. The pattern of $\tilde{H}_4$ comes from four Arnoldi steps on a $10 \times 10$ matrix with pseudo-random entries: the shaded entries are not zero, and the last row has the one entry $h_{5, 4}$.
+The shapes in the Arnoldi relation $A V_k = V_{k + 1} \tilde{H}_k$ for $k = 4$. The $n \times n$ matrix $A$ times the $n \times k$ matrix $V_k$ equals the $n \times (k + 1)$ matrix $V_{k + 1}$ times the $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$. The shaded entries of $\tilde{H}_4$ are not zero, and its last row has the one entry $h_{5, 4}$.
 :::
 
-In exact arithmetic, classical and modified Gram-Schmidt give the same $h_{ij}$, as the proof shows. In floating point modified Gram-Schmidt keeps the basis more nearly orthogonal, but it still loses orthogonality when the columns of the Krylov matrix are close to dependent. There is also a form of the process with Householder reflections, as in the QR factorization of A1. It costs about twice as much and keeps $V_k$ orthogonal to working precision. Many programs instead run Gram-Schmidt twice in each step, which @sec:arn-finite discusses.
+In exact arithmetic, classical and modified Gram-Schmidt give the same $h_{ij}$, as the proof shows. In floating point modified Gram-Schmidt keeps the basis more nearly orthogonal, but it still loses orthogonality when the columns of the Krylov matrix are close to dependent. A form with Householder reflections costs about twice as much and keeps $V_k$ orthogonal to working precision. Many programs instead run Gram-Schmidt twice in each step (@sec:arn-finite).
 
 ## Breakdown
 
@@ -71,15 +52,13 @@ The process stops at line 7 when $h_{j + 1, j} = 0$. This is a lucky event.
 Suppose that the Arnoldi process runs $j - 1$ steps without stopping. Then $h_{j + 1, j} = 0$ if and only if $\mathcal{K}_j(A, v)$ is invariant under $A$. This happens exactly when $j$ is the degree of the minimal polynomial of $v$, the monic polynomial $p$ of least degree with $p(A) v = 0$. In this case $A V_j = V_j H_j$, every eigenvalue of $H_j$ is an eigenvalue of $A$, and $V_j s$ is an eigenvector of $A$ for every eigenvector $s$ of $H_j$.
 :::
 
-The proof is @exr:arn-breakdown. For example, let $A = \operatorname{diag}(A_1, 5, 7)$ with $A_1 = \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix}$, and $v = (1, 1, 0, 0)^{\mathsf T}$. Then $v_1 = v/\sqrt{2}$, $h_{11} = 2.5$, $h_{21} = 0.5$ and $v_2 = (-1, 1, 0, 0)^{\mathsf T}/\sqrt{2}$. The second step gives $h_{12} = h_{22} = 1.5$ and $w = 0$, so $h_{32} = 0$. The plane of the first two coordinates is invariant, and
-$$ H_2 = \begin{pmatrix} 2.5 & 1.5 \\ 0.5 & 1.5 \end{pmatrix} $$
-has the trace 4 and the determinant 3, so its eigenvalues are 1 and 3, the eigenvalues of $A_1$. The Go test `TestArnoldiBreakdown` runs this example.
+The proof is @exr:arn-breakdown.
 
 ## Cost
 
 Step $j$ costs one product with $A$, $j$ inner products and $j$ updates $w - h_{ij} v_i$, each of $2n$ flops, and $3n$ more flops for the norm and the scaling. So $k$ steps cost $k$ products and
 $$ \sum_{j = 1}^{k} (4 n j + 3 n) = 2 n k (k + 1) + 3 n k \approx 2 n k^{2} $$
-flops. The storage is the $k + 1$ vectors of $V_{k + 1}$ and the small $\tilde{H}_k$. The cost of the orthogonalization grows like $k^{2}$, and it soon exceeds the cost of the products. For the 5-point matrix of the $1000 \times 1000$ grid, $n = 10^{6}$, 100 steps cost about $10^{9}$ flops in products and $2 n k (k + 1) = 2.02 \cdot 10^{10}$ flops in Gram-Schmidt, and the 101 vectors take 808 megabytes. This growth is the reason for the restarts of @sec:arn-restart, and for the short recurrence of @sec:arn-lanczos when $A$ is symmetric.
+flops. The storage is the $k + 1$ vectors of $V_{k + 1}$ and the small $\tilde{H}_k$. The cost of the orthogonalization grows like $k^{2}$, and it soon exceeds the cost of the products. @exr:arn-arnoldi-cost works out the numbers for $n = 10^{6}$. This growth is the reason for the restarts of @sec:arn-restart, and for the short recurrence of @sec:arn-lanczos when $A$ is symmetric.
 
 ::: check chk:arn-arnoldi
 1. Run one Arnoldi step for $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $v = e_1$. What are $h_{11}$, $h_{21}$ and $v_2$?

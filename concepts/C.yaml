@@ -1412,15 +1412,6 @@
     vi: [phương pháp Arnoldi khởi động lại ẩn, phương pháp Lanczos khởi động lại ẩn]
   home: C3/10-arnoldi-lanczos/07-arn-restart
   prerequisites: [arnoldi-iteration, hessenberg-matrix]
-- id: golub-kahan-lanczos
-  term:
-    en: Golub-Kahan-Lanczos bidiagonalization
-    vi: song chéo hóa Golub-Kahan-Lanczos
-  forms:
-    en: [Golub-Kahan bidiagonalization, Lanczos bidiagonalization]
-    vi: [song chéo hóa Golub-Kahan, song chéo hóa Lanczos]
-  home: C3/10-arnoldi-lanczos/07-arn-restart
-  prerequisites: [lanczos-iteration, singular-value]
 
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add

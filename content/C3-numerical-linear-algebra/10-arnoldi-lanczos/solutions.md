@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:arn-restart
 1. The restart leaves a factorization of length 5, and $p = 10$ more Lanczos steps return it to length 15, so it takes 10 products.
 2. With $\sigma$ inside the spectrum, $A - \sigma I$ has positive and negative eigenvalues, and Cholesky needs a positive definite matrix.
-3. $B_k^{\mathsf T} B_k$ is the Lanczos matrix $T_k$ of $A^{\mathsf T} A$ from $v_1$.
+3. The shifted QR steps act on the small matrix $H_m$, and $V_m Q$ combines the stored vectors. Products with $A$ come only in the $p$ new Arnoldi steps.
 :::
 
 ## Exercises
@@ -58,16 +58,6 @@ title: Solutions
 1. Products: $300 \cdot 10^{7} = 3 \cdot 10^{9}$ flops. Gram-Schmidt: $2 n k (k + 1) = 1.806 \cdot 10^{11}$ flops. Storage: 301 vectors of 8 megabytes, 2408 megabytes.
 2. Each step costs $10 n + 9 n$ flops, so $300 \cdot 1.9 \cdot 10^{7} = 5.7 \cdot 10^{9}$ flops. The process keeps three vectors, 24 megabytes.
 3. The 31 vectors of $V_{31}$ and the residual take about 248 megabytes.
-:::
-
-::: solution exr:arn-lanczos-diag3
-1. $v_1 = (1, 1, 1)^{\mathsf T} / \sqrt{3}$ gives $\alpha_1 = 2$, $\beta_1 = \sqrt{2/3} = 0.8165$ and $v_2 = (-1, 0, 1)^{\mathsf T} / \sqrt{2}$. Then $\alpha_2 = 2$, $\beta_2 = 1/\sqrt{3} = 0.5774$ and $v_3 = (1, -2, 1)^{\mathsf T} / \sqrt{6}$, and $\alpha_3 = 2$.
-2. $T_2 = \begin{pmatrix} 2 & 0.8165 \\ 0.8165 & 2 \end{pmatrix}$ has the Ritz values $2 \pm \sqrt{2/3}$, that is $1.1835$ and $2.8165$. The unit eigenvectors are $(1, \pm 1)^{\mathsf T} / \sqrt{2}$, so both residuals are $0.5774 / \sqrt{2} = 0.4082$. The eigenvalues of $T_3$ are 1, 2 and 3, and $1 < 1.1835 < 2 < 2.8165 < 3$.
-:::
-
-::: solution exr:arn-residual-estimate
-1. The residual is $0.02 \cdot 0.05 = 0.001$, so some eigenvalue lies in $[4.699, 4.701]$.
-2. By @eq:arn-residual the residual is $\beta_k \lvert e_k^{\mathsf T} s \rvert$, which uses only $T_k$ and $\beta_k$.
 :::
 
 ::: solution exr:arn-breakdown
@@ -87,24 +77,6 @@ $T_k$ is the leading $k \times k$ block of the symmetric $T_{k + 1}$, so @cor:ma
 ::: solution exr:arn-gauss-degree
 1. $\pi_k(A) v_1 = \beta_1 \cdots \beta_k \, v_{k + 1}$ by the argument after @eq:arn-pi-recurrence, so the left side is $\lVert \pi_k(A) v_1 \rVert^{2} = (\beta_1 \cdots \beta_k)^{2}$. On the right side $\pi_k(\theta_i) = 0$ for each Ritz value.
 2. $\alpha_1 = 2$ and $\pi_1(t) = t - 2$. The left side is $\frac{1}{3}(1 + 0 + 1) = 2/3 = \beta_1^{2}$, and the right side is $\pi_1(2)^{2} = 0$.
-:::
-
-::: solution exr:arn-shift-invert
-1. $\nu = 1/(50 - 50.3) = -3.3333$, $1/(51 - 50.3) = 1.4286$ and $1/(49 - 50.3) = -0.7692$, for $\lambda = 50$, 51 and 49.
-2. The ratio is $1.4286 / 3.3333 = 0.43$. So $\nu = -3.3333$ is well separated at the end of the spectrum of $(A - \sigma I)^{-1}$, and the error falls fast. For $A$ itself, $\lambda = 50$ lies in the middle with neighbours at distance 1, and Lanczos finds the ends first.
-3. $\lambda = 50.3 + 1/(-3.3333) = 50.0$.
-:::
-
-::: solution exr:arn-gkl-normal
-1. Multiply $A^{\mathsf T} U_k = V_k B_k^{\mathsf T} + \beta_k v_{k + 1} e_k^{\mathsf T}$ on the right by $B_k$, and use $A V_k = U_k B_k$ on the left side: $A^{\mathsf T} A V_k = A^{\mathsf T} U_k B_k = V_k B_k^{\mathsf T} B_k + \beta_k v_{k + 1} e_k^{\mathsf T} B_k$, and $e_k^{\mathsf T} B_k = \alpha_k e_k^{\mathsf T}$.
-2. $B_k^{\mathsf T} B_k$ is symmetric tridiagonal with the diagonal entries $\alpha_j^{2} + \beta_{j - 1}^{2}$ and the entries $\alpha_j \beta_j$ beside it, and the relation of part 1 is @eq:arn-lanczos-relation for $A^{\mathsf T} A$. By the uniqueness of the Lanczos vectors from $v_1$, these are the Lanczos numbers.
-3. $A A^{\mathsf T} U_k = U_k B_k B_k^{\mathsf T} + \beta_k A v_{k + 1} e_k^{\mathsf T}$, and $A v_{k + 1} = \alpha_{k + 1} u_{k + 1} + \beta_k u_k$.
-:::
-
-::: solution exr:arn-minimal-unique
-1. $p_k(A) v_1 = (h_{21} \cdots h_{k + 1, k}) v_{k + 1}$ is orthogonal to $\mathcal{K}_k$. If $p$ is another monic polynomial of degree $k$ with $p(A) v_1 \perp \mathcal{K}_k$, then $(p - p_k)(A) v_1$ is in $\mathcal{K}_k$ and orthogonal to it, so it is 0. Since $v_1, \dots, A^{k - 1} v_1$ are independent and $p - p_k$ has degree below $k$, $p = p_k$.
-2. $\langle p, q \rangle = 0$ for every polynomial $q$ of degree below $k$.
-3. The measure puts $1/3$ at 1, 2 and 3. For $k = 1$, $\langle t - \theta, 1 \rangle = 0$ gives $\theta = 2$. For $k = 2$, $p(t) = (t - 2)^{2} - c$ is orthogonal to $t - 2$ by symmetry, and $\langle p, 1 \rangle = 2/3 - c = 0$ gives $c = 2/3$. The Ritz values are $2 \pm \sqrt{2/3}$, as in @exr:arn-lanczos-diag3.
 :::
 
 ::: solution exr:arn-kaniel-paige-vector
@@ -144,10 +116,6 @@ example (θ : ℝ) (h : θ = 1 ∨ θ = 3) :
 ```
 :::
 
-::: hint exr:arn-minimal-unique
-A vector of $\mathcal{K}_k$ that is orthogonal to $\mathcal{K}_k$ is zero.
-:::
-
 ::: hint exr:arn-kaniel-paige-vector
 Write $y$ in the eigenvectors of $A$ and use the bound $\lvert p(\lambda_i) \rvert \le 1$ for $i \ge 2$.
 :::
@@ -164,6 +132,3 @@ Count which products $t_{il} r_{lj}$ can be nonzero.
 The first step fails when the new right and left vectors are orthogonal. Choose the left start vector to make this happen.
 :::
 
-::: hint exr:arn-arnoldi-paper
-For the matrix with eigenvalues $2^{-j}$, the Krylov vectors are close to dependent after a few steps.
-:::

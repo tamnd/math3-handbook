@@ -12,7 +12,7 @@ G. H. Golub and W. Kahan [@golub1965] gave the bidiagonalization for the singula
 
 ## Where it goes
 
-The Arnoldi relation is the base of GMRES in Chapter 11, which picks the vector of $\mathcal{K}_k$ with the smallest residual for $A x = b$. The Lanczos process for symmetric positive definite $A$ is the conjugate gradient method of Chapter 12, and Golub-Kahan-Lanczos bidiagonalization is LSQR there. The Gauss rule of @thm:arn-gauss-quadrature gives the error estimates for CG, and the floating point analysis of @sec:arn-finite explains its delayed convergence. Chapter 13 uses Lanczos estimates of the extreme eigenvalues to choose and judge preconditioners. Shift-invert Lanczos computes the vibration modes of large structures and the energy levels of quantum systems, with the sparse factorizations of Chapter 8.
+The Arnoldi relation is the base of GMRES in Chapter 11, which picks the vector of $\mathcal{K}_k$ with the smallest residual for $A x = b$. The Lanczos process for symmetric positive definite $A$ is the conjugate gradient method of Chapter 12, and the bidiagonalization of Golub and Kahan gives LSQR there. The Gauss rule of @thm:arn-gauss-quadrature gives the error estimates for CG, and the floating point analysis of @sec:arn-finite explains its delayed convergence. Chapter 13 uses Lanczos estimates of the extreme eigenvalues to choose and judge preconditioners.
 
 ## Other books
 

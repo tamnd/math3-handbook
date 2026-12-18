@@ -2,11 +2,11 @@
 title: Restarting and interior eigenvalues
 ---
 
-The Arnoldi process stores $k$ vectors and spends $2 n k^{2}$ flops on orthogonalization, and full reorthogonalization gives Lanczos the same costs. For $n = 10^{6}$ the storage limits $k$ to a few hundred. When the wanted Ritz values have not converged by then, we must restart. This section shows how to restart without losing what the basis has found, how to reach eigenvalues inside the spectrum, and how the same idea gives singular values.
+The Arnoldi process stores $k$ vectors and spends $2 n k^{2}$ flops on orthogonalization, and full reorthogonalization gives Lanczos the same costs. For $n = 10^{6}$ the storage limits $k$ to a few hundred. When the wanted Ritz values have not converged by then, we must restart. This section shows how to restart without losing what the basis has found, and how to reach eigenvalues inside the spectrum.
 
 ## Restarting with a polynomial filter
 
-The simplest restart takes a new start vector, for example the Ritz vector of the wanted Ritz value, and runs the process again. With $k$ wanted eigenvalues it is better to keep a basis of $k$ vectors than a single vector. By @thm:arn-minimal, the start vector decides what the Krylov space can find. A good new start vector is $\psi(A) v_1$, where the polynomial $\psi$ is small on the unwanted part of the spectrum and large on the wanted part. Then the components of the start vector along the unwanted eigenvectors become small.
+With $k$ wanted eigenvalues it is better to restart with a basis of $k$ vectors than with a single Ritz vector. By @thm:arn-minimal, the start vector decides what the Krylov space can find. A good new start vector is $\psi(A) v_1$, where the polynomial $\psi$ is small on the unwanted part of the spectrum and large on the wanted part. Then the components of the start vector along the unwanted eigenvectors become small.
 
 The Ritz values themselves tell where the unwanted part is. Sorensen [@sorensen1992] saw that the shifted QR steps of @thm:nla-qr-step, the steps of the QR algorithm of Chapter 7, apply such a filter to a whole Arnoldi factorization, with no new products with $A$.
 
@@ -39,7 +39,7 @@ The first column gives $(A - \mu_{j + 1} I) w_1^{(j)} = \rho_{j + 1} w_1^{(j + 1
 
 If $\psi(A) v_1 = 0$, the start vector lies in a space spanned by eigenvectors for the shifts, and the Krylov space is invariant. With exact shifts, @exr:arn-restart-exact-shift shows that the eigenvalues of $H_k^{+}$ are the $k$ wanted Ritz values of $H_m$.
 
-For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR steps keep it tridiagonal. This is the implicitly restarted Lanczos method of @alg:arn-irlm. The program uses full reorthogonalization, which costs little for $m = k + p$ small. The test is $\lVert f_m \rVert \lvert s_{mi} \rvert \le \mathrm{tol} \cdot \lvert \theta_i \rvert$ for each wanted Ritz pair, by @prop:arn-residual.
+For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR steps keep it tridiagonal. This is the implicitly restarted Lanczos method of @alg:arn-irlm. The Go function `IRLM` uses full reorthogonalization, which costs little for $m = k + p$ small. The test is $\lVert f_m \rVert \lvert s_{mi} \rvert \le \mathrm{tol} \cdot \lvert \theta_i \rvert$ for each wanted Ritz pair, by @prop:arn-residual.
 
 ::: algorithm alg:arn-irlm (Implicitly restarted Lanczos method)
 1. run $m = k + p$ Lanczos steps with full reorthogonalization: $A V_m = V_m T_m + f e_m^{\mathsf T}$
@@ -51,107 +51,20 @@ For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR 
 7. | extend $V_k$, $T_k$ and $f$ by $p$ Lanczos steps to length $m$
 :::
 
-```go file=examples/C3/krylov/krylov.go region=irlm
-Q := identity(m)
-for _, mu := range theta[:p] { // the p unwanted Ritz values as shifts
-    for i := 0; i < m; i++ {
-        T[i][i] -= mu
-    }
-    G := givensQR(T) // T - mu I = G R, then T = R G + mu I
-    T = mul(transpose(G), mul(T, G))
-    for i := 0; i < m; i++ {
-        T[i][i] += mu
-    }
-    Q = mul(Q, G)
-}
-// V_m Q, of which the first nev columns are kept
-W := make([][]float64, nev+1)
-for c := 0; c <= nev; c++ {
-    W[c] = make([]float64, n)
-    for i := 0; i < m; i++ {
-        axpy(Q[i][c], V[i], W[c])
-    }
-}
-// the new residual: f+ = V_m Q e_{nev+1} T+_{nev+1,nev} + f Q_{m,nev}
-fn := scaled(T[nev][nev-1], W[nev])
-axpy(Q[m-1][nev-1], f, fn)
-```
-
-@fig:arn-restart runs the method on $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, with $k = 5$ and $p = 10$. The filter of the first restart is at most $0.013$ times $\psi(100)$ on $[1, 80]$. After 16 restarts the five Ritz values agree with $100, 99, \dots, 96$ to $10^{-12}$. The cost is $15 + 16 \cdot 10 = 175$ products with $A$ and storage for 16 vectors.
+@fig:arn-restart runs the method on $A = \operatorname{diag}(1, \dots, 100)$ with $k = 5$ and $p = 10$. The cost is $15 + 16 \cdot 10 = 175$ products with $A$ and storage for 16 vectors.
 
 ::: figure fig:arn-restart {fig=c3-arn-restart width=0.9}
 The implicitly restarted Lanczos method for the five largest eigenvalues of $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, with $m = 15$ and $p = 10$. (a) The filter polynomial $\lvert \psi(t) / \psi(100) \rvert$ of the first restart on a log scale. Its roots, marked as dots, are the ten smallest Ritz values of $T_{15}$. The program checks that it is at most $0.013$ on $[1, 80]$. (b) The errors of the five wanted Ritz values after each restart. The method stops after 16 restarts with all five errors below $10^{-12}$, at the cost of 175 products with $A$.
 :::
 
-Implicit restarts are the base of ARPACK [@lehoucq1998], the library behind the `eigs` functions of several systems. Stewart's Krylov-Schur method [@stewart2002] does the same filtering with a Schur form of $H_m$ in place of the QR steps. It makes it simpler to keep converged Ritz vectors fixed in the basis, which is called locking, and to remove unwanted ones.
+Implicit restarts are the base of ARPACK [@lehoucq1998], the library behind the `eigs` functions of several systems. Stewart's Krylov-Schur method [@stewart2002] does the same filtering with a Schur form of $H_m$ in place of the QR steps. It makes it simpler to keep converged Ritz vectors fixed in the basis.
 
 ## Interior eigenvalues by shift-invert
 
-The Krylov methods find the eigenvalues at the ends of the spectrum first, by @thm:arn-kaniel-paige. To find eigenvalues near a point $\sigma$ inside the spectrum, we change the matrix.
-
-::: proposition prop:arn-shift-invert (Shift-invert)
-Let $A$ have the eigenpairs $(\lambda_i, u_i)$, and let $\sigma$ be no eigenvalue of $A$. Then $(A - \sigma I)^{-1}$ has the eigenpairs $(\nu_i, u_i)$ with
-$$ \nu_i = \frac{1}{\lambda_i - \sigma} , \qquad \lambda_i = \sigma + \frac{1}{\nu_i} . $$ {#eq:arn-shift-invert}
-The eigenvalues $\lambda_i$ nearest $\sigma$ give the $\nu_i$ of largest modulus.
-:::
-
-::: proof
-From $A u_i = \lambda_i u_i$ we get $(A - \sigma I) u_i = (\lambda_i - \sigma) u_i$, and $\lambda_i - \sigma \ne 0$. Multiply by $(A - \sigma I)^{-1}$ and divide by $\lambda_i - \sigma$. The last claim holds since $\lvert \nu_i \rvert = 1 / \lvert \lambda_i - \sigma \rvert$ decreases with the distance from $\sigma$.
-:::
-
-The Arnoldi or Lanczos process on $(A - \sigma I)^{-1}$ finds the $\nu_i$ at the ends of its spectrum, and @eq:arn-shift-invert turns them back into eigenvalues of $A$. Its convergence depends on the gaps between the $\nu_i$, which are wide near $\sigma$. This is inverse iteration (@prop:evc-inverse-rate) with a Krylov space in place of one vector. Each step solves a system with $A - \sigma I$. We factor $A - \sigma I$ once, with a sparse factorization and an ordering of @sec:spm-nested-dissection, and use the factors at each step. Since $A - \sigma I$ is indefinite when $\sigma$ lies inside the spectrum, the factorization needs pivoting, and Cholesky does not apply. @exr:arn-shift-invert works an example.
-
-## Singular values: Golub-Kahan-Lanczos
-
-For a rectangular $m \times n$ matrix $A$, the singular values are the square roots of the eigenvalues of $A^{\mathsf T} A$. Lanczos on $A^{\mathsf T} A$ squares the condition number, and it does not give the left singular vectors. Golub and Kahan [@golub1965] found a recurrence that works with $A$ and $A^{\mathsf T}$.
-
-::: definition def:arn-golub-kahan-lanczos (Golub-Kahan-Lanczos bidiagonalization)
-Let $A$ be an $m \times n$ matrix and $v_1 \in \mathbb{R}^{n}$ a unit vector. Set $\beta_0 u_0 = 0$, and for $j = 1, 2, \dots$
-$$ \alpha_j u_j = A v_j - \beta_{j - 1} u_{j - 1} , \qquad \beta_j v_{j + 1} = A^{\mathsf T} u_j - \alpha_j v_j , $$
-with $\alpha_j, \beta_j \ge 0$ chosen so that $\lVert u_j \rVert = \lVert v_{j + 1} \rVert = 1$. This is **Golub-Kahan-Lanczos bidiagonalization**. After $k$ steps let $B_k$ be the $k \times k$ upper bidiagonal matrix with the diagonal $\alpha_1, \dots, \alpha_k$ and the superdiagonal $\beta_1, \dots, \beta_{k - 1}$. Then
-$$ A V_k = U_k B_k , \qquad A^{\mathsf T} U_k = V_k B_k^{\mathsf T} + \beta_k v_{k + 1} e_k^{\mathsf T} . $$ {#eq:arn-gkl}
-:::
-
-The two relations are the two recurrences, written column by column. Multiply the second by $A$ on the left and use the first. This gives $A^{\mathsf T} A V_k = V_k B_k^{\mathsf T} B_k + \alpha_k \beta_k v_{k + 1} e_k^{\mathsf T}$. So the $v_j$ are the Lanczos vectors of $A^{\mathsf T} A$ from $v_1$, with $T_k = B_k^{\mathsf T} B_k$ (@exr:arn-gkl-normal). The singular values of $B_k$ are the square roots of the Ritz values, and they approximate the largest singular values of $A$ first. The $u_j$ give the left singular vectors. Each step costs one product with $A$ and one with $A^{\mathsf T}$.
-
-::: algorithm alg:arn-gkl (Golub-Kahan-Lanczos bidiagonalization)
-1. $v_1 \leftarrow v / \lVert v \rVert$
-2. for $j = 1, 2, \dots, k$
-3. | $u \leftarrow A v_j - \beta_{j - 1} u_{j - 1}$ (no subtraction for $j = 1$); orthogonalize $u$ against $u_1, \dots, u_{j - 1}$
-4. | $\alpha_j \leftarrow \lVert u \rVert$, $\ u_j \leftarrow u / \alpha_j$
-5. | $w \leftarrow A^{\mathsf T} u_j - \alpha_j v_j$; orthogonalize $w$ against $v_1, \dots, v_j$
-6. | $\beta_j \leftarrow \lVert w \rVert$; if $\beta_j = 0$, stop
-7. | $v_{j + 1} \leftarrow w / \beta_j$
-:::
-
-```go file=examples/C3/krylov/krylov.go region=gkl
-for j := 0; j < k; j++ {
-    u := A(V[j])
-    if j > 0 {
-        axpy(-beta[j-1], U[j-1], u)
-    }
-    for _, q := range U { // reorthogonalize against the earlier u
-        axpy(-dot(q, u), q, u)
-    }
-    alpha = append(alpha, norm(u))
-    U = append(U, scaled(1/alpha[j], u))
-    w := At(U[j])
-    axpy(-alpha[j], V[j], w)
-    for _, q := range V { // and against the earlier v
-        axpy(-dot(q, w), q, w)
-    }
-    beta = append(beta, norm(w))
-    if beta[j] == 0 {
-        return alpha, beta, U, V
-    }
-    V = append(V, scaled(1/beta[j], w))
-}
-```
-
-The program reorthogonalizes both sequences, since they lose orthogonality as Lanczos vectors do. The test `TestGKL` takes a $30 \times 20$ matrix with the singular values $1, \dots, 20$. After 12 steps the largest singular value of $B_{12}$ agrees with 20 to $10^{-6}$, and after 20 steps all twenty singular values agree to $10^{-10}$. The same recurrence, started from $u_1 = b / \lVert b \rVert$, is the base of LSQR for least squares problems in Chapter 12.
+The Krylov methods find the eigenvalues at the ends of the spectrum first, by @thm:arn-kaniel-paige. To find the eigenvalues near a point $\sigma$ inside the spectrum, we run the process on $(A - \sigma I)^{-1}$. Its eigenvalues are $1 / (\lambda_i - \sigma)$, and those of largest modulus belong to the $\lambda_i$ nearest $\sigma$. This is inverse iteration (@prop:evc-inverse-rate) with a Krylov space in place of one vector. We factor $A - \sigma I$ once, with a sparse factorization and an ordering of @sec:spm-nested-dissection, and each step solves a system with the factors. Since $A - \sigma I$ is indefinite when $\sigma$ lies inside the spectrum, the factorization needs pivoting, and Cholesky does not apply.
 
 ::: check chk:arn-restart
 1. An implicit restart with $m = 15$ and $p = 10$ starts from a factorization of length 15. How many products with $A$ does it take to return to length 15?
 2. Why does shift-invert with $\sigma$ inside the spectrum of a symmetric positive definite $A$ need a factorization with pivoting?
-3. What is the relation between $B_k$ of Golub-Kahan-Lanczos and the Lanczos matrix of $A^{\mathsf T} A$?
+3. Why does the QR part of an implicit restart need no products with $A$?
 :::

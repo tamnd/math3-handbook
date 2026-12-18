@@ -3475,8 +3475,6 @@ symbols:
     concept: bernoulli-number
     volume: C1
     local:
-      - scope: C3/10-arnoldi-lanczos
-        meaning: the k by k upper bidiagonal matrix B_k of Golub-Kahan-Lanczos bidiagonalization
       - meaning: the boost by t in the plane of e_1 and e_3, a hyperbolic translation, as B_t
         scope: G2/10-hyperboloid
   - latex: 'B_{.}(.)'
