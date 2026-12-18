@@ -380,6 +380,20 @@ func TestRefine(t *testing.T) {
 			errs[i] = e / mat.NormInfVec(x)
 		}
 		t.Logf("kappa=1e%g: errors %.2g", k, errs)
+		f, err := Factor(A, Partial)
+		if err != nil {
+			t.Fatal(err)
+		}
+		y := f.Solve(b)
+		e := 0.0
+		for j := range y {
+			e = math.Max(e, math.Abs(y[j]-x[j]))
+		}
+		e /= mat.NormInfVec(x)
+		t.Logf("kappa=1e%g: LU in double precision, error %.2g", k, e)
+		if k < 10 && (errs[10] > 10*e+1e-15 || errs[10] < e/100) {
+			t.Fatalf("refined %g against double LU %g", errs[10], e)
+		}
 		switch k {
 		case 2:
 			if errs[3] > 1e-14 {
