@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "b5cd72fa"
+source_hash: "4cff30f2"
 translator: agent
 reviewed_by: ""
 ---

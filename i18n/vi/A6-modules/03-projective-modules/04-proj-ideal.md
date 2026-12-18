@@ -1,7 +1,7 @@
 ---
 title: Một iđêan xạ ảnh nhưng không tự do
 source: content/A6-modules/03-projective-modules/04-proj-ideal.md
-source_hash: "3b3f5052"
+source_hash: "ac336ef0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $R = \mathbb{Z}[\sqrt{-5}]$ và $I = (2, 1 + \sqrt{-5})$.
 :::
 
 ::: proof
-1. Với $x \in I$, $\psi\varphi(x) = -2x + (1 + \sqrt{-5})\tfrac{1 - \sqrt{-5}}{2}x = -2x + 3x = x$. Vậy $\psi$ chẻ dãy $0 \to \ker \psi \to R^2 \xrightarrow{\psi} I \to 0$, và $R^2 \cong I \oplus \ker \psi$. Khi đó $I$ là xạ ảnh theo @thm:proj-equivalent.
+1. Với $x \in I$, $\psi\varphi(x) = -2x + (1 + \sqrt{-5})\tfrac{1 - \sqrt{-5}}{2}x = -2x + 3x = x$. Vậy $\varphi$ chẻ dãy $0 \to \ker \psi \to R^2 \xrightarrow{\psi} I \to 0$, và $R^2 \cong I \oplus \ker \psi$. Khi đó $I$ là xạ ảnh theo @thm:proj-equivalent.
 
 2. Hai phần tử bất kỳ $x, y$ của $I$ thỏa $y \cdot x - x \cdot y = 0$, một quan hệ với các hệ số $y$ và $-x$ trong $R$. Vậy hai phần tử khác nhau của $I$ không thể cùng nằm trong một cơ sở, và một cơ sở của $I$ có nhiều nhất một phần tử. Vì $I \neq 0$, một cơ sở sẽ gồm đúng một phần tử $\alpha$, và khi đó $I = R\alpha$ sẽ là iđêan chính, điều này sai.
 

@@ -126,7 +126,7 @@ A commutative ring $R$ is local when its elements that are not units form an ide
 1. Prove Nakayama's lemma for $R$: if $M$ is a finitely generated $R$-module with $M = \mathfrak{m}M$, then $M = 0$. (Hint: take a shortest list of generators $m_1, \dots, m_n$, and write $m_1 = r_1m_1 + \cdots + r_nm_n$ with $r_i \in \mathfrak{m}$; then $1 - r_1$ is a unit.)
 2. Let $P$ be finitely generated and projective, and let $x_1, \dots, x_n \in P$ map to a basis of $P/\mathfrak{m}P$ over $k$. Show that $x_1, \dots, x_n$ generate $P$.
 3. Let $p: R^n \to P$ send $e_i$ to $x_i$. Show that $R^n \cong P \oplus \ker p$, and use 1 and the dimensions over $k$ to show that $\ker p = 0$. So $P$ is free.
-4. Show that $\mathbb{Z}/4$ and $k[x]/(x^2)$ are local, and deduce @exr:proj-z2-z4 3 once more.
+4. Show that $\mathbb{Z}/4$ and $k[x]/(x^2)$ are local, and deduce part 3 of @exr:proj-z2-z4 once more.
 :::
 
 ::: exercise exr:proj-unimodular-completion {level=4 source=suslin1976}

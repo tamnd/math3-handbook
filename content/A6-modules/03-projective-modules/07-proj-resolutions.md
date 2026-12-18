@@ -70,7 +70,7 @@ The map $\varepsilon$ is onto, and its kernel is the set of polynomials with con
 The Koszul complex $0 \to R \to R^2 \to R \to k \to 0$ over $R = k[x, y]$, with the maps $(-y, x)^{\mathsf{T}}$ and $(x\ y)$. The images $xR$ and $yR$ cover every monomial except $1$, which gives the cokernel $k$. They overlap in $xyR$, which is isomorphic to $\ker (x\ y) = R(-y, x)$, and that is the image of the first map.
 :::
 
-The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. For elements $x_1, \dots, x_n$ of a commutative ring $R$, the **Koszul complex** has the exterior power $\Lambda^p R^n$ in degree $p$, defined as in A2 for vector spaces (the proof of @thm:wedge-basis gives the basis $e_S$ of $\Lambda^p R^n$ word for word),, and its differential is
+The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. For elements $x_1, \dots, x_n$ of a commutative ring $R$, the **Koszul complex** has the exterior power $\Lambda^p R^n$ in degree $p$, defined as in A2 for vector spaces (the proof of @thm:wedge-basis gives the basis $e_S$ of $\Lambda^p R^n$ word for word), and its differential is
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 where the hat marks the factor that is left out. For $n = 2$ it sends $e_1 \wedge e_2$ to $x_1e_2 - x_2e_1$ and $e_i$ to $x_i$, which is @eq:proj-koszul. For $R = k[x_1, \dots, x_n]$ the Koszul complex of $x_1, \dots, x_n$ is a free resolution of $k$ of length $n$. Hilbert proved that no module needs more [@hilbert1890].
 

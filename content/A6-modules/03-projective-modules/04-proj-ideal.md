@@ -29,7 +29,7 @@ Let $R = \mathbb{Z}[\sqrt{-5}]$ and $I = (2, 1 + \sqrt{-5})$.
 :::
 
 ::: proof
-1. For $x \in I$, $\psi\varphi(x) = -2x + (1 + \sqrt{-5})\tfrac{1 - \sqrt{-5}}{2}x = -2x + 3x = x$. So $\psi$ splits the sequence $0 \to \ker \psi \to R^2 \xrightarrow{\psi} I \to 0$, and $R^2 \cong I \oplus \ker \psi$. Then $I$ is projective by @thm:proj-equivalent.
+1. For $x \in I$, $\psi\varphi(x) = -2x + (1 + \sqrt{-5})\tfrac{1 - \sqrt{-5}}{2}x = -2x + 3x = x$. So $\varphi$ splits the sequence $0 \to \ker \psi \to R^2 \xrightarrow{\psi} I \to 0$, and $R^2 \cong I \oplus \ker \psi$. Then $I$ is projective by @thm:proj-equivalent.
 
 2. Any two elements $x, y$ of $I$ satisfy $y \cdot x - x \cdot y = 0$, a relation with coefficients $y$ and $-x$ in $R$. So two different elements of $I$ cannot both lie in a basis, and a basis of $I$ has at most one element. Since $I \neq 0$, a basis would be one element $\alpha$, and then $I = R\alpha$ would be principal, which it is not.
 

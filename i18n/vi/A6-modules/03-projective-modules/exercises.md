@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/03-projective-modules/exercises.md
-source_hash: "c3cc0a75"
+source_hash: "bdc2f180"
 translator: agent
 reviewed_by: ""
 ---
