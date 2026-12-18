@@ -1,0 +1,5 @@
+# The labels of figs/C3/c3-bks-formats.py in Vietnamese.
+'double': 'kép'
+'single': 'đơn'
+'bfloat16': 'bfloat16'
+'half': 'nửa'

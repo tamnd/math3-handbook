@@ -1280,57 +1280,72 @@
 - id: fused-multiply-add
   term:
     en: fused multiply-add
+    vi: phép nhân cộng hợp nhất
   forms:
     en: [FMA, fused multiply-adds]
+    vi: [FMA, các phép nhân cộng hợp nhất]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [standard-model-floating-point]
 - id: half-precision
   term:
     en: half precision
+    vi: độ chính xác nửa
   forms:
     en: [bfloat16, half-precision]
+    vi: [bfloat16]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [floating-point-number, unit-roundoff]
 - id: forward-stability
   term:
     en: forward stable
+    vi: ổn định thuận
   forms:
     en: [forward stability]
+    vi: [tính ổn định thuận]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, relative-condition-number]
 - id: mixed-stability
   term:
     en: mixed forward-backward stable
+    vi: ổn định hỗn hợp thuận ngược
   forms:
     en: [mixed stability, mixed stable]
+    vi: [tính ổn định hỗn hợp, ổn định hỗn hợp]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, forward-stability]
 - id: normwise-backward-error
   term:
     en: normwise backward error
+    vi: sai số ngược theo chuẩn
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [backward-error, condition-number]
 - id: componentwise-backward-error
   term:
     en: componentwise backward error
+    vi: sai số ngược theo thành phần
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [normwise-backward-error, componentwise-condition-number]
 - id: running-error-bound
   term:
     en: running error bound
+    vi: cận sai số chạy cùng phép tính
   forms:
     en: [running error bounds, running bound]
+    vi: [các cận sai số chạy cùng phép tính, cận chạy cùng phép tính]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point]
 - id: stochastic-rounding
   term:
     en: stochastic rounding
+    vi: làm tròn ngẫu nhiên
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point, unit-roundoff]
 - id: mixed-precision
   term:
     en: mixed precision
+    vi: độ chính xác hỗn hợp
   forms:
     en: [Mixed precision, mixed-precision]
+    vi: [Độ chính xác hỗn hợp]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [half-precision, iterative-refinement]
