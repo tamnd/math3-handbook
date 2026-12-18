@@ -1,14 +1,14 @@
 ---
 title: Hàm tử trung thành và hàm tử đầy
 source: content/F6-category-theory/02-functors/03-fnt-full-faithful.md
-source_hash: "f497f3f5"
+source_hash: "030bcc9f"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ cho, với mỗi cặp vật $X$ và $Y$, một ánh xạ giữa các tập hom
 $$ \mathcal{C}(X, Y) \to \mathcal{D}(F(X), F(Y)) , \qquad f \mapsto F(f) . $$
-Một hàm tử có thể làm mất cấu xạ, khi biến hai cấu xạ thành một, và có thể bỏ sót cấu xạ, khi chỉ chạm tới một số cấu xạ giữa các ảnh. Các ánh xạ giữa các tập hom này đo cả hai điều đó.
+Một hàm tử có thể làm mất cấu xạ, khi biến hai cấu xạ thành một, và có thể bỏ sót cấu xạ, khi chỉ chạm tới một số cấu xạ giữa các ảnh. Các ánh xạ giữa các tập hom này, mỗi cặp vật một ánh xạ, đo cả hai điều đó.
 
 ## Các định nghĩa
 

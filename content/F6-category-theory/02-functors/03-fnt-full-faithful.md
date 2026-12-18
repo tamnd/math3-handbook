@@ -4,7 +4,7 @@ title: Faithful and full functors
 
 A functor $F \colon \mathcal{C} \to \mathcal{D}$ gives, for each pair of objects $X$ and $Y$, a map of hom-sets
 $$ \mathcal{C}(X, Y) \to \mathcal{D}(F(X), F(Y)) , \qquad f \mapsto F(f) . $$
-A functor can lose morphisms, by sending two of them to one, and it can miss morphisms, by hitting only some of those between the images. These two maps of hom-sets measure both.
+A functor can lose morphisms, by sending two of them to one, and it can miss morphisms, by hitting only some of those between the images. These maps of hom-sets, one for each pair of objects, measure both.
 
 ## The definitions
 
