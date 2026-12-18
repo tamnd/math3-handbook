@@ -129,13 +129,13 @@ Since $f'(0) \ne 0$, the inverse function theorem gives a $C^2$ inverse $g$ near
 :::
 
 ::: solution exr:hgr-lean
-The determinant of a $2 \times 2$ matrix given by `!![a, b; c, d]` is $ad - bc$ (`Matrix.det_fin_two_of`), and its trace is $a + d$ (`Matrix.trace_fin_two_of`). For $A$ these are $2 \cdot \frac12 - 0 = 1$ and $2 + \frac12 = \frac52$, and `norm_num` closes both goals. The characteristic polynomial is $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$. The Mathlib names were checked against the Mathlib source; a compiled check of the file is still to come.
+The determinant of a $2 \times 2$ matrix given by `!![a, b; c, d]` is $ad - bc$ (`Matrix.det_fin_two_of`), and its trace is $a + d$ (`Matrix.trace_fin_two_of`). For $A$ these are $2 \cdot \frac12 - 0 = 1$ and $2 + \frac12 = \frac52$, and `norm_num` closes both goals. The characteristic polynomial is $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$. The definition is `noncomputable`, since the division of real numbers is. The file was checked against Mathlib.
 
 ```lean
 import Mathlib
 
 /-- The diagonal matrix with the entries 2 and 1/2. -/
-def hgrA : Matrix (Fin 2) (Fin 2) ℝ := !![2, 0; 0, 1 / 2]
+noncomputable def hgrA : Matrix (Fin 2) (Fin 2) ℝ := !![2, 0; 0, 1 / 2]
 
 theorem hgrA_det : hgrA.det = 1 := by
   rw [hgrA, Matrix.det_fin_two_of]

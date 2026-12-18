@@ -1,0 +1,8 @@
+key: ruffini1799
+type: book
+authors: [Paolo Ruffini]
+title: Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebraica delle equazioni generali di grado superiore al quarto
+publisher: Stamperia di S. Tommaso d'Aquino, Bologna
+year: 1799
+open: true
+note: In Italian. Two volumes. The first proof that the general equation of degree five is not solvable by radicals, by counting the values that functions of the roots take under permutations. It assumes without proof that every radical in a solution is a rational function of the roots.

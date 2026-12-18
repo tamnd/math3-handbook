@@ -1,0 +1,12 @@
+key: banks1992
+type: article
+authors: [John Banks, Jeffrey Brooks, Grant Cairns, Gary Davis, Peter Stacey]
+title: "On Devaney's definition of chaos"
+journal: The American Mathematical Monthly
+volume: 99
+number: 4
+year: 1992
+pages: 332-334
+doi: 10.1080/00029890.1992.11995856
+open: false
+note: Proves that a continuous map of an infinite metric space that is topologically transitive and has dense periodic points has sensitive dependence on initial conditions, so that the third condition of Devaney's definition of chaos follows from the first two.

@@ -1,0 +1,9 @@
+key: billingsley1999
+type: book
+authors: [Patrick Billingsley]
+title: Convergence of Probability Measures
+edition: 2
+publisher: Wiley
+year: 1999
+open: false
+note: The second edition of the standard text on weak convergence in metric spaces. Section 6 has Prokhorov's theorem, Skorokhod's representation and the Lévy-Prokhorov metric.

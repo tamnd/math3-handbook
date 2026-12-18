@@ -134,7 +134,7 @@ since the part with $\sin t$ is odd and $\int \operatorname{sech}^2 t \, dt = 2$
 :::
 
 ::: solution exr:stm-lean
-The map sends $(x, y)$ to $(\frac x2, 2y - \frac74 x^2)$, and $w \circ f = 2y - \frac74 x^2 - \frac14 x^2 = 2w$ is a polynomial identity, which `ring` proves after unfolding. If $w = 0$, then $w \circ f = 0$, which is the invariance of the parabola. For the iterates, `Function.iterate_succ_apply'` writes $f^{[k+1]}(p)$ as $f(f^{[k]}(p))$, and the induction hypothesis finishes the step. The Mathlib names were checked against the Mathlib source; a compiled check of the file is still to come.
+The map sends $(x, y)$ to $(\frac x2, 2y - \frac74 x^2)$, and $w \circ f = 2y - \frac74 x^2 - \frac14 x^2 = 2w$ is a polynomial identity, which `ring` proves after unfolding. If $w = 0$, then $w \circ f = 0$, which is the invariance of the parabola. For the iterates, `Function.iterate_succ_apply'` writes $f^{[k+1]}(p)$ as $f(f^{[k]}(p))$, and the induction hypothesis finishes the step. The file was checked against Mathlib.
 
 ```lean
 import Mathlib

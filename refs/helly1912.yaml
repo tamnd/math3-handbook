@@ -1,0 +1,10 @@
+key: helly1912
+type: article
+authors: [Eduard Helly]
+title: Über lineare Funktionaloperationen
+journal: Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Klasse, Abteilung IIa
+volume: 121
+year: 1912
+pages: 265-297
+open: false
+note: In German. Proves that a bounded sequence of monotone functions has a subsequence that converges at each point, the selection theorem of Chapter 5.

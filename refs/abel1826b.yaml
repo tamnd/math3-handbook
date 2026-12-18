@@ -1,0 +1,11 @@
+key: abel1826b
+type: article
+authors: [Niels Henrik Abel]
+title: Beweis der Unmöglichkeit, algebraische Gleichungen von höheren Graden als dem vierten allgemein aufzulösen
+journal: Journal für die reine und angewandte Mathematik
+volume: 1
+year: 1826
+pages: 65-84
+doi: 10.1515/crll.1826.1.65
+open: false
+note: In German. Abel's proof that the general equation of degree above four is not solvable by radicals. It proves that every radical in a solution is a rational function of the roots, the step that Ruffini assumed.
