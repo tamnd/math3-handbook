@@ -37,10 +37,10 @@ N2 proved Fubini's theorem for Riemann integrals over a box (@thm:fubini-box). T
 Lebesgue measure on $\mathbb{R}^2$ is defined on more sets than $\mathcal{L} \otimes \mathcal{L}$ (@sec:fub-product-measure). The theorems still hold for it, with one more "almost every".
 
 ::: theorem thm:fub-complete (Fubini and Tonelli for complete measures)
-Let $\mu$ and $\nu$ be complete and σ-finite, and let $\lambda$ be the completion of $\mu \otimes \nu$. Let $f$ be $\lambda$-measurable, and $f \ge 0$ or $\lambda$-integrable. Then for almost every $x$ the section $f_x$ is $\nu$-measurable, and for almost every $y$ the section $f^y$ is $\mu$-measurable. The inner integrals are measurable where they are defined, and @eq:fub-tonelli or @eq:fub-fubini holds with $\lambda$ in place of $\mu \otimes \nu$.
+Let $\mu$ and $\nu$ be complete and σ-finite, and let $\lambda$ be the completion of $\mu \otimes \nu$. Let $f$ be $\lambda$-measurable, and $f \ge 0$ or $\lambda$-integrable. Then for almost every $x$ the section $f_x$ is $\nu$-measurable, and for almost every $y$ the section $f^y$ is $\mu$-measurable. If $f$ is $\lambda$-integrable, then $f_x$ is $\nu$-integrable for almost every $x$ and $f^y$ is $\mu$-integrable for almost every $y$. The inner integrals are measurable where they are defined, and @eq:fub-tonelli or @eq:fub-fubini holds with $\lambda$ in place of $\mu \otimes \nu$.
 :::
 
-@exr:fub-complete-proof gives the proof. The idea is that a $\lambda$-measurable $f$ equals an $\mathcal{A} \otimes \mathcal{B}$-measurable $g$ outside a $\lambda$-null set, and that the sections of a null set are null for almost every $x$. With $\mu = \nu = m$, the theorem covers every Lebesgue measurable function on $\mathbb{R}^2$.
+@exr:fub-complete-proof gives the proof. The idea is that a $\lambda$-measurable $f$ equals an $\mathcal{A} \otimes \mathcal{B}$-measurable $g$ outside a $\lambda$-null set, and that the sections of a null set are null for almost every $x$. With $\mu = \nu = m$, the theorem covers every Lebesgue measurable function on $\mathbb{R}^2$ that is $\ge 0$ or integrable.
 
 ::: check chk:fub-fubini
 1. Let $f(x, y) = (x - y) e^{-x - y}$ on $(0, \infty)^2$. Show that $f$ is integrable, and find $\int f$ with @eq:fub-fubini.

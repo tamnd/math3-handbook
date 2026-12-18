@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:fub-fubini
 1. $|f| \le (x + y) e^{-x - y}$, and by Tonelli's theorem $\int (x + y) e^{-x - y} = 2 \int_0^\infty x e^{-x} \, dx \int_0^\infty e^{-y} \, dy = 2$. So $f$ is integrable. Then $\int f = \int\!\!\int x e^{-x - y} - \int\!\!\int y e^{-x - y} = 1 - 1 = 0$.
 2. For $x$ in a $\mu$-null set, $f_x$ need not be integrable. Then $\int f_x^+ \, d\nu$ and $\int f_x^- \, d\nu$ can both be $\infty$, and their difference has no meaning.
-3. The function $h$ is the product of $f \circ \pi_1$ and $g \circ \pi_2$, so it is measurable. Tonelli's theorem gives $\int |h| = \int |f| \int |g| < \infty$. Then @eq:fub-fubini gives $\int h = \int f(x) \big( \int g \big) dx = \int f \int g$.
+3. With the projections $\pi_1(x, y) = x$ and $\pi_2(x, y) = y$, the function $h$ is the product of $f \circ \pi_1$ and $g \circ \pi_2$, so it is measurable. Tonelli's theorem gives $\int |h| = \int |f| \int |g| < \infty$. Then @eq:fub-fubini gives $\int h = \int f(x) \big( \int g \big) dx = \int f \int g$.
 :::
 
 ::: answer chk:fub-counterexamples
@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:fub-uses
 1. For $0 \le t < 1$, $\{x \in [0, 1] : x^2 > t\} = (\sqrt t, 1]$, with the measure $1 - \sqrt t$. For $t \ge 1$ the set is empty. So $\int_0^1 x^2 \, dx = \int_0^1 (1 - \sqrt t) \, dt = 1 - \frac23 = \frac13$.
-2. $(\mathbf{1}_{[0, 1]} * \mathbf{1}_{[0, 2]})(x) = m\big([0, 1] \cap [x - 2, x]\big)$. This is $x$ on $[0, 1]$, $1$ on $[1, 2]$, $3 - x$ on $[2, 3]$ and $0$ elsewhere. Its integral is $\frac12 + 1 + \frac12 = 2 = 1 \cdot 2$, as @eq:fub-convolution says.
+2. $(\mathbf{1}_{[0, 1]} * \mathbf{1}_{[0, 2]})(x) = m\big([x - 1, x] \cap [0, 2]\big)$. This is $x$ on $[0, 1]$, $1$ on $[1, 2]$, $3 - x$ on $[2, 3]$ and $0$ elsewhere. Its integral is $\frac12 + 1 + \frac12 = 2 = 1 \cdot 2$, as @eq:fub-convolution says.
 3. In the change of the order of $x$ and $s$. Tonelli's theorem allows it with no test of integrability, since the integrand is positive.
 :::
 
@@ -137,7 +137,7 @@ Write $\mathcal{L}_2$ for the Lebesgue sets of $\mathbb{R}^2$.
 
 1. $\mathcal{L} \otimes \mathcal{L} \subseteq \mathcal{L}_2$. Let $A \in \mathcal{L}$. By parts 3 and 5 of @thm:omeas-regularity, $A = B \cup M$ with $B$ a Borel set and $M \subseteq Z$, $Z$ a Borel set with $m(Z) = 0$. Then $A \times \mathbb{R} = (B \times \mathbb{R}) \cup (M \times \mathbb{R})$. The first set is Borel. The second lies in $Z \times \mathbb{R}$, the union of the Borel sets $Z \times [-n, n]$, each with the measure $(m \otimes m)(Z \times [-n, n]) = 0$. So $m_2(Z \times \mathbb{R}) = 0$. Since $m_2$ is complete, $A \times \mathbb{R} \in \mathcal{L}_2$. In the same way $\mathbb{R} \times A' \in \mathcal{L}_2$, so each rectangle $A \times A' \in \mathcal{L}_2$.
 2. $m_2 = m \otimes m$ on $\mathcal{L} \otimes \mathcal{L}$. Both give $A \times A'$ the measure $m(A) m(A')$: for $m_2$, the set differs from the Borel rectangle $B \times B'$ inside a null set. The rectangles form a π-system, and the squares $(-n, n]^2$ have finite measure. So @prop:salg-sigma-finite-uniqueness applies.
-3. The completion. Every Lebesgue set of the plane is a Borel set and a part of a Borel null set, again by @thm:omeas-regularity. Borel sets are in $\mathcal{L} \otimes \mathcal{L}$. So every set of $\mathcal{L}_2$ is in the completion of $\mathcal{L} \otimes \mathcal{L}$. Conversely, a set of the completion is a set of $\mathcal{L} \otimes \mathcal{L} \subseteq \mathcal{L}_2$ together with a part of a null set, and is in $\mathcal{L}_2$ since $m_2$ is complete. The measures agree by part 2.
+3. The completion. Every Lebesgue set of the plane is a Borel set and a part of a Borel null set, again by @thm:omeas-regularity, whose proof works in $\mathbb{R}^2$ as @sec:omeas-rn notes. Borel sets are in $\mathcal{L} \otimes \mathcal{L}$. So every set of $\mathcal{L}_2$ is in the completion of $\mathcal{L} \otimes \mathcal{L}$. Conversely, a set of the completion is a set of $\mathcal{L} \otimes \mathcal{L} \subseteq \mathcal{L}_2$ together with a part of a null set, and is in $\mathcal{L}_2$ since $m_2$ is complete. The measures agree by part 2.
 :::
 
 ::: solution exr:fub-parts
@@ -162,7 +162,7 @@ Fix a block $w$ of $j$ digits and a remainder $r \in \{0, \dots, j - 1\}$. Let $
 :::
 
 ::: solution exr:fub-tonelli-1909
-Let $\mu$ and $\nu$ be σ-finite. Tonelli's theorem for $|f| \ge 0$ gives $\int |f| \, d(\mu \otimes \nu) = \int_X \big( \int_Y |f| \, d\nu \big) d\mu < \infty$. So $f$ is integrable, and @thm:fub-fubini gives @eq:fub-fubini. The test needs only one iterated integral of $|f|$, in either order.
+Tonelli's theorem for $|f| \ge 0$ gives $\int |f| \, d(\mu \otimes \nu) = \int_X \big( \int_Y |f| \, d\nu \big) d\mu < \infty$. So $f$ is integrable, and @thm:fub-fubini gives @eq:fub-fubini. The test needs only one iterated integral of $|f|$, in either order.
 
 For the example, $|f| \le \frac{e^{-y}}{1 + x^2}$, and $\int_0^\infty \int_0^\infty \frac{e^{-y}}{1 + x^2} \, dy \, dx = \frac{\pi}{2}$. So $f$ is integrable. Integrate first in $y$: $\int_0^\infty e^{-y} \sin(xy) \, dy = \frac{x}{1 + x^2}$. Then
 $$ \int f = \int_0^\infty \frac{x}{(1 + x^2)^2} \, dx = \Big[ -\frac{1}{2 (1 + x^2)} \Big]_0^\infty = \frac12 . $$

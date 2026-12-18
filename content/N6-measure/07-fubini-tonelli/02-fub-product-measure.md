@@ -2,7 +2,7 @@
 title: The product measure
 ---
 
-The area of the crescent in @fig:fub-opening is the integral of the lengths of its vertical sections. For a general set $E \in \mathcal{A} \otimes \mathcal{B}$ we would like to define
+The area of the set $E$ in @fig:fub-opening is the integral of the lengths of its vertical sections. For a general set $E \in \mathcal{A} \otimes \mathcal{B}$ we would like to define
 $$ (\mu \otimes \nu)(E) = \int_X \nu(E_x) \, d\mu(x) . $$
 Two questions come first. Is $x \mapsto \nu(E_x)$ measurable, so that the integral exists? Do the horizontal sections give the same number? For a rectangle both answers are easy: $\nu((A \times B)_x) = \nu(B) \mathbf{1}_A(x)$ and $\mu((A \times B)^y) = \mu(A) \mathbf{1}_B(y)$, and both integrals are $\mu(A) \nu(B)$. The π-λ theorem carries this from rectangles to all of $\mathcal{A} \otimes \mathcal{B}$, as long as the measures are σ-finite.
 
@@ -34,11 +34,11 @@ For σ-finite $\mu$ and $\nu$, the measure $\mu \otimes \nu$ of @thm:fub-product
 
 ::: example ex:fub-product-examples
 1. For counting measures on $\mathbb{N}$, the product is counting measure on $\mathbb{N} \times \mathbb{N}$, since both give the value $1$ to each point $\{(m, n)\} = \{m\} \times \{n\}$.
-2. On $\mathbb{R}^2$ with the Borel sets, $m \otimes m = m_2$. Both measures give each box $(a, b] \times (c, d]$ its area. These boxes form a π-system that generates $\mathcal{B}(\mathbb{R}^2)$ by @prop:fub-borel-plane, so @prop:salg-sigma-finite-uniqueness applies with the squares $(-n, n]^2$. So the area of the crescent in @fig:fub-opening is $\int m(E_x) \, dx$.
+2. On $\mathbb{R}^2$ with the Borel sets, $m \otimes m = m_2$. Both measures give each box $(a, b] \times (c, d]$ its area. These boxes form a π-system that generates $\mathcal{B}(\mathbb{R}^2)$, since each open box is a countable union of them (@prop:fub-borel-plane), so @prop:salg-sigma-finite-uniqueness applies with the squares $(-n, n]^2$. So the area of the crescent in @fig:fub-opening is $\int m(E_x) \, dx$.
 3. Let $\mu$ be a probability on $\mathbb{R}$ and $\nu = \delta_0$. For each Borel set $E$, $(\mu \otimes \delta_0)(E) = \int \delta_0(E_x) \, d\mu(x) = \mu(\{x : (x, 0) \in E\})$. So the product carries $\mu$ onto the $x$ axis.
 :::
 
-On the Lebesgue sets the story has one more step. Let $V$ be a Vitali set (@def:riem-vitali-set). The set $E = \{0\} \times V$ lies in $\{0\} \times \mathbb{R}$, which has $m \otimes m$-measure $0$. But $E_0 = V$ is not measurable, so by @prop:fub-sections $E$ is not in $\mathcal{L} \otimes \mathcal{L}$. So $m \otimes m$ on $\mathcal{L} \otimes \mathcal{L}$ is not complete. Its completion is Lebesgue measure $m_2$ on the Lebesgue sets of $\mathbb{R}^2$ (@exr:fub-lebesgue-completion).
+For the Lebesgue sets, $m \otimes m$ is not complete. Let $V$ be a Vitali set (@def:riem-vitali-set). The set $E = \{0\} \times V$ lies in $\{0\} \times \mathbb{R}$, which has $m \otimes m$-measure $0$. But $E_0 = V$ is not measurable, so by @prop:fub-sections $E$ is not in $\mathcal{L} \otimes \mathcal{L}$. Its completion is Lebesgue measure $m_2$ on the Lebesgue sets of $\mathbb{R}^2$ (@exr:fub-lebesgue-completion).
 
 ::: check chk:fub-product-measure
 1. Find $(\mu \otimes \nu)(\{(1, 2), (2, 1), (2, 2)\})$ for $\mu = \nu = \frac12(\delta_1 + \delta_2)$.

@@ -17,7 +17,7 @@ $$ (X \times Y) \setminus (A \times B) = \big((X \setminus A) \times Y\big) \cup
 So the finite disjoint unions of rectangles form an algebra (@exr:fub-rectangle-algebra).
 
 ::: figure fig:fub-rectangles {fig=n6-fub-rectangles width=0.95}
-Left: the rectangles $[0, 2] \times [0, 1.2]$ and $[1.2, 3] \times [0.6, 1.8]$. Their union is cut into three disjoint rectangles, whose areas add up to $2.4 + 2.16 - 0.48 = 4.08$. Right: in the square $X \times Y = [0, 3]^2$, the complement of $A \times B = [1, 2]^2$ is the disjoint union of $(X \setminus A) \times Y$, in one tint, and $A \times (Y \setminus B)$, in the other.
+Left: the rectangles $[0, 2] \times [0, 1.2]$ and $[1.2, 3] \times [0.6, 1.8]$. Their union is cut into three disjoint rectangles, whose areas $1.44 + 1.44 + 1.2$ add up to $4.08 = 2.4 + 2.16 - 0.48$. Right: in the square $X \times Y = [0, 3]^2$, the complement of $A \times B = [1, 2]^2$ is the disjoint union of $(X \setminus A) \times Y$, in one tint, and $A \times (Y \setminus B)$, in the other.
 :::
 
 For the line and the plane the product σ-algebra is the familiar one.
@@ -32,7 +32,7 @@ Each open set of $\mathbb{R}^2$ is a countable union of open boxes $(a, b) \time
 
 ## Sections
 
-To cut a set by a vertical line we fix $x$ and keep the points $y$ above it.
+To cut a set by a vertical line we fix $x$ and keep the points $y$ with $(x, y) \in E$.
 
 ::: definition def:fub-section (Section)
 Let $E \subseteq X \times Y$, $x \in X$ and $y \in Y$. The **sections of a set** $E$ at $x$ and at $y$ are

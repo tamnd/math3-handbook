@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.07pt" height="140.59pt" viewBox="0 0 354.07 140.59">
 <!-- figure n6-fub-opening from figs/N6/n6-fub-opening.py, function opening; fig:fub-opening -->
-<metadata id="m3-figure">{"name": "n6-fub-opening", "source": "figs/N6/n6-fub-opening.py", "function": "opening", "labels": ["fig:fub-opening"], "sha256": "f8fc155fa5a6eba7bc21bf1db597389554535c837a580e592172e648cb66db4c", "alt": "Two panels. Left: a crescent, the unit disc with a smaller disc cut out on its right side. Two vertical segments cross it: on the left one segment from bottom to top, on the right two segments, above and below the hole. Right: the graph of the length of the vertical section against x, a hump that rises to 2 near x = -0.45 and then dips, with the area under it shaded."}</metadata>
+<metadata id="m3-figure">{"name": "n6-fub-opening", "source": "figs/N6/n6-fub-opening.py", "function": "opening", "labels": ["fig:fub-opening"], "sha256": "dd91fd364ac952d62d28ef713677df5bbf5b347e1efa02adf1d4dc58d5701a52", "alt": "Two panels. Left: a disc with an off-centre hole: the unit disc with a smaller disc cut out to the right of its centre. Two vertical segments cross it: on the left one segment from bottom to top, on the right two segments, above and below the hole. Right: the graph of the length of the vertical section against x, a hump that rises to about 1.8 at x = -0.45 and then dips, with the area under it shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

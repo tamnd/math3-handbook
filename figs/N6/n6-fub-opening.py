@@ -1,6 +1,6 @@
 """N6, Chapter 7, fig:fub-opening. The area of a set from the lengths of its vertical sections.
 
-The set E is the disc of radius 1 about the origin minus the open disc of radius 0.7 about (0.25, 0), a crescent.
+The set E is the disc of radius 1 about the origin minus the open disc of radius 0.7 about (0.25, 0), a disc with an off-centre hole.
 Its vertical section E_x at x is one interval for |x - 0.25| >= 0.7 and two intervals for -0.45 < x < 0.95. Left: E with the
 sections at x = -0.7 and x = 0.4 drawn thick. Right: the graph of x -> m(E_x) on [-1, 1]. The shaded area under it
 is the area of E, pi (1 - 0.49) = 0.51 pi, about 1.602.
@@ -40,9 +40,9 @@ area = sum(length(-1 + 2 * (i + 0.5) / M) for i in range(M)) * 2 / M
 assert abs(area - 0.51 * math.pi) < 1e-3, area
 assert len(pieces(-0.7)) == 1 and len(pieces(0.4)) == 2
 
-ALT = ("Two panels. Left: a crescent, the unit disc with a smaller disc cut out on its right side. Two vertical "
+ALT = ("Two panels. Left: a disc with an off-centre hole: the unit disc with a smaller disc cut out to the right of its centre. Two vertical "
        "segments cross it: on the left one segment from bottom to top, on the right two segments, above and below "
-       "the hole. Right: the graph of the length of the vertical section against x, a hump that rises to 2 near "
+       "the hole. Right: the graph of the length of the vertical section against x, a hump that rises to about 1.8 at "
        "x = -0.45 and then dips, with the area under it shaded.")
 
 

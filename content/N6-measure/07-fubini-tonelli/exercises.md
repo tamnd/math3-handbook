@@ -77,7 +77,7 @@ Fubini's note [@fubini1907] proves that a double Lebesgue integral is equal to t
 :::
 
 ::: exercise exr:fub-tonelli-1909 {level=4 source=tonelli1909}
-Tonelli's paper [@tonelli1909] showed that for a function $f \ge 0$ no condition of integrability is needed. Use this to prove: if $f$ is measurable on $X \times Y$ and $\int_X \big(\int_Y |f(x, y)| \, d\nu\big) d\mu < \infty$, then $f$ is integrable and @eq:fub-fubini holds. Apply it to $f(x, y) = \frac{e^{-y} \sin(xy)}{1 + x^2}$ on $(0, \infty)^2$, and find $\int f$.
+Tonelli's paper [@tonelli1909] showed that for a function $f \ge 0$ no condition of integrability is needed. Use this to prove: if $\mu$ and $\nu$ are σ-finite, $f$ is measurable on $X \times Y$ and $\int_X \big(\int_Y |f(x, y)| \, d\nu\big) d\mu < \infty$, then $f$ is integrable and @eq:fub-fubini holds. Apply it to $f(x, y) = \frac{e^{-y} \sin(xy)}{1 + x^2}$ on $(0, \infty)^2$, and find $\int f$.
 :::
 
 ::: exercise exr:fub-compute {level=2 compute=true}

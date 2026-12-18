@@ -24,7 +24,7 @@ $$ \int_X f \, d\mu = \int_X \int_0^\infty \mathbf{1}_{\{f(x) > t\}} \, dt \, d\
 
 We call @eq:fub-layer-cake the **layer-cake formula**: the region under $f$ is a stack of layers, and the layer at the height $t$ has the area $\mu\{f > t\} \, dt$.
 
-With $|f|$ in place of $f$, the right side is $\int_0^\infty \lambda_f(t) \, dt$, with the distribution function of @prop:mfn-distribution-function. So the integral of $|f|$ depends only on how much of the space lies above each level.
+With $|f|$ in place of $f$, the right side is $\int_0^\infty \lambda_f(t) \, dt$, with the function $\lambda_f$ of @prop:mfn-distribution-function. So the integral of $|f|$ depends only on how much of the space lies above each level.
 
 ## Convolution
 
@@ -42,7 +42,7 @@ $$ \int |f * g| \le \int |f| \int |g|, \qquad \int f * g = \int f \int g . $$ {#
 :::
 
 ::: proof
-Change $f$ and $g$ on null sets so that they are Borel measurable (@prop:mfn-borel-version). This does not change $f * g$ at any point. The map $(x, y) \mapsto x - y$ is continuous, so $(x, y) \mapsto f(x - y) g(y)$ is Borel measurable on $\mathbb{R}^{2n}$, and so measurable for the product by @prop:fub-borel-plane. By Tonelli's theorem and translation invariance (@prop:lint-translation),
+Set $f = 0$ where $|f| = \infty$, and the same for $g$. Then change $f$ and $g$ on null sets so that they are Borel measurable; the proof of @prop:mfn-borel-version works on $\mathbb{R}^n$ as on $\mathbb{R}$. This does not change $f * g$ at any point. The map $(x, y) \mapsto x - y$ is continuous, so $(x, y) \mapsto f(x - y) g(y)$ is Borel measurable on $\mathbb{R}^{2n}$, and so measurable for the product by @prop:fub-borel-plane. By Tonelli's theorem and translation invariance (@prop:lint-translation),
 $$ \int \int |f(x - y)| \, |g(y)| \, dx \, dy = \int |g(y)| \Big( \int |f(x - y)| \, dx \Big) dy = \int |f| \int |g| < \infty . $$
 So the function is integrable on $\mathbb{R}^{2n}$. Fubini's theorem gives the rest: the inner integral in $y$ converges absolutely for almost every $x$, and integrating in the other order gives $\int f * g = \int f \int g$. The inequality follows from $|f * g(x)| \le \int |f(x - y)| \, |g(y)| \, dy$.
 :::

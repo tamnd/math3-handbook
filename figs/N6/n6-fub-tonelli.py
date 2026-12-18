@@ -33,8 +33,8 @@ YS = [k / 40 for k in range(41)]
 
 ALT = ("Two views in space of a solid over the unit square whose top surface rises from height 1/2 toward the "
        "corner where x and y are 1. Left: the solid is cut by five planes across the x direction; each cut is a "
-       "shaded slice with a curved top. Right: the same solid cut by five planes across the y direction; each slice "
-       "has a straight top edge that tilts up.")
+       "shaded slice with a straight top edge that tilts up. Right: the same solid cut by five planes across the y direction; each slice "
+       "has a curved top.")
 
 
 def frame(c):
