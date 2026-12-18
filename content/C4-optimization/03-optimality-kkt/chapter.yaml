@@ -1,0 +1,5 @@
+title: Optimality conditions and the KKT theorem
+budget: 36
+concepts: [objective-function, feasible-set, optimal-value, convex-optimization-problem, tangent-cone, normal-cone, active-constraint, constraint-qualification, licq, mfcq, complementary-slackness, kkt-point, fritz-john-conditions, critical-cone, slater-condition, water-filling]
+figures: [c4-kkt-opening, c4-kkt-rosenbrock, c4-kkt-tangent-cone, c4-kkt-normal-cone, c4-kkt-cusp, c4-kkt-gradient-cone, c4-kkt-second-order, c4-kkt-slater-separation, c4-kkt-markowitz, c4-kkt-water-filling]
+sources: [lagrange1788, karush1939, john1948, kuhn1951, slater1950, mangasarian1967, markowitz1952, kuhn1976, rosenbrock1960, nocedal2006, boyd2004]

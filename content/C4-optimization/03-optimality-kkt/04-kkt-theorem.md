@@ -94,7 +94,7 @@ Indeed, for such a $d \ne 0$ we have $p < n$, and @lem:lag-tangent-curves gives 
 Let $V = \{ d : \langle \nabla h_j(x^*), d \rangle = 0 \text{ for all } j \}$, and let $P$ be the orthogonal projection onto $V$. It is symmetric, so $\langle a, P d \rangle = \langle P a, d \rangle$, and $P d \in V$ for every $d$. So no $d \in \mathbb{R}^n$ has $\langle P a, d \rangle < 0$ for all the vectors $a = \nabla f(x^*)$ and $a = \nabla g_i(x^*)$ with $i \in \mathcal{A}(x^*)$. By Gordan's theorem (@cor:cvxs-gordan) there are $\lambda_0 \ge 0$ and $\lambda_i \ge 0$ for $i \in \mathcal{A}(x^*)$, not all zero, with $P w = 0$ for $w = \lambda_0 \nabla f(x^*) + \sum_{i \in \mathcal{A}} \lambda_i \nabla g_i(x^*)$. Then $w$ is orthogonal to $V$, so it is a combination $-\sum_j \nu_j \nabla h_j(x^*)$. Put $\lambda_i = 0$ for the inactive $i$.
 :::
 
-If $\lambda_0 > 0$, divide by it to get the KKT conditions. If $\lambda_0 = 0$, the conditions say nothing about $f$. At the cusp, $\lambda_0 = 0$ and $\lambda_1 = \lambda_2 = 1$ is the only choice up to a factor. A qualification is exactly what rules out $\lambda_0 = 0$.
+The conditions of @thm:kkt-fritz-john are the **Fritz John conditions**. If $\lambda_0 > 0$, divide by it to get the KKT conditions. If $\lambda_0 = 0$, the conditions say nothing about $f$. At the cusp, $\lambda_0 = 0$ and $\lambda_1 = \lambda_2 = 1$ is the only choice up to a factor. A qualification is exactly what rules out $\lambda_0 = 0$.
 
 ::: proposition prop:kkt-mfcq (MFCQ gives multipliers)
 1. LICQ at $x \in S$ implies MFCQ at $x$.

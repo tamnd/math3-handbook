@@ -42,6 +42,27 @@ func TestActiveSetTriangle(t *testing.T) {
 	}
 }
 
+// The nearest point to (3, -1) in the same triangle is the corner (1, 0), where y ≥ 0 and x + y ≤ 1 are active
+// with the multipliers 3 and 2, as in the worked problem of Section 3.7.
+func TestActiveSetCorner(t *testing.T) {
+	p := QP{
+		Q: [][]float64{{1, 0}, {0, 1}},
+		C: []float64{-3, 1},
+		A: [][]float64{{-1, 0}, {0, -1}, {1, 1}},
+		B: []float64{0, 0, 1},
+	}
+	s, ok := ActiveSet(p, 1e-12)
+	if !ok || math.Abs(s.X[0]-1) > 1e-12 || math.Abs(s.X[1]) > 1e-12 {
+		t.Fatalf("got %v %v", s, ok)
+	}
+	want := []float64{0, 3, 2}
+	for i := range want {
+		if math.Abs(s.Lambda[i]-want[i]) > 1e-12 {
+			t.Errorf("multipliers %v", s.Lambda)
+		}
+	}
+}
+
 func TestWaterFill(t *testing.T) {
 	nu, p := WaterFill([]float64{1, 2, 4}, 3, 1e-13)
 	want := []float64{2, 1, 0}
