@@ -46,7 +46,7 @@ Run the register with feedback polynomial $x^4 + x^3 + x^2 + x + 1$ from the sta
 A monic irreducible $f$ of degree $n$ over $\mathbb{F}_2$ is primitive when the class of $x$ generates $(\mathbb{F}_2[x]/(f))^\times$. This is not the sense of A4, where a primitive polynomial has coefficients with gcd 1. Use `Irreducibles` and `IsGenerator` of the package `examples/A5/gf` to count the primitive polynomials of each degree $n \leq 8$. Compare the counts with $\varphi(2^n - 1)/n$.
 :::
 
-::: exercise exr:ffld-lean-generator {level=2 lean=true}
+::: exercise exr:ffld-lean-generator {level=1 lean=true}
 Prove in Lean that 3 generates $\mathbb{F}_7^\times$, in the form of @prop:ffld-generators: $3^6 = 1$, while $3^{6/2} \neq 1$ and $3^{6/3} \neq 1$. In `ZMod 7` the tactic `decide` can check each power.
 
 ```lean
@@ -72,7 +72,7 @@ Let $q$ be a prime power, $n \geq 1$, and $\operatorname{Tr}(a) = a + a^q + a^{q
 :::
 
 ::: exercise exr:ffld-closure {level=3}
-Show that an algebraically closed field is infinite. (For a finite field $K$, look at $1 + \prod_{a \in K}(x - a)$.) Then let $\Omega$ be the union of the chain $\mathbb{F}_{p^{1!}} \subset \mathbb{F}_{p^{2!}} \subset \mathbb{F}_{p^{3!}} \subset \cdots$, each field placed inside the next by @thm:ffld-subfields. Show that every polynomial over $\Omega$ has a root in $\Omega$.
+Show that an algebraically closed field is infinite. (For a finite field $K$, look at $1 + \prod_{a \in K}(x - a)$.) Then let $\Omega$ be the union of the chain $\mathbb{F}_{p^{1!}} \subset \mathbb{F}_{p^{2!}} \subset \mathbb{F}_{p^{3!}} \subset \cdots$, each field placed inside the next by @thm:ffld-subfields. Show that every nonconstant polynomial over $\Omega$ has a root in $\Omega$.
 :::
 
 ::: exercise exr:ffld-galois-imaginaries {level=4 source=galois1830}

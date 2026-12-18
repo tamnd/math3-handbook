@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A finite field has $p^n$ elements, where $p$ is its characteristic and $n$ its degree over $\mathbb{F}_p$ (@def:ffld-finite-field). If $f$ is irreducible of degree $n$ over $\mathbb{F}_p$, then $\mathbb{F}_p[x]/(f)$ is a field with $p^n$ elements, such as $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ (@ex:ffld-f8) and $\mathbb{F}_9 = \mathbb{F}_3[i]$ (@ex:ffld-f9). $\mathbb{F}_4$ is not $\mathbb{Z}/4$ (@pit:ffld-not-zmod).
+- A finite field has $p^n$ elements, where $p$ is its characteristic and $n$ its degree over $\mathbb{F}_p$ (@prop:fld-finite-field-size). If $f$ is irreducible of degree $n$ over $\mathbb{F}_p$, then $\mathbb{F}_p[x]/(f)$ is a field with $p^n$ elements, such as $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ (@ex:ffld-f8) and $\mathbb{F}_9 = \mathbb{F}_3[i]$ (@ex:ffld-f9). $\mathbb{F}_4$ is not $\mathbb{Z}/4$ (@pit:ffld-not-zmod).
 - Every element of a field with $q$ elements satisfies $a^q = a$, and $x^q - x = \prod_a (x - a)$ (@prop:ffld-roots-xq). For each prime power $q$ a field with $q$ elements exists (@thm:ffld-existence), and any two are isomorphic (@thm:ffld-uniqueness).
 - The group $\mathbb{F}_q^\times$ is cyclic, with $\varphi(q - 1)$ generators, and $a$ is a generator exactly when $a^{(q-1)/\ell} \neq 1$ for every prime $\ell \mid q - 1$ (@prop:ffld-generators). The exponent $\operatorname{ind}_g(a)$ is the discrete logarithm (@def:ffld-generator). In $\mathbb{F}_{16} = \mathbb{F}_2[x]/(x^4 + x + 1)$ the class of $x$ is a generator (@ex:ffld-f16).
 - The subfields of $\mathbb{F}_{p^n}$ are the fields $\{a : a^{p^m} = a\}$ with $p^m$ elements, one for each $m \mid n$ (@thm:ffld-subfields). Their lattice is the divisor lattice of $n$.

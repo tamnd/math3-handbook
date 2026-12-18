@@ -16,7 +16,7 @@ $$ \{a \in \mathbb{F}_{p^n} : a^{p^m} = a\} . $$
 
 ::: proof
 1. $E$ contains the prime field $\mathbb{F}_p$, and $E$ is finite, so $E$ has $p^m$ elements with $m = [E : \mathbb{F}_p]$. By the tower law, $n = [\mathbb{F}_{p^n} : E] \cdot m$, so $m$ divides $n$ (@cor:fext-degree-divides).
-2. Let $m$ divide $n$, say $n = mk$. Then $p^m - 1$ divides $p^n - 1 = (p^m)^k - 1$, with quotient $1 + p^m + \dots + p^{m(k-1)}$. By the same identity with $x^{p^m - 1}$ in place of $p^m$, the polynomial $x^{p^m - 1} - 1$ divides $x^{p^n - 1} - 1$. So $x^{p^m} - x$ divides $x^{p^n} - x$.
+2. Let $m$ divide $n$, say $n = mk$. Then $p^m - 1$ divides $p^n - 1 = (p^m)^k - 1$, with quotient $s = 1 + p^m + \dots + p^{m(k-1)}$. By the identity $y^s - 1 = (y - 1)(1 + y + \dots + y^{s-1})$ with $y = x^{p^m - 1}$, the polynomial $x^{p^m - 1} - 1$ divides $x^{(p^m - 1)s} - 1 = x^{p^n - 1} - 1$. So $x^{p^m} - x$ divides $x^{p^n} - x$.
 
 By @prop:ffld-roots-xq, $x^{p^n} - x$ splits over $\mathbb{F}_{p^n}$ with distinct roots. So its factor $x^{p^m} - x$ has $p^m$ distinct roots in $\mathbb{F}_{p^n}$. As in the proof of @thm:ffld-existence, these roots form a subfield $E$ with $p^m$ elements.
 
@@ -44,7 +44,7 @@ Chapter 6 will draw a second picture beside the subfields: the subgroups of the 
 The subfield $\mathbb{F}_{p^m}$ is the set of points fixed by the map $a \mapsto a^{p^m}$. The set of fixed points makes sense for every $m$, not only the divisors of $n$.
 
 ::: example ex:ffld-fixed-points (Fixed points of a ↦ a^(2^m) in the field with 4096 elements)
-In $\mathbb{F}_{2^{12}}$, the solutions of $a^{2^5} = a$ are the roots of $x^{32} - x$ that lie in the field. By @thm:ffld-subfields they form a subfield, with $2^d$ elements for some $d$ dividing both 5 and 12. So $d = 1$, the subfield is $\mathbb{F}_2$, and only $0$ and $1$ satisfy $a^{32} = a$. In general the solutions of $a^{2^m} = a$ in $\mathbb{F}_{2^{12}}$ form $\mathbb{F}_{2^{\gcd(m, 12)}}$. The package `gf` counts them for $m = 1, \dots, 12$.
+In $\mathbb{F}_{2^{12}}$, the solutions of $a^{2^5} = a$ are the roots of $x^{32} - x$ that lie in the field. They are the fixed points of the homomorphism $\operatorname{Fr}^5$, so they form a subfield $E$. Both $\operatorname{Fr}^5$ and $\operatorname{Fr}^{12}$ are the identity on $E$, and $1 = 5 \cdot 5 - 2 \cdot 12$. So $\operatorname{Fr} = (\operatorname{Fr}^5)^5 \circ (\operatorname{Fr}^{12})^{-2}$ is the identity on $E$ too. Hence $E = \mathbb{F}_2$, and only $0$ and $1$ satisfy $a^{32} = a$. In general the solutions of $a^{2^m} = a$ in $\mathbb{F}_{2^{12}}$ form $\mathbb{F}_{2^{\gcd(m, 12)}}$. The package `gf` counts them for $m = 1, 2, 3, 4, 5, 6, 8$ and $12$.
 :::
 
 ::: check chk:ffld-subfields

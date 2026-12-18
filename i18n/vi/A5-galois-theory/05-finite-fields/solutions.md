@@ -79,7 +79,7 @@ Các lôgarit là $\operatorname{ind}_\alpha(\alpha^3 + \alpha + 1) = 7$, $\oper
 ::: solution exr:ffld-count-degree-six
 Theo công thức Möbius, với $\mu(1) = 1$, $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$ và $\mu(4) = \mu(12) = 0$,
 $$ N_3(6) = \frac{3^6 - 3^3 - 3^2 + 3}{6} = \frac{696}{6} = 116 , \qquad N_2(12) = \frac{2^{12} - 2^6 - 2^4 + 2^2}{12} = \frac{4020}{12} = 335 . $$
-Các số hạng với $d = 1$ và $d = 3$ trong tổng thứ hai biến mất, vì $\mu(12) = \mu(4) = 0$.
+Các số hạng với $d = 4$ và $d = 12$ trong tổng thứ hai biến mất, vì $\mu(4) = \mu(12) = 0$. Chúng ứng với $2^3$ và $2^1$.
 :::
 
 ::: solution exr:ffld-sum-two-squares
