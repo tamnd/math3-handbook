@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.4pt" height="120.43pt" viewBox="0 0 296.4 120.43">
-<!-- figure c3-arn-arnoldi-shape from figs/C3/c3-arn-arnoldi-shape.py, function shape; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-arnoldi-shape", "source": "figs/C3/c3-arn-arnoldi-shape.py", "function": "shape", "labels": [], "sha256": "62afbb0dffa56c50778045b15a5a4795420bb97b26444bae3cc12e9d9a75f83f", "alt": "Block shapes of the Arnoldi relation. A tall square A times a tall thin block V_k with four columns equals a tall block V_{k+1} with five columns times a small matrix H~_k of five rows and four columns. In the small matrix the cells on and above the first subdiagonal are shaded and the cells below are white, so the last row has one shaded cell, h_{k+1,k}."}</metadata>
+<!-- figure c3-arn-arnoldi-shape from figs/C3/c3-arn-arnoldi-shape.py, function shape; fig:arn-arnoldi-shape -->
+<metadata id="m3-figure">{"name": "c3-arn-arnoldi-shape", "source": "figs/C3/c3-arn-arnoldi-shape.py", "function": "shape", "labels": ["fig:arn-arnoldi-shape"], "sha256": "62afbb0dffa56c50778045b15a5a4795420bb97b26444bae3cc12e9d9a75f83f", "alt": "Block shapes of the Arnoldi relation. A tall square A times a tall thin block V_k with four columns equals a tall block V_{k+1} with five columns times a small matrix H~_k of five rows and four columns. In the small matrix the cells on and above the first subdiagonal are shaded and the cells below are white, so the last row has one shaded cell, h_{k+1,k}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

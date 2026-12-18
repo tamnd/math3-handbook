@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.07pt" height="160.67pt" viewBox="0 0 301.07 160.67">
-<!-- figure c3-arn-ritz-polynomial from figs/C3/c3-arn-ritz-polynomial.py, function ritz_polynomial; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-ritz-polynomial", "source": "figs/C3/c3-arn-ritz-polynomial.py", "function": "ritz_polynomial", "labels": [], "sha256": "8c590192d4ffc334939203ccddec604120d85bf37e90c57d8b2ba44bcce31c47", "alt": "Two quartic curves over t from 0 to 21, with the eigenvalues 1 to 20 marked as ticks on the axis. The solid curve has its roots at the four Ritz values 1.93, 7.13, 13.87 and 19.07, marked as dots, and stays within about 1330 in absolute value on [1, 20]. The dashed curve has equally spaced roots and swings much higher near the ends, past the top of the frame."}</metadata>
+<!-- figure c3-arn-ritz-polynomial from figs/C3/c3-arn-ritz-polynomial.py, function ritz_polynomial; fig:arn-ritz-polynomial -->
+<metadata id="m3-figure">{"name": "c3-arn-ritz-polynomial", "source": "figs/C3/c3-arn-ritz-polynomial.py", "function": "ritz_polynomial", "labels": ["fig:arn-ritz-polynomial"], "sha256": "62e07f3b748bf7fc80588890eca42f7d746b46a67df8adf967adaaf8b0eb4990", "alt": "Two quartic curves over t from 0 to 21, with the eigenvalues 1 to 20 marked as ticks on the axis. The solid curve has its roots at the four Ritz values 1.93, 7.13, 13.87 and 19.07, marked as dots, and stays within about 1330 in absolute value on [1, 20]. The dashed curve has equally spaced roots and swings much higher near the ends, past the top of the frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -115,7 +115,7 @@ $T_k$ is the leading $k \times k$ block of the symmetric $T_{k + 1}$, so @cor:ma
 
 ::: solution exr:arn-restart-exact-shift
 1. $H_m - \mu I$ is singular, and its first $m - 1$ columns are independent since $H_m$ is unreduced. So $r_{mm} = 0$, the last row of $R Q$ is 0, and the last row of $R Q + \mu I$ is $\mu e_m^{\mathsf T}$.
-2. After the first step, $H$ has the block form with the leading $(m - 1) \times (m - 1)$ block $H'$ and the last row $\mu_1 e_m^{\mathsf T}$, and the eigenvalues of $H'$ are the other eigenvalues of $H_m$. The next QR step leaves the zero below the diagonal in the last row in place, so its last rotation is the identity, and it acts on $H'$ as a QR step with an exact shift. By induction, after $p$ steps the entries $h^{+}_{j + 1, j}$ for $j = k, \dots, m - 1$ are zero.
+2. After the first step, $H$ has the block form with the leading $(m - 1) \times (m - 1)$ block $H'$ and the last row $\mu_1 e_m^{\mathsf T}$, and the eigenvalues of $H'$ are the other eigenvalues of $H_m$. In the next QR step the entry $(m, m - 1)$ is already zero, so its last rotation is the identity. The step acts on $H'$ as a QR step with an exact shift. By induction, after $p$ steps the entries $h^{+}_{j + 1, j}$ for $j = k, \dots, m - 1$ are zero.
 3. $H^{+}$ is block upper triangular with $H_k^{+}$ in the leading block and the shifts on the diagonal of the trailing block. Its eigenvalues are those of $H_m$, so those of $H_k^{+}$ are the eigenvalues that are not shifts.
 :::
 

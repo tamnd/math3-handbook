@@ -98,7 +98,7 @@ Let $T$ be a symmetric tridiagonal $k \times k$ matrix with the diagonal $\alpha
 :::
 
 ::: exercise exr:arn-lanczos-paper {level=4 source=lanczos1950}
-Lanczos called his method the method of minimized iterations and gave it for matrices that are not symmetric, with two sequences of vectors from $A$ and $A^{\mathsf T}$. Read his paper. Write the two-sided recurrence in the notation of this chapter, show that it gives a tridiagonal matrix that is not symmetric in general, and explain why it can stop with $w_j^{\mathsf T} \tilde{w}_j = 0$ before an invariant subspace is found. Run your program on a $2 \times 2$ example where this happens.
+Lanczos called his method the method of minimized iterations and gave it for matrices that are not symmetric, with two sequences of vectors from $A$ and $A^{\mathsf T}$. Read his paper. Write the two-sided recurrence in the notation of this chapter. Show that it gives a tridiagonal matrix that is not symmetric in general, and explain why it can stop with $w_j^{\mathsf T} \tilde{w}_j = 0$ before an invariant subspace is found. Run your program on a $2 \times 2$ example where this happens.
 :::
 
 ::: exercise exr:arn-arnoldi-paper {level=4 source=arnoldi1951}

@@ -24,6 +24,12 @@ assert all(0 < ERR[k] <= BOUND[k] for k in KS)
 assert f"{ERR[30]:.1e}" == "6.4e-04" and round(BOUND[30], 2) == 0.33
 assert f"{ERR[40]:.1e}" == "7.2e-07" and f"{BOUND[40]:.1e}" == "5.8e-03"
 assert round((ERR[40] / ERR[20]) ** (1 / 20), 2) == 0.57 and round((BOUND[40] / BOUND[20]) ** (1 / 20), 2) == 0.67
+# the power method from the same vector: its Rayleigh quotient after 30 products, and the factor 0.99^2 per step
+X = np.ones(100)
+for _ in range(29):
+    X = D * X / np.linalg.norm(D * X)
+assert round(100 - X @ (D * X) / (X @ X), 2) == 1.22 and round(0.99**2, 4) == 0.9801
+assert round(cheb(29, 1 + 2 * GAM), 2) == 173.44
 
 ALT = ("A plot on a log scale of the error of the largest Ritz value against k from 1 to 50, falling from about "
        "10 to below 10^{-10} as dots, and of the Chebyshev bound as a curve, which starts near 10^4 and falls "

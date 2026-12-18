@@ -33,6 +33,8 @@ def size(f):
 
 P, Q = mono(THETA), mono(EQ)
 assert round(size(P), 1) == 733.4 and round(size(mono(CH)), 1) == 751.1 and round(size(Q), 1) == 1851.8
+# by thm:arn-minimal, ||p_4(A) v_1|| is the product beta_1 beta_2 beta_3 beta_4 of the Lanczos numbers
+assert round(float(np.prod(lanczos(diag_op(D), V, K)[1][:K])), 1) == 733.4
 # the best monic polynomial: minimize || (A^4 + c3 A^3 + ... + c0) v || over c by least squares
 B = np.array([[x**j * vx for j in range(K)] for x, vx in zip(D, V)])
 c, *_ = np.linalg.lstsq(B, -np.array([x**K * vx for x, vx in zip(D, V)]), rcond=None)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="166.5pt" viewBox="0 0 299.29 166.5">
-<!-- figure c3-arn-kaniel-paige from figs/C3/c3-arn-kaniel-paige.py, function kaniel_paige; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-kaniel-paige", "source": "figs/C3/c3-arn-kaniel-paige.py", "function": "kaniel_paige", "labels": [], "sha256": "1417498a655d9c30f2ebb66d301174148e03fac2b18495dacb3caf003ba5f82f", "alt": "A plot on a log scale of the error of the largest Ritz value against k from 1 to 50, falling from about 10 to below 10^{-10} as dots, and of the Chebyshev bound as a curve, which starts near 10^4 and falls to about 10^{-4}. The bound stays above the error everywhere and falls more slowly."}</metadata>
+<!-- figure c3-arn-kaniel-paige from figs/C3/c3-arn-kaniel-paige.py, function kaniel_paige; fig:arn-kaniel-paige -->
+<metadata id="m3-figure">{"name": "c3-arn-kaniel-paige", "source": "figs/C3/c3-arn-kaniel-paige.py", "function": "kaniel_paige", "labels": ["fig:arn-kaniel-paige"], "sha256": "b95aa8324b47ec86cbee29e4af6298c6a4695e7c6483fd02169b705bffd96d62", "alt": "A plot on a log scale of the error of the largest Ritz value against k from 1 to 50, falling from about 10 to below 10^{-10} as dots, and of the Chebyshev bound as a curve, which starts near 10^4 and falls to about 10^{-4}. The bound stays above the error everywhere and falls more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

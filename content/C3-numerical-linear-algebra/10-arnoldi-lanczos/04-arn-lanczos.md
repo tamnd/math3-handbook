@@ -38,12 +38,46 @@ The process computes $\alpha_j$ after it subtracts $\beta_{j - 1} v_{j - 1}$. In
 :::
 
 ```go file=examples/C3/krylov/krylov.go region=lanczos
-@@lanczos@@
+for j := 0; j < k; j++ {
+    w := A(V[j])
+    if j > 0 {
+        axpy(-beta[j-1], V[j-1], w)
+    }
+    alpha = append(alpha, dot(V[j], w))
+    axpy(-alpha[j], V[j], w)
+    switch mode {
+    case Full: // Gram-Schmidt twice against every earlier vector
+        for pass := 0; pass < 2; pass++ {
+            for _, q := range V {
+                axpy(-dot(q, w), q, w)
+            }
+        }
+    case Selective: // against the Ritz vectors whose residual is below sqrt(eps)||T||
+        b := norm(w)
+        theta, S, _ := TridiagEig(alpha, beta)
+        tn := math.Max(math.Abs(theta[0]), math.Abs(theta[len(theta)-1]))
+        for i := range theta {
+            if b*math.Abs(S[j][i]) <= math.Sqrt(eps)*tn {
+                y := make([]float64, len(w))
+                for l := 0; l <= j; l++ {
+                    axpy(S[l][i], V[l], y)
+                }
+                axpy(-dot(y, w)/dot(y, y), y, w)
+                purged++
+            }
+        }
+    }
+    beta = append(beta, norm(w))
+    if beta[j] == 0 { // breakdown: an invariant subspace
+        return alpha, beta, V, purged
+    }
+    V = append(V, scaled(1/beta[j], w))
+}
 ```
 
 A step costs one product and about $9n$ flops, whatever $j$ is. If we want only the eigenvalues, the process keeps two vectors and $w$. The Ritz vectors $y = V_k s$ need all of $V_k$, or a second run of the recurrence that forms $y$ as the vectors come back. For example, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ and $v = e_1$ give $\alpha_1 = 2$, $\beta_1 = 1$, $v_2 = e_2$ and $\alpha_2 = 2$. The Ritz value 2 of one step becomes the two eigenvalues 1 and 3 of $T_2$, and $\beta_2 = 0$ (@exr:arn-ritz-2x2).
 
-@fig:arn-lanczos-tridiagonal shows $T_5$ for the matrix and the start vector of @fig:arn-opening. The diagonal entries lie near 4 and the others near 2. For a measure with a positive density on an interval $[a, b]$, the numbers $\alpha_j$ and $\beta_j$ tend to $(a + b)/2$ and $(b - a)/4$, the values for the Chebyshev weight, here 4 and 2. The next subsection explains the link: $\alpha_j$ and $\beta_j^{2}$ are the coefficients of @thm:bap-three-term for a measure, and the pseudo-random start vector gives a measure that is close to one with a density on $[0, 8]$.
+@fig:arn-lanczos-tridiagonal shows $T_5$ for the matrix and the start vector of @fig:arn-opening. The diagonal entries lie near 4 and the others near 2. For a measure with a positive density on an interval $[a, b]$, the numbers $\alpha_j$ and $\beta_j$ tend to $(a + b)/2$ and $(b - a)/4$, the values for the Chebyshev weight, here 4 and 2. The next subsection explains the link. The numbers $\alpha_j$ and $\beta_j^{2}$ are the coefficients of @thm:bap-three-term for a measure, and the pseudo-random start vector gives a measure that is close to one with a density on $[0, 8]$.
 
 ::: figure fig:arn-lanczos-tridiagonal {fig=c3-arn-lanczos-tridiagonal width=0.7}
 The tridiagonal matrix $T_5$ of five Lanczos steps for the 5-point matrix of the $100 \times 100$ grid, from the start vector of @fig:arn-opening, as a heat map. The diagonal holds $\alpha_j = 3.98, 3.96, 4.05, 4.02, 4.05$ and the entries beside it hold $\beta_j = 2.02, 2.23, 1.93, 2.06$. The program checks that the computed $V_5^{\mathsf T} A V_5$ equals $T_5$ to $10^{-12}$.
@@ -84,7 +118,7 @@ The nodes $\theta_i$ are the roots of $\pi_k$, the orthogonal polynomial of degr
 The weights $s_{1i}^{2}$ are positive and add up to $\lVert S^{\mathsf T} e_1 \rVert^{2} = 1$, as for every Gauss rule. The rule is exact for degree $2k - 1$ and no more. For $p = \pi_k^{2}$ the right side of @eq:arn-gauss is 0, while the left side is $(\beta_1 \cdots \beta_k)^{2}$ (@exr:arn-gauss-degree). @fig:arn-gauss shows the rule for $A = \operatorname{diag}(1, \dots, 20)$ and $v_1$ with equal entries, where the spectral measure puts the weight $1/20$ at each integer from 1 to 20. Five steps give the nodes 1.5091, 5.1774, 10.5, 15.8226 and 19.4909 and the weights 0.1227, 0.2368, 0.2811, 0.2368 and 0.1227. The rule gives $v_1^{\mathsf T} A^{j} v_1$ to rounding for $j \le 9$, and with the relative error $1.05 \cdot 10^{-5}$ for $j = 10$.
 
 ::: figure fig:arn-gauss {fig=c3-arn-gauss width=0.85}
-Lanczos as Gauss quadrature for $A = \operatorname{diag}(1, \dots, 20)$ and $v_1$ with equal entries. The thin stems are the spectral measure, the weight $1/20$ at each eigenvalue. The thick stems are the nodes $\theta_i$ and the weights $s_{1i}^{2}$ of five Lanczos steps: 0.1227, 0.2368, 0.2811, 0.2368 and 0.1227 at 1.5091, 5.1774, 10.5, 15.8226 and 19.4909. The rule is exact for $v_1^{\mathsf T} A^{j} v_1$ with $j \le 9$.
+Lanczos as Gauss quadrature for $A = \operatorname{diag}(1, \dots, 20)$ and $v_1$ with equal entries. The thin stems are the spectral measure, the weight $1/20$ at each eigenvalue. The thick stems are the nodes $\theta_i$ and the weights $s_{1i}^{2}$ of five Lanczos steps. The weights are 0.1227, 0.2368, 0.2811, 0.2368 and 0.1227 at 1.5091, 5.1774, 10.5, 15.8226 and 19.4909. The rule is exact for $v_1^{\mathsf T} A^{j} v_1$ with $j \le 9$.
 :::
 
 This view gives estimates of quadratic forms $u^{\mathsf T} f(A) u$ for functions such as $f(t) = 1/t$ or $f(t) = \log t$, with $v_1 = u / \lVert u \rVert$ and $e_1^{\mathsf T} f(T_k) e_1$ in place of the integral [@golubmeurant2010]. It also gives the error estimates for the conjugate gradient method that Chapter 12 uses [@meurantstrakos2006].

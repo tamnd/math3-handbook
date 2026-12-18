@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.68pt" height="211.84pt" viewBox="0 0 137.68 211.84">
-<!-- figure c3-arn-nonsymmetric from figs/C3/c3-arn-nonsymmetric.py, function nonsymmetric; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-nonsymmetric", "source": "figs/C3/c3-arn-nonsymmetric.py", "function": "nonsymmetric", "labels": [], "sha256": "4e4f20906ac8b114212b26eec67307aa77e61ab29edfad80829d615c768429bc", "alt": "The complex plane from about -0.7 to 3 across and -3.2 to 3.2 up. A closed convex curve, the boundary of the field of values, surrounds everything. The eigenvalues form a curve of dots shaped like a sideways bracket from about 0.07 to 1.7 across. The Ritz values after 20 and 40 steps lie further out, on curves that stay well away from the eigenvalues, between them and the boundary."}</metadata>
+<!-- figure c3-arn-nonsymmetric from figs/C3/c3-arn-nonsymmetric.py, function nonsymmetric; fig:arn-nonsymmetric -->
+<metadata id="m3-figure">{"name": "c3-arn-nonsymmetric", "source": "figs/C3/c3-arn-nonsymmetric.py", "function": "nonsymmetric", "labels": ["fig:arn-nonsymmetric"], "sha256": "4e4f20906ac8b114212b26eec67307aa77e61ab29edfad80829d615c768429bc", "alt": "The complex plane from about -0.7 to 3 across and -3.2 to 3.2 up. A closed convex curve, the boundary of the field of values, surrounds everything. The eigenvalues form a curve of dots shaped like a sideways bracket from about 0.07 to 1.7 across. The Ritz values after 20 and 40 steps lie further out, on curves that stay well away from the eigenvalues, between them and the boundary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

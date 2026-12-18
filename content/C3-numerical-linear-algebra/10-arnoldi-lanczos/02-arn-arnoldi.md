@@ -20,7 +20,22 @@ Let $A$ be a real $n \times n$ matrix and $v \ne 0$. Each step multiplies the ne
 :::
 
 ```go file=examples/C3/krylov/krylov.go region=arnoldi
-@@arnoldi@@
+for j := 0; j < k; j++ {
+    w := A(V[j])
+    for i := 0; i <= j; i++ { // modified Gram-Schmidt
+        H[i][j] = dot(V[i], w)
+        axpy(-H[i][j], V[i], w)
+    }
+    H[j+1][j] = norm(w)
+    if H[j+1][j] <= 1e-12*hnorm(H, j) { // breakdown: an invariant subspace
+        H[j+1][j] = 0
+        for i := range H[:j+2] {
+            H[i] = H[i][:j+1]
+        }
+        return V, H[:j+2]
+    }
+    V = append(V, scaled(1/H[j+1][j], w))
+}
 ```
 
 In floating point the program treats $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ as zero. The numbers $h_{ij}$ with $i \le j + 1$ form a $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$, and $H_k$ is its square part, the first $k$ rows. The next theorem is @prop:nla-arnoldi with $Q_k$ renamed $V_k$, and with the form of the relation that uses $\tilde{H}_k$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.09pt" height="136.37pt" viewBox="0 0 296.09 136.37">
-<!-- figure c3-arn-gauss from figs/C3/c3-arn-gauss.py, function gauss; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-gauss", "source": "figs/C3/c3-arn-gauss.py", "function": "gauss", "labels": [], "sha256": "b4ba04642f1265fea2a89736da332480ba9408395fee4d692d7034555309050d", "alt": "Twenty short thin stems of height 0.05 at t = 1 to 20, and five tall thick stems at 1.51, 5.18, 10.5, 15.82 and 19.49 with heights 0.12, 0.24, 0.28, 0.24 and 0.12, symmetric about 10.5."}</metadata>
+<!-- figure c3-arn-gauss from figs/C3/c3-arn-gauss.py, function gauss; fig:arn-gauss -->
+<metadata id="m3-figure">{"name": "c3-arn-gauss", "source": "figs/C3/c3-arn-gauss.py", "function": "gauss", "labels": ["fig:arn-gauss"], "sha256": "b4ba04642f1265fea2a89736da332480ba9408395fee4d692d7034555309050d", "alt": "Twenty short thin stems of height 0.05 at t = 1 to 20, and five tall thick stems at 1.51, 5.18, 10.5, 15.82 and 19.49 with heights 0.12, 0.24, 0.28, 0.24 and 0.12, symmetric about 10.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

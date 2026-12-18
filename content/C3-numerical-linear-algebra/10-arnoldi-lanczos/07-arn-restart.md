@@ -28,7 +28,7 @@ So the restarted factorization is the one that $k$ steps of the Arnoldi process 
 :::
 
 ::: proof
-Each $Q_j$ is the orthogonal factor of a QR factorization of an upper Hessenberg matrix, so by @thm:nla-qr-step, $Q_j$ is a product of plane rotations in the coordinates $i$ and $i + 1$, it is upper Hessenberg, and $Q_j^{\mathsf T} H Q_j$ stays upper Hessenberg. A product of $p$ upper Hessenberg matrices has entries $(i, l)$ equal to zero for $i > l + p$. Hence the last row of $Q$ is $e_m^{\mathsf T} Q = (0, \dots, 0, q_{mk}, \dots, q_{mm})$, with $k - 1$ zeros first.
+Each $Q_j$ is the orthogonal factor of a QR factorization of an upper Hessenberg matrix, so by @thm:nla-qr-step it is a product of plane rotations in the coordinates $i$ and $i + 1$. So $Q_j$ is upper Hessenberg, and $Q_j^{\mathsf T} H Q_j$ stays upper Hessenberg. A product of $p$ upper Hessenberg matrices has entries $(i, l)$ equal to zero for $i > l + p$. Hence the last row of $Q$ is $e_m^{\mathsf T} Q = (0, \dots, 0, q_{mk}, \dots, q_{mm})$, with $k - 1$ zeros first.
 
 Multiply the factorization on the right by $Q$. It becomes $A V_m Q = V_m Q H^{+} + f_m e_m^{\mathsf T} Q$. Take its first $k$ columns. Since $H^{+}$ is upper Hessenberg, column $l \le k$ of $V_m Q H^{+}$ is $V_k^{+} H_k^{+} e_l$, plus $h^{+}_{k + 1, k} V_m Q e_{k + 1}$ when $l = k$. By the zeros in $e_m^{\mathsf T} Q$, the first $k$ columns of $f_m e_m^{\mathsf T} Q$ are zero except column $k$, which is $q_{mk} f_m$. Together this is part 1. The columns of $V_m Q$ are orthonormal, and $f_m$ is orthogonal to all of them. So $V_k^{+}$ has orthonormal columns, and $f_k^{+}$ is orthogonal to them.
 
@@ -52,13 +52,35 @@ For symmetric $A$ the matrix $H_m$ is the tridiagonal $T_m$, and the shifted QR 
 :::
 
 ```go file=examples/C3/krylov/krylov.go region=irlm
-@@irlm@@
+Q := identity(m)
+for _, mu := range theta[:p] { // the p unwanted Ritz values as shifts
+    for i := 0; i < m; i++ {
+        T[i][i] -= mu
+    }
+    G := givensQR(T) // T - mu I = G R, then T = R G + mu I
+    T = mul(transpose(G), mul(T, G))
+    for i := 0; i < m; i++ {
+        T[i][i] += mu
+    }
+    Q = mul(Q, G)
+}
+// V_m Q, of which the first nev columns are kept
+W := make([][]float64, nev+1)
+for c := 0; c <= nev; c++ {
+    W[c] = make([]float64, n)
+    for i := 0; i < m; i++ {
+        axpy(Q[i][c], V[i], W[c])
+    }
+}
+// the new residual: f+ = V_m Q e_{nev+1} T+_{nev+1,nev} + f Q_{m,nev}
+fn := scaled(T[nev][nev-1], W[nev])
+axpy(Q[m-1][nev-1], f, fn)
 ```
 
 @fig:arn-restart runs the method on $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, with $k = 5$ and $p = 10$. The filter of the first restart is at most $0.013$ times $\psi(100)$ on $[1, 80]$. After 16 restarts the five Ritz values agree with $100, 99, \dots, 96$ to $10^{-12}$. The cost is $15 + 16 \cdot 10 = 175$ products with $A$ and storage for 16 vectors.
 
 ::: figure fig:arn-restart {fig=c3-arn-restart width=0.9}
-The implicitly restarted Lanczos method for the five largest eigenvalues of $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, with $m = 15$ and $p = 10$. (a) The filter polynomial $\lvert \psi(t) / \psi(100) \rvert$ of the first restart on a log scale. Its roots, marked as dots, are the ten smallest Ritz values of $T_{15}$, and the program checks that it is at most $0.013$ on $[1, 80]$. (b) The errors of the five wanted Ritz values after each restart. The method stops after 16 restarts with all five errors below $10^{-12}$, at the cost of 175 products with $A$.
+The implicitly restarted Lanczos method for the five largest eigenvalues of $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, with $m = 15$ and $p = 10$. (a) The filter polynomial $\lvert \psi(t) / \psi(100) \rvert$ of the first restart on a log scale. Its roots, marked as dots, are the ten smallest Ritz values of $T_{15}$. The program checks that it is at most $0.013$ on $[1, 80]$. (b) The errors of the five wanted Ritz values after each restart. The method stops after 16 restarts with all five errors below $10^{-12}$, at the cost of 175 products with $A$.
 :::
 
 Implicit restarts are the base of ARPACK [@lehoucq1998], the library behind the `eigs` functions of several systems. Stewart's Krylov-Schur method [@stewart2002] does the same filtering with a Schur form of $H_m$ in place of the QR steps. It makes it simpler to keep converged Ritz vectors fixed in the basis, which is called locking, and to remove unwanted ones.
@@ -103,7 +125,27 @@ The two relations are the two recurrences, written column by column. Multiply th
 :::
 
 ```go file=examples/C3/krylov/krylov.go region=gkl
-@@gkl@@
+for j := 0; j < k; j++ {
+    u := A(V[j])
+    if j > 0 {
+        axpy(-beta[j-1], U[j-1], u)
+    }
+    for _, q := range U { // reorthogonalize against the earlier u
+        axpy(-dot(q, u), q, u)
+    }
+    alpha = append(alpha, norm(u))
+    U = append(U, scaled(1/alpha[j], u))
+    w := At(U[j])
+    axpy(-alpha[j], V[j], w)
+    for _, q := range V { // and against the earlier v
+        axpy(-dot(q, w), q, w)
+    }
+    beta = append(beta, norm(w))
+    if beta[j] == 0 {
+        return alpha, beta, U, V
+    }
+    V = append(V, scaled(1/beta[j], w))
+}
 ```
 
 The program reorthogonalizes both sequences, since they lose orthogonality as Lanczos vectors do. The test `TestGKL` takes a $30 \times 20$ matrix with the singular values $1, \dots, 20$. After 12 steps the largest singular value of $B_{12}$ agrees with 20 to $10^{-6}$, and after 20 steps all twenty singular values agree to $10^{-10}$. The same recurrence, started from $u_1 = b / \lVert b \rVert$, is the base of LSQR for least squares problems in Chapter 12.

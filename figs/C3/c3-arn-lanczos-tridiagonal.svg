@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.1pt" height="132.44pt" viewBox="0 0 157.1 132.44">
-<!-- figure c3-arn-lanczos-tridiagonal from figs/C3/c3-arn-lanczos-tridiagonal.py, function tri; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-lanczos-tridiagonal", "source": "figs/C3/c3-arn-lanczos-tridiagonal.py", "function": "tri", "labels": [], "sha256": "31082c7cc8aa223d17461f1ce446d8a05cf7c52558f55d7cd8419620c9167208", "alt": "A 5 by 5 grid of cells. The diagonal cells hold 3.98, 3.96, 4.05, 4.02 and 4.05 in a dark shade, the cells next to the diagonal hold 2.02, 2.23, 1.93 and 2.06 on both sides in a lighter shade, and all other cells are white and empty."}</metadata>
+<!-- figure c3-arn-lanczos-tridiagonal from figs/C3/c3-arn-lanczos-tridiagonal.py, function tri; fig:arn-lanczos-tridiagonal -->
+<metadata id="m3-figure">{"name": "c3-arn-lanczos-tridiagonal", "source": "figs/C3/c3-arn-lanczos-tridiagonal.py", "function": "tri", "labels": ["fig:arn-lanczos-tridiagonal"], "sha256": "31082c7cc8aa223d17461f1ce446d8a05cf7c52558f55d7cd8419620c9167208", "alt": "A 5 by 5 grid of cells. The diagonal cells hold 3.98, 3.96, 4.05, 4.02 and 4.05 in a dark shade, the cells next to the diagonal hold 2.02, 2.23, 1.93 and 2.06 on both sides in a lighter shade, and all other cells are white and empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

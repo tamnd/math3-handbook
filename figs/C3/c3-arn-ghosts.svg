@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.21pt" height="169.28pt" viewBox="0 0 295.21 169.28">
-<!-- figure c3-arn-ghosts from figs/C3/c3-arn-ghosts.py, function ghosts; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-ghosts", "source": "figs/C3/c3-arn-ghosts.py", "function": "ghosts", "labels": [], "sha256": "e923103270bc2fdfd3c4e6fa63a0305e0db0b855d98dfe675ca4214920abfb68", "alt": "Ritz values above 60 as dots against k from 1 to 80, with the eigenvalues 65.39, 75.44, 86.91 and 100 as light horizontal lines. The top dot reaches 100 by about step 12. Later more dots climb up to 100 one after another and stay there, and the same happens at 86.91 and 75.44, so that for large k several dots sit on each line."}</metadata>
+<!-- figure c3-arn-ghosts from figs/C3/c3-arn-ghosts.py, function ghosts; fig:arn-ghosts -->
+<metadata id="m3-figure">{"name": "c3-arn-ghosts", "source": "figs/C3/c3-arn-ghosts.py", "function": "ghosts", "labels": ["fig:arn-ghosts"], "sha256": "e923103270bc2fdfd3c4e6fa63a0305e0db0b855d98dfe675ca4214920abfb68", "alt": "Ritz values above 60 as dots against k from 1 to 80, with the eigenvalues 65.39, 75.44, 86.91 and 100 as light horizontal lines. The top dot reaches 100 by about step 12. Later more dots climb up to 100 one after another and stay there, and the same happens at 86.91 and 75.44, so that for large k several dots sit on each line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

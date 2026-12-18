@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.03pt" height="155.13pt" viewBox="0 0 301.03 155.13">
-<!-- figure c3-arn-restart from figs/C3/c3-arn-restart.py, function restart; no label -->
-<metadata id="m3-figure">{"name": "c3-arn-restart", "source": "figs/C3/c3-arn-restart.py", "function": "restart", "labels": [], "sha256": "5e7491aea8ab545b7bde6a81b3c029090801e86894a9c779025d8466fc3c0a63", "alt": "Two panels. (a) A plot on a log scale of |psi(t)/psi(100)| for t from 1 to 100: the curve dips to 0 at the ten shifts, marked as dots between 1 and 79, stays below about 10^{-2} up to 80, and rises steeply to 1 at 100. (b) The errors of the five wanted Ritz values on a log scale against the restart from 0 to 16, falling from between 0.2 and 17 to the level of rounding, the top eigenvalue first."}</metadata>
+<!-- figure c3-arn-restart from figs/C3/c3-arn-restart.py, function restart; fig:arn-restart -->
+<metadata id="m3-figure">{"name": "c3-arn-restart", "source": "figs/C3/c3-arn-restart.py", "function": "restart", "labels": ["fig:arn-restart"], "sha256": "5e7491aea8ab545b7bde6a81b3c029090801e86894a9c779025d8466fc3c0a63", "alt": "Two panels. (a) A plot on a log scale of |psi(t)/psi(100)| for t from 1 to 100: the curve dips to 0 at the ten shifts, marked as dots between 1 and 79, stays below about 10^{-2} up to 80, and rises steeply to 1 at 100. (b) The errors of the five wanted Ritz values on a log scale against the restart from 0 to 16, falling from between 0.2 and 17 to the level of rounding, the top eigenvalue first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

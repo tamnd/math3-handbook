@@ -52,10 +52,10 @@ $$ \lambda_i = 0.1 + \frac{i - 1}{29} (100 - 0.1) \, 0.9^{30 - i} , \qquad i = 1
 Its eigenvalues are dense near 0.1 and far apart near 100: the four largest are 65.39, 75.44, 86.91 and 100. In exact arithmetic the process stops at $k = 30$ with $\beta_{30} = 0$. In floating point $\beta_{30}$ is not zero and the process goes on. At $k = 30$ two Ritz values lie within $10^{-8}$ of 100, at $k = 50$ three, at $k = 60$ four and at $k = 80$ five.
 
 ::: figure fig:arn-ghosts {fig=c3-arn-ghosts width=0.85}
-The Ritz values above 60 of plain Lanczos in floating point for the diagonal matrix of Strakoš with $n = 30$ from the vector of ones, $k = 1, \dots, 80$, with the eigenvalues 65.39, 75.44, 86.91 and 100 as lines. Copies of each converged eigenvalue appear one after another. At $k = 80$ the four largest eigenvalues have 4, 4, 5 and 5 copies within $10^{-8}$, written at the right.
+The Ritz values above 60 of plain Lanczos in floating point for the diagonal matrix of Strakoš with $n = 30$ from the vector of ones, for $k = 1, \dots, 80$. The lines are the eigenvalues 65.39, 75.44, 86.91 and 100. Copies of each converged eigenvalue appear one after another. At $k = 80$ the four largest eigenvalues have 4, 4, 5 and 5 copies within $10^{-8}$, written at the right.
 :::
 
-The ghosts do not make the eigenvalues wrong. Paige [@paige1980] proved that a Ritz value with a small $\beta_k \lvert s_{ki} \rvert$ lies close to an eigenvalue of $A$, even after the loss of orthogonality. Greenbaum showed that the computed $T_k$ are the matrices of exact Lanczos for a larger matrix whose eigenvalues lie in small intervals around those of $A$ [@greenbaum1997]. But the ghosts waste steps, and they hide the multiplicity: we cannot tell a ghost from a true double eigenvalue by the Ritz values alone.
+The ghosts do not make the eigenvalues wrong. Paige [@paige1980] proved that a Ritz value with a small $\beta_k \lvert s_{ki} \rvert$ lies close to an eigenvalue of $A$, even after the loss of orthogonality. Greenbaum showed that the computed $T_k$ are the matrices of exact Lanczos for a larger matrix whose eigenvalues lie in small intervals around those of $A$ [@greenbaum1997]. But the ghosts waste steps, and they hide the multiplicity: we cannot tell a ghost from a true double eigenvalue from the Ritz values without more work.
 
 ## Reorthogonalization
 
