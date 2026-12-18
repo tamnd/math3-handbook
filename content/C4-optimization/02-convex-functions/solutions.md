@@ -41,7 +41,7 @@ No. The points $(1, 0)$ and $(0, 1)$ lie in the sublevel set at 0, but their mid
 :::
 
 ::: solution exr:cvxf-quasiconvex-line
-On $\mathbb{R}$ the convex sets are the intervals. If $f$ has one of the three shapes, each sublevel set is an interval. Conversely, let $f$ be quasiconvex and let $c$ be a minimizer of $f$ on a closed interval $[a, b]$. If $f$ were not nonincreasing on $[a, c]$, there would be $s < t \le c$ with $f(s) < f(t)$; then $s$ and $c$ lie in the sublevel set at $\max(f(s), f(c)) < f(t)$ but $t$ does not, which is impossible. In the same way $f$ is nondecreasing on $[c, b]$. Letting $[a, b]$ grow gives the three shapes: the minimizers either stay in a bounded set, or run off to one side.
+On $\mathbb{R}$ the convex sets are the intervals. If $f$ has one of the three shapes and $s < t < u$, then $f(t) \le \max(f(s), f(u))$, so each sublevel set is an interval. Conversely, let $f$ be quasiconvex and let $c$ be a minimizer of $f$ on a closed interval $[a, b]$. If $f$ were not nonincreasing on $[a, c]$, there would be $s < t \le c$ with $f(s) < f(t)$; then $s$ and $c$ lie in the sublevel set at $\max(f(s), f(c)) < f(t)$ but $t$ does not, which is impossible. In the same way $f$ is nondecreasing on $[c, b]$. Now let $c_k$ minimize $f$ on $[-k, k]$. If a subsequence converges to $c$, then $f$ is nonincreasing on $[-k, c_k]$ and nondecreasing on $[c_k, k]$ for those $k$, and by continuity $f$ decreases up to $c$ and increases after it. If $c_k \to +\infty$, then $f$ is nonincreasing on $[-k, c_k]$ for all large $k$, so $f$ is monotone; $c_k \to -\infty$ is the same.
 :::
 
 ::: solution exr:cvxf-monotone-convex
@@ -62,12 +62,6 @@ With $y = x$, @eq:cvxf-fenchel-young gives $2 f(x) \ge \lVert x \rVert^2$, so $f
 1. If $\lVert y \rVert_* \le 1$, then $\langle y, x \rangle \le \lVert x \rVert$ for all $x$, so the supremum is $0$, at $x = 0$. If $\lVert y \rVert_* > 1$, there is $x$ with $\lVert x \rVert \le 1$ and $\langle y, x \rangle > 1$. Then $\langle y, tx \rangle - \lVert tx \rVert \ge t (\langle y, x \rangle - 1) \to \infty$.
 2. A linear function on the unit ball of $\lVert \cdot \rVert_1$ has its maximum at a corner $\pm e_i$, so the dual norm is $\max_i \lvert y_i \rvert$. For the Euclidean norm, the Cauchy-Schwarz inequality gives $\langle y, x \rangle \le \lVert y \rVert$, with equality at $x = y / \lVert y \rVert$.
 3. Write $x$ as $r u$ with $r \ge 0$ and $\lVert u \rVert_1 = 1$. Then $\sup_x (\langle y, x \rangle - \frac12 \lVert x \rVert_1^2) = \sup_{r \ge 0} (r \lVert y \rVert_\infty - \frac12 r^2) = \frac12 \lVert y \rVert_\infty^2$.
-:::
-
-::: solution exr:cvxf-lse-conjugate
-If $y_k < 0$, take $x = -t e_k$. Then $\langle y, x \rangle - \operatorname{lse}(x) \ge -t y_k - \log n \to \infty$. If $y \ge 0$ and $s = \sum_i y_i \ne 1$, take $x = t (1, \dots, 1)$. Then the value is $t s - t - \log n$, which is unbounded as $t \to \pm \infty$. Now let $y \in \Delta_n$. By Jensen's inequality for the concave $\log$, with the weights $y_i$ over the $i$ with $y_i > 0$,
-$$ \operatorname{lse}(x) \ge \log \sum_{y_i > 0} y_i \frac{e^{x_i}}{y_i} \ge \sum_{y_i > 0} y_i (x_i - \log y_i) , $$
-so $\langle y, x \rangle - \operatorname{lse}(x) \le \sum_i y_i \log y_i$. Equality is attained, or approached, by $x_i = \log y_i$ where $y_i > 0$ and $x_i = -t$ with $t \to \infty$ elsewhere.
 :::
 
 ::: solution exr:cvxf-subdifferential-sum
@@ -98,11 +92,11 @@ theorem convexOn_sq_add_norm :
 ::: solution exr:cvxf-first-order-proof
 1. The strict inequality gives $f(x) > f(z) + \langle \nabla f(z), x - z \rangle$ and $f(y) > f(z) + \langle \nabla f(z), y - z \rangle$. The weighted sum is $(1 - t) f(x) + t f(y) > f(z) + \langle \nabla f(z), (1 - t) x + t y - z \rangle = f(z)$.
 2. Part 1 of the theorem gives $f(m) \ge f(x) + \frac12 \langle \nabla f(x), y - x \rangle$. With $f(m) < \frac12 f(x) + \frac12 f(y)$ this gives $f(y) > f(x) + \langle \nabla f(x), y - x \rangle$.
-3. At $x = 0$ the inequality is $y^4 > 0$ for $y \ne 0$, which holds. So $x^4$ is strictly convex by part 2, though $f''(0) = 0$. A positive definite Hessian is enough for strict convexity but not necessary.
+3. For $x \ne y$, $y^4 - x^4 - 4x^3 (y - x) = (y - x)^2 (y^2 + 2xy + 3x^2)$, and $y^2 + 2xy + 3x^2 = (y + x)^2 + 2x^2 > 0$ unless $x = y = 0$. So the strict inequality of part 2 holds, and $x^4$ is strictly convex, though $f''(0) = 0$. A positive definite Hessian is enough for strict convexity but not necessary.
 :::
 
 ::: solution exr:cvxf-continuity-proof
-Step 1. Each point of the simplex $S$ with the corners $x \pm \delta e_i$ is a convex combination of the corners, so by Jensen's inequality $f \le M$ on $S$, with $M$ the largest value at a corner. The simplex contains the ball $B(x, \delta / \sqrt{n})$; take $2r = \delta / \sqrt{n}$. Step 2. For $\lVert h \rVert < 2r$, $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$, so $f(x + h) \ge 2 f(x) - M$. So $\lvert f \rvert$ is bounded on $B(x, 2r)$, and $f$ varies by at most $2(M - f(x))$ there. Step 3. The point $w$ lies in $B(x, 2r)$, and $z = (1 - \theta) y + \theta w$ with $\theta = \lVert z - y \rVert / (\lVert z - y \rVert + r)$. Convexity gives $f(z) - f(y) \le \theta (f(w) - f(y)) \le \frac{\lVert z - y \rVert}{r} \cdot 2 (M - f(x))$. Exchanging $y$ and $z$ gives the Lipschitz bound.
+Step 1. Each point of the cross-polytope $S$ with the corners $x \pm \delta e_i$ is a convex combination of the corners, so by Jensen's inequality $f \le M$ on $S$, with $M$ the largest value at a corner. It contains the ball $B(x, \delta / \sqrt{n})$; take $2r = \delta / \sqrt{n}$. Step 2. For $\lVert h \rVert < 2r$, $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$, so $f(x + h) \ge 2 f(x) - M$. So $\lvert f \rvert$ is bounded on $B(x, 2r)$, and $f$ varies by at most $2(M - f(x))$ there. Step 3. The point $w$ lies in $B(x, 2r)$, and $z = (1 - \theta) y + \theta w$ with $\theta = \lVert z - y \rVert / (\lVert z - y \rVert + r)$. Convexity gives $f(z) - f(y) \le \theta (f(w) - f(y)) \le \frac{\lVert z - y \rVert}{r} \cdot 2 (M - f(x))$. Exchanging $y$ and $z$ gives the Lipschitz bound.
 :::
 
 ::: solution exr:cvxf-cocoercive-proof
@@ -112,6 +106,6 @@ Step 1. Each point of the simplex $S$ with the corners $x \pm \delta e_i$ is a c
 :::
 
 ::: solution exr:cvxf-fenchel-history
-1. For fixed $y$, the function $xy - f(x)$ is strictly concave with the derivative $y - f'(x)$, which is zero at $x = (f')^{-1}(y)$. So $g(y) = f^*(y)$. Differentiating $g(y) = x(y) y - f(x(y))$ gives $g'(y) = x(y) + (y - f'(x(y))) x'(y) = x(y)$. So $g' = (f')^{-1}$, and the transform of $g$ is $f$, by the same computation or by @thm:cvxf-biconjugate.
+1. For fixed $y$, the function $xy - f(x)$ is strictly concave with the derivative $y - f'(x)$, which is zero at $x = (f')^{-1}(y)$. So $g(y) = f^*(y)$. Since $f'' > 0$, the inverse function $x(y)$ is differentiable. Differentiating $g(y) = x(y) y - f(x(y))$ gives $g'(y) = x(y) + (y - f'(x(y))) x'(y) = x(y)$. So $g' = (f')^{-1}$, and the transform of $g$ is $f$, by the same computation or by @thm:cvxf-biconjugate.
 2. $L'(v) = mv = p$, so $v = p/m$ and $H(p) = pv - \frac12 m v^2 = \frac{p^2}{2m}$, the kinetic energy.
 :::

@@ -1,0 +1,11 @@
+key: rockafellar1998
+type: book
+authors: [R. Tyrrell Rockafellar, Roger J.-B. Wets]
+title: Variational Analysis
+publisher: Springer
+address: Berlin
+year: 1998
+series: Grundlehren der mathematischen Wissenschaften 317
+doi: 10.1007/978-3-642-02431-3
+open: false
+note: A large treatise on the analysis behind optimization. Chapter 11 treats conjugate functions and Chapter 12 monotone mappings, with the exchange of strong convexity and Lipschitz gradients under conjugacy in Proposition 12.60.

@@ -38,12 +38,8 @@ Let $\lVert \cdot \rVert$ be a norm on $\mathbb{R}^n$ with the dual norm $\lVert
 3. Find the conjugate of $\frac12 \lVert x \rVert_1^2$.
 :::
 
-::: exercise exr:cvxf-lse-conjugate {level=2}
-Show that the conjugate of $\operatorname{lse}(x) = \log \sum_i e^{x_i}$ is $\sum_i y_i \log y_i$ for $y \in \Delta_n$, with $0 \log 0 = 0$, and $+\infty$ for $y \notin \Delta_n$. For $y$ with a negative entry, let $x_i \to -\infty$ in that entry. For $y \ge 0$ with $\sum_i y_i \ne 1$, take $x = t (1, \dots, 1)$. For $y$ in the relative interior of $\Delta_n$, solve $\nabla \operatorname{lse}(x) = y$.
-:::
-
 ::: exercise exr:cvxf-subdifferential-sum {level=2}
-Let $f_1, f_2$ be convex and finite on $\mathbb{R}^n$. Prove the inclusions $\partial f_1(x) + \partial f_2(x) \subseteq \partial (f_1 + f_2)(x)$, $A^{\mathsf T} \partial f_1(Ax + b) \subseteq \partial h(x)$ for $h(x) = f_1(Ax + b)$, and, when $f_1(x) = f_2(x)$, the inclusion of the convex hull of $\partial f_1(x) \cup \partial f_2(x)$ in $\partial \max(f_1, f_2)(x)$.
+Let $f_1, f_2$ be convex and finite on $\mathbb{R}^n$. Prove the inclusions $\partial f_1(x) + \partial f_2(x) \subseteq \partial (f_1 + f_2)(x)$, $A^{\mathsf T} \partial \phi(Ax + b) \subseteq \partial h(x)$ for $h(x) = \phi(Ax + b)$ with $\phi$ as in rule 4, and, when $f_1(x) = f_2(x)$, the inclusion of the convex hull of $\partial f_1(x) \cup \partial f_2(x)$ in $\partial \max(f_1, f_2)(x)$.
 :::
 
 ::: exercise exr:cvxf-linear-fractional {level=2}
@@ -79,7 +75,7 @@ Prove part 2 of @thm:cvxf-first-order. Let $f$ be differentiable on an open conv
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-Prove @thm:cvxf-continuity, in the three steps given after it. In step 1, use the simplex with the corners $x \pm \delta e_i$, which contains the ball $B(x, \delta / \sqrt{n})$, and the fact that each point of the simplex is a convex combination of its corners. In step 3, for $y, z \in B(x, r)$ with $y \ne z$, put $w = z + r (z - y) / \lVert z - y \rVert$, and write $z$ as a convex combination of $y$ and $w$.
+Prove @thm:cvxf-continuity, in the three steps given after it. In step 1, choose $\delta$ with the corners $x \pm \delta e_i$ in the interior of $\operatorname{dom} f$, and use the cross-polytope with these corners, which contains the ball $B(x, \delta / \sqrt{n})$, and the fact that each of its points is a convex combination of its corners. In step 3, for $y, z \in B(x, r)$ with $y \ne z$, put $w = z + r (z - y) / \lVert z - y \rVert$, and write $z$ as a convex combination of $y$ and $w$.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}
@@ -91,7 +87,7 @@ Prove @prop:cvxf-cocoercive by the idea given after it.
 :::
 
 ::: exercise exr:cvxf-fenchel-history {level=4 source=fenchel1949}
-Fenchel's paper of 1949 defined the conjugate of a convex function as in @def:cvxf-conjugate. Before it, mechanics used the Legendre transform: for a smooth strictly convex $f$ on $\mathbb{R}$ with $f'$ onto $\mathbb{R}$, the transform is $g(y) = x y - f(x)$ where $f'(x) = y$.
+Fenchel's paper of 1949 defined the conjugate of a convex function as in @def:cvxf-conjugate. Before it, mechanics used the Legendre transform: for a $C^2$ function $f$ on $\mathbb{R}$ with $f'' > 0$ and $f'$ onto $\mathbb{R}$, the transform is $g(y) = x y - f(x)$ where $f'(x) = y$.
 
 1. Show that $g = f^*$, that $g' = (f')^{-1}$, and that the Legendre transform of $g$ is $f$.
 2. Let $L(v) = \frac12 m v^2$ be the Lagrangian of a free particle of mass $m$. Find its Legendre transform $H(p)$, the energy in terms of the momentum $p$.

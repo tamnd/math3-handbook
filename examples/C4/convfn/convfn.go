@@ -89,7 +89,7 @@ func Conjugate(x, f, s []float64) []float64 {
 	k := 0
 	for j, sj := range s {
 		// region legendre
-		// move right while the next edge of the hull is less steep than s_j
+		// move right while the next edge of the hull is not steeper than s_j
 		for k+1 < len(h) && f[h[k+1]]-f[h[k]] <= sj*(x[h[k+1]]-x[h[k]]) {
 			k++
 		}

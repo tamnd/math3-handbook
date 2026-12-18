@@ -29,7 +29,7 @@ The **epigraph** of $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is
 $$ \operatorname{epi} f = \{ (x, s) \in \mathbb{R}^n \times \mathbb{R} : f(x) \le s \} . $$
 :::
 
-::: proposition prop:cvxf-epigraph-convex (A function is convex when its epigraph is)
+::: proposition prop:cvxf-epigraph-convex (A function is convex exactly when its epigraph is)
 A function $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is convex if and only if $\operatorname{epi} f$ is a convex subset of $\mathbb{R}^{n+1}$.
 :::
 

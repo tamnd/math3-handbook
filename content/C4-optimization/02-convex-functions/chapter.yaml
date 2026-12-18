@@ -2,4 +2,4 @@ title: Convex functions
 budget: 34
 concepts: [epigraph, sublevel-set, indicator-function-set, log-sum-exp, strongly-convex-function, l-smooth-function, descent-lemma, subgradient, subdifferential, convex-conjugate, fenchel-young-inequality, quasiconvex-function, log-concave-function]
 figures: [c4-cvxf-opening, c4-cvxf-epigraph, c4-cvxf-max-affine, c4-cvxf-strong-smooth, c4-cvxf-level-sets, c4-cvxf-subgradients, c4-cvxf-subdifferential, c4-cvxf-conjugate, c4-cvxf-quasiconvex]
-sources: [fenchel1949, moreau1965, rockafellar1970, hiriarturruty1993, lucet1997, boyd2004]
+sources: [jensen1906, fenchel1949, moreau1965, rockafellar1970, rockafellar1998, hiriarturruty1993, lucet1997, boyd2004]

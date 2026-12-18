@@ -10,7 +10,7 @@ In this section $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is con
 A convex function $f$ is continuous on the interior of $\operatorname{dom} f$. More precisely, each interior point $x$ has a ball $B(x, 2r)$ in the domain on which $f \le M$, and $f$ is Lipschitz with the constant $2 (M - f(x)) / r$ on $B(x, r)$.
 :::
 
-The proof has three steps, and @exr:cvxf-continuity-proof asks for them. First, $f$ is bounded above on a small simplex around $x$, by its values at the corners and Jensen's inequality, and so on a ball inside the simplex. Second, $f$ is bounded below on the ball, since $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Third, the slope of $f$ along each segment in $B(x, r)$ is controlled by the two bounds over the distance $r$ to the edge of $B(x, 2r)$. On the boundary of the domain continuity can fail: the function equal to $0$ on $(0, 1)$ and to $1$ at $0$ and $1$ is convex on $[0, 1]$.
+The proof has three steps, and @exr:cvxf-continuity-proof asks for them. First, $f$ is bounded above on the cross-polytope with the corners $x \pm \delta e_i$ in the domain, by its values at the corners and Jensen's inequality, and so on a ball inside it. Second, $f$ is bounded below on the ball, since $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Third, the slope of $f$ along each segment in $B(x, r)$ is controlled by the two bounds over the distance $r$ to the edge of $B(x, 2r)$. On the boundary of the domain continuity can fail: the function equal to $0$ on $(0, 1)$ and to $1$ at $0$ and $1$ is convex on $[0, 1]$.
 
 ::: definition def:cvxf-subgradient (Subgradient and subdifferential)
 Let $x \in \operatorname{dom} f$. A vector $g \in \mathbb{R}^n$ is a **subgradient** of $f$ at $x$ when
@@ -33,7 +33,7 @@ Let $x$ be an interior point of $\operatorname{dom} f$. Then $\partial f(x)$ is 
 ::: proof
 The epigraph $E$ is convex (@prop:cvxf-epigraph-convex), and $(x, f(x))$ is a point of its boundary, since $(x, f(x) - \varepsilon) \notin E$ for each $\varepsilon > 0$. By @thm:cvxs-supporting there are $(a, \alpha) \ne (0, 0)$ with
 $$ \langle a, y \rangle + \alpha s \le \langle a, x \rangle + \alpha f(x) \qquad \text{for all } (y, s) \in E . $$
-Taking $y = x$ and $s \to \infty$ gives $\alpha \le 0$. If $\alpha = 0$, then $\langle a, y - x \rangle \le 0$ for all $y$ in a ball around $x$, so $a = 0$, which is impossible. So $\alpha < 0$, and $g = -a / \alpha$ satisfies $f(y) \ge f(x) + \langle g, y - x \rangle$ for $y \in \operatorname{dom} f$. For $y \notin \operatorname{dom} f$ this is clear, so $g \in \partial f(x)$. For the bound, let $f \le M$ on a ball $B(x, r) \subseteq \operatorname{dom} f$, as in @thm:cvxf-continuity. For $g \in \partial f(x)$ with $g \ne 0$ take $y = x + r g / \lVert g \rVert$. Then $M \ge f(x) + r \lVert g \rVert$, so $\lVert g \rVert \le (M - f(x)) / r$.
+Taking $y = x$ and $s \to \infty$ gives $\alpha \le 0$. If $\alpha = 0$, then $\langle a, y - x \rangle \le 0$ for all $y$ in a ball around $x$, so $a = 0$, which is impossible. So $\alpha < 0$, and $g = -a / \alpha$ satisfies $f(y) \ge f(x) + \langle g, y - x \rangle$ for $y \in \operatorname{dom} f$. For $y \notin \operatorname{dom} f$ this is clear, so $g \in \partial f(x)$. For the bound, let $f \le M$ on a ball $B(x, r) \subseteq \operatorname{dom} f$, as in @thm:cvxf-continuity. For $g \in \partial f(x)$ with $g \ne 0$ take $y = x + \frac{r}{2} g / \lVert g \rVert$. Then $M \ge f(x) + \frac{r}{2} \lVert g \rVert$, so $\lVert g \rVert \le 2 (M - f(x)) / r$.
 :::
 
 ## Subgradients and gradients
@@ -43,7 +43,7 @@ Let $f$ be differentiable at an interior point $x$ of $\operatorname{dom} f$. Th
 :::
 
 ::: proof
-By @thm:cvxf-first-order, $\nabla f(x)$ is a subgradient. Let $g$ be a subgradient, and let $v \in \mathbb{R}^n$. For small $t > 0$, $f(x + tv) - f(x) \ge t \langle g, v \rangle$. Divide by $t$ and let $t \to 0$: $\langle \nabla f(x), v \rangle \ge \langle g, v \rangle$. With $v = g - \nabla f(x)$ this gives $\lVert g - \nabla f(x) \rVert^2 \le 0$.
+For $y \in \operatorname{dom} f$ and $0 < t \le 1$, convexity gives $\frac1t (f(x + t(y - x)) - f(x)) \le f(y) - f(x)$, and the left side tends to $\langle \nabla f(x), y - x \rangle$ as $t \to 0$. So $\nabla f(x)$ is a subgradient. Let $g$ be a subgradient, and let $v \in \mathbb{R}^n$. For small $t > 0$, $f(x + tv) - f(x) \ge t \langle g, v \rangle$. Divide by $t$ and let $t \to 0$: $\langle \nabla f(x), v \rangle \ge \langle g, v \rangle$. With $v = g - \nabla f(x)$ this gives $\lVert g - \nabla f(x) \rVert^2 \le 0$.
 :::
 
 The rule of Fermat for convex functions needs no derivative.
@@ -56,7 +56,7 @@ A point $x^*$ minimizes $f$ if and only if $0 \in \partial f(x^*)$.
 With $g = 0$, @eq:cvxf-subgradient reads $f(y) \ge f(x^*)$ for all $y$.
 :::
 
-The proof is one line, but the theorem is the form of the optimality conditions that Chapters 3 and 10 use. For the constrained problem of minimizing a convex differentiable $f$ over a closed convex set $C$, apply it to $f + \iota_C$. Its subdifferential at $x \in C$ is $\nabla f(x) + N_C(x)$, where
+This is the form of the optimality conditions that Chapters 3 and 10 use. To minimize a convex differentiable $f \colon \mathbb{R}^n \to \mathbb{R}$ over a closed convex set $C$, apply it to $f + \iota_C$. Since $f$ is finite everywhere, the subdifferential at $x \in C$ is $\nabla f(x) + N_C(x)$ [@rockafellar1970, Theorem 23.8], where
 $$ N_C(x) = \partial \iota_C(x) = \{ g : \langle g, y - x \rangle \le 0 \text{ for all } y \in C \} $$ {#eq:cvxf-normal-cone}
 is the normal cone of $C$ at $x$, which Chapter 3 studies (@exr:cvxf-normal-cone). So $x^*$ minimizes $f$ over $C$ if and only if $-\nabla f(x^*) \in N_C(x^*)$, that is, $\langle \nabla f(x^*), y - x^* \rangle \ge 0$ for all $y \in C$. For $f(x) = \frac12 \lVert x - z \rVert^2$ it is @eq:cvxs-obtuse, the criterion for the projection of $z$ onto $C$ in @thm:cvxs-projection. At an interior point of $C$ the normal cone is $\{ 0 \}$, and the condition is $\nabla f(x^*) = 0$. At a corner of a polygon it is the cone between the outer normals of the two edges.
 
@@ -67,11 +67,11 @@ Let $f_1, f_2$ be convex and finite on all of $\mathbb{R}^n$, and let $c > 0$.
 
 1. $\partial (c f_1)(x) = c \, \partial f_1(x)$.
 2. $\partial (f_1 + f_2)(x) = \partial f_1(x) + \partial f_2(x)$, the Minkowski sum.
-3. For $f = \max(f_1, f_2)$ and $f_1(x) = f_2(x)$, the subdifferential $\partial f(x)$ is the convex hull of $\partial f_1(x) \cup \partial f_2(x)$. If $f_1(x) > f_2(x)$, then $\partial f(x) = \partial f_1(x)$.
-4. For a matrix $A$ and $h(x) = f_1(Ax + b)$, $\partial h(x) = A^{\mathsf T} \partial f_1(Ax + b)$.
+3. For $f = \max(f_1, f_2)$ and $f_1(x) = f_2(x)$, the subdifferential $\partial f(x)$ is the convex hull of $\partial f_1(x) \cup \partial f_2(x)$. If $f_1(x) > f_2(x)$, then $\partial f(x) = \partial f_1(x)$. For a maximum of finitely many functions, take the hull over those with the largest value at $x$.
+4. For a convex $\phi$ finite on $\mathbb{R}^m$, an $m \times n$ matrix $A$, $b \in \mathbb{R}^m$ and $h(x) = \phi(Ax + b)$, $\partial h(x) = A^{\mathsf T} \partial \phi(Ax + b)$.
 :::
 
-The inclusions $\supseteq$ in 2 and 4 and the inclusion of the hull in $\partial f(x)$ in 3 follow from @eq:cvxf-subgradient by adding or composing the inequalities, and @exr:cvxf-subdifferential-sum asks for them. The reverse inclusions are deeper. Their proofs use the separation theorem of Chapter 1, and we take them from [@rockafellar1970, Theorems 23.8 and 23.9]. The rule 2 can fail for functions with the value $+\infty$ when the domains meet only at their boundaries.
+The inclusions $\supseteq$ in 2 and 4 and the inclusion of the hull in $\partial f(x)$ in 3 follow from @eq:cvxf-subgradient by adding or composing the inequalities, and @exr:cvxf-subdifferential-sum asks for them. The reverse inclusions are deeper. Their proofs use the separation theorem of Chapter 1, and we take them from [@rockafellar1970, Theorems 23.8 and 23.9] and [@hiriarturruty1993, Section VI.4]. The rule 2 can fail for functions with the value $+\infty$ when the domains meet only at their boundaries.
 
 ::: example
 The 1-norm $\lVert x \rVert_1 = \sum_i \lvert x_i \rvert$ is a sum of functions of one coordinate each. By rule 2 and rule 4, its subdifferential at $x$ is the box of the vectors $g$ with

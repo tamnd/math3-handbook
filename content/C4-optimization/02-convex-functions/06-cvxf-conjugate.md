@@ -24,7 +24,7 @@ For a differentiable convex $f$ on $\mathbb{R}^n$ the conjugate is a computation
 3. $f(x) = e^x$ on $\mathbb{R}$. For $y > 0$ the supremum is at $x = \log y$, and $f^*(y) = y \log y - y$. For $y = 0$ it is $\sup_x (-e^x) = 0$, and for $y < 0$ it is $+\infty$, since $yx - e^x \to \infty$ as $x \to -\infty$.
 4. The indicator $\iota_C$ of a nonempty set $C$ has $\iota_C^*(y) = \sup_{x \in C} \langle y, x \rangle$, the support function of $C$ from @sec:cvxf-operations.
 5. A norm $\lVert \cdot \rVert$ has the conjugate $\iota_B$, the indicator of the unit ball $B = \{ y : \lVert y \rVert_* \le 1 \}$ of the dual norm $\lVert y \rVert_* = \sup_{\lVert x \rVert \le 1} \langle y, x \rangle$. For the Euclidean norm the dual norm is the same norm; the dual of the 1-norm is the max norm (@exr:cvxf-norm-conjugate).
-6. The function $\operatorname{lse}$ of @def:cvxf-log-sum-exp has the conjugate $\sum_i y_i \log y_i$ on the simplex $\Delta_n$, with $0 \log 0 = 0$, and $+\infty$ off it. This is the negative of the entropy of the probability vector $y$ (@exr:cvxf-lse-conjugate).
+6. The function $\operatorname{lse}$ of @def:cvxf-log-sum-exp has the conjugate $\sum_i y_i \log y_i$ on the simplex $\Delta_n$, with $0 \log 0 = 0$, and $+\infty$ off it. This is the negative of the entropy of the probability vector $y$.
 
 The definition gives the **Fenchel-Young inequality** at once: for all $x$ and $y$,
 $$ f(x) + f^*(y) \ge \langle x, y \rangle . $$ {#eq:cvxf-fenchel-young}
@@ -40,7 +40,7 @@ The equality says $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - f(z)$ 
 
 ## The biconjugate
 
-The conjugate of $f^*$ is the **biconjugate** $f^{**}$. By @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ for all $y$, so $f^{**} \le f$. The function $f^{**}$ is the supremum of the affine functions below $f$. For the double well of @fig:cvxf-conjugate (b) it is the convex envelope, the largest convex function below $f$: on $[-1, 1]$ the well is above $0$, and the horizontal line $0$ is the best affine minorant there. A function is **closed** when its epigraph is a closed set. The theorem of Fenchel and Moreau says that convexity and closedness are exactly what $f^{**} = f$ needs.
+The conjugate of $f^*$ is the *biconjugate* $f^{**}$. By @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ for all $y$, so $f^{**} \le f$. When some affine function lies below $f$, the function $f^{**}$ is the supremum of all such functions. For the double well of @fig:cvxf-conjugate (b) it is the convex envelope, the largest convex function below $f$: on $[-1, 1]$ the well is above $0$, and the horizontal line $0$ is the best affine minorant there. A function is *closed* when its epigraph is a closed set. The theorem of Fenchel and Moreau says that convexity and closedness are exactly what $f^{**} = f$ needs.
 
 ::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
 Let $f$ be proper, convex and closed. Then $f^{**} = f$.
@@ -62,14 +62,14 @@ We used that $f^*$ is proper. Since $f$ is proper, $f^* > -\infty$. To find $y_0
 
 By @prop:cvxf-fenchel-young-equality and the theorem, for $f$ proper, convex and closed,
 $$ y \in \partial f(x) \iff x \in \partial f^*(y) . $$ {#eq:cvxf-inverse-subgradient}
-The subdifferential of $f^*$ is the inverse of that of $f$. For $f = \frac12 x^{\mathsf T} A x$, $\nabla f = A$ and $\nabla f^* = A^{-1}$. This exchange also swaps the two constants of @sec:cvxf-strong-smooth: a closed convex $f$ is $\mu$-strongly convex if and only if $f^*$ is differentiable and $\frac{1}{\mu}$-smooth [@hiriarturruty1993]. Chapter 4 uses the exchange to make the dual of a strongly convex problem smooth.
+The subdifferential of $f^*$ is the inverse of that of $f$. For $f = \frac12 x^{\mathsf T} A x$ with $A$ positive definite, $\nabla f(x) = Ax$ and $\nabla f^*(y) = A^{-1} y$. This exchange also swaps the two constants of @sec:cvxf-strong-smooth: a closed proper convex $f$ is $\mu$-strongly convex, in the sense that $f - \frac{\mu}{2} \lVert x \rVert^2$ is convex, if and only if $f^*$ is differentiable and $\frac{1}{\mu}$-smooth [@rockafellar1998, Proposition 12.60]. Chapter 4 uses the exchange to make the dual of a strongly convex problem smooth.
 
 ## The discrete Legendre transform
 
 On a computer, $f$ is known at points $x_1 < \dots < x_n$, and the conjugate is wanted at slopes $s_1 < \dots < s_m$. The direct computation of $\max_i (s_j x_i - f(x_i))$ for each $j$ costs $nm$ operations. Lucet's method [@lucet1997] costs $O(n + m)$. The maximum over $i$ is attained at a vertex of the lower convex hull of the points $(x_i, f(x_i))$, found in one pass by the method of A. Andrew (@sec:cvxs-hulls). As the slope $s_j$ grows, the vertex where the line of slope $s_j$ touches the hull moves to the right. So one pointer walks along the hull while $j$ runs over the slopes.
 
 ```go file=examples/C4/convfn/convfn.go region=legendre
-// move right while the next edge of the hull is less steep than s_j
+// move right while the next edge of the hull is not steeper than s_j
 for k+1 < len(h) && f[h[k+1]]-f[h[k]] <= sj*(x[h[k+1]]-x[h[k]]) {
     k++
 }
