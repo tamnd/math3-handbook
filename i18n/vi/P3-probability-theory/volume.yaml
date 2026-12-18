@@ -21,6 +21,6 @@ chapters:
   - 12-markov-processes
   - 13-brownian-motion
 source: content/P3-probability-theory/volume.yaml
-source_hash: "32d1b4b5"
+source_hash: "945f6b2d"
 translator: agent
 reviewed_by: ""
