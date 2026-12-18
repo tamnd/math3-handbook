@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N6-measure/06-convergence-theorems/solutions.md
-source_hash: "3e42b263"
+source_hash: "2b7e80b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:mct-link-p1
 1. Hội tụ bị chặn, với hàm bao $|X|$: $|X_n| \le |X|$, và $X_n \to X$ tại mọi kết cục.
-2. $\mathbb{E}[N] = 6$ và $\mu = \frac72$, nên trung bình của tổng là $21$. Các lần gieo xúc xắc độc lập và $N$ là một thời điểm dừng.
+2. $\mathbb{E}[N] = 6$ và $m = \frac72$, nên trung bình của tổng là $21$. Các lần gieo xúc xắc độc lập và $N$ là một thời điểm dừng.
 3. Ở đó $\{N \ge 2\} = \{X_2 = 1\}$. Biến cố này không độc lập với $X_2$.
 :::
 
