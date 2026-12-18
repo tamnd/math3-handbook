@@ -20,7 +20,7 @@ The horseshoe extends to a diffeomorphism of the plane that keeps the orientatio
 
 ## Why three dimensions
 
-In the plane a bounded orbit of an autonomous flow has a limit set that is an equilibrium, a periodic orbit, or a union of equilibria and orbits that join them (@thm:pbt-poincare-bendixson). No such flow has an invariant Cantor set on which it acts like a shift. A periodic force breaks this. The equation $x'' = g(x, x', t)$ with $g$ of period $T$ in $t$ is an autonomous system in three variables $(x, x', t)$, with $t$ taken modulo $T$. Its Poincaré map at the times $0, T, 2T, \ldots$ is a diffeomorphism of the plane, where Section 9.6 found horseshoes. For the Duffing equation they appear as soon as the forcing beats the damping in @eq:stm-duffing-threshold.
+In the plane a bounded orbit of an autonomous flow with finitely many equilibria has a limit set that is an equilibrium, a periodic orbit, or a union of equilibria and orbits that join them (@cor:pbt-general). No such flow has an invariant Cantor set on which it acts like a shift. A periodic force breaks this. The equation $x'' = g(x, x', t)$ with $g$ of period $T$ in $t$ is an autonomous system in three variables $(x, x', t)$, with $t$ taken modulo $T$. Its Poincaré map at the times $0, T, 2T, \ldots$ is a diffeomorphism of the plane, where Section 9.6 found horseshoes. For the Duffing equation they appear as soon as the forcing beats the damping in @eq:stm-duffing-threshold.
 
 An autonomous flow in $\mathbb{R}^3$ needs no force. A section transverse to the flow carries a Poincaré map of a surface, and a transverse homoclinic point of this map gives a horseshoe by @thm:hors-smale-birkhoff. Two results find such points near orbits that return to an equilibrium.
 
@@ -36,7 +36,7 @@ This is stated without proof; see [@guckenheimer1983]. The picture behind it is 
 
 ## The Lorenz system
 
-For the Lorenz system @eq:dep-lorenz with $\sigma = 10$ and $b = \frac83$, the origin is a saddle with a two-dimensional stable manifold for $\rho > 1$. The two branches of its unstable manifold go round the two other equilibria. At $\rho \approx 13.926$ both branches return to the origin, as a pair of homoclinic orbits. For $\rho$ a little larger the orbits that were homoclinic break open, and the flow has an invariant set near them on which a Poincaré map is conjugate to a shift [@guckenheimer1983]. This set is not attracting: orbits that start near it wander irregularly for a while and then settle on one of the two other equilibria.
+For the Lorenz system @eq:dep-lorenz with $\sigma = 10$ and $\beta = \frac83$, the origin is a saddle with a two-dimensional stable manifold for $\rho > 1$. The two branches of its unstable manifold go round the two other equilibria. At $\rho \approx 13.926$ both branches return to the origin, as a pair of homoclinic orbits. For $\rho$ a little larger the orbits that were homoclinic break open, and the flow has an invariant set near them on which a Poincaré map is conjugate to a shift [@guckenheimer1983]. This set is not attracting: orbits that start near it wander irregularly for a while and then settle on one of the two other equilibria.
 
 As $\rho$ grows, this set changes, and near $\rho \approx 24.06$ it becomes an attractor, the Lorenz attractor of @sec:dep-sensitive in N4 [@guckenheimer1983]. Chapter 10 describes the Lorenz attractor through its map of successive maxima, and it states the computer-aided proof that the attractor exists for $\rho = 28$.
 

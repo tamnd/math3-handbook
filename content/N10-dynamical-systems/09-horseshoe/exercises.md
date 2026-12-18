@@ -17,7 +17,7 @@ Let $p = (0.1, 0.8)$ and let $f$ be the horseshoe map of @def:hors-horseshoe.
 :::
 
 ::: exercise exr:hors-henon-fixed {level=1}
-1. Show that the fixed points of $H$ are the points $(x, bx)$ with $a x^2 + (1 - b) x - 1 = 0$, and that they exist exactly when $4a \ge -(1 - b)^2$.
+1. Show that the fixed points of $H$ are the points $(x, bx)$ with $a x^2 + (1 - b) x - 1 = 0$, and that for $a \ne 0$ they exist exactly when $4a \ge -(1 - b)^2$.
 2. Compute them for $a = 1.4$ and $b = 0.3$, and compare with @ex:hgr-henon.
 3. Show that the fixed points of $F$ are the points $(u, u)$ with $u^2 + (1 - b) u - a = 0$, and compute them for $a = 5$ and $b = 0.3$.
 :::

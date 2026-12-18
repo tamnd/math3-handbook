@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:hors-hyperbolic-sets
 1. At $(0, 0)$ the derivative is the diagonal matrix with the entries $3$ and $\frac13$. Take $E^s$ the $y$-axis and $E^u$ the $x$-axis, $C = 1$ and $\lambda = \frac13$.
-2. No. The derivative is the diagonal matrix with the entries $2$ and $1$ at every point. A vertical vector is neither shrunk by $Df^n$ nor by $Df^{-n}$, so it lies in neither $E^s_p$ nor $E^u_p$ of part 1 of @thm:hors-hyperbolic, and no splitting exists.
+2. No. The derivative is the diagonal matrix with the entries $2$ and $1$ at every point. The vector $e_2 = (0, 1)$ is fixed by every $Df^n$, so conditions 2 and 3 fail for it. Part 1 of @thm:hors-hyperbolic would put $e_2$ in both $E^s_p$ and $E^u_p$, so no splitting exists.
 3. $A(2, 1) = (5, 3)$ and $A(1, 1) = (3, 2)$. A linear map sends the cone spanned by two vectors onto the cone spanned by their images.
 :::
 
@@ -92,7 +92,7 @@ title: Solutions
 
 ::: solution exr:hors-henon-period-two
 1. With $u_{-1} = u_1$ the recurrence reads $u_1 = a - u_0^2 + b u_1$ and $u_0 = a - u_1^2 + b u_0$. Subtracting gives $(u_1 - u_0)(1 - b) = (u_1 - u_0)(u_1 + u_0)$, so $u_0 + u_1 = 1 - b$ when $u_0 \ne u_1$. Adding gives $(1 - b)^2 = 2a - (u_0^2 + u_1^2) = 2a - (1 - b)^2 + 2 u_0 u_1$, so $u_0 u_1 = (1 - b)^2 - a$. Two different real roots exist exactly when $(1 - b)^2 - 4((1 - b)^2 - a) > 0$, that is $4a > 3(1 - b)^2$. Conversely, such a pair satisfies both equations.
-2. $u^2 - 0.7u - 4.51 = 0$ gives $u_0 = 2.50232$ and $u_1 = -1.80232$, the orbit of the code $01$ in Section 9.5.
+2. $u^2 - 0.7u - 4.51 = 0$ gives $2.50232$ and $-1.80232$. With $u_0 = -1.80232$ and $u_1 = 2.50232$ this is the orbit of the code $01$ in Section 9.5.
 3. $u^2 - 0.7u - 0.91 = 0$ gives $1.36612$ and $-0.66612$, and $x = u/a$ gives $0.97580$ and $-0.47580$. The points are $(0.97580, -0.14274)$ and $(-0.47580, 0.29274)$, and $H$ maps each to the other.
 :::
 
@@ -157,7 +157,7 @@ The pair is split into its two coordinates by `Prod.mk.injEq`. In each coordinat
 :::
 
 ::: solution exr:hors-cones
-Let $L_n(p) = Df^{-n}(f^n(p))\, C^s$. Condition (S) at $f^{n+1}(p)$ gives $L_{n+1}(p) \subset L_n(p)$. Each $L_n(p)$ is a closed union of lines in $C^s$, each of which meets $\{ v_2 = 1 \}$ in one point, so $E^s_p = \bigcap_n L_n(p)$ contains a line. For $v \in E^s_p$, $Df^n(p) v \in C^s$, and (S) applied $n$ times gives $\lvert v_2 \rvert \ge \mu^n \lvert (Df^n(p) v)_2 \rvert$, so $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$. If $E^s_p$ held two independent vectors, it would hold $e_1 = (1, 0) \in C^u$, and $Df^n(p) e_1 \to 0$, while (U) gives $\lVert Df^n(p) e_1 \rVert \ge \mu^n$. Finally $Df(p) L_n(p) = L_{n-1}(f(p))$, so $Df(p) E^s_p = E^s_{f(p)}$.
+Let $L_n(p) = Df^{-n}(f^n(p))\, C^s$. Condition (S) at $f^{n+1}(p)$ gives $L_{n+1}(p) \subset L_n(p)$. Each $L_n(p)$ is a closed union of lines in $C^s$, each of which meets $\{ v_2 = 1 \}$ in one point, so $E^s_p = \bigcap_n L_n(p)$ contains a line. For $v \in E^s_p$, $Df^n(p) v \in C^s$, and (S) applied $n$ times gives $\lvert v_2 \rvert \ge \mu^n \lvert (Df^n(p) v)_2 \rvert$, so $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$. If $E^s_p$ held two independent vectors, linearity would give $Df^n(p) w \to 0$ for every $w$, in particular for $e_1 = (1, 0) \in C^u$, while (U) gives $\lVert Df^n(p) e_1 \rVert \ge \mu^n$. Finally $Df(p) L_n(p) = L_{n-1}(f(p))$, so $Df(p) E^s_p = E^s_{f(p)}$.
 :::
 
 ::: solution exr:hors-henon-bound

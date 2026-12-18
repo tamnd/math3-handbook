@@ -31,7 +31,7 @@ $$ [p, q] = (x_p, y_q) \in C \times C = \Lambda . $$
 So $\Lambda$ has a local product structure, with $\delta = \varepsilon$. In codes, by @thm:hors-horseshoe-conjugacy, $[p, q]$ has the code $\ldots q_{-2} q_{-1} . p_0 p_1 \ldots$, the past of $q$ joined to the future of $p$.
 :::
 
-Joining the past of one sequence to the future of another is always possible in $\Sigma_2^{\mathbb{Z}}$, and this is why the horseshoe has the structure. Not every hyperbolic set has it. A hyperbolic fixed point together with the orbit of a transverse homoclinic point is a hyperbolic set. Near the fixed point, though, the bracket of two points of the orbit is a new homoclinic point, which is not in the set. The hyperbolic sets with a local product structure are exactly the ones that are the largest invariant set in some neighbourhood of themselves [@katok1995].
+Joining the past of one sequence to the future of another is always possible in $\Sigma_2^{\mathbb{Z}}$, and this is why the horseshoe has the structure. Not every hyperbolic set has it. A hyperbolic fixed point together with the orbit of a transverse homoclinic point is a hyperbolic set. Near the fixed point, though, the bracket of two suitable points of the orbit is a new homoclinic point, which is not in the set. The hyperbolic sets with a local product structure are exactly the ones that are the largest invariant set in some neighbourhood of themselves [@katok1995].
 
 ## Expansiveness
 

@@ -22,7 +22,7 @@ The three formulas agree where the strips meet. At $x = \frac13$ the angle is $\
 $$ f(S) \cap S = H_0 \cup H_1 , \qquad f^{-1}(x, y) = \begin{cases} \big( \frac13 x, \ 3y \big) & \text{on } H_0 , \\ \big( 1 - \frac13 x, \ 3 - 3y \big) & \text{on } H_1 . \end{cases} $$ {#eq:hors-inverse}
 On $V_0$ the derivative is the diagonal matrix with the entries $3$ and $\frac13$, and on $V_1$ the one with $-3$ and $-\frac13$. Both have the determinant $1$.
 
-The map is not differentiable on the two lines where the bend meets the straight pieces. A bend with a smooth profile removes the corners, and $f$ then extends to a diffeomorphism of the plane. Nothing below depends on the bend, since the points that matter never enter $M$.
+The map is not differentiable on the lines $x = \frac13$ and $x = \frac23$, where the bend meets the straight pieces. A smooth bend that keeps the affine formulas on the wider strips $x \le \frac13 + \epsilon$ and $x \ge \frac23 - \epsilon$, whose extra parts $f$ sends to the right of $x = 1$, removes the corners. Then $f$ extends to a diffeomorphism of the plane. Nothing below depends on the bend, since the points that matter never enter $M$.
 
 The fixed points are found strip by strip. On $V_0$ the equations $3x = x$ and $\frac13 y = y$ give $(0, 0)$. On $V_1$ the equations $3 - 3x = x$ and $1 - \frac13 y = y$ give $(\frac34, \frac34)$. The bend has no fixed point, since its image lies outside $S$.
 

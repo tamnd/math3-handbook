@@ -15,9 +15,9 @@ A compact set $\Lambda \subset U$ with $f(\Lambda) = \Lambda$ is a **hyperbolic 
 3. $\lVert Df^{-n}(p) v \rVert \le C \lambda^n \lVert v \rVert$ for $v \in E^u_p$ and $n \ge 0$.
 :::
 
-A hyperbolic fixed point $p$ makes the hyperbolic set $\{ p \}$, by @thm:hgr-adapted-norm, and a hyperbolic periodic orbit (@def:hgr-hyperbolic-cycle) of a map is a hyperbolic set in the same way. The constant $C$ depends on the norm; the condition does not, since all norms on $\mathbb{R}^n$ are equivalent.
+A hyperbolic fixed point $p$ makes the hyperbolic set $\{ p \}$, by @thm:hgr-adapted-norm, and the orbit of a hyperbolic periodic point of a map (@def:hgr-hyperbolic-fixed-point) is a hyperbolic set in the same way. The constant $C$ depends on the norm; the condition does not, since all norms on $\mathbb{R}^n$ are equivalent.
 
-For the horseshoe, the derivative at every point of $\Lambda$ is the diagonal matrix with the entries $\pm 3$ and $\pm \frac13$. Near $\Lambda$, $f$ is a diffeomorphism, given by the affine formulas of @eq:hors-map on neighbourhoods of $V_0$ and $V_1$. So $\Lambda$ is a hyperbolic set, with $E^u_p$ horizontal, $E^s_p$ vertical, $C = 1$ and $\lambda = \frac13$.
+For the horseshoe, the derivative at every point of $\Lambda$ is the diagonal matrix with the entries $\pm 3$ and $\pm \frac13$. With the smooth bend of Section 9.1, $f$ is a diffeomorphism given near $\Lambda$ by the affine formulas of @eq:hors-map on neighbourhoods of $V_0$ and $V_1$. So $\Lambda$ is a hyperbolic set, with $E^u_p$ horizontal, $E^s_p$ vertical, $C = 1$ and $\lambda = \frac13$.
 
 ::: theorem thm:hors-hyperbolic (The splitting of a hyperbolic set)
 Let $\Lambda$ be a hyperbolic set of $f$.
@@ -29,9 +29,9 @@ Let $\Lambda$ be a hyperbolic set of $f$.
 ::: proof
 1. Write $v = v_s + v_u$. Then $Df^n(p) v_s \to 0$. The vector $u_n = Df^n(p) v_u$ lies in $E^u_{f^n(p)}$ and $Df^{-n}(f^n(p)) u_n = v_u$, so $\lVert u_n \rVert \ge C^{-1} \lambda^{-n} \lVert v_u \rVert$. So $Df^n(p) v$ stays bounded exactly when $v_u = 0$. The claim for $E^u_p$ is the same with $f^{-1}$.
 
-2. Measure the distance of two subspaces by the norm of the difference of the orthogonal projections onto them; the subspaces of each dimension then form a compact space. Let $p_k \to p$ in $\Lambda$. After passing to a subsequence, the dimensions of $E^s_{p_k}$ are a constant $d$ and $E^s_{p_k}$ converges to a subspace $E$ of dimension $d$. Each $v \in E$ is a limit of vectors $v_k \in E^s_{p_k}$, and for fixed $n$
-$$ \lVert Df^n(p) v \rVert = \lim_k \lVert Df^n(p_k) v_k \rVert \le C \lambda^n \lVert v \rVert , $$
-since $Df^n$ is continuous. By part 1, $E \subset E^s_p$. In the same way $E^u_{p_k}$ has a limit $E'$ of dimension $n - d$ inside $E^u_p$. As $\dim E^s_p + \dim E^u_p = n$, both inclusions are equalities. Every subsequence has a further subsequence with these limits, so $E^s_{p_k} \to E^s_p$ and $E^u_{p_k} \to E^u_p$.
+2. Measure the distance of two subspaces by the norm of the difference of the orthogonal projections onto them; the subspaces of each dimension then form a compact space. Let $p_k \to p$ in $\Lambda$. After passing to a subsequence, the dimensions of $E^s_{p_k}$ are a constant $d$ and $E^s_{p_k}$ converges to a subspace $E$ of dimension $d$. Each $v \in E$ is a limit of vectors $v_k \in E^s_{p_k}$, and for fixed $m \ge 0$
+$$ \lVert Df^m(p) v \rVert = \lim_k \lVert Df^m(p_k) v_k \rVert \le C \lambda^m \lVert v \rVert , $$
+since $Df^m$ is continuous. By part 1, $E \subset E^s_p$. In the same way $E^u_{p_k}$ has a limit $E'$ of dimension $n - d$ inside $E^u_p$. As $\dim E^s_p + \dim E^u_p = n$, both inclusions are equalities. Every subsequence has a further subsequence with these limits, so $E^s_{p_k} \to E^s_p$ and $E^u_{p_k} \to E^u_p$.
 
 3. Let $P_p$ be the projection onto $E^s_p$ along $E^u_p$. Take bases of $E^s_{p_k}$ and $E^u_{p_k}$ that converge to bases of $E^s_p$ and $E^u_p$. The matrix with these columns converges to an invertible matrix, so its inverse converges, and $P_{p_k} \to P_p$. So $p \mapsto \lVert P_p \rVert$ is continuous on the compact set $\Lambda$, and it has a bound $K_0$. Take $K = K_0 + 1$, since $v_u = v - P_p v$.
 :::
@@ -56,7 +56,7 @@ For $p \in \Lambda$ and $n \ge 0$ let $K_n(p) = Df^n(f^{-n}(p))\, C^u$. Conditio
 
 Let $v \in E^u_p$. For each $n$, the vector $Df^{-n}(p) v$ lies in $C^u$, and (U) applied $n$ times gives $\lvert v_1 \rvert \ge \mu^n \lvert (Df^{-n}(p) v)_1 \rvert$. In $C^u$ the norm is the first coordinate, so
 $$ \lVert Df^{-n}(p) v \rVert \le \mu^{-n} \lVert v \rVert \qquad (v \in E^u_p , \ n \ge 0) . $$ {#eq:hors-cone-bound}
-If $E^u_p$ held two independent vectors, it would hold $e_2 = (0, 1)$, and @eq:hors-cone-bound would give $Df^{-n}(p) e_2 \to 0$. But $e_2 \in C^s$, and (S) gives $\lVert Df^{-n}(p) e_2 \rVert \ge \mu^n$. So $E^u_p$ is a line. Since $Df(p) K_n(p) = K_{n+1}(f(p))$ and $Df(p)$ is a bijection, $Df(p) E^u_p = E^u_{f(p)}$.
+If $E^u_p$ held two independent vectors, @eq:hors-cone-bound and linearity would give $Df^{-n}(p) w \to 0$ for every $w \in \mathbb{R}^2$, in particular for $e_2 = (0, 1)$. But $e_2 \in C^s$, and (S) gives $\lVert Df^{-n}(p) e_2 \rVert \ge \mu^n$. So $E^u_p$ is a line. Since $Df(p) K_n(p) = K_{n+1}(f(p))$ and $Df(p)$ is a bijection, $Df(p) E^u_p = E^u_{f(p)}$.
 
 The same argument with $f^{-1}$, (S) and $C^s$ gives a line $E^s_p \subset C^s$ with $Df(p) E^s_p = E^s_{f(p)}$ and $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$ for $v \in E^s_p$ (@exr:hors-cones). The two lines differ, since a vector in both would shrink and grow under $Df^{-n}(p)$. So $\mathbb{R}^2 = E^s_p \oplus E^u_p$.
 :::

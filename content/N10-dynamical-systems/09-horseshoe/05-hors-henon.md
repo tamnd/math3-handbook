@@ -76,7 +76,7 @@ The second algorithm finds $\Lambda_F$ itself, up to a tolerance, by cutting $Q$
 1. Start with the box $Q$.
 2. Map a box forward and back $n$ times with interval arithmetic, using @eq:hors-henon-f with each operation replaced by its value on intervals. If some image misses $Q$, drop the box.
 3. Record the signs of the first coordinates of the images as the code $s_{-n} \ldots s_{n-1}$, with a mark where an interval contains $0$.
-4. If the box is larger than the tolerance, or its code has a mark, cut it in half along its longer side and go to step 2 for each half. Otherwise output it.
+4. If the box is larger than the tolerance, or its code has a mark and the box is larger than a sixty-fourth of the tolerance, cut it in half along its longer side and go to step 2 for each half. Otherwise output it.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=boxes
 ```

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Cartwright and Littlewood studied the van der Pol equation with a strong periodic forcing. They found that for some parameters it has periodic solutions of two widely different periods side by side [@cartwright1945]. Levinson simplified their equation to a piecewise linear one and found infinitely many periodic solutions, coded by sequences of symbols [@levinson1949]. Smale's horseshoe grew out of his reading of Levinson's paper.
+Cartwright and Littlewood studied the van der Pol equation with a large parameter and a periodic forcing. They found that for some parameters it has periodic solutions of two widely different periods side by side [@cartwright1945]. Levinson simplified their equation to a piecewise linear one and found infinitely many periodic solutions, coded by sequences of symbols [@levinson1949]. Smale's horseshoe grew out of his reading of Levinson's paper.
 
 Smale's paper of 1965 [@smale1965] proved that a diffeomorphism with a transverse homoclinic point has an iterate conjugate to a shift on a Cantor set, and so infinitely many periodic points. Poincaré had seen the tangle of a transverse homoclinic orbit in the three body problem [@poincare1890], and Birkhoff had found periodic orbits that accumulate on such a point. Smale's survey of 1967 [@smale1967] set out the programme of hyperbolic sets: Axiom A, the spectral decomposition and the structural stability conjecture. Anosov's memoir of the same year [@anosov1967] proved that the diffeomorphisms now named after him, and the geodesic flows of manifolds of negative curvature, are structurally stable.
 
