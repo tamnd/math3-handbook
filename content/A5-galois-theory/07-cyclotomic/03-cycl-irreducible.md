@@ -25,7 +25,7 @@ So $\bar f$ divides $\bar g^p$. Let $h$ be an irreducible factor of $\bar f$, wh
 The proof never reduces $\Phi_n$ itself to an irreducible polynomial modulo $p$. It could not, since some $\Phi_n$ factor modulo every prime.
 
 ::: pitfall pit:cycl-mod-p-test (The test modulo p does not apply)
-The test of @thm:irrt-mod-p proves $f$ irreducible over $\mathbb{Q}$ when $f$ is irreducible modulo some prime. For $\Phi_8 = x^4 + 1$ there is no such prime, since $x^4 + 1$ factors modulo every prime (@exr:ffld-x4-plus-1). The proof above uses a different fact about each prime: the Frobenius map sends $\zeta$ to $\zeta^p$.
+The test of @thm:irrt-mod-p proves a primitive $f \in \mathbb{Z}[x]$ irreducible over $\mathbb{Q}$ when $f$ is irreducible modulo some prime that does not divide its leading coefficient. For $\Phi_8 = x^4 + 1$ there is no such prime, since $x^4 + 1$ factors modulo every prime (@exr:ffld-x4-plus-1). The proof above uses a different fact about each prime: the Frobenius map sends $\zeta$ to $\zeta^p$.
 :::
 
 ::: example ex:cycl-phi15 (The field of the fifteenth roots)

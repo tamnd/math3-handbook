@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The $n$-th roots of unity in a field form a cyclic group. There are $n$ of them in a splitting field of $x^n - 1$ when the characteristic does not divide $n$ (@prop:cycl-roots-cyclic). The cyclotomic field $\mathbb{Q}(\zeta_n)$ is the splitting field of $x^n - 1$ over $\mathbb{Q}$ (@def:cycl-cyclotomic-field).
+- The $n$-th roots of unity in a field form a cyclic group. There are $n$ of them in a splitting field of $x^n - 1$ when the characteristic does not divide $n$ (@prop:cycl-roots-cyclic). The cyclotomic field $\mathbb{Q}(\zeta_n)$ is the splitting field of $x^n - 1$ over $\mathbb{Q}$ (@sec:cycl-roots).
 - The cyclotomic polynomial $\Phi_n$ is the product of $x - \zeta$ over the primitive $n$-th roots $\zeta$ (@def:cycl-cyclotomic-polynomial). It satisfies $x^n - 1 = \prod_{d \mid n}\Phi_d$ (@prop:cycl-product), and it is monic with integer coefficients (@thm:cycl-integer-coeffs).
 - The coefficients of $\Phi_n$ are $0$ and $\pm 1$ for $n < 105$, but $\Phi_{105}$ has $-2$ at $x^7$ and $x^{41}$ (@prop:cycl-phi105).
 - $\Phi_n$ is irreducible over $\mathbb{Q}$, so $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$ (@thm:cycl-irreducible). The proof reduces modulo each prime $p \nmid n$ and uses the Frobenius map to show that $\zeta^p$ is a conjugate of $\zeta$.
@@ -18,5 +18,5 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\Phi_n(x)$ | the n-th cyclotomic polynomial, the product of x - zeta over the primitive n-th roots of unity zeta | @sec:cycl-polynomials |
-| $\varphi(n)$ | Euler's phi function: the number of k with 1 <= k <= n coprime to n | @sec:cycl-irreducible |
+| $\varphi(n)$ | Euler's phi function: the number of k with 1 <= k <= n coprime to n | @sec:cycl-roots |
 | $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | the units modulo n, the classes that have an inverse | @sec:cycl-galois |

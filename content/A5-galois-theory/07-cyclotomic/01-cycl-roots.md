@@ -18,7 +18,7 @@ Let $F$ be a field and $n \geq 1$. The $n$-th roots of unity in $F$ form a cycli
 ::: proof
 The roots of $x^n - 1$ in $F$ are at most $n$ in number, so they form a finite subgroup of $F^\times$. It is cyclic by @prop:fab-field-cyclic. Let $m$ be its order and $g$ a generator. Then $g$ has order $m$ and $g^n = 1$, so $m \mid n$.
 
-1. The derivative of $x^n - 1$ is $nx^{n-1}$, and $n \neq 0$ in $F$. Its only root is 0, which is not a root of $x^n - 1$. By @thm:sepn-multiple-root, $x^n - 1$ has no multiple root. It splits over $F$, so it has $n$ distinct roots in $F$.
+1. The derivative of $x^n - 1$ is $nx^{n-1}$, and $n \neq 0$ in $F$. Its only possible root is 0, which is not a root of $x^n - 1$. By @thm:sepn-multiple-root, $x^n - 1$ has no multiple root. It splits over $F$, so it has $n$ distinct roots in $F$.
 2. By the Frobenius map, $x^n - 1 = (x^m - 1)^{p^k}$ in $F[x]$. So $a^n = 1$ exactly when $a^m = 1$.
 :::
 

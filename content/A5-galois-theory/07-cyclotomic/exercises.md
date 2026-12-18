@@ -27,7 +27,7 @@ Draw the lattice of subfields of $\mathbb{Q}(\zeta_{13})$, with the degrees. For
 :::
 
 ::: exercise exr:cycl-roots-in-field {level=2}
-Show that the roots of unity in $\mathbb{Q}(\zeta_n)$ are the $2n$-th roots of unity when $n$ is odd, and the $n$-th roots of unity when $n$ is even. (If $\zeta_m \in \mathbb{Q}(\zeta_n)$, compare $\varphi(m)$ with $\varphi(\operatorname{lcm}(m, n))$.)
+Show that the roots of unity in $\mathbb{Q}(\zeta_n)$ are the $2n$-th roots of unity when $n$ is odd, and the $n$-th roots of unity when $n$ is even. (If $\zeta_m \in \mathbb{Q}(\zeta_n)$, compare $\varphi(n)$ with $\varphi(\operatorname{lcm}(m, n))$.)
 :::
 
 ::: exercise exr:cycl-cubic-7 {level=2}

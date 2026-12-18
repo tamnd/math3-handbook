@@ -46,7 +46,7 @@ A finite Galois extension $L/K$ is an **abelian extension** when its Galois grou
 
 Every subfield $E$ of $\mathbb{Q}(\zeta_n)$ is an abelian extension of $\mathbb{Q}$. Its group is a quotient of the abelian group $(\mathbb{Z}/n\mathbb{Z})^\times$ by part 3 of @thm:ftgt-fundamental. Quadratic fields, $\mathbb{Q}(\cos(2\pi/7))$, and the field $\mathbb{Q}(\xi_0)$ of degree 4 inside $\mathbb{Q}(\zeta_{17})$ are examples. The splitting field of $x^3 - 2$ is not abelian: its group is $S_3$ (@prop:ftgt-s3). So it lies in no cyclotomic field.
 
-The converse is much harder. Kronecker stated it in 1853, Weber published a proof in 1886, and Hilbert closed a gap in that proof in 1896. A proof needs the arithmetic of number fields, which is beyond this volume.
+The converse is much harder. Kronecker stated it in 1853, Weber published a proof in 1886 that had gaps, and Hilbert gave the first complete proof in 1896. A proof needs the arithmetic of number fields, which is beyond this volume.
 
 ::: theorem thm:cycl-kronecker-weber (Kronecker-Weber theorem)
 Every finite abelian extension of $\mathbb{Q}$ is contained in a cyclotomic field $\mathbb{Q}(\zeta_n)$ for some $n$.

@@ -15,9 +15,9 @@ In particular the group is abelian of order $\varphi(n)$.
 ::: proof
 Let $G = \operatorname{Gal}(\mathbb{Q}(\zeta)/\mathbb{Q})$. The extension is Galois, so $\lvert G\rvert = [\mathbb{Q}(\zeta) : \mathbb{Q}] = \varphi(n)$ by @thm:ftgt-galois-equiv and @thm:cycl-irreducible.
 
-Let $\sigma \in G$. Then $\sigma(\zeta)$ is a root of $\Phi_n$, the minimal polynomial of $\zeta$, so $\sigma(\zeta) = \zeta^a$ with $\gcd(a, n) = 1$. Since $\zeta$ has order $n$, the class $a \bmod n$ is determined by $\sigma$. Call it $\chi(\sigma)$. This gives a map $\chi : G \to (\mathbb{Z}/n\mathbb{Z})^\times$.
+Let $\sigma \in G$. Then $\sigma(\zeta)$ is a root of $\Phi_n$, the minimal polynomial of $\zeta$, so $\sigma(\zeta) = \zeta^a$ with $\gcd(a, n) = 1$. Since $\zeta$ has order $n$, the class $a \bmod n$ is determined by $\sigma$. Call it $\omega(\sigma)$. This gives a map $\omega : G \to (\mathbb{Z}/n\mathbb{Z})^\times$.
 
-It is a homomorphism. If $\sigma(\zeta) = \zeta^a$ and $\tau(\zeta) = \zeta^b$, then $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$. It is injective, since $\sigma$ is determined by $\sigma(\zeta)$. Both groups have $\varphi(n)$ elements, so $\chi$ is an isomorphism. Its inverse sends $a$ to $\sigma_a$.
+It is a homomorphism. If $\sigma(\zeta) = \zeta^a$ and $\tau(\zeta) = \zeta^b$, then $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$. It is injective, since $\sigma$ is determined by $\sigma(\zeta)$. Both groups have $\varphi(n)$ elements, so $\omega$ is an isomorphism. Its inverse sends $a$ to $\sigma_a$.
 :::
 
 The group $(\mathbb{Z}/n\mathbb{Z})^\times$ is the group $U(n)$ of A3. Its structure is known from A3 (@prop:fab-units-structure, @cor:fab-units-cyclic). It is cyclic when $n$ is $1, 2, 4, p^k$ or $2p^k$ for an odd prime $p$, and for other $n$ it is a product of cyclic groups. Complex conjugation is the automorphism $\sigma_{-1}$, since $\bar\zeta = \zeta^{-1}$.
