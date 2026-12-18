@@ -4619,11 +4619,11 @@ symbols:
     meaning: the signed measure A \mapsto \int_A f \, d\mu, as f \cdot \mu
     concept: signed-measure
     volume: N6
-  - latex: '\nu^{+}'
+  - latex: '\nu^+'
     meaning: the positive part of a signed measure \nu
     concept: jordan-decomposition-of-measure
     volume: N6
-  - latex: '\nu^{-}'
+  - latex: '\nu^-'
     meaning: the negative part of a signed measure \nu
     concept: jordan-decomposition-of-measure
     volume: N6
