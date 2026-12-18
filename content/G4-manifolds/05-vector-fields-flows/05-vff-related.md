@@ -47,7 +47,7 @@ Let $F \colon M \to N$ be smooth, and let $X$ on $M$ and $Y$ on $N$ be $F$-relat
 ::: proof
 1. By @thm:tgt-chain-rule and @eq:vff-related, $(F \circ \gamma)'(t) = dF\big( \gamma'(t) \big) = dF\big( X_{\gamma(t)} \big) = Y_{F(\gamma(t))}$.
 2. Let $p \in M$. By item 1, $F \circ \gamma_p$ is an integral curve of $Y$ on $J_p$ that starts at $F(p)$. By @thm:vff-integral-curves, $J_p \subseteq J_{F(p)}$ and $F(\gamma_p(t)) = \gamma_{F(p)}(t)$ for $t \in J_p$.
-3. Apply item 2 to $F$ and $F_*X$, and to $F^{-1}$ and $X$, which are $F^{-1}$-related to $F_*X$. The two inclusions give $F(M_t) = N_t$.
+3. Apply item 2 to $F$, with $X$ and $F_*X$. Then apply it to $F^{-1}$, with $F_*X$ and $X$, which are $F^{-1}$-related. The two inclusions give $F(M_t) = N_t$.
 :::
 
 ## The rotation field in a chart

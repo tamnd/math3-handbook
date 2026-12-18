@@ -30,7 +30,7 @@ the polar coordinates. Its Jacobian determinant has the size $s$, so $\psi$ is a
 
 ## Several fields at once
 
-Can several fields be straightened at once? Coordinate fields commute, since $[\partial/\partial x^i, \partial/\partial x^j] = 0$, and they are independent at each point. So two fields $X$ and $Y$ with $[X, Y] \ne 0$ are never the first two coordinate fields of a chart. The fields $\partial/\partial x$ and $x \, \partial/\partial y$ of @sec:vff-bracket are independent at each point of $\mathbb{R}^2$, but they cannot be straightened together. The converse holds: if $X_1, \dots, X_k$ commute and are independent at $p$, then some chart at $p$ has $X_i = \partial/\partial x^i$ for $i \le k$. Chapter 11 proves this with the theorem of Frobenius, using the commuting flows of @thm:vff-commuting-flows.
+Can several fields be straightened at once? Coordinate fields commute, since $[\partial/\partial x^i, \partial/\partial x^j] = 0$, and they are independent at each point. So two fields $X$ and $Y$ with $[X, Y] \ne 0$ are never the first two coordinate fields of a chart. The fields $\partial/\partial x$ and $x \, \partial/\partial y$ of @sec:vff-bracket are independent at each point with $x \ne 0$, but they cannot be straightened together near such a point. The converse holds: if $X_1, \dots, X_k$ commute and are independent at $p$, then some chart at $p$ has $X_i = \partial/\partial x^i$ for $i \le k$. Chapter 11 proves this with the theorem of Frobenius, using the commuting flows of @thm:vff-commuting-flows.
 
 ## Singular points
 
@@ -47,7 +47,7 @@ At a singular point the flow box theorem says nothing, and the curves can do man
 The four linear fields $A\mathbf{x}$ near their zero at the origin, with some integral curves $e^{tA}\mathbf{x}_0$: a source ($A = I$), a sink ($A = -I$), a saddle ($A = \operatorname{diag}(1, -1)$) and a centre (the rotation by a right angle).
 :::
 
-For a field on a manifold with $X_p = 0$, the linear part at $p$ is the matrix $A = D\hat{X}(\hat{p})$ in a chart. It changes by conjugation under a change of chart, by @exr:vff-linear-part, so its eigenvalues do not depend on the chart. When no eigenvalue has real part $0$, the theorem of Hartman and Grobman says that the curves near $p$ look like those of the linear field, up to a homeomorphism. N4 and N27 treat these questions.
+For a field on a manifold with $X_p = 0$, the linear part at $p$ is the matrix $A = D\hat{X}(\hat{p})$ in a chart. It changes by conjugation under a change of chart, by @exr:vff-linear-part, so its eigenvalues do not depend on the chart. When no eigenvalue has real part $0$, the theorem of Hartman and Grobman says that the curves near $p$ look like those of the linear field, up to a homeomorphism. N4 and N10 treat these questions.
 
 ::: check chk:vff-canonical
 1. Find a flow box chart for $X = \partial/\partial x + \partial/\partial y$ on $\mathbb{R}^2$.

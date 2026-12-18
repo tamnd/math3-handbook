@@ -28,13 +28,13 @@ The curve $\gamma(t) = \gamma_p(s + t)$, for $t \in J_p - s$, starts at $q$, and
 
 ## Smooth dependence on the initial values
 
-The flow is smooth in $p$ as well as in $t$. This needs the smooth dependence of solutions on their initial values. N3 proves the continuous dependence (@thm:cmap-dependence). The smooth dependence is a theorem of N4, which we state here without proof; [@lee2013, Appendix D] proves it as well.
+The flow is smooth in $p$ as well as in $t$. This needs the smooth dependence of solutions on their initial values. N3 proves the continuous dependence (@thm:cmap-dependence). The smooth dependence is a theorem of N4 (@cor:dep-ck), which we state here without proof; [@lee2013, Appendix D] proves it as well.
 
 ::: lemma lem:vff-smooth-dependence (Smooth dependence on the initial values)
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\mathbf{x}_0 \in W$. There are an $\varepsilon > 0$, an open set $V \ni \mathbf{x}_0$ in $W$ and a smooth map $\Phi \colon (-\varepsilon, \varepsilon) \times V \to W$ such that for each $\mathbf{x} \in V$ the curve $t \mapsto \Phi(t, \mathbf{x})$ solves $\mathbf{y}' = F(\mathbf{y})$, $\mathbf{y}(0) = \mathbf{x}$.
 :::
 
-The continuity of $\Phi$ already follows from @thm:cmap-dependence with $\varepsilon = 0$: two solutions of the cut off problem of @lem:vff-cutoff with the starting points $\mathbf{x}$ and $\mathbf{z}$ satisfy $|\Phi(t, \mathbf{x}) - \Phi(t, \mathbf{z})| \le |\mathbf{x} - \mathbf{z}| \, e^{L|t|}$. The derivative $D_{\mathbf{x}} \Phi$ solves the linearized equation $\mathbf{Y}' = DF(\Phi) \, \mathbf{Y}$, and the proof in N4 shows that the difference quotients converge to it.
+The continuity of $\Phi$ already follows from @thm:cmap-dependence, applied with the same field in both problems: two solutions of the cut off problem of @lem:vff-cutoff with the starting points $\mathbf{x}$ and $\mathbf{z}$ satisfy $|\Phi(t, \mathbf{x}) - \Phi(t, \mathbf{z})| \le |\mathbf{x} - \mathbf{z}| \, e^{L|t|}$. The derivative $D_{\mathbf{x}} \Phi$ solves the linearized equation $\mathbf{Y}' = DF(\Phi) \, \mathbf{Y}$, and the proof in N4 shows that the difference quotients converge to it.
 
 ## The fundamental theorem on flows
 

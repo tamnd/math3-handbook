@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:vff-canonical
 1. Use the slice $x = 0$. The construction gives $\psi(t, u) = \theta_t(0, u) = (t, u + t)$, with the inverse $(x, y) \mapsto (x, y - x)$. In the chart $x^1 = x$, $x^2 = y - x$ we have $\partial/\partial x^1 = \partial/\partial x + \partial/\partial y = X$, and this chart works on all of $\mathbb{R}^2$.
-2. The centre. Its curves $e^{tA}\mathbf{x}_0$ are circles about the origin, each closed with the period $2\pi$. The curves of the source, the sink and the saddle all run off to infinity in one direction of time.
+2. The centre. Its curves $e^{tA}\mathbf{x}_0$ are circles about the origin, each closed with the period $2\pi$. The curves of the source, the sink and the saddle, except the constant curve at the origin, all run off to infinity in one direction of time.
 3. On $(0, \infty)$ take $y = \log x$. Then $dy(x \, d/dx) = (1/x) \cdot x = 1$, so $x \, d/dx = d/dy$ there, and $\log x$ is a flow box chart near $1$ and on all of $(0, \infty)$.
 :::
 
@@ -87,7 +87,7 @@ Exchange $X$ and $Y$ and subtract. The terms $(Xf)(Yg) + (Xg)(Yf)$ appear in bot
 ::: solution exr:vff-s3-frame
 1. Write $X_i = A_i \mathbf{x}$. Each matrix $A_i$ is skew-symmetric and orthogonal, and $A_1 A_2 = A_3$, $A_2 A_3 = A_1$, $A_3 A_1 = A_2$, as you can check by multiplying. For a skew $A$, $\mathbf{x} \cdot A\mathbf{x} = 0$, so each $X_i$ is tangent to $S^3$, and it is smooth on $S^3$ by @prop:vff-restriction. Since $A_i$ is orthogonal, $\lVert X_i \rVert = \lVert \mathbf{x} \rVert = 1$. For $i \ne j$, $A_i\mathbf{x} \cdot A_j\mathbf{x} = -\mathbf{x} \cdot A_i A_j \mathbf{x}$, and $A_i A_j = \pm A_k$ is skew, so this is $0$. Three orthonormal vectors in the $3$-dimensional space $T_pS^3$ are a basis.
 2. $D(B\mathbf{x}) = B$ and $D(A\mathbf{x}) = A$, so @eq:vff-bracket-coordinates gives $B A\mathbf{x} - A B\mathbf{x}$.
-3. The transpose of $A_1 A_2 = A_3$ is $A_2 A_1 = -A_3$. So $[X_1, X_2] = (A_2 A_1 - A_1 A_2)\mathbf{x} = -2A_3\mathbf{x} = -2X_3$. In the same way $[X_2, X_3] = -2X_1$ and $[X_3, X_1] = -2X_2$. These are the rules of the quaternions $i$, $j$, $k$, and Chapter 12 meets them as left-invariant fields on $S^3$.
+3. The transpose of $A_1 A_2 = A_3$ is $A_2 A_1 = -A_3$. So $[X_1, X_2] = (A_2 A_1 - A_1 A_2)\mathbf{x} = -2A_3\mathbf{x} = -2X_3$. In the same way $[X_2, X_3] = -2X_1$ and $[X_3, X_1] = -2X_2$. Up to the factor $-1$, these are the rules $[i, j] = 2k$ of the quaternions $i$, $j$, $k$, and Chapter 12 meets them as left-invariant fields on $S^3$.
 :::
 
 ::: solution exr:vff-linear-growth

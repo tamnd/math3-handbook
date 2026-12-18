@@ -45,7 +45,7 @@ PATCH = grid(lambda u, v: sphere(math.radians(-95) + u, math.radians(25) + v), -
 IMG = np.array([[rotation([0, 0, 1], TT) @ q for q in row] for row in PATCH])
 S = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18)
 ALT = ("Two panels showing the same sphere. On the left, arrows run around five horizontal circles of the sphere, "
-       "with dots at the top and bottom poles. On the right, a small dark square on the sphere and a copy of it "
+       "with a dot at the top pole. On the right, a small dark square on the sphere and a copy of it "
        "turned around the vertical axis, joined by an arc of a horizontal circle.")
 
 

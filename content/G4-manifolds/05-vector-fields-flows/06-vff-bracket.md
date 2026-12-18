@@ -43,7 +43,7 @@ $$ [X, [Y, Z]] + [Y, [Z, X]] + [Z, [X, Y]] = 0 . $$ {#eq:vff-jacobi}
 $$ YZXh - YXZh - ZXYh + XZYh , \qquad ZXYh - ZYXh - XYZh + YXZh . $$
 Each of the six orders of $X$, $Y$, $Z$ appears twice, once with each sign, so the sum is $0$.
 3. Apply $[fX, gY]$ to $h$. By the product rule, $fX(gYh) = fg \, XYh + f \, (Xg) \, Yh$, and $gY(fXh) = gf \, YXh + g \, (Yf) \, Xh$. Subtract.
-4. By @lem:vff-related-functions twice, $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$. Subtract the same with the indices exchanged, and use @lem:vff-related-functions once more.
+4. By @lem:vff-related-functions twice, $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$. Subtract the same with $1$ and $2$ exchanged, and use @lem:vff-related-functions once more.
 :::
 
 Item 4 says, for a diffeomorphism, $F_*[X, Y] = [F_*X, F_*Y]$. So the bracket does not depend on a chart, although @eq:vff-bracket-coordinates uses one. Item 3 shows that the bracket is not linear over $C^\infty(M)$: the derivatives of $f$ and $g$ enter. A vector space with a bilinear product that is antisymmetric and obeys @eq:vff-jacobi is a Lie algebra. So $\mathfrak{X}(M)$ is a Lie algebra under the bracket, of infinite dimension when $\dim M \ge 1$.

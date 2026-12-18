@@ -12,7 +12,7 @@ Poincaré studied the curves of a field in the plane and on surfaces for their s
 
 ## Where it goes
 
-Chapter 6 treats $TM$ as a vector bundle, and a vector field as one of its sections. It asks when $n$ fields can be a basis at each point, as on $S^3$ in @exr:vff-s3-frame. Chapter 7 defines the Lie derivative of tensors by the formula @eq:vff-lie-derivative. Chapter 10 proves that each field on an even sphere has a zero. Chapter 11 proves the theorem of Frobenius: a family of fields that is closed under the bracket is tangent to a family of submanifolds, which extends @thm:vff-flow-box from one field to several. Chapter 12 finds the left-invariant fields of a Lie group, whose bracket is the Lie algebra, and the brackets of @prop:vff-rotation-brackets as those of $SO(3)$. N27 studies the long-time behaviour of flows, with the singular points of @sec:vff-canonical as its starting point.
+Chapter 6 treats $TM$ as a vector bundle, and a vector field as one of its sections. It asks when $n$ fields can be a basis at each point, as on $S^3$ in @exr:vff-s3-frame. Chapter 7 defines the Lie derivative of tensors by the formula @eq:vff-lie-derivative. Chapter 10 proves that each field on an even sphere has a zero. Chapter 11 proves the theorem of Frobenius: a family of fields that is closed under the bracket is tangent to a family of submanifolds, which extends @thm:vff-flow-box from one field to several. Chapter 12 finds the left-invariant fields of a Lie group, whose bracket is the Lie algebra, and the brackets of @prop:vff-rotation-brackets as those of $SO(3)$. N10 studies the long-time behaviour of flows, with the singular points of @sec:vff-canonical as its starting point.
 
 ## Other books
 
