@@ -4059,7 +4059,7 @@
     vi: liên hệ F
   forms:
     en: [related vector fields, related]
-    vi: [các trường vectơ liên hệ]
+    vi: [các trường vectơ liên hệ, liên hệ]
   home: G4/05-vector-fields-flows/05-vff-related
   prerequisites: [vector-field-on-manifold, differential-of-manifold-map]
 - id: pushforward-vector-field
