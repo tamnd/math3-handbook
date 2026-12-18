@@ -1894,3 +1894,148 @@
     vi: [hàm lõm loga, các hàm lõm loga]
   home: C4/02-convex-functions/07-cvxf-quasiconvex
   prerequisites: [quasiconvex-function, logarithm]
+- id: objective-function
+  term:
+    en: objective function
+    vi: hàm mục tiêu
+  forms:
+    en: [objective functions]
+    vi: [các hàm mục tiêu]
+  home: C4/03-optimality-kkt/01-kkt-problems
+  prerequisites: [function]
+- id: feasible-set
+  term:
+    en: feasible set
+    vi: tập chấp nhận được
+  forms:
+    en: [feasible sets, feasible point, feasible points, feasible region]
+    vi: [các tập chấp nhận được, điểm chấp nhận được, các điểm chấp nhận được, miền chấp nhận được]
+  home: C4/03-optimality-kkt/01-kkt-problems
+  prerequisites: [objective-function]
+- id: optimal-value
+  term:
+    en: optimal value
+    vi: giá trị tối ưu
+  forms:
+    en: [optimal values]
+    vi: [các giá trị tối ưu]
+  home: C4/03-optimality-kkt/01-kkt-problems
+  prerequisites: [feasible-set, infimum]
+- id: convex-optimization-problem
+  term:
+    en: convex optimization problem
+    vi: bài toán tối ưu lồi
+  forms:
+    en: [convex optimization problems, convex program, convex programs]
+    vi: [các bài toán tối ưu lồi, quy hoạch lồi, các quy hoạch lồi]
+  home: C4/03-optimality-kkt/01-kkt-problems
+  prerequisites: [feasible-set, convex-function-rn]
+- id: tangent-cone
+  term:
+    en: tangent cone
+    vi: nón tiếp tuyến
+  forms:
+    en: [tangent cones, tangent direction, tangent directions]
+    vi: [các nón tiếp tuyến, hướng tiếp tuyến, các hướng tiếp tuyến]
+  home: C4/03-optimality-kkt/03-kkt-convex-set
+  prerequisites: [convex-cone]
+  mathlib: tangentConeAt
+- id: normal-cone
+  term:
+    en: normal cone
+    vi: nón pháp tuyến
+  forms:
+    en: [normal cones]
+    vi: [các nón pháp tuyến]
+  home: C4/03-optimality-kkt/03-kkt-convex-set
+  prerequisites: [convex-cone, convex-set]
+- id: active-constraint
+  term:
+    en: active constraint
+    vi: ràng buộc tích cực
+  forms:
+    en: [active constraints, active set, active sets]
+    vi: [các ràng buộc tích cực, tập tích cực, các tập tích cực]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [feasible-set]
+- id: constraint-qualification
+  term:
+    en: constraint qualification
+    vi: điều kiện chính quy của ràng buộc
+  forms:
+    en: [constraint qualifications]
+    vi: [các điều kiện chính quy của ràng buộc]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [active-constraint, tangent-cone]
+- id: licq
+  term:
+    en: linear independence constraint qualification
+    vi: điều kiện chính quy độc lập tuyến tính
+  forms:
+    en: [LICQ]
+    vi: [LICQ]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [constraint-qualification, linear-independence]
+- id: mfcq
+  term:
+    en: Mangasarian-Fromovitz constraint qualification
+    vi: điều kiện chính quy Mangasarian-Fromovitz
+  forms:
+    en: [MFCQ, Mangasarian-Fromovitz condition]
+    vi: [MFCQ, điều kiện Mangasarian-Fromovitz]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [constraint-qualification]
+- id: complementary-slackness
+  term:
+    en: complementary slackness
+    vi: điều kiện bù
+  forms:
+    en: [complementary slackness condition, complementary slackness conditions]
+    vi: [các điều kiện bù]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [active-constraint, lagrange-multiplier]
+- id: kkt-point
+  term:
+    en: KKT point
+    vi: điểm KKT
+  forms:
+    en: [KKT points]
+    vi: [các điểm KKT]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [karush-kuhn-tucker-conditions, complementary-slackness]
+- id: fritz-john-conditions
+  term:
+    en: Fritz John conditions
+    vi: điều kiện Fritz John
+  forms:
+    en: [Fritz John condition]
+    vi: [các điều kiện Fritz John]
+  home: C4/03-optimality-kkt/04-kkt-theorem
+  prerequisites: [karush-kuhn-tucker-conditions]
+- id: critical-cone
+  term:
+    en: critical cone
+    vi: nón tới hạn
+  forms:
+    en: [critical cones]
+    vi: [các nón tới hạn]
+  home: C4/03-optimality-kkt/05-kkt-second-order
+  prerequisites: [kkt-point, tangent-cone]
+- id: slater-condition
+  term:
+    en: Slater's condition
+    vi: điều kiện Slater
+  forms:
+    en: [Slater condition, Slater point, Slater points]
+    vi: [điểm Slater, các điểm Slater]
+  home: C4/03-optimality-kkt/06-kkt-convex
+  prerequisites: [convex-optimization-problem]
+- id: water-filling
+  term:
+    en: water-filling
+    vi: rót nước
+  forms:
+    en: [water filling]
+    vi: [phương pháp rót nước]
+  home: C4/03-optimality-kkt/07-kkt-worked
+  prerequisites: [kkt-point]

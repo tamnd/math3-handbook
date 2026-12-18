@@ -1,0 +1,12 @@
+key: markowitz1952
+type: article
+authors: [Harry Markowitz]
+title: Portfolio selection
+journal: The Journal of Finance
+volume: 7
+number: 1
+year: 1952
+pages: 77-91
+doi: 10.1111/j.1540-6261.1952.tb01525.x
+open: false
+note: Proposes to choose a portfolio by its expected return and the variance of its return, and draws the efficient combinations of the two for three securities.

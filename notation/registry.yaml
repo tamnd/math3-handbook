@@ -4342,6 +4342,9 @@ symbols:
     meaning: the hom-set of a category C, the set of its morphisms from X to Y, as C(X, Y)
     concept: hom-set
     volume: F6
+    local:
+      - scope: C4
+        meaning: the critical cone C(x, lambda) of a KKT point x with the multipliers lambda
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -4837,3 +4840,24 @@ symbols:
     meaning: the atomic part of a measure on \mathbb{R}
     concept: lebesgue-decomposition
     volume: N6
+  # C4 Optimization, Chapter 3
+  - latex: 'p^*'
+    meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
+    concept: optimal-value
+    volume: C4
+  - latex: 'T_C(.)'
+    meaning: the tangent cone of a set C at a point x
+    concept: tangent-cone
+    volume: C4
+  - latex: 'N_C(.)'
+    meaning: the normal cone of a convex set C at a point x
+    concept: normal-cone
+    volume: C4
+  - latex: '\mathcal{A}(.)'
+    meaning: the active set of a feasible point x, the indices i with g_i(x) = 0
+    concept: active-constraint
+    volume: C4
+  - latex: '\mathcal{L}(.)'
+    meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
+    concept: lagrange-function
+    volume: C4

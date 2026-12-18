@@ -1,0 +1,8 @@
+key: slater1950
+type: report
+authors: [Morton Slater]
+title: "Lagrange multipliers revisited: a contribution to non-linear programming"
+publisher: Cowles Commission for Research in Economics
+year: 1950
+open: false
+note: Cowles Commission Discussion Paper, Mathematics 403. Proves the saddle point theorem of Kuhn and Tucker for convex constraints under the condition that some point satisfies all of them strictly, the condition now named after Slater.

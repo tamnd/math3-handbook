@@ -1,0 +1,12 @@
+key: mangasarian1967
+type: article
+authors: [Olvi L. Mangasarian, Stan Fromovitz]
+title: The Fritz John necessary optimality conditions in the presence of equality and inequality constraints
+journal: Journal of Mathematical Analysis and Applications
+volume: 17
+number: 1
+year: 1967
+pages: 37-47
+doi: 10.1016/0022-247X(67)90163-1
+open: false
+note: Extends the conditions of Fritz John to equality constraints, and gives the condition on the constraints, now named after the two authors, under which the multiplier of the objective is not zero.

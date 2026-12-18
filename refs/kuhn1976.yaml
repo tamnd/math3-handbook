@@ -1,0 +1,11 @@
+key: kuhn1976
+type: incollection
+authors: [Harold W. Kuhn]
+title: "Nonlinear programming: a historical view"
+booktitle: Nonlinear Programming, SIAM-AMS Proceedings 9
+publisher: American Mathematical Society
+address: Providence
+year: 1976
+pages: 1-26
+open: false
+note: Kuhn's own account of the theorem of Kuhn and Tucker. Tells how the thesis of Karush of 1939 and the paper of Fritz John of 1948 came to light, and traces the conditions back to Lagrange.
