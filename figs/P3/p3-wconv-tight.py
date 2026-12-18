@@ -34,7 +34,7 @@ ALT = ("Two panels of bell curves. (a) Nine bell curves of different centres and
 def tight(a, b):
     a.axes(-6, 6, 0, 0.85, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.4, 0.8], origin=(-6, 0),
            over=0.6)
-    a.region([(-A, 0), (-A, 0.85), (A, 0.85), (A, 0)], color="series2", k=0.12)
+    a.region([(-A, 0), (-A, 0.85), (A, 0.85), (A, 0)], color="series2")
     for m, s in LAWS:
         a.function(dens(m, s), -6, 6, n=300, color="series1", width=0.5)
     a.label((A, 0.85), r"K", pos="right", size="footnotesize")

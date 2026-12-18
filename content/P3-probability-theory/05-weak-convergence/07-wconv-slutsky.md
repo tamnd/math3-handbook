@@ -30,9 +30,9 @@ $$ X_n + Y_n \Rightarrow X + c, \qquad X_n Y_n \Rightarrow c X, \qquad X_n / Y_n
 :::
 
 ::: proof
-We use form (2) of @thm:wconv-portmanteau on $\mathbb{R}^2$ with the Euclidean metric. Let $f$ be bounded by $M$ and Lipschitz with the constant $K$. Then
-$$ \big| \mathbb{E}[f(X_n, Y_n)] - \mathbb{E}[f(X_n, c)] \big| \le \mathbb{E}\big[\min(2M, K |Y_n - c|)\big] \le K \varepsilon + 2M \, \mathbb{P}(|Y_n - c| > \varepsilon) $$
-for each $\varepsilon > 0$. The last term tends to $0$. The function $x \mapsto f(x, c)$ is bounded and continuous on $\mathbb{R}$, so $\mathbb{E}[f(X_n, c)] \to \mathbb{E}[f(X, c)]$. Together, $\limsup_n |\mathbb{E}[f(X_n, Y_n)] - \mathbb{E}[f(X, c)]| \le K \varepsilon$ for each $\varepsilon > 0$, so the limit is $0$.
+We use form (2) of @thm:wconv-portmanteau on $\mathbb{R}^2$ with the Euclidean metric. Let $f$ be bounded by $M$ and Lipschitz with the constant $C$. Then
+$$ \big| \mathbb{E}[f(X_n, Y_n)] - \mathbb{E}[f(X_n, c)] \big| \le \mathbb{E}\big[\min(2M, C |Y_n - c|)\big] \le C \varepsilon + 2M \, \mathbb{P}(|Y_n - c| > \varepsilon) $$
+for each $\varepsilon > 0$. The last term tends to $0$. The function $x \mapsto f(x, c)$ is bounded and continuous on $\mathbb{R}$, so $\mathbb{E}[f(X_n, c)] \to \mathbb{E}[f(X, c)]$. Together, $\limsup_n |\mathbb{E}[f(X_n, Y_n)] - \mathbb{E}[f(X, c)]| \le C \varepsilon$ for each $\varepsilon > 0$, so the limit is $0$.
 
 The three limits @eq:wconv-slutsky follow from @thm:wconv-mapping, as in @ex:wconv-quotient. For the quotient, the line $\{y = 0\}$ has the mass $0$ under the law of $(X, c)$ when $c \ne 0$.
 :::
@@ -42,7 +42,7 @@ The lemma needs a constant limit. If $Y_n \Rightarrow Y$ for a random $Y$, the p
 ::: example ex:wconv-t-general (The t statistic for any law with a variance)
 Let $X_1, X_2, \ldots$ be i.i.d. with the mean $\mu$ and the variance $\sigma^2 \in (0, \infty)$, with no other condition on the law. Then $\sqrt{n}(\bar X_n - \mu)/\sigma \Rightarrow Z$ by @thm:clt. The sample variance is
 $$ s_n^2 = \frac{n}{n-1} \Big( \frac{1}{n} \sum_{i=1}^n X_i^2 - \bar X_n^2 \Big) , $$
-and by the strong law (@thm:slaw-kolmogorov) the two averages tend almost surely to $\sigma^2 + \mu^2$ and $\mu$. So $s_n \to \sigma$ almost surely, and in probability. By @thm:wconv-slutsky with $Y_n = s_n / \sigma$,
+and by the strong law (@prop:slaw-iid-truncation) the two averages tend almost surely to $\sigma^2 + \mu^2$ and $\mu$. So $s_n \to \sigma$ almost surely, and in probability. By @thm:wconv-slutsky with $Y_n = s_n / \sigma$,
 $$ \frac{\sqrt{n} \, (\bar X_n - \mu)}{s_n} \Rightarrow Z . $$
 This is why the interval $\bar X_n \pm 1.96 \, s_n / \sqrt{n}$ covers $\mu$ with a probability that tends to $0.95$ for each law with a finite variance.
 :::
@@ -131,10 +131,10 @@ On $\mathbb{R}$, take for $A$ the half lines $(-\infty, x]$. Then the condition 
 ::: proof
 We prove that $L(F_n, F) \to 0$ implies $\mu_n \Rightarrow \mu$. Let $x$ be a continuity point of $F$ and let $\varepsilon > 0$. For all large $n$, $L(F_n, F) < \varepsilon$, so $F(x - \varepsilon) - \varepsilon \le F_n(x) \le F(x + \varepsilon) + \varepsilon$. Hence
 $$ F(x - \varepsilon) - \varepsilon \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) + \varepsilon . $$
-Let $\varepsilon \to 0$. Since $F$ is continuous at $x$, $F_n(x) \to F(x)$, and $\mu_n \Rightarrow \mu$ by @prop:wconv-cdf. The converse and the metric axioms for $L$ are @exr:wconv-levy-metric. For parts 2 and 3 see Section 6 of the second edition (1999) of Billingsley's book [@billingsley1968].
+Let $\varepsilon \to 0$. Since $F$ is continuous at $x$, $F_n(x) \to F(x)$, and $\mu_n \Rightarrow \mu$ by @prop:wconv-cdf. The converse and the metric axioms for $L$ are @exr:wconv-levy-metric. For parts 2 and 3 see Section 6 of the second edition of Billingsley's book [@billingsley1999].
 :::
 
-The metric $\pi$ turns weak convergence into convergence in a metric space. Then the compact sets of laws are the closed tight sets, by @thm:wconv-prokhorov, and the tools of metric spaces apply. Mathlib builds the space of laws with this metric.
+The metric $\pi$ turns weak convergence into convergence in a metric space. Then the compact sets of laws are the closed tight sets, by @thm:wconv-prokhorov, and the tools of metric spaces apply. Mathlib defines this metric on a copy of the space of laws, and proves that on a separable space its topology is the topology of weak convergence.
 
 ## The t statistic and the delta method in statistics {#sec:wconv-link-p2 link=P2}
 

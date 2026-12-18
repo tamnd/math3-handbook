@@ -13,7 +13,7 @@ A family $\Pi$ of laws on a metric space $S$ is **tight** if for each $\varepsil
 On $\mathbb{R}$ the compact sets lie inside intervals $[-a, a]$, so a family is tight if and only if $\sup_{\mu \in \Pi} \mu(\mathbb{R} \setminus [-a, a]) \to 0$ as $a \to \infty$.
 
 ::: example ex:wconv-tight-normals (Normal laws with bounded parameters)
-Let $\Pi$ be the family of normal laws $N(m, s^2)$ with $|m| \le 1$ and $0 < s \le 1.5$. Take $\varepsilon = 0.05$ and $a = 1 + 1.5 \cdot 1.96 = 3.94$. If $X$ has the law $N(m, s^2)$, then $|X| > a$ implies $|X - m| > 1.5 \cdot 1.96$, and this has the probability at most $0.05$. So $K = [-a, a]$ holds $1 - \varepsilon$ of each law in $\Pi$. For the nine laws with $m \in \{-1, 0, 1\}$ and $s \in \{0.5, 1, 1.5\}$ the largest mass outside $K$ is $0.0255$, for $m = \pm 1$ and $s = 1.5$.
+Let $\Pi$ be the family of normal laws $N(m, s^2)$ with $|m| \le 1$ and $0 < s \le 1.5$. Take $\varepsilon = 0.05$ and $a = 1 + 1.5 \cdot 1.96 = 3.94$. If $X$ has the law $N(m, s^2)$, then $|X| > a$ implies $|X - m| > 1.5 \cdot 1.96$, and this has a probability less than $0.05$. So $K = [-a, a]$ holds more than $1 - \varepsilon$ of each law in $\Pi$. For the nine laws with $m \in \{-1, 0, 1\}$ and $s \in \{0.5, 1, 1.5\}$ the largest mass outside $K$ is $0.0255$, for $m = \pm 1$ and $s = 1.5$.
 
 The laws $N(n, 1)$, $n \ge 0$, form a family that is not tight. For each $a$, the law $N(n, 1)$ with $n > a + 2$ gives $[-a, a]$ less than $\Phi(-2) = 0.0228$.
 :::
@@ -38,7 +38,7 @@ So $G(-\infty) \le \varepsilon$ and $G(\infty) \ge 1 - \varepsilon$ for each $\v
 For the second claim, suppose that $\mu_n \not\Rightarrow \mu$. Then there are $f \in C_b(\mathbb{R})$, $\delta > 0$ and a subsequence with $|\int f \, d\mu_{n_k} - \int f \, d\mu| \ge \delta$ for all $k$. This subsequence is tight, so by the first claim it has a further subsequence that converges weakly, and by the hypothesis the limit is $\mu$. This contradicts the bound $\delta$.
 :::
 
-The second claim is the usual way to prove weak convergence: show tightness, and identify the limit of each convergent subsequence. Chapter 6 identifies the limit through characteristic functions, and the central limit theorem of Chapter 7 is proved in this way.
+The second claim is the usual way to prove weak convergence: show tightness, and identify the limit of each convergent subsequence. Chapter 6 identifies the limit through characteristic functions, and the Lindeberg-Feller theorem of Chapter 7 is proved in this way.
 
 ## Prokhorov's theorem
 
@@ -51,7 +51,7 @@ Let $\Pi$ be a family of laws on a metric space $S$.
 2. If $S$ is a Polish space and $\Pi$ is relatively compact, then $\Pi$ is tight.
 :::
 
-We prove the first part in three steps: a compact space, the embedding into a compact space, and the transfer back. The tool for the compact space is the Riesz representation theorem of N6 (@thm:rmk-riesz): a positive linear functional $\Lambda$ on $C(K)$, for a compact metric space $K$, is $\Lambda f = \int f \, d\mu$ for a unique finite Borel measure $\mu$.
+We prove the first part in three steps: a compact space, the embedding into a compact space, and the transfer back. The tool for the compact space is the Riesz representation theorem of N6 (@thm:rmk-riesz). It says that a positive linear functional $\Lambda$ on $C(K)$, for a compact metric space $K$, is $\Lambda f = \int f \, d\mu$ for a unique finite Borel measure $\mu$.
 
 ::: proof
 Part 1, Step 1: a compact space. Let $K$ be a compact metric space and $\nu_n$ laws on $K$. By the Stone-Weierstrass theorem of N3, $C(K)$ is separable (@cor:sw-separable). Let $f_1, f_2, \ldots$ be dense in $C(K)$. The numbers $\int f_j \, d\nu_n$ are bounded by $\lVert f_j \rVert_\infty$. As in the proof of @thm:wconv-helly, a diagonal subsequence $\nu_{n_k}$ has $\int f_j \, d\nu_{n_k}$ convergent for every $j$. For $f \in C(K)$ and $\varepsilon > 0$, choose $j$ with $\lVert f - f_j \rVert_\infty < \varepsilon$. Then the numbers $\int f \, d\nu_{n_k}$ differ from a convergent sequence by at most $\varepsilon$. So they form a Cauchy sequence, and
@@ -72,11 +72,11 @@ Part 2. Let $x_1, x_2, \ldots$ be dense in $S$, and for $m, k \ge 1$ let $G_{m,k
 $$ \mu(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k_j}) \le 1 - \delta . $$
 This contradicts $\mu(G_{m,k}) \to 1$ as $k \to \infty$.
 
-Now let $\varepsilon > 0$. For each $m$ choose $k_m$ with $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ for all $\mu \in \Pi$, and let $K$ be the closure of $\bigcap_m G_{m,k_m}$. For each $m$ the set $K$ is covered by $k_m$ closed balls of the radius $1/m$, so $K$ is totally bounded. It is closed in the complete space $S$, so it is complete, and hence compact. For each $\mu \in \Pi$,
+Now let $\varepsilon > 0$. For each $m$ choose $k_m$ with $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ for all $\mu \in \Pi$, and let $K$ be the closure of $\bigcap_m G_{m,k_m}$. For each $m$ the set $K$ is covered by $k_m$ closed balls of the radius $1/m$, so $K$ is totally bounded. Choose a complete metric for $S$; weak convergence and compactness depend only on the topology. Then $K$ is closed in the complete space $S$, so it is complete, and hence compact. For each $\mu \in \Pi$,
 $$ \mu(S \setminus K) \le \sum_m \mu(S \setminus G_{m,k_m}) < \sum_m \varepsilon 2^{-m} = \varepsilon . $$
 :::
 
-A family with one member is relatively compact, so Part 2 gives a fact of its own: each law on a Polish space is tight. For a law on $\mathbb{R}$ this is clear, but for a law on $C[0, 1]$ it says that a random continuous function lies, up to the probability $\varepsilon$, in a compact set of functions. By the theorem of Arzelà and Ascoli of N3, such a set is a set of equicontinuous functions. P4 uses this to prove that random walks, scaled in time and space, converge in law to Brownian motion.
+A family with one member is relatively compact, so Part 2 gives a fact of its own: each law on a Polish space is tight. For a law on $\mathbb{R}$ this is clear, but for a law on $C[0, 1]$ it says that a random continuous function lies, up to the probability $\varepsilon$, in a compact set of functions. By the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli), such a set is a set of equicontinuous functions. P4 uses this to prove that random walks, scaled in time and space, converge in law to Brownian motion.
 
 ::: pitfall pit:wconv-relatively-compact (The limit may leave the family)
 The normal laws $N(0, 1/n)$ form a tight family, and they converge weakly to $\delta_0$, which is not a normal law. Relative compactness allows limits outside $\Pi$. A family is compact only if it also contains the limits, as the family of all laws on a compact metric space does by Step 1.

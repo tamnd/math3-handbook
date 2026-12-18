@@ -43,7 +43,7 @@ for n in NS:
 assert GAPS[0] > GAPS[1] > GAPS[2]
 
 ALT = ("Three panels over u from 0 to 1, each with a rising staircase and a dashed S-shaped curve from about -2.6 "
-       "to 2.6. For n = 5 the staircase has six coarse steps. For n = 20 and n = 100 the steps get finer and hug "
+       "to 2.6. For n = 5 the staircase has five coarse steps. For n = 20 and n = 100 the steps get finer and hug "
        "the dashed curve.")
 
 

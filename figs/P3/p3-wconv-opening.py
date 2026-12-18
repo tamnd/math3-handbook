@@ -34,7 +34,7 @@ for n in NS:
     GAPS.append(max(abs(q / h - phi(x)) for x, q in atoms))
 assert GAPS[0] > GAPS[1] > GAPS[2]
 
-ALT = ("Three histograms over -3.5 to 3.5 with a dashed bell curve. For n = 5 there are six wide bars that are "
+ALT = ("Three histograms over -3.5 to 3.5 with a dashed bell curve. For n = 5 there are five wide bars that are "
        "skewed and fit the curve badly. For n = 20 the bars are narrower and closer. For n = 100 the narrow bars "
        "almost follow the curve.")
 

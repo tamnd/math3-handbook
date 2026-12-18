@@ -26,7 +26,7 @@ Suppose that a subsequence of $\delta_n$ converges weakly to a law $\mu$ with th
 
 ## The selection theorem
 
-The limit in @ex:wconv-escape exists at each point, but it is not a distribution function. Call a function $G : \mathbb{R} \to [0, 1]$ a *defective distribution function* if it is nondecreasing and right continuous. It is the distribution function $G(x) = \nu((-\infty, x])$ of a measure $\nu$ with the total mass $\nu(\mathbb{R}) = G(\infty) - G(-\infty) \le 1$, where $G(\pm\infty)$ are the limits at $\pm\infty$. The mass $1 - \nu(\mathbb{R})$ is the mass that has escaped.
+The limit in @ex:wconv-escape exists at each point, but it is not a distribution function. Call a function $G : \mathbb{R} \to [0, 1]$ a *defective distribution function* if it is nondecreasing and right continuous. It has the form $G(x) = G(-\infty) + \nu((-\infty, x])$ for a measure $\nu$, that is $\nu((a, b]) = G(b) - G(a)$, with the total mass $\nu(\mathbb{R}) = G(\infty) - G(-\infty) \le 1$, where $G(\pm\infty)$ are the limits at $\pm\infty$. The mass $1 - \nu(\mathbb{R})$ is the mass that has escaped.
 
 **Helly's selection theorem** says that every sequence of distribution functions has a subsequence that converges to such a function.
 
@@ -48,7 +48,7 @@ $$ \liminf_k F_{n_k}(x) \ge \lim_k F_{n_k}(r) = H(r) \ge G(y) > G(x) - \varepsil
 Since $\varepsilon$ was arbitrary, $F_{n_k}(x) \to G(x)$.
 :::
 
-The choice of $n_k$ in Step 1 is the diagonal argument. It is the same argument as in the proof of the theorem of Arzelà and Ascoli in N3. Here the monotonicity of each $F_n$ replaces the equicontinuity, and it passes the convergence from the rationals to all continuity points.
+The choice of $n_k$ in Step 1 is the diagonal argument. It is the same argument as in the proof of the theorem of Arzelà and Ascoli in N3 (@thm:asc-arzela-ascoli). Here the monotonicity of each $F_n$ replaces the equicontinuity, and it passes the convergence from the rationals to all continuity points.
 
 ::: example ex:wconv-helly-sine (Centres that wander)
 Let $\mu_n = N(m_n, 1)$ with $m_n = 2 \sin n$. The centres $m_n$ fill the interval $[-2, 2]$ densely, so $F_n(x) = \Phi(x - m_n)$ has no limit. The figure program picks $n_1 = 1$ and then each next $n$ whose distance $2 - m_n$ to $2$ is less than half the distance for the one before. It finds $n_k = 1, 8, 33, 366, 15609$ for the first five, with $m_8 = 1.97872$ and $m_{33} = 1.99982$. Along the full such subsequence, $F_{n_k}(x) \to \Phi(x - 2)$ at each $x$. Here the limit is a distribution function, since the centres stay bounded.

@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:wconv-prokhorov
 1. Yes for $\lambda \le 5$: by Markov's inequality, $\mathbb{P}(N > a) \le \lambda / a \le 5/a$ for a Poisson variable $N$ with the mean $\lambda$. No for all $\lambda$: by Chebyshev's inequality, for $\lambda > a$, $\mathbb{P}(N \le a) \le \mathbb{P}(|N - \lambda| \ge \lambda - a) \le \lambda / (\lambda - a)^2$, which tends to $0$ as $\lambda \to \infty$. So no interval $[-a, a]$ holds most of the mass of all the laws.
 2. By Chebyshev's inequality, $\mathbb{P}(|X_n| > a) \le \mathbb{E}[X_n^2]/a^2 \le C/a^2$ with $C = \sup_n \mathbb{E}[X_n^2]$, and this tends to $0$ as $a \to \infty$ uniformly in $n$.
-3. The closed set form of the portmanteau theorem is used in the compact space $Q$, so the set $\iota(F \cap K_m)$ must be closed in $Q$. The image of a compact set is compact, hence closed. The image $\iota(F)$ of a closed set is closed only in $\iota(S)$, which need not be closed in $Q$.
+3. The closed set form of the portmanteau theorem is used in the compact space $Q$, so the set $\iota(F \cap K_m)$ must be closed in $Q$. The image of a compact set is compact, hence closed. The image $\iota(F \cap S_0)$ is closed only in $\iota(S_0)$, which need not be closed in $Q$.
 :::
 
 ::: answer chk:wconv-skorokhod
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:wconv-slutsky
 1. $X_n Y_n + Y_n \Rightarrow Z + 1$, the normal law $N(1, 1)$, by @thm:wconv-slutsky with $Y_n \to 1$.
-2. The Kolmogorov distance is $1$, reached at $x = 0$ and all $x \in [0, 0.3)$. The Lévy distance is $0.3$, as computed after @def:wconv-levy-distance.
+2. The Kolmogorov distance is $1$, reached at each $x \in [0, 0.3)$. The Lévy distance is $0.3$, as computed after @def:wconv-levy-distance.
 3. The law $\delta_c$ is concentrated at one point, and convergence in law to a constant implies convergence in probability by @thm:pexp-modes, part 6. With form (4) of @thm:wconv-portmanteau: $\liminf_n \mathbb{P}(|Y_n - c| < \varepsilon) \ge \delta_c((c - \varepsilon, c + \varepsilon)) = 1$.
 :::
 
@@ -147,7 +147,7 @@ The Go test `TestDistances` of `examples/P3/weakconv` prints:
 
 At $n = 10^4$ the products are $\sqrt{n} \, K_n = 0.8421$ and $\sqrt{n} \, L_n = 0.6020$. For $p = 0.1$, $\rho = pq(p^2 + q^2) = 0.0738$ and $\sigma^3 = (0.09)^{3/2} = 0.027$, so the Berry-Esseen bound is $0.4748 \cdot 2.733 / \sqrt{n} = 1.298/\sqrt{n}$. The true distance is about $65\%$ of the bound.
 
-The products for $p = 0.5$, $0.3$ and $0.1$ are $0.3989$, $0.4933$ and $0.8421$. They grow as $p$ moves away from $\frac12$, since the jumps of the size about $\phi(0)/\sqrt{npq}$ get larger and the law gets more skewed. All three agree to four digits with $\phi(0) (3 + q - p) / (6\sqrt{pq})$. The part $\phi(0)/(2\sqrt{pq})$ is half of the central jump, and the part $\phi(0)(q - p)/(6\sqrt{pq})$ comes from the skewness. The ratio $L_n / K_n$ is close to $0.715$ in all three cases.
+The products for $p = 0.5$, $0.3$ and $0.1$ are $0.3989$, $0.4933$ and $0.8421$. They grow as $p$ moves away from $\frac12$, since the jumps of the size about $\phi(0)/\sqrt{npq}$ get larger and the law gets more skewed. All three agree to within $0.0001$ with $\phi(0) (3 + q - p) / (6\sqrt{pq})$, where $\phi(0) = 1/\sqrt{2\pi}$ is the standard normal density at $0$. The part $\phi(0)/(2\sqrt{pq})$ is half of the central jump, and the part $\phi(0)(q - p)/(6\sqrt{pq})$ comes from the skewness. The ratio $L_n / K_n$ is close to $0.715$ in all three cases.
 :::
 
 ::: solution exr:wconv-lean

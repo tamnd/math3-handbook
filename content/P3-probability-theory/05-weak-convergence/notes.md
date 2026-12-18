@@ -14,7 +14,7 @@ Chapter 6 proves Lévy's continuity theorem: laws converge weakly if and only if
 
 ## Further reading
 
-Patrick Billingsley (1999), the second edition of [@billingsley1968], proves all the results of this chapter on metric spaces, with Skorokhod's representation and the Lévy-Prokhorov metric in Section 6. Rick Durrett (2019) treats weak convergence on the line, Helly's theorem, tightness and the Lévy distance [@durrett2019, Section 3.2]. Billingsley (1995) gives the same results on the line, with Skorokhod's representation by quantiles [@billingsley1995, Section 25].
+The second edition of Billingsley's book proves all the results of this chapter on metric spaces, with Skorokhod's representation and the Lévy-Prokhorov metric in Section 6 [@billingsley1999]. Rick Durrett (2019) treats weak convergence on the line, Helly's theorem, tightness and the Lévy distance [@durrett2019, Section 3.2]. Billingsley (1995) gives the same results on the line, with Skorokhod's representation by quantiles [@billingsley1995, Section 25].
 
 ## Lean
 

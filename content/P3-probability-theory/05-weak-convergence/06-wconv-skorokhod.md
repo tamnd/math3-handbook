@@ -44,7 +44,7 @@ On a general space there is no quantile function, but the result still holds. Th
 Let $S$ be a Polish space, and let $\mu_n \Rightarrow \mu$ be laws on $S$. There are a probability space and random elements $X_n$ and $X$ of $S$ on it, such that $X_n$ has the law $\mu_n$, $X$ has the law $\mu$, and $X_n \to X$ almost surely.
 :::
 
-We do not prove the general case here. The proof splits $S$ into small sets that are continuity sets of $\mu$, and uses one uniform variable to choose the sets for all $n$ at once, as the quantile transform does on the line. Billingsley gives it in Section 6 of the second edition (1999) of his book [@billingsley1968]. On the line, @prop:wconv-skorokhod-real is all that we need.
+We do not prove the general case here. The proof splits $S$ into small sets that are continuity sets of $\mu$, and uses one uniform variable to choose the sets for all $n$ at once, as the quantile transform does on the line. Billingsley gives it in Section 6 of the second edition of his book [@billingsley1999]. On the line, @prop:wconv-skorokhod-real is all that we need.
 
 ## Uses
 
@@ -66,7 +66,7 @@ Take $Y_n \to Y$ almost surely as in @prop:wconv-skorokhod-real. The family $(Y_
 :::
 
 ::: example ex:wconv-mean-abs (The mean absolute value of a standardized count)
-For the standardized binomial count with $p = 0.3$, $\mathbb{E}[X_n^2] = 1$ for all $n$. A family bounded in $L^2$ is uniformly integrable by @prop:pexp-bounded-lp-ui, and so is $(|X_n|)$. By @prop:wconv-ui-means, $\mathbb{E}|X_n| \to \mathbb{E}|Z| = \sqrt{2/\pi} = 0.7979$. The Go program gives $0.7733$, $0.7954$ and $0.7976$ for $n = 10$, $100$ and $1000$.
+For the standardized binomial count with $p = 0.3$, $\mathbb{E}[X_n^2] = 1$ for all $n$. A family bounded in $L^2$ is uniformly integrable by @prop:pexp-bounded-lp-ui, and so is $(|X_n|)$. By @thm:wconv-mapping, $|X_n| \Rightarrow |Z|$. By @prop:wconv-ui-means, $\mathbb{E}|X_n| \to \mathbb{E}|Z| = \sqrt{2/\pi} = 0.7979$. The Go program gives $0.7733$, $0.7954$ and $0.7976$ for $n = 10$, $100$ and $1000$.
 
 Without uniform integrability the means can go wrong. Let $X_n = n$ with the probability $1/n$ and $X_n = 0$ otherwise. Then $X_n \Rightarrow 0$, but $\mathbb{E}[X_n] = 1$ for all $n$. The inequality @eq:wconv-fatou is strict here: $0 < 1$.
 :::

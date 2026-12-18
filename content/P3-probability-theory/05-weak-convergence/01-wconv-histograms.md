@@ -68,7 +68,7 @@ and the same holds for $\mu$. As $n \to \infty$ the right side tends to $\vareps
 So all the results of P1 on convergence in distribution hold for weak convergence on the line, and the reverse. The central limit theorem (@thm:clt) is a statement on weak convergence. In P1, @prop:clt-polya showed that the convergence of $F_n$ is uniform when $F$ is continuous. The size of this uniform gap, the Kolmogorov distance, comes back in @sec:wconv-slutsky.
 
 ::: pitfall pit:wconv-densities (Weak convergence says nothing about sets of measure zero)
-Weak convergence allows the laws $\mu_n$ to give mass to sets that $\mu$ ignores, as @prop:wconv-lattice shows. Each $\mu_n$ may be discrete while $\mu$ has a density, or the reverse: the uniform laws on $\{1/n, 2/n, \ldots, 1\}$ converge weakly to the uniform law on $[0, 1]$. Densities need not converge either, as P1 noted in @pit:clt-no-density.
+Weak convergence allows the laws $\mu_n$ to give mass to sets that $\mu$ ignores, as @prop:wconv-lattice shows. Each $\mu_n$ may be discrete while $\mu$ has a density: the uniform laws on $\{1/n, 2/n, \ldots, 1\}$ converge weakly to the uniform law on $[0, 1]$. The reverse also occurs: the uniform laws on $[0, 1/n]$ converge weakly to $\delta_0$. Densities need not converge either, as P1 noted in @pit:clt-no-density.
 :::
 
 ::: check chk:wconv-histograms

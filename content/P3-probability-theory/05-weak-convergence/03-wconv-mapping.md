@@ -14,7 +14,7 @@ Let $X_n$ be the standardized binomial count with $p = 0.3$, and $Z$ standard no
 | $\mathbb{P}(X_n^2 \le 1)$ | $0.7004$ | $0.6740$ | $0.6830$ | $0.6827$ |
 | $\mathbb{P}(X_n^2 \le 3.8415)$ | $0.9244$ | $0.9372$ | $0.9509$ | $0.9500$ |
 
-The number $3.8415 = 1.96^2$ is the point where the chi-squared law has the upper tail $0.05$. A test that rejects when $X_n^2 > 3.8415$ has a level close to $0.05$ for large $n$, and $0.0756$ for $n = 10$.
+The number $3.8415 \approx 1.96^2$ is the point where the chi-squared law has the upper tail $0.05$. A test that rejects when $X_n^2 > 3.8415$ has a level close to $0.05$ for large $n$, and $0.0756$ for $n = 10$.
 :::
 
 ::: figure fig:wconv-mapping {fig=p3-wconv-mapping width=1.0 panels=2}

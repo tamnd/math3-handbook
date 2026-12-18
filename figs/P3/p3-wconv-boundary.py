@@ -31,8 +31,9 @@ def boundary(a, b):
     a.point((0, 0), color="ink", r=2.4)
     a.label((0, -0.05), r"\delta_0", pos="below left", size="footnotesize")
     a.caption = r"atoms at $1/n$"
-    b.axes(0, 8.6, 0, 1.2, xlabel="n", ylabel="", xticks=[2, 4, 6, 8], yticks=[0.5, 1], origin=(0, 0), over=0.5)
-    b.line((0, 0), (8.6, 0), color="ink", dash="dashed")
+    b.axes(0, 8.6, -0.2, 1.2, xlabel="n", ylabel="", xticks=[2, 4, 6, 8], yticks=[0, 0.5, 1], origin=(0, -0.2),
+           over=0.5)
+    b.segment((0, 0), (8.6, 0), color="ink", dash="dashed")
     for n, f in zip(NS, F):
         b.point((n, 1), color="series2", r=1.6)
         b.point((n, f), color="series1", r=1.4, hollow=True)

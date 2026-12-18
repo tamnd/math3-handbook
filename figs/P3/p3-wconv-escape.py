@@ -33,5 +33,5 @@ def escape(a, b):
     a.caption = r"$\delta_n$, $n = 1, 2, 4$"
     for n, w in zip((1, 10, 100), (0.5, 0.65, 0.8)):
         b.function(Fn(n), -6, 6, n=200, color="series1", width=w)
-    b.line((-6, 0.5), (6, 0.5), color="series2", dash="dashed")
+    b.segment((-6, 0.5), (6, 0.5), color="series2", dash="dashed")
     b.caption = r"$N(0, n)$, $n = 1, 10, 100$"

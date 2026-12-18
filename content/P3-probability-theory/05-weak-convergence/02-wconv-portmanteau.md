@@ -14,7 +14,7 @@ $$ \lim_{s \to 0} \mu_s(F) = \tfrac12 < 1 = \delta_0(F) , \qquad \lim_{s \to 0} 
 :::
 
 ::: figure fig:wconv-portmanteau {fig=p3-wconv-portmanteau width=1.0 panels=2}
-The densities of $N(0, s^2)$ for $s = 0.5$, $0.2$ and $0.08$, clipped at the height $2$, and the point mass $\delta_0$ of the limit at $0$. (a) The closed set $F = [0, 1]$ contains $0$: its mass jumps up in the limit. (b) The open set $G = (0, 1)$ misses $0$: its mass drops in the limit.
+The densities of $N(0, s^2)$ for $s = 0.5$, $0.2$ and $0.08$, clipped at the height $2$. The limit $\delta_0$ sits at $0$. (a) The closed set $F = [0, 1]$, with filled end points, contains $0$: its mass jumps up in the limit. (b) The open set $G = (0, 1)$, with hollow end points, misses $0$: its mass drops in the limit.
 :::
 
 ::: example ex:wconv-point-masses (Point masses that move)
