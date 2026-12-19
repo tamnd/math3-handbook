@@ -1,0 +1,13 @@
+key: statman1979
+type: article
+authors: [Richard Statman]
+last_names: [Statman]
+title: Intuitionistic propositional logic is polynomial-space complete
+venue: Theoretical Computer Science
+volume: 9
+issue: 1
+pages: 67-72
+year: 1979
+doi: 10.1016/0304-3975(79)90006-9
+open: false
+note: Proves that deciding whether a formula of intuitionistic propositional logic is derivable is PSPACE-complete, already for formulas with implication only, by a reduction from quantified Boolean formulas.

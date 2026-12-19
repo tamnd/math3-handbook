@@ -1,0 +1,9 @@
+key: lambek1986
+type: book
+authors: [J. Lambek, P. J. Scott]
+title: Introduction to Higher Order Categorical Logic
+publisher: Cambridge University Press
+year: 1986
+isbn: 0-521-24665-2
+open: false
+note: Part I shows that the typed λ-calculi with products are the internal languages of the cartesian closed categories, and Part II treats toposes as models of higher-order logic.

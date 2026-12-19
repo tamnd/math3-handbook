@@ -4287,3 +4287,55 @@
     en: [reducible terms]
   home: F7/02-simple-types/06-stlc-tait
   prerequisites: [strongly-normalizing, simply-typed-lambda-calculus]
+- id: bhk-interpretation
+  term:
+    en: BHK interpretation
+    vi: diễn giải BHK
+  home: F7/03-curry-howard/01-cuho-bhk
+  prerequisites: [intuitionistic-logic]
+- id: curry-howard-correspondence
+  term:
+    en: Curry-Howard correspondence
+    vi: tương ứng Curry-Howard
+  home: F7/03-curry-howard/02-cuho-correspondence
+  prerequisites: [natural-deduction, simply-typed-lambda-calculus, bhk-interpretation, propositions-as-types]
+- id: proof-detour
+  term:
+    en: detour
+    vi: đường vòng
+  forms:
+    en: [detours]
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [curry-howard-correspondence, natural-deduction]
+- id: subformula-property
+  term:
+    en: subformula property
+    vi: tính chất công thức con
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [proof-detour, subformula]
+- id: disjunction-property
+  term:
+    en: disjunction property
+    vi: tính chất tuyển
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [intuitionistic-logic, proof-detour]
+- id: type-inhabitation
+  term:
+    en: inhabitation problem
+    vi: bài toán cư trú
+  home: F7/03-curry-howard/05-cuho-inhabitation
+  prerequisites: [simply-typed-lambda-calculus, curry-howard-correspondence]
+- id: kripke-model
+  term:
+    en: Kripke model
+    vi: mô hình Kripke
+  forms:
+    en: [Kripke models]
+  home: F7/03-curry-howard/06-cuho-kripke
+  prerequisites: [intuitionistic-logic, partial-order]
+- id: negative-translation
+  term:
+    en: negative translation
+    vi: phép dịch âm
+  home: F7/03-curry-howard/07-cuho-classical
+  prerequisites: [intuitionistic-logic, reductio-ad-absurdum]

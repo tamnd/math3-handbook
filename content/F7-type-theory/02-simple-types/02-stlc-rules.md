@@ -117,11 +117,11 @@ The line `<nil>` is the empty error of the first term. The last two lines are th
 
 In the style of Church a term carries the types of its bound variables, and @prop:stlc-unique-type in the next section proves that it has at most one type in a given context. In the style of Curry a term can have many types. The erasure $|M|$ of a Church-style term $M$ is the pure term with the types removed: $|x| = x$, $|\lambda x{:}A.M| = \lambda x.|M|$ and $|M N| = |M|\,|N|$. A derivation in the style of Church becomes a derivation in the style of Curry when every term in it is erased, since the rules match one to one. Conversely, a Curry-style derivation of $\Gamma \vdash P : A$ gives a Church-style term $M$ with $|M| = P$ and $\Gamma \vdash M : A$: write on each $\lambda x$ of $P$ the type that the rule ${\to}\mathrm{I}$ of the derivation gives to $x$. So the Curry-style judgements are the erasures of the Church-style ones.
 
+@fig:stlc-church-curry shows one term in both styles. The Curry-style term has the type $\alpha \to \beta \to \alpha$, with type variables, and every type that it has is of the form $A \to B \to A$. Lean works in the style of Church: in `fun (x : Nat) => x` the type of the bound variable is part of the term. But Lean also lets the user leave the type out, as in `fun x => x + 1`, and then the elaborator finds the type, as @sec:stlc-inference does for Curry-style terms. Chapter 5 adds the types $\forall \alpha.\,A$ that let one Church-style term stand for all the types $A \to A$ of the identity at once.
+
 ::: figure fig:stlc-church-curry {fig=f7-stlc-church-curry width=1.0}
 One term in two styles. Left, in the style of Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ has exactly one type, $o \to (o \to o) \to o$. Right, its erasure $\lambda x.\lambda y.x$ in the style of Curry has the most general type $\alpha \to \beta \to \alpha$, its principal type in the sense of @sec:stlc-inference, and each of its types is obtained by putting types for $\alpha$ and $\beta$; the Church type on the left is the case $\alpha := o$, $\beta := o \to o$.
 :::
-
-@fig:stlc-church-curry shows one term in both styles. The Curry-style term has the type $\alpha \to \beta \to \alpha$, with type variables, and every type that it has is of the form $A \to B \to A$. Lean works in the style of Church: in `fun (x : Nat) => x` the type of the bound variable is part of the term. But Lean also lets the user leave the type out, as in `fun x => x + 1`, and then the elaborator finds the type, as @sec:stlc-inference does for Curry-style terms. Chapter 5 adds the types $\forall \alpha.\,A$ that let one Church-style term stand for all the types $A \to A$ of the identity at once.
 
 ## Products and sums
 

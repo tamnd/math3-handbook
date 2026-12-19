@@ -1,0 +1,13 @@
+key: kripke1965
+type: chapter
+authors: [Saul A. Kripke]
+last_names: [Kripke]
+title: Semantical analysis of intuitionistic logic I
+booktitle: Formal Systems and Recursive Functions
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+pages: 92-130
+year: 1965
+doi: 10.1016/S0049-237X(08)71685-9
+open: false
+note: Models of intuitionistic logic in which a set of states of knowledge, ordered by growth, forces formulas. Proves that intuitionistic predicate logic is sound and complete for these models.

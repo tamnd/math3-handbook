@@ -4274,6 +4274,39 @@ symbols:
     meaning: the Church numeral of n at the type A, of the type N_A
     concept: simply-typed-lambda-calculus
     volume: F7
+  # F7 Type Theory, Chapter 3
+  - latex: '\operatorname{abort}_A .'
+    meaning: the proof of A made from a proof of falsity, the term of the rule ⊥E
+    concept: curry-howard-correspondence
+    volume: F7
+  - latex: '. \Vdash .'
+    meaning: the world w forces the formula A in a Kripke model
+    concept: kripke-model
+    volume: F7
+  - latex: '. \nVdash .'
+    meaning: the world w does not force the formula A
+    concept: kripke-model
+    volume: F7
+  - latex: '.^{\mathrm{N}}'
+    meaning: the negative translation of a formula or of a set of formulas
+    concept: negative-translation
+    volume: F7
+  - latex: '\operatorname{inl}_. .'
+    meaning: the left injection, the proof of A or B made from a proof of A
+    concept: curry-howard-correspondence
+    volume: F7
+  - latex: '\operatorname{inr}_. .'
+    meaning: the right injection, the proof of A or B made from a proof of B
+    concept: curry-howard-correspondence
+    volume: F7
+  - latex: '\operatorname{case} . \operatorname{of} \operatorname{inl} . \Rightarrow . \mid \operatorname{inr} . \Rightarrow .'
+    meaning: the proof by cases on a proof of a disjunction
+    concept: curry-howard-correspondence
+    volume: F7
+  - latex: 'E[.]'
+    meaning: an elimination with the given major part
+    concept: curry-howard-correspondence
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module
