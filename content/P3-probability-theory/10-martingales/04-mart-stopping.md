@@ -12,7 +12,7 @@ An equivalent condition is $\{\tau \le n\} \in \mathcal{F}_n$ for each $n$, sinc
 
 The main examples are hitting times. Let $(X_n)$ be adapted, let $B$ be a Borel set, and let $\tau_B = \min\{n \ge 0 : X_n \in B\}$, with $\min \emptyset = \infty$. Then
 $$ \{\tau_B = n\} = \{X_0 \notin B\} \cap \cdots \cap \{X_{n-1} \notin B\} \cap \{X_n \in B\} \in \mathcal{F}_n , $$
-so $\tau_B$ is a stopping time. So is a constant. The time $\rho \le 60$ at which a walk has its highest value is not, since $\{\rho = n\}$ depends on the steps after time $n$.
+so $\tau_B$ is a stopping time. So is a constant. The time $\nu \le 60$ at which a walk has its highest value is not, since $\{\nu = n\}$ depends on the steps after time $n$.
 
 ## The past at a stopping time
 
@@ -61,6 +61,6 @@ For the fair walk and $\tau = \min\{n : S_n = 1\}$, the stopped walk $S_{\tau \w
 
 ::: check chk:mart-stopping
 1. Let $\tau$ be a stopping time. Is $\tau + 1$ a stopping time? If $\tau \ge 1$, is $\tau - 1$ one?
-2. Let $\tau_B$ be the first time in $B$. Is the last time $\max\{n \le 10 : X_n \in B\}$ a stopping time?
+2. Is the last time $\max\{n \le 10 : X_n \in B\}$ a stopping time?
 3. Show that $\{\tau \le \sigma\} \in \mathcal{F}_\tau$ for stopping times $\tau$ and $\sigma$.
 :::

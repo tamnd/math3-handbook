@@ -35,11 +35,11 @@ title: Solutions
 ::: answer chk:mart-wald
 1. The rolls are i.i.d. with the mean $\frac72$, and the first $6$ comes at a geometric time with the mean $6$. So the mean sum is $21$.
 2. The ratio of the bounds tends to $1$, so $\mathbb{E}[\tau] \sim a^2/\sigma^2$.
-3. For the first time $\tau$ at which the fair walk is at $1$, $\tau < \infty$ and $\mathbb{E}[S_\tau] = 1$, but $\mathbb{E}[\xi_1] \, \mathbb{E}[\tau]$ is not defined, since $0 \cdot \infty$ has no value.
+3. For the first time $\tau$ at which the fair walk is at $1$, $\tau < \infty$ and $\mathbb{E}[S_\tau] = 1$, but $\mathbb{E}[\xi_1] \, \mathbb{E}[\tau] = 0 \cdot \infty = 0$. So the identity fails. The proof needs $\mathbb{E}[\tau] < \infty$ for the integrable bound $W$.
 :::
 
 ::: answer chk:mart-doob
-1. $\mathbb{E}[S_k^2 - S_{k-1}^2 \mid \mathcal{F}_{k-1}] = 2\mu S_{k-1} + \sigma^2 + \mu^2$. So $A_n = n(\sigma^2 + \mu^2) + 2\mu \sum_{k < n} S_k$, and $M_n = S_n^2 - A_n$.
+1. $\mathbb{E}[S_k^2 - S_{k-1}^2 \mid \mathcal{F}_{k-1}] = 2\mu S_{k-1} + \sigma^2 + \mu^2$. With $S_0 = 0$, $A_n = n(\sigma^2 + \mu^2) + 2\mu \sum_{k < n} S_k$ and $M_n = S_n^2 - A_n$.
 2. By @eq:mart-maximal-p with $p = 2$, the probability is at most $\frac{1}{100}$. By @thm:mart-doob-lp, $\mathbb{E}[\max_{k \le n} M_k^2] \le 4$.
 3. $\mathbb{E}\lvert S_1 \rvert = 1$, $\mathbb{E}\lvert S_2 \rvert = \frac{2 + 0 + 0 + 2}{4} = 1$ and $\mathbb{E}\lvert S_3 \rvert = \frac{2 \cdot 3 + 6 \cdot 1}{8} = \frac32$. The formula gives $1$, $1 + 0$ and $1 + 0 + \frac12$.
 :::
@@ -102,7 +102,7 @@ $L_n$ is a function of $2n$ independent letters. If one letter changes, a common
 :::
 
 ::: solution exr:mart-doob-l1
-1. $\sup_n M_n \ge m$ exactly when the walk from $1$ reaches $m$ before $0$, which has the probability $\frac1m$ by @prop:mart-gambler-ruin. So $\tau < \infty$ almost surely, and since $\sup_n M_n$ takes integer values, $\mathbb{E}[\sup_n M_n] = \sum_{m \ge 1} \frac1m = \infty$.
+1. $\sup_n M_n \ge m$ exactly when the walk from $1$ reaches $m$ before $0$, which has the probability $\frac1m$ by @prop:mart-gambler-ruin. Since $\sup_n M_n$ takes integer values, $\mathbb{E}[\sup_n M_n] = \sum_{m \ge 1} \frac1m = \infty$.
 2. $M_n \ge 0$ and $\mathbb{E}[M_n] = 1$ for each $n$. By monotone convergence $\mathbb{E}[\max_{k \le n} M_k] \to \infty$, so no constant $C$ works for all $n$.
 :::
 

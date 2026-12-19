@@ -12,7 +12,7 @@ Wassily Hoeffding proved his bounds for independent sums in 1963 and noted that 
 
 ## Where it goes
 
-Chapter 11 proves that martingales bounded in $L^1$ converge almost surely, and that uniform integrability is the exact condition for optional stopping. Pólya's urn then has a uniform limit. Chapter 12 builds martingales $f(X_n)$ from harmonic functions of a Markov chain. Chapter 13 shows that $B_t$ and $B_t^2 - t$ are martingales for Brownian motion. In continuous time the martingale transform becomes the stochastic integral of Itô.
+Chapter 11 proves that martingales bounded in $L^1$ converge almost surely, and that uniform integrability suffices for optional stopping. Pólya's urn then has a uniform limit. Chapter 12 builds martingales $f(X_n)$ from harmonic functions of a Markov chain. Chapter 13 shows that $B_t$ and $B_t^2 - t$ are martingales for Brownian motion. In continuous time the martingale transform becomes the stochastic integral of Itô.
 
 ## Further reading
 

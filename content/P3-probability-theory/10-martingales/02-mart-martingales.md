@@ -65,6 +65,6 @@ $\varphi$ is continuous, so $\varphi(X_n)$ is adapted. By @thm:cexp-conditional-
 
 ::: check chk:mart-martingales
 1. For the fair walk, is $S_n^3 - 3n S_n$ a martingale? Is $S_n^2$ a martingale, a submartingale or neither?
-2. In @fig:mart-filtration, let $X_3$ be the number of heads and $X_k = \mathbb{E}[X_3 \mid \mathcal{F}_k]$. Find $X_2$, $X_1$ and $X_0$.
+2. In @fig:mart-filtration, let $X_3$ be the number of heads of a fair coin and $X_k = \mathbb{E}[X_3 \mid \mathcal{F}_k]$. Find $X_2$, $X_1$ and $X_0$.
 3. Show that a martingale with $X_n \ge 0$ and $X_0 = 0$ is $0$ almost surely.
 :::

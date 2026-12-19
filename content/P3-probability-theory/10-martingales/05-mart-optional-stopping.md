@@ -18,18 +18,18 @@ For a supermartingale the inequalities turn around. For a martingale they are eq
 :::
 
 ::: proof
-1. First the means. Let $\rho \le \sigma \le N$ be stopping times, and $H_k = \mathbf{1}\{\rho < k \le \sigma\} = \mathbf{1}\{\rho \le k - 1\} - \mathbf{1}\{\sigma \le k - 1\}$, which is predictable and in $[0, 1]$. The sum $\sum_{k=1}^N H_k (X_k - X_{k-1})$ telescopes to $X_\sigma - X_\rho$. By @thm:mart-transform, $\mathbb{E}[X_\sigma - X_\rho] = \mathbb{E}[(H \cdot X)_N] \ge \mathbb{E}[(H \cdot X)_0] = 0$. The variables $X_\rho$ and $X_\sigma$ are integrable, since $\lvert X_\rho \rvert \le \sum_{k \le N} \lvert X_k \rvert$.
+1. First the means. Let $\pi \le \sigma \le N$ be stopping times, and $H_k = \mathbf{1}\{\pi < k \le \sigma\} = \mathbf{1}\{\pi \le k - 1\} - \mathbf{1}\{\sigma \le k - 1\}$, which is predictable and in $[0, 1]$. The sum $\sum_{k=1}^N H_k (X_k - X_{k-1})$ telescopes to $X_\sigma - X_\pi$. By @thm:mart-transform, $\mathbb{E}[X_\sigma - X_\pi] = \mathbb{E}[(H \cdot X)_N] \ge \mathbb{E}[(H \cdot X)_0] = 0$. The variables $X_\pi$ and $X_\sigma$ are integrable, since $\lvert X_\pi \rvert \le \sum_{k \le N} \lvert X_k \rvert$.
 
-Now the conditional form. $X_\tau$ is $\mathcal{F}_\tau$-measurable by @prop:mart-stopping-rules. Let $A \in \mathcal{F}_\tau$, and let $\rho = \tau$ on $A$ and $\rho = \sigma$ on $A^c$. Then
-$$ \{\rho \le n\} = \big(A \cap \{\tau \le n\}\big) \cup \big(A^c \cap \{\sigma \le n\}\big) \in \mathcal{F}_n , $$
-since $A \in \mathcal{F}_\tau$ and $A^c \in \mathcal{F}_\tau \subseteq \mathcal{F}_\sigma$. So $\rho$ is a stopping time with $\rho \le \sigma \le N$, and $\mathbb{E}[X_\sigma - X_\rho] \ge 0$. But $X_\sigma - X_\rho = (X_\sigma - X_\tau) \mathbf{1}_A$. So $\mathbb{E}[X_\sigma \mathbf{1}_A] \ge \mathbb{E}[X_\tau \mathbf{1}_A]$ for each $A \in \mathcal{F}_\tau$. Let $Y = \mathbb{E}[X_\sigma \mid \mathcal{F}_\tau]$ and take $A = \{Y < X_\tau\}$. Then $\mathbb{E}[(Y - X_\tau) \mathbf{1}_A] \ge 0$, and the variable under the mean is $< 0$ on $A$. So $\mathbb{P}(A) = 0$. The case $\tau = 0$ gives $\mathbb{E}[X_\tau] \ge \mathbb{E}[X_0]$.
+Now the conditional form. $X_\tau$ is $\mathcal{F}_\tau$-measurable by @prop:mart-stopping-rules. Let $A \in \mathcal{F}_\tau$, and let $\pi = \tau$ on $A$ and $\pi = \sigma$ on $A^c$. Then
+$$ \{\pi \le n\} = \big(A \cap \{\tau \le n\}\big) \cup \big(A^c \cap \{\sigma \le n\}\big) \in \mathcal{F}_n , $$
+since $A \in \mathcal{F}_\tau$ and $A^c \in \mathcal{F}_\tau \subseteq \mathcal{F}_\sigma$. So $\pi$ is a stopping time with $\pi \le \sigma \le N$, and $\mathbb{E}[X_\sigma - X_\pi] \ge 0$. But $X_\sigma - X_\pi = (X_\sigma - X_\tau) \mathbf{1}_A$. So $\mathbb{E}[X_\sigma \mathbf{1}_A] \ge \mathbb{E}[X_\tau \mathbf{1}_A]$ for each $A \in \mathcal{F}_\tau$. Let $Y = \mathbb{E}[X_\sigma \mid \mathcal{F}_\tau]$ and take $A = \{Y < X_\tau\}$. Then $\mathbb{E}[(Y - X_\tau) \mathbf{1}_A] \ge 0$, and the variable under the mean is $< 0$ on $A$. So $\mathbb{P}(A) = 0$. Part 1 for the pair $0 \le \tau$ gives $\mathbb{E}[X_\tau] \ge \mathbb{E}[X_0]$.
 
 2. In both cases $\tau < \infty$ almost surely, so $X_{\tau \wedge n} \to X_\tau$ almost surely. By part 1 with the bounded times $0 \le \tau \wedge n$, $\mathbb{E}[X_{\tau \wedge n}] \ge \mathbb{E}[X_0]$. In case (a),
 $$ \lvert X_{\tau \wedge n} \rvert \le \lvert X_0 \rvert + \sum_{k=1}^{\tau \wedge n} \lvert X_k - X_{k-1} \rvert \le \lvert X_0 \rvert + c \tau , $$
 and the right side is integrable. In case (b) the bound is $K$. In both cases dominated convergence (N6, @thm:mct-dominated) gives $\mathbb{E}[X_\tau] = \lim_n \mathbb{E}[X_{\tau \wedge n}] \ge \mathbb{E}[X_0]$, and the dominating variable makes $X_\tau$ integrable. For a supermartingale apply the theorem to $-X$, and for a martingale to $X$ and $-X$.
 :::
 
-For the walk stopped at its first visit to $1$, (a) fails since $\mathbb{E}[\tau] = \infty$, and (b) fails since the stopped walk has no lower bound. Both conditions make $(X_{\tau \wedge n})$ uniformly integrable (@prop:pexp-bounded-lp-ui), and Chapter 11 shows that this is the exact condition. The method is: find a martingale that contains the unknown, check a condition, and solve $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$.
+For the walk stopped at its first visit to $1$, (a) fails since $\mathbb{E}[\tau] = \infty$, and (b) fails since the stopped walk has no lower bound. Both conditions make $(X_{\tau \wedge n})$ uniformly integrable (@prop:pexp-bounded-lp-ui), and Chapter 11 shows that this condition suffices. The method is: find a martingale that contains the unknown, check a condition, and solve $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$.
 
 ## The gambler's ruin
 

@@ -53,7 +53,7 @@ The Go function `MaxAbsWalk` runs $200\,000$ fair walks of $100$ steps with seed
 | $p = 1$ | $0.7959$ | $0.5306$ | $0.3979$ | $0.3184$ | $0.2653$ |
 | $p = 2$ | $1.0000$ | $0.4444$ | $0.2500$ | $0.1600$ | $0.1111$ |
 
-Near $\sqrt{100} = 10$ the bound with $p = 1$ is better, and far out $p = 2$ is better. The true tail falls like a Gaussian tail, which @sec:mart-azuma captures. @fig:mart-doob-maximal shows a path and the tail.
+Near $\sqrt{100} = 10$ the bound with $p = 1$ is better, and from $l = 15$ on, $p = 2$ is better. The true tail falls like a Gaussian tail, which @sec:mart-azuma captures. @fig:mart-doob-maximal shows a path and the tail.
 
 ::: figure fig:mart-doob-maximal {fig=p3-mart-doob-maximal width=1.0 panels=2}
 Doob's maximal inequality for a fair walk of $100$ steps. (a) One path of $\lvert S_k \rvert$ and its running maximum, from numpy seed $10$. (b) The tail $\mathbb{P}(\max_{k \le 100} \lvert S_k \rvert \ge l)$ on a log scale, from $20\,000$ walks with numpy seed $11$ (dots), with the bounds $\mathbb{E}\lvert S_{100} \rvert / l$ of Doob and $100 / l^2$ of Kolmogorov.
