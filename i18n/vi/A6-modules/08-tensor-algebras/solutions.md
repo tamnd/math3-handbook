@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/08-tensor-algebras/solutions.md
-source_hash: "4d83bac9"
+source_hash: "8f16b3a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:talg-symmetric
 1. Hạng $4$: $x^3, x^2y, xy^2, y^3$. Hạng $10$: $x^3, y^3, z^3$, sáu đơn thức dạng như $x^2y$, và $xyz$.
 2. $(x + y)^3 = x^3 + 3x^2y + 3xy^2 + y^3$. $8$ từ chia thành các lớp có cỡ $1, 3, 3, 1$.
-3. Như trong @ex:talg-sym-z2, $I = 0$ và $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
+3. Như trong @ex:talg-sym-z2, $\mathbb{Z}/3$ là cyclic, nên mỗi $x \otimes y - y \otimes x$ bằng $0$. Iđêan $I$ sinh bởi các phần tử này bằng $0$, và $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
 :::
 
 ::: answer chk:talg-exterior
