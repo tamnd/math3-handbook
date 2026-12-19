@@ -6,10 +6,10 @@ title: Injective modules
 
 Chapter 6 applied $\operatorname{Hom}_{\mathbb{Z}}(-, N)$ to the exact sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ of @ex:exsq-two. For $N = \mathbb{Z}$, the last map $2^*: \operatorname{Hom}(\mathbb{Z}, \mathbb{Z}) \to \operatorname{Hom}(\mathbb{Z}, \mathbb{Z})$ is multiplication by $2$ on $\mathbb{Z}$, and it is not onto. For $N = \mathbb{Q}$, the map $2^*$ is multiplication by $2$ on $\mathbb{Q}$, and it is onto. So $\operatorname{Hom}(-, \mathbb{Q})$ keeps the exactness that $\operatorname{Hom}(-, \mathbb{Z})$ loses.
 
-Look at what "onto" means here. A map $f$ out of the first $\mathbb{Z}$ is a map on the subgroup $2\mathbb{Z}$ of the second $\mathbb{Z}$, and $2^*$ is onto when each such $f$ is the restriction of a map $g$ on all of $\mathbb{Z}$. Into $\mathbb{Q}$, the map $f$ with $f(2) = q$ comes from $g$ with $g(1) = q/2$. Into $\mathbb{Z}$, the map $f$ with $f(2) = 1$ comes from no $g$, as in @fig:injf-opening.
+Look at what "onto" means here. A map $f$ out of the first $\mathbb{Z}$ is a map on the subgroup $2\mathbb{Z}$ of the second $\mathbb{Z}$. The map $2^*$ is onto when each such $f$ is the restriction of a map $g$ on all of $\mathbb{Z}$. Into $\mathbb{Q}$, the map $f$ with $f(2) = q$ comes from $g$ with $g(1) = q/2$. Into $\mathbb{Z}$, the map $f$ with $f(2) = 1$ comes from no $g$, as in @fig:injf-opening.
 
 ::: definition def:injf-injective (Injective module)
-Let $R$ be a ring. A left $R$-module $E$ is an **injective module** if for each injective $R$-linear map $i: A \to B$ of left $R$-modules and each $R$-linear map $f: A \to E$, there is an $R$-linear map $g: B \to E$ with $gi = f$.
+Let $R$ be a ring. A left $R$-module $E$ is an **injective module** if each $R$-linear map $f: A \to E$ extends along each injective $R$-linear map $i: A \to B$ of left $R$-modules. That is, there is an $R$-linear map $g: B \to E$ with $gi = f$.
 :::
 
 The map $g$ is an extension of $f$ from $A$ to the larger module $B$. It need not be unique. This is the definition of a projective module (@def:proj-projective) with the arrows reversed: a projective module lifts maps along surjective maps, and an injective module extends maps along injective maps. @fig:injf-dual-triangles in @sec:injf-table shows the two side by side.

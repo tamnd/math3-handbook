@@ -19,7 +19,7 @@ and $uvs' \in S$. The checks that the operations @eq:injf-operations are well de
 The map $\lambda: M \to S^{-1}M$, $\lambda(m) = m/1$, is $R$-linear. Its kernel is the set of $m$ with $um = 0$ for some $u \in S$. If $0 \in S$, then $S^{-1}M = 0$.
 
 ::: example ex:injf-z12 (The localizations of the integers modulo 12)
-Let $M = \mathbb{Z}/12$. At the prime $2$, the odd number $3$ kills $4$ and $8$, and no odd number kills the other elements, so $\ker \lambda = \{0, 4, 8\}$. For odd $s$ choose $t$ with $st \equiv 1 \pmod 4$. Then $m/s = tm/1$, since $3(m - stm) = 3(1 - st)m = 0$ in $\mathbb{Z}/12$. So $\lambda$ is onto, and $M_{(2)} \cong M/\{0, 4, 8\} \cong \mathbb{Z}/4$. In the same way $4$ kills $\{0, 3, 6, 9\}$, and $M_{(3)} \cong \mathbb{Z}/3$. For a prime $p \geq 5$, the number $12$ lies in $S = \mathbb{Z} \setminus p\mathbb{Z}$ and kills $M$, so $M_{(p)} = 0$.
+Let $M = \mathbb{Z}/12$. At the prime $2$, the odd number $3$ kills $4$ and $8$, and no odd number kills the other elements, so $\ker \lambda = \{0, 4, 8\}$. For odd $s$ choose $t$ with $st \equiv 1 \pmod 4$. Then $m/s = tm/1$, since $3(m - stm) = 3(1 - st)m = 0$ in $\mathbb{Z}/12$. So $\lambda$ is onto, and $M_{(2)} \cong M/\{0, 4, 8\} \cong \mathbb{Z}/4$ (@fig:injf-localization). In the same way $4$ kills $\{0, 3, 6, 9\}$, and $M_{(3)} \cong \mathbb{Z}/3$. For a prime $p \geq 5$, the number $12$ lies in $S = \mathbb{Z} \setminus p\mathbb{Z}$ and kills $M$, so $M_{(p)} = 0$.
 :::
 
 ::: figure fig:injf-localization {fig=a6-injf-localization width=0.9}

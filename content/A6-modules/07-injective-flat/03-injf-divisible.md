@@ -4,7 +4,7 @@ title: Divisible groups
 
 ## The Prüfer groups
 
-Think of $\mathbb{Q}/\mathbb{Z}$ as the rational points of the circle $\mathbb{R}/\mathbb{Z}$, so that $x \mapsto e^{2\pi i x}$ sends it onto the group of roots of unity in $\mathbb{C}$. The element $a/b + \mathbb{Z}$, with $a/b$ in lowest terms, has order $b$. We write $a/b$ for $a/b + \mathbb{Z}$ when no confusion is possible. The elements of order $1$, $2$, $4$ and $8$ are $0$, $1/2$, $1/4$, $3/4$, $1/8$, $3/8$, $5/8$ and $7/8$. Doubling sends $3/8$ to $3/4$, then to $1/2$, then to $0$.
+Think of $\mathbb{Q}/\mathbb{Z}$ as the rational points of the circle $\mathbb{R}/\mathbb{Z}$, so that $x \mapsto e^{2\pi i x}$ sends it onto the group of roots of unity in $\mathbb{C}$. The element $a/b + \mathbb{Z}$, with $a/b$ in lowest terms, has order $b$. We write $a/b$ for $a/b + \mathbb{Z}$ when no confusion is possible. The elements of order $1$, $2$, $4$ and $8$ are $0$, $1/2$, $1/4$, $3/4$, $1/8$, $3/8$, $5/8$ and $7/8$. Doubling sends $3/8$ to $3/4$, then to $1/2$, then to $0$ (@fig:injf-prufer).
 
 ::: definition def:injf-prufer-group (Prüfer group)
 Let $p$ be a prime. The **Prüfer group** $\mathbb{Z}(p^\infty)$ is the subgroup of $\mathbb{Q}/\mathbb{Z}$ of the elements whose order is a power of $p$:

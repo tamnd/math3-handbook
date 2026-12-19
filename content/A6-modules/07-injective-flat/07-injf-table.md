@@ -10,7 +10,7 @@ title: A table of abelian groups
 Three properties of a module. (a) $P$ is projective: each map $P \to C$ lifts along each surjective map $B \to C$. (b) $E$ is injective: each map $A \to E$ extends along each injective map $A \to B$. (c) $N$ is flat: each injective map $A \to B$ stays injective after $- \otimes N$.
 :::
 
-Each projective module is flat (@prop:injf-projective-flat), and over a commutative ring $N$ is flat exactly when $N^+$ is injective (@prop:injf-lambek). Over a principal ideal domain the three properties are easy to test. A finitely generated module is projective exactly when it is free (@thm:proj-pid-free), a module is flat exactly when it has no torsion (@thm:injf-flat-torsion-free), and a module is injective exactly when it is divisible (@thm:injf-pid-divisible). Over $\mathbb{Z}$, each projective module is free, since it is a subgroup of a free group, and a subgroup of a free abelian group is free [@rotman1995, Chapter 10].
+Each projective module is flat (@prop:injf-projective-flat), and over a commutative ring $N$ is flat exactly when $N^+$ is injective (@prop:injf-lambek). Over a principal ideal domain the three properties are easy to test. A finitely generated module is projective exactly when it is free (@thm:proj-pid-free). A module is flat exactly when it has no torsion (@thm:injf-flat-torsion-free), and injective exactly when it is divisible (@thm:injf-pid-divisible). Over $\mathbb{Z}$, each projective module is free, since it is a subgroup of a free group, and a subgroup of a free abelian group is free [@rotman1995, Chapter 10].
 
 ## The table
 
