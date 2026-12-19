@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.68pt" height="117.98pt" viewBox="0 0 301.68 117.98">
-<!-- figure c3-ept-bauer-fike from figs/C3/c3-ept-bauer-fike.py, function bauer_fike; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-bauer-fike", "source": "figs/C3/c3-ept-bauer-fike.py", "function": "bauer_fike", "labels": [], "sha256": "9efa655924d524d301daa0931cbb878d01aba0b7dd158ec56f81c7df05315e0f", "alt": "The complex plane from 0.5 to 3.5. About each eigenvalue 1, 2 and 3 of A (black dots) is a dashed grey circle of radius 0.378, the Bauer-Fike disc. Grey dots, the eigenvalues of 200 perturbed matrices, fill smaller blobs inside the circles. Three solid accent circles, the Gershgorin discs for one perturbation, each hold one accent dot, an eigenvalue of that perturbed matrix."}</metadata>
+<!-- figure c3-ept-bauer-fike from figs/C3/c3-ept-bauer-fike.py, function bauer_fike; fig:ept-bauer-fike -->
+<metadata id="m3-figure">{"name": "c3-ept-bauer-fike", "source": "figs/C3/c3-ept-bauer-fike.py", "function": "bauer_fike", "labels": ["fig:ept-bauer-fike"], "sha256": "9efa655924d524d301daa0931cbb878d01aba0b7dd158ec56f81c7df05315e0f", "alt": "The complex plane from 0.5 to 3.5. About each eigenvalue 1, 2 and 3 of A (black dots) is a dashed grey circle of radius 0.378, the Bauer-Fike disc. Grey dots, the eigenvalues of 200 perturbed matrices, fill smaller blobs inside the circles. Three solid accent circles, the Gershgorin discs for one perturbation, each hold one accent dot, an eigenvalue of that perturbed matrix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

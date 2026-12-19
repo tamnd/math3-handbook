@@ -54,7 +54,7 @@ def radius(n, eps):
 
 def field_boundary(A, m=180):
     """The boundary points x^H A x of the field of values, where x is a unit eigenvector of the largest eigenvalue
-    of the Hermitian part of e^{i theta} A, for theta = -2 pi k / m, k = 0, ..., m - 1. The points run
+    of the Hermitian part of e^{-i phi} A, for phi = 2 pi k / m, k = 0, ..., m - 1. The points run
     counterclockwise, from the one with the largest real part."""
     pts = []
     for k in range(m):

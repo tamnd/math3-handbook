@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.8pt" height="166.64pt" viewBox="0 0 173.8 166.64">
-<!-- figure c3-ept-pseudospectra-jordan from figs/C3/c3-ept-pseudospectra-jordan.py, function pseudospectra_jordan; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-pseudospectra-jordan", "source": "figs/C3/c3-ept-pseudospectra-jordan.py", "function": "pseudospectra_jordan", "labels": [], "sha256": "0381ac85208f34e572674e0d8cca1613664a78a2da42a1f11d9085d6c7742733", "alt": "The complex plane from -1.1 to 1.1 in both directions, with the eigenvalue 0 as a black dot. Four concentric circles about 0, of radii 0.32, 0.43, 0.58 and 0.80, are the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}, each labelled just outside it on the lower right. A dotted circle of radius 0.1 lies inside them."}</metadata>
+<!-- figure c3-ept-pseudospectra-jordan from figs/C3/c3-ept-pseudospectra-jordan.py, function pseudospectra_jordan; fig:ept-pseudospectra-jordan -->
+<metadata id="m3-figure">{"name": "c3-ept-pseudospectra-jordan", "source": "figs/C3/c3-ept-pseudospectra-jordan.py", "function": "pseudospectra_jordan", "labels": ["fig:ept-pseudospectra-jordan"], "sha256": "b14746c4f6a26fb9b4f9e0c94225ab30c9b48044e49cf6d39a39e5745709f343", "alt": "The complex plane from -1.1 to 1.1 in both directions, with the eigenvalue 0 as a black dot. Four concentric circles about 0, of radii 0.32, 0.43, 0.58 and 0.80, are the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}, each labelled just outside it on the lower right. A dotted circle of radius 0.1 lies inside them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

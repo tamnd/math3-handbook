@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:ept-subspaces
 1. $X^{\mathsf T} Y = \operatorname{diag}(1, 0)$, so the angles are 0 and $\pi / 2$.
 2. By Weyl the eigenvalues of $A + E$ near 1 and 2 lie in $[0.9, 2.1]$, so $\delta = 7.9$ and the sine is at most $0.1 / 7.9 = 0.013$.
-3. The perturbed eigenvalue may lie anywhere in $[0.99, 1.01]$, so its gap $\delta$ to $1.001$ may be near 0. Then $\lVert E \rVert / \delta$ is above 1.
+3. The perturbed eigenvalue lies in $[0.99, 1.01]$, so its gap $\delta$ to $1.001$ is at most $0.011$. So the bound is at least about 0.9 and says nothing.
 :::
 
 ::: answer chk:ept-pseudospectra
@@ -116,7 +116,7 @@ With $S = X_2^{*} \hat{X}$, $X_2^{*} R = \Lambda_2 S - S M$. As in the proof of 
 
 ::: solution exr:ept-kreiss
 1. For $r > 1$ the circle has length $2 \pi r$, and $\lVert (z I - A)^{-1} \rVert \le K(A) / (r - 1)$ on it. So $\lVert A^k \rVert \le r^{k + 1} K(A) / (r - 1)$. With $r = 1 + 1 / (k + 1)$ this is at most $e (k + 1) K(A)$.
-2. Trefethen and Embree integrate by parts first. Spijker's lemma bounds the arc length of the image of the circle under a rational function of degree $n$ by $2 \pi n$ times the radius [@spijker1991].
+2. Integrating by parts, $A^k = -\frac{1}{2 \pi i (k + 1)} \oint z^{k + 1} R'(z) \, dz$ with $R(z) = (z I - A)^{-1}$. For unit $u$ and $v$, $f = u^{*} R v$ is rational of degree $n$, and $\oint \lvert f' \rvert \lvert dz \rvert$ is the arc length of the image of the circle under $f$. Spijker's lemma bounds it by $2 \pi n$ times the largest modulus of the function on the circle [@spijker1991], here $K(A) / (r - 1)$. So $\lvert u^{*} A^k v \rvert \le n r^{k + 1} K(A) / ((k + 1)(r - 1)) \le e n K(A)$ for the same $r$.
 :::
 
 ::: solution exr:ept-gershgorin
@@ -136,7 +136,7 @@ The off-diagonal row sums are $1 < 4$ and $2 < 5$. The lemma reduces the claim t
 import Mathlib
 
 theorem ept_nonsingular : (!![(4 : ℝ), 1; 2, 5]).det ≠ 0 := by
-  apply Matrix.det_ne_zero_of_sum_row_lt_diag
+  apply det_ne_zero_of_sum_row_lt_diag
   intro k
   rw [Finset.sum_erase_eq_sub (Finset.mem_univ _)]
   fin_cases k <;> simp [Fin.sum_univ_two] <;> norm_num

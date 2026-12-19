@@ -42,12 +42,15 @@ for j, eta in enumerate(10 ** np.linspace(-6, -1, 40)):
     delta = 3 - w[1]
     assert PLANE[-1][1] <= eta / delta and 1.9 < delta < 2.1
 assert max(s for eta, s in VEC if eta <= 1e-2) > 0.3
+LATE = [s for eta, s in VEC if eta > 1e-3]
+assert 0.025 < min(LATE) < 0.035 and 0.99 < max(LATE) <= 1
+assert all(0.1 * eta <= s <= eta / 3 for eta, s in PLANE)
 
 ALT = ("Two panels on log-log axes. (a) Forty accent dots, the measured sine of the angle of the eigenvector "
-       "against the bound eta over delta from 10^{-4} to 0.3; all lie below the dashed diagonal where the sine "
-       "equals the bound, by a factor between 0.13 and 0.63. (b) Against eta from 10^{-6} to 10^{-1}: the sine for "
-       "the single eigenvector (accent) rises with eta, jumps to between 0.3 and 1 once eta passes 10^{-3}; the "
-       "sine for the plane (black) stays on a line about half of eta.")
+       "against the bound eta over delta from 10^{-4} to 0.3. All lie below the dashed diagonal where the sine "
+       "equals the bound, by a factor between 0.13 and 0.63. (b) Against eta from 10^{-6} to 10^{-1}, the sine for "
+       "the single eigenvector (accent) rises with eta. It scatters between 0.03 and 1 once eta passes 10^{-3}. "
+       "The sine for the plane (black) stays between a tenth and a third of eta, below the bound eta/2.")
 
 
 def lg(v):

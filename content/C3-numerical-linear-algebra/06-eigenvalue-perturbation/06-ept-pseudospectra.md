@@ -47,7 +47,7 @@ The pseudospectra of the Jordan block $J$ of order $n$ are discs about 0. For th
 In @fig:ept-pseudospectra-jordan each radius is a little above $\varepsilon^{1/16}$, which is $0.750$, $0.562$, $0.422$ and $0.316$. For $\varepsilon = 10^{-16}$ the radius is $0.10006$. This is the disc of @sec:ept-opening: a backward stable algorithm can return any point of it.
 
 ::: figure fig:ept-pseudospectra-jordan {fig=c3-ept-pseudospectra-jordan width=0.75}
-The boundaries of $\Lambda_\varepsilon(J)$ for the Jordan block of order 16 and $\varepsilon = 10^{-2}$, $10^{-4}$, $10^{-6}$ and $10^{-8}$, from the outside in: circles of radius $0.799$, $0.577$, $0.427$ and $0.318$, from a grid of $61 \times 61$ points. The dotted circle of radius $0.1$ is the boundary for $\varepsilon = 10^{-16}$.
+The boundaries of $\Lambda_\varepsilon(J)$ for the Jordan block of order 16 and $\varepsilon = 10^{-2}$, $10^{-4}$, $10^{-6}$ and $10^{-8}$, from the outside in, are circles of radius $0.799$, $0.577$, $0.427$ and $0.318$. They were found by bisection and checked against the contours on a grid of $61 \times 61$ points. The dotted circle of radius $0.1$ is the boundary for $\varepsilon = 10^{-16}$.
 :::
 
 The Grcar matrix $G$ of order $N$ has $-1$ below the diagonal, and 1 on the diagonal and on the three diagonals above it. For $N = 32$ its eigenvalues have real parts in $[0.08, 1.66]$ and imaginary parts up to $2.25$ in modulus.
@@ -55,12 +55,12 @@ The Grcar matrix $G$ of order $N$ has $-1$ below the diagonal, and 1 on the diag
 In @fig:ept-pseudospectra-grcar the set for $\varepsilon = 10^{-1}$ reaches $2.9$ up the imaginary axis, well above the eigenvalues, but misses 0, since $\sigma_{\min}(G) = 0.95$. The set for $\varepsilon = 10^{-5}$ still has points $0.11$ away from every eigenvalue, $10^{4}$ times $\varepsilon$. As $N$ grows, the eigenvalues move about while the pseudospectra settle down to a fixed region [@trefethen2005].
 
 ::: figure fig:ept-pseudospectra-grcar {fig=c3-ept-pseudospectra-grcar width=0.9}
-The boundaries of $\Lambda_\varepsilon(G)$ for the Grcar matrix of order 32 and $\varepsilon = 10^{-1}$, $10^{-3}$ and $10^{-5}$, from a grid of $81 \times 71$ points, mirrored since $G$ is real. The accent dots are the eigenvalues.
+The boundaries of $\Lambda_\varepsilon(G)$ for the Grcar matrix of order 32 and $\varepsilon = 10^{-1}$, $10^{-3}$ and $10^{-5}$, from a grid of $81 \times 71$ points, mirrored since $G$ is real. The black dots are the eigenvalues.
 :::
 
 ## Computation on a grid
 
-The second definition suggests computing $\sigma_{\min}(z I - A)$ on a grid and drawing contours. A full SVD at each point costs $O(n^{3})$ flops. If $A = Q T Q^{*}$ is a Schur form, $z I - A$ has the singular values of the triangular $z I - T$. Inverse iteration on $(z I - T)^{*} (z I - T)$ costs $O(n^{2})$ flops per step.
+The second definition suggests contours of $\sigma_{\min}(z I - A)$ on a grid. A full SVD at each point costs $O(n^{3})$ flops. If $A = Q T Q^{*}$ is a Schur form, $z I - A$ has the singular values of the triangular $z I - T$. Inverse iteration on $(z I - T)^{*} (z I - T)$ costs $O(n^{2})$ flops per step.
 
 ::: algorithm alg:ept-pseudospectra-grid (Pseudospectra on a grid)
 1. compute a complex Schur form $A = Q T Q^{*}$
@@ -73,7 +73,7 @@ The second definition suggests computing $\sigma_{\min}(z I - A)$ on a grid and 
 8. draw the contours of $\log_{10} \sigma_{\min}$ at the levels $\log_{10} \varepsilon$
 :::
 
-`Schur` in `examples/C3/pspec/` computes $T$ by the shifted QR algorithm of C1, `SigmaMin` carries out lines 3 to 7, and `Grid` runs over a grid. The tests check the radii of @fig:ept-pseudospectra-jordan.
+`Schur` in `examples/C3/pspec/` computes $T$ by the shifted QR algorithm of C1, `SigmaMin` carries out lines 3 to 7, and `Grid` runs over a grid. The tests check the radius for $\varepsilon = 10^{-8}$ and that $\sigma_{\min}(z I - J)$ depends on $\lvert z \rvert$ only.
 
 Do not balance $A$ first. Balancing is a diagonal similarity that is not unitary, and it changes the pseudospectra.
 

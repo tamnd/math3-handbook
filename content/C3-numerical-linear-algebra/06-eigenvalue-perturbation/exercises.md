@@ -87,12 +87,12 @@ Read Gershgorin's paper. Use his theorem on $V^{-1} (A + E) V$, as in @fig:ept-b
 Central differences for $- \nu u'' + u'$ on $(0, 1)$ with $u(0) = u(1) = 0$, $\nu = 0.02$ and $h = 1 / 41$ give the tridiagonal $A$ of order 40 with $2 \nu / h^{2}$ on the diagonal, $- \nu / h^{2} - 1 / (2 h)$ below it and $- \nu / h^{2} + 1 / (2 h)$ above it.
 
 1. Show that the eigenvalues are real, and find them by a diagonal similarity to a symmetric matrix.
-2. Draw $\Lambda_\varepsilon(A)$ for $\varepsilon = 10^{-1}, 10^{-2}, 10^{-3}$ with `Grid` from `examples/C3/pspec/`, and compare with the eigenvalues.
+2. Draw $\Lambda_\varepsilon(A)$ for $\varepsilon = 10^{-1}, 10^{-2}, 10^{-3}$ with `Grid`, and compare with the eigenvalues.
 3. Find $\kappa(D)$ for the diagonal similarity of part 1, and explain the pictures.
 :::
 
 ::: exercise exr:ept-lean {level=2 lean=true}
-The matrix with rows $(4, 1)$ and $(2, 5)$ is strictly diagonally dominant. Prove in Lean that it is nonsingular, using `Matrix.det_ne_zero_of_sum_row_lt_diag`.
+The matrix with rows $(4, 1)$ and $(2, 5)$ is strictly diagonally dominant. Prove in Lean that it is nonsingular, using `det_ne_zero_of_sum_row_lt_diag`.
 
 ```lean
 import Mathlib

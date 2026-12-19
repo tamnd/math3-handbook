@@ -10,7 +10,7 @@ The eigenvalue 0 of the Jordan block $J$ of order 16 (black), and the 16 eigenva
 
 A computed eigenvalue is the exact eigenvalue of a nearby matrix, so its accuracy is a question of perturbation theory. How far can the eigenvalues of $A + E$ lie from those of $A$?
 
-For a normal matrix the answer is at most $\lVert E \rVert_2$. For other matrices it depends on how far the matrix is from normal, which we measure by the condition numbers of the eigenvalues, the departure from normality and the pseudospectra. Hermitian matrices get sharp bounds for eigenvalues and invariant subspaces. The last section studies the field of values and the transient growth of $\lVert A^k \rVert$ and $\lVert e^{tA} \rVert$.
+For a normal matrix the answer is at most $\lVert E \rVert_2$. For other matrices it depends on how far the matrix is from normal, which we measure by the condition numbers of the eigenvalues, the departure from normality and the pseudospectra. Hermitian matrices get sharp bounds for eigenvalues and invariant subspaces.
 
 The programs are in `examples/C3/pspec/`.
 

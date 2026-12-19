@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.91pt" height="151.6pt" viewBox="0 0 215.91 151.6">
-<!-- figure c3-ept-angles from figs/C3/c3-ept-angles.py, function angles; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-angles", "source": "figs/C3/c3-ept-angles.py", "function": "angles", "labels": [], "sha256": "a649fd93cdecd6b14e1fa002723fd07ecf3610fe64363daa81421b5dec33c6a7", "alt": "A picture in space. A horizontal square, the plane X, and a second square tilted up from it by 35 degrees, the plane Y, meet along a common line drawn in black, the direction e_1 shared by both planes. From the origin an arrow in X and an arrow in Y run at right angles to the common line, and an arc between them marks the canonical angle theta_2 = 35 degrees; along the common line the angle theta_1 is 0."}</metadata>
+<!-- figure c3-ept-angles from figs/C3/c3-ept-angles.py, function angles; fig:ept-angles -->
+<metadata id="m3-figure">{"name": "c3-ept-angles", "source": "figs/C3/c3-ept-angles.py", "function": "angles", "labels": ["fig:ept-angles"], "sha256": "d37071945ebec12feb5b62ec2bc0c6600b3be992e6957eb61fa42bba9d317013", "alt": "A picture in space. A horizontal square, the plane X, and a second square tilted up from it by 35 degrees, the plane Y. They meet along a common line drawn in black, the direction e_1 shared by both planes. From the origin an arrow in X and an arrow in Y run at right angles to the common line, and an arc between them marks the canonical angle theta_2 = 35 degrees. Along the common line the angle theta_1 is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

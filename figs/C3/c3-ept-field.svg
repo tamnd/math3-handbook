@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="160.61pt" viewBox="0 0 302.39 160.61">
 <!-- figure c3-ept-field from figs/C3/c3-ept-field.py, function field; fig:ept-field -->
-<metadata id="m3-figure">{"name": "c3-ept-field", "source": "figs/C3/c3-ept-field.py", "function": "field", "labels": ["fig:ept-field"], "sha256": "6b8d1050bb4810bfae2b421f7928c2bb03e8062cc0ccb3e242c0871b1fbedd08", "alt": "Two panels. (a) An accent ellipse centred at 2 with half-axes 1.41 along the real axis and 1 up; the eigenvalues 1 and 3 are black dots at its foci, and 400 grey dots, values x^H A x for random unit vectors, fill it. (b) A rounded convex accent curve, the boundary of the field of values of a random 8 by 8 matrix, with its eight eigenvalues inside as black dots; a dashed vertical line at 0.548 touches the curve on its right side, to the right of the rightmost eigenvalues at 0.427."}</metadata>
+<metadata id="m3-figure">{"name": "c3-ept-field", "source": "figs/C3/c3-ept-field.py", "function": "field", "labels": ["fig:ept-field"], "sha256": "49032ab8ab751e9a667f140c09af5007b0767c1d7f65166040e3425b33aac813", "alt": "Two panels. (a) An accent ellipse centred at 2 with half-axes 1.41 along the real axis and 1 up. The eigenvalues 1 and 3 are black dots at its foci, and 400 grey dots, values x^H A x for random unit vectors, fill it. (b) A rounded convex accent curve, the boundary of the field of values of a random 8 by 8 matrix, with its eight eigenvalues inside as black dots. A dashed vertical line at 0.548 touches the curve on its right side, to the right of the rightmost eigenvalues at 0.427."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

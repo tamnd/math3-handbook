@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.43pt" height="182.86pt" viewBox="0 0 299.43 182.86">
-<!-- figure c3-ept-random-perturbations from figs/C3/c3-ept-random-perturbations.py, function random_perturbations; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-random-perturbations", "source": "figs/C3/c3-ept-random-perturbations.py", "function": "random_perturbations", "labels": [], "sha256": "8508961a66d3442c392998d6c7d50bcc9f09e986693fa6c1566a5ecd7557d477", "alt": "Two panels with the same axes, the real axis from 0.5 to 5.5 and the imaginary axis from -0.12 to 0.12. (a) For the diagonal matrix, 500 grey dots sit on top of the five black dots at 1, 2, 3, 4 and 5 and cannot be told apart from them. (b) For the triangular matrix, the grey dots form clouds about the black dots, small at 1, wide at 3 and 4, where they reach 0.105 from the eigenvalue."}</metadata>
+<!-- figure c3-ept-random-perturbations from figs/C3/c3-ept-random-perturbations.py, function random_perturbations; fig:ept-random-perturbations -->
+<metadata id="m3-figure">{"name": "c3-ept-random-perturbations", "source": "figs/C3/c3-ept-random-perturbations.py", "function": "random_perturbations", "labels": ["fig:ept-random-perturbations"], "sha256": "4375e05d2b2aa05e2615cecfce8ddbae3ff95d856ef2c5b7e02dd1d798853a7c", "alt": "Two panels with the same axes, the real axis from 0.5 to 5.5 and the imaginary axis from -0.12 to 0.12. (a) For the diagonal matrix, 500 grey dots sit on top of the five black dots at 1, 2, 3, 4 and 5 and cannot be told apart from them. (b) For the triangular matrix, the grey dots form clouds about the black dots, small at 1, wide at 3 and 4, where they reach 0.105 from the eigenvalue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

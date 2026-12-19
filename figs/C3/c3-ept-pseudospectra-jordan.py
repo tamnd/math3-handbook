@@ -1,5 +1,5 @@
 """C3, Chapter 6, fig:ept-pseudospectra-jordan. The Jordan block J of order 16 with eigenvalue 0. Its
-eps-pseudospectra are discs about 0, since D J D^{-1} = e^{i phi} J for the unitary D = diag(e^{i k phi}). The
+eps-pseudospectra are discs about 0, since D J D^{-1} = e^{-i phi} J for the unitary D = diag(e^{i k phi}). The
 program finds the radii by bisection: 0.799, 0.577, 0.427 and 0.318 for eps = 10^{-2}, 10^{-4}, 10^{-6} and 10^{-8},
 each above eps^{1/16}. It checks them against the contours of log10 sigma_min(z I - J) on a grid of 61 by 61 points
 over [-1.1, 1.1]^2, which stay within 0.02 of the circles, and checks that the radius for eps = 10^{-16} is 0.10006,

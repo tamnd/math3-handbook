@@ -12,7 +12,7 @@ Let $\mathcal{X}$ and $\mathcal{Y}$ be subspaces of $\mathbb{C}^n$ of dimension 
 Let $\cos \theta_1 \ge \dots \ge \cos \theta_k$ be the singular values of $X^{*} Y$, with $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$. The numbers $\theta_i$ are the **canonical angles** between $\mathcal{X}$ and $\mathcal{Y}$. We write $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$.
 :::
 
-The singular values of $X^{*} Y$ are at most 1, and they do not change when $X$ and $Y$ are replaced by $X Q_1$ and $Y Q_2$ with unitary $Q_1$, $Q_2$. For $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. If $X^{*} Y = P \cos \Theta \, R^{*}$ is an SVD, the columns of $X P$ and $Y R$ are the principal vectors, pairs at the angles $\theta_i$. @fig:ept-angles shows two planes.
+They do not depend on the choice of bases. For $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. If $X^{*} Y = P \cos \Theta \, R^{*}$ is an SVD, the columns of $X P$ and $Y R$ are the principal vectors, pairs at the angles $\theta_i$. @fig:ept-angles shows two planes.
 
 ::: figure fig:ept-angles {fig=c3-ept-angles width=0.75}
 The planes $\operatorname{span}(e_1, e_2)$ and $\operatorname{span}(e_1, \cos 35^\circ e_2 + \sin 35^\circ e_3)$, with bases turned so that no basis vector of one lies in the other. The canonical angles are 0 and 35 degrees. The principal vectors are $e_1$ with $e_1$, and $e_2$ with the tilted vector (accent).
@@ -49,7 +49,7 @@ In panel (a) of @fig:ept-davis-kahan the measured sine is between $0.13$ and $0.
 The sine of the angle between invariant subspaces of $A$ and $A + E$ for symmetric $E$ of norm $\eta$. (a) $A = \operatorname{diag}(0, 1, 1.5, 2, 2.5, 3)$ and the eigenvector of 0, against the bound $\eta / \delta$ for 40 sizes $\eta$. All points lie below the dashed diagonal. (b) $A = \operatorname{diag}(1, 1.001, 3, 4, 5, 6)$. The single eigenvector of the eigenvalue near 1 (accent) turns far once $\eta$ passes $10^{-3}$. The plane of the two eigenvectors near 1 (black) obeys the bound with $\delta \approx 2$.
 :::
 
-So the single eigenvectors of a cluster are ill conditioned, while the invariant subspace of a cluster far from the rest is well conditioned. Algorithms should compute and test such a subspace as a whole.
+So the eigenvectors of a cluster are ill conditioned, while its invariant subspace is well conditioned when the cluster is far from the rest.
 
 ::: check chk:ept-subspaces
 1. Find the canonical angles between $\operatorname{span}(e_1, e_2)$ and $\operatorname{span}(e_1, e_3)$ in $\mathbb{R}^3$.

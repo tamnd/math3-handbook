@@ -22,7 +22,7 @@ For a multiple eigenvalue with a single Jordan block, $y^{*} x = 0$ instead (@ex
 
 ## The condition number of a simple eigenvalue
 
-C1 defined the [[eigenvalue-condition-number|condition number]] of a simple eigenvalue as $\kappa(\lambda) = \lVert y \rVert \lVert x \rVert / \lvert y^{*} x \rvert$ (@def:evc-eigenvalue-condition). It proved that $A + tE$ has an eigenvalue $\lambda(t)$ with $\lambda'(0) = y^{*} E x / y^{*} x$ (@prop:evc-condition-first-order). With left eigenvectors the proof is short. Differentiating $(A + t E) x(t) = \lambda(t) x(t)$, which is smooth for a simple root, gives
+C1 defined the [[eigenvalue-condition-number|condition number]] of a simple eigenvalue as $\kappa(\lambda) = \lVert y \rVert \lVert x \rVert / \lvert y^{*} x \rvert$ (@def:evc-eigenvalue-condition). It proved that $A + tE$ has an eigenvalue $\lambda(t)$ with $\lambda'(0) = y^{*} E x / y^{*} x$ (@prop:evc-condition-first-order). Differentiating $(A + t E) x(t) = \lambda(t) x(t)$, which is smooth for a simple root, gives
 $$ E x + A x'(0) = \lambda'(0) x + \lambda x'(0) . $$
 Multiplying by $y^{*}$ cancels the terms with $x'(0)$ and leaves $y^{*} E x = \lambda'(0) \, y^{*} x$.
 
@@ -32,10 +32,10 @@ For the matrix with rows $(1, c)$ and $(0, 2)$ the eigenvalue 1 has $x = e_1$ an
 $$ \kappa(1) = \sqrt{1 + c^{2}} . $$ {#eq:ept-kappa-2x2}
 The eigenvalue 2 has the same condition number.
 
-In @fig:ept-random-perturbations the eigenvalues of $T$ have the condition numbers 15.8, 76.7, 177.8, 195.9 and 79.8. They move by up to $0.105$, about half the first-order estimate $195.9 \cdot 10^{-3}$.
+In @fig:ept-random-perturbations the eigenvalues of the upper triangular $T$ of panel (b) have the condition numbers 15.8, 76.7, 177.8, 195.9 and 79.8. They move by up to $0.105$, about half the first-order estimate $195.9 \cdot 10^{-3}$.
 
 ::: figure fig:ept-random-perturbations {fig=c3-ept-random-perturbations width=0.9}
-The eigenvalues of $A + E$ for 100 random complex $E$ with $\lVert E \rVert = 10^{-3}$ (grey) and of $A$ (black). (a) $A = \operatorname{diag}(1, 2, 3, 4, 5)$: the clouds have radius at most $10^{-3}$. (b) $A = T$, upper triangular with the same diagonal and the entry 5 above it. The clouds grow with $\kappa(\lambda_i)$, and the largest move is $0.105$.
+The eigenvalues of $A + E$ for 100 random complex $E$ with $\lVert E \rVert = 10^{-3}$ (grey) and of $A$ (black). (a) $A = \operatorname{diag}(1, 2, 3, 4, 5)$: the clouds have radius at most $10^{-3}$. (b) $A = T$, upper triangular with the same diagonal and every entry above the diagonal equal to 5. The clouds grow with $\kappa(\lambda_i)$, and the largest move is $0.105$.
 :::
 
 If $V$ has unit columns $x_i$, the rows $y_i^{*}$ of $V^{-1}$ give $\kappa(\lambda_i) = \lVert y_i \rVert \le \kappa(V)$. So $\kappa(V)$ bounds all the eigenvalue condition numbers at once.
@@ -57,7 +57,7 @@ The tangent of the angle between $x$ and the perturbed eigenvector is $\lVert p(
 `EigenCondition` in `examples/C3/pspec/` computes $\kappa(\lambda)$ at a computed eigenvalue $\mu$.
 
 ::: algorithm alg:ept-eigencondition (The condition number of an eigenvalue)
-1. factor $A - \mu I = P L U$ with partial pivoting, replacing a zero pivot by $\varepsilon_{\mathrm{mach}} \lVert A \rVert_F$
+1. factor $A - \mu I = P L U$ with partial pivoting, replacing a pivot smaller than $\varepsilon_{\mathrm{mach}} \lVert A \rVert_F$ by that value
 2. $x \leftarrow$ a unit start vector; three times: solve $(A - \mu I) z = x$, $x \leftarrow z / \lVert z \rVert$
 3. factor $A^{*} - \bar{\mu} I$ in the same way, and find a unit $y$ by three steps of the same iteration
 4. return $\kappa = 1 / \lvert y^{*} x \rvert$ with the vectors $x$ and $y$

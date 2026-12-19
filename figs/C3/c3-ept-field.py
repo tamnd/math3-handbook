@@ -46,10 +46,10 @@ assert abs(OMEGA - np.linalg.eigvalsh((R + R.T) / 2).max()) < 1e-12 and abs(OMEG
 assert abs(EV.real.max() - 0.427) < 5e-4
 assert abs(max(abs(p) for p in BR) - 0.723) < 1e-3 and abs(np.linalg.norm(R, 2) - 0.954) < 5e-4
 
-ALT = ("Two panels. (a) An accent ellipse centred at 2 with half-axes 1.41 along the real axis and 1 up; the "
+ALT = ("Two panels. (a) An accent ellipse centred at 2 with half-axes 1.41 along the real axis and 1 up. The "
        "eigenvalues 1 and 3 are black dots at its foci, and 400 grey dots, values x^H A x for random unit "
        "vectors, fill it. (b) A rounded convex accent curve, the boundary of the field of values of a random 8 by "
-       "8 matrix, with its eight eigenvalues inside as black dots; a dashed vertical line at 0.548 touches the "
+       "8 matrix, with its eight eigenvalues inside as black dots. A dashed vertical line at 0.548 touches the "
        "curve on its right side, to the right of the rightmost eigenvalues at 0.427.")
 
 

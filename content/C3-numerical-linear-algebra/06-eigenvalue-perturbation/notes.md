@@ -12,8 +12,8 @@ H.-O. Kreiss proved his matrix theorem in 1962 to study the stability of differe
 
 ## Where it goes
 
-Chapter 7 develops the QR algorithm, whose backward stability combines with these bounds. Chapter 10 uses the residual bounds of @sec:ept-hermitian to stop the Lanczos iteration. Chapter 11 bounds GMRES by the field of values and the pseudospectra.
+Chapter 7 develops the QR algorithm, whose backward stability combines with these bounds. Chapter 10 uses the residual bound for its Ritz values (@prop:arn-residual). Chapter 11 bounds GMRES by the field of values and the pseudospectra. C10 Numerical PDE meets transient growth in the stability of difference schemes.
 
 ## Other books
 
-L. N. Trefethen and M. Embree [@trefethen2005] is the standard work on pseudospectra. G. Golub and C. Van Loan [@golubvanloan2013, Chapter 7] cover the perturbation theory of the unsymmetric eigenproblem, and B. Parlett [@parlett1998] the symmetric one. R. Horn and C. Johnson [@hornjohnson2013; @hornjohnson1991] treat Gershgorin's theorem, the Hoffman-Wielandt theorem and the field of values. J. Wilkinson [@wilkinson1965, Chapter 2] remains a rich source of examples.
+L. N. Trefethen and M. Embree [@trefethen2005] is the standard work on pseudospectra. G. Golub and C. Van Loan [@golubvanloan2013, Chapter 7] cover the perturbation theory of the unsymmetric eigenproblem, and B. Parlett [@parlett1998] the symmetric one. R. Horn and C. Johnson [@hornjohnson2013; @hornjohnson1991] treat Gershgorin's theorem, the Hoffman-Wielandt theorem and the field of values. J. Wilkinson [@wilkinson1965, Chapter 2] is rich in examples.

@@ -29,9 +29,9 @@ P2, Q2 = X @ U[:, 1], Y @ Vt[1]
 assert abs(abs(P1 @ E1) - 1) < 1e-12 and abs(abs(P2 @ E2) - 1) < 1e-12 and abs(abs(Q2 @ W) - 1) < 1e-12
 
 ALT = ("A picture in space. A horizontal square, the plane X, and a second square tilted up from it by 35 degrees, "
-       "the plane Y, meet along a common line drawn in black, the direction e_1 shared by both planes. From the "
+       "the plane Y. They meet along a common line drawn in black, the direction e_1 shared by both planes. From the "
        "origin an arrow in X and an arrow in Y run at right angles to the common line, and an arc between them "
-       "marks the canonical angle theta_2 = 35 degrees; along the common line the angle theta_1 is 0.")
+       "marks the canonical angle theta_2 = 35 degrees. Along the common line the angle theta_1 is 0.")
 
 S1 = 1.2
 

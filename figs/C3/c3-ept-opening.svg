@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.22pt" height="154.24pt" viewBox="0 0 164.22 154.24">
-<!-- figure c3-ept-opening from figs/C3/c3-ept-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-opening", "source": "figs/C3/c3-ept-opening.py", "function": "opening", "labels": [], "sha256": "4a65300eb29b65c598fd62964e0487d6892b72f67a9780e90524b84fe0d56619", "alt": "The complex plane near 0, from -0.15 to 0.15 in both directions. The eigenvalue 0 of the Jordan block is a black dot at the origin. Sixteen accent dots, the eigenvalues of the block with 10^{-16} in its corner, sit evenly on a dashed circle of radius 0.1 about the origin."}</metadata>
+<!-- figure c3-ept-opening from figs/C3/c3-ept-opening.py, function opening; fig:ept-opening -->
+<metadata id="m3-figure">{"name": "c3-ept-opening", "source": "figs/C3/c3-ept-opening.py", "function": "opening", "labels": ["fig:ept-opening"], "sha256": "d7aa938392481e1fa6d6ed817a8b9b0b1bbdb68ae90bde5ce5c06fa426bab190", "alt": "The complex plane near 0, from -0.15 to 0.15 in both directions. The eigenvalue 0 of the Jordan block is a black dot at the origin. Sixteen accent dots, the eigenvalues of the block with 10^{-16} in its corner, sit evenly on a dashed circle of radius 0.1 about the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

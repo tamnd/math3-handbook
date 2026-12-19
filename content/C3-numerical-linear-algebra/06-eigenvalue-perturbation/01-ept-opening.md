@@ -2,7 +2,7 @@
 title: A matrix whose eigenvalues move far
 ---
 
-Let $J$ be the Jordan block of order 16 with the eigenvalue 0, and let $E$ have the single entry $10^{-16}$ in the corner $(16, 1)$, about half a unit roundoff. Expanding along the first column,
+Let $J$ be the Jordan block of order 16 with the eigenvalue 0, and let $E$ have the single entry $10^{-16}$ in the corner $(16, 1)$, about one unit roundoff ($u = 2^{-53} \approx 1.1 \cdot 10^{-16}$). Expanding along the first column,
 $$ \det(z I - J - E) = z^{16} - 10^{-16} . $$ {#eq:ept-corner}
 Its roots are the 16 points $0.1 \, e^{2 \pi i k / 16}$ of @fig:ept-opening. A change of $10^{-16}$ has moved the eigenvalue by $0.1$.
 
@@ -12,11 +12,11 @@ C1 proved that every eigenvalue $\mu$ of $J_n(\lambda) + E$ satisfies $\lvert \m
 
 Let $T$ be the symmetric tridiagonal matrix of order 16 with 2 on the diagonal and $-1$ beside it, and add the same corner entry. By the Bauer-Fike theorem (@prop:man-bauer-fike) the eigenvalues move by at most $10^{-16}$. The computed eigenvalues of $T + E$ and $T$ agree to $10^{-14}$, the level of rounding.
 
-The difference lies in the eigenvectors: $T$ has an orthonormal basis of them, and $J$ has one.
+The difference lies in the eigenvectors: $T$ has an orthonormal basis of them, and $J$ has only one eigenvector, up to scaling.
 
 ## What a computed eigenvalue means
 
-The QR algorithm of C1 computes the exact eigenvalues of some $A + E$ with $\lVert E \rVert_2$ a modest multiple of $u \lVert A \rVert_2$, where $u = 2^{-53}$. So the question is: for which $z$ is there an $E$ of that size with $z$ an eigenvalue of $A + E$?
+The QR algorithm of C1 computes the exact eigenvalues of some $A + E$ with $\lVert E \rVert_2$ a modest multiple of $u \lVert A \rVert_2$. So the question is: for which $z$ is there an $E$ of that size with $z$ an eigenvalue of $A + E$?
 
 For the Jordan block the answer is the disc of radius about 0.1. At $z = 0.1$ the smallest singular value of $z I - J$ is $0.99 \cdot 10^{-16}$. Any point of the disc is as good an answer as 0, because the data do not determine the eigenvalue more closely.
 

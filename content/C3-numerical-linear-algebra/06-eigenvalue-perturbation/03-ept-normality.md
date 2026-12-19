@@ -2,7 +2,7 @@
 title: Normal and nonnormal matrices
 ---
 
-A matrix is [[normal-operator|normal]] when $A^{*} A = A A^{*}$, or equivalently when it has an orthonormal basis of eigenvectors. Normal matrices have the best conditioned eigenvalues, and this section measures how far a matrix is from normal.
+A matrix is [[normal-operator|normal]] when $A^{*} A = A A^{*}$, or equivalently when it has an orthonormal basis of eigenvectors. This section measures how far a matrix is from normal.
 
 ## The Bauer-Fike theorem
 
@@ -48,7 +48,7 @@ If $\delta \ge 1$, each $\delta^{k + 1} \ge \delta$, so $1 \le \theta / \delta$ 
 
 So eigenvalues move by at most $\lVert E \rVert$ for a normal matrix, but like $\lVert E \rVert^{1/n}$ for a large departure from normality. For $J_{16}$ the choice $\nu = \operatorname{dep}(J_{16}) = \sqrt{15}$ gives $\theta = 8.9 \cdot 10^{-8}$ for the perturbation of @fig:ept-opening, and the bound $\theta^{1/16} = 0.36$. The choice $\nu = \lVert N \rVert = 1$ gives $\theta = 1.6 \cdot 10^{-15}$ and the bound $0.119$ of @sec:ept-opening, close to the true $0.1$.
 
-The matrix with rows $(0, \eta)$ and $(0, 0)$ is defective, so the Bauer-Fike theorem says nothing. Its departure from normality is $\eta$, and the proof gives $\delta \le \lVert E \rVert + (\eta \lVert E \rVert)^{1/2}$ (@exr:ept-henrici-2x2). So a nearly normal matrix is nearly as stable as a normal one.
+The matrix with rows $(0, \eta)$ and $(0, 0)$ is defective, so the Bauer-Fike theorem says nothing. Its departure from normality is $\eta$, and the proof gives $\delta \le \lVert E \rVert + (\eta \lVert E \rVert)^{1/2}$ (@exr:ept-henrici-2x2). So when $\eta$ is at most of the order of $\lVert E \rVert$, a nearly normal matrix is nearly as stable as a normal one.
 
 ::: check chk:ept-normality
 1. Compute $\operatorname{dep}(A)$ for the matrix with rows $(1, 1, 0)$, $(0, 2, 1)$ and $(0, 0, 3)$ of @fig:ept-bauer-fike.

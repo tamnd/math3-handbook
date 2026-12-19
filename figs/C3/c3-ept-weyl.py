@@ -23,8 +23,7 @@ assert 0.26 < np.linalg.norm(D) < 0.27 and 0.48 < np.linalg.norm(E) < 0.49
 
 ALT = ("Two horizontal rows over the real line from 0.5 to 7.5. The upper row has six black dots at 1, 2.2, 3, "
        "4.5, 6 and 7, the eigenvalues of A. The lower row has six grey bars of length 0.6 centred at the same "
-       "points, and in each bar an accent dot, the eigenvalue of A + E; the dot at 2.2 has moved to 1.99, the "
-       "farthest.")
+       "points. In each bar is an accent dot, the eigenvalue of A + E. The dot at 2.2 has moved farthest, to 1.99.")
 
 
 @figure("c3-ept-weyl", size=(WIDE, 1.3), aspect="auto", alt=ALT)

@@ -23,7 +23,7 @@ Let $A$ be an $n \times n$ matrix.
 For a unit eigenvector $x$ with $A x = \lambda x$ we get $x^{*} A x = \lambda$, which proves the first claim. The other claims are @exr:ept-field-basic.
 :::
 
-The field of values can be much larger than the convex hull of the eigenvalues. For a $2 \times 2$ matrix it has an exact description.
+For a $2 \times 2$ matrix $W(A)$ has an exact description.
 
 ::: proposition prop:ept-elliptical-range (Elliptical range theorem)
 Let $A$ be $2 \times 2$ with the eigenvalues $\lambda_1$ and $\lambda_2$. Then $W(A)$ is the closed elliptical disc with foci $\lambda_1$ and $\lambda_2$ and minor axis of length $\operatorname{dep}(A)$. If $\operatorname{dep}(A) = 0$, it is the segment from $\lambda_1$ to $\lambda_2$.
@@ -64,7 +64,7 @@ Since $\operatorname{Re} x^{*} A x = x^{*} H x$ with $H = (A + A^{*}) / 2$, the 
 `FieldBoundary` in `examples/C3/pspec/` writes $H = P + i Q$ as the real symmetric matrix with the blocks $P$, $-Q$, $Q$ and $P$, which has the same eigenvalues twice, and uses a Jacobi solver. @fig:ept-field shows two fields of values.
 
 ::: figure fig:ept-field {fig=c3-ept-field width=0.9}
-(a) $W(A)$ for the rows $(1, 2)$ and $(0, 3)$: the disc $(u - 2)^{2} / 2 + v^{2} \le 1$ (accent) with foci 1 and 3 (black). Grey dots are $x^{*} A x$ for 400 random unit $x$. (b) A random real $R$ of order 8: the boundary of $W(R)$ from 180 directions and the eigenvalues. The numerical abscissa is $0.548$ (dashed), against $0.427$ for the eigenvalues. The numerical radius is $0.723$, and $\lVert R \rVert = 0.954$.
+(a) $W(A)$ for the rows $(1, 2)$ and $(0, 3)$: the elliptical disc $(u - 2)^{2} / 2 + v^{2} \le 1$ (accent) with foci 1 and 3 (black). Grey dots are $x^{*} A x$ for 400 random unit $x$. (b) A random real $R$ of order 8: the boundary of $W(R)$ from 180 directions and the eigenvalues. The numerical abscissa is $0.548$ (dashed), against $0.427$ for the eigenvalues. The numerical radius is $0.723$, and $\lVert R \rVert = 0.954$.
 :::
 
 ## The numerical abscissa and the exponential
@@ -86,13 +86,13 @@ For every $n \times n$ matrix $A$,
 $$ K(A) \le \sup_{k \ge 0} \lVert A^k \rVert \le e \, n \, K(A) . $$
 :::
 
-For the lower bound let $M = \sup_k \lVert A^k \rVert < \infty$. For $\lvert z \rvert > 1$ the Neumann series $(z I - A)^{-1} = \sum_{k \ge 0} A^k / z^{k + 1}$ has norm at most $M / (\lvert z \rvert - 1)$. The upper bound is harder (@exr:ept-kreiss). Kreiss proved a much larger constant [@kreiss1962], LeVeque and Trefethen $2 e n$ [@leveque1984], and Spijker $e n$ [@spijker1991].
+For the lower bound let $M = \sup_k \lVert A^k \rVert < \infty$. For $\lvert z \rvert > 1$ the Neumann series $(z I - A)^{-1} = \sum_{k \ge 0} A^k / z^{k + 1}$ has norm at most $M / (\lvert z \rvert - 1)$. The upper bound is harder (@exr:ept-kreiss).
 
 ::: figure fig:ept-transient {fig=c3-ept-transient width=0.9}
-(a) $\lVert A^k \rVert$ for the rows $(0.9, 5)$ and $(0, 0.8)$. It rises to $13.48$ at $k = 6$, then decays like $0.9^{k}$ (dashed curve). The dashed line is $K(A) = 8.61$. (b) $\lVert e^{tB} \rVert$ for $B = A - I$, with spectral abscissa $-0.1$. It starts with the slope $\omega(B) = 2.35$ (black segment) and peaks at $12.5$ near $t = 6.9$.
+(a) $\lVert A^k \rVert$ for the rows $(0.9, 5)$ and $(0, 0.8)$. It rises to $13.48$ at $k = 6$, then decays. The dashed curve is $0.9^{k}$, the rate of the spectral radius. The dashed line is $K(A) = 8.61$. (b) $\lVert e^{tB} \rVert$ for $B = A - I$, with spectral abscissa $-0.1$. It starts with the slope $\omega(B) = 2.35$ (black segment) and peaks at $12.5$ near $t = 6.9$.
 :::
 
-In panel (a) the bounds of @thm:ept-kreiss read $8.61 \le 13.48 \le 46.8$. The eigenvalues do not suggest a growth by a factor of 13. The field of values predicts its start, and the pseudospectra bound its size. Kreiss proved his theorem to decide when difference schemes for differential equations are stable.
+In panel (a) the bounds of @thm:ept-kreiss read $8.61 \le 13.48 \le 46.8$. The eigenvalues do not suggest a growth by a factor of 13. The field of values predicts the start of $\lVert e^{tB} \rVert$, and the pseudospectra bound its size.
 
 ::: check chk:ept-field
 1. Find $W(A)$ and $\omega(A)$ for $A = \operatorname{diag}(1, i)$.
