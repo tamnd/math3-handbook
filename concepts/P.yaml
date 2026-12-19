@@ -309,8 +309,6 @@
     en: [uniform distributions, uniform law]
   home: P1/06-continuous-distributions/01-cl-uniform
   prerequisites: [density]
-# vi: the rate λ of an exponential law, a gamma law or a Poisson process is "cường độ",
-# never "tốc độ" (docs/vi-terms-audit.md, section 4). "tốc độ" stays for a rate of convergence.
 - id: exponential-distribution
   term:
     en: exponential distribution
@@ -319,6 +317,17 @@
     en: [exponential distributions, exponential law]
   home: P1/06-continuous-distributions/02-cl-exponential
   prerequisites: [density, exponential-function]
+# The rate λ of an exponential law, of a gamma law and of a Poisson process. vi: "cường độ", never "tốc độ"
+# (docs/vi-terms-audit.md, section 4). "tốc độ" stays for a rate of convergence, "tốc độ mũ" and "hàm tốc độ".
+# No home yet: no English section prints the rate in bold.
+- id: exponential-rate
+  term:
+    en: rate of an exponential law
+    vi: cường độ
+  forms:
+    en: [rate of a Poisson process, rate of a gamma law]
+    vi: [cường độ của phân phối mũ, cường độ của quá trình Poisson, cường độ của phân phối gamma]
+  prerequisites: [exponential-distribution]
 - id: normal-distribution
   term:
     en: normal distribution

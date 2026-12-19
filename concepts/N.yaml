@@ -845,18 +845,31 @@
     vi: phương pháp Newton
   home: N1/13-numerical/04-num-newton
   prerequisites: [limit-of-sequence, bisection-method]
+# A quadrature rule for an integral. vi: "công thức hình thang", never "quy tắc hình thang" (docs/vi-terms-audit.md, section 4).
 - id: trapezoidal-rule
   term:
     en: trapezoidal rule
     vi: công thức hình thang
   home: N1/13-numerical/05-num-quadrature
   prerequisites: [function, interval]
+# A quadrature rule for an integral. vi: "công thức Simpson", never "quy tắc Simpson".
 - id: simpson-rule
   term:
     en: Simpson's rule
     vi: công thức Simpson
   home: N1/13-numerical/05-num-quadrature
   prerequisites: [trapezoidal-rule]
+# A quadrature rule for an integral (and, in C1, the explicit and implicit midpoint ODE methods). vi: "công thức
+# trung điểm", never "quy tắc trung điểm". It is not S.yaml midpoint-formula, the coordinates of a midpoint, which has
+# the same vi words; the context shows which one is meant. No home yet: no English section prints it in bold.
+- id: midpoint-rule
+  term:
+    en: midpoint rule
+    vi: công thức trung điểm
+  forms:
+    en: [midpoint rules, explicit midpoint rule, implicit midpoint rule]
+    vi: [công thức trung điểm hiện, công thức trung điểm ẩn]
+  prerequisites: [function, interval]
 - id: richardson-extrapolation
   term:
     en: Richardson extrapolation
