@@ -52,6 +52,12 @@ return m, r, g.Deg() == 0
 
 For $J$ of @ex:ssm-jordan it gives $m = (x - 2)^2$, $g = x - 2$ and $r = x - 2$, so $V_J$ is not semisimple. For $A = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ it gives $m = x^2 + 1$ and $g = 1$. For the block matrix $\operatorname{diag}(J, 5)$ it gives $m = (x - 2)^2 (x - 5)$ and $r = (x - 2)(x - 5)$. The tests of the package check these cases.
 
+::: pitfall pit:ssm-derivative-char-p (The test needs characteristic $0$)
+The argument after @eq:ssm-derivative uses $e_i \neq 0$ and $p_i' \neq 0$. Both can fail in characteristic $p$. Let $K = \mathbb{F}_p(t)$ and $m = x^p - t$. This polynomial is irreducible over $K$, so the companion matrix $A$ of $m$ gives a simple module $V_A \cong K[x]/(m)$. But $m' = p x^{p-1} = 0$, so $\gcd(m, m') = m$, and the test of @alg:ssm-test, run over $K$, would say that $V_A$ is not semisimple. Over a finite field each irreducible $p_i$ has $p_i' \neq 0$. Then $g = 1$ exactly when $m$ has no square factor, so the answer of the test is right. The part $r$ can be wrong when $\operatorname{char} k$ divides some $e_i$.
+:::
+
+Over $\mathbb{R}$ the irreducible polynomials have degree $1$ or $2$. A real polynomial of degree $2$ with roots $a \pm bi$, $b \neq 0$, gives the simple module $\mathbb{R}[x]/((x - a)^2 + b^2)$. In the basis $1, x - a$, the operator $x$ has the matrix $\begin{bmatrix} a & -b \\ b & a \end{bmatrix}$, a rotation followed by a scaling. So a real operator is semisimple exactly when it is similar to a block diagonal matrix with blocks $(c)$ and blocks of this form.
+
 ::: check chk:ssm-operators
 1. Is $V_A$ semisimple for $A = \begin{bmatrix} 1 & 1 \\ 0 & 2 \end{bmatrix}$ over $\mathbb{Q}$?
 2. Let $N \neq 0$ be nilpotent. Show that $V_N$ is not semisimple.

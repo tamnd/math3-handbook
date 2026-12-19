@@ -59,6 +59,10 @@ For a vector space $V$ over a division ring $D$, the lines $Dv$ are simple and $
 
 The group $\mathbb{Z}/6 = \mathbb{Z}/2 \oplus \mathbb{Z}/3$ is semisimple. The group $\mathbb{Z}/4$ is not: its only simple submodule is $2\mathbb{Z}/4$ (@fig:ssm-simple), so the sum of its simple submodules is not all of $\mathbb{Z}/4$. In the third form, the submodule $2\mathbb{Z}/4$ has no complement. The group $\mathbb{Z}$ is not semisimple, since it has no simple submodule at all (@pit:ssm-no-simple-quotient).
 
+::: example ex:ssm-infinite-sum (A sum and a product over all primes)
+Let $M = \bigoplus_p \mathbb{Z}/p$, over all primes $p$, and $P = \prod_p \mathbb{Z}/p$. The sum $M$ is semisimple by definition, and it is not finitely generated. The product $P$ contains $M$ as the sequences with finitely many nonzero terms. The element $u = (1, 1, 1, \dots)$ of $P$ has infinite order, since $nu$ is not $0$ in the place of a prime $p > n$. So $\mathbb{Z}u \cong \mathbb{Z}$ lies in $P$. A submodule of a semisimple module is semisimple (@prop:ssm-sub-quotient below), and $\mathbb{Z}$ is not, so $P$ is not semisimple. Here the simple submodules of $P$ are the $\mathbb{Z}/p$ in their places, and their sum is $M$, not $P$.
+:::
+
 ::: proposition prop:ssm-sub-quotient (Submodules, quotients and sums)
 Submodules, quotients and direct sums of semisimple modules are semisimple.
 :::

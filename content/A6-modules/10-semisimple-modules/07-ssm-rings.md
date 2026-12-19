@@ -55,7 +55,15 @@ So each finite product $\prod M_{n_i}(D_i)$ is semisimple. Fields are semisimple
 
 The ring $\mathbb{Z}$ is not semisimple: its nonzero ideals $n\mathbb{Z}$ are isomorphic to $\mathbb{Z}$, so it has no simple submodule. In the third form of the theorem, the module $\mathbb{Z}/2$ is not projective over $\mathbb{Z}$, since it is not free (@thm:proj-pid-free). For the same reasons $k[x]$ is not semisimple. A semisimple ring has finite length (@cor:ssm-ring-finite), and these rings have infinite chains of ideals.
 
-The ring $T_2(k)$ of upper triangular matrices has finite length, and still it is not semisimple. Its column module $k^2$ has the submodule $ke_1$ with no complement (@pit:ssm-schur-converse), so it is not semisimple, and @thm:ssm-ring-modules applies. Chapter 12 measures this defect with the Jacobson radical.
+The ring $T_2(k)$ of upper triangular matrices has finite length, and still it is not semisimple. Its column module $k^2$ has the submodule $ke_1$ (@pit:ssm-schur-converse). A vector with second entry $c \neq 0$ generates $k^2$, since $E_{22}$ and $E_{12}$ take it to $ce_2$ and $ce_1$. So the submodules are $0$, $ke_1$ and $k^2$, and $ke_1$ has no complement. So $k^2$ is not semisimple, and @thm:ssm-ring-modules applies. Chapter 12 measures this defect with the Jacobson radical.
+
+::: example ex:ssm-f2-c3 (The ring $\mathbb{F}_2[C_3]$ and the permutation module)
+Let $R = \mathbb{F}_2[C_3]$ with $C_3 = \langle g \rangle$. By @thm:ssm-cyclic-group it is semisimple, with $x^3 - 1 = (x + 1)(x^2 + x + 1)$ over $\mathbb{F}_2$. The element $e = 1 + g + g^2$ has $ge = e$, so $e^2 = 3e = e$. Then $f = 1 + e = g + g^2$ also has $f^2 = f$, and $ef = 0$. So
+$$ R = Re \oplus Rf , \qquad Re = \{0, e\} \cong \mathbb{F}_2 , \qquad Rf = \{0, f, 1 + g, 1 + g^2\} \cong \mathbb{F}_4 . $$
+On $Re$ the element $g$ acts as $1$. On $Rf$ it acts as an element of order $3$ in the field $\mathbb{F}_4$, with unit $f$. These are the two simple $R$-modules, by @cor:ssm-ring-finite.
+
+Now let $C_3$ permute the coordinates of $V = \mathbb{F}_2^3$ in a cycle. By @thm:ssm-ring-modules, $V$ is semisimple. Indeed $V = eV \oplus fV$, where $eV$ is the line of $(1, 1, 1)$ and $fV$ is the plane of the vectors with coordinate sum $0$. They meet in $0$, since $1 + 1 + 1 = 1$ in $\mathbb{F}_2$. Over $\mathbb{F}_3$ the same module is not semisimple: there $1 + 1 + 1 = 0$, so the line of $(1, 1, 1)$ lies in the plane of sum $0$, and it has no invariant complement.
+:::
 
 ::: check chk:ssm-rings
 1. Is $\mathbb{Z}/30$ a semisimple ring? Is $\mathbb{Z}/12$?

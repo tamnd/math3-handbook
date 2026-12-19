@@ -43,6 +43,8 @@ Let $D$ be a division ring and $n \geq 1$.
 
 By @prop:ssm-simple-cyclic, $D^n \cong M_n(D)/\mathfrak{m}$ for a maximal left ideal. With $s = e_1$, the ideal $\mathfrak{m} = \operatorname{Ann}(e_1)$ consists of the matrices whose first column is $0$. So the maximal left ideals of $M_n(D)$ are not two-sided ideals, while $M_n(D)$ has no two-sided ideals other than $0$ and itself.
 
+For an algebra $R$ of finite dimension over a field $k$, each simple module is a quotient $R/\mathfrak{m}$, so its dimension is at most $\dim_k R$. Take $R = T_2(k)$, the upper triangular $2 \times 2$ matrices, and let $N = kE_{12}$, a two-sided ideal with $N^2 = 0$. Let $S$ be simple. Then $NS$ is a submodule of $S$. If $NS = S$, then $S = N(NS) = N^2 S = 0$, which is impossible. So $NS = 0$, and the matrix $\begin{bmatrix} a & b \\ 0 & d \end{bmatrix}$ acts on $S$ as $\operatorname{diag}(a, d)$. The diagonal matrices form the ring $k \times k$, so $S$ is one of the two lines on which the matrix acts as $a$ or as $d$. Both occur, as the submodule $ke_1$ of $k^2$ and as the quotient $k^2/ke_1$.
+
 ## Simple quotients
 
 @fig:ssm-simple compares the lattice of submodules of a simple module with that of $\mathbb{Z}/4$. The group $\mathbb{Z}/4$ is not simple, but it has a simple submodule, $2\mathbb{Z}/4$, and a simple quotient, $(\mathbb{Z}/4)/(2\mathbb{Z}/4) \cong \mathbb{Z}/2$.

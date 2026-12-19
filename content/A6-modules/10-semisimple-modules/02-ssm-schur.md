@@ -40,6 +40,8 @@ The map $f$ is $k$-linear on the space $S \neq 0$ of finite dimension. Its chara
 
 The condition on $k$ is needed. Over $\mathbb{R}$, the module $S = \mathbb{R}[x]/(x^2 + 1)$ is simple over $A = \mathbb{R}[x]$, since $x^2 + 1$ is irreducible. Its $A$-linear maps are the maps $s \mapsto as$ with $a$ in the commutative ring $S$ (@thm:lmod-end-of-r, with $R = S$, since $A$ acts through $S$). So $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. This is a division ring larger than $\mathbb{R}$. In the basis $1, x$, the class of $x$ acts as the rotation $J$ by a right angle. The maps that commute with $J$ are the $a I + b J$, the copy of $\mathbb{C}$ in $M_2(\mathbb{R})$.
 
+The same happens for a group algebra. The cyclic group $C_3 = \langle g \rangle$ acts on $S = \mathbb{Q}[x]/(x^2 + x + 1) \cong \mathbb{Q}(\omega)$ by $g s = \omega s$, with $\omega$ the class of $x$. A subspace of $S$ that is invariant under $\omega$ is $0$, a line, or $S$. A line $\mathbb{Q}s$ would make $s$ an eigenvector, and $\omega$ has no rational eigenvalue. So $S$ is a simple $\mathbb{Q}[C_3]$-module, and $\operatorname{End}(S) \cong \mathbb{Q}(\omega)$ has dimension $2$ over $\mathbb{Q}$. Over $\mathbb{C}$ the operator $\omega$ has the two eigenvalues $\omega$ and $\omega^2$, and $\mathbb{C} \otimes_{\mathbb{Q}} S$ splits into two lines, each with ring of endomorphisms $\mathbb{C}$.
+
 The finite dimension is also needed. The field $k(t)$ of rational functions is a simple module over itself, as each field is. Its endomorphisms over $k(t)$ are the products by elements of $k(t)$, which is larger than $k$ (@exr:ssm-which-simple).
 
 ::: pitfall pit:ssm-schur-converse (The converse fails)

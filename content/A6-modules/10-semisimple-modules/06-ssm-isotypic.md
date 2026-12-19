@@ -22,6 +22,18 @@ Let $T \subseteq M$ be a submodule with $T \cong S$, and let $\pi_i : M \to S_i$
 
 So the isotypic components do not depend on the decomposition. When $M$ is a finite direct sum, the number $n_S$ of indices $i$ with $S_i \cong S$ does not depend on it either. A direct sum $S_1 \oplus \dots \oplus S_r$ of simple modules has the composition series $S_1 \oplus \dots \oplus S_r \supset S_2 \oplus \dots \oplus S_r \supset \dots \supset 0$, with the factors $S_1, \dots, S_r$. By the Jordan-Hölder theorem (@thm:flen-jordan-holder), $n_S$ is the number of composition factors of $M$ isomorphic to $S$. It is the *multiplicity* of $S$ in $M$, and $M_S \cong S^{n_S}$.
 
+The multiplicity can be found without a decomposition. Let $D = \operatorname{End}_R(S)$. The maps $S \to M$ form a right vector space $\operatorname{Hom}_R(S, M)$ over $D$, with $\varphi \cdot d = \varphi \circ d$.
+
+::: proposition prop:ssm-multiplicity (Multiplicity as a dimension)
+Let $M = S_1 \oplus \dots \oplus S_r$ with simple $S_i$, and $S$ simple with $D = \operatorname{End}_R(S)$. Then $n_S = \dim_D \operatorname{Hom}_R(S, M)$.
+:::
+
+::: proof
+A map into a finite direct sum is the family of its components, so $\operatorname{Hom}_R(S, M) \cong \bigoplus_i \operatorname{Hom}_R(S, S_i)$ as right $D$-spaces. By @thm:ssm-schur, $\operatorname{Hom}_R(S, S_i) = 0$ when $S_i \not\cong S$. When $\alpha : S \to S_i$ is an isomorphism, each map $S \to S_i$ is $\alpha \circ d$ for one $d \in D$. So that summand has dimension $1$, and the dimensions add up to $n_S$.
+:::
+
+For an operator $A$ on $V$ and $S = k[x]/(x - \lambda)$, a map $S \to V_A$ is fixed by the image $v$ of $1$, and $v$ can be any vector with $Av = \lambda v$. So $\operatorname{Hom}(S, V_A)$ is the eigenspace of $\lambda$, and for a diagonalizable $A$ the multiplicity is its dimension. For $M = \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/3$ and $S = \mathbb{Z}/2$, the maps $S \to M$ are given by the elements $v$ with $2v = 0$. They form $(\mathbb{Z}/2)^2$, so $n_S = 2$.
+
 For an operator $A$ on $\mathbb{C}^n$ that is diagonalizable, the simple summands of $V_A$ are lines $\mathbb{C}[x]/(x - \lambda)$, one type for each eigenvalue $\lambda$. The isotypic components are the eigenspaces, and the multiplicities are their dimensions. For $\mathbb{Q}[C_6]$ as a module over itself, the four summands of @eq:ssm-x6 have four types, so each isotypic component is one summand, with multiplicity $1$.
 
 ## The endomorphisms
