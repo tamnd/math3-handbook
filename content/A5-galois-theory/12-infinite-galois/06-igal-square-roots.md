@@ -27,7 +27,7 @@ Suppose $\sqrt{q} \in L_n$, with $q = p_{n+1}$. Each $\varepsilon$ sends $\sqrt 
 For example, the sign vector that changes $\sqrt 2$ and $\sqrt 3$ and fixes the other $\sqrt{p_i}$ fixes $\sqrt 6$ and $\sqrt{30}$, and changes $\sqrt{10}$ and $\sqrt{15}$. @fig:igal-quadratic-lattice shows the seven quadratic subfields of $L_3 = \mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$, each with its subgroup $H_d$.
 
 ::: figure fig:igal-quadratic-lattice {fig=a5-igal-quadratic-lattice width=0.95}
-The seven quadratic subfields $\mathbb{Q}(\sqrt d)$ of $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$, for $d = 2, 3, 5, 6, 10, 15, 30$. Each box gives a field and the condition on the signs $(\varepsilon_2, \varepsilon_3, \varepsilon_5)$ that defines its subgroup of index 2. The edges from $\mathbb{Q}$ have degree 2 and those to the top have degree 4. In $L$ the same conditions define the closed subgroups $H_d$ of index 2.
+The seven quadratic subfields $\mathbb{Q}(\sqrt d)$ of $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$, for $d = 2, 3, 5, 6, 10, 15, 30$. Each box gives a field and the condition on the signs $(\varepsilon_1, \varepsilon_2, \varepsilon_3)$ of $\sqrt 2, \sqrt 3, \sqrt 5$ that defines its subgroup of index 2. The edges from $\mathbb{Q}$ have degree 2 and those to the top have degree 4. In $L$ the same conditions define the closed subgroups $H_d$ of index 2.
 :::
 
 ## Subgroups of index 2 that are not closed
@@ -48,7 +48,7 @@ Let $W \subseteq G$ be the sequences with finitely many 1s. It is a countable su
 
 For each nonempty $S \subseteq B$ there is one linear map $f_S \colon V \to \mathbb{F}_2$ with $f_S(b) = 1$ for $b \in S$ and $f_S(b) = 0$ for $b \notin S$. Let $H_S$ be the kernel of $G \to V \to \mathbb{F}_2$. Different $S$ give different maps, and so different subgroups of index 2. By Cantor's theorem (@thm:cantor-power-set) there are uncountably many $S$.
 
-Each $H_S$ contains $W$. Every $\varepsilon \in G$ agrees on $L_n$ with an element of $W$: cut its sequence off after $n$ terms. So $W$ is dense, and $\overline{H_S} = G \neq H_S$. Only countably many of the $H_S$ can be closed, by part 1.
+Each $H_S$ contains $W$. Every $\varepsilon \in G$ agrees on $L_n$ with an element of $W$: cut its sequence off after $n$ terms. So $W$ is dense, and $\overline{H_S} = G \neq H_S$. So no $H_S$ is closed, and the $H_S$ are uncountably many dense subgroups of index 2.
 :::
 
 So the naive correspondence breaks in two ways. Many subgroups have the same fixed field $\mathbb{Q}$. And a subgroup of finite index need not have a fixed field of the same degree. The proof names no single $H_S$. It chooses a basis of an uncountable space, and that choice rests on Zorn's lemma (@thm:fld-zorn).

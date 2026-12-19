@@ -6,7 +6,7 @@ For $\overline{\mathbb{F}}_p$ the automorphisms were read off from the finite su
 
 ## Galois groups as inverse limits
 
-An algebraic extension $L/K$, finite or not, is called Galois when it is normal (@def:sepn-normal) and separable. This is @def:ftgt-galois-extension without the condition that $L/K$ is finite. We write $\operatorname{Gal}(L/K)$ for $\operatorname{Aut}(L/K)$. The extensions $\overline{\mathbb{F}}_p/\mathbb{F}_p$, $\mathbb{Q}(\zeta_{p^k} : k \geq 1)/\mathbb{Q}$ and $\overline{\mathbb{Q}}/\mathbb{Q}$ are Galois.
+An algebraic extension $L/K$, finite or not, is called Galois when it is normal (@def:sepn-normal) and separable. This is @def:ftgt-galois-extension without the condition that $L/K$ is finite. We write $\operatorname{Gal}(L/K)$ for $\operatorname{Aut}(L/K)$. The extensions $\overline{\mathbb{F}}_p/\mathbb{F}_p$, $\mathbb{Q}(\zeta_{p^k} : k \geq 1)/\mathbb{Q}$ and $\overline{\mathbb{Q}}/\mathbb{Q}$ (@ex:fext-algebraic-numbers) are Galois, where $\zeta_{p^k} = e^{2\pi i/p^k}$.
 
 ::: proposition prop:igal-finite-pieces (Finite Galois pieces)
 Let $L/K$ be Galois, and let $\mathcal{E}$ be the set of intermediate fields $E$ with $E/K$ finite Galois.
@@ -42,7 +42,7 @@ For $\overline{\mathbb{F}}_p$ the fields in $\mathcal{E}$ are the $\mathbb{F}_{p
 
 ## Extending automorphisms
 
-The fundamental theorem needs more: each automorphism of a finite piece must extend to $L$. We prove this when $L$ is countable. That covers every extension in this chapter. An algebraic extension of a countable field is countable, since there are countably many polynomials and each has finitely many roots (@prop:card-countable-union).
+The fundamental theorem needs more: each automorphism of a finite piece must extend to $L$. We prove this when $L$ is countable. That covers every extension in this chapter except the general $K^{\mathrm{sep}}$ of @sec:igal-absolute. An algebraic extension of a countable field is countable, since there are countably many polynomials and each has finitely many roots (@prop:card-countable-union).
 
 ::: proposition prop:igal-extend (Extending embeddings)
 Let $L/K$ be Galois with $L$ countable, and let $F$ be an intermediate field. Each homomorphism $\rho \colon F \to L$ that fixes $K$ extends to an automorphism of $L$.

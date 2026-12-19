@@ -4,7 +4,7 @@ For n | 12 the open subgroup n Zhat of Zhat = Gal(closure of F_p / F_p) fixes F_
 [F_(p^n) : F_p]. Both panels put n at height log2 n, so Zhat sits at the bottom with F_p, and the edges carry the
 indices (left) and degrees (right), 2 or 3. The closed subgroup {0} sits at the top with the whole closure, above a
 dotted gap. Beside Zhat is the subgroup Z of the powers of the Frobenius: it is dense, its closure is Zhat, and it
-fixes F_p too. The program checks the divisibility and that index equals degree on each edge.
+fixes F_p too. The program checks the divisors and the number of edges.
 """
 
 import math

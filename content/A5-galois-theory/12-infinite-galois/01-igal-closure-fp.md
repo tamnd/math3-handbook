@@ -21,7 +21,7 @@ Let $\Omega = \bigcup_n K_n$ as above.
 :::
 
 ::: proof
-1. Take $n \geq d$, so that $d \mid n!$. By @thm:ffld-subfields, $K_n$ has a subfield with $p^d$ elements, namely the roots of $x^{p^d} - x$ in $K_n$. That polynomial has at most $p^d$ roots in $\Omega$, so every subfield of $\Omega$ with $p^d$ elements is this set of roots.
+1. Take $n \geq d$, so that $d \mid n!$. By @thm:ffld-subfields, $K_n$ has a subfield with $p^d$ elements, namely the roots of $x^{p^d} - x$ in $K_n$. Each element $a$ of a subfield with $p^d$ elements satisfies $a^{p^d} = a$, by Lagrange's theorem in its unit group. That polynomial has at most $p^d$ roots in $\Omega$, so every subfield of $\Omega$ with $p^d$ elements is this set of roots.
 
 2. An element of $\Omega$ lies in some $K_n = \mathbb{F}_{p^{n!}}$. If $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^d}$, then $m \mid d$ by @thm:ffld-subfields. If $m \mid d$, each root of $x^{p^m} - x$ is a root of $x^{p^d} - x$.
 
@@ -111,7 +111,7 @@ func code(f []int, p int) int {
 
 ## Automorphisms as compatible families
 
-Let $G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$. The Frobenius map $\operatorname{Fr}(a) = a^p$ is an automorphism of $\overline{\mathbb{F}}_p$. It is one to one, and it maps each $\mathbb{F}_{p^n}$ onto itself by @def:ffld-frobenius, so it is onto. Each $\sigma \in G$ maps the roots of $x^{p^n} - x$ to roots, so it maps $\mathbb{F}_{p^n}$ onto itself. By @thm:ffld-galois-cyclic, the restriction of $\sigma$ to $\mathbb{F}_{p^n}$ is $\operatorname{Fr}^{a}$ for exactly one $a \in \mathbb{Z}/n$. Call it $a_n(\sigma)$.
+Let $G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$. The Frobenius map $\operatorname{Fr}(a) = a^p$ is an automorphism of $\overline{\mathbb{F}}_p$. It is one to one, and it maps each $\mathbb{F}_{p^n}$ onto itself by @thm:ffld-galois-cyclic, so it is onto. Each $\sigma \in G$ maps the roots of $x^{p^n} - x$ to roots, so it maps $\mathbb{F}_{p^n}$ onto itself. By @thm:ffld-galois-cyclic, the restriction of $\sigma$ to $\mathbb{F}_{p^n}$ is $\operatorname{Fr}^{a}$ for exactly one $a \in \mathbb{Z}/n$. Call it $a_n(\sigma)$.
 
 ::: definition def:igal-zhat (Profinite integers)
 A compatible family is a sequence $(a_n)_{n \geq 1}$ with $a_n \in \mathbb{Z}/n$ and $a_n \equiv a_m \pmod m$ whenever $m \mid n$. The **profinite integers** $\widehat{\mathbb{Z}}$ are the compatible families, added and multiplied level by level.
@@ -198,7 +198,7 @@ For $n = 1, \dots, 12$ the values are $0, 0, 1, 0, 1, 4, 1, 0, 1, 6, 1, 4$. For 
 
 The family is compatible. If $m' \mid n$, then the 2-part of $m'$ divides $2^j$ and its odd part divides $m$, so $e_n$ reduces to $e_{m'}$. For instance $e_{12} = 4$ reduces to $e_6 = 4$, $e_4 = 0$ and $e_3 = 1$.
 
-It is not the family of an integer $k$. Such a $k$ would be divisible by $2^j$ for every $j$, so $k = 0$, and also $k \equiv 1 \pmod 3$. The automorphism $\sigma_e$ is the identity on each $\mathbb{F}_{p^{2^j}}$, and it is $\operatorname{Fr}$ on each $\mathbb{F}_{p^m}$ with $m$ odd.
+It is not the family of an integer $k$. Such a $k$ would be divisible by $2^j$ for every $j$, so $k = 0$, and also $k \equiv 1 \pmod 3$. Let $\sigma_e$ be the automorphism with family $e$ (@thm:igal-galois-fp). It is the identity on each $\mathbb{F}_{p^{2^j}}$, and it is $\operatorname{Fr}$ on each $\mathbb{F}_{p^m}$ with $m$ odd.
 :::
 
 On finitely many levels $\sigma_e$ does agree with a power of the Frobenius. The power $k$ must satisfy $k \equiv e_n \pmod n$ at each chosen level $n$, and the Chinese remainder theorem finds one. On the levels 4 and 3 the least such $k$ is 4. On the levels 4, 3 and 5 it is 16, and on 16, 9, 5 and 7 it is 4096. On all the levels from 1 to 15 at once it is 135136, unique modulo their lcm 360360. Each new power of 2 forces $k$ to grow, so no single $k$ serves all levels (@fig:igal-match).

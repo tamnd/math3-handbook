@@ -71,7 +71,7 @@ Show that 5 has order $2^{k-2}$ modulo $2^k$ for $k \geq 3$, and that $-1$ is no
 :::
 
 ::: exercise exr:igal-units-3 {level=3}
-Show that 4 has order $3^{k-1}$ modulo $3^k$, and that $a \mapsto 4^a$ extends to an isomorphism of groups $\mathbb{Z}_3 \to 1 + 3\mathbb{Z}_3$. Then show that the closed subgroups of $\mathbb{Z}_3$ are $\{0\}$ and the $3^k\mathbb{Z}_3$ for $k \geq 0$. (For $H \neq \{0\}$, take $x \in H$ divisible by the least power of 3, and use that $\mathbb{Z}$ is dense in $\mathbb{Z}_3$.)
+Show that 4 has order $3^{k-1}$ modulo $3^k$, and that $a \mapsto 4^a$ extends to an isomorphism of groups $\mathbb{Z}_3 \to 1 + 3\mathbb{Z}_3$. Give $\mathbb{Z}_3$ the topology whose basic open sets are the cosets $a + 3^k\mathbb{Z}_3$. Then show that the closed subgroups of $\mathbb{Z}_3$ are $\{0\}$ and the $3^k\mathbb{Z}_3$ for $k \geq 0$. (For $H \neq \{0\}$, take $x \in H$ divisible by the least power of 3, and use that $\mathbb{Z}$ is dense in $\mathbb{Z}_3$.)
 :::
 
 ::: exercise exr:igal-two-power-field {level=3}

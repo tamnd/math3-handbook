@@ -1,6 +1,6 @@
 """A5, Chapter 12, fig:igal-quadratic-lattice. The quadratic subfields of Q(sqrt 2, sqrt 3, sqrt 5).
 
-Gal(Q(sqrt 2, sqrt 3, sqrt 5)/Q) is (Z/2)^3, written as sign vectors (e2, e3, e5) with e_p = +1 or -1. The field
+Gal(Q(sqrt 2, sqrt 3, sqrt 5)/Q) is (Z/2)^3, written as sign vectors (e1, e2, e3) with e_i = +1 or -1 the sign of sqrt p_i for p = 2, 3, 5. The field
 Q(sqrt d) for squarefree d | 30 is fixed by the signs whose product over the primes dividing d is 1. The seven boxes
 hold the seven d > 1 with the condition. The program checks that each condition cuts out exactly half of the 8 sign
 vectors and that the seven subgroups are distinct.
@@ -13,9 +13,9 @@ from mhb.figlib import figure
 PRIMES = (2, 3, 5)
 DS = [2, 3, 5, 6, 10, 15, 30]
 COND = {
-    2: r"\varepsilon_2 = 1", 3: r"\varepsilon_3 = 1", 5: r"\varepsilon_5 = 1",
-    6: r"\varepsilon_2 = \varepsilon_3", 10: r"\varepsilon_2 = \varepsilon_5", 15: r"\varepsilon_3 = \varepsilon_5",
-    30: r"\varepsilon_2\varepsilon_3\varepsilon_5 = 1",
+    2: r"\varepsilon_1 = 1", 3: r"\varepsilon_2 = 1", 5: r"\varepsilon_3 = 1",
+    6: r"\varepsilon_1 = \varepsilon_2", 10: r"\varepsilon_1 = \varepsilon_3", 15: r"\varepsilon_2 = \varepsilon_3",
+    30: r"\varepsilon_1\varepsilon_2\varepsilon_3 = 1",
 }
 SIGNS = list(itertools.product((1, -1), repeat=3))
 

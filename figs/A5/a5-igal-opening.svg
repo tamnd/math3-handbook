@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.35pt" height="219.67pt" viewBox="0 0 281.35 219.67">
 <!-- figure a5-igal-opening from figs/A5/a5-igal-opening.py, function opening; fig:igal-opening -->
-<metadata id="m3-figure">{"name": "a5-igal-opening", "source": "figs/A5/a5-igal-opening.py", "function": "opening", "labels": ["fig:igal-opening"], "sha256": "353a586a68c766660c532efa2b09a60c3254f828199eccba22906fc5c908b56e", "alt": "A lattice of eight boxes for the fields F p to the n, n dividing 24, with F p at the bottom. Edges going up to the left double n and carry the label 2: 1, 2, 4, 8 on the left side, 3, 6, 12, 24 on the right side. Edges going up to the right triple n and carry the label 3. F p to the 24 is at the top. Short dotted stubs leave the lattice upward from the boxes on its edge, and the algebraic closure of F p is named above."}</metadata>
+<metadata id="m3-figure">{"name": "a5-igal-opening", "source": "figs/A5/a5-igal-opening.py", "function": "opening", "labels": ["fig:igal-opening"], "sha256": "92db8c0dcc7a9473bcf3ca8439558a58dbb04e2eeddb092c5bf0365a792332d7", "alt": "A lattice of eight boxes for the fields F p to the n, n dividing 24, with F p at the bottom. Edges going up to the left double n and carry the label 2: 1, 2, 4, 8 on the left side, 3, 6, 12, 24 on the right side. Edges going up to the right triple n and carry the label 3. F p to the 24 is at the top. Short dotted stubs leave the lattice upward from the boxes on its edge, and the algebraic closure of F p is named above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

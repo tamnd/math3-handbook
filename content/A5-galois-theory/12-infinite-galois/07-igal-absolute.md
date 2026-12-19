@@ -8,9 +8,9 @@ Every Galois extension of a field $K$ sits inside one largest Galois extension. 
 
 Let $\overline{K}$ be an algebraic closure of $K$. For $\mathbb{F}_p$ we built one in @sec:igal-closure-fp. For $\mathbb{Q}$ the field $\overline{\mathbb{Q}}$ of algebraic numbers in $\mathbb{C}$ is one (@ex:fext-algebraic-numbers). Every field $K$ has an algebraic closure (@thm:aclo-existence), and any two are isomorphic over $K$ (@thm:aclo-uniqueness).
 
-The elements of $\overline{K}$ that are separable over $K$ form a subfield $K^{\mathrm{sep}}$, the separable closure. It is normal over $K$, since the conjugates of a separable element are separable. So $K^{\mathrm{sep}}/K$ is Galois. When $K$ is perfect, for instance of characteristic 0 or finite, $K^{\mathrm{sep}} = \overline{K}$.
+The elements of $\overline{K}$ that are separable over $K$ form a subfield $K^{\mathrm{sep}}$, the separable closure (part 3 of @cor:sepn-separable-tower). It is normal over $K$, since the conjugates of a separable element are separable. So $K^{\mathrm{sep}}/K$ is Galois. When $K$ is perfect, for instance of characteristic 0 or finite, $K^{\mathrm{sep}} = \overline{K}$.
 
-The **absolute Galois group** of $K$ is $G_K = \operatorname{Gal}(K^{\mathrm{sep}}/K)$, with the Krull topology. Each finite Galois extension $E$ of $K$ embeds in $K^{\mathrm{sep}}$ over $K$. Then $\operatorname{Gal}(E/K)$ is the quotient of $G_K$ by the open normal subgroup $\operatorname{Gal}(K^{\mathrm{sep}}/E)$, by part 4 of @thm:igal-fundamental. So the finite Galois groups over $K$ are exactly the finite quotients of $G_K$ by open normal subgroups.
+The **absolute Galois group** of $K$ is $G_K = \operatorname{Gal}(K^{\mathrm{sep}}/K)$, with the Krull topology. Each finite Galois extension $E$ of $K$ embeds in $K^{\mathrm{sep}}$ over $K$. Then $\operatorname{Gal}(E/K)$ is the quotient of $G_K$ by the open normal subgroup $\operatorname{Gal}(K^{\mathrm{sep}}/E)$, by part 4 of @thm:igal-fundamental when $K^{\mathrm{sep}}$ is countable, as for $\mathbb{Q}$ and $\mathbb{F}_q$. For uncountable $K^{\mathrm{sep}}$ the same holds once @prop:igal-extend is proved with Zorn's lemma, as remarked after it. So the finite Galois groups over $K$ are exactly the finite quotients of $G_K$ by open normal subgroups.
 
 ## Four fields
 
@@ -24,7 +24,7 @@ For $\mathbb{Q}$ no complete description of $G_{\mathbb{Q}} = \operatorname{Gal}
 - $\operatorname{Gal}(\mathbb{Q}(\zeta_{p^\infty})/\mathbb{Q}) \cong \mathbb{Z}_p^\times$, a quotient of the first;
 - the group $(\mathbb{Z}/2)^{\mathbb{N}}$ of @prop:igal-square-roots, also a quotient of the first, since $\sqrt p \in \mathbb{Q}^{\mathrm{ab}}$.
 
-The commutator subgroup of $G_{\mathbb{Q}}$ has closure $\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}^{\mathrm{ab}})$, by the Kronecker-Weber theorem. So the largest abelian quotient of $G_{\mathbb{Q}}$ is $\widehat{\mathbb{Z}}^\times$. The quotients that are not abelian are the hard part. The inverse Galois problem asks whether every finite group is a quotient of $G_{\mathbb{Q}}$, that is, the Galois group of some finite extension of $\mathbb{Q}$. Shafarevich proved this for the solvable groups. For many simple groups it is known, and in general it is open.
+The commutator subgroup of $G_{\mathbb{Q}}$ has closure $\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}^{\mathrm{ab}})$, by the Kronecker-Weber theorem. So the largest abelian quotient of $G_{\mathbb{Q}}$ by a closed normal subgroup is $\widehat{\mathbb{Z}}^\times$. The quotients that are not abelian are the hard part. The inverse Galois problem asks whether every finite group is a quotient of $G_{\mathbb{Q}}$, that is, the Galois group of some finite extension of $\mathbb{Q}$. Shafarevich proved this for the solvable groups. For many simple groups it is known, and in general it is open.
 
 ## Where the absolute Galois group goes
 

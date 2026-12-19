@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="183.95pt" viewBox="0 0 367.61 183.95">
 <!-- figure a5-igal-lattices from figs/A5/a5-igal-lattices.py, function lattices; fig:igal-lattices -->
-<metadata id="m3-figure">{"name": "a5-igal-lattices", "source": "figs/A5/a5-igal-lattices.py", "function": "lattices", "labels": ["fig:igal-lattices"], "sha256": "367708d789826fcdc80351cf5a8bb9b65d5e131ecb55002fd7c0b3de46d9bc2f", "alt": "Two lattices side by side. Left: the subgroups n times Zhat for n dividing 12, with Zhat at the bottom and 12 Zhat highest, the edges labelled 2 and 3; above it, after a dotted line, the subgroup 0. Beside Zhat at the bottom, joined by a dashed line, is the subgroup Z of the powers of the Frobenius, marked dense. Right: the fields F p to the n in the same places, with F p at the bottom and the algebraic closure at the top."}</metadata>
+<metadata id="m3-figure">{"name": "a5-igal-lattices", "source": "figs/A5/a5-igal-lattices.py", "function": "lattices", "labels": ["fig:igal-lattices"], "sha256": "5508f79ab825ea3a545cd1ed1bc237cd998082d959ecd3b7b3f172874fc897ce", "alt": "Two lattices side by side. Left: the subgroups n times Zhat for n dividing 12, with Zhat at the bottom and 12 Zhat highest, the edges labelled 2 and 3; above it, after a dotted line, the subgroup 0. Beside Zhat at the bottom, joined by a dashed line, is the subgroup Z of the powers of the Frobenius, marked dense. Right: the fields F p to the n in the same places, with F p at the bottom and the algebraic closure at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

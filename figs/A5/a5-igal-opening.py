@@ -2,7 +2,8 @@
 
 F_(p^m) lies in F_(p^n) exactly when m divides n. The divisors of 24 are 2^a 3^b with a <= 3 and b <= 1. An edge joins
 n to 2n (degree 2) or to 3n (degree 3). The height of a field is proportional to log2 of its degree n over F_p, as
-in the lattices of Chapter 7. Dotted lines lead up from F_(p^24), F_(p^8) and F_(p^12) toward the whole closure.
+in the lattices of Chapter 7. Dotted lines lead up from F_(p^3), F_(p^6), F_(p^8), F_(p^12) and F_(p^24) toward
+F_(p^9), F_(p^18), F_(p^16), F_(p^36), F_(p^48) and F_(p^72), and on to the whole closure.
 """
 
 import math
