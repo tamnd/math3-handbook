@@ -1,0 +1,5 @@
+# The labels of figs/N6/n6-cvar-linear.py in Vietnamese.
+'$\text{area } 1$': '$m = 1$'
+'(a)~shear $S$, $\det S = 1$': '(a)~phép trượt $S$, $\det S = 1$'
+'$\text{area } 3$': '$m = 3$'
+'(b)~scaling $D$, $\det D = 3$': '(b)~phép co giãn $D$, $\det D = 3$'

@@ -1,0 +1,4 @@
+# The labels of figs/N6/n6-cvar-elementary.py in Vietnamese.
+'(a)~swap, $|\det| = 1$': '(a)~phép đổi chỗ, $|\det| = 1$'
+'(b)~scaling, $|\det| = 2$': '(b)~phép co giãn, $|\det| = 2$'
+'(c)~shear, $|\det| = 1$': '(c)~phép trượt, $|\det| = 1$'

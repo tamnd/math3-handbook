@@ -17,10 +17,10 @@ chapters:
   - 08-lp-spaces
   - 09-radon-nikodym
   - 10-differentiation
-  - 11-change-of-variables
+  - 11-change-of-variables-rn
   - 12-riesz-representation
   - 13-hausdorff
 source: content/N6-measure/volume.yaml
-source_hash: "63a78bd7"
+source_hash: "0b8818b1"
 translator: agent
 reviewed_by: ""

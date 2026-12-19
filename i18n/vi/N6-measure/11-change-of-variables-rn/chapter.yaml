@@ -1,0 +1,9 @@
+title: Đổi biến trong $\mathbb{R}^n$
+budget: 26
+concepts: [critical-value-measure-zero, surface-measure, polar-integration-formula, radial-function]
+figures: [n6-cvar-opening, n6-cvar-linear, n6-cvar-elementary, n6-cvar-cube, n6-cvar-lipschitz, n6-cvar-polar, n6-cvar-ball-volume, n6-cvar-shell, n6-cvar-box-muller]
+sources: [euler1769, lagrange1773, jacobi1841, katz1982, schwartz1954, sard1942, boxmuller1958, lax1999, folland1999, spivak1965, mathlib2026]
+source: content/N6-measure/11-change-of-variables-rn/chapter.yaml
+source_hash: "3c1a02a9"
+translator: agent
+reviewed_by: ""
