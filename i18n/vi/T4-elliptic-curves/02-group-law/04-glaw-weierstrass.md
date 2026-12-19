@@ -1,7 +1,7 @@
 ---
 title: Phương trình Weierstrass
 source: content/T4-elliptic-curves/02-group-law/04-glaw-weierstrass.md
-source_hash: "00000000"
+source_hash: "6143f955"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Các đại lượng $b_i$ và $c_i$ có trọng số $i$, và $\Delta$ có tr�
 
 Khi đặc số khác 2, viết @eq:glaw-square thành $\eta^2 = 4f(x)$ với $f$ đơn khởi. Khai triển trực tiếp cho $\Delta = 16 \operatorname{disc}(f)$, trong đó $\operatorname{disc}(f)$ là [[polynomial-discriminant|biệt thức của đa thức]] (@def:cgal-discriminant).
 
-Các đường cong mẫu của tập sách này có các giá trị sau.
+Các đường cong xuyên suốt của tập sách này có các giá trị sau.
 
 | đường cong | $[a_1, a_2, a_3, a_4, a_6]$ | $c_4$ | $c_6$ | $\Delta$ |
 |:---|:---|---:|---:|---:|
@@ -58,7 +58,7 @@ Các đường cong mẫu của tập sách này có các giá trị sau.
 | $y^2 + y = x^3 - x$ | $[0, 0, 1, -1, 0]$ | 48 | $-216$ | 37 |
 | $y^2 + xy = x^3 - 1$ | $[1, 0, 0, 0, -1]$ | 1 | 863 | $-431$ |
 
-Với đường cong có độ dẫn 37, $b_4 = -2$, $b_6 = 1$ và $\Delta = 64 - 27 = 37$.
+Với đường cong có chuẩn dẫn 37, $b_4 = -2$, $b_6 = 1$ và $\Delta = 64 - 27 = 37$.
 
 ## Các phương trình không kỳ dị
 

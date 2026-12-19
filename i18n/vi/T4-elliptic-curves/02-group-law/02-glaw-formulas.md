@@ -1,7 +1,7 @@
 ---
 title: Các công thức
 source: content/T4-elliptic-curves/02-group-law/02-glaw-formulas.md
-source_hash: "00000000"
+source_hash: "4aab643c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Cho $P_1 = (x_1, y_1)$ và $P_2 = (x_2, y_2)$ nằm trên $y^2 = x^3 + ax + b$, với $P_2 \neq -P_1$. Khi đó đường thẳng qua chúng là $y = \lambda x + \nu$ với
 $$ \lambda = \frac{y_2 - y_1}{x_2 - x_1} \quad (x_1 \neq x_2), \qquad \lambda = \frac{3x_1^2 + a}{2y_1} \quad (P_1 = P_2) , $$
-công thức thứ hai có được nhờ đạo hàm hàm ẩn, và $\nu = y_1 - \lambda x_1$. Thay đường thẳng vào phương trình. Đa thức bậc ba $x^3 + ax + b - (\lambda x + \nu)^2 = x^3 - \lambda^2 x^2 + \dots$ có các nghiệm $x_1$, $x_2$ và hoành độ $x_3$ của điểm thứ ba, và tổng của chúng là $\lambda^2$. Điểm thứ ba là $(x_3, \lambda x_3 + \nu)$, và tổng là điểm đối xứng của nó:
+công thức thứ hai có được nhờ đạo hàm hàm ẩn, và $\nu = y_1 - \lambda x_1$. Thay đường thẳng vào phương trình. Đa thức bậc ba $x^3 + ax + b - (\lambda x + \nu)^2 = x^3 - \lambda^2 x^2 + \dots$ có các nghiệm $x_1$, $x_2$ và tọa độ $x$ của điểm thứ ba, $x_3$, và tổng của chúng là $\lambda^2$. Điểm thứ ba là $(x_3, \lambda x_3 + \nu)$, và tổng là điểm đối xứng của nó:
 $$ x_3 = \lambda^2 - x_1 - x_2 , \qquad y_3 = -(\lambda x_3 + \nu) = \lambda(x_1 - x_3) - y_1 . $$ {#eq:glaw-short-add}
 Khi $P_1 = P_2$, nghiệm $x_1$ là nghiệm kép, và $x_3 = \lambda^2 - 2x_1$.
 
@@ -28,7 +28,7 @@ Các mẫu số là $29241 = 171^2$ và $5000211 = 171^3$. Các tử số tăng 
 
 Trong đặc số 2, đường cong $y^2 = x^3 + ax + b$ luôn kỳ dị, và trong đặc số 2 hoặc 3 ta cần thêm các số hạng. Dạng đầy đủ, mà @sec:glaw-weierstrass nghiên cứu, là
 $$ y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6 . $$ {#eq:glaw-long}
-Với $x$ có trọng số 2 và $y$ có trọng số 3, hệ số $a_i$ có trọng số $i$. Đường cong có độ dẫn 37, $y^2 + y = x^3 - x$, có $a_3 = 1$, $a_4 = -1$ và các hệ số còn lại bằng 0.
+Với $x$ có trọng số 2 và $y$ có trọng số 3, hệ số $a_i$ có trọng số $i$. Đường cong có chuẩn dẫn 37, $y^2 + y = x^3 - x$, có $a_3 = 1$, $a_4 = -1$ và các hệ số còn lại bằng 0.
 
 Luật nhóm được định nghĩa như trước, và các đường thẳng qua $O$ vẫn là các đường thẳng đứng. Một đường thẳng đứng $x = x_1$ cắt đường cong tại hai nghiệm của $y^2 + (a_1x_1 + a_3)y - (x_1^3 + a_2x_1^2 + a_4x_1 + a_6)$. Tổng của chúng là $-a_1x_1 - a_3$, nên phép lấy đối xứng trở thành $(x, y) \mapsto (x, -y - a_1x - a_3)$.
 
@@ -54,7 +54,7 @@ Trong cả hai trường hợp, thay $y = \lambda x + \nu$ vào $F$. Kết quả
 
 Với $a_1 = a_2 = a_3 = 0$, $a_4 = a$ và $a_6 = b$, mệnh đề cho lại @eq:glaw-short-add.
 
-::: example ex:glaw-37a-multiples (Các bội đầu tiên trên đường cong có độ dẫn 37)
+::: example ex:glaw-37a-multiples (Các bội đầu tiên trên đường cong có chuẩn dẫn 37)
 Trên $y^2 + y = x^3 - x$, cho $P = (0, 0)$. Tiếp tuyến tại $P$ có $\lambda = -1$ và $\nu = 0$, nên $x_3 = 1$ và $y_3 = 1 - 0 - 1 = 0$, và $2P = (1, 0)$. Dây cung qua $P$ và $2P$ là $y = 0$, nên $x_3 = -1$ và $y_3 = -1$, và $3P = (-1, -1)$. @exr:glaw-37a-multiples tiếp tục đến $6P = (6, 14)$.
 :::
 

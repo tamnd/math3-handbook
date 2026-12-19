@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/02-group-law/notes.md
-source_hash: "00000000"
+source_hash: "8fa5caca"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T4-elliptic-curves/02-group-law/exercises.md
-source_hash: "00000000"
+source_hash: "3aceb02b"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Vì $26 = 3^3 + (-1)^3$, đường bậc ba $u^3 + v^3 = 26$ có điểm hữu t
 :::
 
 ::: exercise exr:glaw-assoc-thousand {level=2 compute=true}
-Lấy 1000 bộ ba ngẫu nhiên $A$, $B$, $C$ gồm các bội $kP$ của $P = (3, 5)$ trên $y^2 = x^3 - 2$, với $-10 \le k \le 10$. Kiểm tra $(A + B) + C = A + (B + C)$ bằng số học hữu tỉ chính xác. Hoành độ của $30P$ có bao nhiêu chữ số thập phân ở tử số và ở mẫu số?
+Lấy 1000 bộ ba ngẫu nhiên $A$, $B$, $C$ gồm các bội $kP$ của $P = (3, 5)$ trên $y^2 = x^3 - 2$, với $-10 \le k \le 10$. Kiểm tra $(A + B) + C = A + (B + C)$ bằng số học hữu tỉ chính xác. Tọa độ $x$ của $30P$ có bao nhiêu chữ số thập phân ở tử số và ở mẫu số?
 :::
 
 ::: exercise exr:glaw-cayley-bacharach-distinct {level=3}

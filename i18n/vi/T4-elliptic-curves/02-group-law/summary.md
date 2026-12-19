@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/02-group-law/summary.md
-source_hash: "00000000"
+source_hash: "bca3ecee"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Hệ số góc $\lambda$ cho $x_3 = \lambda^2 - x_1 - x_2$ và $y_3 = \lambda(x_1 - x_3) - y_1$ trên dạng rút gọn (@eq:glaw-short-add, @prop:glaw-formulas, @alg:glaw-add).
 - Tính kết hợp dựa trên định lý Cayley-Bacharach: một đường bậc ba qua tám trong chín điểm mà hai đường bậc ba cắt nhau thì đi qua điểm thứ chín (@thm:glaw-cayley-bacharach).
 - Một phương trình Weierstrass có các đại lượng $b_i$, $c_4$, $c_6$ và một biệt thức với $1728\Delta = c_4^3 - c_6^2$, và nó không kỳ dị đúng khi $\Delta \neq 0$ (@def:glaw-discriminant, @thm:glaw-nonsingular-delta, @alg:glaw-invariants).
-- Các phép đổi biến chấp nhận được nhân $c_4$ với $u^{-4}$ và $\Delta$ với $u^{-12}$, nên $j = c_4^3/\Delta$ được giữ nguyên (@prop:glaw-delta-scale). Trên một trường đóng đại số, $j$ phân loại các đường cong (@thm:glaw-j-classifies), nhưng trên $\mathbb{Q}$ các twist có thể khác nhau (@ex:glaw-twists-j-zero).
+- Các phép đổi biến chấp nhận được nhân $c_4$ với $u^{-4}$ và $\Delta$ với $u^{-12}$, nên $j = c_4^3/\Delta$ được giữ nguyên (@prop:glaw-delta-scale). Trên một trường đóng đại số, $j$ phân loại các đường cong (@thm:glaw-j-classifies), nhưng trên $\mathbb{Q}$ các dạng xoắn có thể khác nhau (@ex:glaw-twists-j-zero).
 - Một đường bậc ba có một điểm uốn hữu tỉ có một dạng Weierstrass (@thm:glaw-cubic-to-weierstrass), và $u^3 + v^3 = k$ trở thành $y^2 = x^3 - 432k^2$ (@prop:glaw-fermat-cubic).
 - Nhóm $E(\mathbb{R})$ là một hoặc hai đường tròn (@prop:glaw-real-components), và $E(\mathbb{C})$ là một xuyến. Trên $\mathbb{F}_5$, đường cong $y^2 = x^3 + x + 1$ có một nhóm cyclic gồm 9 điểm (@prop:glaw-f5-cyclic).
 

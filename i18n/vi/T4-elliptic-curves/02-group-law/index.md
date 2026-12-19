@@ -1,7 +1,7 @@
 ---
 title: Luật nhóm và phương trình Weierstrass
 source: content/T4-elliptic-curves/02-group-law/index.md
-source_hash: "00000000"
+source_hash: "cc80caee"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Nhóm các điểm
 source: content/T4-elliptic-curves/02-group-law/01-glaw-group.md
-source_hash: "00000000"
+source_hash: "f3d32d0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Ta viết $E(K)$ cho tập các điểm $(x, y) \in K^2$ nằm trên đường c
 Ba sự kiện từ Chương 1 làm nền cho phép dựng.
 
 1. Một đường thẳng trên $K$ cắt $E$ tại ba điểm, tính cả bội (@thm:cubc-line-cubic).
-2. Nếu hai trong ba điểm nằm trong $E(K)$ thì điểm thứ ba cũng vậy. Với một đường thẳng không thẳng đứng, ba hoành độ là các nghiệm của một đa thức bậc ba trên $K$, và hai trong số đó nằm trong $K$. Các đường thẳng đứng và $O$ được @thm:cubc-rational-third xử lý.
+2. Nếu hai trong ba điểm nằm trong $E(K)$ thì điểm thứ ba cũng vậy. Với một đường thẳng không thẳng đứng, ba tọa độ $x$ là các nghiệm của một đa thức bậc ba trên $K$, và hai trong số đó nằm trong $K$. Các đường thẳng đứng và $O$ được xử lý trong @thm:cubc-rational-third.
 3. Các đường thẳng qua $O$ là các đường thẳng đứng và đường thẳng ở vô cực $z = 0$ (@ex:cubc-weierstrass-infinity). Đường thẳng $z = 0$ cắt $E$ tại nơi $x^3 = 0$, nên $O$ là một điểm uốn với tiếp tuyến $z = 0$.
 
 Với $P, Q \in E(K)$, điểm thứ ba của đường thẳng qua $P$ và $Q$ là $P * Q$. Khi $P = Q$, đường thẳng đó là tiếp tuyến tại $P$. Quy tắc dây cung và tiếp tuyến này (@def:cubc-chord-tangent) chưa phải là một phép toán nhóm (@pit:glaw-star-not-group), và thêm một bước với $O$ sẽ sửa được nó.
@@ -59,7 +59,7 @@ Phép toán $*$ có tính giao hoán, nhưng không có tính kết hợp. Lấy
 
 ## Một nhóm cấp sáu
 
-Đường cong mẫu $y^2 = x^3 + 1$ có $4a^3 + 27b^2 = 27 \neq 0$. Thử các $x$ nhỏ cho các điểm $(-1, 0)$, $(0, \pm 1)$ và $(2, \pm 3)$.
+Đường cong xuyên suốt $y^2 = x^3 + 1$ có $4a^3 + 27b^2 = 27 \neq 0$. Thử các $x$ nhỏ cho các điểm $(-1, 0)$, $(0, \pm 1)$ và $(2, \pm 3)$.
 
 ::: example ex:glaw-double-two-three (Nhân đôi điểm (2, 3))
 Cho $P = (2, 3)$ trên $y^2 = x^3 + 1$. Từ $2y\,y' = 3x^2$, tiếp tuyến tại $P$ có hệ số góc 2, nên nó là $y = 2x - 1$. Thay vào phương trình:

@@ -4,6 +4,6 @@ concepts: [group-law-elliptic, cayley-bacharach-theorem, weierstrass-equation, d
 figures: [t4-glaw-opening, t4-glaw-inverse, t4-glaw-e1-table, t4-glaw-associativity, t4-glaw-nine-points, t4-glaw-j-line, t4-glaw-fermat-cubic, t4-glaw-real, t4-glaw-fp-grid]
 sources: [poincare1901, nagell1928, cassels1991, husemoller2004, silvermantate2015, weil1984, mathlib2026]
 source: content/T4-elliptic-curves/02-group-law/chapter.yaml
-source_hash: "00000000"
+source_hash: "52e6ec4e"
 translator: agent
 reviewed_by: ""

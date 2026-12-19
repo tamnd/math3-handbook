@@ -1,7 +1,7 @@
 ---
 title: Tính kết hợp
 source: content/T4-elliptic-curves/02-group-law/03-glaw-associativity.md
-source_hash: "00000000"
+source_hash: "ba68bf75"
 translator: agent
 reviewed_by: ""
 ---
