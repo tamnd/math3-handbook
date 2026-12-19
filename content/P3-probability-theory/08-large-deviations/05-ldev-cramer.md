@@ -17,7 +17,7 @@ This holds for each $\delta > 0$, so the left side is at least $-I$, and @eq:lde
 @fig:ldev-proof shows the idea. The fair law at a point $k$ is the tilted law at $k$ times the weight $W(k)$. Near $k = 60$ the tilted law is large, and the weight is $e^{-nI}$ up to the factor $e^{-\theta(k - 60)}$, which is close to $1$ in a narrow window.
 
 ::: figure fig:ldev-proof {fig=p3-ldev-proof width=1.0 panels=2}
-The lower bound by tilting, for $n = 100$ tosses and $x = 0.6$. (a) The law of $S_n$ under the fair coin (dots) and under the tilted coin with the head probability $0.6$ (circles); the shaded window $60 \le k < 65$ holds most of the tilted law near $60$. (b) On a $\log_{10}$ scale, the fair law (dots) is the sum of the tilted law (circles) and the weight $\log_{10} W(k)$ (line), which is $-nI(0.6)/\log 10 = -0.874$ at $k = 60$.
+The lower bound by tilting, for $n = 100$ tosses and $x = 0.6$. (a) The law of $S_n$ under the fair coin (dots) and under the tilted coin with the head probability $0.6$ (circles); the shaded window $60 \le k < 65$ holds the mass $0.364$ of the tilted law. (b) On a $\log_{10}$ scale, the fair law (dots) is the sum of the tilted law (circles) and the weight $\log_{10} W(k)$ (line), which is $-nI(0.6)/\log 10 = -0.874$ at $k = 60$.
 :::
 
 ## The large deviation principle

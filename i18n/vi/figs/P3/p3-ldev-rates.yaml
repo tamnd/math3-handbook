@@ -1,0 +1,5 @@
+# The labels of figs/P3/p3-ldev-rates.py in Vietnamese.
+'\text{normal}': '\text{chuẩn}'
+'\text{Poisson}': '\text{Poisson}'
+'\text{exponential}': '\text{mũ}'
+'\text{two values}': '\text{hai giá trị}'

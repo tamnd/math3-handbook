@@ -9,7 +9,7 @@ Cramér's theorem is about the mean of a sample. For a variable with finitely ma
 Roll a fair die $n$ times, and record the fraction of each face. Panel (a) of @fig:ldev-sanov draws these six fractions for $20$ runs of each length $n = 30$, $300$ and $3000$. By the law of large numbers they approach $\frac16$, and the spread shrinks like $1/\sqrt{n}$. A profile far from the uniform one, such as a third of sixes, becomes exponentially rare.
 
 ::: figure fig:ldev-sanov {fig=p3-ldev-sanov width=1.0 panels=2}
-The empirical law of a fair die. (a) The fractions of the faces $1, \ldots, 6$ in $20$ runs of each length $n = 30$ (light), $300$ (medium) and $3000$ (dark), joined by lines; the dashed line is $\frac16$. (b) The exponent $-\frac1n \log \mathbb{P}(S_n \ge 4n)$ for the sum $S_n$ of $n$ dice (dots), computed exactly, against the limit $0.043253$ (line), which is the relative entropy of the tilted die of @fig:ldev-tilting.
+The empirical law of a fair die. (a) The fractions of the faces $1, \ldots, 6$ in $20$ runs of each length $n = 30$, $300$ and $3000$, one colour for each length, joined by lines; the dashed line is $\frac16$. (b) The exponent $-\frac1n \log \mathbb{P}(S_n \ge 4n)$ for the sum $S_n$ of $n$ dice (dots), computed exactly, against the limit $0.043253$ (line), which is the relative entropy of the tilted die of @fig:ldev-tilting.
 :::
 
 Let $A = \{1, \ldots, k\}$ be a finite alphabet, and let $X_1, X_2, \ldots$ be i.i.d. with the law $\mu$ on $A$, where $\mu_a > 0$ for each $a$. We think of a law on $A$ as a vector in the simplex $\Delta = \{\nu \in \mathbb{R}^k : \nu_a \ge 0, \ \sum_a \nu_a = 1\}$.
