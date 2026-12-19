@@ -1,7 +1,7 @@
 ---
 title: Gradient và các đẳng cấu nhạc
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "111b33ab"
+source_hash: "4a30220b"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Trường này bằng $0$ chỉ tại hai cực. Tại mọi điểm khác, nó 
 Gọi $P \nabla F(p)$ là hình chiếu. Với $v \in T_pM$, $\langle P\nabla F(p), v \rangle = \nabla F(p) \cdot v = dF_p(v) = df_p(v)$, vì $\nabla F(p) - P\nabla F(p)$ trực giao với $T_pM$. Theo @eq:tlie-gradient, $P\nabla F(p) = \operatorname{grad} f(p)$. Trên $S^2$, $T_pS^2 = p^\perp$, và hình chiếu của $\nabla h = \mathbf{e}_3$ là $\mathbf{e}_3 - (\mathbf{e}_3 \cdot p) \, p = \mathbf{e}_3 - zp$. Bình phương độ dài của nó là $1 - 2z^2 + z^2 = 1 - z^2$, bằng $0$ chỉ khi $z = \pm 1$. Tại các điểm khác, vectơ này nằm trong mặt phẳng đi qua $0$, $p$ và $\mathbf{e}_3$, và mặt phẳng này cắt $S^2$ theo kinh tuyến đi qua $p$. Vectơ này tiếp xúc với $S^2$, nên nó tiếp xúc với đường tròn lớn đó. Tích vô hướng của nó với $\mathbf{e}_3$ là $1 - z^2 > 0$, nên nó chỉ về phía bắc.
 :::
 
-Vậy các đường cong tích phân của $\operatorname{grad} h$ là các kinh tuyến, đi từ cực nam đến cực bắc. Chúng bắt đầu tại điểm cực tiểu của $h$ và kết thúc tại điểm cực đại. Trong bản đồ chiếu nổi, gradient là trường xuyên tâm $u \, \partial_u + v \, \partial_v$ (@exr:tlie-sphere-gradient).
+Vậy các đường cong tích phân của $\operatorname{grad} h$ là các kinh tuyến, đi từ cực nam đến cực bắc. Mỗi đường cong dần tới điểm cực tiểu của $h$ khi $t \to -\infty$ và dần tới điểm cực đại khi $t \to +\infty$. Nó không bao giờ tới được một cực, vì tại đó trường bằng $0$. Trong bản đồ chiếu nổi $\varphi_N$ từ cực bắc, gradient là trường xuyên tâm $u \, \partial_u + v \, \partial_v$ (@exr:tlie-sphere-gradient). Các đường cong tích phân của nó là các tia $t \mapsto e^t (u_0, v_0)$, rời gốc tọa độ và đi ra vô cùng.
 
 ::: example ex:tlie-torus-gradient (Gradient của hàm độ cao trên mặt xuyến)
 Cho $T$ là mặt xuyến dựng đứng @eq:sie-upright-torus, với hàm độ cao $h = (2 + \cos v) \sin u$ của @ex:sie-torus-height. Nó là mặt xuyến @eq:smf-torus với $a = 2$ và $b = 1$, trong đó hai trục $y$ và $z$ đổi chỗ cho nhau. Phép đổi chỗ này giữ nguyên tích vô hướng, nên mêtric cảm sinh là $(2 + \cos v)^2 \, du^2 + dv^2$ theo @eq:tlie-torus-metric. Theo @eq:tlie-gradient-coordinates,
@@ -57,10 +57,10 @@ Nó bằng $0$ đúng tại những điểm có $\cos u = 0$ và $\sin v = 0$: t
 :::
 
 ::: figure fig:tlie-gradient {fig=g4-tlie-gradient width=1.0}
-Gradient của hàm độ cao trên mặt xuyến dựng đứng. (a) Mặt xuyến với các mũi tên của $\operatorname{grad} h$ và bốn không điểm của nó: đỉnh, đỉnh và đáy của lỗ, và đáy. (b) Trường @eq:tlie-torus-gradient trên hình vuông của các góc $(u, v)$, với các đường cong tích phân. Hầu hết các đường cong đi từ điểm cực tiểu $(-\pi/2, 0)$ đến điểm cực đại $(\pi/2, 0)$. Tại mỗi không điểm ở các độ cao $\pm 1$, có hai đường cong rời đi và hai đường cong đi tới.
+Gradient của hàm độ cao trên mặt xuyến dựng đứng. (a) Mặt xuyến với các mũi tên của $\operatorname{grad} h$ và bốn không điểm của nó: đỉnh, đỉnh và đáy của lỗ, và đáy. (b) Trường @eq:tlie-torus-gradient trên hình vuông của các góc $(u, v)$, với các đường cong tích phân. Hầu hết các đường cong dần tới điểm cực tiểu $(-\pi/2, 0)$ khi $t \to -\infty$ và dần tới điểm cực đại $(\pi/2, 0)$ khi $t \to +\infty$. Tại mỗi không điểm có độ cao $\pm 1$, có hai đường cong dần tới nó khi $t \to -\infty$, và hai đường cong khi $t \to +\infty$.
 :::
 
-Hầu hết các đường cong tích phân của dòng gradient đi từ đáy lên đỉnh. Một vài đường đi vào hai điểm ở các độ cao $\pm 1$, nơi đường mức của $h$ tự cắt. Tại các điểm này, độ cao của một đường cong qua điểm đó tăng theo một số hướng và giảm theo các hướng khác, như trên một yên ngựa. Lý thuyết Morse nghiên cứu một đa tạp qua những bức tranh như vậy: số không điểm của mỗi loại, ở đây là một cực tiểu, hai điểm yên ngựa và một cực đại, gắn liền với hình dạng của $M$.
+Hầu hết các đường cong tích phân của dòng gradient xuất phát từ phía đáy và dần tới đỉnh. Một vài đường dần tới một trong hai điểm ở các độ cao $\pm 1$, nơi đường mức của $h$ tự cắt. Không đường cong nào tới được một không điểm trong thời gian hữu hạn. Tại các điểm này, độ cao của một đường cong qua điểm đó tăng theo một số hướng và giảm theo các hướng khác, như trên một yên ngựa. Lý thuyết Morse nghiên cứu một đa tạp qua những bức tranh như vậy: số không điểm của mỗi loại, ở đây là một cực tiểu, hai điểm yên ngựa và một cực đại, gắn liền với hình dạng của $M$.
 
 ::: check chk:tlie-gradient
 1. Trên $\mathbb{R}^2$ với mêtric $g = 4 \, dx^2 + dy^2$, hãy tìm $(\partial_x)^\flat$, $(dx)^\sharp$ và $\operatorname{grad}(x + y)$.
