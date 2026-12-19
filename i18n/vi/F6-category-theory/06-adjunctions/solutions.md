@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-category-theory/06-adjunctions/solutions.md
-source_hash: "f42dcaca"
+source_hash: "9dd1222b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:adj-equivalence
 1. $\mathcal{C}_1$ gồm các hợp của các thớ $\varnothing$, $\{1, 2\}$, $\{3\}$ và $\{1, 2, 3\}$. $\mathcal{D}_1$ gồm các tập con của ảnh $\varnothing$, $\{a\}$, $\{b\}$ và $\{a, b\}$.
 2. Đơn vị là ánh xạ đồng nhất của $S$, nên $\mathcal{C}_1$ là toàn bộ $\mathsf{Set}$. Đối đơn vị $D(U(X)) \to X$ là một đẳng cấu khi và chỉ khi $X$ rời rạc. Vậy $\mathcal{D}_1$ là phạm trù các không gian rời rạc, và $\mathsf{Set}$ tương đương với nó.
-3. Nếu $X = \{1, 2\}$, thì $X$ thuộc $\mathsf{FinOrd}$ và $\beta_X = 1$ là bắt buộc. Trong trường hợp còn lại, có $2! = 2$ song ánh $X \to \{1, 2\}$, và mỗi cách chọn cho một tương đương liên hợp. Quả thật, $R(\beta_X) = \beta_{R(X)} \circ \beta_X \circ \beta_X^{-1} = 1$, vì $R(X)$ thuộc $\mathsf{FinOrd}$, và $\beta_{I(A)} = 1$ với $A$ thuộc $\mathsf{FinOrd}$. Với ánh xạ đồng nhất làm đối đơn vị, đây là hai đẳng thức tam giác.
+3. Có $2! = 2$ song ánh $X \to \{1, 2\}$, và mỗi cách chọn cho một tương đương liên hợp. Quả thật, $R(\beta_X) = \beta_{R(X)} \circ \beta_X \circ \beta_X^{-1} = 1$, vì $R(X)$ thuộc $\mathsf{FinOrd}$, và $\beta_{I(A)} = 1$ với $A$ thuộc $\mathsf{FinOrd}$. Với ánh xạ đồng nhất làm đối đơn vị, đây là hai đẳng thức tam giác.
 :::
 
 ## Bài tập

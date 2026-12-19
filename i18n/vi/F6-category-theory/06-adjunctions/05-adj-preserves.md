@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất, phép hợp thành và giới hạn
 source: content/F6-category-theory/06-adjunctions/05-adj-preserves.md
-source_hash: "4b31d7fd"
+source_hash: "176f21ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Biểu đồ rỗng có giới hạn là vật cuối và đối giới hạn l�
 2. Hàm tử nhóm tự do $F \colon \mathsf{Set} \to \mathsf{Grp}$ không có liên hợp trái. Tập một điểm là vật cuối trong $\mathsf{Set}$, nhưng $F$ gửi nó tới $\mathbb{Z}$, không phải là vật cuối trong $\mathsf{Grp}$.
 3. Hàm tử quên từ các trường tới các tập không có liên hợp trái. Một liên hợp trái sẽ gửi tập rỗng tới một trường đầu, và theo @prop:lim-fields không có trường đầu nào. Đây là lập luận của @sec:adj-free trong ngôn ngữ mới.
 
-Tích cho một phép thử tinh hơn. Hàm tử rời rạc $D \colon \mathsf{Set} \to \mathsf{Top}$ là một liên hợp trái, nên nó bảo toàn đối giới hạn. Nó bảo toàn vật cuối và các tích hữu hạn, vì một tích hữu hạn của các không gian rời rạc là rời rạc. Nhưng nó không bảo toàn các tích vô hạn. Tích $\{0, 1\}^{\mathbb{N}}$ trong $\mathsf{Top}$ của các không gian rời rạc $\{0, 1\}$ có tôpô tích, trong đó mỗi tập mở cơ sở chỉ cố định hữu hạn tọa độ, nên không có điểm nào là tập mở. Nếu $D$ bảo toàn tích này thì ánh xạ từ $D(\{0, 1\}^{\mathbb{N}})$ tới tích này, là ánh xạ đồng nhất trên các điểm, sẽ là một phép đồng phôi. Vậy $D$ không phải là một liên hợp phải.
+Tích cho một phép thử tinh hơn. Từ đây trở đi, $D \colon \mathsf{Set} \to \mathsf{Top}$ là hàm tử rời rạc của @prop:adj-discrete-indiscrete, không phải một biểu đồ. Nó là một liên hợp trái, nên nó bảo toàn đối giới hạn. Nó bảo toàn vật cuối và các tích hữu hạn, vì một tích hữu hạn của các không gian rời rạc là rời rạc. Nhưng nó không bảo toàn các tích vô hạn. Tích $\{0, 1\}^{\mathbb{N}}$ trong $\mathsf{Top}$ của các không gian rời rạc $\{0, 1\}$ có tôpô tích, trong đó mỗi tập mở cơ sở chỉ cố định hữu hạn tọa độ, nên không có điểm nào là tập mở. Nếu $D$ bảo toàn tích này thì ánh xạ từ $D(\{0, 1\}^{\mathbb{N}})$ tới tích này, là ánh xạ đồng nhất trên các điểm, sẽ là một phép đồng phôi. Vậy $D$ không phải là một liên hợp phải.
 
 Mệnh đề đảo của @thm:adj-preserves-limits gần như đúng. Định lý hàm tử liên hợp của Freyd nói rằng một hàm tử từ một phạm trù đầy đủ nhỏ địa phương mà bảo toàn giới hạn thì có một liên hợp trái, nếu nó thỏa một điều kiện về kích thước, là điều kiện tập nghiệm [@freyd1964]. Chương 7 chứng minh định lý này.
 

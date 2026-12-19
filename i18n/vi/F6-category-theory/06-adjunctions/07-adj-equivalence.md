@@ -1,7 +1,7 @@
 ---
 title: Tương đương liên hợp
 source: content/F6-category-theory/06-adjunctions/07-adj-equivalence.md
-source_hash: "a02d46d4"
+source_hash: "235100e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,5 +59,5 @@ Với $\varphi \colon \mathbb{Z} \to \mathbb{Q}$, đơn vị $M \to \mathbb{Q} \
 ::: check chk:adj-equivalence
 1. Cho $F \dashv G$ là phép liên hợp $f_\ast \dashv f^\ast$ với $f \colon \{1, 2, 3\} \to \{a, b, c\}$ như trong @fig:adj-galois. Liệt kê các vật của $\mathcal{C}_1$ và $\mathcal{D}_1$ của @prop:adj-fixed.
 2. Với phép liên hợp $D \dashv U$ giữa tập và không gian, $\mathcal{C}_1$ và $\mathcal{D}_1$ là gì?
-3. Cho $X$ là một tập có $2$ phần tử. Trong trường hợp 3 ở trên, có bao nhiêu cách chọn $\beta_X$, và mỗi cách chọn có cho một tương đương liên hợp không?
+3. Cho $X$ là một tập có $2$ phần tử và không thuộc $\mathsf{FinOrd}$. Trong trường hợp 3 ở trên, có bao nhiêu cách chọn $\beta_X$, và mỗi cách chọn có cho một tương đương liên hợp không?
 :::

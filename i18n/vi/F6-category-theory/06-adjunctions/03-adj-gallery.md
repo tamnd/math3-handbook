@@ -1,7 +1,7 @@
 ---
 title: Một bộ sưu tập các phép liên hợp
 source: content/F6-category-theory/06-adjunctions/03-adj-gallery.md
-source_hash: "c34d335f"
+source_hash: "2ec5845a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với một vành $R$, các phần tử khả nghịch tạo thành một nhóm 
 
 Cho $G$ là một nhóm. Vành nhóm $\mathbb{Z}[G]$ là nhóm abel tự do $\mathbb{Z}^{(G)}$, với cơ sở gồm các $e_g$ với $g \in G$, và với phép nhân
 $$ \Big(\sum_g a_g e_g\Big) \Big(\sum_h b_h e_h\Big) = \sum_{g, h} a_g b_h \, e_{gh} . $$
-Phép nhân này song tuyến tính, có tính kết hợp vì phép nhân của $G$ có tính kết hợp, và $e_1$ là phần tử đơn vị của nó. Vậy $\mathbb{Z}[G]$ là một vành, giao hoán khi và chỉ khi $G$ là nhóm abel. Mỗi $e_g$ là một phần tử khả nghịch, với nghịch đảo $e_{g^{-1}}$. @exr:adj-group-ring chỉ ra rằng một đồng cấu vành $\mathbb{Z}[G] \to R$ cũng chính là một đồng cấu nhóm $G \to R^{\times}$, nên $\mathbb{Z}[G] \dashv (-)^{\times}$. Chẳng hạn, một đồng cấu từ $\mathbb{Z}[\mathbb{Z}/n]$ tới một vành giao hoán $R$ là một phần tử $u \in R$ với $u^n = 1$, ảnh của $e_1$ với phần tử sinh $1$ của $\mathbb{Z}/n$. Một đồng cấu từ $\mathbb{Z}[x]/(x^n - 1)$ tới $R$ cũng là như vậy, theo A4, @prop:pring-universal. Vậy hai vành biểu diễn cùng một hàm tử trên $\mathsf{CRing}$, và $\mathbb{Z}[\mathbb{Z}/n] \cong \mathbb{Z}[x]/(x^n - 1)$ theo @cor:yon-iso, áp dụng trong phạm trù đối.
+Phép nhân này song tuyến tính, có tính kết hợp vì phép nhân của $G$ có tính kết hợp, và $e_1$, ứng với phần tử đơn vị $1$ của $G$, là phần tử đơn vị của nó. Vậy $\mathbb{Z}[G]$ là một vành, giao hoán khi và chỉ khi $G$ là nhóm abel. Mỗi $e_g$ là một phần tử khả nghịch, với nghịch đảo $e_{g^{-1}}$. @exr:adj-group-ring chỉ ra rằng một đồng cấu vành $\mathbb{Z}[G] \to R$ cũng chính là một đồng cấu nhóm $G \to R^{\times}$, nên $\mathbb{Z}[G] \dashv (-)^{\times}$. Chẳng hạn, viết nhóm $\mathbb{Z}/n$ theo lối cộng, khi đó $e_0$ là phần tử đơn vị của $\mathbb{Z}[\mathbb{Z}/n]$. Một đồng cấu từ $\mathbb{Z}[\mathbb{Z}/n]$ tới một vành giao hoán $R$ là một phần tử $u \in R$ với $u^n = 1$, ảnh của phần tử cơ sở $e_1$ ứng với phần tử sinh $1$ của $\mathbb{Z}/n$. Một đồng cấu từ $\mathbb{Z}[x]/(x^n - 1)$ tới $R$ cũng là như vậy, theo A4, @prop:pring-universal. Vậy hai vành biểu diễn cùng một hàm tử trên $\mathsf{CRing}$, và $\mathbb{Z}[\mathbb{Z}/n] \cong \mathbb{Z}[x]/(x^n - 1)$ theo @cor:yon-iso, áp dụng trong phạm trù đối.
 
 ## Rời rạc, quên và thô
 

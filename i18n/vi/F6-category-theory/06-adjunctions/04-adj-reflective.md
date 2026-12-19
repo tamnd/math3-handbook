@@ -1,7 +1,7 @@
 ---
 title: Phạm trù con phản xạ
 source: content/F6-category-theory/06-adjunctions/04-adj-reflective.md
-source_hash: "d21712a4"
+source_hash: "380d39a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,9 +28,9 @@ Vậy ánh xạ $b \mapsto G(b)$ từ $\mathcal{D}(Y, Y')$ tới $\mathcal{C}(G(
 2. Cho $a \colon X \to X'$ trong $\mathcal{C}$. Đơn vị là $\eta_{X'} = \varphi(1_{F(X')})$. Đặt $k = 1$, $f = \eta_{X'}$ và $u = a$ trong @eq:adj-natural-inverse: $\varphi^{-1}(\eta_{X'} \circ a) = F(a)$. Vậy $a \mapsto F(a)$ là ánh xạ $a \mapsto \eta_{X'} \circ a$, theo sau bởi song ánh $\varphi^{-1}$. Như ở phần 1, các ánh xạ này là song ánh với mọi $X$ và $X'$ khi và chỉ khi mỗi $\eta_{X'}$ là một đẳng cấu.
 :::
 
-Với một phạm trù con phản xạ, @thm:adj-reflective nói rằng đối đơn vị $R(A) \to A$ là một đẳng cấu với mỗi vật $A$ của $\mathcal{A}$. Theo đẳng thức tam giác thứ hai, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, nên $\eta_A$ cũng là một đẳng cấu. Một vật đã nằm trong $\mathcal{A}$ là phản xạ của chính nó.
+Với một phạm trù con phản xạ, @thm:adj-reflective nói rằng đối đơn vị $\varepsilon_A \colon R(I(A)) \to A$ là một đẳng cấu với mỗi vật $A$ của $\mathcal{A}$. Theo đẳng thức tam giác thứ hai, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, nên $\eta_A$ cũng là một đẳng cấu. Một vật đã nằm trong $\mathcal{A}$ là phản xạ của chính nó.
 
-## Ba phản xạ trong đại số và tôpô
+## Bốn phản xạ trong đại số và tôpô
 
 Các nhóm abel tạo thành một phạm trù con phản xạ của $\mathsf{Grp}$, với phản xạ $G \mapsto G^{\mathrm{ab}}$ và đơn vị $\pi_G$. Trong @prop:adj-abelianization, đối đơn vị là một đẳng cấu, đúng như @thm:adj-reflective dự đoán.
 
