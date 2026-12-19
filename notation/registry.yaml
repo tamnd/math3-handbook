@@ -1146,6 +1146,8 @@ symbols:
     local:
       - meaning: is smaller than, as in A \prec B when A \preceq B and A is not equinumerous to B
         scope: F1/10-cardinality
+      - meaning: K \prec f when f is in C_c(X), 0 <= f <= 1 and f = 1 on K; f \prec U when f is in C_c(X), 0 <= f <= 1 and supp f lies in U
+        scope: N6/12-riesz-representation
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -4354,7 +4356,6 @@ symbols:
     volume: N6
   - latex: 'C_0(.)'
     meaning: the space of the continuous functions on a space X that vanish at infinity
-    concept: compactly-supported-continuous-function
     volume: N6
   # N6 Measure, Chapter 13
   - latex: '\operatorname{dist}(., .)'

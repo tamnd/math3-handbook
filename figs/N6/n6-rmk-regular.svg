@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.8pt" height="103.69pt" viewBox="0 0 377.8 103.69">
 <!-- figure n6-rmk-regular from figs/N6/n6-rmk-regular.py, function regular; fig:rmk-regular -->
-<metadata id="m3-figure">{"name": "n6-rmk-regular", "source": "figs/N6/n6-rmk-regular.py", "function": "regular", "labels": ["fig:rmk-regular"], "sha256": "e6b123e612b074e130a461b05c697f1036bb0bb2023ccaed32995492bff25504", "alt": "An open interval U from 0 to 4 is shaded. Four functions in four colours equal 1 on most of it and fall to 0 near its ends. Each one is 1 wherever the one before it is positive, so they rise towards the indicator of U."}</metadata>
+<metadata id="m3-figure">{"name": "n6-rmk-regular", "source": "figs/N6/n6-rmk-regular.py", "function": "regular", "labels": ["fig:rmk-regular"], "sha256": "242d7dc94129d07cc44d74871cbd1cb23d912513c630480fd5e584ae065a87e4", "alt": "An open interval U from 0 to 4 is shaded. Four functions in four colours equal 1 on most of it and fall to 0 near its ends. Each one is 1 wherever the one before it is positive, so they rise towards the indicator of U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,9 +82,9 @@
 <use xlink:href="#glyph-2-4" x="176.73" y="8.622"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="87.366" y="54.978"/>
+<use xlink:href="#glyph-2-5" x="61.365" y="54.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="90.711" y="56.647"/>
+<use xlink:href="#glyph-1-0" x="64.71" y="56.647"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.16pt" height="136.63pt" viewBox="0 0 368.16 136.63">
 <!-- figure n6-rmk-stieltjes from figs/N6/n6-rmk-stieltjes.py, function stieltjes; fig:rmk-stieltjes -->
-<metadata id="m3-figure">{"name": "n6-rmk-stieltjes", "source": "figs/N6/n6-rmk-stieltjes.py", "function": "stieltjes", "labels": ["fig:rmk-stieltjes"], "sha256": "873167eb3c6dae80cd0453d281bd1d14463433a7ce22d91905f07316baa1d1e3", "alt": "The graph of an increasing function alpha on the interval from 0 to 1. It follows a parabola, jumps by one half at the point one half, and then follows the parabola again. Two smoother curves lie above it, the lower one closer to it."}</metadata>
+<metadata id="m3-figure">{"name": "n6-rmk-stieltjes", "source": "figs/N6/n6-rmk-stieltjes.py", "function": "stieltjes", "labels": ["fig:rmk-stieltjes"], "sha256": "94fa6675244b449ef3adc325f48a16ebcfda5640246563c10e2c2a68afb7f13c", "alt": "The graph of an increasing function alpha on the interval from 0 to 1. It follows a parabola, jumps by one half at the point one half, and then follows the parabola again. Two smoother curves lie above it, the lower one closer to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,13 +100,13 @@
 <use xlink:href="#glyph-2-4" x="69.835" y="105.96"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="121.469" y="115.829"/>
+<use xlink:href="#glyph-2-2" x="167.945" y="80.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="127.414" y="115.829"/>
+<use xlink:href="#glyph-2-3" x="173.89" y="80.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="134.774" y="115.829"/>
-<use xlink:href="#glyph-2-5" x="138.471" y="115.829"/>
+<use xlink:href="#glyph-2-0" x="181.251" y="80.288"/>
+<use xlink:href="#glyph-2-5" x="184.947" y="80.288"/>
 </g>
 </svg>

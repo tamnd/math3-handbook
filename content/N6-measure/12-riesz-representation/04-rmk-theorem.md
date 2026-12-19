@@ -33,13 +33,13 @@ $$ f_j = \min\Big( \max\Big( f - \frac{j - 1}{N}, 0 \Big), \frac1N \Big) , \qqua
 Then $f = f_1 + \dots + f_N$, the function $N f_j$ is $1$ on $K_j$, and its support lies in $K_{j-1}$. So $K_j \prec N f_j$, and $N f_j \prec U$ for every open $U \supseteq K_{j-1}$. By (3) and outer regularity, $\mu(K_j) \le N \Lambda f_j \le \mu(K_{j-1})$. The same bounds hold for $N \int f_j \, d\mu$, since $\mathbf{1}_{K_j} \le N f_j \le \mathbf{1}_{K_{j-1}}$. Add over $j$: both $\Lambda f$ and $\int f \, d\mu$ lie between $\frac1N \sum_{j=1}^{N} \mu(K_j)$ and $\frac1N \sum_{j=0}^{N-1} \mu(K_j)$. So $|\Lambda f - \int f \, d\mu| \le (\mu(K_0) - \mu(K_N))/N \le \mu(\operatorname{supp} f)/N$. Let $N \to \infty$.
 :::
 
-The measure of an open set is approached from inside by functions $f \prec U$, as in @fig:rmk-construction. Claim (4) uses that the support of such an $f$ is a compact set inside $U$.
+@fig:rmk-construction shows functions $f \prec U$ that approach $\mu(U)$ from below.
 
 ::: figure fig:rmk-construction {fig=n6-rmk-construction width=0.95}
 The open set $U = (0, 1) \cup (1.5, 3)$ (shaded) and $\Lambda f = \int f \, dx$. The function $f_r$ is $0$ outside $[a + r, b - r]$, $1$ on $[a + 2r, b - 2r]$ and linear between, on each interval $(a, b)$ of $U$, so $f_r \prec U$. It is drawn for $r = 0.1, 0.05, 0.02$, with $\Lambda f_r = 2.5 - 6r = 1.9, 2.2, 2.38$. These values increase to $\mu(U) = 2.5$.
 :::
 
-For a functional on $C_c(\mathbb{R})$ given as a program, the formulas give bounds for the measure of an interval. The tents of @fig:rmk-opening are the functions of the algorithm.
+For a functional on $C_c(\mathbb{R})$ given as a program, the tents of @fig:rmk-opening give bounds for the measure of an interval.
 
 ::: algorithm alg:rmk-measure (Bounds for the measure of an interval)
 1. given a positive functional $\Lambda$ on $C_c(\mathbb{R})$, an interval $[a, b]$ and widths $h$ with $4h < b - a$

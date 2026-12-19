@@ -6,7 +6,7 @@ title: Notes
 
 Frigyes Riesz showed in 1909 that every bounded linear functional on $C[a, b]$ is a Stieltjes integral $\int f \, d\alpha$ with $\alpha$ of bounded variation [@riesz1909]. This is @thm:bv-riesz of N3. Johann Radon built in 1913 the integral against a set function on the Borel sets of $\mathbb{R}^n$. He represented the functionals on the continuous functions on a compact subset of $\mathbb{R}^n$ by such integrals [@radon1913]. The measures of this chapter carry his name.
 
-Andrei Markov extended the theorem in 1938 to normal spaces, with regular set functions that are only finitely additive [@markov1938]. Shizuo Kakutani proved it in 1941 for compact Hausdorff spaces, with countably additive regular measures, as a step in his study of abstract (M)-spaces [@kakutani1941]. The form for locally compact spaces in @thm:rmk-riesz is the one in use today.
+Andrei Markov extended the theorem in 1938 to normal spaces, with regular set functions that are only finitely additive [@markov1938]. Shizuo Kakutani proved it in 1941 for compact Hausdorff spaces, with countably additive regular measures, in his study of abstract (M)-spaces [@kakutani1941]. The form for locally compact spaces in @thm:rmk-riesz is the one in use today.
 
 Alfred Haar built in 1933 an invariant measure on each locally compact group with a countable base, by counting translates as in @exr:rmk-haar1933 [@haar1933]. André Weil proved existence and uniqueness for all locally compact groups in 1940 [@weil1940].
 

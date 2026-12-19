@@ -61,7 +61,7 @@ The function is $0$ for $x \le -\frac12$ and for $x \ge 2$, and $1$ on $[0, 1]$.
 :::
 
 ::: solution exr:rmk-sum-measure
-Let $\nu = \mu_1 + c \mu_2$. It is a Borel measure, finite on compact sets, and $\int f \, d\nu = \int f \, d\mu_1 + c \int f \, d\mu_2$, first for simple functions, then by monotone convergence for $f \ge 0$, then for $f \in C_c(X)$ by linearity. So $\nu$ represents $\Lambda_1 + c \Lambda_2$. It is outer regular on $E$: if $\nu(E) < \infty$ and $c > 0$, take open $U_i \supseteq E$ with $\mu_i(U_i) < \mu_i(E) + \varepsilon$, and $U = U_1 \cap U_2$. Then $\nu(U) < \nu(E) + (1 + c) \varepsilon$. It is inner regular on an open $U$: compact sets $K_i \subseteq U$ with $\mu_i(K_i)$ near $\mu_i(U)$, or large if $\mu_i(U) = \infty$, give the compact set $K_1 \cup K_2$. So $\nu$ is a Radon measure, and it is the measure of $\Lambda_1 + c \Lambda_2$ by the uniqueness in @thm:rmk-riesz.
+Let $\nu = \mu_1 + c \mu_2$. It is finite on compact sets, and $\int f \, d\nu = \int f \, d\mu_1 + c \int f \, d\mu_2$, first for simple functions, then by monotone convergence for $f \ge 0$, then for $f \in C_c(X)$ by linearity. So $\nu$ represents $\Lambda_1 + c \Lambda_2$. It is outer regular on $E$: if $\nu(E) < \infty$ and $c > 0$, take open $U_i \supseteq E$ with $\mu_i(U_i) < \mu_i(E) + \varepsilon$, and $U = U_1 \cap U_2$. Then $\nu(U) < \nu(E) + (1 + c) \varepsilon$. It is inner regular on an open $U$: compact sets $K_i \subseteq U$ with $\mu_i(K_i)$ near $\mu_i(U)$, or large if $\mu_i(U) = \infty$, give the compact set $K_1 \cup K_2$. So $\nu$ is a Radon measure, and it is the measure of $\Lambda_1 + c \Lambda_2$ by the uniqueness in @thm:rmk-riesz.
 :::
 
 ::: solution exr:rmk-compact-space

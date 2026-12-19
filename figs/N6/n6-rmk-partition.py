@@ -41,7 +41,7 @@ ALT = ("Three bump functions on the line, in three colours, under three bars tha
 
 @figure("n6-rmk-partition", size=(FULL, 1.7), aspect="auto", alt=ALT)
 def partition(a):
-    a.axes(-0.8, 3.8, 0, 1.55, xlabel="x", ylabel="", xticks=[0, 1, 2, 3], yticks=[1], over=0.15)
+    a.axes(-0.8, 3.8, 0, 1.55, xlabel="x", ylabel="", xticks=[0, 1, 2, 3], yticks=[1], over=0.15, origin=(-0.8, 0))
     for i, (lo, hi) in enumerate(U):
         y = 1.2 + 0.12 * i
         a.segment((lo, y), (hi, y), color=f"series{i + 1}", width=1.4)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132.57pt" height="132.54pt" viewBox="0 0 132.57 132.54">
 <!-- figure n6-rmk-haar-circle from figs/N6/n6-rmk-haar-circle.py, function circle; fig:rmk-haar-circle -->
-<metadata id="m3-figure">{"name": "n6-rmk-haar-circle", "source": "figs/N6/n6-rmk-haar-circle.py", "function": "circle", "labels": ["fig:rmk-haar-circle"], "sha256": "dc80444f2c3efee9f5658c9ba97fff364fd5f2e40750c02a01c4caa55e9ecbc2", "alt": "A unit circle with two thick arcs of the same length. The arc A lies in the first quarter, and the arc gA, its turn by the angle of the point g, lies higher up and to the left. A curved arrow goes from A to gA."}</metadata>
+<metadata id="m3-figure">{"name": "n6-rmk-haar-circle", "source": "figs/N6/n6-rmk-haar-circle.py", "function": "circle", "labels": ["fig:rmk-haar-circle"], "sha256": "c38b77641710a91c2437ffc573c6a15de76a39bf9cdc129c0917be8a5405d210", "alt": "A unit circle with two thick arcs of the same length. The arc A lies in the first quarter, and the arc gA, its turn by the angle of the point g, lies in the second quarter, to the left of A and lower. A curved arrow goes from A to gA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,15 +2,15 @@
 title: Continuous functions with compact support
 ---
 
-The [[function-support|support]] $\operatorname{supp} f$ of a function $f : X \to \mathbb{R}$ is the closure of the set $\{f \ne 0\}$.
+The [[function-support|support]] $\operatorname{supp} f$ of a function $f : X \to \mathbb{R}$ is the closure of the set $\{f \ne 0\}$. For example, the tent $\max(0, 1 - |x|)$ on $\mathbb{R}$ has support $[-1, 1]$.
 
 ::: definition def:rmk-cc (Continuous functions with compact support)
 $C_c(X)$ is the set of the continuous functions $f : X \to \mathbb{R}$ whose support is compact. Its elements are the **continuous functions with compact support**.
 :::
 
-Since $\operatorname{supp}(f + g) \subseteq \operatorname{supp} f \cup \operatorname{supp} g$, and closed subsets of compact sets are compact, $C_c(X)$ is a vector space. It also holds $\max(f, g)$, $\min(f, g)$ and $f g$ for $f, g \in C_c(X)$, and $f g$ for $f \in C_c(X)$ and any continuous $g$. On $\mathbb{R}$, the tent $\max(0, 1 - |x|)$ is in $C_c(\mathbb{R})$, and $e^{-x^2}$ is not. If $X$ is compact, $C_c(X)$ is the space of all continuous functions on $X$.
+Since $\operatorname{supp}(f + g) \subseteq \operatorname{supp} f \cup \operatorname{supp} g$, and closed subsets of compact sets are compact, $C_c(X)$ is a vector space. It also holds $\max(f, g)$ and $\min(f, g)$ for $f, g \in C_c(X)$, and $f g$ for any continuous $g$. So the tent is in $C_c(\mathbb{R})$, and $e^{-x^2}$ is not. If $X$ is compact, $C_c(X)$ is the space of all continuous functions on $X$.
 
-For a compact set $K$, an open set $U$ and a function $f$, we write $K \prec f$ when $f \in C_c(X)$, $0 \le f \le 1$ and $f = 1$ on $K$. We write $f \prec U$ when $f \in C_c(X)$, $0 \le f \le 1$ and $\operatorname{supp} f \subseteq U$. In a metric space, for $K \subseteq V$ with $V$ open, the function
+For a compact set $K$, an open set $U$ and a function $f$, we write $K \prec f$ when $f \in C_c(X)$, $0 \le f \le 1$ and $f = 1$ on $K$. We write $f \prec U$ when $f \in C_c(X)$, $0 \le f \le 1$ and $\operatorname{supp} f \subseteq U$. In a metric space, for $K \subseteq V$ with $V \ne X$ open, the function
 $$ f(x) = \frac{d(x, X \setminus V)}{d(x, X \setminus V) + d(x, K)} $$
 is $1$ on $K$ and $0$ outside $V$. If the closure of $V$ is compact and lies in $U$, then $K \prec f \prec U$, as in @fig:rmk-urysohn.
 

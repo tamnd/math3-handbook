@@ -59,4 +59,4 @@ def stieltjes(a):
     a.point((1, 1.5), color="ink", r=1.9)
     a.label((0.86, alpha(0.86)), r"\alpha", pos="below right", size="footnotesize")
     a.label((0.2, L4[80]), r"n = 4", pos="above left", size="footnotesize")
-    a.label((0.33, L16[133]), r"n = 16", pos="below right", size="footnotesize")
+    a.label((TS[190], L16[190]), r"n = 16", pos="right", size="footnotesize")

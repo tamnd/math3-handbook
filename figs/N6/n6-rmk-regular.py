@@ -41,4 +41,4 @@ def regular(a):
     xs = np.linspace(-0.3, 4.3, 4601)
     for n in NS:
         a.path(list(zip(xs, f(n, xs))), color=f"series{n}", width=0.9)
-    a.label((0.75, 0.5), "f_1", pos="right", size="footnotesize")
+    a.label((0.375, 0.5), "f_1", pos="right", size="footnotesize", gap=5)

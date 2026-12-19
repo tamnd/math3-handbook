@@ -28,7 +28,8 @@ for r in RS:
     assert np.all(f(r, XM)[out] == 0)
 
 ALT = ("An open set U made of two intervals is shaded. Three trapezoid functions, each zero near the ends of the "
-       "intervals and one in the middle, fill more and more of the two intervals.")
+       "intervals and one in the middle, fill more and more of the two intervals. Labels in the colour of each "
+       "function give its value of r.")
 
 
 @figure("n6-rmk-construction", size=(FULL, 1.5), aspect="auto", alt=ALT)
@@ -42,3 +43,4 @@ def construction(a):
     xs = np.linspace(-0.3, 3.3, 3601)
     for i, r in enumerate(RS):
         a.path(list(zip(xs, f(r, xs))), color=f"series{i + 1}", width=0.9)
+        a.label((1.25, 0.85 - 0.25 * i), f"r = {r:g}", pos="center", color=f"series{i + 1}", size="footnotesize")

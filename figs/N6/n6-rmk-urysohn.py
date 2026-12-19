@@ -47,7 +47,7 @@ ALT = ("A function on the line drawn over a shaded open set U made of two interv
 
 @figure("n6-rmk-urysohn", size=(FULL, 1.5), aspect="auto", alt=ALT)
 def urysohn(a):
-    a.axes(-1, 3.6, 0, 1.15, xlabel="x", ylabel="", xticks=[0, 1, 2, 3], yticks=[1], over=0.15)
+    a.axes(-1, 3.6, 0, 1.15, xlabel="x", ylabel="", xticks=[0, 1, 2, 3], yticks=[1], over=0.15, origin=(-1, 0))
     for lo, hi in U:
         a.region([(lo, 0), (hi, 0), (hi, 1.15), (lo, 1.15)], color="accent")
     a.label((0.45, 1.15), "U", pos="above", size="footnotesize")

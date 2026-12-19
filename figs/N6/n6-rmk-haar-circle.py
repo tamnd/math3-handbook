@@ -21,7 +21,8 @@ for d in (A0, A1):
 assert abs(math.radians(A1 - A0) - 5 * math.pi / 18) < 1e-12
 
 ALT = ("A unit circle with two thick arcs of the same length. The arc A lies in the first quarter, and the arc gA, "
-       "its turn by the angle of the point g, lies higher up and to the left. A curved arrow goes from A to gA.")
+       "its turn by the angle of the point g, lies in the second quarter, to the left of A and lower. A curved arrow "
+       "goes from A to gA.")
 
 
 @figure("n6-rmk-haar-circle", size=(HALF, 1.9), aspect="equal", alt=ALT)

@@ -46,9 +46,9 @@ def weak(a, b):
         a.label((0, y0 + 0.45), rf"\mu_{{{n}}}", pos="left", size="footnotesize")
     a.caption = r"stems of height $\propto 1/n$ at $k/n$"
     lx = [math.log2(n) for n in NS]
-    b.axes(2, 10, -22, -2, xlabel="n", ylabel="", xticks=[2, 4, 6, 8, 10],
+    b.axes(1.5, 10, -22, -2, xlabel="n", ylabel="", xticks=[2, 4, 6, 8, 10],
            xticklabels=["4", "16", "64", "256", "1024"], yticks=[-20, -15, -10, -5],
-           yticklabels=[r"2^{-20}", r"2^{-15}", r"2^{-10}", r"2^{-5}"], origin=(2, -22), over=0.4, zero="")
+           yticklabels=[r"2^{-20}", r"2^{-15}", r"2^{-10}", r"2^{-5}"], origin=(1.5, -22), over=0.4, zero="")
     b.segment((2, -3), (10, -11), color="muted", width=0.5, dash="dotted")
     b.segment((2, 2 * -2 + math.log2(math.pi / 6)), (10, -20 + math.log2(math.pi / 6)), color="muted",
               width=0.5, dash="dotted")

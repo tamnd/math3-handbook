@@ -2,6 +2,8 @@
 title: Positive linear functionals
 ---
 
+The map $f \mapsto f(0)$ on $C_c(\mathbb{R})$ is linear, and it takes nonnegative values on nonnegative functions.
+
 ::: definition def:rmk-positive-functional (Positive linear functional)
 A **positive linear functional** on $C_c(X)$ is a linear map $\Lambda : C_c(X) \to \mathbb{R}$ with $\Lambda f \ge 0$ for every $f \ge 0$.
 :::
@@ -15,7 +17,7 @@ A positive functional is monotone: if $f \le g$, then $\Lambda g - \Lambda f = \
 4. The integral $\Lambda f = \int f \, d\mu$ for a Borel measure $\mu$ that is finite on compact sets. A function $f \in C_c(X)$ is Borel measurable and $|f| \le M \mathbf{1}_{\operatorname{supp} f}$ with $M = \max |f|$, so $f$ is integrable.
 :::
 
-The theorem of the next section says that the fourth example is the only one. The first three are the integrals against $\delta_x$, $m_n$ and counting measure on $\mathbb{Z}$.
+The fourth example covers the others: the first three are the integrals against $\delta_x$, $m_n$ and counting measure on $\mathbb{Z}$. The theorem of the next section says that every positive functional is an integral of this kind.
 
 A positive functional is bounded on the functions with support in a fixed compact set $K$. Let $\lVert f \rVert_X$ be the [[uniform-norm|uniform norm]] of $f$, the supremum of $|f|$ over $X$. By @thm:rmk-urysohn-lch, with $U = X$, there is a $\varphi$ with $K \prec \varphi$. If $\operatorname{supp} f \subseteq K$, then $-\lVert f \rVert_X \varphi \le f \le \lVert f \rVert_X \varphi$, so
 $$ |\Lambda f| \le \Lambda \varphi \, \lVert f \rVert_X . $$ {#eq:rmk-bound}
