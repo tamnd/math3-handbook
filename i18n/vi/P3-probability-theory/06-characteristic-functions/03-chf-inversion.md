@@ -1,7 +1,7 @@
 ---
 title: Công thức nghịch đảo và tính duy nhất
 source: content/P3-probability-theory/06-characteristic-functions/03-chf-inversion.md
-source_hash: "c159442c"
+source_hash: "ffffa90d"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Nếu hai độ đo xác suất $\mu$ và $\nu$ trên $\mathbb{R}$ có cùng hà
 :::
 
 ::: proof
-Một độ đo xác suất có nhiều nhất $n$ điểm với khối lượng lớn hơn $1/n$. Vậy tập $A$ các điểm với $\mu(\{x\}) > 0$ hoặc $\nu(\{x\}) > 0$ là đếm được. Phần bù $D$ của nó trù mật trong $\mathbb{R}$, vì không có khoảng nào đếm được. Với $a < b$ trong $D$, vế phải của @thm:chf-inversion là $\mu((a, b])$ đối với $\mu$ và $\nu((a, b])$ đối với $\nu$, và các vế trái bằng nhau. Vậy $\mu((a, b]) = \nu((a, b])$.
+Một độ đo xác suất có ít hơn $n$ điểm với khối lượng lớn hơn $1/n$. Vậy tập $A$ các điểm với $\mu(\{x\}) > 0$ hoặc $\nu(\{x\}) > 0$ là đếm được. Phần bù $D$ của nó trù mật trong $\mathbb{R}$, vì không có khoảng nào đếm được. Với $a < b$ trong $D$, vế phải của @thm:chf-inversion là $\mu((a, b])$ đối với $\mu$ và $\nu((a, b])$ đối với $\nu$, và các vế trái bằng nhau. Vậy $\mu((a, b]) = \nu((a, b])$.
 
 Cố định $b \in D$ và cho $a_n \in D$ giảm về $-\infty$. Theo tính liên tục từ dưới của độ đo, $\mu((-\infty, b]) = \lim_n \mu((a_n, b]) = \nu((-\infty, b])$. Vậy các hàm phân phối $F_\mu$ và $F_\nu$ trùng nhau trên $D$. Với $x$ bất kỳ, chọn $b_n \in D$ giảm về $x$. Cả hai hàm đều liên tục phải, nên $F_\mu(x) = F_\nu(x)$. Theo @thm:pspace-law-unique, $\mu = \nu$.
 :::

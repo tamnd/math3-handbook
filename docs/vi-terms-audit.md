@@ -695,6 +695,25 @@ P3 Chapter 6 chose these words. The registry gives biến ngẫu nhiên phức, 
 | smoothing inequality, Berry-Esseen bound | bất đẳng thức làm trơn, cận Berry-Esseen |
 | mixture | hỗn hợp |
 
+P3 Chapter 7 chose these words. The registry gives mảng tam giác, điều kiện Lindeberg, điều kiện Lyapunov, định lý Lindeberg-Feller, vectơ Gauss, định lý Berry-Esseen, miền hấp dẫn, phân phối ổn định and phân phối khả phân vô hạn. The last two were "luật ổn định" and "luật khả phân vô hạn" in concepts/P.yaml; they follow the row "law (of a random variable) = phân phối" above.
+
+| English | Vietnamese |
+|---|---|
+| share (of the variance) | tỉ phần (của phương sai) |
+| heavy term, heavy array | số hạng nặng, mảng nặng |
+| fair signs, weighted signs | dấu cân đối, dấu có trọng số |
+| spread ($s_n$) | độ phân tán |
+| replacement method | phương pháp thay thế |
+| smoothing kernel | nhân làm trơn |
+| Lyapunov's ratio | tỉ số Lyapunov |
+| Pearson's chi-squared statistic | thống kê khi bình phương Pearson |
+| bivariate normal law | phân phối chuẩn hai chiều |
+| positive semidefinite | nửa xác định dương |
+| slowly varying factor | thừa số biến thiên chậm |
+| one-sided Lévy law | phân phối Lévy một phía |
+| martingale differences | hiệu martingale |
+| Stirling numbers of the first kind | số Stirling loại một |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

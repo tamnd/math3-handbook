@@ -1,4 +1,4 @@
 # The labels of figs/P3/p3-lind-pareto.py in Vietnamese.
-'\text{mean}': '\text{trung bình}'
-'\log_{10} \text{variance}': '\log_{10} \text{phương sai}'
+'$\text{mean}$': '$\text{trung bình}$'
+'$\log_{10} \text{variance}$': '$\log_{10} \text{phương sai}$'
 '(b)~the first $m$ values': '(b)~$m$ giá trị đầu tiên'

@@ -1,7 +1,7 @@
 ---
 title: Vectơ ngẫu nhiên, Cramér-Wold và Bochner
 source: content/P3-probability-theory/06-characteristic-functions/08-chf-vectors.md
-source_hash: "51acacc3"
+source_hash: "bff2ac8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Ta gọi kết quả này là **định lý Bochner**, và ở đây ta chỉ ch
 ::: proof
 Cho $g = \varphi_X$. Theo @lem:chf-complex-exp, $e^{i(t_j - t_k)X} z_j \overline{z_k} = \big(z_j e^{it_j X}\big) \overline{\big(z_k e^{it_k X}\big)}$. Lấy tổng theo $j$ và $k$ rồi lấy trung bình,
 $$ \sum_{j, k} \varphi_X(t_j - t_k) \, z_j \overline{z_k} = \mathbb{E}\Big[ \Big\lvert \sum_{j} z_j e^{it_j X} \Big\rvert^2 \Big] \ge 0 . $$
-Tính liên tục và $g(0) = 1$ là các phần 1 và 3 của @prop:chf-basic.
+Tính liên tục và $g(0) = 1$ là các phần 3 và 1 của @prop:chf-basic.
 :::
 
 Tính xác định dương khó kiểm tra bằng tay. Pólya đưa ra một điều kiện đơn giản áp dụng cho nhiều hàm chẵn, và bước chính của nó là mệnh đề tiếp theo.

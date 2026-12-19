@@ -2454,7 +2454,7 @@
 - id: stable-law
   term:
     en: stable law
-    vi: luật ổn định
+    vi: phân phối ổn định
   forms:
     en: [stable laws, stable distribution, stable distributions]
   home: P3/07-lindeberg-feller/07-lind-stable
@@ -2470,7 +2470,7 @@
 - id: infinitely-divisible-law
   term:
     en: infinitely divisible law
-    vi: luật khả phân vô hạn
+    vi: phân phối khả phân vô hạn
   forms:
     en: [infinitely divisible laws, infinitely divisible distribution]
   home: P3/07-lindeberg-feller/07-lind-stable
