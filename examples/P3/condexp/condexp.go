@@ -216,7 +216,7 @@ func Kalman(y []float64, q, r, m0, p0 float64) (m, p []float64) {
 func SteadyVariance(q, r float64) float64 { return (-q + math.Sqrt(q*q+4*q*r)) / 2 }
 
 // SimulateWalk draws the hidden walk and the observations of Kalman, with
-// X_0 = 0.
+// X_0 = 0, the case m0 = p0 = 0 of Kalman.
 func SimulateWalk(rng *rand.Rand, n int, q, r float64) (x, y []float64) {
 	x = make([]float64, n)
 	y = make([]float64, n)

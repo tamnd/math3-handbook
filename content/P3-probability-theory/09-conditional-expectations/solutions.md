@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:cexp-gaussian
 1. $a = 1$, so $\mathbb{E}[X \mid Y] = Y$, and $v = 4 - 1 = 3$.
-2. $g_k = 1$ and $m_k = Y_k$, with $p_k = 0$: an exact measurement is the answer.
+2. $g_k \to 1$ and $m_k \to Y_k$, with $p_k \to 0$: in the limit an exact measurement is the answer.
 3. $p_k = p_k^- r/(p_k^- + r) \le r$.
 :::
 
@@ -138,15 +138,15 @@ and in the same way $\mathbb{P}(\lvert Z \rvert < \varepsilon) = 2\varepsilon \c
 :::
 
 ::: solution exr:cexp-kolmogorov1933
-1. Kolmogorov fixes a function $u$ on the space of outcomes and defines $\mathbf{P}_u(B)$ as a function of the value of $u$ with $\mathbb{P}(B \cap \{u \in A\}) = \int_A \mathbf{P}_u(B) \, \mathbb{P}_u(du)$ for the sets $A$ of values. In our notation $\mathbf{P}_u(B)$ at $u = Y(\omega)$ is a version of $\mathbb{P}(B \mid Y)$, and the formula is @eq:cexp-regular for one set $B$. The existence comes from Nikodym's theorem [@nikodym1930].
+1. Kolmogorov fixes a function $u$ on the space of outcomes and defines $\mathbf{P}_u(B)$ as a function of the value of $u$. It satisfies $\mathbb{P}(B \cap \{u \in A\}) = \int_A \mathbf{P}_u(B) \, \mathbb{P}^{(u)}(du)$ for the sets $A$ of values, where $\mathbb{P}^{(u)}$ is the law of $u$. In our notation $\mathbf{P}_u(B)$ at $u = Y(\omega)$ is a version of $\mathbb{P}(B \mid Y)$, and the formula is @eq:cexp-regular for one set $B$. The existence comes from Nikodym's theorem [@nikodym1930].
 2. Kolmogorov proves the axioms for $\mathbf{P}_u$ outside a null set that depends on the events involved. This is the statement before @ex:cexp-bad-versions. The example shows that the null sets for all sequences together may cover the whole space, so $\mathbf{P}_u$ need not be a probability for any $u$.
 3. Kolmogorov explains the paradox of Borel. The condition to lie on a great circle is an event of probability zero. A conditional probability given it has no meaning by itself, only as part of the family $\mathbf{P}_u$ for a function $u$. This is part 1 of @prop:cexp-borel-kolmogorov. Part 2 adds the limit over shrinking events, which selects one value when the kernel is continuous.
 :::
 
 ::: solution exr:cexp-doob1953
-1. Doob defines the conditional expectation relative to a Borel field by the defining property @eq:cexp-defining, and he proves the existence with the theorem of Radon and Nikodym. This is @def:ce-general.
+1. Doob defines the conditional expectation relative to a Borel field by the defining property @eq:cexp-defining, and he proves the existence with the theorem of Radon and Nikodym. This is N6, @def:radn-conditional.
 2. A conditional expectation in the wide sense is the orthogonal projection on the closed linear span of the constants and the conditioning variables. It is in general a worse guess than @thm:cexp-l2-projection, which projects on all of $L^2(\mathcal{G})$. For a Gaussian vector, part 1 of @prop:cexp-gaussian shows that $\mathbb{E}[X \mid Y]$ is affine in $Y$, so it lies in the linear span, and the two projections agree.
-3. Doob proves the existence through the rational values of a conditional distribution function, as in @thm:cexp-regular-exists. Monotone limits fill in the other values, and the exceptional null set is a countable union. Doob also extends the result to values in a space that is in measurable bijection with a Borel set of the line.
+3. Doob proves the existence through the rational values of a conditional distribution function, as in @thm:cexp-regular-exists. Monotone limits fill in the other values, and the exceptional null set is a countable union. Doob also extends the result to values in a space that is in a bijection with a Borel set of the line that is measurable with a measurable inverse.
 :::
 
 ::: solution exr:cexp-binned

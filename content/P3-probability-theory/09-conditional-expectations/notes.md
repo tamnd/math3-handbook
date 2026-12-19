@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Pierre-Simon Laplace computed the chance of a head after a run of heads for a coin with an unknown bias, and stated the rule of succession $\frac{s + 1}{n + 2}$ of @prop:cexp-random-bias in his essay of 1814 [@laplace1814]. For him the bias was uniform before the tosses, and the tosses changed this law into the beta law of part 4.
+Pierre-Simon Laplace computed the chance of a head after a run of heads for a coin with an unknown bias, and stated the rule of succession $\frac{S_n + 1}{n + 2}$ of @prop:cexp-random-bias in his essay of 1814 [@laplace1814]. For him the bias was uniform before the tosses, and the tosses changed this law into the beta law of part 4.
 
 Otto Nikodym extended the theorem of Radon on densities of measures to abstract measure spaces in 1930 [@nikodym1930]. Andrey Kolmogorov used this theorem in Chapter V of his Grundbegriffe of 1933 to define the conditional probability given the value of a function, and the conditional expectation [@kolmogorov1933]. He explained the paradox of Borel on the sphere in the same chapter: a condition of probability zero has a meaning only as part of a family of conditions.
 
@@ -12,7 +12,7 @@ Joseph Doob made the conditional expectation given a σ-algebra the central tool
 
 ## Where it goes
 
-Chapter 10 defines a martingale as a sequence $(M_n)$ with $\mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = M_n$, and the dyadic averages of the opening example are its first instance. The convergence theorem of that chapter shows that the error in the table of the opening tends to $0$ for every $X \in L^2$, not only for this one. Chapter 11 uses the kernels of @def:cexp-kernel as transition laws, and the conditional independence of @sec:cexp-conditional-independence as the Markov property for the whole future. Bayesian statistics is the study of regular conditional laws of a parameter given the data, as in part 4 of @prop:cexp-random-bias. The Kalman filter extends to nonlinear models by linearisation and by particle methods.
+Chapter 10 defines a martingale as a sequence $(M_n)$ with $\mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = M_n$, and the dyadic averages of the opening example are its first instance. The convergence theorem of Chapter 11 shows that the error in the table of the opening tends to $0$ for every $X \in L^2$, not only for this one. Chapter 12 uses the kernels of @def:cexp-kernel as transition laws, and the conditional independence of @sec:cexp-conditional-independence as the Markov property for the whole future. Bayesian statistics is the study of regular conditional laws of a parameter given the data, as in part 4 of @prop:cexp-random-bias. The Kalman filter extends to nonlinear models by linearisation and by particle methods.
 
 ## Further reading
 

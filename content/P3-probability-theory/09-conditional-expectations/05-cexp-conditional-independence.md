@@ -7,7 +7,7 @@ A machine makes coins, and each coin has its own bias $U$, uniform on $(0, 1)$. 
 ::: definition def:cexp-conditional-independence (Conditional independence)
 Let $\mathcal{A}$, $\mathcal{B}$ and $\mathcal{G}$ be σ-algebras in $\mathcal{F}$. Then $\mathcal{A}$ and $\mathcal{B}$ are **conditionally independent** given $\mathcal{G}$ if
 $$ \mathbb{P}(A \cap B \mid \mathcal{G}) = \mathbb{P}(A \mid \mathcal{G}) \, \mathbb{P}(B \mid \mathcal{G}) \qquad \text{for all } A \in \mathcal{A}, \ B \in \mathcal{B} . $$
-Random elements are conditionally independent given $\mathcal{G}$ when their σ-algebras are. For more than two σ-algebras, ask the product rule for each finite subfamily.
+Random elements are conditionally independent given $\mathcal{G}$ when their σ-algebras are. For more than two σ-algebras, require the product rule for each finite subfamily.
 :::
 
 For $\mathcal{G} = \{\emptyset, \Omega\}$ this is independence. A second form says that once $\mathcal{G}$ is known, $\mathcal{B}$ adds nothing about $\mathcal{A}$.
@@ -61,7 +61,7 @@ Coins with a uniform random bias. (a) The fraction of heads $S_n/n$ against $n$ 
 
 ## The Markov property
 
-Conditional independence is the language of the Markov property. Let $(X_n)$ be a Markov chain on a countable set $S$ with the transition matrix $P$ (P1, @def:markov-chain), and let $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$. The partition of $\Omega$ by the values of $(X_0, \ldots, X_n)$ generates $\mathcal{F}_n$, and on each cell of positive probability, @eq:markov-property gives $\mathbb{P}(X_{n+1} = j \mid \mathcal{F}_n) = P(X_n, j)$. The right side is $\sigma(X_n)$-measurable, so by the tower rule it is also $\mathbb{P}(X_{n+1} = j \mid X_n)$. Now @prop:cexp-ci-forms, with $\mathcal{G} = \sigma(X_n)$ and $\mathcal{B} = \mathcal{F}_{n-1}$, says that the next state is conditionally independent of the past given the present. Chapter 11 extends this to the whole future.
+Conditional independence is the language of the Markov property. Let $(X_n)$ be a Markov chain on a countable set $S$ with the transition matrix $P$ (P1, @def:markov-chain), and let $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$. The partition of $\Omega$ by the values of $(X_0, \ldots, X_n)$ generates $\mathcal{F}_n$, and on each cell of positive probability, @eq:markov-property gives $\mathbb{P}(X_{n+1} = j \mid \mathcal{F}_n) = P(X_n, j)$. The right side is $\sigma(X_n)$-measurable, so by the tower rule it is also $\mathbb{P}(X_{n+1} = j \mid X_n)$. Now, for $n \ge 1$, @prop:cexp-ci-forms with $\mathcal{G} = \sigma(X_n)$ and $\mathcal{B} = \mathcal{F}_{n-1}$, says that the next state is conditionally independent of the past given the present. Chapter 12 extends this to the whole future.
 
 ::: check chk:cexp-conditional-independence
 1. Show that any $\mathcal{A}$ and $\mathcal{B}$ are conditionally independent given $\mathcal{G} = \mathcal{F}$.

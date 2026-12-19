@@ -98,7 +98,7 @@ Let $(X_n)$ be a Markov chain on a countable set $S$, with the transition matrix
 
 1. Show that $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = \sum_j P(X_n, j) f(j)$ for bounded $f$.
 2. Show that $\mathbb{P}(X_{n+1} = j, X_{n+2} = l \mid \mathcal{F}_n) = P(X_n, j) P(j, l)$.
-3. Deduce that $\sigma(X_{n+1}, X_{n+2})$ and $\mathcal{F}_{n-1}$ are conditionally independent given $\sigma(X_n)$.
+3. Deduce that, for $n \ge 1$, $\sigma(X_{n+1}, X_{n+2})$ and $\mathcal{F}_{n-1}$ are conditionally independent given $\sigma(X_n)$.
 :::
 
 ::: exercise exr:cexp-borel-limits {level=3}
@@ -120,7 +120,7 @@ Chapter V of Kolmogorov's Grundbegriffe defines the conditional probability $\ma
 ::: exercise exr:cexp-doob1953 {level=4 source=doob1953}
 The first chapter of Doob's Stochastic Processes of 1953 sets out conditional expectations and conditional distributions.
 
-1. Doob writes "Borel field" for a σ-algebra. Find his definition of the conditional expectation relative to a Borel field, and match it with @def:ce-general.
+1. Doob writes "Borel field" for a σ-algebra. Find his definition of the conditional expectation relative to a Borel field, and match it with N6, @def:radn-conditional.
 2. Doob also uses a conditional expectation "in the wide sense", a projection on a linear span. Describe it, and say why it agrees with $\mathbb{E}[X \mid Y]$ for a Gaussian vector $(X, Y)$.
 3. Find Doob's proof that a real random variable has a conditional distribution, and compare it with the proof of @thm:cexp-regular-exists.
 :::

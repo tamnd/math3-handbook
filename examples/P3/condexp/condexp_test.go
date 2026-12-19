@@ -129,7 +129,7 @@ func TestPrint(t *testing.T) {
 	t.Logf("kalman two steps: m1=%.6f p1=%.6f m2=%.6f p2=%.6f; direct %.6f %.6f", m[0], p[0], m[1], p[1], gm, gv)
 	t.Logf("steady variance %.7f, gain %.6f", SteadyVariance(1, 4), (SteadyVariance(1, 4)+1)/(SteadyVariance(1, 4)+5))
 	x, y := SimulateWalk(newRNG(3), 200, 1, 4)
-	mk, _ := Kalman(y, 1, 4, 0, 1)
+	mk, _ := Kalman(y, 1, 4, 0, 0)
 	var eo, ef float64
 	for k := range x {
 		eo += (y[k] - x[k]) * (y[k] - x[k])

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- On a partition into events of positive probability, $\mathbb{E}[X \mid \mathcal{G}]$ is the average of $X$ on each cell (@prop:cexp-partition, @alg:cexp-partition). In general it is the $\mathcal{G}$-measurable variable with the defining property @eq:cexp-defining, unique almost surely. For the opening example the error halves with each new level of dyadic information.
+- On a partition into events of positive probability, $\mathbb{E}[X \mid \mathcal{G}]$ is the average of $X$ on each cell (@prop:cexp-partition, @alg:cexp-partition). In general it is the $\mathcal{G}$-measurable variable with the defining property @eq:cexp-defining, unique almost surely. For the opening example, from $k = 4$ on, the error halves with each new level of dyadic information.
 - For $X \in L^2$, $\mathbb{E}[X \mid \mathcal{G}]$ is the orthogonal projection on the closed subspace $L^2(\mathcal{G})$ (@thm:cexp-l2-projection), and so the best predictor in mean square (@prop:cexp-best-predictor). Truncation and monotone convergence extend it to $L^1$ (@thm:cexp-existence-l1).
 - The rules: linearity, monotonicity, the mean, taking out what is known and the tower rule (@thm:cexp-properties). Independence gives the constant $\mathbb{E}[X]$ (@prop:cexp-independent). Then come the conditional Jensen inequality (@thm:cexp-conditional-jensen), the contraction in $L^p$ (@prop:cexp-contraction) and the conditional convergence theorems (@prop:cexp-convergence).
 - $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ (@def:cexp-conditional-probability) satisfies the axioms only almost surely, with a null set for each sequence of events, and these null sets can cover $\Omega$ (@ex:cexp-bad-versions).

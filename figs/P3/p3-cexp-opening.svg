@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.77pt" height="155.13pt" viewBox="0 0 373.77 155.13">
 <!-- figure p3-cexp-opening from figs/P3/p3-cexp-opening.py, function opening; fig:cexp-opening -->
-<metadata id="m3-figure">{"name": "p3-cexp-opening", "source": "figs/P3/p3-cexp-opening.py", "function": "opening", "labels": ["fig:cexp-opening"], "sha256": "0f71bda6dd2222038ec807b67cd038588d4c83b047dc6715f6af1ca0aae6a96c", "alt": "Two panels. (a) A wavy curve that rises from 0 to 1 with two bumps, and three step functions that follow it more and more closely, with 2, 8 and 32 steps. (b) Dots for the error on a log scale, falling from about 0.36 at k = 0 to about 0.001 at k = 10, close to a straight dashed line from k = 4 on."}</metadata>
+<metadata id="m3-figure">{"name": "p3-cexp-opening", "source": "figs/P3/p3-cexp-opening.py", "function": "opening", "labels": ["fig:cexp-opening"], "sha256": "bc4e606beef295a838b985e7713f4c45efc4d2106ec369ec2fb95eae4a0e39a4", "alt": "Two panels. (a) A wavy curve that rises from 0 to 1 with two bumps, and three step functions that follow it more and more closely, with 2, 8 and 32 steps. (b) Dots for the error on a log scale, falling from about 0.36 at k = 0 to about 0.001 at k = 10, close to a straight dashed line from k = 4 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -362,22 +362,22 @@
 <use xlink:href="#glyph-1-5" x="214.982" y="14.464"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-5" x="315.763" y="73.841"/>
-<use xlink:href="#glyph-1-1" x="319.449" y="73.841"/>
-<use xlink:href="#glyph-1-8" x="321.193" y="73.841"/>
-<use xlink:href="#glyph-1-5" x="324.878" y="73.841"/>
-<use xlink:href="#glyph-1-9" x="328.563" y="73.841"/>
-<use xlink:href="#glyph-1-4" x="332.249" y="73.841"/>
+<use xlink:href="#glyph-1-5" x="315.763" y="73.857"/>
+<use xlink:href="#glyph-1-1" x="319.449" y="73.857"/>
+<use xlink:href="#glyph-1-8" x="321.193" y="73.857"/>
+<use xlink:href="#glyph-1-5" x="324.878" y="73.857"/>
+<use xlink:href="#glyph-1-9" x="328.563" y="73.857"/>
+<use xlink:href="#glyph-1-10" x="332.249" y="73.857"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-12" x="337.694" y="73.841"/>
+<use xlink:href="#glyph-1-12" x="337.694" y="73.857"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="341.102" y="73.841"/>
+<use xlink:href="#glyph-1-2" x="341.102" y="73.857"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="344.791" y="70.868"/>
-<use xlink:href="#glyph-3-1" x="348.643" y="70.868"/>
+<use xlink:href="#glyph-3-0" x="344.791" y="70.884"/>
+<use xlink:href="#glyph-3-1" x="348.643" y="70.884"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="244.196" y="146.861"/>

@@ -36,7 +36,7 @@ Let $X$ be a real random variable and $Y$ a random element of $(E, \mathcal{E})$
 :::
 
 ::: proof
-For each rational $q$, choose by the Doob-Dynkin lemma a measurable $g_q \colon E \to [0, 1]$ with $g_q(Y) = \mathbb{P}(X \le q \mid Y)$. By @thm:cexp-properties and @prop:cexp-convergence the following hold almost surely, for rationals $q < r$:
+For each rational $q$, choose a version of $\mathbb{P}(X \le q \mid Y)$ with values in $[0, 1]$, and by the Doob-Dynkin lemma a measurable $g_q \colon E \to [0, 1]$ with $g_q(Y)$ equal to it. By @thm:cexp-properties and @prop:cexp-convergence the following hold almost surely, for rationals $q < r$:
 
 1. $g_q(Y) \le g_r(Y)$;
 2. $g_{q + 1/n}(Y) \to g_q(Y)$ as $n \to \infty$;
@@ -51,7 +51,7 @@ For $B = (-\infty, x]$, the function $y \mapsto \kappa(y, B)$ is the limit of $g
 For the uniqueness, $\kappa(Y, (-\infty, q]) = \kappa'(Y, (-\infty, q])$ almost surely for each rational $q$. So the distribution functions of $\kappa(y, \cdot)$ and $\kappa'(y, \cdot)$ agree at all rationals, outside a $\mathbb{P}_Y$-null set. They are right-continuous, so they agree everywhere, and the laws are equal.
 :::
 
-The same proof, with small changes, works for $X$ with values in $\mathbb{R}^d$, and in each space that is in measurable bijection with a Borel subset of $\mathbb{R}$, such as a complete separable metric space. Conditioning on $\mathcal{G}$ in place of $Y$ is the case $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ with $Y(\omega) = \omega$.
+The same proof, with small changes, works for $X$ with values in $\mathbb{R}^d$. It also works in each space that is in a bijection with a Borel subset of $\mathbb{R}$ that is measurable with a measurable inverse, such as a complete separable metric space. Conditioning on $\mathcal{G}$ in place of $Y$ is the case $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ with $Y(\omega) = \omega$.
 
 ## Disintegration
 
@@ -60,7 +60,7 @@ A regular conditional law lets us compute every expectation of $(X, Y)$ in two s
 ::: theorem thm:cexp-disintegration (Disintegration)
 Let $\kappa$ be a regular conditional law of $X$ given $Y$, and let $f \colon E \times D \to \mathbb{R}$ be measurable for $\mathcal{E} \otimes \mathcal{D}$. If $f \ge 0$ or $f(Y, X)$ is integrable, then
 $$ \mathbb{E}[f(Y, X)] = \int_E \int_D f(y, x) \, \kappa(y, dx) \, \mathbb{P}_Y(dy) , $$ {#eq:cexp-disintegration}
-and $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$ with $h(y) = \int_D f(y, x) \, \kappa(y, dx)$.
+If $f(Y, X)$ is integrable, then $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$, with $h(y) = \int_D f(y, x) \, \kappa(y, dx)$ where $\int_D \lvert f(y, x) \rvert \, \kappa(y, dx) < \infty$ and $h(y) = 0$ on the rest of $E$, a $\mathbb{P}_Y$-null set.
 :::
 
 ::: proof

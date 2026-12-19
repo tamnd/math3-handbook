@@ -3,7 +3,7 @@
 The average on [a, b) is (F(b) - F(a))/(b - a) with the antiderivative F(w) = w^2/2 - cos(4 pi w)/(8 pi). The root
 mean square error of the averages on 2^k intervals is sqrt(E[X^2] - sum 2^{-k} avg_j^2), with
 E[X^2] = 1/3 + 1/8 - 1/(4 pi). Panel (a) draws X and its averages for k = 1, 3, 5. Panel (b) draws log10 of the error
-for k = 0, ..., 10 and the line 1.3147 * 2^{-k}. The program checks the values of the table in the text.
+for k = 0, ..., 10 and the line 1.3146 * 2^{-k}. The program checks the values of the table in the text.
 """
 
 import math
@@ -38,7 +38,7 @@ TABLE = {0: 0.358825, 1: 0.257402, 2: 0.169962, 3: 0.158053, 4: 0.081366, 5: 0.0
 for k, v in TABLE.items():
     assert abs(error(k) - v) < 2e-6, (k, error(k))
 C = math.sqrt(1 + 2 * math.pi ** 2) / math.sqrt(12)
-assert abs(C - 1.3147) < 1e-4 and abs(error(10) * 2 ** 10 / C - 1) < 1e-3
+assert abs(C - 1.314636) < 1e-6 and abs(error(10) * 2 ** 10 / C - 1) < 1e-3
 assert np.allclose(averages(1), [0.25, 0.75])
 
 ALT = ("Two panels. (a) A wavy curve that rises from 0 to 1 with two bumps, and three step functions that follow it "
@@ -66,6 +66,6 @@ def opening(a, b):
     b.curve([(k, math.log10(C * 2.0 ** -k)) for k in (2, 10.5)], color="series2", width=0.8, dash="dashed")
     for k in range(11):
         b.point((k, math.log10(error(k))), color="series1", r=1.6)
-    b.label((7, math.log10(C * 2.0 ** -7)), r"1.3147 \cdot 2^{-k}", pos="above right", size="footnotesize",
+    b.label((7, math.log10(C * 2.0 ** -7)), r"1.3146 \cdot 2^{-k}", pos="above right", size="footnotesize",
             color="series2")
     b.caption = r"the error against $k$"

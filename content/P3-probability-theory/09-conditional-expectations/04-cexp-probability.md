@@ -19,7 +19,7 @@ For part 2, the indicators of $A_1 \cup \cdots \cup A_n$ increase to the indicat
 
 ## The null sets do not fit together
 
-Each statement above holds outside a null set, and the null set in part 2 depends on the sequence $(A_n)$. There are in general uncountably many sequences, so the exceptional sets may cover all of $\Omega$. This happens already for the simplest σ-algebra $\mathcal{G} = \mathcal{F}$.
+Each statement above holds outside a null set, and the null set in part 2 depends on the sequence $(A_n)$. There are in general uncountably many sequences, so the exceptional sets may cover all of $\Omega$. This happens already for $\mathcal{G} = \mathcal{F}$, where $\mathbf{1}_A$ is the obvious answer.
 
 ::: example ex:cexp-bad-versions (Versions that are never a probability)
 Let $\Omega = [0, 1)$ with the Borel sets and the uniform probability, and $\mathcal{G} = \mathcal{F}$. Then $\mathbf{1}_A$ is a version of $\mathbb{P}(A \mid \mathcal{G})$ for each $A$. Each variable that equals $\mathbf{1}_A$ almost surely is another version. Choose the version $0$ for each one-point set $A = \{x\}$, and $\mathbf{1}_A$ for each other $A$. Fix $\omega$, and look at the disjoint sets $\{\omega\}$ and $(\omega, 1)$. Their union $[\omega, 1)$ has the version $1$ at $\omega$, and the two pieces have the versions $0$ and $0$ at $\omega$. So $A \mapsto \mathbb{P}(A \mid \mathcal{G})(\omega)$ is not additive, for any $\omega$.

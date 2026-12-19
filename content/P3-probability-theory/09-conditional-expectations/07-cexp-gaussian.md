@@ -51,7 +51,7 @@ Part 1 shows more. Since $\mathbb{E}[X \mid Y]$ is affine in $Y$, the projection
 
 A hidden quantity moves at random, and we measure it with noise at each step:
 $$ X_k = X_{k-1} + W_k , \qquad Y_k = X_k + V_k , \qquad k = 1, 2, \ldots $$
-Here $X_0 \sim N(m_0, p_0)$, $W_k \sim N(0, q)$ and $V_k \sim N(0, r)$, all independent. Let $\mathcal{Y}_k = \sigma(Y_1, \ldots, Y_k)$, with $\mathcal{Y}_0 = \{\emptyset, \Omega\}$. Every finite family of the $X_j$ and $Y_j$ is an affine image of independent normal variables, so it is a Gaussian vector. The aim is the conditional law of $X_k$ given $\mathcal{Y}_k$. By @prop:cexp-gaussian it is $N(m_k, p_k)$ with $m_k = \mathbb{E}[X_k \mid \mathcal{Y}_k]$ and a number $p_k$.
+Here $X_0 \sim N(m_0, p_0)$, $W_k \sim N(0, q)$ and $V_k \sim N(0, r)$, with $q, r > 0$, all independent. Let $\mathcal{Y}_k = \sigma(Y_1, \ldots, Y_k)$, with $\mathcal{Y}_0 = \{\emptyset, \Omega\}$. Every finite family of the $X_j$ and $Y_j$ is an affine image of independent normal variables, so it is a Gaussian vector. The aim is the conditional law of $X_k$ given $\mathcal{Y}_k$. By @prop:cexp-gaussian it is $N(m_k, p_k)$ with $m_k = \mathbb{E}[X_k \mid \mathcal{Y}_k]$ and a number $p_k$.
 
 ::: proposition prop:cexp-kalman (The Kalman recursion)
 Put $p_k^- = p_{k-1} + q$ and $g_k = p_k^-/(p_k^- + r)$. Then
@@ -59,7 +59,7 @@ $$ m_k = m_{k-1} + g_k (Y_k - m_{k-1}) , \qquad p_k = (1 - g_k) \, p_k^- . $$ {#
 :::
 
 ::: proof
-Suppose that $X_{k-1} - m_{k-1}$ has the mean $0$, the variance $p_{k-1}$, and is independent of $\mathcal{Y}_{k-1}$. This holds for $k = 1$, and @prop:cexp-gaussian gives it for each $k$ once the formulas hold.
+Suppose that $X_{k-1} - m_{k-1}$ has the mean $0$, the variance $p_{k-1}$, and is independent of $\mathcal{Y}_{k-1}$. This holds for $k = 1$. The last step of this proof shows that $X_k - m_k$ has the same three properties, with the variance $p_k$, so the induction goes on.
 
 The error $e = X_k - m_{k-1} = (X_{k-1} - m_{k-1}) + W_k$ has the mean $0$ and the variance $p_k^-$. It is uncorrelated with $Y_1, \ldots, Y_{k-1}$, since both terms are independent of them. The innovation $I = Y_k - m_{k-1} = e + V_k$ is uncorrelated with them too, and $\operatorname{Var} I = p_k^- + r$ and $\operatorname{Cov}(e, I) = p_k^-$.
 
@@ -94,7 +94,7 @@ func Kalman(y []float64, q, r, m0, p0 float64) (m, p []float64) {
 
 The tests check the recursion against a direct computation. For $q = 1$, $r = 4$, $m_0 = 0$, $p_0 = 1$ and the measurements $Y_1 = 1.3$, $Y_2 = -0.4$, @eq:cexp-kalman gives $m_1 = 0.433333$, $p_1 = \frac43$, and $m_2 = 0.126316$, $p_2 = \frac{28}{19} = 1.473684$. The same numbers come from @prop:cexp-gaussian for the vector $(X_2, Y_1, Y_2)$, without the recursion.
 
-The variances $p_k$ do not depend on the measurements. They converge to the fixed point of $p \mapsto (p + q) r/(p + q + r)$, the positive root of $p^2 + qp - qr = 0$. For $q = 1$ and $r = 4$ it is $p_\infty = 1.5616$, with the gain $0.3904$. @fig:cexp-kalman shows a run. With seed $3$ and $200$ steps, the root mean square error of the raw measurements is $1.9462$, near $\sqrt{r} = 2$, and that of the filter is $1.3182$, near $\sqrt{p_\infty} = 1.2496$.
+The variances $p_k$ do not depend on the measurements. They converge to the fixed point of $p \mapsto (p + q) r/(p + q + r)$, the positive root of $p^2 + qp - qr = 0$. For $q = 1$ and $r = 4$ it is $p_\infty = 1.5616$, with the gain $0.3904$. @fig:cexp-kalman shows a run. With seed $3$, $200$ steps and the start $X_0 = 0$, that is $m_0 = p_0 = 0$, the root mean square error of the raw measurements is $1.9462$, near $\sqrt{r} = 2$, and that of the filter is $1.3186$, near $\sqrt{p_\infty} = 1.2496$.
 
 ::: figure fig:cexp-kalman {fig=p3-cexp-kalman width=1.0 panels=2}
 The Kalman filter for $q = 1$ and $r = 4$. (a) A hidden walk $X_k$ (thin line), the measurements $Y_k$ (dots), and the estimate $m_k$ with the band $m_k \pm 2\sqrt{p_k}$. (b) The variance $p_k$ against $k$ from $p_0 = 0$ and from $p_0 = 10$. Both approach $p_\infty = 1.5616$ (dashed).
@@ -102,6 +102,6 @@ The Kalman filter for $q = 1$ and $r = 4$. (a) A hidden walk $X_k$ (thin line), 
 
 ::: check chk:cexp-gaussian
 1. Let $(X, Y)$ be Gaussian with $\operatorname{Var} X = 4$, $\operatorname{Var} Y = 1$, $\operatorname{Cov}(X, Y) = 1$ and the means $0$. Find $\mathbb{E}[X \mid Y]$ and the conditional variance.
-2. In the Kalman filter with $r = 0$, what are $g_k$ and $m_k$?
+2. In the Kalman filter, what are the limits of $g_k$ and $m_k$ as $r \to 0$?
 3. Show that $p_k \le r$ for each $k \ge 1$.
 :::
