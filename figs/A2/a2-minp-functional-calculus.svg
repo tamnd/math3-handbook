@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="170.82pt" viewBox="0 0 367.64 170.82">
 <!-- figure a2-minp-functional-calculus from figs/A2/a2-minp-functional-calculus.py, function functional_calculus; fig:minp-functional-calculus -->
-<metadata id="m3-figure">{"name": "a2-minp-functional-calculus", "source": "figs/A2/a2-minp-functional-calculus.py", "function": "functional_calculus", "labels": ["fig:minp-functional-calculus"], "sha256": "51dc19cf63f40594844a768685e0c9b707a718d1476868db4ed3e92ba26863a3", "alt": "Two panels. Left: the unit circle, its image under A, an ellipse with half-axis 3 along the line y = x and half-axis 1 along y = -x, and the unit eigenvectors u and w with Au = 3u and Aw = w. Right: the unit circle, which p(A) maps onto itself, with p(A)u = u and p(A)w = -w."}</metadata>
+<metadata id="m3-figure">{"name": "a2-minp-functional-calculus", "source": "figs/A2/a2-minp-functional-calculus.py", "function": "functional_calculus", "labels": ["fig:minp-functional-calculus"], "sha256": "6665cff03a0e1e5a2af318812a93b9ff2d3a73fead6d2175459b02ac8d0511ea", "alt": "Two panels. Left: the unit circle, its image under A, an ellipse with half-axis 3 along the line y = x and half-axis 1 along y = -x, and the unit eigenvectors u and w with Au = 3u and Aw = w. Right: the unit circle, which p(A) maps onto itself, with p(A)u = u and p(A)w = -w."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <use xlink:href="#glyph-0-4" x="127.792" y="107.302"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="93.599" y="51.325"/>
+<use xlink:href="#glyph-0-1" x="82.726" y="62.199"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="81.055" y="163.203"/>
@@ -137,41 +137,41 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 289.79 -73.93 L 309.58 -93.69 " transform="matrix(0.999, 0, 0, -0.999, -1.705, 2.561)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.707, 0.706, 0.706, -0.707, 306.231, 94.84)"/>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-5" x="313.427" y="56.867"/>
+<use xlink:href="#glyph-0-5" x="313.371" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-6" x="318.515" y="56.867"/>
-<use xlink:href="#glyph-0-0" x="321.703" y="56.867"/>
-<use xlink:href="#glyph-0-7" x="328" y="56.867"/>
-<use xlink:href="#glyph-0-1" x="331.189" y="56.867"/>
+<use xlink:href="#glyph-0-6" x="318.458" y="56.415"/>
+<use xlink:href="#glyph-0-0" x="321.647" y="56.415"/>
+<use xlink:href="#glyph-0-7" x="327.943" y="56.415"/>
+<use xlink:href="#glyph-0-1" x="331.132" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-2" x="338.077" y="56.867"/>
+<use xlink:href="#glyph-0-2" x="338.02" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="346.371" y="56.867"/>
+<use xlink:href="#glyph-0-1" x="346.314" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-5" x="215.38" y="56.867"/>
+<use xlink:href="#glyph-0-5" x="215.437" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-6" x="220.468" y="56.867"/>
-<use xlink:href="#glyph-0-0" x="223.657" y="56.867"/>
-<use xlink:href="#glyph-0-7" x="229.953" y="56.867"/>
-<use xlink:href="#glyph-0-4" x="233.142" y="56.867"/>
+<use xlink:href="#glyph-0-6" x="220.525" y="56.415"/>
+<use xlink:href="#glyph-0-0" x="223.713" y="56.415"/>
+<use xlink:href="#glyph-0-7" x="230.01" y="56.415"/>
+<use xlink:href="#glyph-0-4" x="233.199" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-2" x="241.839" y="56.867"/>
+<use xlink:href="#glyph-0-2" x="241.896" y="56.415"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-8" x="250.133" y="56.867"/>
-<use xlink:href="#glyph-0-4" x="255.937" y="56.867"/>
+<use xlink:href="#glyph-0-8" x="250.19" y="56.415"/>
+<use xlink:href="#glyph-0-4" x="255.994" y="56.415"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="301.899" y="51.325"/>
+<use xlink:href="#glyph-0-1" x="291.025" y="62.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="300.089" y="105.34"/>
+<use xlink:href="#glyph-0-4" x="289.215" y="94.467"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="245.856" y="163.203"/>

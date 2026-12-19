@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.07pt" height="181.26pt" viewBox="0 0 248.07 181.26">
 <!-- figure a2-quo-coset-sum from figs/A2/a2-quo-coset-sum.py, function coset_sum; fig:quo-coset-sum -->
-<metadata id="m3-figure">{"name": "a2-quo-coset-sum", "source": "figs/A2/a2-quo-coset-sum.py", "function": "coset_sum", "labels": ["fig:quo-coset-sum"], "sha256": "41df77e347784d6f9bc6c5c000120485e38bb031816e49d9dac1af523d9bb8e9", "alt": "Three parallel lines of slope 1: u + W through u, v + W through v, and (u + v) + W. Two representatives are marked on each of the first two lines. The arrows u + v and u' + v' from the origin end at two different points of the third line."}</metadata>
+<metadata id="m3-figure">{"name": "a2-quo-coset-sum", "source": "figs/A2/a2-quo-coset-sum.py", "function": "coset_sum", "labels": ["fig:quo-coset-sum"], "sha256": "854b16a8185bdae4ff27e41179a72fd77e515c6c6201cb636364d06aa49f1e23", "alt": "Three parallel lines of slope 1: u + W through u, v + W through v, and (u + v) + W. Two representatives are marked on each of the first two lines. The arrows u + v and u' + v' from the origin end at two different points of the third line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,13 +140,13 @@
 <use xlink:href="#glyph-2-0" x="102.592" y="32.905"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-2" x="138.435" y="116.08"/>
+<use xlink:href="#glyph-0-2" x="139.085" y="110.564"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-4" x="144.811" y="116.08"/>
+<use xlink:href="#glyph-0-4" x="145.461" y="110.564"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-3" x="152.58" y="116.08"/>
+<use xlink:href="#glyph-0-3" x="153.23" y="110.564"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-2" x="137.076" y="75.631"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.15pt" height="168.64pt" viewBox="0 0 187.15 168.64">
 <!-- figure a2-form-hessian from figs/A2/a2-form-hessian.py, function hessian; fig:form-hessian -->
-<metadata id="m3-figure">{"name": "a2-form-hessian", "source": "figs/A2/a2-form-hessian.py", "function": "hessian", "labels": ["fig:form-hessian"], "sha256": "b52c9908225642c4d0ed627d311c297cb3150b5ccc1a8c3235f6f3099f591d25", "alt": "Level curves of a function with two wells. Around each of two coloured dots at (1, 0) and (-1, 0) there are three nested coloured ovals. A black figure-eight curve crosses itself at a black dot at the origin. Outside it, two grey closed curves go around both wells."}</metadata>
+<metadata id="m3-figure">{"name": "a2-form-hessian", "source": "figs/A2/a2-form-hessian.py", "function": "hessian", "labels": ["fig:form-hessian"], "sha256": "5195f36951d966fd47a20338ecdc055aca2908e476af67ade58936e8eb2817a2", "alt": "Level curves of a function with two wells. Around each of two coloured dots at (1, 0) and (-1, 0) there are three nested coloured ovals. A black figure-eight curve crosses itself at a black dot at the origin. Outside it, two grey closed curves go around both wells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -55,23 +55,29 @@
 <path fill="#962c54" d="M 133.32 92.2 C 133.32 91 132.34 90.02 131.14 90.02 C 129.93 90.02 128.95 91 128.95 92.2 C 128.95 93.41 129.93 94.38 131.14 94.38 C 132.34 94.38 133.32 93.41 133.32 92.2 Z M 133.32 92.2 "/>
 <path fill="#962c54" d="M 41.24 92.2 C 41.24 91 40.26 90.02 39.06 90.02 C 37.85 90.02 36.88 91 36.88 92.2 C 36.88 93.41 37.85 94.38 39.06 94.38 C 40.26 94.38 41.24 93.41 41.24 92.2 Z M 41.24 92.2 "/>
 <path fill="#1f2328" d="M 87.29 92.2 C 87.29 91 86.32 90.02 85.11 90.02 C 83.91 90.02 82.93 91 82.93 92.2 C 82.93 93.41 83.91 94.38 85.11 94.38 C 86.32 94.38 87.29 93.41 87.29 92.2 Z M 87.29 92.2 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 181.47 93.81 L 175.65 93.81 C 175.11 93.81 174.66 94.25 174.66 94.8 L 174.66 99.8 C 174.66 100.35 175.11 100.79 175.65 100.79 L 181.47 100.79 C 182.02 100.79 182.46 100.35 182.46 99.8 L 182.46 94.8 C 182.46 94.25 182.02 93.81 181.47 93.81 Z M 181.47 93.81 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="176.147" y="99.215"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 82.51 4.05 L 76.7 4.05 C 76.15 4.05 75.71 4.49 75.71 5.04 L 75.71 12.04 C 75.71 12.58 76.15 13.03 76.7 13.03 L 82.51 13.03 C 83.06 13.03 83.5 12.58 83.5 12.04 L 83.5 5.04 C 83.5 4.49 83.06 4.05 82.51 4.05 Z M 82.51 4.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="77.193" y="9.452"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 43.97 94.96 L 34.15 94.96 C 33.6 94.96 33.16 95.41 33.16 95.96 L 33.16 101.79 C 33.16 102.34 33.6 102.78 34.15 102.78 L 43.97 102.78 C 44.52 102.78 44.96 102.34 44.96 101.79 L 44.96 95.96 C 44.96 95.41 44.52 94.96 43.97 94.96 Z M 43.97 94.96 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="34.642" y="101.278"/>
 <use xlink:href="#glyph-1-1" x="39.784" y="101.278"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 133.48 94.96 L 128.79 94.96 C 128.25 94.96 127.8 95.41 127.8 95.96 L 127.8 101.79 C 127.8 102.34 128.25 102.78 128.79 102.78 L 133.48 102.78 C 134.02 102.78 134.47 102.34 134.47 101.79 L 134.47 95.96 C 134.47 95.41 134.02 94.96 133.48 94.96 Z M 133.48 94.96 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="129.29" y="101.278"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 81.32 134.32 L 71.5 134.32 C 70.95 134.32 70.51 134.76 70.51 135.31 L 70.51 141.14 C 70.51 141.69 70.95 142.13 71.5 142.13 L 81.32 142.13 C 81.87 142.13 82.32 141.69 82.32 141.14 L 82.32 135.31 C 82.32 134.76 81.87 134.32 81.32 134.32 Z M 81.32 134.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="71.998" y="140.628"/>
 <use xlink:href="#glyph-1-1" x="77.139" y="140.628"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 81.32 42.27 L 76.64 42.27 C 76.09 42.27 75.65 42.71 75.65 43.26 L 75.65 49.09 C 75.65 49.64 76.09 50.08 76.64 50.08 L 81.32 50.08 C 81.87 50.08 82.32 49.64 82.32 49.09 L 82.32 43.26 C 82.32 42.71 81.87 42.27 81.32 42.27 Z M 81.32 42.27 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="77.139" y="48.579"/>
 </g>

@@ -49,8 +49,8 @@ ALT = ("A plot of the logarithm of the error against the step, from 0 to 20 step
 
 @figure("a2-spec-newton", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def newton(cv):
-    cv.axes(0, 20.5, -16, 4.2, xlabel="k", ylabel="", xticks=[0, 5, 10, 15, 20], yticks=[-15, -10, -5, 0],
-            yticklabels=["$10^{-15}$", "$10^{-10}$", "$10^{-5}$", "$1$"], origin=(0, -16), zero="",
+    cv.axes(0, 20.5, -16.7, 4.2, xlabel="k", ylabel="", xticks=[0, 5, 10, 15, 20], yticks=[-15, -10, -5, 0],
+            yticklabels=["$10^{-15}$", "$10^{-10}$", "$10^{-5}$", "$1$"], origin=(0, -16.7), zero="",
             over=0.6)
     for e, (color, dash, name) in zip(runs, STYLE):
         pts = list(zip(range(len(e)), e))

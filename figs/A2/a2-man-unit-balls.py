@@ -29,7 +29,7 @@ def unit_balls(c):
     c.segment((-1.45, 0), (1.45, 0), color="muted", width=style.AXIS)
     c.segment((0, -1.3), (0, 1.3), color="muted", width=style.AXIS)
     c.label((0.3, 0.3), r"\lVert x \rVert_1 \le 1", pos="center", size="footnotesize")
-    c.label((0.78, 0.78), r"\lVert x \rVert_\infty \le 1", pos="above right", size="footnotesize", gap=4)
+    c.label((1, 1), r"\lVert x \rVert_\infty \le 1", pos="above right", size="footnotesize", gap=2)  # off the square edge
     c.label((-0.71, -0.71), r"\lVert x \rVert_2 \le 1", pos="below left", size="footnotesize", gap=4)
     c.label((1, 0), "1", pos="below right", size="footnotesize")
     c.label((0, 1), "1", pos="above left", size="footnotesize")

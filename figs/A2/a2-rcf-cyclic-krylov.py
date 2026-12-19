@@ -27,11 +27,11 @@ ALT = ("Two panels in perspective, each with a light horizontal plane z = 0 and 
        "rise out of the plane, higher at each step; their tips are marked with dashed lines down to the plane.")
 
 
-def scene(c, ks, names):
+def scene(c, ks, names, vpos="left"):
     c.polygon3([(-1, -1, 0), (9, -1, 0), (9, 5, 0), (-1, 5, 0)], k=0.88, edge="muted")
     c.segment3(O, (0, 0, 9.5), color="muted", width=style.CTRL)
     c.label((0, 0, 9.5), "z", pos="above", color="muted")
-    for u, name, pos in zip(ks, names, ["left", "above left", "below right"]):
+    for u, name, pos in zip(ks, names, [vpos, "above left", "below right"]):
         if u[2]:
             c.segment3((u[0], u[1], 0), u, color="muted", width=style.CONSTR, dash="dashed")
         c.arrow3(O, u, color="accent" if name.startswith("A^2") else "ink", label=name, pos=pos)
@@ -40,7 +40,7 @@ def scene(c, ks, names):
 
 @figure("a2-rcf-cyclic-krylov", size=(FULL, 2.9), panels=2, view=VIEW, alt=ALT)
 def cyclic_krylov(c1, c2):
-    scene(c1, K1, ["v", "Av", "A^2 v"])
+    scene(c1, K1, ["v", "Av", "A^2 v"], vpos="above left")  # here Av runs on from the tip of v
     c1.caption = "$v = (1, 1, 0)$"
     scene(c2, K2, ["v", "Av", "A^2 v"])
     c2.caption = "$v = (1, 1, 1)$"

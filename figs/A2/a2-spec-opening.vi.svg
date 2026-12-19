@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="183.55pt" viewBox="0 0 357.18 183.55">
 <!-- figure a2-spec-opening from figs/A2/a2-spec-opening.py, function opening; fig:spec-opening -->
-<metadata id="m3-figure">{"name": "a2-spec-opening", "source": "figs/A2/a2-spec-opening.py", "function": "opening", "labels": ["fig:spec-opening"], "sha256": "c7b0e66f26a5fcee26dfa0a2a9ca5e0f27d4d9d309dd75e0e0ef73a3185a76ad", "alt": "Two panels. Each shows a grey unit circle, a coloured ellipse that is its image, and two dashed lines through the origin, the eigenlines. Left: the lines are perpendicular and they are the axes of the ellipse. Right: the lines meet at 45 degrees and the ellipse is tilted away from both."}</metadata>
+<metadata id="m3-figure">{"name": "a2-spec-opening", "source": "figs/A2/a2-spec-opening.py", "function": "opening", "labels": ["fig:spec-opening"], "sha256": "b2070ffb68859fcc2add67238af694f301747d824deb88fe482604178f6d25d6", "alt": "Two panels. Each shows a grey unit circle, a coloured ellipse that is its image, and two dashed lines through the origin, the eigenlines. Left: the lines are perpendicular and they are the axes of the ellipse. Right: the lines meet at 45 degrees and the ellipse is tilted away from both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,17 +117,17 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 95.33 -80.56 L 98.85 -77.04 L 95.33 -73.53 " transform="matrix(0.998, 0, 0, -0.998, -12.152, 2.558)"/>
 <path fill="#1f2328" d="M 80.61 79.41 C 80.61 78.76 80.07 78.22 79.41 78.22 C 78.75 78.22 78.22 78.76 78.22 79.41 C 78.22 80.07 78.75 80.61 79.41 80.61 C 80.07 80.61 80.61 80.07 80.61 79.41 Z M 80.61 79.41 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.596" y="100.528"/>
+<use xlink:href="#glyph-0-0" x="97.162" y="94.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="100.675" y="102.407"/>
+<use xlink:href="#glyph-1-0" x="101.241" y="96.819"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="124.45" y="32.486"/>
-<use xlink:href="#glyph-0-0" x="128.609" y="32.486"/>
+<use xlink:href="#glyph-0-1" x="125.1" y="39.207"/>
+<use xlink:href="#glyph-0-0" x="129.259" y="39.207"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="132.687" y="34.365"/>
+<use xlink:href="#glyph-1-1" x="133.338" y="41.085"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="31.107" y="169.197"/>

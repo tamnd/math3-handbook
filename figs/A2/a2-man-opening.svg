@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.32pt" height="190.24pt" viewBox="0 0 270.32 190.24">
 <!-- figure a2-man-opening from figs/A2/a2-man-opening.py, function opening; fig:man-opening -->
-<metadata id="m3-figure">{"name": "a2-man-opening", "source": "figs/A2/a2-man-opening.py", "function": "opening", "labels": ["fig:man-opening"], "sha256": "719551542e3779c859685fae0aa0688b427a6b465fabcd075707eaea1be4b8aa", "alt": "The complex plane with six shaded discs. Two overlapping discs sit on the right near 5 and 4 + 2i, two overlapping discs on the left near -1 + i and -2 - i, one disc near 1.5 - 2.5i and one near -3.5 + 3i. Each disc has a small cross at its centre, and the six eigenvalues are dots: two in the right pair, two in the left pair, and one in each of the other two discs."}</metadata>
+<metadata id="m3-figure">{"name": "a2-man-opening", "source": "figs/A2/a2-man-opening.py", "function": "opening", "labels": ["fig:man-opening"], "sha256": "c262eb229767fb9ddcf8f6330e0a0bc2844e487bf3ec23a310271304d34a3ee3", "alt": "The complex plane with six shaded discs. Two overlapping discs sit on the right near 5 and 4 + 2i, two overlapping discs on the left near -1 + i and -2 - i, one disc near 1.5 - 2.5i and one near -3.5 + 3i. Each disc has a small cross at its centre, and the six eigenvalues are dots: two in the right pair, two in the left pair, and one in each of the other two discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -26,12 +26,9 @@
 <path d="M 0.48 -3.72 C 0.48 -3.55 0.64 -3.41 0.8 -3.41 C 0.94 -3.41 1.17 -3.55 1.17 -3.72 C 1.17 -3.78 1.16 -3.83 1.14 -3.89 C 1.12 -3.94 1.08 -4.02 1.08 -4.08 C 1.08 -4.28 1.28 -4.56 1.86 -4.56 C 2.16 -4.56 2.56 -4.36 2.56 -3.61 C 2.56 -3.09 2.38 -2.69 1.91 -2.2 L 1.31 -1.62 C 0.55 -0.83 0.41 -0.45 0.41 0.02 C 0.41 0.02 0.81 0 1.08 0 L 2.45 0 C 2.72 0 3.08 0.02 3.08 0.02 C 3.19 -0.41 3.27 -1 3.27 -1.23 C 3.22 -1.28 3.12 -1.3 3.05 -1.28 C 2.91 -0.72 2.77 -0.52 2.48 -0.52 L 1.08 -0.52 C 1.08 -0.89 1.62 -1.44 1.66 -1.47 L 2.45 -2.25 C 2.91 -2.69 3.25 -3.03 3.25 -3.64 C 3.25 -4.5 2.56 -4.84 1.91 -4.84 C 1.03 -4.84 0.48 -4.19 0.48 -3.72 Z M 0.48 -3.72 "/>
 </g>
 <g id="glyph-1-3">
-<path d="M 1.14 -2.72 C 1.36 -3.44 1.86 -4.25 2.92 -4.64 C 2.92 -4.73 2.89 -4.81 2.83 -4.84 C 2.03 -4.61 1.53 -4.28 1.09 -3.77 C 0.59 -3.19 0.34 -2.47 0.34 -1.84 C 0.34 -0.23 1.27 0.09 1.88 0.09 C 2.91 0.09 3.34 -0.92 3.34 -1.61 C 3.34 -2.28 2.97 -2.89 1.89 -2.89 C 1.69 -2.89 1.38 -2.83 1.14 -2.72 Z M 1.08 -2.44 C 1.33 -2.61 1.59 -2.62 1.73 -2.62 C 2.52 -2.62 2.69 -1.86 2.69 -1.45 C 2.69 -0.59 2.34 -0.19 1.95 -0.19 C 1.45 -0.19 1.02 -0.45 1.02 -1.81 C 1.02 -2 1.03 -2.2 1.08 -2.44 Z M 1.08 -2.44 "/>
-</g>
-<g id="glyph-1-4">
 <path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.55 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.81 -4.33 C 2.61 -4.61 2.27 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.11 -4.52 2.2 -4.42 C 2.44 -4.22 2.66 -3.62 2.66 -2.56 C 2.66 -1.83 2.64 -1.33 2.53 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
 </g>
-<g id="glyph-1-5">
+<g id="glyph-1-4">
 <path d="M 0.19 -0.14 L 0.16 0 L 0.17 0.02 C 0.53 0.02 0.83 0 1.14 0 C 1.44 0 1.73 0.02 2.52 0.02 C 3.59 0.02 5.11 -0.48 5.48 -2.44 C 5.53 -2.62 5.55 -2.81 5.55 -2.97 C 5.55 -4.2 4.66 -5.14 3.38 -5.14 C 2.89 -5.14 2.44 -5.12 2.14 -5.12 C 1.84 -5.12 1.53 -5.12 1.17 -5.14 L 1.16 -5.12 L 1.12 -4.97 C 1.12 -4.92 1.14 -4.91 1.19 -4.91 L 1.39 -4.89 C 1.64 -4.88 1.73 -4.84 1.73 -4.69 C 1.73 -4.64 1.73 -4.59 1.72 -4.55 L 0.95 -0.59 C 0.91 -0.33 0.75 -0.25 0.48 -0.23 L 0.25 -0.22 C 0.22 -0.22 0.19 -0.19 0.19 -0.14 Z M 1.56 -0.58 L 2.34 -4.56 C 2.39 -4.83 2.67 -4.86 3.05 -4.86 C 4.36 -4.86 4.81 -3.95 4.81 -2.97 C 4.81 -2.73 4.8 -2.5 4.75 -2.25 C 4.44 -0.66 3.41 -0.25 2.33 -0.25 C 1.7 -0.25 1.56 -0.31 1.56 -0.47 C 1.56 -0.52 1.56 -0.55 1.56 -0.58 Z M 1.56 -0.58 "/>
 </g>
 <g id="glyph-2-0">
@@ -67,8 +64,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 80.14 -107.15 L 80.14 -104.18 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 124.61 -107.15 L 124.61 -104.18 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 213.59 -107.15 L 213.59 -104.18 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 258.1 -107.15 L 258.1 -104.18 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 302.6 -107.15 L 302.6 -104.18 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.61 -150.15 L 170.62 -150.15 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.61 -61.17 L 170.62 -61.17 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.61 -16.67 L 170.62 -16.67 " transform="matrix(0.996, 0, 0, -0.996, -55.221, 2.235)"/>
@@ -116,12 +111,6 @@
 <use xlink:href="#glyph-1-2" x="155.676" y="116.591"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="200.003" y="116.591"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="244.331" y="116.598"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="100.102" y="154.204"/>
 <use xlink:href="#glyph-1-2" x="105.247" y="154.204"/>
 </g>
@@ -132,40 +121,40 @@
 <use xlink:href="#glyph-1-1" x="105.247" y="21.25"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="106.009" y="115.828"/>
+<use xlink:href="#glyph-1-3" x="106.009" y="115.828"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="244.475" y="133.09"/>
+<use xlink:href="#glyph-1-4" x="244.475" y="133.09"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="249.81" y="134.758"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="225.446" y="37.888"/>
+<use xlink:href="#glyph-1-4" x="225.446" y="37.888"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="230.78" y="39.556"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="61.997" y="63.139"/>
+<use xlink:href="#glyph-1-4" x="61.997" y="63.139"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="67.332" y="64.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="38.28" y="156.807"/>
+<use xlink:href="#glyph-1-4" x="38.28" y="156.807"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="43.615" y="158.474"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="160.649" y="182.218"/>
+<use xlink:href="#glyph-1-4" x="160.649" y="182.218"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="165.983" y="183.885"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="48.305" y="26.654"/>
+<use xlink:href="#glyph-1-4" x="48.305" y="26.654"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="53.64" y="28.321"/>

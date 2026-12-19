@@ -48,6 +48,7 @@ def cone(c):
                        color="muted", width=0.4)
     c.axes3(length=(1.5, 1.5, 1.45), labels=("x", "y", "t"))
     c.segment3((0, 0, -1.3), (0, 0, 0), color="muted", width=0.4, dash="dashed")
-    c.label((0, 0, 0.62), "(2, 0)", pos="center", size="small")
-    c.label((0, 0, -0.62), "(0, 2)", pos="center", size="small")
+    # The labels of the two cones sit right of the t axis, below the rim of the upper cone.
+    c.label((0, 0, 0.5), "(2, 0)", pos="right", size="small")
+    c.label((0, 0, -0.5), "(0, 2)", pos="right", size="small")
     c.label((-1.0, -1.0, 0.0), "(1, 1)", pos="center", size="small")

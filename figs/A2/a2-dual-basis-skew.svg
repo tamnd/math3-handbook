@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.49pt" height="162.31pt" viewBox="0 0 349.49 162.31">
 <!-- figure a2-dual-basis-skew from figs/A2/a2-dual-basis-skew.py, function skew; fig:dual-basis-skew -->
-<metadata id="m3-figure">{"name": "a2-dual-basis-skew", "source": "figs/A2/a2-dual-basis-skew.py", "function": "skew", "labels": ["fig:dual-basis-skew"], "sha256": "7ad269195d1fd3d350004fd372e1aca5452949444845ce43cf31e24a1586b3b3", "alt": "Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn from the origin. Panel (a) draws the level lines of phi1 = x - y, parallel to b2; b2 lies on the line 0 and b1 ends on the line 1. Panel (b) draws the level lines of phi2 = -x + 2y, parallel to b1; b1 lies on the line 0 and b2 ends on the line 1."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-basis-skew", "source": "figs/A2/a2-dual-basis-skew.py", "function": "skew", "labels": ["fig:dual-basis-skew"], "sha256": "4e6e49fecfb28361008926cf13cafbe221353719cf8bbc5e260c2d64ba9a5601", "alt": "Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn from the origin. Panel (a) draws the level lines of phi1 = x - y, parallel to b2; b2 lies on the line 0 and b1 ends on the line 1. Panel (b) draws the level lines of phi2 = -x + 2y, parallel to b1; b1 lies on the line 0 and b2 ends on the line 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,7 +105,7 @@
 <use xlink:href="#glyph-0-1" x="59.636" y="9.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="60.343" y="84.862"/>
+<use xlink:href="#glyph-1-0" x="60.343" y="72.927"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-1" x="136.139" y="13.292"/>
@@ -195,7 +195,7 @@
 <use xlink:href="#glyph-0-1" x="264.082" y="9.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="264.79" y="84.862"/>
+<use xlink:href="#glyph-1-0" x="264.79" y="72.927"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-1" x="211.279" y="110.307"/>

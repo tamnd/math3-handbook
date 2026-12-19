@@ -41,7 +41,9 @@ ALT = ("Five parallel lines of slope one half fill the plane; the middle one, th
 
 @figure("a2-quo-opening", size=(WIDE, 2.55), alt=ALT)
 def opening(c):
-    c.axes(X0, X1, Y0, Y1, xlabel="x", ylabel="y", xticks=(), yticks=())
+    c.axes(X0, X1, Y0, Y1, xlabel="x", ylabel="y", xticks=(), yticks=(), zero="")
+    # The line L runs up the y axis, so the 0 goes below right of the origin, under W.
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     for h, col in zip(CS, COL):
         pts = clip(h)
         c.path(pts, color=col, width=style.CURVE if h == 0 else style.VECTOR)
@@ -50,6 +52,6 @@ def opening(c):
     for h, col in zip(CS, COL):
         c.point((0, h), color=col, r=2.2)
     c.label(clip(0)[-1], "W", pos="below", color="ink")
-    c.label(clip(0.8)[0], "v + W", pos="above", color="series4")
+    c.label(clip(0.8)[0], "v + W", pos="above left", color="series4")
     c.point(V, "v", pos="below right", color="series4")
     c.point(V2, "v'", pos="below right", color="series4")

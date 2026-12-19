@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.17pt" height="203.82pt" viewBox="0 0 225.17 203.82">
 <!-- figure a2-jor-generalized-spaces from figs/A2/a2-jor-generalized-spaces.py, function generalized_spaces; fig:jor-generalized-spaces -->
-<metadata id="m3-figure">{"name": "a2-jor-generalized-spaces", "source": "figs/A2/a2-jor-generalized-spaces.py", "function": "generalized_spaces", "labels": ["fig:jor-generalized-spaces"], "sha256": "95fe4ac14c0ae571ce53dce20b5c1829de212d7810bbd58220253c8f9bee4999", "alt": "A drawing in space with three axes. A shaded plane through the origin holds the points with z equal to x. In it are the vector (1, 0, 1), an eigenvector, and the vector e2, which B minus 3I sends to (1, 0, 1). A second line, the z axis, is the generalized eigenspace for 2. The vector (1, 0, 0) is drawn as the sum of (1, 0, 1) in the plane and (0, 0, -1) on the line."}</metadata>
+<metadata id="m3-figure">{"name": "a2-jor-generalized-spaces", "source": "figs/A2/a2-jor-generalized-spaces.py", "function": "generalized_spaces", "labels": ["fig:jor-generalized-spaces"], "sha256": "9a8c751f603015a1b3c18a5bea661004c7b564a710416cd18a71be21c172313e", "alt": "A drawing in space with three axes. A shaded plane through the origin holds the points with z equal to x. In it are the vector (1, 0, 1), an eigenvector, and the vector e2, which B minus 3I sends to (1, 0, 1). A second line, the z axis, is the generalized eigenspace for 2. The vector (1, 0, 0) is drawn as the sum of (1, 0, 1) in the plane and (0, 0, -1) on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,42 +87,42 @@
 <use xlink:href="#glyph-1-0" x="121.412" y="11.512"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="8.108" y="158.166"/>
+<use xlink:href="#glyph-0-2" x="6.696" y="176.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="13.468" y="160.042"/>
+<use xlink:href="#glyph-1-1" x="12.056" y="178.235"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-3" x="125.222" y="62.697"/>
-<use xlink:href="#glyph-0-4" x="128.402" y="62.697"/>
-<use xlink:href="#glyph-0-5" x="132.556" y="62.697"/>
+<use xlink:href="#glyph-0-3" x="141.95" y="70.651"/>
+<use xlink:href="#glyph-0-4" x="145.13" y="70.651"/>
+<use xlink:href="#glyph-0-5" x="149.284" y="70.651"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-6" x="136.005" y="62.697"/>
-<use xlink:href="#glyph-0-5" x="140.159" y="62.697"/>
+<use xlink:href="#glyph-0-6" x="152.733" y="70.651"/>
+<use xlink:href="#glyph-0-5" x="156.887" y="70.651"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-4" x="143.616" y="62.697"/>
-<use xlink:href="#glyph-0-7" x="147.77" y="62.697"/>
+<use xlink:href="#glyph-0-4" x="160.344" y="70.651"/>
+<use xlink:href="#glyph-0-7" x="164.498" y="70.651"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-8" x="171.605" y="95.56"/>
+<use xlink:href="#glyph-0-8" x="164.6" y="102.327"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-1-0" x="174.625" y="97.436"/>
+<use xlink:href="#glyph-1-0" x="167.62" y="104.203"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="109.115" y="134.808"/>
-<use xlink:href="#glyph-0-4" x="112.295" y="134.808"/>
-<use xlink:href="#glyph-0-5" x="116.45" y="134.808"/>
+<use xlink:href="#glyph-0-3" x="140.34" y="121.16"/>
+<use xlink:href="#glyph-0-4" x="143.521" y="121.16"/>
+<use xlink:href="#glyph-0-5" x="147.675" y="121.16"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="119.898" y="134.808"/>
-<use xlink:href="#glyph-0-5" x="124.052" y="134.808"/>
+<use xlink:href="#glyph-0-6" x="151.123" y="121.16"/>
+<use xlink:href="#glyph-0-5" x="155.277" y="121.16"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="127.509" y="134.808"/>
-<use xlink:href="#glyph-0-7" x="131.663" y="134.808"/>
+<use xlink:href="#glyph-0-6" x="158.734" y="121.16"/>
+<use xlink:href="#glyph-0-7" x="162.888" y="121.16"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="76.778" y="163.513"/>

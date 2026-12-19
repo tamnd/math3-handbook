@@ -30,6 +30,6 @@ def direct_sum_lines(c):
     c.arrow((0, 0), UU, label="u", pos="below right")
     c.arrow((0, 0), WW, label="w", pos="left")
     c.arrow((0, 0), V, label="v = u + w", pos="above right")
-    c.point((0, 0), "0", pos="below left")
+    c.point((0, 0), "0", pos="below right")  # the line W runs below left
     c.label(1.6 * DU, "U", pos="right", color="accent")
     c.label(1.75 * DW, "W", pos="above", color="accent")

@@ -41,5 +41,11 @@ def dependent(*cs):
             c.polygon3(f, fill="accent", k=0.8 if h else 0.6, opacity=0.55, edge="muted")
         c.arrow3((0, 0, 0), U, label="u", pos="below")
         c.arrow3((0, 0, 0), V, label="v", pos="right" if h else "above right")
-        c.arrow3((0, 0, 0), w, color="accent", label="w", pos="left" if h else "below left")
+        if h:
+            c.arrow3((0, 0, 0), w, color="accent", label="w", pos="left")
+        else:
+            # In the flat box, w lies between u and v and the box edges start at its tip, so its label
+            # goes at the tail, left of the origin.
+            c.arrow3((0, 0, 0), w, color="accent")
+            c.label((0, 0, 0), "w", pos="left", color="accent")
         c.caption = rf"volume ${abs(vol):.3f}$".replace("0.000", "0")

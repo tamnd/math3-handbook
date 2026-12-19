@@ -50,10 +50,12 @@ def functional_calculus(a, b):
         c.line((0, 0), w, color="muted", dash="dashed")
         c.path(CIRC, color="muted", width=style.CTRL, closed=True)
         c.path(CIRC @ M.T, color="accent", width=style.CURVE, closed=True)
-        c.arrow((0, 0), M @ u, color="accent", label=lu, pos="right")
-        c.arrow((0, 0), M @ w, color="accent", label=lw, pos="left" if c is b else "below right")
-        c.arrow((0, 0), u, label="u", pos="above left")
+        # The tips lie on the image curve, so their labels go to the outer side of it, and the labels u and w
+        # go at the middle of the unit vectors, inside the unit circle.
+        c.arrow((0, 0), M @ u, color="accent", label=lu, pos="right" if c is a else 12)
+        c.arrow((0, 0), M @ w, color="accent", label=lw, pos=168 if c is b else "below right")
+        c.arrow((0, 0), u, label="u", pos="above left", at=0.5)
         if c is b:
-            c.arrow((0, 0), w, label="w", pos="below left")
+            c.arrow((0, 0), w, label="w", pos="below left", at=0.5)
     a.caption = "$A$"
     b.caption = "$p(A) = A^2 - 3A + I$"

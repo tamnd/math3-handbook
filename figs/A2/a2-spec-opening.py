@@ -37,16 +37,17 @@ def panel(cv, A, vecs):
     img = A @ circle
     cv.path(list(zip(*img)), color="accent", width=style.CURVE, closed=True, fill=tint("accent", 0.88))
     cv.path(list(zip(*circle)), color="muted", width=style.VECTOR, closed=True)
-    for (lam, v, name) in vecs:
+    for (lam, v, name, *pos) in vecs:
         u = np.array(v, float) / np.linalg.norm(v)
         cv.line((0, 0), tuple(u), color="ink", dash="dashed")
-        cv.arrow((0, 0), tuple(lam * u), color="ink", label=name, pos="auto")
+        cv.arrow((0, 0), tuple(lam * u), color="ink", label=name, pos=pos[0] if pos else "auto")
     cv.point((0, 0), r=1.2)
 
 
 @figure("a2-spec-opening", size=(FULL, 2.5), panels=2, alt=ALT)
 def opening(a, b):
-    panel(a, N, [(1, (1, -1), r"u_1"), (3, (1, 1), r"3u_2")])
+    # The tips lie on the ellipse and on the dashed lines, so the labels go in the gaps between them.
+    panel(a, N, [(1, (1, -1), r"u_1", -15), (3, (1, 1), r"3u_2", 5)])
     a.right_angle((0, 0), (1, -1), (1, 1), s=5)
     a.caption = r"$N = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, normal"
     panel(b, M, [(1, (1, 0), r"v_1"), (3, (1, 1), r"3v_2")])

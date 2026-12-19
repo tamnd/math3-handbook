@@ -30,7 +30,7 @@ ALT = ("The complex plane with axes from minus 0.4 to 0.4. Ten points lie evenly
 @figure("a2-jor-unstable", size=(WIDE, 2.9), alt=ALT)
 def unstable(c):
     c.axes(-0.42, 0.42, -0.42, 0.42, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}",
-           xticks=[-0.3, -0.1, 0.1, 0.3], yticks=[-0.3, 0.3], over=0.06, zero="")
+           xticks=[-0.2, 0.2], yticks=[-0.2, 0.2], over=0.06, zero="")  # ticks clear of both circles
     for eps, col, name in CASES:
         r = eps ** (1 / n)
         c.circle((0, 0), r, color=col, width=0.5, dash="dashed")

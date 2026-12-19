@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.69pt" height="201.98pt" viewBox="0 0 376.69 201.98">
 <!-- figure a2-rcf-cyclic-krylov from figs/A2/a2-rcf-cyclic-krylov.py, function cyclic_krylov; fig:rcf-cyclic-krylov -->
-<metadata id="m3-figure">{"name": "a2-rcf-cyclic-krylov", "source": "figs/A2/a2-rcf-cyclic-krylov.py", "function": "cyclic_krylov", "labels": ["fig:rcf-cyclic-krylov"], "sha256": "3df56e58da99a08b980bf88029bd7176ce7c71120d309308faa0460320100a59", "alt": "Two panels in perspective, each with a light horizontal plane z = 0 and a vertical axis. (a) Three arrows from the origin, v, A v and A squared v, all lie in the plane. (b) Three arrows v, A v and A squared v rise out of the plane, higher at each step; their tips are marked with dashed lines down to the plane."}</metadata>
+<metadata id="m3-figure">{"name": "a2-rcf-cyclic-krylov", "source": "figs/A2/a2-rcf-cyclic-krylov.py", "function": "cyclic_krylov", "labels": ["fig:rcf-cyclic-krylov"], "sha256": "76773aaedadd51259a2ed8e2f8549000f253a5239e12f53156573790eeb1ac18", "alt": "Two panels in perspective, each with a light horizontal plane z = 0 and a vertical axis. (a) Three arrows from the origin, v, A v and A squared v, all lie in the plane. (b) Three arrows v, A v and A squared v rise out of the plane, higher at each step; their tips are marked with dashed lines down to the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,7 +76,7 @@
 <use xlink:href="#glyph-0-0" x="18.685" y="11.938"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="31.082" y="142.936"/>
+<use xlink:href="#glyph-0-1" x="31.733" y="137.666"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="59.706" y="132.568"/>

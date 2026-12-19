@@ -43,7 +43,7 @@ ALT = ("The complex plane with six shaded discs. Two overlapping discs sit on th
 @figure("a2-man-opening", size=(FULL, 2.7), alt=ALT)
 def opening(c):
     c.axes(-5, 6.6, -3.6, 4.4, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}",
-           xticks=[-4, -2, 2, 4, 6], yticks=[-2, 2, 4])
+           xticks=[-4, -2, 2], yticks=[-2, 2, 4])  # no ticks at 4 and 6: the disc D_1 covers them
     shades = [0.78, 0.86, 0.9, 0.9]
     for g, k in zip(GROUPS, shades, strict=True):
         for i in g:

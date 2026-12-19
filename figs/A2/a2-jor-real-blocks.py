@@ -54,6 +54,6 @@ def real_blocks(c1, c2):
     t = np.linspace(0, 20, 2000)
     r = t * np.exp(a * t)
     c2.axes(-1.35, 1.35, -1.35, 1.35, xlabel="x_1", ylabel="x_2", xticks=[-1, 1], yticks=[-1, 1], over=0.12,
-            zero="")
+            zero="", xticklabels=["", "1"], yticklabels=["", "1"])  # the spiral runs through the -1 labels
     c2.curve(np.column_stack([r * np.cos(b * t), r * np.sin(b * t)]), color="accent")
     c2.caption = "$(x_1, x_2)$ for $\\mathbf{x}(0) = e_3$"

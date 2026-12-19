@@ -39,13 +39,13 @@ def operator_norm(a, b):
     a.polygon(ELLIPSE, fill=tint("accent", 0.85), color="accent", width=style.CONSTR)
     a.polygon(CIRCLE, color="ink", width=style.CONSTR)
     a.circle((0, 0), SIG1, color="muted", width=style.CONSTR, dash="dashed")
-    a.arrow((0, 0), V1, label="v", pos="above left")
+    a.arrow((0, 0), V1, label="v", pos="above left", at=0.6)
     a.arrow((0, 0), A @ V1, color="accent", label="Av", pos="above right")
     a.label((-1.25, -1.25), r"\lVert A \rVert_2 = 1.73", pos="below left", size="footnotesize")
     b.polygon(SQUARE @ A.T, fill=tint("accent", 0.85), color="accent", width=style.CONSTR)
     b.polygon(SQUARE, color="ink", width=style.CONSTR)
     b.polygon(SQUARE * NINF, color="muted", width=style.CONSTR, dash="dashed")
-    b.point(A @ [1, 1], label="A(1,1)", pos="below left", color="accent")
+    b.point(A @ [1, 1], label="A(1,1)", pos="above left", color="accent")
     b.label((-NINF, -NINF), r"\lVert A \rVert_\infty = 2", pos="above right", size="footnotesize", gap=4)
     a.caption = r"the 2-norm"
     b.caption = r"the max norm"

@@ -33,8 +33,11 @@ def fourier_sums(*cvs):
     x = np.linspace(0, 2 * np.pi, 600)
     for cv, N in zip(cvs, (1, 3, 10)):
         cv.view(-0.3, 2 * np.pi + 0.8, -2.1, 2.1)
-        cv.axes(0, 2 * np.pi, -1.9, 1.9, xlabel="", ylabel="", xticks=TICKS, xticklabels=[r"\pi", r"2\pi"],
+        cv.axes(0, 2 * np.pi, -1.9, 1.9, xlabel="", ylabel="", xticks=TICKS, xticklabels=["", ""],
                 yticks=[-1, 1], zero="0", over=0.25)
+        # The curves cross the axis at pi and end at 2 pi, so the two tick labels go to the clear side.
+        cv.label((np.pi, 0), r"\pi", pos="below left", size="footnotesize")
+        cv.label((2 * np.pi, 0), r"2\pi", pos="below right", size="footnotesize")
         cv.segment((0.01, f(0.01)), (2 * np.pi - 0.01, f(2 * np.pi - 0.01)), color="muted", width=style.VECTOR)
         cv.curve(list(zip(x, S(x, N))), color="accent", width=style.CURVE)
         cv.caption = f"$S_{{{N}}}f$"

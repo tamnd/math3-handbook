@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.63pt" height="191.76pt" viewBox="0 0 203.63 191.76">
 <!-- figure a2-form-hermitian-cone from figs/A2/a2-form-hermitian-cone.py, function cone; fig:form-hermitian-cone -->
-<metadata id="m3-figure">{"name": "a2-form-hermitian-cone", "source": "figs/A2/a2-form-hermitian-cone.py", "function": "cone", "labels": ["fig:form-hermitian-cone"], "sha256": "8e06fc581f98b3ee4fe8d557fb685c163513de4915d021f908246b67c27f36c1", "alt": "A double cone about a vertical axis, with its tip at the origin. The upper half is coloured and labelled (2, 0), the lower half is grey and labelled (0, 2). A label (1, 1) sits outside the cone, to the side."}</metadata>
+<metadata id="m3-figure">{"name": "a2-form-hermitian-cone", "source": "figs/A2/a2-form-hermitian-cone.py", "function": "cone", "labels": ["fig:form-hermitian-cone"], "sha256": "2aa38097e68c7fa7a74d29cab1c1d5d50b80eee9c12fc4f81688c749b864ec6b", "alt": "A double cone about a vertical axis, with its tip at the origin. The upper half is coloured and labelled (2, 0), the lower half is grey and labelled (0, 2). A label (1, 1) sits outside the cone, to the side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,22 +234,22 @@
 <use xlink:href="#glyph-0-2" x="107.625" y="8.561"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="95.299" y="67.386"/>
-<use xlink:href="#glyph-0-4" x="98.486" y="67.386"/>
-<use xlink:href="#glyph-0-5" x="102.647" y="67.386"/>
+<use xlink:href="#glyph-0-3" x="108.247" y="75.054"/>
+<use xlink:href="#glyph-0-4" x="111.433" y="75.054"/>
+<use xlink:href="#glyph-0-5" x="115.595" y="75.054"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="106.102" y="67.386"/>
-<use xlink:href="#glyph-0-7" x="110.264" y="67.386"/>
+<use xlink:href="#glyph-0-6" x="119.05" y="75.054"/>
+<use xlink:href="#glyph-0-7" x="123.212" y="75.054"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="95.299" y="146.641"/>
-<use xlink:href="#glyph-0-6" x="98.486" y="146.641"/>
-<use xlink:href="#glyph-0-5" x="102.647" y="146.641"/>
+<use xlink:href="#glyph-0-3" x="108.247" y="138.973"/>
+<use xlink:href="#glyph-0-6" x="111.433" y="138.973"/>
+<use xlink:href="#glyph-0-5" x="115.595" y="138.973"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="106.102" y="146.641"/>
-<use xlink:href="#glyph-0-7" x="110.264" y="146.641"/>
+<use xlink:href="#glyph-0-4" x="119.05" y="138.973"/>
+<use xlink:href="#glyph-0-7" x="123.212" y="138.973"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="3.481" y="114.61"/>

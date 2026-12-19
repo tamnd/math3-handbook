@@ -45,5 +45,5 @@ def coset_sum(c):
     c.point(U2, "u'", pos="right", color="series1")
     c.point(V, "v", pos="left", color="series2")
     c.point(V2, "v'", pos="left", color="series2")
-    c.arrow((0, 0), S, color="series3", label="u + v", pos="below right")
+    c.arrow((0, 0), S, color="series3", label="u + v", pos=-5)
     c.arrow((0, 0), S2, color="series3", label="u' + v'", pos="above left")

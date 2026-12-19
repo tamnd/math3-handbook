@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.9pt" height="183.89pt" viewBox="0 0 363.9 183.89">
 <!-- figure a2-jor-real-blocks from figs/A2/a2-jor-real-blocks.py, function real_blocks; fig:jor-real-blocks -->
-<metadata id="m3-figure">{"name": "a2-jor-real-blocks", "source": "figs/A2/a2-jor-real-blocks.py", "function": "real_blocks", "labels": ["fig:jor-real-blocks"], "sha256": "8cc5e32e0d6172b5e529bf1c56448f5d62600570751df9daa4693d6f74f5f2ce", "alt": "Two panels. Left: a 4 by 4 grid with two shaded 2 by 2 squares on the diagonal, each holding a, minus b, b, a. The 2 by 2 square at the top right holds the identity, 1 and 0 over 0 and 1. The other entries are 0. Right: a spiral that starts at the origin, winds outward for a few turns, and then winds back in to the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a2-jor-real-blocks", "source": "figs/A2/a2-jor-real-blocks.py", "function": "real_blocks", "labels": ["fig:jor-real-blocks"], "sha256": "3c3fba7286716a972c4264ccf5d70276262c71749cd59a089212d8e8785dcd68", "alt": "Two panels. Left: a 4 by 4 grid with two shaded 2 by 2 squares on the diagonal, each holding a, minus b, b, a. The 2 by 2 square at the top right holds the identity, 1 and 0 over 0 and 1. The other entries are 0. Right: a spiral that starts at the origin, winds outward for a few turns, and then winds back in to the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -200,15 +200,7 @@
 <use xlink:href="#glyph-4-0" x="271.118" y="11.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="215.901" y="95.555"/>
-<use xlink:href="#glyph-0-3" x="221.063" y="95.555"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="332.792" y="95.555"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="264.339" y="145.997"/>
-<use xlink:href="#glyph-0-3" x="269.5" y="145.997"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="269.5" y="31.686"/>

@@ -58,9 +58,18 @@ ALT = ("Level curves of a function with two wells. Around each of two coloured d
        "Outside it, two grey closed curves go around both wells.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("a2-form-hessian", size=(HALF + 1.6, 2.4), alt=ALT)
 def hessian(cv):
-    cv.axes(-1.8, 1.8, -1.6, 1.6, xticks=[-1, 1], yticks=[-1, 1], zero="")
+    halo_axes(cv, -1.8, 1.8, -1.6, 1.6, xticks=[-1, 1], yticks=[-1, 1], zero="")
     for c, col in LEVELS:
         for loop in loops(c):
             cv.path(loop, color=col, width=style.CURVE if col == "ink" else style.VECTOR, closed=True)

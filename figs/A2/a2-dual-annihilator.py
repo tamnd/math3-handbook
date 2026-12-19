@@ -54,8 +54,8 @@ def annihilator(a, b):
     e2 = P2 - (P2 @ e1) * e1
     e2 = e2 / np.linalg.norm(e2)
     b.polygon3(kernel_patch(e1, e2, 1.5), fill="muted", k=0.86, edge="muted")
-    b.point(P1, label=r"\varphi_1", pos="below", color="series1")
+    b.point(P1, label=r"\varphi_1", pos="right", color="series1")
     b.point(P2, label=r"\varphi_2", pos="above", color="series2")
     b.point((0, 0, 0), color="ink", r=1.4)
-    b.label(1.5 * (e1 - e2), "L^0", pos="right")
+    b.label(1.5 * (e1 - e2), "L^0", pos="below right", gap=5)
     b.caption = r"$V^{*}$ with the plane $L^0$"

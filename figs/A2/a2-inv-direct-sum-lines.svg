@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.16pt" height="151.03pt" viewBox="0 0 209.16 151.03">
 <!-- figure a2-inv-direct-sum-lines from figs/A2/a2-inv-direct-sum-lines.py, function direct_sum_lines; fig:inv-direct-sum-lines -->
-<metadata id="m3-figure">{"name": "a2-inv-direct-sum-lines", "source": "figs/A2/a2-inv-direct-sum-lines.py", "function": "direct_sum_lines", "labels": ["fig:inv-direct-sum-lines"], "sha256": "8327661df3df85305b74680a6678acadbfda25a1c9df431a380b339ea7a0051e", "alt": "Two lines U and W through the origin of the plane. An arrow v = (4, 3) is the diagonal of a parallelogram with sides u = (3, 1) on U and w = (1, 2) on W."}</metadata>
+<metadata id="m3-figure">{"name": "a2-inv-direct-sum-lines", "source": "figs/A2/a2-inv-direct-sum-lines.py", "function": "direct_sum_lines", "labels": ["fig:inv-direct-sum-lines"], "sha256": "32021e6433c9cf3977c78213e4864c506704837e2e59d28dc0854ab6961f634a", "alt": "Two lines U and W through the origin of the plane. An arrow v = (4, 3) is the diagonal of a parallelogram with sides u = (3, 1) on U and w = (1, 2) on W."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -73,7 +73,7 @@
 <use xlink:href="#glyph-0-1" x="198.431" y="25.082"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="35.895" y="129.46"/>
+<use xlink:href="#glyph-0-5" x="48.023" y="129.46"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-6" x="194.402" y="74.031"/>

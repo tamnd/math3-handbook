@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.82pt" height="162.3pt" viewBox="0 0 358.82 162.3">
 <!-- figure a2-dual-annihilator from figs/A2/a2-dual-annihilator.py, function annihilator; fig:dual-annihilator -->
-<metadata id="m3-figure">{"name": "a2-dual-annihilator", "source": "figs/A2/a2-dual-annihilator.py", "function": "annihilator", "labels": ["fig:dual-annihilator"], "sha256": "eab933a8454bd688e612f7dc98646ea7a8260388d907fcd5d10caa80891317be", "alt": "Two panels in space. Panel (a), the space V: a line L through the origin along (1, 1, 1), and two planes through L, the kernels of phi 1 = x - y and phi 2 = y - z. Panel (b), the dual space V star with coordinates a, b, c: the plane L zero of the functionals that vanish on L, a + b + c = 0, with the two points phi 1 = (1, -1, 0) and phi 2 = (0, 1, -1) marked in it."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-annihilator", "source": "figs/A2/a2-dual-annihilator.py", "function": "annihilator", "labels": ["fig:dual-annihilator"], "sha256": "11abcc4d04f713a531ecaeb0de62a205ef87e10c517343f795b69c6bee21f65f", "alt": "Two panels in space. Panel (a), the space V: a line L through the origin along (1, 1, 1), and two planes through L, the kernels of phi 1 = x - y and phi 2 = y - z. Panel (b), the dual space V star with coordinates a, b, c: the plane L zero of the functionals that vanish on L, a + b + c = 0, with the two points phi 1 = (1, -1, 0) and phi 2 = (0, 1, -1) marked in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -228,10 +228,10 @@
 <use xlink:href="#glyph-0-7" x="285.87" y="7.394"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="225.085" y="91.574"/>
+<use xlink:href="#glyph-0-8" x="233.851" y="83.592"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="229.433" y="93.449"/>
+<use xlink:href="#glyph-3-0" x="238.199" y="85.467"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-8" x="312.921" y="112.302"/>
@@ -240,10 +240,10 @@
 <use xlink:href="#glyph-3-1" x="317.269" y="114.177"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="220.698" y="28.372"/>
+<use xlink:href="#glyph-0-3" x="222.025" y="37.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="225.492" y="25.023"/>
+<use xlink:href="#glyph-3-2" x="226.819" y="33.736"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="244.119" y="154.19"/>

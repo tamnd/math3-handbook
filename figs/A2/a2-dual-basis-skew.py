@@ -34,7 +34,9 @@ ALT = ("Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn f
 
 
 def panel(c, phi, col, name, ks, on, off):
-    c.axes(-R, R, -R, R, xlabel="x", ylabel="y", xticks=(), yticks=())
+    c.axes(-R, R, -R, R, xlabel="x", ylabel="y", xticks=(), yticks=(), zero="")
+    # The level line 0 runs through the origin into the lower left, so the 0 goes above left of it.
+    c.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)
     for k in ks:
         pts = level(phi, k)
         if len(pts) > 1:
