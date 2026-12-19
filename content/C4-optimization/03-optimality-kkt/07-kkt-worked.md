@@ -25,13 +25,13 @@ Here the problem is "minimize $\frac12 x^{\mathsf T} Q x + c^{\mathsf T} x$ subj
 Now let $Q$ be positive definite, let the rows of $E$ be linearly independent, and let the problem be feasible. For linear constraints $\mathcal{F}(x) = T_S(x)$, since $x + td \in S$ for $d \in \mathcal{F}(x)$ and small $t \ge 0$. So steps 1 to 3 of the proof of @thm:kkt-licq give multipliers at the minimizer. Project the stationarity equation onto the orthogonal complement of the rows of $E$, and apply @lem:cvxs-caratheodory-cone. This gives multipliers whose set $W$ of positive $\lambda_i$ makes the rows $a_i$, $i \in W$, and the rows of $E$ independent. For this $W$ the system of step 2 is nonsingular, so the method returns a point. With a singular $Q$ the method can fail: for "minimize $x_1$ subject to $-x_1 \le 0$" in $\mathbb{R}^2$ both systems are singular.
 
 ```go file=examples/C4/kkt/kkt.go region=active-set
-x, lam, nu, ok := solveKKT(p, S) // the linear system with the rows of S as equations
+x, lam, nu, ok := solveKKT(p, W) // the linear system with the rows of W as equations
 if !ok {
     return true // a singular system: try the next set
 }
 for i := range p.A {
     if dot(p.A[i], x) > p.B[i]+tol {
-        return true // x breaks an inequality that S left out
+        return true // x breaks an inequality that W left out
     }
 }
 for _, v := range lam {
@@ -39,7 +39,7 @@ for _, v := range lam {
         return true // a negative multiplier: x is not a minimizer
     }
 }
-found = &Solution{X: x, Lambda: lam, Nu: nu, Active: append([]int(nil), S...)}
+found = &Solution{X: x, Lambda: lam, Nu: nu, Active: append([]int(nil), W...)}
 return false
 ```
 
