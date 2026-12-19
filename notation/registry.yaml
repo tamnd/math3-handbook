@@ -2909,6 +2909,9 @@ symbols:
     meaning: the set of the subformulas of a formula
     concept: subformula
     volume: F2
+    local:
+      - meaning: the subobjects of an object X
+        scope: F6/07-adjoint-functor-theorems
   - latex: '\operatorname{var}(.)'
     meaning: the set of the variables that occur in a formula
     concept: propositional-variable
@@ -4735,6 +4738,11 @@ symbols:
   - latex: 'f^\ast'
     meaning: the inverse image of subsets under a map f
     concept: preimage
+    volume: F6
+  # F6 Category Theory, Chapter 7
+  - latex: '(X \downarrow G)'
+    meaning: the comma category of the morphisms from X to the values of a functor G
+    concept: comma-category
     volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
