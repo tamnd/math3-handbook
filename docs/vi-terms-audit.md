@@ -940,3 +940,22 @@ A6 Chapter 5 chose these words. The registry gives ánh xạ cân bằng, tích 
 | exact division | phép chia chính xác |
 | multilinear algebra, tensor algebra | đại số đa tuyến tính, đại số tensor |
 | left adjoint | liên hợp trái |
+
+A6 Chapter 6 (Hom and the tensor-Hom adjunction) chose these words. The registry gives môđun đối ngẫu, phép liên hợp tensor-Hom, môđun cảm sinh, thu hẹp vô hướng (restriction is always thu hẹp, never hạn chế) and trị riêng (not giá trị riêng).
+
+| English | Vietnamese |
+|---|---|
+| evaluation, evaluation map | phép thế giá trị, ánh xạ thế giá trị |
+| double dual | song đối ngẫu (as in A2) |
+| dual basis, dual map | cơ sở đối ngẫu, ánh xạ đối ngẫu |
+| matrix unit $E_{ij}$ | ma trận đơn vị cơ sở |
+| projectivity | tính xạ ảnh |
+| commutant (of a matrix) | tâm hóa tử |
+| invariant factors, elementary divisors | nhân tử bất biến, ước sơ cấp |
+| Sylvester equation | phương trình Sylvester |
+| induction (of representations), induced character | phép cảm sinh, đặc trưng cảm sinh |
+| character group | nhóm các đặc trưng (as in F6) |
+| Frobenius reciprocity | luật thuận nghịch Frobenius |
+| killed by $2$ | bị $2$ triệt tiêu |
+| coordinate maps | các ánh xạ tọa độ |
+| along (a ring map) | dọc theo |
