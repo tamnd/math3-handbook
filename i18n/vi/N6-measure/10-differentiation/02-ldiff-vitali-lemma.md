@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Để chặn độ đo của một hợp các hình cầu, ta muốn có các hình cầu rời nhau, vì độ đo của chúng cộng lại được. Từ một họ các hình cầu chồng lên nhau ta chọn ra các hình cầu rời nhau, và trả giá bằng một hằng số. **Bổ đề phủ Vitali** dưới đây làm điều đó. Với một hình cầu $B = B(x, r)$ viết $3B = B(x, 3r)$, để $m(3B) = 3^n m(B)$ theo @prop:omeas-dilation.
+Để chặn độ đo của một hợp các hình cầu, ta muốn có các hình cầu rời nhau, vì độ đo của chúng cộng lại được. Từ một họ các hình cầu chồng lên nhau ta chọn ra các hình cầu rời nhau, và trả giá bằng một hằng số. **Bổ đề phủ Vitali** dưới đây làm điều đó. Với một hình cầu $B = B(x, r)$ viết $3B = B(x, 3r)$, khi đó $m(3B) = 3^n m(B)$ theo @prop:omeas-dilation.
 
 ::: theorem thm:ldiff-vitali-lemma (Bổ đề phủ Vitali)
 1. Cho $B_1, \dots, B_k$ là các hình cầu mở trong $\mathbb{R}^n$. Có một số trong chúng, $B_{i_1}, \dots, B_{i_j}$, rời nhau và thỏa mãn
@@ -18,7 +18,7 @@ Chứng minh phần 1 là một phép chọn tham lam. @alg:ldiff-vitali phát b
 
 ::: algorithm alg:ldiff-vitali (Chọn tham lam các hình cầu rời nhau)
 1. cho các hình cầu mở $B_1, \dots, B_k$
-2. sắp xếp chúng để bán kính giảm dần, và bắt đầu khi chưa chọn hình cầu nào
+2. sắp xếp chúng để bán kính giảm dần, và bắt đầu với chưa có hình cầu nào được chọn
 3. với mỗi hình cầu theo thứ tự này: chọn nó nếu nó không giao hình cầu nào đã được chọn
 4. trả về các hình cầu đã chọn
 :::
@@ -54,5 +54,5 @@ Thuật toán so sánh mỗi hình cầu với các hình cầu đã chọn, nê
 
 ::: check chk:ldiff-vitali-lemma
 1. Áp dụng @alg:ldiff-vitali cho các khoảng $(0, 2)$, $(1, 4)$ và $(3.5, 4.5)$ của $\mathbb{R}$. Nó chọn những khoảng nào? Kiểm tra @eq:ldiff-vitali.
-2. Trên $\mathbb{R}$, cho hai khoảng $I \subseteq J$ mà khi chọn $I$ trước thì $J$ không nằm trong $3I$.
+2. Trên $\mathbb{R}$, hãy nêu hai khoảng $I \subseteq J$ mà khi chọn $I$ trước thì $J$ không nằm trong $3I$.
 :::

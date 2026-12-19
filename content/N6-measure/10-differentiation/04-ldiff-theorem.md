@@ -9,7 +9,7 @@ Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$. A point $x$ is a **Lebesgue point*
 $$ \lim_{r \to 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - f(x)| \, dy = 0 . $$ {#eq:ldiff-lebesgue-point}
 :::
 
-Each point of continuity of $f$ is a Lebesgue point, by @eq:ldiff-average-error, and at a Lebesgue point $A_r f(x) \to f(x)$. For $f = \mathbf{1}_{[0, 1]}$ the mean of $|f(y) - f(0)|$ over $B(0, r)$ is $\frac12$, so $0$ is not a Lebesgue point.
+Each point of continuity of $f$ is a Lebesgue point, by @eq:ldiff-average-error, and at a Lebesgue point $A_r f(x) \to f(x)$. For $f = \mathbf{1}_{[0, 1]}$ the mean of $|f(y) - f(0)|$ over $B(0, r)$ is $\frac12$ for $r \le 1$, so $0$ is not a Lebesgue point.
 
 ::: theorem thm:ldiff-lebesgue-differentiation (Lebesgue's differentiation theorem)
 Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$. Then almost every point of $\mathbb{R}^n$ is a Lebesgue point of $f$. In particular

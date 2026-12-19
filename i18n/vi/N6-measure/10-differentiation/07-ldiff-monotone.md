@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một hàm tăng có thể có đếm được bước nhảy, và nó có thể tăng trên một tập có độ đo không, như hàm Cantor. Lebesgue đã chứng minh rằng nó vẫn khả vi hầu khắp nơi. Ta chứng minh điều đó bằng các độ đo: đạo hàm của $F$ là mật độ của độ đo $\mu_F$, và phần kỳ dị của $\mu_F$ không thêm gì vào đạo hàm.
+Một hàm tăng có thể có không quá đếm được bước nhảy, và nó có thể tăng trên một tập có độ đo không, như hàm Cantor. Lebesgue đã chứng minh rằng nó vẫn khả vi hầu khắp nơi. Ta chứng minh điều đó bằng các độ đo: đạo hàm của $F$ là mật độ của độ đo $\mu_F$, và phần kỳ dị của $\mu_F$ không thêm gì vào đạo hàm.
 
 ::: proposition prop:ldiff-measure-derivative (Đạo hàm của các độ đo trên đường thẳng)
 Cho $\nu$ là một độ đo Borel trên $\mathbb{R}$, hữu hạn trên các tập bị chặn, với phân tích Lebesgue $\nu = g \cdot m + \lambda$, trong đó $\lambda \perp m$ (@thm:radn-lebesgue-decomposition, @thm:radn-radon-nikodym). Khi đó với hầu hết mọi $x$,
@@ -37,12 +37,12 @@ Trước hết cho $F$ liên tục phải. Đặt $F = F(a)$ bên trái $a$ và 
 
 Với một hàm tăng $F$ tổng quát, cho $G(x) = F(x^+)$ với $a \le x < b$, và $G(b) = F(b)$. Khi đó $G$ tăng và liên tục phải, nên $G$ khả vi hầu khắp nơi. Ngoài ra $F(y^-) = G(y^-)$ và $F(y) \le G(y)$, nên
 $$ G(y^-) \le F(y) \le G(y) \qquad (a < y < b) . $$
-Cho $x$ là một điểm mà $F$ liên tục, nên $F(x) = G(x)$, và $G$ khả vi. Mọi điểm, trừ một tập có độ đo không, đều là những điểm như vậy, vì $F$ chỉ có đếm được bước nhảy (@thm:bv-jumps). Cho $\varepsilon > 0$, $|G(z) - G(x) - G'(x)(z - x)| \le \varepsilon |z - x|$ với $z$ gần $x$, và cho $z \uparrow y$ ta được cùng cận đó cho $G(y^-)$. Vậy $F(y)$ nằm giữa hai số cách $G(x) + G'(x)(y - x)$ không quá $\varepsilon |y - x|$, và $F'(x) = G'(x)$. Khi đó $\int_a^b F' \le G(b) - G(a) \le F(b) - F(a)$, vì $G(a) \ge F(a)$.
+Cho $x$ là một điểm mà $F$ liên tục, nên $F(x) = G(x)$, và $G$ khả vi. Mọi điểm, trừ một tập có độ đo không, đều là những điểm như vậy, vì $F$ chỉ có không quá đếm được bước nhảy (@thm:bv-jumps). Với $\varepsilon > 0$ cho trước, $|G(z) - G(x) - G'(x)(z - x)| \le \varepsilon |z - x|$ với $z$ gần $x$, và cho $z \uparrow y$ ta được cùng cận đó cho $G(y^-)$. Vậy $F(y)$ nằm giữa hai số cách $G(x) + G'(x)(y - x)$ không quá $\varepsilon |y - x|$, và $F'(x) = G'(x)$. Khi đó $\int_a^b F' \le G(b) - G(a) \le F(b) - F(a)$, vì $G(a) \ge F(a)$.
 
 Phần 2 suy ra từ phần 1 và @thm:bv-jordan, vì $F = F(a) + F_+ - F_-$ với $F_+$ và $F_-$ tăng.
 :::
 
-Bất đẳng thức @eq:ldiff-monotone có thể ngặt vì hai lý do, các bước nhảy và một phần kỳ dị liên tục. Với hàm Cantor, $\int_0^1 c' = 0 < 1$. @fig:ldiff-monotone cho thấy các bước nhảy của @ex:bv-jumps. Theo @thm:ldiff-ftc, đẳng thức trong @eq:ldiff-monotone đúng trên mọi khoảng khi và chỉ khi $F$ liên tục tuyệt đối.
+Bất đẳng thức @eq:ldiff-monotone có thể ngặt vì hai lý do: các bước nhảy và một phần kỳ dị liên tục. Với hàm Cantor, $\int_0^1 c' = 0 < 1$. @fig:ldiff-monotone cho thấy các bước nhảy của @ex:bv-jumps. Theo @thm:ldiff-ftc, đẳng thức trong @eq:ldiff-monotone đúng trên mọi khoảng khi và chỉ khi $F$ liên tục tuyệt đối.
 
 ::: figure fig:ldiff-monotone {fig=n6-ldiff-monotone width=0.95}
 Bên trái: hàm tăng $F(x) = \frac{x}{2} + \sum 2^{-j}$ của @ex:bv-jumps, tổng lấy trên các $j \ge 2$ với $\frac1j \le x$ (màu mực), và tích phân $\frac{x}{2}$ của đạo hàm của nó (màu nhấn). Bên phải: các thương sai phân $(F(x + h) - F(x)) / h$ với $h = 0.01$. Chúng bằng $\frac12$ trừ trên các khoảng ngắn bên trái các bước nhảy, nơi chúng lớn (bị cắt ở $6$). Vậy $F' = \frac12$ hầu khắp nơi, và $\int_0^1 F' = \frac12 < 1 = F(1) - F(0)$.

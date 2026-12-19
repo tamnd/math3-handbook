@@ -22,11 +22,11 @@ $$ \int_0^1 c'(x) \, dx = 0 < 1 = c(1) - c(0) . $$
 :::
 
 ::: proof
-Mỗi $x \in [0, 1] \setminus C$ nằm trong một khoảng mở bị bỏ khỏi $[0, 1]$ ở một bước nào đó, và $c$ là hằng số ở đó (@prop:bv-cantor-function), nên $c'(x) = 0$. Tập Cantor $C$ có độ đo không (@ex:leb-cantor-null). Bước $C_j$ là hợp của $2^j$ khoảng đóng rời nhau $[s_i, t_i]$ có tổng độ dài $(2/3)^j$. Vì $c$ là hằng số trên các khe giữa chúng, $\sum_i (c(t_i) - c(s_i)) = c(1) - c(0) = 1$. Tổng độ dài dần tới $0$ trong khi tổng vẫn là $1$, nên không có $\delta$ nào dùng được với $\varepsilon = 1$ (@fig:ldiff-cantor).
+Mỗi $x \in [0, 1] \setminus C$ nằm trong một khoảng mở bị bỏ khỏi $[0, 1]$ ở một bước nào đó, và $c$ là hằng số ở đó (@prop:bv-cantor-function), nên $c'(x) = 0$. Tập Cantor $C$ có độ đo không (@ex:leb-cantor-null). Tập $C_j$ ở bước thứ $j$ là hợp của $2^j$ khoảng đóng rời nhau $[s_i, t_i]$ có tổng độ dài $(2/3)^j$. Vì $c$ là hằng số trên các khe giữa chúng, $\sum_i (c(t_i) - c(s_i)) = c(1) - c(0) = 1$. Tổng độ dài dần tới $0$ trong khi tổng vẫn là $1$, nên không có $\delta$ nào dùng được với $\varepsilon = 1$ (@fig:ldiff-cantor).
 :::
 
 ::: figure fig:ldiff-cantor {fig=n6-ldiff-cantor width=0.95}
-Bên trái: hàm Cantor $c$ (màu mực), với các khoảng của $C_3$ trên trục (màu nhấn). Hàm chỉ tăng trên các khoảng này. Bên phải: với $j = 0, \dots, 8$, tổng độ dài $(2/3)^j$ của các khoảng của $C_j$ (màu nhấn) và tổng độ tăng $1$ của $c$ trên chúng (màu mực).
+Bên trái: hàm Cantor $c$ (màu mực), với các khoảng của $C_3$ trên trục (màu nhấn). Hàm $c$ chỉ tăng trên các khoảng này. Bên phải: với $j = 0, \dots, 8$, tổng độ dài $(2/3)^j$ của các khoảng của $C_j$ (màu nhấn) và tổng độ tăng $1$ của $c$ trên chúng (màu mực).
 :::
 
 ::: theorem thm:ldiff-ftc (Định lý cơ bản của giải tích cho tích phân Lebesgue)
@@ -44,7 +44,7 @@ vế phải bằng hai lần trung bình trên $B(x, h)$ và dần tới $0$. Tr
 
 Trong phần 2, hàm @eq:ldiff-ftc liên tục tuyệt đối, như ta đã thấy. Bây giờ cho $F$ liên tục tuyệt đối. Nó có biến phân bị chặn (@exr:ldiff-ac-bv), nên hàm biến phân $v(x) = V_a^x(F)$ của nó được xác định. Lấy các khoảng rời nhau $(a_i, b_i)$ có tổng độ dài nhỏ hơn $\delta$, và một phân hoạch $P_i$ của mỗi $[a_i, b_i]$. Gộp lại, các mảnh của mọi $P_i$ lại là các khoảng rời nhau có tổng độ dài nhỏ hơn $\delta$, nên $\sum_i V(F, P_i) < \varepsilon$. Lấy cận trên đúng, $\sum_i (v(b_i) - v(a_i)) \le \varepsilon$. Vậy $v$ liên tục tuyệt đối, và các hàm tăng $F_+$ và $F_-$ của @thm:bv-jordan cũng vậy, với $F = F(a) + F_+ - F_-$.
 
-Cho $G$ tăng và liên tục tuyệt đối trên $[a, b]$. Đặt $G = G(a)$ bên trái $a$ và $G = G(b)$ bên phải $b$, và cho $\mu_G$ là độ đo Lebesgue-Stieltjes của nó (@thm:omeas-stieltjes). Vì $G$ liên tục, $\mu_G((s, t)) = G(t) - G(s)$. Cho $m(A) = 0$, và lấy $\delta$ ứng với $\varepsilon$. Có các khoảng mở $I_1, I_2, \dots$ phủ $A$ với tổng độ dài nhỏ hơn $\delta$ (@def:omeas-lebesgue-outer). Với mỗi $k$, $I_1 \cup \dots \cup I_k$ là một hợp rời nhau của các khoảng mở $(c_j, d_j)$ có tổng độ dài nhỏ hơn $\delta$. Cắt chúng lại vào $[a, b]$ không làm thay đổi các độ tăng $G(d_j) - G(c_j)$, nên $\mu_G(I_1 \cup \dots \cup I_k) < \varepsilon$. Khi $k \to \infty$, $\mu_G(A) \le \varepsilon$. Vậy $\mu_G \ll m$, và @thm:radn-radon-nikodym cho $g \ge 0$ với $\mu_G = g \cdot m$. Khi đó $G(x) - G(a) = \mu_G((a, x]) = \int_a^x g$, với $\int_a^b g = G(b) - G(a)$.
+Cho $G$ tăng và liên tục tuyệt đối trên $[a, b]$. Đặt $G = G(a)$ bên trái $a$ và $G = G(b)$ bên phải $b$, và cho $\mu_G$ là độ đo Lebesgue-Stieltjes của nó (@thm:omeas-stieltjes). Vì $G$ liên tục, $\mu_G((s, t)) = G(t) - G(s)$. Cho $m(A) = 0$, và lấy $\delta$ ứng với $\varepsilon$. Có các khoảng mở $I_1, I_2, \dots$ phủ $A$ với tổng độ dài nhỏ hơn $\delta$ (@def:omeas-lebesgue-outer). Với mỗi $k$, $I_1 \cup \dots \cup I_k$ là một hợp rời nhau của các khoảng mở $(c_j, d_j)$ có tổng độ dài nhỏ hơn $\delta$. Thu hẹp chúng vào $[a, b]$ không làm thay đổi các độ tăng $G(d_j) - G(c_j)$, nên $\mu_G(I_1 \cup \dots \cup I_k) < \varepsilon$. Khi $k \to \infty$, $\mu_G(A) \le \varepsilon$. Vậy $\mu_G \ll m$, và @thm:radn-radon-nikodym cho $g \ge 0$ với $\mu_G = g \cdot m$. Khi đó $G(x) - G(a) = \mu_G((a, x]) = \int_a^x g$, với $\int_a^b g = G(b) - G(a)$.
 
 Áp dụng điều này cho $F_+$ và $F_-$, với các mật độ $g_+$ và $g_-$. Khi đó $F(x) = F(a) + \int_a^x f$ với $f = g_+ - g_- \in L^1[a, b]$. Theo phần 1, $F' = f$ hầu khắp nơi, và @eq:ldiff-ftc được suy ra.
 :::

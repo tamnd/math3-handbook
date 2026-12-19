@@ -71,7 +71,7 @@ Vitali [@vitali1908] chứng minh một định lý phủ cho một phủ Vitali
 :::
 
 ::: exercise exr:ldiff-compute {level=2 compute=true}
-Với gói Go `maximal`, gói cài đặt @alg:ldiff-maximal, lấy dãy `Sparse(1000, 0.01, 1)` gồm các số không và số một. Đếm các điểm có $Ma > \alpha$ với $\alpha = 0.05$, $0.1$, $0.25$ và $0.5$. So sánh các số đếm được với cận rời rạc $\frac{3}{\alpha} \sum_j \lvert a_j \rvert$.
+Với gói Go `maximal`, gói này cài đặt @alg:ldiff-maximal, lấy dãy `Sparse(1000, 0.01, 1)` gồm các số không và số một. Đếm các điểm có $Ma > \alpha$ với $\alpha = 0.05$, $0.1$, $0.25$ và $0.5$. So sánh các kết quả đếm với cận rời rạc $\frac{3}{\alpha} \sum_j \lvert a_j \rvert$.
 :::
 
 ::: exercise exr:ldiff-lean {level=2 lean=true}

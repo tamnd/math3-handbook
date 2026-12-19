@@ -130,11 +130,11 @@ nên $V_a^b(F) \le \int_a^b |F'|$. Chứng minh của @thm:ldiff-ftc cho thấy 
 ::: solution exr:ldiff-hardylittlewood1930
 Cho $G(x) = \int_0^x |f| - \alpha x$, một hàm liên tục, với tích phân lấy có dấu khi $x < 0$. Một điểm $x$ có $M^+ f(x) > \alpha$ khi và chỉ khi $G(y) > G(x)$ với một $y > x$ nào đó. Cho $O$ là tập các điểm này. Nó mở, vì $G$ liên tục.
 
-Khi $x \to \infty$, $G(x) \le \lVert f \rVert_1 - \alpha x \to -\infty$, và khi $x \to -\infty$, $G(x) \ge \alpha |x| - \lVert f \rVert_1 \to \infty$. Cho $(a, b)$ là một phần liên thông lớn nhất có thể của $O$. Nếu $b = \infty$, lấy $x > a$ và một điểm $z \ge x$ tại đó $G$ lớn nhất trên $[x, \infty)$. Khi đó $z \in O$, điều này không thể xảy ra. Vậy $b$ hữu hạn và $b \notin O$, tức là $G(y) \le G(b)$ với mọi $y > b$.
+Khi $x \to \infty$, $G(x) \le \lVert f \rVert_1 - \alpha x \to -\infty$, và khi $x \to -\infty$, $G(x) \ge \alpha |x| - \lVert f \rVert_1 \to \infty$. Cho $(a, b)$ là một thành phần liên thông của $O$. Nếu $b = \infty$, lấy $x > a$ và một điểm $z \ge x$ tại đó $G$ lớn nhất trên $[x, \infty)$. Khi đó $z \in O$, điều này không thể xảy ra. Vậy $b$ hữu hạn và $b \notin O$, tức là $G(y) \le G(b)$ với mọi $y > b$.
 
 Đây là bổ đề mặt trời mọc: $G \le G(b)$ trên $(a, b)$. Giả sử $G(x) > G(b)$ với một $x \in (a, b)$ nào đó, và cho $z$ là một điểm tại đó $G$ lớn nhất trên $[x, b]$. Khi đó $z < b$ và $z \in O$, nên có $y > z$ với $G(y) > G(z) \ge G(x) > G(b)$. Khi đó $y > b$, điều này không thể xảy ra.
 
-Vì $G \to \infty$ tại $-\infty$, $a$ hữu hạn. Khi đó $a \notin O$ cho $G(b) \le G(a)$, và tính liên tục cho $G(a) \le G(b)$. Vậy $G(a) = G(b)$, tức là $\int_a^b |f| = \alpha (b - a)$. Cộng trên các phần rời nhau $(a_k, b_k)$ của $O$,
+Vì $G \to \infty$ tại $-\infty$, $a$ hữu hạn. Khi đó $a \notin O$ cho $G(b) \le G(a)$, và tính liên tục cho $G(a) \le G(b)$. Vậy $G(a) = G(b)$, tức là $\int_a^b |f| = \alpha (b - a)$. Cộng trên các thành phần rời nhau $(a_k, b_k)$ của $O$,
 $$ m\{ M^+ f > \alpha \} = \sum_k (b_k - a_k) = \frac{1}{\alpha} \sum_k \int_{a_k}^{b_k} |f| \le \frac{1}{\alpha} \lVert f \rVert_1 . $$
 :::
 
@@ -147,7 +147,7 @@ và vế phải dần tới $0$ khi $j \to \infty$.
 :::
 
 ::: solution exr:ldiff-compute
-Dãy có $13$ số một, nên $\sum_j |a_j| = 13$, và không có hai số một nào kề nhau. Các số đếm được là:
+Dãy có $13$ số một, nên $\sum_j |a_j| = 13$, và không có hai số một nào kề nhau. Kết quả đếm là:
 
 | $\alpha$ | $\#\{ Ma > \alpha \}$ | $\frac{3}{\alpha} \sum_j \lvert a_j \rvert$ |
 | --- | --- | --- |

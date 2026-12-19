@@ -24,7 +24,7 @@ $$ \Big| \frac{1}{m(E_k)} \int_{E_k} f \, dm - f(x) \Big| \le \frac{1}{\kappa \,
 và vế phải dần tới $0$ theo @eq:ldiff-lebesgue-point.
 :::
 
-Trên $\mathbb{R}$ các khoảng $(x, x + h_k]$ và $(x - h_k, x]$ với $h_k \to 0$ co lại đều về $x$, với $r_k = 2h_k$ và $\kappa = \frac14$. Các khoảng nhị phân cũng vậy: với mỗi $k$, $x$ nằm trong một khoảng $I_k = (j 2^{-k}, (j + 1) 2^{-k}]$, và $I_k \subseteq B(x, 2^{1-k})$ với $m(I_k) = \frac14 m(B(x, 2^{1-k}))$. Với $\nu = g \cdot m$ trong đó $g$ khả tích trên $[0, 1]$, các tỉ số nhị phân $\nu(I_k) / m(I_k)$ của @fig:radn-ratios do đó dần tới $g(x)$ tại mỗi điểm Lebesgue của $g$, nên hầu khắp nơi. Đây là lời hứa của @sec:radn-theorem.
+Trên $\mathbb{R}$ các khoảng $(x, x + h_k]$ và $(x - h_k, x]$ với $h_k \to 0$ co lại đều về $x$, với $r_k = 2h_k$ và $\kappa = \frac14$. Các khoảng nhị phân cũng vậy: với mỗi $k$, $x$ nằm trong một khoảng $I_k = (j 2^{-k}, (j + 1) 2^{-k}]$, và $I_k \subseteq B(x, 2^{1-k})$ với $m(I_k) = \frac14 m(B(x, 2^{1-k}))$. Với $\nu = g \cdot m$ trong đó $g$ khả tích trên $[0, 1]$, các tỉ số nhị phân $\nu(I_k) / m(I_k)$ của @fig:radn-ratios do đó dần tới $g(x)$ tại mỗi điểm Lebesgue của $g$, nên hầu khắp nơi. Đây là điều đã hứa ở @sec:radn-theorem.
 
 Trong $\mathbb{R}^2$, các hình vuông $[0, h]^2$ co lại đều về góc $0$ khi $h \to 0$. Các hình chữ nhật mảnh thì không, như @fig:ldiff-nicely cho thấy. Điều kiện $m(E_k) \ge \kappa \, m(B(x, r_k))$ giữ cho các tập không mảnh hơn hình cầu quá nhiều.
 
