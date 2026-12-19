@@ -1,0 +1,11 @@
+key: post1946
+type: article
+authors: [Emil L. Post]
+title: A variant of a recursively unsolvable problem
+journal: Bulletin of the American Mathematical Society
+volume: 52
+year: 1946
+pages: 264-268
+doi: 10.1090/S0002-9904-1946-08555-9
+open: true
+note: Introduces the correspondence problem with dominoes and proves it unsolvable by a reduction from the word problem of normal systems.

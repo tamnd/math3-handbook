@@ -1,0 +1,11 @@
+key: post1947
+type: article
+authors: [Emil L. Post]
+title: Recursive unsolvability of a problem of Thue
+journal: Journal of Symbolic Logic
+volume: 12
+year: 1947
+pages: 1-11
+doi: 10.2307/2267170
+open: false
+note: Proves that the word problem for semigroups is unsolvable, by a Thue system built from a Turing machine. The argument that a shortest chain has no backward step is his.

@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-rice-reduction.py in Vietnamese.
+'yes': 'có'
+'no': 'không'
+'$\text{decider for } A$': '$\text{bộ quyết định cho } A$'
+'$\text{decider for } B$': '$\text{bộ quyết định cho } B$'

@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-rice-rice.py in Vietnamese.
+'$\text{run } P_x \text{ on } x$': '$\text{chạy } P_x \text{ trên } x$'
+'$\text{run } P_a \text{ on } y$': '$\text{chạy } P_a \text{ trên } y$'
+'$\text{halts}$': '$\text{dừng}$'
+'$\text{runs forever if } x \notin K$': '$\text{chạy mãi nếu } x \notin K$'
+'$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ so } h(x) \in A$': '$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ nên } h(x) \in A$'
+'$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ so } h(x) \notin A$': '$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ nên } h(x) \notin A$'

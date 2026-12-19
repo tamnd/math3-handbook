@@ -1,0 +1,11 @@
+key: rice1953
+type: article
+authors: [Henry Gordon Rice]
+title: Classes of recursively enumerable sets and their decision problems
+journal: Transactions of the American Mathematical Society
+volume: 74
+year: 1953
+pages: 358-366
+doi: 10.1090/S0002-9947-1953-0053041-6
+open: true
+note: Proves that every nontrivial property of the computed function, or of the set a program lists, is undecidable.
