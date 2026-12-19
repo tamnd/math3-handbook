@@ -1708,54 +1708,70 @@
 - id: givens-rotation
   term:
     en: Givens rotation
+    vi: phép quay Givens
   forms:
     en: [Givens rotations]
+    vi: [các phép quay Givens]
   home: C3/04-qr-least-squares/03-qrl-givens
   prerequisites: [orthogonal-matrix, qr-factorization]
 - id: wy-representation
   term:
     en: WY representation
+    vi: biểu diễn WY
   home: C3/04-qr-least-squares/02-qrl-householder
   prerequisites: [householder-reflection]
 - id: classical-gram-schmidt
   term:
     en: classical Gram-Schmidt
+    vi: Gram-Schmidt cổ điển
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [gram-schmidt]
 - id: modified-gram-schmidt
   term:
     en: modified Gram-Schmidt
+    vi: Gram-Schmidt cải biên
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [gram-schmidt]
 - id: loss-of-orthogonality
   term:
     en: loss of orthogonality
+    vi: sự mất tính trực giao
+  forms:
+    en: []
+    vi: [mất tính trực giao]
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [orthogonal-matrix, condition-number]
 - id: column-pivoting
   term:
     en: column pivoting
+    vi: chọn trụ theo cột
   home: C3/04-qr-least-squares/07-qrl-pivoting
   prerequisites: [qr-factorization, householder-reflection]
 - id: rank-revealing-qr
   term:
     en: rank-revealing QR factorization
+    vi: phân tích QR làm lộ hạng
   forms:
     en: [rank-revealing QR factorizations]
+    vi: [các phân tích QR làm lộ hạng]
   home: C3/04-qr-least-squares/07-qrl-pivoting
   prerequisites: [column-pivoting]
 - id: augmented-system
   term:
     en: augmented system
+    vi: hệ mở rộng
   forms:
     en: [augmented systems]
+    vi: [các hệ mở rộng]
   home: C3/04-qr-least-squares/06-qrl-ls-condition
   prerequisites: [least-squares-solution, normal-equations]
 - id: kahan-matrix
   term:
     en: Kahan matrix
+    vi: ma trận Kahan
   forms:
     en: [Kahan matrices]
+    vi: [các ma trận Kahan]
   home: C3/04-qr-least-squares/07-qrl-pivoting
   prerequisites: [column-pivoting]
 # Chapter 2 Convex functions

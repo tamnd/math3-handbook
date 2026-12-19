@@ -1,7 +1,7 @@
 ---
 title: Tinh chỉnh lặp trong độ chính xác hỗn hợp
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/07-luc-refinement.md
-source_hash: "f2e070dc"
+source_hash: "25d05773"
 translator: agent
 reviewed_by: ""
 ---

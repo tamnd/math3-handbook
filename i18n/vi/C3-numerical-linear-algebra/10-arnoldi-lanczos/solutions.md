@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/solutions.md
-source_hash: "ef4e342b"
+source_hash: "2b63e708"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:arn-opening
-1. Mỗi phép nhân tốn khoảng $2 \cdot 49{,}600$ flop, nên 30 phép nhân tốn $2{,}976{,}000$ flop, khoảng $3 \cdot 10^{6}$. Con số này nhỏ hơn $1.3 \cdot 10^{12}$ khoảng $4.5 \cdot 10^{5}$ lần.
+1. Mỗi phép nhân tốn khoảng $2 \cdot 49{,}600$ flop, nên 30 phép nhân tốn $2{,}976{,}000$ flop, khoảng $3 \cdot 10^{6}$. Con số này nhỏ hơn $1.3 \cdot 10^{12}$ khoảng $4.4 \cdot 10^{5}$ lần.
 2. Theo @thm:man-courant-fischer, $\lambda_{\max}$ là giá trị lớn nhất của $x^{\mathsf T} A x / x^{\mathsf T} x$ trên $x \ne 0$.
 3. Thương Rayleigh tốt nhất trên $\mathcal{K}_{30}$ là một giá trị lớn nhất trên một tập chứa $x_{29}$.
 :::

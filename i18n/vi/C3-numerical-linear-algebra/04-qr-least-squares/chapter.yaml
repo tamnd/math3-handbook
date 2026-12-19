@@ -1,0 +1,9 @@
+title: Phân tích QR và bình phương tối thiểu
+budget: 30
+concepts: [givens-rotation, wy-representation, classical-gram-schmidt, modified-gram-schmidt, loss-of-orthogonality, column-pivoting, rank-revealing-qr, augmented-system, kahan-matrix]
+figures: [c3-qrl-orthogonality, c3-qrl-reflection, c3-qrl-householder-steps, c3-qrl-ls-geometry, c3-qrl-ls-sensitivity, c3-qrl-kahan]
+sources: [higham2002, golubvanloan2013, trefethenbau1997, bjorck1996, schmidt1907, householder1958, givens1958, golub1965b, businger1965, bjorck1967, bjorckpaige1992, wedin1973, bischofvanloan1987, schreibervanloan1989, giraud2005, giraud2005b, kahan1966, lauchli1961, chan1987, gu1996]
+source: content/C3-numerical-linear-algebra/04-qr-least-squares/chapter.yaml
+source_hash: "5be0e39d"
+translator: agent
+reviewed_by: ""
