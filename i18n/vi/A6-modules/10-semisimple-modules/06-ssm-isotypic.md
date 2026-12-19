@@ -1,7 +1,7 @@
 ---
 title: Thành phần đẳng hình và đế
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
-source_hash: "77cb02ba"
+source_hash: "00eecf73"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia h
 :::
 
 ::: proof
-Một môđun con đơn của $\mathbb{Z}/n$ là một nhóm con có cấp nguyên tố $p$, với $p \mid n$. Nhóm cyclic $\mathbb{Z}/n$ có đúng một nhóm con với mỗi cấp chia hết $n$, và nhóm con cấp $p$ được sinh bởi $n/p$. Vậy đế là nhóm con sinh bởi các $n/p$ với $p \mid n$, và nhóm con này được sinh bởi ƯCLN của chúng. Nếu $q^e$ là lũy thừa đúng của số nguyên tố $q$ trong $n$, thì $q^{e-1}$ là lũy thừa nhỏ nhất của $q$ xuất hiện trong các $n/p$. Vậy ƯCLN là $n/r$, và nhóm con nó sinh ra có cấp $r$. Nhóm con đó là toàn bộ $\mathbb{Z}/n$ khi và chỉ khi $r = n$. Chứng minh cho $k[x]/(f)$ cũng như vậy, với các môđun con $(g)/(f)$ cho các ước monic $g$ của $f$, và $\dim k[x]/(p) = \deg p$ thay cho cấp.
+Một môđun con đơn của $\mathbb{Z}/n$ là một nhóm con có cấp nguyên tố $p$, với $p \mid n$. Nhóm cyclic $\mathbb{Z}/n$ có đúng một nhóm con với mỗi cấp chia hết $n$, và nhóm con cấp $p$ được sinh bởi $n/p$. Vậy đế là nhóm con sinh bởi các $n/p$ với $p \mid n$, và nhóm con này được sinh bởi ƯCLN của chúng. Nếu $q^e$ là lũy thừa đúng của số nguyên tố $q$ trong $n$, thì $q^{e-1}$ là lũy thừa nhỏ nhất của $q$ xuất hiện trong các $n/p$. Vậy ƯCLN là $n/r$, và nhóm con nó sinh ra có cấp $r$. Nhóm con đó là toàn bộ $\mathbb{Z}/n$ khi và chỉ khi $r = n$. Chứng minh cho $k[x]/(f)$ cũng như vậy, với các môđun con $(g)/(f)$ cho các ước monic $g$ của $f$, và $\dim k[x]/(h) = \deg h$ với một đa thức monic bất khả quy $h$ thay cho cấp.
 :::
 
 Với $n = 72 = 2^3 \cdot 3^2$, ta được $r = 6$, và $\operatorname{soc}(\mathbb{Z}/72)$ là nhóm con sinh bởi $12$, có cấp $6$ (@fig:ssm-socle). Hai môđun con đơn của nó được sinh bởi $36$ và bởi $24$, có cấp $2$ và $3$. Với $f = x^n$, ta được $r = x$, và đế của $k[x]/(x^n)$ là đường thẳng sinh bởi $x^{n-1}$. Theo ngôn ngữ toán tử, đó là hạt nhân của khối Jordan lũy linh, một đường thẳng, trong khi môđun có số chiều $n$.
