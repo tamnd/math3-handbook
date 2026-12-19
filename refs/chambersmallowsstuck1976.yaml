@@ -1,0 +1,10 @@
+key: chambersmallowsstuck1976
+type: article
+authors: [John M. Chambers, Colin L. Mallows, Bat W. Stuck]
+title: A method for simulating stable random variables
+journal: Journal of the American Statistical Association
+volume: 71
+pages: 340-344
+year: 1976
+doi: 10.1080/01621459.1976.10480344
+note: Gives a formula that turns a uniform angle and an exponential variable into a value of a stable law.

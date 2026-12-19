@@ -70,7 +70,7 @@ We call this result **Bochner's theorem**, and we prove only the first direction
 ::: proof
 Let $g = \varphi_X$. By @lem:chf-complex-exp, $e^{i(t_j - t_k)X} z_j \overline{z_k} = \big(z_j e^{it_j X}\big) \overline{\big(z_k e^{it_k X}\big)}$. Summing over $j$ and $k$ and taking the mean,
 $$ \sum_{j, k} \varphi_X(t_j - t_k) \, z_j \overline{z_k} = \mathbb{E}\Big[ \Big\lvert \sum_{j} z_j e^{it_j X} \Big\rvert^2 \Big] \ge 0 . $$
-The continuity and $g(0) = 1$ are parts 1 and 3 of @prop:chf-basic.
+The continuity and $g(0) = 1$ are parts 3 and 1 of @prop:chf-basic.
 :::
 
 Positive definiteness is hard to check by hand. Pólya gave a simple condition that covers many even functions, and its main step is the next proposition.

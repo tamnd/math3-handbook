@@ -1,0 +1,10 @@
+key: feller1936
+type: article
+authors: [William Feller]
+title: Über den zentralen Grenzwertsatz der Wahrscheinlichkeitsrechnung
+journal: Mathematische Zeitschrift
+volume: 40
+pages: 521-559
+year: 1936
+doi: 10.1007/BF01218878
+note: In German. Proves that Lindeberg's condition is also necessary for the central limit theorem when each summand is small compared with the whole sum.

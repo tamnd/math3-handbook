@@ -1,0 +1,5 @@
+title: The Lindeberg-Feller theorem and its relatives
+budget: 30
+concepts: [triangular-array, lindeberg-condition, lyapunov-condition, lindeberg-feller-theorem, gaussian-random-vector, berry-esseen-theorem, stable-law, domain-of-attraction, infinitely-divisible-law]
+figures: [p3-lind-opening, p3-lind-array, p3-lind-condition, p3-lind-replacement, p3-lind-failure, p3-lind-gaussian-vector, p3-lind-multinomial, p3-lind-berry-esseen, p3-lind-stable, p3-lind-pareto]
+sources: [lyapunov1901, lindeberg1922, feller1936, levy1925, pearson1900, berry1941, esseen1942, shevtsova2011, chambersmallowsstuck1976, gnedenkokolmogorov1954, feller1971, durrett2019, billingsley1995, mathlib2026]
