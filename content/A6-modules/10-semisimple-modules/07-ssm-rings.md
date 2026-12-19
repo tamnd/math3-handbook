@@ -62,7 +62,7 @@ Let $R = \mathbb{F}_2[C_3]$ with $C_3 = \langle g \rangle$. By @thm:ssm-cyclic-g
 $$ R = Re \oplus Rf , \qquad Re = \{0, e\} \cong \mathbb{F}_2 , \qquad Rf = \{0, f, 1 + g, 1 + g^2\} \cong \mathbb{F}_4 . $$
 On $Re$ the element $g$ acts as $1$. On $Rf$ it acts as an element of order $3$ in the field $\mathbb{F}_4$, with unit $f$. These are the two simple $R$-modules, by @cor:ssm-ring-finite.
 
-Now let $C_3$ permute the coordinates of $V = \mathbb{F}_2^3$ in a cycle. By @thm:ssm-ring-modules, $V$ is semisimple. Indeed $V = eV \oplus fV$, where $eV$ is the line of $(1, 1, 1)$ and $fV$ is the plane of the vectors with coordinate sum $0$. They meet in $0$, since $1 + 1 + 1 = 1$ in $\mathbb{F}_2$. Over $\mathbb{F}_3$ the same module is not semisimple: there $1 + 1 + 1 = 0$, so the line of $(1, 1, 1)$ lies in the plane of sum $0$, and it has no invariant complement.
+Now let $C_3$ permute the coordinates of $V = \mathbb{F}_2^3$ in a cycle. By @thm:ssm-ring-modules, $V$ is semisimple. Indeed $V = eV \oplus fV$, where $eV$ is the line of $(1, 1, 1)$ and $fV$ is the plane of the vectors with coordinate sum $0$. They meet in $0$, since $1 + 1 + 1 = 1$ in $\mathbb{F}_2$. Over $\mathbb{F}_3$ the same module is not semisimple: there $1 + 1 + 1 = 0$, so the line of $(1, 1, 1)$ lies in the plane of sum $0$. Here $V \cong \mathbb{F}_3[x]/((x - 1)^3)$, since $x^3 - 1 = (x - 1)^3$ over $\mathbb{F}_3$. Its submodules form a chain, as in the proof of @thm:ssm-operator, so the line has no complement.
 :::
 
 ::: check chk:ssm-rings

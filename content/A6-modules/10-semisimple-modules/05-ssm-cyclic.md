@@ -35,8 +35,8 @@ The six roots of $x^6 - 1$ on the unit circle, grouped by their order $d$. The r
 :::
 
 Over $\mathbb{C}$ the polynomial $x^n - 1$ has $n$ distinct roots $\zeta^j$, with $\zeta = e^{2\pi i/n}$. So $\mathbb{C}[C_n] \cong \mathbb{C}^n$, and the simple modules are the lines on which $g$ acts as $\zeta^j$. The lines can be written down. For $0 \leq j < n$ let
-$$ e_j = \frac{1}{n} \sum_{k=0}^{n-1} \zeta^{-jk} g^k . $$ {#eq:ssm-fourier}
-A shift of the index $k$ gives $g e_j = \zeta^j e_j$. So $g^k e_l = \zeta^{lk} e_l$, and $e_j e_l = \frac{1}{n} \sum_k \zeta^{(l - j)k} e_l = \delta_{jl} e_l$. The sum $\sum_j \zeta^{-jk}$ is $n$ for $k = 0$ and $0$ otherwise, so $\sum_j e_j = 1$. So $\mathbb{C}[C_n] = \bigoplus_j \mathbb{C} e_j$, and the coordinates of an element in the basis $e_j$ are its discrete Fourier transform. For $n = 2$ the two idempotents are $(1 + g)/2$ and $(1 - g)/2$. Over $\mathbb{F}_p$ with $p \nmid n$, A4 found the factors: $\Phi_d$ splits into $\varphi(d)/e$ irreducible factors of degree $e$, the order of $p$ modulo $d$ (@prop:irrt-cyclotomic-mod-q). For example, $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ over $\mathbb{F}_2$, so $\mathbb{F}_2[C_7] \cong \mathbb{F}_2 \times \mathbb{F}_8 \times \mathbb{F}_8$.
+$$ e_j = \frac{1}{n} \sum_{t=0}^{n-1} \zeta^{-jt} g^t . $$ {#eq:ssm-fourier}
+A shift of the index $t$ gives $g e_j = \zeta^j e_j$. So $g^t e_l = \zeta^{lt} e_l$, and $e_j e_l = \frac{1}{n} \sum_t \zeta^{(l - j)t} e_l = \delta_{jl} e_l$. The sum $\sum_j \zeta^{-jt}$ is $n$ for $t = 0$ and $0$ otherwise, so $\sum_j e_j = 1$. So $\mathbb{C}[C_n] = \bigoplus_j \mathbb{C} e_j$, and the coordinates of an element in the basis $e_j$ are its discrete Fourier transform. For $n = 2$ the two idempotents are $(1 + g)/2$ and $(1 - g)/2$. Over $\mathbb{F}_p$ with $p \nmid n$, A4 found the factors: $\Phi_d$ splits into $\varphi(d)/e$ irreducible factors of degree $e$, the order of $p$ modulo $d$ (@prop:irrt-cyclotomic-mod-q). For example, $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ over $\mathbb{F}_2$, so $\mathbb{F}_2[C_7] \cong \mathbb{F}_2 \times \mathbb{F}_8 \times \mathbb{F}_8$.
 
 ::: algorithm alg:ssm-cyclic (The simple summands of a cyclic group algebra)
 Input: $n \geq 1$, and $p = 0$ for the field $\mathbb{Q}$ or a prime $p$ for $\mathbb{F}_p$. Output: the dimensions of the simple summands of $k[C_n]$, or "not semisimple".
@@ -79,13 +79,13 @@ The ring $\mathbb{F}_2[C_2] = \{0, 1, g, 1 + g\}$ has exactly three submodules a
 A submodule that contains $1$ or $g$ contains $g \cdot g = 1$, so it is the whole ring. So a proper submodule lies in $\{0, 1 + g\}$, and $L$ is a submodule, since $g(1 + g) = g + 1$. A complement of $L$ would be a submodule $N$ with $N \cap L = 0$ and $N \neq 0$, and there is none.
 :::
 
-In the language of the theorem, $x^2 - 1 = (x + 1)^2$ over $\mathbb{F}_2$, and $\mathbb{F}_2[C_2] \cong \mathbb{F}_2[x]/((x + 1)^2)$. The action of $g$ on the basis $1, g$ is the matrix $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$, with the only invariant line spanned by $1 + g$ (@fig:ssm-not-semisimple). This is the Jordan block of @ex:ssm-jordan in characteristic $2$.
+In the language of the theorem, $x^2 - 1 = (x + 1)^2$ over $\mathbb{F}_2$, and $\mathbb{F}_2[C_2] \cong \mathbb{F}_2[x]/((x + 1)^2)$. The action of $g$ on the basis $1, g$ is the matrix $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$, with the only invariant line spanned by $1 + g$ (@fig:ssm-not-semisimple). It is similar to the Jordan block $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$, since $g$ acts with $(g - 1)^2 = 0$ and $g \neq 1$.
 
 ::: figure fig:ssm-not-semisimple {fig=a6-ssm-not-semisimple width=0.8}
 Left: the four elements of $\mathbb{F}_2[C_2]$. Multiplication by $g$ swaps $1$ and $g$, and it fixes $0$ and $1 + g$. Right: the three submodules, a chain. The middle one, $L = \{0, 1 + g\}$, is simple, and it has no complement.
 :::
 
-For any finite group $G$, Maschke's theorem says that $k[G]$ is semisimple when $\operatorname{char} k$ does not divide $|G|$ [@maschke1898]. Part 1 of @thm:ssm-cyclic-group is the case of a cyclic group, together with the converse. A8 proves the theorem for each finite group, and @exr:ssm-maschke1898 gives the main step.
+For any finite group $G$, Maschke's theorem says that $k[G]$ is semisimple when $\operatorname{char} k$ does not divide $|G|$ [@maschke1899]. Part 1 of @thm:ssm-cyclic-group is the case of a cyclic group, together with the converse. A8 proves the theorem for each finite group, and @exr:ssm-maschke1899 gives the main step.
 
 ::: check chk:ssm-cyclic
 1. Write $\mathbb{C}[C_3]$ and $\mathbb{Q}[C_3]$ as products of fields.

@@ -158,4 +158,21 @@ func TestCyclicCompanion(t *testing.T) {
 			t.Errorf("the companion matrix of x^%d - 1 is not semisimple", n)
 		}
 	}
+	// A = diag(C, C) with C the cyclic shift of Q^n, so A^n = I, and N has
+	// the block I above the diagonal. Then N commutes with A, N^2 = 0, and
+	// the minimal polynomial of A + N is (x^n - 1)^2.
+	for n := 1; n <= 5; n++ {
+		a := make([][]int64, 2*n)
+		for i := range a {
+			a[i] = make([]int64, 2*n)
+		}
+		for i := 0; i < n; i++ {
+			a[(i+1)%n][i] = 1     // the shift in the first block
+			a[n+(i+1)%n][n+i] = 1 // the shift in the second block
+			a[i][n+i] = 1         // the block N
+		}
+		if _, _, ok := Test(canonical.FromInts(a)); ok {
+			t.Errorf("A + N for n = %d passes the test", n)
+		}
+	}
 }

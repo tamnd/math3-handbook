@@ -15,12 +15,21 @@ def det(u, v):
     return u[0] * v[1] - u[1] * v[0]
 
 
-assert det(DIR["N"], DIR["S_1"]) != 0
-assert Fraction(det(DIR["N"], DIR["S_1"])) == -2
+def coords(v, u, w):
+    """The a, b with v = a u + b w, by Cramer's rule."""
+    d = Fraction(det(u, w))
+    return det(v, w) / d, det(u, v) / d
+
+
+assert det(DIR["N"], DIR["S_1"]) == -2  # N meets S_1 in 0, and they span the plane
+for name in ("S_2", "S_3"):
+    a, b = coords(DIR[name], DIR["N"], DIR["S_1"])
+    v = DIR[name]
+    assert (a * DIR["N"][0] + b * DIR["S_1"][0], a * DIR["N"][1] + b * DIR["S_1"][1]) == v  # lies in N + S_1
 
 ALT = ("Three copies of a plane with lines through the origin. Left: a line N in ink and three lines S 1, S 2 and S 3 "
        "in grey. Middle: N and S 1, which meet only at 0, with S 1 in the accent colour and the plane shaded, since "
-       "N plus S 1 is the whole plane. Right: the same, with S 2 and S 3 dashed inside the shaded plane.")
+       "N plus S 1 is the whole plane. S 2 and S 3 stay in the middle panel as unlabelled grey lines. Right: the same, with S 2 and S 3 dashed inside the shaded plane.")
 
 R = 1.0
 

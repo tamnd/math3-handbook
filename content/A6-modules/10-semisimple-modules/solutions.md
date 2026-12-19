@@ -49,7 +49,9 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:ssm-z12
-$\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$. It is not semisimple, since $\mathbb{Z}/4$ is not. The socle is $(2)$, by @prop:ssm-socle-zn. A complement of $(6)$ has order $6$, and the only subgroup of order $6$ is $(2)$, which contains $(6)$.
+1. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$. The group $\mathbb{Z}/4$ has a unique minimal subgroup, $(2)$. Two summands other than $0$ would both contain it, so they would not meet in $0$.
+2. It is not semisimple, since $\mathbb{Z}/4$ is not. The socle is $(2)$, by @prop:ssm-socle-zn. A complement of $(6)$ has order $6$, and the only subgroup of order $6$ is $(2)$, which contains $(6)$.
+3. They are $\mathbb{Z}/12$ modulo its maximal ideals $(2)$ and $(3)$ (@prop:ssm-simple-cyclic), so $\mathbb{Z}/2$ and $\mathbb{Z}/3$.
 :::
 
 ::: solution exr:ssm-char2
@@ -79,7 +81,7 @@ $\operatorname{soc}(\mathbb{Z}/36) = (6) = (18) \oplus (12)$, with components of
 :::
 
 ::: solution exr:ssm-f2-dim3
-A semisimple module is a sum of $\mathbb{F}_2[x]/(p)$ with $p$ irreducible, and the summands are unique up to isomorphism (@thm:flen-krull-schmidt). The irreducible $p$ of degree at most $3$ are $x$, $x + 1$, $x^2 + x + 1$, $x^3 + x + 1$ and $x^3 + x^2 + 1$. The degrees add to $3$ in $4 + 2 + 2 = 8$ ways:
+A semisimple module is a sum of $\mathbb{F}_2[x]/(p)$ with $p$ irreducible, and the summands are unique up to isomorphism (@thm:flen-krull-schmidt). The irreducible $p$ of degree at most $3$ are $x$, $x + 1$, $x^2 + x + 1$, $x^3 + x + 1$ and $x^3 + x^2 + 1$. There are $3$ patterns of degrees, $1 + 1 + 1$, $1 + 2$ and $3$, and they give $4 + 2 + 2 = 8$ choices of polynomials:
 
 1. three of degree $1$: $\operatorname{diag}(0,0,0)$, $\operatorname{diag}(0,0,1)$, $\operatorname{diag}(0,1,1)$, $\operatorname{diag}(1,1,1)$;
 2. one of degree $1$ and one of degree $2$: $\operatorname{diag}(0, C)$ and $\operatorname{diag}(1, C)$, with $C$ the companion matrix of $x^2 + x + 1$;
@@ -94,11 +96,17 @@ A semisimple module is a sum of $\mathbb{F}_2[x]/(p)$ with $p$ irreducible, and 
 
 ::: solution exr:ssm-submodules-count
 1. The submodules are the subspaces over $\mathbb{F}_p$: $0$, the whole module, and $(p^2 - 1)/(p - 1) = p + 1$ lines.
-2. $\mathbb{Q}[C_6] \cong S_1 \oplus S_2 \oplus S_3 \oplus S_4$ with four simple summands, no two isomorphic, since their annihilators $(\Phi_d)$ differ. By @prop:ssm-isotypic, a submodule $N$ is the sum of its isotypic components, and each lies in some $S_i$. So $N$ is the sum of a set of the $S_i$, which gives $2^4 = 16$. The ring is commutative, so each submodule is an ideal.
+2. $\mathbb{Q}[C_6] \cong S_1 \oplus S_2 \oplus S_3 \oplus S_4$ with four simple summands, no two isomorphic, since their annihilators $(\Phi_d)$ differ. A submodule $N$ is semisimple by @prop:ssm-sub-quotient. By @prop:ssm-isotypic, $N$ is the sum of its isotypic components, and each $N_S$ lies in the $S$-component of $\mathbb{Q}[C_6]$, which is one $S_i$. Since $S_i$ is simple, $N_S$ is $0$ or $S_i$. So $N$ is the sum of a set of the $S_i$, which gives $2^4 = 16$. The ring is commutative, so each submodule is an ideal.
 :::
 
-::: solution exr:ssm-matrix-commutant
-The module $V_A$ is the sum of the eigenspaces $V_i$, of dimension $n_i$. Each $V_i$ is isotypic, of type $S_i = k[x]/(x - \lambda_i)$, and $\operatorname{End}(S_i) = k$. The matrices that commute with $A$ are the $k[x]$-linear maps of $V_A$, and @thm:ssm-end-isotypic gives $M_{n_1}(k) \times \dots \times M_{n_r}(k)$. The dimension is $n_1^2 + \dots + n_r^2$.
+::: solution exr:ssm-multiplicities
+$M \cong (\mathbb{Z}/2)^2 \oplus (\mathbb{Z}/3)^2 \oplus (\mathbb{Z}/5)^2$, since $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ and so on. The isotypic components are the subgroups of elements of order dividing $2$, $3$ and $5$, each of multiplicity $2$. The $v$ with $2v = 0$ are $(3a, 5b, 0)$, four elements, which is $(\mathbb{Z}/2)^2$, of dimension $2$ over $\mathbb{F}_2$. By @thm:ssm-end-isotypic, $\operatorname{End}(M) \cong M_2(\mathbb{F}_2) \times M_2(\mathbb{F}_3) \times M_2(\mathbb{F}_5)$, of order $2^4 \cdot 3^4 \cdot 5^4 = 810000$.
+:::
+
+::: solution exr:ssm-real-blocks
+1. $A = \operatorname{diag}(J, J, 1)$ with $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$.
+2. $S_1$ and $S_2$ are simple and not isomorphic, $\operatorname{End}(S_1) \cong \mathbb{C}$ by @sec:ssm-schur, and $\operatorname{End}(S_2) = \mathbb{R}$. So @thm:ssm-end-isotypic gives $M_2(\mathbb{C}) \times \mathbb{R}$, of real dimension $8 + 1 = 9$. The matrices that commute with $A$ are the $\mathbb{R}[x]$-linear maps of $M$, so they form a space of dimension $9$.
+3. They are $\operatorname{diag}(B, c)$ with $c \in \mathbb{R}$ and $B$ a $4 \times 4$ matrix of four $2 \times 2$ blocks $aI + bJ$.
 :::
 
 ::: solution exr:ssm-c2xc2
@@ -120,7 +128,7 @@ By @prop:tnsm-cc, $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \
 3. Here $n = 1$ and each term is $X$, so $\bar X = 4X = (4 \operatorname{tr} X / 1) I$.
 :::
 
-::: solution exr:ssm-maschke1898
+::: solution exr:ssm-maschke1899
 1. For $h \in G$, $h \bar\pi h^{-1} = \frac{1}{|G|} \sum_g (hg) \pi (hg)^{-1} = \bar\pi$, so $\bar\pi$ is $k[G]$-linear. Each term takes $V$ into $gW = W$. For $w \in W$, $g^{-1} w \in W$, so $g \pi g^{-1} w = w$, and $\bar\pi w = w$.
 2. So $\bar\pi^2 = \bar\pi$ with image $W$. Then $V = W \oplus \ker \bar\pi$, and the kernel is a submodule. Each submodule has a complement, and @thm:ssm-equivalent applies.
 3. Here $1/|G| = 1/2$ does not exist. The sum $\pi + g \pi g^{-1}$ takes $1 + g$ to $2(1 + g) = 0$, so it is not a projection onto $W$.

@@ -3,7 +3,9 @@ title: Exercises
 ---
 
 ::: exercise exr:ssm-z12 {level=1}
-Write $\mathbb{Z}/12$ as a sum of indecomposable $\mathbb{Z}$-modules. Is it semisimple? Find its socle, and show that $(6)$ has no complement in $\mathbb{Z}/12$.
+1. Write $\mathbb{Z}/12$ as a sum of indecomposable $\mathbb{Z}$-modules. Show that $\mathbb{Z}/4$ is indecomposable.
+2. Is $\mathbb{Z}/12$ semisimple? Find its socle, and show that $(6)$ has no complement in $\mathbb{Z}/12$.
+3. Find the simple $\mathbb{Z}/12$-modules up to isomorphism.
 :::
 
 ::: exercise exr:ssm-char2 {level=1}
@@ -33,7 +35,7 @@ Let $\mathbb{H}$ be the real quaternions and $R = M_2(\mathbb{H})$.
 ::: exercise exr:ssm-q-c4 {level=2}
 1. Write $\mathbb{Q}[C_4]$ as a product of fields, and find the dimensions of its simple modules.
 2. Do the same for $\mathbb{F}_3[C_4]$ and $\mathbb{F}_5[C_4]$.
-3. Show that $\mathbb{F}_2[C_4] \cong \mathbb{F}_2[x]/(x+1)^4$, and find its socle.
+3. Show that $\mathbb{F}_2[C_4] \cong \mathbb{F}_2[x]/((x+1)^4)$, and find its socle.
 :::
 
 ::: exercise exr:ssm-f2-dim3 {level=2}
@@ -53,8 +55,16 @@ A left ideal $I$ is nilpotent when $I^n = 0$ for some $n$. Let $R$ be a semisimp
 2. Show that $\mathbb{Q}[C_6]$ has exactly $16$ submodules, and that each of them is an ideal.
 :::
 
-::: exercise exr:ssm-matrix-commutant {level=3}
-Let $A$ be a diagonal matrix over a field $k$ with distinct eigenvalues $\lambda_1, \dots, \lambda_r$, of multiplicities $n_1, \dots, n_r$. Use @thm:ssm-end-isotypic to show that the matrices that commute with $A$ form a ring isomorphic to $M_{n_1}(k) \times \dots \times M_{n_r}(k)$. Find its dimension.
+::: exercise exr:ssm-multiplicities {level=2}
+Let $M = \mathbb{Z}/6 \oplus \mathbb{Z}/10 \oplus \mathbb{Z}/15$. Write $M$ as a direct sum of simple modules, and find its isotypic components and multiplicities. Check @prop:ssm-multiplicity for $S = \mathbb{Z}/2$ by counting the elements $v$ with $2v = 0$. Find the order of $\operatorname{End}_{\mathbb{Z}}(M)$.
+:::
+
+::: exercise exr:ssm-real-blocks {level=3}
+Let $S_1 = \mathbb{R}[x]/(x^2 + 1)$ and $S_2 = \mathbb{R}[x]/(x - 1)$, and $M = S_1^2 \oplus S_2$, of real dimension $5$.
+
+1. Write the matrix $A$ of $x$ on $M$ in a basis made of bases $1, x$ of the summands.
+2. Use @thm:ssm-end-isotypic to show that $\operatorname{End}_{\mathbb{R}[x]}(M) \cong M_2(\mathbb{C}) \times \mathbb{R}$. Find the real dimension of the space of real matrices that commute with $A$.
+3. Describe these matrices as block matrices.
 :::
 
 ::: exercise exr:ssm-c2xc2 {level=3}
@@ -80,8 +90,8 @@ Schur based the theory of group characters on his lemma [@schur1905]. Let $G$ be
 3. Check part 2 for the group $C_4$ acting on $\mathbb{C}^1$ through $g \mapsto i$.
 :::
 
-::: exercise exr:ssm-maschke1898 {level=4 source=maschke1898}
-Maschke proved that each representation of a finite group in characteristic $0$ is a sum of simple ones [@maschke1898]. Let $G$ be finite, $k$ a field with $|G| \neq 0$ in $k$, $V$ a $k[G]$-module, and $W$ a submodule.
+::: exercise exr:ssm-maschke1899 {level=4 source=maschke1899}
+Maschke proved that each representation of a finite group in characteristic $0$ is a sum of simple ones [@maschke1899]. Let $G$ be finite, $k$ a field with $|G| \neq 0$ in $k$, $V$ a $k[G]$-module, and $W$ a submodule.
 
 1. Let $\pi : V \to W$ be a $k$-linear projection onto $W$. Show that $\bar\pi = \frac{1}{|G|} \sum_{g \in G} g \pi g^{-1}$ is $k[G]$-linear, onto $W$, and equal to $\pi$ on $W$.
 2. Deduce that $\ker \bar\pi$ is a complement of $W$, so $V$ is semisimple.

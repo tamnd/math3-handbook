@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.07pt" height="102.47pt" viewBox="0 0 377.07 102.47">
 <!-- figure a6-ssm-complement from figs/A6/a6-ssm-complement.py, function complement; fig:ssm-complement -->
-<metadata id="m3-figure">{"name": "a6-ssm-complement", "source": "figs/A6/a6-ssm-complement.py", "function": "complement", "labels": ["fig:ssm-complement"], "sha256": "43bfbdf2e19105aff2ecbe8c5fd225d4856f913b11b35e2dba966b59bacce44b", "alt": "Three copies of a plane with lines through the origin. Left: a line N in ink and three lines S 1, S 2 and S 3 in grey. Middle: N and S 1, which meet only at 0, with S 1 in the accent colour and the plane shaded, since N plus S 1 is the whole plane. Right: the same, with S 2 and S 3 dashed inside the shaded plane."}</metadata>
+<metadata id="m3-figure">{"name": "a6-ssm-complement", "source": "figs/A6/a6-ssm-complement.py", "function": "complement", "labels": ["fig:ssm-complement"], "sha256": "62b69c96c704cdc6a266d7d481766c98ae519f10afe63fe358608b0ea39bc88d", "alt": "Three copies of a plane with lines through the origin. Left: a line N in ink and three lines S 1, S 2 and S 3 in grey. Middle: N and S 1, which meet only at 0, with S 1 in the accent colour and the plane shaded, since N plus S 1 is the whole plane. S 2 and S 3 stay in the middle panel as unlabelled grey lines. Right: the same, with S 2 and S 3 dashed inside the shaded plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

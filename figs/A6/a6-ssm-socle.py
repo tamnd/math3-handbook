@@ -1,6 +1,6 @@
 """A6, Chapter 10, fig:ssm-socle. The lattice of the subgroups of Z/72, with the socle.
 
-The subgroup (d) for d = 2^a 3^b sits at x = 1.2(a - b) and y = -(a + b), so each step down is a step of prime
+The subgroup (d) for d = 2^a 3^b sits at x = 1.2(a - b) and y = -0.8(a + b), so each step down is a step of prime
 index. The simple subgroups (36) and (24) and their sum (12) are in the accent colour. The program builds the
 twelve divisors, finds the subgroups of prime order, and checks that they generate (12).
 """

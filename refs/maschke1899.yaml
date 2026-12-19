@@ -1,0 +1,12 @@
+key: maschke1899
+type: article
+authors: [Heinrich Maschke]
+title: Beweis des Satzes, dass diejenigen endlichen linearen Substitutionsgruppen, in welchen einige durchgehends verschwindende Coefficienten auftreten, intransitiv sind
+journal: Mathematische Annalen
+volume: 52
+number: 2-3
+year: 1899
+pages: 363-368
+doi: 10.1007/BF01476165
+open: false
+note: In German. Maschke shows that a finite group of linear substitutions with complex coefficients that leaves a subspace invariant also leaves a complement invariant, so each such representation is a sum of irreducible ones.

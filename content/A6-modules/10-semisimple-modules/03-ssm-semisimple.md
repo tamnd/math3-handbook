@@ -22,7 +22,7 @@ $$ M = N \oplus \bigoplus_{j \in J} S_j . $$ {#eq:ssm-complement}
 ::: proof
 Let $P$ be the set of subsets $J \subseteq I$ for which the sum $N + \sum_{j \in J} S_j$ is direct, ordered by inclusion. It contains $\varnothing$. Let $\mathcal{C}$ be a chain in $P$ and $U$ its union. A relation $0 = n + s_{j_1} + \dots + s_{j_r}$ with $j_1, \dots, j_r \in U$ involves finitely many indices. They all lie in one member of the chain, where the sum is direct, so all terms are $0$. So $U \in P$, and it is an upper bound of $\mathcal{C}$. By Zorn's lemma (@thm:fld-zorn), $P$ has a maximal element $J$.
 
-Let $Q = N \oplus \bigoplus_{j \in J} S_j$. For $i \in I$, $S_i \cap Q$ is a submodule of the simple module $S_i$, so it is $0$ or $S_i$. If it is $0$, then $i \notin J$, and the sum of $N$, the $S_j$ with $j \in J$, and $S_i$ is direct. Then $J \cup \{i\} \in P$, which contradicts the choice of $J$. So $S_i \subseteq Q$ for each $i$, and $Q = M$.
+Let $Q = N \oplus \bigoplus_{j \in J} S_j$. For $i \in I$, $S_i \cap Q$ is a submodule of the simple module $S_i$, so it is $0$ or $S_i$. If it is $0$, then $i \notin J$, and the sum of $N$, the $S_j$ with $j \in J$, and $S_i$ is direct. Indeed, from $0 = q + s_i$ with $q \in Q$ we get $s_i = -q \in Q \cap S_i = 0$, so $q = 0$, and then all terms are $0$ because the sum $Q$ is direct. Then $J \cup \{i\} \in P$, which contradicts the choice of $J$. So $S_i \subseteq Q$ for each $i$, and $Q = M$.
 :::
 
 @fig:ssm-complement shows the proof in the plane $k^2$, a semisimple module over the field $k$ with the lines as its simple submodules.
