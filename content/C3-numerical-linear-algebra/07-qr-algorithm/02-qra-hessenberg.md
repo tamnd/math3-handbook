@@ -54,7 +54,7 @@ The reduction of a $6 \times 6$ matrix. Each panel is one similarity by a reflec
 7. return $H = A$ and $Q$
 :::
 
-The tests check that $Q^{\mathsf T} A Q = H$ to $10^{-14}$, that $Q$ is orthogonal, and that the entries below the subdiagonal are exactly zero. For $n = 1000$ the reduction costs about $3.3 \cdot 10^{9}$ flops. That is about as much as the QR steps that follow, which cost of order $n^{2}$ each.
+The tests check that $Q^{\mathsf T} A Q = H$ to $10^{-14}$, that $Q$ is orthogonal, and that the entries below the subdiagonal are exactly zero. For $n = 1000$ the reduction costs about $3.3 \cdot 10^{9}$ flops. The whole algorithm costs about $10 n^{3}$ flops (@sec:qra-francis), so the reduction is a third of the work.
 
 ::: check chk:qra-hessenberg
 1. Why does $P_1$ act on rows $2, \dots, n$ and not on rows $1, \dots, n$?

@@ -34,7 +34,7 @@ An unreduced Hessenberg matrix is the case that matters. If $h_{k + 1, k} = 0$, 
 
 An unreduced $H$ has no eigenvalue with two independent eigenvectors. Indeed, the first $n - 1$ columns of $H - \lambda I$ have the nonzero entries $h_{21}, \dots, h_{n, n - 1}$ on a diagonal below a triangle, so they are independent. Hence the rank of $H - \lambda I$ is at least $n - 1$.
 
-An exact shift splits the matrix in one step. Let $H$ be unreduced and $\lambda$ an eigenvalue. In @eq:qra-step with $s = \lambda$, each rotation $G_k^{\mathsf T}$ has the length of its column pair at least $\lvert h_{k + 1, k} \rvert$. So $r_{kk} \ne 0$ for $k < n$, and since $R$ is singular, $r_{nn} = 0$. The last row of $R Q$ is zero, and the last row of $H'$ is $\lambda e_n^{\mathsf T}$. A good shift is a near eigenvalue, and it nearly splits the matrix.
+An exact shift splits the matrix in one step. Let $H$ be unreduced and $\lambda$ an eigenvalue. In @eq:qra-step with $s = \lambda$, the rotation $G_k^{\mathsf T}$ makes $r_{kk}$ the length of a vector whose second entry is $h_{k + 1, k}$. So $r_{kk} \ne 0$ for $k < n$, and since $R$ is singular, $r_{nn} = 0$. The last row of $R Q$ is zero, and the last row of $H'$ is $\lambda e_n^{\mathsf T}$. A good shift is a near eigenvalue, and it nearly splits the matrix.
 
 ## The implicit Q theorem
 

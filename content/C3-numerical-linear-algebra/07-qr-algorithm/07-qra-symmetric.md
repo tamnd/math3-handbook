@@ -89,7 +89,7 @@ The tree of splittings for $n = 16$, with 31 nodes. The merges at the four level
 7. return the $\lambda_i$ and $Q [w_1, \dots, w_n]$, sorted
 :::
 
-`DivideConquer` in `examples/C3/hqr/` follows @alg:qra-divide-conquer. On the Laplacian of order 100 its largest error is $6.7 \cdot 10^{-16}$, and its eigenvectors are orthogonal to $10^{-14}$. With deflation the method is often much faster than @eq:qra-cuppen-cost, and it is the usual LAPACK choice for all eigenvectors.
+`DivideConquer` in `examples/C3/hqr/` follows @alg:qra-divide-conquer. On the Laplacian of order 100 its largest error is $6.7 \cdot 10^{-16}$, and its eigenvectors are orthogonal to $10^{-14}$. With deflation the method is often much faster than @eq:qra-cuppen-cost, and LAPACK uses it in its routine `dsyevd` for all eigenvectors.
 
 Dhillon and Parlett went further with the method of multiple relatively robust representations [@dhillon2004]. It works with factorizations $L D L^{\mathsf T}$ of shifted copies of $T$ and finds each eigenvector in $O(n)$ flops, so all of them in $O(n^{2})$.
 
