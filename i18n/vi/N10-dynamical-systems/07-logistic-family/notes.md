@@ -18,7 +18,7 @@ Feigenbaum tìm ra hằng số $\delta$ năm 1975 bằng một máy tính bỏ t
 
 ## Đi tiếp
 
-Chương 5 nghiên cứu phép lật và rẽ nhánh yên-nút trong các họ một tham số tổng quát, điều này giải thích sự ra đời của các chu trình của @sec:logi-period-doubling và của cửa sổ chu kỳ ba. Với $\mu > 4$ các điểm ở lại trong $[0, 1]$ tạo thành một tập Cantor, trên đó ánh xạ logistic liên hợp với phép dịch trên hai ký hiệu, và Chương 8 phát triển các công cụ cho điều này. Chương 10 đo sự hỗn loạn của họ logistic bằng entropy tôpô và số mũ Lyapunov của nó, và gặp các tham số có một độ đo bất biến liên tục tuyệt đối. Tập sách về sinh học toán học dùng ánh xạ logistic và các ánh xạ họ hàng của nó làm mô hình cho các quần thể có các thế hệ tách biệt.
+Chương 5 nghiên cứu phép lật và rẽ nhánh yên-nút trong các họ một tham số tổng quát, điều này giải thích sự ra đời của các chu trình của @sec:logi-period-doubling và của cửa sổ chu kỳ ba. Với $\mu > 4$ các điểm ở lại trong $[0, 1]$ tạo thành một tập Cantor, trên đó ánh xạ logistic liên hợp với phép dịch trên hai ký hiệu, và Chương 8 phát triển các công cụ cho điều này. Chương 10 đo sự hỗn loạn của họ logistic bằng entropy tô pô và số mũ Lyapunov của nó, và gặp các tham số có một độ đo bất biến liên tục tuyệt đối. Tập sách về sinh học toán học dùng ánh xạ logistic và các ánh xạ họ hàng của nó làm mô hình cho các quần thể có các thế hệ tách biệt.
 
 ## Sách khác
 

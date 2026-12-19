@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/03-stable-manifolds/solutions.md
-source_hash: "420df1cc"
+source_hash: "9aa3a2bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ vì phần chứa $\sin t$ là lẻ và $\int \operatorname{sech}^2 t \, dt = 2$
 :::
 
 ::: solution exr:stm-lean
-Ánh xạ biến $(x, y)$ thành $(\frac x2, 2y - \frac74 x^2)$, và $w \circ f = 2y - \frac74 x^2 - \frac14 x^2 = 2w$ là một đồng nhất thức đa thức, mà `ring` chứng minh sau khi mở định nghĩa. Nếu $w = 0$ thì $w \circ f = 0$, đó chính là tính bất biến của parabol. Với các phép lặp, `Function.iterate_succ_apply'` viết $f^{[k+1]}(p)$ thành $f(f^{[k]}(p))$, và giả thiết quy nạp hoàn tất bước này. Các tên Mathlib đã được đối chiếu với mã nguồn Mathlib; việc kiểm tra tệp bằng trình biên dịch vẫn còn phải làm.
+Ánh xạ biến $(x, y)$ thành $(\frac x2, 2y - \frac74 x^2)$, và $w \circ f = 2y - \frac74 x^2 - \frac14 x^2 = 2w$ là một đồng nhất thức đa thức, mà `ring` chứng minh sau khi mở định nghĩa. Nếu $w = 0$ thì $w \circ f = 0$, đó chính là tính bất biến của parabol. Với các phép lặp, `Function.iterate_succ_apply'` viết $f^{[k+1]}(p)$ thành $f(f^{[k]}(p))$, và giả thiết quy nạp hoàn tất bước này. Tệp đã được kiểm tra với Mathlib.
 
 ```lean
 import Mathlib

@@ -24,7 +24,7 @@ vì $W_n = \mathbf 1^{\mathsf T} A^{n-1} \mathbf 1$. Vậy @eq:symb-growth đún
 Nếu $A$ nguyên thủy, giá trị riêng $\lambda$ là đơn và các giá trị riêng khác $\lambda_2, \ldots, \lambda_N$ có $|\lambda_k| < \lambda$, theo @thm:man-perron-frobenius. Vết là tổng các giá trị riêng tính cả bội, nên $\operatorname{tr} A^n = \lambda^n + \sum_{k \ge 2} \lambda_k^n$, và tổng chia cho $\lambda^n$ dần tới $0$.
 :::
 
-Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropi tô pô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
+Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tô pô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
 
 ::: figure fig:symb-growth {fig=n10-symb-growth panels=1 width=0.8}
 Số $W_n$ các từ được phép độ dài $n$, với $n = 1, \ldots, 16$, trên thang lôgarit. Chúng được vẽ cho phép dịch đầy đủ trên hai ký hiệu ($W_n = 2^n$), phép dịch tỉ lệ vàng ($W_n = F_{n+2}$, với $W_{16} = 2584$) và phép dịch của ma trận $B$ ($W_{16} = 872$). Các đường nét đứt có hệ số góc $\log \lambda$ với $\lambda = 2$, $\varphi = 1.6180$ và $1.4656$, các nghiệm Perron. Các con số lấy từ @alg:symb-count và khớp với một phép tìm kiếm trên mọi từ với $n \le 10$.

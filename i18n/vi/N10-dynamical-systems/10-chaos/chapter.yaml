@@ -1,0 +1,9 @@
+title: "Hỗn loạn, entropy tô pô và số mũ Lyapunov"
+budget: 28
+concepts: [devaney-chaos, separated-set, spanning-set, topological-entropy, lap-number, lyapunov-exponent, attracting-set, strange-attractor, lorenz-system, pseudo-orbit, shadowing, box-counting-dimension]
+figures: [n10-chao-opening, n10-chao-sensitive, n10-chao-separated, n10-chao-laps, n10-chao-entropy-logistic, n10-chao-lyapunov-logistic, n10-chao-lorenz-map, n10-chao-henon-zoom, n10-chao-shadowing, n10-chao-box-counting]
+sources: [lorenz1963, li1975, devaney2003, banks1992, adler1965, bowen1971, misiurewicz1980, adler1970, oseledets1968, ruelle1971, henon1976, kaplan1979, bowen1975, tucker2002, milnor1988, demelo1993, lind1995, strogatz2018, guckenheimer1983, mathlib2026]
+source: content/N10-dynamical-systems/10-chaos/chapter.yaml
+source_hash: "7398e4d5"
+translator: agent
+reviewed_by: ""
