@@ -1,0 +1,10 @@
+key: spijker1991
+type: article
+authors: [Marc N. Spijker]
+title: On a conjecture by LeVeque and Trefethen related to the Kreiss matrix theorem
+journal: BIT Numerical Mathematics
+volume: 31
+year: 1991
+pages: 551-555
+open: false
+note: Proves the conjecture of LeVeque and Trefethen, which gives the constant e n in the Kreiss matrix theorem.

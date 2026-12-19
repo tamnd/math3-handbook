@@ -1,0 +1,12 @@
+key: davis1970
+type: article
+authors: [Chandler Davis, William M. Kahan]
+title: The rotation of eigenvectors by a perturbation. III
+journal: SIAM Journal on Numerical Analysis
+volume: 7
+number: 1
+year: 1970
+pages: 1-46
+doi: 10.1137/0707001
+open: false
+note: The sin theta and tan theta theorems, which bound the canonical angles between an invariant subspace of a Hermitian operator and an approximation by a residual divided by a gap.

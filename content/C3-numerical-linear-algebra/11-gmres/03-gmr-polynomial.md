@@ -53,7 +53,7 @@ The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This
 
 ## The field of values
 
-The *field of values* of $A$ is $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. It is a convex set that contains the eigenvalues. Its real part is governed by the symmetric part $M = (A + A^{\mathsf T}) / 2$: for real $x$, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
+The [[field-of-values|field of values]] of $A$ is $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. It is a convex set that contains the eigenvalues. Its real part is governed by the symmetric part $M = (A + A^{\mathsf T}) / 2$: for real $x$, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
 
 ::: theorem thm:gmr-elman (Elman's bound)
 If $M = (A + A^{\mathsf T}) / 2$ is positive definite with smallest eigenvalue $\mu$, then
@@ -76,7 +76,7 @@ The matrix $A = I + 0.5 G$ of order 100, where $G$ has random entries of varianc
 
 ## Pseudospectra
 
-For $\varepsilon > 0$ the *$\varepsilon$-pseudospectrum* is $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, with $\lVert (z I - A)^{-1} \rVert = \infty$ at the eigenvalues. It is the set of the eigenvalues of all $A + E$ with $\lVert E \rVert < \varepsilon$ [@trefethen2005].
+For $\varepsilon > 0$ the [[pseudospectrum|$\varepsilon$-pseudospectrum]] is $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, with $\lVert (z I - A)^{-1} \rVert = \infty$ at the eigenvalues. It is the set of the eigenvalues of all $A + E$ with $\lVert E \rVert < \varepsilon$ [@trefethen2005].
 
 ::: theorem thm:gmr-pseudospectral (The pseudospectral bound)
 Let $\Gamma$ be a finite union of closed curves of total length $L$ that encloses $\Lambda_\varepsilon(A)$ and on which $\lVert (z I - A)^{-1} \rVert \le 1 / \varepsilon$. Then

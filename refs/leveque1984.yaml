@@ -1,0 +1,10 @@
+key: leveque1984
+type: article
+authors: [Randall J. LeVeque, Lloyd N. Trefethen]
+title: On the resolvent condition in the Kreiss matrix theorem
+journal: BIT Numerical Mathematics
+volume: 24
+year: 1984
+pages: 584-591
+open: false
+note: Proves the upper bound 2 e n K(A) for the powers in the Kreiss matrix theorem and conjectures the constant e n.

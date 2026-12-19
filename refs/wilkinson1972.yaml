@@ -1,0 +1,10 @@
+key: wilkinson1972
+type: article
+authors: [James H. Wilkinson]
+title: Note on matrices with a very ill-conditioned eigenproblem
+journal: Numerische Mathematik
+volume: 19
+year: 1972
+pages: 176-178
+open: false
+note: Shows that a matrix with an ill-conditioned simple eigenvalue lies close to a matrix with a double eigenvalue.

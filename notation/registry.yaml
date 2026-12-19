@@ -1444,6 +1444,9 @@ symbols:
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
     volume: D1
+    local:
+      - scope: C3/06-eigenvalue-perturbation
+        meaning: the diagonal matrix of the canonical angles between two subspaces, as Theta(X, Y)
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
@@ -2749,6 +2752,8 @@ symbols:
         scope: D3
       - meaning: the componentwise backward error omega(y) of an approximate solution y of Ax = b
         scope: C3
+      - meaning: the numerical abscissa omega(A), the largest real part of a point of the field of values of A
+        scope: C3/06-eigenvalue-perturbation
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -3052,7 +3057,7 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
-      - scope: C3/11-gmres
+      - scope: C3
         meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
@@ -3515,6 +3520,11 @@ symbols:
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
     volume: C3
+  # C3 Numerical Linear Algebra, Chapter 6
+  - latex: '\operatorname{dep}(.)'
+    meaning: the departure from normality of a matrix A, the Frobenius norm of the strictly upper part of a Schur form
+    concept: departure-from-normality
+    volume: C3
   # C3 Numerical Linear Algebra, Chapter 5
   - latex: 'd_i'
     meaning: the diagonal entry b_ii of an upper bidiagonal matrix B
@@ -3585,7 +3595,7 @@ symbols:
     local:
       - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
         scope: P2/06-hypothesis-tests
-      - scope: C3/11-gmres
+      - scope: C3
         meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
@@ -3650,6 +3660,8 @@ symbols:
     local:
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
+      - scope: C3/06-eigenvalue-perturbation
+        meaning: the Kreiss constant K(A), the supremum of (|z| - 1) ||(zI - A)^(-1)|| over |z| > 1
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number

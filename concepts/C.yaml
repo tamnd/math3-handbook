@@ -1696,6 +1696,61 @@
     vi: [bài toán bình phương tối thiểu toàn phần]
   home: C3/05-singular-value-decomposition/07-svdc-tls
   prerequisites: [least-squares-solution, svd]
+# Chapter 6 Perturbation theory for eigenvalues
+- id: left-eigenvector
+  term:
+    en: left eigenvector
+    vi: vectơ riêng trái
+  forms:
+    en: [left eigenvectors]
+    vi: [các vectơ riêng trái]
+  home: C3/06-eigenvalue-perturbation/02-ept-left-right
+  prerequisites: [eigenvector, conjugate-transpose]
+- id: departure-from-normality
+  term:
+    en: departure from normality
+    vi: độ lệch khỏi tính chuẩn tắc
+  home: C3/06-eigenvalue-perturbation/03-ept-normality
+  prerequisites: [schur-form, normal-operator]
+- id: canonical-angles
+  term:
+    en: canonical angles
+    vi: các góc chính tắc
+  forms:
+    en: [principal angles, canonical angle]
+    vi: [các góc chính, góc chính tắc]
+  home: C3/06-eigenvalue-perturbation/05-ept-subspaces
+  prerequisites: [singular-value, invariant-subspace]
+- id: pseudospectrum
+  term:
+    en: pseudospectrum
+    vi: giả phổ
+  forms:
+    en: [pseudospectra, epsilon-pseudospectrum]
+    vi: [các giả phổ, epsilon-giả phổ]
+  home: C3/06-eigenvalue-perturbation/06-ept-pseudospectra
+  prerequisites: [eigenvalue, singular-value]
+- id: field-of-values
+  term:
+    en: field of values
+    vi: miền giá trị số
+  forms:
+    en: [numerical range, fields of values]
+    vi: [vùng số]
+  home: C3/06-eigenvalue-perturbation/07-ept-field
+  prerequisites: [conjugate-transpose, convex-set]
+- id: numerical-abscissa
+  term:
+    en: numerical abscissa
+    vi: hoành độ số
+  home: C3/06-eigenvalue-perturbation/07-ept-field
+  prerequisites: [field-of-values, matrix-exponential]
+- id: transient-growth
+  term:
+    en: transient growth
+    vi: tăng trưởng tạm thời
+  home: C3/06-eigenvalue-perturbation/07-ept-field
+  prerequisites: [spectral-radius, pseudospectrum]
 # C4 Optimization
 # Chapter 1 Convex sets and separation
 - id: convex-combination

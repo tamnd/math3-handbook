@@ -3,8 +3,8 @@ diagonal and on the three diagonals above it. The program computes log10 sigma_m
 points over [-1, 3] x [0, 3.5] and mirrors it, since G is real, and draws the boundaries of the eps-pseudospectra
 for eps = 10^{-1}, 10^{-3} and 10^{-5} with the eigenvalues computed by numpy. It checks that the eigenvalues have
 real parts in [0.08, 1.66] and imaginary parts up to 2.25, that the eps = 10^{-1} set reaches 2.9 up the imaginary
-axis while z = 0 is outside it (sigma_min(G) = 0.95), and that the condition numbers of the eigenvalues run from
-16 to 1.5 * 10^4."""
+axis while z = 0 is outside it (sigma_min(G) = 0.95), that the condition numbers of the eigenvalues run from
+16 to 1.5 * 10^4, and that the eps = 10^{-5} set has grid points 0.11 away from every eigenvalue, 10^4 times eps."""
 
 import math
 
@@ -30,6 +30,8 @@ LEVELS = (-1, -3, -5)
 LINES = {e: contours(XS, YY, FULL, e) for e in LEVELS}
 TOP = max(p[1] for line in LINES[-1] for p in line)
 assert 2.9 < TOP < 3.0
+FAR = max(np.abs(EV - (x + 1j * y)).min() for i, y in enumerate(YS) for j, x in enumerate(XS) if HALF[i, j] < -5)
+assert 0.1 < FAR < 0.12
 
 ALT = ("The complex plane from -1 to 3 across and -3.5 to 3.5 up. Thirty-two black dots, the eigenvalues of the "
        "Grcar matrix, lie on an arch from about 0.1 to 1.7 in real part and up to 2.25 in height, mirrored below "
