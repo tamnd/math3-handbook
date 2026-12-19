@@ -4468,3 +4468,65 @@
     en: [combinators]
   home: F5/05-lambda-calculus/07-lcalc-combinators
   prerequisites: [lambda-term, lambda-free-variable]
+# F5 Chapter 6: Universal machines and the halting problem
+- id: program-index
+  term:
+    en: index
+    vi: chỉ số
+  forms:
+    en: [indices, index of a function]
+    vi: [chỉ số của hàm]
+  home: F5/06-halting-problem/01-halt-indices
+  prerequisites: [register-program, computable-function]
+- id: padding-lemma
+  term:
+    en: padding lemma
+    vi: bổ đề độn
+  home: F5/06-halting-problem/01-halt-indices
+  prerequisites: [program-index, primitive-recursive-function]
+- id: universal-function
+  term:
+    en: universal function
+    vi: hàm phổ dụng
+  forms:
+    en: [universal functions, universal program, universal programs]
+    vi: [chương trình phổ dụng]
+  home: F5/06-halting-problem/02-halt-universal
+  prerequisites: [program-index, partial-function, kleene-normal-form]
+- id: universal-turing-machine
+  term:
+    en: universal Turing machine
+    vi: máy Turing phổ dụng
+  forms:
+    en: [universal Turing machines, universal machine, universal machines]
+    vi: [máy phổ dụng]
+  home: F5/06-halting-problem/02-halt-universal
+  prerequisites: [universal-function, turing-machine-model]
+- id: smn-theorem
+  term:
+    en: s-m-n theorem
+    vi: định lý s-m-n
+  home: F5/06-halting-problem/03-halt-smn
+  prerequisites: [program-index, primitive-recursive-function]
+- id: halting-problem
+  term:
+    en: halting problem
+    vi: bài toán dừng
+  forms:
+    en: [halting problems]
+  home: F5/06-halting-problem/04-halt-halting
+  prerequisites: [decidable-set, universal-function]
+- id: halting-set
+  term:
+    en: halting set
+    vi: tập dừng
+  forms:
+    en: [halting sets]
+  home: F5/06-halting-problem/04-halt-halting
+  prerequisites: [halting-problem, program-index]
+- id: dovetailing
+  term:
+    en: dovetailing
+    vi: chạy đan xen
+  home: F5/06-halting-problem/06-halt-dovetail
+  prerequisites: [universal-function, halting-set]

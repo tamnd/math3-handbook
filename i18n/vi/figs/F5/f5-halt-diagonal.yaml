@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-halt-diagonal.py in Vietnamese.
+'input $e$': 'đầu vào $e$'
+'decider: does $P_e$ halt on $e$?': 'quyết định: $P_e$ dừng trên $e$?'
+'yes': 'có'
+'no': 'không'
+'Loop: never halt': 'Loop: lặp mãi'
+'halt with output $0$': 'dừng với đầu ra $0$'
+'on $d$, yes: $P_d$ halts on $d$, but $D$ loops': 'trên $d$, có: $P_d$ dừng trên $d$, nhưng $D$ lặp mãi'
+'on $d$, no: $P_d$ does not halt on $d$, but $D$ halts': 'trên $d$, không: $P_d$ không dừng trên $d$, nhưng $D$ dừng'
