@@ -6,7 +6,7 @@ By @thm:gmr-faber-manteuffel, a method for a general matrix with a short recurre
 
 ## The Lanczos biorthogonalization
 
-Let $v_1$ and $w_1$ satisfy $w_1^{\mathsf T} v_1 \ne 0$. The **Lanczos biorthogonalization** builds $v_j \in \mathcal{K}_j(A, v_1)$ and $w_j \in \mathcal{K}_j(A^{\mathsf T}, w_1)$ with $w_i^{\mathsf T} v_j = 0$ for $i \ne j$. Each new $v_{j + 1}$ is $A v_j$ minus multiples of $v_j$ and $v_{j - 1}$, and each $w_{j + 1}$ is $A^{\mathsf T} w_j$ minus multiples of $w_j$ and $w_{j - 1}$. The older terms vanish: for $i < j - 1$, $w_i^{\mathsf T} A v_j = (A^{\mathsf T} w_i)^{\mathsf T} v_j = 0$, since $A^{\mathsf T} w_i$ is a combination of $w_1, \dots, w_{i + 1}$. As in @eq:gmr-residual,
+Let $v_1$ and $w_1$ satisfy $w_1^{\mathsf T} v_1 \ne 0$. The **Lanczos biorthogonalization** builds $v_j \in \mathcal{K}_j(A, v_1)$ and $w_j \in \mathcal{K}_j(A^{\mathsf T}, w_1)$ with $w_i^{\mathsf T} v_j = 0$ for $i \ne j$. Each new $v_{j + 1}$ is $A v_j$ minus multiples of $v_j$ and $v_{j - 1}$, and each $w_{j + 1}$ is $A^{\mathsf T} w_j$ minus multiples of $w_j$ and $w_{j - 1}$. The older terms vanish: for $i < j - 1$, $w_i^{\mathsf T} A v_j = (A^{\mathsf T} w_i)^{\mathsf T} v_j = 0$, since $A^{\mathsf T} w_i$ is a combination of $w_1, \dots, w_{i + 1}$. As in the Arnoldi relation (@thm:arn-arnoldi-relation),
 $$ A V_k = V_{k + 1} \tilde{T}_k , $$ {#eq:gmr-two-sided}
 with $\tilde{T}_k$ tridiagonal, now nonsymmetric. The columns of $V_k$ are not orthogonal. The process breaks down when $w_{j + 1}^{\mathsf T} v_{j + 1} = 0$ while neither vector is 0. Look-ahead versions step over most such breakdowns [@freund1991].
 
@@ -27,7 +27,7 @@ For symmetric positive definite $A$ and $\tilde{r}_0 = r_0$ this is conjugate gr
 6. | $p_{k + 1} \leftarrow r_{k + 1} + \beta_k p_k$, $\ \tilde{p}_{k + 1} \leftarrow \tilde{r}_{k + 1} + \beta_k \tilde{p}_k$
 :::
 
-A step costs one product with $A$, one with $A^{\mathsf T}$, and about $10 n$ operations. BiCG can fail in two ways: $\tilde{r}_k^{\mathsf T} r_k = 0$, a breakdown of the biorthogonalization, or $\tilde{p}_k^{\mathsf T} A p_k = 0$, where $T_k$ is singular and the Galerkin iterate does not exist. Near such a point the residual can grow by large factors.
+A step costs one product with $A$, one with $A^{\mathsf T}$, and about $14 n$ operations. BiCG can fail in two ways: $\tilde{r}_k^{\mathsf T} r_k = 0$, a breakdown of the biorthogonalization, or $\tilde{p}_k^{\mathsf T} A p_k = 0$, where $T_{k + 1}$ is singular and the Galerkin iterate $x_{k + 1}$ does not exist. Near such a point the residual can grow by large factors.
 
 ## QMR, CGS and BiCGSTAB
 
@@ -45,7 +45,7 @@ The quasi-residual does not increase, and the true residual is smooth in practic
 
 A step costs one product with $A$ and one with $A^{\mathsf T}$. The Go function `QMR` follows these lines and returns the quasi-residuals $\lvert \gamma_{k + 1} \rvert$.
 
-BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k(A) r_0$ for a polynomial $\varphi_k \in \mathcal{P}_k^0$, and its coefficients use only inner products $\tilde{r}_0^{\mathsf T} \varphi_j(A)^2 r_0$. Sonneveld's CGS computes $\varphi_k(A)^2 r_0$ directly, with two products with $A$ per step [@sonneveld1989]. It often converges twice as fast as BiCG, but it squares the bumps too. Van der Vorst's **BiCGSTAB** takes $r_k = \psi_k(A) \varphi_k(A) r_0$ instead, where $\psi_k(z) = (1 - \omega_1 z) \cdots (1 - \omega_k z)$ and each $\omega_j$ minimizes the residual of its step [@vandervorst1992].
+BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k(A) r_0$ for a polynomial $\varphi_k \in \mathcal{P}_k^0$, and its coefficients use only inner products $\tilde{r}_0^{\mathsf T} q(A) r_0$, where $q$ is a product of two BiCG polynomials. Sonneveld's CGS computes $\varphi_k(A)^2 r_0$ directly, with two products with $A$ per step [@sonneveld1989]. It often converges twice as fast as BiCG, but it squares the bumps too. Van der Vorst's **BiCGSTAB** takes $r_k = \psi_k(A) \varphi_k(A) r_0$ instead, where $\psi_k(z) = (1 - \omega_1 z) \cdots (1 - \omega_k z)$ and each $\omega_j$ minimizes the residual of its step [@vandervorst1992].
 
 ::: algorithm alg:gmr-bicgstab (BiCGSTAB)
 1. $r_0 \leftarrow b - A x_0$, $\hat{r} \leftarrow r_0$, $p_0 \leftarrow r_0$
@@ -67,7 +67,7 @@ BiCG, QMR, BiCGSTAB and full GMRES on the convection-diffusion matrix of the $20
 - Symmetric positive definite: conjugate gradients.
 - Symmetric indefinite: MINRES.
 - Nonsymmetric, with fast convergence or enough storage: GMRES, the safest choice.
-- Nonsymmetric, slow, little storage: GMRES($m$), BiCGSTAB or QMR. No one of them wins on all problems [@nachtigal1992].
+- Nonsymmetric, slow, little storage: GMRES($m$), BiCGSTAB or QMR. No one of them wins on all problems; Nachtigal, Reddy and Trefethen showed this for GMRES, CGN and CGS [@nachtigal1992].
 
 The preconditioner matters more than the choice among these methods (C1, @sec:itm-preconditioning).
 

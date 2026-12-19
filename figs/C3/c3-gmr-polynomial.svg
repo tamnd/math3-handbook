@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.16pt" height="150.75pt" viewBox="0 0 301.16 150.75">
 <!-- figure c3-gmr-polynomial from figs/C3/c3-gmr-polynomial.py, function polynomial; fig:gmr-polynomial -->
-<metadata id="m3-figure">{"name": "c3-gmr-polynomial", "source": "figs/C3/c3-gmr-polynomial.py", "function": "polynomial", "labels": ["fig:gmr-polynomial"], "sha256": "19c73bc983fdb3f2d2e464aafb050f2256d6244d4e852c30f9523486cccbc9c4", "alt": "A plot of |p_k(x)| on a log scale from 10^{-6} to 1 against x from 0 to 4.6, for k = 2, 4 and 8, with the 40 eigenvalues as dots on the x axis between 1 and 4. Each curve starts at 1 at x = 0, drops into the interval [1, 4], where it oscillates below 0.32, 0.048 and 5 times 10^{-4} with k dips to zero at its roots, and rises again to the right of 4."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-polynomial", "source": "figs/C3/c3-gmr-polynomial.py", "function": "polynomial", "labels": ["fig:gmr-polynomial"], "sha256": "2de452b5467ac500ed107c9df5c9373678ca7b90053247c6ee41f0aed365ccb9", "alt": "A plot of |p_k(x)| on a log scale from 10^{-6} to 1 against x from 0 to 4.6, for k = 2, 4 and 8, with the 40 eigenvalues as dots on the x axis between 1 and 4. Each curve starts at 1 at x = 0, drops into the interval [1, 4], where it oscillates below 0.32, 0.048 and 5.1 times 10^{-4} with k dips to zero at its roots, and rises again to the right of 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,12 +18,12 @@ Let $S$ be the cyclic shift of order $n$, with $S e_j = e_{j + 1}$ for $j < n$ a
 $\mathcal{K}_k(S, e_1)$ is spanned by $e_1, \dots, e_k$, so $S \mathcal{K}_k$ is spanned by $e_2, \dots, e_{k + 1}$. For $k < n$ this space is orthogonal to $b = e_1$. So the best $S x$ is 0, $x_k = 0$ and $r_k = e_1$. At $k = n$, $S \mathcal{K}_n = \mathbb{R}^n$ and $r_n = 0$. A cycle of GMRES($m$) ends with $x_m = 0$, so the next cycle starts from the same point.
 :::
 
-All eigenvalues of $S$ are $n$th roots of unity. They surround 0 on the unit circle, so every $p \in \mathcal{P}_k^0$ with $k < n$ has $\max \lvert p(\lambda_i) \rvert \ge 1$. Here the eigenvalue bound is sharp, and $S$ is even normal.
+All eigenvalues of $S$ are $n$th roots of unity. For $\deg p < n$ the mean of $p$ over the $n$th roots of unity is $p(0) = 1$, so every $p \in \mathcal{P}_k^0$ with $k < n$ has $\max \lvert p(\lambda_i) \rvert \ge 1$. Here the eigenvalue bound is sharp, and $S$ is even normal.
 
-@fig:gmr-restart shows a typical case. The matrix is $h^2$ times the centered difference matrix of $-\Delta u + w (u_x + u_y)$ on the $30 \times 30$ grid, $n = 900$. To reduce the residual by $10^{-6}$, full GMRES needs 77 products, GMRES(20) needs 127, GMRES(10) needs 189 and GMRES(5) needs 244. Full GMRES stores 78 vectors and GMRES(5) stores 6. The best $m$ trades storage and orthogonalization against products, and it depends on the problem; a smaller $m$ is sometimes even faster.
+@fig:gmr-restart shows a typical case. The matrix is $h^2$ times the centered difference matrix of $-\Delta u + w (u_x + u_y)$ on the $30 \times 30$ grid, $n = 900$. To reduce the residual by $10^{-6}$, full GMRES needs 77 products, GMRES(20) needs 127, GMRES(10) needs 189 and GMRES(5) needs 244. These counts leave out the one product per cycle that forms the new residual. Full GMRES stores 78 vectors and GMRES(5) stores 6. The best $m$ trades storage and orthogonalization against products, and it depends on the problem; a smaller $m$ is sometimes even faster.
 
 ::: figure fig:gmr-restart {fig=c3-gmr-restart width=0.85}
-GMRES($m$) for $m = 5, 10, 20$ and full GMRES on the convection-diffusion matrix of the $30 \times 30$ grid with $w = 5$, against the number of products with $A$. The labels sit where each curve reaches $10^{-6}$.
+GMRES($m$) for $m = 5, 10, 20$ and full GMRES on the convection-diffusion matrix of the $30 \times 30$ grid with $w = 5$, against the number of products with $A$. The count leaves out the one product per cycle that forms the new residual. The labels sit where each curve reaches $10^{-6}$.
 :::
 
 ## The full orthogonalization method

@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:gmr-restart
 1. Every cycle ends with $x_m = 0$ (@prop:gmr-stagnation), so the next cycle starts from the same point.
 2. $c_k = 0$, $H_k$ is singular and FOM has no iterate.
-3. Unless $d(A)$ is small, no method minimizes a norm of the error and has a short recurrence.
+3. In the Euclidean inner product $A^{\mathsf T} = q(A)$ forces $A$ to be normal. So for a nonnormal matrix no method that minimizes the Euclidean norm of the error has a recurrence with $s + 2$ terms, unless $d(A) \le s + 2$.
 :::
 
 ::: answer chk:gmr-minres
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:gmr-bicg
 1. $w_i^{\mathsf T} A v_j = (A^{\mathsf T} w_i)^{\mathsf T} v_j$, and $A^{\mathsf T} w_i$ lies in the span of $w_1, \dots, w_{i + 1}$, which is biorthogonal to $v_j$ for $i + 1 < j$.
-2. $\tilde{r}_k^{\mathsf T} r_k = 0$, a breakdown of the biorthogonalization, and $\tilde{p}_k^{\mathsf T} A p_k = 0$, where $T_k$ is singular.
+2. $\tilde{r}_k^{\mathsf T} r_k = 0$, a breakdown of the biorthogonalization, and $\tilde{p}_k^{\mathsf T} A p_k = 0$, where $T_{k + 1}$ is singular and the Galerkin iterate $x_{k + 1}$ does not exist.
 3. Its residual $\psi_k(A) \varphi_k(A) r_0$ uses only $A$. The coefficients come from inner products with the fixed vector $\hat{r}$.
 :::
 
@@ -67,7 +67,7 @@ title: Solutions
 :::
 
 ::: solution exr:gmr-disc
-1. With $p(z) = (1 - z / c)^k$, $\lvert p(\lambda_i) \rvert = (\lvert c - \lambda_i \rvert / \lvert c \rvert)^k \le (\rho / \lvert c \rvert)^k$. Use @eq:gmr-eigbound.
+1. With $p(z) = (1 - z / c)^k$, $\lvert p(\lambda_i) \rvert = (\lvert c - \lambda_i \rvert / \lvert c \rvert)^k \le (\rho / \lvert c \rvert)^k$. Use @eq:gmr-eigbound. If $c$ is not real, take $\operatorname{Re} p$, the polynomial with the real parts of the coefficients of $p$. It lies in $\mathcal{P}_k^0$, and since $A$ and $r_0$ are real, $(\operatorname{Re} p)(A) r_0 = \operatorname{Re} \bigl( p(A) r_0 \bigr)$, whose norm is at most $\lVert p(A) r_0 \rVert$.
 2. Let $u(z) = p(z) \bigl( \rho / (z - c) \bigr)^k$. Since $\deg p \le k$, $u$ is analytic for $\lvert z - c \rvert > \rho$ and bounded at infinity, and $\lvert u \rvert = \lvert p \rvert$ on the circle. The point 0 lies outside the disc, so by the maximum principle $(\rho / \lvert c \rvert)^k = \lvert u(0) \rvert \le \max_{\lvert z - c \rvert = \rho} \lvert p(z) \rvert$.
 :::
 

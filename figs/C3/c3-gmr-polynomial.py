@@ -2,7 +2,7 @@
 with the 40 eigenvalues linspace(1, 4, 40) and b with all entries 1/sqrt(40). For a diagonal A the residual is
 p_k(A) b, so p_k solves a weighted least squares problem on the eigenvalues; the program writes p_k(x) = 1 - x q(x)
 with q in the Chebyshev basis of [1, 4], checks that ||p_k(A) b|| equals the GMRES residual to 1e-12, that the
-roots of p_k lie in [1, 4], and that max |p_k| on the eigenvalues is 0.32, 0.048 and 5.0e-4."""
+roots of p_k lie in [1, 4], and that max |p_k| on the eigenvalues is 0.32, 0.048 and 5.01e-4."""
 
 import math
 
@@ -50,7 +50,7 @@ assert all(len(ROOTS[k]) == k and 1 < min(ROOTS[k]) and max(ROOTS[k]) < 4 for k 
 
 ALT = ("A plot of |p_k(x)| on a log scale from 10^{-6} to 1 against x from 0 to 4.6, for k = 2, 4 and 8, with the 40 "
        "eigenvalues as dots on the x axis between 1 and 4. Each curve starts at 1 at x = 0, drops into the interval "
-       "[1, 4], where it oscillates below 0.32, 0.048 and 5 times 10^{-4} with k dips to zero at its roots, and "
+       "[1, 4], where it oscillates below 0.32, 0.048 and 5.1 times 10^{-4} with k dips to zero at its roots, and "
        "rises again to the right of 4.")
 
 

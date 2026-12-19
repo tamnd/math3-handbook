@@ -33,7 +33,7 @@ For every $p \in \mathcal{P}_k^0$, $p(A) = X p(\Lambda) X^{-1}$ and $\lVert p(\L
 
 For a normal matrix $X$ can be unitary, so $\kappa(X) = 1$, and the bound depends only on the eigenvalues. For a nonnormal matrix $\kappa(X)$ can be huge, as for the matrix $A_2$ of @sec:gmr-opening, and then the bound says little.
 
-For a normal matrix $\lVert p(A) r_0 \rVert$ is small only if $p$ is small at each eigenvalue where $r_0$ has a sizable component, while $p(0) = 1$. @fig:gmr-polynomial shows $\lvert p_k \rvert$ for a diagonal $A$ with 40 eigenvalues spread over $[1, 4]$. On the spectrum $\lvert p_k \rvert$ stays below 0.32, 0.048 and $5 \cdot 10^{-4}$ for $k = 2, 4, 8$. The roots of $p_k$ lie in $[1, 4]$.
+For a normal matrix $\lVert p(A) r_0 \rVert$ is small only if $p$ is small at each eigenvalue where $r_0$ has a sizable component, while $p(0) = 1$. @fig:gmr-polynomial shows $\lvert p_k \rvert$ for a diagonal $A$ with 40 eigenvalues spread over $[1, 4]$. On the spectrum $\lvert p_k \rvert$ stays below 0.32, 0.048 and $5.1 \cdot 10^{-4}$ for $k = 2, 4, 8$. The roots of $p_k$ lie in $[1, 4]$.
 
 ::: figure fig:gmr-polynomial {fig=c3-gmr-polynomial width=0.85}
 The GMRES residual polynomials $p_2$, $p_4$ and $p_8$ for $A = \operatorname{diag}(\lambda_1, \dots, \lambda_{40})$ with the $\lambda_i$ equally spaced in $[1, 4]$ (the dots) and $b$ with equal entries. The dips go to 0 at the roots.
@@ -45,7 +45,7 @@ A simple choice of $p$ gives a rate.
 If every eigenvalue of the diagonalizable $A$ lies in the disc $\lvert z - c \rvert \le \rho$ with $\rho < \lvert c \rvert$, then $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$.
 :::
 
-The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This $p$ has all its roots at the centre $c$. A disc that contains 0 gives no bound, since every $p \in \mathcal{P}_k^0$ has $\lvert p(0) \rvert = 1$. @fig:gmr-discs shows that the rate can be sharp: for normal matrices with eigenvalues spread around the circles $\lvert z - 1 \rvert = 0.5$ and $0.9$, the residuals stay a little below $0.5^k$ and $0.9^k$.
+The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This $p$ has all its roots at the centre $c$. If $c$ is not real, $\operatorname{Re} p \in \mathcal{P}_k^0$ and $\lVert (\operatorname{Re} p)(A) r_0 \rVert \le \lVert p(A) r_0 \rVert$, so the bound still holds. A disc that contains 0 gives no bound, since every $p \in \mathcal{P}_k^0$ has $\lvert p(0) \rvert = 1$. @fig:gmr-discs shows that the rate can be sharp: for normal matrices with eigenvalues spread around the circles $\lvert z - 1 \rvert = 0.5$ and $0.9$, the residuals stay a little below $0.5^k$ and $0.9^k$.
 
 ::: figure fig:gmr-discs {fig=c3-gmr-discs width=0.9}
 (a) The eigenvalues of two normal matrices of order 200, on the circles of radius 0.5 and 0.9 about 1. (b) The GMRES residuals and the rates $0.5^k$ and $0.9^k$ (dashed) of @prop:gmr-disc, where $\kappa(X) = 1$. They reach $10^{-6}$ at steps 20 and 124.
@@ -91,7 +91,7 @@ The norm of an integral is at most the integral of the norm, so $\lVert p(A) \rV
 
 A small $\varepsilon$ makes the constant large, and a large $\varepsilon$ makes the set large. The two terms must be balanced [@trefethenbau1997].
 
-@fig:gmr-pseudospectra shows a matrix of convection-diffusion type. Its eigenvalues $2 + 1.6 \cos(j \pi / 41)$ are real and lie in $[0.4, 3.6]$. The Chebyshev polynomial of that interval gives the rate $0.5$ (@thm:itm-cg-chebyshev), but $\kappa(X) > 10^{11}$. The residual stays above $0.45$ for 30 steps. The pseudospectra explain this: $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}$ reaches from $0.1$ to $3.9$, and it fills the disc $\lvert z - 2 \rvert \le 1.92$ nearly to the edge. With $p(z) = (1 - z / 2)^k$ the bound decays like $0.96^k$, close to what GMRES does.
+@fig:gmr-pseudospectra shows a matrix of convection-diffusion type. Its eigenvalues $2 + 1.6 \cos(j \pi / 41)$ are real and lie in $[0.4, 3.6]$. The Chebyshev polynomial of that interval gives the rate $0.5$ (@thm:itm-cg-chebyshev), but $\kappa(X) > 10^{11}$. The residual stays above $0.45$ for 30 steps. The pseudospectra explain this: $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}$ is an oval that reaches from $0.1$ to $3.9$, close to 0, and lies in the disc $\lvert z - 2 \rvert \le 1.93$. With this circle as $\Gamma$ and $p(z) = (1 - z / 2)^k$, the bound decays like $0.965^k$, close to what GMRES does.
 
 ::: figure fig:gmr-pseudospectra {fig=c3-gmr-pseudospectra width=0.9}
 The matrix $\operatorname{tridiag}(-1.6, 2, -0.4)$ of order 40. (a) Its eigenvalues in $[0.4, 3.6]$ and the boundaries of $\Lambda_\varepsilon$ for $\varepsilon = 10^{-2}, 10^{-4}, 10^{-6}, 10^{-8}$. (b) The GMRES residuals against $0.5^k$, the rate that the eigenvalues suggest.

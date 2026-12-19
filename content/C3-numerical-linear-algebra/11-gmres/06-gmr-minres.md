@@ -25,7 +25,7 @@ The entries $g_1, \dots, g_{k - 1}$ do not change at step $k$ (@prop:gmr-givens-
 6. | if $\lvert \gamma_{k + 1} \rvert \le \mathrm{tol} \cdot \lVert b \rVert$, stop
 :::
 
-A step costs one product and about $15 n$ operations, and MINRES stores five vectors. In exact arithmetic its iterates are those of GMRES, and the Go test `TestMINRES` finds the two residual curves equal to $10^{-12}$. MINRES is due to Paige and Saunders [@paige1975].
+A step costs one product and about $15 n$ operations, and MINRES stores a few vectors (about seven). In exact arithmetic its iterates are those of GMRES, and the Go test `TestMINRES` finds the two residual curves equal to $10^{-12}$. MINRES is due to Paige and Saunders [@paige1975].
 
 ## Two intervals
 
@@ -44,7 +44,7 @@ $$ t_0 + \sqrt{t_0^2 - 1} = \frac{\kappa^2 + 1 + 2 \kappa}{\kappa^2 - 1} = \frac
 Now use @thm:gmr-diagonalizable with $\kappa(X) = 1$.
 :::
 
-The substitution $x \mapsto x^2$ maps both intervals onto $[a^2, b^2]$, whose condition number is $\kappa^2$. So two steps on two intervals gain what one step gains on one interval with the condition number $\kappa^2$. For a positive definite matrix with eigenvalues in $[a, b]$, the rate per step is $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$; on two intervals it is about $((\kappa - 1) / (\kappa + 1))^{1/2}$, much slower. For two intervals of the same length, $[\alpha, \beta] \cup [\gamma, \delta]$ with $\alpha < \beta < 0 < \gamma < \delta$, the same idea gives the rate [@greenbaum1997]
+The substitution $x \mapsto x^2$ maps both intervals onto $[a^2, b^2]$, whose condition number is $\kappa^2$. So two steps on two intervals gain what one step gains on one interval with the condition number $\kappa^2$. For a positive definite matrix with eigenvalues in $[a, b]$, the rate per step is $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$; on two intervals it is about $((\kappa - 1) / (\kappa + 1))^{1/2}$, much slower. For two intervals of the same length, $[\alpha, \beta] \cup [\gamma, \delta]$ with $\alpha < \beta < 0 < \gamma < \delta$, the same idea gives the bound [@greenbaum1997]
 $$ 2 \Bigl( \frac{\sqrt{\lvert \alpha \delta \rvert} - \sqrt{\lvert \beta \gamma \rvert}}{\sqrt{\lvert \alpha \delta \rvert} + \sqrt{\lvert \beta \gamma \rvert}} \Bigr)^{\lfloor k / 2 \rfloor} . $$
 
 @fig:gmr-minres-intervals shows the case $a = 1$, $b = 2$, where the bound is $2 (1/3)^{\lfloor k / 2 \rfloor}$. The residual follows the bound closely, and it does not move at odd steps. The spectrum is symmetric about 0 and $r_0$ has equal weights on $\pm \lambda$, so the even part $(p(x) + p(-x))/2$ of a polynomial is as good as the polynomial. MINRES needs 26 steps to reduce the residual by $10^{-6}$. On $[1, 2]$ it needs 8.

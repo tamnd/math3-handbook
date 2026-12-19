@@ -50,7 +50,7 @@ If $h_{k + 1, k} = 0$, then $x_k$ solves $A x = b$.
 :::
 
 ::: proof
-Then $A V_k = V_k H_k$. If $H_k y = 0$, then $A V_k y = 0$, so $y = 0$, since $A$ is nonsingular and $V_k$ has orthonormal columns. So $H_k$ is nonsingular, $s_k = 0$, and $\lVert r_k \rVert = 0$ by @eq:gmr-sines.
+Then $A V_k = V_k H_k$. If $H_k y = 0$, then $A V_k y = 0$, so $y = 0$, since $A$ is nonsingular and $V_k$ has orthonormal columns. So $H_k$ is nonsingular. $G_1, \dots, G_{k - 1}$ act on rows 1 to $k$ and make $H_k$ triangular with last diagonal entry $\rho$, so $\rho \ne 0$, $s_k = 0$, and $\lVert r_k \rVert = 0$ by @eq:gmr-sines.
 :::
 
 In floating point the true residual $b - A x_k$ can differ from $\lvert \gamma_{k + 1} \rvert$, so a program checks it once at the end, with one more product. @sec:gmr-bicg states how close the two stay.
