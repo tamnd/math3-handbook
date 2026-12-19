@@ -21,7 +21,7 @@ Các nón tiếp tuyến của miền @eq:kkt-running tại ba điểm, mỗi n�
 :::
 
 Với một tập lồi, nón tiếp tuyến có một mô tả đơn giản. Cho $C$ lồi và $x \in C$. Với $y \in C$, các điểm $x_k = x + \frac1k (y - x)$ nằm trong $C$, nên $y - x$ là tiếp tuyến với $t_k = \frac1k$. Vì $T_C(x)$ là một nón đóng, nó chứa bao đóng của nón gồm các vectơ $s(y - x)$ với $y \in C$ và $s \ge 0$. Ngược lại, mỗi thương $(x_k - x)/t_k$ nằm trong nón đó, nên giới hạn của nó nằm trong bao đóng. Vậy
-$$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{với } C \text{ lồi} . $$ {#eq:kkt-tangent-convex}
+$$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{với tập lồi } C . $$ {#eq:kkt-tangent-convex}
 
 ::: definition def:kkt-normal-cone (Nón pháp tuyến)
 Cho $C \subseteq \mathbb{R}^n$ lồi và $x \in C$. **Nón pháp tuyến** của $C$ tại $x$ là
