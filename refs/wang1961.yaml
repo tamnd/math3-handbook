@@ -1,0 +1,11 @@
+key: wang1961
+type: article
+authors: [Hao Wang]
+title: Proving theorems by pattern recognition II
+journal: Bell System Technical Journal
+volume: 40
+year: 1961
+pages: 1-41
+doi: 10.1002/j.1538-7305.1961.tb03975.x
+open: false
+note: Introduces the coloured square tiles, now called Wang tiles, to study a decidable fragment of first-order logic, and asks whether tiling the plane is decidable.

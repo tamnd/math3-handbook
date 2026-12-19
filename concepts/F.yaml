@@ -3999,3 +3999,72 @@
     vi: chạy đan xen
   home: F5/06-halting-problem/06-halt-dovetail
   prerequisites: [universal-function, halting-set]
+- id: many-one-reduction
+  term:
+    en: many-one reduction
+    vi: phép quy dẫn nhiều-một
+  forms:
+    en: [many-one reductions, m-reducible, many-one reducible]
+    vi: [quy dẫn nhiều-một được]
+  home: F5/07-reductions/01-rice-reductions
+  prerequisites: [computable-function, decidable-set]
+- id: one-one-reduction
+  term:
+    en: one-one reduction
+    vi: phép quy dẫn một-một
+  forms:
+    en: [one-one reductions, one-one reducible]
+    vi: [quy dẫn một-một được]
+  home: F5/07-reductions/01-rice-reductions
+  prerequisites: [many-one-reduction]
+- id: index-set
+  term:
+    en: index set
+    vi: tập chỉ số
+  forms:
+    en: [index sets]
+    vi: [các tập chỉ số]
+  home: F5/07-reductions/03-rice-theorem
+  prerequisites: [program-index]
+- id: rice-theorem
+  term:
+    en: Rice's theorem
+    vi: định lý Rice
+  home: F5/07-reductions/03-rice-theorem
+  prerequisites: [index-set, many-one-reduction, halting-set, smn-theorem]
+- id: post-correspondence-problem
+  term:
+    en: Post correspondence problem
+    vi: bài toán tương ứng Post
+  home: F5/07-reductions/04-rice-pcp
+  prerequisites: [word, many-one-reduction, turing-machine-model]
+- id: thue-system
+  term:
+    en: Thue system
+    vi: hệ Thue
+  forms:
+    en: [Thue systems, semi-Thue system, semi-Thue systems]
+    vi: [hệ nửa Thue]
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [word]
+- id: semigroup-word-problem
+  term:
+    en: word problem for semigroups
+    vi: bài toán từ cho nửa nhóm
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [thue-system, monoid, many-one-reduction]
+- id: wang-tile
+  term:
+    en: Wang tile
+    vi: viên gạch Wang
+  forms:
+    en: [Wang tiles]
+    vi: [các viên gạch Wang]
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [konig-lemma]
+- id: church-theorem
+  term:
+    en: Church's theorem
+    vi: định lý Church
+  home: F5/07-reductions/06-rice-church
+  prerequisites: [valid-formula, first-order-sentence, turing-machine-model, many-one-reduction]

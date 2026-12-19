@@ -1,0 +1,5 @@
+title: "Reductions and Rice's theorem"
+budget: 25
+concepts: [many-one-reduction, one-one-reduction, index-set, rice-theorem, post-correspondence-problem, thue-system, semigroup-word-problem, wang-tile, church-theorem]
+figures: [f5-rice-opening, f5-rice-reduction, f5-rice-rice, f5-rice-pcp, f5-rice-pcp-from-tm, f5-rice-thue, f5-rice-wang, f5-rice-tableau, f5-rice-mortality]
+sources: [hilbert1928, church1936, turing1937, post1946, post1947, markov1947, novikov1955, boone1959, rice1953, wang1961, berger1966, paterson1970, cutland1980, mathlib2026]
