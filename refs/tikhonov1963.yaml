@@ -1,0 +1,10 @@
+key: tikhonov1963
+type: article
+authors: [A. N. Tikhonov]
+title: Solution of incorrectly formulated problems and the regularization method
+journal: Soviet Mathematics Doklady
+volume: 4
+year: 1963
+pages: 1035-1038
+open: false
+note: Replaces an ill-posed equation by the minimum of the residual plus a multiple of a smoothing functional, the method now called Tikhonov regularization.

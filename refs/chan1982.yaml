@@ -1,0 +1,12 @@
+key: chan1982
+type: article
+authors: [Tony F. Chan]
+title: An improved algorithm for computing the singular value decomposition
+journal: ACM Transactions on Mathematical Software
+volume: 8
+number: 1
+year: 1982
+pages: 72-83
+doi: 10.1145/355984.355990
+open: false
+note: Computes a QR factorization first and bidiagonalizes the triangular factor, which saves work when the matrix has many more rows than columns.

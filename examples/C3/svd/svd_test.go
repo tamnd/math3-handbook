@@ -233,6 +233,18 @@ func TestConvergence(t *testing.T) {
 	for s, v := range tr.Last {
 		t.Logf("%2d %d %.3e", s+1, tr.Block[s], v)
 	}
+	want := []int{7, 7, 7, 6, 6, 6, 5, 5, 5, 5, 4, 4, 3, 2, 2, 1}
+	if len(tr.Block) != len(want) {
+		t.Fatalf("%d steps, want %d", len(tr.Block), len(want))
+	}
+	for i, b := range want {
+		if tr.Block[i] != b {
+			t.Fatalf("blocks %v, want %v", tr.Block, want)
+		}
+	}
+	if l := tr.Last; l[0] < 1.5e-3 || l[0] > 2.5e-3 || l[1] < 1.5e-8 || l[1] > 2.5e-8 || l[2] > 1e-22 {
+		t.Errorf("|e_7| after the first three steps: %v", l[:3])
+	}
 }
 
 // TestBlur checks the numbers of Section 5.1: sigma_1, and how many values lie above 64 eps sigma_1 and 10^-8.
@@ -251,8 +263,8 @@ func TestBlur(t *testing.T) {
 		}
 	}
 	t.Logf("sigma_1 %.4f sigma_64 %.2e above %d tau %d", s[0], s[63], above, tau)
-	if math.Abs(s[0]-0.9903) > 1e-4 || tau != 44 {
-		t.Errorf("sigma_1 = %v, %d values above 1e-8", s[0], tau)
+	if math.Abs(s[0]-0.9903) > 1e-4 || above != 57 || tau != 44 {
+		t.Errorf("sigma_1 = %v, %d values above 64 eps sigma_1, %d above 1e-8", s[0], above, tau)
 	}
 }
 

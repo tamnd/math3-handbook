@@ -1,0 +1,12 @@
+key: golub1970
+type: article
+authors: [G. H. Golub, C. Reinsch]
+title: Singular value decomposition and least squares solutions
+journal: Numerische Mathematik
+volume: 14
+number: 5
+year: 1970
+pages: 403-420
+doi: 10.1007/BF02163027
+open: false
+note: The implicit QR step on the bidiagonal matrix with the shift from its trailing block, the bulge chase and the test for deflation, with an Algol program; the method behind the SVD in LINPACK and LAPACK.

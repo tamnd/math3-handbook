@@ -1,0 +1,12 @@
+key: hansen1992
+type: article
+authors: [Per Christian Hansen]
+title: Analysis of discrete ill-posed problems by means of the L-curve
+journal: SIAM Review
+volume: 34
+number: 4
+year: 1992
+pages: 561-580
+doi: 10.1137/1034115
+open: false
+note: The plot of the solution norm against the residual norm on log scales, its L shape, and the choice of the regularization parameter at its corner.

@@ -1,0 +1,12 @@
+key: wedin1972
+type: article
+authors: [Per-Åke Wedin]
+title: Perturbation bounds in connection with singular value decomposition
+journal: BIT Numerical Mathematics
+volume: 12
+number: 1
+year: 1972
+pages: 99-111
+doi: 10.1007/BF01932678
+open: false
+note: Bounds the angles between the singular subspaces of a matrix and of a perturbed matrix by the size of the perturbation divided by a gap in the singular values.

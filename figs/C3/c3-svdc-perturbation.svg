@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.71pt" height="147.11pt" viewBox="0 0 298.71 147.11">
 <!-- figure c3-svdc-perturbation from figs/C3/c3-svdc-perturbation.py, function perturbation; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-perturbation", "source": "figs/C3/c3-svdc-perturbation.py", "function": "perturbation", "labels": [], "sha256": "d79c888699eddfce6f045e05a7e6b221330ed8a01b413b27c22cc22385963589", "alt": "Six vertical grey intervals of half-length 0.25, centred at the singular values 4, 3.2, 3, 1.5, 0.8 and 0.3 of A, which are marked by black dots, against the index i from 1 to 6. Beside each black dot an accent dot marks the singular value of A + E; it lies inside the interval, at most 0.095 from the black dot."}</metadata>
+<metadata id="m3-figure">{"name": "c3-svdc-perturbation", "source": "figs/C3/c3-svdc-perturbation.py", "function": "perturbation", "labels": [], "sha256": "aeb90cc952025feee26277f30a0ea19abb7b6f88963ccae2d255ed243492a9e7", "alt": "Six vertical grey intervals of half-length 0.25, centred at the singular values 4, 3.2, 3, 1.5, 0.8 and 0.3 of A, which are marked by black dots, against the index i from 1 to 6. Beside each black dot an accent dot marks the singular value of A + E; it lies inside the interval, at most 0.095 from the black dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

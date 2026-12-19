@@ -1,0 +1,12 @@
+key: golubvanloan1980
+type: article
+authors: [Gene H. Golub, Charles F. Van Loan]
+title: An analysis of the total least squares problem
+journal: SIAM Journal on Numerical Analysis
+volume: 17
+number: 6
+year: 1980
+pages: 883-893
+doi: 10.1137/0717073
+open: false
+note: Solves the problem of the smallest correction to both the matrix and the right side by the SVD of the augmented matrix, with the condition for a unique solution and a perturbation analysis.

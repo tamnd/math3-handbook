@@ -1,0 +1,9 @@
+key: hansen2010
+type: book
+authors: [Per Christian Hansen]
+title: "Discrete Inverse Problems: Insight and Algorithms"
+publisher: SIAM
+year: 2010
+doi: 10.1137/1.9780898718836
+open: false
+note: A short book on the SVD analysis of ill-posed problems, the Picard plot, filter factors, and the choice of the parameter by the L-curve and other rules.

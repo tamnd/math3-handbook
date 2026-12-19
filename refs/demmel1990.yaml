@@ -1,0 +1,12 @@
+key: demmel1990
+type: article
+authors: [James Demmel, W. Kahan]
+title: Accurate singular values of bidiagonal matrices
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 11
+number: 5
+year: 1990
+pages: 873-912
+doi: 10.1137/0911052
+open: false
+note: Small relative changes in the entries of a bidiagonal matrix change its singular values by small relative amounts, and a QR step with the shift zero computes them all to high relative accuracy.

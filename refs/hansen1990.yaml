@@ -1,0 +1,12 @@
+key: hansen1990
+type: article
+authors: [Per Christian Hansen]
+title: The discrete Picard condition for discrete ill-posed problems
+journal: BIT Numerical Mathematics
+volume: 30
+number: 4
+year: 1990
+pages: 658-672
+doi: 10.1007/BF01933214
+open: false
+note: States the discrete Picard condition, that the coefficients of the right side in the left singular vectors decay faster than the singular values, and shows how regularization depends on it.

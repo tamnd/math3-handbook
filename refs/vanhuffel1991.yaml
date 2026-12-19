@@ -1,0 +1,9 @@
+key: vanhuffel1991
+type: book
+authors: [Sabine Van Huffel, Joos Vandewalle]
+title: "The Total Least Squares Problem: Computational Aspects and Analysis"
+publisher: SIAM
+year: 1991
+doi: 10.1137/1.9781611971002
+open: false
+note: The theory and the algorithms of total least squares, with the cases of several right sides and of a nonunique solution.

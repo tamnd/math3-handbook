@@ -2,8 +2,8 @@
 row by row: after each implicit QR step, the size of the last superdiagonal entry of the active block.
 
 The program bidiagonalizes the matrix and runs the mirror of svd.GolubReinsch. It checks the numbers in the text:
-16 steps for the 8 singular values, the active blocks end at e_7, e_7, e_7, e_6, ..., the first three values of
-|e_7| are about 2e-3, 2e-8 and below 1e-22, and the singular values agree with LAPACK to a relative 1e-14. The Go
+16 steps for the 8 singular values, the active blocks end at f_7, f_7, f_7, f_6, ..., the first three values of
+|f_7| are about 2e-3, 2e-8 and below 1e-22, and the singular values agree with LAPACK to a relative 1e-14. The Go
 test TestConvergence checks the same steps and blocks."""
 
 import math
@@ -29,7 +29,7 @@ for k, b in enumerate(BLOCK):
     RUNS[-1][1].append(k + 1)
 
 ALT = ("A log plot of the size of the last superdiagonal entry of the active block against the step number from "
-       "1 to 16, from 1 down to 10 to the -32. The steps fall into runs, one for each entry e7, e6, down to e1, "
+       "1 to 16, from 1 down to 10 to the -32. The steps fall into runs, one for each entry f7, f6, down to f1, "
        "separated by thin vertical lines. In each run the value drops steeply, from about 10 to the -3 to 10 "
        "to the -8 to below 10 to the -22 in the first run, and crosses the dashed line at the unit roundoff, "
        "where the entry is set to zero.")
@@ -37,7 +37,7 @@ ALT = ("A log plot of the size of the last superdiagonal entry of the active blo
 
 @figure("c3-svdc-convergence", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def convergence(c):
-    logaxes(c, 0, 17, -33, 0.5, xlabel=r"\text{step}", ylabel=r"\lvert e_{\mathrm{last}} \rvert",
+    logaxes(c, 0, 17, -33, 0.5, xlabel=r"\text{step}", ylabel=r"\lvert f_{\mathrm{last}} \rvert",
             xticks=[1, 4, 8, 12, 16], yticks=[-32, -24, -16, -8, 0], xlog=False,
             xticklabels=["1", "4", "8", "12", "16"])
     t = math.log10(EPS)
@@ -52,4 +52,4 @@ def convergence(c):
             c.polyline(pts, color="accent", width=0.9)
         for p in pts:
             c.point(p, r=1.5, color="accent")
-        c.label(((steps[0] + steps[-1]) / 2, 0.2), f"e_{b}", pos="below", size="scriptsize", gap=2)
+        c.label(((steps[0] + steps[-1]) / 2, 0.2), f"f_{b}", pos="below", size="scriptsize", gap=2)
