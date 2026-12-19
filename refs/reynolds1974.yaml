@@ -1,0 +1,12 @@
+key: reynolds1974
+type: inproceedings
+authors: [John C. Reynolds]
+title: Towards a theory of type structure
+booktitle: Programming Symposium, Paris, April 9-11, 1974
+series: Lecture Notes in Computer Science 19
+publisher: Springer
+year: 1974
+pages: 408-425
+doi: 10.1007/3-540-06859-7_148
+open: false
+note: Introduces the polymorphic lambda calculus, found independently of Girard's System F, with type abstraction and type application, and the first statement of the representation independence that became parametricity.

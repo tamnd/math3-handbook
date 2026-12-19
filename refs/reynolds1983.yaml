@@ -1,0 +1,10 @@
+key: reynolds1983
+type: inproceedings
+authors: [John C. Reynolds]
+title: Types, abstraction and parametric polymorphism
+booktitle: "Information Processing 83: Proceedings of the IFIP 9th World Computer Congress"
+publisher: North-Holland
+year: 1983
+pages: 513-523
+open: false
+note: States the abstraction theorem, that every term of the polymorphic lambda calculus preserves the relations that a type gives to its instances, and so founds parametricity.

@@ -4530,3 +4530,47 @@
     vi: chạy đan xen
   home: F5/06-halting-problem/06-halt-dovetail
   prerequisites: [universal-function, halting-set]
+- id: system-f
+  term:
+    en: System F
+    vi: Hệ F
+  home: F7/05-system-f/02-sysf-rules
+  prerequisites: [simply-typed-lambda-calculus, typing-judgement]
+- id: polymorphic-type
+  term:
+    en: polymorphic type
+    vi: kiểu đa hình
+  forms:
+    en: [polymorphic types]
+  home: F7/05-system-f/02-sysf-rules
+  prerequisites: [simple-type]
+- id: impredicative-encoding
+  term:
+    en: impredicative encoding
+    vi: mã hóa phi vị từ
+  forms:
+    en: [impredicative encodings]
+  home: F7/05-system-f/03-sysf-encodings
+  prerequisites: [system-f]
+- id: second-order-propositional-logic
+  term:
+    en: second-order propositional logic
+    vi: logic mệnh đề bậc hai
+  home: F7/05-system-f/04-sysf-logic
+  prerequisites: [system-f, curry-howard-correspondence, intuitionistic-logic]
+- id: parametricity
+  term:
+    en: parametricity
+    vi: tính tham số
+  forms:
+    en: [parametric]
+  home: F7/05-system-f/06-sysf-parametricity
+  prerequisites: [system-f, relation]
+- id: free-theorem
+  term:
+    en: free theorem
+    vi: định lý miễn phí
+  forms:
+    en: [free theorems]
+  home: F7/05-system-f/06-sysf-parametricity
+  prerequisites: [parametricity]

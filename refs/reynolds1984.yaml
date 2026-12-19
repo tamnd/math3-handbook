@@ -1,0 +1,12 @@
+key: reynolds1984
+type: inproceedings
+authors: [John C. Reynolds]
+title: Polymorphism is not set-theoretic
+booktitle: Semantics of Data Types
+series: Lecture Notes in Computer Science 173
+publisher: Springer
+year: 1984
+pages: 145-156
+doi: 10.1007/3-540-13346-1_7
+open: false
+note: Proves that the polymorphic lambda calculus has no model in which each type is a set and each arrow type is the set of all functions, by an argument on the cardinality of an initial algebra.

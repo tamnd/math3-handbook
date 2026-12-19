@@ -2894,6 +2894,9 @@ symbols:
     meaning: falsum, the constant formula with value 0
     concept: propositional-formula
     volume: F2
+    local:
+      - meaning: the empty type, forall X.X, of System F
+        scope: F7/05-system-f
   - latex: '. \leftrightarrow .'
     meaning: the connective of the biconditional inside a formula
     concept: propositional-formula
@@ -4393,6 +4396,31 @@ symbols:
   - latex: '\top'
     meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
     concept: craig-interpolation
+    volume: F7
+  # F7 Type Theory, Chapter 5
+  - latex: '\Lambda .'
+    meaning: the abstraction of a term over a type variable, as Lambda X.M in System F
+    concept: system-f
+    volume: F7
+  - latex: '\operatorname{FTV}(.)'
+    meaning: the free type variables of a type, or of a context
+    concept: system-f
+    volume: F7
+  - latex: '\mathrm{Bool}'
+    meaning: the type of the encoded Booleans in System F
+    concept: impredicative-encoding
+    volume: F7
+  - latex: '\mathrm{Nat}'
+    meaning: the type of the encoded natural numbers in System F
+    concept: impredicative-encoding
+    volume: F7
+  - latex: '\mathrm{List}\,.'
+    meaning: the type of the encoded lists with entries of a type A in System F
+    concept: impredicative-encoding
+    volume: F7
+  - latex: '[\![.]\!].'
+    meaning: the relation that a type gives in an environment of relations
+    concept: parametricity
     volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M

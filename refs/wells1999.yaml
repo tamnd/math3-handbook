@@ -1,0 +1,12 @@
+key: wells1999
+type: article
+authors: [J. B. Wells]
+title: Typability and type checking in System F are equivalent and undecidable
+venue: Annals of Pure and Applied Logic
+volume: 98
+issue: 1-3
+year: 1999
+pages: 111-156
+doi: 10.1016/S0168-0072(98)00047-5
+open: false
+note: Proves that it is undecidable whether a term without type annotations has a type in System F in the style of Curry, by a reduction from semi-unification.
