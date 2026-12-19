@@ -89,7 +89,59 @@ The formulas need the slope, and they treat the tangent as a separate case. The 
 The roots of $g$ are 0 and 1 for a chord, and 0 twice for a tangent. The third root is the sum $-c_2/c_3$ of the roots minus the known ones. The values come exactly from `math/big.Rat`:
 
 ```go file=examples/T4/cubic/cubic.go region=third
-REGION
+// Third returns the third point P * Q in which the line through the affine
+// points P and Q of the curve f = 0 meets the curve; for P = Q the line is
+// the tangent at P. It restricts f to the line P + t d, where d = Q - P for
+// a chord and d = (-f_y(P), f_x(P)) for a tangent, so that g(t) = f(P + t d)
+// is a cubic with the known roots 0 and 1, or 0 twice. The sum of the three
+// roots is -c2/c3, where c2 and c3 are the coefficients of t^2 and t^3.
+func Third(f Cubic, P, Q Point) (Point, error) {
+    if P.IsInf() || Q.IsInf() {
+        return Point{}, ErrInfinite
+    }
+    for _, R := range []Point{P, Q} {
+        if v, _, _ := f.at(R.X, R.Y); v.Sign() != 0 {
+            return Point{}, ErrOnCurve
+        }
+    }
+    tangent := P.Equal(Q)
+    var dx, dy *big.Rat
+    if tangent {
+        _, fx, fy := f.at(P.X, P.Y)
+        if fx.Sign() == 0 && fy.Sign() == 0 {
+            return Point{}, ErrSingular
+        }
+        dx, dy = new(big.Rat).Neg(fy), fx // the tangent f_x(x - a) + f_y(y - b) = 0
+    } else {
+        dx, dy = new(big.Rat).Sub(Q.X, P.X), new(big.Rat).Sub(Q.Y, P.Y)
+    }
+    var g [4]*big.Rat // g(0), g(1), g(2), g(3)
+    for t := range 4 {
+        x := new(big.Rat).Add(P.X, new(big.Rat).Mul(rat(int64(t)), dx))
+        y := new(big.Rat).Add(P.Y, new(big.Rat).Mul(rat(int64(t)), dy))
+        g[t], _, _ = f.at(x, y)
+    }
+    // finite differences: 6 c3 = g(3) - 3g(2) + 3g(1) - g(0), 2 c2 + 6 c3 = g(2) - 2g(1) + g(0)
+    d3 := new(big.Rat).Sub(g[3], new(big.Rat).Mul(rat(3), g[2]))
+    d3.Add(d3, new(big.Rat).Mul(rat(3), g[1])).Sub(d3, g[0])
+    d2 := new(big.Rat).Sub(g[2], new(big.Rat).Mul(rat(2), g[1]))
+    d2.Add(d2, g[0])
+    c3 := new(big.Rat).Quo(d3, rat(6))
+    c2 := new(big.Rat).Quo(new(big.Rat).Sub(d2, d3), rat(2))
+    if c3.Sign() == 0 {
+        if c2.Sign() == 0 {
+            return Point{}, ErrLine // g has the roots 0, 1 or 0, 0 and degree < 2
+        }
+        return Point{dx, dy, rat(0)}, nil // the third point is at infinity
+    }
+    t3 := new(big.Rat).Neg(new(big.Rat).Quo(c2, c3)) // the sum of the roots
+    if !tangent {
+        t3.Sub(t3, rat(1))
+    }
+    x := new(big.Rat).Add(P.X, new(big.Rat).Mul(t3, dx))
+    y := new(big.Rat).Add(P.Y, new(big.Rat).Mul(t3, dy))
+    return Affine(x, y), nil
+}
 ```
 
 The tests check the tangent at $(3, 5)$ on the first curve, which gives $(129/100, 383/1000)$, and the point $(4, 9)$ of the figure. The function `Add` of the package composes `Third` with the reflection $O * R$, and `Multiples` lists $P, 2P, \ldots, nP$.
