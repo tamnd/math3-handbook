@@ -20,7 +20,7 @@ Sai phân hữu hạn cho bài toán biên có từ những ngày đầu của g
 
 ## Đi tiếp từ đây
 
-Chương 8 nghiên cứu bài toán giá trị riêng $-(P y')' + Q y = \lambda w y$ với các điều kiện tách. Hàm Green của @prop:bvp-green-symmetric biến nó thành bài toán giá trị riêng của một toán tử tích phân đối xứng compact. Điều này cho vô số trị riêng, một hệ trực giao các hàm riêng và khai triển của mỗi hàm theo chúng. Các định lý so sánh của Sturm đếm các không điểm của hàm riêng, như @fig:bvp-eigenfunctions gợi ý.
+Chương 8 nghiên cứu bài toán trị riêng $-(P y')' + Q y = \lambda w y$ với các điều kiện tách. Hàm Green của @prop:bvp-green-symmetric biến nó thành bài toán trị riêng của một toán tử tích phân đối xứng compact. Điều này cho vô số trị riêng, một hệ trực giao các hàm riêng và khai triển của mỗi hàm theo chúng. Các định lý so sánh của Sturm đếm các không điểm của hàm riêng, như @fig:bvp-eigenfunctions gợi ý.
 
 N7 chứng minh định lý phổ cho các toán tử tự liên hợp compact, mà Chương 8 dùng ở một dạng cụ thể. N8 nghiên cứu chuỗi Fourier của @sec:bvp-eigen như một đề tài riêng, với sự hội tụ mà ở đây chỉ được giả thiết. N9 tách biến các phương trình nhiệt, sóng và Laplace trong một và nhiều chiều, điều dẫn tới các bài toán biên của chương này. Nó xây dựng hàm Green trong mặt phẳng và trong không gian, như Green đã làm. C1 trình bày cách giải các hệ ba đường chéo và hệ dạng băng cùng chi phí của chúng, và các phương pháp cho các bài toán cứng và không ổn định mà @pit:bvp-shooting-unstable đòi hỏi.
 

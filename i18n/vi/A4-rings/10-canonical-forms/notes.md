@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Camille Jordan tìm ra dạng chính tắc của ông năm 1870, trong cuốn sách về các phép thế [@jordan1870]. Ông làm việc trên các trường $\mathbb{Z}/p$, vì ông nghiên cứu các nhóm phép thế tuyến tính trên chúng, và ông rút gọn một phép thế về các khối, mỗi khối có một giá trị riêng. Karl Weierstrass đã phân loại các chùm dạng song tuyến tính trên số phức theo các ước sơ cấp của chúng từ năm 1868 [@weierstrass1868]. Năm 1874, Jordan và Kronecker tranh luận xem cách tiếp cận nào trong hai cách là đúng [@brechenmacher2007]. @exr:canf-weierstrass xét định lý của Weierstrass cho các chùm có một ma trận khả nghịch.
+Camille Jordan tìm ra dạng chính tắc của ông năm 1870, trong cuốn sách về các phép thế [@jordan1870]. Ông làm việc trên các trường $\mathbb{Z}/p$, vì ông nghiên cứu các nhóm phép thế tuyến tính trên chúng, và ông rút gọn một phép thế về các khối, mỗi khối có một trị riêng. Karl Weierstrass đã phân loại các chùm dạng song tuyến tính trên số phức theo các ước sơ cấp của chúng từ năm 1868 [@weierstrass1868]. Năm 1874, Jordan và Kronecker tranh luận xem cách tiếp cận nào trong hai cách là đúng [@brechenmacher2007]. @exr:canf-weierstrass xét định lý của Weierstrass cho các chùm có một ma trận khả nghịch.
 
 Ferdinand Georg Frobenius hợp nhất hai cách năm 1879 [@frobenius1879]. Ông rút gọn các ma trận số nguyên và ma trận đa thức về dạng đường chéo bằng các phép biến đổi sơ cấp. Ông chỉ ra rằng $A$ và $B$ đồng dạng khi và chỉ khi $xI - A$ và $xI - B$ có cùng các nhân tử bất biến, và ông viết dạng hữu tỉ với các khối đồng hành. Chứng minh của ông là đại số ma trận, không có môđun. @exr:canf-frobenius xét lại các ước chung lớn nhất của các định thức con của ông.
 

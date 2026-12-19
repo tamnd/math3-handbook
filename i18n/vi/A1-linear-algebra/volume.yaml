@@ -1,7 +1,7 @@
 code: A1
 title: Đại số tuyến tính
 description: >-
-  Đại số tuyến tính là ngôn ngữ của mọi lĩnh vực về sau: của phương trình vi phân, thống kê, học máy, cơ học lượng tử và hình học. Sau tập sách này bạn giải được mọi hệ phương trình tuyến tính, tính được giá trị riêng, khớp dữ liệu bằng bình phương tối thiểu, và nén một bức ảnh hay một tập dữ liệu bằng phân tích giá trị kỳ dị.
+  Đại số tuyến tính là ngôn ngữ của mọi lĩnh vực về sau: của phương trình vi phân, thống kê, học máy, cơ học lượng tử và hình học. Sau tập sách này bạn giải được mọi hệ phương trình tuyến tính, tính được trị riêng, khớp dữ liệu bằng bình phương tối thiểu, và nén một bức ảnh hay một tập dữ liệu bằng phân tích giá trị kỳ dị.
 slug: linear-algebra
 level: undergraduate
 year: 1

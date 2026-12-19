@@ -71,7 +71,7 @@ Góc Prüfer $\theta(1, \lambda)$ của sợi dây $-y'' = \lambda w y$ với $w
 
 ## Bắn theo tham số
 
-Mệnh đề biến bài toán giá trị riêng thành bài toán tìm nghiệm của một hàm tăng, như trong phương pháp bắn @alg:bvp-shooting. Ở đó ẩn là hệ số góc tại $a$. Ở đây ẩn là $\lambda$, và độ trượt được đo bằng góc tại $b$. @fig:strm-shooting cho thấy các nghiệm với $y(0) = 0$ và $y'(0) = 1$ của sợi dây với ba giá trị của $\lambda$. Dưới $\lambda_1$, nghiệm chưa giảm về $0$ tại $t = 1$, và trên giá trị đó, nghiệm cắt qua $0$ trước $t = 1$.
+Mệnh đề biến bài toán trị riêng thành bài toán tìm nghiệm của một hàm tăng, như trong phương pháp bắn @alg:bvp-shooting. Ở đó ẩn là hệ số góc tại $a$. Ở đây ẩn là $\lambda$, và độ trượt được đo bằng góc tại $b$. @fig:strm-shooting cho thấy các nghiệm với $y(0) = 0$ và $y'(0) = 1$ của sợi dây với ba giá trị của $\lambda$. Dưới $\lambda_1$, nghiệm chưa giảm về $0$ tại $t = 1$, và trên giá trị đó, nghiệm cắt qua $0$ trước $t = 1$.
 
 ::: figure fig:strm-shooting {fig=n4-strm-shooting width=1.0}
 Các nghiệm của $-y'' = \lambda y / (1 + t)^2$ với $y(0) = 0$ và $y'(0) = 1$ với $\lambda = 14$ (nét đứt), $\lambda = \lambda_1 = 20.79$ (nét liền) và $\lambda = 28$ (chấm chấm). Các giá trị cuối $y(1)$ là $0.206$, $0$ và $-0.131$. Chỉ trị riêng thỏa điều kiện $y(1) = 0$.

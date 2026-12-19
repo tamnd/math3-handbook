@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:stm-smoothness
 1. $A$ biến điểm $a + Pa$ thành $A_u a + A_s P a$, tức là $c + A_s P A_u^{-1} c$ với $c = A_u a$. Vậy $A_* P = A_s P A_u^{-1}$ và $(A_*)^j P = A_s^j P A_u^{-j}$, có chuẩn không quá $\lambda^{2j} \lVert P \rVert$.
-2. Nếu $\mu < 0$, điểm $f(a)$ nằm ở phía bên kia của $p$ so với $a$, và đoạn thẳng từ $a$ tới $f(a)$ đi qua gần $p$, cắt ngang $E^s$. Ánh xạ $f \circ f$ có giá trị riêng $\mu^2 > 1$ theo cùng hướng đó và giữ mỗi nhánh ở phía của nó.
+2. Nếu $\mu < 0$, điểm $f(a)$ nằm ở phía bên kia của $p$ so với $a$, và đoạn thẳng từ $a$ tới $f(a)$ đi qua gần $p$, cắt ngang $E^s$. Ánh xạ $f \circ f$ có trị riêng $\mu^2 > 1$ theo cùng hướng đó và giữ mỗi nhánh ở phía của nó.
 3. Parabol có hệ số góc $2x = 0$ tại $0$, nên nó tiếp xúc với trục $x$, là $E^s$ đối với đạo hàm $\operatorname{diag}(\frac12, 2)$. Đa tạp không ổn định toàn cục là trục $y$, theo @prop:stm-parabola.
 :::
 
@@ -47,7 +47,7 @@ Sau $m$ bước, số hạng thứ nhất là $A_u^{-m} (x_{k+m})_u$, dần tớ
 :::
 
 ::: answer chk:stm-center
-1. Các giá trị riêng là $-1$ và $0$, nên $E^c$ là trục $y$. Thay $x = h(y) = c y^2 + d y^4 + \cdots$ vào $h'(y) y^3 = -h(y) + y^2$: hệ số của $y^2$ cho $c = 1$, và hệ số của $y^4$ cho $2c = -d$. Vậy $h(y) = y^2 - 2y^4 + \cdots$, và phương trình thu gọn $y' = y^3$ cho thấy gốc tọa độ không ổn định.
+1. Các trị riêng là $-1$ và $0$, nên $E^c$ là trục $y$. Thay $x = h(y) = c y^2 + d y^4 + \cdots$ vào $h'(y) y^3 = -h(y) + y^2$: hệ số của $y^2$ cho $c = 1$, và hệ số của $y^4$ cho $2c = -d$. Vậy $h(y) = y^2 - 2y^4 + \cdots$, và phương trình thu gọn $y' = y^3$ cho thấy gốc tọa độ không ổn định.
 2. Trên $x > 0$, các đường cong $y = C e^{1/x}$ mang các nghiệm không bị chặn khi $x \to 0^+$ trừ khi $C = 0$. Theo tính bất biến địa phương theo chiều ngược thời gian, một đa tạp tâm trên một khoảng nhỏ $(0, x_0]$ chứa cung của một đường cong như vậy qua mỗi điểm của nó. Nó cũng là đồ thị của một hàm dần tới $0$ tại $0$. Vậy $C = 0$.
 3. Có. $E^u = 0$, và phương trình thu gọn $x' = x^2$ có $0$ không ổn định, vì các nghiệm với $x > 0$ rời xa. Vậy gốc tọa độ không ổn định.
 :::
@@ -55,7 +55,7 @@ Sau $m$ bước, số hạng thứ nhất là $A_u^{-m} (x_{k+m})_u$, dần tớ
 ## Bài tập
 
 ::: solution exr:stm-linear-sets
-Với $\operatorname{diag}(3, \frac13)$, $W^u(0)$ là trục $x$ và $W^s(0)$ là trục $y$. Ma trận thứ hai có các giá trị riêng $\frac{3 \pm \sqrt5}{2}$, tức là $2.618$ và $0.382$, với các vectơ riêng $(1, \frac{\sqrt5 - 1}{2})$ và $(1, -\frac{1 + \sqrt5}{2})$. $W^u(0)$ là đường thẳng qua vectơ thứ nhất và $W^s(0)$ là đường thẳng qua vectơ thứ hai. Ma trận thứ ba là một điểm hút: $W^s(0) = \mathbb{R}^2$ và $W^u(0) = \{ 0 \}$.
+Với $\operatorname{diag}(3, \frac13)$, $W^u(0)$ là trục $x$ và $W^s(0)$ là trục $y$. Ma trận thứ hai có các trị riêng $\frac{3 \pm \sqrt5}{2}$, tức là $2.618$ và $0.382$, với các vectơ riêng $(1, \frac{\sqrt5 - 1}{2})$ và $(1, -\frac{1 + \sqrt5}{2})$. $W^u(0)$ là đường thẳng qua vectơ thứ nhất và $W^s(0)$ là đường thẳng qua vectơ thứ hai. Ma trận thứ ba là một điểm hút: $W^s(0) = \mathbb{R}^2$ và $W^u(0) = \{ 0 \}$.
 :::
 
 ::: solution exr:stm-conjugate-sets
@@ -65,7 +65,7 @@ Với $\operatorname{diag}(3, \frac13)$, $W^u(0)$ là trục $x$ và $W^s(0)$ l�
 :::
 
 ::: solution exr:stm-henon-tangents
-$DH(p_+)$ có các hàng $(-2.8 \cdot 0.6314, 1) = (-1.7678, 1)$ và $(0.3, 0)$, với các giá trị riêng $\lambda_u = -1.9237$ và $\lambda_s = 0.1559$. Từ hàng thứ hai, một vectơ riêng ứng với $\lambda$ là $(1, 0.3 / \lambda)$: $(1, -0.1559)$ ứng với $\lambda_u$ và $(1, 1.9237)$ ứng với $\lambda_s$. Vì $\lambda_u \lambda_s = -0.3$, hai hệ số góc là $-\lambda_s$ và $-\lambda_u$. Các tiếp tuyến tại $p_+ = (0.6314, 0.1894)$ là
+$DH(p_+)$ có các hàng $(-2.8 \cdot 0.6314, 1) = (-1.7678, 1)$ và $(0.3, 0)$, với các trị riêng $\lambda_u = -1.9237$ và $\lambda_s = 0.1559$. Từ hàng thứ hai, một vectơ riêng ứng với $\lambda$ là $(1, 0.3 / \lambda)$: $(1, -0.1559)$ ứng với $\lambda_u$ và $(1, 1.9237)$ ứng với $\lambda_s$. Vì $\lambda_u \lambda_s = -0.3$, hai hệ số góc là $-\lambda_s$ và $-\lambda_u$. Các tiếp tuyến tại $p_+ = (0.6314, 0.1894)$ là
 $$ W^u : \ y - 0.1894 = -0.1559 \, (x - 0.6314) , \qquad W^s : \ y - 0.1894 = 1.9237 \, (x - 0.6314) , $$
 và đường ổn định là đường dốc hơn.
 :::
@@ -86,7 +86,7 @@ Trên $y = c x^2$, $y' = 2c x x' = -2c x^2$, trong khi hệ đòi hỏi $y' = y 
 
 ::: solution exr:stm-linear-graph-transform
 1. $A(x, sx) = (2x, \, x + \frac s2 x)$, điểm này nằm trên đường thẳng có hệ số góc $\frac{1 + s/2}{2} = \frac12 + \frac s4$.
-2. Ánh xạ $s \mapsto \frac12 + \frac s4$ là một ánh xạ co với điểm bất động $\frac23$, nên $s_k = \frac23 (1 - 4^{-k})$ khi xuất phát từ $s_0 = 0$, và $s_k - \frac23 = -\frac23 \cdot 4^{-k}$. Đường thẳng $y = \frac23 x$ được sinh bởi $(3, 2)$, vectơ riêng của $A$ ứng với giá trị riêng $2$: $A(3, 2) = (6, 4)$. Tốc độ $\frac14$ là tỉ số $\frac{1/2}{2}$ của giá trị riêng ổn định với giá trị riêng không ổn định.
+2. Ánh xạ $s \mapsto \frac12 + \frac s4$ là một ánh xạ co với điểm bất động $\frac23$, nên $s_k = \frac23 (1 - 4^{-k})$ khi xuất phát từ $s_0 = 0$, và $s_k - \frac23 = -\frac23 \cdot 4^{-k}$. Đường thẳng $y = \frac23 x$ được sinh bởi $(3, 2)$, vectơ riêng của $A$ ứng với trị riêng $2$: $A(3, 2) = (6, 4)$. Tốc độ $\frac14$ là tỉ số $\frac{1/2}{2}$ của trị riêng ổn định với trị riêng không ổn định.
 :::
 
 ::: solution exr:stm-perron-flow
@@ -104,7 +104,7 @@ theo phần 1, và $S(0) = \operatorname{diag}(1, -1)$ cho $\tilde u' = -0.2 \ti
 :::
 
 ::: solution exr:stm-nonhyperbolic
-Với $x_0 < 0$, $x(t) = x_0 / (1 - x_0 t)$ dần tới $0$ khi $t \to \infty$, và $y(t) = y_0 e^{-t} \to 0$. Với $x_0 > 0$, $x(t)$ bùng nổ tại $t = 1/x_0$. Với $x_0 = 0$, nghiệm dần tới $0$. Vậy $W^s(0)$ là nửa mặt phẳng đóng $x \le 0$. Không có lân cận nào của $0$ trong nó đồng phôi với một khoảng mở hay một đĩa mở, nên nó không phải là một đa tạp gần $0$. Các giá trị riêng của đạo hàm tại $0$ là $0$ và $-1$, nên điểm cân bằng không hyperbolic, trong khi @thm:stm-stable-manifold-flows giả thiết điều đó.
+Với $x_0 < 0$, $x(t) = x_0 / (1 - x_0 t)$ dần tới $0$ khi $t \to \infty$, và $y(t) = y_0 e^{-t} \to 0$. Với $x_0 > 0$, $x(t)$ bùng nổ tại $t = 1/x_0$. Với $x_0 = 0$, nghiệm dần tới $0$. Vậy $W^s(0)$ là nửa mặt phẳng đóng $x \le 0$. Không có lân cận nào của $0$ trong nó đồng phôi với một khoảng mở hay một đĩa mở, nên nó không phải là một đa tạp gần $0$. Các trị riêng của đạo hàm tại $0$ là $0$ và $-1$, nên điểm cân bằng không hyperbolic, trong khi @thm:stm-stable-manifold-flows giả thiết điều đó.
 :::
 
 ::: solution exr:stm-pendulum-heteroclinic
@@ -177,7 +177,7 @@ theorem stmF_iterate (k : ℕ) (p : ℝ × ℝ) :
 :::
 
 ::: solution exr:stm-perron-paper
-1. Perron nghiên cứu $x' = Bx + g(t, x)$ trong đó $g(t, x)$ nhỏ so với $\lVert x \rVert$ gần $0$, đều theo $t$. Nếu $B$ có $k$ giá trị riêng với phần thực âm và không có giá trị riêng nào trên trục ảo, các nghiệm dần tới $0$ tạo thành một họ có $k$ tham số, là các phần ổn định ban đầu.
+1. Perron nghiên cứu $x' = Bx + g(t, x)$ trong đó $g(t, x)$ nhỏ so với $\lVert x \rVert$ gần $0$, đều theo $t$. Nếu $B$ có $k$ trị riêng với phần thực âm và không có trị riêng nào trên trục ảo, các nghiệm dần tới $0$ tạo thành một họ có $k$ tham số, là các phần ổn định ban đầu.
 2. Ông viết các nghiệm dưới dạng điểm bất động của một phương trình tích phân, phương trình này tích phân phần ổn định theo chiều tiến từ thời điểm ban đầu và phần không ổn định theo chiều lùi từ vô cùng. Đây là @eq:stm-perron-flow, và ông giải nó bằng phương pháp xấp xỉ liên tiếp.
 3. Bước ánh xạ co của @thm:stm-stable-manifold-flows chỉ dùng một chặn cho hằng số Lipschitz của $G$ theo $z$, và đúng khi chặn này đúng đều theo $t$. Kết luận trở thành một tập ổn định phụ thuộc vào thời điểm ban đầu. Với mỗi $t_0$, các nghiệm xuất phát tại thời điểm $t_0$ và dần tới $0$ xuất phát trên đồ thị của một ánh xạ $\psi_{t_0}$ từ $E^s$ vào $E^u$. Bước tính trơn qua ánh xạ thời gian một cần một hệ ôtônôm.
 :::

@@ -22,5 +22,5 @@ reviewed_by: ""
 | $V_T$ | môđun trên $F[x]$ của một toán tử $T$ | @sec:canf-module |
 | $m_T$ | đa thức tối tiểu của $T$, phần tử sinh của linh hóa tử của $V_T$ | @sec:canf-module |
 | $\chi_A$ | đa thức đặc trưng $\det(xI - A)$, tích của các nhân tử bất biến | @sec:canf-cayley-hamilton |
-| $J_k(\lambda)$ | khối Jordan cỡ $k$ với giá trị riêng $\lambda$ | @sec:canf-jordan |
+| $J_k(\lambda)$ | khối Jordan cỡ $k$ với trị riêng $\lambda$ | @sec:canf-jordan |
 | $\mathrm{GL}_n(F)$ | nhóm các ma trận khả nghịch cỡ $n \times n$ trên $F$ | @sec:canf-finite-fields |

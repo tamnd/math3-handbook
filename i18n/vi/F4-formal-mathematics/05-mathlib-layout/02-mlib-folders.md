@@ -21,7 +21,7 @@ Bảng cho mười hai thư mục cấp trên cùng lớn nhất theo số tệp
 | `Topology` | 707 | 201 318 | không gian tôpô, không gian metric, tính compact, tính liên tục |
 | `Data` | 663 | 143 584 | các loại số, danh sách, tập hữu hạn, ma trận, đa thức |
 | `Tactic` | 420 | 84 922 | các tactic của Mathlib, như `ring`, `linarith` và `positivity` |
-| `LinearAlgebra` | 391 | 115 088 | bao tuyến tính, cơ sở, số chiều, ma trận như ánh xạ, giá trị riêng |
+| `LinearAlgebra` | 391 | 115 088 | bao tuyến tính, cơ sở, số chiều, ma trận như ánh xạ, trị riêng |
 | `MeasureTheory` | 342 | 124 287 | độ đo, tích phân, không gian $L^p$ |
 | `Order` | 335 | 101 344 | thứ tự bộ phận, dàn, bộ lọc |
 | `NumberTheory` | 254 | 79 557 | số nguyên tố, đồng dư, hàm số học, số $p$-adic |

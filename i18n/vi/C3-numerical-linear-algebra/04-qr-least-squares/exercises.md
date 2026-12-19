@@ -35,7 +35,7 @@ Cho $A$ có các cột $a_1 = (1, 0, 0)$ và $a_2 = (2, 2, 1)$.
 :::
 
 ::: exercise exr:qrl-reflection-product {level=2}
-1. Chứng minh rằng một phép phản xạ Householder $H = I - 2 v v^{\mathsf T}/(v^{\mathsf T} v)$ có giá trị riêng $-1$ một lần và giá trị riêng $1$ với bội $m - 1$. Suy ra $\det H = -1$.
+1. Chứng minh rằng một phép phản xạ Householder $H = I - 2 v v^{\mathsf T}/(v^{\mathsf T} v)$ có trị riêng $-1$ một lần và trị riêng $1$ với bội $m - 1$. Suy ra $\det H = -1$.
 2. Chứng minh rằng một tích của $k$ phép phản xạ là ma trận trực giao có định thức $(-1)^{k}$.
 3. QR Householder của một ma trận vuông cấp $n$ dùng $n - 1$ hoặc $n$ phép phản xạ. Điều này cho biết gì về dấu của $\det A$ theo đường chéo của $R$?
 :::
@@ -60,7 +60,7 @@ Cho $H$ là ma trận Hessenberg trên cấp $n$, và cho $H = Q R$ là phân t�
 
 1. Chứng minh rằng $R G_1^{\mathsf T}$ có phần tử khác 0 dưới đường chéo chỉ ở vị trí $(2, 1)$.
 2. Chứng minh bằng quy nạp rằng $R Q = R G_1^{\mathsf T} \cdots G_{n - 1}^{\mathsf T}$ là ma trận Hessenberg trên.
-3. Chứng minh rằng $R Q = Q^{\mathsf T} H Q$, nên $R Q$ có các giá trị riêng của $H$.
+3. Chứng minh rằng $R Q = Q^{\mathsf T} H Q$, nên $R Q$ có các trị riêng của $H$.
 :::
 
 ::: exercise exr:qrl-lean-rotation {level=2 lean=true}
@@ -110,7 +110,7 @@ $$ A = \begin{bmatrix} 1 & 0 \\ 0 & \varepsilon \\ 0 & 0 \end{bmatrix} , \qquad 
 ::: exercise exr:qrl-augmented-scaling {level=3}
 Cho $A$ có các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n > 0$, và cho $\kappa = \sigma_1 / \sigma_n$.
 
-1. Với $m > n$, dùng @prop:qrl-augmented để chứng minh rằng giá trị riêng có độ lớn nhỏ nhất của $K_\alpha$ là $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, và giá trị riêng có độ lớn lớn nhất là $\lambda_1^{+}$.
+1. Với $m > n$, dùng @prop:qrl-augmented để chứng minh rằng trị riêng có độ lớn nhỏ nhất của $K_\alpha$ là $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, và trị riêng có độ lớn lớn nhất là $\lambda_1^{+}$.
 2. Với $\alpha = \sigma_n / \sqrt{2}$, chứng minh rằng $\kappa_2(K_\alpha) = \tfrac12 + \sqrt{\tfrac14 + 2 \kappa^{2}} \le 1 + \sqrt{2} \kappa$.
 3. Với $\sigma_1 = 1$ và $\alpha = 1$, chứng minh rằng $\kappa_2(K_1) \ge 1.618 \kappa^{2}$. Vậy $K_1$ có điều kiện tệ như $A^{\mathsf T} A$.
 :::
@@ -127,7 +127,7 @@ Cho $K = K_n(\theta) = D U$ như trong chứng minh của @prop:qrl-kahan.
 Ma trận Läuchli cấp 3 là
 $$ A = \begin{bmatrix} 1 & 1 & 1 \\ \varepsilon & 0 & 0 \\ 0 & \varepsilon & 0 \\ 0 & 0 & \varepsilon \end{bmatrix} . $$
 
-1. Tính $A^{\mathsf T} A$ và các giá trị riêng của nó, và chứng minh rằng $\kappa_2(A) = \sqrt{3 + \varepsilon^{2}}/\varepsilon$.
+1. Tính $A^{\mathsf T} A$ và các trị riêng của nó, và chứng minh rằng $\kappa_2(A) = \sqrt{3 + \varepsilon^{2}}/\varepsilon$.
 2. Cho $\varepsilon^{2} < u$, sao cho $\operatorname{fl}(1 + \varepsilon^{2}) = 1$. Chứng minh rằng $A^{\mathsf T} A$ được tính là suy biến, nên hệ phương trình chuẩn thất bại.
 3. Chạy Gram-Schmidt cổ điển và cải biên trên $A$ bằng tay. Chỉ làm tròn $\operatorname{fl}(1 + \varepsilon^{2}) = 1$, và coi mọi phép toán khác là chính xác. Chứng minh rằng phương pháp cổ điển cho $\hat{q}_2^{\mathsf T} \hat{q}_3 = \tfrac12$ và phương pháp cải biên cho $\hat{q}_2^{\mathsf T} \hat{q}_3 = 0$. Tính $\hat{q}_1^{\mathsf T} \hat{q}_2$ cho cả hai.
 :::

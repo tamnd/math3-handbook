@@ -11,7 +11,7 @@ Phép dịch đầy đủ trên $N$ ký hiệu có $N^n$ từ độ dài $n$. M�
 ## Tốc độ tăng
 
 ::: theorem thm:symb-growth (Tốc độ tăng của số từ)
-Cho $A$ là một ma trận bất khả quy gồm các số $0$ và $1$, và cho $\lambda$ là nghiệm Perron của nó, tức là giá trị riêng $r$ của @thm:man-perron-frobenius. Có các hằng số $0 < c \le C$ với
+Cho $A$ là một ma trận bất khả quy gồm các số $0$ và $1$, và cho $\lambda$ là nghiệm Perron của nó, tức là trị riêng $r$ của @thm:man-perron-frobenius. Có các hằng số $0 < c \le C$ với
 $$ c\, \lambda^n \le W_n \le C\, \lambda^n $$ {#eq:symb-growth}
 với mọi $n \ge 1$, trong đó $W_n$ là số từ được phép độ dài $n$ trong $\Sigma_A$. Nói riêng, $\frac1n \log W_n \to \log \lambda$. Nếu $A$ nguyên thủy, thì cũng có $\operatorname{tr} A^n / \lambda^n \to 1$.
 :::
@@ -21,7 +21,7 @@ Theo @thm:man-perron-frobenius có một vectơ $x > 0$ với $Ax = \lambda x$. 
 $$ m\, W_n \le \mathbf 1^{\mathsf T} A^{n-1} x = \lambda^{n-1}\, \mathbf 1^{\mathsf T} x \le M\, W_n , $$
 vì $W_n = \mathbf 1^{\mathsf T} A^{n-1} \mathbf 1$. Vậy @eq:symb-growth đúng với $c = \mathbf 1^{\mathsf T} x / (M \lambda)$ và $C = \mathbf 1^{\mathsf T} x / (m \lambda)$. Lấy lôgarit và chia cho $n$ ta được giới hạn.
 
-Nếu $A$ nguyên thủy, giá trị riêng $\lambda$ là đơn và các giá trị riêng khác $\lambda_2, \ldots, \lambda_N$ có $|\lambda_k| < \lambda$, theo @thm:man-perron-frobenius. Vết là tổng các giá trị riêng tính cả bội, nên $\operatorname{tr} A^n = \lambda^n + \sum_{k \ge 2} \lambda_k^n$, và tổng chia cho $\lambda^n$ dần tới $0$.
+Nếu $A$ nguyên thủy, trị riêng $\lambda$ là đơn và các trị riêng khác $\lambda_2, \ldots, \lambda_N$ có $|\lambda_k| < \lambda$, theo @thm:man-perron-frobenius. Vết là tổng các trị riêng tính cả bội, nên $\operatorname{tr} A^n = \lambda^n + \sum_{k \ge 2} \lambda_k^n$, và tổng chia cho $\lambda^n$ dần tới $0$.
 :::
 
 Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tôpô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.

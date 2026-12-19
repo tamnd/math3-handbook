@@ -26,13 +26,13 @@ một tích trên các quỹ đạo tuần hoàn $\gamma$ của $f$, với $|\ga
 ## Dịch con kiểu hữu hạn
 
 ::: theorem thm:symb-zeta (Bowen và Lanford)
-Cho $A$ là một ma trận gồm các số $0$ và $1$, với $\lambda$ là độ lớn lớn nhất của một giá trị riêng. Hàm zeta của phép dịch của $\Sigma_A$ là
+Cho $A$ là một ma trận gồm các số $0$ và $1$, với $\lambda$ là độ lớn lớn nhất của một trị riêng. Hàm zeta của phép dịch của $\Sigma_A$ là
 $$ \zeta(t) = \frac{1}{\det(I - tA)} $$ {#eq:symb-zeta-det}
 với $|t| < 1/\lambda$, và dưới dạng chuỗi lũy thừa hình thức. Nói riêng, nó là nghịch đảo của một đa thức bậc không quá $N$.
 :::
 
 ::: proof
-Cho $\lambda_1, \ldots, \lambda_N$ là các giá trị riêng phức của $A$, tính cả bội. Khi đó $\operatorname{tr} A^n = \sum_k \lambda_k^n$, vì các giá trị riêng của $A^n$ là các số $\lambda_k^n$, và $\det(I - tA) = \prod_k (1 - \lambda_k t)$. Theo @thm:symb-trace, với $|t| < 1/\lambda$,
+Cho $\lambda_1, \ldots, \lambda_N$ là các trị riêng phức của $A$, tính cả bội. Khi đó $\operatorname{tr} A^n = \sum_k \lambda_k^n$, vì các trị riêng của $A^n$ là các số $\lambda_k^n$, và $\det(I - tA) = \prod_k (1 - \lambda_k t)$. Theo @thm:symb-trace, với $|t| < 1/\lambda$,
 $$ \sum_{n \ge 1} \frac{\operatorname{tr} A^n}{n} t^n = \sum_{k = 1}^{N} \sum_{n \ge 1} \frac{(\lambda_k t)^n}{n} = - \sum_{k = 1}^{N} \log(1 - \lambda_k t) , $$
 với nhánh chính của lôgarit, vì $|\lambda_k t| < 1$. Lấy hàm mũ ta được $\prod_k (1 - \lambda_k t)^{-1} = 1/\det(I - tA)$. Hai chuỗi lũy thừa trùng nhau trên một đĩa tâm $0$ có cùng các hệ số, nên đẳng thức cũng đúng cho các chuỗi hình thức.
 :::

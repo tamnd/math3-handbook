@@ -4918,7 +4918,7 @@
 - id: eigenvalue-problem-ode
   term:
     en: eigenvalue problem
-    vi: bài toán giá trị riêng
+    vi: bài toán trị riêng
   forms:
     en: [eigenvalue problems, eigenfunction, eigenfunctions]
   home: N4/07-boundary-value/05-bvp-eigen
@@ -5853,7 +5853,7 @@
 - id: resonant-eigenvalues
   term:
     en: resonant eigenvalues
-    vi: giá trị riêng cộng hưởng
+    vi: trị riêng cộng hưởng
   forms:
     en: []
   home: N10/02-hartman-grobman/05-hgr-not-smooth

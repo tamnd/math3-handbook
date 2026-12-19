@@ -25,10 +25,10 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Ma trận
 
-8. Tìm các giá trị riêng của $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$. Chứng tỏ rằng một giá trị lớn hơn 1 và giá trị kia nằm giữa 0 và 1.
+8. Tìm các trị riêng của $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$. Chứng tỏ rằng một giá trị lớn hơn 1 và giá trị kia nằm giữa 0 và 1.
 9. Cho $J = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$. Tính $J^n$ với mọi $n \ge 1$.
 10. Tìm bán kính phổ của $A = \begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$. Giới hạn của $\|A^n\|^{1/n}$ khi $n \to \infty$ là gì?
-11. Cho $B = \begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$. Chứng tỏ rằng mọi phần tử của $B^2$ đều dương. Định lý Perron-Frobenius nói gì về giá trị riêng có môđun lớn nhất của $B$?
+11. Cho $B = \begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$. Chứng tỏ rằng mọi phần tử của $B^2$ đều dương. Định lý Perron-Frobenius nói gì về trị riêng có môđun lớn nhất của $B$?
 
 ## Phương trình vi phân
 

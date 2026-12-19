@@ -41,7 +41,7 @@ Với $\gamma > 0$, cho $C^u_\gamma = \{ (v_u, v_s) : |v_s| \le \gamma |v_u| \}$
 Cho $A$ là ma trận có các hàng $(2, 0)$ và $(1, \frac12)$.
 
 1. Chứng minh rằng $A$ biến đường thẳng $y = s x$ lên đường thẳng $y = s' x$ với $s' = \frac12 + \frac14 s$.
-2. Tìm giới hạn của các hệ số góc $s_k$ của $A^k$ áp dụng cho trục $x$, và tốc độ hội tụ của chúng. Bạn đã tìm được vectơ riêng nào của $A$, và tốc độ liên hệ thế nào với các giá trị riêng?
+2. Tìm giới hạn của các hệ số góc $s_k$ của $A^k$ áp dụng cho trục $x$, và tốc độ hội tụ của chúng. Bạn đã tìm được vectơ riêng nào của $A$, và tốc độ liên hệ thế nào với các trị riêng?
 :::
 
 ::: exercise exr:stm-perron-flow {level=2}

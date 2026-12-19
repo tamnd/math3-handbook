@@ -20,7 +20,7 @@ Chuyên khảo năm 1922 của Watson tập hợp lý thuyết về các hàm Be
 
 ## Đi tiếp từ đây
 
-Chương 7 đặt phương trình Legendre và phương trình Bessel với các điều kiện ở cả hai đầu của một khoảng, và Chương 8 chứng minh định lý so sánh Sturm đã dùng trong @sec:frob-bessel-zeros. Ở đó tính trực giao của @thm:frob-legendre-orthogonal và của @exr:frob-hermite-orthogonal trở thành một trường hợp của tính trực giao của các hàm riêng của một bài toán Sturm-Liouville, và các không điểm của $J_\nu$ trở thành các giá trị riêng.
+Chương 7 đặt phương trình Legendre và phương trình Bessel với các điều kiện ở cả hai đầu của một khoảng, và Chương 8 chứng minh định lý so sánh Sturm đã dùng trong @sec:frob-bessel-zeros. Ở đó tính trực giao của @thm:frob-legendre-orthogonal và của @exr:frob-hermite-orthogonal trở thành một trường hợp của tính trực giao của các hàm riêng của một bài toán Sturm-Liouville, và các không điểm của $J_\nu$ trở thành các trị riêng.
 
 N5 xét cùng các phương trình đó với biến phức. Một nghiệm tại một điểm thường được thác triển dọc theo mỗi đường đi tránh các điểm kỳ dị, và bán kính của @ex:frob-radius là khoảng cách tới điểm kỳ dị gần nhất trong mặt phẳng phức. Đi vòng quanh một điểm kỳ dị chính quy nhân $t^r$ với $e^{2\pi i r}$ và cộng một bội của $2\pi i$ vào $\ln t$, điều này giải thích các số mũ và các logarit của chương này.
 

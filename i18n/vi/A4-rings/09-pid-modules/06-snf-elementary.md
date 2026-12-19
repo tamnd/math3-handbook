@@ -62,7 +62,7 @@ Vì $720 = 2^4 \cdot 3^2 \cdot 5$, một nhóm abel cấp $720$ có các ước 
 Nhóm là cyclic chỉ ở hàng đầu tiên. @sec:snf-uniqueness chỉ ra rằng mười nhóm này đôi một không đẳng cấu.
 :::
 
-Trên $F[x]$, các ước sơ cấp là các lũy thừa của các đa thức bất khả quy. Trên $\mathbb{C}$, mọi đa thức bất khả quy đều là $x - \lambda$, sai khác một phần tử khả nghịch, nên các ước sơ cấp của $V_A$ là các lũy thừa $(x - \lambda)^e$. Mỗi lũy thừa cho một khối Jordan cỡ $e$ ứng với giá trị riêng $\lambda$, và đó là cách Chương 10 thu lại dạng Jordan.
+Trên $F[x]$, các ước sơ cấp là các lũy thừa của các đa thức bất khả quy. Trên $\mathbb{C}$, mọi đa thức bất khả quy đều là $x - \lambda$, sai khác một phần tử khả nghịch, nên các ước sơ cấp của $V_A$ là các lũy thừa $(x - \lambda)^e$. Mỗi lũy thừa cho một khối Jordan cỡ $e$ ứng với trị riêng $\lambda$, và đó là cách Chương 10 thu lại dạng Jordan.
 
 ## Tính cấu trúc
 

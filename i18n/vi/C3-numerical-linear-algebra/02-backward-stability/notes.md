@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-J. Wilkinson đã biến phân tích sai số ngược thành công cụ tiêu chuẩn của đại số tuyến tính số. Bài báo của ông về phép nghịch đảo ma trận [@wilkinson1961] chỉ ra rằng phép khử có chọn trụ giải một hệ gần đó. Cuốn sách năm 1963 của ông [@wilkinson1963] làm điều tương tự cho các phép toán cơ bản, với mô hình @eq:bks-model và các cận mà @lem:bks-gamma-rules thu thập. W. Givens đã dùng ý tưởng về một sai số ngược cho các bài toán giá trị riêng vài năm trước đó, nhưng chính Wilkinson đã biến nó thành một phương pháp.
+J. Wilkinson đã biến phân tích sai số ngược thành công cụ tiêu chuẩn của đại số tuyến tính số. Bài báo của ông về phép nghịch đảo ma trận [@wilkinson1961] chỉ ra rằng phép khử có chọn trụ giải một hệ gần đó. Cuốn sách năm 1963 của ông [@wilkinson1963] làm điều tương tự cho các phép toán cơ bản, với mô hình @eq:bks-model và các cận mà @lem:bks-gamma-rules thu thập. W. Givens đã dùng ý tưởng về một sai số ngược cho các bài toán trị riêng vài năm trước đó, nhưng chính Wilkinson đã biến nó thành một phương pháp.
 
 W. Oettli và W. Prager đã hỏi khi nào một nghiệm xấp xỉ tương thích với dữ liệu chỉ được biết tới các dung sai cho trước, và tìm ra @thm:bks-oettli-prager [@oettli1964]. J. Rigal và J. Gaches trả lời câu hỏi theo chuẩn ba năm sau đó [@rigal1967]. Cả hai bài báo được viết cho dữ liệu có sai số đo. Việc dùng chúng làm phép kiểm tra cho các nghiệm tính được đến sau.
 
@@ -18,7 +18,7 @@ Chuẩn IEEE năm 1985, với W. Kahan là kiến trúc sư chính, đã cố đ
 
 ## Đi tiếp từ đây
 
-Chương 3 áp dụng các công cụ của chương này cho phép khử Gauss: sai số ngược của LU phụ thuộc vào hệ số tăng trưởng, và tinh chỉnh lặp với độ chính xác hỗn hợp làm giảm sai số ngược theo thành phần, như @fig:bks-oettli-prager cho thấy. Chương 4 chứng minh rằng QR Householder là ổn định ngược theo nghĩa chuẩn, còn phương pháp phương trình chuẩn thì không. Các Chương 6 và 7 đo sai số ngược của các giá trị riêng bằng phần dư, như trong @exr:bks-eigen-backward.
+Chương 3 áp dụng các công cụ của chương này cho phép khử Gauss: sai số ngược của LU phụ thuộc vào hệ số tăng trưởng, và tinh chỉnh lặp với độ chính xác hỗn hợp làm giảm sai số ngược theo thành phần, như @fig:bks-oettli-prager cho thấy. Chương 4 chứng minh rằng QR Householder là ổn định ngược theo nghĩa chuẩn, còn phương pháp phương trình chuẩn thì không. Các Chương 6 và 7 đo sai số ngược của các trị riêng bằng phần dư, như trong @exr:bks-eigen-backward.
 
 Các phương pháp lặp của các Chương 9 tới 13 dừng khi một sai số ngược nhỏ. Phép kiểm tra $\lVert r \rVert \le \mathrm{tol} \, (\lVert A \rVert \, \lVert x \rVert + \lVert b \rVert)$ chính là @thm:bks-rigal-gaches dưới một dạng khác. Các cận sai số chạy cùng phép tính quay lại trong các ước lượng sai số của các bộ giải lặp.
 

@@ -16,7 +16,7 @@ C. Berge đưa ra các đồ thị hoàn hảo và phát biểu hai giả thuy�
 
 ## Đi tiếp từ đây
 
-Chương 6 tô màu các cạnh, Chương 7 cho mỗi đỉnh một danh sách màu riêng, và Chương 8 liên hệ các cách tô màu với các số cực trị. Chương 10 chặn $\chi(G)$ bằng các giá trị riêng của ma trận kề, và Chương 12 trở lại với định lý bốn màu và với tô màu trên các mặt. D4 Phương pháp xác suất phát triển đồ thị ngẫu nhiên $\mathcal{G}(n, p)$ vượt xa Mục 5.4. D10 Lý thuyết đồ thị cấu trúc trình bày các đồ thị hoàn hảo và định lý đồ thị hoàn hảo mạnh. Đa thức sắc độ là một trường hợp đặc biệt của đa thức Tutte của một matroid, mà D13 nghiên cứu.
+Chương 6 tô màu các cạnh, Chương 7 cho mỗi đỉnh một danh sách màu riêng, và Chương 8 liên hệ các cách tô màu với các số cực trị. Chương 10 chặn $\chi(G)$ bằng các trị riêng của ma trận kề, và Chương 12 trở lại với định lý bốn màu và với tô màu trên các mặt. D4 Phương pháp xác suất phát triển đồ thị ngẫu nhiên $\mathcal{G}(n, p)$ vượt xa Mục 5.4. D10 Lý thuyết đồ thị cấu trúc trình bày các đồ thị hoàn hảo và định lý đồ thị hoàn hảo mạnh. Đa thức sắc độ là một trường hợp đặc biệt của đa thức Tutte của một matroid, mà D13 nghiên cứu.
 
 ## Sách khác
 

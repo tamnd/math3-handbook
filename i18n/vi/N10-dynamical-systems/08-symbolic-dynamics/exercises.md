@@ -62,7 +62,7 @@ Cho $T_3(x) = 3x$ với $x \le \frac12$ và $T_3(x) = 3 - 3x$ với $x \ge \frac
 Cho $T$ là ánh xạ lều, và dùng các điểm $0, \frac13, \frac12, \frac23, 1$.
 
 1. Chứng minh rằng chúng cho một phân hoạch Markov của $T$ thành bốn khoảng, và tìm ma trận chuyển $M$ của nó.
-2. Chứng minh rằng độ dài của các khoảng tạo thành một vectơ riêng của $M$ ứng với giá trị riêng $2$.
+2. Chứng minh rằng độ dài của các khoảng tạo thành một vectơ riêng của $M$ ứng với trị riêng $2$.
 3. Tính $\operatorname{tr} M^n$ với $n = 1, 2, 3$, và so sánh với $2^n$ điểm với $T^n(x) = x$. Những điểm tuần hoàn nào có nhiều hơn một mã, và chúng có những mã nào?
 :::
 

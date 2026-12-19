@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:symb-perron
-1. Các giá trị riêng là $2$ và $0$, nên $\lambda = 2$. Mọi từ đều được phép, và $W_n = 2^n$.
+1. Các trị riêng là $2$ và $0$, nên $\lambda = 2$. Mọi từ đều được phép, và $W_n = 2^n$.
 2. Không. Ký hiệu $0$ có thể đi sau $0$, và $1$ có thể đi sau $0$ và $1$, nhưng $0$ không bao giờ đi sau $1$. Vậy $\Sigma_A$ gồm $\overline{0}$ và các điểm $0^k \overline{1}$ với $k \ge 0$. Không điểm nào của $[1]$ từng được biến vào $[0]$, và $A$ khả quy.
 3. $W_{21} \approx \varphi \cdot 17711 = 28657.0$, và thực ra $W_{21} = F_{23} = 28657$.
 :::
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:symb-golden-trace
 1. $A^2 = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$, $A^4 = \begin{bmatrix} 5 & 3 \\ 3 & 2 \end{bmatrix}$ và $A^5 = \begin{bmatrix} 8 & 5 \\ 5 & 3 \end{bmatrix}$, nên $\operatorname{tr} A^5 = 11$.
 2. Các điểm là $\overline{w}$ với các từ vòng $w$ độ dài $5$ không có hai số $1$ kề nhau. Đó là $00000$; năm từ có một số $1$, từ $10000$ đến $00001$; và năm từ có hai số $1$, $10100$, $01010$, $00101$, $10010$ và $01001$. Không thể đặt ba số $1$ trên một vòng độ dài $5$ mà không có hai số kề nhau.
-3. $A$ có các giá trị riêng $\varphi$ và $-1/\varphi$, và vết của $A^n$ là tổng các lũy thừa bậc $n$ của chúng. Tại $n = 5$, $\varphi^5 = 11.0902$ và $(-1/\varphi)^5 = -0.0902$.
+3. $A$ có các trị riêng $\varphi$ và $-1/\varphi$, và vết của $A^n$ là tổng các lũy thừa bậc $n$ của chúng. Tại $n = 5$, $\varphi^5 = 11.0902$ và $(-1/\varphi)^5 = -0.0902$.
 :::
 
 ::: solution exr:symb-prime-six
@@ -175,5 +175,5 @@ và $\operatorname{tr} A^n = \operatorname{tr} M^n = \lambda^n + \lambda^{-n}$ v
 ::: solution exr:symb-bowen-source
 1. Bowen và Lanford xét các thu hẹp của phép dịch lên các tập con đóng bất biến, và họ chứng minh rằng $\zeta = 1/\det(I - tA)$ với một dịch con kiểu hữu hạn có ma trận $A$.
 2. Lập luận của họ là một phép đếm. Họ chỉ ra rằng hàm zeta của các dịch con nhận không đếm được giá trị, trong khi chỉ có đếm được các hàm hữu tỉ với hệ số hữu tỉ. Vậy một số dịch con có hàm zeta không hữu tỉ.
-3. Theo định lý Cayley-Hamilton, $A^N = c_1 A^{N-1} + \cdots + c_N I$, trong đó $\det(tI - A) = t^N - c_1 t^{N-1} - \cdots - c_N$. Nhân với $A^{n-N}$ và lấy vết ta được $N_n = c_1 N_{n-1} + \cdots + c_N N_{n-N}$ với $n > N$. Với $B$ đây là $N_n = N_{n-1} + N_{n-3}$. Khi đó $q(t) \sum_n N_n t^{n-1}$ là một đa thức với $q(t) = 1 - c_1 t - \cdots - c_N t^N$. Vậy $\frac{d}{dt} \log \zeta$ hữu tỉ. Để chính $\zeta$ hữu tỉ thì cần thêm, đó là các giá trị riêng trong chứng minh của @thm:symb-zeta.
+3. Theo định lý Cayley-Hamilton, $A^N = c_1 A^{N-1} + \cdots + c_N I$, trong đó $\det(tI - A) = t^N - c_1 t^{N-1} - \cdots - c_N$. Nhân với $A^{n-N}$ và lấy vết ta được $N_n = c_1 N_{n-1} + \cdots + c_N N_{n-N}$ với $n > N$. Với $B$ đây là $N_n = N_{n-1} + N_{n-3}$. Khi đó $q(t) \sum_n N_n t^{n-1}$ là một đa thức với $q(t) = 1 - c_1 t - \cdots - c_N t^N$. Vậy $\frac{d}{dt} \log \zeta$ hữu tỉ. Để chính $\zeta$ hữu tỉ thì cần thêm, đó là các trị riêng trong chứng minh của @thm:symb-zeta.
 :::

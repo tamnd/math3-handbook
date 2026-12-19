@@ -43,7 +43,7 @@ Dùng hàm Decompose của gói erlangen với $\varepsilon = 0$ cho phép đố
 :::
 
 ::: exercise exr:erl-three-reflections-axis {level=3}
-Hãy cho một chứng minh thứ hai của @thm:erl-three-reflections cho $\mathrm{O}(3)$. Chứng tỏ rằng mỗi $A$ thuộc $\mathrm{O}(3)$ có một vectơ riêng $u$ với giá trị riêng $\det A$, bằng cách tính $\det(A - \det A \cdot I)$. Sau đó dùng $u$ thay cho $e_3$.
+Hãy cho một chứng minh thứ hai của @thm:erl-three-reflections cho $\mathrm{O}(3)$. Chứng tỏ rằng mỗi $A$ thuộc $\mathrm{O}(3)$ có một vectơ riêng $u$ với trị riêng $\det A$, bằng cách tính $\det(A - \det A \cdot I)$. Sau đó dùng $u$ thay cho $e_3$.
 :::
 
 ::: exercise exr:erl-cd-sharp {level=3}

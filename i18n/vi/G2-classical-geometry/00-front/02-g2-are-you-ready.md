@@ -16,7 +16,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 2. Cho $\mathbf{u} = (3/5, 4/5)$. Chứng tỏ rằng ma trận $S = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$ giữ nguyên $\mathbf{u}$ và đưa $(-4/5, 3/5)$ thành vectơ đối của nó. Tính $S^{\mathsf{T}} S$ và $\det S$.
 3. Tính $(1, 2, 3) \times (0, 1, 1)$, và kiểm tra rằng nó trực giao với cả hai vectơ.
 4. Tính định thức của ma trận có các hàng $(1, 2, 1)$, $(0, 1, 3)$ và $(2, 1, 0)$.
-5. Tìm các giá trị riêng và một cơ sở trực chuẩn gồm các vectơ riêng của $\begin{bmatrix} 3 & 1 \\ 1 & 3 \end{bmatrix}$.
+5. Tìm các trị riêng và một cơ sở trực chuẩn gồm các vectơ riêng của $\begin{bmatrix} 3 & 1 \\ 1 & 3 \end{bmatrix}$.
 6. Cho $Q$ là một ma trận thực $n \times n$ với $Q^{\mathsf{T}} Q = I$. Chứng minh rằng $\lVert Q\mathbf{x} \rVert = \lVert \mathbf{x} \rVert$ với mọi $\mathbf{x}$, và rằng $\det Q = \pm 1$.
 7. Trong tọa độ thuần nhất, một điểm $(x, y)$ của mặt phẳng là $(x, y, 1)$. Viết ma trận $3 \times 3$ của phép tịnh tiến theo $(2, -1)$, và ma trận của phép quay $90^\circ$ quanh điểm $(1, 0)$.
 
