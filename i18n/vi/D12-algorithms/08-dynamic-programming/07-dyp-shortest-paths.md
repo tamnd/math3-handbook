@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các thuật toán đường đi ngắn nhất của Chương 6 là các quy hoạch động, và các bài toán con của chúng giải thích thời gian chạy của chúng.
 
-- Trong một đồ thị không chu trình, bài toán con của một đỉnh $v$ là khoảng cách từ $s$ tới $v$, và các cung của nó là các cung đi vào $v$. Thứ tự tô pô (@def:gra-topological) là một thứ tự của đồ thị bài toán con, và @alg:gra-dag-paths điền bảng trong $O(n + m)$ bước.
+- Trong một đồ thị không chu trình, bài toán con của một đỉnh $v$ là khoảng cách từ $s$ tới $v$, và các cung của nó là các cung đi vào $v$. Thứ tự tôpô (@def:gra-topological) là một thứ tự của đồ thị bài toán con, và @alg:gra-dag-paths điền bảng trong $O(n + m)$ bước.
 - Khi có chu trình, các khoảng cách tới các đỉnh phụ thuộc lẫn nhau, và đồ thị bài toán con sẽ có một chu trình. Bellman-Ford thêm một số đếm các cung: cho $d_k(v)$ là trọng số nhỏ nhất của một hành trình từ $s$ tới $v$ có nhiều nhất $k$ cung. Khi đó $d_k(v) = \min\bigl(d_{k-1}(v), \min_{(u, v)} (d_{k-1}(u) + w(u, v))\bigr)$, và $k \le n - 1$ là đủ khi không có chu trình âm. Đây là @alg:gra-bellman-ford, với $n$ vòng gồm $m$ phép nới lỏng.
 - Floyd-Warshall giới hạn các đỉnh trong. Cho $d_k(i, j)$ là trọng số nhỏ nhất của một đường đi từ $i$ tới $j$ có các đỉnh trong nằm trong $\{1, \dots, k\}$. Một đường đi tốt nhất như vậy dùng $k$ một lần hoặc không dùng, nên $d_k(i, j) = \min\bigl(d_{k-1}(i, j), d_{k-1}(i, k) + d_{k-1}(k, j)\bigr)$. Bảng có $n^3$ mục, mỗi mục trong $O(1)$ bước (@alg:gra-floyd-warshall).
 

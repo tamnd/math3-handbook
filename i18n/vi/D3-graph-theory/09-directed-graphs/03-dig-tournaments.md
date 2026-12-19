@@ -33,7 +33,7 @@ Với một giải đấu $T$ trên $n$ đỉnh, các điều sau là tương đ
 ::: proof
 Cho $T$ là bắc cầu, và giả sử $v_1, v_2, \dots, v_k, v_1$ là một chu trình có hướng. Tính bắc cầu dọc theo $v_1 \to v_2 \to \dots \to v_k$ cho $v_1 \to v_k$, nhưng $v_k \to v_1$, và chỉ một trong hai cung có mặt. Vậy 1 kéo theo 2.
 
-Cho $T$ không có chu trình có hướng. Theo @thm:dig-topological-order, nó có một thứ tự tô pô $v_1, \dots, v_n$. Mỗi cặp được nối bởi một cung, và mọi cung đều đi về phía trước, nên $v_i$ thắng đúng $n - i$ đỉnh đứng sau nó. Vậy 2 kéo theo 3.
+Cho $T$ không có chu trình có hướng. Theo @thm:dig-topological-order, nó có một thứ tự tôpô $v_1, \dots, v_n$. Mỗi cặp được nối bởi một cung, và mọi cung đều đi về phía trước, nên $v_i$ thắng đúng $n - i$ đỉnh đứng sau nó. Vậy 2 kéo theo 3.
 
 Cho các điểm là $0, \dots, n - 1$. Đỉnh $u$ có điểm $n - 1$ thắng mọi đỉnh khác. Trong $T - u$, mọi đỉnh khác giữ nguyên điểm của mình, nên các điểm của $T - u$ là $0, \dots, n - 2$. Theo quy nạp theo $n$, $T - u$ là bắc cầu, và vì $u$ thắng tất cả, $T$ là bắc cầu. Vậy 3 kéo theo 1.
 :::

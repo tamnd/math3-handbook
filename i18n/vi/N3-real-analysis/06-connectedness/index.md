@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - chứng minh rằng các tập con liên thông của $\mathbb{R}$ là các khoảng, và suy ra định lý giá trị trung gian từ điều này;
 - dùng ảnh, hợp có một điểm chung và bao đóng để chỉ ra rằng các tập là liên thông;
 - tìm các thành phần liên thông của một tập, và các ε-thành phần của một tập hữu hạn bằng một chương trình;
-- phân biệt các tập liên thông với các tập liên thông đường, với đường cong sin của nhà tô pô làm ví dụ;
+- phân biệt các tập liên thông với các tập liên thông đường, với đường cong sin của nhà tôpô làm ví dụ;
 - dùng tính liên thông và các điểm cắt để chỉ ra rằng hai không gian không đồng phôi.
 
 ## Kiến thức cần có

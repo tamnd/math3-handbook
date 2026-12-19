@@ -17,7 +17,7 @@ Cho $f(x, \mu)$ là $C^1$ gần $(p_0, \mu_0)$, và cho $p_0$ là một điểm 
 
 1. $p(\mu)$ là điểm bất động duy nhất của $f_\mu$ trong $V$;
 2. $p(\mu)$ là hyperbolic, và $D_x f_\mu(p(\mu))$ có số trị riêng bên trong đường tròn đơn vị bằng số trị riêng như vậy của $D_x f_{\mu_0}(p_0)$;
-3. $f_\mu$ gần $p(\mu)$ liên hợp tô pô với $f_{\mu_0}$ gần $p_0$.
+3. $f_\mu$ gần $p(\mu)$ liên hợp tôpô với $f_{\mu_0}$ gần $p_0$.
 :::
 
 ::: proof

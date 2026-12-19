@@ -35,7 +35,7 @@ Cho $f$ là một hàm liên tục trên đường tròn đơn vị $S^1 \subset
 :::
 
 ::: remark rem:top-connected (Tập liên thông)
-Một tập $A$ là [liên thông]{.idx} nếu nó không phải là hợp của hai tập khác rỗng rời nhau, mỗi tập mở tương đối trong $A$. Mỗi tập liên thông đường là liên thông, và với các tập mở của $\mathbb{R}^n$ hai khái niệm trùng nhau (@exr:top-open-connected). Phần lớn sách về tô pô bắt đầu với tính liên thông, vì nó chỉ dùng các tập mở. Trong sách này các đường đi là đủ.
+Một tập $A$ là [liên thông]{.idx} nếu nó không phải là hợp của hai tập khác rỗng rời nhau, mỗi tập mở tương đối trong $A$. Mỗi tập liên thông đường là liên thông, và với các tập mở của $\mathbb{R}^n$ hai khái niệm trùng nhau (@exr:top-open-connected). Phần lớn sách về tôpô bắt đầu với tính liên thông, vì nó chỉ dùng các tập mở. Trong sách này các đường đi là đủ.
 :::
 
 ::: check chk:top-connected

@@ -16,4 +16,4 @@ C8 đọc Bellman-Ford và Floyd-Warshall như các quy hoạch động, và cá
 
 ## Sách khác
 
-T. H. Cormen, C. E. Leiserson, R. L. Rivest và C. Stein [@cormen2022, Chapters 20, 22 and 23] trình bày tìm kiếm theo chiều sâu, các thành phần liên thông mạnh, đường đi ngắn nhất từ một nguồn và giữa mọi cặp đỉnh, và các ràng buộc hiệu ở khoảng cùng mức độ. D. E. Knuth [@knuth1968, Section 2.2.3] trình bày sắp xếp tô pô bằng danh sách liên kết, bằng cách đếm các phần tử đứng trước của mỗi mục.
+T. H. Cormen, C. E. Leiserson, R. L. Rivest và C. Stein [@cormen2022, Chapters 20, 22 and 23] trình bày tìm kiếm theo chiều sâu, các thành phần liên thông mạnh, đường đi ngắn nhất từ một nguồn và giữa mọi cặp đỉnh, và các ràng buộc hiệu ở khoảng cùng mức độ. D. E. Knuth [@knuth1968, Section 2.2.3] trình bày sắp xếp tôpô bằng danh sách liên kết, bằng cách đếm các phần tử đứng trước của mỗi mục.

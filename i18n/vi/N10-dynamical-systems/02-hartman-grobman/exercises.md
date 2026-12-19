@@ -26,7 +26,7 @@ Cho $H(x, y) = (1 - a x^2 + y, \, 0.3 x)$ với $a = 0.3$. Tìm chính xác hai 
 :::
 
 ::: exercise exr:hgr-classify {level=2}
-Cho $\lambda, \mu$ là các số thực với $|\lambda|, |\mu| \notin \{ 0, 1 \}$. Chứng minh rằng các ánh xạ $x \mapsto \lambda x$ và $x \mapsto \mu x$ của $\mathbb{R}$ liên hợp tô pô khi và chỉ khi $\lambda$ và $\mu$ cùng dấu và hoặc cả hai $|\lambda|, |\mu| < 1$ hoặc cả hai $|\lambda|, |\mu| > 1$. (Gợi ý: thử $h(x) = \operatorname{sign}(x) |x|^\alpha$, và lưu ý rằng một phép đồng phôi của $\mathbb{R}$ là đơn điệu.)
+Cho $\lambda, \mu$ là các số thực với $|\lambda|, |\mu| \notin \{ 0, 1 \}$. Chứng minh rằng các ánh xạ $x \mapsto \lambda x$ và $x \mapsto \mu x$ của $\mathbb{R}$ liên hợp tôpô khi và chỉ khi $\lambda$ và $\mu$ cùng dấu và hoặc cả hai $|\lambda|, |\mu| < 1$ hoặc cả hai $|\lambda|, |\mu| > 1$. (Gợi ý: thử $h(x) = \operatorname{sign}(x) |x|^\alpha$, và lưu ý rằng một phép đồng phôi của $\mathbb{R}$ là đơn điệu.)
 :::
 
 ::: exercise exr:hgr-adapted-two {level=2}
@@ -38,7 +38,7 @@ Cho $A$ là ma trận có các hàng $(0, 1)$ và $(-\frac12, 1)$.
 :::
 
 ::: exercise exr:hgr-planar-conjugacy {level=2}
-Chứng minh rằng các ánh xạ tuyến tính $\operatorname{diag}(\frac12, 2)$ và $\operatorname{diag}(\frac13, 5)$ của mặt phẳng liên hợp tô pô, với một phép liên hợp có dạng $h(x, y) = (h_1(x), h_2(y))$. $h$ hoặc $h^{-1}$ có khả vi tại $0$ không?
+Chứng minh rằng các ánh xạ tuyến tính $\operatorname{diag}(\frac12, 2)$ và $\operatorname{diag}(\frac13, 5)$ của mặt phẳng liên hợp tôpô, với một phép liên hợp có dạng $h(x, y) = (h_1(x), h_2(y))$. $h$ hoặc $h^{-1}$ có khả vi tại $0$ không?
 :::
 
 ::: exercise exr:hgr-power-conjugacy {level=2}

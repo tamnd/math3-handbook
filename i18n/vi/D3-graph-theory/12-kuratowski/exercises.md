@@ -27,7 +27,7 @@ Xóa một cặp ghép hoàn hảo khỏi $K_{4,4}$. Kết quả có phẳng kh�
 :::
 
 ::: exercise exr:kur-cubic-minor {level=2}
-Cho $H$ là một đồ thị có bậc lớn nhất nhiều nhất 3. Chứng minh rằng $H$ là một minor của $G$ khi và chỉ khi $H$ là một minor tô pô của $G$.
+Cho $H$ là một đồ thị có bậc lớn nhất nhiều nhất 3. Chứng minh rằng $H$ là một minor của $G$ khi và chỉ khi $H$ là một minor tôpô của $G$.
 :::
 
 ::: exercise exr:kur-outerplanar {level=3}

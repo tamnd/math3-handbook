@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:dig-topological-count {level=1}
-Cho $D$ là một đồ thị có hướng không chu trình. Chứng minh rằng $D$ có đúng một thứ tự tô pô khi và chỉ khi $D$ có một đường đi Hamilton có hướng.
+Cho $D$ là một đồ thị có hướng không chu trình. Chứng minh rằng $D$ có đúng một thứ tự tôpô khi và chỉ khi $D$ có một đường đi Hamilton có hướng.
 :::
 
 ::: exercise exr:dig-strong-components {level=1 compute=true}

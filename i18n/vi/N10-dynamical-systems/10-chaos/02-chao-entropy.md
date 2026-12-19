@@ -1,12 +1,12 @@
 ---
-title: Entropy tô pô
+title: Entropy tôpô
 source: content/N10-dynamical-systems/10-chaos/02-chao-entropy.md
 source_hash: "3f983c6d"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử ta quan sát một quỹ đạo của $f$ trong $n$ bước bằng một dụng cụ không phân biệt được hai điểm gần nhau hơn $\varepsilon$. Ta có thể phân biệt được bao nhiêu quỹ đạo? Với ánh xạ nhân đôi $D$, @fig:chao-separated cho thấy $16$ điểm $j/16$ đều có thể phân biệt được trong $3$ bước ở độ phân giải $\frac14$, dù một số điểm gần nhau hơn $\frac14$. Mỗi bước nhân đôi một khoảng cách nhỏ, nên số quỹ đạo phân biệt được nhân đôi sau mỗi bước thêm vào. Entropy tô pô là tốc độ của sự tăng này.
+Giả sử ta quan sát một quỹ đạo của $f$ trong $n$ bước bằng một dụng cụ không phân biệt được hai điểm gần nhau hơn $\varepsilon$. Ta có thể phân biệt được bao nhiêu quỹ đạo? Với ánh xạ nhân đôi $D$, @fig:chao-separated cho thấy $16$ điểm $j/16$ đều có thể phân biệt được trong $3$ bước ở độ phân giải $\frac14$, dù một số điểm gần nhau hơn $\frac14$. Mỗi bước nhân đôi một khoảng cách nhỏ, nên số quỹ đạo phân biệt được nhân đôi sau mỗi bước thêm vào. Entropy tôpô là tốc độ của sự tăng này.
 
 ::: figure fig:chao-separated {fig=n10-chao-separated panels=1 width=0.8}
 Các điểm $j/16$, $0 \le j \le 15$, dưới ánh xạ nhân đôi trên đường tròn, được cắt mở tại $0$. Hàng $i$ chỉ ra $D^i(j/16)$ với $i = 0, 1, 2$. Mỗi cặp điểm cách nhau ít nhất $\frac14$ ở một hàng nào đó, nên chúng tạo thành một tập $(3, \frac14)$-tách; hai hàng là không đủ. Cặp $0$, $\frac1{16}$ được tô màu nhấn đạt khoảng cách $\frac14$, dấu ngoặc, ở hàng $2$.
@@ -14,7 +14,7 @@ Các điểm $j/16$, $0 \le j \le 15$, dưới ánh xạ nhân đôi trên đư�
 
 Cho $f \colon X \to X$ là một ánh xạ liên tục của một không gian mêtric compact. Với $n \ge 1$ đặt
 $$ d_n(x, y) = \max_{0 \le i < n} d(f^i(x), f^i(y)) , $$ {#eq:chao-bowen-metric}
-khoảng cách lớn nhất giữa hai quỹ đạo trong $n$ bước đầu tiên. Đây là một mêtric trên $X$, và nó cho cùng tô pô như $d$, vì mỗi $f^i$ liên tục.
+khoảng cách lớn nhất giữa hai quỹ đạo trong $n$ bước đầu tiên. Đây là một mêtric trên $X$, và nó cho cùng tôpô như $d$, vì mỗi $f^i$ liên tục.
 
 ::: definition def:chao-separated (Tập tách và tập phủ)
 Cho $n \ge 1$ và $\varepsilon > 0$. Một tập $E \subseteq X$ là một **tập tách** $(n, \varepsilon)$ nếu $d_n(x, y) \ge \varepsilon$ với mọi $x \ne y$ trong $E$. Một tập $F \subseteq X$ là một **tập phủ** $(n, \varepsilon)$ nếu với mỗi $x \in X$ có một $y \in F$ với $d_n(x, y) < \varepsilon$. Gọi $s(n, \varepsilon)$ là số điểm lớn nhất của một tập $(n, \varepsilon)$-tách, và $r(n, \varepsilon)$ là số điểm nhỏ nhất của một tập $(n, \varepsilon)$-phủ.
@@ -23,10 +23,10 @@ Cho $n \ge 1$ và $\varepsilon > 0$. Một tập $E \subseteq X$ là một **t�
 Cả hai số đều hữu hạn, vì $X$ compact đối với $d_n$. Một tập tách mà không thể thêm điểm nào vào nữa là một tập phủ, và hai điểm của một tập tách không thể cùng nằm trong khoảng $\frac\varepsilon2$ quanh một điểm. Vậy
 $$ r(n, \varepsilon) \le s(n, \varepsilon) \le r(n, \tfrac\varepsilon2) . $$ {#eq:chao-r-s}
 
-::: definition def:chao-entropy (Entropy tô pô)
+::: definition def:chao-entropy (Entropy tôpô)
 Đặt
 $$ h(f, \varepsilon) = \limsup_{n \to \infty} \frac1n \log s(n, \varepsilon) . $$
-Nó không giảm khi $\varepsilon$ giảm. **Entropy tô pô** của $f$ là $h(f) = \lim_{\varepsilon \to 0} h(f, \varepsilon) = \sup_{\varepsilon > 0} h(f, \varepsilon)$, một số trong $[0, \infty]$.
+Nó không giảm khi $\varepsilon$ giảm. **Entropy tôpô** của $f$ là $h(f) = \lim_{\varepsilon \to 0} h(f, \varepsilon) = \sup_{\varepsilon > 0} h(f, \varepsilon)$, một số trong $[0, \infty]$.
 :::
 
 Theo @eq:chao-r-s, ta được cùng giới hạn khi thay $s(n, \varepsilon)$ bằng $r(n, \varepsilon)$. Các cận trên thường được chứng minh bằng các tập phủ và các cận dưới bằng các tập tách, như trong ví dụ sau.
@@ -35,7 +35,7 @@ Theo @eq:chao-r-s, ta được cùng giới hạn khi thay $s(n, \varepsilon)$ b
 Trên đường tròn với $d(x, y) = \min(|x - y|, 1 - |x - y|)$, ánh xạ nhân đôi nhân đôi mọi khoảng cách nhỏ hơn $\frac14$. Hai điểm $j 2^{-n-1} \ne k 2^{-n-1}$ cách nhau ít nhất $2^{-n-1}$, và nhân đôi khoảng cách đó nhiều nhất $n - 1$ lần đưa nó tới $\frac14$ hoặc hơn. Vậy $2^{n+1}$ điểm này tạo thành một tập $(n, \frac14)$-tách, như trong @fig:chao-separated với $n = 3$, và $h(D) \ge \log 2$. Ngược lại, cho $\varepsilon \le \frac14$. Nếu $d(x, y) < \varepsilon 2^{1-n}$, thì $d(D^i x, D^i y) = 2^i d(x, y) < \varepsilon$ với $i < n$. Vậy các điểm $k \varepsilon 2^{1-n}$ tạo thành một tập $(n, \varepsilon)$-phủ, $r(n, \varepsilon) \le 2^{n-1}/\varepsilon + 1$, và $h(D) = \log 2$.
 :::
 
-Entropy chỉ phụ thuộc vào tô pô. Lý do là nó không tăng qua một phép nửa liên hợp, và một mêtric khác có cùng tô pô cho một phép liên hợp, đó là ánh xạ đồng nhất.
+Entropy chỉ phụ thuộc vào tôpô. Lý do là nó không tăng qua một phép nửa liên hợp, và một mêtric khác có cùng tôpô cho một phép liên hợp, đó là ánh xạ đồng nhất.
 
 ::: theorem thm:chao-entropy-conjugacy (Entropy và phép nửa liên hợp)
 Cho $f \colon X \to X$ và $g \colon Y \to Y$ là các ánh xạ liên tục của các không gian mêtric compact, và cho $\varphi$ là một phép nửa liên hợp từ $f$ tới $g$. Khi đó $h(g) \le h(f)$. Nếu $\varphi$ là một phép liên hợp, thì $h(g) = h(f)$.

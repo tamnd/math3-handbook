@@ -19,7 +19,7 @@ Mọi đồ thị có hướng không chu trình có đúng một nhân.
 :::
 
 ::: proof
-Lấy một thứ tự tô pô $v_1, \dots, v_n$ theo @thm:dig-topological-order, nên mọi cung tại $v_i$ mà rời khỏi $v_i$ đều kết thúc tại một đỉnh đứng sau. Lần lượt quyết định $v_n, v_{n-1}, \dots, v_1$ theo @eq:dig-kernel-rule. Khi tới $v_i$, mọi đầu của các cung rời khỏi $v_i$ đều đã được quyết định, nên quy tắc xác định việc $v_i \in K$ hay không. Tập được dựng theo cách này thỏa mãn quy tắc tại mọi đỉnh, nên nó là một nhân. Mọi nhân thỏa mãn quy tắc, nên nó được dựng theo cùng cách đó, và nhân là duy nhất.
+Lấy một thứ tự tôpô $v_1, \dots, v_n$ theo @thm:dig-topological-order, nên mọi cung tại $v_i$ mà rời khỏi $v_i$ đều kết thúc tại một đỉnh đứng sau. Lần lượt quyết định $v_n, v_{n-1}, \dots, v_1$ theo @eq:dig-kernel-rule. Khi tới $v_i$, mọi đầu của các cung rời khỏi $v_i$ đều đã được quyết định, nên quy tắc xác định việc $v_i \in K$ hay không. Tập được dựng theo cách này thỏa mãn quy tắc tại mọi đỉnh, nên nó là một nhân. Mọi nhân thỏa mãn quy tắc, nên nó được dựng theo cùng cách đó, và nhân là duy nhất.
 :::
 
 Đặc biệt, mỗi đích nằm trong nhân. Hàm `AcyclicKernel` trong `examples/D3/digraph` đi theo chứng minh này. Năm 1953, M. Richardson đã mở rộng phần tồn tại cho một lớp lớn hơn nhiều [@richardson1953]. Ta phát biểu định lý của ông mà không chứng minh. @exr:dig-richardson-strong chứng minh trường hợp đồ thị mạnh.

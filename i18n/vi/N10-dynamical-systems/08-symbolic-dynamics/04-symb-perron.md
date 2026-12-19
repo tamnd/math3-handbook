@@ -24,7 +24,7 @@ vì $W_n = \mathbf 1^{\mathsf T} A^{n-1} \mathbf 1$. Vậy @eq:symb-growth đún
 Nếu $A$ nguyên thủy, giá trị riêng $\lambda$ là đơn và các giá trị riêng khác $\lambda_2, \ldots, \lambda_N$ có $|\lambda_k| < \lambda$, theo @thm:man-perron-frobenius. Vết là tổng các giá trị riêng tính cả bội, nên $\operatorname{tr} A^n = \lambda^n + \sum_{k \ge 2} \lambda_k^n$, và tổng chia cho $\lambda^n$ dần tới $0$.
 :::
 
-Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tô pô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
+Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tôpô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
 
 ::: figure fig:symb-growth {fig=n10-symb-growth panels=1 width=0.8}
 Số $W_n$ các từ được phép độ dài $n$, với $n = 1, \ldots, 16$, trên thang lôgarit. Chúng được vẽ cho phép dịch đầy đủ trên hai ký hiệu ($W_n = 2^n$), phép dịch tỉ lệ vàng ($W_n = F_{n+2}$, với $W_{16} = 2584$) và phép dịch của ma trận $B$ ($W_{16} = 872$). Các đường nét đứt có hệ số góc $\log \lambda$ với $\lambda = 2$, $\varphi = 1.6180$ và $1.4656$, các nghiệm Perron. Các con số lấy từ @alg:symb-count và khớp với một phép tìm kiếm trên mọi từ với $n \le 10$.
@@ -37,7 +37,7 @@ Tốc độ tăng không thay đổi qua phép liên hợp. Nếu $h$ là một 
 Phép dịch trộn các điểm của $\Sigma_A$ tốt đến mức nào? Có hai tính chất đo điều đó, với một ánh xạ liên tục $f$ của một không gian mêtric $X$.
 
 ::: definition def:symb-transitive (Ánh xạ bắc cầu và ánh xạ trộn)
-Ánh xạ $f$ là **bắc cầu tô pô** nếu với mọi hai tập mở khác rỗng $U$ và $V$ của $X$ có một $n \ge 1$ với $f^n(U) \cap V \ne \emptyset$. Nó là **trộn tô pô** nếu với mọi hai tập mở khác rỗng $U$ và $V$ có một $n_0$ với $f^n(U) \cap V \ne \emptyset$ với mọi $n \ge n_0$.
+Ánh xạ $f$ là **bắc cầu tôpô** nếu với mọi hai tập mở khác rỗng $U$ và $V$ của $X$ có một $n \ge 1$ với $f^n(U) \cap V \ne \emptyset$. Nó là **trộn tôpô** nếu với mọi hai tập mở khác rỗng $U$ và $V$ có một $n_0$ với $f^n(U) \cap V \ne \emptyset$ với mọi $n \ge n_0$.
 :::
 
 Một ánh xạ trộn thì bắc cầu. Một ánh xạ có một quỹ đạo trù mật, trên một không gian không có điểm cô lập, thì bắc cầu. Ở đó một quỹ đạo trù mật đi vào mỗi tập mở $V$ vô hạn lần, vì $V$ bỏ đi $k$ điểm đầu tiên của quỹ đạo vẫn mở và khác rỗng. Vậy nếu quỹ đạo của $x$ gặp $U$ tại thời điểm $k$, nó gặp $V$ tại một thời điểm $m > k$ nào đó về sau, và $f^{m-k}(U) \cap V$ chứa $f^m(x)$. Vậy phép dịch đầy đủ bắc cầu theo @prop:symb-dense-orbit. Nó cũng trộn: nếu $U \supseteq [u]$ và $V \supseteq [v]$, thì dãy $u\, w\, v\, 000\ldots$ nằm trong $U$ và được $\sigma^{|u| + |w|}$ biến vào $V$ với mọi từ $w$, nên mọi $n \ge |u|$ đều thỏa.
@@ -45,8 +45,8 @@ Một ánh xạ trộn thì bắc cầu. Một ánh xạ có một quỹ đạo 
 ::: theorem thm:symb-transitive (Dịch con bắc cầu và dịch con trộn)
 Cho $A$ là một ma trận gồm các số $0$ và $1$ có một số $1$ trong mọi hàng và mọi cột.
 
-1. Phép dịch của $\Sigma_A$ là bắc cầu tô pô khi và chỉ khi $A$ bất khả quy.
-2. Phép dịch của $\Sigma_A$ là trộn tô pô khi và chỉ khi $A$ nguyên thủy.
+1. Phép dịch của $\Sigma_A$ là bắc cầu tôpô khi và chỉ khi $A$ bất khả quy.
+2. Phép dịch của $\Sigma_A$ là trộn tôpô khi và chỉ khi $A$ nguyên thủy.
 :::
 
 ::: proof

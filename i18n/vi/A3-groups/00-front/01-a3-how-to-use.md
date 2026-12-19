@@ -14,7 +14,7 @@ Mười hai chương của cuốn sách này trong năm phần, với tiêu đ�
 
 ## Vì sao nên đọc
 
-Một nhóm đo tính đối xứng: của một hình, của một tinh thể, của một phương trình, của một trò chơi đố. Cùng một vài ý tưởng giải thích vì sao trò chơi 15 ô có những vị trí mà bạn không thể đạt tới, và vì sao các số nguyên modulo $n$ hành xử như vậy. Chúng cũng giải thích vì sao một đa thức bậc 5 có thể có những nghiệm mà không công thức căn thức nào cho được. Mọi cuốn sách đại số về sau đều bắt đầu từ đây, và các cuốn sách hình học và tô pô nghiên cứu tính đối xứng cũng vậy.
+Một nhóm đo tính đối xứng: của một hình, của một tinh thể, của một phương trình, của một trò chơi đố. Cùng một vài ý tưởng giải thích vì sao trò chơi 15 ô có những vị trí mà bạn không thể đạt tới, và vì sao các số nguyên modulo $n$ hành xử như vậy. Chúng cũng giải thích vì sao một đa thức bậc 5 có thể có những nghiệm mà không công thức căn thức nào cho được. Mọi cuốn sách đại số về sau đều bắt đầu từ đây, và các cuốn sách hình học và tôpô nghiên cứu tính đối xứng cũng vậy.
 
 Học xong cuốn sách, bạn có thể:
 

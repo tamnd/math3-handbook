@@ -14,7 +14,7 @@ Năm 1967 Nicolaas de Bruijn khởi đầu ngôn ngữ Automath ở Eindhoven [@
 
 ## Định lý bốn màu
 
-Năm 1976 Appel và Haken chứng minh rằng mọi bản đồ trong mặt phẳng đều có thể tô bằng bốn màu, sao cho các nước có chung đường biên giới nhận các màu khác nhau [@appel1977]. Một máy tính kiểm tra hơn một nghìn trường hợp của chứng minh, và không người nào có thể kiểm tra hết chúng. Robertson, Sanders, Seymour và Thomas đưa ra một chứng minh ngắn hơn năm 1997, vẫn cần máy tính [@robertson1997]. Năm 2005 Georges Gonthier và Benjamin Werner kiểm tra toàn bộ chứng minh trong trợ lý chứng minh Coq, cả phần toán lẫn các chương trình cho các trường hợp [@gonthier2008]. Chứng minh không còn phần nào mà ta phải tin. Gonthier thay tô pô của mặt phẳng bằng một mô hình tổ hợp của bản đồ, và ông tạo ra ngôn ngữ chứng minh SSReflect cho công việc này.
+Năm 1976 Appel và Haken chứng minh rằng mọi bản đồ trong mặt phẳng đều có thể tô bằng bốn màu, sao cho các nước có chung đường biên giới nhận các màu khác nhau [@appel1977]. Một máy tính kiểm tra hơn một nghìn trường hợp của chứng minh, và không người nào có thể kiểm tra hết chúng. Robertson, Sanders, Seymour và Thomas đưa ra một chứng minh ngắn hơn năm 1997, vẫn cần máy tính [@robertson1997]. Năm 2005 Georges Gonthier và Benjamin Werner kiểm tra toàn bộ chứng minh trong trợ lý chứng minh Coq, cả phần toán lẫn các chương trình cho các trường hợp [@gonthier2008]. Chứng minh không còn phần nào mà ta phải tin. Gonthier thay tôpô của mặt phẳng bằng một mô hình tổ hợp của bản đồ, và ông tạo ra ngôn ngữ chứng minh SSReflect cho công việc này.
 
 ## Định lý cấp lẻ
 

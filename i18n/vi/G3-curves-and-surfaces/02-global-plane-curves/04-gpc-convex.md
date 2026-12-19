@@ -90,7 +90,7 @@ Một đường cong đóng chính quy thuộc lớp $C^2$ trong $\mathbb{R}^3$ 
 Cho $\boldsymbol{\beta}$ có tốc độ đơn vị và độ dài $L$. Vì $\boldsymbol{\beta}$ đóng, $\int_0^L \mathbf{T}\,ds = \boldsymbol{\beta}(L) - \boldsymbol{\beta}(0) = \mathbf{0}$. Giả sử độ cong toàn phần, tức độ dài của chỉ đồ, nhỏ hơn $2\pi$. Theo @lem:gpc-hemisphere có một vectơ đơn vị $\mathbf{m}$ với $\mathbf{T} \cdot \mathbf{m} > 0$ ở mọi nơi. Khi đó $\int_0^L \mathbf{T} \cdot \mathbf{m}\,ds > 0$, mâu thuẫn với $\int_0^L \mathbf{T}\,ds = \mathbf{0}$. Khẳng định thứ hai là @cor:gpc-plane-total.
 :::
 
-Fenchel chứng minh nhiều hơn: độ cong toàn phần đúng bằng $2\pi$ chỉ với các đường cong lồi phẳng [@fenchel1929]. Ta không chứng minh phần này. Hai mươi năm sau, Fáry và Milnor tìm ra chặn tiếp theo, cho các nút. Một đường cong đóng trong không gian không tự cắt là bị thắt nút nếu không có phép biến dạng nào qua các đường cong như vậy đưa nó về một đường tròn. Một phát biểu chính xác cần ngôn ngữ của tô pô.
+Fenchel chứng minh nhiều hơn: độ cong toàn phần đúng bằng $2\pi$ chỉ với các đường cong lồi phẳng [@fenchel1929]. Ta không chứng minh phần này. Hai mươi năm sau, Fáry và Milnor tìm ra chặn tiếp theo, cho các nút. Một đường cong đóng trong không gian không tự cắt là bị thắt nút nếu không có phép biến dạng nào qua các đường cong như vậy đưa nó về một đường tròn. Một phát biểu chính xác cần ngôn ngữ của tôpô.
 
 ::: theorem thm:gpc-fary-milnor (Fáry-Milnor)
 Một đường cong đóng bị thắt nút trong $\mathbb{R}^3$ có độ cong toàn phần lớn hơn $4\pi$ [@fary1949; @milnor1950].

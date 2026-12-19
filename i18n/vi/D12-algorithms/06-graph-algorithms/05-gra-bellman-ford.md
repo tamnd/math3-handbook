@@ -105,7 +105,7 @@ Bây giờ giả sử chu trình $v_0, v_1, \dots, v_k = v_0$ có trọng số �
 Trái: một đồ thị với nguồn $s$ và cung âm $ba$ có trọng số $-3$. Phải: các ước lượng $D$ sau mỗi lượt, khi các lượt nới lỏng các danh sách của $s, a, b, c, d$ theo thứ tự này. Các ô đã thay đổi được tô bóng. Lượt 3 không thay đổi gì, và cột cuối là $\delta(s, \cdot)$. Các cung của cây đường đi ngắn nhất có màu nhấn.
 :::
 
-Thứ tự của các cung trong một lượt ảnh hưởng tới tốc độ, không ảnh hưởng tới tính đúng. Trong một đồ thị không chu trình, các cung theo một thứ tự tô pô của các đuôi của chúng chỉ cần một lượt: đây là @alg:gra-dag-paths, trong $O(n + m)$ bước. Phương thức `BellmanFord` trả về sớm, nên trên nhiều đồ thị nó cần ít hơn $n$ lượt rất nhiều.
+Thứ tự của các cung trong một lượt ảnh hưởng tới tốc độ, không ảnh hưởng tới tính đúng. Trong một đồ thị không chu trình, các cung theo một thứ tự tôpô của các đuôi của chúng chỉ cần một lượt: đây là @alg:gra-dag-paths, trong $O(n + m)$ bước. Phương thức `BellmanFord` trả về sớm, nên trên nhiều đồ thị nó cần ít hơn $n$ lượt rất nhiều.
 
 ::: check chk:gra-bellman-ford
 1. Chạy @alg:gra-bellman-ford trên các cung $sa$ có trọng số 2, $sb$ có trọng số 3 và $ba$ có trọng số $-2$. Nó thực hiện bao nhiêu lượt?

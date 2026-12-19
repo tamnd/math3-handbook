@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này nghiên cứu một trường trên mặt phẳng bỏ đi gốc tọa độ. Nó đóng nhưng không bảo toàn, nên nó cho thấy @thm:poincare-lemma cần một điều kiện về tập. Tích phân đường của nó dọc theo một đường cong đóng đếm số lần đường cong đi quanh gốc tọa độ. Số đếm này, số vòng quấn, là một số nguyên, và nó là một công cụ đầu tiên của tô pô.
+Mục này nghiên cứu một trường trên mặt phẳng bỏ đi gốc tọa độ. Nó đóng nhưng không bảo toàn, nên nó cho thấy @thm:poincare-lemma cần một điều kiện về tập. Tích phân đường của nó dọc theo một đường cong đóng đếm số lần đường cong đi quanh gốc tọa độ. Số đếm này, số vòng quấn, là một số nguyên, và nó là một công cụ đầu tiên của tôpô.
 
 ## Trường góc
 

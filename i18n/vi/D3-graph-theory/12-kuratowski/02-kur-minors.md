@@ -10,11 +10,11 @@ Một đồ thị chứa một đồ thị không phẳng thì không phẳng. "
 
 ## Phép chia nhỏ
 
-::: definition def:kur-subdivision (Phép chia nhỏ và minor tô pô)
-Một **phép chia nhỏ** của một đồ thị $H$ thay mỗi cạnh $uv$ của $H$ bằng một đường đi từ $u$ tới $v$. Các đỉnh trong của các đường đi là mới, và các đường đi khác nhau không có đỉnh trong nào chung. Các đỉnh của $H$ là các [đỉnh nhánh]{.idx} của phép chia nhỏ. Một đồ thị $H$ là một **minor tô pô** của $G$ nếu $G$ có một đồ thị con là một phép chia nhỏ của $H$.
+::: definition def:kur-subdivision (Phép chia nhỏ và minor tôpô)
+Một **phép chia nhỏ** của một đồ thị $H$ thay mỗi cạnh $uv$ của $H$ bằng một đường đi từ $u$ tới $v$. Các đỉnh trong của các đường đi là mới, và các đường đi khác nhau không có đỉnh trong nào chung. Các đỉnh của $H$ là các [đỉnh nhánh]{.idx} của phép chia nhỏ. Một đồ thị $H$ là một **minor tôpô** của $G$ nếu $G$ có một đồ thị con là một phép chia nhỏ của $H$.
 :::
 
-Đường đi độ dài 1 được cho phép, nên $H$ là một phép chia nhỏ của chính nó. Một hình vẽ của một phép chia nhỏ của $H$ là một hình vẽ của $H$, nếu ta đọc mỗi đường đi như một cung. Vậy một đồ thị có một minor tô pô không phẳng thì không phẳng. Một [đồ thị con Kuratowski]{.idx} của $G$ là một đồ thị con là một phép chia nhỏ của $K_5$ hoặc của $K_{3,3}$. @fig:kur-subdivision cho thấy một đồ thị con như vậy trong đồ thị Petersen.
+Đường đi độ dài 1 được cho phép, nên $H$ là một phép chia nhỏ của chính nó. Một hình vẽ của một phép chia nhỏ của $H$ là một hình vẽ của $H$, nếu ta đọc mỗi đường đi như một cung. Vậy một đồ thị có một minor tôpô không phẳng thì không phẳng. Một [đồ thị con Kuratowski]{.idx} của $G$ là một đồ thị con là một phép chia nhỏ của $K_5$ hoặc của $K_{3,3}$. @fig:kur-subdivision cho thấy một đồ thị con như vậy trong đồ thị Petersen.
 
 ::: figure fig:kur-subdivision {fig=d3-kur-subdivision width=0.42}
 Một đồ thị con Kuratowski của đồ thị Petersen, vẽ đậm. Các đỉnh nhánh của một phần của $K_{3,3}$ là các chấm, và các đỉnh nhánh của phần kia là các hình vuông. Các đường đi đậm có một hoặc hai cạnh. Đỉnh rỗng và ba cạnh chấm chấm của nó không được dùng.
@@ -30,7 +30,7 @@ Một đồ thị $H$ là một **minor của đồ thị** $G$ nếu $G$ có c�
 
 Co mọi cạnh bên trong mỗi tập nhánh, xóa các đỉnh còn lại, và xóa các cạnh mà $H$ không cần. Kết quả là $H$. Ngược lại, một dãy các phép xóa và phép co (@def:kcon-contraction) cho một minor, có các tập nhánh là các tập đỉnh đã được gộp lại. Một minor của một minor là một minor: lấy hợp của các tập nhánh.
 
-Một phép chia nhỏ của $H$ trong $G$ cho $H$ như một minor. Với một tập nhánh, lấy một đỉnh nhánh cùng với các đỉnh trong của các đường đi bắt đầu tại nó, trừ một đỉnh trong của mỗi đường đi có đỉnh trong. Vậy một minor tô pô là một minor. Chiều ngược lại không đúng. @fig:kur-minor co năm nan hoa của đồ thị Petersen để được $K_5$, nhưng đồ thị Petersen không có phép chia nhỏ nào của $K_5$.
+Một phép chia nhỏ của $H$ trong $G$ cho $H$ như một minor. Với một tập nhánh, lấy một đỉnh nhánh cùng với các đỉnh trong của các đường đi bắt đầu tại nó, trừ một đỉnh trong của mỗi đường đi có đỉnh trong. Vậy một minor tôpô là một minor. Chiều ngược lại không đúng. @fig:kur-minor co năm nan hoa của đồ thị Petersen để được $K_5$, nhưng đồ thị Petersen không có phép chia nhỏ nào của $K_5$.
 
 ::: figure fig:kur-minor {fig=d3-kur-minor width=0.42}
 Đồ thị Petersen với năm tập nhánh của một minor $K_5$, mỗi tập một màu. Mỗi tập nhánh là một nan hoa, nối một đỉnh ngoài với một đỉnh trong. Hai tập nhánh bất kỳ được nối bởi một cạnh của chu trình ngoài hoặc của ngôi sao năm cánh bên trong.
@@ -82,7 +82,7 @@ Theo @thm:kur-k5-k33-minor đồ thị $G/e$ có $K_5$ hoặc $K_{3,3}$ là mộ
 :::
 
 ::: check chk:kur-minors
-1. $K_4$ có phải là một minor của khối lập phương $Q_3$ không? Nó có phải là một minor tô pô không?
+1. $K_4$ có phải là một minor của khối lập phương $Q_3$ không? Nó có phải là một minor tôpô không?
 2. Bạn được đồ thị nào từ chu trình $C_6$ khi co hai cạnh đối diện?
 3. Vì sao một phép chia nhỏ của $K_5$ có ít nhất năm đỉnh bậc 4?
 :::

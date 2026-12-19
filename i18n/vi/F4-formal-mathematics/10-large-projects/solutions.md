@@ -51,7 +51,7 @@ Các nút sẵn sàng là `prop:divides-rules`, `thm:division-algorithm`, `def:c
 :::
 
 ::: solution exr:blue-draw-short
-Một bản thiết kế với năm nút: `def:divides`; `prop:divides-rules`, nút dùng `def:divides`; `def:prime`, nút dùng `def:divides`; `ex:ind-prime-divisor`, mỗi $N \ge 2$ có một ước nguyên tố, nút dùng `def:prime`; và `thm:infinitely-many-primes`, nút dùng `prop:divides-rules`, `def:prime` và `ex:ind-prime-divisor`. Chứng minh của định lý cần quy tắc rằng $q \mid N$ và $q \mid M$ cho $q \mid N - M$, và sự kiện rằng không số nguyên tố nào chia hết 1. Cả hai đều đến từ các quy tắc và định nghĩa của số nguyên tố. Một thứ tự tô pô là thứ tự của danh sách trên. Đồ thị có sáu cung: từ `def:divides` tới `prop:divides-rules` và tới `def:prime`, từ `def:prime` tới `ex:ind-prime-divisor` và tới định lý, và từ `prop:divides-rules` và `ex:ind-prime-divisor` tới định lý.
+Một bản thiết kế với năm nút: `def:divides`; `prop:divides-rules`, nút dùng `def:divides`; `def:prime`, nút dùng `def:divides`; `ex:ind-prime-divisor`, mỗi $N \ge 2$ có một ước nguyên tố, nút dùng `def:prime`; và `thm:infinitely-many-primes`, nút dùng `prop:divides-rules`, `def:prime` và `ex:ind-prime-divisor`. Chứng minh của định lý cần quy tắc rằng $q \mid N$ và $q \mid M$ cho $q \mid N - M$, và sự kiện rằng không số nguyên tố nào chia hết 1. Cả hai đều đến từ các quy tắc và định nghĩa của số nguyên tố. Một thứ tự tôpô là thứ tự của danh sách trên. Đồ thị có sáu cung: từ `def:divides` tới `prop:divides-rules` và tới `def:prime`, từ `def:prime` tới `ex:ind-prime-divisor` và tới định lý, và từ `prop:divides-rules` và `ex:ind-prime-divisor` tới định lý.
 :::
 
 ::: solution exr:blue-colours

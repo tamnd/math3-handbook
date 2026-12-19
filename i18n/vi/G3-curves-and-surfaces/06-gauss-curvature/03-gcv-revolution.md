@@ -54,7 +54,7 @@ Trên mặt xuyến của @eq:gmap-torus, nửa ngoài $\cos v > 0$ có độ co
 Theo @eq:gmap-torus, $\sqrt{EG - F^2} = R(A + R\cos v)$, và cùng với @eq:gcv-torus, $K\sqrt{EG - F^2} = \cos v$. Bản đồ phủ mặt xuyến trừ hai đường tròn, có diện tích $0$. Nửa ngoài cho $\int_0^{2\pi}\!\int_{-\pi/2}^{\pi/2} \cos v \, dv\,du = 2\pi \cdot 2 = 4\pi$, và nửa trong cho $2\pi\int_{\pi/2}^{3\pi/2} \cos v\,dv = -4\pi$.
 :::
 
-@fig:gcv-torus cho thấy hai nửa và mật độ $\cos v$. Độ cong toàn phần của mặt xuyến không phụ thuộc vào $A$ hay $R$, và độ cong toàn phần của mặt cầu không phụ thuộc vào bán kính. Chương 10 chứng minh rằng độ cong toàn phần của mỗi mặt compact bằng $2\pi$ nhân với một số nguyên chỉ phụ thuộc vào tô pô của nó: $2$ với mặt cầu và $0$ với mặt xuyến.
+@fig:gcv-torus cho thấy hai nửa và mật độ $\cos v$. Độ cong toàn phần của mặt xuyến không phụ thuộc vào $A$ hay $R$, và độ cong toàn phần của mặt cầu không phụ thuộc vào bán kính. Chương 10 chứng minh rằng độ cong toàn phần của mỗi mặt compact bằng $2\pi$ nhân với một số nguyên chỉ phụ thuộc vào tôpô của nó: $2$ với mặt cầu và $0$ với mặt xuyến.
 
 ::: figure fig:gcv-torus {fig=g3-gcv-torus width=1.0}
 Bên trái: mặt xuyến với $A = 2$ và $R = 0.8$, với nửa ngoài ($K > 0$) và nửa trong ($K < 0$) tô hai màu. Bên phải: $K$ như một hàm của $v$ (nét liền), và mật độ $\cos v$ của $K\,dA$ (tô bóng). Các diện tích tô bóng phía trên và phía dưới trục bằng nhau, nên độ cong toàn phần bằng $0$.

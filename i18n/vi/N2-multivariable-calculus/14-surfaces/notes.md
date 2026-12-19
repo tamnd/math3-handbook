@@ -16,7 +16,7 @@ Dải một phía mang tên August Ferdinand Möbius, người mô tả nó tron
 
 ## Đi tiếp từ đây
 
-Chương 15 dùng tích phân thông lượng trong hai định lý lớn của giải tích vectơ. Định lý Stokes nói rằng thông lượng của rot của một trường qua một mặt bằng tích phân đường của trường đó quanh biên của mặt. Định lý Gauss nói rằng thông lượng ra khỏi một mặt kín bằng tích phân bội ba của độ phân kỳ trên khối bên trong nó. Định lý này giải thích các số 3 và $4\pi$ của @ex:surf-cube-flux và @ex:surf-inverse-square. Chương 16 viết hàm dưới dấu tích phân $\mathbf{F}(\mathbf{r}) \cdot (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ dưới dạng kéo lùi của một dạng vi phân bậc 2, và quy tắc dấu của @thm:flux-reparametrization trở thành một tính chất của các dạng. Các mặt định hướng được và dải Möbius xuất hiện lại trong tô pô, và diện tích của một mặt xuất hiện lại trong lý thuyết độ đo dưới dạng độ đo Hausdorff hai chiều.
+Chương 15 dùng tích phân thông lượng trong hai định lý lớn của giải tích vectơ. Định lý Stokes nói rằng thông lượng của rot của một trường qua một mặt bằng tích phân đường của trường đó quanh biên của mặt. Định lý Gauss nói rằng thông lượng ra khỏi một mặt kín bằng tích phân bội ba của độ phân kỳ trên khối bên trong nó. Định lý này giải thích các số 3 và $4\pi$ của @ex:surf-cube-flux và @ex:surf-inverse-square. Chương 16 viết hàm dưới dấu tích phân $\mathbf{F}(\mathbf{r}) \cdot (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ dưới dạng kéo lùi của một dạng vi phân bậc 2, và quy tắc dấu của @thm:flux-reparametrization trở thành một tính chất của các dạng. Các mặt định hướng được và dải Möbius xuất hiện lại trong tôpô, và diện tích của một mặt xuất hiện lại trong lý thuyết độ đo dưới dạng độ đo Hausdorff hai chiều.
 
 ## Sách khác
 

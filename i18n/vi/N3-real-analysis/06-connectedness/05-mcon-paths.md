@@ -32,12 +32,12 @@ Mỗi không gian mêtric liên thông đường là liên thông.
 Cho $X$ liên thông đường và khác rỗng, và cố định $p \in X$. Với mỗi $x \in X$, chọn một đường đi $\gamma_x$ từ $p$ tới $x$. Ảnh $\gamma_x([0, 1])$ của nó liên thông theo @thm:mcon-intervals và @thm:mcon-image, và nó chứa $p$ và $x$. Vậy $X$ là hợp của các ảnh này, các ảnh có điểm chung $p$, và nó liên thông theo @prop:mcon-unions.
 :::
 
-## Đường cong sin của nhà tô pô
+## Đường cong sin của nhà tôpô
 
 Chiều đảo của @thm:mcon-path-connected không đúng. Ví dụ chuẩn dùng đồ thị của $\sin(1/x)$, đồ thị này dao động giữa $-1$ và $1$ ngày càng nhanh khi $x \to 0$ (@fig:mcon-sine-curve).
 
-::: proposition prop:mcon-sine-curve (Đường cong sin của nhà tô pô)
-Cho $G = \{ (x, \sin(1/x)) : 0 < x \le 1 \}$ và $J = \{ 0 \} \times [-1, 1]$ trong $\mathbb{R}^2$. **Đường cong sin của nhà tô pô** $S = G \cup J$ là liên thông và không liên thông đường. Không đường đi nào trong $S$ nối một điểm của $J$ với một điểm của $G$.
+::: proposition prop:mcon-sine-curve (Đường cong sin của nhà tôpô)
+Cho $G = \{ (x, \sin(1/x)) : 0 < x \le 1 \}$ và $J = \{ 0 \} \times [-1, 1]$ trong $\mathbb{R}^2$. **Đường cong sin của nhà tôpô** $S = G \cup J$ là liên thông và không liên thông đường. Không đường đi nào trong $S$ nối một điểm của $J$ với một điểm của $G$.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ $$ 2 = \lvert y(s) - y(s') \rvert \le \lvert y(s) - y(t_0) \rvert + \lvert y(t_0
 :::
 
 ::: figure fig:mcon-sine-curve {fig=n3-mcon-sine-curve width=0.8}
-Đường cong sin của nhà tô pô. Đồ thị của $\sin(1/x)$ với $0 < x \le 1$ dao động giữa $-1$ và $1$ ngày càng nhanh gần trục $y$. Đoạn $J$ trên trục nằm trong bao đóng của đồ thị. Tập này liên thông, nhưng không đường đi nào đi từ đoạn tới đồ thị.
+Đường cong sin của nhà tôpô. Đồ thị của $\sin(1/x)$ với $0 < x \le 1$ dao động giữa $-1$ và $1$ ngày càng nhanh gần trục $y$. Đoạn $J$ trên trục nằm trong bao đóng của đồ thị. Tập này liên thông, nhưng không đường đi nào đi từ đoạn tới đồ thị.
 :::
 
 Chứng minh cho thấy nhiều hơn. Các thành phần liên thông đường của $S$ là $G$ và $J$, vì mỗi tập đó là liên thông đường. Vậy một tập liên thông có thể có hai thành phần liên thông đường, và các thành phần liên thông đường không nhất thiết đóng: $G$ không đóng.
@@ -80,7 +80,7 @@ Vậy $W$ vừa mở vừa đóng trong $U$, và khác rỗng. Vì $U$ liên th�
 Một tập mở liên thông $U$ có hình chữ C, và một đường gấp khúc trong nó từ $a$ tới $b$. Mỗi đỉnh gấp có một hình tròn nhỏ quanh nó nằm trong $U$, như trong chứng minh của @thm:mcon-open-path-connected.
 :::
 
-Định lý cần $U$ mở. Đường cong sin của nhà tô pô liên thông và đóng, và nó không liên thông đường. Theo chiều ngược lại, định lý là một công cụ: để chỉ ra rằng một tập mở của $\mathbb{R}^n$ liên thông, chỉ cần nối các điểm của nó bằng các đường đi.
+Định lý cần $U$ mở. Đường cong sin của nhà tôpô liên thông và đóng, và nó không liên thông đường. Theo chiều ngược lại, định lý là một công cụ: để chỉ ra rằng một tập mở của $\mathbb{R}^n$ liên thông, chỉ cần nối các điểm của nó bằng các đường đi.
 
 Giải tích phức gọi một tập mở liên thông là một [miền]{.idx}. N5 lấy tích phân dọc theo các đường gấp khúc trong các miền của mặt phẳng phức.
 
@@ -92,6 +92,6 @@ Giải tích phức gọi một tập mở liên thông là một [miền]{.idx}
 
 ## Tập liên thông đường trong R^n {#sec:mcon-link-n2 link=N2}
 
-N2, Chương 2 đi theo thứ tự ngược lại. Nó định nghĩa đường đi và các tập [[path-connected]] của $\mathbb{R}^n$ trước (@def:path-connected), và chứng minh định lý giá trị trung gian trên chúng (@prop:path-connected-ivt) bằng cách hợp thành với một đường đi và dùng N1. Các tập liên thông chỉ xuất hiện trong một nhận xét (@rem:top-connected). @exr:top-open-connected là chứng minh của @thm:mcon-open-path-connected, và @exr:top-sine-curve là đường cong sin của nhà tô pô.
+N2, Chương 2 đi theo thứ tự ngược lại. Nó định nghĩa đường đi và các tập [[path-connected]] của $\mathbb{R}^n$ trước (@def:path-connected), và chứng minh định lý giá trị trung gian trên chúng (@prop:path-connected-ivt) bằng cách hợp thành với một đường đi và dùng N1. Các tập liên thông chỉ xuất hiện trong một nhận xét (@rem:top-connected). @exr:top-open-connected là chứng minh của @thm:mcon-open-path-connected, và @exr:top-sine-curve là đường cong sin của nhà tôpô.
 
-Thứ tự của chương này phù hợp hơn với các không gian mêtric. Tính liên thông chỉ dùng các tập mở, nên nó là một tính chất tô pô và nó áp dụng được trong các không gian không có đoạn thẳng, chẳng hạn $\mathbb{Q}_p$. Khi đó định lý giá trị trung gian không cần đường đi (@cor:mcon-ivt). Một [[convex-set]] của N2 chứa đoạn thẳng giữa hai điểm bất kỳ của nó, nên nó liên thông đường, và do đó nó liên thông. Mỗi hình cầu của $\mathbb{R}^n$ là một tập như vậy, và đây là bước của @thm:mcon-open-path-connected đã dùng đoạn thẳng từ tâm.
+Thứ tự của chương này phù hợp hơn với các không gian mêtric. Tính liên thông chỉ dùng các tập mở, nên nó là một tính chất tôpô và nó áp dụng được trong các không gian không có đoạn thẳng, chẳng hạn $\mathbb{Q}_p$. Khi đó định lý giá trị trung gian không cần đường đi (@cor:mcon-ivt). Một [[convex-set]] của N2 chứa đoạn thẳng giữa hai điểm bất kỳ của nó, nên nó liên thông đường, và do đó nó liên thông. Mỗi hình cầu của $\mathbb{R}^n$ là một tập như vậy, và đây là bước của @thm:mcon-open-path-connected đã dùng đoạn thẳng từ tâm.

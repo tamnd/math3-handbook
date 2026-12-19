@@ -45,7 +45,7 @@ Các hình cầu bán kính 1 quanh gốc tọa độ đối với $d_1$ (một 
 4. Trên $C[0, 1]$, các mêtric $d_1$ và $d_\infty$ không tương đương. Các hàm $x^n$ hội tụ về $0$ đối với $d_1$ nhưng không đối với $d_\infty$ (@eq:ms-l1-uniform). Tập $F$ của @ex:mtop-closed-depends là đóng đối với mêtric này nhưng không đóng đối với mêtric kia.
 :::
 
-Các mêtric tương đương có chung các tập mở, các tập đóng, các bao đóng, các tập trù mật và các dãy hội tụ, vì mỗi khái niệm này được định nghĩa từ các tập mở. Chúng không nhất thiết có chung các tập bị chặn, như phần 2 của ví dụ cho thấy. Chương 3 chỉ ra rằng chúng cũng không nhất thiết có chung các dãy Cauchy. Một tính chất chỉ phụ thuộc vào các tập mở là một tính chất tô pô, và G1 lấy các tập mở làm điểm xuất phát. Các mêtric so sánh được của @eq:ms-comparable có chung nhiều hơn: các tập bị chặn và các dãy Cauchy.
+Các mêtric tương đương có chung các tập mở, các tập đóng, các bao đóng, các tập trù mật và các dãy hội tụ, vì mỗi khái niệm này được định nghĩa từ các tập mở. Chúng không nhất thiết có chung các tập bị chặn, như phần 2 của ví dụ cho thấy. Chương 3 chỉ ra rằng chúng cũng không nhất thiết có chung các dãy Cauchy. Một tính chất chỉ phụ thuộc vào các tập mở là một tính chất tôpô, và G1 lấy các tập mở làm điểm xuất phát. Các mêtric so sánh được của @eq:ms-comparable có chung nhiều hơn: các tập bị chặn và các dãy Cauchy.
 
 ## Kiểm tra một mêtric bằng máy tính
 

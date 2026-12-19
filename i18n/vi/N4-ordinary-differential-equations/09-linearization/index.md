@@ -21,7 +21,7 @@ Sau chương này bạn có thể:
 - tìm các điểm cân bằng của một hệ phẳng, tính ma trận Jacobi tại mỗi điểm, và phân loại tuyến tính hóa;
 - chứng tỏ rằng đạo hàm của dòng tại một điểm cân bằng là $e^{tA}$;
 - chứng minh rằng một điểm cân bằng có mọi trị riêng với phần thực âm hút các nghiệm ở gần với tốc độ mũ, bằng một tích trong thích nghi;
-- phát biểu định lý Hartman-Grobman, chứng minh nó trong số chiều một, và nói một liên hợp tô pô giữ lại gì và làm mất gì;
+- phát biểu định lý Hartman-Grobman, chứng minh nó trong số chiều một, và nói một liên hợp tôpô giữ lại gì và làm mất gì;
 - phát biểu định lý đa tạp ổn định, chứng minh nó cho một điểm yên ngựa phẳng bằng một ánh xạ co trên các hàm, và tính các đa tạp ổn định và không ổn định bằng số;
 - đưa ra các ví dụ mà ở đó tuyến tính hóa không quyết định được dáng điệu;
 - nhận ra một rẽ nhánh yên-nút và một rẽ nhánh Hopf trong một họ các hệ phẳng.

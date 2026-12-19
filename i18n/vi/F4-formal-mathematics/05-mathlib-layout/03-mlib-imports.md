@@ -129,7 +129,7 @@ mean depth 77.7, deepest Mathlib.NumberTheory.ModularForms.DimensionFormulas.Lev
 depth of Mathlib.LinearAlgebra.FiniteDimensional.Lemmas 85, files it needs 1394
 ```
 
-Trung bình một tệp có ít hơn ba import từ thư viện, nhưng các chuỗi thì dài. @fig:mlib-import-depth cho thấy có bao nhiêu tệp ở mỗi độ sâu. Dưới độ sâu 6 là 41 tệp của `Tactic`, `Lean` và `Util`, phần lớn là linter. Ở độ sâu 6 là `Mathlib.Init`, tệp import các linter, để mỗi tệp ở trên nó đều có chúng. 193 tệp chỉ import `Mathlib.Init`, trong đó 109 tệp là tactic, tạo ra đỉnh nhọn ở độ sâu 7. Một nửa thư viện nằm giữa độ sâu 54 và độ sâu 98. Tệp sâu nhất là về dạng modular, thứ dùng đại số, giải tích và tô pô cùng một lúc.
+Trung bình một tệp có ít hơn ba import từ thư viện, nhưng các chuỗi thì dài. @fig:mlib-import-depth cho thấy có bao nhiêu tệp ở mỗi độ sâu. Dưới độ sâu 6 là 41 tệp của `Tactic`, `Lean` và `Util`, phần lớn là linter. Ở độ sâu 6 là `Mathlib.Init`, tệp import các linter, để mỗi tệp ở trên nó đều có chúng. 193 tệp chỉ import `Mathlib.Init`, trong đó 109 tệp là tactic, tạo ra đỉnh nhọn ở độ sâu 7. Một nửa thư viện nằm giữa độ sâu 54 và độ sâu 98. Tệp sâu nhất là về dạng modular, thứ dùng đại số, giải tích và tôpô cùng một lúc.
 
 ::: figure fig:mlib-import-depth {fig=f4-mlib-import-depth width=0.9}
 Số tệp của Mathlib ở mỗi độ sâu của đồ thị import, tại phiên bản cố định. Đường nét đứt là độ sâu trung bình, 77.7. Cột có màu chứa tệp của định lý hạng và số khuyết, ở độ sâu 85. Tệp sâu nhất có độ sâu 178.

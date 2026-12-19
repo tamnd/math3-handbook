@@ -16,7 +16,7 @@ $$ h \circ f = g \circ h $$ {#eq:orb-conjugacy}
 là một **liên hợp của ánh xạ** từ $f$ tới $g$, và khi đó $f$ và $g$ là các ánh xạ liên hợp. Một ánh xạ liên tục $h$ từ $X$ lên $Y$ thỏa @eq:orb-conjugacy là một **nửa liên hợp** từ $f$ tới $g$.
 :::
 
-Phương trình @eq:orb-conjugacy nói rằng hình vuông các ánh xạ giao hoán: đi từ $X$ tới $Y$ bằng $h$ rồi đi một bước bằng $g$ cũng giống như đi một bước bằng $f$ rồi đi bằng $h$. Vậy $g = h \circ f \circ h^{-1}$, và $g$ là $f$ được viết trong tọa độ $y = h(x)$. Theo quy nạp, $h \circ f^n = g^n \circ h$ với mọi $n \ge 0$, vì $h \circ f^{n+1} = h \circ f \circ f^n = g \circ h \circ f^n$. N4 dùng cùng ý tưởng này cho dòng, với một liên hợp tô pô biến các quỹ đạo của một dòng thành các quỹ đạo của dòng kia. Khi có một nửa liên hợp từ $f$ tới $g$, $g$ được gọi là một thừa số của $f$. Khi đó $g$ là một bản sao đơn giản hóa của $f$, trong đó một số điểm của $X$ đã được gộp lại.
+Phương trình @eq:orb-conjugacy nói rằng hình vuông các ánh xạ giao hoán: đi từ $X$ tới $Y$ bằng $h$ rồi đi một bước bằng $g$ cũng giống như đi một bước bằng $f$ rồi đi bằng $h$. Vậy $g = h \circ f \circ h^{-1}$, và $g$ là $f$ được viết trong tọa độ $y = h(x)$. Theo quy nạp, $h \circ f^n = g^n \circ h$ với mọi $n \ge 0$, vì $h \circ f^{n+1} = h \circ f \circ f^n = g \circ h \circ f^n$. N4 dùng cùng ý tưởng này cho dòng, với một liên hợp tôpô biến các quỹ đạo của một dòng thành các quỹ đạo của dòng kia. Khi có một nửa liên hợp từ $f$ tới $g$, $g$ được gọi là một thừa số của $f$. Khi đó $g$ là một bản sao đơn giản hóa của $f$, trong đó một số điểm của $X$ đã được gộp lại.
 
 ::: theorem thm:orb-conjugacy-keeps (Những gì một liên hợp giữ lại)
 Cho $h$ là một liên hợp từ $f \colon X \to X$ tới $g \colon Y \to Y$, và cho $x \in X$. Khi đó:

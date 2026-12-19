@@ -11,24 +11,24 @@ Phép thử của @thm:bif-saddle-node chỉ dùng $f_{xx}$ và $f_\mu$ tại m�
 ## Các họ tương đương
 
 ::: definition def:bif-normal-form (Các họ tương đương, dạng chuẩn)
-Cho $f(x, \mu)$ và $g(y, \nu)$ là hai họ ánh xạ trên $\mathbb{R}^n$, gần $(0, 0)$. Chúng **tương đương tô pô địa phương** nếu có một phép đồng phôi $\nu = \varphi(\mu)$ giữa các lân cận của $0$ trong $\mathbb{R}$ với $\varphi(0) = 0$, và các phép đồng phôi $h_\mu$ giữa các lân cận của $0$ trong $\mathbb{R}^n$, liên tục theo $\mu$, với
+Cho $f(x, \mu)$ và $g(y, \nu)$ là hai họ ánh xạ trên $\mathbb{R}^n$, gần $(0, 0)$. Chúng **tương đương tôpô địa phương** nếu có một phép đồng phôi $\nu = \varphi(\mu)$ giữa các lân cận của $0$ trong $\mathbb{R}$ với $\varphi(0) = 0$, và các phép đồng phôi $h_\mu$ giữa các lân cận của $0$ trong $\mathbb{R}^n$, liên tục theo $\mu$, với
 $$ h_\mu \circ f_\mu = g_{\varphi(\mu)} \circ h_\mu $$
-ở mọi nơi cả hai vế được xác định. Với các họ dòng, ta đòi hỏi $h_\mu$ ánh xạ các quỹ đạo của $f_\mu$ lên các quỹ đạo của $g_{\varphi(\mu)}$ và giữ hướng của thời gian. Một **dạng chuẩn của rẽ nhánh** là một họ đa thức mà mọi họ thỏa các điều kiện của rẽ nhánh đều tương đương tô pô địa phương với nó.
+ở mọi nơi cả hai vế được xác định. Với các họ dòng, ta đòi hỏi $h_\mu$ ánh xạ các quỹ đạo của $f_\mu$ lên các quỹ đạo của $g_{\varphi(\mu)}$ và giữ hướng của thời gian. Một **dạng chuẩn của rẽ nhánh** là một họ đa thức mà mọi họ thỏa các điều kiện của rẽ nhánh đều tương đương tôpô địa phương với nó.
 :::
 
-Với các dòng, định nghĩa cho phép đổi tốc độ, như trong tương đương tô pô của các dòng (@sec:sst-peixoto). Điều này là cần thiết: gần một điểm gấp, thời gian để đi qua chỗ thắt phụ thuộc vào họ, nhưng các quỹ đạo thì không.
+Với các dòng, định nghĩa cho phép đổi tốc độ, như trong tương đương tôpô của các dòng (@sec:sst-peixoto). Điều này là cần thiết: gần một điểm gấp, thời gian để đi qua chỗ thắt phụ thuộc vào họ, nhưng các quỹ đạo thì không.
 
 ::: example ex:bif-straighten-fold (Làm thẳng một điểm gấp)
 Họ $x' = \mu - x^2 + x^3$ có các điểm cân bằng nằm trên đường cong $\mu = x^2 - x^3$. Với $x < 1$, đặt $y = x\sqrt{1 - x}$, để $y^2 = x^2 - x^3$. Khi đó $x' = \mu - y^2$, và
 $$ y' = \frac{dy}{dx} \, x' = k(y) \, (\mu - y^2) , \qquad \frac{dy}{dx} = \frac{2 - 3x}{2\sqrt{1 - x}} , $$
-trong đó $k(y) > 0$ với $x < \frac23$. Thừa số $k$ thay đổi tốc độ nhưng không thay đổi các quỹ đạo hay hướng của chúng. Vậy với $x < \frac23$, họ này tương đương tô pô địa phương với $y' = \mu - y^2$, với $\varphi(\mu) = \mu$ và $h_\mu(x) = x\sqrt{1 - x}$ với mọi $\mu$. Đường cong các điểm cân bằng trở thành parabol $\mu = y^2$ (@fig:bif-normal-form).
+trong đó $k(y) > 0$ với $x < \frac23$. Thừa số $k$ thay đổi tốc độ nhưng không thay đổi các quỹ đạo hay hướng của chúng. Vậy với $x < \frac23$, họ này tương đương tôpô địa phương với $y' = \mu - y^2$, với $\varphi(\mu) = \mu$ và $h_\mu(x) = x\sqrt{1 - x}$ với mọi $\mu$. Đường cong các điểm cân bằng trở thành parabol $\mu = y^2$ (@fig:bif-normal-form).
 :::
 
 ::: figure fig:bif-normal-form {fig=n10-bif-normal-form panels=2 width=1.0}
 (a) Các điểm cân bằng của $x' = \mu - x^2 + x^3$ trên đường cong $\mu = x^2 - x^3$, hút (màu nhấn) và đẩy (nét đứt), với các đường nằm ngang tại các giá trị của $x$ mà ở đó $y = x\sqrt{1 - x}$ nhận các giá trị $-0.6, -0.4, \ldots, 0.2$. (b) Cùng bức tranh theo biến $y$: đường cong trở thành parabol $\mu = y^2$ của dạng chuẩn, và các đường cách đều nhau.
 :::
 
-Bảng dưới liệt kê các dạng chuẩn của các rẽ nhánh trong chương này. Với mỗi rẽ nhánh, mọi họ thỏa phép thử của rẽ nhánh đó đều tương đương tô pô địa phương với một trong hai dấu [@kuznetsov2004, Chapters 3 and 4]. Chương này chứng minh các phần liên quan tới các điểm bất động và các quỹ đạo tuần hoàn; sự tồn tại của các phép đồng phôi $h_\mu$ ta lấy từ Kuznetsov.
+Bảng dưới liệt kê các dạng chuẩn của các rẽ nhánh trong chương này. Với mỗi rẽ nhánh, mọi họ thỏa phép thử của rẽ nhánh đó đều tương đương tôpô địa phương với một trong hai dấu [@kuznetsov2004, Chapters 3 and 4]. Chương này chứng minh các phần liên quan tới các điểm bất động và các quỹ đạo tuần hoàn; sự tồn tại của các phép đồng phôi $h_\mu$ ta lấy từ Kuznetsov.
 
 | rẽ nhánh | dạng chuẩn | phép thử |
 |:--|:--|:--|
