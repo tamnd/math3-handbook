@@ -36,7 +36,7 @@ Write $M = T_1 \oplus \dots \oplus T_N$ with $N = n_1 + \dots + n_r$, where each
 $$ (fg)_{ac} = \pi_a f \Bigl(\sum_b \iota_b \pi_b\Bigr) g \iota_c = \sum_b f_{ab} \, g_{bc} , $$
 so composition is the product of matrices. So $f \mapsto (f_{ab})$ is an isomorphism of rings from $\operatorname{End}_R(M)$ onto the matrices with $f_{ab} \in \operatorname{Hom}_R(T_b, T_a)$.
 
-By @thm:ssm-schur, $f_{ab} = 0$ when $T_a$ and $T_b$ are copies of different $S_i$. So the matrix has diagonal blocks, one for each $i$. The block of $S_i$ is an $n_i \times n_i$ matrix with entries in $\operatorname{Hom}_R(S_i, S_i) = D_i$, and the product of blocks is the product of matrices over $D_i$. This gives @eq:ssm-end-isotypic.
+By @thm:ssm-schur, $f_{ab} = 0$ when $T_a$ and $T_b$ are copies of different $S_i$. So the matrix has diagonal blocks, one for each $i$, as in @fig:ssm-isotypic. The block of $S_i$ is an $n_i \times n_i$ matrix with entries in $\operatorname{Hom}_R(S_i, S_i) = D_i$, and the product of blocks is the product of matrices over $D_i$. This gives @eq:ssm-end-isotypic.
 :::
 
 ::: figure fig:ssm-isotypic {fig=a6-ssm-isotypic width=0.85}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.87pt" height="140.34pt" viewBox="0 0 339.87 140.34">
+<!-- figure a6-ssm-operators from figs/A6/a6-ssm-operators.py, function operators; fig:ssm-operators -->
+<metadata id="m3-figure">{"name": "a6-ssm-operators", "source": "figs/A6/a6-ssm-operators.py", "function": "operators", "labels": ["fig:ssm-operators"], "sha256": "12c00a862a36a92a6a87e5a038e331abfa8c05392f5102e8be483ec84f70b941", "alt": "Two panels. Left: the unit square and its image under diag 2, 3, a rectangle of width 2 and height 3, with both axes in the accent colour. Right: the unit square and its image under the Jordan block J, a parallelogram with corners 0, (2, 0), (3, 2) and (1, 2). The first axis is in the accent colour, and a dashed arrow shows the diagonal moving to the line through (3, 2)."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 0.19 -0.14 L 0.16 0 L 0.17 0.02 C 0.53 0.02 0.83 0 1.14 0 C 1.44 0 1.73 0.02 2.52 0.02 C 3.59 0.02 5.11 -0.48 5.48 -2.44 C 5.53 -2.62 5.55 -2.81 5.55 -2.97 C 5.55 -4.2 4.66 -5.14 3.38 -5.14 C 2.89 -5.14 2.44 -5.12 2.14 -5.12 C 1.84 -5.12 1.53 -5.12 1.17 -5.14 L 1.16 -5.12 L 1.12 -4.97 C 1.12 -4.92 1.14 -4.91 1.19 -4.91 L 1.39 -4.89 C 1.64 -4.88 1.73 -4.84 1.73 -4.69 C 1.73 -4.64 1.73 -4.59 1.72 -4.55 L 0.95 -0.59 C 0.91 -0.33 0.75 -0.25 0.48 -0.23 L 0.25 -0.22 C 0.22 -0.22 0.19 -0.19 0.19 -0.14 Z M 1.56 -0.58 L 2.34 -4.56 C 2.39 -4.83 2.67 -4.86 3.05 -4.86 C 4.36 -4.86 4.81 -3.95 4.81 -2.97 C 4.81 -2.73 4.8 -2.5 4.75 -2.25 C 4.44 -0.66 3.41 -0.25 2.33 -0.25 C 1.7 -0.25 1.56 -0.31 1.56 -0.47 C 1.56 -0.52 1.56 -0.55 1.56 -0.58 Z M 1.56 -0.58 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 3.39 -4.16 C 3.53 -4.81 3.67 -4.88 4.11 -4.91 C 4.16 -4.94 4.17 -5.06 4.12 -5.14 C 3.77 -5.12 3.58 -5.12 3.23 -5.12 C 2.83 -5.12 2.58 -5.12 2.22 -5.14 C 2.17 -5.11 2.16 -4.98 2.2 -4.91 C 2.64 -4.89 2.81 -4.83 2.81 -4.53 C 2.81 -4.42 2.8 -4.31 2.77 -4.16 L 2.08 -0.64 C 1.8 0.8 1.36 1.02 1.12 1.02 C 1.02 1.02 0.92 0.94 0.89 0.86 C 0.84 0.77 0.75 0.62 0.53 0.62 C 0.41 0.62 0.16 0.77 0.16 0.98 C 0.16 1.23 0.52 1.36 0.66 1.36 C 0.98 1.36 1.27 1.31 1.62 1.03 C 2 0.73 2.52 0.33 2.73 -0.81 Z M 3.39 -4.16 "/>
+</g>
+</g>
+</defs>
+<path fill="#f2e6ea" d="M 14.13 126.29 L 86.95 126.29 L 86.95 17.04 L 14.13 17.04 Z M 14.13 126.29 "/>
+<path fill="#f2e6ea" d="M 212.73 126.29 L 285.58 126.29 L 321.97 53.46 L 249.15 53.46 Z M 212.73 126.29 "/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 34.33 -124.39 L 70.89 -124.39 L 70.89 -87.79 L 34.33 -87.79 Z M 34.33 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 34.33 -124.39 L 107.49 -124.39 L 107.49 -14.63 L 34.33 -14.63 Z M 34.33 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.996" stroke="#962c54" stroke-miterlimit="10" d="M 23.36 -124.39 L 158.72 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 233.86 -124.39 L 270.46 -124.39 L 270.46 -87.79 L 233.86 -87.79 Z M 233.86 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 233.86 -124.39 L 307.05 -124.39 L 343.62 -51.22 L 270.46 -51.22 Z M 233.86 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.996" stroke="#962c54" stroke-miterlimit="10" d="M 222.89 -124.39 L 358.25 -124.39 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.996" stroke="#962c54" stroke-miterlimit="10" d="M 34.33 -135.36 L 34.33 0 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 233.86 -135.36 L 233.86 0 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 233.86 -124.39 L 292.4 -65.85 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 274.11 -84.13 L 335.8 -55.95 " transform="matrix(0.995, 0, 0, -0.995, -20.039, 2.484)"/>
+<path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.905, -0.414, -0.414, -0.905, 312.785, 58.816)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="53.762" y="13.789"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="325.831" y="55.35"/>
+</g>
+</svg>

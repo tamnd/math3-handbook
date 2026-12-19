@@ -16,7 +16,7 @@ The kernel $\ker f$ is a submodule of $S$, so it is $0$ or $S$. The image $f(S)$
 For $S = T$, each nonzero $f \in \operatorname{End}_R(S)$ is bijective, and its inverse map is $R$-linear. So each nonzero element of the ring $\operatorname{End}_R(S)$ has an inverse. The ring is not $0$, since the identity of $S \neq 0$ is not $0$. So it is a division ring.
 :::
 
-This result is [[schur-lemma|Schur's lemma]]. It is the reason why the division rings appear in the theory of modules. They come as the endomorphism rings of the simple modules.
+This result is **Schur's lemma**. It is the reason why the division rings appear in the theory of modules. They come as the endomorphism rings of the simple modules.
 
 ::: figure fig:ssm-schur {fig=a6-ssm-schur width=0.85}
 A map $f : S \to T$ between simple modules. The kernel is one of the two submodules $0$ and $S$, and the image is one of $0$ and $T$. Either $f$ sends all of $S$ to $0$ (left), or it is one to one and onto (right).
