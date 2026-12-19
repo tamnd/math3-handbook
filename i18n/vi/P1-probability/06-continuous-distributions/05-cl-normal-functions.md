@@ -12,7 +12,7 @@ Một người chơi ném phi tiêu vào tâm một tấm bảng. Sai số theo 
 
 Cho $Z \sim \mathcal{N}(0, 1)$. Bình phương $Z^2$ của nó không âm, và có mật độ
 $$ f_{Z^2}(y) = \frac{1}{\sqrt{2\pi y}} \, e^{-y/2} , \qquad y > 0 , $$
-theo phương pháp của @ex:rv-square (@exr:cl-normal-square yêu cầu chứng minh điều này). Sai khác một hằng số, đây là $y^{1/2 - 1} e^{-y/2}$, một mật độ gamma với hình dạng $\frac12$ và tốc độ $\frac12$. Vì $\Gamma(\frac12) = \sqrt\pi$ (@ex:tech-gamma-half), các hằng số cũng khớp nhau. Tổng của các bình phương như vậy cho họ phân phối tiếp theo.
+theo phương pháp của @ex:rv-square (@exr:cl-normal-square yêu cầu chứng minh điều này). Sai khác một hằng số, đây là $y^{1/2 - 1} e^{-y/2}$, một mật độ gamma với hình dạng $\frac12$ và cường độ $\frac12$. Vì $\Gamma(\frac12) = \sqrt\pi$ (@ex:tech-gamma-half), các hằng số cũng khớp nhau. Tổng của các bình phương như vậy cho họ phân phối tiếp theo.
 
 ::: definition def:cl-chi-squared (Phân phối khi bình phương)
 Cho $k \ge 1$ là một số nguyên. **Phân phối khi bình phương** với $k$ bậc tự do là $\operatorname{Gamma}(\frac{k}{2}, \frac12)$, phân phối có mật độ
@@ -20,7 +20,7 @@ $$ f(x) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \, x^{k/2 - 1} e^{-x/2} , \qquad x > 
 và $f(x) = 0$ với $x \le 0$. Ta viết $\chi^2(k)$.
 :::
 
-Theo @thm:gamma-mean-variance, $\chi^2(k)$ có kỳ vọng $\frac{k/2}{1/2} = k$ và phương sai $\frac{k/2}{1/4} = 2k$. Phân phối $\chi^2(2)$ chính là $\operatorname{Gamma}(1, \frac12) = \operatorname{Exp}(\frac12)$. @fig:cl-chi-squared vẽ các mật độ với một vài giá trị của $k$. Chương 7 chứng minh rằng tổng của các biến gamma độc lập có cùng tốc độ là một biến gamma, với hình dạng bằng tổng các hình dạng. Cùng với @exr:cl-normal-square, điều này cho sự kiện sau, mà ở đây ta chỉ dùng trong các ví dụ.
+Theo @thm:gamma-mean-variance, $\chi^2(k)$ có kỳ vọng $\frac{k/2}{1/2} = k$ và phương sai $\frac{k/2}{1/4} = 2k$. Phân phối $\chi^2(2)$ chính là $\operatorname{Gamma}(1, \frac12) = \operatorname{Exp}(\frac12)$. @fig:cl-chi-squared vẽ các mật độ với một vài giá trị của $k$. Chương 7 chứng minh rằng tổng của các biến gamma độc lập có cùng cường độ là một biến gamma, với hình dạng bằng tổng các hình dạng. Cùng với @exr:cl-normal-square, điều này cho sự kiện sau, mà ở đây ta chỉ dùng trong các ví dụ.
 
 Nếu $Z_1, \ldots, Z_k$ độc lập và có phân phối chuẩn tắc thì $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$.
 

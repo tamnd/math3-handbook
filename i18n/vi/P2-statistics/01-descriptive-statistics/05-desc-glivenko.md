@@ -60,7 +60,7 @@ Với $n = 100$ và $\alpha = 0.05$, $\varepsilon = \sqrt{\ln 40 / 200} = 0.136$
 :::
 
 ::: figure fig:desc-dkw-band {fig=p2-desc-dkw-band width=1}
-Hàm phân phối thực nghiệm của 100 khoảng thời gian chờ mô phỏng với tốc độ 1, và dải $F_n \pm 0.136$, cắt tại 0 và 1. Hàm phân phối thật $1 - e^{-x}$, vẽ nét đứt, nằm trong dải.
+Hàm phân phối thực nghiệm của 100 khoảng thời gian chờ mô phỏng với cường độ 1, và dải $F_n \pm 0.136$, cắt tại 0 và 1. Hàm phân phối thật $1 - e^{-x}$, vẽ nét đứt, nằm trong dải.
 :::
 
 Hàm `BandMisses` của gói thực hiện việc đếm. Vòng lặp của nó dùng bộ lấy mẫu `Quantile` và khoảng cách `Distance` của gói `ecdf` của P1, với `eps` là nửa độ rộng $\varepsilon_{n,\alpha}$:

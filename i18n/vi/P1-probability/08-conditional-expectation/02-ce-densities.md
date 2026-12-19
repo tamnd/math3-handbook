@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai chiếc xe buýt đến một trạm. Chiếc thứ nhất đến vào thời điểm $X$, và chiếc thứ hai đến vào thời điểm $Y > X$. Giả sử $X$ và khoảng cách $Y - X$ là các thời gian mũ độc lập với tốc độ 1 (@def:exponential-law). Khi đó tích các mật độ của chúng, $e^{-x} e^{-(y - x)}$, cho cặp $(X, Y)$ mật độ đồng thời
+Hai chiếc xe buýt đến một trạm. Chiếc thứ nhất đến vào thời điểm $X$, và chiếc thứ hai đến vào thời điểm $Y > X$. Giả sử $X$ và khoảng cách $Y - X$ là các thời gian mũ độc lập với cường độ 1 (@def:exponential-law). Khi đó tích các mật độ của chúng, $e^{-x} e^{-(y - x)}$, cho cặp $(X, Y)$ mật độ đồng thời
 $$ f_{X,Y}(x, y) = e^{-y} \quad \text{với } 0 < x < y , $$
 và bằng 0 ở những chỗ khác. Bạn thấy chiếc xe buýt thứ nhất vào thời điểm $X = 1$. Bây giờ phân phối của $Y$ là gì?
 
 @def:conditional-pmf không áp dụng được. Biến cố $\{X = 1\}$ có xác suất 0, nên $\mathbb{P}(Y \le y \mid X = 1)$ là một thương $\frac00$. Nhưng một chiếc đồng hồ không bao giờ đo được một thời điểm chính xác. Giả sử bạn chỉ biết rằng $X$ nằm trong một khoảng ngắn $[x, x + h]$. Biến cố đó có xác suất dương, và với $y > x + h$, định nghĩa của Chương 2 cho
 $$ \mathbb{P}(Y \le y \mid x \le X \le x + h) = \frac{\int_x^{x+h} \int_s^y e^{-t} \, dt \, ds}{\int_x^{x+h} \int_s^\infty e^{-t} \, dt \, ds} = \frac{e^{-x}(1 - e^{-h}) - h e^{-y}}{e^{-x}(1 - e^{-h})} = 1 - \frac{h}{1 - e^{-h}} \, e^{-(y - x)} . $$
-Khi $h \to 0$, thừa số $\frac{h}{1 - e^{-h}}$ dần tới 1, và xác suất dần tới $1 - e^{-(y - x)}$. Giới hạn này là hàm phân phối của $x$ cộng một thời gian mũ với tốc độ 1, như mô hình đã hứa. Mật độ của nó là $e^{-(y - x)}$ với $y > x$.
+Khi $h \to 0$, thừa số $\frac{h}{1 - e^{-h}}$ dần tới 1, và xác suất dần tới $1 - e^{-(y - x)}$. Giới hạn này là hàm phân phối của $x$ cộng một thời gian mũ với cường độ 1, như mô hình đã hứa. Mật độ của nó là $e^{-(y - x)}$ với $y > x$.
 
 Hãy so sánh điều này với mật độ đồng thời trên đường thẳng $X = x$. Lát cắt $y \mapsto f_{X,Y}(x, y) = e^{-y}$ có hình dạng đúng, nhưng diện tích của nó là $\int_x^\infty e^{-y} \, dy = e^{-x}$, không phải 1. Diện tích này là mật độ biên $f_X(x)$ (@def:marginal). Chia lát cắt cho diện tích của nó, bạn được $e^{-y}/e^{-x} = e^{-(y - x)}$, giới hạn ở trên. @fig:ce-slice cho thấy nhát cắt và phép đổi tỉ lệ.
 

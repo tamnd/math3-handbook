@@ -14,34 +14,34 @@ Cho $\mathcal{P}$ là một họ tiên nghiệm trên $\Theta$ cho mô hình $f(
 
 Họ mọi phân phối trên $\Theta$ liên hợp với mọi mô hình, nên định nghĩa chỉ hữu ích cho các họ nhỏ có ít tham số. Khi đó phép cập nhật là một ánh xạ từ các tham số cũ và dữ liệu sang các tham số mới. @thm:conj-beta-binomial nói rằng các phân phối beta liên hợp với dữ liệu nhị thức, với ánh xạ $(a, b) \mapsto (a + k, b + n - k)$.
 
-## Tiên nghiệm gamma cho tốc độ
+## Tiên nghiệm gamma cho cường độ
 
 ::: proposition prop:conj-gamma-poisson (Tiên nghiệm gamma cho dữ liệu Poisson và dữ liệu mũ)
-Cho $\lambda \sim \operatorname{Gamma}(a, b)$ với hình dạng $a$ và tốc độ $b$, và cho $x_1, \dots, x_n$ độc lập khi biết $\lambda$, với tổng $s = \sum_i x_i$.
+Cho $\lambda \sim \operatorname{Gamma}(a, b)$ với hình dạng $a$ và cường độ $b$, và cho $x_1, \dots, x_n$ độc lập khi biết $\lambda$, với tổng $s = \sum_i x_i$.
 
 1. Nếu $X_i \sim \operatorname{Poisson}(\lambda)$, hậu nghiệm là $\operatorname{Gamma}(a + s, b + n)$.
 2. Nếu $X_i \sim \operatorname{Exp}(\lambda)$, hậu nghiệm là $\operatorname{Gamma}(a + n, b + s)$.
 :::
 
 ::: proof
-1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$, là mật độ gamma với hình dạng $a + s$ và tốc độ $b + n$, sai khác một hằng số.
+1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$, là mật độ gamma với hình dạng $a + s$ và cường độ $b + n$, sai khác một hằng số.
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
 :::
 
-Với dữ liệu Poisson, hình dạng đếm các biến cố và tốc độ đếm các đơn vị phơi nhiễm. Kỳ vọng hậu nghiệm là $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ với $w_n = \frac{n}{b+n}$, lại là một trung bình có trọng số của kỳ vọng tiên nghiệm và giá trị ước lượng hợp lý cực đại.
+Với dữ liệu Poisson, hình dạng đếm các biến cố và cường độ đếm các đơn vị phơi nhiễm. Kỳ vọng hậu nghiệm là $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ với $w_n = \frac{n}{b+n}$, lại là một trung bình có trọng số của kỳ vọng tiên nghiệm và giá trị ước lượng hợp lý cực đại.
 
 ::: example ex:conj-horse-kicks (Những cú ngựa đá)
 Bortkiewicz đếm số ca tử vong do ngựa đá trong 200 quân đoàn-năm của quân đội Phổ: 109 quân đoàn-năm không có ca tử vong nào, 65 có một ca, 22 có hai ca, 3 có ba ca và 1 có bốn ca [@bortkiewicz1898]. Tức là $s = 122$ ca tử vong trong $n = 200$ quân đoàn-năm. Lấy tiên nghiệm $\operatorname{Gamma}(2, 2)$, với kỳ vọng 1 ca tử vong mỗi quân đoàn-năm và trọng lượng 2 quân đoàn-năm. Hậu nghiệm là $\operatorname{Gamma}(124, 202)$, với kỳ vọng $0.614$ và độ lệch chuẩn $\frac{\sqrt{124}}{202} = 0.055$. Giá trị ước lượng hợp lý cực đại là $0.61$, và tiên nghiệm đã dịch nó đi ít hơn 0.01 (@fig:conj-gamma-poisson).
 :::
 
 ::: example ex:conj-bus (Chờ xe buýt)
-Lan đo các khoảng thời gian giữa 10 chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là tốc độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
+Lan đo các khoảng thời gian giữa 10 chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là cường độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
 :::
 
-Ở đây vai trò của hai tham số đổi chỗ cho nhau. Với dữ liệu mũ, hình dạng đếm các quan sát và tốc độ cộng dồn các thời gian chờ. Trong cả hai trường hợp, tiên nghiệm đóng vai trò dữ liệu trước đó: $a$ biến cố trong $b$ đơn vị thời gian.
+Ở đây vai trò của hai tham số đổi chỗ cho nhau. Với dữ liệu mũ, hình dạng đếm các quan sát và cường độ cộng dồn các thời gian chờ. Trong cả hai trường hợp, tiên nghiệm đóng vai trò dữ liệu trước đó: $a$ biến cố trong $b$ đơn vị thời gian.
 
 ::: figure fig:conj-gamma-poisson {fig=p2-conj-gamma-poisson width=0.8}
-Tốc độ $\lambda$ của các ca tử vong do ngựa đá mỗi quân đoàn-năm. Tiên nghiệm $\operatorname{Gamma}(2, 2)$ (nét đứt, phóng to 10 lần để nhìn thấy được) trải trên $[0, 3]$. Hậu nghiệm $\operatorname{Gamma}(124, 202)$ (nét liền) là một đỉnh hẹp tại 0.614, cạnh giá trị ước lượng hợp lý cực đại 0.61 (đường thẳng đứng).
+Cường độ $\lambda$ của các ca tử vong do ngựa đá mỗi quân đoàn-năm. Tiên nghiệm $\operatorname{Gamma}(2, 2)$ (nét đứt, phóng to 10 lần để nhìn thấy được) trải trên $[0, 3]$. Hậu nghiệm $\operatorname{Gamma}(124, 202)$ (nét liền) là một đỉnh hẹp tại 0.614, cạnh giá trị ước lượng hợp lý cực đại 0.61 (đường thẳng đứng).
 :::
 
 ## Dữ liệu chuẩn với phương sai đã biết
@@ -88,6 +88,6 @@ Một mật độ tiên nghiệm thay đổi khi ta đổi tham số. Định l�
 :::
 
 ::: check chk:conj-families
-1. Mười lăm cuộc gọi đến trong 5 giờ, theo một quá trình Poisson với tốc độ $\lambda$ mỗi giờ. Hãy cho biết hậu nghiệm từ tiên nghiệm $\operatorname{Gamma}(3, 1)$ và kỳ vọng của nó.
+1. Mười lăm cuộc gọi đến trong 5 giờ, theo một quá trình Poisson với cường độ $\lambda$ mỗi giờ. Hãy cho biết hậu nghiệm từ tiên nghiệm $\operatorname{Gamma}(3, 1)$ và kỳ vọng của nó.
 2. Trong @thm:conj-normal-normal, hậu nghiệm là gì khi $\tau_0 \to \infty$?
 :::

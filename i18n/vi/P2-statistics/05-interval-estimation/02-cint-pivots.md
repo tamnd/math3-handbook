@@ -50,7 +50,7 @@ Khoảng này chứa 0: dữ liệu không cho thấy loại thuốc thứ nhấ
 Bước đi từ một đại lượng trục đến một khoảng. Trên: mật độ $t(9)$ với diện tích ở giữa bằng 0.95, nằm giữa $-2.262$ và $2.262$. Dưới: các giá trị của $\mu$ mà với chúng đại lượng trục $\frac{0.75 - \mu}{0.566}$ rơi vào phạm vi đó, tức khoảng $[-0.53, 2.03]$ của @ex:cint-drug-one.
 :::
 
-## Một phương sai và một tốc độ
+## Một phương sai và một cường độ
 
 ::: proposition prop:cint-variance-interval (Khoảng cho phương sai của phân phối chuẩn)
 Với một mẫu từ $\mathcal N(\mu, \sigma^2)$ với $n \ge 2$,
@@ -72,12 +72,12 @@ và khoảng cho $\sigma$ là $[0.846, 2.245]$ giờ. Khoảng này không đố
 Trái: mật độ $\chi^2(9)$ với các đuôi có khối lượng 0.025 bị cắt tại 2.700 và 19.023. Các điểm cắt không đối xứng quanh trung bình 9. Phải: khoảng $[0.716, 5.042]$ cho $\sigma^2$ từ các hiệu số giấc ngủ, với giá trị ước lượng $s^2 = 1.513$ ở gần đầu mút trái của nó.
 :::
 
-Cùng phương pháp này dùng được bên ngoài mô hình chuẩn. Nếu $X_1, \ldots, X_n$ có phân phối mũ với tốc độ $\lambda$, thì $\lambda X_i$ có phân phối mũ với tốc độ 1, và $2\lambda X_i$ có phân phối $\chi^2(2)$, vì $\chi^2(2)$ là phân phối mũ với trung bình 2. Theo @prop:sdist-chi-squared-additive, đại lượng trục $2 \lambda \sum_i X_i$ có phân phối $\chi^2(2n)$.
+Cùng phương pháp này dùng được bên ngoài mô hình chuẩn. Nếu $X_1, \ldots, X_n$ có phân phối mũ với cường độ $\lambda$, thì $\lambda X_i$ có phân phối mũ với cường độ 1, và $2\lambda X_i$ có phân phối $\chi^2(2)$, vì $\chi^2(2)$ là phân phối mũ với trung bình 2. Theo @prop:sdist-chi-squared-additive, đại lượng trục $2 \lambda \sum_i X_i$ có phân phối $\chi^2(2n)$.
 
 ::: example ex:cint-exponential-rate (Thời gian chờ của Lan)
 Năm thời gian chờ của Lan ở Chương 4 có tổng $\sum x_i = 6.5$ phút (@ex:mle-exponential-likelihood), với giá trị ước lượng hợp lý cực đại $\hat\lambda = \frac{5}{6.5} = 0.769$. Với $\chi^2_{10, 0.975} = 3.247$ và $\chi^2_{10, 0.025} = 20.483$, biến cố $3.247 \le 2\lambda \cdot 6.5 \le 20.483$ cho khoảng 95 phần trăm
 $$ \Bigl[ \frac{3.247}{13}, \frac{20.483}{13} \Bigr] = [0.250, 1.576] $$
-cho tốc độ mỗi phút. Năm giá trị để lại cho tốc độ một độ bất định lớn hơn một thừa số sáu.
+cho cường độ mỗi phút. Năm giá trị để lại cho cường độ một độ bất định lớn hơn một thừa số sáu.
 :::
 
 ## Cận một phía

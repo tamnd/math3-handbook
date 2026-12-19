@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở tổng đài hỗ trợ, các cuộc gọi đến với tốc độ 3 cuộc mỗi phút. Thời gian chờ cuộc gọi đầu tiên là $\operatorname{Exp}(3)$. Thời gian chờ cuộc gọi thứ ba dài bao lâu? Trong Chương 5, thời gian chờ lần thành công thứ $r$ có phân phối nhị thức âm. Giới hạn của nó trong mô hình khe thời gian là phân phối gamma. Phân phối beta mô tả một tỉ lệ nằm giữa 0 và 1.
+Ở tổng đài hỗ trợ, các cuộc gọi đến với cường độ 3 cuộc mỗi phút. Thời gian chờ cuộc gọi đầu tiên là $\operatorname{Exp}(3)$. Thời gian chờ cuộc gọi thứ ba dài bao lâu? Trong Chương 5, thời gian chờ lần thành công thứ $r$ có phân phối nhị thức âm. Giới hạn của nó trong mô hình khe thời gian là phân phối gamma. Phân phối beta mô tả một tỉ lệ nằm giữa 0 và 1.
 
 ## Thời gian chờ biến cố thứ r
 
-Lấy mô hình khe thời gian của @sec:dl-rare-events với tốc độ $\lambda$, và gọi $T_r^{(n)}$ là thời điểm của biến cố thứ $r$. Biến cố thứ $r$ đến sau thời điểm $t$ khi và chỉ khi có nhiều nhất $r - 1$ biến cố đến trước hoặc tại $t$. Vậy, với số đếm $N_n(t)$ của @prop:dl-slots-limit,
+Lấy mô hình khe thời gian của @sec:dl-rare-events với cường độ $\lambda$, và gọi $T_r^{(n)}$ là thời điểm của biến cố thứ $r$. Biến cố thứ $r$ đến sau thời điểm $t$ khi và chỉ khi có nhiều nhất $r - 1$ biến cố đến trước hoặc tại $t$. Vậy, với số đếm $N_n(t)$ của @prop:dl-slots-limit,
 $$ \mathbb{P}\big( T_r^{(n)} > t \big) = \mathbb{P}\big( N_n(t) \le r - 1 \big) \to \sum_{k=0}^{r-1} e^{-\lambda t} \frac{(\lambda t)^k}{k!} \qquad (n \to \infty) , $$
 vì mỗi xác suất trong $r$ xác suất $\mathbb{P}(N_n(t) = k)$ tiến tới xác suất Poisson tương ứng. Gọi giới hạn này là $Q(t)$, với $t \ge 0$. Đạo hàm của nó là một tổng rút gọn:
 $$ Q'(t) = \sum_{k=0}^{r-1} \Big( -\lambda e^{-\lambda t} \frac{(\lambda t)^k}{k!} + \lambda e^{-\lambda t} \frac{(\lambda t)^{k-1}}{(k-1)!} \Big) = -\lambda e^{-\lambda t} \frac{(\lambda t)^{r-1}}{(r-1)!} , $$
@@ -19,14 +19,14 @@ trong đó số hạng thứ hai không có mặt khi $k = 0$. Vậy $1 - Q$ là
 ## Phân phối gamma
 
 ::: definition def:gamma-law (Phân phối gamma)
-Cho $\alpha > 0$ và $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối gamma** với hình dạng $\alpha$ và tốc độ $\lambda$ nếu nó có mật độ
+Cho $\alpha > 0$ và $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối gamma** với hình dạng $\alpha$ và cường độ $\lambda$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \dfrac{\lambda^\alpha}{\Gamma(\alpha)} \, x^{\alpha - 1} e^{-\lambda x} , & x > 0 , \\[1ex] 0 , & x \le 0 . \end{cases} $$
 Ta viết $X \sim \operatorname{Gamma}(\alpha, \lambda)$.
 :::
 
 Phép đổi biến $t = \lambda x$ biến $\int_0^\infty \lambda^\alpha x^{\alpha - 1} e^{-\lambda x} \, dx$ thành $\int_0^\infty t^{\alpha - 1} e^{-t} \, dt = \Gamma(\alpha)$, nên $f$ là một mật độ. Phân phối $\operatorname{Gamma}(1, \lambda)$ chính là $\operatorname{Exp}(\lambda)$. Với $\alpha = r$ nguyên, phân phối này là phân phối giới hạn của thời gian chờ biến cố thứ $r$ mà ta tìm được ở trên. Chương 7 chứng minh rằng tổng của $r$ biến $\operatorname{Exp}(\lambda)$ độc lập có phân phối $\operatorname{Gamma}(r, \lambda)$, bản liên tục của @prop:dl-negative-binomial-sum.
 
-Tham số hình dạng quyết định dáng của mật độ (@fig:cl-gamma). Với $\alpha < 1$, mật độ không bị chặn gần 0. Với $\alpha = 1$, nó giảm từ giá trị $\lambda$ tại 0. Với $\alpha > 1$, nó bắt đầu từ 0, tăng tới giá trị lớn nhất tại $(\alpha - 1)/\lambda$, rồi giảm lại. Tốc độ chỉ thay đổi tỉ lệ: nếu $X \sim \operatorname{Gamma}(\alpha, \lambda)$ và $c > 0$ thì $cX \sim \operatorname{Gamma}(\alpha, \lambda / c)$, theo @thm:density-transform với $g(x) = cx$ trên $(0, \infty)$.
+Tham số hình dạng quyết định dáng của mật độ (@fig:cl-gamma). Với $\alpha < 1$, mật độ không bị chặn gần 0. Với $\alpha = 1$, nó giảm từ giá trị $\lambda$ tại 0. Với $\alpha > 1$, nó bắt đầu từ 0, tăng tới giá trị lớn nhất tại $(\alpha - 1)/\lambda$, rồi giảm lại. Cường độ chỉ thay đổi tỉ lệ: nếu $X \sim \operatorname{Gamma}(\alpha, \lambda)$ và $c > 0$ thì $cX \sim \operatorname{Gamma}(\alpha, \lambda / c)$, theo @thm:density-transform với $g(x) = cx$ trên $(0, \infty)$.
 
 ::: figure fig:cl-gamma {fig=p1-gamma-family width=1}
 Các mật độ gamma. (a) $\operatorname{Gamma}(\alpha, 1)$ với $\alpha = \frac12$, 1, 2 và 5. (b) $\operatorname{Gamma}(\alpha, \alpha)$ với $\alpha = 1$, 4 và 16. Cả ba đều có kỳ vọng 1, và phương sai $1/\alpha$ làm quả chuông hẹp lại khi $\alpha$ tăng.
@@ -50,14 +50,14 @@ trong đó tích phân hội tụ vì $\alpha + s > 0$. Để tính kỳ vọng 
 Với thời gian chờ cuộc gọi thứ $r$, kỳ vọng và phương sai bằng $r$ lần kỳ vọng và phương sai của một lần chờ. Chương 7 giải thích điều này bằng tổng của các thời gian chờ độc lập.
 
 ::: example ex:cl-third-call (Ví dụ mẫu: cuộc gọi thứ ba)
-Các cuộc gọi đến với tốc độ $\lambda = 3$ cuộc mỗi phút. Tìm xác suất để cuộc gọi thứ ba đến sau hơn một phút, và kỳ vọng cùng độ lệch chuẩn của thời điểm đó.
+Các cuộc gọi đến với cường độ $\lambda = 3$ cuộc mỗi phút. Tìm xác suất để cuộc gọi thứ ba đến sau hơn một phút, và kỳ vọng cùng độ lệch chuẩn của thời điểm đó.
 
 Thời điểm đó là $T_3 \sim \operatorname{Gamma}(3, 3)$. Từ đuôi $Q$ ở trên, với $\lambda t = 3$,
 $$ \mathbb{P}(T_3 > 1) = e^{-3} \Big( 1 + 3 + \frac{9}{2} \Big) = 8.5 \, e^{-3} \approx 0.423 . $$
 Vậy trong 42% số phút, tổng đài nhận được nhiều nhất hai cuộc gọi. Theo @thm:gamma-mean-variance, kỳ vọng là $\frac33 = 1$ phút, và độ lệch chuẩn là $\sqrt 3 / 3 \approx 0.58$ phút.
 :::
 
-Một phản ví dụ: một văn phòng nhận thư điện tử với tốc độ 3 thư mỗi phút, nhưng thư đến theo từng đợt. Số thư trong các khoảng rời nhau không độc lập, nên thời gian chờ thư thứ ba không có phân phối gamma.
+Một phản ví dụ: một văn phòng nhận thư điện tử với cường độ 3 thư mỗi phút, nhưng thư đến theo từng đợt. Số thư trong các khoảng rời nhau không độc lập, nên thời gian chờ thư thứ ba không có phân phối gamma.
 
 ## Hàm beta và phân phối beta
 
@@ -113,7 +113,7 @@ và biểu thức trong ngoặc ở tử số bằng $\beta$.
 Kỳ vọng của $\operatorname{Beta}(\alpha, \beta)$ là phần của $\alpha$ trong $\alpha + \beta$. Khi cả hai tham số cùng tăng với một tỉ số cố định, phương sai tiến tới 0 và phân phối tập trung gần kỳ vọng.
 
 ::: pitfall pit:cl-gamma-parameters (Hai chữ gamma và hai quy ước)
-Hàm gamma $\Gamma(x)$ là một số với mỗi $x > 0$. Phân phối gamma $\operatorname{Gamma}(\alpha, \lambda)$ là một phân phối, và $\Gamma(\alpha)$ chỉ là hằng số chuẩn hóa của nó. Ngoài ra, tham số thứ hai của phân phối gamma là một tốc độ trong sách này và trong Mathlib (`ProbabilityTheory.gammaMeasure a r`), nhưng nhiều sách và chương trình dùng tham số tỉ lệ $\theta = 1/\lambda$. Hãy kiểm tra quy ước trước khi dùng một công thức hay một chương trình.
+Hàm gamma $\Gamma(x)$ là một số với mỗi $x > 0$. Phân phối gamma $\operatorname{Gamma}(\alpha, \lambda)$ là một phân phối, và $\Gamma(\alpha)$ chỉ là hằng số chuẩn hóa của nó. Ngoài ra, tham số thứ hai của phân phối gamma là một cường độ trong sách này và trong Mathlib (`ProbabilityTheory.gammaMeasure a r`), nhưng nhiều sách và chương trình dùng tham số tỉ lệ $\theta = 1/\lambda$. Hãy kiểm tra quy ước trước khi dùng một công thức hay một chương trình.
 :::
 
 ::: check chk:cl-gamma-beta

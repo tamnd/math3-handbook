@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: exercise exr:cl-exponential-waits {level=1}
 Ở một bến taxi, thời gian chờ chiếc taxi tiếp theo có phân phối mũ với kỳ vọng 5 phút.
 
-1. Tìm tốc độ $\lambda$ tính theo phút.
+1. Tìm cường độ $\lambda$ tính theo phút.
 2. Tìm xác suất để thời gian chờ dài hơn 10 phút, và xác suất để nó không quá 1 phút.
 3. Bạn đã chờ 8 phút. Tìm xác suất để bạn phải chờ thêm ít nhất 5 phút nữa.
 :::

@@ -11,14 +11,14 @@ Trở lại tổng đài hỗ trợ ở @sec:dl-rare-events, nơi các cuộc g�
 ## Định nghĩa
 
 ::: definition def:exponential-law (Phân phối mũ)
-Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối mũ** với tốc độ $\lambda$ nếu nó có mật độ
+Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối mũ** với cường độ $\lambda$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 Ta viết $X \sim \operatorname{Exp}(\lambda)$.
 :::
 
 Tích phân của mật độ trên $[0, b]$ bằng $1 - e^{-\lambda b}$, và nó tiến tới 1. Vậy hàm phân phối và đuôi là
 $$ F(x) = 1 - e^{-\lambda x} , \qquad \mathbb{P}(X > x) = e^{-\lambda x} \qquad \text{với } x \ge 0 , $$ {#eq:cl-exponential-tail}
-và $F(x) = 0$ với $x < 0$. Chương 3 đã gặp phân phối này dưới dạng ảnh của một biến có phân phối đều, $-\frac1\lambda \ln U$ (@ex:rv-exponential-from-uniform). @fig:cl-exponential vẽ ba mật độ. Tốc độ lớn nghĩa là thời gian chờ ngắn: mật độ bắt đầu ở độ cao $\lambda$ và giảm nhanh.
+và $F(x) = 0$ với $x < 0$. Chương 3 đã gặp phân phối này dưới dạng ảnh của một biến có phân phối đều, $-\frac1\lambda \ln U$ (@ex:rv-exponential-from-uniform). @fig:cl-exponential vẽ ba mật độ. Cường độ lớn nghĩa là thời gian chờ ngắn: mật độ bắt đầu ở độ cao $\lambda$ và giảm nhanh.
 
 ::: figure fig:cl-exponential {fig=p1-exponential-density width=1}
 (a) Các mật độ mũ $\lambda e^{-\lambda t}$ với $\lambda = \frac12$, 1 và 2. Mỗi mật độ bắt đầu ở độ cao $\lambda$. (b) Các đuôi $\mathbb{P}(G_n / n > t)$ của các biến hình học đã co tỉ lệ, với $G_n \sim \operatorname{Geom}(1/n)$, dưới dạng bậc thang với $n = 3$ và $n = 12$, so với giới hạn $e^{-t}$ của chúng.
@@ -26,7 +26,7 @@ và $F(x) = 0$ với $x < 0$. Chương 3 đã gặp phân phối này dưới d�
 
 Ví dụ về các biến có phân phối mũ, trong trường hợp lý tưởng:
 
-- thời gian đến cuộc gọi tiếp theo ở một tổng đài hỗ trợ, khi các cuộc gọi đến vào những thời điểm ngẫu nhiên với tốc độ không đổi;
+- thời gian đến cuộc gọi tiếp theo ở một tổng đài hỗ trợ, khi các cuộc gọi đến vào những thời điểm ngẫu nhiên với cường độ không đổi;
 - tuổi thọ của một nguyên tử phóng xạ;
 - thời gian giữa hai tiếng tách của một máy đếm Geiger;
 - tuổi thọ của một linh kiện điện tử hỏng do sự cố ngẫu nhiên, không do hao mòn.
@@ -50,7 +50,7 @@ Tích phân cuối hội tụ vì $s + 1 > 0$. Với $s = 1$ và $s = 2$ ta đư
 ::: lean prop:cl-exponential-moments
 :::
 
-Vậy tốc độ là nghịch đảo của thời gian chờ trung bình, và độ lệch chuẩn bằng kỳ vọng. Trung vị $m$ là nghiệm của $e^{-\lambda m} = \frac12$, nên $m = \ln 2 / \lambda$, vào khoảng 69% của kỳ vọng. Với một nguyên tử phóng xạ, trung vị chính là chu kỳ bán rã.
+Vậy cường độ là nghịch đảo của thời gian chờ trung bình, và độ lệch chuẩn bằng kỳ vọng. Trung vị $m$ là nghiệm của $e^{-\lambda m} = \frac12$, nên $m = \ln 2 / \lambda$, vào khoảng 69% của kỳ vọng. Với một nguyên tử phóng xạ, trung vị chính là chu kỳ bán rã.
 
 ## Giới hạn của các phân phối hình học
 
@@ -92,7 +92,7 @@ Vậy khi biết $X > s$, biến $X - s$ có đuôi $e^{-\lambda t}$ với $t \g
 Tính không nhớ của $\operatorname{Exp}(1)$. (a) Mật độ $e^{-t}$, với phần ứng với $T > s = 1$ được tô bóng. (b) Phần tô bóng được dời sang trái một đoạn $s$ và chia cho $\mathbb{P}(T > s) = e^{-s}$. Nó phủ đúng mật độ ban đầu, được vẽ bằng đường viền nét đứt.
 :::
 
-Tính không nhớ cho tốc độ một ý nghĩa thứ hai. Với $h > 0$ nhỏ,
+Tính không nhớ cho cường độ một ý nghĩa thứ hai. Với $h > 0$ nhỏ,
 $$ \mathbb{P}(X \le s + h \mid X > s) = 1 - e^{-\lambda h} = \lambda h + O(h^2) . $$
 Vậy trong mỗi khoảng ngắn có độ dài $h$, một linh kiện còn hoạt động sẽ hỏng với xác suất khoảng $\lambda h$, bất kể tuổi của nó. Trong các phân phối có mật độ trên $[0, \infty)$, chỉ các phân phối mũ là không có trí nhớ (@exr:cl-memoryless-characterization).
 
@@ -113,16 +113,16 @@ $$ \mathbb{P}(M > t) = \prod_{i=1}^n \mathbb{P}(X_i > t) = \prod_{i=1}^n e^{-\la
 Với $t < 0$, $\mathbb{P}(M \le t) = 0$. Đây là hàm phân phối của $\operatorname{Exp}(\lambda_1 + \cdots + \lambda_n)$, nên theo @thm:cdf-determines-distribution, $M$ có phân phối này.
 :::
 
-Các tốc độ cộng lại với nhau. Giả sử các cuộc gọi của người lớn đến với tốc độ 2 cuộc mỗi phút, và các cuộc gọi của trẻ em đến với tốc độ 1 cuộc mỗi phút, một cách độc lập. Khi đó cuộc gọi đầu tiên, của người lớn hay trẻ em, đến với tốc độ 3.
+Các cường độ cộng lại với nhau. Giả sử các cuộc gọi của người lớn đến với cường độ 2 cuộc mỗi phút, và các cuộc gọi của trẻ em đến với cường độ 1 cuộc mỗi phút, một cách độc lập. Khi đó cuộc gọi đầu tiên, của người lớn hay trẻ em, đến với cường độ 3.
 
 ::: example ex:cl-exponential-lamps (Ví dụ mẫu: hai bóng đèn)
 Một căn phòng có hai bóng đèn. Tuổi thọ của chúng độc lập, có kỳ vọng 1000 giờ và 500 giờ, và chúng không già đi. Tìm thời gian trung bình cho đến khi bóng đầu tiên hỏng, và xác suất để cả hai bóng vẫn sáng sau 400 giờ.
 
-Tuổi thọ là $X \sim \operatorname{Exp}(\frac{1}{1000})$ và $Y \sim \operatorname{Exp}(\frac{1}{500})$, với tốc độ tính bằng số lần hỏng mỗi giờ. Theo @prop:cl-exponential-minimum, lần hỏng đầu tiên có phân phối mũ với tốc độ $\frac{1}{1000} + \frac{2}{1000} = \frac{3}{1000}$. Kỳ vọng của nó là $\frac{1000}{3} \approx 333$ giờ. Cả hai bóng còn sáng sau 400 giờ khi lần hỏng đầu tiên xảy ra sau 400 giờ, với xác suất $e^{-400 \cdot 3/1000} = e^{-1.2} \approx 0.30$.
+Tuổi thọ là $X \sim \operatorname{Exp}(\frac{1}{1000})$ và $Y \sim \operatorname{Exp}(\frac{1}{500})$, với cường độ tính bằng số lần hỏng mỗi giờ. Theo @prop:cl-exponential-minimum, lần hỏng đầu tiên có phân phối mũ với cường độ $\frac{1}{1000} + \frac{2}{1000} = \frac{3}{1000}$. Kỳ vọng của nó là $\frac{1000}{3} \approx 333$ giờ. Cả hai bóng còn sáng sau 400 giờ khi lần hỏng đầu tiên xảy ra sau 400 giờ, với xác suất $e^{-400 \cdot 3/1000} = e^{-1.2} \approx 0.30$.
 :::
 
-::: pitfall pit:cl-rate-or-mean (Tốc độ hay kỳ vọng)
-Các sách viết phân phối mũ theo hai cách. Sách này và Mathlib (`ProbabilityTheory.expMeasure r`) dùng tốc độ $\lambda$, với mật độ $\lambda e^{-\lambda x}$ và kỳ vọng $1/\lambda$. Các sách khác và một số phần mềm dùng kỳ vọng $\theta = 1/\lambda$, với mật độ $\frac1\theta e^{-x/\theta}$. Vì vậy “tham số 2” có thể nghĩa là kỳ vọng $\frac12$ hoặc kỳ vọng 2. Hãy kiểm tra xem người ta muốn nói đến tham số nào trước khi tính.
+::: pitfall pit:cl-rate-or-mean (Cường độ hay kỳ vọng)
+Các sách viết phân phối mũ theo hai cách. Sách này và Mathlib (`ProbabilityTheory.expMeasure r`) dùng cường độ $\lambda$, với mật độ $\lambda e^{-\lambda x}$ và kỳ vọng $1/\lambda$. Các sách khác và một số phần mềm dùng kỳ vọng $\theta = 1/\lambda$, với mật độ $\frac1\theta e^{-x/\theta}$. Vì vậy “tham số 2” có thể nghĩa là kỳ vọng $\frac12$ hoặc kỳ vọng 2. Hãy kiểm tra xem người ta muốn nói đến tham số nào trước khi tính.
 :::
 
 ::: check chk:cl-exponential

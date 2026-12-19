@@ -16,8 +16,8 @@ reviewed_by: ""
 
 ::: answer chk:cl-exponential
 1. $\mathbb{P}(X > 1) = e^{-2} \approx 0.135$, $\mathbb{P}(1 < X \le 2) = e^{-2} - e^{-4} \approx 0.117$, và trung vị là $\ln 2 / 2 \approx 0.347$.
-2. Tốc độ là $\frac14$ mỗi năm. Theo @thm:exponential-memoryless, xác suất cần tìm là $\mathbb{P}(X > 2) = e^{-1/2} \approx 0.607$. 3 năm hoạt động trước đó không ảnh hưởng gì.
-3. Các tốc độ là $0.1$, $0.05$ và $0.05$ mỗi ngày. Theo @prop:cl-exponential-minimum, lần hỏng đầu tiên có phân phối $\operatorname{Exp}(0.2)$, với kỳ vọng 5 ngày.
+2. Cường độ là $\frac14$ mỗi năm. Theo @thm:exponential-memoryless, xác suất cần tìm là $\mathbb{P}(X > 2) = e^{-1/2} \approx 0.607$. 3 năm hoạt động trước đó không ảnh hưởng gì.
+3. Các cường độ là $0.1$, $0.05$ và $0.05$ mỗi ngày. Theo @prop:cl-exponential-minimum, lần hỏng đầu tiên có phân phối $\operatorname{Exp}(0.2)$, với kỳ vọng 5 ngày.
 :::
 
 ::: answer chk:cl-normal

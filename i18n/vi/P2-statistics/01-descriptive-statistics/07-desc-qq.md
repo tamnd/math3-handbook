@@ -25,7 +25,7 @@ Một **biểu đồ phân vị-phân vị** của dữ liệu theo phân phối
 @fig:desc-qq cho thấy ba biểu đồ phân vị-phân vị chuẩn. Hình dạng của đám điểm cho biết $F$ khác họ chuẩn thế nào.
 
 ::: figure fig:desc-qq {fig=p2-desc-qq width=1}
-Các biểu đồ phân vị-phân vị chuẩn, với đường thẳng đi qua các tứ phân vị. (a) 50 giá trị chuẩn mô phỏng: các điểm đi theo đường thẳng, và hai đầu lệch khỏi nó một chút. (b) 50 khoảng thời gian chờ mô phỏng với tốc độ 1: các điểm uốn cong lên trên, một phân phối lệch phải. (c) Dữ liệu giấc ngủ: chín điểm gần đường thẳng, và 4.6 nằm xa phía trên nó.
+Các biểu đồ phân vị-phân vị chuẩn, với đường thẳng đi qua các tứ phân vị. (a) 50 giá trị chuẩn mô phỏng: các điểm đi theo đường thẳng, và hai đầu lệch khỏi nó một chút. (b) 50 khoảng thời gian chờ mô phỏng với cường độ 1: các điểm uốn cong lên trên, một phân phối lệch phải. (c) Dữ liệu giấc ngủ: chín điểm gần đường thẳng, và 4.6 nằm xa phía trên nó.
 :::
 
 - Các điểm nằm dọc một đường thẳng: phân phối thuộc họ đó. Tung độ gốc ước lượng $\mu$, và hệ số góc ước lượng $\sigma$.

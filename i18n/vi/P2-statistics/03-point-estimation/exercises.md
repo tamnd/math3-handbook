@@ -50,7 +50,7 @@ Dùng @thm:pest-factorization để tìm một thống kê đủ trong mỗi mô
 
 1. $\mathcal{N}(\mu, 1)$ với $\mu$ chưa biết.
 2. $\mathcal{N}(0, \sigma^2)$ với $\sigma^2$ chưa biết.
-3. Phân phối gamma với hình dạng $\alpha$ đã biết và tốc độ $\beta$ chưa biết.
+3. Phân phối gamma với hình dạng $\alpha$ đã biết và cường độ $\beta$ chưa biết.
 4. Phân phối đều trên $(\theta, \theta + 1)$ với $\theta \in \mathbb{R}$. Ở đây thống kê đủ có hai thành phần, dù $\theta$ chỉ có một.
 :::
 

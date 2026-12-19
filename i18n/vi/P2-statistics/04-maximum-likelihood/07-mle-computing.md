@@ -69,7 +69,7 @@ Sai khác một hằng số, $\ell_n(\eta) = \eta \sum_i T(x_i) - nA(\eta)$, nê
 ## Tham số hình dạng của một phân phối gamma
 
 ::: example ex:mle-gamma-shape
-Cho $x_1, \dots, x_n$ là một mẫu từ phân phối gamma với hình dạng $a$ và tốc độ $b$ (@def:gamma-law), với hàm mật độ $\frac{b^a}{\Gamma(a)} x^{a-1} e^{-bx}$. Đặt $m = \bar x$ và $\bar g = \frac1n \sum_i \ln x_i$. Khi đó
+Cho $x_1, \dots, x_n$ là một mẫu từ phân phối gamma với hình dạng $a$ và cường độ $b$ (@def:gamma-law), với hàm mật độ $\frac{b^a}{\Gamma(a)} x^{a-1} e^{-bx}$. Đặt $m = \bar x$ và $\bar g = \frac1n \sum_i \ln x_i$. Khi đó
 $$ \frac1n \ell_n(a, b) = a \ln b - \ln\Gamma(a) + (a - 1)\bar g - b m . $$
 Với $a$ cố định, biểu thức này lớn nhất tại $b = \frac am$. Thay giá trị này trở lại để được một hàm của tham số hình dạng $a$, đã chia cho $n$:
 $$ p(a) = a \ln\frac am - \ln\Gamma(a) + (a - 1)\bar g - a , \qquad p'(a) = \ln a - \psi(a) - c , $$
@@ -82,7 +82,7 @@ với $c = \ln m - \bar g$ và hàm digamma $\psi = \frac{\Gamma'}{\Gamma}$. Vì
 Phương pháp Newton cho tham số hình dạng của phân phối gamma: $g(a) = \ln a - \psi(a) - 0.2$. Mỗi bước đi theo đường tiếp tuyến tới trục. Từ $a_0 = 0.5$, các bước lặp là 0.865, 1.406, 2.042, 2.507, và chúng leo tới nghiệm $\hat a = 2.655$ mà không vượt qua nó, vì $g$ lồi và giảm.
 :::
 
-Gói này tính $\psi$ và $\psi'$ bằng các hệ thức truy hồi $\psi(x) = \psi(x+1) - \frac1x$ và $\psi'(x) = \psi'(x+1) + \frac{1}{x^2}$ cho tới khi $x \ge 10$, rồi bằng các chuỗi tiệm cận của chúng. `GammaFit` xuất phát tại giá trị ước lượng mômen. Với 500 giá trị mô phỏng với hình dạng 2.5 và tốc độ 1.5, nó cần 4 bước Newton và trả về $\hat a = 2.623$ và $\hat b = \frac{\hat a}{m} = 1.605$. Ở đây $p''$ không phụ thuộc vào dữ liệu ngoài $a$, như trong @prop:mle-fisher-scoring, và các bài kiểm thử kiểm tra rằng phương pháp điểm đi cùng một đường.
+Gói này tính $\psi$ và $\psi'$ bằng các hệ thức truy hồi $\psi(x) = \psi(x+1) - \frac1x$ và $\psi'(x) = \psi'(x+1) + \frac{1}{x^2}$ cho tới khi $x \ge 10$, rồi bằng các chuỗi tiệm cận của chúng. `GammaFit` xuất phát tại giá trị ước lượng mômen. Với 500 giá trị mô phỏng với hình dạng 2.5 và cường độ 1.5, nó cần 4 bước Newton và trả về $\hat a = 2.623$ và $\hat b = \frac{\hat a}{m} = 1.605$. Ở đây $p''$ không phụ thuộc vào dữ liệu ngoài $a$, như trong @prop:mle-fisher-scoring, và các bài kiểm thử kiểm tra rằng phương pháp điểm đi cùng một đường.
 
 ## Nhiều cực đại địa phương
 

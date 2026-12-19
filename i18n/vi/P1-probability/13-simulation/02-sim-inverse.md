@@ -34,7 +34,7 @@ Phần 2 được gọi là phép biến đổi tích phân xác suất. Nó c�
 
 Hàm Go `Inverse` của `examples/P1/sampling` chính là thuật toán này. Nó nhận hàm phân vị làm đối số.
 
-Với phân phối mũ có tham số tốc độ $\lambda$, $F^{-1}(u) = -\ln(1 - u)/\lambda$. Gói tính giá trị này bằng `-math.Log1p(-u) / lambda`, vì `Log1p(t)` tính $\ln(1 + t)$ với đầy đủ độ chính xác khi $t$ nhỏ.
+Với phân phối mũ có tham số cường độ $\lambda$, $F^{-1}(u) = -\ln(1 - u)/\lambda$. Gói tính giá trị này bằng `-math.Log1p(-u) / lambda`, vì `Log1p(t)` tính $\ln(1 + t)$ với đầy đủ độ chính xác khi $t$ nhỏ.
 
 @fig:inverse-transform minh họa phương pháp. Các số đều trên trục đứng đi ngang sang đồ thị của $F$ rồi đi xuống trục ngang. Ở chỗ $F$ dốc, nhiều giá trị của $u$ cho các giá trị của $x$ gần nhau, và mật độ cao. Ở chỗ $F$ thoải, các giá trị trải rộng ra.
 

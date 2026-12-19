@@ -18,7 +18,7 @@ Hãy dùng bất đẳng thức Chebyshev, ở dạng của @thm:weak-law, để
 Cho $X_1, X_2, \ldots$ là i.i.d. Với mỗi phân phối, hãy cho biết @thm:weak-law có áp dụng được không, và nếu có, hãy cho giới hạn của $\overline{X}_n$.
 
 1. Poisson với kỳ vọng $3$ (@def:poisson).
-2. Mũ với tốc độ $2$ (@def:exponential-law).
+2. Mũ với cường độ $2$ (@def:exponential-law).
 3. Đều trên $\{-1, 0, 1\}$.
 4. Phân phối Cauchy (@def:cauchy-law).
 5. Mật độ $\frac{3}{2} x^{-5/2}$ trên $[1, \infty)$. Ở đây kỳ vọng hữu hạn và phương sai vô hạn. Kết quả nào của @sec:lln-weak-law áp dụng được?

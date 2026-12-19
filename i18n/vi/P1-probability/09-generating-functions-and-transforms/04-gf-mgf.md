@@ -28,7 +28,7 @@ Cho $\lambda > 0$, $0 < p < 1$ và $q = 1 - p$.
 1. Với $X \sim \operatorname{Ber}(p)$, $M_X(t) = q + p e^t$. Với $X \sim \operatorname{Poisson}(\lambda)$, $M_X(t) = G_X(e^t) = e^{\lambda (e^t - 1)}$. Cả hai đều hữu hạn với mọi $t$.
 2. Với $X \sim \operatorname{Unif}(a, b)$ (@def:uniform-law) và $t \ne 0$, $M_X(t) = \dfrac{1}{b - a} \displaystyle\int_a^b e^{tx} \, dx = \dfrac{e^{tb} - e^{ta}}{t (b - a)}$, và $M_X(0) = 1$.
 3. Với $X \sim \operatorname{Exp}(\lambda)$, $M_X(t) = \lambda / (\lambda - t)$ với $t < \lambda$, như ở trên.
-4. Với $X \sim \operatorname{Gamma}(\alpha, \lambda)$ (@def:gamma-law) và $t < \lambda$, mật độ gamma với tốc độ $\lambda - t$ có tích phân bằng 1, nên
+4. Với $X \sim \operatorname{Gamma}(\alpha, \lambda)$ (@def:gamma-law) và $t < \lambda$, mật độ gamma với cường độ $\lambda - t$ có tích phân bằng 1, nên
 $$ M_X(t) = \frac{\lambda^\alpha}{\Gamma(\alpha)} \int_0^\infty x^{\alpha - 1} e^{-(\lambda - t) x} \, dx = \frac{\lambda^\alpha}{(\lambda - t)^\alpha} = \Big( \frac{\lambda}{\lambda - t} \Big)^\alpha . $$
 :::
 

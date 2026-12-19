@@ -77,8 +77,8 @@ và phần 2 của @thm:sdist-slutsky, với thừa số $g'(\theta) + r(Y_n) \x
 
 Gần $\theta$, đồ thị của $g$ gần với tiếp tuyến của nó, và một phân phối hẹp quanh $\theta$ chỉ “nhìn thấy” phần này của đồ thị. Tiếp tuyến là một ánh xạ tuyến tính, biến một phân phối chuẩn thành một phân phối chuẩn với độ lệch chuẩn nhân với $|g'(\theta)|$.
 
-::: example ex:sdist-rate (Ước lượng một tốc độ)
-Sara ghi lại thời gian giữa các chuyến xe buýt ở một trạm. Sara mô hình hóa chúng là i.i.d. có phân phối mũ với tốc độ $\lambda$, nên $\mu = \frac1\lambda$ và $\sigma^2 = \frac{1}{\lambda^2}$. Ước lượng tốc độ của Sara là $\frac{1}{\overline{X}}$. Theo định lý giới hạn trung tâm, $\sqrt n(\overline{X} - \mu) \xrightarrow{d} \mathcal{N}(0, \sigma^2)$, và với $g(y) = \frac1y$, ta có $g'(\mu) = -\frac{1}{\mu^2} = -\lambda^2$. Phương pháp delta cho
+::: example ex:sdist-rate (Ước lượng một cường độ)
+Sara ghi lại thời gian giữa các chuyến xe buýt ở một trạm. Sara mô hình hóa chúng là i.i.d. có phân phối mũ với cường độ $\lambda$, nên $\mu = \frac1\lambda$ và $\sigma^2 = \frac{1}{\lambda^2}$. Ước lượng cường độ của Sara là $\frac{1}{\overline{X}}$. Theo định lý giới hạn trung tâm, $\sqrt n(\overline{X} - \mu) \xrightarrow{d} \mathcal{N}(0, \sigma^2)$, và với $g(y) = \frac1y$, ta có $g'(\mu) = -\frac{1}{\mu^2} = -\lambda^2$. Phương pháp delta cho
 $$ \sqrt n\Big(\frac{1}{\overline{X}} - \lambda\Big) \xrightarrow{d} \mathcal{N}\Big(0, \lambda^4 \cdot \frac{1}{\lambda^2}\Big) = \mathcal{N}(0, \lambda^2) . $$
 Với $n = 50$ thời gian chờ và trung bình 4 phút, ước lượng là 0.25 chuyến xe mỗi phút với sai số chuẩn xấp xỉ $\frac{0.25}{\sqrt{50}} \approx 0.035$.
 :::

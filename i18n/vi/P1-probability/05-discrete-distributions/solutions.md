@@ -155,5 +155,5 @@ Phát biểu trong Mathlib không đòi hỏi $p_n \in [0, 1]$, cũng không đ�
 ::: hint exr:dl-horse-kicks-corps
 1. $\mathbb{E}[X] = \sum_j w_j \lambda_j$ và $\mathbb{E}[X(X - 1)] = \sum_j w_j \lambda_j^2$, theo các công thức của @thm:poisson-mean-variance với mỗi $j$. Chương 8 cho công thức tổng quát với phương sai có điều kiện.
 2. Phần 1 cho $\operatorname{Var}(X) \ge \mathbb{E}[X]$. Phương sai mẫu thấp hơn trung bình một chút, nên dữ liệu không cho thấy dấu hiệu nào của sự phân tán rủi ro. Với 200 quân đoàn-năm, không thể loại trừ một sự phân tán nhỏ.
-3. So sánh 10 trung bình, mỗi trung bình tính trên 20 năm. Nếu có chung một tốc độ 0.61, mỗi trung bình có phương sai $0.61/20$, theo @thm:poisson-mean-variance và phương sai của trung bình các giá trị độc lập (Chương 7). Hãy xét xem 10 trung bình đó có phân tán nhiều hơn mức này không.
+3. So sánh 10 trung bình, mỗi trung bình tính trên 20 năm. Nếu có chung một cường độ 0.61, mỗi trung bình có phương sai $0.61/20$, theo @thm:poisson-mean-variance và phương sai của trung bình các giá trị độc lập (Chương 7). Hãy xét xem 10 trung bình đó có phân tán nhiều hơn mức này không.
 :::

@@ -33,7 +33,7 @@ Ví dụ vừa rồi cho thấy một quy tắc chung. Một nhân tử không p
 Với một hàm mật độ, $f(x; \theta)$ không phải là một xác suất. Một dụng cụ đo chỉ ghi một giá trị tới một độ chính xác $\delta$ nào đó, nên biến cố quan sát được là $X$ nằm trong một khoảng nhỏ quanh $x$. Xác suất của nó xấp xỉ $f(x; \theta) \, \delta$ khi $f$ liên tục tại $x$. Nhân tử $\delta$ không phụ thuộc vào $\theta$, nên tỉ số của các xác suất này là tỉ số của các hàm mật độ. Đó là lý do hàm mật độ đóng vai trò của hàm khối xác suất trong định nghĩa.
 
 ::: example ex:mle-exponential-likelihood
-Lan đo thời gian giữa năm cuộc gọi tới một bàn hỗ trợ, tính bằng phút: 1.2, 0.4, 2.3, 0.9 và 1.7. Trong mô hình mũ với tốc độ $\lambda > 0$ (@def:exponential-law), hàm mật độ là $\lambda e^{-\lambda t}$ với $t \ge 0$. Tổng các thời gian là $6.5$, nên
+Lan đo thời gian giữa năm cuộc gọi tới một bàn hỗ trợ, tính bằng phút: 1.2, 0.4, 2.3, 0.9 và 1.7. Trong mô hình mũ với cường độ $\lambda > 0$ (@def:exponential-law), hàm mật độ là $\lambda e^{-\lambda t}$ với $t \ge 0$. Tổng các thời gian là $6.5$, nên
 $$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda . $$
 Hàm hợp lý chỉ phụ thuộc vào dữ liệu qua số 5 và tổng 6.5.
 :::

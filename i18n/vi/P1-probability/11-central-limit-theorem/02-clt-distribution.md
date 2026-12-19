@@ -15,11 +15,11 @@ Các hằng $X_n = \frac1n$ hội tụ về 0, nhưng $F_{X_n}(0) = 0$ với m�
 ::: example ex:clt-geometric-exponential (Thời gian chờ hình học trở thành mũ)
 Cho $\lambda > 0$. Với $n > \lambda$, cho $G_n$ có phân phối hình học với xác suất thành công $p_n = \frac{\lambda}{n}$ (@def:geometric), nên $\mathbb{P}(G_n > k) = (1 - p_n)^k$ với $k = 0, 1, 2, \ldots$. Hãy nghĩ đến một phép thử trong mỗi bước thời gian dài $\frac1n$. Thời gian chờ theo thời gian thực là $T_n = \frac{G_n}{n}$. Với $x \ge 0$,
 $$ \mathbb{P}(T_n > x) = \mathbb{P}(G_n > nx) = \Big(1 - \frac{\lambda}{n}\Big)^{\lfloor nx \rfloor} . $$
-Số mũ là $nx - \theta$ với $0 \le \theta < 1$. Thừa số $(1 - \frac{\lambda}{n})^{-\theta}$ tiến về 1, và $(1 - \frac{\lambda}{n})^{nx} \to e^{-\lambda x}$ theo @prop:elem-exp-limit. Vậy $\mathbb{P}(T_n \le x) \to 1 - e^{-\lambda x}$ với mọi $x$, và $T_n$ hội tụ theo phân phối đến một biến mũ với tốc độ $\lambda$ (@prop:exponential-geometric-limit). Mỗi $T_n$ là rời rạc, nhưng giới hạn có mật độ.
+Số mũ là $nx - \theta$ với $0 \le \theta < 1$. Thừa số $(1 - \frac{\lambda}{n})^{-\theta}$ tiến về 1, và $(1 - \frac{\lambda}{n})^{nx} \to e^{-\lambda x}$ theo @prop:elem-exp-limit. Vậy $\mathbb{P}(T_n \le x) \to 1 - e^{-\lambda x}$ với mọi $x$, và $T_n$ hội tụ theo phân phối đến một biến mũ với cường độ $\lambda$ (@prop:exponential-geometric-limit). Mỗi $T_n$ là rời rạc, nhưng giới hạn có mật độ.
 :::
 
 ::: example ex:clt-maximum (Thời gian chờ lớn nhất trong nhiều thời gian chờ)
-Cho $X_1, X_2, \ldots$ là i.i.d. có phân phối mũ với tốc độ 1, và đặt $M_n = \max(X_1, \ldots, X_n)$. Giá trị lớn nhất không vượt quá $x$ khi mọi $X_i$ đều như vậy, nên $\mathbb{P}(M_n \le x) = (1 - e^{-x})^n$ với $x \ge 0$. Giá trị lớn nhất tăng như $\ln n$. Hãy dịch nó: với mọi số thực $x$ và mọi $n > e^{-x}$,
+Cho $X_1, X_2, \ldots$ là i.i.d. có phân phối mũ với cường độ 1, và đặt $M_n = \max(X_1, \ldots, X_n)$. Giá trị lớn nhất không vượt quá $x$ khi mọi $X_i$ đều như vậy, nên $\mathbb{P}(M_n \le x) = (1 - e^{-x})^n$ với $x \ge 0$. Giá trị lớn nhất tăng như $\ln n$. Hãy dịch nó: với mọi số thực $x$ và mọi $n > e^{-x}$,
 $$ \mathbb{P}(M_n - \ln n \le x) = \Big(1 - \frac{e^{-x}}{n}\Big)^n \to \exp(-e^{-x}) . $$
 Giới hạn $G(x) = \exp(-e^{-x})$ liên tục và tăng từ 0 đến 1, nên nó là một hàm phân phối. Đó là **phân phối Gumbel**. Ở đây phép định tâm đúng là $\ln n$, và không cần đổi thang. Tổng các $X_i$ cần phép định tâm $n$ và phép đổi thang $\sqrt n$. Mỗi bài toán có cách chuẩn hóa riêng, và phân phối giới hạn phụ thuộc vào nó.
 :::

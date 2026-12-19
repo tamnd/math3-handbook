@@ -21,7 +21,7 @@ Chương bắt đầu với ý nghĩa của mức như một tính chất của 
 Sau chương này, bạn có thể:
 
 - nói mức của một khoảng tin cậy có nghĩa gì, và không có nghĩa gì;
-- dựng một khoảng từ một đại lượng trục, và suy ra khoảng $t$, khoảng cho một phương sai và khoảng cho tốc độ của phân phối mũ;
+- dựng một khoảng từ một đại lượng trục, và suy ra khoảng $t$, khoảng cho một phương sai và khoảng cho cường độ của phân phối mũ;
 - so sánh hai trung bình bằng khoảng gộp, khoảng Welch và khoảng ghép cặp, và so sánh hai phương sai bằng phân phối $F$;
 - đưa ra các khoảng Wald, Wilson và Clopper-Pearson cho một tỉ lệ, và tính độ phủ chính xác của chúng trong Go;
 - dựng các khoảng Wald và các khoảng hợp lý từ ước lượng hợp lý cực đại, và dùng một phép biến đổi ổn định phương sai;

@@ -89,7 +89,7 @@ Vế phải không phụ thuộc vào $c$. Dấu bằng xảy ra khi và chỉ k
 
 ::: solution exr:desc-maximum
 1. Theo @prop:desc-order-statistic-cdf với $k = n$, $\mathbb{P}(X_{(n)} \le x) = F(x)^n = (1 - e^{-x})^n$ với $x \ge 0$. Với $n = 5$, trung vị là nghiệm của $(1 - e^{-x})^5 = \frac12$, nên $x = -\ln(1 - 2^{-1/5}) \approx 2.04$.
-2. $\mathbb{P}(X_{(1)} > x) = \mathbb{P}(\text{mọi } X_i > x) = (e^{-x})^n = e^{-nx}$ với $x \ge 0$. Đây là đuôi của một thời gian chờ với tốc độ $n$.
+2. $\mathbb{P}(X_{(1)} > x) = \mathbb{P}(\text{mọi } X_i > x) = (e^{-x})^n = e^{-nx}$ với $x \ge 0$. Đây là đuôi của một thời gian chờ với cường độ $n$.
 3. Cố định $x$. Với $n > e^{-x}$, điểm $x + \ln n$ dương, và
 $$ \mathbb{P}(X_{(n)} - \ln n \le x) = \bigl( 1 - e^{-x - \ln n} \bigr)^n = \Bigl( 1 - \frac{e^{-x}}{n} \Bigr)^n \to \exp(-e^{-x}) . $$
 Giá trị lớn nhất tăng như $\ln n$, và độ phân tán của nó quanh $\ln n$ không co lại.

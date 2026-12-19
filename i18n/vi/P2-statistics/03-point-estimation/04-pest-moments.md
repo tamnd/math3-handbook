@@ -30,7 +30,7 @@ Ta cũng có thể khớp kỳ vọng và các mômen trung tâm, chẳng hạn 
 :::
 
 ::: example ex:pest-gamma-moments
-Kenji mô hình hóa lượng mưa hằng ngày vào những ngày mưa ở thị trấn của mình, tính bằng milimét, bằng phân phối gamma với hình dạng $\alpha$ và tốc độ $\beta$ (@def:gamma-law). Theo @thm:gamma-mean-variance,
+Kenji mô hình hóa lượng mưa hằng ngày vào những ngày mưa ở thị trấn của mình, tính bằng milimét, bằng phân phối gamma với hình dạng $\alpha$ và cường độ $\beta$ (@def:gamma-law). Theo @thm:gamma-mean-variance,
 $$ E X = \frac{\alpha}{\beta} , \qquad \operatorname{Var} X = \frac{\alpha}{\beta^2} . $$
 Chia phương trình thứ nhất cho phương trình thứ hai để được $\beta = \frac{E X}{\operatorname{Var} X}$, rồi $\alpha = \beta \, E X = \frac{(E X)^2}{\operatorname{Var} X}$. Vậy phương pháp mômen cho
 $$ \hat\alpha = \frac{\bar X_n^2}{\hat\sigma_n^2} , \qquad \hat\beta = \frac{\bar X_n}{\hat\sigma_n^2} . $$
@@ -38,7 +38,7 @@ Nếu 60 ngày mưa có trung bình 2.4 mm và $\hat\sigma_n^2 = 1.8$ thì $\hat
 :::
 
 ::: figure fig:pest-moments {fig=p2-pest-moments width=1}
-Ánh xạ mômen của mô hình gamma. (a) Một lưới các đường có hình dạng $\alpha$ không đổi và tốc độ $\beta$ không đổi trong mặt phẳng tham số. (b) Ảnh của nó trong mặt phẳng của kỳ vọng $m = \alpha/\beta$ và phương sai $v = \alpha/\beta^2$: một đường có $\alpha$ không đổi đi tới parabol $v = m^2/\alpha$, và một đường có $\beta$ không đổi đi tới đường thẳng $v = m/\beta$. Điểm được đánh dấu $(2, 1)$ đi tới $(2, 2)$. Phương pháp mômen đọc lưới theo chiều ngược lại, từ $(m, v)$ tới $(\alpha, \beta) = (m^2/v, m/v)$.
+Ánh xạ mômen của mô hình gamma. (a) Một lưới các đường có hình dạng $\alpha$ không đổi và cường độ $\beta$ không đổi trong mặt phẳng tham số. (b) Ảnh của nó trong mặt phẳng của kỳ vọng $m = \alpha/\beta$ và phương sai $v = \alpha/\beta^2$: một đường có $\alpha$ không đổi đi tới parabol $v = m^2/\alpha$, và một đường có $\beta$ không đổi đi tới đường thẳng $v = m/\beta$. Điểm được đánh dấu $(2, 1)$ đi tới $(2, 2)$. Phương pháp mômen đọc lưới theo chiều ngược lại, từ $(m, v)$ tới $(\alpha, \beta) = (m^2/v, m/v)$.
 :::
 
 ## Tính vững của phương pháp

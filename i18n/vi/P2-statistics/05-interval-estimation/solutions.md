@@ -95,7 +95,7 @@ $\hat p = 0$, nên khoảng Wald chỉ là một điểm $\{0\}$. Khoảng Wilso
 :::
 
 ::: solution exr:cint-exponential-mean
-Khoảng cho tốc độ là $[\frac{\chi^2_{10, 0.975}}{13}, \frac{\chi^2_{10, 0.025}}{13}]$, và $x \mapsto \frac1x$ giảm. Vậy khoảng cho $\frac1\lambda$ là $[\frac{13}{20.483}, \frac{13}{3.247}] = [0.635, 4.004]$ phút. Cận dưới là $\frac{13}{18.307} = 0.710$ phút.
+Khoảng cho cường độ là $[\frac{\chi^2_{10, 0.975}}{13}, \frac{\chi^2_{10, 0.025}}{13}]$, và $x \mapsto \frac1x$ giảm. Vậy khoảng cho $\frac1\lambda$ là $[\frac{13}{20.483}, \frac{13}{3.247}] = [0.635, 4.004]$ phút. Cận dưới là $\frac{13}{18.307} = 0.710$ phút.
 :::
 
 ::: solution exr:cint-coverage-curves

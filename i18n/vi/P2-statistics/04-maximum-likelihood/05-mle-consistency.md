@@ -31,7 +31,7 @@ Lôgarit lõm chặt, nên bất đẳng thức thứ nhất là đẳng thức 
 :::
 
 ::: example ex:mle-kl-exponential
-Cho $f$ là hàm mật độ mũ với tốc độ 1 và $g$ là hàm mật độ mũ với tốc độ $\lambda$. Khi đó $\ln \frac{f(x)}{g(x)} = -x - \ln\lambda + \lambda x$, và với $E_f X = 1$,
+Cho $f$ là hàm mật độ mũ với cường độ 1 và $g$ là hàm mật độ mũ với cường độ $\lambda$. Khi đó $\ln \frac{f(x)}{g(x)} = -x - \ln\lambda + \lambda x$, và với $E_f X = 1$,
 $$ D(f \,\|\, g) = \lambda - 1 - \ln\lambda . $$
 Giá trị này bằng 0 tại $\lambda = 1$ và dương ở những nơi khác, vì $\ln \lambda < \lambda - 1$ với $\lambda \neq 1$. Theo thứ tự ngược lại, $D(g \,\|\, f) = \frac1\lambda - 1 + \ln\lambda$, khác đi: tại $\lambda = 2$ hai giá trị là $0.31$ và $0.19$.
 :::
@@ -45,7 +45,7 @@ Nếu $E_{\theta_0} |\ln f(X; \theta)| < \infty$ thì luật mạnh (@thm:strong
 @fig:mle-kl minh họa điều này cho mô hình mũ. Với một mẫu, $\frac1n \ell_n(\lambda) = \ln\lambda - \lambda \bar x$, có đỉnh tại $\frac{1}{\bar x}$. Hai mẫu mô phỏng có $\bar x = 0.8355$ và $\bar x = 1.0377$, nên các đỉnh nằm tại $1.197$ và $0.964$. Khi $n$ tăng, đường cong ngẫu nhiên tiến tới $M$, và đỉnh của nó tiến tới đỉnh của $M$. Cực đại hóa hàm hợp lý, trong giới hạn, là cực tiểu hóa độ phân kỳ so với phân phối thật.
 
 ::: figure fig:mle-kl {fig=p2-mle-kl width=1}
-Các mẫu mũ với tốc độ thật 1. Đường liền là giới hạn $M(\lambda) = \ln\lambda - \lambda$, lớn nhất tại 1; độ giảm của nó so với đỉnh là độ phân kỳ $\lambda - 1 - \ln\lambda$. Các đường còn lại là $\frac1n \ell_n(\lambda)$ với các mẫu mô phỏng cỡ 10 và 100, có đỉnh tại $1.20$ và $0.96$.
+Các mẫu mũ với cường độ thật 1. Đường liền là giới hạn $M(\lambda) = \ln\lambda - \lambda$, lớn nhất tại 1; độ giảm của nó so với đỉnh là độ phân kỳ $\lambda - 1 - \ln\lambda$. Các đường còn lại là $\frac1n \ell_n(\lambda)$ với các mẫu mô phỏng cỡ 10 và 100, có đỉnh tại $1.20$ và $0.96$.
 :::
 
 ## Hai định lý về tính vững

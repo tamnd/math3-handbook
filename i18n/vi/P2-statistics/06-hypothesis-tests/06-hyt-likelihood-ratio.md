@@ -59,12 +59,12 @@ $$ -2 \ln \Lambda = 2\Bigl(12 \ln \frac{1.2}{0.8} - 10\,(1.2 - 0.8)\Bigr) = 1.73
 Giá trị p từ $\chi^2(1)$ là $P(\chi^2(1) > 1.731) = 0.188$. Giá trị p một phía chính xác của @ex:hyt-kenji-ump là 0.112, nên gấp đôi nó cho 0.224 với một câu hỏi hai phía. Với mười hai số đếm, phép xấp xỉ còn thô, nhưng cả hai đều đồng ý rằng dữ liệu không bác bỏ 0.8.
 :::
 
-$n$ phải lớn đến mức nào? @fig:hyt-wilks kiểm định tốc độ của một mẫu mũ. Với $H_0 : \lambda = 1$, hàm log hợp lý $n \ln \lambda - \lambda n \bar x$ đạt cực đại tại $\hat\lambda = \frac{1}{\bar x}$, và
+$n$ phải lớn đến mức nào? @fig:hyt-wilks kiểm định cường độ của một mẫu mũ. Với $H_0 : \lambda = 1$, hàm log hợp lý $n \ln \lambda - \lambda n \bar x$ đạt cực đại tại $\hat\lambda = \frac{1}{\bar x}$, và
 $$ -2 \ln \Lambda_n = 2n\,(\bar x - 1 - \ln \bar x) . $$
 Với $n = 10$, phân phối mô phỏng đã gần với $\chi^2(1)$.
 
 ::: figure fig:hyt-wilks {fig=p2-hyt-wilks width=1}
-Biểu đồ tần số ghép nhóm của $-2 \ln \Lambda_n = 2n(\bar x - 1 - \ln \bar x)$ từ 20,000 mẫu mũ mô phỏng cỡ $n = 10$ với tốc độ 1, hạt giống cố định, so với mật độ $\chi^2(1)$. Tỉ lệ các giá trị lớn hơn $\chi^2_{1, 0.05} = 3.841$ là 0.053, gần 0.05.
+Biểu đồ tần số ghép nhóm của $-2 \ln \Lambda_n = 2n(\bar x - 1 - \ln \bar x)$ từ 20,000 mẫu mũ mô phỏng cỡ $n = 10$ với cường độ 1, hạt giống cố định, so với mật độ $\chi^2(1)$. Tỉ lệ các giá trị lớn hơn $\chi^2_{1, 0.05} = 3.841$ là 0.053, gần 0.05.
 :::
 
 ::: pitfall pit:hyt-wilks-boundary (Định lý Wilks không đúng trên biên)

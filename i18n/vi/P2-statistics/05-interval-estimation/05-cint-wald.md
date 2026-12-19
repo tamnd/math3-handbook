@@ -60,7 +60,7 @@ Một ánh xạ $g$ có tính chất này là một **phép biến đổi ổn �
 :::
 
 ::: check chk:cint-wald
-1. Một mẫu gồm 50 thời gian chờ có phân phối mũ có trung bình 2.4 phút. Hãy đưa ra khoảng Wald 95 phần trăm cho tốc độ $\lambda$, với $I(\lambda) = \frac{1}{\lambda^2}$.
-2. Tìm phép biến đổi ổn định phương sai cho tốc độ của phân phối mũ.
+1. Một mẫu gồm 50 thời gian chờ có phân phối mũ có trung bình 2.4 phút. Hãy đưa ra khoảng Wald 95 phần trăm cho cường độ $\lambda$, với $I(\lambda) = \frac{1}{\lambda^2}$.
+2. Tìm phép biến đổi ổn định phương sai cho cường độ của phân phối mũ.
 3. Dùng nó để đưa ra một khoảng 95 phần trăm cho $\lambda$ từ cùng dữ liệu đó.
 :::

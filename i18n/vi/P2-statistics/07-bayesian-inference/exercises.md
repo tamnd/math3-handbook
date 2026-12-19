@@ -15,7 +15,7 @@ Một tiên nghiệm $\operatorname{Beta}(6, 4)$ gặp 30 lần thành công tro
 :::
 
 ::: exercise exr:conj-gamma-rate {level=1}
-Tom đếm số email đến trong năm giờ: 3, 5, 2, 4 và 6. Anh mô hình hóa các số đếm này bằng phân phối Poisson với tốc độ $\lambda$ mỗi giờ và lấy tiên nghiệm $\operatorname{Gamma}(4, 1)$. Hãy tìm hậu nghiệm, kỳ vọng và độ lệch chuẩn của nó.
+Tom đếm số email đến trong năm giờ: 3, 5, 2, 4 và 6. Anh mô hình hóa các số đếm này bằng phân phối Poisson với cường độ $\lambda$ mỗi giờ và lấy tiên nghiệm $\operatorname{Gamma}(4, 1)$. Hãy tìm hậu nghiệm, kỳ vọng và độ lệch chuẩn của nó.
 :::
 
 ::: exercise exr:conj-bus-more {level=1}

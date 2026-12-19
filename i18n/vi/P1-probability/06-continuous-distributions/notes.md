@@ -26,4 +26,4 @@ William Feller (1968) trình bày phép xấp xỉ chuẩn và các cận của 
 
 ## Lean
 
-Mathlib định nghĩa mỗi phân phối của chương này như một độ đo trên $\mathbb{R}$. Phân phối chuẩn là `ProbabilityTheory.gaussianReal μ v`, với mật độ `gaussianPDFReal μ v`, trong đó `v` là phương sai (@pit:cl-variance-or-sd). Định lý `integral_gaussianPDFReal_eq_one` chính là @thm:normal-density-integrates (@exr:cl-lean-normal-integrates). Các phân phối khác là `expMeasure r`, `gammaMeasure a r` (cả hai đều dùng tốc độ `r`), `betaMeasure α β` và `cauchyMeasure x₀ γ`.
+Mathlib định nghĩa mỗi phân phối của chương này như một độ đo trên $\mathbb{R}$. Phân phối chuẩn là `ProbabilityTheory.gaussianReal μ v`, với mật độ `gaussianPDFReal μ v`, trong đó `v` là phương sai (@pit:cl-variance-or-sd). Định lý `integral_gaussianPDFReal_eq_one` chính là @thm:normal-density-integrates (@exr:cl-lean-normal-integrates). Các phân phối khác là `expMeasure r`, `gammaMeasure a r` (cả hai đều dùng cường độ `r`), `betaMeasure α β` và `cauchyMeasure x₀ γ`.
