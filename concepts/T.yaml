@@ -908,3 +908,68 @@
     en: [chord and tangent rule, chord-tangent rule]
   home: T4/01-plane-cubics/05-cubc-chord-tangent
   prerequisites: [plane-cubic, nonsingular-curve, rational-point]
+# T4 Elliptic Curves, Chapter 2
+- id: group-law-elliptic
+  term:
+    en: group law of an elliptic curve
+    vi: luật nhóm của đường cong eliptic
+  forms:
+    en: [group law, group laws, chord-and-tangent group law]
+    vi: [luật nhóm]
+  home: T4/02-group-law/01-glaw-group
+  prerequisites: [elliptic-curve, abelian-group, rational-point, tangent-line]
+  mathlib: WeierstrassCurve.Affine.Point
+- id: cayley-bacharach-theorem
+  term:
+    en: Cayley-Bacharach theorem
+    vi: định lý Cayley-Bacharach
+  forms:
+    en: [theorem of Cayley and Bacharach]
+  home: T4/02-group-law/03-glaw-associativity
+  prerequisites: [homogeneous-coordinates]
+- id: weierstrass-equation
+  term:
+    en: Weierstrass equation
+    vi: phương trình Weierstrass
+  forms:
+    en: [Weierstrass equations, general Weierstrass equation, Weierstrass form]
+    vi: [các phương trình Weierstrass]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [elliptic-curve, characteristic]
+  mathlib: WeierstrassCurve
+- id: discriminant-weierstrass
+  term:
+    en: discriminant of a Weierstrass equation
+    vi: biệt thức của phương trình Weierstrass
+  forms:
+    en: [discriminant of the Weierstrass equation, discriminants of Weierstrass equations]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [weierstrass-equation, polynomial-discriminant]
+  mathlib: WeierstrassCurve.Δ
+- id: elliptic-curve-field
+  term:
+    en: elliptic curve over a field
+    vi: đường cong eliptic trên một trường
+  forms:
+    en: [elliptic curves over a field, elliptic curves over fields]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [weierstrass-equation, discriminant-weierstrass, elliptic-curve]
+  mathlib: WeierstrassCurve.IsElliptic
+- id: admissible-change-of-variables
+  term:
+    en: admissible change of variables
+    vi: phép đổi biến chấp nhận được
+  forms:
+    en: [admissible changes of variables, admissible change]
+  home: T4/02-group-law/05-glaw-j-invariant
+  prerequisites: [weierstrass-equation]
+  mathlib: WeierstrassCurve.VariableChange
+- id: j-invariant-weierstrass
+  term:
+    en: j-invariant of a Weierstrass equation
+    vi: bất biến j của phương trình Weierstrass
+  forms:
+    en: [j-invariant of the Weierstrass equation, j-invariants of Weierstrass equations]
+  home: T4/02-group-law/05-glaw-j-invariant
+  prerequisites: [discriminant-weierstrass, j-invariant, admissible-change-of-variables]
+  mathlib: WeierstrassCurve.j

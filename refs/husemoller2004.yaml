@@ -1,0 +1,13 @@
+key: husemoller2004
+type: book
+authors: [Dale Husemöller]
+title: Elliptic Curves
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics
+number: 111
+year: 2004
+isbn: 0-387-95490-2
+doi: 10.1007/b97292
+open: false
+note: A graduate text that starts from the chord-and-tangent rule on a plane cubic. Its early chapters give the general Weierstrass equation with the quantities b2 to b8, c4, c6, the discriminant and j, the admissible changes of variables, and the normal forms in characteristics 2 and 3.

@@ -141,6 +141,9 @@ symbols:
     meaning: the entry of a matrix A in row i and column j
     concept: coefficient-matrix
     volume: A1
+    local:
+      - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
+        scope: T4
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -1641,6 +1644,8 @@ symbols:
         scope: F7/02-simple-types
       - scope: G2
         meaning: the Euclidean group of the plane, as E(2)
+      - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
+        scope: T4
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2132,6 +2137,8 @@ symbols:
         scope: A5/10-computing-galois-groups
       - meaning: the diagonal functor from a category to its product with itself
         scope: F6/06-adjunctions
+      - meaning: the discriminant of a Weierstrass equation, a polynomial in a_1, ..., a_6
+        scope: T4
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4715,6 +4722,9 @@ symbols:
     meaning: the cosine c_k of the Givens rotation G_k in GMRES
     concept: gmres-method
     volume: C3
+    local:
+      - meaning: the quantities c_4 and c_6 of a Weierstrass equation
+        scope: T4
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -5154,4 +5164,13 @@ symbols:
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
     concept: gradient
+    volume: T4
+  # T4 Elliptic Curves, Chapter 2
+  - latex: 'b_{.}'
+    meaning: the quantities b_2, b_4, b_6, b_8 of a Weierstrass equation
+    concept: discriminant-weierstrass
+    volume: T4
+  - latex: 'j'
+    meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
+    concept: j-invariant-weierstrass
     volume: T4
