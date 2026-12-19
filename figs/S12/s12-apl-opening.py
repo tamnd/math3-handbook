@@ -43,5 +43,8 @@ def apl_opening(c):
     c.text(polar(A, 1.05, AV), "Long Avenue", pos="right", size="normalsize")
     mark(c, A, 0, AV, label=r"65^\circ", r=16)
     mark(c, B, AV, 180, label="?", r=14)
-    c.point(A, "A", pos="above left")
-    c.point(B, "B", pos="below right")
+    # the names stand out of the street bands, in the white, clear of the band edges
+    c.point(A)
+    c.label(A, "A", pos="above left", gap=10)
+    c.point(B)
+    c.label(B, "B", pos="below right", gap=10)

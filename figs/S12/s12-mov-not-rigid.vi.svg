@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.56pt" height="115.7pt" viewBox="0 0 290.56 115.7">
 <!-- figure s12-mov-not-rigid from figs/S12/s12-mov-not-rigid.py, function mov_not_rigid; fig:mov-not-rigid -->
-<metadata id="m3-figure">{"name": "s12-mov-not-rigid", "source": "figs/S12/s12-mov-not-rigid.py", "function": "mov_not_rigid", "labels": ["fig:mov-not-rigid"], "sha256": "e7a4b47afbec913c85a3ddfbb32367d6a19ac690e7df0b731f114e37c423b485", "alt": "Two pictures on squared paper. In the first a square ABCD with sides 2 and its diagonal AC. In the second the image under the rule x to 2x: a rectangle with sides 4 and 2, with a longer and flatter diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-not-rigid", "source": "figs/S12/s12-mov-not-rigid.py", "function": "mov_not_rigid", "labels": ["fig:mov-not-rigid"], "sha256": "ad3f509c6fa8e419e07c5825b98748c31558a09a09203f0055d7b4c1b312fd78", "alt": "Two pictures on squared paper. In the first a square ABCD with sides 2 and its diagonal AC. In the second the image under the rule x to 2x: a rectangle with sides 4 and 2, with a longer and flatter diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

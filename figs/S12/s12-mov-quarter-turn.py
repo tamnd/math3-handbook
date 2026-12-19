@@ -23,7 +23,7 @@ assert abs(P[0] * P1[0] + P[1] * P1[1]) < 1e-9 and abs(dist(O, P) - dist(O, P1))
 
 @figure("s12-mov-quarter-turn", size=(WIDE, 2.4), alt="A coordinate plane. A walk goes from the origin 4 to the right to E and then 2 up to P(4, 2). After a quarter turn about the origin it goes 4 up to E prime and then 2 to the left to P prime(-2, 4). A dashed arc goes from P to P prime, and the angle at the origin is a right angle.")
 def mov_quarter_turn(c):
-    plane(c, -3, 5, -1, 5)
+    plane(c, -3, 5, -1, 5, bare=("y4",))
     c.segment(O, P, color="muted")
     c.segment(O, P1, color="muted")
     c.right_angle(O, P, P1)

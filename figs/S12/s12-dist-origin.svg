@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.04pt" height="112.74pt" viewBox="0 0 160.04 112.74">
 <!-- figure s12-dist-origin from figs/S12/s12-dist-origin.py, function origin; fig:dist-origin -->
-<metadata id="m3-figure">{"name": "s12-dist-origin", "source": "figs/S12/s12-dist-origin.py", "function": "origin", "labels": ["fig:dist-origin"], "sha256": "2617c94f30a6ef721ddb8b74baacf76b4d8d3d267248cf4bd44109d77981ce62", "alt": "Axes x and y with the origin O. The point P with the coordinates x and y is joined to O. The foot F is on the x-axis below P. The leg OF is marked x, the leg FP is marked y, and OP is marked as the square root of x squared plus y squared."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-origin", "source": "figs/S12/s12-dist-origin.py", "function": "origin", "labels": ["fig:dist-origin"], "sha256": "ff4a1066ff3b369c6156ae2a5fed66637c80428f553ec570a1719400304d8665", "alt": "Axes x and y with the origin O. The point P with the coordinates x and y is joined to O. The foot F is on the x-axis below P. The leg OF is marked x, the leg FP is marked y, and OP is marked as the square root of x squared plus y squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

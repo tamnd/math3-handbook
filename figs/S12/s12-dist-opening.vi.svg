@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.11pt" height="159.59pt" viewBox="0 0 267.11 159.59">
 <!-- figure s12-dist-opening from figs/S12/s12-dist-opening.py, function opening; fig:dist-opening -->
-<metadata id="m3-figure">{"name": "s12-dist-opening", "source": "figs/S12/s12-dist-opening.py", "function": "opening", "labels": ["fig:dist-opening"], "sha256": "f8727b7bf471b82b460883609f45a117f87cb486f21848c63ea3c8a73cd13f62", "alt": "A coordinate plane from -4 to 10 across and -1 to 7 up, with a grid of squares of 1 km. The harbour H is at (-3, 1) and the ship S at (9, 6). A dashed line joins them."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-opening", "source": "figs/S12/s12-dist-opening.py", "function": "opening", "labels": ["fig:dist-opening"], "sha256": "2d23645b0efcc019de89adfb90c0eec31ceaa033a93597675423af151b9aaa4e", "alt": "A coordinate plane from -4 to 10 across and -1 to 7 up, with a grid of squares of 1 km. The harbour H is at (-3, 1) and the ship S at (9, 6). A dashed line joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -166,6 +166,7 @@
 <use xlink:href="#glyph-1-5" x="247.215" y="139.946"/>
 <use xlink:href="#glyph-1-6" x="250.447" y="139.946"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 82.14 95.37 L 77.91 95.37 C 77.37 95.37 76.92 95.81 76.92 96.36 L 76.92 101.61 C 76.92 102.16 77.37 102.6 77.91 102.6 L 82.14 102.6 C 82.69 102.6 83.13 102.16 83.13 101.61 L 83.13 96.36 C 83.13 95.81 82.69 95.37 82.14 95.37 Z M 82.14 95.37 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="78.412" y="101.097"/>
 </g>

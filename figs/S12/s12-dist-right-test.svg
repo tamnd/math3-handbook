@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.62pt" height="181.19pt" viewBox="0 0 146.62 181.19">
 <!-- figure s12-dist-right-test from figs/S12/s12-dist-right-test.py, function right_test; fig:dist-right-test -->
-<metadata id="m3-figure">{"name": "s12-dist-right-test", "source": "figs/S12/s12-dist-right-test.py", "function": "right_test", "labels": ["fig:dist-right-test"], "sha256": "ed5219733e55b0e0925a338b23087d1117254d55815a4adb529aebdc1a3d4881", "alt": "A coordinate plane from -2 to 4 across and -1 to 7 up. A triangle has the corners A at (-1, 0), B at (3, 2) and C at (1, 6). The sides AB and BC have equal marks, and a right angle is marked at B."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-right-test", "source": "figs/S12/s12-dist-right-test.py", "function": "right_test", "labels": ["fig:dist-right-test"], "sha256": "6ac074f7d7b62bf4ceb0c5c8ebd9a57a30312fce492a891c104c68a5c4400aee", "alt": "A coordinate plane from -2 to 4 across and -1 to 7 up. A triangle has the corners A at (-1, 0), B at (3, 2) and C at (1, 6). The sides AB and BC have equal marks, and a right angle is marked at B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.74pt" height="128.69pt" viewBox="0 0 269.74 128.69">
 <!-- figure s12-cone-parts from figs/S12/s12-cone-parts.py, function parts; fig:cone-parts -->
-<metadata id="m3-figure">{"name": "s12-cone-parts", "source": "figs/S12/s12-cone-parts.py", "function": "parts", "labels": ["fig:cone-parts"], "sha256": "61946abb945d417a8630ef3de3f01eb4cf1f8a123e799d125819acdb19023248", "alt": "Three solids. (a) An upright square pyramid with its apex, its base and its height h from the apex to the centre of the base. (b) A slanted pyramid whose height falls outside its base. (c) A cone with the radius r and the height h."}</metadata>
+<metadata id="m3-figure">{"name": "s12-cone-parts", "source": "figs/S12/s12-cone-parts.py", "function": "parts", "labels": ["fig:cone-parts"], "sha256": "b93c7a215afe84853f495bbac83fe6fdcfbed9ce7e004e4f383cc0b5d8ba845e", "alt": "Three solids. (a) An upright square pyramid with its apex, its base and its height h from the apex to the centre of the base. (b) A slanted pyramid whose height falls outside its base. (c) A cone with the radius r and the height h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,7 +92,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 252.57 -80.76 L 281.65 -86.57 " transform="matrix(0.998, 0, 0, -0.998, -17.894, -0.83)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="43.492" y="49.803"/>
+<use xlink:href="#glyph-0-0" x="31.991" y="64.338"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="31.292" y="9.722"/>

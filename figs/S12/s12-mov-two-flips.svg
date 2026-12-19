@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.7pt" height="137.37pt" viewBox="0 0 303.7 137.37">
 <!-- figure s12-mov-two-flips from figs/S12/s12-mov-two-flips.py, function mov_two_flips; fig:mov-two-flips -->
-<metadata id="m3-figure">{"name": "s12-mov-two-flips", "source": "figs/S12/s12-mov-two-flips.py", "function": "mov_two_flips", "labels": ["fig:mov-two-flips"], "sha256": "20eff99c738b9c4c88d89f40ee8c5f6c35bea82d39eaebf15565eb5b7f5d3300", "alt": "Two pictures. In the first two parallel dashed lines m and n, a flag, its mirror image in m, and the mirror image of that in n, which is the first flag slid to the right. In the second two dashed lines m and n that meet at O at 40 degrees, a flag, its mirror image in m, and the mirror image of that in n, which is the first flag turned about O through 80 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-two-flips", "source": "figs/S12/s12-mov-two-flips.py", "function": "mov_two_flips", "labels": ["fig:mov-two-flips"], "sha256": "c7670c8ed47f763fdb0160787b10a36d50dbbfebe8aaad5ddc2ffed37cf5345e", "alt": "Two pictures. In the first two parallel dashed lines m and n, a flag, its mirror image in m, and the mirror image of that in n, which is the first flag slid to the right. In the second two dashed lines m and n that meet at O at 40 degrees, a flag, its mirror image in m, and the mirror image of that in n, which is the first flag turned about O through 80 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

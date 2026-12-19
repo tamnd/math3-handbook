@@ -65,7 +65,8 @@ def asum_ball(c):
     c.right_angle(A, flat(LA, 8)[0], flat(LA + 8, 0)[0], s=7, color="accent")
     c.right_angle(B, flat(LB - 8, 0)[0], flat(LB, 8)[0], s=7, color="accent")
     c.right_angle(N, flat(LA, 80)[0], flat(LB, 80)[0], s=7, color="accent")
-    c.point(N, "N", pos="above")
+    c.point(N)
+    c.label(N, "N", pos="above", gap=6)  # above the outline of the ball, which passes just over N
     c.point(A, "A", pos="below left")
     c.point(B, "B", pos="below right")
     c.text((1.05, -0.05), "equator", pos="right", color="muted")

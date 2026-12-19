@@ -35,5 +35,5 @@ def mov_flip_def(c):
     c.equal_marks(M, P1, 1)
     c.point(P, "P", pos="above left")
     c.point(P1, "P'", pos="below right")
-    c.point(M, "M", pos="below right")
+    c.point(M, "M", pos="right")
     c.point(Q, "Q = Q'", pos="above left")

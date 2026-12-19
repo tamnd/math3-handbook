@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.45pt" height="130.56pt" viewBox="0 0 149.45 130.56">
 <!-- figure s12-dist-circle from figs/S12/s12-dist-circle.py, function circle; fig:dist-circle -->
-<metadata id="m3-figure">{"name": "s12-dist-circle", "source": "figs/S12/s12-dist-circle.py", "function": "circle", "labels": ["fig:dist-circle"], "sha256": "7c80748f61e6cb315e959038dd4c7e61a24eb9eac7e3b79e84bd2bff577be470", "alt": "A circle with the centre C with the coordinates a and b. A radius r goes from C to a point P with the coordinates x and y on the circle. A dashed horizontal leg from C, marked x minus a, and a dashed vertical leg up to P, marked y minus b, make a right triangle with the radius."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-circle", "source": "figs/S12/s12-dist-circle.py", "function": "circle", "labels": ["fig:dist-circle"], "sha256": "20bfb5998f4e463cc64df30ba231c059b8b0ae72d066532152b1cac4f6499f40", "alt": "A circle with the centre C with the coordinates a and b. A radius r goes from C to a point P with the coordinates x and y on the circle. A dashed horizontal leg from C, marked x minus a, and a dashed vertical leg up to P, marked y minus b, make a right triangle with the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

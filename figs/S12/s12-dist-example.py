@@ -21,7 +21,7 @@ assert dist2(A, C) == 25 and dist2(C, B) == 144 and dist2(A, B) == 169
 
 @figure("s12-dist-example", size=(2.6, 3.4), alt="A coordinate plane from -5 to 3 across and -4 to 10 up. The point A is at (-4, -3) and B at (1, 9). A dashed leg of length 5 goes from A right to C at (1, -3), and a dashed leg of length 12 goes up from C to B. The segment AB is drawn in the accent colour.")
 def example(c):
-    P = plane(c, -5, 3, -4, 10, unit=0.3, every=2)
+    P = plane(c, -5, 3, -4, 10, unit=0.3, every=2, skip=("y6",))
     c.segment(P(A), P(C), color="muted", width=1.0, dash="dashed")
     c.segment(P(C), P(B), color="muted", width=1.0, dash="dashed")
     c.right_angle(P(C), P(A), P(B))

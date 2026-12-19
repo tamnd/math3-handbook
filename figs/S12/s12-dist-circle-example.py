@@ -23,7 +23,7 @@ for (x, y), _ in PTS:
 @figure("s12-dist-circle-example", size=(2.4, 2.6), alt="A coordinate plane from -2 to 6 across and -5 to 3 up. A circle has its centre at (2, -1) and the radius 3. The points (2, 2), (5, -1), (2, -4) and (-1, -1) on the circle are marked.")
 def circle_example(c):
     U = 0.4
-    P = plane(c, -2, 6, -5, 3, unit=U)
+    P = plane(c, -2, 6, -5, 3, unit=U, skip=("x-1", "x5", "y1", "y-3"))
     c.circle(P((CX, CY)), R * U, color="accent", width=1.3)
     c.point(P((CX, CY)), "(2, -1)", pos="below right", r=2.0, size="footnotesize")
     for (x, y), pos in PTS:

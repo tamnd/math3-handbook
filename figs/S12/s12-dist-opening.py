@@ -21,7 +21,7 @@ assert dist2(H, S) == 169
 
 @figure("s12-dist-opening", size=(3.9, 2.3), alt="A coordinate plane from -4 to 10 across and -1 to 7 up, with a grid of squares of 1 km. The harbour H is at (-3, 1) and the ship S at (9, 6). A dashed line joins them.")
 def opening(c):
-    P = plane(c, -4, 10, -1, 7, unit=0.4, every=2)
+    P = plane(c, -4, 10, -1, 7, unit=0.4, every=2, halo=("y2",))
     c.segment(P(H), P(S), color="accent", width=1.4, dash="dashed")
     c.point(P(H), color="accent", r=2.4)
     c.point(P(S), color="accent", r=2.4)

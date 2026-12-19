@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.83pt" height="152.39pt" viewBox="0 0 151.83 152.39">
 <!-- figure s12-dist-mid-example from figs/S12/s12-dist-mid-example.py, function mid_example; fig:dist-mid-example -->
-<metadata id="m3-figure">{"name": "s12-dist-mid-example", "source": "figs/S12/s12-dist-mid-example.py", "function": "mid_example", "labels": ["fig:dist-mid-example"], "sha256": "33d8744445c9ae231ec2c0d2238e016604945398228865185a5b3ac1414e3716", "alt": "A coordinate plane from -1 to 5 across and -3 to 3 up. The segment from A at (1, -2) to B at (4, 2) crosses the x-axis at its midpoint M at (2.5, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-mid-example", "source": "figs/S12/s12-dist-mid-example.py", "function": "mid_example", "labels": ["fig:dist-mid-example"], "sha256": "a7b7e584d9e63eae9b3abc32658cd7c158a943ac7c9581c92e31845ccfd465f7", "alt": "A coordinate plane from -1 to 5 across and -3 to 3 up. The segment from A at (1, -2) to B at (4, 2) crosses the x-axis at its midpoint M at (2.5, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

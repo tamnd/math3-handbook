@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="182.8pt" viewBox="0 0 301.77 182.8">
 <!-- figure s12-mov-find-centre from figs/S12/s12-mov-find-centre.py, function mov_find_centre; fig:mov-find-centre -->
-<metadata id="m3-figure">{"name": "s12-mov-find-centre", "source": "figs/S12/s12-mov-find-centre.py", "function": "mov_find_centre", "labels": ["fig:mov-find-centre"], "sha256": "047be18061fd4ab53d9846b6cced0dfdd166cf454896677283faf08061641a3a", "alt": "A triangle ABC on the right and its turned image A prime B prime C prime on the left. Thin segments join A to A prime and B to B prime. A dashed line crosses each of them at its middle at a right angle, and the two dashed lines meet at the centre O."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-find-centre", "source": "figs/S12/s12-mov-find-centre.py", "function": "mov_find_centre", "labels": ["fig:mov-find-centre"], "sha256": "233b888ab5689d9aaf685365ae685de13644bc03c95d413f64fc2090122a3ac6", "alt": "A triangle ABC on the right and its turned image A prime B prime C prime on the left. Thin segments join A to A prime and B to B prime. A dashed line crosses each of them at its middle at a right angle, and the two dashed lines meet at the centre O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,6 +92,6 @@
 <use xlink:href="#glyph-1-0" x="63.038" y="23.472"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="147.805" y="161.58"/>
+<use xlink:href="#glyph-0-3" x="139.906" y="153.612"/>
 </g>
 </svg>

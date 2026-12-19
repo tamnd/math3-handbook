@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.58pt" height="173.72pt" viewBox="0 0 182.58 173.72">
 <!-- figure s12-asum-star from figs/S12/s12-asum-star.py, function asum_star; fig:asum-star -->
-<metadata id="m3-figure">{"name": "s12-asum-star", "source": "figs/S12/s12-asum-star.py", "function": "asum_star", "labels": ["fig:asum-star"], "sha256": "5f79f84a77ad2488b1fbae734ff9fe206e08f0e89c343dc5e36e816e546063b3", "alt": "The star with tips A, B, C, D and E. The line EB crosses AD at X and AC at Y. The small triangle AXY at the top is shaded. Its angle at X is marked x and its angle at Y is marked y. The tips a, b, c, d and e are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s12-asum-star", "source": "figs/S12/s12-asum-star.py", "function": "asum_star", "labels": ["fig:asum-star"], "sha256": "3841306f0665492bf76fdd48ec04c4680c6534682325a85be491044884f8aea3", "alt": "The star with tips A, B, C, D and E. The line EB crosses AD at X and AC at Y. The small triangle AXY at the top is shaded. Its angle at X is marked x and its angle at Y is marked y. The tips a, b, c, d and e are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,6 +109,6 @@
 <use xlink:href="#glyph-1-5" x="108.48" y="60.198"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="58.265" y="72.432"/>
+<use xlink:href="#glyph-1-6" x="58.547" y="66.052"/>
 </g>
 </svg>

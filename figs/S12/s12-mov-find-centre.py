@@ -47,4 +47,4 @@ def mov_find_centre(c):
         c.point(p, s, pos=pos)
     for p, s, pos in zip(IM, "ABC", ("above", "left", "above")):
         c.point(p, s + "'", pos=pos)
-    c.point(O, "O", pos="below")
+    c.point(O, "O", pos="left")

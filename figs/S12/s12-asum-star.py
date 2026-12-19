@@ -58,4 +58,4 @@ def asum_star(c):
     for k, v in zip("ABCDE", (A, B, C, D, E)):
         c.point(v, k, pos=direction((0, 0), v))
     c.point(X, "X", pos=math.degrees(math.atan2(*(X - Y)[::-1])) + 20)
-    c.point(Y, "Y", pos=math.degrees(math.atan2(*(Y - X)[::-1])) - 20)
+    c.point(Y, "Y", pos=math.degrees(math.atan2(*(Y - X)[::-1])) - 35)

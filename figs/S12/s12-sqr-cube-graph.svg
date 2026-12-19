@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.44pt" height="183.04pt" viewBox="0 0 198.44 183.04">
 <!-- figure s12-sqr-cube-graph from figs/S12/s12-sqr-cube-graph.py, function cubegraph; fig:sqr-cube-graph -->
-<metadata id="m3-figure">{"name": "s12-sqr-cube-graph", "source": "figs/S12/s12-sqr-cube-graph.py", "function": "cubegraph", "labels": ["fig:sqr-cube-graph"], "sha256": "074a70292a2cd9bb29e539a641d7c71162a2d655622f5d57ed1450cf6c6042e6", "alt": "The curve y equals x cubed rises from the lower left to the upper right through the origin. A dashed line at the height 8 meets it once at x equals 2, and a dashed line at the height minus 8 meets it once at x equals minus 2."}</metadata>
+<metadata id="m3-figure">{"name": "s12-sqr-cube-graph", "source": "figs/S12/s12-sqr-cube-graph.py", "function": "cubegraph", "labels": ["fig:sqr-cube-graph"], "sha256": "ac26475a09226cd6accf2a0ee05afe366457d6b78dc5679005de6b1a134f093e", "alt": "The curve y equals x cubed rises from the lower left to the upper right through the origin. A dashed line at the height 8 meets it once at x equals 2, and a dashed line at the height minus 8 meets it once at x equals minus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,30 +64,38 @@
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 86.6 -155.65 L 86.6 -94.62 " transform="matrix(0.995, 0, 0, -0.995, -53.187, 2.233)"/>
 <path fill="#892c96" d="M 156.12 35.62 C 156.12 34.69 155.37 33.93 154.44 33.93 C 153.51 33.93 152.76 34.69 152.76 35.62 C 152.76 36.55 153.51 37.3 154.44 37.3 C 155.37 37.3 156.12 36.55 156.12 35.62 Z M 156.12 35.62 "/>
 <path fill="#892c96" d="M 34.64 157.07 C 34.64 156.14 33.89 155.39 32.96 155.39 C 32.03 155.39 31.27 156.14 31.27 157.07 C 31.27 158 32.03 158.76 32.96 158.76 C 33.89 158.76 34.64 158 34.64 157.07 Z M 34.64 157.07 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 192.84 97.97 L 187.03 97.97 C 186.48 97.97 186.04 98.41 186.04 98.96 L 186.04 103.96 C 186.04 104.5 186.48 104.95 187.03 104.95 L 192.84 104.95 C 193.39 104.95 193.84 104.5 193.84 103.96 L 193.84 98.96 C 193.84 98.41 193.39 97.97 192.84 97.97 Z M 192.84 97.97 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="187.522" y="103.371"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.1 3.84 L 85.29 3.84 C 84.75 3.84 84.3 4.29 84.3 4.83 L 84.3 11.82 C 84.3 12.38 84.75 12.82 85.29 12.82 L 91.1 12.82 C 91.65 12.82 92.09 12.38 92.09 11.82 L 92.09 4.83 C 92.09 4.29 91.65 3.84 91.1 3.84 Z M 91.1 3.84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="85.789" y="9.243"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 37.87 99.12 L 28.05 99.12 C 27.5 99.12 27.06 99.57 27.06 100.12 L 27.06 105.96 C 27.06 106.51 27.5 106.95 28.05 106.95 L 37.87 106.95 C 38.41 106.95 38.86 106.51 38.86 105.96 L 38.86 100.12 C 38.86 99.57 38.41 99.12 37.87 99.12 Z M 37.87 99.12 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="28.548" y="105.448"/>
 <use xlink:href="#glyph-1-1" x="33.686" y="105.448"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 156.78 99.12 L 152.1 99.12 C 151.55 99.12 151.11 99.57 151.11 100.12 L 151.11 105.96 C 151.11 106.51 151.55 106.95 152.1 106.95 L 156.78 106.95 C 157.33 106.95 157.77 106.51 157.77 105.96 L 157.77 100.12 C 157.77 99.57 157.33 99.12 156.78 99.12 Z M 156.78 99.12 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="152.598" y="105.448"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.95 153.13 L 80.13 153.13 C 79.58 153.13 79.14 153.57 79.14 154.12 L 79.14 160.03 C 79.14 160.57 79.58 161.02 80.13 161.02 L 89.95 161.02 C 90.49 161.02 90.94 160.57 90.94 160.03 L 90.94 154.12 C 90.94 153.57 90.49 153.13 89.95 153.13 Z M 89.95 153.13 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="80.625" y="159.451"/>
 <use xlink:href="#glyph-1-2" x="85.763" y="159.451"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.95 122.82 L 80.13 122.82 C 79.58 122.82 79.14 123.26 79.14 123.81 L 79.14 129.65 C 79.14 130.2 79.58 130.64 80.13 130.64 L 89.95 130.64 C 90.49 130.64 90.94 130.2 90.94 129.65 L 90.94 123.81 C 90.94 123.26 90.49 122.82 89.95 122.82 Z M 89.95 122.82 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="80.625" y="129.141"/>
 <use xlink:href="#glyph-1-3" x="85.763" y="129.141"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.95 62.08 L 85.27 62.08 C 84.72 62.08 84.28 62.52 84.28 63.07 L 84.28 68.91 C 84.28 69.46 84.72 69.9 85.27 69.9 L 89.95 69.9 C 90.49 69.9 90.94 69.46 90.94 68.91 L 90.94 63.07 C 90.94 62.52 90.49 62.08 89.95 62.08 Z M 89.95 62.08 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="85.763" y="68.401"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.95 31.68 L 85.27 31.68 C 84.72 31.68 84.28 32.12 84.28 32.67 L 84.28 38.57 C 84.28 39.12 84.72 39.56 85.27 39.56 L 89.95 39.56 C 90.49 39.56 90.94 39.12 90.94 38.57 L 90.94 32.67 C 90.94 32.12 90.49 31.68 89.95 31.68 Z M 89.95 31.68 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="85.763" y="37.998"/>
 </g>

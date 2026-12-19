@@ -22,17 +22,19 @@ SQ = [(-1.0, -1.0, 0.0), (1.0, -1.0, 0.0), (1.0, 1.0, 0.0), (-1.0, 1.0, 0.0)]
 OB, OC = (3.4, 0.0), (7.1, 0.0)
 
 
-def height(c, top, foot, o, side):
+def height(c, top, foot, o, side, at=0.5, pos="right"):
     t, f = proj(top, o), proj(foot, o)
     c.segment(t, f, color="ink", width=0.6, dash="dashed")
     c.right_angle(f, t, proj(np.add(foot, side), o), s=4.0)
-    c.label((t + f) / 2, "h", pos="right")
+    c.label(t + at * (f - t), "h", pos=pos, gap=1.5 if pos == "left" else 2.2)
 
 
 @figure("s12-cone-parts", size=(WIDE, 1.9), alt="Three solids. (a) An upright square pyramid with its apex, its base and its height h from the apex to the centre of the base. (b) A slanted pyramid whose height falls outside its base. (c) A cone with the radius r and the height h.")
 def parts(c):
     base, apex = pyramid(c, SQ, (0.0, 0.0, H))
-    height(c, (0, 0, H), (0, 0, 0), (0, 0), (0.5, 0, 0))
+    # the front edge of (a) runs close to the right of the height, so its h stands at the left, low on the height,
+    # where the hidden back edge is further away
+    height(c, (0, 0, H), (0, 0, 0), (0, 0), (0.5, 0, 0), at=0.72, pos="left")
     c.label(apex, "apex", pos="above", math=False)
     c.label(proj((0, -1.0, 0)), "base", pos="below", math=False)
     top = (1.9, 0.0, H)

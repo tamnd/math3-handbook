@@ -34,5 +34,5 @@ def apl_one_parallel(c):
     mark(c, A, 0, TD, label="x", r=13)
     mark(c, P, 0, TD, label="x", r=13)
     c.point(A, "A", pos="below")
-    c.point(P, "P", pos=160)
+    c.point(P, "P", pos=100)
     c.point(N)

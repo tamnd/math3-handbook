@@ -19,8 +19,12 @@ assert [x for x in XS if x ** 3 == 8] == [2] and [x for x in XS if x ** 3 == -8]
 
 @figure("s12-sqr-cube-graph", size=(WIDE, 2.6), alt="The curve y equals x cubed rises from the lower left to the upper right through the origin. A dashed line at the height 8 meets it once at x equals 2, and a dashed line at the height minus 8 meets it once at x equals minus 2.")
 def cubegraph(c):
+    n0 = len(c.items)
     c.axes(-3, 3, -11 * YS, 11 * YS, xticks=[-2, 2], yticks=[k * 4 * YS for k in range(-2, 3)],
            yticklabels=[str(4 * k) for k in range(-2, 3)], zero="")
+    for it in c.items[n0:]:  # the dashed lines y = 8 and y = -8 run through the numbers 8 and -8: a halo
+        if it["kind"] == "label":
+            it["halo"] = True
     c.function(lambda x: x ** 3 * YS, -2.2, 2.2)
     for v in (8, -8):
         r = 2 if v > 0 else -2

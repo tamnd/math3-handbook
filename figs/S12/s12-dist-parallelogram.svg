@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.14pt" height="148.62pt" viewBox="0 0 194.14 148.62">
 <!-- figure s12-dist-parallelogram from figs/S12/s12-dist-parallelogram.py, function parallelogram; fig:dist-parallelogram -->
-<metadata id="m3-figure">{"name": "s12-dist-parallelogram", "source": "figs/S12/s12-dist-parallelogram.py", "function": "parallelogram", "labels": ["fig:dist-parallelogram"], "sha256": "391fcd3e77aae3e25093a301de1a43ba5cc452c82a7d79ba670e2b014a38fa4e", "alt": "A coordinate plane from -3 to 6 across and -2 to 5 up. A parallelogram has the corners A at (-2, -1), B at (3, 0), C at (5, 4) and D at (0, 3). The two diagonals AC and BD cross at M at (1.5, 1.5)."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-parallelogram", "source": "figs/S12/s12-dist-parallelogram.py", "function": "parallelogram", "labels": ["fig:dist-parallelogram"], "sha256": "3598b8faebab901ac25cad4e25eb744ef02f02e965d25ad8cd190417e7a5c130", "alt": "A coordinate plane from -3 to 6 across and -2 to 5 up. A parallelogram has the corners A at (-2, -1), B at (3, 0), C at (5, 4) and D at (0, 3). The two diagonals AC and BD cross at M at (1.5, 1.5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

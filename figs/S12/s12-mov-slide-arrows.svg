@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.24pt" height="125.67pt" viewBox="0 0 193.24 125.67">
 <!-- figure s12-mov-slide-arrows from figs/S12/s12-mov-slide-arrows.py, function mov_slide_arrows; fig:mov-slide-arrows -->
-<metadata id="m3-figure">{"name": "s12-mov-slide-arrows", "source": "figs/S12/s12-mov-slide-arrows.py", "function": "mov_slide_arrows", "labels": ["fig:mov-slide-arrows"], "sha256": "990369e36c96c9c9cea4b9b8c78402bb3ff4bbd0a64a2eb140c2f04c0921b8fd", "alt": "A flag and the same flag moved 3 to the right and 1 up. Four equal arrows, all parallel, go from the corners A, B, C and from a point P to their images A prime, B prime, C prime and P prime."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-slide-arrows", "source": "figs/S12/s12-mov-slide-arrows.py", "function": "mov_slide_arrows", "labels": ["fig:mov-slide-arrows"], "sha256": "ddbe1f8510594bec6994778310fc07b756e0f4c82a612a36a38c146e728e632a", "alt": "A flag and the same flag moved 3 to the right and 1 up. Four equal arrows, all parallel, go from the corners A, B, C and from a point P to their images A prime, B prime, C prime and P prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -49,7 +49,7 @@
 <use xlink:href="#glyph-1-0" x="147.364" y="86.028"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.653" y="62.846"/>
+<use xlink:href="#glyph-0-1" x="82.694" y="69.746"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="181.01" y="30.477"/>

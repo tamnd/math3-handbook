@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.42pt" height="124.58pt" viewBox="0 0 303.42 124.58">
 <!-- figure s12-mov-sense from figs/S12/s12-mov-sense.py, function mov_sense; fig:mov-sense -->
-<metadata id="m3-figure">{"name": "s12-mov-sense", "source": "figs/S12/s12-mov-sense.py", "function": "mov_sense", "labels": ["fig:mov-sense"], "sha256": "88b785d5e7fd6d124a59926a34a4780e7d5b164aef2ac9de870eab483305da87", "alt": "Two pictures. In the first a triangle ABC with a counterclockwise arrow inside and its image under a turn, also with a counterclockwise arrow. In the second the same triangle and its mirror image in a dashed line, with a clockwise arrow inside the image."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-sense", "source": "figs/S12/s12-mov-sense.py", "function": "mov_sense", "labels": ["fig:mov-sense"], "sha256": "927c9bd9d43be7ab3cd720cd46d5ab08816d52b49579dccbd8f7d583743ec42e", "alt": "Two pictures. In the first a triangle ABC with a counterclockwise arrow inside and its image under a turn, also with a counterclockwise arrow. In the second the same triangle and its mirror image in a dashed line, with a clockwise arrow inside the image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

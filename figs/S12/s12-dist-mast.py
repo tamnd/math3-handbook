@@ -16,14 +16,14 @@ from s12kit_dist import plane, dist2  # noqa: E402
 from mhb.figlib import figure  # noqa: E402
 
 M, R = (2, -1), 10
-V = [((8, 7), "A", "above right"), ((-5, 4), "B", "above left"), ((10, -8), "D", "right")]
+V = [((8, 7), "A", "above right"), ((-5, 4), "B", "right"), ((10, -8), "D", "right")]
 assert [dist2(M, p) for p, _, _ in V] == [100, 74, 113]
 
 
 @figure("s12-dist-mast", size=(2.9, 2.9), alt="A coordinate plane from -9 to 13 across and -12 to 10 up. A circle with the centre M at (2, -1) and the radius 10 is the range of a phone mast. Village A at (8, 7) is on the circle, village B at (-5, 4) is inside it, and village D at (10, -8) is outside it.")
 def mast(c):
     U = 0.13
-    P = plane(c, -9, 13, -12, 10, unit=U, every=4, grid=False)
+    P = plane(c, -9, 13, -12, 10, unit=U, every=4, grid=False, skip=("x-8", "x12"))
     c.circle(P(M), R * U, color="accent", width=1.2, fill=None)
     c.point(P(M), "M", pos="below", r=2.0)
     for p, name, pos in V:

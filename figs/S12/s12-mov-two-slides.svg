@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.32pt" height="167.52pt" viewBox="0 0 160.32 167.52">
 <!-- figure s12-mov-two-slides from figs/S12/s12-mov-two-slides.py, function mov_two_slides; fig:mov-two-slides -->
-<metadata id="m3-figure">{"name": "s12-mov-two-slides", "source": "figs/S12/s12-mov-two-slides.py", "function": "mov_two_slides", "labels": ["fig:mov-two-slides"], "sha256": "db093f6f25db85b992be78bf4c8e65c6c423993b001768909aae94a2b13dc600", "alt": "Three copies of a flag. An arrow (4, 0) goes from the foot of the first to the foot of the second, an arrow (-1, 3) from the second to the third, and a dashed arrow (3, 3) from the first straight to the third."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-two-slides", "source": "figs/S12/s12-mov-two-slides.py", "function": "mov_two_slides", "labels": ["fig:mov-two-slides"], "sha256": "d3e54a3c5a71d38569239b46b55caadf3e0be95bc8caf92aa7970684d79e07bf", "alt": "Three copies of a flag. An arrow (4, 0) goes from the foot of the first to the foot of the second, an arrow (-1, 3) from the second to the third, and a dashed arrow (3, 3) from the first straight to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

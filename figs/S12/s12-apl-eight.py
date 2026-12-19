@@ -35,9 +35,13 @@ def apl_eight(c):
     full_line(c, A, LD, 3.0, 3.0, name="l", pos="right")
     full_line(c, B, MD, 3.0, 3.0, name="m", pos="right")
     full_line(c, B, TD, 0.9, 3.0, name="t", pos="above")
-    for v, line, first, name, where in ((A, LD, 1, "A", 163), (B, MD, 5, "B", -10)):
+    # each point name sits close to its point in the middle of the angle 2 (or 6), and the number of that angle
+    # stands a little further out, so that the name touches neither line nor number
+    for v, line, first, name in ((A, LD, 1, "A"), (B, MD, 5, "B")):
         r = rays(line)
         for k in range(4):
             mid = r[k] + between(r[k], r[(k + 1) % 4]) / 2
-            c.label(polar(v, 0.5, mid), str(first + k), pos="center", color="accent")
-        c.point(v, name, pos=where)
+            c.label(polar(v, 0.62 if k == 1 else 0.5, mid), str(first + k), pos="center", color="accent")
+            if k == 1:
+                c.point(v)
+                c.label(v, name, pos=mid, gap=1.2)

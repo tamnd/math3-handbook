@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.12pt" height="167.68pt" viewBox="0 0 281.12 167.68">
 <!-- figure s12-apl-opening from figs/S12/s12-apl-opening.py, function apl_opening; fig:apl-opening -->
-<metadata id="m3-figure">{"name": "s12-apl-opening", "source": "figs/S12/s12-apl-opening.py", "function": "apl_opening", "labels": ["fig:apl-opening"], "sha256": "248f5d45933c8551ef994f4288b808209e7cc9c60320abaec0a0677209d0eb68", "alt": "Two horizontal streets and a slanted avenue that crosses both. At the upper crossing the angle between the avenue and the street is 65 degrees. At the lower crossing one angle has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "s12-apl-opening", "source": "figs/S12/s12-apl-opening.py", "function": "apl_opening", "labels": ["fig:apl-opening"], "sha256": "4daab3d06e6daa83193d93c4779f3094a4a39f5fc5f891565cbbe13085c29200", "alt": "Two horizontal streets and a slanted avenue that crosses both. At the upper crossing the angle between the avenue and the street is 65 degrees. At the lower crossing one angle has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,9 +138,9 @@
 <use xlink:href="#glyph-2-11" x="199.453" y="10.513"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="127.724" y="44.997"/>
+<use xlink:href="#glyph-3-0" x="123.034" y="40.306"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="110.006" y="133.903"/>
+<use xlink:href="#glyph-3-1" x="114.725" y="138.594"/>
 </g>
 </svg>

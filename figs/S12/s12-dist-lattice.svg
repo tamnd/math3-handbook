@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.23pt" height="166.79pt" viewBox="0 0 166.23 166.79">
 <!-- figure s12-dist-lattice from figs/S12/s12-dist-lattice.py, function lattice; fig:dist-lattice -->
-<metadata id="m3-figure">{"name": "s12-dist-lattice", "source": "figs/S12/s12-dist-lattice.py", "function": "lattice", "labels": ["fig:dist-lattice"], "sha256": "f9c171abe0f66c4043451c977c837dccf2f710c1ce97a6be1796a71f4decc602", "alt": "A coordinate plane from -6 to 6 in both directions. The circle with the centre at the origin and the radius 5 goes through 12 grid points: (5, 0), (4, 3), (3, 4), (0, 5) and the points that the signs give in the other quadrants."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-lattice", "source": "figs/S12/s12-dist-lattice.py", "function": "lattice", "labels": ["fig:dist-lattice"], "sha256": "59246e61b4e21c12e3b3384cac1e1aed9d21476cfadc68ee0d2b1402965b7ccb", "alt": "A coordinate plane from -6 to 6 in both directions. The circle with the centre at the origin and the radius 5 goes through 12 grid points: (5, 0), (4, 3), (3, 4), (0, 5) and the points that the signs give in the other quadrants."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

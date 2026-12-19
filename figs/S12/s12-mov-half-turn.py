@@ -22,7 +22,7 @@ assert same_sides(T, IM) and area(T) > 0 and area(IM) > 0
 
 @figure("s12-mov-half-turn", size=(WIDE, 2.6), alt="A coordinate plane with the triangle A(2, 1), B(5, 1), C(3, 3) and its image under the half turn about the origin, upside down in the opposite quadrant. Dashed segments join each corner to its image through the origin.")
 def mov_half_turn(c):
-    plane(c, -5, 5, -3, 3)
+    plane(c, -5, 5, -3, 3, halo=("0", "x-1", "x-2"))
     for p, q in zip(T, IM):
         c.segment(p, q, color="muted", dash="dashed")
     draw_shape(c, T)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.48pt" height="148.7pt" viewBox="0 0 196.48 148.7">
 <!-- figure s12-dist-legs from figs/S12/s12-dist-legs.py, function legs; fig:dist-legs -->
-<metadata id="m3-figure">{"name": "s12-dist-legs", "source": "figs/S12/s12-dist-legs.py", "function": "legs", "labels": ["fig:dist-legs"], "sha256": "6cd23a483401e78c41e124ab6531b70eae27282ef333acc4e65f8ee2d3a465c5", "alt": "Axes x and y. The point A has the coordinates x 1 and y 1, the point B the coordinates x 2 and y 2. A dashed horizontal leg goes from A to the corner C, below B, and a dashed vertical leg goes from C up to B. The legs are marked x 2 minus x 1 and y 2 minus y 1, with a right angle at C. The segment AB is the hypotenuse."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-legs", "source": "figs/S12/s12-dist-legs.py", "function": "legs", "labels": ["fig:dist-legs"], "sha256": "2346a66787a4ad403d173837cbac1194bf02a805996d675690e57f541f76af7a", "alt": "Axes x and y. The point A has the coordinates x 1 and y 1, the point B the coordinates x 2 and y 2. A dashed horizontal leg goes from A to the corner C, below B, and a dashed vertical leg goes from C up to B. The legs are marked x 2 minus x 1 and y 2 minus y 1, with a right angle at C. The segment AB is the hypotenuse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,10 +30,11 @@ def nf(k: float) -> str:
 
 
 def plane(c, x0: int, x1: int, y0: int, y1: int, unit: float = 0.5, every: int = 1, names=("x", "y"),
-          grid: bool = True, size: str = "scriptsize", numbers: bool = True):
+          grid: bool = True, size: str = "scriptsize", numbers: bool = True, halo=(), skip=()):
     """The coordinate plane from x0 to x1 and y0 to y1 (whole numbers, x0 <= 0 <= x1 and y0 <= 0 <= y1), with a
     light grid, the axes with arrows, and numbers at every `every`-th line. Gives back the map from a point (x, y)
-    to its place on the canvas."""
+    to its place on the canvas. halo names the numbers that a line crosses, as "x4" or "y-1": they get a white halo.
+    skip names the numbers that a curve runs through, or that a labelled point already gives: they are left out."""
     def P(p):
         return np.array([float(p[0]) * unit, float(p[1]) * unit])
 
@@ -48,11 +49,11 @@ def plane(c, x0: int, x1: int, y0: int, y1: int, unit: float = 0.5, every: int =
     c.label(P((0, y1 + 0.6)), names[1], pos="left", size="small", gap=2)
     if numbers:
         for k in range(x0, x1 + 1):
-            if k != 0 and k % every == 0:
-                c.label(P((k, 0)), nf(k), pos="below", size=size, gap=2)
+            if k != 0 and k % every == 0 and f"x{k}" not in skip:
+                c.label(P((k, 0)), nf(k), pos="below", size=size, gap=2, halo=f"x{k}" in halo)
         for k in range(y0, y1 + 1):
-            if k != 0 and k % every == 0:
-                c.label(P((0, k)), nf(k), pos="left", size=size, gap=2)
+            if k != 0 and k % every == 0 and f"y{k}" not in skip:
+                c.label(P((0, k)), nf(k), pos="left", size=size, gap=2, halo=f"y{k}" in halo)
         c.label(P((0, 0)), "0", pos="below left", size=size, gap=1.5)
     return P
 

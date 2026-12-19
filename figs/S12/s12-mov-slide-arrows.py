@@ -31,6 +31,6 @@ def mov_slide_arrows(c):
     draw_shape(c, IM, image=True)
     for p, q in ARROWS:
         c.arrow(p, q, color="muted")
-    for p, s, pos in ((A, "A", "below left"), (B, "B", "right"), (C, "C", "above left"), (P, "P", "left")):
+    for p, s, pos in ((A, "A", "below left"), (B, "B", "below right"), (C, "C", "above left"), (P, "P", "left")):
         c.point(p, s, pos=pos)
         c.point(slide(p, V), s + "'", pos={"A": "below right", "B": "right", "C": "above", "P": "below right"}[s])

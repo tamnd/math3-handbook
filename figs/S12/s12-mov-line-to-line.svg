@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.91pt" height="151.65pt" viewBox="0 0 285.91 151.65">
 <!-- figure s12-mov-line-to-line from figs/S12/s12-mov-line-to-line.py, function mov_line_to_line; fig:mov-line-to-line -->
-<metadata id="m3-figure">{"name": "s12-mov-line-to-line", "source": "figs/S12/s12-mov-line-to-line.py", "function": "mov_line_to_line", "labels": ["fig:mov-line-to-line"], "sha256": "f4f80d795a20b017178f1e8489ef81197ad70c855439d1c6c59c34690a47b810", "alt": "Two pictures. In the first three points A, B, C on a line and their images under a turn about O, which are again on a line. In the second a point B prime above the segment from A prime to C prime, with a bent path through it that is longer than the segment."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-line-to-line", "source": "figs/S12/s12-mov-line-to-line.py", "function": "mov_line_to_line", "labels": ["fig:mov-line-to-line"], "sha256": "e63bba3e0a97636afe6d882fdd8037871d8644bc7297f9668c317ccc9991f192", "alt": "Two pictures. In the first three points A, B, C on a line and their images under a turn about O, which are again on a line. In the second a point B prime above the segment from A prime to C prime, with a bent path through it that is longer than the segment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

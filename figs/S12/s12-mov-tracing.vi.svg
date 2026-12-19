@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.59pt" height="155.18pt" viewBox="0 0 285.59 155.18">
 <!-- figure s12-mov-tracing from figs/S12/s12-mov-tracing.py, function mov_tracing; fig:mov-tracing -->
-<metadata id="m3-figure">{"name": "s12-mov-tracing", "source": "figs/S12/s12-mov-tracing.py", "function": "mov_tracing", "labels": ["fig:mov-tracing"], "sha256": "65bcf7c7788e10bb1012c7c9d6f399a58062660dd5799e32dff7d3ac2ba578cd", "alt": "Two pictures. In the first a triangle ABC and a point P are traced on a sheet of tracing paper held by a pin at O. In the second the sheet is turned about the pin, and the triangle and the point have moved to A prime B prime C prime and P prime."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-tracing", "source": "figs/S12/s12-mov-tracing.py", "function": "mov_tracing", "labels": ["fig:mov-tracing"], "sha256": "8b0ad4827fb99e4eab6c32a81f37001436fb6bbb5a6c723714c4026b7aadb666", "alt": "Two pictures. In the first a triangle ABC and a point P are traced on a sheet of tracing paper held by a pin at O. In the second the sheet is turned about the pin, and the triangle and the point have moved to A prime B prime C prime and P prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

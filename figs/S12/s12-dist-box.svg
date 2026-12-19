@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.81pt" height="132.82pt" viewBox="0 0 140.81 132.82">
 <!-- figure s12-dist-box from figs/S12/s12-dist-box.py, function box_fig; fig:dist-box -->
-<metadata id="m3-figure">{"name": "s12-dist-box", "source": "figs/S12/s12-dist-box.py", "function": "box_fig", "labels": ["fig:dist-box"], "sha256": "1bfe2ef85745b884c90b5871d0c3ea5d475d807bb53a6609f98aae1a0970ec4d", "alt": "A box drawn in space. Its edges along the floor are a and b, and its height is c. A dashed diagonal of the floor goes from the front corner A to the back corner E. A thick space diagonal goes from A up to the corner G above E. The vertical edge EG meets the floor diagonal at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-box", "source": "figs/S12/s12-dist-box.py", "function": "box_fig", "labels": ["fig:dist-box"], "sha256": "0ff81a5f93dbc7347db4ff59688b74b1ef54e68a36117e22f2efa3757ac4490e", "alt": "A box drawn in space. Its edges along the floor are a and b, and its height is c. A dashed diagonal of the floor goes from the front corner A to the back corner E. A thick space diagonal goes from A up to the corner G above E. The vertical edge EG meets the floor diagonal at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

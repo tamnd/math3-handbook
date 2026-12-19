@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.98pt" height="147.27pt" viewBox="0 0 142.98 147.27">
 <!-- figure s12-mov-turn-def from figs/S12/s12-mov-turn-def.py, function mov_turn_def; fig:mov-turn-def -->
-<metadata id="m3-figure">{"name": "s12-mov-turn-def", "source": "figs/S12/s12-mov-turn-def.py", "function": "mov_turn_def", "labels": ["fig:mov-turn-def"], "sha256": "eb9cf0b1a730f7991d0af9af039bad72c0ecc878a5923625d938a6129676541e", "alt": "A point O, a point P to its right and the image P prime above. The segments OP and OP prime have equal marks, the angle between them is marked 70 degrees, and a dashed arc with an arrow goes from P to P prime counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-turn-def", "source": "figs/S12/s12-mov-turn-def.py", "function": "mov_turn_def", "labels": ["fig:mov-turn-def"], "sha256": "ea589c4d5232ee9cf464b46ac02049d2d001747b222612073230966bbec4c2df", "alt": "A point O, a point P to its right and the image P prime above. The segments OP and OP prime have equal marks, the angle between them is marked 70 degrees, and a dashed arc with an arrow goes from P to P prime counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.38pt" height="114.93pt" viewBox="0 0 304.38 114.93">
 <!-- figure s12-apl-one-parallel from figs/S12/s12-apl-one-parallel.py, function apl_one_parallel; fig:apl-one-parallel -->
-<metadata id="m3-figure">{"name": "s12-apl-one-parallel", "source": "figs/S12/s12-apl-one-parallel.py", "function": "apl_one_parallel", "labels": ["fig:apl-one-parallel"], "sha256": "eac897c860731dedac09b9a971a7d393683e5166531f68287aa7b6b36ff5357b", "alt": "A line l and a point P above it. A line t through P meets l at A and makes the angle x with l. The line m through P makes the same angle x with t and is parallel to l. A dashed line n through P is tilted and meets l on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s12-apl-one-parallel", "source": "figs/S12/s12-apl-one-parallel.py", "function": "apl_one_parallel", "labels": ["fig:apl-one-parallel"], "sha256": "c1544b5a0070b6f536d01cf705a35d8d0777313e9cea82d67e3690aebd124112", "alt": "A line l and a point P above it. A line t through P meets l at A and makes the angle x with l. The line m through P makes the same angle x with t and is parallel to l. A dashed line n through P is tilted and meets l on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,6 +70,6 @@
 <use xlink:href="#glyph-1-4" x="52.296" y="101.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="106.28" y="29.838"/>
+<use xlink:href="#glyph-1-5" x="114.055" y="22.141"/>
 </g>
 </svg>

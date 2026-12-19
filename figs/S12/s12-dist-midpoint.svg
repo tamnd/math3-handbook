@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.93pt" height="97.5pt" viewBox="0 0 191.93 97.5">
 <!-- figure s12-dist-midpoint from figs/S12/s12-dist-midpoint.py, function midpoint; fig:dist-midpoint -->
-<metadata id="m3-figure">{"name": "s12-dist-midpoint", "source": "figs/S12/s12-dist-midpoint.py", "function": "midpoint", "labels": ["fig:dist-midpoint"], "sha256": "1ebcc480b8a8a7202ce3e37e5ba6b96a1e04fde3fada3cc645b35706b7b0c165", "alt": "The segment from A to B with the point M in the middle. Below the half AM is a small right triangle A K M with a horizontal leg A K and a vertical leg K M. Below the half M B is a second small right triangle M L B of the same size. The equal legs have the same marks."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-midpoint", "source": "figs/S12/s12-dist-midpoint.py", "function": "midpoint", "labels": ["fig:dist-midpoint"], "sha256": "69ee7c345308bc2b959afb500c62dad5537f016958ab7efbbaa5832d72a484bb", "alt": "The segment from A to B with the point M in the middle. Below the half AM is a small right triangle A K M with a horizontal leg A K and a vertical leg K M. Below the half M B is a second small right triangle M L B of the same size. The equal legs have the same marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

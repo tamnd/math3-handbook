@@ -22,7 +22,7 @@ assert same_sides(T, IM)
 
 @figure("s12-mov-slide-grid", size=(WIDE, 2.4), alt="A coordinate plane with the triangle A(1, 2), B(4, 2), C(1, 4) and its image A prime(5, -1), B prime(8, -1), C prime(5, 1), with an arrow from A to A prime.")
 def mov_slide_grid(c):
-    plane(c, -1, 9, -2, 5)
+    plane(c, -1, 9, -2, 5, halo=("x4",), bare=("x5", "x7"))
     draw_shape(c, T)
     draw_shape(c, IM, image=True)
     c.arrow(T[0], IM[0], color="ink")

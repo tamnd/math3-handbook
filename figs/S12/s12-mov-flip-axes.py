@@ -32,13 +32,19 @@ def mov_flip_axes(a, b):
     draw_shape(a, FX, image=True)
     for p, q, s, pos in zip(T, FX, "ABC", ("above left", "right", "above")):
         a.point(p, s, pos=pos)
-        a.point(q, s + "'", pos=pos.replace("above", "below"))
+        if s == "A":
+            # no clear place for A' between the y-axis and the side A'C': a halo where it meets the y-axis
+            a.point(q)
+            a.label(q, "A'", pos="below left", halo=True)
+        else:
+            a.point(q, s + "'", pos=pos.replace("above", "below"))
     a.caption = "the flip in the $x$-axis"
 
-    plane(b, -5, 5, 0, 5)
+    plane(b, -5, 5, 0, 5, yabove=True)
     draw_shape(b, T)
     draw_shape(b, FY, image=True)
-    for p, q, s, pos in zip(T, FY, "ABC", POS):
+    # A and A' stand out from the y-axis and a little down, under the sides AB and A'B' and clear of the x-axis
+    for p, q, s, pos in zip(T, FY, "ABC", (330,) + POS[1:]):
         b.point(p, s, pos=pos)
-        b.point(q, s + "'", pos=pos.replace("right", "left"))
+        b.point(q, s + "'", pos=210 if s == "A" else pos.replace("right", "left"))
     b.caption = "the flip in the $y$-axis"

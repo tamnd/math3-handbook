@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.46pt" height="189.13pt" viewBox="0 0 130.46 189.13">
 <!-- figure s12-dist-space from figs/S12/s12-dist-space.py, function space; fig:dist-space -->
-<metadata id="m3-figure">{"name": "s12-dist-space", "source": "figs/S12/s12-dist-space.py", "function": "space", "labels": ["fig:dist-space"], "sha256": "d6c2080e4157207690df9dea6e1b13b24b4664a62eae5f2c85a11c38ca6ca7b0", "alt": "Three axes x, y and z at right angles from the origin O. A box with the edges 2 along the x-axis, 3 along the y-axis and 6 along the z-axis has one corner at O. The opposite corner P has the coordinates 2, 3 and 6. A thick segment joins O to P."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-space", "source": "figs/S12/s12-dist-space.py", "function": "space", "labels": ["fig:dist-space"], "sha256": "76d85b911c1093b0ba9e5deaa5d3a15ebdea8a505dae28fd37d0219b789db06a", "alt": "Three axes x, y and z at right angles from the origin O. A box with the edges 2 along the x-axis, 3 along the y-axis and 6 along the z-axis has one corner at O. The opposite corner P has the coordinates 2, 3 and 6. A thick segment joins O to P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

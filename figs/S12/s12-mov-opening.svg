@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="98.64pt" viewBox="0 0 301.97 98.64">
 <!-- figure s12-mov-opening from figs/S12/s12-mov-opening.py, function mov_opening; fig:mov-opening -->
-<metadata id="m3-figure">{"name": "s12-mov-opening", "source": "figs/S12/s12-mov-opening.py", "function": "mov_opening", "labels": ["fig:mov-opening"], "sha256": "9dd134f535b3c388adb09e129e3995137b26b13cce4f45350c993609f8421838", "alt": "A strip with four copies of a small flag on a pole, numbered 1 to 4. Copy 2 looks like copy 1. Copy 3 points the other way. Copy 4 hangs upside down and points the other way again."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-opening", "source": "figs/S12/s12-mov-opening.py", "function": "mov_opening", "labels": ["fig:mov-opening"], "sha256": "6a7b4322dfe6d61c16f75dbc7ab7512510b59e09ce0f023ea9238d63b1bd2e16", "alt": "A strip with four copies of a small flag on a pole, numbered 1 to 4. Copy 2 looks like copy 1. Copy 3 points the other way. Copy 4 hangs upside down and points the other way again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

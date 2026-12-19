@@ -35,7 +35,7 @@ def mov_flip_diagonal(a, b):
     a.point(R, "R", pos="left")
     a.caption = "the flip in $y = x$"
 
-    plane(b, -3, 5, 0, 5)
+    plane(b, -3, 5, 0, 5, halo=("y1",), yabove=True)
     mirror(b, (-0.3, -0.3), (5.2, 5.2), "y = x", pos="above")
     b.segment(P, W, color="muted", dash="dashed")
     b.point(P, "P", pos="right")

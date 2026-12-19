@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import math
 
-from mhb.figlib import tint
+from mhb.figlib import fmt, tint
 
 LINE = 0.8
 START = tint("accent", 0.85)
@@ -82,8 +82,24 @@ def mirror(c, p, q, label: str | None = None, pos="auto"):
         c.label(q, label, pos=pos)
 
 
-def plane(c, x0: int, x1: int, y0: int, y1: int):
+def plane(c, x0: int, x1: int, y0: int, y1: int, halo=(), bare=(), yabove: bool = False):
     """The coordinate plane on squared paper from x0 to x1 and y0 to y1, with a tick and a number at each whole
-    number. The axes go half a square past the last numbers, so that the letters x and y stand clear of them."""
+    number. The axes go half a square past the last numbers, so that the letters x and y stand clear of them.
+    halo names the numbers that a line crosses, as "x4", "y-1" or "0": they get a white halo. bare names the numbers
+    that a shape covers: they are left out (the tick stays). A number on a tinted shape gets no halo, because the
+    halo would show as a white box there. yabove=True puts the letter y above the arrow tip, where the plane is too
+    small for it to stand at the left of the tip, clear of the top number."""
     c.grid(x0, x1, y0, y1)
-    c.axes(x0, x1 + 0.5, y0, y1 + 0.5, xticks=range(x0, x1 + 1), yticks=range(y0, y1 + 1))
+    xs, ys = range(x0, x1 + 1), range(y0, y1 + 1)
+    c.axes(x0, x1 + 0.5, y0, y1 + 0.5, xticks=xs, yticks=ys, xticklabels=[""] * len(xs), yticklabels=[""] * len(ys),
+           ylabel="" if yabove else "y", zero="")
+    if x0 < 0 and y0 < 0:
+        c.label((0, 0), "0", pos="below left", size="footnotesize", gap=2.6, halo="0" in halo)
+    if yabove:
+        c.label((0, y1 + 0.85), "y", pos="above", gap=2)
+    for x in xs:
+        if not (x == 0 and y0 < 0) and f"x{x}" not in bare:
+            c.label((x, 0), fmt(x), pos="below", size="footnotesize", gap=2.6, halo=f"x{x}" in halo)
+    for y in ys:
+        if not (y == 0 and x0 < 0) and f"y{y}" not in bare:
+            c.label((0, y), fmt(y), pos="left", size="footnotesize", gap=2.6, halo=f"y{y}" in halo)
