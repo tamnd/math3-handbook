@@ -19,7 +19,7 @@ YM = 4.0
 
 ALT = ("A graph over lambda from 0.5 to 6. Dashed vertical lines mark the poles at 1, 2, 3.5 and 4.5. Between two "
        "poles the curve rises from minus infinity to plus infinity and crosses zero once, at an accent dot. Right "
-       "of the last pole it falls toward the level 1 and crosses zero at 4.87.")
+       "of the last pole it rises toward the level 1 and crosses zero at 4.87.")
 
 
 def pieces(a, b):

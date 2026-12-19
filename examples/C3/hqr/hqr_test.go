@@ -218,6 +218,13 @@ func TestLaplacian(t *testing.T) {
 	if res2 > 1e-13 || orth > 1e-13 {
 		t.Errorf("divide and conquer: residual %g, orthogonality %g", res2, orth)
 	}
+	// The text quotes 137 Francis steps, 210 symmetric steps and the errors 2.2e-14, 1.0e-14 and 6.7e-16.
+	if res.Steps < 120 || res.Steps > 160 || steps < 180 || steps > 240 {
+		t.Errorf("steps: %d Francis, %d symmetric", res.Steps, steps)
+	}
+	if errF < 5e-15 || errF > 5e-14 || errS < 2e-15 || errS > 3e-14 || errD > 2e-15 {
+		t.Errorf("errors: %g Francis, %g symmetric, %g divide and conquer", errF, errS, errD)
+	}
 	t.Logf("errors %.1e %.1e %.1e; %d Francis steps, %d symmetric steps", errF, errS, errD, res.Steps, steps)
 }
 

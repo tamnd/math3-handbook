@@ -47,7 +47,7 @@ For a complex pair in the block of rows $k$ and $k + 1$, with rows $(a, b)$ and 
 2. $\quad$ if it is $t_{kk}$: $\lambda \leftarrow t_{kk}$, $x_k \leftarrow 1$
 3. $\quad$ if it is the block of rows $k, k + 1$: $\lambda \leftarrow$ the eigenvalue of @eq:qra-block-eig with positive imaginary part, $(x_k, x_{k + 1}) \leftarrow (t_{k, k + 1}, \lambda - t_{kk})$
 4. $\quad$ set the entries of $x$ below the block to 0
-5. $\quad$ for each block above, from the bottom up, solve $(T_{jj} - \lambda I) x_j = - \sum_{i > j} T_{ji} x_i$, replacing a divisor below $u \lVert T \rVert$ by $u \lVert T \rVert$
+5. $\quad$ for each block above, from the bottom up, solve $(T_{jj} - \lambda I) x_j = - \sum_{i > j} T_{ji} x_i$, replacing a divisor of size below $2^{-52} \max(\max_{ij} \lvert t_{ij} \rvert, 1)$ by that number
 6. $\quad$ return $Z x / \lVert Z x \rVert$, and its conjugate for $\bar\lambda$
 :::
 
@@ -63,7 +63,7 @@ The companion matrix $C$ of $p(x) = x^{n} + c_{n - 1} x^{n - 1} + \dots + c_0$ h
 
 Edelman and Murakami showed that the computed roots are the exact roots of a polynomial with nearby coefficients [@edelmanmurakami1995]. How far the roots move is then a matter of their condition. Let $\kappa_k = \sum_j \lvert c_j \rvert k^{j} / (k \lvert p'(k) \rvert)$ be the relative condition number of the root $k$ under small relative changes of the coefficients.
 
-@fig:qra-roots applies `Roots` to Wilkinson's polynomial of degree 20. All computed roots are real. Root 1 is correct to about $10^{-13}$, and roots 1 to 4 to $10^{-7}$. The error grows to 0.20 at the root 15 and 0.21 at the root 16, and falls to about $2 \cdot 10^{-3}$ at the root 20. The condition number $\kappa_{15}$ is about $5.0 \cdot 10^{13}$, and every error is at most 16 times the estimate $\kappa_k u k$. The algorithm is as accurate as the problem allows.
+@fig:qra-roots applies `Roots` to Wilkinson's polynomial of degree 20. All computed roots are real. Root 1 is correct to below $10^{-12}$, and roots 1 to 4 to $10^{-7}$. The error grows to 0.20 at the root 15 and 0.21 at the root 16, and falls to about $2 \cdot 10^{-3}$ at the root 20. The condition number $\kappa_{15}$ is about $5.0 \cdot 10^{13}$, and every error is at most 16 times the estimate $\kappa_k u k$. The algorithm is as accurate as the problem allows.
 
 ::: figure fig:qra-roots {fig=c3-qra-roots width=0.9}
 The roots of Wilkinson's polynomial $(x - 1)(x - 2) \cdots (x - 20)$ from its rounded coefficients, as eigenvalues of the balanced companion matrix. Dots: the error of the computed root next to $k$. Dashed: the estimate $\kappa_k u k$.

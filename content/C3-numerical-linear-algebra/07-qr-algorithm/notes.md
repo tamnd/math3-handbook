@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Rutishauser's LR algorithm of 1958 factored $A_{k - 1} = L_k R_k$ and set $A_k = R_k L_k$ [@rutishauser1958]. It grew out of his quotient-difference algorithm, and it could break down without pivoting. Francis replaced the triangular $L_k$ by an orthogonal $Q_k$ [@francis1961]. In his second paper he added the Hessenberg form, deflation and the implicit double shift [@francis1962]. Kublanovskaya found the QR algorithm independently in the Soviet Union [@kublanovskaya1962].
+Rutishauser's LR algorithm of 1958 factored $A_{k - 1} = L_k R_k$ and set $A_k = R_k L_k$ [@rutishauser1958]. It grew out of his quotient-difference algorithm, and it could break down without pivoting. Francis replaced the triangular $L_k$ by an orthogonal $Q_k$ [@francis1961]. The second paper gave the implicit double shift and the practical algorithm [@francis1962]. Kublanovskaya found the QR algorithm independently in the Soviet Union [@kublanovskaya1962].
 
 Wilkinson analysed the rounding errors of the whole process in his book [@wilkinson1965], and proved the global convergence of the Wilkinson shift for symmetric tridiagonal matrices [@wilkinson1968]. The Fortran codes of the Handbook for Automatic Computation and of EISPACK carried the algorithm into practice. The exceptional shifts of @eq:qra-exceptional come from those codes.
 
-Cuppen proposed divide and conquer in 1981 [@cuppen1981]. It became reliable when Gu and Eisenstat found the stable eigenvectors [@gu1995]. Braman, Byers and Mathias introduced aggressive early deflation and small bulge multishift steps [@bramanbyersmathias2002]. Dhillon and Parlett brought the method of multiple relatively robust representations [@dhillon2004].
+Cuppen proposed divide and conquer in 1981 [@cuppen1981]. It became reliable when Gu and Eisenstat found the stable eigenvectors [@gu1995]. Braman, Byers and Mathias introduced aggressive early deflation [@bramanbyersmathias2002]. Dhillon and Parlett brought the method of multiple relatively robust representations [@dhillon2004].
 
 ## Where it goes
 

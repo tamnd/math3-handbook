@@ -95,24 +95,33 @@ func right(A [][]float64, v []float64, beta float64, c, r0, r1 int) {
 }
 
 // Hessenberg reduces A to upper Hessenberg form H = Qᵀ A Q by n - 2 Householder reflections (alg:qra-hessenberg).
-// A is not changed.
+// Q = P_1 ⋯ P_{n-2} is accumulated backward, from P_{n-2} to P_1, so each reflection touches only the trailing
+// block. A is not changed.
 func Hessenberg(A [][]float64) (H, Q [][]float64) {
 	n := len(A)
-	H, Q = clone(A), identity(n)
+	H = clone(A)
+	vs := make([][]float64, n)
+	betas := make([]float64, n)
 	for k := 0; k+2 < n; k++ {
 		x := make([]float64, n-k-1)
 		for i := range x {
 			x[i] = H[k+1+i][k]
 		}
 		v, beta := house(x)
+		vs[k], betas[k] = v, beta
 		if beta == 0 {
 			continue
 		}
 		left(H, v, beta, k+1, k, n-1)
 		right(H, v, beta, k+1, 0, n-1)
-		right(Q, v, beta, k+1, 0, n-1)
 		for i := k + 2; i < n; i++ {
 			H[i][k] = 0
+		}
+	}
+	Q = identity(n)
+	for k := n - 3; k >= 0; k-- {
+		if betas[k] != 0 {
+			left(Q, vs[k], betas[k], k+1, k+1, n-1)
 		}
 	}
 	return H, Q

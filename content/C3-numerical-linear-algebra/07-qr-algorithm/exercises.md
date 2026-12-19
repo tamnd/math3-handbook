@@ -59,7 +59,7 @@ Prove @thm:qra-secular, and derive @eq:qra-gu-eisenstat from the determinant of 
 :::
 
 ::: exercise exr:qra-francis-kublanovskaya {level=4 source=francis1961}
-Read the papers of Francis and Kublanovskaya. How did each arrive at the QR algorithm, what did Francis add to make it practical, and what did Kublanovskaya prove about convergence?
+Read the papers of Francis [@francis1961; @francis1962] and Kublanovskaya [@kublanovskaya1962]. How did each arrive at the QR algorithm, what did Francis add to make it practical, and what did Kublanovskaya prove about convergence?
 :::
 
 ::: exercise exr:qra-wilkinson-global {level=4 source=wilkinson1968}
@@ -75,6 +75,8 @@ Prove in Lean that $\operatorname{tr}(Q^{\mathsf T} A Q) = \operatorname{tr} A$ 
 
 ```lean
 import Mathlib
+
+open Matrix
 
 theorem qra_trace {n : Type*} [Fintype n] [DecidableEq n]
     (A : Matrix n n ℝ) (Q : Matrix.orthogonalGroup n ℝ) :

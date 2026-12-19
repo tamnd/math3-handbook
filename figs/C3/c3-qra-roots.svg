@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="157.02pt" viewBox="0 0 299.29 157.02">
 <!-- figure c3-qra-roots from figs/C3/c3-qra-roots.py, function roots; fig:qra-roots -->
-<metadata id="m3-figure">{"name": "c3-qra-roots", "source": "figs/C3/c3-qra-roots.py", "function": "roots", "labels": ["fig:qra-roots"], "sha256": "ec7aaf6e0ee7ad44dc92e62d7b63acbc3791c1c75e3056c0f71e4f0e61eb1d89", "alt": "A log plot against k from 1 to 20. Accent dots give the error of the computed root next to k. They rise from about 10 to the -13 at k = 1 to about 0.2 at k = 15 and 16, and fall to about 10 to the -3 at k = 20. A dashed black line, the condition number times the unit roundoff, rises and falls in the same way, close to the dots and mostly a little below them."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qra-roots", "source": "figs/C3/c3-qra-roots.py", "function": "roots", "labels": ["fig:qra-roots"], "sha256": "4aa8f32612f1c874266c7ae0b9669fca7c14a5b80594ea8ad4c29717072449cc", "alt": "A log plot against k from 1 to 20. Accent dots give the error of the computed root next to k. They rise from below 10 to the -12 at k = 1 to about 0.2 at k = 15 and 16, and fall to about 10 to the -3 at k = 20. A dashed black line, the condition number times the unit roundoff, rises and falls in the same way, close to the dots and mostly a little below them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

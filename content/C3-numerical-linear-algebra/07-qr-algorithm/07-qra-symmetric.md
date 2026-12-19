@@ -41,7 +41,7 @@ and $f(\lambda) = 0$ is the **secular equation**.
 The name of the [[secular-equation|secular equation]] comes from celestial mechanics, where such equations gave the slow (secular) changes of planetary orbits. @fig:qra-secular draws the secular function for $n = 4$.
 
 ::: theorem thm:qra-secular (Eigenvalues of a rank-one change)
-Let $d_1 < d_2 < \dots < d_n$, let every $z_i \ne 0$, and let $\rho > 0$. The eigenvalues of $D + \rho z z^{\mathsf T}$ are the $n$ roots $\lambda_1 < \dots < \lambda_n$ of the secular equation, and they interlace with the $d_i$:
+Let $n \ge 2$, let $d_1 < d_2 < \dots < d_n$, let every $z_i \ne 0$, and let $\rho > 0$. The eigenvalues of $D + \rho z z^{\mathsf T}$ are the $n$ roots $\lambda_1 < \dots < \lambda_n$ of the secular equation, and they interlace with the $d_i$:
 $$ d_1 < \lambda_1 < d_2 < \lambda_2 < \dots < d_n < \lambda_n < d_n + \rho \lVert z \rVert^{2} . $$ {#eq:qra-interlace}
 An eigenvector for $\lambda_i$ is $(D - \lambda_i I)^{-1} z$.
 :::

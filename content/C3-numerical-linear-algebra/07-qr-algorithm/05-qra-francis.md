@@ -21,7 +21,7 @@ $M$ is real since $s$ and $t$ are. Its first column is $H (H e_1) - s H e_1 + t 
 
 Let $H - \sigma_1 I = Q_1 R_1$, $H_1 = R_1 Q_1 + \sigma_1 I = Q_1^{*} H Q_1$, and $H_1 - \sigma_2 I = Q_2 R_2$. Then
 $$ Q_1 Q_2 R_2 R_1 = Q_1 (H_1 - \sigma_2 I) R_1 = (H - \sigma_2 I) Q_1 R_1 = (H - \sigma_2 I)(H - \sigma_1 I) = M . $$
-So $Q_1 Q_2$ times $R_2 R_1$ is a QR factorization of $M$, which is invertible. Its QR factorization with positive diagonal is unique, and the real one is such a factorization. So $Q = Q_1 Q_2$ is real up to signs, and the second step gives $Q^{*} H Q$.
+So $Q_1 Q_2$ times $R_2 R_1$ is a QR factorization of $M$, which is invertible. The QR factorization of an invertible matrix is unique up to a unitary diagonal factor. So $Q = Q_1 Q_2$ equals the real $Q$ of $M$ up to a unitary diagonal factor, and exactly if $R_1$, $R_2$ and $R$ have positive diagonals. The second step gives $Q^{*} H Q$.
 :::
 
 Forming $M$ costs of order $n^{3}$ flops. The implicit Q theorem avoids it: only $Q e_1$, a multiple of $M e_1$, is needed.
@@ -56,7 +56,7 @@ Let $\hat H$ be $H$ with $h_{k + 1, k}$ replaced by zero. Then $\hat H = H + E$ 
 $E = -h_{k + 1, k} e_{k + 1} e_k^{\mathsf T}$ has the norm $\lvert h_{k + 1, k} \rvert$, and each diagonal entry is at most $\lVert H \rVert_2$ in size. The matrix $\hat H$ is block upper triangular, so its characteristic polynomial is the product of those of the two blocks.
 :::
 
-The [[matrix-deflation|deflation]] costs a backward error of the size of one rounding. Comparing with the neighbours, and not with $\lVert H \rVert$, keeps small eigenvalues of graded matrices accurate. @fig:qra-deflation shows a split.
+The [[matrix-deflation|deflation]] costs a backward error of the size of one rounding. Comparing with the neighbours, and not with $\lVert H \rVert$, keeps small eigenvalues of graded matrices accurate. The programs in `examples/C3/hqr/` use $2^{-52} = 2 u$ in place of $u$ in this test, which doubles the bound on $E$. @fig:qra-deflation shows a split.
 
 ::: figure fig:qra-deflation {fig=c3-qra-deflation width=0.8}
 A Hessenberg matrix of order 8 whose entry $h_{54} = 10^{-17}$ passes @eq:qra-deflation-test. Setting it to zero leaves two diagonal blocks of order 4 (light accent). Their eigenvalues agree with those of $H$ to $10^{-15}$.
@@ -90,7 +90,7 @@ the eigenvalues of the matrix with rows $(h, -0.4375 w)$ and $(w, h)$. The const
 
 The whole algorithm costs about $10 n^{3}$ flops for the eigenvalues, and about $25 n^{3}$ with $Z$ [@golubvanloan2013, Section 7.5]. On the Laplacian of order 100 the program takes 137 steps, fewer than 1.4 for each eigenvalue.
 
-For large matrices LAPACK chases many small bulges at once and adds aggressive early deflation [@bramanbyersmathias2002]. It computes the Schur form of a trailing window and finds eigenvalues that can be split off before any subdiagonal entry is small. This saves most of the steps for large $n$.
+For large matrices LAPACK chases many small bulges at once. It also uses aggressive early deflation [@bramanbyersmathias2002], which computes the Schur form of a trailing window and finds eigenvalues that can be split off before any subdiagonal entry is small. This saves most of the steps for large $n$.
 
 ::: check chk:qra-francis
 1. Find $M e_1$ for the matrix with rows $(1, 2, 0)$, $(3, 4, 5)$ and $(0, 6, 7)$ with $s = t = 0$.

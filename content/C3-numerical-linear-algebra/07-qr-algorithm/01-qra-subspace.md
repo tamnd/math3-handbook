@@ -2,11 +2,11 @@
 title: From power iteration to QR
 ---
 
-The **QR algorithm** computes all the eigenvalues of a dense matrix. Every library calls it when asked for the eigenvalues of a general matrix. This section builds it from the power method of C1.
+The **QR algorithm** computes all the eigenvalues of a dense matrix. Every library calls it when asked for the eigenvalues of a general matrix. This section builds it from the power method of A1 and its analysis in C1.
 
 ## Power and inverse iteration
 
-The [[power-method|power method]] (@alg:power-method) multiplies a vector by $A$ again and again and scales it. If $\lvert \lambda_1 \rvert > \lvert \lambda_2 \rvert$, the angle to the dominant eigenvector falls by the factor $\lvert \lambda_2 / \lambda_1 \rvert$ at each step (@thm:evc-power-rate).
+The [[power-method|power method]] of A1 (@alg:power-method) multiplies a vector by $A$ again and again and scales it. If $\lvert \lambda_1 \rvert > \lvert \lambda_2 \rvert$, the angle to the dominant eigenvector falls by the factor $\lvert \lambda_2 / \lambda_1 \rvert$ at each step, as C1 proved (@thm:evc-power-rate).
 
 [[inverse-iteration|Inverse iteration]] runs the power method on $(A - \sigma I)^{-1}$. Its rate is $\lvert \lambda_j - \sigma \rvert / \lvert \lambda_k - \sigma \rvert$, where $\lambda_j$ is the eigenvalue nearest to $\sigma$ and $\lambda_k$ the next nearest (@prop:evc-inverse-rate). A shift close to an eigenvalue makes this ratio small, and a shift that improves at each step makes it tend to zero.
 
@@ -28,7 +28,7 @@ Simultaneous iteration with $A = \operatorname{diag}(3, 2, 0.5)$ and two start v
 
 Take $p = n$ and $\hat Q_0 = I$. The QR algorithm sets $A_0 = A$ and, for $k = 1, 2, \dots$,
 $$ A_{k - 1} = Q_k R_k , \qquad A_k = R_k Q_k . $$ {#eq:qra-unshifted}
-Since $R_k = Q_k^{\mathsf T} A_{k - 1}$, each $A_k = Q_k^{\mathsf T} A_{k - 1} Q_k$ is orthogonally similar to $A$. C1 proved that $A^{k} = \bar Q_k \bar R_k$ and $A_k = \bar Q_k^{\mathsf T} A \bar Q_k$, where $\bar Q_k = Q_1 \cdots Q_k$ (@thm:evc-qr-simultaneous). So $\bar Q_k$ is the matrix $\hat Q_k$ of simultaneous iteration, and $A_k$ is $A$ written in its columns.
+Since $R_k = Q_k^{\mathsf T} A_{k - 1}$, each $A_k = Q_k^{\mathsf T} A_{k - 1} Q_k$ is orthogonally similar to $A$. For invertible $A$, with each $R_k$ taken with positive diagonal, C1 proved that $A^{k} = \bar Q_k \bar R_k$ and $A_k = \bar Q_k^{\mathsf T} A \bar Q_k$, where $\bar Q_k = Q_1 \cdots Q_k$ (@thm:evc-qr-simultaneous). So $\bar Q_k$ is the matrix $\hat Q_k$ of simultaneous iteration, and $A_k$ is $A$ written in its columns.
 
 Let the first $j$ columns of $\bar Q_k$ be close to an invariant subspace. Then $A$ maps them nearly into their own span, and the block of $A_k$ in rows $j + 1, \dots, n$ and columns $1, \dots, j$ is small. When the moduli of the eigenvalues are distinct, every such block tends to zero. Then $A_k$ tends to an upper triangular matrix with the eigenvalues on its diagonal, a Schur form of $A$.
 

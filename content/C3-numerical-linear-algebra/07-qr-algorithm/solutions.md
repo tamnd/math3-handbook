@@ -53,7 +53,7 @@ The first column $(2, 1)$ gives $Q$ with rows $(2, -1)$ and $(1, 2)$ over $\sqrt
 :::
 
 ::: solution exr:qra-hessenberg-cost
-Step 1 has $m = 3$: $4 \cdot 3 \cdot 4 = 48$ flops from the left and 48 from the right. Step 2 has $m = 2$: $4 \cdot 2 \cdot 3 = 24$ and $4 \cdot 2 \cdot 4 = 32$. The total 152 is below $10 \cdot 64 / 3 \approx 213$, since the lower order terms matter for small $n$.
+Step 1 has $m = 3$: $4 \cdot 3 \cdot 4 = 48$ flops from the left and 48 from the right. Step 2 has $m = 2$: $4 \cdot 2 \cdot 3 = 24$ and $4 \cdot 2 \cdot 4 = 32$. The total 152 (updates of $H$ only; $Q$ not accumulated) is below $10 \cdot 64 / 3 \approx 213$, since the lower order terms matter for small $n$.
 :::
 
 ::: solution exr:qra-block-complex
@@ -105,7 +105,7 @@ See the proof of the theorem. For the formula, $\det (D + \rho z z^{\mathsf T} -
 :::
 
 ::: solution exr:qra-francis-kublanovskaya
-Francis started from Rutishauser's LR algorithm and replaced the triangular factors by orthogonal ones for stability [@francis1961]. He added the Hessenberg form, the shifts and the implicit double shift [@francis1962]. Kublanovskaya proposed the same factorization independently and studied its convergence for eigenvalues of distinct modulus [@kublanovskaya1962].
+Francis started from Rutishauser's LR algorithm and replaced the triangular factors by orthogonal ones for stability [@francis1961]. The second paper gave the implicit double shift and the practical algorithm [@francis1962]. Kublanovskaya proposed the same factorization independently and studied its convergence for eigenvalues of distinct modulus [@kublanovskaya1962].
 :::
 
 ::: solution exr:qra-wilkinson-global
@@ -121,6 +121,8 @@ Move $Q$ to the front by `Matrix.trace_mul_comm`, and use $Q Q^{\mathsf T} = I$,
 
 ```lean
 import Mathlib
+
+open Matrix
 
 theorem qra_trace {n : Type*} [Fintype n] [DecidableEq n]
     (A : Matrix n n ℝ) (Q : Matrix.orthogonalGroup n ℝ) :

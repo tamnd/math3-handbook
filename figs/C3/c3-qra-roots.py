@@ -3,8 +3,8 @@ the coefficients rounded to double precision, as the eigenvalues of the balanced
 then Francis). The plot shows the error |r_k - k| of the computed root next to k, and the estimate kappa_k u k,
 where kappa_k = sum_j |c_j| k^j / (k |p'(k)|) is the relative condition number of the root k under relative changes
 of the coefficients, computed exactly. The program checks that all computed roots are real, that the largest
-error is 0.21 at the root 16 (0.20 at 15), that the roots 1 to 4 are correct to 1e-7 and the root 1 to about
-1e-13, that kappa_15 is about 5e13, and that every error is at most 16 times the estimate."""
+error is 0.21 at the root 16 (0.20 at 15), that the roots 1 to 4 are correct to 1e-7 and the root 1 to below
+1e-12, that kappa_15 is about 5e13, and that every error is at most 16 times the estimate."""
 
 import math
 from fractions import Fraction
@@ -41,7 +41,7 @@ assert 15 < (ERR / EST).max() < 16
 FLOOR = -16
 
 ALT = ("A log plot against k from 1 to 20. Accent dots give the error of the computed root next to k. They rise "
-       "from about 10 to the -13 at k = 1 to about 0.2 at k = 15 and 16, and fall to about 10 to the -3 at k = "
+       "from below 10 to the -12 at k = 1 to about 0.2 at k = 15 and 16, and fall to about 10 to the -3 at k = "
        "20. A dashed black line, the condition number times the unit roundoff, rises and falls in the same way, "
        "close to the dots and mostly a little below them.")
 
