@@ -6,7 +6,7 @@ Let $\delta > 0$. A δ-cover of a set $E \subseteq X$ is a finite or countable f
 
 ::: definition def:haus-measure (Hausdorff measure)
 Let $s \ge 0$ and $E \subseteq X$. For $\delta > 0$ let
-$$ \mathcal{H}^s_\delta(E) = \inf \Big\{ \sum_j (\operatorname{diam} U_j)^s : \{U_j\} \text{ a δ-cover of } E \Big\} , $$
+$$ \mathcal{H}^s_\delta(E) = \inf \Big\{ \sum_j (\operatorname{diam} U_j)^s : \{U_j\} \text{ a } \delta\text{-cover of } E \Big\} , $$
 where only nonempty $U_j$ count, $(\operatorname{diam} U)^0 = 1$ for nonempty $U$, and $\inf \varnothing = \infty$. The $s$-dimensional **Hausdorff measure** of $E$ is
 $$ \mathcal{H}^s(E) = \lim_{\delta \to 0} \mathcal{H}^s_\delta(E) = \sup_{\delta > 0} \mathcal{H}^s_\delta(E) . $$
 :::
