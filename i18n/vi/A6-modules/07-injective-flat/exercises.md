@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/07-injective-flat/exercises.md
-source_hash: "cfb74e15"
+source_hash: "d6349703"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,7 +110,7 @@ Cho $N$ là một nhóm abel.
 
 1. Chứng minh rằng $N$ không xoắn khi và chỉ khi $N_{(p)}$ không xoắn với mọi số nguyên tố $p$.
 2. Suy ra rằng $N$ là một $\mathbb{Z}$-môđun phẳng khi và chỉ khi mỗi $N_{(p)}$ là một $\mathbb{Z}$-môđun phẳng.
-3. Chứng minh rằng $(\mathbb{Q}/\mathbb{Z})_{(p)}$ không phẳng với mọi số nguyên tố $p$. Tìm một nhóm $N$ không phẳng mà địa phương hóa $N_{(p)}$ của nó phẳng với mọi $p$ trừ đúng một số nguyên tố.
+3. Chứng minh rằng với mỗi số nguyên tố $p$, nhóm $(\mathbb{Q}/\mathbb{Z})_{(p)}$ không phẳng. Tìm một nhóm $N$ không phẳng mà địa phương hóa $N_{(p)}$ của nó phẳng với mọi $p$ trừ đúng một số nguyên tố.
 :::
 
 ::: exercise exr:injf-eckmannschopf1953 {level=4 source=eckmannschopf1953}
