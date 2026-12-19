@@ -113,7 +113,7 @@ theorem integral_comp_two_mul (f : ℝ → ℝ) :
 #check @MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
 ```
 
-The `#check` prints the theorem for a measurable set `s`, a map `f` that is one-to-one on `s`, with the derivative `f' x` at each point of `s` within `s`: the integral of `g` over `f '' s` is the integral of `|(f' x).det| • g (f x)` over `s`. It asks for no continuity of the derivative.
+The `#check` prints the theorem for a measurable set `s` and a map `f` that is one-to-one on `s`, with the derivative `f' x` at each point of `s` within `s`. It says that the integral of `g` over `f '' s` is the integral of `|(f' x).det| • g (f x)` over `s`. It asks for no continuity of the derivative.
 :::
 
 ::: solution exr:cvar-fold

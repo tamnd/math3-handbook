@@ -1799,7 +1799,7 @@ symbols:
         meaning: the standard deviation of a normal curve
       - scope: G2/11-disc-half-plane
         meaning: the projection x to (x_1 + i x_2)/(1 + x_3) of the hyperboloid to the Poincaré disc
-      - scope: N6/11-change-of-variables
+      - scope: N6/11-change-of-variables-rn
         meaning: the surface measure on the unit sphere S^{n-1} of R^n
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
@@ -3557,6 +3557,8 @@ symbols:
     local:
       - meaning: the quasi-component of a point x of a topological space
         scope: G1/04-connected-spaces
+      - meaning: the closed cube Q(x, s) with the centre x and the side s
+        scope: N6/11-change-of-variables-rn
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution

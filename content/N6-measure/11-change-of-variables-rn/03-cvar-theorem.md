@@ -47,13 +47,13 @@ A centre $(u, v)$ lies in $\varphi(Q)$ when its square root with $x > 0$ lies in
 
 ```go file=examples/N6/jacobian/jacobian.go region=area
 for i := range n {
-	for j := range n {
-		u := u0 + (float64(i)+0.5)*h
-		v := v0 + (float64(j)+0.5)*h
-		if InImage(u, v) {
-			count++
-		}
-	}
+    for j := range n {
+        u := u0 + (float64(i)+0.5)*h
+        v := v0 + (float64(j)+0.5)*h
+        if InImage(u, v) {
+            count++
+        }
+    }
 }
 ```
 

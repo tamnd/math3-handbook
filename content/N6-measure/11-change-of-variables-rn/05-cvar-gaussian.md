@@ -38,7 +38,7 @@ The volume $\omega_n$ of the unit ball (lower row) and the area $\sigma(S^{n-1})
 ```go file=examples/N6/jacobian/jacobian.go region=ball
 w := [2]float64{1, 2} // omega_0 and omega_1
 for k := 2; k <= n; k++ {
-	w[k%2] = 2 * math.Pi * w[k%2] / float64(k)
+    w[k%2] = 2 * math.Pi * w[k%2] / float64(k)
 }
 ```
 
