@@ -24,7 +24,7 @@ The sphere $S^{n-1} = f^{-1}(1)$ for $f(x) = |x|^2$ gets $N(p) = p$, the outward
 
 For a compact hypersurface $M \subseteq \mathbb{R}^n$, $n \ge 2$, and a point $x \notin M$, let
 $$ u_x \colon M \to S^{n-1}, \qquad u_x(q) = \frac{q - x}{|q - x|} , \qquad W(x) = \deg_2 u_x \in \{0, 1\} . $$ {#eq:stk-winding}
-The value $W(x)$ is the degree modulo $2$ of @def:pou-mod2-degree, defined since $M$ is compact and $S^{n-1}$ is connected, of the same dimension. A point $q$ lies in $u_x^{-1}(y)$ when it lies on the ray from $x$ in the direction $y$, and $du_x$ is onto at $q$ exactly when $y \notin T_qM$, that is, when the ray crosses $M$ transversally at $q$. So for a regular value $y$, $W(x)$ is the parity of the number of points where the ray from $x$ in the direction $y$ meets $M$. @fig:stk-hypersurface shows a ray that crosses a surface three times.
+The value $W(x)$ is the degree modulo $2$ of @def:pou-mod2-degree, defined since $M$ is compact and $S^{n-1}$ is connected, of the same dimension. A point $q$ lies in $u_x^{-1}(y)$ when it lies on the ray from $x$ in the direction $y$. The map $du_x$ is onto at $q$ exactly when $y \notin T_qM$, that is, when the ray crosses $M$ transversally at $q$. So for a regular value $y$, $W(x)$ is the parity of the number of points where the ray from $x$ in the direction $y$ meets $M$. @fig:stk-hypersurface shows a ray that crosses a surface three times.
 
 ::: figure fig:stk-hypersurface {fig=g4-stk-hypersurface width=1.0}
 The count modulo $2$. (a) A compact surface in $\mathbb{R}^3$, shaped like a bean, with a point $x$ inside it and a ray from $x$ that crosses it three times, so $W(x) = 1$. (b) A plane section: a ray from an outside point crosses the curve twice, and a ray from an inside point crosses it once or three times.
@@ -55,7 +55,7 @@ Each compact hypersurface $M$ of $\mathbb{R}^n$ without boundary is orientable.
 :::
 
 ::: proof
-It is enough to orient each component, so let $M$ be connected and suppose that it is not orientable. Fix $p \in M$ and a unit normal $\nu_0$ at $p$. Along a path $c \colon [0, 1] \to M$ from $p$, a unit normal can be continued in one way: cut $[0, 1]$ into short pieces whose images lie in connected sets with a continuous unit normal field, and choose on each piece the field that agrees with the previous piece at the common end. If the continued normal at $c(1)$ did not depend on the path, it would be a continuous unit normal field on $M$, which is orientable by @prop:stk-level-set-orientable. So some loop $c$ at $p$ carries $\nu_0$ to $\nu(1) = -\nu_0$.
+It is enough to orient each component, so let $M$ be connected and suppose that it is not orientable. Fix $p \in M$ and a unit normal $\nu_0$ at $p$. Along a path $c \colon [0, 1] \to M$ from $p$, a unit normal can be continued in one way. Cut $[0, 1]$ into short pieces whose images lie in connected sets with a continuous unit normal field. On each piece choose the field that agrees with the previous piece at the common end. If the continued normal at $c(1)$ did not depend on the path, it would be a continuous unit normal field on $M$, which is orientable by @prop:stk-level-set-orientable. So some loop $c$ at $p$ carries $\nu_0$ to $\nu(1) = -\nu_0$.
 
 Let $\sigma(t) = c(t) + s_0 \nu(t)$, with $s_0$ from @lem:stk-crossing. This is a path from $p + s_0 \nu_0$ to $p - s_0 \nu_0$, and it misses $M$ by part 2 of the lemma. So $W(p + s_0 \nu_0) = W(p - s_0 \nu_0)$ by part 1, which contradicts part 3.
 :::

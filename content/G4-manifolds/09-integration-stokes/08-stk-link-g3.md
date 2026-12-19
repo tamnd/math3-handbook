@@ -6,7 +6,7 @@ G3 proved the local Gauss-Bonnet theorem with Green's theorem in the domain of a
 
 ## The connection form {#sec:stk-link-g3-connection link=G3}
 
-Let $S$ be an oriented surface in $\mathbb{R}^3$ with the unit normal $\mathbf{N}$, and let $\mathbf{e}_1, \mathbf{e}_2$ be a positive orthonormal frame on an open set $U \subseteq S$, with $\mathbf{e}_2 = \mathbf{N} \times \mathbf{e}_1$. The frame gives a $1$-form $\theta$ on $U$: for a tangent vector $v$, $\theta(v) = d\mathbf{e}_1(v) \cdot \mathbf{e}_2$, the rate at which $\mathbf{e}_1$ turns towards $\mathbf{e}_2$ when we move along $v$. For the frame $\mathbf{e}_1 = \mathbf{x}_u / \sqrt{E}$ of a positive chart $\mathbf{x}$ (@eq:lgb-frame), the pullback $\mathbf{x}^*\theta$ is $a \, du + b \, dv$ with the functions of @eq:lgb-connection. The frame lemma @lem:lgb-frame says $b_u - a_v = -K\sqrt{EG - F^2}$. Since $\sqrt{EG - F^2} \, du \wedge dv$ is the area form $dA$ in the chart (@lem:stk-dictionary), this is
+Let $S$ be an oriented surface in $\mathbb{R}^3$ with the unit normal $\mathbf{N}$, and let $\mathbf{e}_1, \mathbf{e}_2$ be a positive orthonormal frame on an open set $U \subseteq S$, with $\mathbf{e}_2 = \mathbf{N} \times \mathbf{e}_1$. The frame gives a $1$-form $\theta$ on $U$: for a tangent vector $v$, $\theta(v) = d\mathbf{e}_1(v) \cdot \mathbf{e}_2$, the rate at which $\mathbf{e}_1$ turns towards $\mathbf{e}_2$ when we move along $v$. For the frame $\mathbf{e}_1 = \mathbf{x}_u / \sqrt{E}$ of a positive chart $\mathbf{x}$ (@eq:lgb-frame), the pullback $\mathbf{x}^*\theta$ is $a \, du + b \, dv$ with the functions of @eq:lgb-connection. @lem:lgb-frame says $b_u - a_v = -K\sqrt{EG - F^2}$. Since $\sqrt{EG - F^2} \, du \wedge dv$ is the area form $dA$ in the chart (@lem:stk-dictionary), this is
 $$ d\theta = -K \, dA . $$ {#eq:stk-connection-curvature}
 The same holds for each positive orthonormal frame. Near a point, a second frame is $\mathbf{e}_1' = \cos\psi \, \mathbf{e}_1 + \sin\psi \, \mathbf{e}_2$ for a smooth angle $\psi$, and a short computation with $d\mathbf{e}_1 \cdot \mathbf{e}_1 = 0$ gives $\theta' = \theta + d\psi$. So $d\theta' = d\theta$.
 
@@ -20,7 +20,7 @@ The Stokes step of the local Gauss-Bonnet theorem. (a) The geodesic triangle of 
 
 ## The curvature form {#sec:stk-link-g3-global link=G3}
 
-The form $\theta$ depends on the frame, but $d\theta = -K \, dA$ does not, so $K \, dA$ is a $2$-form on all of $S$. It is closed, as each $2$-form on a surface is. On a compact oriented surface the global theorem @thm:ggb-gauss-bonnet gives
+The form $\theta$ depends on the frame, but $d\theta = -K \, dA$ does not, so $K \, dA$ is a $2$-form on all of $S$. It is closed, as each $2$-form on a surface is. On a compact oriented surface @thm:ggb-gauss-bonnet gives
 $$ \int_S K \, dA = 2\pi \chi(S) . $$
 If $S$ has a vector field $X$ with no zero, the frame $\mathbf{e}_1 = X / |X|$ is defined on all of $S$, and so is $\theta$. Then $K \, dA = -d\theta$ is exact, and @prop:stk-exact-zero gives $\chi(S) = 0$. For the sphere, $\chi(S^2) = 2$, so each vector field on $S^2$ has a zero, and $K \, dA$ is the area form, which is not exact. For the torus, $\chi = 0$, and the field $\partial_u$ of the angle chart has no zero.
 

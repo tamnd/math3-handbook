@@ -12,7 +12,7 @@ $$ \int_M d\omega = \int_{\partial M} \omega . $$ {#eq:stk-stokes}
 If $\partial M$ is empty, the right side is $0$.
 :::
 
-The right side is the integral of $\iota^*\omega$ for the inclusion $\iota \colon \partial M \to M$. This is **Stokes's theorem for manifolds**. The proof first treats the half-space, where it is the fundamental theorem of calculus in each variable, and then moves to $M$ by charts and a partition of unity.
+The right side is the integral of $\iota^*\omega$ for the inclusion $\iota \colon \partial M \to M$. This is **Stokes's theorem for manifolds**. The proof first treats the half-space, where it is the fundamental theorem of calculus in each variable (@fig:stk-half-space), and then moves to $M$ by charts and a partition of unity.
 
 ::: figure fig:stk-half-space {fig=g4-stk-half-space width=1.0}
 The proof in the half-space $\mathbb{H}^2 = \{y \ge 0\}$. (a) A form with compact support in the box $[-R, R] \times [0, R]$. The integrals of $\partial_x \omega_1$ along horizontal lines are $0$, since the coefficient vanishes at both ends. (b) Along each vertical line the integral of $\partial_y \omega_2$ is $-\omega_2(x, 0)$, the value at the bottom. (c) What is left is the integral of $\omega$ along the boundary line, run from left to right, which is the boundary orientation of @eq:stk-half-space-boundary for $n = 2$.

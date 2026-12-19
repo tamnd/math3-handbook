@@ -68,7 +68,7 @@ Input: a polynomial vector field $\mathbf{F}$ on $\mathbb{R}^3$; a domain: the u
 
 1. Compute $\operatorname{curl} \mathbf{F}$ and $\operatorname{div} \mathbf{F}$ exactly, as polynomials.
 2. Left side: integrate the pullback of $d\omega$ in a chart that misses a set of measure zero (@lem:stk-null-sets). For the hemisphere and the cylinder, $d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}}$ in the spherical and the cylindrical chart. For the solid torus, $d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol}$ in the chart $(\rho, u, v)$ with the Jacobian $\rho(R + \rho \cos v)$.
-3. Right side: integrate $\omega$ over each boundary component with its boundary orientation: the equator counterclockwise from above; the bottom circle of the cylinder counterclockwise and the top circle clockwise; the flux of $\mathbf{F}$ through the torus with the outward normal.
+3. Right side: integrate $\omega$ over each boundary component with its boundary orientation. The equator runs counterclockwise from above. The bottom circle of the cylinder runs counterclockwise and the top circle clockwise. For the torus, take the flux of $\mathbf{F}$ with the outward normal.
 
 Output: both sides, which agree up to the error of the quadrature.
 :::
