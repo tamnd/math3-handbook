@@ -5,7 +5,7 @@ two segments of length 2.
 (1, -1), counterclockwise, as in the Go type Stadium) at the angle 1.0 to the tangent (apmkit.stadium_bounce). (b)
 The phase cylinder (s, p), p = -cos alpha, with the cells of a grid of 120 by 40 that the same orbit visits in 20000
 bounces (apmkit.stadium_bounce puts each new point back on its arc, against rounding). The program checks that every
-bounce point lies on the boundary to 1e-12 and that the orbit visits more than 97 percent of the cells: no invariant curves fence it in, unlike in the ellipse.
+bounce point lies on the boundary to 1e-12 and that the orbit visits more than 97 per cent of the cells: no invariant curves fence it in, unlike in the ellipse.
 """
 
 import math

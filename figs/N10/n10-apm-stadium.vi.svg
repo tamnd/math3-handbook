@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.31pt" height="119.35pt" viewBox="0 0 376.31 119.35">
 <!-- figure n10-apm-stadium from figs/N10/n10-apm-stadium.py, function stadium; fig:apm-stadium -->
-<metadata id="m3-figure">{"name": "n10-apm-stadium", "source": "figs/N10/n10-apm-stadium.py", "function": "stadium", "labels": ["fig:apm-stadium"], "sha256": "d09366c3461e9611a2662cea763897df499ed0e594cf0880a7144f04d00f1dbe", "alt": "(a) A stadium, a rectangle with half discs on its short sides, crossed by thirty accent chords that go in all directions with no pattern. (b) A rectangle, s from 0 to 10.28 across and p from -1 to 1 up, almost evenly filled with grey cells, with a few small gaps."}</metadata>
+<metadata id="m3-figure">{"name": "n10-apm-stadium", "source": "figs/N10/n10-apm-stadium.py", "function": "stadium", "labels": ["fig:apm-stadium"], "sha256": "c23ebe9e35eb7d3df1209fb583663bc8b6f4e39e3d0b559fa48d54ceea76872e", "alt": "(a) A stadium, a rectangle with half discs on its short sides, crossed by thirty accent chords that go in all directions with no pattern. (b) A rectangle, s from 0 to 10.28 across and p from -1 to 1 up, almost evenly filled with grey cells, with a few small gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

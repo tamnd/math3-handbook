@@ -13,7 +13,7 @@ In the coordinates $(s, p)$ the billiard map is a twist map of the cylinder of c
 :::
 
 ::: proof
-Let $L(s, s') = |\gamma(s') - \gamma(s)|$ for $s < s' < s + \ell$, and $u = (\gamma(s') - \gamma(s))/L$. Then $\partial L/\partial s = -\langle u, \gamma'(s) \rangle = -\cos\alpha = p$. Also $\partial L/\partial s' = \langle u, \gamma'(s') \rangle = \cos\alpha' = -p'$, since the reflection keeps the tangential component of $u$. Thus $p = -\partial_1 h$ and $p' = \partial_2 h$, which is @eq:apm-generating. Differentiating once more gives $\partial_1 \partial_2 L = \sin\alpha \sin\alpha' / L > 0$, so $\partial_1 \partial_2 h < 0$. Part 1 of @thm:apm-generating-function gives the rest.
+Let $L(s, s') = |\gamma(s') - \gamma(s)|$ for $s < s' < s + \ell$, and $u = (\gamma(s') - \gamma(s))/L$. Then $\partial L/\partial s = -\langle u, \gamma'(s) \rangle = -\cos\alpha = p$. Also $\partial L/\partial s' = \langle u, \gamma'(s') \rangle = \cos\alpha' = -p'$, since the reflection keeps the tangential component of $u$. Thus $p = -\partial_1 h$ and $p' = \partial_2 h$, which is @eq:apm-generating. Differentiating once more gives $\partial_1 \partial_2 L = \sin\alpha \sin\alpha' / L > 0$, so $\partial_1 \partial_2 h < 0$. Part 1 of @thm:apm-generating-function gives the rest, since the billiard map is injective: the reversed ball retraces the chord.
 :::
 
 So the measure $ds \, dp = \sin\alpha \, ds \, d\alpha$ is kept. In the round table $p$ is kept too, and each circle $p = c$ is an invariant circle. The orbits of the billiard map are the critical points of the length of closed polygons inscribed in $\Gamma$, by @eq:apm-euler-lagrange. Birkhoff found in this way, for all coprime $p$ and $q$ with $0 < p < q$, at least two orbits of period $q$ that wind $p$ times round the table [@birkhoff1927]. The polygon of the longest perimeter is one of them. We prove the case $q = 2$.
@@ -52,7 +52,7 @@ The phase cylinder of the billiard in $x^2/4 + y^2 = 1$, of length $9.688$, with
 
 ::: algorithm alg:apm-billiard (The billiard map)
 1. input: a convex curve $c(t)$ of period $P$, a parameter $t$ and a unit velocity $v$ into the table
-2. find the first $j$ with $c(t + jP/64)$ on the right of the ray from $c(t)$ along $v$, scanning $j = 1, \dots, 63$
+2. find the first $j$ with $c(t + jP/64)$ on or left of the ray from $c(t)$ along $v$, scanning $j = 1, \dots, 63$
 3. bisect between the last two scanned parameters down to the last bit, giving $t'$
 4. reflect: $v' \leftarrow 2\langle v, \tau \rangle \tau - v$ with $\tau$ the unit tangent at $t'$
 5. output $t'$ modulo $P$ and $v'$
@@ -63,7 +63,7 @@ The function `Bounce` follows the algorithm for any `Curve`, such as `Ellipse` a
 ```go file=examples/N10/symplectic/symplectic.go region=billiard
 x0, y0 := c.Point(t)
 P := c.Period()
-// side(s) > 0 while c(t+s) lies to the left of the ray, < 0 after it
+// side(s) > 0 while c(t+s) lies to the right of the ray, <= 0 after it
 side := func(s float64) float64 {
     x, y := c.Point(t + s)
     return ((x-x0)*vy - (y-y0)*vx) / s
@@ -103,7 +103,7 @@ For the orbit of @fig:apm-ellipse (a), $J = -0.439989324241$, and over $1000$ bo
 The boundary of the stadium is $C^1$ but not $C^2$, and its curvature is $0$ on the segments, so @def:apm-billiard does not cover it. Bounce works all the same. Bunimovich proved that the billiard map of the stadium is ergodic for the measure $ds \, dp$ [@bunimovich1979]: almost every orbit is spread over the whole phase cylinder, as in @fig:apm-stadium. Two orbits that start $10^{-10}$ apart separate by $1.81 \times 10^{-6}$, $0.125$, $1.71$ and $2.82$ after $10$, $20$, $30$ and $40$ bounces. Tabachnikov's book is a guide to billiards [@tabachnikov2005].
 
 ::: figure fig:apm-stadium {fig=n10-apm-stadium panels=2 width=1.0}
-The stadium: two half circles of radius $1$ joined by segments of length $2$. (a) The first $30$ chords of an orbit from $s = 0.5$ at the angle $1.0$. (b) The cells of a grid of $120$ by $40$ on the phase cylinder that the same orbit visits in $20000$ bounces: more than $97$ percent of them.
+The stadium: two half circles of radius $1$ joined by segments of length $2$. (a) The first $30$ chords of an orbit from $s = 0.5$ at the angle $1.0$. (b) The cells of a grid of $120$ by $40$ on the phase cylinder that the same orbit visits in $20000$ bounces: more than $97$ per cent of them.
 :::
 
 ::: check chk:apm-billiards

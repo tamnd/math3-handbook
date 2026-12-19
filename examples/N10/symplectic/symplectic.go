@@ -81,42 +81,42 @@ func Orbit(K, theta, r float64, n int) ([][2]float64, Mat) {
 }
 
 // PeriodicOrbit returns the angles theta_0, ..., theta_{q-1} of a periodic
-// orbit of the standard map with rotation number p/q: the angles of the lift
-// satisfy theta_{k+1} - 2 theta_k + theta_{k-1} = K sin theta_k with
-// theta_{k+q} = theta_k + 2 pi p. Newton's method starts from the angles
-// c + 2 pi p k/q; c = 0 and c = pi give the two orbits of Birkhoff. The
-// radii are r_k = theta_k - theta_{k-1}.
+// orbit of the standard map with rotation number p/q, reduced to [0, 2 pi):
+// the angles of the lift satisfy theta_{k+1} - 2 theta_k + theta_{k-1} =
+// K sin theta_k with theta_{k+q} = theta_k + 2 pi p. Newton's method starts
+// from the angles c + 2 pi p k/q; c = 0 and c = pi give the two orbits of
+// Birkhoff. It works with the offsets from these angles, which stay small,
+// so that the large angles of the lift do not cost precision. The radii are
+// r_k = theta_k - theta_{k-1} modulo 2 pi.
 func PeriodicOrbit(K float64, p, q int, c float64) ([]float64, error) {
-	th := make([]float64, q)
-	for k := range th {
-		th[k] = c + twoPi*float64(p*k)/float64(q)
+	base := make([]float64, q) // c + 2 pi p k/q, reduced modulo 2 pi
+	for k := range base {
+		base[k] = Mod2Pi(c + twoPi*float64((p*k)%q)/float64(q))
 	}
-	shift := twoPi * float64(p)
+	phi := make([]float64, q) // the offsets; their second differences are exact
 	e := make([]float64, q)
-	for it := 0; it < 60; it++ {
+	extra := 0
+	for it := 0; it < 80; it++ {
 		emax := 0.0
-		for k := range th {
-			next, prev := 0.0, 0.0
-			if k+1 < q {
-				next = th[k+1]
-			} else {
-				next = th[0] + shift
-			}
-			if k > 0 {
-				prev = th[k-1]
-			} else {
-				prev = th[q-1] - shift
-			}
-			e[k] = next - 2*th[k] + prev - K*math.Sin(th[k])
+		for k := range phi {
+			next, prev := phi[(k+1)%q], phi[(k+q-1)%q]
+			e[k] = next - 2*phi[k] + prev - K*math.Sin(base[k]+phi[k])
 			emax = math.Max(emax, math.Abs(e[k]))
 		}
 		if emax < 1e-12 {
-			return th, nil
+			extra++ // a few more steps take the error down to rounding
+			if extra > 3 {
+				th := make([]float64, q)
+				for k := range th {
+					th[k] = Mod2Pi(base[k] + phi[k])
+				}
+				return th, nil
+			}
 		}
 		a := make([][]float64, q)
 		for k := range a {
 			a[k] = make([]float64, q)
-			a[k][k] = -2 - K*math.Cos(th[k])
+			a[k][k] = -2 - K*math.Cos(base[k]+phi[k])
 			a[k][(k+1)%q]++
 			a[k][(k+q-1)%q]++
 		}
@@ -124,8 +124,8 @@ func PeriodicOrbit(K float64, p, q int, c float64) ([]float64, error) {
 		if err != nil {
 			return nil, err
 		}
-		for k := range th {
-			th[k] -= d[k]
+		for k := range phi {
+			phi[k] -= d[k]
 		}
 	}
 	return nil, fmt.Errorf("no periodic orbit of type %d/%d found at K = %g", p, q, K)
@@ -297,7 +297,7 @@ func Bounce(c Curve, t, vx, vy float64) (float64, float64, float64) {
 	// region billiard
 	x0, y0 := c.Point(t)
 	P := c.Period()
-	// side(s) > 0 while c(t+s) lies to the left of the ray, < 0 after it
+	// side(s) > 0 while c(t+s) lies to the right of the ray, <= 0 after it
 	side := func(s float64) float64 {
 		x, y := c.Point(t + s)
 		return ((x-x0)*vy - (y-y0)*vx) / s

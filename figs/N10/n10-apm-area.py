@@ -42,10 +42,11 @@ for imgs, rad in ((A, 0.4), (B, 0.3)):
         assert abs(shoelace(P) / (math.pi * rad ** 2) - 1) < 1e-3
 span = np.max(np.linalg.norm(B[3][:, None, :] - B[3][None, ::7, :], axis=2))
 assert span > 3 * 0.6
+assert B[3][:, 0].max() < 5.4 and B[3][:, 1].max() < 2.3  # the needle stays inside the axes of (b)
 
 ALT = ("Two panels of the (theta, r) plane. (a) A disc left of the point (pi, 0) and five images that turn "
        "clockwise about it, round to below it, each sheared a little more, all with the same area. (b) A small disc near the origin "
-       "and three images that stretch along a rising line into a long thin needle, again of the same area.")
+       "and three images that stretch along a rising curve into a long thin needle, again of the same area.")
 
 
 def draw(c, imgs, fixed):
@@ -64,8 +65,8 @@ def area(a, b):
            origin=(0.9, -1.9), zero="", over=0.15)
     draw(a, A, (math.pi, 0))
     a.label((math.pi, 0), r"(\pi, 0)", pos="above", size="footnotesize")
-    b.view(-0.3, 4.3, -0.4, 2.6)
-    b.axes(-0.2, 4.0, -0.2, 2.4, xticks=[1, 2, 3], yticks=[1, 2], xlabel=r"\theta", ylabel="r", zero="",
+    b.view(-0.3, 5.8, -0.4, 2.6)
+    b.axes(-0.2, 5.5, -0.2, 2.4, xticks=[1, 2, 3, 4, 5], yticks=[1, 2], xlabel=r"\theta", ylabel="r", zero="",
            over=0.15)
     draw(b, B, (0, 0))
     halo_ticks(a, b)

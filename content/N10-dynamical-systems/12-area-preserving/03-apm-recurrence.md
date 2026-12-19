@@ -2,7 +2,7 @@
 title: Recurrence
 ---
 
-In @fig:apm-area the disc of panel (a) turns about $(\pi, 0)$ and comes back close to where it started, while the disc of panel (b) is drawn out along the line through $(0, 0)$. On the torus the needle of panel (b) also returns, since it keeps its area and the torus has a finite area. Poincaré turned this into a theorem.
+In @fig:apm-area the disc of panel (a) turns about $(\pi, 0)$ and comes back close to where it started, while the disc of panel (b) is drawn out along a curve through $(0, 0)$. On the torus the needle of panel (b) also returns, since it keeps its area and the torus has a finite area. Poincaré turned this into a theorem.
 
 ::: theorem thm:apm-recurrence (Poincaré's recurrence theorem)
 Let $f \colon W \to \mathbb{R}^2$ keep area, let $D \subseteq W$ be compact and Jordan measurable with $f(D) \subseteq D$, and let $U \subseteq D$ be compact and Jordan measurable with $v(U) > 0$.
@@ -31,7 +31,7 @@ Let $D = B \cup f(B) \cup \dots \cup f^N(B)$, a compact Jordan measurable subset
 The same argument rules out attracting periodic orbits, by applying it to $f^n$. So a phase portrait of an area-preserving map has no sinks. Its orbits either stay on invariant curves, as in the loops of @fig:apm-opening, or wander and return, as in the sea.
 
 ::: remark rem:apm-elliptic-stability (Stability of elliptic points)
-A fixed point $\mathbf{p}$ is stable if every neighbourhood of $\mathbf{p}$ contains a smaller one whose points stay in the first for ever. Near an elliptic point the derivative turns points by the angle $\beta$ of @prop:apm-trace, and the linear terms say nothing more. Stability holds if arbitrarily small invariant closed curves surround $\mathbf{p}$. Each such curve bounds a disc that $f$ maps onto itself, so orbits that start inside stay inside. Moser proved that such curves exist if $f$ is smooth enough and $e^{i\beta}$ is not a root of unity of order $3$ or $4$ [@moser1973]. He also needs a coefficient of the Taylor series of $f$, its twist, to be nonzero. This is a case of @thm:apm-kam. The loops about $(\pi, 0)$ in @fig:apm-opening are such curves.
+A fixed point $\mathbf{p}$ is stable if every neighbourhood of $\mathbf{p}$ contains a smaller one whose points stay in the first for ever. Near an elliptic point the derivative turns points by the angle $\beta$ of @prop:apm-trace, and the linear terms say nothing more. Stability holds if arbitrarily small invariant closed curves surround $\mathbf{p}$. Each such curve bounds a disc that $f$ maps onto itself, so orbits that start inside stay inside. Moser proved that such curves exist if $f$ is smooth enough and $e^{i\beta}$ is not a root of unity of order $3$ or $4$ [@moser1973]. He also needs a coefficient of the Taylor series of $f$, its twist, to be nonzero. It is proved like @thm:apm-kam. The loops about $(\pi, 0)$ in @fig:apm-opening are such curves.
 :::
 
 ::: check chk:apm-recurrence

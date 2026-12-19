@@ -53,7 +53,7 @@ func TestPeriodicOrbit(t *testing.T) {
 		t.Fatal(err)
 	}
 	// it is a true orbit of the map
-	r := th[0] - (th[2] - 2*math.Pi)
+	r := Mod2Pi(th[0] - th[2])
 	x, y := th[0], r
 	for k := 0; k < 3; k++ {
 		x, y = Standard(K, x, y)
@@ -192,7 +192,7 @@ func TestReport(t *testing.T) {
 		}
 		t.Logf("K=0.8 1/3 orbit from c=%.4f: residue %.4f, minimum of W: %v", c, Residue(0.8, th), IsMinimum(0.8, th))
 	}
-	for _, K := range []float64{0.9, 0.95, 0.9716, 1.0} {
+	for _, K := range []float64{0.93, 0.95, 0.9716, 1.0} {
 		fib := []int{1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377}
 		for i := 2; i < len(fib); i++ {
 			p, q := fib[i-1], fib[i]

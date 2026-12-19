@@ -34,7 +34,7 @@ these read $r = -\partial_1 h(\theta, \theta')$ and $r' = \partial_2 h(\theta, \
 Let $h$ be of class $C^2$ on an open set of pairs $(x, x')$ with $\partial_1 \partial_2 h < 0$. Suppose that $F(x, y) = (x', y')$ is defined by
 $$ y = -\partial_1 h(x, x') , \qquad y' = \partial_2 h(x, x') . $$ {#eq:apm-generating}
 
-1. $F$ keeps area and $\partial x'/\partial y = -1/\partial_1\partial_2 h > 0$.
+1. $\det DF = 1$, so $F$ keeps area where it is injective, and $\partial x'/\partial y = -1/\partial_1\partial_2 h > 0$.
 2. A sequence $(x_k, y_k)$ with $y_k = -\partial_1 h(x_k, x_{k+1})$ for all $k$ is an orbit of $F$ if and only if
 $$ \partial_2 h(x_{k-1}, x_k) + \partial_1 h(x_k, x_{k+1}) = 0 \quad \text{for every } k . $$ {#eq:apm-euler-lagrange}
 :::

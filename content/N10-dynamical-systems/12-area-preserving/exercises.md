@@ -33,7 +33,7 @@ Let $\varphi_t$ be the flow of the pendulum $\theta' = v$, $v' = -\sin\theta$.
 :::
 
 ::: exercise exr:apm-flip {level=2}
-Let $K > 0$. Show that $T_K$ has an orbit of period $2$ with the angles $\pi + u$ and $\pi - u$, $u \in (0, \pi)$, exactly when $K > 4$, and that then $4u = K\sin u$. Compare with @exr:apm-pi-type.
+Let $K > 0$. Show that the lift of $T_K$ has an orbit of type $0/2$ with the angles $\theta_k = \pi + (-1)^k u$, $u \in (0, \pi)$, exactly when $K > 4$, and that then $4u = K\sin u$. Compare with @exr:apm-pi-type.
 :::
 
 ::: exercise exr:apm-joachimsthal {level=2}
@@ -53,7 +53,7 @@ Write the billiard map of the ellipse $x_1^2/4 + x_2^2 = 1$ as in @alg:apm-billi
 :::
 
 ::: exercise exr:apm-lean {level=2 lean=true}
-Prove in Lean that the Jacobian matrix `!![1 + K * Real.cos θ, 1; K * Real.cos θ, 1]` of the standard map has determinant $1$, with `Matrix.det_fin_two` and `ring`.
+Prove in Lean that the Jacobian matrix `!![1 + K * Real.cos θ, 1; K * Real.cos θ, 1]` of the standard map has determinant $1$, with `Matrix.det_fin_two_of` and `ring`.
 :::
 
 ::: exercise exr:apm-eigenvalues-proof {level=3}
