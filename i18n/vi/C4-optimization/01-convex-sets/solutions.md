@@ -83,7 +83,7 @@ reviewed_by: ""
 ::: solution exr:cvxs-psd-not-polyhedral
 1. Các trị riêng của ma trận có tổng $a + c$ và tích $ac - b^2$. Cả hai $\ge 0$ khi và chỉ khi cả hai trị riêng $\ge 0$. Nếu $ac \ge b^2$, thì $a$ và $c$ không trái dấu, nên $a + c \ge 0$ khi và chỉ khi $a, c \ge 0$. Với mỗi $v$ tập $\{ M : v^{\mathsf T} M v \ge 0 \}$ là một nửa không gian đóng qua 0 trong $\mathbb{R}^3$, vì $v^{\mathsf T} M v = a v_1^2 + 2 b v_1 v_2 + c v_2^2$ tuyến tính theo $(a, b, c)$. $\mathbb{S}^2_+$ là giao của các nửa không gian này, nên nó là một nón lồi đóng.
 2. Trên mặt phẳng, $a = 1 + u$ và $c = 1 - u$ với một số $u$, và $ac - b^2 = 1 - u^2 - b^2$. Vậy điều kiện $ac \ge b^2$ là $u^2 + b^2 \le 1$, và nó cho $|u| \le 1$, nên $a, c \ge 0$. Ánh xạ $(u, b) \mapsto (1 + u, b, 1 - u)$ là afin và đơn ánh.
-3. Nếu $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$, lát cắt là tập đa diện $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$, có hữu hạn điểm cực biên theo @prop:cvxs-extreme-active. Nhưng một ánh xạ afin đơn ánh biến điểm cực biên thành điểm cực biên, và mỗi điểm của đường tròn $u^2 + b^2 = 1$ là một điểm cực biên của hình tròn, do tính lồi chặt của chuẩn Euclid. Vậy lát cắt có vô hạn điểm cực biên, mâu thuẫn.
+3. Nếu $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$, lát cắt là tập đa diện $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$, có hữu hạn điểm cực biên theo @prop:cvxs-extreme-active. Nhưng một ánh xạ afin đơn ánh biến điểm cực biên thành điểm cực biên, và mỗi điểm của đường tròn $u^2 + b^2 = 1$ là một điểm cực biên của hình tròn, do tính lồi ngặt của chuẩn Euclid. Vậy lát cắt có vô hạn điểm cực biên, mâu thuẫn.
 :::
 
 ::: solution exr:cvxs-caratheodory-boundary

@@ -56,7 +56,7 @@ Nếu mọi ràng buộc đều là phương trình, hoặc nếu $\lambda^*_i >
 $$ \mathcal{C} = \{ d : \langle \nabla g_i(x^*), d \rangle = 0 \text{ với } i \in \mathcal{A}(x^*) , \ \langle \nabla h_j(x^*), d \rangle = 0 \text{ với mọi } j \} . $$
 Cho các cột của một ma trận $Z$ cỡ $n \times k$ là một cơ sở của $\mathcal{C}$. Mỗi $d \in \mathcal{C}$ là $Z u$ với một $u \in \mathbb{R}^k$ duy nhất, và $d^{\mathsf T} H d = u^{\mathsf T} (Z^{\mathsf T} H Z) u$. Vậy phép thử của @thm:kkt-second-order là một phép thử trên *ma trận Hesse rút gọn* $Z^{\mathsf T} H Z$. Phần 2 đòi hỏi nó xác định dương, và phần 1 đòi hỏi nó nửa xác định dương. Một cơ sở khác cho $Z' = Z B$ với $B$ khả nghịch và ma trận $B^{\mathsf T} (Z^{\mathsf T} H Z) B$. Theo luật quán tính Sylvester (@thm:form-sylvester), ma trận này có cùng số trị riêng dương, âm và bằng không. Vậy phép thử không phụ thuộc vào cơ sở. Nhiều sách kiểm tra cùng điều này bằng dấu của các định thức con của một ma trận Hesse viền.
 
-Nếu một $\lambda^*_i$ tích cực nào đó bằng không, nón tới hạn là một nón đa diện nhưng không là một không gian con. Kiểm tra một dạng toàn phương trên một nón khó hơn: nói chung việc này cần kiểm tra từng mặt, và với $n$ lớn đây là một bài toán khó.
+Nếu nhân tử $\lambda^*_i$ của một ràng buộc tích cực nào đó bằng không, nón tới hạn là một nón đa diện nhưng không là một không gian con. Kiểm tra một dạng toàn phương trên một nón khó hơn: nói chung việc này cần kiểm tra từng mặt, và với $n$ lớn đây là một bài toán khó.
 
 ::: check chk:kkt-second-order
 Trong @ex:kkt-saddle-minimizer, thay ràng buộc bằng $x^2 - c y = 0$ với $c > 0$. Tìm $\nu^*$ và ma trận Hesse rút gọn tại $(0, 0)$. Với $c$ nào thì gốc tọa độ là một điểm cực tiểu địa phương chặt?

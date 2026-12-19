@@ -26,7 +26,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$.
 
 Ma trận Hesse là đối xứng, nên theo định lý phổ (@thm:spectral-real) nó có một cơ sở trực chuẩn gồm các vectơ riêng $q_1, \dots, q_n$ với các trị riêng thực $\lambda_1 \le \dots \le \lambda_n$. Trong cơ sở này, $d^{\mathsf T} \nabla^2 f(x^*) d = \sum_k \lambda_k c_k^2$ với $d = \sum_k c_k q_k$. Vậy ma trận Hesse là nửa xác định dương khi và chỉ khi $\lambda_1 \ge 0$, và là xác định dương khi và chỉ khi $\lambda_1 > 0$. Nếu $\lambda_1 < 0 < \lambda_n$, thì $f$ giảm từ $x^*$ theo $q_1$ và tăng theo $q_n$, và $x^*$ là một điểm yên ngựa.
 
-Hai điều kiện để lại một khoảng trống: một ma trận Hesse nửa xác định dương nhưng suy biến. Ở đó phép thử không cho kết luận. Tại $x = 0$, các hàm $x^4$, $-x^4$ và $x^3$ đều có $f' = 0$ và $f'' = 0$. Hàm thứ nhất có một cực tiểu chặt, hàm thứ hai một cực đại chặt, và hàm thứ ba không có cả hai. Các đạo hàm bậc cao hơn hoặc một lập luận trực tiếp phải quyết định.
+Hai điều kiện để lại một khoảng trống: một ma trận Hesse nửa xác định dương nhưng suy biến. Ở đó phép thử không cho kết luận. Tại $x = 0$, các hàm $x^4$, $-x^4$ và $x^3$ đều có $f' = 0$ và $f'' = 0$. Hàm thứ nhất có một cực tiểu chặt, hàm thứ hai một cực đại chặt, và hàm thứ ba không có cực trị nào. Các đạo hàm bậc cao hơn hoặc một lập luận trực tiếp phải quyết định.
 
 ::: example ex:kkt-quadratic (Một hàm bậc hai)
 Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng. Khi đó $\nabla f(x) = Ax - b$ và $\nabla^2 f = A$. Nếu $A$ xác định dương, điểm tới hạn duy nhất $x^* = A^{-1} b$ là điểm cực tiểu toàn cục, vì $f$ lồi ngặt. Nếu $A$ có một trị riêng âm $\lambda$ với vectơ riêng $q$, thì $f(tq) = \frac12 \lambda t^2 - t \, b^{\mathsf T} q \to -\infty$, nên $p^* = -\infty$. Nếu $A$ nửa xác định dương và suy biến, một điểm cực tiểu tồn tại khi và chỉ khi $b$ nằm trong không gian cột của $A$.
@@ -36,7 +36,7 @@ Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng
 
 Hàm
 $$ f(x, y) = (1 - x)^2 + 100 (y - x^2)^2 $$ {#eq:kkt-rosenbrock}
-của H. Rosenbrock [@rosenbrock1960] là một phép thử chuẩn cho các phương pháp của Chương 6 đến Chương 8. Gradient của nó là
+của H. Rosenbrock [@rosenbrock1960] là một bài toán thử chuẩn cho các phương pháp của Chương 6 đến Chương 8. Gradient của nó là
 $$ \nabla f(x, y) = \big( -2(1 - x) - 400 x (y - x^2) , \ 200 (y - x^2) \big) . $$
 Tọa độ thứ hai chỉ bằng không trên parabol $y = x^2$, và ở đó tọa độ thứ nhất là $-2(1 - x)$. Vậy $(1, 1)$ là điểm tới hạn duy nhất. Nó là điểm cực tiểu toàn cục, vì $f \ge 0 = f(1, 1)$. Ma trận Hesse tại đó có các hàng $(802, -400)$ và $(-400, 200)$, với các trị riêng xấp xỉ $1001.6$ và $0.3994$. Cả hai đều dương, như phần 2 của @prop:kkt-second-order-unconstrained cần, nhưng tỉ số của chúng xấp xỉ $2508$.
 

@@ -24,7 +24,7 @@ Với một hàm mục tiêu bậc hai lồi và các ràng buộc tuyến tính
 5. trả về "không có điểm KKT"
 :::
 
-Ở đây bài toán là "cực tiểu hóa $\frac12 x^{\mathsf T} Q x + c^{\mathsf T} x$ với ràng buộc $a_i^{\mathsf T} x \le b_i$ và $Ex = d$", với $Q$ nửa xác định dương, và $\lambda_i = 0$ với $i \notin W$. Điểm được trả về thỏa mãn @eq:kkt-conditions, nên nó là một điểm cực tiểu. Hàm `ActiveSet` chạy vòng lặp, và `solveKKT` giải bước 2 bằng phép khử Gauss có chọn phần tử trụ. Với $m$ bất đẳng thức có $2^m$ tập con, nên phương pháp chỉ phù hợp với các bài toán nhỏ. Thay vào đó, phương pháp đơn hình của Chương 5 đi từ một tập tích cực sang một tập kề nó. Phép thử `TestActiveSetCorner` tìm ra $(1, 0)$ và các nhân tử $(0, 3, 2)$.
+Ở đây bài toán là "cực tiểu hóa $\frac12 x^{\mathsf T} Q x + c^{\mathsf T} x$ với ràng buộc $a_i^{\mathsf T} x \le b_i$ và $Ex = d$", với $Q$ nửa xác định dương, và $\lambda_i = 0$ với $i \notin W$. Điểm được trả về thỏa mãn @eq:kkt-conditions, nên nó là một điểm cực tiểu. Hàm `ActiveSet` chạy vòng lặp, và `solveKKT` giải bước 2 bằng phép khử Gauss có chọn phần tử trụ. Với $m$ bất đẳng thức có $2^m$ tập con, nên phương pháp chỉ phù hợp với các bài toán nhỏ. Thay vào đó, phương pháp đơn hình của Chương 5 đi từ một tập tích cực sang một tập kề nó. Phép kiểm thử `TestActiveSetCorner` tìm ra $(1, 0)$ và các nhân tử $(0, 3, 2)$.
 
 Bây giờ cho $Q$ xác định dương, cho các hàng của $E$ độc lập tuyến tính, và cho bài toán chấp nhận được. Với các ràng buộc tuyến tính, $\mathcal{F}(x) = T_S(x)$, vì $x + td \in S$ với $d \in \mathcal{F}(x)$ và $t \ge 0$ nhỏ. Vậy các bước 1 đến 3 của chứng minh @thm:kkt-licq cho các nhân tử tại điểm cực tiểu. Chiếu phương trình dừng lên phần bù trực giao của các hàng của $E$, và áp dụng @lem:cvxs-caratheodory-cone. Điều này cho các nhân tử có tập $W$ các $\lambda_i$ dương làm cho các hàng $a_i$, $i \in W$, và các hàng của $E$ độc lập. Với $W$ này, hệ của bước 2 không suy biến, nên phương pháp trả về một điểm. Với $Q$ suy biến, phương pháp có thể thất bại: với bài toán "cực tiểu hóa $x_1$ với ràng buộc $-x_1 \le 0$" trong $\mathbb{R}^2$, cả hai hệ đều suy biến.
 
@@ -74,7 +74,7 @@ for _, v := range grad {
 }
 ```
 
-Phép thử `TestCheckDisc` cực tiểu hóa $x + y$ trên hình tròn đơn vị. Tại $-(1, 1)/\sqrt2$ với $\lambda = 1/\sqrt2$, mọi phần dư đều nhỏ hơn $10^{-15}$. Tại điểm cực đại $(1, 1)/\sqrt2$, điều kiện dừng cần $\lambda = -1/\sqrt2$, và phần dư về dấu $0.707$ bác bỏ điểm này.
+Phép kiểm thử `TestCheckDisc` cực tiểu hóa $x + y$ trên hình tròn đơn vị. Tại $-(1, 1)/\sqrt2$ với $\lambda = 1/\sqrt2$, mọi phần dư đều nhỏ hơn $10^{-15}$. Tại điểm cực đại $(1, 1)/\sqrt2$, điều kiện dừng cần $\lambda = -1/\sqrt2$, và phần dư về dấu $0.707$ bác bỏ điểm này.
 
 ## Danh mục đầu tư của Markowitz
 
@@ -95,7 +95,7 @@ Công thức có thể viết thành $\sigma^2 - \frac{A}{D} (r - \frac{B}{A})^2
 
 Lấy ba tài sản với các lợi suất kỳ vọng $\mu = (0.06, 0.10, 0.14)$, các rủi ro $0.2$, $0.3$ và $0.4$, và ma trận hiệp phương sai với các hàng $(0.04, 0.006, 0)$, $(0.006, 0.09, 0.018)$ và $(0, 0.018, 0.16)$. Khi đó $A \approx 37.50$, $B \approx 3.012$, $C \approx 0.2775$ và $D \approx 1.332$. Danh mục có rủi ro nhỏ nhất có $r \approx 0.0803$, $\sigma \approx 0.163$ và $w \approx (0.633, 0.226, 0.141)$. Rủi ro của nó nhỏ hơn rủi ro của từng tài sản riêng lẻ, vì các tài sản bù trừ nhau một phần. Với $r = 0.10$, $w \approx (0.336, 0.328, 0.336)$ và $\sigma \approx 0.194$.
 
-Các trọng số là affine theo $r$. Trọng số $w_3$ âm với $r < 0.0661$ và $w_1$ âm với $r > 0.1223$. Với các ràng buộc dấu $w \ge 0$, công thức vẫn cho điểm cực tiểu với $0.0661 \le r \le 0.1223$: đó là một điểm KKT với mọi $\lambda_i = 0$. Với $0.06 < r < 0.0661$ và với $0.1223 < r < 0.14$, một ràng buộc dấu là tích cực, và điểm cực tiểu chỉ dùng hai tài sản. Tại $r = 0.06$ và $r = 0.14$, nó chỉ giữ một tài sản. Các lợi suất $r < 0.06$ và $r > 0.14$ không chấp nhận được. Hàm `Portfolio` giải cả hai phiên bản bằng `ActiveSet`, và @fig:kkt-markowitz cho thấy hai biên.
+Các trọng số là afin theo $r$. Trọng số $w_3$ âm với $r < 0.0661$ và $w_1$ âm với $r > 0.1223$. Với các ràng buộc dấu $w \ge 0$, công thức vẫn cho điểm cực tiểu với $0.0661 \le r \le 0.1223$: đó là một điểm KKT với mọi $\lambda_i = 0$. Với $0.06 < r < 0.0661$ và với $0.1223 < r < 0.14$, một ràng buộc dấu là tích cực, và điểm cực tiểu chỉ dùng hai tài sản. Tại $r = 0.06$ và $r = 0.14$, nó chỉ giữ một tài sản. Các lợi suất $r < 0.06$ và $r > 0.14$ không chấp nhận được. Hàm `Portfolio` giải cả hai phiên bản bằng `ActiveSet`, và @fig:kkt-markowitz cho thấy hai biên.
 
 ::: figure fig:kkt-markowitz {fig=c4-kkt-markowitz width=0.8}
 Các danh mục có rủi ro nhỏ nhất của ba tài sản, trong mặt phẳng của rủi ro $\sigma$ và lợi suất $r$. Đường mảnh là hypebol khi được phép bán khống. Đường đậm là biên với $w \ge 0$, từ tài sản 1 tại $(0.2, 0.06)$ đến tài sản 3 tại $(0.4, 0.14)$. Nó đi theo hypebol giữa hai đường nét đứt tại $r = 0.0661$ và $r = 0.1223$.
@@ -103,7 +103,7 @@ Các danh mục có rủi ro nhỏ nhất của ba tài sản, trong mặt phẳ
 
 ## Rót nước
 
-Một máy phát truyền qua $n$ kênh với các mức nhiễu $\alpha_i > 0$ và có tổng công suất $P > 0$. Công suất $p_i$ trong kênh $i$ cho tốc độ truyền $\log(1 + p_i/\alpha_i)$. Để tìm cách chia tốt nhất, cực tiểu hóa $-\sum_i \log(\alpha_i + p_i)$ với ràng buộc $p_i \ge 0$ và $\sum_i p_i = P$. Hàm này khác đối của tổng tốc độ truyền một hằng số.
+Một máy phát truyền qua $n$ kênh với các mức nhiễu $\alpha_i > 0$ và có tổng công suất $P > 0$. Công suất $p_i$ trong kênh $i$ cho tốc độ truyền $\log(1 + p_i/\alpha_i)$. Để tìm cách chia tốt nhất, cực tiểu hóa $-\sum_i \log(\alpha_i + p_i)$ với ràng buộc $p_i \ge 0$ và $\sum_i p_i = P$. Hàm này chỉ sai khác số đối của tổng tốc độ truyền một hằng số.
 
 ::: proposition prop:kkt-water-filling (Rót nước)
 Có đúng một số $\nu$ với $\sum_i \max(\nu - \alpha_i, 0) = P$, và điểm cực tiểu duy nhất là
@@ -114,7 +114,7 @@ $$ p_i = \max(\nu - \alpha_i, 0) \qquad (i = 1, \dots, n) . $$ {#eq:kkt-water-fi
 Hàm $\varphi(\nu) = \sum_i \max(\nu - \alpha_i, 0)$ liên tục và không giảm, bằng $0$ với $\nu \le \min \alpha_i$, và tăng thực sự sau đó, với giới hạn $+\infty$. Vậy $\varphi(\nu) = P$ có một nghiệm. Viết nhân tử của đẳng thức là $\eta = 1/\nu$ và nhân tử của $-p_i \le 0$ là $\lambda_i$. Điều kiện dừng là $-1/(\alpha_i + p_i) - \lambda_i + \eta = 0$. Lấy $p$ từ @eq:kkt-water-filling. Nếu $p_i > 0$, đặt $\lambda_i = 0$, và điều kiện dừng đúng vì $\alpha_i + p_i = \nu$. Nếu $p_i = 0$, thì $\alpha_i \ge \nu$, và $\lambda_i = 1/\nu - 1/\alpha_i \ge 0$. Vậy $p$ là một điểm KKT, và là một điểm cực tiểu. Hàm mục tiêu lồi ngặt, nên đó là điểm cực tiểu duy nhất.
 :::
 
-Hình ảnh cho phương pháp tên gọi của nó, **rót nước**. Vẽ kênh $i$ như một bình có đáy ở độ cao $\alpha_i$ và rót lượng nước $P$ vào mọi bình cùng lúc. Nước dừng ở mức $\nu$, và độ sâu trên đáy $i$ là $p_i$, như trong @fig:kkt-water-filling. Các kênh nhiễu có đáy cao hơn mức nước không nhận được gì. Với các đáy $1, 2, 4$ và $P = 3$, mức nước là $\nu = 3$ và các công suất là $(2, 1, 0)$. Kênh thứ ba bị tắt, với $\lambda_3 = \frac13 - \frac14 = \frac1{12}$.
+Hình ảnh cho phương pháp tên gọi của nó, **rót nước**. Vẽ kênh $i$ như một bình có đáy ở độ cao $\alpha_i$ và rót lượng nước $P$ vào mọi bình cùng lúc. Nước dừng ở mức $\nu$, và độ sâu trên đáy $i$ là $p_i$, như trong @fig:kkt-water-filling. Những kênh nhiễu nhiều, có đáy cao hơn mức nước, không nhận được gì. Với các đáy $1, 2, 4$ và $P = 3$, mức nước là $\nu = 3$ và các công suất là $(2, 1, 0)$. Kênh thứ ba bị tắt, với $\lambda_3 = \frac13 - \frac14 = \frac1{12}$.
 
 ::: figure fig:kkt-water-filling {fig=c4-kkt-water-filling width=0.7}
 Rót nước với các đáy $\alpha = (1, 2, 4)$ và tổng công suất $3$. Nước, được tô màu, dừng ở mức $\nu = 3$, với các độ sâu $2$ và $1$ trên hai đáy đầu. Đáy thứ ba nằm cao hơn mức nước và không nhận công suất nào.
@@ -127,7 +127,7 @@ Rót nước với các đáy $\alpha = (1, 2, 4)$ và tổng công suất $3$. 
 4. $\nu \leftarrow (\ell + u)/2$; trả về $\nu$ và $p_i = \max(\nu - \alpha_i, 0)$
 :::
 
-Tại $\ell$, lượng nước là $0 < P$, và tại $u$ nó ít nhất bằng $P$, nên mức nước luôn nằm trong $[\ell, u]$. Mỗi bước chia đôi khoảng, nên phương pháp chia đôi cần khoảng $\log_2((\max \alpha_i - \min \alpha_i + P)/\text{dung sai})$ bước. Phép thử `TestWaterFill` kiểm tra ví dụ ở trên đến $10^{-12}$. Như với @prop:cvxs-simplex-projection, việc sắp xếp các $\alpha_i$ cho mức nước chính xác trong $O(n \log n)$ phép toán.
+Tại $\ell$, lượng nước là $0 < P$, và tại $u$ nó ít nhất bằng $P$, nên mức nước luôn nằm trong $[\ell, u]$. Mỗi bước chia đôi khoảng, nên phương pháp chia đôi cần khoảng $\log_2((\max \alpha_i - \min \alpha_i + P)/\text{dung sai})$ bước. Phép kiểm thử `TestWaterFill` kiểm tra ví dụ ở trên đến $10^{-12}$. Như với @prop:cvxs-simplex-projection, việc sắp xếp các $\alpha_i$ cho mức nước chính xác trong $O(n \log n)$ phép toán.
 
 ```go file=examples/C4/kkt/kkt.go region=water-filling
 filled := func(level float64) float64 { // the water above the floors at this level

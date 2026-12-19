@@ -36,10 +36,10 @@ Trường hợp 2 là @prop:ext-coercive-min của N2 khi có ràng buộc. Tron
 ## Bài toán lồi
 
 ::: definition def:kkt-convex-problem (Bài toán tối ưu lồi)
-Bài toán @eq:kkt-problem là một **bài toán tối ưu lồi**, hay một **quy hoạch lồi**, nếu $f$ và $g_1, \dots, g_m$ là lồi và $h_1, \dots, h_p$ là affine.
+Bài toán @eq:kkt-problem là một **bài toán tối ưu lồi**, hay một **quy hoạch lồi**, nếu $f$ và $g_1, \dots, g_m$ là lồi và $h_1, \dots, h_p$ là afin.
 :::
 
-Tập chấp nhận được của một quy hoạch lồi là lồi. Mỗi tập $\{ g_i \le 0 \}$ là một tập mức dưới của một hàm lồi, mỗi tập $\{ h_j = 0 \}$ là một siêu phẳng, hoặc toàn bộ $\mathbb{R}^n$, hoặc rỗng, và giao của các tập lồi là lồi. Các ràng buộc đẳng thức phải là affine: $\{ x^2 + y^2 - 1 = 0 \}$ là một đường tròn, không lồi, mặc dù $x^2 + y^2 - 1$ là một hàm lồi. Bài toán mở đầu là lồi, vì $f$ tuyến tính và cả hai $g_i$ đều lồi.
+Tập chấp nhận được của một quy hoạch lồi là lồi. Mỗi tập $\{ g_i \le 0 \}$ là một tập mức dưới của một hàm lồi, mỗi tập $\{ h_j = 0 \}$ là một siêu phẳng, hoặc toàn bộ $\mathbb{R}^n$, hoặc rỗng, và giao của các tập lồi là lồi. Các ràng buộc đẳng thức phải là afin: $\{ x^2 + y^2 - 1 = 0 \}$ là một đường tròn, không lồi, mặc dù $x^2 + y^2 - 1$ là một hàm lồi. Bài toán mở đầu là lồi, vì $f$ tuyến tính và cả hai $g_i$ đều lồi.
 
 ::: proposition prop:kkt-local-global (Điểm cực tiểu địa phương của bài toán lồi là toàn cục)
 Với một bài toán tối ưu lồi, mỗi điểm cực tiểu địa phương là một điểm cực tiểu toàn cục, và tập các điểm cực tiểu là lồi. Nếu $f$ lồi ngặt, có nhiều nhất một điểm cực tiểu.

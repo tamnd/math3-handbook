@@ -12,7 +12,7 @@ J. Lagrange đưa ra các nhân tử cho những ràng buộc là phương trìn
 
 ## Đi tiếp từ đây
 
-Chương 4 đọc @thm:kkt-convex-slater như tính đối ngẫu mạnh, với các nhân tử là ẩn của bài toán đối ngẫu. Chương 5 chứng tỏ rằng với một quy hoạch tuyến tính, điều kiện bù gắn một đỉnh với một nghiệm đối ngẫu. Chương 6 chạy dạng điểm bất động @eq:kkt-fixed-point như phương pháp gradient chiếu. Chương 9 giải các điều kiện KKT với điều kiện bù được nới thành $\lambda_i g_i(x) = -t$, và cho $t$ dần tới $0$. Chương 12 dùng các điều kiện bậc hai cho những bài toán không lồi.
+Chương 4 hiểu @thm:kkt-convex-slater là đối ngẫu mạnh, với các nhân tử là ẩn của bài toán đối ngẫu. Chương 5 chứng tỏ rằng với một quy hoạch tuyến tính, điều kiện bù gắn một đỉnh với một nghiệm đối ngẫu. Chương 6 chạy dạng điểm bất động @eq:kkt-fixed-point như phương pháp gradient chiếu. Chương 9 giải các điều kiện KKT với điều kiện bù được nới thành $\lambda_i g_i(x) = -t$, và cho $t$ dần tới $0$. Chương 12 dùng các điều kiện bậc hai cho những bài toán không lồi.
 
 ## Sách khác
 

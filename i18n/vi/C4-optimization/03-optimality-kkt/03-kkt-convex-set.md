@@ -41,7 +41,7 @@ Các nón pháp tuyến của một ngũ giác, được vẽ tại các điểm
 :::
 
 ::: proof
-1. Tổng $\langle g, y - x \rangle = \sum_i g_i (y_i - x_i)$ tách thành các số hạng, và mỗi $y_i$ chạy trên $[l_i, u_i]$ một cách độc lập. Vậy tổng không vượt quá $0$ với mọi $y \in C$ khi và chỉ khi mỗi số hạng như vậy. Số hạng $g_i (y_i - x_i)$ không vượt quá $0$ với mọi $y_i \in [l_i, u_i]$ khi và chỉ khi điều kiện về dấu đã nêu thỏa mãn.
+1. Tổng $\langle g, y - x \rangle = \sum_i g_i (y_i - x_i)$ tách thành các số hạng, và mỗi $y_i$ chạy trên $[l_i, u_i]$ một cách độc lập. Vậy tổng không vượt quá $0$ với mọi $y \in C$ khi và chỉ khi mỗi số hạng cũng vậy. Số hạng $g_i (y_i - x_i)$ không vượt quá $0$ với mọi $y_i \in [l_i, u_i]$ khi và chỉ khi điều kiện về dấu đã nêu thỏa mãn.
 2. Theo bất đẳng thức Cauchy-Schwarz, $\langle g, y \rangle \le r \lVert g \rVert$ trên $C$, với dấu bằng chỉ tại $y = r g / \lVert g \rVert$ khi $g \ne 0$. Vậy một $g \ne 0$ là pháp tuyến tại $x$ khi và chỉ khi $x = r g / \lVert g \rVert$, tức là $g = s x$ với $s = \lVert g \rVert / r > 0$.
 3. Một hàm tuyến tính trên $\Delta_n$ đạt giá trị lớn nhất tại một đỉnh $e_i$, nên $\max_{y \in \Delta_n} \langle g, y \rangle = \max_i g_i = s$. Do đó $g$ là pháp tuyến tại $x$ khi và chỉ khi $\sum_i g_i x_i = s$. Vì $x \ge 0$ và $\sum_i x_i = 1$, điều này đúng khi và chỉ khi $g_i = s$ với mỗi $i$ mà $x_i > 0$.
 :::
@@ -67,7 +67,7 @@ Tại một điểm trong, $N_C(x^*) = \{ 0 \}$, và định lý là quy tắc F
 - Quả cầu: $\nabla f(x^*) = 0$ ở bên trong, và $\nabla f(x^*) = -s x^*$ với $s \ge 0$ trên mặt cầu.
 - Đơn hình: các đạo hàm riêng $\partial f / \partial x_i (x^*)$ bằng cùng một số $c$ ở những chỗ $x^*_i > 0$, và ít nhất bằng $c$ ở những chỗ $x^*_i = 0$.
 
-Điều kiện cuối là quy tắc chi phí biên bằng nhau. Một ngân sách chia cho nhiều mục đích là tốt nhất khi không có việc chuyển một lượng nhỏ từ mục đích này sang mục đích khác nào làm giảm chi phí.
+Điều kiện cuối là quy tắc chi phí biên bằng nhau. Một ngân sách chia cho nhiều mục đích là tốt nhất khi không thể giảm chi phí bằng cách chuyển một lượng nhỏ từ mục đích này sang mục đích khác.
 
 ## Một điểm bất động của phép chiếu
 

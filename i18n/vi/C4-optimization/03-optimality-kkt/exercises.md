@@ -75,14 +75,14 @@ Chứng minh phần 1 của @thm:kkt-second-order. Với $d \in \mathcal{C}(x^*,
 :::
 
 ::: exercise exr:kkt-slater-equality {level=3}
-Mở rộng @thm:kkt-convex-slater cho các ràng buộc $g_i(x) \le 0$ và $Ax = b$, trong đó $p^*$ hữu hạn, các hàng của $A$ độc lập tuyến tính, và có một $x$ với $Ax = b$ có mọi $g_i(x) < 0$. Tách tập các bộ ba $(u, v, t)$ với $g(x) \le u$, $Ax - b = v$ và $f(x) \le t$ với một $x$ nào đó khỏi các điểm $(0, 0, t)$ với $t < p^*$.
+Mở rộng @thm:kkt-convex-slater cho các ràng buộc $g_i(x) \le 0$ và $Ax = b$, trong đó $p^*$ hữu hạn, các hàng của $A$ độc lập tuyến tính, và có một $x$ thỏa $Ax = b$ sao cho mọi $g_i(x) < 0$. Tách tập các bộ ba $(u, v, t)$ với $g(x) \le u$, $Ax - b = v$ và $f(x) \le t$ với một $x$ nào đó khỏi các điểm $(0, 0, t)$ với $t < p^*$.
 :::
 
 ::: exercise exr:kkt-karush {level=4 source=karush1939}
 W. Karush, trong luận văn năm 1939 của ông, giả thiết rằng mỗi $d \in \mathcal{F}(x^*)$ là vận tốc tại $t = 0$ của một đường cong nằm trong $S$ với $t \ge 0$ nhỏ.
 
 1. Chứng minh rằng giả thiết của ông cho $\mathcal{F}(x^*) = T_S(x^*)$, nên chứng minh của @thm:kkt-licq vẫn đúng.
-2. Chứng minh rằng điểm lùi $0 \le y \le x^3$ vi phạm giả thiết của ông tại gốc tọa độ.
+2. Chứng minh rằng tập có điểm lùi $0 \le y \le x^3$ vi phạm giả thiết của ông tại gốc tọa độ.
 :::
 
 ::: exercise exr:kkt-kuhn-tucker {level=4 source=kuhn1951}

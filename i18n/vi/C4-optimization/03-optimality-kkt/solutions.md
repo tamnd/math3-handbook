@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:kkt-problems
-Cực tiểu hóa $-xy$ với điều kiện $x + y - 4 \le 0$, $-x \le 0$ và $-y \le 0$. Tập chấp nhận được là một tam giác đóng, nên một điểm cực tiểu tồn tại theo @prop:kkt-existence; đó là $(2, 2)$. Hàm mục tiêu $-xy$ có ma trận Hesse với các hàng $(0, -1)$ và $(-1, 0)$, là ma trận không xác định, nên bài toán không phải là một quy hoạch lồi. Bài toán thứ hai cực tiểu hóa $-\log x - \log y$, là hàm lồi trên góc phần tư mở, với một ràng buộc afin. Vậy nó là một quy hoạch lồi trên tập đó, với cùng điểm cực tiểu.
+Cực tiểu hóa $-xy$ với ràng buộc $x + y - 4 \le 0$, $-x \le 0$ và $-y \le 0$. Tập chấp nhận được là một tam giác đóng, nên một điểm cực tiểu tồn tại theo @prop:kkt-existence; đó là $(2, 2)$. Hàm mục tiêu $-xy$ có ma trận Hesse với các hàng $(0, -1)$ và $(-1, 0)$, là ma trận không xác định, nên bài toán không phải là một quy hoạch lồi. Bài toán thứ hai cực tiểu hóa $-\log x - \log y$, là hàm lồi trên góc phần tư mở, với một ràng buộc afin. Vậy nó là một quy hoạch lồi trên tập đó, với cùng điểm cực tiểu.
 :::
 
 ::: answer chk:kkt-unconstrained
@@ -67,7 +67,7 @@ Hai hình tròn bán kính $1$ chỉ chạm nhau tại gốc tọa độ, nên t
 :::
 
 ::: solution exr:kkt-mfcq-not-licq
-Ba gradient $(-1, 0)$, $(0, -1)$ và $(-1, -1)$ nằm trong $\mathbb{R}^2$, nên chúng phụ thuộc tuyến tính, và LICQ không đúng. Hướng $d = (1, 1)$ cho các tích vô hướng $-1$, $-1$ và $-2$, nên MFCQ đúng. Trên góc phần tư $f = x + 2y \ge 0 = f(0, 0)$, nên gốc tọa độ là một điểm cực tiểu. Điều kiện dừng là $(1, 2) = \lambda_1 (1, 0) + \lambda_2 (0, 1) + \lambda_3 (1, 1)$. Các nghiệm của nó với $\lambda \ge 0$ là $\lambda = (1 - t, 2 - t, t)$ với $0 \le t \le 1$, một đoạn thẳng các nhân tử.
+Ba gradient $(-1, 0)$, $(0, -1)$ và $(-1, -1)$ nằm trong $\mathbb{R}^2$, nên chúng phụ thuộc tuyến tính, và LICQ không đúng. Hướng $d = (1, 1)$ cho các tích trong $-1$, $-1$ và $-2$, nên MFCQ đúng. Trên góc phần tư $f = x + 2y \ge 0 = f(0, 0)$, nên gốc tọa độ là một điểm cực tiểu. Điều kiện dừng là $(1, 2) = \lambda_1 (1, 0) + \lambda_2 (0, 1) + \lambda_3 (1, 1)$. Các nghiệm của nó với $\lambda \ge 0$ là $\lambda = (1 - t, 2 - t, t)$ với $0 \le t \le 1$, một đoạn thẳng các nhân tử.
 :::
 
 ::: solution exr:kkt-entropy
@@ -118,5 +118,5 @@ Tập $\mathcal{G}$ của các bộ ba là lồi, vì $g$ và $f$ lồi và $Ax 
 :::
 
 ::: solution exr:kkt-kuhn-tucker
-Cực tiểu hóa $-g(x)$ với điều kiện $-F_k(x) \le 0$ với các nhân tử $u_k$ và $-x_i \le 0$ với các nhân tử $s_i$. Điều kiện dừng là $-\nabla g(x) - \sum_k u_k \nabla F_k(x) - s = 0$, nên $s = -\nabla_x \varphi$. Dấu $s \ge 0$ trở thành $\nabla_x \varphi \le 0$. Điều kiện bù $s_i x_i = 0$ nói rằng mỗi số hạng của $\langle x, \nabla_x \varphi \rangle$ bằng không; mỗi số hạng đều $\le 0$, nên điều này tương đương với việc tổng bằng $0$. Vì $\nabla_u \varphi = F(x)$, các điều kiện còn lại là tính chấp nhận được $F(x) \ge 0$, dấu $u \ge 0$ và điều kiện bù $\langle u, F(x) \rangle = 0$, ở đó mỗi số hạng lại có cùng một dấu.
+Cực tiểu hóa $-g(x)$ với ràng buộc $-F_k(x) \le 0$ với các nhân tử $u_k$ và $-x_i \le 0$ với các nhân tử $s_i$. Điều kiện dừng là $-\nabla g(x) - \sum_k u_k \nabla F_k(x) - s = 0$, nên $s = -\nabla_x \varphi$. Dấu $s \ge 0$ trở thành $\nabla_x \varphi \le 0$. Điều kiện bù $s_i x_i = 0$ nói rằng mỗi số hạng của $\langle x, \nabla_x \varphi \rangle$ bằng không; mỗi số hạng đều $\le 0$, nên điều này tương đương với việc tổng bằng $0$. Vì $\nabla_u \varphi = F(x)$, các điều kiện còn lại là tính chấp nhận được $F(x) \ge 0$, dấu $u \ge 0$ và điều kiện bù $\langle u, F(x) \rangle = 0$, ở đó mỗi số hạng lại có cùng một dấu.
 :::
