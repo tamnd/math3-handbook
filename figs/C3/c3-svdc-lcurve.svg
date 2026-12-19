@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="158.79pt" viewBox="0 0 292.75 158.79">
-<!-- figure c3-svdc-lcurve from figs/C3/c3-svdc-lcurve.py, function lcurve; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-lcurve", "source": "figs/C3/c3-svdc-lcurve.py", "function": "lcurve", "labels": [], "sha256": "5c9574ace3aff9da730ecdbde1bf32506cd2ce6bff4ca915030ac38f1bb5ca59", "alt": "A log-log plot of the solution norm against the residual norm, traced as lambda runs from 10 to the -6 to 1. For small lambda the curve is a nearly vertical branch at a residual near 2.4 times 10 to the -3, with solution norms up to about 440; for large lambda it is a nearly flat branch near norm 4.4 that bends down at the right. The corner, marked by an accent dot, is at lambda about 10 to the -3; a hollow circle a little to the right marks the lambda with the smallest error."}</metadata>
+<!-- figure c3-svdc-lcurve from figs/C3/c3-svdc-lcurve.py, function lcurve; fig:svdc-lcurve -->
+<metadata id="m3-figure">{"name": "c3-svdc-lcurve", "source": "figs/C3/c3-svdc-lcurve.py", "function": "lcurve", "labels": ["fig:svdc-lcurve"], "sha256": "5c9574ace3aff9da730ecdbde1bf32506cd2ce6bff4ca915030ac38f1bb5ca59", "alt": "A log-log plot of the solution norm against the residual norm, traced as lambda runs from 10 to the -6 to 1. For small lambda the curve is a nearly vertical branch at a residual near 2.4 times 10 to the -3, with solution norms up to about 440; for large lambda it is a nearly flat branch near norm 4.4 that bends down at the right. The corner, marked by an accent dot, is at lambda about 10 to the -3; a hollow circle a little to the right marks the lambda with the smallest error."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

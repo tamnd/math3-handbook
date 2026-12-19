@@ -5,7 +5,7 @@ title: Golub-Kahan bidiagonalization
 The QR algorithm for a symmetric matrix starts by reducing the matrix to tridiagonal form, so that each step costs $O(n)$ flops in place of $O(n^{3})$. The SVD has the same first stage. Orthogonal maps on the two sides do not change the singular values. Golub and Kahan used them to bring $A$ to a form with two diagonals, the **Golub-Kahan bidiagonalization** [@golub1965].
 
 ::: definition def:svdc-bidiagonal (Bidiagonal matrix)
-A square matrix $B$ is **upper bidiagonal** if $b_{ij} = 0$ unless $j = i$ or $j = i + 1$. We write $d_i = b_{ii}$ for the diagonal and $f_i = b_{i, i + 1}$ for the superdiagonal. The matrix is **unreduced** if every $f_i$ is nonzero.
+A square matrix $B$ is **upper bidiagonal** if $b_{ij} = 0$ unless $j = i$ or $j = i + 1$. We write $d_i = b_{ii}$ for the diagonal and $f_i = b_{i, i + 1}$ for the superdiagonal. The matrix is unreduced if every $f_i$ is nonzero.
 :::
 
 A [[bidiagonal-matrix|bidiagonal matrix]] of order $n$ has $2n - 1$ numbers that may be nonzero, and its SVD has $n$ singular values. If some $f_i = 0$, then $B$ is block diagonal with two bidiagonal blocks, and the SVD splits into two smaller ones.
@@ -49,7 +49,7 @@ The matrix $B^{\mathsf T} B$ is symmetric and tridiagonal, with the diagonal ent
 
 The Jordan-Wielandt matrix gives the singular values without squaring. Order the unknowns of $J(B)$ in @eq:svdc-jw as $(v_1, u_1, v_2, u_2, \dots, v_n, u_n)$, writing the coordinates of the two halves alternately. After this symmetric permutation, $J(B)$ becomes the tridiagonal matrix
 $$ T_{\mathrm{GK}} = \begin{pmatrix} 0 & d_1 & & & & \\ d_1 & 0 & f_1 & & & \\ & f_1 & 0 & d_2 & & \\ & & d_2 & 0 & \ddots & \\ & & & \ddots & \ddots & d_n \\ & & & & d_n & 0 \end{pmatrix} $$ {#eq:svdc-tgk}
-of order $2n$, with zero diagonal and off-diagonal entries $d_1, f_1, d_2, \dots, f_{n - 1}, d_n$. By @prop:svdc-jordan-wielandt its eigenvalues are $\pm \sigma_1, \dots, \pm \sigma_n$. The entries are those of $B$, unsquared. This matrix links the bidiagonal SVD to the [[lanczos-iteration|Lanczos process]]: Golub-Kahan bidiagonalization started from a vector is Lanczos on $J(A)$ (@prop:arn-lanczos-recurrence).
+of order $2n$, with zero diagonal and off-diagonal entries $d_1, f_1, d_2, \dots, f_{n - 1}, d_n$. By @prop:svdc-jordan-wielandt its eigenvalues are $\pm \sigma_1, \dots, \pm \sigma_n$. The entries are those of $B$, unsquared. This matrix links the bidiagonal SVD to the Lanczos process: Golub-Kahan bidiagonalization started from a vector is Lanczos on $J(A)$ (@prop:arn-lanczos-recurrence).
 
 ::: check chk:svdc-bidiagonal
 1. How many reflections from the left and from the right does @alg:svdc-bidiagonalize use on a $6 \times 4$ matrix?

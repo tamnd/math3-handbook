@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.35pt" height="134.75pt" viewBox="0 0 301.35 134.75">
-<!-- figure c3-svdc-filter from figs/C3/c3-svdc-filter.py, function filt; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-filter", "source": "figs/C3/c3-svdc-filter.py", "function": "filt", "labels": [], "sha256": "9f9415ebbaa3f0a32ab9a8672b3db912fedbceac6088790aa049985f9e8c451d", "alt": "Two filter factors against sigma on a log scale from 10 to the -6 to 1, with lambda equal to 10 to the -3. The truncated SVD factor is a step: 0 to the left of lambda and 1 to the right. The Tikhonov factor is a smooth S-shaped curve that rises from near 0 at lambda over 10 through one half at lambda to near 1 at 10 lambda."}</metadata>
+<!-- figure c3-svdc-filter from figs/C3/c3-svdc-filter.py, function filt; fig:svdc-filter -->
+<metadata id="m3-figure">{"name": "c3-svdc-filter", "source": "figs/C3/c3-svdc-filter.py", "function": "filt", "labels": ["fig:svdc-filter"], "sha256": "9f9415ebbaa3f0a32ab9a8672b3db912fedbceac6088790aa049985f9e8c451d", "alt": "Two filter factors against sigma on a log scale from 10 to the -6 to 1, with lambda equal to 10 to the -3. The truncated SVD factor is a step: 0 to the left of lambda and 1 to the right. The Tikhonov factor is a smooth S-shaped curve that rises from near 0 at lambda over 10 through one half at lambda to near 1 at 10 lambda."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

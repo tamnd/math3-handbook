@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="87.91pt" viewBox="0 0 377.37 87.91">
-<!-- figure c3-svdc-bidiagonal-steps from figs/C3/c3-svdc-bidiagonal-steps.py, function steps; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-bidiagonal-steps", "source": "figs/C3/c3-svdc-bidiagonal-steps.py", "function": "steps", "labels": [], "sha256": "5a436c632414889c00e99eea07dbf1821e2389293f80465a2282bb9aa179cf69", "alt": "Six grids of 6 rows and 4 columns, after the reflections P1, Q1, P2, Q2, P3 and P4. A left reflection Pk shades rows k to 6 of columns k to 4 in the accent colour and opens the cells below the diagonal in column k, marked 0. A right reflection Qk shades columns k + 1 to 4 of rows k to 6 and opens row k to the right of the superdiagonal. The last grid keeps only the diagonal and the superdiagonal."}</metadata>
+<!-- figure c3-svdc-bidiagonal-steps from figs/C3/c3-svdc-bidiagonal-steps.py, function steps; fig:svdc-bidiagonal-steps -->
+<metadata id="m3-figure">{"name": "c3-svdc-bidiagonal-steps", "source": "figs/C3/c3-svdc-bidiagonal-steps.py", "function": "steps", "labels": ["fig:svdc-bidiagonal-steps"], "sha256": "0aa14f9aabc9d3a11a69ec7867973f94e0cedf03c675089286306da4b72e1c16", "alt": "Six grids of 6 rows and 4 columns, after the reflections P1, Q1, P2, Q2, P3 and P4. A left reflection Pk shades rows k to 6 of columns k to 4 in the accent colour and opens the cells below the diagonal in column k, marked 0. A right reflection Qk shades columns k + 1 to 4 of rows k to 6 and opens row k to the right of the superdiagonal. The last grid keeps only the diagonal and the superdiagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

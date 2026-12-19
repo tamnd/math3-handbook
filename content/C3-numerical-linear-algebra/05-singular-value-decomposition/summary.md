@@ -16,10 +16,12 @@ title: Summary
 | --- | --- | --- |
 | $J(A)$ | the symmetric matrix with the blocks 0, $A$, $A^{\mathsf T}$ and 0 | @sec:svdc-perturbation |
 | $B$ | the upper bidiagonal matrix of the Golub-Kahan reduction | @sec:svdc-bidiagonal |
-| $d_i$, $f_i$ | the diagonal and superdiagonal entries of $B$ | @sec:svdc-bidiagonal |
+| $d_i$ | the diagonal entry $b_{ii}$ of an upper bidiagonal matrix $B$ | @sec:svdc-bidiagonal |
+| $f_i$ | the superdiagonal entry $b_{i, i + 1}$ of an upper bidiagonal matrix $B$ | @sec:svdc-bidiagonal |
 | $\mu$ | the shift of a Golub-Reinsch step | @sec:svdc-golub-reinsch |
 | $\operatorname{rank}_\tau(A)$ | the numerical rank of $A$ for the tolerance $\tau$ | @sec:svdc-rank |
-| $A_k$ | the truncated SVD of rank $k$ | @sec:svdc-rank |
+| $A_k$ | the truncated SVD of rank $k$ of a matrix $A$ | @sec:svdc-rank |
 | $\varphi_i$ | the filter factor of the $i$-th singular component | @sec:svdc-regularization |
-| $x_\lambda$, $\lambda$ | the Tikhonov solution and the regularization parameter | @sec:svdc-regularization |
+| $\lambda$ | the regularization parameter of Tikhonov regularization | @sec:svdc-regularization |
+| $x_\lambda$ | the Tikhonov solution for the regularization parameter $\lambda$ | @sec:svdc-regularization |
 | $x_{\mathrm{TLS}}$ | the total least squares solution | @sec:svdc-tls |

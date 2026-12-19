@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.01pt" height="165.17pt" viewBox="0 0 297.01 165.17">
-<!-- figure c3-svdc-picard from figs/C3/c3-svdc-picard.py, function picard; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-picard", "source": "figs/C3/c3-svdc-picard.py", "function": "picard", "labels": [], "sha256": "8208510f075dc9a83da1be93dd9c7e3c77d97ae89e5212b207134e22e29be659", "alt": "A log plot against the index i from 1 to 64. The singular values fall steadily from about 1 to about 10 to the -16 (a black line). The coefficients of b (accent dots) follow them down to about 10 to the -3 and then level off near the dashed noise line at 5 times 10 to the -4 from i about 29 on. Their ratios (hollow circles) stay near 1 for small i, then grow to more than 10 to the 12."}</metadata>
+<!-- figure c3-svdc-picard from figs/C3/c3-svdc-picard.py, function picard; fig:svdc-picard -->
+<metadata id="m3-figure">{"name": "c3-svdc-picard", "source": "figs/C3/c3-svdc-picard.py", "function": "picard", "labels": ["fig:svdc-picard"], "sha256": "8208510f075dc9a83da1be93dd9c7e3c77d97ae89e5212b207134e22e29be659", "alt": "A log plot against the index i from 1 to 64. The singular values fall steadily from about 1 to about 10 to the -16 (a black line). The coefficients of b (accent dots) follow them down to about 10 to the -3 and then level off near the dashed noise line at 5 times 10 to the -4 from i about 29 on. Their ratios (hollow circles) stay near 1 for small i, then grow to more than 10 to the 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.94pt" height="157.21pt" viewBox="0 0 295.94 157.21">
-<!-- figure c3-svdc-convergence from figs/C3/c3-svdc-convergence.py, function convergence; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-convergence", "source": "figs/C3/c3-svdc-convergence.py", "function": "convergence", "labels": [], "sha256": "443ed2a1e4b9b8eb8e32f20cd804025420b10150676a0adf4b192e69be23b8dd", "alt": "A log plot of the size of the last superdiagonal entry of the active block against the step number from 1 to 16, from 1 down to 10 to the -32. The steps fall into runs, one for each entry f7, f6, down to f1, separated by thin vertical lines. In each run the value drops steeply, from about 10 to the -3 to 10 to the -8 to below 10 to the -22 in the first run, and crosses the dashed line at the unit roundoff, where the entry is set to zero."}</metadata>
+<!-- figure c3-svdc-convergence from figs/C3/c3-svdc-convergence.py, function convergence; fig:svdc-convergence -->
+<metadata id="m3-figure">{"name": "c3-svdc-convergence", "source": "figs/C3/c3-svdc-convergence.py", "function": "convergence", "labels": ["fig:svdc-convergence"], "sha256": "443ed2a1e4b9b8eb8e32f20cd804025420b10150676a0adf4b192e69be23b8dd", "alt": "A log plot of the size of the last superdiagonal entry of the active block against the step number from 1 to 16, from 1 down to 10 to the -32. The steps fall into runs, one for each entry f7, f6, down to f1, separated by thin vertical lines. In each run the value drops steeply, from about 10 to the -3 to 10 to the -8 to below 10 to the -22 in the first run, and crosses the dashed line at the unit roundoff, where the entry is set to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

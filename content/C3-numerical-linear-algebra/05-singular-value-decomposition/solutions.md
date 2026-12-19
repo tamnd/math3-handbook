@@ -109,7 +109,7 @@ By the min-max characterization, $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y
 :::
 
 ::: solution exr:svdc-history
-Stewart [@stewart1993] reports that Beltrami treated real square matrices with distinct singular values, from the eigenvectors of $A^{\mathsf T} A$ and $A A^{\mathsf T}$. Jordan, independently, treated the general case by maximizing $x^{\mathsf T} A y$ over unit vectors and deflating. Schmidt proved the approximation theorem in 1907 for integral operators. Eckart and Young found it again for matrices in 1936 [@eckart1936], and their names stuck. 
+Stewart [@stewart1993] reports that Beltrami treated real square matrices with distinct singular values, from the eigenvectors of $A^{\mathsf T} A$ and $A A^{\mathsf T}$. Jordan, independently, treated the general case by maximizing $x^{\mathsf T} A y$ over unit vectors and deflating. Schmidt proved the approximation theorem in 1907 for integral operators. Eckart and Young found it again for matrices in 1936 [@eckart1936], and their names stuck.
 :::
 
 ::: solution exr:svdc-deblur

@@ -11,7 +11,7 @@ chapters:
   - 02-backward-stability
   - 03-lu-cholesky
   - 04-qr-least-squares
-  - 05-svd
+  - 05-singular-value-decomposition
   - 06-eigenvalue-perturbation
   - 07-qr-algorithm
   - 08-sparse-direct

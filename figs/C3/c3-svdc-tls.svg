@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="128.76pt" viewBox="0 0 301.87 128.76">
-<!-- figure c3-svdc-tls from figs/C3/c3-svdc-tls.py, function tls; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-tls", "source": "figs/C3/c3-svdc-tls.py", "function": "tls", "labels": [], "sha256": "cb21b745e6c0d24589e2f6ded85745d2a7af117eb5885f6538ffaa7bb853ccff", "alt": "Two panels with the same 12 points scattered along a rising line through the origin. On the left the least squares line has slope 0.67 and each point is joined to it by a vertical segment. On the right the total least squares line has slope 0.82 and each point is joined to it by a segment perpendicular to the line."}</metadata>
+<!-- figure c3-svdc-tls from figs/C3/c3-svdc-tls.py, function tls; fig:svdc-tls -->
+<metadata id="m3-figure">{"name": "c3-svdc-tls", "source": "figs/C3/c3-svdc-tls.py", "function": "tls", "labels": ["fig:svdc-tls"], "sha256": "cb21b745e6c0d24589e2f6ded85745d2a7af117eb5885f6538ffaa7bb853ccff", "alt": "Two panels with the same 12 points scattered along a rising line through the origin. On the left the least squares line has slope 0.67 and each point is joined to it by a vertical segment. On the right the total least squares line has slope 0.82 and each point is joined to it by a segment perpendicular to the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

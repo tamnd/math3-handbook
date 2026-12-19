@@ -24,7 +24,7 @@ Under it, the first terms of @eq:svdc-naive carry the signal and the last terms 
 
 ## Filters
 
-A **filtered solution** has the form
+A filtered solution has the form
 $$ x_\varphi = \sum_{i = 1}^{n} \varphi_i \, \frac{u_i^{\mathsf T} b}{\sigma_i} \, v_i $$ {#eq:svdc-filtered}
 with filter factors $0 \le \varphi_i \le 1$. The truncated SVD of rank $k$ takes $\varphi_i = 1$ for $i \le k$ and $\varphi_i = 0$ beyond, so $x_k$ is the solution $A_k^{+} b$ of the problem with $A_k$ in place of $A$. For the blurred signal the best rank is $k = 23$, with the relative error $\lVert x_k - x \rVert / \lVert x \rVert = 0.157$. The second filter is smooth.
 
@@ -34,7 +34,7 @@ $$ \lVert A x - b \rVert_2^{2} + \lambda^{2} \lVert x \rVert_2^{2} . $$ {#eq:svd
 The number $\lambda$ is the regularization parameter.
 :::
 
-Tikhonov proposed the method in 1963 for integral equations [@tikhonov1963]. In statistics the same method is [[ridge-regression|ridge regression]] [@hoerl1970].
+Tikhonov proposed the method in 1963 for integral equations [@tikhonov1963]. In statistics the same method is ridge regression [@hoerl1970].
 
 ::: proposition prop:svdc-tikhonov-stacked (Tikhonov as least squares)
 For $\lambda > 0$, $x_\lambda$ is the unique least squares solution of

@@ -642,6 +642,8 @@ symbols:
     local:
       - scope: S22/03-standard-deviation
         meaning: the mean of a list that is a whole population
+      - scope: C3/05-singular-value-decomposition
+        meaning: the shift of a Golub-Reinsch step
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2587,6 +2589,8 @@ symbols:
     local:
       - scope: C3/09-classical-iteration
         meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
+      - scope: C3/05-singular-value-decomposition
+        meaning: the symmetric matrix with the blocks 0, A, A^T and 0
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -2595,6 +2599,9 @@ symbols:
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
+    local:
+      - scope: C3/05-singular-value-decomposition
+        meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -3488,9 +3495,33 @@ symbols:
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
     volume: C3
+    local:
+      - scope: C3/05-singular-value-decomposition
+        meaning: the regularization parameter of Tikhonov regularization
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 5
+  - latex: 'd_i'
+    meaning: the diagonal entry b_ii of an upper bidiagonal matrix B
+    concept: bidiagonal-matrix
+    volume: C3
+  - latex: 'f_i'
+    meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
+    concept: bidiagonal-matrix
+    volume: C3
+  - latex: 'A_k'
+    meaning: the truncated SVD of rank k of a matrix A
+    concept: truncated-svd
+    volume: C3
+  - latex: 'x_\lambda'
+    meaning: the Tikhonov solution for the regularization parameter lambda
+    concept: tikhonov-regularization
+    volume: C3
+  - latex: 'x_{\mathrm{TLS}}'
+    meaning: the total least squares solution
+    concept: total-least-squares
     volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'

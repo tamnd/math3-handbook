@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.01pt" height="154.31pt" viewBox="0 0 297.01 154.31">
-<!-- figure c3-svdc-opening from figs/C3/c3-svdc-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-opening", "source": "figs/C3/c3-svdc-opening.py", "function": "opening", "labels": [], "sha256": "bf373061b437d70bc48f8e7bb67c3efe562edd9ac47ac09ed9746057f4e6f784", "alt": "A plot on a log scale of the 64 singular values of the blurring matrix against their index. The dots fall from about 1 at index 1, slowly at first and then by a factor between 2 and 4 per index, to about 2 times 10^-16 at index 61, and then level off near 5 times 10^-17. Grey circles for a matrix changed by one rounding sit on the dots except for the last three. A dashed line at about 1.4 times 10^-14 has 57 dots above it."}</metadata>
+<!-- figure c3-svdc-opening from figs/C3/c3-svdc-opening.py, function opening; fig:svdc-opening -->
+<metadata id="m3-figure">{"name": "c3-svdc-opening", "source": "figs/C3/c3-svdc-opening.py", "function": "opening", "labels": ["fig:svdc-opening"], "sha256": "e30d288c353517b027e50d266b8bd273e5875d8596cd28d50f23df77d49d82f9", "alt": "A plot on a log scale of the 64 singular values of the blurring matrix against their index. The dots fall from about 1 at index 1, slowly at first and then by a factor between 2 and 4 per index, to about 2 times 10^-16 at index 61, and then level off near 5 times 10^-17. Grey circles for a matrix changed by one rounding sit on the dots except for the last three. A dashed line at about 1.4 times 10^-14 has 57 dots above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

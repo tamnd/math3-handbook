@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.24pt" height="157.66pt" viewBox="0 0 360.24 157.66">
-<!-- figure c3-svdc-bulge from figs/C3/c3-svdc-bulge.py, function bulge; no label -->
-<metadata id="m3-figure">{"name": "c3-svdc-bulge", "source": "figs/C3/c3-svdc-bulge.py", "function": "bulge", "labels": [], "sha256": "a9a489f1796c324baf775b087947a1f0adf6fe0957a5c4532ec90eb388c8762e", "alt": "Eight grids of 5 rows and 5 columns in two rows of four. Each grid shades the diagonal and the superdiagonal in grey. A rotation of columns 1 and 2 puts an accent cell, marked +, below the diagonal in position (2, 1); the rotation of rows 1 and 2 moves it to (1, 3), above the superdiagonal. The next rotations move it to (3, 2), (2, 4), (4, 3), (3, 5) and (5, 4), and the last rotation removes it."}</metadata>
+<!-- figure c3-svdc-bulge from figs/C3/c3-svdc-bulge.py, function bulge; fig:svdc-bulge -->
+<metadata id="m3-figure">{"name": "c3-svdc-bulge", "source": "figs/C3/c3-svdc-bulge.py", "function": "bulge", "labels": ["fig:svdc-bulge"], "sha256": "f0c85c9ffe26b7e6e4f77a443f242f161fe3f0e7486bc837f566e7ad755db5dd", "alt": "Eight grids of 5 rows and 5 columns in two rows of four. Each grid shades the diagonal and the superdiagonal in grey. A rotation of columns 1 and 2 puts an accent cell, marked +, below the diagonal in position (2, 1); the rotation of rows 1 and 2 moves it to (1, 3), above the superdiagonal. The next rotations move it to (3, 2), (2, 4), (4, 3), (3, 5) and (5, 4), and the last rotation removes it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
