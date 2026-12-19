@@ -59,7 +59,7 @@ Let $p$ be a prime.
 
 1. Show that $\mathbb{Q}_{(p)} = \mathbb{Q}$, in the sense that $\lambda: \mathbb{Q} \to \mathbb{Q}_{(p)}$ is bijective, and that $\mathbb{Z}(q^\infty)_{(p)} = 0$ for each prime $q \neq p$.
 2. Show that $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)$.
-3. Use @prop:injf-localization-exact to show that $\mathbb{Q}/\mathbb{Z}_{(p)} \cong \mathbb{Z}(p^\infty)$.
+3. Use @prop:injf-localization-exact to show that $\mathbb{Q}/(\mathbb{Z}_{(p)}) \cong \mathbb{Z}(p^\infty)$. Here $\mathbb{Z}_{(p)}$ is a subgroup of $\mathbb{Q}$.
 :::
 
 ::: exercise exr:injf-zp-not-projective {level=2}
@@ -106,7 +106,7 @@ Let $N$ be an abelian group.
 
 1. Show that $N$ is torsion-free exactly when $N_{(p)}$ is torsion-free for each prime $p$.
 2. Deduce that $N$ is a flat $\mathbb{Z}$-module exactly when each $N_{(p)}$ is a flat $\mathbb{Z}$-module.
-3. Find a prime $p$ for which $(\mathbb{Q}/\mathbb{Z})_{(p)}$ is not flat, and a group $N$ that is not flat whose localization $N_{(p)}$ is flat for all $p$ except one.
+3. Show that $(\mathbb{Q}/\mathbb{Z})_{(p)}$ is not flat for each prime $p$. Find a group $N$ that is not flat whose localization $N_{(p)}$ is flat for all $p$ except one.
 :::
 
 ::: exercise exr:injf-eckmannschopf1953 {level=4 source=eckmannschopf1953}

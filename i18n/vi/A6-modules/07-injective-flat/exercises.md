@@ -63,7 +63,7 @@ Cho $p$ là một số nguyên tố.
 
 1. Chứng minh rằng $\mathbb{Q}_{(p)} = \mathbb{Q}$, theo nghĩa $\lambda: \mathbb{Q} \to \mathbb{Q}_{(p)}$ là song ánh, và $\mathbb{Z}(q^\infty)_{(p)} = 0$ với mỗi số nguyên tố $q \neq p$.
 2. Chứng minh rằng $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)$.
-3. Dùng @prop:injf-localization-exact để chứng minh rằng $\mathbb{Q}/\mathbb{Z}_{(p)} \cong \mathbb{Z}(p^\infty)$.
+3. Dùng @prop:injf-localization-exact để chứng minh rằng $\mathbb{Q}/(\mathbb{Z}_{(p)}) \cong \mathbb{Z}(p^\infty)$. Ở đây $\mathbb{Z}_{(p)}$ là một nhóm con của $\mathbb{Q}$.
 :::
 
 ::: exercise exr:injf-zp-not-projective {level=2}
@@ -110,7 +110,7 @@ Cho $N$ là một nhóm abel.
 
 1. Chứng minh rằng $N$ không xoắn khi và chỉ khi $N_{(p)}$ không xoắn với mọi số nguyên tố $p$.
 2. Suy ra rằng $N$ là một $\mathbb{Z}$-môđun phẳng khi và chỉ khi mỗi $N_{(p)}$ là một $\mathbb{Z}$-môđun phẳng.
-3. Tìm một số nguyên tố $p$ sao cho $(\mathbb{Q}/\mathbb{Z})_{(p)}$ không phẳng, và một nhóm $N$ không phẳng mà địa phương hóa $N_{(p)}$ của nó phẳng với mọi $p$ trừ đúng một số nguyên tố.
+3. Chứng minh rằng $(\mathbb{Q}/\mathbb{Z})_{(p)}$ không phẳng với mọi số nguyên tố $p$. Tìm một nhóm $N$ không phẳng mà địa phương hóa $N_{(p)}$ của nó phẳng với mọi $p$ trừ đúng một số nguyên tố.
 :::
 
 ::: exercise exr:injf-eckmannschopf1953 {level=4 source=eckmannschopf1953}
