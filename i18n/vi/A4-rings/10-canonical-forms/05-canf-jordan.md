@@ -9,7 +9,7 @@ reviewed_by: ""
 Khi đa thức đặc trưng tách thành các nhân tử bậc nhất, mỗi ước sơ cấp là một lũy thừa $(x - \lambda)^e$, và mỗi hạng tử $F[x]/((x - \lambda)^e)$ có một cơ sở trong đó $x$ tác động như một khối Jordan. Điều này cho dạng Jordan của A2, Chương 6, từ định lý cấu trúc.
 
 ::: theorem thm:canf-jordan (Dạng Jordan từ các ước sơ cấp)
-Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$, và cho $\chi_A$ tách trên $F$. Khi đó mỗi ước sơ cấp của $A$ là $(x - \lambda)^e$ với một giá trị riêng $\lambda$ và một $e \geq 1$, và $A$ đồng dạng với tổng trực tiếp của các [[jordan-block|khối Jordan]] $J_e(\lambda)$, mỗi ước sơ cấp $(x - \lambda)^e$ một khối. Hai tổng trực tiếp như vậy đồng dạng khi và chỉ khi chúng có cùng các khối, sai khác thứ tự.
+Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$, và cho $\chi_A$ tách trên $F$. Khi đó mỗi ước sơ cấp của $A$ là $(x - \lambda)^e$ với một trị riêng $\lambda$ và một $e \geq 1$, và $A$ đồng dạng với tổng trực tiếp của các [[jordan-block|khối Jordan]] $J_e(\lambda)$, mỗi ước sơ cấp $(x - \lambda)^e$ một khối. Hai tổng trực tiếp như vậy đồng dạng khi và chỉ khi chúng có cùng các khối, sai khác thứ tự.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ và một phép tính ngắn cho $(A - 2I)^3 = -3(A - 2I)^2$. Vậy các hạng 
 :::
 
 ::: figure fig:canf-ranks {fig=a4-canf-ranks width=0.8}
-Các hạng $r_k$ của $(A - 2I)^k$ với ma trận của @ex:canf-ranks, với $k = 0, 1, 2, 3$. Các mức giảm giữa hai hạng liền nhau, $2$, $1$ và $0$, là số các khối Jordan cho giá trị riêng $2$ có cỡ ít nhất $1$, $2$ và $3$.
+Các hạng $r_k$ của $(A - 2I)^k$ với ma trận của @ex:canf-ranks, với $k = 0, 1, 2, 3$. Các mức giảm giữa hai hạng liền nhau, $2$, $1$ và $0$, là số các khối Jordan cho trị riêng $2$ có cỡ ít nhất $1$, $2$ và $3$.
 :::
 
 Với một ma trận lũy linh, mọi ước sơ cấp đều là lũy thừa của $x$. Một danh sách cỡ khối $e_1 \geq e_2 \geq \dots$ có tổng $n$ là một phân hoạch của $n$, và ta vẽ nó thành một biểu đồ với một hàng $e_i$ ô cho mỗi khối. Cột $k$ của biểu đồ có $r_{k-1} - r_k$ ô. Vậy các hàng là các khối, và các cột là các mức giảm hạng, như trong @fig:canf-jordan-blocks. Các lớp đồng dạng của các ma trận lũy linh cỡ $n \times n$ tương ứng với các phân hoạch của $n$ (@cor:jor-nilpotent-classes). Biểu đồ này là [[dot-diagram|biểu đồ điểm]] của A2, xoay nằm ngang.
@@ -56,10 +56,10 @@ Với một ma trận lũy linh, mọi ước sơ cấp đều là lũy thừa c
 Bên trái: ma trận lũy linh $N = J_3(0) \oplus J_1(0) \oplus J_1(0) \oplus J_1(0)$ cỡ $6 \times 6$, với các khối được tô đậm. Bên phải: biểu đồ của các cỡ khối $3, 1, 1, 1$, mỗi khối một hàng. Hạng của $N^0, N^1, N^2, N^3$ là $6, 2, 1, 0$, và các mức giảm $4, 1, 1$ là độ dài các cột.
 :::
 
-Phương pháp hạng cần các giá trị riêng nằm trong $F$. Trên $\mathbb{Q}$, ta tìm các nghiệm hữu tỉ của $m_A = d_s$ bằng phép thử nghiệm hữu tỉ. Với mỗi nghiệm $\lambda$, ta tính hạng của $(A - \lambda I)^k$ cho đến khi chúng dừng giảm, và đọc ra các khối.
+Phương pháp hạng cần các trị riêng nằm trong $F$. Trên $\mathbb{Q}$, ta tìm các nghiệm hữu tỉ của $m_A = d_s$ bằng phép thử nghiệm hữu tỉ. Với mỗi nghiệm $\lambda$, ta tính hạng của $(A - \lambda I)^k$ cho đến khi chúng dừng giảm, và đọc ra các khối.
 
 ::: algorithm alg:canf-jordan (Dạng Jordan trên các số hữu tỉ)
-Đầu vào: một ma trận $A$ cỡ $n \times n$ trên $\mathbb{Q}$. Đầu ra: các khối Jordan của $A$ tại các giá trị riêng hữu tỉ của nó, và chúng có lấp đầy $\mathbb{Q}^n$ hay không.
+Đầu vào: một ma trận $A$ cỡ $n \times n$ trên $\mathbb{Q}$. Đầu ra: các khối Jordan của $A$ tại các trị riêng hữu tỉ của nó, và chúng có lấp đầy $\mathbb{Q}^n$ hay không.
 
 1. tìm các nhân tử bất biến của $A$ bằng @alg:canf-rational, và các nghiệm hữu tỉ của nhân tử cuối, $d_s = m_A$
 2. với mỗi nghiệm $\lambda$
@@ -69,7 +69,7 @@ Phương pháp hạng cần các giá trị riêng nằm trong $F$. Trên $\math
 6. trả về các khối, và tổng các cỡ của chúng có bằng $n$ hay không
 :::
 
-Tổng các cỡ bằng $n$ khi và chỉ khi $\chi_A$ tách trên $\mathbb{Q}$. Các bài kiểm thử của gói dựng các tổng trực tiếp ngẫu nhiên của các khối Jordan với các giá trị riêng nhỏ, che chúng bằng một phép đồng dạng ngẫu nhiên, và kiểm tra rằng thuật toán tìm lại được các khối. Chúng cũng so sánh kết quả với các ước sơ cấp đọc từ các nhân tử bất biến.
+Tổng các cỡ bằng $n$ khi và chỉ khi $\chi_A$ tách trên $\mathbb{Q}$. Các bài kiểm thử của gói dựng các tổng trực tiếp ngẫu nhiên của các khối Jordan với các trị riêng nhỏ, che chúng bằng một phép đồng dạng ngẫu nhiên, và kiểm tra rằng thuật toán tìm lại được các khối. Chúng cũng so sánh kết quả với các ước sơ cấp đọc từ các nhân tử bất biến.
 
 ```go file=examples/A4/canonical/jordan.go region=jordan
 // Jordan returns the Jordan blocks of a, for each rational root lambda of
@@ -125,7 +125,7 @@ Ma trận $A = \begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$ của @ex:canf-fie
 :::
 
 ::: figure fig:canf-field-change {fig=a4-canf-field-change width=0.9}
-Ma trận thực $A$ của @ex:canf-field-change. Bên trái: $A$ tác động trên $\mathbb{R}^2$, nơi nó quay mỗi vectơ một góc $45$ độ và kéo dãn nó theo hệ số $\sqrt{2}$, nên không đường thẳng nào qua $0$ được biến thành chính nó. Bên phải: các giá trị riêng $1 + i$ và $1 - i$ của nó trong mặt phẳng phức, cho dạng Jordan $\operatorname{diag}(1 + i, 1 - i)$ trên $\mathbb{C}$.
+Ma trận thực $A$ của @ex:canf-field-change. Bên trái: $A$ tác động trên $\mathbb{R}^2$, nơi nó quay mỗi vectơ một góc $45$ độ và kéo dãn nó theo hệ số $\sqrt{2}$, nên không đường thẳng nào qua $0$ được biến thành chính nó. Bên phải: các trị riêng $1 + i$ và $1 - i$ của nó trong mặt phẳng phức, cho dạng Jordan $\operatorname{diag}(1 + i, 1 - i)$ trên $\mathbb{C}$.
 :::
 
 ::: check chk:canf-jordan

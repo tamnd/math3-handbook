@@ -205,6 +205,7 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
 - hyperbolic: the registry terms hyperbolic-sine, hyperbolic-cosine and hyperbolic-distance-disc, and their uses in N1, N5 and G3 (with the label of n5-conf-types), change from "hypebolic" to "hyperbolic", the form of every other registry term (G2, G3, N5). The hyperbola keeps "hypebol" (section 1).
 - topology, topological: write "tôpô" as one word, never "tô pô". The registry terms in D.yaml (thứ tự tôpô, thuật toán sắp xếp tôpô, minor tôpô) and N.yaml (tính chất tôpô, đường cong sin của nhà tôpô, liên hợp tôpô, bắc cầu tôpô, trộn tôpô, tương đương tôpô địa phương, entropy tôpô), the chapter titles of D12 Ch6 and N10 Ch10, and all vi text use "tôpô". A new translation uses "tôpô" too.
+- eigenvalue: write "trị riêng", never "giá trị riêng", in all volumes (section 1). The N.yaml terms are "bài toán trị riêng" (eigenvalue-problem) and "trị riêng cộng hưởng" (resonant eigenvalues). "giá trị riêng" stays only where it is not an eigenvalue: "giá trị riêng lẻ" (an individual value, S21, S22), "its own value" (F6 Ch4, P3 Ch4) and "separate values" (F4 Ch4).
 
 ## 5. Words outside the registry
 

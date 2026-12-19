@@ -10,7 +10,7 @@ Trên một mặt cực tiểu hai độ cong chính là hai số đối nhau. M
 
 ## Ánh xạ Gauss bảo giác
 
-Cho $S$ là một mặt cực tiểu với [[gauss-map|ánh xạ Gauss]] $N$. Tại mỗi điểm toán tử hình dạng $W_{\mathbf{p}} = -dN_{\mathbf{p}}$ là tự liên hợp (@thm:gmap-self-adjoint). Vậy $dN_{\mathbf{p}}$ tự liên hợp với các giá trị riêng $-k_1$ và $-k_2$, và $H = 0$ nói rằng $k_2 = -k_1$.
+Cho $S$ là một mặt cực tiểu với [[gauss-map|ánh xạ Gauss]] $N$. Tại mỗi điểm toán tử hình dạng $W_{\mathbf{p}} = -dN_{\mathbf{p}}$ là tự liên hợp (@thm:gmap-self-adjoint). Vậy $dN_{\mathbf{p}}$ tự liên hợp với các trị riêng $-k_1$ và $-k_2$, và $H = 0$ nói rằng $k_2 = -k_1$.
 
 ::: proposition prop:msf-nonpositive (Mặt cực tiểu có $K \le 0$)
 Một mặt cực tiểu có $K = -k_1^2 \le 0$ tại mọi điểm, và $K = 0$ đúng tại các điểm dẹt của nó.

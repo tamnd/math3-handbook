@@ -117,5 +117,5 @@ Các số đến $30$ không phải là lũy thừa của số nguyên tố là 
 :::
 
 ::: solution exr:rpp-incidence-matrix
-Phần tử $(i, k)$ của $MM^{T}$ là số đường thẳng chứa cả điểm $i$ và điểm $k$. Với $i = k$, nó bằng $n + 1$, theo @thm:rpp-counts. Với $i \ne k$, nó bằng $1$, theo P1. Vậy $MM^{T} = nI + J$. Vectơ toàn số một là một vectơ riêng của $J$ với giá trị riêng $N$, và các vectơ có tổng các phần tử bằng $0$ là các vectơ riêng với giá trị riêng $0$. Vậy $nI + J$ có giá trị riêng $n + N = (n + 1)^2$ một lần và $n$ với bội $N - 1$. Định thức $(n + 1)^2 n^{N - 1}$ của nó khác $0$, và nó bằng $\det(M)^2$, nên $M$ khả nghịch.
+Phần tử $(i, k)$ của $MM^{T}$ là số đường thẳng chứa cả điểm $i$ và điểm $k$. Với $i = k$, nó bằng $n + 1$, theo @thm:rpp-counts. Với $i \ne k$, nó bằng $1$, theo P1. Vậy $MM^{T} = nI + J$. Vectơ toàn số một là một vectơ riêng của $J$ với trị riêng $N$, và các vectơ có tổng các phần tử bằng $0$ là các vectơ riêng với trị riêng $0$. Vậy $nI + J$ có trị riêng $n + N = (n + 1)^2$ một lần và $n$ với bội $N - 1$. Định thức $(n + 1)^2 n^{N - 1}$ của nó khác $0$, và nó bằng $\det(M)^2$, nên $M$ khả nghịch.
 :::

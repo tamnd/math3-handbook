@@ -89,15 +89,15 @@ $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\
 Hàng khối thứ nhất là $r + A x = b$, và hàng thứ hai là $A^{\mathsf T} r / \alpha = 0$. Vậy $(r/\alpha, x)$ là nghiệm của @eq:qrl-augmented khi và chỉ khi $x$ là một nghiệm bình phương tối thiểu với phần dư $r$ (@thm:normal-equations).
 
 ::: proposition prop:qrl-augmented (Phổ của ma trận mở rộng)
-Cho $A \in \mathbb{R}^{m \times n}$ với $m \ge n$ có các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$, và cho $\alpha > 0$. Ma trận đối xứng $K_\alpha$ có giá trị riêng $\alpha$ với bội ít nhất $m - n$, và $2n$ giá trị riêng
+Cho $A \in \mathbb{R}^{m \times n}$ với $m \ge n$ có các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$, và cho $\alpha > 0$. Ma trận đối xứng $K_\alpha$ có trị riêng $\alpha$ với bội ít nhất $m - n$, và $2n$ trị riêng
 $$ \lambda_i^{\pm} = \frac{\alpha}{2} \pm \sqrt{\frac{\alpha^{2}}{4} + \sigma_i^{2}} \qquad (i = 1, \dots, n) . $$ {#eq:qrl-augmented-eigenvalues}
-Vậy $K_\alpha$ khả nghịch khi và chỉ khi $A$ có hạng cột đầy đủ, và khi đó nó có $m$ giá trị riêng dương và $n$ giá trị riêng âm.
+Vậy $K_\alpha$ khả nghịch khi và chỉ khi $A$ có hạng cột đầy đủ, và khi đó nó có $m$ trị riêng dương và $n$ trị riêng âm.
 :::
 
 ::: proof
 Cho $A = U \Sigma V^{\mathsf T}$ là một SVD đầy đủ, với các cột $u_i$ của $U$ và $v_i$ của $V$. Với $i > n$, $A^{\mathsf T} u_i = 0$, nên $K_\alpha (u_i, 0) = (\alpha u_i, 0)$: đây là $m - n$ vectơ riêng độc lập ứng với $\alpha$. Với $i \le n$, thử $(s u_i, t v_i)$. Vì $A v_i = \sigma_i u_i$ và $A^{\mathsf T} u_i = \sigma_i v_i$,
 $$ K_\alpha \begin{bmatrix} s u_i \\ t v_i \end{bmatrix} = \begin{bmatrix} (\alpha s + \sigma_i t) u_i \\ \sigma_i s v_i \end{bmatrix} . $$
-Vectơ này bằng $\lambda (s u_i, t v_i)$ khi $\alpha s + \sigma_i t = \lambda s$ và $\sigma_i s = \lambda t$, tức là khi $(s, t)$ là một vectơ riêng của $\begin{bmatrix} \alpha & \sigma_i \\ \sigma_i & 0 \end{bmatrix}$. Các giá trị riêng của ma trận này là các nghiệm của $\lambda^{2} - \alpha \lambda - \sigma_i^{2} = 0$, chính là @eq:qrl-augmented-eigenvalues. $m - n + 2n = m + n$ vectơ riêng tìm được trực giao với nhau, nên đó là tất cả. Nghiệm $\lambda_i^{-}$ bằng 0 khi và chỉ khi $\sigma_i = 0$, và ngược lại thì $\lambda_i^{-} < 0 < \alpha < \lambda_i^{+}$.
+Vectơ này bằng $\lambda (s u_i, t v_i)$ khi $\alpha s + \sigma_i t = \lambda s$ và $\sigma_i s = \lambda t$, tức là khi $(s, t)$ là một vectơ riêng của $\begin{bmatrix} \alpha & \sigma_i \\ \sigma_i & 0 \end{bmatrix}$. Các trị riêng của ma trận này là các nghiệm của $\lambda^{2} - \alpha \lambda - \sigma_i^{2} = 0$, chính là @eq:qrl-augmented-eigenvalues. $m - n + 2n = m + n$ vectơ riêng tìm được trực giao với nhau, nên đó là tất cả. Nghiệm $\lambda_i^{-}$ bằng 0 khi và chỉ khi $\sigma_i = 0$, và ngược lại thì $\lambda_i^{-} < 0 < \alpha < \lambda_i^{+}$.
 :::
 
 Việc chọn $\alpha$ là quan trọng. Với $\alpha = 1$ và $\lVert A \rVert_2 = 1$, $\lambda_1^{+} \approx 1.618$ và $\lvert \lambda_n^{-} \rvert \approx \sigma_n^{2}$, nên $\kappa_2(K_1) \approx 1.618 \kappa^{2}$, tệ như hệ phương trình chuẩn. Với $\alpha = \sigma_n / \sqrt{2}$, $\lambda_n^{-} = -\alpha$ và $\kappa_2(K_\alpha) \approx \sqrt{2} \kappa$ [@bjorck1996, Chapter 2]. Phép kiểm thử `TestAugmentedEigenvalues` tìm được $\kappa_2(K_\alpha) = 141.9$ với $\kappa = 100$.
@@ -107,5 +107,5 @@ Hệ mở rộng không tạo ra $A^{\mathsf T} A$. Với $A$ thưa, $K_\alpha$ 
 ::: check chk:qrl-ls-condition
 1. Với $b \in \operatorname{range}(A)$, $\theta$ và cận @eq:qrl-ls-perturbation bằng bao nhiêu?
 2. Tại sao chứng minh của @thm:qrl-ls-backward-stable cần cùng một $Q$ cho các cột của $A$ và cho $b$?
-3. Với $\alpha = 1$ và $\sigma_n = 10^{-3}$, giá trị riêng $\lambda_n^{-}$ bằng bao nhiêu, với hai chữ số?
+3. Với $\alpha = 1$ và $\sigma_n = 10^{-3}$, trị riêng $\lambda_n^{-}$ bằng bao nhiêu, với hai chữ số?
 :::

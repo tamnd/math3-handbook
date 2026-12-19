@@ -89,7 +89,7 @@ $$ \max_{x \in \Delta} f(x) = \frac{1}{2}\left(1 - \frac{1}{\omega(G)}\right) . 
 
 Cận dưới thì dễ. Đặt khối lượng $1/\omega$ lên mỗi đỉnh của một clique lớn nhất $K$ và $0$ ở các đỉnh khác. Khi đó $f(x) = \binom{\omega}{2} / \omega^2 = \frac{1}{2}(1 - 1/\omega)$. Cận trên dời khối lượng giữa hai đỉnh không kề nhau, giống như phép đối xứng hóa dời các cạnh (@exr:tur-motzkin-straus).
 
-Bây giờ cho $G$ không có $K_{r+1}$, nên $\omega(G) \le r$. Đặt khối lượng $1/n$ lên mọi đỉnh. Khi đó $f(x) = m/n^2$, và định lý cho $m/n^2 \le \frac{1}{2}(1 - 1/r)$. Đây lại là cận Turán $m \le (1 - 1/r)\, n^2/2$. Chương 10 trở lại dạng này với các giá trị riêng của $A$.
+Bây giờ cho $G$ không có $K_{r+1}$, nên $\omega(G) \le r$. Đặt khối lượng $1/n$ lên mọi đỉnh. Khi đó $f(x) = m/n^2$, và định lý cho $m/n^2 \le \frac{1}{2}(1 - 1/r)$. Đây lại là cận Turán $m \le (1 - 1/r)\, n^2/2$. Chương 10 trở lại dạng này với các trị riêng của $A$.
 
 ::: check chk:tur-more-proofs
 1. Tính chặn Caro-Wei của hình sao $K_{1,n}$ và so sánh nó với $\alpha(K_{1,n})$.

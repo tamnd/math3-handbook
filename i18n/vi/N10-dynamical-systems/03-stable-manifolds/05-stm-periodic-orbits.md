@@ -23,7 +23,7 @@ Trong bối cảnh này, cho $W^s_{\mathrm{loc}}(p)$ là đa tạp ổn định 
 :::
 
 ::: proof
-Theo @prop:hgr-cycle-multipliers, các giá trị riêng của $DP(p)$ là các nhân tử không tầm thường, nên $p$ là một điểm bất động hyperbolic của $P$, và @thm:stm-smooth cho đĩa $W^s_{\mathrm{loc}}(p) = W^s_{B_r}(p)$.
+Theo @prop:hgr-cycle-multipliers, các trị riêng của $DP(p)$ là các nhân tử không tầm thường, nên $p$ là một điểm bất động hyperbolic của $P$, và @thm:stm-smooth cho đĩa $W^s_{\mathrm{loc}}(p) = W^s_{B_r}(p)$.
 
 1. Ánh xạ thuộc lớp $C^k$ theo @thm:dep-differentiable. Đạo hàm của nó tại $(t, x)$ biến $(s, v)$, với $v$ tiếp xúc với đĩa, thành $s f(\varphi_t(x)) + D\varphi_t(x) v = D\varphi_t(x) \big( s f(x) + v \big)$, vì $D\varphi_t(x) f(x) = f(\varphi_t(x))$. Ma trận $D\varphi_t(x)$ khả nghịch, và $f(x)$ không tiếp xúc với $\Sigma$ khi $x$ gần $p$, nên đạo hàm là đơn ánh. Ảnh chứa quỹ đạo của $p$, tức là $\Gamma$.
 

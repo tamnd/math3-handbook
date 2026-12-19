@@ -75,7 +75,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:qrl-reflection-product
-1. $H v = v - 2 v = -v$, và $H w = w$ với mọi $w$ trực giao với $v$. Đây là $1 + (m - 1)$ vectơ riêng độc lập, và định thức là tích các giá trị riêng, bằng $-1$.
+1. $H v = v - 2 v = -v$, và $H w = w$ với mọi $w$ trực giao với $v$. Đây là $1 + (m - 1)$ vectơ riêng độc lập, và định thức là tích các trị riêng, bằng $-1$.
 2. Một tích các ma trận trực giao là ma trận trực giao, vì $(H_1 H_2)^{\mathsf T} H_1 H_2 = H_2^{\mathsf T} H_2 = I$. Định thức có tính nhân, nên tích của $k$ phép phản xạ có định thức $(-1)^{k}$.
 3. $A = Q R$ với $Q$ là tích của $k$ phép phản xạ đã dùng, nên $\det A = (-1)^{k} r_{11} \cdots r_{nn}$. Một bước với $x = 0$, khi `House` trả về $\beta = 0$, không dùng phép phản xạ nào và không được tính.
 :::
@@ -141,7 +141,7 @@ chính là @eq:qrl-wy với $k = 2$.
 :::
 
 ::: solution exr:qrl-augmented-scaling
-1. Các giá trị riêng là $\alpha$ và $\lambda_i^{\pm}$. Vì $\lambda_i^{+} \lambda_i^{-} = -\sigma_i^{2}$ và $\lambda_i^{+} + \lambda_i^{-} = \alpha$, $\lvert \lambda_i^{-} \rvert = \sqrt{\alpha^{2}/4 + \sigma_i^{2}} - \alpha/2$ tăng theo $\sigma_i$, và $\lambda_i^{+} > \alpha$. Vậy độ lớn nhỏ nhất là $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, và độ lớn lớn nhất là $\lambda_1^{+}$, vượt $\lvert \lambda_1^{-} \rvert = \lambda_1^{+} - \alpha$.
+1. Các trị riêng là $\alpha$ và $\lambda_i^{\pm}$. Vì $\lambda_i^{+} \lambda_i^{-} = -\sigma_i^{2}$ và $\lambda_i^{+} + \lambda_i^{-} = \alpha$, $\lvert \lambda_i^{-} \rvert = \sqrt{\alpha^{2}/4 + \sigma_i^{2}} - \alpha/2$ tăng theo $\sigma_i$, và $\lambda_i^{+} > \alpha$. Vậy độ lớn nhỏ nhất là $\min(\alpha, \lvert \lambda_n^{-} \rvert)$, và độ lớn lớn nhất là $\lambda_1^{+}$, vượt $\lvert \lambda_1^{-} \rvert = \lambda_1^{+} - \alpha$.
 2. Với $\alpha = \sigma_n/\sqrt{2}$, $\sigma_n^{2} = 2 \alpha^{2}$ và $\lvert \lambda_n^{-} \rvert = \sqrt{\alpha^{2}/4 + 2 \alpha^{2}} - \alpha/2 = \tfrac32 \alpha - \tfrac12 \alpha = \alpha$. Vậy $\kappa_2(K_\alpha) = \lambda_1^{+}/\alpha = \tfrac12 + \sqrt{\tfrac14 + \sigma_1^{2}/\alpha^{2}} = \tfrac12 + \sqrt{\tfrac14 + 2 \kappa^{2}}$. Vì $\sqrt{a + b} \le \sqrt{a} + \sqrt{b}$, giá trị này không quá $1 + \sqrt{2} \kappa$.
 3. $\lambda_1^{+} = \tfrac12 + \sqrt{\tfrac54} \approx 1.618$, và $\lvert \lambda_n^{-} \rvert = \sigma_n^{2} / (\sqrt{\tfrac14 + \sigma_n^{2}} + \tfrac12) \le \sigma_n^{2} \le 1 = \alpha$. Vậy $\kappa_2(K_1) \ge 1.618/\sigma_n^{2} = 1.618 \kappa^{2}$.
 :::
@@ -153,7 +153,7 @@ chính là @eq:qrl-wy với $k = 2$.
 :::
 
 ::: solution exr:qrl-lauchli
-1. $A^{\mathsf T} A = \mathbf{1} \mathbf{1}^{\mathsf T} + \varepsilon^{2} I$, với $\mathbf{1} = (1, 1, 1)$. Các giá trị riêng của nó là $3 + \varepsilon^{2}$, ứng với $\mathbf{1}$, và $\varepsilon^{2}$ hai lần, ứng với các vectơ trực giao với $\mathbf{1}$. Các giá trị kỳ dị của $A$ là căn bậc hai của chúng, nên $\kappa_2(A) = \sqrt{3 + \varepsilon^{2}}/\varepsilon$.
+1. $A^{\mathsf T} A = \mathbf{1} \mathbf{1}^{\mathsf T} + \varepsilon^{2} I$, với $\mathbf{1} = (1, 1, 1)$. Các trị riêng của nó là $3 + \varepsilon^{2}$, ứng với $\mathbf{1}$, và $\varepsilon^{2}$ hai lần, ứng với các vectơ trực giao với $\mathbf{1}$. Các giá trị kỳ dị của $A$ là căn bậc hai của chúng, nên $\kappa_2(A) = \sqrt{3 + \varepsilon^{2}}/\varepsilon$.
 2. Các phần tử đường chéo $1 + \varepsilon^{2}$ được làm tròn thành 1, và các phần tử khác bằng 1. Ma trận được tính là $\mathbf{1} \mathbf{1}^{\mathsf T}$, có hạng 1.
 3. Cả hai phương pháp cho $r_{11} = 1$ và $\hat{q}_1 = (1, \varepsilon, 0, 0)$, rồi $r_{12} = 1$, $w = (0, -\varepsilon, \varepsilon, 0)$ và $\hat{q}_2 = (0, -1, 1, 0)/\sqrt{2}$. Vậy $\hat{q}_1^{\mathsf T} \hat{q}_2 = -\varepsilon/\sqrt{2}$ cho cả hai. Với cột 3, cả hai đều tính $r_{13} = 1$. Gram-Schmidt cổ điển tính $r_{23} = \hat{q}_2^{\mathsf T} a_3 = 0$, nên $w = (0, -\varepsilon, 0, \varepsilon)$ và $\hat{q}_3 = (0, -1, 0, 1)/\sqrt{2}$, với $\hat{q}_2^{\mathsf T} \hat{q}_3 = \tfrac12$. Gram-Schmidt cải biên tính $r_{23}$ từ $w = a_3 - \hat{q}_1 = (0, -\varepsilon, 0, \varepsilon)$, nên $r_{23} = \varepsilon/\sqrt{2}$, $w = (0, -\tfrac{\varepsilon}{2}, -\tfrac{\varepsilon}{2}, \varepsilon)$ và $\hat{q}_3 = (0, -1, -1, 2)/\sqrt{6}$, với $\hat{q}_2^{\mathsf T} \hat{q}_3 = 0$. Đường chéo của $\hat{R}$ là $1$, $\sqrt{2} \varepsilon$, $\sqrt{2} \varepsilon$ với phương pháp cổ điển và $1$, $\sqrt{2} \varepsilon$, $\sqrt{3/2} \, \varepsilon$ với phương pháp cải biên.
 :::

@@ -19,7 +19,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Ma trận
 
 4. Cho $A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$. Tính $e^{tA}$.
-5. Tìm các giá trị riêng và vectơ riêng của $A = \begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$. Sau đó giải $x' = Ax$ với $x(0) = (1, 0)$.
+5. Tìm các trị riêng và vectơ riêng của $A = \begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$. Sau đó giải $x' = Ax$ với $x(0) = (1, 0)$.
 6. Cho $J = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$. Tính $e^{tJ}$.
 7. Ma trận $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ có xác định dương không? Hãy đưa ra hai lý do.
 

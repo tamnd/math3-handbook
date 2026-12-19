@@ -49,7 +49,7 @@ Cho $\mathbf{f}$ thuộc lớp $C^1$ trên $W$ và ôtônôm, và cho $\mathbf{x
 $$ \frac{d}{dt} \mathbf{f}(\mathbf{x}(t)) = D\mathbf{f}(\mathbf{x}(t)) \, \mathbf{x}'(t) = A(t) \, \mathbf{f}(\mathbf{x}(t)) . $$
 Vậy $\mathbf{v}(t) = \mathbf{f}(\mathbf{x}(t))$ là nghiệm của hệ tuyến tính với giá trị ban đầu $\mathbf{f}(\boldsymbol{\xi})$, và $X(t) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\varphi_t(\boldsymbol{\xi}))$. Điều này có lý do. Dịch điểm xuất phát dọc theo quỹ đạo, từ $\boldsymbol{\xi}$ tới $\varphi_s(\boldsymbol{\xi})$, sẽ dịch nghiệm dọc theo quỹ đạo một khoảng thời gian như nhau: $\varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi})$. Đạo hàm theo $s$ tại $s = 0$ ở cả hai vế là vận tốc.
 
-Nếu quỹ đạo tuần hoàn với chu kỳ $T$ thì $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$, và $X(T) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\boldsymbol{\xi})$. Vậy $X(T)$ có giá trị riêng $1$ khi $\mathbf{f}(\boldsymbol{\xi}) \ne \mathbf{0}$. Các giá trị riêng khác của $X(T)$ quyết định xem các quỹ đạo gần đó có tiến tới quỹ đạo tuần hoàn không, và Chương 11 dùng chúng.
+Nếu quỹ đạo tuần hoàn với chu kỳ $T$ thì $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$, và $X(T) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\boldsymbol{\xi})$. Vậy $X(T)$ có trị riêng $1$ khi $\mathbf{f}(\boldsymbol{\xi}) \ne \mathbf{0}$. Các trị riêng khác của $X(T)$ quyết định xem các quỹ đạo gần đó có tiến tới quỹ đạo tuần hoàn không, và Chương 11 dùng chúng.
 :::
 
 ::: example ex:dep-variational-pendulum (Con lắc)

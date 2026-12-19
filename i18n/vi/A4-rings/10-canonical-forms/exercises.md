@@ -107,5 +107,5 @@ Dùng gói `examples/A4/canonical`.
 ## Cùng trao đổi
 
 - A2 đã cho ba chứng minh: một cho dạng hữu tỉ, một cho dạng Jordan và một cho Cayley-Hamilton. Chương này cho một định lý và đọc ra cả ba từ nó. Thảo luận với một người bạn xem mỗi cách tiếp cận dạy điều gì mà cách kia che khuất.
-- Dạng Jordan cần các giá trị riêng, còn dạng hữu tỉ thì không. Trao đổi với một người bạn xem bạn sẽ tính dạng nào bằng số học chính xác, và dạng nào bằng dấu phẩy động, nơi một thay đổi nhỏ của $A$ có thể thay đổi các khối.
+- Dạng Jordan cần các trị riêng, còn dạng hữu tỉ thì không. Trao đổi với một người bạn xem bạn sẽ tính dạng nào bằng số học chính xác, và dạng nào bằng dấu phẩy động, nơi một thay đổi nhỏ của $A$ có thể thay đổi các khối.
 - Một dự án nhỏ: với $q = 2, 3, 5$, liệt kê mọi ma trận cỡ $2 \times 2$ trên trường có $q$ phần tử, xếp chúng vào các lớp theo các nhân tử bất biến, và so sánh kích thước các lớp với @prop:canf-classes-gl2.

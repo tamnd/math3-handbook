@@ -20,10 +20,10 @@ Vậy câu hỏi là $f$ có liên hợp với chính $Df(p)$ bởi một ánh x
 
 ## Cộng hưởng
 
-::: definition def:hgr-resonance (Giá trị riêng cộng hưởng)
+::: definition def:hgr-resonance (Trị riêng cộng hưởng)
 Cho $\lambda_1, \ldots, \lambda_n$ là các trị riêng của một ma trận $A$, liệt kê kể cả bội. Một *cộng hưởng cấp $m$* là một hệ thức
 $$ \lambda_i = \lambda_1^{m_1} \lambda_2^{m_2} \cdots \lambda_n^{m_n} , $$ {#eq:hgr-resonance}
-với các số nguyên $m_j \ge 0$ và $m_1 + \cdots + m_n = m \ge 2$. Các trị riêng là **giá trị riêng cộng hưởng** nếu có một cộng hưởng ở một cấp nào đó.
+với các số nguyên $m_j \ge 0$ và $m_1 + \cdots + m_n = m \ge 2$. Các trị riêng là **trị riêng cộng hưởng** nếu có một cộng hưởng ở một cấp nào đó.
 :::
 
 Các trị riêng $2$ và $4$ là cộng hưởng, vì $4 = 2^2$. Các trị riêng $\frac12$ và $3$ không thỏa cộng hưởng nào: mọi tích $2^{-m_1} 3^{m_2}$ với $m_1 + m_2 \ge 2$ đều khác $\frac12$ và khác $3$, theo tính duy nhất của phân tích ra thừa số. Một cộng hưởng là điều cho phép một số hạng bậc hai trong $f$ sống sót qua mọi phép đổi tọa độ đa thức, như mệnh đề tiếp theo chỉ ra.

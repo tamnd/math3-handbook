@@ -16,7 +16,7 @@ với $\sigma = 10$, $\rho = 28$ và $\beta = 8/3$. Nói đại khái, $x$ đo t
 
 Các điểm cân bằng thỏa $y = x$, $x(\rho - 1 - z) = 0$ và $x^2 = \beta z$. Vậy chúng là gốc tọa độ và hai điểm
 $$ C_\pm = \big( \pm\sqrt{\beta(\rho - 1)}, \, \pm\sqrt{\beta(\rho - 1)}, \, \rho - 1 \big) = \big( \pm\sqrt{72}, \, \pm\sqrt{72}, \, 27 \big) . $$
-Tại gốc tọa độ ma trận Jacobi có khối $\begin{bmatrix} -10 & 10 \\ 28 & -1 \end{bmatrix}$ theo $(x, y)$, với vết $-11$ và định thức $-270$. Vậy nó có một giá trị riêng dương, khoảng $11.8$, và gốc tọa độ đẩy các nghiệm ra xa theo một hướng. Độ phân kỳ của trường là
+Tại gốc tọa độ ma trận Jacobi có khối $\begin{bmatrix} -10 & 10 \\ 28 & -1 \end{bmatrix}$ theo $(x, y)$, với vết $-11$ và định thức $-270$. Vậy nó có một trị riêng dương, khoảng $11.8$, và gốc tọa độ đẩy các nghiệm ra xa theo một hướng. Độ phân kỳ của trường là
 $$ \operatorname{div} \mathbf{f} = -\sigma - 1 - \beta = -\tfrac{41}{3} $$
 ở mọi nơi. Theo @prop:dep-volume mỗi miền các trạng thái ban đầu mất thể tích theo hệ số $e^{-41t/3}$.
 

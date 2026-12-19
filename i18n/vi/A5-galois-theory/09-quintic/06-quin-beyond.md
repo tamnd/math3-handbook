@@ -40,7 +40,7 @@ Vậy phương trình bậc năm giải được bằng một hàm nghịch đ�
 
 ## Giải bằng số
 
-Máy tính tìm các nghiệm của một đa thức bậc năm với độ chính xác tùy ý mà không cần công thức. Phép đếm Sturm của @alg:quin-sturm cô lập mỗi nghiệm thực trong một khoảng các số hữu tỉ, và phương pháp chia đôi hoặc phương pháp Newton thu hẹp khoảng đó. Với các nghiệm phức, người ta dùng phương pháp Durand-Kerner, hoặc các giá trị riêng của ma trận đồng hành. Nhóm Galois không giới hạn phương pháp nào trong số này. Định lý Abel-Ruffini là một định lý về một loại công thức, không phải về các nghiệm.
+Máy tính tìm các nghiệm của một đa thức bậc năm với độ chính xác tùy ý mà không cần công thức. Phép đếm Sturm của @alg:quin-sturm cô lập mỗi nghiệm thực trong một khoảng các số hữu tỉ, và phương pháp chia đôi hoặc phương pháp Newton thu hẹp khoảng đó. Với các nghiệm phức, người ta dùng phương pháp Durand-Kerner, hoặc các trị riêng của ma trận đồng hành. Nhóm Galois không giới hạn phương pháp nào trong số này. Định lý Abel-Ruffini là một định lý về một loại công thức, không phải về các nghiệm.
 
 ::: check chk:quin-beyond
 1. Cho $\alpha$ là một nghiệm của $x^5 - 4x + 2$, và $\beta = \alpha + 1$. Đa thức tối tiểu của $\beta$ là gì, và vì sao nhóm của nó là $S_5$?
