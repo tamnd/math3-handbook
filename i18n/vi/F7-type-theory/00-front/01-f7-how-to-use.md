@@ -73,7 +73,7 @@ Một λ-hạng thức được viết là $\lambda x.M$, với phép áp dụng
 
 ## Bốn phần
 
-Phần I, các Chương 1 tới 4, nói về phép tính λ và các kiểu đơn giản. Chương 1 định nghĩa phép tính λ không định kiểu, phép thế và các chỉ số de Bruijn, và chứng minh định lý Church-Rosser. Chương 2 thêm các kiểu đơn giản, tìm các kiểu chính, và chứng minh bằng phương pháp của Tait rằng mọi hạng thức có kiểu đều chuẩn hóa mạnh. Chương 3 là tương ứng Curry-Howard giữa suy diễn tự nhiên và các hạng thức có kiểu, với tính chất công thức con, bài toán có phần tử và các mô hình Kripke. Chương 4 chứng minh định lý khử phép cắt cho một phép tính dãy của logic mệnh đề trực giác.
+Phần I, các Chương 1 tới 4, nói về phép tính λ và các kiểu đơn giản. Chương 1 định nghĩa phép tính λ không định kiểu, phép thế và các chỉ số de Bruijn, và chứng minh định lý Church-Rosser. Chương 2 thêm các kiểu đơn giản, tìm các kiểu chính, và chứng minh bằng phương pháp của Tait rằng mọi hạng thức có kiểu đều chuẩn hóa mạnh. Chương 3 là tương ứng Curry-Howard giữa suy diễn tự nhiên và các hạng thức có kiểu, với tính chất công thức con, bài toán cư trú và các mô hình Kripke. Chương 4 chứng minh định lý khử phép cắt cho một phép tính dãy của logic mệnh đề trực giác.
 
 Phần II, các Chương 5 và 6, nói về tính đa hình. Chương 5 định nghĩa System F, mã hóa dữ liệu trong nó, và chứng minh định lý trừu tượng của Reynolds, từ đó suy ra các định lý tự do. Chương 6 chứng minh định lý chuẩn hóa của Girard bằng các ứng viên khả quy, cột mốc của cuốn sách, và cùng với nó là tính phi mâu thuẫn của logic mệnh đề trực giác bậc hai.
 
