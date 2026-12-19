@@ -1396,6 +1396,8 @@ symbols:
     local:
       - meaning: the degree of a nonzero polynomial f, the largest power of x with a nonzero coefficient
         scope: A4/05-polynomial-rings
+      - meaning: the degree of a smooth map F between compact connected oriented manifolds of the same dimension
+        scope: G4/10-de-rham
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1427,6 +1429,8 @@ symbols:
         scope: T1/06-sums-of-squares
       - meaning: the Euler characteristic V - E + F of a triangulation, of a regular region or of a compact surface
         scope: G3/10-global-gauss-bonnet
+      - meaning: the Euler characteristic of a manifold M, the alternating sum of its Betti numbers
+        scope: G4/10-de-rham
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3465,6 +3469,9 @@ symbols:
     meaning: the bias b_T(\theta) of an estimator T of g(\theta), the mean of T under P_\theta minus g(\theta)
     concept: estimator-bias
     volume: P2
+    local:
+      - meaning: the k-th Betti number b_k(M) of a manifold, the dimension of H^k(M)
+        scope: G4/10-de-rham
   - latex: '\operatorname{MSE}_{.}(.)'
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
@@ -4930,6 +4937,11 @@ symbols:
   - latex: '\operatorname{div} X'
     meaning: the divergence of a vector field X on a Riemannian manifold
     concept: riemannian-divergence
+    volume: G4
+  # G4 Manifolds, Chapter 10
+  - latex: 'H^{.}(.)'
+    meaning: the k-th de Rham cohomology group H^k(M) of a manifold M
+    concept: de-rham-cohomology
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
