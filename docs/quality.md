@@ -81,6 +81,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | F003 | The picture beside each figure program comes from the program as it is now; a picture with no record of its program is a warning | fault, warning |
 | F004 | Figures for each 1000 words of the chapter, against the target of the volume plan | planned |
 | F005 | Text in a figure uses only symbols of the notation registry | planned |
+| F006 | Each SVG picture of a figure, in English or in a language, is at most 300 KB | warning |
 
 ### Style (W)
 
@@ -119,6 +120,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | --- | --- | --- |
 | P001 | The web reader makes the pages of each volume, in English and in each language of the site | fault |
 | P002 | The blurb of a volume in the plan ("Why read it.") is one the site can show: paired `$`, closed braces, TeX only inside `$...$`, and no dash | fault |
+| P003 | Each formula of the web reader renders with KaTeX as the site renders it; with no node, a letter that KaTeX does not know inside \text is a warning | fault, warning |
 
 ### Code listings (X)
 
