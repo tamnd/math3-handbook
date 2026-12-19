@@ -11,7 +11,7 @@ Let $M$ be free with the basis $e_1, \dots, e_n$. Then $T^k(M)$ is free with the
 :::
 
 ::: proof
-Expand by $k$-linearity: these tensors generate. For a sequence $w = (i_1, \dots, i_k)$, the product of the coordinates $i_1$ of $x_1$, ..., $i_k$ of $x_k$ is $k$-linear. So it gives a linear form $L_w$ on $T^k(M)$ that is $1$ on the tensor of $w$ and $0$ on the others. Apply each $L_w$ to a relation to see that its coefficients are $0$.
+Expand by $k$-linearity: these tensors generate. For a sequence $w = (i_1, \dots, i_k)$, let $x_{j,i}$ be coordinate $i$ of $x_j$. The product $x_{1,i_1} \cdots x_{k,i_k}$ is $k$-linear. So it gives a linear form $L_w$ on $T^k(M)$ that is $1$ on the tensor of $w$ and $0$ on the others. Apply each $L_w$ to a relation to see that its coefficients are $0$.
 :::
 
 For $M = R^2$ with the basis $x, y$, we read the basis $x \otimes x$, $x \otimes y$, $y \otimes x$, $y \otimes y$ of $T^2(R^2)$ as the words $xx$, $xy$, $yx$, $yy$.
