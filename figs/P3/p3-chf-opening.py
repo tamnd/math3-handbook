@@ -34,7 +34,7 @@ def opening(a, b):
     for t, r in zip(TS, RE):
         a.point((float(t), r), color="series1", r=0.9)
     a.caption = r"real part, with $e^{-\lvert t \rvert}$"
-    b.axes(-5, 5, -0.05, 0.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[-0.04, 0, 0.04],
+    b.axes(-5, 5, -0.05, 0.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[-0.04, 0.04],
            origin=(-5, 0), over=0.5)
     b.region([(-5, -B), (5, -B), (5, B), (-5, B)], color="series2")
     for t, v in zip(TS, IM):

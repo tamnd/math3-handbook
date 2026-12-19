@@ -91,6 +91,13 @@ So the sum of independent Poisson variables with the means $\lambda$ and $\kappa
 Given a sample $x_1, \ldots, x_n$ and a real $t$, return the mean of the points $e^{itx_j}$, computed as the mean of $\cos tx_j$ plus $i$ times the mean of $\sin tx_j$.
 
 ```go file=examples/P3/charfn/charfn.go region=empirical
+var c, s float64
+for _, x := range xs {
+    c += math.Cos(t * x)
+    s += math.Sin(t * x)
+}
+n := float64(len(xs))
+return complex(c/n, s/n)
 ```
 :::
 

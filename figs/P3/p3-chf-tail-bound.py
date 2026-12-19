@@ -29,7 +29,7 @@ ALT = ("Two panels. (a) A V-shaped curve 1 - exp(-|t|) with its bottom 0 at t = 
 
 @figure("p3-chf-tail-bound", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def tailbound(a, b):
-    a.axes(-3, 3, 0, 1.05, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[0.5, 1], origin=(0, 0), over=0.4)
+    a.axes(-3, 3, 0, 1.05, xlabel="t", ylabel="", xticks=[-2, 2], yticks=[0.5, 1], origin=(0, 0), over=0.4)
     pts = [(-1 + j / 50, 1 - math.exp(-abs(-1 + j / 50))) for j in range(101)]
     a.region([(-1, 0)] + pts + [(1, 0)], color="series2")
     a.function(lambda t: 1 - math.exp(-abs(t)), -3, 3, n=301, color="series1", width=0.9)
