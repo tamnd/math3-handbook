@@ -1,7 +1,7 @@
 ---
 title: Độc lập đại số
 source: content/A5-galois-theory/11-algebraic-closure/04-aclo-independence.md
-source_hash: ""
+source_hash: "2ded3bcc"
 translator: agent
 reviewed_by: ""
 ---

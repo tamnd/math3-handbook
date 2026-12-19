@@ -1,7 +1,7 @@
 ---
 title: Mở rộng siêu việt thuần túy và định lý Lüroth
 source: content/A5-galois-theory/11-algebraic-closure/06-aclo-luroth.md
-source_hash: ""
+source_hash: "6830a207"
 translator: agent
 reviewed_by: ""
 ---

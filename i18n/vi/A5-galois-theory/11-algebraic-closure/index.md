@@ -1,7 +1,7 @@
 ---
 title: Bao đóng đại số và cơ sở siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/index.md
-source_hash: ""
+source_hash: "000efbd7"
 translator: agent
 reviewed_by: ""
 ---

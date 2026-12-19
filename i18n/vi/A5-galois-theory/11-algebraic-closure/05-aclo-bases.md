@@ -1,7 +1,7 @@
 ---
 title: Cơ sở siêu việt và bậc siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: ""
+source_hash: "5b7c44c0"
 translator: agent
 reviewed_by: ""
 ---

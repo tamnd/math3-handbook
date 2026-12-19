@@ -1,7 +1,7 @@
 ---
 title: Tính đếm được của các số đại số và định lý Liouville
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: ""
+source_hash: "dcdc597d"
 translator: agent
 reviewed_by: ""
 ---

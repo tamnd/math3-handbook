@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất của bao đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: ""
+source_hash: "3a2f4519"
 translator: agent
 reviewed_by: ""
 ---

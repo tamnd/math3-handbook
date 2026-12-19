@@ -1,7 +1,7 @@
 ---
 title: Trường đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/01-aclo-closed.md
-source_hash: ""
+source_hash: "00473e92"
 translator: agent
 reviewed_by: ""
 ---
