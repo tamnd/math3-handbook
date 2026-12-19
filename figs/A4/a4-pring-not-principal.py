@@ -30,7 +30,8 @@ ALT = ("Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Le
 def grid(c, members, shades, title):
     c.axes(0, M + 0.4, 0, M + 0.4, xlabel="i", ylabel="j", xticks=list(range(M + 1)), yticks=list(range(1, M + 1)))
     for x0, y0 in shades:
-        c.region([(x0 - 0.25, y0 - 0.25), (M + 0.3, y0 - 0.25), (M + 0.3, M + 0.3), (x0 - 0.25, M + 0.3)],
+        x0 = x0 - 0.25 if x0 else -0.1                           # clear of the tick labels of the j axis
+        c.region([(x0, y0 - 0.25), (M + 0.3, y0 - 0.25), (M + 0.3, M + 0.3), (x0, M + 0.3)],
                  color="accent")
     for p in PTS:
         c.point(p, color="accent" if p in members else "muted", hollow=p not in members, r=2.0)

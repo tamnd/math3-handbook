@@ -37,7 +37,7 @@ def block(c, n):
         c.path([(x, y), (x + 1, y), (x + 1, y + 1), (x, y + 1)], closed=True, color="white", width=0.5, fill=fill)
         c.label((x + 0.5, y + 0.5), str(a), pos="center", size="tiny", color="white" if nil else "ink")
         if a in IDEM[n]:
-            c.circle((x + 0.5, y + 0.5), 0.47, color="ink", width=style.VECTOR)
+            c.circle((x + 0.5, y + 0.5), 0.46, color="ink", width=style.AXIS)
     c.caption = rf"$\mathbb{{Z}}/{n}$: {len(NIL[n])} nilpotents"
 
 

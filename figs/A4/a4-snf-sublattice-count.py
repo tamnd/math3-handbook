@@ -48,7 +48,7 @@ ALT = ("A bar chart for n from 1 to 40 with the vertical axis from 0 to 100. Eac
 
 @figure("a4-snf-sublattice-count", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def count(c):
-    c.axes(0, NMAX + 0.8, 0, 100, xlabel="n", ylabel="", xticks=[1, 10, 20, 30, 40], yticks=[0, 25, 50, 75, 100],
+    c.axes(0, NMAX + 0.8, 0, 105, xlabel="n", ylabel="", xticks=[1, 10, 20, 30, 40], yticks=[0, 25, 50, 75, 100],
            grid=False, over=1.0)
     w = 0.36
     for n in TOTAL:

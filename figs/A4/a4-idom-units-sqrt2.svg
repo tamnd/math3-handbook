@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.24pt" height="224.95pt" viewBox="0 0 324.24 224.95">
 <!-- figure a4-idom-units-sqrt2 from figs/A4/a4-idom-units-sqrt2.py, function hyperbolas; fig:idom-units-sqrt2 -->
-<metadata id="m3-figure">{"name": "a4-idom-units-sqrt2", "source": "figs/A4/a4-idom-units-sqrt2.py", "function": "hyperbolas", "labels": ["fig:idom-units-sqrt2"], "sha256": "fbba36d8e32707eab1cfa4ed074d12058e0a88897ca9d4343a1171fb2ac21fbf", "alt": "The plane with coordinates a and b, and two hyperbolas: a² - 2b² = 1, opening left and right, and a² - 2b² = -1, opening up and down. Dots mark the units: (±1, 0), (±1, ±1), (±3, ±2) and (±7, ±5). Arrows join (1, 0) to (1, 1), to (3, 2) and to (7, 5), alternating between the two hyperbolas. A key below the middle names the two curves."}</metadata>
+<metadata id="m3-figure">{"name": "a4-idom-units-sqrt2", "source": "figs/A4/a4-idom-units-sqrt2.py", "function": "hyperbolas", "labels": ["fig:idom-units-sqrt2"], "sha256": "733991dd2b385e62a7461f88f9024151f9485cf361a1454e82b3fdcdf4a6a685", "alt": "The plane with coordinates a and b, and two hyperbolas: a² - 2b² = 1, opening left and right, and a² - 2b² = -1, opening up and down. Dots mark the units: (±1, 0), (±1, ±1), (±3, ±2) and (±7, ±5). Arrows join (1, 0) to (1, 1), to (3, 2) and to (7, 5), alternating between the two hyperbolas. A key below the middle names the two curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,9 +112,9 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-1" x="154.427" y="9.264"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 185.29 114.42 L 181.07 114.42 C 180.52 114.42 180.07 114.86 180.07 115.41 L 180.07 120.65 C 180.07 121.2 180.52 121.64 181.07 121.64 L 185.29 121.64 C 185.84 121.64 186.29 121.2 186.29 120.65 L 186.29 115.41 C 186.29 114.86 185.84 114.42 185.29 114.42 Z M 185.29 114.42 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 175.6 114.42 L 171.37 114.42 C 170.82 114.42 170.38 114.86 170.38 115.41 L 170.38 120.65 C 170.38 121.2 170.82 121.64 171.37 121.64 L 175.6 121.64 C 176.14 121.64 176.59 121.2 176.59 120.65 L 176.59 115.41 C 176.59 114.86 176.14 114.42 175.6 114.42 Z M 175.6 114.42 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="181.562" y="120.141"/>
+<use xlink:href="#glyph-1-0" x="171.865" y="120.141"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 175.6 88.2 L 171.9 88.2 C 171.35 88.2 170.9 88.64 170.9 89.19 L 170.9 93.34 C 170.9 93.89 171.35 94.34 171.9 94.34 L 175.6 94.34 C 176.14 94.34 176.59 93.89 176.59 93.34 L 176.59 89.19 C 176.59 88.64 176.14 88.2 175.6 88.2 Z M 175.6 88.2 "/>
 <g fill="#1f2328">

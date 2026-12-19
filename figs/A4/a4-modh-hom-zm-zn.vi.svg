@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.21pt" height="99.05pt" viewBox="0 0 319.21 99.05">
 <!-- figure a4-modh-hom-zm-zn from figs/A4/a4-modh-hom-zm-zn.py, function hom; fig:modh-hom-zm-zn -->
-<metadata id="m3-figure">{"name": "a4-modh-hom-zm-zn", "source": "figs/A4/a4-modh-hom-zm-zn.py", "function": "hom", "labels": ["fig:modh-hom-zm-zn"], "sha256": "d99b4a85a3042646803cf1545cf78bd66f6568cb1e2f96acbb19c8fe755b2c67", "alt": "Two panels. In each, four dots on a small circle on the left are labelled 0 to 3, for Z/4, and six dots on a larger circle on the right are labelled 0 to 5, for Z/6. Left panel: arrows from all four dots of Z/4 meet at 0 of Z/6. Right panel: arrows run from 0 and 2 to 0, and from 1 and 3 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "a4-modh-hom-zm-zn", "source": "figs/A4/a4-modh-hom-zm-zn.py", "function": "hom", "labels": ["fig:modh-hom-zm-zn"], "sha256": "be49f58ff6950ef99a581e473ffca321834ddef2a82faf58678239983cc41c33", "alt": "Two panels. In each, four dots on a small circle on the left are labelled 0 to 3, for Z/4, and six dots on a larger circle on the right are labelled 0 to 5, for Z/6. Left panel: arrows from all four dots of Z/4 meet at 0 of Z/6. Right panel: arrows run from 0 and 2 to 0, and from 1 and 3 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,7 +66,7 @@
 <use xlink:href="#glyph-0-0" x="27.999" y="19.254"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="51.447" y="43.338"/>
+<use xlink:href="#glyph-0-1" x="38.103" y="43.338"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="27.999" y="67.346"/>
@@ -87,10 +87,10 @@
 <use xlink:href="#glyph-0-3" x="116.387" y="73.439"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="90.355" y="60.439"/>
+<use xlink:href="#glyph-0-4" x="102.829" y="49.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="90.355" y="26.181"/>
+<use xlink:href="#glyph-0-5" x="102.829" y="37.592"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="64.3" y="8.273"/>
@@ -132,7 +132,7 @@
 <use xlink:href="#glyph-0-0" x="195.762" y="19.254"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="219.21" y="43.338"/>
+<use xlink:href="#glyph-0-1" x="205.867" y="43.338"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="195.762" y="67.346"/>
@@ -153,10 +153,10 @@
 <use xlink:href="#glyph-0-3" x="284.15" y="73.439"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="258.119" y="60.439"/>
+<use xlink:href="#glyph-0-4" x="270.592" y="49.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="258.119" y="26.181"/>
+<use xlink:href="#glyph-0-5" x="270.592" y="37.592"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="229.927" y="8.273"/>

@@ -45,7 +45,7 @@ def draw(c, mid, names, f, g, title, split):
         c.label((XS[2], YE[x]), str(x), pos="right", size="footnotesize")
     for i, m in enumerate(mid):
         c.point(pos[m], r=2.0, color="accent" if g(m) == 1 else "ink")
-        c.label(pos[m], names[i], pos="above", size="scriptsize", gap=2.4)
+        c.label(pos[m], names[i], pos="left" if split and m == mid[-1] else "above", size="scriptsize", gap=2.4)
     for x in (0, 1):
         p, q = (XS[0], YE[x]), pos[f(x)]
         c.arrow((p[0] + 0.12, p[1] + 0.12 * (q[1] - p[1]) / 1.5), (q[0] - 0.12, q[1] - 0.12 * (q[1] - p[1]) / 1.5),

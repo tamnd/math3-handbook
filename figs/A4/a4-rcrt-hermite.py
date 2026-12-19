@@ -31,7 +31,8 @@ ALT = ("The graph of f = x + x^2 - x^3 for x from -0.6 to 1.5. It passes through
 
 @figure("a4-rcrt-hermite", size=(WIDE, 2.2), alt=ALT)
 def hermite(c):
-    c.axes(-0.7, 1.6, -0.6, 1.5, xlabel="x", ylabel="", xticks=[1], yticks=[1])
+    c.axes(-0.7, 1.6, -0.6, 1.5, xlabel="x", ylabel="", xticks=[1], yticks=[1], zero="")
+    c.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)
     c.function(f, -0.6, 1.5, ymax=1.5, color="accent", width=style.CURVE)
     for a in (0, 1):
         s, h = df(a), 0.35

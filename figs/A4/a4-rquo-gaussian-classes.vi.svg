@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.76pt" height="204.74pt" viewBox="0 0 288.76 204.74">
 <!-- figure a4-rquo-gaussian-classes from figs/A4/a4-rquo-gaussian-classes.py, function gaussian; fig:rquo-gaussian-classes -->
-<metadata id="m3-figure">{"name": "a4-rquo-gaussian-classes", "source": "figs/A4/a4-rquo-gaussian-classes.py", "function": "gaussian", "labels": ["fig:rquo-gaussian-classes"], "sha256": "5513e77d14da0327eb0760a5360069760d0920b9f6638dd10118445f0b67c591", "alt": "An eight by eight grid of Gaussian integers, with dashed lines that cut the plane into three by three tiles. The tile with corners 0 and 2 + 2i is shaded, and its nine points are labelled 0, 1, 2, i, 1 + i, 2 + i, 2i, 1 + 2i and 2 + 2i. Every other point is a small grey dot. Arrows from 0 to 3 and from 0 to 3i show the shifts that move the tile onto its neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "a4-rquo-gaussian-classes", "source": "figs/A4/a4-rquo-gaussian-classes.py", "function": "gaussian", "labels": ["fig:rquo-gaussian-classes"], "sha256": "b05fb8b0e058c3b8e27f7df6e68b6713255f7d4ebf16baa0647bd4802d9aa103", "alt": "An eight by eight grid of Gaussian integers, with dashed lines that cut the plane into three by three tiles. The tile with corners 0 and 2 + 2i is shaded, and its nine points are labelled 0, 1, 2, i, 1 + i, 2 + i, 2i, 1 + 2i and 2 + 2i. Every other point is a small grey dot. Arrows from 0 to 3 and from 0 to 3i show the shifts that move the tile onto its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,48 +159,48 @@
 <use xlink:href="#glyph-0-1" x="71.86" y="97.863"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="93.619" y="147.762"/>
+<use xlink:href="#glyph-0-3" x="88.185" y="148.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="93.619" y="122.833"/>
+<use xlink:href="#glyph-0-3" x="83.583" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="98.404" y="122.833"/>
+<use xlink:href="#glyph-0-4" x="88.368" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="104.464" y="122.833"/>
+<use xlink:href="#glyph-0-1" x="94.428" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="93.619" y="97.863"/>
+<use xlink:href="#glyph-0-3" x="81.964" y="98.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="98.404" y="97.863"/>
+<use xlink:href="#glyph-0-4" x="86.749" y="98.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="104.464" y="97.863"/>
-<use xlink:href="#glyph-0-1" x="107.703" y="97.863"/>
+<use xlink:href="#glyph-0-2" x="92.808" y="98.741"/>
+<use xlink:href="#glyph-0-1" x="96.047" y="98.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="118.618" y="147.776"/>
+<use xlink:href="#glyph-0-2" x="113.184" y="148.654"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="118.618" y="122.833"/>
+<use xlink:href="#glyph-0-2" x="108.582" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="123.403" y="122.833"/>
+<use xlink:href="#glyph-0-4" x="113.367" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="129.462" y="122.833"/>
+<use xlink:href="#glyph-0-1" x="119.426" y="123.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="118.618" y="97.863"/>
+<use xlink:href="#glyph-0-2" x="106.962" y="98.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="123.403" y="97.863"/>
+<use xlink:href="#glyph-0-4" x="111.747" y="98.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="129.462" y="97.863"/>
-<use xlink:href="#glyph-0-1" x="132.701" y="97.863"/>
+<use xlink:href="#glyph-0-2" x="117.807" y="98.741"/>
+<use xlink:href="#glyph-0-1" x="121.045" y="98.741"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="132.458" y="134.516"/>

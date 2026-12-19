@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.31pt" height="154.24pt" viewBox="0 0 196.31 154.24">
 <!-- figure a4-rcrt-hermite from figs/A4/a4-rcrt-hermite.py, function hermite; fig:rcrt-hermite -->
-<metadata id="m3-figure">{"name": "a4-rcrt-hermite", "source": "figs/A4/a4-rcrt-hermite.py", "function": "hermite", "labels": ["fig:rcrt-hermite"], "sha256": "b58e4bdf9fe3a52edfa968d071a652c43a90f7e141110eaf6fc3441f335ba798", "alt": "The graph of f = x + x^2 - x^3 for x from -0.6 to 1.5. It passes through (0, 0) with slope 1 and through (1, 1) with slope 0, and short tangent segments at the two points show the slopes."}</metadata>
+<metadata id="m3-figure">{"name": "a4-rcrt-hermite", "source": "figs/A4/a4-rcrt-hermite.py", "function": "hermite", "labels": ["fig:rcrt-hermite"], "sha256": "6421fe59478144e0549c984181c55fa9d58c2ce0c4e19e76af91e18334e666f6", "alt": "The graph of f = x + x^2 - x^3 for x from -0.6 to 1.5. It passes through (0, 0) with slope 1 and through (1, 1) with slope 0, and short tangent segments at the two points show the slopes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,7 +60,7 @@
 <use xlink:href="#glyph-1-0" x="66.675" y="56.341"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="67.437" y="123.111"/>
+<use xlink:href="#glyph-1-1" x="67.437" y="111.184"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="3.609" y="98.455"/>

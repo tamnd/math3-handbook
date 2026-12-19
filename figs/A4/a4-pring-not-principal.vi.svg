@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.69pt" height="182.12pt" viewBox="0 0 351.69 182.12">
 <!-- figure a4-pring-not-principal from figs/A4/a4-pring-not-principal.py, function not_principal; fig:pring-not-principal -->
-<metadata id="m3-figure">{"name": "a4-pring-not-principal", "source": "figs/A4/a4-pring-not-principal.py", "function": "not_principal", "labels": ["fig:pring-not-principal"], "sha256": "d0000f18dc459350aaa131efade2d20e81748a75d758a207092489dbabb5472f", "alt": "Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Left, the ideal (x, y): every dot is filled except the one at the corner, and two shaded strips, i at least 1 and j at least 1, overlap in the quadrant i, j at least 1. Right, the ideal (x): the dots with i at least 1 are filled and shaded, and the column i = 0 is hollow."}</metadata>
+<metadata id="m3-figure">{"name": "a4-pring-not-principal", "source": "figs/A4/a4-pring-not-principal.py", "function": "not_principal", "labels": ["fig:pring-not-principal"], "sha256": "b91394bf1ace57706a034759f1aadddbfefa95bd57eb73fed61f40a6b10f4c07", "alt": "Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Left, the ideal (x, y): every dot is filled except the one at the corner, and two shaded strips, i at least 1 and j at least 1, overlap in the quadrant i, j at least 1. Right, the ideal (x): the dots with i at least 1 are filled and shaded, and the column i = 0 is hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,7 +59,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.34 -147.38 L 25.34 -16.95 " transform="matrix(0.995, 0, 0, -0.995, -13.117, 0.672)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0, -0.995, -0.995, 0, 12.103, 19.089)"/>
 <path fill="#efdfe5" d="M 33.01 154.3 L 131.91 154.3 L 131.91 27.53 L 33.01 27.53 Z M 33.01 154.3 "/>
-<path fill="#efdfe5" d="M 5.14 126.43 L 131.91 126.43 L 131.91 27.53 L 5.14 27.53 Z M 5.14 126.43 "/>
+<path fill="#efdfe5" d="M 9.31 126.43 L 131.91 126.43 L 131.91 27.53 L 9.31 27.53 Z M 9.31 126.43 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.34 -148.88 L 25.34 -145.87 " transform="matrix(0.995, 0, 0, -0.995, -13.117, 0.672)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 53.35 -148.88 L 53.35 -145.87 " transform="matrix(0.995, 0, 0, -0.995, -13.117, 0.672)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 81.36 -148.88 L 81.36 -145.87 " transform="matrix(0.995, 0, 0, -0.995, -13.117, 0.672)"/>

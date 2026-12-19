@@ -90,10 +90,10 @@ GAP = 0.9
 def opening(a, b):
     for i, s in enumerate(STEPS):
         y = -i * GAP
-        a.rounded_rect(0, y - 0.3, 3.2, y + 0.3, 0.12, color="ink", width=0.6, fill=tint("accent", 0.88))
-        a.text((1.6, y), s, size="footnotesize")
+        a.rounded_rect(0, y - 0.3, 3.5, y + 0.3, 0.12, color="ink", width=0.6, fill=tint("accent", 0.88))
+        a.text((1.75, y), s, size="footnotesize")
         if i < 3:
-            a.arrow((1.6, y - 0.3), (1.6, y - GAP + 0.3), width=0.6)
+            a.arrow((1.75, y - 0.3), (1.75, y - GAP + 0.3), width=0.6)
     for j, (name, k, answer) in enumerate(SAMPLES):
         x = 1.3 * j
         b.label((x, 0.6), name, size="footnotesize")

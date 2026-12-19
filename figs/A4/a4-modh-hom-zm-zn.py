@@ -34,10 +34,10 @@ def draw(c, y, title):
     c.circle(CB, RB, color="light", width=0.5)
     for k, p in pa.items():
         c.point(p, r=2.0)
-        c.label(p, str(k), pos=90 - 90 * k, size="footnotesize", gap=3.2)
+        c.label(p, str(k), pos=180 if k == 1 else 90 - 90 * k, size="footnotesize", gap=3.2)
     for k, p in pb.items():
         c.point(p, r=2.0, color="accent" if k == 0 or (y and k == y) else "ink")
-        c.label(p, str(k), pos=90 - 60 * k, size="footnotesize", gap=3.2)
+        c.label(p, str(k), pos=270 - 60 * k if k in (4, 5) else 90 - 60 * k, size="footnotesize", gap=3.2)
     for k, p in pa.items():
         q = pb[(y * k) % N]
         d = (q[0] - p[0], q[1] - p[1])

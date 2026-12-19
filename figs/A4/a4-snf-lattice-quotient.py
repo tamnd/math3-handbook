@@ -47,4 +47,6 @@ def lattice_quotient(c):
             c.circle(p, 0.22, color="accent", width=0.8)
         c.point(p, color="ink" if p in LABEL else "muted", r=1.0)
     for p, (u, v) in LABEL.items():
-        c.label(p, f"{u},{v}", pos="below", size="scriptsize", gap=1.5)
+        pos, gap = {(0, 0): ("below", 7.5), (1, 2): (153, 2.5), (3, 1): (-72, 2.5),
+                    (2, 1): ("above", 1.5), (5, 2): ("above", 1.5)}.get(p, ("below", 1.5))
+        c.label(p, f"{u},{v}", pos=pos, size="scriptsize", gap=gap)

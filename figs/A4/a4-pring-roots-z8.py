@@ -21,7 +21,7 @@ ALT = ("Bars over the eight residues 0 to 7 of Z/8, with heights 7, 0, 3, 0, 7, 
 @figure("a4-pring-roots-z8", size=(FULL * 0.8, 2.0), aspect="auto", alt=ALT)
 def roots(c):
     c.axes(-0.6, 7.6, 0, 7.5, xlabel="a", ylabel="", xticks=list(range(N)), yticks=[0, 1, 3, 7],
-           yticklabels=["", "1", "3", "7"])
+           yticklabels=["", "1", "3", "7"], origin=(-0.6, 0))
     for a, v in enumerate(VALUES):
         if v:
             c.region([(a - 0.3, 0), (a + 0.3, 0), (a + 0.3, v), (a - 0.3, v)], color="accent", edge="accent",

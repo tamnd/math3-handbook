@@ -44,9 +44,11 @@ def division(left, right):
     for a in range(-1, 3):
         for b in range(-3, 2):
             c.point((a, b), r=1.3, color="muted")
-    c.point((qx, qy), "q = 1 - i", pos="below right", r=2.2, color="accent")
+    c.point((qx, qy), r=2.2, color="accent")
+    c.label((qx, qy - 0.5), "q = 1 - i", pos="below", color="accent")
     p = (QUO.real, QUO.imag)
-    c.point(p, "a/b", pos="left", r=2.2, hollow=True)
+    c.point(p, r=2.2, hollow=True)
+    c.label(p, "a/b", pos="left", gap=3.8, halo=True)
     c.arrow(p, (qx - 0.06, qy + 0.04), width=style.CTRL)
     c = right
     rb = math.sqrt(N)
@@ -56,6 +58,7 @@ def division(left, right):
     c.circle((0, 0), rb / math.sqrt(2), color="accent", width=style.CTRL, fill=None)
     c.region([(rb / math.sqrt(2) * math.cos(t / 36 * math.pi), rb / math.sqrt(2) * math.sin(t / 36 * math.pi))
               for t in range(72)], color="accent")
-    c.point((B.real, B.imag), "b = 1 + 8i", pos="right", r=2.2)
-    c.point((R.real, R.imag), "r = 2 - 4i", pos="right", r=2.2, color="accent")
+    c.point((B.real, B.imag), "b = 1 + 8i", pos="above right", r=2.2)
+    c.point((R.real, R.imag), r=2.2, color="accent")
+    c.label((R.real, R.imag), "r = 2 - 4i", pos="right", color="accent", gap=3.8, halo=True)
     c.arrow((0, 0), (R.real, R.imag), color="accent", width=style.CTRL)

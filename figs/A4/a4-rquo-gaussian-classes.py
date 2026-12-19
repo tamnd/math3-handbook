@@ -46,7 +46,7 @@ def gaussian(c):
         inside = 0 <= a <= 2 and 0 <= b <= 2
         c.point((a, b), color="ink" if inside else "muted", r=2.4 if inside else 1.5)
         if inside:
-            c.label((a, b), name(a, b), pos="below right", size="scriptsize", gap=3)
+            c.label((a, b), name(a, b), pos="below right" if a == 0 else "below", size="scriptsize", gap=3)
     c.arrow((0, 0), (3, 0), color="accent", width=0.8)
     c.arrow((0, 0), (0, 3), color="accent", width=0.8)
     c.label((2.78, 0.05), "3", pos="above", color="accent", size="footnotesize")

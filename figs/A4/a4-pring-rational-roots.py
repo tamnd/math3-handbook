@@ -44,7 +44,8 @@ def rational_roots(c):
         root = x in ROOTS
         c.point((float(x), YL), color="accent" if root else "ink", hollow=not root, r=2.2)
         c.label((float(x), YL), tex(x), pos="above", size="scriptsize", gap=3)
-    c.axes(-1.15, 1.15, -1.6, 1.4, xlabel="x", ylabel="", xticks=[-1, 1], yticks=())
+    c.axes(-1.15, 1.15, -1.6, 1.4, xlabel="x", ylabel="", xticks=[-1, 1], yticks=(), xticklabels=["-1", ""])
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     c.function(lambda x: f(x), -0.66, 1.13, ymax=1.5)
     for x in ROOTS:
         c.helper((float(x), 0), (float(x), YL))
