@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/exercises.md
-source_hash: "00000000"
+source_hash: "a025ef6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Cho $H$ không rút gọn và $\lambda$ là một trị riêng. Chứng minh r�
 :::
 
 ::: exercise exr:qra-cyclic {level=2}
-Cho $H$ là phép dịch vòng cấp $n \ge 3$, với các số một trên đường chéo phụ và tại $(1, n)$. Chứng minh rằng bước Francis với các dịch chuyển của @eq:qra-double-shift trả lại $H$, sai khác dấu.
+Cho $H$ là ma trận dịch chuyển vòng cấp $n \ge 3$, với các số một trên đường chéo phụ và tại $(1, n)$. Chứng minh rằng bước Francis với các dịch chuyển của @eq:qra-double-shift trả lại $H$, sai khác dấu.
 :::
 
 ::: exercise exr:qra-implicit-q-proof {level=3}

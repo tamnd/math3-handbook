@@ -1,7 +1,7 @@
 ---
 title: Bước QR trên một ma trận Hessenberg
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/03-qra-step.md
-source_hash: "00000000"
+source_hash: "4e0d0e2d"
 translator: agent
 reviewed_by: ""
 ---

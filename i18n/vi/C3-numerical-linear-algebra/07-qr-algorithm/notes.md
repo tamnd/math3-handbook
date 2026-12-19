@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/notes.md
-source_hash: "00000000"
+source_hash: "6186be1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Thuật toán LR của Rutishauser năm 1958 phân tích $A_{k - 1} = L_k R_k$ v
 
 Wilkinson phân tích sai số làm tròn của toàn bộ quá trình trong cuốn sách của ông [@wilkinson1965], và chứng minh sự hội tụ toàn cục của phép dịch Wilkinson cho ma trận ba đường chéo đối xứng [@wilkinson1968]. Các mã Fortran của Handbook for Automatic Computation và của EISPACK đưa thuật toán vào thực hành. Các dịch chuyển ngoại lệ của @eq:qra-exceptional đến từ các mã đó.
 
-Cuppen đề xuất phương pháp chia để trị năm 1981 [@cuppen1981]. Nó trở nên đáng tin cậy khi Gu và Eisenstat tìm ra cách tính vectơ riêng ổn định [@gu1995]. Braman, Byers và Mathias đưa vào phép hạ bậc sớm tích cực [@bramanbyersmathias2002]. Dhillon và Parlett đưa ra phương pháp nhiều biểu diễn bền vững tương đối (MRRR) [@dhillon2004].
+Cuppen đề xuất phương pháp chia để trị năm 1981 [@cuppen1981]. Nó trở nên đáng tin cậy khi Gu và Eisenstat tìm ra cách tính vectơ riêng ổn định [@gu1995]. Braman, Byers và Mathias đưa vào phép hạ bậc sớm tích cực [@bramanbyersmathias2002]. Dhillon và Parlett đưa ra phương pháp nhiều biểu diễn tương đối vững (MRRR) [@dhillon2004].
 
 ## Đi tiếp từ đây
 

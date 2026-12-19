@@ -4,6 +4,6 @@ concepts: [qr-algorithm, hessenberg-reduction, unreduced-hessenberg, implicit-q-
 figures: [c3-qra-opening, c3-qra-subspace, c3-qra-hessenberg-steps, c3-qra-step-givens, c3-qra-bulge, c3-qra-convergence-rate, c3-qra-deflation, c3-qra-schur, c3-qra-roots, c3-qra-secular, c3-qra-dc-tree]
 sources: [golubvanloan2013, watkins2007, parlett1998, wilkinson1965, trefethenbau1997, rutishauser1958, francis1961, francis1962, kublanovskaya1962, wilkinson1968, cuppen1981, gu1995, bramanbyersmathias2002, dhillon2004, higham2002, edelmanmurakami1995]
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/chapter.yaml
-source_hash: "00000000"
+source_hash: "c8af61fd"
 translator: agent
 reviewed_by: ""

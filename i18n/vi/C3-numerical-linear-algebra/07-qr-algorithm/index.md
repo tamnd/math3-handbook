@@ -1,7 +1,7 @@
 ---
 title: Thuật toán QR
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/index.md
-source_hash: "00000000"
+source_hash: "9998beb8"
 translator: agent
 reviewed_by: ""
 ---

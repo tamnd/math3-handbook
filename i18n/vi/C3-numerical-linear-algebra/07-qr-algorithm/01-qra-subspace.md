@@ -1,7 +1,7 @@
 ---
 title: Từ phép lặp lũy thừa đến QR
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/01-qra-subspace.md
-source_hash: "00000000"
+source_hash: "4ee255f9"
 translator: agent
 reviewed_by: ""
 ---

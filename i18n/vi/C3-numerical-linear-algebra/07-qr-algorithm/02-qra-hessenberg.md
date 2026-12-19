@@ -1,7 +1,7 @@
 ---
 title: Rút gọn về dạng Hessenberg
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/02-qra-hessenberg.md
-source_hash: "00000000"
+source_hash: "5ede423e"
 translator: agent
 reviewed_by: ""
 ---

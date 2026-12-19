@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/summary.md
-source_hash: "00000000"
+source_hash: "35345ef8"
 translator: agent
 reviewed_by: ""
 ---
