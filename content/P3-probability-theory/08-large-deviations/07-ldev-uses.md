@@ -46,7 +46,7 @@ Panel (a) of @fig:ldev-ruin shows paths for claims with the law $\operatorname{E
 The Cramér-Lundberg model with claims $\operatorname{Exp}(1)$, $\lambda = 1$ and $c = 1.2$. (a) Ten paths of the capital $U(t)$ from $u = 5$ (numpy seed $11$); the paths that reach a negative capital are drawn in the second colour and stop there, at a dot. (b) The ruin probability $\psi(u)$ on a log scale: simulated (dots, from the maxima of $20\,000$ walks of $2000$ steps, numpy seed $12$), the exact value $\frac{\lambda}{c} e^{-Ru}$ (solid) and Lundberg's bound $e^{-Ru}$ (dashed), with $R = \frac16$.
 :::
 
-The capital decreases only at the claims, so ruin can occur only at a claim. Let $T_j$ be the time between the claims $j - 1$ and $j$, so the $T_j$ are i.i.d. $\operatorname{Exp}(\lambda)$. Just after the claim $k$, the capital is $u - (Z_1 + \cdots + Z_k)$ with $Z_j = Y_j - cT_j$. So ruin is the event that the random walk with the steps $Z_j$ ever goes above $u$. When $c/\lambda > \mathbb{E}[Y_1]$, the steps have a negative mean, and this is a large deviation of the walk.
+The capital decreases only at the claims, so ruin can occur only at a claim. Let $T_j$ be the time between the claims $j - 1$ and $j$, so the $T_j$ are i.i.d. $\operatorname{Exp}(\lambda)$. Right after the claim $k$, the capital is $u - (Z_1 + \cdots + Z_k)$ with $Z_j = Y_j - cT_j$. So ruin is the event that the random walk with the steps $Z_j$ ever goes above $u$. When $c/\lambda > \mathbb{E}[Y_1]$, the steps have a negative mean, and this is a large deviation of the walk.
 
 ::: proposition prop:ldev-lundberg (Lundberg's inequality)
 In the Cramér-Lundberg model, let $R > 0$ satisfy

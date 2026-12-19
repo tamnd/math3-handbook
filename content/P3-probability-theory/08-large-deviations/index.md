@@ -2,7 +2,11 @@
 title: Large deviations and Cramér's theorem
 ---
 
-Toss a fair coin $1000$ times. The number of heads is near $500$, and the central limit theorem says how near: with the probability $0.95$, about, it is within $\pm 31$ of $500$. What is the probability of $800$ heads or more? The exact answer is $8.2 \times 10^{-86}$. The normal approximation gives $1.4 \times 10^{-80}$, which is $170\,000$ times too large. For $600$ heads or more the two numbers agree well, but for $800$ the central limit theorem is wrong by five orders of magnitude.
+Toss a fair coin $1000$ times. The number of heads is near $500$, and the central limit theorem says how near: with the probability $0.95$, about, it is within $\pm 31$ of $500$. What is the probability of $800$ heads or more? The exact answer is $8.2 \times 10^{-86}$. The normal approximation gives $1.4 \times 10^{-80}$, which is $170\,000$ times too large. For $600$ heads or more the two numbers agree well, but for $800$ the central limit theorem is wrong by five orders of magnitude. @fig:ldev-opening shows the two tails for all $n$ up to $1000$.
+
+::: figure fig:ldev-opening {fig=p3-ldev-opening width=1.0 panels=2}
+The tail $p_n = \mathbb{P}(S_n \ge xn)$ for a fair coin, for $x = 0.6$ and $x = 0.8$. (a) $\log_{10} p_n$ against $n$: the exact tail (dots), the normal approximation (dashed) and the Chernoff bound $e^{-n I(x)}$ (solid), with $I$ from @eq:ldev-coin-rate. (b) The exponent $-\frac1n \log p_n$ (dots), which tends to $I(x)$ (solid line). The normal approximation has the exponent $2(x - \frac12)^2$ in the limit (dashed line), which is too small for $x = 0.8$.
+:::
 
 This chapter is about such rare events: deviations of the order $n$ of a sum of $n$ independent terms, not of the order $\sqrt{n}$. Their probabilities decay exponentially in $n$, and the exponent is a function $I$ that comes from the moment generating function through a Legendre transform. Cramér's theorem says that $\mathbb{P}(S_n \ge nx) = e^{-n I(x) + o(n)}$. The upper bound is the Chernoff bound of P1. The lower bound comes from a change of probability: tilt the law so that the rare value becomes typical, and pay for the tilt with its density.
 

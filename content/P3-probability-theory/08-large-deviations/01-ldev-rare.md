@@ -15,13 +15,9 @@ Let $S_n$ be the number of heads in $n$ tosses of a fair coin, so $\mathbb{P}(S_
 | normal | $0.26354$ | $0.07865$ | $0.022750$ | $0.0023389$ | $3.8721 \times 10^{-6}$ | $1.2698 \times 10^{-10}$ |
 | Chernoff | $0.8176$ | $0.3654$ | $0.13351$ | $0.017826$ | $4.2426 \times 10^{-5}$ | $1.7999 \times 10^{-9}$ |
 
-The second row falls slowly towards a limit. In @fig:ldev-opening the logarithm of the tail is nearly a straight line in $n$, and the slope of the line is $-I(0.6)$, with
+The second row falls slowly towards a limit. In @fig:ldev-opening, at the start of the chapter, the logarithm of the tail is nearly a straight line in $n$, and the slope of the line is $-I(0.6)$, with
 $$ I(x) = x \log (2x) + (1 - x) \log \big(2(1 - x)\big) , \qquad 0 \le x \le 1 . $$ {#eq:ldev-coin-rate}
 Here $I(0.6) = 0.6 \log 1.2 + 0.4 \log 0.8 = 0.020136$. This is the number $D(0.6 \,\|\, 0.5)$ of @ex:lln-chernoff-coin.
-
-::: figure fig:ldev-opening {fig=p3-ldev-opening width=1.0 panels=2}
-The tail $p_n = \mathbb{P}(S_n \ge xn)$ for a fair coin, for $x = 0.6$ and $x = 0.8$. (a) $\log_{10} p_n$ against $n$: the exact tail (dots), the normal approximation (dashed) and the Chernoff bound $e^{-n I(x)}$ (solid). (b) The exponent $-\frac1n \log p_n$ (dots), which tends to $I(x)$ (solid line). The normal approximation has the exponent $2(x - \frac12)^2$ in the limit (dashed line), which is too small for $x = 0.8$.
-:::
 
 ## Exponential decay with an explicit exponent
 

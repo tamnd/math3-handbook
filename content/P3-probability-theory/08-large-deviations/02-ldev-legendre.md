@@ -103,7 +103,7 @@ At the ends of the ranges, compute the supremum as a limit. For the Bernoulli la
 @fig:ldev-rates draws the four rate functions for laws with the mean $1$ and the variance $1$. The Bernoulli law is moved to the values $0$ and $2$, so that its rate is $I(x/2)$ with $p = \frac12$. All four curves have the form $(x - 1)^2/2$ near $x = 1$. By part 4 of @prop:ldev-rate-properties, $I(\Lambda'(\theta)) = \theta \Lambda'(\theta) - \Lambda(\theta)$. Differentiate in $\theta$: $I'(\Lambda'(\theta)) = \theta$, so $I''(\Lambda'(\theta)) = 1/\Lambda''(\theta)$, and $I''(m) = 1/\sigma^2 = 1$ for each of them. Away from the mean they differ: the bounded law has $I = \infty$ beyond its range, and the exponential law has a slowly growing right tail, of the order $x$ and not $x^2$.
 
 ::: figure fig:ldev-rates {fig=p3-ldev-rates width=1.0}
-The rate functions of four laws with the mean $1$ and the variance $1$: the normal law, the Poisson law with the mean $1$, the exponential law with the rate $1$, and the law with the values $0$ and $2$, each with the probability $\frac12$. They agree to the second order at $x = 1$.
+The rate functions of four laws with the mean $1$ and the variance $1$. They are the normal law, the Poisson law with the mean $1$, the exponential law with the rate $1$, and the law with the values $0$ and $2$, each with the probability $\frac12$. They agree to the second order at $x = 1$.
 :::
 
 The Go function `Rate` computes $I(x)$ for any $\Lambda$ that a program can evaluate. The map $\theta \mapsto \theta x - \Lambda(\theta)$ is concave, so a golden section search on an interval $[\theta_{\min}, \theta_{\max}]$ finds its maximum. The search keeps four points $a < c < d < b$ and drops the end next to the lower of the two inner values.
