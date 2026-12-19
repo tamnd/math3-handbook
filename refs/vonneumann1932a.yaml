@@ -1,0 +1,12 @@
+key: vonneumann1932a
+type: article
+authors: [John von Neumann]
+title: Proof of the quasi-ergodic hypothesis
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 18
+number: 1
+year: 1932
+pages: 70-82
+doi: 10.1073/pnas.18.1.70
+open: true
+note: The mean ergodic theorem, that the time averages of a square-integrable function converge in the mean, proved with the unitary operator that a measure-preserving flow induces on L^2.

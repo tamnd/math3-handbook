@@ -1,0 +1,11 @@
+key: benford1938
+type: article
+authors: [Frank Benford]
+title: The law of anomalous numbers
+journal: Proceedings of the American Philosophical Society
+volume: 78
+number: 4
+year: 1938
+pages: 551-572
+open: false
+note: Counts the first digits in twenty tables of data, from river areas to street addresses, and finds the frequency log10(1 + 1/d) for the digit d. JSTOR 984802.

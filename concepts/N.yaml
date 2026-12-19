@@ -7297,3 +7297,73 @@
   home: N10/10-chaos/07-chao-dimension
   prerequisites: [metric-space]
   mathlib: none
+- id: birkhoff-average
+  term:
+    en: Birkhoff average
+    vi: trung bình Birkhoff
+  forms:
+    en: [Birkhoff averages, time average, time averages]
+    vi: [các trung bình Birkhoff, trung bình theo thời gian]
+  home: N10/11-ergodic-basics/01-erg-averages
+  prerequisites: [forward-orbit, continuous-function]
+  mathlib: birkhoffAverage
+- id: invariant-integral
+  term:
+    en: invariant integral
+    vi: tích phân bất biến
+  forms:
+    en: [invariant integrals]
+    vi: [các tích phân bất biến]
+  home: N10/11-ergodic-basics/02-erg-invariant-integrals
+  prerequisites: [continuous-function, compact-set, birkhoff-average]
+  mathlib: none
+- id: uniquely-ergodic
+  term:
+    en: uniquely ergodic
+    vi: ergodic duy nhất
+  forms:
+    en: [unique ergodicity]
+    vi: [tính ergodic duy nhất]
+  home: N10/11-ergodic-basics/03-erg-unique
+  prerequisites: [invariant-integral]
+  mathlib: none
+- id: equidistributed-sequence
+  term:
+    en: equidistributed
+    vi: phân bố đều
+  forms:
+    en: [equidistributed sequence, equidistributed sequences, equidistribution]
+    vi: [dãy phân bố đều, các dãy phân bố đều]
+  home: N10/11-ergodic-basics/04-erg-weyl
+  prerequisites: [riemann-integral]
+  mathlib: none
+- id: benford-law
+  term:
+    en: Benford's law
+    vi: luật Benford
+  forms:
+    en: [law of Benford]
+    vi: [định luật Benford]
+  home: N10/11-ergodic-basics/05-erg-applications
+  prerequisites: [equidistributed-sequence]
+  mathlib: none
+- id: minimal-set
+  term:
+    en: minimal set
+    vi: tập cực tiểu
+  forms:
+    en: [minimal sets]
+    vi: [các tập cực tiểu]
+  home: N10/11-ergodic-basics/06-erg-recurrence
+  prerequisites: [compact-set, forward-orbit]
+  mathlib: AddAction.IsMinimal
+- id: recurrent-point
+  term:
+    en: recurrent point
+    vi: điểm hồi quy
+  forms:
+    en: [recurrent points]
+    vi: [các điểm hồi quy]
+  home: N10/11-ergodic-basics/06-erg-recurrence
+  prerequisites: [omega-limit-set, forward-orbit]
+  mathlib: none

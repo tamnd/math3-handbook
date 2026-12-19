@@ -1,0 +1,5 @@
+title: "Ergodic basics"
+budget: 24
+concepts: [birkhoff-average, invariant-integral, uniquely-ergodic, equidistributed-sequence, benford-law, minimal-set, recurrent-point]
+figures: [n10-erg-opening, n10-erg-histogram, n10-erg-two-integrals, n10-erg-rotation, n10-erg-weyl, n10-erg-benford, n10-erg-recurrence, n10-erg-minimal, n10-erg-gauss]
+sources: [poincare1890, bohl1909, sierpinski1910, weyl1916, birkhoff1927, birkhoff1931, vonneumann1932a, krylov1937, benford1938, kac1947, oxtoby1952, walters1982, einsiedler2011, kuipers1974, katok1995, mathlib2026]

@@ -1,0 +1,12 @@
+key: weyl1916
+type: article
+authors: [Hermann Weyl]
+title: Über die Gleichverteilung von Zahlen mod. Eins
+journal: Mathematische Annalen
+volume: 77
+number: 3
+year: 1916
+pages: 313-352
+doi: 10.1007/BF01475864
+open: false
+note: In German. Defines equidistribution modulo 1, proves the criterion by exponential sums, and proves that the values of a polynomial with an irrational coefficient other than the constant are equidistributed.
