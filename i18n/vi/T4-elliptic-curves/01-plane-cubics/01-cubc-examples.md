@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-T1 đã tìm mọi điểm hữu tỉ của một conic từ một điểm của nó bằng các đường thẳng. Trên một đường bậc ba, mỗi đường thẳng cho một điểm mới.
+T1 đã tìm mọi điểm hữu tỉ của một cônic từ một điểm của nó bằng các đường thẳng. Trên một đường bậc ba, mỗi đường thẳng cho một điểm mới.
 
-## Conic
+## Cônic
 
 Đường tròn $x^2 + y^2 = 1$ có điểm hữu tỉ $(-1, 0)$. Đường thẳng qua điểm đó với hệ số góc $t$ là $y = t(x + 1)$. Thay vào ta được
 $$ x^2 + t^2(x + 1)^2 - 1 = (x + 1)\bigl( (1 + t^2)x - (1 - t^2) \bigr) = 0 . $$
-Nghiệm còn lại $x = (1 - t^2)/(1 + t^2)$ hữu tỉ khi $t$ hữu tỉ, và đường thẳng từ $(-1, 0)$ tới một điểm hữu tỉ có hệ số góc hữu tỉ (@fig:cubc-conic-line). T1 đã chứng minh điều này cho mọi conic có một điểm hữu tỉ và không phải là một cặp đường thẳng (@prop:dio-conic-line).
+Nghiệm còn lại $x = (1 - t^2)/(1 + t^2)$ hữu tỉ khi $t$ hữu tỉ, và đường thẳng từ $(-1, 0)$ tới một điểm hữu tỉ có hệ số góc hữu tỉ (@fig:cubc-conic-line). T1 đã chứng minh điều này cho mọi cônic có một điểm hữu tỉ và không phải là một cặp đường thẳng (@prop:dio-conic-line).
 
 ::: figure fig:cubc-conic-line {fig=t4-cubc-conic-line width=0.6}
 Các đường thẳng qua $(-1, 0)$ với hệ số góc $t = 1/3$, $1/2$, $2$ và $-1/2$ cắt đường tròn $x^2 + y^2 = 1$ thêm một lần nữa tại $(4/5, 3/5)$, $(3/5, 4/5)$, $(-3/5, 4/5)$ và $(3/5, -4/5)$. Mỗi hệ số góc hữu tỉ cho một điểm hữu tỉ, và mọi điểm hữu tỉ khác $(-1, 0)$ đến từ một hệ số góc.

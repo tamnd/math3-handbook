@@ -75,14 +75,14 @@ Cho $F = Y^2Z + a_1XYZ + a_3YZ^2 - X^3 - a_2X^2Z - a_4XZ^2 - a_6Z^3$, dạng thu
 Ba đường thẳng cắt $y^2 = x^3 + 1$. Trái: $y = x + 1$ cắt nó tại $(-1, 0)$, $(0, 1)$ và $(2, 3)$, mỗi điểm một lần. Giữa: tiếp tuyến $y = 2x - 1$ cắt nó hai lần tại $(2, 3)$ và một lần tại $(0, -1)$. Phải: tiếp tuyến $y = 1$ cắt nó ba lần tại điểm uốn $(0, 1)$.
 :::
 
-## Một conic cắt một đường cong bậc d tại 2d điểm
+## Một cônic cắt một đường cong bậc d tại 2d điểm
 
 Cho $K$ đóng đại số với $2 \neq 0$, và cho $Q : G = 0$ với $G(v) = v^{\mathsf T}Sv$ cho một ma trận đối xứng khả nghịch $S$ cỡ $3 \times 3$. Chọn một điểm $[p_0]$ của $Q$ và một mặt phẳng $W$ của $K^3$ không chứa $p_0$, với cơ sở $w_1$, $w_2$. Với $v = sw_1 + tw_2$, đặt
 $$ \varphi(s, t) = G(v)\, p_0 - 2\,(p_0^{\mathsf T}Sv)\, v , $$
 là điểm thứ hai mà đường thẳng qua $[p_0]$ và $[v]$ cắt $Q$. Khi đó $[s : t] \mapsto [\varphi(s, t)]$ là một song ánh từ $\mathbb{P}^1(K)$ lên $Q(K)$, với các tọa độ thuần nhất bậc 2 (@exr:cubc-bezout-conic-param). Với một đường cong $C : F = 0$ bậc $d$, định nghĩa $I_R(C, Q)$ là bội của nghiệm $[s_0 : t_0]$ của $F \circ \varphi$, trong đó $R = [\varphi(s_0, t_0)]$.
 
-::: proposition prop:cubc-bezout-conic (Một conic cắt một đường cong bậc d tại 2d điểm)
-Cho $K$ đóng đại số với $2 \neq 0$, cho $Q$ là một conic $v^{\mathsf T}Sv = 0$ với $S$ khả nghịch, và cho $C$ là một đường cong bậc $d$ với $Q(K) \not\subseteq C(K)$. Khi đó $\sum_{R \in Q(K)} I_R(C, Q) = 2d$.
+::: proposition prop:cubc-bezout-conic (Một cônic cắt một đường cong bậc d tại 2d điểm)
+Cho $K$ đóng đại số với $2 \neq 0$, cho $Q$ là một cônic $v^{\mathsf T}Sv = 0$ với $S$ khả nghịch, và cho $C$ là một đường cong bậc $d$ với $Q(K) \not\subseteq C(K)$. Khi đó $\sum_{R \in Q(K)} I_R(C, Q) = 2d$.
 :::
 
 ::: proof
@@ -94,7 +94,7 @@ Parabol $YZ = X^2$ có song ánh đơn giản hơn $[s : t] \mapsto [st : s^2 : 
 :::
 
 ::: remark rem:cubc-bezout (Định lý Bézout)
-Đường thẳng và conic là hai trường hợp đầu tiên của **định lý Bézout cho đường cong**. Hai đường cong phẳng xạ ảnh bậc $d$ và $e$ trên một trường đóng đại số, không có thành phần chung, cắt nhau tại đúng $de$ điểm, tính theo một bội thích hợp. Bội tổng quát và chứng minh cần thêm đại số; xem [@silvermantate2015, Appendix A]. Chương 2 dùng trường hợp $d = e = 3$: hai đường bậc ba cắt nhau tại chín điểm.
+Đường thẳng và cônic là hai trường hợp đầu tiên của **định lý Bézout cho đường cong**. Hai đường cong phẳng xạ ảnh bậc $d$ và $e$ trên một trường đóng đại số, không có thành phần chung, cắt nhau tại đúng $de$ điểm, tính theo một bội thích hợp. Bội tổng quát và chứng minh cần thêm đại số; xem [@silvermantate2015, Appendix A]. Chương 2 dùng trường hợp $d = e = 3$: hai đường bậc ba cắt nhau tại chín điểm.
 :::
 
 ::: check chk:cubc-intersection

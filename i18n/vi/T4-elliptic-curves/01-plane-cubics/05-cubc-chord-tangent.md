@@ -15,7 +15,7 @@ Cho $C : F = 0$ là một đường bậc ba phẳng không kỳ dị trên $K$.
 :::
 
 ::: proof
-Giả sử đường thẳng $Z = 0$, sau một phép đổi tọa độ trên $\overline{K}$, nằm trong $C$; phép đổi tọa độ giữ cho $C$ không kỳ dị, vì gradient biến đổi theo một ma trận khả nghịch. Khi đó $F(X, Y, 0)$ bằng không trên tập vô hạn $\mathbb{P}^1(\overline{K})$, nên nó bằng 0 và $F = ZG$ với $G$ bậc 2. Đường thẳng $Z = 0$ cắt conic $G = 0$ tại một điểm $R$ nào đó trên $\overline{K}$: hoặc đường thẳng nằm trong conic, hoặc @thm:cubc-line-cubic cho hai điểm. Tại $R$, quy tắc tích cho $\nabla F(R) = G(R)\nabla Z + Z(R)\nabla G(R) = 0$, nên $R$ là một điểm kỳ dị của $C$.
+Giả sử đường thẳng $Z = 0$, sau một phép đổi tọa độ trên $\overline{K}$, nằm trong $C$; phép đổi tọa độ giữ cho $C$ không kỳ dị, vì gradient biến đổi theo một ma trận khả nghịch. Khi đó $F(X, Y, 0)$ bằng không trên tập vô hạn $\mathbb{P}^1(\overline{K})$, nên nó bằng 0 và $F = ZG$ với $G$ bậc 2. Đường thẳng $Z = 0$ cắt cônic $G = 0$ tại một điểm $R$ nào đó trên $\overline{K}$: hoặc đường thẳng nằm trong cônic, hoặc @thm:cubc-line-cubic cho hai điểm. Tại $R$, quy tắc tích cho $\nabla F(R) = G(R)\nabla Z + Z(R)\nabla G(R) = 0$, nên $R$ là một điểm kỳ dị của $C$.
 :::
 
 Cho $P$ và $Q$ là các điểm của một đường bậc ba không kỳ dị $C$, và $L$ là đường thẳng qua chúng, hoặc tiếp tuyến tại $P$ nếu $P = Q$. Theo bổ đề và @thm:cubc-line-cubic, $L$ cắt $C$ tại ba điểm tính cả bội, và $P$ cùng $Q$ chiếm hai trong số đó.

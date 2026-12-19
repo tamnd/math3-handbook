@@ -51,7 +51,7 @@ Bảy điểm và bảy đường thẳng của $\mathbb{P}^2(\mathbb{F}_2)$. S�
 ## Đa thức thuần nhất và đường cong
 
 ::: definition def:cubc-projective-curve (Đường cong phẳng xạ ảnh)
-Một **đa thức thuần nhất** bậc $d$ trong $K[X, Y, Z]$ là một tổng khác không của các đơn thức $cX^iY^jZ^k$ với $i + j + k = d$. Một **đường cong phẳng xạ ảnh** $C$ bậc $d \geq 1$ trên $K$ được cho bởi một đa thức thuần nhất $F$ bậc $d$, xét sai khác một thừa số khác không trong $K$. Với một trường $L$ chứa $K$, các điểm của $C$ trên $L$ tạo thành tập $C(L)$ gồm các $[x : y : z] \in \mathbb{P}^2(L)$ với $F(x, y, z) = 0$. Một đường cong bậc 1 là một đường thẳng, một đường cong bậc 2 là một conic, và một đường cong bậc 3 là một **đường bậc ba phẳng**.
+Một **đa thức thuần nhất** bậc $d$ trong $K[X, Y, Z]$ là một tổng khác không của các đơn thức $cX^iY^jZ^k$ với $i + j + k = d$. Một **đường cong phẳng xạ ảnh** $C$ bậc $d \geq 1$ trên $K$ được cho bởi một đa thức thuần nhất $F$ bậc $d$, xét sai khác một thừa số khác không trong $K$. Với một trường $L$ chứa $K$, các điểm của $C$ trên $L$ tạo thành tập $C(L)$ gồm các $[x : y : z] \in \mathbb{P}^2(L)$ với $F(x, y, z) = 0$. Một đường cong bậc 1 là một đường thẳng, một đường cong bậc 2 là một cônic, và một đường cong bậc 3 là một **đường bậc ba phẳng**.
 :::
 
 Điều kiện $F(x, y, z) = 0$ không phụ thuộc vào cách chọn tọa độ, vì $F(\lambda x, \lambda y, \lambda z) = \lambda^d F(x, y, z)$. Ta viết $C : F = 0$.
