@@ -1,0 +1,13 @@
+key: post1944
+type: article
+authors: [Emil L. Post]
+last_names: [Post]
+title: Recursively enumerable sets of positive integers and their decision problems
+journal: Bulletin of the American Mathematical Society
+volume: 50
+number: 5
+year: 1944
+pages: 284-316
+doi: 10.1090/S0002-9904-1944-08111-1
+open: true
+note: Makes the recursively enumerable sets the object of study, proves that a set is recursive when it and its complement are recursively enumerable, and builds simple sets.

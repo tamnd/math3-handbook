@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-cenum-inseparable.py in Vietnamese.
+'$C \text{, decidable}$': '$C \text{, quyết định được}$'
+'$c \in C\text{: then } \varphi_c(c) = 1 \text{, so } c \in B$': '$c \in C\text{: khi đó } \varphi_c(c) = 1 \text{, nên } c \in B$'
+'$c \notin C\text{: then } \varphi_c(c) = 0 \text{, so } c \in A$': '$c \notin C\text{: khi đó } \varphi_c(c) = 0 \text{, nên } c \in A$'

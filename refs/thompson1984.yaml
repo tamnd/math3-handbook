@@ -1,0 +1,13 @@
+key: thompson1984
+type: article
+authors: [Ken Thompson]
+last_names: [Thompson]
+title: Reflections on trusting trust
+journal: Communications of the ACM
+volume: 27
+number: 8
+year: 1984
+pages: 761-763
+doi: 10.1145/358198.358210
+open: true
+note: The Turing Award lecture that starts from a self-printing program and builds a compiler that hides a back door in its own binary, with a clean source.

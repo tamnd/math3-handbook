@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-cenum-two-listers.py in Vietnamese.
+'$\text{HaltsIfEven}$': '$\text{HaltsIfEven}$'
+'$\text{HaltsIfOdd}$': '$\text{HaltsIfOdd}$'
+'$\text{stage}$': '$\text{bước}$'
+'$\text{decide } x = 7$': '$\text{quyết định } x = 7$'
+'$\text{answer: odd}$': '$\text{trả lời: lẻ}$'

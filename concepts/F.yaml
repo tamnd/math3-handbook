@@ -4723,3 +4723,54 @@
     vi: định lý Church
   home: F5/07-reductions/06-rice-church
   prerequisites: [valid-formula, first-order-sentence, turing-machine-model, many-one-reduction]
+- id: computably-enumerable-set
+  term:
+    en: computably enumerable set
+    vi: tập đếm được một cách hiệu quả
+  forms:
+    en: [c.e. set, c.e. sets, listable set, listable sets, computably enumerable sets, computably enumerable]
+    vi: [tập c.e., tập liệt kê được]
+  home: F5/08-computably-enumerable/01-cenum-sets
+  prerequisites: [program-index, decidable-set, dovetailing]
+- id: co-ce-set
+  term:
+    en: co-c.e. set
+    vi: tập đối c.e.
+  forms:
+    en: [co-c.e. sets, co-c.e.]
+    vi: [các tập đối c.e.]
+  home: F5/08-computably-enumerable/02-cenum-complement
+  prerequisites: [computably-enumerable-set]
+- id: rice-shapiro-theorem
+  term:
+    en: Rice-Shapiro theorem
+    vi: định lý Rice-Shapiro
+  home: F5/08-computably-enumerable/04-cenum-rice-shapiro
+  prerequisites: [computably-enumerable-set, index-set, rice-theorem]
+- id: kleene-recursion-theorem
+  term:
+    en: Kleene's recursion theorem
+    vi: định lý đệ quy Kleene
+  forms:
+    en: [second recursion theorem, recursion theorem of Kleene]
+    vi: [định lý đệ quy thứ hai]
+  home: F5/08-computably-enumerable/05-cenum-recursion
+  prerequisites: [smn-theorem, universal-function, program-index]
+- id: quine
+  term:
+    en: quine
+    vi: quine
+  forms:
+    en: [quines]
+    vi: [chương trình tự in]
+  home: F5/08-computably-enumerable/06-cenum-quines
+  prerequisites: [kleene-recursion-theorem]
+- id: recursively-inseparable
+  term:
+    en: recursively inseparable
+    vi: không tách được bằng tập quyết định được
+  forms:
+    en: [recursively inseparable sets]
+    vi: [các tập không tách được bằng tập quyết định được]
+  home: F5/08-computably-enumerable/07-cenum-inseparable
+  prerequisites: [computably-enumerable-set, decidable-set]

@@ -1,0 +1,10 @@
+# The labels of figs/F5/f5-cenum-recursion.py in Vietnamese.
+'$P_{d(x)} \text{ on } y$': '$P_{d(x)} \text{ trên } y$'
+'$\text{run } P_x \text{ on } x$': '$\text{chạy } P_x \text{ trên } x$'
+'$\text{run } P_z \text{ on } y$': '$\text{chạy } P_z \text{ trên } y$'
+'$P_v \text{ on } x$': '$P_v \text{ trên } x$'
+'$\text{output } f(d(x))$': '$\text{xuất ra } f(d(x))$'
+'$e = d(v) \text{ on } y$': '$e = d(v) \text{ trên } y$'
+'$\text{run } P_v \text{ on } v$': '$\text{chạy } P_v \text{ trên } v$'
+'$\text{run } P_{f(e)} \text{ on } y$': '$\text{chạy } P_{f(e)} \text{ trên } y$'
+'$\text{so } \varphi_e = \varphi_{f(e)}$': '$\text{nên } \varphi_e = \varphi_{f(e)}$'

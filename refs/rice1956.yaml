@@ -1,0 +1,13 @@
+key: rice1956
+type: article
+authors: [Henry Gordon Rice]
+last_names: [Rice]
+title: On completely recursively enumerable classes and their key arrays
+journal: The Journal of Symbolic Logic
+volume: 21
+number: 3
+year: 1956
+pages: 304-308
+doi: 10.2307/2269105
+open: false
+note: Shows that a class of recursively enumerable sets whose indices can be listed is determined by finite sets, one half of the Rice-Shapiro theorem.
