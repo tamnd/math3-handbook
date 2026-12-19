@@ -1,0 +1,9 @@
+title: Điểm xoắn và định lý Nagell-Lutz
+budget: 28
+concepts: [torsion-point, division-polynomial, nagell-lutz-theorem, reduction-of-curve, good-reduction, bad-reduction, minimal-weierstrass-equation, mazur-torsion-theorem]
+figures: [t4-tors-opening, t4-tors-order-two-three, t4-tors-division, t4-tors-nagell-lutz, t4-tors-filtration, t4-tors-reduction, t4-tors-integer-points, t4-tors-mazur, t4-tors-tate-normal]
+sources: [nagell1935, lutz1937, siegel1929, kubert1976, mazur1977, silverman2009, silvermantate2015, mathlib2026]
+source: content/T4-elliptic-curves/03-torsion/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
