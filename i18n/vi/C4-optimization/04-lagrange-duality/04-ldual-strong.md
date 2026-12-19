@@ -12,7 +12,7 @@ Khi $d^* = p^*$, bài toán có **đối ngẫu mạnh**: cận dưới tốt nh
 
 Hãy xem lại chứng minh của @thm:kkt-convex-slater. Nó làm việc trong không gian các cặp $(u, t)$, với tập
 $$ \mathcal{G} = \{ (u, t) \in \mathbb{R}^m \times \mathbb{R} : g(x) \le u \text{ và } f(x) \le t \text{ với ít nhất một } x \} . $$
-Với một ràng buộc, một giá $\lambda \ge 0$ cho các đường thẳng $t + \lambda u = c$ có hệ số góc $-\lambda$. Giá trị $q(\lambda) = \inf_x ( f(x) + \lambda g(x) )$ là $c$ lớn nhất sao cho $\mathcal{G}$ nằm trên hoặc phía trên đường thẳng, nên $q(\lambda)$ là độ cao tại đó đường thẳng cao nhất như vậy cắt trục $u = 0$. Bài toán đối ngẫu tìm đường thẳng cắt trục ở chỗ cao nhất. Giá trị gốc $p^*$ là điểm thấp nhất của $\mathcal{G}$ trên trục. Đối ngẫu mạnh nói rằng một đường thẳng nào đó, hoặc một dãy đường thẳng, lên tới $(0, p^*)$.
+Với một ràng buộc, một giá $\lambda \ge 0$ cho các đường thẳng $t + \lambda u = c$ có hệ số góc $-\lambda$. Giá trị $q(\lambda) = \inf_x ( f(x) + \lambda g(x) )$ là $c$ lớn nhất sao cho $\mathcal{G}$ nằm trên đường thẳng hoặc ở phía trên nó, nên $q(\lambda)$ là độ cao tại đó đường thẳng cao nhất như vậy cắt trục $u = 0$. Bài toán đối ngẫu tìm đường thẳng cắt trục ở chỗ cao nhất. Giá trị gốc $p^*$ là điểm thấp nhất của $\mathcal{G}$ trên trục. Đối ngẫu mạnh nói rằng một đường thẳng nào đó, hoặc một dãy đường thẳng, lên tới $(0, p^*)$.
 
 Khi $\mathcal{G}$ lồi, định lý siêu phẳng tựa đặt một đường thẳng qua điểm biên $(0, p^*)$ sao cho toàn bộ $\mathcal{G}$ nằm phía trên nó. Nguy cơ duy nhất là một đường thẳng đứng, không có hệ số góc $-\lambda$. Điều kiện Slater đặt một điểm của $\mathcal{G}$ nằm hẳn bên trái trục, và khi đó không thể có một đường thẳng đứng qua $(0, p^*)$ với $\mathcal{G}$ ở bên phải nó. Đó là chứng minh của @thm:kkt-convex-slater, và kết quả của nó là đối ngẫu mạnh.
 
@@ -52,7 +52,7 @@ $$ f(x^*) = q(\lambda^*, \nu^*) \le \mathcal{L}(x^*, \lambda^*, \nu^*) = f(x^*) 
 là một dãy đẳng thức. Vậy $\sum_i \lambda^*_i g_i(x^*) = 0$, cho điều kiện bù theo từng số hạng, và $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ trên $\mathbb{R}^n$. Theo quy tắc Fermat, gradient của nó bằng $0$ tại $x^*$. Tính chấp nhận được và $\lambda^* \ge 0$ đúng theo giả thiết. Với 2, chứng minh của @thm:kkt-sufficient đã chỉ ra rằng $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, với giá trị $f(x^*)$. Vậy $q(\lambda^*, \nu^*) = f(x^*)$, và @cor:ldual-certificate hoàn tất chứng minh.
 :::
 
-Vậy với một bài toán lồi khả vi có một điểm Slater, có ba cách nói cùng một điều. Điểm $x^*$ và cặp $(\lambda^*, \nu^*)$ thỏa mãn các điều kiện KKT. Chúng tạo thành một điểm yên ngựa của hàm Lagrange. Chúng giải bài toán gốc và bài toán đối ngẫu mà không có khe. Các Chương 9 và 10 xây dựng phương pháp trên mỗi cách trong ba cách này.
+Vậy với một bài toán lồi khả vi có một điểm Slater, có ba cách nói cùng một điều. Điểm $x^*$ và cặp $(\lambda^*, \nu^*)$ thỏa mãn các điều kiện KKT. Chúng tạo thành một điểm yên ngựa của hàm Lagrange. Chúng giải bài toán gốc và bài toán đối ngẫu mà không có khe. Chương 9 và Chương 10 xây dựng các phương pháp dựa trên từng cách trong ba cách này.
 
 ## Khi khe dương
 

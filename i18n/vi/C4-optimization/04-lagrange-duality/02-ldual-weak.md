@@ -39,7 +39,7 @@ Khe của một cặp là một số mà chương trình có thể tính, và n�
 ::: corollary cor:ldual-certificate (Các điểm đối ngẫu làm chứng chỉ)
 Cho $x$ chấp nhận được và $(\lambda, \nu)$ chấp nhận được đối ngẫu. Khi đó
 $$ q(\lambda, \nu) \le d^* \le p^* \le f(x) , $$
-nên $x$ cách tối ưu không quá $f(x) - q(\lambda, \nu)$. Nếu khe của cặp bằng $0$, thì $x$ là tối ưu gốc, $(\lambda, \nu)$ là tối ưu đối ngẫu, và $p^* = d^*$.
+nên giá trị tại $x$ cách giá trị tối ưu không quá $f(x) - q(\lambda, \nu)$. Nếu khe của cặp bằng $0$, thì $x$ là tối ưu gốc, $(\lambda, \nu)$ là tối ưu đối ngẫu, và $p^* = d^*$.
 :::
 
 Một chương trình khẳng định đã tìm được một điểm cực tiểu xấp xỉ có thể đính kèm một cặp chấp nhận được đối ngẫu làm chứng chỉ. Bất kỳ ai cũng có thể kiểm tra khẳng định đó bằng cách tính hai số. Chương trình của @sec:ldual-function tính các cận dưới $q(\lambda)$ như vậy cho một quy hoạch toàn phương, và các phương pháp của Chương 9 dừng khi khe của một cặp nhỏ hơn một dung sai.

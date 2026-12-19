@@ -17,7 +17,7 @@ $$ q(\lambda, \nu) = \inf_{x \in D} \mathcal{L}(x, \lambda, \nu) , \qquad \lambd
 Nó có thể nhận giá trị $-\infty$.
 :::
 
-Infimum lấy trên toàn bộ $D$, không có ràng buộc nào. Các ràng buộc chỉ đi vào qua các giá $\lambda_i$ và $\nu_j$ của chúng. Chữ $q$ để dành chữ $g$ cho các ràng buộc.
+Infimum lấy trên toàn bộ $D$, không có ràng buộc nào. Các ràng buộc chỉ đi vào qua các giá $\lambda_i$ và $\nu_j$ của chúng. Ta dùng chữ $q$ để chữ $g$ còn dành cho các ràng buộc.
 
 ::: proposition prop:ldual-concave (Hàm đối ngẫu là hàm lõm)
 Hàm đối ngẫu là hàm lõm, bất kể các hàm $f$, $g_i$ và $h_j$ là gì.

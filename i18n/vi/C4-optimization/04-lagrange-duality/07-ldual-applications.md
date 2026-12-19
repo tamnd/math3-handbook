@@ -46,7 +46,7 @@ Các điểm $a_k$ có $\lambda^*_k > 0$ là các **vectơ hỗ trợ**. Chúng 
 Chín điểm nhãn $-1$ (rỗng) và chín điểm nhãn $+1$ (tô đặc). Đường liền là siêu phẳng của SVM, $120 a_1 + 50 a_2 = 449$, và các đường nét đứt giới hạn dải có độ rộng $1.4$. Ba điểm được khoanh tròn $(1.9, 2.6)$, $(3.0, 3.6)$ và $(4.0, 1.2)$ là các vectơ hỗ trợ, với $\lambda^* \approx 1.020$, $0.824$ và $0.196$.
 :::
 
-Bài toán đối ngẫu @eq:ldual-svm-dual chỉ dùng các điểm qua các số $\langle a_k, a_l \rangle$. Một ánh xạ $\psi$ vào một không gian có số chiều cao hơn có thể thay $a_k$ bằng $\psi(a_k)$, và thay các tích trong bằng một *hạt nhân* $K(a_k, a_l) = \langle \psi(a_k), \psi(a_l) \rangle$. Hạt nhân thường rẻ ngay cả khi $\psi$ dài: $(1 + \langle a, b \rangle)^2$ là tích trong của các vectơ gồm mọi đơn thức bậc không quá $2$, với các trọng số thích hợp. Khi đó các lớp chỉ cần tách được sau ánh xạ, và nhãn của một điểm mới là dấu của $\sum_k \lambda^*_k y_k K(a_k, a) + \beta^*$. @exr:ldual-cortes-vapnik tách bốn điểm của mẫu XOR theo cách này.
+Bài toán đối ngẫu @eq:ldual-svm-dual chỉ dùng các điểm qua các số $\langle a_k, a_l \rangle$. Một ánh xạ $\psi$ vào một không gian có số chiều cao hơn có thể thay $a_k$ bằng $\psi(a_k)$, và thay các tích trong bằng một *hạt nhân* $K(a_k, a_l) = \langle \psi(a_k), \psi(a_l) \rangle$. Hạt nhân thường tính rẻ ngay cả khi $\psi$ dài: $(1 + \langle a, b \rangle)^2$ là tích trong của các vectơ gồm mọi đơn thức bậc không quá $2$, với các trọng số thích hợp. Khi đó các lớp chỉ cần tách được sau ánh xạ, và nhãn của một điểm mới là dấu của $\sum_k \lambda^*_k y_k K(a_k, a) + \beta^*$. @exr:ldual-cortes-vapnik tách bốn điểm của mẫu XOR theo cách này.
 
 ## Lề mềm
 
@@ -93,7 +93,7 @@ addScaled(w, t, d) // w = Σ λ_k y_k a_k moves by t (a_i − a_j)
 
 ## Entropy cực đại
 
-Một con xúc xắc có các mặt $1, \dots, 6$, và điều duy nhất ta biết là trung bình của nhiều lần gieo bằng $4.5$. Ta nên giả định phân phối $p$ nào trên các mặt? Jaynes đề xuất phân phối có *entropy* $H(p) = -\sum_k p_k \log p_k$ lớn nhất, với $0 \log 0 = 0$. Entropy lớn nhất, bằng $\log 6$, với phân phối đều, và bằng $0$ với một con xúc xắc luôn ra cùng một mặt. Vậy lựa chọn này thêm vào ít thông tin nhất mà dữ liệu cho phép.
+Một con xúc xắc có các mặt $1, \dots, 6$, và điều duy nhất ta biết là trung bình của nhiều lần gieo bằng $4.5$. Ta nên giả định phân phối $p$ nào trên các mặt? Jaynes đề xuất phân phối có *entropy* $H(p) = -\sum_k p_k \log p_k$ lớn nhất, với $0 \log 0 = 0$. Entropy đạt lớn nhất, bằng $\log 6$, tại phân phối đều, và bằng $0$ với một con xúc xắc luôn ra cùng một mặt. Vậy lựa chọn này thêm vào ít thông tin nhất mà dữ liệu cho phép.
 
 Tổng quát, có $N$ kết cục, mỗi kết cục $k$ có một vectơ đặc trưng $f_k \in \mathbb{R}^d$, và các trung bình $m = \sum_k p_k f_k$ đã cho. Bài toán là
 $$ \text{cực đại hóa } H(p) \quad \text{với ràng buộc} \quad p \in \Delta_N , \quad \sum_k p_k f_k = m . $$ {#eq:ldual-max-entropy}
@@ -148,7 +148,7 @@ for {
 }
 ```
 
-Với con xúc xắc, $f_k = k$ và $d = 1$. Lời giải là $p_k = r^k / \sum_l r^l$ với $r = e^{\theta^*}$, một phân phối hình học cắt gọn về sáu mặt. Phương trình $\sum_k (k - 4.5) r^k = 0$ có nghiệm $r \approx 1.4493$, đạt được sau bốn bước Newton từ $\theta = 0$ với dung sai $10^{-12}$ trên $\lvert g \rvert$. Entropy bằng $1.6136$, nhỏ hơn $\log 6 \approx 1.7918$, và nó bằng $\phi(\theta^*)$ với sai số $10^{-12}$. @fig:ldual-max-entropy vẽ phân phối này. Một điểm cực tiểu đối ngẫu tồn tại với mỗi trung bình nằm ngặt giữa $1$ và $6$, vì trung bình của $p_\theta$ dần tới $6$ khi $\theta \to \infty$ và dần tới $1$ khi $\theta \to -\infty$.
+Với con xúc xắc, $f_k = k$ và $d = 1$. Lời giải là $p_k = r^k / \sum_l r^l$ với $r = e^{\theta^*}$, một phân phối hình học bị cắt cụt trên sáu mặt. Phương trình $\sum_k (k - 4.5) r^k = 0$ có nghiệm $r \approx 1.4493$, đạt được sau bốn bước Newton từ $\theta = 0$ với dung sai $10^{-12}$ trên $\lvert g \rvert$. Entropy bằng $1.6136$, nhỏ hơn $\log 6 \approx 1.7918$, và nó bằng $\phi(\theta^*)$ với sai số $10^{-12}$. @fig:ldual-max-entropy vẽ phân phối này. Một điểm cực tiểu đối ngẫu tồn tại với mỗi trung bình nằm ngặt giữa $1$ và $6$, vì trung bình của $p_\theta$ dần tới $6$ khi $\theta \to \infty$ và dần tới $1$ khi $\theta \to -\infty$.
 
 ::: figure fig:ldual-max-entropy {fig=c4-ldual-max-entropy width=0.7}
 Phân phối có entropy lớn nhất trên các mặt của một con xúc xắc với trung bình $4.5$. Các xác suất xấp xỉ $0.054$, $0.079$, $0.114$, $0.165$, $0.240$ và $0.347$. Mỗi xác suất bằng $1.449$ lần xác suất trước nó. Đường nét đứt là phân phối đều $\frac16$, lời giải cho trung bình $3.5$.

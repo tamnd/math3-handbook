@@ -45,7 +45,7 @@ Trong bài toán khẩu phần của @sec:ldual-sensitivity, cho nhu cầu $N_1$
 :::
 
 ::: exercise exr:ldual-lasso-scalar {level=2}
-Giải "cực tiểu hóa $\frac12 (x - b)^2 + \tau \lvert x \rvert$" với một số $b$ và $\tau > 0$, và giải bài toán đối ngẫu @eq:ldual-lasso-dual của nó với $A = 1$. Kiểm tra rằng $y^* = b - x^*$ và rằng $x^* = 0$ đúng khi $\lvert b \rvert \le \tau$.
+Giải "cực tiểu hóa $\frac12 (x - b)^2 + \tau \lvert x \rvert$" với một số $b$ và $\tau > 0$, và giải bài toán đối ngẫu @eq:ldual-lasso-dual của nó với $A = 1$. Kiểm tra rằng $y^* = b - x^*$ và rằng $x^* = 0$ khi và chỉ khi $\lvert b \rvert \le \tau$.
 :::
 
 ::: exercise exr:ldual-svm-compute {level=2 compute=true}

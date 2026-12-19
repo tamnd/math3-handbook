@@ -18,9 +18,9 @@ và giá trị lớn nhất của nó trên $\lambda \ge 0$ là $q(2) = 5$. Cậ
 Đường cong của các cặp $(u, t) = ((x - 2)(x - 4), \ x^2 + 1)$ với $-0.5 \le x \le 4$. Các điểm chấp nhận được có $u \le 0$, và điểm thấp nhất trong số đó là $(0, 5)$. Đường thẳng $t + u = 4.5$ có hệ số góc $-1$ tiếp xúc với đường cong tại $x = \frac32$ và cắt trục $u = 0$ ở độ cao $q(1) = 4.5$. Đường thẳng nét đứt có hệ số góc $-2$ tiếp xúc với đường cong tại $(0, 5)$.
 :::
 
-Đây là đối ngẫu Lagrange. Mỗi bài toán cực tiểu hóa có một bài toán đi kèm, bài toán đối ngẫu, bài toán này cực đại hóa cận dưới $q$ theo các giá. Bài toán đối ngẫu cực đại hóa một hàm lõm, nên nó là một bài toán lồi theo nghĩa của Chương 3, ngay cả khi bài toán ban đầu không lồi. Giá trị của nó không bao giờ lớn hơn $p^*$, và với các bài toán lồi có một điểm Slater thì hai giá trị bằng nhau. Các biến đối ngẫu là các nhân tử của Chương 3, và chúng đo giá trị tối ưu thay đổi thế nào khi các ràng buộc dịch chuyển.
+Đây là đối ngẫu Lagrange. Mỗi bài toán cực tiểu hóa có một bài toán đi kèm, gọi là bài toán đối ngẫu, cực đại hóa cận dưới $q$ theo các giá. Bài toán đối ngẫu cực đại hóa một hàm lõm, nên nó là một bài toán lồi theo nghĩa của Chương 3, ngay cả khi bài toán ban đầu không lồi. Giá trị của nó không bao giờ lớn hơn $p^*$, và với các bài toán lồi có một điểm Slater thì hai giá trị bằng nhau. Các biến đối ngẫu là các nhân tử của Chương 3, và chúng đo giá trị tối ưu thay đổi thế nào khi các ràng buộc dịch chuyển.
 
-@sec:ldual-function định nghĩa hàm đối ngẫu và tính nó cho bốn bài toán. @sec:ldual-weak phát biểu đối ngẫu yếu và xem các điểm đối ngẫu như các chứng nhận. @sec:ldual-saddle viết cả hai bài toán bằng một hàm và liên hệ đối ngẫu với điểm yên ngựa và trò chơi. @sec:ldual-strong chứng minh đối ngẫu mạnh dưới điều kiện Slater, nửa thứ hai của cột mốc của cuốn sách này. @sec:ldual-sensitivity xem các nhân tử như các giá. @sec:ldual-fenchel trình bày đối ngẫu của W. Fenchel cho tổng của hai hàm lồi. @sec:ldual-applications giải máy vectơ hỗ trợ và bài toán entropy cực đại qua các bài toán đối ngẫu của chúng. @sec:ldual-link-p2 liên hệ entropy cực đại với hợp lý cực đại của P2.
+@sec:ldual-function định nghĩa hàm đối ngẫu và tính nó cho bốn bài toán. @sec:ldual-weak phát biểu đối ngẫu yếu và xem các điểm đối ngẫu như các chứng chỉ. @sec:ldual-saddle viết cả hai bài toán bằng một hàm và liên hệ đối ngẫu với điểm yên ngựa và trò chơi. @sec:ldual-strong chứng minh đối ngẫu mạnh dưới điều kiện Slater, nửa thứ hai của cột mốc của cuốn sách này. @sec:ldual-sensitivity xem các nhân tử như các giá. @sec:ldual-fenchel trình bày đối ngẫu của W. Fenchel cho tổng của hai hàm lồi. @sec:ldual-applications giải máy vectơ hỗ trợ và bài toán entropy cực đại qua các bài toán đối ngẫu của chúng. @sec:ldual-link-p2 liên hệ entropy cực đại với hợp lý cực đại của P2.
 
 Các chương trình nằm trong `examples/C4/dual/`. Mỗi hình được vẽ bởi một chương trình trong `figs/C4/`, chương trình này kiểm tra các con số của hình.
 
@@ -29,7 +29,7 @@ Các chương trình nằm trong `examples/C4/dual/`. Mỗi hình được vẽ 
 Sau chương này bạn có thể:
 
 - viết hàm đối ngẫu và bài toán đối ngẫu của một bài toán có ràng buộc, và tính chúng cho các quy hoạch tuyến tính và quy hoạch toàn phương;
-- lấy một cận dưới cho một bài toán khó từ một điểm chấp nhận được đối ngẫu, và dùng khe hở làm chứng nhận;
+- lấy một cận dưới cho một bài toán khó từ một điểm chấp nhận được đối ngẫu, và dùng khe làm chứng chỉ;
 - viết một bài toán dưới dạng minimax của hàm Lagrange, và kiểm tra một cặp điểm có là điểm yên ngựa hay không;
 - chứng minh đối ngẫu mạnh cho các bài toán lồi dưới điều kiện Slater, và đưa ra các ví dụ có khe hở dương;
 - xem các nhân tử như tốc độ thay đổi của giá trị tối ưu, và như các giá;
