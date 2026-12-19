@@ -16,6 +16,6 @@ def percents(c):
     for n, v in enumerate(vals):
         h, n = v / U, n + 1
         c.region([(n - 0.4, 0), (n + 0.4, 0), (n + 0.4, h), (n - 0.4, h)], color="series1", k=0.6, edge="series1")
-        c.label((n, h - 0.45), f"{v:.1f}".replace(".0", ""), pos="center", size="footnotesize")
+        c.label((n, h - 0.6), f"{v:.1f}".replace(".0", ""), pos="center", size="footnotesize")
     c.segment((0, 130 / U), (4.6, 130 / U), color="series2", dash="dashed")
     c.label((4.6, 130 / U), "130", pos="right", size="footnotesize", color="series2")

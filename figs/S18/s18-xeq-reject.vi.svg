@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.17pt" height="147.04pt" viewBox="0 0 225.17 147.04">
 <!-- figure s18-xeq-reject from figs/S18/s18-xeq-reject.py, function reject; fig:xeq-reject -->
-<metadata id="m3-figure">{"name": "s18-xeq-reject", "source": "figs/S18/s18-xeq-reject.py", "function": "reject", "labels": ["fig:xeq-reject"], "sha256": "9bf7f6768d61c2029fa83ac73a51410abe9baf15b62ef79b5e956e204862c485", "alt": "The rising curve u = 3 to the x, which stays above the x-axis. A dashed line at u = 3 meets it at x = 1. A dashed line at u = -2, below the axis, never meets the curve."}</metadata>
+<metadata id="m3-figure">{"name": "s18-xeq-reject", "source": "figs/S18/s18-xeq-reject.py", "function": "reject", "labels": ["fig:xeq-reject"], "sha256": "83ada1ac5008638143ee9bc2bf3098e141cee7f9697c923a7bb2df031bd97946", "alt": "The rising curve u = 3 to the x, which stays above the x-axis. A dashed line at u = 3 meets it at x = 1. A dashed line at u = -2, below the axis, never meets the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,15 +113,19 @@
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -40.11 L 208.07 -40.11 " transform="matrix(0.994, 0, 0, -0.994, -1.389, 2.229)"/>
 <path fill="none" stroke-width="0.797" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -125.49 L 208.07 -125.49 " transform="matrix(0.994, 0, 0, -0.994, -1.389, 2.229)"/>
 <path fill="#1f2328" d="M 169.36 42.08 C 169.36 41.15 168.6 40.4 167.67 40.4 C 166.74 40.4 165.99 41.15 165.99 42.08 C 165.99 43.01 166.74 43.76 167.67 43.76 C 168.6 43.76 169.36 43.01 169.36 42.08 Z M 169.36 42.08 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 219.21 94.58 L 213.4 94.58 C 212.85 94.58 212.41 95.02 212.41 95.57 L 212.41 100.55 C 212.41 101.1 212.85 101.55 213.4 101.55 L 219.21 101.55 C 219.75 101.55 220.2 101.1 220.2 100.55 L 220.2 95.57 C 220.2 95.02 219.75 94.58 219.21 94.58 Z M 219.21 94.58 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="213.892" y="99.972"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.99 3.84 L 112.62 3.84 C 112.07 3.84 111.62 4.28 111.62 4.82 L 111.62 9.82 C 111.62 10.36 112.07 10.8 112.62 10.8 L 117.99 10.8 C 118.54 10.8 118.98 10.36 118.98 9.82 L 118.98 4.82 C 118.98 4.28 118.54 3.84 117.99 3.84 Z M 117.99 3.84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="113.111" y="9.231"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 170.01 95.73 L 165.34 95.73 C 164.79 95.73 164.35 96.18 164.35 96.72 L 164.35 102.54 C 164.35 103.09 164.79 103.53 165.34 103.53 L 170.01 103.53 C 170.55 103.53 171 103.09 171 102.54 L 171 96.72 C 171 96.18 170.55 95.73 170.01 95.73 Z M 170.01 95.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="165.832" y="102.03"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.57 95 L 112.89 95 C 112.35 95 111.91 95.44 111.91 95.99 L 111.91 101.89 C 111.91 102.43 112.35 102.88 112.89 102.88 L 117.57 102.88 C 118.11 102.88 118.55 102.43 118.55 101.89 L 118.55 95.99 C 118.55 95.44 118.11 95 117.57 95 Z M 117.57 95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="113.389" y="101.314"/>
 </g>
@@ -134,6 +138,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="159.533" y="37.999"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 202.59 114.34 L 100.32 114.34 C 99.77 114.34 99.33 114.78 99.33 115.32 L 99.33 124.17 C 99.33 124.72 99.77 125.16 100.32 125.16 L 202.59 125.16 C 203.14 125.16 203.58 124.72 203.58 124.17 L 203.58 115.32 C 203.58 114.78 203.14 114.34 202.59 114.34 Z M 202.59 114.34 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-0" x="100.813" y="121.791"/>
 <use xlink:href="#glyph-2-1" x="104.867" y="121.791"/>

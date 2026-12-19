@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.41pt" height="111.54pt" viewBox="0 0 378.41 111.54">
 <!-- figure s18-logl-slide from figs/S18/s18-logl-slide.py, function fig; fig:logl-slide -->
-<metadata id="m3-figure">{"name": "s18-logl-slide", "source": "figs/S18/s18-logl-slide.py", "function": "fig", "labels": ["fig:logl-slide"], "sha256": "6bf8719038acd331ecf75fca910ffdd342fbf52da5175d034cb3442bad60836d", "alt": "Two logarithmic scales, one above the other. The upper scale C is moved to the right so that its 1 is above the 2 of the lower scale D. A vertical cursor line passes through 3.5 on the C scale and 7 on the D scale."}</metadata>
+<metadata id="m3-figure">{"name": "s18-logl-slide", "source": "figs/S18/s18-logl-slide.py", "function": "fig", "labels": ["fig:logl-slide"], "sha256": "362d577b23a8d42c97b7fbbc11c1307b8902ee189db0c8e931248695153eacab", "alt": "Two logarithmic scales, one above the other. The upper scale C is moved to the right so that its 1 is above the 2 of the lower scale D. A vertical cursor line passes through 3.5 on the C scale and 7 on the D scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,6 +109,7 @@
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 267.76 -53.27 L 267.76 -61.48 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
 <path fill="none" stroke-width="0.996" stroke="#892c96" stroke-miterlimit="10" d="M 233.09 -106.55 L 233.09 0 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 90.85 -100.4 L 90.85 -6.15 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.02 31.01 L 86.79 31.01 C 86.25 31.01 85.8 31.45 85.8 32 L 85.8 37.23 C 85.8 37.78 86.25 38.22 86.79 38.22 L 91.02 38.22 C 91.56 38.22 92.01 37.78 92.01 37.23 L 92.01 32 C 92.01 31.45 91.56 31.01 91.02 31.01 Z M 91.02 31.01 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="87.289" y="36.722"/>
 </g>
@@ -143,6 +144,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="8.921" y="78.575"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.02 72.86 L 86.79 72.86 C 86.25 72.86 85.8 73.31 85.8 73.86 L 85.8 79.1 C 85.8 79.65 86.25 80.09 86.79 80.09 L 91.02 80.09 C 91.56 80.09 92.01 79.65 92.01 79.1 L 92.01 73.86 C 92.01 73.31 91.56 72.86 91.02 72.86 Z M 91.02 72.86 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="87.289" y="78.589"/>
 </g>
@@ -158,6 +160,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="211.502" y="78.596"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 232.68 72.86 L 228.45 72.86 C 227.91 72.86 227.46 73.31 227.46 73.86 L 227.46 79.2 C 227.46 79.75 227.91 80.2 228.45 80.2 L 232.68 80.2 C 233.22 80.2 233.67 79.75 233.67 79.2 L 233.67 73.86 C 233.67 73.31 233.22 72.86 232.68 72.86 Z M 232.68 72.86 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="228.949" y="78.617"/>
 </g>

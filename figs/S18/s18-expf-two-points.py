@@ -24,13 +24,22 @@ XE = math.log(60 / 2, 3)
 assert 3.09 < XE < 3.1
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-expf-two-points", size=(FULL, 2.2), aspect="auto", alt="The rising curve y = 2 times 3 to the x through the marked points (1, 6) and (3, 54), with the point (2, 18) between them. A dashed straight line passes through the same two points; between them it lies above the curve.")
 def two_points(c):
-    c.axes(-0.6, 3.5, 0, 62, xticks=[1, 2, 3], yticks=[6, 18, 54])
+    halo_axes(c, -0.6, 3.5, 0, 62, xticks=[1, 2, 3], yticks=[6, 18, 54])
     c.function(f, -0.6, XE, n=301, color="accent")
     c.function(line, 0.75, (60 + 18) / 24, n=2, color="muted", dash="dashed")
-    c.point((1, 6), color="ink", label="(1, 6)", pos="below right")
-    c.point((3, 54), color="ink", label="(3, 54)", pos="right")
+    c.point((1, 6), color="ink", label="(1, 6)", pos="above left")
+    c.point((3, 54), color="ink", label="(3, 54)", pos="below right")
     c.point((2, 18), color="accent", hollow=True, label="(2, 18)", pos="below right")
     c.label((2.55, 22), r"y = 2 \cdot 3^x", pos="right", color="accent")
     c.label((2.2, 38), r"\text{linear}", pos="left", color="muted")

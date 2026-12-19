@@ -18,16 +18,26 @@ lo, hi = 2 ** 1.4, 2 ** 1.5
 assert 2.63 < lo < 2.64 and 2.82 < hi < 2.83
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-rexp-opening", size=(FULL, 2.5), aspect="auto", alt="Dots at the points (r, 2 to the r) for the fractions r between 0 and 2 with denominator at most 6. They rise from (0, 1) to (2, 4). A dashed vertical line at the square root of 2 has no dot on it; the dots at 1.4 and 1.5 on both sides of it are highlighted, with heights about 2.64 and 2.83.")
 def opening(c):
-    c.axes(-0.1, 2.25, -0.2, 4.4, xticks=[0.5, 1, 1.5, 2], yticks=[1, 2, 3, 4])
+    halo_axes(c, -0.1, 2.25, -0.2, 4.4, xticks=[0.5, 1, 1.5, 2], yticks=[1, 2, 3, 4])
     c.segment((R2, 0), (R2, 4.2), color="muted", dash="dashed")
     c.label((R2, 4.2), r"x = \sqrt{2}", pos="above", color="muted")
     for r in fracs:
         if r in (below, above):
             continue
         c.point((float(r), 2 ** float(r)), color="ink")
-    for r, pos in ((below, "left"), (above, "right")):
+    # a dot is above right of 2^{1.5}, so that label goes below right
+    for r, pos in ((below, "above left"), (above, "below right")):
         x, y = float(r), 2 ** float(r)
         c.segment((0, y), (x, y), color="accent", dash="dotted")
-        c.point((x, y), color="accent", label=f"2^{{{float(r):g}}}", pos="above " + pos)
+        c.point((x, y), color="accent", label=f"2^{{{float(r):g}}}", pos=pos)

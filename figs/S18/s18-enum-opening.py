@@ -21,7 +21,8 @@ def opening(a, b):
     for i, n in enumerate(NS, start=1):
         h = amt[n]
         a.region([(i - 0.3, 0), (i + 0.3, 0), (i + 0.3, h), (i - 0.3, h)], color="accent", k=0.55, edge="accent")
-        a.label((i, h), f"{h:.3f}".rstrip("0").rstrip("."), pos="above", size="scriptsize")
+        a.label((i, h), f"{h:.3f}".rstrip("0").rstrip("."), pos="above", size="scriptsize",
+                halo=True)  # the dashed line y = e runs through these labels
     a.segment((0, math.e), (5.6, math.e), color="muted", dash="dashed")
     a.caption = "the amount after one year"
     b.axes(0, 41, 0, 3.1, xlabel=r"n", ylabel="", xticks=[10, 20, 30, 40], yticks=[1, 2, 3])

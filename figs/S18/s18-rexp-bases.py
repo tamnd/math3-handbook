@@ -15,9 +15,18 @@ X3 = math.log(5.6) / math.log(3)
 assert 1.56 < X3 < 1.57
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-rexp-bases", size=(FULL, 2.7), aspect="auto", alt="Five curves through the point (0, 1). The curves y = 3 to the x and y = 2 to the x rise from left to right, 3 to the x the steeper. The horizontal line y = 1 is the case b = 1. The curves for one half and one third fall from left to right and are the mirror images of the curves for 2 and 3.")
 def bases(c):
-    c.axes(-2.4, 2.4, 0, 6.2, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4, 5, 6])
+    halo_axes(c, -2.4, 2.4, 0, 6.2, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4, 5, 6])
     c.function(lambda x: 3 ** x, -2.4, X3 + 0.04, n=301, color="ink")
     c.function(lambda x: (1 / 3) ** x, -X3 - 0.04, 2.4, n=301, color="ink")
     c.function(lambda x: 2 ** x, -2.4, 2.4, n=301, color="accent")

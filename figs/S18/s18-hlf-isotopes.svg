@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.27pt" height="127.43pt" viewBox="0 0 374.27 127.43">
 <!-- figure s18-hlf-isotopes from figs/S18/s18-hlf-isotopes.py, function fig; fig:hlf-isotopes -->
-<metadata id="m3-figure">{"name": "s18-hlf-isotopes", "source": "figs/S18/s18-hlf-isotopes.py", "function": "fig", "labels": ["fig:hlf-isotopes"], "sha256": "ee3b583af7f94b6eff5f723fff2898cf41f8a8810e5722ec2e7f6fed39b41396", "alt": "A horizontal scale of time in seconds from 10 to the minus 4 to 10 to the 18, with a mark for each power of 10. Dots with names: polonium-214 near 10 to the minus 4, radon-222 and iodine-131 near 10 to the 5.5, cobalt-60 and caesium-137 near 10 to the 8 and 9, carbon-14 and plutonium-239 near 10 to the 11 and 12, uranium-235 and uranium-238 near 10 to the 16 and 17. Under the scale: 1 second, 1 day, 1 year, 1000 years and a million years."}</metadata>
+<metadata id="m3-figure">{"name": "s18-hlf-isotopes", "source": "figs/S18/s18-hlf-isotopes.py", "function": "fig", "labels": ["fig:hlf-isotopes"], "sha256": "c73fe2c9e07a9b5c2f6e1bc706b4482a1445dc997269b60dc5e587ec389a7d8b", "alt": "A horizontal scale of time in seconds from 10 to the minus 4 to 10 to the 18, with a mark for each power of 10. Dots with names: polonium-214 near 10 to the minus 4, radon-222 and iodine-131 near 10 to the 5.5, cobalt-60 and caesium-137 near 10 to the 8 and 9, carbon-14 and plutonium-239 near 10 to the 11 and 12, uranium-235 and uranium-238 near 10 to the 16 and 17. Under the scale: 1 second, 1 day, 1 year, 1000 years and a million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -243,6 +243,7 @@
 <use xlink:href="#glyph-1-6" x="233.311" y="70.502"/>
 <use xlink:href="#glyph-1-3" x="235.617" y="70.502"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 269.22 65.99 L 256.67 65.99 C 256.12 65.99 255.68 66.43 255.68 66.98 L 255.68 73.67 C 255.68 74.22 256.12 74.66 256.67 74.66 L 269.22 74.66 C 269.77 74.66 270.21 74.22 270.21 73.67 L 270.21 66.98 C 270.21 66.43 269.77 65.99 269.22 65.99 Z M 269.22 65.99 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="257.164" y="73.106"/>
 <use xlink:href="#glyph-0-1" x="260.392" y="73.106"/>

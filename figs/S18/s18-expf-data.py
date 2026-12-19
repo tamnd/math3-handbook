@@ -22,10 +22,19 @@ def stairs(p, vals, color):
                 color=color)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-expf-data", size=(FULL, 2.1), panels=3, share=False, aspect="auto", alt="Three graphs. First: the five data of A on a straight line, with equal steps up of 35. Second: the five data of B on a rising curve, with steps up of 35, 47, 64 and 86. Third: the line and the curve from t = 0 to t = 10; the line ends at 450 and the curve at about 2011.")
 def data(a, b, c):
     for p in (a, b):
-        p.axes(-0.2, 4.6, 0, 360, xlabel="t", xticks=[1, 2, 3, 4], yticks=[100, 200, 300])
+        halo_axes(p, -0.2, 4.6, 0, 360, xlabel="t", xticks=[1, 2, 3, 4], yticks=[100, 200, 300])
     a.function(lambda t: 100 + 35 * t, 0, 4.3, n=2, color="ink")
     stairs(a, A, "ink")
     for t in range(5):
@@ -36,7 +45,7 @@ def data(a, b, c):
     for t in range(5):
         b.point((t, B[t]), color="accent")
     b.caption = "$B$: growing steps"
-    c.axes(-0.4, 10.6, 0, 2150, xlabel="t", xticks=[2, 4, 6, 8, 10], yticks=[500, 1000, 1500, 2000])
+    halo_axes(c, -0.4, 10.6, 0, 2150, xlabel="t", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[500, 1000, 1500, 2000])
     c.function(lambda t: 100 + 35 * t, 0, 10, n=2, color="ink")
     c.function(lambda t: 100 * 1.35 ** t, 0, 10, n=301, color="accent")
     c.point((10, 450), color="ink", label="450", pos="above")

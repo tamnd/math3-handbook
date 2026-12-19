@@ -14,11 +14,12 @@ assert abs(S + X(3.5) - X(7)) < 1e-12
 MINOR = [1 + k / 10 for k in range(1, 10)] + [2 + k / 2 for k in range(1, 16) if k % 2]
 
 
-def scale(c, shift, d):
+def scale(c, shift, d, halo_at=()):
     """The marks 1..10 of a scale that starts at the edge y = 0 and grows in the direction d (+1 up, -1 down)."""
     for v in range(1, 11):
         c.segment((shift + X(v), 0), (shift + X(v), 0.4 * d), width=0.6)
-        c.label((shift + X(v), 0.4 * d), str(v), pos="above" if d > 0 else "below", size="scriptsize", gap=0.8)
+        c.label((shift + X(v), 0.4 * d), str(v), pos="above" if d > 0 else "below", size="scriptsize", gap=0.8,
+                halo=v in halo_at)
     for v in MINOR:
         c.segment((shift + X(v), 0), (shift + X(v), 0.2 * d), width=0.4)
 
@@ -28,8 +29,9 @@ def fig(c):
     c.polygon([(-0.3, -1.0), (10.3, -1.0), (10.3, 0), (-0.3, 0)], color="muted", width=0.5)
     c.polygon([(S - 0.3, 0), (S + 10.3, 0), (S + 10.3, 1.0), (S - 0.3, 1.0)], color="muted", width=0.5,
               fill="black!4")
-    scale(c, S, 1)
-    scale(c, 0, -1)
+    # the cursor at 7 and the dashed line at 2 run through these numbers, so they get a halo
+    scale(c, S, 1, halo_at=(1,))
+    scale(c, 0, -1, halo_at=(2, 7))
     c.label((X(7), 0.25), "3.5", pos="right", size="scriptsize", color="accent", math=False)
     c.text((S + 10.6, 0.5), "C", pos="right", size="footnotesize")
     c.text((10.6, -0.5), "D", pos="right", size="footnotesize")

@@ -6,8 +6,8 @@ A time line from 1450 to 2000 (one unit is 50 years): Pacioli 1494, Malthus 1798
 from mhb.figlib import FULL, figure
 
 X = lambda year: (year - 1450) / 50
-EVENTS = [(1494, "1494 Pacioli: the rule of 72", 0.55, "above"), (1798, "1798 Malthus: population doubles", 1.15, "above"),
-          (1900, "1900 Rutherford: half-life of thorium gas", 0.55, "above"),
+EVENTS = [(1494, "1494 Pacioli: the rule of 72", 0.55, "above"), (1798, "1798 Malthus: population doubles", 0.55, "above"),
+          (1900, "1900 Rutherford: half-life of thorium gas", 1.15, "above"),
           (1949, "1949 first carbon dates", -0.55, "below left"), (1962, "1962 half-life 5730 years", -1.15, "below")]
 assert all(0 <= X(y) <= 11 for y, *_ in EVENTS)
 

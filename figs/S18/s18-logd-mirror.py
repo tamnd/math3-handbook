@@ -10,9 +10,18 @@ PTS = [(0, 1), (1, 2), (2, 4)]
 assert all(2 ** a == b and math.log2(b) == a for a, b in PTS)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-logd-mirror", size=(FULL * 0.6, 2.5), aspect="equal", alt="Square axes from -3 to 5. The curve y = 2 to the x rises from near the negative x-axis through (0, 1), (1, 2) and (2, 4). The curve y = log base 2 of x rises from near the negative y-axis through (1, 0), (2, 1) and (4, 2). A dashed line y = x lies between them, and thin dotted segments join each point to its mirror image.")
 def fig(c):
-    c.axes(-3, 5, -3, 5, xticks=[-2, 1, 2, 4], yticks=[-2, 1, 2, 4])
+    halo_axes(c, -3, 5, -3, 5, xticks=[-2, 1, 2, 4], yticks=[-2, 1, 2, 4])
     c.function(lambda x: x, -3, 5, color="muted", dash="dashed")
     c.function(lambda x: 2 ** x, -3, math.log2(5), color="accent")
     c.function(math.log2, 2 ** -3, 5, n=400, color="ink")
