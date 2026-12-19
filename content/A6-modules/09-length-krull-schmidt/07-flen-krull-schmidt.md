@@ -4,7 +4,7 @@ title: The Krull-Schmidt theorem
 
 ## The theorem
 
-A module of finite length splits into indecomposable modules: if $M$ is not indecomposable, then $M = N \oplus K$ with $N, K \neq 0$, and both have smaller length by @cor:flen-length-rules. The question is whether the pieces are unique. As submodules they are not: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ is the sum of two of its three lines in three ways. But the pieces are unique up to isomorphism.
+A module of finite length splits into indecomposable modules: if $M$ is not indecomposable, then $M = N \oplus K$ with $N, K \neq 0$, and both have smaller length by @cor:flen-length-rules. The question is whether the pieces are unique. As submodules they are not: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ is the sum of two of its three lines in three ways. But the pieces are unique up to isomorphism. This is the **Krull-Schmidt theorem**.
 
 ::: theorem thm:flen-krull-schmidt (Krull-Schmidt)
 Let $M$ have finite length.
@@ -38,6 +38,14 @@ Let $\theta$ be such an isomorphism. Then $M' = M_2 \oplus \dots \oplus M_m = \t
 :::
 
 The proof of part 2 uses only that each $\operatorname{End}_R(M_i)$ is local. Azumaya proved the theorem in this form, also for infinite direct sums [@azumaya1950].
+
+::: example ex:flen-t2-columns (The columns of $T_2(k)$)
+Let $R = T_2(k)$, the upper triangular $2 \times 2$ matrices over a field $k$. Left multiplication acts on each column by itself. So $R = C_1 \oplus C_2$ as a left module, with $C_1 = kE_{11}$ and $C_2 = kE_{12} + kE_{22}$.
+
+$C_1$ has dimension $1$, so it is simple. In $C_2$, the product of $\begin{bmatrix} p & q \\ 0 & r \end{bmatrix}$ and $bE_{12} + dE_{22}$ is $(pb + qd)E_{12} + rdE_{22}$. A line $k(bE_{12} + dE_{22})$ is a submodule only when $d = 0$, since $E_{12}$ maps $E_{22}$ to $E_{12}$. So $kE_{12}$ is the only simple submodule of $C_2$. If $C_2 = N \oplus K$ with $N, K \neq 0$, then $N$ and $K$ have finite length, so each contains a simple submodule, and these two are different. So $C_2$ is indecomposable, but not simple.
+
+The series $R \supset C_2 \supset kE_{12} \supset 0$ gives $\ell(R) = 3$. On $kE_{12}$ and on $C_1$ the matrix acts through $p$, and on $C_2/kE_{12}$ it acts through $r$. These two simple modules are not isomorphic, since $E_{11}$ acts on them as $1$ and as $0$. By @thm:flen-krull-schmidt, each split of $R$ into two indecomposable left ideals has one summand isomorphic to $C_1$ and one isomorphic to $C_2$. For example $R = k(E_{11} + E_{12}) \oplus C_2$ is another such split.
+:::
 
 ## Modules over a principal ideal domain
 

@@ -7,7 +7,7 @@ title: Rings that are not commutative
 A ring $R$ is a left module over itself, and its submodules are the left ideals. It is also a right module over itself, and its submodules are the right ideals.
 
 ::: definition def:flen-left-artinian (Left and right chain conditions)
-A ring $R$ is **left Noetherian** (**left Artinian**) when $R$, as a left module over itself, is Noetherian (Artinian). It is **right Noetherian** (**right Artinian**) when $R$, as a right module over itself, is Noetherian (Artinian).
+A ring $R$ is *left Noetherian* (*left Artinian*) when $R$, as a left module over itself, is Noetherian (Artinian). It is *right Noetherian* (*right Artinian*) when $R$, as a right module over itself, is Noetherian (Artinian).
 :::
 
 A right $R$-module is a left module over the opposite ring $R^{\mathrm{op}}$ (@prop:lmod-right-is-left). So @sec:flen-chains applies to right modules too, and $R$ is right Artinian exactly when $R^{\mathrm{op}}$ is left Artinian. For a commutative ring, left and right ideals are the ideals, and both conditions are the conditions of A4. In general the two sides can differ.

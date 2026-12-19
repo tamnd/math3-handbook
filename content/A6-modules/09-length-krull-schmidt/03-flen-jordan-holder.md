@@ -7,9 +7,9 @@ title: Composition series of modules
 A module $S$ is *simple* when $S \neq 0$ and its only submodules are $0$ and $S$. The simple $\mathbb{Z}$-modules are the groups $\mathbb{Z}/p$ for $p$ prime, and over a field $k$ the simple modules are the lines $k$. Chapter 10 studies simple modules. Here we need one fact: by the correspondence of @thm:modh-isomorphism-theorems, $M/N$ is simple exactly when $N \neq M$ and no submodule lies strictly between $N$ and $M$. Then $N$ is a *maximal submodule* of $M$.
 
 ::: definition def:flen-composition-series (Composition series of a module)
-A **composition series** of a module $M$ is a chain of submodules
+A [[composition-series|composition series]] of a module $M$ is a chain of submodules
 $$ M = M_0 \supset M_1 \supset \dots \supset M_n = 0 $$
-in which each factor $M_{i-1}/M_i$ is simple. The number $n$ is its length, and the factors are the **composition factors**. Two composition series are **equivalent** when they have the same length and there is a bijection between their factors that matches each factor with an isomorphic one.
+in which each factor $M_{i-1}/M_i$ is simple. The number $n$ is its length, and the factors are the [[composition-factor|composition factors]]. Two composition series are [[equivalent-series|equivalent]] when they have the same length and there is a bijection between their factors that matches each factor with an isomorphic one.
 :::
 
 This is @def:jh-composition-series with submodules in place of subgroups. For $\mathbb{Z}$-modules, the two definitions agree, since each subgroup of an abelian group is normal. A composition series cannot be made longer, since no submodule fits between $M_i$ and $M_{i-1}$. The zero module has the series $0$ of length $0$.
@@ -57,7 +57,7 @@ Since $M_i/M_{i+1}$ is simple, the chain $M_i = M_{i,0} \supseteq \dots \supsete
 ## Length
 
 ::: definition def:flen-length (Length of a module)
-A module $M$ has **finite length** when it has a composition series. Then its **length** $\ell(M)$ is the length of a composition series. If $M$ has no composition series, put $\ell(M) = \infty$.
+A module $M$ has **finite length** when it has a composition series. Then the **length of a module** $M$, written $\ell(M)$, is the length of a composition series. If $M$ has no composition series, put $\ell(M) = \infty$.
 :::
 
 The length is well defined by @thm:flen-jordan-holder, and so are the composition factors, with their multiplicities. For example $\ell(\mathbb{Z}/60) = 4$. A module is simple exactly when its length is $1$.
