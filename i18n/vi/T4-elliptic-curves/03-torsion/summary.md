@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/03-torsion/summary.md
-source_hash: "00000000"
+source_hash: "78b3a998"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Điểm xoắn và định lý Nagell-Lutz
 source: content/T4-elliptic-curves/03-torsion/index.md
-source_hash: "00000000"
+source_hash: "00c19b84"
 translator: agent
 reviewed_by: ""
 ---

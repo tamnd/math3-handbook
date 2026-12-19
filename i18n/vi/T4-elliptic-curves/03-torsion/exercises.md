@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T4-elliptic-curves/03-torsion/exercises.md
-source_hash: "00000000"
+source_hash: "61ebf1e8"
 translator: agent
 reviewed_by: ""
 ---

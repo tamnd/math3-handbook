@@ -1,7 +1,7 @@
 ---
 title: "Đa thức chia"
 source: content/T4-elliptic-curves/03-torsion/02-tors-division.md
-source_hash: "00000000"
+source_hash: "ebbe2c61"
 translator: agent
 reviewed_by: ""
 ---

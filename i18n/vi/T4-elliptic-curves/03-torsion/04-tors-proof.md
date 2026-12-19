@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh bằng định giá p-adic"
 source: content/T4-elliptic-curves/03-torsion/04-tors-proof.md
-source_hash: "00000000"
+source_hash: "0586ec40"
 translator: agent
 reviewed_by: ""
 ---

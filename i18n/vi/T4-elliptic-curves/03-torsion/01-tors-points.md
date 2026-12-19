@@ -1,7 +1,7 @@
 ---
 title: "Các điểm có cấp hữu hạn"
 source: content/T4-elliptic-curves/03-torsion/01-tors-points.md
-source_hash: "00000000"
+source_hash: "68e4dece"
 translator: agent
 reviewed_by: ""
 ---

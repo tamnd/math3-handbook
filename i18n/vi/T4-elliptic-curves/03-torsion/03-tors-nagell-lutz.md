@@ -1,7 +1,7 @@
 ---
 title: "Định lý Nagell-Lutz"
 source: content/T4-elliptic-curves/03-torsion/03-tors-nagell-lutz.md
-source_hash: "00000000"
+source_hash: "50a2f346"
 translator: agent
 reviewed_by: ""
 ---

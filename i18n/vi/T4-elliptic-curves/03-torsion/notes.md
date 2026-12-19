@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/03-torsion/notes.md
-source_hash: "00000000"
+source_hash: "f2236943"
 translator: agent
 reviewed_by: ""
 ---
