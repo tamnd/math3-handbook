@@ -2,7 +2,11 @@
 title: Adjunctions
 ---
 
-Each earlier volume had a free object. The free group on a set, the free abelian group, the free module with a given basis and the polynomial ring each come with a universal property: a homomorphism out of the free object is the same thing as a map out of the set of generators. @fig:adj-free draws this for a map from a set of two letters to the symmetric group $S_3$.
+Each earlier volume had a free object. The free group on a set, the free abelian group, the free module with a given basis and the polynomial ring each come with a universal property. A homomorphism out of the free object is the same thing as a map out of the set of generators. @fig:adj-free draws this for a map from a set of two letters to the symmetric group $S_3$.
+
+::: figure fig:adj-free {fig=f6-adj-free width=0.85}
+A map from a two-element set to $S_3$ and the homomorphism from the free group that it defines. Left: the set $S = \{a, b\}$, the inclusion of the generators $\eta_S \colon S \to U F(S)$, a map $\varphi \colon S \to U(S_3)$, and the homomorphism $\bar\varphi \colon F(S) \to S_3$, with the underlying map $U(\bar\varphi)$ dashed and $U(\bar\varphi) \circ \eta_S = \varphi$. Right: the words $e$, $a$, $b$, $ab$, $ba$ and $b^2$ of $F(S)$ and their images in $S_3$, for $\varphi(a) = (1\,2)$ and $\varphi(b) = (1\,2\,3)$. The program evaluates every reduced word of length at most $4$. It checks that $\bar\varphi(uv) = \bar\varphi(u) \bar\varphi(v)$ for all such $u$ and $v$ with $uv$ of length at most $4$, that $\bar\varphi$ agrees with $\varphi$ on $a$ and $b$, and that $\bar\varphi$ is onto $S_3$.
+:::
 
 This chapter reads the universal property as a bijection between two hom-sets, one in each of two categories:
 $$ \mathsf{Grp}(F(S), G) \cong \mathsf{Set}(S, U(G)) . $$

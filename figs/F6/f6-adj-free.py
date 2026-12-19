@@ -1,10 +1,11 @@
-"""F6, Chapter 6, fig:adj-free. A map from a two-element set to S_3 and the homomorphism from the free group that it defines.
+"""F6, Chapter 6, fig:adj-free. A map from a two-element set to S_3 and the homomorphism from the free group that it
+defines.
 
 Left: the set S = {a, b}, the inclusion of the generators eta: S → U F(S), a map phi: S → U(S_3), and the homomorphism
-phi-bar: F(S) → S_3, dashed, with U(phi-bar) eta = phi. Right: the words e, a, b, ab, ba and b^2 of F(S) and their
-images in S_3, for phi(a) = (1 2) and phi(b) = (1 2 3). The program evaluates every reduced word of length at most 4.
-It checks that phi-bar(uv) = phi-bar(u) phi-bar(v) for all such u and v with uv of length at most 4, that phi-bar
-agrees with phi on a and b, and that phi-bar is onto S_3.
+phi-bar: F(S) → S_3, with the underlying map U(phi-bar) dashed and U(phi-bar) eta = phi. Right: the words e, a, b, ab,
+ba and b^2 of F(S) and their images in S_3, for phi(a) = (1 2) and phi(b) = (1 2 3). The program evaluates every
+reduced word of length at most 4. It checks that phi-bar(uv) = phi-bar(u) phi-bar(v) for all such u and v with uv of
+length at most 4, that phi-bar agrees with phi on a and b, and that phi-bar is onto S_3.
 """
 
 from itertools import product

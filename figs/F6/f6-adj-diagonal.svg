@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.74pt" height="131.23pt" viewBox="0 0 358.74 131.23">
-<!-- figure f6-adj-diagonal from figs/F6/f6-adj-diagonal.py, function diagonal; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-diagonal", "source": "figs/F6/f6-adj-diagonal.py", "function": "diagonal", "labels": [], "sha256": "93843a7679a4151d999f731267d33881fa76ddf45ae0e963d84d384cb2e6d05d", "alt": "Two panels. Left: X and Y at the top with injections into X disjoint union Y in the middle, and maps f and g down to Z; a dashed map from the disjoint union to Z. Right: Z at the top with maps f and g to X and Y at the bottom, and a dashed map from Z to X times Y in the middle, with the projections."}</metadata>
+<!-- figure f6-adj-diagonal from figs/F6/f6-adj-diagonal.py, function diagonal; fig:adj-diagonal -->
+<metadata id="m3-figure">{"name": "f6-adj-diagonal", "source": "figs/F6/f6-adj-diagonal.py", "function": "diagonal", "labels": ["fig:adj-diagonal"], "sha256": "4ed6e222933826ec59c981c89ea639ae0ea78bd9c0a02ca3b16096dc51971416", "alt": "Two panels. Left: X and Y at the top with injections into X disjoint union Y in the middle, and maps f and g down to Z; a dashed map from the disjoint union to Z. Right: Z at the top with maps f and g to X and Y at the bottom, and a dashed map from Z to X times Y in the middle, with the projections."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

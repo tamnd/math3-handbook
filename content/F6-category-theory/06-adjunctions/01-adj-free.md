@@ -29,10 +29,6 @@ and the two maps $S' \to U(G')$ agree.
 
 @fig:adj-free shows the bijection for $S = \{a, b\}$ and $G = S_3$. Let $\varphi(a) = (1\,2)$ and $\varphi(b) = (1\,2\,3)$, and let $\bar\varphi$ be the homomorphism that these values define. We compose permutations from right to left, as in A3. So $\bar\varphi(ab) = (1\,2)(1\,2\,3) = (2\,3)$, since $1 \mapsto 2 \mapsto 1$, $2 \mapsto 3 \mapsto 3$ and $3 \mapsto 1 \mapsto 2$. In the same way $\bar\varphi(ba) = (1\,3)$ and $\bar\varphi(b^2) = (1\,3\,2)$. Every element of $S_3$ is a value, so $\bar\varphi$ is onto.
 
-::: figure fig:adj-free {fig=f6-adj-free width=0.85}
-A map from a two-element set to $S_3$ and the homomorphism from the free group that it defines. Left: the set $S = \{a, b\}$, the inclusion of the generators $\eta_S \colon S \to U F(S)$, a map $\varphi \colon S \to U(S_3)$, and the homomorphism $\bar\varphi \colon F(S) \to S_3$, dashed, with $U(\bar\varphi) \circ \eta_S = \varphi$. Right: the words $e$, $a$, $b$, $ab$, $ba$ and $b^2$ of $F(S)$ and their images in $S_3$, for $\varphi(a) = (1\,2)$ and $\varphi(b) = (1\,2\,3)$. The program evaluates every reduced word of length at most $4$. It checks that $\bar\varphi(uv) = \bar\varphi(u) \bar\varphi(v)$ for all such $u$ and $v$ with $uv$ of length at most $4$, that $\bar\varphi$ agrees with $\varphi$ on $a$ and $b$, and that $\bar\varphi$ is onto $S_3$.
-:::
-
 The bijection counts homomorphisms. A map $\{a, b\} \to S_3$ is a pair of elements of $S_3$, so there are $6^2 = 36$ homomorphisms $F(\{a, b\}) \to S_3$. In general, the homomorphisms from the free group on $n$ letters to a finite group $G$ number $|G|^n$.
 
 ## Why naturality matters
@@ -45,12 +41,12 @@ Naturality also pins down the bijection. By the Yoneda lemma (@cor:yon-covariant
 
 ## Three more free objects
 
-The same proof works whenever an object has a basis of some kind. Each time a forgetful functor $U$ has a free functor $F$ going the other way, and a map from a set $S$ to $U(Y)$ extends in exactly one way to a morphism from $F(S)$ to $Y$.
+The same proof works whenever an object has a basis of some kind. In each case a forgetful functor $U$ has a free functor $F$ going the other way. A map from a set $S$ to $U(Y)$ extends in exactly one way to a morphism from $F(S)$ to $Y$.
 
 ::: example ex:adj-free-three (Free abelian groups, free modules and polynomial rings)
 1. *Free abelian groups.* For a set $S$, let $\mathbb{Z}^{(S)}$ be the group of the functions $S \to \mathbb{Z}$ that are zero outside a finite set, with the basis $e_s$ (@ex:fnt-free). For finite $S$ it is the [[free-abelian-group|free abelian group]] with a basis of $|S|$ elements (A3, @def:fab-free-abelian). For an abelian group $A$, a homomorphism $h \colon \mathbb{Z}^{(S)} \to A$ is determined by the values $h(e_s)$, and every choice of values occurs. So $h \mapsto (s \mapsto h(e_s))$ is a bijection $\mathsf{Ab}(\mathbb{Z}^{(S)}, A) \cong \mathsf{Set}(S, U(A))$.
 2. *Free modules.* Let $R$ be a ring. The module $R^{(S)}$ is a [[free-module|free module]] with the basis $(e_s)_{s \in S}$. By A4, @thm:modh-free-universal, an $R$-linear map $R^{(S)} \to N$ is the same as a family $(n_s)$ of elements of $N$. So $\mathsf{Mod}_R(R^{(S)}, N) \cong \mathsf{Set}(S, U(N))$. Part 1 is the case $R = \mathbb{Z}$.
-3. *Polynomial rings.* Let $A$ be a commutative ring. By A4, @prop:pring-universal with $R = \mathbb{Z}$, a ring homomorphism $\mathbb{Z}[x] \to A$ is determined by the image of $x$, and every image occurs, since the homomorphism $\mathbb{Z} \to A$ is unique. So $\mathsf{CRing}(\mathbb{Z}[x], A) \cong \mathsf{Set}(\{x\}, U(A))$. By induction on $n$ the same holds for the [[polynomial-ring|polynomial ring]] in $n$ variables: $\mathsf{CRing}(\mathbb{Z}[x_1, \dots, x_n], A) \cong \mathsf{Set}(\{x_1, \dots, x_n\}, U(A))$.
+3. *Polynomial rings.* Let $A$ be a commutative ring. By A4, @prop:pring-universal with $R = \mathbb{Z}$, a ring homomorphism $\mathbb{Z}[x] \to A$ is determined by the image of $x$, and every image occurs, since the homomorphism $\mathbb{Z} \to A$ is unique. So $\mathsf{CRing}(\mathbb{Z}[x], A) \cong \mathsf{Set}(\{x\}, U(A))$. By induction on $n$ the same holds for the [[polynomial-ring|polynomial ring]] in $n$ variables: $\mathsf{CRing}(\mathbb{Z}[x_1, \dots, x_n], A) \cong \mathsf{Set}(\{x_1, \dots, x_n\}, U(A))$. For any set $S$, let $\mathbb{Z}[S]$ be the ring of the polynomials in the variables $x_s$ for $s \in S$. Each polynomial involves finitely many variables, so the finite case gives $\mathsf{CRing}(\mathbb{Z}[S], A) \cong \mathsf{Set}(S, U(A))$.
 
 In each case the bijection is the restriction to the generators, and the naturality is checked as in @prop:adj-free-group.
 :::

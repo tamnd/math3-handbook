@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.48pt" height="131.03pt" viewBox="0 0 300.48 131.03">
-<!-- figure f6-adj-hom-sets from figs/F6/f6-adj-hom-sets.py, function hom_sets; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-hom-sets", "source": "figs/F6/f6-adj-hom-sets.py", "function": "hom_sets", "labels": [], "sha256": "3b12415467daf7b9f74686e5981b8cbfa8e45100381b0eec7d791a675a9f2b0f", "alt": "Two columns of four arrows each. Left: four homomorphisms from F(S) to Z/2, labelled w maps to 0, to the number of a's mod 2, to the number of b's mod 2 and to the length mod 2. Right: four maps from S to Z/2, given by the values on a and b. Horizontal double arrows join each homomorphism to its restriction."}</metadata>
+<!-- figure f6-adj-hom-sets from figs/F6/f6-adj-hom-sets.py, function hom_sets; fig:adj-hom-sets -->
+<metadata id="m3-figure">{"name": "f6-adj-hom-sets", "source": "figs/F6/f6-adj-hom-sets.py", "function": "hom_sets", "labels": ["fig:adj-hom-sets"], "sha256": "adb68e9c9bb28308e888ee594aa1cb1aae525dcf06ed7461d82ee99302e20426", "alt": "Two columns of four arrows each. Left: four homomorphisms from F(S) to Z/2, labelled w maps to 0, to the number of a's mod 2, to the number of b's mod 2 and to the length mod 2. Right: four maps from S to Z/2, given by the values on a and b. Horizontal double arrows join each homomorphism to its restriction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

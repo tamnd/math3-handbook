@@ -1,11 +1,11 @@
-"""F6, Chapter 6, fig:adj-hom-sets. The natural bijection of hom-sets of the free monoid adjunction, as two columns of arrows.
+"""F6, Chapter 6, fig:adj-hom-sets. The natural bijection of hom-sets of the free monoid adjunction, as two columns of
+arrows.
 
 Left: the four monoid homomorphisms from the free monoid on S = {a, b} to the monoid Z/2 under addition. Right: the
-four maps from S to U(Z/2). The bijection sends a homomorphism h to its restriction to the letters, the map
-U(h) eta_S. The program lists all maps from the words of length at most 3 to Z/2, and keeps those that send the
-empty word to 0 and a concatenation uv to h(u) + h(v). It checks that exactly four remain, that they are the four
-maps of the left column, and that restriction is a bijection onto the maps S → Z/2. It also checks the naturality in
-S for the map u: {c} → S with u(c) = a.
+four maps from S to U(Z/2). The bijection sends a homomorphism h to its restriction to the letters, the map U(h)
+eta_S. The program lists all maps from the words of length at most 3 to Z/2, and keeps those that send the empty word
+to 0 and a concatenation uv to h(u) + h(v). It checks that exactly four remain, that they are the four maps of the
+left column, and that restriction is a bijection onto the maps S → Z/2.
 """
 
 from itertools import product

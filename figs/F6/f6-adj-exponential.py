@@ -1,10 +1,10 @@
 """F6, Chapter 6, fig:adj-exponential. A map X × Y → Z and its curried form, on finite sets.
 
-Left: a map f: X × Y → Z factors as ev ∘ (f-hat × 1_Y), where ev: Z^Y × Y → Z evaluates and f-hat: X → Z^Y is
-dashed. Right: X = {0, 1, 2}, Y = {0, 1} and Z = {0, 1}, with f(x, y) = 1 when x + y is odd. The grid shows the
-values of f, and each column is the map f-hat(x): Y → Z. The program checks that currying is a bijection from the
-2^6 = 64 maps X × Y → Z to the (2^2)^3 = 64 maps X → Z^Y, that ev ∘ (f-hat × 1) = f for each f, and the naturality
-in X: for u: X' → X, the curried form of f ∘ (u × 1) is f-hat ∘ u.
+Left: a map f: X × Y → Z factors as ev ∘ (f-hat × 1_Y), where ev: Z^Y × Y → Z evaluates and f-hat: X → Z^Y is the
+curried form. The arrow f-hat × 1_Y is dashed. Right: X = {0, 1, 2}, Y = {0, 1} and Z = {0, 1}, with f(x, y) = 1 when
+x + y is odd. The grid shows the values of f, and each column is the map f-hat(x): Y → Z. The program checks that
+currying is a bijection from the 2^6 = 64 maps X × Y → Z to the (2^2)^3 = 64 maps X → Z^Y, that ev ∘ (f-hat × 1) = f
+for each f, and the naturality in X: for u: X' → X, the curried form of f ∘ (u × 1) is f-hat ∘ u.
 """
 
 from itertools import product

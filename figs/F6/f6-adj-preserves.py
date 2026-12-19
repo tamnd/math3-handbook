@@ -1,12 +1,12 @@
 """F6, Chapter 6, fig:adj-preserves. The proof that a right adjoint preserves limits, as a chain of bijections.
 
-For F ⊣ G and a diagram D in the codomain of F with a limit, the morphisms X → G(lim D) correspond to the morphisms
-F(X) → lim D by the adjunction, to the cones from F(X) over D by the limit, and to the cones from X over G ∘ D by
-the adjunction at each leg. So G(lim D), with the legs G(p_i), is a limit of G ∘ D. The program takes the adjunction
-- × Y ⊣ (-)^Y on finite sets with Y = {0, 1}, and the parallel pair f(b) = b mod 3 and g(b) = 2b mod 3 from
-B = {0, ..., 5} to C = {0, 1, 2}. For each set X with at most 2 elements it builds the four sets of the chain, checks
-that they have the same size, and checks that the composite bijection sends h: X → E^Y, with E the equalizer, to the
-cone with the leg x ↦ (y ↦ h(x)(y)) into B^Y.
+Let F ⊣ G, and let D be a diagram in the codomain of F with a limit. The morphisms X → G(lim D) correspond to the
+morphisms F(X) → lim D by the adjunction, and these correspond to the cones from F(X) over D by the limit. By the
+adjunction at each leg, these correspond to the cones from X over G ∘ D. So G(lim D), with the legs G(p_i), is a limit
+of G ∘ D. The program takes the adjunction - × Y ⊣ (-)^Y on finite sets with Y = {0, 1}, and the parallel pair f(b) =
+b mod 3 and g(b) = 2b mod 3 from B = {0, ..., 5} to C = {0, 1, 2}. For each set X with at most 2 elements it builds
+the four sets of the chain and checks that they have the same size. For each h: X → E^Y, with E the equalizer, it also
+checks that the leg x ↦ (y ↦ h(x)(y)) into B^Y is a cone from X over G ∘ D.
 """
 
 from itertools import product

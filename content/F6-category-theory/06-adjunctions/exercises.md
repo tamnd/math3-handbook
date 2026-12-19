@@ -91,7 +91,7 @@ Lawvere read the quantifiers of logic as adjoints. Let $p \colon X \times Y \to 
 Let $f \colon \{0, 1, 2, 3\} \to \{0, 1, 2\}$ be the map with the table $(0, 0, 1, 2)$.
 
 1. Build the posets of the subsets with `subsets(4)` and `subsets(3)`, as the test `TestImages` does, and the table of the inverse image $f^\ast$ on the bit masks. Find $f_\ast(\{0, 3\})$ and $\forall_f(\{0, 1, 2\})$ by hand, and compare with `LeftAdjoint` and `RightAdjoint`.
-2. Use `Closure` to list the closed subsets of $\{0, 1, 2, 3\}$ and of $\{0, 1, 2\}$, and check that both lists have the same length.
+2. Use `Closure` to list the closed subsets of $\{0, 1, 2, 3\}$, and `Closure` with the two maps swapped, as in the test `TestFixedPoints`, to list those of $\{0, 1, 2\}$. Check that both lists have the same length.
 3. Let $G$ be the constant map from the subsets of $\{0, 1, 2\}$ to the full set $\{0, 1, 2, 3\}$. Predict whether `LeftAdjoint` finds a lower adjoint, and what it is. Check it with the program.
 :::
 

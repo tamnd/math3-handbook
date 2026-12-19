@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.43pt" height="124.35pt" viewBox="0 0 334.43 124.35">
-<!-- figure f6-adj-exponential from figs/F6/f6-adj-exponential.py, function exponential; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-exponential", "source": "figs/F6/f6-adj-exponential.py", "function": "exponential", "labels": [], "sha256": "3041629213aecca387d5bb9241aff91dec0ec39af3795874b3bf8f4af21ad6c4", "alt": "Left: X times Y with an arrow f to Z, Z to the Y times Y with an arrow ev to Z, and a dashed arrow f-hat times 1 from X times Y up to Z to the Y times Y. Right: a grid of six dots, three columns for x = 0, 1, 2 and two rows for y = 0, 1, with the dots where f is 1 filled; each column is boxed as one map from Y to Z."}</metadata>
+<!-- figure f6-adj-exponential from figs/F6/f6-adj-exponential.py, function exponential; fig:adj-exponential -->
+<metadata id="m3-figure">{"name": "f6-adj-exponential", "source": "figs/F6/f6-adj-exponential.py", "function": "exponential", "labels": ["fig:adj-exponential"], "sha256": "9612e07b20f7c3bc970b7796064574f9ef9d614af9c2150774087ba019dcfc71", "alt": "Left: X times Y with an arrow f to Z, Z to the Y times Y with an arrow ev to Z, and a dashed arrow f-hat times 1 from X times Y up to Z to the Y times Y. Right: a grid of six dots, three columns for x = 0, 1, 2 and two rows for y = 0, 1, with the dots where f is 1 filled; each column is boxed as one map from Y to Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

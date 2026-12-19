@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.47pt" height="31.55pt" viewBox="0 0 378.47 31.55">
-<!-- figure f6-adj-preserves from figs/F6/f6-adj-preserves.py, function preserves; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-preserves", "source": "figs/F6/f6-adj-preserves.py", "function": "preserves", "labels": [], "sha256": "532c0095d74c4b5254ecf86a16652eb04c9d763c26a2df748f6efda87448d56e", "alt": "Four boxes in a row, joined by three arrows marked with isomorphism signs. The boxes hold the morphisms from X to G(lim D), the morphisms from F(X) to lim D, the cones from F(X) over D, and the cones from X over G D. The arrows are labelled adjunction, limit and adjunction."}</metadata>
+<!-- figure f6-adj-preserves from figs/F6/f6-adj-preserves.py, function preserves; fig:adj-preserves -->
+<metadata id="m3-figure">{"name": "f6-adj-preserves", "source": "figs/F6/f6-adj-preserves.py", "function": "preserves", "labels": ["fig:adj-preserves"], "sha256": "40696703b235e1d5c3d037530a992f5abd49a929670849cfe5d90268c89f2082", "alt": "Four boxes in a row, joined by three arrows marked with isomorphism signs. The boxes hold the morphisms from X to G(lim D), the morphisms from F(X) to lim D, the cones from F(X) over D, and the cones from X over G D. The arrows are labelled adjunction, limit and adjunction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

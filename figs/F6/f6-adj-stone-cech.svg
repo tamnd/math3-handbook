@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.01pt" height="125.52pt" viewBox="0 0 338.01 125.52">
-<!-- figure f6-adj-stone-cech from figs/F6/f6-adj-stone-cech.py, function stone_cech; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-stone-cech", "source": "figs/F6/f6-adj-stone-cech.py", "function": "stone_cech", "labels": [], "sha256": "d795679449bc4c11b80d4798925586f0f3a63397d9d725145bac04e86287993b", "alt": "Left: X with an arrow eta to beta X and an arrow f down to K, and a dashed arrow from beta X to K. Right: the four points 1, 2, 3, 4 of X in two ovals, {1, 2} and {3, 4}, with an arrow from each oval to its point of beta X."}</metadata>
+<!-- figure f6-adj-stone-cech from figs/F6/f6-adj-stone-cech.py, function stone_cech; fig:adj-stone-cech -->
+<metadata id="m3-figure">{"name": "f6-adj-stone-cech", "source": "figs/F6/f6-adj-stone-cech.py", "function": "stone_cech", "labels": ["fig:adj-stone-cech"], "sha256": "779b03a261b32f609c049c2ac85dac417eab03fe2edce3062f691ebc144d297a", "alt": "Left: X with an arrow eta to beta X and an arrow f down to K, and a dashed arrow from beta X to K. Right: the four points 1, 2, 3, 4 of X in two ovals, {1, 2} and {3, 4}, with an arrow from each oval to its point of beta X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

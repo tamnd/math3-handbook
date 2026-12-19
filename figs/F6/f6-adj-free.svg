@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.82pt" height="139.85pt" viewBox="0 0 328.82 139.85">
-<!-- figure f6-adj-free from figs/F6/f6-adj-free.py, function free; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-free", "source": "figs/F6/f6-adj-free.py", "function": "free", "labels": [], "sha256": "7df8f45d091285c10c17e16166630f51a6b980a15e4cc3e65d81e2d662b9bebf", "alt": "Left: a triangle with S at the left, U F(S) at the top right and U(S_3) at the bottom right; eta goes from S to U F(S), phi from S to U(S_3), and a dashed U(phi-bar) from U F(S) down to U(S_3). Right: six words of the free group in a column, each with an arrow to its image in S_3."}</metadata>
+<!-- figure f6-adj-free from figs/F6/f6-adj-free.py, function free; fig:adj-free -->
+<metadata id="m3-figure">{"name": "f6-adj-free", "source": "figs/F6/f6-adj-free.py", "function": "free", "labels": ["fig:adj-free"], "sha256": "cb4df82400f64de1c60ce7a39efa2e6b63a16c93586ef4258091606ca4c620e2", "alt": "Left: a triangle with S at the left, U F(S) at the top right and U(S_3) at the bottom right; eta goes from S to U F(S), phi from S to U(S_3), and a dashed U(phi-bar) from U F(S) down to U(S_3). Right: six words of the free group in a column, each with an arrow to its image in S_3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

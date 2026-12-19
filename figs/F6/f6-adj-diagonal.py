@@ -1,10 +1,10 @@
 """F6, Chapter 6, fig:adj-diagonal. The coproduct, the diagonal and the product: ⊔ ⊣ Δ ⊣ ×.
 
 Left: a pair of maps X → Z and Y → Z, a morphism (X, Y) → Δ(Z) of Set × Set, is one map X ⊔ Y → Z. Right: a pair of
-maps Z → X and Z → Y, a morphism Δ(Z) → (X, Y), is one map Z → X × Y. The program takes all sets X, Y, Z with at
-most 3 elements. It checks that the maps X ⊔ Y → Z, with X ⊔ Y = (X × {1}) ∪ (Y × {2}), correspond one to one to the
-pairs of maps X → Z and Y → Z by restriction, and that the maps Z → X × Y correspond to the pairs Z → X and Z → Y by
-the two projections.
+maps Z → X and Z → Y, a morphism Δ(Z) → (X, Y), is one map Z → X × Y. The program takes all sets X, Y, Z with at most
+3 elements. It checks that the maps X ⊔ Y → Z, with X ⊔ Y = (X × {1}) ∪ (Y × {2}), correspond one to one to the pairs
+of maps X → Z and Y → Z by restriction. It also checks that the maps Z → X × Y correspond to the pairs Z → X and Z → Y
+by the two projections.
 """
 
 from itertools import product

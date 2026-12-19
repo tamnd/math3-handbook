@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.88pt" height="153.04pt" viewBox="0 0 312.88 153.04">
-<!-- figure f6-adj-galois from figs/F6/f6-adj-galois.py, function galois; no label -->
-<metadata id="m3-figure">{"name": "f6-adj-galois", "source": "figs/F6/f6-adj-galois.py", "function": "galois", "labels": [], "sha256": "c8a29f003c9e2634b79bc7df7908bf1bfbb127f51990c65849cf931cea243439", "alt": "Two cubes drawn as Hasse diagrams. Left: the subsets of {1, 2, 3}, with the empty set, 12, 3 and 123 marked. Right: the subsets of {a, b, c}, with the empty set, a, b and ab marked."}</metadata>
+<!-- figure f6-adj-galois from figs/F6/f6-adj-galois.py, function galois; fig:adj-galois -->
+<metadata id="m3-figure">{"name": "f6-adj-galois", "source": "figs/F6/f6-adj-galois.py", "function": "galois", "labels": ["fig:adj-galois"], "sha256": "468cb9b36ad90aa14ae468be6a9819091e41f504a9b15957320f450c7b5895a6", "alt": "Two cubes drawn as Hasse diagrams. Left: the subsets of {1, 2, 3}, with the empty set, 12, 3 and 123 marked. Right: the subsets of {a, b, c}, with the empty set, a, b and ab marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

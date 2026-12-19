@@ -100,8 +100,9 @@ func TestImages(t *testing.T) {
 }
 
 // TestNoAdjoint checks two maps with no adjoint on the chain 0 < 1 < 2:
-// the constant map 1 has neither, and the map 0, 0, 2 has a right adjoint
-// but no left adjoint, since it does not keep the top.
+// the constant map 1 has neither adjoint, the map 0, 0, 2 has a right
+// adjoint, and the map 0, 0, 1 has no left adjoint, since it does not keep
+// the top.
 func TestNoAdjoint(t *testing.T) {
 	P := New(3, func(a, b int) bool { return a <= b })
 	if _, ok := RightAdjoint(P, P, []int{1, 1, 1}); ok {

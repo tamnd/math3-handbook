@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:adj-equivalence
 1. $\mathcal{C}_1$ holds the unions of fibres $\varnothing$, $\{1, 2\}$, $\{3\}$ and $\{1, 2, 3\}$. $\mathcal{D}_1$ holds the subsets of the image $\varnothing$, $\{a\}$, $\{b\}$ and $\{a, b\}$.
 2. The unit is the identity of $S$, so $\mathcal{C}_1$ is all of $\mathsf{Set}$. The counit $D(U(X)) \to X$ is an isomorphism exactly when $X$ is discrete. So $\mathcal{D}_1$ is the category of the discrete spaces, and $\mathsf{Set}$ is equivalent to it.
-3. There are $2! = 2$ bijections $X \to \{1, 2\}$, and each choice gives an adjoint equivalence, by the argument in the text.
+3. If $X = \{1, 2\}$, then $X$ is in $\mathsf{FinOrd}$ and $\beta_X = 1$ is forced. Otherwise there are $2! = 2$ bijections $X \to \{1, 2\}$, and each choice gives an adjoint equivalence. Indeed, $R(\beta_X) = \beta_{R(X)} \circ \beta_X \circ \beta_X^{-1} = 1$, since $R(X)$ is in $\mathsf{FinOrd}$, and $\beta_{I(A)} = 1$ for $A$ in $\mathsf{FinOrd}$. With the identity as counit, these are the two triangle identities.
 :::
 
 ## Exercises
@@ -87,7 +87,7 @@ Let $m \colon Y \to Y'$ be a monomorphism, and let $a, b \colon X \to G(Y)$ with
 :::
 
 ::: solution exr:adj-two-origins
-In the line with two origins the sequence of the points $1/n$ converges to both origins $0_1$ and $0_2$, so each continuous map to a Hausdorff space sends $0_1$ and $0_2$ to the same point, since limits in a Hausdorff space are unique. The quotient that identifies $0_1$ and $0_2$ is $\mathbb{R}$, which is a Hausdorff space. So the reflection is $\mathbb{R}$, with the map that sends both origins to $0$. In the cofinite topology on $\mathbb{R}$, two nonempty open sets always meet. If a continuous $f$ into a Hausdorff space took two values, disjoint open sets about them would pull back to disjoint nonempty open sets. So $f$ is constant, and the reflection is a point.
+In the line with two origins the sequence of the points $1/n$ converges to both origins $0_1$ and $0_2$. Limits in a Hausdorff space are unique, so each continuous map to a Hausdorff space sends $0_1$ and $0_2$ to the same point. The quotient that identifies $0_1$ and $0_2$ is $\mathbb{R}$, which is a Hausdorff space. So the reflection is $\mathbb{R}$, with the map that sends both origins to $0$. In the cofinite topology on $\mathbb{R}$, two nonempty open sets always meet. If a continuous $f$ into a Hausdorff space took two values, disjoint open sets about them would pull back to disjoint nonempty open sets. So $f$ is constant, and the reflection is a point.
 :::
 
 ::: solution exr:adj-representable
@@ -146,5 +146,5 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
   rw [Adjunction.homEquiv_unit, adj.right_triangle_components]
 ```
 
-The second proof is the computation $\varphi(\varepsilon_Y) = G(\varepsilon_Y) \circ \eta_{G(Y)} = 1_{G(Y)}$ of @thm:adj-unit-counit. The tactic `simp` proves both statements too, since Mathlib marks the triangle identities as simp lemmas.
+The second proof is the computation $\varphi(\varepsilon_Y) = G(\varepsilon_Y) \circ \eta_{G(Y)} = 1_{G(Y)}$ of @thm:adj-unit-counit.
 :::

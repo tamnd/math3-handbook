@@ -1,11 +1,11 @@
 """F6, Chapter 6, fig:adj-galois. A Galois connection between two finite posets, with the closed elements marked.
 
-The map f: {1, 2, 3} → {a, b, c} with f(1) = f(2) = a and f(3) = b gives the direct image f_* from the subsets of
-{1, 2, 3} to the subsets of {a, b, c}, and the inverse image f^* back. Each power set is drawn by its Hasse diagram,
-with the inclusions going up. f_* is left adjoint to f^*. The marked sets on the left are the A with f^* f_* (A) = A,
-and the marked sets on the right are the B with f_* f^* (B) = B. The program checks that f_*(A) ⊆ B exactly when
-A ⊆ f^*(B), for all 64 pairs, that each side has 4 marked sets, and that f_* is a bijection from the marked sets on
-the left to those on the right, with inverse f^*.
+The map f: {1, 2, 3} → {a, b, c} with f(1) = f(2) = a and f(3) = b gives the direct image f_* from the subsets of {1,
+2, 3} to the subsets of {a, b, c}, and the inverse image f^* back. Each power set is drawn by its Hasse diagram, with
+the inclusions going up. f_* is left adjoint to f^*. The marked sets on the left are the A with f^* f_* (A) = A, and
+the marked sets on the right are the B with f_* f^* (B) = B. The program checks that f_*(A) ⊆ B exactly when A ⊆
+f^*(B), for all 64 pairs, and that each side has 4 marked sets. It also checks that f_* is a bijection from the marked
+sets on the left to those on the right, with inverse f^*.
 """
 
 from itertools import chain, combinations
