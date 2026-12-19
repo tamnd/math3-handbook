@@ -1,2 +1,16 @@
 # The labels of figs/F5/f5-halt-smn.py in Vietnamese.
 'Add with the first input fixed to 2': 'Add với đầu vào thứ nhất cố định bằng 2'
+"Add": "Add"
+"$\\mathrm{dec(1,\\,4)}$": "$\\mathrm{dec(1,\\,4)}$"
+"$\\mathrm{inc(0)}$": "$\\mathrm{inc(0)}$"
+"$\\mathrm{dec(3,\\,1)}$": "$\\mathrm{dec(3,\\,1)}$"
+"$\\mathrm{dec(2,\\,7)}$": "$\\mathrm{dec(2,\\,7)}$"
+"$\\mathrm{dec(3,\\,4)}$": "$\\mathrm{dec(3,\\,4)}$"
+"$\\mathrm{halt}$": "$\\mathrm{halt}$"
+"$\\mathrm{inc(2)}$": "$\\mathrm{inc(2)}$"
+"$\\mathrm{dec(4,\\,1)}$": "$\\mathrm{dec(4,\\,1)}$"
+"$\\mathrm{inc(1)}$": "$\\mathrm{inc(1)}$"
+"$\\mathrm{dec(1,\\,9)}$": "$\\mathrm{dec(1,\\,9)}$"
+"$\\mathrm{dec(3,\\,6)}$": "$\\mathrm{dec(3,\\,6)}$"
+"$\\mathrm{dec(2,\\,12)}$": "$\\mathrm{dec(2,\\,12)}$"
+"$\\mathrm{dec(3,\\,9)}$": "$\\mathrm{dec(3,\\,9)}$"

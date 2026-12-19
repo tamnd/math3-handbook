@@ -1,7 +1,7 @@
 ---
 title: Chương trình như những con số
 source: content/F5-computability/06-halting-problem/01-halt-indices.md
-source_hash: "00000000"
+source_hash: "5a4ba783"
 translator: agent
 reviewed_by: ""
 ---

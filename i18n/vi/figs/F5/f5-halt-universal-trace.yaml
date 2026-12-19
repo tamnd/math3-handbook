@@ -1,3 +1,9 @@
 # The labels of figs/F5/f5-halt-universal-trace.py in Vietnamese.
 '$\text{round}$': '$\text{vòng}$'
 '$\text{instruction}$': '$\text{lệnh}$'
+"$\\mathrm{dec(1,\\,4)}$": "$\\mathrm{dec(1,\\,4)}$"
+"$\\mathrm{inc(0)}$": "$\\mathrm{inc(0)}$"
+"$\\mathrm{dec(3,\\,1)}$": "$\\mathrm{dec(3,\\,1)}$"
+"$\\mathrm{dec(2,\\,7)}$": "$\\mathrm{dec(2,\\,7)}$"
+"$\\mathrm{dec(3,\\,4)}$": "$\\mathrm{dec(3,\\,4)}$"
+"$\\mathrm{halt}$": "$\\mathrm{halt}$"

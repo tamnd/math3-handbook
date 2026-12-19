@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/06-halting-problem/summary.md
-source_hash: "00000000"
+source_hash: "55771278"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Hàm phổ dụng $\Phi_k(e, x) \simeq \varphi^{(k)}_e(x)$ tính được (@def:halt-universal, @thm:halt-universal). Trình thông dịch giữ các thanh ghi trong $G = 2^{R_0} 3^{R_1} 5^{R_2} \cdots$ và chạy một vòng cho mỗi bước của lần chạy (@alg:halt-universal, @fig:halt-universal, @fig:halt-universal-trace).
 - Định lý s-m-n: một hàm đệ quy nguyên thủy $s^m_n$ cố định $m$ đầu vào đầu tiên của một chương trình, $\varphi^{(n)}_{s^m_n(e, a)}(y) \simeq \varphi^{(m + n)}_e(a, y)$ (@thm:halt-smn, @alg:halt-smn, @fig:halt-smn).
 - Tập dừng $K = \{ e : \varphi_e(e) \downarrow \}$ không quyết định được, theo lập luận đường chéo, và $K_0 = \{ \pi(e, x) : \varphi_e(x) \downarrow \}$ cũng vậy, theo phép quy dẫn đầu tiên của tập sách (@def:halt-halting-set, @thm:halt-halting, @prop:halt-pairs, @fig:halt-opening, @fig:halt-diagonal).
-- Không có hàm tính được toàn phần nào chặn được thời gian chạy trên $K$ (@prop:halt-time-bound). Hàm hải ly bận rộn $\Sigma$ cuối cùng vượt mọi hàm tính được toàn phần (@thm:halt-busy-beaver, @fig:halt-busy-beaver). Có những hàm tính được bộ phận không có mở rộng tính được toàn phần nào (@thm:halt-no-extension).
+- Không có hàm toàn phần tính được nào chặn được thời gian chạy trên $K$ (@prop:halt-time-bound). Hàm hải ly bận rộn $\Sigma$ cuối cùng vượt mọi hàm toàn phần tính được (@thm:halt-busy-beaver, @fig:halt-busy-beaver). Có những hàm bộ phận tính được không có mở rộng toàn phần tính được nào (@thm:halt-no-extension).
 - Phép chạy đan xen chạy mọi tính toán theo lượt, nên một chương trình liệt kê được $W_e$ và $K$, mặc dù không có chương trình nào quyết định được $K$ (@alg:halt-dovetail, @prop:halt-dovetail, @fig:halt-dovetail).
 - Trình biên dịch và trợ lý chứng minh chấp nhận một số chương trình và bác bỏ hoặc để ngỏ phần còn lại; bài toán Collatz là một câu hỏi dừng còn mở (@fig:halt-collatz).
 

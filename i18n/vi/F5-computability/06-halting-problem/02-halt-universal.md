@@ -1,7 +1,7 @@
 ---
 title: Chương trình phổ dụng
 source: content/F5-computability/06-halting-problem/02-halt-universal.md
-source_hash: "00000000"
+source_hash: "46e81804"
 translator: agent
 reviewed_by: ""
 ---

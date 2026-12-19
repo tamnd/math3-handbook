@@ -3,3 +3,5 @@
 'no': 'sai'
 '$\text{return } R_0$': '$\text{trả về } R_0$'
 '$c\ \text{odd}?$': '$c\ \text{lẻ}?$'
+"$\\mathrm{inc}(r)\\colon\\ G \\leftarrow G \\cdot p_{r+1},\\ \\ell \\leftarrow \\ell + 1$": "$\\mathrm{inc}(r)\\colon\\ G \\leftarrow G \\cdot p_{r+1},\\ \\ell \\leftarrow \\ell + 1$"
+"$\\mathrm{dec}(r, j)\\colon\\ G \\leftarrow G / p_{r+1},\\ \\ell \\leftarrow \\ell + 1$": "$\\mathrm{dec}(r, j)\\colon\\ G \\leftarrow G / p_{r+1},\\ \\ell \\leftarrow \\ell + 1$"

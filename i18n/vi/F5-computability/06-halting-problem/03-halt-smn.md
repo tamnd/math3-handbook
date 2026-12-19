@@ -1,7 +1,7 @@
 ---
 title: Định lý s-m-n
 source: content/F5-computability/06-halting-problem/03-halt-smn.md
-source_hash: "00000000"
+source_hash: "6f0d06fd"
 translator: agent
 reviewed_by: ""
 ---

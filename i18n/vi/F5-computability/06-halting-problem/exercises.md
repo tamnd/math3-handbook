@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/06-halting-problem/exercises.md
-source_hash: "00000000"
+source_hash: "1b90d01e"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Hãy dùng hàm $g(a) = s^1_1(e, a)$ của @sec:halt-smn để chứng minh rằ
 :::
 
 ::: exercise exr:halt-k-range {level=2}
-Chứng minh rằng $K$ là miền giá trị của một hàm tính được toàn phần. Hãy dùng @alg:halt-dovetail và sự kiện $K$ vô hạn.
+Chứng minh rằng $K$ là miền giá trị của một hàm toàn phần tính được. Hãy dùng @alg:halt-dovetail và sự kiện $K$ vô hạn.
 :::
 
 ::: exercise exr:halt-s-blank {level=3}
@@ -36,7 +36,7 @@ Chứng minh rằng $K$ là miền giá trị của một hàm tính được to
 :::
 
 ::: exercise exr:halt-two-values {level=3}
-Đặt $\psi(e) = 1$ nếu $\varphi_e(e) = 0$, đặt $\psi(e) = 0$ nếu $\varphi_e(e)$ xác định và khác $0$, và để $\psi(e)$ không xác định trong trường hợp còn lại. Chứng minh rằng $\psi$ tính được bộ phận và không có mở rộng tính được toàn phần nào. Vậy ngay cả một hàm có giá trị trong $\{ 0, 1 \}$ cũng có thể không có mở rộng như vậy.
+Đặt $\psi(e) = 1$ nếu $\varphi_e(e) = 0$, đặt $\psi(e) = 0$ nếu $\varphi_e(e)$ xác định và khác $0$, và để $\psi(e)$ không xác định trong trường hợp còn lại. Chứng minh rằng $\psi$ bộ phận tính được và không có mở rộng toàn phần tính được nào. Vậy ngay cả một hàm có giá trị trong $\{ 0, 1 \}$ cũng có thể không có mở rộng như vậy.
 :::
 
 ::: exercise exr:halt-smn-length {level=3}

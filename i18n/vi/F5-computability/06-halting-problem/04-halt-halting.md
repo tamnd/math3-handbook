@@ -1,7 +1,7 @@
 ---
 title: Bài toán dừng
 source: content/F5-computability/06-halting-problem/04-halt-halting.md
-source_hash: "00000000"
+source_hash: "6a9c1ff7"
 translator: agent
 reviewed_by: ""
 ---

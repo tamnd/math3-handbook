@@ -1,7 +1,7 @@
 ---
 title: "Máy phổ dụng và bài toán dừng"
 source: content/F5-computability/06-halting-problem/index.md
-source_hash: "00000000"
+source_hash: "9e168148"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - giải thích cách chương trình phổ dụng chạy một chương trình từ số của nó, và theo dõi vết của nó;
 - phát biểu và chứng minh định lý s-m-n, và dùng nó để dựng chương trình từ chương trình;
 - chứng minh rằng bài toán dừng không quyết định được, cả với $K$ lẫn với các cặp;
-- chứng minh rằng hàm hải ly bận rộn cuối cùng vượt mọi hàm tính được toàn phần;
+- chứng minh rằng hàm hải ly bận rộn cuối cùng vượt mọi hàm toàn phần tính được;
 - liệt kê các đầu vào mà một chương trình dừng trên đó bằng cách chạy đan xen, và nói vì sao thứ tự hiển nhiên thất bại.
 
 ## Kiến thức cần có
