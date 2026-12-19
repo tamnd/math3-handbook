@@ -117,7 +117,7 @@ Cho $h \to 0$. Nếu $F$ liên tục tại $x$, cả hai đầu đều dần t�
 :::
 
 ::: solution exr:rmk-riesz1909
-Với $a < t < b$ các hàm dốc $h_{t, n}$ của @eq:bv-riesz-ramp giảm về $\mathbf{1}_{[a, t]}$ khi $n \to \infty$, và $0 \le h_{t, n} \le 1$, trong đó hàm hằng bằng một khả tích vì $\mu([a, b]) < \infty$. Theo định lý hội tụ bị chặn, $\alpha(t) = \lim_n \Lambda h_{t, n} = \lim_n \int h_{t, n} \, d\mu = \mu([a, t])$. Ngoài ra $\alpha(b) = \Lambda 1 = \mu([a, b])$. Vì $\alpha(a) = 0$, một khối lượng điểm tại $a$ hiện ra như một bước nhảy của $\alpha$ tại $a$ từ bên phải: $\lim_{t \downarrow a} \alpha(t) = \mu(\{a\})$, theo @thm:salg-continuity.
+Với $a < t < b$ các hàm dốc $h_{t, n}$ của @eq:bv-riesz-ramp giảm về $\mathbf{1}_{[a, t]}$ khi $n \to \infty$, và $0 \le h_{t, n} \le 1$, trong đó hàm hằng bằng một khả tích vì $\mu([a, b]) < \infty$. Theo định lý hội tụ bị trội, $\alpha(t) = \lim_n \Lambda h_{t, n} = \lim_n \int h_{t, n} \, d\mu = \mu([a, t])$. Ngoài ra $\alpha(b) = \Lambda 1 = \mu([a, b])$. Vì $\alpha(a) = 0$, một khối lượng điểm tại $a$ hiện ra như một bước nhảy của $\alpha$ tại $a$ từ bên phải: $\lim_{t \downarrow a} \alpha(t) = \mu(\{a\})$, theo @thm:salg-continuity.
 :::
 
 ::: solution exr:rmk-haar1933
