@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.17pt" height="121.81pt" viewBox="0 0 364.17 121.81">
 <!-- figure s16-ctr-circumcentre from figs/S16/s16-ctr-figs.py, function circumcentre_fig; fig:ctr-circumcentre -->
-<metadata id="m3-figure">{"name": "s16-ctr-circumcentre", "source": "figs/S16/s16-ctr-figs.py", "function": "circumcentre_fig", "labels": ["fig:ctr-circumcentre"], "sha256": "224e951dbcb0404fc410e880d0339c47be39d1c4dfa68964d4a271a491736723"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-circumcentre", "source": "figs/S16/s16-ctr-figs.py", "function": "circumcentre_fig", "labels": ["fig:ctr-circumcentre"], "sha256": "c37ef3393fe05d64b03e434bb543cd19106695841764b1e8eb6d6d1c23999a0a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,7 +82,7 @@
 <path fill="#1f2328" d="M 89.62 80.1 C 89.62 79.16 88.87 78.41 87.93 78.41 C 87 78.41 86.24 79.16 86.24 80.1 C 86.24 81.03 87 81.79 87.93 81.79 C 88.87 81.79 89.62 81.03 89.62 80.1 Z M 89.62 80.1 "/>
 <path fill="#1f2328" d="M 45.7 17.37 C 45.7 16.43 44.95 15.68 44.01 15.68 C 43.08 15.68 42.32 16.43 42.32 17.37 C 42.32 18.3 43.08 19.05 44.01 19.05 C 44.95 19.05 45.7 18.3 45.7 17.37 Z M 45.7 17.37 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="56.307" y="61.868"/>
+<use xlink:href="#glyph-0-0" x="42.026" y="54.418"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="3.479" y="83.031"/>
@@ -127,7 +127,7 @@
 <path fill="#1f2328" d="M 224.59 56.82 C 224.59 55.89 223.83 55.13 222.9 55.13 C 221.96 55.13 221.21 55.89 221.21 56.82 C 221.21 57.75 221.96 58.51 222.9 58.51 C 223.83 58.51 224.59 57.75 224.59 56.82 Z M 224.59 56.82 "/>
 <path fill="#1f2328" d="M 162.51 19.52 C 162.51 18.58 161.75 17.82 160.82 17.82 C 159.88 17.82 159.13 18.58 159.13 19.52 C 159.13 20.45 159.88 21.2 160.82 21.2 C 161.75 21.2 162.51 20.45 162.51 19.52 Z M 162.51 19.52 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="171.418" y="67.253"/>
+<use xlink:href="#glyph-0-0" x="170.23" y="66.037"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="127.13" y="59.754"/>

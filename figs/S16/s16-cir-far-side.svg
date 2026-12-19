@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.71pt" height="161.52pt" viewBox="0 0 152.71 161.52">
 <!-- figure s16-cir-far-side from figs/S16/s16-cir-figs.py, function far_side; fig:cir-far-side -->
-<metadata id="m3-figure">{"name": "s16-cir-far-side", "source": "figs/S16/s16-cir-figs.py", "function": "far_side", "labels": ["fig:cir-far-side"], "sha256": "18c7bca05ff31c8f0f45a4dd77bf9e6b9591e2694ba3a539d2b70b895c5eb4a7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-far-side", "source": "figs/S16/s16-cir-figs.py", "function": "far_side", "labels": ["fig:cir-far-side"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -44,7 +44,7 @@
 <path fill="#1f2328" d="M 96.2 146.74 C 96.2 145.81 95.45 145.05 94.51 145.05 C 93.58 145.05 92.82 145.81 92.82 146.74 C 92.82 147.67 93.58 148.43 94.51 148.43 C 95.45 148.43 96.2 147.67 96.2 146.74 Z M 96.2 146.74 "/>
 <path fill="#1f2328" d="M 60.64 14.13 C 60.64 13.2 59.89 12.44 58.96 12.44 C 58.02 12.44 57.27 13.2 57.27 14.13 C 57.27 15.06 58.02 15.82 58.96 15.82 C 59.89 15.82 60.64 15.06 60.64 14.13 Z M 60.64 14.13 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="65.875" y="83.333"/>
+<use xlink:href="#glyph-0-0" x="66.837" y="76.341"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="73.625" y="105.438"/>

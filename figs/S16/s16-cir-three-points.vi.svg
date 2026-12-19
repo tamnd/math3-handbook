@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.71pt" height="165.13pt" viewBox="0 0 166.71 165.13">
 <!-- figure s16-cir-three-points from figs/S16/s16-cir-figs.py, function three_points; fig:cir-three-points -->
-<metadata id="m3-figure">{"name": "s16-cir-three-points", "source": "figs/S16/s16-cir-figs.py", "function": "three_points", "labels": ["fig:cir-three-points"], "sha256": "18c7bca05ff31c8f0f45a4dd77bf9e6b9591e2694ba3a539d2b70b895c5eb4a7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-three-points", "source": "figs/S16/s16-cir-figs.py", "function": "three_points", "labels": ["fig:cir-three-points"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,7 +50,7 @@
 <use xlink:href="#glyph-0-1" x="32.372" y="28.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="84.63" y="80.446"/>
+<use xlink:href="#glyph-0-2" x="77.299" y="72.567"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="3.761" y="36.629"/>

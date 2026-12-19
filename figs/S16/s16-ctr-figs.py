@@ -157,7 +157,7 @@ def circumcentre_fig(a, b, cc):
         for P, Q in ((Pa, Pb), (Pb, Pc), (Pc, Pa)):
             M = (P + Q) / 2
             bisector_line(cv, P, Q, M, O)
-        cv.point(O, "O", pos={"acute": 0, "right": 240, "obtuse": 0}[cap], color="series2")
+        cv.point(O, "O", pos={"acute": 122, "right": 210, "obtuse": 0}[cap], color="series2")
         name(cv, ((Pa, "A", "left"), (Pb, "B", "right"), (Pc, "C", "above" if cap != "obtuse" else "below")))
         cv.caption = cap
     check(abs(float((A((-r, 0)) - A((r * math.cos(math.radians(118)), r * math.sin(math.radians(118))))) @
@@ -209,7 +209,7 @@ def centroid_fig(c):
     for p, q in ((Pb, D), (D, Pc)):
         c.equal_marks(p, q, 3)
     name(c, ((Pa, "A", "above"), (Pb, "B", "below left"), (Pc, "C", "below right"), (D, "D", "below"),
-             (E, "E", "above right"), (F, "F", "above left"), (G, "G", "below")))
+             (E, "E", "above right"), (F, "F", "above left"), (G, "G", 247)))
 
 
 @figure("s16-ctr-orthocentre", size=(3.4, 2.2))
@@ -258,7 +258,8 @@ def euler_fig(c):
     right(c, foot(Pa, Pb, Pc), Pa, Pc, color="series2")
     right(c, D, O, Pc, color="series2")
     name(c, ((Pa, "A", "above"), (Pb, "B", "below left"), (Pc, "C", "below right"), (D, "D", "below")))
-    for p, n, pos in ((O, "O", "right"), (G, "G", "below right"), (H, "H", "left")):
+    # Each name sits in a free angle between the Euler line and the other line through its point.
+    for p, n, pos in ((O, "O", 35), (G, "G", 225), (H, "H", 115)):
         c.point(p, n, pos=pos, color="series1")
 
 
@@ -285,4 +286,4 @@ def nine_point_fig(c):
     for p in halves:
         c.point(p, color="series3")
     name(c, ((Pa, "A", "above"), (Pb, "B", "below left"), (Pc, "C", "below right"), (O, "O", "right"),
-             (H, "H", "left"), (N, "N", "below")))
+             (H, "H", 125), (N, "N", "below")))

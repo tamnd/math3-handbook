@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.46pt" height="124.05pt" viewBox="0 0 313.46 124.05">
 <!-- figure s16-cop-centres from figs/S16/s16-cop-figs.py, function centres_fig; fig:cop-centres -->
-<metadata id="m3-figure">{"name": "s16-cop-centres", "source": "figs/S16/s16-cop-figs.py", "function": "centres_fig", "labels": ["fig:cop-centres"], "sha256": "0e77c43942f9d16e6e7a7d99770c2c4b97389415e1047d1d4fb595306dc4a7f4"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-centres", "source": "figs/S16/s16-cop-figs.py", "function": "centres_fig", "labels": ["fig:cop-centres"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,7 +131,7 @@
 <use xlink:href="#glyph-0-13" x="67.674" y="59.029"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-14" x="35.719" y="47.38"/>
+<use xlink:href="#glyph-0-14" x="51.752" y="40.505"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="72.755" y="116.021"/>
@@ -163,10 +163,10 @@
 <use xlink:href="#glyph-0-1" x="207.113" y="9.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="219.949" y="20.283"/>
+<use xlink:href="#glyph-0-2" x="218.993" y="13.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="221.726" y="61.126"/>
+<use xlink:href="#glyph-0-8" x="221.079" y="62.054"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="291.883" y="75.93"/>
@@ -175,7 +175,7 @@
 <use xlink:href="#glyph-0-12" x="267.745" y="30.853"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-13" x="250.838" y="45.132"/>
+<use xlink:href="#glyph-0-13" x="250.838" y="59.051"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-14" x="202.961" y="94.557"/>

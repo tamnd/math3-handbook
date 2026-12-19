@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.58pt" height="96.63pt" viewBox="0 0 333.58 96.63">
 <!-- figure s16-cop-placing from figs/S16/s16-cop-figs.py, function placing; fig:cop-placing -->
-<metadata id="m3-figure">{"name": "s16-cop-placing", "source": "figs/S16/s16-cop-figs.py", "function": "placing", "labels": ["fig:cop-placing"], "sha256": "0e77c43942f9d16e6e7a7d99770c2c4b97389415e1047d1d4fb595306dc4a7f4"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-placing", "source": "figs/S16/s16-cop-figs.py", "function": "placing", "labels": ["fig:cop-placing"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

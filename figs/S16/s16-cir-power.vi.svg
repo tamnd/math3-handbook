@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.23pt" height="108.52pt" viewBox="0 0 364.23 108.52">
 <!-- figure s16-cir-power from figs/S16/s16-cir-figs.py, function power; fig:cir-power -->
-<metadata id="m3-figure">{"name": "s16-cir-power", "source": "figs/S16/s16-cir-figs.py", "function": "power", "labels": ["fig:cir-power"], "sha256": "18c7bca05ff31c8f0f45a4dd77bf9e6b9591e2694ba3a539d2b70b895c5eb4a7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-power", "source": "figs/S16/s16-cir-figs.py", "function": "power", "labels": ["fig:cir-power"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,7 +161,7 @@
 <use xlink:href="#glyph-0-0" x="122.09" y="40.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="151.661" y="49.859"/>
+<use xlink:href="#glyph-0-1" x="152.62" y="56.975"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="224.075" y="73.217"/>
@@ -216,7 +216,7 @@
 <use xlink:href="#glyph-0-5" x="299.328" y="17.569"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="286.336" y="61.655"/>
+<use xlink:href="#glyph-0-1" x="287.098" y="67.445"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="354.347" y="74.712"/>

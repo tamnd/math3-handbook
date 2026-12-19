@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.49pt" height="101.25pt" viewBox="0 0 303.49 101.25">
 <!-- figure s16-ara-triangle from figs/S16/s16-ara-basics.py, function triangle; fig:ara-triangle -->
-<metadata id="m3-figure">{"name": "s16-ara-triangle", "source": "figs/S16/s16-ara-basics.py", "function": "triangle", "labels": ["fig:ara-triangle"], "sha256": "a03618bd8b56f00fc9782f2d6f5048c48599adfe5c8ef34d14dd5599f536893a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-triangle", "source": "figs/S16/s16-ara-basics.py", "function": "triangle", "labels": ["fig:ara-triangle"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,7 +121,7 @@
 <use xlink:href="#glyph-0-3" x="138.287" y="10.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="78.437" y="49.258"/>
+<use xlink:href="#glyph-0-4" x="70.424" y="34.512"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="33.366" y="93.114"/>

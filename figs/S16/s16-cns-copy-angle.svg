@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.63pt" height="120.88pt" viewBox="0 0 297.63 120.88">
 <!-- figure s16-cns-copy-angle from figs/S16/s16-cns-figs.py, function copy_angle; fig:cns-copy-angle -->
-<metadata id="m3-figure">{"name": "s16-cns-copy-angle", "source": "figs/S16/s16-cns-figs.py", "function": "copy_angle", "labels": ["fig:cns-copy-angle"], "sha256": "0a2ad259fe6aa4f814a8ab3efe3ae14b93108e823ff095f3e462d3207462e79e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-copy-angle", "source": "figs/S16/s16-cns-figs.py", "function": "copy_angle", "labels": ["fig:cns-copy-angle"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,7 +102,7 @@
 <use xlink:href="#glyph-0-2" x="72.617" y="9.391"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="65.783" y="95.518"/>
+<use xlink:href="#glyph-0-3" x="72.474" y="94.556"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="39.153" y="45.304"/>
@@ -144,7 +144,7 @@
 <use xlink:href="#glyph-0-6" x="287.35" y="92.37"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="237.605" y="92.37"/>
+<use xlink:href="#glyph-0-7" x="245.061" y="91.407"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="212.439" y="43.096"/>

@@ -19,7 +19,7 @@ def converse(c):
     c.region([ray((0, 0), t, 1.0) for t in range(0, 360, 6)], color="series1", edge="ink")
     c.circle((0, 0), 1.0, color="ink")
     c.circle((0.4, -0.15), 0.52, color="series2", fill="white")
-    c.text((-0.3, 0.55), "rectangles", size="small")
+    c.text((-0.1, 0.55), "rectangles", size="small")
     c.text((0.4, -0.15), "squares", size="small", color="series2")
     c.point((-0.55, -0.35), "R", pos="right")
 
@@ -32,7 +32,7 @@ def three_lines(c):
     O = (0, 0)
     assert ANG["A"] - ANG["B"] == 40 and ANG["B"] - ANG["C"] == 75
     names = {"A": "D", "B": "E", "C": "F"}
-    pos = {"A": "below", "B": "right", "C": "right", "D": "above", "E": "left", "F": "left"}
+    pos = {"A": "below", "B": "right", "C": "right", "D": "above", "E": "left", "F": "left", "O": 285}
     for k, d in ANG.items():
         p, q = ray(O, d, 1.6), ray(O, d + 180, 1.6)
         c.segment(p, q)
@@ -40,4 +40,4 @@ def three_lines(c):
         c.point(ray(O, d + 180, 1.25), names[k], pos=pos[names[k]])
     c.angle(O, ray(O, ANG["B"], 1), ray(O, ANG["A"], 1), label=r"40^\circ", r=16, color="series1")
     c.angle(O, ray(O, ANG["C"], 1), ray(O, ANG["B"], 1), label=r"75^\circ", r=13, color="series2")
-    c.point(O, "O", pos="below")
+    c.point(O, "O", pos=pos["O"])

@@ -9,6 +9,8 @@ of C in the line AB, and CG meets the line AB at H: (a) H between A and B; (b) H
 
 Method: G is the reflection of C in the x-axis, which is the line AB; check() tests AG = AC and BG = BC.
 """
+import math
+
 import numpy as np
 
 from mhb.figlib import FULL, figure
@@ -62,7 +64,13 @@ def sss_case(c, Cx: float, Cy: float, h_label: str | None):
     c.equal_marks(A, G, 1)
     c.equal_marks(B, C, 2)
     c.equal_marks(B, G, 2)
-    names(c, {"A": A, "B": B, "C": C, "G": G}, centre=(0.9, 0.0))
+    names(c, {"C": C, "G": G}, centre=(0.9, 0.0))
+    # The thin line AB runs on past A and B, so their names go above it: B in the middle of the angle between
+    # the line and BC, A in the middle of the wider one of the two angles that AC makes with the line.
+    aC = math.degrees(math.atan2(C[1] - A[1], C[0] - A[0]))
+    aB = math.degrees(math.atan2(C[1] - B[1], C[0] - B[0]))
+    c.label(A, "A", pos=(aC + 180) / 2 if aC < 90 else aC / 2, gap=2.4)
+    c.label(B, "B", pos=aB / 2, gap=2.4)
     H = np.array((Cx, 0.0))
     if h_label:
         c.point(H, r=1.4)

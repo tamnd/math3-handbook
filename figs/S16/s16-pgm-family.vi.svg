@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.7pt" height="90.96pt" viewBox="0 0 314.7 90.96">
 <!-- figure s16-pgm-family from figs/S16/s16-pgm-quads.py, function family; fig:pgm-family -->
-<metadata id="m3-figure">{"name": "s16-pgm-family", "source": "figs/S16/s16-pgm-quads.py", "function": "family", "labels": ["fig:pgm-family"], "sha256": "2a9860134b36b034fc68684f13ad074acf66c754af0fa4ffc7f5569c30b3190a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-family", "source": "figs/S16/s16-pgm-quads.py", "function": "family", "labels": ["fig:pgm-family"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.77pt" height="140.46pt" viewBox="0 0 290.77 140.46">
 <!-- figure s16-cop-slopes from figs/S16/s16-cop-figs.py, function slopes; fig:cop-slopes -->
-<metadata id="m3-figure">{"name": "s16-cop-slopes", "source": "figs/S16/s16-cop-figs.py", "function": "slopes", "labels": ["fig:cop-slopes"], "sha256": "0e77c43942f9d16e6e7a7d99770c2c4b97389415e1047d1d4fb595306dc4a7f4"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-slopes", "source": "figs/S16/s16-cop-figs.py", "function": "slopes", "labels": ["fig:cop-slopes"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,13 +121,13 @@
 <use xlink:href="#glyph-0-1" x="199.917" y="9.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="221.425" y="73.23"/>
+<use xlink:href="#glyph-0-2" x="221.736" y="79.231"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="260.582" y="24.544"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="259.622" y="92.107"/>
+<use xlink:href="#glyph-0-4" x="252.944" y="93.067"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="259.481" y="53.318"/>

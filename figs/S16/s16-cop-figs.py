@@ -101,7 +101,7 @@ def section(c):
         c.segment(p, (p[0], 0), dash="dashed", color="muted")
         c.tick((p[0], 0), (0, 1))
         c.label((p[0], 0), name, pos="below", gap=3)
-    c.point(Aa, "A(x_1, y_1)", pos="above left")
+    c.point(Aa, "A(x_1, y_1)", pos="below right")    # left of A it would cross the y axis
     c.point(B, "B(x_2, y_2)", pos="above left")
     c.point(P, "P(x, y)", pos="above left", color="series2")
     c.label(mid(Aa, P), "m", pos="below right")
@@ -134,9 +134,10 @@ def slopes(a, b):
     b.polygon([P, Q, R], fill=tint("series1", 0.85), color="ink")
     b.right_angle(P, R, Q)
     b.segment(P, (P[0] + 1, P[1]), dash="dashed", color="muted")
-    b.point(P, "P", pos="left")
+    # P and R are on the line of slope -1/2, so their names go below it.
+    b.point(P, "P", pos=205)
     b.point(Q, "Q", pos="right")
-    b.point(R, "R", pos="below right")
+    b.point(R, "R", pos="below")
     b.label(mid(Q, R), "m_1 - m_2", pos="right", size="footnotesize")
 
 
@@ -187,14 +188,14 @@ def varignon(a, b):
     # the dart: the angle at C is a reflex angle
     cr = lambda u, v: float(u[0] * v[1] - u[1] * v[0])
     check(cr(C - B, D - C) < 0 < cr(B - Aa, C - B), "a dart")
-    for p, n, pos in ((Aa, "A", "below left"), (B, "B", "right"), (C, "C", "above right"), (D, "D", "above")):
+    for p, n, pos in ((Aa, "A", "below left"), (B, "B", "right"), (C, "C", 280), (D, "D", "above")):
         a.point(p, n, pos=pos)
-    for p, n, pos in ((P, "P", "below"), (Q, "Q", "right"), (R, "R", "right"), (S, "S", "left")):
+    for p, n, pos in ((P, "P", "below"), (Q, "Q", "below"), (R, "R", "right"), (S, "S", "left")):
         a.point(p, n, pos=pos, color="series1")
     Aa, B, C, D, P, Q, R, S = varignon_panel(b, [(0.3, 0.3), (5, 4), (6, 0.3), (1, 3)], (-0.3, 6.5), (-0.3, 4.5))
     for p, n, pos in ((Aa, "A", "below left"), (B, "B", "above"), (C, "C", "below right"), (D, "D", "above left")):
         b.point(p, n, pos=pos)
-    for p, n, pos in ((P, "P", "above left"), (Q, "Q", "right"), (R, "R", "below"), (S, "S", "left")):
+    for p, n, pos in ((P, "P", "above"), (Q, "Q", "right"), (R, "R", "below"), (S, "S", "left")):
         b.point(p, n, pos=pos, color="series1")
 
 
@@ -204,12 +205,13 @@ def centres_panel(c, a, b, cc, xr, yr, full=True):
     c.polygon([Aa, B, C], fill=tint("series1", 0.85))
     d = (O - H) / dist(O, H)
     c.segment(H - 0.9 * d, O + 1.2 * d, color="series2", dash="dashed")
-    c.point(Aa, "A(0, a)" if full else "A", pos="right")
-    c.point(B, "B(b, 0)" if full else "B", pos="below" if full else "above left")
+    c.point(Aa, "A(0, a)" if full else "A", pos="right" if full else "above right")
+    c.point(B, "B(b, 0)" if full else "B", pos="below" if full else 155)
     c.point(C, "C(c, 0)" if full else "C", pos="below")
     c.point(O, "O", pos="right", color="series2")
-    c.point(G, "G", pos="above right", color="series2")
-    c.point(H, "H", pos="left", color="series2")
+    # In (a) the line HO falls to the right and H is close to AB; in (b) it rises to the right through G.
+    c.point(G, "G", pos="above right" if full else "below right", color="series2")
+    c.point(H, "H", pos="above right" if full else "left", color="series2")
     return Aa, B, C
 
 

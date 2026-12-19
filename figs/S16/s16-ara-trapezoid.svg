@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.58pt" height="84.29pt" viewBox="0 0 165.58 84.29">
 <!-- figure s16-ara-trapezoid from figs/S16/s16-ara-basics.py, function trapezoid; fig:ara-trapezoid -->
-<metadata id="m3-figure">{"name": "s16-ara-trapezoid", "source": "figs/S16/s16-ara-basics.py", "function": "trapezoid", "labels": ["fig:ara-trapezoid"], "sha256": "a03618bd8b56f00fc9782f2d6f5048c48599adfe5c8ef34d14dd5599f536893a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-trapezoid", "source": "figs/S16/s16-ara-basics.py", "function": "trapezoid", "labels": ["fig:ara-trapezoid"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -93,9 +93,11 @@ def opening(a, b):
     a.angle(V, B, D, r=16)
     a.angle(V, D, C, r=19)
     a.point(V, "A", pos="below left")
-    a.point(B, "B", pos="below")
-    a.point(C, "C", pos="left")
-    a.point(D, "D", pos="right")
+    # B and C sit on the arc, and D where the two small arcs cross the dashed bisector: each name goes into
+    # the widest free angle at its point.
+    a.point(B, "B", pos="below right")
+    a.point(C, "C", pos=115)
+    a.point(D, "D", pos=305)
     a.caption = "bisect: easy"
 
     b.segment(V, pol(0, 1.9), color="series1", width=1.1)
@@ -103,7 +105,9 @@ def opening(a, b):
     for t in (20, 40):
         b.segment(V, pol(t, 1.75), color="muted", dash="dashed")
         b.label(pol(t, 1.75), "?", pos=t, math=False)
-    b.angle(V, pol(0, 1), pol(60, 1), label=r"60^\circ", r=14)
+    # The 60 degree label goes outside its arc, half way between the two dashed rays, clear of both.
+    b.angle(V, pol(0, 1), pol(60, 1), r=50)
+    b.label(pol(30, 1.12), r"60^\circ", pos="center")
     b.point(V, "O", pos="below left")
     b.caption = "trisect: ?"
 
@@ -151,7 +155,7 @@ def triangles(p, q):
     arc_at(q, C, b, P2, 12, dash="dashed")
     q.polygon([B, C, P], color="series1", width=1.1)
     q.label((B + P) / 2, "c", pos="left")
-    q.label((C + P) / 2, "b", pos="right")
+    q.label((C + P) / 2, "b", pos="above right")
     q.label((B + C) / 2, "a", pos="below")
     q.point(B, "B", pos="left")
     q.point(C, "C", pos="right")
@@ -172,7 +176,7 @@ def copy_angle(p, q):
     p.point(B, "B", pos="below left")
     p.point(pol(0, 1.7), "A", pos="below")
     p.point(pol(t, 1.7), "C", pos="left")
-    p.point(Pp, "P", pos="below")
+    p.point(Pp, "P", pos="below right")
     p.point(Pq, "Q", pos="left")
     p.caption = "the angle"
 
@@ -187,7 +191,7 @@ def copy_angle(p, q):
     q.segment(X, Y, color="muted", dash="dashed")
     q.point(E, "E", pos="below left")
     q.point(pol(0, 1.7), "D", pos="below")
-    q.point(X, "X", pos="below")
+    q.point(X, "X", pos="below right")
     q.point(Y, "Y", pos="left")
     q.caption = "the copy"
 

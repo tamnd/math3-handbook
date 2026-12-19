@@ -127,7 +127,10 @@ def special(a, b):
     a.polygon([P, Q, R], fill=tint("series1", 0.8))
     a.right_angle(Q, P, R)
     mark(a, P, Q, R, "series1", label=r"45^\circ")
-    mark(a, R, P, Q, "series1", label=r"45^\circ", r=12)
+    # The narrow angles at R and at A get their labels further out along the bisector, clear of both sides.
+    mark(a, R, P, Q, "series1", r=12)
+    a.label(R + 0.45 * A((math.cos(math.radians(247.5)), math.sin(math.radians(247.5)))), r"45^\circ",
+            pos="center", color="series1")
     a.label(mid(P, Q), "s", pos="below")
     a.label(mid(Q, R), "s", pos="right")
     a.label(mid(P, R), r"s\sqrt2", pos="above left")
@@ -142,7 +145,9 @@ def special(a, b):
     b.polygon([Aa, B, C], fill=tint("series1", 0.8))
     b.polygon([Aa, C, D], dash="dashed")
     b.right_angle(C, D, Aa)
-    mark(b, Aa, B, C, "series1", label=r"30^\circ", r=16)
+    mark(b, Aa, B, C, "series1", r=16)
+    b.label(Aa + 0.62 * A((math.cos(math.radians(255)), math.sin(math.radians(255)))), r"30^\circ",
+            pos="center", color="series1")
     mark(b, B, C, Aa, "series1", label=r"60^\circ")
     b.point(Aa, "A", pos="above")
     b.point(B, "B", pos="below left")
@@ -162,7 +167,7 @@ def distance(c):
     c.axes(0, 6, 0, 5, xticks=(), yticks=())
     c.polygon([P, R, Q], color="series1")
     c.right_angle(R, P, Q)
-    c.point(P, "P(x_1, y_1)", pos="left")
+    c.point(P, "P(x_1, y_1)", pos="below")       # left of P it would cross the y axis
     c.point(Q, "Q(x_2, y_2)", pos="above")
     c.point(R, "R(x_2, y_1)", pos="below right")
     c.label(mid(P, R), "|x_2 - x_1|", pos="below")

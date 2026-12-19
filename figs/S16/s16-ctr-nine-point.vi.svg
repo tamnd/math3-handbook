@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.7pt" height="154.45pt" viewBox="0 0 215.7 154.45">
 <!-- figure s16-ctr-nine-point from figs/S16/s16-ctr-figs.py, function nine_point_fig; fig:ctr-nine-point -->
-<metadata id="m3-figure">{"name": "s16-ctr-nine-point", "source": "figs/S16/s16-ctr-figs.py", "function": "nine_point_fig", "labels": ["fig:ctr-nine-point"], "sha256": "224e951dbcb0404fc410e880d0339c47be39d1c4dfa68964d4a271a491736723"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-nine-point", "source": "figs/S16/s16-ctr-figs.py", "function": "nine_point_fig", "labels": ["fig:ctr-nine-point"], "sha256": "c37ef3393fe05d64b03e434bb543cd19106695841764b1e8eb6d6d1c23999a0a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 <use xlink:href="#glyph-0-3" x="112.509" y="106.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="48.138" y="90.123"/>
+<use xlink:href="#glyph-0-4" x="49.55" y="82.853"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="80.257" y="106.376"/>

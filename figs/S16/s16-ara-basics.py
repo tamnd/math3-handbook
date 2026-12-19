@@ -175,7 +175,7 @@ def triangle(a, b):
     a.equal_marks(B, M, 2)
     a.equal_marks(M, C, 2)
     names(a, [(Aa, "A", "below left"), (B, "B", "below right"), (C, "C", "above left"), (D, "D", "above right"),
-              (M, "M", "below right")])
+              (M, "M", "above")])
     a.caption = "half of $ABDC$"
     Aa, B, C = P(0, 0), P(2.5, 0), P(4, 2)
     H = foot(C, Aa, B)

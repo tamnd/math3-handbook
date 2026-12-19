@@ -72,7 +72,9 @@ def opening(a, b):
         names(cv, {"A": A, "B": B, "C": C, "D": D}, centre=np.mean(pts, axis=0))
         cen = np.mean(M, axis=0)
         for k, p in zip("PQRS", M):
-            cv.label(p, k, pos=math.degrees(math.atan2(*(p - cen)[::-1])) + 180, gap=2.0, color="series1")
+            # Q goes outside, to the right of BC: inside, the angle of PQRS at Q is too narrow for it.
+            pos = "right" if k == "Q" else math.degrees(math.atan2(*(p - cen)[::-1])) + 180
+            cv.label(p, k, pos=pos, gap=3.0 if k == "Q" else 5.0, color="series1")
         check("PQ par SR", 0.0, 0.0 if is_parallel(M[0], M[1], M[3], M[2]) else 1.0)
     a.caption = "convex"
     b.caption = "with a dent at $D$"

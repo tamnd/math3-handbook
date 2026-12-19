@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.36pt" height="181.04pt" viewBox="0 0 162.36 181.04">
 <!-- figure s16-cop-opening from figs/S16/s16-cop-figs.py, function opening; fig:cop-opening -->
-<metadata id="m3-figure">{"name": "s16-cop-opening", "source": "figs/S16/s16-cop-figs.py", "function": "opening", "labels": ["fig:cop-opening"], "sha256": "0e77c43942f9d16e6e7a7d99770c2c4b97389415e1047d1d4fb595306dc4a7f4"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-opening", "source": "figs/S16/s16-cop-figs.py", "function": "opening", "labels": ["fig:cop-opening"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

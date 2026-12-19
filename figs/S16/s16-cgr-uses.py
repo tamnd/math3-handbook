@@ -85,7 +85,7 @@ def isosceles_picture(c, A, B, C, P):
     names(c, {"A": A, "C": C}, centre=(1.3, 0.8))
     c.label(B, "B", pos="above left" if P[1] < 0 else "below left", gap=2)
     c.label(D, "D", pos="below left" if P[1] > 0 else "above right", gap=2)
-    c.label(P, "P", pos="right" if P[1] > 0 else "below", gap=3)
+    c.label(P, "P", pos=300 if P[1] > 0 else "below", gap=3)  # (a): between PD and PC
     c.label(E, "E", pos=180 if E[0] < 1.3 else 0, gap=3)
     c.label(F, "F", pos=0, gap=3)
     return D, E, F

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.18pt" height="136.77pt" viewBox="0 0 306.18 136.77">
 <!-- figure s16-cop-varignon from figs/S16/s16-cop-figs.py, function varignon; fig:cop-varignon -->
-<metadata id="m3-figure">{"name": "s16-cop-varignon", "source": "figs/S16/s16-cop-figs.py", "function": "varignon", "labels": ["fig:cop-varignon"], "sha256": "0e77c43942f9d16e6e7a7d99770c2c4b97389415e1047d1d4fb595306dc4a7f4"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-varignon", "source": "figs/S16/s16-cop-figs.py", "function": "varignon", "labels": ["fig:cop-varignon"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <use xlink:href="#glyph-0-1" x="114.296" y="90.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="56.398" y="63.086"/>
+<use xlink:href="#glyph-0-2" x="50.207" y="77.979"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="24.782" y="9.33"/>
@@ -70,7 +70,7 @@
 <use xlink:href="#glyph-0-4" x="58.876" y="105.451"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="85.828" y="79.34"/>
+<use xlink:href="#glyph-0-5" x="77.913" y="88.185"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="45.174" y="43.629"/>
@@ -110,7 +110,7 @@
 <use xlink:href="#glyph-0-3" x="180.236" y="36.724"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="214.838" y="53.998"/>
+<use xlink:href="#glyph-0-4" x="221.52" y="53.037"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-5" x="287.118" y="60.031"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.39pt" height="147.05pt" viewBox="0 0 203.39 147.05">
 <!-- figure s16-ctr-euler from figs/S16/s16-ctr-figs.py, function euler_fig; fig:ctr-euler -->
-<metadata id="m3-figure">{"name": "s16-ctr-euler", "source": "figs/S16/s16-ctr-figs.py", "function": "euler_fig", "labels": ["fig:ctr-euler"], "sha256": "224e951dbcb0404fc410e880d0339c47be39d1c4dfa68964d4a271a491736723"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-euler", "source": "figs/S16/s16-ctr-figs.py", "function": "euler_fig", "labels": ["fig:ctr-euler"], "sha256": "c37ef3393fe05d64b03e434bb543cd19106695841764b1e8eb6d6d1c23999a0a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,12 +56,12 @@
 <use xlink:href="#glyph-0-3" x="98.041" y="142.626"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="106.19" y="100.803"/>
+<use xlink:href="#glyph-0-4" x="105.598" y="94.286"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="90.53" y="102.561"/>
+<use xlink:href="#glyph-0-5" x="76.648" y="102.561"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-6" x="45.074" y="85.186"/>
+<use xlink:href="#glyph-0-6" x="46.961" y="77.655"/>
 </g>
 </svg>

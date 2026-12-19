@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.3pt" height="108.38pt" viewBox="0 0 239.3 108.38">
 <!-- figure s16-cgr-base-angles from figs/S16/s16-cgr-proofs.py, function base_angles; fig:cgr-base-angles -->
-<metadata id="m3-figure">{"name": "s16-cgr-base-angles", "source": "figs/S16/s16-cgr-proofs.py", "function": "base_angles", "labels": ["fig:cgr-base-angles"], "sha256": "2cbac09c7e29603376e903ca7a733fd1589d78db755bfab5d8ccdb18e281a48f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-base-angles", "source": "figs/S16/s16-cgr-proofs.py", "function": "base_angles", "labels": ["fig:cgr-base-angles"], "sha256": "70561c0e6057a5f401630d4f7db4e32c6a60c24b8f4176a3ee447293e7e4e5cc"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

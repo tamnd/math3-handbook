@@ -74,7 +74,7 @@ def exterior_proof(c):
     mark(c, C, A, E, color="accent", fill=True, r=12)
     mark(c, C, E, D, r=17)
     for p, n, pos in ((A, "A", "above left"), (B, "B", "below left"), (C, "C", "below"), (D, "D", "below"),
-                      (M, "M", "left"), (E, "E", "above right")):
+                      (M, "M", "above"), (E, "E", "above right")):
         c.point(p, n, pos=pos)
     check(abs(ang(A, B, C) - ang(C, A, E)) < 1e-9, "angle BAC = angle ACE")
     check(abs(ang(C, A, E) + ang(C, E, D) - ang(C, A, D)) < 1e-9, "E is inside the angle ACD")
@@ -124,7 +124,7 @@ def alternate_proof(c):
     c.region([P, Q, R], color="accent", k=0.88)
     mark(c, P, R, Q, color="accent", fill=True, r=13)
     mark(c, Q, S, P, color="accent", fill=True, r=13)
-    for p, n, pos in ((P, "P", "below left"), (Q, "Q", "above"), (R, "R", "right"), (S, "S", "above left")):
+    for p, n, pos in ((P, "P", "below left"), (Q, "Q", 118), (R, "R", "right"), (S, "S", "above left")):
         c.point(p, n, pos=pos)
     c.label(P + 0.75 * (R - P), r"\ell", pos="below")
     c.label(Q + 0.75 * (R - Q), "m", pos="above")

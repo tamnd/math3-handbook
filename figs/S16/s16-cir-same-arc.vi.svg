@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.39pt" height="144.48pt" viewBox="0 0 304.39 144.48">
 <!-- figure s16-cir-same-arc from figs/S16/s16-cir-figs.py, function same_arc; fig:cir-same-arc -->
-<metadata id="m3-figure">{"name": "s16-cir-same-arc", "source": "figs/S16/s16-cir-figs.py", "function": "same_arc", "labels": ["fig:cir-same-arc"], "sha256": "18c7bca05ff31c8f0f45a4dd77bf9e6b9591e2694ba3a539d2b70b895c5eb4a7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-same-arc", "source": "figs/S16/s16-cir-figs.py", "function": "same_arc", "labels": ["fig:cir-same-arc"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

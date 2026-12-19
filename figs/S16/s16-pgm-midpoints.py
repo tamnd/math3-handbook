@@ -99,9 +99,9 @@ def intercepts(c):
     c.equal_marks(B1, B2, 2)
     c.equal_marks(B2, B3, 2)
     for k, p in (("A_1", A1), ("A_2", A2), ("A_3", A3)):
-        c.label(p, k, pos="left", gap=3)
+        c.label(p, k, pos=152, gap=3)            # between the line t (up at 110 deg) and the line l_k (left at 194 deg)
     for k, p in (("B_1", B1), ("B_2", B2), ("B_3", B3)):
-        c.label(p, k, pos="above right", gap=2.5)
+        c.label(p, k, pos=72, gap=3)             # between the line l_k (at 14 deg) and the line s (up at 136 deg)
     c.label(X, "X", pos="above", gap=3)
     check("B1B2 = B2B3", dist(B1, B2), dist(B2, B3))
     check("A1X = XB3", dist(A1, X), dist(X, B3))

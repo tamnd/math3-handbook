@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.55pt" height="104.13pt" viewBox="0 0 209.55 104.13">
 <!-- figure s16-pll-alternate-proof from figs/S16/s16-pll-neutral.py, function alternate_proof; fig:pll-alternate-proof -->
-<metadata id="m3-figure">{"name": "s16-pll-alternate-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "alternate_proof", "labels": ["fig:pll-alternate-proof"], "sha256": "ab79366831684f3ea747894f81e3db8162669662275c876bbe31250adb8969a8"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-alternate-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "alternate_proof", "labels": ["fig:pll-alternate-proof"], "sha256": "e2dd07ea419bbc468bea0f6953f7213383932d031a5f2b2dca06312707aa4332"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,7 +50,7 @@
 <use xlink:href="#glyph-0-0" x="32.059" y="93.437"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="57.603" y="19.32"/>
+<use xlink:href="#glyph-0-1" x="51.476" y="19.714"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="199.68" y="65.416"/>

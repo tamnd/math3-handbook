@@ -156,7 +156,7 @@ def three_points(c):
     c.equal_marks(Mab, Pb, 1)
     c.equal_marks(Pb, Mbc, 2)
     c.equal_marks(Mbc, Pc, 2)
-    c.point(O, "O", pos="right")
+    c.point(O, "O", pos=80)                  # above, in the wide angle between m and n
     circle_points(c, [(150, "A"), (255, "B"), (15, "C")])
 
 
@@ -249,12 +249,16 @@ def inscribed(a, b, c):
     b.polygon([Pa, B, C], color="series1")
     for V in (Pa, B, C):
         b.segment(O, V, color="series2")
-    mark(b, C, B, O, r=11, label="x")
+    mark(b, C, B, O, r=11)
     mark(b, B, C, O, r=11, label="x")
     mark(b, C, O, Pa, r=15, label="y")
     mark(b, Pa, C, O, r=11, label="y")
-    mark(b, Pa, O, B, r=11, label="z")
-    mark(b, B, O, Pa, r=11, label="z")
+    mark(b, Pa, O, B, r=11)
+    mark(b, B, O, Pa, r=11)
+    # The narrow angles x at C and z at A and B get their letters further out along the bisector, clear of both arms.
+    for v, p, q, n in ((C, B, O, "x"), (Pa, O, B, "z"), (B, O, Pa, "z")):
+        w = unit(unit(p - v) + unit(q - v))
+        b.label(v + 0.4 * w, n, pos="center")
     b.point(O, "O", pos="above")
     circle_points(b, [(265, "C"), (150, "A"), (30, "B")])
     b.caption = "centre inside"
@@ -293,7 +297,7 @@ def far_side(c):
     c.segment(O, Pa, color="series2")
     c.segment(O, B, color="series2")
     mark(c, C, B, Pa, r=8, color="series1")
-    c.point(O, "O", pos="left")
+    c.point(O, "O", pos="above left")
     c.point(X, "X", pos="above left")
     circle_points(c, [(205, "A"), (335, "B"), (285, "C"), (105, "D")])
 
@@ -403,8 +407,9 @@ def power(a, b, c):
     b.segment(Pa, Pd, color="series1", dash="dashed")
     b.segment(Pc, Pb, color="series2", dash="dashed")
     b.point(P, "P", pos="left")
+    # A goes below left: straight out from O it would sit on the secant PA.
     for X, name in ((Pa, "A"), (Pb, "B"), (Pc, "C"), (Pd, "D")):
-        b.point(X, name, pos=math.degrees(math.atan2(X[1], X[0])))
+        b.point(X, name, pos="below left" if name == "A" else math.degrees(math.atan2(X[1], X[0])))
     b.caption = "two secants"
 
     P = A((-2.0, -0.2))
@@ -421,7 +426,7 @@ def power(a, b, c):
     c.segment(T, Pb, color="series1", dash="dashed")
     c.point(P, "P", pos="left")
     for X, name in ((T, "T"), (Pa, "A"), (Pb, "B")):
-        c.point(X, name, pos=math.degrees(math.atan2(X[1], X[0])))
+        c.point(X, name, pos="below left" if name == "A" else math.degrees(math.atan2(X[1], X[0])))
     c.caption = "a tangent and a secant"
 
 

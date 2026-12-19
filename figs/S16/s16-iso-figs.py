@@ -55,7 +55,7 @@ def opening(c):
     c.equal_marks(S, Tb, 1, color="series1")
     c.point(Ta, "A", pos="above left")
     c.point(Tb, "B", pos="above right")
-    c.point(S, "S", pos="below")
+    c.point(S, "S", pos="below right")
     c.text((3.4, -0.3), "railway", size="small")
 
 
@@ -199,6 +199,6 @@ def angle_bisector(c):
     c.point(ray(O, 0, 2.8), "A", pos="below")
     c.point(ray(O, 56, 2.4), "B", pos="left")
     c.point(ray(O, 28, 2.85), "D", pos="below right")
-    c.point(P, "P", pos="above left")
+    c.point(P, "P", pos="above")
     c.point(F, "F", pos="below")
     c.point(G, "G", pos="above left")

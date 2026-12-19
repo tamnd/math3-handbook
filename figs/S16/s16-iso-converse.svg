@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.51pt" height="122.47pt" viewBox="0 0 257.51 122.47">
 <!-- figure s16-iso-converse from figs/S16/s16-iso-figs.py, function converse; fig:iso-converse -->
-<metadata id="m3-figure">{"name": "s16-iso-converse", "source": "figs/S16/s16-iso-figs.py", "function": "converse", "labels": ["fig:iso-converse"], "sha256": "44377ffacb6b44edbd7b404df29cb6714b4286c3dbd49e689d0690e0cb2a6c07"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-converse", "source": "figs/S16/s16-iso-figs.py", "function": "converse", "labels": ["fig:iso-converse"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

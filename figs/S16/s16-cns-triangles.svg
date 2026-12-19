@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.91pt" height="140.73pt" viewBox="0 0 275.91 140.73">
 <!-- figure s16-cns-triangles from figs/S16/s16-cns-figs.py, function triangles; fig:cns-triangles -->
-<metadata id="m3-figure">{"name": "s16-cns-triangles", "source": "figs/S16/s16-cns-figs.py", "function": "triangles", "labels": ["fig:cns-triangles"], "sha256": "0a2ad259fe6aa4f814a8ab3efe3ae14b93108e823ff095f3e462d3207462e79e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-triangles", "source": "figs/S16/s16-cns-figs.py", "function": "triangles", "labels": ["fig:cns-triangles"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,7 +134,7 @@
 <use xlink:href="#glyph-0-3" x="180.392" y="41.507"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="236.629" y="42.666"/>
+<use xlink:href="#glyph-0-4" x="235.978" y="36.251"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="214.488" y="69.028"/>

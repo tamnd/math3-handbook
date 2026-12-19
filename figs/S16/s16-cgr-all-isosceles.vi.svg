@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.86pt" height="165.98pt" viewBox="0 0 320.86 165.98">
 <!-- figure s16-cgr-all-isosceles from figs/S16/s16-cgr-uses.py, function all_isosceles; fig:cgr-all-isosceles -->
-<metadata id="m3-figure">{"name": "s16-cgr-all-isosceles", "source": "figs/S16/s16-cgr-uses.py", "function": "all_isosceles", "labels": ["fig:cgr-all-isosceles"], "sha256": "82ab7f2117916922fc13b3ce76905fedbc1f91f781cc52201b286a49267fc9ab"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-all-isosceles", "source": "figs/S16/s16-cgr-uses.py", "function": "all_isosceles", "labels": ["fig:cgr-all-isosceles"], "sha256": "5c92cc92e4627e21343e8de8538f5d46157bcd4f31ad5a60d2bd501087c1eaca"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,7 +104,7 @@
 <use xlink:href="#glyph-0-3" x="58.66" y="121.669"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="68.849" y="85.477"/>
+<use xlink:href="#glyph-0-4" x="67.348" y="92.717"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="17.066" y="72.449"/>
