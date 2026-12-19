@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P3-probability-theory/08-large-deviations/exercises.md
-source_hash: "c47a7163"
+source_hash: "02a6a11f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Cho $X_1, X_2, \ldots$ độc lập cùng phân phối $\operatorname{Exp}(1)$.
 
 1. Tính $\Lambda$ và miền xác định của nó, và chứng minh rằng $I(x) = x - 1 - \log x$ với $x > 0$.
 2. Chứng minh rằng $\mathbb{P}(S_n \ge 2n) \le e^{-n(1 - \log 2)}$.
-3. Ta biết $S_n$ là thời điểm của lần đến thứ $n$ của một quá trình Poisson với cường độ $1$. Dùng điều này để viết $\mathbb{P}(S_n \ge 2n)$ dưới dạng một xác suất Poisson, và so sánh nó với cận trên khi $n = 10$ và $n = 100$. So sánh cận này với cận của @exr:ldev-poisson-cgf.
+3. Ta biết $S_n$ là thời điểm của lần đến thứ $n$ của một quá trình Poisson với cường độ $1$. Dùng điều này để viết $\mathbb{P}(S_n \ge 2n)$ dưới dạng một xác suất Poisson, và so sánh nó với cận trên khi $n = 10$ và $n = 100$. Với $n = 10$, so sánh cận này với cận của @exr:ldev-poisson-cgf, và giải thích vì sao hai cận này bằng nhau.
 :::
 
 ::: exercise exr:ldev-poisson-tilt {level=2}
@@ -123,7 +123,7 @@ Tung một đồng xu cân đối, và viết một phân phối trên $\{\text{
 ::: exercise exr:ldev-tilted-sim {level=2 compute=true}
 Hàm `TiltedCoinTailWith` của gói Go ước lượng $\mathbb{P}(S_n \ge 0.6n)$ cho đồng xu cân đối bằng cách tung một đồng xu có xác suất ra mặt ngửa $q$, không nhất thiết bằng $0.6$.
 
-1. Với $10^4$ lần chạy và hạt giống $n$, tính các ước lượng và sai số tương đối của chúng cho $q = 0.55$, $0.6$, $0.65$ và $0.7$ và cho $n = 500$ và $1000$. So sánh chúng với các giá trị chính xác $4.47 \times 10^{-6}$ và $1.3642 \times 10^{-10}$.
+1. Với $10^4$ lần chạy và hạt giống bằng $n$, tính các ước lượng và sai số tương đối của chúng cho $q = 0.55$, $0.6$, $0.65$ và $0.7$ và cho $n = 500$ và $1000$. So sánh chúng với các giá trị chính xác $4.47 \times 10^{-6}$ và $1.3642 \times 10^{-10}$.
 2. Giá trị $q$ nào là tốt nhất? Hãy giải thích bằng thảo luận sau @prop:ldev-importance.
 3. Với $q = 0.7$ và $n = 500$, ước lượng nhỏ hơn quá nhiều, nhưng sai số tương đối được báo cáo của nó nhỏ hơn $1$. Hãy giải thích vì sao.
 :::
