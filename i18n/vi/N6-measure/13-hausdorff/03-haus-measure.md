@@ -46,7 +46,7 @@ $\mathcal{H}^0(E)$ là số điểm của $E$ nếu $E$ hữu hạn, và bằng 
 :::
 
 ::: proof
-$\mathcal{H}^0_\delta(E)$ là số nhỏ nhất các tập có đường kính không quá $\delta$ phủ được $E$. Nếu $E$ có $k$ điểm và $\delta$ nhỏ hơn khoảng cách nhỏ nhất giữa hai điểm của nó, thì mỗi tập như vậy chứa nhiều nhất một điểm. Vậy $\mathcal{H}^0_\delta(E) = k$, với $k$ điểm làm phủ. Một tập vô hạn $E$ có các tập con gồm $k$ điểm với mọi $k$, nên $\mathcal{H}^0(E) \ge k$ với mọi $k$.
+$\mathcal{H}^0_\delta(E)$ là số ít nhất các tập có đường kính không quá $\delta$ phủ được $E$. Nếu $E$ có $k$ điểm và $\delta$ nhỏ hơn khoảng cách nhỏ nhất giữa hai điểm của nó, thì mỗi tập như vậy chứa nhiều nhất một điểm. Vậy $\mathcal{H}^0_\delta(E) = k$, với $k$ điểm làm phủ. Một tập vô hạn $E$ có các tập con gồm $k$ điểm với mọi $k$, nên $\mathcal{H}^0(E) \ge k$ với mọi $k$.
 :::
 
 Một ánh xạ $f$ từ $E \subseteq X$ vào một không gian mêtric $Y$ là Lipschitz với hằng số $L > 0$ nếu $d(f(x), f(y)) \le L \, d(x, y)$ với mọi $x, y \in E$. Nó là một phép đẳng cự nếu $d(f(x), f(y)) = d(x, y)$, và là một phép đồng dạng với tỉ số $r > 0$ nếu $d(f(x), f(y)) = r \, d(x, y)$.

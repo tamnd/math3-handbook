@@ -52,5 +52,5 @@ Cho $A, E, E_1, E_2, \dots \subseteq X$.
 ::: check chk:haus-dimension
 1. Nếu $\mathcal{H}^1(E) = 5$, thì $\mathcal{H}^{1/2}(E)$, $\mathcal{H}^2(E)$ và $\dim_H E$ bằng bao nhiêu?
 2. Tìm $\dim_H \big( ([0, 1] \times \{0\}) \cup \mathbb{Q}^2 \big)$ trong $\mathbb{R}^2$.
-3. Cho một ánh xạ Lipschitz làm giảm số chiều của hình vuông đơn vị.
+3. Hãy nêu một ánh xạ Lipschitz làm giảm số chiều của hình vuông đơn vị.
 :::

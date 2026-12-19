@@ -14,9 +14,9 @@ $$ \underline{\dim}_B E = \liminf_{\delta \to 0} \frac{\log N_\delta(E)}{\log(1/
 Nếu chúng bằng nhau, giá trị chung của chúng là số chiều đếm hộp $\dim_B E$.
 :::
 
-Vậy $N_\delta(E)$ tăng gần như $\delta^{-\dim_B E}$. Chỉ cần lấy $\delta = \rho^k$ với một $\rho \in (0, 1)$. Thật vậy, nếu $\delta' \le \delta$, một khối lập phương có cạnh $\delta'$ cắt nhiều nhất $2^n$ khối lập phương có cạnh $\delta$, nên $N_\delta(E) \le 2^n N_{\delta'}(E)$. Với $\rho^{k+1} \le \delta < \rho^k$ điều này cho $2^{-n} N_{\rho^k}(E) \le N_\delta(E) \le 2^n N_{\rho^{k+1}}(E)$. Vì $\log(1/\delta)/\log(\rho^{-k}) \to 1$, các thừa số $2^{\pm n}$ không làm đổi các giới hạn.
+Vậy $N_\delta(E)$ tăng xấp xỉ như $\delta^{-\dim_B E}$. Chỉ cần lấy $\delta = \rho^k$ với một $\rho \in (0, 1)$. Thật vậy, nếu $\delta' \le \delta$, một khối lập phương có cạnh $\delta'$ cắt nhiều nhất $2^n$ khối lập phương có cạnh $\delta$, nên $N_\delta(E) \le 2^n N_{\delta'}(E)$. Với $\rho^{k+1} \le \delta < \rho^k$ điều này cho $2^{-n} N_{\rho^k}(E) \le N_\delta(E) \le 2^n N_{\rho^{k+1}}(E)$. Vì $\log(1/\delta)/\log(\rho^{-k}) \to 1$, các thừa số $2^{\pm n}$ không làm đổi các giới hạn.
 
-::: theorem thm:haus-box-compare (Số chiều Hausdorff và số chiều hộp)
+::: theorem thm:haus-box-compare (Số chiều Hausdorff và số chiều đếm hộp)
 Với mọi $E \subseteq \mathbb{R}^n$ khác rỗng và bị chặn,
 $$ \dim_H E \le \underline{\dim}_B E \le \overline{\dim}_B E \le n . $$
 :::

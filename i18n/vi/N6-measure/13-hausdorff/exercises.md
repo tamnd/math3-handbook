@@ -62,7 +62,7 @@ Bài báo của Hausdorff [@hausdorff1918] chứng tỏ rằng tập Cantor có 
 :::
 
 ::: exercise exr:haus-hutchinson {level=4 source=hutchinson1981}
-Bài báo của Hutchinson [@hutchinson1981] chứng minh phần (2) của @thm:haus-self-similar dưới điều kiện tập mở. Chứng tỏ rằng điều kiện này là cần: với $x/2$, $x/2 + \frac14$ và $x/2 + \frac12$ trên $\mathbb{R}$, tìm số chiều đồng dạng $s$, tập hút và số chiều của nó. Sau đó chứng minh trực tiếp rằng điều kiện tập mở không được thỏa.
+Bài báo của Hutchinson [@hutchinson1981] chứng minh phần (2) của @thm:haus-self-similar với điều kiện tập mở. Chứng tỏ rằng điều kiện này là cần: với $x/2$, $x/2 + \frac14$ và $x/2 + \frac12$ trên $\mathbb{R}$, tìm số chiều đồng dạng $s$, tập hút và số chiều của nó. Sau đó chứng minh trực tiếp rằng điều kiện tập mở không được thỏa.
 :::
 
 ::: exercise exr:haus-compute {level=2 compute=true}

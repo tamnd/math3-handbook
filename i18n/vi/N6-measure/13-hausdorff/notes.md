@@ -12,7 +12,7 @@ Constantin Carathéodory định nghĩa độ đo ngoài bằng tiên đề vào
 
 Felix Hausdorff mở rộng cách dựng này vào năm 1918 cho các độ đo có bậc $s > 0$ bất kỳ, với các lũy thừa của đường kính [@hausdorff1918]. Ông chứng tỏ rằng tập Cantor có một độ đo bậc $\log 2/\log 3$ dương và hữu hạn, nên số chiều không nhất thiết là số nguyên.
 
-P. A. P. Moran tìm ra năm 1946 số chiều của các tập dựng từ các mảnh đồng dạng không chồng lên nhau nhiều, là nghiệm của $\sum_i r_i^s = 1$ [@moran1946]. John Hutchinson chứng minh năm 1981 rằng tập hút của các ánh xạ co tồn tại và duy nhất, và chứng minh @thm:haus-self-similar dưới điều kiện tập mở [@hutchinson1981].
+P. A. P. Moran tìm ra năm 1946 số chiều của các tập dựng từ các mảnh đồng dạng không chồng lên nhau nhiều, là nghiệm của $\sum_i r_i^s = 1$ [@moran1946]. John Hutchinson chứng minh năm 1981 rằng tập hút của các ánh xạ co tồn tại và duy nhất, và chứng minh @thm:haus-self-similar với điều kiện tập mở [@hutchinson1981].
 
 ## Đi tiếp từ đây
 
