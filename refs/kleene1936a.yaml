@@ -1,0 +1,13 @@
+key: kleene1936a
+type: article
+authors: [S. C. Kleene]
+last_names: [Kleene]
+title: λ-definability and recursiveness
+venue: Duke Mathematical Journal
+volume: 2
+issue: 2
+pages: 340-353
+year: 1936
+doi: 10.1215/S0012-7094-36-00227-2
+open: false
+note: The proof that the λ-definable functions of natural numbers are exactly the general recursive functions.

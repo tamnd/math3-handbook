@@ -826,3 +826,401 @@ def code_eval(c, n, calls=None):
             calls.append(arg)
         h = code_eval(c[2], arg, calls)
     return h
+
+
+# ---------------------------------------------------------------------------------------------- lambda calculus
+# Terms of Chapter 5 as tuples, after examples/F5/lambda: ("v", i, None, loose) a bound variable by its de Bruijn
+# index, ("f", name, uid, 0) a free variable (uid is None, or a number for the fresh variables of l_normalize),
+# ("l", name, body, loose) and ("a", fun, arg, loose). loose is 1 + the largest index bound outside the term.
+_FRESH = [0]
+
+
+def l_var(i):
+    return ("v", i, None, i + 1)
+
+
+def l_free(name, uid=None):
+    return ("f", name, uid, 0)
+
+
+def l_lam(name, body):
+    return ("l", name, body, max(body[3] - 1, 0))
+
+
+def l_app(f, *args):
+    for a in args:
+        f = ("a", f, a, max(f[3], a[3]))
+    return f
+
+
+def l_equal(s, t):
+    """α-equivalence: equality of the de Bruijn trees, whatever the names of the bound variables."""
+    if s[0] != t[0]:
+        return False
+    if s[0] == "v":
+        return s[1] == t[1]
+    if s[0] == "f":
+        return s[1:3] == t[1:3]
+    if s[0] == "l":
+        return l_equal(s[2], t[2])
+    return l_equal(s[1], t[1]) and l_equal(s[2], t[2])
+
+
+def l_size(t):
+    return 1 + (l_size(t[2]) if t[0] == "l" else l_size(t[1]) + l_size(t[2]) if t[0] == "a" else 0)
+
+
+def l_shift(t, d, c):
+    if d == 0 or t[3] <= c:
+        return t
+    if t[0] == "v":
+        return l_var(t[1] + d)
+    if t[0] == "l":
+        return l_lam(t[1], l_shift(t[2], d, c + 1))
+    return l_app(l_shift(t[1], d, c), l_shift(t[2], d, c))
+
+
+def l_inst(t, d, a):
+    """The body t of a redex after the step: the variable of the removed λ (index d) becomes a, raised by d."""
+    if t[3] <= d:
+        return t
+    if t[0] == "v":
+        return l_shift(a, d, 0) if t[1] == d else l_var(t[1] - 1)
+    if t[0] == "l":
+        return l_lam(t[1], l_inst(t[2], d + 1, a))
+    return l_app(l_inst(t[1], d, a), l_inst(t[2], d, a))
+
+
+def l_step(t, applicative=False):
+    """One step of normal order (the leftmost outermost redex) or applicative order (the leftmost innermost), and the
+    path to the redex, a string of "b" (body), "f" (function) and "x" (argument); None in normal form."""
+    if t[0] == "l":
+        r = l_step(t[2], applicative)
+        return r and (l_lam(t[1], r[0]), "b" + r[1])
+    if t[0] == "a":
+        if not applicative and t[1][0] == "l":
+            return l_inst(t[1][2], 0, t[2]), ""
+        r = l_step(t[1], applicative)
+        if r:
+            return l_app(r[0], t[2]), "f" + r[1]
+        r = l_step(t[2], applicative)
+        if r:
+            return l_app(t[1], r[0]), "x" + r[1]
+        if t[1][0] == "l":
+            return l_inst(t[1][2], 0, t[2]), ""
+    return None
+
+
+def l_trace(t, limit, applicative=False):
+    """The terms of the reduction and the paths of the redexes: [(t0, p0), (t1, p1), ...], with p = None at the end."""
+    out = []
+    for _ in range(limit):
+        r = l_step(t, applicative)
+        out.append((t, r and r[1]))
+        if not r:
+            return out
+        t = r[0]
+    return out + [(t, None)]
+
+
+def l_reducts(t):
+    """The terms one step from t, one for each redex, from left to right."""
+    out = []
+    if t[0] == "l":
+        out = [l_lam(t[1], b) for b in l_reducts(t[2])]
+    elif t[0] == "a":
+        if t[1][0] == "l":
+            out.append(l_inst(t[1][2], 0, t[2]))
+        out += [l_app(f, t[2]) for f in l_reducts(t[1])]
+        out += [l_app(t[1], a) for a in l_reducts(t[2])]
+    return out
+
+
+def _l_abstract(t, uid, d):
+    if t[0] == "f" and t[2] == uid:
+        return l_var(d)
+    if t[0] == "l":
+        return l_lam(t[1], _l_abstract(t[2], uid, d + 1))
+    if t[0] == "a":
+        return l_app(_l_abstract(t[1], uid, d), _l_abstract(t[2], uid, d))
+    return t
+
+
+def _l_normal(t, n, limit):
+    while True:
+        if t[0] == "l":
+            _FRESH[0] += 1
+            uid = _FRESH[0]
+            b = _l_normal(l_inst(t[2], 0, l_free(t[1], uid)), n, limit)
+            return l_lam(t[1], _l_abstract(b, uid, 0))
+        args, h = [], t
+        while h[0] == "a":
+            args.append(h[2])
+            h = h[1]
+        args.reverse()
+        if h[0] != "l" or not args:
+            return l_app(h, *[_l_normal(a, n, limit) for a in args])
+        if n[0] >= limit:
+            raise OverflowError("no normal form within the limit")
+        n[0] += 1
+        t = l_app(l_inst(h[2], 0, args[0]), *args[1:])
+
+
+def l_normalize(t, limit=10 ** 6, applicative=False):
+    """(normal form, steps), or None when the limit runs out. Normal order goes by head steps, as the Go package."""
+    if not applicative:
+        n = [0]
+        try:
+            return _l_normal(t, n, limit), n[0]
+        except OverflowError:
+            return None
+    for k in range(limit + 1):
+        r = l_step(t, True)
+        if not r:
+            return t, k
+        t = r[0]
+    return None
+
+
+def l_parse(src, env=None):
+    """A named term: λx y. M (or \\x y. M), application by juxtaposition; unbound names come from env, or are free."""
+    toks = re.findall(r"λ|\\|\.|\(|\)|[A-Za-z_][A-Za-z0-9_']*", src)
+    assert "".join(toks) == re.sub(r"\s", "", src), src
+    pos, bound, env = [0], [], env or {}
+
+    def peek():
+        return toks[pos[0]] if pos[0] < len(toks) else ""
+
+    def term():
+        t = None
+        while True:
+            tok = peek()
+            if tok in ("λ", "\\"):
+                pos[0] += 1
+                xs = []
+                while peek() not in (".", ""):
+                    xs.append(peek())
+                    pos[0] += 1
+                pos[0] += 1
+                bound.extend(xs)
+                u = term()
+                del bound[len(bound) - len(xs):]
+                for x in reversed(xs):
+                    u = l_lam(x, u)
+            elif tok == "(":
+                pos[0] += 1
+                u = term()
+                assert peek() == ")", src
+                pos[0] += 1
+            elif tok and tok not in (")", "."):
+                pos[0] += 1
+                if tok in bound:
+                    u = l_var(len(bound) - 1 - max(j for j, x in enumerate(bound) if x == tok))
+                else:
+                    u = env.get(tok, l_free(tok))
+            else:
+                assert t is not None, src
+                return t
+            t = u if t is None else l_app(t, u)
+
+    t = term()
+    assert pos[0] == len(toks), src
+    return t
+
+
+def l_free_names(t, out=None):
+    out = [] if out is None else out
+    if t[0] == "f" and t[1] not in out:
+        out.append(t[1])
+    elif t[0] == "l":
+        l_free_names(t[2], out)
+    elif t[0] == "a":
+        l_free_names(t[1], out)
+        l_free_names(t[2], out)
+    return out
+
+
+def l_str(t, tex=False, mark=None):
+    """The term with names, as the Go package prints it: λ binders get primes when their name is taken, and nested
+    abstractions merge (λf x. f (f x)). With tex=True it is TeX for a label, and the subterm at the path mark (a
+    redex of l_step) is underlined and coloured."""
+    lam, sp, dot = (r"\lambda ", r"\,", r".\,") if tex else ("λ", " ", ". ")
+    used = set(l_free_names(t))
+
+    def name(x):
+        if not tex:
+            return x
+        base, primes = x.rstrip("'"), len(x) - len(x.rstrip("'"))
+        return base + ("'" * primes)
+
+    def go(t, names, pos, path):
+        if tex and mark is not None and path == mark:
+            s = r"\underline{\color{accent}" + go_(t, names, 0, path) + "}"
+            return f"({s})" if pos == 2 or (pos and t[0] == "l") else s
+        return go_(t, names, pos, path)
+
+    def go_(t, names, pos, path):
+        if t[0] == "v":
+            return name(names[-1 - t[1]])
+        if t[0] == "f":
+            return name(t[1])
+        if t[0] == "l":
+            fresh, u = [], t
+            while u[0] == "l":
+                x = u[1] or "x"
+                while x in used:
+                    x += "'"
+                used.add(x)
+                fresh.append(x)
+                u = u[2]
+            body = go(u, names + fresh, 0, path + "b" * len(fresh))
+            for x in fresh:
+                used.discard(x)
+            s = lam + sp.join(name(x) for x in fresh) + dot + body
+            return f"({s})" if pos else s
+        s = go(t[1], names, 1, path + "f") + sp + go(t[2], names, 2, path + "x")
+        return f"({s})" if pos == 2 else s
+
+    return go(t, [], 0, "")
+
+
+def l_numeral(n):
+    body = l_var(0)
+    for _ in range(n):
+        body = l_app(l_var(1), body)
+    return l_lam("f", l_lam("x", body))
+
+
+def l_int(t):
+    """n when t is the numeral c_n up to α-equivalence, else None."""
+    if t[0] != "l" or t[2][0] != "l":
+        return None
+    n, u = 0, t[2][2]
+    while u[0] == "a" and u[1][0] == "v" and u[1][1] == 1:
+        n, u = n + 1, u[2]
+    return n if u[0] == "v" and u[1] == 0 else None
+
+
+L_DEFS = [
+    ("I", "λx. x"), ("K", "λx y. x"), ("S", "λx y z. x z (y z)"), ("omega", "λx. x x"), ("Omega", "omega omega"),
+    ("succ", "λn f x. f (n f x)"), ("add", "λm n f x. m f (n f x)"), ("mult", "λm n f. m (n f)"),
+    ("exp", "λm n. n m"), ("true", "λx y. x"), ("false", "λx y. y"), ("if", "λb x y. b x y"),
+    ("and", "λp q. p q p"), ("iszero", "λn. n (λz. false) true"), ("pair", "λx y p. p x y"),
+    ("fst", "λp. p true"), ("snd", "λp. p false"), ("next", "λp. pair (snd p) (succ (snd p))"),
+    ("pred", "λn. fst (n next (pair c0 c0))"), ("Y", "λf. (λx. f (x x)) (λx. f (x x))"),
+    ("Theta", "(λx f. f (x x f)) (λx f. f (x x f))"), ("F", "λf n. if (iszero n) c1 (mult n (f (pred n)))"),
+    ("fact", "Y F"), ("ack", "λm. m (λf n. n f (f c1)) succ"),
+]
+L_STD = {f"c{n}": l_numeral(n) for n in range(10)}
+for _name, _src in L_DEFS:
+    L_STD[_name] = l_parse(_src, L_STD)
+# The steps of fact c_n under normal order for n <= 6, as TestFactorial of examples/F5/lambda pins them.
+L_FACT_STEPS = [12, 45, 248, 1525, 10384, 78831, 666652]
+
+
+def l_std(src):
+    return l_parse(src, L_STD)
+
+
+# Combinatory terms: ("S",), ("K",), ("v", name), ("@", f, a), after ski.go.
+CL_S, CL_K = ("S",), ("K",)
+
+
+def cl_app(f, *args):
+    for a in args:
+        f = ("@", f, a)
+    return f
+
+
+def cl_occurs(c, x):
+    return c == ("v", x) or (c[0] == "@" and (cl_occurs(c[1], x) or cl_occurs(c[2], x)))
+
+
+def cl_bracket(x, c):
+    """[x] c: [x] x = S K K, [x] c = K c when x is not in c, [x] (c d) = S ([x] c) ([x] d)."""
+    if c == ("v", x):
+        return cl_app(CL_S, CL_K, CL_K)
+    if not cl_occurs(c, x):
+        return cl_app(CL_K, c)
+    return cl_app(CL_S, cl_bracket(x, c[1]), cl_bracket(x, c[2]))
+
+
+def l_to_cl(t, depth=0):
+    if t[0] == "v":
+        return ("v", f"#{depth - 1 - t[1]}")
+    if t[0] == "f":
+        return ("v", t[1])
+    if t[0] == "l":
+        return cl_bracket(f"#{depth}", l_to_cl(t[2], depth + 1))
+    return cl_app(l_to_cl(t[1], depth), l_to_cl(t[2], depth))
+
+
+def cl_step(c):
+    """The leftmost outermost step K a b -> a or S a b c -> a c (b c), or None."""
+    args, h = [], c
+    while h[0] == "@":
+        args.insert(0, h[2])
+        h = h[1]
+    if h == CL_K and len(args) >= 2:
+        return cl_app(args[0], *args[2:])
+    if h == CL_S and len(args) >= 3:
+        x, y, z = args[:3]
+        return cl_app(cl_app(x, z, cl_app(y, z)), *args[3:])
+    for i, a in enumerate(args):
+        b = cl_step(a)
+        if b:
+            return cl_app(h, *args[:i], b, *args[i + 1:])
+    return None
+
+
+def cl_normalize(c, limit=10 ** 5):
+    for k in range(limit + 1):
+        d = cl_step(c)
+        if d is None:
+            return c, k
+        c = d
+    return None
+
+
+def cl_size(c):
+    return cl_size(c[1]) + cl_size(c[2]) if c[0] == "@" else 1
+
+
+def cl_str(c, arg=False):
+    if c[0] == "v":
+        return c[1]
+    if c[0] == "@":
+        s = cl_str(c[1]) + " " + cl_str(c[2], True)
+        return f"({s})" if arg else s
+    return c[0]
+
+
+def l_layout(t, dx=1.0, dy=1.0):
+    """A tree of t for drawing: nodes [(x, y, kind, text)], edges [(i, j)] and bindings [(var node, λ node)]. Leaves
+    are dx apart, levels dy apart, the root at y = 0; a λ node shows λx, an application @."""
+    nodes, edges, binds, leaf = [], [], [], [0]
+
+    def go(t, lams, depth):
+        i = len(nodes)
+        nodes.append(None)
+        if t[0] in "vf":
+            x = leaf[0] * dx
+            leaf[0] += 1
+            name = nodes[lams[-1 - t[1]]][3][len(r"\lambda "):] if t[0] == "v" else t[1]
+            nodes[i] = (x, -depth * dy, t[0], name)
+            if t[0] == "v":
+                binds.append((i, lams[-1 - t[1]]))
+            return i
+        if t[0] == "l":
+            nodes[i] = (0, -depth * dy, "l", r"\lambda " + t[1])
+            j = go(t[2], lams + [i], depth + 1)
+            edges.append((i, j))
+            nodes[i] = (nodes[j][0], nodes[i][1], "l", nodes[i][3])
+            return i
+        j, k = go(t[1], lams, depth + 1), go(t[2], lams, depth + 1)
+        edges.extend([(i, j), (i, k)])
+        nodes[i] = ((nodes[j][0] + nodes[k][0]) / 2, -depth * dy, "a", "@")
+        return i
+
+    go(t, [], 0)
+    return nodes, edges, binds

@@ -4379,3 +4379,92 @@
     vi: phép tính dãy suy diễn không co
   home: F7/04-cut-elimination/06-cutel-g4ip
   prerequisites: [sequent-calculus, well-founded-relation]
+# F5 Chapter 5: The lambda calculus as a model of computation
+- id: lambda-term
+  term:
+    en: λ-term
+    vi: λ-hạng thức
+  forms:
+    en: [λ-terms, lambda term, lambda terms]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [bound-variable]
+- id: lambda-free-variable
+  term:
+    en: free variable of a λ-term
+    vi: biến tự do của λ-hạng thức
+  forms:
+    en: [free variables of a λ-term]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [lambda-term, bound-variable]
+- id: alpha-equivalence
+  term:
+    en: α-equivalence
+    vi: tương đương α
+  forms:
+    en: [alpha-equivalence, α-equivalent]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [lambda-term, lambda-free-variable]
+- id: beta-reduction
+  term:
+    en: β-reduction
+    vi: phép β-rút gọn
+  forms:
+    en: [beta-reduction, β-reductions]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [lambda-term, term-substitution]
+- id: beta-redex
+  term:
+    en: redex
+    vi: β-redex
+  forms:
+    en: [redexes, β-redex, β-redexes]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [lambda-term]
+- id: beta-normal-form
+  term:
+    en: β-normal form
+    vi: dạng chuẩn β
+  forms:
+    en: [β-normal forms, beta-normal form]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [beta-reduction, beta-redex]
+- id: church-rosser-theorem
+  term:
+    en: Church-Rosser theorem
+    vi: định lý Church-Rosser
+  forms:
+    en: [confluence of β-reduction]
+  home: F5/05-lambda-calculus/03-lcalc-church-rosser
+  prerequisites: [beta-reduction, beta-normal-form]
+- id: church-numeral
+  term:
+    en: Church numeral
+    vi: số Church
+  forms:
+    en: [Church numerals]
+  home: F5/05-lambda-calculus/04-lcalc-numerals
+  prerequisites: [lambda-term]
+- id: fixed-point-combinator
+  term:
+    en: fixed point combinator
+    vi: tổ hợp tử điểm bất động
+  forms:
+    en: [fixed point combinators, fixed-point combinator, Y combinator]
+  home: F5/05-lambda-calculus/05-lcalc-fixed-points
+  prerequisites: [lambda-term, beta-reduction]
+- id: lambda-definable
+  term:
+    en: λ-definable
+    vi: λ-định nghĩa được
+  forms:
+    en: [λ-definable function, λ-definable functions, lambda-definable]
+  home: F5/05-lambda-calculus/06-lcalc-equivalence
+  prerequisites: [church-numeral, beta-normal-form, partial-recursive-function]
+- id: combinator
+  term:
+    en: combinator
+    vi: tổ hợp tử
+  forms:
+    en: [combinators]
+  home: F5/05-lambda-calculus/07-lcalc-combinators
+  prerequisites: [lambda-term, lambda-free-variable]

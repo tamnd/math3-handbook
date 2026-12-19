@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.55pt" viewBox="0 0 378.1 137.55">
 <!-- figure f5-prec-ackermann-stack from figs/F5/f5-prec-ackermann-stack.py, function stack; fig:prec-ackermann-stack -->
-<metadata id="m3-figure">{"name": "f5-prec-ackermann-stack", "source": "figs/F5/f5-prec-ackermann-stack.py", "function": "stack", "labels": ["fig:prec-ackermann-stack"], "sha256": "8d62f99c3df36dd7760c059ddea68669aa16602ec0392915e6e2d0cac8d511cf", "alt": "Fifteen columns of stacked cells, for the steps 0 to 14, with the bottom of each stack at the bottom. The first column holds 2, 1; the stacks grow to five cells at steps 9 and 10, holding 0, 0, 0, 1, 0 and 0, 0, 0, 0, 1, and shrink to the single cell 5 at step 14. The top two cells of each column are tinted."}</metadata>
+<metadata id="m3-figure">{"name": "f5-prec-ackermann-stack", "source": "figs/F5/f5-prec-ackermann-stack.py", "function": "stack", "labels": ["fig:prec-ackermann-stack"], "sha256": "003ab952b4b23853df5c5c4912fbefc10afad7612b38497d98cd843935525dfa", "alt": "Fifteen columns of stacked cells, for the steps 0 to 14, with the bottom of each stack at the bottom. The first column holds 2, 1; the stacks grow to five cells at steps 9 and 10, holding 0, 0, 0, 1, 0 and 0, 0, 0, 0, 1, and shrink to the single cell 5 at step 14. The top two cells of each column are tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -980,6 +980,8 @@ symbols:
         scope: F7/01-untyped-lambda
       - meaning: the arrow of a sequent, with the formulas on the left and the formula on the right
         scope: F7/04-cut-elimination
+      - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
+        scope: F5/05-lambda-calculus
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1488,6 +1490,9 @@ symbols:
     meaning: the sample space, the set of all outcomes
     concept: sample-space
     volume: P1
+    local:
+      - meaning: the term (λx. x x)(λx. x x), which reduces only to itself
+        scope: F5/05-lambda-calculus
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3218,6 +3223,8 @@ symbols:
     local:
       - meaning: the set of the free variables of a λ-term
         scope: F7/01-untyped-lambda
+      - meaning: the set of the free variables of a λ-term
+        scope: F5/05-lambda-calculus
   # S19 Trigonometry, Chapter 11
   - latex: '\arcsin .'
     meaning: the arcsine of y, the angle in [-pi/2, pi/2] whose sine is y
@@ -4303,14 +4310,6 @@ symbols:
     meaning: the term with d added to each index of M that is at least c
     concept: de-bruijn-index
     volume: F7
-  - latex: '. \to_\beta .'
-    meaning: one step of β-reduction
-    concept: pure-lambda-term
-    volume: F7
-  - latex: '. \twoheadrightarrow_\beta .'
-    meaning: β-reduction in zero or more steps
-    concept: pure-lambda-term
-    volume: F7
   - latex: '. \to_\eta .'
     meaning: one step of η-reduction
     concept: eta-reduction
@@ -4331,6 +4330,9 @@ symbols:
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
     volume: F7
+    local:
+      - meaning: the code number of a λ-term in de Bruijn form
+        scope: F5/05-lambda-calculus
   # F7 Type Theory, Chapter 2
   - latex: 'o'
     meaning: a base type of the simply typed λ-calculus, with o', o'' for others
@@ -4739,6 +4741,10 @@ symbols:
     local:
       - meaning: the quantities c_4 and c_6 of a Weierstrass equation
         scope: T4
+      - meaning: the Church numeral of n, the term λf x. f^n x
+        scope: F5
+      - meaning: the configuration of a register program after i steps of a run
+        scope: F5/04-partial-recursive
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -5040,6 +5046,48 @@ symbols:
   - latex: 'T_k(e, x, s)'
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
+    volume: F5
+  # F5 Computability, Chapter 5
+  - latex: '. \to_\beta .'
+    meaning: one step of β-reduction
+    concept: beta-reduction
+    volume: F5
+    local:
+      - meaning: one step of β-reduction
+        scope: F7
+  - latex: '. \twoheadrightarrow_\beta .'
+    meaning: β-reduction in zero or more steps
+    concept: beta-reduction
+    volume: F5
+    local:
+      - meaning: β-reduction in zero or more steps
+        scope: F7
+  - latex: '. \mathrel{=_\beta} .'
+    meaning: β-conversion, the least equivalence relation that contains β-reduction
+    concept: beta-reduction
+    volume: F5
+  - latex: '. \mathrel{=_\alpha} .'
+    meaning: α-equivalence, equality up to the names of bound variables
+    concept: alpha-equivalence
+    volume: F5
+  - latex: '\mathsf{Y}'
+    meaning: Curry's fixed point combinator λf. (λx. f (x x))(λx. f (x x))
+    concept: fixed-point-combinator
+    volume: F5
+  - latex: '\Theta'
+    meaning: Turing's fixed point combinator A A, with A = λx f. f (x x f)
+    concept: fixed-point-combinator
+    volume: F5
+  - latex: '\mathsf{S}'
+    meaning: the combinator λx y z. x z (y z)
+    concept: combinator
+    volume: F5
+  - latex: '\mathsf{K}'
+    meaning: the combinator λx y. x
+    concept: combinator
+    volume: F5
+  - latex: '\mathsf{I}'
+    meaning: the identity combinator λx. x
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'

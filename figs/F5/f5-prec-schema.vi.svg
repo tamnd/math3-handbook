@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="68.98pt" viewBox="0 0 378.1 68.98">
 <!-- figure f5-prec-schema from figs/F5/f5-prec-schema.py, function schema; fig:prec-schema -->
-<metadata id="m3-figure">{"name": "f5-prec-schema", "source": "figs/F5/f5-prec-schema.py", "function": "schema", "labels": ["fig:prec-schema"], "sha256": "64f7bca52c0afd786490716c6522213a0b67fed228974d4be9ef4dd2ae59964b", "alt": "A chain of five boxes from left to right: f(x) gives h(x, 0) = 0, then arrows labelled g(x, 0, .), g(x, 1, .), g(x, 2, .), g(x, 3, .) lead to h(x, 1) = 3, h(x, 2) = 6, h(x, 3) = 9 and h(x, 4) = 12, for x = 3 and h = mult."}</metadata>
+<metadata id="m3-figure">{"name": "f5-prec-schema", "source": "figs/F5/f5-prec-schema.py", "function": "schema", "labels": ["fig:prec-schema"], "sha256": "d67055a165d19913d4e55c2c32efab26739d8ac7bde6cd3ad19d26db94597ded", "alt": "A chain of five boxes from left to right: f(x) gives h(x, 0) = 0, then arrows labelled g(x, 0, .), g(x, 1, .), g(x, 2, .), g(x, 3, .) lead to h(x, 1) = 3, h(x, 2) = 6, h(x, 3) = 9 and h(x, 4) = 12, for x = 3 and h = mult."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
