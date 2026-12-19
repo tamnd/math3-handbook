@@ -4621,3 +4621,62 @@
     vi: [Krull-Schmidt]
   home: A6/09-length-krull-schmidt/07-flen-krull-schmidt
   prerequisites: [indecomposable-module, local-ring, finite-length-module]
+- id: simple-module
+  term:
+    en: simple module
+    vi: môđun đơn
+  forms:
+    en: [simple modules]
+    vi: [các môđun đơn]
+  home: A6/10-semisimple-modules/01-ssm-simple
+  prerequisites: [module]
+  mathlib: IsSimpleModule
+- id: schur-lemma
+  term:
+    en: Schur's lemma
+    vi: bổ đề Schur
+  forms:
+    en: [lemma of Schur]
+    vi: [bổ đề của Schur]
+  home: A6/10-semisimple-modules/02-ssm-schur
+  prerequisites: [simple-module, endomorphism-ring, division-ring]
+  mathlib: LinearMap.bijective_or_eq_zero
+- id: semisimple-module
+  term:
+    en: semisimple module
+    vi: môđun nửa đơn
+  forms:
+    en: [semisimple modules]
+    vi: [các môđun nửa đơn]
+  home: A6/10-semisimple-modules/03-ssm-semisimple
+  prerequisites: [simple-module, direct-sum]
+  mathlib: IsSemisimpleModule
+- id: isotypic-component
+  term:
+    en: isotypic component
+    vi: thành phần đẳng hình
+  forms:
+    en: [isotypic components]
+    vi: [các thành phần đẳng hình]
+  home: A6/10-semisimple-modules/06-ssm-isotypic
+  prerequisites: [semisimple-module, simple-module]
+  mathlib: isotypicComponent
+- id: socle
+  term:
+    en: socle
+    vi: đế
+  forms:
+    en: [socles]
+    vi: [các đế]
+  home: A6/10-semisimple-modules/06-ssm-isotypic
+  prerequisites: [simple-module, semisimple-module]
+- id: semisimple-ring
+  term:
+    en: semisimple ring
+    vi: vành nửa đơn
+  forms:
+    en: [semisimple rings]
+    vi: [các vành nửa đơn]
+  home: A6/10-semisimple-modules/07-ssm-rings
+  prerequisites: [semisimple-module, projective-module]
+  mathlib: IsSemisimpleRing

@@ -1,0 +1,5 @@
+title: Simple and semisimple modules
+budget: 26
+concepts: [simple-module, schur-lemma, semisimple-module, isotypic-component, socle, semisimple-ring]
+figures: [a6-ssm-opening, a6-ssm-simple, a6-ssm-schur, a6-ssm-complement, a6-ssm-operators, a6-ssm-cyclic, a6-ssm-not-semisimple, a6-ssm-isotypic, a6-ssm-socle]
+sources: [schur1905, maschke1898, wedderburn1908, noether1929, lam2001, andersonfuller1992, mathlib2026]

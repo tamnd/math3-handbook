@@ -1,0 +1,12 @@
+key: maschke1898
+type: article
+authors: [Heinrich Maschke]
+title: Ueber den arithmetischen Charakter der Coefficienten der Substitutionen endlicher linearer Substitutionsgruppen
+journal: Mathematische Annalen
+volume: 50
+number: 4
+year: 1898
+pages: 492-498
+doi: 10.1007/BF01444297
+open: false
+note: In German. Maschke shows that a finite group of linear substitutions that leaves a subspace invariant also leaves a complement invariant, so each representation in characteristic 0 is a sum of irreducible ones.
