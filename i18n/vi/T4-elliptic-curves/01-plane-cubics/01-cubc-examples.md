@@ -1,7 +1,7 @@
 ---
 title: Các đường thẳng qua điểm hữu tỉ
 source: content/T4-elliptic-curves/01-plane-cubics/01-cubc-examples.md
-source_hash: "00000000"
+source_hash: "89aa4856"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Đường bậc ba kỳ dị và không kỳ dị
 source: content/T4-elliptic-curves/01-plane-cubics/04-cubc-singular.md
-source_hash: "00000000"
+source_hash: "64c30be2"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Trên một trường có $2 = 0$, mọi đường cong $y^2 = f(x)$ đều kỳ
 
 ::: algorithm alg:cubc-singular (Tìm điểm kỳ dị bằng gradient)
 1. đầu vào: một đa thức bậc ba thuần nhất $F$ và một số nguyên tố $p$
-2. với mỗi điểm $[x : y : z]$ của $\mathbb{P}^2(\mathbb{F}_p)$, liệt kê như trong @alg:cubc-proj:
+2. với mỗi điểm $[x : y : z]$ của $\mathbb{P}^2(\mathbb{F}_p)$, liệt kê như trong @alg:cubc-proj
 3. | nếu $F$, $F_X$, $F_Y$ và $F_Z$ đều bằng không tại $(x, y, z)$ trong $\mathbb{F}_p$ thì xuất $[x : y : z]$
 :::
 

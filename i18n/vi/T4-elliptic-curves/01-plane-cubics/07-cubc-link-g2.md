@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: mặt phẳng xạ ảnh trong hình học"
 source: content/T4-elliptic-curves/01-plane-cubics/07-cubc-link-g2.md
-source_hash: "00000000"
+source_hash: "819877c8"
 translator: agent
 reviewed_by: ""
 ---

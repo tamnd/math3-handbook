@@ -1,7 +1,7 @@
 ---
 title: Đường bậc ba phẳng và quy tắc dây cung và tiếp tuyến
 source: content/T4-elliptic-curves/01-plane-cubics/index.md
-source_hash: "00000000"
+source_hash: "f9a977ab"
 translator: agent
 reviewed_by: ""
 ---

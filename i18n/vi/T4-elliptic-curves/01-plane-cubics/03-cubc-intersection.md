@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng cắt đường cong
 source: content/T4-elliptic-curves/01-plane-cubics/03-cubc-intersection.md
-source_hash: "00000000"
+source_hash: "530af5e3"
 translator: agent
 reviewed_by: ""
 ---

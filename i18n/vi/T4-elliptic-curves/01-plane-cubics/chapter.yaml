@@ -4,6 +4,6 @@ concepts: [projective-plane-field, homogeneous-polynomial, projective-plane-curv
 figures: [t4-cubc-opening, t4-cubc-conic-line, t4-cubc-fano, t4-cubc-chart, t4-cubc-multiplicity, t4-cubc-node-cusp, t4-cubc-shapes, t4-cubc-chord-tangent, t4-cubc-parametrize]
 sources: [bachet1621, fermat1679, newton1704, poincare1901, weil1984, silvermantate2015, mathlib2026]
 source: content/T4-elliptic-curves/01-plane-cubics/chapter.yaml
-source_hash: "00000000"
+source_hash: "d6f2c9ba"
 translator: agent
 reviewed_by: ""

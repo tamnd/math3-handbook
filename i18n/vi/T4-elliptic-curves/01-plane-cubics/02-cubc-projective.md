@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng xạ ảnh trên một trường
 source: content/T4-elliptic-curves/01-plane-cubics/02-cubc-projective.md
-source_hash: "00000000"
+source_hash: "a07a391a"
 translator: agent
 reviewed_by: ""
 ---

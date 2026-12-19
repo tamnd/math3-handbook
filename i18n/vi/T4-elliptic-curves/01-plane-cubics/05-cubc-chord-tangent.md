@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dây cung và tiếp tuyến
 source: content/T4-elliptic-curves/01-plane-cubics/05-cubc-chord-tangent.md
-source_hash: "00000000"
+source_hash: "fc2cc75c"
 translator: agent
 reviewed_by: ""
 ---
