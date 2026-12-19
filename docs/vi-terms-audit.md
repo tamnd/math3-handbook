@@ -1037,3 +1037,25 @@ A6 Chapter 6 (Hom and the tensor-Hom adjunction) chose these words. The registry
 | killed by $2$ | bị $2$ triệt tiêu |
 | coordinate maps | các ánh xạ tọa độ |
 | along (a ring map) | dọc theo |
+
+A6 Chapter 7 (injective and flat modules, localization) chose these words. The registry gives môđun nội xạ, môđun xạ ảnh, tích tensor của các môđun, vành các thương, tập nhân, phần tử xoắn, iđêan tối đại and bổ đề Zorn.
+
+| English | Vietnamese |
+|---|---|
+| divisible module | môđun chia được |
+| Prüfer group | nhóm Prüfer |
+| character module, character module test | môđun đặc trưng, tiêu chuẩn môđun đặc trưng |
+| flat module, flatness | môđun phẳng, tính phẳng |
+| localized module, localization | môđun địa phương hóa, địa phương hóa |
+| Baer's criterion | tiêu chuẩn Baer |
+| injective hull, essential extension | bao nội xạ, mở rộng cốt yếu |
+| injective resolution | giải thức nội xạ (as giải thức xạ ảnh in A6 Chapter 3) |
+| directed union | hợp định hướng (as tập định hướng) |
+| pushout | đối tích thớ (as in F6) |
+| local ring, local property, local to global | vành địa phương, tính chất địa phương, từ địa phương đến toàn cục |
+| Pontryagin duality | đối ngẫu Pontryagin |
+| well defined | xác định tốt (as in A6 Chapters 1 to 6) |
+| partial extension | phần mở rộng bộ phận |
+| transfinite induction | quy nạp siêu hạn |
+| support of a module | giá của một môđun |
+| tensoring keeps injective maps injective | phép lấy tích tensor bảo toàn các ánh xạ đơn ánh |
