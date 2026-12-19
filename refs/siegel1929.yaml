@@ -1,0 +1,12 @@
+key: siegel1929
+type: article
+authors: [Carl Ludwig Siegel]
+title: "Über einige Anwendungen diophantischer Approximationen"
+journal: Abhandlungen der Preußischen Akademie der Wissenschaften, Physikalisch-Mathematische Klasse
+volume: "1929"
+number: 1
+year: 1929
+pages: 1-70
+url: https://zbmath.org/?q=an:56.0180.05
+open: false
+note: In German. Proves that a curve of genus at least 1 over the rationals has only finitely many integer points, by Diophantine approximation. Reprinted in Siegel's Gesammelte Abhandlungen, volume I, Springer 1966, doi 10.1007/978-3-662-28697-5_16.

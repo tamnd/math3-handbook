@@ -3402,6 +3402,9 @@ symbols:
     meaning: the torsion submodule of a module M over a domain, the set of its torsion elements
     concept: torsion-element
     volume: A4
+    local:
+      - meaning: the torsion subgroup E(K)_tors of the group of points of an elliptic curve, its points of finite order
+        scope: T4
   - latex: '\operatorname{coker} .'
     meaning: the cokernel of a module homomorphism, the quotient of its target by its image
     concept: module-homomorphism
@@ -4390,6 +4393,9 @@ symbols:
     meaning: an elimination with the given major part
     concept: curry-howard-correspondence
     volume: F7
+    local:
+      - meaning: the n-torsion subgroup E[n] of an elliptic curve, the points P with nP = O
+        scope: T4
   - latex: '\top'
     meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
     concept: craig-interpolation
@@ -5259,4 +5265,21 @@ symbols:
   - latex: 'j'
     meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
     concept: j-invariant-weierstrass
+    volume: T4
+  # T4 Elliptic Curves, Chapter 3
+  - latex: '\psi_{.}'
+    meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
+    concept: division-polynomial
+    volume: T4
+  - latex: '\phi_{.}'
+    meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
+    concept: division-polynomial
+    volume: T4
+  - latex: '\tilde{E}'
+    meaning: the reduction modulo p of a curve E with integer coefficients, a curve over F_p
+    concept: reduction-of-curve
+    volume: T4
+  - latex: '\tilde{P}'
+    meaning: the reduction modulo p of a point P of E(Q), a point of the reduced curve
+    concept: reduction-of-curve
     volume: T4

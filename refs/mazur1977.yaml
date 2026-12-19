@@ -1,0 +1,11 @@
+key: mazur1977
+type: article
+authors: [Barry Mazur]
+title: Modular curves and the Eisenstein ideal
+journal: Publications Mathématiques de l'IHÉS
+volume: 47
+year: 1977
+pages: 33-186
+doi: 10.1007/BF02684339
+open: false
+note: Proves that the torsion subgroup of an elliptic curve over the rationals is one of fifteen groups, the cyclic groups of order 1 to 10 and 12 and the products of a group of order 2 with a cyclic group of order 2, 4, 6 or 8. The proof studies the rational points of the modular curves X_1(N).

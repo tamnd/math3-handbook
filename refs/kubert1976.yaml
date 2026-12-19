@@ -1,0 +1,12 @@
+key: kubert1976
+type: article
+authors: [Daniel Sion Kubert]
+title: Universal bounds on the torsion of elliptic curves
+journal: Proceedings of the London Mathematical Society, Third Series
+volume: 33
+number: 2
+year: 1976
+pages: 193-237
+doi: 10.1112/plms/s3-33.2.193
+open: false
+note: Writes down, by the Tate normal form, a family of elliptic curves over the rationals with a point of each order that occurs, which shows that each of the fifteen groups of Mazur's list is the torsion subgroup of some curve.

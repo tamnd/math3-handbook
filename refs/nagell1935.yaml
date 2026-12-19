@@ -1,0 +1,12 @@
+key: nagell1935
+type: article
+authors: [Trygve Nagell]
+title: "Solution de quelques problèmes dans la théorie arithmétique des cubiques planes du premier genre"
+journal: Skrifter utgitt av Det Norske Videnskaps-Akademi i Oslo, I. Matematisk-Naturvidenskapelig Klasse
+volume: "1935"
+number: 1
+year: 1935
+pages: 1-25
+url: https://zbmath.org/?q=an:0011.14702
+open: false
+note: In French. Proves that a rational point of finite order on y² = x³ + ax + b with integer a and b has integer coordinates, and that y = 0 or y² divides the discriminant. zbMATH 0011.14702.

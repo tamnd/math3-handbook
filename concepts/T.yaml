@@ -973,3 +973,69 @@
   home: T4/02-group-law/05-glaw-j-invariant
   prerequisites: [discriminant-weierstrass, j-invariant, admissible-change-of-variables]
   mathlib: WeierstrassCurve.j
+# T4 Elliptic Curves, Chapter 3
+- id: torsion-point
+  term:
+    en: torsion point
+    vi: điểm xoắn
+  forms:
+    en: [torsion points, point of finite order, points of finite order]
+    vi: [các điểm xoắn, điểm có cấp hữu hạn]
+  home: T4/03-torsion/01-tors-points
+  prerequisites: [elliptic-curve-field, torsion-subgroup]
+- id: division-polynomial
+  term:
+    en: division polynomial
+    vi: đa thức chia
+  forms:
+    en: [division polynomials]
+    vi: [các đa thức chia]
+  home: T4/03-torsion/02-tors-division
+  prerequisites: [torsion-point, group-law-elliptic]
+  mathlib: WeierstrassCurve.ψ
+- id: nagell-lutz-theorem
+  term:
+    en: Nagell-Lutz theorem
+    vi: định lý Nagell-Lutz
+  forms:
+    en: [theorem of Nagell and Lutz]
+  home: T4/03-torsion/03-tors-nagell-lutz
+  prerequisites: [torsion-point, discriminant-weierstrass]
+- id: reduction-of-curve
+  term:
+    en: reduction of a curve modulo p
+    vi: rút gọn đường cong modulo p
+  forms:
+    en: [reduction of a curve modulo $p$, reduction of the curve modulo $p$, reduced curve]
+    vi: [đường cong rút gọn]
+  home: T4/03-torsion/05-tors-reduction
+  prerequisites: [weierstrass-equation, finite-field, reduction-mod-p]
+- id: good-reduction
+  term:
+    en: good reduction
+    vi: rút gọn tốt
+  home: T4/03-torsion/05-tors-reduction
+  prerequisites: [reduction-of-curve, discriminant-weierstrass]
+- id: bad-reduction
+  term:
+    en: bad reduction
+    vi: rút gọn xấu
+  home: T4/03-torsion/05-tors-reduction
+  prerequisites: [good-reduction]
+- id: minimal-weierstrass-equation
+  term:
+    en: minimal Weierstrass equation
+    vi: phương trình Weierstrass tối tiểu
+  forms:
+    en: [minimal Weierstrass equations, minimal equation, minimal model]
+    vi: [các phương trình Weierstrass tối tiểu]
+  home: T4/03-torsion/05-tors-reduction
+  prerequisites: [weierstrass-equation, discriminant-weierstrass, admissible-change-of-variables]
+- id: mazur-torsion-theorem
+  term:
+    en: Mazur's torsion theorem
+    vi: định lý xoắn của Mazur
+  forms:
+    en: [Mazur's theorem, theorem of Mazur]
+  home: T4/03-torsion/06-tors-mazur
+  prerequisites: [torsion-point, nagell-lutz-theorem]

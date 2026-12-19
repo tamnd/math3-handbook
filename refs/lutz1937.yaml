@@ -1,0 +1,11 @@
+key: lutz1937
+type: article
+authors: [Élisabeth Lutz]
+title: "Sur l'équation y² = x³ − Ax − B dans les corps p-adiques"
+journal: Journal für die reine und angewandte Mathematik
+volume: 177
+year: 1937
+pages: 238-247
+doi: 10.1515/crll.1937.177.238
+open: false
+note: In French. Studies the points of an elliptic curve over the p-adic numbers by a filtration by the size of the coordinates, and proves that a point of finite order with rational coordinates on a curve with integer coefficients has integer coordinates, with the divisibility condition on y.
