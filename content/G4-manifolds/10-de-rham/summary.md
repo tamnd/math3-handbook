@@ -19,8 +19,7 @@ title: Summary
 | $H^k(M)$ | the $k$-th de Rham cohomology group of a manifold $M$ | @sec:drc-definition |
 | $[\omega]$ | the cohomology class of a closed form $\omega$ | @sec:drc-definition |
 | $F^*$ | the map induced on cohomology by a smooth map $F$ | @sec:drc-definition |
-| $K$ | the homotopy operator $\Omega^k(M \times \mathbb{R}) \to \Omega^{k-1}(M)$ | @sec:drc-homotopy |
 | $\delta$ | the connecting map of the Mayer-Vietoris sequence | @sec:drc-mayer-vietoris |
 | $b_k(M)$ | the $k$-th Betti number, $\dim H^k(M)$ | @sec:drc-spheres-tori |
 | $\chi(M)$ | the Euler characteristic $\sum_k (-1)^k b_k(M)$ | @sec:drc-spheres-tori |
-| $\deg F$ | the degree of a smooth map of compact oriented manifolds | @sec:drc-degree |
+| $\deg(F)$ | the degree of a smooth map of compact oriented manifolds | @sec:drc-degree |

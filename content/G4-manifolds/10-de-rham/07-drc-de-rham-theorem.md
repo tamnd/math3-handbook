@@ -34,7 +34,7 @@ For each manifold $M$ and each $k$, the de Rham map @eq:drc-de-rham-map is an is
 
 This is the **de Rham theorem**. We do not prove it [@lee2013, Chapter 18]. The idea is an induction on the number of open sets of a good cover. Both sides have a Mayer-Vietoris sequence, and $I$ commutes with the two sequences up to sign. Both sides are $\mathbb{R}$ in degree $0$ and $0$ above for $\mathbb{R}^n$, by @thm:drc-poincare-lemma on the left and by a cone construction on the right. The five lemma of homological algebra moves the isomorphism from $U$, $V$ and $U \cap V$ to $U \cup V$.
 
-The same induction with Mayer-Vietoris alone proves part of the theorem. If $M$ has a finite good cover, then each $H^k(M)$ has finite dimension, since @eq:drc-mayer-vietoris gives $\dim H^k(U \cup V) \le \dim H^k(U) + \dim H^k(V) + \dim H^{k-1}(U \cap V)$. So a compact manifold has finite Betti numbers. Singular homology is defined with continuous maps and is the same for homeomorphic spaces. So by @thm:drc-de-rham, the Betti numbers of compact manifolds are topological invariants: homeomorphic manifolds have the same Betti numbers, even with different smooth structures.
+The same induction with Mayer-Vietoris proves a part of the theorem. If $M$ has a finite good cover, then each $H^k(M)$ has finite dimension, since @eq:drc-mayer-vietoris gives $\dim H^k(U \cup V) \le \dim H^k(U) + \dim H^k(V) + \dim H^{k-1}(U \cap V)$. So a compact manifold has finite Betti numbers. Singular homology is defined with continuous maps and is the same for homeomorphic spaces. So by @thm:drc-de-rham, the Betti numbers of compact manifolds are topological invariants: homeomorphic manifolds have the same Betti numbers, even with different smooth structures.
 
 ## Poincaré duality
 

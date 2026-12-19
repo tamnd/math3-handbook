@@ -4213,6 +4213,9 @@ symbols:
     meaning: the product of the differences alpha_i - alpha_j with i < j of the roots of a polynomial, whose square is the discriminant up to a factor
     concept: polynomial-discriminant
     volume: A5
+    local:
+      - meaning: the connecting map of the Mayer-Vietoris sequence
+        scope: G4/10-de-rham
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -4942,6 +4945,14 @@ symbols:
   - latex: 'H^{.}(.)'
     meaning: the k-th de Rham cohomology group H^k(M) of a manifold M
     concept: de-rham-cohomology
+    volume: G4
+  - latex: '[\omega]'
+    meaning: the cohomology class of a closed form omega
+    concept: cohomology-class
+    volume: G4
+  - latex: 'F^*'
+    meaning: the map induced on cohomology by a smooth map F
+    concept: induced-map-cohomology
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
