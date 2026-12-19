@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:talg-symmetric
 1. Rank $4$: $x^3, x^2y, xy^2, y^3$. Rank $10$: $x^3, y^3, z^3$, the six such as $x^2y$, and $xyz$.
 2. $(x + y)^3 = x^3 + 3x^2y + 3xy^2 + y^3$. The $8$ words fall into classes of sizes $1, 3, 3, 1$.
-3. As in @ex:talg-sym-z2, $I = 0$ and $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
+3. As in @ex:talg-sym-z2, $\mathbb{Z}/3$ is cyclic, so each $x \otimes y - y \otimes x$ is $0$. The ideal $I$ that these generate is $0$, and $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
 :::
 
 ::: answer chk:talg-exterior
