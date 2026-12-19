@@ -22,7 +22,7 @@ R. E. Greenwood và A. M. Gleason tính các số Ramsey đầu tiên năm 1955,
 
 ## Đi tiếp từ đây
 
-D3 Chương 8 chứng minh định lý Turán, dạng tổng quát của @prop:ogr-triangle và @exr:ogr-k4-free, và tìm các đồ thị cực hạn. D3 Chương 9 nghiên cứu đồ thị có hướng và giải đấu, với các định lý của Rédei và Camion và các dãy điểm số của Landau. D3 Chương 6 tô màu các cạnh của mọi đồ thị, không chỉ đồ thị hai phía, và chứng minh định lý Vizing: $\Delta(G) + 1$ màu luôn đủ. D3 Chương 11 chứng minh định lý tình bạn bằng các giá trị riêng của ma trận kề.
+D3 Chương 8 chứng minh định lý Turán, dạng tổng quát của @prop:ogr-triangle và @exr:ogr-k4-free, và tìm các đồ thị cực hạn. D3 Chương 9 nghiên cứu đồ thị có hướng và giải đấu, với các định lý của Rédei và Camion và các dãy điểm số của Landau. D3 Chương 6 tô màu các cạnh của mọi đồ thị, không chỉ đồ thị hai phía, và chứng minh định lý Vizing: $\Delta(G) + 1$ màu luôn đủ. D3 Chương 11 chứng minh định lý tình bạn bằng các trị riêng của ma trận kề.
 
 Phép đếm của @prop:ogr-goodman mở đầu cho việc nghiên cứu xem một đồ thị lớn phải chứa bao nhiêu bản sao của một đồ thị nhỏ. D7, Tổ hợp cực trị, theo đuổi câu hỏi này đến các đại số cờ của A. Razborov. D4 Chương 1 dùng các giải đấu ngẫu nhiên để chỉ ra rằng một số giải đấu không có tập nhỏ người chơi nào lấn át những người khác, điều ngược lại với một vua. D17 nghiên cứu các số Ramsey, mà kỳ thi Olympic chỉ dùng những số nhỏ nhất.
 

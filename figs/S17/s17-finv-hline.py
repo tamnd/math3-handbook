@@ -13,7 +13,9 @@ assert (-2) ** 2 == 4 and 2 ** 2 == 4
 
 @figure("s17-finv-hline", size=(FULL, 2.8), panels=2, share=False, aspect="auto", alt="Left: the rising curve y = x cubed with three dotted horizontal lines; each line meets the curve at one point. Right: the parabola y = x squared and the dotted line y = 4, which meets it at the two points (-2, 4) and (2, 4).")
 def hline(a, b):
-    a.axes(-2.6, 2.6, -6.5, 6.5, xticks=[-2, -1, 1, 2], yticks=[-4, 4])
+    a.axes(-2.6, 2.6, -6.5, 6.5, xticks=[-2, -1, 1, 2], yticks=[-4, 4], xticklabels=["-2", "", "1", "2"], yticklabels=["", "4"])
+    a.label((-1, 0), "-1", pos="above", size="footnotesize", gap=2.6)
+    a.label((0, -4), "-4", pos="left", size="footnotesize", gap=2.6, halo=True)
     a.function(lambda x: x ** 3, -1.85, 1.85, color="ink")
     for c in (-4, 1, 5):
         a.segment((-2.5, c), (2.5, c), color="muted", dash="dotted")

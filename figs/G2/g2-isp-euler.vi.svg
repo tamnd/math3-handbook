@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.57pt" height="139.48pt" viewBox="0 0 204.57 139.48">
 <!-- figure g2-isp-euler from figs/G2/g2-isp-euler.py, function euler; fig:isp-euler -->
-<metadata id="m3-figure">{"name": "g2-isp-euler", "source": "figs/G2/g2-isp-euler.py", "function": "euler", "labels": ["fig:isp-euler"], "sha256": "4291884503a1ee91ecad11d9ee8aa716cb638072e940104fbaf3994e9c3c186d", "alt": "A vertical axis through the origin along the unit vector u, and a horizontal square patch of the plane perpendicular to u. In the plane a vector turns by the angle theta. Above the plane a dashed circle about the axis carries a point x along an arc to the point Ax."}</metadata>
+<metadata id="m3-figure">{"name": "g2-isp-euler", "source": "figs/G2/g2-isp-euler.py", "function": "euler", "labels": ["fig:isp-euler"], "sha256": "303f2102fa5ad7030567ab885cbbcf5b43b394a11f7dbe580e9d75aec83cd923", "alt": "A vertical axis through the origin along the unit vector u, and a horizontal square patch of the plane perpendicular to u. In the plane a vector turns by the angle theta. Above the plane a dashed circle about the axis carries a point x along an arc to the point Ax."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,6 +62,7 @@
 <path fill="#b45309" stroke-width="0.857" stroke="#b45309" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(-0.835, -0.543, -0.543, 0.835, 154.663, 47.176)"/>
 <path fill="#1f2328" d="M 142.11 67.18 C 142.11 66.25 141.36 65.49 140.42 65.49 C 139.49 65.49 138.73 66.25 138.73 67.18 C 138.73 68.11 139.49 68.87 140.42 68.87 C 141.36 68.87 142.11 68.11 142.11 67.18 Z M 142.11 67.18 "/>
 <path fill="#1f2328" d="M 152.11 44.41 C 152.11 43.48 151.35 42.73 150.42 42.73 C 149.49 42.73 148.73 43.48 148.73 44.41 C 148.73 45.35 149.49 46.1 150.42 46.1 C 151.35 46.1 152.11 45.35 152.11 44.41 Z M 152.11 44.41 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.7 57.65 L 92.37 57.65 C 91.82 57.65 91.38 58.1 91.38 58.64 L 91.38 63.62 C 91.38 64.17 91.82 64.62 92.37 64.62 L 98.7 64.62 C 99.25 64.62 99.7 64.17 99.7 63.62 L 99.7 58.64 C 99.7 58.1 99.25 57.65 98.7 57.65 Z M 98.7 57.65 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="92.866" y="63.037"/>
 </g>

@@ -34,6 +34,6 @@ def tikz() -> str:
         rf"\node[below left, lbl] at {f(O)} {{$O$}};",
         rf"\node[right, lbl] at {f(A)} {{$A$}};",
         rf"\node[above left, lbl] at {f(B)} {{$B$}};",
-        rf"\node[above right, lbl] at {f(M)} {{$M$}};",
+        rf"\node[right=7pt, lbl] at {f(M)} {{$M$}};",
         rf"\node[above right, lbl] at {f(C)} {{$C$}};",
     ])

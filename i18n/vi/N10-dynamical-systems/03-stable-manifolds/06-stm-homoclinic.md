@@ -92,7 +92,7 @@ for i := 1; i < 2*n; i++ {
 return s * h / 3
 ```
 
-Hàm dưới dấu tích phân giảm như $e^{-|t|}$ dọc theo vòng lặp, vì $q_0(t)$ dần tới điểm yên ngựa với tốc độ bằng các giá trị riêng của nó, nên $T_c = 40$ làm sai số cắt cụt không đáng kể. Với $n = 4000$, gói khớp với @eq:stm-duffing-melnikov tới $10^{-10}$ và tìm được các không điểm $t_0 = \arcsin s$ và $\pi - \arcsin s$, với $s = 0.6275$ khi $\gamma = 0.3$. Với con lắc bị cưỡng bức của @fig:stm-homoclinic, @exr:stm-pendulum-melnikov chỉ ra rằng $M$ có không điểm đơn với mọi lực khác không, nên đường phân lưu của nó luôn tách ra thành một mớ rối (@fig:stm-tangle).
+Hàm dưới dấu tích phân giảm như $e^{-|t|}$ dọc theo vòng lặp, vì $q_0(t)$ dần tới điểm yên ngựa với tốc độ bằng các trị riêng của nó, nên $T_c = 40$ làm sai số cắt cụt không đáng kể. Với $n = 4000$, gói khớp với @eq:stm-duffing-melnikov tới $10^{-10}$ và tìm được các không điểm $t_0 = \arcsin s$ và $\pi - \arcsin s$, với $s = 0.6275$ khi $\gamma = 0.3$. Với con lắc bị cưỡng bức của @fig:stm-homoclinic, @exr:stm-pendulum-melnikov chỉ ra rằng $M$ có không điểm đơn với mọi lực khác không, nên đường phân lưu của nó luôn tách ra thành một mớ rối (@fig:stm-tangle).
 
 ::: figure fig:stm-tangle {fig=n10-stm-tangle width=1.0}
 Mớ rối đồng luân của con lắc bị cưỡng bức của @fig:stm-homoclinic, trên một vòng $\theta_s - 2\pi \le \theta \le \theta_s$ của hình trụ. Các mảnh dài hơn của đa tạp không ổn định (màu nhấn) và đa tạp ổn định (màu xám) của điểm yên ngựa (các chấm), cho cả hai đường phân lưu. Mỗi đường phân lưu cho thấy hơn $40$ giao điểm. Mỗi giao điểm là một điểm đồng luân, và các thùy giữa các giao điểm liên tiếp bị kéo giãn và gấp lại khi chúng tiến tới điểm yên ngựa.

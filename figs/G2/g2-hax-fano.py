@@ -28,7 +28,7 @@ ALT = ("An equilateral triangle with its three medians, which meet at the centre
        "triangle, which passes through the midpoints of the sides. The corners are numbered 1, 2, 3, the midpoints "
        "4, 5, 6 and the centre 0. The six segments and the circle are the seven lines of the Fano plane.")
 
-POS = {0: "above right", 1: "below left", 2: "below right", 3: "above", 4: "above right", 5: "above left",
+POS = {0: 60, 1: "below left", 2: "below right", 3: "above", 4: "above right", 5: "above left",
        6: "below"}
 
 

@@ -21,7 +21,7 @@ Trên các không gian compact, các ánh xạ liên tục hành xử như trên
 Sau chương này, bạn có thể:
 
 - chứng minh rằng một ánh xạ giữa các không gian mêtric là liên tục, bằng hình cầu, bằng dãy, hoặc bằng nghịch ảnh của các tập mở;
-- xác định hai không gian mêtric có đồng phôi hay không trong các trường hợp đơn giản, và phân biệt các tính chất tô pô với các tính chất khác;
+- xác định hai không gian mêtric có đồng phôi hay không trong các trường hợp đơn giản, và phân biệt các tính chất tôpô với các tính chất khác;
 - chứng minh rằng một ánh xạ liên tục biến các tập compact thành các tập compact, và dùng điều này cho giá trị lớn nhất, giá trị nhỏ nhất và ánh xạ ngược;
 - chứng minh định lý Heine và Cantor trên một không gian mêtric compact, và xác định một ánh xạ có là Lipschitz hay liên tục Hölder hay không;
 - tính môđun liên tục của một hàm, bằng tay hoặc từ các mẫu;

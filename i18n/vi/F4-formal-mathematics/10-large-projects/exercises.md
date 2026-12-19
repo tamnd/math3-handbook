@@ -13,7 +13,7 @@ Trong bản thiết kế của định lý cơ bản của số học ở Mục 
 :::
 
 ::: exercise exr:blue-draw-short {level=1}
-Hãy viết một bản thiết kế cho định lý Euclid rằng có vô hạn số nguyên tố (@thm:infinitely-many-primes), với chứng minh của nó từ F1. Dùng nhiều nhất sáu nút. Vẽ đồ thị phụ thuộc của nó và đưa ra một thứ tự tô pô.
+Hãy viết một bản thiết kế cho định lý Euclid rằng có vô hạn số nguyên tố (@thm:infinitely-many-primes), với chứng minh của nó từ F1. Dùng nhiều nhất sáu nút. Vẽ đồ thị phụ thuộc của nó và đưa ra một thứ tự tôpô.
 :::
 
 ::: exercise exr:blue-colours {level=1}
@@ -29,7 +29,7 @@ Hãy viết ba nút của một bản thiết kế cho Chương 9 theo dạng La
 :::
 
 ::: exercise exr:blue-orders {level=2}
-Một bản thiết kế có năm nút $a, b, c, d, e$. Nút $b$ dùng $a$, nút $c$ dùng $a$, nút $d$ dùng $b$ và $c$, và $e$ không dùng nút nào. Nó có bao nhiêu thứ tự tô pô? Hãy liệt kê những thứ tự bắt đầu bằng $e$.
+Một bản thiết kế có năm nút $a, b, c, d, e$. Nút $b$ dùng $a$, nút $c$ dùng $a$, nút $d$ dùng $b$ và $c$, và $e$ không dùng nút nào. Nó có bao nhiêu thứ tự tôpô? Hãy liệt kê những thứ tự bắt đầu bằng $e$.
 :::
 
 ::: exercise exr:blue-workers-bound {level=2}

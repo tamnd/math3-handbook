@@ -48,5 +48,6 @@ def cross(c):
     c.label(PM[-1] + 0.5 * u, "m", pos="right", color="accent")
     c.point(O, "O", pos="above")
     for p, q, n in zip(PL, PM, "ABCD"):
-        c.point(p, n, pos="below")
+        # The ray from O goes on below the line; the label sits on the other side of it.
+        c.point(p, n, pos="below right" if p[0] < O[0] else "below left")
         c.point(q, n + "'", pos="below left", color="accent")

@@ -49,7 +49,7 @@ The pasting lemma. Left: two squares side by side, each a pullback, with the cor
 
 The lemma needs the right square to be a pullback. Let $C = E = F$ be one point, and let $B$ be two points, with $b$ and $y$ the only maps. Let $A = D$ be one point, with $x$ the identity and $a$ either map to $B$. The outer rectangle is a pullback, since $D \times_F C$ is one point. The left square is not, since $D \times_E B$ has two points.
 
-A first use of the lemma: a pullback of a monomorphism is a monomorphism.
+A first use of pullbacks: a pullback of a monomorphism is a monomorphism.
 
 ::: proposition prop:lim-mono-pullback (Pullbacks keep monomorphisms)
 Let $g \colon Y \to Z$ be a monomorphism, let $f \colon X \to Z$ be any morphism, and let $(P, p_1, p_2)$ be a pullback of $f$ and $g$. Then $p_1 \colon P \to X$ is a monomorphism.

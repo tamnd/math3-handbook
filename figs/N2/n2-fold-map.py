@@ -35,7 +35,9 @@ COL = {0.5: "ink", 1: "accent"}
 @figure("n2-fold-map", size=(FULL, 2.2), panels=2, share=False, alt=ALT)
 def fold_map(a, b):
     a.view(-1.5, 1.5, -1.1, 1.3)
-    a.axes(-1.5, 1.5, -1.1, 1.3, xticks=(-1, 1), yticks=(1,))
+    a.axes(-1.5, 1.5, -1.1, 1.3, xticks=(-1, 1), yticks=(1,), xticklabels=("", ""))
+    a.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)
+    a.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     a.segment((0, -1.0), (0, 1.2), color="muted", width=1.0, dash="dashed")
     for x in XS:
         a.segment((x, -1.0), (x, 1.2), color=COL[abs(x)], width=0.8)
@@ -43,7 +45,8 @@ def fold_map(a, b):
     a.label((0, -1.0), "x = 0", pos="below right", size="footnotesize")
     a.caption = "the plane"
     b.view(-0.4, 1.4, -1.1, 1.3)
-    b.axes(-0.4, 1.4, -1.1, 1.3, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,))
+    b.axes(-0.4, 1.4, -1.1, 1.3, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), xticklabels=("",))
+    b.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     b.segment((0, -1.0), (0, 1.2), color="muted", width=1.0, dash="dashed")
     for x in (0.5, 1):
         b.segment((x * x, -1.0), (x * x, 1.2), color=COL[x], width=0.8)

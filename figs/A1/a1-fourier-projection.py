@@ -43,8 +43,10 @@ ALT = ("A plane drawn in perspective, spanned by two directions labelled sin t a
 @figure("a1-fourier-projection", size=(WIDE, 2.5), view=VIEW, alt=ALT)
 def projection(c):
     c.polygon3(PATCH, k=0.88, edge="muted")
-    c.arrow3(O, (6.2, 0, 0), color="muted", label=r"\sin t", pos="below")
-    c.arrow3(O, (0, 2.8, 0), color="muted", label=r"\sin 3t", pos="left")
+    c.arrow3(O, (6.2, 0, 0), color="muted")
+    c.label((6.2, 0, 0), r"\sin t", pos="above", color="muted")
+    c.arrow3(O, (0, 2.8, 0), color="muted")
+    c.label((0, 2.8, 0), r"\sin 3t", pos="below right", color="muted")
     c.segment3((C1, 0, 0), PV, color="muted", width=0.5, dash="dashed")
     c.segment3((0, C2, 0), PV, color="muted", width=0.5, dash="dashed")
     c.arrow3(O, PV, color="accent", width=1.2, label=r"\mathbf{p}", pos="below right")

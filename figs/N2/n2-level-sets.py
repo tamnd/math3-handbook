@@ -51,4 +51,4 @@ def level_sets(c):
     c.label((math.sqrt(2), 0), "2", pos="above right", color="accent", size="small")
     c.label((0, 1), "-1", pos="below left", size="small")
     c.label((0, math.sqrt(2)), "-2", pos="above left", size="small")
-    c.label((W - 0.3, W - 0.3), "0", pos="left", color="muted", size="small")
+    c.label((W - 0.3, W - 0.3), "0", pos="left", color="muted", size="small", halo=True)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.08pt" height="170.05pt" viewBox="0 0 209.08 170.05">
 <!-- figure s23-coord-same-vector from figs/S23/s23-coord-same-vector.py; fig:coord-same-vector -->
-<metadata id="m3-figure">{"name": "s23-coord-same-vector", "source": "figs/S23/s23-coord-same-vector.py", "function": "", "labels": ["fig:coord-same-vector"], "sha256": "4b4f14e03ea62f53d6d6de36cc7215a6ab1139dbbde58f111836d6fe04c8671a"}</metadata>
+<metadata id="m3-figure">{"name": "s23-coord-same-vector", "source": "figs/S23/s23-coord-same-vector.py", "function": "", "labels": ["fig:coord-same-vector"], "sha256": "8319e86872b55f51e1def7ee97506c0bff257825cea93616d39d5e492595cc89"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,13 +67,13 @@
 </g>
 <path fill="#1f2328" d="M 112.41 58.4 C 112.41 57.52 111.71 56.81 110.83 56.81 C 109.95 56.81 109.25 57.52 109.25 58.4 C 109.25 59.27 109.95 59.98 110.83 59.98 C 111.71 59.98 112.41 59.27 112.41 58.4 Z M 112.41 58.4 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="88.75" y="54.574"/>
-<use xlink:href="#glyph-0-5" x="92.277" y="54.574"/>
-<use xlink:href="#glyph-0-4" x="96.884" y="54.574"/>
+<use xlink:href="#glyph-0-2" x="100.781" y="69.593"/>
+<use xlink:href="#glyph-0-5" x="104.308" y="69.593"/>
+<use xlink:href="#glyph-0-4" x="108.915" y="69.593"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="100.708" y="54.574"/>
-<use xlink:href="#glyph-0-6" x="105.315" y="54.574"/>
+<use xlink:href="#glyph-0-7" x="112.739" y="69.593"/>
+<use xlink:href="#glyph-0-6" x="117.346" y="69.593"/>
 </g>
 <path fill="#1f2328" d="M 171.61 38.66 C 171.61 37.79 170.9 37.08 170.03 37.08 C 169.15 37.08 168.44 37.79 168.44 38.66 C 168.44 39.54 169.15 40.25 170.03 40.25 C 170.9 40.25 171.61 39.54 171.61 38.66 Z M 171.61 38.66 "/>
 <g fill="#1f2328">

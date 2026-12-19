@@ -1,4 +1,4 @@
-title: "Hỗn loạn, entropy tô pô và số mũ Lyapunov"
+title: "Hỗn loạn, entropy tôpô và số mũ Lyapunov"
 budget: 28
 concepts: [devaney-chaos, separated-set, spanning-set, topological-entropy, lap-number, lyapunov-exponent, attracting-set, strange-attractor, lorenz-system, pseudo-orbit, shadowing, box-counting-dimension]
 figures: [n10-chao-opening, n10-chao-sensitive, n10-chao-separated, n10-chao-laps, n10-chao-entropy-logistic, n10-chao-lyapunov-logistic, n10-chao-lorenz-map, n10-chao-henon-zoom, n10-chao-shadowing, n10-chao-box-counting]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="160.03pt" viewBox="0 0 374.29 160.03">
 <!-- figure n2-pullback from figs/N2/n2-pullback.py, function pullback; fig:df-pullback -->
-<metadata id="m3-figure">{"name": "n2-pullback", "source": "figs/N2/n2-pullback.py", "function": "pullback", "labels": ["fig:df-pullback"], "sha256": "aabdd53c2734fe13e1ecf63f923085159e485df539e0665cb8ce67cf0dfcd03d", "alt": "Left: the r, theta plane with a rectangular grid. At the point (1.5, 0.6) two arrows e1 and e2 point right and up, and the grid cell to the upper right of the point is shaded. Right: the x, y plane with circles and rays, the image of the grid. The shaded cell has become a piece of a ring. At the image point two arrows point along the ray outward and along the circle counterclockwise, the second one 1.5 times as long, and dashed lines complete their parallelogram."}</metadata>
+<metadata id="m3-figure">{"name": "n2-pullback", "source": "figs/N2/n2-pullback.py", "function": "pullback", "labels": ["fig:df-pullback"], "sha256": "785f74dd7ab2b6fa134d600e05ccc0f8e3847ecd95b4892f754e1bb7e3424b2b", "alt": "Left: the r, theta plane with a rectangular grid. At the point (1.5, 0.6) two arrows e1 and e2 point right and up, and the grid cell to the upper right of the point is shaded. Right: the x, y plane with circles and rays, the image of the grid. The shaded cell has become a piece of a ring. At the image point two arrows point along the ray outward and along the circle counterclockwise, the second one 1.5 times as long, and dashed lines complete their parallelogram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,17 +245,18 @@
 <g fill="#962c6a">
 <use xlink:href="#glyph-3-0" x="345.553" y="70.088"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 265.37 25.16 L 243.41 25.16 C 242.86 25.16 242.42 25.6 242.42 26.15 L 242.42 34.85 C 242.42 35.4 242.86 35.84 243.41 35.84 L 265.37 35.84 C 265.92 35.84 266.36 35.4 266.36 34.85 L 266.36 26.15 C 266.36 25.6 265.92 25.16 265.37 25.16 Z M 265.37 25.16 "/>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-7" x="229.564" y="40.209"/>
+<use xlink:href="#glyph-0-7" x="243.903" y="32.472"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-1" x="235.963" y="40.209"/>
+<use xlink:href="#glyph-2-1" x="250.302" y="32.472"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-0" x="242.914" y="40.209"/>
+<use xlink:href="#glyph-2-0" x="257.254" y="32.472"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-3-1" x="247.279" y="42.081"/>
+<use xlink:href="#glyph-3-1" x="261.618" y="34.344"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="249.412" y="151.701"/>

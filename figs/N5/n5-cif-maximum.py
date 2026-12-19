@@ -89,5 +89,6 @@ def maximum(c):
         for sy in (-1, 1):
             c.point((sx * H, sy * H), color="ink", r=2.2)
     for x, y, s in ((0, 0, "1"), (0, math.sqrt(0.5), "1.5"), (0, 1, "2"), (0, math.sqrt(2), "3"), (1, 0.27, "0.5")):
-        c.label((x, y), s, pos="above", size="scriptsize", gap=1.2)
+        # The label 3 sits just under the top side of the square, so it gets a halo.
+        c.label((x, y), s, pos="above", size="scriptsize", gap=1.2, halo=s == "3")
     c.label((H, H), "|f| = 4.61", pos="above left", size="scriptsize")

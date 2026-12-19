@@ -117,6 +117,6 @@ def tikz() -> str:
     for k, (s, e) in enumerate(zip(STARTS, ends)):
         out.append(vec(s, e, "accent" if k == 0 else "ink"))
     out += [dot((3, 1), "accent"), lab((3, 1), r"$(3, 1)$", "below right", "accent"),
-            dot((1, 2)), lab((1, 2), r"$(1, 2)$", "above left"), dot((4, 3)), lab((4, 3), r"$(4, 3)$", "above"),
+            dot((1, 2)), lab((1, 2), r"$(1, 2)$", "below=2pt"), dot((4, 3)), lab((4, 3), r"$(4, 3)$", "above"),
             lab((0, 0), r"$O$", "below left")]
     return "\n".join(out)

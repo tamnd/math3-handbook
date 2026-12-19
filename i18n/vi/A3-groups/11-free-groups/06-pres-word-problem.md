@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một phép trình bày mô tả một nhóm bằng hữu hạn ký hiệu. Khi đó bạn có tính toán được trong nhóm không? Câu hỏi đầu tiên là một từ cho trước có bằng $e$ hay không. Dehn đặt ra câu hỏi này vào năm 1911, cùng với hai câu hỏi liên quan, cho các nhóm xuất hiện trong tô pô [@dehn1911].
+Một phép trình bày mô tả một nhóm bằng hữu hạn ký hiệu. Khi đó bạn có tính toán được trong nhóm không? Câu hỏi đầu tiên là một từ cho trước có bằng $e$ hay không. Dehn đặt ra câu hỏi này vào năm 1911, cùng với hai câu hỏi liên quan, cho các nhóm xuất hiện trong tôpô [@dehn1911].
 
 ::: definition def:pres-word-problem
 Cho $G = \langle S \mid R \rangle$ với $S$ và $R$ hữu hạn. *Bài toán từ* cho phép trình bày đòi hỏi một thuật toán nhận vào một từ $w$ trong $S$ và quyết định $w = e$ trong $G$ hay không, tức là $w \in \langle\langle R \rangle\rangle$ hay không.

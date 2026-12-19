@@ -40,8 +40,9 @@ def projection(c):
     c.segment((0, -1), (X[0], X[2]), color="ink", width=0.7)
     c.point((0, -1), "(0, 0, -1)", pos="right")
     c.point((X[0], X[2]), "x", pos="right")
-    c.point((SX.real, 0), r"\sigma(x)", pos="below right")
+    c.point((SX.real, 0))
+    c.label((SX.real, 0), r"\sigma(x)", pos="below right", halo=True)  # a dashed line runs under the label
     c.point((-1, 0), "-1", pos="below left")
     c.point((1, 0), "1", pos="below right")
     c.label((E + 0.2, 0), "x_3 = 0", pos="above left", size="footnotesize")
-    c.label((-1.6, math.cosh(math.asinh(1.6))), r"\mathbf{H}^2", pos="left")
+    c.label((-1.6, math.cosh(math.asinh(1.6))), r"\mathbf{H}^2", pos="above right")

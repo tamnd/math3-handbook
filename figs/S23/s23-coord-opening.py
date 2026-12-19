@@ -117,7 +117,7 @@ def tikz() -> str:
     assert sub(R, P0) == (6, 1)
     out = [STYLE, grid(0, -0, 8, 5)]
     out += [vec(P0, Q), vec(Q, R), vec(P0, R, "accent"),
-            side(P0, Q, r"$(4, 3)$", s=1, d=0.45), side(Q, R, r"$(2, -2)$", s=-1, d=0.55),
+            side(P0, Q, r"$(4, 3)$", s=1, d=0.55), side(Q, R, r"$(2, -2)$", s=1, d=0.6),
             side(P0, R, r"$(6, 1)$", s=-1, d=0.4, col="accent"),
             dot(P0), dot(Q), dot(R),
             lab(P0, r"$P$", "left"), lab(Q, r"$Q$", "above"), lab(R, r"$R$", "right")]

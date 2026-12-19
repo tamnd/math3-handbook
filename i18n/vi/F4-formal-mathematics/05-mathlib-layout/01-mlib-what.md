@@ -52,7 +52,7 @@ Số dòng Lean trong mathlib3 và trong Mathlib 4, kể cả chú thích, từ 
 
 Một thư viện có thể là một lõi nhỏ với nhiều dự án riêng rẽ ở phía trên. Mathlib đi theo hướng kia. Các tác giả của bài báo đầu tiên về Mathlib viết rằng, thay vì xây dựng dự án của mình trên một thư viện lõi chung, các nhà toán học đã “integrated their projects with each other and with mathlib itself” (tích hợp các dự án của họ với nhau và với chính mathlib) [@mathlib2020]. Một kết quả mới về nhóm đi vào thư mục về nhóm, không vào một gói riêng.
 
-Một thư viện duy nhất có một cái giá và một lợi ích. Cái giá: mỗi thay đổi phải giữ cho cả 8712 tệp đúng, và một thay đổi ở một tệp cơ bản khiến Lean phải kiểm tra lại hàng nghìn tệp (Mục 5.3). Lợi ích: mỗi bổ đề nằm ở một chỗ với một tên, và một chứng minh trong đại số tuyến tính có thể dùng một bổ đề của tô pô mà không cần cầu nối giữa hai thư viện. Mục 5.6 trở lại với quy tắc này.
+Một thư viện duy nhất có một cái giá và một lợi ích. Cái giá: mỗi thay đổi phải giữ cho cả 8712 tệp đúng, và một thay đổi ở một tệp cơ bản khiến Lean phải kiểm tra lại hàng nghìn tệp (Mục 5.3). Lợi ích: mỗi bổ đề nằm ở một chỗ với một tên, và một chứng minh trong đại số tuyến tính có thể dùng một bổ đề của tôpô mà không cần cầu nối giữa hai thư viện. Mục 5.6 trở lại với quy tắc này.
 
 ## Một thay đổi đi vào như thế nào
 

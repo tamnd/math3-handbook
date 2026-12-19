@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="183.04pt" viewBox="0 0 301.87 183.04">
 <!-- figure s17-rrt-no-integer from figs/S17/s17-rrt-no-integer.py, function noint; fig:rrt-no-integer -->
-<metadata id="m3-figure">{"name": "s17-rrt-no-integer", "source": "figs/S17/s17-rrt-no-integer.py", "function": "noint", "labels": ["fig:rrt-no-integer"], "sha256": "2eadeb85333433504d87ca8dbf3d85a6f22360e3a91ad39986eaed4caf68dc03", "alt": "The parabola y equals x squared minus 2. The points over minus 2, minus 1, 1 and 2 are marked, at the heights 2, minus 1, minus 1 and 2. The parabola crosses the x-axis between 1 and 2 and between minus 2 and minus 1, at plus and minus the square root of 2."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rrt-no-integer", "source": "figs/S17/s17-rrt-no-integer.py", "function": "noint", "labels": ["fig:rrt-no-integer"], "sha256": "07cc2d834070ca64bb25bc5f07ba03c0ea6c98382881e74c751b8a90e5bf8182", "alt": "The parabola y equals x squared minus 2. The points over minus 2, minus 1, 1 and 2 are marked, at the heights 2, minus 1, minus 1 and 2. The parabola crosses the x-axis between 1 and 2 and between minus 2 and minus 1, at plus and minus the square root of 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,18 +90,7 @@
 <use xlink:href="#glyph-1-1" x="35.656" y="126.118"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="83.842" y="126.102"/>
-<use xlink:href="#glyph-1-2" x="88.98" y="126.102"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="193.003" y="126.102"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="246.299" y="126.118"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="128.447" y="167.773"/>
-<use xlink:href="#glyph-1-1" x="133.585" y="167.773"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="128.447" y="143.599"/>
@@ -121,6 +110,19 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="134.346" y="125.356"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 93.16 119.79 L 83.35 119.79 C 82.8 119.79 82.36 120.24 82.36 120.79 L 82.36 126.61 C 82.36 127.16 82.8 127.61 83.35 127.61 L 93.16 127.61 C 93.71 127.61 94.15 127.16 94.15 126.61 L 94.15 120.79 C 94.15 120.24 93.71 119.79 93.16 119.79 Z M 93.16 119.79 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="83.842" y="126.102"/>
+<use xlink:href="#glyph-1-2" x="88.98" y="126.102"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 197.19 119.79 L 192.51 119.79 C 191.96 119.79 191.52 120.24 191.52 120.79 L 191.52 126.61 C 191.52 127.16 191.96 127.61 192.51 127.61 L 197.19 127.61 C 197.73 127.61 198.18 127.16 198.18 126.61 L 198.18 120.79 C 198.18 120.24 197.73 119.79 197.19 119.79 Z M 197.19 119.79 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="193.003" y="126.102"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="129.208" y="173.689"/>
+<use xlink:href="#glyph-1-1" x="134.346" y="173.689"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="205.191" y="113.636"/>

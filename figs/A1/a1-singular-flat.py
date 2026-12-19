@@ -54,10 +54,10 @@ def singular(a, b):
     E = np.eye(3)
     a.polygon3([O, E[0], E[0] + E[1], E[1]], k=0.85, opacity=0.85, edge=None)
     box(a, E[0], E[1], E[2], VIEW)
-    for k, name, where in [(0, "e_1", "below"), (1, "e_2", "right"), (2, "e_3", "left")]:
+    for k, name, where in [(0, "e_1", "below"), (1, "e_2", "above right"), (2, "e_3", "left")]:
         a.arrow3(O, E[k], label=rf"\mathbf{{{name[0]}}}_{name[2]}", pos=where)
     b.polygon3(HEX, k=0.8, opacity=0.85, edge="accent", width=0.8)
-    for k, where in [(0, "below"), (1, "right"), (2, "left")]:
+    for k, where in [(0, "below"), (1, "right"), (2, "above left")]:
         b.arrow3(O, A[:, k], label=rf"A\mathbf{{e}}_{k + 1}", pos=where)
     a.caption = "the unit cube, volume 1"
     b.caption = "its image, a flat hexagon"

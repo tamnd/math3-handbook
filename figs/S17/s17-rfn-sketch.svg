@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="205.5pt" viewBox="0 0 377.81 205.5">
 <!-- figure s17-rfn-sketch from figs/S17/s17-rfn-sketch.py, function sketch; fig:rfn-sketch -->
-<metadata id="m3-figure">{"name": "s17-rfn-sketch", "source": "figs/S17/s17-rfn-sketch.py", "function": "sketch", "labels": ["fig:rfn-sketch"], "sha256": "9b8ffbd3e5215d4541e17e8c1ab1f2ee38f49b78f5a5fd5decb421de67ae06ee", "alt": "Left: a graph with the dotted vertical asymptotes x = -2 and x = 2. The left branch is below the x-axis, the middle branch falls from the top to the bottom and crosses the x-axis at 1, and the right branch is above the axis. Right: a graph with the dotted lines x = -1, x = 1 and y = 1. The outer branches lie above y = 1, and the middle branch hangs below the axis with its top at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rfn-sketch", "source": "figs/S17/s17-rfn-sketch.py", "function": "sketch", "labels": ["fig:rfn-sketch"], "sha256": "16f91c2ac6fe30a80e057db572b079ee20663663ff6b1a041cefac85b0425001", "alt": "Left: a graph with the dotted vertical asymptotes x = -2 and x = 2. The left branch is below the x-axis, the middle branch falls from the top to the bottom and crosses the x-axis at 1, and the right branch is above the axis. Right: a graph with the dotted lines x = -1, x = 1 and y = 1. The outer branches lie above y = 1, and the middle branch hangs below the axis with its top at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,10 +38,10 @@
 <path d="M 0.48 -3.72 C 0.48 -3.56 0.64 -3.41 0.8 -3.41 C 0.94 -3.41 1.17 -3.56 1.17 -3.73 C 1.17 -3.8 1.16 -3.84 1.14 -3.89 C 1.12 -3.95 1.08 -4.03 1.08 -4.09 C 1.08 -4.28 1.28 -4.58 1.88 -4.58 C 2.16 -4.58 2.56 -4.38 2.56 -3.61 C 2.56 -3.11 2.38 -2.69 1.91 -2.22 L 1.31 -1.62 C 0.55 -0.83 0.41 -0.45 0.41 0.02 C 0.41 0.02 0.81 0 1.08 0 L 2.47 0 C 2.72 0 3.08 0.02 3.08 0.02 C 3.19 -0.41 3.27 -1 3.28 -1.23 C 3.23 -1.28 3.12 -1.3 3.05 -1.28 C 2.91 -0.72 2.78 -0.52 2.48 -0.52 L 1.08 -0.52 C 1.08 -0.91 1.62 -1.44 1.66 -1.48 L 2.47 -2.25 C 2.92 -2.69 3.27 -3.03 3.27 -3.64 C 3.27 -4.5 2.56 -4.84 1.92 -4.84 C 1.03 -4.84 0.48 -4.2 0.48 -3.72 Z M 0.48 -3.72 "/>
 </g>
 <g id="glyph-1-2">
-<path d="M 2.3 -0.97 L 2.3 -3.73 C 2.3 -4.2 2.3 -4.69 2.31 -4.8 C 2.31 -4.83 2.3 -4.83 2.27 -4.83 C 1.83 -4.56 1.41 -4.36 0.7 -4.05 C 0.72 -3.95 0.75 -3.88 0.83 -3.83 C 1.19 -3.98 1.38 -4.03 1.52 -4.03 C 1.66 -4.03 1.67 -3.83 1.67 -3.56 L 1.67 -0.97 C 1.67 -0.31 1.47 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2.02 0 C 2.39 0 2.58 0.02 2.98 0.02 C 3.03 -0.03 3.03 -0.2 2.98 -0.25 C 2.42 -0.27 2.3 -0.31 2.3 -0.97 Z M 2.3 -0.97 "/>
+<path d="M 1.81 0.08 C 2.42 0.08 3.36 -0.55 3.36 -2.41 C 3.36 -3.2 3.17 -3.88 2.81 -4.33 C 2.61 -4.61 2.28 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.34 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.58 C 1.98 -4.58 2.11 -4.53 2.2 -4.44 C 2.45 -4.23 2.67 -3.62 2.67 -2.56 C 2.67 -1.83 2.64 -1.33 2.53 -0.92 C 2.36 -0.27 1.97 -0.2 1.83 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.58 1.84 -4.58 Z M 1.84 -4.58 "/>
 </g>
 <g id="glyph-1-3">
-<path d="M 1.81 0.08 C 2.42 0.08 3.36 -0.55 3.36 -2.41 C 3.36 -3.2 3.17 -3.88 2.81 -4.33 C 2.61 -4.61 2.28 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.34 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.58 C 1.98 -4.58 2.11 -4.53 2.2 -4.44 C 2.45 -4.23 2.67 -3.62 2.67 -2.56 C 2.67 -1.83 2.64 -1.33 2.53 -0.92 C 2.36 -0.27 1.97 -0.2 1.83 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.58 1.84 -4.58 Z M 1.84 -4.58 "/>
+<path d="M 2.3 -0.97 L 2.3 -3.73 C 2.3 -4.2 2.3 -4.69 2.31 -4.8 C 2.31 -4.83 2.3 -4.83 2.27 -4.83 C 1.83 -4.56 1.41 -4.36 0.7 -4.05 C 0.72 -3.95 0.75 -3.88 0.83 -3.83 C 1.19 -3.98 1.38 -4.03 1.52 -4.03 C 1.66 -4.03 1.67 -3.83 1.67 -3.56 L 1.67 -0.97 C 1.67 -0.31 1.47 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2.02 0 C 2.39 0 2.58 0.02 2.98 0.02 C 3.03 -0.03 3.03 -0.2 2.98 -0.25 C 2.42 -0.27 2.3 -0.31 2.3 -0.97 Z M 2.3 -0.97 "/>
 </g>
 <g id="glyph-1-4">
 <path d="M 1.7 -4.58 C 2.05 -4.58 2.38 -4.36 2.38 -3.86 C 2.38 -3.45 1.91 -2.84 1.12 -2.73 L 1.16 -2.48 C 1.3 -2.5 1.44 -2.5 1.55 -2.5 C 2 -2.5 2.58 -2.38 2.58 -1.47 C 2.58 -0.41 1.88 -0.2 1.59 -0.2 C 1.19 -0.2 1.12 -0.38 1.03 -0.53 C 0.95 -0.64 0.84 -0.73 0.69 -0.73 C 0.52 -0.73 0.34 -0.58 0.34 -0.45 C 0.34 -0.14 1.02 0.08 1.5 0.08 C 2.44 0.08 3.28 -0.53 3.28 -1.58 C 3.28 -2.45 2.62 -2.77 2.16 -2.84 L 2.16 -2.86 C 2.81 -3.17 2.98 -3.48 2.98 -3.91 C 2.98 -4.16 2.94 -4.34 2.75 -4.55 C 2.56 -4.72 2.3 -4.84 1.88 -4.84 C 0.7 -4.84 0.38 -4.09 0.38 -3.83 C 0.38 -3.72 0.45 -3.56 0.64 -3.56 C 0.92 -3.56 0.95 -3.81 0.95 -3.97 C 0.95 -4.48 1.5 -4.58 1.7 -4.58 Z M 1.7 -4.58 "/>
@@ -95,16 +95,6 @@
 <use xlink:href="#glyph-0-1" x="79.339" y="9.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="49.113" y="107.609"/>
-<use xlink:href="#glyph-1-1" x="54.265" y="107.609"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="102.278" y="107.593"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="119.16" y="107.609"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="74.161" y="158.374"/>
 <use xlink:href="#glyph-1-1" x="79.313" y="158.374"/>
 </g>
@@ -112,7 +102,17 @@
 <use xlink:href="#glyph-1-1" x="79.313" y="43.452"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="80.077" y="106.874"/>
+<use xlink:href="#glyph-1-2" x="80.077" y="106.874"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="57.065" y="106.874"/>
+<use xlink:href="#glyph-1-1" x="62.217" y="106.874"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="96.93" y="106.858"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="124.508" y="106.874"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="47.52" y="197.611"/>
@@ -179,13 +179,6 @@
 <use xlink:href="#glyph-0-1" x="276.154" y="9.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="258.766" y="106.547"/>
-<use xlink:href="#glyph-1-2" x="263.918" y="106.547"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="303.137" y="106.547"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="344.96" y="106.563"/>
 </g>
 <g fill="#1f2328">
@@ -193,13 +186,21 @@
 <use xlink:href="#glyph-1-1" x="276.128" y="135.412"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="276.128" y="82.044"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="276.128" y="46.446"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="276.891" y="105.799"/>
+<use xlink:href="#glyph-1-2" x="276.891" y="105.799"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="250.813" y="105.783"/>
+<use xlink:href="#glyph-1-3" x="255.965" y="105.783"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="308.513" y="105.783"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 280.32 75.72 L 275.63 75.72 C 275.08 75.72 274.64 76.16 274.64 76.71 L 274.64 82.56 C 274.64 83.11 275.08 83.55 275.63 83.55 L 280.32 83.55 C 280.87 83.55 281.32 83.11 281.32 82.56 L 281.32 76.71 C 281.32 76.16 280.87 75.72 280.32 75.72 Z M 280.32 75.72 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="276.128" y="82.044"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="253.317" y="197.611"/>

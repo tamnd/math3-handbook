@@ -61,4 +61,4 @@ def labels(c):
         c.label(m, str(k), pos="center", size="footnotesize", halo=True)
     for v, p in POS.items():
         c.point(p, r=2.4)
-    c.label((POS[0][0] - 0.2, POS[0][1] - 0.15), "v_0", pos="center")
+    c.label(POS[0], "v_0", pos="below left", gap=3.5)

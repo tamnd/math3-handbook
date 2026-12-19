@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.08pt" height="102.43pt" viewBox="0 0 157.08 102.43">
 <!-- figure s23-fta-product from figs/S23/s23-fta-product.py; fig:fta-product -->
-<metadata id="m3-figure">{"name": "s23-fta-product", "source": "figs/S23/s23-fta-product.py", "function": "", "labels": ["fig:fta-product"], "sha256": "7aa4a7e1e576acb41b60966035b1a85b1d5efb506649a41ae66145c6f049ca64"}</metadata>
+<metadata id="m3-figure">{"name": "s23-fta-product", "source": "figs/S23/s23-fta-product.py", "function": "", "labels": ["fig:fta-product"], "sha256": "31e4e5677462ce99df6f435cdf751abd84c9892624e27be93e8766de4851cb94"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,10 +70,10 @@
 <use xlink:href="#glyph-2-0" x="11.884" y="70.083"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="91.912" y="44.246"/>
+<use xlink:href="#glyph-1-0" x="97.974" y="46.227"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="95.894" y="46.326"/>
+<use xlink:href="#glyph-2-1" x="101.955" y="48.307"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="104.035" y="91.76"/>
@@ -104,10 +104,10 @@
 <use xlink:href="#glyph-2-0" x="67.195" y="37.79"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="112.161" y="35.231"/>
+<use xlink:href="#glyph-1-5" x="91.447" y="36.922"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="116.4" y="37.311"/>
+<use xlink:href="#glyph-2-1" x="95.687" y="39.002"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="112.584" y="54.758"/>

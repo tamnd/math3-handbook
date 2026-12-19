@@ -20,7 +20,7 @@ Một bản thiết kế là một bài báo có các chứng minh được cắ
 **Đồ thị phụ thuộc** của một bản thiết kế là đồ thị có hướng có các đỉnh là các nút, với một cung từ $u$ tới $v$ khi phát biểu hoặc chứng minh của $v$ dùng $u$. Một bản thiết kế chỉ hợp lệ khi đồ thị phụ thuộc của nó không có chu trình có hướng.
 :::
 
-Một chu trình có nghĩa là một nút nào đó được dùng, qua một chuỗi các nút khác, trong chính chứng minh của nó. Nhắc lại từ D3 (@def:dig-topological-order) rằng một đồ thị có hướng không có chu trình thì có một thứ tự tô pô, một thứ tự các đỉnh trong đó mọi cung đều đi về phía trước. Ở đây, một thứ tự như vậy liệt kê mỗi nút sau mọi nút mà nó dùng. Một người có thể làm cả dự án theo thứ tự này, và các tệp của dự án có thể theo nó.
+Một chu trình có nghĩa là một nút nào đó được dùng, qua một chuỗi các nút khác, trong chính chứng minh của nó. Nhắc lại từ D3 (@def:dig-topological-order) rằng một đồ thị có hướng không có chu trình thì có một thứ tự tôpô, một thứ tự các đỉnh trong đó mọi cung đều đi về phía trước. Ở đây, một thứ tự như vậy liệt kê mỗi nút sau mọi nút mà nó dùng. Một người có thể làm cả dự án theo thứ tự này, và các tệp của dự án có thể theo nó.
 
 ## Các trạng thái của một nút
 
@@ -61,7 +61,7 @@ Vậy một dự án có một bản thiết kế hợp lệ không bao giờ b�
 
 ::: algorithm alg:blue-frontier (Lập kế hoạch công việc trên một bản thiết kế)
 1. cho một đồ thị phụ thuộc $G$ và một số $k$ người làm
-2. tìm một thứ tự tô pô của $G$; nếu không có, báo một chu trình và dừng
+2. tìm một thứ tự tôpô của $G$; nếu không có, báo một chu trình và dừng
 3. với mỗi nút $v$, gọi $h(v)$ là số nút trên đường đi dài nhất bắt đầu tại $v$
 4. cho $D$ là tập rỗng
 5. khi $D$ chưa phải toàn bộ $G$

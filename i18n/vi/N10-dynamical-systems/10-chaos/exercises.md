@@ -36,7 +36,7 @@ Những điều kiện nào trong ba điều kiện của @def:chao-devaney th�
 Cho $D$ là ánh xạ nhân đôi trên đường tròn.
 
 1. Chứng minh rằng $D^n$ biến mỗi cung $[j 2^{-n}, (j + 1) 2^{-n}]$ lên đường tròn.
-2. Suy ra rằng $D$ bắc cầu tô pô, và cùng với @prop:orb-doubling-periodic rằng $D$ hỗn loạn theo nghĩa Devaney.
+2. Suy ra rằng $D$ bắc cầu tôpô, và cùng với @prop:orb-doubling-periodic rằng $D$ hỗn loạn theo nghĩa Devaney.
 3. Tìm một $\delta$ dùng được trong định nghĩa của sự phụ thuộc nhạy cảm cho $D$.
 :::
 

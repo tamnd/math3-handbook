@@ -35,7 +35,10 @@ def eigenbasis(a, b):
         c.line((0, 0), V2, color="accent", width=style.CTRL)
         cell(c, p, q)
     a.arrow((0, 0), H1, color="accent", width=style.CURVE, label=r"\tfrac12\mathbf{v}_1", pos="above left")
-    a.arrow((0, 0), H2, color="accent", width=style.CURVE, label=r"\tfrac12\mathbf{v}_2", pos="left")
+    a.arrow((0, 0), H2, color="accent", width=style.CURVE, label=r"\tfrac12\mathbf{v}_2", pos="below left")
+    for it in a.items:  # the small labels in (a) sit on the y axis and the grid
+        if it["kind"] == "label":
+            it["halo"] = True
     b.arrow((0, 0), G1, color="accent", width=style.CURVE, label=r"\tfrac52\mathbf{v}_1", pos="above left")
     b.arrow((0, 0), G2, color="accent", width=style.CURVE, label=r"\mathbf{v}_2", pos="left")
     a.caption = "eigenvector coordinates"

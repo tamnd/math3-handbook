@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.92pt" height="169.33pt" viewBox="0 0 166.92 169.33">
 <!-- figure n5-cint-homotopy from figs/N5/n5-cint-homotopy.py, function homotopy; fig:cint-homotopy -->
-<metadata id="m3-figure">{"name": "n5-cint-homotopy", "source": "figs/N5/n5-cint-homotopy.py", "function": "homotopy", "labels": ["fig:cint-homotopy"], "sha256": "b0c448d58d26091d2fb924f8a1930843d52de382d1b0bd1c55e4a392dbfa88f7", "alt": "A closed curve with three rounded lobes around the origin, reaching out to radius 1.4 and in to radius 0.6, and a circle of radius 0.6 inside it. Three intermediate curves, with smaller and smaller lobes, lie between the two. Twelve thin segments run from points of the outer curve straight to the matching points of the circle. The origin is marked and no curve passes through it."}</metadata>
+<metadata id="m3-figure">{"name": "n5-cint-homotopy", "source": "figs/N5/n5-cint-homotopy.py", "function": "homotopy", "labels": ["fig:cint-homotopy"], "sha256": "cb1cbe6ccba22ae75e3dafabde2260409a9b4883ad0ae44a2257c74f4bc29cca", "alt": "A closed curve with three rounded lobes around the origin, reaching out to radius 1.4 and in to radius 0.6, and a circle of radius 0.6 inside it. Three intermediate curves, with smaller and smaller lobes, lie between the two. Twelve thin segments run from points of the outer curve straight to the matching points of the circle. The origin is marked and no curve passes through it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,9 +74,9 @@
 <use xlink:href="#glyph-1-0" x="159.812" y="87.116"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="24.216" y="53.065"/>
+<use xlink:href="#glyph-2-0" x="36.886" y="64.891"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="27.17" y="54.732"/>
+<use xlink:href="#glyph-1-1" x="39.839" y="66.558"/>
 </g>
 </svg>

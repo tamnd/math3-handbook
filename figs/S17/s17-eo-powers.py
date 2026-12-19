@@ -16,7 +16,8 @@ def powers(a, b):
     a.label((1.22, 2.2), "x^4", pos="left", size="footnotesize", color="accent")
     a.point((1, 1), color="ink")
     a.caption = "even powers"
-    b.axes(-1.6, 1.6, -2.6, 2.6, xticks=[-1, 1], yticks=[-2, -1, 1, 2])
+    b.axes(-1.6, 1.6, -2.6, 2.6, xticks=[-1, 1], yticks=[-2, -1, 1, 2], zero="")
+    b.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     b.function(lambda x: x, -1.55, 1.55, color="ink")
     b.function(lambda x: x ** 3, -1.35, 1.35, color="accent", dash="dashed")
     b.label((1.55, 1.55), "x", pos="right", size="footnotesize")

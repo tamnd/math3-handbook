@@ -12,7 +12,7 @@ reviewed_by: ""
 - QR Householder ổn định ngược: $A + \Delta A = Q [\hat{R}; 0]$ với $Q$ trực giao chính xác và $\lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2$ (@thm:qrl-householder-stable).
 - Gram-Schmidt cải biên trên $A$ là QR Householder trên $A$ được độn thêm $n$ hàng số 0, cả trong dấu phẩy động. $\hat{R}$ của nó ổn định ngược, và $\hat{Q}$ của nó mất tính trực giao theo $u \kappa$ (@thm:qrl-mgs-householder, @thm:qrl-mgs-orthogonality).
 - Nghiệm bình phương tối thiểu có số điều kiện $2 \kappa / \cos \theta + \kappa^{2} \tan \theta$, trong đó $\theta$ là góc giữa $b$ và miền giá trị của $A$. QR ổn định ngược, còn hệ phương trình chuẩn cho sai số cỡ $u \kappa^{2}$ ngay cả khi $\theta = 0$ (@thm:qrl-ls-perturbation, @thm:qrl-ls-backward-stable, @fig:qrl-ls-sensitivity).
-- Hệ mở rộng $K_\alpha$ đối xứng không xác định, với các giá trị riêng $\alpha$ và $\alpha/2 \pm \sqrt{\alpha^{2}/4 + \sigma_i^{2}}$. Với $\alpha$ gần $\sigma_n$, số điều kiện của nó có cỡ $\kappa$ (@def:qrl-augmented-system, @prop:qrl-augmented).
+- Hệ mở rộng $K_\alpha$ đối xứng không xác định, với các trị riêng $\alpha$ và $\alpha/2 \pm \sqrt{\alpha^{2}/4 + \sigma_i^{2}}$. Với $\alpha$ gần $\sigma_n$, số điều kiện của nó có cỡ $\kappa$ (@def:qrl-augmented-system, @prop:qrl-augmented).
 - Chọn trụ theo cột cho $\lvert r_{11} \rvert \ge \lvert r_{22} \rvert \ge \dots$ và làm lộ hạng của hầu hết các ma trận. Trên ma trận Kahan, nó không đổi chỗ cột nào, và $\lvert r_{nn} \rvert$ vượt $\sigma_n$ một thừa số $2.0 \cdot 10^{6}$ với $n = 50$. QR làm lộ hạng mạnh chặn thừa số này bởi một đa thức theo $n$ (@def:qrl-column-pivoting, @def:qrl-kahan-matrix, @prop:qrl-kahan, @fig:qrl-kahan).
 
 ## Ký hiệu

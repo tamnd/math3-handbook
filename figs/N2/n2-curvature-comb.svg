@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.43pt" height="202.64pt" viewBox="0 0 273.43 202.64">
 <!-- figure n2-curvature-comb from figs/N2/n2-curvature-comb.py, function comb; fig:cur-curvature-comb -->
-<metadata id="m3-figure">{"name": "n2-curvature-comb", "source": "figs/N2/n2-curvature-comb.py", "function": "comb", "labels": ["fig:cur-curvature-comb"], "sha256": "c98f2c0d2fbc27ee966d0c4f84fb60c7b170b42b406ebe87e848e997e535c9ec", "alt": "The graph of y = x cubed minus x, rising, turning down near x = -0.58, turning up near x = 0.58 and rising again. Short line segments, the teeth of a comb, stand on the curve along its normal. On the left half they point above the curve, on the right half below it, they shrink to zero at the origin, and they are longest near the two turns. A thin line joins the ends of the teeth."}</metadata>
+<metadata id="m3-figure">{"name": "n2-curvature-comb", "source": "figs/N2/n2-curvature-comb.py", "function": "comb", "labels": ["fig:cur-curvature-comb"], "sha256": "c031262232ab1e85538d4789207b6990f46f9227ea1dd92e214bf56cb9f15938", "alt": "The graph of y = x cubed minus x, rising, turning down near x = -0.58, turning up near x = 0.58 and rising again. Short line segments, the teeth of a comb, stand on the curve along its normal. On the left half they point above the curve, on the right half below it, they shrink to zero at the origin, and they are longest near the two turns. A thin line joins the ends of the teeth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,13 +138,6 @@
 <use xlink:href="#glyph-0-1" x="114.043" y="9.296"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="34.953" y="122.874"/>
-<use xlink:href="#glyph-1-1" x="40.106" y="122.874"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="202.702" y="122.874"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="108.863" y="198.757"/>
 <use xlink:href="#glyph-1-1" x="114.017" y="198.757"/>
 </g>
@@ -153,6 +146,13 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="114.752" y="122.127"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="42.908" y="122.111"/>
+<use xlink:href="#glyph-1-1" x="48.062" y="122.111"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="197.353" y="110.229"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="130.176" y="105.46"/>

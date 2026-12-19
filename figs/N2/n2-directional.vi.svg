@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.94pt" height="197.92pt" viewBox="0 0 197.94 197.92">
 <!-- figure n2-directional from figs/N2/n2-directional.py, function directional; fig:tot-directional -->
-<metadata id="m3-figure">{"name": "n2-directional", "source": "figs/N2/n2-directional.py", "function": "directional", "labels": ["fig:tot-directional"], "sha256": "7bee7e93a6bf9d3537e1a81f532079e667a59e129d48838488c2107727abe14e", "alt": "A view in space of the dome-shaped surface of the previous figure, drawn as a net of thin curves. A vertical shaded plane stands on a line through the point a in the floor, in the direction of a short arrow u. The plane cuts the surface in a thick curve that rises and then falls. At the point above a, a straight line touches the curve and rises with slope 0.592."}</metadata>
+<metadata id="m3-figure">{"name": "n2-directional", "source": "figs/N2/n2-directional.py", "function": "directional", "labels": ["fig:tot-directional"], "sha256": "6a3c6af6b395db130ba16e075061a618dbf9d17cad67ab6ebb757daaf720cb7b", "alt": "A view in space of the dome-shaped surface of the previous figure, drawn as a net of thin curves. A vertical shaded plane stands on a line through the point a in the floor, in the direction of a short arrow u. The plane cuts the surface in a thick curve that rises and then falls. At the point above a, a straight line touches the curve and rises with slope 0.592."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,25 +141,25 @@
 <use xlink:href="#glyph-1-1" x="45.242" y="166.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="60.839" y="30.626"/>
-<use xlink:href="#glyph-2-1" x="65.661" y="30.626"/>
+<use xlink:href="#glyph-2-0" x="24.567" y="25.78"/>
+<use xlink:href="#glyph-2-1" x="29.389" y="25.78"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="71.908" y="30.626"/>
-<use xlink:href="#glyph-2-3" x="75.403" y="30.626"/>
+<use xlink:href="#glyph-2-2" x="35.636" y="25.78"/>
+<use xlink:href="#glyph-2-3" x="39.131" y="25.78"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="82.161" y="30.626"/>
-<use xlink:href="#glyph-2-5" x="86.642" y="30.626"/>
+<use xlink:href="#glyph-2-4" x="45.889" y="25.78"/>
+<use xlink:href="#glyph-2-5" x="50.37" y="25.78"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="91.222" y="30.626"/>
+<use xlink:href="#glyph-2-6" x="54.95" y="25.78"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="97.299" y="30.626"/>
-<use xlink:href="#glyph-0-4" x="101.467" y="30.626"/>
-<use xlink:href="#glyph-0-5" x="103.439" y="30.626"/>
-<use xlink:href="#glyph-0-6" x="107.606" y="30.626"/>
-<use xlink:href="#glyph-0-7" x="111.774" y="30.626"/>
+<use xlink:href="#glyph-0-3" x="61.027" y="25.78"/>
+<use xlink:href="#glyph-0-4" x="65.195" y="25.78"/>
+<use xlink:href="#glyph-0-5" x="67.167" y="25.78"/>
+<use xlink:href="#glyph-0-6" x="71.334" y="25.78"/>
+<use xlink:href="#glyph-0-7" x="75.502" y="25.78"/>
 </g>
 </svg>

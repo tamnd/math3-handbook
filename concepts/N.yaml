@@ -2620,10 +2620,10 @@
 - id: topological-property
   term:
     en: topological property
-    vi: tính chất tô pô
+    vi: tính chất tôpô
   forms:
     en: [topological properties]
-    vi: [các tính chất tô pô]
+    vi: [các tính chất tôpô]
   home: N3/05-continuous-maps/03-mcont-homeomorphisms
   prerequisites: [homeomorphism]
   mathlib: none
@@ -2740,10 +2740,10 @@
 - id: topologists-sine-curve
   term:
     en: topologist's sine curve
-    vi: đường cong sin của nhà tô pô
+    vi: đường cong sin của nhà tôpô
   forms:
     en: [topologist's sine curves]
-    vi: [đường cong sin tô pô]
+    vi: [đường cong sin tôpô]
   home: N3/06-connectedness/05-mcon-paths
   prerequisites: [connected-set, metric-path-connected]
   mathlib: none
@@ -4918,7 +4918,7 @@
 - id: eigenvalue-problem-ode
   term:
     en: eigenvalue problem
-    vi: bài toán giá trị riêng
+    vi: bài toán trị riêng
   forms:
     en: [eigenvalue problems, eigenfunction, eigenfunctions]
   home: N4/07-boundary-value/05-bvp-eigen
@@ -5037,7 +5037,7 @@
 - id: topological-conjugacy-flow
   term:
     en: topological conjugacy
-    vi: liên hợp tô pô
+    vi: liên hợp tôpô
   forms:
     en: [topological conjugacies, topologically conjugate]
   home: N4/09-linearization/04-lzn-hartman-grobman
@@ -5853,7 +5853,7 @@
 - id: resonant-eigenvalues
   term:
     en: resonant eigenvalues
-    vi: giá trị riêng cộng hưởng
+    vi: trị riêng cộng hưởng
   forms:
     en: []
   home: N10/02-hartman-grobman/05-hgr-not-smooth
@@ -5995,7 +5995,7 @@
 - id: topologically-transitive
   term:
     en: topologically transitive
-    vi: bắc cầu tô pô
+    vi: bắc cầu tôpô
   forms:
     en: [topological transitivity]
   home: N10/08-symbolic-dynamics/04-symb-perron
@@ -6004,7 +6004,7 @@
 - id: topologically-mixing
   term:
     en: topologically mixing
-    vi: trộn tô pô
+    vi: trộn tôpô
   forms:
     en: [topological mixing]
   home: N10/08-symbolic-dynamics/04-symb-perron
@@ -6044,6 +6044,7 @@
     vi: móng ngựa Smale
   forms:
     en: [horseshoe map, horseshoe maps, horseshoe, horseshoes]
+    vi: [ánh xạ móng ngựa, các ánh xạ móng ngựa, móng ngựa, các móng ngựa]
   home: N10/09-horseshoe/01-hors-horseshoe
   prerequisites: [diffeomorphism, cantor-set, two-sided-shift, conjugacy-of-maps]
   mathlib: none
@@ -6053,6 +6054,7 @@
     vi: tập hyperbolic
   forms:
     en: [hyperbolic sets]
+    vi: [các tập hyperbolic]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [diffeomorphism, invariant-set, hyperbolic-fixed-point]
   mathlib: none
@@ -6062,6 +6064,7 @@
     vi: vi phôi Anosov
   forms:
     en: [Anosov diffeomorphisms]
+    vi: [các vi phôi Anosov]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [hyperbolic-set, torus, hyperbolic-toral-automorphism]
   mathlib: none
@@ -6071,6 +6074,7 @@
     vi: cấu trúc tích địa phương
   forms:
     en: [local product structures]
+    vi: [các cấu trúc tích địa phương]
   home: N10/09-horseshoe/04-hors-properties
   prerequisites: [hyperbolic-set, stable-manifold, unstable-manifold, expansive-map]
   mathlib: none
@@ -6080,6 +6084,7 @@
     vi: ánh xạ Hénon
   forms:
     en: [Hénon maps, Henon map]
+    vi: [các ánh xạ Hénon]
   home: N10/09-horseshoe/05-hors-henon
   prerequisites: [diffeomorphism, smale-horseshoe, shift-map]
   mathlib: none
@@ -6089,6 +6094,7 @@
     vi: bổ đề lambda
   forms:
     en: [inclination lemma]
+    vi: [bổ đề độ nghiêng]
   home: N10/09-horseshoe/06-hors-smale-birkhoff
   prerequisites: [stable-manifold, unstable-manifold, transverse-intersection, homoclinic-point, poincare-map]
   mathlib: none
@@ -6562,10 +6568,10 @@
 - id: metric-outer-measure
   term:
     en: metric outer measure
-    vi: độ đo ngoài metric
+    vi: độ đo ngoài mêtric
   forms:
     en: [metric outer measures]
-    vi: [các độ đo ngoài metric]
+    vi: [các độ đo ngoài mêtric]
   home: N6/13-hausdorff/02-haus-metric-outer
   prerequisites: [outer-measure, metric-space, caratheodory-measurable]
   mathlib: MeasureTheory.OuterMeasure.IsMetric
@@ -6651,7 +6657,7 @@
 - id: locally-topologically-equivalent
   term:
     en: locally topologically equivalent
-    vi: tương đương tô pô địa phương
+    vi: tương đương tôpô địa phương
   forms:
     en: []
   home: N10/05-bifurcations/03-bif-normal-forms
@@ -7058,7 +7064,7 @@
 - id: topological-entropy
   term:
     en: topological entropy
-    vi: entropy tô pô
+    vi: entropy tôpô
   forms:
     en: [entropy of a map]
     vi: [entropy của ánh xạ]

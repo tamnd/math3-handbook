@@ -35,7 +35,7 @@ def perspective_fig(a, b):
         a.segment((z, 0), (z, H), color="accent", width=style.CURVE)
         a.label((z, 0), f"{z:g}", pos="below", size="footnotesize")
         a.point((D, y), color="accent")
-        a.label((D, y), f"{y:g}", pos="left", size="footnotesize")
+        a.label((D, y), f"{y:g}", pos="left", size="footnotesize", halo=True)  # on the lines of sight
     a.point((0, 0), label=r"\text{eye}", pos="left")
     b.view(-1.25, 1.25, -0.75, 0.28)
     b.segment((-1.25, 0), (1.25, 0), color="muted", width=style.CTRL, dash="dashed")

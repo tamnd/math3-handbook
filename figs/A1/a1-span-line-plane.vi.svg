@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.74pt" height="155.67pt" viewBox="0 0 314.74 155.67">
 <!-- figure a1-span-line-plane from figs/A1/a1-span-line-plane.py, function spans; fig:span-line-plane -->
-<metadata id="m3-figure">{"name": "a1-span-line-plane", "source": "figs/A1/a1-span-line-plane.py", "function": "spans", "labels": ["fig:span-line-plane"], "sha256": "1791c65ed59fd41d82bb9061517a0d0b1bef9375f60d37f3c991d55e5538c4bf"}</metadata>
+<metadata id="m3-figure">{"name": "a1-span-line-plane", "source": "figs/A1/a1-span-line-plane.py", "function": "spans", "labels": ["fig:span-line-plane"], "sha256": "09f729772aa104cc2a1beec9d6facf31fdfb03e26628829e40ca8669d7dd8547"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,18 +220,21 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="248.407" y="7.452"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 226.83 56.85 L 215.61 56.85 C 215.06 56.85 214.62 57.3 214.62 57.85 L 214.62 64.63 C 214.62 65.18 215.06 65.63 215.61 65.63 L 226.83 65.63 C 227.38 65.63 227.82 65.18 227.82 64.63 L 227.82 57.85 C 227.82 57.3 227.38 56.85 226.83 56.85 Z M 226.83 56.85 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="216.107" y="62.246"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="223.059" y="64.125"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 283.77 54.08 L 272.55 54.08 C 272 54.08 271.55 54.53 271.55 55.07 L 271.55 61.86 C 271.55 62.41 272 62.86 272.55 62.86 L 283.77 62.86 C 284.31 62.86 284.76 62.41 284.76 61.86 L 284.76 55.07 C 284.76 54.53 284.31 54.08 283.77 54.08 Z M 283.77 54.08 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="273.045" y="59.473"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="279.997" y="61.352"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 288.12 27.55 L 256.91 27.55 C 256.36 27.55 255.91 27.99 255.91 28.54 L 255.91 36.23 C 255.91 36.78 256.36 37.22 256.91 37.22 L 288.12 37.22 C 288.67 37.22 289.11 36.78 289.11 36.23 L 289.11 28.54 C 289.11 27.99 288.67 27.55 288.12 27.55 Z M 288.12 27.55 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="257.403" y="33.842"/>
 </g>

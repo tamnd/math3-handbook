@@ -12,6 +12,7 @@ import math
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import FULL, figure
 
 f = lambda x, y: x ** 3 - 3 * x * y * y
@@ -33,7 +34,8 @@ NR, NT = 6, 36
 
 @figure("n2-monkey-saddle", size=(FULL, 2.3), panels=2, view=(30, 28), share=False, alt=ALT)
 def monkey_saddle(a, b):
-    a.axes3((1.4, 1.4, 1.1))
+    mesh = Mesh(a)
+    mesh.axes((1.4, 1.4, 1.1))
     rs = np.linspace(0, 1, NR + 1)
     for i in range(NR):
         m = NT // 3 if i == 0 else NT
@@ -41,7 +43,8 @@ def monkey_saddle(a, b):
         for j in range(m):
             cell = [(rs[i], ts[j]), (rs[i + 1], ts[j]), (rs[i + 1], ts[j + 1]), (rs[i], ts[j + 1])]
             pts = [(r * math.cos(t), r * math.sin(t)) for r, t in cell]
-            a.polygon3([(x, y, f(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.9, width=0.25)
+            mesh.cell([(x, y, f(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.9, width=0.25)
+    mesh.draw()
     a.point((0, 0, 0))
     a.caption = "the graph over the unit disc"
     b.camera = None

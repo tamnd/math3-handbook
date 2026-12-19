@@ -26,7 +26,7 @@ $$ y(t) = t + \frac{t^3}{3} + \frac{t^5}{5} + \cdots = \frac12 \ln \frac{1 + t}{
 Nghiệm thứ hai này dần tới vô cùng ở cả hai đầu của $(-1, 1)$. Nó là $Q_0$, người bạn đồng hành của hàm $Q_1$ trong @ex:lvar-legendre-q.
 :::
 
-Ví dụ cho thấy quy luật chung. Nếu chuỗi không dừng, các hệ số của nó khi $k$ lớn hành xử như một hằng số nhân $1/k$, và nghiệm có một kỳ dị loga tại $1$ hoặc tại $-1$. Ở đây ta không chứng minh điều này. Trong các ứng dụng, $t = \cos \theta$ chạy khắp $[-1, 1]$, và chỉ các nghiệm đa thức là bị chặn ở đó. Chương 8 quay lại điều này như một bài toán giá trị riêng: các giá trị $\lambda = n(n + 1)$ là các giá trị riêng.
+Ví dụ cho thấy quy luật chung. Nếu chuỗi không dừng, các hệ số của nó khi $k$ lớn hành xử như một hằng số nhân $1/k$, và nghiệm có một kỳ dị loga tại $1$ hoặc tại $-1$. Ở đây ta không chứng minh điều này. Trong các ứng dụng, $t = \cos \theta$ chạy khắp $[-1, 1]$, và chỉ các nghiệm đa thức là bị chặn ở đó. Chương 8 quay lại điều này như một bài toán trị riêng: các giá trị $\lambda = n(n + 1)$ là các trị riêng.
 
 ## Các đa thức Legendre
 

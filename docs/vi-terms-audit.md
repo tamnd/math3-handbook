@@ -204,6 +204,8 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - 2.17 closed curve: #867 (S23).
 - Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
 - hyperbolic: the registry terms hyperbolic-sine, hyperbolic-cosine and hyperbolic-distance-disc, and their uses in N1, N5 and G3 (with the label of n5-conf-types), change from "hypebolic" to "hyperbolic", the form of every other registry term (G2, G3, N5). The hyperbola keeps "hypebol" (section 1).
+- topology, topological: write "tôpô" as one word, never "tô pô". The registry terms in D.yaml (thứ tự tôpô, thuật toán sắp xếp tôpô, minor tôpô) and N.yaml (tính chất tôpô, đường cong sin của nhà tôpô, liên hợp tôpô, bắc cầu tôpô, trộn tôpô, tương đương tôpô địa phương, entropy tôpô), the chapter titles of D12 Ch6 and N10 Ch10, and all vi text use "tôpô". A new translation uses "tôpô" too.
+- eigenvalue: write "trị riêng", never "giá trị riêng", in all volumes (section 1). The N.yaml terms are "bài toán trị riêng" (eigenvalue-problem) and "trị riêng cộng hưởng" (resonant eigenvalues). "giá trị riêng" stays only where it is not an eigenvalue: "giá trị riêng lẻ" (an individual value, S21, S22), "its own value" (F6 Ch4, P3 Ch4) and "separate values" (F4 Ch4).
 
 ## 5. Words outside the registry
 
@@ -940,3 +942,22 @@ A6 Chapter 5 chose these words. The registry gives ánh xạ cân bằng, tích 
 | exact division | phép chia chính xác |
 | multilinear algebra, tensor algebra | đại số đa tuyến tính, đại số tensor |
 | left adjoint | liên hợp trái |
+
+A6 Chapter 6 (Hom and the tensor-Hom adjunction) chose these words. The registry gives môđun đối ngẫu, phép liên hợp tensor-Hom, môđun cảm sinh, thu hẹp vô hướng (restriction is always thu hẹp, never hạn chế) and trị riêng (not giá trị riêng).
+
+| English | Vietnamese |
+|---|---|
+| evaluation, evaluation map | phép thế giá trị, ánh xạ thế giá trị |
+| double dual | song đối ngẫu (as in A2) |
+| dual basis, dual map | cơ sở đối ngẫu, ánh xạ đối ngẫu |
+| matrix unit $E_{ij}$ | ma trận đơn vị cơ sở |
+| projectivity | tính xạ ảnh |
+| commutant (of a matrix) | tâm hóa tử |
+| invariant factors, elementary divisors | nhân tử bất biến, ước sơ cấp |
+| Sylvester equation | phương trình Sylvester |
+| induction (of representations), induced character | phép cảm sinh, đặc trưng cảm sinh |
+| character group | nhóm các đặc trưng (as in F6) |
+| Frobenius reciprocity | luật thuận nghịch Frobenius |
+| killed by $2$ | bị $2$ triệt tiêu |
+| coordinate maps | các ánh xạ tọa độ |
+| along (a ring map) | dọc theo |

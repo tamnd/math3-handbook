@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.82pt" height="175.94pt" viewBox="0 0 254.82 175.94">
 <!-- figure a5-fext-tower from figs/A5/a5-fext-tower.py, function tower; fig:fext-tower -->
-<metadata id="m3-figure">{"name": "a5-fext-tower", "source": "figs/A5/a5-fext-tower.py", "function": "tower", "labels": ["fig:fext-tower"], "sha256": "3c2b44ea1700e6a4a35ff2728105bd6fa56245117f5a3fd44c1d9fb7a9ea6c94", "alt": "Four boxes. Bottom: Q. Top: Q of root 2 and the cube root of 3. On the left, lower down, Q of root 2, joined to Q by a line marked 2 and to the top by a line marked 3. On the right, Q of the cube root of 3, joined to Q by a line marked 3 and to the top by a line marked 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-fext-tower", "source": "figs/A5/a5-fext-tower.py", "function": "tower", "labels": ["fig:fext-tower"], "sha256": "06ed29ea819467921890d4bb138e6af16f91b1ebbe3276fc4a7294e28880c146", "alt": "Four boxes. Bottom: Q. Top: Q of root 2 and the cube root of 3. On the left, lower down, Q of root 2, joined to Q by a line marked 2 and to the top by a line marked 3. On the right, Q of the cube root of 3, joined to Q by a line marked 3 and to the top by a line marked 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,16 +63,16 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 170.02 -26.13 L 171.27 -25.97 L 172.43 -25.48 L 173.45 -24.72 L 174.22 -23.73 L 174.7 -22.53 L 174.87 -21.29 L 174.87 -4.85 L 174.7 -3.57 L 174.22 -2.41 L 173.45 -1.42 L 172.43 -0.65 L 171.27 -0.17 L 170.02 0 L 82.89 0 L 81.64 -0.17 L 80.48 -0.65 L 79.46 -1.42 L 78.69 -2.41 L 78.21 -3.57 L 78.04 -4.85 L 78.04 -21.29 L 78.21 -22.53 L 78.69 -23.73 L 79.46 -24.72 L 80.48 -25.48 L 81.64 -25.97 L 82.89 -26.13 Z M 170.02 -26.13 " transform="matrix(0.999, 0, 0, -0.999, -2.186, 2.325)"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="70.628" y="136.324"/>
+<use xlink:href="#glyph-0-0" x="71.28" y="141.984"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="70.628" y="63.719"/>
+<use xlink:href="#glyph-0-1" x="71.28" y="58"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="174.028" y="122.979"/>
+<use xlink:href="#glyph-0-1" x="173.376" y="128.698"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="174.028" y="50.466"/>
+<use xlink:href="#glyph-0-0" x="173.376" y="44.778"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="121.035" y="162.513"/>

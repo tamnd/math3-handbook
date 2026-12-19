@@ -39,7 +39,7 @@ Cho $s, t \in \Sigma_N$ và $n \ge 1$.
 
 1. Nếu $s_i = t_i$ với mọi $i < n$, thì $d(s, t) \le 2^{-(n-1)}$. Nếu $d(s, t) < 2^{-(n-1)}$, thì $s_i = t_i$ với mọi $i < n$.
 2. Hình cầu mở bán kính $2^{-(n-1)}$ tâm $s$ nằm trong tập trụ $[s_0 \ldots s_{n-1}]$, và tập trụ này nằm trong hình cầu đóng cùng bán kính.
-3. Mọi tập trụ đều vừa mở vừa đóng, và các tập trụ tạo thành một cơ sở của tô pô của $\Sigma_N$.
+3. Mọi tập trụ đều vừa mở vừa đóng, và các tập trụ tạo thành một cơ sở của tôpô của $\Sigma_N$.
 :::
 
 ::: proof

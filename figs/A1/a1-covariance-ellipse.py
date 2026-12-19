@@ -28,10 +28,14 @@ ALT = ("Five points on a grid around the origin, and a tilted ellipse centred at
 def cov_ellipse(c):
     c.view(-4.2, 4.4, -4.2, 4.4)
     c.axes(-3.8, 3.8, -3.8, 3.8, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=[-3, -1, 1, 3],
-           grid=True, over=0.3)
+           grid=True, over=0.3, xticklabels=["-3", "-1", "", "3"], yticklabels=["-3", "-1", "", "3"])
+    # the ellipse crosses the axes next to the ticks 1, so those two numbers go on the inner side
+    c.label((1, 0), "1", pos="above", size="footnotesize", gap=2.6)
+    c.label((0, 1), "1", pos="right", size="footnotesize", gap=2.6)
     c.curve(E, color="accent")
     w1, w2 = W[:, 0], np.array([-1.0, 1.0]) / math.sqrt(2)
-    c.arrow((0, 0), 3 * w1, color="accent", label=r"3\,\mathbf{w}_1", pos="above left")
+    c.arrow((0, 0), 3 * w1, color="accent")
+    c.label(3 * w1, r"3\,\mathbf{w}_1", pos="above left", color="accent", gap=4.5)
     c.arrow((0, 0), 1 * w2, color="ink", label=r"\mathbf{w}_2", pos="left")
     for p in XC:
         c.point(p, color="ink", r=1.5)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="473.79pt" height="127.92pt" viewBox="0 0 473.79 127.92">
 <!-- figure s23-space-box from figs/S23/s23-space-box.py; fig:space-box -->
-<metadata id="m3-figure">{"name": "s23-space-box", "source": "figs/S23/s23-space-box.py", "function": "", "labels": ["fig:space-box"], "sha256": "309fdd696a0aeeec0b6edf55390af0225831775ef10d9a36a8fd999023f33c73"}</metadata>
+<metadata id="m3-figure">{"name": "s23-space-box", "source": "figs/S23/s23-space-box.py", "function": "", "labels": ["fig:space-box"], "sha256": "5996b56733944038d26bb24519c2fb75836fc1cb288ab76737d83277b7f5a71a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,6 +265,7 @@
 <use xlink:href="#glyph-3-2" x="415.936" y="86.815"/>
 </g>
 <path fill="#1f2328" d="M 406.99 64.27 C 406.99 63.39 406.28 62.68 405.39 62.68 C 404.52 62.68 403.8 63.39 403.8 64.27 C 403.8 65.16 404.52 65.87 405.39 65.87 C 406.28 65.87 406.99 65.16 406.99 64.27 Z M 406.99 64.27 "/>
+<path fill="#ffffff" d="M 423.51 49.38 L 387.28 49.38 C 386.73 49.38 386.29 49.82 386.29 50.38 L 386.29 61.09 C 386.29 61.64 386.73 62.09 387.28 62.09 L 423.51 62.09 C 424.06 62.09 424.5 61.64 424.5 61.09 L 424.5 50.38 C 424.5 49.82 424.06 49.38 423.51 49.38 Z M 423.51 49.38 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="388.08" y="58.44"/>
 </g>

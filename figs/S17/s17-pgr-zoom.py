@@ -18,7 +18,8 @@ def zoom(a, b):
     a.point((-1, 0), "-1", pos="above left", color="accent", size="footnotesize")
     a.label((2.1, 9.3), "y = x^3", pos="left", size="footnotesize")
     a.caption = "near the origin"
-    b.axes(-40, 40, -64, 64, xticks=[-40, -20, 20], yticks=[-50, 50], ylabel="y/1000", over=4)
+    b.axes(-40, 40, -64, 64, xticks=[-40, -20, 20], yticks=[-50, 50], ylabel="y/1000", over=4, xticklabels=["-40", "", "20"])
+    b.label((-20, 0), "-20", pos="above", size="footnotesize", gap=2.6)
     b.function(lambda x: x ** 3 / 1000, -40, 40, color="ink", dash="dashed")
     b.function(lambda x: p(x) / 1000, -39, 40, color="accent")
     b.caption = "far away"

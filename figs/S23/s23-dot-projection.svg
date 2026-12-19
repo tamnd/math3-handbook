@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.48pt" height="103.35pt" viewBox="0 0 316.48 103.35">
 <!-- figure s23-dot-projection from figs/S23/s23-dot-projection.py; fig:dot-projection -->
-<metadata id="m3-figure">{"name": "s23-dot-projection", "source": "figs/S23/s23-dot-projection.py", "function": "", "labels": ["fig:dot-projection"], "sha256": "55aedf7d3db24dea53966695e8a0fce4b6c6c58b35cd4666c07295ffba4caf4a"}</metadata>
+<metadata id="m3-figure">{"name": "s23-dot-projection", "source": "figs/S23/s23-dot-projection.py", "function": "", "labels": ["fig:dot-projection"], "sha256": "528e5e41d0919121860c86890e00b60d8606f8eb61e0cc57192dc0e844597cb1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,13 +145,13 @@
 <use xlink:href="#glyph-1-2" x="256.01" y="67.389"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="266.065" y="22.092"/>
+<use xlink:href="#glyph-1-0" x="276.572" y="24.233"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-1" x="274.185" y="22.092"/>
+<use xlink:href="#glyph-0-1" x="284.693" y="24.233"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-2" x="282.801" y="22.092"/>
+<use xlink:href="#glyph-1-2" x="293.308" y="24.233"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-2-0" x="33.063" y="95.001"/>

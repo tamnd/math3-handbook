@@ -105,7 +105,7 @@ def tikz() -> str:
     sp = [polar(math.sqrt(2) ** t, t * math.pi / 4) for t in [k / 20 for k in range(161)]]
     out = [STYLE] + axes(-6.0, 18.5, -9.5, 3.4)
     out.append(path(sp, "curve, draw=accent!45"))
-    poss = ["below right", "right", "above right", "above left", "above left", "left", "left", "below", "above"]
+    poss = ["below right", "right", "above right", "above left", "above left", "left", "below left", "below right", "above"]
     for n, (p, ps) in enumerate(zip(pts, poss)):
         out += [seg(0, p, "constr, dashed") if n else "", dot(p, "accent"),
                 lab(p, rf"${'1' if n == 0 else ('(1 + i)' if n == 1 else f'(1 + i)^{{{n}}}')}$", ps, "accent")]

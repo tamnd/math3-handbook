@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.28pt" height="133.82pt" viewBox="0 0 345.28 133.82">
 <!-- figure n5-conf-types from figs/N5/n5-conf-types.py, function types; fig:conf-types -->
-<metadata id="m3-figure">{"name": "n5-conf-types", "source": "figs/N5/n5-conf-types.py", "function": "types", "labels": ["fig:conf-types"], "sha256": "9796429692c844dd6e401e6a3d0e0e155c0e9e41241670ad0765e8fe3c2a101b", "alt": "Left: three circles, two around the point 1 and one around -1, each carrying twelve equally spaced orbit points of an elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near -1 and crowd together near 1."}</metadata>
+<metadata id="m3-figure">{"name": "n5-conf-types", "source": "figs/N5/n5-conf-types.py", "function": "types", "labels": ["fig:conf-types"], "sha256": "5c879391192883be3a78c74df886d2358c11d493d898c144200ae00e9f9cd662", "alt": "Left: three circles, two around the point 1 and one around -1, each carrying twelve equally spaced orbit points of an elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near -1 and crowd together near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,8 +191,9 @@
 <path fill="#962c6a" d="M 322.2 63 C 322.2 62.07 321.44 61.31 320.51 61.31 C 319.57 61.31 318.82 62.07 318.82 63 C 318.82 63.93 319.57 64.69 320.51 64.69 C 321.44 64.69 322.2 63.93 322.2 63 Z M 322.2 63 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 322.72 -56.24 C 322.72 -55.3 321.96 -54.55 321.03 -54.55 C 320.09 -54.55 319.33 -55.3 319.33 -56.24 C 319.33 -57.18 320.09 -57.94 321.03 -57.94 C 321.96 -57.94 322.72 -57.18 322.72 -56.24 Z M 322.72 -56.24 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.607)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 260.27 -56.24 C 260.27 -55.3 259.52 -54.55 258.58 -54.55 C 257.65 -54.55 256.89 -55.3 256.89 -56.24 C 256.89 -57.18 257.65 -57.94 258.58 -57.94 C 259.52 -57.94 260.27 -57.18 260.27 -56.24 Z M 260.27 -56.24 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.607)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 315.89 48.54 L 310.74 48.54 C 310.19 48.54 309.74 48.98 309.74 49.53 L 309.74 55.98 C 309.74 56.53 310.19 56.98 310.74 56.98 L 315.89 56.98 C 316.44 56.98 316.89 56.53 316.89 55.98 L 316.89 49.53 C 316.89 48.98 316.44 48.54 315.89 48.54 Z M 315.89 48.54 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="310.443" y="54.703"/>
+<use xlink:href="#glyph-0-0" x="311.235" y="55.466"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="241.365" y="61.442"/>

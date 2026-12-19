@@ -67,7 +67,8 @@ def flat(c, e):
     clip = (lambda m: line_in_box(m, BOX)) if e == 0 else line_in_disc
     if e == -1:
         c.circle((0, 0), 1.0, color="ink", width=0.8)
-    for m, name, t, pos in ((M1[e], "m_1", 0.12, "right"), (M2, "m_2", 0.9, "left"), (M3, "m_3", 0.1, "above")):
+    m1pos = "left" if e == -1 else "right"  # in the disc, the circle runs close on the right of m_1
+    for m, name, t, pos in ((M1[e], "m_1", 0.12, m1pos), (M2, "m_2", 0.9, "left"), (M3, "m_3", 0.1, "above")):
         a, b = sorted(clip(m), key=lambda p: (round(p[1], 9), p[0]))
         c.segment(a, b, color="muted", width=0.7)
         label_at(c, a, b, name, t, pos)
@@ -76,7 +77,7 @@ def flat(c, e):
     c.polygon(t0, color="accent", width=1.0)
     c.polygon([chart(F[e] @ p) for p in T0[e]], color="accent", width=1.0)
     c.point(t0[0], "o", pos="below left")
-    c.point(chart(F[e] @ E3), "f(o)", pos="below right")
+    c.point(chart(F[e] @ E3), "f(o)", pos="below" if e == -1 else "below left")
 
 
 def tri(c, pts, shade):
@@ -96,7 +97,7 @@ def three(a, b, c):
         a.label(max(pts, key=key), name, pos=pos, size="footnotesize")
     tri(a, T0[1], True)
     tri(a, [F[1] @ p for p in T0[1]], False)
-    V.point(a, E3, "o", pos="below left")
-    V.point(a, F[1] @ E3, "f(o)", pos="above right")
+    V.point(a, E3, "o", pos="below")
+    V.point(a, F[1] @ E3, "f(o)", pos="below left")
     flat(b, 0)
     flat(c, -1)

@@ -110,13 +110,13 @@ def tikz() -> str:
     for k in range(3):
         dx = k * SHIFT
         out += axes(-1.6, 2.2, -0.4, 3.0, dx=dx, names=(k == 0))
-        out += [lab(0, r"$0$", "below", dx=dx)]
+        out += [lab(0, r"$0$", "below left", dx=dx)]
     # (a)
     out += [vec(0, z), dot(z), lab(z, r"$z$", "right"), vec(0, w, "accent"), dot(w, "accent"),
             lab(w, r"$w$", "right", "accent"),
             arc(0, 0.5, 0, tz, text=r"$\tfrac{\pi}{4}$", d=0.25),
             arc(0, 1.0, 0, tw, col="accent"),
-            at(polar(1.28, 0.2), r"$\tfrac{\pi}{3}$", "accent")]
+            at(polar(1.3, 0.28), r"$\tfrac{\pi}{3}$", "accent")]
     # (b)
     dx = SHIFT
     out += [vec(0, z, "muted", dx), dot(z, "muted", dx), lab(z, r"$z$", "right", "muted", dx),
@@ -128,7 +128,7 @@ def tikz() -> str:
     out += [seg(0, turned, "constr, draw=none", dx), vec(0, zw, "accent", dx), vec(0, turned, dx=dx),
             dot(turned, dx=dx), dot(zw, "accent", dx), lab(zw, r"$zw$", "left", "accent", dx),
             lab(turned, r"turned $z$", "left", dx=dx),
-            at(polar(1.9, 7 * math.pi / 12) + 0.42, r"$\times 2$", "accent", dx)]
+            at(polar(1.9, 7 * math.pi / 12) - 0.42, r"$\times 2$", "accent", dx)]
     out += [panelcap(0.3, -0.55, r"(a) $z$ and $w$"),
             panelcap(0.3 + SHIFT, -0.55, r"(b) turn through $\arg w$"),
             panelcap(0.3 + 2 * SHIFT, -0.55, r"(c) stretch by $|w|$")]

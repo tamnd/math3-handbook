@@ -47,7 +47,7 @@ def cyl_element(c):
             c.segment3((r * math.cos(t), r * math.sin(t), 0), (r * math.cos(t), r * math.sin(t), Z0),
                        color="light", width=0.4, dash="dashed")
     e0, e1 = (math.cos(T0), math.sin(T0)), (math.cos(T1), math.sin(T1))
-    c.label(((R0 + DR / 2) * e0[0], (R0 + DR / 2) * e0[1], Z1), r"\Delta r", pos="left", size="small")
+    c.label(((R0 + DR / 2) * e0[0], (R0 + DR / 2) * e0[1], Z1), r"\Delta r", pos="left", size="small", gap=6)
     tm = (T0 + T1) / 2
     c.label(((R0 + DR) * math.cos(tm), (R0 + DR) * math.sin(tm), Z0), r"r\,\Delta\theta", pos="below right",
             size="small")

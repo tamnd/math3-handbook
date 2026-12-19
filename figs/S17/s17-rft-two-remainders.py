@@ -20,4 +20,4 @@ def two(c):
     c.point((1, 3), label="(1, 3)", pos="below right", color="ink", r=2.0)
     c.point((2, 5), label="(2, 5)", pos="below right", color="ink", r=2.0)
     c.label((2.5, p(2.5)), "p(x)", pos="left", size="footnotesize", color="series1")
-    c.label((3.0, r(3.0)), "y = 2x + 1", pos="below", size="footnotesize", color="series2")
+    c.label((2.4, r(2.4)), "y = 2x + 1", pos="below right", size="footnotesize", color="series2")

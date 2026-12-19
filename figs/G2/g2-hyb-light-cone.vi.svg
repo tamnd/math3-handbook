@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.49pt" height="197.49pt" viewBox="0 0 255.49 197.49">
 <!-- figure g2-hyb-light-cone from figs/G2/g2-hyb-light-cone.py, function light_cone; fig:hyb-light-cone -->
-<metadata id="m3-figure">{"name": "g2-hyb-light-cone", "source": "figs/G2/g2-hyb-light-cone.py", "function": "light_cone", "labels": ["fig:hyb-light-cone"], "sha256": "d6a42a9e04c59ab64a6651764d643b9bdbf906365f43acf917a0e517f0f4a75f", "alt": "Axes x1 across and x3 up. Two dashed lines through the origin at 45 degrees form the light cone. A curve above the origin, the upper branch, passes through (0, 1) and rises toward the dashed lines; its mirror image lies below. Three arrows leave the origin: a timelike one inside the upper cone, a lightlike one along a dashed line, and a spacelike one outside the cone."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hyb-light-cone", "source": "figs/G2/g2-hyb-light-cone.py", "function": "light_cone", "labels": ["fig:hyb-light-cone"], "sha256": "5070aeec8668699daabdced67b99c7359c215001b03b1818303418cdb4e78e22", "alt": "Axes x1 across and x3 up. Two dashed lines through the origin at 45 degrees form the light cone. A curve above the origin, the upper branch, passes through (0, 1) and rises toward the dashed lines; its mirror image lies below. Three arrows leave the origin: a timelike one inside the upper cone, a lightlike one along a dashed line, and a spacelike one outside the cone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,20 +134,24 @@
 <use xlink:href="#glyph-2-0" x="15.162" y="134.624"/>
 <use xlink:href="#glyph-2-1" x="20.313" y="134.624"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 67.77 128.29 L 57.93 128.29 C 57.38 128.29 56.93 128.73 56.93 129.28 L 56.93 135.12 C 56.93 135.67 57.38 136.11 57.93 136.11 L 67.77 136.11 C 68.32 136.11 68.76 135.67 68.76 135.12 L 68.76 129.28 C 68.76 128.73 68.32 128.29 67.77 128.29 Z M 67.77 128.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="58.421" y="134.608"/>
 <use xlink:href="#glyph-2-2" x="63.572" y="134.608"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 151.71 128.29 L 147.02 128.29 C 146.47 128.29 146.02 128.73 146.02 129.28 L 146.02 135.12 C 146.02 135.67 146.47 136.11 147.02 136.11 L 151.71 136.11 C 152.26 136.11 152.7 135.67 152.7 135.12 L 152.7 129.28 C 152.7 128.73 152.26 128.29 151.71 128.29 Z M 151.71 128.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="147.514" y="134.608"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="190.745" y="134.624"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 102.31 164.83 L 92.47 164.83 C 91.92 164.83 91.47 165.27 91.47 165.82 L 91.47 171.66 C 91.47 172.21 91.92 172.66 92.47 172.66 L 102.31 172.66 C 102.86 172.66 103.3 172.21 103.3 171.66 L 103.3 165.82 C 103.3 165.27 102.86 164.83 102.31 164.83 Z M 102.31 164.83 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="92.965" y="171.152"/>
 <use xlink:href="#glyph-2-2" x="98.116" y="171.152"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 102.31 78.34 L 97.62 78.34 C 97.07 78.34 96.62 78.78 96.62 79.33 L 96.62 85.18 C 96.62 85.72 97.07 86.17 97.62 86.17 L 102.31 86.17 C 102.86 86.17 103.3 85.72 103.3 85.18 L 103.3 79.33 C 103.3 78.78 102.86 78.34 102.31 78.34 Z M 102.31 78.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="98.116" y="84.662"/>
 </g>
@@ -158,22 +162,22 @@
 <use xlink:href="#glyph-2-3" x="98.88" y="133.861"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="100.26" y="43.8"/>
-<use xlink:href="#glyph-3-1" x="104.839" y="43.8"/>
-<use xlink:href="#glyph-3-2" x="107.262" y="43.8"/>
-<use xlink:href="#glyph-3-3" x="111.26" y="43.8"/>
+<use xlink:href="#glyph-3-0" x="101.023" y="43.941"/>
+<use xlink:href="#glyph-3-1" x="105.602" y="43.941"/>
+<use xlink:href="#glyph-3-2" x="108.026" y="43.941"/>
+<use xlink:href="#glyph-3-3" x="112.023" y="43.941"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-4" x="118.245" y="43.8"/>
-<use xlink:href="#glyph-3-5" x="121.071" y="43.8"/>
-<use xlink:href="#glyph-3-6" x="125.882" y="43.8"/>
-<use xlink:href="#glyph-3-1" x="130.363" y="43.8"/>
+<use xlink:href="#glyph-3-4" x="119.008" y="43.941"/>
+<use xlink:href="#glyph-3-5" x="121.834" y="43.941"/>
+<use xlink:href="#glyph-3-6" x="126.646" y="43.941"/>
+<use xlink:href="#glyph-3-1" x="131.126" y="43.941"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-7" x="135.022" y="43.8"/>
-<use xlink:href="#glyph-3-1" x="139.494" y="43.8"/>
-<use xlink:href="#glyph-3-8" x="141.918" y="43.8"/>
-<use xlink:href="#glyph-3-9" x="146.005" y="43.8"/>
+<use xlink:href="#glyph-3-7" x="135.786" y="43.941"/>
+<use xlink:href="#glyph-3-1" x="140.257" y="43.941"/>
+<use xlink:href="#glyph-3-8" x="142.681" y="43.941"/>
+<use xlink:href="#glyph-3-9" x="146.768" y="43.941"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="174.858" y="62.931"/>

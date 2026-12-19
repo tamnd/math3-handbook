@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.88pt" height="142.03pt" viewBox="0 0 162.88 142.03">
 <!-- figure s23-coord-angle from figs/S23/s23-coord-angle.py; fig:coord-angle -->
-<metadata id="m3-figure">{"name": "s23-coord-angle", "source": "figs/S23/s23-coord-angle.py", "function": "", "labels": ["fig:coord-angle"], "sha256": "fbcb382104bca6560e0dc117eafc5e9791cb898280d39dfe059f68e0d31ec749"}</metadata>
+<metadata id="m3-figure">{"name": "s23-coord-angle", "source": "figs/S23/s23-coord-angle.py", "function": "", "labels": ["fig:coord-angle"], "sha256": "8659145ffe78370384644c49e6e717305ae94264225108ffcbdd0d761cbba3e8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,12 +66,12 @@
 <use xlink:href="#glyph-1-0" x="88.798" y="122.734"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="35.172" y="112.45"/>
-<use xlink:href="#glyph-0-5" x="39.773" y="112.45"/>
-<use xlink:href="#glyph-0-3" x="44.374" y="112.45"/>
+<use xlink:href="#glyph-0-4" x="27.317" y="123.348"/>
+<use xlink:href="#glyph-0-5" x="31.918" y="123.348"/>
+<use xlink:href="#glyph-0-3" x="36.519" y="123.348"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="48.975" y="108.739"/>
+<use xlink:href="#glyph-1-0" x="41.12" y="119.637"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 0 0 L 75.34 43.5 " transform="matrix(0.993, 0, 0, -0.993, 56.726, 128.718)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.87 0 L 1.27 1.39 L 2.46 0 L 1.27 -1.39 Z M 4.87 0 " transform="matrix(0.86, -0.497, -0.497, -0.86, 129.6, 86.639)"/>

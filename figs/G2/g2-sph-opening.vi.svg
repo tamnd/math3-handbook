@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.95pt" height="165.33pt" viewBox="0 0 159.95 165.33">
 <!-- figure g2-sph-opening from figs/G2/g2-sph-opening.py, function opening; fig:sph-opening -->
-<metadata id="m3-figure">{"name": "g2-sph-opening", "source": "figs/G2/g2-sph-opening.py", "function": "opening", "labels": ["fig:sph-opening"], "sha256": "c92f80b243d0b12981cff2aa2e42c588b7afca36c011622044dab92fd5806f66", "alt": "A sphere seen from above the first octant. A triangle with corners on the three axes is shaded; its three sides are quarter arcs of great circles, the equator and two meridians, and each of its three angles is marked as a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "g2-sph-opening", "source": "figs/G2/g2-sph-opening.py", "function": "opening", "labels": ["fig:sph-opening"], "sha256": "99f50227eb0bbfcb3be989d1f734dd3e40a1f89040387aaebe9cba87b216a9cb", "alt": "A sphere seen from above the first octant. A triangle with corners on the three axes is shaded; its three sides are quarter arcs of great circles, the equator and two meridians, and each of its three angles is marked as a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,6 +74,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="144.117" y="108.077"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.22 1.99 L 76.68 1.99 C 76.13 1.99 75.69 2.43 75.69 2.98 L 75.69 9.94 C 75.69 10.48 76.13 10.93 76.68 10.93 L 83.22 10.93 C 83.77 10.93 84.21 10.48 84.21 9.94 L 84.21 2.98 C 84.21 2.43 83.77 1.99 83.22 1.99 Z M 83.22 1.99 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="77.179" y="9.351"/>
 </g>

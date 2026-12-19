@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.12pt" height="134.34pt" viewBox="0 0 193.12 134.34">
 <!-- figure s23-line-meet from figs/S23/s23-line-meet.py; fig:line-meet -->
-<metadata id="m3-figure">{"name": "s23-line-meet", "source": "figs/S23/s23-line-meet.py", "function": "", "labels": ["fig:line-meet"], "sha256": "cad04e89b024eafe1cb8c88844f1c946359f075d066b0998dc35b7e68eb8ff4e"}</metadata>
+<metadata id="m3-figure">{"name": "s23-line-meet", "source": "figs/S23/s23-line-meet.py", "function": "", "labels": ["fig:line-meet"], "sha256": "7dddd274e2f925e552f396c2d319abd1a58842da7bd32f417a8c833de6b2057e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -180,13 +180,13 @@
 </g>
 <path fill="#892c96" d="M 112.34 63.25 C 112.34 61.93 111.28 60.87 109.96 60.87 C 108.65 60.87 107.59 61.93 107.59 63.25 C 107.59 64.56 108.65 65.62 109.96 65.62 C 111.28 65.62 112.34 64.56 112.34 63.25 Z M 112.34 63.25 "/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-5" x="116.443" y="65.674"/>
-<use xlink:href="#glyph-2-6" x="119.619" y="65.674"/>
-<use xlink:href="#glyph-2-7" x="123.768" y="65.674"/>
+<use xlink:href="#glyph-2-5" x="82.414" y="63.691"/>
+<use xlink:href="#glyph-2-6" x="85.59" y="63.691"/>
+<use xlink:href="#glyph-2-7" x="89.739" y="63.691"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-8" x="127.213" y="65.674"/>
-<use xlink:href="#glyph-2-9" x="131.362" y="65.674"/>
+<use xlink:href="#glyph-2-8" x="93.183" y="63.691"/>
+<use xlink:href="#glyph-2-9" x="97.332" y="63.691"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-2-10" x="165.713" y="40.654"/>

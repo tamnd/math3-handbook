@@ -95,7 +95,7 @@ def tikz() -> str:
     out = [STYLE, fillpoly(roots)] + axes(-2.7, 2.8, -2.6, 2.6) + [circle(0, 2), poly(roots, "curve, accent")]
     for z in roots:
         out += [vec(0, z), dot(z, "accent", r=2.0)]
-    out += [arc(0, 0, math.pi / 6, 0.9, text=r"$\frac{\pi}{6}$", d=0.3),
+    out += [arc(0, 0, math.pi / 6, 0.9, text=r"$\tfrac{\pi}{6}$", d=0.2),
             arc(0, -math.pi / 2, math.pi / 6, 0.5, text=r"$\frac{2\pi}{3}$", d=0.3)]
     out += [lab(roots[0], r"$z_0 = \sqrt{3} + i$", "above right"), lab(roots[1], r"$z_1 = -\sqrt{3} + i$", "above left"),
             lab(roots[2], r"$z_2 = -2i$", "below right"), lab(0, "$0$", "below left"),

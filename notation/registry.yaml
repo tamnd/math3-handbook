@@ -2112,6 +2112,8 @@ symbols:
     local:
       - meaning: the discriminant of a polynomial f, when f is clear
         scope: A5/10-computing-galois-groups
+      - meaning: the diagonal functor from a category to its product with itself
+        scope: F6/06-adjunctions
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4554,6 +4556,35 @@ symbols:
   - latex: '\operatorname{colim} .'
     meaning: the colimit of a diagram D, as colim D
     concept: categorical-colimit
+    volume: F6
+  # F6 Category Theory, Chapter 6
+  - latex: 'F \dashv G'
+    meaning: F is left adjoint to G
+    concept: adjunction
+    volume: F6
+  - latex: '\eta'
+    meaning: the unit of an adjunction, a natural transformation from the identity to G F
+    concept: adjunction-unit
+    volume: F6
+  - latex: '\varepsilon'
+    meaning: the counit of an adjunction, a natural transformation from F G to the identity
+    concept: adjunction-counit
+    volume: F6
+  - latex: 'G^{\mathrm{ab}}'
+    meaning: the abelianization of a group G, its quotient by the commutator subgroup
+    concept: abelianization
+    volume: F6
+  - latex: 'Z^Y'
+    meaning: the set of maps from Y to Z
+    concept: adjunction
+    volume: F6
+  - latex: 'f_\ast'
+    meaning: the direct image of subsets under a map f
+    concept: set-image
+    volume: F6
+  - latex: 'f^\ast'
+    meaning: the inverse image of subsets under a map f
+    concept: preimage
     volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'

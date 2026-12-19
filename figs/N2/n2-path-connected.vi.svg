@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.05pt" height="141.05pt" viewBox="0 0 348.05 141.05">
 <!-- figure n2-path-connected from figs/N2/n2-path-connected.py, function path_connected; fig:top-path-connected -->
-<metadata id="m3-figure">{"name": "n2-path-connected", "source": "figs/N2/n2-path-connected.py", "function": "path_connected", "labels": ["fig:top-path-connected"], "sha256": "b4235abaa646f0391797909ecbba87daf468bed7b4749d4e59505c2a47fddf25", "alt": "Two panels. The first shows a shaded ring between circles of radius 1 and 2, both dashed. A path starts at a point p in the lower left part of the ring, goes outward a little, follows a circle of radius 1.5 around the hole through the bottom, and goes outward to a point q in the upper right part. The second shows two shaded half planes, left of x = -1 and right of x = 1, with solid edges and an empty strip between them. A dashed curve from a point p on the left to a point q on the right crosses the empty strip."}</metadata>
+<metadata id="m3-figure">{"name": "n2-path-connected", "source": "figs/N2/n2-path-connected.py", "function": "path_connected", "labels": ["fig:top-path-connected"], "sha256": "29e441f3cc1e7dd35d61db4c038a9159d2ddaa6885c6e94cfc62d0189e121437", "alt": "Two panels. The first shows a shaded ring between circles of radius 1 and 2, both dashed. A path starts at a point p in the lower left part of the ring, goes outward a little, follows a circle of radius 1.5 around the hole through the bottom, and goes outward to a point q in the upper right part. The second shows two shaded half planes, left of x = -1 and right of x = 1, with solid edges and an empty strip between them. A dashed curve from a point p on the left to a point q on the right crosses the empty strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,7 +98,7 @@
 <use xlink:href="#glyph-0-0" x="29.227" y="65.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="111.915" y="45.711"/>
+<use xlink:href="#glyph-0-1" x="97.872" y="38.701"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="24.947" y="132.711"/>

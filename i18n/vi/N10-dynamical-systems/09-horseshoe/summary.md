@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/N10-dynamical-systems/09-horseshoe/summary.md
+source_hash: "fd1a6442"
+translator: agent
+reviewed_by: ""
+---
+
+- Ánh xạ móng ngựa giãn hình vuông đơn vị theo thừa số $3$, ép nó theo thừa số $\frac13$ và gập nó trở lại ngang qua chính nó (@def:hors-horseshoe, @eq:hors-map, @fig:hors-construction). Trên hai dải thẳng đứng nó là afin, và tọa độ thứ nhất của nó đi theo ánh xạ lều $T$ của @eq:hors-tent. Các điểm có cả quỹ đạo ở lại trong hình vuông tạo thành $\Lambda = C \times C$, một tập Cantor (@prop:hors-product-cantor, @fig:hors-cantor-product).
+- Mã của một điểm liệt kê các dải mà quỹ đạo của nó đi qua (@def:hors-itinerary, @fig:hors-nested). Hành trình của $T$ là một phép đồng phôi từ $C$ lên $\Sigma_2$ (@lem:hors-tent-itinerary), và mã là một phép liên hợp từ $f$ trên $\Lambda$ tới phép dịch hai phía (@thm:hors-horseshoe-conjugacy). Vậy $f$ có $2^n$ điểm có chu kỳ $n$, trù mật trong $\Lambda$, và một quỹ đạo trù mật (@prop:hors-periodic, @ex:hors-period-three).
+- Một tập hyperbolic mang một phép tách thành một hướng bị co và một hướng bị giãn, bất biến dưới đạo hàm (@def:hors-hyperbolic-set). Phép tách là duy nhất và liên tục (@thm:hors-hyperbolic). Các nón bất biến với độ giãn đều cho phép tách này (@prop:hors-cones, @eq:hors-cone-bound). Một vi phôi Anosov là hyperbolic trên cả đa tạp, và ánh xạ con mèo là ví dụ (@def:hors-anosov, @prop:hors-cat-anosov, @fig:hors-cat).
+- Mọi điểm của một tập hyperbolic có các đa tạp ổn định và không ổn định địa phương (@eq:hors-local-sets, @prop:hors-local-manifolds). Móng ngựa có một cấu trúc tích địa phương, $[p, q] = (x_p, y_q)$ (@def:hors-local-product, @ex:hors-local-product), và nó có tính giãn cách (@prop:hors-expansive).
+- Ánh xạ Hénon $H(x, y) = (1 - a x^2 + y, bx)$ là một vi phôi của mặt phẳng, liên hợp với $F$ của @eq:hors-henon-f (@def:hors-henon-map, @eq:hors-henon). Trên ngưỡng @eq:hors-threshold các quỹ đạo của nó ở lại trong hình vuông $Q$ được mã hóa bằng dấu của các tọa độ thứ nhất, nhờ một ánh xạ co trên các dãy (@eq:hors-henon-recurrence, @eq:hors-floor, @eq:hors-contraction, @thm:hors-henon, @fig:hors-henon-square, @fig:hors-cones). Các quỹ đạo tuần hoàn và chính tập này được tính bằng @alg:hors-periodic và @alg:hors-henon. Móng ngựa còn tồn tại dưới các thay đổi $C^1$ nhỏ của ánh xạ (@thm:hors-persistence). Với $a = 1.4$ và $b = 0.3$ ánh xạ có tập hút của @fig:hors-henon-attractor.
+- Theo bổ đề lambda, một đường cong cắt đa tạp ổn định của một điểm yên ngựa bị các bước lặp thuận giãn ra dọc theo đa tạp không ổn định (@thm:hors-lambda-lemma, @fig:hors-lambda). Một điểm đồng luân hoành cho một móng ngựa của một bước lặp gần quỹ đạo đồng luân (@thm:hors-smale-birkhoff). Chứng minh trong một mô hình tuyến tính là @eq:hors-excursion, @eq:hors-model-map và @fig:hors-homoclinic.
+- Một dòng có một móng ngựa khi một trong các ánh xạ Poincaré của nó có một móng ngựa: các bộ dao động có ngoại lực, một điểm yên ngựa tiêu điểm có một quỹ đạo đồng luân và @eq:hors-shilnikov (@prop:hors-shilnikov), và các phương trình Lorenz.

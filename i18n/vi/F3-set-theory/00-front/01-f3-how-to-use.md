@@ -14,7 +14,7 @@ Mười một chương của cuốn sách này trong bốn phần, với tên ng
 
 ## Vì sao nên đọc
 
-Lý thuyết tập hợp là nền móng mà phần còn lại của toán học đứng trên đó. Một nhà giải tích lấy một iđêan tối đại là đang dùng tiên đề chọn. Một nhà đại số lấy một cơ sở của một không gian vectơ vô hạn chiều cũng vậy, và một nhà tô pô lấy tích của vô hạn không gian compact cũng vậy. Trong mỗi trường hợp, chứng minh dùng dạng của tiên đề chọn gọi là bổ đề Zorn, mà Chương 7 chứng minh. Khi một chứng minh tiếp tục “và cứ thế” vượt qua các số tự nhiên, nó dùng đệ quy siêu hạn của Chương 4. Một thư viện toán học hình thức như Mathlib định nghĩa số thứ tự và bản số như cuốn sách này, và mục cuối của mỗi chương cho thấy chúng. Các cuốn sách sau này về phương pháp forcing, lý thuyết mô hình và nền tảng toán học bắt đầu từ đây.
+Lý thuyết tập hợp là nền móng mà phần còn lại của toán học đứng trên đó. Một nhà giải tích lấy một iđêan tối đại là đang dùng tiên đề chọn. Một nhà đại số lấy một cơ sở của một không gian vectơ vô hạn chiều cũng vậy, và một nhà tôpô lấy tích của vô hạn không gian compact cũng vậy. Trong mỗi trường hợp, chứng minh dùng dạng của tiên đề chọn gọi là bổ đề Zorn, mà Chương 7 chứng minh. Khi một chứng minh tiếp tục “và cứ thế” vượt qua các số tự nhiên, nó dùng đệ quy siêu hạn của Chương 4. Một thư viện toán học hình thức như Mathlib định nghĩa số thứ tự và bản số như cuốn sách này, và mục cuối của mỗi chương cho thấy chúng. Các cuốn sách sau này về phương pháp forcing, lý thuyết mô hình và nền tảng toán học bắt đầu từ đây.
 
 Khi đọc xong cuốn sách, bạn có thể:
 

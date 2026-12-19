@@ -60,7 +60,7 @@ def hyperbolas(c):
     for p, q in zip(POW[:4], POW[1:4]):
         c.arrow((p[0] * sx, p[1] * sx), (q[0] * sx, q[1] * sx), color="ink", width=style.CTRL)
     names = ["1", r"\varepsilon", r"\varepsilon^2", r"\varepsilon^3"]
-    for (a, b), n, pos in zip(POW, names, ["below right", "above left", "below right", "above left"]):
+    for (a, b), n, pos in zip(POW, names, ["below left", "above left", "below right", "above left"]):
         c.label((a * sx, b * sx), n, pos=pos, size="scriptsize", color="ink", halo=True)
     x0, y0 = 0.5 * sx, -4.4 * sx
     c.path([(x0, y0), (x0 + 0.4, y0)], color="series1", width=style.VECTOR)

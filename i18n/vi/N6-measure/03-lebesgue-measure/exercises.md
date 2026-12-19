@@ -94,13 +94,13 @@ Cho $E \subseteq \mathbb{R}$ đo được Lebesgue với $m(E) > 0$. Chứng min
 :::
 
 ::: exercise exr:omeas-metric-outer {level=4}
-Một độ đo ngoài $\mu^*$ trên $\mathbb{R}^n$ là một *độ đo ngoài metric* nếu $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$ mỗi khi khoảng cách giữa $A$ và $B$ dương. Chứng minh rằng mọi tập đóng, và do đó mọi tập Borel, đều đo được Carathéodory đối với một độ đo ngoài metric. Với một tập đóng $F$ và một tập thử $E$, dùng các tập $R_j = \{ x \in E \setminus F : \frac{1}{j+1} \le d(x, F) < \frac1j \}$.
+Một độ đo ngoài $\mu^*$ trên $\mathbb{R}^n$ là một *độ đo ngoài mêtric* nếu $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$ mỗi khi khoảng cách giữa $A$ và $B$ dương. Chứng minh rằng mọi tập đóng, và do đó mọi tập Borel, đều đo được Carathéodory đối với một độ đo ngoài mêtric. Với một tập đóng $F$ và một tập thử $E$, dùng các tập $R_j = \{ x \in E \setminus F : \frac{1}{j+1} \le d(x, F) < \frac1j \}$.
 :::
 
 ::: exercise exr:omeas-caratheodory-linear {level=4}
 Với $E \subseteq \mathbb{R}^2$ và $\delta > 0$, cho $\Lambda_\delta(E)$ là cận dưới đúng của $\sum_j \operatorname{diam} U_j$ trên mọi phủ đếm được của $E$ bằng các tập $U_j$ có đường kính nhỏ hơn $\delta$, và cho $\Lambda(E) = \lim_{\delta \to 0} \Lambda_\delta(E)$. Đây là độ đo tuyến tính của Carathéodory [@caratheodory1914].
 
-1. Chứng minh rằng $\Lambda$ là một độ đo ngoài metric, nên các tập đo được của nó chứa các tập Borel theo @exr:omeas-metric-outer.
+1. Chứng minh rằng $\Lambda$ là một độ đo ngoài mêtric, nên các tập đo được của nó chứa các tập Borel theo @exr:omeas-metric-outer.
 2. Chứng minh rằng đoạn thẳng $[0, 1] \times \{0\}$ có $\Lambda$ bằng $1$.
 3. Chứng minh rằng hình vuông đơn vị có $\Lambda$ bằng $\infty$.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.9pt" height="190.87pt" viewBox="0 0 190.9 190.87">
 <!-- figure a1-covariance-ellipse from figs/A1/a1-covariance-ellipse.py, function cov_ellipse; fig:covariance-ellipse -->
-<metadata id="m3-figure">{"name": "a1-covariance-ellipse", "source": "figs/A1/a1-covariance-ellipse.py", "function": "cov_ellipse", "labels": ["fig:covariance-ellipse"], "sha256": "0180e2ed2c48a0708e0da41fbdf0dd44e528788f3a0ebcf16295e31d27487526", "alt": "Five points on a grid around the origin, and a tilted ellipse centred at the origin with its long axis along the line y = x. Two arrows from the origin mark the half-axes: one of length 3 along (1, 1) and one of length 1 along (-1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-covariance-ellipse", "source": "figs/A1/a1-covariance-ellipse.py", "function": "cov_ellipse", "labels": ["fig:covariance-ellipse"], "sha256": "87387533bbee8930f912ad9ebf0aa878b45dfb268d2a39cd73283ee378abb3b6", "alt": "Five points on a grid around the origin, and a tilted ellipse centred at the origin with its long axis along the line y = x. Two arrows from the origin mark the half-axes: one of length 3 along (1, 1) and one of length 1 along (-1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,9 +75,6 @@
 <use xlink:href="#glyph-0-2" x="72.392" y="106.65"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="112.983" y="106.65"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="156.154" y="106.666"/>
 </g>
 <g fill="#1f2328">
@@ -89,22 +86,25 @@
 <use xlink:href="#glyph-0-2" x="85.247" y="121.535"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="85.247" y="78.364"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="85.247" y="35.17"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="86.012" y="105.901"/>
 </g>
-<g fill="#962c54">
-<use xlink:href="#glyph-1-0" x="119.907" y="46.587"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-2" x="112.983" y="93.222"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-2" x="97.52" y="78.364"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-0" x="125.567" y="46.587"/>
+<use xlink:href="#glyph-1-0" x="118.264" y="44.972"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="132.529" y="48.469"/>
+<use xlink:href="#glyph-2-0" x="123.924" y="44.972"/>
+</g>
+<g fill="#962c54">
+<use xlink:href="#glyph-3-0" x="130.886" y="46.854"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="63.869" y="83.275"/>

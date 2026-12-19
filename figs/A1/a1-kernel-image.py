@@ -24,18 +24,21 @@ assert 0.5 < abs(EYE @ K) / np.linalg.norm(K) < 0.7         # K is the normal of
 
 @figure("a1-kernel-image", size=(FULL, 2.4), panels=2, view=VIEW)
 def kernel_image(a, b):
-    for c in (a, b):
-        c.axes3(length=(1.8, 1.8, 2.3), labels=("x", "y", "z"))
+    a.axes3(length=(1.8, 1.8, 2.3), labels=("x", "y", "z"))
+    # in (b) the y-axis is behind the patch and its end is crowded by A e1 and A e2; (a) names it in the same view
+    b.axes3(length=(1.8, 1.8, 2.3), labels=("x", "", "z"))
     a.segment3(-1.5 * K, 1.5 * K, color="accent", width=style.CURVE)
-    a.arrow3((0, 0, 0), K, color="ink", label=r"(1, 1, -1)", pos="right")
+    a.arrow3((0, 0, 0), K, color="ink", label=r"(1, 1, -1)", pos="above right")
     a.point(0.0 * K)
-    a.label(-1.4 * K, r"\ker A", pos="right", color="accent")
+    a.label(-1.4 * K, r"\ker A", pos="above right", color="accent")
     u, v = COLS[0], COLS[1]
     s0, s1 = -0.7, 1.25
     patch = [s0 * u + s0 * v, s1 * u + s0 * v, s1 * u + s1 * v, s0 * u + s1 * v]
     b.polygon3(patch, k=0.8, opacity=0.7)
-    for j, (col, where) in enumerate(zip(COLS, ("below right", "left", "above"), strict=True)):
-        b.arrow3((0, 0, 0), col, label=rf"A\mathbf{{e}}_{j + 1}", pos=where)
-    b.label(s1 * u + s0 * v, r"\operatorname{im} A", pos="below", color="accent")
+    # each label sits inside the patch, at a point along its arrow, clear of the edges of the patch
+    for j, (col, at, where) in enumerate(zip(COLS, (0.7, 0.6, 0.75), ("below", "left", "left"), strict=True)):
+        b.arrow3((0, 0, 0), col)
+        b.label(at * col, rf"A\mathbf{{e}}_{j + 1}", pos=where)
+    b.label(-0.15 * u - 0.3 * v, r"\operatorname{im} A", pos="center", color="accent")
     a.caption = "the kernel, in the domain"
     b.caption = "the image, in the target"

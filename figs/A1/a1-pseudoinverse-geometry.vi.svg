@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="181.28pt" viewBox="0 0 378.1 181.28">
 <!-- figure a1-pseudoinverse-geometry from figs/A1/a1-pseudoinverse-geometry.py, function pinv; fig:pseudoinverse-geometry -->
-<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "535252f4d1c3a27520ccb81b44e2b0260b3a88340b2917ed77299fcc606f8e92", "alt": "Left: the row space and the null space of A as two perpendicular lines, the line of solutions of A x = p parallel to the null space, and x+ at the foot of the perpendicular from 0. Right: the column space line, the point b off the line, and its projection p."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "6149fe20f81b452159e24b99fd5738b9dc427cea90ecd4af34540570a78e7430", "alt": "Left: the row space and the null space of A as two perpendicular lines, the line of solutions of A x = p parallel to the null space, and x+ at the foot of the perpendicular from 0. Right: the column space line, the point b off the line, and its projection p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,10 +185,10 @@
 <use xlink:href="#glyph-2-1" x="24.219" y="38.061"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="104.12" y="80.273"/>
+<use xlink:href="#glyph-3-0" x="108.524" y="73.751"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-4-0" x="109.13" y="76.923"/>
+<use xlink:href="#glyph-4-0" x="113.535" y="70.401"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="61.062" y="44.556"/>

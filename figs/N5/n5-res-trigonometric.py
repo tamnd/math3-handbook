@@ -30,17 +30,30 @@ ALT = ("Two panels. Left: the unit circle in the complex plane, a filled point a
        "the graph starts at 1/3, rises to 1 at t = pi and falls back to 1/3.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-res-trigonometric", size=(FULL, 1.8), panels=2, share=False, aspect="equal", alt=ALT)
 def trig(a, b):
     a.view(-4.3, 1.6, -1.45, 1.55)
-    a.axes(-4.1, 1.3, -1.3, 1.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-3, -2, -1, 1],
+    halo_axes(a, -4.1, 1.3, -1.3, 1.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-3, -2, -1, 1],
            yticks=[1], zero="")
     a.circle((0, 0), 1, color="accent", width=1.2)
+    n0 = len(a.items)
     a.point((A, 0), label=r"-2 + \sqrt3", pos="above left", color="accent")
+    for it in a.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the unit circle runs through the label
     a.point((B, 0), label=r"-2 - \sqrt3", pos="above", hollow=True)
     a.caption = "the poles of $F$"
     b.view(-0.6, 7.1, -0.7, 3.6)
-    b.axes(0, 6.6, 0, 3.2, xlabel=r"\theta", ylabel="", xticks=[math.pi, 2 * math.pi],
+    halo_axes(b, 0, 6.6, 0, 3.2, xlabel=r"\theta", ylabel="", xticks=[math.pi, 2 * math.pi],
            xticklabels=[r"\pi", r"2\pi"], yticks=[1, 3], yticklabels=[r"\frac13", "1"], zero="0")
     pts = [(2 * math.pi * k / N, 3 * g[k]) for k in range(N + 1)]
     b.region([(0, 0)] + pts + [(2 * math.pi, 0)], color="accent", k=0.85)

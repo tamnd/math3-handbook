@@ -40,4 +40,4 @@ def scores(c):
         c.point(f, color="accent", hollow=True, r=2.2)
         c.point(p, color="ink", r=1.5)
     c.label(FEET[0], r"z_{11} = -3\sqrt2", pos="below right", size="footnotesize")
-    c.label(FEET[3], r"z_{41} = z_{51} = 2\sqrt2", pos="left", size="footnotesize", gap=7)
+    c.label(FEET[3], r"z_{41} = z_{51} = 2\sqrt2", pos="left", size="footnotesize", gap=7, halo=True)  # it crosses the y axis

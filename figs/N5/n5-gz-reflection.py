@@ -36,9 +36,18 @@ def piece(a, b):
     return pts
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-gz-reflection", size=(FULL * 0.55, 1.7), aspect="auto", alt=ALT)
 def reflection(c):
-    c.axes(-1.5, 2.5, -8, 8, xlabel="x", ylabel="", xticks=[-1, 1, 2], yticks=[-6, -3, 3, 6])
+    halo_axes(c, -1.5, 2.5, -8, 8, xlabel="x", ylabel="", xticks=[-1, 1, 2], yticks=[-6, -3, 3, 6])
     for n in (-1, 0, 1, 2):
         c.segment((n, -8), (n, 8), color="muted", dash="dashed")
     for a, b in [(-1.5, -1 - 1e-4), (-1 + 1e-4, -1e-4), (1e-4, 1 - 1e-4), (1 + 1e-4, 2 - 1e-4), (2 + 1e-4, 2.5)]:

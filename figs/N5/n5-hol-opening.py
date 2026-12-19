@@ -28,19 +28,29 @@ ALT = ("Two panels. Left: a square grid of seven vertical and seven horizontal l
        "upper half plane, with the point 2i marked where two of them cross at a right angle.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-hol-opening", size=(FULL, 2.2), panels=2, share=False, ratios=(1, 1.6), alt=ALT)
 def opening(a, b):
     a.view(-0.25, 1.75, -0.25, 1.75)
-    a.axes(-0.1, 1.65, -0.1, 1.65, xlabel="x", ylabel="y", xticks=[1], yticks=[1])
+    halo_axes(a, -0.1, 1.65, -0.1, 1.65, xlabel="x", ylabel="y", xticks=[1], yticks=[1])
     for k in KS:
         a.segment((k, 0), (k, 1.5), color="series1", width=0.6)
         a.segment((0, k), (1.5, k), color="series2", width=0.6)
     a.point((1, 1), label="1 + i", pos="above right")
     a.caption = "the grid in the $z$-plane"
     b.view(-2.5, 2.5, -0.25, 4.7)
-    b.axes(-2.4, 2.4, -0.1, 4.6, xlabel="u", ylabel="v", xticks=[-2, 2], yticks=[2, 4])
+    halo_axes(b, -2.4, 2.4, -0.1, 4.6, xlabel="u", ylabel="v", xticks=[-2, 2], yticks=[2, 4])
     for k in KS:
         b.curve([((complex(k, t) ** 2).real, (complex(k, t) ** 2).imag) for t in TS], color="series1", width=0.6)
         b.curve([((complex(t, k) ** 2).real, (complex(t, k) ** 2).imag) for t in TS], color="series2", width=0.6)
-    b.point((0, 2), label="2i", pos="above right")
+    b.point((0, 2))
+    b.label((0, 2), "2i", pos="above right", halo=True)  # on the grid curves
     b.caption = "its image under $z^2$"

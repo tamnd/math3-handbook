@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.16pt" height="154.98pt" viewBox="0 0 304.16 154.98">
 <!-- figure g2-erl-klein-disc from figs/G2/g2-erl-klein-disc.py, function discs; fig:erl-klein-disc -->
-<metadata id="m3-figure">{"name": "g2-erl-klein-disc", "source": "figs/G2/g2-erl-klein-disc.py", "function": "discs", "labels": ["fig:erl-klein-disc"], "sha256": "7c22de48fa91b0112337d278569d76e0ccc09d1a743bc4829eae0e2c3fffa433", "alt": "Two discs side by side. Left: three straight chords cross at a point P, and a fourth chord L lies in the lower right and meets none of them. Right: the same four lines in the Poincare disc are arcs of circles. The three arcs cross at the image of P, the fourth arc L meets none of them, and each arc ends at the same two points of the circle as its chord on the left."}</metadata>
+<metadata id="m3-figure">{"name": "g2-erl-klein-disc", "source": "figs/G2/g2-erl-klein-disc.py", "function": "discs", "labels": ["fig:erl-klein-disc"], "sha256": "dbf521512cc4f42ab3002c5311163cd9490517834f25f0b17f0e058d72765525", "alt": "Two discs side by side. Left: three straight chords cross at a point P, and a fourth chord L lies in the lower right and meets none of them. Right: the same four lines in the Poincare disc are arcs of circles. The three arcs cross at the image of P, the fourth arc L meets none of them, and each arc ends at the same two points of the circle as its chord on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,7 +69,7 @@
 <path fill="#1f2328" d="M 101.19 126.97 C 101.19 126.31 100.66 125.78 100 125.78 C 99.34 125.78 98.81 126.31 98.81 126.97 C 98.81 127.63 99.34 128.16 100 128.16 C 100.66 128.16 101.19 127.63 101.19 126.97 Z M 101.19 126.97 "/>
 <path fill="#1f2328" d="M 136.19 70.97 C 136.19 70.31 135.66 69.78 135 69.78 C 134.34 69.78 133.8 70.31 133.8 70.97 C 133.8 71.63 134.34 72.16 135 72.16 C 135.66 72.16 136.19 71.63 136.19 70.97 Z M 136.19 70.97 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="43.126" y="54.734"/>
+<use xlink:href="#glyph-0-0" x="41.571" y="54.819"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="109.481" y="95.724"/>
@@ -106,7 +106,7 @@
 <path fill="#1f2328" d="M 266.34 126.97 C 266.34 126.31 265.8 125.78 265.14 125.78 C 264.49 125.78 263.95 126.31 263.95 126.97 C 263.95 127.63 264.49 128.16 265.14 128.16 C 265.8 128.16 266.34 127.63 266.34 126.97 Z M 266.34 126.97 "/>
 <path fill="#1f2328" d="M 301.34 70.97 C 301.34 70.31 300.8 69.78 300.14 69.78 C 299.48 69.78 298.95 70.31 298.95 70.97 C 298.95 71.63 299.48 72.16 300.14 72.16 C 300.8 72.16 301.34 71.63 301.34 70.97 Z M 301.34 70.97 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="216.328" y="59.568"/>
+<use xlink:href="#glyph-0-0" x="214.773" y="59.653"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="258.711" y="85.18"/>

@@ -65,16 +65,25 @@ ALT = ("Left: the graph of zeta on the real line from -10 to 10. It is close to 
        "-10.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-gz-zeta-real", size=(FULL, 1.6), panels=2, share=False, aspect="auto", alt=ALT)
 def zeta_real(a, b):
-    a.axes(-10, 10, -3, 4, xlabel="x", ylabel="", xticks=[-10, -5, 5], yticks=[-2, 2, 4], zero="")
+    halo_axes(a, -10, 10, -3, 4, xlabel="x", ylabel="", xticks=[-10, -5, 5], yticks=[-2, 2, 4], zero="")
     a.segment((1, -3), (1, 4), color="muted", dash="dashed")
     a.curve(piece(-10, 1 - 1e-3, -3, 4, n=800), color="accent")
     a.curve(piece(1 + 1e-3, 10, -3, 4, n=800), color="accent")
     a.point((0, -0.5))
     a.point((2, math.pi ** 2 / 6), label=r"\pi^2/6", pos="above right")
     a.caption = r"$\zeta(x)$"
-    b.axes(-10, 0, -1, 1, xlabel="x", ylabel="", xticks=[-10, -8, -6, -4, -2], yticks=[-1, 1], origin=(0, 0))
+    halo_axes(b, -10, 0, -1, 1, xlabel="x", ylabel="", xticks=[-10, -8, -6, -4, -2], yticks=[-1, 1], origin=(0, 0))
     b.curve(piece(-10, -0.01, -1, 1, scale=100.0, n=800), color="accent")
     for n in range(1, 6):
         b.point((-2.0 * n, 0))

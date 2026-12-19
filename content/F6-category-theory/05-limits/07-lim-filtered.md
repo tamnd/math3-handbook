@@ -24,7 +24,7 @@ Three kinds of categories are filtered.
 2. A category with a terminal object $1$. For parallel $u, v \colon i \to j$, the composites of $u$ and $v$ with the morphism $j \to 1$ are equal, since there is only one morphism $i \to 1$.
 3. The opposite of the poset of the open neighbourhoods of a point $a$ in a space. Two neighbourhoods $U$ and $V$ contain the neighbourhood $U \cap V$, which is an upper bound in the opposite order.
 
-The discrete category with two objects is not filtered, since condition 2 fails. The parallel pair is not filtered: its two morphisms $u, v \colon 0 \to 1$ are different, and the only morphism out of $1$ is $1_1$. The category $\mathsf{B}G$ of a group $G \ne \{e\}$ is not filtered either, since $w g = w$ fails for $g \ne e$. So a coproduct and a coequalizer are not filtered colimits.
+The discrete category with two objects is not filtered, since condition 2 fails. The parallel pair is not filtered: its two morphisms $u, v \colon 0 \to 1$ are different, and the only morphism out of $1$ is $1_1$. The category $\mathsf{B}G$ of a group $G \ne \{e\}$ is not filtered either, since $w g = w$ fails for $g \ne e$. So the shapes of a coproduct and of a coequalizer are not filtered.
 
 The three conditions give cocones over the finite pieces of $J$. A finite category has finitely many objects and morphisms.
 

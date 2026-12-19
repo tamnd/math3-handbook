@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="131.45pt" viewBox="0 0 377.74 131.45">
 <!-- figure g2-erl-three-geometries from figs/G2/g2-erl-three-geometries.py, function three; fig:erl-three-geometries -->
-<metadata id="m3-figure">{"name": "g2-erl-three-geometries", "source": "figs/G2/g2-erl-three-geometries.py", "function": "three", "labels": ["fig:erl-three-geometries"], "sha256": "914c9aaac4830956fb51b0322558ecd1aa4fb7007f3322075cecf8dea1d450b0", "alt": "Three panels, each with a shaded triangle hanging below a corner A, with the sides 1, 1 and 1.2. Left: on a sphere the sides bulge outward. Middle: a flat triangle with straight sides. Right: in a disc, with straight sides, the triangle of the hyperbolic plane looks smaller and its base corners are nearer to each other."}</metadata>
+<metadata id="m3-figure">{"name": "g2-erl-three-geometries", "source": "figs/G2/g2-erl-three-geometries.py", "function": "three", "labels": ["fig:erl-three-geometries"], "sha256": "4619ae4386eb6ad6f4cb54b37302d510970503cccbc0413c65d22039b1d6d34f", "alt": "Three panels, each with a shaded triangle hanging below a corner A, with the sides 1, 1 and 1.2. Left: on a sphere the sides bulge outward. Middle: a flat triangle with straight sides. Right: in a disc, with straight sides, the triangle of the hyperbolic plane looks smaller and its base corners are nearer to each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,10 +123,10 @@
 <use xlink:href="#glyph-0-0" x="317.049" y="51.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="288.569" y="101.135"/>
+<use xlink:href="#glyph-0-1" x="287.609" y="94.236"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="346.575" y="101.233"/>
+<use xlink:href="#glyph-0-2" x="347.534" y="94.25"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="301.458" y="76.401"/>

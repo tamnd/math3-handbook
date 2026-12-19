@@ -36,7 +36,8 @@ POS = ["below", "below", "below"]
 
 @figure("n2-limit-along-lines", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def lines(c):
-    c.axes(-2.1, 2.1, -0.75, 0.72, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[])
+    c.axes(-2.1, 2.1, -0.75, 0.72, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[], zero="")
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     for k, m in enumerate(MS):
         c.function(g(m), -2, 2, color=f"series{k + 1}", dash=["solid", "dashed", "dotted"][k], width=1.1)
     for k, m in enumerate(MS):

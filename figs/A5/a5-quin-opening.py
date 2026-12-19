@@ -39,7 +39,12 @@ ALT = ("Three complex planes side by side, each with five dots for the roots of 
 
 def plane(c, key):
     c.axes(-2.2, 2.2, -1.8, 1.8, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=(-1, 1),
-           yticks=(-1, 1), zero="")
+           yticks=(-1, 1), xticklabels=("", ""), yticklabels=("", ""), zero="")
+    # The labels of the ticks sit inside the circle of radius 2^(1/5), so that it does not cross them.
+    c.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=3)
+    c.label((1, 0), "1", pos="below left", size="footnotesize", gap=3)
+    c.label((0, 1), "1", pos="below left", size="footnotesize", gap=3)
+    c.label((0, -1), "-1", pos="above left", size="footnotesize", gap=3)
     if key == "F20":
         c.circle((0, 0), R5, color="muted", width=0.5, dash="dashed")
     for z in ROOTS[key]:

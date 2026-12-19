@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="197.56pt" viewBox="0 0 377.47 197.56">
 <!-- figure s17-finv-restrict from figs/S17/s17-finv-restrict.py, function restrict; fig:finv-restrict -->
-<metadata id="m3-figure">{"name": "s17-finv-restrict", "source": "figs/S17/s17-finv-restrict.py", "function": "restrict", "labels": ["fig:finv-restrict"], "sha256": "ad5aaac2e4b893acd65deb98e06280dfe1c99e62ffc8bc40307ceda22185d52f", "alt": "Left: the right half of the parabola y = x squared, from the origin to (2, 4), and the dashed curve y = square root of x from the origin to (4, 2), mirror images in the dotted line y = x. Right: the left half of the parabola, from (-2, 4) to the origin, and the dashed curve y = minus the square root of x from the origin to (4, -2)."}</metadata>
+<metadata id="m3-figure">{"name": "s17-finv-restrict", "source": "figs/S17/s17-finv-restrict.py", "function": "restrict", "labels": ["fig:finv-restrict"], "sha256": "d04c72d7a1649cba3ca85da48f3eee0ede69ac2988e82749e76263f750d7f303", "alt": "Left: the right half of the parabola y = x squared, from the origin to (2, 4), and the dashed curve y = square root of x from the origin to (4, 2), mirror images in the dotted line y = x. Right: the left half of the parabola, from (-2, 4) to the origin, and the dashed curve y = minus the square root of x from the origin to (4, -2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,7 +137,7 @@
 <use xlink:href="#glyph-1-2" x="54.562" y="26.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="55.297" y="125.051"/>
+<use xlink:href="#glyph-1-3" x="66.052" y="125.051"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="87.663" y="26.347"/>
@@ -158,17 +158,17 @@
 <use xlink:href="#glyph-1-6" x="160.241" y="81.204"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-7" x="105.662" y="71.544"/>
+<use xlink:href="#glyph-1-7" x="116.623" y="91.888"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-8" x="112.159" y="71.544"/>
+<use xlink:href="#glyph-1-8" x="123.12" y="91.888"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-9" x="119.528" y="72.872"/>
+<use xlink:href="#glyph-1-9" x="130.489" y="93.216"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#892c96" stroke-miterlimit="10" d="M -55.33 75.55 L -51.02 75.55 " transform="matrix(0.998, 0, 0, -0.998, 179.565, 141.147)"/>
+<path fill="none" stroke-width="0.319" stroke="#892c96" stroke-miterlimit="10" d="M -55.33 75.55 L -51.02 75.55 " transform="matrix(0.998, 0, 0, -0.998, 190.525, 161.491)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-10" x="124.355" y="71.544"/>
+<use xlink:href="#glyph-1-10" x="135.316" y="91.888"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="60.206" y="189.729"/>
@@ -236,9 +236,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="252.124" y="26.601"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="252.859" y="125.051"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="218.813" y="26.347"/>

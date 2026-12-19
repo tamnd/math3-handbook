@@ -48,9 +48,10 @@ def chain_curve(a, b):
                width=0.5, closed=True)
     a.circle((0, 0), 1, color="accent", width=1.2)
     a.arrow(P0, P0 + 0.25 * GRAD, label=r"\nabla f", pos="right", width=0.9)
-    a.arrow(P0, P0 + 0.6 * VEL, label=r"\boldsymbol{\gamma}'", pos="left", color="accent", width=0.9)
+    a.arrow(P0, P0 + 0.6 * VEL, color="accent", width=0.9)
+    a.label((P0[0] + 0.6 * VEL[0], 1.38), r"\boldsymbol{\gamma}'", pos="center", color="accent")
     a.point(P0)
-    a.label((0.6, -0.7), r"\boldsymbol{\gamma}", pos="below right", color="accent")
+    a.label((0.75, -1.35), r"\boldsymbol{\gamma}", pos="center", color="accent")
     a.caption = "the plane"
     b.axes(0, 2 * math.pi, 0, 2.2, xlabel="t", ylabel=r"\varphi", xticks=(math.pi / 2, math.pi, 3 * math.pi / 2,
            2 * math.pi), xticklabels=(r"\pi/2", r"\pi", r"3\pi/2", r"2\pi"), yticks=(1, 2))

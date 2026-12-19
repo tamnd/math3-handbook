@@ -21,4 +21,4 @@ def height(c):
     c.point((0.5, -0.75), color="accent")
     c.label((3, 1.5), "f(3)", pos="right", size="footnotesize", color="accent")
     c.label((-1, 1.5), "f(-1)", pos="left", size="footnotesize", color="accent")
-    c.label((0.5, -0.75), r"f(\tfrac12)", pos="below right", size="footnotesize", color="accent")
+    c.label((0.5, -0.75), r"f(\tfrac12)", pos="below left", size="footnotesize", color="accent")

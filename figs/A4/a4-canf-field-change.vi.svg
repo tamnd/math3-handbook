@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.35pt" height="162.03pt" viewBox="0 0 330.35 162.03">
 <!-- figure a4-canf-field-change from figs/A4/a4-canf-field-change.py, function field_change; fig:canf-field-change -->
-<metadata id="m3-figure">{"name": "a4-canf-field-change", "source": "figs/A4/a4-canf-field-change.py", "function": "field_change", "labels": ["fig:canf-field-change"], "sha256": "21cd81fa51ed39acefbf097e79cf88bdc9ccd7e6e27e4392edca1b2870b4eb98", "alt": "Two panels. Left: the plane with its axes, the unit circle, and a dashed circle of radius root 2. Two arrows e1 and e2 on the unit circle, and their images A e1 = (1, 1) and A e2 = (-1, 1) on the larger circle, each turned 45 degrees to the left. Right: the complex plane with the points 1 + i and 1 - i, mirror images across the real axis."}</metadata>
+<metadata id="m3-figure">{"name": "a4-canf-field-change", "source": "figs/A4/a4-canf-field-change.py", "function": "field_change", "labels": ["fig:canf-field-change"], "sha256": "4d80239b0cd46e4d115978447659bd38d39958d3ddb377686831ee1f08a7bb5a", "alt": "Two panels. Left: the plane with its axes, the unit circle, and a dashed circle of radius root 2. Two arrows e1 and e2 on the unit circle, and their images A e1 = (1, 1) and A e2 = (-1, 1) on the larger circle, each turned 45 degrees to the left. Right: the complex plane with the points 1 + i and 1 - i, mirror images across the real axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,11 +99,11 @@
 <use xlink:href="#glyph-1-0" x="114.718" y="91.442"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="111.705" y="38.195"/>
-<use xlink:href="#glyph-0-0" x="117.971" y="38.195"/>
+<use xlink:href="#glyph-0-1" x="112.973" y="36.927"/>
+<use xlink:href="#glyph-0-0" x="119.239" y="36.927"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-1-0" x="120.984" y="40.067"/>
+<use xlink:href="#glyph-1-0" x="122.252" y="38.799"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="59.884" y="38.195"/>
@@ -112,11 +112,11 @@
 <use xlink:href="#glyph-1-1" x="62.897" y="40.067"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="33.483" y="38.195"/>
-<use xlink:href="#glyph-0-0" x="39.749" y="38.195"/>
+<use xlink:href="#glyph-0-1" x="13.239" y="36.927"/>
+<use xlink:href="#glyph-0-0" x="19.505" y="36.927"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-1-1" x="42.761" y="40.067"/>
+<use xlink:href="#glyph-1-1" x="22.518" y="38.799"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="59.113" y="153.968"/>

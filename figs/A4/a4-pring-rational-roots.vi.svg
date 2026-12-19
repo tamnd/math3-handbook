@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="207.04pt" viewBox="0 0 377.47 207.04">
 <!-- figure a4-pring-rational-roots from figs/A4/a4-pring-rational-roots.py, function rational_roots; fig:pring-rational-roots -->
-<metadata id="m3-figure">{"name": "a4-pring-rational-roots", "source": "figs/A4/a4-pring-rational-roots.py", "function": "rational_roots", "labels": ["fig:pring-rational-roots"], "sha256": "3318c5520f1698e750089c916119451f08df613d648a6143b5d3e1f949c26bc1", "alt": "A number line from -1 to 1 with eight dots at -1, -1/2, -1/3, -1/6, 1/6, 1/3, 1/2 and 1. The dots at -1/2, 1/3 and 1 are filled and the others hollow. Below it, the graph of 6x^3 - 5x^2 - 2x + 1 for x from about -0.7 to 1.1 crosses the x axis at the same three points."}</metadata>
+<metadata id="m3-figure">{"name": "a4-pring-rational-roots", "source": "figs/A4/a4-pring-rational-roots.py", "function": "rational_roots", "labels": ["fig:pring-rational-roots"], "sha256": "be7c2813966cd7904895092fa2079cf28bbe1ff4178033388179929e73780f2f", "alt": "A number line from -1 to 1 with eight dots at -1, -1/2, -1/3, -1/6, 1/6, 1/3, 1/2 and 1. The dots at -1/2, 1/3 and 1 are filled and the others hollow. Below it, the graph of 6x^3 - 5x^2 - 2x + 1 for x from about -0.7 to 1.1 crosses the x axis at the same three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,9 +146,9 @@
 <use xlink:href="#glyph-3-1" x="54.777" y="138.556"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="308.238" y="138.556"/>
+<use xlink:href="#glyph-3-2" x="174.886" y="137.809"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="174.886" y="137.809"/>
+<use xlink:href="#glyph-3-1" x="313.603" y="137.793"/>
 </g>
 </svg>

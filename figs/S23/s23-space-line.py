@@ -120,6 +120,7 @@ def tikz() -> str:
     out.append(rf"\draw[curve, accent] {f(pt(-0.3), S)} -- {f(pt(1.3), S)};")
     out.append(rf"\draw[vec, ink] {f(A, S, 0, 0.0)} -- {f(add3(A, D, 0.35), S)} node[pos=0.5, above, lbl] {{$\mathbf{{d}}$}};")
     names = {0: r"A,\ t = 0", 0.5: r"M,\ t = \tfrac{1}{2}", 1: r"B,\ t = 1"}
-    for t, nm in names.items():
-        out.append(rf"\fill[ink] {f(pt(t), S)} circle (1.6pt) node[right=3pt, lbl, font=\small] {{${nm}$}};")
+    for t, nm in names.items():  # off the line, which rises to the right, and off the x-axis under A
+        side = "above left" if t == 0 else "below right"
+        out.append(rf"\fill[ink] {f(pt(t), S)} circle (1.6pt) node[{side}=0pt and 3pt, lbl, font=\small] {{${nm}$}};")
     return "\n".join(out)

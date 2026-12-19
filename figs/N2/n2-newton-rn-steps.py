@@ -47,20 +47,24 @@ ALT = ("Left: a circle of radius 2 and the two branches of the hyperbola xy = 1,
 @figure("n2-newton-rn-steps", size=(FULL, 2.6), panels=2, share=False, ratios=(1.1, 1), alt=ALT)
 def newton_rn_steps(a, b):
     a.view(-0.4, 2.8, -0.4, 2.6)
-    a.axes(-0.4, 2.8, -0.4, 2.6, xticks=(1, 2), yticks=(1, 2))
+    a.axes(-0.4, 2.8, -0.4, 2.6, xticks=(1, 2), yticks=(1, 2), xticklabels=("1", ""), yticklabels=("1", ""))
+    a.label((2, 0), "2", pos="below right", size="footnotesize", gap=2.6)
+    a.label((0, 2), "2", pos="below left", size="footnotesize", gap=2.6)
     a.arc((0, 0), 2, -10, 100, color="ink", width=0.9)
     a.function(lambda x: 1 / x, 0.38, 2.8, color="ink", width=0.9, dash="dashed")
     for path, col in ((A, "accent"), (B, "ink")):
         a.polyline(path[:5], color=col, width=0.7)
         a.points(path[:4], r=1.2, color=col)
-    a.point(A[0], r"(1, 0)", pos="below right")
-    a.point(B[0], r"(0.2, 1.2)", pos="left")
+    a.point(A[0], r"(1, 0)", pos="above left")
+    a.point(B[0])
+    a.label((0.45, 1.05), r"(0.2, 1.2)", pos="center")
     a.label((1.5, 1.32), "x^2 + y^2 = 4", pos="above right", size="footnotesize")
     a.label((2.6, 1 / 2.6), "xy = 1", pos="above", size="footnotesize")
     a.caption = "Newton steps"
     b.view(-0.5, 5.5, -13, 1)
-    b.axes(-0.5, 5.5, -13, 1, xlabel="k", ylabel=r"\log_{10} e_k", xticks=(1, 2, 3, 4), yticks=(-12, -9, -6, -3),
+    b.axes(-0.5, 5.5, -13, 1, xlabel="k", ylabel="", xticks=(1, 2, 3, 4), yticks=(-12, -9, -6, -3),
            zero="")
+    b.label((0, 1.35), r"\log_{10} e_k", pos="below left", gap=5)
     pts = [(k, math.log10(e)) for k, e in enumerate(E[:5])]
     b.polyline(pts, color="accent", width=0.8)
     b.points(pts, r=1.4, color="accent")

@@ -12,7 +12,8 @@ assert [t for t in range(-5, 6) if f(t) == g(t)] == [-1, 0, 1]
 
 @figure("s17-rft-agree", size=(WIDE, 2.6), aspect="auto", alt="The graph of y equals x cubed and the line y equals x. They meet at the three marked points (minus 1, minus 1), (0, 0) and (1, 1), and nowhere else.")
 def agree(c):
-    c.axes(-1.7, 1.7, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, -1, 1, 2], grid=True)
+    c.axes(-1.7, 1.7, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, -1, 1, 2], zero="", grid=True)
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     c.function(f, -1.36, 1.36, color="series1", ymax=2.5)
     c.function(g, -1.7, 1.7, color="series2", ymax=2.5)
     for t in (-1, 0, 1):

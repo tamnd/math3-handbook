@@ -36,7 +36,11 @@ def spans(a, b):
         b.segment3(-R * W1 + k * W2, R * W1 + k * W2, color=tint("accent", 0.6), width=0.4)
     b.segment3(W1, S, color="muted", width=0.5, dash="dashed")
     b.segment3(W2, S, color="muted", width=0.5, dash="dashed")
-    b.arrow3(O, W1, label=r"\mathbf{w}_1", pos="left")
-    b.arrow3(O, W2, label=r"\mathbf{w}_2", pos="right")
-    b.arrow3(O, S, color="accent", label=r"\mathbf{w}_1+\mathbf{w}_2", pos="above right")
+    # the labels sit on the grid of the plane, so each has a halo
+    b.arrow3(O, W1)
+    b.label(W1, r"\mathbf{w}_1", pos="left", halo=True)
+    b.arrow3(O, W2)
+    b.label(W2, r"\mathbf{w}_2", pos="right", halo=True)
+    b.arrow3(O, S, color="accent")
+    b.label(S, r"\mathbf{w}_1+\mathbf{w}_2", pos="above right", color="accent", halo=True)
     b.caption = "two vectors: a plane"

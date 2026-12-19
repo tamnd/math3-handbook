@@ -156,5 +156,5 @@ def tikz() -> str:
     pos = ["above right", "below right", "below left", "above left"]
     for k in range(4):
         out.append(lab(q[k], names[k], pos[k], "ink" if k == 0 else "accent"))
-    out.append(lab(O, "$0$", "below left", "muted"))
+    out.append(lab(O, "$0$", "below=3pt", "muted, fill=white"))
     return "\n".join(out)

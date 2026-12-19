@@ -34,7 +34,8 @@ ALT = ("A view in space of the graph of xy over x squared plus y squared on the 
 
 @figure("n2-bad-function", size=(3.6, 2.8), view=(-60, 24), alt=ALT)
 def bad(c):
-    c.axes3((1.4, 1.4, 0.95))
+    c.axes3((1.4, 1.4, 0.95), labels=("x", "", "z"))
+    c.label((0, 1.4, 0), "y", pos=-45, color="muted", gap=7)
     c.segment3((0, 0, -0.6), (0, 0, 0), color="muted", width=0.5)
     for r in (1.0,):
         c.path([(r * math.cos(t), r * math.sin(t), 0.5 * math.sin(2 * t)) for t in FINE], color="muted",

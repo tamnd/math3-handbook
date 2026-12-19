@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.03pt" height="150.66pt" viewBox="0 0 376.03 150.66">
 <!-- figure n2-gradient-descent-path from figs/N2/n2-gradient-descent-path.py, function gradient_descent_path; fig:ext-gradient-descent-path -->
-<metadata id="m3-figure">{"name": "n2-gradient-descent-path", "source": "figs/N2/n2-gradient-descent-path.py", "function": "gradient_descent_path", "labels": ["fig:ext-gradient-descent-path"], "sha256": "671426818c59b6a61fdc22e67e0b25f00e1a4674ed6d60607d97f4a08a053d31", "alt": "Left: long thin ellipses around the origin as level curves, and a zigzag path from the point (4, 1) to the origin, crossing the long axis at each step. Right: curved level curves of Rosenbrock's function around a dashed parabola, and a path from (-1.2, 1) that falls to the parabola and follows it in many small steps to the point (1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "n2-gradient-descent-path", "source": "figs/N2/n2-gradient-descent-path.py", "function": "gradient_descent_path", "labels": ["fig:ext-gradient-descent-path"], "sha256": "d699630fb83c815736c5ce6995385cf67496bf870bd2d25620e0771fd8eb7d85", "alt": "Left: long thin ellipses around the origin as level curves, and a zigzag path from the point (4, 1) to the origin, crossing the long axis at each step. Right: curved level curves of Rosenbrock's function around a dashed parabola, and a path from (-1.2, 1) that falls to the parabola and follows it in many small steps to the point (1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -229,13 +229,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="14.95" y="22.243"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 160.66 73.88 L 155.97 73.88 C 155.42 73.88 154.98 74.33 154.98 74.88 L 154.98 80.73 C 154.98 81.29 155.42 81.73 155.97 81.73 L 160.66 81.73 C 161.21 81.73 161.65 81.29 161.65 80.73 L 161.65 74.88 C 161.65 74.33 161.21 73.88 160.66 73.88 Z M 160.66 73.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="156.466" y="80.223"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 19.09 101.04 L 9.25 101.04 C 8.7 101.04 8.25 101.48 8.25 102.04 L 8.25 107.88 C 8.25 108.43 8.7 108.87 9.25 108.87 L 19.09 108.87 C 19.64 108.87 20.08 108.43 20.08 107.88 L 20.08 102.04 C 20.08 101.48 19.64 101.04 19.09 101.04 Z M 19.09 101.04 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="9.743" y="107.364"/>
 <use xlink:href="#glyph-1-2" x="14.895" y="107.364"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 19.09 33.32 L 14.4 33.32 C 13.85 33.32 13.4 33.77 13.4 34.32 L 13.4 40.16 C 13.4 40.71 13.85 41.16 14.4 41.16 L 19.09 41.16 C 19.64 41.16 20.08 40.71 20.08 40.16 L 20.08 34.32 C 20.08 33.77 19.64 33.32 19.09 33.32 Z M 19.09 33.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="14.895" y="39.648"/>
 </g>
@@ -343,13 +346,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="278.122" y="7.428"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 245.51 105.46 L 235.67 105.46 C 235.12 105.46 234.68 105.91 234.68 106.46 L 234.68 112.3 C 234.68 112.85 235.12 113.3 235.67 113.3 L 245.51 113.3 C 246.06 113.3 246.5 112.85 246.5 112.3 L 246.5 106.46 C 246.5 105.91 246.06 105.46 245.51 105.46 Z M 245.51 105.46 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="236.167" y="111.789"/>
 <use xlink:href="#glyph-1-2" x="241.318" y="111.789"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 333.86 105.46 L 329.18 105.46 C 328.62 105.46 328.18 105.91 328.18 106.46 L 328.18 112.3 C 328.18 112.85 328.62 113.3 329.18 113.3 L 333.86 113.3 C 334.41 113.3 334.86 112.85 334.86 112.3 L 334.86 106.46 C 334.86 105.91 334.41 105.46 333.86 105.46 Z M 333.86 105.46 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="329.671" y="111.789"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 282.29 53.31 L 277.6 53.31 C 277.05 53.31 276.61 53.76 276.61 54.31 L 276.61 60.15 C 276.61 60.7 277.05 61.14 277.6 61.14 L 282.29 61.14 C 282.84 61.14 283.29 60.7 283.29 60.15 L 283.29 54.31 C 283.29 53.76 282.84 53.31 282.29 53.31 Z M 282.29 53.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="278.096" y="59.638"/>
 </g>

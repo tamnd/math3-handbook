@@ -33,6 +33,6 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 11. Chứng minh rằng $\lVert \mathbf{u} \times \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 - (\mathbf{u} \cdot \mathbf{v})^2$ với $\mathbf{u} = (1, 2, 0)$ và $\mathbf{v} = (0, 1, 3)$ bằng cách tính cả hai vế. Vế trái đo cái gì?
 12. Cho $Q$ là ma trận của phép quay một góc $\theta$ quanh trục $z$. Viết $Q$, và kiểm tra rằng $Q^{\mathsf{T}} Q = I$ và $\det Q = 1$. Hãy cho một ma trận trực giao $3 \times 3$ có định thức $-1$.
-13. Tìm các giá trị riêng và một cơ sở trực chuẩn gồm các vectơ riêng của $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$.
+13. Tìm các trị riêng và một cơ sở trực chuẩn gồm các vectơ riêng của $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$.
 14. Cho $T$ là một toán tử tự liên hợp trên một không gian tích trong thực, và cho $T\mathbf{v} = \lambda\mathbf{v}$ và $T\mathbf{w} = \mu\mathbf{w}$ với $\lambda \ne \mu$. Chứng minh rằng $\langle \mathbf{v}, \mathbf{w} \rangle = 0$.
 15. Tìm ký số của dạng toàn phương $q(x, y) = x^2 + 4xy + y^2$. Nó có xác định dương không?

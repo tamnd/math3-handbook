@@ -12,7 +12,9 @@ for x in (0.5, 1, 2, 4):
 
 @figure("s17-rfn-reciprocal", size=(FULL, 2.8), panels=2, share=False, aspect="auto", alt="Left: the hyperbola y = 1/x with one branch in the first quarter and one in the third, and the dotted line y = x through the points (1, 1) and (-1, -1). Right: the graph of y = 1/x squared, with both branches above the x-axis and rising steeply near the y-axis.")
 def reciprocal(a, b):
-    a.axes(-4, 4, -4, 4, xticks=[-2, 1, 2], yticks=[-2, 1, 2])
+    a.axes(-4, 4, -4, 4, xticks=[-2, 1, 2], yticks=[-2, 1, 2], yticklabels=["", "1", "2"], zero="")
+    a.label((0, -2), "-2", pos="right", size="footnotesize", gap=2.6)
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     a.segment((-4, -4), (4, 4), dash="dotted")
     a.function(r, -4, -0.05, n=300, ymax=4, color="accent")
     a.function(r, 0.05, 4, n=300, ymax=4, color="accent")

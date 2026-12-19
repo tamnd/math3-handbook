@@ -32,9 +32,9 @@ def opening(a, b):
         c.polygon3(PLANE, k=0.88, edge="accent")
         c.arrow3(O, U, label=r"\mathbf{u}", pos="below right")
         c.arrow3(O, V, label=r"\mathbf{v}", pos="above left")
-    a.arrow3(O, WA, color="accent", width=1.2, label=r"\mathbf{w}", pos="below")
+    a.arrow3(O, WA, color="accent", width=1.2, label=r"\mathbf{w}", pos="right")
     a.caption = r"$\mathbf{w}$ in the plane: a plane"
     b.segment3(WB, FOOT, color="muted", width=0.5, dash="dashed")
     b.point(FOOT, r=1.2)
-    b.arrow3(O, WB, color="accent", width=1.2, label=r"\mathbf{w}", pos="left")
+    b.arrow3(O, WB, color="accent", width=1.2, label=r"\mathbf{w}", pos="above right")
     b.caption = r"$\mathbf{w}$ off the plane: all of $\mathbb{R}^3$"

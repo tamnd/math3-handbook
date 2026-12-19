@@ -35,17 +35,26 @@ ALT = ("Left: two lines through the point 1 + 0.5i, one horizontal and one at 60
        "z squared, two parabola arcs through 0.75 + i that cross at the same angle of 60 degrees.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-conf-angles", size=(FULL, 1.9), panels=2, share=False, aspect="equal", alt=ALT)
 def angles(a, b):
     a.view(-0.3, 2.35, -0.3, 1.45)
-    a.axes(0, 1.9, 0, 1.05, xlabel="x", ylabel="y", xticks=[1], yticks=[], zero="0")
+    halo_axes(a, 0, 1.9, 0, 1.05, xlabel="x", ylabel="y", xticks=[1], yticks=[], zero="0")
     a.curve([(z.real, z.imag) for z in L1], color="accent")
     a.curve([(z.real, z.imag) for z in L2], color="ink")
     a.angle((A.real, A.imag), (A.real + 1, A.imag), (A.real + D2.real, A.imag + D2.imag), label=r"\frac{\pi}{3}")
-    a.point((A.real, A.imag), label="a", pos="below left")
+    a.point((A.real, A.imag), label="a", pos="above left")
     a.caption = "two lines through $a$"
     b.view(-0.6, 3.65, -0.35, 2.85)
-    b.axes(-0.3, 3.2, -0.2, 2.45, xlabel="u", ylabel="v", xticks=[1, 2, 3], yticks=[1, 2], zero="")
+    halo_axes(b, -0.3, 3.2, -0.2, 2.45, xlabel="u", ylabel="v", xticks=[1, 2, 3], yticks=[1, 2], zero="")
     b.curve([(f(z).real, f(z).imag) for z in L1], color="accent")
     b.curve([(f(z).real, f(z).imag) for z in L2], color="ink")
     w = f(A)

@@ -43,11 +43,13 @@ ALT = ("Left: three parabolas on the interval from -0.5 to 3.5, the Lagrange bas
 
 @figure("a4-rcrt-interpolation", size=(FULL, 2.2), panels=2, alt=ALT)
 def interpolation(left, right):
-    left.axes(-0.5, 3.6, -0.9, 1.5, xlabel="x", ylabel="", xticks=NODES, yticks=[1])
+    left.axes(-0.5, 3.6, -0.9, 1.5, xlabel="x", ylabel="", xticks=NODES, yticks=[1], xticklabels=["", "1", ""], zero="")
+    left.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
+    left.label((3, 0), "3", pos="below", size="footnotesize", gap=5)
     for i, l in enumerate(L):
         left.function(lambda x, l=l: float(l(x)), -0.45, 3.5, ymax=1.5, color=f"series{i + 1}",
                       dash=style.SERIES_DASH[i], width=style.CURVE)
-        left.label((NODES[i], 1.0), rf"l_{i}", pos="above right", size="footnotesize", color=f"series{i + 1}", gap=4)
+        left.label((NODES[i], 1.0), rf"l_{i}", pos="above left" if i == 2 else "above right", size="footnotesize", color=f"series{i + 1}", gap=4)
         left.point((NODES[i], 1.0), color=f"series{i + 1}", r=1.8)
     right.axes(-0.5, 3.6, -0.5, 3.6, xlabel="x", ylabel="", xticks=NODES, yticks=[1, 2, 3])
     right.function(lambda x: float(f(Q(x))), -0.3, 3.4, ymax=3.6, color="ink", width=style.CURVE)

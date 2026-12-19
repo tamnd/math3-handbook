@@ -73,6 +73,7 @@ def types(a, b):
     for orbit in ORBITS_B:
         for z in orbit:
             b.point((z.real, z.imag), color="accent")
-    b.point((1, 0), label="1", pos="above left", hollow=True)
+    b.point((1, 0), hollow=True)
+    b.label((1, 0), "1", pos="above left", halo=True)  # between the circles
     b.point((-1, 0), label="-1", pos="left", hollow=True)
     b.caption = "a hyperbolic map"

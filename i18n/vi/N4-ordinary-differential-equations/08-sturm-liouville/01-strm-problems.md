@@ -11,7 +11,7 @@ Một sợi dây chịu lực căng $T$ với mật độ $\rho(t)$ trên một 
 ## Phương trình và các điều kiện
 
 ::: definition def:strm-problem (Bài toán Sturm-Liouville)
-Cho $p$, $q$ và $w$ là các hàm thực trên $[a, b]$. Một **bài toán Sturm-Liouville** là bài toán giá trị riêng
+Cho $p$, $q$ và $w$ là các hàm thực trên $[a, b]$. Một **bài toán Sturm-Liouville** là bài toán trị riêng
 $$ -(p y')' + q y = \lambda w y \quad \text{on } [a, b] , $$ {#eq:strm-equation}
 $$ \cos\alpha \; y(a) - \sin\alpha \; p(a) y'(a) = 0 , \qquad \cos\beta \; y(b) - \sin\beta \; p(b) y'(b) = 0 , $$ {#eq:strm-conditions}
 với $0 \le \alpha < \pi$ và $0 < \beta \le \pi$. Một số $\lambda$ là một trị riêng khi bài toán có một nghiệm $y \ne 0$, gọi là một hàm riêng ứng với $\lambda$.

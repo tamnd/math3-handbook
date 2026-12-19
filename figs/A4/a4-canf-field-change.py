@@ -34,7 +34,8 @@ def field_change(c1, c2):
     c1.circle((0, 0), np.sqrt(2), color="muted", width=style.CONSTR, dash="dashed")
     for w, name, img, pos in zip(WS, ["e_1", "e_2"], ["Ae_1", "Ae_2"], ["below right", "above left"]):
         c1.arrow((0, 0), tuple(w), color="ink", label=name, pos=pos)
-        c1.arrow((0, 0), tuple(A @ w), color="accent", label=img, pos="above right" if w[0] else "above left")
+        c1.arrow((0, 0), tuple(A @ w), color="accent")
+        c1.label(tuple(A @ w), img, pos="above right" if w[0] > 0.5 else "above left", color="accent", gap=4)
     c1.caption = r"$\text{over } \mathbb{R}$"
     c2.axes(-0.6, 1.8, -1.5, 1.5, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=(1,), yticks=(-1, 1))
     for z, name, pos in zip(EIG, ["1 + i", "1 - i"], ["right", "right"]):

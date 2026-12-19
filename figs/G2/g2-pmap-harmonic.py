@@ -50,7 +50,7 @@ def harmonic(c):
     ends = sorted([A, B, C, D], key=lambda p: p[0])
     c.segment(ends[0] - 0.08 * (ends[-1] - ends[0]), ends[-1] + 0.08 * (ends[-1] - ends[0]),
               color="accent", width=1.2)
-    for p, n, pos in ((P, "P", "below left"), (Q, "Q", "below"), (R, "R", "below left"), (S, "S", "left")):
+    for p, n, pos in ((P, "P", "below left"), (Q, "Q", "below"), (R, "R", 72), (S, "S", "left")):
         c.point(p, n, pos=pos)
     for p, n in ((A, "A"), (B, "B"), (C, "C"), (D, "D")):
         c.point(p, n, pos="above", color="accent")

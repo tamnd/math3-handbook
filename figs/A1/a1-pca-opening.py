@@ -36,5 +36,5 @@ def opening(c):
         c.point(p, color="ink", r=0.9)
     c.arrow(M, M + 2 * math.sqrt(LAM[0]) * W[:, 0], color="accent", width=style.CURVE, label=r"\mathbf{w}_1",
             pos="below right")
-    c.arrow(M, M + 2 * math.sqrt(LAM[1]) * W[:, 1], color="ink", width=style.CURVE, label=r"\mathbf{w}_2",
-            pos="left")
+    c.arrow(M, M + 2 * math.sqrt(LAM[1]) * W[:, 1], color="ink", width=style.CURVE)
+    c.label(M + 2 * math.sqrt(LAM[1]) * W[:, 1], r"\mathbf{w}_2", pos="above left", gap=4.0)  # outside the ellipse

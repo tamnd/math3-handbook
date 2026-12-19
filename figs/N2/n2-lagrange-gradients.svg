@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.45pt" height="176.47pt" viewBox="0 0 157.45 176.47">
 <!-- figure n2-lagrange-gradients from figs/N2/n2-lagrange-gradients.py, function gradients; fig:lag-gradients -->
-<metadata id="m3-figure">{"name": "n2-lagrange-gradients", "source": "figs/N2/n2-lagrange-gradients.py", "function": "gradients", "labels": ["fig:lag-gradients"], "sha256": "b304e2c308db9a67cbfe220c4e0b08eb91539d7478327115ad5a92130f244bb2", "alt": "An arc of the circle x^2 + y^2 = 2 in the first and fourth quadrants. At the point a = (1, 1) two arrows point outward along one line: the gradient of f and the longer gradient of g. A dashed hyperbola xy = 1 touches the circle at a. At the point b = (1.41, 0) on the x-axis the gradient of g points right and the gradient of f points straight up, along the circle."}</metadata>
+<metadata id="m3-figure">{"name": "n2-lagrange-gradients", "source": "figs/N2/n2-lagrange-gradients.py", "function": "gradients", "labels": ["fig:lag-gradients"], "sha256": "3b522878bea10ae55a626610db5968948123f28ea63497ebbf231a39ca510879", "alt": "An arc of the circle x^2 + y^2 = 2 in the first and fourth quadrants. At the point a = (1, 1) two arrows point outward along one line: the gradient of f and the longer gradient of g. A dashed hyperbola xy = 1 touches the circle at a. At the point b = (1.41, 0) on the x-axis the gradient of g points right and the gradient of f points straight up, along the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,8 +101,8 @@
 <use xlink:href="#glyph-0-3" x="129.598" y="130.543"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-2" x="82.994" y="89.672"/>
-<use xlink:href="#glyph-0-4" x="88.213" y="89.672"/>
+<use xlink:href="#glyph-0-2" x="82.994" y="104.785"/>
+<use xlink:href="#glyph-0-4" x="88.213" y="104.785"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="50.946" y="81.719"/>
@@ -111,15 +111,15 @@
 <use xlink:href="#glyph-1-1" x="70.285" y="131.417"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="117.909" y="99.119"/>
+<use xlink:href="#glyph-0-0" x="113.598" y="110.726"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="122.743" y="99.119"/>
+<use xlink:href="#glyph-0-1" x="118.432" y="110.726"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-5" x="130.043" y="99.119"/>
+<use xlink:href="#glyph-0-5" x="125.732" y="110.726"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-6" x="138.317" y="99.119"/>
+<use xlink:href="#glyph-0-6" x="134.006" y="110.726"/>
 </g>
 </svg>

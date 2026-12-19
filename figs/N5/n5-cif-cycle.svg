@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.89pt" height="169.27pt" viewBox="0 0 181.89 169.27">
 <!-- figure n5-cif-cycle from figs/N5/n5-cif-cycle.py, function cycle; fig:cif-cycle -->
-<metadata id="m3-figure">{"name": "n5-cif-cycle", "source": "figs/N5/n5-cif-cycle.py", "function": "cycle", "labels": ["fig:cif-cycle"], "sha256": "cc349a89e68c90b9ef7aac2d785e2f8c2ad145061daadce77c62d6470d3bb3af", "alt": "A large circle with arrows running counterclockwise, and inside it two smaller circles with arrows running clockwise. Each small circle surrounds a grey hole. The ring between the large circle and the small circles is shaded and marked with the index 1; the inside of each small circle and the outside of the large one are marked 0."}</metadata>
+<metadata id="m3-figure">{"name": "n5-cif-cycle", "source": "figs/N5/n5-cif-cycle.py", "function": "cycle", "labels": ["fig:cif-cycle"], "sha256": "3450bd3f374d4e759907776a772ff3cc358fc4e4492cc3c804978e0b11ad67c6", "alt": "A large circle with arrows running counterclockwise, and inside it two smaller circles with arrows running clockwise. Each small circle surrounds a grey hole. The ring between the large circle and the small circles is shaded and marked with the index 1; the inside of each small circle and the outside of the large one are marked 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,15 +69,15 @@
 <use xlink:href="#glyph-0-1" x="120.718" y="86.34"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="139.713" y="31.038"/>
+<use xlink:href="#glyph-0-2" x="113.707" y="48.11"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="144.025" y="31.038"/>
-<use xlink:href="#glyph-0-1" x="146.497" y="31.038"/>
-<use xlink:href="#glyph-0-4" x="149.726" y="31.038"/>
+<use xlink:href="#glyph-0-3" x="118.019" y="48.11"/>
+<use xlink:href="#glyph-0-1" x="120.491" y="48.11"/>
+<use xlink:href="#glyph-0-4" x="123.72" y="48.11"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="152.406" y="31.038"/>
-<use xlink:href="#glyph-0-6" x="155.635" y="31.038"/>
+<use xlink:href="#glyph-0-5" x="126.4" y="48.11"/>
+<use xlink:href="#glyph-0-6" x="129.629" y="48.11"/>
 </g>
 </svg>

@@ -18,7 +18,14 @@ assert f(2) == -3 and up(-3) == 2 and down(-3) == 2
 def quad(a, b):
     for p, x0, x1, inv, lab, cap in ((a, 2, 5, up, "y = 2 + \\sqrt{x + 3}", "the right half"),
                                      (b, -1, 2, down, "y = 2 - \\sqrt{x + 3}", "the left half")):
-        p.axes(-4.2, 7, -4.2, 7, xticks=[-3, 2, 6], yticks=[-3, 2, 6])
+        b_ = p is b
+        p.axes(-4.2, 7, -4.2, 7, xticks=[-3, 2, 6], yticks=[-3, 2, 6], zero="",
+               xticklabels=["-3", "" if b_ else "2", "6"], yticklabels=["-3", "" if b_ else "2", "6"])
+        if not b_:
+            p.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
+        else:
+            p.label((2, 0), "2", pos="above", size="footnotesize", gap=2.6)
+            p.label((0, 2), "2", pos="right", size="footnotesize", gap=2.6)
         p.segment((-4, -4), (6.8, 6.8), color="muted", dash="dotted")
         p.function(f, x0, x1, color="ink")
         p.function(inv, -3, 6, n=400, color="accent", dash="dashed")

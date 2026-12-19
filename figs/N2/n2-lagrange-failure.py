@@ -44,7 +44,7 @@ def failure(c):
     c.label((0, 0), r"\nabla g = \mathbf{0}", pos="above left", size="small")
     c.arrow((1, 1), (1.45, 1), color="accent", width=1.2, label=r"\nabla f", pos="below", at=0.9)
     g = grad_g(1, 1) * 0.25
-    c.arrow((1, 1), (1 + g[0], 1 + g[1]), color="ink", width=0.8, label=r"\nabla g", pos="left", at=1.0)
+    c.arrow((1, 1), (1 + g[0], 1 + g[1]), color="ink", width=0.8, label=r"\nabla g", pos="above", at=1.0)
     c.point((0, 0), color="accent")
     c.point((1, 1))
     c.label((0.5, -1.95), r"\tfrac12", pos="below", color="muted", size="small")

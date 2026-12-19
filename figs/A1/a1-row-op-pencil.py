@@ -26,7 +26,7 @@ def eq(a, b, c):
 
 def tikz() -> str:
     out = ["\\begin{scope}[x=0.75cm, y=0.75cm]"]
-    out += grid2d(X0, X1, Y0, Y1)
+    out += [t for t in grid2d(X0, X1, Y0, Y1) if "at (0,1) {$1$}" not in t]  # the line 8y = 8 runs through it
     for (a, b, c), st, lab, xl, dy in [(R1, f"ink, {CURVE}", "R_1", 5.6, 0.55),
                                         (R2, f"muted, {CURVE}, dashed", "R_2", 4.6, -0.2),
                                         (NEW, f"accent, {CURVE}", f"R_2 - {C}R_1", -1.15, -1)]:

@@ -31,8 +31,12 @@ def dp(x):
 @figure("a1-derivative-matrix", size=(FULL, 2.0), panels=2, share=False, ratios=(1, 1.25))
 def derivative_matrix(a, b):
     ys = [-4, 0, 4, 8]
+    n0 = len(a.items)
     a.axes(-3, 1.2, -5 * SY, 9 * SY, xticks=[-3, -2, -1, 1], yticks=[y * SY for y in ys],
            yticklabels=[str(y) if y else "" for y in ys])
+    for it in a.items[n0:]:  # the dashed p' crosses the tick -2: set the tick labels on a halo
+        if it["kind"] == "label":
+            it["halo"] = True
     a.curve([(x, SY * p(x)) for x in np.linspace(-3, 1, 120)])
     a.curve([(x, SY * dp(x)) for x in np.linspace(-3, 1, 120)], color="ink", width=style.VECTOR, dash="dashed")
     a.label((1, SY * p(1)), "p", pos="right", color="accent")

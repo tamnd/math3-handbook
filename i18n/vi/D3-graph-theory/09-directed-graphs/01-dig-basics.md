@@ -27,25 +27,25 @@ Mỗi cung thêm 1 vào bậc ra của đuôi và 1 vào bậc vào của đầu
 
 ## Đồ thị có hướng không chu trình
 
-::: definition def:dig-topological-order (Đồ thị có hướng không chu trình và thứ tự tô pô)
-Một **đồ thị có hướng không chu trình** là một đồ thị có hướng không có chu trình có hướng. Một **thứ tự tô pô** của một đồ thị có hướng $D$ là một thứ tự $v_1, v_2, \dots, v_n$ của các đỉnh sao cho mọi cung đều đi về phía trước: với mỗi cung $v_i v_j$ ta có $i < j$.
+::: definition def:dig-topological-order (Đồ thị có hướng không chu trình và thứ tự tôpô)
+Một **đồ thị có hướng không chu trình** là một đồ thị có hướng không có chu trình có hướng. Một **thứ tự tôpô** của một đồ thị có hướng $D$ là một thứ tự $v_1, v_2, \dots, v_n$ của các đỉnh sao cho mọi cung đều đi về phía trước: với mỗi cung $v_i v_j$ ta có $i < j$.
 :::
 
-Một [nguồn]{.idx} là một đỉnh có bậc vào 0, và một [đích]{.idx} là một đỉnh có bậc ra 0. Trong một thứ tự tô pô, đỉnh đầu tiên là một nguồn và đỉnh cuối cùng là một đích.
+Một [nguồn]{.idx} là một đỉnh có bậc vào 0, và một [đích]{.idx} là một đỉnh có bậc ra 0. Trong một thứ tự tôpô, đỉnh đầu tiên là một nguồn và đỉnh cuối cùng là một đích.
 
-::: theorem thm:dig-topological-order (Thứ tự tô pô)
-Một đồ thị có hướng có một thứ tự tô pô khi và chỉ khi nó không có chu trình có hướng.
+::: theorem thm:dig-topological-order (Thứ tự tôpô)
+Một đồ thị có hướng có một thứ tự tôpô khi và chỉ khi nó không có chu trình có hướng.
 :::
 
 ::: proof
-Cho $v_1, \dots, v_n$ là một thứ tự tô pô. Dọc theo một chu trình có hướng, chỉ số của đỉnh tăng sau mỗi cung, nên nó không thể quay về điểm xuất phát. Vậy $D$ không có chu trình có hướng.
+Cho $v_1, \dots, v_n$ là một thứ tự tôpô. Dọc theo một chu trình có hướng, chỉ số của đỉnh tăng sau mỗi cung, nên nó không thể quay về điểm xuất phát. Vậy $D$ không có chu trình có hướng.
 
-Ngược lại, cho $D$ không có chu trình có hướng và có $n \ge 1$ đỉnh. Trước hết, $D$ có một nguồn. Lấy một đường đi có hướng dài nhất $P$, với đỉnh đầu tiên $u$. Một cung $wu$ với $w$ nằm trên $P$ khép một chu trình có hướng, và một cung $wu$ với $w$ nằm ngoài $P$ cho một đường đi dài hơn. Vậy không cung nào đi vào $u$. Bây giờ dùng quy nạp theo $n$. Đặt nguồn $u$ lên đầu. Đồ thị $D - u$ không có chu trình có hướng, nên theo quy nạp nó có một thứ tự tô pô, và ta đặt thứ tự đó sau $u$. Mọi cung tại $u$ đều rời khỏi $u$, nên chúng đi về phía trước.
+Ngược lại, cho $D$ không có chu trình có hướng và có $n \ge 1$ đỉnh. Trước hết, $D$ có một nguồn. Lấy một đường đi có hướng dài nhất $P$, với đỉnh đầu tiên $u$. Một cung $wu$ với $w$ nằm trên $P$ khép một chu trình có hướng, và một cung $wu$ với $w$ nằm ngoài $P$ cho một đường đi dài hơn. Vậy không cung nào đi vào $u$. Bây giờ dùng quy nạp theo $n$. Đặt nguồn $u$ lên đầu. Đồ thị $D - u$ không có chu trình có hướng, nên theo quy nạp nó có một thứ tự tôpô, và ta đặt thứ tự đó sau $u$. Mọi cung tại $u$ đều rời khỏi $u$, nên chúng đi về phía trước.
 :::
 
 Chứng minh này là một thuật toán. Nó bỏ một nguồn lặp đi lặp lại, và nó thất bại đúng khi đồ thị có một chu trình có hướng. A. B. Kahn đưa ra nó năm 1962 cho mạng lưới công việc của các dự án lớn [@kahn1962].
 
-::: algorithm alg:dig-topological (Thứ tự tô pô bằng các nguồn)
+::: algorithm alg:dig-topological (Thứ tự tôpô bằng các nguồn)
 Đầu vào: một đồ thị có hướng $D$.
 
 1. tính $\deg^{-}(v)$ với mọi đỉnh $v$, và cho $R$ là tập các nguồn
@@ -81,16 +81,16 @@ for len(ready) > 0 {
 }
 ```
 
-Đồ thị có hướng không chu trình mô tả các quan hệ phụ thuộc. Trong một khóa học, các đỉnh là các chủ đề, và một cung $uv$ nói rằng chủ đề $v$ dùng chủ đề $u$. Một thứ tự tô pô là một thứ tự để dạy chúng. Một thư viện các chứng minh hình thức, như trong F4, có cùng cấu trúc: mỗi bổ đề trỏ tới các kết quả dùng nó, và một bộ kiểm tra chứng minh đọc các bổ đề theo một thứ tự tô pô. @fig:dig-topological vẽ một đồ thị có hướng không chu trình theo từng tầng. Tầng của một đỉnh là số đỉnh của một đường đi có hướng dài nhất kết thúc tại nó, nên mọi cung đều đi tới một tầng cao hơn.
+Đồ thị có hướng không chu trình mô tả các quan hệ phụ thuộc. Trong một khóa học, các đỉnh là các chủ đề, và một cung $uv$ nói rằng chủ đề $v$ dùng chủ đề $u$. Một thứ tự tôpô là một thứ tự để dạy chúng. Một thư viện các chứng minh hình thức, như trong F4, có cùng cấu trúc: mỗi bổ đề trỏ tới các kết quả dùng nó, và một bộ kiểm tra chứng minh đọc các bổ đề theo một thứ tự tôpô. @fig:dig-topological vẽ một đồ thị có hướng không chu trình theo từng tầng. Tầng của một đỉnh là số đỉnh của một đường đi có hướng dài nhất kết thúc tại nó, nên mọi cung đều đi tới một tầng cao hơn.
 
 ::: figure fig:dig-topological {fig=d3-dig-topological width=0.75}
-Một đồ thị có hướng không chu trình trên tám đỉnh, được vẽ thành bốn tầng từ trái sang phải. Mọi cung đều đi tới một tầng sau, nên mọi thứ tự liệt kê lần lượt các tầng đều là một thứ tự tô pô. Các số bên dưới các đỉnh cho một thứ tự như vậy.
+Một đồ thị có hướng không chu trình trên tám đỉnh, được vẽ thành bốn tầng từ trái sang phải. Mọi cung đều đi tới một tầng sau, nên mọi thứ tự liệt kê lần lượt các tầng đều là một thứ tự tôpô. Các số bên dưới các đỉnh cho một thứ tự như vậy.
 :::
 
-Nói chung một đồ thị có hướng không chu trình có nhiều thứ tự tô pô. Nó có đúng một thứ tự khi và chỉ khi nó có một đường đi có hướng đi qua mọi đỉnh (@exr:dig-topological-count).
+Nói chung một đồ thị có hướng không chu trình có nhiều thứ tự tôpô. Nó có đúng một thứ tự khi và chỉ khi nó có một đường đi có hướng đi qua mọi đỉnh (@exr:dig-topological-count).
 
 ::: check chk:dig-basics
-1. Các đỉnh là $1, \dots, 4$ và các cung là $12$, $13$, $24$ và $34$. Liệt kê mọi thứ tự tô pô.
+1. Các đỉnh là $1, \dots, 4$ và các cung là $12$, $13$, $24$ và $34$. Liệt kê mọi thứ tự tôpô.
 2. Dùng @eq:dig-degree-sum để chứng minh rằng trong một đồ thị có hướng mà mọi đỉnh có $\deg^{+}(v) = \deg^{-}(v)$, số cung rời khỏi mỗi tập $X$ bằng số cung đi vào nó.
 3. Vì sao một đồ thị có hướng không chu trình có ít nhất một đỉnh thì có một đích?
 :::

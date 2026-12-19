@@ -52,4 +52,5 @@ def boxes(c):
     c.label((x2, y2 + s2), LAB[2], pos="above right", size="small")
     for p in PTS:
         c.point(p, r=0.7, color="muted")
-    c.point(A, r"\mathbf{a}", pos="above left", color="accent")
+    c.point(A, color="accent")
+    c.label(A, r"\mathbf{a}", pos="left", color="accent", gap=13)

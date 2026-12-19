@@ -39,10 +39,19 @@ ALT = ("Left: the unit circle, dashed, and three slightly larger circles that al
        "with a rounded front near 2 and a sharp edge at -2.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-conf-opening", size=(FULL, 1.9), panels=2, share=False, aspect="equal", alt=ALT)
 def opening(a, b):
     a.view(-1.6, 1.7, -1.35, 1.6)
-    a.axes(-1.4, 1.4, -1.25, 1.35, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[], yticks=[],
+    halo_axes(a, -1.4, 1.4, -1.25, 1.35, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[], yticks=[],
            zero="")
     a.circle((0, 0), 1, color="muted", dash="dashed")
     for c in CENTRES:
@@ -51,7 +60,7 @@ def opening(a, b):
     a.point((1, 0), label="1", pos="above left")
     a.caption = "circles through $-1$"
     b.view(-2.6, 2.75, -0.5, 1.05)
-    b.axes(-2.4, 2.4, -0.35, 0.7, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
+    halo_axes(b, -2.4, 2.4, -0.35, 0.7, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
            yticks=[], zero="")
     b.segment((-2, 0), (2, 0), color="muted", dash="dashed")
     for c in CENTRES:

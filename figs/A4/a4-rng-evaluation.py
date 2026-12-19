@@ -42,7 +42,9 @@ ALT = ("Axes with x from -2 to 3.2 and y from -4.5 to 6. A dashed vertical line 
 def evaluation(c):
     x0, x1, y0, y1 = -2.2, 3.2, -4.6, 6.2
     c.view(x0, x1, y0, y1)
-    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="y")
+    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="y", xticklabels=["", "0", ""])
+    c.label((-2, 0), "-2", pos="below left", size="footnotesize", gap=2.6)
+    c.label((2, 0), "2", pos="below right", size="footnotesize", gap=4)
     c.helper((2, y0), (2, y1))
     c.function(p1, x0, x1, ymax=y1, color="accent")
     c.function(p2, x0, x1, ymax=y1, color="accent")
@@ -53,7 +55,7 @@ def evaluation(c):
     c.label((3.12, 5.73), "x^2 - 4", pos="right", size="scriptsize", color="accent")
     c.label((2.85, 6.1), "(x - 2)(x^2 - 1)", pos="above left", size="scriptsize", color="accent")
     c.label((-2.0, q1(-2.0)), "x^2 + 1", pos="left", size="scriptsize", color="muted")
-    c.label((-2.0, -2.0), "x", pos="left", size="scriptsize", color="muted")
+    c.label((-2.0, -2.0), "x", pos="above left", size="scriptsize", color="muted")
     c.point((2, 0), color="ink", hollow=True, r=3.2)
     c.point((2, 5), color="muted")
     c.point((2, 2), color="muted")

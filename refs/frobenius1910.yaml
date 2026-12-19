@@ -1,0 +1,9 @@
+key: frobenius1910
+type: article
+authors: [Georg Frobenius]
+title: Über die mit einer Matrix vertauschbaren Matrizen
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1910
+pages: 3-15
+open: false
+note: In German. Finds the dimension of the space of matrices that commute with a given matrix, from its invariant factors, and shows that it is at least the size of the matrix.

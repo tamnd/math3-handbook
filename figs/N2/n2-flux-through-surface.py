@@ -51,7 +51,7 @@ def flux(c):
     light = cam.eye + 0.6 * cam.up - 0.4 * cam.right
     light /= np.linalg.norm(light)
     quads = []
-    n = 30
+    n = 26
     g = np.linspace(-L, L, n + 1)
     for i in range(n):
         for j in range(n):

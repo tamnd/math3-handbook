@@ -34,10 +34,19 @@ ALT = ("Left: the upper half plane with a grid of vertical and horizontal lines.
        "arcs from the unit circle to the point 1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-conf-cayley", size=(FULL, 1.75), panels=2, share=False, aspect="equal", alt=ALT)
 def cayley(a, b):
     a.view(-2.45, 2.55, -0.35, 2.75)
-    a.axes(-2.35, 2.35, 0, 2.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 1],
+    halo_axes(a, -2.35, 2.35, 0, 2.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 1],
            yticks=[1, 2], zero="0")
     for x in XS:
         a.segment((x, 0), (x, 2.5), color="ink", width=0.6)

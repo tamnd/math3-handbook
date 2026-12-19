@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.77pt" height="109.55pt" viewBox="0 0 186.77 109.55">
 <!-- figure a1-parallelepiped from figs/A1/a1-parallelepiped.py, function parallelepiped; fig:parallelepiped -->
-<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "1c1c7a74a3163f1af05f1cc5dbba65b9625238cc94d07fc16e26a2f95663ed73"}</metadata>
+<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "f42201f5d51edac6a980f0d53b4f7d7dc3d77e7713516e486d64f85f1aeaf476"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,9 +81,9 @@
 </g>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.968, -0.235, -0.235, -0.968, 75.62, 66.372)"/>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="17.286" y="53.801"/>
-<use xlink:href="#glyph-0-1" x="21.439" y="53.801"/>
-<use xlink:href="#glyph-0-2" x="23.403" y="53.801"/>
+<use xlink:href="#glyph-0-0" x="35.305" y="53.801"/>
+<use xlink:href="#glyph-0-1" x="39.457" y="53.801"/>
+<use xlink:href="#glyph-0-2" x="41.422" y="53.801"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-3" x="115.077" y="82.943"/>

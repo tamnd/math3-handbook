@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.04pt" height="162.14pt" viewBox="0 0 211.04 162.14">
 <!-- figure a4-rcrt-idempotents from figs/A4/a4-rcrt-idempotents.py, function idempotents; fig:rcrt-idempotents -->
-<metadata id="m3-figure">{"name": "a4-rcrt-idempotents", "source": "figs/A4/a4-rcrt-idempotents.py", "function": "idempotents", "labels": ["fig:rcrt-idempotents"], "sha256": "cc2b47633b0fbdb08830445e9a4dcbe793b4d769ff5c86ef53624be92f79d44f", "alt": "A cube drawn in perspective with its eight corners labelled. The axes are the remainders modulo 2, 3 and 5. The corner 000 is 0, the corner 111 is 1. The corners next to 0 are 15 (100), 10 (010) and 6 (001). The corners next to 1 are 16 (011), 21 (101) and 25 (110)."}</metadata>
+<metadata id="m3-figure">{"name": "a4-rcrt-idempotents", "source": "figs/A4/a4-rcrt-idempotents.py", "function": "idempotents", "labels": ["fig:rcrt-idempotents"], "sha256": "6e824a398bc9b4759e3b850adaf19a386cb5009938206e8e56bbfa04b8bb0af6", "alt": "A cube drawn in perspective with its eight corners labelled. The axes are the remainders modulo 2, 3 and 5. The corner 000 is 0, the corner 111 is 1. The corners next to 0 are 15 (100), 10 (010) and 6 (001). The corners next to 1 are 16 (011), 21 (101) and 25 (110)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,22 +68,22 @@
 <use xlink:href="#glyph-0-0" x="63.452" y="108.477"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="57.462" y="119.231"/>
-<use xlink:href="#glyph-1-1" x="60.687" y="119.231"/>
-<use xlink:href="#glyph-1-0" x="63.913" y="119.231"/>
+<use xlink:href="#glyph-1-0" x="73.61" y="119.231"/>
+<use xlink:href="#glyph-1-1" x="76.836" y="119.231"/>
+<use xlink:href="#glyph-1-0" x="80.062" y="119.231"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="59.766" y="8.313"/>
 <use xlink:href="#glyph-0-1" x="63.452" y="8.313"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="57.462" y="19.103"/>
-<use xlink:href="#glyph-1-1" x="60.687" y="19.103"/>
-<use xlink:href="#glyph-1-1" x="63.913" y="19.103"/>
+<use xlink:href="#glyph-1-0" x="73.61" y="19.103"/>
+<use xlink:href="#glyph-1-1" x="76.836" y="19.103"/>
+<use xlink:href="#glyph-1-1" x="80.062" y="19.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="142.947" y="146.987"/>
-<use xlink:href="#glyph-0-3" x="146.634" y="146.987"/>
+<use xlink:href="#glyph-0-2" x="129.103" y="146.987"/>
+<use xlink:href="#glyph-0-3" x="132.789" y="146.987"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-1" x="142.947" y="157.749"/>
@@ -91,8 +91,8 @@
 <use xlink:href="#glyph-1-0" x="149.399" y="157.749"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="142.947" y="46.902"/>
-<use xlink:href="#glyph-0-2" x="146.634" y="46.902"/>
+<use xlink:href="#glyph-0-4" x="129.103" y="46.902"/>
+<use xlink:href="#glyph-0-2" x="132.789" y="46.902"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-1" x="142.947" y="57.62"/>

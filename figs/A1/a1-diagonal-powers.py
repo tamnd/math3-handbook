@@ -25,7 +25,7 @@ ALT = ("Two panels. Left: nine points that start on the vertical axis and bend t
 @figure("a1-diagonal-powers", size=(FULL, 2.5), panels=2, share=False, aspect="auto", alt=ALT)
 def diagonal_powers(a, b):
     a.view(-0.6, 3.3, -0.6, 3.3)
-    a.axes(-0.6, 3.3, -0.6, 3.3, xlabel="x", ylabel="y", xticks=[1, 2, 3], yticks=[1, 2, 3])
+    a.axes(-0.6, 3.3, -0.6, 3.3, xlabel="x", ylabel="y", xticks=[1, 2, 3], yticks=[1, 2, 3], zero="")
     a.line((0, 0), V1, color="accent", width=style.CTRL)
     a.line((0, 0), V2, color="muted", width=style.CTRL, dash="dashed")
     a.polyline([tuple(x) for x in XS], color="muted", width=style.CTRL)
@@ -33,11 +33,14 @@ def diagonal_powers(a, b):
         a.point(x, color="ink", r=1.5)
         if k in (0, 1, 8):
             a.label(x, rf"\mathbf{{x}}_{k}", pos="left" if k < 8 else "below right", size="footnotesize")
-    b.axes(-0.3, 3.3, -0.6, 0.2, xlabel="c_1", ylabel="c_2", xticks=[1, 2], yticks=[-0.5], zero="")
+    b.axes(-0.3, 3.3, -0.6, 0.2, xlabel="c_1", ylabel="c_2", xticks=[1, 2], yticks=[-0.5], zero="",
+           xticklabels=["", ""])
+    for t in (1, 2):   # the points come up to the axis from below, so the numbers go above it
+        b.label((t, 0), str(t), pos="above", size="footnotesize", gap=2.6)
     b.polyline([tuple(cv) for cv in CS], color="muted", width=style.CTRL)
     for k, cv in enumerate(CS):
         b.point(cv, color="accent", r=1.5)
         if k in (0, 1, 2, 8):
-            b.label(cv, rf"\mathbf{{x}}_{k}", pos="above" if k == 8 else ("below" if k else "right"), size="footnotesize")
+            b.label(cv, rf"\mathbf{{x}}_{k}", pos="above" if k == 8 else ("left" if k else "right"), size="footnotesize")
     a.caption = r"coordinates $x, y$"
     b.caption = r"coordinates $c_1, c_2$"

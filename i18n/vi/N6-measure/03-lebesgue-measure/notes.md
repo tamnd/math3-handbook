@@ -22,6 +22,6 @@ Chương 4 nghiên cứu các hàm đo được, và Chương 5 lấy tích phâ
 
 ## Sách khác
 
-[@folland1999, Chapter 1] theo thứ tự của chương này. Sách đi từ độ đo ngoài và phép thử của Carathéodory tới tiền độ đo, cách mở rộng chúng và các độ đo Lebesgue-Stieltjes. [@steinshakarchi2005, Chapter 1] dựng độ đo Lebesgue trên $\mathbb{R}^n$ trực tiếp từ độ đo ngoài của các khối lập phương. [@steinshakarchi2005, Chapter 6] trình bày phép thử trừu tượng của Carathéodory, các độ đo ngoài metric và định lý mở rộng. [@tao2011, Chapter 1] bắt đầu từ độ đo sơ cấp và độ đo Jordan, như trong @sec:omeas-rn, rồi đi tới độ đo Lebesgue qua độ đo ngoài.
+[@folland1999, Chapter 1] theo thứ tự của chương này. Sách đi từ độ đo ngoài và phép thử của Carathéodory tới tiền độ đo, cách mở rộng chúng và các độ đo Lebesgue-Stieltjes. [@steinshakarchi2005, Chapter 1] dựng độ đo Lebesgue trên $\mathbb{R}^n$ trực tiếp từ độ đo ngoài của các khối lập phương. [@steinshakarchi2005, Chapter 6] trình bày phép thử trừu tượng của Carathéodory, các độ đo ngoài mêtric và định lý mở rộng. [@tao2011, Chapter 1] bắt đầu từ độ đo sơ cấp và độ đo Jordan, như trong @sec:omeas-rn, rồi đi tới độ đo Lebesgue qua độ đo ngoài.
 
 Trong Mathlib, một độ đo ngoài là `MeasureTheory.OuterMeasure`, các tập đo được của nó là `MeasureTheory.OuterMeasure.caratheodory`, và `MeasureTheory.OuterMeasure.toMeasure` là @thm:omeas-caratheodory. Độ đo Lebesgue trên $\mathbb{R}$ là `volume`, với `Real.volume_Icc` cho các khoảng, và `StieltjesFunction.measure` là độ đo $\mu_F$ [@mathlib2026].

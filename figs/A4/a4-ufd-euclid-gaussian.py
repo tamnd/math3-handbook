@@ -46,4 +46,5 @@ def euclid(c):
     names = ["11 + 3i", "1 + 8i", "2 - 4i", "-1 + 2i"]
     poss = ["right", "above right", "below right", "above left"]
     for p, name, pos in zip(pts, names, poss):
-        c.point(p, name, pos=pos, r=2.2, color="accent")
+        c.point(p, r=2.2, color="accent")
+        c.label(p, name, pos=pos, color="accent", gap=3.8, halo=name == "-1 + 2i")

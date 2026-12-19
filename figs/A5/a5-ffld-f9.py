@@ -55,6 +55,8 @@ def bent(c, p, q, bend=0.22, shrink=0.17):
 BEND = [-0.22, 0.22, 0.22, -0.3, -0.4, 0.22, 0.42, 0.35]
 # The label 2 + 2i sits above left: below left, the arrow to i started on it.
 NAMEPOS = {(2, 2): 135}
+# The exponents 0 and 4 sit below right: above right, the arrows to 1 + i and 2 + 2i leave through them.
+EXPPOS = {0: 315, 4: 315}
 
 
 @figure("a5-ffld-f9", size=(5.3, 2.9), panels=2, share=False, ratios=(1.25, 1), alt=ALT)
@@ -74,7 +76,7 @@ def f9(a, b):
         x, y = POW[k][0] * S, POW[k][1] * S
         a.point((x, y), color="ink")
         a.label((x, y), name(POW[k]), pos=NAMEPOS.get(POW[k], 225), size="footnotesize")
-        a.label((x, y), str(k), pos=45, size="footnotesize", color="accent")
+        a.label((x, y), str(k), pos=EXPPOS.get(k, 45), size="footnotesize", color="accent")
     a.view(-1.15, 3.1, -1.05, 3.05)
     for k in range(8):
         y = 3.6 - 0.5 * k

@@ -45,7 +45,7 @@ def focus_directrix(*cvs):
         cv.segment(P, F, color="ink")
         cv.segment(P, D, color="ink", dash="dashed")
         cv.right_angle(D, P, (0, 0), s=4)
-        cv.point(F, "F", pos="below")
-        cv.point(P, "P", pos="above right")
+        cv.point(F, "F", pos="below right")
+        cv.point(P, "P", pos="above left" if e == 1 else "above right")
         cv.point(D, "D", pos="left")
         cv.caption = f"$e = {name}$"

@@ -11,6 +11,7 @@ import math
 
 import numpy as np
 
+from _surf import Mesh, over_graph
 from mhb.figlib import figure
 
 f = lambda x, y: math.exp(x) * math.cos(y)
@@ -27,16 +28,17 @@ N = 10
 
 @figure("n2-quadratic-approx", size=(3.4, 2.7), view=(-68, 18), alt=ALT)
 def quadratic_approx(c):
-    c.axes3((1.6, 1.6, 3.2))
+    mesh = Mesh(c)
+    mesh.axes((1.6, 1.6, 3.2))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
             quad = [(g[i], g[j]), (g[i + 1], g[j]), (g[i + 1], g[j + 1]), (g[i], g[j + 1])]
-            c.polygon3([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.85, edge=None)
-    for i in range(N + 1):
-        for j in range(N):
-            for p, q in (((g[i], g[j]), (g[i], g[j + 1])), ((g[j], g[i]), (g[j + 1], g[i]))):
-                c.segment3((*p, f(*p)), (*q, f(*q)), color="muted", width=0.3)
-                if i % 2 == 0:
-                    c.segment3((*p, T2(*p) + 0.002), (*q, T2(*q) + 0.002), color="ink", width=0.6, dash="dashed")
+            mesh.cell([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.85, width=0.3)
+    seen = over_graph(f, c.camera.eye)
+    s = np.linspace(-1, 1, 8 * N + 1)
+    for i in range(0, N + 1, 2):
+        for line in ([(g[i], y) for y in s], [(x, g[i]) for x in s]):
+            mesh.seen_curve([(x, y, T2(x, y)) for x, y in line], seen, color="ink", width=0.6, dash="dashed")
+    mesh.draw()
     c.point((0, 0, 1))

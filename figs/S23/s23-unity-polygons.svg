@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.67pt" height="98.44pt" viewBox="0 0 346.67 98.44">
 <!-- figure s23-unity-polygons from figs/S23/s23-unity-polygons.py; fig:unity-polygons -->
-<metadata id="m3-figure">{"name": "s23-unity-polygons", "source": "figs/S23/s23-unity-polygons.py", "function": "", "labels": ["fig:unity-polygons"], "sha256": "b9e8217b5ac4ee4ef32b34905ced1444b0712ea9892542e5af63beaea0d510dc"}</metadata>
+<metadata id="m3-figure">{"name": "s23-unity-polygons", "source": "figs/S23/s23-unity-polygons.py", "function": "", "labels": ["fig:unity-polygons"], "sha256": "57f137dbf19043b8a148f9b74296c2b204f79966a939fe84c7058242d66c2af5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,7 +50,7 @@
 <use xlink:href="#glyph-0-0" x="73.047" y="48.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="28.654" y="12.934"/>
+<use xlink:href="#glyph-0-1" x="18.47" y="12.934"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-0" x="31.932" y="92.494"/>

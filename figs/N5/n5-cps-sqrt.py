@@ -26,10 +26,19 @@ ALT = ("Left: the plane with the negative real axis removed, drawn thick, and a 
        "degrees; the imaginary axis is drawn thick as the image of the two sides of the cut.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-sqrt", size=(FULL, 2.2), panels=2, share=False, aspect="equal", alt=ALT)
 def sqrt(a, b):
-    a.view(-4.4, 4.4, -4.4, 4.4)
-    a.axes(-4.3, 4.3, -4.3, 4.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[2, 4],
+    a.view(-4.4, 5.6, -4.4, 4.4)
+    halo_axes(a, -4.3, 5.2, -4.3, 4.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[2, 4],
            yticks=[-2, 2])
     for r in RS:
         a.curve([(r * math.cos(t), r * math.sin(t)) for t in TT], color=COL_C, width=0.6)
@@ -39,7 +48,7 @@ def sqrt(a, b):
     a.segment((-4.2, 0), (0, 0), color="ink", width=1.6)
     a.caption = r"the slit plane"
     b.view(-0.6, 2.4, -2.2, 2.2)
-    b.axes(-0.4, 2.3, -2.15, 2.15, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
+    halo_axes(b, -0.4, 2.3, -2.15, 2.15, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
            yticks=[-1, 1])
     for r in RS:
         s = math.sqrt(r)

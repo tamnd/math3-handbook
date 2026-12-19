@@ -5,21 +5,23 @@ coordinate curve v = 0 (the outer equator, a horizontal circle of radius R + a) 
 circle of radius a in the xz-plane) in colour.
 
 The method: the torus is not convex, so the program uses the painter's method. It cuts the square of parameters into
-small cells, drops the cells whose outer normal (cos v cos u, cos v sin u, sin v) points away from the eye, and draws
-the others from back to front. The two coloured circles are cut into short pieces, and the pieces whose normal points
-to the eye are drawn last; for this view no other part of the torus hides them. It checks that the normal r_u x r_v
-is (R + a cos v) a times the outer normal, and the radii R + a and a of the two circles.
+small cells, drops the cells whose outer normal (cos v cos u, cos v sin u, sin v) points away from the eye, and
+draws the others from back to front, leaving out the cells that the later cells cover completely. The two coloured
+circles are cut into short pieces, and the pieces whose normal points to the eye are drawn last; for this view no
+other part of the torus hides them. It checks that the normal r_u x r_v is (R + a cos v) a times the outer normal,
+and the radii R + a and a of the two circles.
 """
 
 import math
 
 import numpy as np
 
+from _surf import hidden
 from mhb.figlib import figure, tint
 
 R, A = 2.0, 0.7
 VIEW = (-35, 32)
-NU, NV = 64, 28
+NU, NV = 56, 26
 
 
 def r(u, v):
@@ -60,18 +62,22 @@ def torus(c):
             pts = [r(u0, v0), r(u1, v0), r(u1, v1), r(u0, v1)]
             k = 0.6 + 0.32 * max(0.0, float(n @ light))
             items.append((float(cam.depth(np.mean(pts, axis=0))), 0, pts, k))
-    for curve in (EQUATOR, MERIDIAN):
-        for (u0, v0), (u1, v1) in zip(curve, curve[1:]):
-            if outer((u0 + u1) / 2, (v0 + v1) / 2) @ cam.eye <= 0:
-                continue
-            pts = [r(u0, v0), r(u1, v1)]
-            items.append((math.inf, 1, pts, 0))
     items.sort(key=lambda it: it[0])
-    for _, kind, pts, k in items:
-        if kind == 0:
-            c.path(cam.project(np.array(pts)), color=tint("accent", k - 0.06), width=0.15, closed=True,
-                   fill=tint("accent", k))
-        else:
-            c.path(cam.project(np.array(pts)), color="accent", width=1.0)
+    flat = [cam.project(np.array(pts)) for _, _, pts, _ in items]
+    covered = hidden(flat)
+    for n, (_, _, pts, k) in enumerate(items):
+        if n not in covered:
+            c.path(flat[n], color=tint("accent", k - 0.06), width=0.15, closed=True, fill=tint("accent", k))
+    for curve in (EQUATOR, MERIDIAN):
+        run = []
+        for (u0, v0), (u1, v1) in zip(curve, curve[1:]):
+            if outer((u0 + u1) / 2, (v0 + v1) / 2) @ cam.eye > 0:
+                run = run or [r(u0, v0)]
+                run.append(r(u1, v1))
+            elif run:
+                c.path(cam.project(np.array(run)), color="accent", width=1.0)
+                run = []
+        if run:
+            c.path(cam.project(np.array(run)), color="accent", width=1.0)
     c.label(r(math.radians(-80), 0), r"v = 0", pos="below")
     c.label(r(0, math.radians(60)) + np.array([0.0, 0.0, 0.15]), r"u = 0", pos="above right")

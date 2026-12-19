@@ -30,4 +30,4 @@ Các định lý Kőnig, Menger và Tutte là các phát biểu trá hình của
 
 ## Về sau
 
-Các phương pháp phổ của Chương 10 và Chương 11 tiếp tục trong D22 Lý thuyết đồ thị phổ và đồ thị giãn nở. Bước đi ngẫu nhiên trên đồ thị dẫn tới P14 Thời gian trộn. Các mặt của @sec:kur-heawood là chủ đề của G5 Tô pô đại số.
+Các phương pháp phổ của Chương 10 và Chương 11 tiếp tục trong D22 Lý thuyết đồ thị phổ và đồ thị giãn nở. Bước đi ngẫu nhiên trên đồ thị dẫn tới P14 Thời gian trộn. Các mặt của @sec:kur-heawood là chủ đề của G5 Tôpô đại số.

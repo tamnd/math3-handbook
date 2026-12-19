@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.67pt" height="123.05pt" viewBox="0 0 333.67 123.05">
 <!-- figure n5-conf-joukowski from figs/N5/n5-conf-joukowski.py, function joukowski; fig:conf-joukowski -->
-<metadata id="m3-figure">{"name": "n5-conf-joukowski", "source": "figs/N5/n5-conf-joukowski.py", "function": "joukowski", "labels": ["fig:conf-joukowski"], "sha256": "be5259fffae9ac0faef8f1c82d1a299b7d32d597c79d3ab3e38ef230fb9523b2", "alt": "Left: the unit circle, three larger circles around 0 and twelve rays from the unit circle outwards. Right: the segment from -2 to 2, three nested ellipses around it and twelve curves that leave the segment and spread outwards."}</metadata>
+<metadata id="m3-figure">{"name": "n5-conf-joukowski", "source": "figs/N5/n5-conf-joukowski.py", "function": "joukowski", "labels": ["fig:conf-joukowski"], "sha256": "cc8f99fa5081b3e9e8d35d0bdc6ca7a2918f87036e3166b811c694a87288b00e", "alt": "Left: the unit circle, three larger circles around 0 and twelve rays from the unit circle outwards. Right: the segment from -2 to 2, three nested ellipses around it and twelve curves that leave the segment and spread outwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,12 +199,14 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 331.89 -50.06 L 331.89 -50.49 L 331.94 -51.34 L 332 -51.73 L 332.05 -52.16 L 332.11 -52.56 L 332.17 -52.95 L 332.25 -53.35 L 332.37 -53.72 L 332.45 -54.12 L 332.57 -54.48 L 332.68 -54.85 L 332.79 -55.22 L 332.93 -55.59 L 333.07 -55.93 L 333.22 -56.3 L 333.36 -56.64 L 333.53 -56.98 L 333.7 -57.35 L 333.87 -57.69 L 334.04 -58 L 334.21 -58.34 L 334.38 -58.68 L 334.58 -59.02 L 334.77 -59.33 L 334.98 -59.67 L 335.17 -59.98 L 335.37 -60.3 L 335.6 -60.61 L 335.8 -60.92 L 336.02 -61.23 L 336.25 -61.54 L 336.48 -61.85 L 336.93 -62.48 L 337.16 -62.76 L 337.41 -63.07 L 337.64 -63.35 L 337.89 -63.67 L 338.12 -63.95 L 338.38 -64.26 L 338.63 -64.55 L 338.88 -64.83 L 339.14 -65.14 L 339.4 -65.42 L 339.68 -65.71 L 340.19 -66.27 L 340.47 -66.56 L 340.73 -66.84 L 341.3 -67.41 L 341.55 -67.66 L 342.4 -68.51 L 342.68 -68.77 L 343.25 -69.34 L 343.54 -69.59 L 343.82 -69.88 L 344.13 -70.13 L 344.41 -70.41 L 344.7 -70.67 L 345.01 -70.95 L 345.29 -71.21 L 345.6 -71.46 L 345.89 -71.75 L 346.2 -72 L 346.51 -72.26 L 346.8 -72.54 L 348.04 -73.56 L 348.32 -73.84 L 348.64 -74.1 L 348.95 -74.35 L 349.57 -74.86 " transform="matrix(0.992, 0, 0, -0.992, -33.628, 2.538)"/>
 <path fill="#1f2328" d="M 204.73 52.21 C 204.73 51.29 203.98 50.54 203.05 50.54 C 202.12 50.54 201.38 51.29 201.38 52.21 C 201.38 53.14 202.12 53.89 203.05 53.89 C 203.98 53.89 204.73 53.14 204.73 52.21 Z M 204.73 52.21 "/>
 <path fill="#1f2328" d="M 304.06 52.21 C 304.06 51.29 303.31 50.54 302.38 50.54 C 301.45 50.54 300.7 51.29 300.7 52.21 C 300.7 53.14 301.45 53.89 302.38 53.89 C 303.31 53.89 304.06 53.14 304.06 52.21 Z M 304.06 52.21 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 200.32 53.93 L 189.43 53.93 C 188.88 53.93 188.44 54.38 188.44 54.92 L 188.44 61.36 C 188.44 61.9 188.88 62.34 189.43 62.34 L 200.32 62.34 C 200.87 62.34 201.31 61.9 201.31 61.36 L 201.31 54.92 C 201.31 54.38 200.87 53.93 200.32 53.93 Z M 200.32 53.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="189.164" y="61.63"/>
-<use xlink:href="#glyph-0-2" x="194.93" y="61.63"/>
+<use xlink:href="#glyph-0-1" x="189.924" y="60.842"/>
+<use xlink:href="#glyph-0-2" x="195.689" y="60.842"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 310.21 53.93 L 305.09 53.93 C 304.54 53.93 304.1 54.38 304.1 54.92 L 304.1 61.36 C 304.1 61.9 304.54 62.34 305.09 62.34 L 310.21 62.34 C 310.76 62.34 311.2 61.9 311.2 61.36 L 311.2 54.92 C 311.2 54.38 310.76 53.93 310.21 53.93 Z M 310.21 53.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="306.368" y="61.63"/>
+<use xlink:href="#glyph-0-2" x="305.581" y="60.842"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="210.028" y="114.719"/>

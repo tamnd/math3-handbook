@@ -25,10 +25,19 @@ ALT = ("Axes x1 across and x3 up. Two dashed lines through the origin at 45 degr
        "along a dashed line, and a spacelike one outside the cone.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under the tick labels 1 and -1, which the hyperbolas cross."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label" and it["text"].strip("$") in ("1", "-1"):
+            it["halo"] = True
+
+
 @figure("g2-hyb-light-cone", size=(3.4, 2.8), alt=ALT)
 def light_cone(c):
     c.region([(0, 0), (2.3, 2.3), (-2.3, 2.3)], color="series1", k=0.88)
-    c.axes(-2.4, 2.4, -1.6, 2.5, xlabel="x_1", ylabel="x_3")
+    halo_axes(c, -2.4, 2.4, -1.6, 2.5, xlabel="x_1", ylabel="x_3")
     for s in (1, -1):
         c.segment((-1.6 * s, -1.6), (2.3 * s, 2.3), color="muted", width=0.6, dash="dashed")
     xs = np.linspace(-2.2, 2.2, 101)
@@ -36,7 +45,7 @@ def light_cone(c):
     xs = np.linspace(-1.2, 1.2, 61)
     c.curve([(x, -np.sqrt(1 + x * x)) for x in xs], color="muted", width=0.8)
     c.arrow((0, 0), T, color="series1")
-    c.label(T, "timelike", pos="above", math=False, color="series1")
+    c.label(T, "timelike", pos=70, math=False, color="series1")
     c.arrow((0, 0), L, color="ink")
     c.label(L, "lightlike", pos="right", math=False)
     c.arrow((0, 0), S, color="series2")

@@ -114,11 +114,11 @@ def tikz() -> str:
             out += [circle(c, R, dx, "constr, dashed"), dot(c, "muted", dx, 1.3)]
         for j in range(n):
             out.append(vec(s[j], s[j + 1], "ink" if k < 2 else "muted", dx))
-    out += [lab((s[0] + s[1]) / 2, r"$1$", "below"), lab((s[1] + s[2]) / 2, r"$z$", "right"),
-            lab((s[2] + s[3]) / 2, r"$z^2$", "right"), lab((s[5] + s[6]) / 2, r"$z^5$", "above")]
+    out += [lab((s[0] + s[1]) / 2, r"$1$", "below"), lab((s[1] + s[2]) / 2, r"$z$", "below right"),
+            lab((s[2] + s[3]) / 2, r"$z^2$", "right"), lab((s[5] + s[6]) / 2, r"$z^5$", "above right")]
     out += [lab(c, r"$\tfrac{1}{1 - z}$", "right", "muted", SHIFT)]
     out += [vec(0, s[n], "accent", 2 * SHIFT), dot(s[n], "accent", 2 * SHIFT),
-            lab(s[n], r"$1 + z + \dots + z^5$", "above", "accent", 2 * SHIFT)]
+            lab(s[n], r"$1 + z + \dots + z^5$", "above, xshift=17pt", "accent", 2 * SHIFT)]
     out += [panelcap(0.5, -0.6, r"(a) head to tail"), panelcap(0.5 + SHIFT, -0.6, r"(b) the ends on a circle"),
             panelcap(0.5 + 2 * SHIFT, -0.6, r"(c) the sum")]
     return "\n".join(out)

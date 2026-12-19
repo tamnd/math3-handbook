@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.99pt" height="162.33pt" viewBox="0 0 328.99 162.33">
 <!-- figure n2-taylor-segment from figs/N2/n2-taylor-segment.py, function taylor_segment; fig:hder-taylor-segment -->
-<metadata id="m3-figure">{"name": "n2-taylor-segment", "source": "figs/N2/n2-taylor-segment.py", "function": "taylor_segment", "labels": ["fig:hder-taylor-segment"], "sha256": "fa7e2ac33b5d97dcdd9fb6fe550303fa8cda7a76cd0d338a1829ae173b8a209e", "alt": "Left: level curves of e^x cos y, which open to the right like nested arcs symmetric about the x-axis, and a straight segment from the origin a to the point a + h = (1, 0.8). Right: on the interval from 0 to 1, the graph of phi rises from 1 to about 1.89, and the dashed parabola 1 + t + 0.18 t^2 starts with it and rises above it, to 2.18 at t = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n2-taylor-segment", "source": "figs/N2/n2-taylor-segment.py", "function": "taylor_segment", "labels": ["fig:hder-taylor-segment"], "sha256": "d77e97f593c6d60072008adc24832d5b650e83f16fe42a71366cc123c14ab598", "alt": "Left: level curves of e^x cos y, which open to the right like nested arcs symmetric about the x-axis, and a straight segment from the origin a to the point a + h = (1, 0.8). Right: on the interval from 0 to 1, the graph of phi rises from 1 to about 1.89, and the dashed parabola 1 + t + 0.18 t^2 starts with it and rises above it, to 2.18 at t = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -177,22 +177,23 @@
 <use xlink:href="#glyph-0-1" x="28.019" y="8.597"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="88.607" y="95.182"/>
+<use xlink:href="#glyph-1-0" x="93.945" y="94.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="27.964" y="33.964"/>
+<use xlink:href="#glyph-1-0" x="40.195" y="33.964"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="27.391" y="94.038"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.8 30.47 L 66.01 30.47 C 65.46 30.47 65.02 30.91 65.02 31.46 L 65.02 38.84 C 65.02 39.39 65.46 39.83 66.01 39.83 L 86.8 39.83 C 87.35 39.83 87.8 39.39 87.8 38.84 L 87.8 31.46 C 87.8 30.91 87.35 30.47 86.8 30.47 Z M 86.8 30.47 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="66.649" y="38.303"/>
+<use xlink:href="#glyph-2-0" x="66.508" y="38.19"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="73.152" y="38.303"/>
+<use xlink:href="#glyph-0-2" x="73.011" y="38.19"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="80.923" y="38.303"/>
+<use xlink:href="#glyph-2-1" x="80.781" y="38.19"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="10.768" y="154.248"/>
@@ -268,26 +269,26 @@
 <use xlink:href="#glyph-0-4" x="282.919" y="42.138"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-0" x="233.242" y="31.437"/>
+<use xlink:href="#glyph-1-0" x="258.066" y="24.176"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-2" x="238.695" y="31.437"/>
+<use xlink:href="#glyph-1-2" x="263.519" y="24.176"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-3" x="245.601" y="31.437"/>
+<use xlink:href="#glyph-1-3" x="270.425" y="24.176"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-2" x="249.768" y="31.437"/>
+<use xlink:href="#glyph-1-2" x="274.592" y="24.176"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-4" x="256.673" y="31.437"/>
-<use xlink:href="#glyph-1-5" x="260.364" y="31.437"/>
-<use xlink:href="#glyph-1-0" x="262.111" y="31.437"/>
-<use xlink:href="#glyph-1-6" x="265.801" y="31.437"/>
-<use xlink:href="#glyph-1-3" x="269.492" y="31.437"/>
+<use xlink:href="#glyph-1-4" x="281.498" y="24.176"/>
+<use xlink:href="#glyph-1-5" x="285.188" y="24.176"/>
+<use xlink:href="#glyph-1-0" x="286.935" y="24.176"/>
+<use xlink:href="#glyph-1-6" x="290.625" y="24.176"/>
+<use xlink:href="#glyph-1-3" x="294.316" y="24.176"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-4-0" x="271.905" y="28.46"/>
+<use xlink:href="#glyph-4-0" x="296.729" y="21.2"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="209.971" y="154.248"/>

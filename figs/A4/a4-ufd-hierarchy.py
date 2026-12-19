@@ -8,7 +8,7 @@ lattice point to a quotient gives a remainder of norm at most half the norm of t
 
 from fractions import Fraction
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, style, tint
 
 # Z[sqrt(-5)]: a^2 + 5b^2 is never 2 or 3, and the norms of 2, 3, 1 +- sqrt(-5) are 4, 9, 6, 6.
 assert not any(a * a + 5 * b * b in (2, 3) for a in range(-3, 4) for b in range(-2, 3))
@@ -50,9 +50,8 @@ ALT = ("Five nested boxes. The outer box is labelled domains, with the example Z
 def hierarchy(c):
     for k, (name, ex) in enumerate(BANDS):
         x0, x1, y0, y1 = 0.55 * k, 12 - 0.55 * k, 0.18 * k, 6.5 - 0.95 * k
-        c.rounded_rect(x0, y0, x1, y1, 0.3, color="accent" if k == 4 else "ink", width=0.7)
-        if k == 4:
-            c.region([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="accent")
+        c.rounded_rect(x0, y0, x1, y1, 0.3, color="accent" if k == 4 else "ink", width=0.7,
+                       fill=tint("accent", style.REGION) if k == 4 else None)
         yt = y1 - 0.48
         c.text((x0 + 0.25, yt), name, pos="right", size="footnotesize")
         c.label((x1 - 0.25, yt), ex, pos="left", size="footnotesize")

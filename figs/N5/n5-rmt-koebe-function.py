@@ -73,5 +73,5 @@ def koebe_function(a, b):
             b.curve(p, color="muted", width=0.4)
     b.segment((X0, 0), (-0.25, 0), color="ink", width=1.3)
     b.circle((0, 0), 0.25, color="ink", width=0.6, dash="dashed")
-    b.label((-0.25, 0), "-1/4", pos="below left", size="scriptsize")
+    b.label((-0.25, 0), "-1/4", pos="below left", size="scriptsize", halo=True)
     b.caption = "Its image under the Koebe function"

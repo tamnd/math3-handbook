@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.41pt" height="153.87pt" viewBox="0 0 332.41 153.87">
 <!-- figure d11-cons-gray from figs/D11/d11-cons-gray.py, function gray_fig; fig:cons-gray -->
-<metadata id="m3-figure">{"name": "d11-cons-gray", "source": "figs/D11/d11-cons-gray.py", "function": "gray_fig", "labels": ["fig:cons-gray"], "sha256": "cad591205c69b0d7f07c18623f3933e05a60824da1a26f3d622e8a43cfb1778f", "alt": "Left: three columns of binary words. The first is 0, 1. The second is 00, 01, 11, 10. The third is 000, 001, 011, 010, 110, 111, 101, 100. A dashed line cuts each column in half. Right: a cube drawn in perspective with a word of three bits at each corner; eight of its twelve edges are heavy and form a closed path through all corners."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cons-gray", "source": "figs/D11/d11-cons-gray.py", "function": "gray_fig", "labels": ["fig:cons-gray"], "sha256": "f5e9d45ad1e524d637a0a30772d23ae9510ee888ab3cf91ea75df91ed232b442", "alt": "Left: three columns of binary words. The first is 0, 1. The second is 00, 01, 11, 10. The third is 000, 001, 011, 010, 110, 111, 101, 100. A dashed line cuts each column in half. Right: a cube drawn in perspective with a word of three bits at each corner; eight of its twelve edges are heavy and form a closed path through all corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,9 +181,9 @@
 <use xlink:href="#glyph-4-1" x="293.807" y="56.856"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="237.364" y="88.453"/>
-<use xlink:href="#glyph-4-0" x="241.06" y="88.453"/>
-<use xlink:href="#glyph-4-0" x="244.757" y="88.453"/>
+<use xlink:href="#glyph-4-1" x="238.015" y="83.009"/>
+<use xlink:href="#glyph-4-0" x="241.712" y="83.009"/>
+<use xlink:href="#glyph-4-0" x="245.408" y="83.009"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-1" x="317.257" y="93.868"/>

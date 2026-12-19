@@ -16,7 +16,9 @@ assert p(1) == p(-1) == -8
 
 @figure("s17-rrt-sqrt-sum", size=(WIDE, 2.8), aspect="auto", alt="The graph of x to the fourth minus 10x squared plus 1, shaped like a W. It crosses the x-axis at four points, near minus 3.15, minus 0.32, 0.32 and 3.15; the largest is the square root of 2 plus the square root of 3. The points over minus 1 and 1 are marked at the height minus 8.")
 def ssum(c):
-    c.axes(-3.6, 3.6, -26, 20, xticks=[-3, -2, -1, 1, 2, 3], yticks=[-24, -16, -8, 8, 16], grid=True)
+    c.axes(-3.6, 3.6, -26, 20, xticks=[-3, -2, -1, 1, 2, 3], yticks=[-24, -16, -8, 8, 16],
+           xticklabels=["", "-2", "-1", "1", "2", "3"], grid=True)
+    c.label((-3, 0), "-3", pos="below right", size="footnotesize", gap=2.6)
     c.function(p, -3.43, 3.43, color="series1", ymax=26)
     for r in R:
         c.point((r, 0), color="ink", r=2.0)

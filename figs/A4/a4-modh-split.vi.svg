@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.07pt" height="137.2pt" viewBox="0 0 326.07 137.2">
 <!-- figure a4-modh-split from figs/A4/a4-modh-split.py, function split; fig:modh-split -->
-<metadata id="m3-figure">{"name": "a4-modh-split", "source": "figs/A4/a4-modh-split.py", "function": "split", "labels": ["fig:modh-split"], "sha256": "31a3df556a9810eab3acc474b58a37569af37d9fa24af6ea1dae5caa3ee7f14f", "alt": "Two panels, each with three columns of dots joined by arrows. Left: a column 0, 1 for Z/2, a column (0, 0), (1, 0), (0, 1), (1, 1) for Z/2 + Z/2 and a column 0, 1 for Z/2. Arrows f go from 0 and 1 to (0, 0) and (1, 0); arrows g go from (0, 0) and (1, 0) to 0, and from (0, 1) and (1, 1) to 1. A dashed arrow s goes back from 1 to (0, 1). Right: the same with a middle column 0, 2, 1, 3 for Z/4. Arrows f go from 0 and 1 to 0 and 2, and arrows g go from 0 and 2 to 0 and from 1 and 3 to 1. There is no dashed arrow."}</metadata>
+<metadata id="m3-figure">{"name": "a4-modh-split", "source": "figs/A4/a4-modh-split.py", "function": "split", "labels": ["fig:modh-split"], "sha256": "df350be7a7de31365724433a4bb9b829791bc57b4882954d05e30f5115f0b8d2", "alt": "Two panels, each with three columns of dots joined by arrows. Left: a column 0, 1 for Z/2, a column (0, 0), (1, 0), (0, 1), (1, 1) for Z/2 + Z/2 and a column 0, 1 for Z/2. Arrows f go from 0 and 1 to (0, 0) and (1, 0); arrows g go from (0, 0) and (1, 0) to 0, and from (0, 1) and (1, 1) to 1. A dashed arrow s goes back from 1 to (0, 1). Right: the same with a middle column 0, 2, 1, 3 for Z/4. Arrows f go from 0 and 1 to 0 and 2, and arrows g go from 0 and 2 to 0 and from 1 and 3 to 1. There is no dashed arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,13 +131,13 @@
 <use xlink:href="#glyph-1-3" x="81.234" y="51.987"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="69.641" y="69.375"/>
-<use xlink:href="#glyph-1-4" x="72.11" y="69.375"/>
-<use xlink:href="#glyph-1-2" x="75.334" y="69.375"/>
+<use xlink:href="#glyph-1-0" x="58.557" y="76.602"/>
+<use xlink:href="#glyph-1-4" x="61.025" y="76.602"/>
+<use xlink:href="#glyph-1-2" x="64.25" y="76.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="78.01" y="69.375"/>
-<use xlink:href="#glyph-1-3" x="81.234" y="69.375"/>
+<use xlink:href="#glyph-1-4" x="66.926" y="76.602"/>
+<use xlink:href="#glyph-1-3" x="70.15" y="76.602"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-2" x="107.835" y="97.267"/>

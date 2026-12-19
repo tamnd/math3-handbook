@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890], và trên mọi mặt trừ mặt cầu, cận của ông là câu trả lời chính xác. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tô pô nào ngoài các định nghĩa.
+Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890], và trên mọi mặt trừ mặt cầu, cận của ông là câu trả lời chính xác. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tôpô nào ngoài các định nghĩa.
 
 ## Hệ quay
 
@@ -70,7 +70,7 @@ Nếu $d$ và $d'$ nằm trong hai đường đi mặt khác nhau, hai đường
 **Giống** của một hệ quay của một đồ thị liên thông là $g = (2 - n + m - f)/2$. Giống $\gamma(G)$ của một đồ thị liên thông $G$ là giống nhỏ nhất của các hệ quay của nó.
 :::
 
-Dán một đa giác vào mỗi đường đi mặt của một hệ quay có giống $g$. Kết quả là một mặt đóng, một mặt cầu với $g$ quai, và đồ thị nằm trên nó không có điểm cắt. Các hệ quay có giống 0 là các hình vẽ trong mặt phẳng, và một đồ thị liên thông là phẳng khi và chỉ khi $\gamma(G) = 0$. Ta không chứng minh các sự kiện này từ tô pô. Chứng minh hình thức của G. Gonthier cho định lý bốn màu lấy chính phương trình $n - m + f = 2$ làm định nghĩa của một bản đồ phẳng [@gonthier2008], và Mục 8 quay lại điều này.
+Dán một đa giác vào mỗi đường đi mặt của một hệ quay có giống $g$. Kết quả là một mặt đóng, một mặt cầu với $g$ quai, và đồ thị nằm trên nó không có điểm cắt. Các hệ quay có giống 0 là các hình vẽ trong mặt phẳng, và một đồ thị liên thông là phẳng khi và chỉ khi $\gamma(G) = 0$. Ta không chứng minh các sự kiện này từ tôpô. Chứng minh hình thức của G. Gonthier cho định lý bốn màu lấy chính phương trình $n - m + f = 2$ làm định nghĩa của một bản đồ phẳng [@gonthier2008], và Mục 8 quay lại điều này.
 
 Hệ quay của $K_4$ với các thứ tự tăng có $g = (2 - 4 + 6 - 2)/2 = 1$, nên nó nằm trên mặt xuyến. Các phép kiểm thử trong `examples/D3/planarity` thử mọi hệ quay của $K_5$, $K_{3,3}$ và đồ thị Petersen, và tìm được giống 1 cho mỗi đồ thị.
 

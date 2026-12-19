@@ -18,7 +18,7 @@ Cho $f \colon X \to Y$ liên tục và cho $A \subseteq X$ liên thông. Khi đ�
 Cho $g \colon f(A) \to \{ 0, 1 \}$ liên tục. Ánh xạ $g \circ f$ từ không gian con $A$ vào $\{ 0, 1 \}$ là liên tục, nên nó là hằng, vì $A$ liên thông. Mỗi điểm của $f(A)$ là $f(a)$ với một $a \in A$ nào đó, nên $g$ là hằng trên $f(A)$. Vậy $f(A)$ vượt qua phép thử của @prop:mcon-two-values.
 :::
 
-Một phép đồng phôi và ánh xạ ngược của nó đều biến các tập liên thông thành các tập liên thông. Vậy tính liên thông là một tính chất tô pô theo nghĩa của @def:mcont-topological-property. Với một hàm thực, định lý cùng với @thm:mcon-intervals cho kết quả của N1 rằng ảnh của một khoảng là một khoảng (@cor:int-image-interval).
+Một phép đồng phôi và ánh xạ ngược của nó đều biến các tập liên thông thành các tập liên thông. Vậy tính liên thông là một tính chất tôpô theo nghĩa của @def:mcont-topological-property. Với một hàm thực, định lý cùng với @thm:mcon-intervals cho kết quả của N1 rằng ảnh của một khoảng là một khoảng (@cor:int-image-interval).
 
 ::: example ex:mcon-images (Các tập liên thông dưới dạng ảnh)
 1. Đường tròn $S = \{ (\cos t, \sin t) : t \in [0, 2\pi] \}$ là ảnh của $[0, 2\pi]$ qua một ánh xạ liên tục, nên nó là một tập liên thông.

@@ -18,7 +18,8 @@ def rng(a, b):
     a.function(F, -4.1, 4.1, color="ink")
     a.point((0, 1), "(0, 1)", pos="above right", size="footnotesize")
     a.caption = "one over a square plus 1"
-    b.axes(-2.8, 2.8, -0.4, 2.6, xticks=[-2, -1, 1, 2], yticks=[1, 2], zero="")
+    b.axes(-2.8, 2.8, -0.4, 2.6, xticks=[-2, -1, 1, 2], yticks=[1, 2], zero="", yticklabels=["1", ""])
+    b.label((0, 2), "2", pos="above left", size="footnotesize", gap=2.6)
     b.arc((0, 0), 2, 0, 180, color="ink")
     b.point((-2, 0), color="ink")
     b.point((2, 0), color="ink")

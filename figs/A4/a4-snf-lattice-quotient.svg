@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.12pt" height="234.07pt" viewBox="0 0 286.12 234.07">
 <!-- figure a4-snf-lattice-quotient from figs/A4/a4-snf-lattice-quotient.py, function lattice_quotient; fig:snf-lattice-quotient -->
-<metadata id="m3-figure">{"name": "a4-snf-lattice-quotient", "source": "figs/A4/a4-snf-lattice-quotient.py", "function": "lattice_quotient", "labels": ["fig:snf-lattice-quotient"], "sha256": "f9b5e1d95a42c01b2cd7856b2e5ff3c0012d5b2c704d7044c50c94b88b440b61", "alt": "The points of Z^2 for x from -1 to 9 and y from -1 to 7. The points of N, among them (0, 0), (2, 4), (6, 2) and (8, 6), are circled. The parallelogram with these four corners is shaded, and each of the twenty points in it, with two of its sides included, carries a pair such as (0, 0), (1, 0) or (1, 7)."}</metadata>
+<metadata id="m3-figure">{"name": "a4-snf-lattice-quotient", "source": "figs/A4/a4-snf-lattice-quotient.py", "function": "lattice_quotient", "labels": ["fig:snf-lattice-quotient"], "sha256": "c35575a243ae5f6d3c78b6625fa16dd2b5da5b20d9da7c7d8d63e7e92a3cc896", "alt": "The points of Z^2 for x from -1 to 9 and y from -1 to 7. The points of N, among them (0, 0), (2, 4), (6, 2) and (8, 6), are circled. The parallelogram with these four corners is shaded, and each of the twenty points in it, with two of its sides included, carries a pair such as (0, 0), (1, 0) or (1, 7)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,11 +144,11 @@
 <path fill="#6b7280" d="M 273.2 38.83 C 273.2 38.28 272.75 37.84 272.21 37.84 C 271.66 37.84 271.21 38.28 271.21 38.83 C 271.21 39.38 271.66 39.82 272.21 39.82 C 272.75 39.82 273.2 39.38 273.2 38.83 Z M 273.2 38.83 "/>
 <path fill="#6b7280" d="M 273.2 12.91 C 273.2 12.36 272.75 11.91 272.21 11.91 C 271.66 11.91 271.21 12.36 271.21 12.91 C 271.21 13.46 271.66 13.9 272.21 13.9 C 272.75 13.9 273.2 13.46 273.2 12.91 Z M 273.2 12.91 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="34.386" y="201.736"/>
-<use xlink:href="#glyph-0-1" x="37.616" y="201.736"/>
+<use xlink:href="#glyph-0-0" x="34.386" y="207.694"/>
+<use xlink:href="#glyph-0-1" x="37.616" y="207.694"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="40.297" y="201.736"/>
+<use xlink:href="#glyph-0-0" x="40.297" y="207.694"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="60.306" y="175.803"/>
@@ -158,18 +158,18 @@
 <use xlink:href="#glyph-0-2" x="66.217" y="175.803"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="60.306" y="149.898"/>
-<use xlink:href="#glyph-0-1" x="63.536" y="149.898"/>
+<use xlink:href="#glyph-0-2" x="51.815" y="138.737"/>
+<use xlink:href="#glyph-0-1" x="55.045" y="138.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="66.217" y="149.898"/>
+<use xlink:href="#glyph-0-0" x="57.726" y="138.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="86.225" y="175.817"/>
-<use xlink:href="#glyph-0-1" x="89.455" y="175.817"/>
+<use xlink:href="#glyph-0-0" x="86.225" y="164.289"/>
+<use xlink:href="#glyph-0-1" x="89.455" y="164.289"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="92.136" y="175.817"/>
+<use xlink:href="#glyph-0-3" x="92.136" y="164.289"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="86.225" y="149.898"/>
@@ -186,11 +186,11 @@
 <use xlink:href="#glyph-0-2" x="92.136" y="123.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="112.116" y="175.824"/>
-<use xlink:href="#glyph-0-1" x="115.346" y="175.824"/>
+<use xlink:href="#glyph-0-2" x="112.906" y="176.699"/>
+<use xlink:href="#glyph-0-1" x="116.136" y="176.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="118.027" y="175.824"/>
+<use xlink:href="#glyph-0-5" x="118.818" y="176.699"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="112.116" y="149.898"/>
@@ -235,11 +235,11 @@
 <use xlink:href="#glyph-0-6" x="143.946" y="98.059"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="163.955" y="149.898"/>
-<use xlink:href="#glyph-0-1" x="167.185" y="149.898"/>
+<use xlink:href="#glyph-0-2" x="163.955" y="138.398"/>
+<use xlink:href="#glyph-0-1" x="167.185" y="138.398"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="169.866" y="149.898"/>
+<use xlink:href="#glyph-0-8" x="169.866" y="138.398"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="163.955" y="124.006"/>

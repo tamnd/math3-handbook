@@ -10,6 +10,7 @@ that they are -y and x; then it checks that the slopes of these two functions at
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import FULL, figure
 
 
@@ -36,14 +37,17 @@ N = 12
 
 @figure("n2-schwarz-counterexample", size=(FULL, 2.2), panels=2, view=(35, 28), alt=ALT)
 def schwarz_counterexample(a, b):
-    a.axes3((1.5, 1.5, 0.8))
+    mesh = Mesh(a)
+    mesh.axes((1.5, 1.5, 1.4))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
             quad = [(g[i], g[j]), (g[i + 1], g[j]), (g[i + 1], g[j + 1]), (g[i], g[j + 1])]
-            a.polygon3([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+            mesh.cell([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+    mesh.draw()
     a.caption = "the graph of $f$"
-    b.axes(-1, 1, -1, 1, xlabel="s", ylabel="", xticks=(-1, 1), yticks=(-1, 1))
+    b.axes(-1, 1, -1, 1, xlabel="s", ylabel="", xticks=(-1, 1), yticks=(-1, 1), zero="")
+    b.label((0, 0), "0", pos=-162, size="footnotesize", gap=8)
     b.function(lambda s: -s, -1, 1, color="ink", width=1.0)
     b.function(lambda s: s, -1, 1, color="accent", width=1.0)
     b.label((-0.4, 0.4), "f_x(0, s) = -s", pos="below left", size="footnotesize")

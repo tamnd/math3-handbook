@@ -90,7 +90,7 @@ reviewed_by: ""
 1. Ánh xạ $x \mapsto (x, y)$ là một phép đẳng cự từ $X$ lên $X \times \{ y \}$, vì $d_1((x, y), (x', y)) = d(x, x')$. Vậy $X \times \{ y \}$ liên thông theo @thm:mcon-image, và điều tương tự đúng với $\{ x \} \times Y$.
 2. Hai phần của $T_x$ liên thông và có chung điểm $(x, y_0)$, nên $T_x$ liên thông. Nếu $X$ hoặc $Y$ rỗng thì không có gì phải chứng minh. Nếu không, cố định $x_0 \in X$. Mỗi $T_x$ chứa $(x_0, y_0)$, và $(x, y) \in T_x$. Vậy $X \times Y$ là hợp của các tập liên thông có một điểm chung.
 3. Ánh xạ $(x, y) \mapsto x$ là một ánh xạ Lipschitz với hằng số $1$, và nó ánh xạ $X \times Y$ lên $X$ khi $Y$ khác rỗng. Vậy $X$ liên thông, và tương tự, $Y$ cũng liên thông.
-4. Theo phần 2 và quy nạp, $\mathbb{R}^n = \mathbb{R}^{n-1} \times \mathbb{R}$ liên thông với mêtric tích $d_1$. Vì $d_2 \le d_1 \le \sqrt{n}\, d_2$, ánh xạ đồng nhất là một phép đồng phôi giữa hai mêtric, và tính liên thông là một tính chất tô pô.
+4. Theo phần 2 và quy nạp, $\mathbb{R}^n = \mathbb{R}^{n-1} \times \mathbb{R}$ liên thông với mêtric tích $d_1$. Vì $d_2 \le d_1 \le \sqrt{n}\, d_2$, ánh xạ đồng nhất là một phép đồng phôi giữa hai mêtric, và tính liên thông là một tính chất tôpô.
 :::
 
 ::: solution exr:mcon-discrete-values

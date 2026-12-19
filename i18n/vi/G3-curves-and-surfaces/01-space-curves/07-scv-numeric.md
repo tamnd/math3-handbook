@@ -57,7 +57,7 @@ Phép thử của chương trình dùng một đường cong mà ta biết đáp
 
 ## Độ trôi của hệ khung
 
-Nếu bỏ bước 3, hệ khung dần dần thôi trực chuẩn. Đặt $D(s) = \max_{i,j} \lvert (FF^{\mathsf T} - I)_{ij} \rvert$ để đo [độ trôi]{.idx} của hệ khung. Với $\kappa$ và $\tau$ hằng, ta có thể dự đoán nó. Ma trận $K$ của @eq:scv-frenet-matrix có các giá trị riêng $0$ và $\pm i\omega$ với $\omega = \sqrt{\kappa^2 + \tau^2}$. Một bước Runge-Kutta nhân một vectơ riêng ứng với giá trị riêng $i\omega$ với
+Nếu bỏ bước 3, hệ khung dần dần thôi trực chuẩn. Đặt $D(s) = \max_{i,j} \lvert (FF^{\mathsf T} - I)_{ij} \rvert$ để đo [độ trôi]{.idx} của hệ khung. Với $\kappa$ và $\tau$ hằng, ta có thể dự đoán nó. Ma trận $K$ của @eq:scv-frenet-matrix có các trị riêng $0$ và $\pm i\omega$ với $\omega = \sqrt{\kappa^2 + \tau^2}$. Một bước Runge-Kutta nhân một vectơ riêng ứng với trị riêng $i\omega$ với
 $$ R(iy) = 1 + iy - \frac{y^2}{2} - \frac{iy^3}{6} + \frac{y^4}{24} , \qquad \lvert R(iy) \rvert^2 = 1 - \frac{y^6}{72} + \frac{y^8}{576} , $$ {#eq:scv-rk4-damping}
 với $y = h\omega$. Vậy mỗi bước làm hệ khung co lại theo một thừa số khoảng $1 - (h\omega)^6/144$, và sau $L/h$ bước thì độ trôi vào khoảng $L h^5 \omega^6/72$. Độ trôi tăng tỉ lệ với độ dài, và giảm $h$ đi một nửa thì độ trôi chia cho khoảng $32$.
 

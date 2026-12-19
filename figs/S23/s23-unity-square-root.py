@@ -95,10 +95,11 @@ def tikz() -> str:
     out = [STYLE] + axes(-3.0, 4.2, -1.9, 4.6)
     out += [circle(0, abs(z), "constr, dashed")]
     out += [vec(0, w, "ink"), vec(0, z, "accent"), vec(0, -z, "accent")]
-    out += [arc(0, 0, phi, 1.35), at(1.6 * cmath.exp(0.8j * phi), r"$\varphi$"),
-            arc(0, 0, phi / 2, 0.75, col="accent", text=r"$\frac{\varphi}{2}$", d=0.32)]
+    # the arc of phi outside, the arc of phi/2 inside, each label in a clear part of its angle
+    out += [arc(0, 0, phi, 1.9), at(1.6 * cmath.exp(0.75j * phi), r"$\varphi$"),
+            arc(0, 0, phi / 2, 1.0, col="accent", text=r"$\varphi/2$", d=0.42)]
     out += [dot(w), dot(z, "accent", r=2.0), dot(-z, "accent", r=2.0)]
     out += [lab(w, r"$w = 3 + 4i$", "right"), lab(z, r"$2 + i$", "right", "accent"),
-            lab(-z, r"$-2 - i$", "left", "accent"), lab(0, "$0$", "below left")]
+            lab(-z, r"$-2 - i$", "left", "accent"), lab(0, "$0$", "below right")]
     out += [at(complex(-2.3, 2.3), r"$|2 + i| = \sqrt{5}$", "muted")]
     return "\n".join(out)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="172.91pt" viewBox="0 0 377.49 172.91">
 <!-- figure a5-splf-x4-plus-1 from figs/A5/a5-splf-x4-plus-1.py, function fig; fig:splf-x4-plus-1 -->
-<metadata id="m3-figure">{"name": "a5-splf-x4-plus-1", "source": "figs/A5/a5-splf-x4-plus-1.py", "function": "fig", "labels": ["fig:splf-x4-plus-1"], "sha256": "6af3f5a6cf803ab52934c6e79f45a4136c4e6d81f7a3fa0b5c96938b5214e94c", "alt": "Two panels. Left: the unit circle with eight dots at the eighth roots of unity. The four at odd powers of zeta, on the diagonals, are filled: the roots of x to the 4 plus 1. The four on the axes, plus or minus 1 and plus or minus i, are open. Right: a diamond of fields. Bottom Q, middle Q of i with i equal to zeta squared, Q of root 2 with root 2 equal to zeta plus zeta to the 7, Q of i root 2 with i root 2 equal to zeta plus zeta cubed, and top Q of zeta. Every edge is marked 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-splf-x4-plus-1", "source": "figs/A5/a5-splf-x4-plus-1.py", "function": "fig", "labels": ["fig:splf-x4-plus-1"], "sha256": "37c5720504ae25ffa9461df21ab27cdeb8a267b6e05d40a84597b0ab9e3b6214", "alt": "Two panels. Left: the unit circle with eight dots at the eighth roots of unity. The four at odd powers of zeta, on the diagonals, are filled: the roots of x to the 4 plus 1. The four on the axes, plus or minus 1 and plus or minus i, are open. Right: a diamond of fields. Bottom Q, middle Q of i with i equal to zeta squared, Q of root 2 with root 2 equal to zeta plus zeta to the 7, Q of i root 2 with i root 2 equal to zeta plus zeta cubed, and top Q of zeta. Every edge is marked 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -163,10 +163,10 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 281.48 -21.74 L 282.53 -21.6 L 283.5 -21.21 L 284.35 -20.55 L 284.97 -19.73 L 285.37 -18.74 L 285.51 -17.72 L 285.51 -4.03 L 285.37 -2.98 L 284.97 -2.01 L 284.35 -1.19 L 283.5 -0.54 L 282.53 -0.14 L 281.48 0 L 249.28 0 L 248.26 -0.14 L 247.27 -0.54 L 246.45 -1.19 L 245.79 -2.01 L 245.4 -2.98 L 245.26 -4.03 L 245.26 -17.72 L 245.4 -18.74 L 245.79 -19.73 L 246.45 -20.55 L 247.27 -21.21 L 248.26 -21.6 L 249.28 -21.74 Z M 281.48 -21.74 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.363)"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="215.19" y="112.1"/>
+<use xlink:href="#glyph-3-0" x="215.841" y="117.756"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="215.19" y="47.783"/>
+<use xlink:href="#glyph-3-0" x="215.841" y="42.099"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="266.86" y="112.1"/>
@@ -175,10 +175,10 @@
 <use xlink:href="#glyph-3-0" x="266.86" y="47.783"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="307.03" y="112.1"/>
+<use xlink:href="#glyph-3-0" x="306.407" y="117.756"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="307.03" y="47.783"/>
+<use xlink:href="#glyph-3-0" x="306.407" y="42.099"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="259.818" y="143.849"/>

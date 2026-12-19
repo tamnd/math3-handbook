@@ -119,7 +119,7 @@ def tikz() -> str:
     ua = tuple(0.18 * x / norm3(ap) for x in ap)
     un = tuple(0.18 * x / norm3(N) for x in N)
     out.append(rf"\draw[constr] {f(add3(A, ua), S)} -- {f(add3(add3(A, ua), un), S)} -- {f(add3(A, un), S)};")
-    out.append(rf"\draw[vec, ink] {f(A, S)} -- {f(P, S)} node[pos=0.6, below, lbl] {{$\overrightarrow{{AP}}$}};")
+    out.append(rf"\draw[vec, ink] {f(A, S)} -- {f(P, S)} node[pos=0.5, below left, lbl] {{$\overrightarrow{{AP}}$}};")
     out.append(rf"\draw[vec, accent] {f(A, S)} -- {f(add3(A, tuple(2.2 * x for x in nn)), S)} node[above, lbl] {{$\mathbf{{n}}$}};")
     out.append(rf"\fill[ink] {f(A, S)} circle (1.6pt) node[left=2pt, lbl] {{$A$}};")
     out.append(rf"\fill[ink] {f(P, S)} circle (1.6pt) node[right, lbl] {{$P$}};")

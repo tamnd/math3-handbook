@@ -1,0 +1,9 @@
+title: "Kiểu đơn giản và chứng minh chuẩn hóa của Tait"
+budget: 38
+concepts: [simple-type, typing-context, typing-judgement, simply-typed-lambda-calculus, subject-reduction, unifier, principal-type, tait-reducibility]
+figures: [f7-stlc-opening, f7-stlc-rules, f7-stlc-church-curry, f7-stlc-unification, f7-stlc-degrees, f7-stlc-tower, f7-stlc-reducibility, f7-stlc-numerals]
+sources: [church1932, kleenerosser1935, church1940, curry1934, curry1958, curry1942, robinson1965, damasmilner1982, hindley1969, milner1978, gandy1980turing, tait1967, schwichtenberg1975, girard1989, hindley2008, barendregt1984, demoura2021]
+source: content/F7-type-theory/02-simple-types/chapter.yaml
+source_hash: "ee80b2c5"
+translator: agent
+reviewed_by: ""

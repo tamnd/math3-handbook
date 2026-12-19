@@ -12,7 +12,8 @@ assert g(-1) == g(3) == 0 and f(-1) == f(3) == 3 and f(1) == -1
 
 @figure("s17-fcomp-split", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt="Left: an upward parabola in the variable u that crosses the horizontal axis at u = -1 and u = 3. Right: an upward parabola with its vertex at (1, -1), a dashed horizontal line at height 3 that meets it at x = -1 and x = 3, and a dashed line at height -1 that touches it at the vertex.")
 def split(a, b):
-    a.axes(-2.5, 4.5, -4.6, 5.5, xlabel="u", xticks=[1, 2], yticks=[-4, -2, 2, 4])
+    a.axes(-2.5, 4.5, -4.6, 5.5, xlabel="u", xticks=[1, 2], yticks=[-4, -2, 2, 4], yticklabels=["-4", "", "2", "4"])
+    a.label((0, -2), "-2", pos="right", size="footnotesize", gap=2.6)
     a.function(g, -2.1, 4.1, color="ink")
     a.point((-1, 0), "-1", pos="below left", color="accent", lcolor="ink", size="footnotesize")
     a.point((3, 0), "3", pos="below right", color="accent", lcolor="ink", size="footnotesize")

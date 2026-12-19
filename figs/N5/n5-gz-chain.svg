@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.13pt" height="129.67pt" viewBox="0 0 216.13 129.67">
 <!-- figure n5-gz-chain from figs/N5/n5-gz-chain.py, function chain; fig:gz-chain -->
-<metadata id="m3-figure">{"name": "n5-gz-chain", "source": "figs/N5/n5-gz-chain.py", "function": "chain", "labels": ["fig:gz-chain"], "sha256": "45b33eb8aee2a922b3ef1017c59ca494fcb7bff2d51c28a3f8ab8d2b19bb9243", "alt": "An arch shaped path from the point 0 to the point 4, six circles centred at points along the path, each close to one of three crosses that mark singular points, and each containing the centre of the next one."}</metadata>
+<metadata id="m3-figure">{"name": "n5-gz-chain", "source": "figs/N5/n5-gz-chain.py", "function": "chain", "labels": ["fig:gz-chain"], "sha256": "2959130c54b51f0a00e62f4482bfb5aad27e357f3166c92c1f623eb990237077", "alt": "An arch shaped path from the point 0 to the point 4, six circles centred at points along the path, each close to one of three crosses that mark singular points, and each containing the centre of the next one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,17 +56,20 @@
 <use xlink:href="#glyph-1-0" x="58.19" y="86.427"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="171.344" y="84.552"/>
+<use xlink:href="#glyph-0-0" x="178.774" y="83.591"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="174.934" y="86.427"/>
+<use xlink:href="#glyph-1-1" x="182.364" y="85.467"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 119.16 69.12 L 113.61 69.12 C 113.06 69.12 112.62 69.57 112.62 70.12 L 112.62 75.26 C 112.62 75.81 113.06 76.25 113.61 76.25 L 119.16 76.25 C 119.71 76.25 120.15 75.81 120.15 75.26 L 120.15 70.12 C 120.15 69.57 119.71 69.12 119.16 69.12 Z M 119.16 69.12 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="114.108" y="74.764"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 75.4 20.96 L 69.85 20.96 C 69.3 20.96 68.86 21.4 68.86 21.95 L 68.86 27.09 C 68.86 27.64 69.3 28.09 69.85 28.09 L 75.4 28.09 C 75.95 28.09 76.39 27.64 76.39 27.09 L 76.39 21.95 C 76.39 21.4 75.95 20.96 75.4 20.96 Z M 75.4 20.96 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="70.347" y="26.598"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 168.79 93.94 L 163.25 93.94 C 162.7 93.94 162.25 94.38 162.25 94.93 L 162.25 100.08 C 162.25 100.62 162.7 101.07 163.25 101.07 L 168.79 101.07 C 169.34 101.07 169.79 100.62 169.79 100.08 L 169.79 94.93 C 169.79 94.38 169.34 93.94 168.79 93.94 Z M 168.79 93.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="163.742" y="99.581"/>
 </g>

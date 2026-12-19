@@ -42,7 +42,10 @@ ALT = ("Left: the unit circle with three small boxes. In the boxes at the upper 
 @figure("n2-implicit-curve", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
 def implicit_curve(a, b):
     a.view(-1.3, 1.4, -1.3, 1.3)
-    a.axes(-1.3, 1.4, -1.3, 1.3, xticks=(-1, 1), yticks=(-1, 1))
+    a.axes(-1.3, 1.4, -1.3, 1.3, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", ""), yticklabels=("", ""))
+    for p, t, pos in (((-1, 0), "-1", "below left"), ((1, -0.3), "1", "below"),
+                      ((0, -1), "-1", "below left"), ((0, 1), "1", "above left")):
+        a.label(p, t, pos=pos, size="footnotesize", gap=2.6)
     a.path(circle, color="ink", width=1.0)
     a.region(box(A - D, A + D, B - K, B + K), color="accent", k=0.75, edge="accent")
     a.region(box(A - D, A + D, -B - K, -B + K), color="accent", k=0.75, edge="accent")

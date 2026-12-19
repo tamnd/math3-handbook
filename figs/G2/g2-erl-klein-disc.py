@@ -73,8 +73,10 @@ def discs(a, b):
     for pts in ARCS[:3]:
         b.path(pts, color="accent", width=1.0)
     b.path(ARCS[3], color="ink", width=1.0)
-    a.point(P, "P", pos="above left")
-    b.point(poincare(P), "P", pos="above left")
+    # P sits in the gap between two of its lines, a little away from the point.
+    for c, q in ((a, P), (b, poincare(P))):
+        c.point(q)
+        c.label(q, "P", pos=150, gap=4.5)
     mid = (L[0] + L[1]) / 2
     a.label(mid, "L", pos="above left")
     b.label(ARCS[3][40], "L", pos="above left")

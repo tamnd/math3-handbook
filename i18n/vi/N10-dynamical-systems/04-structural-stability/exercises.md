@@ -117,7 +117,7 @@ Chuyên khảo của Anosov [@anosov1967] chứng minh tính ổn định cấu 
 Bài báo của Peixoto [@peixoto1962] chứng minh định lý được phát biểu ở @thm:sst-peixoto.
 
 1. Phát biểu định lý chính của ông. Ông đặt những điều kiện nào lên các điểm kỳ dị, các quỹ đạo đóng và các đường phân lưu?
-2. Ông dùng tô pô nào trên không gian các trường vectơ, và nó so với khoảng cách $C^1$ như thế nào?
+2. Ông dùng tôpô nào trên không gian các trường vectơ, và nó so với khoảng cách $C^1$ như thế nào?
 3. Peixoto chứng minh tính trù mật bằng các thay đổi nhỏ của trường. Mô tả thay đổi loại bỏ một đường nối yên ngựa, và so sánh nó với @prop:sst-saddle-connection.
 :::
 

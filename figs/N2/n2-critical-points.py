@@ -11,6 +11,7 @@ on a grid of 81 by 81 cells.
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import FULL, figure
 
 f = lambda x, y: x ** 3 - 3 * x + y ** 3 - 3 * y
@@ -89,12 +90,14 @@ N = 14
 
 @figure("n2-critical-points", size=(FULL, 2.6), panels=2, view=(-55, 30), share=False, alt=ALT)
 def critical_points(a, b):
-    a.axes3((2.6, 2.6, 1.4))
+    mesh = Mesh(a)
+    mesh.axes((2.6, 2.6, 2.3))
     g = np.linspace(-2, 2, N + 1)
     for i in range(N):
         for j in range(N):
             quad = [(g[i], g[j]), (g[i + 1], g[j]), (g[i + 1], g[j + 1]), (g[i], g[j + 1])]
-            a.polygon3([(x, y, SCALE * f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+            mesh.cell([(x, y, SCALE * f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+    mesh.draw()
     for (x, y), v in POINTS.items():
         a.point((x, y, SCALE * v))
     a.caption = "the graph, scaled by $1/4$ in height"
@@ -104,7 +107,7 @@ def critical_points(a, b):
         for line in lines:
             b.path(line, color="accent" if c == 0 else "muted", width=0.8 if c == 0 else 0.5)
     for p, word, pos in (((1, 1), "min", "above right"), ((-1, -1), "max", "below left"),
-                         ((1, -1), "saddle", "below right"), ((-1, 1), "saddle", "above left")):
+                         ((1, -1), "saddle", "right"), ((-1, 1), "saddle", "left")):
         b.point(p)
-        b.label(p, word, pos=pos, size="footnotesize", math=False)
+        b.label(p, word, pos=pos, size="footnotesize", math=False, halo=True, gap=4)
     b.caption = "level curves and critical points"

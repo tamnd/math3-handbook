@@ -37,7 +37,7 @@ def principal_axes(a, b):
     a.label(2.8 * q1, "u", pos="below right")
     a.label(2.9 * q2, "v", pos="right")
     a.curve(PTS)
-    a.arrow((0, 0), q1, color="accent", label=r"\mathbf{q}_1", pos="below right")
+    a.arrow((0, 0), q1, color="accent", label=r"\mathbf{q}_1", pos="above left")
     a.arrow((0, 0), q2, color="accent", label=r"\mathbf{q}_2", pos="left")
     b.view(-R, R, -R, R)
     axes2(b, R, color="ink")

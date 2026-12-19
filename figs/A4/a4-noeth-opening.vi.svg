@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.52pt" height="183.67pt" viewBox="0 0 207.52 183.67">
 <!-- figure a4-noeth-opening from figs/A4/a4-noeth-opening.py, function opening; fig:noeth-opening -->
-<metadata id="m3-figure">{"name": "a4-noeth-opening", "source": "figs/A4/a4-noeth-opening.py", "function": "opening", "labels": ["fig:noeth-opening"], "sha256": "9e67384d7ea7bfe509b28f625a50e668c08e2c83ae1d33d3b196c4100e19f239", "alt": "A grid of points (a, b) with a from 0 to 6 and b from 0 to 5, the monomials x^a y^b. A shaded staircase region holds the monomials of the ideal, filled dots, and its four corners are marked y^4, x y^2, x^3 y and x^5. The ten hollow dots under the staircase are the monomials outside the ideal."}</metadata>
+<metadata id="m3-figure">{"name": "a4-noeth-opening", "source": "figs/A4/a4-noeth-opening.py", "function": "opening", "labels": ["fig:noeth-opening"], "sha256": "8d71d3b1d8a76f34614a7802d95d4ab1b65a1da00815683ca9039dbf8beb6480", "alt": "A grid of points (a, b) with a from 0 to 6 and b from 0 to 5, the monomials x^a y^b. A shaded staircase region holds the monomials of the ideal, filled dots, and its four corners are marked y^4, x y^2, x^3 y and x^5. The ten hollow dots under the staircase are the monomials outside the ideal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,22 +164,22 @@
 <use xlink:href="#glyph-2-0" x="156.491" y="163.396"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="77.383" y="154.058"/>
+<use xlink:href="#glyph-1-7" x="97.549" y="137.277"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="81.685" y="151.076"/>
+<use xlink:href="#glyph-2-1" x="101.851" y="134.295"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="84.955" y="154.058"/>
+<use xlink:href="#glyph-1-8" x="105.121" y="137.277"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="22.772" y="126.738"/>
+<use xlink:href="#glyph-1-7" x="42.938" y="109.957"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="27.066" y="126.738"/>
+<use xlink:href="#glyph-1-8" x="47.232" y="109.957"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="31.367" y="123.756"/>
+<use xlink:href="#glyph-2-2" x="51.534" y="106.975"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="15.619" y="55.346"/>

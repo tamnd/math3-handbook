@@ -35,5 +35,8 @@ def circles(c):
     c.segment((0, 0), (0, TOP + 0.2), color="muted", width=0.5)
     for (b, ec, er), name in zip(CIRCLES, ("i/2", "i", "2i")):
         c.circle((0, ec.imag), er, color="accent", width=1.1)
-        c.point((0, b), name, pos="right", size="footnotesize")
+        c.point((0, b))
+    # The circles cross near the labels, so the labels get a halo.
+    for (b, ec, er), name in zip(CIRCLES, ("i/2", "i", "2i")):
+        c.label((0, b), name, pos="right", size="footnotesize", halo=True)
     c.point((0, 0), "0", pos="below")

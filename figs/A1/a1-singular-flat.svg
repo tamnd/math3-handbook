@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.54pt" height="169.68pt" viewBox="0 0 329.54 169.68">
 <!-- figure a1-singular-flat from figs/A1/a1-singular-flat.py, function singular; fig:singular-flat -->
-<metadata id="m3-figure">{"name": "a1-singular-flat", "source": "figs/A1/a1-singular-flat.py", "function": "singular", "labels": ["fig:singular-flat"], "sha256": "86e11ac254d63cf118268dd79f0d912d42bbca862584fc4842e2962c0e7a1d5a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-flat", "source": "figs/A1/a1-singular-flat.py", "function": "singular", "labels": ["fig:singular-flat"], "sha256": "bfb1a99c71cce1f1a9d74239d225573c2b8ffa902f679fdc2135b609eb994350"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,10 +113,10 @@
 <use xlink:href="#glyph-1-0" x="69.759" y="115.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="55.76" y="83.749"/>
+<use xlink:href="#glyph-0-0" x="55.11" y="77.57"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="60.136" y="85.629"/>
+<use xlink:href="#glyph-1-1" x="59.486" y="79.45"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="11.515" y="46.236"/>
@@ -202,13 +202,13 @@
 <use xlink:href="#glyph-1-1" x="220.033" y="63.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="233.806" y="70.394"/>
+<use xlink:href="#glyph-3-0" x="234.457" y="63.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="240.097" y="70.394"/>
+<use xlink:href="#glyph-0-0" x="240.748" y="63.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="244.474" y="72.274"/>
+<use xlink:href="#glyph-1-2" x="245.125" y="65.113"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="201.328" y="161.93"/>

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tính liên thông là một tính chất tô pô, nên nó có thể chỉ ra rằng hai không gian không đồng phôi. Áp dụng cho toàn không gian, nó phân biệt được ít không gian: $\mathbb{R}$, $\mathbb{R}^2$ và đường tròn đều liên thông. Áp dụng cho không gian bỏ đi một điểm, nó phân biệt được nhiều không gian hơn hẳn.
+Tính liên thông là một tính chất tôpô, nên nó có thể chỉ ra rằng hai không gian không đồng phôi. Áp dụng cho toàn không gian, nó phân biệt được ít không gian: $\mathbb{R}$, $\mathbb{R}^2$ và đường tròn đều liên thông. Áp dụng cho không gian bỏ đi một điểm, nó phân biệt được nhiều không gian hơn hẳn.
 
 ## Điểm cắt
 
@@ -28,7 +28,7 @@ Số thành phần liên thông của $X \setminus \{ p \}$ là một tính ch�
 Đường thẳng $\mathbb{R}$ và mặt phẳng $\mathbb{R}^2$ không đồng phôi. Mỗi điểm của $\mathbb{R}$ là một điểm cắt, vì $\mathbb{R} \setminus \{ p \}$ không phải là một khoảng. Mặt phẳng không có điểm cắt nào. Cho $x, y$ là các điểm của $\mathbb{R}^2 \setminus \{ p \}$. Nếu đoạn thẳng từ $x$ tới $y$ không đi qua $p$, nó nối chúng. Trong trường hợp còn lại, lấy một điểm $z$ nằm ngoài đường thẳng qua $x$ và $y$. Các đoạn thẳng từ $x$ tới $z$ và từ $z$ tới $y$ không đi qua $p$, và cùng nhau chúng nối $x$ với $y$. Vậy $\mathbb{R}^2 \setminus \{ p \}$ liên thông đường, và nó liên thông theo @thm:mcon-path-connected. Cùng lập luận đó dùng được trong $\mathbb{R}^n$ với mỗi $n \ge 2$.
 :::
 
-Lập luận này không phân biệt được $\mathbb{R}^2$ với $\mathbb{R}^3$, vì cả hai đều không có điểm cắt. Việc chúng không đồng phôi là một định lý của Brouwer, và chứng minh của nó cần các công cụ của tô pô đại số.
+Lập luận này không phân biệt được $\mathbb{R}^2$ với $\mathbb{R}^3$, vì cả hai đều không có điểm cắt. Việc chúng không đồng phôi là một định lý của Brouwer, và chứng minh của nó cần các công cụ của tôpô đại số.
 
 ::: example ex:mcon-intervals-circle (Các khoảng và đường tròn)
 1. Các khoảng $[0, 1]$, $[0, 1)$ và $(0, 1)$ đôi một không đồng phôi. Mỗi điểm của $(0, 1)$ là một điểm cắt. Khoảng $[0, 1)$ có một điểm không phải là điểm cắt, điểm $0$, và $[0, 1]$ có hai điểm như vậy, các điểm $0$ và $1$.
@@ -61,7 +61,7 @@ Tính liên thông cũng cho các kết quả về sự tồn tại, qua @cor:mc
 Cho $f \colon [0, 1] \to [0, 1]$ liên tục. Hàm $g(x) = f(x) - x$ liên tục, với $g(0) = f(0) \ge 0$ và $g(1) = f(1) - 1 \le 0$. Theo @cor:mcon-ivt có một $x$ với $g(x) = 0$, tức là $f(x) = x$. Đây là @prop:fixed-point-interval của N1.
 :::
 
-Một không gian $X$ có [tính chất điểm bất động]{.idx} khi mỗi ánh xạ liên tục $X \to X$ có một điểm bất động. Đây là một tính chất tô pô. Nếu $h \colon X \to Y$ là một phép đồng phôi và $f \colon Y \to Y$ liên tục, thì $h^{-1} \circ f \circ h$ có một điểm bất động $x$, và $h(x)$ là một điểm bất động của $f$. Đường tròn không có tính chất này, vì phép quay một góc $\pi$ di chuyển mọi điểm. Vậy đây là một chứng minh thứ hai rằng đường tròn và $[0, 1]$ không đồng phôi.
+Một không gian $X$ có [tính chất điểm bất động]{.idx} khi mỗi ánh xạ liên tục $X \to X$ có một điểm bất động. Đây là một tính chất tôpô. Nếu $h \colon X \to Y$ là một phép đồng phôi và $f \colon Y \to Y$ liên tục, thì $h^{-1} \circ f \circ h$ có một điểm bất động $x$, và $h(x)$ là một điểm bất động của $f$. Đường tròn không có tính chất này, vì phép quay một góc $\pi$ di chuyển mọi điểm. Vậy đây là một chứng minh thứ hai rằng đường tròn và $[0, 1]$ không đồng phôi.
 
 Ứng dụng cuối cùng kết hợp tính liên thông với tính hoàn toàn không liên thông.
 

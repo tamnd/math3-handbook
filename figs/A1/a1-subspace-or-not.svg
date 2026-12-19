@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="91.61pt" viewBox="0 0 378.1 91.61">
 <!-- figure a1-subspace-or-not from figs/A1/a1-subspace-or-not.py, function subspace_or_not; fig:subspace-or-not -->
-<metadata id="m3-figure">{"name": "a1-subspace-or-not", "source": "figs/A1/a1-subspace-or-not.py", "function": "subspace_or_not", "labels": ["fig:subspace-or-not"], "sha256": "b2269c29c90580515478e0e1c2a9fa38fc773a125ce07051610d0cf3687d918b", "alt": "Four small pictures of the plane. A line through the origin with two points and their sum on it. A line that misses the origin, with two of its points whose sum lies off it. The two axes, with one point on each and their sum off both. The quarter plane, with a vector in it and its negative outside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-subspace-or-not", "source": "figs/A1/a1-subspace-or-not.py", "function": "subspace_or_not", "labels": ["fig:subspace-or-not"], "sha256": "7e33db87f8b8c1c1ddb247faeeb846b2e763140f2818ef70958622d409a103be", "alt": "Four small pictures of the plane. A line through the origin with two points and their sum on it. A line that misses the origin, with two of its points whose sum lies off it. The two axes, with one point on each and their sum off both. The quarter plane, with a vector in it and its negative outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,10 +179,10 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 129.17 -15.68 C 129.17 -14.74 128.41 -13.98 127.48 -13.98 C 126.54 -13.98 125.78 -14.74 125.78 -15.68 C 125.78 -16.61 126.54 -17.37 127.48 -17.37 C 128.41 -17.37 129.17 -16.61 129.17 -15.68 Z M 129.17 -15.68 " transform="matrix(0.996, 0, 0, -0.996, -1.389, 0.292)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.98 -43.31 C 142.98 -42.38 142.22 -41.62 141.28 -41.62 C 140.35 -41.62 139.59 -42.38 139.59 -43.31 C 139.59 -44.25 140.35 -45.01 141.28 -45.01 C 142.22 -45.01 142.98 -44.25 142.98 -43.31 Z M 142.98 -43.31 " transform="matrix(0.996, 0, 0, -0.996, -1.389, 0.292)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="103.222" y="47.082"/>
+<use xlink:href="#glyph-0-0" x="103.222" y="36.65"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="156.928" y="21.238"/>
+<use xlink:href="#glyph-0-1" x="156.278" y="26.477"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="115.639" y="10.789"/>

@@ -46,7 +46,7 @@ def disc_lines(c):
         c.path(xy(pts), color="ink", width=0.9)
     for pts in MISS:
         c.path(xy(pts), color="muted", width=0.7)
-    c.point((P.real, P.imag), "P", pos="right")
+    c.point((P.real, P.imag), "P", pos=-12)
     mid = ELL[len(ELL) // 2]
     c.label((mid.real, mid.imag), r"\ell", pos="left")
     for e in ENDS:

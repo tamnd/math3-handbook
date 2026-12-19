@@ -42,17 +42,26 @@ ALT = ("Two panels. On the left, a graph over x from -1 to 4.6 with dashed verti
        "filled dots stay near a dashed horizontal line at -0.643.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-ent-mittag-leffler", size=(FULL, 1.8), panels=2, share=False, ratios=(1.25, 1), aspect="auto", alt=ALT)
 def mittag_leffler(a, b):
     a.view(-1.2, 5.0, -6.3, 6.5)
-    a.axes(-1, 4.6, -6, 6, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], yticks=[-4, 4], over=0.15)
+    halo_axes(a, -1, 4.6, -6, 6, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], yticks=[-4, 4], over=0.15)
     for n in range(1, 5):
         a.segment((n, -6), (n, 6), color="muted", width=0.5, dash="dashed")
     a.function(lambda x: f(x, 2000), -1, 4.6, n=1500, ymax=8, color="series1", width=1.0)
     a.point((0, 0), color="ink", r=1.5)
     a.caption = "The function $f$ with poles at $1, 2, 3, 4$"
     b.view(-3, 45, -5.6, 0.6)
-    b.axes(0, 41, -5.5, 0.2, xlabel="N", ylabel="", xticks=[10, 20, 30], yticks=[-4, -2, 0], origin=(0, -5.5),
+    halo_axes(b, 0, 41, -5.5, 0.2, xlabel="N", ylabel="", xticks=[10, 20, 30], yticks=[-4, -2, 0], origin=(0, -5.5),
            over=1.5)
     b.segment((0, FX), (41, FX), color="ink", width=0.6, dash="dashed")
     for n in NS:

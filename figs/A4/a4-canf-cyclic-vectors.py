@@ -34,7 +34,7 @@ ALT = ("Two panels in perspective. Left: a light plane through the origin, the p
 def cyclic_vectors(c1, c2):
     c1.polygon3([(-3, 1, 1), (2, 1, 1), (2, -7, -7), (-3, -7, -7)], k=0.88, edge="muted")
     c1.label((2, -7, -7), "y = z", pos="below right", color="muted")
-    for w, name, pos in zip(KU, ["u", "Au", "A^2 u"], ["above", "right", "left"]):
+    for w, name, pos in zip(KU, ["u", "Au", "A^2 u"], ["above", "right", "below right"]):
         c1.arrow3(O, w, color="accent" if name == "A^2 u" else "ink", label=name, pos=pos)
     c1.caption = "$u = e_1$"
     c2.polygon3([(-1, -3, 0), (2, -3, 0), (2, 1, 0), (-1, 1, 0)], k=0.88, edge="muted")

@@ -11,7 +11,7 @@ for t in (-1, 0, 1):
 
 @figure("s17-finv-cube", size=(3.2, 3.2), aspect="equal", alt="The solid curve y = x cubed and the dashed curve y = cube root of x are mirror images in the dotted line y = x. They cross at (-1, -1), at the origin and at (1, 1).")
 def cube(a):
-    a.axes(-2.6, 2.6, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2])
+    a.axes(-2.6, 2.6, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], zero="")
     a.segment((-2.4, -2.4), (2.4, 2.4), color="muted", dash="dotted")
     a.function(lambda x: x ** 3, -1.35, 1.35, color="ink")
     a.function(cbrt, -2.45, 2.45, n=600, color="accent", dash="dashed")

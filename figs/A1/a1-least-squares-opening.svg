@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.35pt" height="89pt" viewBox="0 0 301.35 89">
 <!-- figure a1-least-squares-opening from figs/A1/a1-least-squares-opening.py, function opening; fig:least-squares-opening -->
-<metadata id="m3-figure">{"name": "a1-least-squares-opening", "source": "figs/A1/a1-least-squares-opening.py", "function": "opening", "labels": ["fig:least-squares-opening"], "sha256": "b64ca485d37b45cd8e2db5e3c188a6e130c2c7058ea3a416bd90f9f6b8a1415a", "alt": "A tilted plane through the origin, the column space of A, with the two columns a1 and a2 drawn in it. The arrow b leaves the origin and ends above the plane. The point p = A x-hat lies in the plane under b, and the short residual r goes from p up to b at a right angle to the plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-least-squares-opening", "source": "figs/A1/a1-least-squares-opening.py", "function": "opening", "labels": ["fig:least-squares-opening"], "sha256": "f3836d8b8bf1cef87e7435395201479d5c7e27eb8f5abdad53bc816c1e462af7", "alt": "A tilted plane through the origin, the column space of A, with the two columns a1 and a2 drawn in it. The arrow b leaves the origin and ends above the plane. The point p = A x-hat lies in the plane under b, and the short residual r goes from p up to b at a right angle to the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,10 +100,10 @@
 <use xlink:href="#glyph-2-0" x="217.307" y="70.189"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="186.773" y="18.402"/>
+<use xlink:href="#glyph-1-0" x="186.151" y="24.552"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-1" x="191.3" y="20.281"/>
+<use xlink:href="#glyph-2-1" x="190.678" y="26.431"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-1" x="147.145" y="76.75"/>
@@ -120,6 +120,7 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-1-2" x="169.402" y="76.75"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 146.85 5.33 L 141 5.33 C 140.46 5.33 140.01 5.77 140.01 6.32 L 140.01 13.68 C 140.01 14.23 140.46 14.67 141 14.67 L 146.85 14.67 C 147.4 14.67 147.84 14.23 147.84 13.68 L 147.84 6.32 C 147.84 5.77 147.4 5.33 146.85 5.33 Z M 146.85 5.33 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="141.503" y="13.066"/>
 </g>

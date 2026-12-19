@@ -109,7 +109,7 @@ def tikz() -> str:
         out += axes(-1.6, 5.8, -0.5, 4.7, dx=dx, names=(k == 0))
         out += [lab(0, r"$0$", "below left", dx=dx)]
     # (a) move c to 0
-    out += [dot(c, "muted"), dot(z, "muted"), lab(c, r"$c$", "below", "muted"), lab(z, r"$z$", "right", "muted"),
+    out += [dot(c, "muted"), dot(z, "muted"), lab(c, r"$c$", "below right", "muted"), lab(z, r"$z$", "right", "muted"),
             vec(c, z, "muted"), seg(c, 0, "constr, dashed, -{Stealth[length=4pt]}"),
             vec(0, m), dot(m), lab(m, r"$z - c$", "below right")]
     # (b) turn about 0
@@ -117,12 +117,12 @@ def tikz() -> str:
     out += [vec(0, m, "muted", dx), lab(m, r"$z - c$", "right", "muted", dx), vec(0, t, "accent", dx),
             dot(t, "accent", dx), lab(t, r"$i(z - c)$", "above", "accent", dx),
             arc(0, 1.2, cmath.phase(m), cmath.phase(t), col="accent", dx=dx),
-            at(polar(1.55, (cmath.phase(m) + cmath.phase(t)) / 2), r"$\tfrac{\pi}{2}$", "accent", dx)]
+            at(polar(1.8, (cmath.phase(m) + cmath.phase(t)) / 2), r"$\tfrac{\pi}{2}$", "accent", dx)]
     # (c) move back
     dx = 2 * SHIFT
     out += [vec(0, t, "muted", dx), seg(0, c, "constr, dashed, -{Stealth[length=4pt]}", dx),
             vec(c, z, "muted", dx), dot(z, "muted", dx), lab(z, r"$z$", "right", "muted", dx),
-            vec(c, img, "accent", dx), dot(c, dx=dx), dot(img, "accent", dx), lab(c, r"$c$", "below", dx=dx),
+            vec(c, img, "accent", dx), dot(c, dx=dx), dot(img, "accent", dx), lab(c, r"$c$", "below right", dx=dx),
             lab(img, r"$c + i(z - c)$", "above", "accent", dx)]
     out += [panelcap(2.0, -0.6, r"(a) move $c$ to $0$"),
             panelcap(2.0 + SHIFT, -0.6, r"(b) turn about $0$"),

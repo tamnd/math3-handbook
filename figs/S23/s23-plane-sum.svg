@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.27pt" height="109.49pt" viewBox="0 0 270.27 109.49">
 <!-- figure s23-plane-sum from figs/S23/s23-plane-sum.py; fig:plane-sum -->
-<metadata id="m3-figure">{"name": "s23-plane-sum", "source": "figs/S23/s23-plane-sum.py", "function": "", "labels": ["fig:plane-sum"], "sha256": "0f73d24729c6b09290795573dc602524e2b10cc4aca85821e5e6e882f94c8228"}</metadata>
+<metadata id="m3-figure">{"name": "s23-plane-sum", "source": "figs/S23/s23-plane-sum.py", "function": "", "labels": ["fig:plane-sum"], "sha256": "eb992ee942ac4fe22c76d86cbf2b080f857eb1b576e14453e03c1c5a2d3f35d9"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,14 +143,15 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="206.387" y="35.635"/>
 </g>
+<path fill="#ffffff" d="M 225.13 45.42 L 249.32 45.42 L 249.32 38.91 L 225.13 38.91 Z M 225.13 45.42 "/>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-1" x="221.296" y="44.111"/>
+<use xlink:href="#glyph-0-1" x="226.121" y="44.309"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-4" x="230.38" y="44.111"/>
+<use xlink:href="#glyph-0-4" x="235.204" y="44.309"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-0" x="239.007" y="44.111"/>
+<use xlink:href="#glyph-0-0" x="243.832" y="44.309"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-1" x="126.384" y="55.385"/>

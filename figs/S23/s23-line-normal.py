@@ -59,7 +59,7 @@ def tikz() -> str:
            rf"\draw[vec, accent] {f(A, S)} -- {f(tipN, S)} node[above right, lbl] {{$\mathbf{{n}}$}};",
            rf"\draw[vec, ink] {f(A, S)} -- {f(P, S)} node[pos=0.55, below left, lbl] {{$\overrightarrow{{AP}}$}};",
            rf"\draw[vec, ink, dashed] {f(A, S)} -- {f(Q, S)} node[pos=0.6, below right, lbl] {{$\overrightarrow{{AQ}}$}};",
-           rf"\fill[ink] {f(A, S)} circle (1.6pt) node[below right, lbl] {{$A$}};",
-           rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above, lbl] {{$P$}};",
+           rf"\fill[ink] {f(A, S)} circle (1.6pt) node[below left, lbl] {{$A$}};",
+           rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above right, lbl] {{$P$}};",
            rf"\fill[ink] {f(Q, S)} circle (1.6pt) node[above, lbl] {{$Q$}};"]
     return "\n".join(out)

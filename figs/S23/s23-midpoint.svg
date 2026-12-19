@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.7pt" height="112.74pt" viewBox="0 0 154.7 112.74">
 <!-- figure s23-midpoint from figs/S23/s23-midpoint.py; fig:midpoint -->
-<metadata id="m3-figure">{"name": "s23-midpoint", "source": "figs/S23/s23-midpoint.py", "function": "", "labels": ["fig:midpoint"], "sha256": "726f9a2d6536950e76d8eb5fd9e6ced9bb7fb54c3fa749f4cc8e6ed5f7b74dea"}</metadata>
+<metadata id="m3-figure">{"name": "s23-midpoint", "source": "figs/S23/s23-midpoint.py", "function": "", "labels": ["fig:midpoint"], "sha256": "9174ea442c8c55ec44d59d67c06719c9cfdb11ef2a39d7307dd6cb472a68fa4b"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -41,7 +41,7 @@
 <use xlink:href="#glyph-0-2" x="32.813" y="24.536"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-0-3" x="79.379" y="54.192"/>
+<use xlink:href="#glyph-0-3" x="86.337" y="59.425"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-0-4" x="144.427" y="10.315"/>

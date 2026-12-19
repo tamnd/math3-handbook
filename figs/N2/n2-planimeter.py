@@ -54,4 +54,5 @@ def planimeter(c):
     c.segment(T - 0.22 * N, T + 0.22 * N, color="ink", width=3.0)
     c.arrow(T, T + 0.9 * N, color="ink", width=0.9, label=r"\mathbf{n}", pos="above")
     c.point(E, "E", pos="below")
-    c.point(T, "T", pos="right")
+    c.point(T)
+    c.label(T, "T", pos="above right", gap=6)

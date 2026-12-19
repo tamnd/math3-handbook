@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="169.23pt" viewBox="0 0 377.47 169.23">
 <!-- figure s17-sgn-multiplicity from figs/S17/s17-sgn-multiplicity.py, function multiplicity; fig:sgn-multiplicity -->
-<metadata id="m3-figure">{"name": "s17-sgn-multiplicity", "source": "figs/S17/s17-sgn-multiplicity.py", "function": "multiplicity", "labels": ["fig:sgn-multiplicity"], "sha256": "ab170f8df1b46c5b72aae6ef359bdb65d6bf0e70cd24f51345680e45de8c76fd", "alt": "Two panels. On the left, the graph of x plus 1 squared times x minus 2 touches the x-axis at minus 1 and stays below it, then crosses at 2. On the right, the graph of x plus 1 cubed times x minus 2 crosses the x-axis at minus 1 and again at 2."}</metadata>
+<metadata id="m3-figure">{"name": "s17-sgn-multiplicity", "source": "figs/S17/s17-sgn-multiplicity.py", "function": "multiplicity", "labels": ["fig:sgn-multiplicity"], "sha256": "7a4fa88722c36e76a1ae75d95bea296bf856eb53b5597b40c1b374e6490a5005", "alt": "Two panels. On the left, the graph of x plus 1 squared times x minus 2 touches the x-axis at minus 1 and stays below it, then crosses at 2. On the right, the graph of x plus 1 cubed times x minus 2 crosses the x-axis at minus 1 and again at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,9 +121,6 @@
 <use xlink:href="#glyph-1-2" x="107.7" y="90.857"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="139.079" y="90.873"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="65.053" y="141.302"/>
 <use xlink:href="#glyph-1-3" x="70.194" y="141.302"/>
 </g>
@@ -139,6 +136,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="70.956" y="90.14"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="144.416" y="90.14"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="57.426" y="161.356"/>
@@ -209,14 +209,7 @@
 <use xlink:href="#glyph-1-1" x="213.211" y="85.851"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="239.449" y="85.835"/>
-<use xlink:href="#glyph-1-2" x="244.59" y="85.835"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="304.806" y="85.835"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="336.185" y="85.851"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="262.159" y="142.883"/>
@@ -230,10 +223,14 @@
 <use xlink:href="#glyph-1-7" x="267.3" y="47.282"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="267.3" y="15.392"/>
+<use xlink:href="#glyph-1-5" x="268.062" y="73.157"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="268.062" y="85.089"/>
+<use xlink:href="#glyph-1-0" x="239.449" y="72.459"/>
+<use xlink:href="#glyph-1-2" x="244.59" y="72.459"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="341.521" y="85.089"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="254.292" y="161.356"/>

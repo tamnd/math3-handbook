@@ -50,7 +50,8 @@ def patch(left, right):
         left.segment((p, T0), (p, T1), color="accent", width=0.6)
     for t in np.linspace(T0, T1, 5):
         left.segment((P0, t), (P1, t), color="accent", width=0.6)
-    left.point((PHI0, THETA0), r"(\varphi_0, \theta_0)", pos="above right")
+    left.point((PHI0, THETA0))
+    left.label((PHI0, THETA0), r"(\varphi_0, \theta_0)", pos="above right", gap=3.5, halo=True)
     left.label((P1 + 0.2, T1 - 0.1), "D", pos="center")
     # the image on the sphere
     cam = right.camera
@@ -76,5 +77,6 @@ def patch(left, right):
     right.arrow3((0, 0, 0), (1.35, 0, 0), color="muted", width=0.5, label="x", pos="left")
     right.arrow3((0, 0, 0), (0, 1.35, 0), color="muted", width=0.5, label="y", pos="right")
     right.arrow3((0, 0, 0), (0, 0, 1.3), color="muted", width=0.5, label="z", pos="above")
-    right.point(r(PHI0, THETA0), r"\mathbf{r}(\varphi_0, \theta_0)", pos="above right")
+    right.point(r(PHI0, THETA0))
+    right.label(r(PHI0, THETA0), r"\mathbf{r}(\varphi_0, \theta_0)", pos="above right", gap=3.5, halo=True)
     right.label(r(1.25, 1.15), "S", pos="center")

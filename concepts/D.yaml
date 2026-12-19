@@ -2766,10 +2766,10 @@
 - id: topological-order
   term:
     en: topological order
-    vi: thứ tự tô pô
+    vi: thứ tự tôpô
   forms:
     en: [topological orders, topological sort, topological sorting]
-    vi: [các thứ tự tô pô, sắp xếp tô pô]
+    vi: [các thứ tự tôpô, sắp xếp tôpô]
   home: D3/09-directed-graphs/01-dig-basics
   prerequisites: [directed-acyclic-graph]
 - id: strongly-connected-digraph
@@ -3495,7 +3495,7 @@
 - id: topological-sort
   term:
     en: topological sort
-    vi: thuật toán sắp xếp tô pô
+    vi: thuật toán sắp xếp tôpô
   forms:
     en: [topological sorting algorithm]
   home: D12/06-graph-algorithms/03-gra-topological
@@ -4163,10 +4163,10 @@
 - id: topological-minor
   term:
     en: topological minor
-    vi: minor tô pô
+    vi: minor tôpô
   forms:
     en: [topological minors]
-    vi: [các minor tô pô]
+    vi: [các minor tôpô]
   home: D3/12-kuratowski/02-kur-minors
   prerequisites: [graph-subdivision, subgraph]
 - id: graph-minor

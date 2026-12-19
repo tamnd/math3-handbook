@@ -40,4 +40,5 @@ def ceva(c):
     for p, n, pos in ((A, "A", "below left"), (B, "B", "below right"), (C, "C", "above"),
                       (P, "P", "above right"), (Q, "Q", "above left"), (R, "R", "below")):
         c.point(p, n, pos=pos)
-    c.point(X, "X", pos="above left", color="accent")
+    c.point(X, color="accent")
+    c.label(X, "X", pos=250, gap=8.0, color="accent")  # in the widest gap between the three lines through X

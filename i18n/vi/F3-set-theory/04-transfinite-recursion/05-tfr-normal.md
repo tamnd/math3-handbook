@@ -16,7 +16,7 @@ Một hàm lớp $f$ từ các số thứ tự vào các số thứ tự là m�
 2. nó liên tục: $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$ với mọi số thứ tự giới hạn $\lambda$.
 :::
 
-Từ “liên tục” có lý do của nó: trong tô pô thứ tự trên các số thứ tự, điều kiện 2 là tính liên tục theo nghĩa thông thường. @fig:tfr-normal vẽ một mô phỏng của một hàm chuẩn tắc trên đường thẳng thực: một đồ thị tăng không có bước nhảy, nằm trên hoặc phía trên đường chéo.
+Từ “liên tục” có lý do của nó: trong tôpô thứ tự trên các số thứ tự, điều kiện 2 là tính liên tục theo nghĩa thông thường. @fig:tfr-normal vẽ một mô phỏng của một hàm chuẩn tắc trên đường thẳng thực: một đồ thị tăng không có bước nhảy, nằm trên hoặc phía trên đường chéo.
 
 ::: figure fig:tfr-normal {fig=f3-tfr-normal width=0.6}
 Một mô phỏng của một hàm chuẩn tắc $f$, vẽ trên đường thẳng thực. Đồ thị của nó, tô màu, đi lên và không có bước nhảy. Theo @ex:tfr-increasing nó nằm trên hoặc phía trên đường chéo $y = \alpha$. Nó chạm đường chéo tại các điểm bất động, nơi $f(\beta) = \beta$.

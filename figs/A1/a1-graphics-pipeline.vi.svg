@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.53pt" height="134.07pt" viewBox="0 0 372.53 134.07">
 <!-- figure a1-graphics-pipeline from figs/A1/a1-graphics-pipeline.py, function pipeline; fig:graphics-pipeline -->
-<metadata id="m3-figure">{"name": "a1-graphics-pipeline", "source": "figs/A1/a1-graphics-pipeline.py", "function": "pipeline", "labels": ["fig:graphics-pipeline"], "sha256": "9eb2e5071be1bb21ef5514689f9221a2cf89da0e3734081be884c9b6f01bb313"}</metadata>
+<metadata id="m3-figure">{"name": "a1-graphics-pipeline", "source": "figs/A1/a1-graphics-pipeline.py", "function": "pipeline", "labels": ["fig:graphics-pipeline"], "sha256": "3ed49d02b4bb9247892f9a716dc4489e7144e51cb1562752dc77e15a81e978b8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -186,6 +186,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="174.002" y="89.63"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 202.52 54.62 L 191.72 54.62 C 191.18 54.62 190.73 55.07 190.73 55.61 L 190.73 60.66 C 190.73 61.21 191.18 61.65 191.72 61.65 L 202.52 61.65 C 203.06 61.65 203.5 61.21 203.5 60.66 L 203.5 55.61 C 203.5 55.07 203.06 54.62 202.52 54.62 Z M 202.52 54.62 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-3" x="192.216" y="60.059"/>
 <use xlink:href="#glyph-0-2" x="197.986" y="60.059"/>

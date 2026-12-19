@@ -56,6 +56,8 @@ def joukowski(a, b):
         b.curve([(w.real, w.imag) for w in pts], color="accent", width=0.8)
     for ray in RAYS:
         b.curve([(J(z).real, J(z).imag) for z in ray], color="muted", width=0.6)
-    b.point((-2, 0), label="-2", pos="below left")
-    b.point((2, 0), label="2", pos="below right")
+    b.point((-2, 0))
+    b.point((2, 0))
+    b.label((-2, 0), "-2", pos="below left", halo=True)  # the curves cross these labels
+    b.label((2, 0), "2", pos="below right", halo=True)
     b.caption = "their images under $J$"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="123.67pt" height="140pt" viewBox="0 0 123.67 140">
 <!-- figure s23-hexagon from figs/S23/s23-hexagon.py; fig:hexagon -->
-<metadata id="m3-figure">{"name": "s23-hexagon", "source": "figs/S23/s23-hexagon.py", "function": "", "labels": ["fig:hexagon"], "sha256": "c5f63426b5a0d72977abce8a2355e89ff1b3f5d0f699a567fae76196515722c4"}</metadata>
+<metadata id="m3-figure">{"name": "s23-hexagon", "source": "figs/S23/s23-hexagon.py", "function": "", "labels": ["fig:hexagon"], "sha256": "b1313d047e2ecb7b4e0f883de647d8bdfab68e594f0f02d1e9bc9b1ecc7dfc69"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,7 +50,7 @@
 </g>
 <path fill="#1f2328" d="M 63.2 70.04 C 63.2 69.22 62.53 68.55 61.71 68.55 C 60.89 68.55 60.22 69.22 60.22 70.04 C 60.22 70.86 60.89 71.53 61.71 71.53 C 62.53 71.53 63.2 70.86 63.2 70.04 Z M 63.2 70.04 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="51.186" y="73.261"/>
+<use xlink:href="#glyph-1-0" x="46.217" y="73.261"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-1" x="112.581" y="104.682"/>

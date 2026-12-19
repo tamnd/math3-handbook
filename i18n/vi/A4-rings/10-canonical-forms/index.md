@@ -8,7 +8,7 @@ reviewed_by: ""
 
 A2, Chương 6 và 7 đã phân loại các ma trận vuông trên một trường, sai khác đồng dạng. Tập đó dựng dạng Jordan từ các không gian riêng suy rộng và các xích, và dựng dạng chính tắc hữu tỉ từ các không gian con cyclic và dạng Smith của $xI - A$. Mỗi chứng minh được làm cho riêng mục đích của nó. Chương 9 của tập này đã chứng minh một định lý cho mọi môđun hữu hạn sinh trên một miền iđêan chính. Chương này áp dụng định lý đó cho vành $F[x]$ và môđun $V_A$ của một ma trận, và thu được cả hai dạng của A2 như các hệ quả.
 
-@fig:canf-opening cho thấy toàn bộ con đường với một ma trận. Ma trận $A$ biểu diễn môđun $V_A$ thông qua $xI - A$. Dạng chuẩn Smith của $xI - A$ cho các nhân tử bất biến, và chúng cho dạng chính tắc hữu tỉ. Các nhân tử lũy thừa nguyên tố của chúng, tức các ước sơ cấp, cho dạng Jordan khi các giá trị riêng nằm trong $F$.
+@fig:canf-opening cho thấy toàn bộ con đường với một ma trận. Ma trận $A$ biểu diễn môđun $V_A$ thông qua $xI - A$. Dạng chuẩn Smith của $xI - A$ cho các nhân tử bất biến, và chúng cho dạng chính tắc hữu tỉ. Các nhân tử lũy thừa nguyên tố của chúng, tức các ước sơ cấp, cho dạng Jordan khi các trị riêng nằm trong $F$.
 
 ::: figure fig:canf-opening {fig=a4-canf-opening width=1.0}
 Một ma trận và ba dạng của nó. Bên trái: một ma trận nguyên $A$ cỡ $3 \times 3$. Thứ hai: dạng chuẩn Smith của $xI - A$ trên $\mathbb{Q}[x]$, với một nhân tử bất biến $(x - 1)^2(x - 2)$. Thứ ba: dạng chính tắc hữu tỉ, ma trận đồng hành của nhân tử đó. Bên phải: dạng Jordan, với các khối $J_2(1)$ và $J_1(2)$ được tô đậm.

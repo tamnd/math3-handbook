@@ -47,6 +47,6 @@ def sph_element(c):
         c.polygon3([S(P0, f, t) for t in TS] + [S(P1, f, t) for t in TS[::-1]], k=0.75, edge="accent")
     for t in (T0, T1):
         c.polygon3([S(P0, f, t) for f in FS] + [S(P1, f, t) for f in FS[::-1]], k=0.65, edge="accent")
-    c.label(S((P0 + P1) / 2, F1, T0), r"\Delta\rho", pos="below", size="small")
+    c.label(S((P0 + P1) / 2, F1, T0), r"\Delta\rho", pos="left", size="small")
     c.label(S(P1, (F0 + F1) / 2, T0), r"\rho\,\Delta\varphi", pos="left", size="small")
     c.label(S(P1, F0, (T0 + T1) / 2), r"\rho\sin\varphi\,\Delta\theta", pos="above right", size="small")

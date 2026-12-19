@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.3pt" height="182.23pt" viewBox="0 0 187.3 182.23">
 <!-- figure n5-argp-rouche from figs/N5/n5-argp-rouche.py, function rouche; fig:argp-rouche -->
-<metadata id="m3-figure">{"name": "n5-argp-rouche", "source": "figs/N5/n5-argp-rouche.py", "function": "rouche", "labels": ["fig:argp-rouche"], "sha256": "a32d98040e083f0259aa6b74e13aafef591f56c4a8943077ed340f14d92bf11b", "alt": "One panel. Two closed curves that wind three times around the origin: the image of the unit circle under f and under g. Thin grey segments, the leashes, join matching points of the two curves; none of them passes through the origin, which is marked by a dot."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-rouche", "source": "figs/N5/n5-argp-rouche.py", "function": "rouche", "labels": ["fig:argp-rouche"], "sha256": "a6e90fd9f55ea99f39a20b23cc2d887b40dd549717f37ca1a9a7659ab0b8030a", "alt": "One panel. Two closed curves that wind three times around the origin: the image of the unit circle under f and under g. Thin grey segments, the leashes, join matching points of the two curves; none of them passes through the origin, which is marked by a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,49 +99,56 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 91.39 -139.16 L 94.37 -139.16 " transform="matrix(0.996, 0, 0, -0.996, -1.696, 2.551)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 91.39 -37.96 L 94.37 -37.96 " transform="matrix(0.996, 0, 0, -0.996, -1.696, 2.551)"/>
 <path fill="#1f2328" d="M 92.36 90.73 C 92.36 89.86 91.65 89.15 90.78 89.15 C 89.9 89.15 89.19 89.86 89.19 90.73 C 89.19 91.61 89.9 92.32 90.78 92.32 C 91.65 92.32 92.36 91.61 92.36 90.73 Z M 92.36 90.73 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 176.36 92.34 L 170.97 92.34 C 170.43 92.34 169.98 92.79 169.98 93.34 L 169.98 98.34 C 169.98 98.88 170.43 99.33 170.97 99.33 L 176.36 99.33 C 176.91 99.33 177.35 98.88 177.35 98.34 L 177.35 93.34 C 177.35 92.79 176.91 92.34 176.36 92.34 Z M 176.36 92.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="171.469" y="97.751"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 88.2 4.16 L 82.95 4.16 C 82.39 4.16 81.95 4.61 81.95 5.15 L 81.95 10.17 C 81.95 10.72 82.39 11.16 82.95 11.16 L 88.2 11.16 C 88.75 11.16 89.2 10.72 89.2 10.17 L 89.2 5.15 C 89.2 4.61 88.75 4.16 88.2 4.16 Z M 88.2 4.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="83.439" y="9.569"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 45.3 93.53 L 35.48 93.53 C 34.93 93.53 34.48 93.97 34.48 94.52 L 34.48 100.36 C 34.48 100.9 34.93 101.35 35.48 101.35 L 45.3 101.35 C 45.85 101.35 46.3 100.9 46.3 100.36 L 46.3 94.52 C 46.3 93.97 45.85 93.53 45.3 93.53 Z M 45.3 93.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="35.974" y="99.843"/>
 <use xlink:href="#glyph-1-1" x="41.117" y="99.843"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 143.5 93.53 L 138.82 93.53 C 138.27 93.53 137.83 93.97 137.83 94.52 L 137.83 100.36 C 137.83 100.9 138.27 101.35 138.82 101.35 L 143.5 101.35 C 144.05 101.35 144.5 100.9 144.5 100.36 L 144.5 94.52 C 144.5 93.97 144.05 93.53 143.5 93.53 Z M 143.5 93.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="139.318" y="99.843"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.02 137.21 L 77.19 137.21 C 76.64 137.21 76.2 137.66 76.2 138.2 L 76.2 144.04 C 76.2 144.59 76.64 145.03 77.19 145.03 L 87.02 145.03 C 87.57 145.03 88.01 144.59 88.01 144.04 L 88.01 138.2 C 88.01 137.66 87.57 137.21 87.02 137.21 Z M 87.02 137.21 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="77.688" y="143.525"/>
 <use xlink:href="#glyph-1-1" x="82.831" y="143.525"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.02 36.44 L 82.34 36.44 C 81.79 36.44 81.34 36.88 81.34 37.43 L 81.34 43.27 C 81.34 43.81 81.79 44.26 82.34 44.26 L 87.02 44.26 C 87.57 44.26 88.01 43.81 88.01 43.27 L 88.01 37.43 C 88.01 36.88 87.57 36.44 87.02 36.44 Z M 87.02 36.44 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="82.831" y="42.753"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.78 92.77 L 83.1 92.77 C 82.55 92.77 82.11 93.21 82.11 93.76 L 82.11 99.67 C 82.11 100.22 82.55 100.66 83.1 100.66 L 87.78 100.66 C 88.33 100.66 88.77 100.22 88.77 99.67 L 88.77 93.76 C 88.77 93.21 88.33 92.77 87.78 92.77 Z M 87.78 92.77 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="83.593" y="99.096"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-0" x="28.179" y="67.517"/>
+<use xlink:href="#glyph-2-0" x="33.74" y="37.403"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-1" x="32.269" y="67.517"/>
-<use xlink:href="#glyph-2-2" x="34.741" y="67.517"/>
+<use xlink:href="#glyph-2-1" x="37.83" y="37.403"/>
+<use xlink:href="#glyph-2-2" x="40.302" y="37.403"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="38.123" y="67.517"/>
+<use xlink:href="#glyph-2-3" x="43.684" y="37.403"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="74.229" y="51.997"/>
+<use xlink:href="#glyph-2-4" x="156.625" y="58.97"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="78.034" y="51.997"/>
+<use xlink:href="#glyph-2-1" x="160.43" y="58.97"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="80.513" y="51.997"/>
+<use xlink:href="#glyph-2-2" x="162.909" y="58.97"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-3" x="83.895" y="51.997"/>
+<use xlink:href="#glyph-2-3" x="166.291" y="58.97"/>
 </g>
 </svg>

@@ -27,6 +27,7 @@ def columns_image(a, b):
     b.helper(a1, by_columns)
     b.arrow((0, 0), a1, label=r"\mathbf{a}_1", pos="below right", at=0.6)
     b.arrow((0, 0), a2, label=r"\mathbf{a}_2", pos="left", at=0.6)
-    b.arrow((0, 0), by_columns, label=r"A\mathbf{x} = (5, 5)", pos="left", color="accent", width=style.CURVE)
+    b.arrow((0, 0), by_columns, color="accent", width=style.CURVE)
+    b.label(by_columns, r"A\mathbf{x} = (5, 5)", pos="left", color="accent", gap=3.5, halo=True)  # on the grid
     b.point((0, 0), "0", pos="below left")
     b.caption = r"$A\mathbf{x} = \mathbf{a}_1 + 2\mathbf{a}_2$"

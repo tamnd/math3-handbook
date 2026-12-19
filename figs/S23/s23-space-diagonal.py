@@ -124,15 +124,15 @@ def tikz() -> str:
         w = tuple(0.3 * x / norm3(w) for x in w)
         out.append(rf"\draw[constr] {f(add3(corner, u), S, dx)} -- {f(add3(add3(corner, u), w), S, dx)} -- {f(add3(corner, w), S, dx)};")
         out.append(rf"\node[above left, lbl] at {f(O, S, dx)} {{$O$}};")
-    out += [rf"\node[left, lbl, font=\small] at {f((1.5, 0, 0), S)} {{$3$}};",
+    out += [rf"\node[above left, lbl, font=\small] at {f((1.5, 0, 0), S)} {{$3$}};",
             rf"\node[below right, lbl, font=\small] at {f((3, 2, 0), S)} {{$4$}};",
-            rf"\node[above, lbl, accent, font=\small] at {f((1.5, 2, 0), S)} {{$5$}};",
+            rf"\node[above right, lbl, accent, font=\small] at {f((1.5, 2, 0), S)} {{$5$}};",
             rf"\node[below right, lbl] at {f(Q, S)} {{$Q$}};",
             rf"\node[below right, lbl] at {f(Q, S, SH)} {{$Q$}};",
-            rf"\node[above right, lbl] at {f(P, S, SH)} {{$P$}};",
+            rf"\node[below right, lbl] at {f(P, S, SH)} {{$P$}};",
             rf"\node[right, lbl, font=\small] at {f((3, 4, 1), S, SH)} {{$2$}};",
-            rf"\node[below, lbl, font=\small] at {f((1.5, 2, 0), S, SH)} {{$5$}};",
-            rf"\node[above=1pt, lbl, accent, font=\small] at {f((1.5, 2, 1), S, SH)} {{$\sqrt{{29}}$}};"]
+            rf"\node[left, lbl, font=\small] at {f((1.5, 2, 0), S, SH)} {{$5$}};",
+            rf"\node[below=1pt, lbl, accent, font=\small] at {f((1.8, 2.4, 1.2), S, SH)} {{$\sqrt{{29}}$}};"]
     out.append(rf"\node[panelcap] at (1.2,-1.7) {{(a) on the floor: $OQ = 5$}};")
     out.append(rf"\node[panelcap] at ({SH + 1.2:.2f},-1.7) {{(b) standing up: $OP = \sqrt{{29}}$}};")
     return "\n".join(out)

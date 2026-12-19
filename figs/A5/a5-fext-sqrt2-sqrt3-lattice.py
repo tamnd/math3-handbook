@@ -38,6 +38,6 @@ def lattice(c):
             (x0, y0), (x1, y1) = NODES[lo], NODES[hi]
             c.segment((x0, y0 + 0.27), (x1, y1 - 0.27), color="ink", width=0.6)
             side = "left" if x1 + x0 < 0 or (x0 == x1 == 0) else "right"
-            c.label(((x0 + x1) / 2, (y0 + y1) / 2), "2", pos=side, size="footnotesize", color="accent")
+            c.label(((x0 + x1) / 2, (y0 + y1) / 2), "2", pos=(side if x0 == x1 else ("above " if (side == "left") == ((y1 - y0) * (x1 - x0) > 0) else "below ") + side), size="footnotesize", color="accent")
     for k in NODES:
         box(c, k)

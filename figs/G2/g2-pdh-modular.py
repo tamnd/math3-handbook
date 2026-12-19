@@ -150,8 +150,10 @@ def modular(c):
     for a, b in EDGES.values():
         c.path(edge(a, b), color="ink", width=0.45)
     c.segment((X0, 0), (X1, 0), color="ink", width=0.9)
-    c.point((0, 1), "i", pos="below left", size="footnotesize")
-    c.point((OMEGA.real, OMEGA.imag), r"\omega", pos="below right", size="footnotesize")
+    # The arcs of the tiling run under the labels of i and omega, so the labels get a halo.
+    for q, name, pos in (((0, 1), "i", "below left"), ((OMEGA.real, OMEGA.imag), r"\omega", "below right")):
+        c.point(q)
+        c.label(q, name, pos=pos, size="footnotesize", halo=True)
     c.label((0.25, 1.45), r"\Delta", pos="center")
     for x in (-1, 0, 1):
         c.label((x, 0), str(x), pos="below", size="footnotesize")

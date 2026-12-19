@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.93pt" height="204.64pt" viewBox="0 0 163.93 204.64">
 <!-- figure n2-two-constraints from figs/N2/n2-two-constraints.py, function two_constraints; fig:lag-two-constraints -->
-<metadata id="m3-figure">{"name": "n2-two-constraints", "source": "figs/N2/n2-two-constraints.py", "function": "two_constraints", "labels": ["fig:lag-two-constraints"], "sha256": "5bb57595244eacf242c3b0004a6ab2b0513b055e57ddb95e6d9c415de03acb2c", "alt": "A vertical cylinder seen from the side and above, cut by a tilted plane drawn as a shaded oval. Where they meet lies a tilted ellipse, drawn thick. Its highest point, at height 1 + sqrt 2, and its lowest point, at height 1 - sqrt 2, are marked."}</metadata>
+<metadata id="m3-figure">{"name": "n2-two-constraints", "source": "figs/N2/n2-two-constraints.py", "function": "two_constraints", "labels": ["fig:lag-two-constraints"], "sha256": "f81725ac23b193bbcff8a6fa444a39ebb305f04ba8b277e41770c0a78f356b4b", "alt": "A vertical cylinder seen from the side and above, cut by a tilted plane drawn as a shaded oval. Where they meet lies a tilted ellipse, drawn thick. Its highest point, at height 1 + sqrt 2, and its lowest point, at height 1 - sqrt 2, are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -467,6 +467,7 @@
 <path fill="none" stroke-width="1.395" stroke="#962c6a" stroke-miterlimit="10" d="M 117.07 -148.85 L 117.07 -148.85 " transform="matrix(0.998, 0, 0, -0.998, -18.694, 2.24)"/>
 <path fill="#962c6a" d="M 47.52 46.84 C 47.52 45.9 46.76 45.14 45.82 45.14 C 44.89 45.14 44.13 45.9 44.13 46.84 C 44.13 47.77 44.89 48.53 45.82 48.53 C 46.76 48.53 47.52 47.77 47.52 46.84 Z M 47.52 46.84 "/>
 <path fill="#962c6a" d="M 119.73 157.45 C 119.73 156.52 118.97 155.76 118.04 155.76 C 117.11 155.76 116.35 156.52 116.35 157.45 C 116.35 158.38 117.11 159.14 118.04 159.14 C 118.97 159.14 119.73 158.38 119.73 157.45 Z M 119.73 157.45 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 42.45 40.99 L 3.09 40.99 C 2.54 40.99 2.1 41.43 2.1 41.98 L 2.1 51.69 C 2.1 52.24 2.54 52.68 3.09 52.68 L 42.45 52.68 C 43 52.68 43.45 52.24 43.45 51.69 L 43.45 41.98 C 43.45 41.43 43 40.99 42.45 40.99 Z M 42.45 40.99 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="3.59" y="50.318"/>
 </g>
@@ -486,6 +487,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="37.791" y="50.318"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 160.77 151.6 L 121.41 151.6 C 120.86 151.6 120.41 152.05 120.41 152.6 L 120.41 162.3 C 120.41 162.85 120.86 163.3 121.41 163.3 L 160.77 163.3 C 161.32 163.3 161.76 162.85 161.76 162.3 L 161.76 152.6 C 161.76 152.05 161.32 151.6 160.77 151.6 Z M 160.77 151.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="121.907" y="160.931"/>
 </g>

@@ -122,7 +122,7 @@ def tikz() -> str:
             rf"\draw[constr] {P((2.2, 0))} arc (0:30:{2.2 * S:.3f});",
             rf"\draw[constr] {P((1.4, 0))} arc (0:120:{1.4 * S:.3f});",
             lab((2.4 * math.cos(math.radians(15)), 2.4 * math.sin(math.radians(15))), r"$30^\circ$", "right", "muted"),
-            lab((1.6 * math.cos(math.radians(100)), 1.6 * math.sin(math.radians(100))), r"$120^\circ$", "above left", "muted"),
+            lab((1.5 * math.cos(math.radians(140)), 1.5 * math.sin(math.radians(140))), r"$120^\circ$", "left", "muted"),
             vec(O, F1), vec(O, F2), vec(O, T, "accent"),
             side(O, F1, r"$\mathbf{F}_1$", s=-1, d=0.9, f=0.6), side(O, F2, r"$\mathbf{F}_2$", s=1, d=0.9, f=0.6),
             lab(T, r"$\mathbf{F}_1 + \mathbf{F}_2$", "above", "accent"), lab(O, r"$O$", "below left")]

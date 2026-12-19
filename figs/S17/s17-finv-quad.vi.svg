@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.14pt" height="182.25pt" viewBox="0 0 372.14 182.25">
 <!-- figure s17-finv-quad from figs/S17/s17-finv-quad.py, function quad; fig:finv-quad -->
-<metadata id="m3-figure">{"name": "s17-finv-quad", "source": "figs/S17/s17-finv-quad.py", "function": "quad", "labels": ["fig:finv-quad"], "sha256": "3f4a056e2b6d403b6a296d331ebb2f95c9d3c4993da5fb16df8c2c19732f0f43", "alt": "Left: the right half of the parabola with the vertex (2, -3), rising to (5, 6), and the dashed curve y = 2 + square root of (x + 3), starting at (-3, 2) and rising to (6, 5). Right: the left half of the parabola, from (-1, 6) down to the vertex, and the dashed curve y = 2 - square root of (x + 3), from (-3, 2) down to (6, -1). The dotted line y = x is the mirror in both."}</metadata>
+<metadata id="m3-figure">{"name": "s17-finv-quad", "source": "figs/S17/s17-finv-quad.py", "function": "quad", "labels": ["fig:finv-quad"], "sha256": "6e02760d2620c55d6ee93111fbbc8a9d99bf53cc1d40dd1388cbe370e1dcb871", "alt": "Left: the right half of the parabola with the vertex (2, -3), rising to (5, 6), and the dashed curve y = 2 + square root of (x + 3), starting at (-3, 2) and rising to (6, 5). Right: the left half of the parabola, from (-1, 6) down to the vertex, and the dashed curve y = 2 - square root of (x + 3), from (-3, 2) down to (6, -1). The dotted line y = x is the mirror in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,7 +141,7 @@
 <use xlink:href="#glyph-1-3" x="62.41" y="23.185"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="63.172" y="111.77"/>
+<use xlink:href="#glyph-1-4" x="73.878" y="111.77"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="101.883" y="154.504"/>
@@ -242,9 +242,6 @@
 <use xlink:href="#glyph-1-1" x="226.972" y="112.504"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="293.227" y="112.504"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="348.305" y="112.512"/>
 </g>
 <g fill="#1f2328">
@@ -252,13 +249,13 @@
 <use xlink:href="#glyph-1-1" x="259.601" y="147.089"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="259.601" y="78.295"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="259.601" y="23.185"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="260.363" y="111.77"/>
+<use xlink:href="#glyph-1-2" x="293.227" y="99.135"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="271.832" y="78.295"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="299.074" y="154.504"/>

@@ -41,7 +41,11 @@ ALT = ("Five nested ellipses centred at the origin, wider than they are tall, th
 
 @figure("n2-gradient-field", size=(3.4, 2.7), alt=ALT)
 def field(c):
-    c.axes(-1.75, 1.75, -1.35, 1.35, xticks=(-1, 1), yticks=(-1, 1), over=0.2)
+    c.axes(-1.75, 1.75, -1.35, 1.35, xticks=(-1, 1), yticks=(-1, 1), over=0.2, xticklabels=("", ""),
+           yticklabels=("", ""))
+    for p, t, pos in (((-1, 0), "-1", "below"), ((1, 0), "1", "below"), ((0, -1), "-1", "left"),
+                      ((0, 1), "1", "left")):
+        c.label(p, t, pos=pos, size="footnotesize", gap=2.6, halo=True)
     t = np.linspace(0, 2 * math.pi, 181)
     for lev in LEVELS:
         c.path([(math.sqrt(lev) * math.cos(s), math.sqrt(lev / 2) * math.sin(s)) for s in t], color="muted",

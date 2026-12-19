@@ -1,5 +1,5 @@
 ---
-title: "Thuật toán đồ thị: thành phần liên thông mạnh, thứ tự tô pô và đường đi ngắn nhất"
+title: "Thuật toán đồ thị: thành phần liên thông mạnh, thứ tự tôpô và đường đi ngắn nhất"
 source: content/D12-algorithms/06-graph-algorithms/index.md
 source_hash: "c6bc8b29"
 translator: agent

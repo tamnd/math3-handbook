@@ -159,7 +159,7 @@ def panel(cs, r, n, dx):
     out += [curve(pts, "curve, accent", shift, k)]
     j = 90
     out += [rf"\draw[vec, accent] {P(k * pts[j], shift)} -- {P(k * pts[j + 4], shift)};"]
-    out += [dot(k * pts[0], "ink", shift, r=2.0), dot(0, "ink", shift, r=2.0), lab(0, "$0$", "below left", dx=shift)]
+    out += [dot(k * pts[0], "ink", shift, r=2.0), dot(0, "ink", shift, r=2.0), lab(0, "$0$", "above right=1pt" if n == 2 else "below left", dx=shift)]
     return out, k * min(ys)
 
 

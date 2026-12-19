@@ -18,7 +18,7 @@ Chương 1 đã định nghĩa đồ thị có hướng và dùng chúng để t
 
 Học xong chương này, bạn có thể:
 
-- tìm một thứ tự tô pô của một đồ thị có hướng không có chu trình có hướng, và tìm các thành phần liên thông mạnh của một đồ thị có hướng bất kỳ bằng thuật toán Tarjan;
+- tìm một thứ tự tôpô của một đồ thị có hướng không có chu trình có hướng, và tìm các thành phần liên thông mạnh của một đồ thị có hướng bất kỳ bằng thuật toán Tarjan;
 - chứng minh định lý Robbins về các định hướng mạnh;
 - chứng minh rằng mọi giải đấu có một đường đi Hamilton, và một giải đấu liên thông mạnh có một chu trình mỗi độ dài đi qua mỗi đỉnh;
 - chứng minh các định lý Landau về vua và về dãy điểm, và kiểm tra một dãy;

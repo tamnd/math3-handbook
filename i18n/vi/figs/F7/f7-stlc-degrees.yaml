@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-stlc-degrees.py in Vietnamese.
+'$\texttt{b}:\ \text{degree } 3$': '$\texttt{b}:\ \text{bậc } 3$'
+'$\texttt{ba}:\ \text{degree } 3,\ \text{contracted next}$': '$\texttt{ba}:\ \text{bậc } 3,\ \text{được co tiếp}$'
+'$N = (o \to o) \to o \to o,\ \text{degree } 3$': '$N = (o \to o) \to o \to o,\ \text{bậc } 3$'
+'after the step at ba:': 'sau bước tại ba:'

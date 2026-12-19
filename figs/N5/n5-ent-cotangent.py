@@ -31,10 +31,19 @@ ALT = ("A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thic
        "N = 1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-ent-cotangent", size=(FULL * 0.62, 1.75), aspect="auto", alt=ALT)
 def cotangent(a):
     a.view(-0.12, 2.2, -7.3, 7.5)
-    a.axes(0, 2.0, -7, 7, xlabel="x", ylabel="", xticks=[0.5, 1, 1.5],
+    halo_axes(a, 0, 2.0, -7, 7, xlabel="x", ylabel="", xticks=[0.5, 1, 1.5],
            xticklabels=["1/2", "1", "3/2"], yticks=[-5, 5], over=0.08)
     a.segment((1, -7), (1, 7), color="muted", width=0.5, dash="dashed")
     for n, col in ((1, "series1"), (4, "series2")):

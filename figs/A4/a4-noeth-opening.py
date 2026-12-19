@@ -21,7 +21,7 @@ ALT = ("A grid of points (a, b) with a from 0 to 6 and b from 0 to 5, the monomi
        "region holds the monomials of the ideal, filled dots, and its four corners are marked y^4, x y^2, x^3 y and "
        "x^5. The ten hollow dots under the staircase are the monomials outside the ideal.")
 
-POS = {(0, 4): "above right", (1, 2): "below left", (3, 1): "below left", (5, 0): "above right"}
+POS = {(0, 4): "above right", (1, 2): "above right", (3, 1): "above right", (5, 0): "above right"}
 
 
 @figure("a4-noeth-opening", size=(3.2, 2.7), alt=ALT)

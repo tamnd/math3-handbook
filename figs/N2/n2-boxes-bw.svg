@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.01pt" height="181.92pt" viewBox="0 0 188.01 181.92">
 <!-- figure n2-boxes-bw from figs/N2/n2-boxes-bw.py, function boxes; fig:top-boxes-bw -->
-<metadata id="m3-figure">{"name": "n2-boxes-bw", "source": "figs/N2/n2-boxes-bw.py", "function": "boxes", "labels": ["fig:top-boxes-bw"], "sha256": "a63ca4f4f1750b346f60dccc8d8ec528c289a332b6f15b003ea9603de418763e", "alt": "A unit square Q0 cut into four by dashed lines. One quarter Q1, the lower right, is outlined more strongly; inside it a smaller square Q2, and inside that a smaller square Q3. Many small dots, the terms of a sequence, spiral in towards a point a inside Q3."}</metadata>
+<metadata id="m3-figure">{"name": "n2-boxes-bw", "source": "figs/N2/n2-boxes-bw.py", "function": "boxes", "labels": ["fig:top-boxes-bw"], "sha256": "6238191118492ae66ee948dbf328258a3fc8f96443c382b434a122abe6540a8b", "alt": "A unit square Q0 cut into four by dashed lines. One quarter Q1, the lower right, is outlined more strongly; inside it a smaller square Q2, and inside that a smaller square Q3. Many small dots, the terms of a sequence, spiral in towards a point a inside Q3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,6 +115,6 @@
 <use xlink:href="#glyph-1-2" x="99.065" y="87.69"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-0" x="91.828" y="96.693"/>
+<use xlink:href="#glyph-2-0" x="81.253" y="102.714"/>
 </g>
 </svg>

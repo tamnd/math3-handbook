@@ -164,7 +164,7 @@ def tikz() -> str:
         out += axes(X0 * K, X1 * K, Y0 * K, Y1 * K, dx, names=False)
         out += [curve(pts, "curve, accent", dx, K), r"\end{scope}", dot(0, "ink", dx, r=2.0)]
         out += [rf"\draw[constr] {P(complex(X0 * K, Y0 * K), dx)} rectangle {P(complex(X1 * K, Y1 * K), dx)};"]
-        out += [lab(0, "$0$", "below left", dx=dx)]
+        out += [lab(0, "$0$", "below left=1pt and 5pt" if j == 1 else "below left", dx=dx)]
         name = ["(a) $r = 0.8$, winds 0 times", "(b) $r = 0.869$, meets 0", "(c) $r = 0.95$, winds 2 times"][j]
         out += [panelcap(dx + (X0 + X1) / 2 * K, Y0 * K - 0.1, name)]
     return "\n".join(out)

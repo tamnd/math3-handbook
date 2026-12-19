@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.29pt" height="122.47pt" viewBox="0 0 233.29 122.47">
 <!-- figure n5-ent-cotangent from figs/N5/n5-ent-cotangent.py, function cotangent; fig:ent-cotangent -->
-<metadata id="m3-figure">{"name": "n5-ent-cotangent", "source": "figs/N5/n5-ent-cotangent.py", "function": "cotangent", "labels": ["fig:ent-cotangent"], "sha256": "6b1fcce5ae6f744545a861969a0eed4b1be3dfebbfe91ceeeefa6596461dad2c", "alt": "A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thick curve pi cot pi x falls from plus infinity to minus infinity on each interval between the asymptotes and crosses zero at 1/2 and 3/2. Two thin curves follow it near the poles and lie above it in the middle, the curve for N = 4 closer than the one for N = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ent-cotangent", "source": "figs/N5/n5-ent-cotangent.py", "function": "cotangent", "labels": ["fig:ent-cotangent"], "sha256": "e85f2f1fb19c89f9d1eb2d94f78e0f125cc0b473d204b6529015057b8c0c0106", "alt": "A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thick curve pi cot pi x falls from plus infinity to minus infinity on each interval between the asymptotes and crosses zero at 1/2 and 3/2. Two thin curves follow it near the poles and lie above it in the middle, the curve for N = 4 closer than the one for N = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,26 +91,32 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 164.16 -60.98 L 164.16 -57.97 " transform="matrix(0.996, 0, 0, -0.996, -1.384, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -99.13 L 19.67 -99.13 " transform="matrix(0.996, 0, 0, -0.996, -1.384, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -19.81 L 19.67 -19.81 " transform="matrix(0.996, 0, 0, -0.996, -1.384, 2.545)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 215.66 63.37 L 209.84 63.37 C 209.29 63.37 208.84 63.81 208.84 64.36 L 208.84 69.36 C 208.84 69.91 209.29 70.36 209.84 70.36 L 215.66 70.36 C 216.21 70.36 216.65 69.91 216.65 69.36 L 216.65 64.36 C 216.65 63.81 216.21 63.37 215.66 63.37 Z M 215.66 63.37 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="210.333" y="68.777"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 71.44 64.53 L 58.9 64.53 C 58.35 64.53 57.91 64.97 57.91 65.52 L 57.91 73.95 C 57.91 74.5 58.35 74.95 58.9 74.95 L 71.44 74.95 C 71.99 74.95 72.43 74.5 72.43 73.95 L 72.43 65.52 C 72.43 64.97 71.99 64.53 71.44 64.53 Z M 71.44 64.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="59.397" y="71.8"/>
 <use xlink:href="#glyph-1-1" x="63.087" y="71.8"/>
 <use xlink:href="#glyph-1-2" x="67.253" y="71.8"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.97 64.53 L 111.29 64.53 C 110.74 64.53 110.3 64.97 110.3 65.52 L 110.3 71.35 C 110.3 71.9 110.74 72.34 111.29 72.34 L 115.97 72.34 C 116.52 72.34 116.96 71.9 116.96 71.35 L 116.96 65.52 C 116.96 64.97 116.52 64.53 115.97 64.53 Z M 115.97 64.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="111.787" y="70.84"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 168.34 64.53 L 155.8 64.53 C 155.25 64.53 154.8 64.97 154.8 65.52 L 154.8 73.95 C 154.8 74.5 155.25 74.95 155.8 74.95 L 168.34 74.95 C 168.88 74.95 169.33 74.5 169.33 73.95 L 169.33 65.52 C 169.33 64.97 168.88 64.53 168.34 64.53 Z M 168.34 64.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="156.292" y="71.8"/>
 <use xlink:href="#glyph-1-1" x="159.982" y="71.8"/>
 <use xlink:href="#glyph-1-2" x="164.149" y="71.8"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 12.95 97.29 L 3.12 97.29 C 2.58 97.29 2.13 97.73 2.13 98.28 L 2.13 104.21 C 2.13 104.76 2.58 105.2 3.12 105.2 L 12.95 105.2 C 13.5 105.2 13.94 104.76 13.94 104.21 L 13.94 98.28 C 13.94 97.73 13.5 97.29 12.95 97.29 Z M 12.95 97.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="3.621" y="103.627"/>
 <use xlink:href="#glyph-1-5" x="8.763" y="103.627"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 12.95 18.32 L 8.27 18.32 C 7.72 18.32 7.28 18.76 7.28 19.31 L 7.28 25.24 C 7.28 25.79 7.72 26.23 8.27 26.23 L 12.95 26.23 C 13.5 26.23 13.94 25.79 13.94 25.24 L 13.94 19.31 C 13.94 18.76 13.5 18.32 12.95 18.32 Z M 12.95 18.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="8.764" y="24.655"/>
 </g>

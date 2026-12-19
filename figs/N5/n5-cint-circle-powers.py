@@ -45,10 +45,19 @@ ALT = ("Two panels. Left: a stem plot over n from -3 to 3 of the imaginary part 
        "and a ray up the imaginary axis for n = -1, which leaves the picture on its way to 2 pi i.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cint-circle-powers", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def powers(a, b):
     a.view(-3.8, 3.9, -0.9, 7.6)
-    a.axes(-3.5, 3.5, 0, 7, xlabel="n", ylabel=r"\operatorname{Im}", xticks=NS, yticks=[2, 4, 6], zero="")
+    halo_axes(a, -3.5, 3.5, 0, 7, xlabel="n", ylabel=r"\operatorname{Im}", xticks=NS, yticks=[2, 4, 6], zero="")
     for n in NS:
         h = VAL[n].imag
         if h > 0.1:
@@ -57,13 +66,13 @@ def powers(a, b):
     a.label((-1, 2 * math.pi), r"2\pi", pos="left")
     a.caption = r"$\operatorname{Im} \oint z^n \, dz$"
     b.view(-2.5, 0.9, -1.25, 1.65)
-    b.axes(-2.3, 0.6, -1.15, 1.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1],
+    halo_axes(b, -2.3, 0.6, -1.15, 1.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1],
            yticks=[-1, 1], zero="")
     for n in (0, 1, 2):
         pts = [partial(n, 2 * math.pi * k / 400) for k in range(401)]
         b.curve([(p.real, p.imag) for p in pts], color=COLORS[n])
         r = 1 / (n + 1)
-        spot = {0: ((-2, 0), "left"), 1: ((-r, r), "above"), 2: ((-r, 0), "center")}[n]
+        spot = {0: ((-2, 0), "above left"), 1: ((-r, r), "above"), 2: ((-r, 0), "above")}[n]
         b.label(spot[0], f"n = {n}", pos=spot[1], size="footnotesize", color=COLORS[n])
     b.arrow((0, 0), (0, 1.55), color=COLORS[-1], width=1.2)
     b.label((0, 1.45), r"n = -1, \text{ to } 2\pi i", pos="right", size="footnotesize", color=COLORS[-1])

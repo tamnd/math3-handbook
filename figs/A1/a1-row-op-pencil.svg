@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.46pt" height="182.43pt" viewBox="0 0 271.46 182.43">
 <!-- figure a1-row-op-pencil from figs/A1/a1-row-op-pencil.py; fig:row-op-pencil -->
-<metadata id="m3-figure">{"name": "a1-row-op-pencil", "source": "figs/A1/a1-row-op-pencil.py", "function": "", "labels": ["fig:row-op-pencil"], "sha256": "d419725f839562a0e388660a26bf0ac3aa76f27505e8ff6a34437d50daa5ce7e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-row-op-pencil", "source": "figs/A1/a1-row-op-pencil.py", "function": "", "labels": ["fig:row-op-pencil"], "sha256": "4f1b947f5fb16c533ff5a064c6a62a99da691ec247f9f16998bd8f543ea6d6d0"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,9 +124,6 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-0" x="84.246" y="155.351"/>
 <use xlink:href="#glyph-1-1" x="88.751" y="155.351"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="88.751" y="112.963"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-2" x="88.751" y="91.776"/>

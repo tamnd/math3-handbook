@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.35pt" height="184.83pt" viewBox="0 0 190.35 184.83">
 <!-- figure d11-xtr-opening from figs/D11/d11-xtr-opening.py, function opening; fig:xtr-opening -->
-<metadata id="m3-figure">{"name": "d11-xtr-opening", "source": "figs/D11/d11-xtr-opening.py", "function": "opening", "labels": ["fig:xtr-opening"], "sha256": "f63b047a20f9cc77fde08f3576c7c47851ea6f9ba51eb0bd04764d8d70b16632", "alt": "A triangle with its three medians meeting at the centroid G. The midpoints of the sides are marked, and the three lines through two midpoints are drawn dashed. The dashed line through the midpoints of the two upper sides is drawn thick, and a short segment with a right angle mark joins G to it: G and this line are the closest pair of a point and a line."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-opening", "source": "figs/D11/d11-xtr-opening.py", "function": "opening", "labels": ["fig:xtr-opening"], "sha256": "1a204857e7622ceafd652312cc30de014dfd1483c5a4d316d83bb319b53eb0ab", "alt": "A triangle with its three medians meeting at the centroid G. The midpoints of the sides are marked, and the three lines through two midpoints are drawn dashed. The dashed line through the midpoints of the two upper sides is drawn thick, and a short segment with a right angle mark joins G to it: G and this line are the closest pair of a point and a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,7 +56,7 @@
 <path fill="#1f2328" d="M 51.41 79.91 C 51.41 78.82 50.52 77.93 49.43 77.93 C 48.33 77.93 47.44 78.82 47.44 79.91 C 47.44 81.01 48.33 81.9 49.43 81.9 C 50.52 81.9 51.41 81.01 51.41 79.91 Z M 51.41 79.91 "/>
 <path fill="#1f2328" d="M 96.84 105.17 C 96.84 104.07 95.95 103.18 94.86 103.18 C 93.76 103.18 92.87 104.07 92.87 105.17 C 92.87 106.27 93.76 107.15 94.86 107.15 C 95.95 107.15 96.84 106.27 96.84 105.17 Z M 96.84 105.17 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="98.095" y="113.575"/>
+<use xlink:href="#glyph-0-0" x="102.503" y="107.757"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="175.954" y="82.294"/>

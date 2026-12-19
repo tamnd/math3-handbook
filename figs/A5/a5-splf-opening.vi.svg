@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="169.25pt" viewBox="0 0 377.49 169.25">
 <!-- figure a5-splf-opening from figs/A5/a5-splf-opening.py, function opening; fig:splf-opening -->
-<metadata id="m3-figure">{"name": "a5-splf-opening", "source": "figs/A5/a5-splf-opening.py", "function": "opening", "labels": ["fig:splf-opening"], "sha256": "6b1cacf4212b42bceed326e9acc96accb82da0bee653ddaf759dbd621251d9a7", "alt": "Two panels. Left: the complex plane with three dots on a circle of radius the cube root of 2, forming an equilateral triangle: theta on the positive real axis, omega theta upper left, omega squared theta lower left. Right: Q at the bottom, the three fields Q of theta, Q of omega theta and Q of omega squared theta above it, each joined to Q by a line marked 3, and Q of theta and omega at the top, joined to each by a line marked 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-splf-opening", "source": "figs/A5/a5-splf-opening.py", "function": "opening", "labels": ["fig:splf-opening"], "sha256": "763ae6326b81a96d9bb90ab94f8568a6fdd191741746491b7e9d6f86c670c4d9", "alt": "Two panels. Left: the complex plane with three dots on a circle of radius the cube root of 2, forming an equilateral triangle: theta on the positive real axis, omega theta upper left, omega squared theta lower left. Right: Q at the bottom, the three fields Q of theta, Q of omega theta and Q of omega squared theta above it, each joined to Q by a line marked 3, and Q of theta and omega at the top, joined to each by a line marked 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,10 +117,10 @@
 </g>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 297.22 -22.39 L 298.26 -22.25 L 299.28 -21.86 L 300.14 -21.18 L 300.79 -20.32 L 301.21 -19.33 L 301.36 -18.26 L 301.36 -4.14 L 301.21 -3.06 L 300.79 -2.07 L 300.14 -1.22 L 299.28 -0.57 L 298.26 -0.14 L 297.22 0 L 243.27 0 L 242.2 -0.14 L 241.2 -0.57 L 240.32 -1.22 L 239.67 -2.07 L 239.25 -3.06 L 239.14 -4.14 L 239.14 -18.26 L 239.25 -19.33 L 239.67 -20.32 L 240.32 -21.18 L 241.2 -21.86 L 242.2 -22.25 L 243.27 -22.39 Z M 297.22 -22.39 " transform="matrix(0.996, 0, 0, -0.996, -1.479, 2.28)"/>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="220.754" y="108.743"/>
+<use xlink:href="#glyph-3-0" x="221.403" y="114.441"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-1" x="220.754" y="46.828"/>
+<use xlink:href="#glyph-3-1" x="221.403" y="41.161"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="260.01" y="108.743"/>
@@ -129,10 +129,10 @@
 <use xlink:href="#glyph-3-1" x="260.01" y="46.828"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-0" x="310.675" y="108.743"/>
+<use xlink:href="#glyph-3-0" x="310.026" y="114.441"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-3-1" x="310.675" y="46.828"/>
+<use xlink:href="#glyph-3-1" x="310.026" y="41.161"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="264.426" y="139.354"/>

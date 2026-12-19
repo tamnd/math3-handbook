@@ -18,7 +18,7 @@ Heinz Hopf công bố chứng minh định lý quay tiếp tuyến của ông n�
 
 ## Hướng phát triển
 
-Chương 8 định nghĩa độ cong trắc địa của một đường cong trên một mặt, tương tự của $\kappa_s$. Chương 9 mở rộng định lý quay tiếp tuyến cho một đa giác cong trong một mảnh mặt. Ở đó tích phân của độ cong trắc địa và các góc ngoài có tổng bằng $2\pi$ trừ tích phân của độ cong Gauss. Đây là định lý Gauss-Bonnet địa phương, và @thm:gpc-hopf-piecewise là trường hợp phẳng của nó. Chương 10 biến tổng trên cả một mặt thành đặc trưng Euler. Chỉ số quay và số vòng quấn là bậc của các ánh xạ vào một đường tròn, và tô pô tổng quát hóa chúng thành bậc của một ánh xạ giữa các đa tạp đóng.
+Chương 8 định nghĩa độ cong trắc địa của một đường cong trên một mặt, tương tự của $\kappa_s$. Chương 9 mở rộng định lý quay tiếp tuyến cho một đa giác cong trong một mảnh mặt. Ở đó tích phân của độ cong trắc địa và các góc ngoài có tổng bằng $2\pi$ trừ tích phân của độ cong Gauss. Đây là định lý Gauss-Bonnet địa phương, và @thm:gpc-hopf-piecewise là trường hợp phẳng của nó. Chương 10 biến tổng trên cả một mặt thành đặc trưng Euler. Chỉ số quay và số vòng quấn là bậc của các ánh xạ vào một đường tròn, và tôpô tổng quát hóa chúng thành bậc của một ánh xạ giữa các đa tạp đóng.
 
 ## Sách khác
 

@@ -53,6 +53,6 @@ def opening(c):
                 c.point(pt(o), r=1.3)
     c.polygon([pt(0), pt(W1), pt(W1 + W2), pt(W2)], color="accent", width=1.0)
     c.arrow(pt(0), pt(W1), label=r"\omega_1", pos="below right")
-    c.arrow(pt(0), pt(W2), label=r"\omega_2", pos="left")
+    c.arrow(pt(0), pt(W2), label=r"\omega_2", pos="above left")
     c.label(pt(0), "0", pos="below left", size="footnotesize")
     c.label(pt((W1 + W2) / 2), "P", pos="center")

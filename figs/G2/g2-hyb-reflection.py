@@ -35,9 +35,18 @@ ALT = ("Axes x1 across and x3 up, with the dashed light cone and the upper branc
        "symmetric to it about the dashed line.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("g2-hyb-reflection", size=(3.4, 2.8), alt=ALT)
 def reflection(c):
-    c.axes(-1.6, 2.4, -0.3, 2.6, xlabel="x_1", ylabel="x_3")
+    halo_axes(c, -1.6, 2.4, -0.3, 2.6, xlabel="x_1", ylabel="x_3")
     c.segment((0, 0), (2.4, 2.4), color="muted", width=0.6, dash="dashed")
     c.segment((0, 0), (-1.6, 1.6), color="muted", width=0.6, dash="dashed")
     xs = np.linspace(-1.4, 2.0, 101)
@@ -47,6 +56,6 @@ def reflection(c):
     c.arrow(Y, X, color="ink")
     c.label((X + Y) / 2 + np.array([-0.15, 0.05]), r"x - y", pos="above")
     c.point(X, r"x", pos="above left")
-    c.point(Y, r"y", pos="above left")
+    c.point(Y, r"y", pos=100)
     c.point(MID, r"m", pos="above left")
     c.label(end, "mirror", pos="above", math=False)

@@ -42,6 +42,5 @@ def closed_not_exact(c):
     c.circle((0, 0), 1.0, color="accent", width=1.2)
     c.arc((0, 0), 1.0, 40, 50, color="accent", width=1.2, arrow="->")
     c.point((0, 0), hollow=True, r=2.2)
-    c.label((math.cos(math.radians(45)), math.sin(math.radians(45))), r"\int d\theta = 2\pi", pos="above right",
-            color="accent", halo=True)
-    c.label((-R, 0), r"\text{jump}", pos="above right", size="small")
+    c.label((1.41, 0.94), r"\int d\theta = 2\pi", pos="center", color="accent")
+    c.label((-1.5, 0), r"\text{jump}", pos="above", size="small")

@@ -33,8 +33,8 @@ ALT = ("A shaded square patch of the plane x + 2y + 2z = 6, seen at a slant. Fro
 def hyperplane(c):
     c.polygon3(CORNERS, k=0.85, opacity=0.85)
     c.arrow3(P, X, color="ink", width=0.8)
-    c.label((P + X) / 2, r"\mathbf{x} - \mathbf{p}", pos="left")
-    c.point(X, r"\mathbf{x}", pos="above")
+    c.label(P + 0.4 * (X - P), r"\mathbf{x} - \mathbf{p}", pos="left")
+    c.point(X, r"\mathbf{x}", pos="left")
     s = 0.3
     e2 = A / np.linalg.norm(A)
     sq = [P + s * E1, P + s * E1 + s * e2, P + s * e2]

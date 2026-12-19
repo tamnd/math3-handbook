@@ -40,10 +40,19 @@ ALT = ("Two panels. On the left, the unit circle with two dots inside it and one
        "along the positive real axis. Dots mark the two points where the curve crosses the ray, both upward.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-argp-count", size=(FULL, 2.3), panels=2, share=False, ratios=(1, 1.4), alt=ALT)
 def count(a, b):
     a.view(-1.35, 2.15, -1.3, 1.35)
-    a.axes(-1.25, 2.0, -1.2, 1.2, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.1)
+    halo_axes(a, -1.25, 2.0, -1.2, 1.2, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.1)
     a.circle((0, 0), 1, color="accent", width=1.0)
     for z in ZEROS:
         a.point((z.real, z.imag), color="ink", r=1.8)
@@ -57,7 +66,7 @@ def count(a, b):
     b.curve(list(zip(xs, ys)), color="accent", width=0.9)
     b.arrow((0, 0), (max(xs) + 0.4, 0), color="ink", width=0.6)
     b.point((0, 0), color="ink", r=1.5)
-    b.label((0, 0), "0", pos="below left", size="scriptsize")
+    b.label((0, 0), "0", pos="above", size="scriptsize")
     for x in UP:
         b.point((x, 0), color="ink", r=1.6)
         b.label((x, 0), "+", pos="above right", size="scriptsize", gap=1.4)

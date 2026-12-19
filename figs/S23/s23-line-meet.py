@@ -59,7 +59,7 @@ def tikz() -> str:
         out.append(rf"\fill[ink] {f(add(A, D, k), S)} circle (1.6pt) node[below right, lbl, font=\small] {{$t = {k}$}};")
         out.append(rf"\fill[ink] {f(add(B, E, k), S)} circle (1.6pt) node[above right, lbl, font=\small] {{$s = {k}$}};")
     out.append(rf"\fill[accent] {f(P, S)} circle (2.4pt);")
-    out.append(rf"\node[accent, right=3pt, font=\small] at {f(P, S)} {{$(5, 3)$}};")
+    out.append(rf"\node[accent, left=6pt, yshift=2pt, font=\small] at {f(P, S)} {{$(5, 3)$}};")
     out.append(rf"\node[font=\small] at {f((7.9, 4.2), S)} {{$\ell_1$}};")
     out.append(rf"\node[font=\small] at {f((3.2, 4.6), S)} {{$\ell_2$}};")
     return "\n".join(out)

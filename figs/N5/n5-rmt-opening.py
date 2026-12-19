@@ -69,7 +69,7 @@ def opening(a, b):
     for c in RAYS:
         a.curve(pts(c), color="muted", width=0.4)
     a.point((A, 0), color="ink", r=1.5)
-    a.label((A, 0), "1/2", pos="below right", size="scriptsize")
+    a.label((A, 0), "1/2", pos="below right", size="scriptsize", halo=True)
     a.caption = "The slit disc $U$ and the preimage of the grid"
     for r in RADII:
         b.circle((0, 0), r, color="accent", width=0.6)

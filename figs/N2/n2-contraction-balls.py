@@ -41,11 +41,14 @@ ALT = ("Five circles, each inside the one before, shrinking around a point near 
 @figure("n2-contraction-balls", size=(3.0, 3.0), alt=ALT)
 def contraction_balls(a):
     a.view(-1.8, 1.8, -1.8, 1.8)
-    a.axes(-1.8, 1.8, -1.8, 1.8, xticks=(-1, 1), yticks=(-1, 1))
+    a.axes(-1.8, 1.8, -1.8, 1.8, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", ""))
     for k in range(5):
         a.circle(xs[k], r[k], color="accent" if k % 2 == 0 else "ink", width=0.6)
     a.polyline(xs[:8], color="ink", width=0.6)
     a.points(xs[:5], r=1.3)
-    a.point(xs[0], r"\mathbf{x}_0", pos="below right")
+    a.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=2.6)
+    a.label((1, 0), "1", pos="below", size="footnotesize", gap=2.6, halo=True)
+    a.point(xs[0])
+    a.label(xs[0], r"\mathbf{x}_0", pos="below right", halo=True)
     a.point(xs[1], r"\mathbf{x}_1", pos="above left")
     a.point(P, r"\mathbf{p}", pos="right", color="accent")

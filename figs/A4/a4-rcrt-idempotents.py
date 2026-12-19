@@ -42,5 +42,6 @@ def idempotents(c):
         ends = e in (0, 1)
         c.point(at(t), color="accent" if ends else "ink", r=2.2)
         side = "left" if t[0] == 0 else "right"
-        c.label(at(t), rf"{e}", pos="above " + side, size="footnotesize")
-        c.label(at(t), "".join(map(str, t)), pos="below " + side, size="scriptsize", color="muted")
+        top, low = ("above left", "below right") if t[0] != t[1] else ("above " + side, "below " + side)
+        c.label(at(t), rf"{e}", pos=top, size="footnotesize")
+        c.label(at(t), "".join(map(str, t)), pos=low, size="scriptsize", color="muted")

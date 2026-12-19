@@ -156,7 +156,7 @@ def tikz() -> str:
     out += [seg(pt(z), pt(a), "constr, draw=ink"), seg(pt(z), pt(b), "constr, draw=ink")]
     out += [dot(pt(a)), lab(pt(a), "$2$", "below right"), dot(pt(b)), lab(pt(b), "$2i$", "above left")]
     out += [dot(pt(z), "accent"), lab(pt(z), "$z$", "above left", "accent"), lab((3.5, 3.5), "$y = x$", "right", "accent")]
-    out.append(lab(O, "$0$", "below left", "muted"))
+    out.append(lab(O, "$0$", "below right", "muted"))
     out.append(panelcap(1.0, -1.75, r"(a) $|z - 2| = |z - 2i|$"))
     dx = 9.5
     c, r = -1 + 0j, 2

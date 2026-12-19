@@ -1,0 +1,9 @@
+key: freyd1964
+type: book
+authors: [Peter Freyd]
+title: "Abelian Categories: An Introduction to the Theory of Functors"
+publisher: Harper and Row
+year: 1964
+url: http://www.tac.mta.ca/tac/reprints/articles/3/tr3abs.html
+open: true
+note: The first book on abelian categories. It proves the general adjoint functor theorem. Reprinted in Reprints in Theory and Applications of Categories 3 (2003).

@@ -13,7 +13,10 @@ assert r(-4) < 0 and r(-2) > 0 and r(0) < 0 and r(2) > 0 and r(-3) == 0
 
 @figure("s17-sgn-rational", size=(WIDE, 2.8), aspect="auto", alt="The graph of x plus 3 over x minus 1 times x plus 1, in three pieces separated by dashed vertical lines at minus 1 and 1. It crosses the x-axis at minus 3. Thick segments on the x-axis mark the solution: from minus 3 up to minus 1, and to the right of 1.")
 def rational(c):
-    c.axes(-5.3, 4.3, -5, 5, xticks=[-5, -4, -3, -2, -1, 1, 2, 3, 4], yticks=[-4, -2, 2, 4], grid=True)
+    c.axes(-5.3, 4.3, -5, 5, xticks=[-5, -4, -3, -2, -1, 1, 2, 3, 4], yticks=[-4, -2, 2, 4],
+           xticklabels=["-5", "-4", "-3", "-2", "", "", "2", "3", "4"], grid=True)
+    c.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     for x0, x1 in ((-5.2, -1.02), (-0.98, 0.98), (1.02, 4.2)):
         c.function(r, x0, x1, color="series1", ymax=5, n=400)
     for v in (-1, 1):

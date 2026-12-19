@@ -41,15 +41,16 @@ def pair(c, M, x, name, pos=("left", "right"), join=True):
 def gallery(a, b, d, e):
     for c in (a, b, d, e):
         frame(c)
-    for c, M, name in ((a, P, "P"), (b, R, "R")):
+    for c, M, name, mx in ((a, P, "P", "right"), (b, R, "R", "below right")):
         c.line((0, 0), U, color="accent", width=style.CTRL)
         c.label(-1.45 * unit(U), "L", pos="above left", color="accent")
         c.arrow((0, 0), 1.1 * unit(U), color="accent", width=style.CURVE)
         c.arrow((0, 0), 0.9 * unit(N), color="accent", width=style.CURVE)
-        pair(c, M, X[name], name, pos=("left", "below right"))
+        pair(c, M, X[name], name, pos=("above", mx))
+        c.items[-2]["halo"] = name == "P"  # Px sits on L: clear the line behind it
     d.line((0, 0), (1, 0), color="accent", width=style.CTRL)
     d.arrow((0, 0), (1.1, 0), color="accent", width=style.CURVE)
-    pair(d, S, X["S"], "S")
+    pair(d, S, X["S"], "S", pos=("above", "right"))
     e.circle((0, 0), 1.0, color="light", width=style.GRID)
     pair(e, Q, X["Q"], "Q", pos=("below right", "left"), join=False)
     a.caption = r"projection, $1$ and $0$"

@@ -39,7 +39,7 @@ def fibonacci(a, b):
     for k, u in enumerate(U[:8]):
         a.point(tuple(u), color="ink", r=1.5)
         if k in (2, 4, 6, 7):
-            a.label(tuple(u), rf"\mathbf{{u}}_{k}", pos="below right", size="footnotesize")
+            a.label(tuple(u), rf"\mathbf{{u}}_{k}", pos="right" if k == 2 else "below right", size="footnotesize")
     b.axes(0, 12.6, 0.9, 2.1, xlabel="k", ylabel="", xticks=[1, 4, 8, 12], yticks=[1, 1.5, 2], origin=(0, 0.9),
            zero="")
     b.segment((0, PHI), (12.6, PHI), color="accent", width=style.CTRL, dash="dashed")

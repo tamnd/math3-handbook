@@ -36,7 +36,7 @@ ALT = ("A view in space of the x, y and z axes and a surface above the square fr
 
 @figure("n2-surface-continuous", size=(3.6, 2.6), view=(-60, 28), alt=ALT)
 def surface(c):
-    c.axes3((1.5, 1.5, 1.4))
+    c.axes3((1.5, 2.4, 1.4))
     for g in GRID:
         c.path([(g, y, f(g, y)) for y in S], color="muted", width=0.5)
         c.path([(x, g, f(x, g)) for x in S], color="muted", width=0.5)
@@ -44,5 +44,5 @@ def surface(c):
     c.path([(x, y, 0) for x, y in RING], color="accent", width=1.0, fill=None)
     c.path([(x, y, f(x, y)) for x, y in RING], color="accent", width=1.2)
     c.segment((A[0], A[1], 0), (A[0], A[1], FA), color="ink", width=0.5, dash="dashed")
-    c.point((A[0], A[1], 0), r"\mathbf{a}", pos="below")
+    c.point((A[0], A[1], 0), r"\mathbf{a}", pos="left")
     c.point((A[0], A[1], FA), color="accent")

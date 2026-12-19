@@ -104,7 +104,7 @@ def tikz() -> str:
         a, b = pts[k], pts[(k + 1) % 4]
         assert close((a.conjugate() * b).real, 0) and close(abs(a), abs(b))
     names = [r"$z$", r"$iz$", r"$i^2 z$", r"$i^3 z$"]
-    poss = ["right", "above", "left", "below"]
+    poss = ["right", "above left", "below left", "below right"]
     out = [STYLE] + axes(-3.8, 3.8, -3.7, 3.7)
     out.append(circle(0, abs(z), opt="constr, dashed"))
     for k, (p, nm, ps) in enumerate(zip(pts, names, poss)):
@@ -112,5 +112,5 @@ def tikz() -> str:
                 lab(p, nm, ps, "accent" if k else "ink")]
         t0 = cmath.phase(p)
         out.append(arc(0, 1.2, t0 + 0.12, t0 + math.pi / 2 - 0.12, col="accent"))
-    out.append(at(polar(1.6, cmath.phase(z) + math.pi / 4), r"$\tfrac{\pi}{2}$", "accent"))
+    out.append(at(polar(1.75, cmath.phase(z) + math.pi / 4), r"$\tfrac{\pi}{2}$", "accent"))
     return "\n".join(out)

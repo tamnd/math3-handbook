@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:dig-basics
 1. Đỉnh 1 phải đứng đầu và đỉnh 4 đứng cuối, nên các thứ tự là $1, 2, 3, 4$ và $1, 3, 2, 4$.
 2. Vế trái của @eq:dig-degree-sum bằng 0 với mọi tập $X$, nên $a^{+}(X) = a^{-}(X)$.
-3. Bắt đầu tại một đỉnh bất kỳ và đi theo các cung rời khỏi nó lâu nhất có thể. Không đỉnh nào lặp lại, vì đồ thị không có chu trình có hướng, nên hành trình dừng sau nhiều nhất $n$ bước, tại một đích. Đỉnh cuối cùng của một thứ tự tô pô cũng là một đích.
+3. Bắt đầu tại một đỉnh bất kỳ và đi theo các cung rời khỏi nó lâu nhất có thể. Không đỉnh nào lặp lại, vì đồ thị không có chu trình có hướng, nên hành trình dừng sau nhiều nhất $n$ bước, tại một đích. Đỉnh cuối cùng của một thứ tự tôpô cũng là một đích.
 :::
 
 ::: answer chk:dig-strong
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:dig-topological-count
-Nếu $D$ có một đường đi Hamilton $v_1 \to \dots \to v_n$, mọi thứ tự tô pô đặt $v_i$ trước $v_{i+1}$, nên nó là $v_1, \dots, v_n$. Ngược lại, cho $v_1, \dots, v_n$ là thứ tự tô pô duy nhất. Nếu $v_i v_{i+1}$ không phải là một cung với một $i$ nào đó, đổi chỗ $v_i$ và $v_{i+1}$. Không có cung nào đi từ $v_{i+1}$ tới $v_i$, nên danh sách mới lại là một thứ tự tô pô, điều này sai. Vậy mọi cung $v_i v_{i+1}$ đều có, và chúng tạo thành một đường đi Hamilton.
+Nếu $D$ có một đường đi Hamilton $v_1 \to \dots \to v_n$, mọi thứ tự tôpô đặt $v_i$ trước $v_{i+1}$, nên nó là $v_1, \dots, v_n$. Ngược lại, cho $v_1, \dots, v_n$ là thứ tự tôpô duy nhất. Nếu $v_i v_{i+1}$ không phải là một cung với một $i$ nào đó, đổi chỗ $v_i$ và $v_{i+1}$. Không có cung nào đi từ $v_{i+1}$ tới $v_i$, nên danh sách mới lại là một thứ tự tôpô, điều này sai. Vậy mọi cung $v_i v_{i+1}$ đều có, và chúng tạo thành một đường đi Hamilton.
 :::
 
 ::: solution exr:dig-strong-components
@@ -73,7 +73,7 @@ Các giải đấu bắc cầu cho $(0, 1, 2, 3)$, mỗi giải đấu ứng v�
 :::
 
 ::: solution exr:dig-unique-path
-Theo @prop:dig-transitive, giải đấu đến từ một thứ tự $v_1, \dots, v_n$, với $v_i \to v_j$ khi $i < j$. Mọi cung đi về phía trước theo thứ tự này, nên một đường đi có hướng thăm các đỉnh của nó theo thứ tự tăng. Khi đó một đường đi qua mọi đỉnh là $v_1 \to v_2 \to \dots \to v_n$, và đây là một đường đi. Vậy có đúng một đường như vậy. @exr:dig-topological-count cho cùng kết quả, vì một đường đi Hamilton của một đồ thị không chu trình là một thứ tự tô pô.
+Theo @prop:dig-transitive, giải đấu đến từ một thứ tự $v_1, \dots, v_n$, với $v_i \to v_j$ khi $i < j$. Mọi cung đi về phía trước theo thứ tự này, nên một đường đi có hướng thăm các đỉnh của nó theo thứ tự tăng. Khi đó một đường đi qua mọi đỉnh là $v_1 \to v_2 \to \dots \to v_n$, và đây là một đường đi. Vậy có đúng một đường như vậy. @exr:dig-topological-count cho cùng kết quả, vì một đường đi Hamilton của một đồ thị không chu trình là một thứ tự tôpô.
 :::
 
 ::: solution exr:dig-de-bruijn-3-2

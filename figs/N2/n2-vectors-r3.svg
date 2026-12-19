@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.8pt" height="174.35pt" viewBox="0 0 206.8 174.35">
 <!-- figure n2-vectors-r3 from figs/N2/n2-vectors-r3.py, function vectors; fig:rn-vectors-r3 -->
-<metadata id="m3-figure">{"name": "n2-vectors-r3", "source": "figs/N2/n2-vectors-r3.py", "function": "vectors", "labels": ["fig:rn-vectors-r3"], "sha256": "b4d48ecc3a2f9203b6e26a6faa112193ef8a6cf58c4e19d8a4bc1d3f3364d586", "alt": "Three axes x, y, z in space. From the origin O a dashed path goes 2 units along x, 3 units parallel to y and 2 units up, to the point p = (2, 3, 2), the corner of a box. An arrow goes from p to the point q = (1, 1, 3) and is labelled q - p."}</metadata>
+<metadata id="m3-figure">{"name": "n2-vectors-r3", "source": "figs/N2/n2-vectors-r3.py", "function": "vectors", "labels": ["fig:rn-vectors-r3"], "sha256": "473fdf517f934a806be2c6c873ac4d466789ca7368cbf6e6373789f5d6b1d26d", "alt": "Three axes x, y, z in space. From the origin O a dashed path goes 2 units along x, 3 units parallel to y and 2 units up, to the point p = (2, 3, 2), the corner of a box. An arrow goes from p to the point q = (1, 1, 3) and is labelled q - p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,6 +129,6 @@
 <use xlink:href="#glyph-1-1" x="121.425" y="66.18"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="65.711" y="136.859"/>
+<use xlink:href="#glyph-0-6" x="65.711" y="124.438"/>
 </g>
 </svg>

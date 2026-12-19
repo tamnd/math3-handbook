@@ -8,7 +8,7 @@ reviewed_by: ""
 
 D1 đã vẽ đồ thị với các cạnh là các cung gấp khúc (@def:plane-graph), và một hình vẽ chia phần còn lại của mặt phẳng thành các mặt (@def:face). Một đồ thị phẳng đã vẽ là một đồ thị cùng với một hình vẽ như vậy. Mục này thêm đồ thị đối ngẫu của một đồ thị phẳng đã vẽ và các tam giác phân phẳng.
 
-## Các sự kiện từ tô pô của mặt phẳng
+## Các sự kiện từ tôpô của mặt phẳng
 
 Các chứng minh của chương này dùng định lý đường cong Jordan (@thm:col-jordan) và ba sự kiện nữa về hình vẽ. Ta phát biểu chúng mà không chứng minh, vì các chứng minh dài; xem [@diestel2017, Chapter 4].
 

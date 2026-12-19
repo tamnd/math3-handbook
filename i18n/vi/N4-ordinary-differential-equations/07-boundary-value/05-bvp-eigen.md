@@ -1,5 +1,5 @@
 ---
-title: "Bài toán giá trị riêng y'' + λy = 0"
+title: "Bài toán trị riêng y'' + λy = 0"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
 source_hash: "2a5cb1a1"
 translator: agent
@@ -10,8 +10,8 @@ Một sợi dây độ dài $L$ với hai đầu cố định dao động theo c
 
 ## Trị riêng và hàm riêng
 
-::: definition def:bvp-eigenvalue (Bài toán giá trị riêng)
-Cho $L y = y'' + p y' + q y$ với các điều kiện thuần nhất $B_1 y = B_2 y = 0$ trên $[a, b]$. **Bài toán giá trị riêng** hỏi về các số $\lambda$ sao cho
+::: definition def:bvp-eigenvalue (Bài toán trị riêng)
+Cho $L y = y'' + p y' + q y$ với các điều kiện thuần nhất $B_1 y = B_2 y = 0$ trên $[a, b]$. **Bài toán trị riêng** hỏi về các số $\lambda$ sao cho
 $$ L y + \lambda y = 0 , \qquad B_1 y = B_2 y = 0 $$ {#eq:bvp-eigen-problem}
 có một nghiệm $y \ne 0$. Một số $\lambda$ như vậy là một trị riêng của bài toán, và một hàm $y$ như vậy là một hàm riêng ứng với $\lambda$.
 :::

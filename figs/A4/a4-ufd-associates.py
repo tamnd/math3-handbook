@@ -41,7 +41,7 @@ def associates(c):
     pts = [(w.real, w.imag) for w in ASSOC]
     c.polygon(pts, color="accent", width=style.CTRL, dash="dashed")
     names = [r"3 + 2i", r"-2 + 3i", r"-3 - 2i", r"2 - 3i"]
-    poss = ["right", "above", "left", "below"]
+    poss = [60, "above", 240, "below"]
     for p, name, pos in zip(pts, names, poss):
         c.point(p, r=2.2, color="accent")
         c.label(p, name, pos=pos, size="footnotesize", halo=True)

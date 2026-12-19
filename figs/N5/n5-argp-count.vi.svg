@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.58pt" height="162.65pt" viewBox="0 0 349.58 162.65">
 <!-- figure n5-argp-count from figs/N5/n5-argp-count.py, function count; fig:argp-count -->
-<metadata id="m3-figure">{"name": "n5-argp-count", "source": "figs/N5/n5-argp-count.py", "function": "count", "labels": ["fig:argp-count"], "sha256": "dd5bd251673c15a042357af3583c49ec5e16b67021677a6e1ceecfdb7328450a", "alt": "Two panels. On the left, the unit circle with two dots inside it and one dot outside on the positive real axis. On the right, a closed curve that winds twice around the origin, a small loop and a large one, and a ray along the positive real axis. Dots mark the two points where the curve crosses the ray, both upward."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-count", "source": "figs/N5/n5-argp-count.py", "function": "count", "labels": ["fig:argp-count"], "sha256": "17b2ba4e2b437f0db10b181f24c1dec9ebc814d31093d4af942c4d9857ced9c8", "alt": "Two panels. On the left, the unit circle with two dots inside it and one dot outside on the positive real axis. On the right, a closed curve that winds twice around the origin, a small loop and a large one, and a ray along the positive real axis. Dots mark the two points where the curve crosses the ray, both upward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,12 +172,15 @@
 <path fill="#1f2328" d="M 80.66 73.3 C 80.66 72.3 79.86 71.5 78.87 71.5 C 77.88 71.5 77.07 72.3 77.07 73.3 C 77.07 74.29 77.88 75.09 78.87 75.09 C 79.86 75.09 80.66 74.29 80.66 73.3 Z M 80.66 73.3 "/>
 <path fill="#1f2328" d="M 60.09 89.76 C 60.09 88.77 59.29 87.97 58.3 87.97 C 57.31 87.97 56.51 88.77 56.51 89.76 C 56.51 90.75 57.31 91.55 58.3 91.55 C 59.29 91.55 60.09 90.75 60.09 89.76 Z M 60.09 89.76 "/>
 <path fill="#1f2328" d="M 134.17 73.3 C 134.17 72.3 133.37 71.5 132.38 71.5 C 131.39 71.5 130.59 72.3 130.59 73.3 C 130.59 74.29 131.39 75.09 132.38 75.09 C 133.37 75.09 134.17 74.29 134.17 73.3 Z M 134.17 73.3 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 142.14 74.88 L 136.3 74.88 C 135.75 74.88 135.31 75.32 135.31 75.88 L 135.31 80.89 C 135.31 81.43 135.75 81.88 136.3 81.88 L 142.14 81.88 C 142.68 81.88 143.13 81.43 143.13 80.89 L 143.13 75.88 C 143.13 75.32 142.68 74.88 142.14 74.88 Z M 142.14 74.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="136.799" y="80.299"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 55.7 21.39 L 49.87 21.39 C 49.32 21.39 48.88 21.84 48.88 22.39 L 48.88 29.4 C 48.88 29.95 49.32 30.39 49.87 30.39 L 55.7 30.39 C 56.24 30.39 56.69 29.95 56.69 29.4 L 56.69 22.39 C 56.69 21.84 56.24 21.39 55.7 21.39 Z M 55.7 21.39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="50.366" y="26.81"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 55.27 75.3 L 50.58 75.3 C 50.03 75.3 49.58 75.75 49.58 76.3 L 49.58 82.22 C 49.58 82.77 50.03 83.22 50.58 83.22 L 55.27 83.22 C 55.82 83.22 56.27 82.77 56.27 82.22 L 56.27 76.3 C 56.27 75.75 55.82 75.3 55.27 75.3 Z M 55.27 75.3 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="51.075" y="81.647"/>
 </g>
@@ -262,7 +265,7 @@
 <path fill="#1f2328" d="M 334.72 91.65 C 334.72 90.77 334.01 90.06 333.13 90.06 C 332.25 90.06 331.54 90.77 331.54 91.65 C 331.54 92.53 332.25 93.24 333.13 93.24 C 334.01 93.24 334.72 92.53 334.72 91.65 Z M 334.72 91.65 "/>
 <path fill="#1f2328" d="M 302.33 91.65 C 302.33 90.77 301.62 90.06 300.74 90.06 C 299.86 90.06 299.15 90.77 299.15 91.65 C 299.15 92.53 299.86 93.24 300.74 93.24 C 301.62 93.24 302.33 92.53 302.33 91.65 Z M 302.33 91.65 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="270.272" y="99.143"/>
+<use xlink:href="#glyph-2-7" x="275.108" y="87.715"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="335.808" y="88.854"/>

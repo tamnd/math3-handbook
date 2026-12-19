@@ -18,7 +18,7 @@ Adler và Weiss tìm ra các phân hoạch Markov của các ánh xạ con mèo 
 
 ## Đi tiếp đến đâu
 
-Chương 9 tìm thấy phép dịch hai phía bên trong ánh xạ móng ngựa của Smale và ánh xạ Hénon, bằng một phép mã hóa thuộc loại dùng trong @sec:symb-logistic theo hai hướng. Chương 10 định nghĩa hỗn loạn bằng các tính chất của phép dịch đã chứng minh trong @thm:symb-shift, và gọi $\log \lambda$ của @thm:symb-growth là entropy tô pô. Các dãy nhào trộn của Chương 7 là các hành trình của điểm tới hạn của ánh xạ logistic, với $\mu \le 4$, khi không điểm nào thoát ra.
+Chương 9 tìm thấy phép dịch hai phía bên trong ánh xạ móng ngựa của Smale và ánh xạ Hénon, bằng một phép mã hóa thuộc loại dùng trong @sec:symb-logistic theo hai hướng. Chương 10 định nghĩa hỗn loạn bằng các tính chất của phép dịch đã chứng minh trong @thm:symb-shift, và gọi $\log \lambda$ của @thm:symb-growth là entropy tôpô. Các dãy nhào trộn của Chương 7 là các hành trình của điểm tới hạn của ánh xạ logistic, với $\mu \le 4$, khi không điểm nào thoát ra.
 
 ## Sách khác
 

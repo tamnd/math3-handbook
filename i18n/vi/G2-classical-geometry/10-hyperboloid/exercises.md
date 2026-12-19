@@ -47,7 +47,7 @@ Giải tam giác có các cạnh $1$, $1.5$ và $2$. Tìm độ hụt của nó,
 :::
 
 ::: exercise exr:hyb-classification-proof {level=3}
-Chứng minh phần 2 và 3 của @thm:hyb-classification. Với một phép tịnh tiến, hãy chứng minh rằng $A$ biến mỗi đầu mút trong hai đầu mút của trục của nó thành một bội của chính đầu mút đó. Với một $A$ parabolic, trước hết hãy chứng minh rằng cả ba giá trị riêng đều bằng $1$.
+Chứng minh phần 2 và 3 của @thm:hyb-classification. Với một phép tịnh tiến, hãy chứng minh rằng $A$ biến mỗi đầu mút trong hai đầu mút của trục của nó thành một bội của chính đầu mút đó. Với một $A$ parabolic, trước hết hãy chứng minh rằng cả ba trị riêng đều bằng $1$.
 :::
 
 ::: exercise exr:hyb-ultraparallel-distance {level=3}

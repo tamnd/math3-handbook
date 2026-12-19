@@ -18,7 +18,7 @@ R. C. Lyndon đưa ra các từ nay mang tên ông năm 1954, dưới tên gọi
 
 ## Đi tiếp từ đây
 
-Chương 10 đếm mọi vòng cổ, chứ không chỉ các vòng cổ nguyên thủy, bằng các phép quay của một vòng cổ và bổ đề Burnside. D13 bắt đầu từ các tập sắp thứ tự và các hàm Möbius của chương này, và trình bày các định lý Sperner và Dilworth, định lý phần bù của Crapo và tô pô của các xích của một tập sắp thứ tự. T1 xem hàm Möbius của lý thuyết số như một hàm nhân tính, và A5 dựng các trường $\mathbb{F}_q$ là nơi các đa thức bất khả quy của @cor:mob-irreducible-count sống.
+Chương 10 đếm mọi vòng cổ, chứ không chỉ các vòng cổ nguyên thủy, bằng các phép quay của một vòng cổ và bổ đề Burnside. D13 bắt đầu từ các tập sắp thứ tự và các hàm Möbius của chương này, và trình bày các định lý Sperner và Dilworth, định lý phần bù của Crapo và tôpô của các xích của một tập sắp thứ tự. T1 xem hàm Möbius của lý thuyết số như một hàm nhân tính, và A5 dựng các trường $\mathbb{F}_q$ là nơi các đa thức bất khả quy của @cor:mob-irreducible-count sống.
 
 ## Sách khác
 

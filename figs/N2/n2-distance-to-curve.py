@@ -54,5 +54,5 @@ def distance(c):
         c.point(q, color="accent")
     c.point(P, r"\mathbf{p}", pos="above")
     c.point((0, 0), color="ink", hollow=True)
-    c.label(Q1, r"(\sqrt{3/2}, \tfrac32)", pos="right", size="small")
+    c.label(Q1, r"(\sqrt{3/2}, \tfrac32)", pos="right", size="small", halo=True, gap=4.5)
     c.label((1.85, 1.85 ** 2), "y = x^2", pos="right", size="small")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.25pt" height="169.27pt" viewBox="0 0 204.25 169.27">
 <!-- figure n5-ell-opening from figs/N5/n5-ell-opening.py, function opening; fig:ell-opening -->
-<metadata id="m3-figure">{"name": "n5-ell-opening", "source": "figs/N5/n5-ell-opening.py", "function": "opening", "labels": ["fig:ell-opening"], "sha256": "d67523aefcf29b1c6acf5a690bf6e1ab51817e947ba9884020409617b3aa1cdb", "alt": "A grid of dots, the points m w1 + k w2 of a lattice, with slanted parallelograms between them. The parallelogram with corners 0, w1, w1 + w2 and w2 is shaded and labelled P; the arrows from 0 to w1 and to w2 are drawn."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ell-opening", "source": "figs/N5/n5-ell-opening.py", "function": "opening", "labels": ["fig:ell-opening"], "sha256": "28f2f920ed8c03530f441fcd87092d3dcaa75d5c36bcd4a49df8681a54601938", "alt": "A grid of dots, the points m w1 + k w2 of a lattice, with slanted parallelograms between them. The parallelogram with corners 0, w1, w1 + w2 and w2 is shaded and labelled P; the arrows from 0 to w1 and to w2 are drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -93,10 +93,10 @@
 <use xlink:href="#glyph-1-0" x="158.448" y="97.325"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="102.792" y="41.086"/>
+<use xlink:href="#glyph-0-0" x="103.441" y="34.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="108.024" y="42.961"/>
+<use xlink:href="#glyph-1-1" x="108.673" y="36.806"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="89.477" y="96.344"/>

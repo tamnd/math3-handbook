@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="147.67pt" viewBox="0 0 183.7 147.67">
 <!-- figure n5-laur-partial-fractions from figs/N5/n5-laur-partial-fractions.py, function partial_fractions; fig:laur-partial-fractions -->
-<metadata id="m3-figure">{"name": "n5-laur-partial-fractions", "source": "figs/N5/n5-laur-partial-fractions.py", "function": "partial_fractions", "labels": ["fig:laur-partial-fractions"], "sha256": "c27c58e95a7f614b3b9432f9380e10f9442ab2e0cb09d89a6decebb8ea453441", "alt": "A graph from x = -3 to 3 with vertical asymptotes at -1 and 1. The solid curve goes to minus infinity at -1 from the left and plus infinity from the right, and to plus infinity on both sides of 1. A dashed hyperbola follows it near -1 and a dotted curve follows it near 1."}</metadata>
+<metadata id="m3-figure">{"name": "n5-laur-partial-fractions", "source": "figs/N5/n5-laur-partial-fractions.py", "function": "partial_fractions", "labels": ["fig:laur-partial-fractions"], "sha256": "8c5c6724b61cac18116ebe4de7e8015c4b9e862fcce17bcb2347e8fd70c6711b", "alt": "A graph from x = -3 to 3 with vertical asymptotes at -1 and 1. The solid curve goes to minus infinity at -1 from the left and plus infinity from the right, and to plus infinity on both sides of 1. A dashed hyperbola follows it near -1 and a dotted curve follows it near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,30 +79,38 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 143.49 -73.79 L 143.49 -70.78 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 89.49 -112.42 L 92.47 -112.42 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 89.49 -32.12 L 92.47 -32.12 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.55)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 171.62 76.29 L 165.79 76.29 C 165.24 76.29 164.8 76.73 164.8 77.28 L 164.8 82.29 C 164.8 82.84 165.24 83.29 165.79 83.29 L 171.62 83.29 C 172.18 83.29 172.62 82.84 172.62 82.29 L 172.62 77.28 C 172.62 76.73 172.18 76.29 171.62 76.29 Z M 171.62 76.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="166.29" y="81.705"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 41.61 77.45 L 31.77 77.45 C 31.22 77.45 30.77 77.89 30.77 78.44 L 30.77 84.3 C 30.77 84.85 31.22 85.3 31.77 85.3 L 41.61 85.3 C 42.16 85.3 42.61 84.85 42.61 84.3 L 42.61 78.44 C 42.61 77.89 42.16 77.45 41.61 77.45 Z M 41.61 77.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="32.265" y="83.788"/>
 <use xlink:href="#glyph-1-1" x="37.418" y="83.788"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 67.8 77.45 L 57.96 77.45 C 57.41 77.45 56.96 77.89 56.96 78.44 L 56.96 84.29 C 56.96 84.84 57.41 85.28 57.96 85.28 L 67.8 85.28 C 68.35 85.28 68.8 84.84 68.8 84.29 L 68.8 78.44 C 68.8 77.89 68.35 77.45 67.8 77.45 Z M 67.8 77.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="58.456" y="83.772"/>
 <use xlink:href="#glyph-1-2" x="63.609" y="83.772"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.64 77.45 L 112.95 77.45 C 112.39 77.45 111.95 77.89 111.95 78.44 L 111.95 84.29 C 111.95 84.84 112.39 85.28 112.95 85.28 L 117.64 85.28 C 118.19 85.28 118.63 84.84 118.63 84.29 L 118.63 78.44 C 118.63 77.89 118.19 77.45 117.64 77.45 Z M 117.64 77.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="113.442" y="83.772"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 143.83 77.45 L 139.14 77.45 C 138.59 77.45 138.14 77.89 138.14 78.44 L 138.14 84.3 C 138.14 84.85 138.59 85.3 139.14 85.3 L 143.83 85.3 C 144.38 85.3 144.82 84.85 144.82 84.3 L 144.82 78.44 C 144.82 77.89 144.38 77.45 143.83 77.45 Z M 143.83 77.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="139.632" y="83.788"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 85.3 110.8 L 75.46 110.8 C 74.91 110.8 74.46 111.24 74.46 111.79 L 74.46 117.65 C 74.46 118.2 74.91 118.65 75.46 118.65 L 85.3 118.65 C 85.86 118.65 86.3 118.2 86.3 117.65 L 86.3 111.79 C 86.3 111.24 85.86 110.8 85.3 110.8 Z M 85.3 110.8 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.957" y="117.141"/>
 <use xlink:href="#glyph-1-1" x="81.11" y="117.141"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 85.3 30.67 L 80.61 30.67 C 80.06 30.67 79.62 31.12 79.62 31.66 L 79.62 37.53 C 79.62 38.07 80.06 38.52 80.61 38.52 L 85.3 38.52 C 85.86 38.52 86.3 38.07 86.3 37.53 L 86.3 31.66 C 86.3 31.12 85.86 30.67 85.3 30.67 Z M 85.3 30.67 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="81.11" y="37.013"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.07 76.68 L 81.38 76.68 C 80.83 76.68 80.38 77.13 80.38 77.68 L 80.38 83.6 C 80.38 84.15 80.83 84.59 81.38 84.59 L 86.07 84.59 C 86.62 84.59 87.06 84.15 87.06 83.6 L 87.06 77.68 C 87.06 77.13 86.62 76.68 86.07 76.68 Z M 86.07 76.68 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="81.874" y="83.025"/>
 </g>

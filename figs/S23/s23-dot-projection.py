@@ -131,7 +131,7 @@ def tikz() -> str:
     dx = 2 * SHIFT
     out += [vec(O, p, "accent", dx), vec(p, U, "accent", dx),
             side(O, p, r"$\mathbf{p}$", s=-1, d=0.3, col="accent", dx=dx),
-            side(p, U, r"$\mathbf{u} - \mathbf{p}$", s=-1, d=0.3, col="accent", dx=dx, f=0.6)]
+            side(p, U, r"$\mathbf{u} - \mathbf{p}$", s=-1, d=0.85, col="accent", dx=dx, f=0.5)]
     out += [panelcap(2.2, -0.9, r"(a) $\mathbf{u}$ and $\mathbf{v}$"),
             panelcap(2.2 + SHIFT, -0.9, r"(b) drop the perpendicular"),
             panelcap(2.2 + 2 * SHIFT, -0.9, r"(c) $\mathbf{p} = \operatorname{proj}_{\mathbf{v}} \mathbf{u}$")]

@@ -27,7 +27,7 @@ Trừ đi $\det X(t)$, chia cho $h$ và cho $h \to 0$. Đây là công thức th
 
 Đặc biệt $\det X(t)$ hoặc không bao giờ bằng $0$ hoặc luôn bằng $0$. Một ma trận nghiệm khả nghịch tại một thời điểm thì khả nghịch tại mọi thời điểm. Với một ma trận hằng $A$ và $X(t) = e^{tA}$ bổ đề cho
 $$ \det e^{tA} = e^{t \operatorname{tr} A} . $$ {#eq:dep-det-exp}
-Với một ma trận đường chéo đây là quy tắc $e^{a_1 t} \cdots e^{a_n t} = e^{(a_1 + \dots + a_n)t}$. Với một ma trận tổng quát nó nói rằng tích các giá trị riêng của $e^{tA}$ là hàm mũ của $t$ nhân với tổng của chúng, điều này cũng suy ra từ dạng Jordan của Chương 2.
+Với một ma trận đường chéo đây là quy tắc $e^{a_1 t} \cdots e^{a_n t} = e^{(a_1 + \dots + a_n)t}$. Với một ma trận tổng quát nó nói rằng tích các trị riêng của $e^{tA}$ là hàm mũ của $t$ nhân với tổng của chúng, điều này cũng suy ra từ dạng Jordan của Chương 2.
 
 ## Công thức cho một dòng
 

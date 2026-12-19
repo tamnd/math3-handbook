@@ -32,7 +32,7 @@ Một tập thỏa được là khả thỏa hữu hạn, vì một phép gán t
 Cho $\Gamma = \{p_0\} \cup \{p_n \to p_{n + 1} : n \in \mathbb{N}\}$. Khi đó $\Gamma \models p_5$, và tập con hữu hạn $\{p_0, p_0 \to p_1, \dots, p_4 \to p_5\}$ đã cho $p_5$. Thêm các công thức $\neg p_n \vee \neg p_{n + 1}$ với mọi $n$. Tập mới không thỏa được, và tập con hữu hạn $\{p_0, p_0 \to p_1, \neg p_0 \vee \neg p_1\}$ không thỏa được.
 :::
 
-Định lý mang tên của một tính chất của các không gian. Trang bị cho tập mọi phép gán, tức là các hàm từ các biến vào $\{0, 1\}$, một tô pô: các tập mở là các hợp của những tập phép gán thỏa một công thức. Với tô pô này, phần 1 nói rằng không gian là compact theo nghĩa của N3. Chương 8 chứng minh định lý compact cho logic bậc nhất, nơi nó có những hệ quả mạnh về kích thước của các mô hình.
+Định lý mang tên của một tính chất của các không gian. Trang bị cho tập mọi phép gán, tức là các hàm từ các biến vào $\{0, 1\}$, một tôpô: các tập mở là các hợp của những tập phép gán thỏa một công thức. Với tôpô này, phần 1 nói rằng không gian là compact theo nghĩa của N3. Chương 8 chứng minh định lý compact cho logic bậc nhất, nơi nó có những hệ quả mạnh về kích thước của các mô hình.
 
 ## Dùng tính compact
 

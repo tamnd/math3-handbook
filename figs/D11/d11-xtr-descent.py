@@ -65,5 +65,6 @@ def descent(c):
     c.arrow(s(a0 - 0.8, b0), s(a1 + 0.8, b0), color="ink", width=1.0)
     c.arrow(s(a1 + 0.5, b0 - 0.5), s(a2 - 0.5, b2 + 0.5), color="ink", width=0.8, dash="dashed")
     c.arrow(s(a2 - 0.8, b2), s(a3 + 0.8, b2), color="ink", width=1.0)
-    for (a, b), pos in zip(CHAIN, ("right", "above left", "right", "left")):
-        c.point(s(a, b), f"({a}, {b})", pos=pos, size="scriptsize", r=2.0)
+    for (a, b), pos in zip(CHAIN, ("right", "above left", None, "left")):
+        c.point(s(a, b), f"({a}, {b})" if pos else None, pos=pos or "auto", size="scriptsize", r=2.0)
+    c.label(s(a2, b2 - 0.5), f"({a2}, {b2})", pos="right", size="scriptsize", gap=3.6)

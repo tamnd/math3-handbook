@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.01pt" height="146.6pt" viewBox="0 0 251.01 146.6">
 <!-- figure a1-three-vectors from figs/A1/a1-three-vectors.py, function third; fig:three-vectors -->
-<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "a82e67c5f49687026e68c9cd727648ece9ce4a1d168e0b8a78c82efbde6a5705"}</metadata>
+<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "f1f2861c410339290e862cc733af124b1d90368a72f2b19eacba3486ca5293f4"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,18 +113,21 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="30.073" y="12.872"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 66.81 68.29 L 55.61 68.29 C 55.06 68.29 54.62 68.73 54.62 69.28 L 54.62 76.05 C 54.62 76.6 55.06 77.04 55.61 77.04 L 66.81 77.04 C 67.36 77.04 67.8 76.6 67.8 76.05 L 67.8 69.28 C 67.8 68.73 67.36 68.29 66.81 68.29 Z M 66.81 68.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="56.106" y="73.669"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="63.046" y="75.544"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 39.14 41.99 L 27.94 41.99 C 27.39 41.99 26.95 42.44 26.95 42.98 L 26.95 49.76 C 26.95 50.3 27.39 50.75 27.94 50.75 L 39.14 50.75 C 39.69 50.75 40.13 50.3 40.13 49.76 L 40.13 42.98 C 40.13 42.44 39.69 41.99 39.14 41.99 Z M 39.14 41.99 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="28.438" y="47.374"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="35.378" y="49.25"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 73.52 18.2 L 62.32 18.2 C 61.77 18.2 61.32 18.64 61.32 19.19 L 61.32 26.01 C 61.32 26.56 61.77 27 62.32 27 L 73.52 27 C 74.06 27 74.51 26.56 74.51 26.01 L 74.51 19.19 C 74.51 18.64 74.06 18.2 73.52 18.2 Z M 73.52 18.2 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="62.813" y="23.58"/>
 </g>
@@ -192,12 +195,14 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="189.659" y="12.872"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 226.39 68.29 L 215.2 68.29 C 214.65 68.29 214.2 68.73 214.2 69.28 L 214.2 76.05 C 214.2 76.6 214.65 77.04 215.2 77.04 L 226.39 77.04 C 226.94 77.04 227.39 76.6 227.39 76.05 L 227.39 69.28 C 227.39 68.73 226.94 68.29 226.39 68.29 Z M 226.39 68.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="215.693" y="73.669"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="222.632" y="75.544"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 198.73 41.99 L 187.53 41.99 C 186.98 41.99 186.54 42.44 186.54 42.98 L 186.54 49.76 C 186.54 50.3 186.98 50.75 187.53 50.75 L 198.73 50.75 C 199.27 50.75 199.72 50.3 199.72 49.76 L 199.72 42.98 C 199.72 42.44 199.27 41.99 198.73 41.99 Z M 198.73 41.99 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="188.025" y="47.374"/>
 </g>

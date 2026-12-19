@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.92pt" height="129.13pt" viewBox="0 0 301.92 129.13">
 <!-- figure s17-sgn-chart from figs/S17/s17-sgn-chart.py, function chart; fig:sgn-chart -->
-<metadata id="m3-figure">{"name": "s17-sgn-chart", "source": "figs/S17/s17-sgn-chart.py", "function": "chart", "labels": ["fig:sgn-chart"], "sha256": "a2d3625e64acd4453725d52b98be86465333ee512e88db4b7a914816b0d29c54", "alt": "A sign chart. The top row shows the zeros minus 2, 1 and 3. The rows for x plus 2, x minus 1 and x minus 3 each change from minus to plus at their zero. The last row, for the product, reads minus, 0, plus, 0, minus, 0, plus."}</metadata>
+<metadata id="m3-figure">{"name": "s17-sgn-chart", "source": "figs/S17/s17-sgn-chart.py", "function": "chart", "labels": ["fig:sgn-chart"], "sha256": "52dff3e74ff08135914b400c979f1e2d27f48a29d8d4319ddb85198bc36b5a6c", "alt": "A sign chart. The top row shows the zeros minus 2, 1 and 3. The rows for x plus 2, x minus 1 and x minus 3 each change from minus to plus at their zero. The last row, for the product, reads minus, 0, plus, 0, minus, 0, plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,6 +85,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="262.179" y="41.823"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 111.13 35.57 L 106.46 35.57 C 105.91 35.57 105.47 36.01 105.47 36.56 L 105.47 42.46 C 105.47 43 105.91 43.45 106.46 43.45 L 111.13 43.45 C 111.68 43.45 112.12 43 112.12 42.46 L 112.12 36.56 C 112.12 36.01 111.68 35.57 111.13 35.57 Z M 111.13 35.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="106.953" y="41.882"/>
 </g>
@@ -109,6 +110,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="262.179" y="67.277"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 177.16 61.02 L 172.48 61.02 C 171.94 61.02 171.5 61.46 171.5 62.01 L 171.5 67.91 C 171.5 68.46 171.94 68.9 172.48 68.9 L 177.16 68.9 C 177.7 68.9 178.15 68.46 178.15 67.91 L 178.15 62.01 C 178.15 61.46 177.7 61.02 177.16 61.02 Z M 177.16 61.02 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="172.981" y="67.336"/>
 </g>
@@ -133,6 +135,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="262.179" y="92.759"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 243.18 86.5 L 238.52 86.5 C 237.97 86.5 237.52 86.95 237.52 87.5 L 237.52 93.39 C 237.52 93.94 237.97 94.38 238.52 94.38 L 243.18 94.38 C 243.73 94.38 244.18 93.94 244.18 93.39 L 244.18 87.5 C 244.18 86.95 243.73 86.5 243.18 86.5 Z M 243.18 86.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="239.009" y="92.818"/>
 </g>
@@ -160,12 +163,15 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-1" x="262.179" y="118.213"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 111.13 111.96 L 106.46 111.96 C 105.91 111.96 105.47 112.4 105.47 112.95 L 105.47 118.85 C 105.47 119.39 105.91 119.84 106.46 119.84 L 111.13 119.84 C 111.68 119.84 112.12 119.39 112.12 118.85 L 112.12 112.95 C 112.12 112.4 111.68 111.96 111.13 111.96 Z M 111.13 111.96 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="106.953" y="118.273"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 177.16 111.96 L 172.48 111.96 C 171.94 111.96 171.5 112.4 171.5 112.95 L 171.5 118.85 C 171.5 119.39 171.94 119.84 172.48 119.84 L 177.16 119.84 C 177.7 119.84 178.15 119.39 178.15 118.85 L 178.15 112.95 C 178.15 112.4 177.7 111.96 177.16 111.96 Z M 177.16 111.96 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="172.981" y="118.273"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 243.18 111.96 L 238.52 111.96 C 237.97 111.96 237.52 112.4 237.52 112.95 L 237.52 118.85 C 237.52 119.39 237.97 119.84 238.52 119.84 L 243.18 119.84 C 243.73 119.84 244.18 119.39 244.18 118.85 L 244.18 112.95 C 244.18 112.4 243.73 111.96 243.18 111.96 Z M 243.18 111.96 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="239.009" y="118.273"/>
 </g>

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:sst-peixoto
 1. $\gamma(0) = 2\arctan 1 = \frac{\pi}{2}$. Đường thẳng $x = 0$ ứng với $t = 0$, tại đó $\cosh t = 1$. Vậy nhánh không ổn định cắt nó tại $y = 0.15 \cdot \frac{\pi}{2} = 0.236$ và nhánh ổn định tại $y = -0.15(\pi - \frac{\pi}{2}) = -0.236$.
-2. Mọi quỹ đạo khác $0$ là một đường tròn trong cả hai hệ, được chạy theo cùng một chiều, với chu kỳ $2\pi$ ở hệ thứ nhất và $\pi$ ở hệ thứ hai. Một phép liên hợp giữ nguyên chu kỳ, nên chúng không liên hợp. Ánh xạ đồng nhất biến mỗi quỹ đạo của hệ thứ nhất lên một quỹ đạo của hệ thứ hai với cùng chiều, nên chúng tương đương tô pô.
+2. Mọi quỹ đạo khác $0$ là một đường tròn trong cả hai hệ, được chạy theo cùng một chiều, với chu kỳ $2\pi$ ở hệ thứ nhất và $\pi$ ở hệ thứ hai. Một phép liên hợp giữ nguyên chu kỳ, nên chúng không liên hợp. Ánh xạ đồng nhất biến mỗi quỹ đạo của hệ thứ nhất lên một quỹ đạo của hệ thứ hai với cùng chiều, nên chúng tương đương tôpô.
 3. Các điểm cân bằng là $(0, 0)$ và $(\pm 1, 0)$, với các tuyến tính hóa $\operatorname{diag}(1, -1)$ và $\operatorname{diag}(-2, -1)$. Vậy $(0, 0)$ là một điểm yên ngựa hyperbolic và $(\pm 1, 0)$ là các điểm hút hyperbolic. Vì $y = y_0 e^{-t}$, một quỹ đạo với $y_0 \ne 0$ không đóng, và trên $y = 0$ không có quỹ đạo đóng nào ngoài các điểm cân bằng. Điểm yên ngựa duy nhất là $(0, 0)$. Các quỹ đạo rời khỏi nó là các đoạn $0 < x < 1$ và $-1 < x < 0$ của trục $x$, chúng dần tới các điểm hút. Vậy không có đường nối yên ngựa nào, và các điều kiện 1 và 2 được thỏa mãn. Trên biên của hình vuông, trường hướng vào trong, vì $x' = \mp 6$ tại $x = \pm 2$ và $y' = \mp 2$ tại $y = \pm 2$.
 :::
 
@@ -135,7 +135,7 @@ vì tổng thứ hai là tổng thứ nhất bỏ đi số hạng $k = 0$. Nghi�
 
 ::: solution exr:sst-peixoto-paper
 1. Một trường vectơ $C^1$ trên một mặt compact định hướng được là ổn định cấu trúc khi và chỉ khi ba điều kiện được thỏa mãn. Nó có hữu hạn điểm kỳ dị và hữu hạn quỹ đạo đóng, tất cả đều điển hình (hyperbolic). Không có quỹ đạo nào nối hai điểm yên ngựa, và các tập giới hạn $\alpha$ và $\omega$ của mọi quỹ đạo là các điểm kỳ dị hoặc các quỹ đạo đóng. Đây là @thm:sst-peixoto với điều kiện 3 được viết qua các tập giới hạn.
-2. Ông dùng tô pô $C^1$ trên không gian các trường vectơ: hai trường là gần nhau khi các trường và các đạo hàm cấp một của chúng gần nhau đều. Đây là tô pô của khoảng cách $C^1$ trong @def:sst-c1-distance, được đọc trong các bản đồ.
+2. Ông dùng tôpô $C^1$ trên không gian các trường vectơ: hai trường là gần nhau khi các trường và các đạo hàm cấp một của chúng gần nhau đều. Đây là tôpô của khoảng cách $C^1$ trong @def:sst-c1-distance, được đọc trong các bản đồ.
 3. Một đường nối yên ngựa được loại bỏ bằng một phép quay nhỏ của trường trong một hộp nhỏ quanh một điểm của đường nối. Phép quay đẩy đường phân lưu không ổn định sang một phía của đường phân lưu ổn định, như $\varepsilon$ làm trong @prop:sst-saddle-connection, mà không tạo ra đường nối mới. Bạn nên kiểm tra các chi tiết trong bài báo.
 :::
 

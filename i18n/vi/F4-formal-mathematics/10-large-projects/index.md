@@ -27,4 +27,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1 tới Chương 9 của cuốn sách này, cụ thể là `sorry` và `#print axioms` (@def:ide-sorry) và kế hoạch của một lần hình thức hóa ở Mục 9.1. Về toán, bạn cần đồ thị có hướng (@def:kcon-directed-graph) và thứ tự tô pô (@def:dig-topological-order) từ D3, hoặc bản tóm tắt ngắn về chúng ở Mục 10.2. Các mục 10.3 tới 10.5 nói về toán học nghiên cứu. Bạn không cần hiểu phần toán đó: chương này giải thích những gì nó cần, và điều chính là công việc đã được tổ chức ra sao.
+Bạn cần Chương 1 tới Chương 9 của cuốn sách này, cụ thể là `sorry` và `#print axioms` (@def:ide-sorry) và kế hoạch của một lần hình thức hóa ở Mục 9.1. Về toán, bạn cần đồ thị có hướng (@def:kcon-directed-graph) và thứ tự tôpô (@def:dig-topological-order) từ D3, hoặc bản tóm tắt ngắn về chúng ở Mục 10.2. Các mục 10.3 tới 10.5 nói về toán học nghiên cứu. Bạn không cần hiểu phần toán đó: chương này giải thích những gì nó cần, và điều chính là công việc đã được tổ chức ra sao.

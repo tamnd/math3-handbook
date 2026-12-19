@@ -17,7 +17,8 @@ def pieces(a, b):
     a.segment((1, 1), (3.4, -1.4), color="ink")
     a.point((1, 1), "(1, 1)", pos="above right", color="accent", size="footnotesize")
     a.caption = "the pieces of $f$ join"
-    b.axes(-3, 2.3, -2, 4.5, xticks=[-3, -2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3, 4])
+    b.axes(-3, 2.3, -2, 4.5, xticks=[-3, -2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3, 4], yticklabels=["-2", "-1", "", "2", "3", "4"])
+    b.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
     b.segment((-2.9, -1.9), (0, 1), color="ink")
     b.function(lambda x: x * x, 0, 2.1, color="ink")
     b.point((0, 1), color="ink", hollow=True)

@@ -46,7 +46,7 @@ def lines(c):
         c.point((x, y * H), color="ink", r=2.2)
     c.label((-C0, 0), "-0.816", pos="below", size="footnotesize", gap=6)
     c.label((C0 - 0.06, 0), "0.816", pos="below", size="footnotesize", gap=6)
-    c.label((0, S2 * H), r"\sqrt{2}", pos=80, size="footnotesize", gap=7)
-    c.label((0, -S2 * H), r"-\sqrt{2}", pos=-80, size="footnotesize", gap=7)
+    c.label((0, S2 * H), r"\sqrt{2}", pos=64, size="footnotesize", gap=18)
+    c.label((0, -S2 * H), r"-\sqrt{2}", pos=-64, size="footnotesize", gap=18)
     for v in VALUES:
         c.point((1, v * H), color="accent", r=2.0, hollow=True)

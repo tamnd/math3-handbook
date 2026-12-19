@@ -39,9 +39,10 @@ def opening(c):
     c.polygon3([F(q) for q in PATCH], k=0.88, edge="muted")
     c.label(F(PATCH[2]), "C(A)", pos="right", color="accent")
     c.arrow3(F(O), F(A1), color="muted", label=r"\mathbf{a}_1", pos="below")
-    c.arrow3(F(O), F(A2), color="muted", label=r"\mathbf{a}_2", pos="right")
+    c.arrow3(F(O), F(A2), color="muted", label=r"\mathbf{a}_2", pos="below right")
     c.arrow3(F(O), F(P), color="accent", width=1.2, label=r"\mathbf{p} = A\hat{\mathbf{x}}", pos="below right")
-    c.arrow3(F(O), F(B), label=r"\mathbf{b}", pos="above")
+    c.arrow3(F(O), F(B))
+    c.label(F(B), r"\mathbf{b}", pos="above", halo=True)  # on the far edge of the plane
     c.segment3(F(P), F(B), color="accent", width=1.2, dash="densely dashed")
     c.label(F((P + B) / 2), r"\mathbf{r}", pos="right", color="accent")
     right_angle3(c, F(P), F(R) - F(O), F(O) - F(P), s=0.1)

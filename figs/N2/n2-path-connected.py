@@ -45,7 +45,7 @@ def path_connected(a, b):
     a.circle((0, 0), 1, color="accent", width=1.0, dash="dashed")
     a.path(PATH, color="ink", width=1.1)
     a.point(P, r"\mathbf{p}", pos="above")
-    a.point(Q, r"\mathbf{q}", pos="right")
+    a.point(Q, r"\mathbf{q}", pos="above left")
     b.view(-3.2, 3.2, -1.8, 1.8)
     b.region([(-3.2, -1.8), (-1, -1.8), (-1, 1.8), (-3.2, 1.8)])
     b.region([(1, -1.8), (3.2, -1.8), (3.2, 1.8), (1, 1.8)])

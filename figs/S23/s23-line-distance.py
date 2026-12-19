@@ -60,7 +60,7 @@ def tikz() -> str:
     out = [STYLE] + grid(0, 7, 0, 5, S, skip=[(4, 0)])
     dline = (-4.0, 3.0)
     out += [rf"\fill[accent!10] {f(A, S)} -- {f(F, S)} -- {f(P, S)} -- {f(Nn, S)} -- cycle;",
-            rf"\draw[curve, ink] {f(add(A, dline, -0.15), S)} -- {f(add(A, dline, 1.15), S)};",
+            rf"\draw[curve, ink] {f(add(A, dline, -0.15), S)} -- {f(add(A, dline, 1.0), S)};",  # stops at (0, 3), off the tick label 3
             rf"\draw[constr, dashed] {f(A, S)} -- {f(add(A, un, 5.2), S)};",
             rf"\draw[constr] {f(P, S)} -- {f(Nn, S)};",
             rf"\draw[vec, ink] {f(A, S)} -- {f(add(A, N, 0.4), S)} node[pos=0.6, right, lbl] {{$\mathbf{{n}}$}};",

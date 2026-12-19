@@ -45,7 +45,9 @@ def euler(c):
                width=0.4)
     c.segment3((0, 0, -0.9), (0, 0, 0), color="muted", width=0.6, dash="dashed")
     c.segment3((0, 0, 0), (0, 0, 1.55), color="ink", width=0.8)
-    c.arrow3((0, 0, 0), 0.6 * U, color="ink", width=1.0, label=r"\mathbf{u}", pos="left")
+    c.arrow3((0, 0, 0), 0.6 * U, color="ink", width=1.0)
+    # The far edge of the plane runs through the label of u, so the label gets a halo.
+    c.label(0.6 * U, r"\mathbf{u}", pos="left", halo=True)
     c.label((0, 0, 1.55), r"\mathbb{R}\mathbf{u}", pos="above")
     # the plane turns by theta
     c.arrow3((0, 0, 0), E, color="series1", width=0.8)

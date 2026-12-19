@@ -58,8 +58,8 @@ def subspace_or_not(a, b, c, d):
 
     frame(b)
     b.segment((-2.2, -0.1), (1.4, 1.7), color="accent", width=style.CURVE)
-    b.arrow((0, 0), UB, label=r"\mathbf{u}", pos="below left")
-    b.arrow((0, 0), VB, label=r"\mathbf{v}", pos="right")
+    b.arrow((0, 0), UB, label=r"\mathbf{u}", pos="above left")
+    b.arrow((0, 0), VB, label=r"\mathbf{v}", pos="below right")
     b.point(UB + VB, r"\mathbf{u}+\mathbf{v}", pos="above", color="ink", hollow=True)
     b.point((0, 0), color="ink", hollow=True)
     b.caption = "misses 0"

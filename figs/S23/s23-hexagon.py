@@ -27,7 +27,7 @@ def tikz() -> str:
             out.append(rf"\draw[constr] (0,0) -- {f(V[n])};")
     out += [rf"\draw[vec, accent] (0,0) -- {f(V['A'])} node[pos=0.55, below, lbl] {{$\mathbf{{u}}$}};",
             rf"\draw[vec, accent] (0,0) -- {f(V['B'])} node[pos=0.5, above left, lbl] {{$\mathbf{{v}}$}};",
-            r"\fill[ink] (0,0) circle (1.5pt) node[left=2pt, lbl] {$O$};"]
+            r"\fill[ink] (0,0) circle (1.5pt) node[left=7pt, lbl] {$O$};"]
     for k, n in enumerate(NAMES):
         ang = 60 * k - 30
         x, y = V[n]

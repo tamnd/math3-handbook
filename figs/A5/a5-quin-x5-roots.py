@@ -41,8 +41,10 @@ ALT = ("Two panels. Left: the graph of x to the fifth minus 4 x plus 2. It rises
 
 @figure("a5-quin-x5-roots", size=(FULL, 2.4), panels=2, share=False, ratios=(1.2, 1), alt=ALT)
 def roots(a, b):
-    a.axes(-1.8, 1.65, -0.6, 1.6, xlabel="x", ylabel="y", xticks=(-1, 1), yticks=(1,), yticklabels=("4",),
+    a.axes(-1.8, 1.65, -0.6, 1.6, xlabel="x", ylabel="y", xticks=(-1, 1), xticklabels=("-1", ""), yticks=(1,), yticklabels=("4",),
            zero="")
+    # The curve dips below the axis at 1, so the label 1 sits above it.
+    a.label((1, 0), "1", pos="above right", size="footnotesize", gap=3)
     a.function(lambda x: f(x) / 4, -1.72, 1.6, n=300, ymax=1.6)
     for r in REAL:
         a.point((r, 0), color="accent", r=2.2)

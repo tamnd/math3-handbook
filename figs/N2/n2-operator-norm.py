@@ -48,7 +48,7 @@ def operator_norm(a, b):
     b.path(CIRCLE, color="muted", width=0.4, closed=True, dash="dashed")
     b.path(ELLIPSE, color="ink", width=1.2, closed=True)
     b.arrow((0, 0), S @ U, color="accent", width=1.2, label=r"S\mathbf{u}", pos="above right")
-    b.arrow((0, 0), S @ W, color="muted", width=0.8, label=r"S\mathbf{w}", pos="left", at=0.7)
+    b.arrow((0, 0), S @ W, color="muted", width=0.8, label=r"S\mathbf{w}", pos="right", at=0.5)
     b.right_angle((0, 0), S @ U, S @ W)
     b.label(0.5 * S @ U, "1.618", pos="above left", color="accent", size="small")
     a.caption = "the unit circle"

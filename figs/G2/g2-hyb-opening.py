@@ -52,7 +52,11 @@ def opening(c):
         c.curve([point(r, t) for r in np.linspace(0, RMAX, 40)], color="muted", width=0.4)
     for a, b in ((P, Q), (Q, R), (R, P)):
         c.curve(geodesic(a, b), color="accent", width=1.2)
+    n0 = len(c.items)
     c.point(P, "P", pos="below")
     c.point(Q, "Q", pos="right")
     c.point(R, "R", pos="left")
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the labels sit on the mesh of the hyperboloid
     c.point((0, 0, 0), "0", pos="below")

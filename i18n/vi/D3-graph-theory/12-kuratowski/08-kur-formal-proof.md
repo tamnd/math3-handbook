@@ -14,9 +14,9 @@ Các chứng minh của Mục 6 để lại một câu hỏi: làm sao ta biết
 
 Chứng minh đi theo kế hoạch của N. Robertson, D. Sanders, P. Seymour và R. Thomas (@thm:kur-rsst).
 
-## Bản đồ không cần tô pô
+## Bản đồ không cần tôpô
 
-Một trợ lý chứng minh cần các định nghĩa, và tô pô của mặt phẳng khó hình thức hóa. Vì vậy chứng minh làm việc với một đối tượng tổ hợp, một [siêu bản đồ]{.idx}, gần với các hệ quay của Mục 7. Một siêu bản đồ là một tập hữu hạn $D$ các cạnh định hướng cùng ba hoán vị $\alpha$, $\nu$ và $\varphi$ sao cho tích $\alpha \circ \nu \circ \varphi$ là hoán vị đồng nhất. Với một hệ quay, $\alpha$ đảo hướng một cạnh định hướng, $\nu$ quay một cạnh định hướng lùi lại trong thứ tự vòng tại đỉnh đầu của nó, và $\varphi$ là bước tới cạnh định hướng tiếp theo của một đường đi mặt.
+Một trợ lý chứng minh cần các định nghĩa, và tôpô của mặt phẳng khó hình thức hóa. Vì vậy chứng minh làm việc với một đối tượng tổ hợp, một [siêu bản đồ]{.idx}, gần với các hệ quay của Mục 7. Một siêu bản đồ là một tập hữu hạn $D$ các cạnh định hướng cùng ba hoán vị $\alpha$, $\nu$ và $\varphi$ sao cho tích $\alpha \circ \nu \circ \varphi$ là hoán vị đồng nhất. Với một hệ quay, $\alpha$ đảo hướng một cạnh định hướng, $\nu$ quay một cạnh định hướng lùi lại trong thứ tự vòng tại đỉnh đầu của nó, và $\varphi$ là bước tới cạnh định hướng tiếp theo của một đường đi mặt.
 
 Các chu trình của $\alpha$, $\nu$ và $\varphi$ là các cạnh, các đỉnh và các mặt. Một siêu bản đồ là phẳng nếu
 $$ E + N + F = |D| + 2C , $$

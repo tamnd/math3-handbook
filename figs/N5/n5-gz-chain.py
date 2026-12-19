@@ -42,9 +42,9 @@ def chain(c):
         c.circle(z, r, color="muted")
     c.curve([gam(k / 120) for k in range(121)], color="accent")
     for j, z in enumerate(CENTERS):
-        c.point(z, label=f"z_{j}" if j in (0, 5) else None, pos="below")
+        c.point(z, label=f"z_{j}" if j in (0, 5) else None, pos="below right" if j == 5 else "below")
     for q in SING:
-        c.label(q, r"\times", pos="center")
+        c.label(q, r"\times", pos="center", halo=True)  # some marks sit close to a circle
     c.label((CENTERS[0][0] - RADII[0] * 0.71, CENTERS[0][1] + RADII[0] * 0.71), "D_0", pos="above left",
             size="footnotesize")
     c.label((CENTERS[5][0] + RADII[5] * 0.71, CENTERS[5][1] + RADII[5] * 0.71), "D_5", pos="above right",

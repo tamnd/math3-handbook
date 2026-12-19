@@ -51,4 +51,4 @@ def cycle(c):
     c.label((-2.25, 1.6), "0", size="scriptsize")
     c.label((-1, 0), "0", pos="center", size="scriptsize")
     c.label((1, 0), "0", pos="center", size="scriptsize")
-    c.label((1.45, 1.55), "C(0, 2)", pos="above right", size="scriptsize")
+    c.label((2 ** 0.5, 2 ** 0.5), "C(0, 2)", pos="below left", size="scriptsize")

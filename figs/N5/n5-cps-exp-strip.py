@@ -23,10 +23,19 @@ ALT = ("Left: a horizontal strip between the lines at height -pi (dashed, not in
        "0.37 and 2.72 about 0, and the negative real axis drawn as the image of the top edge.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-exp-strip", size=(FULL, 2.2), panels=2, share=False, aspect="equal", alt=ALT)
 def strip(a, b):
     a.view(-2.6, 2.6, -3.6, 3.7)
-    a.axes(-2.5, 2.5, -3.5, 3.6, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-math.pi, math.pi],
+    halo_axes(a, -2.5, 2.5, -3.5, 3.6, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-math.pi, math.pi],
            yticklabels=[r"-\pi", r"\pi"])
     a.region([(-2.4, -math.pi), (2.4, -math.pi), (2.4, math.pi), (-2.4, math.pi)], color="light")
     a.region([(-1, -math.pi), (1, -math.pi), (1, math.pi), (-1, math.pi)], color="accent", edge="accent")
@@ -34,7 +43,7 @@ def strip(a, b):
     a.segment((-2.4, math.pi), (2.4, math.pi), color="ink")
     a.caption = r"the strip and the rectangle"
     b.view(-3.0, 3.0, -3.0, 3.0)
-    b.axes(-2.9, 2.9, -2.9, 2.9, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
+    halo_axes(b, -2.9, 2.9, -2.9, 2.9, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
            yticks=[-2, 2])
     outer = [(R1 * math.cos(2 * math.pi * i / 144), R1 * math.sin(2 * math.pi * i / 144)) for i in range(145)]
     inner = [(R0 * math.cos(-2 * math.pi * i / 144), R0 * math.sin(-2 * math.pi * i / 144)) for i in range(145)]

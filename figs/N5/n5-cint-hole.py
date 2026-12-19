@@ -41,4 +41,4 @@ def hole(c):
     for r in RADII:
         c.circle((0, 0), r, color="ink", width=0.5, dash="dashed")
     c.point((0, 0), "0", pos="below")
-    c.label((1.5 * math.cos(-0.8), 1.5 * math.sin(-0.8)), "C(0, 1.5)", pos="below right", size="footnotesize")
+    c.label((0, -1.5), "C(0, 1.5)", pos="above", size="footnotesize", gap=4.0)

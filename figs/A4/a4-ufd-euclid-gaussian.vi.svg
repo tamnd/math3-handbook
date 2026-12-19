@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.52pt" height="226.24pt" viewBox="0 0 244.52 226.24">
 <!-- figure a4-ufd-euclid-gaussian from figs/A4/a4-ufd-euclid-gaussian.py, function euclid; fig:ufd-euclid-gaussian -->
-<metadata id="m3-figure">{"name": "a4-ufd-euclid-gaussian", "source": "figs/A4/a4-ufd-euclid-gaussian.py", "function": "euclid", "labels": ["fig:ufd-euclid-gaussian"], "sha256": "d4495873482e13862ce38dbe9a16123ed3d9c90666d0d71a7d08b67623a32e5b", "alt": "Four points in the plane: 11 + 3i, 1 + 8i, 2 - 4i and -1 + 2i, joined in this order by arrows. Each point lies on a circle around the origin, of radius root 130, root 65, root 20 and root 5, and the circles shrink from one step to the next."}</metadata>
+<metadata id="m3-figure">{"name": "a4-ufd-euclid-gaussian", "source": "figs/A4/a4-ufd-euclid-gaussian.py", "function": "euclid", "labels": ["fig:ufd-euclid-gaussian"], "sha256": "bd491cfb27d8a91f5562d4f33627bcf0c988077636c8732aa50a29ce7b9f2b14", "alt": "Four points in the plane: 11 + 3i, 1 + 8i, 2 - 4i and -1 + 2i, joined in this order by arrows. Each point lies on a circle around the origin, of radius root 130, root 65, root 20 and root 5, and the circles shrink from one step to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,6 +84,7 @@
 <use xlink:href="#glyph-0-7" x="147.089" y="161.273"/>
 <use xlink:href="#glyph-0-3" x="151.245" y="161.273"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 97.7 85.32 L 70.79 85.32 C 70.24 85.32 69.8 85.76 69.8 86.31 L 69.8 92.98 C 69.8 93.52 70.24 93.97 70.79 93.97 L 97.7 93.97 C 98.24 93.97 98.69 93.52 98.69 92.98 L 98.69 86.31 C 98.69 85.76 98.24 85.32 97.7 85.32 Z M 97.7 85.32 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-6" x="71.286" y="92.328"/>
 <use xlink:href="#glyph-0-0" x="77.077" y="92.328"/>

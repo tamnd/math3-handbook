@@ -38,15 +38,15 @@ Cho $S$ là đường tròn đơn vị của $\mathbb{R}^2$, và cho $f(t) = (\c
 Ánh xạ $f(t) = (\cos t, \sin t)$ quấn khoảng $[0, 2\pi)$ một vòng quanh đường tròn $S$. Các điểm $t_n$ gần $2\pi$ có ảnh gần $f(0)$, trong khi chúng vẫn ở xa $0$. Vậy ánh xạ ngược từ $S$ vào $[0, 2\pi)$ không liên tục tại $f(0)$.
 :::
 
-## Các tính chất tô pô
+## Các tính chất tôpô
 
 Một tính chất được các tập mở xác định thì truyền từ một không gian sang mỗi không gian đồng phôi với nó. Các tính chất như vậy có một tên gọi.
 
-::: definition def:mcont-topological-property (Tính chất tô pô)
-Một tính chất của các không gian mêtric là một **tính chất tô pô** khi mỗi không gian mêtric đồng phôi với một không gian có tính chất đó cũng có tính chất đó.
+::: definition def:mcont-topological-property (Tính chất tôpô)
+Một tính chất của các không gian mêtric là một **tính chất tôpô** khi mỗi không gian mêtric đồng phôi với một không gian có tính chất đó cũng có tính chất đó.
 :::
 
-Bị chặn và đầy đủ không phải là các tính chất tô pô, theo @ex:mcont-line-homeomorphism. Hoàn toàn bị chặn cũng không phải, vì $(-1, 1)$ hoàn toàn bị chặn còn $\mathbb{R}$ thì không. Mệnh đề tiếp theo liệt kê các tính chất là tô pô.
+Bị chặn và đầy đủ không phải là các tính chất tôpô, theo @ex:mcont-line-homeomorphism. Hoàn toàn bị chặn cũng không phải, vì $(-1, 1)$ hoàn toàn bị chặn còn $\mathbb{R}$ thì không. Mệnh đề tiếp theo liệt kê các tính chất là tôpô.
 
 ::: proposition prop:mcont-topological (Các tính chất được phép đồng phôi giữ nguyên)
 Cho $f \colon X \to Y$ là một phép đồng phôi. Khi đó:
@@ -71,5 +71,5 @@ Vậy $[0, 1]$ và $(0, 1)$ không đồng phôi, vì một tập compact còn t
 ::: check chk:mcont-homeomorphisms
 1. Tìm một phép đồng phôi từ $(0, 1)$ lên $(1, \infty)$ và một phép đồng phôi từ $\mathbb{R}$ lên $(0, \infty)$.
 2. Chứng minh rằng ánh xạ $x \mapsto x^3$ là một phép đồng phôi của $\mathbb{R}$. Suy ra $d(x, y) = |x^3 - y^3|$ là một mêtric trên $\mathbb{R}$ tương đương với $|x - y|$.
-3. Chứng minh rằng tính hữu hạn và tính đếm được là các tính chất tô pô. Tính chất mỗi hình cầu là một tập hữu hạn có phải là một tính chất tô pô không?
+3. Chứng minh rằng tính hữu hạn và tính đếm được là các tính chất tôpô. Tính chất mỗi hình cầu là một tập hữu hạn có phải là một tính chất tôpô không?
 :::

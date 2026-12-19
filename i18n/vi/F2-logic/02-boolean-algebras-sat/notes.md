@@ -20,4 +20,4 @@ Chương 3 đưa ra một phương pháp thứ hai để chỉ ra một công th
 
 ## Sách khác
 
-S. Givant và P. Halmos, *Introduction to Boolean Algebras* [@givant2009], phát triển lý thuyết của chương này xa hơn nhiều, với tô pô của không gian Stone. Cuốn *A Mathematical Introduction to Logic* của H. Enderton [@enderton2001, Sections 1.5 and 1.6] bàn về các tập phép nối đầy đủ và các mạch chuyển mạch.
+S. Givant và P. Halmos, *Introduction to Boolean Algebras* [@givant2009], phát triển lý thuyết của chương này xa hơn nhiều, với tôpô của không gian Stone. Cuốn *A Mathematical Introduction to Logic* của H. Enderton [@enderton2001, Sections 1.5 and 1.6] bàn về các tập phép nối đầy đủ và các mạch chuyển mạch.

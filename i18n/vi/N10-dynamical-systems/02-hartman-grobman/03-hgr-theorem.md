@@ -74,7 +74,7 @@ và $h_1 \circ h_2 = I + u_2 + u_1 \circ h_2$ là ánh xạ đồng nhất cộn
 Điểm $h(0)$ thỏa $A h(0) = h(\tilde f(0)) = h(0)$, và $A$ không có trị riêng $1$, nên $h(0) = 0$. Cho $U = W$ và $V = h(W)$. Với $x \in U$ ta có $f(x) = \tilde f(x)$, nên $h(f(x)) = A h(x)$.
 :::
 
-Định lý nói rằng gần một điểm bất động hyperbolic, ánh xạ là một bản sao của phần tuyến tính của nó, nhìn qua một phép đổi tọa độ liên tục. Vậy các quỹ đạo của $f$ gần $p$ làm điều mà @prop:hgr-splitting nói về các quỹ đạo của $A$. Các điểm có quỹ đạo ở lại gần $p$ và dần tới nó tạo thành ảnh $h^{-1}(E^s \cap V)$, một đa tạp tô pô có số chiều bằng số chiều của $E^s$. Chương 3 chỉ ra rằng nó trơn.
+Định lý nói rằng gần một điểm bất động hyperbolic, ánh xạ là một bản sao của phần tuyến tính của nó, nhìn qua một phép đổi tọa độ liên tục. Vậy các quỹ đạo của $f$ gần $p$ làm điều mà @prop:hgr-splitting nói về các quỹ đạo của $A$. Các điểm có quỹ đạo ở lại gần $p$ và dần tới nó tạo thành ảnh $h^{-1}(E^s \cap V)$, một đa tạp tôpô có số chiều bằng số chiều của $E^s$. Chương 3 chỉ ra rằng nó trơn.
 
 ## Tính phép liên hợp
 

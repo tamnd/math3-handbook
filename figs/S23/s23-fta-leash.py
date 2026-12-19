@@ -159,7 +159,8 @@ def tikz() -> str:
     out += [curve(ps, "curve, accent", k=K)]
     j = 300
     out += [seg(K * cubes[j], K * ps[j], "ink, line width=0.8pt"), dot(K * cubes[j]), dot(K * ps[j], "accent")]
-    out += [lab(K * cubes[j], "$z^3$", "above left"), lab(K * ps[j], "$p(z)$", "below right")]
+    halo = "ink, fill=accent!12, rounded corners=1pt"  # a patch of the ring tint, so the curve does not run through
+    out += [lab(K * cubes[j], "$z^3$", "above left", halo), lab(K * ps[j], "$p(z)$", "below right", halo)]
     out += [lab(complex(5 * K, 0), "$5$", "below left"), lab(11 * K * cmath.exp(-0.7j), "$11$", "below right"),
             dot(0), lab(0, "$0$", "below left")]
     return "\n".join(out)

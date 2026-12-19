@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="212.47pt" viewBox="0 0 212.5 212.47">
 <!-- figure a1-dynamics-opening from figs/A1/a1-dynamics-opening.py, function dynamics_opening; fig:dynamics-opening -->
-<metadata id="m3-figure">{"name": "a1-dynamics-opening", "source": "figs/A1/a1-dynamics-opening.py", "function": "dynamics_opening", "labels": ["fig:dynamics-opening"], "sha256": "0585938f93c032bf58bac16f810ca2a71139d8b39774bed674770481a6647729", "alt": "Curves in the plane that come in along one straight line through the origin and bend away along a second straight line. The two lines are highlighted, with arrows pointing out on one and in on the other."}</metadata>
+<metadata id="m3-figure">{"name": "a1-dynamics-opening", "source": "figs/A1/a1-dynamics-opening.py", "function": "dynamics_opening", "labels": ["fig:dynamics-opening"], "sha256": "978e26c1e1a963d0548990fd67154bcccd66214563020f053192f02cdcc2b831", "alt": "Curves in the plane that come in along one straight line through the origin and bend away along a second straight line. The two lines are highlighted, with arrows pointing out on one and in on the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,6 +185,7 @@
 <path fill="#962c54" stroke-width="0.921" stroke="#962c54" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(-0.446, 0.892, 0.892, 0.446, 74.705, 168.553)"/>
 <path fill="none" stroke-width="1.196" stroke="#962c54" stroke-miterlimit="10" d="M 92.89 -30.24 L 103.01 -50.49 " transform="matrix(0.998, 0, 0, -0.998, -23.276, 2.55)"/>
 <path fill="#962c54" stroke-width="0.921" stroke="#962c54" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.446, 0.892, 0.892, -0.446, 78.515, 50.98)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 155.09 27.88 L 145.99 27.88 C 145.44 27.88 145 28.32 145 28.88 L 145 36.57 C 145 37.12 145.44 37.56 145.99 37.56 L 155.09 37.56 C 155.64 37.56 156.08 37.12 156.08 36.57 L 156.08 28.88 C 156.08 28.32 155.64 27.88 155.09 27.88 Z M 155.09 27.88 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="146.488" y="35.99"/>
 </g>
@@ -192,6 +193,7 @@
 <use xlink:href="#glyph-1-0" x="149.517" y="33.009"/>
 <use xlink:href="#glyph-1-1" x="152.289" y="33.009"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 66.02 28.03 L 55.82 28.03 C 55.28 28.03 54.83 28.47 54.83 29.02 L 54.83 36.42 C 54.83 36.97 55.28 37.41 55.82 37.41 L 66.02 37.41 C 66.56 37.41 67.01 36.97 67.01 36.42 L 67.01 29.02 C 67.01 28.47 66.56 28.03 66.02 28.03 Z M 66.02 28.03 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="56.322" y="35.844"/>
 </g>

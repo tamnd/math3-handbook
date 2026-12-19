@@ -34,7 +34,7 @@ def dynamics_opening(c):
                 orbit(c, A, side * 2.9 * S + sgn * e * U, 0.0, 4.0, R, at=0.55)
         c.arrow(tuple(side * 1.2 * U), tuple(side * 1.75 * U), color="accent", width=style.CURVE)
         c.arrow(tuple(side * 1.9 * S), tuple(side * 1.3 * S), color="accent", width=style.CURVE)
-    c.label(tuple(1.9 * U), r"e^{3t}", pos="right", color="accent", size="footnotesize")
-    c.label(tuple(-1.9 * S), r"e^{-t}", pos="left", color="accent", size="footnotesize")
+    c.label(tuple(1.9 * U), r"e^{3t}", pos="right", color="accent", size="footnotesize", halo=True)
+    c.label(tuple(-1.9 * S), r"e^{-t}", pos="left", color="accent", size="footnotesize", halo=True)
     end = flow(A, 2.9 * S + 0.15 * U, np.array([0.0, 1.0]))
     assert np.linalg.norm(end[1]) < 2.9

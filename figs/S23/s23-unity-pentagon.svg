@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.72pt" height="143.53pt" viewBox="0 0 158.72 143.53">
 <!-- figure s23-unity-pentagon from figs/S23/s23-unity-pentagon.py; fig:unity-pentagon -->
-<metadata id="m3-figure">{"name": "s23-unity-pentagon", "source": "figs/S23/s23-unity-pentagon.py", "function": "", "labels": ["fig:unity-pentagon"], "sha256": "2fd927ebcebfc5a1bf81f668c69e3fbe39f244eedec4c7ed40121d40f7411f47"}</metadata>
+<metadata id="m3-figure">{"name": "s23-unity-pentagon", "source": "figs/S23/s23-unity-pentagon.py", "function": "", "labels": ["fig:unity-pentagon"], "sha256": "4221f41ed5e116eadcb6e757102263030cf434e3ac99855f2b39a780919ccca2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,6 +106,6 @@
 <use xlink:href="#glyph-2-0" x="114.681" y="81.503"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-5" x="114.136" y="46.745"/>
+<use xlink:href="#glyph-1-5" x="119.787" y="42.649"/>
 </g>
 </svg>

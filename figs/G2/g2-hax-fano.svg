@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.04pt" height="146.45pt" viewBox="0 0 160.04 146.45">
 <!-- figure g2-hax-fano from figs/G2/g2-hax-fano.py, function fano; fig:hax-fano -->
-<metadata id="m3-figure">{"name": "g2-hax-fano", "source": "figs/G2/g2-hax-fano.py", "function": "fano", "labels": ["fig:hax-fano"], "sha256": "8ef368c6f618e7b9ff2b202594448f283da78e3a12fc299e7e20d8accd7c7da5", "alt": "An equilateral triangle with its three medians, which meet at the centre, and the circle inscribed in the triangle, which passes through the midpoints of the sides. The corners are numbered 1, 2, 3, the midpoints 4, 5, 6 and the centre 0. The six segments and the circle are the seven lines of the Fano plane."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hax-fano", "source": "figs/G2/g2-hax-fano.py", "function": "fano", "labels": ["fig:hax-fano"], "sha256": "01ad40eec8bbf8b6e900d43612e3dc25c0ca4263d63ef1c0d6a2a1ed920b17d1", "alt": "An equilateral triangle with its three medians, which meet at the centre, and the circle inscribed in the triangle, which passes through the midpoints of the sides. The corners are numbered 1, 2, 3, the midpoints 4, 5, 6 and the centre 0. The six segments and the circle are the seven lines of the Fano plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,6 +65,6 @@
 <use xlink:href="#glyph-0-5" x="77.47" y="142.178"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="83.536" y="88.473"/>
+<use xlink:href="#glyph-0-6" x="82.86" y="87.966"/>
 </g>
 </svg>

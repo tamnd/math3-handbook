@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.32pt" height="187.07pt" viewBox="0 0 300.32 187.07">
 <!-- figure g2-pdh-modular from figs/G2/g2-pdh-modular.py, function modular; fig:pdh-modular -->
-<metadata id="m3-figure">{"name": "g2-pdh-modular", "source": "figs/G2/g2-pdh-modular.py", "function": "modular", "labels": ["fig:pdh-modular"], "sha256": "e4470dacbc1df3a41ac6c9f3082c644e7dd563a3a701070c008b53763e998dc6", "alt": "The upper half-plane, cut into curved triangles by vertical lines at the multiples of 1/2 and by semicircles on the axis that get smaller and smaller toward it. The triangle above the unit semicircle between Re z = 0 and Re z = 1/2 is shaded in colour. Each triangle has one vertex at infinity or on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pdh-modular", "source": "figs/G2/g2-pdh-modular.py", "function": "modular", "labels": ["fig:pdh-modular"], "sha256": "ac38247ca473675eceab9a9e41b8c03719afa9c3f23ac76eea38ffa5fbab83f8", "alt": "The upper half-plane, cut into curved triangles by vertical lines at the multiples of 1/2 and by semicircles on the axis that get smaller and smaller toward it. The triangle above the unit semicircle between Re z = 0 and Re z = 1/2 is shaded in colour. Each triangle has one vertex at infinity or on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -2789,11 +2789,13 @@
 </g>
 <path fill="#1f2328" d="M 151.51 75.97 C 151.51 75.04 150.75 74.29 149.82 74.29 C 148.89 74.29 148.14 75.04 148.14 75.97 C 148.14 76.9 148.89 77.66 149.82 77.66 C 150.75 77.66 151.51 76.9 151.51 75.97 Z M 151.51 75.97 "/>
 <path fill="#1f2328" d="M 200.48 89.11 C 200.48 88.18 199.72 87.43 198.79 87.43 C 197.86 87.43 197.11 88.18 197.11 89.11 C 197.11 90.05 197.86 90.8 198.79 90.8 C 199.72 90.8 200.48 90.05 200.48 89.11 Z M 200.48 89.11 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 147.08 77.72 L 144.27 77.72 C 143.73 77.72 143.29 78.16 143.29 78.71 L 143.29 84.68 C 143.29 85.23 143.73 85.67 144.27 85.67 L 147.08 85.67 C 147.63 85.67 148.07 85.23 148.07 84.68 L 148.07 78.71 C 148.07 78.16 147.63 77.72 147.08 77.72 Z M 147.08 77.72 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="144.009" y="84.869"/>
+<use xlink:href="#glyph-0-0" x="144.77" y="84.107"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 207.47 90.84 L 201.5 90.84 C 200.95 90.84 200.51 91.28 200.51 91.83 L 200.51 96.42 C 200.51 96.96 200.95 97.41 201.5 97.41 L 207.47 97.41 C 208.02 97.41 208.46 96.96 208.46 96.42 L 208.46 91.83 C 208.46 91.28 208.02 90.84 207.47 90.84 Z M 207.47 90.84 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="202.788" y="96.618"/>
+<use xlink:href="#glyph-0-1" x="201.998" y="95.828"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="171.469" y="34.847"/>

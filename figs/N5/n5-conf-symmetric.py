@@ -28,15 +28,28 @@ ALT = ("The unit circle, a point z inside it and the point z* outside it on the 
        "through both points, and each crosses the unit circle at right angles, as does the line through 0, z and z*.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-conf-symmetric", size=(FULL * 0.55, 2.3), aspect="equal", alt=ALT)
 def symmetric(c):
     c.view(-1.3, 2.35, -1.2, 2.05)
-    c.axes(-1.2, 2.25, -1.1, 1.95, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[], yticks=[],
+    halo_axes(c, -1.2, 2.25, -1.1, 1.95, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[], yticks=[],
            zero="")
     c.circle((0, 0), 1, color="ink", width=1.0)
     for m, rho in CIRCLES:
         c.circle((m.real, m.imag), rho, color="accent", width=0.7)
     c.segment((-1.0, -0.5), (2.2, 1.1), color="muted", dash="dashed")
+    n0 = len(c.items)
     c.point((0, 0), label="0", pos="below right")
     c.point((Z.real, Z.imag), label="z", pos="below right")
     c.point((ZS.real, ZS.imag), label="z^*", pos="below right")
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the circles run close to the point labels

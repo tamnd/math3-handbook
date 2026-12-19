@@ -39,7 +39,7 @@ def pair(c, first, second, n1, n2):
     c.label(-R * d1, n1, pos="left", color="accent")
     c.label(R * d2, n2, pos="above")
     c.label(first, f"({first[0]}, {first[1]})", pos="right", size="footnotesize")
-    c.label(second, f"({second[0]}, {second[1]})", pos="below", size="footnotesize")
+    c.label(second, f"({second[0]}, {second[1]})", pos="below left", size="footnotesize")
 
 
 @figure("a1-row-column-rank", size=(FULL, 2.5), panels=2, alt=ALT)

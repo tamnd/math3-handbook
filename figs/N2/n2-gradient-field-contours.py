@@ -67,5 +67,6 @@ def contours(c):
     c.curve(pts)
     c.arrow(pts[60], pts[62], color="accent", width=1.2)
     c.point(tuple(A), r"A", pos="below right")
-    c.point(tuple(B), r"B", pos="left")
+    c.point(tuple(B))
+    c.label(tuple(B), r"B", pos="left", gap=3.3, halo=True)
     c.label(pts[90], r"\boldsymbol{\gamma}", pos="below left", color="accent")

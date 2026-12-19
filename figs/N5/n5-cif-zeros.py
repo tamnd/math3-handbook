@@ -20,10 +20,19 @@ ALT = ("Two panels. On the left, the real axis near 0 with a hollow point at 0 a
        "which oscillates faster and faster as x falls towards 0.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cif-zeros", size=(FULL, 1.9), panels=2, share=False, ratios=(1, 1.3), aspect="auto", alt=ALT)
 def zeros(a, b):
     a.view(-0.44, 0.48, -0.2, 0.22)
-    a.axes(-0.4, 0.41, -0.18, 0.18, xlabel="x", ylabel="y", xticks=[-1 / math.pi, 1 / math.pi],
+    halo_axes(a, -0.4, 0.41, -0.18, 0.18, xlabel="x", ylabel="y", xticks=[-1 / math.pi, 1 / math.pi],
            xticklabels=["-1/\\pi", "1/\\pi"], yticks=[], zero="", over=0.03)
     for z in ZEROS:
         a.point((z, 0), color="accent", r=1.2)
@@ -31,6 +40,6 @@ def zeros(a, b):
     a.label((0, 0.02), "0", pos="above left", size="scriptsize")
     a.caption = "The zeros $1/(k\\pi)$"
     b.view(-0.02, 0.46, -1.3, 1.35)
-    b.axes(0, 0.42, -1.15, 1.15, xlabel="x", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4], yticks=[-1, 1], over=0.02)
+    halo_axes(b, 0, 0.42, -1.15, 1.15, xlabel="x", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4], yticks=[-1, 1], over=0.02)
     b.curve([(x, math.sin(1 / x)) for x in XS], color="accent", width=0.7)
     b.caption = "The graph of $\\sin(1/x)$"

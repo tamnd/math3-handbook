@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.08pt" height="109.45pt" viewBox="0 0 321.08 109.45">
 <!-- figure g2-erl-transfer from figs/G2/g2-erl-transfer.py, function transfer; fig:erl-transfer -->
-<metadata id="m3-figure">{"name": "g2-erl-transfer", "source": "figs/G2/g2-erl-transfer.py", "function": "transfer", "labels": ["fig:erl-transfer"], "sha256": "f8e60abe34a224a313ba6ff8203b767d0f48fe4d08358cb5767cd10b75fe7463", "alt": "Two triangles. Left: an equilateral triangle with its three medians, which meet at its centre and are perpendicular to the sides. Right: a slanted image triangle with the images of the medians, which still join each corner to the midpoint of the opposite side and still meet in one point, f of 0, but are no longer perpendicular to the sides."}</metadata>
+<metadata id="m3-figure">{"name": "g2-erl-transfer", "source": "figs/G2/g2-erl-transfer.py", "function": "transfer", "labels": ["fig:erl-transfer"], "sha256": "9ce4b4cb2e03fc23acc5c49e14d82393a6365d7ae2f68069c1cbb5e60283745c", "alt": "Two triangles. Left: an equilateral triangle with its three medians, which meet at its centre and are perpendicular to the sides. Right: a slanted image triangle with the images of the medians, which still join each corner to the midpoint of the opposite side and still meet in one point, f of 0, but are no longer perpendicular to the sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,15 +75,15 @@
 <path fill="#1f2328" d="M 246.34 57.46 C 246.34 56.75 245.77 56.17 245.05 56.17 C 244.34 56.17 243.77 56.75 243.77 57.46 C 243.77 58.17 244.34 58.75 245.05 58.75 C 245.77 58.75 246.34 58.17 246.34 57.46 Z M 246.34 57.46 "/>
 <path fill="#1f2328" d="M 270.46 71.22 C 270.46 70.29 269.71 69.54 268.78 69.54 C 267.84 69.54 267.09 70.29 267.09 71.22 C 267.09 72.15 267.84 72.91 268.78 72.91 C 269.71 72.91 270.46 72.15 270.46 71.22 Z M 270.46 71.22 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="67.328" y="73.899"/>
+<use xlink:href="#glyph-0-0" x="66.031" y="66.035"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="273.733" y="73.417"/>
+<use xlink:href="#glyph-0-1" x="258.839" y="59.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="278.988" y="73.417"/>
-<use xlink:href="#glyph-0-0" x="282.164" y="73.417"/>
-<use xlink:href="#glyph-0-3" x="286.312" y="73.417"/>
+<use xlink:href="#glyph-0-2" x="264.094" y="59.771"/>
+<use xlink:href="#glyph-0-0" x="267.27" y="59.771"/>
+<use xlink:href="#glyph-0-3" x="271.418" y="59.771"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="168.108" y="48.037"/>

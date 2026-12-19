@@ -5,16 +5,18 @@ and h(t) = t for 0 <= t <= 3, and the distance g(2) from the axis at the height 
 surface r(t, theta) = (g(t) cos theta, g(t) sin theta, h(t)) that the curve sweeps out when it turns around the
 z-axis, with the circle t = 2 in colour.
 
-The method: the program cuts the rectangle [0, 3] x [0, 2 pi] into small cells and draws all of them from back to
-front, the inner side darker than the outer side, since the open top shows a part of the inner side. It draws the
-rim at the top and the front half of the circle t = 2 last. It checks that g > 0 on [0, 3], so that the surface does
-not meet the axis, and that the points of the circle t = 2 have the distance g(2) from the axis and the height 2.
+The method: the program cuts the rectangle [0, 3] x [0, 2 pi] into small cells and draws them from back to front (a
+cell that the later cells cover completely is left out), the inner side darker than the outer side, since the open
+top shows a part of the inner side. It draws the rim at the top and the front half of the circle t = 2 last. It
+checks that g > 0 on [0, 3], so that the surface does not meet the axis, and that the points of the circle t = 2
+have the distance g(2) from the axis and the height 2.
 """
 
 import math
 
 import numpy as np
 
+from _surf import hidden
 from mhb.figlib import FULL, figure, tint
 
 T0, T1, TC = 0.0, 3.0, 2.0
@@ -56,7 +58,7 @@ def revolution(left, right):
     light = cam.eye + 0.6 * cam.up - 0.4 * cam.right
     light /= np.linalg.norm(light)
     quads = []
-    nt, nth = 36, 64
+    nt, nth = 27, 48
     for i in range(nt):
         for j in range(nth):
             t0, t1 = T0 + (T1 - T0) * i / nt, T0 + (T1 - T0) * (i + 1) / nt
@@ -69,13 +71,21 @@ def revolution(left, right):
                 k = 0.45 + 0.25 * max(0.0, float(-n @ light))
             quads.append((float(cam.depth(np.mean(pts, axis=0))), pts, k))
     quads.sort(key=lambda q: q[0])
-    for _, pts, k in quads:
-        right.path(cam.project(np.array(pts)), color=tint("accent", k - 0.06), width=0.15, closed=True,
-                   fill=tint("accent", k))
+    flat = [cam.project(np.array(pts)) for _, pts, _ in quads]
+    covered = hidden(flat)
+    for n, (_, pts, k) in enumerate(quads):
+        if n not in covered:
+            right.path(flat[n], color=tint("accent", k - 0.06), width=0.15, closed=True, fill=tint("accent", k))
+    run = []
     for p, q in zip(CIRCLE, CIRCLE[1:]):
-        th = math.atan2(p[1], p[0])
-        if outer(TC, th) @ cam.eye > 0:
-            right.path([p, q], color="accent", width=1.0)
+        if outer(TC, math.atan2(p[1], p[0])) @ cam.eye > 0:
+            run = run or [p]
+            run.append(q)
+        elif run:
+            right.path(run, color="accent", width=1.0)
+            run = []
+    if run:
+        right.path(run, color="accent", width=1.0)
     right.path([r(T1, th) for th in np.linspace(0, 2 * math.pi, 121)], color="accent", width=0.4)
     right.arrow3((0, 0, T1), (0, 0, T1 + 0.9), color="muted", width=0.5, label="z", pos="above")
     right.label(r(TC, math.radians(-40)), r"t = 2", pos="below left")

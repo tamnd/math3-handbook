@@ -25,7 +25,7 @@ N = 12
 
 @figure("n2-saddle", size=(3.4, 2.4), view=(35, 24), alt=ALT)
 def saddle(a):
-    a.axes3((1.5, 1.5, 1.3))
+    a.axes3((2.2, 1.5, 1.3))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
@@ -36,5 +36,5 @@ def saddle(a):
         a.segment3((p, 0, f(p, 0)), (q, 0, f(q, 0)), color="accent", width=1.4)
         a.segment3((0, p, f(0, p)), (0, q, f(0, q)), color="ink", width=1.4)
     a.point((0, 0, 0))
-    a.label((1, 0, 1), "z = x^2", pos="right", size="footnotesize", color="accent")
+    a.label((1, 0, 1), "z = x^2", pos="above", size="footnotesize", color="accent")
     a.label((0, 1, -1), "z = -y^2", pos="right", size="footnotesize")

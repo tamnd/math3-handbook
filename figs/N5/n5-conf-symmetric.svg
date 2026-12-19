@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.51pt" height="160.48pt" viewBox="0 0 178.51 160.48">
 <!-- figure n5-conf-symmetric from figs/N5/n5-conf-symmetric.py, function symmetric; fig:conf-symmetric -->
-<metadata id="m3-figure">{"name": "n5-conf-symmetric", "source": "figs/N5/n5-conf-symmetric.py", "function": "symmetric", "labels": ["fig:conf-symmetric"], "sha256": "3efd04bf8e893df7b1ad129e9ed80be4a5ce008052748f189624bd094352d5cd", "alt": "The unit circle, a point z inside it and the point z* outside it on the same ray from 0. Three circles pass through both points, and each crosses the unit circle at right angles, as does the line through 0, z and z*."}</metadata>
+<metadata id="m3-figure">{"name": "n5-conf-symmetric", "source": "figs/N5/n5-conf-symmetric.py", "function": "symmetric", "labels": ["fig:conf-symmetric"], "sha256": "19467e1c2acaa2ef158c9fe2e82fd08fc4d91d0a8664514c35b59749792ed071", "alt": "The unit circle, a point z inside it and the point z* outside it on the same ray from 0. Three circles pass through both points, and each crosses the unit circle at right angles, as does the line through 0, z and z*."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,20 +67,25 @@
 <path fill="#1f2328" d="M 62.63 103.56 C 62.63 102.62 61.88 101.87 60.94 101.87 C 60.01 101.87 59.25 102.62 59.25 103.56 C 59.25 104.49 60.01 105.25 60.94 105.25 C 61.88 105.25 62.63 104.49 62.63 103.56 Z M 62.63 103.56 "/>
 <path fill="#1f2328" d="M 85.07 92.34 C 85.07 91.41 84.31 90.65 83.38 90.65 C 82.45 90.65 81.69 91.41 81.69 92.34 C 81.69 93.27 82.45 94.03 83.38 94.03 C 84.31 94.03 85.07 93.27 85.07 92.34 Z M 85.07 92.34 "/>
 <path fill="#1f2328" d="M 134.4 67.68 C 134.4 66.74 133.64 65.98 132.71 65.98 C 131.78 65.98 131.02 66.74 131.02 67.68 C 131.02 68.61 131.78 69.36 132.71 69.36 C 133.64 69.36 134.4 68.61 134.4 67.68 Z M 134.4 67.68 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 175 105.17 L 164.77 105.17 C 164.22 105.17 163.78 105.61 163.78 106.16 L 163.78 113.07 C 163.78 113.62 164.22 114.07 164.77 114.07 L 175 114.07 C 175.55 114.07 176 113.62 176 113.07 L 176 106.16 C 176 105.61 175.55 105.17 175 105.17 Z M 175 105.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="165.266" y="112.486"/>
 <use xlink:href="#glyph-0-1" x="170.512" y="112.486"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 58.34 1.98 L 47.63 1.98 C 47.08 1.98 46.64 2.43 46.64 2.97 L 46.64 9.77 C 46.64 10.32 47.08 10.76 47.63 10.76 L 58.34 10.76 C 58.89 10.76 59.33 10.32 59.33 9.77 L 59.33 2.97 C 59.33 2.43 58.89 1.98 58.34 1.98 Z M 58.34 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="48.127" y="9.253"/>
 <use xlink:href="#glyph-0-3" x="50.781" y="9.253"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 69.6 106.07 L 64.45 106.07 C 63.9 106.07 63.46 106.52 63.46 107.07 L 63.46 113.6 C 63.46 114.15 63.9 114.59 64.45 114.59 L 69.6 114.59 C 70.15 114.59 70.59 114.15 70.59 113.6 L 70.59 107.07 C 70.59 106.52 70.15 106.07 69.6 106.07 Z M 69.6 106.07 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="64.947" y="113.015"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.93 94.86 L 86.89 94.86 C 86.34 94.86 85.89 95.3 85.89 95.85 L 85.89 100.92 C 85.89 101.46 86.34 101.91 86.89 101.91 L 91.93 101.91 C 92.48 101.91 92.92 101.46 92.92 100.92 L 92.92 95.85 C 92.92 95.3 92.48 94.86 91.93 94.86 Z M 91.93 94.86 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="87.382" y="100.314"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 144.73 70.19 L 136.25 70.19 C 135.7 70.19 135.25 70.63 135.25 71.18 L 135.25 78.41 C 135.25 78.95 135.7 79.4 136.25 79.4 L 144.73 79.4 C 145.29 79.4 145.73 78.95 145.73 78.41 L 145.73 71.18 C 145.73 70.63 145.29 70.19 144.73 70.19 Z M 144.73 70.19 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="136.744" y="77.802"/>
 </g>

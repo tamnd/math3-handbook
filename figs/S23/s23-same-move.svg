@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.69pt" height="87.78pt" viewBox="0 0 203.69 87.78">
 <!-- figure s23-same-move from figs/S23/s23-same-move.py; fig:same-move -->
-<metadata id="m3-figure">{"name": "s23-same-move", "source": "figs/S23/s23-same-move.py", "function": "", "labels": ["fig:same-move"], "sha256": "24364edb177429e15a7201d2b33c65b7ece0c4490e76f4ca9f57cd1abea35344"}</metadata>
+<metadata id="m3-figure">{"name": "s23-same-move", "source": "figs/S23/s23-same-move.py", "function": "", "labels": ["fig:same-move"], "sha256": "304293e0d2270c7847a5e2959750ccf26f5f89df81fcbb2305cc91b6ba673d65"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,13 +30,13 @@
 <use xlink:href="#glyph-0-0" x="3.876" y="68.996"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-0-0" x="113.446" y="83.765"/>
+<use xlink:href="#glyph-0-0" x="127.941" y="83.765"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-1-0" x="120.432" y="80.038"/>
+<use xlink:href="#glyph-1-0" x="134.928" y="80.038"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-0-1" x="77.045" y="60.404"/>
+<use xlink:href="#glyph-0-1" x="72.145" y="60.404"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-0-1" x="190.148" y="75.282"/>
@@ -48,9 +48,9 @@
 <use xlink:href="#glyph-0-2" x="24.484" y="10.314"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-0-2" x="134.054" y="24.452"/>
+<use xlink:href="#glyph-0-2" x="147.735" y="24.452"/>
 </g>
 <g fill="#000000">
-<use xlink:href="#glyph-1-0" x="140.225" y="20.724"/>
+<use xlink:href="#glyph-1-0" x="153.906" y="20.724"/>
 </g>
 </svg>

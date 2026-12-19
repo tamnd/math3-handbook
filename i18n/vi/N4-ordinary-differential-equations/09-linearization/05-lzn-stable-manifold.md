@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Hartman-Grobman nói rằng các điểm mà nghiệm của chúng dần tới một điểm cân bằng hyperbolic tạo thành một bản sao tô pô của $E^s$. Mục này chứng minh nhiều hơn: chúng tạo thành một mặt trơn, đồ thị của một hàm trơn trên $E^s$, tiếp xúc với $E^s$ tại điểm cân bằng. Các đa tạp ổn định và không ổn định này sắp xếp chân dung pha. Trong ví dụ cạnh tranh, chúng tách hai kết cục, và chúng có thể được tính bằng phương pháp Runge-Kutta của Chương 1.
+Định lý Hartman-Grobman nói rằng các điểm mà nghiệm của chúng dần tới một điểm cân bằng hyperbolic tạo thành một bản sao tôpô của $E^s$. Mục này chứng minh nhiều hơn: chúng tạo thành một mặt trơn, đồ thị của một hàm trơn trên $E^s$, tiếp xúc với $E^s$ tại điểm cân bằng. Các đa tạp ổn định và không ổn định này sắp xếp chân dung pha. Trong ví dụ cạnh tranh, chúng tách hai kết cục, và chúng có thể được tính bằng phương pháp Runge-Kutta của Chương 1.
 
 ## Tập ổn định
 

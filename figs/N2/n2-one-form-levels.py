@@ -63,6 +63,6 @@ def one_form_levels(a, b):
     for k in range(1, 9):
         b.circle((0, 0), math.sqrt(k), color="muted", width=0.5)
     b.curve([gam(t) for t in TS], color="accent", arrow="->")
-    b.point(gam(0), r"f = 1", pos="below", r=1.4)
+    b.point(gam(0), r"f = 1", pos="above right", r=1.4)
     b.point(gam(1), r"f = 8", pos="right", r=1.4)
     b.caption = r"$df$ for $f = x^2 + y^2$"

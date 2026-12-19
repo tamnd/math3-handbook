@@ -107,6 +107,6 @@ def tikz() -> str:
         for j in range(n):
             out.append(vec(s[j], s[j + 1], "accent" if j == 0 else "ink", dx))
         out += [dot(0, dx=dx), lab(0, r"$0$", "below left", dx=dx), lab(0.5, r"$1$", "below", "accent", dx),
-                lab((s[1] + s[2]) / 2, r"$z$", "right", dx=dx)]
+                lab((s[1] + s[2]) / 2, r"$z$", "below right", dx=dx)]
         out.append(panelcap(dx + (0.5 if n == 5 else 0.5), -0.45, f"({'ab'[k]}) $n = {n}$"))
     return "\n".join(out)

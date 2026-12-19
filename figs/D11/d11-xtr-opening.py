@@ -77,5 +77,5 @@ def opening(c):
         c.point(sc(p), r=2.0)
     c.segment(sc(G), sc(FOOT), color="accent", width=1.0)
     c.right_angle(sc(FOOT), sc(MA), sc(G), s=4.0)
-    c.label(sc(G), "P", pos="below right", size="footnotesize")
+    c.label(sc(G), "P", pos="right", size="footnotesize", gap=6)
     c.label((k * (float(MA[0]) + 0.35 * 3), k * float(MA[1])), r"\ell", pos="right", size="footnotesize")

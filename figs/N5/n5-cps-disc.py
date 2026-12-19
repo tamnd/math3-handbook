@@ -20,10 +20,19 @@ ALT = ("A shaded unit disc about 0 with its boundary circle. Hollow points at i 
        "1/(1 + z^2) is not defined. The interval from -1 to 1 on the real axis is drawn thick.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-disc", size=(HALF, 2.0), aspect="equal", alt=ALT)
 def disc(a):
     a.view(-1.6, 1.6, -1.45, 1.45)
-    a.axes(-1.5, 1.5, -1.35, 1.35, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 1],
+    halo_axes(a, -1.5, 1.5, -1.35, 1.35, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 1],
            yticks=[])
     pts = [(RADIUS * math.cos(2 * math.pi * i / 144), RADIUS * math.sin(2 * math.pi * i / 144)) for i in range(144)]
     a.region(pts, color="accent", edge="accent")

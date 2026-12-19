@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="101.64pt" viewBox="0 0 301.77 101.64">
 <!-- figure a1-fourier-projection from figs/A1/a1-fourier-projection.py, function projection; fig:fourier-projection -->
-<metadata id="m3-figure">{"name": "a1-fourier-projection", "source": "figs/A1/a1-fourier-projection.py", "function": "projection", "labels": ["fig:fourier-projection"], "sha256": "11dbfce915fb557ba4e0de0fc9c8dca5459b0c763d58295037c8f26711170fd2", "alt": "A plane drawn in perspective, spanned by two directions labelled sin t and sin 3t. A long arrow f leaves the origin and ends a little above the plane. Its projection p lies in the plane, mostly along sin t and a little along sin 3t, and a short dashed segment from p up to f meets the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fourier-projection", "source": "figs/A1/a1-fourier-projection.py", "function": "projection", "labels": ["fig:fourier-projection"], "sha256": "83185a4a044778c86efc34b6200d7d7d87d0d9de547d0f6c4e3e447cd6f5eda2", "alt": "A plane drawn in perspective, spanned by two directions labelled sin t and sin 3t. A long arrow f leaves the origin and ends a little above the plane. Its projection p lies in the plane, mostly along sin t and a little along sin 3t, and a short dashed segment from p up to f meets the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,21 +70,21 @@
 <path fill="#962c54" stroke-width="0.921" stroke="#962c54" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.996, 0.013, 0.013, -0.996, 230.424, 55.696)"/>
 <path fill="#1f2328" d="M 40.33 53.17 C 40.33 52.24 39.58 51.48 38.64 51.48 C 37.71 51.48 36.96 52.24 36.96 53.17 C 36.96 54.1 37.71 54.86 38.64 54.86 C 39.58 54.86 40.33 54.1 40.33 53.17 Z M 40.33 53.17 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="246.582" y="92.189"/>
-<use xlink:href="#glyph-0-1" x="250.067" y="92.189"/>
-<use xlink:href="#glyph-0-2" x="252.488" y="92.189"/>
+<use xlink:href="#glyph-0-0" x="246.582" y="78.566"/>
+<use xlink:href="#glyph-0-1" x="250.067" y="78.566"/>
+<use xlink:href="#glyph-0-2" x="252.488" y="78.566"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="258.82" y="92.189"/>
+<use xlink:href="#glyph-1-0" x="258.82" y="78.566"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="51.076" y="19.577"/>
-<use xlink:href="#glyph-0-1" x="54.56" y="19.577"/>
-<use xlink:href="#glyph-0-2" x="56.982" y="19.577"/>
+<use xlink:href="#glyph-0-0" x="77.279" y="25.725"/>
+<use xlink:href="#glyph-0-1" x="80.764" y="25.725"/>
+<use xlink:href="#glyph-0-2" x="83.185" y="25.725"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="63.314" y="19.577"/>
-<use xlink:href="#glyph-1-0" x="67.468" y="19.577"/>
+<use xlink:href="#glyph-1-1" x="89.517" y="25.725"/>
+<use xlink:href="#glyph-1-0" x="93.672" y="25.725"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-2-0" x="239.077" y="62.948"/>

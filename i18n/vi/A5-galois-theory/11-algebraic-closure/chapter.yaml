@@ -1,0 +1,9 @@
+title: Bao đóng đại số và cơ sở siêu việt
+budget: 28
+concepts: [algebraically-closed-field, algebraic-closure, transcendental-number, liouville-number, algebraically-independent, transcendence-basis, transcendence-degree, purely-transcendental-extension, luroth-theorem]
+figures: [a5-aclo-opening, a5-aclo-artin, a5-aclo-fpbar, a5-aclo-diagonal, a5-aclo-liouville, a5-aclo-exchange, a5-aclo-tower, a5-aclo-circle]
+sources: [steinitz1910, lang2002, liouville1844, cantor1874, hermite1873, lindemann1882, luroth1876, dummitfoote2004, mathlib2026]
+source: content/A5-galois-theory/11-algebraic-closure/chapter.yaml
+source_hash: "dfae66a4"
+translator: agent
+reviewed_by: ""

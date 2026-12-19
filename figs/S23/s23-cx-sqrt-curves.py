@@ -156,7 +156,7 @@ def tikz() -> str:
         out.append(rf"\draw[curve, ink] plot coordinates {{{pts}}};")
         out.append(curve(lambda x: 2 / x, s * 0.48, s * L, opt="curve, muted"))
     out += [dot((2, 1), "accent", r=2.4), dot((-2, -1), "accent", r=2.4),
-            lab((2, 1), "$(2, 1)$", "below left=3pt", "accent"), lab((-2, -1), "$(-2, -1)$", "above right=3pt", "accent")]
+            lab((2, 1), "$(2, 1)$", "below left=-2pt and 6pt", "accent"), lab((-2.4, -1.15), "$(-2, -1)$", "left=0pt", "accent")]
     out += [lab((math.sqrt(3 + 3.5 ** 2), 3.5), r"$x^2 - y^2 = 3$", "right"),
-            lab((L, 2 / L), r"$xy = 2$", "above", "muted")]
+            lab((L, 2 / L), r"$xy = 2$", "right", "muted")]
     return "\n".join(out)

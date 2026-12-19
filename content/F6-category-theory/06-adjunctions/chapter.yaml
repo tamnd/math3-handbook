@@ -1,0 +1,5 @@
+title: Adjunctions
+budget: 34
+concepts: [adjunction, left-adjoint, right-adjoint, adjunction-unit, adjunction-counit, triangle-identities, universal-arrow, reflective-subcategory, galois-connection, adjoint-equivalence]
+figures: [f6-adj-free, f6-adj-hom-sets, f6-adj-triangles, f6-adj-gallery, f6-adj-diagonal, f6-adj-exponential, f6-adj-stone-cech, f6-adj-preserves, f6-adj-closure, f6-adj-galois]
+sources: [kan1958, ore1944, lawvere1969, freyd1964, freyd1970, maclane1998, riehl2016, leinster2014, mathlib2026]
