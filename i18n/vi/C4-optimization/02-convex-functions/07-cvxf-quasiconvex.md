@@ -29,7 +29,7 @@ $$ f((1 - t) x + t y) \le \max \big( f(x), f(y) \big) . $$ {#eq:cvxf-quasiconvex
 Cho các tập mức dưới là lồi, và đặt $\alpha = \max(f(x), f(y))$. Cả $x$ và $y$ đều nằm trong tập mức dưới tại $\alpha$, nên điểm $(1 - t) x + t y$ nằm trong tập đó. Ngược lại, nếu @eq:cvxf-quasiconvex đúng và $f(x), f(y) \le \alpha$ thì $f((1 - t) x + t y) \le \alpha$.
 :::
 
-Một hàm tựa lồi có thể có các điểm cực tiểu địa phương không phải là toàn cục, như trên một phần nằm ngang của $\lceil x \rceil$, và các điểm với $\nabla f(x) = 0$ không phải là điểm cực tiểu, như $x^3$ tại $0$. Vậy lý thuyết cấp một của @sec:cvxf-first-order không chuyển sang được. Với mỗi $\alpha$, câu hỏi "có $x$ nào với $f(x) \le \alpha$ không?" là một bài toán chấp nhận được lồi. Khi đó phương pháp chia đôi theo $\alpha$ tìm được $\min f$: nếu tập tại mức $\alpha$ rỗng thì cực tiểu lớn hơn $\alpha$, và nếu không thì nó không vượt quá $\alpha$.
+Một hàm tựa lồi có thể có các điểm cực tiểu địa phương không phải là toàn cục, như trên một phần nằm ngang của $\lceil x \rceil$, và các điểm với $\nabla f(x) = 0$ không phải là điểm cực tiểu, như $x^3$ tại $0$. Vậy lý thuyết cấp một của @sec:cvxf-first-order không còn áp dụng được. Với mỗi $\alpha$, câu hỏi "có $x$ nào với $f(x) \le \alpha$ không?" là một bài toán khả thi lồi. Khi đó phương pháp chia đôi theo $\alpha$ tìm được $\min f$: nếu tập tại mức $\alpha$ rỗng thì cực tiểu lớn hơn $\alpha$, và nếu không thì nó không vượt quá $\alpha$.
 
 Hàm phân tuyến tính $f(x) = (a^{\mathsf T} x + b) / (c^{\mathsf T} x + d)$ trên nửa không gian $c^{\mathsf T} x + d > 0$ là ví dụ chính. Tập mức dưới của nó tại $\alpha$ là
 $$ \{ x : a^{\mathsf T} x + b \le \alpha (c^{\mathsf T} x + d) , \ c^{\mathsf T} x + d > 0 \} , $$
@@ -49,7 +49,7 @@ Vậy $f$ lõm loga khi $-\log f$ lồi. Khi đó $-\log f$ tựa lồi, và cá
 3. Hàm logistic $\sigma(u) = 1 / (1 + e^{-u})$ là lõm loga, vì $-\log \sigma(u) = \log(1 + e^{-u})$ lồi.
 4. Tích của các hàm lõm loga là lõm loga, vì các logarit cộng lại.
 
-Tổng của các hàm lõm loga không nhất thiết lõm loga: tổng của hai mật độ chuẩn có tâm cách xa nhau có hai đỉnh, và các tập mức trên của nó không lồi. Một sự kiện sâu hơn là định lý Prékopa: nếu $f(x, y)$ lõm loga trên $\mathbb{R}^n \times \mathbb{R}^m$ thì $\int f(x, y) \, dy$ lõm loga theo $x$ [@boyd2004, Section 3.5].
+Tổng của các hàm lõm loga không nhất thiết lõm loga: tổng của hai mật độ chuẩn có tâm cách xa nhau có hai đỉnh, và các tập mức trên của nó không lồi. Một kết quả sâu hơn là định lý Prékopa: nếu $f(x, y)$ lõm loga trên $\mathbb{R}^n \times \mathbb{R}^m$ thì $\int f(x, y) \, dy$ lõm loga theo $x$ [@boyd2004, Section 3.5].
 
 ::: check chk:cvxf-quasiconvex
 Hàm $f(x) = x_1 x_2$ có tựa lồi trên $\mathbb{R}^2$ không? Nó có tựa lồi trên góc phần tư $x_1, x_2 > 0$ không? Nó có lõm loga ở đó không?

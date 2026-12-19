@@ -20,7 +20,7 @@ Kiểm tra trực tiếp @eq:cvxf-convex cho mỗi hàm mới là chậm. Như v
 2. Ánh xạ $x \mapsto Ax + b$ biến $(1 - t) x + t y$ thành $(1 - t)(Ax + b) + t (Ay + b)$. Vậy $g((1 - t) x + t y) = f((1 - t)(Ax + b) + t(Ay + b)) \le (1 - t) g(x) + t g(y)$.
 :::
 
-Vậy $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ với $\lambda \ge 0$ và $\operatorname{lse}(Ax + b)$ là lồi. Hàm thứ hai là hàm phạt ridge của thống kê, và nó trở lại trong @sec:cvxf-strong-smooth.
+Vậy $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ với $\lambda \ge 0$ và $\operatorname{lse}(Ax + b)$ là lồi. Hàm thứ hai là bình phương tối thiểu với hàm phạt ridge của thống kê, và nó trở lại trong @sec:cvxf-strong-smooth.
 
 ## Cực đại và cận trên đúng
 
@@ -29,10 +29,10 @@ Cho $f_i$ lồi với mỗi $i$ trong một tập $I$, có thể vô hạn. Khi 
 :::
 
 ::: proof
-Trên đồ thị của $f$ là giao của các trên đồ thị: $f(x) \le s$ khi và chỉ khi $f_i(x) \le s$ với mỗi $i$. Giao của các tập lồi là lồi, nên @prop:cvxf-epigraph-convex áp dụng được.
+Tập trên đồ thị của $f$ là giao của các tập trên đồ thị: $f(x) \le s$ khi và chỉ khi $f_i(x) \le s$ với mỗi $i$. Giao của các tập lồi là lồi, nên @prop:cvxf-epigraph-convex áp dụng được.
 :::
 
-Do đó cận trên đúng của các hàm afin là lồi. @fig:cvxf-max-affine vẽ trường hợp năm hàm afin trên $\mathbb{R}$. Chương 1 cho một chiều ngược lại: theo @prop:cvxs-intersection-halfspaces, một tập lồi đóng là giao của các nửa không gian chứa nó, và @sec:cvxf-conjugate áp dụng điều này cho trên đồ thị.
+Do đó cận trên đúng của các hàm afin là lồi. @fig:cvxf-max-affine vẽ trường hợp năm hàm afin trên $\mathbb{R}$. Chương 1 cho một chiều ngược lại: theo @prop:cvxs-intersection-halfspaces, một tập lồi đóng là giao của các nửa không gian chứa nó, và @sec:cvxf-conjugate áp dụng điều này cho tập trên đồ thị.
 
 ::: figure fig:cvxf-max-affine {fig=c4-cvxf-max-affine width=0.8}
 Cực đại của năm hàm afin $-2x - 3$, $-x - 1$, $\frac12$, $x - 1$ và $2x - 4$ là một hàm lồi tuyến tính từng khúc. Đồ thị của nó có các góc $(-2, 1)$, $(-\frac32, \frac12)$, $(\frac32, \frac12)$ và $(3, 2)$, tại đó mảnh tích cực thay đổi. Các độ dốc $-2$, $-1$, $0$, $1$, $2$ tăng từ trái sang phải.

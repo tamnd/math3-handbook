@@ -19,7 +19,7 @@ Cho $f \colon \mathbb{R} \to \mathbb{R}$ liên tục. Chứng minh rằng $f$ t�
 :::
 
 ::: exercise exr:cvxf-monotone-convex {level=2}
-Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi với $\langle \nabla f(x) - \nabla f(y), x - y \rangle \ge 0$ với mọi $x, y$. Chứng minh rằng $f$ lồi. Hạn chế $f$ lên một đường thẳng, $\varphi(t) = f(x + t(y - x))$, chứng minh rằng $\varphi'$ không giảm, và nhắc lại từ N1 rằng một hàm khả vi một biến có đạo hàm không giảm là lồi.
+Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi với $\langle \nabla f(x) - \nabla f(y), x - y \rangle \ge 0$ với mọi $x, y$. Chứng minh rằng $f$ lồi. Thu hẹp $f$ lên một đường thẳng, $\varphi(t) = f(x + t(y - x))$, chứng minh rằng $\varphi'$ không giảm, và nhắc lại từ N1 rằng một hàm khả vi một biến có đạo hàm không giảm là lồi.
 :::
 
 ::: exercise exr:cvxf-logistic {level=2}
@@ -43,7 +43,7 @@ Cho $\lVert \cdot \rVert$ là một chuẩn trên $\mathbb{R}^n$ với chuẩn �
 :::
 
 ::: exercise exr:cvxf-subdifferential-sum {level=2}
-Cho $f_1, f_2$ lồi và hữu hạn trên $\mathbb{R}^n$. Chứng minh các bao hàm $\partial f_1(x) + \partial f_2(x) \subseteq \partial (f_1 + f_2)(x)$, $A^{\mathsf T} \partial \phi(Ax + b) \subseteq \partial h(x)$ với $h(x) = \phi(Ax + b)$ và $\phi$ như trong quy tắc 4, và, khi $f_1(x) = f_2(x)$, bao hàm của bao lồi của $\partial f_1(x) \cup \partial f_2(x)$ trong $\partial \max(f_1, f_2)(x)$.
+Cho $f_1, f_2$ lồi và hữu hạn trên $\mathbb{R}^n$. Chứng minh các bao hàm $\partial f_1(x) + \partial f_2(x) \subseteq \partial (f_1 + f_2)(x)$, $A^{\mathsf T} \partial \phi(Ax + b) \subseteq \partial h(x)$ với $h(x) = \phi(Ax + b)$ và $\phi$ như trong quy tắc 4, và, khi $f_1(x) = f_2(x)$, bao hàm thức: bao lồi của $\partial f_1(x) \cup \partial f_2(x)$ nằm trong $\partial \max(f_1, f_2)(x)$.
 :::
 
 ::: exercise exr:cvxf-linear-fractional {level=2}
@@ -79,7 +79,7 @@ Chứng minh phần 2 của @thm:cvxf-first-order. Cho $f$ khả vi trên một 
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-Chứng minh @thm:cvxf-continuity theo ba bước nêu sau nó. Ở bước 1, chọn $\delta$ sao cho các đỉnh $x \pm \delta e_i$ nằm trong phần trong của $\operatorname{dom} f$, và dùng đa diện chéo với các đỉnh này, đa diện chứa quả cầu $B(x, \delta / \sqrt{n})$, cùng sự kiện rằng mỗi điểm của nó là một tổ hợp lồi của các đỉnh. Ở bước 3, với $y, z \in B(x, r)$ và $y \ne z$, đặt $w = z + r (z - y) / \lVert z - y \rVert$, và viết $z$ thành một tổ hợp lồi của $y$ và $w$.
+Chứng minh @thm:cvxf-continuity theo ba bước nêu sau nó. Ở bước 1, chọn $\delta$ sao cho các đỉnh $x \pm \delta e_i$ nằm trong phần trong của $\operatorname{dom} f$, và dùng đa diện chéo với các đỉnh này, đa diện chứa quả cầu $B(x, \delta / \sqrt{n})$, cùng tính chất rằng mỗi điểm của nó là một tổ hợp lồi của các đỉnh. Ở bước 3, với $y, z \in B(x, r)$ và $y \ne z$, đặt $w = z + r (z - y) / \lVert z - y \rVert$, và viết $z$ thành một tổ hợp lồi của $y$ và $w$.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}

@@ -17,7 +17,7 @@ The Hessian is the matrix with the rows $(2, 1)$ and $(1, 2)$, with the eigenval
 :::
 
 ::: answer chk:cvxf-strong-smooth
-The Hessian has the rows $(4, 2)$ and $(2, 4)$ and the eigenvalues $2$ and $6$. So $\mu = 2$, $L = 6$ and $\kappa = 3$. At $x = (1, 0)$, $f(x) = 2$ and $\nabla f(x) = (4, 2)$. The descent lemma says $f(0, 0) \le 2 + \langle (4, 2), (-1, 0) \rangle + 3 \cdot 1 = 1$, and indeed $f(0, 0) = 0$.
+The Hessian has the rows $(4, 2)$ and $(2, 4)$ and the eigenvalues $2$ and $6$. So $\mu = 2$, $L = 6$ and $\kappa = 3$. At $p = (1, 0)$, $f(p) = 2$ and $\nabla f(p) = (4, 2)$. The descent lemma says $f(0, 0) \le 2 + \langle (4, 2), (-1, 0) \rangle + 3 \cdot 1 = 1$, and indeed $f(0, 0) = 0$.
 :::
 
 ::: answer chk:cvxf-subgradients
@@ -65,7 +65,7 @@ With $y = x$, @eq:cvxf-fenchel-young gives $2 f(x) \ge \lVert x \rVert^2$, so $f
 :::
 
 ::: solution exr:cvxf-subdifferential-sum
-For $g_i \in \partial f_i(x)$, add the two inequalities @eq:cvxf-subgradient. For $g \in \partial f_1(Ax + b)$, $f_1(Ay + b) \ge f_1(Ax + b) + \langle g, A(y - x) \rangle = h(x) + \langle A^{\mathsf T} g, y - x \rangle$. For the maximum $f$, if $g_i \in \partial f_i(x)$, then $f(y) \ge f_i(y) \ge f(x) + \langle g_i, y - x \rangle$, since $f_i(x) = f(x)$. Combine the two inequalities with the weights $1 - t$ and $t$. Since both subdifferentials are convex, these combinations make up the whole hull.
+For $g_i \in \partial f_i(x)$, add the two inequalities @eq:cvxf-subgradient. For $g \in \partial \phi(Ax + b)$, $\phi(Ay + b) \ge \phi(Ax + b) + \langle g, A(y - x) \rangle = h(x) + \langle A^{\mathsf T} g, y - x \rangle$. For the maximum $f$, if $g_i \in \partial f_i(x)$, then $f(y) \ge f_i(y) \ge f(x) + \langle g_i, y - x \rangle$, since $f_i(x) = f(x)$. Combine the two inequalities with the weights $1 - t$ and $t$. Since both subdifferentials are convex, these combinations make up the whole hull.
 :::
 
 ::: solution exr:cvxf-linear-fractional

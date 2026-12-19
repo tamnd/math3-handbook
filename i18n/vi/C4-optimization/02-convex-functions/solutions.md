@@ -17,11 +17,11 @@ Chuẩn $\lVert x \rVert$ lồi và $1 - x_1$ là afin, nên cực đại của 
 :::
 
 ::: answer chk:cvxf-first-order
-Ma trận Hesse là ma trận với các hàng $(2, 1)$ và $(1, 2)$, có các giá trị riêng $1$ và $3$. Nó xác định dương, nên $f$ lồi ngặt. Gradient $(2x + y - 3, \ x + 2y)$ bằng không tại $(2, -1)$, và $f(2, -1) = 4 - 2 + 1 - 6 = -3$ là giá trị cực tiểu.
+Ma trận Hesse là ma trận với các hàng $(2, 1)$ và $(1, 2)$, có các trị riêng $1$ và $3$. Nó xác định dương, nên $f$ lồi ngặt. Gradient $(2x + y - 3, \ x + 2y)$ bằng không tại $(2, -1)$, và $f(2, -1) = 4 - 2 + 1 - 6 = -3$ là giá trị cực tiểu.
 :::
 
 ::: answer chk:cvxf-strong-smooth
-Ma trận Hesse có các hàng $(4, 2)$ và $(2, 4)$ và các giá trị riêng $2$ và $6$. Vậy $\mu = 2$, $L = 6$ và $\kappa = 3$. Tại $x = (1, 0)$, $f(x) = 2$ và $\nabla f(x) = (4, 2)$. Bổ đề giảm nói rằng $f(0, 0) \le 2 + \langle (4, 2), (-1, 0) \rangle + 3 \cdot 1 = 1$, và quả thật $f(0, 0) = 0$.
+Ma trận Hesse có các hàng $(4, 2)$ và $(2, 4)$ và các trị riêng $2$ và $6$. Vậy $\mu = 2$, $L = 6$ và $\kappa = 3$. Tại $p = (1, 0)$, $f(p) = 2$ và $\nabla f(p) = (4, 2)$. Bổ đề giảm nói rằng $f(0, 0) \le 2 + \langle (4, 2), (-1, 0) \rangle + 3 \cdot 1 = 1$, và quả thật $f(0, 0) = 0$.
 :::
 
 ::: answer chk:cvxf-subgradients
@@ -54,8 +54,8 @@ Trên $\mathbb{R}$, các tập lồi là các khoảng. Nếu $f$ có một tron
 
 ::: solution exr:cvxf-logistic
 1. $\nabla \ell(x) = -b \sigma(-u) a$, vì $\frac{d}{du} \log(1 + e^{-u}) = -\sigma(-u)$. Lấy đạo hàm lần nữa, với $\sigma' = \sigma (1 - \sigma)$ và $b^2 = 1$, ta được $\sigma(-u)(1 - \sigma(-u)) a a^{\mathsf T} = \sigma(u) \sigma(-u) a a^{\mathsf T}$.
-2. Thừa số $p(1 - p)$ với $p = \sigma(u)$ nằm trong $(0, \frac14]$, và $a a^{\mathsf T}$ có các giá trị riêng $\lVert a \rVert^2$ và 0. Vậy $0 \preceq \nabla^2 \ell \preceq \frac14 \lVert a \rVert^2 I$, và @prop:cvxf-hessian-bounds cho $L = \frac14 \lVert a \rVert^2$. Tại $x = 0$ cận đạt được, nên không có $L$ nhỏ hơn nào dùng được.
-3. Với $n \ge 2$, ma trận Hesse có giá trị riêng $0$ theo các hướng trực giao với $a$. Với $n = 1$, $\sigma(u) \sigma(-u) \to 0$ khi $u \to \infty$. Trong cả hai trường hợp, không có $\mu > 0$ nào chặn dưới ma trận Hesse. Với số hạng ridge, $\mu = \lambda$ và $L = \frac14 \lVert a \rVert^2 + \lambda$.
+2. Thừa số $p(1 - p)$ với $p = \sigma(u)$ nằm trong $(0, \frac14]$, và $a a^{\mathsf T}$ có các trị riêng $\lVert a \rVert^2$ và 0. Vậy $0 \preceq \nabla^2 \ell \preceq \frac14 \lVert a \rVert^2 I$, và @prop:cvxf-hessian-bounds cho $L = \frac14 \lVert a \rVert^2$. Tại $x = 0$ cận đạt được, nên không có $L$ nhỏ hơn nào dùng được.
+3. Với $n \ge 2$, ma trận Hesse có trị riêng $0$ theo các hướng trực giao với $a$. Với $n = 1$, $\sigma(u) \sigma(-u) \to 0$ khi $u \to \infty$. Trong cả hai trường hợp, không có $\mu > 0$ nào chặn dưới ma trận Hesse. Với số hạng ridge, $\mu = \lambda$ và $L = \frac14 \lVert a \rVert^2 + \lambda$.
 :::
 
 ::: solution exr:cvxf-self-conjugate
@@ -69,7 +69,7 @@ Với $y = x$, @eq:cvxf-fenchel-young cho $2 f(x) \ge \lVert x \rVert^2$, nên $
 :::
 
 ::: solution exr:cvxf-subdifferential-sum
-Với $g_i \in \partial f_i(x)$, cộng hai bất đẳng thức @eq:cvxf-subgradient. Với $g \in \partial f_1(Ax + b)$, $f_1(Ay + b) \ge f_1(Ax + b) + \langle g, A(y - x) \rangle = h(x) + \langle A^{\mathsf T} g, y - x \rangle$. Với cực đại $f$, nếu $g_i \in \partial f_i(x)$ thì $f(y) \ge f_i(y) \ge f(x) + \langle g_i, y - x \rangle$, vì $f_i(x) = f(x)$. Tổ hợp hai bất đẳng thức với các trọng số $1 - t$ và $t$. Vì cả hai dưới vi phân đều lồi, các tổ hợp này tạo thành toàn bộ bao lồi.
+Với $g_i \in \partial f_i(x)$, cộng hai bất đẳng thức @eq:cvxf-subgradient. Với $g \in \partial \phi(Ax + b)$, $\phi(Ay + b) \ge \phi(Ax + b) + \langle g, A(y - x) \rangle = h(x) + \langle A^{\mathsf T} g, y - x \rangle$. Với cực đại $f$, nếu $g_i \in \partial f_i(x)$ thì $f(y) \ge f_i(y) \ge f(x) + \langle g_i, y - x \rangle$, vì $f_i(x) = f(x)$. Tổ hợp hai bất đẳng thức với các trọng số $1 - t$ và $t$. Vì cả hai dưới vi phân đều lồi, các tổ hợp này tạo thành toàn bộ bao lồi.
 :::
 
 ::: solution exr:cvxf-linear-fractional
@@ -78,7 +78,7 @@ Với $x \in P$, cặp $s = 1/(c^{\mathsf T} x + d) > 0$ và $z = sx$ thỏa mã
 
 ::: solution exr:cvxf-legendre-compute
 1. Sai số lớn nhất cỡ $5 \cdot 10^{-5}$, gần $y = \pm 4$. Điểm cực đại $x^* = \operatorname{sign}(y) \sqrt{\lvert y \rvert}$ của $yx - f(x)$ cách lưới không quá $h/2$, với $h = 0.01$, nên sai số không vượt quá $\frac12 f''(x^*) (h/2)^2 = \lvert x^* \rvert h^2 / 4$, lớn nhất tại $\lvert x^* \rvert = 2$.
-2. Song liên hợp là bao lồi của $\cos$ trên $[0, 4\pi]$. Nó bằng $-1$ trên $[\pi, 3\pi]$, và trên $[0, \pi]$ nó là đường thẳng từ $(0, 1)$ tiếp xúc với đồ thị tại nghiệm $x_0 \approx 2.331$ của $1 - \cos x = x \sin x$, tiếp theo là chính $\cos$. Hai hàm trùng nhau trên $[x_0, \pi]$, trên $[3\pi, 4\pi - x_0]$ với $4\pi - x_0 \approx 10.235$, và tại hai đầu mút $0$ và $4\pi$.
+2. Song liên hợp là bao lồi của hàm $\cos$ trên $[0, 4\pi]$. Nó bằng $-1$ trên $[\pi, 3\pi]$, và trên $[0, \pi]$ nó là đường thẳng từ $(0, 1)$ tiếp xúc với đồ thị tại nghiệm $x_0 \approx 2.331$ của $1 - \cos x = x \sin x$, tiếp theo là chính $\cos$. Hai hàm trùng nhau trên $[x_0, \pi]$, trên $[3\pi, 4\pi - x_0]$ với $4\pi - x_0 \approx 10.235$, và tại hai đầu mút $0$ và $4\pi$.
 :::
 
 ::: solution exr:cvxf-lean-convex
@@ -104,7 +104,7 @@ Bước 1. Mỗi điểm của đa diện chéo $S$ với các đỉnh $x \pm \d
 :::
 
 ::: solution exr:cvxf-cocoercive-proof
-1. $g$ khác $f$ một hàm tuyến tính, nên nó lồi và L-trơn với $\nabla g(z) = \nabla f(z) - \nabla f(x)$, bằng không tại $z = x$. Theo @thm:cvxf-first-order, $x$ cực tiểu hóa $g$.
+1. $g$ sai khác $f$ một hàm tuyến tính, nên nó lồi và L-trơn với $\nabla g(z) = \nabla f(z) - \nabla f(x)$, bằng không tại $z = x$. Theo @thm:cvxf-first-order, $x$ cực tiểu hóa $g$.
 2. Theo @eq:cvxf-sufficient-decrease cho $g$ tại $y$, $g(x) \le g\big(y - \frac1L \nabla g(y)\big) \le g(y) - \frac{1}{2L} \lVert \nabla f(y) - \nabla f(x) \rVert^2$. Viết ra $g(x)$ và $g(y)$.
 3. Làm tương tự khi đổi chỗ $x$ và $y$ ta được $f(y) \le f(x) - \langle \nabla f(y), x - y \rangle - \frac{1}{2L} \lVert \nabla f(x) - \nabla f(y) \rVert^2$. Tổng của hai bất đẳng thức là @eq:cvxf-cocoercive.
 :::

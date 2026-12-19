@@ -14,7 +14,7 @@ Trong mục này $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ lồi
 Một hàm lồi $f$ liên tục trên phần trong của $\operatorname{dom} f$. Chính xác hơn, mỗi điểm trong $x$ có một quả cầu $B(x, 2r)$ nằm trong miền xác định, trên đó $f \le M$, và $f$ là Lipschitz với hằng số $2 (M - f(x)) / r$ trên $B(x, r)$.
 :::
 
-Chứng minh có ba bước, và @exr:cvxf-continuity-proof yêu cầu các bước đó. Thứ nhất, $f$ bị chặn trên trên đa diện chéo có các đỉnh $x \pm \delta e_i$ nằm trong miền xác định, nhờ các giá trị của nó tại các đỉnh và bất đẳng thức Jensen, và do đó bị chặn trên trên một quả cầu nằm trong đa diện chéo đó. Thứ hai, $f$ bị chặn dưới trên quả cầu, vì $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Thứ ba, độ dốc của $f$ dọc theo mỗi đoạn thẳng trong $B(x, r)$ được kiểm soát bởi hai cận chia cho khoảng cách $r$ đến biên của $B(x, 2r)$. Trên biên của miền xác định, tính liên tục có thể không còn: hàm bằng $0$ trên $(0, 1)$ và bằng $1$ tại $0$ và $1$ là lồi trên $[0, 1]$.
+Chứng minh có ba bước, và @exr:cvxf-continuity-proof yêu cầu các bước đó. Thứ nhất, $f$ bị chặn trên trong đa diện chéo có các đỉnh $x \pm \delta e_i$ nằm trong miền xác định, nhờ các giá trị của nó tại các đỉnh và bất đẳng thức Jensen, và do đó bị chặn trên trong một quả cầu nằm trong đa diện chéo đó. Thứ hai, $f$ bị chặn dưới trên quả cầu, vì $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Thứ ba, độ dốc của $f$ dọc theo mỗi đoạn thẳng trong $B(x, r)$ được kiểm soát bởi hai cận chia cho khoảng cách $r$ đến biên của $B(x, 2r)$. Trên biên của miền xác định, tính liên tục có thể không còn: hàm bằng $0$ trên $(0, 1)$ và bằng $1$ tại $0$ và $1$ là lồi trên $[0, 1]$.
 
 ::: definition def:cvxf-subgradient (Dưới gradient và dưới vi phân)
 Cho $x \in \operatorname{dom} f$. Một vectơ $g \in \mathbb{R}^n$ là một **dưới gradient** của $f$ tại $x$ khi
@@ -22,7 +22,7 @@ $$ f(y) \ge f(x) + \langle g, y - x \rangle \qquad \text{với mọi } y \in \ma
 Tập $\partial f(x)$ của mọi dưới gradient của $f$ tại $x$ là **dưới vi phân** của $f$ tại $x$.
 :::
 
-Theo ngôn ngữ của Chương 1, $g$ là một dưới gradient tại $x$ khi siêu phẳng $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ tựa vào trên đồ thị của $f$ tại $(x, f(x))$, với trên đồ thị nằm phía trên nó. @fig:cvxf-subgradients vẽ các đường thẳng có độ dốc $g \in [-1, 1]$ nằm dưới $\lvert x \rvert$, và các đường thẳng nằm dưới một hàm trơn, nơi chỉ có một đường như vậy.
+Theo ngôn ngữ của Chương 1, $g$ là một dưới gradient tại $x$ khi siêu phẳng $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ tựa vào tập trên đồ thị của $f$ tại $(x, f(x))$, với tập trên đồ thị nằm phía trên nó. @fig:cvxf-subgradients vẽ các đường thẳng có độ dốc $g \in [-1, 1]$ nằm dưới $\lvert x \rvert$, và các đường thẳng nằm dưới một hàm trơn, nơi chỉ có một đường như vậy.
 
 ::: figure fig:cvxf-subgradients {fig=c4-cvxf-subgradients width=0.95}
 (a) Tại $0$, hàm $\lvert x \rvert$ có dưới vi phân $[-1, 1]$: mỗi đường thẳng qua gốc tọa độ với độ dốc trong khoảng này nằm dưới đồ thị. Năm đường trong số đó được vẽ. (b) Tại $x = 1$, hàm $\frac12 x^2$ chỉ có một đường thẳng nằm dưới đồ thị và chạm vào nó, đó là tiếp tuyến, và $\partial f(1) = \{ 1 \}$.

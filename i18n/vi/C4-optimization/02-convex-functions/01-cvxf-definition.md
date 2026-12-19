@@ -1,5 +1,5 @@
 ---
-title: "Hàm lồi và trên đồ thị của chúng"
+title: "Hàm lồi và tập trên đồ thị của chúng"
 source: content/C4-optimization/02-convex-functions/01-cvxf-definition.md
 source_hash: "4c934a38"
 translator: agent
@@ -33,7 +33,7 @@ Hàm $\iota_C$ lồi khi và chỉ khi $C$ lồi. Bài toán cực tiểu hóa $
 $$ \operatorname{epi} f = \{ (x, s) \in \mathbb{R}^n \times \mathbb{R} : f(x) \le s \} . $$
 :::
 
-::: proposition prop:cvxf-epigraph-convex (Một hàm lồi khi và chỉ khi trên đồ thị của nó lồi)
+::: proposition prop:cvxf-epigraph-convex (Một hàm là lồi khi và chỉ khi tập trên đồ thị của nó là lồi)
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ là lồi khi và chỉ khi $\operatorname{epi} f$ là một tập con lồi của $\mathbb{R}^{n+1}$.
 :::
 
@@ -43,10 +43,10 @@ $$ f((1 - t) x + t y) \le (1 - t) f(x) + t f(y) \le (1 - t) s + t r , $$
 nên $(1 - t)(x, s) + t (y, r)$ thuộc $\operatorname{epi} f$. Ngược lại, cho $\operatorname{epi} f$ lồi, cho $x, y \in \operatorname{dom} f$, và cho $0 \le t \le 1$. Các điểm $(x, f(x))$ và $(y, f(y))$ thuộc $\operatorname{epi} f$, nên tổ hợp của chúng $((1 - t) x + t y, (1 - t) f(x) + t f(y))$ cũng thuộc nó. Đây là @eq:cvxf-convex. Nếu $x$ hoặc $y$ nằm ngoài $\operatorname{dom} f$ và $0 < t < 1$ thì vế phải của @eq:cvxf-convex là $+\infty$ và không có gì phải chứng minh; với $t = 0$ hoặc $t = 1$ hai vế bằng nhau.
 :::
 
-@fig:cvxf-epigraph vẽ trên đồ thị của một hàm lồi và trên đồ thị của một hàm không lồi. Với trên đồ thị, mỗi mệnh đề về tập lồi cho một mệnh đề về hàm lồi. Hai mệnh đề như vậy đến ngay.
+@fig:cvxf-epigraph vẽ tập trên đồ thị của một hàm lồi và tập trên đồ thị của một hàm không lồi. Qua tập trên đồ thị, mỗi mệnh đề về tập lồi cho một mệnh đề về hàm lồi. Có ngay hai mệnh đề như vậy.
 
 ::: figure fig:cvxf-epigraph {fig=c4-cvxf-epigraph width=0.9}
-(a) Trên đồ thị của hàm lồi $f(x) = \frac12 x^2 + \frac12$ là một miền lồi phía trên một parabol. (b) Trên đồ thị của $g(x) = (x^2 - 1)^2$ có một chỗ lõm giữa $-1$ và $1$: đoạn thẳng từ $(-1, 0)$ đến $(1, 0)$ có cả hai đầu mút trong nó, nhưng trung điểm $(0, 0)$ của đoạn nằm dưới đồ thị, vì $g(0) = 1$.
+(a) Tập trên đồ thị của hàm lồi $f(x) = \frac12 x^2 + \frac12$ là một miền lồi phía trên một parabol. (b) Tập trên đồ thị của $g(x) = (x^2 - 1)^2$ có một chỗ khuyết giữa $-1$ và $1$: đoạn thẳng từ $(-1, 0)$ đến $(1, 0)$ có cả hai đầu mút trong nó, nhưng trung điểm $(0, 0)$ của đoạn nằm dưới đồ thị, vì $g(0) = 1$.
 :::
 
 Bất đẳng thức Jensen trong $\mathbb{R}^n$ suy ra từ @lem:cvxs-combinations. Cho $f$ lồi, cho $x_1, \dots, x_k \in \operatorname{dom} f$, và cho $\lambda_1, \dots, \lambda_k \ge 0$ có tổng bằng 1. Các điểm $(x_i, f(x_i))$ thuộc tập lồi $\operatorname{epi} f$, nên tổ hợp lồi của chúng cũng thuộc nó:
@@ -66,11 +66,11 @@ Nếu $f$ lồi và $f(x), f(y) \le \alpha$ thì $f((1 - t) x + t y) \le (1 - t)
 
 1. Một hàm afin $f(x) = \langle a, x \rangle + b$ vừa lồi vừa lõm, với dấu bằng trong @eq:cvxf-convex.
 2. Mỗi chuẩn là lồi. Theo bất đẳng thức tam giác và tính thuần nhất, $\lVert (1 - t) x + t y \rVert \le (1 - t) \lVert x \rVert + t \lVert y \rVert$.
-3. Với một ma trận $A$ và một vectơ $b$, hàm $f(x) = \lVert Ax - b \rVert^2$ là lồi. Ma trận Hesse $2 A^{\mathsf T} A$ của nó nửa xác định dương, nên @prop:ext-convex-hessian áp dụng được. Đây là hàm của bình phương tối thiểu.
+3. Với một ma trận $A$ và một vectơ $b$, hàm $f(x) = \lVert Ax - b \rVert^2$ là lồi. Ma trận Hesse $2 A^{\mathsf T} A$ của nó nửa xác định dương, nên @prop:ext-convex-hessian áp dụng được. Đây là hàm mục tiêu bình phương tối thiểu.
 4. Cực đại của các hàm afin $f(x) = \max_i \, (\langle a_i, x \rangle + b_i)$ là lồi. Trên đồ thị của nó là giao của các nửa không gian $\{ (x, s) : \langle a_i, x \rangle + b_i \le s \}$, một tập đa diện.
 5. Hàm $f(x) = -\log x$ trên $(0, \infty)$ là lồi, vì $f''(x) = 1/x^2 > 0$.
 6. Entropy âm $f(x) = \sum_i x_i \log x_i$ trên $x > 0$ là lồi. Ma trận Hesse của nó là ma trận đường chéo với các phần tử $1/x_i > 0$. Với quy ước $0 \log 0 = 0$, nó mở rộng thành một hàm lồi liên tục trên $x \ge 0$.
-7. Hàm $f(X) = -\log \det X$ trên các ma trận xác định dương của $\mathbb{S}^n$ là lồi. Chỉ cần chứng minh hạn chế của nó lên mỗi đường thẳng là lồi. Cho $X$ xác định dương, cho $V \in \mathbb{S}^n$, và cho $\mu_1, \dots, \mu_n$ là các giá trị riêng của $X^{-1/2} V X^{-1/2}$, với căn bậc hai xác định dương của A1. Khi đó $-\log \det (X + tV) = -\log \det X - \sum_i \log (1 + t \mu_i)$, một tổng của các hàm lồi theo $t$.
+7. Hàm $f(X) = -\log \det X$ trên các ma trận xác định dương của $\mathbb{S}^n$ là lồi. Chỉ cần chứng minh hạn chế của nó lên mỗi đường thẳng là lồi. Cho $X$ xác định dương, cho $V \in \mathbb{S}^n$, và cho $\mu_1, \dots, \mu_n$ là các trị riêng của $X^{-1/2} V X^{-1/2}$, với căn bậc hai xác định dương của A1. Khi đó $-\log \det (X + tV) = -\log \det X - \sum_i \log (1 + t \mu_i)$, một tổng của các hàm lồi theo $t$.
 
 ## Log-sum-exp
 
