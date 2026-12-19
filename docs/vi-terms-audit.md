@@ -782,6 +782,33 @@ F6 Chapter 4 (The Yoneda lemma) chose these words. The registry gives tiền bó
 | respects (maps) | tương thích với |
 | Talk about it (exercise heading) | Cùng trao đổi, as in F6 Chapters 1 to 3 |
 
+F6 Chapter 5 (Limits and colimits) chose these words. The registry gives vật cuối, vật đầu (it first had đối tượng cuối, đối tượng đầu; F6 says vật for object), tích trong một phạm trù, đối tích, bộ cân bằng, bộ đối cân bằng (as in the table above; it first had cái cân bằng, đối cân bằng), hình vuông tích thớ, hình vuông đối tích thớ (with the forms tích thớ, đối tích thớ), biểu đồ trong một phạm trù, nón trên một biểu đồ, đối nón trên một biểu đồ, giới hạn của một biểu đồ, đối giới hạn của một biểu đồ, phạm trù đầy đủ, phạm trù đối đầy đủ, bảo toàn giới hạn, tạo giới hạn, phạm trù lọc and đối giới hạn lọc.
+
+| English | Vietnamese |
+|---|---|
+| pullback, fibre product, pushout | tích thớ, tích thớ, đối tích thớ |
+| to pull back (along $f$) | kéo lùi (theo $f$), as in G4 |
+| pasting lemma | bổ đề dán |
+| span, cospan | span, cospan (kept in English) |
+| shape (of a diagram), index category | hình dạng, phạm trù chỉ số |
+| apex, legs (of a cone) | đỉnh, cạnh |
+| limiting cone, terminal cone | nón giới hạn, nón cuối |
+| morphism of cones, isomorphism of cones | cấu xạ giữa các nón, đẳng cấu giữa các nón |
+| coproduct injection; subset inclusion | phép nhúng; phép bao hàm |
+| factor through, factorization | phân tích qua, phép phân tích |
+| compatible family | họ tương thích |
+| reflects, creates (limits) | phản ánh, tạo (giới hạn) |
+| constant functor, diagonal functor | hàm tử hằng, hàm tử đường chéo |
+| complete lattice, greatest lower bound | dàn đầy đủ, cận dưới lớn nhất |
+| tower, inverse limit, direct limit | tháp, giới hạn ngược, giới hạn thuận |
+| free product, amalgamated over $H$ | tích tự do, hợp nhất trên $H$ |
+| normal closure | bao đóng chuẩn tắc |
+| Prüfer group | nhóm Prüfer |
+| germ | mầm |
+| compactly generated | sinh compact |
+| restriction (of a function to an open set) | thu hẹp, as in the registry |
+| union-find | union-find (kept in English) |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.

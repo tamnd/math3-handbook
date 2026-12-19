@@ -3694,20 +3694,20 @@
 - id: terminal-object
   term:
     en: terminal object
-    vi: đối tượng cuối
+    vi: vật cuối
   forms:
     en: [terminal objects]
-    vi: [các đối tượng cuối]
+    vi: [các vật cuối]
   home: F6/05-limits/01-lim-products
   prerequisites: [category]
   mathlib: CategoryTheory.Limits.IsTerminal
 - id: initial-object
   term:
     en: initial object
-    vi: đối tượng đầu
+    vi: vật đầu
   forms:
     en: [initial objects]
-    vi: [các đối tượng đầu]
+    vi: [các vật đầu]
   home: F6/05-limits/01-lim-products
   prerequisites: [category]
   mathlib: CategoryTheory.Limits.IsInitial
@@ -3734,40 +3734,40 @@
 - id: equalizer
   term:
     en: equalizer
-    vi: cái cân bằng
+    vi: bộ cân bằng
   forms:
     en: [equalizers]
-    vi: [các cái cân bằng]
+    vi: [các bộ cân bằng]
   home: F6/05-limits/02-lim-equalizers
   prerequisites: [category, monomorphism]
   mathlib: CategoryTheory.Limits.equalizer
 - id: coequalizer
   term:
     en: coequalizer
-    vi: đối cân bằng
+    vi: bộ đối cân bằng
   forms:
     en: [coequalizers]
-    vi: [các đối cân bằng]
+    vi: [các bộ đối cân bằng]
   home: F6/05-limits/02-lim-equalizers
   prerequisites: [category, equalizer]
   mathlib: CategoryTheory.Limits.coequalizer
 - id: pullback-square
   term:
     en: pullback square
-    vi: hình vuông kéo lui
+    vi: hình vuông tích thớ
   forms:
     en: [pullback squares, fibre product, fibre products]
-    vi: [tích thớ]
+    vi: [các hình vuông tích thớ, tích thớ, các tích thớ]
   home: F6/05-limits/03-lim-pullbacks
   prerequisites: [categorical-product, equalizer]
   mathlib: CategoryTheory.IsPullback
 - id: pushout-square
   term:
     en: pushout square
-    vi: hình vuông đẩy ra
+    vi: hình vuông đối tích thớ
   forms:
     en: [pushout squares, pushout, pushouts]
-    vi: [đẩy ra]
+    vi: [các hình vuông đối tích thớ, đối tích thớ, các đối tích thớ]
   home: F6/05-limits/03-lim-pullbacks
   prerequisites: [coproduct, coequalizer]
   mathlib: CategoryTheory.IsPushout

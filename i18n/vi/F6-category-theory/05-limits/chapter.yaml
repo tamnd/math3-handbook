@@ -1,0 +1,9 @@
+title: Giới hạn và đối giới hạn
+budget: 36
+concepts: [terminal-object, initial-object, categorical-product, coproduct, equalizer, coequalizer, pullback-square, pushout-square, diagram-in-category, cone-over-diagram, cocone, categorical-limit, categorical-colimit, complete-category, cocomplete-category, preserves-limits, creates-limits, filtered-category, filtered-colimit]
+figures: [f6-lim-pushout, f6-lim-product, f6-lim-coproduct, f6-lim-equalizer, f6-lim-pullback, f6-lim-pasting, f6-lim-cone, f6-lim-padic, f6-lim-construction, f6-lim-filtered]
+sources: [eilenbergsteenrod1952, kan1958, maclane1998, riehl2016, leinster2014, mathlib2026]
+source: content/F6-category-theory/05-limits/chapter.yaml
+source_hash: "274ee957"
+translator: agent
+reviewed_by: ""
