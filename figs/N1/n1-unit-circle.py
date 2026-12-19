@@ -41,7 +41,10 @@ ALT = ("The unit circle with twelve equally spaced points at the angles k pi/6. 
 
 @figure("n1-unit-circle", size=(HALF, 2.6), alt=ALT)
 def unit_circle(c):
-    c.axes(-1.25, 1.25, -1.25, 1.25, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-1, 1])
+    c.axes(-1.25, 1.25, -1.25, 1.25, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-1, 1],
+           xticklabels=["", ""], yticklabels=["", ""])
+    for p, pos in (((-1, 0), "below left"), ((1, 0), "below right"), ((0, -1), "below left"), ((0, 1), "above left")):
+        c.label(p, str(p[0] + p[1]), pos=pos, size="footnotesize", gap=2.6)
     c.circle((0, 0), 1, color="ink", width=style.VECTOR)
     for p in PTS:
         c.point(p, r=1.2)

@@ -31,7 +31,8 @@ ALT = ("The graph of exp x on [-4, 3] and five polynomials. The line 1 + x touch
 def exp_partial(c):
     x0, x1, y0, y1 = -4, 3, -3, 21
     c.view(x0, x1 + 0.4, y0, y1)
-    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3], yticks=[5, 10, 15, 20])
+    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3], yticks=[5, 10, 15, 20], origin=(0, y0))
+    c.segment((x0, 0), (x1, 0), color="muted", width=style.CONSTR, dash="dashed")
     dashes = {1: "dotted", 2: "dashed", 3: "dash dot", 6: "solid"}
     for n in (1, 2, 3, 6):
         f = partial(n)

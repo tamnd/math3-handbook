@@ -36,4 +36,4 @@ def telescoping(c):
     for y in (0.3, 2.55):
         c.segment((0, y), (X0, y), color="muted", width=style.CONSTR, dash="dashed")
     c.brace((X0 + 0.5, 2.55), (X0 + 0.5, 0.3), r"f(b) - f(a)", size="footnotesize")
-    c.brace((X0 + 0.5, 0.25), (X0, 0.25), "h", size="footnotesize")
+    c.brace((X0, 2.6), (X0 + 0.5, 2.6), "h", size="footnotesize")

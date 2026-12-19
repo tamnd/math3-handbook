@@ -25,11 +25,14 @@ for u, v in zip(xs, xs[1:]):
 
 @figure("n1-monotone-sign", size=(FULL, 3.4), panels=2, cols=1, share=False, aspect="auto", alt="Above, a cubic curve that rises to a hump at x = -1, falls to a dip at x = 3 and rises again; the rising parts are coloured. Below, an upward parabola that crosses zero at -1 and 3, with plus signs outside these zeros and a minus sign between them.")
 def monotone_sign(a, b):
-    a.axes(-2.7, 5.2, -9.8, 2.6, xticks=[-1, 3], yticks=[-9])
+    a.axes(-2.7, 5.2, -9.8, 2.6, xticks=[-1, 3], xticklabels=["", ""], yticks=[-9])
     a.function(f, -2.5, -1, color="accent", width=style.CURVE)
     a.function(f, -1, 3, color="ink", width=style.CURVE)
     a.function(f, 3, 5, color="accent", width=style.CURVE)
-    b.axes(-2.7, 5.2, -4.8, 8.8, xticks=[-1, 3], yticks=[-4, 4])
+    b.axes(-2.7, 5.2, -4.8, 8.8, xticks=[-1, 3], xticklabels=["", ""], yticks=[-4, 4])
+    for p in (a, b):
+        p.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)
+        p.label((3, 0), "3", pos="below right", size="footnotesize", gap=2.6)
     b.function(df, -2.5, 4.6, color="ink", width=style.CURVE)
     for z in (-1, 3):
         a.segment((z, 2.6), (z, -9.8), color="muted", width=style.CONSTR, dash="dotted")

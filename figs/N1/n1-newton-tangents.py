@@ -45,11 +45,11 @@ def tangents(*cs):
         c.label((1.08, T(x0, 0)[1]), "x", pos="below left", gap=2)
         c.curve([T(x, f(x)) for x in [x0 + (x1 - x0) * k / 120 for k in range(121)]], color="ink")
         xn, xm = X[n], X[n + 1]
-        c.segment(T(xm - 0.15 * (xn - xm), -0.15 * f(xn)), T(xn, f(xn)), color="accent", width=style.VECTOR)
+        c.segment(T(xm - 0.06 * (xn - xm), -0.06 * f(xn)), T(xn, f(xn)), color="accent", width=style.VECTOR)
         c.helper(T(xn, 0), T(xn, f(xn)))
         c.point(T(xn, f(xn)), color="accent", r=1.5)
         c.point(T(xn, 0), r=1.3, label=f"x_{n}", pos="below", size="footnotesize")
-        c.point(T(xm, 0), color="accent", r=1.5, label=f"x_{n + 1}", pos="above left", lcolor="accent",
+        c.point(T(xm, 0), color="accent", r=1.5, label=f"x_{n + 1}", pos="above left" if n == 0 else "below right", lcolor="accent",
                 size="footnotesize")
-        c.point(T(P, 0), hollow=True, r=1.7, label="p", pos="below", size="footnotesize")
+        c.point(T(P, 0), hollow=True, r=1.7, label="p", pos="above left" if n == 2 else "below", size="footnotesize")
         c.caption = f"step {n + 1}"

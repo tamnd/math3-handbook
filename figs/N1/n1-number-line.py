@@ -50,8 +50,8 @@ def number_line(c):
     c.label((R2, ROWS["Q"]), r"\sqrt{2}", pos="above", color="accent", gap=4)
     # the zoom
     c.path([(LO - 0.4, YZ), (HI + 0.4, YZ)], color="ink", width=style.AXIS)
-    c.helper((float(Z0), ROWS["Q"] - 0.05), (LO, YZ + 0.12))
-    c.helper((float(Z1), ROWS["Q"] - 0.05), (HI, YZ + 0.12))
+    c.helper((float(Z0), ROWS["Q"] - 0.22), (LO, YZ + 0.12))
+    c.helper((float(Z1), ROWS["Q"] - 0.22), (HI, YZ + 0.12))
     for k in range(4):
         x = Fraction(140 + k, 100)
         c.tick((zx(x), YZ), (0, 1), length=4.0)

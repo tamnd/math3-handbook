@@ -34,7 +34,8 @@ ALT = ("Two panels. On the left, the black graph of 1/(1 - x) on the interval fr
 
 @figure("n1-termwise-derivative", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def termwise(a, b):
-    a.axes(-1, 0.85, 0, 5.2, xticks=[-1, -0.5, 0.5], yticks=[1, 2, 3, 4, 5])
+    a.axes(-1, 0.85, 0, 5.2, xticks=[-1, -0.5, 0.5], yticks=[1, 2, 3, 4, 5], yticklabels=["", "2", "3", "4", "5"])
+    a.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
     for i, n in enumerate(NS):
         a.function(lambda x, n=n: s(n, x), -1, 0.8, color=f"series{i + 1}", width=style.VECTOR,
                    dash=style.SERIES_DASH[i])
@@ -42,7 +43,8 @@ def termwise(a, b):
     a.function(lambda x: 1 / (1 - x), -1, 0.8, color="ink", width=style.CURVE)
     a.label((0.8, 5), "f", pos="right", size="footnotesize", gap=2)
     a.caption = "$f(x) = 1/(1 - x)$"
-    b.axes(-1, 0.85, -5, 26, xticks=[-1, -0.5, 0.5], yticks=[-5, 5, 10, 15, 20])
+    b.axes(-1, 0.85, -7, 26, xticks=[-1, -0.5, 0, 0.5], yticks=[-5, 5, 10, 15, 20], origin=(0, -7))
+    b.segment((-1, 0), (0.85, 0), color="muted", width=style.CTRL, dash="dashed")
     for i, n in enumerate(NS):
         b.function(lambda x, n=n: ds(n, x), -1, 0.8, color=f"series{i + 1}", width=style.VECTOR,
                    dash=style.SERIES_DASH[i])

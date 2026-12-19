@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.03pt" height="172.09pt" viewBox="0 0 301.03 172.09">
 <!-- figure n1-exp-growth from figs/N1/n1-exp-growth.py, function exp_growth; fig:elem-exp-growth -->
-<metadata id="m3-figure">{"name": "n1-exp-growth", "source": "figs/N1/n1-exp-growth.py", "function": "exp_growth", "labels": ["fig:elem-exp-growth"], "sha256": "8b1cae11175a465ec48106f47033e57081b0bbb22a8c2a51d5fbd3bb96d12a65", "alt": "Two curves on axes where the height is log base 10. The straight line log10(e^x) and the bending curve log10(x^10) cross near x = 1.12, the curve stays above the line until x = 35.77, and there the line crosses it again and stays above."}</metadata>
+<metadata id="m3-figure">{"name": "n1-exp-growth", "source": "figs/N1/n1-exp-growth.py", "function": "exp_growth", "labels": ["fig:elem-exp-growth"], "sha256": "e9ad12ece0379e27ab9d51ab7d467ec10dc530e07fbf22e4e1a687f2cbbf39bd", "alt": "Two curves on axes where the height is log base 10. The straight line log10(e^x) and the bending curve log10(x^10) cross near x = 1.12, the curve stays above the line until x = 35.77, and there the line crosses it again and stays above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,10 +164,10 @@
 <use xlink:href="#glyph-1-7" x="222.456" y="148.627"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="31.842" y="144.986"/>
-<use xlink:href="#glyph-1-6" x="35.529" y="144.986"/>
-<use xlink:href="#glyph-1-0" x="37.273" y="144.986"/>
-<use xlink:href="#glyph-1-2" x="40.959" y="144.986"/>
+<use xlink:href="#glyph-1-0" x="31.842" y="147.975"/>
+<use xlink:href="#glyph-1-6" x="35.529" y="147.975"/>
+<use xlink:href="#glyph-1-0" x="37.273" y="147.975"/>
+<use xlink:href="#glyph-1-2" x="40.959" y="147.975"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-1-8" x="274.729" y="9.05"/>

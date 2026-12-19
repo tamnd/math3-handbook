@@ -33,4 +33,5 @@ def zigzag(c):
     c.polyline(pts, color="accent", width=style.VECTOR)
     for k, y in pts:
         c.point((k, y), color="accent", hollow=(k % 2 == 0), r=1.6)
-    c.brace((6.35, float(S[6])), (6.35, float(S[5])), r"a_7", size="footnotesize")
+    c.brace((6.35, float(S[5])), (6.35, float(S[6])))
+    c.label((6.25, (float(S[6]) + 2 * L) / 3 + 0.02), r"a_7", pos="left", size="footnotesize")

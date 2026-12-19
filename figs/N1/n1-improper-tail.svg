@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="133.64pt" viewBox="0 0 374.29 133.64">
 <!-- figure n1-improper-tail from figs/N1/n1-improper-tail.py, function improper_tail; fig:tech-improper-tail -->
-<metadata id="m3-figure">{"name": "n1-improper-tail", "source": "figs/N1/n1-improper-tail.py", "function": "improper_tail", "labels": ["fig:tech-improper-tail"], "sha256": "adc70cd09239d63a2e1feab780c388163c6368286113bf8579f1066f340cd73c", "alt": "The curves y = 1 over x squared and y = 1 over x from 1 to 8. The region under 1 over x squared from 1 to b = 6 is shaded dark, and the larger region under 1 over x is shaded lighter; the first area stays below 1, the second grows like ln b."}</metadata>
+<metadata id="m3-figure">{"name": "n1-improper-tail", "source": "figs/N1/n1-improper-tail.py", "function": "improper_tail", "labels": ["fig:tech-improper-tail"], "sha256": "549af8e7a5a97732bdf15c1c8b135020e2bdf3046c62ce4aaebd491296777449", "alt": "The curves y = 1 over x squared and y = 1 over x from 1 to 8. The region under 1 over x squared from 1 to b = 6 is shaded dark, and the larger region under 1 over x is shaded lighter; the first area stays below 1, the second grows like ln b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,18 +122,18 @@
 <use xlink:href="#glyph-1-11" x="317.011" y="104.578"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="138.36" y="106.924"/>
+<use xlink:href="#glyph-1-8" x="138.36" y="107.97"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="144.854" y="106.924"/>
+<use xlink:href="#glyph-1-9" x="144.854" y="107.97"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="152.214" y="106.924"/>
-<use xlink:href="#glyph-1-10" x="155.91" y="106.924"/>
-<use xlink:href="#glyph-1-11" x="160.084" y="106.924"/>
+<use xlink:href="#glyph-1-0" x="152.214" y="107.97"/>
+<use xlink:href="#glyph-1-10" x="155.91" y="107.97"/>
+<use xlink:href="#glyph-1-11" x="160.084" y="107.97"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="164.389" y="103.943"/>
+<use xlink:href="#glyph-2-0" x="164.389" y="104.989"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="71.248" y="113.16"/>

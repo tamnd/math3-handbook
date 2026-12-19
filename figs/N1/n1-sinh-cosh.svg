@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="176.43pt" viewBox="0 0 377.47 176.43">
 <!-- figure n1-sinh-cosh from figs/N1/n1-sinh-cosh.py, function sinh_cosh; fig:elem-sinh-cosh -->
-<metadata id="m3-figure">{"name": "n1-sinh-cosh", "source": "figs/N1/n1-sinh-cosh.py", "function": "sinh_cosh", "labels": ["fig:elem-sinh-cosh"], "sha256": "c43eb1118cd31053b4410e7342e25cc97ba00b22ce1b71bfaa4b408c8ad1541f", "alt": "Two panels. Left: the graph of cosh x, a U shape with lowest point (0, 1), and the graph of sinh x, rising through the origin; for large x both hug the dotted curve e^x/2. Right: the right branch of the hyperbola x^2 - y^2 = 1 with the point (cosh 1, sinh 1) marked and the asymptotes y = x and y = -x dashed."}</metadata>
+<metadata id="m3-figure">{"name": "n1-sinh-cosh", "source": "figs/N1/n1-sinh-cosh.py", "function": "sinh_cosh", "labels": ["fig:elem-sinh-cosh"], "sha256": "a231bcfc7e47c6fe1726363f02f401059a017b133d8da3bc5ab5d343eb659efd", "alt": "Two panels. Left: the graph of cosh x, a U shape with lowest point (0, 1), and the graph of sinh x, rising through the origin; for large x both hug the dotted curve e^x/2. Right: the right branch of the hyperbola x^2 - y^2 = 1 with the point (cosh 1, sinh 1) marked and the asymptotes y = x and y = -x dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,9 +130,6 @@
 <use xlink:href="#glyph-1-2" x="75.407" y="113.398"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="75.407" y="74.207"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="75.407" y="54.634"/>
 </g>
 <g fill="#1f2328">
@@ -142,7 +139,10 @@
 <use xlink:href="#glyph-1-4" x="75.407" y="15.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="76.142" y="99.752"/>
+<use xlink:href="#glyph-1-2" x="76.142" y="80.155"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-5" x="86.886" y="99.752"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-2-0" x="11.613" y="16.016"/>
@@ -188,9 +188,6 @@
 <use xlink:href="#glyph-0-1" x="214.677" y="9.26"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="266.051" y="93.153"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="311.344" y="93.168"/>
 </g>
 <g fill="#1f2328">
@@ -209,6 +206,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="215.385" y="92.434"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="260.707" y="92.418"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-1-6" x="296.372" y="52.487"/>

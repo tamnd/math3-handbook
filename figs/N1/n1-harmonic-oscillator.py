@@ -30,7 +30,11 @@ ALT = ("Three circles about the origin, of radius 0.5, 1 and 1.5, in a plane wit
 
 @figure("n1-harmonic-oscillator", size=(HALF + 0.6, 2.2), alt=ALT)
 def harmonic_oscillator(c):
-    c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="y", ylabel="y'", xticks=[-1.5, 0.5, 1.5], yticks=[-1.5, 0.5, 1.5])
+    c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="y", ylabel="y'", xticks=[-1.5, 0.5, 1.5], yticks=[-1.5, 0.5, 1.5],
+           xticklabels=["", "", ""], yticklabels=["", "", ""], over=0.55)
+    for t in (-1.5, 0.5, 1.5):
+        c.label((t, 0), f"{t:g}", pos="below left" if t < 0 else "below right", size="footnotesize", gap=2.6)
+        c.label((0, t), f"{t:g}", pos="below left" if t < 0 else "above left", size="footnotesize", gap=2.6)
     for r in (0.5, 1, 1.5):
         col = "accent" if r == 1 else "ink"
         w = style.CURVE if r == 1 else style.VECTOR
@@ -39,5 +43,5 @@ def harmonic_oscillator(c):
         c.arrow((r * math.cos(t0), r * math.sin(t0)), (r * math.cos(t1), r * math.sin(t1)), color=col, width=w)
     for k, p in enumerate(PTS):
         c.point(p, r=1.8, color="accent")
-    c.label(PTS[0], "x = 0", pos="above right", size="footnotesize")
-    c.label(PTS[2], r"x = \pi/2", pos="below right", size="footnotesize")
+    c.label((0.736, 0.11), "x = 0", pos="center", size="scriptsize")
+    c.label((-0.02, -1), r"x = \pi/2", pos="below right", size="scriptsize", gap=1)

@@ -32,7 +32,9 @@ for n in range(1, 6):
 
 @figure("n1-taylor-polys-exp", size=(WIDE, 2.7), aspect="auto", alt="A rising exponential curve and five polynomial curves that agree with it near the origin and turn away from it further left and further right; the higher the degree, the longer the polynomial follows the curve.")
 def polys_exp(a):
-    a.axes(X0 - 0.2, X1 + 0.5, Y0, Y1 + 0.3, xticks=[-2, -1, 1, 2], yticks=[2, 4, 6])
+    a.axes(X0 - 0.2, X1 + 0.5, Y0 - 0.3, Y1 + 0.3, xticks=[-2, -1, 0, 1, 2], yticks=[0, 2, 4, 6], origin=(0, Y0 - 0.3))
+    for u, v in ((X0 - 0.2, -0.2), (0, X1 + 0.5)):
+        a.segment((u, 0), (v, 0), color="muted", width=style.CTRL, dash="dashed")
     for n in range(1, 6):
         pts = inside(taylor(n), X0, X1)
         a.curve(pts, color="accent", width=style.VECTOR)

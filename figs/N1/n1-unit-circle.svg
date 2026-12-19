@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="183.04pt" viewBox="0 0 183.07 183.04">
 <!-- figure n1-unit-circle from figs/N1/n1-unit-circle.py, function unit_circle; fig:elem-unit-circle -->
-<metadata id="m3-figure">{"name": "n1-unit-circle", "source": "figs/N1/n1-unit-circle.py", "function": "unit_circle", "labels": ["fig:elem-unit-circle"], "sha256": "7f0d2dcb2cd18c376499ead79cba2e1c968dcd308e7573e9851a0bf3ec9f3010", "alt": "The unit circle with twelve equally spaced points at the angles k pi/6. The point (cos 1, sin 1) is joined to the origin; a vertical segment drops from it to the x-axis at cos 1, so the horizontal leg has length cos 1 and the vertical leg length sin 1."}</metadata>
+<metadata id="m3-figure">{"name": "n1-unit-circle", "source": "figs/N1/n1-unit-circle.py", "function": "unit_circle", "labels": ["fig:elem-unit-circle"], "sha256": "09dbdd5c726bd72259acbfddcffb3138c23be85dc04099906029f10adce5b03d", "alt": "The unit circle with twelve equally spaced points at the angles k pi/6. The point (cos 1, sin 1) is joined to the origin; a vertical segment drops from it to the x-axis at cos 1, so the horizontal leg has length cos 1 and the vertical leg length sin 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -11,13 +11,13 @@
 <path d="M 2.88 0 C 3.06 -0.28 4.16 -1.95 4.41 -2.55 C 4.53 -2.86 4.64 -3.17 4.64 -3.5 C 4.64 -3.75 4.52 -3.92 4.17 -3.92 C 3.92 -3.92 3.75 -3.8 3.75 -3.59 C 3.75 -3.53 3.78 -3.44 3.81 -3.41 C 3.94 -3.2 4 -3.02 4 -2.88 C 4 -2.48 3.62 -1.81 3.31 -1.33 C 3.31 -1.33 2.86 -0.58 2.62 -0.25 L 2.58 -0.28 C 2.53 -1.31 2.47 -2.16 2.19 -3.25 C 2.06 -3.73 1.95 -3.92 1.73 -3.92 C 1.52 -3.92 0.86 -3.55 0.55 -3.31 C 0.56 -3.22 0.59 -3.11 0.67 -3.05 C 0.78 -3.09 1.08 -3.23 1.25 -3.23 C 1.36 -3.23 1.45 -3.22 1.5 -3.12 C 1.55 -3.06 1.59 -2.92 1.64 -2.75 C 1.91 -1.84 2.19 0.33 2.08 0.55 C 1.72 1.16 1.34 1.55 1.22 1.55 C 1.12 1.55 0.95 1.42 0.91 1.39 C 0.84 1.33 0.66 1.27 0.59 1.27 C 0.41 1.27 0.17 1.44 0.17 1.72 C 0.17 2 0.58 2.09 0.72 2.09 C 1.2 2.09 1.91 1.5 2.48 0.62 Z M 2.88 0 "/>
 </g>
 <g id="glyph-1-0">
-<path d="M 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 Z M 0.47 -2.25 "/>
+<path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.53 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.8 -4.31 C 2.59 -4.59 2.27 -4.83 1.84 -4.83 C 1.05 -4.83 0.31 -3.89 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.09 -4.5 2.19 -4.42 C 2.44 -4.22 2.66 -3.61 2.66 -2.55 C 2.66 -1.83 2.62 -1.33 2.52 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.55 1 -2.23 C 1 -4.19 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
 </g>
 <g id="glyph-1-1">
-<path d="M 2.28 -0.97 L 2.28 -3.72 C 2.28 -4.19 2.3 -4.67 2.31 -4.78 C 2.31 -4.81 2.3 -4.81 2.25 -4.81 C 1.83 -4.55 1.41 -4.34 0.7 -4.03 C 0.72 -3.94 0.75 -3.86 0.83 -3.81 C 1.19 -3.97 1.36 -4.02 1.52 -4.02 C 1.64 -4.02 1.67 -3.81 1.67 -3.55 L 1.67 -0.97 C 1.67 -0.31 1.45 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2 0 C 2.39 0 2.58 0.02 2.97 0.02 C 3.02 -0.03 3.02 -0.2 2.97 -0.25 C 2.42 -0.27 2.28 -0.31 2.28 -0.97 Z M 2.28 -0.97 "/>
+<path d="M 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 Z M 0.47 -2.25 "/>
 </g>
 <g id="glyph-1-2">
-<path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.53 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.8 -4.31 C 2.59 -4.59 2.27 -4.83 1.84 -4.83 C 1.05 -4.83 0.31 -3.89 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.09 -4.5 2.19 -4.42 C 2.44 -4.22 2.66 -3.61 2.66 -2.55 C 2.66 -1.83 2.62 -1.33 2.52 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.55 1 -2.23 C 1 -4.19 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
+<path d="M 2.28 -0.97 L 2.28 -3.72 C 2.28 -4.19 2.3 -4.67 2.31 -4.78 C 2.31 -4.81 2.3 -4.81 2.25 -4.81 C 1.83 -4.55 1.41 -4.34 0.7 -4.03 C 0.72 -3.94 0.75 -3.86 0.83 -3.81 C 1.19 -3.97 1.36 -4.02 1.52 -4.02 C 1.64 -4.02 1.67 -3.81 1.67 -3.55 L 1.67 -0.97 C 1.67 -0.31 1.45 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2 0 C 2.39 0 2.58 0.02 2.97 0.02 C 3.02 -0.03 3.02 -0.2 2.97 -0.25 C 2.42 -0.27 2.28 -0.31 2.28 -0.97 Z M 2.28 -0.97 "/>
 </g>
 <g id="glyph-1-3">
 <path d="M 0.34 -2.17 C 0.34 -0.42 1.17 0.81 2.45 1.47 L 2.58 1.25 C 1.42 0.48 0.98 -0.58 0.98 -2.17 C 0.98 -3.75 1.42 -4.81 2.58 -5.58 L 2.45 -5.78 C 1.17 -5.14 0.34 -3.89 0.34 -2.17 Z M 0.34 -2.17 "/>
@@ -83,24 +83,24 @@
 <use xlink:href="#glyph-0-1" x="72.275" y="9.243"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="13.427" y="111.043"/>
-<use xlink:href="#glyph-1-1" x="18.565" y="111.043"/>
+<use xlink:href="#glyph-1-0" x="72.982" y="110.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="140.635" y="111.043"/>
+<use xlink:href="#glyph-1-1" x="5.497" y="110.282"/>
+<use xlink:href="#glyph-1-2" x="10.635" y="110.282"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="67.083" y="166.666"/>
-<use xlink:href="#glyph-1-1" x="72.221" y="166.666"/>
+<use xlink:href="#glyph-1-2" x="145.996" y="110.282"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="72.221" y="42.026"/>
+<use xlink:href="#glyph-1-1" x="67.845" y="172.602"/>
+<use xlink:href="#glyph-1-2" x="72.982" y="172.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="72.982" y="110.298"/>
+<use xlink:href="#glyph-1-2" x="72.982" y="36.091"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="99.891" y="95.689"/>
+<use xlink:href="#glyph-1-2" x="99.891" y="95.689"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-1-3" x="117.064" y="44.811"/>
@@ -111,7 +111,7 @@
 <use xlink:href="#glyph-2-2" x="127.276" y="44.811"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-1" x="131.69" y="44.811"/>
+<use xlink:href="#glyph-1-2" x="131.69" y="44.811"/>
 <use xlink:href="#glyph-1-4" x="135.376" y="44.811"/>
 </g>
 <g fill="#962c6a">
@@ -120,7 +120,7 @@
 <use xlink:href="#glyph-2-4" x="143.683" y="44.811"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-1" x="149.302" y="44.811"/>
+<use xlink:href="#glyph-1-2" x="149.302" y="44.811"/>
 <use xlink:href="#glyph-1-5" x="152.989" y="44.811"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="178.92pt" viewBox="0 0 374.29 178.92">
 <!-- figure n1-dini from figs/N1/n1-dini.py, function dini; fig:fs-dini -->
-<metadata id="m3-figure">{"name": "n1-dini", "source": "figs/N1/n1-dini.py", "function": "dini", "labels": ["fig:fs-dini"], "sha256": "ad9537281b54aad4c8536c1a091c5fdb2deea616fe5b214e6da48f6c1c5b1e65", "alt": "Left: the square root curve on the interval from 0 to 1, with four polynomial curves below it that move up towards it. Right: three humps of height one half, which get narrower and move towards the y-axis."}</metadata>
+<metadata id="m3-figure">{"name": "n1-dini", "source": "figs/N1/n1-dini.py", "function": "dini", "labels": ["fig:fs-dini"], "sha256": "4a9131163536b4dfa6fd27aefdd18a8ee6928f32e6b7f983785adb2e017d1b3c", "alt": "Left: the square root curve on the interval from 0 to 1, with four polynomial curves below it that move up towards it. Right: three humps of height one half, which get narrower and move towards the y-axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -247,10 +247,10 @@
 <use xlink:href="#glyph-2-1" x="265.839" y="66.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="230.976" y="64.318"/>
+<use xlink:href="#glyph-0-4" x="238.054" y="64.969"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="235.424" y="66.198"/>
+<use xlink:href="#glyph-2-4" x="242.502" y="66.848"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="222.861" y="64.975"/>

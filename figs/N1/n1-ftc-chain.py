@@ -30,7 +30,7 @@ for k in range(1, 30):
 
 def step(c, ymax, label):
     c.axes(0, 4.3, 0, ymax, xlabel="x", ylabel="y", xticks=[J], xticklabels=[r"$2$"], yticks=[0.5, 1.5] if ymax < 2 else [1, 2, 3], origin=(0, 0))
-    c.label((3.3, 0.5 if ymax < 2 else F(3.3)), label, pos="above", size="footnotesize")
+    c.label((3.3, 0.5 if ymax < 2 else F(3.3)), label, pos="above" if ymax < 2 else "above left", size="footnotesize")
 
 
 @figure("n1-ftc-chain", size=(FULL, 1.9), panels=3, share=False, aspect="auto", alt="Three graphs side by side. Left: a function that rises along a line and then jumps down at 2 to a constant. Middle: its integral function, a smooth curve that turns into a line at 2 with a corner. Right: the slopes of the middle graph, which repeat the left graph except at the point 2.")

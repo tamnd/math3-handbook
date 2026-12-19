@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="180.49pt" viewBox="0 0 377.1 180.49">
 <!-- figure n1-fixed-point-diagonal from figs/N1/n1-fixed-point-diagonal.py, function fixed_point; fig:int-fixed-point -->
-<metadata id="m3-figure">{"name": "n1-fixed-point-diagonal", "source": "figs/N1/n1-fixed-point-diagonal.py", "function": "fixed_point", "labels": ["fig:int-fixed-point"], "sha256": "5ebffc884cba466b49800142537344f25b66e89154c305a6793d7e4eecb4b681", "alt": "Two unit squares with the dashed diagonal. Left: a falling curve from the top left to the right side crosses the diagonal once. Right: a wavy curve crosses the diagonal three times."}</metadata>
+<metadata id="m3-figure">{"name": "n1-fixed-point-diagonal", "source": "figs/N1/n1-fixed-point-diagonal.py", "function": "fixed_point", "labels": ["fig:int-fixed-point"], "sha256": "382481a2d1a33fd8f5b0fe159e4516299cfc966b44e4eba03813117aef6ec265", "alt": "Two unit squares with the dashed diagonal. Left: a falling curve from the top left to the right side crosses the diagonal once. Right: a wavy curve crosses the diagonal three times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,17 +112,17 @@
 <use xlink:href="#glyph-1-3" x="137.751" y="53.831"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="74.488" y="103.728"/>
-<use xlink:href="#glyph-1-5" x="77.317" y="103.728"/>
+<use xlink:href="#glyph-1-4" x="78.898" y="96.666"/>
+<use xlink:href="#glyph-1-5" x="81.727" y="96.666"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="81.831" y="103.728"/>
+<use xlink:href="#glyph-1-6" x="86.241" y="96.666"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="84.899" y="103.728"/>
+<use xlink:href="#glyph-1-5" x="89.309" y="96.666"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="89.414" y="103.728"/>
+<use xlink:href="#glyph-1-7" x="93.823" y="96.666"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="48.893" y="172.558"/>

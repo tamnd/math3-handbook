@@ -29,7 +29,9 @@ ALT = ("A plot of points over n = 1 to 24 that jump above and below the height 1
 
 @figure("n1-bounded-sequence", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def bounded(c):
-    c.axes(0, NMAX + 0.5, -5.6, 5.6, xlabel="n", ylabel="a_n", xticks=[1, 5, 10, 15, 20], yticks=[-5, -1, 1, 2, 5])
+    c.axes(0, NMAX + 0.5, -5.6, 5.6, xlabel="n", ylabel="a_n", xticks=[1, 5, 10, 15, 20], yticks=[-5, -1, 1, 2, 5],
+           xticklabels=["1", "", "10", "15", "20"])
+    c.label((5, 0), "5", pos="below right", size="footnotesize", gap=4)
     c.region([(0, 0), (NMAX + 0.5, 0), (NMAX + 0.5, 2), (0, 2)], color="accent")
     for y in (5, -5):
         c.segment((0, y), (NMAX + 0.5, y), color="muted", width=style.CTRL, dash="dashed")

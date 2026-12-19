@@ -29,7 +29,8 @@ for n in (1, 2, 4):
 @figure("n1-m-test", size=(FULL, 2.5), panels=2, share=False, aspect="auto", alt="Left: three polynomial curves and the curve of the sum on the interval from -1 to 1; they agree near 0 and spread apart near 1. Right: dots for the uniform error of the partial sums against n, all below hollow dots for the bound 1/n.")
 def mtest(a, b):
     a.axes(-1.1, 1.1, -0.9, 1.75, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1, 1.64],
-           yticklabels=["1", r"\tfrac{\pi^2}{6}"], origin=(0, 0))
+           yticklabels=["1", r"\tfrac{\pi^2}{6}"], origin=(0, 0), zero="")
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     for i, n in enumerate((1, 2, 4)):
         a.function(lambda x, n=n: s(n, x), -1, 1, color="accent", dash=style.SERIES_DASH[i + 1])
         a.label((1, s(n, 1)), f"s_{n}", pos="right")

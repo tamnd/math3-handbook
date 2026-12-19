@@ -26,7 +26,7 @@ def stirling_ratio(c):
         """The height of a ratio r: the axis shows 1 + y/100, so that the range 1 to 1.1 is readable."""
         return 100 * (r - 1)
 
-    c.axes(0, 21, 0, 10, xlabel="n", ylabel="", xticks=[1, 5, 10, 15, 20], yticks=[0, 5, 10], yticklabels=[r"$1$", r"$1.05$", r"$1.10$"], zero="")
+    c.axes(0, 21, 0, 11, xlabel="n", ylabel="", xticks=[1, 5, 10, 15, 20], yticks=[0, 5, 10], yticklabels=[r"$1$", r"$1.05$", r"$1.10$"], zero="")
     c.function(lambda x: Y(math.exp(1 / (12 * x))), 0.95, 20.5, color="muted", dash="dashed")
     for n in range(1, 21):
         c.point((n, Y(R[n - 1])), r=1.4)

@@ -38,6 +38,6 @@ def failures(a, b, c):
     b.point((1, 2), color="accent", r=1.6)
     b.segment((1, 0), (1, 2), color="muted", width=style.CONSTR, dash="dashed")
     b.caption = "a removable gap"
-    c.axes(0, 0.5, -1.2, 1.2, xlabel="x", ylabel="", xticks=[0.25, 0.5], yticks=[-1, 1], origin=(0, 0))
+    c.axes(0, 0.5, -1.2, 1.2, xlabel="x", ylabel="", xticks=[0.25, 0.5], yticks=[-1, 1], origin=(0, -1.2))
     c.function(lambda x: math.sin(1 / x), 0.012, 0.5, n=4000, color="accent", width=style.VECTOR)
     c.caption = r"$\sin(1/x)$"

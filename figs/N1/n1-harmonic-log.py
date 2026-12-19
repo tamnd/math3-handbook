@@ -25,7 +25,7 @@ def harmonic_log(p, q):
     p.function(lambda x: math.log(x) + G, 0.7, 20.5)
     for n in range(1, N + 1):
         p.point((n, H[n]), r=1.3, color="ink")
-    p.label((20.5, math.log(20.5)), r"\ln x", pos="below left", size="footnotesize")
+    p.label((20.5, math.log(20.5)), r"\ln x", pos="below left", size="footnotesize", gap=5)
     p.label((12, math.log(12) + G), r"\ln x + \gamma", pos="above left", size="footnotesize")
     p.caption = r"$H_n$"
     q.axes(0, 21, 0, 1.1, xlabel="n", ylabel="y", xticks=[1, 5, 10, 15, 20], yticks=[G, 1], yticklabels=[r"$\gamma$", r"$1$"])

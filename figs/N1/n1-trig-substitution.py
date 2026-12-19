@@ -28,7 +28,7 @@ def trig_substitution(p, q):
     p.right_angle((C, 0), (0, 0), P)
     p.angle((0, 0), (1, 0), P, label=r"\theta", r=14)
     p.point(P)
-    p.label((C, S / 2), r"x = \sin\theta", pos="right", size="footnotesize")
+    p.label((C, 0.2), r"x = \sin\theta", pos="left", size="footnotesize")
     p.label((C / 2, 0), r"\sqrt{1 - x^2}", pos="below", size="footnotesize")
     p.label((C / 2, S / 2), r"1", pos="above left", size="footnotesize")
     p.caption = r"$x = \sin \theta$"

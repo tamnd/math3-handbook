@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="176.73pt" viewBox="0 0 376.97 176.73">
 <!-- figure n1-m-test from figs/N1/n1-m-test.py, function mtest; fig:fs-m-test -->
-<metadata id="m3-figure">{"name": "n1-m-test", "source": "figs/N1/n1-m-test.py", "function": "mtest", "labels": ["fig:fs-m-test"], "sha256": "e432d3663e21c04c8945cbb9f7cbac842478c1cf51a76f989e6be80847570587", "alt": "Left: three polynomial curves and the curve of the sum on the interval from -1 to 1; they agree near 0 and spread apart near 1. Right: dots for the uniform error of the partial sums against n, all below hollow dots for the bound 1/n."}</metadata>
+<metadata id="m3-figure">{"name": "n1-m-test", "source": "figs/N1/n1-m-test.py", "function": "mtest", "labels": ["fig:fs-m-test"], "sha256": "3aec46050baf606cc1fb23499643edefa65d693ee3f4b47a9e71ea8f48dd7680", "alt": "Left: three polynomial curves and the curve of the sum on the interval from -1 to 1; they agree near 0 and spread apart near 1. Right: dots for the uniform error of the partial sums against n, all below hollow dots for the bound 1/n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -170,7 +170,7 @@
 <use xlink:href="#glyph-2-1" x="67.866" y="31.499"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="70.652" y="114.833"/>
+<use xlink:href="#glyph-1-2" x="81.414" y="114.833"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="150.277" y="57.85"/>

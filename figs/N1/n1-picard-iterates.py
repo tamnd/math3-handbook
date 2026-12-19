@@ -42,8 +42,9 @@ ALT = ("The curve e^x on [-2, 2] and five polynomials. The constant 1 is a flat 
 @figure("n1-picard-iterates", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def picard_iterates(c):
     x0, x1, y0, y1 = -2, 2, -1.2, 7.6
-    c.view(x0, x1 + 0.5, y0, y1 + 0.3)
-    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4, 5, 6, 7])
+    c.view(x0 - 0.35, x1 + 0.5, y0 - 1.0, y1 + 0.3)
+    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="y", xticks=[-2, -1, 0, 1, 2], yticks=[0, 1, 2, 3, 4, 5, 6, 7],
+           origin=(x0, y0))
     dashes = ["dotted", "dashed", "dash dot", "dotted", "solid"]
     for n, co in enumerate(IT):
         c.function(ev(co), x0, x1, n=200, color="ink", width=style.CTRL if n < 4 else style.VECTOR, dash=dashes[n])

@@ -29,7 +29,7 @@ ALT = ("Five graphs through the point (0, 1): the falling curve (1/2)^x, the fla
 @figure("n1-power-family", size=(WIDE, 2.8), aspect="auto", alt=ALT)
 def power_family(c):
     x0, x1, y0, y1 = -2.5, 2.5, 0, 6
-    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4, 5, 6])
+    c.axes(x0, x1, y0, y1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4, 5, 6], origin=(x0, 0))
     dashes = {0.5: "dashed", 1.0: "dotted", 2.0: "solid", math.e: "solid", 10.0: "solid"}
     for a, name in BASES:
         f = power(a)

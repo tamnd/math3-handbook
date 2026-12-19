@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="155.08pt" viewBox="0 0 377.64 155.08">
 <!-- figure n1-analytic-vs-smooth from figs/N1/n1-analytic-vs-smooth.py, function analytic; fig:ps-analytic-smooth -->
-<metadata id="m3-figure">{"name": "n1-analytic-vs-smooth", "source": "figs/N1/n1-analytic-vs-smooth.py", "function": "analytic", "labels": ["fig:ps-analytic-smooth"], "sha256": "a4ea569ac85193315b6f159e6ddc3229f9e47ea2a13ed39b4838f326cadff7f7", "alt": "Two panels. On the left, the black graph of e^x rises from near 0 to about 7.4, and three polynomial curves follow it, the one of degree 4 almost on top of it. On the right, the black graph of e^(-1/x^2): it is flat and on the axis near 0 and rises on both sides toward 1, while the zero polynomial lies along the axis."}</metadata>
+<metadata id="m3-figure">{"name": "n1-analytic-vs-smooth", "source": "figs/N1/n1-analytic-vs-smooth.py", "function": "analytic", "labels": ["fig:ps-analytic-smooth"], "sha256": "1dee02a11ab6d04e276f3bb27d1c9b66d4f2b8bb5accef92e4d3e56db4ab2a00", "alt": "Two panels. On the left, the black graph of e^x rises from near 0 to about 7.4, and three polynomial curves follow it, the one of degree 4 almost on top of it. On the right, the black graph of e^(-1/x^2): it is flat and on the axis near 0 and rises on both sides toward 1, while the zero polynomial lies along the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,10 +169,6 @@
 <use xlink:href="#glyph-1-1" x="9.535" y="128.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="43.092" y="128.126"/>
-<use xlink:href="#glyph-1-2" x="48.226" y="128.126"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="123.068" y="128.126"/>
 </g>
 <g fill="#1f2328">
@@ -189,6 +185,10 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="79.02" y="127.409"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="51.016" y="127.393"/>
+<use xlink:href="#glyph-1-2" x="56.151" y="127.393"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-6" x="167.257" y="76.193"/>

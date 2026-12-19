@@ -27,7 +27,7 @@ assert all(f(3 * k / 100) <= chord(3 * k / 100) + 1e-12 for k in range(101))
 
 @figure("n1-convex-chord", size=(WIDE, 2.3), alt="A curve that bends upward, like a bowl, with a straight chord between its points above x = 0 and x = 3. Above x = 2 a dashed vertical line shows the curve at height 1, below the chord at height 1.5.")
 def convex_chord(c):
-    c.axes(-1.4, 4.1, 0, 2.6, xlabel="", ylabel="", xticks=[0, 2, 3], xticklabels=["x", "z", "y"], yticks=[1, 1.5], yticklabels=["1", r"\tfrac32"], zero="")
+    c.axes(-1.4, 4.1, 0, 2.6, xlabel="", ylabel="", xticks=[0, 2, 3], xticklabels=["x", "z", "y"], yticks=[1, 1.5], yticklabels=["1", r"\tfrac32"], zero="", origin=(-1.4, 0))
     c.function(f, -1.3, 4.0, color="ink", width=style.CURVE)
     c.segment((X, f(X)), (Y, f(Y)), color="accent", width=style.VECTOR)
     c.segment((Z, 0), (Z, 1.5), color="muted", width=style.CONSTR, dash="dashed")

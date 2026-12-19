@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.5pt" height="171.51pt" viewBox="0 0 301.5 171.51">
 <!-- figure n1-xn-pointwise from figs/N1/n1-xn-pointwise.py, function xn; fig:fs-xn-pointwise -->
-<metadata id="m3-figure">{"name": "n1-xn-pointwise", "source": "figs/N1/n1-xn-pointwise.py", "function": "xn", "labels": ["fig:fs-xn-pointwise"], "sha256": "f42ac93e4ee433bd184f5bba9b004889cbff17c1d439807e32f736cede19a6d2", "alt": "The graphs of x to the powers 1, 2, 4, 8 and 32 on the interval from 0 to 1. All of them start at 0 and end at the point (1, 1); the larger the power, the longer the graph stays near the axis before it rises. A thick grey line on the axis from 0 to 1 ends in a hollow dot, and a full dot sits at (1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "n1-xn-pointwise", "source": "figs/N1/n1-xn-pointwise.py", "function": "xn", "labels": ["fig:fs-xn-pointwise"], "sha256": "9b4a9d01960c017b99a5b564e07ca6dc69ae43a687128fca1cfb4ef4b2d6f24f", "alt": "The graphs of x to the powers 1, 2, 4, 8 and 32 on the interval from 0 to 1. All of them start at 0 and end at the point (1, 1); the larger the power, the longer the graph stays near the axis before it rises. A thick grey line on the axis from 0 to 1 ends in a hollow dot, and a full dot sits at (1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,19 +67,19 @@
 <use xlink:href="#glyph-2-0" x="3.657" y="52.528"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="72.068" y="123.843"/>
+<use xlink:href="#glyph-2-0" x="71.446" y="129.511"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="118.792" y="123.851"/>
+<use xlink:href="#glyph-2-1" x="118.141" y="129.527"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="155.057" y="123.851"/>
+<use xlink:href="#glyph-2-2" x="154.407" y="129.527"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="177.726" y="123.819"/>
+<use xlink:href="#glyph-2-3" x="177.076" y="129.527"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="197.117" y="123.819"/>
-<use xlink:href="#glyph-2-1" x="200.812" y="123.819"/>
+<use xlink:href="#glyph-2-4" x="196.467" y="129.527"/>
+<use xlink:href="#glyph-2-1" x="200.162" y="129.527"/>
 </g>
 </svg>

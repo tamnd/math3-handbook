@@ -44,10 +44,14 @@ ALT = ("The graphs of sin x and cos x for x from -2 pi to 2 pi. Both waves stay 
 
 @figure("n1-sin-cos", size=(FULL, 1.8), aspect="auto", alt=ALT)
 def sin_cos(c):
-    c.axes(-2 * P, 2 * P, -1.3, 1.3, xlabel="", ylabel="", yticks=[-1, 1],
-           xticks=[-2 * P, -3 * P / 2, -P, -P / 2, P / 2, P, 3 * P / 2, 2 * P],
-           xticklabels=[r"-2\pi", r"-\tfrac{3\pi}{2}", r"-\pi", r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}", r"\pi",
-                        r"\tfrac{3\pi}{2}", r"2\pi"])
+    xt = [-2 * P, -3 * P / 2, -P, -P / 2, P / 2, P, 3 * P / 2, 2 * P]
+    xl = [r"-2\pi", r"-\tfrac{3\pi}{2}", r"-\pi", r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}", r"\pi", r"\tfrac{3\pi}{2}", r"2\pi"]
+    c.axes(-2 * P, 2 * P, -1.3, 1.3, xlabel="", ylabel="", yticks=[-1, 1], yticklabels=["-1", ""],
+           xticks=xt, xticklabels=[""] * len(xt))
+    for t, lab in zip(xt, xl):
+        rising = (cos_s(t) if abs(sin_s(t)) < 1e-9 else -sin_s(t)) > 0
+        c.label((t, 0), lab, pos="below right" if rising else "below left", size="footnotesize", gap=2.6)
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=4)
     c.function(sin_s, -2 * P, 2 * P, n=400, color="accent")
     c.function(cos_s, -2 * P, 2 * P, n=400, color="ink", width=style.VECTOR, dash="dashed")
     c.label((P / 2, 1), r"\sin", pos="above", color="accent", size="footnotesize")

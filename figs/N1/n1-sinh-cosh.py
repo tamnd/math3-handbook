@@ -26,13 +26,18 @@ ALT = ("Two panels. Left: the graph of cosh x, a U shape with lowest point (0, 1
 
 @figure("n1-sinh-cosh", size=(FULL, 2.5), panels=2, share=False, aspect="auto", alt=ALT)
 def sinh_cosh(a, b):
-    a.axes(-2.2, 2.2, -3.2, 4.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-3, -2, -1, 1, 2, 3, 4])
+    a.axes(-2.2, 2.2, -3.2, 4.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-3, -2, -1, 1, 2, 3, 4],
+           yticklabels=["-3", "-2", "-1", "", "2", "3", "4"], zero="")
+    a.label((0, 1), "1", pos="below left", size="footnotesize", gap=2.6)
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     a.function(lambda x: math.exp(x) / 2, -2.2, math.log(8.4), color="muted", width=style.CTRL, dash="dotted")
     a.function(math.cosh, -2.06, 2.06, color="accent")
     a.function(math.sinh, -1.87, math.asinh(4.2), color="ink", width=style.VECTOR, dash="dashed")
     a.label((-2.06, math.cosh(2.06)), r"\cosh", pos="right", color="accent", size="footnotesize")
     a.label((1.5, math.sinh(1.5)), r"\sinh", pos="below right", size="footnotesize")
-    b.axes(-0.5, 3, -2.5, 2.5, xlabel="x", ylabel="y", xticks=[1, 2], yticks=[-2, -1, 1, 2])
+    b.axes(-0.5, 3, -2.5, 2.5, xlabel="x", ylabel="y", xticks=[1, 2], yticks=[-2, -1, 1, 2],
+           xticklabels=["", "2"])
+    b.label((1, 0), "1", pos="below left", size="footnotesize", gap=2.6)
     for s in (1, -1):
         b.segment((0, 0), (2.5, s * 2.5), color="muted", width=style.CONSTR, dash="dashed")
     b.curve([(math.cosh(k / 50), math.sinh(k / 50)) for k in range(-80, 81)], color="ink", width=style.VECTOR)

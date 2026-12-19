@@ -30,6 +30,6 @@ def gamma(c):
     c.point((0.5, math.sqrt(math.pi)), r=1.4, color="muted")
     c.segment((xm, 0), (xm, math.gamma(xm)), color="muted", width=style.CONSTR, dash="dotted")
     c.label((0.5, math.sqrt(math.pi)), r"\sqrt\pi", pos="right", size="footnotesize")
-    c.label((3, 2), r"(3, 2!)", pos="left", size="footnotesize")
+    c.label((3, 2), r"(3, 2!)", pos="above left", size="footnotesize")
     c.label((4, 6), r"(4, 3!)", pos="left", size="footnotesize")
     c.label((3.6, math.gamma(3.6)), r"y = \Gamma(x)", pos="right", size="footnotesize")

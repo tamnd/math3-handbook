@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.92pt" height="233.79pt" viewBox="0 0 245.92 233.79">
 <!-- figure n1-exp-log from figs/N1/n1-exp-log.py, function exp_log; fig:elem-exp-log -->
-<metadata id="m3-figure">{"name": "n1-exp-log", "source": "figs/N1/n1-exp-log.py", "function": "exp_log", "labels": ["fig:elem-exp-log"], "sha256": "790ce1714f25fc77c1ee338fad73f88a8d8364015d5af6837bdf7d79dac7f877", "alt": "Two curves in the plane. The exponential curve rises from near the negative x-axis through (0, 1) and (1, e). The logarithm curve rises from near the negative y-axis through (1, 0) and (e, 1). A dashed diagonal line y = x lies between them, and dotted segments join each marked point to its mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "n1-exp-log", "source": "figs/N1/n1-exp-log.py", "function": "exp_log", "labels": ["fig:elem-exp-log"], "sha256": "5e147b8a0ce3564b41a562513268cb4e02e9389dfffb564605a3f864d41b47a0", "alt": "Two curves in the plane. The exponential curve rises from near the negative x-axis through (0, 1) and (1, e). The logarithm curve rises from near the negative y-axis through (1, 0) and (e, 1). A dashed diagonal line y = x lies between them, and dotted segments join each marked point to its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,9 +143,6 @@
 <use xlink:href="#glyph-1-3" x="97.068" y="163.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="97.068" y="99.023"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="97.068" y="67.056"/>
 </g>
 <g fill="#1f2328">
@@ -153,6 +150,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="97.805" y="137.004"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="109.31" y="99.023"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="117.657" y="43.804"/>

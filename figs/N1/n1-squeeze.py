@@ -19,7 +19,8 @@ ALT = ("A plot over n = 1 to 30. Two dashed curves, 1/n above the axis and -1/n 
 
 @figure("n1-squeeze", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def squeeze(c):
-    c.axes(0, NMAX + 0.5, -1.05, 1.05, xlabel="n", ylabel="", xticks=[1, 10, 20], yticks=[-1, 1])
+    c.axes(0, NMAX + 0.5, -1.2, 1.05, xlabel="n", ylabel="", xticks=[1, 10, 20], yticks=[-1, 0, 1], origin=(0, -1.2))
+    c.segment((0, 0), (NMAX + 0.5, 0), color="muted", width=style.CTRL, dash="dashed")
     c.function(lambda x: 1 / x, 0.95, NMAX + 0.5, color="accent", width=style.CTRL, dash="dashed")
     c.function(lambda x: -1 / x, 0.95, NMAX + 0.5, color="accent", width=style.CTRL, dash="dashed")
     for n in range(1, NMAX + 1):

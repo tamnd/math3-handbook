@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="180.46pt" viewBox="0 0 377.1 180.46">
 <!-- figure n1-fixed-point-diagonal from figs/N1/n1-fixed-point-diagonal.py, function fixed_point; fig:int-fixed-point -->
-<metadata id="m3-figure">{"name": "n1-fixed-point-diagonal", "source": "figs/N1/n1-fixed-point-diagonal.py", "function": "fixed_point", "labels": ["fig:int-fixed-point"], "sha256": "5ebffc884cba466b49800142537344f25b66e89154c305a6793d7e4eecb4b681", "alt": "Two unit squares with the dashed diagonal. Left: a falling curve from the top left to the right side crosses the diagonal once. Right: a wavy curve crosses the diagonal three times."}</metadata>
+<metadata id="m3-figure">{"name": "n1-fixed-point-diagonal", "source": "figs/N1/n1-fixed-point-diagonal.py", "function": "fixed_point", "labels": ["fig:int-fixed-point"], "sha256": "382481a2d1a33fd8f5b0fe159e4516299cfc966b44e4eba03813117aef6ec265", "alt": "Two unit squares with the dashed diagonal. Left: a falling curve from the top left to the right side crosses the diagonal once. Right: a wavy curve crosses the diagonal three times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,17 +121,17 @@
 <use xlink:href="#glyph-1-3" x="137.76" y="53.828"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="74.507" y="103.716"/>
-<use xlink:href="#glyph-1-5" x="77.336" y="103.716"/>
+<use xlink:href="#glyph-1-4" x="78.916" y="96.655"/>
+<use xlink:href="#glyph-1-5" x="81.745" y="96.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="81.849" y="103.716"/>
+<use xlink:href="#glyph-1-6" x="86.258" y="96.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="84.917" y="103.716"/>
+<use xlink:href="#glyph-1-5" x="89.326" y="96.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="89.43" y="103.716"/>
+<use xlink:href="#glyph-1-7" x="93.839" y="96.655"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="55.755" y="172.535"/>

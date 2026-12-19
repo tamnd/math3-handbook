@@ -39,6 +39,6 @@ def composition(c):
         c.label((4.6, y), name, pos="right", size="footnotesize")
         c.brace((m, y + 0.12), (m + r, y + 0.12), rad, size="footnotesize")
     c.arrow((A + DELTA, 1.85), (B + ETA * 0.5, 1.15), color="muted", width=style.CTRL)
-    c.label((1.6, 1.5), "g", pos="right", size="footnotesize")
+    c.label((1.75, 1.5), "g", pos="right", size="footnotesize")
     c.arrow((B + ETA * 0.5, 0.85), (C + EPS * 0.5, 0.15), color="muted", width=style.CTRL)
     c.label((2.75, 0.5), "f", pos="right", size="footnotesize")

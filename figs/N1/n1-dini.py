@@ -48,5 +48,5 @@ def dini(a, b):
            xticklabels=[r"\tfrac1{20}", r"\tfrac15", r"\tfrac12", "1"], yticklabels=[r"\tfrac12"])
     for i, n in enumerate((2, 5, 20)):
         b.function(lambda x, n=n: h(n, x), 0, 1, n=400, color="accent", dash=style.SERIES_DASH[i])
-        b.label((1 / n, 0.5), f"h_{{{n}}}", pos="above right" if n == 20 else "above")
+        b.label((1 / n, 0.5), f"h_{{{n}}}", pos="above right" if n in (5, 20) else "above")
     b.caption = r"$h_n \to 0$, peaks $\tfrac12$: not uniform"

@@ -19,6 +19,18 @@ def sol(c):
     return lambda x: x + 1 + c * math.exp(x)
 
 
+def x_end(c):
+    """The right end of a curve: X1, or the x where a falling curve leaves the field at y = Y0."""
+    f = sol(c)
+    if f(X1) >= Y0:
+        return X1
+    a, b = 0.0, X1
+    for _ in range(60):
+        m = (a + b) / 2
+        a, b = (m, b) if f(m) > Y0 else (a, m)
+    return a
+
+
 for c in CS:
     f = sol(c)
     for k in range(-30, 26):
@@ -33,8 +45,9 @@ ALT = ("A grid of short segments whose slope at (x, y) is y - x: flat along the 
 
 @figure("n1-direction-field", size=(WIDE, 2.6), alt=ALT)
 def direction_field(c):
-    c.view(X0, X1 + 1.3, Y0, Y1 + 0.3)
-    c.axes(X0, X1, Y0, Y1, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3])
+    c.view(X0 - 0.7, X1 + 1.3, Y0 - 0.6, Y1 + 0.3)
+    c.axes(X0 - 0.25, X1, Y0 - 0.25, Y1, xlabel="x", ylabel="y", xticks=[-2, -1, 0, 1, 2],
+           yticks=[-2, -1, 0, 1, 2, 3], origin=(X0 - 0.25, Y0 - 0.25))
     half = 0.16
     for i in range(int(2 * X0), int(2 * X1) + 1):
         for j in range(int(2 * Y0), int(2 * Y1) + 1):
@@ -46,5 +59,5 @@ def direction_field(c):
     for cc in CS:
         col = "accent" if cc == 0 else "ink"
         w = style.CURVE if cc == 0 else style.VECTOR
-        c.function(sol(cc), X0, X1, n=300, color=col, width=w)
+        c.function(sol(cc), X0, x_end(cc), n=300, color=col, width=w)
     c.label((X1, X1 + 1), "y = x + 1", pos="right", color="accent", size="footnotesize")

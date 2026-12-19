@@ -29,6 +29,6 @@ def xn(c):
         c.function(lambda x, n=n: x ** n, 0, 1, n=300, color="accent", dash=style.SERIES_DASH[i % 5])
     for n in NS:
         x = 0.3 ** (1 / n)
-        c.label((x, 0.3), f"{n}", pos="right", size="footnotesize")
+        c.label((x, 0.3), f"{n}", pos="below right", size="footnotesize")
     c.point((1, 0), hollow=True, color="muted")
     c.point((1, 1))

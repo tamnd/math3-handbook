@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.5pt" height="153.69pt" viewBox="0 0 301.5 153.69">
 <!-- figure n1-gamma from figs/N1/n1-gamma.py, function gamma; fig:tech-gamma -->
-<metadata id="m3-figure">{"name": "n1-gamma", "source": "figs/N1/n1-gamma.py", "function": "gamma", "labels": ["fig:tech-gamma"], "sha256": "219e0bcc2bb2ccd6504cba35ecdcb74cc4a39c193c4f35e0b31f91aa12fa75da", "alt": "The graph of the gamma function for x from 0 to 4.2. It falls steeply from high values near 0, has a low point of about 0.886 near x = 1.46, and then rises through the dots (1, 1), (2, 1), (3, 2) and (4, 6)."}</metadata>
+<metadata id="m3-figure">{"name": "n1-gamma", "source": "figs/N1/n1-gamma.py", "function": "gamma", "labels": ["fig:tech-gamma"], "sha256": "b9488f8e15c8f80b44af1ab2adc1dae981156059b17b726d474961d95f5c29d2", "alt": "The graph of the gamma function for x from 0 to 4.2. It falls steeply from high values near 0, has a low point of about 0.886 near x = 1.46, and then rises through the dots (1, 1), (2, 1), (3, 2) and (4, 6)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,14 +124,14 @@
 <use xlink:href="#glyph-2-6" x="49.417" y="107.474"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="164.428" y="103.54"/>
-<use xlink:href="#glyph-2-2" x="167.26" y="103.54"/>
-<use xlink:href="#glyph-2-8" x="170.958" y="103.54"/>
+<use xlink:href="#glyph-2-7" x="165.078" y="96.679"/>
+<use xlink:href="#glyph-2-2" x="167.91" y="96.679"/>
+<use xlink:href="#glyph-2-8" x="171.609" y="96.679"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="174.028" y="103.54"/>
-<use xlink:href="#glyph-2-9" x="177.727" y="103.54"/>
-<use xlink:href="#glyph-2-10" x="180.018" y="103.54"/>
+<use xlink:href="#glyph-2-1" x="174.679" y="96.679"/>
+<use xlink:href="#glyph-2-9" x="178.378" y="96.679"/>
+<use xlink:href="#glyph-2-10" x="180.668" y="96.679"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="222.846" y="37.597"/>

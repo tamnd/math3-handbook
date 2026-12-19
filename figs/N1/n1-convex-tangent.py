@@ -25,7 +25,7 @@ for a in A:
 
 @figure("n1-convex-tangent", size=(WIDE, 2.3), alt="A curve that bends upward, like a bowl. Three short straight lines touch it, on the falling left side, at the lowest point, and on the rising right side. Each line lies below the curve.")
 def convex_tangent(c):
-    c.axes(-2.2, 4.7, 0, 3.6, xticks=[-1, 1, 3], yticks=[1, 2, 3])
+    c.axes(-2.2, 4.7, 0, 3.6, xticks=[-1, 1, 3], yticks=[1, 2, 3], origin=(-2.2, 0))
     c.function(f, -2.1, 4.5, color="ink", width=style.CURVE)
     for a in A:
         d = 1.2

@@ -32,7 +32,8 @@ ALT = ("Two panels. On the left, the black graph of e^x rises from near 0 to abo
 
 @figure("n1-analytic-vs-smooth", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def analytic(a, b):
-    a.axes(-2, 2, -1, 7.5, xticks=[-2, -1, 1, 2], yticks=[2, 4, 6])
+    a.axes(-2, 2, -1, 7.5, xticks=[-2, -1, 1, 2], yticks=[2, 4, 6], xticklabels=["-2", "", "1", "2"])
+    a.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=2.6)
     for i, n in enumerate(DEGS):
         a.function(lambda x, n=n: T(n, x), -2, 2, color=f"series{i + 1}", width=style.VECTOR,
                    dash=style.SERIES_DASH[i])

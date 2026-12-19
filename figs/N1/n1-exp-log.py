@@ -45,7 +45,9 @@ ALT = ("Two curves in the plane. The exponential curve rises from near the negat
 @figure("n1-exp-log", size=(WIDE, 3.3), aspect="equal", alt=ALT)
 def exp_log(c):
     lo, hi = -3.2, 3.6
-    c.axes(lo, hi, lo, hi, xlabel="x", ylabel="y", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-3, -2, -1, 1, 2, 3])
+    c.axes(lo, hi, lo, hi, xlabel="x", ylabel="y", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-3, -2, -1, 1, 2, 3],
+           yticklabels=["-3", "-2", "-1", "", "2", "3"])
+    c.label((0, 1), "1", pos="right", size="footnotesize", gap=2.6)
     c.segment((lo, lo), (hi, hi), color="muted", width=style.CONSTR, dash="dashed")
     c.function(exp_series, lo, math.log(hi), color="accent")
     c.function(ln_bisect, math.exp(lo), hi, n=400, color="ink")

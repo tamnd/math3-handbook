@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.53pt" height="147.52pt" viewBox="0 0 297.53 147.52">
 <!-- figure n1-composition-continuity from figs/N1/n1-composition-continuity.py, function composition; fig:cont-composition -->
-<metadata id="m3-figure">{"name": "n1-composition-continuity", "source": "figs/N1/n1-composition-continuity.py", "function": "composition", "labels": ["fig:cont-composition"], "sha256": "c1999b5efd27f65fb8238774e29751953f42bbbdc5dcb733f4b25e2e2051d82d", "alt": "Three horizontal lines, each with a shaded interval around a marked point; arrows labelled g and f carry each interval into the next one."}</metadata>
+<metadata id="m3-figure">{"name": "n1-composition-continuity", "source": "figs/N1/n1-composition-continuity.py", "function": "composition", "labels": ["fig:cont-composition"], "sha256": "39e1fad083278b3ebe97aabcf6778fad6f3bde6c768dc2de35407c2c4af6dae8", "alt": "Three horizontal lines, each with a shaded interval around a marked point; arrows labelled g and f carry each interval into the next one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,7 +126,7 @@
 <use xlink:href="#glyph-0-9" x="290.516" y="132.188"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="108.092" y="50.167"/>
+<use xlink:href="#glyph-0-7" x="116.117" y="50.167"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="169.66" y="105.106"/>

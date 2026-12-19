@@ -22,7 +22,8 @@ assert f(0.6) < 0.07 and f(0.3) < 1e-4
 @figure("n1-flat-function", size=(FULL, 2.3), panels=2, cols=2, share=False, aspect="auto", alt="Left, a curve that lies on the x-axis near the origin and rises on both sides toward a dashed horizontal line at height 1. Right, an enlarged view near the origin: the curve stays on the axis over a wide middle part and lifts off only near the ends.")
 def flat(a, b):
     a.axes(-4.4, 4.4, -0.15, 1.2, xticks=[-4, -2, 2, 4], yticks=[1])
-    a.segment((-4.2, 1), (4.2, 1), color="muted", width=style.CONSTR, dash="dashed")
+    for x0, x1 in ((-4.2, -0.6), (0, 4.2)):
+        a.segment((x0, 1), (x1, 1), color="muted", width=style.CONSTR, dash="dashed")
     a.function(f, -4, 4, n=800, color="ink", width=style.CURVE)
     b.axes(-0.66, 0.66, -0.01, 0.075, xticks=[-0.5, 0.5], yticks=[0.05], xticklabels=["-0.5", "0.5"], yticklabels=["0.05"])
     b.function(f, -0.6, 0.6, n=800, color="ink", width=style.CURVE)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.26pt" height="130.88pt" viewBox="0 0 374.26 130.88">
 <!-- figure n1-ftc-chain from figs/N1/n1-ftc-chain.py, function chain; fig:ftc-chain -->
-<metadata id="m3-figure">{"name": "n1-ftc-chain", "source": "figs/N1/n1-ftc-chain.py", "function": "chain", "labels": ["fig:ftc-chain"], "sha256": "b7bdfd4665a6f3151376f5201aedfbb3b62ad3a6fc398e6ee1025c3cab41418c", "alt": "Three graphs side by side. Left: a function that rises along a line and then jumps down at 2 to a constant. Middle: its integral function, a smooth curve that turns into a line at 2 with a corner. Right: the slopes of the middle graph, which repeat the left graph except at the point 2."}</metadata>
+<metadata id="m3-figure">{"name": "n1-ftc-chain", "source": "figs/N1/n1-ftc-chain.py", "function": "chain", "labels": ["fig:ftc-chain"], "sha256": "d6f9bc5dd4e34e6c5eecea635a554ab00eb69426606af063ad87d5db0be652bd", "alt": "Three graphs side by side. Left: a function that rises along a line and then jumps down at 2 to a constant. Middle: its integral function, a smooth curve that turns into a line at 2 with a corner. Right: the slopes of the middle graph, which repeat the left graph except at the point 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -253,20 +253,20 @@
 <use xlink:href="#glyph-1-11" x="132.419" y="30.31"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="189.61" y="30.087"/>
+<use xlink:href="#glyph-1-5" x="172.163" y="30.709"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="196.109" y="30.087"/>
+<use xlink:href="#glyph-1-6" x="178.661" y="30.709"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="203.474" y="30.087"/>
+<use xlink:href="#glyph-1-12" x="186.027" y="30.709"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="208.096" y="30.087"/>
-<use xlink:href="#glyph-1-13" x="210.928" y="30.087"/>
+<use xlink:href="#glyph-1-8" x="190.649" y="30.709"/>
+<use xlink:href="#glyph-1-13" x="193.48" y="30.709"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="215.231" y="30.087"/>
+<use xlink:href="#glyph-1-10" x="197.784" y="30.709"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="123.497" y="122.471"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.14pt" height="147.39pt" viewBox="0 0 380.14 147.39">
 <!-- figure n1-number-line from figs/N1/n1-number-line.py, function number_line; fig:reals-number-line -->
-<metadata id="m3-figure">{"name": "n1-number-line", "source": "figs/N1/n1-number-line.py", "function": "number_line", "labels": ["fig:reals-number-line"], "sha256": "810c66a9839b122d10ff5ca9522020905dab07f0c511061ae3973d4c7ba2d53f", "alt": "Four number lines, one above the other. The top line has dots at 0, 1, 2, 3 and 4, the second line has dots at the integers from -3 to 4, and the third line has many dots at fractions with small denominators. The fourth line magnifies the part from 1.40 to 1.43 and shows more fractions there. An open circle on the third and fourth lines marks the square root of 2, which is not a fraction."}</metadata>
+<metadata id="m3-figure">{"name": "n1-number-line", "source": "figs/N1/n1-number-line.py", "function": "number_line", "labels": ["fig:reals-number-line"], "sha256": "db9baf7a0f216c5e39c261f268f5ce99b9e4116518eb0b26eb9407a4fee5cf4c", "alt": "Four number lines, one above the other. The top line has dots at 0, 1, 2, 3 and 4, the second line has dots at the integers from -3 to 4, and the third line has many dots at fractions with small denominators. The fourth line magnifies the part from 1.40 to 1.43 and shows more fractions there. An open circle on the third and fourth lines marks the square root of 2, which is not a fraction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,8 +70,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.996, 0, 0, -0.996, 372.583, 79.143)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 21.01 -134.11 L 377.29 -134.11 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 240.27 -81.58 L 39.29 -128.64 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 241.63 -81.58 L 359.01 -128.64 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 240.27 -89.35 L 39.29 -128.64 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 241.63 -89.35 L 359.01 -128.64 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.29 -136.09 L 39.29 -132.12 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 145.87 -136.09 L 145.87 -132.12 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 252.43 -136.09 L 252.43 -132.12 " transform="matrix(0.996, 0, 0, -0.996, 0.959, 0.184)"/>

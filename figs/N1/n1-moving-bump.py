@@ -31,7 +31,7 @@ def bump(a, b):
            xticklabels=[r"\tfrac14", r"\tfrac12", "1"])
     for i, n in enumerate((1, 2, 4)):
         a.path([(0, 0), (1 / (2 * n), 2 * n), (1 / n, 0)], color="accent", width=style.CURVE, dash=style.SERIES_DASH[i])
-        a.label((1 / (2 * n), 2 * n), f"g_{n}", pos="right")
+        a.label((1 / (2 * n), 2 * n), f"g_{n}", pos="above right" if n == 1 else "right")
     a.segment((0.3, 0), (0.3, 8.2), color="muted", width=style.CTRL, dash="dashed")
     a.label((0.3, 8.2), "x = 0.3", pos="right", size="footnotesize")
     a.caption = r"$g_1$, $g_2$, $g_4$: area 1 each"

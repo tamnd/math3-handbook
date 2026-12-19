@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.95pt" height="155.1pt" viewBox="0 0 334.95 155.1">
 <!-- figure n1-trig-substitution from figs/N1/n1-trig-substitution.py, function trig_substitution; fig:tech-trig-substitution -->
-<metadata id="m3-figure">{"name": "n1-trig-substitution", "source": "figs/N1/n1-trig-substitution.py", "function": "trig_substitution", "labels": ["fig:tech-trig-substitution"], "sha256": "3deb046d8dd9c8d1b78a98e18486508e787684e2238c19c7939598bafd4e6e4f", "alt": "Left: a unit circle with a point at angle theta = 0.7 and the right triangle under it, with the vertical side x = sin theta and the horizontal side cos theta = square root of 1 minus x squared. Right: the quarter disk under the curve y = square root of 1 minus x squared from 0 to 1, shaded, with the area pi over 4."}</metadata>
+<metadata id="m3-figure">{"name": "n1-trig-substitution", "source": "figs/N1/n1-trig-substitution.py", "function": "trig_substitution", "labels": ["fig:tech-trig-substitution"], "sha256": "e7b6239ce758296dd0be9d18eb0ce324dd7a6418514c7d97dd4ac9e6d6db4004", "alt": "Left: a unit circle with a point at angle theta = 0.7 and the right triangle under it, with the vertical side x = sin theta and the horizontal side cos theta = square root of 1 minus x squared. Right: the quarter disk under the curve y = square root of 1 minus x squared from 0 to 1, shaded, with the area pi over 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,18 +138,18 @@
 <use xlink:href="#glyph-1-1" x="11.471" y="126.808"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="81.795" y="96.234"/>
+<use xlink:href="#glyph-1-2" x="45.767" y="105.675"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="88.277" y="96.234"/>
+<use xlink:href="#glyph-1-3" x="52.249" y="105.675"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="95.619" y="96.234"/>
-<use xlink:href="#glyph-2-1" x="98.71" y="96.234"/>
-<use xlink:href="#glyph-2-2" x="100.857" y="96.234"/>
+<use xlink:href="#glyph-2-0" x="59.591" y="105.675"/>
+<use xlink:href="#glyph-2-1" x="62.682" y="105.675"/>
+<use xlink:href="#glyph-2-2" x="64.829" y="105.675"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="106.473" y="96.234"/>
+<use xlink:href="#glyph-1-4" x="70.445" y="105.675"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="35.943" y="129.864"/>

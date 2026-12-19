@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="169.53pt" viewBox="0 0 376.48 169.53">
 <!-- figure n1-moving-bump from figs/N1/n1-moving-bump.py, function bump; fig:fs-moving-bump -->
-<metadata id="m3-figure">{"name": "n1-moving-bump", "source": "figs/N1/n1-moving-bump.py", "function": "bump", "labels": ["fig:fs-moving-bump"], "sha256": "119b0974c74aab091979e34c11ec9d9e7fb7d04fdb8391064fb81d7b6d09a464", "alt": "Left: three triangles on the x-axis, each twice as high and half as wide as the one before, all starting at 0. Right: dots for the values of the triangles at x = 0.3 against n, which are 1.2, 3.2, 1.2 and then 0, under a dashed line at height 1 for the areas."}</metadata>
+<metadata id="m3-figure">{"name": "n1-moving-bump", "source": "figs/N1/n1-moving-bump.py", "function": "bump", "labels": ["fig:fs-moving-bump"], "sha256": "77450a0e709d6a1400627e2ab2c177c015c0db6a2f5c263ad29a62c8a7457940", "alt": "Left: three triangles on the x-axis, each twice as high and half as wide as the one before, all starting at 0. Right: dots for the values of the triangles at x = 0.3 against n, which are 1.2, 3.2, 1.2 and then 0, under a dashed line at height 1 for the areas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,10 +194,10 @@
 <use xlink:href="#glyph-2-3" x="3.738" y="18.693"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="69.073" y="106.084"/>
+<use xlink:href="#glyph-0-1" x="68.451" y="99.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="73.455" y="107.962"/>
+<use xlink:href="#glyph-1-0" x="72.833" y="101.691"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="42.331" y="76.458"/>

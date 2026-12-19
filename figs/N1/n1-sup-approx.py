@@ -34,14 +34,15 @@ def panel(c, eps, name):
     c.path([(x(LO) - 0.2, 0), (x(1) + 0.4, 0)], color="ink", width=style.AXIS, arrow="->")
     for t in (LO, 1 - eps, Fraction(1)):
         c.tick((x(t), 0), (0, 1), length=3.0)
-    c.label((x(LO), 0), "0.5", pos="below", size="footnotesize", gap=3)
-    c.label((x(1 - eps), 0), rf"1 - \varepsilon = {float(1 - eps):g}", pos="below", size="footnotesize", gap=3)
-    c.label((x(1), 0), "1", pos="below", size="footnotesize", gap=3)
+    c.label((x(LO), -0.18), "0.5", pos="below", size="footnotesize", gap=2)
+    c.label((x(1 - eps), -0.18), rf"1 - \varepsilon = {float(1 - eps):g}", pos="below left", size="footnotesize", gap=2)
+    c.label((x(1), -0.18), "1", pos="below", size="footnotesize", gap=2)
     for a in A:
         if a >= LO:
             c.point((x(a), 0), r=1.3 if a.denominator < 12 else 0.7, color="muted")
     f = first_in(eps)
-    c.point((x(f), 0), name, pos="above", color="accent", r=2.0)
+    c.point((x(f), 0), color="accent", r=2.0)
+    c.label((x(f), 0.18), name, pos="above", color="accent", gap=2)
     c.caption = rf"$\varepsilon = {float(eps):g}$"
 
 

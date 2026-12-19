@@ -31,5 +31,5 @@ def improper_tail(c):
     c.function(lambda x: 1 / x**2, 0.93, 8.2)
     c.segment((B, 0), (B, 1 / B), color="ink", width=style.CONSTR)
     c.label((7.4, 1 / 7.4), r"y = 1/x", pos="above", size="footnotesize")
-    c.label((3.0, 1 / 9), r"y = 1/x^2", pos="above right", size="footnotesize")
+    c.label((3.0, 1 / 9 - 0.015), r"y = 1/x^2", pos="above right", size="footnotesize")
     c.label((1.6, 0.12), r"1 - \tfrac1b", pos="center", size="footnotesize")

@@ -37,7 +37,11 @@ Y = 4.0
 
 @figure("n1-partial-fractions", size=(FULL, 2.4), aspect="auto", alt="The graph of a rational function with poles at x = -2 and x = 1, drawn dark, and the graphs of its two simple parts, each with one of the poles, drawn light and dashed. At x = 3 the dark height 1 is the sum of the heights 2/3 and 1/3.")
 def partial_fractions(c):
-    c.axes(-5, 5, -Y, Y, xlabel="x", ylabel="y", xticks=[-4, -2, 1, 3, 4], yticks=[-2, 1, 2], origin=(0, 0))
+    c.axes(-5, 5, -Y, Y, xlabel="x", ylabel="y", xticks=[-4, -2, 1, 3, 4], yticks=[-2, 1, 2], origin=(-5, 0),
+           xticklabels=["", "", "", "3", "4"])
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
+    c.label((-4, 0), "-4", pos="above", size="footnotesize", gap=2.6)
+    c.label((-2, 0), "-2", pos="above left", size="footnotesize", gap=2.6)
     for x0 in (-2, 1):
         c.segment((x0, -Y), (x0, Y), color="muted", width=style.CONSTR, dash="dotted")
     c.function(p1, -5, 5, n=400, ymax=Y, color="muted")

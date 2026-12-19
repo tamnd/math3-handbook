@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="137.1pt" viewBox="0 0 376.48 137.1">
 <!-- figure n1-harmonic-log from figs/N1/n1-harmonic-log.py, function harmonic_log; fig:tech-harmonic-log -->
-<metadata id="m3-figure">{"name": "n1-harmonic-log", "source": "figs/N1/n1-harmonic-log.py", "function": "harmonic_log", "labels": ["fig:tech-harmonic-log"], "sha256": "7d6247a18009b72162143ed040fec4200d75c3ffbe845f71dbfa46fa0f01ccf7", "alt": "Left: dots for the harmonic sums H_n for n from 1 to 20, which climb slowly, with the curve ln x below them and the curve ln x plus gamma through them. Right: dots for H_n minus ln n, which fall from 1 toward a dashed horizontal line at gamma, about 0.5772."}</metadata>
+<metadata id="m3-figure">{"name": "n1-harmonic-log", "source": "figs/N1/n1-harmonic-log.py", "function": "harmonic_log", "labels": ["fig:tech-harmonic-log"], "sha256": "2712e8d2b92f2f0cf8536da75f654c30703fc8ad7297567afa2d27b172b5347f", "alt": "Left: dots for the harmonic sums H_n for n from 1 to 20, which climb slowly, with the curve ln x below them and the curve ln x plus gamma through them. Right: dots for H_n minus ln n, which fall from 1 toward a dashed horizontal line at gamma, about 0.5772."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,11 +142,11 @@
 <use xlink:href="#glyph-1-4" x="4.434" y="40.214"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="145.585" y="46.147"/>
-<use xlink:href="#glyph-2-1" x="147.675" y="46.147"/>
+<use xlink:href="#glyph-2-0" x="143.642" y="48.09"/>
+<use xlink:href="#glyph-2-1" x="145.732" y="48.09"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="153.287" y="46.147"/>
+<use xlink:href="#glyph-1-5" x="151.344" y="48.09"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="71.545" y="31.395"/>

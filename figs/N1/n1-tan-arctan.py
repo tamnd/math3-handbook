@@ -40,13 +40,19 @@ ALT = ("Two panels. Left: the graph of tan x between the dashed vertical lines x
 def tan_arctan(a, b):
     ticks = [-P / 2, P / 2]
     names = [r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}"]
-    a.axes(-1.9, 1.9, -4, 4, xlabel="x", ylabel="", xticks=ticks, xticklabels=names, yticks=[-2, 2])
+    a.axes(-1.9, 1.9, -4, 4, xlabel="x", ylabel="", xticks=ticks, xticklabels=["", ""], yticks=[-2, 2], zero="")
+    a.label((-P / 2, 0), names[0], pos="below left", size="footnotesize", gap=2.6)
+    a.label((P / 2, 0), names[1], pos="below right", size="footnotesize", gap=2.6)
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     lim = math.atan(4)
     a.function(math.tan, -lim, lim, n=300, color="accent")
     for x in ticks:
         a.segment((x, -4), (x, 4), color="muted", width=style.CONSTR, dash="dashed")
     a.label((lim, 4), r"\tan", pos="right", color="accent", size="footnotesize")
-    b.axes(-6, 6, -2, 2, xlabel="x", ylabel="", xticks=[-5, 5], yticks=ticks, yticklabels=names)
+    b.axes(-6, 6, -2, 2, xlabel="x", ylabel="", xticks=[-5, 5], yticks=ticks, yticklabels=["", ""], zero="")
+    b.label((0, -P / 2), names[0], pos="below left", size="footnotesize", gap=2.6)
+    b.label((0, P / 2), names[1], pos="above left", size="footnotesize", gap=2.6)
+    b.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     for y in ticks:
         b.segment((-6, y), (6, y), color="muted", width=style.CONSTR, dash="dashed")
     b.function(arctan_b, -6, 6, n=300, color="accent")

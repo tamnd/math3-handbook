@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.47pt" height="165.6pt" viewBox="0 0 300.47 165.6">
 <!-- figure n1-x-sin-inv-x from figs/N1/n1-x-sin-inv-x.py, function x_sin; fig:cont-x-sin-inv-x -->
-<metadata id="m3-figure">{"name": "n1-x-sin-inv-x", "source": "figs/N1/n1-x-sin-inv-x.py", "function": "x_sin", "labels": ["fig:cont-x-sin-inv-x"], "sha256": "64af06d8c477cc1e0c2b51268c092ab0d3d22113bcdd7e0c54aac23be61c3d14", "alt": "A curve that oscillates between two dashed lines through the origin, with swings that shrink to zero at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n1-x-sin-inv-x", "source": "figs/N1/n1-x-sin-inv-x.py", "function": "x_sin", "labels": ["fig:cont-x-sin-inv-x"], "sha256": "6d903324073c42fc60625905a3bbf2f68da968edac79043d7d71dc41df0d8f66", "alt": "A curve that oscillates between two dashed lines through the origin, with swings that shrink to zero at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -107,7 +107,7 @@
 <use xlink:href="#glyph-1-4" x="102.53" y="81.481"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="103.294" y="115.413"/>
+<use xlink:href="#glyph-1-1" x="103.718" y="119.174"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="171.428" y="55.835"/>

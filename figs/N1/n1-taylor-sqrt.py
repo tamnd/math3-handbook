@@ -28,7 +28,8 @@ assert all(Y0 <= taylor(n)(x) <= Y1 for n in (1, 2, 3) for x in (X0, 0, X1))
 
 @figure("n1-taylor-sqrt", size=(WIDE, 2.5), aspect="auto", alt="A square root curve that starts on the x-axis at x = -1 with a vertical tangent and rises slowly; three polynomial curves agree with it near 0 and separate from it near -1 and toward the right.")
 def taylor_sqrt(a):
-    a.axes(X0 - 0.3, X1 + 0.5, Y0, Y1, xticks=[-1, 1, 2, 3], yticks=[1, 2])
+    a.axes(X0 - 0.3, X1 + 0.5, Y0, Y1, xticks=[-1, 1, 2, 3], yticks=[1, 2], yticklabels=["", "2"])
+    a.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
     for n in (1, 2, 3):
         T = taylor(n)
         a.function(T, X0, X1, color="accent", width=style.VECTOR)

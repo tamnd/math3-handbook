@@ -24,7 +24,8 @@ ALT = ("Three plots over n = 0 to 30. In the first, points start at 1 and halve 
 @figure("n1-geometric-sequences", size=(FULL, 1.9), panels=3, aspect="auto", share=False, alt=ALT)
 def geometric(a, b, c):
     a.axes(0, NMAX + 0.5, 0, 1.1, xlabel="n", ylabel="", xticks=[10, 20, 30], yticks=[0.5, 1])
-    b.axes(0, NMAX + 0.5, -1.0, 1.1, xlabel="n", ylabel="", xticks=[10, 20], yticks=[-0.8, 1])
+    b.axes(0, NMAX + 0.5, -1.0, 1.1, xlabel="n", ylabel="", xticks=[10, 20], yticks=[-0.8, 1], origin=(0, -1.0))
+    b.segment((0, 0), (NMAX + 0.5, 0), color="muted", width=style.CTRL, dash="dashed")
     c.axes(0, NMAX + 0.5, 0, 18.5, xlabel="n", ylabel="", xticks=[10, 20, 30], yticks=[1, 5, 10, 15])
     for cv, r in zip((a, b, c), R, strict=True):
         for n in range(NMAX + 1):

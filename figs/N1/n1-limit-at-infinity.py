@@ -19,7 +19,7 @@ assert all(abs(f(M + 0.01 * k) - 2) < EPS for k in range(1, 3000)) and abs(abs(f
 
 @figure("n1-limit-at-infinity", size=(WIDE, 2.1), aspect="auto", alt="A curve that rises toward a dashed level line at height 2 and stays inside a shaded band past x = M.")
 def at_infinity(c):
-    c.axes(0, 20, 0, 2.4, xlabel="x", ylabel="y", xticks=[M, 10, 20], xticklabels=[r"$M$", "10", "20"],
+    c.axes(0, 21, 0, 2.4, xlabel="x", ylabel="y", xticks=[M, 10, 20], xticklabels=[r"$M$", "10", "20"],
            yticks=[1, 2 - EPS, 2, 2 + EPS], yticklabels=["1", "", "2", ""])
     c.region([(M, 2 - EPS), (20, 2 - EPS), (20, 2 + EPS), (M, 2 + EPS)], color="accent", k=0.85)
     c.segment((0, 2), (20, 2), color="muted", width=style.CTRL, dash="dashed")

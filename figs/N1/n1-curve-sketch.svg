@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.07pt" height="211.84pt" viewBox="0 0 158.07 211.84">
 <!-- figure n1-curve-sketch from figs/N1/n1-curve-sketch.py, function curve_sketch; fig:mvt-curve-sketch -->
-<metadata id="m3-figure">{"name": "n1-curve-sketch", "source": "figs/N1/n1-curve-sketch.py", "function": "curve_sketch", "labels": ["fig:mvt-curve-sketch"], "sha256": "96203f3a4e762570686dd954031f97167cc22059a2f11b4abbab0f90f403ded9", "alt": "An S-shaped cubic curve that rises to a hump at (-1, 2), falls through the origin to a dip at (1, -2) and rises again. It crosses the x-axis at minus root 3, 0 and root 3. A dashed falling line touches the curve at the origin, where the bending changes; the right half of the curve is coloured."}</metadata>
+<metadata id="m3-figure">{"name": "n1-curve-sketch", "source": "figs/N1/n1-curve-sketch.py", "function": "curve_sketch", "labels": ["fig:mvt-curve-sketch"], "sha256": "6fc574619ebc56a0c2c859fa57ff11da5e5509042c1e2e3a62616a5aee093e66", "alt": "An S-shaped cubic curve that rises to a hump at (-1, 2), falls through the origin to a dip at (1, -2) and rises again. It crosses the x-axis at minus root 3, 0 and root 3. A dashed falling line touches the curve at the origin, where the bending changes; the right half of the curve is coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,24 +109,24 @@
 <use xlink:href="#glyph-1-3" x="66.815" y="119.532"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="32.834" y="43.688"/>
-<use xlink:href="#glyph-1-0" x="35.655" y="43.688"/>
-<use xlink:href="#glyph-1-1" x="40.789" y="43.688"/>
-<use xlink:href="#glyph-1-5" x="44.473" y="43.688"/>
+<use xlink:href="#glyph-1-4" x="18.235" y="44.647"/>
+<use xlink:href="#glyph-1-0" x="21.055" y="44.647"/>
+<use xlink:href="#glyph-1-1" x="26.19" y="44.647"/>
+<use xlink:href="#glyph-1-5" x="29.874" y="44.647"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="47.532" y="43.688"/>
-<use xlink:href="#glyph-1-6" x="51.216" y="43.688"/>
+<use xlink:href="#glyph-1-2" x="32.933" y="44.647"/>
+<use xlink:href="#glyph-1-6" x="36.617" y="44.647"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="93.93" y="183.017"/>
-<use xlink:href="#glyph-1-1" x="96.751" y="183.017"/>
-<use xlink:href="#glyph-1-5" x="100.435" y="183.017"/>
+<use xlink:href="#glyph-1-4" x="108.529" y="182.059"/>
+<use xlink:href="#glyph-1-1" x="111.35" y="182.059"/>
+<use xlink:href="#glyph-1-5" x="115.034" y="182.059"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="103.494" y="183.017"/>
-<use xlink:href="#glyph-1-2" x="108.628" y="183.017"/>
-<use xlink:href="#glyph-1-6" x="112.313" y="183.017"/>
+<use xlink:href="#glyph-1-0" x="118.093" y="182.059"/>
+<use xlink:href="#glyph-1-2" x="123.227" y="182.059"/>
+<use xlink:href="#glyph-1-6" x="126.912" y="182.059"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.468" y="106.384"/>

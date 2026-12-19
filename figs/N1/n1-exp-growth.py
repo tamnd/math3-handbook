@@ -45,6 +45,6 @@ def exp_growth(c):
         c.point((x, x / L), r=1.6)
     c.segment((X2, 0), (X2, X2 / L), color="muted", width=style.CONSTR, dash="dotted")
     c.label((X2, 0), "35.77", pos="below", size="footnotesize")
-    c.label((X1, X1 / L), "1.12", pos="below right", size="footnotesize")
+    c.label((X1, 0), "1.12", pos="below right", size="footnotesize")
     c.label((48, 48 / L), "e^x", pos="above left", color="accent", size="footnotesize")
     c.label((48, 10 * math.log10(48)), "x^{10}", pos="below", size="footnotesize")

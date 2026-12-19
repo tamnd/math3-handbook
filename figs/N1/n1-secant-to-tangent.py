@@ -36,8 +36,12 @@ def secant_to_tangent(c):
     c.function(f, -0.6, 3.5, color="ink", width=style.CURVE)
     for h, name in zip(HS, ("Q_2", "Q_1", r"Q_{1/2}")):
         s = secant(h)
-        c.function(s, max(-0.5, 1 - 1.0 / float(q(h))), 3.45, color="muted", width=style.CONSTR, ymax=3.4)
+        c.function(s, max(-0.5, 1 - P[1] / float(q(h))), 3.45, color="muted", width=style.CONSTR, ymax=3.4)
         x = 1 + float(h)
-        c.point((x, f(x)), name, pos="right" if h > 1 else "below right", size="footnotesize")
+        if h == 1:
+            c.point((x, f(x)))
+            c.label((1.86, 1.72), name, pos="above left", size="footnotesize")
+        else:
+            c.point((x, f(x)), name, pos="right" if h > 1 else "below right", size="footnotesize")
     c.function(lambda x: P[1] + 0.5 * (x - 1), -0.6, 3.5, color="accent", width=style.VECTOR)
     c.point(P, "P", pos="above left")

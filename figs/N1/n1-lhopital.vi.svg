@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.6pt" height="162.33pt" viewBox="0 0 377.6 162.33">
 <!-- figure n1-lhopital from figs/N1/n1-lhopital.py, function lhopital; fig:mvt-lhopital -->
-<metadata id="m3-figure">{"name": "n1-lhopital", "source": "figs/N1/n1-lhopital.py", "function": "lhopital", "labels": ["fig:mvt-lhopital"], "sha256": "5a81c80c43a4db03d3621c26864c51ec2d6fb380694b9fa092e56b2479569e0d", "alt": "Left, a straight line through the origin and a slowly bending curve that also passes through the origin, both close to a dashed line of half the slope near the origin. Right, two falling curves that meet at height one half above x = 0; one of them has a hollow point there."}</metadata>
+<metadata id="m3-figure">{"name": "n1-lhopital", "source": "figs/N1/n1-lhopital.py", "function": "lhopital", "labels": ["fig:mvt-lhopital"], "sha256": "3ae860c33acd7dbf5921bf7ee796efc20f6e8f8b7ce653586dddfccba7b74a2f", "alt": "Left, a straight line through the origin and a slowly bending curve that also passes through the origin, both close to a dashed line of half the slope near the origin. Right, two falling curves that meet at height one half above x = 0; one of them has a hollow point there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -95,7 +95,7 @@
 <use xlink:href="#glyph-1-0" x="49.884" y="51.015"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="50.646" y="105.784"/>
+<use xlink:href="#glyph-1-1" x="61.352" y="105.784"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="141.332" y="24.989"/>

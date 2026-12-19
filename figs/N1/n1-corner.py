@@ -27,7 +27,7 @@ def corner(a, b):
     a.function(lambda x: -x, 0, 0.65, color="muted", width=style.CONSTR, dash="dashed")
     a.function(abs, -1.2, 1.2, color="ink", width=style.CURVE)
     a.caption = r"$|x|$"
-    b.axes(-1.3, 1.3, -1.3, 1.3, xticks=[-1, 1], yticks=[-1, 1])
+    b.axes(-1.3, 1.3, -1.3, 1.3, xticks=[-1, 1], yticks=[-1, 1], origin=(-1.3, 0))
     for h, s in zip(HS, SL):
         b.function(lambda x, s=s: s * x, -1.25 / s, 1.25 / s, color="muted", width=style.CONSTR)
         b.point((h, cbrt(h)), r=1.2)

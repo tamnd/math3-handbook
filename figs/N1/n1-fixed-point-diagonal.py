@@ -38,7 +38,7 @@ def fixed_point(a, b):
     square(a)
     a.function(f1, 0, 1, color="accent")
     a.point((P, P), r=1.6)
-    a.label((P, P), r"(p, p)", pos="below right", size="footnotesize")
+    a.label((P, P), r"(p, p)", pos="right", size="footnotesize", gap=6)
     a.caption = "one fixed point"
     square(b)
     b.function(f2, 0, 1, color="accent")

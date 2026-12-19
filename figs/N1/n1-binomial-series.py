@@ -33,9 +33,10 @@ ALT = ("One panel. The black graph of the square root of 1 + x starts at 0 for x
 
 @figure("n1-binomial-series", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def binomial(c):
-    c.view(-1.15, 2.2, -0.6, 2.6)
-    c.axes(-1, 2, -0.5, 2.4, xticks=[-1, -0.5, 0.5, 1, 1.5, 2], yticks=[0.5, 1, 1.5, 2])
-    c.segment((1, -0.5), (1, 2.4), color="muted", width=style.CTRL, dash="dashed")
+    c.view(-1.45, 2.2, -0.6, 2.6)
+    c.axes(-1.1, 2, -0.5, 2.4, xticks=[-1, -0.5, 0, 0.5, 1, 1.5, 2], yticks=[0.5, 1, 1.5, 2], origin=(-1.1, 0))
+    for y0, y1 in ((-0.5, -0.3), (0.08, 2.4)):
+        c.segment((1, y0), (1, y1), color="muted", width=style.CTRL, dash="dashed")
     for i, n in enumerate(DEGS):
         c.function(lambda x, n=n: s(n, x), -1, 2, ymax=2.5, color=f"series{i + 1}", width=style.VECTOR,
                    dash=style.SERIES_DASH[i])

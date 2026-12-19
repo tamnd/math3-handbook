@@ -50,7 +50,8 @@ def area_problem(p, q):
     p.label((2.0, 0.65), "A = ?", pos="center")
     p.label((3.75, f(3.75)), "y = f(x)", pos="right", color="accent", size="footnotesize")
     p.caption = "the area under a graph"
-    q.axes(0, 3.6, -0.6, 1.7, xlabel="x", ylabel="y", xticks=[1, 2.6, 3.4], xticklabels=["1", "2.6", "3.4"], yticks=[1])
+    q.axes(0, 3.6, -0.6, 1.7, xlabel="x", ylabel="y", xticks=[1, 2.6, 3.4], xticklabels=["1", "", "3.4"], yticks=[1])
+    q.label((2.6, 0), "2.6", pos="below right", size="footnotesize", gap=2.6)
     xs1 = [i / 100 for i in range(101)]
     xs2 = [1 + 1.6 * i / 160 for i in range(161)]
     xs3 = [2.6 + 0.8 * i / 80 for i in range(81)]

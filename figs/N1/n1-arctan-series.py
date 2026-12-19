@@ -32,7 +32,7 @@ def arctan(c):
     c.view(-1.65, 1.65, -1.6, 1.6)
     c.axes(-1.5, 1.5, -1.5, 1.5, xticks=[-1, -0.5, 0.5, 1], yticks=[-1, 1])
     for x0 in (-1, 1):
-        for y0, y1 in ((-1.5, -0.22), (0.12, 1.5)):
+        for y0, y1 in ((-1.5, -0.32), (0.12, 1.5)):
             c.segment((x0, y0), (x0, y1), color="muted", width=style.CTRL, dash="dashed")
     for i, d in enumerate(DEGS):
         c.function(lambda x, d=d: s(d, x), -1.5, 1.5, ymax=1.7, color=f"series{i + 1}", width=style.VECTOR,
