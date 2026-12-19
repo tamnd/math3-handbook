@@ -6564,6 +6564,65 @@
     en: [kneading sequences]
   home: N10/07-logistic-family/07-logi-kneading
   prerequisites: [unimodal-map, periodic-point]
+# N6 Measure, Chapter 12
+- id: radon-measure
+  term:
+    en: Radon measure
+    vi: độ đo Radon
+  forms:
+    en: [Radon measures]
+    vi: [các độ đo Radon]
+  home: N6/12-riesz-representation/01-rmk-radon
+  prerequisites: [locally-compact, borel-sigma-algebra, outer-regular-measure, inner-regular-measure]
+  mathlib: MeasureTheory.Measure.Regular
+- id: compactly-supported-continuous-function
+  term:
+    en: continuous function with compact support
+    vi: hàm liên tục có giá compact
+  forms:
+    en: [continuous functions with compact support]
+    vi: [các hàm liên tục có giá compact]
+  home: N6/12-riesz-representation/02-rmk-cc
+  prerequisites: [continuous-function, function-support, locally-compact]
+  mathlib: CompactlySupportedContinuousMap
+- id: positive-linear-functional
+  term:
+    en: positive linear functional
+    vi: phiếm hàm tuyến tính dương
+  forms:
+    en: [positive linear functionals, positive functional, positive functionals]
+    vi: [các phiếm hàm tuyến tính dương, phiếm hàm dương]
+  home: N6/12-riesz-representation/03-rmk-functionals
+  prerequisites: [compactly-supported-continuous-function, linear-map]
+- id: riesz-markov-kakutani-theorem
+  term:
+    en: Riesz representation theorem for positive functionals
+    vi: định lý biểu diễn Riesz cho phiếm hàm dương
+  forms:
+    en: [Riesz-Markov-Kakutani theorem]
+    vi: [định lý Riesz-Markov-Kakutani]
+  home: N6/12-riesz-representation/04-rmk-theorem
+  prerequisites: [positive-linear-functional, radon-measure, integral-against-measure]
+  mathlib: RealRMK.rieszMeasure
+- id: weak-convergence-of-measures
+  term:
+    en: weak convergence of measures
+    vi: hội tụ yếu của độ đo
+  forms:
+    en: [converges weakly, converge weakly, weak convergence]
+    vi: [hội tụ yếu]
+  home: N6/12-riesz-representation/06-rmk-dual
+  prerequisites: [finite-measure, integral-against-measure, continuous-function]
+- id: haar-measure
+  term:
+    en: Haar measure
+    vi: độ đo Haar
+  forms:
+    en: [Haar measures]
+    vi: [các độ đo Haar]
+  home: N6/12-riesz-representation/07-rmk-haar
+  prerequisites: [topological-group, radon-measure]
+  mathlib: MeasureTheory.Measure.IsHaarMeasure
 # N6 Measure, Chapter 13
 - id: metric-outer-measure
   term:

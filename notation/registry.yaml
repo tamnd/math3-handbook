@@ -425,6 +425,8 @@ symbols:
     concept: spectral-decomposition
     volume: A1
     local:
+      - scope: N6/12-riesz-representation
+        meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
@@ -4344,6 +4346,15 @@ symbols:
     volume: N6
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
+    volume: N6
+  # N6 Measure, Chapter 12
+  - latex: 'C_c(.)'
+    meaning: the space of the continuous functions with compact support on a space X
+    concept: compactly-supported-continuous-function
+    volume: N6
+  - latex: 'C_0(.)'
+    meaning: the space of the continuous functions on a space X that vanish at infinity
+    concept: compactly-supported-continuous-function
     volume: N6
   # N6 Measure, Chapter 13
   - latex: '\operatorname{dist}(., .)'
