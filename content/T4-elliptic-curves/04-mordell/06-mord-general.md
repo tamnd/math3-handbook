@@ -2,7 +2,7 @@
 title: The general case and Weil
 ---
 
-If $f(x) = x^3 + ax^2 + bx + c$ has no rational root, then $E(\mathbb{Q})$ has no point of order 2, and the maps of Section 4.5 are not defined over $\mathbb{Q}$. The standard way out is to enlarge the field until the roots appear.
+If $f(x) = x^3 + ax^2 + bx + c$ has no rational root, then $E(\mathbb{Q})$ has no point of order 2, and the maps of @sec:mord-weak are not defined over $\mathbb{Q}$. The standard way out is to enlarge the field until the roots appear.
 
 ## Passing to the field of the roots
 
@@ -22,13 +22,13 @@ so $\sigma(Q_P) - Q_P$ lies in $E[2]$. This gives a function $c_P : G \to E[2]$,
 Suppose $c_P = c_{P'}$ for two chosen points. Then $R = Q_P - Q_{P'}$ satisfies $\sigma(R) = R$ for every $\sigma \in G$, so $R \in E(\mathbb{Q})$. Hence $P - P' = 2R$ lies in $2E(\mathbb{Q})$, and the two classes agree. So the classes of the kernel inject into the set of functions $G \to E[2]$, which has $4^{|G|}$ elements.
 :::
 
-The function $c_P$ plays the part of the root of unity $\sigma(\alpha)/\alpha$ in the Kummer theory of A5 (@thm:kumm-pure). There, an $n$-th root $\alpha$ of an element of the base field changes under $\sigma$ by a root of unity. Here, a half $Q_P$ of a rational point changes under $\sigma$ by a point of order dividing 2.
+The function $c_P$ plays the part of the root of unity $\sigma(\alpha)/\alpha$ in the Kummer theory of A5 (@thm:kumm-pure): a half of a rational point changes under $\sigma$ by a point of order dividing 2.
 
 The other half of the argument is the finiteness of $E(K)/2E(K)$. Over $K$ the curve is $y^2 = (x - e_1)(x - e_2)(x - e_3)$, and the map
 $$ P \mapsto (x - e_1, x - e_2) \in (K^\times/K^{\times 2})^2 $$
 generalizes $\alpha$. Suitably defined at the points of order 2, it is injective on $E(K)/2E(K)$. Its image lies in the classes with even valuation at every prime of $K$ that does not divide $2\Delta$. That subgroup is finite because the class group of $K$ is finite and its unit group is finitely generated. This volume does not prove these two facts of algebraic number theory. For the whole argument see [@silverman2009, Section VIII.1], and for the map over $\mathbb{Q}$ see Chapter 5.
 
-Granting this, $E(\mathbb{Q})/2E(\mathbb{Q})$ maps to a finite group with a finite kernel, so it is finite. This completes the proof of Mordell's theorem: the descent theorem applies with the naive height of the model @eq:mord-integral, as in Section 4.5. The proof is complete in this volume for curves with a rational point of order 2, and otherwise it rests on the cited finiteness over $K$.
+Granting this, $E(\mathbb{Q})/2E(\mathbb{Q})$ maps to a finite group with a finite kernel, so it is finite. This completes the proof of Mordell's theorem: the descent theorem applies with the naive height of the model @eq:mord-integral, as in @sec:mord-weak. The proof is complete in this volume for curves with a rational point of order 2, and otherwise it rests on the cited finiteness over $K$.
 
 ## Weil's theorem
 

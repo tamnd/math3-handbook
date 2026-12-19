@@ -21,7 +21,7 @@ ALT = ("A bar chart with fifteen bars. The first eleven, in one colour, are labe
 @figure("t4-tors-mazur", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def mazur(c):
     c.view(-1.2, 17.6, -2.6, 18.5)
-    c.axes(0, 17.0, 0, 16.5, xlabel="", ylabel="order", xticks=(), yticks=(4, 8, 12, 16), over=0.4, zero="")
+    c.axes(0, 17.0, 0, 16.5, xlabel="", ylabel=r"\text{order}", xticks=(), yticks=(4, 8, 12, 16), over=0.4, zero="")
     pos = 0.6
     for n in range(1, 13):
         if n in CYC:

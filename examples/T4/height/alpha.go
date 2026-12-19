@@ -53,7 +53,6 @@ func TwoIsogenyForm(E *ellcurve.Curve[*big.Rat]) (a, b int64, err error) {
 	return a, b, nil
 }
 
-// region alpha
 // Alpha is the class of alpha(P) in Q^x / (Q^x)^2: 1 for O, b for T = (0, 0),
 // and x otherwise.
 func Alpha(E *ellcurve.Curve[*big.Rat], P ellcurve.Point[*big.Rat]) (int64, error) {
@@ -82,6 +81,7 @@ func Candidates(b int64) []int64 {
 	return out
 }
 
+// region alpha
 // Image finds the classes d among the candidates that alpha hits, by the
 // points O, T and a search for N^2 = d M^4 + a M^2 e^2 + (b/d) e^4 with
 // 1 <= M, e <= bound, which gives the point (d M^2/e^2, d M N/e^3).

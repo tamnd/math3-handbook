@@ -43,7 +43,7 @@ For $m > n$ the sum of these steps gives $|a_m - a_n| \leq c(4^{-n-1} + 4^{-n-2}
 
 By (d), $\hat{h}$ extends to a positive semidefinite quadratic form on $E(\mathbb{Q}) \otimes \mathbb{R} \cong \mathbb{R}^r$. It is in fact positive definite there, a further result that we do not prove [@silverman2009, Section VIII.9]. If $P_1, \dots, P_r$ generate $E(\mathbb{Q})$ modulo torsion, the determinant of the matrix $(\langle P_i, P_j \rangle)$ is the *regulator* of $E$. It measures the volume of the lattice of rational points, and it enters the conjecture of Birch and Swinnerton-Dyer.
 
-Some books define the naive height as $\tfrac12 \log H(x)$, because $x$ has degree 2 as a function on $E$. Their canonical height is half of ours, and their pairing has a factor $\tfrac12$.
+Some books halve the naive height, since $x$ has degree 2 as a function on $E$. Their canonical height is half of ours, $0.0256$ for the curve of conductor 37.
 
 ## Computing the limit
 
@@ -52,7 +52,7 @@ $$ \Phi = X^4 - b_4X^2Z^2 - 2b_6XZ^3 - b_8Z^4 , \qquad \Psi = 4X^3Z + b_2X^2Z^2 
 Second, the common factor of $\Phi(X, Z)$ and $\Psi(X, Z)$ divides the determinant $R$ of their Sylvester matrix, by @eq:mord-sylvester. So the greatest common divisor is taken with the small number $R$, never with the two huge values.
 
 ::: algorithm alg:mord-canonical (The canonical height by doubling)
-Input: integers $a_1, \dots, a_6$ of a Weierstrass equation, a point $P \neq O$, and a number of steps $n$.
+Input: integers $a_1, \dots, a_6$ of a Weierstrass equation, a point $P \neq O$, and a count $n$ of steps.
 1. compute $\Phi$, $\Psi$ from $b_2, b_4, b_6, b_8$, and the determinant $R$
 2. $X/Z \gets x(P)$ in lowest terms, with $Z > 0$
 3. for $k = 0, \dots, n$:
@@ -114,7 +114,7 @@ The values $h(2^nP)/4^n$ for $P = (0, 0)$ on $y^2 + y = x^3 - x$ and $0 \le n \l
 Part (d) explains the parabola of @fig:mord-height-growth: $h(nP) = \hat{h}(nP) + O(1) = 0.0511\,n^2 + O(1)$, with the error bounded by $c/3$.
 
 ::: check chk:mord-canonical
-1. Use part (b) of @prop:mord-canonical-quadratic and the table to estimate $\hat{h}(2P)$ and $\hat{h}(4P)$ on the curve of conductor 37.
-2. Why does every point of $y^2 = x^3 + 1$ have canonical height 0?
+1. Use @prop:mord-canonical-quadratic and the table to find $\hat{h}(2P)$ and $\hat{h}(3P)$ on the curve of conductor 37.
+2. Let $T$ be a point of order 2. Show $\hat{h}(T) = 0$ with part (b) and no other part.
 3. If the naive height is halved, what happens to the value $0.0511$?
 :::

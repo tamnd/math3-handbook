@@ -55,7 +55,7 @@ after $y^2 = x^3 + ax^2 + bx$ is used. The points $O$, $T$ and the points with $
 The map $\phi$ is the *2-isogeny* of $E$, and $\psi$ is its dual. Chapter 5 computes ranks with them, and Chapter 9 places them in the general theory of isogenies (@fig:mord-isogeny).
 
 ::: figure fig:mord-isogeny {fig=t4-mord-isogeny width=0.95}
-The 2-isogeny $\phi$ from $E : y^2 = x^3 - x$ to $\bar{E} : y^2 = x^3 + 4x$, and its dual $\psi$ back. The map $\phi$ sends $O$ and $T = (0, 0)$ to $\bar{O}$, and $\psi$ sends $\bar{O}$ and $\bar{T}$ to $O$. Going there and back is multiplication by 2.
+The 2-isogeny $\phi$ from $E : y^2 = x^3 - x$ to $\bar{E} : y^2 = x^3 + 4x$, and its dual $\psi$ back, on real points. The point $P = (2, \sqrt{6})$ goes to $\phi(P) = (\tfrac32, \tfrac54\sqrt{6})$, and $\psi$ brings it to $2P$, with $x = \tfrac{25}{24}$. The map $\phi$ sends $T = (0, 0)$ to $\bar{O}$, and $\psi$ sends $\bar{T}$ to $O$.
 :::
 
 ## The map to the square classes
@@ -68,9 +68,15 @@ $$ \alpha(O) = 1 , \qquad \alpha(T) = b , \qquad \alpha(x, y) = x \quad \text{fo
 each taken modulo squares. Then $\alpha$ is a homomorphism, and its kernel is $\psi(\bar{\Gamma})$.
 :::
 
-The proof is @exr:mord-alpha-hom. It checks $\alpha(P_1)\alpha(P_2)\alpha(P_3) = 1$ on the three points of a line, from $x_1x_2x_3 = \nu^2$ and $x_1x_2 = b$ as in the proof above. For the kernel, the first coordinate of $\psi$ is a square. Conversely, if $x = w^2$ with $w \neq 0$, then
-$$ \bar{x} = 2w^2 + a + \frac{2y}{w} , \qquad \bar{y} = 2w\bar{x} $$
-gives a point of $\bar{\Gamma}$ with $\psi(\bar{x}, \bar{y}) = (x, y)$. The same construction on $\bar{E}$ gives $\bar{\alpha} : \bar{\Gamma} \to \mathbb{Q}^\times/\mathbb{Q}^{\times 2}$, with kernel $\phi(\Gamma)$.
+::: proof
+Classes modulo squares have order 1 or 2, and $\alpha(-P) = \alpha(P)$. So by @exr:glaw-collinear-sum it is enough to show $\alpha(P_1)\alpha(P_2)\alpha(P_3) = 1$ for the three points of a line. Lines through $O$ give $P, -P, O$ with product $x^2$, or $T, T, O$ with product $b^2$. A line $y = \lambda x$ meets $E$ again at two points with $x_1x_2 = b \neq 0$, so the product is $b \cdot b$. A line $y = \lambda x + \nu$ with $\nu \neq 0$ misses $T$, and $x_1x_2x_3 = \nu^2$. In every case the product is a square.
+
+For the kernel, $\psi(\bar{x}, \bar{y})$ has first coordinate $(\bar{y}/2\bar{x})^2$, a square. It equals $T$ only when $\bar{y} = 0$ and $\bar{x}^2 + \bar{a}\bar{x} + \bar{b} = 0$, whose discriminant is $16b$, so then $b$ is a square. Conversely, let $\alpha(P) = 1$. If $P = T$, then $b = w^2$ and $\psi(a + 2w, 0) = T$. If $P = (x, y)$ with $x = w^2$ and $w \neq 0$, put
+$$ \bar{x} = 2w^2 + a + \frac{2y}{w} , \qquad \bar{y} = 2w\bar{x} . $$
+A computation with $y^2 = x^3 + ax^2 + bx$ shows that $(\bar{x}, \bar{y})$ lies on $\bar{E}$ and $\psi(\bar{x}, \bar{y}) = (x, y)$. Here $\bar{x} \neq 0$, since $\bar{x} = 0$ would force $a^2 = 4b$.
+:::
+
+The same construction on $\bar{E}$ gives $\bar{\alpha} : \bar{\Gamma} \to \mathbb{Q}^\times/\mathbb{Q}^{\times 2}$, with kernel $\phi(\Gamma)$.
 
 ::: proposition prop:mord-alpha-image (The image of alpha)
 In @prop:mord-alpha-hom take $a, b \in \mathbb{Z}$. Every class in $\alpha(\Gamma)$ is $d$ modulo squares for a squarefree integer $d$ that divides $b$, of either sign. So $\alpha(\Gamma)$ has at most $2^{k + 1}$ elements, where $k$ is the number of primes that divide $b$.
@@ -97,34 +103,6 @@ Input: integers $a$, $b$ with $b(a^2 - 4b) \neq 0$, and a search bound $B$.
 A candidate that the search misses may still lie in the image, with a point beyond the bound. Chapter 5 adds local tests that prove some candidates absent.
 
 ```go file=examples/T4/height/alpha.go region=alpha
-// Alpha is the class of alpha(P) in Q^x / (Q^x)^2: 1 for O, b for T = (0, 0),
-// and x otherwise.
-func Alpha(E *ellcurve.Curve[*big.Rat], P ellcurve.Point[*big.Rat]) (int64, error) {
-    _, b, err := TwoIsogenyForm(E)
-    switch {
-    case err != nil:
-        return 0, err
-    case P.Inf:
-        return 1, nil
-    case P.X.Sign() == 0:
-        return Squarefree(big.NewRat(b, 1)), nil
-    }
-    return Squarefree(P.X), nil
-}
-
-// Candidates lists the classes +d and -d for the squarefree divisors d of b:
-// the image of alpha lies among them.
-func Candidates(b int64) []int64 {
-    out := []int64{}
-    for d := int64(1); d <= max(b, -b); d++ {
-        if b%d == 0 && Squarefree(big.NewRat(d, 1)) == d {
-            out = append(out, d, -d)
-        }
-    }
-    slices.Sort(out)
-    return out
-}
-
 // Image finds the classes d among the candidates that alpha hits, by the
 // points O, T and a search for N^2 = d M^4 + a M^2 e^2 + (b/d) e^4 with
 // 1 <= M, e <= bound, which gives the point (d M^2/e^2, d M N/e^3).
@@ -170,7 +148,11 @@ Let $E$ be @eq:mord-two-torsion with $a, b \in \mathbb{Z}$, of rank $r$. Put $\v
 $$ [\Gamma : 2\Gamma] = \frac{|\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|}{\varepsilon} , \qquad 2^r = \frac{|\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|}{4} . $$
 :::
 
-The proof is @exr:mord-index-formula. The factor $\varepsilon$ records whether $\bar{T}$ lies in $\phi(\Gamma)$, and $|\Gamma[2]| = 4/\varepsilon$.
+::: proof
+As in the proof of @thm:mord-weak, $[\Gamma : 2\Gamma] = |\alpha(\Gamma)|\,[\psi(\bar{\Gamma}) : \psi(\phi(\Gamma))]$. The map $\bar{\Gamma} \to \psi(\bar{\Gamma})/\psi(\phi(\Gamma))$ is onto, with kernel $\phi(\Gamma) + \{\bar{O}, \bar{T}\}$. So the second factor is $|\bar{\alpha}(\bar{\Gamma})|$ divided by 1 or 2, as $\bar{T}$ lies in $\phi(\Gamma)$ or not. Now $\bar{T} = \phi(x, 0)$ for a rational root $x \neq 0$ of $x^2 + ax + b$, which exists exactly when $a^2 - 4b$ is a square. This gives the first formula.
+
+For the second, write $\Gamma \cong \mathbb{Z}^r \times F$ with $F$ finite. Then $\Gamma/2\Gamma \cong (\mathbb{Z}/2\mathbb{Z})^r \times F/2F$. On the finite group $F$ the kernel and the cokernel of multiplication by 2 have the same size, so $|F/2F| = |\Gamma[2]|$. The points of order 2 are $T$ and the roots of $x^2 + ax + b$, so $|\Gamma[2]| = 4/\varepsilon$. Hence $2^r \cdot 4/\varepsilon = |\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|/\varepsilon$.
+:::
 
 ::: example ex:mord-x3-minus-2x (A curve of rank 1)
 Take $y^2 = x^3 - 2x$, so $a = 0$ and $b = -2$. The candidates for $\alpha$ are $\pm 1$ and $\pm 2$. All four occur: $\alpha(T) = -2$, $\alpha(-1, 1) = -1$ and $\alpha(2, 2) = 2$. The partner is $\bar{E} : y^2 = x^3 + 8x$. For $\bar{x} < 0$ the value $\bar{x}(\bar{x}^2 + 8)$ is negative and cannot be $\bar{y}^2$, so the classes $-1$ and $-2$ are missed. The class $\bar{\alpha}(\bar{T}) = 8 = 2$ is hit. So $|\alpha(\Gamma)| = 4$, $|\bar{\alpha}(\bar{\Gamma})| = 2$, and $2^r = 4 \cdot 2/4 = 2$. The rank is 1.

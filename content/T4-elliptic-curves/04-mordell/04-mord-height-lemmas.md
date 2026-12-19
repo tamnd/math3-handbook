@@ -2,7 +2,7 @@
 title: The three height lemmas
 ---
 
-This section proves properties (b) and (c) of the descent theorem for the naive height, together with an upper bound for $h(2P)$ that Section 4.7 needs. The proofs read the addition and doubling formulas as maps between fractions and count digits.
+This section proves properties (b) and (c) of the descent theorem for the naive height, together with an upper bound for $h(2P)$ that @sec:mord-canonical needs. The proofs read the addition and doubling formulas as maps between fractions and count digits.
 
 ## An integral model
 
@@ -10,7 +10,7 @@ Every elliptic curve over $\mathbb{Q}$ has a model of a convenient shape. Scale 
 $$ X = 4x , \qquad Y = 4(2y + a_1x + a_3) . $$
 Multiplying @eq:glaw-square by 16 gives
 $$ Y^2 = X^3 + b_2X^2 + 8b_4X + 16b_6 . $$
-This is the admissible change $[\tfrac12, 0, -\tfrac{a_1}{2}, -\tfrac{a_3}{2}]$, so it gives an isomorphism of groups (@def:glaw-change). On $y^2 + y = x^3 - x$ it gives $Y^2 = X^3 - 16X + 16$, the model of Section 4.1.
+This is the admissible change $[\tfrac12, 0, -\tfrac{a_1}{2}, -\tfrac{a_3}{2}]$, so it gives an isomorphism of groups (@def:glaw-change). On $y^2 + y = x^3 - x$ it gives $Y^2 = X^3 - 16X + 16$, the model of @sec:mord-statement.
 
 So we may assume that $E$ is
 $$ y^2 = f(x) = x^3 + ax^2 + bx + c , \qquad a, b, c \in \mathbb{Z} , $$ {#eq:mord-integral}
@@ -27,14 +27,14 @@ Moreover $H(x) = \max(|m|, e^2)$, and $|n| \leq K H(x)^{3/2}$ with $K = \sqrt{1 
 :::
 
 ::: proof
-Let $p$ be a prime and $v$ the exponent of $p$ in a rational number. If $v(x) < 0$, the term $x^3$ dominates: $v(ax^2 + bx + c) \geq 2v(x) > 3v(x)$, so $v(f(x)) = 3v(x)$. Then $2v(y) = 3v(x)$, so $v(x) = -2\nu$ and $v(y) = -3\nu$ for some $\nu \geq 1$. If $v(x) \geq 0$, then $v(y^2) \geq 0$ and $v(y) \geq 0$. Taking $e = \prod_p p^{\nu_p}$ over the primes with $v(x) < 0$ gives the shape.
+The proof of @lem:tors-denominators applies at each prime $p$, with $v$ the exponent of $p$: if $v(x) < 0$, then $v(ax^2 + bx + c) \geq 2v(x) > 3v(x)$, so $x^3$ still dominates. So $v(x) = -2\nu_p$ and $v(y) = -3\nu_p$, and $e = \prod_p p^{\nu_p}$ gives the shape.
 
 The fraction $m/e^2$ is in lowest terms, so $H(x) = \max(|m|, e^2)$. Multiplying the equation by $e^6$ gives
 $$ n^2 = m^3 + am^2e^2 + bme^4 + ce^6 , $$
 and each term is at most $H(x)^3$ times a coefficient. So $n^2 \leq K^2H(x)^3$.
 :::
 
-So the numerator and the denominator of $y$ are at most a constant times $H(x)^{3/2}$, and the $x$-coordinate controls the whole point. This is why the naive height looks at $x$ only.
+So $x$ controls the whole point, which is why the naive height looks at $x$ only.
 
 ## The lemmas
 
@@ -84,15 +84,13 @@ works for every $P$.
 *Part (c).* For $y \neq 0$ the same fraction bounds $H(2P)$ from above: $|\Phi(m, e^2)| \leq (1 + 2|b| + 8|c| + |b^2 - 4ac|)H^4$ and $|\Psi(m, e^2)| \leq 4(1 + |a| + |b| + |c|)H^4$. So $\kappa''$ can be the logarithm of the larger coefficient. For $y = 0$ we have $h(2P) = 0$.
 :::
 
-The proof of (b) is the heart of the chapter. It says that doubling cannot cancel much. A factor common to the numerator and the denominator of $x(2P)$ divides a fixed integer $R$, however large $P$ is.
+So doubling cannot cancel much: a common factor of the numerator and the denominator of $x(2P)$ divides the fixed integer $R$.
 
 ::: example ex:mord-double-three-five (Doubling on the curve y^2 = x^3 - 2)
 Here $a = b = 0$ and $c = -2$, so $\Phi = X^4 + 16XZ^3$ and $\Psi = 4X^3Z - 8Z^4$. For $P = (3, 5)$, $\Phi(3, 1) = 129$ and $\Psi(3, 1) = 100$, so $2P$ has $x = \tfrac{129}{100}$, as in @prop:cubc-fermat-tangent. The determinant is $R = 2985984 = 1728^2$, and $\Delta = -1728$ for this curve. The bound of (c) is $\kappa'' = \log 17$.
 :::
 
 In general $R = \Delta^2$ for the model @eq:mord-integral, with $\Delta = 16\operatorname{disc}(f)$, but the proof uses only $R \neq 0$. For $y^2 = x^3 - x$ one finds $R = 4096 = 64^2$.
-
-Both lemmas count digits in the same way. Doubling raises $H$ to about the fourth power, and adding a fixed point at most squares it, up to a constant.
 
 ::: check chk:mord-height-lemmas
 1. Use @eq:mord-add-x to find $x(P + Q)$ on $y^2 = x^3 - 2$ for $Q = (3, 5)$, as a function of $x$ and $y$.

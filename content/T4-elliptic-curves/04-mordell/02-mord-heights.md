@@ -10,7 +10,7 @@ $$ H(x) = \max(|p|, q) , $$
 and its logarithmic height is $h(x) = \log H(x)$.
 :::
 
-So $H(3) = 3$, $H(\tfrac{3}{5}) = 5$ and $H(-\tfrac{22}{7}) = 22$. The height does not see the size of $x$ as a real number. The numbers $\tfrac{1}{1000}$ and $1000$ both have height 1000, and $\tfrac{999}{1000}$, close to 1, has height 1000 too. Since $H(x) \geq 1$, the logarithmic height satisfies $h(x) \geq 0$.
+So $H(3) = 3$, $H(-\tfrac{22}{7}) = 22$ and $H(\tfrac{999}{1000}) = 1000$: the height ignores the size of $x$ as a real number. Since $H(x) \geq 1$, $h(x) \geq 0$.
 
 ::: proposition prop:mord-finite-height (Finitely many rationals of bounded height)
 For every real $M \geq 1$, at most $(2M + 1)M$ rational numbers $x$ have $H(x) \leq M$. In particular, for every real $B$ the set $\{x \in \mathbb{Q} : h(x) \leq B\}$ is finite.
@@ -35,9 +35,9 @@ Let $E$ be an elliptic curve over $\mathbb{Q}$ given by a Weierstrass equation. 
 $$ h(P) = h(x(P)) = \log H(x(P)) \quad \text{for } P \neq O , \qquad h(O) = 0 . $$
 :::
 
-It depends on the equation, not only on the curve up to isomorphism. Section 4.4 shows that an admissible change of variables moves it by a bounded amount. Every point has $h(P) \geq 0$.
+It depends on the equation, not only on the curve up to isomorphism. @sec:mord-height-lemmas shows that an admissible change of variables moves it by a bounded amount. Every point has $h(P) \geq 0$.
 
-The first property of the plan in Section 4.1 follows from @prop:mord-finite-height. Each $x$ gives at most two points $(x, y)$, since $y$ solves a quadratic equation. So for every $B$ the set of points with $h(P) \leq B$ is finite, with at most $2(2e^B + 1)e^B + 1$ elements.
+The first property of the plan in @sec:mord-statement follows from @prop:mord-finite-height. Each $x$ gives at most two points $(x, y)$, since $y$ solves a quadratic equation. So for every $B$ the set of points with $h(P) \leq B$ is finite, with at most $2(2e^B + 1)e^B + 1$ elements.
 
 ::: example ex:mord-37a-heights (The heights of the multiples on the curve of conductor 37)
 On $y^2 + y = x^3 - x$ take $P = (0, 0)$. The multiples $nP$ for $n \leq 12$ have these $x$-coordinates and naive heights, the logarithms rounded to four places.
@@ -51,10 +51,10 @@ On $y^2 + y = x^3 - x$ take $P = (0, 0)$. The multiples $nP$ for $n \leq 12$ hav
 So $h(5P) = \log 4$, the value the package below tests.
 :::
 
-The heights grow, but not like $n$. They grow like a multiple of $n^2$: $h(13P) = 8.2271$ and $h(20P) = 20.3433$, against $0.0511 \cdot 20^2 = 20.44$ (@fig:mord-height-growth). The doubling formula explains why. The $x$-coordinate of $2P$ is a quotient of two polynomials of degree 4 in $x(P)$, so doubling roughly raises the height to the fourth power, and $h$ grows by a factor near 4.
+The heights grow like a multiple of $n^2$: $h(13P) = 8.2271$ and $h(20P) = 20.3433$, against $0.0511 \cdot 20^2 = 20.44$ (@fig:mord-height-growth). The reason is that $x(2P)$ is a quotient of two polynomials of degree 4 in $x(P)$, so doubling multiplies $h$ by about 4.
 
 ::: figure fig:mord-height-growth {fig=t4-mord-height-growth width=0.85}
-The naive heights $h(nP)$ for $P = (0, 0)$ on $y^2 + y = x^3 - x$ and $1 \le n \le 20$, against the parabola $0.0511\,n^2$ of Section 4.7. The points scatter around the parabola by a bounded amount.
+The naive heights $h(nP)$ for $P = (0, 0)$ on $y^2 + y = x^3 - x$ and $1 \le n \le 20$, against the parabola $0.0511\,n^2$ of @sec:mord-canonical. The points scatter around the parabola by a bounded amount.
 :::
 
 ## Computing naive heights
