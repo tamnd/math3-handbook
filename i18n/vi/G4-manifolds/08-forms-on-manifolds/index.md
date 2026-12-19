@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/G4-manifolds/08-forms-on-manifolds/index.md
-source_hash: "6217006c"
+source_hash: "93a4db64"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ N2 đã xây dựng các dạng và đạo hàm ngoài $d$ trên các tập mở
 
 Đạo hàm Lie của Chương 7 đo cách một dòng làm thay đổi một trường tensor. Trên các dạng, nó có một biểu thức ngắn theo $d$ và phép nhân trong, đó là công thức Cartan. Với công thức này, ta chỉ ra rằng các phép quay bảo toàn diện tích của mặt cầu, và rằng một dòng bảo toàn thể tích của $\mathbb{R}^n$ đúng khi trường của nó có độ phân kỳ $0$.
 
-Một dạng với $d\omega = 0$ không nhất thiết là $d$ của một dạng khác. Dạng góc của đường tròn và dạng diện tích của mặt cầu là các ví dụ đầu tiên, và việc chúng không khớp phát hiện ra các lỗ hổng. Chương 9 và 10 làm cho điều này chính xác. Hai mục cuối cho thấy các dạng được dùng trong vật lý. Bốn phương trình Maxwell của điện từ học trở thành $dF = 0$ và $d{\star}F = j$ với một $2$-dạng $F$ trên không gian và thời gian. Các phương trình Hamilton của cơ học trở thành $i_{X_H} \omega = dH$ với một dạng symplectic $\omega$, và con lắc là ví dụ xuyên suốt.
+Một dạng với $d\omega = 0$ không nhất thiết là $d$ của một dạng khác. Dạng góc của đường tròn và dạng diện tích của mặt cầu là các ví dụ đầu tiên, và việc chúng không khớp phát hiện ra các lỗ hổng. Chương 9 và 10 làm cho điều này chính xác. Hai mục cuối cho thấy các dạng được dùng trong vật lý. Bốn phương trình Maxwell của điện từ học trở thành $dF = 0$ và $d{\star}F = j$, trong một hệ đơn vị thích hợp, với một $2$-dạng $F$ trên không gian và thời gian. Các phương trình Hamilton của cơ học trở thành $i_{X_H} \omega = dH$ với một dạng symplectic $\omega$, và con lắc là ví dụ xuyên suốt.
 
 ## Mục tiêu
 

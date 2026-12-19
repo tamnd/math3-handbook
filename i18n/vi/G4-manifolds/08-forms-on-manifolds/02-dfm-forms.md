@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân trên đa tạp
 source: content/G4-manifolds/08-forms-on-manifolds/02-dfm-forms.md
-source_hash: "7538fcf9"
+source_hash: "82f32fa3"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Thành phần này dương, nên bản đồ $(\varphi, \theta)$ quay cùng chi�
 :::
 
 ::: figure fig:dfm-area-form {fig=g4-dfm-area-form width=1.0}
-Dạng diện tích của $S^2$ trong hai bản đồ. (a) Ô $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ trên mặt cầu, từ xích đạo lên tới vĩ độ $30^\circ$, với các vectơ tọa độ $\partial_\varphi$ và $\partial_\theta$ tại một góc. (b) Ô đó trong bản đồ $(\theta, \varphi)$, một hình chữ nhật; diện tích của nó là tích phân của $\sin\varphi$ trên ô, $\pi/12 \approx 0.2618$. (c) Ô đó trong bản đồ chiếu nổi từ cực bắc, phần của hình vành khăn $1 \le r \le \sqrt3$ nằm giữa các góc $\pi/6$ và $\pi/3$; tích phân của $4/(1 + u^2 + v^2)^2$ trên phần này cũng bằng $\pi/12$.
+Dạng diện tích của $S^2$ trong hai bản đồ. (a) Ô $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ trên mặt cầu, từ xích đạo lên tới vĩ độ $30^\circ$, với các vectơ tọa độ $\partial_\varphi$ và $\partial_\theta$ tại một góc. (b) Ô đó trong bản đồ $(\varphi, \theta)$, vẽ với $\theta$ theo chiều ngang và $\varphi$ theo chiều dọc, là một hình chữ nhật; diện tích của nó là tích phân của $\sin\varphi$ trên ô, $\pi/12 \approx 0.2618$. (c) Ô đó trong bản đồ chiếu nổi từ cực bắc, phần của hình vành khăn $1 \le r \le \sqrt3$ nằm giữa các góc $\pi/6$ và $\pi/3$; tích phân của $4/(1 + u^2 + v^2)^2$ trên phần này cũng bằng $\pi/12$.
 :::
 
 Trong bản đồ chiếu nổi $(u, v) = \varphi_N(x, y, z)$ của @eq:smf-stereographic, cùng dạng đó là
