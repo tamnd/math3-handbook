@@ -1617,6 +1617,85 @@
     vi: [các bộ ước lượng số điều kiện, ước lượng số điều kiện]
   home: C3/03-lu-cholesky/06-luc-estimate
   prerequisites: [condition-number, lu-factorization]
+# Chapter 5 The singular value decomposition
+- id: bidiagonal-matrix
+  term:
+    en: bidiagonal matrix
+    vi: ma trận hai đường chéo
+  forms:
+    en: [bidiagonal matrices, upper bidiagonal, bidiagonal]
+    vi: [các ma trận hai đường chéo, hai đường chéo trên]
+  home: C3/05-svd/03-svdc-bidiagonal
+  prerequisites: [tridiagonal-matrix]
+- id: golub-kahan-bidiagonalization
+  term:
+    en: Golub-Kahan bidiagonalization
+    vi: phép đưa về dạng hai đường chéo Golub-Kahan
+  forms:
+    en: [Golub-Kahan reduction, bidiagonalization]
+    vi: [phép rút gọn Golub-Kahan]
+  home: C3/05-svd/03-svdc-bidiagonal
+  prerequisites: [bidiagonal-matrix, householder-reflection, svd]
+- id: numerical-rank
+  term:
+    en: numerical rank
+    vi: hạng số
+  home: C3/05-svd/05-svdc-rank
+  prerequisites: [rank-of-matrix, singular-value]
+- id: truncated-svd
+  term:
+    en: truncated SVD
+    vi: SVD cắt cụt
+  forms:
+    en: [truncated singular value decomposition]
+    vi: [phân tích giá trị kỳ dị cắt cụt]
+  home: C3/05-svd/05-svdc-rank
+  prerequisites: [svd]
+- id: low-rank-approximation
+  term:
+    en: low-rank approximation
+    vi: xấp xỉ hạng thấp
+  forms:
+    en: [low-rank approximations]
+    vi: [các xấp xỉ hạng thấp]
+  home: C3/05-svd/05-svdc-rank
+  prerequisites: [truncated-svd, frobenius-norm, spectral-norm]
+- id: randomized-svd
+  term:
+    en: randomized SVD
+    vi: SVD ngẫu nhiên
+  home: C3/05-svd/05-svdc-rank
+  prerequisites: [truncated-svd, randomized-algorithm]
+- id: tikhonov-regularization
+  term:
+    en: Tikhonov regularization
+    vi: chỉnh hóa Tikhonov
+  forms:
+    en: [Tikhonov solution]
+    vi: [nghiệm Tikhonov]
+  home: C3/05-svd/06-svdc-regularization
+  prerequisites: [least-squares-solution, svd]
+- id: discrete-picard-condition
+  term:
+    en: discrete Picard condition
+    vi: điều kiện Picard rời rạc
+  home: C3/05-svd/06-svdc-regularization
+  prerequisites: [svd]
+- id: l-curve
+  term:
+    en: L-curve
+    vi: đường cong L
+  home: C3/05-svd/06-svdc-regularization
+  prerequisites: [tikhonov-regularization]
+- id: total-least-squares
+  term:
+    en: total least squares
+    vi: bình phương tối thiểu toàn phần
+  forms:
+    en: [total least squares problem, TLS]
+    vi: [bài toán bình phương tối thiểu toàn phần]
+  home: C3/05-svd/07-svdc-tls
+  prerequisites: [least-squares-solution, svd]
 # C4 Optimization
 # Chapter 1 Convex sets and separation
 - id: convex-combination

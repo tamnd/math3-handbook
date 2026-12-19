@@ -369,8 +369,9 @@ func TestRandomized(t *testing.T) {
 		E := mat.Sub(A, mat.Mul(mat.Mul(U, mat.Diag(s)), V.T()))
 		es, _ := Values(E)
 		t.Logf("q = %d: ||A - A_10|| / sigma_11 = %.3f", q, es[0]/sig[10])
-		if es[0] > 3*sig[10] {
-			t.Errorf("q = %d: error %g", q, es[0])
+		// The text quotes 1.18 for q = 0 and 1.001 for q = 1.
+		if r := es[0] / sig[10]; (q == 0 && (r < 1.17 || r > 1.19)) || (q == 1 && (r < 1 || r > 1.002)) {
+			t.Errorf("q = %d: error ratio %.4f", q, r)
 		}
 	}
 }
