@@ -41,7 +41,7 @@ def taylor(a, b):
         cv.function(lambda x, n=n: b2(n, x), 0, 8, n=401, ymax=top, color="series3", width=0.7, dash="dotted")
         cv.function(lambda x, n=n: err(n, x), 0, 8, n=401, color="series1", width=0.9)
         cv.caption = rf"$n = {n}$"
-    a.label((3.3, 5.45), r"x^2/2", pos="left", size="footnotesize", color="series2")
+    a.label((4.35, 9.6), r"x^2/2", pos="left", size="footnotesize", color="series2")
     a.label((4.9, 9.8), r"2x", pos="right", size="footnotesize", color="series3")
-    b.label((4.0, 10.7), r"x^3/6", pos="left", size="footnotesize", color="series2")
+    b.label((5.8, 38.0), r"x^3/6", pos="left", size="footnotesize", color="series2")
     b.label((6.2, 38.4), r"x^2", pos="right", size="footnotesize", color="series3")

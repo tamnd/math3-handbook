@@ -32,4 +32,5 @@ def clt(c):
     for n, col in zip(NS, ("series1", "series2", "series3", "series4")):
         c.function(lambda t, n=n: phin(n, t), 0, 4, n=401, color=col, width=0.8)
     c.label((2.0, -0.09), r"n = 1", pos="below", size="footnotesize", color="series1")
-    c.label((2.6, 0.55), r"e^{-t^2/2}", pos="right", size="footnotesize")
+    c.label((3.55, 0.07), r"n = 2", pos="above", size="footnotesize", color="series2")
+    c.label((2.15, 0.3), r"e^{-t^2/2}", pos="right", size="footnotesize")

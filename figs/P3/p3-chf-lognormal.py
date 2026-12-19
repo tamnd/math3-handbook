@@ -44,7 +44,7 @@ def lognormal(a, b):
     a.function(f, 0.001, 4, n=800, color="series1", width=0.9)
     a.function(g, 0.001, 4, n=800, color="series2", width=0.8, dash="dashed")
     a.caption = r"$f$ and $g$"
-    b.axes(-3, 3, 0, 0.62, xlabel="y", ylabel="", xticks=[-2, -1, 1, 2], yticks=[0.2, 0.4, 0.6], origin=(0, 0),
+    b.axes(-3, 3, 0, 0.62, xlabel="y", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[0.2, 0.4, 0.6], origin=(-3, 0),
            over=0.3)
     b.function(lambda y: math.exp(-y * y / 2) / math.sqrt(2 * math.pi), -3, 3, n=401, color="series1", width=0.9)
     b.function(lambda y: math.exp(-y * y / 2) / math.sqrt(2 * math.pi) * (1 + A * math.sin(2 * math.pi * y)), -3, 3,

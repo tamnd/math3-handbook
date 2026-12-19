@@ -40,21 +40,21 @@ ALT = ("Two panels. (a) Three even curves with the top 1 at t = 0: a wave sin(t)
 
 @figure("p3-chf-table", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def table(a, b):
-    a.axes(-8, 8, -0.3, 1.05, xlabel="t", ylabel="", xticks=[-6, -3, 0, 3, 6], yticks=[0.5, 1], origin=(0, 0),
+    a.axes(-8, 8, -0.3, 1.05, xlabel="t", ylabel="", xticks=[-6, -3, 0, 3, 6], yticks=[0.5, 1], origin=(-8, 0),
            over=0.6)
     a.function(sinc, -8, 8, n=401, color="series1", width=0.8)
     a.function(lambda t: math.exp(-t * t / 2), -8, 8, n=401, color="series2", width=0.8)
     a.function(lambda t: math.exp(-abs(t)), -8, 8, n=401, color="series3", width=0.8)
     a.label((4.3, -0.24), r"\sin t / t", pos="right", size="footnotesize", color="series1")
-    a.label((0.9, 0.75), r"e^{-t^2/2}", pos="right", size="footnotesize", color="series2")
-    a.label((-2.2, 0.35), r"e^{-\lvert t \rvert}", pos="left", size="footnotesize", color="series3")
+    a.label((2.0, 0.6), r"e^{-t^2/2}", pos="right", size="footnotesize", color="series2")
+    a.label((-2.6, 0.4), r"e^{-\lvert t \rvert}", pos="left", size="footnotesize", color="series3")
     a.caption = "symmetric laws"
     b.axes(0, 13, 0, 1.05, xlabel="t", ylabel="", xticks=[TP, 2 * TP], xticklabels=[r"2\pi", r"4\pi"],
            yticks=[0.5, 1], origin=(0, 0), over=0.6)
     b.function(bern, 0, 13, n=401, color="series1", width=0.8)
     b.function(poisson, 0, 13, n=401, color="series2", width=0.8)
     b.function(expo, 0, 13, n=401, color="series3", width=0.8)
-    b.label((3.1, 0.43), r"\text{Bernoulli}", pos="above", size="footnotesize", color="series1")
+    b.label((3.1, 0.92), r"\text{Bernoulli}", pos="above", size="footnotesize", color="series1")
     b.label((3.1, 0.02), r"\text{Poisson}", pos="above", size="footnotesize", color="series2")
     b.label((9.5, 0.12), r"\text{exponential}", pos="above", size="footnotesize", color="series3")
     b.caption = r"the modulus $\lvert \varphi(t) \rvert$"

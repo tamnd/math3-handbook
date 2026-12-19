@@ -20,13 +20,13 @@ ALT = ("Two panels. (a) Three bells over t from -2 to 2 with the top 1 at t = 0;
 
 @figure("p3-chf-not-continuous", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def notcont(a, b):
-    a.axes(-2, 2, 0, 1.05, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[0.5, 1], origin=(0, 0), over=0.3)
+    a.axes(-2, 2, 0, 1.05, xlabel="t", ylabel="", xticks=[-1, 0, 1, 2], yticks=[0.5, 1], origin=(-2, 0), over=0.3)
     a.segment((-2, 0), (2, 0), color="series2", dash="dashed")
     for n, w in zip(NS, (0.5, 0.7, 0.9)):
         a.function(lambda t, n=n: math.exp(-n * t * t / 2), -2, 2, n=401, color="series1", width=w)
     a.point((0, 1), color="series2", r=2.0)
     a.caption = r"$e^{-nt^2/2}$, $n = 1, 10, 100$"
-    b.axes(-15, 15, 0, 0.42, xlabel="x", ylabel="", xticks=[-10, -5, 5, 10], yticks=[0.2, 0.4], origin=(0, 0),
+    b.axes(-15, 15, 0, 0.42, xlabel="x", ylabel="", xticks=[-10, -5, 0, 5, 10], yticks=[0.2, 0.4], origin=(-15, 0),
            over=1.0)
     for n, w in zip(NS, (0.5, 0.7, 0.9)):
         b.function(lambda x, n=n: math.exp(-x * x / (2 * n)) / math.sqrt(2 * math.pi * n), -15, 15, n=401,

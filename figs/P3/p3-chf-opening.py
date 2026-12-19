@@ -28,14 +28,15 @@ ALT = ("Two panels over t from -5 to 5. (a) A peaked curve exp(-|t|) with its to
 
 @figure("p3-chf-opening", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(a, b):
-    a.axes(-5, 5, 0, 1.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.5, 1], origin=(0, 0),
+    a.axes(-5, 5, 0, 1.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.5, 1], origin=(-5, 0),
            over=0.5)
     a.function(lambda t: math.exp(-abs(t)), -5, 5, n=401, color="series2", width=0.8)
     for t, r in zip(TS, RE):
         a.point((float(t), r), color="series1", r=0.9)
     a.caption = r"real part, with $e^{-\lvert t \rvert}$"
-    b.axes(-5, 5, -0.05, 0.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[-0.04, 0.04],
-           origin=(-5, 0), over=0.5)
+    b.axes(-5, 5, -0.05, 0.05, xlabel="t", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[-0.04, 0, 0.04],
+           origin=(-5, -0.05), over=0.02)
+    b.segment((-5, 0), (5, 0), color="ink", dash="dashed")
     b.region([(-5, -B), (5, -B), (5, B), (-5, B)], color="series2")
     for t, v in zip(TS, IM):
         b.point((float(t), v), color="series1", r=0.9)
