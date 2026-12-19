@@ -811,6 +811,39 @@ F6 Chapter 5 (Limits and colimits) chose these words. The registry gives vật c
 | restriction (of a function to an open set) | thu hẹp, as in the registry |
 | union-find | union-find (kept in English) |
 
+F6 Chapter 6 (Adjunctions) chose these words. The registry gives phép liên hợp, liên hợp trái, liên hợp phải, đơn vị của phép liên hợp, đối đơn vị của phép liên hợp, các đẳng thức tam giác, mũi tên phổ dụng, phạm trù con phản xạ, liên thông Galois (connection is liên thông, as in G4) and tương đương liên hợp.
+
+| English | Vietnamese |
+|---|---|
+| Hom-set | tập Hom |
+| transpose (under an adjunction) | chuyển vị |
+| free object, underlying set | vật tự do, tập nền |
+| monoid, free monoid, reduced word, empty word | vị nhóm, vị nhóm tự do, từ rút gọn, từ rỗng |
+| concatenation | phép ghép nối |
+| locally small, proper class | nhỏ địa phương, lớp thực sự |
+| inclusion functor | hàm tử bao hàm |
+| discrete functor, indiscrete functor | hàm tử rời rạc, hàm tử thô |
+| exponential (object), exponential law, currying | lũy thừa, luật mũ, phép currying |
+| unit of a ring (invertible element) | phần tử khả nghịch, to keep it apart from đơn vị of an adjunction |
+| group ring, Laurent polynomials | vành nhóm, đa thức Laurent |
+| commutator subgroup | nhóm con hoán tử |
+| direct image, inverse image | ảnh trực tiếp, nghịch ảnh, as in F6 Chapter 2 |
+| reflector, reflection | hàm tử phản xạ, phản xạ |
+| Hausdorff reflection, torsion-free quotient | phản xạ Hausdorff, thương không xoắn |
+| locally path-connected, locally compact Hausdorff | liên thông đường địa phương, Hausdorff compact địa phương |
+| lower adjoint, upper adjoint | liên hợp dưới, liên hợp trên |
+| closure operator, closed element, extensive | toán tử bao đóng, phần tử đóng, có tính mở rộng |
+| floor, ceiling | phần nguyên, phần nguyên trên |
+| opposite poset, order isomorphism, anti-isomorphic | tập sắp thứ tự đối, đẳng cấu thứ tự, phản đẳng cấu |
+| polarity | phép đối cực |
+| radical ideal, vanishing ideal, zero set | iđêan căn, iđêan triệt tiêu, tập không điểm |
+| fixed field, intermediate field | trường cố định, trường trung gian |
+| adjoint functor theorem, solution set condition | định lý hàm tử liên hợp, điều kiện tập nghiệm |
+| inverse equivalence, fixed objects | tương đương nghịch đảo, các vật cố định |
+| monad, Kan extension | đơn tử, mở rộng Kan |
+| quantifier, substitution, comprehension | lượng từ, phép thế, tiên đề tách |
+| cofinite topology, line with two origins | tôpô đối hữu hạn, đường thẳng có hai gốc |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
