@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hội tụ bị chặn đòi hỏi một hàm khả tích nằm trên toàn bộ dãy. Điều này thường đòi hỏi quá nhiều. Trên $(0, 1]$, cho
+Hội tụ bị trội đòi hỏi một hàm khả tích nằm trên toàn bộ dãy. Điều này thường đòi hỏi quá nhiều. Trên $(0, 1]$, cho
 $$ u_n = (n + 1) \, \mathbf{1}_{(1/(n + 1), 1/n]} \qquad (n \ge 1). $$
-Khi đó $u_n \to 0$ tại mọi điểm và $\int u_n = (n + 1) \big(\frac1n - \frac{1}{n + 1}\big) = \frac1n \to 0$. Vậy các tích phân đúng là hội tụ tới tích phân của giới hạn. Nhưng hàm bao nhỏ nhất bằng $k + 1$ trên $(\frac{1}{k + 1}, \frac1k]$, không nhỏ hơn $\frac1x$, với tích phân $\sum_k \frac1k = \infty$. Hội tụ bị chặn không thấy được điều này. Điều kiện của mục này thấy được.
+Khi đó $u_n \to 0$ tại mọi điểm và $\int u_n = (n + 1) \big(\frac1n - \frac{1}{n + 1}\big) = \frac1n \to 0$. Vậy các tích phân đúng là hội tụ tới tích phân của giới hạn. Nhưng hàm bao nhỏ nhất bằng $k + 1$ trên $(\frac{1}{k + 1}, \frac1k]$, không nhỏ hơn $\frac1x$, với tích phân $\sum_k \frac1k = \infty$. Hội tụ bị trội không thấy được điều này. Điều kiện của mục này thấy được.
 
 ## Định nghĩa
 

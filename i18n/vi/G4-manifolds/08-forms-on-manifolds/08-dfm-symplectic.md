@@ -1,7 +1,7 @@
 ---
 title: Dạng symplectic
 source: content/G4-manifolds/08-forms-on-manifolds/08-dfm-symplectic.md
-source_hash: "1e507b12"
+source_hash: "82b722f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Phần 3 là định lý Liouville: dòng của một hệ Hamilton bảo toàn 
 
 ## Hệ Hamilton {#sec:dfm-symplectic-link-n4 link=N4}
 
-N4 đã viết một [[hamiltonian-system|hệ Hamilton]] trên một tập mở của $\mathbb{R}^{2m}$ dưới dạng $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian). Với $\mathbf{u} = q$ và $\mathbf{v} = p$, đó là @eq:dfm-hamilton-equations. Ma trận $J$ là ma trận của $\omega$ trong cơ sở $\partial_q$, $\partial_p$, sai khác một dấu, và sự kiện của N4 rằng $H$ là hằng dọc theo các nghiệm là phần 1 của @thm:dfm-hamiltonian-flow. Phiên bản dạng vi phân dùng được trên mọi đa tạp symplectic, chẳng hạn $S^2$ hay $T^*S^1$, nơi không có tọa độ toàn cục. C8, Cơ học cổ điển, xây dựng cơ học trên bức tranh này, và G16, Hình học symplectic, nghiên cứu các đa tạp symplectic vì chính chúng.
+N4 đã viết một [[hamiltonian-system|hệ Hamilton]] trên một tập mở của $\mathbb{R}^{2m}$ dưới dạng $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian), với $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ và $\mathbf{u}' = \partial H / \partial \mathbf{v}$, $\mathbf{v}' = -\partial H / \partial \mathbf{u}$. Với $\mathbf{u} = q$ và $\mathbf{v} = p$, đó là @eq:dfm-hamilton-equations. Ma trận $J$ là ma trận của $\omega$ trong cơ sở $\partial_q$, $\partial_p$, sai khác một dấu, và sự kiện của N4 rằng $H$ là hằng dọc theo các nghiệm là phần 1 của @thm:dfm-hamiltonian-flow. Phiên bản dạng vi phân dùng được trên mọi đa tạp symplectic, chẳng hạn $S^2$ hay $T^*S^1$, nơi không có tọa độ toàn cục. C8, Cơ học cổ điển, xây dựng cơ học trên bức tranh này, và G16, Hình học symplectic, nghiên cứu các đa tạp symplectic vì chính chúng.
 
 ::: check chk:dfm-symplectic
 1. Tính $X_H$ với $H = \frac12 (q^2 + p^2)$ trên $\mathbb{R}^2$ với $\omega = dq \wedge dp$, và mô tả dòng của nó.

@@ -24,6 +24,9 @@ The case $n = 4$ needs no new idea. It uses the case $n = 2$ three times and the
 Take seven integers. Among any three of them, two have an even sum, by the case $n = 2$. Take such a pair from the first three, and set it aside. Five integers remain, so we can take a second pair with an even sum from three of them, and then a third pair from three of the last three. This gives three disjoint pairs, with even sums $2b_1$, $2b_2$ and $2b_3$. By the case $n = 2$ again, two of the numbers $b_1$, $b_2$, $b_3$ have an even sum, say $b_i + b_j = 2c$. Then the four integers of the pairs $i$ and $j$ have the sum $2b_i + 2b_j = 4c$, divisible by 4.
 :::
 
+::: lean thm:php-egz
+:::
+
 The same steps prove that the theorem for $m$ and for $n$ gives the theorem for $mn$, in @exr:php-egz-product. Take groups of $n$ with sums divisible by $n$, while at least $2n - 1$ integers remain, and then choose $m$ of the groups. So the theorem needs a proof only for primes, and that is the hard part, @exr:php-egz-prime. Erdős, Ginzburg and Ziv proved the prime case with a lemma that counts the remainders of the sums of subsets modulo a prime. Since then many proofs have been found, and one uses the theorem of Chevalley and Warning on polynomials over a finite field.
 
 ## Squares and fourth powers

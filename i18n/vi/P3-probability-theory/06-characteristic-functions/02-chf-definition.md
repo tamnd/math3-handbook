@@ -30,7 +30,7 @@ Cho $\varphi$ là hàm đặc trưng của $X$. Khi đó:
 2. $\overline{e^{itX}} = e^{-itX} = e^{it(-X)}$ theo @lem:chf-complex-exp, và kỳ vọng giao hoán với phép liên hợp.
 3. Với $t$ và $h$ thực,
 $$ \lvert \varphi(t + h) - \varphi(t) \rvert = \big\lvert \mathbb{E}\big[e^{itX} (e^{ihX} - 1)\big] \big\rvert \le \mathbb{E}\lvert e^{ihX} - 1 \rvert . $$
-Vế phải không phụ thuộc vào $t$. Khi $h \to 0$, $e^{ihX} - 1 \to 0$ tại mỗi điểm, với $\lvert e^{ihX} - 1 \rvert \le 2$. Theo định lý hội tụ bị chặn đều (@cor:mct-bounded), áp dụng cho $\lvert e^{ihX} - 1 \rvert$ dọc theo một dãy bất kỳ $h_n \to 0$, vế phải tiến tới $0$.
+Vế phải không phụ thuộc vào $t$. Khi $h \to 0$, $e^{ihX} - 1 \to 0$ tại mỗi điểm, với $\lvert e^{ihX} - 1 \rvert \le 2$. Theo định lý hội tụ bị chặn (@cor:mct-bounded), áp dụng cho $\lvert e^{ihX} - 1 \rvert$ dọc theo một dãy bất kỳ $h_n \to 0$, vế phải tiến tới $0$.
 4. $e^{it(aX + b)} = e^{itb} e^{i(at)X}$, và $e^{itb}$ là một hằng số.
 :::
 

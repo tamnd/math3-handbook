@@ -25,9 +25,18 @@ ALT = ("Axes with x from -1 to 1 and y from -1 to 1. Four S-shaped curves throug
        "at the ends of the two steps and a filled dot at the origin.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-baire-class-one", size=(FULL * 0.6, 2.2), aspect="auto", alt=ALT)
 def class_one(c):
-    c.axes(-1.05, 1.05, -1.15, 1.15, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[1])
+    halo_axes(c, -1.05, 1.05, -1.15, 1.15, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[1])
     for i, n in enumerate(NS):
         c.curve([(x, f(n, x)) for x in XS], color=f"series{i + 1}", width=0.9)
     c.label((0.75, f(1, 0.75)), "f_1", pos="below right", size="footnotesize", color="series1")

@@ -126,7 +126,7 @@ Khi biết $T = t$, $X_1$ có phân phối $\operatorname{Bin}(t, \frac1n)$, nh�
 :::
 
 ::: hint exr:pest-gamma-consistency
-Dùng @thm:pest-moments-consistent với ảnh $U$ của ánh xạ mômen đã tìm trong @sec:pest-moments; phân phối gamma có mômen mọi cấp. Với 2, $\sum_i X_i$ có phân phối gamma với hình dạng $n$ và tốc độ $\lambda$, và $\int_0^\infty \frac1s \frac{\lambda^n s^{n-1}}{(n-1)!} e^{-\lambda s} \, ds = \frac{\lambda}{n-1}$. Với 3, tổng là đầy đủ và đủ trong một họ mũ.
+Dùng @thm:pest-moments-consistent với ảnh $U$ của ánh xạ mômen đã tìm trong @sec:pest-moments; phân phối gamma có mômen mọi cấp. Với 2, $\sum_i X_i$ có phân phối gamma với hình dạng $n$ và cường độ $\lambda$, và $\int_0^\infty \frac1s \frac{\lambda^n s^{n-1}}{(n-1)!} e^{-\lambda s} \, ds = \frac{\lambda}{n-1}$. Với 3, tổng là đầy đủ và đủ trong một họ mũ.
 :::
 
 ::: hint exr:pest-pearson-crabs

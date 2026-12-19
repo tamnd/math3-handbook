@@ -83,5 +83,5 @@ Cho $1 < p \le 2$, cho $q$ là số mũ liên hợp của $p$, và cho $\Lambda$
 :::
 
 ::: exercise exr:lsp-kr-converse {level=4}
-Cho $1 \le p < \infty$ và cho $\mathcal{F} \subseteq L^p(\mathbb{R}^n)$ hoàn toàn bị chặn. Chứng minh rằng $\mathcal{F}$ có ba tính chất của @thm:lsp-kolmogorov-riesz. Dùng một $\delta$-lưới hữu hạn, và @prop:lsp-translation cùng hội tụ bị chặn cho mỗi điểm của nó [@hancheolsen2010].
+Cho $1 \le p < \infty$ và cho $\mathcal{F} \subseteq L^p(\mathbb{R}^n)$ hoàn toàn bị chặn. Chứng minh rằng $\mathcal{F}$ có ba tính chất của @thm:lsp-kolmogorov-riesz. Dùng một $\delta$-lưới hữu hạn, và @prop:lsp-translation cùng hội tụ bị trội cho mỗi điểm của nó [@hancheolsen2010].
 :::

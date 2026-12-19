@@ -70,7 +70,7 @@ Bốn hàm mật độ mẫu của một ước lượng của $\theta = 0$, m�
 
 ## Độ chệch đối đầu phương sai: ước lượng phương sai của phân phối chuẩn
 
-Với một mẫu chuẩn, phân phối của $W = \sum_i (X_i - \bar X_n)^2$ đã biết. Chương 2 chứng minh rằng $W / \sigma^2$ có [[chi-squared-distribution|phân phối khi bình phương]] với $n - 1$ bậc tự do (@thm:sdist-normal-sample). Đây là phân phối gamma với hình dạng $\frac{n-1}{2}$ và tốc độ $\frac12$, nên $E W = (n - 1)\sigma^2$ và $\operatorname{Var} W = 2(n - 1)\sigma^4$ theo @thm:gamma-mean-variance.
+Với một mẫu chuẩn, phân phối của $W = \sum_i (X_i - \bar X_n)^2$ đã biết. Chương 2 chứng minh rằng $W / \sigma^2$ có [[chi-squared-distribution|phân phối khi bình phương]] với $n - 1$ bậc tự do (@thm:sdist-normal-sample). Đây là phân phối gamma với hình dạng $\frac{n-1}{2}$ và cường độ $\frac12$, nên $E W = (n - 1)\sigma^2$ và $\operatorname{Var} W = 2(n - 1)\sigma^4$ theo @thm:gamma-mean-variance.
 
 ::: proposition prop:pest-s2-mse (Các ước lượng của phương sai của phân phối chuẩn)
 Cho $X_1, \dots, X_n$ là một mẫu chuẩn với $n \ge 2$, và với $d > 0$ đặt $V_d = W / d$. Khi đó

@@ -12,7 +12,7 @@ Công thức @eq:cif-coefficients biến đạo hàm thành tích phân. Đạo 
 
 Đặt $\zeta = a + r e^{it}$ trong @eq:cif-coefficients. Khi đó $d\zeta = i r e^{it} \, dt$, và
 $$ a_n = \frac{1}{2\pi r^n} \int_0^{2\pi} f(a + r e^{it}) \, e^{-int} \, dt . $$
-Hàm dưới dấu tích phân tuần hoàn, và Chương 3 đã chứng tỏ rằng quy tắc hình thang @eq:cint-trapezoid là quy tắc tự nhiên cho các tích phân như vậy. Với $N$ bước bằng nhau và $\omega = e^{2\pi i/N}$, nó cho
+Hàm dưới dấu tích phân tuần hoàn, và Chương 3 đã chứng tỏ rằng công thức hình thang @eq:cint-trapezoid là quy tắc tự nhiên cho các tích phân như vậy. Với $N$ bước bằng nhau và $\omega = e^{2\pi i/N}$, nó cho
 $$ \tilde a_n = \frac{1}{N r^n} \sum_{k = 0}^{N - 1} f(a + r \omega^k) \, \omega^{-kn} \quad (0 \le n < N) . $$ {#eq:cif-discrete}
 Tổng này là một biến đổi Fourier rời rạc của $N$ giá trị $f(a + r\omega^k)$. Nó cho tất cả $N$ hệ số cùng một lúc.
 

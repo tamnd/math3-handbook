@@ -9,7 +9,7 @@ reviewed_by: ""
 Một cửa hàng làm tròn mỗi giá tiền đến xu gần nhất. Một chuyến xe buýt đến vào một thời điểm ngẫu nhiên. Một cuộc thăm dò hỏi bao nhiêu cử tri ủng hộ một đạo luật mới. Trong mỗi trường hợp, kết quả là một số thực, và không trị riêng lẻ nào có xác suất dương. Chương 3 đã mô tả các kết quả như vậy bằng mật độ (@def:density). Chương này nghiên cứu sáu mật độ trong @fig:cl-laws, mô tả các tình huống như thế.
 
 ::: figure fig:cl-laws {fig=p1-continuous-laws width=1}
-Sáu mật độ kinh điển. (a) Phân phối đều trên $[-\frac12, \frac12]$. (b) Phân phối mũ với tốc độ 1. (c) Phân phối chuẩn tắc. (d) $\operatorname{Gamma}(3, 1)$. (e) $\operatorname{Beta}(2, 5)$. (f) Phân phối Cauchy (đường màu) so với phân phối chuẩn tắc (nét đứt).
+Sáu mật độ kinh điển. (a) Phân phối đều trên $[-\frac12, \frac12]$. (b) Phân phối mũ với cường độ 1. (c) Phân phối chuẩn tắc. (d) $\operatorname{Gamma}(3, 1)$. (e) $\operatorname{Beta}(2, 5)$. (f) Phân phối Cauchy (đường màu) so với phân phối chuẩn tắc (nét đứt).
 :::
 
 Sáu phân phối này liên hệ với nhau. Phân phối đều là nguồn gốc của mọi phân phối khác, vì một hàm phân vị biến một số có phân phối đều thành một số có phân phối cho trước bất kỳ (@thm:quantile-transform). Phân phối mũ là giới hạn của phân phối hình học ở Chương 5, và cũng như phân phối hình học, nó không có trí nhớ. Phân phối gamma là giới hạn của phân phối nhị thức âm. Phân phối chuẩn là phân phối của sai số, còn phân phối khi bình phương và phân phối Cauchy đến từ các số có phân phối chuẩn qua phép bình phương và phép chia.

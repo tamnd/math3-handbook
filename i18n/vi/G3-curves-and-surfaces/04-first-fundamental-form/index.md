@@ -23,7 +23,7 @@ Sau chương này bạn có thể:
 - phát biểu và sử dụng tiêu chuẩn cho phép đẳng cự địa phương trong các bản đồ, và chứng minh rằng mặt phẳng và mặt trụ, cũng như mặt dây xích và mặt đinh ốc, là đẳng cự địa phương;
 - chứng minh rằng phép chiếu nổi và phép chiếu Mercator là bảo giác và phép chiếu Archimedes giữ nguyên diện tích, và chứng minh rằng một ánh xạ có cả hai tính chất là một phép đẳng cự địa phương;
 - tìm các giá trị kỳ dị của vi phân của một ánh xạ trong các bản đồ, và đọc ra từ chúng ánh xạ có giữ nguyên góc, diện tích hay độ dài hay không;
-- tính các hệ số, độ dài và diện tích bằng máy tính, và so sánh quy tắc trung điểm với một lưới.
+- tính các hệ số, độ dài và diện tích bằng máy tính, và so sánh công thức trung điểm với một lưới.
 
 ## Kiến thức cần có
 

@@ -68,6 +68,9 @@ By sets: a set $A$ of $k$ elements is an arc of a cyclic order when its elements
 $$ \lvert \mathcal{F} \rvert \, k! \, (n - k)! \le k \, (n - 1)! , \qquad \text{so} \qquad \lvert \mathcal{F} \rvert \le \frac{k \, (n - 1)!}{k! \, (n - k)!} = \frac{(n - 1)!}{(k - 1)! \, (n - k)!} = \binom{n - 1}{k - 1} . $$
 :::
 
+::: lean thm:dbc-ekr
+:::
+
 The proof has the same shape as the proof of @thm:dbc-lym. There the auxiliary objects were the $n!$ orders and their chains, and here they are the $(n - 1)!$ cyclic orders and their arcs. In each case a symmetric family of objects covers every set of the same size equally often, and one object can hold only a few sets of the family. The star of 1 shows that the bound is sharp, and @exr:dbc-ekr-star shows that the condition $n \ge 2k$ is needed.
 
 ::: check chk:dbc-families

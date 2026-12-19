@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="159.57pt" viewBox="0 0 301.76 159.57">
 <!-- figure n3-baire-nested-balls from figs/N3/n3-baire-nested-balls.py, function nested; fig:baire-nested-balls -->
-<metadata id="m3-figure">{"name": "n3-baire-nested-balls", "source": "figs/N3/n3-baire-nested-balls.py", "function": "nested", "labels": ["fig:baire-nested-balls"], "sha256": "d3b77f4875adb18ac497c6d57eacb4d601544b6f99c3b7d78950796c823964f1", "alt": "Two square panels. In the first, two wavy curves cross the square, and a large disc lies between them, touching neither the first curve nor its own edge; a smaller disc lies inside it on one side of the second curve. The second panel enlarges the square around the smaller disc: two more wavy curves cross it, and two more discs, each inside the one before, avoid them in turn."}</metadata>
+<metadata id="m3-figure">{"name": "n3-baire-nested-balls", "source": "figs/N3/n3-baire-nested-balls.py", "function": "nested", "labels": ["fig:baire-nested-balls"], "sha256": "8382fd7cc0997060494a9b23ab898771731ce694cd2a0aa658262f8512a522b7", "alt": "Two square panels. In the first, two wavy curves cross the square, and a large disc lies between them, touching neither the first curve nor its own edge; a smaller disc lies inside it on one side of the second curve. The second panel enlarges the square around the smaller disc: two more wavy curves cross it, and two more discs, each inside the one before, avoid them in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,10 +146,10 @@
 <use xlink:href="#glyph-1-2" x="200.568" y="70.944"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-4-0" x="203.962" y="45.098"/>
+<use xlink:href="#glyph-4-0" x="203.962" y="38.247"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-5-0" x="207.871" y="46.559"/>
+<use xlink:href="#glyph-5-0" x="207.871" y="39.707"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="203.388" y="151.907"/>

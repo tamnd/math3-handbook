@@ -21,7 +21,7 @@ $$ P_{\theta_0}\big( |\hat\theta_n - \theta_0| \le 1.96 \, \operatorname{se} \bi
 và $\hat\theta_n \pm 1.96 \, \operatorname{se}$ là một khoảng 95% xấp xỉ cho $\theta_0$. Chương 5 nghiên cứu tổng quát những khoảng như vậy.
 
 ::: example ex:mle-seeds-se
-Với các hạt giống của Minh, $\hat p = 0.35$ và $n = 20$. Trong mô hình Bernoulli, hai thông tin trùng nhau tại MLE: $J_{20}(\hat p) = \frac{7}{\hat p^2} + \frac{13}{(1 - \hat p)^2} = \frac{20}{\hat p(1 - \hat p)} = I_{20}(\hat p)$. Vậy $\operatorname{se} = \sqrt{\frac{0.35 \cdot 0.65}{20}} \approx 0.107$, và khoảng 95% xấp xỉ là $0.35 \pm 0.21$, từ $0.14$ tới $0.56$. Với các thời gian giữa các cuộc gọi của Lan, $I_n(\lambda) = \frac{n}{\lambda^2}$ cho $\operatorname{se} = \frac{\hat\lambda}{\sqrt 5} \approx 0.34$ quanh $\hat\lambda = 0.77$. Năm quan sát cho biết rất ít về một tốc độ.
+Với các hạt giống của Minh, $\hat p = 0.35$ và $n = 20$. Trong mô hình Bernoulli, hai thông tin trùng nhau tại MLE: $J_{20}(\hat p) = \frac{7}{\hat p^2} + \frac{13}{(1 - \hat p)^2} = \frac{20}{\hat p(1 - \hat p)} = I_{20}(\hat p)$. Vậy $\operatorname{se} = \sqrt{\frac{0.35 \cdot 0.65}{20}} \approx 0.107$, và khoảng 95% xấp xỉ là $0.35 \pm 0.21$, từ $0.14$ tới $0.56$. Với các thời gian giữa các cuộc gọi của Lan, $I_n(\lambda) = \frac{n}{\lambda^2}$ cho $\operatorname{se} = \frac{\hat\lambda}{\sqrt 5} \approx 0.34$ quanh $\hat\lambda = 0.77$. Năm quan sát cho biết rất ít về một cường độ.
 :::
 
 Trong các họ mũ với tham số tự nhiên, hai sai số chuẩn bằng nhau, theo @prop:mle-fisher-scoring. Ở những nơi khác chúng khác nhau. Với dữ liệu Cauchy của Ana, $I_6 = 3$ cho $\operatorname{se}_I = 0.577$. Độ cong tại $\hat\theta = 0.509$ là $J_6(\hat\theta) = 2.55$, cho $\operatorname{se}_J = 0.626$. Độ cong quan sát mô tả mẫu mà ta có. Ở đây bốn trong sáu điểm nằm cách $\hat\theta$ hơn 1, và với phân phối Cauchy những điểm như vậy làm độ cong nhỏ đi.
@@ -34,7 +34,7 @@ Tom kiểm tra 15 linh kiện và tất cả đều đạt. MLE của tỉ lệ 
 
 Với một tham số $\theta \in \mathbb R^k$, ma trận hiệp phương sai tiệm cận là $\frac1n I(\theta_0)^{-1}$, và sai số chuẩn của tọa độ $\hat\theta_j$ là căn bậc hai của phần tử đường chéo $(I_n(\hat\theta)^{-1})_{jj}$ hoặc $(J_n(\hat\theta)^{-1})_{jj}$. Thường chỉ một tọa độ làm ta quan tâm, và các tọa độ khác là tham số phiền nhiễu. Trong mô hình gamma của @ex:mle-gamma-shape, thông tin của một quan sát theo $(a, b)$ là
 $$ I(a, b) = \begin{pmatrix} \psi'(a) & -1/b \\ -1/b & a/b^2 \end{pmatrix} , \qquad (I^{-1})_{11} = \frac{a}{a\psi'(a) - 1} . $$
-Với mẫu mô phỏng có $n = 500$ và $\hat a = 2.623$, điều này cho $\operatorname{se}(\hat a) = 0.157$, giá trị mà `GammaFit` trả về. Nếu tốc độ đã biết, sai số chuẩn sẽ là $\frac{1}{\sqrt{n\psi'(\hat a)}} = 0.066$. Việc không biết $b$ làm sai số của $a$ tăng hơn gấp đôi, vì hai tham số bù trừ cho nhau: một hình dạng lớn hơn cùng một tốc độ lớn hơn giữ nguyên trung bình $\frac ab$.
+Với mẫu mô phỏng có $n = 500$ và $\hat a = 2.623$, điều này cho $\operatorname{se}(\hat a) = 0.157$, giá trị mà `GammaFit` trả về. Nếu cường độ đã biết, sai số chuẩn sẽ là $\frac{1}{\sqrt{n\psi'(\hat a)}} = 0.066$. Việc không biết $b$ làm sai số của $a$ tăng hơn gấp đôi, vì hai tham số bù trừ cho nhau: một hình dạng lớn hơn cùng một cường độ lớn hơn giữ nguyên trung bình $\frac ab$.
 
 ## Hàm hợp lý profile
 

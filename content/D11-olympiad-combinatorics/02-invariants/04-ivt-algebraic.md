@@ -24,6 +24,9 @@ $$ \Bigl(1 + \frac11\Bigr)\Bigl(1 + \frac12\Bigr) \cdots \Bigl(1 + \frac1n\Bigr)
 At the end the board holds one number $x$, and the product is $1 + x$. So $1 + x = n + 1$, and $x = n$.
 :::
 
+::: lean prop:ivt-product-board
+:::
+
 Here the invariant does more than forbid targets: at the end the state is one number, and the invariant fixes that number. When the final states have so little freedom, an invariant gives the answer outright.
 
 ## A sum of squares

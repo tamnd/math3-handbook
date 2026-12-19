@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 - nâng và hạ chỉ số bằng một mêtric, và tính gradient trên các đa tạp Riemann;
 - tính đạo hàm Lie của các hàm, trường vectơ và trường tensor, từ dòng và từ các công thức;
 - tìm các trường Killing của mặt phẳng, mặt cầu và hai mặt xuyến;
-- tính độ dài của các đường cong bằng quy tắc Simpson, và đạo hàm Lie của một mêtric bằng một chương trình.
+- tính độ dài của các đường cong bằng công thức Simpson, và đạo hàm Lie của một mêtric bằng một chương trình.
 
 ## Kiến thức cần có
 

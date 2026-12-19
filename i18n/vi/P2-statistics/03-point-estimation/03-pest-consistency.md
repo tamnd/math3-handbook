@@ -9,7 +9,7 @@ reviewed_by: ""
 Một ước lượng tính từ một mẫu nhỏ có thể ở xa sự thật, dù chất lượng của nó thế nào. Nhưng thêm dữ liệu thì phải có ích. Nếu Lan cứ thêm các quan sát, giá trị ước lượng phải ổn định dần gần giá trị thật, và nó phải làm vậy dù giá trị thật là gì. @fig:pest-consistency biểu diễn ba lần chạy của ước lượng phương sai $\hat\sigma_n^2$ với dữ liệu mũ có phương sai 1. Khi $n$ tăng, chúng thu hẹp dần về 1 bên trong một cái phễu có độ rộng tỉ lệ với $\frac{1}{\sqrt n}$.
 
 ::: figure fig:pest-consistency {fig=p2-pest-consistency width=0.75}
-Ba đường đi của $\hat\sigma_n^2$, phương sai có số chia $n$, với $n = 2, \dots, 1000$, từ các quan sát mũ độc lập với tốc độ 1, sao cho $\sigma^2 = 1$. Các đường cong xám $1 \pm 2\sqrt{8/n}$, vẽ từ $n = 50$, đánh dấu khoảng hai sai số chuẩn, vì $\operatorname{Var} \hat\sigma_n^2 \approx \frac{8}{n}$ với phân phối này.
+Ba đường đi của $\hat\sigma_n^2$, phương sai có số chia $n$, với $n = 2, \dots, 1000$, từ các quan sát mũ độc lập với cường độ 1, sao cho $\sigma^2 = 1$. Các đường cong xám $1 \pm 2\sqrt{8/n}$, vẽ từ $n = 50$, đánh dấu khoảng hai sai số chuẩn, vì $\operatorname{Var} \hat\sigma_n^2 \approx \frac{8}{n}$ với phân phối này.
 :::
 
 ## Ước lượng vững
@@ -63,7 +63,7 @@ Với hội tụ hầu chắc chắn, cố định một kết cục $\omega$ v�
 :::
 
 ::: example ex:pest-variance-consistent
-Cho $X_1, X_2, \dots$ là một mẫu từ một phân phối bất kỳ có phương sai hữu hạn $\sigma^2$. Khi đó $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Ở đây $\hat m_2 \to \sigma^2 + \mu^2$ và $\hat m_1 \to \mu$ hầu chắc chắn, và $h(u, v) = u - v^2$ liên tục, nên $\hat\sigma_n^2 \to \sigma^2$ hầu chắc chắn. Khi đó $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ cũng vậy, và $S_n = \sqrt{S_n^2} \to \sigma$ vì hàm căn bậc hai liên tục. Chứng minh này chỉ cần $E X_1^2 < \infty$. Với phân phối mũ có tốc độ 1, mômen trung tâm bậc bốn là 9, và $\operatorname{Var} \hat\sigma_n^2$ vào khoảng $\frac{9 - 1}{n} = \frac{8}{n}$, độ rộng của cái phễu trong @fig:pest-consistency.
+Cho $X_1, X_2, \dots$ là một mẫu từ một phân phối bất kỳ có phương sai hữu hạn $\sigma^2$. Khi đó $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Ở đây $\hat m_2 \to \sigma^2 + \mu^2$ và $\hat m_1 \to \mu$ hầu chắc chắn, và $h(u, v) = u - v^2$ liên tục, nên $\hat\sigma_n^2 \to \sigma^2$ hầu chắc chắn. Khi đó $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ cũng vậy, và $S_n = \sqrt{S_n^2} \to \sigma$ vì hàm căn bậc hai liên tục. Chứng minh này chỉ cần $E X_1^2 < \infty$. Với phân phối mũ có cường độ 1, mômen trung tâm bậc bốn là 9, và $\operatorname{Var} \hat\sigma_n^2$ vào khoảng $\frac{9 - 1}{n} = \frac{8}{n}$, độ rộng của cái phễu trong @fig:pest-consistency.
 :::
 
 ## Tính vững cần tính khả định

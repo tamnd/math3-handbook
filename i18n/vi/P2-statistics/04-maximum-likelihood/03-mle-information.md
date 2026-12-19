@@ -92,7 +92,7 @@ $$ I(\mu, \sigma^2) = \begin{pmatrix} 1/\sigma^2 & 0 \\ 0 & 1/(2\sigma^4) \end{p
 Số 0 ngoài đường chéo nói rằng, ở bậc nhất, dữ liệu cho ta thông tin về $\mu$ và về $\sigma^2$ một cách riêng rẽ.
 
 ::: check chk:mle-information
-1. Tìm hàm điểm và thông tin của một quan sát từ phân phối mũ với tốc độ $\lambda$.
+1. Tìm hàm điểm và thông tin của một quan sát từ phân phối mũ với cường độ $\lambda$.
 2. Với phân phối Poisson, tính trực tiếp $I(\lambda)$ từ $E S^2$, và so sánh với @ex:mle-information-examples.
 3. Thông tin về $p$ trong 40 phép thử Bernoulli khi $p = 0.1$ là bao nhiêu?
 :::

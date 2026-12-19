@@ -1,7 +1,7 @@
 ---
 title: "Trọng số và cách tô màu bằng số phức"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/04-tile-weights.md
-source_hash: "8c28d694"
+source_hash: "c9fc959a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $w$ là một trọng số trên các ô sao cho mọi mảnh lát của cá
 
 ::: proof
 Các mảnh lát của một cách lát rời nhau và phủ bảng, nên trọng số của bảng là tổng các trọng số của các mảnh lát của nó, và mỗi trọng số đó bằng 0.
+:::
+
+::: lean prop:tile-weights
 :::
 
 Cách tô màu bàn cờ vua là trọng số $w(x, y) = (-1)^{x + y}$, bằng $+1$ trên các ô tối và $-1$ trên các ô sáng. Một quân domino có trọng số $1 - 1 = 0$, và @prop:tile-balance là @prop:tile-weights cho trọng số này. Trọng số có thể nhận giá trị bất kỳ, kể cả giá trị phức, và một lựa chọn đúng có thể làm chứng minh ngắn lại.

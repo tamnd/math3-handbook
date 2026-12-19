@@ -11,9 +11,20 @@ r, s = (5 + sqrt(13)) / 2, (5 - sqrt(13)) / 2
 assert abs(r + s - 5) < 1e-12 and abs(r * s - 3) < 1e-12
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-vieta-swap", size=(WIDE, 2.6), alt="A falling straight line x + y = 5 and a curve x y = 3 with one branch in the upper right and one in the lower left. The line meets the upper branch at two points, (r, s) and (s, r), which lie symmetrically about the dashed diagonal line y = x.")
 def swap(c):
-    c.axes(-3.2, 6.3, -3.2, 6.3, xticks=[-2, 2, 4], yticks=[-2, 2, 4], grid=True)
+    # The line y = x runs below left of the origin, so the label 0 sits below right of it.
+    halo_axes(c, -3.2, 6.3, -3.2, 6.3, xticks=[-2, 2, 4], yticks=[-2, 2, 4], grid=True, zero="")
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     c.segment((-3, -3), (6, 6), color="muted", dash="dashed")
     c.function(lambda x: 5 - x, -1.2, 6.2, color="ink")
     c.function(lambda x: 3 / x, 0.48, 6.2, color="accent")

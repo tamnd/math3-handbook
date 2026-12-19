@@ -75,7 +75,7 @@ Các tích phân chu tuyến trên $\Gamma_R$ dùng các khoảng đối xứng 
 
 ## Kiểm tra một giá trị
 
-Một giá trị tính bằng thặng dư có thể được kiểm tra bằng phép cầu phương trực tiếp, và bản thân một thặng dư có thể được tính bằng số. Theo @eq:res-residue-integral, thặng dư là một tích phân trên một đường tròn nhỏ, mà quy tắc hình thang của @alg:cint-trapezoid tính với sai số giảm theo cấp số nhân theo số điểm. Bán kính $\rho$ phải nhỏ hơn khoảng cách từ cực điểm tới các điểm bất thường khác.
+Một giá trị tính bằng thặng dư có thể được kiểm tra bằng phép cầu phương trực tiếp, và bản thân một thặng dư có thể được tính bằng số. Theo @eq:res-residue-integral, thặng dư là một tích phân trên một đường tròn nhỏ, mà công thức hình thang của @alg:cint-trapezoid tính với sai số giảm theo cấp số nhân theo số điểm. Bán kính $\rho$ phải nhỏ hơn khoảng cách từ cực điểm tới các điểm bất thường khác.
 
 ::: algorithm alg:res-numeric (Tích phân thực bằng thặng dư và bằng cầu phương)
 1. cho $f$, các cực điểm $a_1, \dots, a_k$ của nó trong nửa mặt phẳng trên, một bán kính $\rho$ và một số điểm $N$
@@ -86,7 +86,7 @@ Một giá trị tính bằng thặng dư có thể được kiểm tra bằng p
 6. trả về $I_{\mathrm{res}}$ và $I_{\mathrm{quad}}$
 :::
 
-Bước 3 là thặng dư tính bằng quy tắc hình thang.
+Bước 3 là thặng dư tính bằng công thức hình thang.
 
 ```go file=examples/N5/residues/residues.go region=residue
 var s complex128

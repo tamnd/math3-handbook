@@ -1,7 +1,7 @@
 ---
 title: "Họ các tập"
 source: content/D11-olympiad-combinatorics/06-counting-twice/05-dbc-families.md
-source_hash: "d883e009"
+source_hash: "6f7828e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Theo thứ tự vòng: có $(n - 1)!$ thứ tự vòng, và theo @lem:dbc-katona
 
 Theo tập: một tập $A$ gồm $k$ phần tử là một cung của một thứ tự vòng khi các phần tử của nó nằm liền nhau. Dán chúng thành một khối. Khối và $n - k$ phần tử còn lại, tổng cộng $n - k + 1$ đối tượng, có $(n - k)!$ thứ tự vòng, và bên trong khối, các phần tử của $A$ có $k!$ thứ tự. Vậy $A$ là một cung của đúng $k! \, (n - k)!$ thứ tự vòng. Gộp lại,
 $$ \lvert \mathcal{F} \rvert \, k! \, (n - k)! \le k \, (n - 1)! , \qquad \text{nên} \qquad \lvert \mathcal{F} \rvert \le \frac{k \, (n - 1)!}{k! \, (n - k)!} = \frac{(n - 1)!}{(k - 1)! \, (n - k)!} = \binom{n - 1}{k - 1} . $$
+:::
+
+::: lean thm:dbc-ekr
 :::
 
 Chứng minh có cùng dáng với chứng minh của @thm:dbc-lym. Ở đó các đối tượng phụ là $n!$ thứ tự và các xích của chúng, còn ở đây là $(n - 1)!$ thứ tự vòng và các cung của chúng. Trong mỗi trường hợp, một họ đối xứng các đối tượng phủ mọi tập cùng kích thước với số lần như nhau, và một đối tượng chỉ chứa được ít tập của họ. Hình sao của 1 cho thấy cận là sắc, và @exr:dbc-ekr-star cho thấy điều kiện $n \ge 2k$ là cần thiết.

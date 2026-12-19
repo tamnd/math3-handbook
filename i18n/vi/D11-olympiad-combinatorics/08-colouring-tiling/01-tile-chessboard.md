@@ -1,7 +1,7 @@
 ---
 title: "Cách tô màu bàn cờ vua"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/01-tile-chessboard.md
-source_hash: "54578eb8"
+source_hash: "98654f0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nếu một bảng lát được bằng domino, thì nó có số ô tối bằn
 
 ::: proof
 Mỗi quân domino phủ hai ô có chung một cạnh, một tối và một sáng. Một cách lát bằng $t$ quân domino phủ $t$ ô tối và $t$ ô sáng, và đó là tất cả các ô của bảng.
+:::
+
+::: lean prop:tile-balance
 :::
 
 ::: example ex:tile-mutilated (Bàn cờ bị cắt góc)

@@ -29,9 +29,18 @@ ALT = ("A graph that oscillates between the lines y = x and y = -x, drawn dashed
        "approaches 0. Dots mark the points where the graph touches the lines, and a dashed zigzag joins them.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-bv-xsin", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)
 def xsin(a):
-    a.axes(0, 0.42, -0.25, 0.25, xlabel="x", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4], yticks=[-0.2, 0.2], over=0.03)
+    halo_axes(a, 0, 0.42, -0.25, 0.25, xlabel="x", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4], yticks=[-0.2, 0.2], over=0.03)
     a.segment((0, 0), (0.42, 0.42), color="muted", width=0.5, dash="dashed")
     a.segment((0, 0), (0.42, -0.42), color="muted", width=0.5, dash="dashed")
     a.view(-0.02, 0.47, -0.27, 0.29)

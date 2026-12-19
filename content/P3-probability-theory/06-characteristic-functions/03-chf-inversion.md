@@ -55,7 +55,7 @@ If two probabilities $\mu$ and $\nu$ on $\mathbb{R}$ have the same characteristi
 :::
 
 ::: proof
-A probability has at most $n$ points with the mass more than $1/n$. So the set $A$ of the points with $\mu(\{x\}) > 0$ or $\nu(\{x\}) > 0$ is countable. Its complement $D$ is dense in $\mathbb{R}$, since no interval is countable. For $a < b$ in $D$, the right side of @thm:chf-inversion is $\mu((a, b])$ for $\mu$ and $\nu((a, b])$ for $\nu$, and the left sides are equal. So $\mu((a, b]) = \nu((a, b])$.
+A probability has fewer than $n$ points with the mass more than $1/n$. So the set $A$ of the points with $\mu(\{x\}) > 0$ or $\nu(\{x\}) > 0$ is countable. Its complement $D$ is dense in $\mathbb{R}$, since no interval is countable. For $a < b$ in $D$, the right side of @thm:chf-inversion is $\mu((a, b])$ for $\mu$ and $\nu((a, b])$ for $\nu$, and the left sides are equal. So $\mu((a, b]) = \nu((a, b])$.
 
 Fix $b \in D$ and let $a_n \in D$ decrease to $-\infty$. By the continuity of measures from below, $\mu((-\infty, b]) = \lim_n \mu((a_n, b]) = \nu((-\infty, b])$. So the distribution functions $F_\mu$ and $F_\nu$ agree on $D$. For any $x$, choose $b_n \in D$ decreasing to $x$. Both functions are continuous from the right, so $F_\mu(x) = F_\nu(x)$. By @thm:pspace-law-unique, $\mu = \nu$.
 :::

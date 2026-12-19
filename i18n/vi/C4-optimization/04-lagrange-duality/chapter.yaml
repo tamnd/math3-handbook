@@ -1,0 +1,9 @@
+title: "Đối ngẫu Lagrange"
+budget: 34
+concepts: [primal-problem, lagrange-dual-function, lagrange-dual-problem, weak-duality, duality-gap, lagrangian-saddle-point, strong-duality, optimal-value-function, fenchel-duality, support-vector-machine, support-vector]
+figures: [c4-ldual-opening, c4-ldual-dual-function, c4-ldual-saddle, c4-ldual-pennies, c4-ldual-gap, c4-ldual-sensitivity, c4-ldual-fenchel, c4-ldual-svm, c4-ldual-soft-margin, c4-ldual-max-entropy]
+sources: [lagrange1788, vonneumann1928a, fenchel1949, rockafellar1970, jaynes1957, cortes1995, platt1998, boyd2004, hiriarturruty1993]
+source: content/C4-optimization/04-lagrange-duality/chapter.yaml
+source_hash: "f374e1f1"
+translator: agent
+reviewed_by: ""

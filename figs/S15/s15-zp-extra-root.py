@@ -14,9 +14,20 @@ assert all(x * x == 2 * x + 3 for x in (3, -1))
 X0 = -1.5
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-zp-extra-root", size=(HALF, 2.6), alt="The line y = x and two half curves that start at x = -1.5: the upper half y = square root of (2x + 3) and the lower half y = minus that root, dashed. The line meets the upper half at (3, 3), a solid dot, and the lower half at (-1, -1), a hollow dot.")
 def extra_root(c):
-    c.axes(-2, 4.5, -3.2, 4, xticks=[-1, 1, 2, 3, 4], yticks=[-3, -2, -1, 1, 2, 3], grid=True)
+    # The line y = x runs below left of the origin, so the label 0 sits below right of it.
+    halo_axes(c, -2, 4.5, -3.2, 4, xticks=[-1, 1, 2, 3, 4], yticks=[-3, -2, -1, 1, 2, 3], grid=True, zero="")
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     xs = [X0 + (4.3 - X0) * k / 200 for k in range(201)]
     c.curve([(x, sqrt(max(2 * x + 3, 0))) for x in xs], color="ink")
     c.curve([(x, -sqrt(max(2 * x + 3, 0))) for x in xs], color="muted", dash="dashed")

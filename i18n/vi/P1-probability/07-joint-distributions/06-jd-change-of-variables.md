@@ -43,7 +43,7 @@ Cho $X$ và $Y$ độc lập và có phân phối chuẩn tắc, với mật đ�
 $$ g(r, \theta) = \frac{1}{2\pi} e^{-r^2/2} \cdot r = \frac{1}{2\pi} \cdot r e^{-r^2/2} , \qquad r > 0 , \ 0 < \theta < 2\pi . $$
 Mật độ phân tích được thành tích, nên theo @thm:independence-product-density, $R$ và $\Theta$ độc lập, $\Theta$ có phân phối đều trên $(0, 2\pi)$, và $R$ có mật độ $r e^{-r^2/2}$. Mũi phi tiêu rơi trong khoảng cách $r$ với xác suất
 $$ \mathbb{P}(R \le r) = \int_0^r s e^{-s^2/2} \, ds = 1 - e^{-r^2/2} . $$
-Với $r = 1$ giá trị này là $0.39$, và với $r = 2$ nó là $0.86$. Ngoài ra $\mathbb{P}(R^2 > t) = e^{-t/2}$, nên $R^2 = X^2 + Y^2$ có phân phối mũ với tốc độ $\frac12$.
+Với $r = 1$ giá trị này là $0.39$, và với $r = 2$ nó là $0.86$. Ngoài ra $\mathbb{P}(R^2 > t) = e^{-t/2}$, nên $R^2 = X^2 + Y^2$ có phân phối mũ với cường độ $\frac12$.
 :::
 
 Ví dụ này cũng dùng được theo chiều ngược lại. Năm 1958, George Box và Mervin Muller đã dùng nó để tạo các số ngẫu nhiên có phân phối chuẩn từ các số có phân phối đều [@boxmuller1958]. Cho $U_1$ và $U_2$ độc lập và có phân phối đều trên $(0, 1)$, và đặt $R = \sqrt{-2 \log U_1}$ và $\Theta = 2\pi U_2$. Khi đó $\mathbb{P}(R > r) = \mathbb{P}(U_1 < e^{-r^2/2}) = e^{-r^2/2}$, nên $R$ có mật độ $r e^{-r^2/2}$, và $\Theta$ có phân phối đều trên $(0, 2\pi)$. Theo ví dụ trên, $X = R \cos\Theta$ và $Y = R \sin\Theta$ là hai biến chuẩn tắc độc lập. @fig:jd-polar-normal cho thấy các cặp như vậy. Chương 13 dùng phương pháp này cho mô phỏng.

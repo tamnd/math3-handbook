@@ -9,10 +9,19 @@ from math import sqrt
 from mhb.figlib import FULL, figure
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-mm-values", size=(FULL, 2.2), panels=2, share=True, aspect="auto", alt="Two panels. In the first, an upward parabola with its lowest point marked and a dashed horizontal line through that point; upward arrows at both ends. In the second, a downward parabola with its highest point marked and a dashed horizontal line through it; downward arrows at both ends.")
 def values(p, q):
     for panel in (p, q):
-        panel.axes(-1.6, 3.6, -1.2, 4.6, xticks=[1, 2, 3], yticks=[1, 2, 3, 4], grid=True)
+        halo_axes(panel, -1.6, 3.6, -1.2, 4.6, xticks=[1, 2, 3], yticks=[1, 2, 3, 4], grid=True)
     m = sqrt(3.4)
     p.segment((-1.4, 1), (3.4, 1), color="muted", dash="dashed")
     p.function(lambda x: (x - 1) ** 2 + 1, 1 - m, 1 + m, color="ink")

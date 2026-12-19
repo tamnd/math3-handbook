@@ -31,7 +31,7 @@ Các mô hình sau quay lại nhiều lần trong chương.
 
 1. Mô hình chuẩn. $X = (X_1, \dots, X_n)$, trong đó các $X_i$ độc lập với phân phối $\mathcal{N}(\mu, \sigma^2)$ (@def:normal-law). Tham số là $\theta = (\mu, \sigma^2)$, và $\Theta = \mathbb{R} \times (0, \infty)$.
 2. Mô hình Bernoulli. Các $X_i$ độc lập với phân phối $\operatorname{Bernoulli}(p)$ (@def:bernoulli), và $\Theta = [0, 1]$. Đồng xu của Ana là mô hình này với $n = 10$.
-3. Mô hình Poisson và mô hình mũ. Các $X_i$ độc lập với phân phối $\operatorname{Poisson}(\lambda)$ (@def:poisson), hoặc với phân phối mũ với tốc độ $\lambda$ (@def:exponential-law). Trong cả hai, $\Theta = (0, \infty)$.
+3. Mô hình Poisson và mô hình mũ. Các $X_i$ độc lập với phân phối $\operatorname{Poisson}(\lambda)$ (@def:poisson), hoặc với phân phối mũ với cường độ $\lambda$ (@def:exponential-law). Trong cả hai, $\Theta = (0, \infty)$.
 4. Mô hình đều. Các $X_i$ độc lập và có phân phối đều trên $(0, \theta)$ (@def:uniform-law), và $\Theta = (0, \infty)$.
 5. Mô hình số sê-ri. Một nhà máy đánh số các máy của mình $1, 2, \dots, N$. Ta thấy $n$ trong các số đó, được chọn ngẫu nhiên không hoàn lại. Tham số là $N$, và $\Theta = \{n, n + 1, \dots\}$.
 6. Mô hình bắt thả. Dữ liệu là số đếm $K$, với phân phối siêu bội ở trên. $M$ và $n$ đã biết, và tham số là $N \ge \max(M, n)$.

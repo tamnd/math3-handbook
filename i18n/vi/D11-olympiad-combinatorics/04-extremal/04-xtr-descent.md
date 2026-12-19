@@ -1,7 +1,7 @@
 ---
 title: "Phép lùi vô hạn"
 source: content/D11-olympiad-combinatorics/04-extremal/04-xtr-descent.md
-source_hash: "0a279396"
+source_hash: "04cb4ee5"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Cho $a' = kb - a = (b^2 - k)/a$, nghiệm kia, một số nguyên. Ta xét dấu
 - Vậy $a' > 0$, và $(a', b)$ là một cặp số nguyên dương với cùng $k$. Vì $a \ge b$, ta được $a' = (b^2 - k)/a < b^2/a \le a$. Vậy $a' + b < a + b$, trái với cách chọn cặp.
 
 Mỗi trường hợp cho một mâu thuẫn, nên $k$ là số chính phương.
+:::
+
+::: lean prop:xtr-imo1988
 :::
 
 Chứng minh là một phản ví dụ nhỏ nhất: ta chọn cặp có tổng nhỏ nhất trong các cặp sẽ làm $k$ không chính phương. Cùng bước nhảy đó cũng cho dạng phép lùi. Bắt đầu tại một cặp bất kỳ, nhảy số lớn hơn xuống, và lặp lại. Tổng giảm ở mỗi bước nhảy, nên các bước nhảy dừng, và theo các trường hợp của chứng minh, chúng chỉ dừng khi một số bằng 0 và số kia bằng $\sqrt k$. Với $(30, 8)$ phép lùi kết thúc tại $(0, 2)$, như @fig:xtr-descent cho thấy. Chạy ngược lại, các bước nhảy leo lên từ $(\sqrt k, 0)$ hoặc $(0, \sqrt k)$ và cho mọi cặp có thương $k$.

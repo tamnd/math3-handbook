@@ -35,5 +35,5 @@ def cube(c):
     for p in pts:
         c.point(p, color="accent", r=1.3)
     c.label((1, sy), "1", pos="left", size="scriptsize")
-    c.label((2, sy / 2), r"\tfrac12", pos="left", size="scriptsize")
+    c.label((2, sy / 2), r"\tfrac12", pos="right", size="scriptsize")
     c.label((3.2, 0.62), "x_n", pos="right", size="footnotesize", color="accent")

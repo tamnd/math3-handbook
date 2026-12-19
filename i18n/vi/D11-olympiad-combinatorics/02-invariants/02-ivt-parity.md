@@ -1,7 +1,7 @@
 ---
 title: "Tính chẵn lẻ"
 source: content/D11-olympiad-combinatorics/02-invariants/02-ivt-parity.md
-source_hash: "5b733a48"
+source_hash: "38a24877"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Trong một hàng $n \ge 3$ ngọn đèn, được đánh số từ 1 tới $n$,
 
 ::: proof
 Khẳng định thứ nhất đã được chỉ ra ở trên. Lúc đầu cả ba số đếm đều bằng 0. Với đúng một ngọn đèn sáng, một số đếm bằng 1 và các số đếm khác bằng 0, và khi đó $c_0 + c_1$ hoặc $c_1 + c_2$ là số lẻ, tùy theo cặp nào chứa lớp của ngọn đèn đang sáng. Theo @prop:ivt-unreachable, không thể đạt tới trạng thái đó.
+:::
+
+::: lean prop:ivt-lamps
 :::
 
 Bất biến là một cặp tính chẵn lẻ, không phải một số. Điều này thường gặp: khi một tính chẵn lẻ thất bại, vài tính chẵn lẻ của các phần của trạng thái có thể cùng nhau làm được việc. Mục 6 chỉ ra rằng cặp này nói lên toàn bộ câu chuyện: mọi trạng thái của hàng đèn có cả hai tổng đều chẵn đều có thể đạt tới.

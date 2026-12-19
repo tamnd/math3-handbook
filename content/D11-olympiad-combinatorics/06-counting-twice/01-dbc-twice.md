@@ -33,6 +33,9 @@ $$ n r = m k , \qquad \lambda \binom{n}{2} = m \binom{k}{2} , \qquad \lambda (n 
 The first equation is @eq:dbc-rows-columns: each of the $m$ rows has $k$ ones, and each of the $n$ columns has $r$ ones. The second is @eq:dbc-pairs: each row gives $\binom{k}{2}$ pairs, and each of the $\binom{n}{2}$ pairs of points lies in $\lambda$ sets. For the third, fix a point $p$, and count the pairs $(q, S)$ with $q \ne p$ and both $p$ and $q$ in $S$. Each of the $n - 1$ points $q$ gives $\lambda$ sets. Each of the $r$ sets $S$ that hold $p$ gives $k - 1$ points $q$.
 :::
 
+::: lean prop:dbc-design
+:::
+
 So $r$ and $m$ are fixed by $n$, $k$ and $\lambda$, and both must be integers. This test rules out many systems at once.
 
 ::: example ex:dbc-committees (Committees that cannot exist)

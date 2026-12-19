@@ -1,7 +1,7 @@
 ---
 title: Polyomino
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/03-tile-polyominoes.md
-source_hash: "301c1d7b"
+source_hash: "b9a12a68"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Domino và thanh là các thành viên đầu tiên của một họ lớn. S. W
 
 ::: definition def:tile-polyomino (Polyomino)
 Một **polyomino** là một tập hữu hạn khác rỗng các ô và liên thông: hai ô bất kỳ của nó được nối bởi một dãy các ô của nó trong đó các ô liên tiếp có chung một cạnh. Một polyomino gồm $k$ ô là một $k$-omino.
+:::
+
+::: lean def:tile-polyomino
 :::
 
 Hai polyomino được xem là cùng hình khi một phép dời, một phép xoay hoặc một phép đối xứng biến hình này thành hình kia. Có một monomino, là ô đơn, và một domino. Có hai tromino, thanh thẳng ba ô và tromino chữ L. Có năm tetromino: thanh bốn ô, hình vuông $2 \times 2$, chữ T, chữ L và chữ S. Có mười hai pentomino. Số các $k$-omino tăng nhanh theo $k$, và chưa biết công thức nào cho nó.

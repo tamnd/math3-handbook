@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "cbce9dc6"
+source_hash: "5769d406"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,14 +16,14 @@ Năm phần của cuốn sách này và các chương trong mỗi phần. Một 
 
 Lý thuyết độ đo là ngôn ngữ của phần lớn giải tích hiện đại. Xác suất là lý thuyết độ đo với tổng khối lượng bằng 1: một biến cố là một tập đo được, một biến ngẫu nhiên là một hàm đo được, và một kỳ vọng là một tích phân. Giải tích Fourier làm việc trong các không gian $L^1$ và $L^2$ mà cuốn sách này xây dựng. Phương trình đạo hàm riêng, lý thuyết ergodic và lý thuyết độ đo hình học đều bắt đầu từ các định lý giới hạn của Chương 6 và từ đạo hàm của độ đo trong Chương 9 và 10.
 
-Cuốn sách đặt ra ba câu hỏi. Những tập nào có thể có một kích thước, và kích thước đó được xây dựng thế nào? Ta lấy tích phân theo một kích thước thế nào để giới hạn và tích phân giao hoán với nhau? Ta lấy đạo hàm của một kích thước theo một kích thước khác thế nào? Các câu trả lời là cách xây dựng độ đo Lebesgue của Carathéodory, các định lý hội tụ đơn điệu và hội tụ bị chặn, và định lý Radon-Nikodym. Cột mốc của cuốn sách nối chúng lại với nhau. Định lý vi phân Lebesgue nói rằng trung bình của một hàm khả tích trên các hình cầu nhỏ quanh một điểm tiến tới giá trị của hàm tại hầu khắp mọi điểm.
+Cuốn sách đặt ra ba câu hỏi. Những tập nào có thể có một kích thước, và kích thước đó được xây dựng thế nào? Ta lấy tích phân theo một kích thước thế nào để giới hạn và tích phân giao hoán với nhau? Ta lấy đạo hàm của một kích thước theo một kích thước khác thế nào? Các câu trả lời là cách xây dựng độ đo Lebesgue của Carathéodory, các định lý hội tụ đơn điệu và hội tụ bị trội, và định lý Radon-Nikodym. Cột mốc của cuốn sách nối chúng lại với nhau. Định lý vi phân Lebesgue nói rằng trung bình của một hàm khả tích trên các hình cầu nhỏ quanh một điểm tiến tới giá trị của hàm tại hầu khắp mọi điểm.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - giải thích vì sao tích phân Riemann hỏng khi qua giới hạn, và vì sao không thể định nghĩa độ dài trên mọi tập con của đường thẳng;
 - làm việc với σ-đại số, họ sinh và tập Borel, và chứng minh hai độ đo bằng nhau nhờ định lý π-λ;
 - xây dựng độ đo Lebesgue trên $\mathbb{R}$ và $\mathbb{R}^n$, và độ đo của một hàm tăng, từ một độ đo ngoài;
-- lấy tích phân của một hàm đo được theo một độ đo bất kỳ, và dùng các định lý hội tụ đơn điệu và hội tụ bị chặn cùng bổ đề Fatou;
+- lấy tích phân của một hàm đo được theo một độ đo bất kỳ, và dùng các định lý hội tụ đơn điệu và hội tụ bị trội cùng bổ đề Fatou;
 - tính tích phân kép bằng các định lý Fubini và Tonelli, và biết khi nào thứ tự lấy tích phân là quan trọng;
 - làm việc trong các không gian $L^p$ với các bất đẳng thức Hölder và Minkowski, tích chập và các kiểu hội tụ;
 - tách một độ đo có dấu thành phần dương và phần âm, và tìm đạo hàm của một độ đo theo một độ đo khác;
@@ -36,7 +36,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong N2 Giải tích nhiều biến và G1 Tôpô. Nó cũng dành cho những người lớn tự học và muốn có lý thuyết độ đo với chứng minh đầy đủ và nhiều hình vẽ. Lý thuyết độ đo vốn nổi tiếng là khô khan, và cuốn sách này cố gắng để nó không như vậy: mỗi ý tưởng mới trước hết được minh họa trên một hình vẽ hoặc một ví dụ nhỏ. P3 Lý thuyết xác suất và N7 Giải tích hàm bắt đầu từ cuốn sách này. N8 Giải tích Fourier, N16 Lý thuyết ergodic và N20 Lý thuyết độ đo hình học dùng đến nó.
 
-Bạn cần tích phân Riemann, tích phân suy rộng và hội tụ đều của N1, cùng tích phân trên một hộp, định lý Fubini trên một hộp và định lý đổi biến của N2. Từ N3 bạn cần không gian mêtric, tập compact và tập Cantor, không gian định chuẩn và không gian Banach, hàm có biến phân bị chặn, cùng các tập có độ đo không và tiêu chuẩn Lebesgue của N3, Chương 13. Từ G1 bạn cần không gian compact và compact địa phương và bổ đề Urysohn, và từ F1 bạn cần tập đếm được và tập không đếm được. Hãy làm bài kiểm tra @sec:n6-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F1, N1, N2, N3 hoặc G1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần tích phân Riemann, tích phân suy rộng và hội tụ đều của N1, cùng tích phân trên một hộp, định lý Fubini trên một hộp và định lý đổi biến của N2. Từ N3 bạn cần không gian mêtric, tập compact và tập Cantor, không gian định chuẩn và không gian Banach, hàm có biến phân bị chặn, cùng các tập có độ đo không và tiêu chuẩn Lebesgue của N3, Chương 13. Từ G1 bạn cần không gian compact và compact địa phương và bổ đề Urysohn, và từ F1 bạn cần tập đếm được và tập không đếm được. Từ A1 bạn cần định thức và ma trận sơ cấp, mà Chương 11 dùng đến. Hãy làm bài kiểm tra @sec:n6-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F1, N1, N2, N3 hoặc G1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

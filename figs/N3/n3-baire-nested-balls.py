@@ -85,5 +85,5 @@ def nested(a, b):
     b.curve(CURVES[1], color=COLS[1], width=0.9)
     (x3, y3), r3 = BALLS[2]
     b.label((x3, y3 - r3), "B_3", pos="above", size="footnotesize", color=COLS[2])
-    b.label(BALLS[3][0], "B_4", size="scriptsize", color=COLS[3])
+    b.label(BALLS[3][0], "B_4", pos="center", size="scriptsize", color=COLS[3])
     b.caption = "$B_2$, $B_3$ and $B_4$"

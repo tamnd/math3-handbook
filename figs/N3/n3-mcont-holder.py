@@ -22,7 +22,7 @@ ALT = ("Three increasing graphs on [0, 1] from (0, 0) to (1, 1): the straight li
 def hol(c):
     c.view(-0.15, 1.35, -0.15, 1.2)
     c.axes(0, 1.08, 0, 1.08, xticks=(1,), yticks=(1,), over=0.05)
-    for a, col, lab, x in ((1.0, "series1", "x", 0.75), (0.5, "series2", r"x^{1/2}", 0.45),
-                           (0.25, "series3", r"x^{1/4}", 0.08)):
+    for a, col, lab, x in ((1.0, "series1", "x", 0.75), (0.5, "series2", r"x^{1/2}", 0.55),
+                           (0.25, "series3", r"x^{1/4}", 0.3)):
         c.function(lambda t, a=a: t ** a, 0, 1, n=400, color=col)
-        c.label((x, x ** a), lab, pos={1.0: "below right", 0.5: "below right", 0.25: "above left"}[a], size="footnotesize", color=col)
+        c.label((x, x ** a), lab, pos={1.0: "below right", 0.5: "below", 0.25: "above left"}[a], size="footnotesize", color=col)

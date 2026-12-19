@@ -65,7 +65,7 @@ Phần 1. Dùng quy nạp theo $k$. Giả sử $\varphi^{(k)}(t) = \mathbb{E}[(i
 
 Phần 3. Đặt $x = tX$ trong @prop:chf-taylor-bound rồi lấy kỳ vọng. Theo @lem:chf-modulus, vế trái không vượt quá $\mathbb{E} \lvert R_n(tX) \rvert$, và cận của @prop:chf-taylor-bound cho vế phải.
 
-Phần 2. Đặt $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Khi đó $M_t \le 2 \lvert X \rvert^n / n!$, một biến khả tích, và $M_t \to 0$ tại mỗi điểm khi $t \to 0$. Theo định lý hội tụ bị chặn (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, nên cận của phần 3 là $o(\lvert t \rvert^n)$.
+Phần 2. Đặt $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Khi đó $M_t \le 2 \lvert X \rvert^n / n!$, một biến khả tích, và $M_t \to 0$ tại mỗi điểm khi $t \to 0$. Theo định lý hội tụ bị trội (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, nên cận của phần 3 là $o(\lvert t \rvert^n)$.
 :::
 
 Hai cận trong phần 3 phục vụ những mục đích khác nhau. Cận thứ nhất cần $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ và cho sai số cấp $\lvert t \rvert^{n+1}$. Cận thứ hai chỉ cần mômen bậc $n$, và giá trị nhỏ hơn trong hai cận là thứ mà chứng minh định lý Lindeberg ở chương sau sử dụng.

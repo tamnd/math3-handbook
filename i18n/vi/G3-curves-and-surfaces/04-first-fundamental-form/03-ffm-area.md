@@ -48,7 +48,7 @@ Chỏm có chiều cao $h = 1 - \sin\varphi_0$, nên diện tích của nó là 
 
 ## Tính diện tích bằng máy tính
 
-Quy tắc trung điểm áp dụng cho @eq:ffm-area cho một cách thứ hai để tính diện tích, bên cạnh lưới của @alg:rsf-mesh.
+Công thức trung điểm áp dụng cho @eq:ffm-area cho một cách thứ hai để tính diện tích, bên cạnh lưới của @alg:rsf-mesh.
 
 ```go file=examples/G3/surface/form.go region=area
 // Area returns the area of x on [u0, u1] x [v0, v1] by the midpoint rule on an nu x nv grid, with the integrand
@@ -66,7 +66,7 @@ func Area(x Patch, u0, u1, v0, v1 float64, nu, nv int, h float64) float64 {
 }
 ```
 
-Trên mặt cầu với $2n \times n$ ô, quy tắc trung điểm cho $4\pi + 8.27 \cdot 10^{-3}$ với $n = 25$ và $4\pi + 1.29 \cdot 10^{-4}$ với $n = 200$. Sai số gần với $\pi^3/(6n^2)$, khoảng một phần năm sai số của lưới và ngược dấu với nó (@exr:ffm-mesh-area). Trên mặt xuyến, hàm dưới dấu tích phân là một đa thức lượng giác theo $v$, và một lưới $60 \times 30$ cho $4\pi^2 AR$ chính xác tới $10^{-7}$.
+Trên mặt cầu với $2n \times n$ ô, công thức trung điểm cho $4\pi + 8.27 \cdot 10^{-3}$ với $n = 25$ và $4\pi + 1.29 \cdot 10^{-4}$ với $n = 200$. Sai số gần với $\pi^3/(6n^2)$, khoảng một phần năm sai số của lưới và ngược dấu với nó (@exr:ffm-mesh-area). Trên mặt xuyến, hàm dưới dấu tích phân là một đa thức lượng giác theo $v$, và một lưới $60 \times 30$ cho $4\pi^2 AR$ chính xác tới $10^{-7}$.
 
 ::: check chk:ffm-area
 1. Viết diện tích của phần $0 < u < 1$, $0 < v < 1$ của bản đồ đồ thị $\mathbf{x}(u, v) = (u, v, uv)$ dưới dạng một tích phân, và giải thích vì sao nó lớn hơn $1$.

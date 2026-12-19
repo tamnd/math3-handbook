@@ -31,7 +31,7 @@ def union(c):
     c.circle(CEN, RAD, color="series2", width=1.2)
     c.function(wave, -1.7, 1.7, n=200, color="series3", width=1.2)
     c.point(P, r=1.6)
-    c.label(P, "p", pos="below right", size="footnotesize")
+    c.label(P, "p", pos="below", size="footnotesize")
     c.label(SEG[0], "A_1", pos="left", size="footnotesize", color="series1")
     c.label((CEN[0], CEN[1] + RAD), "A_2", pos="above", size="footnotesize", color="series2")
     c.label((1.7, wave(1.7)), "A_3", pos="right", size="footnotesize", color="series3")

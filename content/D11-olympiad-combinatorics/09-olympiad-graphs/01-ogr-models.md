@@ -54,6 +54,9 @@ A country has $n \ge 2$ cities. Each city has direct flights, in both directions
 Take the cities as vertices and the direct flights as edges, so $\delta(G) \ge (n - 1)/2$. Let $u$ and $v$ be two cities with no direct flight. The neighbours of $u$ and the neighbours of $v$ lie among the $n - 2$ other cities, since $u$ and $v$ are not neighbours of each other. Together they number at least $(n - 1)/2 + (n - 1)/2 = n - 1 > n - 2$. By the pigeonhole principle, some city $w$ is a neighbour of both. The route $u \to w \to v$ has one change.
 :::
 
+::: lean prop:ogr-close
+:::
+
 The bound cannot be lowered much. For even $n$, split the cities into two groups of $n/2$, with direct flights between any two cities of the same group and none between the groups. Each city has $n/2 - 1$ flights, and no route joins the two groups. In the language of D1, @prop:ogr-close says that the graph is [[connected-graph|connected]] and that any two vertices are at distance at most 2.
 
 The same kind of count proves a fact from D1: in each graph on $n \ge 2$ vertices, two vertices have the same degree (@exr:graph-same-degree). Both proofs compare the number of possible values with the number of objects that must take them.

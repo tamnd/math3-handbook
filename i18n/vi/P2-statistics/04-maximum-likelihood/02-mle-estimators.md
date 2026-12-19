@@ -24,7 +24,7 @@ $$ \ell_n'(p) = \frac{s}{p} - \frac{n - s}{1 - p} , \qquad \ell_n''(p) = -\frac{
 Đạo hàm triệt tiêu tại $\hat p = \frac sn$. Đạo hàm cấp hai âm ở mọi nơi, nên $\ell_n$ lõm chặt và $\hat p$ là cực đại duy nhất của nó. Khi $s = 0$, $L_n(p) = (1-p)^n$ lớn nhất tại $p = 0$, và khi $s = n$ nó lớn nhất tại $p = 1$. Trong mọi trường hợp $\hat p = \bar x$. Với các hạt giống, $\hat p = \frac{7}{20} = 0.35$.
 :::
 
-Cùng các bước đó cho MLE trong các mô hình Poisson và mũ. Với các số đếm Poisson, $\ell_n(\lambda) = \sum x_i \ln \lambda - n\lambda + c$, với $c$ không chứa $\lambda$, và $\hat\lambda = \bar x$. Với các thời gian giữa các cuộc gọi của @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda$ có đạo hàm $\frac{5}{\lambda} - 6.5$, nên $\hat\lambda = \frac{5}{6.5} \approx 0.77$ cuộc gọi mỗi phút. Tổng quát, MLE của tốc độ của một phân phối mũ là $\frac{1}{\bar t}$.
+Cùng các bước đó cho MLE trong các mô hình Poisson và mũ. Với các số đếm Poisson, $\ell_n(\lambda) = \sum x_i \ln \lambda - n\lambda + c$, với $c$ không chứa $\lambda$, và $\hat\lambda = \bar x$. Với các thời gian giữa các cuộc gọi của @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda$ có đạo hàm $\frac{5}{\lambda} - 6.5$, nên $\hat\lambda = \frac{5}{6.5} \approx 0.77$ cuộc gọi mỗi phút. Tổng quát, MLE của cường độ của một phân phối mũ là $\frac{1}{\bar t}$.
 
 ## Hai tham số
 

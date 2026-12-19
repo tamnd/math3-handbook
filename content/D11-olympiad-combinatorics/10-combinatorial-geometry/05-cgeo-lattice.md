@@ -72,6 +72,9 @@ A lattice point $(a, b) \ne (0, 0)$ is visible from the origin exactly when $\gc
 By @lem:cgeo-segment the segment from the origin to $(a, b)$ holds $\gcd(a, b) + 1$ lattice points. Its two ends are two of them, so the open segment holds $\gcd(a, b) - 1$ trees. This is zero exactly when $\gcd(a, b) = 1$.
 :::
 
+::: lean prop:cgeo-visible
+:::
+
 ::: example ex:cgeo-hidden-block (A hidden block)
 For every $n \ge 1$ there is an $n \times n$ block of lattice points, none of them visible from the origin.
 

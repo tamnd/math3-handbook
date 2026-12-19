@@ -44,6 +44,6 @@ def tube(c):
     c.curve([(K * x, f(x)) for x in XS], color="series1", width=1.1)
     c.curve([(K * x, g(x)) for x in XS], color="series2", width=0.8)
     c.curve([(K * x, h(x)) for x in XS], color="series3", width=0.8, dash="dashed")
-    c.label((K * 0.12, f(0.12)), "f", pos="above left", size="footnotesize", color="series1")
+    c.label((K * 0.12, f(0.12)), "f", pos="below right", size="footnotesize", color="series1")
     c.label((K * 0.33, g(0.33)), "g", pos="below", size="footnotesize", color="series2")
     c.label((K * 0.7, h(0.7)), "h", pos="above", size="footnotesize", color="series3")

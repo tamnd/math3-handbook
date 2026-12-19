@@ -155,7 +155,7 @@ Mã đã được kiểm tra với Lean 4.36.0 và Mathlib.
 :::
 
 ::: solution exr:lsp-dominated-measure
-Nếu không, có $\delta > 0$ và một dãy con với $\lVert f_k - f \rVert_p \ge \delta$. Dãy con đó vẫn hội tụ theo độ đo, nên theo @prop:lsp-riesz-subsequence một dãy con tiếp theo hội tụ về $f$ hầu khắp nơi. Khi đó $|f| \le g$ hầu khắp nơi, và $|f_k - f|^p \le (2g)^p$, một hàm khả tích. Theo định lý hội tụ bị chặn, $\lVert f_k - f \rVert_p \to 0$ dọc theo nó, mâu thuẫn với cách chọn $\delta$.
+Nếu không, có $\delta > 0$ và một dãy con với $\lVert f_k - f \rVert_p \ge \delta$. Dãy con đó vẫn hội tụ theo độ đo, nên theo @prop:lsp-riesz-subsequence một dãy con tiếp theo hội tụ về $f$ hầu khắp nơi. Khi đó $|f| \le g$ hầu khắp nơi, và $|f_k - f|^p \le (2g)^p$, một hàm khả tích. Theo định lý hội tụ bị trội, $\lVert f_k - f \rVert_p \to 0$ dọc theo nó, mâu thuẫn với cách chọn $\delta$.
 :::
 
 ::: solution exr:lsp-clarkson
@@ -169,7 +169,7 @@ Nếu không, có $\delta > 0$ và một dãy con với $\lVert f_k - f \rVert_p
 2. Cho $g_N = g \mathbf{1}_{\{|g| \le N\}}$. Hàm thử $f$ bị chặn, nên nó thuộc $L^2$, và $f g = |g_N|^q$. Vì $(q - 1) p = q$,
 $$ \int |g_N|^q = \Lambda f \le C \lVert f \rVert_p = C \Big( \int |g_N|^q \Big)^{1/p} . $$
 Vậy $\lVert g_N \rVert_q \le C$, và định lý hội tụ đơn điệu cho $\lVert g \rVert_q \le C$.
-3. Với $f \in L^p$, các hàm cắt cụt $f \mathbf{1}_{\{|f| \le N\}}$ thuộc $L^2$ và dần về $f$ trong $L^p$ theo hội tụ bị chặn. Cả $\Lambda f$ lẫn $\int f g$ thay đổi không quá $C \lVert f - f' \rVert_p$ khi $f$ đổi thành $f'$, với đại lượng thứ hai theo bất đẳng thức Hölder. Vậy công thức chuyển qua giới hạn được.
+3. Với $f \in L^p$, các hàm cắt cụt $f \mathbf{1}_{\{|f| \le N\}}$ thuộc $L^2$ và dần về $f$ trong $L^p$ theo hội tụ bị trội. Cả $\Lambda f$ lẫn $\int f g$ thay đổi không quá $C \lVert f - f' \rVert_p$ khi $f$ đổi thành $f'$, với đại lượng thứ hai theo bất đẳng thức Hölder. Vậy công thức chuyển qua giới hạn được.
 :::
 
 ::: solution exr:lsp-kr-converse
@@ -177,5 +177,5 @@ Cho $\delta > 0$, và cho các hình cầu bán kính $\delta$ tâm $f_1, \dots,
 
 1. $\lVert f \rVert_p < \max_i \lVert f_i \rVert_p + \delta$.
 2. Theo @prop:lsp-translation có $\eta > 0$ với $\lVert \tau_h f_i - f_i \rVert_p < \delta$ với mọi $i$ và $|h| < \eta$. Vì $\tau_h$ giữ nguyên chuẩn, $\lVert \tau_h f - f \rVert_p \le \lVert \tau_h (f - f_i) \rVert_p + \lVert \tau_h f_i - f_i \rVert_p + \lVert f_i - f \rVert_p < 3 \delta$.
-3. Với mỗi $i$, $|f_i|^p \mathbf{1}_{\{|x| > R\}} \to 0$ khi $R \to \infty$ dưới cận $|f_i|^p$. Vậy hội tụ bị chặn cho $R$ với $\lVert f_i \mathbf{1}_{\{|x| > R\}} \rVert_p < \delta$ với mọi $i$. Khi đó $\lVert f \mathbf{1}_{\{|x| > R\}} \rVert_p < 2 \delta$.
+3. Với mỗi $i$, $|f_i|^p \mathbf{1}_{\{|x| > R\}} \to 0$ khi $R \to \infty$ dưới cận $|f_i|^p$. Vậy hội tụ bị trội cho $R$ với $\lVert f_i \mathbf{1}_{\{|x| > R\}} \rVert_p < \delta$ với mọi $i$. Khi đó $\lVert f \mathbf{1}_{\{|x| > R\}} \rVert_p < 2 \delta$.
 :::

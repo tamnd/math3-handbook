@@ -16,7 +16,7 @@ Isaac Newton và Gottfried Wilhelm Leibniz, trong những năm 1660 và 1670, m�
 
 ## Đi tiếp từ đây
 
-Cuốn N1 *Giải tích* định nghĩa *tích phân* của một hàm số là giới hạn của những tổng giống như các tổng của chương này, với các dải có độ rộng bất kỳ và một điểm ở bất cứ đâu trong mỗi dải. Cuốn sách chứng minh rằng giới hạn đó tồn tại với mọi hàm liên tục. Nó chứng minh mối liên hệ của @thm:are-slope-height trong trường hợp tổng quát, dưới tên định lý cơ bản của giải tích, và nó gọi một hàm số $G$ có hệ số góc $f$ là một *nguyên hàm* của $f$. Quy tắc điểm giữa, quy tắc hình thang và quy tắc Simpson trở lại trong giải tích số. Diện tích dưới $\frac1x$ trở thành định nghĩa của $\ln$ trong nhiều cuốn sách. Chương 12 đặt hệ số góc và diện tích cạnh nhau thêm một lần nữa.
+Cuốn N1 *Giải tích* định nghĩa *tích phân* của một hàm số là giới hạn của những tổng giống như các tổng của chương này, với các dải có độ rộng bất kỳ và một điểm ở bất cứ đâu trong mỗi dải. Cuốn sách chứng minh rằng giới hạn đó tồn tại với mọi hàm liên tục. Nó chứng minh mối liên hệ của @thm:are-slope-height trong trường hợp tổng quát, dưới tên định lý cơ bản của giải tích, và nó gọi một hàm số $G$ có hệ số góc $f$ là một *nguyên hàm* của $f$. Công thức trung điểm, công thức hình thang và công thức Simpson trở lại trong giải tích số. Diện tích dưới $\frac1x$ trở thành định nghĩa của $\ln$ trong nhiều cuốn sách. Chương 12 đặt hệ số góc và diện tích cạnh nhau thêm một lần nữa.
 
 ## Sách khác
 

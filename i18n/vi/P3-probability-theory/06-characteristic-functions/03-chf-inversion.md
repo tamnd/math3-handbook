@@ -49,7 +49,7 @@ Trong tích phân trong, ta gộp các giá trị tại $t$ và $-t$. Với $c$ 
 $$ J_T(x) = 2 \int_0^T \frac{\sin t(x - a)}{t} \, dt - 2 \int_0^T \frac{\sin t(x - b)}{t} \, dt = 2 \operatorname{sgn}(x - a) S(\lvert x - a \rvert T) - 2 \operatorname{sgn}(x - b) S(\lvert x - b \rvert T) $$
 theo @lem:chf-sine-integral. Do đó $\lvert J_T(x) \rvert \le 16$ với mọi $x$ và $T$, và khi $T \to \infty$,
 $$ J_T(x) \to \pi \big( \operatorname{sgn}(x - a) - \operatorname{sgn}(x - b) \big) = \begin{cases} 0 & x < a \text{ hoặc } x > b , \\ \pi & x = a \text{ hoặc } x = b , \\ 2\pi & a < x < b . \end{cases} $$
-Theo định lý hội tụ bị chặn đều (@cor:mct-bounded) dọc theo một dãy bất kỳ $T_n \to \infty$, $I_T \to 2\pi \mu((a, b)) + \pi \mu(\{a\}) + \pi \mu(\{b\})$. Chia cho $2\pi$.
+Theo định lý hội tụ bị chặn (@cor:mct-bounded) dọc theo một dãy bất kỳ $T_n \to \infty$, $I_T \to 2\pi \mu((a, b)) + \pi \mu(\{a\}) + \pi \mu(\{b\})$. Chia cho $2\pi$.
 :::
 
 ## Tính duy nhất
@@ -76,7 +76,7 @@ $$ f(x) = \frac{1}{2\pi} \int_{\mathbb{R}} e^{-itx} \varphi(t) \, dt . $$
 ::: proof
 Cho $C = \int \lvert \varphi \rvert$. Hàm $x \mapsto e^{-itx} \varphi(t)$ liên tục theo $x$, với hàm bao $\lvert \varphi(t) \rvert$. Theo @thm:mct-parameter-continuity, áp dụng cho phần thực và phần ảo, $f$ liên tục, và $\lvert f \rvert \le C / (2\pi)$.
 
-Trong @thm:chf-inversion, hàm dưới dấu tích phân không vượt quá $(b - a) \lvert \varphi(t) \rvert$, một hàm khả tích. Theo định lý hội tụ bị chặn (@thm:mct-dominated), giới hạn là tích phân trên $\mathbb{R}$:
+Trong @thm:chf-inversion, hàm dưới dấu tích phân không vượt quá $(b - a) \lvert \varphi(t) \rvert$, một hàm khả tích. Theo định lý hội tụ bị trội (@thm:mct-dominated), giới hạn là tích phân trên $\mathbb{R}$:
 $$ \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) = \frac{1}{2\pi} \int_{\mathbb{R}} \Big( \int_a^b e^{-itu} \, du \Big) \varphi(t) \, dt . $$ {#eq:chf-inversion-integrable}
 Vế phải không vượt quá $(b - a) C / (2\pi)$. Cố định $a$ và cho $b$ giảm về $a$. Vế trái ít nhất bằng $\frac12 \mu(\{a\})$, nên $\mu(\{a\}) = 0$. Do đó $\mu$ không có nguyên tử. Trên $[a, b] \times \mathbb{R}$, hàm dưới dấu tích phân $e^{-itu} \varphi(t)$ bị chặn bởi $\lvert \varphi(t) \rvert$, một hàm khả tích, nên @thm:fub-fubini cho phép đổi thứ tự các tích phân trong @eq:chf-inversion-integrable:
 $$ \mu\big((a, b]\big) = \int_a^b f(u) \, du . $$
@@ -103,7 +103,7 @@ $$ \mu(\{a\}) = \lim_{T \to \infty} \frac{1}{2T} \int_{-T}^{T} e^{-ita} \varphi(
 ::: proof
 Theo định lý Fubini như trong chứng minh của @thm:chf-inversion, vế phải trước khi lấy giới hạn là $\int g_T(x - a) \, d\mu(x)$, trong đó $g_T(0) = 1$ và
 $$ g_T(y) = \frac{1}{2T} \int_{-T}^{T} e^{ity} \, dt = \frac{\sin Ty}{Ty} \qquad (y \ne 0) . $$
-Do đó $\lvert g_T \rvert \le 1$ và $g_T(y) \to 0$ với $y \ne 0$. Theo định lý hội tụ bị chặn đều, giới hạn là $\mu(\{a\})$.
+Do đó $\lvert g_T \rvert \le 1$ và $g_T(y) \to 0$ với $y \ne 0$. Theo định lý hội tụ bị chặn, giới hạn là $\mu(\{a\})$.
 :::
 
 Với phân phối Bernoulli có $p = 0.3$ và $a = 1$, ta có $e^{-it} \varphi(t) = 0.7 e^{-it} + 0.3$, và trung bình trên $[-T, T]$ là $0.3 + 0.7 \frac{\sin T}{T}$. Nó dần về $0.3$, khối lượng tại $1$. Với một phân phối có mật độ, mọi giới hạn đều bằng $0$.

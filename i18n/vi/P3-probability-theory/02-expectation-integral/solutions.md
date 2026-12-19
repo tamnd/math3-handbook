@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pexp-limits
-1. $X_n \to 0$ hầu chắc chắn, và $\mathbb{E}[X_n] = n \to \infty$. Định lý hội tụ bị chặn không áp dụng được, vì không có biến khả tích nào nằm trên mọi $X_n$. Bổ đề Fatou vẫn đúng và cho $0 \le \infty$.
+1. $X_n \to 0$ hầu chắc chắn, và $\mathbb{E}[X_n] = n \to \infty$. Định lý hội tụ bị trội không áp dụng được, vì không có biến khả tích nào nằm trên mọi $X_n$. Bổ đề Fatou vẫn đúng và cho $0 \le \infty$.
 2. $\mathbb{E}[N] \cdot \frac12 = 4 \cdot \frac12 = 2$.
 3. Với $n > K$, $X_n \mathbf{1}\{X_n > K\} = X_n$, nên kỳ vọng đuôi bằng $1$. Với $n \le K$, $X_n \le K$, nên kỳ vọng đuôi bằng $0$.
 :::
@@ -78,7 +78,7 @@ Với $q = 1 - p$: $\mathbb{E}[N] = \sum_{k \ge 0} q^k = \frac1p$, và $\mathbb{
 
 ::: solution exr:pexp-typewriter
 1. $|X_n|^p = X_n$ là hàm chỉ thị của một khoảng có độ dài $2^{-k}$ khi $2^k \le n < 2^{k + 1}$, nên $\mathbb{E}|X_n|^p = 2^{-k} \to 0$.
-2. Mỗi khối phủ $[0, 1)$, nên mỗi điểm nằm trong một khoảng của mỗi khối và $\sup_n X_n = 1$. Định lý hội tụ bị chặn giả thiết hội tụ hầu chắc chắn và kết luận về sự hội tụ của các kỳ vọng. Nó không bao giờ chứng minh hội tụ hầu chắc chắn.
+2. Mỗi khối phủ $[0, 1)$, nên mỗi điểm nằm trong một khoảng của mỗi khối và $\sup_n X_n = 1$. Định lý hội tụ bị trội giả thiết hội tụ hầu chắc chắn và kết luận về sự hội tụ của các kỳ vọng. Nó không bao giờ chứng minh hội tụ hầu chắc chắn.
 3. $n_k = 2^{k + 1} - 1 = 2^k + (2^k - 1)$ là hàm chỉ thị của $[1 - 2^{-k}, 1)$. Với $\omega < 1$, khoảng này không chứa $\omega$ ngay khi $2^{-k} < 1 - \omega$.
 :::
 
@@ -116,7 +116,7 @@ Với $g = \mathbf{1}_B$: $\mathbb{E}[\mathbf{1}_B(X)] = \mu_X(B) = \int \mathbf
 
 ::: solution exr:pexp-metric-probability
 1. Với hằng số $X = 1$: $d(2X, 0) = \min(2, 1) = 1$, nhưng $2 \, d(X, 0) = 2$.
-2. Chọn $n_k$ sao cho $d(X_m, X_{n_k}) < 4^{-k}$ với $m \ge n_k$. Theo bất đẳng thức bên trái trong chứng minh của @prop:pexp-metric-probability với $\varepsilon = 2^{-k}$, ta có $\mathbb{P}(|X_{n_{k+1}} - X_{n_k}| > 2^{-k}) < 2^{-k}$. Theo bổ đề của Borel và Cantelli, hầu chắc chắn $|X_{n_{k+1}} - X_{n_k}| \le 2^{-k}$ với mọi $k$ đủ lớn, nên $\sum_k |X_{n_{k+1}} - X_{n_k}| < \infty$ và $X_{n_k}$ hội tụ hầu chắc chắn tới một giới hạn $X$. Khi đó $d(X_{n_k}, X) \to 0$ theo định lý hội tụ bị chặn, và $d(X_m, X) \le d(X_m, X_{n_k}) + d(X_{n_k}, X)$ nhỏ khi $m$ lớn.
+2. Chọn $n_k$ sao cho $d(X_m, X_{n_k}) < 4^{-k}$ với $m \ge n_k$. Theo bất đẳng thức bên trái trong chứng minh của @prop:pexp-metric-probability với $\varepsilon = 2^{-k}$, ta có $\mathbb{P}(|X_{n_{k+1}} - X_{n_k}| > 2^{-k}) < 2^{-k}$. Theo bổ đề của Borel và Cantelli, hầu chắc chắn $|X_{n_{k+1}} - X_{n_k}| \le 2^{-k}$ với mọi $k$ đủ lớn, nên $\sum_k |X_{n_{k+1}} - X_{n_k}| < \infty$ và $X_{n_k}$ hội tụ hầu chắc chắn tới một giới hạn $X$. Khi đó $d(X_{n_k}, X) \to 0$ theo định lý hội tụ bị trội, và $d(X_m, X) \le d(X_m, X_{n_k}) + d(X_{n_k}, X)$ nhỏ khi $m$ lớn.
 3. Giả sử có $\rho$ như vậy. Dãy máy chữ $X_n$ dần tới $0$ theo xác suất, nên theo phần 2 của @prop:pexp-subsequence, mỗi dãy con có một dãy con của nó dần tới $0$ hầu chắc chắn, tức là theo $\rho$. Trong một không gian mêtric, điều này kéo theo $\rho(X_n, 0) \to 0$: nếu không, sẽ có một dãy con luôn cách $0$ một khoảng $\ge \eta > 0$, và không dãy con nào của nó có thể dần tới $0$. Vậy dãy máy chữ sẽ hội tụ hầu chắc chắn, nhưng điều đó không xảy ra.
 :::
 

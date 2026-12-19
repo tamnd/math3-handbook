@@ -44,13 +44,13 @@ Những chiếc xe của Kenji: hàm log hợp lý $\ell(\lambda) - \ell(1.2)$ (
 Cho $\psi = g(\theta)$ với một hàm $g$ đơn điệu ngặt. Hàm hợp lý của $\psi$ tại $g(\theta)$ bằng hàm hợp lý của $\theta$, và giá trị cực đại là như nhau. Vậy khoảng hợp lý cho $\psi$ là ảnh của khoảng cho $\theta$. Với những chiếc xe của Kenji, xác suất của một phút không có xe nào là $e^{-\lambda}$, và khoảng hợp lý 95 phần trăm của nó là $[e^{-2.013}, e^{-0.643}] = [0.134, 0.526]$. Khoảng Wald không có tính chất này: phương pháp delta áp dụng cho $e^{-\lambda}$ cho một khoảng không phải là ảnh của khoảng Wald cho $\lambda$. Ta có thể chọn tham số mà ở đó parabol khớp tốt nhất, nhưng khoảng hợp lý giúp ta khỏi phải chọn.
 
 ::: pitfall pit:cint-wald-boundary (Khoảng Wald có thể ra khỏi không gian tham số)
-Với 2 xe trong mười phút, $\hat\lambda = 0.2$ và khoảng Wald là $0.2 \pm 0.277$, chứa các tốc độ âm. Cắt nó tại 0 che giấu vấn đề nhưng không sửa được độ phủ. Khoảng hợp lý với cùng dữ liệu là $[0.033, 0.618]$, nằm trong $(0, \infty)$ theo cách dựng, vì $\ell(\lambda) \to -\infty$ khi $\lambda \to 0$.
+Với 2 xe trong mười phút, $\hat\lambda = 0.2$ và khoảng Wald là $0.2 \pm 0.277$, chứa các cường độ âm. Cắt nó tại 0 che giấu vấn đề nhưng không sửa được độ phủ. Khoảng hợp lý với cùng dữ liệu là $[0.033, 0.618]$, nằm trong $(0, \infty)$ theo cách dựng, vì $\ell(\lambda) \to -\infty$ khi $\lambda \to 0$.
 :::
 
 Với nhiều tham số, ta thay $\ell_n$ bằng hàm log hợp lý profile của tham số cần quan tâm. Với mười giá trị cân nặng của Sara ở Chương 4, khoảng profile cho $\sigma$ là $[0.85, 2.08]$. Khoảng chính xác của @prop:cint-variance-interval với cùng dữ liệu là $[0.904, 2.399]$. Khoảng profile quá ngắn và bị dịch sang trái: hàm hợp lý profile đặt giá trị ước lượng $\bar x$ vào chỗ của $\mu$ như thể đó là kỳ vọng thật, và vì vậy bỏ qua một bậc tự do. Với mười giá trị, sự khác biệt thấy rõ; với một trăm giá trị, nó nhỏ.
 
 ::: check chk:cint-likelihood
 1. Với 7 lần thành công trong 20 phép thử, hãy viết bất đẳng thức xác định khoảng hợp lý 95 phần trăm cho $p$.
-2. Chứng minh rằng khoảng hợp lý cho tốc độ của phân phối mũ từ $n$ giá trị có tổng $s$ là ảnh của khoảng cho trung bình $\frac1\lambda$ qua $x \mapsto \frac1x$.
+2. Chứng minh rằng khoảng hợp lý cho cường độ của phân phối mũ từ $n$ giá trị có tổng $s$ là ảnh của khoảng cho trung bình $\frac1\lambda$ qua $x \mapsto \frac1x$.
 3. Vì sao khoảng hợp lý cho một trung bình Poisson không bao giờ chứa 0 khi tổng số đếm dương?
 :::

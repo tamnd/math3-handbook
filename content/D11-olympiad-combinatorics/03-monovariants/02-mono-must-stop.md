@@ -16,6 +16,9 @@ Suppose that some sequence of moves $s = s_0, s_1, s_2, \dots$ never stops. The 
 For the bound, a natural number that falls drops by at least 1. After $m$ moves, $f(s_m) \le f(s) - m$, and $f(s_m) \ge 0$, so $m \le f(s)$.
 :::
 
+::: lean thm:mono-stops
+:::
+
 The theorem is the reason why a loop in a program ends, as in D1 Chapter 16. Some natural number, such as the length of the part of a list that is left to read, falls at each pass of the loop. @fig:mono-stop draws a monovariant as a staircase. It must go down at each step, and the floor 0 stops it.
 
 ::: figure fig:mono-stop {fig=d11-mono-stop}

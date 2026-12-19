@@ -12,7 +12,7 @@ N2 built forms and the exterior derivative $d$ on open sets of $\mathbb{R}^n$, a
 
 The Lie derivative of Chapter 7 measures how a flow changes a tensor field. On forms it has a short expression in $d$ and the interior product, Cartan's formula. With it we show that rotations keep the area of the sphere, and that a flow keeps the volume of $\mathbb{R}^n$ exactly when its field has divergence $0$.
 
-A form with $d\omega = 0$ need not be $d$ of another form. The angle form of the circle and the area form of the sphere are the first examples, and their failure to be exact detects holes. Chapters 9 and 10 make this precise. The last two sections show forms at work in physics. Maxwell's four equations of electromagnetism become $dF = 0$ and $d{\star}F = j$ for a $2$-form $F$ on space and time. Hamilton's equations of mechanics become $i_{X_H} \omega = dH$ for a symplectic form $\omega$, and the pendulum is the running example.
+A form with $d\omega = 0$ need not be $d$ of another form. The angle form of the circle and the area form of the sphere are the first examples, and their failure to be exact detects holes. Chapters 9 and 10 make this precise. The last two sections show forms at work in physics. Maxwell's four equations of electromagnetism become $dF = 0$ and $d{\star}F = j$, in suitable units, for a $2$-form $F$ on space and time. Hamilton's equations of mechanics become $i_{X_H} \omega = dH$ for a symplectic form $\omega$, and the pendulum is the running example.
 
 ## Goals
 

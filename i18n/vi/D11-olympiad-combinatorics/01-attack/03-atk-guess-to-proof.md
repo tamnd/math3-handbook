@@ -1,7 +1,7 @@
 ---
 title: "Từ dự đoán tới chứng minh"
 source: content/D11-olympiad-combinatorics/01-attack/03-atk-guess-to-proof.md
-source_hash: "da049a04"
+source_hash: "62c07d7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Ta quy nạp theo $m$. Với $m = 0$ ta có $n = 1$, $l = 0$ và $J(1) = 1$. Cho
 $$ J(n) = 2J(k) - 1 = 2\left(2 \cdot \tfrac{l}{2} + 1\right) - 1 = 2l + 1 . $$
 Nếu $l$ lẻ, thì $n = 2k + 1$ với $k = 2^{m-1} + (l - 1)/2$ và $0 \le (l - 1)/2 < 2^{m-1}$, và
 $$ J(n) = 2J(k) + 1 = 2\left(2 \cdot \tfrac{l - 1}{2} + 1\right) + 1 = 2l + 1 . $$
+:::
+
+::: lean prop:atk-josephus
 :::
 
 Chứng minh đi theo hình dạng của bài toán: một vòng quanh vòng tròn chia đôi nó. Phép quy nạp của ta chạy theo $m$, số chữ số nhị phân của $n$ trừ đi một, vì chia đôi $n$ bỏ đi một chữ số nhị phân. Các bài tập cho thấy $J(n)$ có một mô tả gọn gàng trong cơ số 2.

@@ -11,10 +11,19 @@ for (a, b, c), rts, _ in CASES:
     assert all(a * x * x + b * x + c == 0 for x in rts)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-vieta-signs-graphs", size=(FULL, 2.0), panels=3, share=True, aspect="auto", alt="Three panels with upward parabolas. In the first both crossings of the x-axis are to the right of 0; in the second both are to the left of 0; in the third the parabola meets the y-axis below 0 and crosses the x-axis once on each side of 0.")
 def signs(*panels):
     for p, ((a, b, c), rts, cap) in zip(panels, CASES):
-        p.axes(-5.5, 5.5, -5, 8, xticks=[-4, -2, 2, 4], yticks=[-4, 4], grid=True)
+        halo_axes(p, -5.5, 5.5, -5, 8, xticks=[-4, -2, 2, 4], yticks=[-4, 4], grid=True)
         p.function(lambda x, a=a, b=b, c=c: a * x * x + b * x + c, -5.5, 5.5, color="ink", ymax=8.5)
         for x in rts:
             p.point((x, 0), color="accent")

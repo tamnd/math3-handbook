@@ -16,7 +16,7 @@ Khi Kolmogorov đặt xác suất trên nền độ đo năm 1933 [@kolmogorov19
 
 ## Đi tiếp từ đây
 
-Chương 6 biến @thm:lint-simple-increasing thành định lý hội tụ đơn điệu, và chứng minh bổ đề Fatou và định lý hội tụ bị chặn. Chương đó cũng chỉ ra rằng $A \mapsto \int_A f \, d\mu$ là một độ đo. Chương 7 chứng minh công thức bánh nhiều tầng, công thức tính $\int |f| \, d\mu$ từ hàm phân phối. Chương 8 biến các hàm khả tích thành không gian định chuẩn $L^1$, trong đó các hàm bằng nhau hầu khắp nơi là một phần tử, như @prop:lint-zero-ae gợi ý. Tích phân Riemann của N1 Chương 10 và tích phân suy rộng của N1 Chương 12 là các trường hợp riêng theo @thm:lint-riemann và @thm:lint-improper, và N3 Chương 13 đi tới cùng tích phân đó từ các hàm bậc thang.
+Chương 6 biến @thm:lint-simple-increasing thành định lý hội tụ đơn điệu, và chứng minh bổ đề Fatou và định lý hội tụ bị trội. Chương đó cũng chỉ ra rằng $A \mapsto \int_A f \, d\mu$ là một độ đo. Chương 7 chứng minh công thức bánh nhiều tầng, công thức tính $\int |f| \, d\mu$ từ hàm phân phối. Chương 8 biến các hàm khả tích thành không gian định chuẩn $L^1$, trong đó các hàm bằng nhau hầu khắp nơi là một phần tử, như @prop:lint-zero-ae gợi ý. Tích phân Riemann của N1 Chương 10 và tích phân suy rộng của N1 Chương 12 là các trường hợp riêng theo @thm:lint-riemann và @thm:lint-improper, và N3 Chương 13 đi tới cùng tích phân đó từ các hàm bậc thang.
 
 ## Sách khác
 

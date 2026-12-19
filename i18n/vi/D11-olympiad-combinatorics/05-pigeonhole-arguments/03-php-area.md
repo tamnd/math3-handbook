@@ -1,7 +1,7 @@
 ---
 title: "Hình học và diện tích"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/03-php-area.md
-source_hash: "2b8e4201"
+source_hash: "d757aba6"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Cho $R$ là một miền lồi bị chặn của mặt phẳng, đối xứng qu
 
 ::: proof
 Cho $\frac12 R$ là miền gồm mọi điểm $\frac12 p$ với $p$ trong $R$. Diện tích của nó bằng một phần tư diện tích của $R$, nên nó lớn hơn 1. Theo @thm:php-blichfeldt, $\frac12 R$ chứa hai điểm khác nhau $\frac12 p$ và $\frac12 q$ mà hiệu của chúng là một điểm lưới $w$. Ở đây $p$ và $q$ nằm trong $R$, và $-q$ cũng vậy, do tính đối xứng. Trung điểm của $p$ và $-q$ là $\frac12 p - \frac12 q = w$, và nó nằm trong $R$ do tính lồi. Vì $\frac12 p \ne \frac12 q$, điểm lưới $w$ không phải gốc tọa độ.
+:::
+
+::: lean thm:php-minkowski
 :::
 
 Hình vuông mở gồm mọi điểm $(x, y)$ với $\lvert x \rvert < 1$ và $\lvert y \rvert < 1$ có diện tích 4, và điểm lưới duy nhất của nó là gốc tọa độ. Vậy cận 4 là tốt nhất có thể. Chứng minh kết hợp ba thứ: bổ đề Blichfeldt cho sự tồn tại của hai điểm, tính đối xứng để biến $q$ thành $-q$, và tính lồi để lấy một trung điểm. Mỗi thứ đều cần thiết, như @chk:php-area yêu cầu.

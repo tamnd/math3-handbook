@@ -23,7 +23,7 @@ Một đồng xu được tung năm lần, và $X$ là số lần ra mặt ngử
 :::
 
 ::: exercise exr:hyt-exponential-np {level=2}
-Cho $X_1, \ldots, X_5$ là các thời gian chờ mũ độc lập với tốc độ $\lambda$.
+Cho $X_1, \ldots, X_5$ là các thời gian chờ mũ độc lập với cường độ $\lambda$.
 
 1. Dùng @thm:hyt-neyman-pearson để tìm kiểm định tốt nhất có kích thước 0.05 của $\lambda = 1$ với $\lambda = 2$. Dùng sự kiện $2 \lambda \sum_i X_i$ có phân phối $\chi^2(10)$, và $\chi^2_{10, 0.95} = 3.940$.
 2. Tính lực của nó.

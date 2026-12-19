@@ -34,7 +34,7 @@ def oscillation(a, b):
     a.point((1, 0.4), hollow=True, r=1.5, color="series1")
     a.point((1, 1.4), hollow=True, r=1.5, color="series1")
     a.point((1, 0.9), r=1.5, color="series1")
-    a.label((1 + D, HI), r"J_\delta", pos="above right", size="footnotesize", color="series2")
+    a.label((1 - D, HI), r"J_\delta", pos="above left", size="footnotesize", color="series2")
     b.axes(0, 1.05, -1.2, 1.2, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1])
     ts = [1 + 0.02 * i for i in range(int(79 / 0.02) + 1)]
     b.polyline([(1 / t, math.sin(t)) for t in ts], color="series1", width=0.6)

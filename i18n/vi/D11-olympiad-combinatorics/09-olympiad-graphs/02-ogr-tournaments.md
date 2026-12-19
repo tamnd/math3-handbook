@@ -1,7 +1,7 @@
 ---
 title: "Giải đấu và vua"
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/02-ogr-tournaments.md
-source_hash: "b2e4d032"
+source_hash: "5cc9e595"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Mọi giải đấu đều có một đường đi qua mọi người chơi củ
 Ta quy nạp theo số người chơi $n$. Một giải đấu có một người chơi là một đường đi. Cho $n \ge 2$, và lấy một người chơi $v$. Theo giả thiết quy nạp, $n - 1$ người chơi còn lại nằm trên một đường đi $p_1 \to p_2 \to \dots \to p_{n-1}$. Ta chèn $v$ vào đường đi này.
 
 Nếu $v \to p_1$, thì $v, p_1, \dots, p_{n-1}$ là một đường đi. Nếu $p_{n-1} \to v$, thì $p_1, \dots, p_{n-1}, v$ là một đường đi. Trong trường hợp còn lại, $p_1 \to v$ và $v \to p_{n-1}$. Gọi $i$ là chỉ số lớn nhất với $p_i \to v$. Khi đó $i < n - 1$, và $v$ thắng $p_{i+1}$ theo cách chọn $i$. Vậy $p_1, \dots, p_i, v, p_{i+1}, \dots, p_{n-1}$ là một đường đi qua cả $n$ người chơi.
+:::
+
+::: lean thm:ogr-redei
 :::
 
 Chứng minh chỉ dùng một chỗ mà các mũi tên đổi chiều: một người chơi $p_i$ thắng $v$, theo sau là một người chơi $p_{i+1}$ thua $v$. Bất kỳ chỗ nào như vậy cũng được, và @fig:ogr-insert tìm một chỗ bằng cách chia đôi.

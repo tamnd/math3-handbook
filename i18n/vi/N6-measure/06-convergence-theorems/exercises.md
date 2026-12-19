@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:mct-hypotheses {level=1}
-Với mỗi dãy, tìm giới hạn $f$, tìm $\lim_n \int f_n$, và nói định lý nào trong hai định lý hội tụ đơn điệu và hội tụ bị chặn áp dụng được.
+Với mỗi dãy, tìm giới hạn $f$, tìm $\lim_n \int f_n$, và nói định lý nào trong hai định lý hội tụ đơn điệu và hội tụ bị trội áp dụng được.
 
 1. $f_n = \mathbf{1}_{[0, n]}$ trên $[0, \infty)$.
 2. $f_n(x) = x^n$ trên $[0, 1]$.

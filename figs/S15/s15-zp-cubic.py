@@ -15,9 +15,22 @@ assert all(abs(f(x / 7) - (x / 7) * (x / 7 - 2) * (x / 7 + 2)) < 1e-12 for x in 
 assert f(-2) == f(0) == f(2) == 0
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-zp-cubic", size=(HALF, 2.5), aspect="auto", alt="A curve that rises, falls and rises again. It crosses the x-axis three times, at -2, 0 and 2, marked with dots.")
 def cubic(c):
-    c.axes(-3, 3, -6, 6, xticks=[-2, -1, 1, 2], yticks=[-4, -2, 2, 4], grid=True)
+    # The curve runs through the ticks at -2 and 2, so these labels sit below right of their ticks, off the curve.
+    halo_axes(c, -3, 3, -6, 6, xticks=[-2, -1, 1, 2], yticks=[-4, -2, 2, 4], grid=True,
+              xticklabels=["", "-1", "1", ""])
+    for x in (-2, 2):
+        c.label((x, 0), str(x), pos="below right", size="footnotesize", gap=2.6)
     c.function(f, -2.6, 2.6, ymax=6, color="ink")
     for x, pos in ((-2, "above left"), (0, "below left"), (2, "below right")):
         c.point((x, 0), color="accent")

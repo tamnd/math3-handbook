@@ -99,9 +99,9 @@ Trong bài luận đoạt giải năm 1822 [@gauss1825], Gauss tìm các ánh x�
 ::: exercise exr:ffm-mesh-area {level=2 compute=true}
 Dùng `Area` và `Grid(...).Area()` của gói `examples/G3/surface` trên mặt cầu đơn vị với $2n \times n$ ô, với $n = 25, 50, 100, 200$.
 
-1. Chứng minh rằng sai số của quy tắc trung điểm gần bằng $\pi^3/(6n^2)$ và sai số của lưới gần bằng $-5$ lần sai số đó.
+1. Chứng minh rằng sai số của công thức trung điểm gần bằng $\pi^3/(6n^2)$ và sai số của lưới gần bằng $-5$ lần sai số đó.
 2. Tính $(5A_{\text{mid}} + A_{\text{mesh}})/6$ và sai số của nó. Sai số này giảm nhanh đến mức nào?
-3. Vì sao quy tắc trung điểm là chính xác, sai khác chỉ do làm tròn, với mặt xuyến trên một lưới thô?
+3. Vì sao công thức trung điểm là chính xác, sai khác chỉ do làm tròn, với mặt xuyến trên một lưới thô?
 :::
 
 ::: exercise exr:ffm-lean {level=2 lean=true}

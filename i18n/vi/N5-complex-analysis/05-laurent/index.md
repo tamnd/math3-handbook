@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - quyết định một điểm bất thường cô lập là bỏ được, là cực điểm hay là cốt yếu, và tìm cấp của một cực điểm;
 - dùng các định lý của Riemann và của Casorati và Weierstrass để tìm hành vi của một hàm gần một điểm bất thường;
 - tìm điểm bất thường của một hàm tại $\infty$, và viết một hàm hữu tỉ dưới dạng một đa thức cộng các phần chính của nó;
-- tính các hệ số Laurent từ các giá trị trên một đường tròn bằng quy tắc hình thang.
+- tính các hệ số Laurent từ các giá trị trên một đường tròn bằng công thức hình thang.
 
 ## Kiến thức cần có
 

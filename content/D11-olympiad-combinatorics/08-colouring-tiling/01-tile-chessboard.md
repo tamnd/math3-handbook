@@ -22,6 +22,9 @@ If a board can be tiled by dominoes, then it has as many dark cells as light cel
 Each domino covers two cells with a common side, one dark and one light. A tiling by $t$ dominoes covers $t$ dark cells and $t$ light cells, and these are all the cells of the board.
 :::
 
+::: lean prop:tile-balance
+:::
+
 ::: example ex:tile-mutilated (The mutilated chessboard)
 Remove the cells $(0, 0)$ and $(7, 7)$ from the $8 \times 8$ board, as in @fig:tile-opening. Both have an even sum of coordinates, so both are dark. The board had 32 cells of each colour, so 30 dark and 32 light cells remain. By @prop:tile-balance no domino tiling exists.
 :::

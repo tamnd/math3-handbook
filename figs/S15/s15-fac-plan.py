@@ -5,14 +5,14 @@ four terms with their methods; each new factor goes back to the count; check by 
 """
 from mhb.figlib import FULL, figure, style
 
-# key: (x, y, width, height, first line, second line or None)
+# key: (x, y, width, height, first line, second line or None). The widths leave room for the longer vi labels.
 BOXES = {
     "common": (0.0, 3.0, 1.7, 0.42, "1. common factor", None),
     "count": (0.0, 2.0, 1.8, 0.42, "2. count the terms", None),
     "two": (-2.3, 0.6, 1.9, 0.7, "two terms", "squares, cubes"),
-    "three": (0.0, 0.6, 1.9, 0.7, "three terms", "square, pair, split"),
+    "three": (0.0, 0.6, 2.0, 0.7, "three terms", "square, pair, split"),
     "four": (2.3, 0.6, 1.9, 0.7, "four terms", "grouping"),
-    "check": (0.0, -0.9, 2.0, 0.42, "4. check by expansion", None),
+    "check": (0.0, -0.9, 2.4, 0.42, "4. check by expansion", None),
 }
 assert len(BOXES) == 6
 
@@ -51,4 +51,4 @@ def plan(c):
         c.path([(x, y - bh / 2), (cx + 0.25 * (x / 2.3) * cw, cy + ch / 2)], arrow="->")
     c.path([(-2.3 - 0.95, 0.6), (-3.7, 0.6), (-3.7, 2.0), (-0.9, 2.0)], arrow="->", color="muted", dash="dashed")
     c.text((-2.3, 2.0), "3. each new factor", pos="above", size="scriptsize", color="muted")
-    c.text((0.0, -0.2), "nothing splits", pos="right", size="scriptsize", color="muted")
+    c.text((0.0, 0.0), "nothing splits", pos="right", size="scriptsize", color="muted")

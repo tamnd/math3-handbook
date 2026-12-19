@@ -1,5 +1,5 @@
 ---
-title: "Các định lý hội tụ đơn điệu và hội tụ bị chặn"
+title: "Các định lý hội tụ đơn điệu và hội tụ bị trội"
 source: content/N6-measure/06-convergence-theorems/index.md
 source_hash: "9046ab56"
 translator: agent
@@ -19,7 +19,7 @@ Các định lý của chương này nói khi nào điều đó không thể x�
 Sau chương này bạn có thể:
 
 - nói mỗi định lý loại trừ cách nào trong ba cách làm mất khối lượng, và tìm hàm bao nhỏ nhất của một dãy;
-- chứng minh định lý hội tụ đơn điệu, bổ đề Fatou và định lý hội tụ bị chặn, và dùng chúng với các điều kiện đúng hầu khắp nơi;
+- chứng minh định lý hội tụ đơn điệu, bổ đề Fatou và định lý hội tụ bị trội, và dùng chúng với các điều kiện đúng hầu khắp nơi;
 - tích phân một chuỗi hàm từng số hạng, và dựng một độ đo từ một mật độ;
 - lấy đạo hàm một tích phân theo một tham số, với một hàm trội cho đạo hàm;
 - kiểm tra tính khả tích đều của một họ hàm, và dùng định lý hội tụ Vitali;

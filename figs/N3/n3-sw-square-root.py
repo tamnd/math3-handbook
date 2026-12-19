@@ -46,6 +46,6 @@ def square_root(a):
             a.label((xpk, ERR[n]), f"n = {n}" if n == 1 else str(n), pos="above", size="footnotesize",
                     color=col, math=False)
         else:
-            top = (0.03 if n == 16 else 0.11, 0.165)
+            top = (0.03 if n == 16 else 0.11, 0.13)
             a.segment(top, (xpk, ERR[n]), color=col, width=0.4)
             a.label(top, str(n), pos="above", size="footnotesize", color=col, math=False)

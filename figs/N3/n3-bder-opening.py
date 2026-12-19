@@ -55,5 +55,6 @@ def opening(a, b):
         b.path([f(p) for p in g], color="muted", width=0.35)
     b.path([f(p) for p in BORDER], color="accent", width=1.0, closed=True)
     b.path([lin(p) for p in BORDER], color="ink", width=0.6, dash="dashed", closed=True)
-    b.point(f(A), r"f(a)", pos="below right")
+    b.point(f(A))
+    b.label(f(A), r"f(a)", pos="below right", halo=True)
     b.caption = r"its image and $f(a) + Df(a)h$"

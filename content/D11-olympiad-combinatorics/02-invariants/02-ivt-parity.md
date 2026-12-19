@@ -42,6 +42,9 @@ In a row of $n \ge 3$ lamps, numbered 1 to $n$, let a move switch three neighbou
 The first claim was shown above. At the start all three counts are 0. With exactly one lamp on, one count is 1 and the others are 0, and then $c_0 + c_1$ or $c_1 + c_2$ is odd, whichever pair contains the class of the lit lamp. By @prop:ivt-unreachable that state cannot be reached.
 :::
 
+::: lean prop:ivt-lamps
+:::
+
 The invariant is a pair of parities, not one number. This is common: when one parity fails, a few parities of parts of the state may work together. Section 6 shows that this pair tells the whole story: every state of the row with both sums even can be reached.
 
 ::: check chk:ivt-parity

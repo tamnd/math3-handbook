@@ -26,7 +26,7 @@ Tỉ số này cho biết $\theta'$ giải thích dữ liệu tốt hơn $\theta
 
 Mọi họ mũ một tham số của Chương 3 đều có tính chất này. Cho $f_\theta(x) = h(x) \exp\bigl(\eta(\theta) T(x) - A(\theta)\bigr)$ với $\eta$ tăng (@def:pest-exponential-family). Khi đó
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = \exp\Bigl(\bigl(\eta(\theta') - \eta(\theta)\bigr) T(x) - A(\theta') + A(\theta)\Bigr) , $$
-tăng theo $T(x)$, vì $\eta(\theta') > \eta(\theta)$. Với $n$ lần rút độc lập, thống kê là $\sum_i T(x_i)$, thống kê đủ của họ. Vậy tham số $p$ của phân phối nhị thức, $\lambda$ của phân phối Poisson và trung bình của phân phối chuẩn đều có tỉ số hợp lý đơn điệu theo tổng của dữ liệu (@fig:hyt-mlr). Với tốc độ của phân phối mũ, $\eta(\lambda) = -\lambda$ giảm, và thống kê là $-\sum_i x_i$.
+tăng theo $T(x)$, vì $\eta(\theta') > \eta(\theta)$. Với $n$ lần rút độc lập, thống kê là $\sum_i T(x_i)$, thống kê đủ của họ. Vậy tham số $p$ của phân phối nhị thức, $\lambda$ của phân phối Poisson và trung bình của phân phối chuẩn đều có tỉ số hợp lý đơn điệu theo tổng của dữ liệu (@fig:hyt-mlr). Với cường độ của phân phối mũ, $\eta(\lambda) = -\lambda$ giảm, và thống kê là $-\sum_i x_i$.
 
 ::: figure fig:hyt-mlr {fig=p2-hyt-mlr width=1}
 Các tỉ số hợp lý $\frac{f_\theta(x)}{f_{1/2}(x)}$ của phân phối nhị thức với $n = 10$, trên thang lôgarit, với $\theta = 0.6$, 0.7 và 0.8. Mỗi tỉ số tăng theo $x$; một $\theta$ lớn hơn cho một đường dốc hơn, đạt tới 110 tại $x = 10$ với $\theta = 0.8$.
@@ -55,7 +55,7 @@ Samuel Karlin và Herman Rubin nghiên cứu các họ có tỉ số hợp lý �
 Trong một họ mũ, định lý cho kiểm định UMP của một giả thuyết một phía: bác bỏ khi thống kê đủ lớn. Với trung bình của phân phối chuẩn khi $\sigma$ đã biết, đó là kiểm định z của @prop:hyt-power-normal, giờ đây được biết là tốt nhất.
 
 ::: example ex:hyt-kenji-ump (Những chiếc xe của Kenji)
-Kenji đếm được 12 xe trong mười khoảng một phút (@ex:cint-poisson-likelihood). Thành phố nói rằng tốc độ nhiều nhất là 0.8 xe mỗi phút; Kenji nghĩ nó cao hơn. Trong mô hình Poisson, tổng $T$ có phân phối $\text{Poisson}(10\lambda)$, và họ này có tỉ số hợp lý đơn điệu theo $T$. Vậy kiểm định UMP của $H_0 : \lambda \le 0.8$ bác bỏ khi $T$ lớn, và giá trị p là
+Kenji đếm được 12 xe trong mười khoảng một phút (@ex:cint-poisson-likelihood). Thành phố nói rằng cường độ nhiều nhất là 0.8 xe mỗi phút; Kenji nghĩ nó cao hơn. Trong mô hình Poisson, tổng $T$ có phân phối $\text{Poisson}(10\lambda)$, và họ này có tỉ số hợp lý đơn điệu theo $T$. Vậy kiểm định UMP của $H_0 : \lambda \le 0.8$ bác bỏ khi $T$ lớn, và giá trị p là
 $$ P_{0.8}(T \ge 12) = \sum_{t \ge 12} e^{-8} \frac{8^t}{t!} = 0.112 . $$
 Dữ liệu không bác bỏ khẳng định của thành phố ở mức 5 phần trăm. Kiểm định không ngẫu nhiên hóa ở mức 0.05 bác bỏ khi $T \ge 14$, với kích thước $P_{0.8}(T \ge 14) = 0.034$, vì $P_{0.8}(T \ge 13) = 0.064$ quá lớn. Lực của nó tại $\lambda = 1.2$ chỉ là $P_{1.2}(T \ge 14) = 0.318$: mười phút đếm xe không thể giải quyết câu hỏi này.
 :::
@@ -87,7 +87,7 @@ Lực của ba kiểm định z có kích thước 0.05 của $\mu = 0$, theo $\
 Kiểm định hai phía là không chệch: lực của nó ít nhất bằng $\alpha$ tại mọi giả thuyết đối. P7 chứng minh rằng nó là tốt nhất trong các kiểm định không chệch.
 
 ::: check chk:hyt-ump
-1. Chứng minh rằng họ các phân phối mũ với tốc độ $\lambda$ có tỉ số hợp lý đơn điệu theo $T = -\sum_i x_i$. Kiểm định UMP của $H_0 : \lambda \le 1$ đối với $H_1 : \lambda > 1$ là gì?
+1. Chứng minh rằng họ các phân phối mũ với cường độ $\lambda$ có tỉ số hợp lý đơn điệu theo $T = -\sum_i x_i$. Kiểm định UMP của $H_0 : \lambda \le 1$ đối với $H_1 : \lambda > 1$ là gì?
 2. Họ các phân phối Cauchy với vị trí $\theta$, $f_\theta(x) = \frac{1}{\pi(1 + (x - \theta)^2)}$, có tỉ số hợp lý đơn điệu theo $x$ không? Tính tỉ số với $\theta = 0$ và $\theta' = 1$ tại $x = 1$ và khi $x \to \infty$.
 3. Trong @ex:hyt-kenji-ump, giá trị p là bao nhiêu nếu Kenji đếm được 15 xe?
 :::

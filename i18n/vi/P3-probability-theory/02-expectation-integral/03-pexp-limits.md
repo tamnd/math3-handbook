@@ -26,7 +26,7 @@ N6 chứng minh ba định lý cho phép đổi chỗ giới hạn và tích ph�
 
 - Hội tụ đơn điệu (@thm:mct-monotone). Nếu $0 \le X_1 \le X_2 \le \cdots$ và $X_n \to X$ hầu chắc chắn thì $\mathbb{E}[X_n] \to \mathbb{E}[X]$ trong $[0, \infty]$.
 - Bổ đề Fatou (@thm:mct-fatou). Nếu $X_n \ge 0$ thì $\mathbb{E}[\liminf_n X_n] \le \liminf_n \mathbb{E}[X_n]$.
-- Hội tụ bị chặn (@thm:mct-dominated). Nếu $X_n \to X$ hầu chắc chắn và $|X_n| \le Y$ với mỗi $n$, trong đó $\mathbb{E}[Y] < \infty$, thì $\mathbb{E}|X_n - X| \to 0$, và do đó $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
+- Hội tụ bị trội (@thm:mct-dominated). Nếu $X_n \to X$ hầu chắc chắn và $|X_n| \le Y$ với mỗi $n$, trong đó $\mathbb{E}[Y] < \infty$, thì $\mathbb{E}|X_n - X| \to 0$, và do đó $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
 
 Bổ đề Fatou giải thích điều thứ ba của @ex:pexp-spike-paths. Với $X_n \ge 0$ và $X_n \to X$ hầu chắc chắn, kỳ vọng của giới hạn không vượt quá giới hạn dưới của các kỳ vọng. Khối lượng có thể thoát đi trong giới hạn, nhưng không thể tự xuất hiện. Các gai không có biến chặn $Y$ nào với kỳ vọng hữu hạn: ứng viên nhỏ nhất là $\sup_n X_n$, và nó xấp xỉ $1/U$, với $\mathbb{E}[1/U] = \infty$.
 
@@ -48,7 +48,7 @@ trong đó bước cuối là công thức đuôi cho một biến nhận giá t
 
 ## Bao nhiêu khối lượng thoát đi
 
-Các gai mất toàn bộ kỳ vọng của chúng trong giới hạn. Mệnh đề tiếp theo đo lượng mất mát này cho mỗi dãy. Nó tách $X_n$ tại một mức $K$ thành một phần bị chặn, do hội tụ bị chặn kiểm soát, và phần nằm trên $K$.
+Các gai mất toàn bộ kỳ vọng của chúng trong giới hạn. Mệnh đề tiếp theo đo lượng mất mát này cho mỗi dãy. Nó tách $X_n$ tại một mức $K$ thành một phần bị chặn, do hội tụ bị trội kiểm soát, và phần nằm trên $K$.
 
 ::: proposition prop:pexp-escape (Khối lượng thoát đi)
 Cho $X_n \ge 0$ và $X_n \to X$ hầu chắc chắn, với $\mathbb{E}[X] < \infty$. Khi đó

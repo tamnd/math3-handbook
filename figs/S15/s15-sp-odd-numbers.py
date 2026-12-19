@@ -2,7 +2,7 @@
 
 A square of 5 by 5 dots. Layer k (k = 0..4) is the set of dots (i, j) with max(i, j) = k; it is an L shape with
 2k + 1 dots, drawn as an L-shaped band, the bands in two shades by turns. The count of each layer is written at
-its corner.
+the left end of its top row (the outer corner touches the next band, so a label there would sit on it).
 """
 from mhb.figlib import HALF, figure, style
 
@@ -17,7 +17,7 @@ def odd(c):
     for k in range(N):
         band = [(-G, k - G), (k - G, k - G), (k - G, -G), (k + G, -G), (k + G, k + G), (-G, k + G)]
         c.region(band, color="accent", k=0.72 if k % 2 == 0 else 0.92, edge="accent")
-        c.label((k + G, k + G), str(2 * k + 1), pos="above right", size="footnotesize", color="accent")
+        c.label((-G, k), str(2 * k + 1), pos="left", size="footnotesize", color="accent")
     for L in layers:
         for p in L:
             c.point(p, r=2.2)

@@ -27,13 +27,18 @@ ALT = ("The unit circle in the plane. A shaded box around the point (0.6, 0.8) c
 
 @figure("n3-bder-implicit", size=(FULL * 0.5, 2.3), alt=ALT)
 def implicit(c):
-    c.view(-1.35, 1.8, -1.3, 1.35)
+    c.view(-1.35, 1.8, -1.3, 1.5)
     c.region([(BOX[0], BOX[2]), (BOX[1], BOX[2]), (BOX[1], BOX[3]), (BOX[0], BOX[3])], color="accent")
-    c.axes(-1.2, 1.5, -1.2, 1.2, xlabel="x", ylabel="y", xticks=[-1], yticks=[-1, 1], over=0.1)
+    c.axes(-1.2, 1.5, -1.2, 1.38, xlabel="x", ylabel="y", xticks=[-1], yticks=[-1, 1], over=0.1,
+           xticklabels=[""], yticklabels=["", ""])
+    # The circle runs through the ticks, so their labels sit outside it.
+    c.label((-1, 0), "-1", pos="below left", size="footnotesize")
+    c.label((0, -1), "-1", pos="below left", size="footnotesize")
+    c.label((0, 1), "1", pos="above left", size="footnotesize")
     c.curve([(math.cos(t), math.sin(t)) for t in T], color="ink", width=0.8)
     c.curve(G, color="accent", width=1.4)
     c.segment((0.6 - 0.35, 0.8 + 0.75 * 0.35), (0.6 + 0.35, 0.8 - 0.75 * 0.35), color="muted", width=0.5)
     c.point((0.6, 0.8), r"(0.6, 0.8)", pos="above right", size="scriptsize")
     c.polygon([(0.75, -0.3), (1.25, -0.3), (1.25, 0.3), (0.75, 0.3)], color="muted", width=0.5, dash="dashed")
     c.point((1, 0))
-    c.label((1, -0.3), r"(1, 0)", pos="below", size="scriptsize")
+    c.label((1.25, -0.3), r"(1, 0)", pos="below", size="scriptsize")

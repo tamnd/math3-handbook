@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Maxwell
 source: content/G4-manifolds/08-forms-on-manifolds/07-dfm-maxwell.md
-source_hash: "505f26ca"
+source_hash: "c2897134"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Theo @eq:dfm-maxwell-df với $E$ và $B$ được thay thế như vậy, $d{\st
 $$ \operatorname{div} E = \rho , \qquad \operatorname{curl} B - \partial_t E = J . $$
 Đây là định luật Gauss và định luật Ampère với hiệu chỉnh của Maxwell. Vì $d^2 = 0$, phương trình $d{\star}F = j$ buộc $dj = 0$. Một phép tính ngắn cho
 $$ dj = -(\partial_t \rho + \operatorname{div} J) \, dx \wedge dy \wedge dz \wedge dt , $$ {#eq:dfm-charge}
-nên $dj = 0$ là định luật bảo toàn điện tích, $\partial_t \rho + \operatorname{div} J = 0$. Số hạng $\partial_t E$, dòng điện dịch của Maxwell, làm cho các phương trình tương thích với định luật này. Ông đưa nó vào năm 1861, từ một mô hình cơ học của môi trường.
+nên $dj = 0$ là định luật bảo toàn điện tích, $\partial_t \rho + \operatorname{div} J = 0$. Số hạng $\partial_t E$, dòng điện dịch của Maxwell, làm cho các phương trình tương thích với định luật này. Ông đưa nó vào trong các năm 1861 và 1862, ở Phần III của bài “On Physical Lines of Force”, từ một mô hình cơ học của môi trường.
 
 Một điện tích điểm tĩnh $q$ tại gốc tọa độ có trường $E = q \, p / (4\pi r^3)$ và $B = 0$. Tại một thời điểm cố định, phần không gian của ${\star}F$ là dạng thông lượng của $E$, tức là $q \sigma / 4\pi$ với $\sigma$ là dạng đóng của @prop:dfm-area-form-closed. Tích phân của nó trên mỗi mặt cầu tâm gốc tọa độ bằng $q$, do diện tích $4\pi$ của $S^2$.
 

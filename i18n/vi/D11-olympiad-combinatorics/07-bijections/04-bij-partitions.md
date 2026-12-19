@@ -1,7 +1,7 @@
 ---
 title: "Phân hoạch"
 source: content/D11-olympiad-combinatorics/07-bijections/04-bij-partitions.md
-source_hash: "bcaa7e9a"
+source_hash: "284b57bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $\lambda$ là một phân hoạch của $n$ không có phần nào chia hế
 Một phần $q$ của $g(\lambda)$ có dạng $p k^j$ với $k \nmid p$, và dạng này là duy nhất. Vậy mọi phần $q$ đến từ cùng một độ lớn phần $p$ và cùng một số mũ $j$, và $q$ xuất hiện đúng $d_j < k$ lần. Vậy $g(\lambda)$ là một phân hoạch loại thứ hai.
 
 Với ánh xạ ngược, cho $\mu$ là một phân hoạch của $n$ trong đó mỗi phần xuất hiện ít hơn $k$ lần. Viết mỗi phần $q$ thành $p k^j$ với $k \nmid p$, và thay $d$ bản sao của $q$ bằng $d k^j$ bản sao của $p$. Kết quả không có phần nào chia hết cho $k$. Phần $p$ bây giờ xuất hiện $\sum_j d_j k^j$ lần, trong đó $d_j < k$ là số lần $p k^j$ xuất hiện trong $\mu$. Theo tính duy nhất của dạng cơ số $k$, các chữ số của số này là các $d_j$, nên $g$ của kết quả là $\mu$. Tương tự, ảnh ngược của $g(\lambda)$ là $\lambda$.
+:::
+
+::: lean thm:bij-glaisher
 :::
 
 Với $k = 2$, định lý ghép các phần lẻ với các phần phân biệt, như trong D1. @fig:bij-glaisher cho thấy ánh xạ trên một phân hoạch của 20.

@@ -117,7 +117,7 @@ Chia cho $\rho$ và lấy tích phân theo $\rho \in (\delta, \sqrt\delta)$. V�
 :::
 
 ::: solution exr:rmt-square-compute
-1. Quy tắc Simpson, với phép đổi biến $t = 1 - s^2$ cho tích phân thứ nhất để khử điểm kỳ dị tại $1$, cho $K = 1.311029$ và $\int_0^1 (1 + t^4)^{-1/2} \, dt = 0.927037 = K/\sqrt{2}$. Ánh xạ $G$ của @eq:rmt-square nhận giá trị thực trên $(-1, 1)$, và nó đưa $1$ tới trung điểm $\frac12$ của cạnh phải của $Q$. Vậy $A \int_0^1 (1 + t^4)^{-1/2} \, dt = \frac12$, và tích phân bằng $\frac{1}{2A} = \frac{K}{\sqrt{2}}$.
+1. Công thức Simpson, với phép đổi biến $t = 1 - s^2$ cho tích phân thứ nhất để khử điểm kỳ dị tại $1$, cho $K = 1.311029$ và $\int_0^1 (1 + t^4)^{-1/2} \, dt = 0.927037 = K/\sqrt{2}$. Ánh xạ $G$ của @eq:rmt-square nhận giá trị thực trên $(-1, 1)$, và nó đưa $1$ tới trung điểm $\frac12$ của cạnh phải của $Q$. Vậy $A \int_0^1 (1 + t^4)^{-1/2} \, dt = \frac12$, và tích phân bằng $\frac{1}{2A} = \frac{K}{\sqrt{2}}$.
 2. Kiểm thử `TestSquare` trong `riemannmap_test.go` làm việc này: nó gọi `New` với một đường cong chạy một vòng quanh biên của $Q$ và $400$ điểm mẫu, rồi gọi `Step` nhiều lần, rồi `Bounds`. Sau $200$ bước khoảng kẹp là $[1.8094, 1.8666]$, và sau $400$ bước nó là $[1.8312, 1.8602]$. Cả hai đều chứa $\sqrt{2} K = 1.854075$.
 3. Từ bảng, $n (1 - r_n)$ bằng $5.4$, $5.8$, $6.1$ và $6.2$ với $n = 50, 100, 200, 400$, nên $C \approx 6.2$. Độ rộng của khoảng kẹp là $|F_n'(a)| (\frac{1}{r_n} - 1) \approx 1.85 \cdot \frac{6.2}{n}$. Nó nhỏ hơn $10^{-3}$ khi $n \approx 11\,500$ bước. Khi đó các điểm mẫu cũng phải dày hơn, vì sai số lấy mẫu phải nhỏ hơn $10^{-3}$.
 :::

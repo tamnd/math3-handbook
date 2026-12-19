@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.86pt" height="154.24pt" viewBox="0 0 224.86 154.24">
 <!-- figure n3-baire-class-one from figs/N3/n3-baire-class-one.py, function class_one; fig:baire-class-one -->
-<metadata id="m3-figure">{"name": "n3-baire-class-one", "source": "figs/N3/n3-baire-class-one.py", "function": "class_one", "labels": ["fig:baire-class-one"], "sha256": "d54516df06e0b62511ed7bb3734901f5115f50da1e2ad74301057699030afb59", "alt": "Axes with x from -1 to 1 and y from -1 to 1. Four S-shaped curves through the origin, each steeper than the last. A thick step graph at height -1 for negative x and at height 1 for positive x, with open dots at the ends of the two steps and a filled dot at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n3-baire-class-one", "source": "figs/N3/n3-baire-class-one.py", "function": "class_one", "labels": ["fig:baire-class-one"], "sha256": "3796e50a429f3a999a910fe75090a1c0164ba1db8fdd0ed3f5f8e0ab34820ce7", "alt": "Axes with x from -1 to 1 and y from -1 to 1. Four S-shaped curves through the origin, each steeper than the last. A thick step graph at height -1 for negative x and at height 1 for positive x, with open dots at the ends of the two steps and a filled dot at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,22 +75,28 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 100.81 -141.28 C 100.81 -140.51 100.18 -139.89 99.41 -139.89 C 98.64 -139.89 98.02 -140.51 98.02 -141.28 C 98.02 -142.05 98.64 -142.67 99.41 -142.67 C 100.18 -142.67 100.81 -142.05 100.81 -141.28 Z M 100.81 -141.28 " transform="matrix(0.995, 0, 0, -0.995, -1.536, 2.233)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 100.81 -28.26 C 100.81 -27.49 100.18 -26.87 99.41 -26.87 C 98.64 -26.87 98.02 -27.49 98.02 -28.26 C 98.02 -29.03 98.64 -29.66 99.41 -29.66 C 100.18 -29.66 100.81 -29.03 100.81 -28.26 Z M 100.81 -28.26 " transform="matrix(0.995, 0, 0, -0.995, -1.536, 2.233)"/>
 <path fill="#1f2328" d="M 98.78 86.57 C 98.78 85.81 98.16 85.19 97.39 85.19 C 96.62 85.19 96 85.81 96 86.57 C 96 87.34 96.62 87.96 97.39 87.96 C 98.16 87.96 98.78 87.34 98.78 86.57 Z M 98.78 86.57 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 219.41 88.18 L 213.59 88.18 C 213.05 88.18 212.6 88.63 212.6 89.18 L 212.6 94.17 C 212.6 94.72 213.05 95.16 213.59 95.16 L 219.41 95.16 C 219.96 95.16 220.4 94.72 220.4 94.17 L 220.4 89.18 C 220.4 88.63 219.96 88.18 219.41 88.18 Z M 219.41 88.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="214.088" y="93.587"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 94.79 3.84 L 88.98 3.84 C 88.43 3.84 87.99 4.29 87.99 4.83 L 87.99 11.83 C 87.99 12.38 88.43 12.82 88.98 12.82 L 94.79 12.82 C 95.34 12.82 95.78 12.38 95.78 11.83 L 95.78 4.83 C 95.78 4.29 95.34 3.84 94.79 3.84 Z M 94.79 3.84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="89.475" y="9.246"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 13.27 89.37 L 3.46 89.37 C 2.91 89.37 2.46 89.81 2.46 90.36 L 2.46 96.19 C 2.46 96.73 2.91 97.18 3.46 97.18 L 13.27 97.18 C 13.82 97.18 14.27 96.73 14.27 96.19 L 14.27 90.36 C 14.27 89.81 13.82 89.37 13.27 89.37 Z M 13.27 89.37 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.952" y="95.677"/>
 <use xlink:href="#glyph-1-1" x="9.091" y="95.677"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 188.75 89.37 L 184.07 89.37 C 183.53 89.37 183.08 89.81 183.08 90.36 L 183.08 96.19 C 183.08 96.73 183.53 97.18 184.07 97.18 L 188.75 97.18 C 189.3 97.18 189.74 96.73 189.74 96.19 L 189.74 90.36 C 189.74 89.81 189.3 89.37 188.75 89.37 Z M 188.75 89.37 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="184.569" y="95.677"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 93.63 26.45 L 88.95 26.45 C 88.41 26.45 87.96 26.89 87.96 27.44 L 87.96 33.27 C 87.96 33.82 88.41 34.26 88.95 34.26 L 93.63 34.26 C 94.18 34.26 94.62 33.82 94.62 33.27 L 94.62 27.44 C 94.62 26.89 94.18 26.45 93.63 26.45 Z M 93.63 26.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="89.449" y="32.76"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 94.37 88.61 L 89.69 88.61 C 89.14 88.61 88.7 89.05 88.7 89.6 L 88.7 95.51 C 88.7 96.05 89.14 96.5 89.69 96.5 L 94.37 96.5 C 94.91 96.5 95.36 96.05 95.36 95.51 L 95.36 89.6 C 95.36 89.05 94.91 88.61 94.37 88.61 Z M 94.37 88.61 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="90.182" y="94.931"/>
 </g>

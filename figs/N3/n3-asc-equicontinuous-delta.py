@@ -41,7 +41,9 @@ ALT = ("Three wavy curves at different heights over x from 0 to 2 pi. At two pla
 def boxes(c):
     c.view(-0.4, 6.9, -0.95, 2.75)
     c.axes(0, 2 * math.pi, -0.9, 2.5, xlabel="x", ylabel="", xticks=[X0S[0], X0S[1]],
-           xticklabels=["x_0", "x_1"], yticks=())
+           xticklabels=["x_0", ""], yticks=())
+    # The box at x_1 reaches below the axis, so the tick label x_1 sits under the box.
+    c.label((X0S[1], 0), "x_1", pos="below", size="footnotesize", gap=7.5)
     for cc, col in zip(CS, COLS):
         c.curve([(x, f(cc, x)) for x in XS], color=col, width=0.8)
         for x0 in X0S:

@@ -1,7 +1,7 @@
 ---
 title: Thế và chiến thắng
 source: content/D11-olympiad-combinatorics/12-games/01-cgt-positions.md
-source_hash: "89b7ed3e"
+source_hash: "6157f0df"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nếu $r(x) = 0$, thì $x$ là thế cuối. Người đến lượt đi thua ng
 Cho $r(x) \ge 1$. Theo giả thiết quy nạp, mỗi lựa chọn của $x$ là một thế P hoặc một thế N, và không đồng thời là cả hai. Giả sử có một lựa chọn $y$ là thế P. Khi đó người đến lượt đi chuyển đến $y$, và từ đó chơi theo chiến lược thắng $y$ cho người chơi trước. Cách này thắng, nên $x$ là một thế N. Người kia không có chiến lược nào thắng $x$, vì chiến lược đó sẽ phải thắng mọi nước đi, kể cả nước đi đến $y$.
 
 Giả sử ngược lại rằng mọi lựa chọn của $x$ đều là thế N. Dù người đến lượt đi chọn nước nào, người kia khi đó là người chơi kế tiếp tại một thế N, và có một chiến lược thắng ở đó. Vậy $x$ là một thế P, và như trước, nó không phải thế N.
+:::
+
+::: lean thm:cgt-zermelo
 :::
 
 Chứng minh là một thuật toán. Gán nhãn P cho các thế cuối. Sau đó gán nhãn N cho một thế ngay khi một trong các lựa chọn của nó có nhãn P, và gán nhãn P cho nó ngay khi mọi lựa chọn của nó có nhãn N. Các thế có $r(x)$ nhỏ nhất được gán nhãn trước. Trong @fig:cgt-opening, các nhãn đi lên cây từ các lá.

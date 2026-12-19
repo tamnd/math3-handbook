@@ -41,7 +41,7 @@ Tính ổn định không đặt các nghiệm của $r$ vào nửa mặt phẳn
 
 ## Các phương pháp nằm trên rào cản
 
-Một phương pháp có bậc cao nhất $k + 2$ phải trả giá bằng các nghiệm trên đường tròn. Phương pháp Milne-Simpson có nghiệm ký sinh $-1$. Trên $y' = \lambda y$, phương pháp trở thành $\rho(\zeta) - h \lambda \sigma(\zeta)$ thay cho $\rho$, và nghiệm này dịch đến khoảng $-1 + h \lambda / 3$. Với $\lambda < 0$, nó có độ lớn trên 1, và nghiệm ký sinh tăng như $e^{\lvert \lambda \rvert t/3}$ trong khi nghiệm đúng $e^{\lambda t}$ tắt dần. Phương pháp hội tụ, nên trên một khoảng cố định, hiệu ứng này biến mất khi $h \to 0$, nhưng trên các khoảng dài nó lấn át. Hiện tượng này được gọi là [sự bất ổn định yếu]{.idx}. Quy tắc trung điểm hiện cũng cho thấy điều tương tự (@exr:lmm-leapfrog). Các chương trình không dùng những phương pháp như vậy cho các bài toán tắt dần.
+Một phương pháp có bậc cao nhất $k + 2$ phải trả giá bằng các nghiệm trên đường tròn. Phương pháp Milne-Simpson có nghiệm ký sinh $-1$. Trên $y' = \lambda y$, phương pháp trở thành $\rho(\zeta) - h \lambda \sigma(\zeta)$ thay cho $\rho$, và nghiệm này dịch đến khoảng $-1 + h \lambda / 3$. Với $\lambda < 0$, nó có độ lớn trên 1, và nghiệm ký sinh tăng như $e^{\lvert \lambda \rvert t/3}$ trong khi nghiệm đúng $e^{\lambda t}$ tắt dần. Phương pháp hội tụ, nên trên một khoảng cố định, hiệu ứng này biến mất khi $h \to 0$, nhưng trên các khoảng dài nó lấn át. Hiện tượng này được gọi là [sự bất ổn định yếu]{.idx}. Công thức trung điểm hiện cũng cho thấy điều tương tự (@exr:lmm-leapfrog). Các chương trình không dùng những phương pháp như vậy cho các bài toán tắt dần.
 
 ## Các công thức vi phân lùi
 

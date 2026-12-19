@@ -12,6 +12,9 @@ Let $w$ be a weight on the cells such that every tile of the allowed shapes, at 
 The tiles of a tiling are disjoint and cover the board, so the weight of the board is the sum of the weights of its tiles, and each of these is 0.
 :::
 
+::: lean prop:tile-weights
+:::
+
 The chessboard colouring is the weight $w(x, y) = (-1)^{x + y}$, which is $+1$ on dark cells and $-1$ on light cells. A domino has weight $1 - 1 = 0$, and @prop:tile-balance is @prop:tile-weights for this weight. Weights can take any values, also complex values, and the right choice can make a proof short.
 
 ## A complex colouring for bars

@@ -124,7 +124,7 @@ Bài tập này đi theo hai phương pháp của [@mitrinovic1984].
 Dùng chương trình của @alg:res-numeric.
 
 1. Tính thặng dư của $\frac{1}{1 + z^4}$ tại $e^{i\pi/4}$ với $\rho = \frac12$ và $N = 4, 8, 16, 32$, và ghi lại các sai số.
-2. Tính $\int_{-L}^{L} \frac{\cos x}{1 + x^2} \, dx$ bằng quy tắc Simpson với $L = 10, 100, 1000$, và so sánh với $\frac{\pi}{e}$. Giải thích độ lớn của sai số từ $\int_L^\infty \frac{\cos x}{x^2} \, dx$.
+2. Tính $\int_{-L}^{L} \frac{\cos x}{1 + x^2} \, dx$ bằng công thức Simpson với $L = 10, 100, 1000$, và so sánh với $\frac{\pi}{e}$. Giải thích độ lớn của sai số từ $\int_L^\infty \frac{\cos x}{x^2} \, dx$.
 3. Kiểm tra @eq:res-sum-b với $b = \frac12, 1, 2$ bằng các tổng riêng của chuỗi, và ước lượng sai số của một tổng riêng.
 :::
 

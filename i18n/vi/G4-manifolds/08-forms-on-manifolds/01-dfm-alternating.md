@@ -1,7 +1,7 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "48f5c563"
+source_hash: "589619ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -253,7 +253,7 @@ func minor(rows []int, v [][]float64) float64 {
 }
 ```
 
-Các phép thử của gói kiểm tra chính xác các quy tắc của mục này, trên các đa thức có hệ số nguyên. Giá trị của $dx \wedge dy$ trên các vectơ của @fig:dfm-wedge là $2.75$, và là $-2.75$ với cặp đã đổi chỗ. Trên $30$ bộ ba dạng ngẫu nhiên trên $\mathbb{R}^4$, tích ngoài có tính kết hợp và thỏa quy tắc 3. Bình phương @eq:dfm-square cho ra $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, và trên $20$ cặp ngẫu nhiên, phép nhân trong thỏa @eq:dfm-interior-antiderivation và $i_X i_X = 0$.
+Các phép thử của gói kiểm tra chính xác các quy tắc của mục này, trên các đa thức có hệ số nguyên. Giá trị của $dx \wedge dy$ trên các vectơ của @fig:dfm-wedge là $2.75$, và là $-2.75$ với cặp đã đổi chỗ. Trên $30$ bộ ba dạng ngẫu nhiên trên $\mathbb{R}^4$, tích ngoài có tính kết hợp và thỏa quy tắc 3. Bình phương @eq:dfm-square cho ra $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, và trên $20$ cặp ngẫu nhiên, phép nhân trong thỏa @eq:dfm-interior-antiderivation và $i_v i_v = 0$.
 
 ## Lũy thừa ngoài của A2 {#sec:dfm-alternating-link-a2 link=A2}
 

@@ -1,7 +1,7 @@
 ---
 title: "Đếm hai lần"
 source: content/D11-olympiad-combinatorics/06-counting-twice/01-dbc-twice.md
-source_hash: "eeef05cd"
+source_hash: "24e97cbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ n r = m k , \qquad \lambda \binom{n}{2} = m \binom{k}{2} , \qquad \lambda (n 
 
 ::: proof
 Phương trình thứ nhất là @eq:dbc-rows-columns: mỗi hàng trong $m$ hàng có $k$ số 1, và mỗi cột trong $n$ cột có $r$ số 1. Phương trình thứ hai là @eq:dbc-pairs: mỗi hàng cho $\binom{k}{2}$ cặp, và mỗi cặp trong $\binom{n}{2}$ cặp điểm nằm trong $\lambda$ tập. Với phương trình thứ ba, cố định một điểm $p$, và đếm các cặp $(q, S)$ với $q \ne p$ và cả $p$ lẫn $q$ đều thuộc $S$. Mỗi điểm trong $n - 1$ điểm $q$ cho $\lambda$ tập. Mỗi tập trong $r$ tập $S$ chứa $p$ cho $k - 1$ điểm $q$.
+:::
+
+::: lean prop:dbc-design
 :::
 
 Vậy $r$ và $m$ được xác định bởi $n$, $k$ và $\lambda$, và cả hai phải là số nguyên. Phép thử này loại bỏ nhiều hệ cùng một lúc.

@@ -1,7 +1,7 @@
 ---
 title: "Nhiều cạnh buộc phải có tam giác"
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/03-ogr-many-edges.md
-source_hash: "e92d7b3d"
+source_hash: "bdb9b062"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Ta quy nạp theo $n$, mỗi bước tăng hai. Một đồ thị có một đ�
 
 Không có đỉnh nào được nối với cả $u$ và $v$, vì một đỉnh như vậy sẽ khép một tam giác. Vậy các láng giềng của $u$ và các láng giềng của $v$ là các tập đỉnh rời nhau, và $\deg(u) + \deg(v) \le n$. Số cạnh tại $u$ hoặc tại $v$ là $\deg(u) + \deg(v) - 1 \le n - 1$, vì cạnh $uv$ được đếm hai lần. Bỏ $u$ và $v$. Phần còn lại là một đồ thị có $n - 2$ đỉnh không có tam giác, và theo giả thiết quy nạp nó có nhiều nhất $(n - 2)^2/4$ cạnh. Vậy
 $$ e \le \frac{(n - 2)^2}{4} + n - 1 = \frac{n^2 - 4n + 4 + 4n - 4}{4} = \frac{n^2}{4} . $$
+:::
+
+::: lean prop:ogr-triangle
 :::
 
 Với $n$ chẵn, cận đạt được bởi [[complete-bipartite-graph|đồ thị hai phía đầy đủ]] $K_{n/2, n/2}$. Nó không có tam giác, vì hai phía của nó không có cạnh nào bên trong, và một tam giác cần hai trong ba đỉnh của nó nằm cùng một phía. @fig:ogr-triangle-free cho thấy đồ thị này với $n = 8$, và bước của chứng minh.

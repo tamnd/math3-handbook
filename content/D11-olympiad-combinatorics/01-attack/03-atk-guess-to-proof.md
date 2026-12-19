@@ -31,6 +31,9 @@ If $l$ is odd, then $n = 2k + 1$ with $k = 2^{m-1} + (l - 1)/2$ and $0 \le (l - 
 $$ J(n) = 2J(k) + 1 = 2\left(2 \cdot \tfrac{l - 1}{2} + 1\right) + 1 = 2l + 1 . $$
 :::
 
+::: lean prop:atk-josephus
+:::
+
 The proof follows the shape of the problem: one trip round the circle halves it. Our induction runs on $m$, the number of binary digits of $n$ less one, since halving $n$ removes one binary digit. The exercises show that $J(n)$ has a neat description in base 2.
 
 ## The balance problem

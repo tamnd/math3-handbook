@@ -1,7 +1,7 @@
 ---
 title: Nim
 source: content/D11-olympiad-combinatorics/12-games/04-cgt-nim.md
-source_hash: "0d22317b"
+source_hash: "b9240356"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Cho $P$ là tập các thế có tổng Nim bằng 0. Ta kiểm tra hai điều 
 *Từ mỗi thế ngoài $P$, có một nước đi dẫn vào $P$.* Cho $s \ne 0$, và cho $2^d$ là vị trí của chữ số 1 đứng đầu của $s$. Có một số lẻ đống có chữ số 1 ở vị trí $2^d$, nên có ít nhất một đống $a_i$ có nó. Đặt $a_i' = a_i \oplus s$. Ở các vị trí cao hơn $2^d$, số $s$ có chữ số 0, nên $a_i'$ trùng với $a_i$ ở đó. Ở vị trí $2^d$, chữ số 1 của $a_i$ trở thành 0. Vậy $a_i' < a_i$, và nước đi từ $a_i$ thành $a_i'$ là hợp lệ. Tổng Nim mới là $s \oplus a_i \oplus a_i' = s \oplus s = 0$.
 
 Thế cuối, với mọi đống đều rỗng, có tổng Nim bằng 0, và nó nằm trong $P$. Theo lập luận của Mục 1, $P$ là tập các thế P.
+:::
+
+::: lean thm:cgt-bouton
 :::
 
 C. L. Bouton chứng minh định lý này và đặt tên cho trò chơi năm 1901 [@bouton1901]. Chứng minh cũng là một thuật toán. Từ một thế N, tìm chữ số đứng đầu của tổng Nim $s$, chọn một đống có chữ số 1 ở vị trí đó, và giảm nó xuống $a_i \oplus s$.

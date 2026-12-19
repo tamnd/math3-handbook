@@ -45,7 +45,7 @@ Tương tự, nếu $|f| \le 1$ trên $\mathbb{D}$ và $f(0) \ne 0$, thì @eq:en
 
 ## Kiểm tra công thức
 
-Quy tắc hình thang trên $m$ điểm cách đều của đường tròn tính trung bình ở vế phải của @eq:ent-jensen.
+Công thức hình thang trên $m$ điểm cách đều của đường tròn tính trung bình ở vế phải của @eq:ent-jensen.
 
 ::: algorithm alg:ent-jensen (Hai vế của công thức Jensen)
 Đầu vào: một đa thức $p(z) = c \prod_k (z - a_k)$ với $c \ne 0$ và $p(0) \ne 0$, một bán kính $r$ sao cho không có nghiệm nào trên đường tròn $|z| = r$, và một số nút $m$.

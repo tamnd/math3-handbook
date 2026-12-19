@@ -35,6 +35,9 @@ Let $P$ be the set of positions with nim-sum 0. We check the two conditions of S
 The terminal position, with all heaps empty, has nim-sum 0, and it lies in $P$. By the argument of Section 1, $P$ is the set of P-positions.
 :::
 
+::: lean thm:cgt-bouton
+:::
+
 C. L. Bouton proved this theorem and named the game in 1901 [@bouton1901]. The proof is also an algorithm. From an N-position, find the leading digit of the nim-sum $s$, choose a heap with the digit 1 in that place, and reduce it to $a_i \oplus s$.
 
 ::: example ex:cgt-nim-move (Heaps of 7, 9 and 12)

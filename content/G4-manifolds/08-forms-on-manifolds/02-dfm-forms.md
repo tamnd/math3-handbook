@@ -41,7 +41,7 @@ The component is positive, so the chart $(\varphi, \theta)$ turns the same way a
 :::
 
 ::: figure fig:dfm-area-form {fig=g4-dfm-area-form width=1.0}
-The area form of $S^2$ in two charts. (a) The cell $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ on the sphere, from the equator up to the latitude $30^\circ$, with the coordinate vectors $\partial_\varphi$ and $\partial_\theta$ at a corner. (b) The cell in the chart $(\theta, \varphi)$, a rectangle; its area is the integral of $\sin\varphi$ over it, $\pi/12 \approx 0.2618$. (c) The cell in the stereographic chart from the north pole, the part of the annulus $1 \le r \le \sqrt3$ between the angles $\pi/6$ and $\pi/3$; the integral of $4/(1 + u^2 + v^2)^2$ over it is again $\pi/12$.
+The area form of $S^2$ in two charts. (a) The cell $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ on the sphere, from the equator up to the latitude $30^\circ$, with the coordinate vectors $\partial_\varphi$ and $\partial_\theta$ at a corner. (b) The cell in the chart $(\varphi, \theta)$, drawn with $\theta$ across and $\varphi$ up, a rectangle; its area is the integral of $\sin\varphi$ over it, $\pi/12 \approx 0.2618$. (c) The cell in the stereographic chart from the north pole, the part of the annulus $1 \le r \le \sqrt3$ between the angles $\pi/6$ and $\pi/3$; the integral of $4/(1 + u^2 + v^2)^2$ over it is again $\pi/12$.
 :::
 
 In the stereographic chart $(u, v) = \varphi_N(x, y, z)$ of @eq:smf-stereographic the same form is

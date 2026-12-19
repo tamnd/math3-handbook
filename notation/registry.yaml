@@ -336,6 +336,8 @@ symbols:
         scope: C1/11-multistep-methods
       - scope: G2/03-space-isometries
         meaning: the cyclic group C_n of the rotations of space by the multiples of 2 pi/n about one axis
+      - scope: N6/11-change-of-variables-rn
+        meaning: the cone C_A of the points r xi with 0 < r < 1 and xi in a set A of the unit sphere
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1802,6 +1804,8 @@ symbols:
         meaning: the standard deviation of a normal curve
       - scope: G2/11-disc-half-plane
         meaning: the projection x to (x_1 + i x_2)/(1 + x_3) of the hyperboloid to the Poincaré disc
+      - scope: N6/11-change-of-variables-rn
+        meaning: the surface measure on the unit sphere S^{n-1} of R^n
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3565,6 +3569,8 @@ symbols:
     local:
       - meaning: the quasi-component of a point x of a topological space
         scope: G1/04-connected-spaces
+      - meaning: the closed cube Q(x, s) with the centre x and the side s
+        scope: N6/11-change-of-variables-rn
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5094,3 +5100,8 @@ symbols:
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
     volume: C4
+  # N6 Measure, Chapter 11
+  - latex: 'S^{n-1}'
+    meaning: the unit sphere of R^n, the vectors of length 1
+    concept: sphere
+    volume: N6

@@ -1,4 +1,4 @@
-title: "Các định lý hội tụ đơn điệu và hội tụ bị chặn"
+title: "Các định lý hội tụ đơn điệu và hội tụ bị trội"
 budget: 30
 concepts: [monotone-convergence-theorem, fatou-lemma, dominated-convergence-theorem, dominating-function, uniformly-integrable-family, measure-with-density]
 figures: [n6-mct-opening, n6-mct-monotone, n6-mct-fatou, n6-mct-dominated, n6-mct-no-envelope, n6-mct-parameter, n6-mct-tails, n6-mct-sophomore, n6-mct-borel-cantelli]

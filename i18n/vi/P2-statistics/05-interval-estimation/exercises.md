@@ -71,7 +71,7 @@ Chứng minh rằng với mọi $n$, có một $p \in (0, 1)$ tại đó độ p
 :::
 
 ::: exercise exr:cint-predict-exponential {level=3}
-Cho $X_1, \ldots, X_{n+1}$ là i.i.d. có phân phối mũ với tốc độ $\lambda$.
+Cho $X_1, \ldots, X_{n+1}$ là i.i.d. có phân phối mũ với cường độ $\lambda$.
 
 1. Chứng minh rằng $\frac{X_{n+1}}{\bar X_n}$ có phân phối $F(2, 2n)$, nên nó là một đại lượng trục.
 2. Suy ra một khoảng dự báo cho $X_{n+1}$ với mức $1 - \alpha$.

@@ -58,10 +58,19 @@ ALT = ("Two panels. Left: axes with t from -3 to 3. Grey half parabolas leave th
        "the axis, the others leave it after short delays and rise below a dashed parabola.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-asc-peano-solutions", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def solutions(a, b):
     a.view(-3.5, 3.6, -2.5, 2.6)
-    a.axes(-3, 3.1, -2.3, 2.3, xlabel="t", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, 2], over=0.2)
+    halo_axes(a, -3, 3.1, -2.3, 2.3, xlabel="t", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, 2], over=0.2)
     for c in (0, 1, 2):
         a.curve([(t, (t - c) ** 2 / 4) for t in TS if t >= c], color="muted", width=0.5)
         a.curve([(-t, -(t - c) ** 2 / 4) for t in TS if t >= c], color="muted", width=0.5)

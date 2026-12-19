@@ -1,7 +1,7 @@
 ---
 title: "Số dư và tổng"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/04-php-remainders.md
-source_hash: "b3cf5b7b"
+source_hash: "510cdf42"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Trường hợp $n = 4$ không cần ý tưởng mới. Nó dùng trường hợ
 
 ::: proof
 Lấy bảy số nguyên. Trong ba số bất kỳ trong số chúng, có hai số có tổng chẵn, theo trường hợp $n = 2$. Lấy một cặp như vậy từ ba số đầu, và để nó sang một bên. Còn lại năm số nguyên, nên ta có thể lấy một cặp thứ hai có tổng chẵn từ ba số trong số chúng, rồi một cặp thứ ba từ ba số trong ba số cuối cùng. Điều này cho ba cặp rời nhau, với các tổng chẵn $2b_1$, $2b_2$ và $2b_3$. Lại theo trường hợp $n = 2$, hai trong các số $b_1$, $b_2$, $b_3$ có tổng chẵn, chẳng hạn $b_i + b_j = 2c$. Khi đó bốn số nguyên của các cặp $i$ và $j$ có tổng $2b_i + 2b_j = 4c$, chia hết cho 4.
+:::
+
+::: lean thm:php-egz
 :::
 
 Cùng các bước đó chứng minh rằng định lý cho $m$ và cho $n$ cho ra định lý cho $mn$, trong @exr:php-egz-product. Lấy các nhóm $n$ số có tổng chia hết cho $n$, chừng nào còn lại ít nhất $2n - 1$ số nguyên, rồi chọn $m$ nhóm. Vậy định lý chỉ cần chứng minh cho các số nguyên tố, và đó là phần khó, @exr:php-egz-prime. Erdős, Ginzburg và Ziv chứng minh trường hợp nguyên tố bằng một bổ đề đếm các số dư của tổng các tập con theo môđun một số nguyên tố. Từ đó nhiều chứng minh đã được tìm ra, và một chứng minh dùng định lý Chevalley và Warning về các đa thức trên một trường hữu hạn.

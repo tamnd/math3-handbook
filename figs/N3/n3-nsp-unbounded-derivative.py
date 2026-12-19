@@ -22,8 +22,10 @@ ALT = ("Axes with x from 0 to pi and y from -1 to 1. Two sine waves of height 1:
 
 @figure("n3-nsp-unbounded-derivative", size=(FULL * 0.75, 1.9), alt=ALT)
 def waves(c):
-    c.view(-0.35, 3.85, -1.3, 1.45)
-    c.axes(0, math.pi + 0.1, -1.1, 1.1, xticks=(math.pi,), xticklabels=(r"\pi",), yticks=(-1, 1), over=0.35)
+    c.view(-0.35, 4.15, -1.3, 1.45)
+    c.axes(0, math.pi + 0.4, -1.1, 1.1, xticks=(math.pi,), xticklabels=("",), yticks=(-1, 1), over=0.35)
+    # The curves cross the axis at pi, so its tick label sits below right of the tick.
+    c.label((math.pi, 0), r"\pi", pos="below right", size="footnotesize")
     c.curve([(x, math.sin(2 * x)) for x in XS], color="series1", width=1.0)
     c.curve([(x, math.sin(6 * x)) for x in XS], color="series2", width=1.0)
     c.segment((0, 0), (0.65, 1.3), color="series1", width=0.6, dash="dashed")

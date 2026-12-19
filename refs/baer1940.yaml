@@ -1,0 +1,12 @@
+key: baer1940
+type: article
+authors: [Reinhold Baer]
+title: Abelian groups that are direct summands of every containing abelian group
+journal: Bulletin of the American Mathematical Society
+volume: 46
+number: 10
+year: 1940
+pages: 800-806
+doi: 10.1090/S0002-9904-1940-07306-9
+open: true
+note: Shows that an abelian group is a direct summand of every group that contains it exactly when it is divisible, and proves the criterion for injective modules that extends maps from ideals.

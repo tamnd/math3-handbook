@@ -1,7 +1,7 @@
 ---
 title: "Cặp và bộ ba"
 source: content/D11-olympiad-combinatorics/06-counting-twice/02-dbc-pairs.md
-source_hash: "dd66dba1"
+source_hash: "98181fe8"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ với dấu bằng xảy ra đúng khi mọi $x_i$ bằng nhau.
 Các bình phương $(x_i - \bar{x})^2$ ít nhất bằng 0, và tổng của chúng là
 $$ \sum_{i=1}^{n} (x_i - \bar{x})^2 = \sum_{i=1}^{n} x_i^2 - 2 \bar{x} \sum_{i=1}^{n} x_i + n \bar{x}^2 = \sum_{i=1}^{n} x_i^2 - n \bar{x}^2 , $$
 vì $\sum x_i = n \bar{x}$. Vậy $\sum x_i^2 \ge n \bar{x}^2$, với dấu bằng xảy ra đúng khi mọi $x_i$ bằng $\bar{x}$. Trừ $\sum x_i = n \bar{x}$ ở cả hai vế rồi chia cho 2.
+:::
+
+::: lean lem:dbc-convex
 :::
 
 Dạng $\sum x_i^2 \ge (\sum x_i)^2 / n$ của cùng bất đẳng thức đó lại xuất hiện ở Mục 4. Với các số nguyên có một phát biểu sắc hơn: với một tổng cố định, giá trị nhỏ nhất của $\sum \binom{x_i}{2}$ đạt được khi hai số $x_i$ bất kỳ khác nhau nhiều nhất 1 (@exr:dbc-balanced). Với phần lớn các bài toán, dạng thực là đủ.

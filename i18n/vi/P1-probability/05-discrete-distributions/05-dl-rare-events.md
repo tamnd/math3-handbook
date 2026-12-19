@@ -83,7 +83,7 @@ Nhiều mô hình có kỳ vọng 0.61 và nhiều khả năng nhỏ độc lậ
 :::
 
 ::: check chk:dl-rare-events
-1. Các lỗi trong một văn bản dài xuất hiện với tốc độ 0.5 lỗi mỗi trang, như trong mô hình khe. Tìm xác suất 4 trang không có lỗi nào, và kỳ vọng của số lỗi trên 4 trang đó.
+1. Các lỗi trong một văn bản dài xuất hiện với cường độ 0.5 lỗi mỗi trang, như trong mô hình khe. Tìm xác suất 4 trang không có lỗi nào, và kỳ vọng của số lỗi trên 4 trang đó.
 2. Trong mô hình khe, giải thích vì sao số đếm trên $[0, 1]$ và trên $[1, 2]$ độc lập, còn số đếm trên $[0, 2]$ và trên $[1, 3]$ thì không.
 3. Dùng phân phối đã khớp $\operatorname{Poisson}(0.61)$ để dự đoán số quân đoàn-năm có ít nhất 2 người chết. So sánh với dữ liệu.
 :::

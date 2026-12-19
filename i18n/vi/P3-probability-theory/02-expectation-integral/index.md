@@ -12,7 +12,7 @@ Cho $U$ có phân phối đều trên $(0, 1)$ và đặt $X_n = n \, \mathbf{1}
 Các gai $X_n = n \, \mathbf{1}\{U < 1/n\}$. (a) Xem như các hàm trên không gian mẫu $(0, 1)$, $X_2$, $X_4$ và $X_8$ là các khối có diện tích $1$. (b) Trên $4000$ điểm mô phỏng với hạt giống $1$, tỉ lệ các điểm có $X_n > 0$ giảm như $1/n$, và trung bình mẫu của $X_n$ nhảy quanh mức $1$.
 :::
 
-Vậy giới hạn của các biến ngẫu nhiên và giới hạn của các kỳ vọng của chúng có thể khác nhau. Chương này cho biết khi nào chúng bằng nhau. Kỳ vọng của P1 là tích phân của N6 theo xác suất, nên các định lý hội tụ đơn điệu và hội tụ bị chặn của N6 áp dụng được ngay. Ý tưởng mới của xác suất là tính khả tích đều: một họ biến ngẫu nhiên khả tích đều khi không có phần nào của kỳ vọng thoát ra các giá trị lớn, như điều xảy ra với các gai. Với khái niệm này, định lý Vitali cho biết chính xác khi nào hội tụ theo xác suất kéo theo sự hội tụ của các kỳ vọng.
+Vậy giới hạn của các biến ngẫu nhiên và giới hạn của các kỳ vọng của chúng có thể khác nhau. Chương này cho biết khi nào chúng bằng nhau. Kỳ vọng của P1 là tích phân của N6 theo xác suất, nên các định lý hội tụ đơn điệu và hội tụ bị trội của N6 áp dụng được ngay. Ý tưởng mới của xác suất là tính khả tích đều: một họ biến ngẫu nhiên khả tích đều khi không có phần nào của kỳ vọng thoát ra các giá trị lớn, như điều xảy ra với các gai. Với khái niệm này, định lý Vitali cho biết chính xác khi nào hội tụ theo xác suất kéo theo sự hội tụ của các kỳ vọng.
 
 Chương này có thêm bốn công cụ. Công thức đổi biến tính một kỳ vọng trên không gian mẫu hoặc theo phân phối. Các bất đẳng thức Markov, Jensen, Hölder và Lyapunov so sánh các mômen. Bốn kiểu hội tụ của P1 và N6 gặp nhau trong một sơ đồ, với một phản ví dụ cho mỗi mũi tên không đúng. Cuối cùng, một mật độ $Z$ biến một xác suất thành một xác suất khác, và một đồng xu cân đối trở thành một đồng xu lệch; Chương 8 dùng điều này để nghiên cứu các biến cố hiếm. Một gói Go tính từng ví dụ với các hạt giống cố định.
 
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - tính một kỳ vọng như một tích phân trên không gian mẫu hoặc theo phân phối, và chứng minh công thức đổi biến bằng quy trình chuẩn;
 - dùng các bất đẳng thức Markov, Chebyshev, Jensen, Hölder và Lyapunov, và công thức đuôi cho kỳ vọng;
-- quyết định xem có thể đổi chỗ giới hạn và kỳ vọng hay không, nhờ hội tụ đơn điệu, hội tụ bị chặn hoặc tính khả tích đều;
+- quyết định xem có thể đổi chỗ giới hạn và kỳ vọng hay không, nhờ hội tụ đơn điệu, hội tụ bị trội hoặc tính khả tích đều;
 - kiểm tra tính khả tích đều của một họ bằng các kỳ vọng đuôi, bằng một cận trong $L^p$ hoặc bằng tiêu chuẩn de la Vallée Poussin;
 - vẽ sơ đồ các kiểu hội tụ, với một phản ví dụ cho mỗi mũi tên không đúng;
 - đổi xác suất bằng một mật độ và tính các kỳ vọng theo xác suất mới.

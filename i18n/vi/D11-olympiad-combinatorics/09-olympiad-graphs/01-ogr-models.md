@@ -1,7 +1,7 @@
 ---
 title: "Mô hình hóa bằng đồ thị"
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/01-ogr-models.md
-source_hash: "52d0544e"
+source_hash: "ce36d944"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Một quốc gia có $n \ge 2$ thành phố. Mỗi thành phố có chuyến bay
 
 ::: proof
 Lấy các thành phố làm đỉnh và các chuyến bay thẳng làm cạnh, nên $\delta(G) \ge (n - 1)/2$. Cho $u$ và $v$ là hai thành phố không có chuyến bay thẳng. Các láng giềng của $u$ và các láng giềng của $v$ nằm trong số $n - 2$ thành phố còn lại, vì $u$ và $v$ không phải là láng giềng của nhau. Gộp lại, chúng có ít nhất $(n - 1)/2 + (n - 1)/2 = n - 1 > n - 2$ phần tử. Theo nguyên lý chuồng bồ câu, có một thành phố $w$ là láng giềng của cả hai. Lộ trình $u \to w \to v$ có một lần đổi máy bay.
+:::
+
+::: lean prop:ogr-close
 :::
 
 Cận này không thể hạ xuống nhiều. Với $n$ chẵn, chia các thành phố thành hai nhóm gồm $n/2$ thành phố, với chuyến bay thẳng giữa hai thành phố bất kỳ cùng nhóm và không có chuyến bay nào giữa hai nhóm. Mỗi thành phố có $n/2 - 1$ chuyến bay, và không có lộ trình nào nối hai nhóm. Theo ngôn ngữ của D1, @prop:ogr-close nói rằng đồ thị là [[connected-graph|liên thông]] và hai đỉnh bất kỳ cách nhau nhiều nhất 2.

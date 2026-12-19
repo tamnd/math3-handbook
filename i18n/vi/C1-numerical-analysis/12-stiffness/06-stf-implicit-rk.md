@@ -18,7 +18,7 @@ và đặt $y_1 = u(t_0 + h)$.
 
 Đa thức thỏa phương trình vi phân tại $s$ nút của bước. Một phương pháp collocation là một phương pháp Runge-Kutta. Cho $\ell_1, \dots, \ell_s$ là cơ sở Lagrange của các nút, bậc $s - 1$. Vì $u'$ có bậc không quá $s - 1$, nó là đa thức nội suy của chính nó: $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$ với $k_j = u'(t_0 + c_j h)$. Lấy tích phân từ 0 đến $c_i$ và từ 0 đến 1:
 $$ u(t_0 + c_i h) = y_0 + h \sum_{j = 1}^{s} a_{ij} k_j , \qquad y_1 = y_0 + h \sum_{j = 1}^{s} b_j k_j , \qquad a_{ij} = \int_0^{c_i} \ell_j(\tau) \, d\tau , \quad b_j = \int_0^{1} \ell_j(\tau) \, d\tau . $$ {#eq:stf-collocation-tableau}
-Khi đó các điều kiện @eq:stf-collocation là các phương trình nấc của @eq:osm-runge-kutta với bảng này. Các $b_j$ là các trọng số của công thức cầu phương nội suy với các nút $c_j$ trên $[0, 1]$. Với $s = 1$ và $c_1 = 1$, ta được phương pháp Euler ẩn. Với $c_1 = \frac{1}{2}$, ta được quy tắc trung điểm ẩn $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. Với $s = 2$ và các nút 0 và 1, ta được phương pháp hình thang.
+Khi đó các điều kiện @eq:stf-collocation là các phương trình nấc của @eq:osm-runge-kutta với bảng này. Các $b_j$ là các trọng số của công thức cầu phương nội suy với các nút $c_j$ trên $[0, 1]$. Với $s = 1$ và $c_1 = 1$, ta được phương pháp Euler ẩn. Với $c_1 = \frac{1}{2}$, ta được công thức trung điểm ẩn $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. Với $s = 2$ và các nút 0 và 1, ta được phương pháp hình thang.
 
 Trên phương trình thử, hàm ổn định của một phương pháp collocation có một dạng tường minh. Đặt
 $$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-mnd}
@@ -39,7 +39,7 @@ Bậc trên phương trình thử là bậc của phương pháp trên mọi bà
 
 ## Các phương pháp Gauss
 
-**Phương pháp Gauss** với $s$ nấc là phương pháp collocation có các nút là các không điểm của đa thức Legendre bậc $s$, được chuyển về $[0, 1]$. Khi đó $M$ trực giao với các đa thức bậc nhỏ hơn $s$, và theo @thm:stf-collocation-order, phương pháp có bậc $2 s$, bậc cao nhất có thể với $s$ nấc. Các $b_j$ là các trọng số của [[gaussian-quadrature|cầu phương Gauss]] @def:qdr-gauss trên $[0, 1]$, vốn dương theo @prop:qdr-gauss-weights-positive. Phương pháp Gauss một nấc là quy tắc trung điểm ẩn. Với hai nấc, $c_{1, 2} = \frac{1}{2} \mp \frac{\sqrt{3}}{6}$, và bảng cùng hàm ổn định là
+**Phương pháp Gauss** với $s$ nấc là phương pháp collocation có các nút là các không điểm của đa thức Legendre bậc $s$, được chuyển về $[0, 1]$. Khi đó $M$ trực giao với các đa thức bậc nhỏ hơn $s$, và theo @thm:stf-collocation-order, phương pháp có bậc $2 s$, bậc cao nhất có thể với $s$ nấc. Các $b_j$ là các trọng số của [[gaussian-quadrature|cầu phương Gauss]] @def:qdr-gauss trên $[0, 1]$, vốn dương theo @prop:qdr-gauss-weights-positive. Phương pháp Gauss một nấc là công thức trung điểm ẩn. Với hai nấc, $c_{1, 2} = \frac{1}{2} \mp \frac{\sqrt{3}}{6}$, và bảng cùng hàm ổn định là
 $$ \begin{array}{c|cc} \frac{1}{2} - \frac{\sqrt{3}}{6} & \frac{1}{4} & \frac{1}{4} - \frac{\sqrt{3}}{6} \\ \frac{1}{2} + \frac{\sqrt{3}}{6} & \frac{1}{4} + \frac{\sqrt{3}}{6} & \frac{1}{4} \\ \hline & \frac{1}{2} & \frac{1}{2} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{2} z + \frac{1}{12} z^{2}}{1 - \frac{1}{2} z + \frac{1}{12} z^{2}} . $$ {#eq:stf-gauss2}
 J. C. Butcher nghiên cứu các phương pháp này năm 1964 [@butcher1964a].
 

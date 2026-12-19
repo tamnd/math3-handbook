@@ -17,7 +17,7 @@ def sp(c):
     ss = np.linspace(-8, 11.3, 80)
     c.region([(s, par(s)) for s in ss] + [(11.3, -8), (-8, -8)], color="accent")
     c.function(par, -8, 11.3, color="accent")
-    c.point((10, 21), "(10, 21)", pos="below left", color="ink")
+    c.point((10, 21), "(10, 21)", pos="right", color="ink")
     c.point((10, 25), "(10, 25)", pos="right", color="ink")
     c.point((4, 8), "(4, 8)", pos="above left", color="ink", hollow=True)
     c.label((-5, par(-5)), "P = \\tfrac{S^2}{4}", pos="above right", size="footnotesize", color="accent")

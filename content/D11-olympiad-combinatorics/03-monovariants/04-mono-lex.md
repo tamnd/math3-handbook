@@ -36,6 +36,9 @@ Let $k \ge 1$, assume the claim for lists of length $k$, and suppose that $t_1 >
 From $N$ on, the lists $t_N > t_{N+1} > \cdots$ agree in their first entry. Two such lists compare as their last $k$ entries compare. So the last $k$ entries form an infinite falling sequence in $\mathbb{N}^k$. This contradicts the claim for $k$, and so the claim holds for $k + 1$.
 :::
 
+::: lean thm:mono-lex-wellfounded
+:::
+
 With this theorem, the first half of the proof of @thm:mono-stops works for lists. If a move always lowers a list of natural numbers in the lexicographic order, every sequence of moves stops. The bag empties, whatever the moves.
 
 The second half of @thm:mono-stops, the bound on the number of moves, does not carry over. From the bag with one ball of label 2, the first move decides the length of the run: put in $m$ balls of label 1, and the run has $m + 1$ moves. Every run stops, but no bound on the length holds for all runs from this start.

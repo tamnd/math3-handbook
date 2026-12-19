@@ -16,7 +16,7 @@ Gần một điểm bất thường cô lập, một hàm chỉnh hình có mộ
 
 Trước hết chương định nghĩa thặng dư và đưa ra các quy tắc tính chúng tại các cực điểm. Sau đó nó chứng minh định lý thặng dư từ dạng tổng quát của định lý Cauchy trong Chương 3. Mỗi mục tiếp theo xử lý một loại tích phân thực với một loại đường cong đóng. Một chu kỳ đầy đủ của một hàm lượng giác đi với đường tròn đơn vị, và các hàm hữu tỉ đi với các nửa đường tròn. Các tích phân Fourier dùng bổ đề Jordan và các đường cong có vết lõm, còn các lũy thừa và lôgarit dùng chu tuyến lỗ khóa. Tiếp theo, một hàm có cực điểm tại mọi số nguyên biến tổng của các chuỗi thành các thặng dư, và cho ra $\sum 1/n^2 = \pi^2/6$. Mục cuối cùng tính các tích phân Fresnel bằng một hình quạt và giải thích khi nào một phương pháp chu tuyến thất bại.
 
-Chương trình của chương tính các thặng dư bằng quy tắc hình thang trên một đường tròn nhỏ và kiểm tra mỗi giá trị với một phép cầu phương trực tiếp.
+Chương trình của chương tính các thặng dư bằng công thức hình thang trên một đường tròn nhỏ và kiểm tra mỗi giá trị với một phép cầu phương trực tiếp.
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.21pt" height="161.44pt" viewBox="0 0 320.21 161.44">
 <!-- figure n3-sw-chebyshev from figs/N3/n3-sw-chebyshev.py, function chebyshev; fig:sw-chebyshev -->
-<metadata id="m3-figure">{"name": "n3-sw-chebyshev", "source": "figs/N3/n3-sw-chebyshev.py", "function": "chebyshev", "labels": ["fig:sw-chebyshev"], "sha256": "2d083f5039829d1dfcde3e0517183430ff252379f6a4f0ce79488fb62c4ba3b2", "alt": "A wave-like polynomial curve on [-1, 1] that swings between the dashed lines at heights 1 and -1. It touches them six times, alternately at the top and at the bottom, at dots that are closer together near the two ends of the interval."}</metadata>
+<metadata id="m3-figure">{"name": "n3-sw-chebyshev", "source": "figs/N3/n3-sw-chebyshev.py", "function": "chebyshev", "labels": ["fig:sw-chebyshev"], "sha256": "1a6d41713e7344dba752381dca78617123fb27675870d81cd971baa8db3243d3", "alt": "A wave-like polynomial curve on [-1, 1] that swings between the dashed lines at heights 1 and -1. It touches them six times, alternately at the top and at the bottom, at dots that are closer together near the two ends of the interval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -52,23 +52,29 @@
 <path fill="#1d4ed8" d="M 101.58 144.92 C 101.58 144.04 100.87 143.33 99.99 143.33 C 99.12 143.33 98.41 144.04 98.41 144.92 C 98.41 145.8 99.12 146.51 99.99 146.51 C 100.87 146.51 101.58 145.8 101.58 144.92 Z M 101.58 144.92 "/>
 <path fill="#1d4ed8" d="M 39.89 35.18 C 39.89 34.3 39.18 33.59 38.3 33.59 C 37.42 33.59 36.71 34.3 36.71 35.18 C 36.71 36.05 37.42 36.76 38.3 36.76 C 39.18 36.76 39.89 36.05 39.89 35.18 Z M 39.89 35.18 "/>
 <path fill="#1d4ed8" d="M 16.33 144.92 C 16.33 144.04 15.62 143.33 14.74 143.33 C 13.86 143.33 13.15 144.04 13.15 144.92 C 13.15 145.8 13.86 146.51 14.74 146.51 C 15.62 146.51 16.33 145.8 16.33 144.92 Z M 16.33 144.92 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 314.45 91.64 L 308.62 91.64 C 308.08 91.64 307.63 92.09 307.63 92.64 L 307.63 97.64 C 307.63 98.19 308.08 98.64 308.62 98.64 L 314.45 98.64 C 315 98.64 315.45 98.19 315.45 97.64 L 315.45 92.64 C 315.45 92.09 315 91.64 314.45 91.64 Z M 314.45 91.64 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="309.123" y="97.057"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 19.66 92.83 L 9.82 92.83 C 9.27 92.83 8.83 93.28 8.83 93.82 L 8.83 99.66 C 8.83 100.21 9.27 100.66 9.82 100.66 L 19.66 100.66 C 20.2 100.66 20.65 100.21 20.65 99.66 L 20.65 93.82 C 20.65 93.28 20.2 92.83 19.66 92.83 Z M 19.66 92.83 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="10.319" y="99.149"/>
 <use xlink:href="#glyph-1-1" x="15.465" y="99.149"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 263.86 92.83 L 259.18 92.83 C 258.63 92.83 258.18 93.28 258.18 93.82 L 258.18 99.66 C 258.18 100.21 258.63 100.66 259.18 100.66 L 263.86 100.66 C 264.41 100.66 264.86 100.21 264.86 99.66 L 264.86 93.82 C 264.86 93.28 264.41 92.83 263.86 92.83 Z M 263.86 92.83 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="259.674" y="99.149"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 134.37 141.01 L 124.54 141.01 C 123.98 141.01 123.54 141.45 123.54 142 L 123.54 147.84 C 123.54 148.39 123.98 148.83 124.54 148.83 L 134.37 148.83 C 134.91 148.83 135.36 148.39 135.36 147.84 L 135.36 142 C 135.36 141.45 134.91 141.01 134.37 141.01 Z M 134.37 141.01 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="125.031" y="147.328"/>
 <use xlink:href="#glyph-1-1" x="130.178" y="147.328"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 134.37 31.26 L 129.68 31.26 C 129.13 31.26 128.69 31.71 128.69 32.25 L 128.69 38.09 C 128.69 38.64 129.13 39.09 129.68 39.09 L 134.37 39.09 C 134.91 39.09 135.36 38.64 135.36 38.09 L 135.36 32.25 C 135.36 31.71 134.91 31.26 134.37 31.26 Z M 134.37 31.26 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="130.178" y="37.581"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 135.1 92.07 L 130.41 92.07 C 129.87 92.07 129.42 92.51 129.42 93.06 L 129.42 98.98 C 129.42 99.53 129.87 99.97 130.41 99.97 L 135.1 99.97 C 135.65 99.97 136.09 99.53 136.09 98.98 L 136.09 93.06 C 136.09 92.51 135.65 92.07 135.1 92.07 Z M 135.1 92.07 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="130.912" y="98.403"/>
 </g>

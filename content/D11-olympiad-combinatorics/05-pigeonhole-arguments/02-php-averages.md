@@ -38,6 +38,9 @@ Let $L$ be the least of $P_0, \dots, P_{n-1}$, and let $s$ be the last index in 
 Let $t$ in $0, \dots, n-1$ be any good start. For $t < j \le n - 1$ we have $P_j > P_t$. For $0 \le j < t$ we have $P_j + 1 = P_{j+n} > P_t$, and since these are integers, $P_j \ge P_t$. So $P_t$ is the least value $L$, and no later index has the value $L$. That is, $t = s$.
 :::
 
+::: lean lem:php-cycle
+:::
+
 @fig:php-circle shows the proof. The walk of the partial sums reaches its lowest value twice. From the second of the two, every later point of the walk lies above the low line, and after a full turn the walk ends one step higher than it began.
 
 ::: figure fig:php-circle {fig=d11-php-circle}

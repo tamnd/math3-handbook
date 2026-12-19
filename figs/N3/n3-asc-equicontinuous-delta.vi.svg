@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.61pt" height="166.56pt" viewBox="0 0 263.61 166.56">
 <!-- figure n3-asc-equicontinuous-delta from figs/N3/n3-asc-equicontinuous-delta.py, function boxes; fig:asc-equicontinuous-delta -->
-<metadata id="m3-figure">{"name": "n3-asc-equicontinuous-delta", "source": "figs/N3/n3-asc-equicontinuous-delta.py", "function": "boxes", "labels": ["fig:asc-equicontinuous-delta"], "sha256": "541063f6e719af060e7bbbb0e03d07d29313f3bafc87ae2ae2c44772eb0b257e", "alt": "Three wavy curves at different heights over x from 0 to 2 pi. At two places, x near 1.6 and x near 4.4, each curve has a small rectangle around it, all of the same width and height. Each curve crosses its rectangle from the left side to the right side without touching the top or the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "n3-asc-equicontinuous-delta", "source": "figs/N3/n3-asc-equicontinuous-delta.py", "function": "boxes", "labels": ["fig:asc-equicontinuous-delta"], "sha256": "78532be9c983ae4ad27068918caf4a511170043929b85028c4e4c77653430f41", "alt": "Three wavy curves at different heights over x from 0 to 2 pi. At two places, x near 1.6 and x near 4.4, each curve has a small rectangle around it, all of the same width and height. Each curve crosses its rectangle from the left side to the right side without touching the top or the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,10 +68,10 @@
 <use xlink:href="#glyph-2-0" x="73.551" y="131.827"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="168.762" y="130.158"/>
+<use xlink:href="#glyph-1-0" x="168.762" y="135.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="172.419" y="131.827"/>
+<use xlink:href="#glyph-2-1" x="172.419" y="136.69"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="186.693" y="27.371"/>

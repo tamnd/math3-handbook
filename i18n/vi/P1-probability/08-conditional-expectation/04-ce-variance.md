@@ -28,7 +28,7 @@ Dạng thứ hai của $\operatorname{Var}(Y \mid X = x)$ là @prop:variance-for
 
 ::: example ex:ce-variance-examples (Các phương sai có điều kiện)
 1. Bốn lần tung (Mục 1): khi biết $X = x$, biến $Y$ là $x$ cộng số lần mặt ngửa của hai lần tung cân đối, nên $\operatorname{Var}(Y \mid X) = 2 \cdot \frac14 = \frac12$, một hằng số.
-2. Hai chiếc xe buýt (Mục 2): khi biết $X = x$, biến $Y$ là $x$ cộng một thời gian mũ với tốc độ 1, nên $\operatorname{Var}(Y \mid X) = 1$.
+2. Hai chiếc xe buýt (Mục 2): khi biết $X = x$, biến $Y$ là $x$ cộng một thời gian mũ với cường độ 1, nên $\operatorname{Var}(Y \mid X) = 1$.
 3. Con xúc xắc và các đồng xu: khi biết $N = n$, số $H$ có phân phối nhị thức với $n$ phép thử và xác suất $\frac12$, nên $\operatorname{Var}(H \mid N) = \frac{N}{4}$ (Chương 5).
 4. Nếu $Y = h(X)$ là một hàm của $X$ thì $\operatorname{Var}(Y \mid X) = 0$: một khi bạn biết $X$, không có gì về $Y$ là ngẫu nhiên nữa.
 :::

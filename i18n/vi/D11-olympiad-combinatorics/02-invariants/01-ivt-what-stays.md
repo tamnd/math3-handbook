@@ -1,7 +1,7 @@
 ---
 title: "Những gì giữ nguyên"
 source: content/D11-olympiad-combinatorics/02-invariants/01-ivt-what-stays.md
-source_hash: "39153d1c"
+source_hash: "d132415c"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Cho $f$ là một bất biến của một quá trình. Nếu $t$ đạt tới �
 
 ::: proof
 Cho $s = s_0, s_1, \dots, s_k = t$ là các trạng thái dọc theo một dãy nước đi từ $s$ tới $t$. Ta chứng minh $f(s_i) = f(s)$ bằng [[proof-by-induction|quy nạp]] theo $i$. Với $i = 0$ điều này đúng vì $s_0 = s$. Nếu $f(s_i) = f(s)$, thì $f(s_{i+1}) = f(s_i) = f(s)$, vì một nước đi đưa $s_i$ tới $s_{i+1}$. Với $i = k$ ta được $f(t) = f(s)$.
+:::
+
+::: lean prop:ivt-unreachable
 :::
 
 Chứng minh này chính là chứng minh rằng một [[loop-invariant|bất biến vòng lặp]] đúng khi vòng lặp dừng, như trong D1 Chương 16: hãy nghĩ tới một chương trình có vòng lặp thực hiện một nước đi mỗi lượt.

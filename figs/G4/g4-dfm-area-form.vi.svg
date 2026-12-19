@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.58pt" height="118.46pt" viewBox="0 0 379.58 118.46">
 <!-- figure g4-dfm-area-form from figs/G4/g4-dfm-area-form.py, function area_form; fig:dfm-area-form -->
-<metadata id="m3-figure">{"name": "g4-dfm-area-form", "source": "figs/G4/g4-dfm-area-form.py", "function": "area_form", "labels": ["fig:dfm-area-form"], "sha256": "dec412e82a191ec5557cf5ac74b79ff0d757f1dbd516a073a38333edf099ab31", "alt": "Three panels. On the left, a sphere with a small shaded cell just above the equator, bounded by two meridians and two parallels, with two arrows at one corner of it. In the middle, a long rectangle that is the map of the sphere in the angle coordinates, with the same cell as a small shaded rectangle. On the right, the map of the sphere in the stereographic chart, with the cell as a shaded part of a ring."}</metadata>
+<metadata id="m3-figure">{"name": "g4-dfm-area-form", "source": "figs/G4/g4-dfm-area-form.py", "function": "area_form", "labels": ["fig:dfm-area-form"], "sha256": "d54acc6dc5cc229c6afd95638cee4682169db1132a69152988c9d3227691723d", "alt": "Three panels. On the left, a sphere with a small shaded cell just above the equator, bounded by two meridians and two parallels, with two arrows at one corner of it. In the middle, a long rectangle that is the map of the sphere in the angle coordinates, with the same cell as a small shaded rectangle. On the right, the map of the sphere in the stereographic chart, with the cell as a shaded part of a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

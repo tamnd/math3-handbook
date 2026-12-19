@@ -1,7 +1,7 @@
 ---
 title: Định lý Sprague-Grundy
 source: content/D11-olympiad-combinatorics/12-games/05-cgt-sprague-grundy.md
-source_hash: "009bd6b8"
+source_hash: "f98c1f5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Một thế $x$ là một thế P đúng khi $\mathcal{G}(x) = 0$.
 
 ::: proof
 Cho $P$ là tập các thế có giá trị 0. Nếu $\mathcal{G}(x) = 0$, thì theo sự kiện 2, không lựa chọn nào có giá trị 0, nên không nước đi nào dẫn từ $P$ tới $P$. Nếu $\mathcal{G}(x) > 0$, thì theo sự kiện 1, có một lựa chọn có giá trị 0, và một nước đi dẫn vào $P$. Theo lập luận của Mục 1, $P$ là tập các thế P.
+:::
+
+::: lean lem:cgt-grundy-zero
 :::
 
 ## Định lý

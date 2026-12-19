@@ -19,7 +19,7 @@ Viết đa thức ổn định $\rho(\zeta) - z \sigma(\zeta)$ của AB2, và t�
 :::
 
 ::: exercise exr:stf-midpoint {level=1}
-Phương pháp trung điểm hiện $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, y_0 + \frac{1}{2} h f(t_0, y_0))$ có A-ổn định không? Quy tắc trung điểm ẩn của @sec:stf-implicit-rk có A-ổn định không?
+Phương pháp trung điểm hiện $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, y_0 + \frac{1}{2} h f(t_0, y_0))$ có A-ổn định không? Công thức trung điểm ẩn của @sec:stf-implicit-rk có A-ổn định không?
 :::
 
 ::: exercise exr:stf-rk4-r {level=2}
@@ -39,7 +39,7 @@ Chứng tỏ rằng quỹ tích biên của BDF2 thỏa $\operatorname{Re} z(\th
 :::
 
 ::: exercise exr:stf-gauss-one {level=2}
-Tìm phương pháp Gauss một nấc từ @def:stf-collocation, và chứng tỏ rằng nó là quy tắc trung điểm ẩn. Bậc của nó là bao nhiêu?
+Tìm phương pháp Gauss một nấc từ @def:stf-collocation, và chứng tỏ rằng nó là công thức trung điểm ẩn. Bậc của nó là bao nhiêu?
 :::
 
 ::: exercise exr:stf-rk4-robertson {level=2}

@@ -1,7 +1,7 @@
 ---
 title: "Đếm các cách lát"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/06-tile-counting.md
-source_hash: "7949c0bb"
+source_hash: "0d4a0991"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Nhìn vào cột 0 của bảng đầy đủ, như ở bên trái của @fig:til
 Bây giờ lấy bảng bớt ô trên cùng bên trái, như ở bên phải của @fig:tile-three-by-n. Cột 0 có hai ô, ở hàng 0 và hàng 1. Hoặc một quân domino dọc phủ chúng, và còn lại một bảng đầy đủ $n - 1$ cột, hoặc hai quân domino ngang phủ chúng và cũng phủ hàng 0 và hàng 1 của cột 1. Khi đó ô $(1, 2)$ chỉ có thể chứa một quân domino ngang cùng với $(2, 2)$, và còn lại một bảng $n - 2$ cột bớt ô trên cùng bên trái. Điều này cho hệ thức truy hồi thứ hai. Các giá trị ban đầu đến từ các bảng nhỏ: bảng $3 \times 1$ bớt một ô là một quân domino dọc, và bảng $3 \times 2$ bớt một ô có 5 ô.
 
 Hệ thức truy hồi thứ nhất cho $2 g(n - 1) = f(n) - f(n - 2)$, và thay $n$ bằng $n - 2$ cũng có $2 g(n - 3) = f(n - 2) - f(n - 4)$. Hệ thức truy hồi thứ hai cho $n - 1$ cho $2 g(n - 1) - 2 g(n - 3) = 2 f(n - 2)$. Thay vào: $f(n) - 2 f(n - 2) + f(n - 4) = 2 f(n - 2)$, chính là hệ thức truy hồi cho $T(3, n)$. Các giá trị suy ra từ $f(0) = 1$ và $f(2) = 3$.
+:::
+
+::: lean prop:tile-three-by-n
 :::
 
 ::: figure fig:tile-three-by-n {fig=d11-tile-three-by-n}

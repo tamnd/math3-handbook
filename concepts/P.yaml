@@ -317,6 +317,17 @@
     en: [exponential distributions, exponential law]
   home: P1/06-continuous-distributions/02-cl-exponential
   prerequisites: [density, exponential-function]
+# The rate λ of an exponential law, of a gamma law and of a Poisson process. vi: "cường độ", never "tốc độ"
+# (docs/vi-terms-audit.md, section 4). "tốc độ" stays for a rate of convergence, "tốc độ mũ" and "hàm tốc độ".
+# No home yet: no English section prints the rate in bold.
+- id: exponential-rate
+  term:
+    en: rate of an exponential law
+    vi: cường độ
+  forms:
+    en: [rate of a Poisson process, rate of a gamma law]
+    vi: [cường độ của phân phối mũ, cường độ của quá trình Poisson, cường độ của phân phối gamma]
+  prerequisites: [exponential-distribution]
 - id: normal-distribution
   term:
     en: normal distribution
@@ -2395,3 +2406,72 @@
     en: [Bochner theorem]
   home: P3/06-characteristic-functions/08-chf-vectors
   prerequisites: [characteristic-function]
+- id: triangular-array
+  term:
+    en: triangular array
+    vi: mảng tam giác
+  forms:
+    en: [triangular arrays]
+  home: P3/07-lindeberg-feller/01-lind-arrays
+  prerequisites: [independent-random-variables, variance]
+- id: lindeberg-condition
+  term:
+    en: Lindeberg's condition
+    vi: điều kiện Lindeberg
+  forms:
+    en: [Lindeberg condition]
+  home: P3/07-lindeberg-feller/02-lind-condition
+  prerequisites: [triangular-array, variance]
+- id: lyapunov-condition
+  term:
+    en: Lyapunov's condition
+    vi: điều kiện Lyapunov
+  forms:
+    en: [Lyapunov condition]
+  home: P3/07-lindeberg-feller/02-lind-condition
+  prerequisites: [triangular-array, moment]
+- id: lindeberg-feller-theorem
+  term:
+    en: Lindeberg-Feller theorem
+    vi: định lý Lindeberg-Feller
+  home: P3/07-lindeberg-feller/03-lind-theorem
+  prerequisites: [lindeberg-condition, characteristic-function, convergence-in-distribution, standardized-sum]
+- id: gaussian-random-vector
+  term:
+    en: Gaussian vector
+    vi: vectơ Gauss
+  forms:
+    en: [Gaussian vectors, Gaussian random vector, Gaussian random vectors]
+  home: P3/07-lindeberg-feller/05-lind-multivariate
+  prerequisites: [random-vector, characteristic-function, positive-semidefinite, normal-distribution]
+  mathlib: ProbabilityTheory.multivariateGaussian
+- id: berry-esseen-theorem
+  term:
+    en: Berry-Esseen theorem
+    vi: định lý Berry-Esseen
+  home: P3/07-lindeberg-feller/06-lind-berry-esseen
+  prerequisites: [characteristic-function, distribution-function, standardized-sum]
+- id: stable-law
+  term:
+    en: stable law
+    vi: luật ổn định
+  forms:
+    en: [stable laws, stable distribution, stable distributions]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [characteristic-function, convergence-in-distribution]
+- id: domain-of-attraction
+  term:
+    en: domain of attraction
+    vi: miền hấp dẫn
+  forms:
+    en: [domains of attraction]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [stable-law, convergence-in-distribution]
+- id: infinitely-divisible-law
+  term:
+    en: infinitely divisible law
+    vi: luật khả phân vô hạn
+  forms:
+    en: [infinitely divisible laws, infinitely divisible distribution]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [characteristic-function, poisson-distribution]

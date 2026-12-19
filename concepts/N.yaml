@@ -845,18 +845,31 @@
     vi: phương pháp Newton
   home: N1/13-numerical/04-num-newton
   prerequisites: [limit-of-sequence, bisection-method]
+# A quadrature rule for an integral. vi: "công thức hình thang", never "quy tắc hình thang" (docs/vi-terms-audit.md, section 4).
 - id: trapezoidal-rule
   term:
     en: trapezoidal rule
     vi: công thức hình thang
   home: N1/13-numerical/05-num-quadrature
   prerequisites: [function, interval]
+# A quadrature rule for an integral. vi: "công thức Simpson", never "quy tắc Simpson".
 - id: simpson-rule
   term:
     en: Simpson's rule
     vi: công thức Simpson
   home: N1/13-numerical/05-num-quadrature
   prerequisites: [trapezoidal-rule]
+# A quadrature rule for an integral (and, in C1, the explicit and implicit midpoint ODE methods). vi: "công thức
+# trung điểm", never "quy tắc trung điểm". It is not S.yaml midpoint-formula, the coordinates of a midpoint, which has
+# the same vi words; the context shows which one is meant. No home yet: no English section prints it in bold.
+- id: midpoint-rule
+  term:
+    en: midpoint rule
+    vi: công thức trung điểm
+  forms:
+    en: [midpoint rules, explicit midpoint rule, implicit midpoint rule]
+    vi: [công thức trung điểm hiện, công thức trung điểm ẩn]
+  prerequisites: [function, interval]
 - id: richardson-extrapolation
   term:
     en: Richardson extrapolation
@@ -6384,10 +6397,10 @@
 - id: dominated-convergence-theorem
   term:
     en: dominated convergence theorem
-    vi: định lý hội tụ bị chặn
+    vi: định lý hội tụ bị trội
   forms:
     en: [dominated convergence]
-    vi: [hội tụ bị chặn]
+    vi: [hội tụ bị trội]
   home: N6/06-convergence-theorems/04-mct-dominated
   prerequisites: [fatou-lemma, integrable-function-measure]
   mathlib: MeasureTheory.tendsto_integral_of_dominated_convergence
@@ -7367,3 +7380,44 @@
   home: N10/11-ergodic-basics/06-erg-recurrence
   prerequisites: [omega-limit-set, forward-orbit]
   mathlib: none
+# N6 Measure, Chapter 11
+- id: critical-value-measure-zero
+  term:
+    en: Sard's theorem for maps of $\mathbb{R}^n$ into $\mathbb{R}^n$
+    vi: định lý Sard cho ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^n$
+  forms:
+    en: [Sard's theorem in R^n]
+    vi: [định lý Sard trong R^n]
+  home: N6/11-change-of-variables-rn/02-cvar-cubes
+  prerequisites: [jacobian-determinant, class-c1-rn, lebesgue-measure]
+  mathlib: MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero
+- id: surface-measure
+  term:
+    en: surface measure
+    vi: độ đo mặt
+  forms:
+    en: [surface measures, surface measure on the sphere]
+    vi: [các độ đo mặt, độ đo mặt trên mặt cầu]
+  home: N6/11-change-of-variables-rn/04-cvar-polar
+  prerequisites: [lebesgue-measure, borel-set, euclidean-norm]
+  mathlib: MeasureTheory.Measure.toSphere
+- id: polar-integration-formula
+  term:
+    en: integration in polar coordinates
+    vi: tích phân trong tọa độ cực
+  forms:
+    en: [polar integration formula, formula for integration in polar coordinates]
+    vi: [công thức tích phân trong tọa độ cực]
+  home: N6/11-change-of-variables-rn/04-cvar-polar
+  prerequisites: [surface-measure, product-measure, polar-coordinates]
+  mathlib: MeasureTheory.Measure.measurePreserving_homeomorphUnitSphereProd
+- id: radial-function
+  term:
+    en: radial
+    vi: xuyên tâm
+  forms:
+    en: [radial function, radial functions]
+    vi: [hàm xuyên tâm, các hàm xuyên tâm]
+  home: N6/11-change-of-variables-rn/04-cvar-polar
+  prerequisites: [euclidean-norm]
+  mathlib: MeasureTheory.integral_fun_norm_addHaar

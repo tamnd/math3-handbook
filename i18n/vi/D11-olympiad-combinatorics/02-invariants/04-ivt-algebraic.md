@@ -1,7 +1,7 @@
 ---
 title: "Bất biến đại số"
 source: content/D11-olympiad-combinatorics/02-invariants/04-ivt-algebraic.md
-source_hash: "d49004a4"
+source_hash: "63f0bdf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho một nước đi trên một bảng số xóa $a$ và $b$ và viết $a + b
 Khẳng định thứ nhất là đẳng thức ở trên: các thừa số khác của tích không thay đổi. Lúc đầu tích là
 $$ \Bigl(1 + \frac11\Bigr)\Bigl(1 + \frac12\Bigr) \cdots \Bigl(1 + \frac1n\Bigr) = \frac21 \cdot \frac32 \cdots \frac{n+1}{n} = n + 1 . $$
 Lúc cuối bảng chứa một số $x$, và tích là $1 + x$. Vậy $1 + x = n + 1$, và $x = n$.
+:::
+
+::: lean prop:ivt-product-board
 :::
 
 Ở đây bất biến làm được nhiều hơn là cấm các đích: lúc cuối trạng thái là một số, và bất biến cố định số đó. Khi các trạng thái cuối có ít tự do như vậy, một bất biến cho ngay đáp số.

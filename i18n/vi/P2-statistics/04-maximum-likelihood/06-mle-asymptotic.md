@@ -41,13 +41,13 @@ Vậy mẫu số dần tới $I(\theta_0) > 0$ theo xác suất. Theo [[slutsky-
 Chứng minh cho thấy cơ chế. Hàm điểm tại giá trị thật là tổng của các số hạng độc lập, nên nó xấp xỉ chuẩn với phương sai $nI$. Hệ số góc của hàm điểm xấp xỉ hằng số $-nI$, nên nghiệm $\hat\theta_n$ của hàm điểm xấp xỉ $\theta_0 + \frac{S_n(\theta_0)}{nI(\theta_0)}$. Sai số là một biến chuẩn chia cho $nI$, với phương sai $\frac{nI}{(nI)^2} = \frac{1}{nI}$.
 
 ::: example ex:mle-exponential-asymptotic
-Với tốc độ của phân phối mũ, $\ln f = \ln\lambda - \lambda x$ và $\frac{\partial^2}{\partial\lambda^2} \ln f = -\frac{1}{\lambda^2}$, nên $I(\lambda) = \frac{1}{\lambda^2}$. Đạo hàm cấp ba là $\frac{2}{\lambda^3}$, bị chặn gần mọi $\lambda_0 > 0$. Vậy MLE $\hat\lambda_n = \frac{1}{\bar X_n}$ có $\sqrt n(\hat\lambda_n - \lambda) \to \mathcal N(0, \lambda^2)$. Với $n = 50$ và $\lambda = 1$, độ lệch chuẩn của $\hat\lambda$ khoảng $\frac{1}{\sqrt{50}} \approx 0.141$.
+Với cường độ của phân phối mũ, $\ln f = \ln\lambda - \lambda x$ và $\frac{\partial^2}{\partial\lambda^2} \ln f = -\frac{1}{\lambda^2}$, nên $I(\lambda) = \frac{1}{\lambda^2}$. Đạo hàm cấp ba là $\frac{2}{\lambda^3}$, bị chặn gần mọi $\lambda_0 > 0$. Vậy MLE $\hat\lambda_n = \frac{1}{\bar X_n}$ có $\sqrt n(\hat\lambda_n - \lambda) \to \mathcal N(0, \lambda^2)$. Với $n = 50$ và $\lambda = 1$, độ lệch chuẩn của $\hat\lambda$ khoảng $\frac{1}{\sqrt{50}} \approx 0.141$.
 :::
 
 Ở đây phân phối chính xác đã biết, cho phép ta kiểm tra phép xấp xỉ. Tổng $G = \sum_i X_i$ có phân phối $\operatorname{Gamma}(n, \lambda)$, và $\hat\lambda = \frac nG$. Với $n = 50$ và $\lambda = 1$, trung bình chính xác của $\hat\lambda$ là $\frac{n}{n-1} \approx 1.020$ và độ lệch chuẩn chính xác là $0.147$. @fig:mle-asymptotic so sánh phân phối chính xác của $Z = \sqrt{50}(\hat\lambda - 1)$ với giới hạn chuẩn.
 
 ::: figure fig:mle-asymptotic {fig=p2-mle-asymptotic width=1}
-Phân phối chính xác của $Z = \sqrt{50}\,(\hat\lambda - 1)$ với MLE của tốc độ của một phân phối mũ với $\lambda = 1$ và $n = 50$, theo các nhóm có độ rộng 0.5, tính từ phân phối gamma. Đường cong là giới hạn chuẩn $\mathcal N(0, 1)$. Phân phối chính xác lệch về bên phải.
+Phân phối chính xác của $Z = \sqrt{50}\,(\hat\lambda - 1)$ với MLE của cường độ của một phân phối mũ với $\lambda = 1$ và $n = 50$, theo các nhóm có độ rộng 0.5, tính từ phân phối gamma. Đường cong là giới hạn chuẩn $\mathcal N(0, 1)$. Phân phối chính xác lệch về bên phải.
 :::
 
 ::: pitfall pit:mle-asymptotic-tails (Giới hạn chuẩn tệ nhất ở các đuôi)

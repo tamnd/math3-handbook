@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.21pt" height="164.31pt" viewBox="0 0 320.21 164.31">
 <!-- figure n3-leb-opening from figs/N3/n3-leb-opening.py, function opening; fig:leb-opening -->
-<metadata id="m3-figure">{"name": "n3-leb-opening", "source": "figs/N3/n3-leb-opening.py", "function": "opening", "labels": ["fig:leb-opening"], "sha256": "01346712aef4ea1fa94bc56c78f36460f99274b3812406e09a444754bd4b7631", "alt": "A number line from 0 to 1 with ten dots at the first rationals. Above it, ten rows: row k holds a short horizontal bar centred at the k-th rational, and the bars halve in length from row to row, from 1/4 in row 1 to about 1/2000 in row 10."}</metadata>
+<metadata id="m3-figure">{"name": "n3-leb-opening", "source": "figs/N3/n3-leb-opening.py", "function": "opening", "labels": ["fig:leb-opening"], "sha256": "b47c405f8973142a9e3de5c40077ee289a5c1a531bbaa1b6f5e6f17b88d73be6", "alt": "A number line from 0 to 1 with ten dots at the first rationals. Above it, ten rows: row k holds a short horizontal bar centred at the k-th rational, and the bars halve in length from row to row, from 1/4 in row 1 to about 1/2000 in row 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -37,7 +37,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 41.47 -144.51 L 41.47 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 134.34 -144.51 L 134.34 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 227.17 -144.51 L 227.17 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.97 -130.4 L 42.95 -130.4 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.97 -79.99 L 42.95 -79.99 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.97 -17.01 L 42.95 -17.01 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
 <path fill="none" stroke-width="2.192" stroke="#1d4ed8" stroke-miterlimit="10" d="M 18.26 -130.4 L 64.69 -130.4 " transform="matrix(0.996, 0, 0, -0.996, -1.782, 2.234)"/>
@@ -85,9 +84,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="222.594" y="153.727"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="31.542" y="134.489"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="31.542" y="84.276"/>

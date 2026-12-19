@@ -31,7 +31,8 @@ def dense(a, b):
     for f in FR:
         a.tick((float(f), 0), (0, 1), length=18.0 / f.denominator ** 0.8, color="accent")
     for f in (Fraction(0), Fraction(1, 2), Fraction(1)):
-        a.label((float(f), 0), str(f), pos="below", size="footnotesize", gap=4)
+        # The ticks at 0 and 1 are the longest, so their labels sit lower.
+        a.label((float(f), 0), str(f), pos="below", size="footnotesize", gap=11 if f.denominator == 1 else 4)
     a.caption = r"$p/q$ in $[0, 1]$, $q \le 8$"
 
     b.view(-0.1, 1.1, -0.1, 1.1)

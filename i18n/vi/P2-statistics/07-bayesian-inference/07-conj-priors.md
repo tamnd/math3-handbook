@@ -72,5 +72,5 @@ Các hậu nghiệm từ ba tiên nghiệm: đều (nét liền), Jeffreys (nét
 
 ::: check chk:conj-priors
 1. Tiên nghiệm $\pi(\mu) = 1$ cho một kỳ vọng của phân phối chuẩn có chính quy không? Hậu nghiệm của nó có chính quy không?
-2. Tìm tiên nghiệm Jeffreys cho tốc độ $\lambda$ của một mô hình mũ, trong đó $I(\lambda) = \frac{1}{\lambda^2}$.
+2. Tìm tiên nghiệm Jeffreys cho cường độ $\lambda$ của một mô hình mũ, trong đó $I(\lambda) = \frac{1}{\lambda^2}$.
 :::

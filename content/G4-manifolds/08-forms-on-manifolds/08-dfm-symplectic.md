@@ -73,7 +73,7 @@ The theorem has a converse. Let $X$ be a field with $\mathcal{L}_X \omega = 0$. 
 
 ## Hamiltonian systems {#sec:dfm-symplectic-link-n4 link=N4}
 
-N4 wrote a [[hamiltonian-system|Hamiltonian system]] on an open set of $\mathbb{R}^{2m}$ as $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian). With $\mathbf{u} = q$ and $\mathbf{v} = p$, it is @eq:dfm-hamilton-equations. The matrix $J$ is the matrix of $\omega$ in the basis $\partial_q$, $\partial_p$, up to sign, and the fact of N4 that $H$ is constant along solutions is part 1 of @thm:dfm-hamiltonian-flow. The form version works on any symplectic manifold, such as $S^2$ or $T^*S^1$, where no global coordinates exist. C8, Classical Mechanics, builds mechanics on this picture, and G16, Symplectic Geometry, studies symplectic manifolds for their own sake.
+N4 wrote a [[hamiltonian-system|Hamiltonian system]] on an open set of $\mathbb{R}^{2m}$ as $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian), with $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ and $\mathbf{u}' = \partial H / \partial \mathbf{v}$, $\mathbf{v}' = -\partial H / \partial \mathbf{u}$. With $\mathbf{u} = q$ and $\mathbf{v} = p$, it is @eq:dfm-hamilton-equations. The matrix $J$ is the matrix of $\omega$ in the basis $\partial_q$, $\partial_p$, up to sign, and the fact of N4 that $H$ is constant along solutions is part 1 of @thm:dfm-hamiltonian-flow. The form version works on any symplectic manifold, such as $S^2$ or $T^*S^1$, where no global coordinates exist. C8, Classical Mechanics, builds mechanics on this picture, and G16, Symplectic Geometry, studies symplectic manifolds for their own sake.
 
 ::: check chk:dfm-symplectic
 1. Compute $X_H$ for $H = \frac12 (q^2 + p^2)$ on $\mathbb{R}^2$ with $\omega = dq \wedge dp$, and describe its flow.

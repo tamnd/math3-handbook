@@ -89,7 +89,7 @@ Ba điều kiện đơn giản bảo đảm tính khả tích đều. Hai điề
 :::
 
 ::: proof
-Với một biến khả tích $Y$, ta có $Y \mathbf{1}\{Y > K\} \to 0$ hầu chắc chắn khi $K \to \infty$, và biến này bị chặn bởi $Y$, nên $\mathbb{E}[Y \mathbf{1}\{Y > K\}] \to 0$ theo định lý hội tụ bị chặn. Lấy giá trị lớn nhất trên họ hữu hạn, ta được phần 1. Với phần 2, $|X_i| \mathbf{1}\{|X_i| > K\} \le Y \mathbf{1}\{Y > K\}$, nên mỗi kỳ vọng đuôi không vượt quá kỳ vọng đuôi của $Y$. Với phần 3, trên biến cố $\{|X_i| > K\}$ ta có $|X_i| \le |X_i|^p / K^{p - 1}$, nên
+Với một biến khả tích $Y$, ta có $Y \mathbf{1}\{Y > K\} \to 0$ hầu chắc chắn khi $K \to \infty$, và biến này bị chặn bởi $Y$, nên $\mathbb{E}[Y \mathbf{1}\{Y > K\}] \to 0$ theo định lý hội tụ bị trội. Lấy giá trị lớn nhất trên họ hữu hạn, ta được phần 1. Với phần 2, $|X_i| \mathbf{1}\{|X_i| > K\} \le Y \mathbf{1}\{Y > K\}$, nên mỗi kỳ vọng đuôi không vượt quá kỳ vọng đuôi của $Y$. Với phần 3, trên biến cố $\{|X_i| > K\}$ ta có $|X_i| \le |X_i|^p / K^{p - 1}$, nên
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}|X_j|^p}{K^{p - 1}} \to 0 . $$
 :::
 

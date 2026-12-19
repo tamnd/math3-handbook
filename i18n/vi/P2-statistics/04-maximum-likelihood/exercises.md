@@ -11,7 +11,7 @@ Tìm MLE trong mỗi trường hợp, và kiểm tra bằng đạo hàm cấp ha
 
 1. Các phép thử Bernoulli với 7 lần thành công trong 20 lần.
 2. Các số đếm Poisson 2, 0, 3, 1, 1, 4, 2, 3.
-3. Tuổi thọ của bốn cục pin, tính bằng năm, được mô hình hóa bằng phân phối mũ với tốc độ $\lambda$: 3.1, 5.4, 2.2, 4.3.
+3. Tuổi thọ của bốn cục pin, tính bằng năm, được mô hình hóa bằng phân phối mũ với cường độ $\lambda$: 3.1, 5.4, 2.2, 4.3.
 :::
 
 ::: exercise exr:mle-uniform-max {level=1}
@@ -75,7 +75,7 @@ Trong một quần thể ở trạng thái cân bằng, các kiểu gen AA, Aa v
 ::: exercise exr:mle-gamma-compute {level=2 compute=true}
 Dùng gói `examples/P2/mle`.
 
-1. Rút 100 giá trị bằng `GammaSample` từ phân phối gamma với hình dạng 2.5 và tốc độ 1, với một hạt giống cố định. Khớp chúng bằng `GammaFit`, và chạy `Newton` trên `GammaProfile` có và không có hàm thông tin. So sánh các đường đi.
+1. Rút 100 giá trị bằng `GammaSample` từ phân phối gamma với hình dạng 2.5 và cường độ 1, với một hạt giống cố định. Khớp chúng bằng `GammaFit`, và chạy `Newton` trên `GammaProfile` có và không có hàm thông tin. So sánh các đường đi.
 2. Lặp lại 2000 lần. So sánh phương sai của $\hat a$ với công thức $\frac{a}{n(a\psi'(a) - 1)}$.
 3. Tính ước lượng mômen $\frac{m^2}{v}$ trên cùng các mẫu, và so sánh phương sai của nó với công thức $\frac{2a(a+1)}{n}$ từ phương pháp delta. Ước lượng nào tốt hơn, và tốt hơn bao nhiêu?
 :::
@@ -92,7 +92,7 @@ Dùng gói `examples/P2/mle`.
 :::
 
 ::: exercise exr:mle-exponential-asymptotic {level=3}
-Cho $X_1, \dots, X_n$ có phân phối mũ với tốc độ $\lambda$, và $\hat\lambda_n = \frac{1}{\bar X_n}$.
+Cho $X_1, \dots, X_n$ có phân phối mũ với cường độ $\lambda$, và $\hat\lambda_n = \frac{1}{\bar X_n}$.
 
 1. Tìm phân phối tiệm cận của $\sqrt n(\hat\lambda_n - \lambda)$ từ định lý giới hạn trung tâm và phương pháp delta, rồi một lần nữa từ @thm:mle-asymptotic-normal.
 2. Dùng việc $G = \sum_i X_i$ có phân phối $\operatorname{Gamma}(n, \lambda)$, chứng minh rằng $E \hat\lambda_n = \frac{n\lambda}{n-1}$ và $\operatorname{Var} \hat\lambda_n = \frac{n^2 \lambda^2}{(n-1)^2(n-2)}$ với $n \ge 3$.

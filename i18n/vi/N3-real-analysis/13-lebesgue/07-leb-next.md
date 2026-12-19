@@ -15,7 +15,7 @@ Cho $f_1 \le f_2 \le \dots$ hầu khắp nơi là các hàm khả tích Lebesgue
 $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::
 
-::: theorem thm:leb-dominated-convergence (Hội tụ bị chặn)
+::: theorem thm:leb-dominated-convergence (Hội tụ bị trội)
 Cho $f_n$ là các hàm khả tích Lebesgue trên $[a, b]$ với $f_n \to f$ hầu khắp nơi. Giả sử có một hàm khả tích Lebesgue $g$ với $|f_n| \le g$ hầu khắp nơi với mọi $n$. Khi đó $f$ khả tích Lebesgue, và
 $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::

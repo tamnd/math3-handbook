@@ -32,6 +32,9 @@ Now take the board less its top left cell, as on the right of @fig:tile-three-by
 The first recurrence gives $2 g(n - 1) = f(n) - f(n - 2)$, and with $n - 2$ in place of $n$ also $2 g(n - 3) = f(n - 2) - f(n - 4)$. The second recurrence for $n - 1$ gives $2 g(n - 1) - 2 g(n - 3) = 2 f(n - 2)$. Substitute: $f(n) - 2 f(n - 2) + f(n - 4) = 2 f(n - 2)$, which is the recurrence for $T(3, n)$. The values follow from $f(0) = 1$ and $f(2) = 3$.
 :::
 
+::: lean prop:tile-three-by-n
+:::
+
 ::: figure fig:tile-three-by-n {fig=d11-tile-three-by-n}
 The cases of @prop:tile-three-by-n. Left: the three ways to cover the left column of the full $3 \times n$ board, which leave $f(n - 2)$, $g(n - 1)$ and $g(n - 1)$ tilings. Right: the two ways to cover the left column of the board less its top left cell, which leave $f(n - 1)$ and $g(n - 2)$ tilings.
 :::

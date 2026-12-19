@@ -135,7 +135,7 @@ Cho $X \sim \operatorname{Bin}(n, p)$.
 ::: exercise exr:dl-horse-kicks-corps {level=4 source=bortkiewicz1898}
 Bortkiewicz gộp 10 quân đoàn trong 20 năm [@bortkiewicz1898]. Nếu các quân đoàn có rủi ro khác nhau, số đếm của một quân đoàn-năm sẽ là một hỗn hợp các phân phối Poisson.
 
-1. Cho $\Lambda$ là một tốc độ ngẫu nhiên với các giá trị $\lambda_1, \ldots, \lambda_m$ và các xác suất $w_1, \ldots, w_m$. Khi biết $\Lambda = \lambda_j$, cho $X$ có phân phối $\operatorname{Poisson}(\lambda_j)$. Chứng minh rằng $\mathbb{E}[X] = \mathbb{E}[\Lambda]$ và $\operatorname{Var}(X) = \mathbb{E}[\Lambda] + \operatorname{Var}(\Lambda)$.
+1. Cho $\Lambda$ là một cường độ ngẫu nhiên với các giá trị $\lambda_1, \ldots, \lambda_m$ và các xác suất $w_1, \ldots, w_m$. Khi biết $\Lambda = \lambda_j$, cho $X$ có phân phối $\operatorname{Poisson}(\lambda_j)$. Chứng minh rằng $\mathbb{E}[X] = \mathbb{E}[\Lambda]$ và $\operatorname{Var}(X) = \mathbb{E}[\Lambda] + \operatorname{Var}(\Lambda)$.
 2. Dữ liệu có trung bình mẫu 0.61 và phương sai mẫu 0.6079. Phần 1 gợi ý điều gì về độ phân tán của rủi ro giữa các quân đoàn?
 3. Tìm bảng của Bortkiewicz theo từng quân đoàn và từng năm, trong cuốn sách hoặc trong một nghiên cứu sau này về nó. Khớp một phân phối Poisson cho từng quân đoàn, và thảo luận xem các quân đoàn có khác nhau không. Một câu trả lời đầy đủ cần một kiểm định từ giáo trình thống kê, nên bạn hãy trình bày lập luận của mình và các giới hạn của nó.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Những quá trình phải dừng"
 source: content/D11-olympiad-combinatorics/03-monovariants/02-mono-must-stop.md
-source_hash: "52955555"
+source_hash: "9ea349ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $f$ là một hàm từ các trạng thái của một quá trình vào các
 Giả sử một dãy nước đi $s = s_0, s_1, s_2, \dots$ nào đó không bao giờ dừng. Tập $\{f(s_0), f(s_1), f(s_2), \dots\}$ là một tập khác rỗng các số tự nhiên, nên theo [[well-ordering-principle|nguyên lý sắp thứ tự tốt]] nó có một [[least-element|phần tử nhỏ nhất]], chẳng hạn $f(s_m)$. Nhưng một nước đi đưa $s_m$ tới $s_{m+1}$, nên $f(s_{m+1}) < f(s_m)$, và $f(s_m)$ không phải là nhỏ nhất. Mâu thuẫn này chỉ ra rằng mọi dãy nước đi đều dừng.
 
 Về cận, một số tự nhiên giảm thì giảm ít nhất 1. Sau $m$ nước đi, $f(s_m) \le f(s) - m$, và $f(s_m) \ge 0$, nên $m \le f(s)$.
+:::
+
+::: lean thm:mono-stops
 :::
 
 Định lý này là lý do một vòng lặp trong một chương trình kết thúc, như trong D1 Chương 16. Một số tự nhiên nào đó, chẳng hạn độ dài của phần danh sách còn phải đọc, giảm ở mỗi lượt của vòng lặp. @fig:mono-stop vẽ một đơn biến như một cầu thang. Nó phải đi xuống ở mỗi bước, và sàn 0 chặn nó lại.
