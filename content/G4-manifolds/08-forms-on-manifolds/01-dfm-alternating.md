@@ -249,7 +249,7 @@ func minor(rows []int, v [][]float64) float64 {
 }
 ```
 
-The tests of the package check the rules of this section exactly, on polynomials with integer coefficients. The value of $dx \wedge dy$ on the vectors of @fig:dfm-wedge is $2.75$, and $-2.75$ for the swapped pair. On $30$ random triples of forms on $\mathbb{R}^4$ the wedge is associative and satisfies rule 3. The square @eq:dfm-square comes out as $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, and on $20$ random pairs the interior product satisfies @eq:dfm-interior-antiderivation and $i_X i_X = 0$.
+The tests of the package check the rules of this section exactly, on polynomials with integer coefficients. The value of $dx \wedge dy$ on the vectors of @fig:dfm-wedge is $2.75$, and $-2.75$ for the swapped pair. On $30$ random triples of forms on $\mathbb{R}^4$ the wedge is associative and satisfies rule 3. The square @eq:dfm-square comes out as $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, and on $20$ random pairs the interior product satisfies @eq:dfm-interior-antiderivation and $i_v i_v = 0$.
 
 ## The exterior power of A2 {#sec:dfm-alternating-link-a2 link=A2}
 

@@ -3,7 +3,7 @@
 Three panels. (a) The unit sphere S^2 with the coordinate cell of the spherical coordinates x = sin phi cos theta,
 y = sin phi sin theta, z = cos phi given by pi/3 <= phi <= pi/2 (from the equator up to the latitude 30 degrees)
 and pi/6 <= theta <= pi/3, with the vectors d/d phi and d/d theta at its upper left corner. (b) The same cell in
-the chart (theta, phi), a rectangle; its area on the sphere is the integral
+the chart (phi, theta), drawn with theta across and phi up, a rectangle; its area on the sphere is the integral
 of sin phi d phi d theta over it, pi/12. (c) The same cell in the stereographic chart from the north pole, the part
 of the annulus 1 <= r <= sqrt 3 between the angles pi/6 and pi/3; its area on the sphere is the integral of
 4/(1 + u^2 + v^2)^2 du dv over it, again pi/12.

@@ -41,7 +41,7 @@ By @eq:dfm-maxwell-df with $E$ and $B$ replaced, $d{\star}F$ has the coefficient
 $$ \operatorname{div} E = \rho , \qquad \operatorname{curl} B - \partial_t E = J . $$
 These are Gauss's law and the law of Ampère with Maxwell's correction. Since $d^2 = 0$, the equation $d{\star}F = j$ forces $dj = 0$. A short computation gives
 $$ dj = -(\partial_t \rho + \operatorname{div} J) \, dx \wedge dy \wedge dz \wedge dt , $$ {#eq:dfm-charge}
-so $dj = 0$ is the conservation of charge, $\partial_t \rho + \operatorname{div} J = 0$. The term $\partial_t E$, Maxwell's displacement current, makes the equations consistent with this law. He introduced it in 1861, from a mechanical model of the medium.
+so $dj = 0$ is the conservation of charge, $\partial_t \rho + \operatorname{div} J = 0$. The term $\partial_t E$, Maxwell's displacement current, makes the equations consistent with this law. He introduced it in 1861 and 1862, in Part III of "On Physical Lines of Force", from a mechanical model of the medium.
 
 A static point charge $q$ at the origin has the field $E = q \, p / (4\pi r^3)$ and $B = 0$. At a fixed time, the part of ${\star}F$ on space is the flux form of $E$, which is $q \sigma / 4\pi$ with $\sigma$ the closed form of @prop:dfm-area-form-closed. Its integral over each sphere about the origin is $q$, by the area $4\pi$ of $S^2$.
 
