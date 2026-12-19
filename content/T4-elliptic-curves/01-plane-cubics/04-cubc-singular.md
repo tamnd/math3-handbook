@@ -79,32 +79,13 @@ Over a field with $2 = 0$ every curve $y^2 = f(x)$ is singular. There $f_y = 0$,
 
 ## Finding singular points over a finite field
 
-Over $\mathbb{F}_p$ the singular points with coordinates in $\mathbb{F}_p$ can be found by trying every point, as in @alg:cubc-proj.
-
 ::: algorithm alg:cubc-singular (Singular points by the gradient)
 1. given a homogeneous cubic $F$ and a prime $p$
 2. for each point $[x : y : z]$ of $\mathbb{P}^2(\mathbb{F}_p)$, listed as in @alg:cubc-proj
 3. | if $F$, $F_X$, $F_Y$ and $F_Z$ all vanish at $(x, y, z)$ in $\mathbb{F}_p$, output $[x : y : z]$
 :::
 
-The derivatives are computed formally:
-
-```go file=examples/T4/cubic/cubic.go region=singular
-// SingularPoints returns the points of the curve f = 0 over F_p at which
-// the three partial derivatives vanish as well. It sees only the points
-// with coordinates in F_p, not those over an extension of F_p.
-func SingularPoints(f Cubic, p int64) []ProjPoint {
-    var out []ProjPoint
-    for _, q := range CurvePoints(f, p) {
-        if f.Grad(q.X, q.Y, q.Z, p) == [3]int64{} {
-            out = append(out, q)
-        }
-    }
-    return out
-}
-```
-
-The test of the package finds $[2 : 0 : 1]$ on the first curve over $\mathbb{F}_3$, $[1 : 0 : 1]$ on the third over $\mathbb{F}_2$, and none on the fourth over $\mathbb{F}_2$. For $y^2 = f(x)$ and $p$ odd no point is missed, since a multiple root of a cubic over $\mathbb{F}_p$ lies in $\mathbb{F}_p$ (@exr:cubc-weierstrass-smooth-proof).
+The function `SingularPoints` of the package does this, with the derivatives computed formally. Its test finds $[2 : 0 : 1]$ on the first curve over $\mathbb{F}_3$, $[1 : 0 : 1]$ on the third over $\mathbb{F}_2$, and none on the fourth over $\mathbb{F}_2$. For $y^2 = f(x)$ and $p$ odd no point is missed, since a multiple root of a cubic over $\mathbb{F}_p$ lies in $\mathbb{F}_p$ (@exr:cubc-weierstrass-smooth-proof).
 
 The discriminant also gives the shape of the real points. With three real roots $\Delta(f) > 0$. With one real root $\alpha$ and roots $\beta$, $\bar\beta$, the factor $(\beta - \bar\beta)^2$ is negative and the rest positive, so $\Delta(f) < 0$. The real curve lives where $f(x) \geq 0$: a half-line with one real root, and $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$ with three. So it has one piece, or an oval and an unbounded piece (@fig:cubc-shapes).
 

@@ -25,12 +25,10 @@ Here $O$ is the point at infinity of Section 1.2.
 
 After this chapter you can:
 
-- compute in the projective plane over any field, and find the points at infinity of a curve;
-- find intersection multiplicities, tangents and flexes;
-- find singular points with the gradient, and tell a node from a cusp;
-- decide whether $y^2 = f(x)$ is nonsingular from the discriminant of $f$;
-- compute $P * Q$ and $P + Q$ by hand, by formula and in Go;
-- parametrize a singular cubic, and prove that $y^2 = x^3 - x$ has no rational parametrization.
+- compute in the projective plane, and find intersection multiplicities, tangents and flexes;
+- find singular points, and decide from the discriminant whether $y^2 = f(x)$ is nonsingular;
+- compute $P * Q$ and $P + Q$ by hand and in Go;
+- prove that $y^2 = x^3 - x$ has no rational parametrization.
 
 ## Prerequisites
 

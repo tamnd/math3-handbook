@@ -252,6 +252,8 @@ symbols:
         scope: P2/05-interval-estimation
       - meaning: the ring of the continuous real functions on a space X, as C(X, R)
         scope: F6/02-functors
+      - meaning: the points of the curve C with coordinates in the field L
+        scope: T4
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -3594,6 +3596,8 @@ symbols:
     local:
       - meaning: the index I_p(w) of a vector field w at an isolated zero p
         scope: G3/10-global-gauss-bonnet
+      - meaning: the intersection multiplicity of the curve C and the line L at R
+        scope: T4
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -5133,10 +5137,6 @@ symbols:
     volume: T4
   - latex: 'O'
     meaning: 'the point [0 : 1 : 0] at infinity of a Weierstrass cubic'
-    volume: T4
-  - latex: 'I_{.}(., .)'
-    meaning: the intersection multiplicity of the curve C and the line L at R
-    concept: intersection-multiplicity
     volume: T4
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial

@@ -19,7 +19,7 @@ Write the homogeneous form $F$ of the fourth curve $y^2 + y = x^3 - x$. Find its
 :::
 
 ::: exercise exr:cubc-lean-point {level=1 lean=true}
-In Mathlib a Weierstrass curve over a ring is a structure `WeierstrassCurve` with the five coefficients $a_1, a_2, a_3, a_4, a_6$, and `WeierstrassCurve.Affine.Equation` says that a point satisfies its equation. Prove in Lean that $(3, 5)$ lies on $y^2 = x^3 - 2$. The lemma `WeierstrassCurve.Affine.equation_iff` turns the equation into the polynomial identity, and `norm_num` checks it.
+Prove in Lean that $(3, 5)$ lies on $y^2 = x^3 - 2$. In Mathlib `WeierstrassCurve` has the coefficients $a_1, a_2, a_3, a_4, a_6$, and `WeierstrassCurve.Affine.equation_iff` unfolds `WeierstrassCurve.Affine.Equation`.
 
 ```lean
 import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic
@@ -53,7 +53,7 @@ Let $P = (0, 0)$ on $y^2 + y = x^3 - x$. Continue @ex:cubc-e4-multiples: compute
 :::
 
 ::: exercise exr:cubc-chord-sequence {level=2 compute=true}
-Use `Multiples` from the package `examples/T4/cubic` to compute $P, 2P, \ldots, 10P$ for $P = (-2, 3)$ on $y^2 = x^3 + 17$, with exact rationals. Print the number of decimal digits of the denominator of the $x$-coordinate of each point. How fast does it grow? Check that each denominator is a perfect square.
+Use `Multiples` from `examples/T4/cubic` to compute $P, 2P, \ldots, 10P$ for $P = (-2, 3)$ on $y^2 = x^3 + 17$. How fast does the number of digits of the denominator of $x(nP)$ grow? Is each denominator a square?
 :::
 
 ::: exercise exr:cubc-singular-test-proof {level=3}
@@ -69,7 +69,7 @@ Prove @prop:cubc-weierstrass-smooth. Then show that a multiple root of a cubic $
 :::
 
 ::: exercise exr:cubc-bezout-conic-param {level=3}
-Let $K$ be a field with $2 \neq 0$, $S$ a symmetric invertible $3 \times 3$ matrix, $G(v) = v^{\mathsf T}Sv$, $[p_0]$ a point of the conic $Q : G = 0$, and $W$ a plane not containing $p_0$. Prove the claims made about the map $\varphi$ of @sec:cubc-intersection.
+Prove the claims made about the map $\varphi$ of @sec:cubc-intersection, over any field with $2 \neq 0$.
 
 1. No line is contained in $Q$.
 2. $\varphi(s, t)$ lies on $Q$, and it is not 0 for $(s, t) \neq (0, 0)$.
