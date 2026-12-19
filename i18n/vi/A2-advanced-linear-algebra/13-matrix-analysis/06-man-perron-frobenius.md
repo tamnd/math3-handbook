@@ -1,7 +1,7 @@
 ---
 title: Ma trận không âm
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/06-man-perron-frobenius.md
-source_hash: "54e90d3c"
+source_hash: "5def3d39"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta viết $A \ge 0$ khi mọi phần tử của $A$ ít nhất bằng $0$, và $
 
 ::: definition def:man-irreducible (Ma trận bất khả quy)
 Ta gọi một ma trận vuông $A \ge 0$ là một **ma trận bất khả quy** nếu với mọi $i$ và $j$, kể cả với $i = j$, đồ thị của nó có một đường đi độ dài ít nhất 1 từ $j$ tới $i$.
+:::
+
+::: lean def:man-irreducible
 :::
 
 ::: definition def:man-primitive (Ma trận nguyên thủy)

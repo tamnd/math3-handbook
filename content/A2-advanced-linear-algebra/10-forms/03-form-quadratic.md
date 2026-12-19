@@ -12,6 +12,9 @@ $$ B_Q(u, v) = Q(u + v) - Q(u) - Q(v) $$
 is a bilinear form. Two quadratic forms $Q$ and $Q'$ on $F^n$ are [equivalent quadratic forms]{.idx} when $Q'(x) = Q(Px)$ for an invertible matrix $P$.
 :::
 
+::: lean def:form-quadratic-field
+:::
+
 The form $B_Q$ is symmetric. In coordinates a quadratic form is a homogeneous polynomial of degree 2, $Q(x) = \sum_{i \le j} c_{ij}x_ix_j$ (@exr:form-quadratic-polynomial). Each symmetric bilinear form $B$ gives the quadratic form $Q(v) = B(v, v)$, and then $B_Q = 2B$. When we can divide by 2, this goes both ways.
 
 ::: theorem thm:form-polarization (Polarization)

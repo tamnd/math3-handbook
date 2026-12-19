@@ -1,7 +1,7 @@
 ---
 title: Dạng thay phiên
 source: content/A2-advanced-linear-algebra/10-forms/06-form-alternating.md
-source_hash: "e243728d"
+source_hash: "ca0392ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Diện tích có hướng $u_1v_2 - u_2v_1$ của mặt phẳng bằng 0 khi $u 
 
 ::: definition def:form-alternating (Dạng thay phiên)
 Một dạng song tuyến tính $B$ trên $V$ là một **dạng thay phiên** khi $B(v, v) = 0$ với mọi $v$ trong $V$.
+:::
+
+::: lean def:form-alternating
 :::
 
 Một dạng thay phiên là phản đối xứng. Để thấy điều này, khai triển $0 = B(u + v, u + v) = B(u, u) + B(u, v) + B(v, u) + B(v, v) = B(u, v) + B(v, u)$. Ngược lại, một dạng phản đối xứng có $B(v, v) = -B(v, v)$, nên $2B(v, v) = 0$, và nó thay phiên khi $1 + 1 \neq 0$. Trong đặc số 2, phản đối xứng có nghĩa là đối xứng, và các dạng thay phiên là các dạng đối xứng có đường chéo bằng không. Viết bằng ma trận, $B$ thay phiên đúng khi $A^{\mathsf T} = -A$ và mọi phần tử đường chéo bằng 0.

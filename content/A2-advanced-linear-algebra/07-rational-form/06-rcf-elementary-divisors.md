@@ -19,6 +19,9 @@ Apply this to each block of the rational canonical form.
 Let $A$ have the invariant factors $d_1, \dots, d_s$. Write each $d_i$ as a product of powers $q^e$ of distinct monic irreducible polynomials $q$, with $e \geq 1$. The list of all these powers, one entry for each pair $(i, q)$, is the list of **elementary divisors** of $A$.
 :::
 
+::: lean def:rcf-elementary-divisors
+:::
+
 ::: theorem thm:rcf-elementary-form (The elementary divisor form)
 Each $A$ is similar to the direct sum of the companion matrices $C(q^e)$ of its elementary divisors. Two matrices are similar exactly when they have the same list of elementary divisors.
 :::

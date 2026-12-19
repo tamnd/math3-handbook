@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và cơ sở trực chuẩn
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/02-cip-orthonormal.md
-source_hash: "c45be2fd"
+source_hash: "f27c8661"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Dấu bằng xảy ra khi và chỉ khi một trong hai vectơ $u$ và $v$ là b
 Nếu $u = 0$, cả hai vế bằng 0, và $u = 0 \cdot v$. Cho $u \neq 0$. Viết $v = cu + w$ như trên, với $c = \langle u, v \rangle / \lVert u \rVert^2$ và $w$ trực giao với $u$. Các vectơ $cu$ và $w$ trực giao, nên định lý Pythagore cho
 $$ \lVert v \rVert^2 = |c|^2\lVert u \rVert^2 + \lVert w \rVert^2 \ge |c|^2\lVert u \rVert^2 = \frac{|\langle u, v \rangle|^2}{\lVert u \rVert^2} . $$
 Nhân với $\lVert u \rVert^2$ và lấy căn bậc hai. Dấu bằng xảy ra khi và chỉ khi $w = 0$, tức là $v = cu$ là một bội của $u$.
+:::
+
+::: lean thm:cip-cauchy-schwarz
 :::
 
 Đây là chứng minh của A1 (@thm:orth-cauchy-schwarz) với $|c|^2$ thay cho $c^2$. Theo @eq:cip-expand và $\operatorname{Re} a \le |a|$,

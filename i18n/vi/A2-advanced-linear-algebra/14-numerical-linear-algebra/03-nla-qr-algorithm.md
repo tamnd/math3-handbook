@@ -1,7 +1,7 @@
 ---
 title: Thuật toán QR
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/03-nla-qr-algorithm.md
-source_hash: "fa7b533f"
+source_hash: "96c97590"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ nên $H'$ có các trị riêng của $H$, và $H'$ là ma trận Hessenberg tr�
 
 ::: proof
 Từ $H - sI = QR$ ta được $R = Q^{\mathsf T}(H - sI)$, nên $RQ + sI = Q^{\mathsf T}(H - sI) Q + sI = Q^{\mathsf T} H Q$. Một phép đồng dạng giữ nguyên các trị riêng. Về hình dạng, $RQ = R G_1 \cdots G_{n - 1}$, và phép nhân bên phải với $G_k$ tổ hợp các cột $k$ và $k + 1$. Bên dưới đường chéo nó chỉ có thể lấp đầy vị trí $(k + 1, k)$. Xuất phát từ ma trận tam giác $R$, $n - 1$ phép nhân lấp đầy nhiều nhất là đường chéo phụ dưới.
+:::
+
+::: lean thm:nla-qr-step
 :::
 
 Nếu $s$ không phải là một trị riêng thì $H - sI$ khả nghịch, và phân tích QR của nó là duy nhất sai khác dấu của các cột của $Q$. Vậy điều tương tự đúng với mọi phân tích QR. Một bước tốn khoảng $6n^2$ phép nhân, so với $n^3$ cho một ma trận đặc. Trong Go, bước này lưu các phép quay, áp dụng chúng lên các hàng, rồi lên các cột của $R$:

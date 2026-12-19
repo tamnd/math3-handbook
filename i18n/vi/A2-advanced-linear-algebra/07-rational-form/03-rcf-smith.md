@@ -1,7 +1,7 @@
 ---
 title: Ma trận trên F[x] và dạng Smith
 source: content/A2-advanced-linear-algebra/07-rational-form/03-rcf-smith.md
-source_hash: "0ac1a780"
+source_hash: "fc0c818b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Không được nhân một hàng với $x$. Phép ngược của nó sẽ nhân
 Một ma trận cỡ $m \times k$ trên $F[x]$ ở **dạng Smith** nếu nó là ma trận chéo,
 $$ \operatorname{diag}(d_1, d_2, \dots, d_r, 0, \dots, 0), $$
 với mỗi $d_i$ chuẩn hóa và $d_1 \mid d_2 \mid \dots \mid d_r$. Các số không ở cuối có thể không có.
+:::
+
+::: lean def:rcf-smith-form
 :::
 
 Để chứng minh dạng Smith tồn tại và duy nhất, ta cần một bất biến của các phép biến đổi. Với $1 \leq j \leq \min(m, k)$, cho $D_j(M)$ là ước chung lớn nhất chuẩn hóa của mọi định thức con cấp $j \times j$ của $M$, hoặc $0$ nếu mọi định thức con đó bằng $0$.

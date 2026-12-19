@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương trên một trường
 source: content/A2-advanced-linear-algebra/10-forms/03-form-quadratic.md
-source_hash: "302e1a44"
+source_hash: "528586ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong A1, một dạng toàn phương là một hàm $x^{\mathsf T}Ax$ trên $\m
 Một **dạng toàn phương trên một trường** $F$, trên một không gian vectơ $V$ trên $F$, là một ánh xạ $Q : V \to F$ sao cho $Q(av) = a^2Q(v)$ với mọi $a$ trong $F$ và $v$ trong $V$, và sao cho
 $$ B_Q(u, v) = Q(u + v) - Q(u) - Q(v) $$
 là một dạng song tuyến tính. Hai dạng toàn phương $Q$ và $Q'$ trên $F^n$ là các [dạng toàn phương tương đương]{.idx} khi $Q'(x) = Q(Px)$ với một ma trận khả nghịch $P$.
+:::
+
+::: lean def:form-quadratic-field
 :::
 
 Dạng $B_Q$ là đối xứng. Trong tọa độ, một dạng toàn phương là một đa thức thuần nhất bậc 2, $Q(x) = \sum_{i \le j} c_{ij}x_ix_j$ (@exr:form-quadratic-polynomial). Mỗi dạng song tuyến tính đối xứng $B$ cho dạng toàn phương $Q(v) = B(v, v)$, và khi đó $B_Q = 2B$. Khi ta có thể chia cho 2, điều này đi được theo cả hai chiều.

@@ -38,6 +38,9 @@ Let $V$ be a vector space over $\mathbb{C}$. A **Hermitian inner product** on $V
 A **complex inner product space** is a vector space over $\mathbb{C}$ together with a Hermitian inner product. The length of $v$ is $\lVert v \rVert = \sqrt{\langle v, v \rangle}$, and $u$ and $v$ are orthogonal when $\langle u, v \rangle = 0$.
 :::
 
+::: lean def:cip-hermitian-inner-product
+:::
+
 Rule 2 with $u = v$ gives $\langle v, v \rangle = \overline{\langle v, v \rangle}$, so $\langle v, v \rangle$ is real, and rule 3 makes sense. Rules 1 and 2 together give the behaviour in the first slot:
 $$ \langle u + w, v \rangle = \langle u, v \rangle + \langle w, v \rangle, \qquad \langle cu, v \rangle = \overline{c}\,\langle u, v \rangle . $$ {#eq:cip-first-slot}
 For the second formula, $\langle cu, v \rangle = \overline{\langle v, cu \rangle} = \overline{c}\,\overline{\langle v, u \rangle} = \overline{c}\langle u, v \rangle$. A map with these two properties is [conjugate linear]{.idx}. A function of two vectors that is linear in one slot and conjugate linear in the other is [sesquilinear]{.idx}.

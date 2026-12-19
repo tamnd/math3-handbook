@@ -18,6 +18,9 @@ Let $F \subseteq K$ be fields, and let $A$ and $B$ be $n \times n$ matrices over
 3. $m_A$ is the last invariant factor, by @thm:rcf-rational-form.
 :::
 
+::: lean thm:rcf-field-independent
+:::
+
 The proof never constructs a matrix $S$ over $F$ from the matrix over $K$. It compares invariants that both fields compute the same way. A direct proof for $F = \mathbb{R}$ and $K = \mathbb{C}$ is also possible: write $S = S_1 + i S_2$ with $S_1, S_2$ real, and find a real $t$ with $S_1 + t S_2$ invertible.
 
 ::: example ex:rcf-field-rotation (Two rotations of a quarter turn)

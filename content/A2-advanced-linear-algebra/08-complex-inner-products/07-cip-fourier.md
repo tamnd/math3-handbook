@@ -63,6 +63,9 @@ The **discrete Fourier transform** of $x$ in $\mathbb{C}^N$ is the vector $X = U
 $$ X_k = \langle f_k, x \rangle = \frac{1}{\sqrt N}\sum_{j=0}^{N-1} e^{-2\pi ijk/N}\,x_j, \qquad k = 0, \dots, N - 1 . $$
 :::
 
+::: lean def:cip-dft
+:::
+
 The coordinate $X_k$ measures how much of the wave $f_k$ the signal holds. Since $U$ is unitary, the inverse transform is $x = UX = \sum_k X_kf_k$, with the plus sign in the exponent. By @eq:cip-parseval the transform keeps lengths and inner products: $\lVert X \rVert = \lVert x \rVert$ and $\langle X, Y \rangle = \langle x, y \rangle$.
 
 ::: example ex:cip-dft-four (A transform of order 4)

@@ -1,7 +1,7 @@
 ---
 title: Đa thức trên một trường
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/01-minp-polynomials.md
-source_hash: "e8ace614"
+source_hash: "a72a4a58"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ a = qb + r, \qquad \deg r < \deg b. $$
 Sự tồn tại, bằng quy nạp theo bậc của $a$. Nếu $\deg a < \deg b$, lấy $q = 0$ và $r = a$. Nếu không, cho $a$ có bậc $m$ và hệ số cao nhất $\alpha$, và cho $b$ có bậc $n \leq m$ và hệ số cao nhất $\beta$. Đa thức $a_1 = a - (\alpha / \beta) x^{m - n} b$ có bậc nhỏ hơn $m$, vì các số hạng bậc $m$ triệt tiêu nhau. Theo giả thiết quy nạp, $a_1 = q_1 b + r$ với $\deg r < \deg b$. Khi đó $a = (q_1 + (\alpha / \beta) x^{m-n}) b + r$.
 
 Sự duy nhất. Nếu $qb + r = q'b + r'$ thì $(q - q')b = r' - r$. Vế phải có bậc nhỏ hơn $\deg b$. Nếu $q \neq q'$ thì vế trái có bậc ít nhất là $\deg b$. Vậy $q = q'$, và khi đó $r = r'$.
+:::
+
+::: lean prop:minp-division
 :::
 
 Chứng minh này chính là phép chia đa thức theo cột, và nó đúng trên mọi trường vì nó chỉ chia cho hệ số cao nhất $\beta \neq 0$ của $b$. Ta gọi $q$ là [thương]{.idx} và $r$ là [số dư]{.idx}. Ta nói $b$ chia hết $a$, và viết $b \mid a$, khi số dư bằng $0$.

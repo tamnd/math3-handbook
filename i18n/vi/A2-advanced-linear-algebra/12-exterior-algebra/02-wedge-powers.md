@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/02-wedge-powers.md
-source_hash: "ea2e61b1"
+source_hash: "8cfcbe65"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ v_1 \wedge \dots \wedge v_k = \sum_{S} \det(A_S) \, e_S . $$ {#eq:wedge-coord
 Ánh xạ $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k$ là thay phiên, nên @eq:wedge-expand áp dụng được cho nó với $f(e_{s_1}, \dots, e_{s_k}) = e_S$. Điều này cho @eq:wedge-coords. Các tích ngoài sinh ra $\Lambda^k V$, và mỗi tích ngoài là một tổ hợp của các $e_S$, nên các $e_S$ sinh ra không gian đó. Với $k > n$, không có tập con $k$ phần tử nào, và $\Lambda^k V = 0$.
 
 Để chứng minh tính độc lập, cố định một tập $T$ có $k$ phần tử. Định thức con $\det(A_T)$ trên các hàng $T$ là $k$-tuyến tính và thay phiên theo $v_1, \dots, v_k$, nên nó cho một dạng tuyến tính $L_T$ trên $\Lambda^k V$. Với $v_j = e_{s_j}$, ma trận $A_T$ là ma trận đơn vị nếu $S = T$, và nó có một hàng không nếu $S \ne T$. Vậy $L_T(e_S)$ bằng 1 khi $S = T$ và bằng 0 trong các trường hợp khác. Nếu $\sum_S c_S e_S = 0$, áp dụng $L_T$ để được $c_T = 0$, với mỗi $T$.
+:::
+
+::: lean thm:wedge-basis
 :::
 
 Các hệ số trong @eq:wedge-coords có một ý nghĩa trong $\mathbb{R}^n$. Với $k = 2$, hệ số của $e_i \wedge e_j$ là $u_i v_j - u_j v_i$, diện tích có dấu của hình bình hành dựng trên các vectơ $(u_i, u_j)$ và $(v_i, v_j)$ của mặt phẳng. Hình bình hành đó là bóng của hình bình hành dựng trên $u$ và $v$ lên mặt phẳng của các tọa độ $i$ và $j$.

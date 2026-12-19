@@ -1,7 +1,7 @@
 ---
 title: Tính chéo hóa được
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/06-minp-diagonalizable.md
-source_hash: "15f97ef6"
+source_hash: "1175dd0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Cho $F$ là $\mathbb{Q}$, $\mathbb{R}$ hoặc $\mathbb{C}$. Một đa thức kh�
 
 ::: proof
 Ước chung lớn nhất là như nhau trên $F$ và trên $\mathbb{C}$, vì thuật toán Euclid chạy trên $F$ và cho cùng các số dư trên $\mathbb{C}$. Nếu $m = (x - \lambda)^2 g$ thì $x - \lambda$ chia hết cả $m$ và $m'$. Ngược lại, cho $x - \lambda$ chia hết $m$ và $m'$, và viết $m = (x - \lambda) h$. Khi đó $m' = h + (x - \lambda) h'$, nên $x - \lambda$ chia hết $h$, và $\lambda$ là một nghiệm lặp.
+:::
+
+::: lean prop:minp-squarefree
 :::
 
 Vậy một ma trận hữu tỉ chéo hóa được trên $\mathbb{C}$ đúng khi $\gcd(m_A, m_A') = 1$. Cả $m_A$ và ước chung lớn nhất đều đến từ các phép tính chính xác trên $\mathbb{Q}$: Krylov và Euclid. Ma trận của phần mở đầu có $m_A = x^2 - 5x - 2$ và $m_A' = 2x - 5$, với số dư hằng $-\tfrac{33}{4}$, nên nó chéo hóa được trên $\mathbb{R}$, với các trị riêng $\tfrac{1}{2}(5 \pm \sqrt{33})$.

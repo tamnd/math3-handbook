@@ -1,7 +1,7 @@
 ---
 title: Nhiễu của hệ tuyến tính
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/03-man-perturbation.md
-source_hash: "9289030d"
+source_hash: "b3710a5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \lVert (A + E)^{-1} \rVert \le \frac{\lVert A^{-1} \rVert}{1 - \lVert A^{-1} 
 
 ::: proof
 Viết $A + E = A (I + A^{-1} E)$. Vì $\lVert -A^{-1} E \rVert \le \lVert A^{-1} \rVert \, \lVert E \rVert < 1$, @prop:man-neumann cho thấy $I + A^{-1} E$ khả nghịch, với nghịch đảo có chuẩn không quá $1 / (1 - \lVert A^{-1} \rVert \, \lVert E \rVert)$. Khi đó $(A + E)^{-1} = (I + A^{-1} E)^{-1} A^{-1}$.
+:::
+
+::: lean lem:man-near-invertible
 :::
 
 Vậy mọi ma trận $A + E$ với $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ đều khả nghịch: $1 / \kappa(A)$ là một chặn dưới cho khoảng cách tương đối từ $A$ tới các ma trận suy biến. Với chuẩn 2, nó chính là khoảng cách đó, như A1 đã tìm ra bằng định lý Eckart và Young.

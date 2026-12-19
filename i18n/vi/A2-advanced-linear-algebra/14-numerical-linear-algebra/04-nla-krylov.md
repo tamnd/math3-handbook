@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Krylov
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "4b601ea1"
+source_hash: "a56ac35e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Nếu $h_{k + 1, k} = 0$ thì $\mathcal{K}_k(A, b)$ bất biến dưới $A$, v�
 
 ::: proof
 Các vectơ trực chuẩn theo cách dựng của Gram-Schmidt. Nếu $q_j \in \mathcal{K}_j$ thì $A q_j \in \mathcal{K}_{j + 1}$, nên bằng quy nạp $q_{j + 1} \in \mathcal{K}_{j + 1}$, và $k$ vectơ trực chuẩn trong $\mathcal{K}_k$ sinh ra nó. Cột $j$ của @eq:nla-arnoldi là dòng $h_{j + 1, j} q_{j + 1} = A q_j - \sum_{i \le j} h_{ij} q_i$ của phương pháp. Nhân bên trái @eq:nla-arnoldi với $Q_k^{\mathsf T}$ và dùng $Q_k^{\mathsf T} q_{k + 1} = 0$ để được $H_k = Q_k^{\mathsf T} A Q_k$. Nếu $h_{k + 1, k} = 0$ thì $A Q_k = Q_k H_k$, nên $\mathcal{K}_k$ bất biến, và $H_k y = \theta y$ cho $A (Q_k y) = \theta Q_k y$.
+:::
+
+::: lean prop:nla-arnoldi
 :::
 
 Các trị riêng của $H_k$ là các giá trị Ritz. Chúng xấp xỉ các trị riêng của $A$, trước hết là những trị riêng ở hai đầu của phổ.

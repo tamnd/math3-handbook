@@ -27,6 +27,9 @@ $$ \lvert \theta \rvert \le \gamma_n = \frac{nu}{1 - nu} . $$
 Each factor is positive, so the product lies between $(1 - u)^n$ and $(1 + u)^n$. From $e^{-t} \ge 1 - t$ we get $e^{t} \le 1/(1 - t)$ for $0 \le t < 1$. So $(1 + u)^n \le e^{nu} \le 1/(1 - nu) = 1 + \gamma_n$. On the other side, $(1 - u)^n \ge 1 - nu \ge 1 - \gamma_n$ by Bernoulli's inequality. So $\lvert \theta \rvert \le \gamma_n$.
 :::
 
+::: lean lem:nla-gamma
+:::
+
 For $n u \le 0.01$ the bound is $\gamma_n \le 1.01 \, nu$. In `float64` that holds up to $n \approx 10^{14}$, so $\gamma_n$ is about $n$ times $u$.
 
 ::: proposition prop:nla-dot (Rounding error of an inner product) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}

@@ -10,6 +10,9 @@ A bilinear form on a complex space cannot measure lengths. It has $B(cv, cv) = c
 Let $V$ be a complex vector space. A **Hermitian form** on $V$ is a map $H : V \times V \to \mathbb{C}$ that is linear in the second slot and has $H(v, u) = \overline{H(u, v)}$ for all $u$ and $v$.
 :::
 
+::: lean def:form-hermitian
+:::
+
 The two conditions together make $H$ conjugate linear in the first slot, $H(cu, v) = \overline{c}H(u, v)$. They also make $H(v, v)$ real for every $v$. A Hermitian inner product (@def:cip-hermitian-inner-product) is a Hermitian form with $H(v, v) > 0$ for every $v \neq 0$. The form $H(z, w) = \overline{z_1}w_1 - \overline{z_2}w_2$ on $\mathbb{C}^2$ is Hermitian, and $H(z, z) = |z_1|^2 - |z_2|^2$ takes both signs.
 
 In a basis $v_1, \dots, v_n$ the matrix $A$ with the entries $a_{jk} = H(v_j, v_k)$ is Hermitian, $A^* = A$, and $H(u, v) = x^*Ay$ for the coordinate vectors $x$ and $y$. If the columns of $P$ give a second basis, the new matrix is $P^*AP$. The conjugate appears because the first slot is conjugate linear. When $V$ has an inner product and the basis is orthonormal, $H(u, v) = \langle u, Tv \rangle$ for the operator $T$ with the matrix $A$, and $T$ is self-adjoint.

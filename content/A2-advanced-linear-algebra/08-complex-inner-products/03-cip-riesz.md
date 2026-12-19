@@ -18,6 +18,9 @@ $$ \langle u, v \rangle = \sum_{k=1}^{n} \overline{\overline{\varphi(e_k)}}\,\la
 Uniqueness. Let $\langle u, v \rangle = \langle u', v \rangle$ for every $v$. Then $\langle u - u', v \rangle = 0$ for every $v$. With $v = u - u'$ this gives $\lVert u - u' \rVert^2 = 0$, so $u = u'$.
 :::
 
+::: lean thm:cip-riesz
+:::
+
 We call $u$ the **Riesz vector** of $\varphi$. The conjugates in the formula for $u$ come from the first slot. For example, the functional $\varphi(z) = z_1 + iz_2$ on $\mathbb{C}^2$ has the Riesz vector $u = (1, -i)$, since $\langle u, z \rangle = \overline{1}\,z_1 + \overline{(-i)}\,z_2 = z_1 + iz_2$.
 
 The uniqueness part is a tool that we use often: two vectors are equal when they have the same inner product with every vector.

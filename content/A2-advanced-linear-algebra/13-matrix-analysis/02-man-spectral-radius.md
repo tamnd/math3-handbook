@@ -46,6 +46,9 @@ Take the $k$-th root. Since $c^{1/k} \to 1$ and $C^{1/k} \to 1$, for large $k$ w
 If $\rho(A) < 1$, choose $\varepsilon$ with $\rho(A) + \varepsilon < 1$. Then $\lVert A^k \rVert_N \le (\rho(A) + \varepsilon)^k \to 0$. If $\rho(A) \ge 1$, let $Ax = \lambda x$ with $|\lambda| \ge 1$ and $x \ne 0$. Then $A^k x = \lambda^k x$ does not tend to 0, so $A^k$ does not either.
 :::
 
+::: lean thm:man-gelfand
+:::
+
 The spectral radius tells you what happens in the end, not at the start. @fig:man-gelfand shows a triangular matrix with $\rho(A) = 0.9$ whose powers first grow to more than five times $\lVert A \rVert_2$ before they decay. Such growth needs a matrix that is not normal. For a normal matrix $\lVert A^k \rVert_2 = \rho(A)^k$ for all $k$, by @exr:man-normal-powers.
 
 ::: figure fig:man-gelfand {fig=a2-man-gelfand width=0.95}

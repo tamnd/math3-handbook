@@ -1,7 +1,7 @@
 ---
 title: Toán tử lũy linh
 source: content/A2-advanced-linear-algebra/06-jordan-form/03-jor-nilpotent.md
-source_hash: "8e55f9f7"
+source_hash: "e7fb1dd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên mỗi không gian riêng suy rộng $G_\lambda$, toán tử $T - \lambda$ 
 Cho $u \neq 0$, và gọi $k \geq 1$ là số nhỏ nhất với $N^k u = 0$. Danh sách
 $$ N^{k-1} u, \; N^{k-2} u, \; \dots, \; N u, \; u $$
 là **xích Jordan** của $N$ sinh bởi $u$, gọi tắt là xích của $u$. Độ dài của nó là $k$. Vectơ đầu tiên $N^{k-1} u$ là một vectơ riêng của $N$ ứng với trị riêng $0$. Một **cơ sở xích** của $V$ cho $N$ là một cơ sở là hợp của các xích rời nhau.
+:::
+
+::: lean def:jor-chain
 :::
 
 Toán tử $N$ dời mỗi vectơ của một xích sang trái một vị trí, và đưa vectơ đầu tiên về $0$. Vậy trong một cơ sở xích, ma trận của $N$ là chéo khối, với mỗi xích một khối. Khối của một xích độ dài $k$ là ma trận cỡ $k \times k$ có các số một ngay phía trên đường chéo và các số không ở mọi chỗ khác. Cột $j$ của nó là $e_{j-1}$, vì $N$ đưa vectơ thứ $j$ của xích tới vectơ thứ $(j-1)$. Đó là các ma trận của @fig:jor-opening.

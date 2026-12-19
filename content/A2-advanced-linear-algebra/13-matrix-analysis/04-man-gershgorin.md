@@ -20,6 +20,9 @@ Let $A$ be an $n \times n$ complex matrix.
 2. Let $D$ be the diagonal of $A$ and $A(t) = D + t(A - D)$ for $0 \le t \le 1$. The discs of $A(t)$ have the centres $a_{ii}$ and the radii $t R_i$, so they lie in the discs of $A$. Let $G$ be the union of the $k$ discs and $H$ the union of the others. By part 1 the eigenvalues of every $A(t)$ lie in $G \cup H$, and $G$ and $H$ are closed and disjoint. The roots of a polynomial depend continuously on its coefficients [@hornjohnson2013, Appendix D], so the eigenvalues of $A(t)$ move along continuous paths, and no path can jump from $G$ to $H$. At $t = 0$ the eigenvalues are the centres, and $k$ of them lie in $G$. So $G$ holds $k$ eigenvalues for every $t$, also for $t = 1$.
 :::
 
+::: lean thm:man-gershgorin
+:::
+
 @fig:man-eigenvalue-paths draws the paths of the proof for a matrix of order 4. @fig:man-opening at the start of the chapter shows the count for a matrix of order 6. A group of discs that overlap can hold its eigenvalues anywhere in its union, even all in one disc, but it cannot give one away.
 
 ::: figure fig:man-eigenvalue-paths {fig=a2-man-eigenvalue-paths width=0.95}

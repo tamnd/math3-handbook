@@ -1,7 +1,7 @@
 ---
 title: Các trị riêng nằm ở đâu
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/04-man-gershgorin.md
-source_hash: "7caea016"
+source_hash: "fd4f7abe"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $A$ là một ma trận phức $n \times n$.
 ::: proof
 1. Cho $Ax = \lambda x$ với $x \ne 0$, và cho $|x_i|$ là số lớn nhất trong các $|x_j|$. Hàng $i$ cho $(\lambda - a_{ii}) x_i = \sum_{j \ne i} a_{ij} x_j$, nên $|\lambda - a_{ii}| \, |x_i| \le R_i |x_i|$ và $\lambda \in D_i$.
 2. Cho $D$ là đường chéo của $A$ và $A(t) = D + t(A - D)$ với $0 \le t \le 1$. Các đĩa của $A(t)$ có tâm $a_{ii}$ và bán kính $t R_i$, nên chúng nằm trong các đĩa của $A$. Cho $G$ là hợp của $k$ đĩa và $H$ là hợp của các đĩa còn lại. Theo phần 1, các trị riêng của mọi $A(t)$ nằm trong $G \cup H$, và $G$ và $H$ đóng và rời nhau. Các nghiệm của một đa thức phụ thuộc liên tục vào các hệ số của nó [@hornjohnson2013, Appendix D], nên các trị riêng của $A(t)$ di chuyển theo các đường liên tục, và không đường nào có thể nhảy từ $G$ sang $H$. Tại $t = 0$, các trị riêng là các tâm, và $k$ trong số đó nằm trong $G$. Vậy $G$ chứa $k$ trị riêng với mọi $t$, kể cả với $t = 1$.
+:::
+
+::: lean thm:man-gershgorin
 :::
 
 @fig:man-eigenvalue-paths vẽ các đường của chứng minh cho một ma trận cấp 4. @fig:man-opening ở đầu chương cho thấy phép đếm cho một ma trận cấp 6. Một nhóm các đĩa chồng lên nhau có thể giữ các trị riêng của nó ở bất cứ đâu trong hợp của nó, thậm chí tất cả trong một đĩa, nhưng nó không thể nhường đi một trị riêng nào.

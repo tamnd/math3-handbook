@@ -88,6 +88,9 @@ Let $V$ have finite dimension. Vectors $v_1, \dots, v_k \in V$ are linearly inde
 If the vectors are dependent, their wedge is 0 by part 4 of @prop:wedge-alternating-rules. If they are independent, extend them to a basis $v_1, \dots, v_n$ of $V$. By @thm:wedge-basis for this basis, $v_1 \wedge \dots \wedge v_k = e_{\{1, \dots, k\}}$ is a basis element of $\Lambda^k V$, so it is not 0.
 :::
 
+::: lean thm:wedge-independence
+:::
+
 In coordinates, $[v_1 \; \cdots \; v_k]$ has rank $k$ if and only if one of its $k \times k$ minors is not 0.
 
 ::: corollary cor:wedge-span (Membership in a span)

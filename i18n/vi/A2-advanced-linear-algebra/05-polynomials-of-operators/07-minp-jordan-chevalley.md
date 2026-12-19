@@ -1,7 +1,7 @@
 ---
 title: Nửa đơn cộng lũy linh
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/07-minp-jordan-chevalley.md
-source_hash: "156e87b7"
+source_hash: "2f45fbee"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép trượt $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ bằng $I + N$ v�
 
 ::: definition def:minp-semisimple (Toán tử nửa đơn)
 Một toán tử $S$ trên một không gian hữu hạn chiều trên $F$ là một **toán tử nửa đơn** khi đa thức tối tiểu của nó là tích của các đa thức bất khả quy chuẩn hóa phân biệt trên $F$.
+:::
+
+::: lean def:minp-semisimple
 :::
 
 Trên $\mathbb{C}$ các đa thức bất khả quy có bậc $1$, nên theo @thm:minp-diagonalizable một toán tử trên một không gian phức là nửa đơn đúng khi nó chéo hóa được. Trên $\mathbb{R}$, phép quay một góc vuông là nửa đơn, với $m = x^2 + 1$, nhưng nó không chéo hóa được. Một ma trận thực là nửa đơn đúng khi nó chéo hóa được trên $\mathbb{C}$ (@exr:minp-semisimple-real). Tên gọi này đến từ lý thuyết môđun trong Chương 7: một toán tử là nửa đơn đúng khi mỗi không gian con bất biến có một phần bù bất biến.

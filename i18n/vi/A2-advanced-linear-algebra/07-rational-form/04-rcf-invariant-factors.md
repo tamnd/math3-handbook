@@ -1,7 +1,7 @@
 ---
 title: Nhân tử bất biến và sự đồng dạng
 source: content/A2-advanced-linear-algebra/07-rational-form/04-rcf-invariant-factors.md
-source_hash: "3029c949"
+source_hash: "3364dca5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Nếu $B = SAS^{-1}$ với $S$ khả nghịch trên $F$ thì $xI - B \approx xI 
 
 ::: proof
 $xI - B = S(xI - A)S^{-1}$. Theo A1, @thm:invertible-elementary, ma trận khả nghịch $S$ trên $F$ là một tích các ma trận sơ cấp trên $F$, và $S^{-1}$ cũng vậy. Đây cũng là các ma trận sơ cấp trên $F[x]$. Vậy $xI - B$ có được từ $xI - A$ bằng các phép biến đổi sơ cấp, và tính duy nhất trong @thm:rcf-smith-form cho cùng một dạng Smith.
+:::
+
+::: lean prop:rcf-similar-same
 :::
 
 Chiều ngược lại là định lý chính của mục sau. Trước đó, ta tìm các nhân tử bất biến của các khối mà định lý dùng.

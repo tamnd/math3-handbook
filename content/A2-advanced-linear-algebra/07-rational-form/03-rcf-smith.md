@@ -22,6 +22,9 @@ $$ \operatorname{diag}(d_1, d_2, \dots, d_r, 0, \dots, 0), $$
 with each $d_i$ monic and $d_1 \mid d_2 \mid \dots \mid d_r$. The trailing zeros may be absent.
 :::
 
+::: lean def:rcf-smith-form
+:::
+
 To prove that the Smith form exists and is unique, we need one invariant of the operations. For $1 \leq j \leq \min(m, k)$, let $D_j(M)$ be the monic gcd of all the $j \times j$ minors of $M$, or $0$ if all of them are $0$.
 
 ::: lemma lem:rcf-minors (The gcds of the minors)

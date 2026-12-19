@@ -25,6 +25,9 @@ The plane spanned by $u = (1.2, 0, 0.3)$ and $v = (0, 1, 0.5)$ in $\mathbb{R}^3$
 A $k$-vector $\omega \in \Lambda^k V$ is **decomposable** if $\omega = v_1 \wedge \dots \wedge v_k$ for some vectors $v_1, \dots, v_k \in V$. Let $U$ be a subspace of $F^n$ of dimension $k$, and let $A$ be the $n \times k$ matrix whose columns are a basis of $U$. The numbers $p_S = \det(A_S)$, for the $k$-element subsets $S$ of $\{1, \dots, n\}$, are the **Plücker coordinates** of $U$.
 :::
 
+::: lean def:wedge-decomposable
+:::
+
 By @eq:wedge-coords the Plücker coordinates are the coefficients of the wedge of the basis, and by @prop:wedge-subspace another basis multiplies all of them by one nonzero number. So the Plücker coordinates of $U$ are fixed up to a common factor, and they are not all 0. For $k = 1$ they are the coordinates of a vector that spans the line $U$.
 
 The set of lines through 0 in a space $W$ is the projective space $\mathbb{P}(W)$. A nonzero vector of $W$ gives the line it spans, and two vectors give the same line exactly when they are proportional. Write $\mathrm{Gr}(k, V)$ for the set of the $k$-dimensional subspaces of $V$, the Grassmannian. @prop:wedge-subspace says that the map

@@ -1,7 +1,7 @@
 ---
 title: Dấu phẩy động
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/01-nla-floating-point.md
-source_hash: "6085e624"
+source_hash: "4a36fb54"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \lvert \theta \rvert \le \gamma_n = \frac{nu}{1 - nu} . $$
 
 ::: proof
 Mỗi thừa số đều dương, nên tích nằm giữa $(1 - u)^n$ và $(1 + u)^n$. Từ $e^{-t} \ge 1 - t$ ta được $e^{t} \le 1/(1 - t)$ với $0 \le t < 1$. Vậy $(1 + u)^n \le e^{nu} \le 1/(1 - nu) = 1 + \gamma_n$. Ở phía bên kia, $(1 - u)^n \ge 1 - nu \ge 1 - \gamma_n$ theo bất đẳng thức Bernoulli. Vậy $\lvert \theta \rvert \le \gamma_n$.
+:::
+
+::: lean lem:nla-gamma
 :::
 
 Với $n u \le 0.01$, chặn này là $\gamma_n \le 1.01 \, nu$. Trong `float64` điều đó đúng tới $n \approx 10^{14}$, nên $\gamma_n$ xấp xỉ $n$ lần $u$.

@@ -1,7 +1,7 @@
 ---
 title: Vectơ riêng suy rộng
 source: content/A2-advanced-linear-algebra/06-jordan-form/01-jor-generalized.md
-source_hash: "32351dc1"
+source_hash: "b3a13031"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\lambda$ thuộc $F$. Một **vectơ riêng suy rộng** của $T$ ứng v�
 ::: definition def:jor-generalized-eigenspace (Không gian riêng suy rộng)
 **Không gian riêng suy rộng** của $T$ ứng với $\lambda$ là
 $$ G_\lambda(T) = \{ v \in V : (T - \lambda)^k v = 0 \text{ với một } k \geq 1 \}. $$
+:::
+
+::: lean def:jor-generalized-eigenspace
 :::
 
 Mỗi vectơ riêng là một vectơ riêng suy rộng, với $k = 1$. Vậy không gian riêng $E_\lambda = \ker(T - \lambda)$ nằm trong $G_\lambda$. Tập $G_\lambda$ là một không gian con: nó là hợp của các hạt nhân $\ker (T - \lambda)^k$, và các hạt nhân này lớn dần theo $k$. Bổ đề tiếp theo cho thấy chúng ngừng lớn, nên $G_\lambda$ là một trong số chúng.

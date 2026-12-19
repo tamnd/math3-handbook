@@ -98,6 +98,9 @@ A real matrix with a non-real eigenvalue has no real Jordan form in the sense of
 Let $a, b$ be real with $b \neq 0$, let $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$, and let $k \geq 1$. The **real Jordan block** $C_k(a, b)$ is the $2k \times 2k$ matrix with $k$ copies of $C$ on its block diagonal, $I_2$ in each block position $(i, i+1)$, and $0$ elsewhere. A **real Jordan form** is a block diagonal matrix whose blocks are Jordan blocks $J_k(\lambda)$ with $\lambda$ real and real Jordan blocks $C_k(a, b)$.
 :::
 
+::: lean def:jor-real-form
+:::
+
 ::: theorem thm:jor-real (The real Jordan form)
 Each real square matrix $A$ is similar, by a real invertible matrix, to a real Jordan form. Each pair of blocks $J_k(a - bi)$ and $J_k(a + bi)$ in the complex Jordan form of $A$ becomes one block $C_k(a, b)$.
 :::

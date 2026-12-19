@@ -1,7 +1,7 @@
 ---
 title: Môđun của một toán tử
 source: content/A2-advanced-linear-algebra/07-rational-form/01-rcf-module.md
-source_hash: "dfb794f2"
+source_hash: "cac68965"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $T$ là một toán tử trên một không gian vectơ $V$ có số chiều
 **Môđun của toán tử** $T$ là không gian $V$ cùng với phép nhân một vectơ với một đa thức
 $$ p \cdot v = p(T) v \qquad (p \in F[x], \; v \in V). $$
 Ta viết nó là $V_T$. Với một ma trận $A$ cỡ $n \times n$, ta viết $V_A$ cho môđun của $A$ trên $F^n$.
+:::
+
+::: lean def:rcf-module-of-operator
 :::
 
 Các quy tắc của không gian vectơ đúng với phép nhân này, với các đa thức ở chỗ của các vô hướng:

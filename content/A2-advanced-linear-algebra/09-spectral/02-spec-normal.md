@@ -33,6 +33,9 @@ $$ \lVert Tv \rVert^2 - \lVert T^*v \rVert^2 = \langle Tv, Tv \rangle - \langle 
 The operator $S = T^*T - TT^*$ is self-adjoint. If $T$ is normal, then $S = 0$, and the two norms agree. Conversely, if the norms agree, then $\langle v, Sv \rangle = 0$ for every $v$, and so $S = 0$ by the remark after @thm:cip-self-adjoint-real.
 :::
 
+::: lean prop:spec-normal-norm
+:::
+
 The test has three quick consequences for a normal $T$.
 
 ::: proposition prop:spec-normal-eigen (Eigenvectors of a normal operator)

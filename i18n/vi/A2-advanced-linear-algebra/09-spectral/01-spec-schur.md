@@ -1,7 +1,7 @@
 ---
 title: Định lý Schur
 source: content/A2-advanced-linear-algebra/09-spectral/01-spec-schur.md
-source_hash: "7f1ac462"
+source_hash: "f684a15e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 4 đã đưa mọi toán tử phức về dạng tam giác trên (@thm:
 
 ::: definition def:spec-schur-form (Dạng Schur)
 Cho $A$ là một ma trận phức cỡ $n \times n$. Một **dạng Schur** của $A$ là một ma trận tam giác trên $T$ với $A = QTQ^*$ cho một ma trận unita $Q$ nào đó. Phân tích $A = QTQ^*$ là một [phân tích Schur]{.idx} của $A$.
+:::
+
+::: lean def:spec-schur-form
 :::
 
 Đường chéo của một dạng Schur chứa các trị riêng của $A$, mỗi trị riêng xuất hiện số lần bằng bội đại số của nó, vì $T$ đồng dạng với $A$.

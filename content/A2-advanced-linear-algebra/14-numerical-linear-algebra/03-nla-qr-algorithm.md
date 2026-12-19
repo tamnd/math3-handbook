@@ -34,6 +34,9 @@ so $H'$ has the eigenvalues of $H$, and $H'$ is upper Hessenberg.
 From $H - sI = QR$ we get $R = Q^{\mathsf T}(H - sI)$, so $RQ + sI = Q^{\mathsf T}(H - sI) Q + sI = Q^{\mathsf T} H Q$. A similarity keeps the eigenvalues. For the shape, $RQ = R G_1 \cdots G_{n - 1}$, and multiplication on the right by $G_k$ combines the columns $k$ and $k + 1$. Below the diagonal it can fill only the position $(k + 1, k)$. Starting from the triangular $R$, the $n - 1$ products fill at most the subdiagonal.
 :::
 
+::: lean thm:nla-qr-step
+:::
+
 If $s$ is not an eigenvalue, $H - sI$ is invertible, and its QR factorization is unique up to the signs of the columns of $Q$. So the same holds for every QR factorization. One step costs about $6n^2$ multiplications, against $n^3$ for a dense matrix. In Go the step stores the rotations, applies them to the rows, and then to the columns of $R$:
 
 ```go file=examples/A2/qralg/qralg.go region=step

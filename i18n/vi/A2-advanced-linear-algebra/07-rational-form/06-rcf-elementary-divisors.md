@@ -1,7 +1,7 @@
 ---
 title: Ước sơ cấp và dạng Jordan một lần nữa
 source: content/A2-advanced-linear-algebra/07-rational-form/06-rcf-elementary-divisors.md
-source_hash: "63e6ede2"
+source_hash: "393b4a24"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $R$ là vế phải. Theo @lem:rcf-companion-smith, $xI - R$ tương đươn
 
 ::: definition def:rcf-elementary-divisors (Ước sơ cấp)
 Cho $A$ có các nhân tử bất biến $d_1, \dots, d_s$. Viết mỗi $d_i$ thành tích các lũy thừa $q^e$ của các đa thức chuẩn hóa bất khả quy phân biệt $q$, với $e \geq 1$. Danh sách mọi lũy thừa này, mỗi cặp $(i, q)$ một mục, là danh sách **các ước sơ cấp** của $A$.
+:::
+
+::: lean def:rcf-elementary-divisors
 :::
 
 ::: theorem thm:rcf-elementary-form (Dạng ước sơ cấp)

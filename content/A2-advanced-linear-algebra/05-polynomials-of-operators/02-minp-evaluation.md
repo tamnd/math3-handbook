@@ -22,6 +22,9 @@ In particular, $p(T)$ and $q(T)$ commute.
 The first two rules hold because the coefficients of $p + q$ and $cp$ are $a_i + b_i$ and $c a_i$. For the product, both sides are linear in $p$ and in $q$ by the first two rules. So it is enough to check $p = x^i$ and $q = x^j$, where both sides are $T^{i+j}$. Since $pq = qp$, we get $p(T) q(T) = (pq)(T) = (qp)(T) = q(T) p(T)$.
 :::
 
+::: lean prop:minp-evaluation
+:::
+
 The proposition lets us factor. For instance $T^2 - 5T + 6I = (T - 2I)(T - 3I) = (T - 3I)(T - 2I)$, as for numbers. But operators in general do not commute: $p(S, T)$ for two operators $S$ and $T$ has no such rules. The proof uses only powers of one operator, and they commute.
 
 ::: corollary cor:minp-kernel-invariant (Kernels of polynomials in T)

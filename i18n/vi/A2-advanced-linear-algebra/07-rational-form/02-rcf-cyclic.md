@@ -1,7 +1,7 @@
 ---
 title: Không gian con xyclic và ma trận đồng hành
 source: content/A2-advanced-linear-algebra/07-rational-form/02-rcf-cyclic.md
-source_hash: "d01fc802"
+source_hash: "ad7446a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các môđun đơn giản nhất là những môđun do một vectơ sinh ra. Ch
 **Không gian con xyclic** của $v$ dưới $T$ là
 $$ Z(v) = \{ p(T)v : p \in F[x] \} = \operatorname{span}(v, Tv, T^2 v, \dots). $$
 Toán tử $T$ là xyclic nếu $Z(v) = V$ với một $v$ nào đó, và một $v$ như vậy là một [vectơ xyclic]{.idx} của $T$.
+:::
+
+::: lean def:rcf-cyclic-subspace
 :::
 
 Theo phần 5 của @prop:rcf-dictionary, $Z(v)$ là môđun con của $V_T$ do $v$ sinh ra. Trong @ex:rcf-module-diagonal, $v = (1, 1)$ là một vectơ xyclic của $\operatorname{diag}(2, 3)$. Ma trận đơn vị $I$ trên $F^2$ không xyclic: $Z(v)$ là đường thẳng của $v$ với mọi $v$.

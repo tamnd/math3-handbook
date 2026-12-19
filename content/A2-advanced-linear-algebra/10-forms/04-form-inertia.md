@@ -10,6 +10,9 @@ Over $\mathbb{R}$, @thm:form-orthogonal-basis gives every symmetric form a diago
 Let $B$ be a symmetric bilinear form on a real space of dimension $n$, with a diagonal matrix $\operatorname{diag}(d_1, \dots, d_n)$ in some orthogonal basis. Let $n_+$, $n_-$ and $n_0$ count the positive, the negative and the zero numbers $d_k$. The pair $(n_+, n_-)$ is the **signature** of $B$, and of its quadratic form and its matrix.
 :::
 
+::: lean def:form-signature
+:::
+
 The definition makes sense only after the next theorem.
 
 ::: theorem thm:form-sylvester (Sylvester's law of inertia)

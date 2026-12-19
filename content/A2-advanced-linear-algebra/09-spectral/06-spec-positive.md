@@ -33,6 +33,9 @@ A positive operator has exactly one positive square root, written $\sqrt{T}$.
 For the uniqueness, let $R$ be any positive square root of $T$, with the spectral decomposition $R = \sum_j \mu_jQ_j$, where the $\mu_j \ge 0$ are distinct. Then $T = R^2 = \sum_j \mu_j^2Q_j$. The numbers $\mu_j^2$ are distinct too, so this is the spectral decomposition of $T$. Thus the $Q_j$ are the projections $P_k$ onto the eigenspaces of $T$, and $\mu_j$ is the square root of the matching eigenvalue. So $R = \sum_k \sqrt{\lambda_k}\,P_k$, the operator of the first part.
 :::
 
+::: lean thm:spec-square-root
+:::
+
 The proof gives the method: find the spectral decomposition and take square roots of the eigenvalues. A positive operator $R^*R$ is positive definite exactly when $R$ is injective, because $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$.
 
 ::: example ex:spec-square-root (The square roots of a matrix of order 2)

@@ -10,6 +10,9 @@ $$ B(au + bu', v) = aB(u, v) + bB(u', v), \qquad B(u, av + bv') = aB(u, v) + bB(
 It is [symmetric]{.idx} when $B(u, v) = B(v, u)$ and skew-symmetric when $B(u, v) = -B(v, u)$, for all $u$ and $v$.
 :::
 
+::: lean def:form-bilinear
+:::
+
 Here are four examples.
 
 - The dot product $B(x, y) = x_1y_1 + \dots + x_ny_n$ on $F^n$ is symmetric.

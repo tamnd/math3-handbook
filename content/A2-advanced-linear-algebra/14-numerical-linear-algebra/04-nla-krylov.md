@@ -21,6 +21,9 @@ If $h_{k + 1, k} = 0$, then $\mathcal{K}_k(A, b)$ is invariant under $A$, and ev
 The vectors are orthonormal by the construction of Gram-Schmidt. If $q_j \in \mathcal{K}_j$, then $A q_j \in \mathcal{K}_{j + 1}$, so by induction $q_{j + 1} \in \mathcal{K}_{j + 1}$, and $k$ orthonormal vectors in $\mathcal{K}_k$ span it. Column $j$ of @eq:nla-arnoldi is the line $h_{j + 1, j} q_{j + 1} = A q_j - \sum_{i \le j} h_{ij} q_i$ of the method. Multiply @eq:nla-arnoldi on the left by $Q_k^{\mathsf T}$ and use $Q_k^{\mathsf T} q_{k + 1} = 0$ to get $H_k = Q_k^{\mathsf T} A Q_k$. If $h_{k + 1, k} = 0$, then $A Q_k = Q_k H_k$, so $\mathcal{K}_k$ is invariant, and $H_k y = \theta y$ gives $A (Q_k y) = \theta Q_k y$.
 :::
 
+::: lean prop:nla-arnoldi
+:::
+
 The eigenvalues of $H_k$ are the Ritz values. They approximate eigenvalues of $A$, first the ones at the edges of the spectrum.
 
 ## The Lanczos method
