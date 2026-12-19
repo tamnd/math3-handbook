@@ -44,7 +44,7 @@ $$ \alpha = \tfrac12 - \sqrt{\tfrac14 - c} = -0.276338 + 0.479728 i . $$
 Its multiplier $2\alpha$ has modulus $1.107251$, so $\alpha$ repels, and its argument is $0.333176$ of a turn. Near $\alpha$ the map rotates by about a third of a turn while it expands a little, and it carries each of the three regions to the next. The other fixed point $\beta = \frac12 + \sqrt{\frac14 - c}$ has a multiplier of modulus $2.727033$.
 
 ::: figure fig:jul-rabbit {fig=n10-jul-rabbit panels=1 width=0.9}
-The Douady rabbit, $K_c$ for $c = -0.1226 + 0.7449 i$, where $f^3(0) = 0$. Dots: the superattracting cycle. Hollow dots: the repelling fixed points $\alpha$, where the three parts meet, and $\beta$, at the end of the right ear. The orbit of $0.2 - 0.1 i$ goes round the cycle and closes in on it.
+The Douady rabbit, $K_c$ for $c = -0.1226 + 0.7449 i$, where $f^3(0) = 0$. Dots: the superattracting cycle. Hollow dots: the repelling fixed points $\alpha$, where the three parts meet, and $\beta$, at the tip on the right. The orbit of $0.2 - 0.1 i$ goes round the cycle and closes in on it.
 :::
 
 In both pictures the critical point lies on the attracting cycle. If $c$ moves a little, the cycle survives but is no longer superattracting. For $c = -11/10$ the points of period $2$ are the roots of $z^2 + z + c + 1 = z^2 + z - \frac1{10}$, as @sec:jul-mandelbrot shows. Their product is $-\frac1{10}$, so the multiplier is $4 \cdot (-\frac1{10}) = -\frac25$. The cycle attracts, and $0$ is no longer on it, but the orbit of $0$ still tends to it. This is no accident.

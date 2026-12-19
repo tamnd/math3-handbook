@@ -33,12 +33,14 @@ The **main cardioid** is the set of $c = \lambda/2 - \lambda^2/4$ with $|\lambda
 :::
 
 ::: proposition prop:jul-cardioid (Attracting fixed points)
-$f_c$ has an attracting fixed point if and only if $c$ lies in the main cardioid, and the cardioid lies in $M$. Its boundary is the curve $c = e^{it}/2 - e^{2it}/4$, which has a cusp at $c = 1/4$ and passes through $-3/4$ at $t = \pi$.
+$f_c$ has an attracting fixed point if and only if $c$ lies in the main cardioid. Its boundary is the curve $c = e^{it}/2 - e^{2it}/4$, which has a cusp at $c = 1/4$ and passes through $-3/4$ at $t = \pi$.
 :::
 
 ::: proof
-A fixed point $z$ has the multiplier $\lambda = 2z$. Since $z^2 - z + c = 0$, we get $c = z - z^2 = \lambda/2 - \lambda^2/4$. Conversely, for any $\lambda$ the point $z = \lambda/2$ is a fixed point of $f_c$ with $c = \lambda/2 - \lambda^2/4$, and its multiplier is $\lambda$. So $f_c$ has a fixed point of multiplier $\lambda$ exactly when $c = \lambda/2 - \lambda^2/4$, which proves the first claim. If $c$ lies in the cardioid, then by @rem:jul-one-cycle the orbit of $0$ tends to the attracting fixed point, so it is bounded and $c \in M$. At $t = 0$ the curve passes $1/4$ with zero derivative, and at $t = \pi$ it gives $-1/2 - 1/4$.
+A fixed point $z$ has the multiplier $\lambda = 2z$. Since $z^2 - z + c = 0$, we get $c = z - z^2 = \lambda/2 - \lambda^2/4$. Conversely, for any $\lambda$ the point $z = \lambda/2$ is a fixed point of $f_c$ with $c = \lambda/2 - \lambda^2/4$, and its multiplier is $\lambda$. So $f_c$ has a fixed point of multiplier $\lambda$ exactly when $c = \lambda/2 - \lambda^2/4$, which proves the first claim. At $t = 0$ the curve passes $1/4$ with zero derivative, and at $t = \pi$ it gives $-1/2 - 1/4$.
 :::
+
+For $c$ in the cardioid, @rem:jul-one-cycle says that the orbit of $0$ tends to the attracting fixed point. So the main cardioid lies in $M$. This rests on Fatou's theorem, which is proved only in the last section of the chapter.
 
 For period $2$ we divide out the fixed points:
 $$ f^2(z) - z = (z^2 - z + c)(z^2 + z + c + 1) . $$
@@ -53,7 +55,7 @@ The disc is one of many bulbs attached to the cardioid. At the point of the boun
 | $1/5$ | $0.3795 + 0.3349 i$ | $1.039786$ | $0.199829$ |
 | $2/5$ | $-0.5043 + 0.5628 i$ | $1.040016$ | $0.400016$ |
 
-The argument stays close to $p/q$. So in the Julia set of the centre, $q$ parts of $K_c$ meet at $\alpha$, and $f$ turns them by $p/q$ of a turn, as the three parts of the rabbit in @fig:jul-rabbit.
+The argument stays close to $p/q$. In the Julia set of the centre, $q$ parts of $K_c$ meet at $\alpha$, and $f$ turns them by $p/q$ of a turn, as the three parts of the rabbit in @fig:jul-rabbit.
 
 ## The real line
 
@@ -67,9 +69,9 @@ Let $c > 1/4$ and $x_n = f^n(0)$. Then $x_{n+1} - x_n = (x_n - \frac12)^2 + c - 
 
 On the real line the quadratic family is the logistic family in other coordinates. The map $z = \mu(\frac12 - x)$ conjugates $f_\mu(x) = \mu x(1 - x)$ to $f_c$ with
 $$ c = \frac{\mu}{2} - \frac{\mu^2}{4} , $$ {#eq:jul-logistic-parameter}
-by the same computation as @eq:jul-logistic-chebyshev. The parameters $\mu = 1, 3, 1 + \sqrt6, 1 + \sqrt8, 4$ of the logistic family go to $c = 1/4, -3/4, -5/4, -7/4, -2$, and the end $\mu_\infty$ of the cascade (@eq:logi-mu-infinity) goes to $c = -1.401155$. @fig:jul-real shows the attractors of $f_c$ on the real line below the part of $M$ near it. The window of period $3$ opens at $c = -7/4$, and the airplane $-1.7549$ is its centre. The Go package finds the centres $s_k$ of the cascade, where $0$ has period $2^k$, by Newton's method, with $s_0 = 0$ and $s_1 = -1$:
+by the same computation as @eq:jul-logistic-chebyshev. The parameters $\mu = 1, 3, 1 + \sqrt6, 1 + \sqrt8, 4$ of the logistic family go to $c = 1/4, -3/4, -5/4, -7/4, -2$, and the end $\mu_\infty$ of the cascade (@eq:logi-mu-infinity) goes to $c = -1.401155$. @fig:jul-real shows the attractors of $f_c$ on the real line below the part of $M$ near it. The window of period $3$ opens at $c = -7/4$, and the airplane $-1.7549$ is its centre. The Go package finds the centres $c_k$ of the cascade, where $0$ has period $2^k$, by Newton's method, with $c_0 = 0$ and $c_1 = -1$:
 
-| period | centre $s_k$ | $(s_{k-1} - s_{k-2})/(s_k - s_{k-1})$ |
+| period | centre $c_k$ | $(c_{k-1} - c_{k-2})/(c_k - c_{k-1})$ |
 |---|---|---|
 | $4$ | $-1.3107026413$ | $3.218511$ |
 | $8$ | $-1.3815474844$ | $4.385678$ |
@@ -78,7 +80,7 @@ by the same computation as @eq:jul-logistic-chebyshev. The parameters $\mu = 1, 
 | $64$ | $-1.4009619629$ | $4.666112$ |
 | $128$ | $-1.4011138049$ | $4.668549$ |
 
-The ratios rise towards Feigenbaum's constant of @thm:logi-feigenbaum, as they did for the parameters $s_n$ of the logistic family.
+The centres are the images under @eq:jul-logistic-parameter of the superstable parameters $s_k$ of @sec:logi-feigenbaum. The change of parameter is not affine, so the ratios differ from those for $s_k$ at first. Its derivative at $\mu_\infty$ is not $0$, so both sequences of ratios tend to Feigenbaum's constant of @thm:logi-feigenbaum.
 
 ::: figure fig:jul-real {fig=n10-jul-real panels=1 width=1.0}
 Top: the part of $M$ with $|\operatorname{Im} c| \le 0.3$. Bottom, on the same axis: for $c \in [-2, 1/4]$, the last $1000$ points of the orbit of $0$ after $2000$ steps. Dashed: the fixed points $(1 \mp \sqrt{1 - 4c})/2$. Light lines: $c = -3/4$, $-5/4$, $-1.4012$ and $-7/4$.

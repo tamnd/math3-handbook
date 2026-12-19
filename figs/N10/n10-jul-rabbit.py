@@ -4,7 +4,7 @@ c = -0.1226 + 0.7449i is the root with Im c > 0 of c^3 + 2c^2 + c + 1 = 0, so th
 the critical point 0 lies on a superattracting cycle of period 3, 0 -> c -> c^2 + c -> 0 (julkit). The filled Julia
 set K_c is drawn as the inside of the curve |f^40(z)| = 2 on a grid of 420 by 300 points, simplified to 0.6 of a
 cell. The three dots are the cycle, and the hollow dots are the fixed points: alpha = 1/2 - sqrt(1/4 - c), where the
-three parts of K_c around the cycle meet, and beta = 1/2 + sqrt(1/4 - c), the end of the right ear. Both have
+three parts of K_c around the cycle meet, and beta = 1/2 + sqrt(1/4 - c), the tip on the right. Both have
 multipliers of modulus greater than 1 (checked), so they repel and lie in J_c. A few steps of the orbit of z = 0.2 -
 0.1i, in the accent, go round the cycle and close in on it.
 """

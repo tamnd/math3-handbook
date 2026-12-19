@@ -1,13 +1,15 @@
 """N10, Chapter 13, fig:jul-cantor. The Cantor set K_c for c = -1.5 + 2i, of modulus 2.5.
 
 With r = 2.2, so that r^2 - r = 2.64 >= |c| and r < |c|, the disc D_r (muted circle) contains its preimage, the two
-pieces V_0 (upper) and V_1 bounded by |f(z)| = r (thm:jul-cantor). The four pieces bounded by |f^2(z)| = r and the
+pieces V_0 and V_1 bounded by |f(z)| = r (thm:jul-cantor). As in the proof, V_0 = G_0(D_r) is the piece
+that contains the principal square root of -c, the lower one. The four pieces bounded by |f^2(z)| = r and the
 eight by |f^3(z)| = r are drawn darker, from a grid of 520 by 520 points over [-2.4, 2.4]^2 (julkit); the dots are 300
 of 2000 points of K_c by inverse iteration. The inverse branches contract by at least kappa = 1/(2 sqrt(|c| - r)) =
 0.9129. The program checks the numbers, that each level has 2, 4 and 8 pieces, and that the points of K_c lie in the
 pieces of level 3 at the grid points.
 """
 
+import cmath
 import math
 
 import numpy as np
@@ -31,8 +33,11 @@ F3 = modulus_field(C, Z, 3)
 ij = np.rint((PTS.imag + B) / (2 * B) * (N - 1)).astype(int), np.rint((PTS.real + B) / (2 * B) * (N - 1)).astype(int)
 assert np.mean(F3[ij] <= R) > 0.97
 
-MEAN_Y = [sum(y for _, y in s) / len(s) for s in LEVELS[0]]
-NAMES = ["V_0", "V_1"] if MEAN_Y[0] > MEAN_Y[1] else ["V_1", "V_0"]
+ROOT = cmath.sqrt(-C)
+assert ROOT.real > 0 and ROOT.imag < 0
+MEAN = [complex(sum(x for x, _ in s), sum(y for _, y in s)) / len(s) for s in LEVELS[0]]
+NAMES = ["V_0", "V_1"] if abs(MEAN[0] - ROOT) < abs(MEAN[1] - ROOT) else ["V_1", "V_0"]
+assert MEAN[NAMES.index("V_0")].imag < MEAN[NAMES.index("V_1")].imag
 
 ALT = ("A circle; inside it two light ovals, inside each two darker pieces, inside each of those two darker still, "
        "eight in all, and in each of the eight a small cluster of dots.")

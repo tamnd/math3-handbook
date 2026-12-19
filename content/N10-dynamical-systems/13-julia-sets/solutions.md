@@ -64,7 +64,7 @@ $z^2 - z - 2 = (z - 2)(z + 1)$. The multipliers are $f'(2) = 4$ and $f'(-1) = -2
 ::: solution exr:jul-period-two
 1. Both sides equal $z^4 + 2cz^2 - z + c^2 + c$.
 2. $c = -1$: $z^2 + z = 0$, the cycle $0, -1$. $c = 0$: $z^2 + z + 1 = 0$, the cycle $e^{2\pi i/3}, e^{4\pi i/3}$.
-3. The second factor has a double root when $1 - 4(c + 1) = 0$, so $c = -3/4$, with root $-\frac12$. This is a fixed point, of multiplier $2 \cdot (-\frac12) = -1$.
+3. A common root of the two factors is a root of their difference $2z + 1$, so $z = -\frac12$ and $c = z - z^2 = -3/4$. There the second factor is $(z + \frac12)^2$, and the fixed point $-\frac12$ has multiplier $2 \cdot (-\frac12) = -1$.
 4. For $c = -2$ the second factor is $z^2 + z - 1$, with roots $(-1 \pm \sqrt5)/2$, about $0.618$ and $-1.618$. Both lie in $[-2, 2]$, as @thm:jul-chebyshev requires. In angles they are $2\cos(2\pi/5)$ and $2\cos(4\pi/5)$, swapped by $t \mapsto 2t$ up to sign.
 :::
 
@@ -77,7 +77,7 @@ By the proof of @prop:jul-real-line, $x_n \ge n(c - \frac14)$, so $x_n > 2$ as s
 :::
 
 ::: solution exr:jul-cardioid-third
-With $\lambda = e^{2\pi i/3}$, $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. The rabbit lies above this point, in the part of $M$ attached to the cardioid there (@fig:jul-mandelbrot). Its fixed point $\alpha$ has lost its stability, but its multiplier still turns by $0.333176$ of a turn, close to $\frac13$. This is why three parts of $K_c$ meet at $\alpha$ and are permuted by $f$.
+With $\lambda = e^{2\pi i/3}$, $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. The rabbit lies above this point, in the part of $M$ attached to the cardioid there (@fig:jul-mandelbrot). Its fixed point $\alpha$ has lost its stability, but its multiplier still turns by $0.333176$ of a turn, close to $\frac13$. This fits the three parts of $K_c$ that meet at $\alpha$ and are permuted by $f$.
 :::
 
 ::: solution exr:jul-misiurewicz
@@ -153,7 +153,7 @@ The orbit is $0, -2, 2, 2, \ldots$. After two steps it sits at the fixed point, 
 ::: solution exr:jul-dense-cycles
 1. $h_n(z) = 0$ means $f^n(z) = g_1(z)$, and $h_n(z) = 1$ means $f^n(z) = g_2(z)$.
 2. The $h_n$ are holomorphic on $U$ and omit $0$ and $1$, so they form a normal family. Since $f^n = g_1 + (g_2 - g_1) h_n$ with $g_2 - g_1$ never $0$, a subsequence of $f^n$ converges locally uniformly, to a function or to $\infty$. So $U \subseteq F_c$, which contradicts $U \cap J_c \ne \emptyset$ and @prop:jul-fatou.
-3. So $f^n(z) = g_i(z)$ for some $z \in U$ and $n \ge 1$, and then $f^{n+1}(z) = f(g_i(z)) = z$. Every open set that meets $J_c$ contains a smaller disc that meets $J_c$ and misses $c$, since $J_c$ is infinite. So periodic points come arbitrarily close to each point of $J_c$. Only finitely many cycles do not repel, by @rem:jul-one-cycle for the attracting ones and a further argument of Fatou for the indifferent ones [@milnor2006], so the repelling cycles are dense too.
+3. So $f^n(z) = g_i(z)$ for some $z \in U$ and $n \ge 1$, and then $f^{n+1}(z) = f(g_i(z)) = z$. Every open set that meets $J_c$ contains a smaller disc that meets $J_c$ and misses $c$, since $J_c$ has no isolated points (fact 1). So periodic points come arbitrarily close to each point of $J_c$. Only finitely many cycles do not repel, by @rem:jul-one-cycle for the attracting ones and a further argument of Fatou for the indifferent ones [@milnor2006], so the repelling cycles are dense too.
 :::
 
 ::: solution exr:jul-full
