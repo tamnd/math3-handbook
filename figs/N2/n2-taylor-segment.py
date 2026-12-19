@@ -46,7 +46,9 @@ ALT = ("Left: level curves of e^x cos y, which open to the right like nested arc
 @figure("n2-taylor-segment", size=(FULL, 2.3), panels=2, share=False, alt=ALT)
 def taylor_segment(a, b):
     a.view(X0, X1 + 0.1, Y0, Y1 + 0.1)
-    a.axes(X0, X1, Y0, Y1, xticks=(1,), yticks=(1,), zero="")
+    a.axes(X0, X1, Y0, Y1, xticks=(1,), yticks=(1,), xticklabels=("",), yticklabels=("",), zero="")
+    a.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
+    a.label((0, 1), "1", pos="right", size="footnotesize", gap=2.6)
     for cval in LEVELS:
         pts = [(x, y) for x, y in level(cval) if y <= Y1 and -y >= Y0]
         lower = [(x, -y) for x, y in reversed(pts)]
@@ -57,11 +59,12 @@ def taylor_segment(a, b):
             a.path(pts, color="muted", width=0.5, smooth=True)
     a.segment((0, 0), (HX, HY), color="accent", width=1.2)
     a.point((0, 0), r"\mathbf{a}", pos="below left")
-    a.point((HX, HY), r"\mathbf{a} + \mathbf{h}", pos="above left")
+    a.point((HX, HY))
+    a.label((HX, HY), r"\mathbf{a} + \mathbf{h}", pos="above left", gap=3.5, halo=True)
     a.caption = "level curves and the segment"
     b.axes(0, 1.1, 0, 2.4, xlabel="t", ylabel="", xticks=(1,), yticks=(1, 2))
     b.function(phi, 0, 1, color="ink", width=1.0)
     b.function(T2, 0, 1, color="accent", width=1.0, dash="dashed")
     b.label((1, phi(1)), r"\varphi", pos="right")
-    b.label((1, T2(1)), "1 + t + 0.18t^2", pos="left", color="accent", size="footnotesize")
+    b.label((1, T2(1)), "1 + t + 0.18t^2", pos="above", color="accent", size="footnotesize")
     b.caption = r"$\varphi$ and its Taylor polynomial"

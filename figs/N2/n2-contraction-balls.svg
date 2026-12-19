@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.86pt" height="209.89pt" viewBox="0 0 209.86 209.89">
 <!-- figure n2-contraction-balls from figs/N2/n2-contraction-balls.py, function contraction_balls; fig:inv-contraction-balls -->
-<metadata id="m3-figure">{"name": "n2-contraction-balls", "source": "figs/N2/n2-contraction-balls.py", "function": "contraction_balls", "labels": ["fig:inv-contraction-balls"], "sha256": "c6079472c525c9bed351e383c3a4c17f871c718f0a60de30edf4547187a4d797", "alt": "Five circles, each inside the one before, shrinking around a point near (0.39, 0.5). The centres are the points of a sequence that starts at the origin, jumps up to (0, 0.5), and then moves to the right in smaller and smaller steps toward the common point."}</metadata>
+<metadata id="m3-figure">{"name": "n2-contraction-balls", "source": "figs/N2/n2-contraction-balls.py", "function": "contraction_balls", "labels": ["fig:inv-contraction-balls"], "sha256": "e18ea387eb6b0965af4d065ac38cd86182ecad46af1d790ee1541b8cf270f277", "alt": "Five circles, each inside the one before, shrinking around a point near (0.39, 0.5). The centres are the points of a sequence that starts at the origin, jumps up to (0, 0.5), and then moves to the right in smaller and smaller steps toward the common point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,13 +80,6 @@
 <use xlink:href="#glyph-0-1" x="88.858" y="7.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="39.994" y="122.104"/>
-<use xlink:href="#glyph-1-1" x="45.155" y="122.104"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="147.303" y="122.104"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="83.641" y="167.726"/>
 <use xlink:href="#glyph-1-1" x="88.802" y="167.726"/>
 </g>
@@ -97,10 +90,19 @@
 <use xlink:href="#glyph-1-2" x="89.568" y="121.356"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="100.792" y="120.885"/>
+<use xlink:href="#glyph-1-0" x="47.96" y="121.34"/>
+<use xlink:href="#glyph-1-1" x="53.122" y="121.34"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 151.5 115.77 L 146.8 115.77 C 146.25 115.77 145.81 116.21 145.81 116.77 L 145.81 122.62 C 145.81 123.17 146.25 123.61 146.8 123.61 L 151.5 123.61 C 152.05 123.61 152.5 123.17 152.5 122.62 L 152.5 116.77 C 152.5 116.21 152.05 115.77 151.5 115.77 Z M 151.5 115.77 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="147.303" y="122.104"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 108.83 114.72 L 99.53 114.72 C 98.98 114.72 98.54 115.16 98.54 115.71 L 98.54 122.56 C 98.54 123.11 98.98 123.55 99.53 123.55 L 108.83 123.55 C 109.38 123.55 109.82 123.11 109.82 122.56 L 109.82 115.71 C 109.82 115.16 109.38 114.72 108.83 114.72 Z M 108.83 114.72 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="100.027" y="120.12"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="105.819" y="122.767"/>
+<use xlink:href="#glyph-3-0" x="105.054" y="122.002"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="84.459" y="80.879"/>

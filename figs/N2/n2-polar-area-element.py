@@ -54,5 +54,5 @@ def polar_element(c):
     c.label(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2), r"\Delta r", pos="below right", size="small")
     m = (R0 + DR) * math.cos(T0 + DT / 2), (R0 + DR) * math.sin(T0 + DT / 2)
     c.label(m, r"r\,\Delta\theta", pos="above right", size="small")
-    c.label((0.75 * math.cos(T0 + DT / 2), 0.75 * math.sin(T0 + DT / 2)), r"\Delta\theta", pos=-60, size="small",
+    c.label((0.7 * math.cos(T0 + DT / 2), 0.7 * math.sin(T0 + DT / 2)), r"\Delta\theta", pos=-50, size="small",
             color="muted")

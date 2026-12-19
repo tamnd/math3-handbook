@@ -89,7 +89,7 @@ N = 14
 
 @figure("n2-critical-points", size=(FULL, 2.6), panels=2, view=(-55, 30), share=False, alt=ALT)
 def critical_points(a, b):
-    a.axes3((2.6, 2.6, 1.4))
+    a.axes3((2.6, 2.6, 2.3))
     g = np.linspace(-2, 2, N + 1)
     for i in range(N):
         for j in range(N):
@@ -104,7 +104,7 @@ def critical_points(a, b):
         for line in lines:
             b.path(line, color="accent" if c == 0 else "muted", width=0.8 if c == 0 else 0.5)
     for p, word, pos in (((1, 1), "min", "above right"), ((-1, -1), "max", "below left"),
-                         ((1, -1), "saddle", "below right"), ((-1, 1), "saddle", "above left")):
+                         ((1, -1), "saddle", "right"), ((-1, 1), "saddle", "left")):
         b.point(p)
-        b.label(p, word, pos=pos, size="footnotesize", math=False)
+        b.label(p, word, pos=pos, size="footnotesize", math=False, halo=True, gap=4)
     b.caption = "level curves and critical points"

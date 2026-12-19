@@ -38,6 +38,6 @@ def path(c):
     c.arrow(P1, P2, color="accent", width=1.1)
     c.point(A, r"\mathbf{a}", pos="left")
     c.point(P1, r"\mathbf{p}_1", pos="below right")
-    c.point(P2, r"\mathbf{p}_2 = \mathbf{a} + \mathbf{h}", pos="above")
+    c.point(P2, r"\mathbf{p}_2 = \mathbf{a} + \mathbf{h}", pos="above left")
     c.point(Q1, r"\mathbf{q}_1", pos="below", hollow=True)
     c.point(Q2, r"\mathbf{q}_2", pos="right", hollow=True)

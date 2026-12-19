@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.13pt" height="158.09pt" viewBox="0 0 356.13 158.09">
 <!-- figure n2-local-inverse from figs/N2/n2-local-inverse.py, function local_inverse; fig:inv-local-inverse -->
-<metadata id="m3-figure">{"name": "n2-local-inverse", "source": "figs/N2/n2-local-inverse.py", "function": "local_inverse", "labels": ["fig:inv-local-inverse"], "sha256": "5e00dbddb48ac96340f258abd0e1deaecb0d96ab82e3eb4eb917b660b15e8475", "alt": "Left: two small squares in the plane, one around the point (1, 0.5) and one around the opposite point (-1, -0.5), each with a grid. Right: one curved four-sided region around the point (0.75, 1) with a curved grid; both squares map onto it."}</metadata>
+<metadata id="m3-figure">{"name": "n2-local-inverse", "source": "figs/N2/n2-local-inverse.py", "function": "local_inverse", "labels": ["fig:inv-local-inverse"], "sha256": "efa1e4273281379f382258b211a547a307bc36793cef97b7055264ee9375069c", "alt": "Left: two small squares in the plane, one around the point (1, 0.5) and one around the opposite point (-1, -0.5), each with a grid. Right: one curved four-sided region around the point (0.75, 1) with a curved grid; both squares map onto it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -35,10 +35,10 @@
 <path d="M 0.53 -1.66 C 0.42 -1.55 0.42 -1.31 0.53 -1.2 L 5.25 -1.2 C 5.36 -1.31 5.36 -1.55 5.25 -1.66 Z M 0.53 -3.44 C 0.42 -3.33 0.42 -3.09 0.53 -2.98 L 5.25 -2.98 C 5.36 -3.09 5.36 -3.33 5.25 -3.44 Z M 0.53 -3.44 "/>
 </g>
 <g id="glyph-1-0">
-<path d="M 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 Z M 0.47 -2.25 "/>
+<path d="M 2.28 -0.97 L 2.28 -3.72 C 2.28 -4.19 2.3 -4.67 2.31 -4.78 C 2.31 -4.81 2.3 -4.81 2.25 -4.81 C 1.83 -4.55 1.41 -4.34 0.7 -4.03 C 0.72 -3.94 0.75 -3.86 0.83 -3.81 C 1.19 -3.97 1.36 -4.02 1.52 -4.02 C 1.64 -4.02 1.67 -3.81 1.67 -3.55 L 1.67 -0.97 C 1.67 -0.31 1.45 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2 0 C 2.39 0 2.58 0.02 2.97 0.02 C 3.02 -0.03 3.02 -0.2 2.97 -0.25 C 2.42 -0.27 2.28 -0.31 2.28 -0.97 Z M 2.28 -0.97 "/>
 </g>
 <g id="glyph-1-1">
-<path d="M 2.28 -0.97 L 2.28 -3.72 C 2.28 -4.19 2.3 -4.67 2.31 -4.78 C 2.31 -4.81 2.3 -4.81 2.25 -4.81 C 1.83 -4.55 1.41 -4.34 0.7 -4.03 C 0.72 -3.94 0.75 -3.86 0.83 -3.81 C 1.19 -3.97 1.36 -4.02 1.52 -4.02 C 1.64 -4.02 1.67 -3.81 1.67 -3.55 L 1.67 -0.97 C 1.67 -0.31 1.45 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2 0 C 2.39 0 2.58 0.02 2.97 0.02 C 3.02 -0.03 3.02 -0.2 2.97 -0.25 C 2.42 -0.27 2.28 -0.31 2.28 -0.97 Z M 2.28 -0.97 "/>
+<path d="M 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 Z M 0.47 -2.25 "/>
 </g>
 <g id="glyph-1-2">
 <path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.53 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.8 -4.31 C 2.59 -4.59 2.27 -4.83 1.84 -4.83 C 1.05 -4.83 0.31 -3.89 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.09 -4.5 2.19 -4.42 C 2.44 -4.22 2.66 -3.61 2.66 -2.55 C 2.66 -1.83 2.62 -1.33 2.52 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.55 1 -2.23 C 1 -4.19 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
@@ -131,21 +131,21 @@
 <use xlink:href="#glyph-0-1" x="74.451" y="19.017"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="33.924" y="84.915"/>
-<use xlink:href="#glyph-1-1" x="39.059" y="84.915"/>
+<use xlink:href="#glyph-1-0" x="124.54" y="84.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="124.54" y="84.915"/>
+<use xlink:href="#glyph-1-1" x="69.29" y="122.245"/>
+<use xlink:href="#glyph-1-0" x="74.425" y="122.245"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="69.29" y="122.245"/>
-<use xlink:href="#glyph-1-1" x="74.425" y="122.245"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="74.425" y="34.225"/>
+<use xlink:href="#glyph-1-0" x="74.425" y="34.225"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="75.158" y="84.169"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="33.924" y="71.555"/>
+<use xlink:href="#glyph-1-0" x="39.059" y="71.555"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-2-0" x="143.427" y="55.77"/>
@@ -216,25 +216,26 @@
 <use xlink:href="#glyph-0-5" x="229.23" y="7.376"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="287.052" y="132.406"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="228.622" y="73.401"/>
+<use xlink:href="#glyph-1-0" x="287.052" y="132.406"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="229.384" y="131.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="279.813" y="81.503"/>
+<use xlink:href="#glyph-1-0" x="229.384" y="79.334"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 295.13 74.02 L 279.8 74.02 C 279.25 74.02 278.8 74.46 278.8 75.01 L 278.8 84.16 C 278.8 84.71 279.25 85.16 279.8 85.16 L 295.13 85.16 C 295.68 85.16 296.12 84.71 296.12 84.16 L 296.12 75.01 C 296.12 74.46 295.68 74.02 295.13 74.02 Z M 295.13 74.02 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-1" x="280.292" y="82.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="283.298" y="81.503"/>
+<use xlink:href="#glyph-0-6" x="283.777" y="82.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="286.472" y="81.503"/>
+<use xlink:href="#glyph-2-0" x="286.951" y="82.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="290.983" y="81.503"/>
+<use xlink:href="#glyph-0-7" x="291.462" y="82.011"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-0-8" x="217.053" y="61.419"/>

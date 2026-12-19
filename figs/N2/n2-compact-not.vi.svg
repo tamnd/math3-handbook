@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.53pt" height="111.99pt" viewBox="0 0 349.53 111.99">
 <!-- figure n2-compact-not from figs/N2/n2-compact-not.py, function compact_not; fig:top-compact-not -->
-<metadata id="m3-figure">{"name": "n2-compact-not", "source": "figs/N2/n2-compact-not.py", "function": "compact_not", "labels": ["fig:top-compact-not"], "sha256": "1af90a0277ea97948487e7c68462c6202c01c35d0efb1afde673ddd77f9387f6", "alt": "Two panels. The first shows a shaded horizontal strip between the lines y = 0 and y = 1, starting at the line x = 0 and running off to the right, where it fades out. Dots at x = 1, 2, 3 and 4 on the middle line carry the values 1/2, 2/3, 3/4 and 4/5. The second shows a shaded unit disc with a dashed edge. Dots at x = 0, 0.5 and 0.8 on the horizontal diameter carry the values 0, 0.5 and 0.8, and a hollow dot marks the edge point (1, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "n2-compact-not", "source": "figs/N2/n2-compact-not.py", "function": "compact_not", "labels": ["fig:top-compact-not"], "sha256": "a6ce366be1abea03f5ed55108f6dd29ef7d3835647e2eb55cbc2b6203e641771", "alt": "Two panels. The first shows a shaded horizontal strip between the lines y = 0 and y = 1, starting at the line x = 0 and running off to the right, where it fades out. Dots at x = 1, 2, 3 and 4 on the middle line carry the values 1/2, 2/3, 3/4 and 4/5. The second shows a shaded unit disc with a dashed edge. Dots at x = 0, 0.5 and 0.8 on the horizontal diameter carry the values 0, 0.5 and 0.8, and a hollow dot marks the edge point (1, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,9 +210,9 @@
 <use xlink:href="#glyph-1-8" x="318.957" y="43.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="323.524" y="56.572"/>
-<use xlink:href="#glyph-1-7" x="327.688" y="56.572"/>
-<use xlink:href="#glyph-1-9" x="329.658" y="56.572"/>
+<use xlink:href="#glyph-1-0" x="315.155" y="55.921"/>
+<use xlink:href="#glyph-1-7" x="319.319" y="55.921"/>
+<use xlink:href="#glyph-1-9" x="321.289" y="55.921"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="257.709" y="104.734"/>

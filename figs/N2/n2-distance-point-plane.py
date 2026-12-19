@@ -29,7 +29,10 @@ ALT = ("Axes x and y. A line H falls from the upper left to the lower right thro
 
 @figure("n2-distance-point-plane", size=(3.2, 2.4), alt=ALT)
 def distance(c):
-    c.axes(-0.6, 5.0, -0.6, 4.0, xticks=[1, 2, 3, 4], yticks=[1, 2, 3])
+    c.axes(-0.6, 5.0, -0.6, 4.0, xticks=[1, 2, 3, 4], yticks=[1, 2, 3], xticklabels=["1", "2", "3", ""],
+           yticklabels=["1", "2", ""])
+    c.label((4, 0), "4", pos="below left", size="footnotesize", gap=2.6)
+    c.label((0, 3), "3", pos="below left", size="footnotesize", gap=2.6)
     c.segment(END0, END1, width=1.2)
     c.label(END1, "H", pos="right")
     c.segment(F, Q, color="accent", width=1.2)

@@ -53,7 +53,8 @@ ALT = ("Left: two small squares in the plane, one around the point (1, 0.5) and 
 @figure("n2-local-inverse", size=(FULL, 2.3), panels=2, share=False, alt=ALT)
 def local_inverse(a, b):
     a.view(-1.8, 1.8, -1.1, 1.1)
-    a.axes(-1.8, 1.8, -1.1, 1.1, xticks=(-1, 1), yticks=(-1, 1))
+    a.axes(-1.8, 1.8, -1.1, 1.1, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", "1"))
+    a.label((-1, 0), "-1", pos="above", size="footnotesize", gap=2.6)
     for c, col in ((A, "accent"), (-A, "ink")):
         a.region(square(c), color=col, k=0.8, edge=col)
         for ln in lines(c):
@@ -66,10 +67,12 @@ def local_inverse(a, b):
     a.label(-A + np.array([0, -H]), "-V", pos="below")
     a.caption = r"$V$ and $-V$"
     b.view(-0.3, 1.9, -0.1, 2.0)
-    b.axes(-0.3, 1.9, -0.1, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,))
+    b.axes(-0.3, 1.9, -0.1, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",))
+    b.label((0, 1), "1", pos="below left", size="footnotesize", gap=2.6)
     b.region([f(p) for p in square(A)], color="accent", k=0.8, edge="accent")
     for ln in lines(A):
         b.path([f(p) for p in ln], color="accent", width=0.4)
-    b.point(f(A), r"\mathbf{f}(\mathbf{a})", pos="below right")
+    b.point(f(A))
+    b.label(f(A), r"\mathbf{f}(\mathbf{a})", pos="below right", gap=4, halo=True)
     b.label(f(A + np.array([-H, H])), "W", pos="above left", color="accent")
     b.caption = r"$\mathbf{f}(V) = \mathbf{f}(-V) = W$"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.68pt" height="137.45pt" viewBox="0 0 315.68 137.45">
 <!-- figure n2-operator-norm from figs/N2/n2-operator-norm.py, function operator_norm; fig:rn-operator-norm -->
-<metadata id="m3-figure">{"name": "n2-operator-norm", "source": "figs/N2/n2-operator-norm.py", "function": "operator_norm", "labels": ["fig:rn-operator-norm"], "sha256": "58afe889cbc1ceb6116c5aa8cd7757593bb9fddae3a617c0daec04507452cdd2", "alt": "Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and a shorter grey unit vector w at a right angle to it. On the right, the image of the circle under the shear S, a tilted ellipse. The arrow S u is its longest radius, of length about 1.618. A second arrow, at a right angle to it, is the shortest radius, of length about 0.618."}</metadata>
+<metadata id="m3-figure">{"name": "n2-operator-norm", "source": "figs/N2/n2-operator-norm.py", "function": "operator_norm", "labels": ["fig:rn-operator-norm"], "sha256": "5f40d4779f3ed4f18337bb180e143fdebebce6ee0d94c0e6cba860f2f522825d", "alt": "Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and a shorter grey unit vector w at a right angle to it. On the right, the image of the circle under the shear S, a tilted ellipse. The arrow S u is its longest radius, of length about 1.618. A second arrow, at a right angle to it, is the shortest radius, of length about 0.618."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,10 +194,10 @@
 <use xlink:href="#glyph-0-0" x="301.88" y="23.923"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-0" x="235.581" y="76.44"/>
+<use xlink:href="#glyph-2-0" x="252.091" y="72.459"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="239.886" y="76.44"/>
+<use xlink:href="#glyph-0-1" x="256.395" y="72.459"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-2-1" x="246.375" y="40.063"/>

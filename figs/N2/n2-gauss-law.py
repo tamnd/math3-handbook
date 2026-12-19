@@ -60,7 +60,9 @@ def gauss_law(c):
             length = LEN if q is Q1 else LEN2[a]
             c.path([q + 0.12 * d, q + length * d], color=color, width=0.7, arrow="->")
     c.circle(Q1, EPS, color="ink", width=0.6, dash="dashed")
-    c.point(Q1, "q_1", pos=-105, color="accent")
-    c.point(Q2, "q_2", pos=0)
-    c.label((rho(1.31) * math.cos(1.31), rho(1.31) * math.sin(1.31)), r"\partial W", pos=75)
+    c.point(Q1, color="accent")
+    c.label(Q1 + 0.47 * np.array([math.cos(1.83), math.sin(1.83)]), "q_1", pos="center", color="accent")
+    c.point(Q2)
+    c.label(Q2 + np.array([0.55, 0.0]), "q_2", pos="center")
+    c.label((rho(1.83) * math.cos(1.83), rho(1.83) * math.sin(1.83)), r"\partial W", pos=105)
     c.label((0.62, -0.37), "W", pos="center")

@@ -44,14 +44,21 @@ ALT = ("Two panels at the same scale. Left: three circles about the origin of ra
 
 @figure("n2-ellipse-area", size=(FULL, 2.5), panels=2, alt=ALT)
 def ellipse(a, b):
-    a.axes(-2.2, 2.2, -2.2, 2.2, xlabel="u_1", ylabel="u_2", xticks=(-1, 1), yticks=(-1, 1))
+    a.axes(-2.2, 2.2, -2.2, 2.2, xlabel="u_1", ylabel="u_2", xticks=(-1, 1), yticks=(-1, 1),
+           xticklabels=("", ""), yticklabels=("", ""))
+    for p, t, pos in (((-1, 0), "-1", "below left"), ((1, 0), "1", "below right"), ((0, -1), "-1", "below left"),
+                      ((0, 1), "1", "above left")):
+        a.label(p, t, pos=pos, size="footnotesize", gap=2.6)
     a.region([tuple(p) for p in circle(1.0)[:-1]], k=0.8)
     for r in (0.5, 1.0, 1.5):
         a.path([tuple(p) for p in circle(r)], color="accent", width=0.8 if r == 1 else 0.5)
     a.arrow((0, 0), (1, 0), color="ink", width=0.8)
     a.arrow((0, 0), (0, 1), color="ink", width=0.8)
     a.caption = r"circles $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$"
-    b.axes(-2.2, 2.2, -2.2, 2.2, xticks=(-1, 1), yticks=(-1, 1))
+    b.axes(-2.2, 2.2, -2.2, 2.2, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", ""), yticklabels=("", ""))
+    for p, t, pos in (((-1, 0), "-1", "below left"), ((1, 0), "1", "above right"), ((0, -1), "-1", "below left"),
+                      ((0, 1), "1", "above right")):
+        b.label(p, t, pos=pos, size="footnotesize", gap=2.6)
     b.region([tuple(p) for p in E1], k=0.8)
     for r in (0.5, 1.0, 1.5):
         b.path([tuple(p) for p in circle(r) @ B.T], color="accent", width=0.8 if r == 1 else 0.5)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156.1pt" height="156.58pt" viewBox="0 0 156.1 156.58">
 <!-- figure n2-tetrahedron-volume from figs/N2/n2-tetrahedron-volume.py, function tet; fig:mult-tetrahedron-volume -->
-<metadata id="m3-figure">{"name": "n2-tetrahedron-volume", "source": "figs/N2/n2-tetrahedron-volume.py", "function": "tet", "labels": ["fig:mult-tetrahedron-volume"], "sha256": "7b2426f540f9e790c00af069e1091d0640e00e3ba9360acfedac0dcbaa361773", "alt": "A tetrahedron with one corner at the origin and the other three on the positive x, y and z axes at 2, 1.5 and 1.2. A shaded horizontal triangle cuts it at the height z = 0.5; it is a smaller copy of the bottom face."}</metadata>
+<metadata id="m3-figure">{"name": "n2-tetrahedron-volume", "source": "figs/N2/n2-tetrahedron-volume.py", "function": "tet", "labels": ["fig:mult-tetrahedron-volume"], "sha256": "2812d2d8d168eab16d69908afbffc9e748b4ea80dfda28cc86933bcee08e6e09", "alt": "A tetrahedron with one corner at the origin and the other three on the positive x, y and z axes at 2, 1.5 and 1.2. A shaded horizontal triangle cuts it at the height z = 0.5; it is a smaller copy of the bottom face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,7 +74,7 @@
 <use xlink:href="#glyph-0-3" x="109.939" y="152.368"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="81.222" y="97.153"/>
+<use xlink:href="#glyph-0-4" x="76.053" y="81.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="4.118" y="38.877"/>

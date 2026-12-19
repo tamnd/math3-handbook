@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="146.93pt" viewBox="0 0 376.9 146.93">
 <!-- figure n2-surface-area-element from figs/N2/n2-surface-area-element.py, function element; fig:surf-area-element -->
-<metadata id="m3-figure">{"name": "n2-surface-area-element", "source": "figs/N2/n2-surface-area-element.py", "function": "element", "labels": ["fig:surf-area-element"], "sha256": "b0315ed9dce880dd3c877a3ef46d33782553086b82d0e901f51df2a96ad2c136", "alt": "Two panels. On the left, a rectangle in the plane with the axes u and v, cut by a grid into small squares; one small square with the corner (u0, v0) and the sides delta u and delta v is shaded. On the right, a wavy surface in space with the images of the grid lines. The image of the shaded square is a darker curved piece. From its corner two arrows, delta u times r_u and delta v times r_v, span a flat parallelogram that nearly covers the curved piece."}</metadata>
+<metadata id="m3-figure">{"name": "n2-surface-area-element", "source": "figs/N2/n2-surface-area-element.py", "function": "element", "labels": ["fig:surf-area-element"], "sha256": "0d127d84b0461e8d8e8ec5d44328a5a48f1fb97ef13d38a8e59554b22ec9a1bd", "alt": "Two panels. On the left, a rectangle in the plane with the axes u and v, cut by a grid into small squares; one small square with the corner (u0, v0) and the sides delta u and delta v is shaded. On the right, a wavy surface in space with the images of the grid lines. The image of the shaded square is a darker curved piece. From its corner two arrows, delta u times r_u and delta v times r_v, span a flat parallelogram that nearly covers the curved piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,24 +85,25 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="3.525" y="14.446"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 46.75 99.18 L 21.85 99.18 C 21.3 99.18 20.86 99.62 20.86 100.18 L 20.86 109.66 C 20.86 110.2 21.3 110.65 21.85 110.65 L 46.75 110.65 C 47.3 110.65 47.74 110.2 47.74 109.66 L 47.74 100.18 C 47.74 99.62 47.3 99.18 46.75 99.18 Z M 46.75 99.18 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="22.489" y="107.074"/>
-<use xlink:href="#glyph-0-0" x="25.679" y="107.074"/>
+<use xlink:href="#glyph-0-2" x="22.347" y="107.215"/>
+<use xlink:href="#glyph-0-0" x="25.538" y="107.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="29.766" y="108.956"/>
+<use xlink:href="#glyph-1-0" x="29.625" y="109.097"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="33.042" y="107.074"/>
+<use xlink:href="#glyph-0-3" x="32.901" y="107.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="36.501" y="107.074"/>
+<use xlink:href="#glyph-0-1" x="36.36" y="107.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="39.922" y="108.956"/>
+<use xlink:href="#glyph-1-0" x="39.781" y="109.097"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="43.198" y="107.074"/>
+<use xlink:href="#glyph-0-4" x="43.057" y="107.215"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="56.542" y="70.167"/>
@@ -1351,6 +1352,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="311.629" y="80.827"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 301.73 29.32 L 282.06 29.32 C 281.51 29.32 281.07 29.77 281.07 30.32 L 281.07 39.16 C 281.07 39.71 281.51 40.16 282.06 40.16 L 301.73 40.16 C 302.28 40.16 302.72 39.71 302.72 39.16 L 302.72 30.32 C 302.72 29.77 302.28 29.32 301.73 29.32 Z M 301.73 29.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="282.561" y="36.711"/>
 <use xlink:href="#glyph-0-1" x="288.261" y="36.711"/>

@@ -119,7 +119,9 @@ ALT = ("Left: long thin ellipses around the origin as level curves, and a zigzag
 @figure("n2-gradient-descent-path", size=(FULL, 2.4), panels=2, share=False, ratios=(1.15, 1), alt=ALT)
 def gradient_descent_path(a, b):
     a.view(-0.6, 4.6, -1.3, 1.3)
-    a.axes(-0.6, 4.6, -1.3, 1.3, xticks=(4,), yticks=(-1, 1), zero="")
+    a.axes(-0.6, 4.6, -1.3, 1.3, xticks=(4,), yticks=(-1, 1), zero="", xticklabels=("",), yticklabels=("", ""))
+    for p, t, pos in (((4, 0), "4", "below"), ((0, -1), "-1", "left"), ((0, 1), "1", "left")):
+        a.label(p, t, pos=pos, size="footnotesize", gap=2.6, halo=True)
     for line in CA:
         a.path(line, color="muted", width=0.5)
     a.polyline(A, color="accent", width=0.9)
@@ -127,7 +129,9 @@ def gradient_descent_path(a, b):
     a.point((4, 1), r"\mathbf{x}_0", pos="above")
     a.caption = "a fixed step on a valley"
     b.view(-1.6, 1.6, -0.6, 1.9)
-    b.axes(-1.6, 1.6, -0.6, 1.9, xticks=(-1, 1), yticks=(1,), zero="")
+    b.axes(-1.6, 1.6, -0.6, 1.9, xticks=(-1, 1), yticks=(1,), zero="", xticklabels=("", ""), yticklabels=("",))
+    for p, t, pos in (((-1, 0), "-1", "below"), ((1, 0), "1", "below"), ((0, 1), "1", "left")):
+        b.label(p, t, pos=pos, size="footnotesize", gap=2.6, halo=True)
     for line in CB:
         b.path(line, color="muted", width=0.5)
     b.function(lambda x: x * x, -1.35, 1.35, color="ink", width=0.5, dash="dashed")

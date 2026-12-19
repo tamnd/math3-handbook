@@ -61,6 +61,7 @@ def pullback(a, b):
     b.segment(p + D1, p + D1 + D2, color="accent", width=0.6, dash="dashed")
     b.segment(p + D2, p + D1 + D2, color="accent", width=0.6, dash="dashed")
     b.arrow(p, p + D1, color="accent", label=r"D\mathbf{P} \, \mathbf{e}_1", pos="right")
-    b.arrow(p, p + D2, color="accent", label=r"D\mathbf{P} \, \mathbf{e}_2", pos="left")
+    b.arrow(p, p + D2, color="accent")
+    b.label(p + D2, r"D\mathbf{P} \, \mathbf{e}_2", pos="above", color="accent", halo=True)
     b.point(p, r=1.4)
     b.caption = r"the $(x, y)$-plane"

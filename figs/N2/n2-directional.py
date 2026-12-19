@@ -54,4 +54,4 @@ def directional(c):
     c.label((A[0] + 0.5 * U[0], A[1] + 0.5 * U[1], 0), r"\mathbf{u}", pos="below right", size="small")
     c.point((A[0], A[1], 0), r"\mathbf{a}", pos="below left", size="small")
     c.point((A[0], A[1], FA))
-    c.label((q1[0], q1[1], FA + s * SLOPE), r"\text{slope } 0.592", pos="above", size="small")
+    c.label((q1[0], q1[1], FA + s * SLOPE), r"\text{slope } 0.592", pos="above left", size="small", gap=10)

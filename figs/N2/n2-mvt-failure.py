@@ -47,4 +47,4 @@ def mvt_failure(c):
     c.point(B, r"\mathbf{b}", pos="below left", r=1.2)
     u = np.linspace(0.12, 2 * math.pi - 0.12, 120)
     c.path([(1.5 * math.cos(t), 1.5 * math.sin(t)) for t in u], color="ink", width=0.7, arrow="->")
-    c.label((-1.5, 0), r"\theta \approx \pi", pos="right", size="footnotesize")
+    c.label((-1.25, 0), r"\theta \approx \pi", pos="center", size="scriptsize")

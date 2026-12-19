@@ -49,7 +49,11 @@ ALT = ("An upward parabola y = x squared. A small circle of radius one half sits
 @figure("n2-osculating-circle", size=(3.2, 2.9), alt=ALT)
 def osculating(c):
     c.view(-2.05, 1.75, -0.35, 2.85)
-    c.axes(-1.9, 1.6, -0.2, 2.6, xticks=(-1, 1), yticks=(1, 2))
+    c.axes(-1.9, 1.6, -0.2, 2.6, xticks=(-1, 1), yticks=(1, 2), xticklabels=("", "1"), yticklabels=("", "2"),
+           zero="")
+    for p, t, pos in (((-1, 0), "-1", "above"), ((0, 1), "1", "above left")):
+        c.label(p, t, pos=pos, size="footnotesize", gap=2.6)
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=6)
     c.circle(C0, R0, color="ink", width=0.9)
     c.circle(C1, R1, color="ink", width=0.9)
     c.function(f, -1.6, 1.6, color="accent", width=1.2)

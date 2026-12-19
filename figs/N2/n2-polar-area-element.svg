@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.72pt" height="176.07pt" viewBox="0 0 173.72 176.07">
 <!-- figure n2-polar-area-element from figs/N2/n2-polar-area-element.py, function polar_element; fig:cov-polar-area-element -->
-<metadata id="m3-figure">{"name": "n2-polar-area-element", "source": "figs/N2/n2-polar-area-element.py", "function": "polar_element", "labels": ["fig:cov-polar-area-element"], "sha256": "bd4ba501c5d0d6b49b814d8ca954a6e8f6beda1a9a98f05d4f628d32567a5bb5", "alt": "The first quadrant with quarter circles of radius 0.5, 1, 1.5, 2 and 2.5 about the origin, and rays from the origin every 15 degrees. One curved cell between the radii 1.5 and 2 and between the angles 30 and 45 degrees is shaded; its radial side is labelled delta r and its curved side r delta theta. A cell with the same angles between the radii 0.5 and 1 is shaded more lightly and is smaller."}</metadata>
+<metadata id="m3-figure">{"name": "n2-polar-area-element", "source": "figs/N2/n2-polar-area-element.py", "function": "polar_element", "labels": ["fig:cov-polar-area-element"], "sha256": "39e8731f2f05ba33bf9f978e2dbc6bc232042b1649882955f3ff7bc0caf57f2f", "alt": "The first quadrant with quarter circles of radius 0.5, 1, 1.5, 2 and 2.5 about the origin, and rays from the origin every 15 degrees. One curved cell between the radii 1.5 and 2 and between the angles 30 and 45 degrees is shaded; its radial side is labelled delta r and its curved side r delta theta. A cell with the same angles between the radii 0.5 and 1 is shaded more lightly and is smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,7 +77,7 @@
 <use xlink:href="#glyph-0-4" x="103.243" y="99.594"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="43.665" y="150.014"/>
-<use xlink:href="#glyph-0-4" x="49.337" y="150.014"/>
+<use xlink:href="#glyph-0-2" x="42.029" y="151.283"/>
+<use xlink:href="#glyph-0-4" x="47.702" y="151.283"/>
 </g>
 </svg>

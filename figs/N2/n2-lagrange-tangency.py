@@ -64,6 +64,6 @@ def tangency(c):
     for p in [(-1, 1), (1, -1)]:
         c.point(p, color="ink")
     c.label((1.45, 1 / 1.45), "1", pos="above right", color="accent", size="small")
-    c.label((1.9, 0.5 / 1.9), r"\tfrac12", pos="above", color="muted", size="small")
+    c.label((math.sqrt(0.5), math.sqrt(0.5)), r"\tfrac12", pos="below left", color="muted", size="small")
     c.label((1.45, -1 / 1.45), "-1", pos="below right", size="small")
     c.label((1, 1), "(1, 1)", pos="above right", size="small")

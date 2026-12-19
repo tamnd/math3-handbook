@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.69pt" height="169.85pt" viewBox="0 0 356.69 169.85">
 <!-- figure n2-one-form-levels from figs/N2/n2-one-form-levels.py, function one_form_levels; fig:df-one-form-levels -->
-<metadata id="m3-figure">{"name": "n2-one-form-levels", "source": "figs/N2/n2-one-form-levels.py", "function": "one_form_levels", "labels": ["fig:df-one-form-levels"], "sha256": "07decd6d652e97c661f753ce54a941a6e5b56ddfead309b28e4a7f8df4e7e21a", "alt": "Left: six parallel slanted lines, the level lines of 2 v1 + v2 at the values -2 to 3, labelled with their values. An arrow v from the origin to (1, 1) crosses the lines of values 1, 2 and 3. Right: eight circles around the origin, the level circles of x squared plus y squared at the values 1 to 8. A curve starts on the inner circle at the lower left and winds outward to the outer circle at the upper right, crossing seven circles."}</metadata>
+<metadata id="m3-figure">{"name": "n2-one-form-levels", "source": "figs/N2/n2-one-form-levels.py", "function": "one_form_levels", "labels": ["fig:df-one-form-levels"], "sha256": "e14130af7a446f56cdb78143a74ff297ec17b45005fdfaed8174db59be080886", "alt": "Left: six parallel slanted lines, the level lines of 2 v1 + v2 at the values -2 to 3, labelled with their values. An arrow v from the origin to (1, 1) crosses the lines of values 1, 2 and 3. Right: eight circles around the origin, the level circles of x squared plus y squared at the values 1 to 8. A curve starts on the inner circle at the lower left and winds outward to the outer circle at the upper right, crossing seven circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,13 +210,13 @@
 <path fill="#1f2328" d="M 238.52 84.8 C 238.52 84.03 237.89 83.41 237.12 83.41 C 236.35 83.41 235.73 84.03 235.73 84.8 C 235.73 85.57 236.35 86.2 237.12 86.2 C 237.89 86.2 238.52 85.57 238.52 84.8 Z M 238.52 84.8 "/>
 <path fill="#1f2328" d="M 329.4 44.93 C 329.4 44.16 328.78 43.53 328 43.53 C 327.23 43.53 326.61 44.16 326.61 44.93 C 326.61 45.7 327.23 46.32 328 46.32 C 328.78 46.32 329.4 45.7 329.4 44.93 Z M 329.4 44.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="227.009" y="95.749"/>
+<use xlink:href="#glyph-0-13" x="240.909" y="78.881"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="234.767" y="95.749"/>
+<use xlink:href="#glyph-0-9" x="248.667" y="78.881"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="243.062" y="95.749"/>
+<use xlink:href="#glyph-0-2" x="256.963" y="78.881"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="332.672" y="46.985"/>

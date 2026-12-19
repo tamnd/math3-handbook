@@ -64,5 +64,5 @@ def grid(a, b):
     b.region(piece(), k=0.4, edge="accent")
     b.polygon(PARAPTS, color="ink", width=0.8, dash="dashed")
     b.point(P(R0, T0), r=1.3)
-    b.label(P(R0, T0), r"\mathbf{P}(1, 0.6)", pos="below right", size="small")
+    b.label(P(R0, T0), r"\mathbf{P}(1, 0.6)", pos="below right", size="small", halo=True)
     b.caption = r"the image under $\mathbf{P}$"

@@ -60,7 +60,8 @@ def element(left, right):
         left.segment((0, v), (U1, v), color="muted", width=0.3)
     left.region([(U0, V0), (U0 + DU, V0), (U0 + DU, V0 + DV), (U0, V0 + DV)], color="accent", k=0.55,
                 edge="accent", width=0.8)
-    left.point((U0, V0), r"(u_0, v_0)", pos="below left")
+    left.point((U0, V0))
+    left.label((U0, V0), r"(u_0, v_0)", pos="below left", gap=3.5, halo=True)
     left.label((U0 + DU / 2, V0 + DV), r"\Delta u", pos="above")
     left.label((U0 + DU, V0 + DV / 2), r"\Delta v", pos="right")
     cam = right.camera
@@ -92,5 +93,5 @@ def element(left, right):
     right.path([P, P + A], color="ink", width=1.0, arrow="->")
     right.path([P, P + B], color="ink", width=1.0, arrow="->")
     right.label(P + A, r"\Delta u \, \mathbf{r}_u", pos="below right")
-    right.label(P + B, r"\Delta v \, \mathbf{r}_v", pos="above right")
+    right.label(P + B, r"\Delta v \, \mathbf{r}_v", pos="above right", halo=True)
     right.point(P, r"\mathbf{r}(u_0, v_0)", pos="below left")

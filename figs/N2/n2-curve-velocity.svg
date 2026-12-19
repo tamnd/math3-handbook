@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.52pt" height="204.64pt" viewBox="0 0 177.52 204.64">
 <!-- figure n2-curve-velocity from figs/N2/n2-curve-velocity.py, function curve_velocity; fig:cur-curve-velocity -->
-<metadata id="m3-figure">{"name": "n2-curve-velocity", "source": "figs/N2/n2-curve-velocity.py", "function": "curve_velocity", "labels": ["fig:cur-curve-velocity"], "sha256": "238e0317e833bf5aa2a6061f31d097ff837ab583553ec1866cb0f53c8e6fb4ae", "alt": "A curve in the plane shaped like a fish: it starts at the upper right, comes down to the left, turns at the origin, goes back to the right below the x-axis, crosses itself at the point (1, 0), and ends at the lower right. Five arrows along the curve show the velocity at five times; at the crossing point two arrows point in different directions."}</metadata>
+<metadata id="m3-figure">{"name": "n2-curve-velocity", "source": "figs/N2/n2-curve-velocity.py", "function": "curve_velocity", "labels": ["fig:cur-curve-velocity"], "sha256": "532051b42e8301514154ed57945c2f9f8f1c933a11d9cf197aec5b43bfcc121a", "alt": "A curve in the plane shaped like a fish: it starts at the upper right, comes down to the left, turns at the origin, goes back to the right below the x-axis, crosses itself at the point (1, 0), and ends at the lower right. Five arrows along the curve show the velocity at five times; at the crossing point two arrows point in different directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,16 +121,16 @@
 <use xlink:href="#glyph-1-3" x="17.13" y="121.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="27.981" y="102.974"/>
+<use xlink:href="#glyph-0-2" x="30.441" y="102.974"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="33.168" y="102.974"/>
+<use xlink:href="#glyph-0-3" x="35.627" y="102.974"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="41.448" y="102.974"/>
-<use xlink:href="#glyph-0-5" x="47.243" y="102.974"/>
-<use xlink:href="#glyph-0-6" x="51.401" y="102.974"/>
-<use xlink:href="#glyph-0-7" x="53.368" y="102.974"/>
+<use xlink:href="#glyph-0-4" x="43.908" y="102.974"/>
+<use xlink:href="#glyph-0-5" x="49.702" y="102.974"/>
+<use xlink:href="#glyph-0-6" x="53.86" y="102.974"/>
+<use xlink:href="#glyph-0-7" x="55.828" y="102.974"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="30.878" y="128.163"/>
@@ -164,16 +164,16 @@
 <use xlink:href="#glyph-0-11" x="140.307" y="70.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="22.227" y="70.69"/>
+<use xlink:href="#glyph-0-8" x="37.167" y="70.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="26.582" y="67.336"/>
+<use xlink:href="#glyph-2-0" x="41.522" y="66.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="29.356" y="70.69"/>
-<use xlink:href="#glyph-0-4" x="32.539" y="70.69"/>
-<use xlink:href="#glyph-0-10" x="38.334" y="70.69"/>
-<use xlink:href="#glyph-0-11" x="42.492" y="70.69"/>
+<use xlink:href="#glyph-0-9" x="44.296" y="70.068"/>
+<use xlink:href="#glyph-0-4" x="47.479" y="70.068"/>
+<use xlink:href="#glyph-0-10" x="53.274" y="70.068"/>
+<use xlink:href="#glyph-0-11" x="57.432" y="70.068"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-0-8" x="148.594" y="31.276"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.24pt" height="190.67pt" viewBox="0 0 205.24 190.67">
 <!-- figure n2-level-surface from figs/N2/n2-level-surface.py, function level_surface; fig:inv-level-surface -->
-<metadata id="m3-figure">{"name": "n2-level-surface", "source": "figs/N2/n2-level-surface.py", "function": "level_surface", "labels": ["fig:inv-level-surface"], "sha256": "c20cfe42aad8286e6bbb6ee30572ee41b46def5003e130aaf9dfc6a96bdaef77", "alt": "An egg-shaped closed surface, longest along the x-axis. At a point on its upper front part a flat square patch touches it, and an arrow leaves the point at a right angle to the patch, pointing away from the surface."}</metadata>
+<metadata id="m3-figure">{"name": "n2-level-surface", "source": "figs/N2/n2-level-surface.py", "function": "level_surface", "labels": ["fig:inv-level-surface"], "sha256": "7134a44daa3ece006a1755fb61bba016ed53f4ba14a2ffaf1de11e723206b3e7", "alt": "An egg-shaped closed surface, longest along the x-axis. At a point on its upper front part a flat square patch touches it, and an arrow leaves the point at a right angle to the patch, pointing away from the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1929,6 +1929,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="109.768" y="7.624"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 155.25 55.78 L 132.96 55.78 C 132.42 55.78 131.97 56.22 131.97 56.77 L 131.97 65.95 C 131.97 66.49 132.42 66.94 132.96 66.94 L 155.25 66.94 C 155.8 66.94 156.24 66.49 156.24 65.95 L 156.24 56.77 C 156.24 56.22 155.8 55.78 155.25 55.78 Z M 155.25 55.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="133.463" y="63.786"/>
 <use xlink:href="#glyph-0-4" x="138.68" y="63.786"/>

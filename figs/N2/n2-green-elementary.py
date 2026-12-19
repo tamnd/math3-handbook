@@ -48,12 +48,12 @@ def elementary(a, b):
     frame(a)
     for x in np.linspace(0.1, 0.9, 9):
         a.segment((x, x * x), (x, x), color="ink", width=0.5)
-    a.label((0.28, 0.28), r"\varphi_2(x) = x", pos="above left", size="small")
+    a.label((0.5, 0.5), r"\varphi_2(x) = x", pos="above left", size="small")
     a.label((0.75, 0.5625), r"\varphi_1(x) = x^2", pos="below right", size="small")
     a.caption = "vertical strips"
     frame(b)
     for y in np.linspace(0.1, 0.9, 9):
         b.segment((y, y), (math.sqrt(y), y), color="ink", width=0.5)
-    b.label((0.28, 0.28), r"\psi_1(y) = y", pos="above left", size="small")
+    b.label((0.5, 0.5), r"\psi_1(y) = y", pos="above left", size="small")
     b.label((0.75, 0.5625), r"\psi_2(y) = \sqrt{y}", pos="below right", size="small")
     b.caption = "horizontal strips"

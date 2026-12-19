@@ -51,7 +51,9 @@ ALT = ("The graph of y = x cubed minus x, rising, turning down near x = -0.58, t
 
 @figure("n2-curvature-comb", size=(FULL * 0.8, 2.9), alt=ALT)
 def comb(c):
-    c.axes(-1.45, 1.45, -1.0, 1.0, xticks=(-1, 1), yticks=(-1, 1))
+    c.axes(-1.45, 1.45, -1.0, 1.0, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", ""))
+    c.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=2.6)
+    c.label((1, 0), "1", pos="above left", size="footnotesize", gap=2.6)
     for x, tip in zip(XS, TIPS):
         c.segment((x, f(x)), tip, color="muted", width=0.5)
     c.path(TIPS, color="muted", width=0.6)

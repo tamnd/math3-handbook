@@ -48,7 +48,7 @@ def star(a, b):
     for q in TARGETS:
         a.segment((0, 0), q, color="ink", width=0.5)
         a.point(q, r=1.2)
-    a.point((0, 0), r"\mathbf{c}", pos="below right")
+    a.point((0, 0), r"\mathbf{c}", pos="above left")
     a.caption = r"star-shaped"
     t = np.linspace(0, 2 * math.pi, 181)
     outer = [(1.6 * math.cos(s), 1.6 * math.sin(s)) for s in t[:-1]]

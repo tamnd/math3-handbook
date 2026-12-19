@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.29pt" height="169.85pt" viewBox="0 0 347.29 169.85">
 <!-- figure n2-ift-grid from figs/N2/n2-ift-grid.py, function ift_grid; fig:inv-ift-grid -->
-<metadata id="m3-figure">{"name": "n2-ift-grid", "source": "figs/N2/n2-ift-grid.py", "function": "ift_grid", "labels": ["fig:inv-ift-grid"], "sha256": "a17bb52aed34a574ccaeb32b5db8dcfa8639335ef230659b4429571acaeb7df8", "alt": "Left: a square grid of six by six cells around the point a. Right: its image, a grid of curved cells around f(a), and a dashed grid of parallelograms, the image under the linear approximation, which almost matches it near the centre and separates from it near the edges."}</metadata>
+<metadata id="m3-figure">{"name": "n2-ift-grid", "source": "figs/N2/n2-ift-grid.py", "function": "ift_grid", "labels": ["fig:inv-ift-grid"], "sha256": "e72efbc4c6158867893124f7815f574a0bef063c5c9eaa0470311b7b117d032f", "alt": "Left: a square grid of six by six cells around the point a. Right: its image, a grid of curved cells around f(a), and a dashed grid of parallelograms, the image under the linear approximation, which almost matches it near the centre and separates from it near the edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -240,20 +240,22 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="270.836" y="141.088"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 214.69 73.87 L 210 73.87 C 209.45 73.87 209 74.31 209 74.86 L 209 80.71 C 209 81.26 209.45 81.7 210 81.7 L 214.69 81.7 C 215.24 81.7 215.68 81.26 215.68 80.71 L 215.68 74.86 C 215.68 74.31 215.24 73.87 214.69 73.87 Z M 214.69 73.87 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="210.492" y="80.196"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 278.52 63.58 L 263.13 63.58 C 262.58 63.58 262.13 64.02 262.13 64.57 L 262.13 73.77 C 262.13 74.31 262.58 74.76 263.13 74.76 L 278.52 74.76 C 279.07 74.76 279.52 74.31 279.52 73.77 L 279.52 64.57 C 279.52 64.02 279.07 63.58 278.52 63.58 Z M 278.52 63.58 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="263.145" y="72.112"/>
+<use xlink:href="#glyph-0-1" x="263.626" y="71.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="266.644" y="72.112"/>
+<use xlink:href="#glyph-2-2" x="267.125" y="71.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="269.829" y="72.112"/>
+<use xlink:href="#glyph-0-0" x="270.31" y="71.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="274.357" y="72.112"/>
+<use xlink:href="#glyph-2-3" x="274.838" y="71.602"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="211.913" y="162.172"/>

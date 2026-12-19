@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.01pt" height="155.28pt" viewBox="0 0 332.01 155.28">
 <!-- figure n2-star-shaped from figs/N2/n2-star-shaped.py, function star; fig:li-star-shaped -->
-<metadata id="m3-figure">{"name": "n2-star-shaped", "source": "figs/N2/n2-star-shaped.py", "function": "star", "labels": ["fig:li-star-shaped"], "sha256": "3d720d5d61522763c21afa9d6da0d30b7f2b649be28769c0b0a59f26db799f0f", "alt": "Two panels. (a) A shaded five-pointed star with a dot at its centre c and straight segments from c to the tips and to two other points, all inside the star. (b) A shaded ring around a white hole; a dashed segment joins two points of the ring and crosses the hole."}</metadata>
+<metadata id="m3-figure">{"name": "n2-star-shaped", "source": "figs/N2/n2-star-shaped.py", "function": "star", "labels": ["fig:li-star-shaped"], "sha256": "83cd35b79b48b20ad4fa1867a6b9894997fdb304ae3996d985f5c5f987312cdf", "alt": "Two panels. (a) A shaded five-pointed star with a dot at its centre c and straight segments from c to the tips and to two other points, all inside the star. (b) A shaded ring around a white hole; a dashed segment joins two points of the ring and crosses the hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,7 +88,7 @@
 <path fill="#1f2328" d="M 54.18 70.49 C 54.18 69.83 53.65 69.3 52.99 69.3 C 52.33 69.3 51.8 69.83 51.8 70.49 C 51.8 71.15 52.33 71.68 52.99 71.68 C 53.65 71.68 54.18 71.15 54.18 70.49 Z M 54.18 70.49 "/>
 <path fill="#1f2328" d="M 67.04 74.61 C 67.04 73.68 66.28 72.92 65.35 72.92 C 64.42 72.92 63.66 73.68 63.66 74.61 C 63.66 75.54 64.42 76.3 65.35 76.3 C 66.28 76.3 67.04 75.54 67.04 74.61 Z M 67.04 74.61 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="69.377" y="82.572"/>
+<use xlink:href="#glyph-0-0" x="57.28" y="70.52"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="44.014" y="147.153"/>

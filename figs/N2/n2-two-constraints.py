@@ -45,5 +45,5 @@ def two_constraints(c):
     c.segment3(ELL[::30][-1], ELL[0], color="accent", width=1.4)
     c.point(TOP, color="accent")
     c.point(BOT, color="accent")
-    c.label(TOP, r"z = 1 + \sqrt 2", pos="left", size="small")
-    c.label(BOT, r"z = 1 - \sqrt 2", pos="right", size="small")
+    c.label(TOP, r"z = 1 + \sqrt 2", pos="left", size="small", halo=True)
+    c.label(BOT, r"z = 1 - \sqrt 2", pos="right", size="small", halo=True)

@@ -35,8 +35,8 @@ ALT = ("Three surfaces side by side over the same square. The first is a bowl th
 N = 10
 
 
-def surface(c, f):
-    c.axes3((1.5, 1.5, 1.4))
+def surface(c, f, zlen=1.4):
+    c.axes3((1.5, 1.5, zlen))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
@@ -48,5 +48,5 @@ def surface(c, f):
 @figure("n2-hessian-shapes", size=(FULL, 1.9), panels=3, view=(35, 24), alt=ALT)
 def hessian_shapes(a, b, c):
     for canvas, (f, _), cap in zip((a, b, c), SHAPES, ("a bowl", "a cap", "a saddle")):
-        surface(canvas, f)
+        surface(canvas, f, 2.6 if canvas is a else 1.4)
         canvas.caption = cap

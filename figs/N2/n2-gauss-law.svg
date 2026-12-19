@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.01pt" height="183.24pt" viewBox="0 0 262.01 183.24">
 <!-- figure n2-gauss-law from figs/N2/n2-gauss-law.py, function gauss_law; fig:sg-gauss-law -->
-<metadata id="m3-figure">{"name": "n2-gauss-law", "source": "figs/N2/n2-gauss-law.py", "function": "gauss_law", "labels": ["fig:sg-gauss-law"], "sha256": "d0c2fcb47af7f575f06c589f9d6ad0a58f946cb86578771571f3829983e006da", "alt": "A closed blob-shaped curve with a charge q1 inside and a charge q2 outside to the right. Straight field lines with arrows leave each charge in all directions. Every line from q1 crosses the curve once, going out. Some lines from q2 cross the curve twice, going in and coming out again. A small dashed circle surrounds q1."}</metadata>
+<metadata id="m3-figure">{"name": "n2-gauss-law", "source": "figs/N2/n2-gauss-law.py", "function": "gauss_law", "labels": ["fig:sg-gauss-law"], "sha256": "114bcacd6959c7577156c0d847f4f8db4a7d384de6f997ec9e38554f101b7273", "alt": "A closed blob-shaped curve with a charge q1 inside and a charge q2 outside to the right. Straight field lines with arrows leave each charge in all directions. Every line from q1 crosses the curve once, going out. Some lines from q2 cross the curve twice, going in and coming out again. A small dashed circle surrounds q1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -108,22 +108,22 @@
 <path fill="#962c6a" d="M 92.99 91.23 C 92.99 90.3 92.23 89.54 91.3 89.54 C 90.37 89.54 89.62 90.3 89.62 91.23 C 89.62 92.16 90.37 92.92 91.3 92.92 C 92.23 92.92 92.99 92.16 92.99 91.23 Z M 92.99 91.23 "/>
 <path fill="#1f2328" d="M 192.67 80.47 C 192.67 79.54 191.91 78.79 190.98 78.79 C 190.05 78.79 189.3 79.54 189.3 80.47 C 189.3 81.41 190.05 82.16 190.98 82.16 C 191.91 82.16 192.67 81.41 192.67 80.47 Z M 192.67 80.47 "/>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-0" x="86.904" y="100.061"/>
+<use xlink:href="#glyph-0-0" x="81.259" y="67.684"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-0" x="90.744" y="101.937"/>
+<use xlink:href="#glyph-1-0" x="85.098" y="69.559"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="195.944" y="81.403"/>
+<use xlink:href="#glyph-0-0" x="217.072" y="81.403"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="199.783" y="83.279"/>
+<use xlink:href="#glyph-1-1" x="220.912" y="83.279"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="90.107" y="45.21"/>
+<use xlink:href="#glyph-0-1" x="61.285" y="36.148"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="94.375" y="45.21"/>
+<use xlink:href="#glyph-0-2" x="65.553" y="36.148"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="112.402" y="119.425"/>

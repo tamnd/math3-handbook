@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.27pt" height="169.27pt" viewBox="0 0 242.27 169.27">
 <!-- figure n2-gradient-field-contours from figs/N2/n2-gradient-field-contours.py, function contours; fig:li-gradient-contours -->
-<metadata id="m3-figure">{"name": "n2-gradient-field-contours", "source": "figs/N2/n2-gradient-field-contours.py", "function": "contours", "labels": ["fig:li-gradient-contours"], "sha256": "b1aae6ce6178eb66901957bb714c78bde762a79870d6ac35b23bc47fae537156", "alt": "Nested ellipses about the origin, wider than high, with grey arrows that point outward and cross each ellipse at a right angle. A wavy curve starts at the point A on the second ellipse, on the positive x-axis, and ends at the point B on a larger ellipse, up and to the left."}</metadata>
+<metadata id="m3-figure">{"name": "n2-gradient-field-contours", "source": "figs/N2/n2-gradient-field-contours.py", "function": "contours", "labels": ["fig:li-gradient-contours"], "sha256": "d313ad44590b7c372e65f4b9b77ccaa68b7f404a7ab9236322c76f1bab6537ab", "alt": "Nested ellipses about the origin, wider than high, with grey arrows that point outward and cross each ellipse at a right angle. A wavy curve starts at the point A on the second ellipse, on the positive x-axis, and ends at the point B on a larger ellipse, up and to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -589,6 +589,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="170.187" y="94.132"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 70.89 24.27 L 64.67 24.27 C 64.12 24.27 63.68 24.71 63.68 25.26 L 63.68 32.05 C 63.68 32.59 64.12 33.04 64.67 33.04 L 70.89 33.04 C 71.44 33.04 71.89 32.59 71.89 32.05 L 71.89 25.26 C 71.89 24.71 71.44 24.27 70.89 24.27 Z M 70.89 24.27 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="65.165" y="31.533"/>
 </g>

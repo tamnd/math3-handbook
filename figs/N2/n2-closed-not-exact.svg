@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.22pt" height="183.04pt" viewBox="0 0 183.22 183.04">
 <!-- figure n2-closed-not-exact from figs/N2/n2-closed-not-exact.py, function closed_not_exact; fig:df-closed-not-exact -->
-<metadata id="m3-figure">{"name": "n2-closed-not-exact", "source": "figs/N2/n2-closed-not-exact.py", "function": "closed_not_exact", "labels": ["fig:df-closed-not-exact"], "sha256": "a0fcc16302a9a9a4d2eef1c9b926c5a9013509554192999c63bf74a2c3947304", "alt": "Sixteen rays from the origin at equal angles, drawn in grey, with a small hollow circle at the origin. The unit circle, drawn in colour with an arrow pointing counterclockwise, crosses each ray once. The ray along the negative x axis is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "n2-closed-not-exact", "source": "figs/N2/n2-closed-not-exact.py", "function": "closed_not_exact", "labels": ["fig:df-closed-not-exact"], "sha256": "cb08e24449b22e8e650ff37f225125b598ead33253b0f50cc2b525c146610db9", "alt": "Sixteen rays from the origin at equal angles, drawn in grey, with a small hollow circle at the origin. The unit circle, drawn in colour with an arrow pointing counterclockwise, crosses each ray once. The ray along the negative x axis is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,27 +56,26 @@
 <path fill="none" stroke-width="1.196" stroke="#962c6a" stroke-miterlimit="10" d="M 129.6 -59.08 L 129.43 -58.85 L 129.32 -58.76 L 129.23 -58.65 L 129.15 -58.54 L 129.06 -58.42 L 128.98 -58.34 L 128.86 -58.22 L 128.78 -58.11 L 128.7 -58.03 L 128.61 -57.91 L 128.41 -57.71 L 128.33 -57.6 L 128.21 -57.52 L 128.13 -57.4 L 128.04 -57.29 L 127.93 -57.2 L 127.84 -57.09 L 127.76 -57.01 L 127.65 -56.89 L 127.45 -56.69 L 127.36 -56.58 L 127.28 -56.5 L 126.88 -56.1 L 126.77 -56.01 L 126.68 -55.9 L 126.57 -55.82 L 126.49 -55.7 L 126.37 -55.62 L 126.28 -55.5 L 126.17 -55.42 L 126.08 -55.33 L 125.97 -55.22 L 125.77 -55.02 L 125.69 -54.94 L 125.58 -54.85 L 125.46 -54.74 L 125.38 -54.65 L 125.26 -54.57 L 125.18 -54.45 L 125.07 -54.37 L 124.95 -54.29 L 124.75 -54.08 L 124.64 -54 L 124.56 -53.92 L 124.44 -53.83 L 124.33 -53.72 L 124.22 -53.63 L 124.13 -53.55 L 124.02 -53.46 L 123.91 -53.38 L 126.15 -55.62 " transform="matrix(0.995, 0, 0, -0.995, -1.817, 2.233)"/>
 <path fill="#962c6a" stroke-width="0.921" stroke="#962c6a" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(-0.703, -0.703, -0.703, 0.703, 125.196, 59.086)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 95.79 -89.26 C 95.79 -88.05 94.81 -87.07 93.6 -87.07 C 92.39 -87.07 91.41 -88.05 91.41 -89.26 C 91.41 -90.47 92.39 -91.46 93.6 -91.46 C 94.81 -91.46 95.79 -90.47 95.79 -89.26 Z M 95.79 -89.26 " transform="matrix(0.995, 0, 0, -0.995, -1.817, 2.233)"/>
-<path fill="#ffffff" fill-opacity="0.85" d="M 162.71 43.48 L 127.09 43.48 C 126.54 43.48 126.09 43.93 126.09 44.48 L 126.09 55.27 C 126.09 55.82 126.54 56.26 127.09 56.26 L 162.71 56.26 C 163.26 56.26 163.7 55.82 163.7 55.27 L 163.7 44.48 C 163.7 43.93 163.26 43.48 162.71 43.48 Z M 162.71 43.48 "/>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-0" x="127.58" y="52.196"/>
+<use xlink:href="#glyph-0-0" x="139.878" y="49.421"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-1" x="133.482" y="52.192"/>
+<use xlink:href="#glyph-0-1" x="145.779" y="49.417"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-2" x="137.996" y="52.192"/>
+<use xlink:href="#glyph-0-2" x="150.293" y="49.417"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-3" x="144.534" y="52.192"/>
+<use xlink:href="#glyph-0-3" x="156.831" y="49.417"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-4" x="152.793" y="52.192"/>
-<use xlink:href="#glyph-0-5" x="156.941" y="52.192"/>
+<use xlink:href="#glyph-0-4" x="165.09" y="49.417"/>
+<use xlink:href="#glyph-0-5" x="169.238" y="49.417"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="5.705" y="85.736"/>
-<use xlink:href="#glyph-1-1" x="8.131" y="85.736"/>
-<use xlink:href="#glyph-1-2" x="12.867" y="85.736"/>
-<use xlink:href="#glyph-1-3" x="19.914" y="85.736"/>
+<use xlink:href="#glyph-1-0" x="11.746" y="85.087"/>
+<use xlink:href="#glyph-1-1" x="14.172" y="85.087"/>
+<use xlink:href="#glyph-1-2" x="18.908" y="85.087"/>
+<use xlink:href="#glyph-1-3" x="25.954" y="85.087"/>
 </g>
 </svg>

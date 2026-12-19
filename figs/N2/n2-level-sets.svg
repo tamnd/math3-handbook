@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="183.67pt" viewBox="0 0 183.7 183.67">
 <!-- figure n2-level-sets from figs/N2/n2-level-sets.py, function level_sets; fig:top-level-sets -->
-<metadata id="m3-figure">{"name": "n2-level-sets", "source": "figs/N2/n2-level-sets.py", "function": "level_sets", "labels": ["fig:top-level-sets"], "sha256": "02d47456d537af5cc0c0160ba8192b8efaa8020d4bd28e97cc29ae5f5b7cffad", "alt": "Axes x and y from -2.4 to 2.4. The two diagonal lines y = x and y = -x cross at the origin and are labelled 0. Between them on the left and right lie two pairs of hyperbola branches, labelled 1 and 2, with vertices at x = 1 and x = 1.41. Above and below lie two pairs of branches labelled -1 and -2, with vertices at y = 1 and y = 1.41."}</metadata>
+<metadata id="m3-figure">{"name": "n2-level-sets", "source": "figs/N2/n2-level-sets.py", "function": "level_sets", "labels": ["fig:top-level-sets"], "sha256": "19de66eaf02aeb48078612a00ef55aaa7b47066ca8d7f692da46a2ce50765688", "alt": "Axes x and y from -2.4 to 2.4. The two diagonal lines y = x and y = -x cross at the origin and are labelled 0. Between them on the left and right lie two pairs of hyperbola branches, labelled 1 and 2, with vertices at x = 1 and x = 1.41. Above and below lie two pairs of branches labelled -1 and -2, with vertices at y = 1 and y = 1.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,6 +115,7 @@
 <use xlink:href="#glyph-0-4" x="78.493" y="37.996"/>
 <use xlink:href="#glyph-0-3" x="84.293" y="37.996"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 163.17 12.55 L 158.02 12.55 C 157.47 12.55 157.02 12.99 157.02 13.54 L 157.02 20.09 C 157.02 20.63 157.47 21.08 158.02 21.08 L 163.17 21.08 C 163.72 21.08 164.17 20.63 164.17 20.09 L 164.17 13.54 C 164.17 12.99 163.72 12.55 163.17 12.55 Z M 163.17 12.55 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-5" x="158.513" y="19.498"/>
 </g>

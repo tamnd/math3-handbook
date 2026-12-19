@@ -47,6 +47,6 @@ def tet(c):
     cut = [(0, 0, Z0), (A * s, 0, Z0), (0, B * s, Z0)]
     c.polygon3(cut, k=0.5, opacity=0.85, edge="accent", width=0.8)
     c.label(P, "a", pos="below left", size="small")
-    c.label(Q, "b", pos="below right", size="small")
+    c.label(Q, "b", pos="above", size="small", gap=4)
     c.label(R, "c", pos="left", size="small")
     c.label((0, 0, Z0), "z", pos="left", size="small", color="accent")

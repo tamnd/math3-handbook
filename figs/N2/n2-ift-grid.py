@@ -50,9 +50,11 @@ def ift_grid(a, b):
     a.point(A, r"\mathbf{a}", pos="above right")
     a.caption = r"a grid near $\mathbf{a}$"
     b.view(-0.3, 1.8, 0.0, 2.0)
-    b.axes(-0.3, 1.8, 0.0, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), zero="")
+    b.axes(-0.3, 1.8, 0.0, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",), zero="")
+    b.label((0, 1), "1", pos="left", size="footnotesize", gap=2.6, halo=True)
     for ln in lines():
         b.path([aff(p) for p in ln], color="muted", width=0.5, dash="dashed")
         b.path([f(p) for p in ln], color="accent", width=0.6)
-    b.point(f(A), r"\mathbf{f}(\mathbf{a})", pos="above right")
+    b.point(f(A))
+    b.label(f(A), r"\mathbf{f}(\mathbf{a})", pos="above right", gap=4, halo=True)
     b.caption = r"its image under $\mathbf{f}$ and under $D\mathbf{f}(\mathbf{a})$"

@@ -35,4 +35,4 @@ def vectors(c):
     c.arrow3(P, Q, color="accent", width=1.2)
     c.point(Q, r"\mathbf{q}", pos="above", color="accent")
     c.label((P + Q) / 2, r"\mathbf{q} - \mathbf{p}", pos="above right", color="accent")
-    c.label((0, 0, 0), "O", pos="below left")
+    c.label((0, 0, 0), "O", pos="above left")

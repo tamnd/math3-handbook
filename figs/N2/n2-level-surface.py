@@ -52,6 +52,7 @@ def level_surface(a):
             a.polygon3(quad, fill="accent", k=0.55, opacity=0.8, width=0.3)
     patch = [A + R * (e * U + f * V) for e, f in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
     a.polygon3(patch, fill="ink", k=0.85, opacity=0.85, edge="ink", width=0.5)
-    a.arrow3(A, A + 0.22 * N, color="ink", width=0.9, label=r"\nabla F(\mathbf{a})", pos="right")
+    a.arrow3(A, A + 0.22 * N, color="ink", width=0.9)
+    a.label(A + 0.22 * N, r"\nabla F(\mathbf{a})", pos="right", halo=True)
     a.point(A)
     a.label(A, r"\mathbf{a}", pos="below left")

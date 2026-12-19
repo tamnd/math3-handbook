@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.92pt" viewBox="0 0 378.07 131.92">
 <!-- figure n2-open-closed from figs/N2/n2-open-closed.py, function open_closed; fig:top-open-closed -->
-<metadata id="m3-figure">{"name": "n2-open-closed", "source": "figs/N2/n2-open-closed.py", "function": "open_closed", "labels": ["fig:top-open-closed"], "sha256": "2193dfd4afc969efd018df2cc662828c482eb72b7e6bf7078f2efb0ac6a52e29", "alt": "Three panels, each with a shaded unit disc. In the first the edge of the disc is dashed, and a small disc drawn around a point p inside lies inside the large disc. In the second the edge is a solid circle. In the third the upper half of the edge is solid and the lower half is dashed; a solid dot on the upper half and a hollow dot on the lower half mark a point that belongs to the set and a point that does not."}</metadata>
+<metadata id="m3-figure">{"name": "n2-open-closed", "source": "figs/N2/n2-open-closed.py", "function": "open_closed", "labels": ["fig:top-open-closed"], "sha256": "731da18cab42b4c3e9bf4d2f21e441ba5440ddf43e3b919d51b8b17f256103ac", "alt": "Three panels, each with a shaded unit disc. In the first the edge of the disc is dashed, and a small disc drawn around a point p inside lies inside the large disc. In the second the edge is a solid circle. In the third the upper half of the edge is solid and the lower half is dashed; a solid dot on the upper half and a hollow dot on the lower half mark a point that belongs to the set and a point that does not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,7 +94,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 93.97 -35.63 C 93.97 -28.93 88.54 -23.5 81.84 -23.5 C 75.14 -23.5 69.71 -28.93 69.71 -35.63 C 69.71 -42.33 75.14 -47.76 81.84 -47.76 C 88.54 -47.76 93.97 -42.33 93.97 -35.63 Z M 93.97 -35.63 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.671)"/>
 <path fill="#1f2328" d="M 81.58 38.21 C 81.58 37.28 80.82 36.53 79.89 36.53 C 78.96 36.53 78.2 37.28 78.2 38.21 C 78.2 39.15 78.96 39.91 79.89 39.91 C 80.82 39.91 81.58 39.15 81.58 38.21 Z M 81.58 38.21 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="70.686" y="46.195"/>
+<use xlink:href="#glyph-0-0" x="64.908" y="51.54"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="30.676" y="124.291"/>

@@ -34,7 +34,8 @@ NR, NT = 6, 24
 
 @figure("n2-harmonic", size=(3.2, 2.7), view=(-60, 20), alt=ALT)
 def harmonic(c):
-    c.axes3((2.0, 2.0, 5.0))
+    c.axes3((2.0, 2.0, 5.0), labels=("x", "", "z"))
+    c.label((0, 2.0, 0), "y", pos=-110, color="muted", gap=8)
     rs = np.linspace(0, R, NR + 1)
     ts = np.linspace(0, 2 * math.pi, NT + 1)
     for i in range(NR):

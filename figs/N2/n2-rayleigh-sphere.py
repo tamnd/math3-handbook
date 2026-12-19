@@ -59,7 +59,7 @@ def rayleigh(a, b):
                         (V2, r"\mathbf{v}_2", "below right"), (-V2, r"-\mathbf{v}_2", "above left")]:
         a.point(v, color="accent" if lab.endswith("1}") else "ink")
         a.label(v, lab, pos=pos, size="small")
-    a.label(math.sqrt(6) * V2, "Q = 6", pos="right", color="accent", size="small")
+    a.label(math.sqrt(6) * V2, "Q = 6", pos="below right", color="accent", size="small")
     b.axes(0, 2 * math.pi, 0, 6.5, xlabel="t", ylabel="", xticks=[0, math.pi, 2 * math.pi],
            xticklabels=["0", r"\pi", r"2\pi"], yticks=[1, 6])
     b.function(lambda t: Q((math.cos(t), math.sin(t))), 0, 2 * math.pi, n=240, color="accent", width=1.2)

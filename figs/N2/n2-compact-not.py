@@ -46,7 +46,7 @@ def compact_not(a, b):
     b.view(-1.3, 1.3, -1.25, 1.25)
     b.region(CIRCLE)
     b.circle((0, 0), 1, color="accent", width=1.2, dash="dashed")
-    for x, pos in zip(XS, ["above", "above", "below"]):
+    for x, pos in zip(XS, ["above", "above", "below left"]):
         b.point((x, 0))
         b.label((x, 0), f"{x:g}", pos=pos, size="small")
     b.point((1, 0), color="accent", hollow=True)

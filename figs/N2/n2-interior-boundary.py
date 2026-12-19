@@ -42,6 +42,6 @@ def interior_boundary(c):
     c.region(EDGE)
     c.path(EDGE, color="accent", width=1.2, closed=True)
     c.label((0.5, -0.4), "A", pos="center", color="accent")
-    for p, r, name, pos in ((A, RA, "a", "below"), (B, RB, "b", "above left"), (C, RC, "c", "right")):
+    for p, r, name, pos in ((A, RA, "a", "below"), (B, RB, "b", "below"), (C, RC, "c", "right")):
         c.circle(p, r, color="ink", width=0.6, dash="dashed")
         c.point(p, rf"\mathbf{{{name}}}", pos=pos)

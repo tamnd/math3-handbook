@@ -54,6 +54,6 @@ def steepest(c):
         if k != 7:
             c.arrow(A, tip, color="muted", width=0.6)
     c.arrow(A, A + G, color="accent", width=1.3)
-    c.label(A + G, r"\mathbf{a} + \nabla f(\mathbf{a})", pos="above", size="small", color="accent")
+    c.label(A + G, r"\mathbf{a} + \nabla f(\mathbf{a})", pos="right", size="small", color="accent")
     c.point(A, r"\mathbf{a}", pos="below left")
     c.label((-math.sqrt(LEVEL), 0), r"f = 1.5", pos="left", size="small")
