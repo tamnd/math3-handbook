@@ -24,9 +24,9 @@ So the map $b \mapsto G(b)$ from $\mathcal{D}(Y, Y')$ to $\mathcal{C}(G(Y), G(Y'
 2. Let $a \colon X \to X'$ in $\mathcal{C}$. The unit is $\eta_{X'} = \varphi(1_{F(X')})$. Put $k = 1$, $f = \eta_{X'}$ and $u = a$ in @eq:adj-natural-inverse: $\varphi^{-1}(\eta_{X'} \circ a) = F(a)$. So $a \mapsto F(a)$ is the map $a \mapsto \eta_{X'} \circ a$, followed by the bijection $\varphi^{-1}$. As in part 1, these maps are bijections for all $X$ and $X'$ exactly when each $\eta_{X'}$ is an isomorphism.
 :::
 
-For a reflective subcategory, @thm:adj-reflective says that the counit $R(A) \to A$ is an isomorphism for each object $A$ of $\mathcal{A}$. By the second triangle identity, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, so $\eta_A$ is an isomorphism too. An object already in $\mathcal{A}$ is its own reflection.
+For a reflective subcategory, @thm:adj-reflective says that the counit $\varepsilon_A \colon R(I(A)) \to A$ is an isomorphism for each object $A$ of $\mathcal{A}$. By the second triangle identity, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, so $\eta_A$ is an isomorphism too. An object already in $\mathcal{A}$ is its own reflection.
 
-## Three reflections in algebra and topology
+## Four reflections in algebra and topology
 
 The abelian groups form a reflective subcategory of $\mathsf{Grp}$, with the reflection $G \mapsto G^{\mathrm{ab}}$ and the unit $\pi_G$. In @prop:adj-abelianization the counit is an isomorphism, as @thm:adj-reflective predicts.
 
