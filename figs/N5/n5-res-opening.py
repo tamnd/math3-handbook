@@ -32,10 +32,19 @@ ALT = ("A half disc of radius 2 above the real axis, shaded, with its boundary r
        "the two upper ones lie in the half disc.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-res-opening", size=(FULL * 0.6, 1.9), aspect="equal", alt=ALT)
 def opening(c):
     c.view(-2.6, 2.7, -1.15, 2.35)
-    c.axes(-2.4, 2.4, -1.0, 2.2, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1, 1, 2],
+    halo_axes(c, -2.4, 2.4, -1.0, 2.2, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1, 1, 2],
            yticks=[1, 2], zero="0")
     arc = [(R * math.cos(math.pi * k / 120), R * math.sin(math.pi * k / 120)) for k in range(121)]
     c.region(arc + [(-R, 0)], color="accent", k=0.85)

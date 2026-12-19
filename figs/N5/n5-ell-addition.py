@@ -53,5 +53,6 @@ def addition(c):
     c.helper(R, S)
     c.point(P, "P", pos="above left")
     c.point(Q, "Q", pos="above left")
-    c.point(R, "R", pos="below right")
-    c.point(S, "P + Q", pos="above left")
+    c.point(R, "R", pos="below left")
+    c.point(S)
+    c.label(S, "P + Q", pos="right", gap=5.5)  # clear of the y axis

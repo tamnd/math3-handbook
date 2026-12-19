@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.95pt" height="140.53pt" viewBox="0 0 134.95 140.53">
 <!-- figure n5-cint-star from figs/N5/n5-cint-star.py, function star; fig:cint-star -->
-<metadata id="m3-figure">{"name": "n5-cint-star", "source": "figs/N5/n5-cint-star.py", "function": "star", "labels": ["fig:cint-star"], "sha256": "b2fbc54f0bc76e9ccc7ae07dac9c45dcd090380675077059d0752326c7c40b14", "alt": "A star-shaped region with five rounded arms around a centre c. Ten thin segments run from c to points of the boundary, one along each arm and one into each notch between the arms. A dashed segment joins the tips of two neighbouring arms and passes outside the region, so the region is not convex."}</metadata>
+<metadata id="m3-figure">{"name": "n5-cint-star", "source": "figs/N5/n5-cint-star.py", "function": "star", "labels": ["fig:cint-star"], "sha256": "39f892ef719555b29f35e7a22f61ad2a5231c0819e410287451de8965af78899", "alt": "A star-shaped region with five rounded arms around a centre c. Ten thin segments run from c to points of the boundary, one along each arm and one into each notch between the arms. A dashed segment joins the tips of two neighbouring arms and passes outside the region, so the region is not convex."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,10 +53,11 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 99.16 -67.66 L 122.94 -39.01 " transform="matrix(0.997, 0, 0, -0.997, -37.138, 2.577)"/>
 <path fill="#1f2328" d="M 63.38 70.02 C 63.38 69.08 62.62 68.33 61.69 68.33 C 60.76 68.33 60 69.08 60 70.02 C 60 70.95 60.76 71.7 61.69 71.7 C 62.62 71.7 63.38 70.95 63.38 70.02 Z M 63.38 70.02 "/>
 <path fill="#1f2328" d="M 87.08 41.45 C 87.08 40.52 86.32 39.77 85.39 39.77 C 84.46 39.77 83.7 40.52 83.7 41.45 C 83.7 42.38 84.46 43.14 85.39 43.14 C 86.32 43.14 87.08 42.38 87.08 41.45 Z M 87.08 41.45 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 68.82 71.77 L 64.43 71.77 C 63.89 71.77 63.44 72.21 63.44 72.76 L 63.44 77.77 C 63.44 78.32 63.89 78.76 64.43 78.76 L 68.82 78.76 C 69.37 78.76 69.82 78.32 69.82 77.77 L 69.82 72.76 C 69.82 72.21 69.37 71.77 68.82 71.77 Z M 68.82 71.77 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="65.693" y="77.943"/>
+<use xlink:href="#glyph-0-0" x="64.93" y="77.18"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="90.357" y="43.382"/>
+<use xlink:href="#glyph-0-1" x="83.368" y="36.379"/>
 </g>
 </svg>

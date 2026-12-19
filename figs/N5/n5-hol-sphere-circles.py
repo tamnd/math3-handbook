@@ -73,5 +73,5 @@ def circles(c):
     draw(c, LI, "accent")
     draw(c, CI, "ink")
     c.point((0, 0, 1), label="N", pos="above")
-    c.label((0.5, s, 0), "x = 1/2", pos="right", size="scriptsize", color="accent")
+    c.label((0.5, s, 0), "x = 1/2", pos="right", size="scriptsize", color="accent", halo=True)  # on the plane edge
     assert e[2] > 0

@@ -24,15 +24,24 @@ ALT = ("Three circles. The unit circle about 0; a small circle of radius one hal
        "out to -2 on the left.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-recentering", size=(WIDE, 2.2), aspect="equal", alt=ALT)
 def recentering(a):
     a.view(-2.3, 1.5, -1.75, 1.75)
-    a.axes(-2.2, 1.4, -1.7, 1.7, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1, 1],
+    halo_axes(a, -2.2, 1.4, -1.7, 1.7, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, -1, 1],
            yticks=[-1, 1])
     a.circle((0, 0), R_OLD, color="series1", width=0.8)
     a.circle((B, 0), R_PROMISED, color="series2", width=0.8, dash="dashed")
     a.circle((B, 0), R_TRUE, color="series3", width=0.8)
     a.point((B, 0), label="b", pos="below")
     a.point((1, 0), hollow=True)
-    a.label((0.0, 1.0), "|z| = 1", pos="above right", size="scriptsize", color="series1")
+    a.label((-math.sqrt(0.5), -math.sqrt(0.5)), "|z| = 1", pos="below left", size="scriptsize", color="series1")
     a.label((B - 0.5, 1.3), r"|z - b| = 3/2", pos="above left", size="scriptsize", color="series3")

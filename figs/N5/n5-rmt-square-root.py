@@ -39,17 +39,26 @@ ALT = ("Two panels. On the left, a shaded ring around the origin with a gap on t
        "its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-rmt-square-root", size=(FULL, 2.3), panels=2, share=False, alt=ALT)
 def square_root(a, b):
     a.view(-2.3, 2.3, -2.2, 2.2)
-    a.axes(-2.2, 2.2, -2.1, 2.1, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.2)
+    halo_axes(a, -2.2, 2.2, -2.1, 2.1, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.2)
     a.region(sector(R0, R1, A), color="accent", edge="ink")
     a.point((1, 0), color="ink", r=1.5)
     a.label((1, 0), "b = 1", pos="below right", size="scriptsize")
     a.point((0, 0), color="ink", r=1.2)
     a.caption = "A region $U$ that misses $0$"
     b.view(-1.65, 1.65, -1.6, 1.6)
-    b.axes(-1.6, 1.6, -1.5, 1.5, xlabel="u", ylabel="v", xticks=[], yticks=[], over=0.2)
+    halo_axes(b, -1.6, 1.6, -1.5, 1.5, xlabel="u", ylabel="v", xticks=[], yticks=[], over=0.2)
     b.region(V, color="accent", edge="ink")
     b.region(MV, color="muted", k=0.85, edge="muted")
     b.circle((-1, 0), RHO, color="ink", dash="dashed", width=0.7)

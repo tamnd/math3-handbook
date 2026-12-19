@@ -31,10 +31,19 @@ ALT = ("A graph over x from -3 to 3. The thick sine curve sin pi x has zeros at 
        "N = 1 at once after x = 1, the one for N = 10 hardly in this range.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-ent-opening", size=(FULL * 0.62, 1.75), aspect="auto", alt=ALT)
 def opening(a):
     a.view(-3.3, 3.5, -2.4, 2.5)
-    a.axes(-3.1, 3.1, -2.2, 2.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1],
+    halo_axes(a, -3.1, 3.1, -2.2, 2.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1],
            over=0.2)
     for n, col in zip(NS, ("series1", "series2", "series3")):
         a.function(lambda x, n=n: p(n, x), -3.1, 3.1, n=900, ymax=3.0, color=col, width=0.7)

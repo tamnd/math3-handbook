@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.79pt" height="132.16pt" viewBox="0 0 149.79 132.16">
 <!-- figure n5-cint-goursat from figs/N5/n5-cint-goursat.py, function goursat; fig:cint-goursat -->
-<metadata id="m3-figure">{"name": "n5-cint-goursat", "source": "figs/N5/n5-cint-goursat.py", "function": "goursat", "labels": ["fig:cint-goursat"], "sha256": "834291a4a2872e4d170720fdfd7be8da110c66b17d7175de418f5cd85fb8973b", "alt": "A triangle with the vertices 0, 4 and 1 + 3i, cut into four by the segments between the midpoints of its sides. One of the four parts, T_1, is shaded and cut again, and so on four times. The kept triangles T_1 to T_4 are shaded darker and darker and shrink towards a point near the right side of T."}</metadata>
+<metadata id="m3-figure">{"name": "n5-cint-goursat", "source": "figs/N5/n5-cint-goursat.py", "function": "goursat", "labels": ["fig:cint-goursat"], "sha256": "11e78772a40ba6d16ab9d68b27c8142b14b9f24ab91e36b370566a19128e5862", "alt": "A triangle with the vertices 0, 4 and 1 + 3i, cut into four by the segments between the midpoints of its sides. One of the four parts, T_1, is shaded and cut again, and so on four times. The kept triangles T_1 to T_4 are shaded darker and darker and shrink towards a point near the right side of T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,13 +97,13 @@
 <use xlink:href="#glyph-0-5" x="48.34" y="8.966"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="34.284" y="85.889"/>
+<use xlink:href="#glyph-0-6" x="49.213" y="51.44"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="100.057" y="101.945"/>
+<use xlink:href="#glyph-1-0" x="94.311" y="84.735"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="103.644" y="103.609"/>
+<use xlink:href="#glyph-2-0" x="97.898" y="86.398"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="100.057" y="101.945"/>

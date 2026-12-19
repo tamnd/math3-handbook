@@ -96,10 +96,19 @@ ALT = ("A rectangle of the complex plane from -4.5 to 3.5 across and -2 to 2 up,
        "curve for the level 1 passes through 1 and 2.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-gz-gamma-modulus", size=(FULL * 0.7, 1.65), aspect="equal", alt=ALT)
 def modulus(c):
     c.view(X0 - 0.3, X1 + 0.5, Y0 - 0.3, Y1 + 0.3)
-    c.axes(X0, X1, Y0, Y1, xlabel="", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3], yticks=[-1, 1], zero="")
+    halo_axes(c, X0, X1, Y0, Y1, xlabel="", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3], yticks=[-1, 1], zero="")
     for lev, lines in LEVELS.items():
         for line in lines:
             if len(line) > 2:

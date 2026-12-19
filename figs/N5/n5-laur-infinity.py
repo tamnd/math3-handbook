@@ -41,6 +41,6 @@ def infinity(a, b):
     b.segment((-0.6, 0), (0.6, 0), color="muted", width=0.4)
     b.segment((0, -0.6), (0, 0.6), color="muted", width=0.4)
     b.point((0, 0), hollow=True)
-    for w, lab, pos in zip(WS, ("0.4", "-i/3", "-0.2 + 0.1i"), ("above", "right", "above left")):
+    for w, lab, pos in zip(WS, ("0.4", "-i/3", "-0.2 + 0.1i"), ("above", "right", "above")):
         b.point((w.real, w.imag), label=lab, pos=pos, size="scriptsize")
     b.caption = "$0 < |w| < 0.5$"

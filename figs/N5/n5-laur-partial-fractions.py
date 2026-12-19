@@ -30,10 +30,19 @@ ALT = ("A graph from x = -3 to 3 with vertical asymptotes at -1 and 1. The solid
        "hyperbola follows it near -1 and a dotted curve follows it near 1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-laur-partial-fractions", size=(HALF, 2.1), aspect="auto", alt=ALT)
 def partial_fractions(a):
     a.view(-3.3, 3.5, -3.5, 3.6)
-    a.axes(-3, 3, -3.2, 3.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-2, 2], over=0.25)
+    halo_axes(a, -3, 3, -3.2, 3.2, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-2, 2], over=0.25)
     a.function(f, -3, 3, n=1200, ymax=YMAX, color="ink", width=1.0)
     a.function(p_minus, -3, 3, n=1200, ymax=YMAX, color="series1", width=0.8, dash="dashed")
     a.function(p_plus, -3, 3, n=1200, ymax=YMAX, color="series2", width=0.8, dash="dotted")

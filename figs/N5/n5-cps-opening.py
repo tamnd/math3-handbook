@@ -31,10 +31,19 @@ ALT = ("Five closed curves around the point 1. The image of the unit circle unde
        "a circle of radius 1 about 1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-opening", size=(WIDE, 2.2), aspect="equal", alt=ALT)
 def opening(a):
     a.view(-0.6, 3.1, -1.75, 1.75)
-    a.axes(-0.4, 3.0, -1.6, 1.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
+    halo_axes(a, -0.4, 3.0, -1.6, 1.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
            yticks=[-1, 1])
     for n, col in zip(NS, COLS):
         a.curve([(s(n, cmath.exp(1j * t)).real, s(n, cmath.exp(1j * t)).imag) for t in TS], color=col, width=0.7)

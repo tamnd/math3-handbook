@@ -36,12 +36,21 @@ ALT = ("Two panels. On the left, a curve that starts in the lower left, passes t
        "left, so that it passes the origin clockwise.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-argp-nyquist", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def nyquist(a, b):
     for c, coef, name in ((a, P, "p"), (b, Q, "q")):
         ws = [np.polyval(coef, 1j * y) for y in YS]
         c.view(-4.6, 3.4, -3.0, 3.0)
-        c.axes(-4.3, 3.0, -2.8, 2.8, xlabel="u", ylabel="v", xticks=[-4, -2, 2], yticks=[-2, 2], over=0.1)
+        halo_axes(c, -4.3, 3.0, -2.8, 2.8, xlabel="u", ylabel="v", xticks=[-4, -2, 2], yticks=[-2, 2], over=0.1)
         c.curve([(w.real, w.imag) for w in ws if abs(w.imag) < 2.9 and w.real > -4.5], color="accent", width=0.9)
         k = 300
         c.arrow((ws[k].real, ws[k].imag), (ws[k + 6].real, ws[k + 6].imag), color="accent")

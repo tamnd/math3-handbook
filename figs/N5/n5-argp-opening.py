@@ -29,10 +29,19 @@ ALT = ("Two panels. On the left, a circle of radius 1.5 with three dots inside i
        "origin, with three lobes, never coming close to the origin.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-argp-opening", size=(FULL, 2.4), panels=2, share=False, ratios=(1, 1.4), alt=ALT)
 def opening(a, b):
     a.view(-1.85, 1.95, -1.8, 1.85)
-    a.axes(-1.7, 1.7, -1.7, 1.7, xlabel="x", ylabel="y", xticks=[], yticks=[])
+    halo_axes(a, -1.7, 1.7, -1.7, 1.7, xlabel="x", ylabel="y", xticks=[], yticks=[])
     a.circle((0, 0), R, color="accent", width=1.0)
     for z in ZEROS:
         a.point((z.real, z.imag), color="ink", r=1.8)
@@ -40,7 +49,7 @@ def opening(a, b):
     a.arrow((R, -0.05), (R, 0.25), color="accent")
     a.caption = "The zeros of $p$ inside the circle"
     b.view(-6.2, 6.2, -5.6, 5.6)
-    b.axes(-5.8, 5.8, -5.3, 5.3, xlabel="u", ylabel="v", xticks=[-4, 4], yticks=[-4, 4], over=0.3)
+    halo_axes(b, -5.8, 5.8, -5.3, 5.3, xlabel="u", ylabel="v", xticks=[-4, 4], yticks=[-4, 4], over=0.3)
     b.curve([(w.real, w.imag) for w in IMG], color="accent", width=0.9)
     b.point((0, 0), color="ink", r=1.5)
     b.caption = "The image $p(|z| = 3/2)$ winds $3$ times about $0$"

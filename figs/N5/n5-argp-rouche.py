@@ -43,11 +43,18 @@ ALT = ("One panel. Two closed curves that wind three times around the origin: th
 @figure("n5-argp-rouche", size=(FULL * 0.5, 2.6), alt=ALT)
 def rouche(c):
     c.view(-1.75, 1.85, -1.75, 1.75)
+    n0 = len(c.items)
     c.axes(-1.6, 1.6, -1.6, 1.6, xlabel="u", ylabel="v", xticks=[-1, 1], yticks=[-1, 1], over=0.15)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the curves cross the tick labels
     for k in range(0, N, 30):
         c.segment((F[k].real, F[k].imag), (G[k].real, G[k].imag), color="muted", width=0.4)
     c.curve([(w.real, w.imag) for w in F], color="series1", width=0.9)
     c.curve([(w.real, w.imag) for w in G], color="series2", width=0.9)
     c.point((0, 0), color="ink", r=1.6)
-    c.label((F[N // 8].real, F[N // 8].imag), "f(\\gamma)", pos="left", size="scriptsize", color="series1")
-    c.label((G[N // 8].real, G[N // 8].imag), "g(\\gamma)", pos="above right", size="scriptsize", color="series2")
+    # Each label sits outside the outermost point of its curve in one direction, where nothing else is drawn.
+    for ws, name, deg, color in ((F, "f", 135, "series1"), (G, "g", 30, "series2")):
+        u = cmath.exp(1j * math.radians(deg))
+        w = max(ws, key=lambda w: (w * u.conjugate()).real)
+        c.label((w.real, w.imag), name + "(\\gamma)", pos=deg, size="scriptsize", color=color)

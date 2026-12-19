@@ -30,10 +30,19 @@ ALT = ("Left: a grid of eight horizontal lines at multiples of pi/4 and five ver
        "radii from 0.37 to 2.72.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the grid lines cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-cps-exp-grid", size=(FULL, 2.2), panels=2, share=False, aspect="equal", alt=ALT)
 def grid(a, b):
     a.view(-1.6, 1.6, -2.75, 3.55)
-    a.axes(-1.4, 1.4, -2.6, 3.45, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-math.pi / 2, math.pi / 2, math.pi],
+    halo_axes(a, -1.4, 1.4, -2.6, 3.45, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-math.pi / 2, math.pi / 2, math.pi],
            yticklabels=[r"-\pi/2", r"\pi/2", r"\pi"])
     for k in KS:
         a.segment((-1, k * math.pi / 4), (1, k * math.pi / 4), color=COL_H, width=0.6)
@@ -41,7 +50,7 @@ def grid(a, b):
         a.segment((x, -3 * math.pi / 4), (x, math.pi), color=COL_V, width=0.6)
     a.caption = r"the grid in the $z$-plane"
     b.view(-3.0, 3.0, -3.0, 3.0)
-    b.axes(-2.9, 2.9, -2.9, 2.9, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
+    halo_axes(b, -2.9, 2.9, -2.9, 2.9, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-2, 2],
            yticks=[-2, 2])
     for k in KS:
         t = k * math.pi / 4

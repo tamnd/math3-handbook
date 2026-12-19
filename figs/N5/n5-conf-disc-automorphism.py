@@ -57,9 +57,13 @@ def automorphism(a, b):
             c.curve([(f(z).real, f(z).imag) for z in pts], color="accent", width=0.7)
         for pts in RADII:
             c.curve([(f(z).real, f(z).imag) for z in pts], color="muted", width=0.7)
+    na, nb = len(a.items), len(b.items)
     a.point((0, 0), label="0", pos="below left")
     a.point((A, 0), label="a", pos="below right")
     a.caption = "circles and radii in $\\mathbb{D}$"
     b.point((-0.5, 0), label="-0.5", pos="below left")
     b.point((0, 0), label="0", pos="below right")
+    for it in a.items[na:] + b.items[nb:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the point labels sit on the mesh of curves
     b.caption = "their images under $\\varphi_a$"

@@ -50,4 +50,4 @@ def homotopy(c):
     c.curve(pts(g1), color="ink", width=1.2)
     c.point((0, 0), "0", pos="below")
     c.label((1.4, 0), r"\gamma_0", pos="right")
-    c.label((0.6 * math.cos(2.4), 0.6 * math.sin(2.4)), r"\gamma_1", pos="above left", size="footnotesize")
+    c.label((0.6 * math.cos(2.4), 0.6 * math.sin(2.4)), r"\gamma_1", pos="below right", size="footnotesize")

@@ -67,4 +67,5 @@ def fd(c):
     c.label((-1, 1.7), "T^{-1}(F)", pos="center")
     c.label((0, 0.62), "S(F)", pos="center", size="footnotesize")
     c.point((0, 1), "i", pos="above")
-    c.point((RHO.real, RHO.imag), r"\rho", pos="left")
+    c.point((RHO.real, RHO.imag))
+    c.label((RHO.real, RHO.imag), r"\rho", pos="left", halo=True)  # between two arcs

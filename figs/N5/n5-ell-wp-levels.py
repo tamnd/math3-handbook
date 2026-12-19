@@ -102,9 +102,13 @@ def wp_levels(c):
     for lev, segs in CURVES.items():
         for p, q in segs:
             c.segment(p, q, color="accent", width=0.5)
+    n0 = len(c.items)
     c.point((0, 0), "0", pos="below")
     c.point(pt(Z0), "z_0", pos="right")
     c.point(pt(Z1), "-z_0", pos="left")
     for h, lab, ps in ((W1 / 2, r"\omega_1/2", "right"), (W2 / 2, r"\omega_2/2", "above"),
                        ((W1 + W2) / 2, r"\tfrac{\omega_1 + \omega_2}{2}", "above right")):
         c.point(pt(h), lab, pos=ps, hollow=True)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the level curves run through the point labels

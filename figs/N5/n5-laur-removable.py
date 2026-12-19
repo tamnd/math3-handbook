@@ -24,10 +24,19 @@ ALT = ("The graph of sine x over x from -12 to 12. It peaks at height 1 at x = 0
        "and oscillates with decreasing height on both sides, crossing 0 at multiples of pi.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-laur-removable", size=(WIDE, 1.7), aspect="auto", alt=ALT)
 def removable(a):
     a.view(-13, 13.5, -0.45, 1.25)
-    a.axes(-12.5, 12.5, -0.35, 1.1, xlabel="x", ylabel="", xticks=[-3 * math.pi, -2 * math.pi, -math.pi, math.pi,
+    halo_axes(a, -12.5, 12.5, -0.35, 1.1, xlabel="x", ylabel="", xticks=[-3 * math.pi, -2 * math.pi, -math.pi, math.pi,
            2 * math.pi, 3 * math.pi], xticklabels=[r"-3\pi", r"-2\pi", r"-\pi", r"\pi", r"2\pi", r"3\pi"],
            yticks=[1], over=0.5)
     a.curve(LEFT, color="accent", width=0.9)

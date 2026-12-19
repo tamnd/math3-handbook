@@ -47,7 +47,8 @@ def star(c):
         q = pt(math.pi * k / 5, 0.97)
         c.segment((0, 0), q, color="muted", width=0.4)
     c.segment(P, Q, color="ink", width=0.5, dash="dashed")
-    c.point((0, 0), "c", pos="below right")
+    c.point((0, 0))
+    c.label((0, 0), "c", pos="below right", halo=True)  # between the rays
     z = pt(math.pi / 5 + 0.25, 0.8)
     c.segment((0, 0), z, color="ink", width=0.8)
-    c.point(z, "z", pos="right")
+    c.point(z, "z", pos="above")

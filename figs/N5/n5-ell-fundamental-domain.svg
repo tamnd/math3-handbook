@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.37pt" height="162.07pt" viewBox="0 0 257.37 162.07">
 <!-- figure n5-ell-fundamental-domain from figs/N5/n5-ell-fundamental-domain.py, function fd; fig:ell-fundamental-domain -->
-<metadata id="m3-figure">{"name": "n5-ell-fundamental-domain", "source": "figs/N5/n5-ell-fundamental-domain.py", "function": "fd", "labels": ["fig:ell-fundamental-domain"], "sha256": "02ea9f929d10bfab4d77ffa1ad2e9a5d2986970113e9275a3cf00d3de8122926", "alt": "The upper half plane with the real axis marked from -2 to 2. A vertical strip of width 1 over the arc of the unit circle between rho and its mirror image is shaded and labelled F; the strips to its right and left are shaded in another colour and labelled T(F) and T^{-1}(F). Below F, a curved triangle with corners 0, rho and the mirror image of rho is shaded in a third colour and labelled S(F). The points i and rho are marked."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ell-fundamental-domain", "source": "figs/N5/n5-ell-fundamental-domain.py", "function": "fd", "labels": ["fig:ell-fundamental-domain"], "sha256": "92792fea31d77a769c0d26d6233da3d8c5a91a9bd85f135942bedc48e9bd7f4d", "alt": "The upper half plane with the real axis marked from -2 to 2. A vertical strip of width 1 over the arc of the unit circle between rho and its mirror image is shaded and labelled F; the strips to its right and left are shaded in another colour and labelled T(F) and T^{-1}(F). Below F, a curved triangle with corners 0, rho and the mirror image of rho is shaded in a third colour and labelled S(F). The points i and rho are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -135,7 +135,8 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="124.551" y="78.306"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 94.34 86.31 L 88.48 86.31 C 87.93 86.31 87.49 86.76 87.49 87.3 L 87.49 94.33 C 87.49 94.88 87.93 95.32 88.48 95.32 L 94.34 95.32 C 94.88 95.32 95.33 94.88 95.33 94.33 L 95.33 87.3 C 95.33 86.76 94.88 86.31 94.34 86.31 Z M 94.34 86.31 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="87.903" y="91.74"/>
+<use xlink:href="#glyph-1-5" x="88.974" y="91.74"/>
 </g>
 </svg>

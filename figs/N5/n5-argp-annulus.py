@@ -25,11 +25,20 @@ ALT = ("One panel. Two circles about the origin, of radii 1 and 2, with the ring
        "inside the small circle, on the negative real axis, and four dots lie in the ring, two on each side.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-argp-annulus", size=(FULL * 0.45, 2.4), alt=ALT)
 def annulus(c):
     c.view(-2.35, 2.6, -2.3, 2.35)
     c.region(ANN, color="accent")
-    c.axes(-2.2, 2.2, -2.2, 2.2, xlabel="x", ylabel="y", xticks=[1, 2], yticks=[], over=0.25)
+    halo_axes(c, -2.2, 2.2, -2.2, 2.2, xlabel="x", ylabel="y", xticks=[1, 2], yticks=[], over=0.25)
     c.circle((0, 0), 1, color="accent", width=0.8)
     c.circle((0, 0), 2, color="accent", width=0.8)
     for z in ZEROS:

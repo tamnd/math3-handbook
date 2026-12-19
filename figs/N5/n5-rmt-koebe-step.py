@@ -74,7 +74,7 @@ def koebe_step(a, b, c):
     for cc in CIRC:
         b.curve(pts([step1(z) for z in cc]), color="accent", width=0.7)
     b.point((W.real, W.imag), color="ink", r=1.4)
-    b.label((W.real, W.imag), "w", pos="right", size="scriptsize")
+    b.label((W.real, W.imag), "w", pos="right", size="scriptsize", halo=True)  # on the small curve
     b.caption = "After $\\varphi_c$ and the root"
     c.region(REGION, color="accent", edge="ink")
     for cc in CIRC:

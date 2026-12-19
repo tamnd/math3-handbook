@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.87pt" height="115.27pt" viewBox="0 0 215.87 115.27">
 <!-- figure n5-gz-gamma-modulus from figs/N5/n5-gz-gamma-modulus.py, function modulus; fig:gz-gamma-modulus -->
-<metadata id="m3-figure">{"name": "n5-gz-gamma-modulus", "source": "figs/N5/n5-gz-gamma-modulus.py", "function": "modulus", "labels": ["fig:gz-gamma-modulus"], "sha256": "376266474fb2c727a44dfc5becfe394b6719b818a573fe9bb47c29a86b8eef95", "alt": "A rectangle of the complex plane from -4.5 to 3.5 across and -2 to 2 up, with dots at 0, -1, -2, -3 and -4. Around each dot there are small closed curves. On the right, curves bend around the positive axis; the curve for the level 1 passes through 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "n5-gz-gamma-modulus", "source": "figs/N5/n5-gz-gamma-modulus.py", "function": "modulus", "labels": ["fig:gz-gamma-modulus"], "sha256": "66a8edea0af3425831e08dc31a85d52d78ea0baf48199a137b86aaa59a8c661f", "alt": "A rectangle of the complex plane from -4.5 to 3.5 across and -2 to 2 up, with dots at 0, -1, -2, -3 and -4. Around each dot there are small closed curves. On the right, curves bend around the positive axis; the curve for the level 1 passes through 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,35 +76,44 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 49.03 -55.08 C 49.03 -54.14 48.27 -53.39 47.34 -53.39 C 46.4 -53.39 45.64 -54.14 45.64 -55.08 C 45.64 -56.01 46.4 -56.77 47.34 -56.77 C 48.27 -56.77 49.03 -56.01 49.03 -55.08 Z M 49.03 -55.08 " transform="matrix(0.994, 0, 0, -0.994, -24.841, 2.54)"/>
 <path fill="#1f2328" d="M 142.87 57.27 C 142.87 56.34 142.11 55.59 141.18 55.59 C 140.25 55.59 139.5 56.34 139.5 57.27 C 139.5 58.2 140.25 58.95 141.18 58.95 C 142.11 58.95 142.87 58.2 142.87 57.27 Z M 142.87 57.27 "/>
 <path fill="#1f2328" d="M 166.67 57.27 C 166.67 56.34 165.91 55.59 164.98 55.59 C 164.05 55.59 163.3 56.34 163.3 57.27 C 163.3 58.2 164.05 58.95 164.98 58.95 C 165.91 58.95 166.67 58.2 166.67 57.27 Z M 166.67 57.27 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 27.1 60.03 L 17.3 60.03 C 16.75 60.03 16.31 60.48 16.31 61.02 L 16.31 66.86 C 16.31 67.41 16.75 67.85 17.3 67.85 L 27.1 67.85 C 27.65 67.85 28.09 67.41 28.09 66.86 L 28.09 61.02 C 28.09 60.48 27.65 60.03 27.1 60.03 Z M 27.1 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="17.793" y="66.349"/>
 <use xlink:href="#glyph-0-1" x="22.925" y="66.349"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 50.91 60.03 L 41.1 60.03 C 40.55 60.03 40.11 60.48 40.11 61.02 L 40.11 66.92 C 40.11 67.47 40.55 67.91 41.1 67.91 L 50.91 67.91 C 51.45 67.91 51.89 67.47 51.89 66.92 L 51.89 61.02 C 51.89 60.48 51.45 60.03 50.91 60.03 Z M 50.91 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="41.595" y="66.349"/>
 <use xlink:href="#glyph-0-2" x="46.727" y="66.349"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 74.71 60.03 L 64.9 60.03 C 64.36 60.03 63.91 60.48 63.91 61.02 L 63.91 66.86 C 63.91 67.41 64.36 67.85 64.9 67.85 L 74.71 67.85 C 75.25 67.85 75.7 67.41 75.7 66.86 L 75.7 61.02 C 75.7 60.48 75.25 60.03 74.71 60.03 Z M 74.71 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="65.397" y="66.349"/>
 <use xlink:href="#glyph-0-3" x="70.529" y="66.349"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.51 60.03 L 88.7 60.03 C 88.16 60.03 87.71 60.48 87.71 61.02 L 87.71 66.84 C 87.71 67.39 88.16 67.83 88.7 67.83 L 98.51 67.83 C 99.05 67.83 99.5 67.39 99.5 66.84 L 99.5 61.02 C 99.5 60.48 99.05 60.03 98.51 60.03 Z M 98.51 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="89.2" y="66.333"/>
 <use xlink:href="#glyph-0-4" x="94.332" y="66.333"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 143.52 60.03 L 138.85 60.03 C 138.3 60.03 137.86 60.48 137.86 61.02 L 137.86 66.84 C 137.86 67.39 138.3 67.83 138.85 67.83 L 143.52 67.83 C 144.07 67.83 144.51 67.39 144.51 66.84 L 144.51 61.02 C 144.51 60.48 144.07 60.03 143.52 60.03 Z M 143.52 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="139.342" y="66.333"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 167.32 60.03 L 162.65 60.03 C 162.1 60.03 161.66 60.48 161.66 61.02 L 161.66 66.86 C 161.66 67.41 162.1 67.85 162.65 67.85 L 167.32 67.85 C 167.87 67.85 168.31 67.41 168.31 66.86 L 168.31 61.02 C 168.31 60.48 167.87 60.03 167.32 60.03 Z M 167.32 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="163.144" y="66.349"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 191.12 60.03 L 186.45 60.03 C 185.91 60.03 185.46 60.48 185.46 61.02 L 185.46 66.92 C 185.46 67.47 185.91 67.91 186.45 67.91 L 191.12 67.91 C 191.67 67.91 192.11 67.47 192.11 66.92 L 192.11 61.02 C 192.11 60.48 191.67 60.03 191.12 60.03 Z M 191.12 60.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="186.947" y="66.349"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 113.63 77.17 L 103.82 77.17 C 103.28 77.17 102.84 77.62 102.84 78.16 L 102.84 83.98 C 102.84 84.53 103.28 84.97 103.82 84.97 L 113.63 84.97 C 114.18 84.97 114.62 84.53 114.62 83.98 L 114.62 78.16 C 114.62 77.62 114.18 77.17 113.63 77.17 Z M 113.63 77.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="104.32" y="83.473"/>
 <use xlink:href="#glyph-0-4" x="109.452" y="83.473"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 113.63 29.57 L 108.96 29.57 C 108.41 29.57 107.97 30.01 107.97 30.56 L 107.97 36.38 C 107.97 36.93 108.41 37.37 108.96 37.37 L 113.63 37.37 C 114.18 37.37 114.62 36.93 114.62 36.38 L 114.62 30.56 C 114.62 30.01 114.18 29.57 113.63 29.57 Z M 113.63 29.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="109.452" y="35.869"/>
 </g>

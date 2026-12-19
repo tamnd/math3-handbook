@@ -34,10 +34,19 @@ ALT = ("Two panels. On the left, the unit disc with a point a in the first quadr
        "around the point f of a, with a shaded disc about f of a that fits inside the small curve.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-argp-open", size=(FULL, 2.3), panels=2, share=False, ratios=(1, 1.35), alt=ALT)
 def open_map(a, b):
     a.view(-1.3, 1.4, -1.25, 1.3)
-    a.axes(-1.2, 1.2, -1.15, 1.15, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.1)
+    halo_axes(a, -1.2, 1.2, -1.15, 1.15, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.1)
     a.circle((0, 0), 1, color="ink", width=0.8)
     a.region([(A.real + RHO * math.cos(t), A.imag + RHO * math.sin(t))
               for t in [2 * math.pi * k / 100 for k in range(100)]], color="accent", edge="accent")
@@ -45,7 +54,7 @@ def open_map(a, b):
     a.label((A.real, A.imag), "a", pos="above right", size="scriptsize", gap=1.2)
     a.caption = "The disc $D(a, 0.25)$"
     b.view(-1.35, 2.45, -1.9, 1.95)
-    b.axes(-1.25, 2.25, -1.8, 1.8, xlabel="u", ylabel="v", xticks=[1], yticks=[-1, 1], over=0.1)
+    halo_axes(b, -1.25, 2.25, -1.8, 1.8, xlabel="u", ylabel="v", xticks=[1], yticks=[-1, 1], over=0.1)
     b.curve([(w.real, w.imag) for w in BIG], color="ink", width=0.8)
     b.curve([(w.real, w.imag) for w in SMALL], color="accent", width=0.9)
     b.region([(FA.real + DELTA * math.cos(t), FA.imag + DELTA * math.sin(t))

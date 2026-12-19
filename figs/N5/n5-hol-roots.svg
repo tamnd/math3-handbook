@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.5pt" height="143.11pt" viewBox="0 0 147.5 143.11">
 <!-- figure n5-hol-roots from figs/N5/n5-hol-roots.py, function roots; fig:hol-roots -->
-<metadata id="m3-figure">{"name": "n5-hol-roots", "source": "figs/N5/n5-hol-roots.py", "function": "roots", "labels": ["fig:hol-roots"], "sha256": "168d8882a4b360358abefa5dcdb727e2791a77de175ecdd8d12132ede9b0482f", "alt": "The complex plane with a circle of radius about 1.07 about 0. Five points on the circle form a regular pentagon; the first lies just above the positive real axis. The point 1 + i lies outside the circle, on the line at 45 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "n5-hol-roots", "source": "figs/N5/n5-hol-roots.py", "function": "roots", "labels": ["fig:hol-roots"], "sha256": "dab1c83f2b21044af69394ecd3ed7a5ce87d232a17ddde931fc20d98b5769b25", "alt": "The complex plane with a circle of radius about 1.07 about 0. Five points on the circle form a regular pentagon; the first lies just above the positive real axis. The point 1 + i lies outside the circle, on the line at 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,18 +79,23 @@
 <path fill="#962c6a" d="M 34.58 113.91 C 34.58 112.98 33.82 112.22 32.89 112.22 C 31.96 112.22 31.21 112.98 31.21 113.91 C 31.21 114.84 31.96 115.59 32.89 115.59 C 33.82 115.59 34.58 114.84 34.58 113.91 Z M 34.58 113.91 "/>
 <path fill="#962c6a" d="M 88.75 122.5 C 88.75 121.57 88 120.82 87.07 120.82 C 86.14 120.82 85.39 121.57 85.39 122.5 C 85.39 123.43 86.14 124.18 87.07 124.18 C 88 124.18 88.75 123.43 88.75 122.5 Z M 88.75 122.5 "/>
 <path fill="#1f2328" d="M 111.12 37.36 C 111.12 36.43 110.37 35.68 109.44 35.68 C 108.51 35.68 107.75 36.43 107.75 37.36 C 107.75 38.29 108.51 39.05 109.44 39.05 C 110.37 39.05 111.12 38.29 111.12 37.36 Z M 111.12 37.36 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 143.83 82.5 L 138.02 82.5 C 137.47 82.5 137.03 82.94 137.03 83.48 L 137.03 88.48 C 137.03 89.02 137.47 89.47 138.02 89.47 L 143.83 89.47 C 144.38 89.47 144.82 89.02 144.82 88.48 L 144.82 83.48 C 144.82 82.94 144.38 82.5 143.83 82.5 Z M 143.83 82.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="138.513" y="87.893"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 63.29 1.98 L 57.48 1.98 C 56.94 1.98 56.5 2.43 56.5 2.97 L 56.5 9.96 C 56.5 10.5 56.94 10.95 57.48 10.95 L 63.29 10.95 C 63.83 10.95 64.28 10.5 64.28 9.96 L 64.28 2.97 C 64.28 2.43 63.83 1.98 63.29 1.98 Z M 63.29 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="57.98" y="7.379"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 111.77 83.68 L 107.1 83.68 C 106.55 83.68 106.11 84.12 106.11 84.67 L 106.11 90.49 C 106.11 91.04 106.55 91.48 107.1 91.48 L 111.77 91.48 C 112.32 91.48 112.76 91.04 112.76 90.49 L 112.76 84.67 C 112.76 84.12 112.32 83.68 111.77 83.68 Z M 111.77 83.68 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="107.595" y="89.98"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 62.13 33.46 L 57.46 33.46 C 56.91 33.46 56.47 33.91 56.47 34.45 L 56.47 40.27 C 56.47 40.82 56.91 41.27 57.46 41.27 L 62.13 41.27 C 62.68 41.27 63.12 40.82 63.12 40.27 L 63.12 34.45 C 63.12 33.91 62.68 33.46 62.13 33.46 Z M 62.13 33.46 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="57.954" y="39.764"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 62.89 82.92 L 58.22 82.92 C 57.67 82.92 57.23 83.36 57.23 83.91 L 57.23 89.81 C 57.23 90.36 57.67 90.8 58.22 90.8 L 62.89 90.8 C 63.44 90.8 63.88 90.36 63.88 89.81 L 63.88 83.91 C 63.88 83.36 63.44 82.92 62.89 82.92 Z M 62.89 82.92 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="58.714" y="89.235"/>
 </g>

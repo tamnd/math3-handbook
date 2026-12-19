@@ -24,10 +24,19 @@ ALT = ("The complex plane with a circle of radius about 1.07 about 0. Five point
        "line at 45 degrees.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-hol-roots", size=(FULL * 0.4, 2.2), alt=ALT)
 def roots(c):
     c.view(-1.45, 1.6, -1.35, 1.6)
-    c.axes(-1.3, 1.5, -1.25, 1.5, xlabel="x", ylabel="y", xticks=[1], yticks=[1])
+    halo_axes(c, -1.3, 1.5, -1.25, 1.5, xlabel="x", ylabel="y", xticks=[1], yticks=[1])
     c.circle((0, 0), R, color="muted", width=0.5)
     c.polygon([(z.real, z.imag) for z in ROOTS], color="accent", width=0.8)
     for k, z in enumerate(ROOTS):

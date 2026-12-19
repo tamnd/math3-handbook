@@ -22,16 +22,25 @@ ALT = ("Two panels. Left: a grid of six vertical and six horizontal lines and th
        "imaginary axis for the horizontal lines.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-hol-inversion", size=(FULL * 0.85, 2.2), panels=2, share=False, alt=ALT)
 def inversion(a, b):
     a.view(-2.5, 2.5, -2.5, 2.5)
-    a.axes(-2.4, 2.4, -2.4, 2.4, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2])
+    halo_axes(a, -2.4, 2.4, -2.4, 2.4, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2])
     for v in VALS:
         a.segment((v, -2.4), (v, 2.4), color="series1", width=0.6)
         a.segment((-2.4, v), (2.4, v), color="series2", width=0.6)
     a.caption = "lines in the $z$-plane"
     b.view(-1.25, 1.25, -1.25, 1.25)
-    b.axes(-1.15, 1.15, -1.15, 1.15, xlabel="u", ylabel="v", xticks=[-1, 1], yticks=[-1, 1])
+    halo_axes(b, -1.15, 1.15, -1.15, 1.15, xlabel="u", ylabel="v", xticks=[-1, 1], yticks=[-1, 1])
     for v in VALS:
         b.circle((1 / (2 * v), 0), 1 / (2 * abs(v)), color="series1", width=0.6)
         b.circle((0, -1 / (2 * v)), 1 / (2 * abs(v)), color="series2", width=0.6)

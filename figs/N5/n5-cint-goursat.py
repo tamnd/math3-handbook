@@ -62,8 +62,12 @@ def goursat(c):
     c.point((0, 0), "0", pos="below")
     c.point((4, 0), "4", pos="below")
     c.point((1, 3), "1 + 3i", pos="above")
-    c.label((0.9, 1.0), "T", pos="center")
-    for k in (1, 2):
-        cx = sum(p[0] for p in KEPT[k]) / 3
-        cy = sum(p[1] for p in KEPT[k]) / 3
-        c.label((cx, cy), f"T_{k}", pos="center", size="footnotesize")
+    # T_2 is the middle quarter of T_1, so the two have the same centroid. Each label sits at the centroid of a
+    # quarter that nothing else is drawn in: the top quarter of T and of T_1, and T_2 itself.
+    for k, t in ((0, quarters(T0)[2]), (1, quarters(KEPT[1])[2]), (2, KEPT[2])):
+        cx = sum(p[0] for p in t) / 3
+        cy = sum(p[1] for p in t) / 3
+        if k:
+            c.label((cx, cy), f"T_{k}", pos="center", size="footnotesize")
+        else:
+            c.label((cx, cy), "T", pos="center")

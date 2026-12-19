@@ -45,9 +45,19 @@ def piece(a, b, ym=5.0):
     return pts
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-gz-gamma-real", size=(FULL * 0.62, 1.8), aspect="auto", alt=ALT)
 def gamma_real(c):
-    c.axes(-4.6, 4.6, -5, 5, xlabel="x", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3, 4], yticks=[-4, -2, 2, 4])
+    # No y tick at -4: the branch on (-1, 0) runs through its label.
+    halo_axes(c, -4.6, 4.6, -5, 5, xlabel="x", ylabel="", xticks=[-4, -3, -2, -1, 1, 2, 3, 4], yticks=[-2, 2, 4])
     for n in range(5):
         c.segment((-n, -5), (-n, 5), color="muted", dash="dashed")
     for a, b in [(1e-3, 4.6)] + [(-n - 1 + 1e-3, -n - 1e-3) for n in range(4)] + [(-4.6, -4 - 1e-3)]:

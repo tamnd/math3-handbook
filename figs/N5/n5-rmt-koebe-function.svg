@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.72pt" height="169.85pt" viewBox="0 0 357.72 169.85">
 <!-- figure n5-rmt-koebe-function from figs/N5/n5-rmt-koebe-function.py, function koebe_function; fig:rmt-koebe-function -->
-<metadata id="m3-figure">{"name": "n5-rmt-koebe-function", "source": "figs/N5/n5-rmt-koebe-function.py", "function": "koebe_function", "labels": ["fig:rmt-koebe-function"], "sha256": "4dc060223d0ccc1e85fa899026e705fa05315ce83a4b5f71434bfbfd915e2502", "alt": "Two panels. On the left, the unit disc with four circles about the centre and twelve radii. On the right, the plane with a thick ray along the negative real axis from -1/4 to the left edge, nested closed curves around the origin that stretch far to the right, arcs that leave the origin and run out of the window, and a small dashed circle of radius 1/4 about the origin that touches the end of the ray."}</metadata>
+<metadata id="m3-figure">{"name": "n5-rmt-koebe-function", "source": "figs/N5/n5-rmt-koebe-function.py", "function": "koebe_function", "labels": ["fig:rmt-koebe-function"], "sha256": "430ef2c5dc5959866a1f5b665d3ee6946c2d9f0bb3b76f09fb71f60478915591", "alt": "Two panels. On the left, the unit disc with four circles about the centre and twelve radii. On the right, the plane with a thick ray along the negative real axis from -1/4 to the left edge, nested closed curves around the origin that stretch far to the right, arcs that leave the origin and run out of the window, and a small dashed circle of radius 1/4 about the origin that touches the end of the ray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,6 +194,7 @@
 </g>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 206.08 -73.45 L 254.41 -73.45 " transform="matrix(0.999, 0, 0, -0.999, -9.376, 2.555)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 273.75 -73.45 C 273.75 -68.11 269.42 -63.78 264.08 -63.78 C 258.74 -63.78 254.41 -68.11 254.41 -73.45 C 254.41 -78.78 258.74 -83.11 264.08 -83.11 C 269.42 -83.11 273.75 -78.78 273.75 -73.45 Z M 273.75 -73.45 " transform="matrix(0.999, 0, 0, -0.999, -9.376, 2.555)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 242.06 77.7 L 226.41 77.7 C 225.86 77.7 225.41 78.14 225.41 78.69 L 225.41 86.22 C 225.41 86.77 225.86 87.21 226.41 87.21 L 242.06 87.21 C 242.61 87.21 243.05 86.77 243.05 86.22 L 243.05 78.69 C 243.05 78.14 242.61 77.7 242.06 77.7 Z M 242.06 77.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="226.909" y="84.266"/>
 <use xlink:href="#glyph-1-1" x="231.424" y="84.266"/>

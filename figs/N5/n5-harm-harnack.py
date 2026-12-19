@@ -38,14 +38,25 @@ ALT = ("A graph over x from -0.8 to 0.8. Two solid curves meet at height 1 at x 
        "the lower bound on the left and the upper bound on the right.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n5-harm-harnack", size=(HALF, 2.1), aspect="auto", alt=ALT)
 def harnack(a):
     a.view(-1.0, 1.05, -0.9, 10.0)
-    a.axes(-0.9, 0.9, 0, 9.4, xlabel="x", ylabel="", xticks=[-0.8, 0.8], yticks=[5, 9], over=0.06)
+    halo_axes(a, -0.9, 0.9, 0, 9.4, xlabel="x", ylabel="", xticks=[-0.8, 0.8], yticks=[5, 9], over=0.06)
     a.function(lo, -0.8, 0.8, n=400, color="series1", width=0.9)
     a.function(hi, -0.8, 0.8, n=400, color="series1", width=0.9)
     a.function(f1, -0.8, 0.8, n=50, color="series2", width=0.9, dash="dotted")
     a.function(f2, -0.8, 0.8, n=400, color="series3", width=0.9, dash="dashed")
     a.label((-0.55, hi(-0.55)), r"\frac{1 + |x|}{1 - |x|}", pos="above right", size="scriptsize",
             color="series1")
-    a.label((0.5, lo(0.5)), r"\frac{1 - |x|}{1 + |x|}", pos="below left", size="scriptsize", color="series1")
+    # The dotted line runs through this label, so it gets a halo.
+    a.label((0.65, lo(0.65)), r"\frac{1 - |x|}{1 + |x|}", pos="above", size="scriptsize", color="series1",
+            halo=True)

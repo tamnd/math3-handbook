@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="123.04pt" height="198.07pt" viewBox="0 0 123.04 198.07">
 <!-- figure n5-ell-addition from figs/N5/n5-ell-addition.py, function addition; fig:ell-addition -->
-<metadata id="m3-figure">{"name": "n5-ell-addition", "source": "figs/N5/n5-ell-addition.py", "function": "addition", "labels": ["fig:ell-addition"], "sha256": "94724a3bfeffb7f3b9fc341cf72897978fa801c0c5999ee44ac9c9449eeab1f6", "alt": "A curve that opens to the right, crossing the x-axis once on the left. Two points P and Q on its upper half lie on a straight line, which meets the curve again at a third point R on the lower half. A dashed vertical segment joins R to its mirror image in the x-axis, labelled P + Q."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ell-addition", "source": "figs/N5/n5-ell-addition.py", "function": "addition", "labels": ["fig:ell-addition"], "sha256": "9944016fed0e236ea4708955c166a76af865597d93f0c4ae40ffd6bd6a30caca", "alt": "A curve that opens to the right, crossing the x-axis once on the left. Two points P and Q on its upper half lie on a straight line, which meets the curve again at a third point R on the lower half. A dashed vertical segment joins R to its mirror image in the x-axis, labelled P + Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,15 +85,15 @@
 <use xlink:href="#glyph-0-3" x="77.775" y="26.979"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="54.682" y="50.563"/>
+<use xlink:href="#glyph-0-4" x="41.378" y="50.563"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="25.804" y="150.543"/>
+<use xlink:href="#glyph-0-2" x="57.832" y="158.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="33.1" y="150.543"/>
+<use xlink:href="#glyph-0-5" x="65.127" y="158.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="40.84" y="150.543"/>
+<use xlink:href="#glyph-0-3" x="72.868" y="158.386"/>
 </g>
 </svg>

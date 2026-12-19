@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.34pt" height="169.85pt" viewBox="0 0 374.34 169.85">
 <!-- figure n5-argp-opening from figs/N5/n5-argp-opening.py, function opening; fig:argp-opening -->
-<metadata id="m3-figure">{"name": "n5-argp-opening", "source": "figs/N5/n5-argp-opening.py", "function": "opening", "labels": ["fig:argp-opening"], "sha256": "b79755dac82d8c4de53fe14eb2d5219debb3a2c17bc2c4e3b4cb9b0cc7d403e9", "alt": "Two panels. On the left, a circle of radius 1.5 with three dots inside it: one on the negative real axis and a pair of conjugate points on the right. On the right, a closed curve that loops three times around the origin, with three lobes, never coming close to the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-opening", "source": "figs/N5/n5-argp-opening.py", "function": "opening", "labels": ["fig:argp-opening"], "sha256": "835bcc27f13dbc5871e748d6054900578c382ab30424391bee1d13a2da9068b6", "alt": "Two panels. On the left, a circle of radius 1.5 with three dots inside it: one on the negative real axis and a pair of conjugate points on the right. On the right, a closed curve that loops three times around the origin, with three lobes, never coming close to the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,12 +215,15 @@
 <path fill="#1f2328" d="M 46.6 79.91 C 46.6 78.92 45.8 78.12 44.81 78.12 C 43.82 78.12 43.02 78.92 43.02 79.91 C 43.02 80.89 43.82 81.7 44.81 81.7 C 45.8 81.7 46.6 80.89 46.6 79.91 Z M 46.6 79.91 "/>
 <path fill="#1f2328" d="M 113.27 70.43 C 113.27 69.44 112.47 68.64 111.48 68.64 C 110.49 68.64 109.69 69.44 109.69 70.43 C 109.69 71.41 110.49 72.22 111.48 72.22 C 112.47 72.22 113.27 71.41 113.27 70.43 Z M 113.27 70.43 "/>
 <path fill="#1f2328" d="M 113.27 89.39 C 113.27 88.4 112.47 87.6 111.48 87.6 C 110.49 87.6 109.69 88.4 109.69 89.39 C 109.69 90.38 110.49 91.18 111.48 91.18 C 112.47 91.18 113.27 90.38 113.27 89.39 Z M 113.27 89.39 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 163.12 81.52 L 157.28 81.52 C 156.73 81.52 156.29 81.96 156.29 82.52 L 156.29 87.53 C 156.29 88.08 156.73 88.52 157.28 88.52 L 163.12 88.52 C 163.67 88.52 164.11 88.08 164.11 87.53 L 164.11 82.52 C 164.11 81.96 163.67 81.52 163.12 81.52 Z M 163.12 81.52 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="157.778" y="86.941"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.66 5.06 L 80.83 5.06 C 80.28 5.06 79.84 5.51 79.84 6.05 L 79.84 13.07 C 79.84 13.62 80.28 14.07 80.83 14.07 L 86.66 14.07 C 87.21 14.07 87.65 13.62 87.65 13.07 L 87.65 6.05 C 87.65 5.51 87.21 5.06 86.66 5.06 Z M 86.66 5.06 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="81.329" y="10.483"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.23 81.95 L 81.54 81.95 C 80.99 81.95 80.55 82.39 80.55 82.94 L 80.55 88.87 C 80.55 89.41 80.99 89.86 81.54 89.86 L 86.23 89.86 C 86.79 89.86 87.23 89.41 87.23 88.87 L 87.23 82.94 C 87.23 82.39 86.79 81.95 86.23 81.95 Z M 86.23 81.95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="82.038" y="88.29"/>
 </g>
@@ -317,26 +320,33 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 273.04 -125.91 L 276.01 -125.91 " transform="matrix(0.998, 0, 0, -0.998, 15.922, 2.627)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 273.04 -21 L 276.01 -21 " transform="matrix(0.998, 0, 0, -0.998, 15.922, 2.627)"/>
 <path fill="#1f2328" d="M 291.44 75.95 C 291.44 75.12 290.77 74.45 289.95 74.45 C 289.12 74.45 288.46 75.12 288.46 75.95 C 288.46 76.77 289.12 77.44 289.95 77.44 C 290.77 77.44 291.44 76.77 291.44 75.95 Z M 291.44 75.95 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 367.22 77.56 L 361.82 77.56 C 361.28 77.56 360.83 78 360.83 78.55 L 360.83 83.57 C 360.83 84.12 361.28 84.56 361.82 84.56 L 367.22 84.56 C 367.77 84.56 368.22 84.12 368.22 83.57 L 368.22 78.55 C 368.22 78 367.77 77.56 367.22 77.56 Z M 367.22 77.56 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="362.322" y="82.98"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 287.37 4.24 L 282.1 4.24 C 281.55 4.24 281.1 4.69 281.1 5.23 L 281.1 10.27 C 281.1 10.82 281.55 11.26 282.1 11.26 L 287.37 11.26 C 287.92 11.26 288.36 10.82 288.36 10.27 L 288.36 5.23 C 288.36 4.69 287.92 4.24 287.37 4.24 Z M 287.37 4.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="282.594" y="9.662"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 242.52 78.75 L 232.68 78.75 C 232.12 78.75 231.68 79.19 231.68 79.74 L 231.68 85.61 C 231.68 86.16 232.12 86.6 232.68 86.6 L 242.52 86.6 C 243.07 86.6 243.52 86.16 243.52 85.61 L 243.52 79.74 C 243.52 79.19 243.07 78.75 242.52 78.75 Z M 242.52 78.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="233.172" y="85.092"/>
 <use xlink:href="#glyph-1-2" x="238.328" y="85.092"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 344.68 78.75 L 339.98 78.75 C 339.43 78.75 338.98 79.19 338.98 79.74 L 338.98 85.61 C 338.98 86.16 339.43 86.6 339.98 86.6 L 344.68 86.6 C 345.22 86.6 345.67 86.16 345.67 85.61 L 345.67 79.74 C 345.67 79.19 345.22 78.75 344.68 78.75 Z M 344.68 78.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="340.477" y="85.092"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 286.18 124.39 L 276.33 124.39 C 275.78 124.39 275.34 124.84 275.34 125.39 L 275.34 131.25 C 275.34 131.8 275.78 132.25 276.33 132.25 L 286.18 132.25 C 286.73 132.25 287.18 131.8 287.18 131.25 L 287.18 125.39 C 287.18 124.84 286.73 124.39 286.18 124.39 Z M 286.18 124.39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="276.828" y="130.741"/>
 <use xlink:href="#glyph-1-2" x="281.984" y="130.741"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 286.18 19.67 L 281.49 19.67 C 280.94 19.67 280.49 20.11 280.49 20.66 L 280.49 26.53 C 280.49 27.08 280.94 27.52 281.49 27.52 L 286.18 27.52 C 286.73 27.52 287.18 27.08 287.18 26.53 L 287.18 20.66 C 287.18 20.11 286.73 19.67 286.18 19.67 Z M 286.18 19.67 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="281.984" y="26.014"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 286.95 77.98 L 282.25 77.98 C 281.7 77.98 281.26 78.43 281.26 78.98 L 281.26 84.91 C 281.26 85.45 281.7 85.9 282.25 85.9 L 286.95 85.9 C 287.5 85.9 287.94 85.45 287.94 84.91 L 287.94 78.98 C 287.94 78.43 287.5 77.98 286.95 77.98 Z M 286.95 77.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="282.748" y="84.328"/>
 </g>
