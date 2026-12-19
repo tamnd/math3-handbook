@@ -4339,3 +4339,43 @@
     vi: phép dịch âm
   home: F7/03-curry-howard/07-cuho-classical
   prerequisites: [intuitionistic-logic, reductio-ad-absurdum]
+- id: sequent
+  term:
+    en: sequent
+    vi: dãy suy diễn
+  forms:
+    en: [sequents]
+  home: F7/04-cut-elimination/01-cutel-sequents
+  prerequisites: [intuitionistic-logic]
+- id: sequent-calculus
+  term:
+    en: sequent calculus
+    vi: phép tính dãy suy diễn
+  home: F7/04-cut-elimination/01-cutel-sequents
+  prerequisites: [sequent, natural-deduction]
+- id: cut-rule
+  term:
+    en: cut rule
+    vi: quy tắc cắt
+  home: F7/04-cut-elimination/02-cutel-structural
+  prerequisites: [sequent-calculus]
+- id: cut-elimination
+  term:
+    en: cut elimination
+    vi: khử cắt
+  home: F7/04-cut-elimination/04-cutel-hauptsatz
+  prerequisites: [cut-rule, subformula-property]
+- id: craig-interpolation
+  term:
+    en: Craig interpolation
+    vi: nội suy Craig
+  forms:
+    en: [interpolant, interpolants]
+  home: F7/04-cut-elimination/05-cutel-consequences
+  prerequisites: [cut-elimination]
+- id: contraction-free-calculus
+  term:
+    en: contraction-free sequent calculus
+    vi: phép tính dãy suy diễn không co
+  home: F7/04-cut-elimination/06-cutel-g4ip
+  prerequisites: [sequent-calculus, well-founded-relation]

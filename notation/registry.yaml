@@ -978,6 +978,8 @@ symbols:
         scope: F6
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F7/01-untyped-lambda
+      - meaning: the arrow of a sequent, with the formulas on the left and the formula on the right
+        scope: F7/04-cut-elimination
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -2247,6 +2249,9 @@ symbols:
     meaning: the winding number of a closed curve around a point
     concept: winding-number
     volume: N2
+    local:
+      - meaning: the weight of a formula in the calculus G4ip, a count of its symbols with each conjunction counted twice
+        scope: F7/04-cut-elimination
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -4370,6 +4375,10 @@ symbols:
   - latex: 'E[.]'
     meaning: an elimination with the given major part
     concept: curry-howard-correspondence
+    volume: F7
+  - latex: '\top'
+    meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
+    concept: craig-interpolation
     volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
