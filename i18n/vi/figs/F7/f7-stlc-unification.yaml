@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-stlc-unification.py in Vietnamese.
+'equations': 'phương trình'
+'unification': 'phép hợp nhất'
+'put': 'đặt'
+'$t_{3} \to t_{4}\text{ for }t_{1}$': '$t_{3} \to t_{4}\text{ vào chỗ }t_{1}$'
+'$t_{3} \to t_{5}\text{ for }t_{2}$': '$t_{3} \to t_{5}\text{ vào chỗ }t_{2}$'
+'$t_{5} \to t_{6}\text{ for }t_{4}$': '$t_{5} \to t_{6}\text{ vào chỗ }t_{4}$'
+'renamed:': 'đổi tên:'
