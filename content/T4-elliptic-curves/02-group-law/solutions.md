@@ -102,7 +102,7 @@ The test `TestAssociativityThousand` in `examples/T4/ellcurve/ellcurve_test.go` 
 ::: solution exr:glaw-cayley-bacharach-distinct
 (a) If a line $L = 0$ contained four of the points, then $F_1$ and $F_2$ would vanish at four points of it. By @lem:glaw-line-divides with $d = 3$, the form $L$ would divide both, a common factor.
 
-(b) Let $Q$ be a conic through seven of the points. If $Q$ is a product of two lines over $K$, one of them contains four of the points, against (a). Two conjugate lines over $\bar K$ share at most one $K$-point. So $Q$ is irreducible over $\bar K$. By Bézout's theorem it meets a cubic with no common component in at most six points. So $Q$ divides $F_1$ and $F_2$, a common factor.
+(b) Let $Q$ be a conic through seven of the points. If $Q$ is a product of two lines over $K$, one of them contains four of the points, against (a). Two conjugate lines over $\bar K$ share at most one $K$-point. So $Q$ is irreducible over $\bar K$. By @prop:cubc-bezout-conic it meets a cubic with no common component in at most six points. So $Q$ divides $F_1$ and $F_2$, a common factor.
 
 (c) The forms $F_1$ and $F_2$ are not multiples of each other, since they have no common factor. With (a) and (b), the hypotheses of @thm:glaw-cayley-bacharach hold, for any order of the nine points.
 :::

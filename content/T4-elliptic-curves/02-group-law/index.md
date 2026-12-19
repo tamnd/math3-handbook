@@ -2,7 +2,7 @@
 title: The group law and Weierstrass equations
 ---
 
-Chapter 1 drew a line through two points of a cubic and found a third. On $y^2 = x^3 - 2$ the tangent at $P = (3, 5)$ meets the curve again at $(129/100, 383/1000)$, and the line through $P$ and this point is the tangent itself. A second step gives more: reflect in the $x$-axis to get $2P$, and the line through $P$ and $2P$ gives a new rational point (@fig:glaw-opening).
+Chapter 1 drew a line through two points of a cubic and found a third (@thm:cubc-rational-third). On $y^2 = x^3 - 2$ the tangent at $P = (3, 5)$ meets the curve again at $(129/100, 383/1000)$ (@prop:cubc-fermat-tangent), and the line through $P$ and this point is the tangent itself. A second step gives more: reflect in the $x$-axis to get $2P$, and the line through $P$ and $2P$ gives a new rational point (@fig:glaw-opening).
 
 ::: figure fig:glaw-opening {fig=t4-glaw-opening width=0.95}
 The group law on $y^2 = x^3 - 2$. Left: the chord through $P = (3, 5)$ and $Q = 2P$ meets the curve a third time at $P * Q$, and the vertical line through that point gives $P + Q = 3P$, with $x = 164323/29241$. Right: the tangent at $P$ meets the curve at $P * P$, and its reflection is $2P = (129/100, -383/1000)$.
@@ -28,4 +28,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the projective plane, nonsingular cubics, the fact that a line meets a cubic in three points, and the chord-and-tangent rule. From A3 you need [[abelian-group|abelian groups]], [[cyclic-group|cyclic groups]] and @thm:fab-structure. From A5 you need [[finite-field|finite fields]] (@thm:ffld-existence) and the [[polynomial-discriminant|discriminant of a polynomial]] (@def:cgal-discriminant). From N5 you need the [[elliptic-curve|elliptic curve]] $y^2 = 4x^3 - g_2x - g_3$ over $\mathbb{C}$ (@def:ell-elliptic-curve), its addition theorem (@thm:ell-addition), and the [[complex-torus|complex torus]] $\mathbb{C}/\Lambda$.
+From Chapter 1 you need the projective plane (@def:cubc-projective-plane), nonsingular cubics (@prop:cubc-weierstrass-smooth), the fact that a line meets a cubic in three points (@thm:cubc-line-cubic), and the chord-and-tangent rule (@def:cubc-chord-tangent). From A3 you need [[abelian-group|abelian groups]], [[cyclic-group|cyclic groups]] and @thm:fab-structure. From A5 you need [[finite-field|finite fields]] (@thm:ffld-existence) and the [[polynomial-discriminant|discriminant of a polynomial]] (@def:cgal-discriminant). From N5 you need the [[elliptic-curve|elliptic curve]] $y^2 = 4x^3 - g_2x - g_3$ over $\mathbb{C}$ (@def:ell-elliptic-curve), its addition theorem (@thm:ell-addition), and the [[complex-torus|complex torus]] $\mathbb{C}/\Lambda$.

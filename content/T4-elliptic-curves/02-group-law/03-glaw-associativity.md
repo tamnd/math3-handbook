@@ -85,7 +85,7 @@ Suppose that the nine points $P$, $Q$, $R$, $P * Q$, $P + Q$, $Q * R$, $Q + R$, 
 - Every one of the nine points lies on some $\ell_i$, so $F_2$ vanishes at all nine, as $F_E$ does.
 - $F_E$ has no linear factor $L$, since the line $L = 0$ would meet the rest of $E$ in a singular point. So $F_2$ is not a multiple of $F_E$, and $E$ is irreducible.
 - No four of the nine points lie on a line, since a line meets $E$ in at most three points.
-- No seven lie on a conic. By Bézout's theorem for a conic and a cubic (Section 1.3 of Chapter 1), such a conic would share a component with the irreducible curve $E$.
+- No seven lie on a conic. By @prop:cubc-bezout-conic, or by @thm:cubc-line-cubic for a pair of lines, such a conic would share a component with the irreducible curve $E$.
 
 Now take $G = m_1 m_2 m_3$, which vanishes at the first eight points (@fig:glaw-nine-points). The theorem gives $G(X) = 0$. The line $m_1$ meets $E$ only at $Q$, $R$ and $Q * R$, so $X$ is not on $m_1$, and in the same way not on $m_2$. So $X$ lies on $m_3$, whose points on $E$ are $P$, $Q + R$ and $Y$. Since $X \ne P$ and $X \ne Q + R$, we get $X = Y$.
 

@@ -4,7 +4,7 @@ title: The group of points
 
 Let $K$ be a field, and for now let its characteristic be neither 2 nor 3. Take $a, b \in K$ with $4a^3 + 27b^2 \neq 0$, and let $E$ be the cubic
 $$ y^2 = x^3 + ax + b . $$
-The condition says that $x^3 + ax + b$ has distinct roots, which by Chapter 1 makes the cubic nonsingular. In the projective plane the curve is $y^2z = x^3 + axz^2 + bz^3$, with one point at infinity, $O = [0 : 1 : 0]$.
+The condition says that $x^3 + ax + b$ has distinct roots, which by @prop:cubc-weierstrass-smooth makes the cubic nonsingular. In the projective plane the curve is $y^2z = x^3 + axz^2 + bz^3$, with one point at infinity, $O = [0 : 1 : 0]$.
 
 We write $E(K)$ for the set of the points $(x, y) \in K^2$ on the curve, together with $O$.
 
@@ -12,11 +12,11 @@ We write $E(K)$ for the set of the points $(x, y) \in K^2$ on the curve, togethe
 
 Three facts from Chapter 1 carry the construction.
 
-1. A line over $K$ meets $E$ in three points, counted with multiplicity.
-2. If two of the three points lie in $E(K)$, so does the third. The three $x$-coordinates are the roots of a cubic over $K$, and two of them lie in $K$.
-3. The lines through $O$ are the vertical lines and the line at infinity $z = 0$. The line $z = 0$ meets $E$ where $x^3 = 0$, so $O$ is a flex with tangent $z = 0$.
+1. A line over $K$ meets $E$ in three points, counted with multiplicity (@thm:cubc-line-cubic).
+2. If two of the three points lie in $E(K)$, so does the third. The three $x$-coordinates are the roots of a cubic over $K$, and two of them lie in $K$ (@thm:cubc-rational-third).
+3. The lines through $O$ are the vertical lines and the line at infinity $z = 0$ (@ex:cubc-weierstrass-infinity). The line $z = 0$ meets $E$ where $x^3 = 0$, so $O$ is a flex with tangent $z = 0$.
 
-For $P, Q \in E(K)$, the third point of the line through $P$ and $Q$ is $P * Q$. When $P = Q$, the line is the tangent at $P$. This chord-and-tangent rule is not yet a group operation (@pit:glaw-star-not-group), and one more step with $O$ repairs it.
+For $P, Q \in E(K)$, the third point of the line through $P$ and $Q$ is $P * Q$. When $P = Q$, the line is the tangent at $P$. This chord-and-tangent rule (@def:cubc-chord-tangent) is not yet a group operation (@pit:glaw-star-not-group), and one more step with $O$ repairs it.
 
 ::: definition def:glaw-group (The group of points)
 Let $E$ be the nonsingular cubic $y^2 = x^3 + ax + b$ over $K$, with the point $O = [0 : 1 : 0]$. For $P, Q \in E(K)$ put
