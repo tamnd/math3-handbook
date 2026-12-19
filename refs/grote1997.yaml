@@ -1,0 +1,12 @@
+key: grote1997
+type: article
+authors: [Marcus J. Grote, Thomas Huckle]
+title: Parallel preconditioning with sparse approximate inverses
+journal: SIAM Journal on Scientific Computing
+volume: 18
+number: 3
+year: 1997
+pages: 838-853
+doi: 10.1137/S1064827594276552
+open: false
+note: The SPAI preconditioner, which minimizes the Frobenius norm of A M - I column by column and grows the pattern adaptively.

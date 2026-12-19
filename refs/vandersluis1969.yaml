@@ -1,0 +1,12 @@
+key: vandersluis1969
+type: article
+authors: [A. van der Sluis]
+title: Condition numbers and equilibration of matrices
+journal: Numerische Mathematik
+volume: 14
+number: 1
+year: 1969
+pages: 14-23
+doi: 10.1007/BF02165096
+open: false
+note: Proves that scaling a symmetric positive definite matrix to unit diagonal gives a condition number within a factor of the best diagonal scaling.

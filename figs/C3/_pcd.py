@@ -157,8 +157,9 @@ def ssor(A, omega):
     return solve
 
 
-def pcg(mv, b, minv, tol, maxit):
-    """Preconditioned CG from x0 = 0: the relative residual norms ||r_k|| / ||b|| and x."""
+def pcg(mv, b, minv, tol, maxit, coef=None):
+    """Preconditioned CG from x0 = 0: the relative residual norms ||r_k|| / ||b|| and x. If coef is a list, the
+    pairs (alpha_k, beta_k) are appended to it."""
     x = np.zeros(len(b))
     r = b.copy()
     z = minv(r)
@@ -175,7 +176,31 @@ def pcg(mv, b, minv, tol, maxit):
         z = minv(r)
         rz, old = r @ z, rz
         p = z + (rz / old) * p
+        if coef is not None:
+            coef.append((a, rz / old))
     return np.array(hist), x
+
+
+def factor_dense(L, U):
+    """The product L U of an incomplete factor, dense, with the unit diagonal of L."""
+    return (np.eye(len(L)) + dense(L)) @ dense(U)
+
+
+def ssor_dense(A, omega):
+    """M = (D - omega L) D^-1 (D - omega L^T) / (omega (2 - omega)) for A = D - L - L^T, dense."""
+    D = dense(A)
+    d = np.diag(D)
+    lo = np.diag(d) + omega * np.tril(D, -1)
+    return lo @ (lo.T / d[:, None]) / (omega * (2 - omega))
+
+
+def kappa(D, M):
+    """kappa(M^-1 A) for dense symmetric positive definite D = A and M: the extreme eigenvalues of
+    C^-1 A C^-T, M = C C^T."""
+    C = np.linalg.cholesky((M + M.T) / 2)
+    Ci = np.linalg.solve(C, np.eye(len(D)))
+    ev = np.linalg.eigvalsh(Ci @ D @ Ci.T)
+    return ev[-1] / ev[0]
 
 
 def fgmres(mv, b, prec, tol, maxit):

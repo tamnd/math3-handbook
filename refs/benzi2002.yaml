@@ -1,0 +1,12 @@
+key: benzi2002
+type: article
+authors: [Michele Benzi]
+title: "Preconditioning techniques for large linear systems: a survey"
+journal: Journal of Computational Physics
+volume: 182
+number: 2
+year: 2002
+pages: 418-477
+doi: 10.1006/jcph.2002.7176
+open: false
+note: A survey of incomplete factorizations, sparse approximate inverses and other algebraic preconditioners, with their history.

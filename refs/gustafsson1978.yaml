@@ -1,0 +1,12 @@
+key: gustafsson1978
+type: article
+authors: [Ivar Gustafsson]
+title: A class of first order factorization methods
+journal: BIT
+volume: 18
+number: 2
+year: 1978
+pages: 142-156
+doi: 10.1007/BF01931691
+open: false
+note: The modified incomplete Cholesky factorization, with a condition number of order 1/h on model elliptic problems.

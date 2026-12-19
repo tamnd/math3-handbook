@@ -1521,6 +1521,124 @@
     vi: LSQR
   home: C3/12-conjugate-gradients/07-cgm-normal
   prerequisites: [golub-kahan-bidiagonalization, least-squares-solution]
+# Chapter 13 Preconditioning
+- id: left-preconditioning
+  term:
+    en: left preconditioning
+    vi: tiền điều kiện trái
+  forms:
+    en: [left preconditioner, left preconditioned]
+    vi: [tiền điều kiện bên trái]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, gmres-method]
+- id: right-preconditioning
+  term:
+    en: right preconditioning
+    vi: tiền điều kiện phải
+  forms:
+    en: [right preconditioner, right preconditioned]
+    vi: [tiền điều kiện bên phải]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, gmres-method]
+- id: split-preconditioning
+  term:
+    en: split preconditioning
+    vi: tiền điều kiện tách
+  forms:
+    en: [split preconditioner, split preconditioned]
+    vi: [tiền điều kiện hai phía]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, cholesky-factorization]
+- id: flexible-gmres
+  term:
+    en: flexible GMRES
+    vi: GMRES linh hoạt
+  forms:
+    en: [FGMRES]
+    vi: [FGMRES]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [gmres-method, right-preconditioning]
+- id: spectral-equivalence
+  term:
+    en: spectral equivalence
+    vi: tương đương phổ
+  forms:
+    en: [spectrally equivalent]
+    vi: [tương đương về phổ]
+  home: C3/13-preconditioning/03-pcd-equivalence
+  prerequisites: [positive-definite, condition-number]
+- id: incomplete-cholesky
+  term:
+    en: incomplete Cholesky factorization
+    vi: phân tích Cholesky không đầy đủ
+  forms:
+    en: [IC(0), incomplete Cholesky]
+    vi: [IC(0), Cholesky không đầy đủ]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [cholesky-factorization, fill-in]
+- id: incomplete-lu
+  term:
+    en: incomplete LU factorization
+    vi: phân tích LU không đầy đủ
+  forms:
+    en: [ILU(0), ILUT, incomplete LU]
+    vi: [ILU(0), ILUT, LU không đầy đủ]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [lu-factorization, fill-in]
+- id: level-of-fill
+  term:
+    en: level of fill
+    vi: mức điền
+  forms:
+    en: [levels of fill, ILU(k)]
+    vi: [các mức điền, ILU(k)]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [incomplete-lu, matrix-graph]
+- id: modified-incomplete-cholesky
+  term:
+    en: modified incomplete Cholesky factorization
+    vi: phân tích Cholesky không đầy đủ cải biên
+  forms:
+    en: [MIC, modified incomplete Cholesky]
+    vi: [MIC, Cholesky không đầy đủ cải biên]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [incomplete-cholesky]
+- id: ssor-preconditioner
+  term:
+    en: SSOR preconditioner
+    vi: bộ tiền điều kiện SSOR
+  forms:
+    en: [SSOR preconditioners]
+    vi: [các bộ tiền điều kiện SSOR]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [ssor-method, preconditioner]
+- id: polynomial-preconditioner
+  term:
+    en: polynomial preconditioner
+    vi: bộ tiền điều kiện đa thức
+  forms:
+    en: [polynomial preconditioners, Neumann preconditioner]
+    vi: [các bộ tiền điều kiện đa thức, bộ tiền điều kiện Neumann]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [preconditioner, krylov-subspace]
+- id: sparse-approximate-inverse
+  term:
+    en: sparse approximate inverse
+    vi: nghịch đảo xấp xỉ thưa
+  forms:
+    en: [SPAI, sparse approximate inverses]
+    vi: [SPAI, các nghịch đảo xấp xỉ thưa]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [sparse-matrix, least-squares-solution]
+- id: saddle-point-system
+  term:
+    en: saddle point system
+    vi: hệ điểm yên ngựa
+  forms:
+    en: [saddle point systems, saddle point matrix]
+    vi: [các hệ điểm yên ngựa, ma trận điểm yên ngựa]
+  home: C3/13-preconditioning/06-pcd-saddle
+  prerequisites: [schur-complement, minres-method]
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:

@@ -101,13 +101,14 @@ func TestOpening(t *testing.T) {
 	near(t, "omega", omegaOpt(m), 1.9065, 1e-4)
 }
 
-// The condition numbers of the kappa-h figure, from the PCG coefficients.
+// The condition numbers of the kappa-h figure, from the PCG coefficients. The figure takes them from dense
+// eigenvalues; the Lanczos values agree to 2e-3.
 func TestKappa(t *testing.T) {
 	want := map[int][4]float64{
-		7:  {25.27, 3.073, 2.237, 2.394},
-		15: {103.09, 9.96, 4.463, 4.36},
-		31: {414.35, 37.46, 9.318, 8.305},
-		63: {1659.38, 147.49, 19.58, 16.20},
+		7:  {25.27, 3.074, 2.237, 2.394},
+		15: {103.09, 9.961, 4.463, 4.360},
+		31: {414.35, 37.48, 9.318, 8.305},
+		63: {1659.38, 147.53, 19.58, 16.20},
 	}
 	for m, w := range want {
 		A := Grid(m, -1, -1)

@@ -1,0 +1,12 @@
+key: murphy2000
+type: article
+authors: [Malcolm F. Murphy, Gene H. Golub, Andrew J. Wathen]
+title: A note on preconditioning for indefinite linear systems
+journal: SIAM Journal on Scientific Computing
+volume: 21
+number: 6
+year: 2000
+pages: 1969-1972
+doi: 10.1137/S1064827599355153
+open: false
+note: Shows that the block diagonal preconditioner with the exact Schur complement leaves three eigenvalues in a saddle point system.

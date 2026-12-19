@@ -78,6 +78,16 @@ Written by `mhb figs --index --volume C3`; do not edit. Each picture is drawn fr
 | <img src="c3-luc-hager.svg" width="220" alt="c3-luc-hager"><br>c3-luc-hager | [c3-luc-hager.py `hager_fig`](c3-luc-hager.py#L53) | fig:luc-hager | [C3-numerical-linear-algebra/03-lu-cholesky/06-luc-estimate.md:51](../../content/C3-numerical-linear-algebra/03-lu-cholesky/06-luc-estimate.md#L51) |
 | <img src="c3-luc-refinement.svg" width="220" alt="c3-luc-refinement"><br>c3-luc-refinement | [c3-luc-refinement.py `refinement`](c3-luc-refinement.py#L44) | fig:luc-refinement | [C3-numerical-linear-algebra/03-lu-cholesky/07-luc-refinement.md:60](../../content/C3-numerical-linear-algebra/03-lu-cholesky/07-luc-refinement.md#L60) |
 | <img src="c3-luc-wilkinson-solve.svg" width="220" alt="c3-luc-wilkinson-solve"><br>c3-luc-wilkinson-solve | [c3-luc-wilkinson-solve.py `wilkinson_solve`](c3-luc-wilkinson-solve.py#L31) | fig:luc-wilkinson-solve | [C3-numerical-linear-algebra/03-lu-cholesky/01-luc-opening.md:35](../../content/C3-numerical-linear-algebra/03-lu-cholesky/01-luc-opening.md#L35) |
+| <img src="c3-pcd-flexible.svg" width="220" alt="c3-pcd-flexible"><br>c3-pcd-flexible | [c3-pcd-flexible.py `flexible`](c3-pcd-flexible.py#L36) |  |  |
+| <img src="c3-pcd-ilu-pattern.svg" width="220" alt="c3-pcd-ilu-pattern"><br>c3-pcd-ilu-pattern | [c3-pcd-ilu-pattern.py `ilu_pattern`](c3-pcd-ilu-pattern.py#L24) |  |  |
+| <img src="c3-pcd-ilut.svg" width="220" alt="c3-pcd-ilut"><br>c3-pcd-ilut | [c3-pcd-ilut.py `ilut`](c3-pcd-ilut.py#L35) |  |  |
+| <img src="c3-pcd-kappa-h.svg" width="220" alt="c3-pcd-kappa-h"><br>c3-pcd-kappa-h | [c3-pcd-kappa-h.py `kappa_h`](c3-pcd-kappa-h.py#L35) |  |  |
+| <img src="c3-pcd-opening.svg" width="220" alt="c3-pcd-opening"><br>c3-pcd-opening | [c3-pcd-opening.py `opening`](c3-pcd-opening.py#L35) |  |  |
+| <img src="c3-pcd-saddle-minres.svg" width="220" alt="c3-pcd-saddle-minres"><br>c3-pcd-saddle-minres | [c3-pcd-saddle-minres.py `saddle_minres`](c3-pcd-saddle-minres.py#L30) |  |  |
+| <img src="c3-pcd-saddle.svg" width="220" alt="c3-pcd-saddle"><br>c3-pcd-saddle | [c3-pcd-saddle.py `saddle_fig`](c3-pcd-saddle.py#L29) |  |  |
+| <img src="c3-pcd-scaling.svg" width="220" alt="c3-pcd-scaling"><br>c3-pcd-scaling | [c3-pcd-scaling.py `scaling`](c3-pcd-scaling.py#L37) |  |  |
+| <img src="c3-pcd-spai.svg" width="220" alt="c3-pcd-spai"><br>c3-pcd-spai | [c3-pcd-spai.py `spai_fig`](c3-pcd-spai.py#L35) |  |  |
+| <img src="c3-pcd-spectra.svg" width="220" alt="c3-pcd-spectra"><br>c3-pcd-spectra | [c3-pcd-spectra.py `spectra`](c3-pcd-spectra.py#L27) |  |  |
 | <img src="c3-qra-bulge.svg" width="220" alt="c3-qra-bulge"><br>c3-qra-bulge | [c3-qra-bulge.py `bulge`](c3-qra-bulge.py#L46) | fig:qra-bulge | [C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md:41](../../content/C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md#L41) |
 | <img src="c3-qra-convergence-rate.svg" width="220" alt="c3-qra-convergence-rate"><br>c3-qra-convergence-rate | [c3-qra-convergence-rate.py `rate`](c3-qra-convergence-rate.py#L38) | fig:qra-convergence-rate | [C3-numerical-linear-algebra/07-qr-algorithm/04-qra-shifts.md:31](../../content/C3-numerical-linear-algebra/07-qr-algorithm/04-qra-shifts.md#L31) |
 | <img src="c3-qra-dc-tree.svg" width="220" alt="c3-qra-dc-tree"><br>c3-qra-dc-tree | [c3-qra-dc-tree.py `tree`](c3-qra-dc-tree.py#L28) | fig:qra-dc-tree | [C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md:78](../../content/C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md#L78) |
@@ -119,4 +129,13 @@ Written by `mhb figs --index --volume C3`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- c3-pcd-flexible
+- c3-pcd-ilu-pattern
+- c3-pcd-ilut
+- c3-pcd-kappa-h
+- c3-pcd-opening
+- c3-pcd-saddle-minres
+- c3-pcd-saddle
+- c3-pcd-scaling
+- c3-pcd-spai
+- c3-pcd-spectra

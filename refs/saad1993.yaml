@@ -1,0 +1,12 @@
+key: saad1993
+type: article
+authors: [Youcef Saad]
+title: A flexible inner-outer preconditioned GMRES algorithm
+journal: SIAM Journal on Scientific Computing
+volume: 14
+number: 2
+year: 1993
+pages: 461-469
+doi: 10.1137/0914028
+open: false
+note: Flexible GMRES, which lets the preconditioner change at every step by storing the preconditioned vectors.
