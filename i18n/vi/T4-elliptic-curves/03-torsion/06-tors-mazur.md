@@ -1,7 +1,7 @@
 ---
 title: "Điểm nguyên và định lý Mazur"
 source: content/T4-elliptic-curves/03-torsion/06-tors-mazur.md
-source_hash: "00000000"
+source_hash: "878b3e02"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Các nhóm xoắn bị ràng buộc chặt hơn nhiều so với các điểm ng
 
 ::: theorem thm:tors-mazur (Mazur, chỉ phát biểu)
 Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$. Khi đó $E(\mathbb{Q})_{\mathrm{tors}}$ đẳng cấu với một trong mười lăm nhóm sau:
-$$ \mathbb{Z}/N\mathbb{Z} \ \ (1 \leq N \leq 10 \text{ or } N = 12) , \qquad \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2N\mathbb{Z} \ \ (1 \leq N \leq 4) . $$
+$$ \mathbb{Z}/N\mathbb{Z} \ \ (1 \leq N \leq 10 \text{ hoặc } N = 12) , \qquad \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2N\mathbb{Z} \ \ (1 \leq N \leq 4) . $$
 Mỗi nhóm trong mười lăm nhóm đều xuất hiện.
 :::
 
@@ -42,13 +42,13 @@ Mỗi nhóm trong mười lăm nhóm đều xuất hiện.
 Mười lăm nhóm của @thm:tors-mazur, xếp theo cấp. Các nhóm cyclic có cấp từ 1 tới 10 và 12, với một khoảng trống tại 11. Bốn nhóm $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2N\mathbb{Z}$ có cấp 4, 8, 12 và 16.
 :::
 
-Việc mỗi nhóm đều xuất hiện suy ra từ các họ đường cong trong bảng của Kubert [@kubert1976], được dựng trên dạng chuẩn tắc dưới đây. Nửa khó của định lý là không có nhóm nào khác xuất hiện.
+Việc mỗi nhóm đều xuất hiện suy ra từ các họ đường cong trong bảng của Kubert [@kubert1976], được dựng trên dạng chuẩn dưới đây. Nửa khó của định lý là không có nhóm nào khác xuất hiện.
 
-## Dạng chuẩn tắc Tate
+## Dạng chuẩn Tate
 
 Phần lớn trong mười lăm nhóm cần các phương trình Weierstrass dạng đầy đủ. Một điểm có cấp ít nhất 4 có thể được đưa về một vị trí chuẩn, điều này biến “$P$ có cấp $N$” thành một phương trình đa thức.
 
-::: proposition prop:tors-tate-normal-form (Dạng chuẩn tắc Tate)
+::: proposition prop:tors-tate-normal-form (Dạng chuẩn Tate)
 Cho $K$ là một trường, $E$ là một đường cong eliptic trên $K$, và $P \in E(K)$ với $2P \neq O$ và $3P \neq O$. Khi đó một phép đổi biến chấp nhận được trên $K$ đưa $P$ về $(0, 0)$ và $E$ về
 $$ E(b, c) : y^2 + (1 - c)xy - by = x^3 - bx^2 $$ {#eq:tors-tate-normal}
 với $b, c \in K$ và $b \neq 0$. Trên $E(b, c)$, với $P = (0, 0)$,
@@ -72,7 +72,7 @@ Không bước nào chia cho 2 hay 3, nên mệnh đề đúng trong mọi đặ
 
 ## Một đường cong cho mỗi nhóm
 
-Bảng cho một đường cong ứng với mỗi nhóm của @thm:tors-mazur. Các hàng của các nhóm cyclic có cấp ít nhất 4 là các dạng chuẩn tắc Tate, được co giãn để có hệ số nguyên với $\mathbb{Z}/8\mathbb{Z}$.
+Bảng cho một đường cong ứng với mỗi nhóm của @thm:tors-mazur. Các hàng của các nhóm cyclic có cấp ít nhất 4 là các dạng chuẩn Tate, được co giãn để có hệ số nguyên với $\mathbb{Z}/8\mathbb{Z}$.
 
 | Nhóm | $[a_1, a_2, a_3, a_4, a_6]$ | $\Delta$ |
 | --- | --- | --- |

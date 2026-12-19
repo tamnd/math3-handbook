@@ -1,7 +1,7 @@
 ---
 title: "Rút gọn modulo p"
 source: content/T4-elliptic-curves/03-torsion/05-tors-reduction.md
-source_hash: "00000000"
+source_hash: "99420cc5"
 translator: agent
 reviewed_by: ""
 ---
