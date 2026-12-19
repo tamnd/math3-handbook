@@ -1,7 +1,7 @@
 ---
 title: Hom của các môđun
 source: content/A6-modules/06-hom-adjunction/01-hadj-hom.md
-source_hash: "e3d6cd91"
+source_hash: "c3acb1e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Cho $(M_i)_{i \in I}$ và $(N_j)_{j \in J}$ là các họ $R$-môđun trái, và
 3. Với $J$ hữu hạn, tổng trực tiếp và tích là cùng một môđun. Theo phần 1 và 2, $f$ được xác định bởi các ánh xạ $f_{ji} = \pi_j f \iota_i$. Với $g$ đi ra từ $\bigoplus_j N_j$, quy tắc $\sum_j \iota_j \pi_j = 1$ cho $\pi_k g f \iota_i = \sum_j (\pi_k g \iota_j)(\pi_j f \iota_i)$.
 :::
 
-Tổng trực tiếp ở vị trí thứ hai cần $J$ hữu hạn. Cho $M = \bigoplus_{n \geq 1} \mathbb{Z}$ và $J = \{1, 2, \dots\}$. Ánh xạ đồng nhất của $M$ nằm trong $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, nhưng mọi tọa độ của nó đều khác không, nên nó không nằm trong $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. Tương tự, phần 1 cho một tích chứ không phải một tổng: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, là một nhóm không đếm được.
+Phần 3 cần $J$ hữu hạn. Với $J$ vô hạn, một ánh xạ vào $\bigoplus_j N_j$ có thể có vô hạn tọa độ $\pi_j f$ khác không, nên $\operatorname{Hom}(M, \bigoplus_j N_j)$ có thể lớn hơn $\bigoplus_j \operatorname{Hom}(M, N_j)$. Cho $M = \bigoplus_{n \geq 1} \mathbb{Z}$ và $J = \{1, 2, \dots\}$. Ánh xạ đồng nhất của $M$ nằm trong $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, nhưng mọi tọa độ của nó đều khác không, nên nó không nằm trong $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. Tương tự, phần 1 cho một tích chứ không phải một tổng: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, là một nhóm không đếm được.
 
 ## Nhóm abel hữu hạn
 

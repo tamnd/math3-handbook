@@ -1,7 +1,7 @@
 ---
 title: Mở rộng và thu hẹp vô hướng
 source: content/A6-modules/06-hom-adjunction/05-hadj-scalars.md
-source_hash: "259e2f4e"
+source_hash: "af065292"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ \operatorname{Ind}_H^G V = \bigoplus_{i=1}^t g_i \otimes V , \qquad \dim \ope
 Với $g \in G$, viết $gg_i = g_j h$ với $h \in H$. Khi đó $g(g_i \otimes v) = g_j \otimes hv$. Vậy $g$ hoán vị $t$ bản sao của $V$ giống như nó hoán vị các lớp kề, và tác động bên trong chúng bằng một phần tử của $H$.
 
 ::: example ex:hadj-induced-s3 (Từ hai phần tử lên $S_3$)
-Cho $G = S_3$, $H = \{e, (1\,2)\}$ và $V = k$ với mỗi $h \in H$ tác động như phép đồng nhất. Một lớp kề $gH$ được xác định bởi số $g(3)$, nên $e$, $(1\,3)$ và $(2\,3)$ là các đại diện. Đặt $x_i = g \otimes 1$ với đại diện $g$ có $g(3) = i$. Vì mỗi $h$ cố định $V$, $g x_i = x_{g(i)}$. Vậy $\operatorname{Ind}_H^G k$ là $k^3$ với $S_3$ hoán vị các tọa độ. @fig:hadj-induced cho thấy ba bản sao của $V$.
+Cho $G = S_3$, $H = \{e, (1\,2)\}$ và $V = k$ với mỗi $h \in H$ tác động như phép đồng nhất. Hai phần tử $g$ và $g'$ nằm trong cùng một lớp kề của $H$ khi và chỉ khi $g(3) = g'(3)$, nên $e$, $(1\,3)$ và $(2\,3)$ là các đại diện. Đặt $x_i = g \otimes 1$ với đại diện $g$ có $g(3) = i$. Vì mỗi $h$ cố định $V$, $g x_i = x_{g(i)}$. Vậy $\operatorname{Ind}_H^G k$ là $k^3$ với $S_3$ hoán vị các tọa độ. @fig:hadj-induced cho thấy ba bản sao của $V$.
 :::
 
 ::: figure fig:hadj-induced {fig=a6-hadj-induced width=0.85}

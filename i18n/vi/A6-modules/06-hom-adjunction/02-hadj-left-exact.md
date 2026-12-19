@@ -1,7 +1,7 @@
 ---
 title: Tính khớp trái
 source: content/A6-modules/06-hom-adjunction/02-hadj-left-exact.md
-source_hash: "49764b0b"
+source_hash: "c8187e7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Với một $R$-môđun trái $P$, các điều sau là tương đương.
 Với $f \in \operatorname{Hom}(P, C)$, một ánh xạ $g$ với $pg = f$ là một phần tử của $\operatorname{Hom}(P, B)$ với $p_*(g) = f$. Vậy 2 chính là @def:proj-projective. Theo @thm:hadj-left-exact, 2 suy ra 3. Ngược lại, với một toàn ánh $p: B \to C$, dãy $0 \to \ker p \to B \to C \to 0$ khớp, và 3 làm cho $p_*$ là toàn ánh.
 :::
 
-Cùng với @thm:proj-equivalent, giờ ta có năm dạng của tính xạ ảnh. Ví dụ ở trên một lần nữa cho thấy $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$. Trên $\mathbb{Z}/6$, $\mathbb{Z}/2$ là xạ ảnh (@prop:proj-crt-summands). Với toàn ánh $\mathbb{Z}/6 \to \mathbb{Z}/2$, @prop:hadj-cyclic-hom cho $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/6) \cong \{0, 3\}$ và $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, và ánh xạ gửi $3$ đến $1$, nên nó là toàn ánh. Chương 7 nghiên cứu các môđun $N$ mà với chúng $\operatorname{Hom}(-, N)$ giữ các dãy khớp là khớp, đó là các môđun nội xạ.
+Trong @thm:hadj-projective, mục 2 là tính chất nâng của @def:proj-projective, còn mục 3 là mới. Vậy cùng với bốn dạng của @thm:proj-equivalent, giờ ta có năm dạng của tính xạ ảnh. Ví dụ ở trên một lần nữa cho thấy $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$. Trên $\mathbb{Z}/6$, $\mathbb{Z}/2$ là xạ ảnh (@prop:proj-crt-summands). Với toàn ánh $\mathbb{Z}/6 \to \mathbb{Z}/2$, @prop:hadj-cyclic-hom cho $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/6) \cong \{0, 3\}$ và $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, và ánh xạ gửi $3$ đến $1$, nên nó là toàn ánh. Chương 7 nghiên cứu các môđun $N$ mà với chúng $\operatorname{Hom}(-, N)$ giữ các dãy khớp là khớp, đó là các môđun nội xạ.
 
 ::: check chk:hadj-left-exact
 1. Áp dụng $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/3, -)$ cho $0 \to \mathbb{Z} \xrightarrow{3} \mathbb{Z} \to \mathbb{Z}/3 \to 0$. Tính khớp không còn đúng ở đâu?

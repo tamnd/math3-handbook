@@ -1,7 +1,7 @@
 ---
 title: Môđun đối ngẫu
 source: content/A6-modules/06-hom-adjunction/03-hadj-dual.md
-source_hash: "573647de"
+source_hash: "e1c63681"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ như trong @def:dual-evaluation-map. Với một không gian vectơ hữu hạn 
 1. $\mathrm{ev}_M(rm)(\varphi) = \varphi(rm) = r\varphi(m)$. Với $\psi \in N^*$,
 $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mathrm{ev}_N(f(m))(\psi) . $$
 
-2. Với $M = R^n$, ta có $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$, nên $\mathrm{ev}$ gửi cơ sở $e_i$ tới cơ sở đối ngẫu của các $e_j^*$, và nó là một đẳng cấu. Bây giờ cho $F = P \oplus Q \cong R^n$ (@thm:proj-equivalent). Theo phần 1 áp dụng cho các phép nhúng và các phép chiếu, $\mathrm{ev}_F$ là $\mathrm{ev}_P \oplus \mathrm{ev}_Q$ qua $F^{**} \cong P^{**} \oplus Q^{**}$ (@prop:hadj-sums-products). Một ánh xạ $u \oplus v$ là đơn ánh và toàn ánh chỉ khi $u$ và $v$ đều như vậy. Vậy $\mathrm{ev}_P$ là một đẳng cấu.
+2. Với $M = R^n$, ta có $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$, nên $\mathrm{ev}$ gửi cơ sở $e_i$ tới cơ sở đối ngẫu của các $e_j^*$, và nó là một đẳng cấu. Bây giờ cho $M$ hữu hạn sinh và xạ ảnh, và cho $F = M \oplus Q \cong R^n$ (@thm:proj-equivalent). Theo phần 1 áp dụng cho các phép nhúng và các phép chiếu, $\mathrm{ev}_F$ là $\mathrm{ev}_M \oplus \mathrm{ev}_Q$ qua $F^{**} \cong M^{**} \oplus Q^{**}$ (@prop:hadj-sums-products). Một ánh xạ $u \oplus v$ là đơn ánh và toàn ánh chỉ khi $u$ và $v$ đều như vậy. Vậy $\mathrm{ev}_M$ là một đẳng cấu.
 
 3. Viết $A = \mathbb{Z}^r \oplus T$ với $T$ hữu hạn (@cor:snf-abelian-groups). Như ở phần 2, $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. Ánh xạ thứ nhất là một đẳng cấu, và $T^{**} = 0$ vì $T^* = 0$. Vậy $\mathrm{ev}_A$ là toàn ánh với hạt nhân $T$.
 :::
