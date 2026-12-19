@@ -3557,6 +3557,9 @@ symbols:
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
     volume: C3
+    local:
+      - scope: N7/01-banach-spaces
+        meaning: the space of the convergent real sequences, with the sup norm
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -5376,3 +5379,20 @@ symbols:
   - latex: '\bar{E}'
     meaning: the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny
     volume: T4
+  # N7 Functional Analysis, Chapter 1
+  - latex: 'c_0'
+    meaning: the space of the real sequences that tend to 0, with the sup norm
+    concept: c0-space
+    volume: N7
+  - latex: 'c_{00}'
+    meaning: the space of the real sequences with only finitely many terms not 0
+    concept: c0-space
+    volume: N7
+  - latex: 'X/M'
+    meaning: the quotient of a normed space X by a closed subspace M, with the quotient norm
+    concept: quotient-norm
+    volume: N7
+  - latex: 'L_n f'
+    meaning: the broken line through the points (m/2^n, f(m/2^n)), the Faber-Schauder interpolant of level n of f
+    concept: faber-schauder-system
+    volume: N7
