@@ -1,7 +1,7 @@
 ---
 title: Miền giá trị số và tăng trưởng tạm thời
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/07-ept-field.md
-source_hash: "00000000"
+source_hash: "cafd1ca0"
 translator: agent
 reviewed_by: ""
 ---

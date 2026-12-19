@@ -1,7 +1,7 @@
 ---
 title: Giả phổ
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/06-ept-pseudospectra.md
-source_hash: "00000000"
+source_hash: "7309ec3a"
 translator: agent
 reviewed_by: ""
 ---

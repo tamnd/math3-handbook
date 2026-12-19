@@ -1,7 +1,7 @@
 ---
 title: Ma trận chuẩn tắc và không chuẩn tắc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/03-ept-normality.md
-source_hash: "00000000"
+source_hash: "b9993df0"
 translator: agent
 reviewed_by: ""
 ---

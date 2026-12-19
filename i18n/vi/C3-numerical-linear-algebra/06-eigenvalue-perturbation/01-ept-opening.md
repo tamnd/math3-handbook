@@ -1,7 +1,7 @@
 ---
 title: Một ma trận có trị riêng dịch chuyển xa
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/01-ept-opening.md
-source_hash: "00000000"
+source_hash: "18a21d83"
 translator: agent
 reviewed_by: ""
 ---

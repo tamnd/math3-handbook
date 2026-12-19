@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết nhiễu loạn cho trị riêng
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/index.md
-source_hash: "00000000"
+source_hash: "c18a24e3"
 translator: agent
 reviewed_by: ""
 ---

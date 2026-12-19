@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến và góc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/05-ept-subspaces.md
-source_hash: "00000000"
+source_hash: "fb4f0650"
 translator: agent
 reviewed_by: ""
 ---

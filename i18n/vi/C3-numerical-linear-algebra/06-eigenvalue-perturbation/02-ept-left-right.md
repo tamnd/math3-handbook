@@ -1,7 +1,7 @@
 ---
 title: Vectơ riêng trái và phải
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/02-ept-left-right.md
-source_hash: "00000000"
+source_hash: "93094b83"
 translator: agent
 reviewed_by: ""
 ---
