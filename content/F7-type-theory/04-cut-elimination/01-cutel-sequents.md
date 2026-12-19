@@ -23,13 +23,13 @@ $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} 
 The sequents above the line are the *premises* and the one below is the *conclusion*. In a left rule, the formula $A \wedge B$, $A \vee B$ or $A \to B$ of the conclusion is the *principal formula*, and the rule *acts on* it; in a right rule, the right side of the conclusion is principal. The multiset $\Gamma$ is the *context*. A *derivation* is a finite tree of sequents in which each sequent and those just above it are an instance of a rule; it is a derivation of the sequent at its root, the *end sequent*. A sequent is *derivable in LJ* if it has a derivation.
 :::
 
-The right rules are the introductions of natural deduction, with the assumptions written on the left. The left rules do the work of the eliminations: $\mathrm{L}{\wedge}$ says that whatever follows from $A$ and $B$ follows from $A \wedge B$, and $\mathrm{L}{\to}$ says that if $\Gamma$ gives $A$, then $A \to B$ may be replaced by $B$. The left premise of $\mathrm{L}{\to}$ keeps $A \to B$, and no other premise keeps its principal formula; Section 4.6 shows why this matters for a search.
+The right rules are the introductions of natural deduction, with the assumptions written on the left. The left rules do the work of the eliminations: $\mathrm{L}{\wedge}$ says that whatever follows from $A$ and $B$ follows from $A \wedge B$, and $\mathrm{L}{\to}$ says that if $\Gamma$ gives $A$, then $A \to B$ may be replaced by $B$. The left premise of $\mathrm{L}{\to}$ keeps $A \to B$, and no other premise keeps its principal formula; @sec:cutel-g4ip shows why this matters for a search.
 
-Gentzen's own LJ had more rules: rules that add a formula to the left side, remove a second copy of it, or change the order of the formulas [@gentzen1935]. The calculus above has none of them. The order is gone because $\Gamma$ is a multiset, and Section 4.2 shows that the other two can be done without a rule. The calculus in this form is due to Kleene, who called it G3 [@kleene1952], and in [@troelstra2000] it is G3ip. We keep the name LJ for it.
+Gentzen's own LJ had more rules: rules that add a formula to the left side, remove a second copy of it, or change the order of the formulas [@gentzen1935]. The calculus above has none of them. The order is gone because $\Gamma$ is a multiset, and @sec:cutel-structural shows that the other two can be done without a rule. The calculus in this form goes back to Kleene's calculus G3 [@kleene1952], and in [@troelstra2000] it is called G3ip. We keep the name LJ for it.
 
 Here is a derivation of $p \wedge q \Rightarrow q \wedge p$:
 $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q \Rightarrow p}\ \mathrm{Ax}}{p, q \Rightarrow q \wedge p}\ \mathrm{R}{\wedge}}{p \wedge q \Rightarrow q \wedge p}\ \mathrm{L}{\wedge} $$
-Read from the bottom up, it is a search. The sequent $p \wedge q \Rightarrow q \wedge p$ can only end with $\mathrm{L}{\wedge}$ on $p \wedge q$ or with $\mathrm{R}{\wedge}$, and either rule says which premises to look for. Every formula in a premise of a rule of LJ is a subformula of a formula of its conclusion, so the search never has to guess a formula. Section 4.5 draws the consequences of this.
+Read from the bottom up, it is a search. The sequent $p \wedge q \Rightarrow q \wedge p$ can only end with $\mathrm{L}{\wedge}$ on $p \wedge q$ or with $\mathrm{R}{\wedge}$, and either rule says which premises to look for. Every formula in a premise of a rule of LJ is a subformula of a formula of its conclusion, so the search never has to guess a formula. @sec:cutel-consequences draws the consequences of this.
 
 ::: definition def:cutel-height (Height and size)
 The *height* of a derivation is the number of rules on its longest branch, and its *size* is the number of its rules. An axiom $\mathrm{Ax}$ or $\mathrm{L}{\bot}$ by itself has height $1$ and size $1$.
@@ -51,7 +51,7 @@ The function `Id` of the package builds this derivation.
 
 ## A checker for derivations
 
-The package `examples/F7/seq` uses the formulas of `examples/F7/cuho`. A `Sequent` has a slice `Gamma` that it treats as a multiset and a formula `C`, and a `Deriv` has its end sequent, the name of its last rule, the principal formula (the cut formula for the cut of Section 4.2) and the derivations of its premises.
+The package `examples/F7/seq` uses the formulas of `examples/F7/cuho`. A `Sequent` has a slice `Gamma` that it treats as a multiset and a formula `C`, and a `Deriv` has its end sequent, the name of its last rule, the principal formula (the cut formula for the cut of @sec:cutel-structural) and the derivations of its premises.
 
 ::: algorithm alg:cutel-lj (Check a derivation in LJ)
 Input: a derivation $d$. Output: nothing if every step of $d$ is an instance of a rule of LJ, and otherwise a step that is not, with the reason. The premises of a rule are checked before the rule, so the step that is reported has correct steps above it.
@@ -154,7 +154,7 @@ L∧   p ∧ q ⇒ q ∧ p
 Ax at q ⇒ p: the right side is not an atom of the left side
 ```
 
-The first check returns no error, which Go prints as `<nil>`. The second fails at the top, since the checker tests the premises first. Section 4.6 gives the prover that finds derivations, and its command `seq -prove` prints them in the same format.
+The first check returns no error, which Go prints as `<nil>`. The second fails at the top, since the checker tests the premises first. @sec:cutel-g4ip gives the prover that finds derivations, and its command `seq -prove` prints them in the same format.
 
 ::: check chk:cutel-sequents
 1. Give a derivation of $\Rightarrow p \to (q \to p)$ in LJ.

@@ -128,7 +128,7 @@ R→   ⇒ p ∧ q → q
 rules 9, cuts 1
 ```
 
-The left premise of the cut ends with $\mathrm{R}{\wedge}$, the introduction of $q \wedge p$, and the right premise ends with $\mathrm{L}{\wedge}$ acting on $q \wedge p$, the elimination. In general, a detour of the first kind (@def:cuho-detour) is an elimination whose major part is an introduction of the same connective, so its cut has a left premise that ends with the right rule for the cut formula and a right premise that ends with the left rule for it. Section 4.4 calls such a cut *principal*, and removes it by cuts on the parts of the cut formula, as a reduction step removes the detour.
+The left premise of the cut ends with $\mathrm{R}{\wedge}$, the introduction of $q \wedge p$, and the right premise ends with $\mathrm{L}{\wedge}$ acting on $q \wedge p$, the elimination. In general, a detour of the first kind (@def:cuho-detour) is an elimination whose major part is an introduction of the same connective, so its cut has a left premise that ends with the right rule for the cut formula and a right premise that ends with the left rule for it. @sec:cutel-hauptsatz calls such a cut *principal*, and removes it by cuts on the parts of the cut formula, as a reduction step removes the detour.
 
 Not every cut is a detour. The term $\lambda x{:}(p \to q) \wedge (p \to r).\lambda y{:}p.\langle \operatorname{fst} x\, y, \operatorname{snd} x\, y \rangle$ is normal, but its two applications have the major parts $\operatorname{fst} x$ and $\operatorname{snd} x$, which are not variables, and `seq -cut` makes a derivation of $21$ rules with two cuts, on $p \to q$ and on $p \to r$. Their left premises end with $\mathrm{L}{\wedge}$, not with a right rule. Removing them gives a derivation of $11$ rules whose term is the same normal term. The left rules of the sequent calculus can only act on formulas of the left side, while an elimination of natural deduction can act on the conclusion of another elimination; the cuts of the translation make up for this difference.
 
@@ -136,6 +136,6 @@ In the other direction, part 2 of the theorem reads a cut on $D$ as the redex $(
 
 ::: check chk:cutel-translation
 1. How many cuts does the translation make for the term $\lambda x{:}p \to q.\lambda y{:}q \to r.\lambda z{:}p.y (x z)$? Why?
-2. Which term does part 2 of @thm:cutel-translation give for the derivation of $p \wedge q \Rightarrow q \wedge p$ of Section 4.1, with $x_1 : p \wedge q$?
+2. Which term does part 2 of @thm:cutel-translation give for the derivation of $p \wedge q \Rightarrow q \wedge p$ of @sec:cutel-sequents, with $x_1 : p \wedge q$?
 3. A derivation ends with a cut on $p \to p$ whose premises derive $\Rightarrow p \to p$ and $p \to p \Rightarrow p \to p$. Which redex does part 2 give for it?
 :::

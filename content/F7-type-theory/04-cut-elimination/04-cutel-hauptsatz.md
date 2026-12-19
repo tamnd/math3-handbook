@@ -52,7 +52,7 @@ The proof of the lemma is the function `elim`, with the same three cases. Each c
 
 ```go file=examples/F7/seq/cut.go region=cutel-elim
 // elim takes cut-free derivations d1 of Γ ⇒ D and d2 of Γ, D ⇒ C and gives a cut-free derivation of Γ ⇒ C, by the
-// cases of the proof of thm:cutel-hauptsatz: d1 does not end with a rule for D (the cut moves up into d1); d2 does
+// cases of the proof of lem:cutel-cut: d1 does not end with a rule for D (the cut moves up into d1); d2 does
 // not end with a rule for D (the cut moves up into d2); or both do, and the cut is replaced by cuts on the parts
 // of D. Each call is one step; steps counts them.
 func elim(d1, d2 *Deriv, steps *int) *Deriv {
@@ -149,7 +149,7 @@ func Eliminate(d *Deriv) (*Deriv, []CutStep) {
 }
 ```
 
-On the derivation of Section 4.3, `seq -cut` goes on after the derivation with the record of the cut, the cut-free derivation and its term:
+On the derivation of @sec:cutel-translation, `seq -cut` goes on after the derivation with the record of the cut, the cut-free derivation and its term:
 
 ```text
 cut on q ∧ p: premises of 5 and 2 rules, 5 steps, 2 rules after
@@ -184,7 +184,7 @@ $$ r_i = 2 r_{i+1} + 9. $$
 So $r_i + 9 = 2 (r_{i+1} + 9)$, and $r_1 + 9 = 2^n (r_{n+1} + 9) = 10 \cdot 2^n$.
 :::
 
-The command `seq -growth 10` builds $D_n$ for $n = 0, \ldots, 10$, removes its cuts, and also runs the prover of Section 4.6 on $\Gamma_n \Rightarrow q_n$:
+The command `seq -growth 10` builds $D_n$ for $n = 0, \ldots, 10$, removes its cuts, and also runs the prover of @sec:cutel-g4ip on $\Gamma_n \Rightarrow q_n$:
 
 ```text
 n  cuts  rules  cut-free  G4ip
@@ -201,7 +201,7 @@ n  cuts  rules  cut-free  G4ip
 10 10    121    10231     30723
 ```
 
-@fig:cutel-growth plots the three columns. The proposition is about the output of one algorithm. It does not say that every cut-free derivation of $\Gamma_n \Rightarrow q_n$ is large, and we do not prove that here. The derivations that G4ip finds grow faster still, by a factor of about $2.2$ for each $n$, since it splits on the disjunctions without lemmas. Each cut in $D_n$ has an atom as its cut formula, so the growth comes from copying and not from the principal case. With compound cut formulas, and in predicate logic, the growth can be much larger; [@troelstra2000] gives the bounds.
+@fig:cutel-growth plots the three columns. The proposition is about the output of one algorithm. It does not say that every cut-free derivation of $\Gamma_n \Rightarrow q_n$ is large, and we do not prove that here. The derivations that G4ip finds are larger still, and the ratio to the cut-free column grows with $n$ (@exr:cutel-growth-g4ip), since the prover splits on the disjunctions without lemmas. Each cut in $D_n$ has an atom as its cut formula, so the growth comes from copying and not from the principal case. With compound cut formulas, and in predicate logic, the growth can be much larger; [@troelstra2000] gives the bounds.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
 The sizes of three derivations of $\Gamma_n \Rightarrow q_n$, on a logarithmic scale, for $n = 0, \ldots, 10$: the derivation $D_n$ with $n$ cuts ($12n + 1$ rules), the cut-free derivation made from it by @alg:cutel-eliminate ($10 \cdot 2^n - 9$ rules), and the derivation found by the prover G4ip. The values are those printed by `seq -growth 10`.

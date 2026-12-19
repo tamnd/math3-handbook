@@ -101,7 +101,7 @@ func InvImpR(d *Deriv) *Deriv {
 
 The function `acts` tells whether the last rule is a left rule that acts on a given formula. On the axioms the functions fall through to `down`, which leaves an axiom an axiom with the new left side; this is the argument of the proof.
 
-Two rules are missing from the list. The rule $\mathrm{R}{\vee}_1$ is not invertible: $p \vee q \Rightarrow p \vee q$ is derivable by @lem:cutel-identity, but neither $p \vee q \Rightarrow p$ nor $p \vee q \Rightarrow q$ is. The left premise of $\mathrm{L}{\to}$ is not determined by the conclusion either: $p \to q \Rightarrow p \to q$ is derivable, but $p \to q \Rightarrow p$ is not. For $p \vee q \Rightarrow p$, no axiom applies, and the only other rule is $\mathrm{L}{\vee}$, whose premise $q \Rightarrow p$ is the conclusion of no rule at all. For $p \to q \Rightarrow p$, the only rule that applies is $\mathrm{L}{\to}$, whose left premise is $p \to q \Rightarrow p$ again; so a derivation of least height would contain a lower one of the same sequent, which is not possible. A search has to try these rules with backtracking, and Section 4.6 builds on this.
+Two rules are missing from the list. The rule $\mathrm{R}{\vee}_1$ is not invertible: $p \vee q \Rightarrow p \vee q$ is derivable by @lem:cutel-identity, but neither $p \vee q \Rightarrow p$ nor $p \vee q \Rightarrow q$ is. The left premise of $\mathrm{L}{\to}$ is not determined by the conclusion either: $p \to q \Rightarrow p \to q$ is derivable, but $p \to q \Rightarrow p$ is not. For $p \vee q \Rightarrow p$, no axiom applies, and the only other rule is $\mathrm{L}{\vee}$, whose premise $q \Rightarrow p$ is the conclusion of no rule at all. For $p \to q \Rightarrow p$, the only rule that applies is $\mathrm{L}{\to}$, whose left premise is $p \to q \Rightarrow p$ again; so a derivation of least height would contain a lower one of the same sequent, which is not possible. A search has to try these rules with backtracking, and @sec:cutel-g4ip builds on this.
 
 ## Contraction
 
@@ -160,10 +160,10 @@ $$ \dfrac{\Gamma \Rightarrow D \qquad \Gamma, D \Rightarrow C}{\Gamma \Rightarro
 for any multiset $\Gamma$ and formulas $D$ and $C$. The formula $D$ is the *cut formula*. LJ with the cut rule is the calculus LJ + Cut.
 :::
 
-The cut is how a mathematician uses a lemma: prove $D$ from $\Gamma$, then use $D$ with $\Gamma$ to prove $C$. It is sound for the reading of sequents, and it is the rule that makes derivations short. It is also the only rule that breaks the subformula property: the cut formula $D$ does not occur in the conclusion, so a search that reads the cut from the bottom up would have to guess it out of infinitely many formulas. Gentzen's Hauptsatz, in Section 4.4, says that the cut rule is admissible in LJ. Section 4.3 first shows that cuts are what natural deduction makes of its eliminations.
+The cut is how a mathematician uses a lemma: prove $D$ from $\Gamma$, then use $D$ with $\Gamma$ to prove $C$. It is sound for the reading of sequents, and it is the rule that makes derivations short. It is also the only rule that breaks the subformula property: the cut formula $D$ does not occur in the conclusion, so a search that reads the cut from the bottom up would have to guess it out of infinitely many formulas. Gentzen's Hauptsatz, in @sec:cutel-hauptsatz, says that the cut rule is admissible in LJ. @sec:cutel-translation first shows that cuts are what natural deduction makes of its eliminations.
 
 ::: check chk:cutel-structural
-1. Apply weakening by $r$ to the derivation of $p \wedge q \Rightarrow q \wedge p$ of Section 4.1. What changes?
+1. Apply weakening by $r$ to the derivation of $p \wedge q \Rightarrow q \wedge p$ of @sec:cutel-sequents. What changes?
 2. Find a derivation of $p \to q, p \Rightarrow q$ and invert it by part 3 of @prop:cutel-inversion. Which sequent do you get?
 3. Why does the proof of @thm:cutel-admissible need part 3 of @prop:cutel-inversion and not a form of it for the left premise of $\mathrm{L}{\to}$?
 :::

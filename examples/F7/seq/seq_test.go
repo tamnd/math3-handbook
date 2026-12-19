@@ -94,7 +94,7 @@ func TestG4ip(t *testing.T) {
 		if d == nil {
 			refuted++
 			if k := cuho.Countermodel(a, 5); k == nil {
-				t.Logf("%s: no derivation and no countermodel with 5 worlds; failed branch\n%s", a, Branch(f))
+				t.Fatalf("%s: no derivation and no countermodel with 5 worlds; failed branch\n%s", a, Branch(f))
 			}
 			continue
 		}

@@ -9,7 +9,7 @@ import (
 
 // region cutel-elim
 // elim takes cut-free derivations d1 of Γ ⇒ D and d2 of Γ, D ⇒ C and gives a cut-free derivation of Γ ⇒ C, by the
-// cases of the proof of thm:cutel-hauptsatz: d1 does not end with a rule for D (the cut moves up into d1); d2 does
+// cases of the proof of lem:cutel-cut: d1 does not end with a rule for D (the cut moves up into d1); d2 does
 // not end with a rule for D (the cut moves up into d2); or both do, and the cut is replaced by cuts on the parts
 // of D. Each call is one step; steps counts them.
 func elim(d1, d2 *Deriv, steps *int) *Deriv {
