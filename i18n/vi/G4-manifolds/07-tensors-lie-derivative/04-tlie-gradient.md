@@ -22,7 +22,7 @@ Với $\bar{g}$ trên $\mathbb{R}^n$, $g_{ij} = \delta_{ij}$, nên một trườ
 
 ::: definition def:tlie-gradient (Gradient)
 Cho $(M, g)$ là một đa tạp Riemann và $f \in C^\infty(M)$. **Gradient Riemann** của $f$ là trường vectơ trơn $\operatorname{grad} f = (df)^\sharp$. Vậy tại mỗi điểm $p$,
-$$ \langle \operatorname{grad} f(p), v \rangle_g = df_p(v) = v f \qquad \text{for all } v \in T_pM . $$ {#eq:tlie-gradient}
+$$ \langle \operatorname{grad} f(p), v \rangle_g = df_p(v) = v f \qquad \text{với mọi } v \in T_pM . $$ {#eq:tlie-gradient}
 :::
 
 Trong một bản đồ, @eq:tlie-musical và các thành phần $\partial f/\partial x^j$ của $df$ cho
