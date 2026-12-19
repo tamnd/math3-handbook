@@ -1,0 +1,21 @@
+code: N7
+title: Functional Analysis
+slug: functional-analysis
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [N6, A2]
+lean_lib: N7
+chapters:
+  - 01-banach-spaces
+  - 02-hilbert-spaces
+  - 03-bounded-operators
+  - 04-hahn-banach
+  - 05-baire-at-work
+  - 06-lp-duals-reflexivity
+  - 07-weak-topologies
+  - 08-spectrum
+  - 09-compact-fredholm
+  - 10-compact-spectral-theorem
+  - 11-banach-algebras
+  - 12-distributions
