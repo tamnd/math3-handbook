@@ -19,7 +19,7 @@ ALT = ("Twelve boxes in a row labelled X_1 to X_12, followed by dots. Braces und
 
 @figure("p3-indep-grouping", size=(FULL, 1.25), aspect="auto", alt=ALT)
 def grouping(c):
-    shades = (0.25, 0.55, 0.25, 0.55)
+    shades = (0.7, 0.88, 0.7, 0.88)
     for (lo, hi), k in zip(BLOCKS, shades):
         for i in range(lo, hi + 1):
             x = i - 1

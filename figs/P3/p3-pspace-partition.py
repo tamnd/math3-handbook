@@ -31,14 +31,14 @@ def grid(c, colour_of):
 @figure("p3-pspace-partition", size=(FULL, 2.2), panels=2, alt=ALT)
 def partition(a, b):
     grid(a, lambda i, j: "accent" if i == j else ("grey" if i > j else "white"))
-    a.text((4.6, 1.3), "$X = 1$", size="footnotesize")
-    a.text((1.4, 4.7), "$X = -1$", size="footnotesize")
-    a.text((7.3, 6.5), "$X = 0$", pos="right", size="footnotesize")
+    a.text((4.6, 1.3), "$X = 1$", size="footnotesize", halo=True)
+    a.text((1.4, 4.7), "$X = -1$", size="footnotesize", halo=True)
+    a.text((7.3, 6.5), "$X = 0$", pos="right", size="footnotesize", halo=True)
     a.arrow((7.2, 6.5), (5.7, 5.7), width=0.5)
     a.caption = r"$\sigma(X)$: three cells"
     grid(b, lambda i, j: "accent" if i == j else "grey")
-    b.text((4.6, 1.3), "$|X| = 1$", size="footnotesize")
-    b.text((1.4, 4.7), "$|X| = 1$", size="footnotesize")
-    b.text((7.3, 6.5), "$|X| = 0$", pos="right", size="footnotesize")
+    b.text((4.6, 1.3), "$|X| = 1$", size="footnotesize", halo=True)
+    b.text((1.4, 4.7), "$|X| = 1$", size="footnotesize", halo=True)
+    b.text((7.3, 6.5), "$|X| = 0$", pos="right", size="footnotesize", halo=True)
     b.arrow((7.2, 6.5), (5.7, 5.7), width=0.5)
     b.caption = r"$\sigma(|X|)$: two cells"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.24pt" height="154.03pt" viewBox="0 0 362.24 154.03">
 <!-- figure p3-pspace-partition from figs/P3/p3-pspace-partition.py, function partition; fig:pspace-partition -->
-<metadata id="m3-figure">{"name": "p3-pspace-partition", "source": "figs/P3/p3-pspace-partition.py", "function": "partition", "labels": ["fig:pspace-partition"], "sha256": "61fc462d78b59a2be4c08203b5bbc67ee792d3da9d627dc516c49287518613bf", "alt": "Two panels, each a six by six grid of the outcomes of two dice, the first die across and the second up. (a) The cells of the diagonal are in the accent, the cells below it are shaded grey and the cells above it are white; they are labelled X = 0, X = 1 and X = -1. (b) The same grid with the diagonal in the accent and all the other cells grey, labelled |X| = 0 and |X| = 1."}</metadata>
+<metadata id="m3-figure">{"name": "p3-pspace-partition", "source": "figs/P3/p3-pspace-partition.py", "function": "partition", "labels": ["fig:pspace-partition"], "sha256": "7b1f3512ea9852313bd87ce4833c6355b8c2aeef3329ea1a2a48b10f7798c866", "alt": "Two panels, each a six by six grid of the outcomes of two dice, the first die across and the second up. (a) The cells of the diagonal are in the accent, the cells below it are shaded grey and the cells above it are white; they are labelled X = 0, X = 1 and X = -1. (b) The same grid with the diagonal in the accent and all the other cells grey, labelled |X| = 0 and |X| = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -170,6 +170,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="4.221" y="26.795"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 101.51 93.24 L 81.21 93.24 C 80.67 93.24 80.22 93.68 80.22 94.23 L 80.22 100.36 C 80.22 100.91 80.67 101.35 81.21 101.35 L 101.51 101.35 C 102.06 101.35 102.5 100.91 102.5 100.36 L 102.5 94.23 C 102.5 93.68 102.06 93.24 101.51 93.24 Z M 101.51 93.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="81.71" y="99.848"/>
 </g>
@@ -179,6 +180,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="97.328" y="99.848"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 48.58 34.25 L 23.16 34.25 C 22.61 34.25 22.16 34.7 22.16 35.24 L 22.16 41.37 C 22.16 41.92 22.61 42.36 23.16 42.36 L 48.58 42.36 C 49.13 42.36 49.57 41.92 49.57 41.37 L 49.57 35.24 C 49.57 34.7 49.13 34.25 48.58 34.25 Z M 48.58 34.25 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="23.65" y="40.861"/>
 </g>
@@ -189,6 +191,7 @@
 <use xlink:href="#glyph-0-8" x="39.268" y="40.861"/>
 <use xlink:href="#glyph-0-0" x="44.401" y="40.861"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 161.86 3.01 L 141.57 3.01 C 141.02 3.01 140.57 3.45 140.57 4 L 140.57 10.19 C 140.57 10.74 141.02 11.18 141.57 11.18 L 161.86 11.18 C 162.41 11.18 162.85 10.74 162.85 10.19 L 162.85 4 C 162.85 3.45 162.41 3.01 161.86 3.01 Z M 161.86 3.01 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="142.061" y="9.618"/>
 </g>
@@ -310,6 +313,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="196.872" y="26.795"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 295.79 92.18 L 272.24 92.18 C 271.7 92.18 271.25 92.62 271.25 93.17 L 271.25 101.42 C 271.25 101.97 271.7 102.41 272.24 102.41 L 295.79 102.41 C 296.33 102.41 296.78 101.97 296.78 101.42 L 296.78 93.17 C 296.78 92.62 296.33 92.18 295.79 92.18 Z M 295.79 92.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="272.737" y="99.452"/>
 <use xlink:href="#glyph-0-6" x="274.36" y="99.452"/>
@@ -323,6 +327,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="291.603" y="99.452"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 240.26 33.19 L 216.72 33.19 C 216.17 33.19 215.73 33.63 215.73 34.18 L 215.73 42.43 C 215.73 42.98 216.17 43.42 216.72 43.42 L 240.26 43.42 C 240.81 43.42 241.25 42.98 241.25 42.43 L 241.25 34.18 C 241.25 33.63 240.81 33.19 240.26 33.19 Z M 240.26 33.19 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="217.215" y="40.465"/>
 <use xlink:href="#glyph-0-6" x="218.838" y="40.465"/>
@@ -336,6 +341,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="236.081" y="40.465"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 357.76 1.98 L 334.21 1.98 C 333.67 1.98 333.23 2.42 333.23 2.97 L 333.23 11.22 C 333.23 11.77 333.67 12.21 334.21 12.21 L 357.76 12.21 C 358.31 12.21 358.75 11.77 358.75 11.22 L 358.75 2.97 C 358.75 2.42 358.31 1.98 357.76 1.98 Z M 357.76 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="334.711" y="9.253"/>
 <use xlink:href="#glyph-0-6" x="336.335" y="9.253"/>

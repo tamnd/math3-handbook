@@ -40,7 +40,7 @@ ALT = (f"A peaked bell-shaped density over -6 to 6 with heavy tails. The two tai
 @figure("p3-slaw-truncation", size=(FULL * 0.8, 2.0), aspect="auto", alt=ALT)
 def truncation(c):
     c.axes(-6, 6, 0, 0.42, xlabel="x", ylabel="", xticks=[-C, C], yticks=[0.1, 0.2, 0.3],
-           xticklabels=["-c", "c"], origin=(0, 0), over=0.02)
+           xticklabels=["-c", "c"], origin=(-6, 0), over=0.02)
     for s in (-1, 1):
         xs = [s * (C + i * 4 / 80) for i in range(81)]
         c.region([(s * C, 0)] + [(x, f(x)) for x in xs] + [(s * 6, 0)], color="series2")

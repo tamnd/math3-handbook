@@ -74,6 +74,6 @@ def quantile(a, b):
     a.caption = r"from $u$ to $F^{-1}(u)$"
     b.axes(0, 1.05, -0.3, 3.3, xlabel="u", ylabel="F^{-1}(u)", xticks=[0.2, 0.5, 0.7, 1], yticks=[1, 2, 3],
            origin=(0, 0), over=0.08)
-    for g in GRAPH:
-        b.curve([(y, x) for x, y in g if y > 0], color="accent")
+    # F^{-1}: the ramp 5u up to u = 0.2, the jump of F made flat at height 1, then the rest of F turned over
+    b.curve([(0, 0), (0.2, 1), (0.5, 1)] + [(y, x) for x, y in GRAPH[1][:-1]], color="accent")
     b.caption = r"the quantile function $F^{-1}$"

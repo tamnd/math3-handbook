@@ -4,7 +4,8 @@ The exact values: for the spikes X_n = n 1{U < 1/n} the tail mean of X_n at K is
 for every K and the family is not uniformly integrable. For X_n = sqrt(n) 1{U < 1/n} the tail mean is 1/sqrt(n) when
 sqrt(n) > K, so the supremum is 1/sqrt(m) with m = floor(K^2) + 1, about 1/K. For one exponential variable of mean 1
 the tail mean is (K + 1) e^{-K}. The dots are the estimates of P3/integrability (TestUniformIntegrability: 200 000
-draws for each n = 1, 2, 4, ..., 1024) at K = 1, 4, 16. The program checks the exact values at the dots.
+draws for each n = 1, 2, 4, ..., 1024) at K = 1, 4, 16. The second curve takes the supremum over these n, as the
+simulation does, so it is a staircase near the curve 1/sqrt(m). The program checks the exact values at the dots.
 """
 
 import math
@@ -14,6 +15,11 @@ from mhb.figlib import FULL, figure
 
 def sqrt_spike(k):
     return 1 / math.sqrt(math.floor(k * k) + 1)
+
+
+def sqrt_spike_pow2(k):
+    """The supremum over n = 1, 2, 4, ..., 1024 only, the n of the simulation."""
+    return max((1 / math.sqrt(2 ** j) for j in range(11) if math.sqrt(2 ** j) > k), default=0.0)
 
 
 # the simulated suprema over n = 1, 2, 4, ..., 1024 at K = 1, 4, 16, and the exact suprema over the same n
@@ -35,7 +41,7 @@ def ui(c):
            over=0.1)
     ks = [i / 50 for i in range(16 * 50 + 1)]
     c.curve([(0, 1), (16, 1)], color="series1")
-    c.curve([(k, sqrt_spike(k)) for k in ks], color="series2")
+    c.curve([(k, sqrt_spike_pow2(k)) for k in ks], color="series2")
     c.curve([(k, (k + 1) * math.exp(-k)) for k in ks], color="series3")
     for k, s, t in zip(KS, SIM["spike"], SIM["sqrt"]):
         c.point((k, s), color="series1", r=1.4)
@@ -43,4 +49,4 @@ def ui(c):
     c.text((11, 1.0), r"$n\,\mathbf{1}\{U < 1/n\}$", pos="above", size="footnotesize", color="series1")
     c.text((7, 0.16), r"$\sqrt{n}\,\mathbf{1}\{U < 1/n\}$", pos="above right", size="footnotesize",
            color="series2")
-    c.text((2.2, 0.42), "exponential", pos="right", size="footnotesize", color="series3")
+    c.text((1.5, 0.07), "exponential", size="footnotesize", color="series3")

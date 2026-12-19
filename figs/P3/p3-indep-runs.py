@@ -72,6 +72,8 @@ def runs(c):
             stair += [(x, y), (x2, y)]
         c.path(stair, color=col, width=0.9)
         c.curve(mpts, color=col, width=0.6, dash="dashed")
-        side = "right" if cc < 1 else "above left"  # keep the lower label off the axis label
-        c.label((K, cnt), f"c = {cc}", pos=side, size="footnotesize", color=col)
+        if cc < 1:
+            c.label((K, cnt), f"c = {cc}", pos="right", size="footnotesize", color=col)
+        else:  # above both curves of c = 1.2, and off the axis label
+            c.label((K - 0.3, cnt + 8), f"c = {cc}", pos="left", size="footnotesize", color=col)
     c.caption = r"solid: the count of the $A_n$ with $n \le N$; dashed: $\sum_{n \le N} 2^{-r_n}$"
