@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="147.93pt" viewBox="0 0 372.15 147.93">
-<!-- figure p3-chf-table from figs/P3/p3-chf-table.py, function table; no label -->
-<metadata id="m3-figure">{"name": "p3-chf-table", "source": "figs/P3/p3-chf-table.py", "function": "table", "labels": [], "sha256": "fb154fcb2507db602fe092131d65d1ea616a7b75d010f9f2a2b3faac81430a10", "alt": "Two panels. (a) Three even curves with the top 1 at t = 0: a wave sin(t)/t that takes negative values, a narrow bell, and a peak exp(-|t|) with heavier sides. (b) Three curves of modulus for t from 0 to 13: two of them fall and climb back to 1 at 2 pi and at 4 pi, and the third falls toward 0."}</metadata>
+<!-- figure p3-chf-table from figs/P3/p3-chf-table.py, function table; fig:chf-table -->
+<metadata id="m3-figure">{"name": "p3-chf-table", "source": "figs/P3/p3-chf-table.py", "function": "table", "labels": ["fig:chf-table"], "sha256": "fb154fcb2507db602fe092131d65d1ea616a7b75d010f9f2a2b3faac81430a10", "alt": "Two panels. (a) Three even curves with the top 1 at t = 0: a wave sin(t)/t that takes negative values, a narrow bell, and a peak exp(-|t|) with heavier sides. (b) Three curves of modulus for t from 0 to 13: two of them fall and climb back to 1 at 2 pi and at 4 pi, and the third falls toward 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

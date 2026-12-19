@@ -673,6 +673,25 @@ P3 Chapter 5 chose these words. The registry gives tập liên tục, định l�
 | t statistic, level (of a test) | thống kê t, mức ý nghĩa |
 | bisection | phương pháp chia đôi |
 
+P3 Chapter 6 chose these words. The registry gives biến ngẫu nhiên phức, hàm đặc trưng, công thức nghịch đảo, định lý liên tục Lévy, phương pháp Cramér-Wold and định lý Bochner.
+
+| English | Vietnamese |
+|---|---|
+| bounded convergence theorem (@cor:mct-bounded) | định lý hội tụ bị chặn đều, as in N6; the dominated one stays định lý hội tụ bị chặn |
+| empirical characteristic function | hàm đặc trưng thực nghiệm |
+| tail bound, Taylor bound | cận đuôi, cận Taylor |
+| rate $\lambda$ (exponential law) | cường độ $\lambda$, as in P3 Chapter 2 |
+| standard Cauchy | Cauchy chuẩn tắc |
+| fair sign, point mass | dấu cân đối, khối lượng điểm |
+| Pólya's criterion, Pólya's theorem | tiêu chuẩn Pólya, định lý Pólya |
+| midpoint rule, trapezoid rule, Simpson's rule | công thức trung điểm, công thức hình thang, công thức Simpson (as the registry) |
+| sine integral | tích phân sin |
+| lognormal law and its twin | phân phối lôga chuẩn và phân phối song sinh của nó |
+| analytic continuation, radius of convergence | thác triển giải tích, bán kính hội tụ |
+| stable law, infinitely divisible law | phân phối ổn định, phân phối khả phân vô hạn |
+| smoothing inequality, Berry-Esseen bound | bất đẳng thức làm trơn, cận Berry-Esseen |
+| mixture | hỗn hợp |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
