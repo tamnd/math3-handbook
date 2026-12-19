@@ -23,7 +23,7 @@ Let $D = \lambda x.\, x x x$. Reduce $(\lambda x.\, z)(D D)$ by normal order and
 :::
 
 ::: exercise exr:lcalc-exp-zero {level=2}
-1. Show that $\mathsf{exp}\, c_m c_0 \twoheadrightarrow_\beta \lambda x.\, x$, that this is not β-equal to $c_1$, and that $(\lambda x.\, x) F A$ and $c_1 F A$ have the same normal form for all $F$ and $A$.
+1. Show that $\mathsf{exp}\, c_m c_0 \twoheadrightarrow_\beta \lambda x.\, x$ and that this is not β-equal to $c_1$.
 2. Show that $\lambda m n.\, n\, (\mathsf{mult}\, m)\, c_1$ computes $m^n$ for every $n$.
 :::
 
@@ -48,7 +48,7 @@ Show that the translation of a λ-term $M$ into combinators, read as a λ-term b
 :::
 
 ::: exercise exr:lcalc-undecidable {level=3}
-Chapter 6 proves that no program decides, for a register program $e$, whether it halts on the input $0$. Conclude that no program decides whether a closed λ-term has a β-normal form.
+Chapter 6 proves that no program decides, for a register program $e$ and an input $x$, whether $e$ halts on $x$. Conclude that no program decides whether a closed λ-term has a β-normal form.
 :::
 
 ::: exercise exr:lcalc-church1941 {level=4 source=church1941}

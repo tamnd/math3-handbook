@@ -3177,6 +3177,8 @@ symbols:
     local:
       - meaning: the set of the free variables of a λ-term
         scope: F7/01-untyped-lambda
+      - meaning: the set of the free variables of a λ-term
+        scope: F5/05-lambda-calculus
   # S19 Trigonometry, Chapter 11
   - latex: '\arcsin .'
     meaning: the arcsine of y, the angle in [-pi/2, pi/2] whose sine is y
@@ -4240,6 +4242,9 @@ symbols:
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
     volume: F7
+    local:
+      - meaning: the code number of a λ-term in de Bruijn form
+        scope: F5/05-lambda-calculus
   # F7 Type Theory, Chapter 2
   - latex: 'o'
     meaning: a base type of the simply typed λ-calculus, with o', o'' for others
@@ -4862,6 +4867,9 @@ symbols:
     meaning: the Church numeral of n, the term λf x. f^n x
     concept: church-numeral
     volume: F5
+    local:
+      - meaning: the configuration of a register program after i steps of a run
+        scope: F5/04-partial-recursive
   - latex: '\mathsf{Y}'
     meaning: Curry's fixed point combinator λf. (λx. f (x x))(λx. f (x x))
     concept: fixed-point-combinator
@@ -4877,6 +4885,9 @@ symbols:
   - latex: '\mathsf{K}'
     meaning: the combinator λx y. x
     concept: combinator
+    volume: F5
+  - latex: '\mathsf{I}'
+    meaning: the identity combinator λx. x
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'

@@ -2,7 +2,7 @@
 title: "Combinators"
 ---
 
-Bound variables are the hardest part of the calculus. Schönfinkel showed in 1924 that they can be removed: two fixed terms and application suffice.
+Schönfinkel showed in 1924 that they can be removed: two fixed terms and application suffice.
 
 A **combinator** is a closed λ-term. Three of them have names:
 $$ \mathsf{I} = \lambda x.\, x, \qquad \mathsf{K} = \lambda x y.\, x, \qquad \mathsf{S} = \lambda x y z.\, x z (y z). $$ {#eq:lcalc-ski}
@@ -47,10 +47,10 @@ func Bracket(x string, c *CL) *CL {
 }
 ```
 
-The translation is short to write and long to run. $\mathsf{K}$ becomes $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$, with $6$ letters, $c_2$ has $24$, $\mathsf{S}$ has $39$ and $\mathsf{succ}$ has $45$ (@fig:lcalc-ski). A fourth rule, $[x]\, (c\, x) = c$ when $x$ is not in $c$, shortens the output.
+The translation is short to write and long to run. $\mathsf{K}$ becomes $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$, with $6$ letters, $c_2$ has $24$, $\mathsf{S}$ has $39$ and $\mathsf{succ}$ has $45$ (@fig:lcalc-ski). A fourth rule, $[x]\, (c\, x) = c$ when $x$ is not in $c$, shortens the output, but then the result equals $M$ only up to the η-rule $\lambda x.\, c x = c$.
 
 ::: figure fig:lcalc-ski {fig=f5-lcalc-ski width=1.0}
-Left: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ reaches $x$ in $2$ weak steps. Right: the tree of the translation of $c_2 = \lambda f x.\, f (f x)$ into $\mathsf{S}$ and $\mathsf{K}$, with $24$ leaves. Applied to $f$ and $x$ it reaches $f (f x)$ in $21$ weak steps.
+Left: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ reaches $x$ in $2$ weak steps. Right: the tree of the translation of $c_2 = \lambda f x.\, f (f x)$ into $\mathsf{S}$ and $\mathsf{K}$, with $24$ leaves. Applied to $f$ and $x$ it reaches $f (f x)$ in $21$ leftmost outermost weak steps.
 :::
 
 Weak reduction is not β-reduction: $\mathsf{S}\, \mathsf{K}$ is in weak normal form, but as a λ-term it reduces to $\lambda y z.\, z$. Some functional languages compile programs to $\mathsf{S}$ and $\mathsf{K}$ and reduce graphs of them.

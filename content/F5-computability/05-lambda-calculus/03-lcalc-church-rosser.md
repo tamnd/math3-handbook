@@ -31,8 +31,6 @@ Left: one β-step on each side does not close the diamond, since the outer step 
 4. *Tiling.* By step 3, two parallel steps from $M$ meet at $M^*$. Given $M = A_0 \Rightarrow A_1 \Rightarrow \dots \Rightarrow A_m = N_1$ and $M = B_0 \Rightarrow \dots \Rightarrow B_n = N_2$, fill the rectangle of @fig:lcalc-diamond with $m n$ diamonds. Its far corner $P$ is reached from $N_1$ and from $N_2$, and step 1 gives the theorem.
 :::
 
-The triangle of step 3 is Takahashi's form of the proof.
-
 ::: theorem thm:lcalc-unique-normal-form (Consequences of confluence)
 1. If $M =_\beta N$, then $M$ and $N$ have a common reduct: $M \twoheadrightarrow_\beta P$ and $N \twoheadrightarrow_\beta P$ for some $P$.
 2. A term has at most one β-normal form, up to α-equivalence.
@@ -58,7 +56,7 @@ If $M$ has a β-normal form $N$, then normal order reaches $N$ from $M$ in finit
 :::
 
 ::: proof
-A sketch. A reduction is *standard* when no step contracts a redex to the left of one contracted earlier, or a residual of one. By the standardization theorem of Curry and Feys, if $M \twoheadrightarrow_\beta N$, then a standard reduction leads from $M$ to $N$ [@curry1958]. Let $N$ be normal. Its first step contracts the leftmost outermost redex of $M$. A standard reduction could not return to that redex later, and it must be contracted, since $N$ has no redex. The same holds for each later step, so the standard reduction is the normal order reduction.
+A sketch. A reduction is *standard* when no step contracts a residual of a redex that lay to the left of a redex contracted earlier. By the standardization theorem of Curry and Feys, if $M \twoheadrightarrow_\beta N$, then a standard reduction leads from $M$ to $N$ [@curry1958]. Let $N$ be normal, and let $R$ be the leftmost outermost redex of $M$. If the first step contracted another redex, no later step could contract the residual of $R$, which stays, but $N$ has no redex. The same holds for each later step, so the standard reduction is the normal order reduction.
 :::
 
 So normal order stops exactly when the term has a normal form. This is the search that @sec:lcalc-equivalence codes by numbers. The price is speed, since normal order copies unreduced arguments.

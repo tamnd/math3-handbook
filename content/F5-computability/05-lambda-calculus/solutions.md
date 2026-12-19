@@ -23,16 +23,15 @@ title: Solutions
 ::: answer chk:lcalc-numerals
 1. $\mathsf{succ}\, c_1 \to_\beta \lambda f x.\, f (c_1 f x) \to_\beta \lambda f x.\, f ((\lambda x'.\, f x') x) \to_\beta \lambda f x.\, f (f x) = c_2$.
 2. $\mathsf{iszero}\, c_2 \twoheadrightarrow_\beta (\lambda z.\, \mathsf{false})((\lambda z.\, \mathsf{false})\, \mathsf{true}) \to_\beta \mathsf{false}$, and $\mathsf{if}\, \mathsf{false}\, M N \twoheadrightarrow_\beta N$.
-3. $\mathsf{pair}\, c_5 c_6$.
 :::
 
 ::: answer chk:lcalc-fixed-points
-1. $X = \Theta\, (\lambda x.\, x a)$, since $\Theta F =_\beta F (\Theta F) = (\Theta F)\, a$.
+1. $X = \Theta\, (\lambda x.\, x a)$, since $\Theta F =_\beta F (\Theta F) =_\beta (\Theta F)\, a$.
 2. Normal order gives $\mathsf{Y}\, \mathsf{I} \to_\beta W W \to_\beta \mathsf{I} (W W) \to_\beta W W$, a cycle, so by @thm:lcalc-standardization there is no normal form.
 :::
 
 ::: answer chk:lcalc-equivalence
-1. $\lambda x.\, \Omega$: each $(\lambda x.\, \Omega)\, c_n$ reduces only to $\Omega$.
+1. $\lambda x.\, \Omega$: every reduct of $(\lambda x.\, \Omega)\, c_n$ is itself or $\Omega$, and neither is normal.
 2. With $F = \lambda x.\, x$ and $G = \lambda x y z.\, \mathsf{succ}\, z$ in the formula for $H$, it defines addition.
 :::
 
@@ -48,7 +47,7 @@ $\{x, y, z\}$: the $x$ at the end and the $y$ and $z$ in the bodies are free. An
 :::
 
 ::: solution exr:lcalc-first
-$(\lambda y.\, a) b \to_\beta a$, in $2$ steps. Then $(\lambda y.\, \lambda z.\, z)\, a b \to_\beta (\lambda z.\, z) b \to_\beta b$, in $3$ steps: $\mathsf{K}\, \mathsf{I}$ picks the second of two arguments.
+$(\lambda x y.\, x) a b \to_\beta (\lambda y.\, a) b \to_\beta a$, in $2$ steps. Then $(\lambda y.\, \lambda z.\, z)\, a b \to_\beta (\lambda z.\, z) b \to_\beta b$, in $3$ steps: $\mathsf{K}\, \mathsf{I}$ picks the second of two arguments.
 :::
 
 ::: solution exr:lcalc-add
@@ -64,7 +63,7 @@ Normal order gives $z$ in one step. Applicative order reduces $D D \to_\beta D D
 :::
 
 ::: solution exr:lcalc-exp-zero
-1. $\mathsf{exp}\, c_m c_0 \twoheadrightarrow_\beta c_0 c_m \twoheadrightarrow_\beta \lambda x.\, x$, a normal form other than $c_1$, so not β-equal to it. Both $(\lambda x.\, x) F A$ and $c_1 F A$ reduce to $F A$.
+1. $\mathsf{exp}\, c_m c_0 \twoheadrightarrow_\beta c_0 c_m \twoheadrightarrow_\beta \lambda x.\, x$, a normal form other than $c_1$, so not β-equal to it.
 2. $c_n\, (\mathsf{mult}\, c_m)\, c_1 =_\beta (\mathsf{mult}\, c_m)^n c_1 =_\beta c_{m^n}$ by @prop:lcalc-arithmetic, also for $n = 0$.
 :::
 
@@ -75,7 +74,7 @@ Normal order gives $z$ in one step. Applicative order reduces $D D \to_\beta D D
 
 ::: solution exr:lcalc-weak-cr
 1. $M \Rightarrow N_1$ and $M \Rightarrow N_2$, so both reach $M^*$ by step 3 of the proof of @thm:lcalc-church-rosser, and $\Rightarrow$ is contained in $\twoheadrightarrow_\beta$.
-2. Let $b \to a$, $b \to c$, $c \to b$ and $c \to d$. Each pair of one-step reducts meets, but $b$ has the normal forms $a$ and $d$. Newman's lemma needs every reduction to end, and β-reduction does not end on $\Omega$.
+2. Let $b \to a$, $b \to c$, $c \to b$ and $c \to d$. Each pair of one-step reducts meets, but $b$ has the normal forms $a$ and $d$. So the meeting of single steps does not give confluence, and the proof of @thm:lcalc-church-rosser needs parallel reduction.
 :::
 
 ::: solution exr:lcalc-eater
@@ -87,7 +86,7 @@ First show $[x]\, c =_\beta \lambda x.\, c$ by induction on $c$. $\mathsf{S}\, \
 :::
 
 ::: solution exr:lcalc-undecidable
-The proofs of @prop:lcalc-recursive-definable and @thm:murec-normal-form are uniform in the program. So a program turns each register program $e$ into a closed term $F_e$ that λ-defines the function of $e$. Then $F_e c_0$ has a normal form exactly when $e$ halts on $0$. A program that decided normal forms would decide halting.
+The proofs of @prop:lcalc-recursive-definable and @thm:murec-normal-form are uniform in the program. So a program turns each register program $e$ into a closed term $F_e$ that λ-defines the function of $e$. Then $F_e c_x$ has a normal form exactly when $e$ halts on $x$. A program that decided normal forms would decide halting.
 :::
 
 ::: solution exr:lcalc-church1941
@@ -101,7 +100,7 @@ $\mathsf{B} = \mathsf{S}\, (\mathsf{K}\, \mathsf{S})\, \mathsf{K}$: $\mathsf{B} 
 
 ::: solution exr:lcalc-compute
 1. The steps are $12$, $45$, $248$, $1\,525$, $10\,384$ and $78\,831$.
-2. Each value is $A(m, n)$, and the steps grow with it.
+2. For $m = 0, 1, 2, 3$ and $n = 0, \dots, 3$ the steps are $6, 6, 6, 6$; $10, 13, 16, 19$; $17, 33, 55, 83$; and $37, 191, 881, 3\,795$, where $\mathsf{ack}\, c_3 c_3$ reaches $c_{61}$.
 3. $21$ weak steps, against $2$ β-steps for $c_2 f x$.
 :::
 

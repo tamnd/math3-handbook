@@ -13,7 +13,7 @@ The redex may sit anywhere in $P$, even under a $\lambda$. So $(\lambda x.\, x x
 A term with several redexes has several reducts. @fig:lcalc-reduction-graph draws all the terms that $(\lambda x.\, x x)((\lambda y.\, y) z)$ reduces to. Contracting the outer redex first copies the inner one, which must then be contracted twice.
 
 ::: figure fig:lcalc-reduction-graph {fig=f5-lcalc-reduction-graph width=1.0}
-Left: the reduction graph of $(\lambda x.\, x x)((\lambda y.\, y) z)$, with $6$ terms and $7$ steps. Normal order, the outer path, takes $3$ steps to $z z$, and applicative order takes $2$. Right: $\Omega = (\lambda x.\, x x)(\lambda x.\, x x)$ reduces only to itself, and $(\lambda x.\, y)\, \Omega$ reaches $y$ in one step by normal order, while applicative order reduces $\Omega$ for ever.
+Left: the reduction graph of $(\lambda x.\, x x)((\lambda y.\, y) z)$, with $6$ terms and $7$ steps. Normal order, the left path, takes $3$ steps to $z z$, and applicative order takes $2$. Right: $\Omega = (\lambda x.\, x x)(\lambda x.\, x x)$ reduces only to itself, and $(\lambda x.\, y)\, \Omega$ reaches $y$ in one step by normal order, while applicative order reduces $\Omega$ for ever.
 :::
 
 ## Normal forms
@@ -33,15 +33,16 @@ A strategy chooses the redex to contract. Two are standard.
 - *Normal order* contracts the leftmost outermost redex, the one that starts furthest left: functions before arguments.
 - *Applicative order* contracts the leftmost of the redexes that contain no other redex: arguments before functions.
 
-@fig:lcalc-reduction-graph compares them. Applicative order is how most programming languages evaluate a call. Normal order is slower on some terms, but it finds a normal form whenever there is one (@thm:lcalc-standardization).
+@fig:lcalc-reduction-graph compares them. Normal order is slower on some terms, but it finds a normal form whenever there is one (@thm:lcalc-standardization).
 
 ::: algorithm alg:lcalc-reduce (One step of reduction)
 Input: a term $t$ and a strategy, normal or applicative. Output: the term after one step, or "normal" when $t$ is in β-normal form.
 
-1. if $t = \lambda x.\, M$, reduce $M$ one step, and return $\lambda x.\, M'$, or "normal"
+1. if $t = \lambda x.\, M$ and $M$ steps to $M'$, return $\lambda x.\, M'$
 2. if $t = P Q$, the strategy is normal, and $P = \lambda x.\, M$, return $M[Q/x]$
 3. if $t = P Q$, try one step in $P$, then one step in $Q$, and return the first that succeeds
-4. if $t = P Q$ and $P = \lambda x.\, M$, return $M[Q/x]$; otherwise return "normal"
+4. if $t = P Q$ and $P = \lambda x.\, M$, return $M[Q/x]$
+5. return "normal": $t$ is a variable, or no case applied
 :::
 
 ```go file=examples/F5/lambda/reduce.go region=reduce

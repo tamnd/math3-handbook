@@ -7,7 +7,7 @@ Chapters 1 to 4 built three models of computation: register machines, Turing mac
 Numbers are coded as terms that iterate a function, so that $2$ is "apply $f$ twice". Recursion comes from a term $\mathsf{Y}$ with $\mathsf{Y} F = F (\mathsf{Y} F)$. With these two codes the calculus defines exactly the partial recursive functions. This closes the circle of Chapter 4, drawn again in @fig:lcalc-opening, where the dashed arrows of @fig:murec-opening are now solid.
 
 ::: figure fig:lcalc-opening {fig=f5-lcalc-opening width=1.0}
-The four models of the volume. An arrow from one model to another means that every partial function computed in the first is computed in the second, labelled by the result that proves it. The two arrows between the partial recursive functions and the λ-calculus are @prop:lcalc-recursive-definable and the second half of @thm:lcalc-equivalence of this chapter.
+The four models of the volume. An arrow from one model to another means that every partial function computed in the first is computed in the second; its label says how. The two arrows between the partial recursive functions and the λ-calculus are @prop:lcalc-recursive-definable and the second half of @thm:lcalc-equivalence of this chapter.
 :::
 
 Steps may be taken in any order. The Church-Rosser theorem says that the result does not depend on the order, and the standardization theorem that one fixed order finds the result whenever there is one.

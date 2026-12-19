@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - λ-terms are taken up to α-equivalence, and substitution avoids capture (@def:lcalc-term, @prop:lcalc-substitution).
-- A step contracts a redex $(\lambda x.\, M) N$ to $M[N/x]$. A β-normal form has no redex, and $\Omega$ has none (@def:lcalc-beta, @def:lcalc-normal-form, @alg:lcalc-reduce).
+- A step contracts a redex $(\lambda x.\, M) N$ to $M[N/x]$. A β-normal form has no redex, and $\Omega$ has no normal form (@def:lcalc-beta, @def:lcalc-normal-form, @alg:lcalc-reduce).
 - β-reduction is confluent (@thm:lcalc-church-rosser), so normal forms are unique, and normal order finds them (@thm:lcalc-unique-normal-form, @thm:lcalc-standardization).
 - Church numerals carry arithmetic, and the predecessor iterates on pairs (@prop:lcalc-arithmetic, @prop:lcalc-predecessor).
 - Recursion is a fixed point, $\mathsf{Y} F$ or $\Theta F$ (@thm:lcalc-fixed-point, @prop:lcalc-y-combinator).

@@ -35,15 +35,15 @@ ALT = ("Two trees. Left: the numeral two, a node lambda f above a node lambda x 
        "the trees of lambda x. x x and lambda y. y; each leaf has index 0.")
 
 
-def draw(c, t, x0, dx, dy):
+def draw(c, t, x0, dx, dy, bulge=None):
     nodes, edges, binds = l_layout(t, dx, dy)
     P = [(x0 + x, y) for x, y, _, _ in nodes]
     for i, j in edges:
         c.segment(P[i], P[j], color="muted", width=0.5)
-    for i, j in binds:
+    for b, (i, j) in enumerate(binds):
         (xa, ya), (xb, yb) = P[i], P[j]
         side = -1 if xa < xb - 1e-9 else 1
-        mx, my = (xa + xb) / 2 + side * (0.25 + 0.3 * abs(ya - yb)), (ya + yb) / 2
+        mx, my = (xa + xb) / 2 + side * (bulge or {}).get(b, 0.25 + 0.3 * abs(ya - yb)), (ya + yb) / 2
         pts = []
         for k in range(21):
             s = k / 20
@@ -66,6 +66,6 @@ def draw(c, t, x0, dx, dy):
 @figure("f5-lcalc-tree", size=(FULL, 2.4), alt=ALT)
 def tree(c):
     c.view(-0.6, 8.6, -4.6, 0.6)
-    P = draw(c, C2, 0.6, 1.0, 1.0)
+    P = draw(c, C2, 0.6, 1.0, 1.0, bulge={1: 0.3})    # the inner f: between the two @ labels
     c.label(P[0], "c_2", pos="above", size="footnotesize", color="accent", gap=4)
     draw(c, T2, 5.0, 1.0, 1.0)

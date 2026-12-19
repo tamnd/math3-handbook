@@ -30,7 +30,7 @@ Two terms that differ only in the names of their bound variables are said to be 
 The tree of $c_2 = \lambda f x.\, f (f x)$, left, and of $(\lambda x.\, x x)(\lambda y.\, y)$, right. A node $@$ is an application, with the function on the left and the argument on the right. A dashed arc joins each bound occurrence to its $\lambda$, and the number under a leaf is its de Bruijn index.
 :::
 
-The numbers in @fig:lcalc-tree drop names altogether. Replace each bound occurrence by its *de Bruijn index*, the number of $\lambda$ nodes passed on the way up to its binder. Then $\lambda x y.\, x$ and $\lambda y z.\, y$ both become $\lambda\, \lambda\, 1$: two terms are α-equivalent exactly when they have the same tree of indices. The package stores terms this way.
+The numbers in @fig:lcalc-tree drop names altogether. Replace each bound occurrence by its *de Bruijn index*, the number of $\lambda$ nodes passed on the way up to its binder. Then $\lambda x y.\, x$ and $\lambda y z.\, y$ both become $\lambda\, \lambda\, 1$: two terms are α-equivalent exactly when they have the same tree of indices.
 
 ::: algorithm alg:lcalc-parse (Read a term)
 Input: a string such as `\x y. x (y z)`, with `\` for $\lambda$, and a table of named terms. Output: the tree of the term, with de Bruijn indices for the bound variables.
