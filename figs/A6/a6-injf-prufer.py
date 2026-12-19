@@ -14,7 +14,9 @@ from mhb.figlib import FULL, figure
 R = {1: 1.0, 2: 1.7, 3: 2.4}
 H = {k: [Fr(a, 2 ** k) for a in range(2 ** k)] for k in R}
 assert [len(H[k]) for k in R] == [2, 4, 8]
-assert all((2 * x) % 1 in H[k - 1] for k in (2, 3) for x in H[k])       # doubling maps H_(k+1) to H_k
+for k in (2, 3):                                                         # doubling maps H_(k+1) onto H_k, two to one
+    image = [(2 * x) % 1 for x in H[k]]
+    assert sorted(set(image)) == H[k - 1] and all(image.count(y) == 2 for y in H[k - 1])
 chain = [Fr(3, 8)]
 while chain[-1] != 0:
     chain.append((2 * chain[-1]) % 1)

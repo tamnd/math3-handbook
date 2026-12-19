@@ -79,7 +79,7 @@ $$ (N \otimes_R A)^+ = \operatorname{Hom}_{\mathbb{Z}}(N \otimes_R A, \mathbb{Q}
 By part 3 of that theorem, the isomorphisms turn $(1 \otimes f)^+$ into $f^*: \operatorname{Hom}_R(B, N^+) \to \operatorname{Hom}_R(A, N^+)$. By part 2 of @prop:injf-character, $1 \otimes f$ is injective exactly when $(1 \otimes f)^+$ is onto, that is, when $f^*$ is onto. So $1 \otimes f$ is injective for each injective $f$ exactly when each $f^*$ is onto, that is, when $N^+$ is injective.
 :::
 
-For $N = \mathbb{Z}$, $N^+ = \mathbb{Q}/\mathbb{Z}$ is injective, and $\mathbb{Z}$ is flat. For $N = \mathbb{Z}/n$, $N^+ \cong \mathbb{Z}/n$ is not injective, and $\mathbb{Z}/n$ is not flat. For $N = \mathbb{Q}$ the test says that $\mathbb{Q}^+ = \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z})$ is divisible, which is hard to see directly. For a ring that is not commutative, the same proof shows that a left module $N$ is flat exactly when the right module $N^+$ is injective [@lambek1964].
+For $N = \mathbb{Z}$, $N^+ = \mathbb{Q}/\mathbb{Z}$ is injective, and $\mathbb{Z}$ is flat. For $N = \mathbb{Z}/n$, $N^+ \cong \mathbb{Z}/n$ is not injective, and $\mathbb{Z}/n$ is not flat. For $N = \mathbb{Q}$ the test says that $\mathbb{Q}^+ = \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z})$ is divisible. This is also easy to check directly: for $\varphi \in \mathbb{Q}^+$ and $n \geq 1$, the map $\psi(x) = \varphi(x/n)$ has $n\psi = \varphi$. For a ring that is not commutative, the same proof shows that a left module $N$ is flat exactly when the right module $N^+$ is injective [@lambek1964].
 
 ::: check chk:injf-flat
 1. Find an injective map $f$ of abelian groups such that $f \otimes 1$ is not injective on $- \otimes (\mathbb{Z} \oplus \mathbb{Z}/3)$.

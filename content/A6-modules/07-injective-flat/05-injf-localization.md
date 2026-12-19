@@ -4,7 +4,7 @@ title: Localization of modules
 
 ## Fractions with a module on top
 
-In this section and the next, $R$ is a commutative ring. A4 built the ring of fractions $S^{-1}R$ of a domain. We now allow a module on top of the fractions. Take $M = \mathbb{Z}/12$ and let the denominators be the odd integers. A fraction is $m/s$ with $m \in \mathbb{Z}/12$ and $s$ odd. Since $3$ is a denominator, it should become a unit. But $3 \cdot 4 = 0$ in $\mathbb{Z}/12$, so $4/1$ must be $0$. The rule of A4, $m/s = m'/s'$ when $s'm = sm'$, does not make $4/1$ equal to $0/1$, and it is not even transitive here. Indeed $4/1 \sim 12/3$, since $3 \cdot 4 = 1 \cdot 12$. Next $12/3 = 0/3$, since $12 = 0$ in $\mathbb{Z}/12$, and $0/3 \sim 0/1$. But $1 \cdot 4 \neq 1 \cdot 0$. An extra factor $u$ from the denominators repairs this.
+In this section and the next, $R$ is a commutative ring. A4 built the ring of fractions $S^{-1}R$ of a domain. We now allow a module on top of the fractions. Take $M = \mathbb{Z}/12$ and let the denominators be the odd integers. A fraction is $m/s$ with $m \in \mathbb{Z}/12$ and $s$ odd. Since $3$ is a denominator, it should become a unit. But $3 \cdot 4 = 0$ in $\mathbb{Z}/12$, so $4/1$ must be $0$. The rule of A4, $m/s = m'/s'$ when $s'm = sm'$, does not make $4/1$ equal to $0/1$, and it is not even transitive here. Indeed $4/1 \sim 0/3$, since $3 \cdot 4 = 0 = 1 \cdot 0$ in $\mathbb{Z}/12$, and $0/3 \sim 0/1$. But $1 \cdot 4 \neq 1 \cdot 0$. An extra factor $u$ from the denominators repairs this.
 
 ::: definition def:injf-localized-module (Localized module)
 Let $R$ be a commutative ring, $S$ a multiplicative set of $R$, and $M$ an $R$-module. On $M \times S$ put $(m, s) \sim (m', s')$ when $u(s'm - sm') = 0$ for some $u \in S$. The **localized module** $S^{-1}M$ is the set of classes $m/s$ of the pairs, with
@@ -83,7 +83,7 @@ Let $R$ be a commutative ring and $S$ a multiplicative set. For a linear map $f:
 2. Let $f: A \to B$ be injective. By @thm:injf-localization-tensor and the isomorphism $a \otimes x \mapsto x \otimes a$ from $A \otimes S^{-1}R$ to $S^{-1}R \otimes A$, the map $f \otimes 1$ becomes $S^{-1}f$. By part 1, with the exact sequence $0 \to A \to B$, the map $S^{-1}f$ is injective.
 :::
 
-So $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ and $\mathbb{Q}$ are flat $\mathbb{Z}$-modules, and none of them is projective (@exr:injf-zp-not-projective). This gives a second proof that $\mathbb{Q}$ is flat, without @lem:injf-finite.
+So $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ and $\mathbb{Q}$ are flat $\mathbb{Z}$-modules, and none of them is projective (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). This gives a second proof that $\mathbb{Q}$ is flat, without @lem:injf-finite.
 
 ::: check chk:injf-localization
 1. Find the kernel of $\lambda: \mathbb{Z}/18 \to (\mathbb{Z}/18)_{(3)}$, and the group $(\mathbb{Z}/18)_{(3)}$.

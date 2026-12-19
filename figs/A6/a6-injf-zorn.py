@@ -23,7 +23,7 @@ assert all(h(c) + r * e == Fr(c + r, 4) for c in range(-12, 13, 4) for r in rang
 
 ALT = ("Nested rounded regions inside a large region B. The innermost is A, then C 1, then C 2, then C, drawn in "
        "the accent colour as the maximal partial extension. A point b lies in B outside C, and a dashed curve "
-       "around C and b is marked C plus R b. To the right, an arrow h goes from C to E. Under the picture: h of "
+       "around C and b is marked C plus R b. To the right, an arrow h goes from C plus R b to E. Under the picture: h of "
        "c plus r b equals h of c plus r e.")
 
 
@@ -45,5 +45,5 @@ def zorn(c):
            dash="dashed", smooth=True)
     c.label((5.75, 0.55), "C + Rb", pos="right", size="footnotesize", color="accent")
     c.label((8.0, 1.3), "E", pos="center")
-    c.arrow((6.5, 1.3), (7.75, 1.3), width=0.8, label="h", pos="above", at=0.5)
+    c.arrow((5.9, 1.3), (7.75, 1.3), width=0.8, label="h", pos="above", at=0.5)
     c.label((3.2, -0.55), "h(c + rb) = h(c) + re", pos="center", size="footnotesize")

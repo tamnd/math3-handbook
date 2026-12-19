@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.46pt" height="230.96pt" viewBox="0 0 219.46 230.96">
 <!-- figure a6-injf-prufer from figs/A6/a6-injf-prufer.py, function prufer; fig:injf-prufer -->
-<metadata id="m3-figure">{"name": "a6-injf-prufer", "source": "figs/A6/a6-injf-prufer.py", "function": "prufer", "labels": ["fig:injf-prufer"], "sha256": "27bc19df174191b71e91ca6ac8b3cd0eed6291ef554f18fba429946f077eb32f", "alt": "Three circles around one centre, marked H 1, H 2 and H 3 from the inside out. The inner circle has two points, 0 and one half. The middle circle has four points at quarter turns, and the outer circle eight points at eighth turns, labelled 0, 1 over 8, up to 7 over 8. Curved arrows in the accent colour go from 3 over 8 on the outer circle to 3 over 4 on the middle circle, then to one half and then to 0 on the inner circle."}</metadata>
+<metadata id="m3-figure">{"name": "a6-injf-prufer", "source": "figs/A6/a6-injf-prufer.py", "function": "prufer", "labels": ["fig:injf-prufer"], "sha256": "b1008ca9825ee44de9e9515b230bd3c0bbdb308229d6d958edfafec68ac9e5f1", "alt": "Three circles around one centre, marked H 1, H 2 and H 3 from the inside out. The inner circle has two points, 0 and one half. The middle circle has four points at quarter turns, and the outer circle eight points at eighth turns, labelled 0, 1 over 8, up to 7 over 8. Curved arrows in the accent colour go from 3 over 8 on the outer circle to 3 over 4 on the middle circle, then to one half and then to 0 on the inner circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

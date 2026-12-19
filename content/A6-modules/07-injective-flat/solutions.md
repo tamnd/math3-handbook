@@ -50,7 +50,7 @@ title: Solutions
 
 ::: solution exr:injf-z-not-divisible
 1. An extension $g$ would give $2g(1) = g(2) = 1$, but $2g(1) = 0$ in $\mathbb{Z}/2$.
-2. Let $A \neq 0$ have order $n$ and $x \neq 0$ in $A$. Then $ny = 0$ for each $y$, so $ny = x$ has no solution.
+2. Take $x = (1, 0)$. For $y = (a, q)$, $ny = (na, nq) = (0, nq)$, and this is not $x$, since $1 \neq 0$ in $\mathbb{Z}/n$.
 3. $n = 3$ and $x = 1$. If $y = a/2^k$, then $3a = 2^k$, which is not possible.
 :::
 
@@ -79,7 +79,7 @@ title: Solutions
 :::
 
 ::: solution exr:injf-products
-1. Let $i: A \to B$ be injective and $f: A \to \prod_i E_i$. Each coordinate $f_i = \pi_i f$ extends to $g_i: B \to E_i$. The map $g = (g_i)$ has $gi = f$.
+1. Let $i: A \to B$ be injective and $f: A \to \prod_k E_k$. Each coordinate $f_k = \pi_k f$ extends to $g_k: B \to E_k$. The map $g = (g_k)$ has $gi = f$.
 2. Let $E = E' \oplus E''$, with inclusion $\iota$ and projection $\pi$ for $E'$. For $f: A \to E'$, extend $\iota f$ to $g: B \to E$. Then $\pi g$ extends $f$.
 3. $(\mathbb{Q}/\mathbb{Z})^{\mathbb{N}}$ is a product of injective modules. If $\mathbb{Q} \oplus \mathbb{Z}$ were injective, its summand $\mathbb{Z}$ would be injective by part 2.
 :::
@@ -97,8 +97,8 @@ title: Solutions
 :::
 
 ::: solution exr:injf-zp-not-projective
-1. Let $f: \mathbb{Z}_{(p)} \to \mathbb{Z}$ and $a = f(1)$. For each $n$ prime to $p$, $n f(1/n) = a$, so each such $n$ divides $a$, and $a = 0$. Then $s f(r/s) = f(r) = ra = 0$, so $f(r/s) = 0$.
-2. It is flat by part 2 of @prop:injf-localization-exact. If it were projective, it would be free by @thm:proj-pid-free. A nonzero free group has a nonzero coordinate map to $\mathbb{Z}$, against part 1.
+1. Let $f: \mathbb{Z}_{(p)} \to \mathbb{Z}$ and $a = f(1)$. For each $n$ prime to $p$, $n f(1/n) = a$, so each such $n$ divides $a$, and $a = 0$. Then $s f(r/s) = f(r) = ra = 0$, so $f(r/s) = 0$. For $\mathbb{Z}[1/2]$, use $n = 2^k$ for all $k$ in the same way.
+2. It is flat by part 2 of @prop:injf-localization-exact. Suppose that it is projective. By @thm:proj-equivalent it is a direct summand of a free group, and some coordinate function of that free group is nonzero on it. This gives a nonzero map to $\mathbb{Z}$, against part 1. The same proof works for $\mathbb{Z}[1/2]$.
 3. $py = 1$ has no solution: $y = a/s$ with $p \nmid s$ would give $pa = s$. So $\mathbb{Z}_{(p)}$ is not divisible, and part 1 of @thm:injf-pid-divisible ends the proof.
 :::
 
@@ -130,7 +130,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 ::: solution exr:injf-hom-local
 1. If $f/s = f'/s'$, then $u(s'f - sf') = 0$ for some $u \in S$. Then $u(s'f(m) - sf'(m)) = 0$, so $f(m)/(st) = f'(m)/(s't)$. If $m/t = m'/t'$ with $v(t'm - tm') = 0$, apply $f$ to get $f(m)/(st) = f(m')/(st')$. The map is linear in the same way.
 2. Both sides are additive in $M$, and $\theta$ respects finite sums, so it is enough to take $M = R$. Then $\operatorname{Hom}_R(R, N) \cong N$ by $f \mapsto f(1)$, and $\operatorname{Hom}_{S^{-1}R}(S^{-1}R, S^{-1}N) \cong S^{-1}N$ in the same way. Under these, $\theta$ is the identity of $S^{-1}N$.
-3. $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$, so the left side is $0$. The right side is $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q}, \mathbb{Q}) \cong \mathbb{Q}$, by part 1 of @exr:injf-local-groups.
+3. $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$, so the left side is $0$. For $S = \mathbb{Z} \setminus \{0\}$, $S^{-1}\mathbb{Q} = \mathbb{Q}$, since each $s$ is already a unit of $\mathbb{Q}$. So the right side is $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q}, \mathbb{Q}) \cong \mathbb{Q}$.
 :::
 
 ::: solution exr:injf-flat-local

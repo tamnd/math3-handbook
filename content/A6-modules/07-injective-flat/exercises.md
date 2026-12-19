@@ -10,7 +10,7 @@ title: Exercises
 
 ::: exercise exr:injf-z-not-divisible {level=1}
 1. Let $f: 2\mathbb{Z} \to \mathbb{Z}/2$ be the map with $f(2) = 1$. Show that $f$ does not extend to $\mathbb{Z}$.
-2. Show that a nonzero finite abelian group is not divisible.
+2. Let $n \geq 2$. Show that $\mathbb{Z}/n \oplus \mathbb{Q}$ is not divisible.
 3. Find $n \geq 1$ and $x \in \mathbb{Z}[1/2]$ such that $ny = x$ has no solution in $\mathbb{Z}[1/2]$.
 :::
 
@@ -63,8 +63,8 @@ Let $p$ be a prime.
 :::
 
 ::: exercise exr:injf-zp-not-projective {level=2}
-1. Show that $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}_{(p)}, \mathbb{Z}) = 0$.
-2. Show that $\mathbb{Z}_{(p)}$ is a flat $\mathbb{Z}$-module that is not projective.
+1. Show that $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}_{(p)}, \mathbb{Z}) = 0$ and $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[1/2], \mathbb{Z}) = 0$.
+2. Show that $\mathbb{Z}_{(p)}$ and $\mathbb{Z}[1/2]$ are flat $\mathbb{Z}$-modules that are not projective.
 3. Show that $\mathbb{Z}_{(p)}$ is not an injective $\mathbb{Z}$-module.
 :::
 
