@@ -1,0 +1,13 @@
+key: troelstra2000
+type: book
+authors: [A. S. Troelstra, H. Schwichtenberg]
+title: Basic Proof Theory
+publisher: Cambridge University Press
+series: Cambridge Tracts in Theoretical Computer Science
+volume: 43
+edition: 2
+year: 2000
+isbn: 978-0-521-77911-1
+doi: 10.1017/CBO9781139168717
+open: false
+note: The reference book on the systems of natural deduction, sequent calculi and Hilbert systems and their translations. It names the calculi G1, G2 and G3 with their classical, intuitionistic and minimal variants, proves cut elimination and normalization with bounds on the size, and treats G4ip and interpolation.

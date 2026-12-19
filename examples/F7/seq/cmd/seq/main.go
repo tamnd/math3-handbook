@@ -2,8 +2,8 @@
 // derivation or a failed branch; with -lj it also turns the derivation into LJ and removes the cuts; with -cut it
 // translates a closed proof term into LJ, prints the derivation with its cuts, the trace of Eliminate and the
 // cut-free result with its term; with -interpolate it prints an interpolant of Γ1 | Γ2 ⇒ C; with -lk it runs the
-// classical prover; with -growth it prints the sizes for the family of Section 4.4; with -twenty it compares G4ip with the
-// search of Chapter 3 on the twenty formulas of Exercise exr:cuho-twenty.
+// classical prover; with -growth it prints the sizes for the family of Section 4.4; with -twenty it compares G4ip
+// with the search of Chapter 3 on the twenty formulas of Exercise exr:cuho-twenty.
 package main
 
 import (

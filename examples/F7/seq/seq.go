@@ -140,6 +140,7 @@ func same(g, h []*P) bool {
 	return Sequent{g, cuho.Falsum()}.key() == Sequent{h, cuho.Falsum()}.key()
 }
 
+// region cutel-check
 // Check tests that every step of d is an instance of a rule of LJ, and gives the first step that is not.
 func Check(d *Deriv) error {
 	for _, p := range d.Prem {
@@ -150,7 +151,7 @@ func Check(d *Deriv) error {
 	return checkStep(d)
 }
 
-// checkStep tests the last step of d alone.
+// checkStep tests the last step of d, and not its premises.
 func checkStep(d *Deriv) error {
 	g, c := d.Seq.Gamma, d.Seq.C
 	bad := func(why string) error { return fmt.Errorf("%s at %s: %s", d.Rule, d.Seq, why) }
@@ -219,3 +220,5 @@ func checkStep(d *Deriv) error {
 	}
 	return nil
 }
+
+// endregion

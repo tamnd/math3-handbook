@@ -1,0 +1,10 @@
+key: negri2001
+type: book
+authors: [Sara Negri, Jan von Plato]
+title: Structural Proof Theory
+publisher: Cambridge University Press
+year: 2001
+isbn: 978-0-521-79307-0
+doi: 10.1017/CBO9780511527340
+open: false
+note: With an appendix by Aarne Ranta. A textbook on sequent calculi in the form G3, in which weakening and contraction are admissible and cut elimination is proved by induction on the cut formula and the heights, as in this chapter. It treats the contraction-free calculus for intuitionistic logic and the relation of sequent calculus to natural deduction.

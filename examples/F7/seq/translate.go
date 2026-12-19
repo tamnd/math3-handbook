@@ -31,9 +31,9 @@ func Id(g []*P, a *P) *Deriv {
 
 // region cutel-from-nd
 // FromTerm turns a proof term m of type C in the context g, a natural deduction derivation written as a term, into
-// a derivation of Γ ⇒ C in LJ, where Γ lists the types of g. An introduction becomes a right rule. An elimination
-// becomes a cut on its major premise followed by the left rule for it, so that every detour of m becomes a cut on
-// a formula that a right rule has just made.
+// a derivation of Γ ⇒ C in LJ, where Γ lists the types of g. An introduction becomes a right rule, and an
+// elimination becomes the left rule for its major premise. If the major premise is not a variable, a cut on its
+// type comes first, so that every detour of m becomes a cut on a formula that a right rule has just made.
 func FromTerm(g cuho.Context, m *cuho.Term) (*Deriv, error) {
 	if _, err := cuho.TypeOf(g, m); err != nil {
 		return nil, err
