@@ -60,7 +60,7 @@ $$ \int_{S^2} \omega = \int_0^{2\pi} \int_0^\pi \sin\varphi \, d\varphi \, d\the
 The chart $\varphi_N$ gives the same number with more work. It misses only the north pole, it is negative, and @eq:dfm-area-stereo gives $\int_{S^2} \omega = -\int_{\mathbb{R}^2} \big(-4(1 + u^2 + v^2)^{-2}\big) \, du \, dv = 2\pi \int_0^\infty 4 r (1 + r^2)^{-2} \, dr = 4\pi$.
 
 ::: figure fig:stk-partition-integral {fig=g4-stk-partition-integral width=1.0}
-The integral as a sum over charts. (a) The sphere with the function $\rho_N$ of the partition of unity, $1$ below $z = -1/2$ and $0$ above $z = 1/2$, as a shading. (b) The integrand of $\rho_N \omega$ in the chart $\varphi_N$, supported in the disc $u^2 + v^2 \le 3$. (c) The integrand of $\rho_S \omega$ in the chart $\varphi_S$. Each part is $2\pi$, and the sum is $4\pi$.
+The integral as a sum over charts. (a) The sphere with the function $\rho_N$ of the partition of unity, $1$ below $z = -1/2$ and $0$ above $z = 1/2$, as a shading. (b) The size of the integrand of $\rho_N \omega$ in the chart $\varphi_N$ as a shading, supported in the disc $u^2 + v^2 \le 3$. (c) The same integrand times $r$, against $r = \sqrt{u^2 + v^2}$. The area under the curve is $1$, so the part of $\rho_N \omega$ is $2\pi$. The part of $\rho_S \omega$ in $\varphi_S$ is the same by the symmetry $z \mapsto -z$, and the sum is $4\pi$.
 :::
 
 ::: proposition prop:stk-torus-area (The area of the torus)
