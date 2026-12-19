@@ -1,7 +1,7 @@
 ---
 title: Phân phối có điều kiện chính quy
 source: content/P3-probability-theory/09-conditional-expectations/06-cexp-regular.md
-source_hash: "9e8b7195"
+source_hash: "469f59c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Với mỗi số hữu tỉ $q$, chọn một phiên bản của $\mathbb{P}(X \
 2. $g_{q + 1/n}(Y) \to g_q(Y)$ khi $n \to \infty$;
 3. $g_{-n}(Y) \to 0$ và $g_n(Y) \to 1$ khi $n \to \infty$.
 
-Với phần 2, các hàm chỉ thị của $\{X \le q + 1/n\}$ giảm về hàm chỉ thị của $\{X \le q\}$, và định lý hội tụ bị trội áp dụng được. Phần 3 tương tự. Đây là một họ đếm được các điều kiện. Gọi $N \in \mathcal{E}$ là tập các $y$ tại đó một trong các bất đẳng thức $g_q(y) \le g_r(y)$ hoặc một trong các giới hạn không đúng. Tập này đo được, vì mỗi điều kiện là một điều kiện đo được trên một họ đếm được các hàm đo được, và $\mathbb{P}_Y(N) = 0$.
+Với phần 2, các hàm chỉ thị của $\{X \le q + 1/n\}$ giảm về hàm chỉ thị của $\{X \le q\}$, và định lý hội tụ bị trội có điều kiện áp dụng được (@prop:cexp-convergence). Phần 3 tương tự. Đây là một họ đếm được các điều kiện. Gọi $N \in \mathcal{E}$ là tập các $y$ tại đó một trong các bất đẳng thức $g_q(y) \le g_r(y)$ hoặc một trong các giới hạn không đúng. Tập này đo được, vì mỗi điều kiện là một điều kiện đo được trên một họ đếm được các hàm đo được, và $\mathbb{P}_Y(N) = 0$.
 
 Với $y \notin N$, đặt $F(y, x) = \inf_{q > x} g_q(y)$. Theo ba điều kiện trên, $F(y, \cdot)$ không giảm, liên tục phải, và dần tới $0$ và $1$ tại $-\infty$ và $\infty$. Vậy theo N6, @thm:omeas-stieltjes, nó là hàm phân phối của một phân phối duy nhất $\kappa(y, \cdot)$. Với $y \in N$, cho $\kappa(y, \cdot)$ là khối lượng điểm tại $0$.
 
@@ -63,7 +63,7 @@ Một phân phối có điều kiện chính quy cho phép ta tính mọi kỳ v
 
 ::: theorem thm:cexp-disintegration (Phép phân rã)
 Cho $\kappa$ là một phân phối có điều kiện chính quy của $X$ khi biết $Y$, và cho $f \colon E \times D \to \mathbb{R}$ đo được đối với $\mathcal{E} \otimes \mathcal{D}$. Nếu $f \ge 0$ hoặc $f(Y, X)$ khả tích, thì
-$$ \mathbb{E}[f(Y, X)] = \int_E \int_D f(y, x) \, \kappa(y, dx) \, \mathbb{P}_Y(dy) , $$ {#eq:cexp-disintegration}
+$$ \mathbb{E}[f(Y, X)] = \int_E \int_D f(y, x) \, \kappa(y, dx) \, \mathbb{P}_Y(dy) . $$ {#eq:cexp-disintegration}
 Nếu $f(Y, X)$ khả tích, thì $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$, với $h(y) = \int_D f(y, x) \, \kappa(y, dx)$ ở nơi $\int_D \lvert f(y, x) \rvert \, \kappa(y, dx) < \infty$ và $h(y) = 0$ trên phần còn lại của $E$, một tập $\mathbb{P}_Y$-không đáng kể.
 :::
 

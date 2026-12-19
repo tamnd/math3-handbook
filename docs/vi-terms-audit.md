@@ -786,6 +786,35 @@ P3 Chapter 9 (conditional expectation) chose these words. The registry gives xá
 | strongly measurable | đo được mạnh |
 | in the wide sense (Doob) | theo nghĩa rộng |
 
+P3 Chapter 10 (martingales) chose these words. The registry gives bộ lọc, thích nghi, martingale, martingale dưới, martingale trên, khả đoán, phép biến đổi martingale, thời điểm dừng, σ-đại số của quá khứ, quá trình dừng, định lý dừng tùy chọn, phân tích Doob, bất đẳng thức cực đại Doob, bất đẳng thức $L^p$ của Doob and bất đẳng thức Azuma-Hoeffding.
+
+| English | Vietnamese |
+|---|---|
+| fair game | trò chơi công bằng |
+| fair walk, stopped walk | bước ngẫu nhiên công bằng, bước ngẫu nhiên dừng |
+| doubling strategy, betting strategy, betting system | chiến lược gấp đôi, chiến lược đặt cược, hệ thống đặt cược |
+| stake, round, gain | tiền cược, ván, lãi |
+| gambler, a casino of gamblers | con bạc, một sòng bạc đầy con bạc |
+| gambler's ruin, ruin probability | bài toán phá sản của con bạc, xác suất phá sản |
+| increment, bounded increments, bounded differences | số gia, số gia bị chặn, hiệu bị chặn |
+| compensator | quá trình bù |
+| natural filtration | bộ lọc tự nhiên |
+| hitting time, exit time | thời điểm chạm, thời điểm thoát |
+| Wald's identities | các đẳng thức Wald |
+| Pólya's urn | bình Pólya |
+| overlap (of a word) | độ chồng |
+| waiting time of a word | thời gian chờ một từ |
+| empty bins, bin | các hộp rỗng, hộp |
+| chromatic number, independence number | sắc số, số độc lập |
+| longest common subsequence | dãy con chung dài nhất |
+| McDiarmid's inequality, Hoeffding's lemma | bất đẳng thức McDiarmid, bổ đề Hoeffding |
+| running maximum | cực đại tích lũy |
+| predictable quadratic variation | biến phân bậc hai khả đoán |
+| drift, overshoot | độ trôi, phần vượt quá |
+| discrete stochastic integral | tích phân ngẫu nhiên rời rạc |
+| house edge, bold play | lợi thế của nhà cái, lối chơi táo bạo |
+| Doob's semi-martingale, lower semi-martingale | kept in English inside quotation marks |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

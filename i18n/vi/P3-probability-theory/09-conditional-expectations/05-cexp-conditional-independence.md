@@ -1,7 +1,7 @@
 ---
 title: Độc lập có điều kiện
 source: content/P3-probability-theory/09-conditional-expectations/05-cexp-conditional-independence.md
-source_hash: "05c6633e"
+source_hash: "65923e69"
 translator: agent
 reviewed_by: ""
 ---
