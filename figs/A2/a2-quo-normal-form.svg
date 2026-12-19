@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.37pt" height="168.64pt" viewBox="0 0 177.37 168.64">
 <!-- figure a2-quo-normal-form from figs/A2/a2-quo-normal-form.py, function normal_form; fig:quo-normal-form -->
-<metadata id="m3-figure">{"name": "a2-quo-normal-form", "source": "figs/A2/a2-quo-normal-form.py", "function": "normal_form", "labels": ["fig:quo-normal-form"], "sha256": "4392e5a7ad837b05bf755e62307fa56e0aba891cc239a97d66484b68b80f4a0b", "alt": "A five by five grid of points, coloured in five colours, one for each coset of the line W through (1, 2). Each colour has one point in the left column x = 0, drawn with a ring: the normal form of the coset. The points of W, the coset of 0, are black."}</metadata>
+<metadata id="m3-figure">{"name": "a2-quo-normal-form", "source": "figs/A2/a2-quo-normal-form.py", "function": "normal_form", "labels": ["fig:quo-normal-form"], "sha256": "b638fe69207df77276e0c5e52fd1e26fa9caca24edfee5354f5f9db339c56a21", "alt": "A five by five grid of points, coloured in five colours, one for each coset of the line W through (1, 2). Each colour has one point in the left column x = 0, drawn with a ring: the normal form of the coset. The points of W, the coset of 0, are black."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,8 +96,9 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="142.27" y="157.662"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 14.49 144.61 L 9.8 144.61 C 9.25 144.61 8.81 145.05 8.81 145.6 L 8.81 151.52 C 8.81 152.07 9.25 152.51 9.8 152.51 L 14.49 152.51 C 15.04 152.51 15.48 152.07 15.48 151.52 L 15.48 145.6 C 15.48 145.05 15.04 144.61 14.49 144.61 Z M 14.49 144.61 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="21.089" y="156.927"/>
+<use xlink:href="#glyph-1-4" x="10.299" y="150.942"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="10.299" y="122.013"/>

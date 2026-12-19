@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.49pt" height="162.31pt" viewBox="0 0 349.49 162.31">
 <!-- figure a2-dual-basis-skew from figs/A2/a2-dual-basis-skew.py, function skew; fig:dual-basis-skew -->
-<metadata id="m3-figure">{"name": "a2-dual-basis-skew", "source": "figs/A2/a2-dual-basis-skew.py", "function": "skew", "labels": ["fig:dual-basis-skew"], "sha256": "4e6e49fecfb28361008926cf13cafbe221353719cf8bbc5e260c2d64ba9a5601", "alt": "Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn from the origin. Panel (a) draws the level lines of phi1 = x - y, parallel to b2; b2 lies on the line 0 and b1 ends on the line 1. Panel (b) draws the level lines of phi2 = -x + 2y, parallel to b1; b1 lies on the line 0 and b2 ends on the line 1."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-basis-skew", "source": "figs/A2/a2-dual-basis-skew.py", "function": "skew", "labels": ["fig:dual-basis-skew"], "sha256": "4181fa214f8715ee0a6f6b2894ce09eb6007baa8b228f6638f57c1a634e556f3", "alt": "Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn from the origin. Panel (a) draws the level lines of phi1 = x - y, parallel to b2; b2 lies on the line 0 and b1 ends on the line 1. Panel (b) draws the level lines of phi2 = -x + 2y, parallel to b1; b1 lies on the line 0 and b2 ends on the line 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,29 +197,31 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="264.79" y="72.927"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 231.5 110.57 L 210.13 110.57 C 209.59 110.57 209.14 111.02 209.14 111.56 L 209.14 119.26 C 209.14 119.81 209.59 120.25 210.13 120.25 L 231.5 120.25 C 232.05 120.25 232.49 119.81 232.49 119.26 L 232.49 111.56 C 232.49 111.02 232.05 110.57 231.5 110.57 Z M 231.5 110.57 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="211.279" y="110.307"/>
+<use xlink:href="#glyph-1-1" x="210.63" y="116.899"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="215.144" y="111.974"/>
+<use xlink:href="#glyph-2-1" x="214.495" y="118.566"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="220.612" y="110.307"/>
+<use xlink:href="#glyph-1-2" x="219.963" y="116.899"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="227.953" y="110.307"/>
+<use xlink:href="#glyph-1-0" x="227.304" y="116.899"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 231.27 97.16 L 209.91 97.16 C 209.36 97.16 208.91 97.61 208.91 98.15 L 208.91 105.84 C 208.91 106.38 209.36 106.83 209.91 106.83 L 231.27 106.83 C 231.82 106.83 232.26 106.38 232.26 105.84 L 232.26 98.15 C 232.26 97.61 231.82 97.16 231.27 97.16 Z M 231.27 97.16 "/>
+<g fill="#b45309">
+<use xlink:href="#glyph-1-1" x="210.404" y="103.476"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="211.053" y="96.892"/>
+<use xlink:href="#glyph-2-1" x="214.269" y="105.142"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="214.918" y="98.558"/>
+<use xlink:href="#glyph-1-2" x="219.737" y="103.476"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="220.387" y="96.892"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-1-3" x="227.728" y="96.892"/>
+<use xlink:href="#glyph-1-3" x="227.078" y="103.476"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="329.239" y="58.986"/>

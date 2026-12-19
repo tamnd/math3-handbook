@@ -34,7 +34,7 @@ def backward_error(c):
         c.circle(ctr, R, fill=tint("accent", 0.9), color="muted", width=style.CONSTR)
         c.text((ctr[0], ctr[1] - R), name, pos="below", size="footnotesize")
     c.arrow(X, Y, color="ink", label="f", pos="above", at=0.5)
-    c.arrow(X, YH, color="accent", width=style.CONSTR, label=r"\text{algorithm}", pos="above", at=0.62)
+    c.arrow(X, YH, color="accent", width=style.CONSTR, label=r"\text{algorithm}", pos="above", at=0.54)
     c.arrow(XH, YH, color="ink", label="f", pos="below", at=0.5)
     for p, t, pos in [(X, "x", "above left"), (XH, r"\hat{x}", "below left"), (Y, "y", "above right"),
                       (YH, r"\hat{y}", "below right")]:

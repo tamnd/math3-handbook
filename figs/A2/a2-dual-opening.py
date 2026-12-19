@@ -41,6 +41,6 @@ def opening(c):
         c.path(pts, color=col, width=style.VECTOR if k in (0, 3) else style.CTRL)
         if -1 <= k <= 4:
             c.label(pts[-1], str(k), pos="right", color=col, size="footnotesize")
-    c.arrow((0, 0), V, color="series1", width=style.CURVE, label="v", pos="above left")
+    c.arrow((0, 0), V, color="series1", width=style.CURVE, label="v", pos="right", at=0.75)
     c.arrow((0, 0), U, color="series2", width=style.CURVE, label="u", pos="below")
     c.label((X1, Y1), r"\varphi(x, y) = x + 2y", pos="below left", size="footnotesize")

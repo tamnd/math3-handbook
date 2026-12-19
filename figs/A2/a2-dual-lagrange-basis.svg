@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="161.79pt" viewBox="0 0 301.87 161.79">
 <!-- figure a2-dual-lagrange-basis from figs/A2/a2-dual-lagrange-basis.py, function lagrange; fig:dual-lagrange-basis -->
-<metadata id="m3-figure">{"name": "a2-dual-lagrange-basis", "source": "figs/A2/a2-dual-lagrange-basis.py", "function": "lagrange", "labels": ["fig:dual-lagrange-basis"], "sha256": "edab348b482c78fc9404b081dd9b464a37f75bee981a8e0244ca45f11323d2f6", "alt": "Four cubic curves over the interval from 0 to 3, one in each colour. The curve l i passes through the point (i, 1) and through the points (k, 0) at the three other nodes. The four peaks at height 1 are marked, and the nodes 0, 1, 2, 3 are marked on the x axis."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-lagrange-basis", "source": "figs/A2/a2-dual-lagrange-basis.py", "function": "lagrange", "labels": ["fig:dual-lagrange-basis"], "sha256": "3bf08204fb68a7b95921d439a7660edfb1dfe21662a1a01cc75085d4e61f66a6", "alt": "Four cubic curves over the interval from 0 to 3, one in each colour. The curve l i passes through the point (i, 1) and through the points (k, 0) at the three other nodes. The four peaks at height 1 are marked, and the nodes 0, 1, 2, 3 are marked on the x axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -95,8 +95,9 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="22.343" y="44.402"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 27.59 104.87 L 22.89 104.87 C 22.34 104.87 21.9 105.31 21.9 105.86 L 21.9 111.79 C 21.9 112.34 22.34 112.79 22.89 112.79 L 27.59 112.79 C 28.14 112.79 28.59 112.34 28.59 111.79 L 28.59 105.86 C 28.59 105.31 28.14 104.87 27.59 104.87 Z M 27.59 104.87 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="23.107" y="111.499"/>
+<use xlink:href="#glyph-1-2" x="23.39" y="111.215"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="244.131" y="112.121"/>
@@ -114,10 +115,10 @@
 <use xlink:href="#glyph-2-1" x="93.687" y="38.729"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-2" x="173.327" y="36.849"/>
+<use xlink:href="#glyph-0-2" x="161.857" y="36.849"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-2" x="175.055" y="38.729"/>
+<use xlink:href="#glyph-2-2" x="163.585" y="38.729"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-0-2" x="243.847" y="44.145"/>

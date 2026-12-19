@@ -45,7 +45,8 @@ def projections(*cs):
         c.axes3(length=(1.6, 3.4, 3.4), labels=("x", "y", "z"))
         pts = shadow(drop)
         c.polygon3(pts, fill="accent", k=0.6, opacity=0.85, edge="accent")
-        c.label(sum(pts) / 4, area, pos="center", size="footnotesize")
+        # the shadow on the plane xy is too thin to hold its number, so that number goes below it
+        c.label(sum(pts) / 4, area, pos="below" if drop == 2 else "center", size="footnotesize")
         for i in range(4):
             c.segment3(CORNERS[i], CORNERS[(i + 1) % 4], color="ink", width=style.CTRL, dash="dashed")
             if drop != 0 or i:

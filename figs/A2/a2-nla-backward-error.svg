@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.52pt" height="98.5pt" viewBox="0 0 364.52 98.5">
 <!-- figure a2-nla-backward-error from figs/A2/a2-nla-backward-error.py, function backward_error; fig:nla-backward-error -->
-<metadata id="m3-figure">{"name": "a2-nla-backward-error", "source": "figs/A2/a2-nla-backward-error.py", "function": "backward_error", "labels": ["fig:nla-backward-error"], "sha256": "12ddfa70339776ba1b6ffc5d45f17679db999e1cba4e7f4fa975b833b60690f0", "alt": "Two shaded discs side by side, the inputs on the left and the outputs on the right. In the left disc two close points x and x-hat; in the right disc two points y and y-hat a little further apart. A solid arrow f goes from x to y, a dashed arrow, the algorithm, goes from x to y-hat, and a solid arrow f goes from x-hat to y-hat. A brace between x and x-hat is marked backward error, and one between y and y-hat forward error."}</metadata>
+<metadata id="m3-figure">{"name": "a2-nla-backward-error", "source": "figs/A2/a2-nla-backward-error.py", "function": "backward_error", "labels": ["fig:nla-backward-error"], "sha256": "0c4a25617c424cb1f70540abb1a903e3e7dbc84236c4ea36963df63a3eb79691", "alt": "Two shaded discs side by side, the inputs on the left and the outputs on the right. In the left disc two close points x and x-hat; in the right disc two points y and y-hat a little further apart. A solid arrow f goes from x to y, a dashed arrow, the algorithm, goes from x to y-hat, and a solid arrow f goes from x-hat to y-hat. A brace between x and x-hat is marked backward error, and one between y and y-hat forward error."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,15 +128,15 @@
 <use xlink:href="#glyph-1-0" x="175.865" y="21.276"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-0" x="192.636" y="40.341"/>
-<use xlink:href="#glyph-2-1" x="196.713" y="40.341"/>
-<use xlink:href="#glyph-2-2" x="199.068" y="40.341"/>
-<use xlink:href="#glyph-2-3" x="203.529" y="40.341"/>
-<use xlink:href="#glyph-2-4" x="208.025" y="40.341"/>
-<use xlink:href="#glyph-2-5" x="211.343" y="40.341"/>
-<use xlink:href="#glyph-2-6" x="213.761" y="40.341"/>
-<use xlink:href="#glyph-2-7" x="216.58" y="40.341"/>
-<use xlink:href="#glyph-2-8" x="221.38" y="40.341"/>
+<use xlink:href="#glyph-2-0" x="178.59" y="38.057"/>
+<use xlink:href="#glyph-2-1" x="182.667" y="38.057"/>
+<use xlink:href="#glyph-2-2" x="185.023" y="38.057"/>
+<use xlink:href="#glyph-2-3" x="189.483" y="38.057"/>
+<use xlink:href="#glyph-2-4" x="193.979" y="38.057"/>
+<use xlink:href="#glyph-2-5" x="197.298" y="38.057"/>
+<use xlink:href="#glyph-2-6" x="199.716" y="38.057"/>
+<use xlink:href="#glyph-2-7" x="202.535" y="38.057"/>
+<use xlink:href="#glyph-2-8" x="207.334" y="38.057"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="194.677" y="63.202"/>

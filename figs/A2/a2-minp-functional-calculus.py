@@ -52,8 +52,11 @@ def functional_calculus(a, b):
         c.path(CIRC @ M.T, color="accent", width=style.CURVE, closed=True)
         # The tips lie on the image curve, so their labels go to the outer side of it, and the labels u and w
         # go at the middle of the unit vectors, inside the unit circle.
-        c.arrow((0, 0), M @ u, color="accent", label=lu, pos="right" if c is a else 12)
-        c.arrow((0, 0), M @ w, color="accent", label=lw, pos=168 if c is b else "below right")
+        c.arrow((0, 0), M @ u, color="accent")
+        c.arrow((0, 0), M @ w, color="accent")
+        # Separate labels, so that the two that sit close to the curve can have a larger gap.
+        c.label(tuple(M @ u), lu, pos="right" if c is a else 12, color="accent", gap=3 if c is a else 6)
+        c.label(tuple(M @ w), lw, pos=168 if c is b else -15, color="accent", gap=3 if c is b else 6)
         c.arrow((0, 0), u, label="u", pos="above left", at=0.5)
         if c is b:
             c.arrow((0, 0), w, label="w", pos="below left", at=0.5)

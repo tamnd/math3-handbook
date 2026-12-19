@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.73pt" height="182.48pt" viewBox="0 0 151.73 182.48">
 <!-- figure a2-dual-hyperplanes-meet from figs/A2/a2-dual-hyperplanes-meet.py, function meet; fig:dual-hyperplanes-meet -->
-<metadata id="m3-figure">{"name": "a2-dual-hyperplanes-meet", "source": "figs/A2/a2-dual-hyperplanes-meet.py", "function": "meet", "labels": ["fig:dual-hyperplanes-meet"], "sha256": "ef5be8e9193eff99d0494fa98daaf51715969406af4d0c7f123b7e534eabc572", "alt": "Two planes through the origin in space, the kernels of phi 1 = x - z and phi 2 = y - z, each in its own colour. They meet in a line through the origin along (1, 1, 1), drawn in black and labelled as the solution set of the two equations."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-hyperplanes-meet", "source": "figs/A2/a2-dual-hyperplanes-meet.py", "function": "meet", "labels": ["fig:dual-hyperplanes-meet"], "sha256": "b931fad1d573025e0dda219fc2bd0a40b3b4ec18a4c35df286219974927f3657", "alt": "Two planes through the origin in space, the kernels of phi 1 = x - z and phi 2 = y - z, each in its own colour. They meet in a line through the origin along (1, 1, 1), drawn in black and labelled as the solution set of the two equations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,13 +120,13 @@
 <use xlink:href="#glyph-3-1" x="144.642" y="10.693"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="8.016" y="119.337"/>
+<use xlink:href="#glyph-2-2" x="57.303" y="153.111"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="14.517" y="119.337"/>
+<use xlink:href="#glyph-2-3" x="63.804" y="153.111"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="21.876" y="119.337"/>
+<use xlink:href="#glyph-2-4" x="71.164" y="153.111"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-5" x="84.387" y="133.409"/>
