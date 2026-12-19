@@ -36,7 +36,7 @@ as in @def:dual-evaluation-map. For a vector space of finite dimension it is an 
 1. $\mathrm{ev}_M(rm)(\varphi) = \varphi(rm) = r\varphi(m)$. For $\psi \in N^*$,
 $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mathrm{ev}_N(f(m))(\psi) . $$
 
-2. For $M = R^n$, $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$, so $\mathrm{ev}$ sends the basis $e_i$ to the dual basis of the $e_j^*$, and it is an isomorphism. Now let $F = P \oplus Q \cong R^n$ (@thm:proj-equivalent). By part 1 for the inclusions and the projections, $\mathrm{ev}_F$ is $\mathrm{ev}_P \oplus \mathrm{ev}_Q$ under $F^{**} \cong P^{**} \oplus Q^{**}$ (@prop:hadj-sums-products). A map $u \oplus v$ is one to one and onto only if $u$ and $v$ are. So $\mathrm{ev}_P$ is an isomorphism.
+2. For $M = R^n$, $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$, so $\mathrm{ev}$ sends the basis $e_i$ to the dual basis of the $e_j^*$, and it is an isomorphism. Now let $M$ be finitely generated and projective, and let $F = M \oplus Q \cong R^n$ (@thm:proj-equivalent). By part 1 for the inclusions and the projections, $\mathrm{ev}_F$ is $\mathrm{ev}_M \oplus \mathrm{ev}_Q$ under $F^{**} \cong M^{**} \oplus Q^{**}$ (@prop:hadj-sums-products). A map $u \oplus v$ is one to one and onto only if $u$ and $v$ are. So $\mathrm{ev}_M$ is an isomorphism.
 
 3. Write $A = \mathbb{Z}^r \oplus T$ with $T$ finite (@cor:snf-abelian-groups). As in part 2, $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. The first map is an isomorphism, and $T^{**} = 0$ since $T^* = 0$. So $\mathrm{ev}_A$ is onto with kernel $T$.
 :::

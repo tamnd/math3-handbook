@@ -57,7 +57,7 @@ Let $(M_i)_{i \in I}$ and $(N_j)_{j \in J}$ be families of left $R$-modules, and
 3. For finite $J$ the direct sum and the product are the same module. By parts 1 and 2, $f$ is fixed by the maps $f_{ji} = \pi_j f \iota_i$. For $g$ out of $\bigoplus_j N_j$, the rule $\sum_j \iota_j \pi_j = 1$ gives $\pi_k g f \iota_i = \sum_j (\pi_k g \iota_j)(\pi_j f \iota_i)$.
 :::
 
-The direct sum in the second place needs $J$ finite. Let $M = \bigoplus_{n \geq 1} \mathbb{Z}$ and $J = \{1, 2, \dots\}$. The identity map of $M$ is in $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, but all its coordinates are nonzero, so it is not in $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. In the same way, part 1 gives a product and not a sum: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, which is not countable.
+Part 3 needs $J$ finite. For infinite $J$, a map into $\bigoplus_j N_j$ can have infinitely many nonzero coordinates $\pi_j f$, so $\operatorname{Hom}(M, \bigoplus_j N_j)$ can be larger than $\bigoplus_j \operatorname{Hom}(M, N_j)$. Let $M = \bigoplus_{n \geq 1} \mathbb{Z}$ and $J = \{1, 2, \dots\}$. The identity map of $M$ is in $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, but all its coordinates are nonzero, so it is not in $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. In the same way, part 1 gives a product and not a sum: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, which is not countable.
 
 ## Finite abelian groups
 

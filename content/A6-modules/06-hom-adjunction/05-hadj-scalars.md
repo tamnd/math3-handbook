@@ -40,7 +40,7 @@ $$ \operatorname{Ind}_H^G V = \bigoplus_{i=1}^t g_i \otimes V , \qquad \dim \ope
 For $g \in G$, write $gg_i = g_j h$ with $h \in H$. Then $g(g_i \otimes v) = g_j \otimes hv$. So $g$ permutes the $t$ copies of $V$ as it permutes the cosets, and acts by an element of $H$ inside them.
 
 ::: example ex:hadj-induced-s3 (From two elements to $S_3$)
-Let $G = S_3$, $H = \{e, (1\,2)\}$ and $V = k$ with each $h \in H$ acting as the identity. A coset $gH$ is fixed by the number $g(3)$, so $e$, $(1\,3)$ and $(2\,3)$ are representatives. Put $x_i = g \otimes 1$ for the representative $g$ with $g(3) = i$. Since each $h$ fixes $V$, $g x_i = x_{g(i)}$. So $\operatorname{Ind}_H^G k$ is $k^3$ with $S_3$ permuting the coordinates. @fig:hadj-induced shows the three copies of $V$.
+Let $G = S_3$, $H = \{e, (1\,2)\}$ and $V = k$ with each $h \in H$ acting as the identity. Two elements $g$ and $g'$ are in the same coset of $H$ exactly when $g(3) = g'(3)$, so $e$, $(1\,3)$ and $(2\,3)$ are representatives. Put $x_i = g \otimes 1$ for the representative $g$ with $g(3) = i$. Since each $h$ fixes $V$, $g x_i = x_{g(i)}$. So $\operatorname{Ind}_H^G k$ is $k^3$ with $S_3$ permuting the coordinates. @fig:hadj-induced shows the three copies of $V$.
 :::
 
 ::: figure fig:hadj-induced {fig=a6-hadj-induced width=0.85}
