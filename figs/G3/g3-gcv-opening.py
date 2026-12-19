@@ -57,7 +57,7 @@ def opening(ax):
     s.surface(grid(bump, RF, 2.1, 0, 2 * math.pi, 14, 48), color="series2", edge="series2", width=0.03,
               k=(0.2, 0.6))
     s.curve([bump(RF, t) for t in np.linspace(0, 2 * math.pi, 97)], color="ink", width=1.2, bias=0.1)
-    pts = [(bump(0, 0), r"\text{elliptic}", "above"), (bump(RF, -0.5), r"\text{parabolic}", "right"),
+    pts = [(bump(0, 0), r"\text{elliptic}", "above"), (bump(RF, -0.5), r"\text{parabolic}", "below right"),
            (bump(1.4, -1.6), r"\text{hyperbolic}", "below")]
     for p, _, _ in pts:
         s.dot(p, r=0.045, color="ink", bias=0.3)

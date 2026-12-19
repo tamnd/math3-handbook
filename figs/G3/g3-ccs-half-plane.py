@@ -99,4 +99,10 @@ def half_plane(a, b):
         d1, d2 = s1[1] - s1[0], s2[1] - s2[0]
         if d1[0] * d2[1] - d1[1] * d2[0] < 0:
             s1, s2 = s2, s1
-        b.angle(p, s1[40], s2[40], label=lab, r=9)
+        if lab == r"\gamma":
+            b.angle(p, s1[40], s2[40], label=lab, r=9)
+            continue
+        # alpha and beta are thin cusps: the label goes outside the vertex, opposite the bisector of the two sides
+        b.angle(p, s1[40], s2[40], r=9)
+        u = d1 / np.linalg.norm(d1) + d2 / np.linalg.norm(d2)
+        b.label(p, lab, pos=math.degrees(math.atan2(-u[1], -u[0])))

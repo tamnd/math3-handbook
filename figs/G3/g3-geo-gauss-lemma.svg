@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.5pt" height="182.57pt" viewBox="0 0 263.5 182.57">
 <!-- figure g3-geo-gauss-lemma from figs/G3/g3-geo-gauss-lemma.py, function gauss_lemma; fig:geo-gauss-lemma -->
-<metadata id="m3-figure">{"name": "g3-geo-gauss-lemma", "source": "figs/G3/g3-geo-gauss-lemma.py", "function": "gauss_lemma", "labels": ["fig:geo-gauss-lemma"], "sha256": "045c05d2f27ee7fa1a27116f779709ec7c947dc46ff97106c3cef980d9fa3018", "alt": "A saddle-shaped surface with a point at its centre. Sixteen curves run out from the point, and three closed curves around it cross them; the closed curves rise and fall with the saddle, and every crossing is at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-gauss-lemma", "source": "figs/G3/g3-geo-gauss-lemma.py", "function": "gauss_lemma", "labels": ["fig:geo-gauss-lemma"], "sha256": "18e9e34f15d5232f582d900d2279747cd7091bc148e0b2979e8dba19182fe4a3", "alt": "A saddle-shaped surface with a point at its centre. Sixteen curves run out from the point, and three closed curves around it cross them; the closed curves rise and fall with the saddle, and every crossing is at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1354,6 +1354,7 @@
 <path fill="#d6dae0" stroke-width="0.03" stroke="#6b7280" stroke-miterlimit="10" d="M 168.52 -134.08 L 174.87 -128.04 L 179.32 -118.06 L 172.97 -124.07 Z M 168.52 -134.08 " transform="matrix(0.998, 0, 0, -0.998, -11.257, 2.004)"/>
 <path fill="#d7dae0" stroke-width="0.03" stroke="#6b7280" stroke-miterlimit="10" d="M 164.07 -144.8 L 170.42 -138.76 L 174.87 -128.04 L 168.52 -134.08 Z M 164.07 -144.8 " transform="matrix(0.998, 0, 0, -0.998, -11.257, 2.004)"/>
 <path fill="#d7dbe1" stroke-width="0.03" stroke="#6b7280" stroke-miterlimit="10" d="M 159.62 -156.22 L 165.97 -150.18 L 170.42 -138.76 L 164.07 -144.8 Z M 159.62 -156.22 " transform="matrix(0.998, 0, 0, -0.998, -11.257, 2.004)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 134.6 75.7 L 128.41 75.7 C 127.86 75.7 127.41 76.15 127.41 76.7 L 127.41 83.76 C 127.41 84.3 127.86 84.75 128.41 84.75 L 134.6 84.75 C 135.14 84.75 135.59 84.3 135.59 83.76 L 135.59 76.7 C 135.59 76.15 135.14 75.7 134.6 75.7 Z M 134.6 75.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="128.903" y="81.167"/>
 </g>

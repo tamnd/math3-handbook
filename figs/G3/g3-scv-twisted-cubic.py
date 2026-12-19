@@ -47,7 +47,7 @@ def cubic(c):
         for q in ((x, y, Z0), (x, Y0, z), (X0, y, z)):
             c.segment3((x, y, z), q, color="muted", width=0.4, dash="dotted")
     c.path(pts, color="accent", width=1.3)
-    c.point(g(0.0), r"\boldsymbol{\gamma}(0)", pos="below right")
-    c.label((0.9, 0.81, Z0), "y = x^2", pos="right", size="footnotesize")
+    c.point(g(0.0), r"\boldsymbol{\gamma}(0)", pos="above")
+    c.label((0.9, 0.81, Z0), "y = x^2", pos="above right", size="footnotesize")
     c.label((1.1, Y0, 1.33), "z = x^3", pos="right", size="footnotesize")
     c.label((X0, 1.2, -1.3), "z^2 = y^3", pos="left", size="footnotesize")

@@ -56,4 +56,4 @@ def defect(a, b):
     b.arc((0, 0), 0.35, math.degrees(PHI[5]), 360, color="ink", width=0.6)
     mid = (PHI[5] + 2 * math.pi) / 2
     b.label((0.35 * math.cos(mid), 0.35 * math.sin(mid)), r"D_i", pos="right", size="footnotesize")
-    b.point((0, 0), label=r"\mathbf{x}_i", pos="below left")
+    b.point((0, 0), label=r"\mathbf{x}_i", pos="above left")

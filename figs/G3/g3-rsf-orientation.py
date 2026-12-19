@@ -71,4 +71,4 @@ def orient(a, b):
     t.draw()
     p0 = mobius(0, 0)
     b.label(p0 + 0.7 * band_normal(0), r"\mathbf{N}(0, 0)", pos="right", color="accent")
-    b.label(p0 + 0.7 * band_normal(2 * math.pi), r"\mathbf{N}(2\pi, 0)", pos="right", color="accent")
+    b.label(p0 + 0.7 * band_normal(2 * math.pi), r"\mathbf{N}(2\pi, 0)", pos="right", gap=30, color="accent")

@@ -57,4 +57,4 @@ def gauss_lemma(a):
         s.curve(pts, color="series2", width=1.0, bias=0.06)
     s.dot(X(0, 0), r=0.04, bias=0.2)
     s.draw()
-    a.label(X(0, 0), r"\mathbf{p}", pos="above")
+    a.label(X(0, 0), r"\mathbf{p}", pos="above", halo=True)

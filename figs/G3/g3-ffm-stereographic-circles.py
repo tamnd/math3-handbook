@@ -67,7 +67,7 @@ def circles(a, b):
         s.curve(circle(*pl, n=121), color="ink", width=0.8, bias=0.05)
     s.dot((0, 0, 1), r=0.035, bias=0.1)
     s.draw()
-    a.label((0, 0, 1), r"\mathbf{n}", pos="above")
+    a.label((0, 0, 1), r"\mathbf{n}", pos="above", gap=4)
     b.axes(-L, L, -L, L, xlabel="", ylabel="", xticks=(), yticks=(), zero="")
     b.circle((0, 0), 1, color="muted", width=0.5, dash="dashed")
     for img in IMAGES:

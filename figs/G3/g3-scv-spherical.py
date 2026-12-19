@@ -66,7 +66,7 @@ def spherical(c):
         seg = [g(t) for t in ts[max(i - 1, 0):j]]
         c.path(seg, color="accent", width=1.2 if vis[i] else 0.7, dash="solid" if vis[i] else "dotted")
         i = j
-    c.arrow3(P, A, color="ink", width=0.8, label=r"\rho\mathbf{N}", pos="above left")
+    c.arrow3(P, A, color="ink", width=0.8, label=r"\rho\mathbf{N}", pos="left")
     c.arrow3(A, C, color="ink", width=0.8, label=r"\rho'\sigma\mathbf{B}", pos="below right")
-    c.point(P, r"\boldsymbol{\beta}(s)", pos="above right")
+    c.point(P, r"\boldsymbol{\beta}(s)", pos=150)
     c.point(C, "O", pos="below left")

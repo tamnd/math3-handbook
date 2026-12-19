@@ -59,7 +59,7 @@ def angle(a, b):
         p = at(s) if s else np.zeros(2)
         a.arrow(p, p + 0.35 * np.array([math.cos(s * s / 2), math.sin(s * s / 2)]), color="accent", width=0.9)
         a.point(p, r=1.2)
-    a.label(at(2), "s = 2", pos="below right", size="footnotesize")
+    a.label(at(2), "s = 2", pos="right", size="footnotesize")
     a.label(np.zeros(2), "s = 0", pos="below right", size="footnotesize")
     b.axes(-3.6 * SX, 3.6 * SX, 0, 6.5 * SY, xlabel="s", ylabel=r"\theta", xticks=[-3 * SX, -2 * SX, -1 * SX, SX,
            3 * SX], xticklabels=["-3", "-2", "-1", "1", "3"], yticks=[math.pi * SY],

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.99pt" height="182.59pt" viewBox="0 0 264.99 182.59">
 <!-- figure g3-rsf-tangent-plane from figs/G3/g3-rsf-tangent-plane.py, function tangent; fig:rsf-tangent-plane -->
-<metadata id="m3-figure">{"name": "g3-rsf-tangent-plane", "source": "figs/G3/g3-rsf-tangent-plane.py", "function": "tangent", "labels": ["fig:rsf-tangent-plane"], "sha256": "4a56305c1cc45fadc1993c9140b94f8c0532603fb85cb003924e8c774198ff33", "alt": "A saddle-shaped surface, shaded, with a curve on it through a marked point p. A flat parallelogram touches the saddle at p. Three arrows start at p and lie in the parallelogram: x_u, x_v and the velocity of the curve."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-tangent-plane", "source": "figs/G3/g3-rsf-tangent-plane.py", "function": "tangent", "labels": ["fig:rsf-tangent-plane"], "sha256": "d8ef8de94a2f41c63cd2a066ef117b10595bdeab9d0327540d79a7ba034c89bd", "alt": "A saddle-shaped surface, shaded, with a curve on it through a marked point p. A flat parallelogram touches the saddle at p. Three arrows start at p and lie in the parallelogram: x_u, x_v and the velocity of the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -503,27 +503,27 @@
 <path fill="#1f2328" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.84 L 2.15 0 L 1.37 -0.85 Z M 3.68 0 " transform="matrix(0.55, -0.833, -0.833, -0.55, 171.154, 27.979)"/>
 <path fill="#1f2328" d="M 151.15 60.84 C 151.15 59.91 150.39 59.15 149.46 59.15 C 148.53 59.15 147.77 59.91 147.77 60.84 C 147.77 61.78 148.53 62.53 149.46 62.53 C 150.39 62.53 151.15 61.78 151.15 60.84 Z M 151.15 60.84 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="186.503" y="40.809"/>
+<use xlink:href="#glyph-0-0" x="186.503" y="41.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="191.522" y="42.688"/>
+<use xlink:href="#glyph-1-0" x="191.522" y="43.48"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="129.516" y="45.81"/>
+<use xlink:href="#glyph-0-0" x="130.308" y="45.81"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="134.535" y="47.689"/>
+<use xlink:href="#glyph-1-1" x="135.326" y="47.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="164.676" y="18.345"/>
+<use xlink:href="#glyph-2-0" x="146.155" y="34.654"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="169.704" y="14.99"/>
+<use xlink:href="#glyph-1-2" x="151.183" y="31.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="172.479" y="18.345"/>
-<use xlink:href="#glyph-2-2" x="175.664" y="18.345"/>
-<use xlink:href="#glyph-2-3" x="179.824" y="18.345"/>
+<use xlink:href="#glyph-2-1" x="153.958" y="34.654"/>
+<use xlink:href="#glyph-2-2" x="157.143" y="34.654"/>
+<use xlink:href="#glyph-2-3" x="161.303" y="34.654"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="141.047" y="68.061"/>
@@ -532,18 +532,18 @@
 <use xlink:href="#glyph-2-0" x="132.45" y="128.356"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="46.683" y="75.131"/>
+<use xlink:href="#glyph-0-1" x="47.333" y="67.305"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="53.869" y="75.131"/>
+<use xlink:href="#glyph-2-4" x="54.519" y="67.305"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="61.652" y="75.131"/>
+<use xlink:href="#glyph-2-5" x="62.303" y="67.305"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="65.707" y="77.01"/>
+<use xlink:href="#glyph-3-0" x="66.357" y="69.184"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="69.669" y="75.131"/>
+<use xlink:href="#glyph-2-6" x="70.32" y="67.305"/>
 </g>
 </svg>

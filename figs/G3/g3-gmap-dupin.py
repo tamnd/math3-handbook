@@ -67,7 +67,7 @@ def frame(ax):
     ax.path([(-L, 0), (L, 0)], color="muted", width=0.3)
     ax.path([(0, -L), (0, L)], color="muted", width=0.3)
     ax.label((L, 0), r"\xi", pos="below left", size="footnotesize")
-    ax.label((0, L), r"\eta", pos="below right", size="footnotesize")
+    ax.label((0, L), r"\eta", pos="left", size="footnotesize")
 
 
 @figure("g3-gmap-dupin", size=(FULL, 1.75), panels=4, alt=ALT)

@@ -53,5 +53,5 @@ def rigid(c):
     c.path([REF @ g(t) + REF_SHIFT for t in TS], color="muted", width=1.1)
     c.segment3((-1.6, 0, -0.3), (-1.6, 0, 2.9), color="muted", width=0.5, dash="dashed")
     c.label(g(4 * math.pi), r"\tau > 0", pos="above")
-    c.label(ROT @ g(4 * math.pi) + SHIFT, r"\tau > 0", pos="above")
+    c.label(ROT @ g(4 * math.pi) + SHIFT, r"\tau > 0", pos="above right")
     c.label(REF @ g(4 * math.pi) + REF_SHIFT, r"\tau < 0", pos="above")
