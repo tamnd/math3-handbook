@@ -1,0 +1,12 @@
+key: gu1995
+type: article
+authors: [Ming Gu, Stanley C. Eisenstat]
+title: A divide-and-conquer algorithm for the symmetric tridiagonal eigenproblem
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 16
+number: 1
+year: 1995
+pages: 172-191
+doi: 10.1137/S0895479892241287
+open: false
+note: Computes the eigenvectors of a rank-one update from a vector z recomputed out of the computed eigenvalues, which makes them numerically orthogonal.

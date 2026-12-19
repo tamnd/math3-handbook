@@ -1,0 +1,12 @@
+key: bramanbyersmathias2002
+type: article
+authors: [Karen Braman, Ralph Byers, Roy Mathias]
+title: "The multishift QR algorithm. Part II: Aggressive early deflation"
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 23
+number: 4
+year: 2002
+pages: 948-973
+doi: 10.1137/S0895479801384585
+open: false
+note: Finds converged eigenvalues in a trailing window of the Hessenberg matrix long before a subdiagonal entry becomes small.

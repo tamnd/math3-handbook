@@ -1,0 +1,12 @@
+key: cuppen1981
+type: article
+authors: [J. J. M. Cuppen]
+title: A divide and conquer method for the symmetric tridiagonal eigenproblem
+journal: Numerische Mathematik
+volume: 36
+number: 2
+year: 1981
+pages: 177-195
+doi: 10.1007/BF01396757
+open: false
+note: Splits a symmetric tridiagonal matrix by a rank-one change and finds the eigenvalues of the halves glued together as roots of the secular equation.

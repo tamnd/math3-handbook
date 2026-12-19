@@ -1,0 +1,10 @@
+key: watkins2007
+type: book
+authors: [David S. Watkins]
+title: "The Matrix Eigenvalue Problem: GR and Krylov Subspace Methods"
+publisher: SIAM
+year: 2007
+isbn: 978-0-89871-641-2
+doi: 10.1137/1.9780898717808
+open: false
+note: The QR algorithm and its relatives explained by bulge chasing and the implicit Q theorem.

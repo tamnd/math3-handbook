@@ -1,0 +1,11 @@
+key: rutishauser1958
+type: inproceedings
+authors: [Heinz Rutishauser]
+title: Solution of eigenvalue problems with the LR-transformation
+booktitle: Further Contributions to the Solution of Simultaneous Linear Equations and the Determination of Eigenvalues
+series: National Bureau of Standards Applied Mathematics Series 49
+publisher: U.S. Government Printing Office
+year: 1958
+pages: 47-81
+open: false
+note: The LR algorithm, which factors A = LR and forms RL, the forerunner of the QR algorithm.

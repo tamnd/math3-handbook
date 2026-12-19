@@ -1,0 +1,11 @@
+key: dhillon2004
+type: article
+authors: [Inderjit S. Dhillon, Beresford N. Parlett]
+title: Multiple representations to compute orthogonal eigenvectors of symmetric tridiagonal matrices
+journal: Linear Algebra and its Applications
+volume: 387
+year: 2004
+pages: 1-28
+doi: 10.1016/j.laa.2003.12.028
+open: false
+note: The method of multiple relatively robust representations, which computes orthogonal eigenvectors of a symmetric tridiagonal matrix in O(n^2) operations.
