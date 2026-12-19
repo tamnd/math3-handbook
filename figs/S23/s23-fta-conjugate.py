@@ -164,6 +164,6 @@ def tikz() -> str:
     dx = SHIFT
     out += axes(-1.4, 1.5, -1.3, 1.3, dx) + [circle(0, 1, "constr, dashed", dx)]
     out += [dot(z, "accent", dx, r=2.2) for z in rb]
-    out += [odot(1j, "ink", dx), lab(1j, r"$i$ (not a root)", "below right", dx=dx), lab(-1j, r"$-i$", "below right", dx=dx)]
+    out += [odot(1j, "ink", dx), lab(1j, r"$i$ (not a root)", "above right", dx=dx), lab(-1j, r"$-i$", "below right", dx=dx)]
     out += [panelcap(0, -1.45, r"(a) $z^5 + z + 1$"), panelcap(SHIFT, -1.45, r"(b) $z^3 - i$")]
     return "\n".join(out)

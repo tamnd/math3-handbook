@@ -99,6 +99,6 @@ def tikz() -> str:
         out += [fillpoly(pts, dx=dx)] + axes(-1.3, 1.35, -1.25, 1.3, dx, names=False)
         out += [circle(0, 1, dx=dx), poly(pts, "curve, accent", dx)]
         out += [dot(z, "accent", dx, r=1.9) for z in pts]
-        out += [lab(1, "$1$", "below right", dx=dx), lab(pts[1], r"$\omega$", "above right", dx=dx)]
+        out += [lab(1, "$1$", "below right", dx=dx), lab(pts[1], r"$\omega$", "above left" if n == 3 else "above right", dx=dx)]
         out.append(panelcap(dx, -1.45, rf"$n = {n}$"))
     return "\n".join(out)

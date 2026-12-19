@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.53pt" height="82.21pt" viewBox="0 0 161.53 82.21">
 <!-- figure s23-moivre-closed-polygon from figs/S23/s23-moivre-closed-polygon.py; fig:moivre-closed-polygon -->
-<metadata id="m3-figure">{"name": "s23-moivre-closed-polygon", "source": "figs/S23/s23-moivre-closed-polygon.py", "function": "", "labels": ["fig:moivre-closed-polygon"], "sha256": "211c0d4275b95459ea493bd52dfa9ac2f323856dbf943e3a7bb39db4597013db"}</metadata>
+<metadata id="m3-figure">{"name": "s23-moivre-closed-polygon", "source": "figs/S23/s23-moivre-closed-polygon.py", "function": "", "labels": ["fig:moivre-closed-polygon"], "sha256": "b673adb19dce7851c46aa71ed774bcbc1b56d76ed30f381ea82d933ac92fdb11"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,7 +92,7 @@
 <use xlink:href="#glyph-0-1" x="19.082" y="63.063"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="37.136" y="47.198"/>
+<use xlink:href="#glyph-0-2" x="37.136" y="51.421"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-0" x="6.143" y="74.354"/>
@@ -145,7 +145,7 @@
 <use xlink:href="#glyph-0-1" x="128.583" y="63.063"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="150.82" y="49.781"/>
+<use xlink:href="#glyph-0-2" x="150.82" y="54.004"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-0" x="115.377" y="74.354"/>

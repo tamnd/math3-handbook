@@ -154,8 +154,8 @@ def tikz() -> str:
         out += [seg(r, z, "ink, line width=0.8pt")]
     out += [dot(r, "accent", r=2.2) for r in rs]
     lowest, real, highest = rs[0], rs[1], rs[2]
-    out += [lab(real, "$z_1$", "below left"), lab(highest, "$z_2$", "below left"), lab(lowest, "$z_3$", "below right")]
+    out += [lab(real, "$z_1$", "below left"), lab(highest, "$z_2$", "below=2pt"), lab(lowest, "$z_3$", "below right")]
     out += [dot(z), lab(z, "$z = 1 + i$", "above right")]
-    out += [at((real + z) / 2 + 0.17j, "$d_1$"), at((highest + z) / 2 + complex(0.17, -0.1), "$d_2$"),
+    out += [at((real + z) / 2 + 0.17j, "$d_1$"), at((highest + z) / 2 + complex(-0.32, -0.14), "$d_2$"),
             at((lowest + z) / 2 + 0.18, "$d_3$")]
     return "\n".join(out)

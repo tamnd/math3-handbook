@@ -158,7 +158,7 @@ def tikz() -> str:
     out += [vec(O, pt(z), dx=dx), vec(O, pt(w), dx=dx), vec(pt(z), pt(w), "accent", dx)]
     out += [vec(O, pt(d), "accent", dx, "dashed"), seg(pt(d), pt(w), "constr, dashed", dx)]
     out += [lab(pt(z), "$z$", "right", dx=dx), lab(pt(w), "$w$", "above", dx=dx)]
-    out.append(side(pt(z), pt(w), "$w - z$", 0.32, -1, "accent", dx))
+    out.append(side(pt(z), pt(w), "$w - z$", 0.42, -1, "accent, fill=white, inner sep=1pt", dx, f=0.4))
     out.append(lab(pt(d), "$w - z$", "above left", "accent", dx))
     out.append(lab(O, "$0$", "below left", "muted", dx))
     out.append(panelcap(dx + 0.5, -0.75, "(b) the difference"))

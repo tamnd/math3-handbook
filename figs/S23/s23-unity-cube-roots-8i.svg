@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.3pt" height="156.29pt" viewBox="0 0 204.3 156.29">
 <!-- figure s23-unity-cube-roots-8i from figs/S23/s23-unity-cube-roots-8i.py; fig:unity-cube-roots-8i -->
-<metadata id="m3-figure">{"name": "s23-unity-cube-roots-8i", "source": "figs/S23/s23-unity-cube-roots-8i.py", "function": "", "labels": ["fig:unity-cube-roots-8i"], "sha256": "4306b789969eccd00d90a3cf7f204d31c75e6be597e47e9b4dee4ed42baa1a2b"}</metadata>
+<metadata id="m3-figure">{"name": "s23-unity-cube-roots-8i", "source": "figs/S23/s23-unity-cube-roots-8i.py", "function": "", "labels": ["fig:unity-cube-roots-8i"], "sha256": "ed8a2ed2bb4693140053200b21d94564d5fa4883b84d2f7c4051e721f72c419a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,11 +89,11 @@
 <path fill="#892c96" d="M 107 136.47 C 107 135.38 106.11 134.49 105.01 134.49 C 103.92 134.49 103.03 135.38 103.03 136.47 C 103.03 137.57 103.92 138.45 105.01 138.45 C 106.11 138.45 107 137.57 107 136.47 Z M 107 136.47 "/>
 <path fill="none" stroke-width="0.399" stroke="#626568" stroke-miterlimit="10" d="M 25.51 0 C 25.51 4.48 24.33 8.88 22.1 12.76 " transform="matrix(0.995, 0, 0, -0.995, 105.013, 80.034)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="135.373" y="68.155"/>
+<use xlink:href="#glyph-1-0" x="132.665" y="68.889"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M 34.57 -5.8 L 39.28 -5.8 " transform="matrix(0.995, 0, 0, -0.995, 100.959, 64.558)"/>
+<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M 34.57 -5.81 L 39.28 -5.81 " transform="matrix(0.995, 0, 0, -0.995, 98.25, 65.291)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="135.873" y="77.677"/>
+<use xlink:href="#glyph-1-1" x="133.164" y="78.411"/>
 </g>
 <path fill="none" stroke-width="0.399" stroke="#626568" stroke-miterlimit="10" d="M 0 -14.17 C 7.83 -14.17 14.17 -7.83 14.17 0 C 14.17 2.49 13.52 4.93 12.27 7.09 " transform="matrix(0.995, 0, 0, -0.995, 105.013, 80.034)"/>
 <g fill="#1f2328">

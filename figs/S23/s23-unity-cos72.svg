@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.18pt" height="120.94pt" viewBox="0 0 162.18 120.94">
 <!-- figure s23-unity-cos72 from figs/S23/s23-unity-cos72.py; fig:unity-cos72 -->
-<metadata id="m3-figure">{"name": "s23-unity-cos72", "source": "figs/S23/s23-unity-cos72.py", "function": "", "labels": ["fig:unity-cos72"], "sha256": "55c4c03caaf604cd37a0f56bba23bfda47989b157cd083713a98bbf7265bb0fd"}</metadata>
+<metadata id="m3-figure">{"name": "s23-unity-cos72", "source": "figs/S23/s23-unity-cos72.py", "function": "", "labels": ["fig:unity-cos72"], "sha256": "b4dd219523cfd7bebf6bcbfac1d765933a4e01b9f8e8229ab542d8bdad0dcaa7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,12 +96,12 @@
 <use xlink:href="#glyph-1-1" x="133.112" y="71.775"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-2" x="112.182" y="58.711"/>
+<use xlink:href="#glyph-1-2" x="117.116" y="60.983"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="10.392" y="61.684"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="80.821" y="71.795"/>
+<use xlink:href="#glyph-1-4" x="94.352" y="72.787"/>
 </g>
 </svg>

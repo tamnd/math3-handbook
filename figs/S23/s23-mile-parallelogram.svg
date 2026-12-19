@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.81pt" height="90.83pt" viewBox="0 0 160.81 90.83">
-<!-- figure s23-mile-parallelogram from figs/S23/s23-mile-parallelogram.py; no label -->
-<metadata id="m3-figure">{"name": "s23-mile-parallelogram", "source": "figs/S23/s23-mile-parallelogram.py", "function": "", "labels": [], "sha256": "368f21cc78612424837fbb495c40455b6c5b77d05e03e62935ea12a173fbd7d7"}</metadata>
+<!-- figure s23-mile-parallelogram from figs/S23/s23-mile-parallelogram.py; fig:s23-mile-parallelogram -->
+<metadata id="m3-figure">{"name": "s23-mile-parallelogram", "source": "figs/S23/s23-mile-parallelogram.py", "function": "", "labels": ["fig:s23-mile-parallelogram"], "sha256": "368f21cc78612424837fbb495c40455b6c5b77d05e03e62935ea12a173fbd7d7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

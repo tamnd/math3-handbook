@@ -102,6 +102,6 @@ def tikz() -> str:
     out += [dot(1, "ink", r=1.8), dot(a, "accent", r=2.2), dot(b, "ink", r=2.2)]
     out += [lab(r[1], r"$\omega$", "above right", "accent"), lab(r[4], r"$\omega^4$", "below right", "accent"),
             lab(r[2], r"$\omega^2$", "above left"), lab(r[3], r"$\omega^3$", "below left"),
-            lab(1, "$1$", "below right"), lab(a, "$a$", "above=3pt", "accent"), lab(b, "$b$", "above left"),
-            lab(0, "$0$", "below left")]
+            lab(1, "$1$", "below right"), lab(a, "$a$", "above right=1pt", "accent"), lab(b, "$b$", "above left"),
+            lab(0, "$0$", "below right=1pt and 5pt")]
     return "\n".join(out)

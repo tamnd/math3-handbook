@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.24pt" height="96.38pt" viewBox="0 0 141.24 96.38">
 <!-- figure s23-line-normal from figs/S23/s23-line-normal.py; fig:line-normal -->
-<metadata id="m3-figure">{"name": "s23-line-normal", "source": "figs/S23/s23-line-normal.py", "function": "", "labels": ["fig:line-normal"], "sha256": "2dfbcd5f61f9e1311fefafd489cbb394ffa6d048951ef8be693ef3273ad767dd"}</metadata>
+<metadata id="m3-figure">{"name": "s23-line-normal", "source": "figs/S23/s23-line-normal.py", "function": "", "labels": ["fig:line-normal"], "sha256": "7b21571605b53dd0bf93ca4730e0986b74d9e87a681eb1978ebe1be038b2d064"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,11 +94,11 @@
 </g>
 <path fill="#1f2328" d="M 88.73 67.84 C 88.73 66.96 88.02 66.26 87.14 66.26 C 86.27 66.26 85.56 66.96 85.56 67.84 C 85.56 68.71 86.27 69.43 87.14 69.43 C 88.02 69.43 88.73 68.71 88.73 67.84 Z M 88.73 67.84 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="89.124" y="76.335"/>
+<use xlink:href="#glyph-1-2" x="78.205" y="76.335"/>
 </g>
 <path fill="#1f2328" d="M 26.76 36.86 C 26.76 35.98 26.05 35.27 25.18 35.27 C 24.3 35.27 23.6 35.98 23.6 36.86 C 23.6 37.73 24.3 38.44 25.18 38.44 C 26.05 38.44 26.76 37.73 26.76 36.86 Z M 26.76 36.86 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="22.22" y="34.859"/>
+<use xlink:href="#glyph-1-3" x="27.16" y="34.859"/>
 </g>
 <path fill="#1f2328" d="M 133.79 14.33 C 133.79 13.45 133.08 12.74 132.21 12.74 C 131.34 12.74 130.62 13.45 130.62 14.33 C 130.62 15.2 131.34 15.91 132.21 15.91 C 133.08 15.91 133.79 15.2 133.79 14.33 Z M 133.79 14.33 "/>
 <g fill="#1f2328">

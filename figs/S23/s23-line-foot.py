@@ -60,6 +60,6 @@ def tikz() -> str:
             rf"\draw[vec, ink] {f(A, S)} -- {f(P, S)} node[midway, above left, lbl] {{$\overrightarrow{{AP}}$}};",
             rf"\draw[curve, accent] {f(P, S)} -- {f(F, S)};",
             rf"\fill[ink] {f(A, S)} circle (1.6pt) node[below, lbl] {{$A$}};",
-            rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above, lbl] {{$P$}};",
-            rf"\fill[accent] {f(F, S)} circle (2pt) node[below right, lbl] {{$F$}};"]
+            rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above=2pt, lbl] {{$P$}};",
+            rf"\fill[accent] {f(F, S)} circle (2pt) node[below=4pt, lbl] {{$F$}};"]
     return "\n".join(out)

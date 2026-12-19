@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.12pt" height="109.69pt" viewBox="0 0 290.12 109.69">
 <!-- figure s23-plane-triangle from figs/S23/s23-plane-triangle.py; fig:plane-triangle -->
-<metadata id="m3-figure">{"name": "s23-plane-triangle", "source": "figs/S23/s23-plane-triangle.py", "function": "", "labels": ["fig:plane-triangle"], "sha256": "8aa58ce577c3e036d8753b669fd496b3384f10461104e716dbda8e6eaf2bb966"}</metadata>
+<metadata id="m3-figure">{"name": "s23-plane-triangle", "source": "figs/S23/s23-plane-triangle.py", "function": "", "labels": ["fig:plane-triangle"], "sha256": "2b640562396af94821ee9cc3819bdce2c5beff55f89e9d9b35877d369a443f67"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,11 +75,11 @@
 <path fill="none" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 0 0 L 76.4 57.3 " transform="matrix(0.997, 0, 0, -0.997, 12.077, 77.369)"/>
 <path fill="#892c96" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 4.86 0 L 1.27 1.39 L 2.47 0 L 1.27 -1.39 Z M 4.86 0 " transform="matrix(0.798, -0.598, -0.598, -0.798, 86.44, 21.596)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="39.641" y="76.741"/>
-<use xlink:href="#glyph-0-1" x="41.677" y="76.741"/>
+<use xlink:href="#glyph-0-0" x="46.452" y="73.434"/>
+<use xlink:href="#glyph-0-1" x="48.488" y="73.434"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="46.176" y="76.741"/>
+<use xlink:href="#glyph-0-0" x="52.987" y="73.434"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="83.803" y="44.494"/>
@@ -168,6 +168,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="169.48" y="63.995"/>
 </g>
+<path fill="#ffffff" d="M 220.1 37.16 L 233.05 37.16 L 233.05 26.07 L 220.1 26.07 Z M 220.1 37.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="221.095" y="34.32"/>
 <use xlink:href="#glyph-0-2" x="223.131" y="34.32"/>

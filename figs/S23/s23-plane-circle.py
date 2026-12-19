@@ -160,8 +160,8 @@ def tikz() -> str:
     out += [grid(-2.5, -2.5, 1.5, 3.5, dx)] + axes(-2.5, -2.5, 1.9, 3.8, dx, None)
     out.append(circ(pt(c), r, "curve, accent", dx))
     out += [dot(pt(c), dx=dx), lab((-2, 2), "$-1 + 2i$", "left", dx=dx)]
-    out += [dot((1, -2), "muted", dx), lab((1, -2), "$1 - 2i$", "right", "muted", dx)]
+    out += [dot((1, -2), "muted", dx), lab((1, -2), "$1 - 2i$", "right=2pt", "muted", dx)]
     out.append(seg((1, -2), pt(c), "constr, dashed", dx))
-    out.append(lab((0.1, 0.1), "$0$", "below left", "muted", dx))
+    out.append(lab((0, 0), "$0$", "below left", "muted", dx))
     out.append(panelcap(dx - 0.5, -2.75, r"(b) $|z + 1 - 2i| = 1$"))
     return "\n".join(out)

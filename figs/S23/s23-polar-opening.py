@@ -111,9 +111,9 @@ def tikz() -> str:
             fillpath(W, "fill=accent!15"), path(W, "curve, accent", cycle=True)]
     out += [seg(0, 2, "constr, dashed"), seg(0, 2 + 2j, "constr, dashed")]
     out += [dot(z) for z in T] + [dot(z, "accent") for z in W]
-    out += [lab(1, r"$1$", "below"), lab(2, r"$2$", "below"), lab(2 + 1j, r"$2 + i$", "right"),
-            lab(1 + 1j, r"$1 + i$", "right"), lab(2 + 2j, r"$2 + 2i$", "right", "accent"),
-            lab(1 + 3j, r"$1 + 3i$", "left", "accent"),
+    out += [lab(1, r"$1$", "below=2pt"), lab(2, r"$2$", "below=2pt"), lab(2 + 1j, r"$2 + i$", "right"),
+            lab(1 + 1j, r"$1 + i$", "right=2pt"), lab(2 + 2j, r"$2 + 2i$", "right", "accent"),
+            lab(1 + 3j, r"$1 + 3i$", "above left", "accent"),
             at(1.67 + 0.33j, r"$T$"), at(2.35 + 3.0j, r"$(1 + i)T$", "accent"),
             arc(0, 0.7, 0, math.pi / 4, col="accent", text=r"$\tfrac{\pi}{4}$", d=0.28),
             lab(0, r"$0$", "below left")]

@@ -107,10 +107,10 @@ def tikz() -> str:
             fillpath([0, a, z], "fill=accent!12"),
             seg(a, z, "constr, draw=ink!70"), vec(0, z, "accent"), dot(z, "accent"),
             lab(z, r"$z = -\sqrt{3} + i$", "above left", "accent"),
-            at(complex(a - 0.22, 0.5), r"$1$"), lab(complex(a / 2, 0), r"$\sqrt{3}$", "below"),
+            at(complex(a + 0.15, 0.6), r"$1$"), lab(complex(a / 2, 0), r"$\sqrt{3}$", "below"),
             at(polar(1.0, 5 * math.pi / 6) + polar(0.32, math.pi / 3), r"$r = 2$", "accent"),
             arc(0, 0.42, 0, t, col="accent", text=r"$\tfrac{5\pi}{6}$", d=0.3),
             arc(0, 1.05, math.pi, t, col="ink!70", arrow=False),
             at(polar(1.32, math.pi - math.pi / 12), r"$\tfrac{\pi}{6}$"),
-            lab(0, r"$0$", "below"), lab(2, r"$2$", "below")]
+            lab(0, r"$0$", "below left"), lab(2, r"$2$", "below")]
     return "\n".join(out)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.65pt" height="127.59pt" viewBox="0 0 145.65 127.59">
 <!-- figure s23-polar-quadrants from figs/S23/s23-polar-quadrants.py; fig:polar-quadrants -->
-<metadata id="m3-figure">{"name": "s23-polar-quadrants", "source": "figs/S23/s23-polar-quadrants.py", "function": "", "labels": ["fig:polar-quadrants"], "sha256": "862d3e814b2e08c6496c200e3da30794fc2e53cc59e91d64a7793223c030422b"}</metadata>
+<metadata id="m3-figure">{"name": "s23-polar-quadrants", "source": "figs/S23/s23-polar-quadrants.py", "function": "", "labels": ["fig:polar-quadrants"], "sha256": "07d2470d31cc33a73700b47705a4af46a26be14c8c4ed7e5d00a4caee5d69228"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,12 +123,12 @@
 <path fill="none" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 12.25 0 C 12.25 6.76 6.76 12.25 0 12.25 C -3.25 12.25 -6.36 10.96 -6.87 10.45 " transform="matrix(0.997, 0, 0, -0.997, 75.301, 65.999)"/>
 <path fill="#892c96" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 3.42 0 L 0.64 1.05 L 1.56 0 L 0.64 -1.05 Z M 3.42 0 " transform="matrix(-0.705, 0.705, 0.705, 0.705, 69.478, 54.558)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-2" x="78.255" y="46.354"/>
-<use xlink:href="#glyph-2-0" x="81.949" y="46.354"/>
+<use xlink:href="#glyph-2-2" x="62.714" y="42.907"/>
+<use xlink:href="#glyph-2-0" x="66.408" y="42.907"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 4.68 8.38 L 13.1 8.38 " transform="matrix(0.997, 0, 0, -0.997, 73.591, 56.897)"/>
+<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 4.68 8.38 L 13.09 8.38 " transform="matrix(0.997, 0, 0, -0.997, 58.05, 53.45)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="80.602" y="55.889"/>
+<use xlink:href="#glyph-2-1" x="65.062" y="52.442"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 0 0 L -38.2 -38.19 " transform="matrix(0.997, 0, 0, -0.997, 75.301, 65.999)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.86 0 L 1.27 1.39 L 2.47 0 L 1.27 -1.39 Z M 4.86 0 " transform="matrix(-0.705, 0.705, 0.705, 0.705, 38.825, 102.474)"/>
@@ -147,15 +147,15 @@
 <path fill="none" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 18.37 0 C 18.37 -10.14 10.15 -18.37 0 -18.37 C -4.87 -18.37 -9.55 -16.43 -11.2 -14.78 " transform="matrix(0.997, 0, 0, -0.997, 75.301, 65.999)"/>
 <path fill="#892c96" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 3.42 0 L 0.64 1.05 L 1.56 0 L 0.65 -1.05 Z M 3.42 0 " transform="matrix(-0.705, -0.705, -0.705, 0.705, 65.163, 81.755)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-6" x="76.191" y="91.358"/>
+<use xlink:href="#glyph-1-6" x="56.948" y="95.173"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-2" x="83.817" y="86.591"/>
-<use xlink:href="#glyph-2-0" x="87.512" y="86.591"/>
+<use xlink:href="#glyph-2-2" x="64.575" y="90.405"/>
+<use xlink:href="#glyph-2-0" x="68.269" y="90.405"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 11.13 8.38 L 19.55 8.38 " transform="matrix(0.997, 0, 0, -0.997, 72.718, 97.133)"/>
+<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 11.13 8.39 L 19.55 8.39 " transform="matrix(0.997, 0, 0, -0.997, 53.476, 100.948)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="86.165" y="96.125"/>
+<use xlink:href="#glyph-2-1" x="66.923" y="99.94"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 0 0 L 38.2 -38.19 " transform="matrix(0.997, 0, 0, -0.997, 75.301, 65.999)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.86 0 L 1.27 1.39 L 2.47 0 L 1.27 -1.39 Z M 4.86 0 " transform="matrix(0.705, 0.705, 0.705, -0.705, 111.776, 102.474)"/>
@@ -173,13 +173,13 @@
 <path fill="none" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 29.59 0 C 29.59 -7.85 26.48 -15.38 22.71 -19.14 " transform="matrix(0.997, 0, 0, -0.997, 75.301, 65.999)"/>
 <path fill="#892c96" stroke-width="0.399" stroke="#892c96" stroke-miterlimit="10" d="M 3.42 0 L 0.64 1.05 L 1.56 0 L 0.64 -1.05 Z M 3.42 0 " transform="matrix(-0.705, 0.705, 0.705, 0.705, 98.969, 84.049)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-6" x="101.801" y="81.484"/>
+<use xlink:href="#glyph-1-6" x="104.26" y="82.501"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-0" x="109.428" y="76.717"/>
+<use xlink:href="#glyph-2-0" x="111.886" y="77.734"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 11.14 8.38 L 15.85 8.38 " transform="matrix(0.997, 0, 0, -0.997, 98.329, 87.26)"/>
+<path fill="none" stroke-width="0.648" stroke="#892c96" stroke-miterlimit="10" d="M 11.14 8.39 L 15.85 8.39 " transform="matrix(0.997, 0, 0, -0.997, 100.787, 88.277)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="109.928" y="86.251"/>
+<use xlink:href="#glyph-2-1" x="112.387" y="87.268"/>
 </g>
 </svg>

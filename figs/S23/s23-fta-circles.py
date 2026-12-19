@@ -151,6 +151,6 @@ def tikz() -> str:
     out += [circle(0, 0.5, "accent!70, line width=0.8pt"), circle(0, 1, "accent!70, line width=0.8pt"),
             circle(0, 2, "accent!70, line width=0.8pt")]
     out += [dot(z, "ink", r=2.2) for z in rs]
-    out += [lab(cmath.exp(2.2j) * r, f"$r = {r}$", pos, "accent")
-            for r, pos in ((0.5, "above left"), (1, "above left"), (2, "above left"))]
+    out += [lab(cmath.exp(2.2j) * r, f"$r = {r}$", "above left", "accent") for r in (1, 2)]
+    out += [lab(-0.75j, "$r = 0.5$", "anchor=center", "accent, fill=white, inner sep=1pt")]
     return "\n".join(out)

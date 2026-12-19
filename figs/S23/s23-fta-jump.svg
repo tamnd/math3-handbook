@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="117.28pt" viewBox="0 0 372.89 117.28">
 <!-- figure s23-fta-jump from figs/S23/s23-fta-jump.py; fig:fta-jump -->
-<metadata id="m3-figure">{"name": "s23-fta-jump", "source": "figs/S23/s23-fta-jump.py", "function": "", "labels": ["fig:fta-jump"], "sha256": "dde99ec1ca642e69194e48eed0077887b65df6353a45aec2c2fb6b62461c3782"}</metadata>
+<metadata id="m3-figure">{"name": "s23-fta-jump", "source": "figs/S23/s23-fta-jump.py", "function": "", "labels": ["fig:fta-jump"], "sha256": "2e769c24a050bdbf303ba82d5ff463477a359ce91b8c7009513327fcfffe1184"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,7 +224,7 @@
 <path fill="#1f2328" d="M 179.92 49.51 C 179.92 48.41 179.03 47.53 177.94 47.53 C 176.84 47.53 175.96 48.41 175.96 49.51 C 175.96 50.6 176.84 51.49 177.94 51.49 C 179.03 51.49 179.92 50.6 179.92 49.51 Z M 179.92 49.51 "/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 85.04 -47.62 L 85.04 47.62 L 192.76 47.62 L 192.76 -47.62 Z M 85.04 -47.62 " transform="matrix(0.994, 0, 0, -0.994, 48.339, 49.509)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="171.354" y="57.53"/>
+<use xlink:href="#glyph-0-0" x="166.403" y="58.52"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-0" x="148.085" y="109.467"/>

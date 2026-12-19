@@ -147,7 +147,7 @@ def tikz() -> str:
     assert abs(z + w) < abs(z) + abs(w) - 0.3
     out += [grid(-0.5, -0.5, 4.5, 3.5)] + axes(-0.5, -0.5, 4.9, 3.8, names=None)
     out += [vec(O, pt(z)), vec(pt(z), pt(z + w)), vec(O, pt(z + w), "accent")]
-    out.append(side(O, pt(z), "$|z|$", 0.35, -1))
+    out.append(side(O, pt(z), "$|z|$", 0.3, -1, f=0.62))
     out.append(side(pt(z), pt(z + w), "$|w|$", 0.45, -1))
     out.append(side(O, pt(z + w), "$|z + w|$", 0.7, 1, "accent"))
     out.append(lab(O, "$0$", "below left", "muted"))
@@ -161,7 +161,7 @@ def tikz() -> str:
     assert abs(inner(off, pt(z))) < 1e-12
     out.append(vec(off, add(pt(z + w), off), "accent", dx))
     out.append(side(O, pt(z), "$|z|$", 0.35, 1, dx=dx))
-    out.append(side(pt(z), pt(z + w), "$|w|$", 0.35, 1, dx=dx))
+    out.append(side(pt(z), pt(z + w), "$|w|$", 0.35, 1, "ink, fill=white, inner sep=1pt", dx=dx))
     out.append(side(off, add(pt(z + w), off), "$|z + w|$", 0.6, -1, "accent", dx))
     out.append(lab(O, "$0$", "below left", "muted", dx))
     out.append(panelcap(dx + 3.0, -0.75, r"(b) $|z + w| = |z| + |w|$"))

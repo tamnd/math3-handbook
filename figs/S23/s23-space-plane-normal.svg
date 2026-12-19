@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.59pt" height="114.2pt" viewBox="0 0 177.59 114.2">
 <!-- figure s23-space-plane-normal from figs/S23/s23-space-plane-normal.py; fig:space-plane-normal -->
-<metadata id="m3-figure">{"name": "s23-space-plane-normal", "source": "figs/S23/s23-space-plane-normal.py", "function": "", "labels": ["fig:space-plane-normal"], "sha256": "16a07e62f6bfa3ca41066e8388732d519cd64894ed01818ddd7370863d18cfb4"}</metadata>
+<metadata id="m3-figure">{"name": "s23-space-plane-normal", "source": "figs/S23/s23-space-plane-normal.py", "function": "", "labels": ["fig:space-plane-normal"], "sha256": "73dd305a7db4ddb73126c76538542218293c8ddce822fd6ae33d084d4702c3cb"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -32,23 +32,23 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 7.83 18.2 L 50.02 -11.96 " transform="matrix(0.993, 0, 0, -0.993, 80.839, 76.894)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.86 0 L 1.27 1.39 L 2.46 0 L 1.27 -1.39 Z M 4.86 0 " transform="matrix(0.808, 0.577, 0.577, -0.808, 128.678, 87.461)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="109.057" y="87.91"/>
+<use xlink:href="#glyph-0-0" x="95.955" y="84.701"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="111.274" y="87.91"/>
+<use xlink:href="#glyph-0-0" x="98.171" y="84.701"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="113.48" y="87.91"/>
+<use xlink:href="#glyph-0-0" x="100.377" y="84.701"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="115.686" y="87.91"/>
+<use xlink:href="#glyph-0-0" x="102.584" y="84.701"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="117.892" y="87.91"/>
+<use xlink:href="#glyph-0-1" x="104.79" y="84.701"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="109.112" y="90.067"/>
-<use xlink:href="#glyph-0-3" x="116.067" y="90.067"/>
+<use xlink:href="#glyph-0-2" x="96.009" y="86.858"/>
+<use xlink:href="#glyph-0-3" x="102.964" y="86.858"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 7.83 18.2 L 24.67 63.53 " transform="matrix(0.993, 0, 0, -0.993, 80.839, 76.894)"/>
 <path fill="#892c96" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 4.87 0 L 1.27 1.39 L 2.47 0 L 1.27 -1.39 Z M 4.87 0 " transform="matrix(0.346, -0.931, -0.931, -0.346, 104.556, 15.912)"/>

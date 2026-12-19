@@ -100,5 +100,5 @@ def tikz() -> str:
     out += [dot(z, "accent", r=2.0) for z in pts]
     out += [lab(1, "$1$", "below right"), lab(w, r"$\omega$", "above right"), lab(0, "$0$", "below left")]
     out += [lab(foot, r"$\cos 72^\circ$", "below right"),
-            at((1 + w) / 2 + 0.2 * (1 + w) / abs(1 + w), "$s$", "accent")]
+            at((1 + w) / 2 + 0.33 * (1 + w) / abs(1 + w), "$s$", "accent")]
     return "\n".join(out)

@@ -122,6 +122,6 @@ def tikz() -> str:
            vec(O, W, "accent"), vec(V, U, "accent"),
            side(O, U, r"$\mathbf{u}$", s=-1, d=0.3), side(O, V, r"$\mathbf{v}$", s=1, d=0.3),
            side(O, W, r"$\mathbf{u} + \mathbf{v}$", s=1, d=0.45, col="accent", f=0.7),
-           side(V, U, r"$\mathbf{u} - \mathbf{v}$", s=1, d=0.35, col="accent", f=0.75),
+           side(V, U, r"$\mathbf{u} - \mathbf{v}$", s=1, d=0.48, col="accent", f=0.76),
            lab(O, r"$O$", "below left")]
     return "\n".join(out)

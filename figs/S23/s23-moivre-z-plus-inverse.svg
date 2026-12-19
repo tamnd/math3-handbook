@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.16pt" height="135.78pt" viewBox="0 0 151.16 135.78">
 <!-- figure s23-moivre-z-plus-inverse from figs/S23/s23-moivre-z-plus-inverse.py; fig:moivre-z-plus-inverse -->
-<metadata id="m3-figure">{"name": "s23-moivre-z-plus-inverse", "source": "figs/S23/s23-moivre-z-plus-inverse.py", "function": "", "labels": ["fig:moivre-z-plus-inverse"], "sha256": "a2af92028ca31fe4811b404319e308932377c3246a49495f3561de1c63b88ac1"}</metadata>
+<metadata id="m3-figure">{"name": "s23-moivre-z-plus-inverse", "source": "figs/S23/s23-moivre-z-plus-inverse.py", "function": "", "labels": ["fig:moivre-z-plus-inverse"], "sha256": "fee2a68ac0b562009becc01b44d16a6e9c51727f6cc544afef3c25351f0a327c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -71,21 +71,21 @@
 <path fill="#1f2328" d="M 59.71 112.54 C 59.71 111.61 58.95 110.86 58.02 110.86 C 57.09 110.86 56.34 111.61 56.34 112.54 C 56.34 113.47 57.09 114.22 58.02 114.22 C 58.95 114.22 59.71 113.47 59.71 112.54 Z M 59.71 112.54 "/>
 <path fill="#892c96" d="M 94.16 71.52 C 94.16 70.59 93.4 69.84 92.47 69.84 C 91.54 69.84 90.79 70.59 90.79 71.52 C 90.79 72.45 91.54 73.21 92.47 73.21 C 93.4 73.21 94.16 72.45 94.16 71.52 Z M 94.16 71.52 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="55.78" y="28.404"/>
+<use xlink:href="#glyph-1-0" x="60.005" y="28.404"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="47.974" y="119.339"/>
+<use xlink:href="#glyph-2-0" x="61.194" y="119.339"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M -47.07 2.94 L -43.36 2.94 " transform="matrix(0.994, 0, 0, -0.994, 94.784, 124.444)"/>
+<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M -47.07 2.94 L -43.36 2.94 " transform="matrix(0.994, 0, 0, -0.994, 108.004, 124.444)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="48.022" y="128.851"/>
+<use xlink:href="#glyph-2-1" x="61.242" y="128.851"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="55.601" y="124.095"/>
+<use xlink:href="#glyph-1-1" x="68.821" y="124.095"/>
 </g>
-<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M -30.18 7.04 L -25.66 7.04 " transform="matrix(0.994, 0, 0, -0.994, 94.784, 124.444)"/>
+<path fill="none" stroke-width="0.648" stroke="#1f2328" stroke-miterlimit="10" d="M -30.18 7.04 L -25.66 7.04 " transform="matrix(0.994, 0, 0, -0.994, 108.004, 124.444)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="64.774" y="124.095"/>
+<use xlink:href="#glyph-1-0" x="77.993" y="124.095"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-2" x="94.454" y="80.418"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.39pt" height="146.12pt" viewBox="0 0 221.39 146.12">
 <!-- figure s23-plane-reflections from figs/S23/s23-plane-reflections.py; fig:plane-reflections -->
-<metadata id="m3-figure">{"name": "s23-plane-reflections", "source": "figs/S23/s23-plane-reflections.py", "function": "", "labels": ["fig:plane-reflections"], "sha256": "8fe06bac1526f436783b7a8a262cb189a572b607603ff05d3e01412867db08e2"}</metadata>
+<metadata id="m3-figure">{"name": "s23-plane-reflections", "source": "figs/S23/s23-plane-reflections.py", "function": "", "labels": ["fig:plane-reflections"], "sha256": "c89a44ca29907b08a809e19dd948743189cd614ab2cddd20c946ea3f38c802e2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,7 +137,8 @@
 <use xlink:href="#glyph-1-4" x="48.784" y="34.409"/>
 <use xlink:href="#glyph-1-5" x="53.389" y="34.409"/>
 </g>
+<path fill="#ffffff" d="M 112.73 88.88 L 120.89 88.88 L 120.89 79.18 L 112.73 79.18 Z M 112.73 88.88 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-7" x="110.225" y="84.027"/>
+<use xlink:href="#glyph-1-7" x="114.508" y="86.998"/>
 </g>
 </svg>

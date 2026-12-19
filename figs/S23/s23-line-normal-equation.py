@@ -50,13 +50,14 @@ def tikz() -> str:
     assert dot(N, D) == 0
     k = 1 / 3
     out = [STYLE] + grid(0, 5, 0, 4, S)
-    out.append(rf"\draw[curve, ink] {f(add(Y, D, 0.08), S)} -- {f(add(X, D, -0.08), S)};")
+    # the line from axis to axis: past the axes it would cross the tick labels 3 and 4
+    out.append(rf"\draw[curve, ink] {f(Y, S)} -- {f(X, S)};")
     out.append(rf"\draw[vec, accent] {f(M, S)} -- {f(add(M, N, k), S)} node[above right, lbl] {{$\mathbf{{n}}$}};")
     out.append(rf"\draw[vec, ink] {f(M, S)} -- {f(add(M, D, 0.25), S)} node[below left, lbl] {{$\mathbf{{d}}$}};")
     for p in (X, Y):
         out.append(rf"\fill[ink] {f(p, S)} circle (1.6pt);")
     out.append(rf"\node[above right, lbl] at {f(X, S)} {{$(4, 0)$}};")
-    out.append(rf"\node[right=2pt, lbl] at {f(Y, S)} {{$(0, 3)$}};")
+    out.append(rf"\node[above right, lbl] at {f(Y, S)} {{$(0, 3)$}};")
     out.append(rf"\fill[ink] {f(M, S)} circle (1.6pt);")
     out.append(rf"\node[below left, lbl] at {f(M, S)} {{$(2, 1.5)$}};")
     out.append(rf"\node[accent, font=\small] at {f((4.4, 3.7), S)} {{$3x + 4y = 12$}};")

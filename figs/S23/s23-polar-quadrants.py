@@ -108,6 +108,8 @@ def tikz() -> str:
     out = [STYLE] + axes(-3.0, 3.0, -2.9, 2.9)
     out += [seg(0, -2.9, "line width=1.2pt, accent"),
             lab(-2.55, r"$\arg z = \pi$", "above", "accent")]
-    for z, t, tx, nm, ps, r in zip(pts, args, texts, names, poss, radii):
-        out += [vec(0, z), dot(z), lab(z, nm, ps), arc(0, r, 0, t, col="accent", text=tx, d=0.32)]
+    spots = [1.77 * cmath.exp(1j * math.pi / 8), 1.1 * cmath.exp(1j * math.radians(112)),
+             1.4 * cmath.exp(-1j * math.radians(110)), 1.9 * cmath.exp(-1j * math.pi / 8)]
+    for z, t, tx, nm, ps, r, w in zip(pts, args, texts, names, poss, radii, spots):
+        out += [vec(0, z), dot(z), lab(z, nm, ps), arc(0, r, 0, t, col="accent"), at(w, tx, "accent")]
     return "\n".join(out)

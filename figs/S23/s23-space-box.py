@@ -131,7 +131,7 @@ def tikz() -> str:
         for j in range(k + 1):
             mid = tuple((a + b) / 2 for a, b in zip(pts[j], pts[j + 1]))
             out.append(rf"\node[{labels[j][1]}, lbl, accent, font=\small] at {f(mid, S, k * SH)} {{${labels[j][0]}$}};")
-    out.append(rf"\fill[ink] {f(P, S, 2 * SH)} circle (1.6pt) node[above=2pt, lbl] {{$P(3, 4, 2)$}};")
+    out.append(rf"\fill[ink] {f(P, S, 2 * SH)} circle (1.6pt) node[above=2pt, lbl, fill=white, rounded corners=1pt] {{$P(3, 4, 2)$}};")
     for k, words in enumerate(["(a) 3 along $x$", "(b) then 4 along $y$", "(c) then 2 up"]):
         out.append(rf"\node[panelcap] at ({k * SH + 1.0:.2f},-1.6) {{{words}}};")
     return "\n".join(out)

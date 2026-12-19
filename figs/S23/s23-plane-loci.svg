@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.89pt" height="134.52pt" viewBox="0 0 264.89 134.52">
 <!-- figure s23-plane-loci from figs/S23/s23-plane-loci.py; fig:plane-loci -->
-<metadata id="m3-figure">{"name": "s23-plane-loci", "source": "figs/S23/s23-plane-loci.py", "function": "", "labels": ["fig:plane-loci"], "sha256": "9bb5adf5a49319778404d651ce0bc6c5a79b61ae4ab4e9737c0fb2787657f4e7"}</metadata>
+<metadata id="m3-figure">{"name": "s23-plane-loci", "source": "figs/S23/s23-plane-loci.py", "function": "", "labels": ["fig:plane-loci"], "sha256": "45c5af4fccb2231e953534199c713779829d27459097e8e68b15853be8758d85"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <use xlink:href="#glyph-0-5" x="109.848" y="8.451"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-6" x="22.664" y="76.769"/>
+<use xlink:href="#glyph-0-6" x="31.251" y="76.769"/>
 </g>
 <g fill="#000000">
 <use xlink:href="#glyph-1-0" x="12.985" y="109.413"/>

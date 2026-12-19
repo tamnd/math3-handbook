@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.72pt" height="144.51pt" viewBox="0 0 387.72 144.51">
 <!-- figure s23-fta-winding from figs/S23/s23-fta-winding.py; fig:fta-winding -->
-<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "", "labels": ["fig:fta-winding"], "sha256": "b0019eb61a7f51ada89620d467452a2cda9e67a8501257cabd8ca6f8465649bd"}</metadata>
+<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "", "labels": ["fig:fta-winding"], "sha256": "18e53e65f2ecb19da97920a27ea77ec4e831a6196fc15561c44a90bd25a30594"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,7 +125,7 @@
 <path fill="#1f2328" d="M 195.95 66 C 195.95 64.9 195.07 64.02 193.97 64.02 C 192.87 64.02 191.98 64.9 191.98 66 C 191.98 67.1 192.87 67.98 193.97 67.98 C 195.07 67.98 195.95 67.1 195.95 66 Z M 195.95 66 "/>
 <path fill="#1f2328" d="M 171.94 66 C 171.94 64.9 171.05 64.02 169.96 64.02 C 168.86 64.02 167.97 64.9 167.97 66 C 167.97 67.1 168.86 67.98 169.96 67.98 C 171.05 67.98 171.94 67.1 171.94 66 Z M 171.94 66 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="163.352" y="74.042"/>
+<use xlink:href="#glyph-1-0" x="172.643" y="63.212"/>
 </g>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 208.83 0 L 313.06 0 " transform="matrix(0.997, 0, 0, -0.997, 64.014, 66)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.42 0 L 0.64 1.05 L 1.56 0 L 0.64 -1.05 Z M 3.42 0 " transform="matrix(0.997, 0, 0, -0.997, 374.561, 66)"/>

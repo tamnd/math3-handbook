@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.47pt" height="162.37pt" viewBox="0 0 185.47 162.37">
 <!-- figure s23-line-foot from figs/S23/s23-line-foot.py; fig:line-foot -->
-<metadata id="m3-figure">{"name": "s23-line-foot", "source": "figs/S23/s23-line-foot.py", "function": "", "labels": ["fig:line-foot"], "sha256": "74badfac9b503609c704c1c2ff6203c2935fca8cf1aafb83506ca393deb9f84f"}</metadata>
+<metadata id="m3-figure">{"name": "s23-line-foot", "source": "figs/S23/s23-line-foot.py", "function": "", "labels": ["fig:line-foot"], "sha256": "98ebbe728462e10a9807c7a871cba84ebec97209c851f73e6abbc19f4e1c01d5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,10 +138,10 @@
 </g>
 <path fill="#1f2328" d="M 86.31 50.61 C 86.31 49.73 85.6 49.02 84.73 49.02 C 83.85 49.02 83.14 49.73 83.14 50.61 C 83.14 51.48 83.85 52.2 84.73 52.2 C 85.6 52.2 86.31 51.48 86.31 50.61 Z M 86.31 50.61 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="81.758" y="48.602"/>
+<use xlink:href="#glyph-0-5" x="81.758" y="46.617"/>
 </g>
 <path fill="#892c96" d="M 104.5 103.98 C 104.5 102.88 103.61 101.99 102.52 101.99 C 101.42 101.99 100.53 102.88 100.53 103.98 C 100.53 105.07 101.42 105.96 102.52 105.96 C 103.61 105.96 104.5 105.07 104.5 103.98 Z M 104.5 103.98 "/>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-6" x="104.5" y="112.401"/>
+<use xlink:href="#glyph-0-6" x="99.632" y="116.37"/>
 </g>
 </svg>

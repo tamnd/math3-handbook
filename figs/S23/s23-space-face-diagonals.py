@@ -118,9 +118,9 @@ def tikz() -> str:
     w = tuple(x / norm3(w) for x in w)
     arc = arc3(V, uu, w, 0, 60, 0.3)
     out.append(r"\draw[accent, line width=0.6pt] " + " -- ".join(f(p, S) for p in arc) + ";")
-    mid = arc3(V, uu, w, 30, 30, 0.5, n=1)[0]
+    mid = arc3(V, uu, w, 23, 23, 0.52, n=1)[0]
     out.append(rf"\node[accent, font=\small] at {f(mid, S)} {{$60^\circ$}};")
-    out.append(rf"\fill[ink] {f(V, S)} circle (1.6pt) node[above right, lbl] {{$V$}};")
+    out.append(rf"\fill[ink] {f(V, S)} circle (1.6pt) node[above=2pt, lbl] {{$V$}};")
     out.append(rf"\fill[ink] {f(A, S)} circle (1.6pt) node[below left, lbl] {{$A$}};")
     out.append(rf"\fill[ink] {f(B, S)} circle (1.6pt) node[right, lbl] {{$B$}};")
     return "\n".join(out)

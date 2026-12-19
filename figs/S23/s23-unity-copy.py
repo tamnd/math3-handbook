@@ -106,8 +106,9 @@ def tikz() -> str:
                                                                        circle(0, 2, dx=dx),
                                                                        poly(roots, "curve, accent", dx)]
     out += [dot(z, "accent", dx, r=2.0) for z in roots]
-    out += [vec(0, 1, dx=dx), vec(0, z0, dx=dx), arc(0, 0, math.pi / 4, 1.3, dx, text=r"$\frac{\pi}{4}$", d=0.25)]
-    out += [lab(z0, r"$z_0 = \sqrt{2} + \sqrt{2}\,i$", "right", dx=dx), lab(roots[1], r"$z_0 i$", "left", dx=dx),
-            lab(roots[2], r"$-z_0$", "left", dx=dx), lab(roots[3], r"$-z_0 i$", "right", dx=dx)]
+    out += [vec(0, 1, dx=dx), vec(0, z0, dx=dx), arc(0, 0, math.pi / 4, 1.3, dx, text=r"$\frac{\pi}{4}$", d=0.5)]
+    out += [lab(z0, r"$z_0 = \sqrt{2} + \sqrt{2}\,i$", "above right", dx=dx),
+            lab(roots[1], r"$z_0 i$", "above left", dx=dx),
+            lab(roots[2], r"$-z_0$", "below left", dx=dx), lab(roots[3], r"$-z_0 i$", "below right", dx=dx)]
     out += [panelcap(0, -2.6, r"(a) $z^4 = 1$"), panelcap(SHIFT, -2.6, r"(b) $z^4 = -16$")]
     return "\n".join(out)

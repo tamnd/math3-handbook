@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.77pt" height="128.14pt" viewBox="0 0 143.77 128.14">
 <!-- figure s23-space-face-diagonals from figs/S23/s23-space-face-diagonals.py; fig:space-face-diagonals -->
-<metadata id="m3-figure">{"name": "s23-space-face-diagonals", "source": "figs/S23/s23-space-face-diagonals.py", "function": "", "labels": ["fig:space-face-diagonals"], "sha256": "c34ac76a3ecd25a3ee4fb65eb05760dc473aa351065712453eef1e939179aecd"}</metadata>
+<metadata id="m3-figure">{"name": "s23-space-face-diagonals", "source": "figs/S23/s23-space-face-diagonals.py", "function": "", "labels": ["fig:space-face-diagonals"], "sha256": "e7423498bc7aec05629e3ab62308d46500c3a9ac26a06a02b109a2e7852822f1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,15 +56,15 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.989 2.989" stroke-miterlimit="10" d="M -52.36 -25.12 L 67.01 -19.62 " transform="matrix(0.993, 0, 0, -0.993, 65.069, 80.605)"/>
 <path fill="none" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 0.45 21.57 L 0.99 21.4 L 1.56 21.26 L 2.13 21.15 L 2.72 21 L 3.32 20.89 L 3.91 20.81 L 4.51 20.69 L 5.13 20.61 L 5.75 20.52 L 6.38 20.46 L 7 20.41 L 7.63 20.35 L 8.28 20.32 L 10.23 20.24 L 11.54 20.24 L 12.19 20.27 L 12.87 20.3 L 13.52 20.32 L 14.2 20.38 L 14.85 20.44 L 15.51 20.5 L 16.19 20.55 L 16.84 20.64 L 17.52 20.75 L 18.17 20.83 L 19.48 21.06 L 20.13 21.2 L 20.78 21.35 L 21.43 21.49 L 22.05 21.63 L 22.68 21.8 L 23.33 21.97 L 23.92 22.14 L 24.55 22.34 L 25.17 22.54 L 25.77 22.73 " transform="matrix(0.993, 0, 0, -0.993, 65.069, 80.605)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-0" x="71.242" y="72.36"/>
-<use xlink:href="#glyph-0-1" x="75.383" y="72.36"/>
+<use xlink:href="#glyph-0-0" x="65.807" y="73.345"/>
+<use xlink:href="#glyph-0-1" x="69.948" y="73.345"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="79.525" y="69.019"/>
+<use xlink:href="#glyph-1-0" x="74.09" y="70.005"/>
 </g>
 <path fill="#1f2328" d="M 81.21 46.7 C 81.21 45.83 80.5 45.12 79.62 45.12 C 78.75 45.12 78.04 45.83 78.04 46.7 C 78.04 47.58 78.75 48.29 79.62 48.29 C 80.5 48.29 81.21 47.58 81.21 46.7 Z M 81.21 46.7 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="81.605" y="44.605"/>
+<use xlink:href="#glyph-2-0" x="76.38" y="42.626"/>
 </g>
 <path fill="#1f2328" d="M 14.64 105.55 C 14.64 104.68 13.94 103.97 13.06 103.97 C 12.19 103.97 11.48 104.68 11.48 105.55 C 11.48 106.43 12.19 107.14 13.06 107.14 C 13.94 107.14 14.64 106.43 14.64 105.55 Z M 14.64 105.55 "/>
 <g fill="#1f2328">

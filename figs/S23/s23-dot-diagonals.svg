@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113.95pt" height="94.19pt" viewBox="0 0 113.95 94.19">
 <!-- figure s23-dot-diagonals from figs/S23/s23-dot-diagonals.py; fig:dot-diagonals -->
-<metadata id="m3-figure">{"name": "s23-dot-diagonals", "source": "figs/S23/s23-dot-diagonals.py", "function": "", "labels": ["fig:dot-diagonals"], "sha256": "05dac58cabe8145813eff0468ab3d4d414809b796263e73f6444291f5fcb4f3b"}</metadata>
+<metadata id="m3-figure">{"name": "s23-dot-diagonals", "source": "figs/S23/s23-dot-diagonals.py", "function": "", "labels": ["fig:dot-diagonals"], "sha256": "7f50cc1365c88e691f62768bdaaee17ba81984bf57e6f61482acc63efb7eb190"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,13 +70,13 @@
 <use xlink:href="#glyph-0-1" x="81.757" y="21.628"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-0" x="69.499" y="47.91"/>
+<use xlink:href="#glyph-0-0" x="71.494" y="46.167"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-1" x="77.601" y="47.91"/>
+<use xlink:href="#glyph-1-1" x="79.596" y="46.167"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-1" x="86.197" y="47.91"/>
+<use xlink:href="#glyph-0-1" x="88.192" y="46.167"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="4.214" y="89.535"/>

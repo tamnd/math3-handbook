@@ -106,7 +106,7 @@ def tikz() -> str:
     out += [arc(0, 1, -1.2, 1.35, col="muted", arrow=False, opt="dashed"),
             fillpath([0, z, s, zi], "fill=accent!10"), seg(z, s, "constr"), seg(zi, s, "constr"),
             vec(0, z), vec(0, zi), vec(0, s, "accent"), dot(z), dot(zi), dot(s, "accent"),
-            lab(z, r"$z$", "above"), lab(zi, r"$\tfrac{1}{z} = \overline{z}$", "below"),
+            lab(z, r"$z$", "above right"), lab(zi, r"$\tfrac{1}{z} = \overline{z}$", "below right"),
             lab(s, r"$2\cos\theta$", "below right", "accent"),
             arc(0, 0.3, 0, t, arrow=False, text=r"$\theta$", d=0.13),
             arc(0, 0.3, 0, -t, arrow=False, text=r"$\theta$", d=0.13)]

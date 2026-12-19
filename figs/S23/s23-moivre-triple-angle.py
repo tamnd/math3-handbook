@@ -111,14 +111,16 @@ def tikz() -> str:
     curve = [Q(x, 4 * x ** 3 - 3 * x) for x in [-1 + k / 100 for k in range(201)]]
     out = [STYLE, rf"\draw[constr, -{{Stealth[length=4pt]}}] {P(Q(-1.25, 0))} -- {P(Q(1.3, 0))};",
            rf"\draw[constr, -{{Stealth[length=4pt]}}] {P(Q(0, -1.25))} -- {P(Q(0, 1.35))};",
-           lab(Q(1.3, 0), r"$x$", "below", "muted"), lab(Q(0, 1.35), r"$y$", "left", "muted"),
+           lab(Q(1.3, 0), r"$x$", "above", "muted"), lab(Q(0, 1.35), r"$y$", "left", "muted"),
            seg(Q(-1, 0.06), Q(-1, -0.06)), seg(Q(1, 0.06), Q(1, -0.06)),
            lab(Q(-1, 0), r"$-1$", "above left", "muted"), lab(Q(1, 0), r"$1$", "above right", "muted"),
            path(curve, "curve"), seg(Q(-1.2, 0.5), Q(1.2, 0.5), "constr, draw=accent, line width=0.6pt"),
            lab(Q(1.2, 0.5), r"$y = \tfrac{1}{2}$", "right", "accent"),
            lab(Q(0.7, 4 * 0.7 ** 3 - 2.1), r"$y = 4x^3 - 3x$", "below right")]
     names = [r"$\cos 20^\circ$", r"$\cos 100^\circ$", r"$\cos 140^\circ$"]
-    for x, nm in zip(xs, names):
+    # each name where the curve does not cross it: at the foot, on the side where the curve is above the axis,
+    # or (for cos 140) above left of the point, where the curve is to the right
+    for x, nm, y, side in zip(xs, names, (0, 0, 0.5), ("below right", "below left", "above left")):
         out += [seg(Q(x, 0), Q(x, 0.5), "constr, dashed"), dot(Q(x, 0.5), "accent"),
-                lab(Q(x, 0), nm, "below", "accent")]
+                lab(Q(x, y), nm, side, "accent")]
     return "\n".join(out)

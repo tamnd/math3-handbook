@@ -29,9 +29,10 @@ def tikz() -> str:
     for k, (x, y) in TRI.items():
         X, Y = img[k]
         out.append(rf"\draw[vec, accent, shorten <=2pt, shorten >=2pt] ({x:.2f},{y:.2f}) -- ({X:.2f},{Y:.2f});")
-    where = {"A": "below left", "B": "below right", "C": "above left"}
+    where = {"A": "below left", "B": "below", "C": "above left"}
+    where2 = {"A": "below right", "B": "below right", "C": "above right"}
     for k, (x, y) in TRI.items():
         out.append(rf"\node[{where[k]}, lbl] at ({x:.2f},{y:.2f}) {{${k}$}};")
         X, Y = img[k]
-        out.append(rf"\node[{where[k]}, lbl] at ({X:.2f},{Y:.2f}) {{${k}'$}};")
+        out.append(rf"\node[{where2[k]}, lbl] at ({X:.2f},{Y:.2f}) {{${k}'$}};")
     return "\n".join(out)

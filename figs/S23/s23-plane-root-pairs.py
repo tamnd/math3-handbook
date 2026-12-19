@@ -163,8 +163,8 @@ def tikz() -> str:
             if c >= 2 and k == 0:
                 out.append(lab(p, f"$c = {c}$", "right=3pt"))
             elif c == -3:
-                out.append(lab(p, f"$c = {c}$", "below", "ink, font=\\small"))
+                out.append(lab(p, f"$c = {c}$", "above right=2pt" if k == 0 else "above left=2pt", "ink, font=\\small"))
             elif c == 0:
-                out.append(lab(p, f"$c = {c}$", "above left" if k == 1 else "above right", "ink, font=\\small"))
-    out.append(lab((1, 0), "$c = 1$", "below right", "ink, font=\\small"))
+                out.append(lab(p, f"$c = {c}$", "above=2pt", "ink, font=\\small, fill=white, inner sep=1pt"))
+    out.append(lab((1, 0), "$c = 1$", "below right=2pt", "ink, font=\\small"))
     return "\n".join(out)
