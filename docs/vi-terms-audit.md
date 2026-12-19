@@ -758,6 +758,34 @@ P3 Chapter 8 (large deviations and Cramér's theorem) chose these words. The reg
 | geometric random variable | biến ngẫu nhiên hình học |
 | plain estimate, relative error | ước lượng thông thường, sai số tương đối |
 
+P3 Chapter 9 (conditional expectation) chose these words. The registry gives xác suất có điều kiện theo σ-đại số, độc lập có điều kiện, hạch xác suất, phân phối có điều kiện chính quy and phép phân rã độ đo.
+
+| English | Vietnamese |
+|---|---|
+| conditional expectation given $\mathcal{G}$, given $Y = y$ | kỳ vọng có điều kiện theo $\mathcal{G}$, khi biết $Y = y$ (as in P1 Chapter 8) |
+| $\mathcal{G}$-measurable | $\mathcal{G}$-đo được |
+| version | phiên bản |
+| tower rule | quy tắc tháp |
+| taking out what is known | lấy ra phần đã biết |
+| best guess in mean square | dự đoán tốt nhất theo bình phương trung bình |
+| root mean square error | căn sai số bình phương trung bình |
+| level of information | mức thông tin |
+| coarser partition, cell | phân hoạch thô hơn, ô |
+| dyadic interval | khoảng nhị phân |
+| paradox of Borel and Kolmogorov, great circle | nghịch lý Borel-Kolmogorov, đường tròn lớn |
+| coin with a random bias | đồng xu có độ lệch ngẫu nhiên |
+| prior, posterior | tiên nghiệm, hậu nghiệm |
+| rule of succession | quy tắc kế tiếp |
+| exchangeable | hoán đổi được |
+| Schur complement | phần bù Schur |
+| Kalman filter, Kalman gain, innovation | bộ lọc Kalman, hệ số Kalman, phần đổi mới |
+| prediction step, update step | bước dự đoán, bước cập nhật |
+| measurement noise, state noise | nhiễu đo, nhiễu trạng thái |
+| binned sample, bin | mẫu chia ô, ô |
+| affine | afin (as in P3 Chapter 8) |
+| strongly measurable | đo được mạnh |
+| in the wide sense (Doob) | theo nghĩa rộng |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
