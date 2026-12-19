@@ -1,0 +1,12 @@
+key: lax1999
+type: article
+authors: [Peter D. Lax]
+title: Change of variables in multiple integrals
+journal: The American Mathematical Monthly
+volume: 106
+number: 6
+year: 1999
+pages: 497-501
+doi: 10.1080/00029890.1999.12005078
+open: false
+note: A short proof of the change of variables formula for a map of R^n that equals the identity outside a bounded set and need not be one-to-one, with the Jacobian determinant in place of its absolute value.
