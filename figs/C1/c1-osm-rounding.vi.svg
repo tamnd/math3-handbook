@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.41pt" height="163.98pt" viewBox="0 0 299.41 163.98">
 <!-- figure c1-osm-rounding from figs/C1/c1-osm-rounding.py, function plot; fig:osm-rounding -->
-<metadata id="m3-figure">{"name": "c1-osm-rounding", "source": "figs/C1/c1-osm-rounding.py", "function": "plot", "labels": ["fig:osm-rounding"], "sha256": "583ded9f2a832a8ae88a9cf11c159e189be5531ca07db95cf19a2fbc26b72b04", "alt": "A plot of the error against the step h from 10^-6 to 10^-1, both on scales of powers of ten, the error from 10^-16 to 10^-2. In double precision the error falls along a line of slope 4 from 10^-6 at h = 0.1 to 10^-14 at h = 10^-3, and then stays flat near 2 x 10^-14 as h shrinks further. In single precision the error falls to 5 x 10^-8 at h = 10^-2 and then rises again as h shrinks, to between 4 x 10^-4 and 2 x 10^-3 at the smallest steps: rounding has taken over."}</metadata>
+<metadata id="m3-figure">{"name": "c1-osm-rounding", "source": "figs/C1/c1-osm-rounding.py", "function": "plot", "labels": ["fig:osm-rounding"], "sha256": "ba9e332d9d2c0fe487457b514b5d6da9392a6c7c0f0afd8e0fd2503d31d5aa1a", "alt": "A plot of the error against the step h from 10^-6 to 10^-1, both on scales of powers of ten, the error from 10^-16 to 10^-2. In double precision the error falls along a line of slope 4 from 10^-6 at h = 0.1 to 10^-14 at h = 10^-3, and then stays flat near 2 x 10^-14 as h shrinks further. In single precision the error falls to 5 x 10^-8 at h = 10^-2 and then rises again as h shrinks, to between 4 x 10^-4 and 2 x 10^-3 at the smallest steps: rounding has taken over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -230,45 +230,45 @@
 <use xlink:href="#glyph-3-3" x="17.518" y="34.275"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="74.613" y="118.194"/>
-<use xlink:href="#glyph-4-1" x="78.638" y="118.194"/>
+<use xlink:href="#glyph-4-0" x="107.374" y="119.637"/>
+<use xlink:href="#glyph-4-1" x="111.399" y="119.637"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-2" x="84.635" y="118.194"/>
-<use xlink:href="#glyph-4-3" x="88.04" y="118.194"/>
-<use xlink:href="#glyph-4-4" x="92.319" y="118.194"/>
-<use xlink:href="#glyph-4-5" x="94.475" y="118.194"/>
-<use xlink:href="#glyph-4-3" x="98.786" y="118.194"/>
+<use xlink:href="#glyph-4-2" x="117.396" y="119.637"/>
+<use xlink:href="#glyph-4-3" x="120.801" y="119.637"/>
+<use xlink:href="#glyph-4-4" x="125.08" y="119.637"/>
+<use xlink:href="#glyph-4-5" x="127.236" y="119.637"/>
+<use xlink:href="#glyph-4-3" x="131.547" y="119.637"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-6" x="105.054" y="118.194"/>
-<use xlink:href="#glyph-4-7" x="108.952" y="118.194"/>
-<use xlink:href="#glyph-4-2" x="112.587" y="118.194"/>
+<use xlink:href="#glyph-4-6" x="137.815" y="119.637"/>
+<use xlink:href="#glyph-4-7" x="141.713" y="119.637"/>
+<use xlink:href="#glyph-4-2" x="145.348" y="119.637"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-8" x="117.98" y="118.194"/>
-<use xlink:href="#glyph-4-9" x="122.053" y="118.194"/>
-<use xlink:href="#glyph-4-10" x="125.609" y="118.194"/>
+<use xlink:href="#glyph-4-8" x="150.741" y="119.637"/>
+<use xlink:href="#glyph-4-9" x="154.814" y="119.637"/>
+<use xlink:href="#glyph-4-10" x="158.37" y="119.637"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="74.33" y="29.312"/>
-<use xlink:href="#glyph-4-1" x="78.355" y="29.312"/>
+<use xlink:href="#glyph-4-0" x="107.374" y="30.756"/>
+<use xlink:href="#glyph-4-1" x="111.399" y="30.756"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-2" x="84.353" y="29.312"/>
-<use xlink:href="#glyph-4-3" x="87.757" y="29.312"/>
-<use xlink:href="#glyph-4-4" x="92.037" y="29.312"/>
-<use xlink:href="#glyph-4-5" x="94.192" y="29.312"/>
-<use xlink:href="#glyph-4-3" x="98.504" y="29.312"/>
+<use xlink:href="#glyph-4-2" x="117.396" y="30.756"/>
+<use xlink:href="#glyph-4-3" x="120.801" y="30.756"/>
+<use xlink:href="#glyph-4-4" x="125.08" y="30.756"/>
+<use xlink:href="#glyph-4-5" x="127.236" y="30.756"/>
+<use xlink:href="#glyph-4-3" x="131.547" y="30.756"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-6" x="104.772" y="29.312"/>
-<use xlink:href="#glyph-4-7" x="108.67" y="29.312"/>
-<use xlink:href="#glyph-4-2" x="112.305" y="29.312"/>
+<use xlink:href="#glyph-4-6" x="137.815" y="30.756"/>
+<use xlink:href="#glyph-4-7" x="141.713" y="30.756"/>
+<use xlink:href="#glyph-4-2" x="145.348" y="30.756"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="117.698" y="29.312"/>
-<use xlink:href="#glyph-4-11" x="121.723" y="29.312"/>
-<use xlink:href="#glyph-4-5" x="125.708" y="29.312"/>
+<use xlink:href="#glyph-4-0" x="150.741" y="30.756"/>
+<use xlink:href="#glyph-4-11" x="154.766" y="30.756"/>
+<use xlink:href="#glyph-4-5" x="158.751" y="30.756"/>
 </g>
 </svg>

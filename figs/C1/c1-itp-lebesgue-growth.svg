@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.04pt" height="150.77pt" viewBox="0 0 375.04 150.77">
 <!-- figure c1-itp-lebesgue-growth from figs/C1/c1-itp-lebesgue-growth.py, function growth; fig:itp-lebesgue-growth -->
-<metadata id="m3-figure">{"name": "c1-itp-lebesgue-growth", "source": "figs/C1/c1-itp-lebesgue-growth.py", "function": "growth", "labels": ["fig:itp-lebesgue-growth"], "sha256": "14fc6e0ff38f0522a78c99fe2ebd87d372eed4ad389ab2a8491302974dd24cc8", "alt": "A plot of the Lebesgue constant against n from 1 to 50 on a scale of powers of ten from 1 to 10^14. The black dots, for equally spaced points, rise along a nearly straight line to about 4 times 10^12 at n = 50, and a thin dashed line, the asymptotic form, runs just above them. The accent dots, for Chebyshev points, stay just above 1 and rise only to about 3.5, along a thin dashed curve that grows like the logarithm of n."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itp-lebesgue-growth", "source": "figs/C1/c1-itp-lebesgue-growth.py", "function": "growth", "labels": ["fig:itp-lebesgue-growth"], "sha256": "dda3e17dab7cec5e3bbea38594cab93a1b456a4f1efc09e286d06d5496f686b4", "alt": "A plot of the Lebesgue constant against n from 1 to 50 on a scale of powers of ten from 1 to 10^14. The black dots, for equally spaced points, rise along a nearly straight line to about 4 times 10^12 at n = 50, and a thin dashed line, the asymptotic form, runs just above them. The accent dots, for Chebyshev points, stay just above 1 and rise only to about 3.5, along a thin dashed curve that grows like the logarithm of n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -308,6 +308,7 @@
 <use xlink:href="#glyph-2-4" x="10.871" y="13.293"/>
 <use xlink:href="#glyph-2-1" x="13.644" y="13.293"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 347.54 20.64 L 310.67 20.64 C 310.12 20.64 309.68 21.09 309.68 21.64 L 309.68 30.04 C 309.68 30.59 310.12 31.04 310.67 31.04 L 347.54 31.04 C 348.09 31.04 348.54 30.59 348.54 30.04 L 348.54 21.64 C 348.54 21.09 348.09 20.64 347.54 20.64 Z M 347.54 20.64 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="311.168" y="27.685"/>
 </g>

@@ -46,4 +46,5 @@ def plot(c):
     c.polyline([tuple(y) for y in YR], color="accent", width=1.2)
     c.point((1, 0), r=1.6)
     c.label(tuple(YE[-1]), "\\text{Euler}", pos="above left", size="footnotesize", gap=3)
-    c.label((1.0, 0.75), "\\text{RK4}", pos="above right", size="footnotesize", color="accent", gap=2)
+    c.label((1.0, 0.75), "\\text{RK4}", pos="above right", size="footnotesize", color="accent", gap=2,
+            halo=True)  # an Euler turn runs through the label

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.53pt" height="98.61pt" viewBox="0 0 378.53 98.61">
 <!-- figure c1-stf-implicit-regions from figs/C1/c1-stf-implicit-regions.py, function plot; fig:stf-implicit-regions -->
-<metadata id="m3-figure">{"name": "c1-stf-implicit-regions", "source": "figs/C1/c1-stf-implicit-regions.py", "function": "plot", "labels": ["fig:stf-implicit-regions"], "sha256": "c1e9661b83c33a1aa9daaeeef25bd1ea686523acc1f44a0b4702981f78c207ee", "alt": "Four panels of the complex plane, each from -3 to 7 across. Implicit Euler: everything is shaded except the disc of radius 1 about 1. The trapezoidal rule and the two-stage Gauss method: the left half plane is shaded and the right half plane is white, with the boundary on the imaginary axis. The two-stage Radau IIA method: everything is shaded except a white oval in the right half plane that touches 0, reaches 6 on the real axis and 3.9 up, with the two poles 2 plus or minus i root 2 marked inside it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-stf-implicit-regions", "source": "figs/C1/c1-stf-implicit-regions.py", "function": "plot", "labels": ["fig:stf-implicit-regions"], "sha256": "0161a5ecae115d83a858e2cd89625c6a05e88b7cc8cd328d3540cfd3e76c2473", "alt": "Four panels of the complex plane, each from -3 to 7 across. Implicit Euler: everything is shaded except the disc of radius 1 about 1. The trapezoidal rule and the two-stage Gauss method: the left half plane is shaded and the right half plane is white, with the boundary on the imaginary axis. The two-stage Radau IIA method: everything is shaded except a white oval in the right half plane that touches 0, reaches 6 on the real axis and 3.9 up, with the two poles 2 plus or minus i root 2 marked inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,6 +129,7 @@
 <use xlink:href="#glyph-0-0" x="5.752" y="49.928"/>
 <use xlink:href="#glyph-0-1" x="10.897" y="49.928"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 42.19 43.6 L 37.5 43.6 C 36.96 43.6 36.51 44.04 36.51 44.59 L 36.51 50.44 C 36.51 50.99 36.96 51.43 37.5 51.43 L 42.19 51.43 C 42.73 51.43 43.18 50.99 43.18 50.44 L 43.18 44.59 C 43.18 44.04 42.73 43.6 42.19 43.6 Z M 42.19 43.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="38" y="49.928"/>
 </g>
@@ -337,12 +338,14 @@
 <use xlink:href="#glyph-0-0" x="301.6" y="49.928"/>
 <use xlink:href="#glyph-0-1" x="306.744" y="49.928"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 338.04 43.6 L 333.35 43.6 C 332.8 43.6 332.36 44.04 332.36 44.59 L 332.36 50.44 C 332.36 50.99 332.8 51.43 333.35 51.43 L 338.04 51.43 C 338.58 51.43 339.03 50.99 339.03 50.44 L 339.03 44.59 C 339.03 44.04 338.58 43.6 338.04 43.6 Z M 338.04 43.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="333.848" y="49.928"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="348.671" y="49.928"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 367.71 43.6 L 363.03 43.6 C 362.48 43.6 362.04 44.04 362.04 44.59 L 362.04 50.52 C 362.04 51.07 362.48 51.51 363.03 51.51 L 367.71 51.51 C 368.26 51.51 368.7 51.07 368.7 50.52 L 368.7 44.59 C 368.7 44.04 368.26 43.6 367.71 43.6 Z M 367.71 43.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="363.523" y="49.936"/>
 </g>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.99pt" height="183.04pt" viewBox="0 0 249.99 183.04">
 <!-- figure c1-osm-pendulum from figs/C1/c1-osm-pendulum.py, function plot; fig:osm-pendulum -->
-<metadata id="m3-figure">{"name": "c1-osm-pendulum", "source": "figs/C1/c1-osm-pendulum.py", "function": "plot", "labels": ["fig:osm-pendulum"], "sha256": "ddf30c5959d4abfbc9ef7bc7a0557c2d39f0ab457ab61c9d492b21d321ce55ab", "alt": "The phase plane of the pendulum, angle y1 across from -3 to 3 and velocity y2 up from -2.2 to 2.2. Grey closed curves are level curves of the energy. The accent curve of the Runge-Kutta method lies on the level curve through (1, 0) for all 20 time units. The black curve of Euler's method starts at the same point and spirals outward over the level curves, reaching an angle of about 2.2 and an energy higher by 1.2."}</metadata>
+<metadata id="m3-figure">{"name": "c1-osm-pendulum", "source": "figs/C1/c1-osm-pendulum.py", "function": "plot", "labels": ["fig:osm-pendulum"], "sha256": "2b6c1d9d56aa947536c34eee83f67a5bbc989c7f132c0b59b8a05c7e96073387", "alt": "The phase plane of the pendulum, angle y1 across from -3 to 3 and velocity y2 up from -2.2 to 2.2. Grey closed curves are level curves of the energy. The accent curve of the Runge-Kutta method lies on the level curve through (1, 0) for all 20 time units. The black curve of Euler's method starts at the same point and spirals outward over the level curves, reaching an angle of about 2.2 and an energy higher by 1.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,6 +117,7 @@
 <use xlink:href="#glyph-3-3" x="55.157" y="46.888"/>
 <use xlink:href="#glyph-3-4" x="58.701" y="46.888"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 175.26 57.18 L 160.88 57.18 C 160.33 57.18 159.89 57.62 159.89 58.17 L 159.89 64.41 C 159.89 64.95 160.33 65.4 160.88 65.4 L 175.26 65.4 C 175.81 65.4 176.25 64.95 176.25 64.41 L 176.25 58.17 C 176.25 57.62 175.81 57.18 175.26 57.18 Z M 175.26 57.18 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-3-5" x="161.377" y="63.831"/>
 <use xlink:href="#glyph-3-6" x="166.031" y="63.831"/>

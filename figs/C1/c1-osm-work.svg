@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.19pt" height="161.54pt" viewBox="0 0 290.19 161.54">
 <!-- figure c1-osm-work from figs/C1/c1-osm-work.py, function plot; fig:osm-work -->
-<metadata id="m3-figure">{"name": "c1-osm-work", "source": "figs/C1/c1-osm-work.py", "function": "plot", "labels": ["fig:osm-work"], "sha256": "c1d581996b009be2300b7086964d1f227f91862e56467838cfca61e21540534a", "alt": "A plot of the error after one orbit against the number of evaluations of f, both on scales of powers of ten, evaluations from 100 to 2 x 10^6 and error from 10^-10 to 10. Euler's method falls slowly and stays high: its error is still 0.15 after a million evaluations. The classical Runge-Kutta method falls steeply with slope -4 from 1.8 at 512 evaluations to 3.5 x 10^-10 at 130,000. The Dormand-Prince pair lies left of it: it reaches the same errors with about ten times fewer evaluations, down to 1.5 x 10^-9 at 3,500 evaluations."}</metadata>
+<metadata id="m3-figure">{"name": "c1-osm-work", "source": "figs/C1/c1-osm-work.py", "function": "plot", "labels": ["fig:osm-work"], "sha256": "79362f171f3a48af18b8375002da79d649b53230927be4c6416f6f3ec6c94c6a", "alt": "A plot of the error after one orbit against the number of evaluations of f, both on scales of powers of ten, evaluations from 100 to 2 x 10^6 and error from 10^-10 to 10. Euler's method falls slowly and stays high: its error is still 0.15 after a million evaluations. The classical Runge-Kutta method falls steeply with slope -4 from 1.8 at 512 evaluations to 3.5 x 10^-10 at 130,000. The Dormand-Prince pair lies left of it: it reaches the same errors with about ten times fewer evaluations, down to 1.5 x 10^-9 at 3,500 evaluations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -298,19 +298,19 @@
 <use xlink:href="#glyph-3-7" x="172.333" y="127.797"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-8" x="20.072" y="115.664"/>
-<use xlink:href="#glyph-3-9" x="25.643" y="115.664"/>
-<use xlink:href="#glyph-3-4" x="29.648" y="115.664"/>
-<use xlink:href="#glyph-3-10" x="32.605" y="115.664"/>
-<use xlink:href="#glyph-3-11" x="38.883" y="115.664"/>
-<use xlink:href="#glyph-3-12" x="42.515" y="115.664"/>
-<use xlink:href="#glyph-3-13" x="46.823" y="115.664"/>
-<use xlink:href="#glyph-3-14" x="50.844" y="115.664"/>
-<use xlink:href="#glyph-3-15" x="53.53" y="115.664"/>
-<use xlink:href="#glyph-3-4" x="57.83" y="115.664"/>
-<use xlink:href="#glyph-3-16" x="60.786" y="115.664"/>
-<use xlink:href="#glyph-3-12" x="62.94" y="115.664"/>
-<use xlink:href="#glyph-3-17" x="67.248" y="115.664"/>
-<use xlink:href="#glyph-3-3" x="70.649" y="115.664"/>
+<use xlink:href="#glyph-3-8" x="103.076" y="135.119"/>
+<use xlink:href="#glyph-3-9" x="108.647" y="135.119"/>
+<use xlink:href="#glyph-3-4" x="112.653" y="135.119"/>
+<use xlink:href="#glyph-3-10" x="115.609" y="135.119"/>
+<use xlink:href="#glyph-3-11" x="121.888" y="135.119"/>
+<use xlink:href="#glyph-3-12" x="125.52" y="135.119"/>
+<use xlink:href="#glyph-3-13" x="129.827" y="135.119"/>
+<use xlink:href="#glyph-3-14" x="133.849" y="135.119"/>
+<use xlink:href="#glyph-3-15" x="136.535" y="135.119"/>
+<use xlink:href="#glyph-3-4" x="140.835" y="135.119"/>
+<use xlink:href="#glyph-3-16" x="143.791" y="135.119"/>
+<use xlink:href="#glyph-3-12" x="145.945" y="135.119"/>
+<use xlink:href="#glyph-3-17" x="150.252" y="135.119"/>
+<use xlink:href="#glyph-3-3" x="153.654" y="135.119"/>
 </g>
 </svg>

@@ -44,6 +44,12 @@ ALT = ("Six panels in two rows, BDF1 to BDF6, each a part of the complex plane w
        "for BDF5 and 17.84 for BDF6.")
 
 
+# The tick labels that the boundary or a dashed line of the angle runs through, per panel: (text, "below") on the
+# real axis, (text, "left") on the imaginary axis.
+CROSSED = {1: {("2", "below")}, 2: {("4", "below")}, 4: {("10", "below"), ("-5", "left"), ("5", "left")},
+           6: {("-10", "below"), ("30", "below"), ("10", "left"), ("-10", "left")}}
+
+
 @figure("c1-stf-bdf-regions", size=(FULL, 3.5), panels=6, cols=3, aspect="equal", share=False, alt=ALT)
 def plot(*cs):
     for k, (c, (x0, x1, y0, y1), (xs, ys, G), a) in enumerate(zip(cs, WIN, GR, ANG), 1):
@@ -52,6 +58,9 @@ def plot(*cs):
         xt = [v for v in range(-30, 40, step) if x0 < v < x1 and v != 0]
         yt = [v for v in range(-30, 40, step) if y0 < v < y1 and v != 0]
         c.axes(x0, x1, y0, y1, xlabel="", ylabel="", xticks=xt, yticks=yt, grid=False, over=0.03 * r, zero="")
+        for it in c.items:
+            if it["kind"] == "label" and (it["text"].strip("$"), it["pos"]) in CROSSED.get(k, ()):
+                it["halo"] = True
         fill_outside(c, xs, ys, G, color="accent", k=0.85)
         draw_boundary(c, xs, ys, G, color="accent", width=0.9)
         c.path([(x0, 0), (x1, 0)], color="ink", width=0.4)

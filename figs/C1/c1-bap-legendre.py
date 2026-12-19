@@ -34,4 +34,4 @@ def legendre(c):
         c.curve([(float(t), float(p)) for t, p in zip(T[IDX], P[k][IDX])],
                 color="accent" if k == 5 else "ink", width=style.CURVE if k == 5 else style.VECTOR)
     c.label((1, 1), r"P_k(1) = 1", pos="right", size="footnotesize")
-    c.label((-0.93, float(P[5][700])), r"P_5", pos="left", size="footnotesize", color="accent")
+    c.label((-0.93, float(P[5][700])), r"P_5", pos="left", size="footnotesize", color="accent", halo=True)

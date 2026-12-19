@@ -37,10 +37,19 @@ ALT = ("The graph of y = x^3 - 2x - 5 from x = 1.95 to 3.05. Three chords in ink
        "of the root.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-nle-regula-falsi", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def regula(c):
-    c.axes(1.95, 3.05, -2, 17, xlabel="x", ylabel="y", xticks=[2, 2.5, 3], yticks=[0, 8, 16], origin=(1.95, 0),
-           zero="", over=0.05)
+    halo_axes(c, 1.95, 3.05, -2, 17, xlabel="x", ylabel="y", xticks=[2, 2.5, 3], yticks=[0, 8, 16], origin=(1.95, 0),
+              zero="", over=0.05)
     c.function(f, 1.95, 3.05, color="accent", width=style.CURVE)
     pts = [2.0] + xs[:2]
     for x in pts:
@@ -49,7 +58,7 @@ def regula(c):
     for x in xs[:3]:
         c.point((x, 0), r=1.2)
     c.segment((xs[1], f(xs[1])), (3, 8), color="ink", width=style.VECTOR, dash="dashed")
-    c.point((3, 16), label=r"(3, 16)", pos="left", r=1.5)
+    c.point((3, 16), label=r"(3, 16)", pos="above left", r=1.5)
     c.point((3, 8), label=r"(3, 8)", pos="right", r=1.5, hollow=True)
     c.point((ILL, 0), r=1.4, hollow=True)
     c.label((ILL, 0), r"\text{Illinois}", pos="below right", size="footnotesize")

@@ -42,14 +42,24 @@ ALT = ("Two panels in the complex plane. Panel (a) shows four closed curves for 
        "1.9 up, and AM5 reaching -1.84 and 1.5 up.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-stf-adams-regions", size=(WIDE, 2.6), panels=2, aspect="equal", share=False, alt=ALT)
 def plot(a, b):
     for c, (x0, x1, y0, y1), xs, ys, gs, ms, xt, yt in (
             (a, WA, XA, YA, GA, AB, [-2, -1], [-1, 1]), (b, WM, XM, YM, GM, AM, [-6, -4, -2], [-3, -2, -1, 1, 2, 3])):
-        c.axes(x0, x1, y0, y1, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=xt, yticks=yt,
-               grid=True, over=0.1 * (x1 - x0) / 2.6)
+        halo_axes(c, x0, x1, y0, y1, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=xt,
+                  yticks=yt, grid=True, over=0.1 * (x1 - x0) / 2.6)
         for i, ((name, _), g) in enumerate(zip(ms, gs)):
             draw_boundary(c, xs, ys, g, color=f"series{i + 1}", width=1.0, dash=SERIES_DASH[i])
-            c.label(top(xs, ys, g), name, pos="above left", size="footnotesize", color=f"series{i + 1}", gap=1)
+            c.label(top(xs, ys, g), name, pos="above left", size="footnotesize", color=f"series{i + 1}", gap=2,
+                    halo=True)
     a.caption = "Adams-Bashforth"
     b.caption = "Adams-Moulton"

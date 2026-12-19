@@ -40,7 +40,8 @@ def error_model(c):
     c.point(X, "x", pos="below left")
     c.point(XH, r"\hat{x}", pos="above left")
     c.point(Y, "f(x)", pos="below right")
-    c.point(YH, r"\hat{y} = f(\hat{x})", pos="above right")
+    c.point(YH)
+    c.label(YH, r"\hat{y} = f(\hat{x})", pos="above right", halo=True)
     c.arrow((X[0] + 0.15, X[1] - 0.02), (Y[0] - 0.15, Y[1]), label="f", at=0.5, pos="below")
     c.arrow((XH[0] + 0.15, XH[1] + 0.02), (YH[0] - 0.15, YH[1]), label="f", at=0.5, pos="above")
     c.arrow((X[0] + 0.15, X[1] + 0.03), (YH[0] - 0.15, YH[1] - 0.05), color="accent", dash="dashed",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="143.61pt" viewBox="0 0 374.29 143.61">
 <!-- figure c1-itp-spline from figs/C1/c1-itp-spline.py, function spl; fig:itp-spline -->
-<metadata id="m3-figure">{"name": "c1-itp-spline", "source": "figs/C1/c1-itp-spline.py", "function": "spl", "labels": ["fig:itp-spline"], "sha256": "bd02c11509f779b36c02c48764075ddf221bd20bb188ae7345129cfe02579457", "alt": "A plot over x from 0 to 7 with eight dots: three at height 0, three at height 1 and two at height 0.5. The accent curve, the natural cubic spline, passes through the dots with small bumps near the steps. The black curve, the polynomial of degree 7 through the same dots, swings much further: up to about 0.95 between the first two dots, and down to about -0.35 near x = 1.5 and -0.28 near x = 6.6."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itp-spline", "source": "figs/C1/c1-itp-spline.py", "function": "spl", "labels": ["fig:itp-spline"], "sha256": "943151bcc522590304eb8565ecb8e93b07563b7d95eb19d09cf68af25857d7c8", "alt": "A plot over x from 0 to 7 with eight dots: three at height 0, three at height 1 and two at height 0.5. The accent curve, the natural cubic spline, passes through the dots with small bumps near the steps. The black curve, the polynomial of degree 7 through the same dots, swings much further: up to about 0.95 between the first two dots, and down to about -0.35 near x = 1.5 and -0.28 near x = 6.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,11 +134,11 @@
 <use xlink:href="#glyph-1-1" x="9.075" y="40.833"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-2-0" x="175.966" y="29.391"/>
-<use xlink:href="#glyph-2-1" x="179.066" y="29.391"/>
-<use xlink:href="#glyph-2-2" x="183.191" y="29.391"/>
-<use xlink:href="#glyph-2-3" x="185.29" y="29.391"/>
-<use xlink:href="#glyph-2-4" x="187.444" y="29.391"/>
-<use xlink:href="#glyph-2-5" x="191.752" y="29.391"/>
+<use xlink:href="#glyph-2-0" x="175.966" y="26.592"/>
+<use xlink:href="#glyph-2-1" x="179.066" y="26.592"/>
+<use xlink:href="#glyph-2-2" x="183.191" y="26.592"/>
+<use xlink:href="#glyph-2-3" x="185.29" y="26.592"/>
+<use xlink:href="#glyph-2-4" x="187.444" y="26.592"/>
+<use xlink:href="#glyph-2-5" x="191.752" y="26.592"/>
 </g>
 </svg>

@@ -43,10 +43,19 @@ ALT = ("The graph of y = x^3 - 2x - 5 for x from 1.9 to 3.1, rising from about -
        "show the bisection intervals [2, 3], [2, 2.5], [2, 2.25], [2, 2.125] and [2.0625, 2.125].")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-nle-opening", size=(FULL, 2.5), aspect="auto", alt=ALT)
 def opening(c):
-    c.axes(1.9, 3.1, -9, 18, xlabel="x", ylabel="y", xticks=[2, 2.5, 3], yticks=[0, 5, 10, 15], origin=(1.9, 0),
-           zero="", over=0.05)
+    halo_axes(c, 1.9, 3.1, -9, 18, xlabel="x", ylabel="y", xticks=[2, 2.5, 3], yticks=[0, 5, 10, 15], origin=(1.9, 0),
+              zero="", over=0.05)
     c.function(f, 1.9, 3.1, color="accent", width=style.CURVE)
     for n in range(3):
         x, x1 = NW[n], NW[n + 1]
@@ -55,7 +64,7 @@ def opening(c):
         c.point((x, f(x)), r=1.3)
         c.label((x1, 0), f"x_{n + 1}", pos="above left" if n < 2 else "above left", size="footnotesize")
     c.point((P, 0), r=1.5, color="accent")
-    c.label((3, f(3)), "x_0", pos="right", size="footnotesize")
+    c.label((3, f(3)), "x_0", pos="below right", size="footnotesize")
     for k, (a, b) in enumerate(BIS):
         y = -2.8 - 1.4 * k
         c.segment((a, y), (b, y), color="muted", width=style.CURVE)

@@ -36,9 +36,18 @@ def stroke(c, p, k, length, **kw):
     c.segment((p[0] - d, p[1] - d * k), (p[0] + d, p[1] + d * k), **kw)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-osm-stages", size=(WIDE, 2.6), aspect="auto", alt=ALT)
 def plot(c):
-    c.axes(0, 1.15, 0, 1.35, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[0.5, 1], over=0.05)
+    halo_axes(c, 0, 1.15, 0, 1.35, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[0.5, 1], over=0.05)
     for i in range(12):
         for j in range(1, 14):
             t, y = 0.05 + 0.1 * i, 0.1 * j

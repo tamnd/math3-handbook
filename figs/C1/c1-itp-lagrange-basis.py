@@ -27,10 +27,19 @@ ALT = ("A plot over x from 0 to 5 with six thin curves. Each curve is 1 at one o
        "1 at x = 2, is in the accent colour.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-itp-lagrange-basis", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def basis(c):
-    c.axes(0, 5, -0.9, 1.3, xlabel="x", ylabel="", xticks=range(6), yticks=[-0.5, 0, 0.5, 1],
-           yticklabels=["-1/2", "", "", "1"], origin=(0, 0), zero="", over=0.15, grid=True)
+    halo_axes(c, 0, 5, -0.9, 1.3, xlabel="x", ylabel="", xticks=range(6), yticks=[-0.5, 0, 0.5, 1],
+              yticklabels=["-1/2", "", "", "1"], origin=(0, 0), zero="", over=0.15, grid=True)
     for j in range(6):
         if j != 2:
             c.polyline(list(zip(T, L[j])), color="ink", width=style.CTRL)

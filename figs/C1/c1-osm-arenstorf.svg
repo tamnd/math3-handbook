@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.06pt" height="204.64pt" viewBox="0 0 220.06 204.64">
 <!-- figure c1-osm-arenstorf from figs/C1/c1-osm-arenstorf.py, function plot; fig:osm-arenstorf -->
-<metadata id="m3-figure">{"name": "c1-osm-arenstorf", "source": "figs/C1/c1-osm-arenstorf.py", "function": "plot", "labels": ["fig:osm-arenstorf"], "sha256": "addaae2470505c8e67f864bb2901c803e23c0813c8a79cc0559ccba8c83117ca", "alt": "The plane of the earth and the moon, y1 across from -1.4 to 1.2 and y2 up from -1.2 to 1.2. The earth is a large dot at the origin and the moon a small dot at (0.99, 0). The accent curve is the orbit: it starts at (0.994, 0), close to the moon, turns around the moon in a small narrow loop, and makes three large loops, above, to the left of and below the earth, crossing itself near (-0.6, 0). Black dots mark the 134 steps of the run with tolerance 10^-6: they are evenly spaced on the large loops and crowd together in the small loop at the moon."}</metadata>
+<metadata id="m3-figure">{"name": "c1-osm-arenstorf", "source": "figs/C1/c1-osm-arenstorf.py", "function": "plot", "labels": ["fig:osm-arenstorf"], "sha256": "b31fce204c7b02c683d3d2c45974546e01f9adb00c69a70dfea4d189d4dd835f", "alt": "The plane of the earth and the moon, y1 across from -1.4 to 1.2 and y2 up from -1.2 to 1.2. The earth is a large dot at the origin and the moon a small dot at (0.99, 0). The accent curve is the orbit: it starts at (0.994, 0), close to the moon, turns around the moon in a small narrow loop, and makes three large loops, above, to the left of and below the earth, crossing itself near (-0.6, 0). Black dots mark the 134 steps of the run with tolerance 10^-6: they are evenly spaced on the large loops and crowd together in the small loop at the moon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,11 +244,11 @@
 <use xlink:href="#glyph-3-4" x="129.571" y="116.017"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="193.599" y="113.985"/>
-<use xlink:href="#glyph-3-6" x="199.869" y="113.985"/>
+<use xlink:href="#glyph-3-5" x="179.805" y="120.11"/>
+<use xlink:href="#glyph-3-6" x="186.075" y="120.11"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="203.924" y="113.985"/>
-<use xlink:href="#glyph-3-7" x="207.924" y="113.985"/>
+<use xlink:href="#glyph-3-6" x="190.13" y="120.11"/>
+<use xlink:href="#glyph-3-7" x="194.13" y="120.11"/>
 </g>
 </svg>

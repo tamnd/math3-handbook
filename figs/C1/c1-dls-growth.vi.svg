@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="156.35pt" viewBox="0 0 299.44 156.35">
 <!-- figure c1-dls-growth from figs/C1/c1-dls-growth.py, function growth; fig:dls-growth -->
-<metadata id="m3-figure">{"name": "c1-dls-growth", "source": "figs/C1/c1-dls-growth.py", "function": "growth", "labels": ["fig:dls-growth"], "sha256": "1b8d6c3a3e157a3c8439e14d022d86c1891edceb25a5996bd847af05814f6f1e", "alt": "A plot of the growth factor against n from 10 to 100, both on scales of powers of ten. For each n a column of 100 small dots lies between 1 and 9, and a line through their means rises gently from about 1.6 at n = 10 to about 5.4 at n = 100. An accent curve for Wilkinson's matrix rises steeply from 512 at n = 10 and leaves the top of the plot, at 10^10, near n = 34."}</metadata>
+<metadata id="m3-figure">{"name": "c1-dls-growth", "source": "figs/C1/c1-dls-growth.py", "function": "growth", "labels": ["fig:dls-growth"], "sha256": "4d21a16eba5e4812fe680ee65453b14d6e6a8de644bd412e9e2faf7ba9b06d2c", "alt": "A plot of the growth factor against n from 10 to 100, both on scales of powers of ten. For each n a column of 100 small dots lies between 1 and 9, and a line through their means rises gently from about 1.6 at n = 10 to about 5.4 at n = 100. An accent curve for Wilkinson's matrix rises steeply from 512 at n = 10 and leaves the top of the plot, at 10^10, near n = 34."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1157,12 +1157,14 @@
 <use xlink:href="#glyph-1-5" x="11.195" y="14.121"/>
 <use xlink:href="#glyph-1-6" x="13.963" y="14.121"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.85 70.73 L 76.45 70.73 C 75.91 70.73 75.46 71.18 75.46 71.73 L 75.46 80.43 C 75.46 80.98 75.91 81.42 76.45 81.42 L 87.85 81.42 C 88.39 81.42 88.84 80.98 88.84 80.43 L 88.84 71.73 C 88.84 71.18 88.39 70.73 87.85 70.73 Z M 87.85 70.73 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-0-2" x="76.951" y="78"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-1-0" x="84.05" y="79.876"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 281.87 117.33 L 246.31 117.33 C 245.76 117.33 245.32 117.78 245.32 118.32 L 245.32 126.75 C 245.32 127.29 245.76 127.74 246.31 127.74 L 281.87 127.74 C 282.41 127.74 282.86 127.29 282.86 126.75 L 282.86 118.32 C 282.86 117.78 282.41 117.33 281.87 117.33 Z M 281.87 117.33 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="246.804" y="124.361"/>
 <use xlink:href="#glyph-3-1" x="249.312" y="124.361"/>

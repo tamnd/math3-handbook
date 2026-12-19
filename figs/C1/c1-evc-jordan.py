@@ -32,11 +32,20 @@ ALT = ("The complex plane near 0, from -0.15 to 0.15 in each direction. A circle
        "between radius 0.03 and 0.1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-evc-jordan", size=(HALF, 2.0), aspect="equal", alt=ALT)
 def jordan(c):
-    c.axes(-0.16, 0.16, -0.16, 0.16, xlabel="\\operatorname{Re}", ylabel="\\operatorname{Im}",
-           xticks=[-0.1, 0.1], yticks=[-0.1, 0.1], xticklabels=["-0.1", "0.1"], yticklabels=["-0.1", "0.1"],
-           grid=False, over=0.02)
+    halo_axes(c, -0.16, 0.16, -0.16, 0.16, xlabel="\\operatorname{Re}", ylabel="\\operatorname{Im}",
+              xticks=[-0.1, 0.1], yticks=[-0.1, 0.1], xticklabels=["-0.1", "0.1"], yticklabels=["-0.1", "0.1"],
+              grid=False, over=0.02)
     c.circle((0, 0), R, color="muted", width=0.5, dash="dashed")
     for z in CLOUD:
         c.point((z.real, z.imag), r=0.7, color="muted")

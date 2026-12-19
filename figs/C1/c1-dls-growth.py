@@ -45,5 +45,5 @@ def growth(c):
         c.point((x, y), r=1.4)
     wil = [(math.log10(n), (n - 1) * math.log10(2)) for n in range(10, 35)]
     c.curve(wil, color="accent")
-    c.label(wil[8], "W_n", pos="left", color="accent", gap=3)
-    c.label((X[-1], Y[-1]), "mean", pos="above", math=False, size="footnotesize", gap=4)
+    c.label(wil[8], "W_n", pos="left", color="accent", gap=3, halo=True)
+    c.label((X[-1], Y[-1]), "mean", pos="above", math=False, size="footnotesize", gap=4, halo=True)

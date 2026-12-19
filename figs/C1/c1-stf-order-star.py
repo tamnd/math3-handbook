@@ -43,6 +43,11 @@ def plot(a, b):
     for c, G, name, n in ((a, GS[0], "trapezoidal rule", NS[0]), (b, GS[1], "RK4", NS[1])):
         c.axes(*W, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-2, 2], yticks=[-2, 2],
                over=0.2, zero="")
+        # The boundary runs through the tick labels on the real axis, and in (b) through the label -2 on the
+        # imaginary axis.
+        for it in c.items:
+            if it["kind"] == "label" and (it["pos"] == "below" or (c is b and it["text"] == "$-2$")):
+                it["halo"] = True
         fill_regions(c, XS, YS, G, color="accent", k=0.8)
         draw_boundary(c, XS, YS, G, color="accent", width=0.7)
         c.path([(W[0], 0), (W[1], 0)], color="ink", width=0.4)

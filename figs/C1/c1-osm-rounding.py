@@ -53,4 +53,4 @@ def plot(c):
         c.polyline(pts, color=col, width=1.0, dash="solid" if i == 0 else "dashed")
         for p in pts:
             c.point(p, r=1.1, color=col)
-        c.label(pts[7], lab, pos="above", size="footnotesize", color=col, gap=5)
+        c.label(pts[7], lab, pos="above right", size="footnotesize", color=col, gap=5)

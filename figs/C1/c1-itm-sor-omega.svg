@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.47pt" height="154.59pt" viewBox="0 0 299.47 154.59">
 <!-- figure c1-itm-sor-omega from figs/C1/c1-itm-sor-omega.py, function sor_omega; fig:itm-sor-omega -->
-<metadata id="m3-figure">{"name": "c1-itm-sor-omega", "source": "figs/C1/c1-itm-sor-omega.py", "function": "sor_omega", "labels": ["fig:itm-sor-omega"], "sha256": "0453840dbba02a71a3e65b59760fa3cf05ac5605f443297df7d6574274ffaa62", "alt": "A plot of the spectral radius of SOR against omega from 0 to 2. The curve starts at 1 for omega = 0, falls slowly at first and then steeply to a sharp minimum of about 0.67 at omega about 1.67, and then rises along the straight line omega - 1 to 1 at omega = 2. Dots on the curve are computed eigenvalues. A dashed vertical line marks the optimal omega, and the Gauss-Seidel value at omega = 1 is about 0.96."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itm-sor-omega", "source": "figs/C1/c1-itm-sor-omega.py", "function": "sor_omega", "labels": ["fig:itm-sor-omega"], "sha256": "57eaacd2773bfaa38ba830ad242c610ebcc4bce98d2682e4b10b1dab0de6245c", "alt": "A plot of the spectral radius of SOR against omega from 0 to 2. The curve starts at 1 for omega = 0, falls slowly at first and then steeply to a sharp minimum of about 0.67 at omega about 1.67, and then rises along the straight line omega - 1 to 1 at omega = 2. Dots on the curve are computed eigenvalues. A dashed vertical line marks the optimal omega, and the Gauss-Seidel value at omega = 1 is about 0.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,12 +140,12 @@
 <use xlink:href="#glyph-1-3" x="9.055" y="30.396"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-5" x="213.603" y="139.462"/>
+<use xlink:href="#glyph-1-5" x="213.603" y="134.91"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-2-0" x="218.261" y="141.131"/>
-<use xlink:href="#glyph-2-1" x="221.265" y="141.131"/>
-<use xlink:href="#glyph-2-2" x="224.36" y="141.131"/>
+<use xlink:href="#glyph-2-0" x="218.261" y="136.579"/>
+<use xlink:href="#glyph-2-1" x="221.265" y="136.579"/>
+<use xlink:href="#glyph-2-2" x="224.36" y="136.579"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="99.909" y="41.643"/>

@@ -55,5 +55,5 @@ def opening(c):
         for p in pts:
             c.point(p, r=1.2, color=col, hollow=(i == 1))
     c.label((-3, y(ERR[3][0])), r"\text{forward}", pos="above left", size="footnotesize", gap=3)
-    c.label((-6.5, y(ERR[6.5][1])), r"\text{central}", pos="below", size="footnotesize", gap=4)
-    c.label((-11, -16), r"\text{complex step}", pos="above", size="footnotesize", color="accent", gap=3)
+    c.label((-6.8, y(ERR[6.5][1])), r"\text{central}", pos="below", size="footnotesize", gap=4)
+    c.label((-13, -16), r"\text{complex step}", pos="above", size="footnotesize", color="accent", gap=3)

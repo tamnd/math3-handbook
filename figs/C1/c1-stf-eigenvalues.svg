@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.91pt" height="176.73pt" viewBox="0 0 299.91 176.73">
 <!-- figure c1-stf-eigenvalues from figs/C1/c1-stf-eigenvalues.py, function plot; fig:stf-eigenvalues -->
-<metadata id="m3-figure">{"name": "c1-stf-eigenvalues", "source": "figs/C1/c1-stf-eigenvalues.py", "function": "plot", "labels": ["fig:stf-eigenvalues"], "sha256": "4a54e4cb0b85238fd6a3a88393b05019ffc8a5a18ea68920c6a55f2fba54151d", "alt": "Two panels. Panel (a) shows the RK4 region, shaded grey, for real parts from -4 to 0.5. Twenty blue dots just above the real axis run from near 0 to -2.63, all inside the region. Twenty orange dots just below the axis run from near 0 to -3.51; the six on the far left lie outside the region, past -2.79. Panel (b) plots the largest value of the solution against t from 0 to 0.1 on a scale of powers of ten. The blue run with h = 0.0015 stays near 1 and falls to 0.47. The orange run with h = 0.002 climbs like a straight line to about 10^18."}</metadata>
+<metadata id="m3-figure">{"name": "c1-stf-eigenvalues", "source": "figs/C1/c1-stf-eigenvalues.py", "function": "plot", "labels": ["fig:stf-eigenvalues"], "sha256": "c87d1b9cfde7f1594387e856a6ed99053f48a04f5ff807989b1cf9280df9cdd6", "alt": "Two panels. Panel (a) shows the RK4 region, shaded grey, for real parts from -4 to 0.5. Twenty blue dots just above the real axis run from near 0 to -2.63, all inside the region. Twenty orange dots just below the axis run from near 0 to -3.51; the six on the far left lie outside the region, past -2.79. Panel (b) plots the largest value of the solution against t from 0 to 0.1 on a scale of powers of ten. The blue run with h = 0.0015 stays near 1 and falls to 0.47. The orange run with h = 0.002 climbs like a straight line to about 10^18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -213,6 +213,7 @@
 <path fill="#b45309" d="M 115.99 87.32 C 115.99 86.77 115.55 86.32 115 86.32 C 114.45 86.32 114 86.77 114 87.32 C 114 87.86 114.45 88.31 115 88.31 C 115.55 88.31 115.99 87.86 115.99 87.32 Z M 115.99 87.32 "/>
 <path fill="#b45309" d="M 118.68 87.32 C 118.68 86.77 118.23 86.32 117.69 86.32 C 117.14 86.32 116.69 86.77 116.69 87.32 C 116.69 87.86 117.14 88.31 117.69 88.31 C 118.23 88.31 118.68 87.86 118.68 87.32 Z M 118.68 87.32 "/>
 <path fill="#b45309" d="M 120.32 87.32 C 120.32 86.77 119.88 86.32 119.33 86.32 C 118.78 86.32 118.33 86.77 118.33 87.32 C 118.33 87.86 118.78 88.31 119.33 88.31 C 119.88 88.31 120.32 87.86 120.32 87.32 Z M 120.32 87.32 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 136.81 83.1 L 121.02 83.1 C 120.46 83.1 120.02 83.54 120.02 84.09 L 120.02 91.03 C 120.02 91.58 120.46 92.03 121.02 92.03 L 136.81 92.03 C 137.36 92.03 137.81 91.58 137.81 91.03 L 137.81 84.09 C 137.81 83.54 137.36 83.1 136.81 83.1 Z M 136.81 83.1 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="121.511" y="90.427"/>
 <use xlink:href="#glyph-0-1" x="126.766" y="90.427"/>
@@ -220,6 +221,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="132.261" y="90.427"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.26 3.85 L 100.98 3.85 C 100.43 3.85 99.99 4.29 99.99 4.84 L 99.99 11.74 C 99.99 12.29 100.43 12.73 100.98 12.73 L 117.26 12.73 C 117.8 12.73 118.25 12.29 118.25 11.74 L 118.25 4.84 C 118.25 4.29 117.8 3.85 117.26 3.85 Z M 117.26 3.85 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="101.479" y="11.133"/>
 <use xlink:href="#glyph-0-3" x="104.138" y="11.133"/>
@@ -227,18 +229,22 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="112.703" y="11.133"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 13.02 84.29 L 3.17 84.29 C 2.62 84.29 2.17 84.73 2.17 85.28 L 2.17 91.14 C 2.17 91.7 2.62 92.14 3.17 92.14 L 13.02 92.14 C 13.57 92.14 14.02 91.7 14.02 91.14 L 14.02 85.28 C 14.02 84.73 13.57 84.29 13.02 84.29 Z M 13.02 84.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="3.665" y="90.633"/>
 <use xlink:href="#glyph-2-1" x="8.822" y="90.633"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 40.98 84.29 L 31.13 84.29 C 30.58 84.29 30.14 84.73 30.14 85.28 L 30.14 91.21 C 30.14 91.76 30.58 92.2 31.13 92.2 L 40.98 92.2 C 41.54 92.2 41.98 91.76 41.98 91.21 L 41.98 85.28 C 41.98 84.73 41.54 84.29 40.98 84.29 Z M 40.98 84.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="31.63" y="90.633"/>
 <use xlink:href="#glyph-2-2" x="36.786" y="90.633"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 68.92 84.29 L 59.07 84.29 C 58.52 84.29 58.07 84.73 58.07 85.28 L 58.07 91.14 C 58.07 91.7 58.52 92.14 59.07 92.14 L 68.92 92.14 C 69.47 92.14 69.91 91.7 69.91 91.14 L 69.91 85.28 C 69.91 84.73 69.47 84.29 68.92 84.29 Z M 68.92 84.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="59.565" y="90.633"/>
 <use xlink:href="#glyph-2-3" x="64.722" y="90.633"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 96.86 84.29 L 87 84.29 C 86.45 84.29 86.01 84.73 86.01 85.28 L 86.01 91.13 C 86.01 91.68 86.45 92.12 87 92.12 L 96.86 92.12 C 97.41 92.12 97.85 91.68 97.85 91.13 L 97.85 85.28 C 97.85 84.73 97.41 84.29 96.86 84.29 Z M 96.86 84.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="87.501" y="90.617"/>
 <use xlink:href="#glyph-2-4" x="92.658" y="90.617"/>
@@ -257,50 +263,51 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="111.898" y="37.287"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 116.83 83.52 L 112.14 83.52 C 111.59 83.52 111.14 83.97 111.14 84.52 L 111.14 90.45 C 111.14 91 111.59 91.44 112.14 91.44 L 116.83 91.44 C 117.38 91.44 117.83 91 117.83 90.45 L 117.83 84.52 C 117.83 83.97 117.38 83.52 116.83 83.52 Z M 116.83 83.52 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="112.634" y="89.869"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-6" x="42.784" y="62.743"/>
+<use xlink:href="#glyph-2-6" x="51.162" y="62.743"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-7" x="48.944" y="62.743"/>
+<use xlink:href="#glyph-2-7" x="57.321" y="62.743"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="56.313" y="62.743"/>
-<use xlink:href="#glyph-2-8" x="60.013" y="62.743"/>
-<use xlink:href="#glyph-2-9" x="61.764" y="62.743"/>
+<use xlink:href="#glyph-2-4" x="64.69" y="62.743"/>
+<use xlink:href="#glyph-2-8" x="68.391" y="62.743"/>
+<use xlink:href="#glyph-2-9" x="70.142" y="62.743"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-10" x="67.231" y="62.743"/>
+<use xlink:href="#glyph-2-10" x="75.609" y="62.743"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="70.661" y="62.743"/>
-<use xlink:href="#glyph-2-5" x="74.361" y="62.743"/>
+<use xlink:href="#glyph-2-4" x="79.039" y="62.743"/>
+<use xlink:href="#glyph-2-5" x="82.739" y="62.743"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="78.063" y="59.759"/>
-<use xlink:href="#glyph-3-1" x="81.93" y="59.759"/>
+<use xlink:href="#glyph-3-0" x="86.44" y="59.759"/>
+<use xlink:href="#glyph-3-1" x="90.308" y="59.759"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="45.51" y="106.783"/>
+<use xlink:href="#glyph-2-6" x="53.887" y="106.783"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-7" x="51.669" y="106.783"/>
+<use xlink:href="#glyph-2-7" x="60.047" y="106.783"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-3" x="59.038" y="106.783"/>
+<use xlink:href="#glyph-2-3" x="67.416" y="106.783"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-10" x="64.506" y="106.783"/>
+<use xlink:href="#glyph-2-10" x="72.883" y="106.783"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="67.935" y="106.783"/>
-<use xlink:href="#glyph-2-5" x="71.636" y="106.783"/>
+<use xlink:href="#glyph-2-4" x="76.313" y="106.783"/>
+<use xlink:href="#glyph-2-5" x="80.013" y="106.783"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="75.337" y="103.798"/>
-<use xlink:href="#glyph-3-1" x="79.205" y="103.798"/>
+<use xlink:href="#glyph-3-0" x="83.715" y="103.798"/>
+<use xlink:href="#glyph-3-1" x="87.582" y="103.798"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="22.691" y="169.027"/>

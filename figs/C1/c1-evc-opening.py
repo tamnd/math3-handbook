@@ -42,12 +42,21 @@ ALT = ("Two panels of the complex plane, one above the other, from 0.5 to 6.5 on
        "6 are small.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-evc-opening", size=(FULL, 2.8), panels=2, cols=1, aspect="equal", alt=ALT)
 def opening(a, b):
     for c, name in ((a, "normal"), (b, "non-normal")):
-        c.axes(0.4, 6.6, -0.62, 0.62, xlabel="\\operatorname{Re}", ylabel="\\operatorname{Im}",
-               xticks=[1, 2, 3, 4, 5, 6], yticks=[-0.5, 0.5], xticklabels=["1", "2", "3", "4", "5", "6"],
-               yticklabels=["-0.5", "0.5"], origin=(0.4, 0), grid=False, over=0.05)
+        halo_axes(c, 0.4, 6.6, -0.62, 0.62, xlabel="\\operatorname{Re}", ylabel="\\operatorname{Im}",
+                  xticks=[1, 2, 3, 4, 5, 6], yticks=[-0.5, 0.5], xticklabels=["1", "2", "3", "4", "5", "6"],
+                  yticklabels=["-0.5", "0.5"], origin=(0.4, 0), grid=False, over=0.05)
         if name == "non-normal":
             for k in range(1, N + 1):
                 c.circle((k, 0), COND[k - 1] * EPS, color="muted", width=0.5, dash="dashed")

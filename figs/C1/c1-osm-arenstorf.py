@@ -36,4 +36,4 @@ def plot(c):
     c.point((-MU, 0), r=3.0, color="muted")
     c.point((1 - MU, 0), r=1.8, color="muted")
     c.label((-MU, 0), "\\text{earth}", pos="below right", size="footnotesize", gap=4)
-    c.label((1 - MU, 0), "\\text{moon}", pos="below right", size="footnotesize", gap=4)
+    c.label((1 - MU, 0), "\\text{moon}", pos="below", size="footnotesize", gap=9)

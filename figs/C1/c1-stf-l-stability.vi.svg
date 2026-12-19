@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.16pt" height="165.7pt" viewBox="0 0 301.16 165.7">
 <!-- figure c1-stf-l-stability from figs/C1/c1-stf-l-stability.py, function plot; fig:stf-l-stability -->
-<metadata id="m3-figure">{"name": "c1-stf-l-stability", "source": "figs/C1/c1-stf-l-stability.py", "function": "plot", "labels": ["fig:stf-l-stability"], "sha256": "aa5022b3309b68cbf8ddcf341596b8aa5ac3d903137fac984a52c95b7baaa671", "alt": "A plot of the size of R(-x) against x from 0.1 to 10^4, both on scales of powers of ten, with the grey dashed curve e^{-x} that drops out of the plot before x = 20. The trapezoid curve dips to zero at x = 2 and then climbs back to 1. The Gauss curve dips to about 0.07 near x = 3.5 and climbs back to 1. The implicit Euler curve falls like a straight line of slope -1 to 10^-4. The Radau IIA curve falls below it at first, rises above it near x = 10, and then runs parallel to it, ending at 3 x 10^-4."}</metadata>
+<metadata id="m3-figure">{"name": "c1-stf-l-stability", "source": "figs/C1/c1-stf-l-stability.py", "function": "plot", "labels": ["fig:stf-l-stability"], "sha256": "e69803c7fc2c7a653f3849d5067196772298b170fbffb7be8f079a2f48c87e4d", "alt": "A plot of the size of R(-x) against x from 0.1 to 10^4, both on scales of powers of ten, with the grey dashed curve e^{-x} that drops out of the plot before x = 20. The trapezoid curve dips to zero at x = 2 and then climbs back to 1. The Gauss curve dips to about 0.07 near x = 3.5 and climbs back to 1. The implicit Euler curve falls like a straight line of slope -1 to 10^-4. The Radau IIA curve falls below it at first, rises above it near x = 10, and then runs parallel to it, ending at 3 x 10^-4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -229,6 +229,7 @@
 <use xlink:href="#glyph-2-0" x="134.086" y="117.62"/>
 <use xlink:href="#glyph-2-6" x="137.949" y="117.62"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 131.84 77.41 L 95.14 77.41 C 94.59 77.41 94.15 77.86 94.15 78.4 L 94.15 86.84 C 94.15 87.39 94.59 87.83 95.14 87.83 L 131.84 87.83 C 132.39 87.83 132.83 87.39 132.83 86.84 L 132.83 78.4 C 132.83 77.86 132.39 77.41 131.84 77.41 Z M 131.84 77.41 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-0" x="95.638" y="84.448"/>
 <use xlink:href="#glyph-3-1" x="99.914" y="84.448"/>

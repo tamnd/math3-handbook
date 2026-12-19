@@ -43,8 +43,12 @@ ALT = ("The complex plane from -4 to 1.5 across and -4 to 4 up, with five closed
 def plot(c):
     c.axes(X0, X1, Y0, Y1, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-4, -3, -2, -1],
            yticks=[-3, -2, -1, 1, 2, 3], grid=True, over=0.2)
+    # The circle of Euler and the curve of RK4 run through these tick labels.
+    for it in c.items:
+        if it["kind"] == "label" and (it["text"], it["pos"]) in (("$-2$", "below"), ("$3$", "left"), ("$-3$", "left")):
+            it["halo"] = True
     fill_regions(c, XS, YS, G[-1], color="series5", k=0.85)
     for i, (name, _) in enumerate(METHODS):
         draw_boundary(c, XS, YS, G[i], color=f"series{i + 1}", width=1.0, dash=SERIES_DASH[i])
         c.label(TOPS[i], name, pos="above left" if i == 3 else "above", size="footnotesize",
-                color=f"series{i + 1}", gap=1.5)
+                color=f"series{i + 1}", gap=1.5, halo=i in (2, 3))  # RK3 and RK4 sit on the next curve out

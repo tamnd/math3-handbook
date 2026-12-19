@@ -53,7 +53,7 @@ def iqi(c):
     for x, y in zip(XS, YS):
         c.point((x, y), r=1.5)
     c.point((Q0, 0), r=1.5, hollow=True)
-    c.label((Q0, 0), "q(0)", pos="below right", size="footnotesize")
+    c.label((Q0, 0), "q(0)", pos="below right", size="footnotesize", halo=True)
     c.point((SEC, 0), r=1.3, color="muted")
     c.label((SEC, 0), r"\text{secant}", pos="above left", size="footnotesize", color="muted")
     c.point((P, 0), r=1.5, color="accent")
