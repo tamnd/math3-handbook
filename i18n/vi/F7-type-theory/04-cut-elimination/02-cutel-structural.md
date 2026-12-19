@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cấu trúc
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "00000000"
+source_hash: "c78198cb"
 translator: agent
 reviewed_by: ""
 ---

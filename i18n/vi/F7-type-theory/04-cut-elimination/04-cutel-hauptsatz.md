@@ -1,7 +1,7 @@
 ---
 title: Khử cắt
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "00000000"
+source_hash: "b32364df"
 translator: agent
 reviewed_by: ""
 ---

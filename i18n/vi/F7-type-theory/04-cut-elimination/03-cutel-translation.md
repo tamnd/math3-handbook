@@ -1,7 +1,7 @@
 ---
 title: Suy diễn tự nhiên và dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "00000000"
+source_hash: "9e3be5f7"
 translator: agent
 reviewed_by: ""
 ---

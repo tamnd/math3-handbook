@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "00000000"
+source_hash: "60656e84"
 translator: agent
 reviewed_by: ""
 ---
