@@ -13,7 +13,7 @@ $$ A_r f(x) = \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm . $$ {#eq:ldiff-averag
 On $\mathbb{R}$ it is the window average $A_h f$ of Chapter 1 with $h = r$, since the two ends of the window form a null set. @fig:ldiff-averages shows it as the height of a rectangle.
 
 ::: figure fig:ldiff-averages {fig=n6-ldiff-averages width=0.95}
-Left: the continuous function $f(x) = 1 + \frac12 \sin 3x + \frac{x}{4}$ (ink), and the rectangle over the window $(x_0 - r, x_0 + r)$ with $x_0 = 1$ and $r = 0.6$ that has the same area as the region under $f$. Its height is $A_r f(x_0) \approx 0.953$. Right: $A_r f(x_0)$ against $r$ (accent). It tends to $f(x_0) \approx 1.321$, and it stays between the dashed curves $f(x_0) \pm \omega(r)$, where $\omega(r)$ is the largest value of $|f(y) - f(x_0)|$ on the window.
+Left: the continuous function $f(x) = 1 + \frac12 \sin 3x + \frac{x}{4}$ (ink), and the rectangle over the window $(x_0 - r, x_0 + r)$ with $x_0 = 1$ and $r = 0.6$ that has the same area as the region under $f$. Its height is $A_r f(x_0) \approx 1.288$. Right: $A_r f(x_0)$ against $r$ (accent). It tends to $f(x_0) \approx 1.321$, and it stays between the dashed curves $f(x_0) \pm \omega(r)$, where $\omega(r)$ is the largest value of $|f(y) - f(x_0)|$ on the window.
 :::
 
 ::: proposition prop:ldiff-continuous-averages (Averages of continuous functions)

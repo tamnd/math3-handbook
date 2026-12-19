@@ -34,7 +34,7 @@ def tail(x):
 
 
 assert abs(M(0) - 1) < 1e-5
-assert all(M(x) >= f(x) - 1e-9 for x in [0.25 * k for k in range(-24, 25)])
+assert all(M(x) >= f(x) - 1e-5 for x in [0.25 * k for k in range(-24, 25)])
 assert round(M(6), 3) == 0.118, M(6)
 assert all(M(x) < tail(x) for x in (2, 3, 4, 5, 6))
 

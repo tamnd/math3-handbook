@@ -13,7 +13,7 @@ with values in $[0, \infty]$.
 By @prop:ldiff-continuous-averages each $A_r |f|$ is continuous, so $\{ Mf > \alpha \} = \bigcup_{r > 0} \{ A_r |f| > \alpha \}$ is open for each $\alpha$. So $Mf$ is lower semicontinuous, and in particular Borel measurable. From the definition, $M(f + g) \le Mf + Mg$ and $M(cf) = |c| \, Mf$, and $Mf \le K$ when $|f| \le K$ almost everywhere. @fig:ldiff-maximal draws $Mf$ for a Gaussian.
 
 ::: figure fig:ldiff-maximal {fig=n6-ldiff-maximal width=0.95}
-The function $f(x) = e^{-x^2}$ (ink) and its maximal function $Mf$ (accent), computed with radii on a fine grid. $Mf(0) = 1$, and $Mf \ge f$. For large $|x|$ the best ball holds almost all the mass $\int f = \sqrt{\pi}$, and $Mf(x)$ comes close to $\frac{\sqrt{\pi}}{2 |x|}$ (dashed). At $x = 6$, $Mf(x) \approx 0.135$ and $\frac{\sqrt{\pi}}{12} \approx 0.148$.
+The function $f(x) = e^{-x^2}$ (ink) and its maximal function $Mf$ (accent), computed with radii on a fine grid. $Mf(0) = 1$, and $Mf \ge f$. For large $|x|$ the best ball holds almost all the mass $\int f = \sqrt{\pi}$, and $Mf(x)$ behaves like $\frac{\sqrt{\pi}}{2 |x|}$ (dashed), but the ratio tends to $1$ slowly. At $x = 6$, $Mf(x) \approx 0.118$ and $\frac{\sqrt{\pi}}{12} \approx 0.148$.
 :::
 
 ::: proposition prop:ldiff-maximal-not-integrable (The maximal function is not integrable)
@@ -42,7 +42,7 @@ Lebesgue measure on $\mathbb{R}^n$ is inner regular (@thm:omeas-regularity, whic
 A bound of the form $m\{ |g| > \alpha \} \le \frac{C}{\alpha} \lVert f \rVert_1$ for all $\alpha > 0$ is a **weak type inequality** for $g$. The function $g = f$ satisfies it with $C = 1$, by Markov's inequality. @fig:ldiff-weak-type checks @eq:ldiff-weak-type for one function.
 
 ::: figure fig:ldiff-weak-type {fig=n6-ldiff-weak-type width=0.95}
-The function $f$ with two bumps $\max(0, 1 - 4|x|)$ and $\max(0, 1 - 2|x - 2|)$, with $\lVert f \rVert_1 = 0.75$ (ink), and $Mf$ (accent). For $\alpha = 0.3$ the set $\{ Mf > \alpha \}$ is the thick segment on the axis, of length about $2.42$. The bound of @eq:ldiff-weak-type is $3 \cdot 0.75 / 0.3 = 7.5$.
+The function $f$ with two bumps $\max(0, 1 - 4|x|)$ and $\max(0, 1 - 2|x - 2|)$, with $\lVert f \rVert_1 = 0.75$ (ink), and $Mf$ (accent). For $\alpha = 0.3$ the set $\{ Mf > \alpha \}$ is the two thick segments on the axis, of total length about $1.45$. The bound of @eq:ldiff-weak-type is $3 \cdot 0.75 / 0.3 = 7.5$.
 :::
 
 For $p > 1$ the weak bounds for all $\alpha$ add up to a bound in $L^p$.
