@@ -1,7 +1,7 @@
 ---
 title: "Phép quy dẫn và định lý Rice"
 source: content/F5-computability/07-reductions/index.md
-source_hash: "00000000"
+source_hash: "93ac757e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Sau chương này bạn có thể:
 - định nghĩa phép quy dẫn nhiều-một và phép quy dẫn một-một, và dùng chúng để chuyển tính quyết định được và tính không quyết định được;
 - chứng minh rằng tính toàn phần và tính tương đương của các chương trình không quyết định được;
 - phát biểu và chứng minh định lý Rice, và phân biệt các tập chỉ số với các tính chất của chương trình;
-- giải các trường hợp nhỏ của bài toán tương ứng Post, và dựng trường hợp ứng với một máy Turing;
+- giải các thể hiện nhỏ của bài toán tương ứng Post, và dựng thể hiện ứng với một máy Turing;
 - chứng minh rằng bài toán từ cho nửa nhóm không quyết định được;
 - viết lần chạy của một máy Turing thành một câu bậc nhất và chứng minh định lý Church.
 

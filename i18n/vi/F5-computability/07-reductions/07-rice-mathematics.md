@@ -1,7 +1,7 @@
 ---
 title: Các bài toán không quyết định được trong toán học
 source: content/F5-computability/07-reductions/07-rice-mathematics.md
-source_hash: "00000000"
+source_hash: "d203dcaf"
 translator: agent
 reviewed_by: ""
 ---

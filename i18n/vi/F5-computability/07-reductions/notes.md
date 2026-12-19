@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computability/07-reductions/notes.md
-source_hash: "00000000"
+source_hash: "ceb0614d"
 translator: agent
 reviewed_by: ""
 ---

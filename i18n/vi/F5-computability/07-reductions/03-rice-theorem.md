@@ -1,7 +1,7 @@
 ---
 title: Định lý Rice
 source: content/F5-computability/07-reductions/03-rice-theorem.md
-source_hash: "00000000"
+source_hash: "42a19600"
 translator: agent
 reviewed_by: ""
 ---

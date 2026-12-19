@@ -1,7 +1,7 @@
 ---
 title: Từ, nhóm và viên gạch
 source: content/F5-computability/07-reductions/05-rice-word.md
-source_hash: "00000000"
+source_hash: "0c8712c0"
 translator: agent
 reviewed_by: ""
 ---

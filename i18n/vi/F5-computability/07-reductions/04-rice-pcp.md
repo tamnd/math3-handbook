@@ -1,7 +1,7 @@
 ---
 title: Bài toán tương ứng Post
 source: content/F5-computability/07-reductions/04-rice-pcp.md
-source_hash: "00000000"
+source_hash: "a80b162e"
 translator: agent
 reviewed_by: ""
 ---

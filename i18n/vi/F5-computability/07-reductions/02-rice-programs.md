@@ -1,7 +1,7 @@
 ---
 title: Các câu hỏi về chương trình
 source: content/F5-computability/07-reductions/02-rice-programs.md
-source_hash: "00000000"
+source_hash: "a6cffd37"
 translator: agent
 reviewed_by: ""
 ---

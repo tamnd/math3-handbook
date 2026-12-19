@@ -1,7 +1,7 @@
 ---
 title: Phép quy dẫn nhiều-một
 source: content/F5-computability/07-reductions/01-rice-reductions.md
-source_hash: "00000000"
+source_hash: "450170cb"
 translator: agent
 reviewed_by: ""
 ---
