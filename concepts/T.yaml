@@ -811,3 +811,165 @@
     en: [Bang-Zsigmondy theorem]
   home: T1/12-olympiad-methods/04-oly-zsigmondy
   prerequisites: [primitive-prime-divisor, cyclotomic-polynomial]
+# T4 Elliptic Curves, Chapter 1
+- id: projective-plane-field
+  term:
+    en: projective plane over a field
+    vi: mặt phẳng xạ ảnh trên một trường
+  forms:
+    en: [projective planes over a field]
+  home: T4/01-plane-cubics/02-cubc-projective
+  prerequisites: [field, vector-space, homogeneous-coordinates]
+- id: homogeneous-polynomial
+  term:
+    en: homogeneous polynomial
+    vi: đa thức thuần nhất
+  forms:
+    en: [homogeneous polynomials]
+  home: T4/01-plane-cubics/02-cubc-projective
+  prerequisites: [multivariate-polynomial-ring]
+- id: projective-plane-curve
+  term:
+    en: projective plane curve
+    vi: đường cong phẳng xạ ảnh
+  forms:
+    en: [projective plane curves]
+  home: T4/01-plane-cubics/02-cubc-projective
+  prerequisites: [projective-plane-field, homogeneous-polynomial]
+- id: plane-cubic
+  term:
+    en: plane cubic
+    vi: đường bậc ba phẳng
+  forms:
+    en: [plane cubics, cubic curve, cubic curves]
+  home: T4/01-plane-cubics/02-cubc-projective
+  prerequisites: [projective-plane-curve]
+- id: intersection-multiplicity
+  term:
+    en: intersection multiplicity
+    vi: bội giao
+  forms:
+    en: [intersection multiplicities]
+  home: T4/01-plane-cubics/03-cubc-intersection
+  prerequisites: [projective-plane-curve, multiple-root]
+- id: flex-point
+  term:
+    en: flex
+    vi: điểm uốn của đường cong
+  forms:
+    en: [flexes, flex point, flex points]
+  home: T4/01-plane-cubics/03-cubc-intersection
+  prerequisites: [intersection-multiplicity, tangent-line]
+- id: bezout-theorem-curves
+  term:
+    en: Bézout's theorem for curves
+    vi: định lý Bézout cho đường cong
+  forms:
+    en: [Bézout's theorem]
+  home: T4/01-plane-cubics/03-cubc-intersection
+  prerequisites: [intersection-multiplicity, algebraically-closed-field]
+- id: singular-point-curve
+  term:
+    en: singular point of a curve
+    vi: điểm kỳ dị của đường cong
+  forms:
+    en: [singular point, singular points, singular points of a curve]
+  home: T4/01-plane-cubics/04-cubc-singular
+  prerequisites: [projective-plane-curve, formal-derivative]
+- id: nonsingular-curve
+  term:
+    en: nonsingular curve
+    vi: đường cong không kỳ dị
+  forms:
+    en: [nonsingular curves, smooth curve, smooth curves]
+  home: T4/01-plane-cubics/04-cubc-singular
+  prerequisites: [singular-point-curve, algebraically-closed-field]
+- id: node-of-cubic
+  term:
+    en: node of a cubic
+    vi: điểm nút của đường bậc ba
+  forms:
+    en: [node, nodes]
+  home: T4/01-plane-cubics/04-cubc-singular
+  prerequisites: [singular-point-curve, plane-cubic]
+- id: cusp-of-cubic
+  term:
+    en: cusp of a cubic
+    vi: điểm lùi của đường bậc ba
+  forms:
+    en: [cusp, cusps]
+  home: T4/01-plane-cubics/04-cubc-singular
+  prerequisites: [singular-point-curve, plane-cubic]
+- id: chord-tangent-rule
+  term:
+    en: chord-and-tangent rule
+    vi: quy tắc dây cung và tiếp tuyến
+  forms:
+    en: [chord and tangent rule, chord-tangent rule]
+  home: T4/01-plane-cubics/05-cubc-chord-tangent
+  prerequisites: [plane-cubic, nonsingular-curve, rational-point]
+# T4 Elliptic Curves, Chapter 2
+- id: group-law-elliptic
+  term:
+    en: group law of an elliptic curve
+    vi: luật nhóm của đường cong eliptic
+  forms:
+    en: [group law, group laws, chord-and-tangent group law]
+    vi: [luật nhóm]
+  home: T4/02-group-law/01-glaw-group
+  prerequisites: [elliptic-curve, abelian-group, rational-point, tangent-line]
+  mathlib: WeierstrassCurve.Affine.Point
+- id: cayley-bacharach-theorem
+  term:
+    en: Cayley-Bacharach theorem
+    vi: định lý Cayley-Bacharach
+  forms:
+    en: [theorem of Cayley and Bacharach]
+  home: T4/02-group-law/03-glaw-associativity
+  prerequisites: [homogeneous-coordinates]
+- id: weierstrass-equation
+  term:
+    en: Weierstrass equation
+    vi: phương trình Weierstrass
+  forms:
+    en: [Weierstrass equations, general Weierstrass equation, Weierstrass form]
+    vi: [các phương trình Weierstrass]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [elliptic-curve, characteristic]
+  mathlib: WeierstrassCurve
+- id: discriminant-weierstrass
+  term:
+    en: discriminant of a Weierstrass equation
+    vi: biệt thức của phương trình Weierstrass
+  forms:
+    en: [discriminant of the Weierstrass equation, discriminants of Weierstrass equations]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [weierstrass-equation, polynomial-discriminant]
+  mathlib: WeierstrassCurve.Δ
+- id: elliptic-curve-field
+  term:
+    en: elliptic curve over a field
+    vi: đường cong eliptic trên một trường
+  forms:
+    en: [elliptic curves over a field, elliptic curves over fields]
+  home: T4/02-group-law/04-glaw-weierstrass
+  prerequisites: [weierstrass-equation, discriminant-weierstrass, elliptic-curve]
+  mathlib: WeierstrassCurve.IsElliptic
+- id: admissible-change-of-variables
+  term:
+    en: admissible change of variables
+    vi: phép đổi biến chấp nhận được
+  forms:
+    en: [admissible changes of variables, admissible change]
+  home: T4/02-group-law/05-glaw-j-invariant
+  prerequisites: [weierstrass-equation]
+  mathlib: WeierstrassCurve.VariableChange
+- id: j-invariant-weierstrass
+  term:
+    en: j-invariant of a Weierstrass equation
+    vi: bất biến j của phương trình Weierstrass
+  forms:
+    en: [j-invariant of the Weierstrass equation, j-invariants of Weierstrass equations]
+  home: T4/02-group-law/05-glaw-j-invariant
+  prerequisites: [discriminant-weierstrass, j-invariant, admissible-change-of-variables]
+  mathlib: WeierstrassCurve.j

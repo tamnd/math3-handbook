@@ -1,0 +1,10 @@
+key: bertsimas1997
+type: book
+authors: [Dimitris Bertsimas, John N. Tsitsiklis]
+title: Introduction to Linear Optimization
+publisher: Athena Scientific
+address: Belmont, Massachusetts
+year: 1997
+isbn: 978-1-886529-19-9
+open: false
+note: A textbook of linear programming. Chapters 2 to 5 treat the geometry of polyhedra, the simplex method with degeneracy and Bland's rule, duality and sensitivity; later chapters treat networks, the ellipsoid method and interior point methods.

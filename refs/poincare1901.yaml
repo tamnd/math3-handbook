@@ -1,0 +1,11 @@
+key: poincare1901
+type: article
+authors: [Henri Poincaré]
+title: "Sur les propriétés arithmétiques des courbes algébriques"
+journal: Journal de Mathématiques Pures et Appliquées, 5e série
+volume: 7
+year: 1901
+pages: 161-234
+url: http://www.numdam.org/item/JMPA_1901_5_7__161_0/
+open: true
+note: In French. Studies the rational points of curves over the rationals up to birational maps. For the cubics of genus 1 it adds points by chords and tangents, and it defines the rank as the least number of points from which all rational points arise.

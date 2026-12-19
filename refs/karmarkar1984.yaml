@@ -1,0 +1,12 @@
+key: karmarkar1984
+type: article
+authors: [N. Karmarkar]
+title: A new polynomial-time algorithm for linear programming
+journal: Combinatorica
+volume: 4
+number: 4
+year: 1984
+pages: 373-395
+doi: 10.1007/BF02579150
+open: false
+note: A projective method that moves through the interior of the feasible set and solves a linear program in polynomial time, the start of interior point methods.

@@ -38,5 +38,5 @@ def meet(c):
     c.polygon3(patch(WN, U2), fill="series2", k=0.86, edge="series2")
     c.segment3(-1.3 * W, 1.3 * W, color="ink", width=style.VECTOR)
     c.label(1.3 * W, r"\ker \varphi_1 \cap \ker \varphi_2", pos="right", size="footnotesize")
-    c.label(S * (U1 - WN), r"x = z", pos="left", color="series1", size="footnotesize")
+    c.label(S * (-U1 - WN), r"x = z", pos="below", color="series1", size="footnotesize")
     c.label(S * (U2 - WN), r"y = z", pos="below", color="series2", size="footnotesize")

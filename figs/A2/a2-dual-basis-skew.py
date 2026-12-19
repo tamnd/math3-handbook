@@ -42,7 +42,11 @@ def panel(c, phi, col, name, ks, on, off):
         if len(pts) > 1:
             c.path(pts, color=col if k in (0, 1) else "light", width=style.CTRL)
             if k in (0, 1):
-                c.label(pts[-1], f"{name} = {k}", pos="right", color=col, size="footnotesize")
+                # A line that ends at the left edge has its label below right of the end, clear of the line;
+                # the grey level lines run close to that label, so it gets a halo.
+                left = pts[-1][0] < 0
+                c.label(pts[-1], f"{name} = {k}", pos="below right" if left else "right", color=col,
+                        size="footnotesize", halo=left)
     c.arrow((0, 0), b1, color="ink", width=style.CURVE, label="b_1", pos=on)
     c.arrow((0, 0), b2, color="ink", width=style.CURVE, label="b_2", pos=off)
 

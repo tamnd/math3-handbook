@@ -1,0 +1,5 @@
+title: Linear programming and the simplex method
+budget: 38
+concepts: [linear-program, lp-standard-form, slack-variable, basic-feasible-solution, minkowski-weyl-theorem, simplex-method, reduced-cost, ratio-test, simplex-tableau, degenerate-basic-solution, simplex-cycling, blands-rule, two-phase-method, lp-duality-theorem, shadow-price, matrix-game, minimax-theorem, transportation-problem, klee-minty-cube]
+figures: [c4-lpsx-opening, c4-lpsx-transport, c4-lpsx-tableau, c4-lpsx-vertices, c4-lpsx-degenerate, c4-lpsx-phase-one, c4-lpsx-duality, c4-lpsx-shadow, c4-lpsx-game, c4-lpsx-klee-minty, c4-lpsx-pivots]
+sources: [kantorovich1939, hitchcock1941, dantzig1963, gale1951, vonneumann1928a, beale1955, bland1977, klee1972, khachiyan1979, karmarkar1984, spielman2004, schrijver2002, fourier1826, weyl1935, minkowski1896, markowitz1957, bartels1969, ford1956, chvatal1983, bertsimas1997, boyd2004]

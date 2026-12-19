@@ -1,0 +1,12 @@
+key: hitchcock1941
+type: article
+authors: [Frank L. Hitchcock]
+title: The distribution of a product from several sources to numerous localities
+journal: Journal of Mathematics and Physics
+volume: 20
+number: 1-4
+year: 1941
+pages: 224-230
+doi: 10.1002/sapm1941201224
+open: false
+note: States the transportation problem with given supplies, demands and unit costs, and gives a method of solution that resembles the later simplex method.

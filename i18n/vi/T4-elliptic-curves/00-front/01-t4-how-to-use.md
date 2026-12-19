@@ -1,12 +1,12 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/T4-elliptic-curves/00-front/01-t4-how-to-use.md
-source_hash: "3fcac04a"
+source_hash: "137d95f0"
 translator: agent
 reviewed_by: ""
 ---
 
-Diophantus tìm một số chính phương bằng một lập phương cộng với một số cho trước. Hãy lấy đường cong $y^2 = x^3 - 2$ và điểm $(3, 5)$ của nó, vì $25 = 27 - 2$. Tiếp tuyến tại $(3, 5)$ cắt đường cong thêm một lần nữa tại $(129/100, -383/1000)$, một điểm hữu tỉ mới. Newton đã thấy hình học đằng sau điều này: một đường thẳng cắt một đường cong bậc ba tại ba điểm, nên hai điểm hữu tỉ cho một điểm thứ ba. Cuốn sách này biến quy tắc đó thành một nhóm. Hãy lấy một đường cong bậc ba không kỳ dị với một điểm $O$ được chọn. Các điểm của nó có tọa độ trong một trường tạo thành một nhóm abel, với $O$ là phần tử đơn vị. Trên $\mathbb{Q}$ nhóm này hữu hạn sinh, và đó là định lý Mordell, cột mốc của cuốn sách. Trên một trường hữu hạn nhóm này hữu hạn, và cấp của nó gần với số phần tử của trường. Trên $\mathbb{C}$ nhóm này là một xuyến, xuyến mà N5 đã dựng từ một dàn. @fig:t4-chapter-graph cho thấy năm phần của cuốn sách và cách chúng phụ thuộc vào nhau.
+Diophantus tìm một số chính phương bằng một lập phương cộng với một số cho trước. Hãy lấy đường cong $y^2 = x^3 - 2$ và điểm $(3, 5)$ của nó, vì $25 = 27 - 2$. Tiếp tuyến tại $(3, 5)$ cắt đường cong thêm một lần nữa tại $(129/100, 383/1000)$, và ảnh phản xạ của nó $2(3,5) = (129/100, -383/1000)$ là một điểm hữu tỉ mới. Newton đã thấy hình học đằng sau điều này: một đường thẳng cắt một đường cong bậc ba tại ba điểm, nên hai điểm hữu tỉ cho một điểm thứ ba. Cuốn sách này biến quy tắc đó thành một nhóm. Hãy lấy một đường cong bậc ba không kỳ dị với một điểm $O$ được chọn. Các điểm của nó có tọa độ trong một trường tạo thành một nhóm abel, với $O$ là phần tử đơn vị. Trên $\mathbb{Q}$ nhóm này hữu hạn sinh, và đó là định lý Mordell, cột mốc của cuốn sách. Trên một trường hữu hạn nhóm này hữu hạn, và cấp của nó gần với số phần tử của trường. Trên $\mathbb{C}$ nhóm này là một xuyến, xuyến mà N5 đã dựng từ một dàn. @fig:t4-chapter-graph cho thấy năm phần của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:t4-chapter-graph {fig=t4-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này trong năm phần, với tiêu đề rút gọn. Mọi phần đều dùng Phần I, nên Phần I được vẽ thành một dải nằm dưới các phần khác. Một mũi tên từ một phần tới một phần khác nói rằng một chương của phần thứ hai dùng một chương của phần thứ nhất. Một phần cũng dùng mọi phần mà từ đó có một đường đi gồm các mũi tên tới nó, nên mỗi phần ở trên dùng mọi phần đứng trước nó.

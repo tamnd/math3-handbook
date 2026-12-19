@@ -1,0 +1,10 @@
+key: sanov1957
+type: article
+authors: [Ivan N. Sanov]
+title: On the probability of large deviations of random variables
+journal: Matematicheskii Sbornik
+volume: 42(84)
+pages: 11-44
+year: 1957
+open: false
+note: In Russian. Shows that the probability that the empirical law of a sample lies in a set of laws decays exponentially, with the smallest relative entropy in the set as the rate.

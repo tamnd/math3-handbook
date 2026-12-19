@@ -1,0 +1,9 @@
+title: "Đại số tensor, đại số đối xứng và đại số ngoài"
+budget: 20
+concepts: [tensor-algebra, free-algebra, symmetric-algebra, fitting-ideal, clifford-algebra]
+figures: [a6-talg-opening, a6-talg-words, a6-talg-symmetric, a6-talg-exterior, a6-talg-hilbert, a6-talg-adjugate, a6-talg-fitting, a6-talg-clifford]
+sources: [grassmann1844, clifford1878, hamilton1844, fitting1936, bourbaki1989, eisenbud1995, lang2002, dummitfoote2004, mathlib2026]
+source: content/A6-modules/08-tensor-algebras/chapter.yaml
+source_hash: "9309793c"
+translator: agent
+reviewed_by: ""

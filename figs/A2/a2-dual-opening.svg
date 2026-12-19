@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.3pt" height="181.04pt" viewBox="0 0 225.3 181.04">
 <!-- figure a2-dual-opening from figs/A2/a2-dual-opening.py, function opening; fig:dual-opening -->
-<metadata id="m3-figure">{"name": "a2-dual-opening", "source": "figs/A2/a2-dual-opening.py", "function": "opening", "labels": ["fig:dual-opening"], "sha256": "b16b10deb4c81c98abe14c5359164750609b6faff76ef242a1ae2a9746a1ad84", "alt": "Parallel lines of slope minus one half fill the plane. They are the level lines x + 2y = k of the functional phi for the integers k, labelled at their right ends; the line 0 passes through the origin. An arrow v from the origin to (1, 1) crosses the lines 1 and 2 and ends on the line 3. An arrow u lies along the line 0."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-opening", "source": "figs/A2/a2-dual-opening.py", "function": "opening", "labels": ["fig:dual-opening"], "sha256": "1099afbcbc6e75d7a9fafdb74228b534e7eb9978e9076d90bd471e20e587063b", "alt": "Parallel lines of slope minus one half fill the plane. They are the level lines x + 2y = k of the functional phi for the integers k, labelled at their right ends; the line 0 passes through the origin. An arrow v from the origin to (1, 1) crosses the lines 1 and 2 and ends on the line 3. An arrow u lies along the line 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,7 +143,7 @@
 <use xlink:href="#glyph-1-5" x="212.067" y="77.779"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="137.466" y="60.155"/>
+<use xlink:href="#glyph-0-2" x="138.924" y="75.271"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-3" x="182.275" y="150.335"/>

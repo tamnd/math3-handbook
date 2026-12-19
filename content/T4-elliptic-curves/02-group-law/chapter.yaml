@@ -1,0 +1,5 @@
+title: The group law and Weierstrass equations
+budget: 30
+concepts: [group-law-elliptic, cayley-bacharach-theorem, weierstrass-equation, discriminant-weierstrass, elliptic-curve-field, admissible-change-of-variables, j-invariant-weierstrass]
+figures: [t4-glaw-opening, t4-glaw-inverse, t4-glaw-e1-table, t4-glaw-associativity, t4-glaw-nine-points, t4-glaw-j-line, t4-glaw-fermat-cubic, t4-glaw-real, t4-glaw-fp-grid]
+sources: [poincare1901, nagell1928, cassels1991, husemoller2004, silvermantate2015, weil1984, mathlib2026]

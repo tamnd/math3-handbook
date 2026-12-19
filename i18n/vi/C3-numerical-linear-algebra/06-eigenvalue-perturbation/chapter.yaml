@@ -1,0 +1,9 @@
+title: Lý thuyết nhiễu loạn cho trị riêng
+budget: 26
+concepts: [left-eigenvector, departure-from-normality, canonical-angles, pseudospectrum, field-of-values, numerical-abscissa, transient-growth]
+figures: [c3-ept-opening, c3-ept-random-perturbations, c3-ept-bauer-fike, c3-ept-weyl, c3-ept-angles, c3-ept-davis-kahan, c3-ept-pseudospectra-jordan, c3-ept-pseudospectra-grcar, c3-ept-field, c3-ept-transient]
+sources: [trefethen2005, golubvanloan2013, wilkinson1965, parlett1998, hornjohnson2013, hornjohnson1991, weyl1912, toeplitz1918, hausdorff1919, gershgorin1931, hoffman1953, birkhoff1946, bauerfike1960, henrici1962a, kreiss1962, davis1970, kato1949, temple1928, wilkinson1972, leveque1984, spijker1991]
+source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/chapter.yaml
+source_hash: "886c3e81"
+translator: agent
+reviewed_by: ""

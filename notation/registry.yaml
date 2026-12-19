@@ -141,6 +141,9 @@ symbols:
     meaning: the entry of a matrix A in row i and column j
     concept: coefficient-matrix
     volume: A1
+    local:
+      - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
+        scope: T4
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -252,6 +255,8 @@ symbols:
         scope: P2/05-interval-estimation
       - meaning: the ring of the continuous real functions on a space X, as C(X, R)
         scope: F6/02-functors
+      - meaning: the points of the curve C with coordinates in the field L
+        scope: T4
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -271,6 +276,9 @@ symbols:
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
     volume: A1
+    local:
+      - scope: T4
+        meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
   - latex: '. \cap .'
     meaning: the intersection of two subspaces
     concept: subspace-sum
@@ -970,6 +978,8 @@ symbols:
         scope: F6
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F7/01-untyped-lambda
+      - meaning: the arrow of a sequent, with the formulas on the left and the formula on the right
+        scope: F7/04-cut-elimination
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1636,6 +1646,8 @@ symbols:
         scope: F7/02-simple-types
       - scope: G2
         meaning: the Euclidean group of the plane, as E(2)
+      - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
+        scope: T4
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -1901,6 +1913,8 @@ symbols:
     local:
       - scope: T1
         meaning: the Dirichlet convolution of two arithmetic functions, the sum of f(d) g(n/d) over the divisors d of n
+      - scope: T4
+        meaning: the third point of the line through P and Q on a cubic
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2125,6 +2139,8 @@ symbols:
         scope: A5/10-computing-galois-groups
       - meaning: the diagonal functor from a category to its product with itself
         scope: F6/06-adjunctions
+      - meaning: the discriminant of a Weierstrass equation, a polynomial in a_1, ..., a_6
+        scope: T4
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -2233,6 +2249,9 @@ symbols:
     meaning: the winding number of a closed curve around a point
     concept: winding-number
     volume: N2
+    local:
+      - meaning: the weight of a formula in the calculus G4ip, a count of its symbols with each conjunction counted twice
+        scope: F7/04-cut-elimination
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -3594,6 +3613,8 @@ symbols:
     local:
       - meaning: the index I_p(w) of a vector field w at an isolated zero p
         scope: G3/10-global-gauss-bonnet
+      - meaning: the intersection multiplicity of the curve C and the line L at R
+        scope: T4
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -4360,6 +4381,10 @@ symbols:
     meaning: an elimination with the given major part
     concept: curry-howard-correspondence
     volume: F7
+  - latex: '\top'
+    meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
+    concept: craig-interpolation
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module
@@ -4711,6 +4736,9 @@ symbols:
     meaning: the cosine c_k of the Givens rotation G_k in GMRES
     concept: gmres-method
     volume: C3
+    local:
+      - meaning: the quantities c_4 and c_6 of a Weierstrass equation
+        scope: T4
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -5118,8 +5146,45 @@ symbols:
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
     volume: C4
+  # C4 Optimization, Chapter 5
+  - latex: 'A_B'
+    meaning: the m x m matrix of the columns of a basis B of a linear program in standard form
+    concept: basic-feasible-solution
+    volume: C4
+  - latex: 'x_B'
+    meaning: the basic variables of a basis B, x_B = A_B^{-1} b
+    concept: basic-feasible-solution
+    volume: C4
+  - latex: '\bar c_j'
+    meaning: the reduced cost of the variable x_j, c_j - <A_j, y> with the multipliers y of the basis
+    concept: reduced-cost
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
     concept: sphere
     volume: N6
+  # T4 Elliptic Curves, Chapter 1
+  - latex: '\mathbb{P}^2(.)'
+    meaning: the projective plane over the field K
+    concept: projective-plane-field
+    volume: T4
+  - latex: '\mathbb{P}^1(.)'
+    meaning: the projective line over the field K
+    volume: T4
+  - latex: 'O'
+    meaning: 'the point [0 : 1 : 0] at infinity of a Weierstrass cubic'
+    volume: T4
+  - latex: '\nabla F'
+    meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
+    concept: gradient
+    volume: T4
+  # T4 Elliptic Curves, Chapter 2
+  - latex: 'b_{.}'
+    meaning: the quantities b_2, b_4, b_6, b_8 of a Weierstrass equation
+    concept: discriminant-weierstrass
+    volume: T4
+  - latex: 'j'
+    meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
+    concept: j-invariant-weierstrass
+    volume: T4

@@ -1,7 +1,7 @@
 ---
 title: GMRES như một bài toán xấp xỉ bằng đa thức
 source: content/C3-numerical-linear-algebra/11-gmres/03-gmr-polynomial.md
-source_hash: "816ff800"
+source_hash: "c0c946c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Chứng minh lấy $p(z) = (1 - z / c)^k$ trong @eq:gmr-eigbound (@exr:gmr-disc)
 
 ## Miền giá trị số
 
-*Miền giá trị số* của $A$ là $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. Nó là một tập lồi chứa các trị riêng. Phần thực của nó được điều khiển bởi phần đối xứng $M = (A + A^{\mathsf T}) / 2$: với $x$ thực, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
+[[field-of-values|Miền giá trị số]] của $A$ là $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. Nó là một tập lồi (@thm:ept-toeplitz-hausdorff) chứa các trị riêng. Phần thực của nó được điều khiển bởi phần đối xứng $M = (A + A^{\mathsf T}) / 2$: với $x$ thực, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
 
 ::: theorem thm:gmr-elman (Chặn của Elman)
 Nếu $M = (A + A^{\mathsf T}) / 2$ xác định dương với trị riêng nhỏ nhất $\mu$ thì
@@ -80,7 +80,7 @@ Ma trận $A = I + 0.5 G$ cấp 100, trong đó $G$ có các phần tử ngẫu 
 
 ## Giả phổ
 
-Với $\varepsilon > 0$, *$\varepsilon$-giả phổ* là $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, với $\lVert (z I - A)^{-1} \rVert = \infty$ tại các trị riêng. Nó là tập các trị riêng của mọi $A + E$ với $\lVert E \rVert < \varepsilon$ [@trefethen2005].
+Với $\varepsilon > 0$, [[pseudospectrum|$\varepsilon$-giả phổ]] là $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, với $\lVert (z I - A)^{-1} \rVert = \infty$ tại các trị riêng. Nó là tập các trị riêng của mọi $A + E$ với $\lVert E \rVert < \varepsilon$ [@trefethen2005].
 
 ::: theorem thm:gmr-pseudospectral (Chặn bằng giả phổ)
 Cho $\Gamma$ là một hợp hữu hạn các đường cong đóng có tổng độ dài $L$, bao quanh $\Lambda_\varepsilon(A)$, và trên đó $\lVert (z I - A)^{-1} \rVert \le 1 / \varepsilon$. Khi đó

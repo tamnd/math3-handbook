@@ -1,0 +1,12 @@
+key: hudelmaier1993
+type: article
+authors: [Jörg Hudelmaier]
+title: An O(n log n)-space decision procedure for intuitionistic propositional logic
+venue: Journal of Logic and Computation
+volume: 3
+issue: 1
+year: 1993
+pages: 63-75
+doi: 10.1093/logcom/3.1.63
+open: false
+note: A contraction-free calculus for intuitionistic propositional logic, found independently of Dyckhoff, in which every branch of a derivation has a length linear in the size of the end sequent; it gives a decision procedure in O(n log n) space.

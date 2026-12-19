@@ -7,7 +7,7 @@ All the theorems so far need finite variances. This section shows what happens w
 ## Sums of Pareto variables
 
 ::: example ex:lind-symmetric-pareto (Symmetric Pareto sums)
-Let $0 < \alpha < 2$, and let $X$ have the density $\alpha / (2 \lvert x \rvert^{\alpha + 1})$ for $\lvert x \rvert \ge 1$, so that $\mathbb{P}(\lvert X \rvert > x) = x^{-\alpha}$ for $x \ge 1$. Then $\mathbb{E} X^2 = \int_1^\infty \alpha x^{1 - \alpha} \, dx = \infty$. With seed $40 + i$, the Go program forms $S_n / n^{1/\alpha}$ for $n = 1000$, $20\,000$ times, and estimates its characteristic function $\mathbb{E} \cos(t S_n / n^{1/\alpha})$. The limit column is $e^{-c_\alpha \lvert t \rvert^\alpha}$, with the constant $c_\alpha$ of @thm:lind-stable.
+Let $0 < \alpha < 2$, and let $X$ have the density $\alpha / (2 \lvert x \rvert^{\alpha + 1})$ for $\lvert x \rvert \ge 1$, so that $\mathbb{P}(\lvert X \rvert > x) = x^{-\alpha}$ for $x \ge 1$. Then $\mathbb{E} X^2 = \int_1^\infty \alpha x^{1 - \alpha} \, dx = \infty$. With the seeds $40$, $41$ and $42$ for the three rows of the table, the Go program forms $S_n / n^{1/\alpha}$ for $n = 1000$, $20\,000$ times, and estimates its characteristic function $\mathbb{E} \cos(t S_n / n^{1/\alpha})$. The limit column is $e^{-c_\alpha \lvert t \rvert^\alpha}$, with the constant $c_\alpha$ of @thm:lind-stable.
 
 | $\alpha$ | $c_\alpha$ | $t = 0.5$, simulated | limit | $t = 1$, simulated | limit |
 |:---|---:|---:|---:|---:|---:|

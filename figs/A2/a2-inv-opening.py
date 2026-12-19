@@ -34,7 +34,7 @@ def opening(c):
     c.segment3(O, 1.15 * F, color="muted", width=style.CONSTR, dash="dashed")
     c.segment3(E3, AE3, color="muted", width=style.CONSTR, dash="dotted")
     c.arrow3(O, U, label="u", pos="below")
-    c.arrow3(O, AU, color="accent", label="Au", pos="above")
+    c.arrow3(O, AU, color="accent", label="Au", pos="above left")
     c.arrow3(O, E3, label="e_3", pos="left")
     c.arrow3(O, AE3, color="accent", label="Ae_3", pos="left")
     c.arrow3(O, 0.5 * F, label="f", pos="right")

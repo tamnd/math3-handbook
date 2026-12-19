@@ -1,0 +1,12 @@
+key: gentzen1935b
+type: article
+authors: [Gerhard Gentzen]
+title: "Untersuchungen über das logische Schließen. II"
+venue: Mathematische Zeitschrift
+volume: 39
+issue: 1
+year: 1935
+pages: 405-431
+doi: 10.1007/BF01201363
+open: false
+note: In German. The second part of the paper. It applies the Hauptsatz to prove the consistency of predicate logic, a decision procedure for intuitionistic propositional logic and a sharpened form of the Hauptsatz, and it proves that the calculi of natural deduction, of sequents and of Hilbert style derive the same formulas.

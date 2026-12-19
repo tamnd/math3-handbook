@@ -73,7 +73,7 @@ Let $\varphi$ be the characteristic function of $X_1$. Then $F_n$ has the charac
 $$ \frac{24 m}{\pi T} = \frac{18}{\pi \sqrt{2\pi}} \cdot \frac{\rho}{\sqrt{n}} = 2.2858 \, \frac{\rho}{\sqrt{n}} . $$
 For the first term, fix $t$ with $\lvert t \rvert \le T$ and let $s = t/\sqrt{n}$, so that $\rho \lvert s \rvert \le 4/3$. By part 3 of @thm:chf-moments with $n = 2$,
 $$ \Big\lvert \varphi(s) - 1 + \frac{s^2}{2} \Big\rvert \le \frac{\rho \lvert s \rvert^3}{6} \le \frac{4}{3} \cdot \frac{s^2}{6} = \frac{2 s^2}{9} . $$
-Since $\lvert s \rvert \le 4/3$, $1 - s^2/2 \ge 0$, and so $\lvert \varphi(s) \rvert \le 1 - s^2/2 + 2s^2/9 = 1 - 5s^2/18 \le e^{-5s^2/18}$. Let $a = \varphi(s)$, $b = e^{-s^2/2}$ and $c = e^{-5s^2/18}$. Then $\lvert a \rvert \le c$ and $b \le c$. By @lem:chf-power-gap applied to $a/c$ and $b/c$,
+Since $\rho \ge 1$, also $\lvert s \rvert \le 4/3$, so $1 - s^2/2 \ge 0$, and so $\lvert \varphi(s) \rvert \le 1 - s^2/2 + 2s^2/9 = 1 - 5s^2/18 \le e^{-5s^2/18}$. Let $a = \varphi(s)$, $b = e^{-s^2/2}$ and $c = e^{-5s^2/18}$. Then $\lvert a \rvert \le c$ and $b \le c$. By @lem:chf-power-gap applied to $a/c$ and $b/c$,
 $$ \lvert a^n - b^n \rvert = c^n \Big\lvert \Big( \frac{a}{c} \Big)^n - \Big( \frac{b}{c} \Big)^n \Big\rvert \le n c^{n-1} \lvert a - b \rvert . $$
 Since $\lvert e^{-x} - 1 + x \rvert \le x^2/2$ for $x \ge 0$, $\lvert a - b \rvert \le \rho \lvert s \rvert^3/6 + s^4/8$. For $n \ge 10$, $c^{n-1} = e^{-5(n-1)t^2/(18n)} \le e^{-t^2/4}$. So
 $$ \lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert \le e^{-t^2/4} \Big( \frac{\rho \lvert t \rvert^3}{6\sqrt{n}} + \frac{t^4}{8n} \Big) . $$

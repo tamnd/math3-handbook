@@ -1,0 +1,11 @@
+key: klee1972
+type: chapter
+authors: [Victor Klee, George J. Minty]
+title: How good is the simplex algorithm?
+booktitle: Inequalities III, edited by O. Shisha
+publisher: Academic Press
+address: New York
+year: 1972
+pages: 159-175
+open: false
+note: Proceedings of the third symposium on inequalities, Los Angeles, 1969. A squeezed cube in dimension n on which the simplex method with the rule of the most negative reduced cost visits all 2^n vertices.

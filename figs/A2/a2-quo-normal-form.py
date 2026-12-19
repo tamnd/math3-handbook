@@ -40,12 +40,13 @@ ALT = ("A five by five grid of points, coloured in five colours, one for each co
 
 @figure("a2-quo-normal-form", size=(WIDE, 2.4), alt=ALT)
 def normal_form(c):
-    c.axes(-0.9, 4.7, -0.6, 4.7, xlabel="x", ylabel="y", xticks=(1, 2, 3, 4), yticks=())
+    c.axes(-0.9, 4.7, -0.6, 4.7, xlabel="x", ylabel="y", xticks=(1, 2, 3, 4), yticks=(), zero="")
     c.rounded_rect(-0.3, -0.35, 0.3, 4.35, 0.12, color="muted", width=style.CTRL)
     for rep, pts in sorted(COSETS.items()):
         col = COL[rep[1]]
         for v in pts:
             c.point(v, color=col, r=2.6)
         c.circle(rep, 0.2, color=col, width=style.VECTOR)
-    for y in range(1, 5):
-        c.label((-0.36, y), str(y), pos="left", color="ink", size="footnotesize")
+    # the 0 of the axes would touch the box, so it is drawn with the y labels, left of the box, with a halo over the x axis
+    for y in range(0, 5):
+        c.label((-0.36, y), str(y), pos="left", color="ink", size="footnotesize", halo=y == 0)
