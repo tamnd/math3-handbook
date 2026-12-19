@@ -1,0 +1,10 @@
+key: polya1949
+type: inproceedings
+authors: [George Pólya]
+title: Remarks on characteristic functions
+booktitle: Proceedings of the Berkeley Symposium on Mathematical Statistics and Probability
+publisher: University of California Press
+year: 1949
+pages: 115-123
+open: false
+note: Gives the criterion that an even, continuous function that is convex and decreasing on the positive half line, with the value 1 at 0, is a characteristic function.

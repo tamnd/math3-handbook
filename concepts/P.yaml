@@ -2345,3 +2345,53 @@
   home: P3/05-weak-convergence/07-wconv-slutsky
   prerequisites: [convergence-in-distribution, metric-space]
   mathlib: MeasureTheory.LevyProkhorov
+- id: complex-random-variable
+  term:
+    en: complex random variable
+    vi: biến ngẫu nhiên phức
+  forms:
+    en: [complex random variables]
+  home: P3/06-characteristic-functions/01-chf-why
+  prerequisites: [random-variable, expectation]
+- id: characteristic-function
+  term:
+    en: characteristic function
+    vi: hàm đặc trưng
+  forms:
+    en: [characteristic functions]
+  home: P3/06-characteristic-functions/02-chf-definition
+  prerequisites: [complex-random-variable, moment-generating-function]
+  mathlib: MeasureTheory.charFun
+- id: inversion-formula
+  term:
+    en: inversion formula
+    vi: công thức nghịch đảo
+  forms:
+    en: [inversion formulas, Lévy inversion formula]
+    vi: [công thức nghịch đảo Lévy]
+  home: P3/06-characteristic-functions/03-chf-inversion
+  prerequisites: [characteristic-function, lebesgue-integral]
+- id: levy-continuity-theorem
+  term:
+    en: Lévy's continuity theorem
+    vi: định lý liên tục Lévy
+  forms:
+    en: [Lévy continuity theorem, continuity theorem]
+    vi: [định lý liên tục]
+  home: P3/06-characteristic-functions/05-chf-levy
+  prerequisites: [characteristic-function, convergence-in-distribution, tight-family]
+  mathlib: MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun
+- id: cramer-wold-device
+  term:
+    en: Cramér-Wold device
+    vi: phương pháp Cramér-Wold
+  home: P3/06-characteristic-functions/08-chf-vectors
+  prerequisites: [characteristic-function, random-vector, convergence-in-distribution]
+- id: bochner-theorem
+  term:
+    en: Bochner's theorem
+    vi: định lý Bochner
+  forms:
+    en: [Bochner theorem]
+  home: P3/06-characteristic-functions/08-chf-vectors
+  prerequisites: [characteristic-function]

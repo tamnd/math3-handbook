@@ -1,0 +1,12 @@
+key: cramerwold1936
+type: article
+authors: [Harald Cramér, Herman Wold]
+title: Some theorems on distribution functions
+journal: Journal of the London Mathematical Society
+volume: s1-11
+number: 4
+year: 1936
+pages: 290-294
+doi: 10.1112/jlms/s1-11.4.290
+open: false
+note: Shows that the law of a random vector is fixed by the laws of its linear combinations, the device that reduces limit theorems for vectors to the line.
