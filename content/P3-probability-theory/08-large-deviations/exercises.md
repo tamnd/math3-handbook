@@ -28,7 +28,7 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the law $\operatorname{Exp}(1)$.
 
 1. Compute $\Lambda$ and its domain, and show that $I(x) = x - 1 - \log x$ for $x > 0$.
 2. Show that $\mathbb{P}(S_n \ge 2n) \le e^{-n(1 - \log 2)}$.
-3. $S_n$ is the time of the arrival $n$ of a Poisson process with the rate $1$. Use this to write $\mathbb{P}(S_n \ge 2n)$ as a Poisson probability, and compare it with the bound for $n = 10$ and $n = 100$. Compare the bound with the bound of @exr:ldev-poisson-cgf.
+3. $S_n$ is the time of the arrival $n$ of a Poisson process with the rate $1$. Use this to write $\mathbb{P}(S_n \ge 2n)$ as a Poisson probability, and compare it with the bound for $n = 10$ and $n = 100$. For $n = 10$, compare the bound with the bound of @exr:ldev-poisson-cgf, and explain why the two bounds agree.
 :::
 
 ::: exercise exr:ldev-poisson-tilt {level=2}
@@ -119,7 +119,7 @@ Read Sanov's paper of 1957. Find the space of laws and the topology he uses, and
 ::: exercise exr:ldev-tilted-sim {level=2 compute=true}
 The function `TiltedCoinTailWith` of the Go package estimates $\mathbb{P}(S_n \ge 0.6n)$ for the fair coin by tossing a coin with the head probability $q$, which need not be $0.6$.
 
-1. With $10^4$ runs and the seed $n$, compute the estimates and their relative errors for $q = 0.55$, $0.6$, $0.65$ and $0.7$ and for $n = 500$ and $1000$. Compare them with the exact values $4.47 \times 10^{-6}$ and $1.3642 \times 10^{-10}$.
+1. With $10^4$ runs and the seed equal to $n$, compute the estimates and their relative errors for $q = 0.55$, $0.6$, $0.65$ and $0.7$ and for $n = 500$ and $1000$. Compare them with the exact values $4.47 \times 10^{-6}$ and $1.3642 \times 10^{-10}$.
 2. Which $q$ is best? Explain it with the discussion after @prop:ldev-importance.
 3. For $q = 0.7$ and $n = 500$, the estimate is far too small, but its reported relative error is less than $1$. Explain why.
 :::

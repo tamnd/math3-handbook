@@ -6,7 +6,7 @@ This section computes the tail $\mathbb{P}(S_n \ge xn)$ of the number of heads e
 
 ## Coins far from the mean
 
-Let $S_n$ be the number of heads in $n$ tosses of a fair coin, so $\mathbb{P}(S_n = k) = \binom{n}{k} 2^{-n}$. The tail $\mathbb{P}(S_n \ge xn)$ is a finite sum, but its terms are far below the smallest floating point numbers for large $n$. The Go function `BinomialTail` adds the logarithms of the terms, relative to the largest one, and so it keeps the full relative accuracy. For $x = 0.6$ it gives the following table. The column "normal" is the approximation $1 - \Phi(2(x - \frac12)\sqrt{n})$ of the central limit theorem, and the column "Chernoff" is the bound of @ex:lln-chernoff-coin.
+Let $S_n$ be the number of heads in $n$ tosses of a fair coin, so $\mathbb{P}(S_n = k) = \binom{n}{k} 2^{-n}$. The tail $\mathbb{P}(S_n \ge xn)$ is a finite sum, but its terms are far below the smallest floating point numbers for large $n$. The Go function `BinomialTail` adds the logarithms of the terms, relative to the largest one, and so it keeps the full relative accuracy. For $x = 0.6$ it gives the following table. The row "normal" is the approximation $1 - \Phi(2(x - \frac12)\sqrt{n})$ of the central limit theorem, and the row "Chernoff" is the bound of @ex:lln-chernoff-coin.
 
 | $n$ | $10$ | $50$ | $100$ | $200$ | $500$ | $1000$ |
 | --- | --- | --- | --- | --- | --- | --- |

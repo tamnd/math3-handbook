@@ -1,0 +1,5 @@
+title: Conditional expectation
+budget: 30
+concepts: [conditional-probability-given-sigma-algebra, conditional-independence, probability-kernel, regular-conditional-distribution, disintegration-of-measure]
+figures: [p3-cexp-opening, p3-cexp-jensen, p3-cexp-random-bias, p3-cexp-kernel, p3-cexp-gaussian, p3-cexp-kalman]
+sources: [kolmogorov1933, nikodym1930, doob1953, kalman1960, williams1991, durrett2019, billingsley1995, laplace1814, mathlib2026]
