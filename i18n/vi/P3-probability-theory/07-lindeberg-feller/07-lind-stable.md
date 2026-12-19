@@ -1,7 +1,7 @@
 ---
 title: Phương sai vô hạn và phân phối ổn định
 source: content/P3-probability-theory/07-lindeberg-feller/07-lind-stable.md
-source_hash: "aa71d131"
+source_hash: "b8a8c555"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mọi định lý cho đến giờ đều cần phương sai hữu hạn. Mục 
 ## Tổng của các biến Pareto
 
 ::: example ex:lind-symmetric-pareto (Tổng Pareto đối xứng)
-Cho $0 < \alpha < 2$, và cho $X$ có hàm mật độ $\alpha / (2 \lvert x \rvert^{\alpha + 1})$ với $\lvert x \rvert \ge 1$, sao cho $\mathbb{P}(\lvert X \rvert > x) = x^{-\alpha}$ với $x \ge 1$. Khi đó $\mathbb{E} X^2 = \int_1^\infty \alpha x^{1 - \alpha} \, dx = \infty$. Với hạt giống $40 + i$, chương trình Go lập $S_n / n^{1/\alpha}$ với $n = 1000$, $20\,000$ lần, và ước lượng hàm đặc trưng $\mathbb{E} \cos(t S_n / n^{1/\alpha})$ của nó. Cột giới hạn là $e^{-c_\alpha \lvert t \rvert^\alpha}$, với hằng số $c_\alpha$ của @thm:lind-stable.
+Cho $0 < \alpha < 2$, và cho $X$ có hàm mật độ $\alpha / (2 \lvert x \rvert^{\alpha + 1})$ với $\lvert x \rvert \ge 1$, sao cho $\mathbb{P}(\lvert X \rvert > x) = x^{-\alpha}$ với $x \ge 1$. Khi đó $\mathbb{E} X^2 = \int_1^\infty \alpha x^{1 - \alpha} \, dx = \infty$. Với các hạt giống $40$, $41$ và $42$ cho ba hàng của bảng, chương trình Go lập $S_n / n^{1/\alpha}$ với $n = 1000$, $20\,000$ lần, và ước lượng hàm đặc trưng $\mathbb{E} \cos(t S_n / n^{1/\alpha})$ của nó. Cột giới hạn là $e^{-c_\alpha \lvert t \rvert^\alpha}$, với hằng số $c_\alpha$ của @thm:lind-stable.
 
 | $\alpha$ | $c_\alpha$ | $t = 0.5$, mô phỏng | giới hạn | $t = 1$, mô phỏng | giới hạn |
 |:---|---:|---:|---:|---:|---:|

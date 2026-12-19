@@ -1,7 +1,7 @@
 ---
 title: Định lý Berry-Esseen
 source: content/P3-probability-theory/07-lindeberg-feller/06-lind-berry-esseen.md
-source_hash: "334be273"
+source_hash: "6ad18c86"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Gọi $\varphi$ là hàm đặc trưng của $X_1$. Khi đó $F_n$ có hàm đ�
 $$ \frac{24 m}{\pi T} = \frac{18}{\pi \sqrt{2\pi}} \cdot \frac{\rho}{\sqrt{n}} = 2.2858 \, \frac{\rho}{\sqrt{n}} . $$
 Với số hạng thứ nhất, cố định $t$ với $\lvert t \rvert \le T$ và đặt $s = t/\sqrt{n}$, sao cho $\rho \lvert s \rvert \le 4/3$. Theo phần 3 của @thm:chf-moments với $n = 2$,
 $$ \Big\lvert \varphi(s) - 1 + \frac{s^2}{2} \Big\rvert \le \frac{\rho \lvert s \rvert^3}{6} \le \frac{4}{3} \cdot \frac{s^2}{6} = \frac{2 s^2}{9} . $$
-Vì $\lvert s \rvert \le 4/3$, ta có $1 - s^2/2 \ge 0$, và do đó $\lvert \varphi(s) \rvert \le 1 - s^2/2 + 2s^2/9 = 1 - 5s^2/18 \le e^{-5s^2/18}$. Đặt $a = \varphi(s)$, $b = e^{-s^2/2}$ và $c = e^{-5s^2/18}$. Khi đó $\lvert a \rvert \le c$ và $b \le c$. Theo @lem:chf-power-gap áp dụng cho $a/c$ và $b/c$,
+Vì $\rho \ge 1$, ta cũng có $\lvert s \rvert \le 4/3$, nên $1 - s^2/2 \ge 0$, và do đó $\lvert \varphi(s) \rvert \le 1 - s^2/2 + 2s^2/9 = 1 - 5s^2/18 \le e^{-5s^2/18}$. Đặt $a = \varphi(s)$, $b = e^{-s^2/2}$ và $c = e^{-5s^2/18}$. Khi đó $\lvert a \rvert \le c$ và $b \le c$. Theo @lem:chf-power-gap áp dụng cho $a/c$ và $b/c$,
 $$ \lvert a^n - b^n \rvert = c^n \Big\lvert \Big( \frac{a}{c} \Big)^n - \Big( \frac{b}{c} \Big)^n \Big\rvert \le n c^{n-1} \lvert a - b \rvert . $$
 Vì $\lvert e^{-x} - 1 + x \rvert \le x^2/2$ với $x \ge 0$, ta có $\lvert a - b \rvert \le \rho \lvert s \rvert^3/6 + s^4/8$. Với $n \ge 10$, $c^{n-1} = e^{-5(n-1)t^2/(18n)} \le e^{-t^2/4}$. Vậy
 $$ \lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert \le e^{-t^2/4} \Big( \frac{\rho \lvert t \rvert^3}{6\sqrt{n}} + \frac{t^4}{8n} \Big) . $$
