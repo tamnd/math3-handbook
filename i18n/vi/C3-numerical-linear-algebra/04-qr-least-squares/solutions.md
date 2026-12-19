@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/solutions.md
-source_hash: "ee1057e1"
+source_hash: "a078ef93"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ chính là @eq:qrl-wy với $k = 2$.
 :::
 
 ::: solution exr:qrl-orthogonality-compute
-Phép kiểm thử `TestOrthogonality` của gói `qr` làm phần 1. Chẳng hạn, nó in ra $8.7 \cdot 10^{-7}$, $1.7 \cdot 10^{-11}$, $6.9 \cdot 10^{-16}$ và $7.2 \cdot 10^{-16}$ với $\kappa = 10^{6}$.
+Phép kiểm thử `TestOrthogonality` của gói `qr` làm phần 1. Chẳng hạn, nó in ra $8.7 \cdot 10^{-7}$, $1.7 \cdot 10^{-11}$, $6.9 \cdot 10^{-16}$ và $7.2 \cdot 10^{-16}$ với $\kappa = 10^{6}$. Các giá trị này khác với bảng của mục mở đầu, vì phép kiểm thử sinh các ma trận ngẫu nhiên $U$ và $V$ với hạt giống là số mũ của $\kappa$, còn `TestOpening` dùng một hạt giống khác.
 
 1. Phương pháp cổ điển đi theo $u \kappa^{2}$ cho tới $\kappa = 10^{7}$ và có cỡ 1 từ $10^{9}$ trở đi. Phương pháp cải biên đi theo $u \kappa$ trên toàn khoảng. Hai phương pháp còn lại giữ dưới $10^{-15}$.
 2. Khớp $\log_{10}$ của độ mất theo $\log_{10} \kappa$ trên $\kappa \le 10^{7}$ cho độ dốc gần 2 với phương pháp cổ điển. Trên toàn khoảng, phương pháp cải biên cho độ dốc gần 1, với độ phân tán từ ma trận này sang ma trận khác.

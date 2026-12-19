@@ -1,7 +1,7 @@
 ---
 title: Thiếu hạng và chọn trụ theo cột
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/07-qrl-pivoting.md
-source_hash: "34feb71a"
+source_hash: "7b0123e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Chọn trụ theo cột cho một phân tích QR làm lộ hạng trong hầu h�
 
 Khi $A$ có hạng $k < n$, bài toán bình phương tối thiểu có nhiều nghiệm, và A1 đã chọn ra nghiệm có chuẩn nhỏ nhất, $x^{+} = A^{+} b$ (@thm:pseudoinverse). Chọn trụ theo cột với $R_{22}$ được gán bằng 0 cho $A \Pi = Q \begin{bmatrix} R_{11} & R_{12} \\ 0 & 0 \end{bmatrix}$. Thêm một phân tích nữa, một ma trận trực giao $Z$ với $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix} = \begin{bmatrix} T & 0 \end{bmatrix} Z^{\mathsf T}$ và $T$ khả nghịch, tam giác, cấp $k$, cho
 $$ A = Q \begin{bmatrix} T & 0 \\ 0 & 0 \end{bmatrix} Z^{\mathsf T} \Pi^{\mathsf T} . $$ {#eq:qrl-complete-orthogonal}
-Ở đây $Z$ đến từ một phân tích QR của $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix}^{\mathsf T}$, và $T$ là chuyển vị của thừa số tam giác của nó. Với $y = Z^{\mathsf T} \Pi^{\mathsf T} x$ và $c = Q^{\mathsf T} b$, phần dư là $\lVert T y_{1 : k} - c_{1 : k} \rVert_2^{2} + \lVert c_{k + 1 : m} \rVert_2^{2}$, bất kể $y_{k + 1 : n}$ là gì. Ánh xạ từ $x$ tới $y$ là trực giao, nên chuẩn nhỏ nhất đạt được khi $y_{k + 1 : n} = 0$:
+Ở đây $Z$ đến từ một phân tích QR của $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix}^{\mathsf T}$, và $T$ là chuyển vị của thừa số tam giác của nó. Với $y = Z^{\mathsf T} \Pi^{\mathsf T} x$ và $c = Q^{\mathsf T} b$, bình phương chuẩn của phần dư là $\lVert T y_{1 : k} - c_{1 : k} \rVert_2^{2} + \lVert c_{k + 1 : m} \rVert_2^{2}$, bất kể $y_{k + 1 : n}$ là gì. Ánh xạ từ $x$ tới $y$ là trực giao, nên chuẩn nhỏ nhất đạt được khi $y_{k + 1 : n} = 0$:
 $$ x^{+} = \Pi Z \begin{bmatrix} T^{-1} c_{1 : k} \\ 0 \end{bmatrix} . $$
 Cách này tốn ít hơn nhiều so với SVD, và nó đáng tin cậy ngang với cách chọn $k$.
 
