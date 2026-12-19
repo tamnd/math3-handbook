@@ -47,12 +47,12 @@ func main() {
 			fmt.Printf("no derivation, %d sequents tried; a failed branch:\n%s", calls, seq.Branch(failed))
 			return
 		}
-		fmt.Printf("%s%d rules, %d sequents tried\n", seq.Show(d), d.Size(), calls)
+		fmt.Printf("%srules %d, sequents tried %d\n", seq.Show(d), d.Size(), calls)
 		if *lj {
 			l := seq.ToLJ(d)
 			e, log := seq.Eliminate(l)
-			fmt.Printf("in LJ: %d rules, %d cuts\n%s", l.Size(), l.Cuts(), seq.Log(log))
-			fmt.Printf("cut-free: %d rules\n%s", e.Size(), seq.Show(e))
+			fmt.Printf("in LJ: rules %d, cuts %d\n%s", l.Size(), l.Cuts(), seq.Log(log))
+			fmt.Printf("cut-free: rules %d\n%s", e.Size(), seq.Show(e))
 		}
 	case *cut != "":
 		m, err := cuho.Parse(*cut)
@@ -63,14 +63,14 @@ func main() {
 		if err != nil {
 			fail(err)
 		}
-		fmt.Printf("%s%d rules, %d cuts\n", seq.Show(d), d.Size(), d.Cuts())
+		fmt.Printf("%srules %d, cuts %d\n", seq.Show(d), d.Size(), d.Cuts())
 		e, log := seq.Eliminate(d)
 		fmt.Print(seq.Log(log))
 		n, err := seq.ToTerm(e, nil)
 		if err != nil {
 			fail(err)
 		}
-		fmt.Printf("cut-free: %d rules\n%sterm: %s\n", e.Size(), seq.Show(e), n)
+		fmt.Printf("cut-free: rules %d\n%sterm: %s\n", e.Size(), seq.Show(e), n)
 	case *interpolate != "":
 		s, split := sequent(*interpolate)
 		if split < 0 {

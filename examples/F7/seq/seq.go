@@ -98,11 +98,11 @@ func Show(d *Deriv) string {
 	var b strings.Builder
 	var walk func(d *Deriv, depth int)
 	walk = func(d *Deriv, depth int) {
-		r := d.Rule
+		cut := ""
 		if d.Rule == Cut {
-			r = "Cut " + d.Main.String()
+			cut = "   cut formula " + d.Main.String()
 		}
-		fmt.Fprintf(&b, "%s%-4s %s\n", strings.Repeat("  ", depth), r, d.Seq)
+		fmt.Fprintf(&b, "%s%-4s %s%s\n", strings.Repeat("  ", depth), d.Rule, d.Seq, cut)
 		for _, p := range d.Prem {
 			walk(p, depth+1)
 		}

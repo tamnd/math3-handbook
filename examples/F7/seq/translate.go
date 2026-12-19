@@ -63,24 +63,45 @@ func fromTerm(g cuho.Context, m *cuho.Term) *Deriv {
 	case cuho.Inr:
 		return mk(gamma, c, ROr2, nil, fromTerm(g, m.M))
 	}
-	// an elimination: a cut on the major premise, of type a, whose right premise Γ, a ⇒ C ends with the left rule
-	major := fromTerm(g, m.M)
-	a := major.Seq.C
-	ga := with(gamma, a)
-	var left *Deriv
-	switch m.Kind {
-	case cuho.App: // Γ, A → C ⇒ C by L→ from Γ, A → C ⇒ A and Γ, C ⇒ C
-		left = mk(ga, c, LImp, a, Weaken(fromTerm(g, m.N), a), Id(gamma, c))
-	case cuho.Fst: // Γ, A ∧ B ⇒ A by L∧ from Γ, A, B ⇒ A
-		left = mk(ga, c, LAnd, a, Weaken(Id(gamma, a.A), a.B))
-	case cuho.Snd:
-		left = mk(ga, c, LAnd, a, Id(with(gamma, a.A), a.B))
-	case cuho.Case:
-		left = mk(ga, c, LOr, a, fromTerm(ext(m.X, a.A), m.N), fromTerm(ext(m.Y, a.B), m.P))
-	default: // abort
-		left = mk(ga, c, LBot, nil)
+	// an elimination: the left rule for its major premise, of type a. If the major premise is a variable, a is in Γ
+	// and the left rule acts on it. Otherwise a cut on a comes first, whose right premise Γ, a ⇒ C ends with the
+	// left rule.
+	a, _ := cuho.TypeOf(g, m.M)
+	if m.M.Kind == cuho.Var {
+		return left(g, gamma, m, a, c, false)
 	}
-	return mk(gamma, c, Cut, a, major, left)
+	return mk(gamma, c, Cut, a, fromTerm(g, m.M), left(g, with(gamma, a), m, a, c, true))
+}
+
+// left gives a derivation of Γ ⇒ C, with a in Γ, that ends with the left rule for a, for the elimination m whose
+// major premise has the type a. Its other premises come from the parts of m. The left rules of LJ drop the formula
+// they act on, except L→ in its left premise, so a case takes a second copy of a and contracts it afterwards. If
+// cut is true, a is the cut formula, which g does not have, and the derivations of the parts are weakened by a.
+func left(g cuho.Context, gamma []*P, m *cuho.Term, a, c *P, cut bool) *Deriv {
+	rest := without(gamma, a)
+	sub := func(x string, b *P, n *cuho.Term) *Deriv {
+		h := g
+		if x != "" {
+			h = append(append(cuho.Context{}, g...), cuho.Binding{Name: x, Type: b})
+		}
+		d := fromTerm(h, n)
+		if cut {
+			d = Weaken(d, a)
+		}
+		return d
+	}
+	switch m.Kind {
+	case cuho.App: // L→ from Γ ⇒ A and Γ', C ⇒ C
+		return mk(gamma, c, LImp, a, sub("", nil, m.N), Id(rest, c))
+	case cuho.Fst: // L∧ from Γ', A, B ⇒ A
+		return mk(gamma, c, LAnd, a, Weaken(Id(rest, a.A), a.B))
+	case cuho.Snd:
+		return mk(gamma, c, LAnd, a, Id(with(rest, a.A), a.B))
+	case cuho.Case: // L∨ on a second copy of a, from Γ, A ⇒ C and Γ, B ⇒ C, then contraction
+		d := mk(with(gamma, a), c, LOr, a, sub(m.X, a.A, m.N), sub(m.Y, a.B, m.P))
+		return Contract(d, a)
+	}
+	return mk(gamma, c, LBot, nil) // abort
 }
 
 // endregion

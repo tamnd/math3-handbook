@@ -85,8 +85,8 @@ type CutStep struct {
 }
 
 func (s CutStep) String() string {
-	return fmt.Sprintf("cut %-12s premises %d + %d rules, %d steps, %d rules after", s.D, s.Left, s.Right, s.Steps,
-		s.After)
+	return fmt.Sprintf("cut on %s: premises of %d and %d rules, %d steps, %d rules after", s.D, s.Left, s.Right,
+		s.Steps, s.After)
 }
 
 // region cutel-eliminate
