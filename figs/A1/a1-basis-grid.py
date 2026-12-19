@@ -36,6 +36,9 @@ def grid(a, b):
     a.arrow(O, B2, label=r"\mathbf{b}_2", pos="above left", at=0.7)
     a.arrow(O, X, color="accent", width=style.CURVE)
     a.point(X, r"\mathbf{x}", pos="above right", color="accent")
+    for it in a.items:  # the labels sit on the lattice: clear it behind them
+        if it["kind"] == "label":
+            it["halo"] = True
     a.caption = r"$[\mathbf{x}]_{\mathcal{B}} = (1, 2)$"
     b.helper(4 * E1, X)
     b.helper(O, 4 * E1)

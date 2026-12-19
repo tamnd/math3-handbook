@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.21pt" height="96.52pt" viewBox="0 0 376.21 96.52">
 <!-- figure a1-perspective from figs/A1/a1-perspective.py, function perspective_fig; fig:perspective -->
-<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "41fcaaa32318da724e876202bf567eb148c6e657f8bdb6623b4d89e9c85a6e20"}</metadata>
+<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "d67620a23b857647ec7d023d690ae1f166a6a83d3e60ca97a722658ebfb3fc9e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,6 +161,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="88.777" y="61.252"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 52.65 27.82 L 42.54 27.82 C 41.99 27.82 41.55 28.26 41.55 28.81 L 41.55 34.73 C 41.55 35.28 41.99 35.72 42.54 35.72 L 52.65 35.72 C 53.2 35.72 53.64 35.28 53.64 34.73 L 53.64 28.81 C 53.64 28.26 53.2 27.82 52.65 27.82 Z M 52.65 27.82 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="43.034" y="34.148"/>
 <use xlink:href="#glyph-1-2" x="46.722" y="34.148"/>
@@ -169,6 +170,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="157.968" y="61.252"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 52.65 38.2 L 42.54 38.2 C 41.99 38.2 41.55 38.65 41.55 39.2 L 41.55 45.1 C 41.55 45.65 41.99 46.09 42.54 46.09 L 52.65 46.09 C 53.2 46.09 53.64 45.65 53.64 45.1 L 53.64 39.2 C 53.64 38.65 53.2 38.2 52.65 38.2 Z M 52.65 38.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="43.034" y="44.528"/>
 <use xlink:href="#glyph-1-2" x="46.722" y="44.528"/>

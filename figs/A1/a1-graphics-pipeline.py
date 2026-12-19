@@ -73,6 +73,9 @@ def pipeline(a, b, c):
     box(a, (1, 0, 0), (0, 1, 0), (0, 0, 1), VIEW, skip_origin=True)
     b.camera = Camera(*SIDE)
     b.axes3(length=(1.2, 1.6, 1.2), labels=("x", "-z", "y"))
+    for it in b.items:  # the rays to the camera cross the label -z
+        if it["kind"] == "label" and "-z" in it["text"]:
+            it["halo"] = True
     for q in VIEWED.values():
         b.segment3(page(q), (0, 0, 0), color="muted", width=style.CONSTR)
     b.polygon3([page(VIEWED[k]) for k in NEAR], k=0.8, opacity=0.8, edge=None)

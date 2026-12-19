@@ -54,7 +54,7 @@ def steps(a, b, c):
 
     axes(c)
     c.polygon3(patch(Q1, Q2, O + 0.35 * Q1 + 0.2 * Q2, half=(0.75, 0.6)), k=0.88, edge="muted")
-    c.arrow3(O, Q1, color="muted", label=r"\mathbf{q}_1", pos="below")
+    c.arrow3(O, Q1, color="muted", label=r"\mathbf{q}_1", pos="above")
     c.arrow3(O, Q2, color="muted", label=r"\mathbf{q}_2", pos="left")
     c.arrow3(O, A3, label=r"\mathbf{a}_3", pos="right")
     c.segment3(P3, A3, color="accent", width=0.6, dash="dashed")

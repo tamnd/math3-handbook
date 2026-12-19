@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.58pt" height="168.94pt" viewBox="0 0 170.58 168.94">
 <!-- figure a1-regression-line from figs/A1/a1-regression-line.py, function regression; fig:regression-line -->
-<metadata id="m3-figure">{"name": "a1-regression-line", "source": "figs/A1/a1-regression-line.py", "function": "regression", "labels": ["fig:regression-line"], "sha256": "4158ff0840c5e53d19fa736c17b9d5a35e4e9640839cc0b77ef77deefac48483", "alt": "Four points in the plane at t = 0, 1, 2 and 3 with heights 1, 2, 2 and 4, and the line y = 0.9 + 0.9 t. A short vertical segment joins each point to the line; the segments are labelled with the residuals 0.1, 0.2, -0.7 and 0.4. A hollow dot on the line marks the mean point (1.5, 2.25)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-regression-line", "source": "figs/A1/a1-regression-line.py", "function": "regression", "labels": ["fig:regression-line"], "sha256": "d27b907bb6df1d3c85a60dcb6a1879ccabfaea2cfdb9f06bac1ba49d3ae3f179", "alt": "Four points in the plane at t = 0, 1, 2 and 3 with heights 1, 2, 2 and 4, and the line y = 0.9 + 0.9 t. A short vertical segment joins each point to the line; the segments are labelled with the residuals 0.1, 0.2, -0.7 and 0.4. A hollow dot on the line marks the mean point (1.5, 2.25)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,9 +154,9 @@
 <use xlink:href="#glyph-1-10" x="164.272" y="33.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="15.306" y="129.589"/>
-<use xlink:href="#glyph-2-1" x="18.541" y="129.589"/>
-<use xlink:href="#glyph-2-2" x="20.071" y="129.589"/>
+<use xlink:href="#glyph-2-0" x="14.684" y="136.49"/>
+<use xlink:href="#glyph-2-1" x="17.919" y="136.49"/>
+<use xlink:href="#glyph-2-2" x="19.449" y="136.49"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="29.602" y="101.058"/>

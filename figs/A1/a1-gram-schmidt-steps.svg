@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.76pt" height="120.16pt" viewBox="0 0 360.76 120.16">
 <!-- figure a1-gram-schmidt-steps from figs/A1/a1-gram-schmidt-steps.py, function steps; fig:gram-schmidt-steps -->
-<metadata id="m3-figure">{"name": "a1-gram-schmidt-steps", "source": "figs/A1/a1-gram-schmidt-steps.py", "function": "steps", "labels": ["fig:gram-schmidt-steps"], "sha256": "8685a5203265a13d10538d7598e6351d4c9dacb0d3180841ce7881fb96c50590", "alt": "Three panels in space. In the first, a1 is scaled down to the unit vector q1. In the second, a2 drops its shadow on the line of q1, and the rest v2 stands at a right angle to q1. In the third, a3 drops its shadow on the plane of q1 and q2, and the rest v3 stands at a right angle to that plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-gram-schmidt-steps", "source": "figs/A1/a1-gram-schmidt-steps.py", "function": "steps", "labels": ["fig:gram-schmidt-steps"], "sha256": "368cc12a826e01a02e179df66c7655b61ee208db28df852509d684878e01fb93", "alt": "Three panels in space. In the first, a1 is scaled down to the unit vector q1. In the second, a2 drops its shadow on the line of q1, and the rest v2 stands at a right angle to q1. In the third, a3 drops its shadow on the plane of q1 and q2, and the rest v3 stands at a right angle to that plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -269,10 +269,10 @@
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 305.35 -80.76 L 323.35 -47.87 " transform="matrix(0.993, 0, 0, -0.993, -17.478, 0.268)"/>
 <path fill="#6b7280" stroke-width="0.794" stroke="#6b7280" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.477, -0.871, -0.871, -0.477, 302.738, 49.433)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="329.092" y="76.898"/>
+<use xlink:href="#glyph-0-1" x="329.092" y="63.162"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="334.195" y="78.768"/>
+<use xlink:href="#glyph-1-0" x="334.195" y="65.032"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-1" x="292.774" y="46.271"/>

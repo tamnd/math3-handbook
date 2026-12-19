@@ -27,7 +27,7 @@ ALT = ("A tilted plane through the origin in space with two arrows lying in it, 
 def null_plane(c):
     c.polygon3(PATCH, k=0.86, edge="accent")
     c.axes3(1.8)
-    c.arrow3(O, S1, label=r"\mathbf{s}_1", pos="above")
+    c.arrow3(O, S1, label=r"\mathbf{s}_1", pos="above left")
     c.arrow3(O, S2, label=r"\mathbf{s}_2", pos="right")
     c.arrow3(O, R, color="accent", label=r"\mathbf{r} = (1, 2, -1)", pos="below")
     c.label(max(PATCH, key=lambda p: c.P(p)[1]), r"N(A)", pos="above", color="accent")

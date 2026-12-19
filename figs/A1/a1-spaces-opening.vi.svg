@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="130.22pt" viewBox="0 0 378.07 130.22">
 <!-- figure a1-spaces-opening from figs/A1/a1-spaces-opening.py, function opening; fig:spaces-opening -->
-<metadata id="m3-figure">{"name": "a1-spaces-opening", "source": "figs/A1/a1-spaces-opening.py", "function": "opening", "labels": ["fig:spaces-opening"], "sha256": "afc00a4fa0a31910207c88590a26fc2f0be08d52cc755e1ee75dabe7a730c98c", "alt": "Three panels. Two arrows in the plane and their sum; two functions and their sum; two sequences and their sum, term by term."}</metadata>
+<metadata id="m3-figure">{"name": "a1-spaces-opening", "source": "figs/A1/a1-spaces-opening.py", "function": "opening", "labels": ["fig:spaces-opening"], "sha256": "5c7b97781fa646d5da20908dd568c6a6344db645c62363a0345009547e63aa6b", "alt": "Three panels. Two arrows in the plane and their sum; two functions and their sum; two sequences and their sum, term by term."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,7 +262,7 @@
 <use xlink:href="#glyph-3-0" x="273.791" y="82.965"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="290.472" y="82.949"/>
+<use xlink:href="#glyph-3-1" x="285.397" y="82.301"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-2" x="307.125" y="82.965"/>

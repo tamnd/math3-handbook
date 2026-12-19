@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.19pt" height="174.55pt" viewBox="0 0 152.19 174.55">
 <!-- figure a1-null-space-plane from figs/A1/a1-null-space-plane.py, function null_plane; fig:null-space-plane -->
-<metadata id="m3-figure">{"name": "a1-null-space-plane", "source": "figs/A1/a1-null-space-plane.py", "function": "null_plane", "labels": ["fig:null-space-plane"], "sha256": "fa7f89040b1c2ed141e775ad35c7236539e6ec361992ee61147bd14c3822f349", "alt": "A tilted plane through the origin in space with two arrows lying in it, s1 and s2, and a third arrow, the row of A, standing on the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-null-space-plane", "source": "figs/A1/a1-null-space-plane.py", "function": "null_plane", "labels": ["fig:null-space-plane"], "sha256": "905b74f02ea185db18a546ed7be76099edf7de304b895185b3ca418013d84064", "alt": "A tilted plane through the origin in space with two arrows lying in it, s1 and s2, and a third arrow, the row of A, standing on the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,10 +91,10 @@
 <use xlink:href="#glyph-0-2" x="69.508" y="20.395"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="103.623" y="62.689"/>
+<use xlink:href="#glyph-1-0" x="96.882" y="63.337"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="107.432" y="64.562"/>
+<use xlink:href="#glyph-2-0" x="100.69" y="65.21"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="70.156" y="68.509"/>

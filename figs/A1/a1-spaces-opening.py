@@ -64,7 +64,7 @@ def opening(a, b, c):
         c.point((k - 0.18, A[k]), r=1.6)
         c.point((k, B[k]), r=1.6, hollow=True)
         c.point((k + 0.18, S[k]), color="accent", r=2.0)
-        c.label((k, 0), str(k), pos="below", size="footnotesize", math=True)
+        c.label((k, 0), str(k), pos="below left" if k == 1 else "below", size="footnotesize", math=True)
     c.label((5 - 0.18, A[5]), "a", pos="right")
     c.label((5, B[5]), "b", pos="right")
     c.label((4 + 0.18, S[4]), "a + b", pos="above", color="accent")

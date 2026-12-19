@@ -24,7 +24,7 @@ def parallelepiped(c):
     cs, hid = box(c, U, V, W, VIEW)
     assert len(hid) == 3              # three edges at one corner are hidden
     c.segment3(W, FOOT, color="accent", width=0.8, dash="densely dashed")
-    c.label((W + FOOT) / 2, "1.5", pos="left", color="accent")
+    c.label((W + FOOT) / 2, "1.5", pos="right", color="accent")
     c.label(0.75 * U + 0.75 * V, "4", pos="center", color="accent")
     for X, name, where in [(U, "u", "below"), (V, "v", "right"), (W, "w", "left")]:
         c.arrow3((0, 0, 0), X, label=rf"\mathbf{{{name}}}", pos=where)

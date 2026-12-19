@@ -34,7 +34,9 @@ ALT = ("Three panels with the same ten points that follow one period of a sine w
 
 def panel(c, d):
     coef, s = FITS[d]
-    c.axes(0, 1.05, -1.6, 1.6, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], xticklabels=["", "1"])
+    c.axes(0, 1.05, -1.6, 1.6, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], xticklabels=["", ""])
+    # the last point sits just under the axis at t = 1, and the curves reach it from the left, so the 1 goes above right
+    c.label((1, 0), "1", pos="above right", size="footnotesize", gap=2.0)
     c.function(lambda t: float(np.polynomial.polynomial.polyval(t, coef)), 0, 1, n=300, ymax=1.6)
     c.points(list(zip(T, Y, strict=True)))
     words = f"degree {d}: " + (r"sum $0$" if s < 1e-12 else rf"sum ${s:.2f}$")

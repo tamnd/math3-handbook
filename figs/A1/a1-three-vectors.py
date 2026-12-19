@@ -31,11 +31,15 @@ def third(a, b):
     for c in (a, b):
         c.axes3((2.0, 3.0, 2.6))
         c.polygon3(PLANE, k=0.88, edge="accent")
-        c.arrow3(O, W1, label=r"\mathbf{w}_1", pos="below right")
-        c.arrow3(O, W2, label=r"\mathbf{w}_2", pos="above left")
+        # the labels sit on the plane, so each has a halo where an edge of the plane passes behind it
+        c.arrow3(O, W1)
+        c.label(W1, r"\mathbf{w}_1", pos="below right", halo=True)
+        c.arrow3(O, W2)
+        c.label(W2, r"\mathbf{w}_2", pos="above left", halo=True)
     a.segment3(W1, W3, color="muted", width=0.5, dash="dashed")
     a.segment3(W2, W3, color="muted", width=0.5, dash="dashed")
-    a.arrow3(O, W3, color="accent", width=1.2, label=r"\mathbf{w}_3", pos="above")
+    a.arrow3(O, W3, color="accent", width=1.2)
+    a.label(W3, r"\mathbf{w}_3", pos="above", color="accent", halo=True)
     a.caption = r"$\mathbf{w}_3$ in the plane"
     b.segment3(E3, FOOT, color="muted", width=0.5, dash="dashed")
     b.point(FOOT, r=1.2)

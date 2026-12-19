@@ -29,7 +29,8 @@ ALT = ("A scatter plot of 150 points with the first score from -3.2 to 3.8 acros
 def iris_pca(c):
     c.view(-3.9, 4.6, -1.9, 2.0)
     c.axes(-3.6, 4.2, -1.5, 1.7, xlabel=r"z_1", ylabel=r"z_2", xticks=[-3, -2, -1, 1, 2, 3, 4], yticks=[-1, 1],
-           over=0.25)
+           over=0.25, xticklabels=["", "-2", "-1", "", "", "3", "4"], zero="")
+    # the clouds cover the axis at -3, 0, 1 and 2, so those ticks carry no number
     for z, n in zip(Z, NAMES):
         p = (z[0], z[1])
         if n == "setosa":

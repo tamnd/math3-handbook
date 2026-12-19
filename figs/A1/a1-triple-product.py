@@ -41,5 +41,5 @@ def box(c):
     c.segment3(W, FOOT, color="accent", width=0.8, dash="densely dashed")
     c.label((W + FOOT) / 2, "2", pos="right", color="accent")
     c.label(0.3 * U + 0.7 * V, "6", pos="center", color="accent")
-    for X, name, where in [(U, "u", "below"), (V, "v", "left"), (W, "w", "left")]:
+    for X, name, where in [(U, "u", "right"), (V, "v", "left"), (W, "w", "below left")]:
         c.arrow3((0, 0, 0), X, label=rf"\mathbf{{{name}}}", pos=where)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.98pt" height="165.61pt" viewBox="0 0 237.98 165.61">
 <!-- figure a1-plane-normal from figs/A1/a1-plane-normal.py, function plane_normal; fig:plane-normal -->
-<metadata id="m3-figure">{"name": "a1-plane-normal", "source": "figs/A1/a1-plane-normal.py", "function": "plane_normal", "labels": ["fig:plane-normal"], "sha256": "6d3b63439da49c09975103b0ec84f1635c57c0d546a136dfc298164da9f1f4bb"}</metadata>
+<metadata id="m3-figure">{"name": "a1-plane-normal", "source": "figs/A1/a1-plane-normal.py", "function": "plane_normal", "labels": ["fig:plane-normal"], "sha256": "b0e362dfe56df8636f59c339156d802b1bddb156c1a5e9e397db1ec346968e9b"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,13 +96,13 @@
 <use xlink:href="#glyph-0-5" x="109.231" y="156.973"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="58.849" y="116.574"/>
+<use xlink:href="#glyph-0-3" x="59.5" y="108.865"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="55.374" y="118.488"/>
+<use xlink:href="#glyph-0-4" x="56.024" y="110.779"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="60.714" y="118.488"/>
+<use xlink:href="#glyph-0-6" x="61.365" y="110.779"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="132.102" y="54.952"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.59pt" height="161.62pt" viewBox="0 0 254.59 161.62">
 <!-- figure a1-point-plane-distance from figs/A1/a1-point-plane-distance.py, function distance; fig:point-plane-distance -->
-<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "27cd1974f16bb9c3681dbe9388cc28dd950aba61efb96c225657cdff93690e49"}</metadata>
+<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "1065bc6164c261ea05af3c526116022fb5f9ec9d2049a3f0129a97206011dc88"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,6 +91,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="133.171" y="7.449"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 96.27 118.04 L 75.18 118.04 C 74.63 118.04 74.18 118.49 74.18 119.04 L 74.18 126.09 C 74.18 126.64 74.63 127.09 75.18 127.09 L 96.27 127.09 C 96.82 127.09 97.26 126.64 97.26 126.09 L 97.26 119.04 C 97.26 118.49 96.82 118.04 96.27 118.04 Z M 96.27 118.04 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.676" y="123.504"/>
 </g>
@@ -107,24 +108,25 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-2-1" x="144.46" y="99.514"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 188.31 66.59 L 145.66 66.59 C 145.11 66.59 144.66 67.03 144.66 67.58 L 144.66 77.2 C 144.66 77.75 145.11 78.19 145.66 78.19 L 188.31 78.19 C 188.86 78.19 189.3 77.75 189.3 77.2 L 189.3 67.58 C 189.3 67.03 188.86 66.59 188.31 66.59 Z M 188.31 66.59 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="146.915" y="73.817"/>
+<use xlink:href="#glyph-1-0" x="146.152" y="74.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="154.526" y="73.817"/>
+<use xlink:href="#glyph-0-4" x="153.762" y="74.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="162.8" y="73.817"/>
-<use xlink:href="#glyph-0-6" x="165.985" y="73.817"/>
-<use xlink:href="#glyph-0-7" x="170.144" y="73.817"/>
+<use xlink:href="#glyph-0-5" x="162.037" y="74.609"/>
+<use xlink:href="#glyph-0-6" x="165.221" y="74.609"/>
+<use xlink:href="#glyph-0-7" x="169.381" y="74.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="173.606" y="73.817"/>
-<use xlink:href="#glyph-0-7" x="177.766" y="73.817"/>
+<use xlink:href="#glyph-0-6" x="172.843" y="74.609"/>
+<use xlink:href="#glyph-0-7" x="177.002" y="74.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="181.228" y="73.817"/>
-<use xlink:href="#glyph-0-8" x="185.387" y="73.817"/>
+<use xlink:href="#glyph-0-6" x="180.464" y="74.609"/>
+<use xlink:href="#glyph-0-8" x="184.624" y="74.609"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="28.291" y="155.671"/>

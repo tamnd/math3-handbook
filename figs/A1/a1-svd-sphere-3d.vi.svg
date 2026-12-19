@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.84pt" height="124.1pt" viewBox="0 0 329.84 124.1">
 <!-- figure a1-svd-sphere-3d from figs/A1/a1-svd-sphere-3d.py, function sphere; fig:svd-sphere-3d -->
-<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "c6b2100977e9dc44efc1b427efb50454f78a3f1a21da2f8996b8a3de4e879cce", "alt": "Left: a wire sphere with three perpendicular unit vectors v1, v2, v3. Right: a wire ellipsoid, long in one direction, middle in another and thin in the third, with its three axes drawn as sigma_i u_i."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "2b7e8ef242c0eed76bed334346b1b68b3ec5eef51609baa200a093cebba25d46", "alt": "Left: a wire sphere with three perpendicular unit vectors v1, v2, v3. Right: a wire ellipsoid, long in one direction, middle in another and thin in the third, with its three axes drawn as sigma_i u_i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -2908,18 +2908,21 @@
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 117.3 -49.78 L 117.36 -48.76 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 117.36 -48.76 L 117.41 -47.71 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 117.41 -47.71 L 117.41 -46.66 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 48.59 64.91 L 39.64 64.91 C 39.09 64.91 38.65 65.36 38.65 65.9 L 38.65 72.65 C 38.65 73.2 39.09 73.64 39.64 73.64 L 48.59 73.64 C 49.14 73.64 49.58 73.2 49.58 72.65 L 49.58 65.9 C 49.58 65.36 49.14 64.91 48.59 64.91 Z M 48.59 64.91 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="40.131" y="70.278"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="44.84" y="72.147"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 81.38 30.83 L 72.43 30.83 C 71.88 30.83 71.44 31.27 71.44 31.82 L 71.44 38.57 C 71.44 39.12 71.88 39.56 72.43 39.56 L 81.38 39.56 C 81.93 39.56 82.37 39.12 82.37 38.57 L 82.37 31.82 C 82.37 31.27 81.93 30.83 81.38 30.83 Z M 81.38 30.83 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="72.924" y="36.193"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-1" x="77.633" y="38.063"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 20.27 17.75 L 11.32 17.75 C 10.77 17.75 10.33 18.19 10.33 18.73 L 10.33 25.54 C 10.33 26.08 10.77 26.52 11.32 26.52 L 20.27 26.52 C 20.82 26.52 21.26 26.08 21.26 25.54 L 21.26 18.73 C 21.26 18.19 20.82 17.75 20.27 17.75 Z M 20.27 17.75 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="11.813" y="23.111"/>
 </g>
@@ -5158,6 +5161,7 @@
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 253.08 -24.01 L 253.02 -23.27 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 253.02 -23.27 L 252.97 -22.59 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 252.97 -22.59 L 252.97 -21.91 " transform="matrix(0.993, 0, 0, -0.993, -48.42, -1.421)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 325.61 53.68 L 308.63 53.68 C 308.09 53.68 307.64 54.12 307.64 54.67 L 307.64 61.42 C 307.64 61.97 308.09 62.41 308.63 62.41 L 325.61 62.41 C 326.16 62.41 326.6 61.97 326.6 61.42 L 326.6 54.67 C 326.6 54.12 326.16 53.68 325.61 53.68 Z M 325.61 53.68 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="309.126" y="59.045"/>
 </g>
@@ -5170,6 +5174,7 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="321.86" y="60.914"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 237.33 1.98 L 220.35 1.98 C 219.8 1.98 219.36 2.42 219.36 2.97 L 219.36 9.72 C 219.36 10.27 219.8 10.71 220.35 10.71 L 237.33 10.71 C 237.88 10.71 238.32 10.27 238.32 9.72 L 238.32 2.97 C 238.32 2.42 237.88 1.98 237.33 1.98 Z M 237.33 1.98 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="220.847" y="7.343"/>
 </g>
@@ -5182,6 +5187,7 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-1-1" x="233.582" y="9.213"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 226.14 58.27 L 209.16 58.27 C 208.61 58.27 208.17 58.71 208.17 59.26 L 208.17 66.06 C 208.17 66.61 208.61 67.05 209.16 67.05 L 226.14 67.05 C 226.68 67.05 227.12 66.61 227.12 66.06 L 227.12 59.26 C 227.12 58.71 226.68 58.27 226.14 58.27 Z M 226.14 58.27 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="209.652" y="63.636"/>
 </g>

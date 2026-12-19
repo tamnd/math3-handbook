@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.33pt" height="148.22pt" viewBox="0 0 378.33 148.22">
 <!-- figure a1-function-space from figs/A1/a1-function-space.py, function functions; fig:function-space -->
-<metadata id="m3-figure">{"name": "a1-function-space", "source": "figs/A1/a1-function-space.py", "function": "functions", "labels": ["fig:function-space"], "sha256": "b262d8d0193ab09040f9c9ca1eb87c5bbe7d4edf4e5b0ba8c723ffcf459f46fc", "alt": "Left: three dots above the points 1, 2, 3 at heights 2, -1 and 1.5. Right: a wave on the interval from 0 to 1 and the wave twice as high."}</metadata>
+<metadata id="m3-figure">{"name": "a1-function-space", "source": "figs/A1/a1-function-space.py", "function": "functions", "labels": ["fig:function-space"], "sha256": "0cba1704df2d928016f4a7eaf713034c0475d03fe39fe4c4cc11e7baf2ab56ea", "alt": "Left: three dots above the points 1, 2, 3 at heights 2, -1 and 1.5. Right: a wave on the interval from 0 to 1 and the wave twice as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -240,8 +240,8 @@
 <use xlink:href="#glyph-0-0" x="292.179" y="95.056"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-5" x="245.393" y="38.135"/>
-<use xlink:href="#glyph-0-0" x="249.54" y="38.135"/>
+<use xlink:href="#glyph-0-5" x="280.218" y="52.094"/>
+<use xlink:href="#glyph-0-0" x="284.365" y="52.094"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="351.725" y="93.143"/>

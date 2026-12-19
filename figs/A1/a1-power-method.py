@@ -37,5 +37,5 @@ def power_method(c):
         q = unit(x)
         c.arrow((0, 0), q, color="ink" if k < 4 else "muted", width=style.VECTOR)
         if k < 3:
-            c.label(q, rf"\mathbf{{x}}_{k}", pos="right",
+            c.label(q, rf"\mathbf{{x}}_{k}", pos="above right" if k == 0 else "right",  # x_0 lies on the axis
                     size="footnotesize")

@@ -47,6 +47,6 @@ def functions(a, b):
     b.point((X0, f(X0)), r=1.6)
     b.point((X0, twof(X0)), color="accent", r=1.9)
     b.label((0.62, f(0.62)), "f", pos="below left")
-    b.label((0.2, twof(0.2)), "2f", pos="above right", color="accent")
+    b.label((0.45, twof(0.45)), "2f", pos="above right", color="accent")
     b.label((1, 0), "1", pos="below", size="footnotesize")
     b.caption = "a function on [0, 1]"

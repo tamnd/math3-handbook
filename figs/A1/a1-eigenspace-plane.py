@@ -33,5 +33,5 @@ def eigenspace(c):
     c.arrow3(O, 4 * W, color="ink", width=style.VECTOR, label=r"B\mathbf{w} = 4\mathbf{w}", pos="right")
     c.arrow3(O, W, color="accent", width=style.CURVE, label=r"\mathbf{w}", pos="left")
     c.arrow3(O, U, color="accent", width=style.CURVE, label=r"\mathbf{u} = B\mathbf{u}", pos="below")
-    c.label(R * E1 + R * E2, r"E_1", pos="right", color="accent")
+    c.label(R * E1 + R * E2, r"E_1", pos="below right", color="accent")
     c.label(2.6 * ONE, r"E_4", pos="above")

@@ -31,6 +31,9 @@ def regression(c):
         c.segment((t, y), (t, y - r), color="ink", width=1.0)
         c.point((t, y))
         word = f"{r:+.1f}".replace("+", "")
-        c.label((t, y - r / 2), word, pos="left" if t in (1, 3) else "right", size="scriptsize")
+        if t == 0:    # the gap is too short to hold the label: set it under the line, at the foot
+            c.label((t, y - r), word, pos="below right", size="scriptsize")
+        else:
+            c.label((t, y - r / 2), word, pos="left" if t in (1, 3) else "right", size="scriptsize")
     c.point((T.mean(), Y.mean()), color="accent", hollow=True, r=2.2)
     c.label((T.mean(), Y.mean()), r"(\bar t, \bar y)", pos="above left", color="accent", size="footnotesize")

@@ -21,7 +21,8 @@ WINDOW = (-3.4, 3.6, -1.9, 2.1)
 @figure("a1-fibers", size=(3.2, 2.0))
 def fibers(c):
     c.view(*WINDOW)
-    c.axes(-3.2, 3.2, -1.7, 1.7, xticks=list(WS), yticks=(), zero="")
+    c.axes(-3.2, 3.2, -1.7, 1.7, xlabel="", xticks=list(WS), yticks=(), zero="")
+    c.label((3.2 + 0.35, 0), "x", pos="above left", gap=2)   # above the axis, clear of the line w = 3
     for w in WS:
         p = np.array([w, 0.0])
         if w == 0:
@@ -29,5 +30,6 @@ def fibers(c):
         else:
             c.line(p, p + D, color="muted", width=style.VECTOR)
         c.point(p, color="accent" if w == 0 else "ink")
-    c.label((-3.0, 1.5), r"\ker T", pos="above", color="accent")
-    c.label((3.0, 0.0) + 0.55 * D, r"w = 3", pos="right", size="footnotesize")
+    # each name sits on its own line, on a halo
+    c.label((-3.0, 1.5), r"\ker T", pos="center", color="accent", halo=True)
+    c.label((3.0, 0.0) + 0.55 * D, r"w = 3", pos="center", size="footnotesize", halo=True)

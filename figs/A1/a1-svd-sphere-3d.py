@@ -58,8 +58,10 @@ def sphere(a, b):
     wire(a, np.eye(3))
     wire(b, A)
     for k, pa, pb in ((0, "below", "right"), (1, "right", "above"), (2, "left", "below left")):
-        a.arrow3((0, 0, 0), V[:, k], color="accent", label=rf"\mathbf{{v}}_{k + 1}", pos=pa)
-        b.arrow3((0, 0, 0), S[k] * U[:, k], color="accent", label=rf"\sigma_{k + 1}\mathbf{{u}}_{k + 1}",
-                 pos=pb)
+        # the labels sit on the wire mesh: put each on a halo
+        a.arrow3((0, 0, 0), V[:, k], color="accent")
+        a.label(V[:, k], rf"\mathbf{{v}}_{k + 1}", pos=pa, color="accent", halo=True)
+        b.arrow3((0, 0, 0), S[k] * U[:, k], color="accent")
+        b.label(S[k] * U[:, k], rf"\sigma_{k + 1}\mathbf{{u}}_{k + 1}", pos=pb, color="accent", halo=True)
     a.caption = "the unit sphere"
     b.caption = "its image under $A$"

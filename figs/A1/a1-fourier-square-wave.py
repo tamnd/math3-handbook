@@ -41,8 +41,12 @@ ALT = ("Three panels with the same 32 dots of a square wave: up at 1 for the fir
 
 
 def panel(c, n):
-    c.axes(0, 2 * math.pi + 0.7, -1.5, 1.5, xlabel="t", ylabel="", xticks=[math.pi, 2 * math.pi], yticks=[-1, 1],
-           xticklabels=[r"$\pi$", r"$2\pi$"])
+    c.axes(0, 2 * math.pi + 0.7, -1.5, 1.5, xlabel="", ylabel="", xticks=[math.pi, 2 * math.pi], yticks=[-1, 1],
+           xticklabels=["", ""])
+    # the curve falls through pi and rises through 2 pi, so each tick label sits on the side the curve leaves free
+    c.label((math.pi, 0), r"\pi", pos="below left", size="footnotesize", gap=2.0)
+    c.label((2 * math.pi, 0), r"2\pi", pos="below right", size="footnotesize", gap=2.0)
+    c.label((2 * math.pi + 0.7 + 0.35, 0), "t", pos="right", gap=2)
     c.function(partial(n), 0, 2 * math.pi, n=400)
     c.points([(t, f) for t, f in zip(TK, F, strict=True)], r=1.1)
     c.text((math.pi, -2.0), rf"terms up to $\sin {n if n > 1 else ''}t$", size="footnotesize")

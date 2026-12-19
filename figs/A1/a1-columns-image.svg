@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.25pt" height="176.81pt" viewBox="0 0 323.25 176.81">
 <!-- figure a1-columns-image from figs/A1/a1-columns-image.py, function columns_image; fig:columns-image -->
-<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "fc2c6f186238a2cd96b9d225d2c4066b42d44e9d28d0b4a2462dae49732b96f7"}</metadata>
+<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "c05c68151d28f79ab671e17453d623a67846b37efbf7d556f0c0ac676ef9d6d0"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,23 +244,24 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="178.565" y="115.848"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 286.52 16.25 L 245.3 16.25 C 244.75 16.25 244.31 16.69 244.31 17.24 L 244.31 26.43 C 244.31 26.98 244.75 27.42 245.3 27.42 L 286.52 27.42 C 287.07 27.42 287.52 26.98 287.52 26.43 L 287.52 17.24 C 287.52 16.69 287.07 16.25 286.52 16.25 Z M 286.52 16.25 "/>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-4" x="247.073" y="24.268"/>
+<use xlink:href="#glyph-2-4" x="245.801" y="24.268"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="253.362" y="24.268"/>
+<use xlink:href="#glyph-0-1" x="252.09" y="24.268"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-1" x="260.866" y="24.268"/>
+<use xlink:href="#glyph-2-1" x="259.593" y="24.268"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-5" x="269.14" y="24.268"/>
-<use xlink:href="#glyph-2-6" x="272.325" y="24.268"/>
-<use xlink:href="#glyph-2-7" x="276.485" y="24.268"/>
+<use xlink:href="#glyph-2-5" x="267.868" y="24.268"/>
+<use xlink:href="#glyph-2-6" x="271.053" y="24.268"/>
+<use xlink:href="#glyph-2-7" x="275.212" y="24.268"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-6" x="279.947" y="24.268"/>
-<use xlink:href="#glyph-2-8" x="284.106" y="24.268"/>
+<use xlink:href="#glyph-2-6" x="278.674" y="24.268"/>
+<use xlink:href="#glyph-2-8" x="282.834" y="24.268"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="163.168" y="151.156"/>

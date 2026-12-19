@@ -32,7 +32,7 @@ def plane_normal(c):
     c.arrow3(P, Q)
     c.arrow3(P, R)
     c.label((P + Q) / 2, r"\vec{PQ}", pos="below")
-    c.label((P + R) / 2, r"\vec{PR}", pos="left")
+    c.label((P + R) / 2, r"\vec{PR}", pos="above left")
     right_mark(c, C, N, R - Q, size=0.3)
     c.arrow3(C, TIP, color="accent", width=1.2, label=r"\mathbf{n} = (2,3,6)", pos="right")
     for X, name, where in [(P, "P", "below left"), (Q, "Q", "below right"), (R, "R", "above left")]:

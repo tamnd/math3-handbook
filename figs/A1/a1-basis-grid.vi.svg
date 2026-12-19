@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="176.89pt" viewBox="0 0 357.18 176.89">
 <!-- figure a1-basis-grid from figs/A1/a1-basis-grid.py, function grid; fig:basis-grid -->
-<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "654b5a78f4c41aba5a0cc128eeeccb945bb0b37b485df4c250d610ebaa985899", "alt": "Two panels. Left: a slanted grid made from the arrows b1 = (2, 1) and b2 = (1, 2), with a path of one step along b1 and two steps along b2 to the point x = (4, 5). Right: the square grid, with a path of four steps to the right and five steps up to the same point."}</metadata>
+<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "8502d7eefd9facef5b03161a0da0a83bcbddd72003869a002838f22dd97aa2d2", "alt": "Two panels. Left: a slanted grid made from the arrows b1 = (2, 1) and b2 = (1, 2), with a path of one step along b1 and two steps along b2 to the point x = (4, 5). Right: the square grid, with a path of four steps to the right and five steps up to the same point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -214,18 +214,21 @@
 <path fill="none" stroke-width="1.196" stroke="#962c54" stroke-miterlimit="10" d="M 38.1 -135.41 L 129.44 -21.25 " transform="matrix(0.998, 0, 0, -0.998, -12.181, 2.7)"/>
 <path fill="#962c54" stroke-width="0.921" stroke="#962c54" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.623, -0.779, -0.779, -0.623, 115.616, 25.591)"/>
 <path fill="#962c54" d="M 120.71 21.34 C 120.71 20.41 119.95 19.65 119.02 19.65 C 118.09 19.65 117.33 20.41 117.33 21.34 C 117.33 22.27 118.09 23.03 119.02 23.03 C 119.95 23.03 120.71 22.27 120.71 21.34 Z M 120.71 21.34 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 70.3 123.24 L 61.19 123.24 C 60.64 123.24 60.19 123.68 60.19 124.23 L 60.19 133.36 C 60.19 133.91 60.64 134.36 61.19 134.36 L 70.3 134.36 C 70.85 134.36 71.29 133.91 71.29 133.36 L 71.29 124.23 C 71.29 123.68 70.85 123.24 70.3 123.24 Z M 70.3 123.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="61.684" y="130.974"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="66.533" y="132.853"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 39.4 92.32 L 30.29 92.32 C 29.74 92.32 29.29 92.77 29.29 93.32 L 29.29 102.45 C 29.29 103 29.74 103.44 30.29 103.44 L 39.4 103.44 C 39.95 103.44 40.39 103 40.39 102.45 L 40.39 93.32 C 40.39 92.77 39.95 92.32 39.4 92.32 Z M 39.4 92.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="30.784" y="100.058"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="35.633" y="101.937"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 128.54 11.92 L 122.53 11.92 C 121.98 11.92 121.54 12.36 121.54 12.91 L 121.54 17.83 C 121.54 18.38 121.98 18.82 122.53 18.82 L 128.54 18.82 C 129.09 18.82 129.54 18.38 129.54 17.83 L 129.54 12.91 C 129.54 12.36 129.09 11.92 128.54 11.92 Z M 128.54 11.92 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-1" x="123.027" y="17.312"/>
 </g>

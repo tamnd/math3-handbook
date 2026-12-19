@@ -41,7 +41,8 @@ def pinv(a, b):
     a.label(-1.3 * N, "N(A)", pos="below", size="footnotesize")
     a.label(XP + 1.4 * N, r"A\mathbf{x} = \mathbf{p}", pos="left", size="footnotesize")
     a.right_angle(XP, XP + D, XP + N)
-    a.arrow((0, 0), XP, color="accent", label=r"\mathbf{x}^{+}", pos="below right")
+    a.arrow((0, 0), XP, color="accent")
+    a.label(XP, r"\mathbf{x}^{+}", pos="right", color="accent", gap=6.0)  # clear of the line C(A^T)
     a.point(X2, r"\mathbf{x}", pos="above right")
     a.helper((0, 0), X2)
     a.caption = r"in $\mathbb{R}^n$: the shortest solution"
