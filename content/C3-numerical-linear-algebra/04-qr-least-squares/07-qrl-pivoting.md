@@ -74,7 +74,7 @@ Column pivoting gives a rank-revealing QR in most cases, but the Kahan matrix wi
 
 When $A$ has rank $k < n$, the least squares problem has many solutions, and A1 singled out the one of least norm, $x^{+} = A^{+} b$ (@thm:pseudoinverse). Column pivoting with $R_{22}$ set to zero gives $A \Pi = Q \begin{bmatrix} R_{11} & R_{12} \\ 0 & 0 \end{bmatrix}$. One more factorization, an orthogonal $Z$ with $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix} = \begin{bmatrix} T & 0 \end{bmatrix} Z^{\mathsf T}$ and $T$ nonsingular and triangular of order $k$, gives
 $$ A = Q \begin{bmatrix} T & 0 \\ 0 & 0 \end{bmatrix} Z^{\mathsf T} \Pi^{\mathsf T} . $$ {#eq:qrl-complete-orthogonal}
-Here $Z$ comes from a QR factorization of $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix}^{\mathsf T}$, and $T$ is the transpose of its triangular factor. With $y = Z^{\mathsf T} \Pi^{\mathsf T} x$ and $c = Q^{\mathsf T} b$, the residual is $\lVert T y_{1 : k} - c_{1 : k} \rVert_2^{2} + \lVert c_{k + 1 : m} \rVert_2^{2}$, whatever $y_{k + 1 : n}$ is. The map from $x$ to $y$ is orthogonal, so the least norm comes from $y_{k + 1 : n} = 0$:
+Here $Z$ comes from a QR factorization of $\begin{bmatrix} R_{11} & R_{12} \end{bmatrix}^{\mathsf T}$, and $T$ is the transpose of its triangular factor. With $y = Z^{\mathsf T} \Pi^{\mathsf T} x$ and $c = Q^{\mathsf T} b$, the squared residual norm is $\lVert T y_{1 : k} - c_{1 : k} \rVert_2^{2} + \lVert c_{k + 1 : m} \rVert_2^{2}$, whatever $y_{k + 1 : n}$ is. The map from $x$ to $y$ is orthogonal, so the least norm comes from $y_{k + 1 : n} = 0$:
 $$ x^{+} = \Pi Z \begin{bmatrix} T^{-1} c_{1 : k} \\ 0 \end{bmatrix} . $$
 This costs much less than the SVD, and it is as reliable as the choice of $k$.
 

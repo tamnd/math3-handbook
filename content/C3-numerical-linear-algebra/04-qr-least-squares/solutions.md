@@ -155,7 +155,7 @@ which is @eq:qrl-wy for $k = 2$.
 :::
 
 ::: solution exr:qrl-orthogonality-compute
-The test `TestOrthogonality` of the package `qr` does part 1. It prints, for example, $8.7 \cdot 10^{-7}$, $1.7 \cdot 10^{-11}$, $6.9 \cdot 10^{-16}$ and $7.2 \cdot 10^{-16}$ for $\kappa = 10^{6}$.
+The test `TestOrthogonality` of the package `qr` does part 1. It prints, for example, $8.7 \cdot 10^{-7}$, $1.7 \cdot 10^{-11}$, $6.9 \cdot 10^{-16}$ and $7.2 \cdot 10^{-16}$ for $\kappa = 10^{6}$. These differ from the table of the opening section, because the test seeds its random $U$ and $V$ with the exponent of $\kappa$ and `TestOpening` uses another seed.
 
 1. The classical method follows $u \kappa^{2}$ up to $\kappa = 10^{7}$ and is of order 1 from $10^{9}$ on. The modified method follows $u \kappa$ over the whole range. The other two stay below $10^{-15}$.
 2. A fit of $\log_{10}$ of the loss against $\log_{10} \kappa$ over $\kappa \le 10^{7}$ gives a slope near 2 for the classical method. Over the whole range the modified method gives a slope near 1, with scatter from one matrix to the next.
