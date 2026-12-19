@@ -31,13 +31,25 @@ $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \kappa(X) \min_{p \in \mathca
 For every $p \in \mathcal{P}_k^0$, $p(A) = X p(\Lambda) X^{-1}$ and $\lVert p(\Lambda) \rVert = \max_i \lvert p(\lambda_i) \rvert$. So $\lVert r_k \rVert \le \lVert p(A) r_0 \rVert \le \kappa(X) \max_i \lvert p(\lambda_i) \rvert \, \lVert r_0 \rVert$. Take the minimum over $p$.
 :::
 
-For a normal matrix $X$ can be unitary, so $\kappa(X) = 1$, and the bound depends only on the eigenvalues. For a nonnormal matrix $\kappa(X)$ can be huge, as for the matrix $A_2$ of @sec:gmr-opening, and then the bound says little. A simple choice of $p$ gives a rate.
+For a normal matrix $X$ can be unitary, so $\kappa(X) = 1$, and the bound depends only on the eigenvalues. For a nonnormal matrix $\kappa(X)$ can be huge, as for the matrix $A_2$ of @sec:gmr-opening, and then the bound says little.
+
+For a normal matrix $\lVert p(A) r_0 \rVert$ is small only if $p$ is small at each eigenvalue where $r_0$ has a sizable component, while $p(0) = 1$. @fig:gmr-polynomial shows $\lvert p_k \rvert$ for a diagonal $A$ with 40 eigenvalues spread over $[1, 4]$. On the spectrum $\lvert p_k \rvert$ stays below 0.32, 0.048 and $5 \cdot 10^{-4}$ for $k = 2, 4, 8$. The roots of $p_k$ lie in $[1, 4]$.
+
+::: figure fig:gmr-polynomial {fig=c3-gmr-polynomial width=0.85}
+The GMRES residual polynomials $p_2$, $p_4$ and $p_8$ for $A = \operatorname{diag}(\lambda_1, \dots, \lambda_{40})$ with the $\lambda_i$ equally spaced in $[1, 4]$ (the dots) and $b$ with equal entries. The dips go to 0 at the roots.
+:::
+
+A simple choice of $p$ gives a rate.
 
 ::: proposition prop:gmr-disc (Eigenvalues in a disc)
 If every eigenvalue of the diagonalizable $A$ lies in the disc $\lvert z - c \rvert \le \rho$ with $\rho < \lvert c \rvert$, then $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$.
 :::
 
-The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This $p$ has all its roots at the centre $c$. A disc that contains 0 gives no bound, since every $p \in \mathcal{P}_k^0$ has $\lvert p(0) \rvert = 1$.
+The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This $p$ has all its roots at the centre $c$. A disc that contains 0 gives no bound, since every $p \in \mathcal{P}_k^0$ has $\lvert p(0) \rvert = 1$. @fig:gmr-discs shows that the rate can be sharp: for normal matrices with eigenvalues spread around the circles $\lvert z - 1 \rvert = 0.5$ and $0.9$, the residuals stay a little below $0.5^k$ and $0.9^k$.
+
+::: figure fig:gmr-discs {fig=c3-gmr-discs width=0.9}
+(a) The eigenvalues of two normal matrices of order 200, on the circles of radius 0.5 and 0.9 about 1. (b) The GMRES residuals and the rates $0.5^k$ and $0.9^k$ (dashed) of @prop:gmr-disc, where $\kappa(X) = 1$. They reach $10^{-6}$ at steps 20 and 124.
+:::
 
 ## The field of values
 

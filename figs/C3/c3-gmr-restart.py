@@ -30,5 +30,7 @@ def restart(c):
         h = RES[m] / RES[m][0]
         pts = [(k, math.log10(v)) for k, v in enumerate(h) if k <= 262]
         c.polyline(pts, color=col, width=0.9, dash="dashed" if m == 10 else "solid")
-        k = first_below(h, 1e-6)
-        c.label((k, -6), name, pos="below right" if m != 600 else "left", size="footnotesize", color=col)
+        if m == 5:
+            c.label((205, -3.3), name, pos="right", size="footnotesize", color=col)
+        else:
+            c.label((first_below(h, 10 ** -5.5) + 5, -5.5), name, pos="right", size="footnotesize", color=col)

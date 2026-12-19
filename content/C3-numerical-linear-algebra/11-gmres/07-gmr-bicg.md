@@ -35,6 +35,16 @@ QMR, the **quasi-minimal residual method** of Freund and Nachtigal, treats @eq:g
 $$ \lVert r_k \rVert \le \sqrt{k + 1} \, \min_y \lVert \beta e_1 - \tilde{T}_k y \rVert . $$
 The quasi-residual does not increase, and the true residual is smooth in practice.
 
+::: algorithm alg:gmr-qmr (QMR without look-ahead)
+1. $\gamma_1 \leftarrow \lVert r_0 \rVert$, $v_1 \leftarrow r_0 / \gamma_1$, $w_1 \leftarrow v_1$, $d_0 = d_{-1} \leftarrow 0$
+2. for $k = 1, 2, \dots$
+3. | if $w_k^{\mathsf T} v_k = 0$, stop: breakdown
+4. | one step of the biorthogonalization: column $k$ of $\tilde{T}_k$, and $v_{k + 1}$, $w_{k + 1}$ of norm 1
+5. | lines 4 to 6 of @alg:gmr-minres, with column $k$ of $\tilde{T}_k$ in place of $(\beta_{k - 1}, \alpha_k, \beta_k)$
+:::
+
+A step costs one product with $A$ and one with $A^{\mathsf T}$. The Go function `QMR` follows these lines and returns the quasi-residuals $\lvert \gamma_{k + 1} \rvert$.
+
 BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k(A) r_0$ for a polynomial $\varphi_k \in \mathcal{P}_k^0$, and its coefficients use only inner products $\tilde{r}_0^{\mathsf T} \varphi_j(A)^2 r_0$. Sonneveld's CGS computes $\varphi_k(A)^2 r_0$ directly, with two products with $A$ per step [@sonneveld1989]. It often converges twice as fast as BiCG, but it squares the bumps too. Van der Vorst's **BiCGSTAB** takes $r_k = \psi_k(A) \varphi_k(A) r_0$ instead, where $\psi_k(z) = (1 - \omega_1 z) \cdots (1 - \omega_k z)$ and each $\omega_j$ minimizes the residual of its step [@vandervorst1992].
 
 ::: algorithm alg:gmr-bicgstab (BiCGSTAB)

@@ -36,7 +36,17 @@ The **full orthogonalization method**, FOM, takes $x_k = x_0 + V_k y_k$ with $H_
 
 Then $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ by @eq:gmr-residual. FOM is the Arnoldi analogue of conjugate gradients, and for symmetric positive definite $A$ it is conjugate gradients. Its residual norm is $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$, and it is linked to GMRES by the cosines of @prop:gmr-givens-residual [@saad2003]:
 $$ \lVert r_k^{\mathrm{F}} \rVert = \frac{\lVert r_k^{\mathrm{G}} \rVert}{\lvert c_k \rvert} , \qquad \lvert c_k \rvert = \Bigl( 1 - \frac{\lVert r_k^{\mathrm{G}} \rVert^2}{\lVert r_{k - 1}^{\mathrm{G}} \rVert^2} \Bigr)^{1/2} . $$ {#eq:gmr-fom}
-When GMRES stagnates, $c_k = 0$, $H_k$ is singular and FOM has no iterate. When GMRES makes good progress, the two are close. The Go test `TestFOM` checks @eq:gmr-fom.
+When GMRES stagnates, $c_k = 0$, $H_k$ is singular and FOM has no iterate. When GMRES makes good progress, the two are close. So FOM can run on the rotations of GMRES and watch $\lvert \gamma_{k + 1} / c_k \rvert$.
+
+::: algorithm alg:gmr-fom (FOM)
+1. $r_0 \leftarrow b - A x_0$, $\gamma_1 \leftarrow \lVert r_0 \rVert$, $v_1 \leftarrow r_0 / \gamma_1$
+2. for $k = 1, 2, \dots$
+3. | lines 3 to 5 of @alg:gmr-gmres
+4. | if $c_k \ne 0$ and $\lvert \gamma_{k + 1} \rvert \le \mathrm{tol} \cdot \lVert b \rVert \, \lvert c_k \rvert$, leave the loop
+5. solve $H_k y = \gamma_1 e_1$, $x_k \leftarrow x_0 + V_k y$
+:::
+
+The Go function `FOM` returns the residual norms $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$, and the test `TestFOM` checks @eq:gmr-fom.
 
 ## Short recurrences
 

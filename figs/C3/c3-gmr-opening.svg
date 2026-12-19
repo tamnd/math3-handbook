@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
 <!-- figure c3-gmr-opening from figs/C3/c3-gmr-opening.py, function opening; fig:gmr-opening -->
-<metadata id="m3-figure">{"name": "c3-gmr-opening", "source": "figs/C3/c3-gmr-opening.py", "function": "opening", "labels": ["fig:gmr-opening"], "sha256": "caece78478df92eda52ae9d46bf8f025e0908d69293edfb6a862f8d915162b78", "alt": "A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the same eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to 10^{-15} by step 19; for beta = 1 it falls more slowly and reaches 10^{-14} near step 50; for beta = 2 it drops to about 10^{-2} by step 10 and then stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-opening", "source": "figs/C3/c3-gmr-opening.py", "function": "opening", "labels": ["fig:gmr-opening"], "sha256": "a674a99b6395752c7535f668c9dd8fe3118b11d30c87c26f51aff1f58076f667", "alt": "A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the same eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to 10^{-15} by step 19; for beta = 1 it falls more slowly and reaches 10^{-14} near step 50; for beta = 2 it drops to about 10^{-2} by step 10 and then stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,22 +174,22 @@
 <use xlink:href="#glyph-1-1" x="17.084" y="11.16"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-7" x="92.031" y="102.218"/>
+<use xlink:href="#glyph-1-7" x="91.381" y="95.264"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-8" x="98.766" y="102.218"/>
+<use xlink:href="#glyph-1-8" x="98.116" y="95.264"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-0" x="106.129" y="102.218"/>
+<use xlink:href="#glyph-1-0" x="105.479" y="95.264"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-7" x="205.574" y="107.62"/>
+<use xlink:href="#glyph-1-7" x="204.952" y="100.665"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-8" x="212.309" y="107.62"/>
+<use xlink:href="#glyph-1-8" x="211.687" y="100.665"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="219.672" y="107.62"/>
+<use xlink:href="#glyph-1-1" x="219.05" y="100.665"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="205.42" y="18.003"/>

@@ -1,5 +1,5 @@
 title: GMRES and its relatives
 budget: 28
 concepts: [residual-polynomial, restarted-gmres, full-orthogonalization-method, minres-method, lanczos-biorthogonalization, biconjugate-gradient, qmr-method, bicgstab]
-figures: [c3-gmr-opening, c3-gmr-elman, c3-gmr-pseudospectra, c3-gmr-any-curve, c3-gmr-restart, c3-gmr-minres-intervals, c3-gmr-bicg]
+figures: [c3-gmr-opening, c3-gmr-givens, c3-gmr-polynomial, c3-gmr-discs, c3-gmr-elman, c3-gmr-pseudospectra, c3-gmr-any-curve, c3-gmr-restart, c3-gmr-minres-intervals, c3-gmr-bicg]
 sources: [saad1986, lanczos1950, paige1975, fletcher1976, elman1982, faber1984, sonneveld1989, freund1991, vandervorst1992, nachtigal1992, greenbaum1996, paige2006, arioli1998, trefethen2005, liesen2013, carson2022, greenbaum1997, saad2003, trefethenbau1997, golubvanloan2013]

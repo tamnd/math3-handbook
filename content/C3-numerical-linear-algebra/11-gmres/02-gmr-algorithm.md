@@ -12,7 +12,11 @@ The columns of $V_{k + 1}$ are orthonormal, so $\lVert b - A x \rVert = \lVert \
 
 GMRES solves this problem by Givens rotations. Let $G_j$ be the rotation in the coordinates $j$ and $j + 1$ with cosine $c_j$ and sine $s_j$,
 $$ \begin{pmatrix} c_j & s_j \\ -s_j & c_j \end{pmatrix} , \qquad c_j^2 + s_j^2 = 1 . $$
-At step $k$ the rotations $G_1, \dots, G_{k - 1}$ of the earlier steps act on the new column of $\tilde{H}_k$. Then $G_k$ is chosen to set its entry $h_{k + 1, k}$ to zero. The same rotations act on $\beta e_1$. Let $\gamma_1 = \beta$.
+At step $k$ the rotations $G_1, \dots, G_{k - 1}$ of the earlier steps act on the new column of $\tilde{H}_k$. Then $G_k$ is chosen to set its entry $h_{k + 1, k}$ to zero. The same rotations act on $\beta e_1$. Let $\gamma_1 = \beta$. @fig:gmr-givens shows the patterns for $k = 4$.
+
+::: figure fig:gmr-givens {fig=c3-gmr-givens width=0.85}
+The rotations at step 4. Shaded entries are nonzero. $G_1, G_2, G_3$ were chosen at earlier steps and act on the new last column. $G_4$ acts on rows 4 and 5 (dashed) and zeroes $h_{5, 4}$. The last entry of the right side is $\gamma_5$, and $\lvert \gamma_5 \rvert$ is the residual norm.
+:::
 
 ::: proposition prop:gmr-givens-residual (The residual from the rotations)
 Let $Q_k = G_k \cdots G_1$. Then $Q_k \tilde{H}_k = \begin{pmatrix} R_k \\ 0 \end{pmatrix}$ with $R_k$ upper triangular, and $Q_k \beta e_1 = (g_1, \dots, g_k, \gamma_{k + 1})^{\mathsf T}$, where

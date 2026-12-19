@@ -33,7 +33,7 @@ ALT = ("A plot on a log scale of the GMRES residual against the step k from 0 to
 @figure("c3-gmr-opening", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def opening(c):
     ylog_axes(c, 0, 62, -16, 0.5, "k", "", [0, 10, 20, 30, 40, 50, 60], [-16, -12, -8, -4, 0], over=0.3)
-    for beta, col, pos, at in ((0, "accent", "right", 15), (1, "muted", "right", 42), (2, "ink", "above", 45)):
+    for beta, col, pos, at in ((0, "accent", "above right", 15), (1, "muted", "above right", 42), (2, "ink", "above", 45)):
         h = [max(v / RES[beta][0], 1e-16) for v in RES[beta]]
         c.polyline([(k, math.log10(v)) for k, v in enumerate(h)], color=col, width=1.0)
         c.label((at, math.log10(h[at])), rf"\beta = {beta}", pos=pos, size="footnotesize", color=col)
