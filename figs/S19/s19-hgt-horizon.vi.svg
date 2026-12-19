@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.26pt" height="181.8pt" viewBox="0 0 241.26 181.8">
 <!-- figure s19-hgt-horizon from figs/S19/s19-hgt-figs.py, function horizon; fig:hgt-horizon -->
-<metadata id="m3-figure">{"name": "s19-hgt-horizon", "source": "figs/S19/s19-hgt-figs.py", "function": "horizon", "labels": ["fig:hgt-horizon"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "Part of a circle with the centre O and the radius R stands for the earth. A mountain top M is at the height h above the circle. The line from M touches the circle at H, and the radius OH is perpendicular to it. The horizontal line at M and the line MH make the dip angle theta. The angle MOH at the centre is also theta."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-horizon", "source": "figs/S19/s19-hgt-figs.py", "function": "horizon", "labels": ["fig:hgt-horizon"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "Part of a circle with the centre O and the radius R stands for the earth. A mountain top M is at the height h above the circle. The line from M touches the circle at H, and the radius OH is perpendicular to it. The horizontal line at M and the line MH make the dip angle theta. The angle MOH at the centre is also theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,7 +53,7 @@
 <use xlink:href="#glyph-0-2" x="108.939" y="9.442"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="191.961" y="86.537"/>
+<use xlink:href="#glyph-0-3" x="191.961" y="72.724"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="104.646" y="35.135"/>

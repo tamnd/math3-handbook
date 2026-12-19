@@ -24,4 +24,4 @@ def opening(a):
     a.point(P75, "75^\\circ", pos="above right", color="accent", size="footnotesize")
     a.segment(P75, (P75[0], 0), color="accent", dash="dashed")
     a.segment(P75, (0, P75[1]), color="accent", dash="dotted")
-    a.label((0, P75[1]), "\\sin 75^\\circ \\approx 0.966", pos="left", color="accent", size="footnotesize")
+    a.label((0, P75[1]), "\\sin 75^\\circ \\approx 0.966", pos="below left", color="accent", size="footnotesize")

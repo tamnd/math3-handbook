@@ -23,4 +23,4 @@ def waves(c):
     c.function(s, 0, 2 * math.pi, color="accent")
     c.point((top, 5), "(0.64, 5)", pos="above right", color="accent", size="footnotesize")
     c.label((math.pi / 2, 3), "3\\sin x", pos="above right", color="muted", size="footnotesize")
-    c.label((math.pi, -4), "4\\cos x", pos="below", color="muted", size="footnotesize")
+    c.label((math.pi, -4), "4\\cos x", pos="below left", color="muted", size="footnotesize")

@@ -22,5 +22,5 @@ def incline(a):
     a.label((-1.3, 0.2), "\\alpha", size="footnotesize", color="accent")
     a.angle((3, 0), (4, 0), (2, 1), r=12, color="ink")
     a.label((3.35, 0.5), "135^\\circ", size="footnotesize")
-    a.label((4.2, 3.1), "y = \\frac{x}{2} + 1", pos="left", size="footnotesize", color="accent")
+    a.label((4.1, 3.35), "y = \\frac{x}{2} + 1", pos="left", size="footnotesize", color="accent")
     a.label((0.3, 2.9), "y = -x + 3", pos="right", size="footnotesize")

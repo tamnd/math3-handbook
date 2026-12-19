@@ -25,7 +25,7 @@ def opening(a):
     a.circle(C, R, color="ink")
     a.segment((-4, 0), C, color="muted")
     a.segment((4, 0), C, color="muted")
-    a.point(C, "C", pos="below", size="footnotesize")
+    a.point(C, "C", pos="above", size="footnotesize")
     a.point(seat(0), "A", pos="right", size="footnotesize")
     a.segment(C, seat(0), color="muted", dash="dotted")
     for d, pos in ((30, "above right"), (150, "above left"), (210, "below left")):

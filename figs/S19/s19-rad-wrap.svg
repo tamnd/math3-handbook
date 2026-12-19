@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.46pt" height="204.64pt" viewBox="0 0 141.46 204.64">
 <!-- figure s19-rad-wrap from figs/S19/s19-rad-wrap.py, function wrap; fig:rad-wrap -->
-<metadata id="m3-figure">{"name": "s19-rad-wrap", "source": "figs/S19/s19-rad-wrap.py", "function": "wrap", "labels": ["fig:rad-wrap"], "sha256": "c2983f9e0401ea8b69d7caa8e834614ae18d948c3e8befadde7045e51bc84b56", "alt": "The unit circle and the vertical line x = 1, which touches it at (1, 0). The line carries the numbers -1, 0, 1, 2 and 3. Curved arrows show the line wrapped round the circle: the number 1 goes to the point P(1) in the first quadrant, 2 to P(2) in the second quadrant, 3 to P(3) close to (-1, 0), and -1 to P(-1) in the fourth quadrant."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rad-wrap", "source": "figs/S19/s19-rad-wrap.py", "function": "wrap", "labels": ["fig:rad-wrap"], "sha256": "d01d750fade7cbdf536e278795e94abe7dffc0de3563977127f51e7ab92ebcb9", "alt": "The unit circle and the vertical line x = 1, which touches it at (1, 0). The line carries the numbers -1, 0, 1, 2 and 3. Curved arrows show the line wrapped round the circle: the number 1 goes to the point P(1) in the first quadrant, 2 to P(2) in the second quadrant, 3 to P(3) close to (-1, 0), and -1 to P(-1) in the fourth quadrant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,7 +90,7 @@
 <use xlink:href="#glyph-1-1" x="113.469" y="188.122"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="108.324" y="147.83"/>
+<use xlink:href="#glyph-1-2" x="107.675" y="142.128"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="108.324" y="107.557"/>
@@ -102,14 +102,14 @@
 <use xlink:href="#glyph-1-4" x="108.324" y="26.967"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-2" x="65.12" y="113.99"/>
+<use xlink:href="#glyph-0-2" x="66.08" y="122.084"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-3" x="70.452" y="113.99"/>
+<use xlink:href="#glyph-0-3" x="71.413" y="122.084"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-4" x="73.641" y="113.99"/>
-<use xlink:href="#glyph-0-5" x="77.795" y="113.99"/>
+<use xlink:href="#glyph-0-4" x="74.601" y="122.084"/>
+<use xlink:href="#glyph-0-5" x="78.755" y="122.084"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-2" x="27.562" y="103.157"/>
@@ -132,14 +132,14 @@
 <use xlink:href="#glyph-0-5" x="16.149" y="142.201"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-2" x="60.292" y="189.858"/>
+<use xlink:href="#glyph-0-2" x="65.092" y="174.461"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-3" x="65.624" y="189.858"/>
+<use xlink:href="#glyph-0-3" x="70.425" y="174.461"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-8" x="68.813" y="189.858"/>
-<use xlink:href="#glyph-0-4" x="74.601" y="189.858"/>
-<use xlink:href="#glyph-0-5" x="78.755" y="189.858"/>
+<use xlink:href="#glyph-0-8" x="73.614" y="174.461"/>
+<use xlink:href="#glyph-0-4" x="79.402" y="174.461"/>
+<use xlink:href="#glyph-0-5" x="83.555" y="174.461"/>
 </g>
 </svg>

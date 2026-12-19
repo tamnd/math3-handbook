@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="175.84pt" viewBox="0 0 377.47 175.84">
 <!-- figure s19-afm-waves from figs/S19/s19-afm-waves.py, function waves; fig:afm-waves -->
-<metadata id="m3-figure">{"name": "s19-afm-waves", "source": "figs/S19/s19-afm-waves.py", "function": "waves", "labels": ["fig:afm-waves"], "sha256": "b9e7f37effe82338d1efeabe3929445550e4d05ffd679c0b243c76cf6032bb47", "alt": "Three waves over two periods. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later."}</metadata>
+<metadata id="m3-figure">{"name": "s19-afm-waves", "source": "figs/S19/s19-afm-waves.py", "function": "waves", "labels": ["fig:afm-waves"], "sha256": "42e06fc20dbf8b730187a3aa60f92e707d59f8608706f49b837bdc4b98c7ee81", "alt": "Three waves over two periods. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,14 +181,14 @@
 <use xlink:href="#glyph-2-12" x="115.169" y="42.663"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-5" x="164.094" y="158.434"/>
+<use xlink:href="#glyph-2-5" x="150.284" y="157.782"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-3" x="169.122" y="158.434"/>
-<use xlink:href="#glyph-3-4" x="172.528" y="158.434"/>
-<use xlink:href="#glyph-3-0" x="176.54" y="158.434"/>
+<use xlink:href="#glyph-3-3" x="155.311" y="157.782"/>
+<use xlink:href="#glyph-3-4" x="158.718" y="157.782"/>
+<use xlink:href="#glyph-3-0" x="162.729" y="157.782"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-12" x="180.97" y="158.434"/>
+<use xlink:href="#glyph-2-12" x="167.16" y="157.782"/>
 </g>
 </svg>

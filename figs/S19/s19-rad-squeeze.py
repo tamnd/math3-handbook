@@ -30,7 +30,7 @@ def squeeze(a, b, c):
         k.polygon(reg, color="accent")
         k.point(O, "O", pos="below left")
         k.point(A, "A", pos="below")
-        k.point(Pp, "P", pos="above left")
+        k.point(Pp, "P", pos="above")
         k.point(T, "T", pos="right")
         k.angle(O, A, Pp, r=10)
         k.label((0.2, 0.07), "x", size="scriptsize")

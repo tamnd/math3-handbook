@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="120.18pt" viewBox="0 0 377.76 120.18">
 <!-- figure s19-spa-opening from figs/S19/s19-spa-figs.py, function opening; fig:spa-opening -->
-<metadata id="m3-figure">{"name": "s19-spa-opening", "source": "figs/S19/s19-spa-figs.py", "function": "opening", "labels": ["fig:spa-opening"], "sha256": "7d41704d45a0a0d74c6393afd5f8b65c2bf49d861fbef2a721bf6fc4e104475c", "alt": "Two set squares from a drawing kit. The first is a right triangle with two angles of 45 degrees. The second is a right triangle with the angles 30 and 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s19-spa-opening", "source": "figs/S19/s19-spa-figs.py", "function": "opening", "labels": ["fig:spa-opening"], "sha256": "87cb49fecc362c64c4adae47aa70d581b1c72380956a585c8e59d95c69af2291", "alt": "Two set squares from a drawing kit. The first is a right triangle with two angles of 45 degrees. The second is a right triangle with the angles 30 and 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

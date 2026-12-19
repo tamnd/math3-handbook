@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.67pt" height="153.64pt" viewBox="0 0 240.67 153.64">
 <!-- figure s19-dha-half from figs/S19/s19-dha-half.py, function half; fig:dha-half -->
-<metadata id="m3-figure">{"name": "s19-dha-half", "source": "figs/S19/s19-dha-half.py", "function": "half", "labels": ["fig:dha-half"], "sha256": "198f4605d7af5a20112238f9b76ff36a1b28dab998b1246d40fa71472c7ad46b", "alt": "The upper half of the unit circle with the centre O, the point A = (-1, 0) and the point P of the angle x. The segment OP makes the angle x with the x-axis, and the segment AP makes the angle x over 2. The foot H of P on the x-axis gives AH = 1 + cos x and PH = sin x."}</metadata>
+<metadata id="m3-figure">{"name": "s19-dha-half", "source": "figs/S19/s19-dha-half.py", "function": "half", "labels": ["fig:dha-half"], "sha256": "bc8d745e19443971a6ea1bb75623b9d229dff69c467ce868c60942c871bc5c92", "alt": "The upper half of the unit circle with the centre O, the point A = (-1, 0) and the point P of the angle x. The segment OP makes the angle x with the x-axis, and the segment AP makes the angle x over 2. The foot H of P on the x-axis gives AH = 1 + cos x and PH = sin x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <use xlink:href="#glyph-0-2" x="12.729" y="140.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="102.743" y="141.23"/>
+<use xlink:href="#glyph-0-3" x="95.787" y="126.275"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="137.98" y="48.66"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.96pt" height="204.6pt" viewBox="0 0 240.96 204.6">
 <!-- figure s19-uci-opening from figs/S19/s19-uci-opening.py, function opening; fig:uci-opening -->
-<metadata id="m3-figure">{"name": "s19-uci-opening", "source": "figs/S19/s19-uci-opening.py", "function": "opening", "labels": ["fig:uci-opening"], "sha256": "2e176abe82813a5588eaeb63f3b47d47b7591c11fbc0807510c1ebdfed7e3b05", "alt": "A big wheel stands on the ground. Its centre is 12 m above the ground and its radius is 10 m. Seat A is level with the centre on the right. Seats at 30 degrees and at 150 degrees from A are both 17 m high, and the seat at 210 degrees is 7 m high. Dotted lines drop from the seats to the ground."}</metadata>
+<metadata id="m3-figure">{"name": "s19-uci-opening", "source": "figs/S19/s19-uci-opening.py", "function": "opening", "labels": ["fig:uci-opening"], "sha256": "308d373cfa286c7ace342faac97b044d475eef5a8bb4bf209e97e7ce7b4018f4", "alt": "A big wheel stands on the ground. Its centre is 12 m above the ground and its radius is 10 m. Seat A is level with the centre on the right. Seats at 30 degrees and at 150 degrees from A are both 17 m high, and the seat at 210 degrees is 7 m high. Dotted lines drop from the seats to the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <path fill="#892c96" d="M 43.64 47.71 C 43.64 46.78 42.89 46.02 41.96 46.02 C 41.02 46.02 40.27 46.78 40.27 47.71 C 40.27 48.65 41.02 49.4 41.96 49.4 C 42.89 49.4 43.64 48.65 43.64 47.71 Z M 43.64 47.71 "/>
 <path fill="#892c96" d="M 43.64 138.36 C 43.64 137.43 42.89 136.67 41.96 136.67 C 41.02 136.67 40.27 137.43 40.27 138.36 C 40.27 139.29 41.02 140.05 41.96 140.05 C 42.89 140.05 43.64 139.29 43.64 138.36 Z M 43.64 138.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="117.994" y="103.242"/>
+<use xlink:href="#glyph-0-0" x="117.994" y="87.984"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="216.082" y="95.645"/>

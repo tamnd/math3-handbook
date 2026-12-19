@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.05pt" height="195.12pt" viewBox="0 0 332.05 195.12">
 <!-- figure s19-spa-golden from figs/S19/s19-spa-figs.py, function golden; fig:spa-golden -->
-<metadata id="m3-figure">{"name": "s19-spa-golden", "source": "figs/S19/s19-spa-figs.py", "function": "golden", "labels": ["fig:spa-golden"], "sha256": "7d41704d45a0a0d74c6393afd5f8b65c2bf49d861fbef2a721bf6fc4e104475c", "alt": "Two panels. In the first, the isosceles triangle ABC has AB = AC = 1 and the angle 36 degrees at the apex A; the base angles are 72 degrees. The bisector of the angle B meets AC at D. The lengths BC, BD and AD are all x, and DC is 1 - x. In the second, a regular pentagon ABCDE with the side 1 has the diagonals AC and AD. The angle CAD is 36 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s19-spa-golden", "source": "figs/S19/s19-spa-figs.py", "function": "golden", "labels": ["fig:spa-golden"], "sha256": "87cb49fecc362c64c4adae47aa70d581b1c72380956a585c8e59d95c69af2291", "alt": "Two panels. In the first, the isosceles triangle ABC has AB = AC = 1 and the angle 36 degrees at the apex A; the base angles are 72 degrees. The bisector of the angle B meets AC at D. The lengths BC, BD and AD are all x, and DC is 1 - x. In the second, a regular pentagon ABCDE with the side 1 has the diagonals AC and AD. The angle CAD is 36 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

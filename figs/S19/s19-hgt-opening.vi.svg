@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.59pt" height="165.26pt" viewBox="0 0 316.59 165.26">
 <!-- figure s19-hgt-opening from figs/S19/s19-hgt-figs.py, function opening; fig:hgt-opening -->
-<metadata id="m3-figure">{"name": "s19-hgt-opening", "source": "figs/S19/s19-hgt-figs.py", "function": "opening", "labels": ["fig:hgt-opening"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "A tower stands on the far bank of a river. An observer on the near bank looks up at the top of the tower. The line of sight and the ground make an angle. The width of the river and the height of the tower are unknown."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-opening", "source": "figs/S19/s19-hgt-figs.py", "function": "opening", "labels": ["fig:hgt-opening"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "A tower stands on the far bank of a river. An observer on the near bank looks up at the top of the tower. The line of sight and the ground make an angle. The width of the river and the height of the tower are unknown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

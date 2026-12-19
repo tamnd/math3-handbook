@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.66pt" height="91.64pt" viewBox="0 0 352.66 91.64">
 <!-- figure s19-spa-fifteen from figs/S19/s19-spa-figs.py, function fifteen; fig:spa-fifteen -->
-<metadata id="m3-figure">{"name": "s19-spa-fifteen", "source": "figs/S19/s19-spa-figs.py", "function": "fifteen", "labels": ["fig:spa-fifteen"], "sha256": "7d41704d45a0a0d74c6393afd5f8b65c2bf49d861fbef2a721bf6fc4e104475c", "alt": "Two panels. In the first, a right triangle ABC has the right angle at C, the angle 30 degrees at A, the leg BC = 1 and the hypotenuse AB = 2. The leg CA is extended beyond A to D with AD = 2. The angle at D is 15 degrees. In the second, the same is done with a right triangle with two angles of 45 degrees and the legs 1; the hypotenuse is root 2, AD is root 2, and the angle at D is 22.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s19-spa-fifteen", "source": "figs/S19/s19-spa-figs.py", "function": "fifteen", "labels": ["fig:spa-fifteen"], "sha256": "87cb49fecc362c64c4adae47aa70d581b1c72380956a585c8e59d95c69af2291", "alt": "Two panels. In the first, a right triangle ABC has the right angle at C, the angle 30 degrees at A, the leg BC = 1 and the hypotenuse AB = 2. The leg CA is extended beyond A to D with AD = 2. The angle at D is 15 degrees. In the second, the same is done with a right triangle with two angles of 45 degrees and the legs 1; the hypotenuse is root 2, AD is root 2, and the angle at D is 22.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,21 +76,21 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 97.37 -57.2 L 169.32 -15.67 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 163.82 -57.2 L 163.82 -51.73 L 169.32 -51.73 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="113.494" y="54.332"/>
-<use xlink:href="#glyph-0-1" x="117.647" y="54.332"/>
+<use xlink:href="#glyph-0-0" x="123.094" y="51.763"/>
+<use xlink:href="#glyph-0-1" x="127.247" y="51.763"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="121.8" y="50.983"/>
+<use xlink:href="#glyph-1-0" x="131.4" y="48.413"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 111.32 -57.2 L 111.32 -56.89 L 111.29 -56.58 L 111.29 -56.27 L 111.26 -55.96 L 111.23 -55.64 L 111.17 -55.31 L 111.15 -54.99 L 111.09 -54.68 L 111.03 -54.37 L 110.95 -54.06 L 110.89 -53.77 L 110.81 -53.46 L 110.69 -53.15 L 110.61 -52.84 L 110.5 -52.56 L 110.41 -52.24 L 110.27 -51.96 L 110.16 -51.65 L 110.04 -51.36 L 109.9 -51.08 L 109.76 -50.8 L 109.59 -50.51 L 109.45 -50.23 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 121.27 -57.2 L 121.27 -56.67 L 121.24 -56.13 L 121.18 -55.05 L 121.13 -54.51 L 121.04 -53.97 L 120.98 -53.44 L 120.87 -52.89 L 120.79 -52.36 L 120.67 -51.82 L 120.53 -51.28 L 120.39 -50.77 L 120.25 -50.23 L 119.91 -49.21 L 119.71 -48.7 L 119.51 -48.19 L 119.28 -47.68 L 119.08 -47.2 L 118.83 -46.72 L 118.6 -46.2 L 118.35 -45.73 L 118.06 -45.27 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-2" x="46.885" y="54.271"/>
-<use xlink:href="#glyph-0-3" x="51.038" y="54.271"/>
+<use xlink:href="#glyph-0-2" x="68.542" y="51.42"/>
+<use xlink:href="#glyph-0-3" x="72.695" y="51.42"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="55.191" y="50.922"/>
+<use xlink:href="#glyph-1-0" x="76.848" y="48.07"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#892c96" stroke-miterlimit="10" d="M 44.19 -57.2 L 44.19 -56.86 L 44.16 -56.53 L 44.16 -55.84 L 44.14 -55.5 L 44.11 -55.16 L 44.08 -54.85 L 44.05 -54.51 L 44.02 -54.17 L 43.99 -53.83 L 43.94 -53.49 L 43.91 -53.15 L 43.85 -52.81 L 43.79 -52.47 L 43.68 -51.79 L 43.63 -51.48 L 43.57 -51.14 L 43.48 -50.8 L 43.43 -50.46 L 43.34 -50.15 L 43.26 -49.8 L 43.17 -49.49 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
+<path fill="none" stroke-width="0.498" stroke="#892c96" stroke-miterlimit="10" d="M 66.1 -57.2 L 66.1 -56.64 L 66.08 -56.04 L 66.08 -55.45 L 66.02 -54.25 L 65.99 -53.69 L 65.94 -53.09 L 65.88 -52.5 L 65.82 -51.93 L 65.77 -51.34 L 65.71 -50.74 L 65.62 -50.17 L 65.54 -49.58 L 65.45 -48.98 L 65.34 -48.42 L 65.25 -47.82 L 65.14 -47.25 L 65.03 -46.69 L 64.88 -46.09 L 64.77 -45.53 L 64.63 -44.96 L 64.49 -44.39 L 64.35 -43.8 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 55.84 -60.21 L 55.84 -54.23 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 134.82 -39.04 L 131.84 -33.87 " transform="matrix(0.996, 0, 0, -0.996, 0.178, -1.386)"/>
 <path fill="#1f2328" d="M 16.1 55.59 C 16.1 54.66 15.34 53.91 14.41 53.91 C 13.48 53.91 12.72 54.66 12.72 55.59 C 12.72 56.53 13.48 57.28 14.41 57.28 C 15.34 57.28 16.1 56.53 16.1 55.59 Z M 16.1 55.59 "/>

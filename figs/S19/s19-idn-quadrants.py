@@ -30,5 +30,7 @@ def quadrants(a, b):
     b.label((0.62, 1.25), "y = 2x", pos="right", size="scriptsize")
     b.point(C, color="accent")
     b.point(D, color="accent")
-    b.label(C, "\\left(\\tfrac{1}{\\sqrt5}, \\tfrac{2}{\\sqrt5}\\right)", pos="right", size="scriptsize", color="accent")
-    b.label(D, "\\left(-\\tfrac{1}{\\sqrt5}, -\\tfrac{2}{\\sqrt5}\\right)", pos="left", size="scriptsize", color="accent")
+    # set a little to the right of C, clear of the circle that falls away below it
+    b.label((C[0] + 0.28, C[1]), "\\left(\\tfrac{1}{\\sqrt5}, \\tfrac{2}{\\sqrt5}\\right)", pos="right", size="scriptsize", color="accent")
+    # set a little to the left of D and lower, clear of the line that goes on below D
+    b.label((D[0] - 0.12, D[1] - 0.06), "\\left(-\\tfrac{1}{\\sqrt5}, -\\tfrac{2}{\\sqrt5}\\right)", pos="left", size="scriptsize", color="accent")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.95pt" height="165.95pt" viewBox="0 0 325.95 165.95">
 <!-- figure s19-hgt-bearing from figs/S19/s19-hgt-figs.py, function bearing; fig:hgt-bearing -->
-<metadata id="m3-figure">{"name": "s19-hgt-bearing", "source": "figs/S19/s19-hgt-figs.py", "function": "bearing", "labels": ["fig:hgt-bearing"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "Two panels. In each, an arrow points north from A. In the first, the ray to B is turned 60 degrees clockwise from north, so the bearing of B is 060 degrees. In the second, the ray to B is turned 300 degrees clockwise from north, so it points to the north west, and the bearing is 300 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-bearing", "source": "figs/S19/s19-hgt-figs.py", "function": "bearing", "labels": ["fig:hgt-bearing"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "Two panels. In each, an arrow points north from A. In the first, the ray to B is turned 60 degrees clockwise from north, so the bearing of B is 060 degrees. In the second, the ray to B is turned 300 degrees clockwise from north, so it points to the north west, and the bearing is 300 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,7 +81,7 @@
 <use xlink:href="#glyph-2-0" x="59.416" y="9.287"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="59.398" y="96.28"/>
+<use xlink:href="#glyph-0-2" x="52.23" y="95.316"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="119.587" y="58.225"/>
@@ -138,7 +138,7 @@
 <use xlink:href="#glyph-2-0" x="260.221" y="9.287"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="260.203" y="96.28"/>
+<use xlink:href="#glyph-0-2" x="253.035" y="95.316"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="201.063" y="58.225"/>

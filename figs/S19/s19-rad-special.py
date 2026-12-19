@@ -32,4 +32,8 @@ def special(k):
         k.point(p, color="accent")
         if f.denominator == 4:
             k.segment((0, 0), p, color="light")
-        k.label(P(d, 1.17), tex(f), pos="center", size="scriptsize")
+        if d % 90:
+            k.label(P(d, 1.17), tex(f), pos="center", size="scriptsize")
+        else:
+            # an axis runs through the point, so the label goes to one side of it
+            k.label(p, tex(f), pos=d + 35, size="scriptsize")

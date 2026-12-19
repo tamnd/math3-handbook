@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.04pt" height="190.24pt" viewBox="0 0 240.04 190.24">
 <!-- figure s19-hgt-ship from figs/S19/s19-hgt-figs.py, function ship; fig:hgt-ship -->
-<metadata id="m3-figure">{"name": "s19-hgt-ship", "source": "figs/S19/s19-hgt-figs.py", "function": "ship", "labels": ["fig:hgt-ship"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "A ship starts at S and sails 12 km on the bearing 060 degrees to T. There it turns and sails 8 km on the bearing 150 degrees to E. The angle at T is a right angle. The dashed segment SE is the distance from the start."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-ship", "source": "figs/S19/s19-hgt-figs.py", "function": "ship", "labels": ["fig:hgt-ship"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "A ship starts at S and sails 12 km on the bearing 060 degrees to T. There it turns and sails 8 km on the bearing 150 degrees to E. The angle at T is a right angle. The dashed segment SE is the distance from the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

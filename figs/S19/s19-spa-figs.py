@@ -69,7 +69,9 @@ def special(p, q):
     q.segment(M, R, color="accent", width=1.4)
     q.right_angle(M, Q, R)
     q.angle(Q, R, M, label=r"60^\circ", r=14)
-    q.angle(R, M, Q, label=r"30^\circ", r=20)
+    q.angle(R, M, Q, r=20)
+    # the label goes down the wedge, where it is wide enough to clear the side MR
+    q.label(R, r"30^\circ", pos=-73, gap=24)
     q.label((0.5, 0), "1", pos="below")
     q.label((-0.5, 0), "1", pos="below", color="muted")
     q.label((0.5, s3 / 2), "2", pos="above right")
@@ -106,8 +108,9 @@ def fifteen(p, q):
         cv.polygon([D, C, B])
         cv.segment(A, B)
         cv.right_angle(C, A, B)
-        cv.angle(A, C, B, label=rf"{ang}^\circ", r=14)
-        cv.angle(D, C, B, label=lab, r=30, color="accent")
+        # the thin angles of the first panel get larger arcs, so their labels clear the sides
+        cv.angle(A, C, B, label=rf"{ang}^\circ", r=24 if ang == 30 else 14)
+        cv.angle(D, C, B, label=lab, r=52 if ang == 30 else 30, color="accent")
         cv.equal_marks(D, A)
         cv.equal_marks(A, B)
         cv.point(D, "D", pos="below left")

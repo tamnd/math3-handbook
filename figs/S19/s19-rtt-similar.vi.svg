@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.46pt" height="208.09pt" viewBox="0 0 292.46 208.09">
 <!-- figure s19-rtt-similar from figs/S19/s19-rtt-figs.py, function similar; fig:rtt-similar -->
-<metadata id="m3-figure">{"name": "s19-rtt-similar", "source": "figs/S19/s19-rtt-figs.py", "function": "similar", "labels": ["fig:rtt-similar"], "sha256": "a6b6b363f20d855912e041abf6f23efe4781a006b7d7f8598e9191ca30b6172d", "alt": "Two rays leave the point A at an angle of 35 degrees. Perpendiculars from the lower ray at the distances 2, 4 and 6 from A reach the upper ray at the heights 1.4, 2.8 and 4.2, which makes three nested right triangles."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rtt-similar", "source": "figs/S19/s19-rtt-figs.py", "function": "similar", "labels": ["fig:rtt-similar"], "sha256": "9567574cbed535e00a7bf66f042562b97f515a86beea276e4922ec41df9b1644", "alt": "Two rays leave the point A at an angle of 35 degrees. Perpendiculars from the lower ray at the distances 2, 4 and 6 from A reach the upper ray at the heights 1.4, 2.8 and 4.2, which makes three nested right triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

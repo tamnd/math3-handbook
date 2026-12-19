@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.68pt" height="151.48pt" viewBox="0 0 218.68 151.48">
 <!-- figure s19-hgt-two-angles from figs/S19/s19-hgt-figs.py, function two_angles; fig:hgt-two-angles -->
-<metadata id="m3-figure">{"name": "s19-hgt-two-angles", "source": "figs/S19/s19-hgt-figs.py", "function": "two_angles", "labels": ["fig:hgt-two-angles"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "The point P is at the height h above its foot F on level ground. The points A and B lie on the ground on one line with F, with B between A and F, and AB = d. From A the top P is seen at the elevation alpha, and from B at the larger elevation beta."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-two-angles", "source": "figs/S19/s19-hgt-figs.py", "function": "two_angles", "labels": ["fig:hgt-two-angles"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "The point P is at the height h above its foot F on level ground. The points A and B lie on the ground on one line with F, with B between A and F, and AB = d. From A the top P is seen at the elevation alpha, and from B at the larger elevation beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

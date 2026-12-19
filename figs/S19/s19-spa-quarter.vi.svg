@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.85pt" height="222.9pt" viewBox="0 0 222.85 222.9">
 <!-- figure s19-spa-quarter from figs/S19/s19-spa-figs.py, function quarter; fig:spa-quarter -->
-<metadata id="m3-figure">{"name": "s19-spa-quarter", "source": "figs/S19/s19-spa-figs.py", "function": "quarter", "labels": ["fig:spa-quarter"], "sha256": "7d41704d45a0a0d74c6393afd5f8b65c2bf49d861fbef2a721bf6fc4e104475c", "alt": "A quarter circle with the radius 1 and the centre O. Three radii make the angles 30, 45 and 60 degrees with the horizontal axis. From the end of each radius a vertical segment drops to the axis. The heights of the segments are root 1 over 2, root 2 over 2 and root 3 over 2."}</metadata>
+<metadata id="m3-figure">{"name": "s19-spa-quarter", "source": "figs/S19/s19-spa-figs.py", "function": "quarter", "labels": ["fig:spa-quarter"], "sha256": "87cb49fecc362c64c4adae47aa70d581b1c72380956a585c8e59d95c69af2291", "alt": "A quarter circle with the radius 1 and the centre O. Three radii make the angles 30, 45 and 60 degrees with the horizontal axis. From the end of each radius a vertical segment drops to the axis. The heights of the segments are root 1 over 2, root 2 over 2 and root 3 over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
