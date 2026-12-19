@@ -2632,6 +2632,8 @@ symbols:
         meaning: the cycle index of a permutation group G, the mean of p_1^{m_1(g)} ... p_n^{m_n(g)} over g in G
       - scope: G2/06-conics-quadrics
         meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
+      - scope: C4/04-lagrange-duality
+        meaning: the partition function of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -3137,6 +3139,9 @@ symbols:
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
     volume: D3
+    local:
+      - scope: C4/04-lagrange-duality
+        meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5001,3 +5006,16 @@ symbols:
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
     volume: N6
+  # C4 Optimization, Chapter 4
+  - latex: 'q(., .)'
+    meaning: the dual function of a problem, the infimum over x of the Lagrange function L(x, lambda, nu), as q(lambda, nu)
+    concept: lagrange-dual-function
+    volume: C4
+  - latex: 'd^*'
+    meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
+    concept: lagrange-dual-problem
+    volume: C4
+  - latex: 'p^*(., .)'
+    meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
+    concept: optimal-value-function
+    volume: C4
