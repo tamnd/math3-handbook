@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.59pt" height="205.55pt" viewBox="0 0 328.59 205.55">
 <!-- figure a5-ffld-f9 from figs/A5/a5-ffld-f9.py, function f9; fig:ffld-f9 -->
-<metadata id="m3-figure">{"name": "a5-ffld-f9", "source": "figs/A5/a5-ffld-f9.py", "function": "f9", "labels": ["fig:ffld-f9"], "sha256": "465bb9faef3c947b8832e7557f5a76632d71c51d721fd7fa98c29f950e3924e8", "alt": "Left: a 3 by 3 grid of dots, the elements a plus b i of F 9, with a along the bottom and b up the side. The dot 0 is hollow. Curved arrows join the powers of 1 plus i in order: 1, 1 plus i, 2 i, 1 plus 2 i, 2, 2 plus 2 i, i, 2 plus i and back to 1, so they pass through all eight nonzero elements. Each dot carries the exponent k. Right: a list of the eight powers, k from 0 to 7."}</metadata>
+<metadata id="m3-figure">{"name": "a5-ffld-f9", "source": "figs/A5/a5-ffld-f9.py", "function": "f9", "labels": ["fig:ffld-f9"], "sha256": "75bcf36f96557ee77d1fda82ef9ec673973119fada576e3eedf4f6d9dcba8e91", "alt": "Left: a 3 by 3 grid of dots, the elements a plus b i of F 9, with a along the bottom and b up the side. The dot 0 is hollow. Curved arrows join the powers of 1 plus i in order: 1, 1 plus i, 2 i, 1 plus 2 i, 2, 2 plus 2 i, i, 2 plus i and back to 1, so they pass through all eight nonzero elements. Each dot carries the exponent k. Right: a list of the eight powers, k from 0 to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,7 +156,7 @@
 <use xlink:href="#glyph-0-1" x="104.803" y="146.377"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="114.964" y="134.999"/>
+<use xlink:href="#glyph-0-0" x="114.964" y="146.392"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="94.293" y="88.614"/>
@@ -194,7 +194,7 @@
 <use xlink:href="#glyph-0-2" x="162.674" y="146.392"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-8" x="172.835" y="135.063"/>
+<use xlink:href="#glyph-0-8" x="172.835" y="146.392"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="148.466" y="19.23"/>

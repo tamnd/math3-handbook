@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.31pt" height="190.24pt" viewBox="0 0 245.31 190.24">
 <!-- figure a5-sepn-primitive from figs/A5/a5-sepn-primitive.py, function lines; fig:sepn-primitive -->
-<metadata id="m3-figure">{"name": "a5-sepn-primitive", "source": "figs/A5/a5-sepn-primitive.py", "function": "lines", "labels": ["fig:sepn-primitive"], "sha256": "70f1bf76b59bea2f9a6249c22c5671dc785193c06168ec0831a66c4cb3fdb8fd", "alt": "Four straight lines over c from minus 1.6 to 1.6, the values plus or minus root 2 plus c times plus or minus root 3. The two lines with slope root 3 are parallel, and so are the two with slope minus root 3. Crossings are marked at c equal to 0, at height plus and minus root 2, and at c equal to plus and minus 0.816 on the c axis. A dashed vertical line at c equal to 1 meets the four lines at four distinct points."}</metadata>
+<metadata id="m3-figure">{"name": "a5-sepn-primitive", "source": "figs/A5/a5-sepn-primitive.py", "function": "lines", "labels": ["fig:sepn-primitive"], "sha256": "aab993b8161faec7ec428be70ae7a138372ac513978ef4d77789865f8322eacd", "alt": "Four straight lines over c from minus 1.6 to 1.6, the values plus or minus root 2 plus c times plus or minus root 3. The two lines with slope root 3 are parallel, and so are the two with slope minus root 3. Crossings are marked at c equal to 0, at height plus and minus root 2, and at c equal to plus and minus 0.816 on the c axis. A dashed vertical line at c equal to 1 meets the four lines at four distinct points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,20 +196,20 @@
 <use xlink:href="#glyph-1-11" x="154.946" y="115.074"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="99.879" y="67.276"/>
+<use xlink:href="#glyph-1-3" x="112.456" y="58.072"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -139.95 76.26 L -136.25 76.26 " transform="matrix(0.996, 0, 0, -0.996, 244.094, 136.141)"/>
+<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -139.95 76.26 L -136.25 76.26 " transform="matrix(0.996, 0, 0, -0.996, 256.67, 126.937)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="104.698" y="66.661"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="97.307" y="144.673"/>
+<use xlink:href="#glyph-1-4" x="117.274" y="57.457"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="102.451" y="145.289"/>
+<use xlink:href="#glyph-1-7" x="112.456" y="153.877"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -134.79 76.26 L -131.08 76.26 " transform="matrix(0.996, 0, 0, -0.996, 241.522, 214.154)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="107.27" y="144.673"/>
+<use xlink:href="#glyph-1-3" x="117.6" y="154.493"/>
+</g>
+<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -134.79 76.26 L -131.08 76.26 " transform="matrix(0.996, 0, 0, -0.996, 256.67, 223.358)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-4" x="122.418" y="153.877"/>
 </g>
 </svg>

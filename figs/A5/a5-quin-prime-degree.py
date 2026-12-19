@@ -38,7 +38,11 @@ ALT = ("Two panels. Left: the graph of the septic divided by 1000, which crosses
 
 @figure("a5-quin-prime-degree", size=(FULL, 2.4), panels=2, share=False, ratios=(1.25, 1), alt=ALT)
 def septic(a, b):
-    a.axes(-4.6, 4.6, -3.2, 3.2, xlabel="x", ylabel="y", xticks=(-4, -2, 2, 4), yticks=(), zero="0")
+    a.axes(-4.6, 4.6, -3.2, 3.2, xlabel="x", ylabel="y", xticks=(-4, -2, 2, 4), xticklabels=("", "-2", "2", ""),
+           yticks=(), zero="0")
+    # The curve crosses the axis steeply at -4 and 4, so their labels sit below right, clear of it.
+    a.label((-4, 0), "-4", pos="below right", size="footnotesize", gap=4)
+    a.label((4, 0), "4", pos="below right", size="footnotesize", gap=4)
     a.function(f, -4.45, 4.45, n=400, ymax=3.2)
     for k in (-4, -2, 0, 2, 4):
         a.point((k, 0), color="ink", hollow=True, r=2.4)

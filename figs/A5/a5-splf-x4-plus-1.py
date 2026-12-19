@@ -50,7 +50,7 @@ def fig(left, right):
             (x0, y0), (x1, y1) = NODES[lo], NODES[hi]
             right.segment((x0, y0 + HH[lo]), (x1, y1 - HH[hi]), color="ink", width=0.6)
             side = "right" if x0 + x1 > 0 or (x0 == x1 == 0) else "left"
-            right.label(((x0 + x1) / 2, (y0 + y1) / 2), "2", pos=side, size="footnotesize", color="accent")
+            right.label(((x0 + x1) / 2, (y0 + y1) / 2), "2", pos=(side if x0 == x1 else ("above " if (side == "left") == ((y1 - y0) * (x1 - x0) > 0) else "below ") + side), size="footnotesize", color="accent")
     for k, (x, y) in NODES.items():
         w, hh = HALF[k], HH[k]
         right.rounded_rect(x - w, y - hh, x + w, y + hh, 0.1, color="ink", width=0.6, fill="white")

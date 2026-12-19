@@ -31,7 +31,7 @@ def tower(c):
                               ("R", "T", 3, "right")):
         (x0, y0), (x1, y1) = NODES[lo], NODES[hi]
         c.segment((x0, y0 + 0.27), (x1, y1 - 0.27), color="ink", width=0.6)
-        c.label(((x0 + x1) / 2, (y0 + y1) / 2), str(deg), pos=side, color="accent", size="footnotesize")
+        c.label(((x0 + x1) / 2, (y0 + y1) / 2), str(deg), pos=(side if x0 == x1 else ("above " if (side == "left") == ((y1 - y0) * (x1 - x0) > 0) else "below ") + side), color="accent", size="footnotesize")
     for k, (x, y) in NODES.items():
         w = HALF[k]
         c.rounded_rect(x - w, y - 0.27, x + w, y + 0.27, 0.1, color="ink", width=0.6, fill="white")

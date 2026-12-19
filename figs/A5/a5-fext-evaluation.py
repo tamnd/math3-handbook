@@ -41,15 +41,15 @@ def evaluation(c):
     oval(c, -0.5, -0.45, 0.85, 0.55, color="accent", width=0.6, fill=tint("accent", 0.85))
     oval(c, 5.2, 0, 1.6, 1.3, color="ink", width=0.7)
     oval(c, 5.0, -0.1, 1.05, 0.85, color="accent", width=0.6, fill=tint("accent", 0.85))
-    c.label((-1.2, 1.05), "K[x]", pos="center")
+    c.label((-1.05, 0.62), "K[x]", pos="center")
     c.label((-0.5, -0.85), "(m)", pos="center", color="accent", size="footnotesize")
-    c.label((6.3, 1.05), "L", pos="center")
+    c.label((6.15, 0.78), "L", pos="center")
     c.label((5.0, -0.7), r"K(\alpha)", pos="center", color="accent", size="footnotesize")
     src = {"m": (-0.9, -0.15), "xm": (-0.2, -0.55), "f": (0.2, 0.75), "g": (0.95, 0.25)}
     names = {"m": "m", "xm": "xm", "f": "f", "g": "f+xm"}
     dst = {"0": (4.55, -0.25), "fa": (5.35, 0.35)}
     for k, p in src.items():
-        c.point(p, names[k], pos="above" if k != "g" else "below", r=1.8, size="footnotesize")
+        c.point(p, names[k], pos="below" if k in ("g", "m") else "above", r=1.8, size="footnotesize")
     c.point(dst["0"], "0", pos="below", r=1.8, size="footnotesize")
     c.point(dst["fa"], r"f(\alpha)", pos="above", r=1.8, size="footnotesize")
     for k, d in (("m", "0"), ("xm", "0"), ("f", "fa"), ("g", "fa")):

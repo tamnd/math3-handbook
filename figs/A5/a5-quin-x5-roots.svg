@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.52pt" height="169.53pt" viewBox="0 0 359.52 169.53">
 <!-- figure a5-quin-x5-roots from figs/A5/a5-quin-x5-roots.py, function roots; fig:quin-x5-roots -->
-<metadata id="m3-figure">{"name": "a5-quin-x5-roots", "source": "figs/A5/a5-quin-x5-roots.py", "function": "roots", "labels": ["fig:quin-x5-roots"], "sha256": "35ad4d58106d525e80ed6c83b59d4c2229bc2188c9c943c740b8517642251bd7", "alt": "Two panels. Left: the graph of x to the fifth minus 4 x plus 2. It rises from below, crosses the x-axis near minus 1.52, reaches a peak of about 5 at minus 0.95, falls through the axis near 0.51 to a dip of about minus 1 at 0.95, and rises through the axis near 1.24. The graph is drawn at a quarter of its height. Hollow dots mark the peak and the dip. Right: the complex plane with alpha 1, alpha 2, alpha 3 on the real axis and alpha 4, alpha 5 above and below it near minus 0.12 plus or minus 1.44 i. A double arrow to their left joins alpha 4 and alpha 5."}</metadata>
+<metadata id="m3-figure">{"name": "a5-quin-x5-roots", "source": "figs/A5/a5-quin-x5-roots.py", "function": "roots", "labels": ["fig:quin-x5-roots"], "sha256": "14e7b257859d5645356449e6f9e318216efbb6c67273b42f28ce56e6249b686d", "alt": "Two panels. Left: the graph of x to the fifth minus 4 x plus 2. It rises from below, crosses the x-axis near minus 1.52, reaches a peak of about 5 at minus 0.95, falls through the axis near 0.51 to a dip of about minus 1 at 0.95, and rises through the axis near 1.24. The graph is drawn at a quarter of its height. Hollow dots mark the peak and the dip. Right: the complex plane with alpha 1, alpha 2, alpha 3 on the real axis and alpha 4, alpha 5 above and below it near minus 0.12 plus or minus 1.44 i. A double arrow to their left joins alpha 4 and alpha 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -178,10 +178,10 @@
 <use xlink:href="#glyph-1-1" x="36.747" y="93.106"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="118.044" y="93.106"/>
+<use xlink:href="#glyph-1-2" x="69.985" y="44.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="69.985" y="44.478"/>
+<use xlink:href="#glyph-1-1" x="123.673" y="80.187"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="21.667" y="161.637"/>
