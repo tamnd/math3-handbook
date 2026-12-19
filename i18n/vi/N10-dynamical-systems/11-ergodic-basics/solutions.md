@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/11-ergodic-basics/solutions.md
-source_hash: "a68d4995"
+source_hash: "170aa530"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ example {α M : Type*} [AddCommMonoid M] {f : α → α} {x : α}
   h.birkhoffSum_eq g n
 ```
 
-Bước quy nạp dùng việc $x$ là điểm bất động của mọi bước lặp, `IsFixedPt.iterate`, nên số hạng mới `g (f^[n] x)` là `g x`. Đây là phần 1 của @exr:erg-periodic-average với $p = 1$.
+Bước quy nạp dùng việc $x$ là điểm bất động của mọi bước lặp, `IsFixedPt.iterate`, nên số hạng mới `g (f^[n] x)` là `g x`. Đây là phần 1 của @exr:erg-periodic-average với $p = 1$. Tệp đã được kiểm tra với Mathlib.
 :::
 
 ::: solution exr:erg-krylov-limits
