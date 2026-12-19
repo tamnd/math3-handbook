@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một hàm $\mu$-lồi mạnh và $L$-trơn nằm giữa hai hàm bậc hai tại mỗi điểm, và với một hàm lớp $C^2$ điều này nghĩa là $\mu I \preceq \nabla^2 f \preceq L I$. Tỉ số $\kappa = L / \mu$ quyết định hình dạng của các tập mức (@def:cvxf-strongly-convex, @def:cvxf-l-smooth, @thm:cvxf-descent-lemma, @prop:cvxf-strong-quadratic-bound, @prop:cvxf-hessian-bounds, @prop:cvxf-cocoercive).
 - Một hàm lồi liên tục trên phần trong của miền xác định của nó. Nó có dưới gradient tại mỗi điểm trong của miền xác định, và $x$ là điểm cực tiểu khi và chỉ khi $0 \in \partial f(x)$ (@thm:cvxf-continuity, @def:cvxf-subgradient, @thm:cvxf-subgradient-exists, @prop:cvxf-subgradient-gradient, @prop:cvxf-optimality-subgradient, @prop:cvxf-subdifferential-rules).
 - Liên hợp $f^*$ lồi và đóng, bất đẳng thức Fenchel-Young $f(x) + f^*(y) \ge \langle y, x \rangle$ đúng, và $f^{**} = f$ với một hàm lồi chính thường đóng $f$ (@def:cvxf-conjugate, @prop:cvxf-fenchel-young-equality, @thm:cvxf-biconjugate).
-- Một hàm tựa lồi có các tập mức dưới lồi, và một hàm lõm loga có logarit lõm (@def:cvxf-quasiconvex, @prop:cvxf-quasiconvex-max, @def:cvxf-log-concave).
+- Một hàm tựa lồi có các tập mức dưới lồi, và một hàm lõm loga có lôgarit lõm (@def:cvxf-quasiconvex, @prop:cvxf-quasiconvex-max, @def:cvxf-log-concave).
 
 ## Ký hiệu
 

@@ -47,7 +47,7 @@ Vậy $f$ lõm loga khi $-\log f$ lồi. Khi đó $-\log f$ tựa lồi, và cá
 1. Mật độ $e^{-\lVert x \rVert^2 / 2} / (2\pi)^{n/2}$ của phân phối chuẩn tắc là lõm loga, vì $-\log$ của nó là $\frac12 \lVert x \rVert^2$ cộng một hằng số. Tổng quát hơn, $e^{-g}$ lõm loga với mọi $g$ lồi.
 2. Hàm chỉ $\mathbf{1}_C$ của một tập lồi, bằng $1$ trên $C$ và $0$ ngoài $C$, là lõm loga: $-\log \mathbf{1}_C = \iota_C$.
 3. Hàm logistic $\sigma(u) = 1 / (1 + e^{-u})$ là lõm loga, vì $-\log \sigma(u) = \log(1 + e^{-u})$ lồi.
-4. Tích của các hàm lõm loga là lõm loga, vì các logarit cộng lại.
+4. Tích của các hàm lõm loga là lõm loga, vì các lôgarit cộng lại.
 
 Tổng của các hàm lõm loga không nhất thiết lõm loga: tổng của hai mật độ chuẩn có tâm cách xa nhau có hai đỉnh, và các tập mức trên của nó không lồi. Một kết quả sâu hơn là định lý Prékopa: nếu $f(x, y)$ lõm loga trên $\mathbb{R}^n \times \mathbb{R}^m$ thì $\int f(x, y) \, dy$ lõm loga theo $x$ [@boyd2004, Section 3.5].
 

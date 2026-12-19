@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán giữ tính lồi"
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "cc4086c2"
+source_hash: "25f172d0"
 translator: agent
 reviewed_by: ""
 ---

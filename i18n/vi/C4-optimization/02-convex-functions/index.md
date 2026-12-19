@@ -1,7 +1,7 @@
 ---
 title: "Hàm lồi"
 source: content/C4-optimization/02-convex-functions/index.md
-source_hash: "37bbdfb1"
+source_hash: "8be4632f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và tính L-trơn"
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "2c0bef5a"
+source_hash: "b4c4abd4"
 translator: agent
 reviewed_by: ""
 ---

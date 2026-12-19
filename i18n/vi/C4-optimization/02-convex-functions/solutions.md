@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C4-optimization/02-convex-functions/solutions.md
-source_hash: "1ba83ab3"
+source_hash: "312eaace"
 translator: agent
 reviewed_by: ""
 ---
