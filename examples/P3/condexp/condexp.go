@@ -17,7 +17,6 @@ import (
 )
 
 // region partition
-
 // CondExp returns E[X | G] on a finite probability space. The outcome i has
 // the probability p[i] and the value x[i], and lies in the cell cell[i] of the
 // partition that generates G. The result has one value for each outcome: the
@@ -192,7 +191,6 @@ func KernelPair(rng *rand.Rand, n int, x float64) (tail, mean float64) {
 }
 
 // region kalman
-
 // Kalman runs the Kalman filter for the hidden walk X_k = X_{k-1} + W_k and
 // the observations Y_k = X_k + V_k, with W_k ~ N(0, q), V_k ~ N(0, r) and
 // X_0 ~ N(m0, p0), all independent. It returns the means m_k = E[X_k | Y_1,

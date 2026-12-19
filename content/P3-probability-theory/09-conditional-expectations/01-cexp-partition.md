@@ -28,6 +28,53 @@ A $\mathcal{G}$-measurable variable is constant on each $B_i$, since otherwise $
 
 ::: algorithm alg:cexp-partition (Conditional expectation given a partition)
 ```go file=examples/P3/condexp/condexp.go region=partition
+// CondExp returns E[X | G] on a finite probability space. The outcome i has
+// the probability p[i] and the value x[i], and lies in the cell cell[i] of the
+// partition that generates G. The result has one value for each outcome: the
+// average of X on its cell, weighted by p. Cells of probability 0 get 0.
+func CondExp(p, x []float64, cell []int) []float64 {
+    mass := map[int]float64{}
+    sum := map[int]float64{}
+    for i := range p {
+        mass[cell[i]] += p[i]
+        sum[cell[i]] += p[i] * x[i]
+    }
+    out := make([]float64, len(p))
+    for i := range p {
+        if m := mass[cell[i]]; m > 0 {
+            out[i] = sum[cell[i]] / m
+        }
+    }
+    return out
+}
+
+// Defect returns the largest value of |E[X 1_C] - E[Y 1_C]| over the cells C
+// of the partition. It is 0 exactly when Y satisfies the defining property of
+// E[X | G] on the generating sets of G.
+func Defect(p, x, y []float64, cell []int) float64 {
+    d := map[int]float64{}
+    for i := range p {
+        d[cell[i]] += p[i] * (x[i] - y[i])
+    }
+    worst := 0.0
+    for _, v := range d {
+        worst = math.Max(worst, math.Abs(v))
+    }
+    return worst
+}
+
+// Refines reports whether each cell of fine lies inside one cell of coarse,
+// that is, whether the σ-algebra of coarse is contained in that of fine.
+func Refines(fine, coarse []int) bool {
+    of := map[int]int{}
+    for i := range fine {
+        if c, ok := of[fine[i]]; ok && c != coarse[i] {
+            return false
+        }
+        of[fine[i]] = coarse[i]
+    }
+    return true
+}
 ```
 :::
 

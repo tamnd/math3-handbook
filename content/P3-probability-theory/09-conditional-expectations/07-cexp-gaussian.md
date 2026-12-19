@@ -17,7 +17,7 @@ The Go function `BinnedRegression` draws $100\,000$ pairs $(X, Y)$ of standard n
 The averages follow the line $x = 0.8 y$. P1 found this line for a bivariate normal density (@fig:ce-bvn-regression). @fig:cexp-gaussian adds that the spread of $X$ in a narrow bin does not depend on the bin.
 
 ::: figure fig:cexp-gaussian {fig=p3-cexp-gaussian width=1.0 panels=2}
-A Gaussian pair with $\rho = 0.8$. (a) $2000$ points $(Y, X)$, the averages of $X$ in the bins of $Y$ (large dots), and the line $x = 0.8 y$. (b) A histogram of $X$ for the points of $100\,000$ with $0.95 \le Y < 1.05$, and the normal density with the mean $0.8$ and the variance $0.36$.
+A Gaussian pair with $\rho = 0.8$. (a) $1000$ points $(Y, X)$, the averages of $X$ in the bins of $Y$ (large dots), and the line $x = 0.8 y$. (b) A histogram of $X$ for the points of $100\,000$ with $0.95 \le Y < 1.05$, and the normal density with the mean $0.8$ and the variance $0.36$.
 :::
 
 ## The theorem
@@ -72,6 +72,23 @@ The step has two halves. The prediction adds the variance $q$ of the move. The u
 
 ::: algorithm alg:cexp-kalman (The Kalman filter in one dimension)
 ```go file=examples/P3/condexp/condexp.go region=kalman
+// Kalman runs the Kalman filter for the hidden walk X_k = X_{k-1} + W_k and
+// the observations Y_k = X_k + V_k, with W_k ~ N(0, q), V_k ~ N(0, r) and
+// X_0 ~ N(m0, p0), all independent. It returns the means m_k = E[X_k | Y_1,
+// ..., Y_k] and the variances p_k of the conditional laws, for k = 1, ..., n.
+func Kalman(y []float64, q, r, m0, p0 float64) (m, p []float64) {
+    m = make([]float64, len(y))
+    p = make([]float64, len(y))
+    mean, v := m0, p0
+    for k, obs := range y {
+        v += q                   // predict: the law of X_k given Y_1, ..., Y_{k-1}
+        g := v / (v + r)         // the gain
+        mean += g * (obs - mean) // update with Y_k
+        v *= 1 - g
+        m[k], p[k] = mean, v
+    }
+    return m, p
+}
 ```
 :::
 

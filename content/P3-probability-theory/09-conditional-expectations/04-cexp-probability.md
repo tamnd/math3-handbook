@@ -29,7 +29,7 @@ Each version in the example is correct, and only the joint choice is bad. A good
 
 ## Conditioning on an event of probability zero
 
-A conditional probability given $\mathcal{G}$ does not divide by $\mathbb{P}(G)$, so it does not care whether events of $\mathcal{G}$ have probability $0$. This is its strength. P1 met the price in the paradox of Borel and Kolmogorov (@rem:ce-borel-kolmogorov): a point uniform on a sphere, conditioned to lie on a great circle, has different laws on the circle depending on how the circle is described. In the present language $\mathbb{P}(\cdot \mid \Phi)$ and $\mathbb{P}(\cdot \mid \Lambda)$ are two different conditional probabilities. Their values on the null event of the great circle can be changed at will. @sec:cexp-regular shows which values are natural.
+A conditional probability given $\mathcal{G}$ does not divide by $\mathbb{P}(G)$, so it does not care whether events of $\mathcal{G}$ have probability $0$. This is its strength. P1 met the price in the paradox of Borel and Kolmogorov (@rem:ce-borel-kolmogorov). A point uniform on a sphere, conditioned to lie on a great circle, has different laws on the circle for different descriptions of the circle. In the present language $\mathbb{P}(\cdot \mid \Phi)$ and $\mathbb{P}(\cdot \mid \Lambda)$ are two different conditional probabilities. Their values on the null event of the great circle can be changed at will. @sec:cexp-regular shows which values are natural.
 
 ::: check chk:cexp-probability
 1. For the die, find $\mathbb{P}(X \ge 4 \mid \mathcal{G})$ for the partition $\{1, 2\}, \{3, 4, 5, 6\}$.
