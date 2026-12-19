@@ -1,0 +1,9 @@
+title: "Phép tính dãy suy diễn và khử cắt"
+budget: 32
+concepts: [sequent, sequent-calculus, cut-rule, cut-elimination, craig-interpolation, contraction-free-calculus]
+figures: [f7-cutel-opening, f7-cutel-principal, f7-cutel-growth, f7-cutel-loop]
+sources: [gentzen1935, gentzen1935b, kleene1952, craig1957, dyckhoff1992, hudelmaier1993, troelstra2000, negri2001, sorensen2006]
+source: content/F7-type-theory/04-cut-elimination/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
