@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from T1 Elementary Number Theory, A5 Galois Theory and N5 Complex Analysis, with one question from A3 Groups. It has 15 questions. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:t4-answers, and each answer names the section of T1, A3, A5 or N5 that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 4, 9 and 10 are needed from Chapter 1 on. Questions 1, 2 and 5 are needed for Chapters 3, 5 and 6, and questions 3, 6 and 11 for Chapters 4 and 5. Questions 7 and 8 are needed for Chapters 6 and 7, and questions 12 to 15 for Chapters 8 to 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 3, 4, 9 and 10 are needed from Chapter 1 on. Questions 1, 2 and 5 are needed for Chapters 3, 5 and 6, and questions 6 and 11 for Chapters 4 and 5. Questions 7 and 8 are needed for Chapters 6 and 7, and questions 12 to 15 for Chapters 8 to 10.
 
 ## Number theory
 

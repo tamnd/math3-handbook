@@ -2,10 +2,10 @@
 title: How to use this book
 ---
 
-Diophantus asked for a square that is a cube plus a number. Take the curve $y^2 = x^3 - 2$ and its point $(3, 5)$, since $25 = 27 - 2$. The tangent at $(3, 5)$ meets the curve again at $(129/100, -383/1000)$, a new rational point. Newton saw the geometry behind this: a line meets a cubic in three points, so two rational points give a third. This book turns that rule into a group. The points of a cubic curve with coordinates in a field form an abelian group, with the point $O$ at infinity as its identity. Over $\mathbb{Q}$ the group is finitely generated, and this is Mordell's theorem, the milestone of the book. Over a finite field the group is finite, and its size is close to the size of the field. Over $\mathbb{C}$ the group is a torus, the one that N5 built from a lattice. @fig:t4-chapter-graph shows the five parts of the book and how they depend on each other.
+Diophantus asked for a square that is a cube plus a number. Take the curve $y^2 = x^3 - 2$ and its point $(3, 5)$, since $25 = 27 - 2$. The tangent at $(3, 5)$ meets the curve again at $(129/100, -383/1000)$, a new rational point. Newton saw the geometry behind this: a line meets a cubic in three points, so two rational points give a third. This book turns that rule into a group. Take a nonsingular cubic curve with a chosen point $O$. Its points with coordinates in a field form an abelian group, with $O$ as its identity. Over $\mathbb{Q}$ the group is finitely generated, and this is Mordell's theorem, the milestone of the book. Over a finite field the group is finite, and its size is close to the size of the field. Over $\mathbb{C}$ the group is a torus, the one that N5 built from a lattice. @fig:t4-chapter-graph shows the five parts of the book and how they depend on each other.
 
 ::: figure fig:t4-chapter-graph {fig=t4-front-chapter-graph width=0.95}
-The twelve chapters of this book in five parts, with short titles. Every part uses Part I, so Part I is drawn as a band under the others. An arrow from one part to another says that a chapter of the second part uses a chapter of the first. A part also uses every part from which a path of arrows reaches it, so Part IV and Part V use Part II through Part III.
+The twelve chapters of this book in five parts, with short titles. Every part uses Part I, so Part I is drawn as a band under the others. An arrow from one part to another says that a chapter of the second part uses a chapter of the first. A part also uses every part from which a path of arrows reaches it, so each upper part uses every part before it.
 :::
 
 ## Why read it
@@ -23,7 +23,7 @@ When you finish the book, you can:
 - run elliptic curve Diffie-Hellman and Lenstra's factoring method, and explain why the best known attacks on the discrete logarithm of a curve take exponential time;
 - pass between a lattice in $\mathbb{C}$ and a curve $y^2 = 4x^3 - g_2x - g_3$, and read the points of finite order of the curve from the lattice;
 - compute isogenies of small degree with Vélu's formulas, and the Weil pairing on small examples;
-- list the curves over $\mathbb{Q}$ with complex multiplication, and compute their j-invariants;
+- list the j-invariants of the curves over $\mathbb{Q}$ with complex multiplication, one for each order of class number one;
 - decide whether a number $n < 1000$ is a congruent number by Tunnell's criterion, and say what the criterion depends on;
 - state the Birch and Swinnerton-Dyer conjecture and the modularity theorem, check both on the curve of conductor 37, and follow the outline of the proof of Fermat's last theorem.
 
@@ -33,9 +33,9 @@ The book is for students in the third year of university who have finished T1 El
 
 You need Chapters 1 to 4 and 6 to 9 of T1: congruences, primitive roots, quadratic residues and reciprocity, and the Diophantine equations of Chapter 9, which matters most. It found the rational points of a circle by a line through one point, and it proved by descent that $x^4 + y^4 = z^2$ has no solution in positive integers. Both ideas come back in the first four chapters of this book. Chapter 3 also uses the $p$-adic valuation of T1, Section 10.2, and Chapter 7 uses the factoring methods of T1, Chapter 11.
 
-You need the core of A5, Chapters 1, 2, 4 and 6, and its Chapters 5, 7, 10 and 12. These cover field extensions and their degrees, splitting fields, the fundamental theorem of Galois theory, the finite fields and their Frobenius automorphism, the discriminant of a polynomial, and inverse limits. Chapter 4 of this book also uses the Kummer extensions of A5, Chapter 8. From A3 you need the structure theorem for finitely generated abelian groups, A3, Chapter 8.
+You need the core of A5, Chapters 1, 2, 4 and 6, and its Chapters 5, 7, 10 and 12. These cover field extensions and their degrees, splitting fields, the fundamental theorem of Galois theory, the finite fields and their Frobenius automorphism, the discriminant of a polynomial, and inverse limits. Chapter 4 of this book also uses the Kummer extensions of A5, Chapter 8. Chapter 1 also uses the algebraic closure and Lüroth's theorem of A5, Chapter 11. From A3 you need the structure theorem for finitely generated abelian groups, A3, Chapter 8.
 
-You need the core of N5, Chapters 1 to 6, and its Chapters 11 to 13. Chapter 13 of N5 built the lattice of periods, the Weierstrass function $\wp$ and its differential equation, the elliptic curve over $\mathbb{C}$ and the j-invariant of a lattice. Chapter 8 of this book starts from there. Chapters 6 and 12 use the Riemann zeta function and its Euler product from N5, Chapter 12.
+You need the core of N5, Chapters 1 to 6, and its Chapters 11 to 13. You also need N5, Section 8.6 and Sections 9.1 and 9.2, which N5, Chapters 12 and 13 use. Chapter 13 of N5 built the lattice of periods, the Weierstrass function $\wp$ and its differential equation, the elliptic curve over $\mathbb{C}$ and the j-invariant of a lattice. Chapter 8 of this book starts from there. Chapters 6 and 12 use the Riemann zeta function and its Euler product from N5, Chapter 12.
 
 The closure of this book also holds A1 to A4, F1, N1 to N3, and the school volumes. Take the test @sec:t4-are-you-ready first. It takes about 45 minutes. Each answer names the section of T1, A3, A5 or N5 that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -78,22 +78,22 @@ Run the program of the chapter after you have done a small case by hand. A compu
 
 $K$ is a field and $\overline{K}$ is an algebraic closure of $K$, as in A5. $\mathbb{P}^2(K)$ is the projective plane over $K$, and $[x : y : z]$ is a point of it in homogeneous coordinates, as in A1. $O = [0 : 1 : 0]$ is the point at infinity of a curve in Weierstrass form. $E$ is an elliptic curve and $E(K)$ is the group of its points with coordinates in $K$, together with $O$. $P + Q$ is the sum of two points in this group, and $P * Q$ is the third point of the line through $P$ and $Q$. $nP$ is the sum of $n$ copies of $P$.
 
-A Weierstrass equation is $y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$; there is no $a_5$. $\Delta$ is the discriminant of the equation, and $j = c_4^3/\Delta$ is its j-invariant. $E[n]$ is the group of points $P$ with $nP = O$, and $E(\mathbb{Q})_{\mathrm{tors}}$ is the subgroup of points of finite order. $r$ is the rank of $E(\mathbb{Q})$. $h$ is the height of a point, and $\hat h$ is the canonical height.
+A Weierstrass equation is $y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$; there is no $a_5$. $b_2, b_4, b_6, b_8, c_4, c_6$ are the quantities that Chapter 2 builds from the $a_i$. $\Delta$ is the discriminant of the equation, and $j = c_4^3/\Delta$ is its j-invariant. For $y^2 = f(x)$, $\Delta = 16\,\Delta(f)$, where $\Delta(f)$ is the discriminant of A5. $\psi_n$ and $\varphi_n$ are the division polynomials of Chapter 3. $E[n]$ is the group of points $P$ with $nP = O$, and $E(\mathbb{Q})_{\mathrm{tors}}$ is the subgroup of points of finite order. $r$ is the rank of $E(\mathbb{Q})$. $H$ is the height of a rational number or a point and $h = \log H$, and $\hat h$ is the canonical height.
 
-Over a finite field, $a_p = p + 1 - \#E(\mathbb{F}_p)$ is the trace of Frobenius, and $\varphi$ is the Frobenius endomorphism $(x, y) \mapsto (x^p, y^p)$. Elsewhere $\varphi$ is any isogeny, $\deg \varphi$ is its degree and $\hat\varphi$ is its dual. $\operatorname{End}(E)$ is the ring of endomorphisms of $E$. $e_n$ is the Weil pairing on $E[n]$, and $T_\ell(E)$ is the Tate module at a prime $\ell$. $N$ is the conductor of a curve over $\mathbb{Q}$, and $L(E, s)$ is its L-function. The Cyrillic letter Ш names the Tate-Shafarevich group.
+Over a finite field, $a_p = p + 1 - \#E(\mathbb{F}_p)$ is the trace of Frobenius, and $\varphi$ is the Frobenius endomorphism $(x, y) \mapsto (x^p, y^p)$. Elsewhere $\varphi$ is any isogeny, $\deg \varphi$ is its degree and $\hat\varphi$ is its dual. $\operatorname{End}(E)$ is the ring of endomorphisms of $E$. $e_n$ is the Weil pairing on $E[n]$, and $T_\ell(E)$ is the Tate module at a prime $\ell$. $h(D)$ is the class number of a discriminant $D$. $N$ is the conductor of a curve over $\mathbb{Q}$, and $L(E, s)$ is its L-function. The Cyrillic letter Ш names the Tate-Shafarevich group.
 
-In this book $h$ is a height and $\varphi$ is a map of curves, not Euler's function. A reference such as "T1, Section 9.3" points to a section of T1.
+In this book $h$ is a height, not the step of a numerical method, and $h(D)$ in Chapter 10 is the class number of a discriminant $D$. $\varphi$ is a map of curves, not Euler's function, and $N$ is a conductor, not a null space or a norm. A reference such as "T1, Section 9.3" points to a section of T1.
 
 ## The five parts
 
-Part I, Chapters 1 and 2, gives the curves and their group. It has the projective plane, lines meeting cubics, and singular and nonsingular cubics. Then come the chord-and-tangent rule, the proof that it gives a group, and Weierstrass equations. Part II, Chapters 3 to 5, is about rational points: the points of finite order and the Nagell-Lutz theorem, heights and Mordell's theorem, and ranks by 2-descent. Part III, Chapters 6 and 7, counts points over finite fields, proves Hasse's bound, and uses the groups for cryptography and for factoring. Part IV, Chapters 8 to 10, goes over to $\mathbb{C}$: the curve as a complex torus, isogenies and endomorphisms, and a first look at complex multiplication. Part V, Chapters 11 and 12, treats two famous problems. They are the congruent numbers with Tunnell's theorem, and the conjecture of Birch and Swinnerton-Dyer with modularity and Fermat's last theorem.
+Part I, Chapters 1 and 2, gives the curves and their group. It has the projective plane, lines meeting cubics, and singular and nonsingular cubics. Then come the chord-and-tangent rule, the proof that it gives a group, and Weierstrass equations. Part II, Chapters 3 to 5, is about rational points: the points of finite order and the Nagell-Lutz theorem, heights and Mordell's theorem, and ranks by 2-descent. Part III, Chapters 6 and 7, counts points over finite fields, gives Hasse's bound, whose proof Section 9.4 completes, and uses the groups for cryptography and for factoring. Part IV, Chapters 8 to 10, goes over to $\mathbb{C}$: the curve as a complex torus, isogenies and endomorphisms, and a first look at complex multiplication. Part V, Chapters 11 and 12, treats two famous problems. They are the congruent numbers with Tunnell's theorem, and the conjecture of Birch and Swinnerton-Dyer with modularity and Fermat's last theorem.
 
 ## Reading paths
 
 You can read the book in order. The paths below are shorter, and each one leads to a group of later books.
 
 - The core, for every reader: Chapters 1 to 4.
-- The path to rational points: the core, then Chapters 5, 6, 11 and 12. Section 12.3 also uses the real period of a curve from Section 8.4.
-- The path to cryptography and computation (C9): Chapters 1, 2, 3, 6, 7 and 9. Chapter 9 uses Chapter 4 for one example only.
+- The path to rational points: the core, then Chapters 5, 6, 8, 11 and 12.
+- The path to cryptography and computation (C9): Chapters 1 to 4 and 6 to 9.
 - The path to complex multiplication and modular forms (T12 and T16): the core, then Chapters 5, 6, 8, 9, 10 and 12.
-- A course of one semester: Chapters 1 to 7, with Chapter 11 as a project.
+- A course of one semester: Chapters 1 to 7, with Chapter 11 as a project. Section 9.4 completes the proof of Hasse's bound.

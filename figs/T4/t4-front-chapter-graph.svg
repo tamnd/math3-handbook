@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="150.28pt" viewBox="0 0 377.57 150.28">
 <!-- figure t4-front-chapter-graph from figs/T4/t4-front-chapter-graph.py, function chapter_graph; fig:t4-chapter-graph -->
-<metadata id="m3-figure">{"name": "t4-front-chapter-graph", "source": "figs/T4/t4-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:t4-chapter-graph"], "sha256": "0e9ebccd14528d856fd632c8fdae8a745469c75b8e80d60dbb5760f3f4c27ed1", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part III on the right, with an arrow from Part II to Part III. In the top row, Part IV is on the left and Part V on the right. Arrows go up from Part III to Part V, and diagonally from Part III to Part IV."}</metadata>
+<metadata id="m3-figure">{"name": "t4-front-chapter-graph", "source": "figs/T4/t4-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:t4-chapter-graph"], "sha256": "5083d65431eb2f7bfbbc33d93e7e9ef151b1a7ce6c57e04171049a7b545e98b6", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part III on the right, with an arrow from Part II to Part III. In the top row, Part IV is on the left and Part V on the right. An arrow goes diagonally up from Part III to Part IV, and an arrow goes right from Part IV to Part V, so the arrows form the chain from Part II through Part V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,8 +181,8 @@
 </g>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 179.52 -101.26 L 199.42 -101.26 " transform="matrix(0.995, 0, 0, -0.995, -1.321, 2.277)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.995, 0, 0, -0.995, 195.496, 103.049)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 331.74 -70.9 L 331.74 -54.68 " transform="matrix(0.995, 0, 0, -0.995, -1.321, 2.277)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, -0.995, -0.995, 0, 328.84, 58.349)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 179.52 -39.46 L 199.42 -39.46 " transform="matrix(0.995, 0, 0, -0.995, -1.321, 2.277)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.995, 0, 0, -0.995, 195.496, 41.548)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 236.33 -70.9 L 147.89 -52.56 " transform="matrix(0.995, 0, 0, -0.995, -1.321, 2.277)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(-0.974, -0.202, -0.202, 0.974, 147.477, 54.919)"/>
 <g fill="#84962c">

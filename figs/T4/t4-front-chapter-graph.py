@@ -17,8 +17,8 @@ PARTS = {
 }
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
 # The chapters that each chapter uses, from the section plans of docs/plan/41_t4.md, Section 3.
-USES = {2: [1], 3: [1, 2], 4: [2, 3], 5: [3, 4], 6: [2, 3], 7: [2, 6], 8: [2, 3], 9: [3, 6], 10: [8, 9],
-        11: [2, 5, 6], 12: [4, 5, 6]}
+USES = {2: [1], 3: [1, 2], 4: [2, 3], 5: [3, 4], 6: [2, 3], 7: [2, 6], 8: [2, 3], 9: [3, 4, 6, 8],
+        10: [8, 9], 11: [2, 5, 6], 12: [4, 5, 6, 8]}
 ALL = sorted({(PART_OF[u], PART_OF[c]) for c, us in USES.items() for u in us if PART_OF[u] != PART_OF[c]})
 assert {b for a, b in ALL if a == "I"} == {"II", "III", "IV", "V"}   # every part uses Part I
 UPPER = [(a, b) for a, b in ALL if a != "I"]
@@ -49,13 +49,13 @@ def closure(chapters):
 
 # Draw an arrow only when no path through the other arrows gives it.
 ARROWS = [e for e in UPPER if not reaches([f for f in UPPER if f != e], *e)]
-assert sorted(ARROWS) == sorted([("II", "III"), ("III", "IV"), ("III", "V")])
+assert sorted(ARROWS) == sorted([("II", "III"), ("III", "IV"), ("IV", "V")])
 assert all(reaches(ARROWS, a, b) for a, b in UPPER)   # every use is shown by a path of arrows
 ORDER = ["I", "II", "III", "IV", "V"]
 assert all(ORDER.index(a) < ORDER.index(b) for a, b in ALL)   # no cycle: every arrow goes forward
 # The reading paths of the front matter contain every chapter that they use.
-PATHS = {"core": {1, 2, 3, 4}, "rational points": {1, 2, 3, 4, 5, 6, 11, 12},
-         "cryptography": {1, 2, 3, 6, 7, 9}, "complex multiplication": {1, 2, 3, 4, 5, 6, 8, 9, 10, 12},
+PATHS = {"core": {1, 2, 3, 4}, "rational points": {1, 2, 3, 4, 5, 6, 8, 11, 12},
+         "cryptography": {1, 2, 3, 4, 6, 7, 8, 9}, "complex multiplication": {1, 2, 3, 4, 5, 6, 8, 9, 10, 12},
          "one semester": {1, 2, 3, 4, 5, 6, 7, 11}}
 assert all(closure(p) == p for p in PATHS.values())
 
@@ -75,7 +75,8 @@ assert BOX["II"][3] < BOX["IV"][1] and BOX["III"][3] < BOX["V"][1]   # the rows 
 ALT = ("Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a "
        "wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part III on "
        "the right, with an arrow from Part II to Part III. In the top row, Part IV is on the left and Part V on the "
-       "right. Arrows go up from Part III to Part V, and diagonally from Part III to Part IV.")
+       "right. An arrow goes diagonally up from Part III to Part IV, and an arrow goes right from Part IV to Part V, "
+       "so the arrows form the chain from Part II through Part V.")
 
 
 @figure("t4-front-chapter-graph", size=(FULL, 3.0), alt=ALT)
@@ -96,8 +97,8 @@ def chapter_graph(c):
     # Part II to Part III, across the middle row, at the height of the shorter box
     y = Y["III"] + 0.5
     c.arrow((BOX["II"][2] + gap, y), (BOX["III"][0] - gap, y), width=0.6)
-    # Part III to Part V, straight up
-    xv = BOX["III"][0] + 5.9
-    c.arrow((xv, BOX["III"][3] + gap), (xv, BOX["V"][1] - gap), width=0.6)
+    # Part IV to Part V, across the top row
+    y = Y["V"] + 0.5
+    c.arrow((BOX["IV"][2] + gap, y), (BOX["V"][0] - gap, y), width=0.6)
     # Part III to Part IV, up and to the left
     c.arrow((BOX["III"][0] + 1.5, BOX["III"][3] + gap), (BOX["IV"][2] - 1.5, BOX["IV"][1] - gap), width=0.6)
