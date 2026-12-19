@@ -24,8 +24,8 @@ assert all(COUNT[i] <= COUNT[i + 1] for i in range(47)) and int((GAP >= 1e-8).su
 TOP = sorted((TH[(NEAR == 47) & (GAP < 1e-8)] - 100) / 1e-13)
 assert len(TOP) == 7 and max(abs(t) for t in TOP) < 3
 
-ALT = ("Two panels. (a) Bars over the index i from 1 to 48 giving the number of eigenvalues of J_120 next to "
-       "each eigenvalue of A: 1 for the first 24, then 2, 3, 4, 5 and 6, and 7 for the last two. (b) Seven short "
+ALT = ("Two panels. (a) Bars over the index i from 1 to 48 give the number of eigenvalues of J_120 next to "
+       "each eigenvalue of A. The count is 1 for the first 24, then 2, 3, 4, 5 and 6, and 7 for the last two. (b) Seven short "
        "stems on a line marked in units of 10^{-13} about the eigenvalue 100, all between -1 and 3.")
 
 

@@ -66,8 +66,9 @@ def cg(mv, b, k, xs=None, full=False):
 
 
 def lanczos_from_cg(alpha, rr):
-    """The Lanczos matrix J_k from the CG coefficients: delta_j = 1/alpha_j + beta_{j-1}/alpha_{j-1} on the diagonal
-    and eta_j = sqrt(beta_j)/alpha_j beside it, with beta_j = ||r_{j+1}||^2/||r_j||^2."""
+    """The Lanczos matrix J_k from the CG coefficients, numbered from 0 as in the text: delta_{j+1} =
+    1/alpha_j + beta_{j-1}/alpha_{j-1} on the diagonal and eta_{j+1} = sqrt(beta_j)/alpha_j beside it,
+    with beta_j = ||r_{j+1}||^2/||r_j||^2."""
     k = len(alpha)
     beta = rr[1:k + 1] / rr[:k]
     d = 1 / alpha.copy()

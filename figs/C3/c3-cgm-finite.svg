@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.68pt" viewBox="0 0 299.29 150.68">
-<!-- figure c3-cgm-finite from figs/C3/c3-cgm-finite.py, function finite; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-finite", "source": "figs/C3/c3-cgm-finite.py", "function": "finite", "labels": [], "sha256": "f9b425b94b0bb7e54ea1faef0505762ffc0c4a9ec8e52a59aeddd80245407897", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 110 for a matrix of order 48. With full reorthogonalization the curve falls below 10^{-8} at step 47. In plain floating point the curve follows it at first, then lags behind with flat stretches, and reaches 10^{-8} only at step 90."}</metadata>
+<!-- figure c3-cgm-finite from figs/C3/c3-cgm-finite.py, function finite; fig:cgm-finite -->
+<metadata id="m3-figure">{"name": "c3-cgm-finite", "source": "figs/C3/c3-cgm-finite.py", "function": "finite", "labels": ["fig:cgm-finite"], "sha256": "e0eb6cd50e1a05609c92edc88b1a61292e3628917b89242840b3e2062635a7af", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 110 for a matrix of order 48. With full reorthogonalization the curve falls below 10^{-8} at step 47. In plain floating point the curve follows it at first, then lags behind with flat stretches, and reaches 10^{-8} only at step 90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

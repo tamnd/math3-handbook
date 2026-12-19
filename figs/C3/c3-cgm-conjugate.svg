@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.76pt" height="169.27pt" viewBox="0 0 273.76 169.27">
-<!-- figure c3-cgm-conjugate from figs/C3/c3-cgm-conjugate.py, function conjugate; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-conjugate", "source": "figs/C3/c3-cgm-conjugate.py", "function": "conjugate", "labels": [], "sha256": "724654af01a93d8b2171630d6705ce146abcaba90bc9cd08b1ce402538ed36e6", "alt": "Nested ellipses, the level curves of a quadratic, tilted by 30 degrees and about three times as long as they are wide, with the minimizer at the centre. From a start at the lower left, a grey zigzag path of steepest descent bounces across the valley toward the centre. The path of CG, in colour, takes two straight steps and ends at the centre."}</metadata>
+<!-- figure c3-cgm-conjugate from figs/C3/c3-cgm-conjugate.py, function conjugate; fig:cgm-conjugate -->
+<metadata id="m3-figure">{"name": "c3-cgm-conjugate", "source": "figs/C3/c3-cgm-conjugate.py", "function": "conjugate", "labels": ["fig:cgm-conjugate"], "sha256": "724654af01a93d8b2171630d6705ce146abcaba90bc9cd08b1ce402538ed36e6", "alt": "Nested ellipses, the level curves of a quadratic, tilted by 30 degrees and about three times as long as they are wide, with the minimizer at the centre. From a start at the lower left, a grey zigzag path of steepest descent bounces across the valley toward the centre. The path of CG, in colour, takes two straight steps and ends at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

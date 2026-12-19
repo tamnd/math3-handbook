@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
 <!-- figure c3-cgm-estimate from figs/C3/c3-cgm-estimate.py, function estimate; fig:cgm-estimate -->
-<metadata id="m3-figure">{"name": "c3-cgm-estimate", "source": "figs/C3/c3-cgm-estimate.py", "function": "estimate", "labels": ["fig:cgm-estimate"], "sha256": "e01bae5e8cc50c291da0003b64b492c55e3434457afb3eecdd1671396052cb7f", "alt": "A plot on a log scale of the energy norm of the error of CG and of its estimate with delay 4 against the step k from 0 to 110. The dashed estimate lies under the error curve, a little below it up to step 40 and almost on it after that, down to 10^{-10}."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-estimate", "source": "figs/C3/c3-cgm-estimate.py", "function": "estimate", "labels": ["fig:cgm-estimate"], "sha256": "f0df9118471e0e755799140fa0ba334b86c5fdc240d029d4324e42e736906d76", "alt": "A plot on a log scale of the energy norm of the error of CG and of its estimate with delay 4 against the step k from 0 to 110. The dashed estimate lies under the error curve, a little below it up to step 40 and almost on it after that, down to 10^{-10}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

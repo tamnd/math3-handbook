@@ -26,7 +26,7 @@ assert round(M[3], 4) == 0.2750 and round(M[6], 4) == 0.0393
 
 ALT = ("Two polynomial curves on x from 0 to 10, both starting at the value 1 at x = 0 and falling steeply to "
        "x = 1. On the interval from 1 to 10 the degree 3 curve swings between about 0.27 and -0.27, touching each "
-       "level twice, and the degree 6 curve swings between about 0.04 and -0.04 seven times.")
+       "level twice. The degree 6 curve swings between about 0.04 and -0.04 seven times.")
 
 
 @figure("c3-cgm-chebyshev-scaled", size=(WIDE, 2.2), aspect="auto", alt=ALT)

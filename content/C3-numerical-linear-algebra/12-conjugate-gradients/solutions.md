@@ -49,7 +49,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:cgm-hand
-1. $r_0 = p_0 = (1, 2)$, $A p_0 = (6, 7)$, $\alpha_0 = 5/20 = 1/4$, $x_1 = (1/4, 1/2)$, $r_1 = (-1/2, 1/4)$. Then $\beta_0 = 1/16$, $p_1 = (-7/16, 3/8)$, $A p_1 = (-11/8, 11/16)$, $\alpha_1 = 4/11$, and $x_2 = (1/11, 7/11)$. The Go test `TestTwoByTwo` checks it.
+1. $r_0 = p_0 = (1, 2)$, $A p_0 = (6, 7)$, $\alpha_0 = 5/20 = 1/4$, $x_1 = (1/4, 1/2)$, $r_1 = (-1/2, 1/4)$. Then $\beta_0 = 1/16$, $p_1 = (-7/16, 3/8)$, $A p_1 = (-11/8, 11/16)$, $\alpha_1 = 4/11$, and $x_2 = (1/11, 7/11)$.
 2. $(1, 2) \cdot (-11/8, 11/16) = 0$.
 3. $\delta_1 = 4$, $\eta_1 = \sqrt{\beta_0}/\alpha_0 = 1$, $\delta_2 = 11/4 + 1/4 = 3$. So $J_2 = A$, with the eigenvalues $(7 \pm \sqrt{5})/2$, as termination requires.
 :::
@@ -67,7 +67,7 @@ Let $\gamma = \cosh t$. Step 4 of the proof gives $e^{t} = \gamma + \sqrt{\gamma
 :::
 
 ::: solution exr:cgm-steps-100
-$\tfrac12 \cdot 11 \cdot \ln(2 \cdot 10^{6}) = 79.8$. With $\ln(11/9) = 0.20067$, $2\sigma^{73} = 8.7 \cdot 10^{-7}$ and $2\sigma^{72} = 1.06 \cdot 10^{-6}$. The test `TestSteps` checks 80, 73 and 72.
+$\tfrac12 \cdot 11 \cdot \ln(2 \cdot 10^{6}) = 79.8$. With $\ln(11/9) = 0.20067$, $2\sigma^{73} = 8.7 \cdot 10^{-7}$ and $2\sigma^{72} = 1.06 \cdot 10^{-6}$.
 :::
 
 ::: solution exr:cgm-outliers-m

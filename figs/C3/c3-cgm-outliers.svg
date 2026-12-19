@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.75pt" viewBox="0 0 299.29 150.75">
-<!-- figure c3-cgm-outliers from figs/C3/c3-cgm-outliers.py, function outliers; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-outliers", "source": "figs/C3/c3-cgm-outliers.py", "function": "outliers", "labels": [], "sha256": "5e748afda0e14652ececa75fa2ea9f1c2ac0f1f79e4665a5c7ba9a2bbfdedf94", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 40 for four spectra, with a dashed bound line. The curves for the interval from 1 to 10 and for the same interval with a large outlier fall close together along the bound and reach 10^{-8} at step 29. The curve with a small outlier starts slowly and reaches it at step 35. The curve for four tight clusters drops fastest, by step 16."}</metadata>
+<!-- figure c3-cgm-outliers from figs/C3/c3-cgm-outliers.py, function outliers; fig:cgm-outliers -->
+<metadata id="m3-figure">{"name": "c3-cgm-outliers", "source": "figs/C3/c3-cgm-outliers.py", "function": "outliers", "labels": ["fig:cgm-outliers"], "sha256": "7e50fe038d7d30f7b5fcdb60c873ad0a07236dca7571724e76ee22a7d2a62cf0", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 40 for four spectra, with a dashed bound line. The curves for the interval from 1 to 10 and for the same interval with a large outlier fall close together along the bound and reach 10^{-8} at step 29. The curve with a small outlier starts slowly and reaches it at step 35. The curve for four tight clusters drops fastest, by step 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,7 @@ Let $A$ be a real $m \times n$ matrix of full column rank, and $x_{\mathrm{LS}}$
 
 By @eq:cgm-pythagoras, $x_k$ minimizes $\lVert x - x_{\mathrm{LS}} \rVert_{A^{\mathsf T} A} = \lVert A (x - x_{\mathrm{LS}}) \rVert$ over $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$. Since $b - A x_{\mathrm{LS}}$ is orthogonal to the range of $A$,
 $$ \lVert b - A x \rVert^{2} = \lVert b - A x_{\mathrm{LS}} \rVert^{2} + \lVert A (x - x_{\mathrm{LS}}) \rVert^{2} , $$ {#eq:cgm-ls-pythagoras}
-so CGNR minimizes the residual norm over that space. This explains the name, CG on the normal equations with the residual minimized. CGNE applies CG to $A A^{\mathsf T} y = b$ with $x = A^{\mathsf T} y$, for a consistent system; it minimizes the error $\lVert x - x^{*} \rVert$ instead.
+so CGNR minimizes the residual norm over that space. CGNE applies CG to $A A^{\mathsf T} y = b$ with $x = A^{\mathsf T} y$, for a consistent system with $A$ of full row rank; it minimizes the error $\lVert x - x^{*} \rVert$ instead.
 
 ::: algorithm alg:cgm-cgls (CGLS)
 1. $x_0 \leftarrow 0$, $r_0 \leftarrow b$, $s_0 \leftarrow A^{\mathsf T} b$, $p_0 \leftarrow s_0$
@@ -56,7 +56,7 @@ Let $A$ have full column rank, and let neither process stop before step $k$. In 
 :::
 
 ::: proof
-For CGLS this is @eq:cgm-ls-pythagoras. For LSQR, $v_1$ is a multiple of $A^{\mathsf T} b$, and @eq:cgm-gkl gives $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$, a three-term recurrence. So the $v_j$ are the Lanczos vectors of $A^{\mathsf T} A$ from $A^{\mathsf T} b$, and $V_k$ spans $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$. LSQR minimizes $\lVert b - A x \rVert$ over the same space. The minimizer is unique, because $x \mapsto A x$ is one-to-one and the residual norm is a strictly convex function of $A x$.
+For CGLS this is @eq:cgm-ls-pythagoras. For LSQR, $v_1$ is a multiple of $A^{\mathsf T} b$, and @eq:cgm-gkl gives $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$, a three-term recurrence. So the $v_j$ are the Lanczos vectors of $A^{\mathsf T} A$ from $A^{\mathsf T} b$, and $V_k$ spans $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$. LSQR minimizes $\lVert b - A x \rVert$ over the same space. The minimizer is unique, because $x \mapsto A x$ is one-to-one and the squared residual norm is a strictly convex function of $A x$.
 :::
 
 The rotations need only a few numbers per step.

@@ -28,10 +28,10 @@ assert all(abs(p(x) - (-1) ** j * M) < 1e-14 for j, x in enumerate(XJ))
 assert all(abs(q(x)) < M for x in XJ[:3]) and abs(q(XJ[3])) > M and abs(q(0) - 1) < 1e-15
 assert [p(x) - q(x) > 0 for x in XJ[:3]] == [True, False, True]
 
-ALT = ("The degree 3 polynomial p on x from 0 to 10, starting at 1 and swinging between two dashed levels plus "
-       "and minus M, touching them at four marked points 1, 3.25, 7.75 and 10 with alternating signs. A grey "
-       "competitor q starts at the same value 1, stays inside the levels at the first three points, crosses p at "
-       "x = 2 and x = 7, and ends well below the lower level at x = 10.")
+ALT = ("The degree 3 polynomial p on x from 0 to 10 starts at 1 and swings between two dashed levels plus and "
+       "minus M. It touches them at four marked points 1, 3.25, 7.75 and 10 with alternating signs. A grey "
+       "competitor q starts at the same value 1 and stays inside the levels at the first three points. It crosses "
+       "p at x = 2 and x = 7 and ends well below the lower level at x = 10.")
 
 
 @figure("c3-cgm-equioscillation", size=(WIDE, 2.2), aspect="auto", alt=ALT)

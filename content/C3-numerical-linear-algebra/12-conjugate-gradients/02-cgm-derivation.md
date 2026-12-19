@@ -38,7 +38,7 @@ $J_k = V_k^{\mathsf T} A V_k$ is positive definite, because $y^{\mathsf T} J_k y
 
 The Galerkin condition asks for $x_k \in \mathcal{K}_k(A, b)$ with $r_k = b - A x_k$ orthogonal to $\mathcal{K}_k(A, b)$. With $x_k = V_k y_k$ this is $V_k^{\mathsf T} (b - A V_k y_k) = 0$, that is,
 $$ J_k y_k = \lVert b \rVert e_1 , \qquad r_k = - \eta_k (e_k^{\mathsf T} y_k) \, v_{k + 1} . $$ {#eq:cgm-galerkin}
-The second formula follows from @eq:cgm-lanczos and $b = \lVert b \rVert V_k e_1$. So each residual is a multiple of a Lanczos vector, and the residuals are orthogonal.
+Here $e_1$ and $e_k$ are unit vectors, not errors. The second formula follows from @eq:cgm-lanczos and $b = \lVert b \rVert V_k e_1$. So each residual is a multiple of a Lanczos vector, and the residuals are orthogonal.
 
 The Galerkin vector is optimal. Let $d \in \mathcal{K}_k$. Then $x^{*} - (x_k + d) = e_k - d$, and $d^{\mathsf T} A e_k = d^{\mathsf T} r_k = 0$, so
 $$ \lVert e_k - d \rVert_A^{2} = \lVert e_k \rVert_A^{2} + \lVert d \rVert_A^{2} . $$ {#eq:cgm-pythagoras}
@@ -95,10 +95,10 @@ for k := 0; k < maxIter && rr[k] > stop; k++ {
 }
 ```
 
-Hestenes and Stiefel found the method in 1952 as a method of conjugate directions in which each direction is built from the new residual [@hestenes1952]. @fig:cgm-conjugate shows the difference that conjugacy makes in the plane.
+Hestenes and Stiefel built each conjugate direction from the new residual [@hestenes1952]. @fig:cgm-conjugate shows the difference that conjugacy makes in the plane.
 
 ::: figure fig:cgm-conjugate {fig=c3-cgm-conjugate width=0.85}
-The level curves of $f(x) = \tfrac12 x^{\mathsf T} A x$ with $A = R \operatorname{diag}(1, 8) R^{\mathsf T}$, $R$ the rotation by $30$ degrees, so $\kappa = 8$. From the worst start, steepest descent zigzags and shrinks the energy norm by the factor $7/9$ per step, so it needs 28 steps for $10^{-3}$. CG reaches the minimum in two steps along two conjugate directions.
+The level curves of $f(x) = \tfrac12 x^{\mathsf T} A x$ with $A = R \operatorname{diag}(1, 8) R^{\mathsf T}$, $R$ the rotation by $30$ degrees, so $\kappa = 8$. From the worst start, steepest descent zigzags and shrinks the energy norm by the factor $7/9$ per step, so it needs 28 steps for $10^{-3}$, the zigzag of @fig:itm-zigzag. CG reaches the minimum in two steps along two conjugate directions.
 :::
 
 ::: check chk:cgm-derivation

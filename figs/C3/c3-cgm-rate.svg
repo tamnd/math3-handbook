@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="155.16pt" viewBox="0 0 298.55 155.16">
-<!-- figure c3-cgm-rate from figs/C3/c3-cgm-rate.py, function rate; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-rate", "source": "figs/C3/c3-cgm-rate.py", "function": "rate", "labels": [], "sha256": "076279407bfcef1b8f823c5664d502b6a3244997ff0a20662a3ef20860e6b6c5", "alt": "Two panels. (a) Two rising curves against kappa on a log scale from 1 to 10^4: the rate of steepest descent climbs close to 1 by kappa = 100, while the rate sigma of CG climbs more slowly and is 9/11 at kappa = 100. (b) The steps for 10^{-6} on a log scale: the steps of steepest descent grow like kappa and pass 6 times 10^4 at kappa = 10^4, while those of CG grow like the square root of kappa and reach 733."}</metadata>
+<!-- figure c3-cgm-rate from figs/C3/c3-cgm-rate.py, function rate; fig:cgm-rate -->
+<metadata id="m3-figure">{"name": "c3-cgm-rate", "source": "figs/C3/c3-cgm-rate.py", "function": "rate", "labels": ["fig:cgm-rate"], "sha256": "abe7d866575338a8c4750e4f8a16d1b71b290bde0a5e29f82db8cfe525613aa0", "alt": "Two panels. (a) Two rising curves against kappa on a log scale from 1 to 10^4. The rate of steepest descent climbs close to 1 by kappa = 100, while the rate sigma of CG climbs more slowly and is 9/11 at kappa = 100. (b) The steps for 10^{-6} on a log scale. The steps of steepest descent grow like kappa and pass 6 times 10^4 at kappa = 10^4. Those of CG grow like the square root of kappa and reach 733."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

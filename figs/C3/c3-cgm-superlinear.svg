@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
 <!-- figure c3-cgm-superlinear from figs/C3/c3-cgm-superlinear.py, function superlinear; fig:cgm-superlinear -->
-<metadata id="m3-figure">{"name": "c3-cgm-superlinear", "source": "figs/C3/c3-cgm-superlinear.py", "function": "superlinear", "labels": ["fig:cgm-superlinear"], "sha256": "42d1a59b9938a1187ffc4c636e80c915286e221c59906403c9b2a8aa7b7dfc14", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 140. Up to step 60 the curve follows a dashed line of the rate for kappa = 1000. A mark at step 68 shows where the three smallest Ritz values are within 1 percent of the eigenvalues 1, 2 and 4. After it the curve bends down and falls at least as fast as a second dashed line of the rate for kappa = 100, reaching 10^{-10} at step 133."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-superlinear", "source": "figs/C3/c3-cgm-superlinear.py", "function": "superlinear", "labels": ["fig:cgm-superlinear"], "sha256": "beed07a863e10a1e13a3cd1effe600a88af099020dbc5066b2be3a1497fefe26", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 140. Up to step 60 the curve follows a dashed line of the rate for kappa = 1000. A mark at step 68 shows where the three smallest Ritz values are within 1 percent of the eigenvalues 1, 2 and 4. After it the curve bends down and falls at least as fast as a second dashed line of the rate for kappa = 100, reaching 10^{-10} at step 133."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

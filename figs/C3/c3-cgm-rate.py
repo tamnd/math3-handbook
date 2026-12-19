@@ -30,10 +30,10 @@ assert (cg_steps(100), sd_steps(100), cg_steps(1e4), sd_steps(1e4)) == (80, 691,
 
 LK = [i / 100 for i in range(1, 401)]
 
-ALT = ("Two panels. (a) Two rising curves against kappa on a log scale from 1 to 10^4: the rate of steepest "
+ALT = ("Two panels. (a) Two rising curves against kappa on a log scale from 1 to 10^4. The rate of steepest "
        "descent climbs close to 1 by kappa = 100, while the rate sigma of CG climbs more slowly and is 9/11 at "
-       "kappa = 100. (b) The steps for 10^{-6} on a log scale: the steps of steepest descent grow like kappa and "
-       "pass 6 times 10^4 at kappa = 10^4, while those of CG grow like the square root of kappa and reach 733.")
+       "kappa = 100. (b) The steps for 10^{-6} on a log scale. The steps of steepest descent grow like kappa and "
+       "pass 6 times 10^4 at kappa = 10^4. Those of CG grow like the square root of kappa and reach 733.")
 
 
 @figure("c3-cgm-rate", size=(WIDE, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

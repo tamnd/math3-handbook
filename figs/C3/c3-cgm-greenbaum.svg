@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="140.7pt" viewBox="0 0 301.37 140.7">
-<!-- figure c3-cgm-greenbaum from figs/C3/c3-cgm-greenbaum.py, function greenbaum; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-greenbaum", "source": "figs/C3/c3-cgm-greenbaum.py", "function": "greenbaum", "labels": [], "sha256": "c5a775b11d521ca203679ed8f96a6104bf0c5a5c180f2392a3e34c7564292f2c", "alt": "Two panels. (a) Bars over the index i from 1 to 48 giving the number of eigenvalues of J_120 next to each eigenvalue of A: 1 for the first 24, then 2, 3, 4, 5 and 6, and 7 for the last two. (b) Seven short stems on a line marked in units of 10^{-13} about the eigenvalue 100, all between -1 and 3."}</metadata>
+<!-- figure c3-cgm-greenbaum from figs/C3/c3-cgm-greenbaum.py, function greenbaum; fig:cgm-greenbaum -->
+<metadata id="m3-figure">{"name": "c3-cgm-greenbaum", "source": "figs/C3/c3-cgm-greenbaum.py", "function": "greenbaum", "labels": ["fig:cgm-greenbaum"], "sha256": "09edc29b564036e3ec942a69c63e3ae2f158c62efa868beadf915dbd444d912f", "alt": "Two panels. (a) Bars over the index i from 1 to 48 give the number of eigenvalues of J_120 next to each eigenvalue of A. The count is 1 for the first 24, then 2, 3, 4, 5 and 6, and 7 for the last two. (b) Seven short stems on a line marked in units of 10^{-13} about the eigenvalue 100, all between -1 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

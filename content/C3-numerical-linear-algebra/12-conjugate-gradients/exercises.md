@@ -27,7 +27,7 @@ For $\kappa = 100$ and $\varepsilon = 10^{-6}$, show that @prop:cgm-steps asks f
 :::
 
 ::: exercise exr:cgm-outliers-m {level=2}
-Extend @thm:cgm-outlier to $m$ eigenvalues above $b$: show that they cost at most $m$ steps.
+Extend @thm:cgm-outlier to $m$ eigenvalues above $b$: show that they cost at most $m$ steps. C1 (@exr:itm-cg-cluster) met this count; here we prove it.
 :::
 
 ::: exercise exr:cgm-small-outlier {level=2}
@@ -39,7 +39,7 @@ Show that $\kappa(A^{\mathsf T} A) = \kappa(A)^{2}$ from the SVD, and that the r
 :::
 
 ::: exercise exr:cgm-conjugate {level=2}
-Show that the directions $p_0, \dots, p_k$ of @alg:cgm-cg are conjugate directions, using $P_k^{\mathsf T} A P_k = D_k$ from the proof of @thm:cgm-lanczos-cg. Show that conjugate directions are linearly independent.
+Show that the directions $p_0, \dots, p_{k - 1}$ of @alg:cgm-cg are conjugate directions, using $P_k^{\mathsf T} A P_k = D_k$ from the proof of @thm:cgm-lanczos-cg. Show that conjugate directions are linearly independent.
 :::
 
 ::: exercise exr:cgm-stop {level=2}

@@ -6,6 +6,8 @@ The bound @eq:cgm-bound sees only the ends of the spectrum. CG sees all of it, t
 
 ## Outliers
 
+A large outlier costs at most one step. C1 (@exr:itm-cg-cluster) met this count; here we prove it.
+
 ::: theorem thm:cgm-outlier (One large outlier)
 Let the eigenvalues of $A$ be $\lambda_n$ and others in $[a, b]$, with $0 < a < b < \lambda_n$. Then for $k \ge 1$
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le \frac{1}{T_{k - 1}\bigl( (b + a)/(b - a) \bigr)} \le 2 \sigma_{b/a}^{k - 1} , $$
@@ -34,11 +36,11 @@ Let each eigenvalue of $A$ satisfy $\lvert \lambda - c_i \rvert \le \delta c_i$ 
 Take $q(\lambda) = \prod_{i = 1}^{m} (1 - \lambda / c_i) \in \mathcal{P}_m^0$. At an eigenvalue near $c_i$ the factor $i$ is at most $\delta$ in size, and the others give at most $C$. Apply @eq:cgm-minmax.
 :::
 
-Each tight cluster acts almost like one eigenvalue, so $m$ clusters cost about $m$ steps per reduction by the factor $C\delta$. In @fig:cgm-outliers the four clusters need 16 steps, while a single interval of the same $\kappa$ needs 29.
+Each tight cluster acts almost like one eigenvalue, so $m$ clusters cost about $m$ steps per reduction by the factor $C\delta$. In @fig:cgm-outliers the four clusters need 16 steps, while a single interval of about the same $\kappa$ needs 29.
 
 ## Superlinear convergence
 
-The model problem of @fig:cgm-opening has no outliers, yet CG speeds up. The reason is @eq:cgm-ritz-poly. The extreme Ritz values converge first (@thm:arn-kaniel-paige). Once a Ritz value $\theta$ is close to $\lambda_1$, the factor $1 - \lambda/\theta$ of $p_k$ nearly removes $\lambda_1$ from @eq:cgm-weighted. From then on CG behaves as if the smallest eigenvalue were $\lambda_2$.
+The model problem of @fig:cgm-opening has no outliers, yet CG speeds up. The reason is @eq:cgm-ritz-poly. The extreme Ritz values converge first (@thm:arn-kaniel-paige, applied to $-A$ at the lower end). Once a Ritz value $\theta$ is close to $\lambda_1$, the factor $1 - \lambda/\theta$ of $p_k$ nearly removes $\lambda_1$ from @eq:cgm-weighted. From then on CG behaves as if the smallest eigenvalue were $\lambda_2$.
 
 A. van der Sluis and H. A. van der Vorst made this precise [@vandersluisvandervorst1986]. Their result, stated in words, begins at a step $k$ at which the smallest Ritz value is close to $\lambda_1$. From there the error decreases at least about as fast as the error of CG for a matrix without $\lambda_1$, started from $e_k$. The factor between the two tends to 1 as the Ritz value tends to $\lambda_1$. The same holds for several eigenvalues at either end. So the rate improves as the effective condition number $\lambda_n / \lambda_{j + 1}$ drops, step by step.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
-<!-- figure c3-cgm-opening from figs/C3/c3-cgm-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-cgm-opening", "source": "figs/C3/c3-cgm-opening.py", "function": "opening", "labels": [], "sha256": "9567a336c7d29bd4fa94aa7f4eeb2c65603bdb56282f4b7f0a609b2d4a7c3403", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 200, for grids of 15, 31 and 63 points a side. Each curve lies under a dashed straight bound line of its own. The curves fall below 10^{-6} at steps 42, 83 and 166, and they bend down while the bound lines stay straight."}</metadata>
+<!-- figure c3-cgm-opening from figs/C3/c3-cgm-opening.py, function opening; fig:cgm-opening -->
+<metadata id="m3-figure">{"name": "c3-cgm-opening", "source": "figs/C3/c3-cgm-opening.py", "function": "opening", "labels": ["fig:cgm-opening"], "sha256": "fb4fe822ebf22f31daeeac1bcbad7c9c1d8efdf18591aa1b2965cefe1189196c", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 200, for grids of 15, 31 and 63 points a side. Each curve lies under a dashed straight bound line of its own. The curves fall below 10^{-6} at steps 42, 83 and 166, and they bend down while the bound lines stay straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
