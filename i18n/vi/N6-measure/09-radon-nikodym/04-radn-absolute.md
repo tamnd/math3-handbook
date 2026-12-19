@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một độ đo có mật độ, $\nu = g \cdot \mu$, cho giá trị $0$ với mỗi tập $A$ có $\mu(A) = 0$ (@prop:mct-density-measure). Đây là tính chất mà mục sau biến thành một phép thử cho sự tồn tại của mật độ.
+Một độ đo có mật độ, $\nu = g \cdot \mu$, gán giá trị $0$ cho mỗi tập $A$ có $\mu(A) = 0$ (@prop:mct-density-measure). Đây là tính chất mà mục sau biến thành một phép thử cho sự tồn tại của mật độ.
 
 ::: definition def:radn-absolutely-continuous (Tính liên tục tuyệt đối)
 Cho $\mu$ là một độ đo trên $\mathcal{A}$, và $\nu$ là một độ đo hoặc một độ đo có dấu trên $\mathcal{A}$. Khi đó $\nu$ là **liên tục tuyệt đối** đối với $\mu$ nếu $\nu(A) = 0$ với mọi $A \in \mathcal{A}$ có $\mu(A) = 0$. Ta viết $\nu \ll \mu$.

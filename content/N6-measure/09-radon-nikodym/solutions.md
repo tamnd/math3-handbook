@@ -129,7 +129,7 @@ On $C_0$ the restrictions of $\mu$ and $\nu$ are σ-finite, so @thm:radn-radon-n
 ::: solution exr:radn-compute
 For $F(x) = x^2$ the ratio on $(s, s + w]$ is $\frac{(s + w)^2 - s^2}{w} = 2s + w$. At $0.3$ the ratios were $0.5625$, $0.5977$, $0.599991$ and $0.59999996$ for $n = 4$, $8$, $16$ and $24$. They tend to $2 \cdot 0.3 = 0.6$. The point $0.5$ is the right end of its interval, so the ratio is $1 - 2^{-n}$: $0.9375$, $0.99609$, $0.999985$ and $0.99999994$. They tend to $1$, the density at $0.5$.
 
-For the Cantor measure at $0.5$, every ratio was $0$: the intervals of level $n \ge 3$ that hold $0.5$ lie in $(\frac13, \frac23)$, where $c$ is flat. At $\frac14$, which lies in $C$, the ratios were $1.333$, $5.333$, $21.33$ and $341.3$. Up to a bounded factor they grow like $2^{n (1 - \log 2 / \log 3)}$, because $c(\frac14) - c(\frac14 - h)$ falls by $4$ when $h$ falls by $9$. So the derivative is $\infty$ there, as $\mu_c \perp m$ suggests.
+For the Cantor measure at $0.5$, every ratio was $0$: the intervals of level $n \ge 3$ that hold $0.5$ lie in $(\frac13, \frac23)$, where $c$ is flat. At $\frac14$, which lies in $C$, the ratios were $1.333$, $5.333$, $21.33$ and $341.3$. Up to a bounded factor they grow like $2^{n (1 - \log 2 / \log 3)}$, because $c(\frac14) - c(\frac14 - h)$ falls by a factor of $4$ when $h$ falls by a factor of $9$. So the derivative is $\infty$ there, as $\mu_c \perp m$ suggests.
 :::
 
 ::: solution exr:radn-lean

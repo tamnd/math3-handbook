@@ -2,7 +2,7 @@
 title: "Link: densities and conditional expectations"
 ---
 
-P1 defined a density by an integral of Riemann, and it proved only the uniqueness of the general conditional expectation. This section shows that both are derivatives of measures, and it proves the existence that P1 left open. Here $X$ is a random variable on a probability space $(\Omega, \mathcal{F}, \mathbb{P})$, not a measure space.
+P1 defined a density by an integral of Riemann, and it proved only the uniqueness of the general conditional expectation. This section shows that both are derivatives of measures, and it proves the existence that P1 left open. Here $X$ is a random variable on a probability space $(\Omega, \mathcal{F}, \mathbb{P})$, not the set of a measure space.
 
 ## Derivatives in probability {#sec:radn-probability link=P1}
 

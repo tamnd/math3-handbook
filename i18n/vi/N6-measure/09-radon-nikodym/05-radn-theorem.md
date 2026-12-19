@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Làm sao tìm một mật độ $g$ của $\nu$ đối với $\mu$, khi nó tồn tại? Trên một khoảng nhỏ $I$ quanh $x$, $\nu(I) = \int_I g \, d\mu \approx g(x) \mu(I)$. Nên các tỉ số $\nu(I) / \mu(I)$ trên các khoảng ngày càng nhỏ phải dần tới $g(x)$. @fig:radn-ratios cho thấy điều này trên các khoảng nhị phân $I = (k 2^{-n}, (k + 1) 2^{-n}]$.
+Làm sao tìm một mật độ $g$ của $\nu$ đối với $\mu$, khi nó tồn tại? Trên một khoảng nhỏ $I$ quanh $x$, $\nu(I) = \int_I g \, d\mu \approx g(x) \mu(I)$. Nên các tỉ số $\nu(I) / \mu(I)$ trên các khoảng ngày càng nhỏ sẽ dần tới $g(x)$. @fig:radn-ratios cho thấy điều này trên các khoảng nhị phân $I = (k 2^{-n}, (k + 1) 2^{-n}]$.
 
 ::: figure fig:radn-ratios {fig=n6-radn-ratios width=0.95}
 Độ đo $\nu = g \cdot m$ trên $[0, 1]$, với $g(x) = 1 + 0.8 \sin 2\pi x$. Các hàm bậc thang là các tỉ số $\nu(I) / m(I)$ trên các khoảng nhị phân có độ dài $2^{-n}$, với $n = 2$, $4$ và $6$. Khi $n$ tăng chúng tiến gần tới $g$, được vẽ bằng một đường cong mảnh.
@@ -26,7 +26,7 @@ s, t := k*w, (k+1)*w
 return (F(t) - F(s)) / (M(t) - M(s))
 ```
 
-Với $\mu = m$ và một mật độ liên tục, các tỉ số dần tới $g(x)$ tại mọi điểm, theo định lý giá trị trung bình cho tích phân. Với $\mu = m$ và một mật độ khả tích, chúng dần tới $g(x)$ tại hầu khắp mọi điểm. Đó là định lý vi phân của Lebesgue, mà Chương 10 chứng minh. Ở đây ta chứng minh rằng mật độ tồn tại, theo một con đường khác.
+Với $\mu = m$ và một mật độ liên tục, các tỉ số dần tới $g(x)$ tại mọi điểm, theo định lý giá trị trung bình cho tích phân. Với $\mu = m$ và một mật độ khả tích, chúng dần tới $g(x)$ tại hầu hết mọi điểm. Đó là định lý vi phân của Lebesgue, mà Chương 10 chứng minh. Ở đây ta chứng minh rằng mật độ tồn tại, theo một con đường khác.
 
 ::: theorem thm:radn-radon-nikodym (Định lý Radon-Nikodym)
 Cho $\mu$ và $\nu$ là các độ đo σ-hữu hạn trên $(X, \mathcal{A})$ với $\nu \ll \mu$. Khi đó có một hàm đo được $g : X \to [0, \infty)$ với
@@ -53,7 +53,7 @@ Chứng minh của von Neumann với $\mu = m$ và $\nu = 2x \, dx$ trên $[0, 1
 :::
 
 ::: definition def:radn-derivative (Đạo hàm Radon-Nikodym)
-Hàm $g$ của @thm:radn-radon-nikodym là **đạo hàm Radon-Nikodym** của $\nu$ đối với $\mu$, ký hiệu $\frac{d\nu}{d\mu}$. Nó được xác định sai khác một đẳng thức $\mu$-hầu khắp nơi.
+Hàm $g$ của @thm:radn-radon-nikodym là **đạo hàm Radon-Nikodym** của $\nu$ đối với $\mu$, ký hiệu $\frac{d\nu}{d\mu}$. Nó được xác định duy nhất sai khác đẳng thức $\mu$-hầu khắp nơi.
 :::
 
 ::: pitfall pit:radn-counting (Độ đo $\mu$ phải σ-hữu hạn)
@@ -75,6 +75,6 @@ Phần 1 là @eq:mct-density với $\nu = \frac{d\nu}{d\mu} \cdot \mu$. Với ph
 
 ::: check chk:radn-theorem
 1. Tìm $\frac{d\nu}{dm}$ với $\nu(A) = \int_A e^{-x} \, dx$ trên $[0, \infty)$, và tìm $\frac{dm}{d\nu}$.
-2. Trong chứng minh của von Neumann, vì sao phiếm hàm $\Lambda$ được định nghĩa tốt trên $L^2(\rho)$, khi các phần tử của nó là các lớp hàm?
+2. Trong chứng minh của von Neumann, vì sao phiếm hàm $\Lambda$ được định nghĩa tốt trên $L^2(\rho)$, mà các phần tử là các lớp hàm?
 3. Cho $\mu$ và $\nu$ hữu hạn với $\nu \le \mu$. Chứng minh rằng $0 \le \frac{d\nu}{d\mu} \le 1$ hầu khắp nơi.
 :::

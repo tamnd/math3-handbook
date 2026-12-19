@@ -9,7 +9,7 @@ reviewed_by: ""
 Với $\nu = f \cdot \mu$, không gian tách thành tập dương $\{f \ge 0\}$ và tập âm $\{f < 0\}$. @fig:radn-hahn vẽ một cách tách như vậy trong mặt phẳng. Định lý Hahn nói rằng mọi độ đo có dấu đều tách được theo cách này, dù không có sẵn mật độ nào.
 
 ::: figure fig:radn-hahn {fig=n6-radn-hahn width=0.95}
-Độ đo có dấu $\nu = f \cdot m_2$ trên $[-1, 1]^2$, với $f = R(\theta) - r$ trong tọa độ cực và $R(\theta) = 0.55 + 0.15 \cos 3\theta$. Trái: tập dương $P = \{r \le R(\theta)\}$, với $\nu(P) \approx 0.194$, và tập âm $N$, với $\nu(N) \approx -1.054$. Phải: một hình tròn $A$ với $\nu(A) \approx -0.020$. Phần của nó trong $P$ có giá trị lớn hơn $\nu(A \cap P) \approx 0.023$.
+Độ đo có dấu $\nu = f \cdot m_2$ trên $[-1, 1]^2$, với $f = R(\theta) - r$ trong tọa độ cực và $R(\theta) = 0.55 + 0.15 \cos 3\theta$. Trái: tập dương $P = \{r \le R(\theta)\}$, với $\nu(P) \approx 0.194$, và tập âm $N$, với $\nu(N) \approx -1.054$. Phải: một hình tròn $A$ với $\nu(A) \approx -0.020$. Phần của nó trong $P$ có giá trị lớn hơn: $\nu(A \cap P) \approx 0.023$.
 :::
 
 ::: theorem thm:radn-hahn (Phân tích Hahn)
