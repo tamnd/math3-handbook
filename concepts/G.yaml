@@ -4374,3 +4374,94 @@
     vi: [các trường Killing]
   home: G4/07-tensors-lie-derivative/07-tlie-killing
   prerequisites: [lie-derivative, riemannian-metric]
+- id: alternating-tensor
+  term:
+    en: alternating tensor
+    vi: tenxơ thay phiên
+  forms:
+    en: [alternating tensors, alternating k-tensor, alternating k-tensors, alternating covariant tensor]
+    vi: [các tenxơ thay phiên, tenxơ thay phiên bậc k]
+  home: G4/08-forms-on-manifolds/01-dfm-alternating
+  prerequisites: [covariant-tensor, alternating-map]
+  mathlib: AlternatingMap
+- id: interior-product
+  term:
+    en: interior product
+    vi: tích trong
+  forms:
+    en: [interior products, contraction with a vector, interior multiplication]
+    vi: [các tích trong, phép co với một vectơ]
+  home: G4/08-forms-on-manifolds/01-dfm-alternating
+  prerequisites: [alternating-tensor]
+- id: differential-form-on-manifold
+  term:
+    en: differential form on a manifold
+    vi: dạng vi phân trên đa tạp
+  forms:
+    en: [differential forms on a manifold, differential forms on manifolds, k-form on a manifold, k-forms on a manifold]
+    vi: [các dạng vi phân trên đa tạp, k-dạng trên đa tạp]
+  home: G4/08-forms-on-manifolds/02-dfm-forms
+  prerequisites: [alternating-tensor, tensor-field, differential-form]
+- id: pullback-of-form-manifold
+  term:
+    en: pullback of a form
+    vi: kéo lùi của dạng bởi ánh xạ trơn
+  forms:
+    en: [pullbacks of forms, pullback of a form by a smooth map, pullback of differential forms]
+    vi: [kéo lùi của dạng vi phân]
+  home: G4/08-forms-on-manifolds/03-dfm-pullback
+  prerequisites: [differential-form-on-manifold, pullback-form]
+- id: exterior-derivative-on-manifold
+  term:
+    en: exterior derivative on a manifold
+    vi: đạo hàm ngoài trên đa tạp
+  forms:
+    en: [exterior derivatives on manifolds, exterior differential on a manifold]
+    vi: [vi phân ngoài trên đa tạp]
+  home: G4/08-forms-on-manifolds/04-dfm-exterior-derivative
+  prerequisites: [differential-form-on-manifold, exterior-derivative]
+- id: cartan-formula
+  term:
+    en: Cartan's formula
+    vi: công thức Cartan
+  forms:
+    en: [Cartan formula, Cartan identity]
+    vi: [công thức kỳ diệu của Cartan]
+  home: G4/08-forms-on-manifolds/05-dfm-cartan
+  prerequisites: [lie-derivative, interior-product, exterior-derivative-on-manifold]
+- id: electromagnetic-two-form
+  term:
+    en: electromagnetic field form
+    vi: dạng trường điện từ
+  forms:
+    en: [electromagnetic field forms, electromagnetic 2-form, Faraday form, electromagnetic field tensor]
+    vi: [2-dạng điện từ, dạng Faraday]
+  home: G4/08-forms-on-manifolds/07-dfm-maxwell
+  prerequisites: [differential-form-on-manifold, exterior-derivative-on-manifold, hodge-star]
+- id: tautological-one-form
+  term:
+    en: tautological one-form
+    vi: 1-dạng tự nhiên
+  forms:
+    en: [tautological 1-form, Liouville form, canonical one-form, canonical 1-form]
+    vi: [dạng Liouville, 1-dạng chính tắc]
+  home: G4/08-forms-on-manifolds/08-dfm-symplectic
+  prerequisites: [cotangent-bundle, differential-form-on-manifold]
+- id: symplectic-form
+  term:
+    en: symplectic form
+    vi: dạng symplectic
+  forms:
+    en: [symplectic forms, symplectic manifold, symplectic manifolds, symplectic structure]
+    vi: [các dạng symplectic, đa tạp symplectic]
+  home: G4/08-forms-on-manifolds/08-dfm-symplectic
+  prerequisites: [differential-form-on-manifold, exterior-derivative-on-manifold, alternating-form]
+- id: hamiltonian-vector-field
+  term:
+    en: Hamiltonian vector field
+    vi: trường vectơ Hamilton
+  forms:
+    en: [Hamiltonian vector fields, Hamiltonian field, Hamiltonian fields, Hamiltonian flow]
+    vi: [các trường vectơ Hamilton, dòng Hamilton]
+  home: G4/08-forms-on-manifolds/08-dfm-symplectic
+  prerequisites: [symplectic-form, vector-field, hamiltonian-system]

@@ -3494,6 +3494,9 @@ symbols:
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
     volume: C3
+    local:
+      - meaning: the tautological one-form on a cotangent bundle
+        scope: G4/08-forms-on-manifolds
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4716,6 +4719,31 @@ symbols:
   - latex: '\theta_t^*'
     meaning: the pullback of tensor fields by the flow of a vector field at the time t
     concept: lie-derivative
+    volume: G4
+  # G4 Manifolds, Chapter 8
+  - latex: '\Lambda^k(V^*)'
+    meaning: the vector space of the alternating k-tensors on a vector space V
+    concept: alternating-tensor
+    volume: G4
+  - latex: 'i_v'
+    meaning: the interior product with a tangent vector v or a vector field
+    concept: interior-product
+    volume: G4
+  - latex: '\Lambda^kT^*M'
+    meaning: the bundle of the alternating k-tensors on the tangent spaces of a manifold M
+    concept: differential-form-on-manifold
+    volume: G4
+  - latex: '\Omega^k(M)'
+    meaning: the vector space of the smooth k-forms on a manifold M
+    concept: differential-form-on-manifold
+    volume: G4
+  - latex: 'F^*\omega'
+    meaning: the pullback of a differential form omega by a smooth map F
+    concept: pullback-of-form-manifold
+    volume: G4
+  - latex: 'X_H'
+    meaning: the Hamiltonian vector field of a function H on a symplectic manifold
+    concept: hamiltonian-vector-field
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
