@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="131.45pt" viewBox="0 0 377.74 131.45">
 <!-- figure g2-sph-reflections from figs/G2/g2-sph-reflections.py, function reflections; fig:sph-reflections -->
-<metadata id="m3-figure">{"name": "g2-sph-reflections", "source": "figs/G2/g2-sph-reflections.py", "function": "reflections", "labels": ["fig:sph-reflections"], "sha256": "4160023e51dc4e209b7e4e67ca8fc350affffc9dc0a4884fb704e20d9e0109f6", "alt": "Three panels, each a sphere with a shaded triangle XYZ. Left: a second triangle, the image of XYZ under an isometry f, and a great circle, the mirror sigma 1, that swaps f of X and X. Middle: the image of that triangle under sigma 1 has the corner X in common with XYZ, and a second mirror through X swaps its next corner with Y. Right: the triangle now shares the side XY with XYZ and is its mirror image in the great circle through X and Y, which is the third mirror."}</metadata>
+<metadata id="m3-figure">{"name": "g2-sph-reflections", "source": "figs/G2/g2-sph-reflections.py", "function": "reflections", "labels": ["fig:sph-reflections"], "sha256": "761061b9c3c5731ef3b0959f44c7d8475c4c92e5e882d71690669f74b29ca6ce", "alt": "Three panels, each a sphere with a shaded triangle XYZ. Left: a second triangle, the image of XYZ under an isometry f, and a great circle, the mirror sigma 1, that swaps f of X and X. Middle: the image of that triangle under sigma 1 has the corner X in common with XYZ, and a second mirror through X swaps its next corner with Y. Right: the triangle now shares the side XY with XYZ and is its mirror image in the great circle through X and Y, which is the third mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,10 +74,10 @@
 <path fill="#1f2328" d="M 75.38 48.11 C 75.38 47.18 74.62 46.42 73.7 46.42 C 72.76 46.42 72.01 47.18 72.01 48.11 C 72.01 49.04 72.76 49.8 73.7 49.8 C 74.62 49.8 75.38 49.04 75.38 48.11 Z M 75.38 48.11 "/>
 <path fill="#1f2328" d="M 47.91 92.15 C 47.91 91.21 47.16 90.46 46.23 90.46 C 45.3 90.46 44.54 91.21 44.54 92.15 C 44.54 93.08 45.3 93.83 46.23 93.83 C 47.16 93.83 47.91 93.08 47.91 92.15 Z M 47.91 92.15 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="71.571" y="69.044"/>
+<use xlink:href="#glyph-0-0" x="64.225" y="75.446"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="75.277" y="70.711"/>
+<use xlink:href="#glyph-1-0" x="67.931" y="77.113"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="36.574" y="42.437"/>

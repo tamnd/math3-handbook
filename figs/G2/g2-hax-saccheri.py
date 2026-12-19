@@ -68,11 +68,11 @@ ALT = ("Three panels, each with a four-sided figure ABCD with right angles at th
        "than right angles.")
 
 
-def marks(c, A, B, C, D, label):
+def marks(c, A, B, C, D, label, top="above"):
     c.point(A, "A", pos="below left")
     c.point(B, "B", pos="below right")
-    c.point(C, "C", pos="above right")
-    c.point(D, "D", pos="above left")
+    c.point(C, "C", pos=top + " right")
+    c.point(D, "D", pos=top + " left")
     c.label((A + B) / 2, label, pos="below", math=False, size="footnotesize", gap=9)
 
 
@@ -96,7 +96,7 @@ def saccheri(p, q, s):
     q.arc((0, k), Rs, math.degrees(psiD), math.degrees(math.atan2(Ch[1] - k, Ch[0])), width=1.1, color="accent")
     q.right_angle(Ah, Bh, Ah + np.array([0, 0.3]))
     q.right_angle(Bh, Bh + np.array([0, 0.3]), Ah)
-    marks(q, Ah, Bh, Ch, Dh, "disc")
+    marks(q, Ah, Bh, Ch, Dh, "disc", top="below")  # above C and D runs the circle
 
     s.circle((0, 0), 1, color="muted")
     eq_front = [scr(sph(0, t)) for t in range(-90, 91, 3)]

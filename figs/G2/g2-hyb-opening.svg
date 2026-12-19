@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.07pt" height="192.1pt" viewBox="0 0 255.07 192.1">
 <!-- figure g2-hyb-opening from figs/G2/g2-hyb-opening.py, function opening; fig:hyb-opening -->
-<metadata id="m3-figure">{"name": "g2-hyb-opening", "source": "figs/G2/g2-hyb-opening.py", "function": "opening", "labels": ["fig:hyb-opening"], "sha256": "43cb1018d7adbfdae9f4620b54acfab2bb368e7d520477f94beb975a1df281ff", "alt": "A bowl-shaped surface opens upward above the origin: the upper sheet of a hyperboloid, drawn with horizontal circles and lines that climb it. A wider cone with its tip at the origin surrounds it, and the bowl comes closer to the cone as it rises. On the bowl lies a triangle PQR in colour. Its sides are curves that bend toward the bottom of the bowl."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hyb-opening", "source": "figs/G2/g2-hyb-opening.py", "function": "opening", "labels": ["fig:hyb-opening"], "sha256": "cdc24fddc94243294d3a41fca4af7d4c02f955967d41ae48def3a36764316445", "alt": "A bowl-shaped surface opens upward above the origin: the upper sheet of a hyperboloid, drawn with horizontal circles and lines that climb it. A wider cone with its tip at the origin surrounds it, and the bowl comes closer to the cone as it rises. On the bowl lies a triangle PQR in colour. Its sides are curves that bend toward the bottom of the bowl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,12 +64,15 @@
 <path fill="#1f2328" d="M 191.42 132.24 C 191.42 131.31 190.67 130.55 189.74 130.55 C 188.8 130.55 188.05 131.31 188.05 132.24 C 188.05 133.17 188.8 133.93 189.74 133.93 C 190.67 133.93 191.42 133.17 191.42 132.24 Z M 191.42 132.24 "/>
 <path fill="#1f2328" d="M 128.76 100.08 C 128.76 99.14 128 98.39 127.07 98.39 C 126.14 98.39 125.39 99.14 125.39 100.08 C 125.39 101.01 126.14 101.76 127.07 101.76 C 128 101.76 128.76 101.01 128.76 100.08 Z M 128.76 100.08 "/>
 <path fill="#1f2328" d="M 128.76 177.24 C 128.76 176.31 128 175.56 127.07 175.56 C 126.14 175.56 125.39 176.31 125.39 177.24 C 125.39 178.18 126.14 178.93 127.07 178.93 C 128 178.93 128.76 178.18 128.76 177.24 Z M 128.76 177.24 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 67.57 135.71 L 61.24 135.71 C 60.7 135.71 60.25 136.16 60.25 136.7 L 60.25 143.55 C 60.25 144.1 60.7 144.54 61.24 144.54 L 67.57 144.54 C 68.12 144.54 68.56 144.1 68.56 143.55 L 68.56 136.7 C 68.56 136.16 68.12 135.71 67.57 135.71 Z M 67.57 135.71 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="61.739" y="143.037"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 201.07 126.89 L 194.2 126.89 C 193.65 126.89 193.21 127.33 193.21 127.88 L 193.21 136.61 C 193.21 137.15 193.65 137.6 194.2 137.6 L 201.07 137.6 C 201.62 137.6 202.06 137.15 202.06 136.61 L 202.06 127.88 C 202.06 127.33 201.62 126.89 201.07 126.89 Z M 201.07 126.89 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="194.695" y="134.245"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 122.61 95.62 L 116.27 95.62 C 115.72 95.62 115.28 96.07 115.28 96.62 L 115.28 103.54 C 115.28 104.08 115.72 104.53 116.27 104.53 L 122.61 104.53 C 123.16 104.53 123.6 104.08 123.6 103.54 L 123.6 96.62 C 123.6 96.07 123.16 95.62 122.61 95.62 Z M 122.61 95.62 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="116.767" y="102.951"/>
 </g>

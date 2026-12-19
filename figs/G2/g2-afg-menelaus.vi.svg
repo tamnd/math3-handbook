@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.66pt" height="147.27pt" viewBox="0 0 168.66 147.27">
 <!-- figure g2-afg-menelaus from figs/G2/g2-afg-menelaus.py, function menelaus; fig:afg-menelaus -->
-<metadata id="m3-figure">{"name": "g2-afg-menelaus", "source": "figs/G2/g2-afg-menelaus.py", "function": "menelaus", "labels": ["fig:afg-menelaus"], "sha256": "60414b88d3681e6b841802f6cdb93a448c0e92552ce992ac9327bb0d9befd18f", "alt": "A triangle ABC and a line that crosses the side CA at Q and the side AB at R, and meets the line BC beyond B at P."}</metadata>
+<metadata id="m3-figure">{"name": "g2-afg-menelaus", "source": "figs/G2/g2-afg-menelaus.py", "function": "menelaus", "labels": ["fig:afg-menelaus"], "sha256": "b8113da01b7b9c17507f7ab7c9d810ee3615a256a573b8785e2196d751278717", "alt": "A triangle ABC and a line that crosses the side CA at Q and the side AB at R, and meets the line BC beyond B at P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,10 +53,10 @@
 <use xlink:href="#glyph-0-2" x="56.264" y="9.342"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="152.166" y="143.058"/>
+<use xlink:href="#glyph-0-3" x="138.835" y="143.058"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="21.175" y="70.408"/>
+<use xlink:href="#glyph-0-4" x="21.372" y="71.536"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="93.877" y="115.218"/>

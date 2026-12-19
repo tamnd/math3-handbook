@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.31pt" height="131.45pt" viewBox="0 0 379.31 131.45">
 <!-- figure g2-hax-saccheri from figs/G2/g2-hax-saccheri.py, function saccheri; fig:hax-saccheri -->
-<metadata id="m3-figure">{"name": "g2-hax-saccheri", "source": "figs/G2/g2-hax-saccheri.py", "function": "saccheri", "labels": ["fig:hax-saccheri"], "sha256": "492bffc55b416b14482965aae72e2f5b256c956bccf77e6c6d944363963234ab", "alt": "Three panels, each with a four-sided figure ABCD with right angles at the base corners A and B and equal sides AD and BC. Left: in the plane it is a rectangle. Middle: in a disc, the sides are circular arcs that bend outward, and the angles at C and D are less than right angles. Right: on a sphere, the base lies on the equator, the sides on two meridians, and the top is an arc of a great circle; the angles at C and D are more than right angles."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hax-saccheri", "source": "figs/G2/g2-hax-saccheri.py", "function": "saccheri", "labels": ["fig:hax-saccheri"], "sha256": "0a09faa8f0bef77f2daa0259c712155ed1aff363a639cbbd38c0e07ff6ddd58e", "alt": "Three panels, each with a four-sided figure ABCD with right angles at the base corners A and B and equal sides AD and BC. Left: in the plane it is a rectangle. Middle: in a disc, the sides are circular arcs that bend outward, and the angles at C and D are less than right angles. Right: on a sphere, the base lies on the equator, the sides on two meridians, and the top is an arc of a great circle; the angles at C and D are more than right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,10 +131,10 @@
 <use xlink:href="#glyph-0-1" x="216.922" y="66.414"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="226.011" y="22.792"/>
+<use xlink:href="#glyph-0-2" x="226.011" y="36.759"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="147.829" y="22.863"/>
+<use xlink:href="#glyph-0-3" x="147.829" y="36.661"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="183.782" y="72.782"/>

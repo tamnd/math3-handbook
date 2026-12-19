@@ -6,7 +6,11 @@ of the seventeen groups from its generators (wpgkit), answers the questions from
 checks that it ends at the right name, and that each name is a leaf of the chart exactly once.
 """
 
+import glob
+import os
+
 import numpy as np
+import yaml
 
 from mhb.figlib import FULL, figure, tint
 from mhb.figlib.tikz import text_size
@@ -71,9 +75,24 @@ COLS = [0.0, 2.55, 4.3, 7.9, 11.75]   # the left edge of the boxes at each depth
 LEAF = 1.6                      # cm, the width of a leaf box
 
 
-def width(text):
-    """The width of a box of words: the estimate of figlib, with a margin."""
-    return 0.97 * text_size(text, SIZE)[0] + 0.2
+def _translations():
+    """The labels of this program in each language that has a sidecar (i18n/<lang>/figs/G2/<program>.yaml)."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    maps = []
+    for path in glob.glob(os.path.join(root, "i18n", "*", "figs", "G2", "g2-wpg-flowchart.yaml")):
+        data = yaml.load(open(path, encoding="utf-8").read(), Loader=yaml.BaseLoader) or {}
+        maps.append({k: v for k, v in data.items() if isinstance(v, str) and v.strip()})
+    return maps
+
+
+TRANSLATIONS = _translations()
+
+
+def width(text, size=SIZE):
+    """The width of a box of words: the estimate of figlib, with a margin. The box fits the longest of the label and
+    its translations, so that the translated figures keep their words inside the boxes."""
+    words = [text] + [m[text] for m in TRANSLATIONS if text in m]
+    return 0.97 * max(text_size(w, size)[0] for w in words) + 0.2
 
 
 def leaf_text(name):
@@ -114,7 +133,7 @@ def flowchart(c):
     out = []
     place(CHART, 0, [], out)
     c.view(-0.1, 13.36, -ROW * 16 - 0.35, 0.35)
-    h = 0.34
+    h = 0.38
     pos = {}
     for text, depth, y, leaf, _ in out:
         x0 = COLS[depth]
@@ -136,4 +155,9 @@ def flowchart(c):
             xl = COLS[dk]
             xm = xr + 0.18
             c.path([(xr, y), (xm, y), (xm, yk), (xl, yk)], color="muted", width=0.45)
-            c.text((xm + 0.08, yk), a, pos="above right", size="tiny", gap=0.8)
+            room = xl - xm - 0.08
+            if all(text_size(w, "tiny")[0] + 0.05 < room for w in [a] + [m[a] for m in TRANSLATIONS if a in m]):
+                c.text((xm + 0.08, yk), a, pos="above right", size="tiny", gap=0.8)
+            else:
+                # The edge into the box is too short for the answer: put it on the outer side of the vertical line.
+                c.text((xm - 0.04, yk), a, pos="above left" if yk > y else "below left", size="tiny", gap=0.8)

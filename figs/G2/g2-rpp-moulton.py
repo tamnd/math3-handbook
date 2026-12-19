@@ -90,8 +90,9 @@ def moulton(c):
             draw(c, L, min(xs) - 0.1, max(xs) + 0.1, color="series1" if T is X else "series2", width=0.8)
     draw(c, PQ, 0.5, 5.2, color="series3", width=1.2, dash="dashed")
     c.point(O, "O", pos="below left")
-    for k in range(3):
-        c.point(X[k], NAMES[k], pos="above left", color="series1")
-        c.point(Y[k], NAMES[k] + "'", pos="above left", color="series2")
-    for p, n in ((P, "P"), (Q, "Q"), (R, "R")):
-        c.point(p, n, pos="below right")
+    # Each label sits in the widest gap between the lines through its point.
+    for k, (px, py) in enumerate(((-110, 160), (-20, "above left"), ("above left", "above left"))):
+        c.point(X[k], NAMES[k], pos=px, color="series1")
+        c.point(Y[k], NAMES[k] + "'", pos=py, color="series2")
+    for p, n, pos in ((P, "P", -20), (Q, "Q", 80), (R, "R", "below right")):
+        c.point(p, n, pos=pos)

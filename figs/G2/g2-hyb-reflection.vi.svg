@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.72pt" height="180.91pt" viewBox="0 0 240.72 180.91">
 <!-- figure g2-hyb-reflection from figs/G2/g2-hyb-reflection.py, function reflection; fig:hyb-reflection -->
-<metadata id="m3-figure">{"name": "g2-hyb-reflection", "source": "figs/G2/g2-hyb-reflection.py", "function": "reflection", "labels": ["fig:hyb-reflection"], "sha256": "b12cc45bea552078adc14c5871765ebf645f93110ee85dfeda61fdc9549cd518", "alt": "Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x and y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin and the point m between x and y on the branch is the mirror; it is steeper than the arrow is flat, symmetric to it about the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hyb-reflection", "source": "figs/G2/g2-hyb-reflection.py", "function": "reflection", "labels": ["fig:hyb-reflection"], "sha256": "b4f448e297b2c9433d45be91237e175fba75a794e0d60b5b2ca5b33da68fbb9a", "alt": "Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x and y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin and the point m between x and y on the branch is the mirror; it is steeper than the arrow is flat, symmetric to it about the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,34 +78,42 @@
 <path fill="#1f2328" d="M 172.62 64.08 C 172.62 63.14 171.86 62.39 170.93 62.39 C 169.99 62.39 169.23 63.14 169.23 64.08 C 169.23 65.01 169.99 65.77 170.93 65.77 C 171.86 65.77 172.62 65.01 172.62 64.08 Z M 172.62 64.08 "/>
 <path fill="#1f2328" d="M 68.48 103.63 C 68.48 102.7 67.72 101.94 66.79 101.94 C 65.85 101.94 65.1 102.7 65.1 103.63 C 65.1 104.57 65.85 105.32 66.79 105.32 C 67.72 105.32 68.48 104.57 68.48 103.63 Z M 68.48 103.63 "/>
 <path fill="#1f2328" d="M 113.02 103.63 C 113.02 102.7 112.26 101.94 111.32 101.94 C 110.39 101.94 109.63 102.7 109.63 103.63 C 109.63 104.57 110.39 105.32 111.32 105.32 C 112.26 105.32 113.02 104.57 113.02 103.63 Z M 113.02 103.63 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 235.59 163.86 L 227.2 163.86 C 226.65 163.86 226.21 164.3 226.21 164.85 L 226.21 171.67 C 226.21 172.22 226.65 172.67 227.2 172.67 L 235.59 172.67 C 236.14 172.67 236.59 172.22 236.59 171.67 L 236.59 164.85 C 236.59 164.3 236.14 163.86 235.59 163.86 Z M 235.59 163.86 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="227.699" y="169.282"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="231.819" y="171.163"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.46 3.88 L 78.07 3.88 C 77.52 3.88 77.08 4.33 77.08 4.88 L 77.08 11.75 C 77.08 12.3 77.52 12.74 78.07 12.74 L 86.46 12.74 C 87.01 12.74 87.46 12.3 87.46 11.75 L 87.46 4.88 C 87.46 4.33 87.01 3.88 86.46 3.88 Z M 86.46 3.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="78.57" y="9.308"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="82.69" y="11.189"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 39.78 165.05 L 29.92 165.05 C 29.37 165.05 28.93 165.49 28.93 166.04 L 28.93 171.89 C 28.93 172.44 29.37 172.89 29.92 172.89 L 39.78 172.89 C 40.33 172.89 40.77 172.44 40.77 171.89 L 40.77 166.04 C 40.77 165.49 40.33 165.05 39.78 165.05 Z M 39.78 165.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="30.42" y="171.38"/>
 <use xlink:href="#glyph-2-1" x="35.578" y="171.38"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 145.64 165.05 L 140.95 165.05 C 140.39 165.05 139.95 165.49 139.95 166.04 L 139.95 171.89 C 139.95 172.44 140.39 172.89 140.95 172.89 L 145.64 172.89 C 146.19 172.89 146.64 172.44 146.64 171.89 L 146.64 166.04 C 146.64 165.49 146.19 165.05 145.64 165.05 Z M 145.64 165.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="141.441" y="171.38"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 199.86 165.05 L 195.16 165.05 C 194.61 165.05 194.17 165.49 194.17 166.04 L 194.17 171.91 C 194.17 172.46 194.61 172.9 195.16 172.9 L 199.86 172.9 C 200.41 172.9 200.86 172.46 200.86 171.91 L 200.86 166.04 C 200.86 165.49 200.41 165.05 199.86 165.05 Z M 199.86 165.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="195.662" y="171.395"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 85.27 104.1 L 80.57 104.1 C 80.03 104.1 79.58 104.55 79.58 105.1 L 79.58 110.95 C 79.58 111.5 80.03 111.94 80.57 111.94 L 85.27 111.94 C 85.82 111.94 86.27 111.5 86.27 110.95 L 86.27 105.1 C 86.27 104.55 85.82 104.1 85.27 104.1 Z M 85.27 104.1 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="81.073" y="110.434"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 85.27 49.87 L 80.57 49.87 C 80.03 49.87 79.58 50.32 79.58 50.87 L 79.58 56.73 C 79.58 57.29 80.03 57.73 80.57 57.73 L 85.27 57.73 C 85.82 57.73 86.27 57.29 86.27 56.73 L 86.27 50.87 C 86.27 50.32 85.82 49.87 85.27 49.87 Z M 85.27 49.87 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="81.073" y="56.221"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.04 164.28 L 81.34 164.28 C 80.79 164.28 80.34 164.73 80.34 165.28 L 80.34 171.21 C 80.34 171.76 80.79 172.2 81.34 172.2 L 86.04 172.2 C 86.59 172.2 87.03 171.76 87.03 171.21 L 87.03 165.28 C 87.03 164.73 86.59 164.28 86.04 164.28 Z M 86.04 164.28 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="81.837" y="170.631"/>
 </g>
@@ -122,7 +130,7 @@
 <use xlink:href="#glyph-0-0" x="162.068" y="59.976"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="57.938" y="97.524"/>
+<use xlink:href="#glyph-0-2" x="63.804" y="96.618"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="100.918" y="99.53"/>

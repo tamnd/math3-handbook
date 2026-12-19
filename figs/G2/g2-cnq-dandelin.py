@@ -86,7 +86,9 @@ def dandelin(cv):
     cv.path([(0, 0, 0), smax * g(PHI_P)], color="ink", width=style.CONSTR)
     cv.path([P, F], color="ink")
     cv.path([P, Q], color="ink")
-    cv.point(F, "F", pos="right")
     cv.point(P, "P", pos="left")
-    cv.point(Q, "Q", pos="left")
+    # F and Q sit among the rulings of the cone, so their labels get a halo.
+    for X, name in ((F, "F"), (Q, "Q")):
+        cv.point(X)
+        cv.label(X, name, pos="right" if name == "F" else "left", halo=True)
     cv.point((0, 0, 0), "V", pos="below")

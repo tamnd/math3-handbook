@@ -30,18 +30,27 @@ ALT = ("Left: x and y axes and a tilted ellipse with centre (1, 2), with its two
        "position, with half axes 3 along the x-axis and 2 along the y-axis.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("g2-cnq-normal-form", size=(FULL, 2.4), panels=2, share=True, alt=ALT)
 def normal_form(a, b):
-    a.axes(-2.4, 4.4, -0.8, 4.8, xlabel="x", ylabel="y")
+    halo_axes(a, -2.4, 4.4, -0.8, 4.8, xlabel="x", ylabel="y")
     for piece in trace(Q, BOX1):
         a.curve(piece)
     a.segment(O - 3.6 * U1, O + 3.6 * U1, color="muted", dash="dashed", width=style.CONSTR)
     a.segment(O - 2.3 * U2, O + 2.6 * U2, color="muted", dash="dashed", width=style.CONSTR)
     a.label(O + 3.6 * U1, "u_1", pos="right")
     a.label(O + 2.6 * U2, "u_2", pos="left")
-    a.point(O, "(1,2)", pos="below right")
+    a.point(O, "(1,2)", pos=115)
     a.caption = r"$5x^2+4xy+8y^2-18x-36y+9=0$"
-    b.axes(-3.4, 3.4, -2.6, 2.6, xlabel="x", ylabel="y")
+    halo_axes(b, -3.4, 3.4, -2.6, 2.6, xlabel="x", ylabel="y")
     for piece in trace((1 / 9, 0, 1 / 4, 0, 0, -1), BOX2):
         b.curve(piece)
     b.caption = r"$x^2/9+y^2/4=1$"

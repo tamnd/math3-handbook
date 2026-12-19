@@ -65,9 +65,9 @@ def tri(c, pts, shade):
 POS = ("left", "above", "right")
 
 
-def mirror(c, n, name, at):
+def mirror(c, n, name, at, pos="right"):
     V.curve(c, circle(unit(n)), color="muted", width=0.7, back=False)
-    c.label(V.P(at), name, pos="right", size="footnotesize")
+    c.label(V.P(at), name, pos=pos, size="footnotesize")
 
 
 @figure("g2-sph-reflections", size=(FULL, 2.0), panels=3, alt=ALT)
@@ -76,7 +76,7 @@ def reflections(a, b, c):
         V.outline(cv)
     tri(a, T, True)
     tri(a, fT, False)
-    mirror(a, fT[0] - X, r"\sigma_1", _on(unit(fT[0] - X)))
+    mirror(a, fT[0] - X, r"\sigma_1", _on(unit(fT[0] - X)), pos="below")  # sigma_1 runs level there
     for p, s, w in zip(T, "XYZ", POS):
         V.point(a, p, s, pos=w)
     V.point(a, fT[0], "f(X)", pos="below")

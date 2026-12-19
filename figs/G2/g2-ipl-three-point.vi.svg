@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.8pt" height="183.34pt" viewBox="0 0 211.8 183.34">
 <!-- figure g2-ipl-three-point from figs/G2/g2-ipl-three-point.py, function three_point; fig:ipl-three-point -->
-<metadata id="m3-figure">{"name": "g2-ipl-three-point", "source": "figs/G2/g2-ipl-three-point.py", "function": "three_point", "labels": ["fig:ipl-three-point"], "sha256": "2f094ce4feab6289670e524e9d17c9a641c05137cdab459a4727afed78dbbb5f", "alt": "Three points A', B' and C', with a circle about each. The circles about A' and B' are grey and cross at two points: X' above the line A'B' and X'' below it, its mirror image. The circle about C' is coloured and passes through X' and not through X''."}</metadata>
+<metadata id="m3-figure">{"name": "g2-ipl-three-point", "source": "figs/G2/g2-ipl-three-point.py", "function": "three_point", "labels": ["fig:ipl-three-point"], "sha256": "5ab1205a68a34be797cc9637c7d0189fd983d02973f180498724f29acab0ec19", "alt": "Three points A', B' and C', with a circle about each. The circles about A' and B' are grey and cross at two points: X' above the line A'B' and X'' below it, its mirror image. The circle about C' is coloured and passes through X' and not through X''."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,10 +67,11 @@
 <g fill="#6e962c">
 <use xlink:href="#glyph-1-0" x="146.204" y="65.091"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 150.04 145.42 L 137.73 145.42 C 137.19 145.42 136.74 145.86 136.74 146.41 L 136.74 153.35 C 136.74 153.9 137.19 154.34 137.73 154.34 L 150.04 154.34 C 150.59 154.34 151.03 153.9 151.03 153.35 L 151.03 146.41 C 151.03 145.86 150.59 145.42 150.04 145.42 Z M 150.04 145.42 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="139.334" y="152.838"/>
+<use xlink:href="#glyph-0-3" x="138.232" y="152.838"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="146.204" y="149.488"/>
+<use xlink:href="#glyph-1-1" x="145.103" y="149.488"/>
 </g>
 </svg>

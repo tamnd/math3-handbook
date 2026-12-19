@@ -43,13 +43,15 @@ ALT = ("Two triangles. Left: an equilateral triangle with its three medians, whi
 
 @figure("g2-erl-transfer", size=(FULL * 0.85, 1.8), alt=ALT)
 def transfer(c):
-    for tri, centre, name in ((T, np.zeros(2), "0"), (IMG, G, "f(0)")):
+    # The labels of the centres sit in a gap between the medians.
+    for tri, centre, name, pos, gap in ((T, np.zeros(2), "0", 60, 4.0), (IMG, G, "f(0)", 105, 8.0)):
         c.region(tri)
         c.polygon(tri, color="ink", width=0.9)
         for v, m in zip(tri, mids(tri)):
             c.segment(v, m, color="accent", width=0.9)
             c.point(m, r=1.3)
-        c.point(centre, name, pos="right")
+        c.point(centre)
+        c.label(centre, name, pos=pos, gap=gap)
     m = mids(T)[0]
     c.right_angle(m, T[1], T[0])
     c.arrow((1.15, 0.25), (2.0, 0.25), label="f", pos="above", at=0.5)

@@ -55,5 +55,6 @@ def navigation(c):
     V.curve(c, gc, color="accent", width=1.4, back=False)
     V.point(c, pL)
     V.point(c, pT)
-    c.text(V.P(pL), "London", pos="left", size="footnotesize")
-    c.text(V.P(pT), "Tokyo", pos="above", size="footnotesize")
+    # The names sit on the grid of parallels and meridians, so each has a halo.
+    c.text(V.P(pL), "London", pos="left", size="footnotesize", halo=True)
+    c.text(V.P(pT), "Tokyo", pos="right", size="footnotesize", halo=True)

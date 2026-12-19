@@ -63,7 +63,7 @@ def stereographic(a, b):
         if sx <= x[0]:
             a.segment(x, (sx, 0), color="accent", width=0.7)
         a.point(x, name, pos=pos)
-        a.point((sx, 0), f"s({name})", pos="below")
+        a.point((sx, 0), f"s({name})", pos="below left" if name == "x" else "below")  # the line to x goes down right
     a.label((-2.4, 0), "z = 0", pos="above", size="footnotesize")
 
     sq = [flat(-E, -E), flat(E, -E), flat(E, E), flat(-E, E)]

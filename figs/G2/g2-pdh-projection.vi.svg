@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.57pt" height="170.77pt" viewBox="0 0 233.57 170.77">
 <!-- figure g2-pdh-projection from figs/G2/g2-pdh-projection.py, function projection; fig:pdh-projection -->
-<metadata id="m3-figure">{"name": "g2-pdh-projection", "source": "figs/G2/g2-pdh-projection.py", "function": "projection", "labels": ["fig:pdh-projection"], "sha256": "420f5de6061a0f674baf114bf76e653a86aa82e06e0284b08760349b0c769f0c", "alt": "A hyperbola opening upward, the section of the hyperboloid, with its two dashed asymptotes through the origin. A horizontal line is the plane x3 = 0, and its part from -1 to 1, in colour, is a diameter of the disc. A segment from the point (0, 0, -1) below goes up to a point x of the hyperbola and crosses the horizontal line at sigma(x), between 0 and 1. Two dashed segments from (0, 0, -1) to -1 and 1 are parallel to the asymptotes."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pdh-projection", "source": "figs/G2/g2-pdh-projection.py", "function": "projection", "labels": ["fig:pdh-projection"], "sha256": "e46ee9202483ab123b722cecefba0a92018d2bedcb1536d4bd1000d285742df1", "alt": "A hyperbola opening upward, the section of the hyperboloid, with its two dashed asymptotes through the origin. A horizontal line is the plane x3 = 0, and its part from -1 to 1, in colour, is a diameter of the disc. A segment from the point (0, 0, -1) below goes up to a point x of the hyperbola and crosses the horizontal line at sigma(x), between 0 and 1. Two dashed segments from (0, 0, -1) to -1 and 1 are parallel to the asymptotes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,15 +88,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="182.602" y="42.862"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 159.46 118.95 L 142.18 118.95 C 141.63 118.95 141.19 119.4 141.19 119.95 L 141.19 129.14 C 141.19 129.69 141.63 130.13 142.18 130.13 L 159.46 130.13 C 160.02 130.13 160.46 129.69 160.46 129.14 L 160.46 119.95 C 160.46 119.4 160.02 118.95 159.46 118.95 Z M 159.46 118.95 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="143.471" y="127.769"/>
+<use xlink:href="#glyph-0-7" x="142.679" y="126.977"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="148.546" y="127.769"/>
-<use xlink:href="#glyph-0-6" x="151.732" y="127.769"/>
+<use xlink:href="#glyph-0-0" x="147.753" y="126.977"/>
+<use xlink:href="#glyph-0-6" x="150.939" y="126.977"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="156.574" y="127.769"/>
+<use xlink:href="#glyph-0-5" x="155.781" y="126.977"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="56.902" y="126.677"/>
@@ -118,9 +119,9 @@
 <use xlink:href="#glyph-1-2" x="223.9" y="112.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="28.975" y="34.471"/>
+<use xlink:href="#glyph-3-0" x="46.675" y="27.718"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="36.287" y="31.115"/>
+<use xlink:href="#glyph-2-1" x="53.987" y="24.361"/>
 </g>
 </svg>

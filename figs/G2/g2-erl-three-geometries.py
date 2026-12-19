@@ -82,7 +82,8 @@ def three(a, b, c):
             cv.circle((0, 0), 1.0, color="ink", width=0.8)
         cv.region(pts)
         cv.polygon(pts, color="accent", width=1.0)
-        for q, n, pos in zip(pts, NAMES, POS):
+        # In the disc, B and C go to the side so that their labels stay inside the circle.
+        for q, n, pos in zip(pts, NAMES, POS if e == 0 else ("above", "left", "right")):
             cv.point(q, n, pos=pos)
         for i, j, t, pos in SIDES:
             cv.label((pts[i] + pts[j]) / 2, t, pos=pos, size="footnotesize")

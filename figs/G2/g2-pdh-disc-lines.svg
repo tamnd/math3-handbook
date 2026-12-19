@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.66pt" height="190.66pt" viewBox="0 0 190.66 190.66">
 <!-- figure g2-pdh-disc-lines from figs/G2/g2-pdh-disc-lines.py, function disc_lines; fig:pdh-disc-lines -->
-<metadata id="m3-figure">{"name": "g2-pdh-disc-lines", "source": "figs/G2/g2-pdh-disc-lines.py", "function": "disc_lines", "labels": ["fig:pdh-disc-lines"], "sha256": "b29e8a78782da792586eaa96fb10d54ca0d3ca1aff3702a05b985497c165bfd9", "alt": "The unit disc. A line l, in colour, is an arc near the right side of the circle. A point P left of the centre. Two arcs through P end at the two ends of l on the circle: the limiting parallels. Three more arcs through P cross the disc between them without meeting l."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pdh-disc-lines", "source": "figs/G2/g2-pdh-disc-lines.py", "function": "disc_lines", "labels": ["fig:pdh-disc-lines"], "sha256": "0db21a8638eaf110a8c0b678af3fd4036bc5fc1dc1daeb69d4b3292b4418394b", "alt": "The unit disc. A line l, in colour, is an arc near the right side of the circle. A point P left of the centre. Two arcs through P end at the two ends of l on the circle: the limiting parallels. Three more arcs through P cross the disc between them without meeting l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,7 +33,7 @@
 <path fill="#1f2328" d="M 150.02 171.11 C 150.02 170.17 149.27 169.42 148.33 169.42 C 147.4 169.42 146.64 170.17 146.64 171.11 C 146.64 172.04 147.4 172.8 148.33 172.8 C 149.27 172.8 150.02 172.04 150.02 171.11 Z M 150.02 171.11 "/>
 <path fill="#1f2328" d="M 150.02 19.21 C 150.02 18.28 149.27 17.52 148.33 17.52 C 147.4 17.52 146.64 18.28 146.64 19.21 C 146.64 20.14 147.4 20.9 148.33 20.9 C 149.27 20.9 150.02 20.14 150.02 19.21 Z M 150.02 19.21 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="76.962" y="84.184"/>
+<use xlink:href="#glyph-0-0" x="76.878" y="84.863"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="117.472" y="97.166"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.76pt" height="154.46pt" viewBox="0 0 199.76 154.46">
 <!-- figure g2-afg-ceva from figs/G2/g2-afg-ceva.py, function ceva; fig:afg-ceva -->
-<metadata id="m3-figure">{"name": "g2-afg-ceva", "source": "figs/G2/g2-afg-ceva.py", "function": "ceva", "labels": ["fig:afg-ceva"], "sha256": "ae99564f7435d63b6187437894246eafa45ee6fd95cde6fd1d9644409917e2d5", "alt": "A triangle ABC with a point X inside. Segments from each vertex through X end on the opposite side, at P on BC, Q on CA and R on AB."}</metadata>
+<metadata id="m3-figure">{"name": "g2-afg-ceva", "source": "figs/G2/g2-afg-ceva.py", "function": "ceva", "labels": ["fig:afg-ceva"], "sha256": "6fd4ffb6d6310e4927bbda317690189f143cb89301a023282534a57c4a5380fa", "alt": "A triangle ABC with a point X inside. Segments from each vertex through X end on the opposite side, at P on BC, Q on CA and R on AB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,6 +62,6 @@
 <use xlink:href="#glyph-0-5" x="111.989" y="150.36"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-6" x="85.965" y="85.474"/>
+<use xlink:href="#glyph-0-6" x="90.693" y="104.451"/>
 </g>
 </svg>

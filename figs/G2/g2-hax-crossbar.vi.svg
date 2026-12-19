@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.7pt" height="125.55pt" viewBox="0 0 213.7 125.55">
 <!-- figure g2-hax-crossbar from figs/G2/g2-hax-crossbar.py, function crossbar; fig:hax-crossbar -->
-<metadata id="m3-figure">{"name": "g2-hax-crossbar", "source": "figs/G2/g2-hax-crossbar.py", "function": "crossbar", "labels": ["fig:hax-crossbar"], "sha256": "d8794d000386efdbdd6834d955b106ff42576bea0b419e65f4b29fc8f0405775", "alt": "An angle with vertex A and arms through B and C, with its inside lightly shaded. A point D inside the angle. The ray from A through D goes on and crosses the segment BC at a point F."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hax-crossbar", "source": "figs/G2/g2-hax-crossbar.py", "function": "crossbar", "labels": ["fig:hax-crossbar"], "sha256": "6906c1de7232b6c6ab7148dd2befebd6596363a8aa60668c03a3cd8860d4ec04", "alt": "An angle with vertex A and arms through B and C, with its inside lightly shaded. A point D inside the angle. The ray from A through D goes on and crosses the segment BC at a point F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,6 +59,6 @@
 <use xlink:href="#glyph-0-3" x="58.369" y="77.967"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-4" x="111.149" y="59.374"/>
+<use xlink:href="#glyph-0-4" x="112.815" y="59.797"/>
 </g>
 </svg>

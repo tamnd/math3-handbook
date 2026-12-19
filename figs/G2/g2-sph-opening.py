@@ -33,4 +33,8 @@ def opening(c):
         assert abs(th - math.pi / 2) < 1e-12
     V.point(c, A, "A", pos="below left")
     V.point(c, B, "B", pos="right")
+    n0 = len(c.items)
     V.point(c, C, "C", pos="above")
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True  # the outline of the sphere runs behind C
