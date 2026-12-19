@@ -1,0 +1,13 @@
+key: turing1937b
+type: article
+authors: [Alan M. Turing]
+last_names: [Turing]
+title: The p-function in λ-K-conversion
+venue: Journal of Symbolic Logic
+volume: 2
+issue: 4
+pages: 164
+year: 1937
+doi: 10.2307/2268281
+open: false
+note: A one-page note that gives the fixed point combinator Θ, with Θ F reducing to F (Θ F).

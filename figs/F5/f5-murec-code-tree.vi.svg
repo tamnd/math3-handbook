@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.7pt" viewBox="0 0 378.1 158.7">
 <!-- figure f5-murec-code-tree from figs/F5/f5-murec-code-tree.py, function code_tree; fig:murec-code-tree -->
-<metadata id="m3-figure">{"name": "f5-murec-code-tree", "source": "figs/F5/f5-murec-code-tree.py", "function": "code_tree", "labels": ["fig:murec-code-tree"], "sha256": "caba341948eb416d880a8749adf1aa220aa847193a6b058765aef64f66b651ba", "alt": "A tree with the root prec, numbered 1215777621. Its left child is pair, numbered 48, with the leaves left (2) and right (3); this is Code.id. Its right child is comp, numbered 17434, with the children succ (1) and a second comp, numbered 66, whose leaves are right (3) and right (3). Below the tree: eval on Nat.pair 3 4 = 19 gives 7."}</metadata>
+<metadata id="m3-figure">{"name": "f5-murec-code-tree", "source": "figs/F5/f5-murec-code-tree.py", "function": "code_tree", "labels": ["fig:murec-code-tree"], "sha256": "18bb6326a61cf858b4e4f026a0d0f33952048bbf2e3ce97938b4d099b65fed8d", "alt": "A tree with the root prec, numbered 1215777621. Its left child is pair, numbered 48, with the leaves left (2) and right (3); this is Code.id. Its right child is comp, numbered 17434, with the children succ (1) and a second comp, numbered 66, whose leaves are right (3) and right (3). Below the tree: eval on Nat.pair 3 4 = 19 gives 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

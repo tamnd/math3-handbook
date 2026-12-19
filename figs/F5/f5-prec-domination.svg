@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.41pt" height="178.79pt" viewBox="0 0 366.41 178.79">
 <!-- figure f5-prec-domination from figs/F5/f5-prec-domination.py, function domination; fig:prec-domination -->
-<metadata id="m3-figure">{"name": "f5-prec-domination", "source": "figs/F5/f5-prec-domination.py", "function": "domination", "labels": ["fig:prec-domination"], "sha256": "fd67a4aaad04df08d6e45edf279bf7437c491e124efb8e8bad4bf9715fb70e5a", "alt": "A plot of log base 2 against n from 0 to 12. The factorial rises along a curve that bends upward to about 29 at n = 12. Row 3 of A is a straight line from about 2.3 to 15; the factorial crosses it between n = 5 and 6. Row 4 has points at 3.7 and 16 for n = 0 and 1 and leaves the figure at n = 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-prec-domination", "source": "figs/F5/f5-prec-domination.py", "function": "domination", "labels": ["fig:prec-domination"], "sha256": "d3fa3acdcb1b8c44c6d69d8111da4f772b45d53f4cbd8cd6fbe6363428bf600c", "alt": "A plot of log base 2 against n from 0 to 12. The factorial rises along a curve that bends upward to about 29 at n = 12. Row 3 of A is a straight line from about 2.3 to 15; the factorial crosses it between n = 5 and 6. Row 4 has points at 3.7 and 16 for n = 0 and 1 and leaves the figure at n = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

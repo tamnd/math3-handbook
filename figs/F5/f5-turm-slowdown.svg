@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.24pt" height="137.61pt" viewBox="0 0 369.24 137.61">
 <!-- figure f5-turm-slowdown from figs/F5/f5-turm-slowdown.py, function slowdown; fig:turm-slowdown -->
-<metadata id="m3-figure">{"name": "f5-turm-slowdown", "source": "figs/F5/f5-turm-slowdown.py", "function": "slowdown", "labels": ["fig:turm-slowdown"], "sha256": "4fdbb9fe519116913e5c70a4c74017e7812cd3ba780b914e09a18bf1b97078e4", "alt": "Two plots against n from 0 to 40. Left: the steps of the machine with one tape grow as a parabola to 862, those of the machine with two tapes as a line to 124. Right: the steps of the one-tape simulation of the machine with two tapes grow to 10 795, just under the dashed curve t squared, which reaches 15 376."}</metadata>
+<metadata id="m3-figure">{"name": "f5-turm-slowdown", "source": "figs/F5/f5-turm-slowdown.py", "function": "slowdown", "labels": ["fig:turm-slowdown"], "sha256": "2cd64ef335f58e773aa7e528faba4c56121159608391e6857d16f7aa4a4949f0", "alt": "Two plots against n from 0 to 40. Left: the steps of the machine with one tape grow as a parabola to 862, those of the machine with two tapes as a line to 124. Right: the steps of the one-tape simulation of the machine with two tapes grow to 10 795, just under the dashed curve t squared, which reaches 15 376."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
