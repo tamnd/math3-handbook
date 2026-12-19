@@ -33,4 +33,4 @@ def lex(c):
         c.arrow(pts[k], pts[k + 1], color="accent", width=0.8)
     for (a, b), p in zip(CHAIN, pts):
         c.point(p, color="accent", r=2.0)
-        c.label(p, rf"({a}, {b})", pos="right", size="scriptsize", gap=3)
+        c.label(p, rf"({a}, {b})", pos="above right" if (a, b) == (0, 5) else "right", size="scriptsize", gap=3)

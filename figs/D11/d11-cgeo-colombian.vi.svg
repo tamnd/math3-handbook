@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.98pt" height="169.55pt" viewBox="0 0 349.98 169.55">
 <!-- figure d11-cgeo-colombian from figs/D11/d11-cgeo-colombian.py, function colombian; fig:cgeo-colombian -->
-<metadata id="m3-figure">{"name": "d11-cgeo-colombian", "source": "figs/D11/d11-cgeo-colombian.py", "function": "colombian", "labels": ["fig:cgeo-colombian"], "sha256": "4e20c0b0f381391d24b2be948c7cd67dcd6880d707176b03a680f4788c8172d1", "alt": "Left: seven dots on a dashed circle, three filled and four hollow, alternating except for two neighbouring hollow dots. Three lines each cut off one filled dot near the circle. Right: eight scattered dots, filled and hollow. Two parallel lines run close to the segment between two filled dots A and B, one on each side, and no other dot lies between them."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-colombian", "source": "figs/D11/d11-cgeo-colombian.py", "function": "colombian", "labels": ["fig:cgeo-colombian"], "sha256": "e8eb77b7076c30e7028fb25f9df34fedadb72ee4897d021369e205d5e9b48bd5", "alt": "Left: seven dots on a dashed circle, three filled and four hollow, alternating except for two neighbouring hollow dots. Three lines each cut off one filled dot near the circle. Right: eight scattered dots, filled and hollow. Two parallel lines run close to the segment between two filled dots A and B, one on each side, and no other dot lies between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,7 +77,7 @@
 <use xlink:href="#glyph-1-0" x="216.059" y="103.765"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="299.994" y="66.009"/>
+<use xlink:href="#glyph-1-1" x="294.13" y="53.095"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="258.353" y="161.98"/>

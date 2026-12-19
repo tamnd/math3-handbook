@@ -62,5 +62,5 @@ def gray_fig(left, right):
         right.segment(pos(u), pos(v), color="ink", width=1.4)
     for w in range(8):
         right.point(pos(w), r=1.8)
-        right.label(pos(w), rf"\mathtt{{{word(w, 3)}}}", pos={6: "above", 4: "left"}.get(w, "below right" if w & 1 else "below left"),
+        right.label(pos(w), rf"\mathtt{{{word(w, 3)}}}", pos={6: "above", 4: "above left"}.get(w, "below right" if w & 1 else "below left"),
                     size="scriptsize")

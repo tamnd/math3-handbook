@@ -61,7 +61,8 @@ def opening(left, right):
     left.circle(P[7], R * s, color="accent", width=1.0)
     pos = {1: "above", 2: "below left", 3: "below right", 4: "left", 5: "right", 6: "below", 7: "above right"}
     for i, p in P.items():
-        left.point(p, label=str(i), pos=pos[i], r=2.2)
+        left.point(p, label=str(i) if i != 7 else None, pos=pos[i], r=2.2)
+    left.label(P[7], "7", pos="right", gap=9)
     S = 0.27
     for r, L in enumerate(LINES):
         y = (6 - r) * S
