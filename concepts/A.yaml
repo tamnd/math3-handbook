@@ -1945,10 +1945,10 @@
 - id: group-of-units
   term:
     en: group of units
-    vi: nhóm các phần tử khả nghịch modulo n
+    vi: nhóm các phần tử khả nghịch
   forms:
     en: [groups of units]
-    vi: [nhóm các phần tử khả nghịch]
+    vi: [nhóm các phần tử khả nghịch modulo n]
   home: A3/01-symmetries/03-grp-examples
   prerequisites: [group, residue-class, modular-inverse, euler-phi]
   mathlib: ZMod.unitsEquivCoprime
