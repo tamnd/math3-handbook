@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.28pt" height="140.73pt" viewBox="0 0 374.28 140.73">
-<!-- figure p3-chf-lognormal from figs/P3/p3-chf-lognormal.py, function lognormal; no label -->
-<metadata id="m3-figure">{"name": "p3-chf-lognormal", "source": "figs/P3/p3-chf-lognormal.py", "function": "lognormal", "labels": [], "sha256": "811adb7791a3f4e768db9d68056b5b419f281281f7d3796a7697e9a4524b72c8", "alt": "Two panels. (a) Over x from 0 to 4, a smooth skewed density with its top near x = 0.37, and a wavy twin that crosses it several times. (b) Over y from -3 to 3, a normal bell and a wavy curve that oscillates around it with the period 1."}</metadata>
+<!-- figure p3-chf-lognormal from figs/P3/p3-chf-lognormal.py, function lognormal; fig:chf-lognormal -->
+<metadata id="m3-figure">{"name": "p3-chf-lognormal", "source": "figs/P3/p3-chf-lognormal.py", "function": "lognormal", "labels": ["fig:chf-lognormal"], "sha256": "811adb7791a3f4e768db9d68056b5b419f281281f7d3796a7697e9a4524b72c8", "alt": "Two panels. (a) Over x from 0 to 4, a smooth skewed density with its top near x = 0.37, and a wavy twin that crosses it several times. (b) Over y from -3 to 3, a normal bell and a wavy curve that oscillates around it with the period 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
