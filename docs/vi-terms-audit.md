@@ -547,6 +547,29 @@ G4 Chapter 8 chose these words. The registry gives tensor thay phiên, phép nh�
 | problem of Pfaff, derived expression | bài toán Pfaff, biểu thức dẫn xuất |
 | integral invariants, exterior calculus | bất biến tích phân, phép tính ngoài |
 
+G4 Chapter 9 (orientation, integration and Stokes's theorem) chose these words. The registry gives định hướng của không gian vectơ, định hướng của đa tạp, đa tạp định hướng được, tập bản đồ định hướng, dạng thể tích, bảo toàn định hướng, phủ kép định hướng, định hướng biên, định lý tách Jordan-Brouwer, tích phân của dạng vi phân, định lý Stokes trên đa tạp, dạng thể tích Riemann, độ phân kỳ trên đa tạp Riemann, toán tử Laplace-Beltrami, định lý divergence and rot (curl).
+
+| English | Vietnamese |
+|---|---|
+| orientation reversing, opposite orientation | đảo ngược định hướng, định hướng ngược |
+| positive / negative chart | bản đồ dương / âm |
+| boundary chart, interior chart | bản đồ biên, bản đồ phần trong |
+| edge (of a surface, of a Möbius band) | bờ (boundary stays biên) |
+| well defined | xác định tốt (as in G4 Chapters 1 to 8) |
+| outward / inward | hướng ra ngoài / hướng vào trong |
+| count modulo $2$, degree modulo $2$ | phép đếm modulo $2$, bậc modulo $2$ |
+| slice chart, regular value | bản đồ lát cắt, giá trị chính quy |
+| Klein bottle | chai Klein |
+| manifold with corners | đa tạp có góc |
+| retraction (onto the boundary) | phép co rút |
+| the dictionary (forms and vector calculus) | bảng đối chiếu |
+| quadrature rule, Gauss-Legendre rule | công thức cầu phương, công thức Gauss-Legendre |
+| bi-invariant metric | mêtric bất biến hai phía |
+| connection form, curvature form | dạng liên thông, dạng độ cong |
+| boundary component | thành phần biên |
+| cap (of a sphere) | chỏm cầu |
+| cardioid | đường hình tim |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
