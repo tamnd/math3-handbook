@@ -18,4 +18,3 @@ title: Summary
 | $A_B$ | the $m \times m$ matrix of the columns of a basis $B$ | @sec:lpsx-geometry |
 | $x_B$ | the basic variables, $x_B = A_B^{-1} b$ | @sec:lpsx-geometry |
 | $\bar c_j$ | the reduced cost of the variable $x_j$, $\bar c_j = c_j - \langle A_j, y \rangle$ | @sec:lpsx-simplex |
-| $y$ | the multipliers of a basis, $y = A_B^{-\mathsf T} c_B$, and a point of the dual problem | @sec:lpsx-simplex |
