@@ -1,0 +1,11 @@
+key: henon1964
+type: article
+authors: [Michel Hénon, Carl Heiles]
+title: "The applicability of the third integral of motion: some numerical experiments"
+journal: The Astronomical Journal
+volume: 69
+year: 1964
+pages: 73-79
+doi: 10.1086/109234
+open: false
+note: Computes Poincaré sections of a model of the motion of a star in a galaxy, and finds that invariant curves fill the section at low energy and give way to scattered points at higher energy.

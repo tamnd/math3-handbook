@@ -1,0 +1,12 @@
+key: birkhoff1913a
+type: article
+authors: [George D. Birkhoff]
+title: Proof of Poincaré's geometric theorem
+journal: Transactions of the American Mathematical Society
+volume: 14
+number: 1
+year: 1913
+pages: 14-22
+doi: 10.1090/S0002-9947-1913-1500933-9
+open: false
+note: Proves that an area-preserving map of an annulus that moves the two boundary circles in opposite directions has at least two fixed points.

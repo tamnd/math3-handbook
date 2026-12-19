@@ -1,0 +1,10 @@
+key: kolmogorov1954
+type: article
+authors: [Andrei N. Kolmogorov]
+title: On conservation of conditionally periodic motions for a small change in Hamilton's function
+journal: Doklady Akademii Nauk SSSR
+volume: 98
+year: 1954
+pages: 527-530
+open: false
+note: In Russian. Announces that most invariant tori of an integrable analytic Hamiltonian system survive a small perturbation, with a sketch of the proof by a modified Newton method.

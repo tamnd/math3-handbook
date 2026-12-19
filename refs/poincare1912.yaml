@@ -1,0 +1,12 @@
+key: poincare1912
+type: article
+authors: [Henri Poincaré]
+title: Sur un théorème de géométrie
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 33
+number: 1
+year: 1912
+pages: 375-407
+doi: 10.1007/BF03015314
+open: false
+note: In French. Poincaré's last paper, which states the fixed point theorem for area-preserving maps of an annulus that twist the boundary circles in opposite directions, and proves it in special cases.

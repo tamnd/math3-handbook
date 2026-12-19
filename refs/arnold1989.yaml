@@ -1,0 +1,11 @@
+key: arnold1989
+type: book
+authors: [Vladimir I. Arnold]
+title: Mathematical Methods of Classical Mechanics
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 60
+year: 1989
+doi: 10.1007/978-1-4757-2063-1
+open: false
+note: Hamiltonian mechanics through symplectic geometry, with Liouville's theorem, the recurrence theorem, symplectic matrices and an account of the KAM theorem.
