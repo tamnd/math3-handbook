@@ -1,0 +1,13 @@
+key: kleene1938
+type: article
+authors: [Stephen C. Kleene]
+last_names: [Kleene]
+title: On notation for ordinal numbers
+venue: The Journal of Symbolic Logic
+volume: "3"
+number: "4"
+pages: 150-155
+year: 1938
+doi: 10.2307/2267778
+open: false
+note: Introduces notations for ordinals by indices of partial recursive functions, and with them the s-m-n theorem and the recursion theorem for indices.

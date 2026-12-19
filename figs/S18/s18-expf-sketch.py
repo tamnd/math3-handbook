@@ -16,10 +16,19 @@ X2 = 1 + math.log2(3 + YM)  # where 3 - 2^(x-1) reaches -4.5
 assert X1 < 4 and X2 < 4
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-expf-sketch", size=(FULL, 2.1), panels=3, aspect="auto", alt="Three graphs in a row. First: the curve y = 2 to the x and the same curve moved one unit to the right. Second: that curve mirrored in the x-axis, so it lies below the axis and falls to the right. Third: the mirrored curve moved 3 up; it approaches the dashed line y = 3 on the left, crosses the y-axis at 5/2 and the x-axis near 2.585, and falls steeply on the right.")
 def sketch(a, b, c):
     for p in (a, b, c):
-        p.axes(-3.2, 4.0, -4.8, 4.8, xticks=[-2, 2], yticks=[-4, -2, 2, 4] if p is not c else [-4, -2, 4])
+        halo_axes(p, -3.2, 4.0, -4.8, 4.8, xticks=[-2, 2], yticks=[-4, -2, 2, 4] if p is not c else [-4, -2, 4])
     a.function(lambda x: 2 ** x, -3.2, math.log2(YM), n=201, color="muted")
     a.function(lambda x: 2 ** (x - 1), -3.2, X1, n=201, color="accent")
     a.label((X1, YM), "2^{x-1}", pos="right", color="accent")

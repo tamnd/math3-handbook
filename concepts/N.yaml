@@ -7501,3 +7501,83 @@
   home: N10/12-area-preserving/06-apm-billiards
   prerequisites: [billiard-map, ellipse, conic-section]
   mathlib: none
+- id: quadratic-family
+  term:
+    en: quadratic family
+    vi: họ bậc hai
+  forms:
+    en: [quadratic families]
+    vi: [các họ bậc hai]
+  home: N10/13-julia-sets/01-jul-quadratic
+  prerequisites: [complex-number, polynomial, conjugacy-of-maps]
+  mathlib: none
+- id: escape-radius
+  term:
+    en: escape radius
+    vi: bán kính thoát
+  forms:
+    en: [escape radii]
+    vi: [các bán kính thoát]
+  home: N10/13-julia-sets/01-jul-quadratic
+  prerequisites: [quadratic-family, orbit]
+  mathlib: none
+- id: filled-julia-set
+  term:
+    en: filled Julia set
+    vi: tập Julia đặc
+  forms:
+    en: [filled Julia sets]
+    vi: [các tập Julia đặc]
+  home: N10/13-julia-sets/01-jul-quadratic
+  prerequisites: [quadratic-family, escape-radius, compact-set]
+  mathlib: none
+- id: julia-set
+  term:
+    en: Julia set
+    vi: tập Julia
+  forms:
+    en: [Julia sets]
+    vi: [các tập Julia]
+  home: N10/13-julia-sets/01-jul-quadratic
+  prerequisites: [filled-julia-set, boundary]
+  mathlib: none
+- id: completely-invariant
+  term:
+    en: completely invariant set
+    vi: tập bất biến hoàn toàn
+  forms:
+    en: [completely invariant, completely invariant sets]
+    vi: [bất biến hoàn toàn, các tập bất biến hoàn toàn]
+  home: N10/13-julia-sets/04-jul-properties
+  prerequisites: [invariant-set, julia-set]
+  mathlib: none
+- id: mandelbrot-set
+  term:
+    en: Mandelbrot set
+    vi: tập Mandelbrot
+  forms:
+    en: [Mandelbrot sets]
+    vi: [các tập Mandelbrot]
+  home: N10/13-julia-sets/05-jul-mandelbrot
+  prerequisites: [quadratic-family, filled-julia-set, escape-radius]
+  mathlib: none
+- id: main-cardioid
+  term:
+    en: main cardioid
+    vi: đường tim chính
+  forms:
+    en: [main cardioids]
+    vi: [các đường tim chính]
+  home: N10/13-julia-sets/05-jul-mandelbrot
+  prerequisites: [mandelbrot-set, cardioid, attracting-fixed-point]
+  mathlib: none
+- id: fatou-set
+  term:
+    en: Fatou set
+    vi: tập Fatou
+  forms:
+    en: [Fatou sets]
+    vi: [các tập Fatou]
+  home: N10/13-julia-sets/07-jul-link-n5
+  prerequisites: [julia-set, complement]
+  mathlib: none

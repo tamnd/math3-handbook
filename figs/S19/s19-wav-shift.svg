@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.79pt" height="183.04pt" viewBox="0 0 190.79 183.04">
 <!-- figure s19-wav-shift from figs/S19/s19-wav-shift.py, function shift; fig:wav-shift -->
-<metadata id="m3-figure">{"name": "s19-wav-shift", "source": "figs/S19/s19-wav-shift.py", "function": "shift", "labels": ["fig:wav-shift"], "sha256": "47947874ae6865451ae6e35e2384b9d5238d87452af107e7ba93462de2387f4f", "alt": "The graph of y = 3 sin(2(x - pi over 6)) + 1 from 0 to 2 pi. A dashed horizontal line at the height 1 is the midline. The wave rises to 4 and falls to -2. A brace from the midline up to a highest point is labelled 3, the amplitude. A wave starts at x = pi over 6 on the midline, going up, and the next one starts pi later, at 7 pi over 6."}</metadata>
+<metadata id="m3-figure">{"name": "s19-wav-shift", "source": "figs/S19/s19-wav-shift.py", "function": "shift", "labels": ["fig:wav-shift"], "sha256": "353844ba45455f66144ed7bf77099c392793fbcf5fb6310565582d8363d9624c", "alt": "The graph of y = 3 sin(2(x - pi over 6)) + 1 from 0 to 2 pi. A dashed horizontal line at the height 1 is the midline. The wave rises to 4 and falls to -2. A brace from the midline up to a highest point is labelled 3, the amplitude. A wave starts at x = pi over 6 on the midline, going up, and the next one starts pi later, at 7 pi over 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,9 +88,9 @@
 </g>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 133.68 -93.66 L 133.68 -18.74 " transform="matrix(0.995, 0, 0, -0.995, -83.506, 2.233)"/>
 <g fill="#000000">
-<use xlink:href="#glyph-0-0" x="58.791" y="60.799"/>
+<use xlink:href="#glyph-0-0" x="27.265" y="60.799"/>
 </g>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 135.67 -18.74 C 136.86 -19.33 137.66 -20.73 137.66 -22.72 L 137.66 -52.21 C 137.66 -54.21 138.46 -55.6 139.65 -56.2 C 138.46 -56.79 137.66 -58.19 137.66 -60.18 L 137.66 -89.67 C 137.66 -91.66 136.86 -93.06 135.67 -93.66 " transform="matrix(0.995, 0, 0, -0.995, -83.506, 2.233)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 103.98 -18.74 C 105.17 -19.33 105.97 -20.73 105.97 -22.72 L 105.97 -52.21 C 105.97 -54.21 106.77 -55.6 107.96 -56.2 C 106.77 -56.79 105.97 -58.19 105.97 -60.18 L 105.97 -89.67 C 105.97 -91.66 105.17 -93.06 103.98 -93.66 " transform="matrix(0.995, 0, 0, -0.995, -83.506, 2.233)"/>
 <path fill="#1f2328" d="M 31.65 95.4 C 31.65 94.47 30.9 93.72 29.96 93.72 C 29.04 93.72 28.28 94.47 28.28 95.4 C 28.28 96.33 29.04 97.09 29.96 97.09 C 30.9 97.09 31.65 96.33 31.65 95.4 Z M 31.65 95.4 "/>
 <path fill="#1f2328" d="M 109.71 95.4 C 109.71 94.47 108.95 93.72 108.02 93.72 C 107.09 93.72 106.34 94.47 106.34 95.4 C 106.34 96.33 107.09 97.09 108.02 97.09 C 108.95 97.09 109.71 96.33 109.71 95.4 Z M 109.71 95.4 "/>
 <g fill="#1f2328">

@@ -1,0 +1,12 @@
+key: klebanoff2001
+type: article
+authors: [Aaron Klebanoff]
+title: π in the Mandelbrot set
+journal: Fractals
+volume: 9
+number: 4
+year: 2001
+pages: 393-402
+doi: 10.1142/S0218348X01000828
+open: false
+note: Proves that the number of steps for 0 to escape under z^2 + c, times the square root of the distance, tends to π as c approaches the cusp 1/4 from the right, following an observation of Boll at the neck at -3/4.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.9pt" height="133.38pt" viewBox="0 0 366.9 133.38">
 <!-- figure s19-rad-squeeze from figs/S19/s19-rad-squeeze.py, function squeeze; fig:rad-squeeze -->
-<metadata id="m3-figure">{"name": "s19-rad-squeeze", "source": "figs/S19/s19-rad-squeeze.py", "function": "squeeze", "labels": ["fig:rad-squeeze"], "sha256": "63d95fd8731204ae8738211bd2d560222782a709925d5e88c6e58594155650ec", "alt": "Three panels with the same picture: the quarter of the unit circle, the point A = (1, 0), the point P on the circle at the angle x, and the point T where the ray OP meets the vertical line through A. Left: the triangle OAP is shaded. Middle: the sector OAP is shaded. Right: the triangle OAT is shaded. Each shaded shape contains the one before it."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rad-squeeze", "source": "figs/S19/s19-rad-squeeze.py", "function": "squeeze", "labels": ["fig:rad-squeeze"], "sha256": "fd450a3267e5c076adf281af0fc7649c20b90ea17d6d50640e54c271eb03dae6", "alt": "Three panels with the same picture: the quarter of the unit circle, the point A = (1, 0), the point P on the circle at the angle x, and the point T where the ray OP meets the vertical line through A. Left: the triangle OAP is shaded. Middle: the sector OAP is shaded. Right: the triangle OAT is shaded. Each shaded shape contains the one before it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <use xlink:href="#glyph-0-1" x="90.554" y="96.731"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="63.023" y="27.68"/>
+<use xlink:href="#glyph-0-2" x="69.691" y="26.721"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="98.65" y="14.732"/>
@@ -128,7 +128,7 @@
 <use xlink:href="#glyph-0-1" x="219.556" y="96.731"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="192.025" y="27.68"/>
+<use xlink:href="#glyph-0-2" x="198.693" y="26.721"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="227.652" y="14.732"/>
@@ -172,7 +172,7 @@
 <use xlink:href="#glyph-0-1" x="348.558" y="96.731"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="321.027" y="27.68"/>
+<use xlink:href="#glyph-0-2" x="327.695" y="26.721"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="356.654" y="14.732"/>

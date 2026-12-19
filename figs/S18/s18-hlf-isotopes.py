@@ -24,7 +24,8 @@ assert xs == [X(s) for _, s, _ in ATOMS]
 def fig(c):
     c.number_line(-4, 18, step=1, labels=False, size="scriptsize")
     for k in range(-4, 19, 2):
-        c.label((k, 0), f"10^{{{k}}}", pos="below", size="scriptsize", color="muted")
+        # the plutonium-239 line runs down through 10^12, so that label gets a halo
+        c.label((k, 0), f"10^{{{k}}}", pos="below", size="scriptsize", color="muted", halo=k == 12)
     for name, s, h in ATOMS:
         c.segment((X(s), 0), (X(s), h), color="muted", width=0.4)
         c.point((X(s), 0), color="series1")

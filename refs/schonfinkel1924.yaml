@@ -1,0 +1,12 @@
+key: schonfinkel1924
+type: article
+authors: [Moses Schönfinkel]
+last_names: [Schönfinkel]
+title: Über die Bausteine der mathematischen Logik
+venue: Mathematische Annalen
+volume: 92
+pages: 305-316
+year: 1924
+doi: 10.1007/BF01448013
+open: false
+note: Introduces the combinators, among them the ones now called S and K, and shows that they remove bound variables from logic. Functions of several arguments become functions of one argument that return functions.

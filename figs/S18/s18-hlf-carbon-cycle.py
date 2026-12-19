@@ -15,7 +15,7 @@ assert len({(x, y) for x, y, _ in BOXES.values()}) == len(BOXES)
 @figure("s18-hlf-carbon-cycle", size=(FULL * 0.95, 1.7), aspect="equal", alt="A diagram. Wavy rays from space point at a box: air, carbon-14 is made. An arrow goes down to a box: plant takes in carbon. An arrow goes right to a box: animal eats the plant. An arrow goes right to a box: after death, no intake. An arrow goes up to a box: carbon-14 decays, half-life 5730 years.")
 def fig(c):
     for x, y, words in BOXES.values():
-        w = W + 2.6 if "decays" in words else W
+        w = W + 3.1 if "decays" in words else W  # room for the long text
         c.rounded_rect(x - w / 2, y - HH / 2, x + w / 2, y + HH / 2, 0.15, color="muted")
         c.text((x, y), words, size="footnotesize")
     c.arrow((0, 2 - HH / 2), (0, HH / 2), color="series1")

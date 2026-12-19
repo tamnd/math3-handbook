@@ -758,6 +758,34 @@ P3 Chapter 8 (large deviations and Cramér's theorem) chose these words. The reg
 | geometric random variable | biến ngẫu nhiên hình học |
 | plain estimate, relative error | ước lượng thông thường, sai số tương đối |
 
+P3 Chapter 9 (conditional expectation) chose these words. The registry gives xác suất có điều kiện theo σ-đại số, độc lập có điều kiện, hạch xác suất, phân phối có điều kiện chính quy and phép phân rã độ đo.
+
+| English | Vietnamese |
+|---|---|
+| conditional expectation given $\mathcal{G}$, given $Y = y$ | kỳ vọng có điều kiện theo $\mathcal{G}$, khi biết $Y = y$ (as in P1 Chapter 8) |
+| $\mathcal{G}$-measurable | $\mathcal{G}$-đo được |
+| version | phiên bản |
+| tower rule | quy tắc tháp |
+| taking out what is known | lấy ra phần đã biết |
+| best guess in mean square | dự đoán tốt nhất theo bình phương trung bình |
+| root mean square error | căn sai số bình phương trung bình |
+| level of information | mức thông tin |
+| coarser partition, cell | phân hoạch thô hơn, ô |
+| dyadic interval | khoảng nhị phân |
+| paradox of Borel and Kolmogorov, great circle | nghịch lý Borel-Kolmogorov, đường tròn lớn |
+| coin with a random bias | đồng xu có độ lệch ngẫu nhiên |
+| prior, posterior | tiên nghiệm, hậu nghiệm |
+| rule of succession | quy tắc kế tiếp |
+| exchangeable | hoán đổi được |
+| Schur complement | phần bù Schur |
+| Kalman filter, Kalman gain, innovation | bộ lọc Kalman, hệ số Kalman, phần đổi mới |
+| prediction step, update step | bước dự đoán, bước cập nhật |
+| measurement noise, state noise | nhiễu đo, nhiễu trạng thái |
+| binned sample, bin | mẫu chia ô, ô |
+| affine | afin (as in P3 Chapter 8) |
+| strongly measurable | đo được mạnh |
+| in the wide sense (Doob) | theo nghĩa rộng |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -1147,3 +1175,28 @@ A6 Chapter 8 (tensor, symmetric and exterior algebras) chose these words. The re
 | central, central idempotent | nằm trong tâm, lũy đẳng nằm trong tâm |
 | universal enveloping algebra | đại số bao phổ dụng |
 | Koszul complex | phức Koszul |
+
+A6 Chapter 9 (chain conditions, length and the Krull-Schmidt theorem) chose these words. The registry gives môđun Artin, môđun có độ dài hữu hạn, độ dài của môđun, môđun không phân tích được, vành địa phương, định lý Krull-Schmidt, môđun Noether, vành Artin, dãy hợp thành, nhân tử hợp thành, dãy tương đương, vành tự đồng cấu and nhóm Prüfer.
+
+| English | Vietnamese |
+|---|---|
+| chain, ascending chain, descending chain | dây chuyền, dây chuyền tăng, dây chuyền giảm (as in A4) |
+| the chain stops | dây chuyền dừng |
+| chain condition | điều kiện dây chuyền |
+| left / right Noetherian, left / right Artinian | Noether trái / phải, Artin trái / phải |
+| factor (of a chain), simple factors | thương, các thương đơn |
+| refinement | dây chuyền làm mịn (as làm mịn in A3) |
+| Zassenhaus lemma for modules | bổ đề Zassenhaus cho môđun |
+| additive (length) | cộng tính |
+| Fitting's lemma, Fitting decomposition | bổ đề Fitting, phân tích Fitting |
+| decomposition, decompose | phân tích, cách phân tích |
+| split (a module into pieces) | tách thành |
+| pieces | các mảnh |
+| nilpotent or invertible | lũy linh hoặc khả nghịch |
+| non-unit | phần tử không khả nghịch |
+| exchange lemma, exchange argument | bổ đề trao đổi, lập luận trao đổi |
+| projection along $M'$ | phép chiếu dọc theo $M'$ |
+| cancellation | luật giản ước |
+| groups with operators | nhóm có toán tử |
+| Krull-Schmidt-Azumaya theorem | định lý Krull-Schmidt-Azumaya |
+| trial division | phép chia thử |

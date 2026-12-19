@@ -27,7 +27,10 @@ assert meet_line(B, 2.0, A, END) == []
 def frame(cv, mark=r"30^\circ"):
     cv.segment(A, END, color="ink")
     cv.segment(A, B, color="ink")
-    cv.angle(A, END, B, label=mark, r=14 if mark else 9)
+    cv.angle(A, END, B, r=14 if mark else 9)
+    if mark:
+        # the label of the angle goes on its own, a little above the lower arm, so that it does not sit on it
+        cv.label(A, mark, pos=17, gap=16)
     cv.point(A, "A", pos="below left")
     cv.point(B, "B", pos="above")
 

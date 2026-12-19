@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.27pt" height="105.99pt" viewBox="0 0 351.27 105.99">
 <!-- figure s19-hgt-elevation from figs/S19/s19-hgt-figs.py, function elevation; fig:hgt-elevation -->
-<metadata id="m3-figure">{"name": "s19-hgt-elevation", "source": "figs/S19/s19-hgt-figs.py", "function": "elevation", "labels": ["fig:hgt-elevation"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "Two panels. In the first, an eye 1.6 m above the ground looks at the top of a tree 25 m away. The dashed horizontal line through the eye and the line of sight make the angle of elevation 32 degrees. In the second, an observer on a cliff 80 m high looks down at a boat. The horizontal line at the top of the cliff and the line of sight make the angle of depression 12 degrees. At the boat, the horizontal line and the line of sight make the angle of elevation 12 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-elevation", "source": "figs/S19/s19-hgt-figs.py", "function": "elevation", "labels": ["fig:hgt-elevation"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "Two panels. In the first, an eye 1.6 m above the ground looks at the top of a tree 25 m away. The dashed horizontal line through the eye and the line of sight make the angle of elevation 32 degrees. In the second, an observer on a cliff 80 m high looks down at a boat. The horizontal line at the top of the cliff and the line of sight make the angle of depression 12 degrees. At the boat, the horizontal line and the line of sight make the angle of elevation 12 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

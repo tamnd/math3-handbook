@@ -1,0 +1,9 @@
+title: "Phép tính lambda như một mô hình tính toán"
+budget: 23
+concepts: [lambda-term, lambda-free-variable, alpha-equivalence, beta-reduction, beta-redex, beta-normal-form, church-rosser-theorem, church-numeral, fixed-point-combinator, lambda-definable, combinator]
+figures: [f5-lcalc-opening, f5-lcalc-tree, f5-lcalc-reduction-graph, f5-lcalc-diamond, f5-lcalc-numerals, f5-lcalc-y, f5-lcalc-factorial, f5-lcalc-ski]
+sources: [church1932, kleenerosser1935, churchrosser1936, church1936a, kleene1936a, turing1937a, church1941, schonfinkel1924, curry1930, curry1958, takahashi1995, barendregt1984, hindley2008, mathlib2026]
+source: content/F5-computability/05-lambda-calculus/chapter.yaml
+source_hash: "ed1c9769"
+translator: agent
+reviewed_by: ""

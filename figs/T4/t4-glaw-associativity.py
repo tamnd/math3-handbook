@@ -80,7 +80,7 @@ def assoc(a, b):
         c.view(-2.1, 2.8, -3.5, 3.5)
         c.segment((-2.0, 0), (2.5, 0), color="muted", width=0.4)
         c.curve(branch(2.4))
-        c.point(P, "P", pos="right")
+        c.point(P, "P", pos="above right")
         c.point(Q, "Q", pos="above")
         c.point(R, "R", pos="below right")
         c.helper(X, SUM)
@@ -99,7 +99,7 @@ def assoc(a, b):
     b.point(QRs, "Q * R", pos="below left")
     b.point(QR)
     b.label(QR, "Q + R", pos="right", gap=10)
-    b.point(Y, "Y", pos="left")
+    b.point(Y, "Y", pos="below left")
     b.point(SUM, r=2.8)
     b.label(SUM, "P + (Q + R)", pos="above left", gap=4)
     b.caption = "First Q + R"

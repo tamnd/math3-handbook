@@ -22,7 +22,7 @@ def reference(a):
     sweep(a, 150, r=0.22)
     a.label(P(75, 0.38), "150^\\circ", color="accent", size="footnotesize")
     a.angle((0, 0), p150, (-1, 0), r=26, color="ink")
-    a.label(P(166, 0.72), "30^\\circ", size="footnotesize")
+    a.label(P(168, 0.56), "30^\\circ", size="footnotesize")
     a.segment(p150, p30, color="muted", dash="dotted")
     a.point(p150, "P", pos="above left")
     a.point(p30, "Q", pos="above right", color="muted")

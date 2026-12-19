@@ -9,10 +9,19 @@ assert len(XS) == 13 and XS[0] == -3 and XS[-1] == 3
 assert abs(2 ** 0.5 - 1.41421356) < 1e-8 and 2 ** 3 == 8
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-expf-table", size=(FULL, 2.1), panels=2, aspect="auto", alt="Two graphs side by side. Left: thirteen separate dots at the heights 2 to the x for x = -3, -2.5, up to 3, from 0.125 up to 8, rising more and more steeply. Right: the same dots joined by one smooth rising curve, the graph of y = 2 to the x.")
 def table(a, b):
     for p in (a, b):
-        p.axes(-3.3, 3.3, 0, 8.6, xticks=[-3, -2, -1, 1, 2, 3], yticks=[1, 2, 4, 8])
+        halo_axes(p, -3.3, 3.3, 0, 8.6, xticks=[-3, -2, -1, 1, 2, 3], yticks=[1, 2, 4, 8])
     for x in XS:
         a.point((x, 2 ** x), color="accent")
     a.caption = "whole numbers and halves"

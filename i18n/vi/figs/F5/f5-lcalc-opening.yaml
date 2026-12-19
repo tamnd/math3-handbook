@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-lcalc-opening.py in Vietnamese.
+"register programs": "chương trình thanh ghi"
+"Turing machines": "máy Turing"
+"partial recursive functions": "hàm đệ quy bộ phận"
+"λ-calculus": "phép tính λ"
+"Chapter 2: the registers on a tape": "Chương 2: các thanh ghi trên một băng"
+"Chapter 2: the tape in registers": "Chương 2: băng trong các thanh ghi"
+"compiler": "trình biên dịch"
+"normal form": "dạng chuẩn"
+"a term for each function": "một hạng thức cho mỗi hàm"
+"a search for the normal form": "tìm kiếm dạng chuẩn"

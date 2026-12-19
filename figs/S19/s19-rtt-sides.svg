@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.96pt" height="135.95pt" viewBox="0 0 371.96 135.95">
 <!-- figure s19-rtt-sides from figs/S19/s19-rtt-figs.py, function sides; fig:rtt-sides -->
-<metadata id="m3-figure">{"name": "s19-rtt-sides", "source": "figs/S19/s19-rtt-figs.py", "function": "sides", "labels": ["fig:rtt-sides"], "sha256": "a6b6b363f20d855912e041abf6f23efe4781a006b7d7f8598e9191ca30b6172d", "alt": "Two copies of a right triangle ABC with the right angle at C. In the first, the angle A is marked, the side a = BC is called opposite and the side b = AC adjacent. In the second, the angle B is marked, and the names change: b is opposite and a is adjacent. The hypotenuse c is the same in both."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rtt-sides", "source": "figs/S19/s19-rtt-figs.py", "function": "sides", "labels": ["fig:rtt-sides"], "sha256": "9567574cbed535e00a7bf66f042562b97f515a86beea276e4922ec41df9b1644", "alt": "Two copies of a right triangle ABC with the right angle at C. In the first, the angle A is marked, the side a = BC is called opposite and the side b = AC adjacent. In the second, the angle B is marked, and the names change: b is opposite and a is adjacent. The hypotenuse c is the same in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

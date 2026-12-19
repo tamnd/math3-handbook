@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.95pt" height="114.71pt" viewBox="0 0 350.95 114.71">
 <!-- figure f5-murec-search from figs/F5/f5-murec-search.py, function search; fig:murec-search -->
-<metadata id="m3-figure">{"name": "f5-murec-search", "source": "figs/F5/f5-murec-search.py", "function": "search", "labels": ["fig:murec-search"], "sha256": "2a71bb8bd69ce8aafa3bc61f411a8babb6d3f20df0006707eb9170ba5d5a7295", "alt": "Two rows of cells. Above, for y = 0, 1, 2, 3 the values 10, 7, 2 and 0 of (x + 1) minus (y + 1) squared at x = 10; the cell 0 at y = 3 is shaded and an arrow says the search stops: the value is 3. Below, for y = 0, 1, 2 the values 2, undefined, 0; the search stops at y = 1 and waits for ever, so the value is undefined although the function is 0 at y = 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-murec-search", "source": "figs/F5/f5-murec-search.py", "function": "search", "labels": ["fig:murec-search"], "sha256": "8cf9ed6c2d546b99ebbb009a454f06f136bc6d4135e312122a1711b3a13abb5b", "alt": "Two rows of cells. Above, for y = 0, 1, 2, 3 the values 10, 7, 2 and 0 of (x + 1) minus (y + 1) squared at x = 10; the cell 0 at y = 3 is shaded and an arrow says the search stops: the value is 3. Below, for y = 0, 1, 2 the values 2, undefined, 0; the search stops at y = 1 and waits for ever, so the value is undefined although the function is 0 at y = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

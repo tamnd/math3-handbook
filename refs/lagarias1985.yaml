@@ -1,0 +1,13 @@
+key: lagarias1985
+type: article
+authors: [Jeffrey C. Lagarias]
+last_names: [Lagarias]
+title: The 3x + 1 problem and its generalizations
+venue: The American Mathematical Monthly
+volume: "92"
+number: "1"
+pages: 3-23
+year: 1985
+doi: 10.1080/00029890.1985.11971528
+open: false
+note: A survey of the Collatz problem, the map that halves an even number and sends an odd n to 3n + 1, with its history, the heuristic that trajectories shrink on average, and generalizations, among them Conway's proof that a related class of problems is undecidable.

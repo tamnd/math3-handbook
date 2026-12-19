@@ -1,0 +1,12 @@
+key: shishikura1998
+type: article
+authors: [Mitsuhiro Shishikura]
+title: The Hausdorff dimension of the boundary of the Mandelbrot set and Julia sets
+journal: Annals of Mathematics
+volume: 147
+number: 2
+year: 1998
+pages: 225-267
+doi: 10.2307/121009
+open: false
+note: Proves that the boundary of the Mandelbrot set has Hausdorff dimension 2, and that for a dense set of c in that boundary the Julia set has dimension 2.

@@ -2542,3 +2542,40 @@
     vi: định lý Sanov
   home: P3/08-large-deviations/06-ldev-sanov
   prerequisites: [relative-entropy, large-deviation-principle, method-of-types]
+- id: conditional-probability-given-sigma-algebra
+  term:
+    en: conditional probability given a σ-algebra
+    vi: xác suất có điều kiện theo σ-đại số
+  home: P3/09-conditional-expectations/04-cexp-probability
+  prerequisites: [conditional-expectation-sigma-algebra, conditional-probability]
+- id: conditional-independence
+  term:
+    en: conditionally independent
+    vi: độc lập có điều kiện
+  home: P3/09-conditional-expectations/05-cexp-conditional-independence
+  prerequisites: [conditional-probability-given-sigma-algebra, independent-sigma-algebras]
+  mathlib: ProbabilityTheory.CondIndep
+- id: probability-kernel
+  term:
+    en: probability kernel
+    vi: hạch xác suất
+  forms:
+    en: [probability kernels]
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [probability-measure, measurable-function]
+  mathlib: ProbabilityTheory.Kernel
+- id: regular-conditional-distribution
+  term:
+    en: regular conditional law
+    vi: phân phối có điều kiện chính quy
+  forms:
+    en: [regular conditional laws, regular conditional distribution]
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [probability-kernel, conditional-probability-given-sigma-algebra]
+  mathlib: ProbabilityTheory.condDistrib
+- id: disintegration-of-measure
+  term:
+    en: disintegration
+    vi: phép phân rã độ đo
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [regular-conditional-distribution, product-measure]

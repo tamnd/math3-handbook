@@ -1,0 +1,11 @@
+key: lam2001
+type: book
+authors: [T. Y. Lam]
+title: A First Course in Noncommutative Rings
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 131
+year: 2001
+doi: 10.1007/978-1-4419-8616-0
+open: false
+note: A graduate text on rings that are not commutative. It covers the Jacobson radical, semisimple and Artinian rings, representations of groups, local and semilocal rings, and the Krull-Schmidt theorem.

@@ -1,0 +1,11 @@
+key: fatou1919
+type: article
+authors: [Pierre Fatou]
+title: Sur les équations fonctionnelles
+journal: Bulletin de la Société Mathématique de France
+volume: 47
+year: 1919
+pages: 161-271
+doi: 10.24033/bsmf.998
+open: true
+note: The first of three parts, continued in volume 48 (1920). Fatou's theory of iteration of rational maps, written at the same time as Julia's. Proves that every attracting cycle attracts a critical point, and that the Julia set is connected or a Cantor set according to the fate of the critical points.

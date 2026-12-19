@@ -1,0 +1,13 @@
+key: brooks1981
+type: incollection
+authors: [Robert Brooks, J. Peter Matelski]
+title: The dynamics of 2-generator subgroups of PSL(2, C)
+booktitle: "Riemann Surfaces and Related Topics: Proceedings of the 1978 Stony Brook Conference"
+series: Annals of Mathematics Studies
+volume: 97
+publisher: Princeton University Press
+year: 1981
+pages: 65-72
+doi: 10.1515/9781400881550-007
+open: false
+note: A study of discrete groups of Möbius maps that contains a computer picture of the set of c for which z^2 + c has a stable cycle, the first published picture of the Mandelbrot set.

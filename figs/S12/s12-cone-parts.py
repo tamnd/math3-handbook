@@ -44,6 +44,6 @@ def parts(c):
     rim, apex = cone(c, (0.0, 0.0, 0.0), 1.2, H, o=OC)
     height(c, (0, 0, H), (0, 0, 0), OC, (-0.5, 0, 0))
     c.segment(proj((0, 0, 0), OC), proj((1.2, 0, 0), OC), color="ink", width=0.6)
-    c.label((proj((0, 0, 0), OC) + proj((1.2, 0, 0), OC)) / 2, "r", pos="below")
+    c.label((proj((0, 0, 0), OC) + proj((1.2, 0, 0), OC)) / 2, "r", pos="above")
     for o, t in ((0.0, "(a)"), (OB[0], "(b)"), (OC[0], "(c)")):
         c.label((o, -1.5), t, pos="center", math=False)

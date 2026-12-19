@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.61pt" height="157.97pt" viewBox="0 0 301.61 157.97">
 <!-- figure s18-xeq-opening from figs/S18/s18-xeq-opening.py, function opening; fig:xeq-opening -->
-<metadata id="m3-figure">{"name": "s18-xeq-opening", "source": "figs/S18/s18-xeq-opening.py", "function": "opening", "labels": ["fig:xeq-opening"], "sha256": "4740cbc66363f7b8ed54aac321fc89997ed8ab6ec20a40fd3bbbd3fb4877b48d", "alt": "A rising curve y = 3 times 2 to the x, starting near the x-axis on the left. A horizontal line at height 50 meets it once, at x about 4.059. The point (4, 48) is a little below the line, and the curve passes above the line before x = 5."}</metadata>
+<metadata id="m3-figure">{"name": "s18-xeq-opening", "source": "figs/S18/s18-xeq-opening.py", "function": "opening", "labels": ["fig:xeq-opening"], "sha256": "434e1276346d2e2aeee3d7ac597bc25fd8275a70a7ad61e20a1b0dd9b4676a31", "alt": "A rising curve y = 3 times 2 to the x, starting near the x-axis on the left. A horizontal line at height 50 meets it once, at x about 4.059. The point (4, 48) is a little below the line, and the curve passes above the line before x = 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,31 +99,40 @@
 <path fill="none" stroke-width="0.797" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 213.23 -143.01 L 213.23 -54 " transform="matrix(0.999, 0, 0, -0.999, -1.716, 2.329)"/>
 <path fill="#1f2328" d="M 210.49 59.83 C 210.49 58.89 209.73 58.14 208.8 58.14 C 207.86 58.14 207.11 58.89 207.11 59.83 C 207.11 60.76 207.86 61.52 208.8 61.52 C 209.73 61.52 210.49 60.76 210.49 59.83 Z M 210.49 59.83 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 214.92 -54 C 214.92 -53.06 214.16 -52.31 213.23 -52.31 C 212.29 -52.31 211.53 -53.06 211.53 -54 C 211.53 -54.94 212.29 -55.69 213.23 -55.69 C 214.16 -55.69 214.92 -54.94 214.92 -54 Z M 214.92 -54 " transform="matrix(0.999, 0, 0, -0.999, -1.716, 2.329)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 298.24 141.65 L 292.4 141.65 C 291.86 141.65 291.41 142.1 291.41 142.64 L 291.41 147.66 C 291.41 148.21 291.86 148.66 292.4 148.66 L 298.24 148.66 C 298.79 148.66 299.24 148.21 299.24 147.66 L 299.24 142.64 C 299.24 142.1 298.79 141.65 298.24 141.65 Z M 298.24 141.65 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="292.901" y="147.075"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 41.23 3.95 L 35.39 3.95 C 34.84 3.95 34.4 4.39 34.4 4.94 L 34.4 11.96 C 34.4 12.51 34.84 12.95 35.39 12.95 L 41.23 12.95 C 41.77 12.95 42.22 12.51 42.22 11.96 L 42.22 4.94 C 42.22 4.39 41.77 3.95 41.23 3.95 Z M 41.23 3.95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="35.893" y="9.367"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.43 147.93 L 82.73 147.93 C 82.18 147.93 81.74 148.38 81.74 148.93 L 81.74 154.77 C 81.74 155.32 82.18 155.77 82.73 155.77 L 87.43 155.77 C 87.98 155.77 88.43 155.32 88.43 154.77 L 88.43 148.93 C 88.43 148.38 87.98 147.93 87.43 147.93 Z M 87.43 147.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="83.232" y="154.261"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 128.68 147.93 L 123.98 147.93 C 123.43 147.93 122.99 148.38 122.99 148.93 L 122.99 154.79 C 122.99 155.34 123.43 155.79 123.98 155.79 L 128.68 155.79 C 129.23 155.79 129.68 155.34 129.68 154.79 L 129.68 148.93 C 129.68 148.38 129.23 147.93 128.68 147.93 Z M 128.68 147.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="124.48" y="154.277"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 169.93 147.93 L 165.23 147.93 C 164.68 147.93 164.23 148.38 164.23 148.93 L 164.23 154.86 C 164.23 155.4 164.68 155.85 165.23 155.85 L 169.93 155.85 C 170.48 155.85 170.92 155.4 170.92 154.86 L 170.92 148.93 C 170.92 148.38 170.48 147.93 169.93 147.93 Z M 169.93 147.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="165.728" y="154.277"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 211.15 147.93 L 206.45 147.93 C 205.9 147.93 205.46 148.38 205.46 148.93 L 205.46 154.79 C 205.46 155.34 205.9 155.79 206.45 155.79 L 211.15 155.79 C 211.7 155.79 212.14 155.34 212.14 154.79 L 212.14 148.93 C 212.14 148.38 211.7 147.93 211.15 147.93 Z M 211.15 147.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="206.948" y="154.277"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 252.39 147.93 L 247.7 147.93 C 247.15 147.93 246.7 148.38 246.7 148.93 L 246.7 154.87 C 246.7 155.42 247.15 155.86 247.7 155.86 L 252.39 155.86 C 252.95 155.86 253.39 155.42 253.39 154.87 L 253.39 148.93 C 253.39 148.38 252.95 147.93 252.39 147.93 Z M 252.39 147.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="248.196" y="154.285"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 40.07 96.74 L 31.67 96.74 C 31.12 96.74 30.67 97.18 30.67 97.73 L 30.67 103.68 C 30.67 104.23 31.12 104.68 31.67 104.68 L 40.07 104.68 C 40.61 104.68 41.06 104.23 41.06 103.68 L 41.06 97.73 C 41.06 97.18 40.61 96.74 40.07 96.74 Z M 40.07 96.74 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="32.165" y="103.095"/>
 <use xlink:href="#glyph-1-4" x="35.866" y="103.095"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 40.07 52.29 L 31.67 52.29 C 31.12 52.29 30.67 52.74 30.67 53.29 L 30.67 59.23 C 30.67 59.78 31.12 60.23 31.67 60.23 L 40.07 60.23 C 40.61 60.23 41.06 59.78 41.06 59.23 L 41.06 53.29 C 41.06 52.74 40.61 52.29 40.07 52.29 Z M 40.07 52.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="32.165" y="58.648"/>
 <use xlink:href="#glyph-1-5" x="35.866" y="58.648"/>

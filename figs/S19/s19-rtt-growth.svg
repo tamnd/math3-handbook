@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.9pt" height="182.95pt" viewBox="0 0 355.9 182.95">
 <!-- figure s19-rtt-growth from figs/S19/s19-rtt-figs.py, function growth; fig:rtt-growth -->
-<metadata id="m3-figure">{"name": "s19-rtt-growth", "source": "figs/S19/s19-rtt-figs.py", "function": "growth", "labels": ["fig:rtt-growth"], "sha256": "a6b6b363f20d855912e041abf6f23efe4781a006b7d7f8598e9191ca30b6172d", "alt": "Left: a segment OX of length 1 with a vertical line l at X. Two rays from O at the angles A and B, with A smaller, meet l at P and Q; P is lower than Q. Right: the graphs of the sine, rising from 0 to 1, and of the cosine, falling from 1 to 0, for angles from 0 to 90 degrees. They cross at 45 degrees at the height about 0.71."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rtt-growth", "source": "figs/S19/s19-rtt-figs.py", "function": "growth", "labels": ["fig:rtt-growth"], "sha256": "9567574cbed535e00a7bf66f042562b97f515a86beea276e4922ec41df9b1644", "alt": "Left: a segment OX of length 1 with a vertical line l at X. Two rays from O at the angles A and B, with A smaller, meet l at P and Q; P is lower than Q. Right: the graphs of the sine, rising from 0 to 1, and of the cosine, falling from 1 to 0, for angles from 0 to 90 degrees. They cross at 45 degrees at the height about 0.71."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,14 +117,14 @@
 <use xlink:href="#glyph-0-0" x="42.604" y="144.702"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.51 -146.58 L 65.51 -146.1 L 65.48 -145.62 L 65.48 -145.11 L 65.43 -144.62 L 65.4 -144.14 L 65.34 -143.66 L 65.28 -143.15 L 65.2 -142.67 L 65.14 -142.19 L 65.05 -141.71 L 64.94 -141.23 L 64.83 -140.74 L 64.71 -140.26 L 64.6 -139.81 L 64.46 -139.32 L 64.32 -138.84 L 64.18 -138.39 L 64.01 -137.91 L 63.84 -137.45 L 63.67 -137 L 63.47 -136.55 L 63.3 -136.09 L 63.07 -135.64 " transform="matrix(1, 0, 0, -1, -25.215, 1.201)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="29.823" y="139.897"/>
-</g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 53.55 -146.58 L 53.55 -146.07 L 53.52 -145.53 L 53.46 -145.02 L 53.41 -144.48 L 53.29 -143.97 L 53.21 -143.43 L 53.07 -142.93 L 52.92 -142.41 L 52.75 -141.93 L 52.55 -141.42 L 52.36 -140.94 L 52.13 -140.46 L 51.9 -139.98 L 51.62 -139.52 L 51.36 -139.07 L 51.05 -138.64 L 50.74 -138.22 L 50.43 -137.79 L 50.09 -137.4 L 49.72 -137 L 48.98 -136.26 L 48.56 -135.9 " transform="matrix(1, 0, 0, -1, -25.215, 1.201)"/>
 <path fill="#1f2328" d="M 16.07 147.74 C 16.07 146.8 15.31 146.05 14.38 146.05 C 13.44 146.05 12.68 146.8 12.68 147.74 C 12.68 148.68 13.44 149.43 14.38 149.43 C 15.31 149.43 16.07 148.68 16.07 147.74 Z M 16.07 147.74 "/>
 <path fill="#1f2328" d="M 116.33 147.74 C 116.33 146.8 115.57 146.05 114.64 146.05 C 113.7 146.05 112.95 146.8 112.95 147.74 C 112.95 148.68 113.7 149.43 114.64 149.43 C 115.57 149.43 116.33 148.68 116.33 147.74 Z M 116.33 147.74 "/>
 <path fill="#1f2328" d="M 116.33 101.01 C 116.33 100.07 115.57 99.32 114.64 99.32 C 113.7 99.32 112.95 100.07 112.95 101.01 C 112.95 101.95 113.7 102.7 114.64 102.7 C 115.57 102.7 116.33 101.95 116.33 101.01 Z M 116.33 101.01 "/>
 <path fill="#1f2328" d="M 116.33 28.27 C 116.33 27.33 115.57 26.57 114.64 26.57 C 113.7 26.57 112.95 27.33 112.95 28.27 C 112.95 29.2 113.7 29.96 114.64 29.96 C 115.57 29.96 116.33 29.2 116.33 28.27 Z M 116.33 28.27 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="29.5" y="135.743"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="3.486" y="150.645"/>
 </g>

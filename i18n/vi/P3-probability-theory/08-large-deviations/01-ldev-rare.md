@@ -1,7 +1,7 @@
 ---
 title: Các biến cố hiếm giảm theo hàm mũ
 source: content/P3-probability-theory/08-large-deviations/01-ldev-rare.md
-source_hash: "885b5d84"
+source_hash: "8cbcf593"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này tính chính xác đuôi $\mathbb{P}(S_n \ge xn)$ của số lần ra
 
 ## Đồng xu ở xa kỳ vọng
 
-Cho $S_n$ là số lần ra mặt ngửa trong $n$ lần tung một đồng xu cân đối, nên $\mathbb{P}(S_n = k) = \binom{n}{k} 2^{-n}$. Đuôi $\mathbb{P}(S_n \ge xn)$ là một tổng hữu hạn, nhưng với $n$ lớn, các số hạng của nó nhỏ hơn nhiều so với các số dấu phẩy động nhỏ nhất. Hàm Go `BinomialTail` cộng các lôgarit của các số hạng, tính tương đối so với số hạng lớn nhất, nên nó giữ được toàn bộ độ chính xác tương đối. Với $x = 0.6$, hàm này cho bảng sau. Cột “chuẩn” là xấp xỉ $1 - \Phi(2(x - \frac12)\sqrt{n})$ của định lý giới hạn trung tâm, và cột “Chernoff” là cận của @ex:lln-chernoff-coin.
+Cho $S_n$ là số lần ra mặt ngửa trong $n$ lần tung một đồng xu cân đối, nên $\mathbb{P}(S_n = k) = \binom{n}{k} 2^{-n}$. Đuôi $\mathbb{P}(S_n \ge xn)$ là một tổng hữu hạn, nhưng với $n$ lớn, các số hạng của nó nhỏ hơn nhiều so với các số dấu phẩy động nhỏ nhất. Hàm Go `BinomialTail` cộng các lôgarit của các số hạng, tính tương đối so với số hạng lớn nhất, nên nó giữ được toàn bộ độ chính xác tương đối. Với $x = 0.6$, hàm này cho bảng sau. Hàng “chuẩn” là xấp xỉ $1 - \Phi(2(x - \frac12)\sqrt{n})$ của định lý giới hạn trung tâm, và hàng “Chernoff” là cận của @ex:lln-chernoff-coin.
 
 | $n$ | $10$ | $50$ | $100$ | $200$ | $500$ | $1000$ |
 | --- | --- | --- | --- | --- | --- | --- |

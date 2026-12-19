@@ -15,12 +15,12 @@ chapters:
   - 06-characteristic-functions
   - 07-lindeberg-feller
   - 08-large-deviations
-  - 09-conditional-expectation
+  - 09-conditional-expectations
   - 10-martingales
   - 11-martingale-convergence
   - 12-markov-processes
   - 13-brownian-motion
 source: content/P3-probability-theory/volume.yaml
-source_hash: "945f6b2d"
+source_hash: "7bcff539"
 translator: agent
 reviewed_by: ""

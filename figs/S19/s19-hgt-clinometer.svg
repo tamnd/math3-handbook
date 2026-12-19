@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.56pt" height="170.26pt" viewBox="0 0 226.56 170.26">
 <!-- figure s19-hgt-clinometer from figs/S19/s19-hgt-figs.py, function clinometer; fig:hgt-clinometer -->
-<metadata id="m3-figure">{"name": "s19-hgt-clinometer", "source": "figs/S19/s19-hgt-figs.py", "function": "clinometer", "labels": ["fig:hgt-clinometer"], "sha256": "3c996d89746ddf6c5d6da6aa0e1381b544ac9e536a7bd3a4b2bd7704774bcc37", "alt": "A protractor is tilted so that its straight edge points along the line of sight, at the angle alpha above the horizontal. A thread with a small weight hangs straight down from the centre of the protractor. The thread and the 90 degree mark of the protractor make the angle alpha."}</metadata>
+<metadata id="m3-figure">{"name": "s19-hgt-clinometer", "source": "figs/S19/s19-hgt-figs.py", "function": "clinometer", "labels": ["fig:hgt-clinometer"], "sha256": "2bdf8c213f7cbe7d0bafc760e077d2ce33e3f57976c53914d060d3535b890137", "alt": "A protractor is tilted so that its straight edge points along the line of sight, at the angle alpha above the horizontal. A thread with a small weight hangs straight down from the centre of the protractor. The thread and the 90 degree mark of the protractor make the angle alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

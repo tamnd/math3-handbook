@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.47pt" height="197.44pt" viewBox="0 0 197.47 197.44">
 <!-- figure s19-idn-opening from figs/S19/s19-idn-opening.py, function opening; fig:idn-opening -->
-<metadata id="m3-figure">{"name": "s19-idn-opening", "source": "figs/S19/s19-idn-opening.py", "function": "opening", "labels": ["fig:idn-opening"], "sha256": "b0672e2fb74d60bf5984fe10211abda55a95d7544f751f52a37cc13cfc28d259", "alt": "The unit circle with the point P(t) in the second quadrant. A right triangle has the vertices O, the point (cos t, 0) on the negative x-axis, and P(t). Its horizontal leg has the length |cos t|, its vertical leg has the length |sin t|, and its hypotenuse OP has the length 1."}</metadata>
+<metadata id="m3-figure">{"name": "s19-idn-opening", "source": "figs/S19/s19-idn-opening.py", "function": "opening", "labels": ["fig:idn-opening"], "sha256": "425fd04a055daea34970ed40f7548af1a0f28c8c4947f373e54a0a217a5ad622", "alt": "The unit circle with the point P(t) in the second quadrant. A right triangle has the vertices O, the point (cos t, 0) on the negative x-axis, and P(t). Its horizontal leg has the length |cos t|, its vertical leg has the length |sin t|, and its hypotenuse OP has the length 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,18 +125,18 @@
 <use xlink:href="#glyph-2-0" x="72.066" y="118.091"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="23.221" y="90.402"/>
+<use xlink:href="#glyph-2-0" x="46.622" y="98.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="25.805" y="90.402"/>
-<use xlink:href="#glyph-3-3" x="28.517" y="90.402"/>
-<use xlink:href="#glyph-3-4" x="30.402" y="90.402"/>
+<use xlink:href="#glyph-3-2" x="49.207" y="98.657"/>
+<use xlink:href="#glyph-3-3" x="51.919" y="98.657"/>
+<use xlink:href="#glyph-3-4" x="53.803" y="98.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="35.33" y="90.402"/>
+<use xlink:href="#glyph-2-1" x="58.732" y="98.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="37.437" y="90.402"/>
+<use xlink:href="#glyph-2-0" x="60.839" y="98.657"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="91" y="117.587"/>

@@ -1,0 +1,11 @@
+key: mandelbrot1980
+type: article
+authors: [Benoit B. Mandelbrot]
+title: "Fractal aspects of the iteration of z ↦ λz(1 − z) for complex λ and z"
+journal: Annals of the New York Academy of Sciences
+volume: 357
+year: 1980
+pages: 249-259
+doi: 10.1111/j.1749-6632.1980.tb29690.x
+open: false
+note: Computer pictures of the set of parameters for which the critical orbit of the logistic map in the complex plane stays bounded, the set now named after Mandelbrot, with its cardioid and attached discs.

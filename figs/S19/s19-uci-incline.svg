@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.1pt" height="168.89pt" viewBox="0 0 287.1 168.89">
 <!-- figure s19-uci-incline from figs/S19/s19-uci-incline.py, function incline; fig:uci-incline -->
-<metadata id="m3-figure">{"name": "s19-uci-incline", "source": "figs/S19/s19-uci-incline.py", "function": "incline", "labels": ["fig:uci-incline"], "sha256": "e35de44cf8602e3392fb335d31ff131760cd5696f11a29c88751d4ee13d57a24", "alt": "Axes with two lines. The line y = x/2 + 1 crosses the x-axis at -2 and climbs gently; the angle from the positive x-direction to the line is alpha, about 26.6 degrees. The line y = -x + 3 crosses the x-axis at 3 and falls; its angle of inclination is 135 degrees, an obtuse angle measured counterclockwise from the positive x-direction."}</metadata>
+<metadata id="m3-figure">{"name": "s19-uci-incline", "source": "figs/S19/s19-uci-incline.py", "function": "incline", "labels": ["fig:uci-incline"], "sha256": "5c056af1778530d196fa82fbce725a14c3d742cc9933b73eb664f42e9b5e4f02", "alt": "Axes with two lines. The line y = x/2 + 1 crosses the x-axis at -2 and climbs gently; the angle from the positive x-direction to the line is alpha, about 26.6 degrees. The line y = -x + 3 crosses the x-axis at 3 and falls; its angle of inclination is 135 degrees, an obtuse angle measured counterclockwise from the positive x-direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,23 +114,23 @@
 <use xlink:href="#glyph-2-0" x="247.685" y="109.17"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-7" x="226.341" y="29.04"/>
+<use xlink:href="#glyph-1-7" x="222.95" y="20.619"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-8" x="232.832" y="29.04"/>
+<use xlink:href="#glyph-1-8" x="229.441" y="20.619"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="241.386" y="25.226"/>
+<use xlink:href="#glyph-2-1" x="237.995" y="16.805"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#892c96" stroke-miterlimit="10" d="M -64.56 71.83 L -61.33 71.83 " transform="matrix(0.997, 0, 0, -0.997, 305.743, 98.581)"/>
+<path fill="none" stroke-width="0.518" stroke="#892c96" stroke-miterlimit="10" d="M -64.56 71.83 L -61.33 71.83 " transform="matrix(0.997, 0, 0, -0.997, 302.352, 90.16)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-2" x="241.613" y="32.854"/>
-</g>
-<g fill="#892c96">
-<use xlink:href="#glyph-1-9" x="247.567" y="29.04"/>
+<use xlink:href="#glyph-2-2" x="238.221" y="24.433"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-5" x="254.48" y="29.04"/>
+<use xlink:href="#glyph-1-9" x="244.176" y="20.619"/>
+</g>
+<g fill="#892c96">
+<use xlink:href="#glyph-1-5" x="251.089" y="20.619"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="134.335" y="35.986"/>

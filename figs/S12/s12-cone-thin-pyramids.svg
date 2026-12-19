@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.16pt" height="140.16pt" viewBox="0 0 140.16 140.16">
 <!-- figure s12-cone-thin-pyramids from figs/S12/s12-cone-thin-pyramids.py, function thin; fig:cone-thin-pyramids -->
-<metadata id="m3-figure">{"name": "s12-cone-thin-pyramids", "source": "figs/S12/s12-cone-thin-pyramids.py", "function": "thin", "labels": ["fig:cone-thin-pyramids"], "sha256": "024b21dd6b99d6464cfba317493b129f0c755639cf691be57d30340f696eb82c", "alt": "A ball with its centre O. A small dark piece of its surface is joined to O by four lines, so it is the base of a thin pyramid with its apex at O and a height of nearly r."}</metadata>
+<metadata id="m3-figure">{"name": "s12-cone-thin-pyramids", "source": "figs/S12/s12-cone-thin-pyramids.py", "function": "thin", "labels": ["fig:cone-thin-pyramids"], "sha256": "56ea074563b8e61bc6a58c553eae5974e2d9b52a10b3ba36744cbbad0c70a9ba", "alt": "A ball with its centre O. A small dark piece of its surface is joined to O by four lines, so it is the base of a thin pyramid with its apex at O and a height of nearly r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 93.6 -67.66 L 117.1 -37.79 " transform="matrix(0.994, 0, 0, -0.994, -23.378, 2.401)"/>
 <path fill="#1f2328" d="M 71.35 69.66 C 71.35 68.73 70.6 67.98 69.67 67.98 C 68.73 67.98 67.98 68.73 67.98 69.66 C 67.98 70.59 68.73 71.34 69.67 71.34 C 70.6 71.34 71.35 70.59 71.35 69.66 Z M 71.35 69.66 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="59.798" y="79.52"/>
+<use xlink:href="#glyph-0-0" x="73.66" y="79.52"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="98.739" y="71.65"/>

@@ -1,0 +1,10 @@
+key: bottcher1904
+type: article
+authors: [L. E. Böttcher]
+title: The principal laws of convergence of iterates and their application to analysis
+journal: Izvestiya Kazanskogo Fiziko-Matematicheskogo Obshchestva
+volume: 14
+year: 1904
+pages: 155-234
+open: false
+note: In Russian. Shows that near a superattracting fixed point, such as infinity for a polynomial, the map is conjugate to a power map z to z^d, the coordinate now named after Böttcher.

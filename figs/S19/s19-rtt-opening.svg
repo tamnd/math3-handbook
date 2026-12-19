@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="122.87pt" height="211.5pt" viewBox="0 0 122.87 211.5">
 <!-- figure s19-rtt-opening from figs/S19/s19-rtt-figs.py, function opening; fig:rtt-opening -->
-<metadata id="m3-figure">{"name": "s19-rtt-opening", "source": "figs/S19/s19-rtt-figs.py", "function": "opening", "labels": ["fig:rtt-opening"], "sha256": "a6b6b363f20d855912e041abf6f23efe4781a006b7d7f8598e9191ca30b6172d", "alt": "A ladder leans against a vertical wall. It makes an angle of 70 degrees with the ground. Its length is 5 m, and the height h where it touches the wall is unknown."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rtt-opening", "source": "figs/S19/s19-rtt-figs.py", "function": "opening", "labels": ["fig:rtt-opening"], "sha256": "9567574cbed535e00a7bf66f042562b97f515a86beea276e4922ec41df9b1644", "alt": "A ladder leans against a vertical wall. It makes an angle of 70 degrees with the ground. Its length is 5 m, and the height h where it touches the wall is unknown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

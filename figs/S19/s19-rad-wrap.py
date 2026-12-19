@@ -27,9 +27,14 @@ def wrap(k):
     k.segment((1, -1.3), (1, 3.2), color="ink")
     for t in (-1, 0, 1, 2, 3):
         k.tick((1, t), (1, 0))
-        k.label((1, t), str(t), pos="right", size="footnotesize")
-    for t, pos in ((1, "left"), (2, "above left"), (3, "left"), (-1, "below left")):
-        k.point(Pt(t), f"P({t})", pos=pos, color="accent")
+        k.label((1, t), str(t), pos="above right" if t == 0 else "right", size="footnotesize")
+    for t, pos in ((1, "below left"), (2, "above left"), (3, "left"), (-1, None)):
+        if pos:
+            k.point(Pt(t), f"P({t})", pos=pos, color="accent")
+        else:
+            # P(-1): the label goes inside the circle, to the right of the y-axis
+            k.point(Pt(t), color="accent")
+            k.label((Pt(t)[0] + 0.1, Pt(t)[1]), f"P({t})", pos="above left", color="accent")
     k.point((1, 0), color="accent")
     n = 30
     k.curve([Pt(1.0 * i / n) for i in range(n + 1)], color="accent", width=1.6)

@@ -23,5 +23,5 @@ def opening(a):
     a.point((x, y), "P(t)", pos="above left")
     a.label(((x + 0) / 2, y / 2), "1", pos="above right", size="footnotesize")
     a.label((x / 2, 0), "|\\cos t|", pos="below", size="scriptsize")
-    a.label((x, y / 2), "|\\sin t|", pos="left", size="scriptsize")
+    a.label((x, 0.3 * y), "|\\sin t|", pos="right", size="scriptsize")
     a.label((0, 0), "O", pos="below right", size="footnotesize")

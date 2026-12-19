@@ -41,7 +41,8 @@ def sas(b, c):
     b.point(C1, "C'", pos="above")
     b.caption = "A on D and B on E"
 
-    given(c, [D, E, F], ["D", "E", "F"], ["left", "above right", "below"])
+    # in panel (b) the line DE goes on past D, so D sits above left, clear of it
+    given(c, [D, E, F], ["D", "E", "F"], ["above left", "above right", "below"])
     c.segment(D - (E - D) * 0.15, E + (E - D) * 0.2, color="muted", dash="dashed")
     c.point(C1, "C'", pos="above", hollow=True)
     c.arrow(C1 + (F - C1) * 0.12, F - (F - C1) * 0.1, color="accent")

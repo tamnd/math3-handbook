@@ -138,7 +138,9 @@ def growth(p, q):
     p.segment(O, (1.15, 1.15 * tb), color="accent", dash="dashed")
     p.right_angle(X, O, Q)
     p.angle(O, X, P, label="A", r=26)
-    p.angle(O, X, Q, label="B", r=14)
+    p.angle(O, X, Q, r=14)
+    # B/2 = A here, so the label B goes between the two rays, not on the ray of A
+    p.label(O, "B", pos=37.5, gap=17)
     p.point(O, "O", pos="left")
     p.point(X, "X", pos="below right")
     p.point(P, "P", pos="below right")
@@ -165,6 +167,8 @@ def ramp(c):
     assert close(A, 4.76) and close(math.hypot(6, 0.5), 6.02)
     c.polygon([(0, 0), (6, 0), (6, 0.5)], fill="light")
     c.right_angle((6, 0), (0, 0), (6, 0.5), s=4)
-    c.angle((0, 0), (6, 0), (6, 0.5), label="A", r=40)
+    c.angle((0, 0), (6, 0), (6, 0.5), r=40)
+    # the angle is too thin to hold its label, so A goes just below the end of the arc
+    c.label((0, 0), "A", pos=-12, gap=42)
     c.label((3, 0), r"6\ \mathrm{m}", pos="below")
     c.label((6, 0.25), r"0.5\ \mathrm{m}", pos="right")

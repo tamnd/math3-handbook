@@ -15,7 +15,7 @@ chapters:
   - 06-characteristic-functions
   - 07-lindeberg-feller
   - 08-large-deviations
-  - 09-conditional-expectation
+  - 09-conditional-expectations
   - 10-martingales
   - 11-martingale-convergence
   - 12-markov-processes

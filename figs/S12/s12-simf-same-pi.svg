@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.67pt" height="157.26pt" viewBox="0 0 167.67 157.26">
 <!-- figure s12-simf-same-pi from figs/S12/s12-simf-same-pi.py, function simf_same_pi; fig:simf-same-pi -->
-<metadata id="m3-figure">{"name": "s12-simf-same-pi", "source": "figs/S12/s12-simf-same-pi.py", "function": "simf_same_pi", "labels": ["fig:simf-same-pi"], "sha256": "bdf7826dfb362f77373e629a6fc50d1ffc7dcd0cb4c3bd967a3cc72cbffd2215", "alt": "Two circles with the same centre O, one twice as wide as the other. A regular hexagon sits inside each circle with its corners on the circle. Dashed rays from O go through the corners of both hexagons."}</metadata>
+<metadata id="m3-figure">{"name": "s12-simf-same-pi", "source": "figs/S12/s12-simf-same-pi.py", "function": "simf_same_pi", "labels": ["fig:simf-same-pi"], "sha256": "fe8d24fefa15fe24d387a864f54e8eccdba64910c4f0c2d7c43cefbc464547af", "alt": "Two circles with the same centre O, one twice as wide as the other. A regular hexagon sits inside each circle with its corners on the circle. Dashed rays from O go through the corners of both hexagons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,10 +48,10 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 80.45 -76.11 L 134.28 -129.94 " transform="matrix(0.995, 0, 0, -0.995, -1.581, 2.509)"/>
 <path fill="#1f2328" d="M 80.18 78.26 C 80.18 77.33 79.42 76.58 78.49 76.58 C 77.56 76.58 76.8 77.33 76.8 78.26 C 76.8 79.2 77.56 79.95 78.49 79.95 C 79.42 79.95 80.18 79.2 80.18 78.26 Z M 80.18 78.26 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="75.55" y="89.094"/>
+<use xlink:href="#glyph-0-0" x="76.819" y="90.618"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="118.943" y="71.382"/>
+<use xlink:href="#glyph-0-1" x="118.435" y="77.406"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="155.536" y="61.608"/>

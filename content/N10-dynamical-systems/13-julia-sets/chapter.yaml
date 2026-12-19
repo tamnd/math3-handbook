@@ -1,0 +1,5 @@
+title: "Complex dynamics: Julia sets and the Mandelbrot set"
+budget: 26
+concepts: [quadratic-family, escape-radius, filled-julia-set, julia-set, completely-invariant, mandelbrot-set, main-cardioid, fatou-set]
+figures: [n10-jul-opening, n10-jul-escape, n10-jul-circle, n10-jul-chebyshev, n10-jul-basilica, n10-jul-rabbit, n10-jul-inverse, n10-jul-mandelbrot, n10-jul-real, n10-jul-cantor, n10-jul-newton]
+sources: [cayley1879, bottcher1904, julia1918, fatou1919, mandelbrot1980, brooks1981, douady1982, douady1984, klebanoff2001, shishikura1998, carleson1993, milnor2006, devaney2003, mathlib2026]

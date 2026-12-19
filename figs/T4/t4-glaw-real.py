@@ -48,7 +48,7 @@ def real(a, b, c, d):
     a.view(-1.5, 2.9, -2.0, 2.0)
     a.axes(-1.3, 2.5, -1.9, 1.9, xlabel="x", ylabel="y", xticks=(), yticks=(), over=0.15, zero="")
     a.curve(branch(g1, C2, 1.78))
-    a.point((C2, 0), r"(\sqrt[3]{2}, 0)", pos="above left")
+    a.point((C2, 0), r"(\sqrt[3]{2}, 0)", pos=120)
     a.caption = "One piece"
     b.view(-1.8, 1.8, -1.5, 1.5)
     b.circle((0, 0), 1.0, color="accent", width=1.2)
@@ -60,9 +60,9 @@ def real(a, b, c, d):
     c.curve(branch(g2, 1.0, 1.7))
     c.curve(oval(g2, -1.0, 0.0))
     c.point((-1, 0), "(-1, 0)", pos="below left")
-    c.point((0, 0), "(0, 0)", pos="above right")
+    c.point((0, 0), "(0, 0)", pos=55)
     c.point((1, 0))
-    c.label((1, 0), "(1, 0)", pos="below right", gap=6)
+    c.label((1, 0), "(1, 0)", pos="below right", gap=9)
     c.caption = "Two pieces"
     d.view(-2.4, 2.4, -1.5, 1.5)
     d.circle((-1.15, 0), 0.8, color="accent", width=1.2)

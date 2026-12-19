@@ -13,9 +13,18 @@ assert 3 * 2 ** 4 == 48 < 50 < 96 == 3 * 2 ** 5
 XE = math.log2(75 / 3)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-xeq-opening", size=(FULL * 0.8, 2.3), aspect="auto", alt="A rising curve y = 3 times 2 to the x, starting near the x-axis on the left. A horizontal line at height 50 meets it once, at x about 4.059. The point (4, 48) is a little below the line, and the curve passes above the line before x = 5.")
 def opening(c):
-    c.axes(-1, 5.6, 0, 80, xticks=[1, 2, 3, 4, 5], yticks=[25, 50])
+    halo_axes(c, -1, 5.6, 0, 80, xticks=[1, 2, 3, 4, 5], yticks=[25, 50])
     c.function(lambda x: 3 * 2 ** x, -1, XE, n=201, color="accent")
     c.segment((-1, 50), (5.6, 50), color="muted", dash="dashed")
     c.label((5.6, 50), "y = 50", pos="above left", color="muted")

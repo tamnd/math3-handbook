@@ -30,5 +30,6 @@ def shift(k):
     k.point((h + T, D), color="ink")
     top = h + T / 4
     k.segment((top, D), (top, D + A), color="muted", dash="dotted")
-    k.brace((top + 0.08, D + A), (top + 0.08, D), "3")
+    # the brace stands next to the y-axis, where the wave leaves room for its label
+    k.brace((0.12, D + A), (0.12, D), "3")
     k.label((2 * math.pi, D), "y = 1", pos="above", size="footnotesize")

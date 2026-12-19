@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.69pt" height="142.71pt" viewBox="0 0 320.69 142.71">
 <!-- figure s18-logd-slope from figs/S18/s18-logd-slope.py, function fig; fig:logd-slope -->
-<metadata id="m3-figure">{"name": "s18-logd-slope", "source": "figs/S18/s18-logd-slope.py", "function": "fig", "labels": ["fig:logd-slope"], "sha256": "ad0a7a41b254c10988f2445511a417dd9709de3c0e649cbf5e243e18ddba8311", "alt": "The curve y = 2 to the x from x = -0.6 to 1.25. Three straight chords start at (0, 1) and end on the curve at x = 1, 0.5 and 0.25, with slopes 1, 0.83 and 0.76. A dashed line through (0, 1) with slope ln 2, about 0.693, touches the curve there; the shorter chords lie closer to it."}</metadata>
+<metadata id="m3-figure">{"name": "s18-logd-slope", "source": "figs/S18/s18-logd-slope.py", "function": "fig", "labels": ["fig:logd-slope"], "sha256": "5f35a153f958f43484d5f29dc9e68dc770bed3949da241b10e9cfa78ceadff9d", "alt": "The curve y = 2 to the x from x = -0.6 to 1.25. Three straight chords start at (0, 1) and end on the curve at x = 1, 0.5 and 0.25, with slopes 1, 0.83 and 0.76. A dashed line through (0, 1) with slope ln 2, about 0.693, touches the curve there; the shorter chords lie closer to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,18 +118,22 @@
 <path fill="#b45309" d="M 153.79 65.32 C 153.79 64.39 153.03 63.63 152.09 63.63 C 151.16 63.63 150.41 64.39 150.41 65.32 C 150.41 66.26 151.16 67.02 152.09 67.02 C 153.03 67.02 153.79 66.26 153.79 65.32 Z M 153.79 65.32 "/>
 <path fill="#0d9488" d="M 119.87 74.55 C 119.87 73.61 119.11 72.86 118.18 72.86 C 117.24 72.86 116.48 73.61 116.48 74.55 C 116.48 75.48 117.24 76.24 118.18 76.24 C 119.11 76.24 119.87 75.48 119.87 74.55 Z M 119.87 74.55 "/>
 <path fill="#1f2328" d="M 85.92 82.33 C 85.92 81.39 85.16 80.64 84.23 80.64 C 83.3 80.64 82.54 81.39 82.54 82.33 C 82.54 83.26 83.3 84.02 84.23 84.02 C 85.16 84.02 85.92 83.26 85.92 82.33 Z M 85.92 82.33 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 317.23 119.9 L 311.4 119.9 C 310.85 119.9 310.4 120.35 310.4 120.89 L 310.4 125.91 C 310.4 126.46 310.85 126.9 311.4 126.9 L 317.23 126.9 C 317.78 126.9 318.23 126.46 318.23 125.91 L 318.23 120.89 C 318.23 120.35 317.78 119.9 317.23 119.9 Z M 317.23 119.9 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="311.894" y="125.322"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 81.62 3.85 L 75.8 3.85 C 75.25 3.85 74.8 4.3 74.8 4.85 L 74.8 11.86 C 74.8 12.41 75.25 12.86 75.8 12.86 L 81.62 12.86 C 82.17 12.86 82.62 12.41 82.62 11.86 L 82.62 4.85 C 82.62 4.3 82.17 3.85 81.62 3.85 Z M 81.62 3.85 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="76.292" y="9.272"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 23.98 126.18 L 8.69 126.18 C 8.14 126.18 7.69 126.62 7.69 127.17 L 7.69 133.11 C 7.69 133.66 8.14 134.11 8.69 134.11 L 23.98 134.11 C 24.53 134.11 24.98 133.66 24.98 133.11 L 24.98 127.17 C 24.98 126.62 24.53 126.18 23.98 126.18 Z M 23.98 126.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="9.184" y="132.527"/>
 <use xlink:href="#glyph-1-1" x="14.338" y="132.527"/>
 <use xlink:href="#glyph-1-2" x="18.037" y="132.527"/>
 <use xlink:href="#glyph-1-3" x="19.787" y="132.527"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.25 126.18 L 115.1 126.18 C 114.55 126.18 114.11 126.62 114.11 127.17 L 114.11 139.44 C 114.11 139.99 114.55 140.43 115.1 140.43 L 121.25 140.43 C 121.8 140.43 122.25 139.99 122.25 139.44 L 122.25 127.17 C 122.25 126.62 121.8 126.18 121.25 126.18 Z M 121.25 126.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="116.789" y="131.294"/>
 </g>
@@ -137,6 +141,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="116.789" y="138.931"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 155.17 126.18 L 149.02 126.18 C 148.47 126.18 148.02 126.62 148.02 127.17 L 148.02 139.44 C 148.02 139.99 148.47 140.43 149.02 140.43 L 155.17 140.43 C 155.72 140.43 156.17 139.99 156.17 139.44 L 156.17 127.17 C 156.17 126.62 155.72 126.18 155.17 126.18 Z M 155.17 126.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="150.708" y="131.294"/>
 </g>
@@ -144,12 +149,15 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="150.708" y="138.931"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 222.34 126.18 L 217.64 126.18 C 217.09 126.18 216.65 126.62 216.65 127.17 L 216.65 133.02 C 216.65 133.57 217.09 134.01 217.64 134.01 L 222.34 134.01 C 222.89 134.01 223.33 133.57 223.33 133.02 L 223.33 127.17 C 223.33 126.62 222.89 126.18 222.34 126.18 Z M 222.34 126.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="218.14" y="132.503"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 80.43 78.41 L 75.74 78.41 C 75.19 78.41 74.75 78.86 74.75 79.4 L 74.75 85.25 C 74.75 85.8 75.19 86.24 75.74 86.24 L 80.43 86.24 C 80.98 86.24 81.43 85.8 81.43 85.25 L 81.43 79.4 C 81.43 78.86 80.98 78.41 80.43 78.41 Z M 80.43 78.41 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="76.238" y="84.736"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 80.43 37.32 L 75.74 37.32 C 75.19 37.32 74.75 37.77 74.75 38.32 L 74.75 44.18 C 74.75 44.73 75.19 45.18 75.74 45.18 L 80.43 45.18 C 80.98 45.18 81.43 44.73 81.43 44.18 L 81.43 38.32 C 81.43 37.77 80.98 37.32 80.43 37.32 Z M 80.43 37.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="76.238" y="43.668"/>
 </g>

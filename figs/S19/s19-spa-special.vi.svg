@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.03pt" height="162.78pt" viewBox="0 0 316.03 162.78">
 <!-- figure s19-spa-special from figs/S19/s19-spa-figs.py, function special; fig:spa-special -->
-<metadata id="m3-figure">{"name": "s19-spa-special", "source": "figs/S19/s19-spa-figs.py", "function": "special", "labels": ["fig:spa-special"], "sha256": "7d41704d45a0a0d74c6393afd5f8b65c2bf49d861fbef2a721bf6fc4e104475c", "alt": "Two panels. In the first, a square with the side 1 is cut by a diagonal of length root 2 into two right triangles with the angles 45 degrees. In the second, an equilateral triangle with the side 2 is cut by its height of length root 3 into two right triangles with the angles 30 and 60 degrees; the base is cut into two halves of length 1."}</metadata>
+<metadata id="m3-figure">{"name": "s19-spa-special", "source": "figs/S19/s19-spa-figs.py", "function": "special", "labels": ["fig:spa-special"], "sha256": "87cb49fecc362c64c4adae47aa70d581b1c72380956a585c8e59d95c69af2291", "alt": "Two panels. In the first, a square with the side 1 is cut by a diagonal of length root 2 into two right triangles with the angles 45 degrees. In the second, an equilateral triangle with the side 2 is cut by its height of length root 3 into two right triangles with the angles 30 and 60 degrees; the base is cut into two halves of length 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,14 +169,14 @@
 <use xlink:href="#glyph-1-0" x="295.312" y="115.031"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 355.04 -113.02 L 354.51 -113.36 L 353.96 -113.7 L 353.46 -114.07 L 352.49 -114.92 L 352.04 -115.34 L 351.61 -115.82 L 351.19 -116.31 L 350.82 -116.79 L 350.45 -117.33 L 350.11 -117.84 L 349.8 -118.4 L 349.49 -118.97 L 349.23 -119.54 L 348.98 -120.13 L 348.78 -120.73 L 348.58 -121.33 L 348.3 -122.57 L 348.13 -123.82 L 348.1 -124.47 L 348.07 -125.1 " transform="matrix(0.997, 0, 0, -0.997, -48.229, 2.819)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="240.849" y="30.57"/>
-<use xlink:href="#glyph-0-6" x="245.006" y="30.57"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="249.162" y="27.217"/>
-</g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 289.79 -19.93 L 290.7 -19.93 L 291.15 -19.9 L 291.6 -19.84 L 292.06 -19.81 L 292.51 -19.76 L 292.97 -19.67 L 293.42 -19.62 L 293.87 -19.53 L 294.3 -19.42 L 294.75 -19.3 L 295.18 -19.19 L 295.63 -19.08 L 296.05 -18.93 L 296.48 -18.79 L 296.9 -18.63 L 297.33 -18.45 L 297.75 -18.28 L 298.15 -18.11 L 298.58 -17.92 L 298.97 -17.72 L 299.37 -17.49 L 299.77 -17.26 " transform="matrix(0.997, 0, 0, -0.997, -48.229, 2.819)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-7" x="242.206" y="32.96"/>
+<use xlink:href="#glyph-0-6" x="246.362" y="32.96"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="250.519" y="29.607"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="274.598" y="136.83"/>
 </g>

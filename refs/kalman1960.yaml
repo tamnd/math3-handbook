@@ -1,0 +1,10 @@
+key: kalman1960
+type: article
+authors: [Rudolf E. Kalman]
+title: A new approach to linear filtering and prediction problems
+journal: Journal of Basic Engineering
+volume: 82(1)
+pages: 35-45
+year: 1960
+open: false
+note: Estimates the state of a linear system from noisy measurements by a recursion that updates the conditional mean and the error covariance with each new measurement. This recursion is now called the Kalman filter.

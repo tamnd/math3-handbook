@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.91pt" height="122.28pt" viewBox="0 0 369.91 122.28">
 <!-- figure f5-murec-normal-form from figs/F5/f5-murec-normal-form.py, function normal_form; fig:murec-normal-form -->
-<metadata id="m3-figure">{"name": "f5-murec-normal-form", "source": "figs/F5/f5-murec-normal-form.py", "function": "normal_form", "labels": ["fig:murec-normal-form"], "sha256": "14175d35bd45b6598269ffa2af73e3b4de889007b4f50d46f82c48fe913745fb", "alt": "A pipeline from left to right. A box s = 0, 1, 2, ... feeds a diamond-shaped test T_k(e, x, s), with e and x coming in from above. The arrow marked no goes back to the counter as s + 1; the arrow marked yes goes on to a box U(s), which outputs the value. The test and U are shaded as primitive recursive; only the loop is unbounded."}</metadata>
+<metadata id="m3-figure">{"name": "f5-murec-normal-form", "source": "figs/F5/f5-murec-normal-form.py", "function": "normal_form", "labels": ["fig:murec-normal-form"], "sha256": "c7de20ab09b3c36cb8b0d17a1cba7b26226d3c660db68ed5e2dea0200d626c91", "alt": "A pipeline from left to right. A box s = 0, 1, 2, ... feeds a diamond-shaped test T_k(e, x, s), with e and x coming in from above. The arrow marked no goes back to the counter as s + 1; the arrow marked yes goes on to a box U(s), which outputs the value. The test and U are shaded as primitive recursive; only the loop is unbounded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

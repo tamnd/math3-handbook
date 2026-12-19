@@ -1,0 +1,5 @@
+title: Chain conditions, length and the Krull-Schmidt theorem
+budget: 26
+concepts: [artinian-module, finite-length-module, module-length, indecomposable-module, local-ring, krull-schmidt-theorem]
+figures: [a6-flen-opening, a6-flen-chains, a6-flen-left-right, a6-flen-jordan-holder, a6-flen-length, a6-flen-fitting, a6-flen-local, a6-flen-exchange, a6-flen-jordan-blocks, a6-flen-ks-fails]
+sources: [noether1921, remak1911, krull1925, schmidt1928, fitting1933, azumaya1950, lam2001, mathlib2026]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.89pt" height="199.99pt" viewBox="0 0 373.89 199.99">
 <!-- figure s19-rtt-shadow from figs/S19/s19-rtt-figs.py, function shadow; fig:rtt-shadow -->
-<metadata id="m3-figure">{"name": "s19-rtt-shadow", "source": "figs/S19/s19-rtt-figs.py", "function": "shadow", "labels": ["fig:rtt-shadow"], "sha256": "a6b6b363f20d855912e041abf6f23efe4781a006b7d7f8598e9191ca30b6172d", "alt": "On flat ground, an upright stick 1.5 m tall casts a shadow 2 m long, and a tree casts a shadow 12 m long. Dashed parallel rays of the sun pass the top of the stick and the top of the tree and reach the ends of the shadows at the same angle alpha."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rtt-shadow", "source": "figs/S19/s19-rtt-figs.py", "function": "shadow", "labels": ["fig:rtt-shadow"], "sha256": "9567574cbed535e00a7bf66f042562b97f515a86beea276e4922ec41df9b1644", "alt": "On flat ground, an upright stick 1.5 m tall casts a shadow 2 m long, and a tree casts a shadow 12 m long. Dashed parallel rays of the sun pass the top of the stick and the top of the tree and reach the ends of the shadows at the same angle alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

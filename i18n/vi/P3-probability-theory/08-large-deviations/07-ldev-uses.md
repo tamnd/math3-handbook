@@ -1,7 +1,7 @@
 ---
 title: Biến cố hiếm trong thực tế
 source: content/P3-probability-theory/08-large-deviations/07-ldev-uses.md
-source_hash: "2021fd2d"
+source_hash: "4093e0a2"
 translator: agent
 reviewed_by: ""
 ---

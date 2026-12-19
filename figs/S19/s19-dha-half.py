@@ -29,7 +29,7 @@ def half(c):
     c.angle(O, (1, 0), P, label="x", r=14)
     c.angle(A, O, P, label="\\tfrac{x}{2}", r=34, color="accent")
     c.point(A, "A", pos="below left")
-    c.point(O, "O", pos="below")
+    c.point(O, "O", pos="above left")
     c.point(P, "P", pos="above right")
     c.point(H, "H", pos="below right")
     c.brace(H, A, "1 + \\cos x", size="footnotesize")

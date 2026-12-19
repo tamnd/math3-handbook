@@ -14,10 +14,19 @@ assert all(abs(2 ** (x + H) - 3 * 2 ** x) < 1e-9 for x in (-2, -0.5, 0.7))
 YM = 8.0
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s18-expf-same-curve", size=(FULL, 2.2), panels=2, aspect="auto", alt="Two graphs. Left: the curve y = 2 to the x and, higher up, the curve y = 2 to the x + 1. From the point (1, 2) on the lower curve one arrow goes one unit to the left and another goes up to twice the height; both arrows end on the upper curve. Right: the curve y = 2 to the x and the curve y = 3 times 2 to the x; an arrow of length about 1.585 goes to the left from the point at height 3 on the lower curve to the point (0, 3) on the upper curve.")
 def same(a, b):
     for p in (a, b):
-        p.axes(-3.2, 3.2, 0, 8.4, xticks=[-3, -2, -1, 1, 2, 3], yticks=[1, 2, 3, 4, 6, 8])
+        halo_axes(p, -3.2, 3.2, 0, 8.4, xticks=[-3, -2, -1, 1, 2, 3], yticks=[1, 2, 3, 4, 6, 8])
         p.function(lambda x: 2 ** x, -3.2, 3.0, n=301, color="muted")
     a.function(lambda x: 2 ** (x + 1), -3.2, 2.0, n=301, color="accent")
     a.arrow((1, 2), (0.05, 2), color="ink")
