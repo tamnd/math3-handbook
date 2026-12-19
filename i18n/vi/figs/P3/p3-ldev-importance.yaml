@@ -1,5 +1,5 @@
 # The labels of figs/P3/p3-ldev-importance.py in Vietnamese.
-'\text{plain}': '\text{thông thường}'
-'\text{tilted}': '\text{nghiêng}'
+'$\text{plain}$': '$\text{thông thường}$'
+'$\text{tilted}$': '$\text{nghiêng}$'
 '(a)~the relative error': '(a)~sai số tương đối'
 '(b)~the estimate divided by $p$': '(b)~ước lượng chia cho $p$'

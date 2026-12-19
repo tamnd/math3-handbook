@@ -737,6 +737,27 @@ P3 Chapter 7 chose these words. The registry gives mảng tam giác, điều ki�
 | martingale differences | hiệu martingale |
 | Stirling numbers of the first kind | số Stirling loại một |
 
+P3 Chapter 8 (large deviations and Cramér's theorem) chose these words. The registry gives hàm sinh tích lũy, biến đổi Legendre, hàm tốc độ, phép nghiêng mũ, định lý Cramér, nguyên lý độ lệch lớn, entropy tương đối, phương pháp kiểu and định lý Sanov.
+
+| English | Vietnamese |
+|---|---|
+| large deviations, rare event | độ lệch lớn, biến cố hiếm |
+| tilted law, tilt | phân phối nghiêng, phép nghiêng |
+| Chernoff bound, Hoeffding's inequality | cận Chernoff, bất đẳng thức Hoeffding |
+| sharp (bound), sharp in the exponent | chặt, chặt về số mũ |
+| convex conjugate, good rate function | liên hợp lồi, hàm tốc độ tốt |
+| essential infimum and supremum | cận dưới cốt yếu và cận trên cốt yếu |
+| endpoint, edge (of an interval) | đầu mút |
+| type, type class, alphabet | kiểu, lớp kiểu, bảng chữ cái |
+| empirical law, probability simplex | phân phối thực nghiệm, đơn hình xác suất |
+| conjugate distribution (Cramér) | phân phối liên hợp |
+| ruin probability, Cramér-Lundberg model, Lundberg's bound | xác suất phá sản, mô hình Cramér-Lundberg, cận Lundberg |
+| claim, premium, capital | khoản bồi thường, phí bảo hiểm, vốn |
+| Chernoff information, error (of a test) | thông tin Chernoff, sai lầm |
+| composite hypotheses | giả thuyết hợp |
+| geometric random variable | biến ngẫu nhiên hình học |
+| plain estimate, relative error | ước lượng thông thường, sai số tương đối |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

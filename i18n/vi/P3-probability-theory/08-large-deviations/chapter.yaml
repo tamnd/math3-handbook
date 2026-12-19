@@ -1,0 +1,9 @@
+title: "Độ lệch lớn và định lý Cramér"
+budget: 30
+concepts: [cumulant-generating-function, legendre-transform, rate-function, exponential-tilting, cramer-theorem, large-deviation-principle, relative-entropy, method-of-types, sanov-theorem]
+figures: [p3-ldev-opening, p3-ldev-legendre, p3-ldev-rates, p3-ldev-tilting, p3-ldev-proof, p3-ldev-types, p3-ldev-sanov, p3-ldev-importance, p3-ldev-ruin]
+sources: [cramer1938, chernoff1952, hoeffding1963, sanov1957, varadhan1966, lundberg1903, dembozeitouni1998, feller1971, durrett2019, mathlib2026]
+source: content/P3-probability-theory/08-large-deviations/chapter.yaml
+source_hash: "847321f3"
+translator: agent
+reviewed_by: ""
