@@ -14,10 +14,19 @@ PTS = [(0, 3), (1, 0), (2, -1)]
 assert all(f(x) == y for x, y in PTS)
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-par-three-points", size=(FULL, 2.5), panels=2, share=True, aspect="auto", alt="Two panels. In the first, three marked points and the upward parabola through them. In the second, a falling straight line through the first two points, a dashed small parabola through x = 0 and x = 1 on the x-axis, and the first parabola, which is their sum.")
 def three(p, q):
     for panel in (p, q):
-        panel.axes(-1.2, 4.4, -2.2, 6.4, xticks=[2, 3, 4], yticks=[-1, 2, 4, 6], grid=True)
+        halo_axes(panel, -1.2, 4.4, -2.2, 6.4, xticks=[2, 3, 4], yticks=[-1, 2, 4, 6], grid=True)
         panel.function(f, -0.6, 4.4, color="ink")
     for x, y in PTS:
         p.point((x, y), color="accent")

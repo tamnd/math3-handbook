@@ -11,9 +11,19 @@ f = lambda x, m: x * x - 2 * (m + 1) * x + m * m + 3
 assert f(2, 1) == 0 and abs(f(3 + sqrt(2), 2)) < 1e-12 and f(2, 3) == f(6, 3) == 0
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under the axis names, because a curve crosses the name y. The tick labels get
+    no halo, because the curves pass through the roots 2 and 6, and a halo there would cut them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label" and it["text"] in ("$x$", "$y$"):
+            it["halo"] = True
+
+
 @figure("s15-vieta-family", size=(WIDE, 2.6), aspect="auto", alt="Four upward parabolas of the same shape, each lower and further right than the one before. The first stays above the x-axis, the second touches it at 2, and the third and fourth cross it twice.")
 def family(c):
-    c.axes(-0.5, 7.5, -5, 8, xticks=[1, 2, 3, 4, 5, 6, 7], yticks=[-4, -2, 2, 4, 6], grid=True)
+    halo_axes(c, -0.5, 7.5, -5, 8, xticks=[1, 2, 3, 4, 5, 6, 7], yticks=[-4, -2, 2, 4, 6], grid=True)
     for m in range(4):
         col = f"series{m + 1}"
         c.function(lambda x, m=m: f(x, m), -0.5, 7.5, color=col, ymax=8.2)

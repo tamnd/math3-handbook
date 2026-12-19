@@ -14,10 +14,19 @@ assert [-4 * S * k for k in KS] == [8, 0, -4]
 NAMES = ["D > 0", "D = 0", "D < 0"]
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-par-cases-down", size=(FULL, 1.9), panels=3, share=True, aspect="auto", alt="Three panels with the same downward parabola at three heights. In the first it crosses the x-axis twice, in the second its vertex touches the x-axis, and in the third it does not meet the x-axis.")
 def cases(a, b, d):
     for panel, k, name in zip((a, b, d), KS, NAMES):
-        panel.axes(-1.4, 3.4, -3.4, 3.4, xticks=[1, 2], yticks=[-2, 2], grid=True)
+        halo_axes(panel, -1.4, 3.4, -3.4, 3.4, xticks=[1, 2], yticks=[-2, 2], grid=True)
         lim = 3.2 - S * k
         m = sqrt(lim)
         panel.function(lambda x, k=k: S * (x - 1) ** 2 + k, 1 - m, 1 + m, color="ink")

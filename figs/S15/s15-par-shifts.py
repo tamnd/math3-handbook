@@ -10,10 +10,20 @@ from mhb.figlib import FULL, figure
 PTS = [(-1, 1), (0, 0), (2, 4)]
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s15-par-shifts", size=(FULL, 2.4), panels=2, share=True, aspect="auto", alt="Two panels. In the first, a U-shaped curve and a copy of it 3 units higher, with three upward arrows from points of the first to points of the copy. In the second, the same curve and a copy 3 units to the right, with three arrows to the right.")
 def shifts(p, q):
     for panel in (p, q):
-        panel.axes(-2.8, 6.2, -0.6, 8.2, xticks=[-2, 2, 4, 6], yticks=[2, 4, 6, 8], grid=True)
+        # The axes go to x = 6.7 and y = 8.8, so that the labels x and y sit clear of the tick labels 6 and 8.
+        halo_axes(panel, -2.8, 6.7, -0.6, 8.8, xticks=[-2, 2, 4, 6], yticks=[2, 4, 6, 8], grid=True)
         panel.function(lambda x: x * x, -2.6, 2.6, color="muted")
     m = sqrt(5)
     p.function(lambda x: x * x + 3, -m, m, color="ink")

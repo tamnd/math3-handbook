@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.73pt" height="183.04pt" viewBox="0 0 294.73 183.04">
 <!-- figure s15-vieta-sp-plane from figs/S15/s15-vieta-sp-plane.py, function sp; fig:vieta-sp-plane -->
-<metadata id="m3-figure">{"name": "s15-vieta-sp-plane", "source": "figs/S15/s15-vieta-sp-plane.py", "function": "sp", "labels": ["fig:vieta-sp-plane"], "sha256": "9a3b70afd97e26776fa9509c6c7cc92df3431d820a9a97bab4aa6be663a24c43", "alt": "Axes S and P with an upward parabola through the origin. The region below the parabola is shaded. A point at (10, 21) is inside the region, a point at (10, 25) is on the parabola, and a hollow point at (4, 8) is above it."}</metadata>
+<metadata id="m3-figure">{"name": "s15-vieta-sp-plane", "source": "figs/S15/s15-vieta-sp-plane.py", "function": "sp", "labels": ["fig:vieta-sp-plane"], "sha256": "8bdc718474e7f3bc58babdf48d7ed6b524962af2b204c45582e89018374517fe", "alt": "Axes S and P with an upward parabola through the origin. The region below the parabola is shaded. A point at (10, 21) is inside the region, a point at (10, 25) is on the parabola, and a hollow point at (4, 8) is above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -175,15 +175,15 @@
 <use xlink:href="#glyph-1-4" x="109.394" y="152.991"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="227.911" y="62.709"/>
-<use xlink:href="#glyph-0-3" x="231.087" y="62.709"/>
-<use xlink:href="#glyph-0-4" x="235.234" y="62.709"/>
-<use xlink:href="#glyph-0-5" x="239.382" y="62.709"/>
+<use xlink:href="#glyph-0-2" x="263.255" y="54.627"/>
+<use xlink:href="#glyph-0-3" x="266.43" y="54.627"/>
+<use xlink:href="#glyph-0-4" x="270.578" y="54.627"/>
+<use xlink:href="#glyph-0-5" x="274.725" y="54.627"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="242.825" y="62.709"/>
-<use xlink:href="#glyph-0-3" x="246.972" y="62.709"/>
-<use xlink:href="#glyph-0-7" x="251.12" y="62.709"/>
+<use xlink:href="#glyph-0-6" x="278.168" y="54.627"/>
+<use xlink:href="#glyph-0-3" x="282.316" y="54.627"/>
+<use xlink:href="#glyph-0-7" x="286.464" y="54.627"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="263.255" y="37.003"/>
