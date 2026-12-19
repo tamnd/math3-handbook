@@ -1,0 +1,9 @@
+title: "Hàm cực đại và định lý vi phân Lebesgue"
+budget: 30
+concepts: [locally-integrable-function, vitali-covering-lemma, hardy-littlewood-maximal-function, weak-type-inequality, lebesgue-differentiation-theorem, lebesgue-point, density-point, shrinking-nicely, absolutely-continuous-function]
+figures: [n6-ldiff-opening, n6-ldiff-averages, n6-ldiff-vitali, n6-ldiff-maximal, n6-ldiff-weak-type, n6-ldiff-proof, n6-ldiff-density, n6-ldiff-nicely, n6-ldiff-cantor, n6-ldiff-monotone]
+sources: [lebesgue1904, lebesgue1910, vitali1908, hardylittlewood1930, wiener1939, stein1970, folland1999, steinshakarchi2005, tao2011, mathlib2026]
+source: content/N6-measure/10-differentiation/chapter.yaml
+source_hash: "56ee2ac1"
+translator: agent
+reviewed_by: ""
