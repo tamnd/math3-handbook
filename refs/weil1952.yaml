@@ -1,0 +1,12 @@
+key: weil1952
+type: article
+authors: [André Weil]
+title: Sur les théorèmes de de Rham
+journal: Commentarii Mathematici Helvetici
+volume: 26
+year: 1952
+pages: 119-145
+doi: 10.1007/BF02564296
+url: https://eudml.org/doc/139040
+open: true
+note: In French. Proves de Rham's theorem with a cover whose finite intersections are all contractible, comparing forms with cochains of the nerve of the cover.

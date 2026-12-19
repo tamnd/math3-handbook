@@ -1,0 +1,12 @@
+key: bott1982
+type: book
+authors: [Raoul Bott, Loring W. Tu]
+title: Differential Forms in Algebraic Topology
+series: Graduate Texts in Mathematics 82
+publisher: Springer
+address: New York
+year: 1982
+isbn: 978-0-387-90613-3
+doi: 10.1007/978-1-4757-3951-0
+open: false
+note: Builds algebraic topology from de Rham cohomology. Its Section 5 proves the finiteness of the cohomology, Poincaré duality and the Künneth formula by induction on a good cover, the Mayer-Vietoris argument.

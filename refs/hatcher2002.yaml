@@ -1,0 +1,11 @@
+key: hatcher2002
+type: book
+authors: [Allen Hatcher]
+title: Algebraic Topology
+publisher: Cambridge University Press
+address: Cambridge
+year: 2002
+isbn: 978-0-521-79540-1
+url: https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
+open: true
+note: A standard text on homotopy, homology and cohomology. Its Theorem 2.27 proves that simplicial and singular homology agree for a Delta-complex.

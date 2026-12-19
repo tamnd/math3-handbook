@@ -1,0 +1,5 @@
+title: De Rham cohomology
+budget: 37
+concepts: [de-rham-cohomology, cohomology-class, induced-map-cohomology, homotopy-operator, homotopy-invariance-de-rham, mayer-vietoris-sequence, betti-number, euler-characteristic-of-manifold, degree-of-smooth-map, hairy-ball-even-spheres, good-cover, de-rham-theorem, poincare-duality]
+figures: [g4-drc-opening, g4-drc-homotopy, g4-drc-star, g4-drc-staircase, g4-drc-mayer-vietoris, g4-drc-betti-table, g4-drc-degree, g4-drc-hairy-ball, g4-drc-chains]
+sources: [poincare1895, cartan1929, derham1931, brouwer1911, hopf1927, weil1952, bott1982, tu2011, guillemin1974, milnor1965, hatcher2002, lee2013, mathlib2026]
