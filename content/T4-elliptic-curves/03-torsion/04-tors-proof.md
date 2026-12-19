@@ -20,7 +20,7 @@ Let $v(x) = -i < 0$. Then $v(x^3) = -3i$, while $v(ax) \geq -i$ and $v(b) \geq 0
 
 So a rational point has $x = m/e^2$ and $y = n/e^3$ in lowest terms, with $e > 0$: step 1 of the plan. For $k \geq 1$ let
 $$ E(p^k) = \{ O \} \cup \{ (x, y) \in E(\mathbb{Q}) : v_p(x) \leq -2k \} . $$ {#eq:tors-filtration-def}
-A point of $E(p) \setminus E(p^{j+1})$ other than $O$ has $v(x) = -2j$ exactly; call $j$ its level. Points outside $E(p)$ have level 0.
+A point of $E(p^j) \setminus E(p^{j+1})$ has $v(x) = -2j$ exactly; call $j$ its level. Points outside $E(p)$ have level 0.
 
 ## The filtration theorem
 

@@ -2,7 +2,7 @@
 title: Division polynomials
 ---
 
-The point $2P$ has $x(2P) = \phi_2/\psi_2^2$ by @eq:tors-double-x, a ratio of polynomials in the coordinates of $P$. The same holds for $nP$, and the denominators $\psi_n$ vanish exactly at the points of order dividing $n$. This section builds them by a recursion.
+The point $2P$ has $x(2P) = \phi_2/\psi_2^2$ by @eq:tors-double-x, a ratio of polynomials in the coordinates of $P$, with $\phi_2$ and $\psi_2$ defined below. The same holds for $nP$, and the denominators $\psi_n$ vanish exactly at the points of order dividing $n$. This section builds them by a recursion.
 
 ## The recursion
 
@@ -50,7 +50,7 @@ Take $y^2 = x^3 - x$ (@fig:tors-division). Its group $E[2]$ is $O$ and $(0, 0)$,
 
 ## Computing the division polynomials
 
-Write $\psi_n = q_n$ for odd $n$ and $\psi_n = y\,q_n$ for even $n$, with $q_n \in \mathbb{Z}[x]$ once $a$ and $b$ are integers. In @eq:tors-recursion each product with an even number of even indices has a factor $y^2$ or $y^4$, which becomes $f$ or $f^2$. For odd $m = 2k + 1$ the factor $f^2$ falls on the first product when $k$ is even and on the second when $k$ is odd.
+Write $\psi_n = q_n$ for odd $n$ and $\psi_n = y\,q_n$ for even $n$, with $q_n \in \mathbb{Z}[x]$ once $a$ and $b$ are integers. In @eq:tors-recursion each product with an even, nonzero number of even-index factors (counted with multiplicity) carries $y^2$ or $y^4$, which becomes $f$ or $f^2$. For odd $m = 2k + 1$ the factor $f^2$ falls on the first product when $k$ is even and on the second when $k$ is odd.
 
 ::: algorithm alg:tors-division (Division polynomials over the integers)
 Input: integers $a$, $b$ and $n \geq 4$.
@@ -62,7 +62,7 @@ Input: integers $a$, $b$ and $n \geq 4$.
 6. return $q_0, \dots, q_n$
 :::
 
-For even $m$ both products in the bracket carry $y^2$, as does $2y\psi_m$, so the factor $y^2$ cancels and only the division by 2 is left. The package `torsion` runs the algorithm with big integers.
+For even $m$, $\psi_k$ times either product in the bracket carries $y^2$, as does $2y\psi_m$, so the factor $y^2$ cancels and only the division by 2 is left. The package `torsion` runs the algorithm with big integers.
 
 ```go file=examples/T4/torsion/division.go region=division
 // Psi returns q_0, ..., q_n for y^2 = f(x) = x^3 + ax + b, where the

@@ -63,7 +63,7 @@ Let $E : y^2 = x^3 + ax + b$ with $a, b \in \mathbb{Z}$ and $p \nmid 2(4a^3 + 27
 :::
 
 ::: exercise exr:tors-psi-degree {level=3}
-Prove part 1 of @prop:tors-division-recursion. Write $\psi_n = q_n$ for odd $n$ and $\psi_n = y\,q_n$ for even $n$, and use induction on $n$ with the recursion of @alg:tors-division. Check that in each step the two products have the same degree, and that their leading coefficients differ by $n$.
+Prove part 1 of @prop:tors-division-recursion. Write $\psi_n = q_n$ for odd $n$ and $\psi_n = y\,q_n$ for even $n$, and use induction on $n$ with the recursion of @alg:tors-division. Check that in each step the two products have the same degree, and that their leading coefficients differ by $n$ for odd $n$ and by 4 for even $n$.
 :::
 
 ::: exercise exr:tors-lutz {level=4 source=lutz1937}

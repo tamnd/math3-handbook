@@ -53,7 +53,7 @@ The homomorphism. By @exr:glaw-collinear-sum, $P_1 + P_2 = -P_3$ for collinear p
 Torsion. If $P$ has finite order and $\tilde{P} = \tilde{O}$, then $P \in E(p)$, so $P = O$ by part 3 of @thm:tors-filtration. So the kernel meets $E(\mathbb{Q})_{\mathrm{tors}}$ only in $O$. The image of $E(\mathbb{Q})_{\mathrm{tors}}$ is a subgroup of $\tilde{E}(\mathbb{F}_p)$ of the same order, which divides $\#\tilde{E}(\mathbb{F}_p)$ by Lagrange's theorem.
 :::
 
-The theorem is stated for short forms, so it misses $p = 2$ and $p = 3$ for every curve. For an equation $[a_1, \dots, a_6]$ with integer coefficients and good reduction at $p$, reduction is again a homomorphism [@silverman2009, Proposition VII.2.1]. It is injective on the torsion points of order prime to $p$ [@silverman2009, Proposition VII.3.1]. We do not prove these.
+The theorem is stated for short forms, so it misses $p = 2$ for every curve, and $p = 3$ whenever $3 \mid a$. For an equation $[a_1, \dots, a_6]$ with integer coefficients and good reduction at $p$, reduction is again a homomorphism [@silverman2009, Proposition VII.2.1]. It is injective on the torsion points of order prime to $p$ [@silverman2009, Proposition VII.3.1]. We do not prove these.
 
 ## Two worked examples
 
@@ -65,7 +65,7 @@ Here $4a^3 + 27b^2 = 27$, so $p = 5$ and $p = 7$ are allowed. Over $\mathbb{F}_5
 The points of $y^2 = x^3 + 1$ over $\mathbb{F}_5$ (left, 6 points with $\tilde{O}$) and $\mathbb{F}_7$ (right, 12 points). The five affine torsion points of $E(\mathbb{Q})$ reduce to the filled dots. Mod 5 they fill the whole group. Mod 7 they form a subgroup of index 2.
 :::
 
-Reduction proved, without Nagell-Lutz, that there are at most six torsion points. This is the usual way to settle the torsion: two or three good primes give an upper bound, and a search for points of small height gives a lower bound.
+Reduction proved, without the candidate search of Nagell-Lutz, that there are at most six torsion points. This is the usual way to settle the torsion: two or three good primes give an upper bound, and a search for points of small height gives a lower bound.
 
 ::: example ex:tors-x3-plus-17 (The torsion of y^2 = x^3 + 17)
 Here $4a^3 + 27b^2 = 7803 = 3^3 \cdot 17^2$, so $p = 5$ and $p = 7$ are allowed. Counting gives $\#\tilde{E}(\mathbb{F}_5) = 6$ and $\#\tilde{E}(\mathbb{F}_7) = 13$. Since $\gcd(6, 13) = 1$, the torsion is trivial. Every rational point other than $O$, such as $(-2, 3)$ or $(2, 5)$, has infinite order.

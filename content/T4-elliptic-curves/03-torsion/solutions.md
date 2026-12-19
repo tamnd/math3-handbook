@@ -77,7 +77,7 @@ The prime 3 divides $D$. Mod 3 the curve is $y^2 = x^3 + 1 = (x + 1)^3$, which i
 :::
 
 ::: solution exr:tors-37a
-(a) For $Y^2 = X^3 - 16X + 16$, $4a^3 + 27b^2 = -16384 + 6912 = -9472 = -2^8 \cdot 37$. The primes 3, 5 and 7 are allowed, with counts 7, 8 and 9. Their gcd is 1, so the short form has trivial torsion. The change $X = 4x$, $Y = 8y + 4$ is admissible, so it gives an isomorphism of groups (@def:glaw-change), and 37a has trivial torsion too.
+(a) For $Y^2 = X^3 - 16X + 16$, $4a^3 + 27b^2 = -16384 + 6912 = -9472 = -2^8 \cdot 37$. The primes 3, 5 and 7 are allowed, with counts 7, 8 and 9. Their gcd is 1, so the short form has trivial torsion. The change $X = 4x$, $Y = 8y + 4$ is admissible, so it gives an isomorphism of groups (@def:glaw-change and the paragraph after it), and 37a has trivial torsion too.
 
 (b) Every short form has $\Delta = -16(4a^3 + 27b^2)$, which is even, and @thm:tors-reduction-injective needs $p$ odd. The long equation has $\Delta = 37$, odd.
 
@@ -91,7 +91,7 @@ The tangent at $(2, 4)$ has slope $16/8 = 2$, so $x(2P) = 4 - 4 = 0$ and $y(2P) 
 :::
 
 ::: solution exr:tors-order-five
-The coefficients are $[0, -1, -1, 0, 0]$, so $b_2 = -4$, $b_4 = 0$, $b_6 = 1$, $b_8 = -1$, and $\Delta = -16 \cdot (-1) - 27 = -11$. With $b = c = 1$, @prop:tors-tate-normal-form gives $2P = (1, 1)$, $3P = (1, 0)$ and $-P = (0, 1)$. Since $3P = (1, 0) = -2P$, $5P = O$. Directly: the tangent at $(0, 0)$ is $y = 0$, which meets the curve where $x^2(x - 1) = 0$, so $P * P = (1, 0)$ and $2P = (1, 1)$. The points $(1, 1)$, $(1, 0)$, $(0, 1)$ all satisfy $y^2 - y = x^3 - x^2 = 0$, so $4P = -P = (0, 1)$, and $P$ has order 5.
+The coefficients are $[0, -1, -1, 0, 0]$, so $b_2 = -4$, $b_4 = 0$, $b_6 = 1$, $b_8 = -1$, and $\Delta = -16 \cdot (-1) - 27 = -11$. With $b = c = 1$, @prop:tors-tate-normal-form gives $2P = (1, 1)$, $3P = (1, 0)$ and $-P = (0, 1)$. Since $3P = (1, 0) = -2P$, $5P = O$. Directly, by chords and tangents: the negative of $(x, y)$ is $(x, 1 - y)$. The tangent at $P = (0, 0)$ is $y = 0$, which meets the curve where $x^2(x - 1) = 0$, so $P * P = (1, 0)$ and $2P = (1, 1)$. The chord through $P$ and $2P$ is $y = x$, which meets the curve where $x(x - 1)^2 = 0$. So $P * 2P = (1, 1)$ and $3P = (1, 0)$. The tangent at $2P$ is also $y = x$, with third point $P$, so $2P * 2P = P$ and $4P = -P = (0, 1)$. Hence $5P = O$, and $P$ has order 5.
 :::
 
 ::: solution exr:tors-mordell-table

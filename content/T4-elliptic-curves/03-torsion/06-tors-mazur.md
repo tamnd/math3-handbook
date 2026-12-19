@@ -11,7 +11,7 @@ $$ x = -2, \ -1, \ 2, \ 4, \ 8, \ 43, \ 52, \ 5234 , $$
 and $y = \pm 3, \pm 4, \pm 5, \pm 9, \pm 23, \pm 282, \pm 375, \pm 378661$. They are drawn in @fig:tors-integer-points. By @ex:tors-x3-plus-17 the torsion of this curve is trivial. So all sixteen points have infinite order. Integrality is necessary for finite order, but it is far from sufficient.
 
 ::: figure fig:tors-integer-points {fig=t4-tors-integer-points width=0.9}
-The integer points of $y^2 = x^3 + 17$. Left: the five with $x \leq 8$. Right: a wider window with the points at $x = 43$ and $x = 52$. The pair at $x = 5234$, with $y = \pm 378661$, lies far outside both windows.
+The integer points of $y^2 = x^3 + 17$. Left: the ten points with $x \leq 8$. Right: a wider window with the points at $x = 43$ and $x = 52$. The pair at $x = 5234$, with $y = \pm 378661$, lies far outside both windows.
 :::
 
 Why does the list stop? The multiples of a point of infinite order have growing denominators, as @fig:tors-filtration shows for $y^2 = x^3 - 2$. Integer points are rare among them, and a theorem of Siegel says that only finitely many points are integral.
