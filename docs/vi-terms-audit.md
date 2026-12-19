@@ -1200,3 +1200,30 @@ A6 Chapter 9 (chain conditions, length and the Krull-Schmidt theorem) chose thes
 | groups with operators | nhóm có toán tử |
 | Krull-Schmidt-Azumaya theorem | định lý Krull-Schmidt-Azumaya |
 | trial division | phép chia thử |
+
+A6 Chapter 10 (simple and semisimple modules) chose these words. The registry gives môđun đơn, bổ đề Schur, môđun nửa đơn, thành phần đẳng hình, đế, vành nửa đơn, toán tử nửa đơn, môđun của toán tử, đại số nhóm, môđun xạ ảnh and bổ đề Zorn.
+
+| English | Vietnamese |
+|---|---|
+| semisimplicity, not semisimple | tính nửa đơn, không nửa đơn |
+| isotypic decomposition | phân tích đẳng hình |
+| type (of a simple summand), of type $S$ | loại, thuộc loại $S$ |
+| copies (of a simple module) | bản sao |
+| complement, invariant complement | phần bù, phần bù bất biến |
+| splits, rings whose modules all split | chẻ ra, các vành mà mọi môđun đều chẻ ra |
+| chain (in Zorn's lemma) | xích (other chains stay dây chuyền) |
+| algebraically closed field | trường đóng đại số |
+| the converse fails | điều ngược lại sai |
+| opposite ring, two-sided ideal, center | vành đối, iđêan hai phía, tâm |
+| eigenvalue, eigenvector, eigenspace | trị riêng, vectơ riêng, không gian riêng |
+| matrix ring, column module | vành ma trận, môđun cột |
+| permutation module | môđun hoán vị |
+| block diagonal matrix | ma trận chéo khối |
+| squarefree, squarefree part | không có nhân tử bình phương, phần không có nhân tử bình phương |
+| Maschke's theorem, Artin-Wedderburn theorem | định lý Maschke, định lý Artin-Wedderburn |
+| complete reducibility | tính khả quy hoàn toàn |
+| intertwines | đan xen |
+| discrete Fourier transform | biến đổi Fourier rời rạc |
+| division algebra | đại số chia |
+| roots of unity | căn của đơn vị (as in A5) |
+| mod $n$ | modulo $n$ |
