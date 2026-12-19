@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="98.53pt" viewBox="0 0 377.37 98.53">
 <!-- figure c3-svdc-image from figs/C3/c3-svdc-image.py, function image; fig:svdc-image -->
-<metadata id="m3-figure">{"name": "c3-svdc-image", "source": "figs/C3/c3-svdc-image.py", "function": "image", "labels": ["fig:svdc-image"], "sha256": "eca9ee6ba0d2cbaf340cac8d16a46859eacb59e1644739370fb8f80ef80e9518", "alt": "Four grey squares side by side. The first is the picture: a light background that darkens to the right, a dark disc at the upper left, a mid-grey square at the lower right and a dark diagonal bar at the upper right. The rank 1 approximation is a pattern of horizontal and vertical bands. Rank 5 shows the disc, the square and the bar with soft edges and stripes. Rank 20 is close to the picture."}</metadata>
+<metadata id="m3-figure">{"name": "c3-svdc-image", "source": "figs/C3/c3-svdc-image.py", "function": "image", "labels": ["fig:svdc-image"], "sha256": "4a9ef81d9353294aab3e03ac44df5e6340980c513eba6027b7aad7b89d587faf", "alt": "Four grey squares side by side. The first is the picture: a light background that darkens to the right, a dark disc at the upper left, a mid-grey square at the lower right and a dark diagonal bar at the upper right. The rank 1 approximation is a pattern of horizontal and vertical bands. Rank 5 shows the disc and the square with soft edges, and a smeared bar with ripples around it. Rank 20 is close to the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

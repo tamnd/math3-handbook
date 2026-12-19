@@ -55,7 +55,7 @@ Under the hypothesis of @thm:svdc-tls, prove that $(A^{\mathsf T} A - \sigma_{n 
 :::
 
 ::: exercise exr:svdc-implicit-shift {level=3}
-Prove @prop:svdc-implicit-shift. First show that $Q^{\mathsf T} T Q$ is an unreduced tridiagonal matrix. Then use the uniqueness of the Lanczos recurrence (@prop:arn-lanczos-recurrence) for the two tridiagonal matrices with the same first vector.
+Prove @prop:svdc-implicit-shift. First show that $Q^{\mathsf T} T Q$ is an unreduced tridiagonal matrix. Then use the Lanczos recurrence of Chapter 10 (@eq:arn-lanczos), which determines each column from the previous two, for the two tridiagonal matrices with the same first vector.
 :::
 
 ::: exercise exr:svdc-lcurve {level=3}

@@ -8,13 +8,13 @@ The opening section found three reasonable ranks for one matrix. The SVD turns t
 Let $A$ be a real $m \times n$ matrix with singular values $\sigma_1 \ge \sigma_2 \ge \dots$, and let $\tau \ge 0$. The **numerical rank** of $A$ for the tolerance $\tau$ is the number $\operatorname{rank}_\tau(A)$ of singular values with $\sigma_i > \tau$.
 :::
 
-For $\tau = 0$ this is the rank. By the theorem of Eckart and Young (@thm:eckart-young), the nearest matrix of rank at most $k$ in the 2-norm is at distance $\sigma_{k + 1}$. So $\operatorname{rank}_\tau(A)$ is the smallest rank of a matrix $B$ with $\lVert A - B \rVert_2 \le \tau$. @exr:svdc-distance proves the case $k = n - 1$: $\sigma_n$ is the distance to the nearest matrix of lower rank.
+For $\tau = 0$ this is the rank. By the theorem of Eckart and Young (@thm:eckart-young), the nearest matrix of rank at most $k$ in the 2-norm is at distance $\sigma_{k + 1}$. So $\operatorname{rank}_\tau(A)$ is the smallest rank of a matrix $B$ with $\lVert A - B \rVert_2 \le \tau$. @exr:svdc-distance proves the case $k = n - 1$.
 
 The tolerance should match the uncertainty in $A$. If the entries come from a computation in double precision, $\tau = \max(m, n)\, \varepsilon_{\mathrm{mach}} \sigma_1$ is the usual choice. If they are measured to a few digits, $\tau$ is the size of the measurement error.
 
 A numerical rank is useful only if it is stable, and @thm:svdc-perturbation says when it is. Suppose $\lVert E \rVert_2 \le \eta$ and
 $$ \sigma_k(A) > \tau + \eta , \qquad \sigma_{k + 1}(A) < \tau - \eta . $$ {#eq:svdc-rank-gap}
-Then $\sigma_k(A + E) > \tau$ and $\sigma_{k + 1}(A + E) < \tau$, so $\operatorname{rank}_\tau(A + E) = k$ for every such $E$. The rank is well defined when the singular values have a gap around $\tau$ that is wider than the uncertainty. In @fig:svdc-opening there is no such gap: from $\sigma_{30}$ on, the values fall by a steady factor, and every tolerance between $10^{-14}$ and $10^{-2}$ cuts the sequence somewhere. Then the numerical rank depends on $\tau$, and the next section shows how to choose it for a given task.
+Then $\sigma_k(A + E) > \tau$ and $\sigma_{k + 1}(A + E) < \tau$, so $\operatorname{rank}_\tau(A + E) = k$ for every such $E$. The rank is well defined when the singular values have a gap around $\tau$ that is wider than the uncertainty. In @fig:svdc-opening there is no such gap: every tolerance between $10^{-14}$ and $10^{-2}$ cuts the sequence somewhere. Then the numerical rank depends on $\tau$.
 
 ## The truncated SVD
 
@@ -36,7 +36,7 @@ The difference $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ has orthono
 A $48 \times 48$ picture drawn by the program, a disc, a diagonal bar and a square on a shaded background, and its truncated SVD of ranks 1, 5 and 20. The relative errors $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ are 0.50, 0.23 and 0.039, each equal to the root of the tail sum in @eq:svdc-ak-error divided by $\lVert A \rVert_F$.
 :::
 
-@fig:svdc-image shows the truncated SVD of a picture. The picture has rank 25, and its singular values fall fast at first: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ and $\sigma_{21} / \sigma_1 = 0.027$. Rank 1 is a product of one column profile and one row profile. Rank 5 shows the disc and the square, but the diagonal bar, which is far from any product of that kind, is blurred into ripples. Rank 20 is close to the picture.
+@fig:svdc-image shows the truncated SVD of a picture. The picture has rank 25, and its singular values fall fast at first: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ and $\sigma_{21} / \sigma_1 = 0.027$. Rank 5 shows the disc and the square, but the diagonal bar, which is far from a product of a column profile and a row profile, is smeared, with ripples around it. Rank 20 is close to the picture.
 
 ## The randomized SVD
 

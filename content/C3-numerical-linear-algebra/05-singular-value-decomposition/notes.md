@@ -12,8 +12,8 @@ A. Tikhonov introduced his regularization in 1963 [@tikhonov1963], and A. Hoerl 
 
 ## Where it goes
 
-Chapter 6 derives the Frobenius case of Mirsky's theorem from the Hoffman-Wielandt theorem. Chapter 7 develops the QR algorithm, of which the Golub-Reinsch step is a variant. Chapter 12 builds LSQR, an iterative method for large least squares problems, on Golub-Kahan bidiagonalization started from $b$. For ill-posed problems the number of steps acts as a regularization parameter, as $\lambda$ does here.
+Chapter 6 derives the Frobenius case of Mirsky's theorem from the Hoffman-Wielandt theorem. Chapter 7 develops the QR algorithm, of which the Golub-Reinsch step is a variant. Chapter 12 builds LSQR, an iterative method for large least squares problems, on Golub-Kahan bidiagonalization started from $b$. For ill-posed problems the number of steps acts as a regularization parameter, as $\lambda$ does here. C26 Randomized Numerical Linear Algebra takes the randomized SVD much further.
 
 ## Other books
 
-G. Golub and C. Van Loan [@golubvanloan2013, Chapter 8] give the Golub-Kahan reduction, the Golub-Reinsch algorithm and the Jacobi SVD. L. Trefethen and D. Bau [@trefethenbau1997, Lectures 4, 5 and 31] give a short account. P. C. Hansen [@hansen2010] treats ill-posed problems and regularization with many examples. S. Van Huffel and J. Vandewalle [@vanhuffel1991] cover total least squares.
+G. Golub and C. Van Loan [@golubvanloan2013, Chapter 8] give the Golub-Kahan reduction, the Golub-Reinsch algorithm and the Jacobi SVD. P. C. Hansen [@hansen2010] treats ill-posed problems and regularization with many examples. S. Van Huffel and J. Vandewalle [@vanhuffel1991] cover total least squares.

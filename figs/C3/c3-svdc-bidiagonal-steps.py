@@ -55,7 +55,7 @@ SHADE = {"zero": None, "new zero": None, "changed": ("accent", 0.55), "kept": ("
 ALT = ("Six grids of 6 rows and 4 columns, after the reflections P1, Q1, P2, Q2, P3 and P4. A left reflection "
        "Pk shades rows k to 6 of columns k to 4 in the accent colour and opens the cells below the diagonal in "
        "column k, marked 0. A right reflection Qk shades columns k + 1 to 4 of rows k to 6 and opens row k to "
-       "the right of the superdiagonal. The last grid keeps only the diagonal and the superdiagonal.")
+       "the right of the superdiagonal. Entries a reflection kept are grey. The last grid keeps only the diagonal and the superdiagonal.")
 
 
 @figure("c3-svdc-bidiagonal-steps", size=(FULL, 1.45), panels=6, alt=ALT)

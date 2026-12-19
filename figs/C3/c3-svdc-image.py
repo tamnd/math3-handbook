@@ -25,8 +25,8 @@ for k, r, f in ((1, 0.39, 0.50), (5, 0.14, 0.23), (20, 0.027, 0.039)):
 
 ALT = ("Four grey squares side by side. The first is the picture: a light background that darkens to the right, "
        "a dark disc at the upper left, a mid-grey square at the lower right and a dark diagonal bar at the upper "
-       "right. The rank 1 approximation is a pattern of horizontal and vertical bands. Rank 5 shows the disc, the "
-       "square and the bar with soft edges and stripes. Rank 20 is close to the picture.")
+       "right. The rank 1 approximation is a pattern of horizontal and vertical bands. Rank 5 shows the disc and the "
+       "square with soft edges, and a smeared bar with ripples around it. Rank 20 is close to the picture.")
 
 
 @figure("c3-svdc-image", size=(FULL, 1.75), panels=4, alt=ALT)

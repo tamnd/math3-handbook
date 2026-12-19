@@ -1,7 +1,7 @@
 """C3, Chapter 5, fig:svdc-opening. The singular values of the blurring matrix A of order 64 with s = 3
 (examples/C3/svd.Blur), computed in double precision, on a log scale. Dots: A as stored. Circles: A with each entry
 multiplied by 1 + 2^-53 r, r uniform in (-1, 1) (seed 1), a change of the size of one rounding. The two sets agree
-to 1 percent down to sigma_60 and differ in the last three values, which level off near 5e-17. The dashed line is
+to 1 percent down to sigma_60 and differ by 2 to 26 percent beyond; the last values level off near 5e-17. The dashed line is
 64 eps sigma_1; 57 values lie above it and 44 above 10^-8."""
 
 import math
@@ -19,13 +19,15 @@ S2 = np.linalg.svd(A * (1 + 2.0 ** -53 * rng.uniform(-1, 1, A.shape)), compute_u
 TOL = 64 * EPS * S[0]
 assert abs(S[0] - 0.9903) < 1e-4 and int(np.sum(S > TOL)) == 57 and int(np.sum(S > 1e-8)) == 44
 assert 1.5e-16 < S[60] < 3e-16 and np.all(S[61:] < 1e-16) and np.all(S[61:] > 3e-17)
-assert np.all(np.abs(S2[:60] / S[:60] - 1) < 0.01) and abs(S2[62] / S[62] - 1) > 0.1
-assert all(0.25 < S[i + 1] / S[i] < 0.6 for i in range(30, 60))
+REL = np.abs(S2 / S - 1)
+assert np.all(REL[:60] < 0.01) and np.all((0.02 < REL[60:]) & (REL[60:] < 0.26)) and REL[61] > 0.1
+FAC = S[29:60] / S[30:61]     # sigma_30/sigma_31 up to sigma_60/sigma_61
+assert 1.7 < FAC[0] < 1.85 and 3.7 < FAC.max() < 4 and np.all(np.diff(FAC[:30]) > 0)
 
 ALT = ("A plot on a log scale of the 64 singular values of the blurring matrix against their index. The dots fall "
-       "from about 1 at index 1, slowly at first and then by a factor between 2 and 4 per index, to about 2 times "
+       "from about 1 at index 1, slowly at first and then by a factor per index that grows from about 1.8 to almost 4, to about 2 times "
        "10^-16 at index 61, and then level off near 5 times 10^-17. Grey circles for a matrix changed by one "
-       "rounding sit on the dots except for the last three. A dashed line at about 1.4 times 10^-14 has 57 dots "
+       "rounding sit on the dots down to index 60 and differ from them by 2 to 26 percent beyond. A dashed line at about 1.4 times 10^-14 has 57 dots "
        "above it.")
 
 

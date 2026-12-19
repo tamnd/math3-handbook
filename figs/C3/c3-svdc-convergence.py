@@ -31,7 +31,7 @@ for k, b in enumerate(BLOCK):
 ALT = ("A log plot of the size of the last superdiagonal entry of the active block against the step number from "
        "1 to 16, from 1 down to 10 to the -32. The steps fall into runs, one for each entry f7, f6, down to f1, "
        "separated by thin vertical lines. In each run the value drops steeply, from about 10 to the -3 to 10 "
-       "to the -8 to below 10 to the -22 in the first run, and crosses the dashed line at the unit roundoff, "
+       "to the -8 to below 10 to the -22 in the first run, and crosses the dashed line at the machine epsilon, "
        "where the entry is set to zero.")
 
 

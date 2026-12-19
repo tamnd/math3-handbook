@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The singular values move by at most $\lVert E \rVert_2$ when $A$ changes by $E$, by Weyl's theorem for the matrix $J(A)$ with the eigenvalues $\pm \sigma_i$. Singular vectors move by about $\lVert E \rVert_2$ divided by a gap (@prop:svdc-jordan-wielandt, @thm:svdc-perturbation, @thm:svdc-mirsky).
+- The singular values move by at most $\lVert E \rVert_2$ when $A$ changes by $E$. Singular vectors move by about $\lVert E \rVert_2$ divided by a gap (@prop:svdc-jordan-wielandt, @thm:svdc-perturbation, @thm:svdc-mirsky).
 - Reflections from both sides reduce $A$ to a bidiagonal $B$ in $4 m n^{2} - \tfrac43 n^{3}$ flops. QR first is cheaper for $m > \tfrac53 n$ (@thm:svdc-golub-kahan, @alg:svdc-bidiagonalize).
 - The Golub-Reinsch step is a shifted QR step on $B^{\mathsf T} B$, carried out by rotations that chase a bulge down $B$. With the Wilkinson shift a superdiagonal entry goes to 0 at a cubic rate (@prop:svdc-implicit-shift, @alg:svdc-golub-reinsch, @fig:svdc-convergence).
 - The singular values of a bidiagonal matrix have high relative accuracy, and the zero-shift step computes the small ones accurately (@thm:svdc-demmel-kahan).

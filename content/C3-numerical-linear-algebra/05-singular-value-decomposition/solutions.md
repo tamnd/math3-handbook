@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:svdc-golub-reinsch
 1. On $d_{lo}$, $f_{lo}$ and the shift, which depends on the last two columns of the block.
-2. A small singular value can be much smaller than $\lVert B \rVert$. Setting $f_i$ to 0 is then a relative change of $f_i$ of size $\varepsilon_{\mathrm{mach}}$ against its neighbours, which by @thm:svdc-demmel-kahan keeps all values to high relative accuracy.
+2. A test against $\lVert B \rVert_2$ would set to zero entries that are large compared with a small singular value, and would destroy it. The test against the neighbours is safer, but setting $f_i$ to 0 is not a scaling, so @thm:svdc-demmel-kahan does not cover it. Demmel and Kahan use a sharper test for full relative accuracy.
 3. Every new entry is a product or quotient of old ones, each with a small relative error, so @thm:svdc-demmel-kahan applies. The shifted step subtracts $\mu$ and may cancel.
 :::
 

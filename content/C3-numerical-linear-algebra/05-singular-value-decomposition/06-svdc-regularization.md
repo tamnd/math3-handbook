@@ -2,7 +2,7 @@
 title: Ill-posed problems and regularization
 ---
 
-Return to the blurred signal of @sec:svdc-opening. The function `Problem` takes the signal $x$ with a box on $(0.2, 0.45)$ and a smooth bump at 0.7. It forms $b = A x + e$ with the blurring matrix @eq:svdc-blur and noise $e$ of norm $10^{-3} \lVert A x \rVert = 3.98 \cdot 10^{-3}$. The task is to recover $x$ from $b$.
+Return to the blurred signal of @sec:svdc-opening. The function `Problem` takes the signal $x$ with a box on $(0.2, 0.45)$ and a smooth bump at 0.7. It forms $b = A x + e$ with the blurring matrix @eq:svdc-blur and noise $e$ of norm $10^{-3} \lVert A x \rVert = 3.98 \cdot 10^{-3}$.
 
 ## Why the naive solution fails
 
@@ -56,7 +56,7 @@ $$ \lVert x_\lambda \rVert_2^{2} = \sum_{\sigma_i > 0} \Bigl( \frac{\varphi_i c_
 :::
 
 ::: proof
-Write $x = V y$. Since $V$ is orthogonal, $\lVert x \rVert = \lVert y \rVert$, and $U^{\mathsf T}(A x - b)$ has the entries $\sigma_i y_i - c_i$ for $i \le n$ and the entries of $U^{\mathsf T} b_\perp$ beyond. So @eq:svdc-tikhonov equals
+Write $x = V y$. Since $V$ is orthogonal, $\lVert x \rVert = \lVert y \rVert$, and $U^{\mathsf T}(A x - b)$ has the entries $\sigma_i y_i - c_i$ for $i \le n$ and the entries of $-U^{\mathsf T} b_\perp$ beyond. So @eq:svdc-tikhonov equals
 $$ \sum_{i = 1}^{n} \bigl( (\sigma_i y_i - c_i)^{2} + \lambda^{2} y_i^{2} \bigr) + \lVert b_\perp \rVert^{2} . $$
 Each term depends on one $y_i$, and its derivative $2 \sigma_i (\sigma_i y_i - c_i) + 2 \lambda^{2} y_i$ vanishes at $y_i = \sigma_i c_i / (\sigma_i^{2} + \lambda^{2}) = \varphi_i c_i / \sigma_i$. The term is a strictly convex quadratic, so this is its minimum. Then $\sigma_i y_i - c_i = -(1 - \varphi_i) c_i$, which gives @eq:svdc-lnorms.
 :::
@@ -69,7 +69,7 @@ The filter factors as functions of $\sigma$ for $\lambda = 10^{-3}$. The truncat
 
 ## The L-curve
 
-The parameter decides everything. If $\lambda$ is too small, noise dominates, and at $\lambda = 10^{-6}$ the error $\lVert x_\lambda - x \rVert / \lVert x \rVert$ is above 98. If $\lambda$ is too large, the signal is smoothed away. As $\lambda$ grows, the residual norm grows and the solution norm falls (@exr:svdc-lcurve). Plotted against each other on log scales, the two norms trace the **L-curve**, named for its shape. Hansen proposed the corner, the point of largest curvature, as the parameter [@hansen1992].
+If $\lambda$ is too small, noise dominates, and at $\lambda = 10^{-6}$ the error $\lVert x_\lambda - x \rVert / \lVert x \rVert$ is above 98. If $\lambda$ is too large, the signal is smoothed away. As $\lambda$ grows, the residual norm grows and the solution norm falls (@exr:svdc-lcurve). Plotted against each other on log scales, the two norms trace the **L-curve**, named for its shape. Hansen proposed the corner, the point of largest curvature, as the parameter [@hansen1992].
 
 ::: algorithm alg:svdc-tikhonov (Tikhonov regularization with the L-curve)
 1. compute the SVD $A = U \Sigma V^{\mathsf T}$ and $c = U^{\mathsf T} b$

@@ -13,7 +13,7 @@ A vector $x$ that solves the constraint with a minimal correction is a total lea
 Write $C = [A, \; b]$, of size $m \times (n + 1)$, and $\Delta C = [\Delta A, \; \Delta b]$. The constraint says $(C + \Delta C) z = 0$ for $z = (x, -1)$. So we look for the nearest matrix to $C$ with a null vector whose last entry is not 0. By @thm:eckart-young the nearest matrix of rank $n$ comes from the last singular triple of $C$.
 
 ::: theorem thm:svdc-tls (Solution of total least squares)
-Let $C = [A, \; b]$ have the singular values $\sigma_1(C) \ge \dots \ge \sigma_{n + 1}(C)$, and let $v = v_{n + 1}$ be a right singular vector for $\sigma_{n + 1}(C)$. If
+Let $C = [A, \; b]$ have the singular values $\sigma_1(C) \ge \dots \ge \sigma_{n + 1}(C)$, and let $v$ be a unit right singular vector of $C$ for $\sigma_{n + 1}(C)$, with the components $v_1, \dots, v_{n + 1}$. If
 $$ \sigma_n(A) > \sigma_{n + 1}(C) , $$ {#eq:svdc-tls-cond}
 then $v_{n + 1} \ne 0$, and the problem @eq:svdc-tls has the unique solution
 $$ x_{\mathrm{TLS}} = -\frac{1}{v_{n + 1}} \, (v_1, \dots, v_n)^{\mathsf T} , \qquad \Delta C = -C v v^{\mathsf T} , \qquad \lVert \Delta C \rVert_F = \sigma_{n + 1}(C) . $$ {#eq:svdc-tls-x}
@@ -37,7 +37,7 @@ If @eq:svdc-tls-cond fails, the problem may have no solution or many. The functi
 4. return $x = -(v_1, \dots, v_n)^{\mathsf T} / v_{n + 1}$ and $\sigma_{n + 1}(C)$
 :::
 
-The cost is that of two SVDs, of $A$ and of $C$, about twice that of least squares by QR. The equation $(A^{\mathsf T} A - \sigma^{2} I) x = A^{\mathsf T} b$ shows how the two methods differ. Least squares solves it with $\sigma = 0$, and Tikhonov adds $\lambda^{2} I$. Total least squares subtracts $\sigma^{2} I$, which makes the matrix closer to singular. So $\lVert x_{\mathrm{TLS}} \rVert \ge \lVert x_{\mathrm{LS}} \rVert$, and the problem is worse conditioned than least squares.
+The cost is that of two SVDs, of $A$ and of $C$, at least four times that of least squares by QR. When $m$ is much larger than $n$, a QR factorization of $C$ first reduces both to matrices of order $n + 1$, since the leading block of its $R$ factor is that of $A$. The equation $(A^{\mathsf T} A - \sigma^{2} I) x = A^{\mathsf T} b$ compares the methods. Least squares solves it with $\sigma = 0$, and Tikhonov adds $\lambda^{2} I$. Total least squares subtracts $\sigma^{2} I$, which makes the matrix closer to singular. So $\lVert x_{\mathrm{TLS}} \rVert \ge \lVert x_{\mathrm{LS}} \rVert$, and the problem is worse conditioned than least squares.
 
 ::: figure fig:svdc-tls {fig=c3-svdc-tls width=0.95}
 A line $y = \eta t$ fitted to 12 centred points with errors in both coordinates. Left: least squares, with slope 0.67, which minimizes the squared vertical distances (grey segments). Right: total least squares, with slope 0.82, which minimizes the squared perpendicular distances.

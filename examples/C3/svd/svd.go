@@ -170,7 +170,7 @@ func Step(d, e []float64, lo, hi int, mu float64, U, V *mat.Dense) {
 }
 
 // ZeroShiftStep does one QR step with the shift 0 on the block lo..hi, in the form of Demmel and Kahan: every new
-// entry is a product or a quotient of old ones, with no subtraction.
+// entry is computed by products, quotients and square roots of sums of squares, with no subtraction.
 func ZeroShiftStep(d, e []float64, lo, hi int, U, V *mat.Dense) {
 	cs, oldcs, oldsn := 1.0, 1.0, 0.0
 	for i := lo; i < hi; i++ {
