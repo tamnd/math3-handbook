@@ -1,0 +1,12 @@
+key: lambek1964
+type: article
+authors: [Joachim Lambek]
+title: A module is flat if and only if its character module is injective
+journal: Canadian Mathematical Bulletin
+volume: 7
+number: 2
+year: 1964
+pages: 237-243
+doi: 10.4153/CMB-1964-021-9
+open: true
+note: Proves the test of the title with the tensor-Hom adjunction, and uses it to move results between flat and injective modules.

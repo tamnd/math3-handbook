@@ -4457,3 +4457,59 @@
     vi: [các môđun cảm sinh, biểu diễn cảm sinh]
   home: A6/06-hom-adjunction/05-hadj-scalars
   prerequisites: [group-algebra, extension-of-scalars, restriction-of-scalars]
+- id: injective-module
+  term:
+    en: injective module
+    vi: môđun nội xạ
+  forms:
+    en: [injective modules]
+    vi: [các môđun nội xạ]
+  home: A6/07-injective-flat/01-injf-injective
+  prerequisites: [left-module, exact-sequence, projective-module]
+  mathlib: Module.Injective
+- id: divisible-module
+  term:
+    en: divisible module
+    vi: môđun chia được
+  forms:
+    en: [divisible modules, divisible group, divisible groups]
+    vi: [nhóm chia được, các nhóm chia được]
+  home: A6/07-injective-flat/02-injf-baer
+  prerequisites: [module, integral-domain]
+  mathlib: DivisibleBy
+- id: prufer-group
+  term:
+    en: Prüfer group
+    vi: nhóm Prüfer
+  forms:
+    en: [Prüfer groups]
+  home: A6/07-injective-flat/03-injf-divisible
+  prerequisites: [abelian-group, divisible-module]
+- id: character-module
+  term:
+    en: character module
+    vi: môđun đặc trưng
+  forms:
+    en: [character modules]
+  home: A6/07-injective-flat/03-injf-divisible
+  prerequisites: [left-module, injective-module]
+- id: flat-module
+  term:
+    en: flat module
+    vi: môđun phẳng
+  forms:
+    en: [flat modules]
+    vi: [các môđun phẳng]
+  home: A6/07-injective-flat/04-injf-flat
+  prerequisites: [tensor-product-modules, exact-sequence]
+  mathlib: Module.Flat
+- id: localized-module
+  term:
+    en: localized module
+    vi: môđun địa phương hóa
+  forms:
+    en: [localization of a module, localizations of modules, localized modules]
+    vi: [địa phương hóa của môđun]
+  home: A6/07-injective-flat/05-injf-localization
+  prerequisites: [multiplicative-set, ring-of-fractions, module]
+  mathlib: LocalizedModule

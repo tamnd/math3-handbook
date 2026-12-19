@@ -1,0 +1,5 @@
+title: Injective and flat modules, and localization
+budget: 28
+concepts: [injective-module, divisible-module, prufer-group, character-module, flat-module, localized-module]
+figures: [a6-injf-opening, a6-injf-zorn, a6-injf-prufer, a6-injf-divisible, a6-injf-flat, a6-injf-localization, a6-injf-local, a6-injf-dual-triangles, a6-injf-table]
+sources: [baer1940, prufer1923, eckmannschopf1953, lambek1964, serre1956, cartaneilenberg1956, baer1937, rotman1995, lam1999, lang2002, dummitfoote2004, mathlib2026]

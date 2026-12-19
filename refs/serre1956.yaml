@@ -1,0 +1,11 @@
+key: serre1956
+type: article
+authors: [Jean-Pierre Serre]
+title: Géométrie algébrique et géométrie analytique
+journal: Annales de l'Institut Fourier
+volume: 6
+year: 1956
+pages: 1-42
+doi: 10.5802/aif.59
+open: true
+note: In French. Compares algebraic and analytic varieties over the complex numbers. It defines flat modules and uses them to compare the local rings of the two kinds.
