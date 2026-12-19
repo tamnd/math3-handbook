@@ -73,7 +73,8 @@ ALT = ("Two triangular bumps, at 0 with height 1 and half width 1/4 and at 2 wit
 
 @figure("n6-ldiff-weak-type", size=(FULL, 1.8), aspect="auto", alt=ALT)
 def weak(c):
-    c.axes(-3, 5, 0, 1.15, xlabel="x", ylabel="", xticks=[-2, 0, 2, 4], yticks=[0.3, 1], origin=(-3, 0), zero="", over=0.12)
+    c.axes(-3, 5, 0, 1.15, xlabel="x", ylabel="", xticks=[-2, 0, 2, 4], yticks=[0.3, 1], origin=(-3, 0),
+           zero="", over=0.12)
     c.segment((-3, ALPHA), (5, ALPHA), color="muted", width=0.6, dash="dashed")
     c.label((5, ALPHA), r"\alpha", pos="above left")
     c.function(f, -3, 5, n=800, color="ink", width=1.0)

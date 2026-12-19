@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="121.95pt" viewBox="0 0 374.29 121.95">
 <!-- figure n6-ldiff-weak-type from figs/N6/n6-ldiff-weak-type.py, function weak; fig:ldiff-weak-type -->
-<metadata id="m3-figure">{"name": "n6-ldiff-weak-type", "source": "figs/N6/n6-ldiff-weak-type.py", "function": "weak", "labels": ["fig:ldiff-weak-type"], "sha256": "65f2718c415915de15f1350cc76fbbb8871813844e65c9ca258cddc50a37ee6e", "alt": "Two triangular bumps, at 0 with height 1 and half width 1/4 and at 2 with height 1 and half width 1/2, and their maximal function, which is larger and falls slowly on both sides. A dashed line at height 0.3; the two intervals where the maximal function lies above it are thick on the x axis, around -0.24 to 0.24 and 1.52 to 2.48."}</metadata>
+<metadata id="m3-figure">{"name": "n6-ldiff-weak-type", "source": "figs/N6/n6-ldiff-weak-type.py", "function": "weak", "labels": ["fig:ldiff-weak-type"], "sha256": "36c7cb8d8d80da40e35614f26d81a3736cd8e240a9874bf4a04a60379d8ceadb", "alt": "Two triangular bumps, at 0 with height 1 and half width 1/4 and at 2 with height 1 and half width 1/2, and their maximal function, which is larger and falls slowly on both sides. A dashed line at height 0.3; the two intervals where the maximal function lies above it are thick on the x axis, around -0.24 to 0.24 and 1.52 to 2.48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

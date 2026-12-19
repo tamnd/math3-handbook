@@ -19,7 +19,7 @@ $$ \lim_{r \to 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm = f(x) \qquad \tex
 This is **Lebesgue's differentiation theorem**. The idea of the proof is in @fig:ldiff-proof. Write $f = g + h$, with $g$ continuous and $\lVert h \rVert_1$ small. The function $g$ causes no trouble. The function $h$ can be large only on a set of small measure, and the maximal inequality says the same of its averages.
 
 ::: figure fig:ldiff-proof {fig=n6-ldiff-proof width=0.95}
-Left: a step function $f$ with eight steps on $[0, 1]$ (ink), and a continuous $g$ with $\lVert f - g \rVert_1 \approx 0.025$ (accent), which is linear on short intervals at the jumps. Right: $|h| = |f - g|$ (ink) and $Mh$ (accent). The points where $Mh > \alpha$ for $\alpha = 0.2$ form the thick segments, of total length about $0.18$, below the bound $3 \lVert h \rVert_1 / \alpha \approx 0.38$. Outside them the averages of $f$ stay close to those of $g$.
+Left: a step function $f$ with eight steps on $[0, 1]$ (ink), and a continuous $g$ with $\lVert f - g \rVert_1 \approx 0.046$ (accent), which is linear on short intervals at the jumps. Right: $|h| = |f - g|$ (ink) and $Mh$ (accent). The points where $Mh > \alpha$ for $\alpha = 0.2$ form the thick segments, of total length about $0.08$, below the bound $3 \lVert h \rVert_1 / \alpha = 0.69$. Outside them the averages of $f$ stay close to those of $g$.
 :::
 
 ::: proof
@@ -54,7 +54,7 @@ The function $\mathbf{1}_E$ is locally integrable, and $A_r \mathbf{1}_E(x)$ is 
 So a measurable set can not be spread out evenly. No set $E \subseteq \mathbb{R}$ has $m(E \cap I) = \frac12 m(I)$ for every interval $I$ (@exr:ldiff-half-density). The fat Cantor set $S$ of @ex:omeas-fat-cantor-intervals contains no interval, but almost all its points are points of density. At a boundary point the ratio may tend to a number between $0$ and $1$, as @fig:ldiff-density shows.
 
 ::: figure fig:ldiff-density {fig=n6-ldiff-density width=0.95}
-Left: an equilateral triangle $E$, with discs of radius $r = 0.15$ around an inner point, a point on a side, a corner and an outer point. Right: the ratio $m(E \cap B(x, r)) / m(B(x, r))$ against $r$ for these four points. As $r \to 0$ it tends to $1$, $\frac12$, $\frac16$ and $0$. The corner has the angle $\frac{\pi}{3}$, a sixth of the full angle.
+Left: an equilateral triangle $E$, with discs of radius $r = 0.15$ around an inner point, a point on a side, a corner and an outer point. Right: the ratio $m(E \cap B(x, r)) / m(B(x, r))$ against $r$ for these four points, each in the colour of its point. As $r \to 0$ it tends to $1$, $\frac12$, $\frac16$ and $0$. The corner has the angle $\frac{\pi}{3}$, a sixth of the full angle.
 :::
 
 ::: check chk:ldiff-theorem

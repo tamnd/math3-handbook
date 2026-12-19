@@ -25,7 +25,7 @@ On $\mathbb{R}$ the intervals $(x, x + h_k]$ and $(x - h_k, x]$ with $h_k \to 0$
 In $\mathbb{R}^2$, squares $[0, h]^2$ shrink nicely to the corner $0$ as $h \to 0$. Thin rectangles do not, as @fig:ldiff-nicely shows. The condition $m(E_k) \ge c \, m(B(x, r_k))$ bounds the eccentricity of the sets.
 
 ::: figure fig:ldiff-nicely {fig=n6-ldiff-nicely width=0.95}
-Left: the dyadic intervals $I_k$ that hold $x = 0.3$ for $k = 1, \dots, 5$ (accent), each inside the window $B(x, 2^{1-k})$ (grey). Each fills a quarter of its window. Right: the rectangles $[0, h] \times [0, h^2]$ for $h = 1$, $0.7$ and $0.45$, and the circles through their far corners. A disc $B(0, r)$ that holds such a rectangle has $r \ge h$, so the rectangle fills at most the part $\frac{h}{\pi}$ of it. This tends to $0$, and the rectangles do not shrink nicely.
+Left: the dyadic intervals $I_k$ that hold $x = 0.3$ for $k = 1, \dots, 5$ (accent), each inside the window $B(x, 2^{1-k})$ (grey). Each fills a quarter of its window. Right: the rectangles $[0, h] \times [0, h^2]$ for $h = 1$, $0.7$ and $0.45$, and the quarter circles about $0$ through their far corners (dashed). A disc $B(0, r)$ that holds such a rectangle has $r \ge h$, so the rectangle fills at most the part $\frac{h}{\pi}$ of it. This tends to $0$, and the rectangles do not shrink nicely.
 :::
 
 Averages with a weight are also local averages. This covers the mollifiers of @def:lsp-mollifier.
