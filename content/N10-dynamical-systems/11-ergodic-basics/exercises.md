@@ -73,7 +73,7 @@ Use the functions `Average`, `Discrepancy`, `Rotation`, `LeadingDigits` and `Lea
 :::
 
 ::: exercise exr:erg-lean {level=2 lean=true}
-Mathlib defines `Function.birkhoffSum f g n x` as the sum of `g (f^[k] x)` over `k ∈ Finset.range n`, and `birkhoffAverage` as this sum divided by `n`. Let `x` be a fixed point of `f`, that is, `Function.IsFixedPt f x`. Prove that `birkhoffSum f g n x = n • g x` by induction on `n`, with `birkhoffSum_succ_apply`. Then find the lemma `Function.IsFixedPt.birkhoffSum_eq` and check that it gives the same statement.
+Mathlib defines `birkhoffSum f g n x` as the sum of `g (f^[k] x)` over `k ∈ Finset.range n`, and `birkhoffAverage` as this sum divided by `n`. Let `x` be a fixed point of `f`, that is, `Function.IsFixedPt f x`. Prove that `birkhoffSum f g n x = n • g x` by induction on `n`, with `birkhoffSum_succ_apply`. Then find the lemma `Function.IsFixedPt.birkhoffSum_eq` and check that it gives the same statement.
 :::
 
 ::: exercise exr:erg-krylov-limits {level=3}
