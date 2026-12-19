@@ -1,0 +1,12 @@
+key: clifford1878
+type: article
+authors: [William Kingdon Clifford]
+title: Applications of Grassmann's extensive algebra
+journal: American Journal of Mathematics
+volume: 1
+number: 4
+year: 1878
+pages: 350-358
+doi: 10.2307/2369379
+open: true
+note: Joins Grassmann's products with Hamilton's quaternions. Takes units that anticommute and square to -1, and finds the algebras that they generate.

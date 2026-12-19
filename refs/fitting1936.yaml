@@ -1,0 +1,10 @@
+key: fitting1936
+type: article
+authors: [Hans Fitting]
+title: Die Determinantenideale eines Moduls
+journal: Jahresbericht der Deutschen Mathematiker-Vereinigung
+volume: 46
+year: 1936
+pages: 195-228
+open: true
+note: In German. Defines the ideals of minors of a module given by generators and relations, and proves that they depend only on the module.
