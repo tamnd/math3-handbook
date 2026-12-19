@@ -21,16 +21,16 @@ The proof of part 1 is a greedy choice. @alg:ldiff-vitali states it, and @fig:ld
 
 ```go file=examples/N6/maximal/maximal.go region=vitali
 for _, i := range order {
-	ok := true
-	for _, j := range chosen {
-		if balls[i].Meets(balls[j]) {
-			ok = false
-			break
-		}
-	}
-	if ok {
-		chosen = append(chosen, i)
-	}
+    ok := true
+    for _, j := range chosen {
+        if balls[i].Meets(balls[j]) {
+            ok = false
+            break
+        }
+    }
+    if ok {
+        chosen = append(chosen, i)
+    }
 }
 ```
 

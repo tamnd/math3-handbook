@@ -53,7 +53,7 @@ At $0$ and $1$ the value is $\frac12$, although $f = 1$ there. The set $\{ Mf > 
 :::
 
 ::: solution exr:ldiff-step-points
-Put $c_0 = c_{k+1} = 0$, so that $f = c_i$ just left of $t_i$ and $f = c_{i+1}$ at $t_i$ and just right of it. Each point that is not one of $t_0, \dots, t_k$ has a neighbourhood where $f$ is constant, so it is a Lebesgue point. At $t_i$ and for small $r$, the mean of $|f - f(t_i)|$ over $B(t_i, r)$ is $\frac12 |c_i - c_{i+1}|$. So $t_i$ is a Lebesgue point exactly when $c_i = c_{i+1}$.
+Put $c_0 = c_{k+1} = 0$, so that near $t_i$, $f = c_i$ on the left of $t_i$ and $f = c_{i+1}$ at $t_i$ and on its right. Each point that is not one of $t_0, \dots, t_k$ has a neighbourhood where $f$ is constant, so it is a Lebesgue point. At $t_i$ and for small $r$, the mean of $|f - f(t_i)|$ over $B(t_i, r)$ is $\frac12 |c_i - c_{i+1}|$. So $t_i$ is a Lebesgue point exactly when $c_i = c_{i+1}$.
 :::
 
 ::: solution exr:ldiff-square-corner
@@ -172,5 +172,5 @@ theorem average_const_ball (x : ℝ) {r : ℝ} (hr : 0 < r) (c : ℝ) :
 #check @VitaliFamily.ae_tendsto_average
 ```
 
-The `#check` prints the theorem for a Vitali family `v`: if `f` is locally integrable, then for almost every `x` the averages `⨍ y in a, f y ∂μ` tend to `f x` along `v.filterAt x`, as the sets `a` of `v` shrink to `x`.
+The `#check` prints the theorem for a Vitali family `v`. If `f` is locally integrable, then for almost every `x` the averages `⨍ y in a, f y ∂μ` tend to `f x` along `v.filterAt x`, as the sets `a` of `v` shrink to `x`.
 :::

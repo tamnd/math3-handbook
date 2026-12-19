@@ -72,11 +72,11 @@ The same ideas work for sequences. For $a_1, \dots, a_N$, put $a_j = 0$ for the 
 
 ```go file=examples/N6/maximal/maximal.go region=maximal
 for i := range n {
-	for k := 0; k <= n; k++ {
-		lo, hi := max(i-k, 0), min(i+k+1, n)
-		avg := (s[hi] - s[lo]) / float64(2*k+1)
-		m[i] = max(m[i], avg)
-	}
+    for k := 0; k <= n; k++ {
+        lo, hi := max(i-k, 0), min(i+k+1, n)
+        avg := (s[hi] - s[lo]) / float64(2*k+1)
+        m[i] = max(m[i], avg)
+    }
 }
 ```
 

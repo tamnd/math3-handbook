@@ -18,7 +18,7 @@ $$ \int_0^1 c'(x) \, dx = 0 < 1 = c(1) - c(0) . $$
 :::
 
 ::: proof
-Each $x \in [0, 1] \setminus C$ lies in an open interval removed from $[0, 1]$ at some stage, and $c$ is constant there (@prop:bv-cantor-function), so $c'(x) = 0$. The Cantor set $C$ is null (@ex:leb-cantor-null). The stage $C_n$ is a union of $2^n$ disjoint closed intervals $[s_i, t_i]$ of total length $(2/3)^n$. Since $c$ is constant on the gaps between them, $\sum_i (c(t_i) - c(s_i)) = c(1) - c(0) = 1$. The total length tends to $0$ while the sum stays $1$, so no $\delta$ works for $\varepsilon = 1$.
+Each $x \in [0, 1] \setminus C$ lies in an open interval removed from $[0, 1]$ at some stage, and $c$ is constant there (@prop:bv-cantor-function), so $c'(x) = 0$. The Cantor set $C$ is null (@ex:leb-cantor-null). The stage $C_n$ is a union of $2^n$ disjoint closed intervals $[s_i, t_i]$ of total length $(2/3)^n$. Since $c$ is constant on the gaps between them, $\sum_i (c(t_i) - c(s_i)) = c(1) - c(0) = 1$. The total length tends to $0$ while the sum stays $1$, so no $\delta$ works for $\varepsilon = 1$ (@fig:ldiff-cantor).
 :::
 
 ::: figure fig:ldiff-cantor {fig=n6-ldiff-cantor width=0.95}

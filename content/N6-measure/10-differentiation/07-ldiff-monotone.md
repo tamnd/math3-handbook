@@ -41,7 +41,7 @@ Part 2 follows from part 1 and @thm:bv-jordan, since $F = F(a) + p - n$ with $p$
 The inequality @eq:ldiff-monotone can be strict for two reasons, jumps and a singular continuous part. For the Cantor function, $\int_0^1 c' = 0 < 1$. @fig:ldiff-monotone shows the jumps of @ex:bv-jumps. By @thm:ldiff-ftc, equality holds in @eq:ldiff-monotone on every interval exactly when $F$ is absolutely continuous.
 
 ::: figure fig:ldiff-monotone {fig=n6-ldiff-monotone width=0.95}
-Left: the increasing function $F(x) = \frac{x}{2} + \sum 2^{-n}$ of @ex:bv-jumps, the sum over the $n \ge 2$ with $\frac1n \le x$ (ink), and the integral $\frac{x}{2}$ of its derivative (accent). Right: the difference quotients $(F(x + h) - F(x)) / h$ for $h = 0.01$. They equal $\frac12$ except just to the left of the jumps, where they are large (cut off at $6$). So $F' = \frac12$ almost everywhere, and $\int_0^1 F' = \frac12 < 1 = F(1) - F(0)$.
+Left: the increasing function $F(x) = \frac{x}{2} + \sum 2^{-n}$ of @ex:bv-jumps, the sum over the $n \ge 2$ with $\frac1n \le x$ (ink), and the integral $\frac{x}{2}$ of its derivative (accent). Right: the difference quotients $(F(x + h) - F(x)) / h$ for $h = 0.01$. They equal $\frac12$ except on short intervals to the left of the jumps, where they are large (cut off at $6$). So $F' = \frac12$ almost everywhere, and $\int_0^1 F' = \frac12 < 1 = F(1) - F(0)$.
 :::
 
 ::: check chk:ldiff-monotone
