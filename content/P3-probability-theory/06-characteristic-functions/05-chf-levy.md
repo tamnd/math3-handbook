@@ -92,7 +92,7 @@ so $\lvert A a_n - B b_n \rvert \le \lvert A - B \rvert + \lvert a_n - b_n \rver
 ::: example ex:chf-wlln (The weak law from characteristic functions)
 Let $X_1, X_2, \ldots$ be independent with the same law, with $\mathbb{E} \lvert X_1 \rvert < \infty$ and $\mathbb{E} X_1 = m$. Let $\bar X_n = (X_1 + \cdots + X_n)/n$. By @prop:chf-basic and @prop:chf-sum, $\bar X_n$ has the characteristic function $\varphi(t/n)^n$. Fix $t$. By @thm:chf-moments with $n = 1$, $\varphi(s) = 1 + ims + o(s)$, and by @prop:chf-taylor-bound, $e^{ims} = 1 + ims + O(s^2)$. So $\lvert \varphi(t/n) - e^{imt/n} \rvert = o(1/n)$, and @lem:chf-power-gap gives
 $$ \big\lvert \varphi(t/n)^n - e^{imt} \big\rvert \le n \, \big\lvert \varphi(t/n) - e^{imt/n} \big\rvert \to 0 . $$
-The limit $e^{imt}$ is the characteristic function of the point mass at $m$, and it is continuous. By @thm:chf-levy-continuity, $\bar X_n \Rightarrow m$. This is weaker than the strong law (@prop:slaw-iid-truncation), but the proof uses only the first moment and no truncation. For the Cauchy law of the opening example of the chapter, $\varphi(t/n)^n = e^{-\lvert t \rvert}$ for all $n$, and the means do not settle.
+The limit $e^{imt}$ is the characteristic function of the point mass at $m$, and it is continuous. By @thm:chf-levy-continuity, $\bar X_n \Rightarrow m$. This is weaker than the strong law (@prop:slaw-iid-truncation), but the proof needs no truncation. For the Cauchy law of the opening example of the chapter, $\varphi(t/n)^n = e^{-\lvert t \rvert}$ for all $n$, and the means do not settle.
 :::
 
 ::: check chk:chf-levy

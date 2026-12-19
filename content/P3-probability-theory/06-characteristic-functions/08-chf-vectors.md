@@ -25,7 +25,7 @@ As for $d = 1$, $\varphi_X(0) = 1$, $\lvert \varphi_X \rvert \le 1$ and $\varphi
 $$ I_T = \frac{1}{(2\pi)^d} \int_{[-T, T]^d} k_1(t_1) \cdots k_d(t_d) \, \varphi(t) \, dt . $$
 The integrand, written as an integral over $x$ against the law of $X$, is bounded by $\prod_j (b_j - a_j)$. As in that proof, Fubini's theorem (@thm:fub-fubini) gives $I_T = \mathbb{E}\big[ \prod_j \frac{1}{2\pi} J_{j,T}(X_j) \big]$, where $J_{j,T}$ is the function $J_T$ of that proof for the interval $(a_j, b_j)$. Each factor is bounded by $8/\pi$, and it tends to $h_j(x) = \frac12 \big( \operatorname{sgn}(x - a_j) - \operatorname{sgn}(x - b_j) \big)$. By the bounded convergence theorem, $I_T \to \mathbb{E}\big[ \prod_j h_j(X_j) \big]$, and the same holds for $Y$.
 
-As in @thm:chf-uniqueness, the set of the points $c$ with $\mathbb{P}(X_j = c) > 0$ or $\mathbb{P}(Y_j = c) > 0$ for some $j$ is countable. Let $D$ be its complement, a dense set. If all $a_j$ and $b_j$ lie in $D$, then $\prod_j h_j(X_j) = \mathbf{1}\{X \in B\}$ almost surely, where $B = (a_1, b_1] \times \cdots \times (a_d, b_d]$. So $\mathbb{P}(X \in B) = \mathbb{P}(Y \in B)$ for all such boxes. They form a π-system, since the intersection of two of them is empty or another one. Each open set of $\mathbb{R}^d$ is a countable union of these boxes, since $D$ is dense, so they generate the Borel sets. By @thm:pspace-law-unique, $X$ and $Y$ have the same law.
+As in @thm:chf-uniqueness, the set of the points $c$ with $\mathbb{P}(X_j = c) > 0$ or $\mathbb{P}(Y_j = c) > 0$ for some $j$ is countable. Its complement contains a countable dense set $D$: for each pair of rational numbers $r < r'$, choose one point of the complement in $(r, r')$. If all $a_j$ and $b_j$ lie in $D$, then $\prod_j h_j(X_j) = \mathbf{1}\{X \in B\}$ almost surely, where $B = (a_1, b_1] \times \cdots \times (a_d, b_d]$. So $\mathbb{P}(X \in B) = \mathbb{P}(Y \in B)$ for all such boxes. They form a π-system, since the intersection of two of them is empty or another one. There are countably many of these boxes, and each open set of $\mathbb{R}^d$ is a union of them, since $D$ is dense, so they generate the Borel sets. By @thm:pspace-law-unique, $X$ and $Y$ have the same law.
 
 2. Let the coordinates be independent. The variables $e^{it_j X_j}$ are bounded complex functions of the independent coordinates. The argument in the proof of @prop:chf-sum, with induction on $d$, shows that the mean of their product is the product of their means. Conversely, let $\mu_1, \ldots, \mu_d$ be the laws of the coordinates, and let $Y$ have the product law $\mu_1 \otimes \cdots \otimes \mu_d$. By Fubini's theorem, $\varphi_Y(t) = \prod_j \varphi_{X_j}(t_j) = \varphi_X(t)$. By part 1, $X$ has the product law, and by @prop:indep-product-law its coordinates are independent.
 :::
@@ -54,7 +54,7 @@ From 3 to 1. Step 1: tightness. For each $j$, $\varphi_{X_{n,j}}(s) = \varphi_{X
 Step 2: the limit. Suppose that 1 fails. Then there are $f \in C_b(\mathbb{R}^d)$, $\delta > 0$ and a subsequence with $\lvert \mathbb{E} f(X_{n_k}) - \mathbb{E} f(X) \rvert \ge \delta$ for all $k$. By step 1 and part 1 of @thm:wconv-prokhorov, a further subsequence converges in law to some random vector $W$. By the direction from 1 to 3, applied to it, $\varphi_W = \lim \varphi_{X_{n_k}} = \varphi_X$ along it. By @prop:chf-vector-uniqueness, $W$ has the law of $X$, so $\mathbb{E} f(X_{n_k}) \to \mathbb{E} f(X)$ along the further subsequence. This contradicts the choice of $\delta$.
 :::
 
-For example, let $(U_n, V_n)$ be independent pairs with $U_n \Rightarrow U$ and $V_n \Rightarrow V$, and let $U$ and $V$ be independent. By part 2 of @prop:chf-vector-uniqueness and part 1 of @thm:chf-levy-continuity, $\varphi_{(U_n, V_n)}(s, t) = \varphi_{U_n}(s) \varphi_{V_n}(t) \to \varphi_U(s) \varphi_V(t) = \varphi_{(U, V)}(s, t)$, so $(U_n, V_n) \Rightarrow (U, V)$. For independent coordinates, the convergence of each coordinate is enough.
+For example, let $(U_n, V_n)$ be pairs with independent coordinates $U_n$ and $V_n$, with $U_n \Rightarrow U$ and $V_n \Rightarrow V$, and let $U$ and $V$ be independent. By part 2 of @prop:chf-vector-uniqueness and part 1 of @thm:chf-levy-continuity, $\varphi_{(U_n, V_n)}(s, t) = \varphi_{U_n}(s) \varphi_{V_n}(t) \to \varphi_U(s) \varphi_V(t) = \varphi_{(U, V)}(s, t)$, so $(U_n, V_n) \Rightarrow (U, V)$. For independent coordinates, the convergence of each coordinate is enough.
 
 ## Which functions are characteristic functions?
 
@@ -65,7 +65,7 @@ A function $g : \mathbb{R} \to \mathbb{C}$ is the characteristic function of a l
 $$ \sum_{j=1}^{n} \sum_{k=1}^{n} g(t_j - t_k) \, z_j \overline{z_k} \ge 0 . $$
 :::
 
-We call this result **Bochner's theorem**, and we prove only the first direction here. The other direction needs more Fourier analysis; Feller's book has a proof [@feller1968].
+We call this result **Bochner's theorem**, and we prove only the first direction here. The other direction needs more Fourier analysis; the second volume of Feller's book has a proof [@feller1971].
 
 ::: proof
 Let $g = \varphi_X$. By @lem:chf-complex-exp, $e^{i(t_j - t_k)X} z_j \overline{z_k} = \big(z_j e^{it_j X}\big) \overline{\big(z_k e^{it_k X}\big)}$. Summing over $j$ and $k$ and taking the mean,
@@ -101,7 +101,7 @@ So $e^{-\lvert t \rvert}$ is a mixture of triangles, and the standard Cauchy law
 The triangle functions $(1 - \lvert t \rvert / s)_+$ for $s = 0.5$, $1$, $2$ and $4$, and their mixture $e^{-\lvert t \rvert}$ (thick) with the weight $s e^{-s}$. Each triangle is a characteristic function, so the mixture is one too.
 :::
 
-Every even function $g$ with $g(0) = 1$ that is convex and decreasing on $[0, \infty)$ with the limit $0$ is such a mixture. This is Pólya's criterion, the subject of @exr:chf-polya-general. It shows, for example, that $e^{-\lvert t \rvert^a}$ is a characteristic function for $0 < a \le 1$.
+Every even continuous function $g$ with $g(0) = 1$ that is convex and nonincreasing on $[0, \infty)$ with the limit $0$ is such a mixture. This is Pólya's criterion, the subject of @exr:chf-polya-general. It shows, for example, that $e^{-\lvert t \rvert^a}$ is a characteristic function for $0 < a \le 1$.
 
 ::: check chk:chf-vectors
 1. Let $X$ be standard normal and $Y = X$. Is $\varphi_{(X, Y)}(s, t)$ the product $\varphi_X(s) \varphi_Y(t)$?

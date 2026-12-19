@@ -77,7 +77,7 @@ Let $\mu_n \Rightarrow \mu$ on $\mathbb{R}$, with the characteristic functions $
 ::: exercise exr:chf-mgf-moments {level=3}
 Let $X$ have all its moments finite, with $m_k = \mathbb{E} \lvert X \rvert^k$, and suppose that $m_k / k! \le C h^{-k}$ for all $k$, with constants $C$ and $h > 0$.
 
-1. Use part 3 of @thm:chf-moments at the point $t_0$, applied to the law of $X$ with the factor $e^{it_0 X}$, to show that $\varphi_X(t_0 + y) = \sum_k \varphi_X^{(k)}(t_0) y^k / k!$ for $\lvert y \rvert < h$.
+1. Apply @prop:chf-taylor-bound with $x = yX$, multiply by $e^{it_0 X}$ and take the mean, to show that $\varphi_X(t_0 + y) = \sum_k \varphi_X^{(k)}(t_0) y^k / k!$ for $\lvert y \rvert < h$.
 2. Deduce, as in @prop:chf-mgf-uniqueness, that any $Y$ with $\mathbb{E} Y^k = \mathbb{E} X^k$ for all $k$ has the law of $X$.
 3. Check the condition for the standard normal law, and show that it fails for the lognormal law of @ex:chf-lognormal-twins.
 :::

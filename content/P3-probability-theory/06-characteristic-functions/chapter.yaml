@@ -2,4 +2,4 @@ title: Characteristic functions and Lévy's continuity theorem
 budget: 32
 concepts: [complex-random-variable, characteristic-function, inversion-formula, levy-continuity-theorem, cramer-wold-device, bochner-theorem]
 figures: [p3-chf-opening, p3-chf-circle, p3-chf-table, p3-chf-inversion, p3-chf-taylor, p3-chf-tail-bound, p3-chf-not-continuous, p3-chf-lognormal, p3-chf-clt, p3-chf-polya]
-sources: [laplace1812, lyapunov1901, levy1925, bochner1932, cramerwold1936, polya1949, feller1968, durrett2019, billingsley1995, mathlib2026]
+sources: [laplace1812, lyapunov1901, levy1925, bochner1932, cramerwold1936, polya1949, feller1971, durrett2019, billingsley1995, mathlib2026]

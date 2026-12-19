@@ -139,7 +139,7 @@ A guide to the reading. Lévy's book gives an inversion formula of the form of @
 :::
 
 ::: solution exr:chf-cramer-wold-1936
-A guide to the reading. The paper proves that a law on $\mathbb{R}^d$ is fixed by the laws of all the projections $\langle t, X \rangle$, and that the convergence in law of all the projections gives the convergence in law of the vectors. The proof goes through the identity $\varphi_X(t) = \varphi_{\langle t, X \rangle}(1)$, as in the step from 2 to 3 of @thm:chf-cramer-wold, and a continuity theorem for characteristic functions on $\mathbb{R}^d$. The proof in this chapter replaces that continuity theorem by tightness of the coordinates and @thm:wconv-prokhorov, so only the uniqueness theorem in $\mathbb{R}^d$ is needed.
+A guide to the reading. The paper proves that the laws of all the projections $\langle t, X \rangle$ fix a law on $\mathbb{R}^d$. It also proves that the convergence in law of all the projections gives the convergence in law of the vectors. The proof goes through the identity $\varphi_X(t) = \varphi_{\langle t, X \rangle}(1)$, as in the step from 2 to 3 of @thm:chf-cramer-wold, and a continuity theorem for characteristic functions on $\mathbb{R}^d$. The proof in this chapter replaces that continuity theorem by tightness of the coordinates and @thm:wconv-prokhorov, so only the uniqueness theorem in $\mathbb{R}^d$ is needed.
 :::
 
 ::: solution exr:chf-three-uniforms

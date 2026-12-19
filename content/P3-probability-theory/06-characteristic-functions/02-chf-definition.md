@@ -26,7 +26,7 @@ Let $\varphi$ be the characteristic function of $X$. Then:
 2. $\overline{e^{itX}} = e^{-itX} = e^{it(-X)}$ by @lem:chf-complex-exp, and the mean commutes with the conjugation.
 3. For real $t$ and $h$,
 $$ \lvert \varphi(t + h) - \varphi(t) \rvert = \big\lvert \mathbb{E}\big[e^{itX} (e^{ihX} - 1)\big] \big\rvert \le \mathbb{E}\lvert e^{ihX} - 1 \rvert . $$
-The right side does not depend on $t$. As $h \to 0$, $e^{ihX} - 1 \to 0$ at each point, with $\lvert e^{ihX} - 1 \rvert \le 2$. By the bounded convergence theorem (@cor:mct-bounded), applied to the real and imaginary parts along any sequence $h_n \to 0$, the right side tends to $0$.
+The right side does not depend on $t$. As $h \to 0$, $e^{ihX} - 1 \to 0$ at each point, with $\lvert e^{ihX} - 1 \rvert \le 2$. By the bounded convergence theorem (@cor:mct-bounded), applied to $\lvert e^{ihX} - 1 \rvert$ along any sequence $h_n \to 0$, the right side tends to $0$.
 4. $e^{it(aX + b)} = e^{itb} e^{i(at)X}$, and $e^{itb}$ is a constant.
 :::
 
@@ -116,7 +116,7 @@ For each law of @prop:chf-table the Go program draws $10^5$ values, with the see
 | standard normal | $0.0034$ | $0.6065$ |
 | standard Cauchy | $0.0063$ | $0.3679$ |
 
-All the gaps are a few times $1/\sqrt{10^5} = 0.0032$. The Bernoulli gap is the smallest, since its empirical characteristic function is $1 - \hat p + \hat p e^{it}$, with only one random number $\hat p$, the proportion of ones.
+The other gaps are one to two times $1/\sqrt{10^5} = 0.0032$. The Bernoulli gap is the smallest, since its empirical characteristic function is $1 - \hat p + \hat p e^{it}$, with only one random number $\hat p$, the proportion of ones.
 :::
 
 ::: check chk:chf-definition

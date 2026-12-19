@@ -57,9 +57,11 @@ $$ \Big\lvert \varphi(t) - \sum_{k=0}^{n} \frac{(it)^k}{k!} \mathbb{E} X^k \Big\
 ::: proof
 Since $\lvert x \rvert^k \le 1 + \lvert x \rvert^n$ for $k \le n$, all the moments $\mathbb{E} \lvert X \rvert^k$ with $k \le n$ are finite.
 
-1. Use induction on $k$. Suppose $\varphi^{(k)}(t) = \mathbb{E}[(iX)^k e^{itX}]$ with $k < n$. The derivative in $t$ of $(ix)^k e^{itx}$ is $(ix)^{k+1} e^{itx}$, whose modulus is at most $\lvert x \rvert^{k+1}$. This envelope does not depend on $t$, and $\mathbb{E} \lvert X \rvert^{k+1} < \infty$. So @thm:mct-parameter-derivative, applied to the real and imaginary parts, gives $\varphi^{(k+1)}(t) = \mathbb{E}[(iX)^{k+1} e^{itX}]$. The same envelope and @thm:mct-parameter-continuity show that each $\varphi^{(k)}$ is continuous.
-3. Put $x = tX$ in @prop:chf-taylor-bound and take the mean. By @lem:chf-modulus, the left side is at most $\mathbb{E} \lvert R_n(tX) \rvert$, and the bound of @prop:chf-taylor-bound gives the right side.
-2. Let $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Then $M_t \le 2 \lvert X \rvert^n / n!$, which is integrable, and $M_t \to 0$ at each point as $t \to 0$. By the dominated convergence theorem (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, so the bound of part 3 is $o(\lvert t \rvert^n)$.
+Part 1. Use induction on $k$. Suppose $\varphi^{(k)}(t) = \mathbb{E}[(iX)^k e^{itX}]$ with $k < n$. The derivative in $t$ of $(ix)^k e^{itx}$ is $(ix)^{k+1} e^{itx}$, whose modulus is at most $\lvert x \rvert^{k+1}$. This envelope does not depend on $t$, and $\mathbb{E} \lvert X \rvert^{k+1} < \infty$. So @thm:mct-parameter-derivative, applied to the real and imaginary parts, gives $\varphi^{(k+1)}(t) = \mathbb{E}[(iX)^{k+1} e^{itX}]$. The same envelope and @thm:mct-parameter-continuity show that each $\varphi^{(k)}$ is continuous.
+
+Part 3. Put $x = tX$ in @prop:chf-taylor-bound and take the mean. By @lem:chf-modulus, the left side is at most $\mathbb{E} \lvert R_n(tX) \rvert$, and the bound of @prop:chf-taylor-bound gives the right side.
+
+Part 2. Let $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Then $M_t \le 2 \lvert X \rvert^n / n!$, which is integrable, and $M_t \to 0$ at each point as $t \to 0$. By the dominated convergence theorem (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, so the bound of part 3 is $o(\lvert t \rvert^n)$.
 :::
 
 The two bounds in part 3 serve different purposes. The first needs $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ and gives an error of the order $\lvert t \rvert^{n+1}$. The second needs only the $n$th moment, and the minimum of the two is what the proof of Lindeberg's theorem in the next chapter uses.

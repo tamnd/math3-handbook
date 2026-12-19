@@ -58,7 +58,7 @@ Take $p_n = 2/n$, so $\lambda = 2$. The Go program computes the largest gap betw
 
 | $n$ | largest gap of the characteristic functions | $\sum_k \lvert b_k - q_k \rvert$ |
 | --- | --- | --- |
-| $10$ | $0.08352$ | $0.10439$ |
+| $10$ | $0.08352$ | $0.10440$ |
 | $100$ | $0.00744$ | $0.00914$ |
 | $1000$ | $0.00074$ | $0.00090$ |
 

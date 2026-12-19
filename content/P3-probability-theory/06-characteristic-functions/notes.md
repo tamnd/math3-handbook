@@ -14,7 +14,7 @@ Chapter 7 proves Lindeberg's central limit theorem for independent terms with di
 
 ## Further reading
 
-Rick Durrett (2019) gives the inversion formula, the continuity theorem and Pólya's criterion, with many exercises [@durrett2019, Section 3.3]. Patrick Billingsley (1995) proves the same results with the same tail bound [@billingsley1995, Section 26]. William Feller's second volume proves Bochner's theorem and treats stable and infinitely divisible laws [@feller1968].
+Rick Durrett (2019) gives the inversion formula, the continuity theorem and Pólya's criterion, with many exercises [@durrett2019, Section 3.3]. Patrick Billingsley (1995) proves the same results with the same tail bound [@billingsley1995, Section 26]. William Feller's second volume proves Bochner's theorem and treats stable and infinitely divisible laws [@feller1971].
 
 ## Lean
 

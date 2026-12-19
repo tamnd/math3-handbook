@@ -156,7 +156,7 @@ func TestCLT(t *testing.T) {
 }
 
 // The Poisson limit: binomial(n, 2/n) against Poisson(2), by the cf and by the
-// masses.
+// masses, with the Poisson tail above n in the sum.
 func TestPoissonLimit(t *testing.T) {
 	for _, n := range []int{10, 100, 1000} {
 		p := 2 / float64(n)
@@ -167,7 +167,7 @@ func TestPoissonLimit(t *testing.T) {
 			q := cmplx.Exp(2 * (cmplx.Exp(complex(0, s)) - 1))
 			worst = math.Max(worst, cmplx.Abs(b-q))
 		}
-		tv := 0.0
+		tv, qsum := 0.0, 0.0
 		for k := 0; k <= n; k++ {
 			lg, _ := math.Lgamma(float64(n + 1))
 			l1, _ := math.Lgamma(float64(k + 1))
@@ -175,7 +175,10 @@ func TestPoissonLimit(t *testing.T) {
 			bk := math.Exp(lg - l1 - l2 + float64(k)*math.Log(p) + float64(n-k)*math.Log1p(-p))
 			pk := math.Exp(-2 + float64(k)*math.Log(2) - l1)
 			tv += math.Abs(bk - pk)
+			qsum += pk
 		}
+		// The Poisson masses above n, where the binomial masses are 0.
+		tv += math.Max(0, 1-qsum)
 		t.Logf("n=%4d: max |phi_bin - phi_Poi| %.5f  sum |b_k - p_k| %.5f", n, worst, tv)
 	}
 }
