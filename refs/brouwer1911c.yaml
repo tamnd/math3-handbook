@@ -1,0 +1,12 @@
+key: brouwer1911c
+type: article
+authors: [Luitzen Egbertus Jan Brouwer]
+title: Beweis des Jordanschen Satzes für den n-dimensionalen Raum
+journal: Mathematische Annalen
+volume: 71
+number: 3
+year: 1911
+pages: 314-319
+doi: 10.1007/BF01456847
+open: false
+note: In German. Proves that a subset of R^n homeomorphic to the sphere S^(n-1) cuts R^n into two components, with the degree of maps. The issue appeared in September 1911, and the paper is often cited with the year 1912.
