@@ -1,0 +1,11 @@
+key: carleson1993
+type: book
+authors: [Lennart Carleson, Theodore W. Gamelin]
+title: Complex Dynamics
+publisher: Springer
+series: Universitext
+year: 1993
+isbn: 978-0-387-97942-7
+doi: 10.1007/978-1-4612-4364-9
+open: false
+note: A short graduate text on the iteration of rational maps. Treats the classification of fixed points, Fatou and Julia sets, Sullivan's theorem, polynomials and the Mandelbrot set, with the connectedness of Julia sets for c in M and Cantor Julia sets outside.

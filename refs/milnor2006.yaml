@@ -1,0 +1,12 @@
+key: milnor2006
+type: book
+authors: [John Milnor]
+title: Dynamics in One Complex Variable
+edition: 3
+publisher: Princeton University Press
+series: Annals of Mathematics Studies 160
+year: 2006
+isbn: 978-0-691-12488-9
+doi: 10.1515/9781400835539
+open: false
+note: The standard introduction to holomorphic dynamics. Proves Montel's theorem on omitted values, the density of backward orbits and of repelling cycles in the Julia set, Fatou's theorem that each attracting cycle attracts a critical point, and the dichotomy for quadratic polynomials.
