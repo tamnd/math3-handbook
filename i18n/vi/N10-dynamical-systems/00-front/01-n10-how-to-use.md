@@ -16,7 +16,7 @@ Năm phần của cuốn sách này và các chương trong mỗi phần. Một 
 
 Phép lặp có mặt ở khắp nơi. Phương pháp Newton lặp một ánh xạ để tìm một nghiệm, và một mô hình quần thể lặp một ánh xạ từ năm này sang năm sau. Ánh xạ quay về của một quỹ đạo tuần hoàn biến dòng của một phương trình vi phân thành một ánh xạ lặp. Các hành tinh, thời tiết và trái tim là các hệ động lực, và phép dịch của một dãy chữ số và phép quay của một đường tròn cũng vậy. Hệ động lực cũng nối các phần của toán học thuần túy. Lý thuyết số gặp động lực học trong phép quay của một đường tròn, xác suất gặp nó trong các trung bình của một quỹ đạo, và giải tích phức gặp nó trong các tập Julia của một đa thức.
 
-Cuốn sách đặt hai loại câu hỏi. Loại thứ nhất là địa phương: các quỹ đạo gần một điểm bất động hay một quỹ đạo tuần hoàn làm gì, và bức tranh có còn nguyên khi hệ thay đổi một chút không? Câu trả lời của nó là định lý Hartman-Grobman, định lý đa tạp ổn định và lý thuyết rẽ nhánh. Loại thứ hai là toàn cục: các quỹ đạo của một ánh xạ có thể phức tạp đến mức nào? Câu trả lời của nó là động lực ký hiệu, entropy tô pô và móng ngựa Smale, cột mốc của cuốn sách. Móng ngựa là một ánh xạ của mặt phẳng chứa một bản sao của mọi dãy hai ký hiệu. Vì vậy một miền nhỏ của mặt phẳng chứa các quỹ đạo ngẫu nhiên như các lần tung một đồng xu.
+Cuốn sách đặt hai loại câu hỏi. Loại thứ nhất là địa phương: các quỹ đạo gần một điểm bất động hay một quỹ đạo tuần hoàn làm gì, và bức tranh có còn nguyên khi hệ thay đổi một chút không? Câu trả lời của nó là định lý Hartman-Grobman, định lý đa tạp ổn định và lý thuyết rẽ nhánh. Loại thứ hai là toàn cục: các quỹ đạo của một ánh xạ có thể phức tạp đến mức nào? Câu trả lời của nó là động lực ký hiệu, entropy tôpô và móng ngựa Smale, cột mốc của cuốn sách. Móng ngựa là một ánh xạ của mặt phẳng chứa một bản sao của mọi dãy hai ký hiệu. Vì vậy một miền nhỏ của mặt phẳng chứa các quỹ đạo ngẫu nhiên như các lần tung một đồng xu.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
@@ -26,7 +26,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 - tính số quay của một phép đồng phôi đường tròn và quyết định khi nào nó liên hợp với một phép quay;
 - giải thích con đường nhân đôi chu kỳ dẫn tới hỗn loạn trong họ logistic, và dùng định lý Sharkovskii và đạo hàm Schwarz;
 - mã hóa các quỹ đạo của một ánh xạ bằng các dãy ký hiệu, đếm các điểm tuần hoàn của một phép dịch con bằng các lũy thừa của một ma trận, và chứng minh rằng móng ngựa liên hợp với phép dịch;
-- tính entropy tô pô và các số mũ Lyapunov, và nói hỗn loạn có nghĩa là gì;
+- tính entropy tôpô và các số mũ Lyapunov, và nói hỗn loạn có nghĩa là gì;
 - tính các trung bình theo thời gian dọc theo các quỹ đạo, chứng minh định lý phân bố đều của Weyl, và dùng nó cho các chữ số của $2^n$;
 - nhận ra các ánh xạ bảo toàn diện tích, vẽ chân dung pha của ánh xạ chuẩn và của một bàn bi-a;
 - vẽ các tập Julia của $z^2 + c$ và tập Mandelbrot, và chứng minh các sự kiện đầu tiên về chúng.
@@ -66,7 +66,7 @@ Hãy chạy các chương trình. Một hệ động lực giấu hành vi của
 
 ## Năm phần
 
-Phần I, Chương 1 đến 3, là phần lõi. Chương 1 dựng các ánh xạ và các dòng, các quỹ đạo, các điểm bất động, các điểm tuần hoàn và phép liên hợp, với ánh xạ nhân đôi, ánh xạ lều và ánh xạ logistic làm ví dụ. Chương 2 chứng minh định lý Hartman-Grobman cho ánh xạ và dòng trong số chiều bất kỳ. Chương 3 chứng minh định lý đa tạp ổn định và gặp các điểm homoclinic. Phần II, Chương 4 và 5, hỏi những hệ nào giữ nguyên bức tranh của chúng dưới các thay đổi nhỏ và điều gì xảy ra khi bức tranh thay đổi: ổn định cấu trúc, và các rẽ nhánh của các điểm bất động và các quỹ đạo tuần hoàn. Phần III, Chương 6 và 7, nói về các ánh xạ một chiều: số quay của một phép đồng phôi đường tròn, và họ logistic với dãy thác các lần nhân đôi chu kỳ của nó. Phần IV, Chương 8 đến 10, nói về hỗn loạn: động lực ký hiệu, móng ngựa Smale, cột mốc của cuốn sách, và entropy tô pô cùng các số mũ Lyapunov. Phần V, Chương 11 đến 13, nhìn ba mặt khác của chủ đề: các trung bình của một quỹ đạo, các ánh xạ bảo toàn diện tích, và các tập Julia của các đa thức phức.
+Phần I, Chương 1 đến 3, là phần lõi. Chương 1 dựng các ánh xạ và các dòng, các quỹ đạo, các điểm bất động, các điểm tuần hoàn và phép liên hợp, với ánh xạ nhân đôi, ánh xạ lều và ánh xạ logistic làm ví dụ. Chương 2 chứng minh định lý Hartman-Grobman cho ánh xạ và dòng trong số chiều bất kỳ. Chương 3 chứng minh định lý đa tạp ổn định và gặp các điểm homoclinic. Phần II, Chương 4 và 5, hỏi những hệ nào giữ nguyên bức tranh của chúng dưới các thay đổi nhỏ và điều gì xảy ra khi bức tranh thay đổi: ổn định cấu trúc, và các rẽ nhánh của các điểm bất động và các quỹ đạo tuần hoàn. Phần III, Chương 6 và 7, nói về các ánh xạ một chiều: số quay của một phép đồng phôi đường tròn, và họ logistic với dãy thác các lần nhân đôi chu kỳ của nó. Phần IV, Chương 8 đến 10, nói về hỗn loạn: động lực ký hiệu, móng ngựa Smale, cột mốc của cuốn sách, và entropy tôpô cùng các số mũ Lyapunov. Phần V, Chương 11 đến 13, nhìn ba mặt khác của chủ đề: các trung bình của một quỹ đạo, các ánh xạ bảo toàn diện tích, và các tập Julia của các đa thức phức.
 
 ## Các lộ trình đọc
 

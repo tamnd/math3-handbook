@@ -1,5 +1,5 @@
 ---
-title: "Sắp xếp tô pô"
+title: "Sắp xếp tôpô"
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
 source_hash: "bc3f98e1"
 translator: agent
@@ -8,25 +8,25 @@ reviewed_by: ""
 
 Các công việc của một dự án, các môn học của một chương trình học và các ô của một bảng tính phụ thuộc vào nhau. Một cung $(u, v)$ nói rằng $u$ phải đứng trước $v$. Một kế hoạch phải liệt kê các đỉnh sao cho mọi cung đi về phía trước. Điều này làm được đúng khi đồ thị không có chu trình.
 
-::: definition def:gra-topological (Đồ thị không chu trình và thứ tự tô pô)
-Một đồ thị có hướng là không chu trình nếu nó không có chu trình có hướng nào. Một thứ tự tô pô của một đồ thị có hướng là một danh sách $v_1, v_2, \dots, v_n$ gồm mọi đỉnh của nó, mỗi đỉnh một lần, sao cho mọi cung $(v_i, v_j)$ có $i < j$.
+::: definition def:gra-topological (Đồ thị không chu trình và thứ tự tôpô)
+Một đồ thị có hướng là không chu trình nếu nó không có chu trình có hướng nào. Một thứ tự tôpô của một đồ thị có hướng là một danh sách $v_1, v_2, \dots, v_n$ gồm mọi đỉnh của nó, mỗi đỉnh một lần, sao cho mọi cung $(v_i, v_j)$ có $i < j$.
 :::
 
 D3 nghiên cứu các đồ thị không chu trình và các thứ tự của chúng. Ở đây ta tìm một thứ tự thật nhanh. Nếu đồ thị có một chu trình $w_0, w_1, \dots, w_k = w_0$, không thứ tự nào tồn tại: vị trí của $w_0, w_1, \dots, w_k$ trong danh sách sẽ tăng thực sự, nhưng đỉnh cuối là đỉnh đầu. Chiều ngược lại cũng đúng, và tìm kiếm theo chiều sâu chứng minh nó.
 
-::: theorem thm:gra-topological-sort (Sắp xếp tô pô theo thời điểm kết thúc)
-Một đồ thị có hướng có một thứ tự tô pô đúng khi nó không chu trình. Trong một lần tìm kiếm theo chiều sâu trên một đồ thị không chu trình, mọi cung $(u, v)$ có $f(v) < f(u)$. Vậy các đỉnh theo thứ tự giảm dần của thời điểm kết thúc tạo thành một thứ tự tô pô, và nó được tìm ra trong $O(n + m)$ bước.
+::: theorem thm:gra-topological-sort (Sắp xếp tôpô theo thời điểm kết thúc)
+Một đồ thị có hướng có một thứ tự tôpô đúng khi nó không chu trình. Trong một lần tìm kiếm theo chiều sâu trên một đồ thị không chu trình, mọi cung $(u, v)$ có $f(v) < f(u)$. Vậy các đỉnh theo thứ tự giảm dần của thời điểm kết thúc tạo thành một thứ tự tôpô, và nó được tìm ra trong $O(n + m)$ bước.
 :::
 
 ::: proof
-Ta đã chỉ ra ở trên rằng một đồ thị có chu trình không có thứ tự tô pô. Cho đồ thị không chu trình và cho $(u, v)$ là một cung. Theo @prop:gra-back-arc, phép tìm kiếm không tìm thấy cung ngược nào, nên cung là một cung cây, một cung xuôi hoặc một cung chéo. Với một cung cây hoặc cung xuôi, $v$ là một hậu duệ của $u$, và $f(v) < f(u)$ theo @lem:gra-parenthesis. Với một cung chéo, $f(v) < d(u) < f(u)$, như ta đã chỉ ra trong @sec:gra-dfs. Vậy theo thứ tự giảm dần của thời điểm kết thúc, $u$ đứng trước $v$.
+Ta đã chỉ ra ở trên rằng một đồ thị có chu trình không có thứ tự tôpô. Cho đồ thị không chu trình và cho $(u, v)$ là một cung. Theo @prop:gra-back-arc, phép tìm kiếm không tìm thấy cung ngược nào, nên cung là một cung cây, một cung xuôi hoặc một cung chéo. Với một cung cây hoặc cung xuôi, $v$ là một hậu duệ của $u$, và $f(v) < f(u)$ theo @lem:gra-parenthesis. Với một cung chéo, $f(v) < d(u) < f(u)$, như ta đã chỉ ra trong @sec:gra-dfs. Vậy theo thứ tự giảm dần của thời điểm kết thúc, $u$ đứng trước $v$.
 :::
 
-Phương pháp này là một **thuật toán sắp xếp tô pô**: nó tính các thời điểm kết thúc bằng một lần tìm kiếm và liệt kê các đỉnh khi chúng kết thúc, theo thứ tự ngược lại. Phương thức `TopoSort` của gói Go trả về `Order` của @alg:gra-dfs-times, hoặc báo một chu trình.
+Phương pháp này là một **thuật toán sắp xếp tôpô**: nó tính các thời điểm kết thúc bằng một lần tìm kiếm và liệt kê các đỉnh khi chúng kết thúc, theo thứ tự ngược lại. Phương thức `TopoSort` của gói Go trả về `Order` của @alg:gra-dfs-times, hoặc báo một chu trình.
 
 ## Thuật toán Kahn
 
-Một phương pháp thứ hai xóa các đỉnh từng đỉnh một. Một nguồn là một đỉnh có bậc vào 0. Một nguồn có thể đứng đầu trong một thứ tự tô pô, vì không cung nào đi vào nó. Sau khi xóa nó, phần còn lại của đồ thị vẫn không chu trình, và phương pháp lặp lại.
+Một phương pháp thứ hai xóa các đỉnh từng đỉnh một. Một nguồn là một đỉnh có bậc vào 0. Một nguồn có thể đứng đầu trong một thứ tự tôpô, vì không cung nào đi vào nó. Sau khi xóa nó, phần còn lại của đồ thị vẫn không chu trình, và phương pháp lặp lại.
 
 ::: algorithm alg:gra-kahn (Thuật toán Kahn)
 Đầu vào: một đồ thị có hướng với các danh sách láng giềng ra.
@@ -63,7 +63,7 @@ func (g *Digraph) Kahn() ([]int, bool) {
 ```
 
 ::: proposition prop:gra-kahn (Thuật toán Kahn là đúng)
-@alg:gra-kahn chạy trong $O(n + m)$ bước. Nếu đồ thị không chu trình, nó xuất ra cả $n$ đỉnh theo một thứ tự tô pô. Nếu đồ thị có một chu trình, không đỉnh nào của chu trình được xuất ra, và thuật toán báo một chu trình.
+@alg:gra-kahn chạy trong $O(n + m)$ bước. Nếu đồ thị không chu trình, nó xuất ra cả $n$ đỉnh theo một thứ tự tôpô. Nếu đồ thị có một chu trình, không đỉnh nào của chu trình được xuất ra, và thuật toán báo một chu trình.
 :::
 
 ::: proof
@@ -80,17 +80,17 @@ Cho $C$ là một chu trình. Mỗi đỉnh của $C$ có một láng giềng v�
 Thuật toán Kahn trên các cung $ab, ad, bc, dc, de, cf, ef$. Mỗi ô hình cho thấy đồ thị còn lại, với các nguồn được tô đậm và các bậc vào bên cạnh các đỉnh. Các đỉnh đã bị xóa màu xám và đầu ra cho tới lúc đó được viết bên dưới. Đầu ra cuối cùng là $a, b, d, c, e, f$.
 :::
 
-Hàng đợi có thể được thay bằng một ngăn xếp hoặc một đống. Mỗi lựa chọn cho một thứ tự tô pô nào đó. Một đống các nguồn với khóa là tên của chúng cho thứ tự nhỏ nhất theo thứ tự từ điển của các danh sách, với $O(\log n)$ bước thêm cho mỗi đỉnh. Trong @fig:gra-opening, hàng đợi cho thứ tự $1, 2, 3, 4, 10, 5, \dots$, và đống cho $1, 2, \dots, 12$.
+Hàng đợi có thể được thay bằng một ngăn xếp hoặc một đống. Mỗi lựa chọn cho một thứ tự tôpô nào đó. Một đống các nguồn với khóa là tên của chúng cho thứ tự nhỏ nhất theo thứ tự từ điển của các danh sách, với $O(\log n)$ bước thêm cho mỗi đỉnh. Trong @fig:gra-opening, hàng đợi cho thứ tự $1, 2, 3, 4, 10, 5, \dots$, và đống cho $1, 2, \dots, 12$.
 
 ## Đường đi trong đồ thị không chu trình
 
-Nhiều câu hỏi về đường đi là dễ trên một đồ thị không chu trình, vì một thứ tự tô pô cho phép một chương trình xử lý mỗi đỉnh sau mọi láng giềng vào của nó. Đây là một quy hoạch động, và C8 phát triển phương pháp này một cách tổng quát.
+Nhiều câu hỏi về đường đi là dễ trên một đồ thị không chu trình, vì một thứ tự tôpô cho phép một chương trình xử lý mỗi đỉnh sau mọi láng giềng vào của nó. Đây là một quy hoạch động, và C8 phát triển phương pháp này một cách tổng quát.
 
 ::: algorithm alg:gra-dag-paths (Đường đi từ s trong một đồ thị không chu trình)
-Đầu vào: một đồ thị không chu trình với các trọng số $w(u, v)$, một thứ tự tô pô, và một đỉnh $s$.
+Đầu vào: một đồ thị không chu trình với các trọng số $w(u, v)$, một thứ tự tôpô, và một đỉnh $s$.
 
 1. đặt $N(s) = 1$, $S(s) = L(s) = 0$, và $N(v) = 0$, $S(v) = \infty$, $L(v) = -\infty$ với $v \ne s$
-2. với mỗi đỉnh $u$ theo thứ tự tô pô có $N(u) > 0$:
+2. với mỗi đỉnh $u$ theo thứ tự tôpô có $N(u) > 0$:
 3. $\quad$ với mỗi cung $(u, v)$: cộng $N(u)$ vào $N(v)$, đặt $S(v) = \min(S(v), S(u) + w(u, v))$ và $L(v) = \max(L(v), L(u) + w(u, v))$
 4. trả về $N$, $S$ và $L$
 :::
@@ -100,7 +100,7 @@ Khi vòng lặp tới $v$, mọi láng giềng vào của $v$ đã được xử
 Trong @fig:gra-opening, với trọng số 1 trên mỗi cung, $L(12) = 6$ từ $s = 1$: dây dài nhất có sáu cung. Trong một đồ thị có chu trình, bài toán khác hẳn, vì một đường đi không được lặp lại đỉnh. Một đường đi gồm $n - 1$ cung là một đường đi qua mọi đỉnh, và Chương 11 xét câu hỏi một đường đi như vậy có tồn tại không.
 
 ::: check chk:gra-topological
-1. Cho hai thứ tự tô pô của đồ thị có các cung $ab, ac, bd, cd$. Có bao nhiêu thứ tự như vậy?
+1. Cho hai thứ tự tôpô của đồ thị có các cung $ab, ac, bd, cd$. Có bao nhiêu thứ tự như vậy?
 2. Chạy @alg:gra-kahn trên các cung $ab, bc, ca, cd$. Những đỉnh nào được xuất ra?
 3. Đếm các đường đi từ $a$ tới $f$ trong đồ thị của @fig:gra-kahn.
 :::

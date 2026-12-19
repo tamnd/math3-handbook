@@ -12,7 +12,7 @@ D1 đã đếm các đường đi trên lưới giữa hai điểm bằng một 
 
 Một [đồ thị có hướng]{.idx} $G$ có một tập hữu hạn $V$ các đỉnh và một tập các cạnh, và mỗi cạnh đi từ một đỉnh $u$ tới một đỉnh $v$ khác nó. Ta cho phép nhiều nhất một cạnh từ $u$ tới $v$ và viết nó là $u \to v$. Một [đường đi có hướng]{.idx} từ $u$ tới $v$ là một dãy đỉnh $u = v_0, v_1, \dots, v_r = v$ với một cạnh $v_{i-1} \to v_i$ cho mỗi $i$. Độ dài của nó là $r$, và với mỗi đỉnh $u$ có một đường đi độ dài 0 từ $u$ tới $u$. Đồ thị là [không có chu trình]{.idx} nếu nó không có đường đi nào độ dài ít nhất 1 từ một đỉnh quay về chính nó.
 
-Trong một đồ thị không có chu trình, một đường đi không bao giờ lặp lại một đỉnh, vì phần giữa hai lần ghé thăm sẽ là một đường đi từ đỉnh đó quay về chính nó. Vậy một đường đi có nhiều nhất $\lvert V \rvert$ đỉnh, và chỉ có hữu hạn đường đi. Một đồ thị không có chu trình cũng có một [thứ tự tô pô]{.idx}: một danh sách các đỉnh của nó trong đó mỗi cạnh đi từ một đỉnh đứng trước tới một đỉnh đứng sau. Để tìm một thứ tự như vậy, hãy để ý rằng có một đỉnh không có cạnh nào đi vào. Nếu không, ta có thể đi ngược theo các cạnh mãi mãi, và một đỉnh sẽ lặp lại. Đặt một đỉnh như vậy lên đầu, bỏ nó đi, và lặp lại.
+Trong một đồ thị không có chu trình, một đường đi không bao giờ lặp lại một đỉnh, vì phần giữa hai lần ghé thăm sẽ là một đường đi từ đỉnh đó quay về chính nó. Vậy một đường đi có nhiều nhất $\lvert V \rvert$ đỉnh, và chỉ có hữu hạn đường đi. Một đồ thị không có chu trình cũng có một [thứ tự tôpô]{.idx}: một danh sách các đỉnh của nó trong đó mỗi cạnh đi từ một đỉnh đứng trước tới một đỉnh đứng sau. Để tìm một thứ tự như vậy, hãy để ý rằng có một đỉnh không có cạnh nào đi vào. Nếu không, ta có thể đi ngược theo các cạnh mãi mãi, và một đỉnh sẽ lặp lại. Đặt một đỉnh như vậy lên đầu, bỏ nó đi, và lặp lại.
 
 Cho $R$ là một vành giao hoán, chẳng hạn $\mathbb{Z}$ hay một vành đa thức. Một hàm trọng số gán cho mỗi cạnh $u \to v$ một trọng số $w(u \to v) \in R$.
 
@@ -42,7 +42,7 @@ bằng 0 khi $c < a$ hay $d < b$. Trọng số $x$ trên mỗi bước E và $y$
 
 Mỗi đường đi từ $a$ tới $v$ có độ dài ít nhất 1 kết thúc bằng một cạnh $u \to v$, và bỏ cạnh này đi ta còn một đường đi từ $a$ tới $u$. Vậy
 $$ m(a, v) = \sum_{u \to v} m(a, u)\, w(u \to v) \qquad (v \ne a) , $$ {#eq:lgv-recurrence}
-với $m(a, a) = 1$. Trong một thứ tự tô pô, mọi đỉnh $u$ có một cạnh $u \to v$ đều đứng trước $v$, nên một lượt duyệt qua các đỉnh theo thứ tự này tính được $m(a, v)$ với mọi $v$. Hàm `PathMatrix` trong `examples/D2/lgv` đánh số các đỉnh theo một thứ tự tô pô và chạy qua các cạnh đã sắp theo đỉnh đầu của chúng:
+với $m(a, a) = 1$. Trong một thứ tự tôpô, mọi đỉnh $u$ có một cạnh $u \to v$ đều đứng trước $v$, nên một lượt duyệt qua các đỉnh theo thứ tự này tính được $m(a, v)$ với mọi $v$. Hàm `PathMatrix` trong `examples/D2/lgv` đánh số các đỉnh theo một thứ tự tôpô và chạy qua các cạnh đã sắp theo đỉnh đầu của chúng:
 
 ```go file=examples/D2/lgv/lgv.go region=path-matrix
 f := make([]*big.Int, n) // f[v]: the sum of the weights of the paths from s to v

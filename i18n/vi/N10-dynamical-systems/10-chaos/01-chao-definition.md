@@ -17,7 +17,7 @@ Riêng sự phụ thuộc nhạy cảm thì chưa phải là hỗn loạn. Ánh 
 ::: definition def:chao-devaney (Hỗn loạn theo nghĩa Devaney)
 Một ánh xạ liên tục $f \colon X \to X$ của một không gian mêtric là **hỗn loạn theo nghĩa Devaney** nếu
 
-1. $f$ bắc cầu tô pô (@def:symb-transitive),
+1. $f$ bắc cầu tôpô (@def:symb-transitive),
 2. các điểm tuần hoàn của $f$ trù mật trong $X$, và
 3. $f$ có sự phụ thuộc nhạy cảm vào điều kiện ban đầu.
 :::
@@ -25,7 +25,7 @@ Một ánh xạ liên tục $f \colon X \to X$ của một không gian mêtric l
 Điều kiện thứ nhất nói rằng các quỹ đạo đi từ mọi miền tới mọi miền khác, nên không gian không thể tách thành hai mảnh mở bất biến. Điều kiện thứ hai cho một bộ khung trù mật gồm các quỹ đạo trật tự. Điều kiện thứ ba làm cho các quỹ đạo không thể dự đoán ở một độ chính xác cố định. Hóa ra điều kiện thứ ba là hệ quả của hai điều kiện đầu.
 
 ::: theorem thm:chao-banks (Banks, Brooks, Cairns, Davis và Stacey)
-Cho $X$ là một không gian mêtric vô hạn, và cho $f \colon X \to X$ liên tục, bắc cầu tô pô và có các điểm tuần hoàn trù mật. Khi đó $f$ có sự phụ thuộc nhạy cảm vào điều kiện ban đầu.
+Cho $X$ là một không gian mêtric vô hạn, và cho $f \colon X \to X$ liên tục, bắc cầu tôpô và có các điểm tuần hoàn trù mật. Khi đó $f$ có sự phụ thuộc nhạy cảm vào điều kiện ban đầu.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ Với ánh xạ con mèo, các điểm tuần hoàn trù mật theo @prop:sst-ca
 Ánh xạ nhân đôi cũng hỗn loạn (@exr:chao-doubling-devaney). Một phép liên hợp giữa các không gian compact giữ nguyên sự phụ thuộc nhạy cảm, nhưng trên các không gian khác thì có thể không (@exr:chao-banks-finite). Chứng minh ở trên tránh vấn đề đó bằng cách chỉ chuyển hai điều kiện đầu qua phép liên hợp.
 
 ::: pitfall pit:chao-li-yorke
-Từ hỗn loạn có nhiều hơn một nghĩa. Li và Yorke dùng nó cho một ánh xạ có một tập xáo trộn (@def:logi-scrambled), và @thm:logi-li-yorke cho một tập như vậy từ một điểm có chu kỳ ba. Một ánh xạ có thể hỗn loạn theo nghĩa đó mà vẫn có một chu trình hút mà hầu hết mọi quỹ đạo đều tiến tới, như ánh xạ logistic tại $\mu = 3.835$. Định nghĩa của Devaney liên quan tới toàn bộ $X$, nên nó loại trừ trường hợp này. Các tác giả khác đòi hỏi entropy tô pô dương, chủ đề của mục tiếp theo.
+Từ hỗn loạn có nhiều hơn một nghĩa. Li và Yorke dùng nó cho một ánh xạ có một tập xáo trộn (@def:logi-scrambled), và @thm:logi-li-yorke cho một tập như vậy từ một điểm có chu kỳ ba. Một ánh xạ có thể hỗn loạn theo nghĩa đó mà vẫn có một chu trình hút mà hầu hết mọi quỹ đạo đều tiến tới, như ánh xạ logistic tại $\mu = 3.835$. Định nghĩa của Devaney liên quan tới toàn bộ $X$, nên nó loại trừ trường hợp này. Các tác giả khác đòi hỏi entropy tôpô dương, chủ đề của mục tiếp theo.
 :::
 
 ::: check chk:chao-definition

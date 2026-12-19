@@ -27,7 +27,7 @@ và số hạng cuối bằng 0 trên mỗi cặp $u \le v$ trong $[s, t]$. Vậ
 7 xích từ $\hat{0}$ đến $\hat{1}$ trong tập sắp thứ tự của @fig:mob-recursion, mỗi xích vẽ thành một đường tô màu. Xích độ dài 1 có dấu $-1$, 4 xích độ dài 2 có dấu $+1$ và 2 xích độ dài 3 có dấu $-1$. Tổng $-1 + 4 - 2 = 1$ bằng $\mu(\hat{0}, \hat{1})$.
 :::
 
-Định lý Hall có một ý nghĩa trong tô pô. Các xích của đoạn mở $\{u : s < u < t\}$ tạo thành một không gian dựng từ các đơn hình, và $\mu(s, t)$ là đặc trưng Euler rút gọn của nó. Một tập sau về tập sắp thứ tự và dàn dùng cách nhìn này. Ở đây ta dùng định lý để đếm, và để chặn: $\lvert \mu(s, t) \rvert$ không vượt quá số các xích từ $s$ đến $t$.
+Định lý Hall có một ý nghĩa trong tôpô. Các xích của đoạn mở $\{u : s < u < t\}$ tạo thành một không gian dựng từ các đơn hình, và $\mu(s, t)$ là đặc trưng Euler rút gọn của nó. Một tập sau về tập sắp thứ tự và dàn dùng cách nhìn này. Ở đây ta dùng định lý để đếm, và để chặn: $\lvert \mu(s, t) \rvert$ không vượt quá số các xích từ $s$ đến $t$.
 
 ## Từ nguyên thủy và từ Lyndon
 

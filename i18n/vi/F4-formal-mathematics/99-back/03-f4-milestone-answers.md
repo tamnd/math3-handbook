@@ -73,5 +73,5 @@ reviewed_by: ""
 
 ## Các dự án lớn
 
-14. Một thứ tự tô pô là A, B, C, D, E. Nút C sẵn sàng, vì nó chỉ dùng A, và A đã được chứng minh. Các nút D và E chưa sẵn sàng, vì D dùng C và E dùng D. Vậy chỉ có một nút sẵn sàng, và bây giờ chỉ một người có thể làm việc. Khi C được chứng minh, D sẵn sàng. (@sec:blue-blueprint.)
+14. Một thứ tự tôpô là A, B, C, D, E. Nút C sẵn sàng, vì nó chỉ dùng A, và A đã được chứng minh. Các nút D và E chưa sẵn sàng, vì D dùng C và E dùng D. Vậy chỉ có một nút sẵn sàng, và bây giờ chỉ một người có thể làm việc. Khi C được chứng minh, D sẵn sàng. (@sec:blue-blueprint.)
 15. Thuộc tính liên kết khai báo với nhãn `thm:fla-rank-nullity` của sổ tay, và kiểm tra rằng nhãn có dạng `kind:slug`. `bookexport` ghi một mục với nhãn, tên, tệp, các dòng, phát biểu, các tiên đề, loại và trạng thái. `checkaxioms` chỉ chấp nhận `propext`, `Classical.choice` và `Quot.sound`. Một `sorry` trong chứng minh thêm `sorryAx`, và một chứng minh bằng `native_decide` thêm một tiên đề tin vào trình biên dịch. Mỗi điều đó làm `checkaxioms` từ chối định lý. (@sec:m3l-attribute và @sec:m3l-checks.)

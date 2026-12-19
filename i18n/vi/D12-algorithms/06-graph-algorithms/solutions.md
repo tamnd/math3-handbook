@@ -70,9 +70,9 @@ Lượt 1 cho $D(a) = 4$, $D(b) = 2$, $D(c) = 6$, rồi $D(a) = -1$ qua $b$. Lư
 :::
 
 ::: solution exr:gra-acyclic-induction
-Cho $G$ không chu trình. Bắt đầu tại một đỉnh bất kỳ và đi theo các cung. Nếu không đỉnh nào là đích, hành trình không bao giờ dừng, nên một đỉnh nào đó lặp lại. Hành trình đóng giữa hai lần ghé đỉnh đó chứa một chu trình, điều này sai. Vậy $G$ có một đích $t$. Đồ thị $G - t$ không chu trình, nên theo quy nạp theo $n$ nó có một thứ tự tô pô. Đặt $t$ ở cuối. Khi đó mọi cung đi vào $t$ đều đi về phía trước, và không cung nào rời $t$.
+Cho $G$ không chu trình. Bắt đầu tại một đỉnh bất kỳ và đi theo các cung. Nếu không đỉnh nào là đích, hành trình không bao giờ dừng, nên một đỉnh nào đó lặp lại. Hành trình đóng giữa hai lần ghé đỉnh đó chứa một chu trình, điều này sai. Vậy $G$ có một đích $t$. Đồ thị $G - t$ không chu trình, nên theo quy nạp theo $n$ nó có một thứ tự tôpô. Đặt $t$ ở cuối. Khi đó mọi cung đi vào $t$ đều đi về phía trước, và không cung nào rời $t$.
 
-Ngược lại, trong một thứ tự tô pô mỗi cung đi tới một vị trí sau. Dọc theo một chu trình, các vị trí sẽ tăng suốt cả vòng, điều này không thể xảy ra.
+Ngược lại, trong một thứ tự tôpô mỗi cung đi tới một vị trí sau. Dọc theo một chu trình, các vị trí sẽ tăng suốt cả vòng, điều này không thể xảy ra.
 :::
 
 ::: solution exr:gra-one-source
@@ -94,7 +94,7 @@ Cho một hành trình đóng có trọng số âm, và dùng quy nạp theo đ�
 :::
 
 ::: solution exr:gra-longest-path
-Lấy một đỉnh cho mỗi công việc, một điểm đầu $s$ và một điểm cuối $t$. Thêm các cung $(s, A)$ và $(s, B)$ có trọng số 0, các cung $AC$, $BC$, $BD$, $CE$, $DE$ có trọng số bằng thời gian của công việc thứ nhất, và $(E, t)$ có trọng số 2. Một công việc có thể bắt đầu tại trọng số dài nhất của một đường đi từ $s$ tới nó, và dự án cần $L(t)$ ngày. Một thứ tự tô pô là $s, A, B, C, D, E, t$, và @alg:gra-dag-paths cho $L(C) = 3$, $L(D) = 2$, $L(E) = 7$ và $L(t) = 9$. Đường đi dài nhất là $s, A, C, E, t$, nên dự án mất 9 ngày, và sự chậm trễ của $A$, $C$ hoặc $E$ làm chậm dự án.
+Lấy một đỉnh cho mỗi công việc, một điểm đầu $s$ và một điểm cuối $t$. Thêm các cung $(s, A)$ và $(s, B)$ có trọng số 0, các cung $AC$, $BC$, $BD$, $CE$, $DE$ có trọng số bằng thời gian của công việc thứ nhất, và $(E, t)$ có trọng số 2. Một công việc có thể bắt đầu tại trọng số dài nhất của một đường đi từ $s$ tới nó, và dự án cần $L(t)$ ngày. Một thứ tự tôpô là $s, A, B, C, D, E, t$, và @alg:gra-dag-paths cho $L(C) = 3$, $L(D) = 2$, $L(E) = 7$ và $L(t) = 9$. Đường đi dài nhất là $s, A, C, E, t$, nên dự án mất 9 ngày, và sự chậm trễ của $A$, $C$ hoặc $E$ làm chậm dự án.
 :::
 
 ::: solution exr:gra-shortest-cycle
@@ -125,7 +125,7 @@ Khi $\mathrm{visit}(r)$ kết thúc, các đỉnh ở trên $r$ trên ngăn xế
 ::: solution exr:gra-two-sat
 1. Mệnh đề tuyển $(a \lor b)$ cho hai cung $(\lnot a, b)$ và $(\lnot b, a)$. Vậy cùng với mỗi cung $(x, y)$, đồ thị có cung $(\lnot y, \lnot x)$. Đảo ngược một đường đi từ $a$ tới $b$ và phủ định mỗi literal: đây là một đường đi từ $\lnot b$ tới $\lnot a$.
 2. Trong một nghiệm, mỗi cung $(\lnot a, b)$ dẫn từ một literal đúng tới một literal đúng, nên mọi literal mà một literal đúng tới được đều đúng. Nếu $x_i$ và $\lnot x_i$ tới được lẫn nhau, literal đúng trong hai literal đó làm literal kia đúng, điều này không thể xảy ra.
-3. Cho các số $c$ của các thành phần theo thứ tự tô pô, nên $c(x) \le c(y)$ với mỗi cung $(x, y)$. Một literal $a$ là đúng khi $c(a) > c(\lnot a)$, và điều này đặt giá trị cho mỗi biến, vì $x_i$ và $\lnot x_i$ nằm trong các thành phần khác nhau. Giả sử mệnh đề tuyển $(a \lor b)$ sai, nên $c(a) < c(\lnot a)$ và $c(b) < c(\lnot b)$. Các cung $(\lnot a, b)$ và $(\lnot b, a)$ cho $c(\lnot a) \le c(b)$ và $c(\lnot b) \le c(a)$. Vậy $c(a) < c(\lnot a) \le c(b) < c(\lnot b) \le c(a)$, điều này sai.
+3. Cho các số $c$ của các thành phần theo thứ tự tôpô, nên $c(x) \le c(y)$ với mỗi cung $(x, y)$. Một literal $a$ là đúng khi $c(a) > c(\lnot a)$, và điều này đặt giá trị cho mỗi biến, vì $x_i$ và $\lnot x_i$ nằm trong các thành phần khác nhau. Giả sử mệnh đề tuyển $(a \lor b)$ sai, nên $c(a) < c(\lnot a)$ và $c(b) < c(\lnot b)$. Các cung $(\lnot a, b)$ và $(\lnot b, a)$ cho $c(\lnot a) \le c(b)$ và $c(\lnot b) \le c(a)$. Vậy $c(a) < c(\lnot a) \le c(b) < c(\lnot b) \le c(a)$, điều này sai.
 :::
 
 ::: solution exr:gra-johnson-potential
@@ -155,7 +155,7 @@ Với $k$ ở trong cùng, $D(i, j)$ là cuối cùng sau một lượt theo $k$
 :::
 
 ::: solution exr:gra-aspvall-paper
-Tám cung của đồ thị kéo theo cho hai thành phần, $\{x_1, x_3, \lnot x_2\}$ và $\{\lnot x_1, \lnot x_3, x_2\}$. Không biến nào nằm trong cùng một thành phần với phủ định của nó, nên công thức có nghiệm. Không cung nào nối hai thành phần, nên cả hai thứ tự đều là tô pô. Chúng cho hai nghiệm $x = (\text{đúng}, \text{sai}, \text{đúng})$ và $x = (\text{sai}, \text{đúng}, \text{sai})$, và việc kiểm tra cả 8 phép gán cho thấy không có nghiệm nào khác. Với các công thức có lượng từ và hai literal trong mỗi mệnh đề tuyển, bài báo thêm các điều kiện trên các thành phần và trên các đường đi giữa các literal phổ quát, và phép kiểm tra vẫn tuyến tính.
+Tám cung của đồ thị kéo theo cho hai thành phần, $\{x_1, x_3, \lnot x_2\}$ và $\{\lnot x_1, \lnot x_3, x_2\}$. Không biến nào nằm trong cùng một thành phần với phủ định của nó, nên công thức có nghiệm. Không cung nào nối hai thành phần, nên cả hai thứ tự đều là tôpô. Chúng cho hai nghiệm $x = (\text{đúng}, \text{sai}, \text{đúng})$ và $x = (\text{sai}, \text{đúng}, \text{sai})$, và việc kiểm tra cả 8 phép gán cho thấy không có nghiệm nào khác. Với các công thức có lượng từ và hai literal trong mỗi mệnh đề tuyển, bài báo thêm các điều kiện trên các thành phần và trên các đường đi giữa các literal phổ quát, và phép kiểm tra vẫn tuyến tính.
 :::
 
 ::: solution exr:gra-giant-compute

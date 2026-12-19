@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một đồ thị có hướng không có chu trình có hướng là không chu trình, khi và chỉ khi nó có một thứ tự tô pô. Thuật toán Kahn bỏ từng nguồn một.
+- Một đồ thị có hướng không có chu trình có hướng là không chu trình, khi và chỉ khi nó có một thứ tự tôpô. Thuật toán Kahn bỏ từng nguồn một.
 - Các thành phần liên thông mạnh chia tập đỉnh, và đồ thị co là không chu trình. Thuật toán Tarjan tìm các thành phần bằng một lần tìm kiếm theo chiều sâu.
 - Robbins: một đồ thị có ít nhất hai đỉnh có một định hướng mạnh khi và chỉ khi nó 2-liên thông cạnh.
 - Một giải đấu là một định hướng của $K_n$. Nó bắc cầu khi và chỉ khi nó không chu trình, khi và chỉ khi các điểm của nó là $0, 1, \dots, n - 1$.

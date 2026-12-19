@@ -66,7 +66,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 ```
 
 ::: theorem thm:gra-kosaraju-sharir (Kosaraju và Sharir)
-Các lần tìm kiếm ở dòng 4 tìm ra đúng các thành phần liên thông mạnh của $G$. Các số $0, 1, \dots, k - 1$ mà dòng 5 gán là một thứ tự tô pô của đồ thị thành phần: mỗi cung của $G$ giữa hai thành phần đi tới một số lớn hơn. Thuật toán mất $O(n + m)$ bước.
+Các lần tìm kiếm ở dòng 4 tìm ra đúng các thành phần liên thông mạnh của $G$. Các số $0, 1, \dots, k - 1$ mà dòng 5 gán là một thứ tự tôpô của đồ thị thành phần: mỗi cung của $G$ giữa hai thành phần đi tới một số lớn hơn. Thuật toán mất $O(n + m)$ bước.
 :::
 
 ::: proof
@@ -98,13 +98,13 @@ Thuật toán Tarjan [@tarjan1972] tìm các thành phần bằng một lần t�
 6. $\quad$ nếu $\mathrm{low}(u) = \mathrm{index}(u)$: lấy các đỉnh ra khỏi ngăn xếp cho tới $u$, và các đỉnh này tạo thành một thành phần mới
 :::
 
-Thuật toán dựa trên một bất biến. Khi $\mathrm{visit}(u)$ kết thúc, xét các đỉnh vẫn còn trên ngăn xếp mà cây con của $u$ tới được bằng các cung cây tiếp theo bởi một cung khác. Khi đó $\mathrm{low}(u)$ là số nhỏ nhất của một đỉnh như vậy, hoặc là $\mathrm{index}(u)$ nếu số này nhỏ hơn. Từ đó suy ra $\mathrm{low}(u) = \mathrm{index}(u)$ đúng khi $u$ là gốc của thành phần của nó, và khi đó các đỉnh nằm trên $u$ trong ngăn xếp tạo thành thành phần của nó. @exr:gra-tarjan-correct yêu cầu chứng minh. Thuật toán mất $O(n + m)$ bước. Nó chỉ tìm ra một thành phần sau mọi thành phần mà thành phần đó tới được, nên nó đánh số các thành phần theo thứ tự ngược của một thứ tự tô pô. Trên ví dụ xuyên suốt, nó tìm ra $\{d, e, f\}$, rồi $\{a, b, c\}$, rồi $\{g, h\}$. Phép kiểm thử của gói Go kiểm tra trên các đồ thị ngẫu nhiên rằng `Kosaraju` và `TarjanSCC` cho cùng các lớp, và rằng đó là các lớp của tính tới được lẫn nhau.
+Thuật toán dựa trên một bất biến. Khi $\mathrm{visit}(u)$ kết thúc, xét các đỉnh vẫn còn trên ngăn xếp mà cây con của $u$ tới được bằng các cung cây tiếp theo bởi một cung khác. Khi đó $\mathrm{low}(u)$ là số nhỏ nhất của một đỉnh như vậy, hoặc là $\mathrm{index}(u)$ nếu số này nhỏ hơn. Từ đó suy ra $\mathrm{low}(u) = \mathrm{index}(u)$ đúng khi $u$ là gốc của thành phần của nó, và khi đó các đỉnh nằm trên $u$ trong ngăn xếp tạo thành thành phần của nó. @exr:gra-tarjan-correct yêu cầu chứng minh. Thuật toán mất $O(n + m)$ bước. Nó chỉ tìm ra một thành phần sau mọi thành phần mà thành phần đó tới được, nên nó đánh số các thành phần theo thứ tự ngược của một thứ tự tôpô. Trên ví dụ xuyên suốt, nó tìm ra $\{d, e, f\}$, rồi $\{a, b, c\}$, rồi $\{g, h\}$. Phép kiểm thử của gói Go kiểm tra trên các đồ thị ngẫu nhiên rằng `Kosaraju` và `TarjanSCC` cho cùng các lớp, và rằng đó là các lớp của tính tới được lẫn nhau.
 
 ## Hai literal trong mỗi mệnh đề tuyển
 
 Một công thức 2-thỏa được là một hội của các mệnh đề tuyển $(a \lor b)$, trong đó mỗi $a$ và $b$ là một biến $x_i$ hoặc phủ định $\lnot x_i$ của nó. Câu hỏi là có một phép gán đúng và sai cho các biến làm mọi mệnh đề tuyển đúng không. Mệnh đề tuyển $(a \lor b)$ nói: nếu $a$ sai thì $b$ đúng, và nếu $b$ sai thì $a$ đúng. Đồ thị kéo theo có $2n$ literal làm các đỉnh và có hai cung $(\lnot a, b)$ và $(\lnot b, a)$ cho mỗi mệnh đề tuyển. Một đường đi từ $a$ tới $b$ có nghĩa là $a$ đúng buộc $b$ đúng.
 
-Công thức có một phép gán thỏa mãn đúng khi không biến $x_i$ nào nằm trong cùng một thành phần liên thông mạnh với $\lnot x_i$. Nếu điều này đúng, đánh số các thành phần theo một thứ tự tô pô, và đặt $x_i$ đúng khi thành phần của $x_i$ đứng sau thành phần của $\lnot x_i$. Phép gán này thỏa mãn công thức [@aspvall1979]. @exr:gra-two-sat yêu cầu chứng minh. Hàm `TwoSAT` của gói Go làm việc này bằng `Kosaraju`, trong $O(n + m)$ bước với $m$ mệnh đề tuyển. Phép kiểm thử của nó so sánh câu trả lời với một lần duyệt qua cả $2^n$ phép gán. Với ba literal trong một mệnh đề tuyển, bài toán là NP-đầy đủ, như Chương 12 chỉ ra.
+Công thức có một phép gán thỏa mãn đúng khi không biến $x_i$ nào nằm trong cùng một thành phần liên thông mạnh với $\lnot x_i$. Nếu điều này đúng, đánh số các thành phần theo một thứ tự tôpô, và đặt $x_i$ đúng khi thành phần của $x_i$ đứng sau thành phần của $\lnot x_i$. Phép gán này thỏa mãn công thức [@aspvall1979]. @exr:gra-two-sat yêu cầu chứng minh. Hàm `TwoSAT` của gói Go làm việc này bằng `Kosaraju`, trong $O(n + m)$ bước với $m$ mệnh đề tuyển. Phép kiểm thử của nó so sánh câu trả lời với một lần duyệt qua cả $2^n$ phép gán. Với ba literal trong một mệnh đề tuyển, bài toán là NP-đầy đủ, như Chương 12 chỉ ra.
 
 ::: check chk:gra-strong
 1. Tìm các thành phần liên thông mạnh của đồ thị có các cung $(1, 2), (2, 3), (3, 1), (3, 4), (4, 5), (5, 4)$, và vẽ đồ thị thành phần của nó.

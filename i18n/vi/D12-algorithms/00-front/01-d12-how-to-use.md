@@ -23,7 +23,7 @@ Học xong cuốn sách, bạn có thể:
 - giải các hệ thức truy hồi chia để trị bằng định lý Akra-Bazzi, nhân các số nguyên bằng phương pháp Karatsuba, và nhân các đa thức bằng biến đổi Fourier nhanh;
 - chọn và phân tích một từ điển hay một hàng đợi ưu tiên: đống nhị phân, cây tìm kiếm cân bằng và bảng băm;
 - chứng minh cận $O(m\,\alpha(n))$ cho union-find với hợp theo hạng và nén đường đi;
-- tìm các thành phần liên thông mạnh và một thứ tự tô pô của một đồ thị có hướng, và các đường đi ngắn nhất với trọng số âm, từ một nguồn và giữa mọi cặp đỉnh;
+- tìm các thành phần liên thông mạnh và một thứ tự tôpô của một đồ thị có hướng, và các đường đi ngắn nhất với trọng số âm, từ một nguồn và giữa mọi cặp đỉnh;
 - thiết kế các thuật toán tham lam, chứng minh chúng tối ưu bằng một lập luận trao đổi, và nói khi nào một thuật toán tham lam hoạt động;
 - thiết kế các thuật toán quy hoạch động, chứng minh các hệ thức truy hồi của chúng, và tìm các lời giải tối ưu từ các bảng;
 - tính một luồng cực đại và một lát cắt cực tiểu, chứng minh định lý luồng cực đại lát cắt cực tiểu, và giải các bài toán cặp ghép và đường đi bằng luồng;

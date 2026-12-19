@@ -22,7 +22,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: bạn có thể 
 
 ## Đồ thị, tham lam và quy hoạch động
 
-7. Một đồ thị có hướng có các cung $ab$, $bc$, $ca$, $cd$, $de$, $ed$ và $ef$. Tìm các thành phần liên thông mạnh và đồ thị thành phần của nó theo thứ tự tô pô. Bây giờ cho mỗi cung trọng số 1, trừ $de$ với trọng số 2 và $ed$ với trọng số $-3$. Thuật toán Bellman-Ford làm gì khi bắt đầu từ $a$, và nó làm gì khi bắt đầu từ $f$?
+7. Một đồ thị có hướng có các cung $ab$, $bc$, $ca$, $cd$, $de$, $ed$ và $ef$. Tìm các thành phần liên thông mạnh và đồ thị thành phần của nó theo thứ tự tôpô. Bây giờ cho mỗi cung trọng số 1, trừ $de$ với trọng số 2 và $ed$ với trọng số $-3$. Thuật toán Bellman-Ford làm gì khi bắt đầu từ $a$, và nó làm gì khi bắt đầu từ $f$?
 8. Dựng một mã Huffman cho các chữ cái $a, b, c, d, e$ với các tần số $5, 3, 2, 1, 1$, và tìm chi phí của nó. Sau đó chứng minh rằng quy tắc tham lam đổi tiền thất bại với các đồng xu $1, 5, 7$.
 9. Bốn đồ vật có các trọng lượng $1, 2, 3, 4$ và các giá trị $1, 6, 10, 16$, và sức chứa là 6. Điền hàng cuối $K(4, w)$ của bảng cái túi và tìm một tập tốt nhất. Vì sao cận $O(nW)$ không phải là một cận đa thức?
 

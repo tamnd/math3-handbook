@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Trong một đồ thị có hướng hữu hạn không có chu trình với các trọng số trên các cạnh, $m(u, v)$ là tổng trọng số của các đường đi từ $u$ tới $v$. Với các nguồn $a_i$ và các đích $b_j$, ma trận đường đi là $M = \bigl(m(a_i, b_j)\bigr)$.
-- Một lượt duyệt qua các đỉnh theo một thứ tự tô pô tính được $m(a, v)$ với mọi $v$. Phép khử không phân số tính $\det M$ trên các số nguyên với các phép chia chính xác.
+- Một lượt duyệt qua các đỉnh theo một thứ tự tôpô tính được $m(a, v)$ với mọi $v$. Phép khử không phân số tính $\det M$ trên các số nguyên với các phép chia chính xác.
 - Một họ đường đi là một hoán vị $\sigma$ cùng với một đường đi từ mỗi $a_i$ tới $b_{\sigma(i)}$. Dấu của nó là $\operatorname{sgn} \sigma$, và $\det M$ là tổng có dấu của mọi họ đường đi.
 - Bổ đề Lindström-Gessel-Viennot: $\det M$ là tổng có dấu của các họ đường đi không giao nhau. Phép tráo đuôi tại điểm gặp đầu tiên là một phép đối hợp đổi dấu trên các họ còn lại.
 - Với các đường đi trên lưới có các nguồn và các đích ở thứ tự đông nam, hai đường đi buộc phải cắt nhau thì phải gặp nhau. Vậy chỉ $\sigma = \mathrm{id}$ còn lại, và $\det M$ đếm các họ không gặp nhau.

@@ -49,7 +49,7 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 với mọi đường cong đều chạy ngược chiều kim đồng hồ. Chia cho $2\pi$ và dùng @eq:phpl-index-integral.
 :::
 
-Kết quả cần $\mathbf{f}$ thuộc lớp $C^2$ chỉ vì định lý Green. Nó đúng với các trường liên tục có các không điểm cô lập, với một chứng minh chỉ dùng @thm:phpl-index-homotopy, nhưng chứng minh đó cần nhiều tô pô của mặt phẳng hơn những gì ta có.
+Kết quả cần $\mathbf{f}$ thuộc lớp $C^2$ chỉ vì định lý Green. Nó đúng với các trường liên tục có các không điểm cô lập, với một chứng minh chỉ dùng @thm:phpl-index-homotopy, nhưng chứng minh đó cần nhiều tôpô của mặt phẳng hơn những gì ta có.
 
 ::: example ex:phpl-index-sum (Ba điểm cân bằng bên trong một đường tròn)
 Hệ Duffing có cản @eq:phpl-duffing có điểm yên ngựa $(0, 0)$ với chỉ số $-1$ và các điểm tiêu $(\pm 1, 0)$ với chỉ số $+1$. Theo @thm:phpl-index-sum, đường tròn bán kính $2$ tâm gốc tọa độ có chỉ số $1 + 1 - 1 = 1$, và hàm `Index` trả về $1$ cho nó với $256$ điểm. Mặt khác, $\mathbf{f}$ có dáng điệu như $(y, -x^3)$ với $(x, y)$ lớn, và trên một đường tròn lớn trường này quay một vòng, khớp với kết quả trên. @fig:phpl-index-sum cho thấy trường trên đường tròn đó và trên ba đường tròn nhỏ.

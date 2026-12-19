@@ -2620,10 +2620,10 @@
 - id: topological-property
   term:
     en: topological property
-    vi: tính chất tô pô
+    vi: tính chất tôpô
   forms:
     en: [topological properties]
-    vi: [các tính chất tô pô]
+    vi: [các tính chất tôpô]
   home: N3/05-continuous-maps/03-mcont-homeomorphisms
   prerequisites: [homeomorphism]
   mathlib: none
@@ -2740,10 +2740,10 @@
 - id: topologists-sine-curve
   term:
     en: topologist's sine curve
-    vi: đường cong sin của nhà tô pô
+    vi: đường cong sin của nhà tôpô
   forms:
     en: [topologist's sine curves]
-    vi: [đường cong sin tô pô]
+    vi: [đường cong sin tôpô]
   home: N3/06-connectedness/05-mcon-paths
   prerequisites: [connected-set, metric-path-connected]
   mathlib: none
@@ -5037,7 +5037,7 @@
 - id: topological-conjugacy-flow
   term:
     en: topological conjugacy
-    vi: liên hợp tô pô
+    vi: liên hợp tôpô
   forms:
     en: [topological conjugacies, topologically conjugate]
   home: N4/09-linearization/04-lzn-hartman-grobman
@@ -5995,7 +5995,7 @@
 - id: topologically-transitive
   term:
     en: topologically transitive
-    vi: bắc cầu tô pô
+    vi: bắc cầu tôpô
   forms:
     en: [topological transitivity]
   home: N10/08-symbolic-dynamics/04-symb-perron
@@ -6004,7 +6004,7 @@
 - id: topologically-mixing
   term:
     en: topologically mixing
-    vi: trộn tô pô
+    vi: trộn tôpô
   forms:
     en: [topological mixing]
   home: N10/08-symbolic-dynamics/04-symb-perron
@@ -6657,7 +6657,7 @@
 - id: locally-topologically-equivalent
   term:
     en: locally topologically equivalent
-    vi: tương đương tô pô địa phương
+    vi: tương đương tôpô địa phương
   forms:
     en: []
   home: N10/05-bifurcations/03-bif-normal-forms
@@ -7064,7 +7064,7 @@
 - id: topological-entropy
   term:
     en: topological entropy
-    vi: entropy tô pô
+    vi: entropy tôpô
   forms:
     en: [entropy of a map]
     vi: [entropy của ánh xạ]

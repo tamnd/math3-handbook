@@ -10,9 +10,9 @@ Với các dòng, các câu hỏi giống như với các ánh xạ, với một
 
 ## Sự tương đương của các dòng
 
-Một phép liên hợp của các dòng, như trong @def:lzn-conjugate nhưng trên toàn miền, giữ thời gian. Nó ánh xạ nghiệm đi qua $x$ tại thời điểm $t$ tới nghiệm đi qua $h(x)$ tại thời điểm $t$. Vậy nó giữ các chu kỳ của các quỹ đạo tuần hoàn. Một thay đổi nhỏ của một trường vectơ làm thay đổi các chu kỳ này, nên không dòng nào có một quỹ đạo tuần hoàn có thể ổn định sai khác một phép liên hợp. Khái niệm đúng quên thời gian và giữ các quỹ đạo cùng với hướng của chúng. Hai dòng là *tương đương tô pô* nếu một phép đồng phôi $h$ ánh xạ mỗi quỹ đạo của dòng thứ nhất lên một quỹ đạo của dòng thứ hai, giữ nguyên chiều của thời gian.
+Một phép liên hợp của các dòng, như trong @def:lzn-conjugate nhưng trên toàn miền, giữ thời gian. Nó ánh xạ nghiệm đi qua $x$ tại thời điểm $t$ tới nghiệm đi qua $h(x)$ tại thời điểm $t$. Vậy nó giữ các chu kỳ của các quỹ đạo tuần hoàn. Một thay đổi nhỏ của một trường vectơ làm thay đổi các chu kỳ này, nên không dòng nào có một quỹ đạo tuần hoàn có thể ổn định sai khác một phép liên hợp. Khái niệm đúng quên thời gian và giữ các quỹ đạo cùng với hướng của chúng. Hai dòng là *tương đương tôpô* nếu một phép đồng phôi $h$ ánh xạ mỗi quỹ đạo của dòng thứ nhất lên một quỹ đạo của dòng thứ hai, giữ nguyên chiều của thời gian.
 
-Một phép tương đương ánh xạ điểm cân bằng thành điểm cân bằng, vì đó là các quỹ đạo chỉ gồm một điểm, và quỹ đạo tuần hoàn thành quỹ đạo tuần hoàn, vì đó là các quỹ đạo là đường cong đóng. Nó giữ các tập giới hạn của @def:pbt-omega-limit: $h(\omega(x)) = \omega(h(x))$ và $h(\alpha(x)) = \alpha(h(x))$, vì $h$ ánh xạ nửa thuận của một quỹ đạo lên nửa thuận của quỹ đạo ảnh. Với các trường vectơ $X$ và $Y$, $d_1(X, Y)$ là khoảng cách lớn nhất giữa các giá trị của chúng và giữa các đạo hàm của chúng, như trong @def:sst-c1-distance; trên một mặt đóng nó được đo trong hữu hạn bản đồ phủ mặt đó. Cho $X$ là một trường vectơ trên một miền compact của mặt phẳng hoặc trên một mặt đóng. Nó là ổn định cấu trúc nếu có một $\varepsilon > 0$ sao cho mọi trường $C^1$ $Y$ với $d_1(X, Y) < \varepsilon$ đều có một dòng tương đương tô pô với dòng của $X$.
+Một phép tương đương ánh xạ điểm cân bằng thành điểm cân bằng, vì đó là các quỹ đạo chỉ gồm một điểm, và quỹ đạo tuần hoàn thành quỹ đạo tuần hoàn, vì đó là các quỹ đạo là đường cong đóng. Nó giữ các tập giới hạn của @def:pbt-omega-limit: $h(\omega(x)) = \omega(h(x))$ và $h(\alpha(x)) = \alpha(h(x))$, vì $h$ ánh xạ nửa thuận của một quỹ đạo lên nửa thuận của quỹ đạo ảnh. Với các trường vectơ $X$ và $Y$, $d_1(X, Y)$ là khoảng cách lớn nhất giữa các giá trị của chúng và giữa các đạo hàm của chúng, như trong @def:sst-c1-distance; trên một mặt đóng nó được đo trong hữu hạn bản đồ phủ mặt đó. Cho $X$ là một trường vectơ trên một miền compact của mặt phẳng hoặc trên một mặt đóng. Nó là ổn định cấu trúc nếu có một $\varepsilon > 0$ sao cho mọi trường $C^1$ $Y$ với $d_1(X, Y) < \varepsilon$ đều có một dòng tương đương tôpô với dòng của $X$.
 
 ## Các đường nối yên ngựa
 
@@ -25,7 +25,7 @@ Một đường nối yên ngựa là một quỹ đạo có giới hạn $\alph
 ::: proposition prop:sst-saddle-connection (Một đường nối yên ngựa bị đứt)
 Với mỗi $\varepsilon \in \mathbb{R}$, hệ
 $$ x' = 1 - x^2 , \qquad y' = xy + \varepsilon $$ {#eq:sst-connection-system}
-có đúng hai điểm cân bằng, các điểm yên ngựa $(-1, \varepsilon)$ và $(1, -\varepsilon)$. Với $\varepsilon = 0$, đoạn $\{ (x, 0) : -1 < x < 1 \}$ là một đường nối yên ngựa. Với $\varepsilon \ne 0$, hệ không có đường nối yên ngựa nào, và dòng của nó không tương đương tô pô với dòng ứng với $\varepsilon = 0$.
+có đúng hai điểm cân bằng, các điểm yên ngựa $(-1, \varepsilon)$ và $(1, -\varepsilon)$. Với $\varepsilon = 0$, đoạn $\{ (x, 0) : -1 < x < 1 \}$ là một đường nối yên ngựa. Với $\varepsilon \ne 0$, hệ không có đường nối yên ngựa nào, và dòng của nó không tương đương tôpô với dòng ứng với $\varepsilon = 0$.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Một tâm của một hệ tuyến tính được bao quanh bởi các quỹ đ
 ::: proposition prop:sst-center (Một tâm không ổn định)
 Với $\varepsilon \in \mathbb{R}$ cho
 $$ x' = -y + \varepsilon x , \qquad y' = x + \varepsilon y . $$ {#eq:sst-center-family}
-Với $\varepsilon = 0$, mọi quỹ đạo khác $0$ là một đường tròn. Với $\varepsilon \ne 0$, không quỹ đạo nào đóng ngoại trừ điểm cân bằng $0$. Trên hình tròn bán kính $R$, khoảng cách $C^1$ giữa các trường ứng với $\varepsilon$ và với $0$ là $|\varepsilon|(R + 1)$, và hai dòng không tương đương tô pô.
+Với $\varepsilon = 0$, mọi quỹ đạo khác $0$ là một đường tròn. Với $\varepsilon \ne 0$, không quỹ đạo nào đóng ngoại trừ điểm cân bằng $0$. Trên hình tròn bán kính $R$, khoảng cách $C^1$ giữa các trường ứng với $\varepsilon$ và với $0$ là $|\varepsilon|(R + 1)$, và hai dòng không tương đương tôpô.
 :::
 
 ::: proof
@@ -84,6 +84,6 @@ Với các chân dung pha của N4, Chương 11, định lý cho một phép th�
 
 ::: check chk:sst-peixoto
 1. Tính $\gamma(0)$, và dùng @eq:sst-connection-branches để tìm nơi hai nhánh cắt $x = 0$ với $\varepsilon = 0.15$.
-2. Các dòng của $x' = -y$, $y' = x$ và $x' = -2y$, $y' = 2x$ có liên hợp không? Chúng có tương đương tô pô không?
+2. Các dòng của $x' = -y$, $y' = x$ và $x' = -2y$, $y' = 2x$ có liên hợp không? Chúng có tương đương tôpô không?
 3. Trường $x' = x - x^3$, $y' = -y$ trên hình vuông $|x|, |y| \le 2$ có thỏa các điều kiện 1 và 2 của @thm:sst-peixoto không? Tìm các điểm yên ngựa của nó và các quỹ đạo rời khỏi chúng.
 :::

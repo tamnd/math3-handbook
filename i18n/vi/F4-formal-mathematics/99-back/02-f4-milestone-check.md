@@ -37,7 +37,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: bạn có thể 
 
 ## Các dự án lớn
 
-14. Một bản thiết kế có năm nút. Nút B dùng A, nút C dùng A, nút D dùng B và C, và nút E dùng D. Các nút A và B đã được chứng minh. Hãy cho một thứ tự tô pô của các nút, và nói những nút nào sẵn sàng. Bây giờ hai người có thể làm việc cùng lúc không?
+14. Một bản thiết kế có năm nút. Nút B dùng A, nút C dùng A, nút D dùng B và C, và nút E dùng D. Các nút A và B đã được chứng minh. Hãy cho một thứ tự tôpô của các nút, và nói những nút nào sẵn sàng. Bây giờ hai người có thể làm việc cùng lúc không?
 15. Một định lý của math3-lean mang `@[book "thm:fla-rank-nullity"]`. Thuộc tính làm gì, và `bookexport` ghi gì cho nó? Công cụ `checkaxioms` từ chối định lý sau một thay đổi. Hãy nêu ba tiên đề mà nó chấp nhận, và cho hai nguyên nhân của việc từ chối.
 
 ## Bắt đầu từ đâu

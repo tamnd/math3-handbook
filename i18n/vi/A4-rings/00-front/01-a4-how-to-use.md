@@ -14,7 +14,7 @@ Mười một chương của cuốn sách này trong bốn phần, với tiêu �
 
 ## Vì sao nên đọc
 
-Một vành là một tập trong đó bạn có thể cộng, trừ và nhân. Các số nguyên, các số nguyên modulo $n$, các đa thức và các ma trận vuông là các vành. Các ý tưởng của cuốn sách này áp dụng cho tất cả chúng cùng lúc. Với chúng, bạn có thể xây dựng các trường hữu hạn mà mã sửa sai và mật mã học dùng đến, và bạn có thể kiểm tra xem một đa thức có nhân tử hay không. Bạn cũng có thể giải nhiều phương trình đồng dư cùng lúc, và hiểu vì sao một ma trận đồng dạng với đúng một ma trận ở dạng chính tắc hữu tỉ. Lý thuyết Galois, lý thuyết số đại số, hình học đại số và tô pô đại số đều bắt đầu từ vành và môđun.
+Một vành là một tập trong đó bạn có thể cộng, trừ và nhân. Các số nguyên, các số nguyên modulo $n$, các đa thức và các ma trận vuông là các vành. Các ý tưởng của cuốn sách này áp dụng cho tất cả chúng cùng lúc. Với chúng, bạn có thể xây dựng các trường hữu hạn mà mã sửa sai và mật mã học dùng đến, và bạn có thể kiểm tra xem một đa thức có nhân tử hay không. Bạn cũng có thể giải nhiều phương trình đồng dư cùng lúc, và hiểu vì sao một ma trận đồng dạng với đúng một ma trận ở dạng chính tắc hữu tỉ. Lý thuyết Galois, lý thuyết số đại số, hình học đại số và tôpô đại số đều bắt đầu từ vành và môđun.
 
 Học xong cuốn sách, bạn có thể:
 
@@ -31,7 +31,7 @@ Học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong A3 Nhóm và A2 Đại số tuyến tính nâng cao. Sách cũng dành cho người lớn tự học và muốn có phần lý thuyết vành mà phần còn lại của toán học dùng đến. Đây là cuốn sách đại số thứ hai của năm thứ hai. A5 Lý thuyết Galois, A6 Môđun, F6 Lý thuyết phạm trù và G5 Tô pô đại số bắt đầu từ nó.
+Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong A3 Nhóm và A2 Đại số tuyến tính nâng cao. Sách cũng dành cho người lớn tự học và muốn có phần lý thuyết vành mà phần còn lại của toán học dùng đến. Đây là cuốn sách đại số thứ hai của năm thứ hai. A5 Lý thuyết Galois, A6 Môđun, F6 Lý thuyết phạm trù và G5 Tôpô đại số bắt đầu từ nó.
 
 Bạn cần Chương 1 đến 3 và 8 của A3: nhóm, đồng cấu, nhóm thương, các định lý đẳng cấu và các nhóm abel hữu hạn sinh. Bạn cần Chương 1, 2 và 5 đến 7 của A2: trường, không gian thương, đa thức của một toán tử, đa thức tối tiểu, dạng Jordan và dạng chính tắc hữu tỉ. Bạn cũng cần Chương 6 đến 9 của F1: quan hệ tương đương, tính chia hết, số nguyên tố và đồng dư. Nhiều người đọc cũng đã đọc T1 Lý thuyết số sơ cấp. Cuốn sách này không cần đến nó, nhưng có nói chỗ nào chúng gặp nhau. Hãy làm bài kiểm tra @sec:a4-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của A3, A2 hay F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 

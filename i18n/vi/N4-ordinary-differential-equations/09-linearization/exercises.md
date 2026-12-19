@@ -107,7 +107,7 @@ Cho $\mathbf{p}$ là một điểm cân bằng, và giả sử $A = D\mathbf{f}(
 Cho $B = \begin{pmatrix} -1 & -4 \\ 4 & -1 \end{pmatrix}$, và cho $R(\theta)$ là phép quay góc $\theta$.
 
 1. Chứng tỏ rằng $e^{tB} = e^{-t} R(4t)$.
-2. Chứng tỏ rằng $\mathbf{h}(\mathbf{y}) = R(-4 \ln |\mathbf{y}|) \mathbf{y}$ với $\mathbf{y} \ne \mathbf{0}$, $\mathbf{h}(\mathbf{0}) = \mathbf{0}$, là một phép đồng phôi của $\mathbb{R}^2$ với $\mathbf{h}(e^{-t}\mathbf{y}) = e^{tB} \mathbf{h}(\mathbf{y})$. Vậy điểm nút ổn định $\mathbf{y}' = -\mathbf{y}$ và điểm tiêu ổn định $\mathbf{y}' = B\mathbf{y}$ là liên hợp tô pô.
+2. Chứng tỏ rằng $\mathbf{h}(\mathbf{y}) = R(-4 \ln |\mathbf{y}|) \mathbf{y}$ với $\mathbf{y} \ne \mathbf{0}$, $\mathbf{h}(\mathbf{0}) = \mathbf{0}$, là một phép đồng phôi của $\mathbb{R}^2$ với $\mathbf{h}(e^{-t}\mathbf{y}) = e^{tB} \mathbf{h}(\mathbf{y})$. Vậy điểm nút ổn định $\mathbf{y}' = -\mathbf{y}$ và điểm tiêu ổn định $\mathbf{y}' = B\mathbf{y}$ là liên hợp tôpô.
 3. Chứng tỏ rằng $\mathbf{h}$ không khả vi tại $\mathbf{0}$.
 :::
 

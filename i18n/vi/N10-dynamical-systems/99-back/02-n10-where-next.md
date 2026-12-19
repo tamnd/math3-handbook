@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể tìm các điểm bất động và các điểm tuần hoàn của một ánh xạ và quyết định tính ổn định của chúng. Bạn có thể tuyến tính hóa một ánh xạ hay một dòng gần một điểm bất động hyperbolic và tìm các đa tạp ổn định và không ổn định của nó. Bạn có thể theo một họ ánh xạ qua các rẽ nhánh của nó, tính một số quay, và giải thích dãy thác các lần nhân đôi chu kỳ của họ logistic. Bạn có thể mã hóa các quỹ đạo bằng ký hiệu, chứng minh rằng móng ngựa Smale liên hợp với phép dịch, và đo hỗn loạn bằng entropy tô pô và các số mũ Lyapunov. Bạn đã gặp các trung bình theo thời gian, các ánh xạ bảo toàn diện tích, và các tập Julia của $z^2 + c$. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể tìm các điểm bất động và các điểm tuần hoàn của một ánh xạ và quyết định tính ổn định của chúng. Bạn có thể tuyến tính hóa một ánh xạ hay một dòng gần một điểm bất động hyperbolic và tìm các đa tạp ổn định và không ổn định của nó. Bạn có thể theo một họ ánh xạ qua các rẽ nhánh của nó, tính một số quay, và giải thích dãy thác các lần nhân đôi chu kỳ của họ logistic. Bạn có thể mã hóa các quỹ đạo bằng ký hiệu, chứng minh rằng móng ngựa Smale liên hợp với phép dịch, và đo hỗn loạn bằng entropy tôpô và các số mũ Lyapunov. Bạn đã gặp các trung bình theo thời gian, các ánh xạ bảo toàn diện tích, và các tập Julia của $z^2 + c$. Các kỹ năng này mở ra nhiều con đường.
 
 ## N16 Lý thuyết ergodic
 

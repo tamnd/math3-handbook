@@ -16,7 +16,7 @@ Hénon đề xuất ánh xạ của mình năm 1976 như một mô hình đơn g
 
 ## Đi tiếp đến đâu
 
-Chương 10 đo độ hỗn loạn của móng ngựa bằng entropy tô pô $\log 2$ của nó, và trở lại với tập hút Hénon và tập hút Lorenz bằng các số mũ Lyapunov. Chương 11 nghiên cứu trung bình của các hàm dọc theo các quỹ đạo, và phép dịch của Chương 8 là một trong các ví dụ của nó. Tính ổn định cấu trúc của các tập hyperbolic, mà @thm:hors-persistence là một trường hợp, dẫn tới lý thuyết các vi phôi Tiên đề A [@smale1967] và tới giả thuyết ổn định, được Robbin, Robinson và Mañé chứng minh.
+Chương 10 đo độ hỗn loạn của móng ngựa bằng entropy tôpô $\log 2$ của nó, và trở lại với tập hút Hénon và tập hút Lorenz bằng các số mũ Lyapunov. Chương 11 nghiên cứu trung bình của các hàm dọc theo các quỹ đạo, và phép dịch của Chương 8 là một trong các ví dụ của nó. Tính ổn định cấu trúc của các tập hyperbolic, mà @thm:hors-persistence là một trường hợp, dẫn tới lý thuyết các vi phôi Tiên đề A [@smale1967] và tới giả thuyết ổn định, được Robbin, Robinson và Mañé chứng minh.
 
 ## Sách khác
 

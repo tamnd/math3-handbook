@@ -40,7 +40,7 @@ $$ A = \begin{bmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{bmatrix} . $$
 
 1. Vẽ đồ thị của $A$, và chứng minh rằng $A$ bất khả quy và không nguyên thủy.
 2. Chứng minh rằng $\operatorname{tr} A^n = 0$ với $n$ lẻ và $\operatorname{tr} A^n = 2^{n/2 + 1}$ với $n$ chẵn.
-3. Chứng minh rằng phép dịch của $\Sigma_A$ là bắc cầu tô pô và không trộn tô pô, bằng cách tìm các tập mở $U$ và $V$ với $\sigma^n(U) \cap V = \emptyset$ với mọi $n$ lẻ.
+3. Chứng minh rằng phép dịch của $\Sigma_A$ là bắc cầu tôpô và không trộn tôpô, bằng cách tìm các tập mở $U$ và $V$ với $\sigma^n(U) \cap V = \emptyset$ với mọi $n$ lẻ.
 4. Chứng minh rằng $\sigma^2$ biến tập $\Sigma_A \cap [0]$ vào chính nó, và trên đó nó liên hợp với phép dịch đầy đủ trên hai ký hiệu.
 :::
 
@@ -114,9 +114,9 @@ Cho $M$ là một ma trận cỡ $m \times m$ có các phần tử trong $\{ 0, 
 Cho $A$ là một ma trận gồm các số $0$ và $1$ có một số $1$ trong mọi hàng và mọi cột. Chứng minh các chiều ngược lại trong @thm:symb-transitive.
 
 1. Chứng minh rằng mọi tập trụ $[i]$ với một ký hiệu đều gặp $\Sigma_A$.
-2. Giả sử phép dịch của $\Sigma_A$ là bắc cầu tô pô. Áp dụng định nghĩa cho $U = [i] \cap \Sigma_A$ và $V = [j] \cap \Sigma_A$, và suy ra rằng $A$ bất khả quy.
-3. Giả sử phép dịch là trộn tô pô. Chứng minh rằng với mọi $i, j$ có một $n_{ij}$ với $(A^n)_{ij} > 0$ với mọi $n \ge n_{ij}$, và suy ra rằng $A$ nguyên thủy.
-4. Cho $A = \begin{bmatrix} 1 & 1 \\ 0 & 0 \end{bmatrix}$, có một hàng toàn số $0$. Tìm $\Sigma_A$, và chứng minh rằng phép dịch của nó là trộn tô pô mặc dù $A$ không bất khả quy. Bước nào của phần 1 và phần 2 không còn đúng?
+2. Giả sử phép dịch của $\Sigma_A$ là bắc cầu tôpô. Áp dụng định nghĩa cho $U = [i] \cap \Sigma_A$ và $V = [j] \cap \Sigma_A$, và suy ra rằng $A$ bất khả quy.
+3. Giả sử phép dịch là trộn tôpô. Chứng minh rằng với mọi $i, j$ có một $n_{ij}$ với $(A^n)_{ij} > 0$ với mọi $n \ge n_{ij}$, và suy ra rằng $A$ nguyên thủy.
+4. Cho $A = \begin{bmatrix} 1 & 1 \\ 0 & 0 \end{bmatrix}$, có một hàng toàn số $0$. Tìm $\Sigma_A$, và chứng minh rằng phép dịch của nó là trộn tôpô mặc dù $A$ không bất khả quy. Bước nào của phần 1 và phần 2 không còn đúng?
 :::
 
 ::: exercise exr:symb-logistic-proof {level=3}

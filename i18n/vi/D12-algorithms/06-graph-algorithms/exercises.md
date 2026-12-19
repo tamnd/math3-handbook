@@ -11,7 +11,7 @@ Chạy @alg:gra-dfs-times trên các đỉnh $1, \dots, 6$ với các cung $13, 
 :::
 
 ::: exercise exr:gra-topo-hand {level=1}
-Đồ thị có các đỉnh $a, \dots, g$ và các cung $ac, bc, bd, ce, de, df, eg, fg$. Tìm một thứ tự tô pô theo thời điểm kết thúc, với các danh sách và các đỉnh theo thứ tự bảng chữ cái, và một thứ tự khác bằng @alg:gra-kahn.
+Đồ thị có các đỉnh $a, \dots, g$ và các cung $ac, bc, bd, ce, de, df, eg, fg$. Tìm một thứ tự tôpô theo thời điểm kết thúc, với các danh sách và các đỉnh theo thứ tự bảng chữ cái, và một thứ tự khác bằng @alg:gra-kahn.
 :::
 
 ::: exercise exr:gra-bellman-ford-hand {level=1}
@@ -19,13 +19,13 @@ Chạy @alg:gra-bellman-ford từ $s$ trên các cung $sa, sb, ba, ac, bc, cb$ c
 :::
 
 ::: exercise exr:gra-count-orders {level=2}
-1. Đếm các thứ tự tô pô của đồ thị có các cung $ab, ac, bd, cd, de, df$.
-2. Đếm các thứ tự tô pô của hai đường đi rời nhau có $k$ và $\ell$ đỉnh.
+1. Đếm các thứ tự tôpô của đồ thị có các cung $ab, ac, bd, cd, de, df$.
+2. Đếm các thứ tự tôpô của hai đường đi rời nhau có $k$ và $\ell$ đỉnh.
 3. Chứng minh rằng đồ thị của @exr:gra-topo-hand có 14 thứ tự.
 :::
 
 ::: exercise exr:gra-acyclic-induction {level=2}
-Chứng minh mà không dùng tìm kiếm theo chiều sâu rằng một đồ thị có hướng không chu trình khi và chỉ khi nó có một thứ tự tô pô. Trước hết chứng minh rằng một đồ thị không chu trình có một đích, tức một đỉnh có bậc ra 0, và dùng quy nạp theo $n$.
+Chứng minh mà không dùng tìm kiếm theo chiều sâu rằng một đồ thị có hướng không chu trình khi và chỉ khi nó có một thứ tự tôpô. Trước hết chứng minh rằng một đồ thị không chu trình có một đích, tức một đỉnh có bậc ra 0, và dùng quy nạp theo $n$.
 :::
 
 ::: exercise exr:gra-one-source {level=2}

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Một phép liên hợp quên các trị riêng
 
-Các ánh xạ $f(x) = x/2$ và $g(x) = x/4$ của $\mathbb{R}$ là liên hợp tô pô. Phép đồng phôi $h(x) = x |x|$ thỏa
+Các ánh xạ $f(x) = x/2$ và $g(x) = x/4$ của $\mathbb{R}$ là liên hợp tôpô. Phép đồng phôi $h(x) = x |x|$ thỏa
 $$ h(f(x)) = \frac{x}{2} \cdot \frac{|x|}{2} = \frac{h(x)}{4} = g(h(x)) . $$
 Nó thuộc lớp $C^1$, nhưng $h'(0) = 0$, và nghịch đảo $\operatorname{sign}(y) \sqrt{|y|}$ của nó không khả vi tại $0$. Không vi phôi nào làm tốt hơn được. Nếu $k$ là một vi phôi gần $0$ với $k(0) = 0$ và $k \circ f = g \circ k$, quy tắc dây chuyền tại $0$ cho $k'(0)/2 = k'(0)/4$, nên $k'(0) = 0$.
 

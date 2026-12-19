@@ -63,7 +63,7 @@ Hạng $n(k - 1) + 1$ của một nhóm con có chỉ số $n$ trong $F_k$, vớ
 
 Công thức có một hệ quả đáng ngạc nhiên. Một nhóm con của $F_2$ có chỉ số $n$ là tự do có hạng $n + 1$, nên $F_2$ chứa một bản sao của $F_m$ với mọi $m \geq 2$. Một nhóm con có thể cần nhiều phần tử sinh hơn cả nhóm lớn. Với $\mathbb{Z}^k$ điều này không thể xảy ra: các nhóm con của nó có hạng nhiều nhất là $k$ (@thm:fab-subgroup-free). Nhóm con hoán tử của $F_2$ có chỉ số vô hạn, và nó là tự do có hạng vô hạn (@exr:pres-commutator-infinite).
 
-Chứng minh chỉ dùng tính hữu hạn để đếm các mũi tên. Một nhóm con có chỉ số vô hạn trong $F_k$ có một đồ thị Schreier đếm được, và một phép tìm kiếm theo chiều rộng từ $H$ vẫn tìm được một cây khung. Với cây đó, cùng chứng minh ấy chứng tỏ rằng nhóm con là tự do. Kệ tô pô xem đồ thị Schreier như một không gian phủ của một bó đường tròn, và điều đó cho một chứng minh thứ hai.
+Chứng minh chỉ dùng tính hữu hạn để đếm các mũi tên. Một nhóm con có chỉ số vô hạn trong $F_k$ có một đồ thị Schreier đếm được, và một phép tìm kiếm theo chiều rộng từ $H$ vẫn tìm được một cây khung. Với cây đó, cùng chứng minh ấy chứng tỏ rằng nhóm con là tự do. Kệ tôpô xem đồ thị Schreier như một không gian phủ của một bó đường tròn, và điều đó cho một chứng minh thứ hai.
 
 ::: check chk:pres-nielsen-schreier
 1. Hạng của một nhóm con có chỉ số 5 trong $F_3$ là bao nhiêu?

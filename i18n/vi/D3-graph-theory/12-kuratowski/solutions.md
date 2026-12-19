@@ -82,7 +82,7 @@ Cho các phần là $\{a_1, \dots, a_4\}$ và $\{b_1, \dots, b_4\}$, và xóa c�
 :::
 
 ::: solution exr:kur-cubic-minor
-Một minor tô pô là một minor, theo nhận xét sau @def:kur-minor. Ngược lại, cho $V_h$ là các tập nhánh của $H$ trong $G$, và chọn một cạnh của $G$ cho mỗi cạnh của $H$, như trong chứng minh của @thm:kur-k5-k33-minor. Mỗi $V_h$ gặp nhiều nhất ba cạnh đã chọn. @lem:kur-tripod, hoặc một đường đi hay một đỉnh duy nhất khi có ít hơn ba cạnh, cho một tâm trong $V_h$ nối với các đầu mút của các cạnh này bằng các đường đi chỉ gặp nhau tại tâm. Các tâm, các đường đi và các cạnh đã chọn tạo thành một phép chia nhỏ của $H$.
+Một minor tôpô là một minor, theo nhận xét sau @def:kur-minor. Ngược lại, cho $V_h$ là các tập nhánh của $H$ trong $G$, và chọn một cạnh của $G$ cho mỗi cạnh của $H$, như trong chứng minh của @thm:kur-k5-k33-minor. Mỗi $V_h$ gặp nhiều nhất ba cạnh đã chọn. @lem:kur-tripod, hoặc một đường đi hay một đỉnh duy nhất khi có ít hơn ba cạnh, cho một tâm trong $V_h$ nối với các đầu mút của các cạnh này bằng các đường đi chỉ gặp nhau tại tâm. Các tâm, các đường đi và các cạnh đã chọn tạo thành một phép chia nhỏ của $H$.
 :::
 
 ::: solution exr:kur-outerplanar

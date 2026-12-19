@@ -18,20 +18,20 @@ Vậy trong mặt phẳng, các điểm yên ngựa, các điểm nút và các 
 $$ \mathbb{R}^n = E^s \oplus E^u . $$
 Trên $E^s$ mọi trị riêng của $A$ có phần thực âm, nên $e^{tA}\mathbf{y} \to \mathbf{0}$ khi $t \to \infty$ với $\mathbf{y} \in E^s$. Trên $E^u$ mọi trị riêng có phần thực dương, và $e^{tA}\mathbf{y} \to \mathbf{0}$ khi $t \to -\infty$. Mọi nghiệm khác của $\mathbf{y}' = A\mathbf{y}$ không bị chặn theo cả hai chiều thời gian. Tại một điểm yên ngựa trong mặt phẳng, $E^s$ và $E^u$ là hai đường thẳng vectơ riêng.
 
-## Liên hợp tô pô
+## Liên hợp tôpô
 
 Khái niệm đúng của “trông giống” so sánh hai dòng gần hai điểm cân bằng, sai khác một phép đổi tọa độ liên tục.
 
-::: definition def:lzn-conjugate (Liên hợp tô pô)
-Cho $\varphi_t$ là dòng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ và $\psi_t$ là dòng của $\mathbf{y}' = \mathbf{g}(\mathbf{y})$, với các điểm cân bằng $\mathbf{p}$ và $\mathbf{q}$. Một **liên hợp tô pô** gần $\mathbf{p}$ và $\mathbf{q}$ là một phép đồng phôi $\mathbf{h} \colon U \to V$ giữa các lân cận mở $U$ của $\mathbf{p}$ và $V$ của $\mathbf{q}$, với $\mathbf{h}(\mathbf{p}) = \mathbf{q}$, sao cho
+::: definition def:lzn-conjugate (Liên hợp tôpô)
+Cho $\varphi_t$ là dòng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ và $\psi_t$ là dòng của $\mathbf{y}' = \mathbf{g}(\mathbf{y})$, với các điểm cân bằng $\mathbf{p}$ và $\mathbf{q}$. Một **liên hợp tôpô** gần $\mathbf{p}$ và $\mathbf{q}$ là một phép đồng phôi $\mathbf{h} \colon U \to V$ giữa các lân cận mở $U$ của $\mathbf{p}$ và $V$ của $\mathbf{q}$, với $\mathbf{h}(\mathbf{p}) = \mathbf{q}$, sao cho
 $$ \mathbf{h}(\varphi_t(\mathbf{x})) = \psi_t(\mathbf{h}(\mathbf{x})) $$ {#eq:lzn-conjugacy}
-với mọi $\mathbf{x} \in U$ và $t$ với $\varphi_s(\mathbf{x}) \in U$ với mọi $s$ nằm giữa $0$ và $t$. Khi đó hai điểm cân bằng là **liên hợp tô pô**.
+với mọi $\mathbf{x} \in U$ và $t$ với $\varphi_s(\mathbf{x}) \in U$ với mọi $s$ nằm giữa $0$ và $t$. Khi đó hai điểm cân bằng là **liên hợp tôpô**.
 :::
 
 Điều kiện này nói rằng $\mathbf{h}$ biến mỗi đoạn của một quỹ đạo nằm trong $U$ thành một đoạn của một quỹ đạo nằm trong $V$, với cùng các thời gian. Vậy $\mathbf{h}$ biến điểm cân bằng thành điểm cân bằng và quỹ đạo tuần hoàn thành quỹ đạo tuần hoàn, và biến một nghiệm trong $U$ dần tới $\mathbf{p}$ thành một nghiệm dần tới $\mathbf{q}$. Trong số chiều một, có thể viết ra liên hợp một cách tường minh.
 
 ::: proposition prop:lzn-one-dimension (Các điểm cân bằng trên một đường thẳng)
-Cho $f$ thuộc lớp $C^1$ trên một khoảng mở, với $f(p) = 0$ và $a = f'(p) \ne 0$. Khi đó $p$, như một điểm cân bằng của $x' = f(x)$, liên hợp tô pô với $0$, như một điểm cân bằng của $y' = a y$.
+Cho $f$ thuộc lớp $C^1$ trên một khoảng mở, với $f(p) = 0$ và $a = f'(p) \ne 0$. Khi đó $p$, như một điểm cân bằng của $x' = f(x)$, liên hợp tôpô với $0$, như một điểm cân bằng của $y' = a y$.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Trên $[p - \delta, p)$ định nghĩa $h(x) = -\delta e^{a T_-(x)}$ với $T_-(
 ## Định lý
 
 ::: theorem thm:lzn-hartman-grobman (Định lý Hartman-Grobman)
-Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p}$ là một điểm cân bằng hyperbolic của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ với $A = D\mathbf{f}(\mathbf{p})$. Khi đó $\mathbf{p}$, như một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, liên hợp tô pô với $\mathbf{0}$, như một điểm cân bằng của tuyến tính hóa $\mathbf{y}' = A\mathbf{y}$.
+Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p}$ là một điểm cân bằng hyperbolic của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ với $A = D\mathbf{f}(\mathbf{p})$. Khi đó $\mathbf{p}$, như một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, liên hợp tôpô với $\mathbf{0}$, như một điểm cân bằng của tuyến tính hóa $\mathbf{y}' = A\mathbf{y}$.
 :::
 
 Ta không trình bày chứng minh, chứng minh có trong [@teschl2012, Section 9.3], theo [@hartman1960] và [@grobman1959]. Kế hoạch của nó như sau. Viết $\mathbf{f}(\mathbf{p} + \mathbf{y}) = A\mathbf{y} + \mathbf{r}(\mathbf{y})$ và thay $\mathbf{r}$ ở ngoài một quả cầu nhỏ bằng một hàm Lipschitz toàn cục với một hằng số nhỏ. Hệ mới trùng với hệ cũ ở gần $\mathbf{p}$ và có một dòng toàn cục. Ánh xạ thời gian $1$ của nó là $e^{A} + \mathbf{F}$ với một $\mathbf{F}$ bị chặn có hằng số Lipschitz nhỏ, và $e^A$ không có trị riêng nào có môđun $1$. Ta tìm $\mathbf{h} = I + \mathbf{u}$ với một $\mathbf{u}$ liên tục bị chặn và $\mathbf{h} \circ (e^A + \mathbf{F}) = e^A \circ \mathbf{h}$. Tách $\mathbf{u}$ thành các phần của nó trong $E^s$ và $E^u$ biến điều này thành một phương trình điểm bất động, mà nguyên lý ánh xạ co @thm:cmap-banach giải được trong không gian các hàm liên tục bị chặn, như trong chứng minh của @prop:lzn-planar-saddle. Một bước lấy trung bình nữa làm cho $\mathbf{h}$ liên hợp toàn bộ các dòng chứ không chỉ các ánh xạ thời gian $1$. @exr:lzn-hartman-paper đi qua bài báo này.
@@ -57,9 +57,9 @@ Ta không trình bày chứng minh, chứng minh có trong [@teschl2012, Section
 Một liên hợp biến một nghiệm dần tới $\mathbf{p}$ thành một nghiệm dần tới $\mathbf{0}$, và một nghiệm rời một lân cận thành một nghiệm rời đi. Vậy gần một điểm cân bằng hyperbolic, tuyến tính hóa quyết định:
 
 1. mọi nghiệm ở gần đều dần tới $\mathbf{p}$ (mọi phần thực âm), mọi nghiệm đều rời đi (mọi phần thực dương), hay một số dần tới $\mathbf{p}$ và một số rời đi (cả hai dấu), và
-2. số chiều của các tập điểm mà nghiệm của chúng dần tới $\mathbf{p}$ khi $t \to \infty$ hoặc khi $t \to -\infty$. Đây là ảnh của $E^s$ và $E^u$ qua một phép đồng phôi, nên chúng là các đa tạp tô pô có số chiều $\dim E^s$ và $\dim E^u$.
+2. số chiều của các tập điểm mà nghiệm của chúng dần tới $\mathbf{p}$ khi $t \to \infty$ hoặc khi $t \to -\infty$. Đây là ảnh của $E^s$ và $E^u$ qua một phép đồng phôi, nên chúng là các đa tạp tôpô có số chiều $\dim E^s$ và $\dim E^u$.
 
-Liên hợp quên đi mọi thứ mà một phép đồng phôi có thể uốn cong. Một điểm nút ổn định và một điểm tiêu ổn định là liên hợp tô pô: ánh xạ $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$, quay mỗi đường tròn một góc phụ thuộc vào bán kính, có thể tháo các đường xoắn ốc, và @exr:lzn-sinks-conjugate thực hiện điều này. Tốc độ tiến tới cũng bị mất. Trong số chiều một, $x' = -x$ và $x' = -2x$ liên hợp qua $h(x) = x |x|$, vì $h(e^{-t} x) = e^{-2t} h(x)$. Nghịch đảo của $h$ không khả vi tại $0$, và không liên hợp nào có thể khả vi với nghịch đảo khả vi, vì đạo hàm của nó tại $0$ sẽ đưa tốc độ $-1$ thành tốc độ $-2$. Hai hệ trơn có thể chỉ liên hợp qua một phép đồng phôi không khả vi, nên nói chung không thể cải thiện định lý thành một liên hợp trơn.
+Liên hợp quên đi mọi thứ mà một phép đồng phôi có thể uốn cong. Một điểm nút ổn định và một điểm tiêu ổn định là liên hợp tôpô: ánh xạ $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$, quay mỗi đường tròn một góc phụ thuộc vào bán kính, có thể tháo các đường xoắn ốc, và @exr:lzn-sinks-conjugate thực hiện điều này. Tốc độ tiến tới cũng bị mất. Trong số chiều một, $x' = -x$ và $x' = -2x$ liên hợp qua $h(x) = x |x|$, vì $h(e^{-t} x) = e^{-2t} h(x)$. Nghịch đảo của $h$ không khả vi tại $0$, và không liên hợp nào có thể khả vi với nghịch đảo khả vi, vì đạo hàm của nó tại $0$ sẽ đưa tốc độ $-1$ thành tốc độ $-2$. Hai hệ trơn có thể chỉ liên hợp qua một phép đồng phôi không khả vi, nên nói chung không thể cải thiện định lý thành một liên hợp trơn.
 
 ## Một ví dụ
 
