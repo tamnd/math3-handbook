@@ -23,7 +23,7 @@ Let $M = \mathbb{Z}/12$. At the prime $2$, the odd number $3$ kills $4$ and $8$,
 :::
 
 ::: figure fig:injf-localization {fig=a6-injf-localization width=0.9}
-The map $\lambda: \mathbb{Z}/12 \to (\mathbb{Z}/12)_{(2)} \cong \mathbb{Z}/4$, above, and $\lambda: \mathbb{Z}/12 \to (\mathbb{Z}/12)_{(3)} \cong \mathbb{Z}/3$, below. Each element goes to its remainder modulo $4$ or modulo $3$. The kernels $\{0, 4, 8\}$ and $\{0, 3, 6, 9\}$ are the elements killed by $3$ and by $4$, numbers that become units.
+The maps $\lambda$ from $\mathbb{Z}/12$ to its localizations. (a) $\lambda: \mathbb{Z}/12 \to (\mathbb{Z}/12)_{(2)} \cong \mathbb{Z}/4$. (b) $\lambda: \mathbb{Z}/12 \to (\mathbb{Z}/12)_{(3)} \cong \mathbb{Z}/3$. Each element goes to its remainder modulo $4$ or modulo $3$. The kernels $\{0, 4, 8\}$ and $\{0, 3, 6, 9\}$ are the elements killed by $3$ and by $4$, numbers that become units.
 :::
 
 ## Localization as a tensor product
