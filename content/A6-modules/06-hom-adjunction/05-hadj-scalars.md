@@ -38,7 +38,7 @@ $$ \operatorname{Ind}_H^G V = \bigoplus_{i=1}^t g_i \otimes V , \qquad \dim \ope
 For $g \in G$, write $gg_i = g_j h$ with $h \in H$. Then $g(g_i \otimes v) = g_j \otimes hv$. So $g$ permutes the $t$ copies of $V$ as it permutes the cosets, and acts by an element of $H$ inside them.
 
 ::: example ex:hadj-induced-s3 (From two elements to $S_3$)
-Let $G = S_3$, $H = \{e, (1\,2)\}$ and $V = k$ with $H$ acting trivially. A coset $gH$ is fixed by the number $g(3)$, so $e$, $(1\,3)$ and $(2\,3)$ are representatives. Put $x_i = g \otimes 1$ for the representative $g$ with $g(3) = i$. Since $h$ acts trivially on $V$, $g x_i = x_{g(i)}$. So $\operatorname{Ind}_H^G k$ is $k^3$ with $S_3$ permuting the coordinates. @fig:hadj-induced shows the three copies of $V$.
+Let $G = S_3$, $H = \{e, (1\,2)\}$ and $V = k$ with each $h \in H$ acting as the identity. A coset $gH$ is fixed by the number $g(3)$, so $e$, $(1\,3)$ and $(2\,3)$ are representatives. Put $x_i = g \otimes 1$ for the representative $g$ with $g(3) = i$. Since each $h$ fixes $V$, $g x_i = x_{g(i)}$. So $\operatorname{Ind}_H^G k$ is $k^3$ with $S_3$ permuting the coordinates. @fig:hadj-induced shows the three copies of $V$.
 :::
 
 ::: figure fig:hadj-induced {fig=a6-hadj-induced width=0.85}
@@ -54,7 +54,7 @@ $$ \operatorname{Hom}_{k[G]}(\operatorname{Ind}_H^G V, W) \cong \operatorname{Ho
 This is @thm:hadj-scalars for the inclusion $k[H] \to k[G]$.
 :::
 
-In @ex:hadj-induced-s3, take $W = k$ with $G$ acting trivially. The right side is $\operatorname{Hom}_{k[H]}(k, k) = k$, of dimension $1$. On the left, an $S_3$-linear map $f: k^3 \to k$ has $f(x_i) = f(x_{g(i)})$ for all $g$, so it is a multiple of $x_i \mapsto 1$. Take instead $W = k$ with $g$ acting by its sign, and let $k$ have characteristic other than $2$. The right side is $0$, since $(1\,2)$ acts by $1$ on $V$ and by $-1$ on $W$. On the left, $f(x_3) = f((1\,2)x_3) = -f(x_3)$, so $f(x_3) = 0$, and $x_1 = (1\,3)x_3$ and $x_2 = (2\,3)x_3$ give $f = 0$. A8 uses the dimensions in this rule to compute characters.
+In @ex:hadj-induced-s3, take $W = k$ with each $g$ acting as the identity. The right side is $\operatorname{Hom}_{k[H]}(k, k) = k$, of dimension $1$. On the left, an $S_3$-linear map $f: k^3 \to k$ has $f(x_i) = f(x_{g(i)})$ for all $g$, so it is a multiple of $x_i \mapsto 1$. Take instead $W = k$ with $g$ acting by its sign, and let $k$ have characteristic other than $2$. The right side is $0$, since $(1\,2)$ acts by $1$ on $V$ and by $-1$ on $W$. On the left, $f(x_3) = f((1\,2)x_3) = -f(x_3)$, so $f(x_3) = 0$, and $x_1 = (1\,3)x_3$ and $x_2 = (2\,3)x_3$ give $f = 0$. A8 uses the dimensions in this rule to compute characters.
 
 ::: check chk:hadj-scalars
 1. Find the dimension of $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q} \otimes (\mathbb{Z}^2 \oplus \mathbb{Z}/3), \mathbb{Q})$.

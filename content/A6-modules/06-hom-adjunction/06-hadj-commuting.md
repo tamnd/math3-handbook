@@ -60,6 +60,24 @@ Input: an $n \times n$ matrix $A$ and an $m \times m$ matrix $B$ over $\mathbb{Q
 By @thm:hadj-commuting-dimension, $D_1 = D_2$. The function `EliminationDim` in `examples/A6/hom` builds the system of step 1, and `GcdDim` follows steps 3 and 4. The test `TestRandom` compares them on random matrices with repeated eigenvalues.
 
 ```go file=examples/A6/hom/hom.go region=system
+n, m := len(a), len(b)
+sys := make([][]*big.Rat, 0, m*n)
+for i := 0; i < m; i++ {
+    for j := 0; j < n; j++ {
+        row := make([]*big.Rat, m*n)
+        for t := range row {
+            row[t] = new(big.Rat)
+        }
+        for l := 0; l < n; l++ { // (XA)_ij = sum_l X_il A_lj
+            row[i*n+l].Add(row[i*n+l], a[l][j])
+        }
+        for l := 0; l < m; l++ { // (BX)_ij = sum_l B_il X_lj
+            row[l*n+j].Sub(row[l*n+j], b[i][l])
+        }
+        sys = append(sys, row)
+    }
+}
+return len(modules.NullSpace[*big.Rat](field.Q{}, sys, m*n))
 ```
 
 ::: check chk:hadj-commuting

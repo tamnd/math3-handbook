@@ -44,7 +44,7 @@ So $\beta$ is balanced (@def:tnsm-balanced-map), and @thm:tnsm-universal gives a
 3. Both sides send $n' \in N'$ to the map $m \mapsto v\bigl(f(m \otimes u(n'))\bigr)$.
 :::
 
-Part 3 says that $\Phi$ is compatible with maps in $N$ and in $P$. @sec:hadj-functors uses it to compare exact sequences. When $R$ is commutative and $S = R$, each $R$-module $M$ is an $(R, R)$-bimodule with $mr = rm$. Then the theorem reads
+The isomorphism $\Phi$ is the **tensor-Hom adjunction**. Part 3 says that $\Phi$ is compatible with maps in $N$ and in $P$. @sec:hadj-functors uses it to compare exact sequences. When $R$ is commutative and $S = R$, each $R$-module $M$ is an $(R, R)$-bimodule with $mr = rm$. Then the theorem reads
 $$ \operatorname{Hom}_R(M \otimes_R N, P) \cong \operatorname{Hom}_R(N, \operatorname{Hom}_R(M, P)) , $$
 and both sides are the $R$-bilinear maps $M \times N \to P$. Here $\Phi$ is an isomorphism of $R$-modules.
 
@@ -55,7 +55,7 @@ $$ \operatorname{Hom}(\mathbb{Z}/n, \operatorname{Hom}(\mathbb{Z}/m, \mathbb{Z}/
 The two computations agree, as the theorem says. The test `TestAdjunction` of `examples/A6/hom` checks the orders for all $m, n, k \leq 12$.
 :::
 
-The adjunction also proves that tensor products vanish. For each abelian group $N$, $\operatorname{Hom}(\mathbb{Q} \otimes N, \mathbb{Z}) \cong \operatorname{Hom}(N, \operatorname{Hom}(\mathbb{Q}, \mathbb{Z})) = 0$, since $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$ (@ex:hadj-cyclic).
+The adjunction also finds groups of maps out of a tensor product without the tensor product. For each abelian group $N$, $\operatorname{Hom}(\mathbb{Q} \otimes N, \mathbb{Z}) \cong \operatorname{Hom}(N, \operatorname{Hom}(\mathbb{Q}, \mathbb{Z})) = 0$, since $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$ (@ex:hadj-cyclic).
 
 ::: check chk:hadj-adjunction
 1. Use @ex:hadj-cyclic-adjunction to find $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6 \otimes \mathbb{Z}/10, \mathbb{Z}/4)$.

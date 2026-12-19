@@ -76,10 +76,7 @@ Input: the invariant factors $a_1 \mid \dots \mid a_s$ of $A$, with generators $
 The map $\varphi_{ij}$ has order $g_{ij}$, and the order of $\operatorname{Hom}(A, B)$ is $\prod_{i, j} g_{ij}$.
 :::
 
-For $A = B = \mathbb{Z}/2 \oplus \mathbb{Z}/4$ the gcds are $2, 2, 2, 4$. So the ring $\operatorname{End}(A)$ has $32$ elements, and as a group it is $(\mathbb{Z}/2)^3 \oplus \mathbb{Z}/4$. The function `HomGroups` in `examples/A6/hom` puts the gcds on a diagonal and reads the invariant factors from the Smith normal form:
-
-```go file=examples/A6/hom/hom.go region=groups
-```
+For $A = B = \mathbb{Z}/2 \oplus \mathbb{Z}/4$ the gcds are $2, 2, 2, 4$. So the ring $\operatorname{End}(A)$ has $32$ elements, and as a group it is $(\mathbb{Z}/2)^3 \oplus \mathbb{Z}/4$. The function `HomGroups` in `examples/A6/hom` follows this algorithm, and the test `TestHomGroups` checks these numbers.
 
 ::: check chk:hadj-hom
 1. Find $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Z}/9)$ and list its maps.

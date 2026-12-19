@@ -4431,3 +4431,29 @@
   home: A5/12-infinite-galois/07-igal-absolute
   prerequisites: [krull-topology, separable-extension, profinite-group]
   mathlib: Field.absoluteGaloisGroup
+- id: dual-module
+  term:
+    en: dual module
+    vi: môđun đối ngẫu
+  forms:
+    en: [dual modules]
+    vi: [các môđun đối ngẫu]
+  home: A6/06-hom-adjunction/03-hadj-dual
+  prerequisites: [module-homomorphism, dual-space]
+  mathlib: Module.Dual
+- id: tensor-hom-adjunction
+  term:
+    en: tensor-Hom adjunction
+    vi: phép liên hợp tensor-Hom
+  home: A6/06-hom-adjunction/04-hadj-adjunction
+  prerequisites: [tensor-product-modules, bimodule, module-homomorphism]
+  mathlib: TensorProduct.lift.equiv
+- id: induced-module
+  term:
+    en: induced module
+    vi: môđun cảm sinh
+  forms:
+    en: [induced modules, induced representation]
+    vi: [các môđun cảm sinh, biểu diễn cảm sinh]
+  home: A6/06-hom-adjunction/05-hadj-scalars
+  prerequisites: [group-algebra, extension-of-scalars, restriction-of-scalars]
