@@ -42,7 +42,7 @@ The flows cannot be negative, so $t \ge 200$. Suppose that the city wants the le
 The algorithms of this chapter accept one form only.
 
 ::: definition def:lpsx-standard-form (Standard form)
-A linear program is in **standard form** if it is
+The **standard form of a linear program** is the problem
 $$ \text{minimize } \langle c, x \rangle \quad \text{subject to} \quad Ax = b , \quad x \ge 0 , $$ {#eq:lpsx-standard}
 with an $m \times n$ matrix $A$, $b \in \mathbb{R}^m$ and $c \in \mathbb{R}^n$. Its feasible set is $P = \{ x \in \mathbb{R}^n : Ax = b , \ x \ge 0 \}$.
 :::

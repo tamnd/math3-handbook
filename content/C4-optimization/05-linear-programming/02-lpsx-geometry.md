@@ -9,7 +9,7 @@ The corners of the diet region are the points where two of the five lines $2x_1 
 We write $A_j$ for the column $j$ of $A$. For a list $B = (B(1), \dots, B(m))$ of $m$ distinct column indices, $A_B$ is the $m \times m$ matrix with the columns $A_{B(1)}, \dots, A_{B(m)}$, and $x_B = (x_{B(1)}, \dots, x_{B(m)})$. The other indices form the set $N$.
 
 ::: definition def:lpsx-basic-solution (Basis and basic solution)
-A **basis** of $A$ is a list $B$ of $m$ column indices for which $A_B$ is invertible. Its **basic solution** is the point $x$ with
+A *basis* of $A$ is a list $B$ of $m$ column indices for which $A_B$ is invertible. Its **basic solution** is the point $x$ with
 $$ x_B = A_B^{-1} b , \qquad x_j = 0 \ \text{for } j \in N . $$ {#eq:lpsx-basic}
 The variables $x_j$ with $j$ in $B$ are basic, and the others are nonbasic.
 :::

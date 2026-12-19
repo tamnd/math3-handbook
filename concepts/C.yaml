@@ -2337,3 +2337,157 @@
     vi: [các vectơ hỗ trợ]
   home: C4/04-lagrange-duality/07-ldual-applications
   prerequisites: [support-vector-machine]
+# C4 Optimization, Chapter 5
+- id: linear-program
+  term:
+    en: linear program
+    vi: quy hoạch tuyến tính
+  forms:
+    en: [linear programs, linear programming]
+    vi: [bài toán quy hoạch tuyến tính, các quy hoạch tuyến tính]
+  home: C4/05-linear-programming/01-lpsx-programs
+  prerequisites: [polyhedron-convex]
+- id: lp-standard-form
+  term:
+    en: standard form of a linear program
+    vi: dạng chuẩn của quy hoạch tuyến tính
+  home: C4/05-linear-programming/01-lpsx-programs
+  prerequisites: [linear-program]
+- id: slack-variable
+  term:
+    en: slack variable
+    vi: biến bù
+  forms:
+    en: [slack variables]
+    vi: [các biến bù]
+  home: C4/05-linear-programming/01-lpsx-programs
+  prerequisites: [lp-standard-form]
+- id: transportation-problem
+  term:
+    en: transportation problem
+    vi: bài toán vận tải
+  forms:
+    en: [transportation problems]
+    vi: [các bài toán vận tải]
+  home: C4/05-linear-programming/01-lpsx-programs
+  prerequisites: [linear-program]
+- id: basic-feasible-solution
+  term:
+    en: basic feasible solution
+    vi: nghiệm cơ sở chấp nhận được
+  forms:
+    en: [basic feasible solutions, basic solution, basic solutions]
+    vi: [các nghiệm cơ sở chấp nhận được, nghiệm cơ sở, các nghiệm cơ sở]
+  home: C4/05-linear-programming/02-lpsx-geometry
+  prerequisites: [lp-standard-form, extreme-point]
+- id: minkowski-weyl-theorem
+  term:
+    en: Minkowski-Weyl theorem
+    vi: định lý Minkowski-Weyl
+  home: C4/05-linear-programming/02-lpsx-geometry
+  prerequisites: [polyhedron-convex, polytope, convex-cone]
+- id: simplex-method
+  term:
+    en: simplex method
+    vi: phương pháp đơn hình
+  forms:
+    en: [simplex algorithm]
+    vi: [thuật toán đơn hình]
+  home: C4/05-linear-programming/03-lpsx-simplex
+  prerequisites: [basic-feasible-solution]
+- id: reduced-cost
+  term:
+    en: reduced cost
+    vi: chi phí rút gọn
+  forms:
+    en: [reduced costs]
+    vi: [các chi phí rút gọn]
+  home: C4/05-linear-programming/03-lpsx-simplex
+  prerequisites: [basic-feasible-solution]
+- id: ratio-test
+  term:
+    en: ratio test of the simplex method
+    vi: phép thử tỉ số của phương pháp đơn hình
+  forms:
+    en: [ratio test]
+    vi: [phép thử tỉ số]
+  home: C4/05-linear-programming/03-lpsx-simplex
+  prerequisites: [reduced-cost]
+- id: simplex-tableau
+  term:
+    en: simplex tableau
+    vi: bảng đơn hình
+  forms:
+    en: [simplex tableaux]
+    vi: [các bảng đơn hình]
+  home: C4/05-linear-programming/03-lpsx-simplex
+  prerequisites: [simplex-method]
+- id: degenerate-basic-solution
+  term:
+    en: degenerate basic feasible solution
+    vi: nghiệm cơ sở chấp nhận được suy biến
+  forms:
+    en: [degenerate basic feasible solutions]
+    vi: [nghiệm cơ sở suy biến]
+  home: C4/05-linear-programming/04-lpsx-degeneracy
+  prerequisites: [basic-feasible-solution]
+- id: simplex-cycling
+  term:
+    en: cycling
+    vi: hiện tượng xoay vòng
+  forms:
+    en: [cycling of the simplex method]
+    vi: [xoay vòng]
+  home: C4/05-linear-programming/04-lpsx-degeneracy
+  prerequisites: [simplex-method, degenerate-basic-solution]
+- id: blands-rule
+  term:
+    en: Bland's rule
+    vi: quy tắc Bland
+  home: C4/05-linear-programming/04-lpsx-degeneracy
+  prerequisites: [simplex-cycling]
+- id: two-phase-method
+  term:
+    en: two-phase method
+    vi: phương pháp hai pha
+  home: C4/05-linear-programming/05-lpsx-start
+  prerequisites: [simplex-method]
+- id: lp-duality-theorem
+  term:
+    en: duality theorem of linear programming
+    vi: định lý đối ngẫu của quy hoạch tuyến tính
+  home: C4/05-linear-programming/06-lpsx-duality
+  prerequisites: [linear-program, lagrange-dual-problem, farkas-lemma-cones]
+- id: shadow-price
+  term:
+    en: shadow price
+    vi: giá ẩn
+  forms:
+    en: [shadow prices]
+    vi: [các giá ẩn]
+  home: C4/05-linear-programming/06-lpsx-duality
+  prerequisites: [lp-duality-theorem]
+- id: matrix-game
+  term:
+    en: matrix game
+    vi: trò chơi ma trận
+  forms:
+    en: [matrix games, mixed strategy, mixed strategies]
+    vi: [các trò chơi ma trận, chiến lược hỗn hợp, các chiến lược hỗn hợp]
+  home: C4/05-linear-programming/07-lpsx-applications
+  prerequisites: [linear-program]
+- id: minimax-theorem
+  term:
+    en: minimax theorem
+    vi: định lý minimax
+  forms:
+    en: [von Neumann's minimax theorem]
+    vi: [định lý minimax của von Neumann]
+  home: C4/05-linear-programming/07-lpsx-applications
+  prerequisites: [matrix-game, lp-duality-theorem]
+- id: klee-minty-cube
+  term:
+    en: Klee-Minty cube
+    vi: khối lập phương Klee-Minty
+  home: C4/05-linear-programming/07-lpsx-applications
+  prerequisites: [simplex-method]

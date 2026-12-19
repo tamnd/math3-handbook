@@ -5113,6 +5113,19 @@ symbols:
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
     volume: C4
+  # C4 Optimization, Chapter 5
+  - latex: 'A_B'
+    meaning: the m x m matrix of the columns of a basis B of a linear program in standard form
+    concept: basic-feasible-solution
+    volume: C4
+  - latex: 'x_B'
+    meaning: the basic variables of a basis B, x_B = A_B^{-1} b
+    concept: basic-feasible-solution
+    volume: C4
+  - latex: '\bar c_j'
+    meaning: the reduced cost of the variable x_j, c_j - <A_j, y> with the multipliers y of the basis
+    concept: reduced-cost
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1

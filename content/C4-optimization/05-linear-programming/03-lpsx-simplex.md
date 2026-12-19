@@ -61,7 +61,7 @@ The ray of the proof is a certificate of unboundedness: it is a direction $z$ wi
 
 ## The tableau
 
-The simplex method repeats one step: test the reduced costs, choose an entering column $s$ with $\bar c_s < 0$, find the leaving row $r$ by the ratio test, and exchange. All the numbers that the step needs fit in one table.
+The **simplex method** repeats one step: test the reduced costs, choose an entering column $s$ with $\bar c_s < 0$, find the leaving row $r$ by the ratio test, and exchange. All the numbers that the step needs fit in one table.
 
 ::: definition def:lpsx-tableau (Simplex tableau)
 The **simplex tableau** of a feasible basis $B$ is the $(m + 1) \times (n + 1)$ array
