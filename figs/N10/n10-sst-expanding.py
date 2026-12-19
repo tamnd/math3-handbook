@@ -64,6 +64,7 @@ def expanding(a, b):
     a.segment((0, 0), (1, 1), color="muted", width=style.CONSTR, dash="dashed")
     a.path(list(zip(XS, H))[::4], color="accent", width=style.CURVE)
     a.caption = r"the conjugacy $h$"
-    b.axes(0, 1.05, -0.08, 0.08, xticks=[0.5], yticks=[-0.05, 0.05], over=0.01)
+    b.axes(0, 1.05, -0.08, 0.08, xticks=[0.5, 1], yticks=[-0.05, 0, 0.05], over=0.01, origin=(0, -0.08))
+    b.segment((0, 0), (1.05, 0), color="muted", width=style.CONSTR, dash="dashed")
     b.path(list(zip(XS, D))[::2], color="accent", width=style.CURVE)
     b.caption = r"$h(x) - x$"

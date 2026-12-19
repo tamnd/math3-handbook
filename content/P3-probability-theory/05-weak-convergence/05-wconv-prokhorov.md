@@ -68,11 +68,11 @@ This is a law on $S$. Let $F \subseteq S$ be closed. Then $F \cap K_m$ is compac
 $$ \limsup_k \mu_{n_k}(F) \le \frac1m + \limsup_k \mu_{n_k}(F \cap K_m) \le \frac1m + \hat\mu\big(\iota(F \cap K_m)\big) \le \frac1m + \mu(F) . $$
 Let $m \to \infty$. By the portmanteau theorem, $\mu_{n_k} \Rightarrow \mu$.
 
-Part 2. Let $x_1, x_2, \ldots$ be dense in $S$, and for $m, k \ge 1$ let $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$, an open set. For fixed $m$, $G_{m,k}$ increases to $S$ as $k \to \infty$. We claim: for each $m$ and $\delta > 0$ there is $k$ with $\mu(G_{m,k}) > 1 - \delta$ for all $\mu \in \Pi$. If not, there are $\mu_k \in \Pi$ with $\mu_k(G_{m,k}) \le 1 - \delta$ for each $k$. A subsequence $\mu_{k_j}$ converges weakly to a law $\mu$. For fixed $k$ and $k_j \ge k$, $G_{m,k} \subseteq G_{m,k_j}$, so by the open set form of the portmanteau theorem
+Part 2. Choose a complete metric for $S$; weak convergence and compactness depend only on the topology, so we may use it. Let $x_1, x_2, \ldots$ be dense in $S$, and for $m, k \ge 1$ let $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$, an open set. For fixed $m$, $G_{m,k}$ increases to $S$ as $k \to \infty$. We claim: for each $m$ and $\delta > 0$ there is $k$ with $\mu(G_{m,k}) > 1 - \delta$ for all $\mu \in \Pi$. If not, there are $\mu_k \in \Pi$ with $\mu_k(G_{m,k}) \le 1 - \delta$ for each $k$. A subsequence $\mu_{k_j}$ converges weakly to a law $\mu$. For fixed $k$ and $k_j \ge k$, $G_{m,k} \subseteq G_{m,k_j}$, so by the open set form of the portmanteau theorem
 $$ \mu(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k_j}) \le 1 - \delta . $$
 This contradicts $\mu(G_{m,k}) \to 1$ as $k \to \infty$.
 
-Now let $\varepsilon > 0$. For each $m$ choose $k_m$ with $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ for all $\mu \in \Pi$, and let $K$ be the closure of $\bigcap_m G_{m,k_m}$. For each $m$ the set $K$ is covered by $k_m$ closed balls of the radius $1/m$, so $K$ is totally bounded. Choose a complete metric for $S$; weak convergence and compactness depend only on the topology. Then $K$ is closed in the complete space $S$, so it is complete, and hence compact. For each $\mu \in \Pi$,
+Now let $\varepsilon > 0$. For each $m$ choose $k_m$ with $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ for all $\mu \in \Pi$, and let $K$ be the closure of $\bigcap_m G_{m,k_m}$. For each $m$ the set $K$ is covered by $k_m$ closed balls of the radius $1/m$, so $K$ is totally bounded. It is closed in the complete space $S$, so it is complete, and hence compact. For each $\mu \in \Pi$,
 $$ \mu(S \setminus K) \le \sum_m \mu(S \setminus G_{m,k_m}) < \sum_m \varepsilon 2^{-m} = \varepsilon . $$
 :::
 

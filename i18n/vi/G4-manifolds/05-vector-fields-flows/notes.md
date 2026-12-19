@@ -16,7 +16,7 @@ Poincaré nghiên cứu các đường cong của một trường trên mặt ph
 
 ## Đi tiếp từ đây
 
-Chương 6 xem $TM$ như một phân thớ vectơ, và một trường vectơ như một lát cắt của nó. Chương này hỏi khi nào $n$ trường có thể là một cơ sở tại mỗi điểm, như trên $S^3$ ở @exr:vff-s3-frame. Chương 7 định nghĩa đạo hàm Lie của các tenxơ bằng công thức @eq:vff-lie-derivative. Chương 10 chứng minh rằng mỗi trường trên một mặt cầu chiều chẵn có một không điểm. Chương 11 chứng minh định lý Frobenius: một họ trường đóng đối với móc Lie thì tiếp xúc với một họ đa tạp con, điều này mở rộng @thm:vff-flow-box từ một trường lên nhiều trường. Chương 12 tìm các trường bất biến trái của một nhóm Lie, mà móc Lie của chúng là đại số Lie, và nhận ra các móc Lie của @prop:vff-rotation-brackets là các móc Lie của $SO(3)$. N10 nghiên cứu dáng điệu của các dòng khi thời gian dài, xuất phát từ các điểm kỳ dị của @sec:vff-canonical.
+Chương 6 xem $TM$ như một phân thớ vectơ, và một trường vectơ như một lát cắt của nó. Chương này hỏi khi nào $n$ trường có thể là một cơ sở tại mỗi điểm, như trên $S^3$ ở @exr:vff-s3-frame. Chương 7 định nghĩa đạo hàm Lie của các tensor bằng công thức @eq:vff-lie-derivative. Chương 10 chứng minh rằng mỗi trường trên một mặt cầu chiều chẵn có một không điểm. Chương 11 chứng minh định lý Frobenius: một họ trường đóng đối với móc Lie thì tiếp xúc với một họ đa tạp con, điều này mở rộng @thm:vff-flow-box từ một trường lên nhiều trường. Chương 12 tìm các trường bất biến trái của một nhóm Lie, mà móc Lie của chúng là đại số Lie, và nhận ra các móc Lie của @prop:vff-rotation-brackets là các móc Lie của $SO(3)$. N10 nghiên cứu dáng điệu của các dòng khi thời gian dài, xuất phát từ các điểm kỳ dị của @sec:vff-canonical.
 
 ## Sách khác
 

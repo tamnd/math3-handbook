@@ -35,5 +35,6 @@ def cobweb(a, b):
         draw_graph(c, logistic(mu), 0, 1)
         c.path(PTS[mu], color="accent", width=style.VECTOR)
         p = 1 - 1 / mu
-        c.point((p, p), "p", pos="below right", color="ink", r=1.6)
+        c.point((p, p), r=1.6)
+        c.label((p + 0.09, p - 0.02), "p", pos="center", halo=True)
         c.caption = cap

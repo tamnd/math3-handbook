@@ -28,7 +28,7 @@ assert abs(20000 * orbit(math.sin, 1.3, 20000)[-1] ** 2 - 3) < 0.3
 
 
 def web(c, xs):
-    pts = [(xs[0], 0.0)]
+    pts = [(xs[0], xs[0])]
     for x, y in zip(xs, xs[1:]):
         pts += [(x, y), (y, y)]
     c.path(pts, color="accent", width=style.VECTOR)

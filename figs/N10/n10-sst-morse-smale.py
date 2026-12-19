@@ -95,5 +95,3 @@ def morse_smale(c):
     c.point((0.5, 0.5), r=1.8, color="accent")
     for p in ((0.5, 0), (0.5, 1), (0, 0.5), (1, 0.5)):
         c.point(p, r=1.6)
-    c.label((0, 0), "\\max", pos="below left", size="footnotesize")
-    c.label((0.5, 0.5), "\\min", pos="above right", size="footnotesize")

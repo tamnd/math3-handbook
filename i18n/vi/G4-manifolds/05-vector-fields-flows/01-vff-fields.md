@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ trên đa tạp
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "a5e64b04"
+source_hash: "ac6ea351"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các hàm $X^i \colon U \to \mathbb{R}$ là các hàm thành phần của $X$ tr
 ## Các ví dụ đầu tiên
 
 ::: example ex:vff-coordinate-fields (Trường tọa độ)
-Cho $(U, (x^i))$ là một bản đồ trơn của $M$. Tập mở $U$ là một đa tạp, và $p \mapsto \partial/\partial x^i|_p$ là một trường vectơ trơn trên $U$, với các thành phần $\delta^i_j$. Đó là trường vectơ tọa độ $\partial/\partial x^i$. Mọi trường trên $U$ đều có dạng $X = \sum_i X^i \, \partial/\partial x^i$, theo @eq:vff-components. Một trường tọa độ chỉ sống trên $U$, và việc nó có mở rộng được ra ngoài $U$ hay không là một câu hỏi thật sự. Trên $S^2$, trường $\partial/\partial u^1$ của bản đồ $\varphi_N$ mở rộng thành một trường trơn trên toàn $S^2$, với giá trị $0$ tại cực bắc, như @exr:vff-stereographic-coordinate cho thấy.
+Cho $(U, (x^i))$ là một bản đồ trơn của $M$. Tập mở $U$ là một đa tạp, và $p \mapsto \partial/\partial x^i|_p$ là một trường vectơ trơn trên $U$, với các thành phần $X^j = \delta^j_i$ với $j = 1, \dots, n$. Đó là trường vectơ tọa độ $\partial/\partial x^i$. Mọi trường trên $U$ đều có dạng $X = \sum_i X^i \, \partial/\partial x^i$, theo @eq:vff-components. Một trường tọa độ chỉ sống trên $U$, và việc nó có mở rộng được ra ngoài $U$ hay không là một câu hỏi thật sự. Trên $S^2$, trường $\partial/\partial u^1$ của bản đồ $\varphi_N$ mở rộng thành một trường trơn trên toàn $S^2$, với giá trị $0$ tại cực bắc, như @exr:vff-stereographic-coordinate cho thấy.
 :::
 
 ::: example ex:vff-circle (Trường quay của đường tròn)

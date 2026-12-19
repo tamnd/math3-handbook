@@ -11,6 +11,8 @@ import math
 
 import numpy as np
 
+from n10tick import halo_ticks
+
 from mhb.figlib import FULL, figure, style
 
 A = np.array([[0.5, 1.0], [0.0, 0.5]])
@@ -41,10 +43,12 @@ def adapted_norm(a, b):
     a.axes(-1.3, 1.3, -1.3, 1.3, xticks=[-1, 1], yticks=[-1, 1], zero="")
     a.path(CIRC, color="muted", width=style.VECTOR)
     a.path(ELL, color="accent", width=style.CURVE, closed=True)
+    halo_ticks(a, moves={"-1": "below left", "1": "above right"})
     a.caption = "Euclidean norm"
     b.axes(-4.6, 4.6, -1.3, 1.3, xticks=[-4, -3, 3, 4], yticks=[-1, 1], zero="")
     b.path(RECT, color="muted", width=style.VECTOR, closed=True)
     b.path([(3, 0.75), (-3, 0.75), (-3, -0.75), (3, -0.75)], color="muted", width=style.CTRL, dash="dashed",
            closed=True)
     b.path(IMG, color="accent", width=style.CURVE, closed=True)
+    halo_ticks(b, moves={"-4": "below left", "4": "below right", "-3": "above left", "3": "above right"})
     b.caption = r"the norm $\max(|x|/4, |y|)$"

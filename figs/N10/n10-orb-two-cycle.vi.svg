@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.06pt" height="173.45pt" viewBox="0 0 354.06 173.45">
 <!-- figure n10-orb-two-cycle from figs/N10/n10-orb-two-cycle.py, function two_cycle; fig:orb-two-cycle -->
-<metadata id="m3-figure">{"name": "n10-orb-two-cycle", "source": "figs/N10/n10-orb-two-cycle.py", "function": "two_cycle", "labels": ["fig:orb-two-cycle"], "sha256": "8390876194a35d929fa3dd04bd42b00c830e35da4e1b8527466b41afa0d3bf36", "alt": "Two square graphs over [0, 1] with the dashed diagonal. Left: the hump of the logistic map and a square in accent whose corners alternate between the hump and the diagonal, at the two points of the cycle. Right: the graph of the second iterate, with two humps and a dip, meets the diagonal at four marked points: 0, q1, p and q2."}</metadata>
+<metadata id="m3-figure">{"name": "n10-orb-two-cycle", "source": "figs/N10/n10-orb-two-cycle.py", "function": "two_cycle", "labels": ["fig:orb-two-cycle"], "sha256": "f9cbe9b5a7e106b0f625233135adb0266244d06e133dc25b6d522ad348feacaf", "alt": "Two square graphs over [0, 1] with the dashed diagonal. Left: the hump of the logistic map and a square in accent whose corners alternate between the hump and the diagonal, at the two points of the cycle. Right: the graph of the second iterate, with two humps and a dip, meets the diagonal at four marked points: 0, q1, p and q2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,19 +238,19 @@
 <use xlink:href="#glyph-1-3" x="206.386" y="19.537"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-1" x="261.575" y="74.322"/>
+<use xlink:href="#glyph-0-1" x="276.556" y="88.305"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-0" x="265.419" y="76.199"/>
+<use xlink:href="#glyph-2-0" x="280.399" y="90.182"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-0-3" x="303.004" y="62.287"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-1" x="318.405" y="46.484"/>
+<use xlink:href="#glyph-0-1" x="303.396" y="32.501"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-1" x="322.248" y="48.361"/>
+<use xlink:href="#glyph-2-1" x="307.239" y="34.378"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="243.929" y="165.48"/>

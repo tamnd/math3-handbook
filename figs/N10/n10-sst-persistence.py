@@ -14,6 +14,7 @@ verticals at the fold values mu = -+2/(3 sqrt 3).
 import math
 
 from mhb.figlib import figure, style
+from n10tick import halo_ticks
 
 R = 1 / math.sqrt(3)
 MF = 2 / (3 * math.sqrt(3))
@@ -78,3 +79,4 @@ def persistence(c):
     c.path(arc(-R, R), color="ink", width=style.VECTOR, dash="dashed")
     c.point((-MF, R), r=1.7, hollow=True)
     c.point((MF, -R), r=1.7, hollow=True)
+    halo_ticks(c, moves={"y:1": "above left", "y:-1": "below right"})

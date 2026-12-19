@@ -12,6 +12,7 @@ at each step, so the computed orbit leaves the saddle after a few more steps, wh
 import numpy as np
 
 from mhb.figlib import FULL, figure, style
+from n10tick import halo_ticks
 from n10stmpend import MS, MU, P, PL, PR, VS, VU, Pinv, angle, branch, crossings
 
 assert np.abs(P(PR) - PR).max() < 1e-12
@@ -63,3 +64,4 @@ def homoclinic(c):
     c.point(tuple(X), r=2.0, hollow=True, label="x", pos="above left")
     c.point(tuple(FX), r=1.3, label="f(x)", pos="above")
     c.point(tuple(BX), r=1.3, label="f^{-1}(x)", pos="above")
+    halo_ticks(c)

@@ -1,0 +1,9 @@
+title: "Tensor, mêtric Riemann và đạo hàm Lie"
+budget: 38
+concepts: [covector-field, covariant-tensor, tensor-bundle, tensor-field, riemannian-metric, riemannian-manifold, induced-metric, round-metric, riemannian-distance, riemannian-isometry, musical-isomorphism, riemannian-gradient, lie-derivative, killing-field]
+figures: [g4-tlie-opening, g4-tlie-angle-form, g4-tlie-round-metric, g4-tlie-metric-glue, g4-tlie-distance, g4-tlie-gradient, g4-tlie-lie-derivative, g4-tlie-killing-sphere, g4-tlie-killing-torus]
+sources: [riemann1868, killing1892, lee2013, docarmo2016, mathlib2026]
+source: content/G4-manifolds/07-tensors-lie-derivative/chapter.yaml
+source_hash: "ab1bdc12"
+translator: agent
+reviewed_by: ""

@@ -496,6 +496,29 @@ G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm th�
 | characteristic map, characteristic class | ánh xạ đặc trưng, lớp đặc trưng |
 | sign product | tích dấu |
 
+G4 Chapter 7 chose these words. The registry gives trường đối vectơ, tensor hiệp biến, phân thớ tensor, trường tensor, mêtric Riemann, đa tạp Riemann, mêtric cảm sinh, mêtric tròn, khoảng cách Riemann, phép đẳng cự giữa các đa tạp Riemann, các đẳng cấu nhạc, gradient trên đa tạp Riemann, đạo hàm Lie and trường Killing. The vi text writes "tensor" and "gradient", never "tenxơ" or "građien".
+
+| English | Vietnamese |
+|---|---|
+| tensor power, symmetric product | lũy thừa tensor, tích đối xứng |
+| order (of a tensor), argument (of a tensor) | cấp, đối số |
+| raise an index, lower an index | nâng chỉ số, hạ chỉ số |
+| the signs flat, sharp | dấu giáng $\flat$, dấu thăng $\sharp$ |
+| derivation rule | quy tắc Leibniz |
+| stereographic chart, round sphere | bản đồ chiếu nổi, mặt cầu tròn |
+| torus of revolution, flat torus, flat metric | mặt xuyến tròn xoay, xuyến dẹt, mêtric dẹt (as in G3) |
+| line element | phần tử độ dài |
+| antisymmetric | phản đối xứng |
+| glued metric, bundle metric | mêtric dán, mêtric phân thớ |
+| bi-invariant | song bất biến |
+| scaling field, rotation field, radial field | trường co giãn, trường quay, trường xuyên tâm |
+| Killing equation, Killing algebra | phương trình Killing, đại số Killing |
+| angle form, angle chart | dạng góc, bản đồ góc |
+| admissible curve, polygon (inscribed) | đường cong chấp nhận được, đường gấp khúc |
+| infinitesimal motion | chuyển động vô cùng bé |
+| curvature tensor, Levi-Civita connection | tensor độ cong, liên thông Levi-Civita |
+| has no closed form (an integral) | không có công thức tường minh |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.

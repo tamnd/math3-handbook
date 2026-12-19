@@ -73,8 +73,8 @@ def opening(a, b, c):
     for x0 in (-math.pi, math.pi):
         a.point((x0, 0.0), hollow=True, r=2.0)
     a.point((0.0, 0.0), r=2.0)
-    a.label((-math.pi, 0.0), r"-\pi", pos="below", color="muted", size="footnotesize")
-    a.label((math.pi, 0.0), r"\pi", pos="below", color="muted", size="footnotesize")
+    a.label((-math.pi, 0.0), r"-\pi", pos=80, color="muted", size="footnotesize", halo=True, gap=3)
+    a.label((math.pi, 0.0), r"\pi", pos=80, color="muted", size="footnotesize", halo=True, gap=3)
     a.caption = "the damped pendulum"
     frame(b, *LBOX)
     portrait(b, A0, LBOX, starts=[(1.0, 0.6), (-1.0, -0.6), (0.2, 1.0), (-0.2, -1.0)], t1=14.0, n=700, at=0.15)

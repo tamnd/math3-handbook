@@ -30,4 +30,4 @@ Chương 11 đã chứng minh rằng hai trường đóng đại số có cùng 
 
 ## Bên cạnh cuốn sách này
 
-A6 Môđun và A8 Biểu diễn nhóm hữu hạn là các cuốn sách đại số khác của năm thứ ba. A6 tính các tích tenxơ của các trường và nghiên cứu các đại số đơn tâm, còn A8 nghiên cứu các tác động của các nhóm hữu hạn lên các không gian vectơ, nơi các đặc trưng của Chương 6 trở lại dưới một dạng khác.
+A6 Môđun và A8 Biểu diễn nhóm hữu hạn là các cuốn sách đại số khác của năm thứ ba. A6 tính các tích tensor của các trường và nghiên cứu các đại số đơn tâm, còn A8 nghiên cứu các tác động của các nhóm hữu hạn lên các không gian vectơ, nơi các đặc trưng của Chương 6 trở lại dưới một dạng khác.

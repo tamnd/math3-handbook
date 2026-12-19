@@ -9,6 +9,8 @@ lie on the level curves of panel (a).
 
 import math
 
+from n10tick import halo_ticks
+
 from mhb.figlib import FULL, figure, style
 
 E = math.e
@@ -111,4 +113,5 @@ def time_one(a, b):
     for P in ORBITS:
         for p in P:
             b.point(p, r=1.3, color="ink")
+    halo_ticks(a, b)
     b.caption = "time-one map"

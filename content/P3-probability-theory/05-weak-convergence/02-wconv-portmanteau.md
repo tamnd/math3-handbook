@@ -18,14 +18,14 @@ The densities of $N(0, s^2)$ for $s = 0.5$, $0.2$ and $0.08$, clipped at the hei
 :::
 
 ::: example ex:wconv-point-masses (Point masses that move)
-Let $x_n \to x$ in a metric space. Then $\delta_{x_n} \Rightarrow \delta_x$, since $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ for each continuous $f$. Take $x_n = 1/n$ and $x = 0$ on the line, and the set $A = (0, 1]$. Then $\delta_{1/n}(A) = 1$ for each $n$, but $\delta_0(A) = 0$. The boundary of $A$ is $\{0, 1\}$, and the limit puts its whole mass on it.
+Let $x_n \to x$ in a metric space. Then $\delta_{x_n} \Rightarrow \delta_x$, since $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ for each bounded continuous $f$. Take $x_n = 1/n$ and $x = 0$ on the line, and the set $A = (0, 1]$. Then $\delta_{1/n}(A) = 1$ for each $n$, but $\delta_0(A) = 0$. The boundary of $A$ is $\{0, 1\}$, and the limit puts its whole mass on it.
 :::
 
 ::: figure fig:wconv-boundary {fig=p3-wconv-boundary width=1.0 panels=2}
 (a) The atoms $1/n$ of the laws $\delta_{1/n}$, the set $A = (0, 1]$, open at $0$, and the atom of the limit $\delta_0$ at the boundary point $0$. (b) The values $\delta_{1/n}(A) = 1$ (filled), which do not tend to $\delta_0(A) = 0$ (dashed), and the values $f(1/n)$ of the continuous function $f(x) = \max(0, 1 - 2x)$ (hollow), which tend to $f(0) = 1$.
 :::
 
-In both examples the trouble sits on the boundary of the set. The mass of the limit on a closed set can only be larger than the limit of the masses, and on an open set it can only be smaller. Sets with no limit mass on their boundary behave well.
+In both examples the trouble sits on the boundary of the set. The mass of the limit on a closed set is at least as large as the limit of the masses, and on an open set it is at most as large. Sets with no limit mass on their boundary behave well.
 
 ::: definition def:wconv-continuity-set (Continuity set)
 Let $\mu$ be a law on a metric space $S$. A Borel set $A \subseteq S$ is a **continuity set** of $\mu$ if its boundary $\partial A = \overline{A} \setminus A^\circ$ has $\mu(\partial A) = 0$.

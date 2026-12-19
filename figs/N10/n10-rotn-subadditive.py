@@ -44,7 +44,7 @@ ALT = ("Two panels. Left: a shaded band around the line y = 0.28 n for n from 0 
 @figure("n10-rotn-subadditive", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def subadditive(a, b):
     a.view(-2, N1 + 3, -1.3, N1 * RHO + 1.8)
-    band = [(n, n * RHO - 1) for n in range(N1 + 1)] + [(n, n * RHO + 1) for n in range(N1, -1, -1)]
+    band = [(n, max(n * RHO - 1, 0)) for n in range(N1 + 1)] + [(n, n * RHO + 1) for n in range(N1, -1, -1)]
     a.region(band, color="muted", k=0.9)
     a.axes(0, N1, 0, 9, xlabel="n", ylabel="", xticks=[10, 20, 30], yticks=[4, 8], over=1)
     for i, row in enumerate(DISP):
