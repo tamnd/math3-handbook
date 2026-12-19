@@ -63,17 +63,19 @@ A circle homeomorphism $f$ with an irrational rotation number $\rho$ is uniquely
 :::
 
 ::: proof
-Let $h$ be the semiconjugacy of @thm:rotn-poincare, with $h \circ f = R_\rho \circ h$, and let $J$ be an invariant integral of $f$. For $\psi \in C(\mathbb{S})$ put $K(\psi) = J(\psi \circ h)$. Then $K$ is positive, $K(1) = 1$, and $K(\psi \circ R_\rho) = J(\psi \circ h \circ f) = K(\psi)$. By @thm:erg-rotation, $K(\psi) = \int_0^1 \psi \, dt$. If $h$ is a homeomorphism, every $\varphi$ is $\psi \circ h$ with $\psi = \varphi \circ h^{-1}$, so $J$ is determined.
+Let $h$ be the semiconjugacy of @thm:rotn-poincare, with $h \circ f = R_\rho \circ h$, and let $J$ be an invariant integral of $f$. For $\psi \in C(\mathbb{S})$ put $K(\psi) = J(\psi \circ h)$. Then $K$ is positive, $K(1) = 1$, and $K(\psi \circ R_\rho) = J(\psi \circ h \circ f) = K(\psi)$. By @thm:erg-rotation, $K(\psi) = \int_0^1 \psi \, dt$.
 
-Otherwise let $\Omega$ be the Cantor set of @thm:rotn-poincare, the complement of the wandering intervals. Let $\varphi$ vanish outside a closed arc inside a wandering interval $U$. An orbit visits $U$ at most once, so $|A_n \varphi| \le \|\varphi\|/n$, and $J(\varphi) = J(A_n \varphi) \to 0$. The disjoint open arcs of the complement of $\Omega$ are each wandering. If $\varphi \ge 0$ vanishes on $\Omega$, then $\max(\varphi - \eta, 0)$ is a finite sum of such functions, so $J(\max(\varphi - \eta, 0)) = 0$ for every $\eta > 0$ and $J(\varphi) = 0$. Splitting $\varphi = \varphi^+ - \varphi^-$, we get $J(\varphi) \ge 0$ whenever $\varphi \ge 0$ on $\Omega$.
+It remains to squeeze a given $\varphi \in C(\mathbb{S})$ between functions $\psi \circ h$. The fibres $h^{-1}(t)$ are disjoint points and closed arcs, so only countably many are arcs. Fix $\varepsilon > 0$, and choose $\delta > 0$ with $|\varphi(x) - \varphi(y)| < \varepsilon$ whenever $x$ and $y$ are within $\delta$. Let $m \ge 2$, and choose $c$ so that the points $s_j = c + j/m$, $0 \le j < m$, have one-point fibres $\{x_j\}$. Since $h$ has a nondecreasing lift, the preimage of the arc $[s_j, s_{j+1}]$ is the arc $I_j$ from $x_j$ to $x_{j+1}$. These $m$ arcs cover the circle and meet only at their ends, so fewer than $1/\delta$ of them are longer than $\delta$.
 
-Now fix $\varphi$ and $\varepsilon > 0$. The function $\varphi$ has two values at the ends of each gap of $\Omega$, and only finitely many gaps have values that differ by $\varepsilon$ or more. So there are continuous $\psi^- \le \psi^+$ on $\mathbb{S}$ with $\psi^- \circ h \le \varphi \le \psi^+ \circ h$ on $\Omega$, and $\int (\psi^+ - \psi^-) \, dt \le 2\varepsilon(1 + \|\varphi\|)$ [@katok1995, Chapter 11]. By the last paragraph, $\int \psi^- \, dt \le J(\varphi) \le \int \psi^+ \, dt$. These bounds do not depend on $J$, so $J(\varphi)$ is determined.
+Let $M_j^+$ and $M_j^-$ be the maximum and the minimum of $\varphi$ on $I_j$. Then $M_j^+ - M_j^- < \varepsilon$, except for fewer than $1/\delta$ values of $j$, where it is at most $2\|\varphi\|$. Take $\psi^+$ piecewise linear, equal to $M_j^+$ on $[s_j + \eta, s_{j+1} - \eta]$ and to $\max(M_{j-1}^+, M_j^+)$ at $s_j$, with $\eta > 0$ so small that $\int_0^1 \psi^+ \, dt \le \frac1m \sum_j M_j^+ + \frac\varepsilon2$. Then $\psi^+ \ge M_j^+$ on $[s_j, s_{j+1}]$, so $\psi^+ \circ h \ge \varphi$ on each $I_j$, that is, everywhere. Build $\psi^-$ likewise from the $M_j^-$, so that $\psi^- \circ h \le \varphi$. By positivity of $J$,
+$$ \int_0^1 \psi^- \, dt \le J(\varphi) \le \int_0^1 \psi^+ \, dt , \qquad \int_0^1 (\psi^+ - \psi^-) \, dt \le \varepsilon + \frac{2\|\varphi\|}{m \delta} + \varepsilon . $$
+For $m$ large the right side is below $3\varepsilon$. The bounds do not depend on $J$, so $J(\varphi)$ is determined.
 :::
 
-For the rotation itself, every orbit visits an arc with a frequency equal to its length, by @sec:erg-weyl applied to $x + n\alpha$, and the discrepancy measures the error. From $x = 0$ and the golden $\alpha$, $N D_N^* = 2.6133$ at $N = 10^5$. So for every $t$ the number of $k < 10^5$ with $k\alpha \bmod 1 < t$ is within $2.62$ of $10^5 t$. An arc $[a, b)$ gets its share $10^5 (b - a)$ up to $5.23$ points.
+For the rotation itself, every orbit visits an arc $[a, b)$ with the frequency $b - a$, by @sec:erg-weyl, and the discrepancy bounds the error. For the golden $\alpha$, $x = 0$ and $N = 10^5$, $N D_N^* = 2.6133$, so the arc gets its share $10^5 (b - a)$ up to $5.23$ points.
 
 ::: check chk:erg-applications
 1. Which leading digit has $2^{10}$, and in which interval does $10 \log_{10} 2 \bmod 1$ lie?
 2. Does the sequence $3^n$ obey Benford's law? Does $10^n$?
-3. In the proof of @thm:erg-circle-homeo, why can an orbit not visit a wandering interval twice?
+3. In the proof of @thm:erg-circle-homeo, why are only countably many fibres $h^{-1}(t)$ arcs?
 :::

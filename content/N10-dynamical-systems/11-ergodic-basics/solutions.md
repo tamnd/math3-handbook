@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:erg-applications
 1. $2^{10} = 1024$ has the leading digit $1$, and $10 \log_{10} 2 = 3.0103$, so the fractional part $0.0103$ lies in $[0, \log_{10} 2)$.
 2. $3^n$ does, since $\log_{10} 3$ is irrational ($3^q \ne 10^p$). $10^n$ does not: its leading digit is always $1$.
-3. The images $f^n(U)$, $n \ge 0$, are pairwise disjoint, so the orbit of $x$ meets $U$ for at most one $n$.
+3. The arcs among the fibres are disjoint, so for each $k \ge 1$ fewer than $k + 1$ of them are longer than $1/k$. Every arc is longer than some $1/k$.
 :::
 
 ::: answer chk:erg-recurrence
@@ -80,7 +80,7 @@ title: Solutions
 
 ::: solution exr:erg-doubling-many
 1. Each periodic orbit gives one by @prop:erg-periodic-integral, and $D$ has periodic orbits of every period (@prop:orb-doubling-periodic).
-2. While $D^k(x)$ is in a block of zeros with at least $j$ zeros left, $D^k(x) < 2^{-j}$ and $\cos 2\pi D^k(x)$ is close to $1$. Inside a block of $01$ with $j$ pairs left, $D^k(x)$ is within $2^{-2j}$ of $\frac13$ or $\frac23$, where the cosine is $-\frac12$. With $m_k = 10^k$ the block that ends at time $n$ is more than nine tenths of the first $n$ digits. So the averages at the end of the zero blocks tend to $1$, and at the end of the other blocks to $-\frac12$. Since $-\frac12 \le \cos 2\pi D^k(x) \le 1$ for all but a vanishing fraction of $k$, these are the lower and upper limits.
+2. While $D^k(x)$ is in a block of zeros with at least $j$ zeros left, $D^k(x) < 2^{-j}$ and $\cos 2\pi D^k(x)$ is close to $1$. Inside a block of $01$ with $j$ pairs left, $D^k(x)$ is within $2^{-2j}$ of $\frac13$ or $\frac23$, where the cosine is $-\frac12$. With $m_k = k!$ the $k$-th block has at least $k!$ digits, and the earlier blocks have at most $2 \sum_{j<k} j! \le 4 (k-1)!$ in all. So the block that ends at time $n$ is at least a fraction $k/(k + 4)$ of the first $n$ digits. So the averages at the end of the zero blocks tend to $1$, and at the end of the other blocks to $-\frac12$. Since $-\frac12 \le \cos 2\pi D^k(x) \le 1$ for all but a vanishing fraction of $k$, these are the lower and upper limits.
 :::
 
 ::: solution exr:erg-kac-two-state
@@ -133,7 +133,7 @@ The step uses that $x$ is a fixed point of every iterate, `IsFixedPt.iterate`, s
 ::: solution exr:erg-strictly-ergodic
 1. This is @thm:erg-unique-uniform with the maximum written out; argue by contradiction with @thm:erg-krylov-bogolyubov.
 2. Let $x \in X$ and let $U$ be a nonempty open set. Choose $\psi \ge 0$, not identically $0$, that vanishes outside $U$. Then $A_n \psi(x) \to J(\psi) > 0$, so $f^k(x) \in U$ for some $k$. Every open set meets the orbit.
-3. For $x \mapsto x/2$ the integral is $\varphi(0)$, which is $0$ for some $\psi \ge 0$ that is not $0$, and the orbits are not dense. Part 2 only says that a positive integral forces dense orbits.
+3. Let $\psi \ge 0$ with $\psi(x_0) = 2c > 0$, and $U = \{\psi > c\}$. Every orbit meets $U$, so the open sets $f^{-j}(U)$ cover $X$, and by compactness $j \le N$ suffice. Then $\sum_{j \le N} \psi \circ f^j \ge c$, and invariance gives $(N + 1) J(\psi) \ge c$. For $x \mapsto x/2$ the orbits of $x > 0$ miss $(x, 1]$, and $J(\psi) = \psi(0) = 0$ when $\psi$ vanishes at $0$.
 :::
 
 ::: solution exr:erg-weyl-torus

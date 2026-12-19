@@ -2,7 +2,7 @@
 title: Recurrence
 ---
 
-Averages ask how often an orbit visits a region. A cruder question asks whether it comes back at all. @fig:erg-recurrence follows the rotation $(x, y) \mapsto (x + \sqrt2 - 1, \ y + \sqrt3 - 1)$ of the torus $\mathbb{S}^2$ from $(0, 0)$. The distance to the start sets a new record at $n = 1, 3, 7, 19, 22, 34, 41, 1183, 1463, 2646, 4109$ for $n \le 5000$. The record falls from $0.0223$ at $n = 41$ to $0.0048$ at $n = 4109$.
+Averages ask how often an orbit visits a region. A cruder question asks whether it comes back at all. @fig:erg-recurrence follows the rotation $(x, y) \mapsto (x + \sqrt2 - 1, \ y + \sqrt3 - 1)$ of the torus $\mathbb{R}^2/\mathbb{Z}^2$ from $(0, 0)$. The distance to the start sets a new record at $n = 1, 3, 7, 19, 22, 34, 41, 1183, 1463, 2646, 4109$ for $n \le 5000$. The record falls from $0.0223$ at $n = 41$ to $0.0048$ at $n = 4109$.
 
 ::: figure fig:erg-recurrence {fig=n10-erg-recurrence panels=2 width=1.0}
 The orbit of $(0, 0)$ under $(x, y) \mapsto (x + \sqrt2 - 1, \ y + \sqrt3 - 1)$ on the torus, drawn as the square $(-\frac12, \frac12]^2$ centred at the start. (a)~The first $50$ points, with the closest returns so far marked. (b)~The square of side $0.06$ about the start, with the $16$ points of the orbit for $n \le 5000$ that lie in it; the records $41, 1183, 1463, 2646, 4109$ are labelled.
@@ -36,7 +36,7 @@ A continuous map of a compact metric space has a recurrent point. Every point of
 By @prop:erg-minimal-exists with $Y = X$ there is a minimal set $M$, and each $x \in M$ satisfies $x \in M = \omega(x)$.
 :::
 
-The theorem says nothing about how long a return takes. In @fig:erg-recurrence the records come at irregular times, and the next record after $41$ needs more than a thousand steps.
+The theorem says nothing about how long a return takes: in @fig:erg-recurrence the record after $41$ comes only at $1183$.
 
 ::: proposition prop:erg-minimal-rotation (Minimal sets of rotations and of the shift)
 1. For irrational $\alpha$ the whole circle is the only minimal set of $R_\alpha$.
@@ -49,7 +49,7 @@ The theorem says nothing about how long a return takes. In @fig:erg-recurrence t
 2. and 3. A periodic orbit is finite, so closed, and invariant. Any invariant subset that contains one of its points contains all of them. So it is minimal. For $R_{p/q}$ every point is periodic, and a minimal set contains an orbit, so it is that orbit. The full shift contains the fixed point $000\ldots$, a smaller closed invariant set.
 :::
 
-The shift also has infinite minimal sets, such as the orbit closure of the sequence $c_n = \lfloor (n + 1)\alpha \rfloor - \lfloor n\alpha \rfloor$ for irrational $\alpha$. A point with a dense orbit is recurrent, but its orbit closure, the whole space, is not minimal.
+The shift also has infinite minimal sets, such as the orbit closure of the sequence $c_n = \lfloor (n + 1)\alpha \rfloor - \lfloor n\alpha \rfloor$ for irrational $\alpha \in (0, 1)$. A point with a dense orbit is recurrent, but its orbit closure, the whole space, is not minimal.
 
 @fig:erg-minimal shows a circle homeomorphism with the rotation number $\frac13$. Its lift $F(x) = x + \frac13 + 0.03 \sin 6\pi x$ has $F' \ge 1 - 0.18\pi = 0.4345$. The orbit $\{0, \frac13, \frac23\}$ has the multiplier $(1 + 0.18\pi)^3 = 3.837$ and repels, and $\{\frac16, \frac12, \frac56\}$ has $(1 - 0.18\pi)^3 = 0.0820$ and attracts. The graph of $F^3 - 1$ meets the diagonal only at these six points. Every other orbit tends to the attracting cycle (@prop:rotn-rational-limit), and the orbit of $0.02$ is within $10^{-6}$ of it after $30$ steps. So the minimal sets are the two cycles, and the recurrent points are their six points.
 

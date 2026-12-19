@@ -146,11 +146,11 @@ func LeadingDigitsLog(N int) [10]int {
 	return c
 }
 
-// Logistic is the logistic map x -> 4x(1-x), and Smooth is the map
-// x -> 3x^2 - 2x^3 of [0, 1], with the attracting fixed points 0 and 1.
+// Logistic is the logistic map x -> 4x(1-x) of [0, 1].
 func Logistic(x float64) float64 { return 4 * x * (1 - x) }
 
-// Smooth is the map x -> 3x^2 - 2x^3 of [0, 1].
+// Smooth is the map x -> 3x^2 - 2x^3 of [0, 1], with the attracting fixed
+// points 0 and 1.
 func Smooth(x float64) float64 { return x * x * (3 - 2*x) }
 
 // Gauss is the Gauss map x -> 1/x - floor(1/x) of (0, 1), with 0 -> 0.

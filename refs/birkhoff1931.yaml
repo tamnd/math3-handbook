@@ -7,6 +7,6 @@ volume: 17
 number: 12
 year: 1931
 pages: 656-660
-doi: 10.1073/pnas.17.2.656
+doi: 10.1073/pnas.17.12.656
 open: true
 note: The pointwise ergodic theorem, that the time averages of an integrable function along almost every orbit of a measure-preserving flow converge.

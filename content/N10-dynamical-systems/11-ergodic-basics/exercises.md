@@ -48,7 +48,7 @@ Let $\rho$ be the density @eq:erg-logistic-density.
 Let $D(x) = 2x \bmod 1$ and $\varphi(x) = \cos 2\pi x$.
 
 1. Show that $D$ has infinitely many invariant integrals.
-2. Let $x$ have the binary digits $0^{m_1} (01)^{m_2} 0^{m_3} (01)^{m_4} \cdots$, where $0^m$ is a block of $m$ zeros and $(01)^m$ is $m$ copies of $01$. Show that if $m_k$ grows fast enough, for instance $m_k = 10^k$, then $A_n \varphi(x)$ has the upper limit $1$ and the lower limit $-\frac12$.
+2. Let $x$ have the binary digits $0^{m_1} (01)^{m_2} 0^{m_3} (01)^{m_4} \cdots$, where $0^m$ is a block of $m$ zeros and $(01)^m$ is $m$ copies of $01$. Show that if $m_k$ grows fast enough, for instance $m_k = k!$, then $A_n \varphi(x)$ has the upper limit $1$ and the lower limit $-\frac12$.
 :::
 
 ::: exercise exr:erg-kac-two-state {level=2}
@@ -73,7 +73,7 @@ Use the functions `Average`, `Discrepancy`, `Rotation`, `LeadingDigits` and `Lea
 :::
 
 ::: exercise exr:erg-lean {level=2 lean=true}
-Mathlib defines `Function.birkhoffSum f g n x` as the sum of `g (f^[k] x)` over `k ∈ Finset.range n`, and `birkhoffAverage` as this sum divided by `n`. Let `x` be a fixed point of `f`, that is, `Function.IsFixedPt f x`. Prove that `birkhoffSum f g n x = n • g x` by induction on `n`, with `birkhoffSum_succ`. Then find the lemma `Function.IsFixedPt.birkhoffSum_eq` and check that it gives the same statement.
+Mathlib defines `Function.birkhoffSum f g n x` as the sum of `g (f^[k] x)` over `k ∈ Finset.range n`, and `birkhoffAverage` as this sum divided by `n`. Let `x` be a fixed point of `f`, that is, `Function.IsFixedPt f x`. Prove that `birkhoffSum f g n x = n • g x` by induction on `n`, with `birkhoffSum_succ_apply`. Then find the lemma `Function.IsFixedPt.birkhoffSum_eq` and check that it gives the same statement.
 :::
 
 ::: exercise exr:erg-krylov-limits {level=3}
@@ -87,7 +87,7 @@ Let $f$ be uniquely ergodic with the integral $J$.
 
 1. Prove @thm:erg-unique-uniform in the form: for every $\varphi$ and $\varepsilon > 0$ there is an $N$ with $|A_n \varphi(x) - J(\varphi)| < \varepsilon$ for all $n \ge N$ and all $x$.
 2. Suppose that $J(\psi) > 0$ for every $\psi \ge 0$ that is not identically $0$. Show that every orbit of $f$ is dense.
-3. Show that the converse of part 2 fails for the map of @exr:erg-unique-not-minimal, and say why it does not contradict part 2.
+3. Prove the converse of part 2: if every orbit is dense, then $J(\psi) > 0$ for every $\psi \ge 0$ that is not identically $0$. Check that both properties fail for the map of @exr:erg-unique-not-minimal.
 :::
 
 ::: exercise exr:erg-weyl-torus {level=3}
