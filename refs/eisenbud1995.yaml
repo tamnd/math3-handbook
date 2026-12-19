@@ -1,0 +1,10 @@
+key: eisenbud1995
+type: book
+authors: [David Eisenbud]
+title: Commutative Algebra with a View Toward Algebraic Geometry
+publisher: Springer
+series: Graduate Texts in Mathematics 150
+year: 1995
+doi: 10.1007/978-1-4612-5350-1
+open: false
+note: Chapter 20 treats Fitting ideals, with the number of generators of a module and its annihilator.

@@ -4513,3 +4513,52 @@
   home: A6/07-injective-flat/05-injf-localization
   prerequisites: [multiplicative-set, ring-of-fractions, module]
   mathlib: LocalizedModule
+- id: tensor-algebra
+  term:
+    en: tensor algebra
+    vi: đại số tensor
+  forms:
+    en: [tensor algebras]
+    vi: [các đại số tensor]
+  home: A6/08-tensor-algebras/01-talg-tensor-algebra
+  prerequisites: [tensor-product-modules, algebra-over-ring]
+  mathlib: TensorAlgebra
+- id: free-algebra
+  term:
+    en: free algebra
+    vi: đại số tự do
+  forms:
+    en: [free algebras]
+    vi: [các đại số tự do]
+  home: A6/08-tensor-algebras/01-talg-tensor-algebra
+  prerequisites: [tensor-algebra, free-module]
+  mathlib: FreeAlgebra
+- id: symmetric-algebra
+  term:
+    en: symmetric algebra
+    vi: đại số đối xứng
+  forms:
+    en: [symmetric algebras]
+    vi: [các đại số đối xứng]
+  home: A6/08-tensor-algebras/02-talg-symmetric
+  prerequisites: [tensor-algebra, polynomial-ring]
+  mathlib: SymmetricAlgebra
+- id: fitting-ideal
+  term:
+    en: Fitting ideal
+    vi: iđêan Fitting
+  forms:
+    en: [Fitting ideals]
+    vi: [các iđêan Fitting]
+  home: A6/08-tensor-algebras/05-talg-fitting
+  prerequisites: [module-presentation, minor, ideal]
+- id: clifford-algebra
+  term:
+    en: Clifford algebra
+    vi: đại số Clifford
+  forms:
+    en: [Clifford algebras]
+    vi: [các đại số Clifford]
+  home: A6/08-tensor-algebras/06-talg-clifford
+  prerequisites: [tensor-algebra, quadratic-form-field]
+  mathlib: CliffordAlgebra
