@@ -1,0 +1,5 @@
+title: Heights and Mordell's theorem
+budget: 32
+concepts: [mordell-theorem, rank-of-elliptic-curve, naive-height, descent-theorem, weak-mordell-theorem, mordell-weil-group, mordell-weil-theorem, canonical-height]
+figures: [t4-mord-opening, t4-mord-structure, t4-mord-plan, t4-mord-rationals, t4-mord-height-growth, t4-mord-descent, t4-mord-isogeny, t4-mord-alpha, t4-mord-canonical]
+sources: [poincare1901, mordell1922, weil1929, neron1965, silvermantate2015, silverman2009, mathlib2026]

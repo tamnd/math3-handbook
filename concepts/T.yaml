@@ -1039,3 +1039,61 @@
     en: [Mazur's theorem, theorem of Mazur]
   home: T4/03-torsion/06-tors-mazur
   prerequisites: [torsion-point, nagell-lutz-theorem]
+- id: mordell-theorem
+  term:
+    en: Mordell's theorem
+    vi: định lý Mordell
+  forms:
+    en: [theorem of Mordell]
+  home: T4/04-mordell/01-mord-statement
+  prerequisites: [elliptic-curve-field, group-law-elliptic, finitely-generated-group]
+- id: rank-of-elliptic-curve
+  term:
+    en: rank of an elliptic curve
+    vi: hạng của đường cong eliptic
+  forms:
+    en: [rank of the elliptic curve, ranks of elliptic curves]
+  home: T4/04-mordell/01-mord-statement
+  prerequisites: [mordell-theorem, abelian-rank]
+- id: naive-height
+  term:
+    en: naive height
+    vi: độ cao ngây thơ
+  forms:
+    en: [naive heights]
+  home: T4/04-mordell/02-mord-heights
+  prerequisites: [rational-point, group-law-elliptic]
+- id: descent-theorem
+  term:
+    en: descent theorem
+    vi: định lý xuống thang
+  home: T4/04-mordell/03-mord-descent
+  prerequisites: [abelian-group, finitely-generated-group, infinite-descent]
+- id: weak-mordell-theorem
+  term:
+    en: weak Mordell theorem
+    vi: định lý Mordell yếu
+  home: T4/04-mordell/05-mord-weak
+  prerequisites: [mordell-theorem, group-law-elliptic]
+- id: mordell-weil-group
+  term:
+    en: Mordell-Weil group
+    vi: nhóm Mordell-Weil
+  forms:
+    en: [Mordell-Weil groups]
+  home: T4/04-mordell/06-mord-general
+  prerequisites: [elliptic-curve-field, group-law-elliptic]
+- id: mordell-weil-theorem
+  term:
+    en: Mordell-Weil theorem
+    vi: định lý Mordell-Weil
+  home: T4/04-mordell/06-mord-general
+  prerequisites: [mordell-theorem, mordell-weil-group]
+- id: canonical-height
+  term:
+    en: canonical height
+    vi: độ cao chính tắc
+  forms:
+    en: [canonical heights, Néron-Tate height]
+  home: T4/04-mordell/07-mord-canonical
+  prerequisites: [naive-height, quadratic-form]
