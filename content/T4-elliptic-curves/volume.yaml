@@ -1,0 +1,21 @@
+code: T4
+title: Elliptic Curves
+slug: elliptic-curves
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [T1, A5, N5]
+lean_lib: T4
+chapters:
+  - 01-plane-cubics
+  - 02-group-law
+  - 03-torsion
+  - 04-mordell
+  - 05-two-descent
+  - 06-finite-fields
+  - 07-cryptography
+  - 08-complex-tori
+  - 09-isogenies
+  - 10-complex-multiplication
+  - 11-congruent-numbers
+  - 12-bsd-modularity
