@@ -1,0 +1,9 @@
+title: "Máy phổ dụng và bài toán dừng"
+budget: 22
+concepts: [program-index, padding-lemma, universal-function, universal-turing-machine, smn-theorem, halting-problem, halting-set, dovetailing]
+figures: [f5-halt-opening, f5-halt-numbering, f5-halt-universal, f5-halt-universal-trace, f5-halt-smn, f5-halt-diagonal, f5-halt-busy-beaver, f5-halt-dovetail, f5-halt-collatz]
+sources: [turing1937, church1936, kleene1938, rado1962, lagarias1985, giesl2017, kleene1952, cutland1980, mathlib2026]
+source: content/F5-computability/06-halting-problem/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
