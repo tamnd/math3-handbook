@@ -47,7 +47,7 @@ Cho $A$ là hàm diện tích của $f(t) = 2 - t$ từ 0. Tìm $A(x)$ với $0 
 :::
 
 ::: exercise exr:are-simpson {level=3}
-Với một dải trên $[0, b]$, quy tắc Simpson $\frac{2M_1 + T_1}{3}$ là $\frac{b}{6}\left(f(0) + 4f\left(\frac b2\right) + f(b)\right)$. Chứng tỏ rằng nó cho diện tích chính xác với $f = 1$, $x$, $x^2$ và $x^3$. Suy ra rằng nó chính xác với mọi đa thức bậc ba $px^3 + qx^2 + rx + s$ dương trên $[0, b]$.
+Với một dải trên $[0, b]$, công thức Simpson $\frac{2M_1 + T_1}{3}$ là $\frac{b}{6}\left(f(0) + 4f\left(\frac b2\right) + f(b)\right)$. Chứng tỏ rằng nó cho diện tích chính xác với $f = 1$, $x$, $x^2$ và $x^3$. Suy ra rằng nó chính xác với mọi đa thức bậc ba $px^3 + qx^2 + rx + s$ dương trên $[0, b]$.
 :::
 
 ::: exercise exr:are-fourth {level=3}

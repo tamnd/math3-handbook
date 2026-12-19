@@ -17,7 +17,7 @@ reviewed_by: ""
 - Quy tắc tích và công thức @eq:tlie-lie-formula tính đạo hàm Lie mà không cần dòng (@prop:tlie-product-rule), và $\mathcal{L}_X df = d(Xf)$ (@prop:tlie-lie-d). Một trường tensor bất biến dưới một dòng khi và chỉ khi đạo hàm Lie của nó bằng $0$ (@thm:tlie-invariance).
 - Một trường Killing là một trường với $\mathcal{L}_X g = 0$ (@def:tlie-killing), và các trường Killing tạo thành một đại số Lie. Trên $\mathbb{R}^n$, chúng là các trường $A\mathbf{x} + \mathbf{b}$ với $A$ phản đối xứng (@prop:tlie-killing-plane). Trên $S^2$ với mêtric tròn, chúng là các trường quay $V_{\mathbf{a}}$ (@thm:tlie-killing-sphere). Mặt xuyến dẹt có hai trường Killing độc lập, còn mặt xuyến tròn xoay có một (@ex:tlie-killing-tori).
 - Dạng cơ bản thứ nhất của G3 là mêtric cảm sinh của một mặt, và Theorema Egregium biến độ cong Gauss thành một hàm của mêtric (@sec:tlie-link-g3).
-- Trên máy tính, độ dài của đường cong được tính bằng quy tắc Simpson (@alg:tlie-length), và đạo hàm Lie của một mêtric được tính bằng công thức hoặc bằng dòng (@alg:tlie-lie-derivative).
+- Trên máy tính, độ dài của đường cong được tính bằng công thức Simpson (@alg:tlie-length), và đạo hàm Lie của một mêtric được tính bằng công thức hoặc bằng dòng (@alg:tlie-lie-derivative).
 
 ## Ký hiệu
 

@@ -57,9 +57,9 @@ Ví dụ, cho $u(e^{it}) = \cos t$. Khai triển $\frac{e^{it} + z}{e^{it} - z} 
 
 ## Tính tích phân Poisson
 
-Hàm dưới dấu tích phân của tích phân Poisson có chu kỳ $2\pi$ theo $t$. Quy tắc hình thang trên $N$ điểm cách đều là công cụ thích hợp, như trong Chương 4 (@prop:cif-trapezoid-error).
+Hàm dưới dấu tích phân của tích phân Poisson có chu kỳ $2\pi$ theo $t$. Công thức hình thang trên $N$ điểm cách đều là công cụ thích hợp, như trong Chương 4 (@prop:cif-trapezoid-error).
 
-::: algorithm alg:harm-poisson (Tích phân Poisson bằng quy tắc hình thang)
+::: algorithm alg:harm-poisson (Tích phân Poisson bằng công thức hình thang)
 Đầu vào: các giá trị biên $g$, một điểm $z = re^{i\theta}$ với $r < 1$, và một số nút $N$.
 
 1. Với $k = 0, \dots, N - 1$, đặt $t_k = 2\pi k/N$.

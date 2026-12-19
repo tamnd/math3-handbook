@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 - giải bài toán Dirichlet trong đĩa bằng tích phân Poisson, và tìm một hàm chỉnh hình từ phần thực của nó;
 - dùng bất đẳng thức Harnack và nguyên lý phản xạ;
 - mô tả một dòng chảy phẳng bằng một thế phức;
-- tính tích phân Poisson bằng quy tắc hình thang, và so sánh nó với phương pháp giảm dư trên một lưới.
+- tính tích phân Poisson bằng công thức hình thang, và so sánh nó với phương pháp giảm dư trên một lưới.
 
 ## Kiến thức cần có
 

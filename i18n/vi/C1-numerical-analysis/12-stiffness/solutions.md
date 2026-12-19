@@ -65,7 +65,7 @@ AB2 có $\rho(\zeta) = \zeta^{2} - \zeta$ và $\sigma(\zeta) = \frac{1}{2} (3 \z
 :::
 
 ::: solution exr:stf-midpoint
-Phương pháp trung điểm hiện có $R(z) = 1 + z + \frac{1}{2} z^{2}$, một đa thức. Theo @thm:stf-explicit-not-a-stable, nó không A-ổn định; chẳng hạn $R(-3) = 2.5$. Trên phương trình thử, quy tắc trung điểm ẩn cho $y_1 = y_0 + \frac{1}{2} z (y_0 + y_1)$, cùng $R$ với phương pháp hình thang. Vậy nó A-ổn định theo @prop:stf-trapezoid-a-stable.
+Phương pháp trung điểm hiện có $R(z) = 1 + z + \frac{1}{2} z^{2}$, một đa thức. Theo @thm:stf-explicit-not-a-stable, nó không A-ổn định; chẳng hạn $R(-3) = 2.5$. Trên phương trình thử, công thức trung điểm ẩn cho $y_1 = y_0 + \frac{1}{2} z (y_0 + y_1)$, cùng $R$ với phương pháp hình thang. Vậy nó A-ổn định theo @prop:stf-trapezoid-a-stable.
 :::
 
 ::: solution exr:stf-rk4-r
@@ -89,7 +89,7 @@ Vậy quỹ tích nằm trong $\operatorname{Re} z \ge 0$ và chỉ gặp trục
 :::
 
 ::: solution exr:stf-gauss-one
-Với $s = 1$, $M(\tau) = \tau - c_1$ phải thỏa $\int_0^{1} M \, d\tau = \frac{1}{2} - c_1 = 0$, nên $c_1 = \frac{1}{2}$. Khi đó $a_{11} = \int_0^{1/2} 1 \, d\tau = \frac{1}{2}$ và $b_1 = 1$. Bước là $k = f(t_0 + \frac{1}{2} h, y_0 + \frac{1}{2} h k)$, $y_1 = y_0 + h k$. Vì $y_0 + \frac{1}{2} h k = \frac{1}{2} (y_0 + y_1)$, đây là quy tắc trung điểm ẩn. Bậc của nó là $2 s = 2$.
+Với $s = 1$, $M(\tau) = \tau - c_1$ phải thỏa $\int_0^{1} M \, d\tau = \frac{1}{2} - c_1 = 0$, nên $c_1 = \frac{1}{2}$. Khi đó $a_{11} = \int_0^{1/2} 1 \, d\tau = \frac{1}{2}$ và $b_1 = 1$. Bước là $k = f(t_0 + \frac{1}{2} h, y_0 + \frac{1}{2} h k)$, $y_1 = y_0 + h k$. Vì $y_0 + \frac{1}{2} h k = \frac{1}{2} (y_0 + y_1)$, đây là công thức trung điểm ẩn. Bậc của nó là $2 s = 2$.
 :::
 
 ::: solution exr:stf-rk4-robertson

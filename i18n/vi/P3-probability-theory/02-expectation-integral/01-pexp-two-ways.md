@@ -11,7 +11,7 @@ Một kỳ vọng có thể được tính ở hai nơi: trên không gian mẫu
 ::: example ex:pexp-two-ways (Kỳ vọng của bình phương một biến có phân phối mũ)
 Lấy không gian mẫu $\Omega = (0, 1)$ với độ đo Lebesgue, và $X(\omega) = -\log(1 - \omega)$. Theo phép biến đổi phân vị của Chương 1, $X$ có phân phối mũ với kỳ vọng $1$. Trên không gian mẫu, $\mathbb{E}[X^2]$ là diện tích dưới đồ thị của $\omega \mapsto X(\omega)^2$. Theo phân phối, nó là diện tích dưới đồ thị của $x \mapsto x^2 e^{-x}$ trên $[0, \infty)$. @fig:pexp-two-ways cho thấy hai diện tích này.
 
-Quy tắc trung điểm với $n$ ô cho các giá trị sau:
+Công thức trung điểm với $n$ ô cho các giá trị sau:
 
 | $n$ | trên $\Omega$ | theo phân phối, trên $[0, 40]$ |
 | --- | --- | --- |

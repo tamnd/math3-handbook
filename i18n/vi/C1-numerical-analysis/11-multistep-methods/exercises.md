@@ -27,7 +27,7 @@ Tìm các nghiệm của $\rho$ cho BDF2. Giải hệ thức truy hồi của BD
 :::
 
 ::: exercise exr:lmm-leapfrog-order {level=2}
-Tính $C_0, \dots, C_3$ cho quy tắc trung điểm hiện $y_{n + 2} - y_n = 2h f_{n + 1}$. Cho biết bậc và hằng số sai số của nó, và xét xem nó có tính ổn định không.
+Tính $C_0, \dots, C_3$ cho công thức trung điểm hiện $y_{n + 2} - y_n = 2h f_{n + 1}$. Cho biết bậc và hằng số sai số của nó, và xét xem nó có tính ổn định không.
 :::
 
 ::: exercise exr:lmm-error-constants {level=2}
@@ -71,7 +71,7 @@ Cho $\rho(1) = 0$, cho $\rho$ thỏa mãn điều kiện nghiệm và cho $\sigm
 :::
 
 ::: exercise exr:lmm-leapfrog {level=3}
-Áp dụng quy tắc trung điểm hiện cho $y' = -y$, $y(0) = 1$. Tìm các nghiệm $\zeta_1, \zeta_2$ của $\zeta^{2} + 2h \zeta - 1$, chứng minh rằng $\zeta_2 \approx -e^{h}$, và giải thích vì sao nghiệm tính được dao động với biên độ tăng như $e^{t}$. Kiểm tra điều này bằng chương trình Go với $h = 0.01$ đến $t = 20$.
+Áp dụng công thức trung điểm hiện cho $y' = -y$, $y(0) = 1$. Tìm các nghiệm $\zeta_1, \zeta_2$ của $\zeta^{2} + 2h \zeta - 1$, chứng minh rằng $\zeta_2 \approx -e^{h}$, và giải thích vì sao nghiệm tính được dao động với biên độ tăng như $e^{t}$. Kiểm tra điều này bằng chương trình Go với $h = 0.01$ đến $t = 20$.
 :::
 
 ::: exercise exr:lmm-dahlquist {level=4 source=dahlquist1956}

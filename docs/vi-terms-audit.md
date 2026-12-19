@@ -207,6 +207,7 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - topology, topological: write "tôpô" as one word, never "tô pô". The registry terms in D.yaml (thứ tự tôpô, thuật toán sắp xếp tôpô, minor tôpô) and N.yaml (tính chất tôpô, đường cong sin của nhà tôpô, liên hợp tôpô, bắc cầu tôpô, trộn tôpô, tương đương tôpô địa phương, entropy tôpô), the chapter titles of D12 Ch6 and N10 Ch10, and all vi text use "tôpô". A new translation uses "tôpô" too.
 - eigenvalue: write "trị riêng", never "giá trị riêng", in all volumes (section 1). The N.yaml terms are "bài toán trị riêng" (eigenvalue-problem) and "trị riêng cộng hưởng" (resonant eigenvalues). "giá trị riêng" stays only where it is not an eigenvalue: "giá trị riêng lẻ" (an individual value, S21, S22), "its own value" (F6 Ch4, P3 Ch4) and "separate values" (F4 Ch4).
 - dominated and bounded convergence: the dominated convergence theorem is "định lý hội tụ bị trội" (short form "hội tụ bị trội"; the dominating function is "hàm trội"). The bounded convergence theorem (@cor:mct-bounded) is "định lý hội tụ bị chặn". Write "bị chặn đều" only where the English says "uniformly bounded".
+- quadrature rules: write "công thức hình thang", "công thức Simpson" and "công thức trung điểm" (registry trapezoidal-rule and simpson-rule), never "quy tắc ...". This holds for the ODE methods too: "công thức trung điểm hiện/ẩn" for the explicit and implicit midpoint rule. "quy tắc" stays for other rules, as "quy tắc tích" and "quy tắc Leibniz".
 
 ## 5. Words outside the registry
 

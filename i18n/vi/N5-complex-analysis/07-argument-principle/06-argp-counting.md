@@ -26,7 +26,7 @@ Chúng cho $e_1 = s_1$, rồi $e_2 = (s_1^2 - s_2)/2$, và cứ thế. Vậy đa
 
 ## Phương pháp tổng lũy thừa
 
-Trên một đường tròn $C(c, r)$ các tích phân của @eq:argp-sums là tích phân tuần hoàn, và quy tắc hình thang của Chương 4 tính chúng với ít điểm. Với $z_k = c + r \omega^k$ và $\omega = e^{2\pi i/N_q}$, ta có $dz = i (z - c) \, dt$, và
+Trên một đường tròn $C(c, r)$ các tích phân của @eq:argp-sums là tích phân tuần hoàn, và công thức hình thang của Chương 4 tính chúng với ít điểm. Với $z_k = c + r \omega^k$ và $\omega = e^{2\pi i/N_q}$, ta có $dz = i (z - c) \, dt$, và
 $$ s_p \approx \frac{1}{N_q} \sum_{k = 0}^{N_q - 1} z_k^p \, \frac{f'(z_k)}{f(z_k)} \, (z_k - c) . $$ {#eq:argp-trapezoid}
 
 ::: algorithm alg:argp-power-sums (Các không điểm trong một đĩa bằng tổng lũy thừa)

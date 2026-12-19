@@ -17,4 +17,4 @@ reviewed_by: ""
 - Chu tuyến lỗ khóa quanh một vết cắt nhánh cho $\int_0^\infty \frac{x^{a-1}}{1 + x} \, dx = \frac{\pi}{\sin \pi a}$ (@prop:res-keyhole).
 - Hàm $\pi \cot \pi z$ có thặng dư $1$ tại mỗi số nguyên và bị chặn trên các hình vuông $C_N$, nên $\sum f(n)$ bằng trừ tổng các thặng dư của $\pi f(z) \cot \pi z$ tại các cực điểm của $f$ (@thm:res-series-sum). Điều này cho $\sum \frac{1}{n^2} = \frac{\pi^2}{6}$ (@prop:res-basel).
 - Một hình quạt với góc $\frac{\pi}{4}$ cho các tích phân Fresnel $\sqrt{\pi/8}$ (@prop:res-fresnel).
-- Một thặng dư có thể được tính bằng số bằng quy tắc hình thang trên một đường tròn nhỏ, và các tích phân thực có thể được kiểm tra bằng cầu phương (@alg:res-numeric).
+- Một thặng dư có thể được tính bằng số bằng công thức hình thang trên một đường tròn nhỏ, và các tích phân thực có thể được kiểm tra bằng cầu phương (@alg:res-numeric).

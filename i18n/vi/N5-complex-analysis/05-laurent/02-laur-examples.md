@@ -70,7 +70,7 @@ Phần 2 tính các số lần lượt từng số một. Với $n = 2$ nó cho 
 
 Các tích phân @eq:laur-coefficients cũng có thể được tính bằng số. Đặt $\zeta = a + \rho e^{it}$, sao cho
 $$ c_n = \frac{1}{2\pi \rho^n} \int_0^{2\pi} f(a + \rho e^{it}) \, e^{-int} \, dt . $$
-Đây là công thức của Chương 4 cho các hệ số Taylor, giờ đây với mọi $n \in \mathbb{Z}$. Quy tắc hình thang với $N$ điểm và $\omega = e^{2\pi i/N}$ thay nó bằng một tổng hữu hạn.
+Đây là công thức của Chương 4 cho các hệ số Taylor, giờ đây với mọi $n \in \mathbb{Z}$. Công thức hình thang với $N$ điểm và $\omega = e^{2\pi i/N}$ thay nó bằng một tổng hữu hạn.
 
 ::: algorithm alg:laur-coefficients (Hệ số Laurent từ các giá trị trên một đường tròn)
 Đầu vào: một hàm $f$ chỉnh hình trên $A(a; r, R)$, một bán kính $\rho$ với $r < \rho < R$, số điểm $N$ và một cận $m$ với $2m < N$.

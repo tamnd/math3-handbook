@@ -156,7 +156,7 @@ reviewed_by: ""
 
 ::: solution exr:res-quadrature-compute
 1. Sai số giảm theo cấp số nhân theo $N$. Các cực điểm khác gần nhất nằm cách $e^{i\pi/4}$ một khoảng $\sqrt2$, và sai số vào khoảng $(\frac{1/2}{\sqrt2})^N$, nên $N = 32$ cho sai số dưới $10^{-12}$.
-2. Các phần đuôi là $2 \int_L^\infty \frac{\cos x}{1 + x^2} \, dx \approx -\frac{2\sin L}{L^2}$, theo một phép lấy tích phân từng phần. Vậy các sai số có cỡ $10^{-2}$, $10^{-4}$ và $10^{-6}$, với dấu đi theo $\sin L$, trong khi quy tắc Simpson với lưới mịn thêm vào ít hơn nhiều.
+2. Các phần đuôi là $2 \int_L^\infty \frac{\cos x}{1 + x^2} \, dx \approx -\frac{2\sin L}{L^2}$, theo một phép lấy tích phân từng phần. Vậy các sai số có cỡ $10^{-2}$, $10^{-4}$ và $10^{-6}$, với dấu đi theo $\sin L$, trong khi công thức Simpson với lưới mịn thêm vào ít hơn nhiều.
 3. Phần đuôi của chuỗi sau $N$ số hạng vào khoảng $\frac{2}{N}$, nên các tổng riêng hội tụ chậm, và $N = 10^4$ cho khoảng bốn chữ số. Các giá trị là $2\pi \coth \frac{\pi}{2} \approx 6.851$, $\pi \coth \pi \approx 3.153$ và $\frac{\pi}{2} \coth 2\pi \approx 1.571$.
 :::
 

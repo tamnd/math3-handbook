@@ -33,7 +33,7 @@ Phần 2 chỉ đòi hỏi $y \in C^{1}$, và điều này đúng mỗi khi $f$ 
 
 Một phương pháp với $\rho(1) = 0$ nhưng $\rho'(1) \ne \sigma(1)$ có thể hội tụ, nhưng hội tụ đến một hàm sai. Lấy
 $$ y_{n + 2} - y_n = h f_{n + 1} , \qquad \rho(\zeta) = \zeta^{2} - 1 , \quad \sigma(\zeta) = \zeta . $$
-Ở đây $\rho'(1) = 2$ và $\sigma(1) = 1$. Chia cho 2: $y_{n + 2} - y_n = 2h \cdot \frac{1}{2} f_{n + 1}$. Đây là quy tắc trung điểm hiện cho phương trình $y' = \frac{1}{2} f(t, y)$. Quy tắc trung điểm hội tụ, nên trên $y' = y$, $y(0) = 1$, phương pháp này cho các giá trị gần $e^{t/2}$, chứ không gần $e^{t}$. Trong @sec:lmm-equivalence, ta chứng minh trong trường hợp tổng quát rằng một phương pháp hội tụ phải thỏa mãn $\rho'(1) = \sigma(1)$.
+Ở đây $\rho'(1) = 2$ và $\sigma(1) = 1$. Chia cho 2: $y_{n + 2} - y_n = 2h \cdot \frac{1}{2} f_{n + 1}$. Đây là công thức trung điểm hiện cho phương trình $y' = \frac{1}{2} f(t, y)$. Công thức trung điểm hội tụ, nên trên $y' = y$, $y(0) = 1$, phương pháp này cho các giá trị gần $e^{t/2}$, chứ không gần $e^{t}$. Trong @sec:lmm-equivalence, ta chứng minh trong trường hợp tổng quát rằng một phương pháp hội tụ phải thỏa mãn $\rho'(1) = \sigma(1)$.
 
 ## Tính nhất quán chưa đủ
 

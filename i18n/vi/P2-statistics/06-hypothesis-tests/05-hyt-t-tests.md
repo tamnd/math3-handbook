@@ -62,7 +62,7 @@ với phân phối xấp xỉ $t_\nu$ của @prop:cint-welch dưới $H_0$. Vớ
 
 Khi $\mu \ne \mu_0$, thống kê $T$ không còn có phân phối $t$. Viết $d = \frac{\mu - \mu_0}{\sigma}$, $\delta = \sqrt n\, d$ và $k = n - 1$. Khi đó
 $$ T = \frac{\sqrt n (\bar X_n - \mu_0) / \sigma}{S_n / \sigma} = \frac{Z + \delta}{\sqrt{V / k}} , $$
-với $Z \sim \mathcal N(0, 1)$ và $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2(k)$ độc lập. Phân phối của $T$ là phân phối $t$ không trung tâm với $k$ bậc tự do và tham số không trung tâm $\delta$. Lực của kiểm định hai phía phụ thuộc vào $\mu$, $\sigma$ và $n$ chỉ qua $d$ và $n$. Với $V = v$ cho trước, nó là $P(|Z + \delta| > c \sqrt{v / k})$ với $c = t_{k, \alpha/2}$, và lực là trung bình của đại lượng này theo phân phối của $V$. Hàm `TPower` của `examples/P2/hypothesis` tính tích phân này bằng quy tắc Simpson.
+với $Z \sim \mathcal N(0, 1)$ và $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2(k)$ độc lập. Phân phối của $T$ là phân phối $t$ không trung tâm với $k$ bậc tự do và tham số không trung tâm $\delta$. Lực của kiểm định hai phía phụ thuộc vào $\mu$, $\sigma$ và $n$ chỉ qua $d$ và $n$. Với $V = v$ cho trước, nó là $P(|Z + \delta| > c \sqrt{v / k})$ với $c = t_{k, \alpha/2}$, và lực là trung bình của đại lượng này theo phân phối của $V$. Hàm `TPower` của `examples/P2/hypothesis` tính tích phân này bằng công thức Simpson.
 
 Hàm `TPowerSim` kiểm tra nó bằng mô phỏng, và với 20,000 lần chạy cùng một hạt giống cố định, hai kết quả khớp nhau trong phạm vi 0.01. Bảng và @fig:hyt-t-power cho lực tại $\alpha = 0.05$.
 

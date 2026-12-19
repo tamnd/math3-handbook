@@ -149,7 +149,7 @@ Ta đưa ra các bước của chứng minh. Mỗi bước chỉ dùng các côn
 :::
 
 ::: solution exr:harm-compute
-1. Giá trị chính xác là $0.7379180882$. Chương trình cho $0.7330827781$ với $N = 16$, $0.7376114319$ với $N = 64$ và $0.7378989140$ với $N = 256$. Các sai số là $4.8 \cdot 10^{-3}$, $3.1 \cdot 10^{-4}$ và $1.9 \cdot 10^{-5}$. Mỗi bước nhân $N$ với $4$ và chia sai số cho $16$, nên sai số giảm như $N^{-2}$. Quy tắc hình thang trên $N$ điểm cộng thêm vào trung bình các hệ số Fourier của hàm dưới dấu tích phân tại các bội của $N$. Với $|\cos t|$ các hệ số này có cỡ $1/N^2$. Với một đa thức lượng giác bậc $d$ chúng có cỡ $r^{N - d}$, nên sai số giảm theo cấp số nhân.
+1. Giá trị chính xác là $0.7379180882$. Chương trình cho $0.7330827781$ với $N = 16$, $0.7376114319$ với $N = 64$ và $0.7378989140$ với $N = 256$. Các sai số là $4.8 \cdot 10^{-3}$, $3.1 \cdot 10^{-4}$ và $1.9 \cdot 10^{-5}$. Mỗi bước nhân $N$ với $4$ và chia sai số cho $16$, nên sai số giảm như $N^{-2}$. Công thức hình thang trên $N$ điểm cộng thêm vào trung bình các hệ số Fourier của hàm dưới dấu tích phân tại các bội của $N$. Với $|\cos t|$ các hệ số này có cỡ $1/N^2$. Với một đa thức lượng giác bậc $d$ chúng có cỡ $r^{N - d}$, nên sai số giảm theo cấp số nhân.
 2. Giá trị tại nút $(0.5, 0)$ là $0.731818$ với $m = 20$ (1377 vòng quét), $0.734475$ với $m = 40$ (4971 vòng quét) và $0.736057$ với $m = 80$ (18062 vòng quét). Các sai số là $6.1 \cdot 10^{-3}$, $3.4 \cdot 10^{-3}$ và $1.9 \cdot 10^{-3}$, nên chúng giảm như $h$. Các giá trị biên nằm tại các nút lưới gần đường tròn, không nằm trên nó, và điều này gây ra một sai số cỡ $h$. Tích phân Poisson với $N = 256$ chính xác hơn lưới mịn nhất, và nó chỉ tốn $256$ số hạng thay vì hàng triệu lần cập nhật.
 :::
 

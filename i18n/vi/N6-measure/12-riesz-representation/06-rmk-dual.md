@@ -62,7 +62,7 @@ for k := 1; k <= n; k++ {
 return s / float64(n)
 ```
 
-@fig:rmk-weak cho thấy các độ đo và các sai số. Với $f(x) = x^2$, ta có $L = 2$ và sai số là $\frac1{2n} + \frac1{6n^2}$, khoảng một nửa cận. Với $f(x) = \sin \pi x$ nó gần $\pi/(6n^2)$, vì $f(0) = f(1)$ làm cho tổng bằng quy tắc hình thang.
+@fig:rmk-weak cho thấy các độ đo và các sai số. Với $f(x) = x^2$, ta có $L = 2$ và sai số là $\frac1{2n} + \frac1{6n^2}$, khoảng một nửa cận. Với $f(x) = \sin \pi x$ nó gần $\pi/(6n^2)$, vì $f(0) = f(1)$ làm cho tổng bằng công thức hình thang.
 
 ::: figure fig:rmk-weak {fig=n6-rmk-weak width=0.95}
 Bên trái: các độ đo $\mu_4$, $\mu_8$ và $\mu_{16}$ của @prop:rmk-riemann-sums, vẽ thành các vạch đứng tại các điểm $k/n$. Bên phải: các sai số $|\int f \, d\mu_n - \int_0^1 f \, dx|$ với $n = 4, 8, \dots, 1024$ trên các trục lôgarit, với $x^2$ và $\sin \pi x$, cùng các đường chấm $\frac1{2n}$ và $\pi/(6n^2)$.

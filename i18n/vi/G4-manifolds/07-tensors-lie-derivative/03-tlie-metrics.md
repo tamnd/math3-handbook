@@ -92,7 +92,7 @@ tức tổng các tích phân trên các khoảng của một phân hoạch mà 
 
 Trong một bản đồ, $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$. Một phép đổi tham số không làm thay đổi độ dài, theo quy tắc đổi biến, vì tốc độ được nhân với $\lvert \phi'(s) \rvert$. Với mêtric cảm sinh của một đa tạp con của $\mathbb{R}^N$, đại lượng $\lvert \gamma'(t) \rvert_g$ là độ dài Euclid của $\gamma'(t)$. Vậy $L_g(\gamma)$ là [[arc-length|độ dài cung]] của $\gamma$ như một đường cong trong $\mathbb{R}^N$, và trên một mặt của G3 nó là độ dài của @def:ffm-length. Trong bản đồ chiếu nổi, đường tròn bán kính $\rho$ quanh $0$ có tốc độ $2\rho/(1 + \rho^2)$ đối với mêtric @eq:tlie-round-metric khi nó được chạy theo $t \mapsto (\rho\cos t, \rho\sin t)$, với tốc độ $\rho$ trong mặt phẳng. Vậy độ dài của nó trên $S^2$ là $4\pi\rho/(1 + \rho^2)$. Đây là một vĩ tuyến, và đường tròn đơn vị là xích đạo, có độ dài $2\pi$.
 
-Nói chung tích phân này không có công thức tường minh, và ta tính nó bằng quy tắc Simpson.
+Nói chung tích phân này không có công thức tường minh, và ta tính nó bằng công thức Simpson.
 
 ::: algorithm alg:tlie-length (Độ dài của một đường cong trong một bản đồ)
 Đầu vào: các thành phần $g_{ij}$ của một mêtric trong một bản đồ, như các hàm của $\mathbf{x}$; một đường cong trơn $\mathbf{c} \colon [a, b] \to \mathbb{R}^n$ trong bản đồ cùng với vận tốc $\mathbf{c}'$ của nó; một số khoảng $m$ chẵn.

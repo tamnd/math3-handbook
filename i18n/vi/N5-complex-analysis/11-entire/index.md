@@ -30,7 +30,7 @@ Sau chương này bạn có thể:
 - dùng công thức Jensen để đếm không điểm;
 - tìm cấp của một hàm nguyên, và dùng định lý Hadamard để viết nó dưới dạng một tích;
 - mô tả các ánh xạ chỉnh hình từ đĩa lên chính nó liên tục tới tận đường tròn;
-- tính các tích riêng phần của hàm sin cùng sai số của chúng, và kiểm tra công thức Jensen bằng quy tắc hình thang.
+- tính các tích riêng phần của hàm sin cùng sai số của chúng, và kiểm tra công thức Jensen bằng công thức hình thang.
 
 ## Kiến thức cần có
 

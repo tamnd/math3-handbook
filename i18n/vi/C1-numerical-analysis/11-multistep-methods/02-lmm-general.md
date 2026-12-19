@@ -23,7 +23,7 @@ Chữ tuyến tính chỉ các giá trị $f_{n + j}$, vốn xuất hiện một
 Một số ví dụ, với $\alpha$ và $\beta$ liệt kê từ $j = 0$ đến $j = k$:
 
 - Các phương pháp Adams có $\alpha = (0, \dots, 0, -1, 1)$. AB2 có $\beta = (-\frac{1}{2}, \frac{3}{2}, 0)$.
-- [Quy tắc trung điểm hiện]{.idx}, $y_{n + 2} - y_n = 2 h f_{n + 1}$, có $\alpha = (-1, 0, 1)$ và $\beta = (0, 2, 0)$. Nó thay đạo hàm tại $t_{n + 1}$ bằng sai phân trung tâm.
+- [Công thức trung điểm hiện]{.idx}, $y_{n + 2} - y_n = 2 h f_{n + 1}$, có $\alpha = (-1, 0, 1)$ và $\beta = (0, 2, 0)$. Nó thay đạo hàm tại $t_{n + 1}$ bằng sai phân trung tâm.
 - [Phương pháp Milne-Simpson]{.idx}, $y_{n + 2} - y_n = \frac{h}{3} (f_{n + 2} + 4 f_{n + 1} + f_n)$, áp dụng công thức Simpson cho tích phân của $y'$ trên hai bước.
 - Phương pháp của @fig:lmm-opening có $\alpha = (-5, 4, 1)$ và $\beta = (2, 4, 0)$.
 
@@ -47,7 +47,7 @@ if b[k] != 0 {
 $$ \rho(\zeta) = \sum_{j = 0}^{k} \alpha_j \zeta^{j} , \qquad \sigma(\zeta) = \sum_{j = 0}^{k} \beta_j \zeta^{j} . $$ {#eq:lmm-rho-sigma}
 :::
 
-Cặp $\rho, \sigma$ xác định phương pháp, nên ta có thể nói về phương pháp $(\rho, \sigma)$. Các phương pháp Adams $k$ bước có $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$. Quy tắc trung điểm hiện và phương pháp Milne-Simpson có $\rho(\zeta) = \zeta^{2} - 1$, và phương pháp của @fig:lmm-opening có $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$. Nghiệm thứ hai, $-5$, sẽ giải thích sự bùng nổ.
+Cặp $\rho, \sigma$ xác định phương pháp, nên ta có thể nói về phương pháp $(\rho, \sigma)$. Các phương pháp Adams $k$ bước có $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$. Công thức trung điểm hiện và phương pháp Milne-Simpson có $\rho(\zeta) = \zeta^{2} - 1$, và phương pháp của @fig:lmm-opening có $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$. Nghiệm thứ hai, $-5$, sẽ giải thích sự bùng nổ.
 
 ## Bậc từ các hệ số
 

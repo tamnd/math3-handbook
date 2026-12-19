@@ -129,7 +129,7 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 | $100$ | $5.168 \cdot 10^{-4}$ | $5.168 \cdot 10^{-4}$ | $-2.584 \cdot 10^{-3}$ | $4.04 \cdot 10^{-8}$ |
 | $200$ | $1.292 \cdot 10^{-4}$ | $1.292 \cdot 10^{-4}$ | $-6.460 \cdot 10^{-4}$ | $2.52 \cdot 10^{-9}$ |
 
-Sai số của lưới bằng $-4.99$ đến $-5.00$ lần sai số của quy tắc trung điểm. Hàm dưới dấu tích phân $\cos\varphi$ không phụ thuộc vào $\theta$, và tổng trung điểm theo $\varphi$ là $h/\sin(h/2) = 2 + h^2/12 + \dots$ với $h = \pi/n$. Vậy sai số của quy tắc trung điểm là $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$.
+Sai số của lưới bằng $-4.99$ đến $-5.00$ lần sai số của công thức trung điểm. Hàm dưới dấu tích phân $\cos\varphi$ không phụ thuộc vào $\theta$, và tổng trung điểm theo $\varphi$ là $h/\sin(h/2) = 2 + h^2/12 + \dots$ với $h = \pi/n$. Vậy sai số của công thức trung điểm là $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$.
 2. Tổ hợp này loại bỏ các số hạng bậc $1/n^2$. Sai số của nó giảm $16$ lần ở mỗi lần nhân đôi, nên nó có bậc $1/n^4$.
 3. Trên mặt xuyến, hàm dưới dấu tích phân $R(A + R\cos v)$ không phụ thuộc vào $u$, và tổng của $\cos v$ trên các trung điểm cách đều của một chu kỳ đầy đủ bằng $0$. Vậy tổng trung điểm bằng tích phân, và sai số chỉ đến từ các sai phân và từ làm tròn.
 :::
