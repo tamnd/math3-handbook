@@ -13,7 +13,7 @@ $$ 0 \to \operatorname{Hom}(\mathbb{Z}/2, \mathbb{Z}) = 0 \to \mathbb{Z} \xright
 which is exact except at the last $\mathbb{Z}$. @fig:hadj-left-exact shows both results. In each case exactness survives at the first two places and fails at the third.
 
 ::: figure fig:hadj-left-exact {fig=a6-hadj-left-exact width=0.95}
-The sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ after two operations. (a) After $\operatorname{Hom}(\mathbb{Z}/2, -)$: the groups are $0$, $0$ and $\mathbb{Z}/2$, and the last map into $\mathbb{Z}/2$ is not onto. (b) After $\operatorname{Hom}(-, \mathbb{Z})$: the arrows reverse, the groups are $0$, $\mathbb{Z}$ and $\mathbb{Z}$, and multiplication by $2$ misses the odd numbers. The places where exactness fails are marked.
+The sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ after two operations. Top: after $\operatorname{Hom}(\mathbb{Z}/2, -)$, the groups are $0$, $0$ and $\mathbb{Z}/2$, and the last map into $\mathbb{Z}/2$ is not onto. Bottom: after $\operatorname{Hom}(-, \mathbb{Z})$, the arrows reverse, the groups are $0$, $\mathbb{Z}$ and $\mathbb{Z}$, and multiplication by $2$ misses the odd numbers. The places where exactness fails are marked.
 :::
 
 ::: theorem thm:hadj-left-exact (Hom is left exact)
@@ -29,7 +29,7 @@ Let $M$ and $N$ be left $R$-modules.
 2. If $hg = 0$, then $h = 0$, since $g$ is onto. Next, $f^* g^* = (gf)^* = 0$. Let $h: B \to N$ with $hf = 0$. Then $h$ is $0$ on $f(A) = \ker g$. By @thm:modh-isomorphism-theorems, $g$ induces an isomorphism $\bar g: B/\ker g \to C$, and $h$ induces $\bar h: B/\ker g \to N$. So $h = h'g$ with $h' = \bar h \bar g^{-1}$.
 :::
 
-In words, $\operatorname{Hom}(M, -)$ keeps kernels, and $\operatorname{Hom}(-, N)$ turns cokernels into kernels. The example shows that neither keeps onto maps in general.
+In words, $\operatorname{Hom}(M, -)$ keeps kernels, and $\operatorname{Hom}(-, N)$ turns cokernels into kernels. The example shows that $\operatorname{Hom}(M, -)$ need not keep onto maps, and that $\operatorname{Hom}(-, N)$ need not turn one to one maps into onto maps.
 
 ## Projective modules
 

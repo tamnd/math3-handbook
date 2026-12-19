@@ -4,7 +4,7 @@ title: The tensor-Hom adjunction
 
 ## Bilinear maps as maps into maps
 
-Let $\beta: V \times W \to U$ be a bilinear map of vector spaces. For each $w$, the map $\beta(-, w): V \to U$ is linear, and $w \mapsto \beta(-, w)$ is a linear map $W \to \operatorname{Hom}(V, U)$. Conversely, a linear map $g: W \to \operatorname{Hom}(V, U)$ gives the bilinear map $(v, w) \mapsto g(w)(v)$. With @thm:tp-universal, linear maps $V \otimes W \to U$ are the linear maps $W \to \operatorname{Hom}(V, U)$. The dimensions agree: both are $(\dim V \dim W) \dim U$.
+Let $\beta: V \times W \to U$ be a bilinear map of vector spaces. For each $w$, the map $\beta(-, w): V \to U$ is linear, and $w \mapsto \beta(-, w)$ is a linear map $W \to \operatorname{Hom}(V, U)$. Conversely, a linear map $g: W \to \operatorname{Hom}(V, U)$ gives the bilinear map $(v, w) \mapsto g(w)(v)$. With the universal property of @def:tp-tensor-product, linear maps $V \otimes W \to U$ are the linear maps $W \to \operatorname{Hom}(V, U)$. The dimensions agree: both are $(\dim V \dim W) \dim U$.
 
 For example, a bilinear form $\beta(x, y) = x^{\mathsf T} B y$ on $k^m \times k^n$ gives the map $y \mapsto (x \mapsto x^{\mathsf T} B y)$ from $k^n$ to $(k^m)^*$. In the dual basis its matrix is $B$.
 
@@ -49,7 +49,7 @@ $$ \operatorname{Hom}_R(M \otimes_R N, P) \cong \operatorname{Hom}_R(N, \operato
 and both sides are the $R$-bilinear maps $M \times N \to P$. Here $\Phi$ is an isomorphism of $R$-modules.
 
 ::: example ex:hadj-cyclic-adjunction (Cyclic groups)
-For $m, n, k \geq 1$, the theorem and @prop:hadj-cyclic-hom give
+For $m, n, k \geq 1$, the theorem, @prop:tnsm-cyclic-groups and @prop:hadj-cyclic-hom give
 $$ \operatorname{Hom}(\mathbb{Z}/m \otimes \mathbb{Z}/n, \mathbb{Z}/k) \cong \operatorname{Hom}(\mathbb{Z}/\gcd(m, n), \mathbb{Z}/k) \cong \mathbb{Z}/\gcd(m, n, k) , $$
 $$ \operatorname{Hom}(\mathbb{Z}/n, \operatorname{Hom}(\mathbb{Z}/m, \mathbb{Z}/k)) \cong \operatorname{Hom}(\mathbb{Z}/n, \mathbb{Z}/\gcd(m, k)) \cong \mathbb{Z}/\gcd(m, n, k) . $$
 The two computations agree, as the theorem says. The test `TestAdjunction` of `examples/A6/hom` checks the orders for all $m, n, k \leq 12$.

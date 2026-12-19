@@ -58,7 +58,7 @@ If $M$ is finitely generated and projective, $\theta$ is an isomorphism.
 :::
 
 ::: proof
-The map $(\varphi, n) \mapsto (m \mapsto \varphi(m)n)$ is $R$-bilinear, so $\theta$ exists and is unique by @thm:tnsm-universal. For $u: M' \to M$, both $\theta_{M'}(u^*\varphi \otimes n)$ and $\theta_M(\varphi \otimes n)u$ send $m'$ to $\varphi(u(m'))n$.
+The map $(\varphi, n) \mapsto (m \mapsto \varphi(m)n)$ is $R$-bilinear, so $\theta$ exists and is unique by @thm:tnsm-universal, and it is $R$-linear by @prop:tnsm-commutative. For $u: M' \to M$, both $\theta_{M'}(u^*\varphi \otimes n)$ and $\theta_M(\varphi \otimes n)u$ send $m'$ to $\varphi(u(m'))n$.
 
 For $M = R$, use $R^* \cong R$ by $\varphi \mapsto \varphi(1)$, $R \otimes N \cong N$ (@prop:tnsm-unit) and $\operatorname{Hom}(R, N) \cong N$ by $h \mapsto h(1)$ (@prop:modh-hom-from-r). Both $\varphi \otimes n$ and $\theta(\varphi \otimes n)$ go to $\varphi(1)n$, so $\theta_R$ is an isomorphism.
 

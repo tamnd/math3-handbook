@@ -4,7 +4,7 @@ title: What the adjunction gives
 
 ## Exactness tested by Hom
 
-Chapter 5 proved that tensoring is right exact and keeps direct sums, by working with generators and relations. This section proves both again from @thm:hadj-adjunction. The proof uses only the adjunction and @thm:hadj-left-exact, so it works for every construction with the same property. The first step tests exactness and isomorphisms with maps into all modules.
+Chapter 5 proved that tensoring is right exact and keeps direct sums, by working with generators and relations. This section proves both again from @thm:hadj-adjunction. The proof uses only the adjunction, @thm:hadj-left-exact and @prop:hadj-sums-products, so it works for every construction with the same property. The first step tests exactness and isomorphisms with maps into all modules.
 
 ::: proposition prop:hadj-left-adjoint (What the adjunction gives)
 Let $R$ and $S$ be rings and $M$ an $(S, R)$-bimodule.

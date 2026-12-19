@@ -16,7 +16,7 @@ $$ \dim_k \{ X \in k^{m \times n} : XA = BX \} = \sum_{i=1}^{s} \sum_{j=1}^{t} \
 ::: proof
 By @thm:canf-rational, $V_A \cong \bigoplus_i k[x]/(d_i)$ and $V_B \cong \bigoplus_j k[x]/(e_j)$. By part 3 of @prop:hadj-sums-products,
 $$ \operatorname{Hom}_{k[x]}(V_A, V_B) \cong \bigoplus_{i, j} \operatorname{Hom}_{k[x]}\bigl(k[x]/(d_i), k[x]/(e_j)\bigr) $$
-as $k[x]$-modules, so also as vector spaces over $k$. By part 2 of @prop:hadj-cyclic-hom for the principal ideal domain $k[x]$, each summand is isomorphic to $k[x]/(g_{ij})$ with $g_{ij} = \gcd(d_i, e_j)$. This space has the basis $1, x, \dots, x^{\deg g_{ij} - 1}$.
+as groups. Since $k[x]$ is commutative, this map is $k[x]$-linear, so it is also an isomorphism of vector spaces over $k$. By part 2 of @prop:hadj-cyclic-hom for the principal ideal domain $k[x]$, each summand is isomorphic to $k[x]/(g_{ij})$ with $g_{ij} = \gcd(d_i, e_j)$. This space has the basis $1, x, \dots, x^{\deg g_{ij} - 1}$.
 :::
 
 ::: example ex:hadj-gcd-table (A table of gcds)

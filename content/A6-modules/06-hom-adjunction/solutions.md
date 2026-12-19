@@ -62,7 +62,7 @@ title: Solutions
 :::
 
 ::: solution exr:hadj-dual-z3
-1. The forms $(x, y, t) \mapsto x$ and $(x, y, t) \mapsto y$ are a basis of $A^* \cong \mathbb{Z}^2$ (@ex:hadj-duals). The kernel of $\mathrm{ev}$ is $0 \oplus 0 \oplus \mathbb{Z}/3$.
+1. The forms $(x, y, t) \mapsto x$ and $(x, y, t) \mapsto y$ are a basis of $A^* \cong \mathbb{Z}^2$ (@ex:hadj-duals). By @prop:hadj-sums-products and @ex:hadj-cyclic, $\operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z}) \cong (\mathbb{Q}/\mathbb{Z})^2 \oplus \mathbb{Z}/3$. Only this second group sees $\mathbb{Z}/3$.
 2. By @prop:hadj-sums-products, $\operatorname{Hom}(A, \mathbb{Z}/3) \cong (\mathbb{Z}/3)^2 \oplus \mathbb{Z}/3$ has order $27$, and $\operatorname{Hom}(A, \mathbb{Z}/2) \cong (\mathbb{Z}/2)^2 \oplus 0$ has order $4$.
 :::
 
@@ -113,7 +113,7 @@ example (R M N P : Type*) [CommRing R] [AddCommGroup M] [AddCommGroup N] [AddCom
 :::
 
 ::: solution exr:hadj-right-adjunction
-1. $gr$ is $S$-linear, since $(gr)(ns) = g(rns) = g(rn)s$. Also $((gr)r')(n) = (gr)(r'n) = g(rr'n) = (g(rr'))(n)$. The other rules are clear.
+1. $gr$ is $S$-linear, since $(gr)(ns) = g(rns) = g(rn)s$. Also $((gr)r')(n) = (gr)(r'n) = g(rr'n) = (g(rr'))(n)$. The rules for sums are checked in the same way.
 2. As in the proof of @thm:hadj-adjunction, with the sides exchanged. The map $n \mapsto f(m \otimes n)$ is $S$-linear, and $f(mr \otimes n) = f(m \otimes rn)$ says that $m \mapsto f(m \otimes -)$ is $R$-linear. Conversely, for $g$ the map $\beta(m, n) = g(m)(n)$ is balanced, since $g(mr)(n) = (g(m)r)(n) = g(m)(rn)$. So @thm:tnsm-universal gives an additive map, which is $S$-linear since $g(m)(ns) = g(m)(n)s$. The two maps are inverse to each other.
 3. For $u: M' \to M$ and $v: P \to P'$, the isomorphism of part 2 turns $v f (u \otimes 1)$ into $v_* \Phi(f) u$, as in part 3 of @thm:hadj-adjunction. Now repeat the proofs of parts 3 and 4 of @prop:hadj-left-adjoint, with right modules.
 :::

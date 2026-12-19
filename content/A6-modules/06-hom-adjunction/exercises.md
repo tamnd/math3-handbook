@@ -16,7 +16,7 @@ title: Exercises
 ::: exercise exr:hadj-dual-z3 {level=1}
 Let $A = \mathbb{Z}^2 \oplus \mathbb{Z}/3$.
 
-1. Give a basis of $A^*$, and find the kernel of $\mathrm{ev}: A \to A^{**}$.
+1. Give a basis of $A^*$, and find $\operatorname{Hom}_{\mathbb{Z}}(A, \mathbb{Q}/\mathbb{Z})$. Which of the two groups sees the summand $\mathbb{Z}/3$?
 2. Find the order of $\operatorname{Hom}_{\mathbb{Z}}(A, \mathbb{Z}/3)$ and of $\operatorname{Hom}_{\mathbb{Z}}(A, \mathbb{Z}/2)$.
 :::
 

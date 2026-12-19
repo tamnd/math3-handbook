@@ -19,6 +19,8 @@ The map $\operatorname{Hom}_S(S, N) \to N$, $h \mapsto h(1)$, is an isomorphism 
 :::
 
 ::: example ex:hadj-scalars (Changes of ring)
+Let $A$ be an abelian group.
+
 1. Along $\mathbb{Z} \to \mathbb{Q}$: for a vector space $V$ over $\mathbb{Q}$, $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q} \otimes A, V) \cong \operatorname{Hom}_{\mathbb{Z}}(A, V)$. For finite $A$ both sides are $0$: $\mathbb{Q} \otimes A = 0$ (@prop:tnsm-q-torsion), and $V$ has no element of finite order except $0$.
 2. Along $\mathbb{Z} \to \mathbb{F}_p$: $\mathbb{F}_p \otimes A \cong A/pA$ (@thm:tnsm-quotient). So for a vector space $V$ over $\mathbb{F}_p$, $\operatorname{Hom}_{\mathbb{F}_p}(A/pA, V) \cong \operatorname{Hom}_{\mathbb{Z}}(A, V)$. Each additive map $A \to V$ is $0$ on $pA$.
 3. Along $\mathbb{R} \to \mathbb{C}$: the complex-linear maps $\mathbb{C}^n \to \mathbb{C}^m$ are the real-linear maps $\mathbb{R}^n \to \mathbb{C}^m$. Both have real dimension $2mn$.
@@ -26,7 +28,7 @@ The map $\operatorname{Hom}_S(S, N) \to N$, $h \mapsto h(1)$, is an isomorphism 
 
 ## Induced modules
 
-Let $G$ be a finite group, $H$ a subgroup and $k$ a field. Then $k[H]$ is a subring of $k[G]$ (@def:lmod-group-algebra). A $k[G]$-module is a vector space with an action of $G$ (@prop:lmod-group-action). Its restriction to $k[H]$ is written $\operatorname{Res} W$.
+Let $G$ be a finite group, $H$ a subgroup and $k$ a field. Then $k[H]$ is a subring of $k[G]$ (@def:lmod-group-algebra). A $k[G]$-module is a vector space with an action of $G$ (@prop:lmod-group-action). For a $k[G]$-module $W$, the same space as a $k[H]$-module is written $\operatorname{Res} W$.
 
 ::: definition def:hadj-induced-module (Induced module)
 Let $H$ be a subgroup of a finite group $G$, $k$ a field and $V$ a $k[H]$-module. The **induced module** is the $k[G]$-module
@@ -58,6 +60,6 @@ In @ex:hadj-induced-s3, take $W = k$ with each $g$ acting as the identity. The r
 
 ::: check chk:hadj-scalars
 1. Find the dimension of $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q} \otimes (\mathbb{Z}^2 \oplus \mathbb{Z}/3), \mathbb{Q})$.
-2. Let $G = \{e, g, g^2, g^3\}$ be cyclic of order $4$ and $H = \{e, g^2\}$. Describe $\operatorname{Ind}_H^G k$ with a basis and the action of $g$.
+2. Let $G = \{e, g, g^2, g^3\}$ be cyclic of order $4$ and $H = \{e, g^2\}$. Let $H$ act on $k$ as the identity. Describe $\operatorname{Ind}_H^G k$ with a basis and the action of $g$.
 3. Use @prop:hadj-frobenius-reciprocity to find $\dim \operatorname{Hom}_{k[S_3]}(k^3, k^3)$ for the module $k^3$ of @ex:hadj-induced-s3.
 :::
