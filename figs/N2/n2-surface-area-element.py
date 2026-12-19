@@ -68,7 +68,7 @@ def element(left, right):
     light = cam.eye + 0.6 * cam.up - 0.4 * cam.right
     light /= np.linalg.norm(light)
     quads = []
-    nu, nv = 40, 30
+    nu, nv = 32, 24
     for i in range(nu):
         for j in range(nv):
             u0, u1 = U1 * i / nu, U1 * (i + 1) / nu

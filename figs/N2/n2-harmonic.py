@@ -11,6 +11,7 @@ import math
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import figure
 
 R = 1.5
@@ -34,7 +35,8 @@ NR, NT = 6, 24
 
 @figure("n2-harmonic", size=(3.2, 2.7), view=(-60, 20), alt=ALT)
 def harmonic(c):
-    c.axes3((2.0, 2.0, 5.0), labels=("x", "", "z"))
+    mesh = Mesh(c)
+    mesh.axes((2.0, 2.0, 5.0), labels=("x", "", "z"))
     c.label((0, 2.0, 0), "y", pos=-110, color="muted", gap=8)
     rs = np.linspace(0, R, NR + 1)
     ts = np.linspace(0, 2 * math.pi, NT + 1)
@@ -42,10 +44,10 @@ def harmonic(c):
         for j in range(NT):
             cell = [(rs[i], ts[j]), (rs[i + 1], ts[j]), (rs[i + 1], ts[j + 1]), (rs[i], ts[j + 1])]
             pts = [(r * math.cos(t), r * math.sin(t)) for r, t in cell]
-            c.polygon3([(x, y, u(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.85, width=0.3)
+            mesh.cell([(x, y, u(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.85, width=0.3)
     tt = np.linspace(0, 2 * math.pi, 97)
     rim = [(R * math.cos(t), R * math.sin(t)) for t in tt]
-    for p, q in zip(rim, rim[1:]):
-        c.segment3((*p, u(*p)), (*q, u(*q)), color="accent", width=1.2)
-        c.segment3((*p, 0), (*q, 0), color="light", width=0.4)
+    mesh.polyline([(*p, u(*p)) for p in rim], color="accent", width=1.2, bias=0.2)
+    mesh.polyline([(*p, 0) for p in rim], color="light", width=0.4)
+    mesh.draw()
     c.point((R, 0, math.exp(R)), r"e^{1.5}", pos="right")

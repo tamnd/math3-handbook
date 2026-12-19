@@ -9,6 +9,7 @@ checks that it is diag(2, 2), diag(-2, -2) and diag(2, -2).
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import FULL, figure
 
 SHAPES = [
@@ -36,12 +37,14 @@ N = 10
 
 
 def surface(c, f, zlen=1.4):
-    c.axes3((1.5, 1.5, zlen))
+    mesh = Mesh(c)
+    mesh.axes((1.5, 1.5, zlen))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
             quad = [(g[i], g[j]), (g[i + 1], g[j]), (g[i + 1], g[j + 1]), (g[i], g[j + 1])]
-            c.polygon3([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+            mesh.cell([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.55, opacity=0.9, width=0.3)
+    mesh.draw()
     c.point((0, 0, f(0, 0)))
 
 

@@ -11,6 +11,7 @@ quadratic with phi'' = (Q - P)^T H (Q - P) > 0, and that phi lies below the chor
 
 import numpy as np
 
+from _surf import Mesh, over_graph
 from mhb.figlib import FULL, figure
 
 f = lambda x, y: x * x / 2 + x * y / 4 + y * y
@@ -34,16 +35,19 @@ N = 12
 
 @figure("n2-convex-bowl", size=(FULL, 2.3), panels=2, view=(-30, 22), share=False, alt=ALT)
 def convex_bowl(a, b):
-    a.axes3((1.5, 1.5, 1.9))
+    mesh = Mesh(a)
+    mesh.axes((1.5, 1.5, 1.9))
     g = np.linspace(-1, 1, N + 1)
     for i in range(N):
         for j in range(N):
             quad = [(g[i], g[j]), (g[i + 1], g[j]), (g[i + 1], g[j + 1]), (g[i], g[j + 1])]
-            a.polygon3([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.35, opacity=0.8, width=0.3)
-    for s, t in zip(ts[:-1:4], ts[4::4]):
-        p, q = P + s * D, P + t * D
-        a.segment3((*p, phi(s) + 0.03), (*q, phi(t) + 0.03), color="ink", width=1.0)
-        a.segment3((*p, chord(s)), (*q, chord(t)), color="accent", width=1.2)
+            mesh.cell([(x, y, f(x, y)) for x, y in quad], fill="accent", k=0.35, opacity=0.8, width=0.3)
+    seen = over_graph(f, a.camera.eye)
+    mesh.seen_curve([(*(P + t * D), phi(t) + 0.03) for t in ts[::4]], seen, bias=0.1, color="ink",
+                    width=1.0)
+    mesh.seen_curve([(*(P + t * D), chord(t)) for t in ts[::4]], seen, bias=0.1, color="accent",
+                    width=1.2)
+    mesh.draw()
     a.point((*P, phi(0)))
     a.point((*Q, phi(1)))
     a.caption = "a chord above the graph"

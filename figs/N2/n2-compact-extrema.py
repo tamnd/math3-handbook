@@ -15,6 +15,7 @@ import math
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import FULL, figure
 
 f = lambda x, y: x * x + 2 * y * y - x
@@ -64,7 +65,8 @@ SCALE = 0.5
 
 @figure("n2-compact-extrema", size=(FULL, 2.5), panels=2, view=(-40, 18), share=False, alt=ALT)
 def compact_extrema(a, b):
-    a.axes3((1.5, 1.5, 1.5))
+    mesh = Mesh(a)
+    mesh.axes((1.5, 1.5, 1.5))
     rs = np.linspace(0, 1, NR + 1)
     for i in range(NR):
         m = NT // 3 if i == 0 else NT
@@ -72,11 +74,11 @@ def compact_extrema(a, b):
         for j in range(m):
             cell = [(rs[i], tt[j]), (rs[i + 1], tt[j]), (rs[i + 1], tt[j + 1]), (rs[i], tt[j + 1])]
             pts = [(r * math.cos(t), r * math.sin(t)) for r, t in cell]
-            a.polygon3([(x, y, SCALE * f(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.9, width=0.25)
+            mesh.cell([(x, y, SCALE * f(x, y)) for x, y in pts], fill="accent", k=0.5, opacity=0.9, width=0.25)
     rim = np.linspace(0, 2 * math.pi, 121)
-    for p, q in zip(rim[:-1], rim[1:]):
-        a.segment3((math.cos(p), math.sin(p), SCALE * f(math.cos(p), math.sin(p))),
-                   (math.cos(q), math.sin(q), SCALE * f(math.cos(q), math.sin(q))), color="accent", width=1.0)
+    mesh.polyline([(math.cos(t), math.sin(t), SCALE * f(math.cos(t), math.sin(t))) for t in rim], color="accent",
+                  width=1.0, bias=0.1)
+    mesh.draw()
     a.point((0.5, 0, SCALE * -0.25))
     for x, y in MAX:
         a.point((x, y, SCALE * 2.25))

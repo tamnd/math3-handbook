@@ -14,6 +14,7 @@ import math
 
 import numpy as np
 
+from _surf import Mesh
 from mhb.figlib import figure
 
 F = lambda p: p[0] ** 2 + 2 * p[1] ** 2 + 3 * p[2] ** 2
@@ -43,16 +44,21 @@ NS, NT = 12, 28
 
 @figure("n2-level-surface", size=(3.6, 2.8), view=(40, 22), alt=ALT)
 def level_surface(a):
-    a.axes3((3.3, 2.5, 2.6))
+    mesh = Mesh(a)
+    mesh.axes((3.3, 2.5, 2.6))
     ss = np.linspace(0, math.pi, NS + 1)
     ts = np.linspace(0, 2 * math.pi, NT + 1)
     for i in range(NS):
         for j in range(NT):
             quad = [S(ss[i], ts[j]), S(ss[i + 1], ts[j]), S(ss[i + 1], ts[j + 1]), S(ss[i], ts[j + 1])]
-            a.polygon3(quad, fill="accent", k=0.55, opacity=0.8, width=0.3)
+            mesh.cell(quad, fill="accent", k=0.55, opacity=0.8, width=0.3)
+    # The surface lies on one side of its tangent plane at a and the eye on the other, so the patch and the
+    # normal come after every cell of the surface.
+    assert N @ a.camera.eye > 0
     patch = [A + R * (e * U + f * V) for e, f in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
-    a.polygon3(patch, fill="ink", k=0.85, opacity=0.85, edge="ink", width=0.5)
-    a.arrow3(A, A + 0.22 * N, color="ink", width=0.9)
+    mesh.cell(patch, fill="ink", k=0.85, opacity=0.85, edge="ink", width=0.5, bias=1e3)
+    mesh.segment(A, A + 0.22 * N, color="ink", width=0.9, arrow=True, bias=2e3)
+    mesh.draw()
     a.label(A + 0.22 * N, r"\nabla F(\mathbf{a})", pos="right", halo=True)
     a.point(A)
     a.label(A, r"\mathbf{a}", pos="below left")
