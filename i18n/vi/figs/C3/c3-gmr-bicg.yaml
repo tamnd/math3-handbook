@@ -1,0 +1,5 @@
+# The labels of figs/C3/c3-gmr-bicg.py in Vietnamese.
+"BiCG": "BiCG"
+"QMR": "QMR"
+"BiCGSTAB": "BiCGSTAB"
+"GMRES": "GMRES"
