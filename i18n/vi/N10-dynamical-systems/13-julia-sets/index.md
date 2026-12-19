@@ -1,7 +1,7 @@
 ---
 title: "Động lực học phức: tập Julia và tập Mandelbrot"
 source: content/N10-dynamical-systems/13-julia-sets/index.md
-source_hash: "00000000"
+source_hash: "a8299b6b"
 translator: agent
 reviewed_by: ""
 ---

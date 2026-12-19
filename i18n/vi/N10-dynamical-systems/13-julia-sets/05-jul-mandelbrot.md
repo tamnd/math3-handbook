@@ -1,7 +1,7 @@
 ---
 title: Tập Mandelbrot
 source: content/N10-dynamical-systems/13-julia-sets/05-jul-mandelbrot.md
-source_hash: "00000000"
+source_hash: "8f19ef55"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $M$ nằm trong mặt phẳng tham số, còn mỗi $K_c$ nằm trong mặt ph�
 ::: proof
 1. Cho $|c| > 2$, nên bán kính thoát là $R = |c|$. Khi đó $|f_c^2(0)| = |c^2 + c| \ge |c|(|c| - 1) > |c| = R$, và theo @thm:jul-escape, quỹ đạo của $0$ không bị chặn.
 2. Nếu $|c| \le 2$ thì $R = 2$, và đây là phần 2 của @thm:jul-escape với $z = 0$. Nếu $|c| > 2$ thì $c \notin M$ theo phần 1, và $|f_c(0)| = |c| > 2$, nên cả hai vế đều sai.
-3. Với mỗi $n$, ánh xạ $c \mapsto f_c^n(0)$ là một đa thức theo $c$, nên $\{ c : |f_c^n(0)| \le 2 \}$ là tập đóng. Theo phần 2, $M$ là giao của các tập này, nên $M$ đóng và nằm trong $D_2$, do đó compact.
+3. Với mỗi $n$, ánh xạ $c \mapsto f_c^n(0)$ là một đa thức theo $c$, nên $\{ c : |f_c^n(0)| \le 2 \}$ là tập đóng. Theo phần 2, $M$ là giao của các tập này, một tập đóng và nằm trong $D_2$, do đó compact.
 :::
 
 Có một cách thứ hai để đọc định nghĩa. Vì $f(0) = c$ và $K_c$ bất biến hoàn toàn (@thm:jul-invariant), $0 \in K_c$ khi và chỉ khi $c \in K_c$. Vậy $M$ là tập các $c$ nằm trong chính tập Julia đặc của mình. Với $c = 1$, quỹ đạo của $c$ là $1, 2, 5, 26, \ldots$, quỹ đạo này thoát, còn với $c = -2$ quỹ đạo là $-2, 2, 2, \ldots$, quỹ đạo này vẫn bị chặn. Vậy $1 \notin M$ và $-2 \in M$. Thuật toán thời gian thoát với $z = 0$, bán kính $2$ và biến $c$ vẽ ra $M$. @fig:jul-mandelbrot cho thấy kết quả. Phần lớn nhất của nó có hình trái tim với một điểm lùi tại $1/4$, và một đĩa gắn vào bên trái của nó.

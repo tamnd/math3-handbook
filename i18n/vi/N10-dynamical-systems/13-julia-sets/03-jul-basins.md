@@ -1,7 +1,7 @@
 ---
 title: Chu trình và miền hút
 source: content/N10-dynamical-systems/13-julia-sets/03-jul-basins.md
-source_hash: "00000000"
+source_hash: "8e59416f"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Basilica $K_{-1}$, phần bên trong của đường cong $|f^{40}(z)| = 2$. Ch�
 
 Với chu kỳ $3$, ta đòi hỏi $f^3(0) = 0$. Quỹ đạo của $0$ là $c$, $c^2 + c$, $(c^2 + c)^2 + c$, và
 $$ (c^2 + c)^2 + c = c\,(c^3 + 2c^2 + c + 1) . $$
-Nghiệm $c = 0$ cho một điểm bất động. Đa thức bậc ba có một nghiệm thực và hai nghiệm phức liên hợp. Gói Go tìm chúng bằng phương pháp Newton là $c = -0.1226 \pm 0.7449 i$ và $c = -1.7549$. Hai nghiệm đầu là các con thỏ, và nghiệm thứ ba là chiếc máy bay, mà @sec:jul-mandelbrot gặp trên đường thẳng thực.
+Nghiệm $c = 0$ cho một điểm bất động. Đa thức bậc ba có một nghiệm thực và hai nghiệm phức liên hợp. Gói Go tìm chúng bằng phương pháp Newton là $c = -0.1226 \pm 0.7449 i$ và $c = -1.7549$. Hai nghiệm đầu là các con thỏ, và nghiệm thứ ba là máy bay, mà @sec:jul-mandelbrot gặp trên đường thẳng thực.
 
 @fig:jul-rabbit cho thấy con thỏ với $\operatorname{Im} c > 0$. Chu trình $0 \to c \to c^2 + c \to 0$ là siêu hút, và ba miền mở, cái đầu và hai tai, gặp nhau tại điểm bất động
 $$ \alpha = \tfrac12 - \sqrt{\tfrac14 - c} = -0.276338 + 0.479728 i . $$

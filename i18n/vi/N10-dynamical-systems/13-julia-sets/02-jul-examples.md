@@ -1,7 +1,7 @@
 ---
 title: Hai ví dụ giải được chính xác
 source: content/N10-dynamical-systems/13-julia-sets/02-jul-examples.md
-source_hash: "00000000"
+source_hash: "d42d5c79"
 translator: agent
 reviewed_by: ""
 ---

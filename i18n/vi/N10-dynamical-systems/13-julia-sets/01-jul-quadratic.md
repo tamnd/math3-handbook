@@ -1,7 +1,7 @@
 ---
 title: Họ bậc hai
 source: content/N10-dynamical-systems/13-julia-sets/01-jul-quadratic.md
-source_hash: "00000000"
+source_hash: "5ba2169f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt phẳng $\mathbb{R}^2$ là tập $\mathbb{C}$ các số phức $z = x + iy
 Với $c \in \mathbb{C}$, đặt $f_c(z) = z^2 + c$, một ánh xạ từ $\mathbb{C}$ vào chính nó. Các ánh xạ $f_c$ với $c \in \mathbb{C}$ tạo thành **họ bậc hai**. Khi $c$ cố định, ta viết $f$ thay cho $f_c$.
 :::
 
-Đạo hàm $f'(z) = 2z$ là một đa thức, được tính bằng cùng các quy tắc như với đa thức thực. Nó chỉ triệt tiêu tại $0$, điểm tới hạn của $f$, và giá trị tới hạn là $f(0) = c$. Mỗi điểm $w$ có các tiền ảnh $\pm\sqrt{w - c}$. Chúng là hai điểm, trừ khi $w = c$, khi đó tiền ảnh duy nhất là $0$. Vậy $f$ là hai đối một trừ tại điểm tới hạn, và điều này làm $0$ trở nên đặc biệt trong mọi thứ sau đây.
+Đạo hàm $f'(z) = 2z$ là một đa thức, được tính bằng cùng các quy tắc như với đa thức thực. Nó chỉ triệt tiêu tại $0$, điểm tới hạn của $f$, và giá trị tới hạn là $f(0) = c$. Mỗi điểm $w$ có các tạo ảnh $\pm\sqrt{w - c}$. Chúng là hai điểm, trừ khi $w = c$, khi đó tạo ảnh duy nhất là $0$. Vậy $f$ là hai đối một trừ tại điểm tới hạn, và điều này làm $0$ trở nên đặc biệt trong mọi thứ sau đây.
 
 Vì sao chỉ xét $z^2 + c$? Mọi đa thức bậc hai đều hành xử như một trong các ánh xạ đó, sau khi dời và co giãn tọa độ.
 
@@ -74,7 +74,7 @@ tồn tại với mọi $z$ có quỹ đạo rời khỏi $D_R$, và sự hội 
 
 Theo @thm:jul-escape, $K_c$ compact và khác rỗng. Vì $K_c$ đóng, $J_c = K_c \setminus \operatorname{int} K_c$ nằm trong $K_c$. Nó cũng khác rỗng. Nếu không, $K_c$ sẽ bằng phần trong của nó, và nó sẽ vừa mở vừa đóng. Nhưng nó không rỗng và cũng không phải toàn bộ $\mathbb{C}$, vì nó bị chặn, và $\mathbb{C}$ liên thông (@def:tcon-connected). Một điểm $z$ nằm trong $J_c$ khi và chỉ khi mọi đĩa tâm $z$ chứa cả những điểm có quỹ đạo bị chặn lẫn những điểm có quỹ đạo thoát. Vậy $J_c$ là nơi số phận của một quỹ đạo thay đổi dưới một thay đổi nhỏ nhất của điểm xuất phát.
 
-Định lý cho ta thuật toán đứng sau phần lớn các hình vẽ tập Julia. Một điểm lưới được tính là thuộc $K_c$ nếu quỹ đạo của nó ở lại trong $D_R$ trong $n_{\max}$ bước. Nghĩa là hình vẽ cho thấy $f^{-n_{\max}}(D_R)$, tập chứa $K_c$ và co lại về $K_c$ khi $n_{\max}$ tăng.
+Định lý cho ta thuật toán đứng sau phần lớn các hình vẽ tập Julia. Một điểm lưới được tính là thuộc $K_c$ nếu quỹ đạo của nó ở lại trong $D_R$ trong $n_{\max}$ bước. Nghĩa là hình vẽ cho thấy $f^{-n_{\max}}(D_R)$, tập chứa $K_c$ và co lại về nó khi $n_{\max}$ tăng.
 
 ::: algorithm alg:jul-escape (Thời gian thoát)
 1. đầu vào: một tham số $c$, một điểm $z$ và một cận $n_{\max}$

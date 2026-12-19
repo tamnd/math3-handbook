@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của tập Julia
 source: content/N10-dynamical-systems/13-julia-sets/04-jul-properties.md
-source_hash: "00000000"
+source_hash: "fb43f7f0"
 translator: agent
 reviewed_by: ""
 ---

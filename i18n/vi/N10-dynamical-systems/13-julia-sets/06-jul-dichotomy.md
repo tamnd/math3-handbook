@@ -1,7 +1,7 @@
 ---
 title: Liên thông hay bụi
 source: content/N10-dynamical-systems/13-julia-sets/06-jul-dichotomy.md
-source_hash: "00000000"
+source_hash: "81f5bf22"
 translator: agent
 reviewed_by: ""
 ---

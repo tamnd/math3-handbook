@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N10-dynamical-systems/13-julia-sets/summary.md
-source_hash: "00000000"
+source_hash: "278e82a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,6 @@ reviewed_by: ""
 - Với $c = 0$, tập Julia là đường tròn với ánh xạ nhân đôi trên nó (@prop:jul-circle, @fig:jul-circle). Với $c = -2$, nó là đoạn $[-2, 2]$, nơi ánh xạ là ánh xạ logistic với $\mu = 4$ (@thm:jul-chebyshev, @fig:jul-chebyshev, @eq:jul-logistic-chebyshev). Trong cả hai trường hợp, một phép liên hợp với $w \mapsto w^2$ bên ngoài $K_c$ cho chính xác tốc độ thoát.
 - Nhân tử của một chu trình quyết định nó hút hay đẩy (@eq:jul-multiplier, @eq:jul-local). Các miền hút là mở, và $J_c$ là biên của miền hút của $\infty$ (@eq:jul-boundary). Basilica và con thỏ có các chu trình siêu hút đi qua $0$ (@fig:jul-basilica, @fig:jul-rabbit), và một chu trình hút luôn hút $0$ (@rem:jul-one-cycle). Tại $c = 1/4$ và $c = -3/4$, điểm bất động có nhân tử $1$ hoặc $-1$, và các quỹ đạo tiến lại gần nó chỉ như $1/n$ hoặc $1/\sqrt{n}$.
 - $K_c$, $\operatorname{int} K_c$, $J_c$ và miền hút của $\infty$ là bất biến hoàn toàn (@def:jul-completely-invariant, @lem:jul-open, @thm:jul-invariant). Các chu trình đẩy nằm trong $J_c$ (@lem:jul-coefficient, @prop:jul-repelling), $J_c$ không có phần trong, $K_c$ không có lỗ, $J_c$ vô hạn, và phép lặp ngược từ điểm bất động $\beta$ vẽ ra nó (@alg:jul-inverse, @fig:jul-inverse).
-- Tập Mandelbrot nằm trong đĩa bán kính $2$ và compact (@def:jul-mandelbrot, @thm:jul-mandelbrot-disc, @fig:jul-mandelbrot). Đường tim chính chứa các điểm bất động hút, và đĩa $|c + 1| < 1/4$ chứa các chu trình hút chu kỳ $2$ (@def:jul-main-cardioid, @prop:jul-cardioid). Tại điểm của đường tim mà nhân tử là $e^{2\pi i p/q}$ có gắn một bầu chu kỳ $q$, và trong tập Julia của tâm của nó, $q$ phần gặp nhau tại $\alpha$. Trên đường thẳng thực, $M$ là $[-2, 1/4]$, và thác logistic xuất hiện trở lại (@prop:jul-real-line, @eq:jul-logistic-parameter, @fig:jul-real). Quá trình thoát chậm gần điểm lùi và gần cổ (@pit:jul-slow).
+- Tập Mandelbrot nằm trong đĩa bán kính $2$ và compact (@def:jul-mandelbrot, @thm:jul-mandelbrot-disc, @fig:jul-mandelbrot). Đường tim chính chứa các điểm bất động hút, và đĩa $|c + 1| < 1/4$ chứa các chu trình hút chu kỳ $2$ (@def:jul-main-cardioid, @prop:jul-cardioid). Tại điểm của đường tim mà nhân tử là $e^{2\pi i p/q}$ có gắn một chồi chu kỳ $q$, và trong tập Julia của tâm của nó, $q$ phần gặp nhau tại $\alpha$. Trên đường thẳng thực, $M$ là $[-2, 1/4]$, và thác logistic xuất hiện trở lại (@prop:jul-real-line, @eq:jul-logistic-parameter, @fig:jul-real). Quá trình thoát chậm gần điểm lùi và gần cổ (@pit:jul-slow).
 - $K_c$ liên thông khi $c \in M$ và là một tập Cantor trong trường hợp ngược lại (@thm:jul-dichotomy). Với $|c|$ lớn, phép mã hóa bằng hai nhánh nghịch đảo liên hợp $f_c$ trên $K_c$ với phép dịch (@thm:jul-cantor, @fig:jul-cantor).
 - Tập Fatou, nơi các phép lặp tạo thành một họ chuẩn tắc, là phần bù của $J_c$ (@prop:jul-fatou). Định lý Montel cho các quỹ đạo ngược trù mật và cho thấy $J_c$ không có điểm cô lập, và chứng minh của Fatou cho @prop:jul-one-cycle. Phương pháp Newton cho $z^2 - 1$ liên hợp với phép bình phương, với các nửa mặt phẳng làm miền hút, còn với $z^3 - 1$ thì ba miền hút có chung một biên fractal (@fig:jul-newton).
