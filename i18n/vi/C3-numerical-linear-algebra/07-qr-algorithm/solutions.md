@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/solutions.md
-source_hash: "28088f44"
+source_hash: "3d2cc6b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,9 +132,9 @@ theorem qra_trace {n : Type*} [Fintype n] [DecidableEq n]
     (A : Matrix n n ℝ) (Q : Matrix.orthogonalGroup n ℝ) :
     ((Q : Matrix n n ℝ)ᵀ * A * Q).trace = A.trace := by
   have h : (Q : Matrix n n ℝ) * (Q : Matrix n n ℝ)ᵀ = 1 := by
-    have h' := Matrix.mem_orthogonalGroup_iff'.1 Q.2
-    rw [Matrix.star_eq_conjTranspose, Matrix.conjTranspose_eq_transpose_of_trivial] at h'
-    exact Matrix.mul_eq_one_comm.1 h'
+    have h' : (Q : Matrix n n ℝ)ᵀ * (Q : Matrix n n ℝ) = 1 := by
+      simpa [Matrix.star_eq_conjTranspose] using (Matrix.mem_orthogonalGroup_iff' n ℝ).1 Q.2
+    exact mul_eq_one_comm.1 h'
   rw [Matrix.trace_mul_comm, ← Matrix.mul_assoc, h, Matrix.one_mul]
 ```
 :::
