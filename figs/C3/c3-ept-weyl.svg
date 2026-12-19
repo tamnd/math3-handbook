@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.83pt" height="86.01pt" viewBox="0 0 305.83 86.01">
-<!-- figure c3-ept-weyl from figs/C3/c3-ept-weyl.py, function weyl; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-weyl", "source": "figs/C3/c3-ept-weyl.py", "function": "weyl", "labels": [], "sha256": "1fbd28ae75b8178123faf2f7f600d050550d1aecb2811d761216d7b16e38c537", "alt": "Two horizontal rows over the real line from 0.5 to 7.5. The upper row has six black dots at 1, 2.2, 3, 4.5, 6 and 7, the eigenvalues of A. The lower row has six grey bars of length 0.6 centred at the same points, and in each bar an accent dot, the eigenvalue of A + E; the dot at 2.2 has moved to 1.99, the farthest."}</metadata>
+<!-- figure c3-ept-weyl from figs/C3/c3-ept-weyl.py, function weyl; fig:ept-weyl -->
+<metadata id="m3-figure">{"name": "c3-ept-weyl", "source": "figs/C3/c3-ept-weyl.py", "function": "weyl", "labels": ["fig:ept-weyl"], "sha256": "18cf543bc67ea432ba6cd45d953149ee08f9f170860182b9e41cdacb723fc725", "alt": "Two horizontal rows over the real line from 0.5 to 7.5. The upper row has six black dots at 1, 2.2, 3, 4.5, 6 and 7, the eigenvalues of A. The lower row has six grey bars of length 0.6 centred at the same points, and in each bar an accent dot, the eigenvalue of A + E; the dot at 2.2 has moved to 1.99, the farthest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

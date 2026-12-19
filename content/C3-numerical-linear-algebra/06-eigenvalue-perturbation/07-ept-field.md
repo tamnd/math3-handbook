@@ -61,7 +61,7 @@ Since $\operatorname{Re} x^{*} A x = x^{*} H x$ with $H = (A + A^{*}) / 2$, the 
 5. return the points $z_0, \dots, z_{m - 1}$, in counterclockwise order
 :::
 
-`FieldBoundary` in `examples/C3/pspec/` writes $H = P + i Q$ as the real symmetric matrix with the blocks $P$, $-Q$, $Q$ and $P$, which has the same eigenvalues twice, and uses a Jacobi solver.
+`FieldBoundary` in `examples/C3/pspec/` writes $H = P + i Q$ as the real symmetric matrix with the blocks $P$, $-Q$, $Q$ and $P$, which has the same eigenvalues twice, and uses a Jacobi solver. @fig:ept-field shows two fields of values.
 
 ::: figure fig:ept-field {fig=c3-ept-field width=0.9}
 (a) $W(A)$ for the rows $(1, 2)$ and $(0, 3)$: the disc $(u - 2)^{2} / 2 + v^{2} \le 1$ (accent) with foci 1 and 3 (black). Grey dots are $x^{*} A x$ for 400 random unit $x$. (b) A random real $R$ of order 8: the boundary of $W(R)$ from 180 directions and the eigenvalues. The numerical abscissa is $0.548$ (dashed), against $0.427$ for the eigenvalues. The numerical radius is $0.723$, and $\lVert R \rVert = 0.954$.

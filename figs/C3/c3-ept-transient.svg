@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.94pt" height="154.56pt" viewBox="0 0 298.94 154.56">
-<!-- figure c3-ept-transient from figs/C3/c3-ept-transient.py, function transient; no label -->
-<metadata id="m3-figure">{"name": "c3-ept-transient", "source": "figs/C3/c3-ept-transient.py", "function": "transient", "labels": [], "sha256": "1fd70a508ac2066314bda4d23c22a46bf20077bedfa891ce66471847070f003d", "alt": "Two panels. (a) Accent dots of the norm of A^k for k from 0 to 60: they climb from 1 to 13.5 at k = 6 and then fall slowly to 0.5 at k = 60. A grey dashed curve 0.9^k falls from 1, and a dashed horizontal line at 8.61 marks the Kreiss constant. (b) The accent curve of the norm of e^{tB} for t from 0 to 60 rises from 1 with the steep slope 2.35, shown as a short black line, peaks at 12.5 near t = 7 and decays."}</metadata>
+<!-- figure c3-ept-transient from figs/C3/c3-ept-transient.py, function transient; fig:ept-transient -->
+<metadata id="m3-figure">{"name": "c3-ept-transient", "source": "figs/C3/c3-ept-transient.py", "function": "transient", "labels": ["fig:ept-transient"], "sha256": "916cbeb6c7888c3eccb6b28f0cdb93b66b7b3cacf503358765aac58157b4c7ae", "alt": "Two panels. (a) Accent dots of the norm of A^k for k from 0 to 60: they climb from 1 to 13.5 at k = 6 and then fall slowly to 0.5 at k = 60. A grey dashed curve 0.9^k falls from 1, and a dashed horizontal line at 8.61 marks the Kreiss constant. (b) The accent curve of the norm of e^{tB} for t from 0 to 60 rises from 1 with the steep slope 2.35, shown as a short black line, peaks at 12.5 near t = 7 and decays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
