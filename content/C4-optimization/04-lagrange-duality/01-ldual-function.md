@@ -59,7 +59,7 @@ Input: $Q$ positive definite, $c$, $A$, $b$, and prices $\lambda \ge 0$.
 3. return $q$, and $Ax - b$, the gradient of $q$ at $\lambda$
 :::
 
-Step 3 is right because $\nabla_x \mathcal{L} = 0$ at $x(\lambda)$. So the chain rule gives $\nabla q(\lambda) = Ax(\lambda) - b$, the derivative of $\mathcal{L}$ in $\lambda$. With the gradient, the program in `examples/C4/dual/` climbs $q$ by steps $\lambda \leftarrow \max(\lambda + s (Ax - b), 0)$. For the point of the triangle nearest to $(2, 1)$ of @exr:kkt-triangle, written with $Q = I$ and $c = -(2, 1)$, the step $s = \frac13$ gives $q(\lambda)$ within $10^{-8}$ of $f(x^*) = -\frac32$ after $200$ steps, and $\lambda$ tends to the multipliers $(0, 0, 1)$ of Chapter 3.
+Step 3 is right because $\nabla_x \mathcal{L} = 0$ at $x(\lambda)$. So the chain rule gives $\nabla q(\lambda) = Ax(\lambda) - b$, the derivative of $\mathcal{L}$ in $\lambda$. With the gradient, the program in `examples/C4/dual/` climbs $q$ by steps $\lambda \leftarrow \max(\lambda + s (Ax - b), 0)$. For the point of the triangle nearest to $(2, 1)$ of @exr:kkt-triangle, written with $Q = I$ and $c = -(2, 1)$, the step $s = \frac13$ gives $q(\lambda)$ within $10^{-8}$ of $f(x^*) = -\frac32$ after $200$ steps. Also $\lambda$ tends to the multipliers $(0, 0, 1)$ of Chapter 3.
 
 ```go file=examples/C4/dual/dual.go region=dual-value
 r := make([]float64, len(p.C)) // r = −(c + Aᵀλ)
