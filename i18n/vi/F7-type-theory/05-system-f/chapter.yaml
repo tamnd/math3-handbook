@@ -1,0 +1,9 @@
+title: "Hệ F và tính tham số"
+budget: 26
+concepts: [system-f, polymorphic-type, impredicative-encoding, second-order-propositional-logic, parametricity, free-theorem]
+figures: [f7-sysf-opening, f7-sysf-pred, f7-sysf-relation, f7-sysf-free-theorem]
+sources: [girard1972, reynolds1974, reynolds1983, reynolds1984, wadler1989b, wells1999, girard1989, sorensen2006]
+source: content/F7-type-theory/05-system-f/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
