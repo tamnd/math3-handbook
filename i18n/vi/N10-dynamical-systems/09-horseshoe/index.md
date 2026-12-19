@@ -1,7 +1,7 @@
 ---
 title: Tập hyperbolic và móng ngựa Smale
 source: content/N10-dynamical-systems/09-horseshoe/index.md
-source_hash: ""
+source_hash: "b2590498"
 translator: agent
 reviewed_by: ""
 ---

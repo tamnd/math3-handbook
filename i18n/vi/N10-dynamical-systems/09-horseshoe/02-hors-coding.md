@@ -1,7 +1,7 @@
 ---
 title: Mã hóa móng ngựa
 source: content/N10-dynamical-systems/09-horseshoe/02-hors-coding.md
-source_hash: ""
+source_hash: "fa188063"
 translator: agent
 reviewed_by: ""
 ---

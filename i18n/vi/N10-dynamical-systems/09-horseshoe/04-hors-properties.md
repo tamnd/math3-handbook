@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của tập hyperbolic
 source: content/N10-dynamical-systems/09-horseshoe/04-hors-properties.md
-source_hash: ""
+source_hash: "75cddc6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Các điểm của một móng ngựa không thể bám đuổi nhau mãi mãi: 
 
 Phần 1 cho một hằng số nào đó, và phần 2 tìm được một hằng số tốt. Mọi tập hyperbolic đều có tính giãn cách, theo một lập luận tương tự với các đa tạp địa phương của @prop:hors-local-manifolds thay cho các tọa độ [@katok1995, Chapter 6]. Hằng số gần với $\varepsilon$ của các đa tạp địa phương. Hai quỹ đạo ở trong phạm vi $\varepsilon$ của nhau trong tương lai thì nằm trên cùng một đa tạp ổn định địa phương, và nếu chúng cũng như vậy trong quá khứ thì chúng nằm trên cùng một đa tạp không ổn định địa phương. Hai đĩa chỉ gặp nhau tại một điểm.
 
-Tính chất cuối cùng của các tập hyperbolic là chúng còn tồn tại. Nếu $g$ gần $f$ theo nghĩa $C^1$, thì $g$ có một tập hyperbolic gần $\Lambda$ mà trên đó $g$ liên hợp với $f$ trên $\Lambda$ [@katok1995, Chapter 18]. Mục 9.5 chứng minh điều này cho móng ngựa của ánh xạ Hénon, nơi nó không tốn công hơn việc chứng minh móng ngựa tồn tại.
+Tính chất cuối cùng của các tập hyperbolic là chúng còn tồn tại. Nếu $g$ gần $f$ theo nghĩa $C^1$, thì $g$ có một tập hyperbolic gần $\Lambda$ mà trên đó nó liên hợp với $f$ trên $\Lambda$ [@katok1995, Chapter 18]. Mục 9.5 chứng minh điều này cho móng ngựa của ánh xạ Hénon, nơi nó không tốn công hơn việc chứng minh móng ngựa tồn tại.
 
 ::: check chk:hors-properties
 1. Cho $p = (0, 0)$ và $q = (\frac{1}{27}, \frac{2}{27})$ trong $\Lambda$. Tìm $[p, q]$ và $[q, p]$, và kiểm tra rằng cả hai nằm trong $\Lambda$.

@@ -1,7 +1,7 @@
 ---
 title: Móng ngựa
 source: content/N10-dynamical-systems/09-horseshoe/01-hors-horseshoe.md
-source_hash: ""
+source_hash: "8c28521c"
 translator: agent
 reviewed_by: ""
 ---

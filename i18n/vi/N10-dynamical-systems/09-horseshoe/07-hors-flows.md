@@ -1,7 +1,7 @@
 ---
 title: Móng ngựa trong các dòng
 source: content/N10-dynamical-systems/09-horseshoe/07-hors-flows.md
-source_hash: ""
+source_hash: "227c9f2a"
 translator: agent
 reviewed_by: ""
 ---

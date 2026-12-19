@@ -1,7 +1,7 @@
 ---
 title: Điểm đồng luân tạo ra móng ngựa
 source: content/N10-dynamical-systems/09-horseshoe/06-hors-smale-birkhoff.md
-source_hash: ""
+source_hash: "2f40206c"
 translator: agent
 reviewed_by: ""
 ---

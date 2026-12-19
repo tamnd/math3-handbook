@@ -1,7 +1,7 @@
 ---
 title: Tập hyperbolic
 source: content/N10-dynamical-systems/09-horseshoe/03-hors-hyperbolic-sets.md
-source_hash: ""
+source_hash: "4c1d6532"
 translator: agent
 reviewed_by: ""
 ---

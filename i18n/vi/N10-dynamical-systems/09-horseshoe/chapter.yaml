@@ -4,6 +4,6 @@ concepts: [smale-horseshoe, hyperbolic-set, anosov-diffeomorphism, local-product
 figures: [n10-hors-opening, n10-hors-construction, n10-hors-nested, n10-hors-cantor-product, n10-hors-cat, n10-hors-henon-square, n10-hors-cones, n10-hors-henon-attractor, n10-hors-lambda, n10-hors-homoclinic]
 sources: [smale1965, smale1967, anosov1967, devaney1979, henon1976, katok1995, guckenheimer1983, moser1973, palis1982, cartwright1945, levinson1949, poincare1890, devaney2003]
 source: content/N10-dynamical-systems/09-horseshoe/chapter.yaml
-source_hash: ""
+source_hash: "39c01893"
 translator: agent
 reviewed_by: ""

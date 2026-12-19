@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ Hénon
 source: content/N10-dynamical-systems/09-horseshoe/05-hors-henon.md
-source_hash: ""
+source_hash: "5d8431cc"
 translator: agent
 reviewed_by: ""
 ---
