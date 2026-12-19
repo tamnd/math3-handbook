@@ -1,0 +1,11 @@
+key: enflo1973
+type: article
+authors: [Per Enflo]
+title: A counterexample to the approximation problem in Banach spaces
+journal: Acta Mathematica
+volume: 130
+year: 1973
+pages: 309-317
+doi: 10.1007/BF02392270
+open: false
+note: Builds a separable Banach space without the approximation property. So the space has no Schauder basis, and this answers the basis problem of Banach.

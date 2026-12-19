@@ -1,0 +1,12 @@
+key: clarkson1936
+type: article
+authors: [James A. Clarkson]
+title: Uniformly convex spaces
+journal: Transactions of the American Mathematical Society
+volume: 40
+number: 3
+year: 1936
+pages: 396-414
+doi: 10.1090/S0002-9947-1936-1501880-4
+open: true
+note: Defines uniformly convex spaces and proves, with the inequalities that carry his name, that the spaces L^p and l^p are uniformly convex for 1 < p < infinity.
