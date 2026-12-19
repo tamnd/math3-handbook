@@ -15,7 +15,7 @@ TITLES = {1: "Banach spaces", 2: "Hilbert spaces", 3: "Bounded operators", 4: "H
 PARTS = {"I": [1, 2, 3], "II": [4, 5, 6, 7], "III": [8, 9, 10], "IV": [11, 12]}
 CORE = {1, 2, 3, 4, 5}
 # The chapters that each chapter uses, from the section plans of docs/plan/42_n7.md, Section 3.
-USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [1, 2, 3, 4], 6: [1, 2, 3, 4], 7: [2, 3, 4, 5, 6], 8: [2, 3],
+USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [1, 2, 3, 4], 6: [1, 2, 3, 4], 7: [2, 3, 4, 5, 6], 8: [2, 3, 4, 5],
         9: [1, 2, 3, 7, 8], 10: [3, 8, 9], 11: [7, 8], 12: [1, 4, 5]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -31,7 +31,7 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (3, 4), (3, 8), (4, 5), (4, 6), (5, 7), (5, 12), (6, 7), (7, 9), (7, 11),
+assert ARROWS == [(1, 2), (2, 3), (3, 4), (4, 5), (4, 6), (5, 7), (5, 8), (5, 12), (6, 7), (7, 9), (7, 11),
                   (8, 9), (8, 11), (9, 10)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
@@ -42,7 +42,8 @@ SECTIONS = {1: 7, 2: 7, 3: 7, 4: 8, 5: 7, 6: 7, 7: 7, 8: 7, 9: 8, 10: 8, 11: 7, 
 SEC_USES = {
     (7, 1): [2], (7, 2): [(7, 1), 3, 5], (7, 3): [(7, 2), 4, 2], (7, 4): [(7, 2), 3], (7, 5): [(7, 4)],
     (7, 6): [(7, 3), (7, 5), 6], (7, 7): [(7, 3), (7, 5), 4, 3],
-    (8, 1): [3], (8, 2): [(8, 1), 2, 3], (8, 3): [(8, 2), 3], (8, 6): [(8, 5), 2], (8, 7): [(8, 3), (8, 4)],
+    (8, 1): [3], (8, 2): [(8, 1), 2, 3, (4, 3)], (8, 3): [(8, 2), 3, (5, 4)], (8, 4): [(8, 3), (4, 3)],
+    (8, 6): [(8, 5), 2], (8, 7): [(8, 3), (8, 4)],
     (9, 1): [3], (9, 2): [(9, 1), (7, 2), 2], (9, 3): [(9, 2), (8, 2)], (9, 4): [(9, 2), 1],
     (9, 5): [(9, 3), (9, 4)], (9, 6): [(9, 5), (8, 3)], (9, 7): [(9, 5), (8, 2)], (9, 8): [(9, 2)],
     (10, 1): [3], (10, 2): [(10, 1), (8, 6), (9, 2)], (10, 4): [(10, 2)], (10, 5): [(10, 4), (9, 2)],
@@ -90,31 +91,39 @@ PATHS = {
 }
 assert all(set().union(*(sec_uses(*x) for x in p)) <= p for p in PATHS.values())
 
-# The layout, in the units of the canvas: (x, y) is the centre of a chapter box.
+# The layout, in the units of the canvas: (x, y) is the centre of a chapter box. Part III stands on the left, so that
+# the arrows from 5 to 8 and from 7 to 9 are short, and the two long arrows from 8 to 11 and from 5 to 12 go round the
+# left side of the figure, one inside the other, and cross no arrow.
 W, H = 5.4, 1.0
-AT = {1: (4.0, 0.8), 2: (10.65, 0.8), 3: (17.3, 0.8), 4: (6.0, 3.6), 5: (3.0, 5.4), 6: (9.0, 5.4), 7: (6.0, 7.2),
-      8: (17.3, 3.6), 9: (17.3, 5.4), 10: (17.3, 7.2), 11: (17.3, 10.4), 12: (3.0, 10.4)}
+AT = {1: (3.5, 0.8), 2: (9.75, 0.8), 3: (16.0, 0.8), 4: (14.3, 3.6), 5: (11.3, 5.4), 6: (17.3, 5.4), 7: (14.3, 7.2),
+      8: (3.0, 3.6), 9: (3.0, 5.4), 10: (3.0, 7.2), 11: (14.3, 10.4), 12: (3.0, 10.4)}
 BOX = {n: (x - W / 2, y - H / 2, x + W / 2, y + H / 2) for n, (x, y) in AT.items()}
 for a in BOX:   # no two boxes overlap
     for b in BOX:
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, -0.1, 20.3, 2.3), "II": (0.0, 2.8, 12.0, 8.9), "III": (14.3, 2.8, 20.3, 8.9),
+FRAME = {"I": (0.0, -0.1, 20.3, 2.3), "II": (8.3, 2.8, 20.3, 8.9), "III": (0.0, 2.8, 6.0, 8.9),
          "IV": (0.0, 9.5, 20.3, 11.9)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
+# The long arrows run in the gaps between the frames and outside them.
+LOW, HIGH = (FRAME["I"][3] + FRAME["II"][1]) / 2, (FRAME["II"][3] + FRAME["IV"][1]) / 2
+OUT8, OUT5 = -0.5, -1.0
+DOWN5 = 9.6   # where the arrow from 5 leaves the bottom of 5, to the left of Chapter 4
+assert BOX[5][0] < DOWN5 < BOX[4][0]
 
 ALT = ("Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labelled "
        "frames for the four parts. The boxes of Chapters 1 to 5, the core, are shaded. Part I runs along the bottom, "
-       "with Chapters 1, 2 and 3 from left to right and arrows from 1 to 2 and from 2 to 3. Part II is on the left "
+       "with Chapters 1, 2 and 3 from left to right and arrows from 1 to 2 and from 2 to 3. Part II is on the right "
        "above it, with Chapter 4 at the bottom, Chapters 5 and 6 side by side above 4, and Chapter 7 at the top. "
-       "Part III is on the right, with Chapters 8, 9 and 10 in a column from bottom to top. Part IV runs along the "
-       "top, with Chapter 12 on the left and Chapter 11 on the right. Arrows go up from 3 to 8, from 8 to 9 and from "
-       "9 to 10, and diagonally from 3 to 4. Arrows go from 4 to 5 and to 6, from 5 and 6 to 7, and straight up from "
-       "5 to 12. From 7, one arrow goes down to the right to 9 and one goes up to the right to 11. An arrow from 8 "
-       "runs up outside the right side of Part III to 11.")
+       "Part III is on the left, with Chapters 8, 9 and 10 in a column from bottom to top. Part IV runs along the "
+       "top, with Chapter 12 on the left and Chapter 11 on the right. Arrows go up from 3 to 4, from 4 to 5 and to "
+       "6, from 5 and 6 to 7, from 7 to 11, from 8 to 9 and from 9 to 10. Arrows go down to the left from 5 to 8 "
+       "and from 7 to 9. An arrow from 8 runs up outside the left side of Part III, then right under Part IV, and "
+       "up into 11. An arrow from 5 runs down under Part II, left under Part III, up the left edge of the figure "
+       "outside the arrow from 8, and into 12.")
 
 
 @figure("n7-front-chapter-graph", size=(FULL, 3.1), alt=ALT)
@@ -131,17 +140,16 @@ def chapter_graph(c):
     for a, b in ARROWS:
         (ax0, ay0, ax1, ay1), (bx0, by0, bx1, by1) = BOX[a], BOX[b]
         (ax, ay), (bx, by) = AT[a], AT[b]
-        if (a, b) == (8, 11):   # up the right side of Part III, clear of Chapters 9 and 10
-            x = FRAME["III"][2] + 0.5
-            c.polyline([(ax1 + g, ay), (x, ay), (x, by), (bx1 + g, by)], width=0.6, arrow="->")
-        elif (a, b) == (5, 12):   # straight up, to the left of Chapter 7
-            c.arrow((2.3, ay1 + g), (2.3, by0 - g), width=0.6)
-        elif (a, b) == (3, 4):
-            c.arrow((ax0 + 0.4, ay1 + g), (bx1 - 0.4, by0 - g), width=0.6)
-        elif (a, b) == (7, 9):
-            c.arrow((ax1 + g, ay - 0.2), (bx0 - g, by + 0.2), width=0.6)
-        elif (a, b) == (7, 11):
-            c.arrow((ax1 - 0.6, ay1 + g), (bx0 - g, by - 0.2), width=0.6)
+        if (a, b) == (8, 11):   # up the left side of Part III, right under Part IV, up into 11
+            x = bx0 + 0.6
+            c.polyline([(ax0 - g, ay), (OUT8, ay), (OUT8, HIGH), (x, HIGH), (x, by0 - g)], width=0.6, arrow="->")
+        elif (a, b) == (5, 12):   # down under Part II, left under Part III, up the left edge, outside 8 to 11
+            c.polyline([(DOWN5, ay0 - g), (DOWN5, LOW), (OUT5, LOW), (OUT5, by), (bx0 - g, by)], width=0.6,
+                       arrow="->")
+        elif (a, b) == (3, 4):   # straight up into the middle of 4
+            c.arrow((bx, ay1 + g), (bx, by0 - g), width=0.6)
+        elif (a, b) in ((5, 8), (7, 9)):   # down to the left, across the gap between Parts II and III
+            c.arrow((ax0 - g, ay - 0.2), (bx1 + g, by + 0.2), width=0.6)
         elif ay == by:   # along a row, left to right
             c.arrow((ax1 + g, ay), (bx0 - g, by), width=0.6)
         elif ax == bx:   # up a column

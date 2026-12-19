@@ -6,7 +6,7 @@ You can now compute norms of functions and operators, and decide whether a norme
 
 ## N8 Fourier Analysis
 
-Chapter 2 expanded a function of $L^2[0, 1]$ in an orthonormal basis, and Chapter 12 built the distributions. N8 takes both further. It proves Plancherel's theorem, which says that the Fourier transform is a unitary map of $L^2(\mathbb{R}^n)$. It extends the transform to the tempered distributions, a smaller class than the distributions of Chapter 12. It also builds the Pontryagin duality of locally compact abelian groups, which the Gelfand transform of $\ell^1(\mathbb{Z})$ in Chapter 11 begins. It needs N5 Complex Analysis as well as this book.
+Chapter 2 expanded a function in an orthonormal basis, and Chapter 12 built the distributions. N8 takes both further. It proves Plancherel's theorem, which says that the Fourier transform is a unitary map of $L^2(\mathbb{R}^n)$. It extends the transform to the tempered distributions, a smaller class than the distributions of Chapter 12. It also builds the Pontryagin duality of locally compact abelian groups, which the Gelfand transform of $\ell^1(\mathbb{Z})$ in Chapter 11 begins. It needs N5 Complex Analysis as well as this book.
 
 ## N12 Spectral Theory
 
@@ -22,7 +22,7 @@ Section 12.8 showed that the holomorphic functions on an open set of $\mathbb{C}
 
 ## N16 Ergodic Theory
 
-Section 7.5 found an invariant probability measure for each continuous map of a compact metric space, and Section 4.7 built the Banach limits. N16 studies the systems that keep a measure. It proves the mean ergodic theorem in a Hilbert space and the pointwise ergodic theorem, and it ends with Szemerédi's theorem on arithmetic progressions. It needs N10 Dynamical Systems and P3 Probability Theory as well.
+Section 7.5 found an invariant probability measure for each continuous map of a compact metric space, and Section 4.7 built the Banach limits. N16 studies the systems that keep a measure. It proves the mean ergodic theorem in a Hilbert space and the pointwise ergodic theorem, and its milestone is Szemerédi's theorem on arithmetic progressions. It needs N10 Dynamical Systems and P3 Probability Theory as well.
 
 ## N20 Geometric Measure Theory
 
@@ -46,4 +46,4 @@ Three books outside the closure meet this one in its Link sections. N4 Ordinary 
 
 ## Books
 
-Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, covers Chapters 1 to 10 at the same level and goes on to Sobolev spaces and elliptic equations. Rudin, Functional Analysis, starts from topological vector spaces and treats the distributions, the Fourier transform, Banach algebras and the spectral theory of operators on a Hilbert space. Lax, Functional Analysis, covers the same ground as this book and much more, with many uses in analysis and differential equations.
+Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, covers most of Chapters 1 to 10 at the same level and goes on to Sobolev spaces and elliptic equations. Rudin, Functional Analysis, starts from topological vector spaces and treats the distributions, the Fourier transform, Banach algebras and the spectral theory of operators on a Hilbert space. Lax, Functional Analysis, covers the same ground as this book and much more, with many uses in analysis and differential equations.
