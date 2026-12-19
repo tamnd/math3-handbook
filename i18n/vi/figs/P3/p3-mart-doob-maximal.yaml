@@ -1,0 +1,5 @@
+# The labels of figs/P3/p3-mart-doob-maximal.py in Vietnamese.
+'(a)~one path': '(a)~một quỹ đạo'
+'$\text{Doob}$': '$\text{Doob}$'
+'$\text{Kolmogorov}$': '$\text{Kolmogorov}$'
+'(b)~$\mathbb{P}(\max_{k \le 100} \lvert S_k \rvert \ge l)$ and two bounds': '(b)~$\mathbb{P}(\max_{k \le 100} \lvert S_k \rvert \ge l)$ và hai cận'

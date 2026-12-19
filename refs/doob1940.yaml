@@ -1,0 +1,11 @@
+key: doob1940
+type: article
+authors: [J. L. Doob]
+title: Regularity properties of certain families of chance variables
+journal: Transactions of the American Mathematical Society
+volume: 47
+year: 1940
+pages: 455-486
+doi: 10.1090/S0002-9947-1940-0002052-6
+open: false
+note: Proves the first convergence theorems for the families that Doob later called martingales.

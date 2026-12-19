@@ -1,0 +1,5 @@
+title: Martingales
+budget: 32
+concepts: [filtration, adapted-process, martingale, submartingale, supermartingale, predictable-process, martingale-transform, stopping-time, stopping-time-sigma-algebra, stopped-process, optional-stopping-theorem, doob-decomposition, doob-maximal-inequality, doob-lp-inequality, azuma-hoeffding-inequality]
+figures: [p3-mart-opening, p3-mart-doubling, p3-mart-filtration, p3-mart-ruin, p3-mart-abracadabra, p3-mart-exit-time, p3-mart-doob-maximal, p3-mart-azuma]
+sources: [levy1937, ville1939, doob1940, doob1953, wald1944, hoeffding1963, azuma1967, li1980, guibasodlyzko1981, shamirspencer1987, chvatalsankoff1975, alon2016, williams1991, durrett2019, mathlib2026]

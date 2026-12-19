@@ -1,0 +1,8 @@
+key: levy1937
+type: book
+authors: [Paul Lévy]
+title: Théorie de l'addition des variables aléatoires
+publisher: Gauthier-Villars
+year: 1937
+open: false
+note: Studies sums of dependent variables whose conditional mean, given the past terms, is zero, the condition that defines a martingale.

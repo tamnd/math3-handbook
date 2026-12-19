@@ -42,7 +42,7 @@ For each rational $q$, choose a version of $\mathbb{P}(X \le q \mid Y)$ with val
 2. $g_{q + 1/n}(Y) \to g_q(Y)$ as $n \to \infty$;
 3. $g_{-n}(Y) \to 0$ and $g_n(Y) \to 1$ as $n \to \infty$.
 
-For part 2 the indicators of $\{X \le q + 1/n\}$ decrease to that of $\{X \le q\}$, and dominated convergence applies. Part 3 is similar. These are countably many conditions. Let $N \in \mathcal{E}$ be the set of $y$ where one of the inequalities $g_q(y) \le g_r(y)$ or one of the limits fails. It is measurable, since each condition is a measurable condition on countably many measurable functions, and $\mathbb{P}_Y(N) = 0$.
+For part 2 the indicators of $\{X \le q + 1/n\}$ decrease to that of $\{X \le q\}$, and conditional dominated convergence applies (@prop:cexp-convergence). Part 3 is similar. These are countably many conditions. Let $N \in \mathcal{E}$ be the set of $y$ where one of the inequalities $g_q(y) \le g_r(y)$ or one of the limits fails. It is measurable, since each condition is a measurable condition on countably many measurable functions, and $\mathbb{P}_Y(N) = 0$.
 
 For $y \notin N$ put $F(y, x) = \inf_{q > x} g_q(y)$. By the three conditions, $F(y, \cdot)$ is nondecreasing, right-continuous, and tends to $0$ and $1$ at $-\infty$ and $\infty$. So by N6, @thm:omeas-stieltjes it is the distribution function of a unique law $\kappa(y, \cdot)$. For $y \in N$ let $\kappa(y, \cdot)$ be the point mass at $0$.
 
@@ -59,7 +59,7 @@ A regular conditional law lets us compute every expectation of $(X, Y)$ in two s
 
 ::: theorem thm:cexp-disintegration (Disintegration)
 Let $\kappa$ be a regular conditional law of $X$ given $Y$, and let $f \colon E \times D \to \mathbb{R}$ be measurable for $\mathcal{E} \otimes \mathcal{D}$. If $f \ge 0$ or $f(Y, X)$ is integrable, then
-$$ \mathbb{E}[f(Y, X)] = \int_E \int_D f(y, x) \, \kappa(y, dx) \, \mathbb{P}_Y(dy) , $$ {#eq:cexp-disintegration}
+$$ \mathbb{E}[f(Y, X)] = \int_E \int_D f(y, x) \, \kappa(y, dx) \, \mathbb{P}_Y(dy) . $$ {#eq:cexp-disintegration}
 If $f(Y, X)$ is integrable, then $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$, with $h(y) = \int_D f(y, x) \, \kappa(y, dx)$ where $\int_D \lvert f(y, x) \rvert \, \kappa(y, dx) < \infty$ and $h(y) = 0$ on the rest of $E$, a $\mathbb{P}_Y$-null set.
 :::
 

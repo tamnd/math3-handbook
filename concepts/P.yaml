@@ -2579,3 +2579,118 @@
     vi: phép phân rã độ đo
   home: P3/09-conditional-expectations/06-cexp-regular
   prerequisites: [regular-conditional-distribution, product-measure]
+
+# P3 Probability Theory, Chapter 10
+- id: filtration
+  term:
+    en: filtration
+    vi: bộ lọc
+  forms:
+    en: [filtrations]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [sigma-algebra]
+  mathlib: MeasureTheory.Filtration
+- id: adapted-process
+  term:
+    en: adapted
+    vi: thích nghi
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [filtration, random-variable]
+- id: martingale
+  term:
+    en: martingale
+    vi: martingale
+  forms:
+    en: [martingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [adapted-process, conditional-expectation-sigma-algebra]
+  mathlib: MeasureTheory.Martingale
+- id: submartingale
+  term:
+    en: submartingale
+    vi: martingale dưới
+  forms:
+    en: [submartingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [martingale]
+  mathlib: MeasureTheory.Submartingale
+- id: supermartingale
+  term:
+    en: supermartingale
+    vi: martingale trên
+  forms:
+    en: [supermartingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [martingale]
+  mathlib: MeasureTheory.Supermartingale
+- id: predictable-process
+  term:
+    en: predictable
+    vi: khả đoán
+  home: P3/10-martingales/03-mart-transforms
+  prerequisites: [filtration]
+- id: martingale-transform
+  term:
+    en: martingale transform
+    vi: phép biến đổi martingale
+  forms:
+    en: [martingale transforms]
+  home: P3/10-martingales/03-mart-transforms
+  prerequisites: [martingale, predictable-process]
+- id: stopping-time
+  term:
+    en: stopping time
+    vi: thời điểm dừng
+  forms:
+    en: [stopping times]
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [filtration]
+  mathlib: MeasureTheory.IsStoppingTime
+- id: stopping-time-sigma-algebra
+  term:
+    en: σ-algebra of the past
+    vi: σ-đại số của quá khứ
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [stopping-time, sigma-algebra]
+  mathlib: MeasureTheory.IsStoppingTime.measurableSpace
+- id: stopped-process
+  term:
+    en: stopped process
+    vi: quá trình dừng
+  forms:
+    en: [stopped processes]
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [stopping-time, adapted-process]
+  mathlib: MeasureTheory.stoppedProcess
+- id: optional-stopping-theorem
+  term:
+    en: optional stopping theorem
+    vi: định lý dừng tùy chọn
+  home: P3/10-martingales/05-mart-optional-stopping
+  prerequisites: [martingale, stopping-time]
+- id: doob-decomposition
+  term:
+    en: Doob decomposition
+    vi: phân tích Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [martingale, predictable-process]
+  mathlib: MeasureTheory.martingalePart
+- id: doob-maximal-inequality
+  term:
+    en: Doob's maximal inequality
+    vi: bất đẳng thức cực đại Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [submartingale, kolmogorov-maximal-inequality]
+  mathlib: MeasureTheory.maximal_ineq
+- id: doob-lp-inequality
+  term:
+    en: Doob's $L^p$ inequality
+    vi: bất đẳng thức $L^p$ của Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [doob-maximal-inequality]
+- id: azuma-hoeffding-inequality
+  term:
+    en: Azuma-Hoeffding inequality
+    vi: bất đẳng thức Azuma-Hoeffding
+  home: P3/10-martingales/08-mart-azuma
+  prerequisites: [martingale]
