@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="183.33pt" viewBox="0 0 301.87 183.33">
 <!-- figure s24-con-hyperbola from figs/S24/s24-con-hyperbola.py, function hyperbola; fig:con-hyperbola -->
-<metadata id="m3-figure">{"name": "s24-con-hyperbola", "source": "figs/S24/s24-con-hyperbola.py", "function": "hyperbola", "labels": ["fig:con-hyperbola"], "sha256": "b96ccb6cff5669eec995c37306db5f232699759000dc52d8083aff59cda914fb", "alt": "Axes with x from -6 to 6 and y from -3.5 to 3.5. A hyperbola with two branches opening left and right, with vertices at (-2, 0) and (2, 0). Dashed asymptotes y = 0.75x and y = -0.75x through the origin pass through the corners of a dashed box from (-2, -1.5) to (2, 1.5). The foci are dots at (-2.5, 0) and (2.5, 0). A point P on the upper right branch is joined to both foci."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-hyperbola", "source": "figs/S24/s24-con-hyperbola.py", "function": "hyperbola", "labels": ["fig:con-hyperbola"], "sha256": "45b6fb8d80cf17115217a7574c4e310d64c33a8f77fdfd0109ea3f0a781dce42", "alt": "Axes with x from -6 to 6 and y from -3.5 to 3.5. A hyperbola with two branches opening left and right, with vertices at (-2, 0) and (2, 0). Dashed asymptotes y = 0.75x and y = -0.75x through the origin pass through the corners of a dashed box from (-2, -1.5) to (2, 1.5). The foci are dots at (-2.5, 0) and (2.5, 0). A point P on the upper right branch is joined to both foci."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,7 +84,7 @@
 <use xlink:href="#glyph-0-1" x="138.752" y="9.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="139.46" y="102.958"/>
+<use xlink:href="#glyph-1-0" x="150.538" y="105.585"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-2" x="75.263" y="104.392"/>

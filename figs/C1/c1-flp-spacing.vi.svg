@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.84pt" height="154.3pt" viewBox="0 0 375.84 154.3">
 <!-- figure c1-flp-spacing from figs/C1/c1-flp-spacing.py, function spacing; fig:flp-spacing -->
-<metadata id="m3-figure">{"name": "c1-flp-spacing", "source": "figs/C1/c1-flp-spacing.py", "function": "spacing", "labels": ["fig:flp-spacing"], "sha256": "0fb5ef6ab0761b66d7559a149ed435558edc57a9939b2714791389b125ad2855", "alt": "Two plots. (a) The gap after x for x from 1/4 to 16, with both axes in powers of 2: a staircase with six flat steps, each step one power of 2 higher than the last. (b) The gap for the whole range of double precision, with both axes in powers of 10 from 10^-324 to 10^308: a flat piece at 2^-1074 for the subnormal numbers, then a straight line of slope 1 that ends near 10^292."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-spacing", "source": "figs/C1/c1-flp-spacing.py", "function": "spacing", "labels": ["fig:flp-spacing"], "sha256": "82a0918848eb66b8bea493185d285bf647250968ada7acdc4d892b25335bbf83", "alt": "Two plots. (a) The gap after x for x from 1/4 to 16, with both axes in powers of 2: a staircase with six flat steps, each step one power of 2 higher than the last. (b) The gap for the whole range of double precision, with both axes in powers of 10 from 10^-324 to 10^308: a flat piece at 2^-1074 for the subnormal numbers, then a straight line of slope 1 that ends near 10^292."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -416,6 +416,7 @@
 <use xlink:href="#glyph-3-3" x="217.134" y="19.889"/>
 <use xlink:href="#glyph-3-3" x="219.901" y="19.889"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 255.45 111.24 L 235.35 111.24 C 234.8 111.24 234.36 111.69 234.36 112.23 L 234.36 119.87 C 234.36 120.42 234.8 120.86 235.35 120.86 L 255.45 120.86 C 256 120.86 256.45 120.42 256.45 119.87 L 256.45 112.23 C 256.45 111.69 256 111.24 255.45 111.24 Z M 255.45 111.24 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-2-0" x="235.848" y="119.361"/>
 </g>

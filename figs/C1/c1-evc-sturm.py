@@ -37,7 +37,9 @@ ALT = ("A staircase plot of the Sturm count nu(x) from 0 to 6 against x from -3 
 
 @figure("c1-evc-sturm", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def plot(c):
-    c.axes(-3.2, 6.2, -2.9, 6.6, xlabel="x", ylabel="\\nu(x)", xticks=[-3, -2, -1, 0, 1, 2, 3, 4, 5, 6],
+    # The name x goes right of the arrow, clear of the tick label 6.
+    c.label((6.3, 0), "x", pos="right", gap=2)
+    c.axes(-3.2, 6.2, -2.9, 6.6, xlabel="", ylabel="\\nu(x)", xticks=[-3, -2, -1, 0, 1, 2, 3, 4, 5, 6],
            yticks=[1, 2, 3, 4, 5, 6], xticklabels=["-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6"],
            yticklabels=["1", "2", "3", "4", "5", "6"], origin=(-3.2, 0), zero="", grid=False, over=0.1)
     for k in range(1, 7):

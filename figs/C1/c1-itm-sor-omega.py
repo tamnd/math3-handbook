@@ -42,6 +42,6 @@ def sor_omega(c):
         c.point(p, r=1.6, color="ink")
     c.segment((W0, 0), (W0, W0 - 1), color="accent", width=0.7, dash="dashed")
     c.point((W0, W0 - 1), r=2.0, color="accent")
-    c.label((W0, 0.02), "\\omega_{\\mathrm{opt}}", pos="left", color="accent", size="footnotesize", gap=3)
+    c.label((W0, 0.06), "\\omega_{\\mathrm{opt}}", pos="left", color="accent", size="footnotesize", gap=3)
     c.point((1, young_radius(MU, 1)), r=2.0, color="ink", hollow=True)
     c.label((1, young_radius(MU, 1)), "Gauss-Seidel", pos="below left", math=False, size="footnotesize", gap=3)

@@ -32,13 +32,15 @@ def general(a, b):
     a.curve([(2 + 3 * math.cos(t / 60 * math.pi), -1 + 2 * math.sin(t / 60 * math.pi)) for t in range(121)])
     a.point((2, -1), "(2, -1)", pos="below", color="ink")
     a.caption = "an ellipse"
-    b.axes(-5, 7, -4, 2, xticks=[], yticks=[])
+    b.axes(-5, 7, -4, 2, xticks=[], yticks=[], zero="")
+    b.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)   # off the asymptote under the origin
     for s in (1, -1):
         b.segment((-5, -1 - s * 3), (7, -1 + s * 3), color="muted", dash="dashed")
     ts = [-1.25 + 2.5 * i / 100 for i in range(101)]
     for s in (1, -1):
         b.curve([(1 + s * 2 * math.cosh(t), -1 + math.sinh(t)) for t in ts])
-    b.point((1, -1), "(1, -1)", pos="below", color="ink")
+    b.point((1, -1), color="ink")
+    b.label((1, -1), "(1, -1)", pos=-78, gap=13)   # down in the gap between the asymptotes
     b.point((-1, -1), color="ink")
     b.point((3, -1), color="ink")
     b.caption = "a hyperbola"

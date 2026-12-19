@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.01pt" height="159.73pt" viewBox="0 0 375.01 159.73">
 <!-- figure c1-qdr-opening from figs/C1/c1-qdr-opening.py, function opening; fig:qdr-opening -->
-<metadata id="m3-figure">{"name": "c1-qdr-opening", "source": "figs/C1/c1-qdr-opening.py", "function": "opening", "labels": ["fig:qdr-opening"], "sha256": "09067d898cb28601eadc92239a7519a5ffc549025d09f61ac860feb9b573bca1", "alt": "A plot of the error against the step h, both on scales of powers of ten, h from 10^-16 on the left to 1 on the right. The forward difference (black) and the central difference (dashed) form V shapes: going left from h = 1 their errors fall along straight lines, reach a bottom near h = 10^-8 and h = 10^-5, and rise again to about 1 at h = 10^-16. The complex step (accent) falls with the central difference down to 10^-16 and stays there for all smaller h."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-opening", "source": "figs/C1/c1-qdr-opening.py", "function": "opening", "labels": ["fig:qdr-opening"], "sha256": "e77df823876a90a90736ff5c498afae724f4059a3bc69392eb34ad7b1366c637", "alt": "A plot of the error against the step h, both on scales of powers of ten, h from 10^-16 on the left to 1 on the right. The forward difference (black) and the central difference (dashed) form V shapes: going left from h = 1 their errors fall along straight lines, reach a bottom near h = 10^-8 and h = 10^-5, and rise again to about 1 at h = 10^-16. The complex step (accent) falls with the central difference down to 10^-16 and stays there for all smaller h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -316,29 +316,29 @@
 <use xlink:href="#glyph-3-5" x="281.445" y="34.615"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="206.904" y="110.989"/>
-<use xlink:href="#glyph-3-7" x="210.306" y="110.989"/>
-<use xlink:href="#glyph-3-8" x="213.859" y="110.989"/>
-<use xlink:href="#glyph-3-9" x="218.168" y="110.989"/>
-<use xlink:href="#glyph-3-2" x="220.68" y="110.989"/>
-<use xlink:href="#glyph-3-4" x="223.637" y="110.989"/>
-<use xlink:href="#glyph-3-10" x="227.269" y="110.989"/>
+<use xlink:href="#glyph-3-6" x="200.797" y="110.989"/>
+<use xlink:href="#glyph-3-7" x="204.199" y="110.989"/>
+<use xlink:href="#glyph-3-8" x="207.752" y="110.989"/>
+<use xlink:href="#glyph-3-9" x="212.061" y="110.989"/>
+<use xlink:href="#glyph-3-2" x="214.573" y="110.989"/>
+<use xlink:href="#glyph-3-4" x="217.53" y="110.989"/>
+<use xlink:href="#glyph-3-10" x="221.162" y="110.989"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-6" x="105.383" y="138.426"/>
-<use xlink:href="#glyph-3-1" x="108.786" y="138.426"/>
-<use xlink:href="#glyph-3-11" x="112.792" y="138.426"/>
-<use xlink:href="#glyph-3-12" x="119.072" y="138.426"/>
-<use xlink:href="#glyph-3-10" x="123.197" y="138.426"/>
-<use xlink:href="#glyph-3-7" x="125.296" y="138.426"/>
+<use xlink:href="#glyph-3-6" x="64.728" y="138.426"/>
+<use xlink:href="#glyph-3-1" x="68.13" y="138.426"/>
+<use xlink:href="#glyph-3-11" x="72.137" y="138.426"/>
+<use xlink:href="#glyph-3-12" x="78.416" y="138.426"/>
+<use xlink:href="#glyph-3-10" x="82.542" y="138.426"/>
+<use xlink:href="#glyph-3-7" x="84.641" y="138.426"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-13" x="128.802" y="138.426"/>
+<use xlink:href="#glyph-3-13" x="88.146" y="138.426"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-14" x="134.676" y="138.426"/>
-<use xlink:href="#glyph-3-9" x="137.776" y="138.426"/>
-<use xlink:href="#glyph-3-7" x="140.288" y="138.426"/>
-<use xlink:href="#glyph-3-12" x="143.841" y="138.426"/>
+<use xlink:href="#glyph-3-14" x="94.021" y="138.426"/>
+<use xlink:href="#glyph-3-9" x="97.121" y="138.426"/>
+<use xlink:href="#glyph-3-7" x="99.633" y="138.426"/>
+<use xlink:href="#glyph-3-12" x="103.186" y="138.426"/>
 </g>
 </svg>

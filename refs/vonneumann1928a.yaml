@@ -1,0 +1,12 @@
+key: vonneumann1928a
+type: article
+authors: [John von Neumann]
+title: Zur Theorie der Gesellschaftsspiele
+journal: Mathematische Annalen
+volume: 100
+number: 1
+year: 1928
+pages: 295-320
+doi: 10.1007/BF01448847
+open: false
+note: In German. Proves the minimax theorem for two-person zero-sum games with mixed strategies, the start of game theory.

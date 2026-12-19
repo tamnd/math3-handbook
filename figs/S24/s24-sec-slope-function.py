@@ -27,7 +27,8 @@ ALT = ("Two panels, one above the other, with the same x-axis from -2 to 2. Abov
 
 @figure("s24-sec-slope-function", size=(WIDE, 3.5), panels=2, cols=1, aspect="auto", alt=ALT)
 def slope_function(a, b):
-    a.axes(-2.2, 2.2, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, 2])
+    a.axes(-2.2, 2.2, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, 2], xticklabels=["-2", "-1", "", "2"])
+    a.label((1, 0), "1", pos="above", size="footnotesize")   # off the dotted line
     a.function(f, -2.1, 2.1)
     for x0 in (-1, 1):
         a.segment((x0 - 0.45, f(x0)), (x0 + 0.45, f(x0)), color="ink", dash="dashed", width=0.9)

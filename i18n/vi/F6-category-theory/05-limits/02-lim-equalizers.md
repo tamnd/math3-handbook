@@ -1,7 +1,7 @@
 ---
 title: Bộ cân bằng và bộ đối cân bằng
 source: content/F6-category-theory/05-limits/02-lim-equalizers.md
-source_hash: "8a5d401e"
+source_hash: "d8655129"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Một bộ đối cân bằng là một thương. Trong mỗi phạm trù của 
 
 Trong @fig:lim-equalizer, các cặp sinh là $f(x) \sim g(x)$ với $x = 0, \dots, 5$: đó là $0 \sim 0$, $1 \sim 3$, $2 \sim 2$, $3 \sim 1$, $0 \sim 0$ và $1 \sim 3$. Vậy các lớp là $\{0\}$, $\{1, 3\}$ và $\{2\}$, và $Q$ có ba phần tử.
 
-Sau đây là thêm một số bộ đối cân bằng. Trong $\mathsf{Ab}$, bộ đối cân bằng của $f, g \colon A \to B$ là $B / \operatorname{im}(f - g)$, vì mọi nhóm con của một nhóm abel đều chuẩn tắc. Chẳng hạn, bộ đối cân bằng của ánh xạ $n \mapsto m n$ và ánh xạ không $\mathbb{Z} \to \mathbb{Z}$ là $\mathbb{Z}/m$. Trong $\mathsf{Top}$, cho $f, g \colon \{\ast\} \to [0, 1]$ chọn các điểm $0$ và $1$. Bộ đối cân bằng của chúng dán hai đầu của đoạn thẳng lại với nhau, và cho ra đường tròn. Trong phạm trù của một tập sắp thứ tự bộ phận, hai cấu xạ song song luôn bằng nhau. Vậy một cặp $f = g \colon x \to y$ có bộ đối cân bằng $1_y$ và bộ cân bằng $1_x$. Bộ đối cân bằng trong một tập sắp thứ tự bộ phận không cho ta điều gì mới.
+Sau đây là thêm một số bộ đối cân bằng. Trong $\mathsf{Ab}$, bộ đối cân bằng của $f, g \colon A \to B$ là ánh xạ thương $B \to B / \operatorname{im}(f - g)$, vì mọi nhóm con của một nhóm abel đều chuẩn tắc. Chẳng hạn, bộ đối cân bằng của ánh xạ $n \mapsto m n$ và ánh xạ không $\mathbb{Z} \to \mathbb{Z}$ là ánh xạ thương $\mathbb{Z} \to \mathbb{Z}/m$. Trong $\mathsf{Top}$, cho $f, g \colon \{\ast\} \to [0, 1]$ chọn các điểm $0$ và $1$. Bộ đối cân bằng của chúng dán hai đầu của đoạn thẳng lại với nhau, và cho ra đường tròn. Trong phạm trù của một tập sắp thứ tự bộ phận, hai cấu xạ song song luôn bằng nhau. Vậy một cặp $f = g \colon x \to y$ có bộ đối cân bằng $1_y$ và bộ cân bằng $1_x$. Bộ đối cân bằng trong một tập sắp thứ tự bộ phận không cho ta điều gì mới.
 
 ## Bộ đối cân bằng bằng union-find
 

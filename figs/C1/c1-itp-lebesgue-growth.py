@@ -46,5 +46,5 @@ def growth(c):
     for n in NS:
         c.point((n, math.log10(LE[n])), r=1.2)
         c.point((n, math.log10(LC[n])), r=1.2, color="accent")
-    c.label((50, math.log10(LE[50])), r"\text{equispaced}", pos="left", size="footnotesize", gap=6)
+    c.label((50, math.log10(LE[50])), r"\text{equispaced}", pos="left", size="footnotesize", gap=6, halo=True)
     c.label((50, math.log10(LC[50])), r"\text{Chebyshev}", pos="above left", size="footnotesize", color="accent")

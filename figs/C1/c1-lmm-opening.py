@@ -35,7 +35,7 @@ ALT = ("A plot of the error against t from 0 to 1, with the error on a scale of 
 @figure("c1-lmm-opening", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def plot(c):
     logaxes(c, 0, 1, -8, 20, xlabel="t", ylabel="\\text{error}", xticks=[0, 0.25, 0.5, 0.75, 1], xlog=False,
-            xticklabels=["0", "0.25", "0.5", "0.75", "1"], yticks=[-8, -4, 0, 4, 8, 12, 16, 20], over=0.05)
+            xticklabels=["0", "0.25", "0.5", "0.75", "1"], yticks=[-8, -4, 0, 4, 8, 12, 16], over=0.05)
     for i, h in enumerate(HS):
         pts = [(t, math.log10(e)) for t, e in UN[h] if e > 1e-8]
         col = f"series{i + 1}"

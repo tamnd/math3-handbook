@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.77pt" height="175.84pt" viewBox="0 0 238.77 175.84">
 <!-- figure s24-pmc-secant from figs/S24/s24-pmc-secant.py, function secant; fig:pmc-secant -->
-<metadata id="m3-figure">{"name": "s24-pmc-secant", "source": "figs/S24/s24-pmc-secant.py", "function": "secant", "labels": ["fig:pmc-secant"], "sha256": "3f2bbbba804b1e7699ccc81b9b979e9c2db7f17d024c16a267db0a33d26d5b84", "alt": "The unit circle with a point P at the angle 0.6. Three thin chords from P to later points of the circle, and from P three thin arrows along these chords, each the chord divided by the time h = 1.2, 0.6 and 0.3. The arrows turn toward a thick arrow of length 1 along the tangent at P, at right angles to the radius."}</metadata>
+<metadata id="m3-figure">{"name": "s24-pmc-secant", "source": "figs/S24/s24-pmc-secant.py", "function": "secant", "labels": ["fig:pmc-secant"], "sha256": "45f9ef13d1b52b8645c7af655393a330ce44871995cca826f2395fecef40bcbe", "alt": "The unit circle with a point P at the angle 0.6. Three thin chords from P to later points of the circle, and from P three thin arrows along these chords, each the chord divided by the time h = 1.2, 0.6 and 0.3. The arrows turn toward a thick arrow of length 1 along the tangent at P, at right angles to the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,30 +100,30 @@
 <use xlink:href="#glyph-0-1" x="92.111" y="9.287"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-2" x="66.22" y="43.821"/>
-<use xlink:href="#glyph-0-3" x="69.409" y="43.821"/>
+<use xlink:href="#glyph-0-2" x="121.515" y="36.468"/>
+<use xlink:href="#glyph-0-3" x="124.704" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="76.706" y="43.821"/>
-<use xlink:href="#glyph-1-1" x="80.2" y="43.821"/>
-<use xlink:href="#glyph-1-2" x="82.627" y="43.821"/>
+<use xlink:href="#glyph-1-0" x="132.002" y="36.468"/>
+<use xlink:href="#glyph-1-1" x="135.495" y="36.468"/>
+<use xlink:href="#glyph-1-2" x="137.923" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-4" x="88.975" y="43.821"/>
+<use xlink:href="#glyph-0-4" x="144.271" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-5" x="91.69" y="43.821"/>
+<use xlink:href="#glyph-0-5" x="146.985" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-3" x="95.153" y="43.821"/>
-<use xlink:href="#glyph-1-4" x="98.987" y="43.821"/>
-<use xlink:href="#glyph-1-0" x="103.502" y="43.821"/>
+<use xlink:href="#glyph-1-3" x="150.449" y="36.468"/>
+<use xlink:href="#glyph-1-4" x="154.283" y="36.468"/>
+<use xlink:href="#glyph-1-0" x="158.797" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-4" x="108.489" y="43.821"/>
+<use xlink:href="#glyph-0-4" x="163.784" y="36.468"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-6" x="111.203" y="43.821"/>
+<use xlink:href="#glyph-0-6" x="166.498" y="36.468"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="162.691" y="101.963"/>

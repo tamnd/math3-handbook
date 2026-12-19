@@ -1,0 +1,10 @@
+key: platt1998
+type: report
+authors: [John C. Platt]
+title: "Sequential minimal optimization: a fast algorithm for training support vector machines"
+publisher: Microsoft Research
+number: MSR-TR-98-14
+year: 1998
+url: https://www.microsoft.com/en-us/research/publication/sequential-minimal-optimization-a-fast-algorithm-for-training-support-vector-machines/
+open: true
+note: Solves the dual of the support vector machine by changing two multipliers at a time, each step a formula, with rules for the choice of the pair.

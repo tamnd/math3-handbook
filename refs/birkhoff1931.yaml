@@ -1,0 +1,12 @@
+key: birkhoff1931
+type: article
+authors: [George D. Birkhoff]
+title: Proof of the ergodic theorem
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 17
+number: 12
+year: 1931
+pages: 656-660
+doi: 10.1073/pnas.17.12.656
+open: true
+note: The pointwise ergodic theorem, that the time averages of an integrable function along almost every orbit of a measure-preserving flow converge.

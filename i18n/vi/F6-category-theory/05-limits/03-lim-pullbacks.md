@@ -1,7 +1,7 @@
 ---
 title: Tích thớ và đối tích thớ
 source: content/F6-category-theory/05-limits/03-lim-pullbacks.md
-source_hash: "23406819"
+source_hash: "57fe6598"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Bổ đề dán. Trái: hai hình vuông đặt cạnh nhau, mỗi hình là m�
 
 Bổ đề cần hình vuông bên phải là một tích thớ. Cho $C = E = F$ là một điểm, và cho $B$ gồm hai điểm, với $b$ và $y$ là các ánh xạ duy nhất. Cho $A = D$ là một điểm, với $x$ là ánh xạ đồng nhất và $a$ là một trong hai ánh xạ đến $B$. Hình chữ nhật bên ngoài là một tích thớ, vì $D \times_F C$ là một điểm. Hình vuông bên trái thì không, vì $D \times_E B$ có hai điểm.
 
-Một ứng dụng đầu tiên của bổ đề: kéo lùi của một đơn cấu là một đơn cấu.
+Một ứng dụng đầu tiên của tích thớ: kéo lùi của một đơn cấu là một đơn cấu.
 
 ::: proposition prop:lim-mono-pullback (Tích thớ giữ nguyên đơn cấu)
 Cho $g \colon Y \to Z$ là một đơn cấu, cho $f \colon X \to Z$ là một cấu xạ bất kỳ, và cho $(P, p_1, p_2)$ là một tích thớ của $f$ và $g$. Khi đó $p_1 \colon P \to X$ là một đơn cấu.

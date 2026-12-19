@@ -1,7 +1,7 @@
 ---
 title: Tích và đối tích
 source: content/F6-category-theory/05-limits/01-lim-products.md
-source_hash: "fdddfb01"
+source_hash: "26551895"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Trong năm trường hợp đầu, tập nền của tích là tích của các 
 5. *Tập sắp thứ tự bộ phận.* Đối ngẫu với tích, một đối tích của $x$ và $y$ trong một tập sắp thứ tự bộ phận là một [[least-upper-bound|cận trên nhỏ nhất]] $x \vee y$. Trong tập các ước của $12$, đó là bội chung nhỏ nhất.
 :::
 
-Trong $\mathsf{Grp}$, tích và đối tích khác xa nhau. Nhóm $\mathbb{Z} \times \mathbb{Z}$ là nhóm abel. Nhóm $\mathbb{Z} \ast \mathbb{Z}$ là nhóm tự do trên hai phần tử sinh $a$ và $b$. Lý do là cả hai nhóm đều có tính chất: một đồng cấu đến $K$ là một cặp phần tử của $K$, và @thm:yon-unique làm cho chúng đẳng cấu. Vậy $ab \ne ba$ trong $\mathbb{Z} \ast \mathbb{Z}$. Nhóm $\mathbb{Z}/2 \ast \mathbb{Z}/2$ là vô hạn, mặc dù cả hai nhân tử đều hữu hạn. Cho $s(x) = -x$ và $t(x) = 1 - x$ tác động lên $\mathbb{Z}$. Cả hai đều có cấp $2$, nên mỗi ánh xạ cho một đồng cấu từ $\mathbb{Z}/2$ đến nhóm các song ánh của $\mathbb{Z}$, và $[s, t]$ là một đồng cấu từ $\mathbb{Z}/2 \ast \mathbb{Z}/2$ đến nhóm đó. Ảnh của tích hai phần tử sinh là $s \circ t \colon x \mapsto x - 1$, có cấp vô hạn. Vậy tích của các phần tử sinh cũng có cấp vô hạn trong $\mathbb{Z}/2 \ast \mathbb{Z}/2$.
+Trong $\mathsf{Grp}$, tích và đối tích khác xa nhau. Nhóm $\mathbb{Z} \times \mathbb{Z}$ là nhóm abel. Nhóm $\mathbb{Z} \ast \mathbb{Z}$ là nhóm tự do trên hai phần tử sinh $a$ và $b$. Lý do là $\mathbb{Z} \ast \mathbb{Z}$ và nhóm tự do trên $a$ và $b$ có cùng một tính chất: một đồng cấu từ mỗi nhóm đó đến $K$ là một cặp phần tử của $K$, và @thm:yon-unique làm cho chúng đẳng cấu. Vậy $ab \ne ba$ trong $\mathbb{Z} \ast \mathbb{Z}$. Nhóm $\mathbb{Z}/2 \ast \mathbb{Z}/2$ là vô hạn, mặc dù cả hai nhân tử đều hữu hạn. Cho $s(x) = -x$ và $t(x) = 1 - x$ tác động lên $\mathbb{Z}$. Cả hai đều có cấp $2$, nên mỗi ánh xạ cho một đồng cấu từ $\mathbb{Z}/2$ đến nhóm các song ánh của $\mathbb{Z}$, và $[s, t]$ là một đồng cấu từ $\mathbb{Z}/2 \ast \mathbb{Z}/2$ đến nhóm đó. Ảnh của tích hai phần tử sinh là $s \circ t \colon x \mapsto x - 1$, có cấp vô hạn. Vậy tích của các phần tử sinh cũng có cấp vô hạn trong $\mathbb{Z}/2 \ast \mathbb{Z}/2$.
 
 ## Một vật, hai vai trò
 

@@ -51,11 +51,11 @@ def plot(c):
     logaxes(c, 2, 6.5, -10, 1, xlabel="\\text{evaluations}", ylabel="\\text{error}", xticks=[2, 3, 4, 5, 6],
             yticks=[-10, -8, -6, -4, -2, 0], over=0.1)
     for i, (data, lab, pos) in enumerate(((EULER, "\\text{Euler}", "above"), (RK4, "\\text{RK4}", "right"),
-                                          (DP, "\\text{Dormand-Prince}", "below left"))):
+                                          (DP, "\\text{Dormand-Prince}", "right"))):
         col = f"series{i + 1}"
         pts = [(math.log10(n), math.log10(e)) for n, e in data]
         c.polyline(pts, color=col, width=1.0)
         for p in pts:
             c.point(p, r=1.1, color=col)
-        anchor = pts[len(pts) // 2] if i == 0 else pts[-2] if i == 1 else pts[7]
+        anchor = pts[len(pts) // 2] if i == 0 else pts[-2] if i == 1 else pts[-1]
         c.label(anchor, lab, pos=pos, size="footnotesize", color=col, gap=4)

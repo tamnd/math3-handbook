@@ -39,6 +39,7 @@ def secant(c):
         v = avg(h)
         c.arrow(P, (P[0] + v[0], P[1] + v[1]), color="muted", width=0.9)
     tv = (-math.sin(T), math.cos(T))
-    c.arrow(P, (P[0] + tv[0], P[1] + tv[1]), color="accent", width=1.8, label=r"(-\sin t, \cos t)", pos="left")
+    c.arrow(P, (P[0] + tv[0], P[1] + tv[1]), color="accent", width=1.8, label=r"(-\sin t, \cos t)",
+            pos="above right")   # right of the tip, clear of the y axis
     c.point(P, "P", pos="right", color="ink")
     c.label((math.cos(T + 1.2), math.sin(T + 1.2)), "h = 1.2", pos="above left", size="footnotesize", color="muted")

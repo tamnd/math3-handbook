@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="178.72pt" viewBox="0 0 302.15 178.72">
 <!-- figure s24-ieq-abs-band from figs/S24/s24-ieq-abs-band.py, function abs_band; fig:ieq-abs-band -->
-<metadata id="m3-figure">{"name": "s24-ieq-abs-band", "source": "figs/S24/s24-ieq-abs-band.py", "function": "abs_band", "labels": ["fig:ieq-abs-band"], "sha256": "ba90ecf1ce3f3080aafb9d54f1dfbc6a93d201e28ee1f00fd21f62c93cc02f06", "alt": "Axes with x from minus 2 to 5 and y from 0 to 7. The graph of y = |2x - 3| is a V with its tip at (3/2, 0). A dashed horizontal line y = 5 meets the V at (minus 1, 5) and (4, 5); dashed grey lines drop from these points to the x-axis. The x-axis is thick from minus 1 to 4, with filled dots at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "s24-ieq-abs-band", "source": "figs/S24/s24-ieq-abs-band.py", "function": "abs_band", "labels": ["fig:ieq-abs-band"], "sha256": "5c30348e0c9d352f63dca958a56bce6d96e58d23b693a1d2c39dca775c55e50f", "alt": "Axes with x from minus 2 to 5 and y from 0 to 7. The graph of y = |2x - 3| is a V with its tip at (3/2, 0). A dashed horizontal line y = 5 meets the V at (minus 1, 5) and (4, 5); dashed grey lines drop from these points to the x-axis. The x-axis is thick from minus 1 to 4, with filled dots at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,6 +72,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -57.15 L 262.41 -57.15 " transform="matrix(0.997, 0, 0, -0.997, -1.912, 2.347)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 46.18 -157.41 L 46.18 -57.15 " transform="matrix(0.997, 0, 0, -0.997, -1.912, 2.347)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 220.54 -157.41 L 220.54 -57.15 " transform="matrix(0.997, 0, 0, -0.997, -1.912, 2.347)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 81.04 -157.41 L 81.04 -57.15 " transform="matrix(0.997, 0, 0, -0.997, -1.912, 2.347)"/>
 <path fill="none" stroke-width="2.391" stroke="#892c96" stroke-miterlimit="10" d="M 46.18 -157.41 L 220.54 -157.41 " transform="matrix(0.997, 0, 0, -0.997, -1.912, 2.347)"/>
 <path fill="#892c96" d="M 46.52 159.32 C 46.52 158 45.45 156.93 44.14 156.93 C 42.82 156.93 41.75 158 41.75 159.32 C 41.75 160.63 42.82 161.7 44.14 161.7 C 45.45 161.7 46.52 160.63 46.52 159.32 Z M 46.52 159.32 "/>
 <path fill="#892c96" d="M 45.82 59.33 C 45.82 58.4 45.07 57.64 44.14 57.64 C 43.2 57.64 42.45 58.4 42.45 59.33 C 42.45 60.27 43.2 61.02 44.14 61.02 C 45.07 61.02 45.82 60.27 45.82 59.33 Z M 45.82 59.33 "/>
@@ -114,25 +115,25 @@
 <use xlink:href="#glyph-1-5" x="250.957" y="168.432"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="70.947" y="61.718"/>
+<use xlink:href="#glyph-1-5" x="71.682" y="55.72"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="211.42" y="21.31"/>
+<use xlink:href="#glyph-1-6" x="212.07" y="14.232"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="217.913" y="21.31"/>
+<use xlink:href="#glyph-1-7" x="218.563" y="14.232"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="225.273" y="21.31"/>
-<use xlink:href="#glyph-1-1" x="226.902" y="21.31"/>
-<use xlink:href="#glyph-1-9" x="230.598" y="21.31"/>
+<use xlink:href="#glyph-1-8" x="225.923" y="14.232"/>
+<use xlink:href="#glyph-1-1" x="227.552" y="14.232"/>
+<use xlink:href="#glyph-1-9" x="231.248" y="14.232"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="236.662" y="21.31"/>
+<use xlink:href="#glyph-1-0" x="237.312" y="14.232"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="243.584" y="21.31"/>
-<use xlink:href="#glyph-1-8" x="247.28" y="21.31"/>
+<use xlink:href="#glyph-1-3" x="244.234" y="14.232"/>
+<use xlink:href="#glyph-1-8" x="247.93" y="14.232"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="238.961" y="54.23"/>

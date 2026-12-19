@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "7dfbfd21"
+source_hash: "2923b857"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,11 +121,11 @@ Dòng `<nil>` là lỗi rỗng của hạng thức thứ nhất. Hai dòng cuố
 
 Theo phong cách Church một hạng thức mang các kiểu của các biến ràng buộc của nó, và @prop:stlc-unique-type ở mục sau chứng minh rằng nó có nhiều nhất một kiểu trong một ngữ cảnh cho trước. Theo phong cách Curry một hạng thức có thể có nhiều kiểu. Bản xóa kiểu $|M|$ của một hạng thức phong cách Church $M$ là hạng thức thuần với các kiểu bị bỏ đi: $|x| = x$, $|\lambda x{:}A.M| = \lambda x.|M|$ và $|M N| = |M|\,|N|$. Một phép suy dẫn theo phong cách Church trở thành một phép suy dẫn theo phong cách Curry khi mọi hạng thức trong nó bị xóa kiểu, vì các quy tắc tương ứng một đối một. Ngược lại, một phép suy dẫn phong cách Curry của $\Gamma \vdash P : A$ cho một hạng thức phong cách Church $M$ với $|M| = P$ và $\Gamma \vdash M : A$: hãy viết lên mỗi $\lambda x$ của $P$ kiểu mà quy tắc ${\to}\mathrm{I}$ của phép suy dẫn cho $x$. Vậy các phán đoán phong cách Curry là các bản xóa kiểu của các phán đoán phong cách Church.
 
+@fig:stlc-church-curry cho thấy một hạng thức theo cả hai phong cách. Hạng thức phong cách Curry có kiểu $\alpha \to \beta \to \alpha$, với các biến kiểu, và mọi kiểu mà nó có đều có dạng $A \to B \to A$. Lean làm việc theo phong cách Church: trong `fun (x : Nat) => x` kiểu của biến ràng buộc là một phần của hạng thức. Nhưng Lean cũng cho người dùng bỏ kiểu đi, như trong `fun x => x + 1`, và khi đó bộ tinh chế tìm ra kiểu, như @sec:stlc-inference làm cho các hạng thức phong cách Curry. Chương 5 thêm các kiểu $\forall \alpha.\,A$ cho phép một hạng thức phong cách Church đại diện cho mọi kiểu $A \to A$ của hàm đồng nhất cùng một lúc.
+
 ::: figure fig:stlc-church-curry {fig=f7-stlc-church-curry width=1.0}
 Một hạng thức theo hai phong cách. Trái: theo phong cách Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ có đúng một kiểu, $o \to (o \to o) \to o$. Phải: bản xóa kiểu $\lambda x.\lambda y.x$ của nó theo phong cách Curry có kiểu tổng quát nhất $\alpha \to \beta \to \alpha$, kiểu chính của nó theo nghĩa của @sec:stlc-inference, và mỗi kiểu của nó nhận được bằng cách đặt các kiểu vào chỗ $\alpha$ và $\beta$; kiểu Church ở bên trái là trường hợp $\alpha := o$, $\beta := o \to o$.
 :::
-
-@fig:stlc-church-curry cho thấy một hạng thức theo cả hai phong cách. Hạng thức phong cách Curry có kiểu $\alpha \to \beta \to \alpha$, với các biến kiểu, và mọi kiểu mà nó có đều có dạng $A \to B \to A$. Lean làm việc theo phong cách Church: trong `fun (x : Nat) => x` kiểu của biến ràng buộc là một phần của hạng thức. Nhưng Lean cũng cho người dùng bỏ kiểu đi, như trong `fun x => x + 1`, và khi đó bộ tinh chế tìm ra kiểu, như @sec:stlc-inference làm cho các hạng thức phong cách Curry. Chương 5 thêm các kiểu $\forall \alpha.\,A$ cho phép một hạng thức phong cách Church đại diện cho mọi kiểu $A \to A$ của hàm đồng nhất cùng một lúc.
 
 ## Tích và tổng
 

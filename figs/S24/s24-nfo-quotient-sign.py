@@ -19,7 +19,10 @@ ALT = ("The graph of y = (x - 1)/(x squared - 4) for x from minus 5 to 5, with d
 @figure("s24-nfo-quotient-sign", size=(WIDE, 2.8), aspect="auto", alt=ALT)
 def quotient_sign(c):
     c.view(-5.3, 5.5, -4.3, 4.4)
-    c.axes(-5, 5, -4, 4, xticks=[-4, -2, 1, 2, 4], yticks=[-2, 2])
+    c.axes(-5, 5, -4, 4, xticks=[-4, -2, 1, 2, 4], xticklabels=["", "", "1", "", "4"], yticks=[-2, 2])
+    # off the curve (above it at -4) and right of the dashed asymptotes
+    for x, pos in ((-4, "above"), (-2, "below right"), (2, "below right")):
+        c.label((x, 0), str(x), pos=pos, size="footnotesize", gap=2.6)
     for a in (-2, 2):
         c.segment((a, -4), (a, 4), color="muted", dash="dashed")
     c.function(q, -5, -2.02, n=300, ymax=4)

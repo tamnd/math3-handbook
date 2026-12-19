@@ -51,5 +51,5 @@ def spacing(a, b):
             yticks=[-300, -150, 0, 150, 300], over=25)
     b.segment(*SUBN, color="accent", width=style.CURVE)
     b.polyline(NORM, color="ink", width=style.CURVE)
-    b.label(SUBN[1], r"2^{-1074}", pos="right", size="footnotesize", color="accent")
+    b.label(SUBN[1], r"2^{-1074}", pos="right", size="footnotesize", color="accent", halo=True)
     b.caption = "the whole range"

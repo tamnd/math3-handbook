@@ -6,7 +6,7 @@ crosses its top at x = +-sqrt 3.
 """
 import math
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, fmt
 
 L = lambda x: 1 / (1 + math.exp(-x))
 xs = [k / 10 for k in range(-40, 41)]
@@ -21,11 +21,15 @@ ALT = ("Three small graphs. Left: a sine wave inside a shaded horizontal band fr
 @figure("s24-twf-bounded", size=(FULL, 1.8), panels=3, aspect="auto", alt=ALT)
 def bounded(a, b, c):
     for p, lo, hi in ((a, -1, 1), (b, 0, 1), (c, -3, 3)):
-        p.view(-4.5, 4.9, -3.6, 4.4)
+        p.view(-4.5, 5.3, -3.6, 4.4)
         p.region([(-4, lo), (4, lo), (4, hi), (-4, hi)], color="accent")
         p.segment((-4, lo), (4, lo), color="muted", dash="dashed", width=0.5)
         p.segment((-4, hi), (4, hi), color="muted", dash="dashed", width=0.5)
-        p.axes(-4, 4, -3.3, 3.9, xticks=[-2, 2], yticks=sorted({lo, hi} - {0}), zero="")
+        ys = sorted({lo, hi} - {0})
+        p.axes(-4, 4.4, -3.3, 3.9, xticks=[-2, 2], yticks=ys, yticklabels=[""] * len(ys), zero="")
+        for y in ys:   # off the dashed bound: outside the thin bands, inside the wide one (clear of the y)
+            out = (y > 0) == (p is not c)
+            p.label((0, y), fmt(y), pos="above left" if out else "below left", size="footnotesize", gap=2.6)
     a.function(math.sin, -4, 4, color="accent")
     a.caption = r"$y = \sin x$"
     b.function(L, -4, 4, color="accent")

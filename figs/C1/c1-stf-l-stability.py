@@ -45,7 +45,7 @@ def plot(c):
         pts = [(lx, math.log10(max(y, 1e-7))) for lx, y in zip(LX, v)]
         pts = [(a, max(b, -6)) for a, b in pts]
         c.polyline(pts, color=f"series{i + 1}", width=1.0, dash=SERIES_DASH[i])
-    c.label((0.33, -2.9), METHODS[0][0], pos="right", size="footnotesize", color="series1", gap=3)
+    c.label((0.33, -2.9), METHODS[0][0], pos="right", size="footnotesize", color="series1", gap=3, halo=True)
     c.label((1.7, -0.3), METHODS[1][0], pos="below right", size="footnotesize", color="series2", gap=3)
     c.label((3.0, -3.0), METHODS[2][0], pos="below left", size="footnotesize", color="series3", gap=3)
     c.label((2.5, -1.9), METHODS[3][0], pos="above right", size="footnotesize", color="series4", gap=4)

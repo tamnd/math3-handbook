@@ -20,7 +20,10 @@ ALT = ("An S-shaped curve rising from just above the x-axis on the left to just 
 @figure("s24-twf-logistic", size=(FULL * 0.85, 2.1), aspect="auto", alt=ALT)
 def logistic(c):
     c.view(-6.5, 7.2, -0.35, 1.55)
-    c.axes(-6, 6.3, 0, 1.25, xticks=[-6, -4, -2, 2, 4, 6], yticks=[0.5, 1], yticklabels=[r"\tfrac{1}{2}", "1"])
+    c.axes(-6, 6.3, 0, 1.25, xticks=[-6, -4, -2, 2, 4, 6], yticks=[0.5, 1], yticklabels=["", ""])
+    # The dashed line y = 1 runs through the place of its label, and both curves pass left of 1/2.
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
+    c.label((0, 0.5), r"\tfrac{1}{2}", pos="below right", size="footnotesize", gap=3)
     c.segment((-6, 1), (6.3, 1), color="muted", dash="dashed", width=0.5)
     c.function(math.exp, -6, math.log(1.25), color="muted", width=0.7)
     c.function(L, -6, 6.3, color="accent")

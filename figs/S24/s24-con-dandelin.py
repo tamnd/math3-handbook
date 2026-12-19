@@ -60,6 +60,7 @@ def dandelin(cv):
         xt = zt * K
         cv.segment((-xt, zt), (xt, zt), color="muted", dash="dashed")
     cv.segment(P1, P2, color="accent", width=1.8)
-    cv.point(F_LO, "F_1", pos="above left", color="accent")
-    cv.point(F_HI, "F_2", pos="below right", color="accent")
+    cv.point(F_LO, color="accent")
+    cv.label(F_LO, "F_1", pos=162, gap=9.5, color="accent")   # in the gap between the line and the large sphere
+    cv.point(F_HI, "F_2", pos="below", color="accent")
     cv.point((0, 0), "V", pos="below", color="ink")

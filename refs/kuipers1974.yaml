@@ -1,0 +1,9 @@
+key: kuipers1974
+type: book
+authors: [Lauwerens Kuipers, Harald Niederreiter]
+title: Uniform Distribution of Sequences
+publisher: Wiley
+address: New York
+year: 1974
+open: false
+note: The reference on equidistribution modulo 1, with Weyl's criterion, van der Corput's difference theorem, discrepancy and the inequality of Erdős and Turán.

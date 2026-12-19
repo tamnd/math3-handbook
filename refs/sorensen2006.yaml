@@ -1,0 +1,10 @@
+key: sorensen2006
+type: book
+authors: [Morten Heine Sørensen, Paweł Urzyczyn]
+title: Lectures on the Curry-Howard Isomorphism
+publisher: Elsevier
+series: Studies in Logic and the Foundations of Mathematics
+year: 2006
+isbn: 978-0-444-52077-7
+open: false
+note: A course on the correspondence of proofs and terms, with intuitionistic logic, Kripke models, normalization, the inhabitation problem and its complexity, classical logic and control operators, sequent calculus, System F and dependent types.

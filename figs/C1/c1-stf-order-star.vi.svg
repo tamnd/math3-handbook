@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="159.81pt" viewBox="0 0 301.87 159.81">
 <!-- figure c1-stf-order-star from figs/C1/c1-stf-order-star.py, function plot; fig:stf-order-star -->
-<metadata id="m3-figure">{"name": "c1-stf-order-star", "source": "figs/C1/c1-stf-order-star.py", "function": "plot", "labels": ["fig:stf-order-star"], "sha256": "926dc64f1a012b13382fe83c2f54c0677f1fcae490bf53d5150fa68bc09e5e4d", "alt": "Two panels of the complex plane from -4 to 4 each way, with the set where |R(z)| &gt; |e^z| shaded. Panel (a), the trapezoidal rule: the left half plane is shaded except one white petal along the negative real axis from 0 to -2.4, and the right half plane is white except one shaded petal along the positive real axis from 0 to 2.4, around the pole 2. With the four quarter parts, six sectors meet at 0. The imaginary axis is the border, and nothing shaded crosses it. Panel (b), RK4: the plane is shaded except a white sector that opens to the right and four white petals at 0, two near the imaginary axis reaching about 2.8 up and down and two smaller ones to the left. Ten sectors meet at 0, and the shaded set crosses the imaginary axis above 2.8 and below -2.8."}</metadata>
+<metadata id="m3-figure">{"name": "c1-stf-order-star", "source": "figs/C1/c1-stf-order-star.py", "function": "plot", "labels": ["fig:stf-order-star"], "sha256": "8bb3f7380d4ad8c59c309d05bc451dff8b62312ae935dc788cab0f34f28cadfb", "alt": "Two panels of the complex plane from -4 to 4 each way, with the set where |R(z)| &gt; |e^z| shaded. Panel (a), the trapezoidal rule: the left half plane is shaded except one white petal along the negative real axis from 0 to -2.4, and the right half plane is white except one shaded petal along the positive real axis from 0 to 2.4, around the pole 2. With the four quarter parts, six sectors meet at 0. The imaginary axis is the border, and nothing shaded crosses it. Panel (b), RK4: the plane is shaded except a white sector that opens to the right and four white petals at 0, two near the imaginary axis reaching about 2.8 up and down and two smaller ones to the left. Ten sectors meet at 0, and the shaded set crosses the imaginary axis above 2.8 and below -2.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,10 +126,12 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="62.036" y="11.139"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 40.72 75.2 L 30.86 75.2 C 30.31 75.2 29.87 75.65 29.87 76.2 L 29.87 82.06 C 29.87 82.61 30.31 83.06 30.86 83.06 L 40.72 83.06 C 41.27 83.06 41.71 82.61 41.71 82.06 L 41.71 76.2 C 41.71 75.65 41.27 75.2 40.72 75.2 Z M 40.72 75.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="31.361" y="81.55"/>
 <use xlink:href="#glyph-2-1" x="36.519" y="81.55"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 104.96 75.2 L 100.26 75.2 C 99.71 75.2 99.27 75.65 99.27 76.2 L 99.27 82.06 C 99.27 82.61 99.71 83.06 100.26 83.06 L 104.96 83.06 C 105.51 83.06 105.95 82.61 105.95 82.06 L 105.95 76.2 C 105.95 75.65 105.51 75.2 104.96 75.2 Z M 104.96 75.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="100.759" y="81.55"/>
 </g>
@@ -221,13 +223,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="222.062" y="11.139"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 200.75 75.2 L 190.89 75.2 C 190.34 75.2 189.89 75.65 189.89 76.2 L 189.89 82.06 C 189.89 82.61 190.34 83.06 190.89 83.06 L 200.75 83.06 C 201.29 83.06 201.74 82.61 201.74 82.06 L 201.74 76.2 C 201.74 75.65 201.29 75.2 200.75 75.2 Z M 200.75 75.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="191.387" y="81.55"/>
 <use xlink:href="#glyph-2-1" x="196.545" y="81.55"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 264.98 75.2 L 260.29 75.2 C 259.74 75.2 259.29 75.65 259.29 76.2 L 259.29 82.06 C 259.29 82.61 259.74 83.06 260.29 83.06 L 264.98 83.06 C 265.54 83.06 265.98 82.61 265.98 82.06 L 265.98 76.2 C 265.98 75.65 265.54 75.2 264.98 75.2 Z M 264.98 75.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="260.785" y="81.55"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 225.43 101.91 L 215.57 101.91 C 215.02 101.91 214.58 102.35 214.58 102.9 L 214.58 108.77 C 214.58 109.32 215.02 109.77 215.57 109.77 L 225.43 109.77 C 225.98 109.77 226.42 109.32 226.42 108.77 L 226.42 102.9 C 226.42 102.35 225.98 101.91 225.43 101.91 Z M 225.43 101.91 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="216.07" y="108.256"/>
 <use xlink:href="#glyph-2-1" x="221.228" y="108.256"/>

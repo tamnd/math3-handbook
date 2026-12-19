@@ -17,12 +17,16 @@ ALT = ("Axes with the distance a from 0 to 10 astronomical units across and the 
 
 @figure("s24-fit-opening", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def opening(c):
-    c.axes(0, 10.6, 0, 31, xlabel="a", ylabel="T", xticks=[2, 4, 6, 8, 10], yticks=[10, 20, 30], over=0.4)
+    c.axes(0, 10.6, 0, 33, xlabel="a", ylabel="T", xticks=[2, 4, 6, 8, 10], yticks=[10, 20, 30], over=0.4)
     c.curve([(x / 50, (x / 50) ** 1.5) for x in range(0, 521)], color="muted", width=0.5, dash="dashed")
     pos = {"Mercury": "below right", "Venus": "below right", "Earth": "right", "Mars": "right",
-           "Jupiter": "below right", "Saturn": "left"}
+           "Jupiter": "below right", "Saturn": "above left"}
     for name, a, T in PLANETS:
         c.point((a, T), color="accent", r=1.9)
         if name not in ("Mercury", "Venus", "Earth"):
-            c.label((a, T), name, pos=pos[name], size="footnotesize", math=False)
-    c.label((0.7, 0.6), "Mercury, Venus, Earth", pos="above", size="footnotesize", math=False, gap=12)
+            if name == "Mars":   # under the rising curve, clear of the x axis
+                c.label((a, T), name, pos=-15, size="footnotesize", math=False, gap=5)
+            else:
+                c.label((a, T), name, pos=pos[name], size="footnotesize", math=False)
+    # High enough that the long Vietnamese form clears the y axis and the curve.
+    c.label((2.0, 0.6), "Mercury, Venus, Earth", pos="above", size="footnotesize", math=False, gap=30)

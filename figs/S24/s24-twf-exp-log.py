@@ -20,12 +20,14 @@ ALT = ("The curve y = e to the x rises from just above the negative x-axis, cros
 @figure("s24-twf-exp-log", size=(WIDE * 0.75, 2.9), alt=ALT)
 def explog(c):
     c.view(-3.4, 4.9, -3.4, 4.9)
-    c.axes(-3, 4.4, -3, 4.4, xticks=[-2, -1, 2, 3, 4], yticks=[-2, -1, 2, 3, 4])
+    c.axes(-3, 4.4, -3, 4.4, xticks=[-2, -1, 2, 3, 4], yticks=[-2, -1, 2, 3, 4], zero="")
+    c.label((0, 0), "0", pos="above left", size="footnotesize")   # off the line y = x
     c.segment((-3, -3), (4, 4), color="muted", dash="dashed", width=0.5)
     c.function(math.exp, -3, math.log(4), color="accent")
     c.function(math.log, math.exp(-3), 4, n=400, color="ink", width=1.0)
     c.point((0, 1), "(0, 1)", pos="above left", size="footnotesize", color="accent")
-    c.point((1, 0), "(1, 0)", pos="below right", size="footnotesize")
+    c.point((1, 0), color="ink")
+    c.label((1, 0), "(1, 0)", pos=-60, size="footnotesize", gap=9)   # clear of the tick label 2
     c.point((1, E), "(1, e)", pos="left", size="footnotesize", color="accent")
     c.point((E, 1), "(e, 1)", pos="below right", size="footnotesize")
     c.label((math.log(4), 4), "y = e^x", pos="right", size="footnotesize", color="accent")

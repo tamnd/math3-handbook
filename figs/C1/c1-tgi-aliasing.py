@@ -33,5 +33,5 @@ def aliasing(c):
     c.curve([(float(x), float(math.cos(x))) for x in X], color="ink", width=style.CURVE)
     for x in XS:
         c.point((float(x), math.cos(x)), r=1.8)
-    c.label((2.0, math.cos(2.0)), r"\cos x", pos="below left", size="footnotesize", gap=3)
+    c.label((2.0, math.cos(2.0)), r"\cos x", pos="below left", size="footnotesize", gap=3, halo=True)
     c.label((4.55, 1.0), r"\cos 9x", pos="above", size="footnotesize", color="accent", gap=2)

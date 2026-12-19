@@ -20,7 +20,9 @@ ALT = ("The ellipse x squared over 25 plus y squared over 9 = 1 with the foci F1
 
 @figure("s24-fdx-ellipse-dir", size=(WIDE, 2.4), aspect="equal", alt=ALT)
 def edir(cv):
-    cv.axes(-7.2, 7.4, -3.6, 3.6, xticks=[-5, 5], yticks=[])
+    cv.axes(-7.2, 7.4, -3.6, 3.6, xticks=[-5, 5], xticklabels=["", ""], yticks=[])
+    cv.label((-5, 0), "-5", pos="below left", size="footnotesize", gap=2.6)   # outside the ellipse
+    cv.label((5, 0), "5", pos="below right", size="footnotesize", gap=2.6)
     cv.curve([(a * math.cos(s / 60 * math.pi), b * math.sin(s / 60 * math.pi)) for s in range(121)])
     for x in (-a / e, a / e):
         cv.segment((x, -3.4), (x, 3.4), color="ink", width=1.2)
@@ -28,7 +30,7 @@ def edir(cv):
     cv.segment(P, (a / e, P[1]), color="ink")
     cv.point((-c0, 0), "F_1", pos="below", color="accent")
     cv.point((c0, 0), "F_2", pos="below", color="accent")
-    cv.point(P, "P", pos="above left")
+    cv.point(P, "P", pos="above right")
     cv.point((a / e, P[1]), "Q", pos="right")
     cv.label((a / e, 3.4), "x = 25/4", pos="above", size="footnotesize")
     cv.label((-a / e, 3.4), "x = -25/4", pos="above", size="footnotesize")

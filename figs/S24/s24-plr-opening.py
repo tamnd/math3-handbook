@@ -35,8 +35,8 @@ ALT = ("A spiral of five turns about a centre O, growing from the distance 1.5 t
 def opening(c):
     n = 900
     c.curve([pt(T0 + (T1 - T0) * i / n) for i in range(n + 1)])
-    c.segment((0, 0), (7.0, 0), color="ink")
-    c.label((7.0, 0), r"\text{polar axis}", pos="below left", size="footnotesize")
+    c.segment((0, 0), (9.0, 0), color="ink")   # long enough that its name lies past the last turn
+    c.label((9.0, 0), r"\text{polar axis}", pos="below left", size="footnotesize")
     c.helper((0, 0), (7.0 * math.cos(RAY), 7.0 * math.sin(RAY)))
     for q in CROSS:
         c.point(q, r=1.4)
@@ -44,4 +44,5 @@ def opening(c):
     c.angle((0, 0), (1, 0), P, label=r"\theta", r=14)
     c.label((P[0] / 2, P[1] / 2), "r", pos="above left")
     c.point((0, 0), "O", pos="below left")
-    c.point(P, "P", pos="above right", color="accent")
+    c.point(P, color="accent")
+    c.label(P, "P", pos=60, gap=2.0, color="accent")   # outward along OP, close in, between two turns

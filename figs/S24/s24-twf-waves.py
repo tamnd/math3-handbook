@@ -20,10 +20,15 @@ ALT = ("Two waves between -1 and 1 over the interval from -2 pi to 2 pi. The sin
 
 @figure("s24-twf-waves", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def waves(c):
-    c.view(-6.9, 7.4, -1.9, 1.75)
+    c.view(-6.9, 7.9, -1.9, 1.75)
     ticks = [-2 * PI, -PI, PI / 2, PI, 2 * PI]
-    c.axes(-2 * PI - 0.2, 2 * PI + 0.2, -1.2, 1.2, xticks=ticks,
-           xticklabels=[r"-2\pi", r"-\pi", r"\tfrac{\pi}{2}", r"\pi", r"2\pi"], yticks=[-1, 1])
+    c.axes(-2 * PI - 0.2, 2 * PI + 0.9, -1.2, 1.2, xticks=ticks, xticklabels=[""] * 5, yticks=[-1, 1],
+           yticklabels=["-1", ""], zero="")
+    # each number goes to the side of its tick that the curves leave free
+    for x, t, pos in zip([*ticks, 0], [r"-2\pi", r"-\pi", r"\tfrac{\pi}{2}", r"\pi", r"2\pi", "0"],
+                         ["below", "below left", "below left", "below left", "below right", "below right"]):
+        c.label((x, 0), t, pos=pos, size="footnotesize", gap=2.6)
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
     c.function(math.cos, -2 * PI, 2 * PI, n=300, color="ink", width=1.0)
     c.function(math.sin, -2 * PI, 2 * PI, n=300, color="accent")
     c.arrow((PI / 2, 1.1), (0.1, 1.1), color="muted", width=0.6)

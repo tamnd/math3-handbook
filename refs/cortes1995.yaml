@@ -1,0 +1,12 @@
+key: cortes1995
+type: article
+authors: [Corinna Cortes, Vladimir Vapnik]
+title: Support-vector networks
+journal: Machine Learning
+volume: 20
+number: 3
+year: 1995
+pages: 273-297
+doi: 10.1007/BF00994018
+open: false
+note: Introduces the support vector machine with the soft margin, solves it through its quadratic dual, and uses polynomial kernels for classes that no hyperplane separates.

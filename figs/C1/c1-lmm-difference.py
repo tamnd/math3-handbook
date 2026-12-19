@@ -38,8 +38,11 @@ ALT = ("Three panels of dots x_n against n from 0 to 30. Left: roots inside the 
 def plot(a, b, c):
     for ax, xs, top, bot, name in ((a, A, 1.2, -0.8, "roots inside"), (b, B, 4.5, 0, "double root 1"),
                                    (c, C, 15, 0, "root 1.1")):
-        ax.axes(0, 31, bot, top, xlabel="n", ylabel="x_n", xticks=[0, 10, 20, 30], origin=(0, 0 if bot < 0 else bot),
-                zero="", grid=False, over=0.05)
+        # The n axis is at the foot of each panel, under the dots; in (a) a thin line marks the height 0.
+        ax.axes(0, 31, bot, top, xlabel="n", ylabel="x_n", xticks=[0, 10, 20, 30], origin=(0, bot), zero="",
+                grid=False, over=0.05)
+        if bot < 0:
+            ax.segment((0, 0), (31, 0), color="muted", width=0.4)
         for n, x in enumerate(xs):
             ax.point((n, x), r=0.9, color="accent")
         ax.caption = name

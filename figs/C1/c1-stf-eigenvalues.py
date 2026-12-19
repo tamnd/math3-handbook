@@ -46,16 +46,20 @@ ALT = ("Two panels. Panel (a) shows the RK4 region, shaded grey, for real parts 
 
 @figure("c1-stf-eigenvalues", size=(WIDE, 2.5), panels=2, aspect="auto", alt=ALT)
 def plot(a, b):
+    n0 = len(a.items)
     a.axes(-4, 0.5, -3.2, 3.2, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-4, -3, -2, -1],
            yticks=[-2, -1, 1, 2], grid=True, over=0.2)
+    for it in a.items[n0:]:
+        if it["kind"] == "label" and it["pos"] in ("below", "below left"):
+            it["halo"] = True  # the dots below the real axis run through the tick labels
     fill_regions(a, XS, YS, G, color="muted", k=0.8)
     draw_boundary(a, XS, YS, G, color="ink", width=0.8)
     a.path([(-4, 0), (0.5, 0)], color="ink", width=0.4)
     for i, (h, dy) in enumerate(zip(HS, (0.25, -0.25))):
         for lam in EV:
             a.point((h * lam, dy), r=1.0, color=f"series{i + 1}")
-    a.label((-2.0, 0.6), "h = 1.5 \\cdot 10^{-3}", pos="above", size="footnotesize", color="series1", gap=3)
-    a.label((-2.0, -0.6), "h = 2 \\cdot 10^{-3}", pos="below", size="footnotesize", color="series2", gap=3)
+    a.label((-1.7, 0.6), "h = 1.5 \\cdot 10^{-3}", pos="above", size="footnotesize", color="series1", gap=3)
+    a.label((-1.7, -0.6), "h = 2 \\cdot 10^{-3}", pos="below", size="footnotesize", color="series2", gap=3)
     a.caption = "$h\\lambda_k$ and the RK4 region"
     logaxes(b, 0, 0.1, -1, 18, xlabel="t", ylabel="\\max_i \\lvert u_i \\rvert", xlog=False, xticks=[0, 0.05, 0.1],
             xticklabels=["0", "0.05", "0.1"], yticks=[0, 6, 12, 18], over=0.005)

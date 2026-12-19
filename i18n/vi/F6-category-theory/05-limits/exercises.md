@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/05-limits/exercises.md
-source_hash: "58be7fd2"
+source_hash: "c892133d"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho $J$ nhỏ và lọc, và cho $D \colon J \to \mathsf{Grp}$ là một biểu 
 
 1. Chứng minh rằng $[i, x] \cdot [j, y] = [k, D(u)(x) \, D(v)(y)]$, với $u \colon i \to k$ và $v \colon j \to k$ bất kỳ, là một luật nhóm được xác định tốt trên $S$.
 2. Chứng minh rằng $S$ với luật này là một đối giới hạn của $D$ trong $\mathsf{Grp}$, và rằng hàm tử quên tạo đối giới hạn lọc.
-3. Dùng phần 2 để chứng minh rằng hợp của một xích các nhóm abel là abel, và rằng hợp của một xích các nhóm hữu hạn không nhất thiết hữu hạn.
+3. Dùng phần 2 để chứng minh rằng hợp của một xích các nhóm abel là abel. Hãy cho một ví dụ cho thấy hợp của một xích các nhóm hữu hạn không nhất thiết hữu hạn.
 :::
 
 ::: exercise exr:lim-fields-square {level=3}

@@ -41,10 +41,19 @@ ALT = ("Two panels. Panel (a), the zeta plane from -3.3 to 3.3 with no tick mark
        "at 0, B at -i, C at i, D at 3 and E at 1/3.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-stf-barrier-proof", size=(WIDE, 2.3), panels=2, aspect="equal", share=False, alt=ALT)
 def plot(a, b):
-    a.axes(-3.3, 3.3, -3.3, 3.3, xlabel="\\operatorname{Re} \\zeta", ylabel="\\operatorname{Im} \\zeta",
-           xticks=[], yticks=[], over=0.2, zero="")
+    halo_axes(a, -3.3, 3.3, -3.3, 3.3, xlabel="\\operatorname{Re} \\zeta", ylabel="\\operatorname{Im} \\zeta",
+              xticks=[], yticks=[], over=0.2, zero="")
     a.region([(-3.3, -3.3), (3.3, -3.3), (3.3, 3.3), (-3.3, 3.3)], color="accent", k=0.88)
     a.path([(z.real, z.imag) for z in CIRC[1.0]], color=None, closed=True, fill="white", layer=1)
     a.path([(-3.3, 0), (3.3, 0)], color="ink", width=0.4)
@@ -53,8 +62,8 @@ def plot(a, b):
     for r in RS:
         a.path([(z.real, z.imag) for z in CIRC[r]], color="muted", width=0.6, closed=True)
     a.caption = "$\\zeta$ plane"
-    b.axes(-1.2, 5.4, -3.3, 3.3, xlabel="\\operatorname{Re} w", ylabel="\\operatorname{Im} w", xticks=[2, 4],
-           yticks=[-2, 2], over=0.2, zero="")
+    halo_axes(b, -1.2, 5.4, -3.3, 3.3, xlabel="\\operatorname{Re} w", ylabel="\\operatorname{Im} w", xticks=[2, 4],
+              yticks=[-2, 2], over=0.2, zero="")
     b.region([(0, -3.3), (5.4, -3.3), (5.4, 3.3), (0, 3.3)], color="accent", k=0.88)
     b.path([(0, 0), (5.4, 0)], color="ink", width=0.4)
     b.path([(0, -3.3), (0, 3.3)], color="accent", width=1.1)
@@ -67,5 +76,7 @@ def plot(a, b):
         for c, p in ((a, complex(z)), (b, w)):
             c.point((p.real, p.imag), r=1.3)
             pos = "above right" if (c is b and name == "E") else "above left"
-            c.label((p.real, p.imag), f"\\text{{{name}}}", pos=pos, size="footnotesize", gap=1.5)
+            # In the w plane, E = 1/3 lies on the image of the circle of radius 2.
+            c.label((p.real, p.imag), f"\\text{{{name}}}", pos=pos, size="footnotesize", gap=1.5,
+                    halo=c is b and name == "E")
     b.caption = "$w$ plane"

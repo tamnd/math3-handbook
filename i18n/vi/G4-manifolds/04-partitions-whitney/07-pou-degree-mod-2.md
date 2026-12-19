@@ -196,7 +196,7 @@ Theo @prop:pou-approximation, phần 2, một đồng luân giữa hai ánh xạ
 :::
 
 ::: check chk:pou-degree-mod-2
-1. Tính $\deg_2$ của ánh xạ đối tâm $\mathbf{x} \mapsto -\mathbf{x}$ của $S^n$.
+1. Tính $\deg_2$ của ánh xạ xuyên tâm đối $\mathbf{x} \mapsto -\mathbf{x}$ của $S^n$.
 2. Tìm mọi nghịch ảnh của giá trị $\pi$ qua ánh xạ $\theta \mapsto 2\theta$ của $S^1$, và kiểm tra rằng số tạo ảnh là chẵn.
 3. Ánh xạ $f(\mathbf{x}) = -\mathbf{x}$ của $\bar{B}^2$ có điểm bất động không? Còn phép quay $\bar{B}^2$ một góc $\alpha$ thì sao?
 :::

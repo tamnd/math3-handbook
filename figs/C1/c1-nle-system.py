@@ -38,9 +38,19 @@ ALT = ("Two panels. Left: the circle of radius 2 about the origin and the parabo
        "then onto the crossing.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-nle-system", size=(FULL, 2.4), panels=2, share=False, ratios=(1, 1.1), aspect="equal", alt=ALT)
 def system(left, right):
-    left.axes(-2.3, 2.3, -2.2, 2.3, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], over=0.2)
+    halo_axes(left, -2.3, 2.3, -2.2, 2.3, xlabel="x", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2],
+              over=0.2)
     left.circle((0, 0), 2, color="accent", width=style.CURVE)
     left.function(lambda x: x * x - 1, -1.8, 1.8, color="accent", width=style.CURVE)
     left.polygon([(0.9, 0.95), (1.8, 0.95), (1.8, 1.45), (0.9, 1.45)], color="muted", width=style.CONSTR)
@@ -51,7 +61,8 @@ def system(left, right):
     right.function(lambda x: math.sqrt(4 - x * x), 1.37, 1.75, color="accent", width=style.CURVE)
     for p, q in zip(XS[:3], XS[1:4]):
         right.arrow(p, q, color="ink", width=style.VECTOR)
-    right.point(XS[0], label="(1, 1)", pos="above left", r=1.4)
+    right.point(XS[0], r=1.4)
+    right.label(XS[0], "(1, 1)", pos="above left", halo=True)  # on the frame of the zoom
     right.point((PX, PY), r=1.6, hollow=True)
-    right.label((1.72, 1.03), r"x^2 + y^2 = 4", pos="above left", size="footnotesize")
+    right.label((1.66, 1.0), r"x^2 + y^2 = 4", pos="above left", size="footnotesize")
     right.label((1.45, 1.1025), r"y = x^2 - 1", pos="left", size="footnotesize")

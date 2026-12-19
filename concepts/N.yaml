@@ -6564,6 +6564,65 @@
     en: [kneading sequences]
   home: N10/07-logistic-family/07-logi-kneading
   prerequisites: [unimodal-map, periodic-point]
+# N6 Measure, Chapter 12
+- id: radon-measure
+  term:
+    en: Radon measure
+    vi: độ đo Radon
+  forms:
+    en: [Radon measures]
+    vi: [các độ đo Radon]
+  home: N6/12-riesz-representation/01-rmk-radon
+  prerequisites: [locally-compact, borel-sigma-algebra, outer-regular-measure, inner-regular-measure]
+  mathlib: MeasureTheory.Measure.Regular
+- id: compactly-supported-continuous-function
+  term:
+    en: continuous function with compact support
+    vi: hàm liên tục có giá compact
+  forms:
+    en: [continuous functions with compact support]
+    vi: [các hàm liên tục có giá compact]
+  home: N6/12-riesz-representation/02-rmk-cc
+  prerequisites: [continuous-function, function-support, locally-compact]
+  mathlib: CompactlySupportedContinuousMap
+- id: positive-linear-functional
+  term:
+    en: positive linear functional
+    vi: phiếm hàm tuyến tính dương
+  forms:
+    en: [positive linear functionals, positive functional, positive functionals]
+    vi: [các phiếm hàm tuyến tính dương, phiếm hàm dương]
+  home: N6/12-riesz-representation/03-rmk-functionals
+  prerequisites: [compactly-supported-continuous-function, linear-map]
+- id: riesz-markov-kakutani-theorem
+  term:
+    en: Riesz representation theorem for positive functionals
+    vi: định lý biểu diễn Riesz cho phiếm hàm dương
+  forms:
+    en: [Riesz-Markov-Kakutani theorem]
+    vi: [định lý Riesz-Markov-Kakutani]
+  home: N6/12-riesz-representation/04-rmk-theorem
+  prerequisites: [positive-linear-functional, radon-measure, integral-against-measure]
+  mathlib: RealRMK.rieszMeasure
+- id: weak-convergence-of-measures
+  term:
+    en: weak convergence of measures
+    vi: hội tụ yếu của độ đo
+  forms:
+    en: [converges weakly, converge weakly, weak convergence]
+    vi: [hội tụ yếu]
+  home: N6/12-riesz-representation/06-rmk-dual
+  prerequisites: [finite-measure, integral-against-measure, continuous-function]
+- id: haar-measure
+  term:
+    en: Haar measure
+    vi: độ đo Haar
+  forms:
+    en: [Haar measures]
+    vi: [các độ đo Haar]
+  home: N6/12-riesz-representation/07-rmk-haar
+  prerequisites: [topological-group, radon-measure]
+  mathlib: MeasureTheory.Measure.IsHaarMeasure
 # N6 Measure, Chapter 13
 - id: metric-outer-measure
   term:
@@ -7030,6 +7089,93 @@
   home: N6/09-radon-nikodym/07-radn-conditional
   prerequisites: [radon-nikodym-derivative, integrable-function-measure, conditional-expectation]
   mathlib: MeasureTheory.condExp
+- id: locally-integrable-function
+  term:
+    en: locally integrable function
+    vi: hàm khả tích địa phương
+  forms:
+    en: [locally integrable functions, locally integrable]
+    vi: [các hàm khả tích địa phương, khả tích địa phương]
+  home: N6/10-differentiation/01-ldiff-averages
+  prerequisites: [integrable-function-measure, compact-set, lebesgue-measure]
+  mathlib: MeasureTheory.LocallyIntegrable
+- id: vitali-covering-lemma
+  term:
+    en: Vitali covering lemma
+    vi: bổ đề phủ Vitali
+  forms:
+    en: [Vitali lemma]
+    vi: [bổ đề Vitali]
+  home: N6/10-differentiation/02-ldiff-vitali-lemma
+  prerequisites: [open-ball, lebesgue-measure]
+  mathlib: Vitali.exists_disjoint_subfamily_covering_enlargement
+- id: hardy-littlewood-maximal-function
+  term:
+    en: Hardy-Littlewood maximal function
+    vi: hàm cực đại Hardy-Littlewood
+  forms:
+    en: [Hardy-Littlewood maximal functions, maximal function]
+    vi: [các hàm cực đại Hardy-Littlewood, hàm cực đại]
+  home: N6/10-differentiation/03-ldiff-maximal
+  prerequisites: [locally-integrable-function, open-ball]
+- id: weak-type-inequality
+  term:
+    en: weak type inequality
+    vi: bất đẳng thức kiểu yếu
+  forms:
+    en: [weak type inequalities, weak type bound]
+    vi: [các bất đẳng thức kiểu yếu]
+  home: N6/10-differentiation/03-ldiff-maximal
+  prerequisites: [hardy-littlewood-maximal-function, markov-inequality-measure]
+- id: lebesgue-differentiation-theorem
+  term:
+    en: Lebesgue differentiation theorem
+    vi: định lý vi phân Lebesgue
+  forms:
+    en: [Lebesgue's differentiation theorem]
+    vi: [định lý vi phân của Lebesgue]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [hardy-littlewood-maximal-function, weak-type-inequality, locally-integrable-function, almost-everywhere]
+  mathlib: IsUnifLocDoublingMeasure.ae_tendsto_average
+- id: lebesgue-point
+  term:
+    en: Lebesgue point
+    vi: điểm Lebesgue
+  forms:
+    en: [Lebesgue points]
+    vi: [các điểm Lebesgue]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [locally-integrable-function, open-ball]
+- id: density-point
+  term:
+    en: point of density
+    vi: điểm mật độ
+  forms:
+    en: [points of density, density point, density points]
+    vi: [các điểm mật độ]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [lebesgue-measure, open-ball]
+  mathlib: Besicovitch.ae_tendsto_measure_inter_div
+- id: shrinking-nicely
+  term:
+    en: shrinks nicely
+    vi: co lại đều
+  forms:
+    en: [shrink nicely, shrinking nicely]
+    vi: [co đều]
+  home: N6/10-differentiation/05-ldiff-nicely
+  prerequisites: [open-ball, lebesgue-measure]
+  mathlib: VitaliFamily
+- id: absolutely-continuous-function
+  term:
+    en: absolutely continuous function
+    vi: hàm liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous functions]
+    vi: [các hàm liên tục tuyệt đối]
+  home: N6/10-differentiation/06-ldiff-ftc
+  prerequisites: [bounded-variation, lipschitz-map, lebesgue-integral]
+  mathlib: AbsolutelyContinuousOnInterval
 # N10 Dynamical Systems, Chapter 10
 - id: devaney-chaos
   term:
@@ -7150,4 +7296,74 @@
     vi: [số chiều hộp]
   home: N10/10-chaos/07-chao-dimension
   prerequisites: [metric-space]
+  mathlib: none
+- id: birkhoff-average
+  term:
+    en: Birkhoff average
+    vi: trung bình Birkhoff
+  forms:
+    en: [Birkhoff averages, time average, time averages]
+    vi: [các trung bình Birkhoff, trung bình theo thời gian]
+  home: N10/11-ergodic-basics/01-erg-averages
+  prerequisites: [forward-orbit, continuous-function]
+  mathlib: birkhoffAverage
+- id: invariant-integral
+  term:
+    en: invariant integral
+    vi: tích phân bất biến
+  forms:
+    en: [invariant integrals]
+    vi: [các tích phân bất biến]
+  home: N10/11-ergodic-basics/02-erg-invariant-integrals
+  prerequisites: [continuous-function, compact-set, birkhoff-average]
+  mathlib: none
+- id: uniquely-ergodic
+  term:
+    en: uniquely ergodic
+    vi: ergodic duy nhất
+  forms:
+    en: [unique ergodicity]
+    vi: [tính ergodic duy nhất]
+  home: N10/11-ergodic-basics/03-erg-unique
+  prerequisites: [invariant-integral]
+  mathlib: none
+- id: equidistributed-sequence
+  term:
+    en: equidistributed
+    vi: phân bố đều
+  forms:
+    en: [equidistributed sequence, equidistributed sequences, equidistribution]
+    vi: [dãy phân bố đều, các dãy phân bố đều]
+  home: N10/11-ergodic-basics/04-erg-weyl
+  prerequisites: [riemann-integral]
+  mathlib: none
+- id: benford-law
+  term:
+    en: Benford's law
+    vi: luật Benford
+  forms:
+    en: [law of Benford]
+    vi: [định luật Benford]
+  home: N10/11-ergodic-basics/05-erg-applications
+  prerequisites: [equidistributed-sequence]
+  mathlib: none
+- id: minimal-set
+  term:
+    en: minimal set
+    vi: tập cực tiểu
+  forms:
+    en: [minimal sets]
+    vi: [các tập cực tiểu]
+  home: N10/11-ergodic-basics/06-erg-recurrence
+  prerequisites: [compact-set, forward-orbit]
+  mathlib: AddAction.IsMinimal
+- id: recurrent-point
+  term:
+    en: recurrent point
+    vi: điểm hồi quy
+  forms:
+    en: [recurrent points]
+    vi: [các điểm hồi quy]
+  home: N10/11-ergodic-basics/06-erg-recurrence
+  prerequisites: [omega-limit-set, forward-orbit]
   mathlib: none

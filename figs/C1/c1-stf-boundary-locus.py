@@ -34,22 +34,35 @@ ALT = ("Two panels. Panel (a) is the unit circle in the zeta plane with six poin
        "goes to -1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-stf-boundary-locus", size=(WIDE, 2.5), panels=2, aspect="equal", alt=ALT)
 def plot(a, b):
-    a.axes(-1.4, 1.4, -1.4, 1.4, xlabel="\\operatorname{Re} \\zeta", ylabel="\\operatorname{Im} \\zeta",
-           xticks=[-1, 1], yticks=[-1, 1], grid=False, over=0.15, zero="")
+    halo_axes(a, -1.4, 1.4, -1.4, 1.4, xlabel="\\operatorname{Re} \\zeta", ylabel="\\operatorname{Im} \\zeta",
+              xticks=[-1, 1], yticks=[-1, 1], grid=False, over=0.15, zero="")
     a.circle((0, 0), 1, color="accent", width=1.0)
     for z, nm in zip(ZETA, NAMES):
         a.point((z.real, z.imag), color="ink")
-        a.label((z.real, z.imag), f"\\theta = {nm}", pos="above right" if z.real >= 0 else "above left",
-                size="footnotesize", gap=2)
+        pos = ("above " if z.imag >= -1e-9 else "below ") + ("right" if z.real >= 0 else "left")
+        a.label((z.real, z.imag), f"\\theta = {nm}", pos=pos, size="footnotesize", gap=2)
     a.caption = "$\\zeta = e^{i\\theta}$"
     b.axes(-1.3, 0.3, -0.95, 0.95, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-1, -0.5],
            yticks=[-0.5, 0.5], xticklabels=["-1", "-0.5"], yticklabels=["-0.5", "0.5"], grid=False, over=0.1,
            zero="")
+    for it in b.items:
+        if it["kind"] == "label" and it["text"] in ("$-1$", "$\\operatorname{Re} z$"):
+            it["halo"] = True  # the boundary locus and the Im z axis run through these labels
     fill_regions(b, XS, YS, G, color="accent", k=0.85)
     b.path([(z.real, z.imag) for z in LOC], color="accent", width=1.0)
     for z, nm, pos in zip(ZS, NAMES, POS):
         b.point((z.real, z.imag), color="ink")
-        b.label((z.real, z.imag), nm, pos=pos, size="footnotesize", gap=2)
+        # The labels right of the region sit on the Im z axis.
+        b.label((z.real, z.imag), nm, pos=pos, size="footnotesize", gap=2, halo=pos.endswith("right"))
     b.caption = "$z = \\rho(\\zeta)/\\sigma(\\zeta)$"

@@ -17,15 +17,17 @@ ALT = ("Axes with x from minus 2 to 5 and y from 0 to 7. The graph of y = |2x - 
 @figure("s24-ieq-abs-band", size=(WIDE, 2.5), aspect="auto", alt=ALT)
 def abs_band(c):
     c.axes(-2.2, 5.7, 0, 7.5, xticks=[-2, -1, 1, 1.5, 2, 3, 4, 5],
-           xticklabels=["-2", "-1", "1", r"\tfrac32", "2", "3", "4", "5"], yticks=[5])
+           xticklabels=["-2", "-1", "1", r"\tfrac32", "2", "3", "4", "5"], yticks=[5], yticklabels=[""])
+    c.label((0, 5), "5", pos="above left", size="footnotesize", gap=2.6)   # above the dashed line y = 5
     c.region([(-1, 0), (4, 0), (4, 5), (-1, 5)], color="accent", k=0.88)
     c.function(f, -2, 5, n=200)
     c.segment((-2.2, 5), (5.2, 5), color="ink", dash="dashed")
     c.helper((-1, 0), (-1, 5))
     c.helper((4, 0), (4, 5))
+    c.segment((0, 0), (0, 5), color="ink", width=0.5)   # the y axis again, over the tinted band
     c.segment((-1, 0), (4, 0), color="accent", width=2.4)
     for x in (-1, 4):
         c.point((x, 0), color="accent", r=2.4)
         c.point((x, 5), color="accent")
-    c.label((5.0, 7.0), r"y = |2x - 3|", pos="left", size="footnotesize")
+    c.label((5.0, 7.0), r"y = |2x - 3|", pos="above left", size="footnotesize")   # off the line end
     c.label((5.2, 5), r"y = 5", pos="above left", size="footnotesize")

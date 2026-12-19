@@ -18,7 +18,8 @@ ALT = ("Two S-shaped curves. Left: the logistic curve for x from minus 6 to 6 ri
 
 @figure("s24-nfo-transform", size=(WIDE, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def transform(a, b):
-    a.axes(-6, 6, 0, 1.2, xticks=[-4, -2, 2, 4], yticks=[0.5, 1], yticklabels=[r"\tfrac12", "1"])
+    a.axes(-6, 6, 0, 1.2, xticks=[-4, -2, 2, 4], yticks=[0.5, 1], yticklabels=[r"\tfrac12", ""])
+    a.label((0, 1), "1", pos="above left", size="footnotesize")   # off the dashed line
     a.segment((-6, 1), (6, 1), color="muted", dash="dashed")
     a.function(L, -6, 6)
     a.point((0, 0.5), r"(0, \tfrac12)", pos="right", color="accent", size="footnotesize")

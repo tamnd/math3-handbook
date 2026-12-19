@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="158.02pt" viewBox="0 0 377.99 158.02">
 <!-- figure c1-nle-brent from figs/C1/c1-nle-brent.py, function iqi; fig:nle-brent -->
-<metadata id="m3-figure">{"name": "c1-nle-brent", "source": "figs/C1/c1-nle-brent.py", "function": "iqi", "labels": ["fig:nle-brent"], "sha256": "a30e72cabfea8ae80b818809d7313663d4f04c956c84c6b1900cffb93ef3bb25", "alt": "The graph of y = x^3 - 2x - 5 for x from 1.4 to 3.05, with three marked points at x = 1.5, 2.5 and 3. A dashed sideways parabola, a quadratic in y, passes through the three points and cuts the x-axis at 2.013, near the root 2.095. A thin straight line through the first two points cuts the axis further away, at 1.951."}</metadata>
+<metadata id="m3-figure">{"name": "c1-nle-brent", "source": "figs/C1/c1-nle-brent.py", "function": "iqi", "labels": ["fig:nle-brent"], "sha256": "96bca74800180a72b7165170d738615244c01ef889144b2e9c7f43c4401c3b83", "alt": "The graph of y = x^3 - 2x - 5 for x from 1.4 to 3.05, with three marked points at x = 1.5, 2.5 and 3. A dashed sideways parabola, a quadratic in y, passes through the three points and cuts the x-axis at 2.013, near the root 2.095. A thin straight line through the first two points cuts the axis further away, at 1.951."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,6 +142,7 @@
 <use xlink:href="#glyph-1-0" x="6.075" y="28.112"/>
 <use xlink:href="#glyph-1-2" x="9.758" y="28.112"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 163.23 119.69 L 149.23 119.69 C 148.68 119.69 148.24 120.13 148.24 120.68 L 148.24 129.34 C 148.24 129.89 148.68 130.33 149.23 130.33 L 163.23 130.33 C 163.78 130.33 164.22 129.89 164.22 129.34 L 164.22 120.68 C 164.22 120.13 163.78 119.69 163.23 119.69 Z M 163.23 119.69 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="149.724" y="126.958"/>
 </g>

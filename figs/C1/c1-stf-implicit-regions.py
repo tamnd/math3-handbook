@@ -42,6 +42,10 @@ def plot(*cs):
     for i, (c, (name, _)) in enumerate(zip(cs, METHODS)):
         c.axes(x0, x1, y0, y1, xlabel="", ylabel="", xticks=[-2, 2, 4, 6], yticks=[-4, -2, 2, 4], grid=False,
                over=0.2, zero="")
+        # The boundary runs through the tick labels 2 in (a), and 2 and 6 in (d).
+        for it in c.items:
+            if it["kind"] == "label" and it["pos"] == "below" and it["text"] in {0: ("$2$",), 3: ("$2$", "$6$")}.get(i, ()):
+                it["halo"] = True
         if i in (1, 2):
             c.region([(x0, y0), (0, y0), (0, y1), (x0, y1)], color="accent", k=0.85)
             c.path([(0, y0), (0, y1)], color="accent", width=0.9)

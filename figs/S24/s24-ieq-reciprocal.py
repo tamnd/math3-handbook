@@ -18,7 +18,9 @@ ALT = ("Axes with x from minus 3 to 3 and y from minus 4 to 4. The two branches 
 @figure("s24-ieq-reciprocal", size=(WIDE, 2.5), aspect="auto", alt=ALT)
 def reciprocal(c):
     c.axes(-3.2, 3.6, -4.2, 4.2, xticks=[-2, -1, 0.5, 1, 2, 3],
-           xticklabels=["-2", "-1", r"\tfrac12", "1", "2", "3"], yticks=[-2])
+           xticklabels=["", "", r"\tfrac12", "1", "2", "3"], yticks=[-2])
+    for x in (-2, -1):   # above the axis: the left branch runs just under it
+        c.label((x, 0), str(x), pos="above", size="footnotesize", gap=2.6)
     c.function(f, -3.2, -0.25, n=200)
     c.function(f, 0.24, 3.2, n=200)
     c.segment((-3.2, 2), (3.2, 2), color="ink", dash="dashed")

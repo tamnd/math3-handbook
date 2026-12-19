@@ -40,4 +40,5 @@ def tangent(c):
     c.point(F, "F", pos="above left", color="accent")
     c.point(P, "P", pos="right")
     c.point(D, "D", pos="below")
-    c.point(M, "M", pos="above left")
+    c.point(M)
+    c.label(M, "M", pos=-72, gap=8.5)   # in the gap under M, clear of the curve and the dashed line

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="143.91pt" viewBox="0 0 378.1 143.91">
 <!-- figure c1-itp-node-polynomial from figs/C1/c1-itp-node-polynomial.py, function nodep; fig:itp-node-polynomial -->
-<metadata id="m3-figure">{"name": "c1-itp-node-polynomial", "source": "figs/C1/c1-itp-node-polynomial.py", "function": "nodep", "labels": ["fig:itp-node-polynomial"], "sha256": "74b147bc11e8ab7e6fbc0ef36be9549c7cbcc149694af32381729722843bdeaa", "alt": "A plot over x from -1 to 1 of the size of the node polynomial on a scale of powers of ten from 10^-7 to 10^-2. The black curve, for 12 equally spaced points, dips to 0 at each point; its arches are low in the middle, near 3 times 10^-5, and rise to about 6 times 10^-3 in the end gaps. The accent curve, for 12 Chebyshev points, has arches of equal height, about 10^-3, all the way across."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itp-node-polynomial", "source": "figs/C1/c1-itp-node-polynomial.py", "function": "nodep", "labels": ["fig:itp-node-polynomial"], "sha256": "08da2a81d0015f1a24d0ef6f2f181004e67b612b1045e16a6654818c392b892e", "alt": "A plot over x from -1 to 1 of the size of the node polynomial on a scale of powers of ten from 10^-7 to 10^-2. The black curve, for 12 equally spaced points, dips to 0 at each point; its arches are low in the middle, near 3 times 10^-5, and rise to about 6 times 10^-3 in the end gaps. The accent curve, for 12 Chebyshev points, has arches of equal height, about 10^-3, all the way across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,30 +128,37 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.55 -55.82 L 37.56 -55.82 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.676)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.55 -31.55 L 37.56 -31.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.676)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.55 -7.29 L 37.56 -7.29 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.676)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 369.41 127.51 L 363.57 127.51 C 363.03 127.51 362.58 127.95 362.58 128.5 L 362.58 133.51 C 362.58 134.06 363.03 134.51 363.57 134.51 L 369.41 134.51 C 369.96 134.51 370.4 134.06 370.4 133.51 L 370.4 128.5 C 370.4 127.95 369.96 127.51 369.41 127.51 Z M 369.41 127.51 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="364.071" y="132.927"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 39.15 133.78 L 29.3 133.78 C 28.75 133.78 28.31 134.23 28.31 134.77 L 28.31 140.62 C 28.31 141.17 28.75 141.61 29.3 141.61 L 39.15 141.61 C 39.7 141.61 40.14 141.17 40.14 140.62 L 40.14 134.77 C 40.14 134.23 39.7 133.78 39.15 133.78 Z M 39.15 133.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="29.802" y="140.106"/>
 <use xlink:href="#glyph-1-1" x="34.954" y="140.106"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.05 133.78 L 105.77 133.78 C 105.21 133.78 104.77 134.23 104.77 134.77 L 104.77 140.71 C 104.77 141.26 105.21 141.71 105.77 141.71 L 121.05 141.71 C 121.6 141.71 122.05 141.26 122.05 140.71 L 122.05 134.77 C 122.05 134.23 121.6 133.78 121.05 133.78 Z M 121.05 133.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="106.261" y="140.13"/>
 <use xlink:href="#glyph-1-2" x="111.413" y="140.13"/>
 <use xlink:href="#glyph-1-3" x="115.111" y="140.13"/>
 <use xlink:href="#glyph-1-4" x="116.86" y="140.13"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 194.91 133.78 L 190.22 133.78 C 189.67 133.78 189.22 134.23 189.22 134.77 L 189.22 140.7 C 189.22 141.25 189.67 141.69 190.22 141.69 L 194.91 141.69 C 195.46 141.69 195.9 141.25 195.9 140.7 L 195.9 134.77 C 195.9 134.23 195.46 133.78 194.91 133.78 Z M 194.91 133.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="190.715" y="140.122"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 276.79 133.78 L 266.65 133.78 C 266.1 133.78 265.66 134.23 265.66 134.77 L 265.66 140.71 C 265.66 141.26 266.1 141.71 266.65 141.71 L 276.79 141.71 C 277.34 141.71 277.78 141.26 277.78 140.71 L 277.78 134.77 C 277.78 134.23 277.34 133.78 276.79 133.78 Z M 276.79 133.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="267.146" y="140.13"/>
 <use xlink:href="#glyph-1-3" x="270.843" y="140.13"/>
 <use xlink:href="#glyph-1-4" x="272.592" y="140.13"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 353.25 133.78 L 348.55 133.78 C 348 133.78 347.56 134.23 347.56 134.77 L 347.56 140.62 C 347.56 141.17 348 141.61 348.55 141.61 L 353.25 141.61 C 353.79 141.61 354.24 141.17 354.24 140.62 L 354.24 134.77 C 354.24 134.23 353.79 133.78 353.25 133.78 Z M 353.25 133.78 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="349.052" y="140.106"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 30.46 126.16 L 14.94 126.16 C 14.39 126.16 13.95 126.6 13.95 127.15 L 13.95 134.87 C 13.95 135.41 14.39 135.86 14.94 135.86 L 30.46 135.86 C 31.01 135.86 31.45 135.41 31.45 134.87 L 31.45 127.15 C 31.45 126.6 31.01 126.16 30.46 126.16 Z M 30.46 126.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="15.434" y="134.291"/>
 <use xlink:href="#glyph-1-2" x="19.132" y="134.291"/>
@@ -160,6 +167,7 @@
 <use xlink:href="#glyph-2-0" x="22.829" y="131.309"/>
 <use xlink:href="#glyph-2-1" x="26.693" y="131.309"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 30.46 77.75 L 14.94 77.75 C 14.39 77.75 13.95 78.2 13.95 78.75 L 13.95 86.45 C 13.95 86.99 14.39 87.44 14.94 87.44 L 30.46 87.44 C 31.01 87.44 31.45 86.99 31.45 86.45 L 31.45 78.75 C 31.45 78.2 31.01 77.75 30.46 77.75 Z M 30.46 77.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="15.434" y="85.867"/>
 <use xlink:href="#glyph-1-2" x="19.132" y="85.867"/>
@@ -168,6 +176,7 @@
 <use xlink:href="#glyph-2-0" x="22.829" y="82.885"/>
 <use xlink:href="#glyph-2-2" x="26.693" y="82.885"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 30.46 29.31 L 14.94 29.31 C 14.39 29.31 13.95 29.75 13.95 30.3 L 13.95 38 C 13.95 38.55 14.39 38.99 14.94 38.99 L 30.46 38.99 C 31.01 38.99 31.45 38.55 31.45 38 L 31.45 30.3 C 31.45 29.75 31.01 29.31 30.46 29.31 Z M 30.46 29.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="15.434" y="37.421"/>
 <use xlink:href="#glyph-1-2" x="19.132" y="37.421"/>

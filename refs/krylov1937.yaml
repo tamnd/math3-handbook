@@ -1,0 +1,12 @@
+key: krylov1937
+type: article
+authors: [Nikolai Kryloff, Nikolai Bogoliouboff]
+title: La théorie générale de la mesure dans son application à l'étude des systèmes dynamiques de la mécanique non linéaire
+journal: Annals of Mathematics
+volume: 38
+number: 1
+year: 1937
+pages: 65-113
+doi: 10.2307/1968511
+open: false
+note: In French. Proves that every continuous map or flow of a compact metric space has an invariant measure, as a limit of time averages, and splits the space by the ergodic measures.

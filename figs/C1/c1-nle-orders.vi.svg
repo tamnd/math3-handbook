@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.69pt" height="171.61pt" viewBox="0 0 362.69 171.61">
 <!-- figure c1-nle-orders from figs/C1/c1-nle-orders.py, function orders; fig:nle-orders -->
-<metadata id="m3-figure">{"name": "c1-nle-orders", "source": "figs/C1/c1-nle-orders.py", "function": "orders", "labels": ["fig:nle-orders"], "sha256": "a34debc7c783324c5d354e14dc6cd6be6e6dce32ad0c6ff320597cad7a1e3fdb", "alt": "A plot of the error against the number of evaluations of f, from 0 to 36, on a scale of powers of ten from 10^-17 to 1. Bisection falls along a straight line with slope log10 2 per evaluation and reaches about 10^-10 at 36. Regula falsi falls along a steeper straight line and reaches 10^-15 near 35. The Illinois, secant and Newton curves bend down ever faster and reach the root within 8 to 14 evaluations; Brent's points, drawn as dots, do the same in 8."}</metadata>
+<metadata id="m3-figure">{"name": "c1-nle-orders", "source": "figs/C1/c1-nle-orders.py", "function": "orders", "labels": ["fig:nle-orders"], "sha256": "76f81343f69a45bbc8d63a0d39311736c7007ffa1b3d494f33dd1ce70ba59ad5", "alt": "A plot of the error against the number of evaluations of f, from 0 to 36, on a scale of powers of ten from 10^-17 to 1. Bisection falls along a straight line with slope log10 2 per evaluation and reaches about 10^-10 at 36. Regula falsi falls along a steeper straight line and reaches 10^-15 near 35. The Illinois, secant and Newton curves bend down ever faster and reach the root within 8 to 14 evaluations; Brent's points, drawn as dots, do the same in 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -283,6 +283,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="17.342" y="26.913"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 337.04 97.55 L 310.39 97.55 C 309.85 97.55 309.4 97.99 309.4 98.54 L 309.4 105.19 C 309.4 105.74 309.85 106.18 310.39 106.18 L 337.04 106.18 C 337.59 106.18 338.03 105.74 338.03 105.19 L 338.03 98.54 C 338.03 97.99 337.59 97.55 337.04 97.55 Z M 337.04 97.55 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-4-0" x="310.893" y="104.588"/>
 <use xlink:href="#glyph-4-1" x="314.296" y="104.588"/>
@@ -294,6 +295,7 @@
 <use xlink:href="#glyph-4-5" x="330.375" y="104.588"/>
 <use xlink:href="#glyph-4-2" x="334.383" y="104.588"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 333.21 133.38 L 302.56 133.38 C 302.01 133.38 301.57 133.82 301.57 134.37 L 301.57 142.8 C 301.57 143.35 302.01 143.8 302.56 143.8 L 333.21 143.8 C 333.76 143.8 334.2 143.35 334.2 142.8 L 334.2 134.37 C 334.2 133.82 333.76 133.38 333.21 133.38 Z M 333.21 133.38 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-4-6" x="303.058" y="140.415"/>
 <use xlink:href="#glyph-4-7" x="307.082" y="140.415"/>
@@ -305,6 +307,7 @@
 <use xlink:href="#glyph-4-10" x="324.426" y="140.415"/>
 <use xlink:href="#glyph-4-11" x="328.736" y="140.415"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.93 132.81 L 98.64 132.81 C 98.09 132.81 97.65 133.25 97.65 133.8 L 97.65 140.43 C 97.65 140.98 98.09 141.42 98.64 141.42 L 121.93 141.42 C 122.48 141.42 122.92 140.98 122.92 140.43 L 122.92 133.8 C 122.92 133.25 122.48 132.81 121.93 132.81 Z M 121.93 132.81 "/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-4-12" x="99.142" y="139.852"/>
 <use xlink:href="#glyph-4-13" x="101.503" y="139.852"/>
@@ -315,6 +318,7 @@
 <use xlink:href="#glyph-4-2" x="116.175" y="139.852"/>
 <use xlink:href="#glyph-4-15" x="118.33" y="139.852"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 122.04 146.27 L 90.81 146.27 C 90.26 146.27 89.82 146.71 89.82 147.26 L 89.82 155.79 C 89.82 156.34 90.26 156.78 90.81 156.78 L 122.04 156.78 C 122.59 156.78 123.03 156.34 123.03 155.79 L 123.03 147.26 C 123.03 146.71 122.59 146.27 122.04 146.27 Z M 122.04 146.27 "/>
 <g fill="#86198f">
 <use xlink:href="#glyph-4-0" x="91.307" y="153.444"/>
 <use xlink:href="#glyph-4-16" x="94.711" y="153.444"/>
@@ -327,6 +331,7 @@
 <use xlink:href="#glyph-4-18" x="113.676" y="153.444"/>
 <use xlink:href="#glyph-4-10" x="117.231" y="153.444"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 149 148.56 L 122.18 148.56 C 121.62 148.56 121.18 149 121.18 149.55 L 121.18 155.79 C 121.18 156.34 121.62 156.78 122.18 156.78 L 149 156.78 C 149.55 156.78 149.99 156.34 149.99 155.79 L 149.99 149.55 C 149.99 149 149.55 148.56 149 148.56 Z M 149 148.56 "/>
 <g fill="#be123c">
 <use xlink:href="#glyph-4-19" x="122.673" y="155.194"/>
 <use xlink:href="#glyph-4-20" x="128.231" y="155.194"/>

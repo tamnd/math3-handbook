@@ -64,6 +64,6 @@ def plot(a, b):
             for q in pts:
                 c.point(q, r=0.9, color=col)
             if e == 0.2:
-                pos = {"PECE2": "above", "PECE4": "right", "PECE6": "right", "DoPri": "below"}[name]
+                pos = {"PECE2": "above", "PECE4": "right", "PECE6": "right", "DoPri": "right"}[name]
                 c.label(pts[-1], f"\\text{{{name}}}", pos=pos, size="footnotesize", color=col, gap=3)
         c.caption = f"eccentricity {e}"

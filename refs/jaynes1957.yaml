@@ -1,0 +1,12 @@
+key: jaynes1957
+type: article
+authors: [Edwin T. Jaynes]
+title: Information theory and statistical mechanics
+journal: Physical Review
+volume: 106
+number: 4
+year: 1957
+pages: 620-630
+doi: 10.1103/PhysRev.106.620
+open: false
+note: Proposes to choose, among the distributions with given means, the one of largest entropy, and derives the Gibbs distributions of statistical mechanics in this way.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.22pt" height="162.03pt" viewBox="0 0 300.22 162.03">
 <!-- figure s24-nfo-transform from figs/S24/s24-nfo-transform.py, function transform; fig:nfo-transform -->
-<metadata id="m3-figure">{"name": "s24-nfo-transform", "source": "figs/S24/s24-nfo-transform.py", "function": "transform", "labels": ["fig:nfo-transform"], "sha256": "5ff0ab20d880ddeb2adf011948bd68fccbbfe2c48493c8c4494c5a6e265ae98c", "alt": "Two S-shaped curves. Left: the logistic curve for x from minus 6 to 6 rises from near 0 to near the dashed ceiling y = 1, passing through its middle point (0, 1/2). Right: the curve R(t) for t from 0 to 25 weeks rises from about 20 to near the dashed ceiling 3000, passing through its middle point (10, 1500)."}</metadata>
+<metadata id="m3-figure">{"name": "s24-nfo-transform", "source": "figs/S24/s24-nfo-transform.py", "function": "transform", "labels": ["fig:nfo-transform"], "sha256": "42161cf36a7754ce65995f86de46e4a052068ab4ca54661f5b837f8dc4d45f27", "alt": "Two S-shaped curves. Left: the logistic curve for x from minus 6 to 6 rises from near 0 to near the dashed ceiling y = 1, passing through its middle point (0, 1/2). Right: the curve R(t) for t from 0 to 25 weeks rises from about 20 to near the dashed ceiling 3000, passing through its middle point (10, 1500)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,7 +115,7 @@
 <use xlink:href="#glyph-2-1" x="56.479" y="92.508"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="56.746" y="48.982"/>
+<use xlink:href="#glyph-1-3" x="57.761" y="43.36"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-4" x="69.63" y="88.704"/>

@@ -17,7 +17,10 @@ ALT = ("Axes with n from 0 to 30 and the height from -1 to 1. Two rows of hollow
 
 @figure("s24-sql-squeeze", size=(WIDE, 2.0), aspect="auto", alt=ALT)
 def squeeze(c):
-    c.axes(0, 33, -1.05, 1.05, xlabel="n", ylabel="", xticks=[10, 20, 30], yticks=[-1, 1], over=0.3)
+    c.axes(0, 33, -1.05, 1.05, xlabel="n", ylabel="", xticks=[10, 20, 30], yticks=[-1, 1], over=0.3,
+           xticklabels=["", "", ""])
+    for x in (10, 20, 30):   # set below the dashed curve -1/n and the points near the axis
+        c.label((x, 0), str(x), pos="below", size="footnotesize", gap=10)
     c.function(lambda x: 1 / x, 0.95, 31, color="muted", dash="dashed", width=0.8)
     c.function(lambda x: -1 / x, 0.95, 31, color="muted", dash="dashed", width=0.8)
     for n in N:

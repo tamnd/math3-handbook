@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pou-degree-mod-2
-1. Ánh xạ đối tâm là một vi phôi, nên mỗi giá trị là chính quy với một tạo ảnh, và $\deg_2 = 1$.
+1. Ánh xạ xuyên tâm đối là một vi phôi, nên mỗi giá trị là chính quy với một tạo ảnh, và $\deg_2 = 1$.
 2. Các nghiệm của $2\theta \equiv \pi \pmod{2\pi}$ là $\theta = \pi/2$ và $\theta = 3\pi/2$. Có hai nghiệm, một số chẵn, phù hợp với $\deg_2 = 0$.
 3. Cả hai đều giữ cố định $\mathbf{0}$. Một phép quay với góc không phải là bội của $2\pi$ không giữ cố định điểm nào khác.
 :::
@@ -155,5 +155,5 @@ Sard xét các ánh xạ thuộc lớp $C^q$ từ một tập mở của $\mathb
 :::
 
 ::: solution exr:pou-brouwer-paper
-Brouwer làm việc với các ánh xạ liên tục giữa các đa tạp đóng có cùng số chiều $n$, được chia thành các đơn hình. Ông thay một ánh xạ bằng một xấp xỉ đơn hình, ánh xạ này biến mỗi đơn hình nhỏ một cách tuyến tính lên một đơn hình, rồi đếm, kèm dấu theo định hướng, các đơn hình phủ một đơn hình được chọn của đích. Ông chứng minh rằng số đếm này không phụ thuộc vào các lựa chọn, và không thay đổi qua một biến dạng liên tục của ánh xạ. Số này là bậc. Trong các ứng dụng, ông chứng minh rằng mỗi ánh xạ liên tục từ một quả cầu $n$ chiều vào chính nó có một điểm bất động. Một ánh xạ của mặt cầu $S^n$ không có điểm bất động thì đồng luân với ánh xạ đối tâm, nên nó có bậc $(-1)^{n+1}$. Một ánh xạ của quả cầu không có điểm bất động sẽ cho một ánh xạ như vậy của mặt cầu, nhưng có bậc $0$. Chứng minh của @thm:pou-brouwer xấp xỉ ánh xạ liên tục bằng các đa thức và dùng các ánh xạ trơn cùng bậc modulo $2$; Brouwer xấp xỉ bằng các ánh xạ tuyến tính trên từng đơn hình, và ông cần bậc nguyên.
+Brouwer làm việc với các ánh xạ liên tục giữa các đa tạp đóng có cùng số chiều $n$, được chia thành các đơn hình. Ông thay một ánh xạ bằng một xấp xỉ đơn hình, ánh xạ này biến mỗi đơn hình nhỏ một cách tuyến tính lên một đơn hình, rồi đếm, kèm dấu theo định hướng, các đơn hình phủ một đơn hình được chọn của đích. Ông chứng minh rằng số đếm này không phụ thuộc vào các lựa chọn, và không thay đổi qua một biến dạng liên tục của ánh xạ. Số này là bậc. Trong các ứng dụng, ông chứng minh rằng mỗi ánh xạ liên tục từ một quả cầu $n$ chiều vào chính nó có một điểm bất động. Một ánh xạ của mặt cầu $S^n$ không có điểm bất động thì đồng luân với ánh xạ xuyên tâm đối, nên nó có bậc $(-1)^{n+1}$. Một ánh xạ của quả cầu không có điểm bất động sẽ cho một ánh xạ như vậy của mặt cầu, nhưng có bậc $0$. Chứng minh của @thm:pou-brouwer xấp xỉ ánh xạ liên tục bằng các đa thức và dùng các ánh xạ trơn cùng bậc modulo $2$; Brouwer xấp xỉ bằng các ánh xạ tuyến tính trên từng đơn hình, và ông cần bậc nguyên.
 :::

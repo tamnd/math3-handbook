@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.97pt" height="105.63pt" viewBox="0 0 299.97 105.63">
 <!-- figure s24-con-general from figs/S24/s24-con-general.py, function general; fig:con-general -->
-<metadata id="m3-figure">{"name": "s24-con-general", "source": "figs/S24/s24-con-general.py", "function": "general", "labels": ["fig:con-general"], "sha256": "13bc74051a5c3960db2af67c3529db63ef759310cf90f270f1319dabdcc81aee", "alt": "Two panels. Panel a: an ellipse centred at (2, -1), reaching from x = -1 to x = 5 and from y = -3 to y = 1, with its centre marked. Panel b: a hyperbola centred at (1, -1) with branches opening left and right from the vertices (-1, -1) and (3, -1), and dashed asymptotes of slope one half and minus one half through the centre."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-general", "source": "figs/S24/s24-con-general.py", "function": "general", "labels": ["fig:con-general"], "sha256": "727fce117f6bd19d2e33cd22a00ce1aed4b084ffd3f7f0893eca5c9290224b60", "alt": "Two panels. Panel a: an ellipse centred at (2, -1), reaching from x = -1 to x = 5 and from y = -3 to y = 1, with its centre marked. Panel b: a hyperbola centred at (1, -1) with branches opening left and right from the vertices (-1, -1) and (3, -1), and dashed asymptotes of slope one half and minus one half through the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,17 +154,17 @@
 <use xlink:href="#glyph-0-1" x="193.541" y="9.253"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="194.249" y="41.219"/>
+<use xlink:href="#glyph-1-0" x="194.249" y="29.276"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="202.53" y="57.36"/>
-<use xlink:href="#glyph-0-6" x="205.711" y="57.36"/>
-<use xlink:href="#glyph-0-4" x="209.866" y="57.36"/>
+<use xlink:href="#glyph-0-2" x="205.214" y="66.71"/>
+<use xlink:href="#glyph-0-6" x="208.395" y="66.71"/>
+<use xlink:href="#glyph-0-4" x="212.549" y="66.71"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="213.315" y="57.36"/>
-<use xlink:href="#glyph-0-6" x="219.105" y="57.36"/>
-<use xlink:href="#glyph-0-7" x="223.26" y="57.36"/>
+<use xlink:href="#glyph-0-5" x="215.998" y="66.71"/>
+<use xlink:href="#glyph-0-6" x="221.788" y="66.71"/>
+<use xlink:href="#glyph-0-7" x="225.943" y="66.71"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="189.149" y="97.877"/>

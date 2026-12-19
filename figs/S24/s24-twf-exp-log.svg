@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.39pt" height="205.27pt" viewBox="0 0 208.39 205.27">
 <!-- figure s24-twf-exp-log from figs/S24/s24-twf-exp-log.py, function explog; fig:twf-exp-log -->
-<metadata id="m3-figure">{"name": "s24-twf-exp-log", "source": "figs/S24/s24-twf-exp-log.py", "function": "explog", "labels": ["fig:twf-exp-log"], "sha256": "64e207c7d79d5b5bf73994638e701d5bbc4f15a1ea1587985740a9d065a9ce01", "alt": "The curve y = e to the x rises from just above the negative x-axis, crosses the y-axis at 1 and climbs steeply. The curve y = ln x comes up from far below, just right of the y-axis, crosses the x-axis at 1 and rises slowly. The dashed line y = x lies between them, and each curve is the mirror image of the other in it. Marked points: (0, 1) and (1, 0), and (1, e) and (e, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-exp-log", "source": "figs/S24/s24-twf-exp-log.py", "function": "explog", "labels": ["fig:twf-exp-log"], "sha256": "7a7f4058bb3d1f0dadb980000c9cb7339f82d4cb02ec45995988d7780d8ba67e", "alt": "The curve y = e to the x rises from just above the negative x-axis, crosses the y-axis at 1 and climbs steeply. The curve y = ln x comes up from far below, just right of the y-axis, crosses the x-axis at 1 and rises slowly. The dashed line y = x lies between them, and each curve is the mirror image of the other in it. Marked points: (0, 1) and (1, 0), and (1, e) and (e, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,7 +144,7 @@
 <use xlink:href="#glyph-1-4" x="79.455" y="26.57"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="80.19" y="128.646"/>
+<use xlink:href="#glyph-1-5" x="80.472" y="116.985"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-6" x="67.291" y="90.788"/>
@@ -156,13 +156,13 @@
 <use xlink:href="#glyph-1-8" x="80.57" y="90.788"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="115.448" y="130.079"/>
-<use xlink:href="#glyph-1-2" x="118.275" y="130.079"/>
-<use xlink:href="#glyph-1-7" x="121.968" y="130.079"/>
+<use xlink:href="#glyph-1-6" x="117.595" y="135.503"/>
+<use xlink:href="#glyph-1-2" x="120.422" y="135.503"/>
+<use xlink:href="#glyph-1-7" x="124.115" y="135.503"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="125.034" y="130.079"/>
-<use xlink:href="#glyph-1-8" x="128.727" y="130.079"/>
+<use xlink:href="#glyph-1-5" x="127.181" y="135.503"/>
+<use xlink:href="#glyph-1-8" x="130.874" y="135.503"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-6" x="91.035" y="57.133"/>

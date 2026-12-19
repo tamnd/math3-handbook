@@ -16,7 +16,7 @@ To check @eq:cvxf-convex directly for each new function is slow. As with convex 
 2. The map $x \mapsto Ax + b$ takes $(1 - t) x + t y$ to $(1 - t)(Ax + b) + t (Ay + b)$. So $g((1 - t) x + t y) = f((1 - t)(Ax + b) + t(Ay + b)) \le (1 - t) g(x) + t g(y)$.
 :::
 
-So $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ with $\lambda \ge 0$ and $\operatorname{lse}(Ax + b)$ are convex. The second function is the ridge penalty of statistics, and it returns in @sec:cvxf-strong-smooth.
+So $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ with $\lambda \ge 0$ and $\operatorname{lse}(Ax + b)$ are convex. The second function is least squares with the ridge penalty of statistics, and it returns in @sec:cvxf-strong-smooth.
 
 ## Maxima and suprema
 

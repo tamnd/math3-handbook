@@ -404,7 +404,7 @@ G4 Chapter 2 chose these words. They are not registry concepts.
 | fibre | thớ |
 | zero section | lát cắt không |
 | pushforward | ánh xạ đẩy tới |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | exotic sphere | mặt cầu lạ |
 | homotopy sphere | mặt cầu đồng luân |
 | homotopy equivalent | tương đương đồng luân |
@@ -452,7 +452,7 @@ G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch �
 | transversality | tính hoành |
 | parity, signed count | tính chẵn lẻ, số đếm có dấu |
 | smooth retract (noun) | co rút trơn |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | trefoil, crossing (of a knot projection) | nút ba lá, điểm bắt chéo |
 | Whitney trick, double point | thủ thuật Whitney, điểm kép |
 | simplicial approximation | xấp xỉ đơn hình |
@@ -520,6 +520,29 @@ G4 Chapter 7 chose these words. The registry gives trường đối vectơ, tens
 | infinitesimal motion | chuyển động vô cùng bé |
 | curvature tensor, Levi-Civita connection | tensor độ cong, liên thông Levi-Civita |
 | has no closed form (an integral) | không có công thức tường minh |
+
+G4 Chapter 8 chose these words. The registry gives tensor thay phiên, phép nhân trong, dạng vi phân trên đa tạp, kéo lùi của một dạng, đạo hàm ngoài trên đa tạp, công thức Cartan and 1-dạng chính tắc. This chapter changed four registry labels in concepts/G.yaml: alternating tensor "tenxơ thay phiên" to "tensor thay phiên", interior product "tích trong" to "phép nhân trong" (so that "tích trong" stays the inner product), pullback of a form "kéo lùi của dạng bởi ánh xạ trơn" to "kéo lùi của một dạng", and tautological one-form "1-dạng tự nhiên" to "1-dạng chính tắc" (the old word stays as a form).
+
+| English | Vietnamese |
+|---|---|
+| antiderivation, derivation (of forms) | phản đạo hàm, đạo hàm |
+| top power, bit mask | lũy thừa cao nhất, mặt nạ bit |
+| minor, signed area, cross product | định thức con, diện tích có dấu, tích có hướng |
+| gradient, curl, divergence | gradient, rot, độ phân kỳ (as in N2) |
+| work form, flux form | dạng công, dạng thông lượng |
+| bump function, local operator, locality | hàm bướu, toán tử địa phương, tính địa phương |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
+| closed loop, line integral, primitive, obstruction | vòng kín, tích phân đường, nguyên hàm, vật cản |
+| cone operator | toán tử nón |
+| homogeneous Maxwell equations | các phương trình Maxwell thuần nhất |
+| magnetic monopole, displacement current | đơn cực từ, dòng điện dịch |
+| gauge freedom, scalar potential | tự do chuẩn, thế vô hướng |
+| Minkowski metric | mêtric Minkowski |
+| separatrix | đường phân lưu (as in N10) |
+| canonical chart, canonical coordinates | bản đồ chính tắc, tọa độ chính tắc |
+| Liouville volume form, Hamiltonian field | dạng thể tích Liouville, trường Hamilton |
+| problem of Pfaff, derived expression | bài toán Pfaff, biểu thức dẫn xuất |
+| integral invariants, exterior calculus | bất biến tích phân, phép tính ngoài |
 
 ### 5.5 Probability theory (P3)
 
@@ -649,6 +672,25 @@ P3 Chapter 5 chose these words. The registry gives tập liên tục, định l�
 | path (of a process), Donsker's theorem | quỹ đạo, định lý Donsker |
 | t statistic, level (of a test) | thống kê t, mức ý nghĩa |
 | bisection | phương pháp chia đôi |
+
+P3 Chapter 6 chose these words. The registry gives biến ngẫu nhiên phức, hàm đặc trưng, công thức nghịch đảo, định lý liên tục Lévy, phương pháp Cramér-Wold and định lý Bochner.
+
+| English | Vietnamese |
+|---|---|
+| bounded convergence theorem (@cor:mct-bounded) | định lý hội tụ bị chặn đều, as in N6; the dominated one stays định lý hội tụ bị chặn |
+| empirical characteristic function | hàm đặc trưng thực nghiệm |
+| tail bound, Taylor bound | cận đuôi, cận Taylor |
+| rate $\lambda$ (exponential law) | cường độ $\lambda$, as in P3 Chapter 2 |
+| standard Cauchy | Cauchy chuẩn tắc |
+| fair sign, point mass | dấu cân đối, khối lượng điểm |
+| Pólya's criterion, Pólya's theorem | tiêu chuẩn Pólya, định lý Pólya |
+| midpoint rule, trapezoid rule, Simpson's rule | công thức trung điểm, công thức hình thang, công thức Simpson (as the registry) |
+| sine integral | tích phân sin |
+| lognormal law and its twin | phân phối lôga chuẩn và phân phối song sinh của nó |
+| analytic continuation, radius of convergence | thác triển giải tích, bán kính hội tụ |
+| stable law, infinitely divisible law | phân phối ổn định, phân phối khả phân vô hạn |
+| smoothing inequality, Berry-Esseen bound | bất đẳng thức làm trơn, cận Berry-Esseen |
+| mixture | hỗn hợp |
 
 ### 5.6 Category theory (F6)
 
@@ -810,6 +852,39 @@ F6 Chapter 5 (Limits and colimits) chose these words. The registry gives vật c
 | compactly generated | sinh compact |
 | restriction (of a function to an open set) | thu hẹp, as in the registry |
 | union-find | union-find (kept in English) |
+
+F6 Chapter 6 (Adjunctions) chose these words. The registry gives phép liên hợp, liên hợp trái, liên hợp phải, đơn vị của phép liên hợp, đối đơn vị của phép liên hợp, các đẳng thức tam giác, mũi tên phổ dụng, phạm trù con phản xạ, liên thông Galois (connection is liên thông, as in G4) and tương đương liên hợp.
+
+| English | Vietnamese |
+|---|---|
+| Hom-set | tập Hom |
+| transpose (under an adjunction) | chuyển vị |
+| free object, underlying set | vật tự do, tập nền |
+| monoid, free monoid, reduced word, empty word | vị nhóm, vị nhóm tự do, từ rút gọn, từ rỗng |
+| concatenation | phép ghép nối |
+| locally small, proper class | nhỏ địa phương, lớp thực sự |
+| inclusion functor | hàm tử bao hàm |
+| discrete functor, indiscrete functor | hàm tử rời rạc, hàm tử thô |
+| exponential (object), exponential law, currying | lũy thừa, luật mũ, phép currying |
+| unit of a ring (invertible element) | phần tử khả nghịch, to keep it apart from đơn vị of an adjunction |
+| group ring, Laurent polynomials | vành nhóm, đa thức Laurent |
+| commutator subgroup | nhóm con hoán tử |
+| direct image, inverse image | ảnh trực tiếp, nghịch ảnh, as in F6 Chapter 2 |
+| reflector, reflection | hàm tử phản xạ, phản xạ |
+| Hausdorff reflection, torsion-free quotient | phản xạ Hausdorff, thương không xoắn |
+| locally path-connected, locally compact Hausdorff | liên thông đường địa phương, Hausdorff compact địa phương |
+| lower adjoint, upper adjoint | liên hợp dưới, liên hợp trên |
+| closure operator, closed element, extensive | toán tử bao đóng, phần tử đóng, có tính mở rộng |
+| floor, ceiling | phần nguyên, phần nguyên trên |
+| opposite poset, order isomorphism, anti-isomorphic | tập sắp thứ tự đối, đẳng cấu thứ tự, phản đẳng cấu |
+| polarity | phép đối cực |
+| radical ideal, vanishing ideal, zero set | iđêan căn, iđêan triệt tiêu, tập không điểm |
+| fixed field, intermediate field | trường cố định, trường trung gian |
+| adjoint functor theorem, solution set condition | định lý hàm tử liên hợp, điều kiện tập nghiệm |
+| inverse equivalence, fixed objects | tương đương nghịch đảo, các vật cố định |
+| monad, Kan extension | đơn tử, mở rộng Kan |
+| quantifier, substitution, comprehension | lượng từ, phép thế, tiên đề tách |
+| cofinite topology, line with two origins | tôpô đối hữu hạn, đường thẳng có hai gốc |
 
 ### 5.7 Modules (A6)
 

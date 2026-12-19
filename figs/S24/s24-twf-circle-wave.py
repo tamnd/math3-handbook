@@ -31,8 +31,9 @@ def circlewave(a, b):
     a.label(P, r"(\cos t, \sin t)", pos="above left", size="footnotesize", color="accent")
     a.segment(P, (1.45, P[1]), color="muted", dash="dotted", width=0.5)
     b.view(-0.35, 2 * math.pi + 0.6, -1.35, 1.35)
-    b.axes(0, 2 * math.pi + 0.1, -1.2, 1.2, xticks=[T, math.pi, 2 * math.pi], xticklabels=["t", r"\pi", r"2\pi"],
+    b.axes(0, 2 * math.pi + 0.1, -1.2, 1.2, xticks=[T, math.pi, 2 * math.pi], xticklabels=["t", r"\pi", ""],
            yticks=[-1, 1], zero="")
+    b.label((2 * math.pi, 0), r"2\pi", pos="above", size="footnotesize")   # off the curve and the axis name
     b.function(math.sin, 0, 2 * math.pi, n=300, color="accent")
     b.segment((T, 0), (T, P[1]), color="accent", dash="dashed", width=1.0)
     b.point((T, P[1]), color="accent")

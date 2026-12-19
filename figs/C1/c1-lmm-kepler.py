@@ -41,10 +41,19 @@ ALT = ("Two panels. Left: the exact ellipse with eccentricity 0.5, from x = -1.5
        "PECE pair stays between 2 x 10^-3 and 7 x 10^-2 with 200 steps and between 10^-4 and 10^-3 with 400 steps.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-lmm-kepler", size=(FULL, 2.4), panels=2, cols=2, aspect="auto", alt=ALT)
 def plot(a, b):
-    a.axes(-1.7, 0.7, -1.0, 1.0, xlabel="q_1", ylabel="q_2", xticks=[-1.5, -1, -0.5, 0.5], yticks=[-0.5, 0.5],
-           origin=(0, 0), grid=False, over=0.05)
+    halo_axes(a, -1.7, 0.7, -1.0, 1.0, xlabel="q_1", ylabel="q_2", xticks=[-1.5, -1, -0.5, 0.5], yticks=[-0.5, 0.5],
+              origin=(0, 0), grid=False, over=0.05)
     ell = [kepler_exact(t, E)[:2] for t in np.linspace(0, T, 200)]
     a.polyline([tuple(p) for p in ell], color="muted", width=1.6)
     a.polyline([tuple(y[:2]) for y in ORBIT], color="ink", width=0.4)
@@ -55,5 +64,6 @@ def plot(a, b):
         col = f"series{i + 1}"
         pts = [(j + 1, math.log10(x)) for j, x in enumerate(v)]
         b.polyline(pts, color=col, width=1.0)
-        b.label(pts[-1], f"\\text{{{key[0]}, {key[1]}}}", pos="right", size="footnotesize", color=col, gap=3)
+        b.label(pts[-1], f"\\text{{{key[0]}, {key[1]}}}", pos="above right" if i == 0 else "right", size="footnotesize",
+                color=col, gap=3)
     b.caption = "largest error in each period"

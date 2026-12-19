@@ -2191,3 +2191,94 @@
     vi: [phương pháp rót nước]
   home: C4/03-optimality-kkt/07-kkt-worked
   prerequisites: [kkt-point]
+# C4 Optimization, Chapter 4
+- id: primal-problem
+  term:
+    en: primal problem
+    vi: bài toán gốc
+  forms:
+    en: [primal problems, primal]
+    vi: [các bài toán gốc]
+  home: C4/04-lagrange-duality/01-ldual-function
+  prerequisites: [optimal-value]
+- id: lagrange-dual-function
+  term:
+    en: dual function
+    vi: hàm đối ngẫu
+  forms:
+    en: [dual functions, Lagrange dual function]
+    vi: [hàm đối ngẫu Lagrange, các hàm đối ngẫu]
+  home: C4/04-lagrange-duality/01-ldual-function
+  prerequisites: [lagrange-function, primal-problem]
+- id: lagrange-dual-problem
+  term:
+    en: dual problem
+    vi: bài toán đối ngẫu
+  forms:
+    en: [dual problems, Lagrange dual problem]
+    vi: [các bài toán đối ngẫu]
+  home: C4/04-lagrange-duality/02-ldual-weak
+  prerequisites: [lagrange-dual-function]
+- id: weak-duality
+  term:
+    en: weak duality
+    vi: đối ngẫu yếu
+  home: C4/04-lagrange-duality/02-ldual-weak
+  prerequisites: [lagrange-dual-problem]
+- id: duality-gap
+  term:
+    en: duality gap
+    vi: khe đối ngẫu
+  forms:
+    en: [duality gaps]
+    vi: [các khe đối ngẫu]
+  home: C4/04-lagrange-duality/02-ldual-weak
+  prerequisites: [weak-duality]
+- id: lagrangian-saddle-point
+  term:
+    en: saddle point of the Lagrange function
+    vi: điểm yên ngựa của hàm Lagrange
+  forms:
+    en: [saddle points of the Lagrange function]
+    vi: [các điểm yên ngựa của hàm Lagrange]
+  home: C4/04-lagrange-duality/03-ldual-saddle
+  prerequisites: [lagrange-function, lagrange-dual-problem]
+- id: strong-duality
+  term:
+    en: strong duality
+    vi: đối ngẫu mạnh
+  home: C4/04-lagrange-duality/04-ldual-strong
+  prerequisites: [weak-duality, slater-condition]
+- id: optimal-value-function
+  term:
+    en: optimal value function
+    vi: hàm giá trị tối ưu
+  forms:
+    en: [optimal value functions, perturbation function]
+    vi: [các hàm giá trị tối ưu]
+  home: C4/04-lagrange-duality/05-ldual-sensitivity
+  prerequisites: [optimal-value, convex-optimization-problem]
+- id: fenchel-duality
+  term:
+    en: Fenchel duality
+    vi: đối ngẫu Fenchel
+  home: C4/04-lagrange-duality/06-ldual-fenchel
+  prerequisites: [convex-conjugate, strong-duality]
+- id: support-vector-machine
+  term:
+    en: support vector machine
+    vi: máy vectơ hỗ trợ
+  forms:
+    en: [support vector machines, SVM, SVMs]
+    vi: [các máy vectơ hỗ trợ]
+  home: C4/04-lagrange-duality/07-ldual-applications
+  prerequisites: [lagrange-dual-problem, kkt-point]
+- id: support-vector
+  term:
+    en: support vector
+    vi: vectơ hỗ trợ
+  forms:
+    en: [support vectors]
+    vi: [các vectơ hỗ trợ]
+  home: C4/04-lagrange-duality/07-ldual-applications
+  prerequisites: [support-vector-machine]

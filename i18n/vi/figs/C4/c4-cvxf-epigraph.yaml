@@ -1,0 +1,3 @@
+# The labels of figs/C4/c4-cvxf-epigraph.py in Vietnamese.
+'(a)~$f(x) = \frac12 x^2 + \frac12$, convex': '(a)~$f(x) = \frac12 x^2 + \frac12$, lồi'
+'(b)~$g(x) = (x^2 - 1)^2$, not convex': '(b)~$g(x) = (x^2 - 1)^2$, không lồi'

@@ -1,0 +1,9 @@
+key: prawitz1965
+type: book
+authors: [Dag Prawitz]
+title: "Natural Deduction: A Proof-Theoretical Study"
+publisher: Almqvist & Wiksell
+year: 1965
+isbn: 0-486-44655-7
+open: false
+note: Reprinted by Dover in 2006, with the ISBN given here. Proves that every derivation of natural deduction can be brought to a normal form, in which no formula is introduced and then eliminated, for intuitionistic logic and for classical logic without disjunction and the existential quantifier, and derives the subformula property and the consistency of the systems from it.

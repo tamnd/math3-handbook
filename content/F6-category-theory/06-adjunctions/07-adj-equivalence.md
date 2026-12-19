@@ -55,5 +55,5 @@ For $\varphi \colon \mathbb{Z} \to \mathbb{Q}$, the unit $M \to \mathbb{Q} \otim
 ::: check chk:adj-equivalence
 1. Let $F \dashv G$ be the adjunction $f_\ast \dashv f^\ast$ for $f \colon \{1, 2, 3\} \to \{a, b, c\}$ as in @fig:adj-galois. List the objects of $\mathcal{C}_1$ and $\mathcal{D}_1$ of @prop:adj-fixed.
 2. For the adjunction $D \dashv U$ between sets and spaces, what are $\mathcal{C}_1$ and $\mathcal{D}_1$?
-3. Let $X$ be a set with $2$ elements. In instance 3 above, how many choices of $\beta_X$ are there, and does each give an adjoint equivalence?
+3. Let $X$ be a set with $2$ elements that is not in $\mathsf{FinOrd}$. In instance 3 above, how many choices of $\beta_X$ are there, and does each give an adjoint equivalence?
 :::

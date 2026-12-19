@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.69pt" height="180.65pt" viewBox="0 0 362.69 180.65">
 <!-- figure c1-lmm-work from figs/C1/c1-lmm-work.py, function plot; fig:lmm-work -->
-<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": ["fig:lmm-work"], "sha256": "7f95e09de6abe8c0ede28031f2d3067ca23bc315cf90afd3e07568057d28c09d", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
+<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": ["fig:lmm-work"], "sha256": "03b4745f689af12a29bf490fa24ae1747ff37b947f676ce974ecea6aed5d4eee", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -260,11 +260,11 @@
 <use xlink:href="#glyph-3-5" x="116.852" y="141.599"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-6" x="76.322" y="118.658"/>
-<use xlink:href="#glyph-3-7" x="81.898" y="118.658"/>
-<use xlink:href="#glyph-3-0" x="85.907" y="118.658"/>
-<use xlink:href="#glyph-3-8" x="90.211" y="118.658"/>
-<use xlink:href="#glyph-3-9" x="93.17" y="118.658"/>
+<use xlink:href="#glyph-3-6" x="90.513" y="111.335"/>
+<use xlink:href="#glyph-3-7" x="96.09" y="111.335"/>
+<use xlink:href="#glyph-3-0" x="100.099" y="111.335"/>
+<use xlink:href="#glyph-3-8" x="104.402" y="111.335"/>
+<use xlink:href="#glyph-3-9" x="107.361" y="111.335"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="62.394" y="173.175"/>

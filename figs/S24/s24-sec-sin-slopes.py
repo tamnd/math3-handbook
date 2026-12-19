@@ -21,7 +21,8 @@ ALT = ("The sine wave for x from 0 to 2 pi, rising from 0 to 1 at pi/2, falling 
 @figure("s24-sec-sin-slopes", size=(FULL * 0.9, 1.7), aspect="equal", alt=ALT)
 def sin_slopes(c):
     c.axes(-0.2, 6.6, -1.4, 1.4, xticks=PTS[1:], yticks=[-1, 1],
-           xticklabels=["\\frac{\\pi}{2}", "\\pi", "\\frac{3\\pi}{2}", "2\\pi"], zero=False)
+           xticklabels=["\\frac{\\pi}{2}", "\\pi", "\\frac{3\\pi}{2}", ""], zero=False)
+    c.label((2 * math.pi, 0), "2\\pi", pos="below right", size="footnotesize")   # off the tangent
     c.function(math.sin, 0, 2 * math.pi)
     for a, s in zip(PTS, SL):
         d = 0.55 / math.hypot(1, s)

@@ -37,10 +37,19 @@ ALT = ("A plot over x from -1 to 1 of the size of the node polynomial on a scale
        "arches of equal height, about 10^-3, all the way across.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-itp-node-polynomial", size=(FULL, 2.1), aspect="auto", alt=ALT)
 def nodep(c):
-    c.axes(-1, 1, -7, -2, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-7, -6, -5, -4, -3, -2],
-           yticklabels=["10^{-7}", "", "10^{-5}", "", "10^{-3}", ""], origin=(-1, -7), zero="", over=0.06, grid=True)
+    halo_axes(c, -1, 1, -7, -2, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-7, -6, -5, -4, -3, -2],
+              yticklabels=["10^{-7}", "", "10^{-5}", "", "10^{-3}", ""], origin=(-1, -7), zero="", over=0.06, grid=True)
     c.polyline(logs(LE), color="ink", width=style.VECTOR)
     c.polyline(logs(LC), color="accent", width=style.VECTOR)
     c.label((-0.93, math.log10(LE.max())), r"\text{equispaced}", pos="right", size="footnotesize")

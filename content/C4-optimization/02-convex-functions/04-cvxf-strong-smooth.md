@@ -92,5 +92,5 @@ $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(
 :::
 
 ::: check chk:cvxf-strong-smooth
-Let $f(x, y) = 2x^2 + 2xy + 2y^2$. Find the best constants $\mu$ and $L$, and the condition number. What does the descent lemma say for $x = (1, 0)$ and $y = (0, 0)$?
+Let $f(x, y) = 2x^2 + 2xy + 2y^2$. Find the best constants $\mu$ and $L$, and the condition number. What does the descent lemma say for the points $p = (1, 0)$ and $q = (0, 0)$?
 :::

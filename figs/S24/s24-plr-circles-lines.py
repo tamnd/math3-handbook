@@ -28,11 +28,11 @@ def circles(a, b):
     a.circle((1, 0), 1, color="accent", width=1.2)
     a.circle((0, 1), 1, color="ink", width=1.2)
     a.label((math.sqrt(2), -math.sqrt(2)), "r = 2", pos="below right", size="footnotesize")
-    a.label((1.0, -1.0), r"r = 2\cos\theta", pos="below", size="footnotesize")
+    a.label((0.8, -1.25), r"r = 2\cos\theta", pos="center", size="footnotesize")   # between the y axis and r = 2
     a.label((-0.75, 1.7), r"r = 2\sin\theta", pos="above left", size="footnotesize")
     a.caption = r"circles"
     b.axes(-1.6, 2.8, -0.6, 3.4, xticks=(), yticks=(), zero="")
-    b.view(-1.6, 3.2, -0.6, 3.6)
+    b.view(-1.6, 3.2, -0.6, 3.9)
     b.line((N[0] - 3 * D[0], N[1] - 3 * D[1]), (N[0] + 3 * D[0], N[1] + 3 * D[1]), color="accent", width=1.2)
     b.segment((0, 0), N, color="ink")
     b.right_angle(N, (0, 0), P)
@@ -40,6 +40,6 @@ def circles(a, b):
     b.angle((0, 0), (1, 0), N, label=r"\frac{\pi}{3}", r=14)
     b.label((0.7 * N[0], 0.7 * N[1]), "2", pos="left")
     b.point((0, 0), "O", pos="below left")
-    b.point(N, "N", pos="right")
-    b.point(P, "P", pos="left", color="accent")
+    b.point(N, "N", pos="above right")
+    b.point(P, "P", pos="below left", color="accent")
     b.caption = r"a line"

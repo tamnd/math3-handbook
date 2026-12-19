@@ -1,0 +1,10 @@
+key: stein1970
+type: book
+authors: [Elias M. Stein]
+title: Singular integrals and differentiability properties of functions
+publisher: Princeton University Press
+series: Princeton Mathematical Series
+year: 1970
+doi: 10.1515/9781400883882
+open: false
+note: Chapter I treats the maximal function, covering lemmas, the differentiation theorem and the Calderón-Zygmund decomposition. Chapter II treats singular integrals, and Chapter III Poisson integrals and approximations to the identity.

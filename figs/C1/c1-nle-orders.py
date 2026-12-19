@@ -155,7 +155,7 @@ def orders(c):
         pts = [(n, lg(x)) for n, x in pts if n <= 36]
         c.polyline(pts, color=col, width=style.VECTOR, dash=dash)
         c.label(pts[-1] if col in ("series1", "series2") else pts[-2], lab, pos="above right", size="footnotesize",
-                color=col)
+                color=col, halo=True)  # the steep curves run through the labels near the foot
     for k, (x, _) in enumerate(BR):
         c.point((k + 3, lg(x)), r=1.3)
     c.label((5, lg(BR[2][0])), r"\text{Brent}", pos="left", size="footnotesize")

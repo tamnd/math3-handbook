@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.25pt" height="197.74pt" viewBox="0 0 238.25 197.74">
 <!-- figure s24-fdx-tangent from figs/S24/s24-fdx-tangent.py, function tangent; fig:fdx-tangent -->
-<metadata id="m3-figure">{"name": "s24-fdx-tangent", "source": "figs/S24/s24-fdx-tangent.py", "function": "tangent", "labels": ["fig:fdx-tangent"], "sha256": "b9f291e329c3a92a790a5ce64951c1c201d15265327e3064b044fb1c155a39b1", "alt": "The parabola x squared = 4y with the focus F at (0, 1) and the directrix y = -1. At the point P = (3, 2.25) the tangent line passes through M = (1.5, 0), the midpoint of the dashed segment from F to D = (3, -1). A ray comes straight down to P from above and is reflected to F. Arcs mark three equal angles at P: between the incoming ray and the tangent, between the tangent and PF, and between the tangent and PD."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fdx-tangent", "source": "figs/S24/s24-fdx-tangent.py", "function": "tangent", "labels": ["fig:fdx-tangent"], "sha256": "b0e9c9e363cf0c4b1ffdde3a0799e4a7756e0c45ae3c8b36fe9439906d8b1ddc", "alt": "The parabola x squared = 4y with the focus F at (0, 1) and the directrix y = -1. At the point P = (3, 2.25) the tangent line passes through M = (1.5, 0), the midpoint of the dashed segment from F to D = (3, -1). A ray comes straight down to P from above and is reflected to F. Arcs mark three equal angles at P: between the incoming ray and the tangent, between the tangent and PF, and between the tangent and PD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,6 +61,6 @@
 <use xlink:href="#glyph-0-3" x="163.68" y="181.819"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="110.125" y="137.17"/>
+<use xlink:href="#glyph-0-4" x="120.771" y="156.726"/>
 </g>
 </svg>

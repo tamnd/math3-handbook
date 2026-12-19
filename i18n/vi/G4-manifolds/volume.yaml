@@ -14,12 +14,12 @@ chapters:
   - 05-vector-fields-flows
   - 06-vector-bundles
   - 07-tensors-lie-derivative
-  - 08-differential-forms
+  - 08-forms-on-manifolds
   - 09-integration-stokes
   - 10-de-rham
   - 11-frobenius
   - 12-lie-groups
 source: content/G4-manifolds/volume.yaml
-source_hash: "7e9e6203"
+source_hash: "ff615748"
 translator: agent
 reviewed_by: ""

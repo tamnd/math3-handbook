@@ -1,0 +1,12 @@
+key: kolmogorov1932
+type: article
+authors: [A. Kolmogoroff]
+last_names: [Kolmogorov]
+title: Zur Deutung der intuitionistischen Logik
+venue: Mathematische Zeitschrift
+volume: 35
+pages: 58-65
+year: 1932
+doi: 10.1007/BF01186549
+open: false
+note: In German. Reads the formulas of intuitionistic logic as problems and a proof of a formula as a solution of its problem; a solution of A → B turns each solution of A into a solution of B.

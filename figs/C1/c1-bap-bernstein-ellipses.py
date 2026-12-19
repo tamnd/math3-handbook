@@ -34,10 +34,19 @@ ALT = ("The complex plane from -1.4 to 1.4 across and -0.8 to 0.8 up. The interv
        "inside out. The inner one, in the accent colour, passes through the two marked poles at i/5 and -i/5.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("c1-bap-bernstein-ellipses", size=(FULL * 0.75, 2.4), aspect="equal", alt=ALT)
 def ellipses(c):
-    c.axes(-1.4, 1.4, -0.85, 0.85, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 0, 1],
-           yticks=[-0.5, 0, 0.5], grid=False)
+    halo_axes(c, -1.4, 1.4, -0.85, 0.85, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 0, 1],
+              yticks=[-0.5, 0, 0.5], grid=False)
     for k, rho in enumerate(RHOS):
         w = ellipse(rho)
         acc = k == 0

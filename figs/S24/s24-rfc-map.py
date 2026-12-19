@@ -9,7 +9,7 @@ from mhb.figlib import FULL, figure, tint
 
 BLOCKS = (("functions", "Chapters 1 to 3", 0.0), ("curves", "Chapters 4 to 7", 3.0),
           ("slopes and areas", "Chapters 8 to 10", 6.0), ("models, review", "Chapters 11, 12", 9.0))
-NEXT = (("N1 Calculus", 1.75, 6.75), ("A1 Linear Algebra", 7.0, 9.6), ("F1 Proofs", 9.85, 11.5))
+NEXT = (("N1 Calculus", 1.5, 6.2), ("A1 Linear Algebra", 6.4, 9.2), ("F1 Proofs", 9.4, 11.5))   # room for the vi names
 assert len(BLOCKS) == 4 and BLOCKS[-1][2] - BLOCKS[0][2] == 9.0
 
 ALT = ("Four boxes in a row: functions, Chapters 1 to 3; curves, Chapters 4 to 7; slopes and areas, Chapters 8 to "
@@ -29,6 +29,6 @@ def bookmap(c):
     for name, x0, x1 in NEXT:
         c.rounded_rect(x0, -0.5, x1, 0.4, 0.2, color="ink", width=0.7)
         c.label(((x0 + x1) / 2, -0.05), name, math=False, pos="center", size="footnotesize")
-    for p, q in (((1.25, 1.55), (2.2, 0.45)), ((4.25, 1.55), (4.25, 0.45)), ((7.25, 1.55), (6.3, 0.45)),
-                 ((9.9, 1.55), (8.6, 0.45)), ((10.75, 1.55), (10.7, 0.45))):
+    for p, q in (((1.25, 1.55), (2.2, 0.45)), ((4.25, 1.55), (4.25, 0.45)), ((7.25, 1.55), (6.0, 0.45)),
+                 ((9.9, 1.55), (8.4, 0.45)), ((10.75, 1.55), (10.7, 0.45))):
         c.arrow(p, q, color="muted", width=0.5)

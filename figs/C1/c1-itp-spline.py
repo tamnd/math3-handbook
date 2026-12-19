@@ -60,4 +60,4 @@ def spl(c):
     c.curve(list(zip(T[::4], S[::4])), color="accent", width=style.CURVE)
     for x, y in zip(X, Y):
         c.point((x, y), r=1.6)
-    c.label((3.5, 1.05), r"\text{spline}", pos="above", size="footnotesize", color="accent")
+    c.label((3.5, 1.05), r"\text{spline}", pos="above", size="footnotesize", color="accent", gap=5)

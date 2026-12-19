@@ -32,7 +32,9 @@ def machines(a, b):
             a.label((1.15, y + 0.9), vals[i], pos="right", size="footnotesize")
     a.arrow((1.0, ys[-1] - 0.5), (1.0, 0.25))
     a.label((1.0, 0.0), r"e^{-x^2} \approx " + vals[3], pos="center", size="footnotesize")
-    b.axes(-3, 3, 0, 1.15, xticks=[-2, -1, 1, 1.5, 2], xticklabels=["-2", "-1", "1", "", "2"], yticks=[0.5, 1])
+    b.axes(-3, 3, 0, 1.15, xticks=[-2, -1, 1, 1.5, 2], xticklabels=["-2", "-1", "1", "", "2"], yticks=[0.5, 1],
+           yticklabels=["0.5", ""])
+    b.label((0, 1), "1", pos="above left", size="footnotesize")   # off the curve at its peak
     b.function(lambda x: math.exp(-x * x), -3, 3, n=300)
     b.helper((1.5, 0), (1.5, steps[3]))
     b.point((1.5, steps[3]), "(1.5,\\ 0.105)", pos="above right", color="accent", size="footnotesize")

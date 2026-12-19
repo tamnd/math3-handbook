@@ -1,0 +1,9 @@
+title: "Dạng vi phân"
+budget: 36
+concepts: [alternating-tensor, interior-product, differential-form-on-manifold, pullback-of-form-manifold, exterior-derivative-on-manifold, cartan-formula, electromagnetic-two-form, tautological-one-form, symplectic-form, hamiltonian-vector-field]
+figures: [g4-dfm-opening, g4-dfm-wedge, g4-dfm-pullback, g4-dfm-area-form, g4-dfm-table, g4-dfm-cartan, g4-dfm-angle, g4-dfm-maxwell, g4-dfm-pendulum]
+sources: [grassmann1844, poincare1887, cartan1899, cartan1945, maxwell1865, spivak1965, lee2013, mathlib2026]
+source: content/G4-manifolds/08-forms-on-manifolds/chapter.yaml
+source_hash: "9f7b7128"
+translator: agent
+reviewed_by: ""

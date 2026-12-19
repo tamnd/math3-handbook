@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="131.69pt" viewBox="0 0 378.13 131.69">
 <!-- figure c1-tgi-aliasing from figs/C1/c1-tgi-aliasing.py, function aliasing; fig:tgi-aliasing -->
-<metadata id="m3-figure">{"name": "c1-tgi-aliasing", "source": "figs/C1/c1-tgi-aliasing.py", "function": "aliasing", "labels": ["fig:tgi-aliasing"], "sha256": "86671f14f5459eda3c37a1cbd0007bc4b79e6bd2a8d1d0d97c7a6e965e11bf1e", "alt": "A plot over x from 0 to 2 pi. The slow wave cos x makes one swing, and the fast wave cos 9x, in the accent colour, makes nine. Eight dots at the points 2 pi j/8 lie on both curves: at these points the two waves have the same values."}</metadata>
+<metadata id="m3-figure">{"name": "c1-tgi-aliasing", "source": "figs/C1/c1-tgi-aliasing.py", "function": "aliasing", "labels": ["fig:tgi-aliasing"], "sha256": "fc08f02ad6f7387a851913f0e1f6731c061c8f7ef9c8f38f960677c0bc11782d", "alt": "A plot over x from 0 to 2 pi. The slow wave cos x makes one swing, and the fast wave cos 9x, in the accent colour, makes nine. Eight dots at the points 2 pi j/8 lie on both curves: at these points the two waves have the same values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,6 +120,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="8.641" y="27.02"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 119.23 84.57 L 102.09 84.57 C 101.54 84.57 101.1 85.01 101.1 85.56 L 101.1 90.12 C 101.1 90.67 101.54 91.12 102.09 91.12 L 119.23 91.12 C 119.77 91.12 120.22 90.67 120.22 90.12 L 120.22 85.56 C 120.22 85.01 119.77 84.57 119.23 84.57 Z M 119.23 84.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="102.59" y="89.547"/>
 <use xlink:href="#glyph-2-1" x="105.993" y="89.547"/>

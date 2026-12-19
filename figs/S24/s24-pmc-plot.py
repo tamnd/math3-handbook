@@ -26,7 +26,8 @@ ALT = ("Axes with x from 0 to 4.5 and y from -3 to 3. A curve shaped like a loop
 
 @figure("s24-pmc-plot", size=(HALF, 2.6), aspect="equal", alt=ALT)
 def plot(c):
-    c.axes(0, 4.7, -3.2, 3.2, xticks=[1, 2, 3, 4], yticks=[-2, 2])
+    c.axes(0, 4.7, -3.2, 3.2, xticks=[1, 2, 3, 4], yticks=[-2, 2], xticklabels=["1", "2", "", "4"])
+    c.label((3, 0), "3", pos="below", size="footnotesize", gap=12)   # between the two branches
     n = 200
     c.curve([P(-2.1 + 4.2 * i / n) for i in range(n + 1)])
     pos = {-2: "right", -1: "above", 0: "left", 1: "below", 2: "right"}
