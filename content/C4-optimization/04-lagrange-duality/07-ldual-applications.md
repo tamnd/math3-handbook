@@ -19,7 +19,7 @@ The problem is a convex quadratic program in $n + 1$ variables with $N$ constrai
 ::: proposition prop:ldual-svm-dual (The dual of the SVM)
 The dual of @eq:ldual-svm is
 $$ \text{maximize } \sum_k \lambda_k - \frac12 \Big\lVert \sum_k \lambda_k y_k a_k \Big\rVert^2 \quad \text{subject to} \quad \lambda \ge 0 , \quad \sum_k \lambda_k y_k = 0 . $$ {#eq:ldual-svm-dual}
-If some hyperplane separates the two classes strictly, both problems have optimal points, the values agree, and $w^* = \sum_k \lambda^*_k y_k a_k$.
+If both classes are nonempty and some hyperplane separates them strictly, both problems have optimal points, the values agree, and $w^* = \sum_k \lambda^*_k y_k a_k$.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ The points $a_k$ with $\lambda^*_k > 0$ are the **support vectors**. They lie on
 Nine points with the label $-1$ (hollow) and nine with the label $+1$ (filled). The solid line is the hyperplane of the SVM, $120 a_1 + 50 a_2 = 449$, and the dashed lines bound the strip of the width $1.4$. The three circled points $(1.9, 2.6)$, $(3.0, 3.6)$ and $(4.0, 1.2)$ are the support vectors, with $\lambda^* \approx 1.020$, $0.824$ and $0.196$.
 :::
 
-The dual @eq:ldual-svm-dual uses the points only through the numbers $\langle a_k, a_l \rangle$. A map $\phi$ into a space of higher dimension can replace $a_k$ by $\phi(a_k)$, and the inner products by a *kernel* $K(a_k, a_l) = \langle \phi(a_k), \phi(a_l) \rangle$. The kernel is often cheap even when $\phi$ is long: $(1 + \langle a, b \rangle)^2$ is the inner product of the vectors of all monomials of degree at most $2$, with suitable weights. Then the classes need only be separable after the map, and the label of a new point is the sign of $\sum_k \lambda^*_k y_k K(a_k, a) + \beta^*$. @exr:ldual-cortes-vapnik separates the four points of the XOR pattern in this way.
+The dual @eq:ldual-svm-dual uses the points only through the numbers $\langle a_k, a_l \rangle$. A map $\psi$ into a space of higher dimension can replace $a_k$ by $\psi(a_k)$, and the inner products by a *kernel* $K(a_k, a_l) = \langle \psi(a_k), \psi(a_l) \rangle$. The kernel is often cheap even when $\psi$ is long: $(1 + \langle a, b \rangle)^2$ is the inner product of the vectors of all monomials of degree at most $2$, with suitable weights. Then the classes need only be separable after the map, and the label of a new point is the sign of $\sum_k \lambda^*_k y_k K(a_k, a) + \beta^*$. @exr:ldual-cortes-vapnik separates the four points of the XOR pattern in this way.
 
 ## The soft margin
 
@@ -67,7 +67,7 @@ Input: points $a_k$, labels $y_k$, the bound $C$ (or $+\infty$), a tolerance.
 7. $\beta \leftarrow$ the mean of $y_k - \langle w, a_k \rangle$ over the $k$ with $0 < \lambda_k < C$
 :::
 
-The number $G_k$ is the partial derivative of the dual objective in $\lambda_k$, so step 4 is Newton's step on the line, which is exact for a quadratic function. Step 7 uses @prop:ldual-support-vectors. Each step costs $O(n)$ operations, and the program in `examples/C4/dual/` reaches the answer of @fig:ldual-svm to $10^{-9}$.
+The number $G_k$ is the partial derivative of the dual objective in $\lambda_k$, so step 4 is Newton's step on the line, which is exact for a quadratic function. Step 7 uses @prop:ldual-support-vectors. If every $\lambda_k$ is $0$ or $C$, step 7 has no terms. Then the KKT conditions give only bounds on $\beta$: the margin is at least $1$ where $\lambda_k = 0$ and at most $1$ where $\lambda_k = C$. Any $\beta$ between the bounds serves, and the program takes the midpoint. Each step costs $O(n)$ operations, and the program in `examples/C4/dual/` reaches the answer of @fig:ldual-svm to $10^{-9}$.
 
 ```go file=examples/C4/dual/dual.go region=svm-pair
 for k := range d {
@@ -110,7 +110,7 @@ So $H(p) \le -\sum_k p_k \log p_\theta(k) = \sum_k p_k \big( \log Z(\theta) - \l
 The function $\log Z$ is a log-sum-exp of linear functions of $\theta$, so $\phi$ is convex by @prop:cvxf-log-sum-exp. Its gradient is $\nabla \phi(\theta) = \sum_k p_\theta(k) f_k - m$. At a minimizer the gradient is zero, so $p_{\theta^*}$ has the means $m$. For it the bound holds with equality, so $p_{\theta^*}$ has the largest entropy among the distributions with the means $m$, and it is the only one.
 :::
 
-The bound @eq:ldual-entropy-bound is weak duality, and $\phi$ is the negative of the dual function: with the multiplier $-\theta$ for the means and one more multiplier for $\sum_k p_k = 1$, the infimum of the Lagrange function is $\langle \theta, m \rangle - \log Z(\theta)$ (@exr:ldual-die). The primal problem has $N$ unknowns, and the dual has only $d$. The answer has the form of a Gibbs distribution, the exponential of a linear function of the features, which @exr:kkt-entropy found from the KKT conditions. The dual is smooth and convex, and its Hessian is the covariance matrix of the features under $p_\theta$, so Newton's method suits it.
+The bound @eq:ldual-entropy-bound is weak duality, and $\phi$ is the negative of the dual function. Take the multiplier $-\theta$ for the means and the best multiplier for $\sum_k p_k = 1$. Then the infimum of the Lagrange function is $\langle \theta, m \rangle - \log Z(\theta)$ (@exr:ldual-die). The primal problem has $N$ unknowns, and the dual has only $d$. The answer has the form of a Gibbs distribution, the exponential of a linear function of the features, which @exr:kkt-entropy found from the KKT conditions. The dual is smooth and convex, and its Hessian is the covariance matrix of the features under $p_\theta$, so Newton's method suits it.
 
 ::: algorithm alg:ldual-max-entropy (Maximum entropy by Newton's method on the dual)
 Input: features $f_1, \dots, f_N \in \mathbb{R}^d$, means $m$, a tolerance.
@@ -144,7 +144,7 @@ for {
 }
 ```
 
-For the die, $f_k = k$ and $d = 1$. The answer is $p_k = r^k / \sum_l r^l$ with $r = e^{\theta^*}$, a geometric distribution cut to the six faces. The equation $\sum_k (k - 4.5) r^k = 0$ has the root $r \approx 1.4493$, reached in four Newton steps from $\theta = 0$. The entropy is $1.6136$, less than $\log 6 \approx 1.7918$, and it equals $\phi(\theta^*)$ to $10^{-12}$. @fig:ldual-max-entropy shows the distribution. A dual minimizer exists for each mean strictly between $1$ and $6$, since the mean of $p_\theta$ tends to $6$ as $\theta \to \infty$ and to $1$ as $\theta \to -\infty$.
+For the die, $f_k = k$ and $d = 1$. The answer is $p_k = r^k / \sum_l r^l$ with $r = e^{\theta^*}$, a geometric distribution cut to the six faces. The equation $\sum_k (k - 4.5) r^k = 0$ has the root $r \approx 1.4493$, reached in four Newton steps from $\theta = 0$ with the tolerance $10^{-12}$ on $\lvert g \rvert$. The entropy is $1.6136$, less than $\log 6 \approx 1.7918$, and it equals $\phi(\theta^*)$ to $10^{-12}$. @fig:ldual-max-entropy shows the distribution. A dual minimizer exists for each mean strictly between $1$ and $6$, since the mean of $p_\theta$ tends to $6$ as $\theta \to \infty$ and to $1$ as $\theta \to -\infty$.
 
 ::: figure fig:ldual-max-entropy {fig=c4-ldual-max-entropy width=0.7}
 The distribution of largest entropy on the faces of a die with the mean $4.5$. The probabilities are about $0.054$, $0.079$, $0.114$, $0.165$, $0.240$ and $0.347$. Each is $1.449$ times the one before. The dashed line is the uniform distribution $\frac16$, the answer for the mean $3.5$.

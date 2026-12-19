@@ -2633,7 +2633,7 @@ symbols:
       - scope: G2/06-conics-quadrics
         meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
       - scope: C4/04-lagrange-duality
-        meaning: the partition function of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
+        meaning: the normalizing sum of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences

@@ -49,7 +49,7 @@ Run `SVM` on the $18$ points of @fig:ldual-svm with $C = +\infty$. Check that $w
 :::
 
 ::: exercise exr:ldual-partition-compute {level=2 compute=true}
-For $n = 12$ and $W_{ij} = (ij \bmod 7) - 3$ for $i \ne j$, $W_{ii} = 0$, find $p^* = -142$ by trying all $2^{12}$ points. Compute the eigenvalue bound, about $-155.07$. Then show that $d^* = \max_\mu \big( n \lambda_{\min}(W + \operatorname{diag} \mu) - \sum_i \mu_i \big)$, and climb this concave function by subgradient steps, with the subgradient $n (v_i^2)_i - \mathbf 1$ for a unit eigenvector $v$ of $\lambda_{\min}$. Compare the result with $-143.17$.
+For $n = 12$ and $W_{ij} = (ij \bmod 7) - 3$ for $i \ne j$, $W_{ii} = 0$, find $p^* = -142$ by trying all $2^{12}$ points. Compute the eigenvalue bound, about $-155.07$. Then show that $d^* = \max_\mu \big( n \lambda_{\min}(W + \operatorname{diag} \mu) - \sum_i \mu_i \big)$, and climb this concave function by supergradient steps, with the supergradient $n (v_i^2)_i - \mathbf 1$ for a unit eigenvector $v$ of $\lambda_{\min}$. Compare the result with $-143.17$.
 :::
 
 ::: exercise exr:ldual-lean-weak {level=2 lean=true}

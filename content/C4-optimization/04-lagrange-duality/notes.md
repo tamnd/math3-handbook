@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-J. Lagrange used the multipliers of equations in his mechanics [@lagrange1788], and the dual problem grew out of them much later. J. von Neumann proved the minimax theorem for games in 1928 [@vonneumann1928a], and the duality of linear programs came from his talks with G. Dantzig in 1947. W. Fenchel defined the conjugate and proved the duality theorem for $f + g$ in 1949 [@fenchel1949]. R. T. Rockafellar built convex analysis on conjugates and on the optimal value function, and his book made perturbations the standard way to derive duals [@rockafellar1970]. E. T. Jaynes proposed maximum entropy as a rule of inference in 1957 [@jaynes1957]. C. Cortes and V. Vapnik introduced the support vector machine with the soft margin and kernels in 1995 [@cortes1995], and J. Platt gave the pairwise method for its dual [@platt1998].
+J. Lagrange used the multipliers of equations in his mechanics [@lagrange1788], and the dual problem grew out of them much later. J. von Neumann proved the minimax theorem for games in 1928 [@vonneumann1928a], and the duality of linear programs came from his talks with G. Dantzig in 1947. W. Fenchel defined the conjugate and proved the duality theorem for $f + g$ in 1949 [@fenchel1949]. R. T. Rockafellar built convex analysis on conjugates and on the optimal value function, and his book made perturbations the standard way to derive duals [@rockafellar1970]. E. T. Jaynes proposed maximum entropy as a rule of inference in 1957 [@jaynes1957]. B. Boser, I. Guyon and V. Vapnik used kernels for the widest strip in 1992, C. Cortes and V. Vapnik added the soft margin in 1995 [@cortes1995], and J. Platt gave the pairwise method for its dual [@platt1998].
 
 ## Where it goes
 

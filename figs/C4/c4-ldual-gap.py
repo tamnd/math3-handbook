@@ -34,11 +34,11 @@ ALT = ("Axes u and t. A curve comes down from the upper left, at (-1.6, 5.6), th
 @figure("c4-ldual-gap", size=(WIDE, 2.8), aspect="auto", alt=ALT)
 def gap(c):
     c.view(-2.1, 2.2, -3.0, 6.4)
-    c.axes(-1.8, 1.8, -2.6, 5.8, xlabel="u", ylabel="t", xticks=[-1, 1], yticks=[-2, 2, 4])
+    c.axes(-1.8, 1.8, -2.6, 5.8, xlabel="u", ylabel="t", xticks=[-1, 1], yticks=[-2, 2, 4], zero="")
     c.line((0, 0), (1, -2), color="muted", width=0.7, dash="dashed")
     c.curve(OUT, color="ink", width=0.8)
     c.curve(FEAS)
     c.point((-1, 2), color="ink")
     c.point((1, -2), color="ink")
     c.point((0, 1), label="p^* = 1", pos="above right", color="accent", size="footnotesize")
-    c.point((0, 0), label="d^* = 0", pos="right", size="footnotesize")
+    c.point((0, 0), label="d^* = 0", pos="below left", size="footnotesize")

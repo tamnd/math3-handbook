@@ -59,7 +59,7 @@ Input: $Q$ positive definite, $c$, $A$, $b$, and prices $\lambda \ge 0$.
 3. return $q$, and $Ax - b$, the gradient of $q$ at $\lambda$
 :::
 
-Step 3 is right because $\nabla_x \mathcal{L} = 0$ at $x(\lambda)$, so the chain rule gives $\nabla q(\lambda) = Ax(\lambda) - b$, the derivative of $\mathcal{L}$ in $\lambda$. With the gradient, the program in `examples/C4/dual/` climbs $q$ by steps $\lambda \leftarrow \max(\lambda + s (Ax - b), 0)$. For the point of the triangle nearest to $(2, 1)$ of @exr:kkt-triangle, written with $Q = I$ and $c = -(2, 1)$, the step $s = \frac13$ gives $q(\lambda)$ within $10^{-8}$ of $f(x^*) = -\frac32$ after $200$ steps, and $\lambda$ tends to the multipliers $(0, 0, 1)$ of Chapter 3.
+Step 3 is right because $\nabla_x \mathcal{L} = 0$ at $x(\lambda)$. So the chain rule gives $\nabla q(\lambda) = Ax(\lambda) - b$, the derivative of $\mathcal{L}$ in $\lambda$. With the gradient, the program in `examples/C4/dual/` climbs $q$ by steps $\lambda \leftarrow \max(\lambda + s (Ax - b), 0)$. For the point of the triangle nearest to $(2, 1)$ of @exr:kkt-triangle, written with $Q = I$ and $c = -(2, 1)$, the step $s = \frac13$ gives $q(\lambda)$ within $10^{-8}$ of $f(x^*) = -\frac32$ after $200$ steps, and $\lambda$ tends to the multipliers $(0, 0, 1)$ of Chapter 3.
 
 ```go file=examples/C4/dual/dual.go region=dual-value
 r := make([]float64, len(p.C)) // r = −(c + Aᵀλ)
@@ -84,7 +84,7 @@ A quadratic form is bounded below exactly when its matrix is [[positive-semidefi
 $$ q(\nu) = \begin{cases} -\sum_i \nu_i & \text{if } W + \operatorname{diag} \nu \text{ is positive semidefinite,} \\ -\infty & \text{otherwise.} \end{cases} $$ {#eq:ldual-partition-dual}
 
 ::: proposition prop:ldual-partition-bound (The eigenvalue bound for partitioning)
-Let $\lambda_{\min}$ be the smallest eigenvalue of $W$. Then $\langle x, Wx \rangle \ge n \lambda_{\min}$ for all $x \in \{ -1, 1 \}^n$, and $q(\nu) = n \lambda_{\min}$ at $\nu = -\lambda_{\min} (1, \dots, 1)$.
+Let $\lambda_{\min}$ be the smallest eigenvalue of $W$. Here $\lambda_{\min}$ and the eigenvalues $\lambda_k$ of $W$ are not multipliers. Then $\langle x, Wx \rangle \ge n \lambda_{\min}$ for all $x \in \{ -1, 1 \}^n$, and $q(\nu) = n \lambda_{\min}$ at $\nu = -\lambda_{\min} (1, \dots, 1)$.
 :::
 
 ::: proof
@@ -106,7 +106,7 @@ $$ q(\lambda, \nu) = \inf_x \big( f(x) + \langle A^{\mathsf T} \lambda + C^{\mat
 and $\inf_x ( f(x) - \langle y, x \rangle ) = -f^*(y)$ with $y = -A^{\mathsf T} \lambda - C^{\mathsf T} \nu$.
 :::
 
-So a table of conjugates is a table of duals. For "minimize $\lVert x \rVert$ subject to $Ax = b$", with any norm, the conjugate of the norm is the indicator of the unit ball of the [[dual-norm|dual norm]] $\lVert \cdot \rVert_*$. The dual function is $q(\nu) = -\langle b, \nu \rangle$ when $\lVert A^{\mathsf T} \nu \rVert_* \le 1$, and $-\infty$ otherwise. Replace $\nu$ by $-\nu$, and the dual problem reads "maximize $\langle b, \nu \rangle$ subject to $\lVert A^{\mathsf T} \nu \rVert_* \le 1$".
+So a table of conjugates is a table of duals. For "minimize $\lVert x \rVert$ subject to $Ax = b$", with any norm, the conjugate of the norm is the indicator of the unit ball of the dual norm $\lVert \cdot \rVert_*$ of @sec:cvxf-conjugate. The dual function is $q(\nu) = -\langle b, \nu \rangle$ when $\lVert A^{\mathsf T} \nu \rVert_* \le 1$, and $-\infty$ otherwise. Replace $\nu$ by $-\nu$, and the dual problem reads "maximize $\langle b, \nu \rangle$ subject to $\lVert A^{\mathsf T} \nu \rVert_* \le 1$".
 
 ::: check chk:ldual-function
 Compute the dual function of "minimize $x^2$ subject to $2 - x \le 0$". Where is it largest, and what is the largest value?

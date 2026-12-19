@@ -51,7 +51,7 @@ The gradient of $q(\nu) = -\frac14 \lVert A^{\mathsf T} \nu \rVert^2 - \langle b
 :::
 
 ::: solution exr:ldual-partition-ones
-Expand $(\sum_i x_i)^2 = \sum_i x_i^2 + \sum_{i \ne j} x_i x_j = n + \langle x, Wx \rangle$. For $n = 3$ the sum of three signs is odd, so $p^* = 1 - 3 = -2$. For $n = 4$ the sum can be $0$, so $p^* = -4$. The eigenvalues of $J - I$ are $n - 1$ and $-1$, so the bound is $-n$. The point $\nu = \mathbf 1$ is dual feasible, since $W + I = J$ is positive semidefinite, with the value $-n$. The dual problem does not change when the indices are permuted, and the average of the permuted copies of a dual optimal $\nu$ is again optimal, by concavity. So some optimal $\nu$ is $t \mathbf 1$, and $J + (t - 1) I \succeq 0$ needs $t \ge 1$. Hence $d^* = -n$. For $n = 3$ the gap is $1$. For $n = 4$ there is no gap. In general the gap is $1$ for odd $n$ and $0$ for even $n$.
+Expand $(\sum_i x_i)^2 = \sum_i x_i^2 + \sum_{i \ne j} x_i x_j = n + \langle x, Wx \rangle$. For $n = 3$ the sum of three signs is odd, so $p^* = 1 - 3 = -2$. For $n = 4$ the sum can be $0$, so $p^* = -4$. The eigenvalues of $J - I$ are $n - 1$ and $-1$, so the bound is $-n$. The point $\nu = \mathbf 1$ is dual feasible, since $W + I = J$ is positive semidefinite, with the value $-n$. The dual problem does not change when the indices are permuted. So the average of the permuted copies of a dual feasible $\nu$ is again dual feasible, with a value at least as large, by concavity. It has the form $t \mathbf 1$, and $J + (t - 1) I \succeq 0$ needs $t \ge 1$, so its value $-nt$ is at most $-n$. Hence $d^* = -n$. For $n = 3$ the gap is $1$. For $n = 4$ there is no gap. In general the gap is $1$ for odd $n$ and $0$ for even $n$.
 :::
 
 ::: solution exr:ldual-game

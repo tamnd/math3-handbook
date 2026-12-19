@@ -41,15 +41,31 @@ ALT = ("Three panels with the same 22 points, eleven hollow and eleven filled. T
        "C = 0.2 it is narrower; for C = 10 it is the narrowest, with fewer circled points.")
 
 
+def inbox(w, beta, level, box=(0.0, 5.3, 0.0, 4.8)):
+    """The two ends of the segment of the line w . a + beta = level inside the box."""
+    x0, x1, y0, y1 = box
+    ends = []
+    for x in (x0, x1):
+        y = (level - beta - w[0] * x) / w[1]
+        if y0 <= y <= y1:
+            ends.append((x, y))
+    for y in (y0, y1):
+        x = (level - beta - w[1] * y) / w[0]
+        if x0 <= x <= x1:
+            ends.append((x, y))
+    ends.sort()
+    assert len(ends) >= 2
+    return ends[0], ends[-1]
+
+
 @figure("c4-ldual-soft-margin", size=(FULL, 2.3), panels=3, share=False, alt=ALT)
 def soft_margin(*cs):
     for c, (C, w, beta, sv) in zip(cs, SOL):
-        def at(level, a2):
-            return ((level - beta - w[1] * a2) / w[0], a2)
         c.view(-0.3, 5.5, -0.3, 5.0)
         c.polygon([(0, 0), (5.3, 0), (5.3, 4.8), (0, 4.8)], color="light", width=0.4)
         for level, dash in ((0, "solid"), (-1, "dashed"), (1, "dashed")):
-            c.line(at(level, 0), at(level, 1), color="ink" if level == 0 else "muted", width=0.7, dash=dash)
+            p, q = inbox(w, beta, level)
+            c.segment(p, q, color="ink" if level == 0 else "muted", width=0.7, dash=dash)
         for k, (a, y) in enumerate(zip(A, Y)):
             c.point(a, hollow=y < 0, color="ink", r=1.4)
             if k in sv:

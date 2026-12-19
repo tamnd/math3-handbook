@@ -37,7 +37,7 @@ ALT = ("Axes u and t. A curve comes down from the upper left, at (0, 17), turns 
 @figure("c4-ldual-opening", size=(WIDE, 3.0), aspect="auto", alt=ALT)
 def opening(c):
     c.view(-2.4, 12.2, -1.2, 18.4)
-    c.axes(-2, 11.6, -0.6, 17.6, xlabel="u", ylabel="t", xticks=[-1, 4, 8], yticks=[5, 10, 15])
+    c.axes(-2, 11.6, -0.6, 17.6, xlabel="u", ylabel="t", xticks=[-1, 4, 8], yticks=[10])
     c.curve(OUT, color="ink", width=0.8)
     c.curve(FEAS)
     c.line((0, 4.5), (1, 3.5), color="ink", width=0.7)

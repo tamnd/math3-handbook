@@ -136,3 +136,16 @@ func TestMaxEntropyTwoMeans(t *testing.T) {
 		t.Errorf("theta %v is not symmetric about 3.5", theta)
 	}
 }
+
+// With a small box every multiplier sits at C, and β comes from the bounds of the KKT conditions.
+func TestSVMNoFreeMultiplier(t *testing.T) {
+	a := [][]float64{{-1}, {1}}
+	y := []float64{-1, 1}
+	lam, w, beta := SVM(a, y, 0.1, 1e-14, 1000)
+	if math.Abs(lam[0]-0.1) > 1e-12 || math.Abs(lam[1]-0.1) > 1e-12 {
+		t.Errorf("lambda = %v", lam)
+	}
+	if math.Abs(w[0]-0.2) > 1e-12 || math.Abs(beta) > 1e-12 {
+		t.Errorf("w = %v, beta = %v", w, beta)
+	}
+}

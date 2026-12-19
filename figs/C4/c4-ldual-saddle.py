@@ -32,25 +32,51 @@ for x in np.linspace(X0, X1, 181):
 assert level(5)(2.0001) - 2 < 1e-3
 
 ALT = ("Axes x and lambda. Level curves of the Lagrange function. The level 5, in the accent colour, is the vertical "
-       "line x = 2 together with a curve that rises from lambda = 0.5 at x = 0 to lambda = 2 at x = 2 and on. They "
-       "cross at the saddle point (2, 2). The levels 3 and 4 lie in the left and right sectors between them, and the "
-       "levels 6 and 7 in the upper and lower sectors. A dashed horizontal line at lambda = 2 passes through the "
-       "saddle point.")
+       "line x = 2 together with a curve that rises from lambda = 0.5 at x = 0 through lambda = 2 at x = 2 to "
+       "lambda = 5 at x = 3. They cross at the saddle point (2, 2) and cut the plane into four sectors. The levels 6 "
+       "and 7 lie in the upper left and lower right sectors, and the levels 3 and 4 in the lower left and upper right "
+       "sectors. A dashed horizontal line at lambda = 2 passes through the saddle point.")
+
+
+def pieces(f, x0, x1, n=1200):
+    """The parts of the graph of f on [x0, x1] with 0 <= f <= LMAX, cut at the edges of the box."""
+    xs = np.linspace(x0, x1, n)
+    ys = [f(x) for x in xs]
+    out, cur = [], []
+    for i, (x, y) in enumerate(zip(xs, ys)):
+        inside = 0 <= y <= LMAX
+        if i > 0:
+            xp, yp = xs[i - 1], ys[i - 1]
+            for edge in (0.0, LMAX):
+                if (yp - edge) * (y - edge) < 0:
+                    t = (edge - yp) / (y - yp)
+                    cur.append((xp + t * (x - xp), edge))
+                    if not inside:
+                        out.append(cur)
+                        cur = []
+        if inside:
+            cur.append((x, y))
+    if cur:
+        out.append(cur)
+    return [p for p in out if len(p) > 1]
 
 
 @figure("c4-ldual-saddle", size=(WIDE, 3.0), aspect="auto", alt=ALT)
 def saddle(c):
-    c.view(X0 - 0.4, X1 + 0.5, -0.5, LMAX + 0.6)
+    c.view(X0 - 0.4, X1 + 0.5, -0.4, LMAX + 0.4)
     c.axes(X0, X1, 0, LMAX, xlabel="x", ylabel="\\lambda", xticks=[1, 2, 3], yticks=[1, 2, 3, 4])
     c.segment((X0, 2), (X1, 2), color="muted", width=0.5, dash="dashed")
     for k in LEVELS:
         if k == 5:
             continue
-        c.function(level(k), X0, 1.999, n=400, ymax=3 * LMAX, color="ink", width=0.6)
-        c.function(level(k), 2.001, X1, n=400, ymax=3 * LMAX, color="ink", width=0.6)
-    c.function(level(5), X0, X1, n=400)
+        for a, b in ((X0, 1.999), (2.001, X1)):
+            for piece in pieces(level(k), a, b):
+                c.curve(piece, color="ink", width=0.6)
+    for piece in pieces(level(5), X0, X1):
+        c.curve(piece)
     c.segment((2, 0), (2, LMAX), color="accent", width=1.2)
     c.point((2, 2), label="(2, 2)", pos="below right", size="footnotesize")
-    for k, (x, pos) in {3: (0.6, "left"), 4: (1.0, "above"), 6: (3.3, "right"), 7: (3.3, "right")}.items():
-        c.label((x, level(k)(x)), f"{k}", pos=pos, size="scriptsize", color="muted")
-    c.label((3.3, level(5)(3.3)), "5", pos="right", size="scriptsize", color="accent")
+    for k, (x, y), pos in ((3, (0.35, level(3)(0.35)), "below"), (4, (1.0, level(4)(1.0)), "below"),
+                           (6, (1.69, level(6)(1.69)), "right"), (7, (1.5, level(7)(1.5)), "left"),
+                           (5, (3.0, LMAX), "right")):
+        c.label((x, y), f"{k}", pos=pos, size="scriptsize", color="accent" if k == 5 else "muted")

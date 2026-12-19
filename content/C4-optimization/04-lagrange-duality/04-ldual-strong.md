@@ -8,7 +8,7 @@ When $d^* = p^*$, the problem has **strong duality**: the best lower bound from 
 
 Look again at the proof of @thm:kkt-convex-slater. It worked in the space of the pairs $(u, t)$, with the set
 $$ \mathcal{G} = \{ (u, t) \in \mathbb{R}^m \times \mathbb{R} : g(x) \le u \text{ and } f(x) \le t \text{ for some } x \} . $$
-For one constraint, a price $\lambda \ge 0$ gives the lines $t + \lambda u = c$ of slope $-\lambda$. The value $q(\lambda) = \inf_x ( f(x) + \lambda g(x) )$ is the largest $c$ such that $\mathcal{G}$ lies on or above the line, so $q(\lambda)$ is the height where the lowest such line meets the axis $u = 0$. The dual problem looks for the line that meets the axis highest. The primal value $p^*$ is the lowest point of $\mathcal{G}$ on the axis. Strong duality says that some line, or a sequence of lines, reaches up to $(0, p^*)$.
+For one constraint, a price $\lambda \ge 0$ gives the lines $t + \lambda u = c$ of slope $-\lambda$. The value $q(\lambda) = \inf_x ( f(x) + \lambda g(x) )$ is the largest $c$ such that $\mathcal{G}$ lies on or above the line, so $q(\lambda)$ is the height where the highest such line meets the axis $u = 0$. The dual problem looks for the line that meets the axis highest. The primal value $p^*$ is the lowest point of $\mathcal{G}$ on the axis. Strong duality says that some line, or a sequence of lines, reaches up to $(0, p^*)$.
 
 When $\mathcal{G}$ is convex, the supporting hyperplane theorem puts a line through the boundary point $(0, p^*)$ with all of $\mathcal{G}$ above it. The only danger is a vertical line, which has no slope $-\lambda$. Slater's condition puts a point of $\mathcal{G}$ strictly to the left of the axis, and a vertical line through $(0, p^*)$ with $\mathcal{G}$ on its right cannot exist. This was the proof of @thm:kkt-convex-slater, and its result is strong duality.
 
@@ -33,7 +33,7 @@ This is the second half of the milestone of this book. For convex problems with 
 
 ## The KKT conditions as a zero gap
 
-With strong duality, the optimal pairs are the KKT points of Chapter 3. The next statement holds for any problem whose functions are differentiable, convex or not.
+With strong duality, the optimal pairs are the KKT points of Chapter 3. Part 1 of the next statement holds for any problem whose functions are differentiable, convex or not. Part 2 needs convexity.
 
 ::: proposition prop:ldual-kkt-gap (The KKT conditions and the gap)
 Let $f$, $g_i$ and $h_j$ be differentiable on $\mathbb{R}^n$.
@@ -48,7 +48,7 @@ $$ f(x^*) = q(\lambda^*, \nu^*) \le \mathcal{L}(x^*, \lambda^*, \nu^*) = f(x^*) 
 is an equality. So $\sum_i \lambda^*_i g_i(x^*) = 0$, which gives complementary slackness term by term, and $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ over $\mathbb{R}^n$. By Fermat's rule its gradient is $0$ at $x^*$. Feasibility and $\lambda^* \ge 0$ hold by assumption. For 2, the proof of @thm:kkt-sufficient showed that $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, with the value $f(x^*)$. So $q(\lambda^*, \nu^*) = f(x^*)$, and @cor:ldual-certificate finishes the proof.
 :::
 
-So for a convex differentiable problem with a Slater point, there are three ways to say the same thing: $x^*$ and $(\lambda^*, \nu^*)$ satisfy the KKT conditions, they form a saddle point of the Lagrange function, and they solve the primal and the dual with no gap. Chapters 9 and 10 build methods on each of the three.
+So for a convex differentiable problem with a Slater point, there are three ways to say the same thing. The point $x^*$ and the pair $(\lambda^*, \nu^*)$ satisfy the KKT conditions. They form a saddle point of the Lagrange function. They solve the primal and the dual with no gap. Chapters 9 and 10 build methods on each of the three.
 
 ## When the gap is positive
 
@@ -66,7 +66,7 @@ from $x = 1$ and $x = -1$. At $\lambda = 2$ the function $(x^2 - 1)^2$ has the i
 2. The function $x^2 / y$ is convex on $D$, as the perspective of $x^2$ (@prop:cvxf-perspective). A feasible point has $x = 0$, so $p^* = e^0 = 1$. For $\lambda \ge 0$, take $x = t$ and $y = t^3$ with $t \to \infty$. Then $e^{-t} + \lambda / t \to 0$, and the Lagrange function is positive, so $q(\lambda) = 0$ and $d^* = 0$.
 :::
 
-@fig:ldual-gap shows the first problem. The set of the pairs $(x, f(x))$ is not convex, and the best line touches it at two points on both sides of the axis. In the second problem the set $\mathcal{G}$ is convex, but no point of the domain has $x^2 / y < 0$. The set $\mathcal{G}$ does not reach to the left of the axis, and the separating line is vertical.
+@fig:ldual-gap shows the first problem. The set $\mathcal{G}$, here the set of the pairs $(x, f(x))$, is not convex, and the best line touches it at two points on both sides of the axis. In the second problem the set $\mathcal{G}$ is convex, but no point of the domain has $x^2 / y < 0$. The set $\mathcal{G}$ does not reach to the left of the axis, and the separating line is vertical.
 
 ::: figure fig:ldual-gap {fig=c4-ldual-gap width=0.75}
 The curve of the pairs $(u, t) = (x, (x^2 - 1)^2 - 2x)$ for $-1.6 \le x \le 1.6$, with the feasible part $u \le 0$ in the accent colour. Its lowest point on the axis is $(0, 1) = (0, p^*)$. The dashed line $t = -2u$ touches the curve at $u = -1$ and $u = 1$ and meets the axis at $d^* = 0$. The gap is $1$.

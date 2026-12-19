@@ -1,11 +1,14 @@
 """C4, a helper of the figure programs of Chapter 4: a Python copy of SVM of examples/C4/dual, the dual of the
 support vector machine solved by updates of pairs of multipliers."""
 
+import math
+
 
 def svm(a, y, C, tol=1e-12, sweeps=5000):
     """The soft-margin SVM by pairs of multipliers (as SVM in Go): for each pair (i, j), move lam_i by y_i t and
     lam_j by -y_j t, with t the exact maximizer of the dual along the pair, cut to the box [0, C]. Returns lam, w
-    and beta, with beta the mean of y_k - <w, a_k> over the multipliers strictly inside the box."""
+    and beta, with beta the mean of y_k - <w, a_k> over the multipliers strictly inside the box. If there are none,
+    beta is the midpoint of the bounds that the KKT conditions give."""
     n, dim = len(a), len(a[0])
     lam, w = [0.0] * n, [0.0] * dim
 
@@ -37,5 +40,10 @@ def svm(a, y, C, tol=1e-12, sweeps=5000):
         if moved <= tol:
             break
     free = [k for k in range(n) if tol < lam[k] < C - tol]
-    beta = sum(y[k] - dot(w, a[k]) for k in free) / len(free) if free else 0.0
-    return lam, w, beta
+    if free:
+        return lam, w, sum(y[k] - dot(w, a[k]) for k in free) / len(free)
+    lo = max((y[k] - dot(w, a[k]) for k in range(n) if (lam[k] <= tol) == (y[k] > 0)), default=-math.inf)
+    hi = min((y[k] - dot(w, a[k]) for k in range(n) if (lam[k] <= tol) != (y[k] > 0)), default=math.inf)
+    if lo == -math.inf or hi == math.inf:
+        return lam, w, hi if lo == -math.inf else lo
+    return lam, w, (lo + hi) / 2

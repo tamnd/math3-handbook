@@ -29,7 +29,7 @@ assert F(1, 1) == F(0, 0) == 1 and F(1, 0) == F(0, 1) == -1
 ALT = ("The unit square with axes s and r. The lower left and upper right quarters are tinted. Four hyperbolas, two "
        "in each tinted quarter and two in each other quarter, curve around the centre. A cross of two lines in the "
        "accent colour, s = 1/2 and r = 1/2, divides the square, and the centre (1/2, 1/2) is marked as the saddle "
-       "point.")
+       "point. The tinted quarters are marked F > 0 and the other two F < 0.")
 
 
 @figure("c4-ldual-pennies", size=(WIDE, 2.6), alt=ALT)
@@ -47,7 +47,7 @@ def pennies(c):
     c.segment((0.5, 0), (0.5, 1), color="accent", width=1.0)
     c.segment((0, 0.5), (1, 0.5), color="accent", width=1.0)
     c.point((0.5, 0.5), color="accent")
-    c.label((0.88, 0.88), "F > 0", size="scriptsize", pos="center")
-    c.label((0.12, 0.12), "F > 0", size="scriptsize", pos="center")
-    c.label((0.88, 0.12), "F < 0", size="scriptsize", pos="center")
-    c.label((0.12, 0.88), "F < 0", size="scriptsize", pos="center")
+    c.label((0.67, 0.67), "F > 0", size="scriptsize", pos="center")
+    c.label((0.33, 0.33), "F > 0", size="scriptsize", pos="center")
+    c.label((0.67, 0.33), "F < 0", size="scriptsize", pos="center")
+    c.label((0.33, 0.67), "F < 0", size="scriptsize", pos="center")

@@ -2,7 +2,7 @@
 title: Sensitivity and prices
 ---
 
-In N2 a multiplier was the rate at which the extreme value moves with the level of the constraint (@prop:lag-multiplier-rate). That was a local statement, with a smooth curve of solutions. Duality gives a global form, with no derivatives at all.
+In N2 a multiplier was the rate at which the extreme value moves with the level of the constraint (@prop:lag-multiplier-rate). That was a local statement, with a smooth curve of solutions. Duality gives a global form, with no derivatives at all. In N2 the multiplier satisfies $\nabla f = \lambda \nabla g$, and the rate is $+\lambda$. Here the Lagrange function is $f + \lambda g$, so the sign of the multiplier changes, and the rate is $-\lambda^*$ in @thm:ldual-sensitivity.
 
 ::: definition def:ldual-value-function (Optimal value function)
 The **optimal value function** of the problem is
@@ -54,7 +54,7 @@ and $y^* = (1, 1, 0)$ has the value $7$. The dual has a reading of its own. A se
 
 By @thm:ldual-sensitivity the prices are rates. If the demand for $N_1$ rises from $4$ to $4 + \varepsilon$, the cheapest diet moves to $(1 + \varepsilon, 2 - \varepsilon)$ and the cost to $7 + \varepsilon$, at the price $y^*_1 = 1$. The demand for $N_3$ has the price $0$: the cheapest diet gives $x + 3y = 7$, more $N_3$ than the $6$ units needed, and a small change of this demand costs nothing. This is complementary slackness, read as economics. A nutrient that is in surplus is free. @exr:ldual-diet-range follows the price of $N_1$ as $\varepsilon$ grows.
 
-The portfolio problem of @prop:kkt-markowitz has the return constraint $h_1(w) = \mu^{\mathsf T} w - r = 0$, and the perturbation $h_1(w) = v_1$ asks for the return $r + v_1$. So by @thm:ldual-sensitivity its multiplier is $\nu^*_1 = -\frac{d}{dr} \sigma^2(r) = -2(Ar - B)/D$, with the constants $A, B, C, D$ of that proposition. The proof there found $\nu_1 = -2\alpha$, the same number. On the efficient frontier of @fig:kkt-markowitz, $r > B/A$ and $\nu^*_1 < 0$: each extra unit of return costs the variance $2(Ar - B)/D$.
+The portfolio problem of @prop:kkt-markowitz has the return constraint $h_1(w) = \mu^{\mathsf T} w - r = 0$, and the perturbation $h_1(w) = v_1$ asks for the return $r + v_1$. So by @thm:ldual-sensitivity its multiplier is $\nu^*_1 = -\frac{d}{dr} \sigma^2(r) = -2(Ar - B)/D$, with the constants $A, B, C, D$ of that proposition, which are not the matrix $A$ and the domain $D$ of this chapter. The proof there found $\nu_1 = -2\alpha$, the same number. On the efficient frontier of @fig:kkt-markowitz, $r > B/A$ and $\nu^*_1 < 0$: each extra unit of return costs the variance $2(Ar - B)/D$.
 
 ::: check chk:ldual-sensitivity
 For "minimize $x^2$ subject to $1 - x \le u$", compute $p^*(u)$ and the multiplier at $u = 0$, and check @eq:ldual-sensitivity at $u = -1$ and at $u = 2$.

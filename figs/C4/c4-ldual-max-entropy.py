@@ -49,8 +49,8 @@ ALT = ("A bar chart with six bars over the faces 1 to 6 of a die. The bars grow 
 
 @figure("c4-ldual-max-entropy", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def max_entropy(c):
-    c.view(-0.2, 7.0, -0.05, 0.43)
-    c.axes(0.2, 6.6, 0, 0.38, xlabel="k", ylabel="p_k", xticks=[], yticks=[0.1, 0.2, 0.3])
+    c.view(-0.2, 7.0, -0.05, 0.47)
+    c.axes(0.2, 6.6, 0, 0.38, xlabel="k", ylabel="p_k", xticks=[], yticks=[0.1, 0.2, 0.3], over=0.04)
     for k, pk in zip(K, P):
         c.region([(k - 0.3, 0), (k + 0.3, 0), (k + 0.3, pk), (k - 0.3, pk)], color="accent", k=0.6, edge="ink")
         c.label((k, 0), f"{k}", pos="below", size="footnotesize")

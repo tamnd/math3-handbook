@@ -40,8 +40,8 @@ def dual_function(c):
     c.view(-0.5, L1 + 0.9, -0.8, TMAX + 0.9)
     c.axes(0, L1, 0, TMAX, xlabel="\\lambda", ylabel="t", xticks=[1, 2, 3, 4, 5], yticks=[1, 5, 10])
     for x in XS:
-        c.function(line(x), 0, L1, n=2, color="muted", width=0.6)
         end = min(L1, (TMAX - x * x - 1) / ((x - 2) * (x - 4))) if (x - 2) * (x - 4) > 0 else L1
+        c.segment((0, line(x)(0)), (end, line(x)(end)), color="muted", width=0.6)
         c.label((end, line(x)(end)), f"x = {x:g}", pos="right" if end == L1 else "above", size="scriptsize",
                 color="muted")
     c.function(q, 0, L1)

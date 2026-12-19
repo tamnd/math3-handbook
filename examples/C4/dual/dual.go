@@ -58,7 +58,8 @@ func DualAscent(p kkt.QP, s float64, steps int) (lam, x []float64, q float64, er
 //
 // by exact maximization over pairs (λ_i, λ_j). C = +∞ gives the hard margin. The sweeps over all pairs stop when
 // no step is larger than tol. It returns the multipliers, the normal w = Σ λ_k y_k a_k and the intercept β, the
-// mean of y_k − ⟨w, a_k⟩ over the k with tol < λ_k < C − tol.
+// mean of y_k − ⟨w, a_k⟩ over the k with tol < λ_k < C − tol. If there is no such k, the KKT conditions only
+// bound β, and it returns the midpoint of the bounds.
 func SVM(a [][]float64, y []float64, C, tol float64, sweeps int) (lam, w []float64, beta float64) {
 	n := len(a)
 	lam = make([]float64, n)
@@ -103,9 +104,24 @@ func SVM(a [][]float64, y []float64, C, tol float64, sweeps int) (lam, w []float
 		}
 	}
 	if free > 0 {
-		beta /= float64(free)
+		return lam, w, beta / float64(free)
 	}
-	return lam, w, beta
+	lo, hi := math.Inf(-1), math.Inf(1)
+	for k := range a {
+		s := y[k] - dot(w, a[k]) // the β that puts a_k on the edge of the strip
+		if (lam[k] <= tol) == (y[k] > 0) {
+			lo = math.Max(lo, s)
+		} else {
+			hi = math.Min(hi, s)
+		}
+	}
+	switch {
+	case math.IsInf(lo, -1):
+		return lam, w, hi
+	case math.IsInf(hi, 1):
+		return lam, w, lo
+	}
+	return lam, w, (lo + hi) / 2
 }
 
 // box returns the interval of the t with l + s t in [0, C], for s = ±1.

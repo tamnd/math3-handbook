@@ -38,13 +38,13 @@ $$ q(\lambda, \nu) \le d^* \le p^* \le f(x) , $$
 so $x$ is within $f(x) - q(\lambda, \nu)$ of optimal. If the gap of the pair is $0$, then $x$ is primal optimal, $(\lambda, \nu)$ is dual optimal, and $p^* = d^*$.
 :::
 
-A program that claims an approximate minimizer can attach a dual feasible pair as a certificate. Anyone can check the claim by computing two numbers. The program of @sec:ldual-function does this for a quadratic program, and the methods of Chapter 9 stop when the gap of the pair falls below a tolerance.
+A program that claims an approximate minimizer can attach a dual feasible pair as a certificate. Anyone can check the claim by computing two numbers. The program of @sec:ldual-function computes such lower bounds $q(\lambda)$ for a quadratic program, and the methods of Chapter 9 stop when the gap of a pair falls below a tolerance.
 
 ## A bound for a hard problem
 
 Weak duality is most useful when the primal problem is hard. For the partition problem, @prop:ldual-partition-bound gives the bound $n \lambda_{\min}$ from one eigenvalue. Take $n = 10$ and the matrix with the entries
 $$ W_{ij} = (ij \bmod 7) - 3 \quad (i \ne j) , \qquad W_{ii} = 0 , $$
-where $ij \bmod 7$ is the remainder of $ij$ on division by $7$. A program that tries all $2^{10} = 1024$ sign vectors finds $p^* = -94$. The smallest eigenvalue of $W$ is about $-10.04$, which gives the bound $-100.4$. The best dual bound is better: a numerical maximization of $q$ over the $\nu$ with $W + \operatorname{diag} \nu$ positive semidefinite gives $d^*$ near $-95.45$. So the gap is about $1.45$, and it is positive. For $n = 40$ the search would take $2^{40} \approx 10^{12}$ steps, but the dual bound still costs a few eigenvalue computations.
+where $ij \bmod 7$ is the remainder of $ij$ on division by $7$. A program that tries all $2^{10} = 1024$ sign vectors finds $p^* = -94$. The smallest eigenvalue of $W$ is about $-10.04$, which gives the bound $-100.4$. The best dual bound is better: a numerical maximization of $q$ over the $\nu$ with $W + \operatorname{diag} \nu$ positive semidefinite gives $d^*$ near $-95.45$. So the gap is about $1.45$, and it is positive. For $n = 40$ the search would take $2^{40} \approx 10^{12}$ steps, but the eigenvalue bound costs one eigenvalue computation, and $d^*$ a convex problem in $40$ variables.
 
 The dual of the partition problem is a semidefinite program, and Chapter 9 computes such duals by interior point methods. M. Goemans and D. Williamson rounded the solution of a closely related semidefinite program to a good partition.
 
