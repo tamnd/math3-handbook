@@ -1,0 +1,9 @@
+title: Phân tích giá trị kỳ dị
+budget: 28
+concepts: [bidiagonal-matrix, golub-kahan-bidiagonalization, numerical-rank, truncated-svd, low-rank-approximation, randomized-svd, tikhonov-regularization, discrete-picard-condition, l-curve, total-least-squares]
+figures: [c3-svdc-opening, c3-svdc-perturbation, c3-svdc-bidiagonal-steps, c3-svdc-bulge, c3-svdc-convergence, c3-svdc-image, c3-svdc-picard, c3-svdc-filter, c3-svdc-lcurve, c3-svdc-tls]
+sources: [golubvanloan2013, trefethenbau1997, bjorck1996, hansen2010, vanhuffel1991, stewart1993, beltrami1873, jordan1874, eckart1936, golub1965, golub1970, chan1982, demmel1990, mirsky1960, wedin1972, tikhonov1963, hansen1990, hansen1992, golubvanloan1980, halko2011, pearson1901, hoerl1970]
+source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/chapter.yaml
+source_hash: "78ac0d75"
+translator: agent
+reviewed_by: ""
