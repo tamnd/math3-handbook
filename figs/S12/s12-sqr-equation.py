@@ -22,7 +22,8 @@ def equation(a, b, c3):
     for p, c in zip((a, b, c3), CS):
         p.axes(-3, 3, -1.5 * YS, 9 * YS, xticks=[-2, 2] if c >= 0 else [], yticks=[], zero="", ylabel="")
         p.function(lambda x: x * x * YS, -3, 3)
-        p.segment((-3, c * YS), (3, c * YS), color="accent", dash="dashed")
+        # below the x axis the line stops short of the right end, clear of the x label
+        p.segment((-3, c * YS), (3 if c >= 0 else 2.4, c * YS), color="accent", dash="dashed")
         for x in sols[c]:
             p.point((float(x), c * YS), color="accent")
     a.caption = "$c = 4$: two solutions"

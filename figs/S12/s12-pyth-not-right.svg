@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.64pt" height="162.18pt" viewBox="0 0 285.64 162.18">
 <!-- figure s12-pyth-not-right from figs/S12/s12-pyth-not-right.py, function not_right; fig:pyth-not-right -->
-<metadata id="m3-figure">{"name": "s12-pyth-not-right", "source": "figs/S12/s12-pyth-not-right.py", "function": "not_right", "labels": ["fig:pyth-not-right"], "sha256": "dd7432b9942603fa6a71f6ae20952bd170acf7470b5bc710fa54f3a400d3a4f9", "alt": "Two triangles with squares on their three sides. In the first triangle the angle at C is acute, and the squares have the areas 10, 16 and 18. In the second the angle at C is obtuse, and the squares have the areas 5, 16 and 29."}</metadata>
+<metadata id="m3-figure">{"name": "s12-pyth-not-right", "source": "figs/S12/s12-pyth-not-right.py", "function": "not_right", "labels": ["fig:pyth-not-right"], "sha256": "0f15d0a36f9f60415ba1d240d0e02a9bfd36e37baadeb3bc8cb0e82ed284bbc9", "alt": "Two triangles with squares on their three sides. In the first triangle the angle at C is acute, and the squares have the areas 10, 16 and 18. In the second the angle at C is obtuse, and the squares have the areas 5, 16 and 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,7 +106,7 @@
 <use xlink:href="#glyph-0-7" x="245.498" y="43.289"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="197.353" y="100.358"/>
+<use xlink:href="#glyph-0-4" x="197.833" y="100.95"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="220.567" y="154.26"/>

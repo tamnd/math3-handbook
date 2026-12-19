@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.71pt" height="134.26pt" viewBox="0 0 281.71 134.26">
 <!-- figure s12-simf-chain from figs/S12/s12-simf-chain.py, function simf_chain; fig:simf-chain -->
-<metadata id="m3-figure">{"name": "s12-simf-chain", "source": "figs/S12/s12-simf-chain.py", "function": "simf_chain", "labels": ["fig:simf-chain"], "sha256": "6fa52a4c154cd52723107c320081597835c216eb857f2b1281d156357392b67f", "alt": "A small triangle A B C, its enlargement from a point O with the scale factor 1.5 drawn dashed, and on the right a triangle D E F that is the dashed triangle after a quarter turn. D E F has the same shape as A B C and is one and a half times as large."}</metadata>
+<metadata id="m3-figure">{"name": "s12-simf-chain", "source": "figs/S12/s12-simf-chain.py", "function": "simf_chain", "labels": ["fig:simf-chain"], "sha256": "16f0961705a31df1bb1f27ea20d5b1c6673cdafe00f5bdacd906293bacbeab45", "alt": "A small triangle A B C, its enlargement from a point O with the scale factor 1.5 drawn dashed, and on the right a triangle D E F that is the dashed triangle after a quarter turn. D E F has the same shape as A B C and is one and a half times as large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <use xlink:href="#glyph-0-0" x="4.096" y="129.969"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="44.326" y="121.663"/>
+<use xlink:href="#glyph-0-1" x="37.195" y="106.827"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="109.857" y="121.565"/>

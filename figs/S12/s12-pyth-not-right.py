@@ -37,4 +37,9 @@ def not_right(p, q):
         c.label(tuple(centre(sq_a)), str(sa), halo=True)
         c.label(tuple(centre(sq_b)), str(sb), halo=True)
         c.label(tuple(centre(sq_c)), str(sc), halo=True)
-        c.point(C, "C", pos="above left" if c is p else "below left", r=1.2)
+        if c is p:
+            c.point(C, "C", pos="above left", r=1.2)
+        else:
+            # the obtuse panel: put C in the middle of the gap between the 5 square and the 16 square
+            c.point(C, r=1.2)
+            c.label(C, "C", pos=240, gap=3)

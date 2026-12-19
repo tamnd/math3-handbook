@@ -47,7 +47,8 @@ def not_tests(a, b):
     draw_tri(b, [A, B, C2])
     draw_tri(b, [A, B, C1], fill=None, dash="dashed")
     b.arc(B, 4, 70, 170, color="muted")
-    mark_angle(b, A, B, C2, label=r"30^\circ", r=14)
+    mark_angle(b, A, B, C2, r=14)
+    b.label(A, r"30^\circ", pos=17, gap=16)  # a little above the lower side AB, so that it does not sit on it
     b.equal_marks(B, C1, n=2)
     b.equal_marks(B, C2, n=2)
     b.points([A, B, C1, C2], ["A", "B", "C'", "C"], pos=["below left", "below right", "above left", "above"])

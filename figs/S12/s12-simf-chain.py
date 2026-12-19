@@ -39,7 +39,7 @@ def simf_chain(a):
     a.polygon(TRI, fill=START, color="ink", width=LINE)
     a.polygon(DEF, fill=IMAGE, color="accent", width=LINE)
     a.point(O, "O", pos="left")
-    for p, s, pos in zip(TRI, ("A", "B", "C"), ("below", "below", "above")):
+    for p, s, pos in zip(TRI, ("A", "B", "C"), ("above left", "below", "above")):
         a.point(p, s, pos=pos)
     for p, s, pos in zip(DEF, ("D", "E", "F"), ("below right", "above right", "left")):
         a.point(p, s, pos=pos)

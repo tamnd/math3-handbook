@@ -53,5 +53,5 @@ def thin(c):
     o = proj((0.0, 0.0, 0.0))
     for p in PATCH:
         c.segment(o, proj(p), width=0.6)
-    c.point(o, "O", pos="below left")
+    c.point(o, "O", pos="below right")  # right of the meridian that passes just left of O
     c.label((o + proj(PATCH[1])) / 2, "r", pos="below right")

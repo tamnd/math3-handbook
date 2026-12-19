@@ -35,6 +35,7 @@ def simf_same_pi(a):
     a.polygon(HEX1, fill=START, color="ink", width=LINE)
     for p in HEX2:
         a.segment(O, p, color="muted", dash="dashed", width=0.5)
-    a.point(O, "O", pos="below")
-    a.label(HEX1[0], "P", pos="right")
+    a.point(O)
+    a.label(O, "O", pos=-75, gap=5)  # between two dashed diameters
+    a.label(HEX1[0], "P", pos=-40)  # below the dashed line OP'
     a.label(HEX2[0], "P'", pos="right")
