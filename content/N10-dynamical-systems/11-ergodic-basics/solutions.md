@@ -121,7 +121,7 @@ example {α M : Type*} [AddCommMonoid M] {f : α → α} {x : α}
   h.birkhoffSum_eq g n
 ```
 
-The step uses that $x$ is a fixed point of every iterate, `IsFixedPt.iterate`, so the new term `g (f^[n] x)` is `g x`. This is part 1 of @exr:erg-periodic-average with $p = 1$.
+The step uses that $x$ is a fixed point of every iterate, `IsFixedPt.iterate`, so the new term `g (f^[n] x)` is `g x`. This is part 1 of @exr:erg-periodic-average with $p = 1$. The file was checked against Mathlib.
 :::
 
 ::: solution exr:erg-krylov-limits
