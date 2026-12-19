@@ -1,0 +1,12 @@
+key: newton1704
+type: incollection
+authors: [Isaac Newton]
+title: "Enumeratio linearum tertii ordinis"
+booktitle: "Opticks: or, a Treatise of the Reflexions, Refractions, Inflexions and Colours of Light. Also Two Treatises of the Species and Magnitude of Curvilinear Figures"
+publisher: Samuel Smith and Benjamin Walford
+address: London
+year: 1704
+pages: 139-162
+url: https://cudl.lib.cam.ac.uk/view/MS-ADD-03961/3
+open: true
+note: In Latin, printed as the first of two mathematical appendices to the Opticks. Newton reduces every plane cubic curve to one of four equations, among them y^2 = ax^3 + bx^2 + cx + d, the divergent parabolas, and lists 72 species. The link is to the manuscript in the Cambridge Digital Library.
