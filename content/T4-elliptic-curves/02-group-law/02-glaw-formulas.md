@@ -110,7 +110,7 @@ The method `Mul` finds $nP$ in about $2\log_2 n$ steps by repeated doubling.
 
 N5 met the group law as the addition of a torus. The map $z \mapsto (\wp(z), \wp'(z))$ sends $\mathbb{C}/\Lambda$ onto $y^2 = 4x^3 - g_2x - g_3$ (@prop:ell-torus-curve). The substitution $y = 2Y$ gives a short form, and a slope $m$ becomes $\lambda = m/2$. So @eq:glaw-short-add says
 $$ x_3 = \frac{m^2}{4} - x_1 - x_2 , \qquad m = \frac{\wp'(z) - \wp'(w)}{\wp(z) - \wp(w)} , $$
-for $x_1 = \wp(z)$ and $x_2 = \wp(w)$. By @thm:ell-addition, $x_3 = \wp(z + w)$. So the map carries $z + w$ to the sum of the points (@eq:ell-group-law).
+for $x_1 = \wp(z)$ and $x_2 = \wp(w)$ with $\wp(z) \neq \wp(w)$. By @thm:ell-addition, $x_3 = \wp(z + w)$. The sign of $y$ agrees too: the third point of the line is $\Phi(-z - w)$, and its reflection is $\Phi(z + w)$ since $\wp'$ is odd. So the map carries $z + w$ to the sum of the points (@eq:ell-group-law).
 
 ::: check chk:glaw-formulas
 1. On $y^2 = x^3 + 1$, use @eq:glaw-short-add to add $(2, 3)$ and $(-1, 0)$.

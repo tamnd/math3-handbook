@@ -85,7 +85,7 @@ Suppose that the nine points $P$, $Q$, $R$, $P * Q$, $P + Q$, $Q * R$, $Q + R$, 
 - Every one of the nine points lies on some $\ell_i$, so $F_2$ vanishes at all nine, as $F_E$ does.
 - $F_E$ has no linear factor $L$, since the line $L = 0$ would meet the rest of $E$ in a singular point. So $F_2$ is not a multiple of $F_E$, and $E$ is irreducible.
 - No four of the nine points lie on a line, since a line meets $E$ in at most three points.
-- No seven lie on a conic. By @prop:cubc-bezout-conic, or by @thm:cubc-line-cubic for a pair of lines, such a conic would share a component with the irreducible curve $E$.
+- No seven lie on a conic. By @prop:cubc-bezout-conic over $\overline{K}$, or by @thm:cubc-line-cubic for a pair of lines, such a conic would share a component with the irreducible curve $E$.
 
 Now take $G = m_1 m_2 m_3$, which vanishes at the first eight points (@fig:glaw-nine-points). The theorem gives $G(X) = 0$. The line $m_1$ meets $E$ only at $Q$, $R$ and $Q * R$, so $X$ is not on $m_1$, and in the same way not on $m_2$. So $X$ lies on $m_3$, whose points on $E$ are $P$, $Q + R$ and $Y$. Since $X \ne P$ and $X \ne Q + R$, we get $X = Y$.
 
@@ -97,11 +97,11 @@ The nine points of the Cayley-Bacharach argument for the triple of @fig:glaw-ass
 
 The nine points can coincide, for instance when $P = Q$, and then the argument breaks.
 
-Over $\mathbb{C}$, continuity finishes the proof. By @thm:ell-uniformization and @prop:ell-torus-curve, a homeomorphism from a torus $\mathbb{C}/\Lambda$ onto $E(\mathbb{C})$ turns the chord rule into the addition of the torus. So both sides of the associative law are continuous in $(P, Q, R)$. Each coincidence is a polynomial condition on the coordinates, so the triples in general position are dense, and the two sides agree everywhere.
+Over $\mathbb{C}$ the torus settles every case. Put $g_2 = -4a$ and $g_3 = -4b$. The map $(x, y) \mapsto (x, 2y)$ carries $E$ onto $y^2 = 4x^3 - g_2x - g_3$ and lines to lines. By @thm:ell-uniformization and @eq:ell-group-law, $z \mapsto (\wp(z), \wp'(z))$ is a group isomorphism from $\mathbb{C}/\Lambda$ onto this curve for the chord-and-tangent law. So the law on $E(\mathbb{C})$ is associative.
 
 In characteristic 0, the coefficients and the coordinates of $P$, $Q$, $R$ generate a field that embeds in $\mathbb{C}$. The formulas of @prop:glaw-formulas commute with embeddings, so the law holds in $E(K)$.
 
-In characteristic $p$ one goes through the formulas. In general position each side of @eq:glaw-assoc-star is a rational function with integer coefficients of $a$, $b$ and the coordinates of $P$, $Q$, $R$. A computer algebra system finds that their difference vanishes modulo the relations $y_i^2 = x_i^3 + ax_i + b$. This *symbolic check* has integer coefficients, so it holds in every characteristic. The degenerate cases give similar identities, as in [@husemoller2004] and [@silvermantate2015].
+In characteristic $p$ one goes through the formulas. In general position each side of @eq:glaw-assoc-star is a rational function with integer coefficients of $a$, $b$ and the coordinates of $P$, $Q$, $R$. A computer algebra system finds that their difference vanishes modulo the relations $y_i^2 = x_i^3 + ax_i + b$. This *symbolic check* has integer coefficients, so it holds in every characteristic. The degenerate cases need identities of the same kind, and we omit them. [@silverman2009, Proposition III.3.4(e)] proves associativity in every case and every characteristic.
 
 ::: pitfall pit:glaw-assoc-numbers (A thousand checks are not a proof)
 @exr:glaw-assoc-thousand checks the associative law for 1000 triples of rational points with exact arithmetic. Such a test finds an error in a formula at once, but it proves nothing about the triples it skipped.

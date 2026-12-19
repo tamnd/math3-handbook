@@ -1,0 +1,14 @@
+key: silverman2009
+type: book
+authors: [Joseph H. Silverman]
+title: The Arithmetic of Elliptic Curves
+edition: 2
+publisher: Springer
+address: New York
+series: Graduate Texts in Mathematics
+number: 106
+year: 2009
+isbn: 978-0-387-09493-9
+doi: 10.1007/978-0-387-09494-6
+open: false
+note: The standard graduate text. Chapter III treats Weierstrass equations over any field. Proposition III.3.4(e) matches the chord-and-tangent law with the group of divisor classes of degree 0, using the Riemann-Roch theorem, which proves associativity in every characteristic.

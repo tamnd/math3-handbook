@@ -22,7 +22,7 @@ Let the characteristic of $K$ be different from 2. Put $\eta = 2y + a_1x + a_3$.
 $$ \eta^2 = 4x^3 + b_2x^2 + 2b_4x + b_6 , $$ {#eq:glaw-square}
 with
 $$ b_2 = a_1^2 + 4a_2 , \qquad b_4 = 2a_4 + a_1a_3 , \qquad b_6 = a_3^2 + 4a_6 . $$
-Let the characteristic also be different from 3. The shift $x \mapsto x + b_2/12$ removes the term $b_2x^2$. To keep integers, write $x = (X - 3b_2)/36$ and $\eta = Y/108$. Then @eq:glaw-square becomes
+Let the characteristic also be different from 3. The substitution $x = x' - b_2/12$ removes the term $b_2x^2$. To keep integers, write $x = (X - 3b_2)/36$ and $\eta = Y/108$. Then @eq:glaw-square becomes
 $$ Y^2 = X^3 - 27c_4X - 54c_6 , $$ {#eq:glaw-short-from-long}
 with
 $$ c_4 = b_2^2 - 24b_4 , \qquad c_6 = -b_2^3 + 36b_2b_4 - 216b_6 . $$
@@ -62,7 +62,7 @@ For the curve of conductor 37, $b_4 = -2$, $b_6 = 1$ and $\Delta = 64 - 27 = 37$
 An **elliptic curve over a field** $K$ is a Weierstrass equation over $K$ whose projective curve is nonsingular, together with its point $O = [0 : 1 : 0]$. Its group $E(K)$ is the set of the points of the curve with coordinates in $K$, with the operation of @def:glaw-group.
 :::
 
-The proof of @thm:glaw-group-law uses only lines, the flex $O$ and the irreducibility of the cubic, so it carries over to the long form.
+The definition of the law uses only lines, the flex $O$ and irreducibility, so it makes sense for the long form. Associativity in characteristic 2 and 3 is not covered by @sec:glaw-associativity; see [@silverman2009, Proposition III.3.4(e)].
 
 ::: theorem thm:glaw-nonsingular-delta (The discriminant detects singular points)
 A Weierstrass equation over $K$ is nonsingular if and only if $\Delta \neq 0$.

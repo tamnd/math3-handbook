@@ -6,7 +6,7 @@ One curve has many Weierstrass equations: $y^2 + xy = x^3 - 1$ becomes $y^2 = x^
 
 ## Admissible changes
 
-A substitution must keep $O$ and the lines through it, and the weights fix the factors $u^2$ and $u^3$.
+A substitution must keep $O$ and the lines through it. The weights of $x$ and $y$ then fix factors $u^2$ and $u^3$, for some nonzero $u \in K$.
 
 ::: definition def:glaw-change (Admissible change of variables)
 An **admissible change of variables** over $K$ is a substitution
@@ -59,7 +59,7 @@ $$ j = \frac{(-48a)^3}{-16(4a^3 + 27b^2)} = 1728 \, \frac{4a^3}{4a^3 + 27b^2} . 
 
 This is the j-invariant of N5. With $a = -g_2/4$ and $b = -g_3/4$, as in @sec:glaw-formulas, @eq:glaw-j-short becomes $1728 g_2^3/(g_2^3 - 27g_3^2)$, the value $j(\Lambda)$ of @def:ell-j-invariant.
 
-The running curves have $j = 0$, $1728$, $110592/37$ and $-1/431$ (@fig:glaw-j-line).
+The running curves have $j = 0$, $1728$ and $110592/37$ (@fig:glaw-j-line), and $y^2 + xy = x^3 - 1$ has $j = -1/431$.
 
 ::: figure fig:glaw-j-line {fig=t4-glaw-j-line width=0.95}
 The j-line. Each elliptic curve over $\mathbb{C}$ gives one point $j$, and isomorphic curves give the same point. The values 0 and 1728 are marked, with the running curves $y^2 = x^3 + 1$ and $y^2 = x^3 - 2$ at 0, $y^2 = x^3 - x$ at 1728, and the curve of conductor 37 at $110592/37$.

@@ -51,7 +51,7 @@ Take 1000 random triples $A$, $B$, $C$ of multiples $kP$ of $P = (3, 5)$ on $y^2
 :::
 
 ::: exercise exr:glaw-cayley-bacharach-distinct {level=3}
-Let $F_1$ and $F_2$ be cubic forms over $K$ with no common factor that vanish together at nine distinct points of $\mathbb{P}^2(K)$. (a) Show that no four of the nine points lie on a line. (b) Show that no seven of them lie on a conic. In (b) use @prop:cubc-bezout-conic. (c) Conclude that every cubic through eight of the points passes through the ninth.
+Let $K$ be a field with $2 \neq 0$, and let $F_1$ and $F_2$ be cubic forms over $K$ with no common factor that vanish together at nine distinct points of $\mathbb{P}^2(K)$. (a) Show that no four of the nine points lie on a line. (b) Show that no seven of them lie on a conic. In (b) pass to $\overline{K}$ and use @prop:cubc-bezout-conic. (c) Conclude that every cubic through eight of the points passes through the ninth.
 :::
 
 ::: exercise exr:glaw-delta-scale {level=3}

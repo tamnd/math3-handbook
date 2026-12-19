@@ -45,7 +45,7 @@ Here $a_1 = 0$ and $a_3 = 1$, so $-(x, y) = (x, -y - 1)$, and $-(2, -3) = (2, 2)
 :::
 
 ::: solution exr:glaw-delta-32a
-The equation is $[0, 0, 0, -1, 0]$. So $b_2 = 0$, $b_4 = -2$, $b_6 = 0$ and $b_8 = -1$. Then $c_4 = 0 - 24(-2) = 48$, $c_6 = 0$, and $\Delta = -8(-2)^3 = 64$. Also $j = 48^3/64 = 110592/64 = 1728$.
+The equation is $[0, 0, 0, -1, 0]$. So $b_2 = 0$, $b_4 = -2$, $b_6 = 0$ and $b_8 = -1$. Then $c_4 = 0 - 24(-2) = 48$, $c_6 = 0$, and $\Delta = -8(-2)^3 = 64$. Also $j = 48^3/64 = 110592/64 = 1728$. Since $\Delta = 64 > 0$, the cubic $x^3 - x$ has three real roots $-1, 0, 1$, so $E(\mathbb{R})$ has two components: an oval over $[-1, 0]$ and an unbounded branch over $[1, \infty)$.
 :::
 
 ::: solution exr:glaw-collinear-sum
@@ -86,7 +86,7 @@ The multiples are listed in @sec:glaw-fields: $P = (0, 1)$, $2P = (4, 2)$, $3P =
 :::
 
 ::: solution exr:glaw-flex-order-three
-By @exr:glaw-collinear-sum, $P * P = -2P$. The point $P$ is a flex exactly when the tangent at $P$ meets $E$ only at $P$, that is, when $P * P = P$. This says $-2P = P$, or $3P = O$. On $y^2 = x^3 + 1$ the points of order 3 in the group $\mathbb{Z}/6\mathbb{Z}$ of @prop:glaw-e1-z6 are $2P = (0, 1)$ and $4P = (0, -1)$. The tangent there is $y = \pm 1$, which meets the curve where $x^3 = 0$, three times.
+By @exr:glaw-collinear-sum, $P * P = -2P$. The point $P$ is a flex exactly when the tangent at $P$ meets $E$ only at $P$, that is, when $P * P = P$. This says $-2P = P$, or $3P = O$. On $y^2 = x^3 + 1$ the points of order 3 in the group $\mathbb{Z}/6\mathbb{Z}$ of @prop:glaw-e1-z6 are $2P = (0, 1)$ and $4P = (0, -1)$. The tangent there is $y = \pm 1$, which meets the curve where $x^3 = 0$, three times. The point $O$ is always a flex, so the rational flexes are $O$, $(0, 1)$ and $(0, -1)$.
 :::
 
 ::: solution exr:glaw-sum-cubes-26
@@ -102,7 +102,7 @@ The test `TestAssociativityThousand` in `examples/T4/ellcurve/ellcurve_test.go` 
 ::: solution exr:glaw-cayley-bacharach-distinct
 (a) If a line $L = 0$ contained four of the points, then $F_1$ and $F_2$ would vanish at four points of it. By @lem:glaw-line-divides with $d = 3$, the form $L$ would divide both, a common factor.
 
-(b) Let $Q$ be a conic through seven of the points. If $Q$ is a product of two lines over $K$, one of them contains four of the points, against (a). Two conjugate lines over $\bar K$ share at most one $K$-point. So $Q$ is irreducible over $\bar K$. By @prop:cubc-bezout-conic it meets a cubic with no common component in at most six points. So $Q$ divides $F_1$ and $F_2$, a common factor.
+(b) Let $Q$ be a conic through seven of the points. If $Q$ is a product of two lines over $K$, one of them contains four of the points, against (a). Two conjugate lines over $\bar K$ share at most one $K$-point. So $Q$ is irreducible over $\bar K$, and since $2 \neq 0$ its symmetric matrix is invertible. Over $\bar K$, @prop:cubc-bezout-conic shows that it meets a cubic with no common component in at most six points. So $Q$ divides $F_1$ and $F_2$, a common factor.
 
 (c) The forms $F_1$ and $F_2$ are not multiples of each other, since they have no common factor. With (a) and (b), the hypotheses of @thm:glaw-cayley-bacharach hold, for any order of the nine points.
 :::
@@ -126,7 +126,7 @@ Over $\mathbb{Q}$ take $y^2 = x^3 + x + 1$ and $y^2 = x^3 + 4x + 8$. Both have $
 :::
 
 ::: solution exr:glaw-real-circles
-(a) Conjugating the series shows that $\bar\Lambda$ has the real invariants $g_2$ and $g_3$. A lattice is determined by its invariants (@thm:ell-uniformization), so $\bar\Lambda = \Lambda$.
+(a) Conjugating the series shows that $\bar\Lambda$ has the real invariants $g_2$ and $g_3$. Both lattices have the same $j$, so $\bar\Lambda = c\Lambda$ for some $c \neq 0$ by @thm:ell-uniformization and @prop:ell-similar-lattices. By @eq:ell-scaling, $c^4 = 1$ if $g_2 \neq 0$ and $c^6 = 1$ if $g_3 \neq 0$. If $g_2g_3 \neq 0$, then $c = \pm 1$. If $g_3 = 0$ or $g_2 = 0$, then $\Lambda$ is similar to $\Lambda_i$ or $\Lambda_\rho$, which is stable under the fourth or sixth roots of unity. In every case $c\Lambda = \Lambda$, so $\bar\Lambda = \Lambda$.
 
 (b) From the series, $\Phi(\bar z) = \overline{\Phi(z)}$. So $\Phi(z)$ is real exactly when $\Phi(\bar z) = \Phi(z)$, that is, when $\bar z - z \in \Lambda$.
 
@@ -148,7 +148,7 @@ The bijection $\varphi(P) = P - T$ satisfies $\varphi(P \oplus Q) = \varphi(P) +
 
 (b) With $Q = [0 : 1 : 0]$, the coefficient of $y^3$ is $F(0, 1, 0) = 0$, so $F = y^2L + yM + N$ with $L$, $M$, $N$ forms in $x$ and $z$ of degrees 1, 2 and 3.
 
-(c) Expanding, $(2Ly + M)^2 = 4L^2y^2 + 4LMy + M^2 = 4L(F - N) + M^2$. So $4LF = (2Ly + M)^2 - G$ with $G = M^2 - 4LN$. The lines through $Q$ are $\beta x = \alpha z$, and the other two points of such a line coincide exactly when the discriminant $G(\alpha, \beta)$ vanishes. The line through $Q$ and $P$ is the tangent at $P$, so $G$ vanishes there.
+(c) Expanding, $(2Ly + M)^2 = 4L^2y^2 + 4LMy + M^2 = 4L(F - N) + M^2$. So $4LF = (2Ly + M)^2 - G$ with $G = M^2 - 4LN$. The lines through $Q$ are $\beta x = \alpha z$, and the other two points of such a line coincide exactly when the discriminant $G(\alpha, \beta)$ vanishes. The line through $Q$ and $P$ is the tangent at $P$, so $G$ vanishes there. The root is simple. Take $P$ in the chart $z = 1$ and put $f = F(x, y, 1)$. At $P$, $f = 0$ and $f_y = 2Ly + M = 0$, so differentiating $4Lf = (2Ly + M)^2 - G$ in $x$ gives $4Lf_x = -G_x$. Here $f_x \neq 0$ since $P$ is nonsingular, and $L \neq 0$ at $P$, since otherwise the tangent at $Q$, which is $L = 0$, would also be the tangent at $P$. So $G_x \neq 0$ at $P$.
 
 (d) Write $g(x) = g_1(x - r) + g_2(x - r)^2 + g_3(x - r)^3 + g_4(x - r)^4$, with $g_1 = g'(r) \neq 0$. Put $x = r + 1/t$ and $w = \eta t^2$. Then
 $$ w^2 = g_1t^3 + g_2t^2 + g_3t + g_4 . $$

@@ -8,7 +8,7 @@ Diophantus and Fermat made new rational points on cubics from old ones by lines 
 
 Henri Poincaré asked it in 1901 [@poincare1901]. He added points on a cubic of genus 1 by the chord and the tangent, and asked for the least number of points from which all rational points come. That number became the rank, and Chapter 4 proves Mordell's answer that it is finite.
 
-Arthur Cayley stated a version of the theorem of @sec:glaw-associativity in 1843, and Isaak Bacharach corrected it in 1886. The case of two cubics is older and is often credited to Michel Chasles.
+Arthur Cayley stated a version of the theorem of @sec:glaw-associativity in 1843, and Isaak Bacharach corrected it in 1886. The case of two cubics is often credited to Michel Chasles.
 
 Trygve Nagell gave in 1928 an explicit way to bring a cubic of genus 1 with a rational point to a Weierstrass equation [@nagell1928]. His reduction is @thm:glaw-cubic-to-weierstrass, with the extra step of @exr:glaw-nagell when the point is not a flex.
 

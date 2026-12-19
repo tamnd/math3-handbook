@@ -45,7 +45,7 @@ A finite subgroup of $E(\mathbb{Q})$ lies in $E(\mathbb{R})$, so it is cyclic or
 
 ## The complex points
 
-Over $\mathbb{C}$, with $Y = 2y$ the curve becomes $Y^2 = 4x^3 - g_2x - g_3$ with $g_2^3 - 27g_3^2 = \Delta \neq 0$. By @thm:ell-uniformization there is a lattice $\Lambda$ with these invariants, and $\Phi(z) = (\wp(z), \wp'(z))$ is an isomorphism of groups onto the curve (@prop:ell-torus-curve). So
+Over $\mathbb{C}$, with $Y = 2y$ the curve becomes $Y^2 = 4x^3 - g_2x - g_3$ with $g_2^3 - 27g_3^2 = \Delta \neq 0$. By @thm:ell-uniformization there is a lattice $\Lambda$ with these invariants, and $\Phi(z) = (\wp(z), \wp'(z))$ is an isomorphism of groups onto the curve (@prop:ell-torus-curve, @eq:ell-group-law). So
 $$ E(\mathbb{C}) \cong \mathbb{C}/\Lambda \cong \mathbb{R}/\mathbb{Z} \times \mathbb{R}/\mathbb{Z} . $$
 So its points of order dividing $n$ form a group $\mathbb{Z}/n\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$, as Chapter 8 shows in detail.
 
@@ -82,7 +82,7 @@ The line through $P$ and $2P$ is $y = 4x + 1$. Of its five points in $\mathbb{F}
 The nine points of $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ in the 5 by 5 grid of residues, labelled by the multiples of $P = (0, 1)$. The line $y = 4x + 1$ through $P$ and $2P$ wraps around the grid, and its third point on the curve is $6P = (2, 4)$.
 :::
 
-The test file of `ellcurve` lists the nine points and checks that $(0, 1)$ has order 9. Chapter 7 uses the groups $E(\mathbb{F}_p)$ for cryptography and for factoring.
+The test file of `ellcurve` checks that there are nine points and that all sums lie on the curve. It also compares the multiples of $(0, 1)$ with a list up to $9P = O$. Chapter 7 uses the groups $E(\mathbb{F}_p)$ for cryptography and for factoring.
 
 ::: check chk:glaw-fields
 1. How many components does $E(\mathbb{R})$ have for $y^2 = x^3 + 1$?

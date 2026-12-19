@@ -18,13 +18,13 @@ Let $T$ be the tangent line at $P$. Its coefficients are the partial derivatives
 Step 1: choose coordinates. Let the new $z$ cut out $T$, let the new $x$ vanish at $P$ and be independent of $z$, and let $y(P) \neq 0$. Then $P = [0 : 1 : 0]$ and $T$ is $z = 0$.
 
 Step 2: read off the shape. Since $T$ meets $C$ only at $P$, the cubic form $F$ of $C$ has $F(x, y, 0) = cx^3$ with $c \neq 0$. So
-$$ F = cx^3 + dy^2z + exyz + fyz^2 + gx^2z + hxz^2 + kz^3 . $$ {#eq:glaw-nagell-form}
+$$ F = cx^3 + dy^2z + exyz + fyz^2 + gx^2z + hxz^2 + mz^3 . $$ {#eq:glaw-nagell-form}
 At $P$ the only partial derivative that can be nonzero is $F_z = d$, so $d \neq 0$.
 
 Step 3: scale. In the chart $z = 1$, put $x = -\tfrac{d}{c}X$ and $y = \tfrac{d}{c}Y$. Then $cx^3 = -\tfrac{d^3}{c^2}X^3$ and $dy^2 = \tfrac{d^3}{c^2}Y^2$. Dividing $F$ by $d^3/c^2$ gives
 $$ Y^2 + a_1XY + a_3Y = X^3 + a_2X^2 + a_4X + a_6 , $$
 with
-$$ a_1 = -\frac{e}{d} , \quad a_2 = -\frac{g}{d} , \quad a_3 = \frac{cf}{d^2} , \quad a_4 = \frac{ch}{d^2} , \quad a_6 = -\frac{c^2k}{d^3} . $$
+$$ a_1 = -\frac{e}{d} , \quad a_2 = -\frac{g}{d} , \quad a_3 = \frac{cf}{d^2} , \quad a_4 = \frac{ch}{d^2} , \quad a_6 = -\frac{c^2m}{d^3} . $$
 This is a Weierstrass equation, and the point $P$ at infinity in the direction of the $y$-axis is its point $O$.
 :::
 
@@ -38,7 +38,7 @@ Take $u^3 + v^3 = kw^3$ with $k \in \mathbb{Q}$, $k \neq 0$; for $k = 1$ this is
 
 The proof of @thm:glaw-cubic-to-weierstrass gives the coordinates. Take $z = u + v$, which cuts out the tangent, $x = w$, which vanishes at the flex, and $y = u - v$. Then $u = (y + z)/2$ and $v = (z - y)/2$, and
 $$ u^3 + v^3 = (u + v)\big( (u + v)^2 - 3uv \big) = z \cdot \frac{z^2 + 3y^2}{4} . $$
-The cubic becomes $-4kx^3 + 3y^2z + z^3 = 0$, of the shape @eq:glaw-nagell-form with $c = -4k$, $d = 3$ and the constant term 1. Step 3 and a scaling with $u = \tfrac13$ give the next proposition, which can also be checked directly.
+The cubic becomes $-4kx^3 + 3y^2z + z^3 = 0$, of the shape @eq:glaw-nagell-form with $c = -4k$, $d = 3$ and $m = 1$. Step 3 and a scaling with $\lambda = \tfrac13$ give the next proposition, which can also be checked directly.
 
 ::: proposition prop:glaw-fermat-cubic (The Fermat cubic as a Weierstrass equation)
 Let $k \in \mathbb{Q}$ with $k \neq 0$. The maps
