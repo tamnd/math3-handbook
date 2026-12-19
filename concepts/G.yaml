@@ -4377,20 +4377,20 @@
 - id: alternating-tensor
   term:
     en: alternating tensor
-    vi: tenxơ thay phiên
+    vi: tensor thay phiên
   forms:
     en: [alternating tensors, alternating k-tensor, alternating k-tensors, alternating covariant tensor]
-    vi: [các tenxơ thay phiên, tenxơ thay phiên bậc k]
+    vi: [các tensor thay phiên, tensor thay phiên bậc k]
   home: G4/08-forms-on-manifolds/01-dfm-alternating
   prerequisites: [covariant-tensor, alternating-map]
   mathlib: AlternatingMap
 - id: interior-product
   term:
     en: interior product
-    vi: tích trong
+    vi: phép nhân trong
   forms:
     en: [interior products, contraction with a vector, interior multiplication]
-    vi: [các tích trong, phép co với một vectơ]
+    vi: [các phép nhân trong, phép co với một vectơ]
   home: G4/08-forms-on-manifolds/01-dfm-alternating
   prerequisites: [alternating-tensor]
 - id: differential-form-on-manifold
@@ -4405,7 +4405,7 @@
 - id: pullback-of-form-manifold
   term:
     en: pullback of a form
-    vi: kéo lùi của dạng bởi ánh xạ trơn
+    vi: kéo lùi của một dạng
   forms:
     en: [pullbacks of forms, pullback of a form by a smooth map, pullback of differential forms]
     vi: [kéo lùi của dạng vi phân]
@@ -4441,10 +4441,10 @@
 - id: tautological-one-form
   term:
     en: tautological one-form
-    vi: 1-dạng tự nhiên
+    vi: 1-dạng chính tắc
   forms:
     en: [tautological 1-form, Liouville form, canonical one-form, canonical 1-form]
-    vi: [dạng Liouville, 1-dạng chính tắc]
+    vi: [dạng Liouville, 1-dạng tự nhiên]
   home: G4/08-forms-on-manifolds/08-dfm-symplectic
   prerequisites: [cotangent-bundle, differential-form-on-manifold]
 - id: symplectic-form

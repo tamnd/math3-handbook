@@ -20,6 +20,6 @@ chapters:
   - 11-frobenius
   - 12-lie-groups
 source: content/G4-manifolds/volume.yaml
-source_hash: "7e9e6203"
+source_hash: "ff615748"
 translator: agent
 reviewed_by: ""

@@ -521,6 +521,29 @@ G4 Chapter 7 chose these words. The registry gives trường đối vectơ, tens
 | curvature tensor, Levi-Civita connection | tensor độ cong, liên thông Levi-Civita |
 | has no closed form (an integral) | không có công thức tường minh |
 
+G4 Chapter 8 chose these words. The registry gives tensor thay phiên, phép nhân trong, dạng vi phân trên đa tạp, kéo lùi của một dạng, đạo hàm ngoài trên đa tạp, công thức Cartan and 1-dạng chính tắc. This chapter changed four registry labels in concepts/G.yaml: alternating tensor "tenxơ thay phiên" to "tensor thay phiên", interior product "tích trong" to "phép nhân trong" (so that "tích trong" stays the inner product), pullback of a form "kéo lùi của dạng bởi ánh xạ trơn" to "kéo lùi của một dạng", and tautological one-form "1-dạng tự nhiên" to "1-dạng chính tắc" (the old word stays as a form).
+
+| English | Vietnamese |
+|---|---|
+| antiderivation, derivation (of forms) | phản đạo hàm, đạo hàm |
+| top power, bit mask | lũy thừa cao nhất, mặt nạ bit |
+| minor, signed area, cross product | định thức con, diện tích có dấu, tích có hướng |
+| gradient, curl, divergence | gradient, rot, độ phân kỳ (as in N2) |
+| work form, flux form | dạng công, dạng thông lượng |
+| bump function, local operator, locality | hàm bướu, toán tử địa phương, tính địa phương |
+| antipodal map | ánh xạ đối tâm |
+| closed loop, line integral, primitive, obstruction | vòng kín, tích phân đường, nguyên hàm, vật cản |
+| cone operator | toán tử nón |
+| homogeneous Maxwell equations | các phương trình Maxwell thuần nhất |
+| magnetic monopole, displacement current | đơn cực từ, dòng điện dịch |
+| gauge freedom, scalar potential | tự do chuẩn, thế vô hướng |
+| Minkowski metric | mêtric Minkowski |
+| separatrix | đường phân lưu (as in N10) |
+| canonical chart, canonical coordinates | bản đồ chính tắc, tọa độ chính tắc |
+| Liouville volume form, Hamiltonian field | dạng thể tích Liouville, trường Hamilton |
+| problem of Pfaff, derived expression | bài toán Pfaff, biểu thức dẫn xuất |
+| integral invariants, exterior calculus | bất biến tích phân, phép tính ngoài |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
