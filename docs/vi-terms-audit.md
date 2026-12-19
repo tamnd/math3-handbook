@@ -1103,3 +1103,26 @@ A6 Chapter 7 (injective and flat modules, localization) chose these words. The r
 | transfinite induction | quy nạp siêu hạn |
 | support of a module | giá của một môđun |
 | tensoring keeps injective maps injective | phép lấy tích tensor bảo toàn các ánh xạ đơn ánh |
+
+A6 Chapter 8 (tensor, symmetric and exterior algebras) chose these words. The registry gives đại số tensor, đại số tự do, đại số đối xứng, iđêan Fitting, đại số Clifford, đại số ngoài, lũy thừa ngoài, ánh xạ thay phiên, dạng toàn phương, ma trận biểu diễn and linh hóa tử.
+
+| English | Vietnamese |
+|---|---|
+| tensor power, top power | lũy thừa tensor, lũy thừa cao nhất |
+| word, letter, empty word | từ, chữ cái, từ rỗng |
+| concatenation | phép ghép nối |
+| matrix units | ma trận đơn vị cơ sở (as in A2 and A6 Chapter 3) |
+| anticommute | phản giao hoán |
+| grading | phân bậc |
+| Hilbert series | chuỗi Hilbert |
+| adjugate, adjugate identity | ma trận phụ hợp, đẳng thức ma trận phụ hợp |
+| minor, $r \times r$ minor, ideal of minors | định thức con, định thức con cỡ $r \times r$, iđêan các định thức con |
+| kills (a module) | linh hóa |
+| onto | toàn ánh |
+| the sum telescopes | các số hạng ở giữa triệt tiêu nhau |
+| the transfer (from $\mathbb{Q}$) | phép chuyển (từ $\mathbb{Q}$) |
+| blade | lưỡi (written “các lưỡi (blade)” where it is defined) |
+| even part | phần chẵn |
+| central, central idempotent | nằm trong tâm, lũy đẳng nằm trong tâm |
+| universal enveloping algebra | đại số bao phổ dụng |
+| Koszul complex | phức Koszul |
