@@ -1,0 +1,10 @@
+key: kantorovich1939
+type: book
+authors: [L. V. Kantorovich]
+title: Matematicheskie metody organizatsii i planirovaniya proizvodstva
+publisher: Leningrad State University
+address: Leningrad
+year: 1939
+doi: 10.1287/mnsc.6.4.366
+open: false
+note: In Russian. The DOI is the English translation, Mathematical methods of organizing and planning production, Management Science 6 (1960) 366-422. States problems of the best use of machines, materials and transport as linear programs and solves them with resolving multipliers, the dual prices.

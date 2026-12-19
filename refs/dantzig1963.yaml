@@ -1,0 +1,10 @@
+key: dantzig1963
+type: book
+authors: [George B. Dantzig]
+title: Linear Programming and Extensions
+publisher: Princeton University Press
+address: Princeton
+year: 1963
+doi: 10.1515/9781400884179
+open: false
+note: The first full account of linear programming by the inventor of the simplex method, with its history, the geometry, the revised method, degeneracy, duality, transportation and network problems.

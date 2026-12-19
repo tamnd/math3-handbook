@@ -1,0 +1,12 @@
+key: spielman2004
+type: article
+authors: [Daniel A. Spielman, Shang-Hua Teng]
+title: "Smoothed analysis of algorithms: why the simplex algorithm usually takes polynomial time"
+journal: Journal of the ACM
+volume: 51
+number: 3
+year: 2004
+pages: 385-463
+doi: 10.1145/990308.990310
+open: false
+note: If the data of a linear program are perturbed by small Gaussian noise, the expected number of steps of the simplex method with the shadow vertex rule is polynomial in the size and in the inverse of the noise.

@@ -1,0 +1,12 @@
+key: bland1977
+type: article
+authors: [Robert G. Bland]
+title: New finite pivoting rules for the simplex method
+journal: Mathematics of Operations Research
+volume: 2
+number: 2
+year: 1977
+pages: 103-107
+doi: 10.1287/moor.2.2.103
+open: false
+note: The rule of the smallest index for the entering and the leaving variable, with the proof that the simplex method then never cycles.
