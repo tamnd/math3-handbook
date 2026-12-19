@@ -1,0 +1,9 @@
+key: weil1940
+type: book
+authors: [André Weil]
+title: L'intégration dans les groupes topologiques et ses applications
+publisher: Hermann
+series: Actualités Scientifiques et Industrielles 869
+year: 1940
+open: false
+note: In French. Proves the existence and uniqueness of Haar measure on every locally compact group, and develops harmonic analysis on such groups from it. zbMATH 0063.08195.
