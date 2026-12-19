@@ -22,9 +22,11 @@ def order(a, b):
     X = 3 * math.pi
     tl = [r"\pi", r"2\pi", r"3\pi"]
     tk = [math.pi, 2 * math.pi, 3 * math.pi]
-    a.axes(0, X + 0.5, -1.1, 1.1, xticks=tk, xticklabels=tl, yticks=[-1, 1])
+    a.axes(0, X + 1.0, -1.1, 1.1, xticks=tk, xticklabels=tl, yticks=[-1, 1])
     a.function(lambda x: math.sin(x) ** 2, 0, X, n=300)
     a.label((math.pi / 2, 1), r"y = \sin^2 x", pos="above right", size="footnotesize")
-    b.axes(0, X + 0.5, -1.1, 1.1, xticks=tk, xticklabels=tl, yticks=[-1, 1])
+    b.axes(0, X + 1.0, -1.1, 1.1, xticks=tk, xticklabels=["", "", ""], yticks=[-1, 1])
     b.function(lambda x: math.sin(x * x), 0, X, n=2000, width=0.8)
+    for x, t in zip(tk, tl):   # the curve crosses the tick labels, so they get a halo
+        b.label((x, 0), t, pos="below", size="footnotesize", gap=2.6, halo=True)
     b.label((1.25, 1), r"y = \sin (x^2)", pos="above right", size="footnotesize")

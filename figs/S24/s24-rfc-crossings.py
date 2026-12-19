@@ -24,13 +24,15 @@ def crossings(a, b, c):
     a.segment((-1, -1), (1.6, 1.6), color="ink")
     a.point((R1, R1), color="accent", r=1.6)
     a.caption = r"$\cos x = x$"
-    b.axes(-3, 2.6, -1, 5.2, xticks=[-2, -1, 1, 2], yticks=[2, 4], over=0.3, zero="")
+    b.axes(-3, 2.6, -1, 5.2, xticks=[-2, -1, 1, 2], yticks=[2, 4], over=0.3, zero="", yticklabels=["", "4"])
+    b.label((0, 2), "2", pos="above left", size="footnotesize", gap=2.6)   # the line crosses the axis at 2
     b.function(lambda x: 2 ** x, -3, 2.4, color="accent")
     b.segment((-3, -1), (2.6, 4.6), color="ink")
     b.point((R2, 2 ** R2), color="accent", r=1.6)
     b.point((2, 4), color="accent", r=1.6)
     b.caption = r"$2^x = x + 2$"
-    c.axes(-0.2, 2, 0, 4.2, xticks=[1, 2], yticks=[1, 2, 3], over=0.2)
+    c.axes(-0.2, 2, 0, 4.2, xticks=[1, 2], yticks=[1, 2, 3], over=0.2, yticklabels=["", "2", "3"])
+    c.label((0, 1), "1", pos="below right", size="footnotesize", gap=2.6)   # e^x crosses the axis at 1
     c.function(math.exp, -0.2, math.log(4.2), color="accent")
     c.function(lambda x: 1 / x, 1 / 4.2, 2, color="ink")
     c.point((R3, 1 / R3), color="accent", r=1.6)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="135.76pt" viewBox="0 0 377.67 135.76">
 <!-- figure s24-rfc-crossings from figs/S24/s24-rfc-crossings.py, function crossings; fig:rfc-crossings -->
-<metadata id="m3-figure">{"name": "s24-rfc-crossings", "source": "figs/S24/s24-rfc-crossings.py", "function": "crossings", "labels": ["fig:rfc-crossings"], "sha256": "6e8bcedee67b7ea4c79485832e1906ff7fed8dbabd8baf34e98a9ab184b3b021", "alt": "Three panels. Panel a: the wave y = cos x and the line y = x for x from -1 to 2; they cross once, at about x = 0.74. Panel b: the rising curve y = 2 to the x and the line y = x + 2 for x from -3 to 2.6; they cross twice, at about x = -1.69 and at x = 2. Panel c: the curve y = e to the x and the branch of y = 1/x for positive x; they cross once, at about x = 0.57."}</metadata>
+<metadata id="m3-figure">{"name": "s24-rfc-crossings", "source": "figs/S24/s24-rfc-crossings.py", "function": "crossings", "labels": ["fig:rfc-crossings"], "sha256": "d67c91f96ad78e0190756b6ef119fed3b33f11c9af32a53c30e754068e0e6736", "alt": "Three panels. Panel a: the wave y = cos x and the line y = x for x from -1 to 2; they cross once, at about x = 0.74. Panel b: the rising curve y = 2 to the x and the line y = x + 2 for x from -3 to 2.6; they cross twice, at about x = -1.69 and at x = 2. Panel c: the curve y = e to the x and the branch of y = 1/x for positive x; they cross once, at about x = 0.57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,10 +159,10 @@
 <use xlink:href="#glyph-1-2" x="224.565" y="105.043"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="181.579" y="64.273"/>
+<use xlink:href="#glyph-1-3" x="181.579" y="30.204"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="181.579" y="30.204"/>
+<use xlink:href="#glyph-1-2" x="182.315" y="58.309"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="163.843" y="125.862"/>
@@ -214,13 +214,13 @@
 <use xlink:href="#glyph-1-2" x="355.183" y="108.127"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="267.686" y="79.432"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="267.686" y="57.454"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="267.686" y="35.407"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="279.182" y="85.361"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="303.001" y="125.862"/>

@@ -19,7 +19,8 @@ ALT = ("The rising curve y = 2 to the x for x from -1.6 to 1.6, through the poin
 
 @figure("s24-sec-opening", size=(WIDE, 2.5), aspect="equal", alt=ALT)
 def opening(c):
-    c.axes(-1.8, 1.8, 0, 3.1, xticks=[-1, 1], yticks=[1, 2, 3])
+    c.axes(-1.8, 1.8, 0, 3.1, xticks=[-1, 1], yticks=[1, 2, 3], yticklabels=["", "2", "3"])
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)   # the lines meet at (0, 1) from below
     c.function(lambda x: 2 ** x, -1.8, 1.65)
     c.segment((-1.0, 0.0), (1.6, 2.6), color="muted", width=0.8)
     c.segment((-1.8, 0.1), (1.8, 1.9), color="muted", width=0.8)

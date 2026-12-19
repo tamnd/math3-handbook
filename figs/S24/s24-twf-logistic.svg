@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="146.91pt" viewBox="0 0 320.84 146.91">
 <!-- figure s24-twf-logistic from figs/S24/s24-twf-logistic.py, function logistic; fig:twf-logistic -->
-<metadata id="m3-figure">{"name": "s24-twf-logistic", "source": "figs/S24/s24-twf-logistic.py", "function": "logistic", "labels": ["fig:twf-logistic"], "sha256": "72b2a9028db105cf090412e021d3c8acc2658e1fcae6f1d13b70ee36f1c1ea18", "alt": "An S-shaped curve rising from just above the x-axis on the left to just below the dashed line y = 1 on the right, crossing the y-axis at one half, where a dot marks its centre. A thinner curve, y = e to the x, follows the S-curve closely on the left and then climbs away above it near x = -1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-logistic", "source": "figs/S24/s24-twf-logistic.py", "function": "logistic", "labels": ["fig:twf-logistic"], "sha256": "374d423e1b809a53e53def0c27dd6be54312126ea59ea8efd13815a1e9122690", "alt": "An S-shaped curve rising from just above the x-axis on the left to just below the dashed line y = 1 on the right, crossing the y-axis at one half, where a dot marks its centre. A thinner curve, y = e to the x, follows the S-curve closely on the left and then climbs away above it near x = -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,14 +122,14 @@
 <use xlink:href="#glyph-1-1" x="288.636" y="127.593"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="144.026" y="79.529"/>
-</g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 72.28 L -69.77 72.28 " transform="matrix(0.999, 0, 0, -0.999, 216.535, 153.516)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="144.026" y="87.176"/>
+<use xlink:href="#glyph-1-4" x="145.059" y="41.108"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="144.294" y="47.071"/>
+<use xlink:href="#glyph-2-0" x="157.281" y="88.992"/>
+</g>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 72.28 L -69.77 72.28 " transform="matrix(0.999, 0, 0, -0.999, 229.79, 162.979)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-1" x="157.281" y="96.639"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-5" x="266.004" y="53.836"/>

@@ -21,7 +21,8 @@ ALT = ("Two panels. Left: the line y = x, the parabola y = x squared and the cub
 @figure("s24-twf-powers", size=(FULL, 2.6), panels=2, share=False, aspect="auto", alt=ALT)
 def powers(a, b):
     a.view(-1.9, 2.1, -2.0, 2.5)
-    a.axes(-1.6, 1.7, -1.8, 2.2, xticks=[-1, 1], yticks=[-1, 1, 2])
+    a.axes(-1.6, 1.7, -1.8, 2.2, xticks=[-1, 1], yticks=[-1, 1, 2], zero="")
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)   # the curves leave the origin to the left
     a.function(lambda x: x, -1.6, 1.7, color="muted", width=1.0)
     a.function(lambda x: x * x, -1.48, 1.48, color="ink", width=1.0)
     a.function(lambda x: x ** 3, -1.2, 1.29, color="accent")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.54pt" height="158.99pt" viewBox="0 0 297.54 158.99">
 <!-- figure s24-pmc-projectile from figs/S24/s24-pmc-projectile.py, function proj; fig:pmc-projectile -->
-<metadata id="m3-figure">{"name": "s24-pmc-projectile", "source": "figs/S24/s24-pmc-projectile.py", "function": "proj", "labels": ["fig:pmc-projectile"], "sha256": "9edc30265ad1a2285147857b7f4522b0dd2ccf778435055bdaaab1a4e7fa5637", "alt": "Axes with x from 0 to 42 metres and y from 0 to 20 metres. Four arches start at the origin. The 30 degree arch is low and lands at 35.3. The 45 degree arch lands furthest, at 40.8. The 60 degree arch is higher and lands at 35.3, the same point as the 30 degree arch. The 75 degree arch is the highest, about 19 metres, and lands at 20.4."}</metadata>
+<metadata id="m3-figure">{"name": "s24-pmc-projectile", "source": "figs/S24/s24-pmc-projectile.py", "function": "proj", "labels": ["fig:pmc-projectile"], "sha256": "1a9f781316ce21478ff1c7ddfcb49e4ade983a391db6a9711dccadeb20343d93", "alt": "Axes with x from 0 to 42 metres and y from 0 to 20 metres. Four arches start at the origin. The 30 degree arch is low and lands at 35.3. The 45 degree arch lands furthest, at 40.8. The 60 degree arch is higher and lands at 35.3, the same point as the 30 degree arch. The 75 degree arch is the highest, about 19 metres, and lands at 20.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,11 +132,11 @@
 <use xlink:href="#glyph-2-1" x="7.182" y="35.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="110.433" y="113.278"/>
-<use xlink:href="#glyph-2-1" x="114.134" y="113.278"/>
+<use xlink:href="#glyph-2-3" x="102.192" y="113.929"/>
+<use xlink:href="#glyph-2-1" x="105.892" y="113.929"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="117.834" y="110.294"/>
+<use xlink:href="#glyph-3-0" x="109.593" y="110.945"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="125.943" y="84.316"/>

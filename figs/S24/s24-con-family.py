@@ -19,7 +19,9 @@ ALT = ("Axes with x from 0 to 7 and y from -5 to 5. Three ellipses, each with it
 @figure("s24-con-family", size=(WIDE, 2.8), aspect="equal", alt=ALT)
 def family(cv):
     XM, YM = 7.0, 4.6
-    cv.axes(-0.5, XM, -YM, YM, xticks=[3, 6], yticks=[])
+    cv.axes(-0.5, XM, -YM, YM, xticks=[3, 6], xticklabels=["", ""], yticks=[])
+    for x in (3, 6):   # an ellipse ends at each tick, so the number goes to its right
+        cv.label((x, 0), str(x), pos="below right", size="footnotesize", gap=2.6)
     for a, col in ((1.5, "muted"), (3, "muted"), (6, "ink")):
         b = math.sqrt(2 * a - 1)
         pts = [(a - a * math.cos(t / 200 * 2 * math.pi), b * math.sin(t / 200 * 2 * math.pi)) for t in range(201)]

@@ -30,7 +30,7 @@ def pieces(a, b):
     a.curve([(x, f(x)) for x in [-0.78 + 0.01 * k for k in range(40)]], color="accent")
     a.curve([(x, f(x)) for x in [5 + 0.05 * k for k in range(65)]], color="accent")
     a.label((3.6, 0.8), "positive for $x \\neq 0$", math=False, size="footnotesize")
-    a.label((3.6, -0.11), "never below the axis", math=False, size="footnotesize")
+    a.label((3.6, -0.11), "never below the axis", pos="center", math=False, size="footnotesize")   # inside the band
     a.caption = "the pieces"
     b.function(f, -0.78, 8.2)
     for x in TABLE:

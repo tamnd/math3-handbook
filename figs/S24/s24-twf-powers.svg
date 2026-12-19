@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.09pt" height="183.58pt" viewBox="0 0 380.09 183.58">
 <!-- figure s24-twf-powers from figs/S24/s24-twf-powers.py, function powers; fig:twf-powers -->
-<metadata id="m3-figure">{"name": "s24-twf-powers", "source": "figs/S24/s24-twf-powers.py", "function": "powers", "labels": ["fig:twf-powers"], "sha256": "1bfac8a85b4f22556f76d57bdb1c9a3773797022171d23d59c5d30b62ee39384", "alt": "Two panels. Left: the line y = x, the parabola y = x squared and the cubic y = x cubed on one set of axes. All three meet at the origin and at (1, 1); the line and the cubic also meet at (-1, -1), and the parabola passes through (-1, 1). Right: a close-up from x = 0 to 1.4. Between 0 and 1 the cubic is lowest and the line highest; after the dashed line x = 1 the order is reversed and the cubic is highest."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-powers", "source": "figs/S24/s24-twf-powers.py", "function": "powers", "labels": ["fig:twf-powers"], "sha256": "774f2b13cbc229c1d463329cdee1e910e176b3622e5fae138021db8d5e565ee5", "alt": "Two panels. Left: the line y = x, the parabola y = x squared and the cubic y = x cubed on one set of axes. All three meet at the origin and at (1, 1); the line and the cubic also meet at (-1, -1), and the parabola passes through (-1, 1). Right: a close-up from x = 0 to 1.4. Between 0 and 1 the cubic is lowest and the line highest; after the dashed line x = 1 the order is reversed and the cubic is highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,7 +185,7 @@
 <use xlink:href="#glyph-1-2" x="82.158" y="22.797"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="82.921" y="100.106"/>
+<use xlink:href="#glyph-1-3" x="93.646" y="100.106"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-4" x="161.912" y="40.661"/>

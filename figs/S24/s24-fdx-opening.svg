@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.57pt" height="154.54pt" viewBox="0 0 255.57 154.54">
 <!-- figure s24-fdx-opening from figs/S24/s24-fdx-opening.py, function opening; fig:fdx-opening -->
-<metadata id="m3-figure">{"name": "s24-fdx-opening", "source": "figs/S24/s24-fdx-opening.py", "function": "opening", "labels": ["fig:fdx-opening"], "sha256": "c048ff149a2fa90d4c3a801e2eeb61ad8b913714522eb7fab4686764f5cf3358", "alt": "A parabola that opens upward, the cross-section of a dish, from x = -3 to 3. Four vertical rays come down from above and hit the parabola at x = -2.6, -1.4, 0.8 and 2. From each point a reflected ray goes to the focus F at (0, 1), on the axis of the dish."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fdx-opening", "source": "figs/S24/s24-fdx-opening.py", "function": "opening", "labels": ["fig:fdx-opening"], "sha256": "3feed91e1b79b46c31fe11733392a51aa8f8132d32b2d1ec72170e554428eaa4", "alt": "A parabola that opens upward, the cross-section of a dish, from x = -3 to 3. Four vertical rays come down from above and hit the parabola at x = -2.6, -1.4, 0.8 and 2. From each point a reflected ray goes to the focus F at (0, 1), on the axis of the dish."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -34,6 +34,6 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.997, 0, 0, 0.997, 132.246, 101.929)"/>
 <path fill="#892c96" d="M 129.25 101.93 C 129.25 101 128.49 100.24 127.56 100.24 C 126.62 100.24 125.87 101 125.87 101.93 C 125.87 102.86 126.62 103.62 127.56 103.62 C 128.49 103.62 129.25 102.86 129.25 101.93 Z M 129.25 101.93 "/>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-0" x="132.525" y="104.821"/>
+<use xlink:href="#glyph-0-0" x="131.592" y="97.905"/>
 </g>
 </svg>

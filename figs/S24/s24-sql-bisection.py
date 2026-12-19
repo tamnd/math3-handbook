@@ -33,4 +33,4 @@ def bisection(c):
     for k, (lo, hi) in enumerate(KEPT):
         y = -0.55 - 0.4 * k
         c.segment((lo, y), (hi, y), color="ink", width=2.2)
-    c.segment((2, 0.1), (2, -2.35), color="muted", dash="dashed")
+    c.segment((2, -0.3), (2, -2.35), color="muted", dash="dashed")   # starts under the tick label 2

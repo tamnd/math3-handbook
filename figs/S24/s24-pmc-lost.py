@@ -17,7 +17,9 @@ ALT = ("Two panels. Panel a: the dashed line x + y = 1 across the axes, with the
 
 @figure("s24-pmc-lost", size=(WIDE, 1.9), panels=2, aspect="equal", alt=ALT)
 def lost(a, b):
-    a.axes(-1.2, 2.2, -1.2, 2.2, xticks=[1], yticks=[1])
+    a.axes(-1.2, 2.2, -1.2, 2.2, xticks=[1], yticks=[1], xticklabels=[""], yticklabels=[""])
+    a.label((0, 1), "1", pos="above right", size="footnotesize")   # off the dashed line
+    a.label((1, 0), "1", pos="below left", size="footnotesize")
     a.segment((-1.1, 2.1), (2.1, -1.1), color="muted", dash="dashed")
     a.segment((0, 1), (1, 0), color="accent", width=2.2)
     a.point((0, 1), color="accent")

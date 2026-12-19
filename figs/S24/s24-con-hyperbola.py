@@ -23,7 +23,8 @@ ALT = ("Axes with x from -6 to 6 and y from -3.5 to 3.5. A hyperbola with two br
 @figure("s24-con-hyperbola", size=(WIDE, 2.8), aspect="equal", alt=ALT)
 def hyperbola(cv):
     X, Y = 6, 3.5
-    cv.axes(-X, X, -Y, Y, xticks=[], yticks=[])
+    cv.axes(-X, X, -Y, Y, xticks=[], yticks=[], zero="")
+    cv.label((0, 0), "0", pos=-64, size="footnotesize", gap=5)   # between the axis and an asymptote
     cv.polygon([(-a, -b), (a, -b), (a, b), (-a, b)], color="muted", dash="dashed")
     for s in (1, -1):
         cv.segment((-Y / 0.75, -s * Y), (Y / 0.75, s * Y), color="muted", dash="dashed")

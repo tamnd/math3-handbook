@@ -36,16 +36,20 @@ def closed(A, B, C, n=120):
 def curves(a, b, c, d):
     for cv, deg, name, x1 in ((a, 0, "circle", 1.0), (b, 40, "ellipse", 1.8)):
         A, B, C = coeffs(deg)
-        cv.axes(-1.0, x1, -1.0, 1.0, xticks=(), yticks=(), xlabel="u", ylabel="v")
+        cv.axes(-1.0, x1, -1.0, 1.0, xticks=(), yticks=(), xlabel="u", ylabel="v", zero="" if deg else "0")
+        if deg:   # the ellipse passes below left of the origin, so the 0 goes inside it
+            cv.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
         cv.curve(closed(A, B, C))
         cv.caption = name
     A, B, C = coeffs(60)
-    c.axes(-1.0, 1.6, -1.3, 1.3, xticks=(), yticks=(), xlabel="u", ylabel="v")
+    c.axes(-1.0, 1.6, -1.3, 1.3, xticks=(), yticks=(), xlabel="u", ylabel="v", zero="")
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)   # inside the parabola
     c.curve([((v * v - C) / B, v) for v in [-1.2 + 2.4 * i / 120 for i in range(121)]])
     c.caption = "parabola"
     A, B, C = coeffs(80)
     vs = [-1.0 + 2.0 * i / 120 for i in range(121)]
-    d.axes(-3.2, 1.0, -1.1, 1.1, xticks=(), yticks=(), xlabel="u", ylabel="v")
+    d.axes(-3.2, 1.0, -1.1, 1.1, xticks=(), yticks=(), xlabel="u", ylabel="v", zero="")
+    d.label((0, 0), "0", pos=-30, size="footnotesize", gap=2.6)   # inside the right branch
     for s in (1, -1):
         d.curve([((-B + s * math.sqrt(B * B - 4 * A * (C - v * v))) / (2 * A), v) for v in vs])
     d.caption = "hyperbola"

@@ -27,6 +27,7 @@ def parabola(c):
     c.axes(-1.5, 2.4, 0, 4.4, xticks=[-1, 2], yticks=[4], over=0.2)
     pts = [(-1 + 3 * i / 100, (-1 + 3 * i / 100) ** 2) for i in range(101)]
     c.region(pts)
+    c.segment((0, 0), (0, 2), color="ink", width=0.5)   # the y axis again, over the tinted region
     c.function(lambda x: x * x, -1.4, 2.1)
     c.segment((-1, 1), (2, 4))
     c.polygon([(-1, 1), (0.5, 0.25), (2, 4)], color="muted", width=0.6, dash="dashed")

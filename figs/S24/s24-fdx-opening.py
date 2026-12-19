@@ -27,4 +27,4 @@ def opening(c):
         P = (t, t * t / 4)
         c.arrow((t, 3.4), P, color="ink")
         c.arrow(P, F, color="ink")
-    c.point(F, "F", pos="right", color="accent")
+    c.point(F, "F", pos="above right", color="accent")   # above the level ray into F

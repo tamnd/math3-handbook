@@ -29,9 +29,11 @@ def powers(a, b):
     a.point((1, 1), r=1.6)
     a.caption = "ordinary axes"
     b.axes(-0.55, 0.78, -0.75, 0.75, xlabel="\\log x", ylabel="\\log y", xticks=[-0.5, 0.5], yticks=[-0.5, 0.5],
-           over=0.06, zero="")
+           over=0.06, zero="", yticklabels=["", "0.5"])
+    b.label((0, -0.5), "-0.5", pos="right", size="footnotesize", gap=2.6)   # the steep lines pass on the left
     for k, name, col in KS:
         x0, x1 = max(-0.5, -0.7 / abs(k)), min(0.5, 0.7 / abs(k))
         b.curve([(x0, k * x0), (x1, k * x1)], color=col, width=0.8)
-        b.label((x1, k * x1), name, pos="right", size="footnotesize", color=col)
+        # x^3 goes on the left of its line end, away from the x^2 line just to its right.
+        b.label((x1, k * x1), name, pos="left" if k == 3 else "right", size="footnotesize", color=col)
     b.caption = "log-log plot"

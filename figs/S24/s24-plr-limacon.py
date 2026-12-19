@@ -22,7 +22,11 @@ ALT = ("Axes with a curve that has a large outer loop through (3, 0), (0, 1) and
 
 @figure("s24-plr-limacon", size=(3.0, 2.4), aspect="equal", alt=ALT)
 def limacon(c):
-    c.axes(-0.8, 3.3, -1.6, 1.6, xticks=(1, 2, 3), yticks=(-1, 1))
+    c.axes(-0.8, 3.8, -1.6, 1.6, xticks=(1, 2, 3), xticklabels=("", "2", ""), yticks=(-1, 1), zero="")
+    # the 1 and the 3 go right of the loops; the 0 goes left of the pole, below the axis
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
+    c.label((3, 0), "3", pos="below right", size="footnotesize", gap=2.6)
+    c.label((0, 0), "0", pos=215, size="footnotesize", gap=7)
     n = 300
     a, b = 2 * math.pi / 3, 4 * math.pi / 3
     c.curve([pt(-a + 2 * a * i / n) for i in range(n + 1)])

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.84pt" height="79.67pt" viewBox="0 0 301.84 79.67">
 <!-- figure s24-con-curves from figs/S24/s24-con-curves.py, function curves; fig:con-curves -->
-<metadata id="m3-figure">{"name": "s24-con-curves", "source": "figs/S24/s24-con-curves.py", "function": "curves", "labels": ["fig:con-curves"], "sha256": "292b5f114402e0277e7ba75ee2040118408c8f15913f476f1c9e24b44f3db814", "alt": "Four panels with u and v axes. Panel a: a circle of radius about 0.58 about the origin. Panel b: an ellipse, longer along u, from about u = -0.51 to u = 1.46. Panel c: a parabola that opens toward positive u, with its vertex at about u = -0.58. Panel d: a hyperbola with two branches, one opening to the right from about u = -0.78 and one opening to the left from about u = -1.46."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-curves", "source": "figs/S24/s24-con-curves.py", "function": "curves", "labels": ["fig:con-curves"], "sha256": "831c43a4d892869c4759c22a71dbb3f6255ad16fece635a60b37f6f5f8500020", "alt": "Four panels with u and v axes. Panel a: a circle of radius about 0.58 about the origin. Panel b: an ellipse, longer along u, from about u = -0.51 to u = 1.46. Panel c: a parabola that opens toward positive u, with its vertex at about u = -0.58. Panel d: a hyperbola with two branches, one opening to the right from about u = -0.78 and one opening to the left from about u = -1.46."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,7 +114,7 @@
 <use xlink:href="#glyph-0-1" x="93.254" y="16.451"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="93.408" y="42.158"/>
+<use xlink:href="#glyph-1-0" x="104.114" y="42.158"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="93.331" y="71.962"/>
@@ -144,7 +144,7 @@
 <use xlink:href="#glyph-0-1" x="174.245" y="9.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="174.399" y="42.384"/>
+<use xlink:href="#glyph-1-0" x="185.105" y="42.384"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="169.344" y="71.962"/>
@@ -183,7 +183,7 @@
 <use xlink:href="#glyph-0-1" x="274.687" y="21.73"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="274.841" y="41.17"/>
+<use xlink:href="#glyph-1-0" x="285.971" y="40.634"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="246.126" y="71.962"/>

@@ -22,7 +22,9 @@ ALT = ("The hyperbola x squared over 16 minus y squared over 9 = 1 with vertices
 @figure("s24-fdx-hyperbola-dir", size=(WIDE, 2.4), aspect="equal", alt=ALT)
 def hdir(cv):
     X, Y = 7.6, 3.6
-    cv.axes(-X, X, -Y, Y, xticks=[-4, 4], yticks=[])
+    cv.axes(-X, X, -Y, Y, xticks=[-4, 4], xticklabels=["", ""], yticks=[])
+    cv.label((-4, 0), "-4", pos="below right", size="footnotesize", gap=2.6)   # between a vertex and its directrix
+    cv.label((4, 0), "4", pos="below left", size="footnotesize", gap=2.6)
     ts = [-1.05 + 2.1 * i / 100 for i in range(101)]
     for s in (1, -1):
         cv.curve([(s * a * math.cosh(t), b * math.sinh(t)) for t in ts])

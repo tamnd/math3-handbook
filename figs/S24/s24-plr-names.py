@@ -22,7 +22,8 @@ def names(c):
     c.helper((0, 0), (1.15 * Q[0], 1.15 * Q[1]))
     c.label(Q, r"\theta = \frac{4\pi}{3}", pos="left", size="footnotesize")
     c.arrow((0, 0), P, color="accent", width=1.2)
-    c.angle((0, 0), (1, 0), P, label=r"\frac{\pi}{3}", r=15)
+    c.angle((0, 0), (1, 0), P, r=15)
+    c.label((0, 0), r"\frac{\pi}{3}", pos=28, gap=25)   # outside the outer arc of 4 pi / 3
     c.angle((0, 0), (1, 0), Q, r=22, color="muted")
     c.point((0, 0), "O", pos="below right")
     c.point(P, "P", pos="right", color="accent")

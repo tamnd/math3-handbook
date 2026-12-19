@@ -20,6 +20,7 @@ ALT = ("Four small graphs side by side, each for x from 0 to 8. First: the curve
 def ends(a, b, c, d):
     for p in (a, b, c, d):
         p.view(-0.6, 9.0, -1.6, 2.6)
+    for p in (a, b, c):
         p.axes(0, 8.2, -1.3, 2.2, xticks=[2, 4, 6], yticks=[1], zero="")
     a.function(math.log, math.exp(-1.3), 8.2, color="accent")
     a.caption = "grows without bound"
@@ -28,5 +29,8 @@ def ends(a, b, c, d):
     b.caption = r"comes close to $y = 1$"
     c.function(lambda x: 1 / x, 0.46, 8.2, color="accent")
     c.caption = r"comes close to $y = 0$"
+    d.axes(0, 8.2, -1.3, 2.2, xticks=[2, 4, 6], xticklabels=["2", "", ""], yticks=[1], zero="")
+    for x in (4, 6):   # the sine wave is below the axis here, so the numbers go above it
+        d.label((x, 0), str(x), pos="above", size="footnotesize", gap=2.6)
     d.function(math.sin, 0, 8.2, color="accent")
     d.caption = "oscillates"

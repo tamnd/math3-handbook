@@ -26,11 +26,11 @@ ALT = ("Axes with the years from 1790 to 1950 across and the population from 0 t
 @figure("s24-fit-extrapolate", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def extrapolate(c):
     years = [1790, 1830, 1870, 1910, 1950]
-    c.axes(1780, 1958, 0, 300, xlabel="", ylabel="P", xticks=years, xticklabels=[str(y) for y in years],
+    c.axes(1780, 1958, 0, 320, xlabel="", ylabel="P", xticks=years, xticklabels=[str(y) for y in years],
            yticks=[100, 200, 300], over=6, origin=(1780, 0), zero="")
     c.segment((1860, 0), (1860, 300), color="muted", dash="dashed")
     c.curve([(y, model(y)) for y in range(1790, 1936)], width=0.9)
     for y, p in POP.items():
         c.point((y, p), color="ink", r=1.8, hollow=y > 1860)
     c.label((1921, 235), "model", pos="left", size="footnotesize", color="accent", math=False)
-    c.label((1950, 151.3), "census", pos="above left", size="footnotesize", math=False)
+    c.label((1950, 151.3), "census", pos="above", gap=6, size="footnotesize", math=False)

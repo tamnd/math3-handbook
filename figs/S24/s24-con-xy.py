@@ -20,7 +20,8 @@ ALT = ("Axes with x and y from -4 to 4. The two branches of y = 1/x, one in the 
 
 @figure("s24-con-xy", size=(3.2, 2.8), aspect="equal", alt=ALT)
 def xy(cv):
-    cv.axes(-4, 4, -4, 4, xticks=[-1, 1], yticks=[-1, 1])
+    cv.axes(-4, 4, -4, 4, xticks=[-1, 1], yticks=[-1, 1], zero="")
+    cv.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)   # off the dashed line y = x
     cv.segment((-3.8, -3.8), (3.8, 3.8), color="muted", dash="dashed")
     cv.function(lambda x: 1 / x, 0.25, 4)
     cv.function(lambda x: 1 / x, -4, -0.25)

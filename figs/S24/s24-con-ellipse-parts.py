@@ -19,7 +19,11 @@ ALT = ("Axes with x from -6 to 6 and y from -4 to 4. The ellipse through (5, 0),
 
 @figure("s24-con-ellipse-parts", size=(WIDE, 2.6), aspect="equal", alt=ALT)
 def parts(cv):
-    cv.axes(-6.2, 6.6, -4, 4.2, xticks=[-5, 5], yticks=[-3, 3])
+    cv.axes(-6.2, 6.6, -4, 4.2, xticks=[-5, 5], yticks=[-3, 3], xticklabels=["", ""], yticklabels=["", ""])
+    # the ellipse passes through each tick, so each number goes to the outer side of the curve
+    for p, t, pos in (((-5, 0), "-5", "below left"), ((5, 0), "5", "below right"),
+                      ((0, -3), "-3", "below left"), ((0, 3), "3", "above left")):
+        cv.label(p, t, pos=pos, size="footnotesize", gap=2.6)
     cv.curve([(a * math.cos(t / 60 * math.pi), b * math.sin(t / 60 * math.pi)) for t in range(121)])
     cv.segment((-a, 0), (a, 0), color="accent", width=2.0)
     cv.segment((0, -b), (0, b), color="ink", width=1.4)

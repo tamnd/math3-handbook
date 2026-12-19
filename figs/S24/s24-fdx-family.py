@@ -46,7 +46,9 @@ def branch(e, n=400):
 
 @figure("s24-fdx-family", size=(WIDE, 3.0), aspect="equal", alt=ALT)
 def family(c):
-    c.axes(X0, X1, Y0, Y1, xticks=[1, 2, 3, 4], yticks=[], zero="")
+    c.axes(X0, X1, Y0, Y1, xticks=[1, 2, 3, 4], xticklabels=["", "2", "3", ""], yticks=[], zero="")
+    for x in (1, 4):   # an ellipse ends at each of these ticks, so the number goes to its right
+        c.label((x, 0), str(x), pos="below right", size="footnotesize", gap=2.6)
     c.segment((-1, Y0), (-1, Y1), color="ink", width=1.2)
     c.label((-1, Y1), r"\ell", pos="left")
     for e, col, lab, at in ((0.5, "accent", "e = 0.5", (1.0, 0.0)), (0.8, "accent", "e = 0.8", (4.0, 0.0)),
@@ -56,5 +58,5 @@ def family(c):
     c.label((0.6, -0.5), "e = 0.5", pos="below right", size="footnotesize")
     c.label((1.8, -1.36), "e = 0.8", pos="below", size="footnotesize")
     c.label((4.4, 2.6), "e = 1", pos="above left", size="footnotesize")
-    c.label((2.0, 3.0), "e = 1.5", pos="left", size="footnotesize")
+    c.label((2.3, 3.0), "e = 1.5", pos="left", size="footnotesize")
     c.point((0, 0), "F", pos="below right", color="accent")

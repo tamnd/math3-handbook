@@ -34,7 +34,7 @@ def residuals(a, b):
         a.segment((v, d), (v, d - float(r)), color="muted")
         a.point((v, d), r=1.9)
     a.point((70, float(DM)), r=2.2, hollow=True)
-    a.label((70, float(DM)), "point of the means", pos="above left", size="footnotesize", math=False)
+    a.label((70, float(DM)), "point of the means", pos="above left", size="scriptsize", math=False)   # clear of the d axis
     a.caption = "the line of two groups"
     b.axes(0, 128, -8, 8.5, xlabel="v", ylabel="r", xticks=[40, 80, 120], yticks=[-5, 0, 5], over=0.5,
            origin=(0, -8), zero="")

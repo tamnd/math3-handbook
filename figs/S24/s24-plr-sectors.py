@@ -32,5 +32,5 @@ def sectors(c):
         pts.append((r * math.cos(t), r * math.sin(t)))
     c.curve(pts)
     c.segment((-0.15, 0), (1.25, 0), color="ink", width=0.5)
-    c.point((0, 0), "O", pos="left")
+    c.point((0, 0), "O", pos="above left")   # off the axis line
     c.point((1, 0), "(1, 0)", pos="above right", size="footnotesize")

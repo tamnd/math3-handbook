@@ -35,7 +35,8 @@ def powers(a, b):
     b.function(lambda x: 1 / x, 0.45, 2.5)
     b.segment((0.2, 1 - 0.4), (2.4, 1 + 0.7), color="ink", dash="dashed", width=0.7)
     b.segment((0.2, 1.8), (1.9, 0.1), color="ink", dash="dashed", width=0.7)
-    b.label((2.5, math.sqrt(2.5)), "\\sqrt{x}", pos="above left", color="accent", size="footnotesize")
+    b.label((2.5, math.sqrt(2.5)), "\\sqrt{x}", pos="below left", color="accent", size="footnotesize",
+            gap=5)   # under the tangent
     b.label((2.5, 0.4), "\\frac{1}{x}", pos="above", color="accent", size="footnotesize")
     b.point((1, 1), color="ink")
     b.caption = "slopes $\\frac12$ and $-1$"

@@ -34,7 +34,12 @@ ALT = ("Two panels. Panel a: axes with a heart-shaped curve that has its sharp p
 @figure("s24-plr-cardioid", size=(WIDE, 2.3), panels=2, aspect="equal", alt=ALT)
 def cardioid(a, b):
     n = 400
-    a.axes(-0.6, 2.3, -1.5, 1.5, xticks=(1, 2), yticks=(-1, 1), zero="")
+    a.axes(-0.6, 2.6, -1.5, 1.5, xticks=(1, 2), yticks=(-1, 1), zero="", xticklabels=("1", ""),
+           yticklabels=("", ""))
+    # The curve meets the ticks at 2 and at -1 and 1 on the y axis: set those labels to the side.
+    a.label((2, 0), "2", pos="below right", size="footnotesize", gap=2.6)
+    a.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
+    a.label((0, -1), "-1", pos="below left", size="footnotesize", gap=2.6)
     a.curve([card(2 * math.pi * i / n) for i in range(n + 1)])
     for j in range(8):
         a.point(card(j * math.pi / 4), r=1.4)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.81pt" height="197.79pt" viewBox="0 0 197.81 197.79">
 <!-- figure s24-con-xy from figs/S24/s24-con-xy.py, function xy; fig:con-xy -->
-<metadata id="m3-figure">{"name": "s24-con-xy", "source": "figs/S24/s24-con-xy.py", "function": "xy", "labels": ["fig:con-xy"], "sha256": "c0732d609cfe00961753b10f64ea025111cd493c33ae46ab7f38dcf5cb9449ea", "alt": "Axes with x and y from -4 to 4. The two branches of y = 1/x, one in the first quadrant and one in the third. The dashed line y = x crosses them at the vertices (1, 1) and (-1, -1). The foci are dots at about (1.41, 1.41) and (-1.41, -1.41)."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-xy", "source": "figs/S24/s24-con-xy.py", "function": "xy", "labels": ["fig:con-xy"], "sha256": "1b90542bb90ee789fe50c5b508be90a5f339098e344da86ed07151ce45f05cba", "alt": "Axes with x and y from -4 to 4. The two branches of y = 1/x, one in the first quadrant and one in the third. The dashed line y = x crosses them at the vertices (1, 1) and (-1, -1). The foci are dots at about (1.41, 1.41) and (-1.41, -1.41)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,7 +87,7 @@
 <use xlink:href="#glyph-1-1" x="86.968" y="81.988"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="87.732" y="111.043"/>
+<use xlink:href="#glyph-1-2" x="98.471" y="111.043"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-2" x="132.564" y="71.965"/>

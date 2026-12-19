@@ -23,7 +23,12 @@ ALT = ("A wave for x from 0 to 4 pi that starts at the origin and swings up and 
 def damped(c):
     X = 4 * math.pi
     c.axes(0, X + 0.5, -1.1, 1.1, xticks=[k * math.pi for k in range(1, 5)],
-           xticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], yticks=[-1, -0.5, 0.5, 1])
+           xticklabels=["", r"2\pi", "", ""], yticks=[-1, -0.5, 0.5, 1])
+    # The curve leaves the axis down to the right of pi, and the lower envelope runs just under the axis at
+    # 3 pi and 4 pi: set pi to the left and the other two under the envelope.
+    c.label((math.pi, 0), r"\pi", pos="below left", size="footnotesize", gap=2.6)
+    for k in (3, 4):
+        c.label((k * math.pi, 0), rf"{k}\pi", pos="below", size="footnotesize", gap=9)
     c.function(h, 0, X, color="ink", dash="dashed")
     c.function(lambda x: -h(x), 0, X, color="ink", dash="dashed")
     c.function(y, 0, X, n=400)

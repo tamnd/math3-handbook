@@ -36,4 +36,5 @@ def proj(c):
                [tf * i / 100 for i in range(101)]]
         c.curve(pts, color="accent" if a == 45 else "ink", width=1.6 if a == 45 else 1.0)
         top = pts[50]
-        c.label(top, f"{a}^\\circ", pos="above", size="footnotesize")
+        # The 75 degree path falls through the top of the 30 degree path: set that label to the left.
+        c.label(top, f"{a}^\\circ", pos="above left" if a == 30 else "above", size="footnotesize")

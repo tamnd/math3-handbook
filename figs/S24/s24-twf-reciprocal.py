@@ -18,7 +18,13 @@ ALT = ("The graph of y = 1 over x: one branch in the first quadrant and one in t
 @figure("s24-twf-reciprocal", size=(WIDE * 0.75, 2.6), alt=ALT)
 def reciprocal(c):
     c.view(-4.3, 5.0, -4.3, 5.0)
-    c.axes(-4, 4.4, -4, 4.4, xticks=[-2, 2], yticks=[-2, 2])
+    c.axes(-4, 4.4, -4, 4.4, xticks=[-2, 2], yticks=[-2, 2], xticklabels=["", "2"], yticklabels=["", "2"],
+           zero="")
+    # The left branch crosses the ticks at -2 and the line y = x runs through the origin: set those labels
+    # on the clear side.
+    c.label((-2, 0), "-2", pos="above", size="footnotesize", gap=2.6)
+    c.label((0, -2), "-2", pos="right", size="footnotesize", gap=2.6)
+    c.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     c.segment((-3.6, -3.6), (3.8, 3.8), color="muted", dash="dashed", width=0.5)
     c.function(f, 0.25, 4, color="accent")
     c.function(f, -4, -0.25, color="accent")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.47pt" height="90.96pt" viewBox="0 0 197.47 90.96">
 <!-- figure s24-plr-sectors from figs/S24/s24-plr-sectors.py, function sectors; fig:plr-sectors -->
-<metadata id="m3-figure">{"name": "s24-plr-sectors", "source": "figs/S24/s24-plr-sectors.py", "function": "sectors", "labels": ["fig:plr-sectors"], "sha256": "b63bc0b27e1dac45218940532f37e8f3358a905588b7eae3aa52ebac6b53f027", "alt": "A single petal along the positive x-axis, from the pole out to the point (1, 0), covered by twelve thin shaded sectors with their tips at the pole. The sectors follow the outline of the petal closely, some a little inside it and some a little outside."}</metadata>
+<metadata id="m3-figure">{"name": "s24-plr-sectors", "source": "figs/S24/s24-plr-sectors.py", "function": "sectors", "labels": ["fig:plr-sectors"], "sha256": "e0a26a9fbf5bbb6b938cd409bff8d88df731b35e5ca02b7711f94a9ab6480e3b", "alt": "A single petal along the positive x-axis, from the pole out to the point (1, 0), covered by twelve thin shaded sectors with their tips at the pole. The sectors follow the outline of the petal closely, some a little inside it and some a little outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -58,7 +58,7 @@
 <path fill="#1f2328" d="M 24.56 50.83 C 24.56 49.9 23.8 49.14 22.88 49.14 C 21.94 49.14 21.18 49.9 21.18 50.83 C 21.18 51.77 21.94 52.52 22.88 52.52 C 23.8 52.52 24.56 51.77 24.56 50.83 Z M 24.56 50.83 "/>
 <path fill="#1f2328" d="M 162.02 50.83 C 162.02 49.9 161.26 49.14 160.33 49.14 C 159.39 49.14 158.64 49.9 158.64 50.83 C 158.64 51.77 159.39 52.52 160.33 52.52 C 161.26 52.52 162.02 51.77 162.02 50.83 Z M 162.02 50.83 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="12.012" y="53.731"/>
+<use xlink:href="#glyph-0-0" x="12.973" y="46.737"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="164.334" y="45.348"/>

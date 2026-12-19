@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="162.33pt" viewBox="0 0 301.37 162.33">
 <!-- figure s24-fit-powers from figs/S24/s24-fit-powers.py, function powers; fig:fit-powers -->
-<metadata id="m3-figure">{"name": "s24-fit-powers", "source": "figs/S24/s24-fit-powers.py", "function": "powers", "labels": ["fig:fit-powers"], "sha256": "fcf3871eb468655839ee32e08f581a60a48433241a0b4d702632a6cd6e350f4e", "alt": "Two panels. Left: on ordinary axes with x from 0 to 3, the graphs of x to the minus 1, square root of x, x, x squared and x cubed, all through the point (1, 1). Right: the same functions with log x from minus 0.5 to 0.5 across and log y up; each graph is a straight line through the origin, with slopes minus 1, one half, 1, 2 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-powers", "source": "figs/S24/s24-fit-powers.py", "function": "powers", "labels": ["fig:fit-powers"], "sha256": "44b22ff6b6000e11c29f5c550d5738d185b6bb0db23fa466821348ecda1b0980", "alt": "Two panels. Left: on ordinary axes with x from 0 to 3, the graphs of x to the minus 1, square root of x, x, x squared and x cubed, all through the point (1, 1). Right: the same functions with log x from minus 0.5 to 0.5 across and log y up; each graph is a straight line through the origin, with slopes minus 1, one half, 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -268,15 +268,15 @@
 <use xlink:href="#glyph-1-7" x="266.896" y="83.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="200.153" y="121.427"/>
-<use xlink:href="#glyph-1-5" x="205.297" y="121.427"/>
-<use xlink:href="#glyph-1-6" x="208.988" y="121.427"/>
-<use xlink:href="#glyph-1-7" x="210.734" y="121.427"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="205.297" y="32.275"/>
 <use xlink:href="#glyph-1-6" x="208.988" y="32.275"/>
 <use xlink:href="#glyph-1-7" x="210.734" y="32.275"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-4" x="222.965" y="121.427"/>
+<use xlink:href="#glyph-1-5" x="228.108" y="121.427"/>
+<use xlink:href="#glyph-1-6" x="231.799" y="121.427"/>
+<use xlink:href="#glyph-1-7" x="233.545" y="121.427"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-1-8" x="269.883" y="122.304"/>
@@ -303,10 +303,10 @@
 <use xlink:href="#glyph-3-3" x="259.978" y="12.34"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-8" x="244.645" y="15.317"/>
+<use xlink:href="#glyph-1-8" x="229.338" y="15.317"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-4" x="248.94" y="12.34"/>
+<use xlink:href="#glyph-3-4" x="233.632" y="12.34"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="199.26" y="154.248"/>

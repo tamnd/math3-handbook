@@ -22,7 +22,11 @@ ALT = ("Axes with the time t from 0 to 5.5 seconds and the velocity v from -4 to
 def velocity(c):
     c.region([(0, 0), (0, 6), (3, 0)], edge="ink", width=0.5)
     c.region([(3, 0), (5, -4), (5, 0)], color="muted", edge="ink", width=0.5)
-    c.axes(0, 5.6, -4.3, 6.4, xlabel="t", ylabel="v", xticks=[1, 2, 3, 4, 5], yticks=[-4, 2, 4, 6], over=0.3)
+    c.axes(0, 5.6, -4.3, 6.4, xlabel="t", ylabel="v", xticks=[1, 2, 3, 4, 5], yticks=[-4, 2, 4, 6], over=0.3,
+           xticklabels=["1", "2", "", "4", ""])
+    # The line crosses the axis at 3 and the region edge falls from 5: set those labels to the clear side.
+    c.label((3, 0), "3", pos="below left", size="footnotesize", gap=2.6)
+    c.label((5, 0), "5", pos="below right", size="footnotesize", gap=2.6)
     c.function(v, 0, 5.3)
     c.label((1, 1.6), "+9", size="footnotesize")
     c.label((4.35, -1.1), "-4", size="footnotesize")

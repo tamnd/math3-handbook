@@ -23,13 +23,15 @@ ALT = ("Axes with log a from minus 0.5 to 1.5 across and log T from minus 0.7 to
 def kepler(c):
     c.axes(-0.6, 1.62, -0.8, 2.35, xlabel="\\log a", ylabel="\\log T", xticks=[-0.5, 0, 0.5, 1, 1.5],
            yticks=[-0.5, 0, 0.5, 1, 1.5, 2], over=0.08, origin=(-0.6, -0.8), zero="")
-    c.curve([(-0.55, -0.825), (1.56, 2.34)], width=0.8)
+    c.curve([(-0.55 + 0.025 / 1.5, -0.8), (1.56, 2.34)], width=0.8)   # starts on the x axis
     for name, a, T in PLANETS:
         p = (math.log10(a), math.log10(T))
         c.point(p, r=1.9)
-        c.label(p, name, pos="right" if name != "Saturn" else "below right", size="footnotesize", math=False, gap=4)
+        low = name == "Mercury"   # little room above the x axis: set it out to the right
+        c.label(p, name, pos="right" if low else "below right", size="footnotesize", math=False,
+                gap=7 if low else 4)   # off the rising line
     for name, a, T in LATER:
         p = (math.log10(a), math.log10(T))
         c.point(p, r=1.9, hollow=True)
-        c.label(p, name, pos="right", size="footnotesize", math=False, gap=4)
+        c.label(p, name, pos="below right", size="footnotesize", math=False, gap=4)
     c.label((0.9, 1.35), "\\text{slope } \\tfrac32", pos="above left", size="footnotesize", color="accent")

@@ -23,7 +23,9 @@ ALT = ("Axes with an ellipse whose left vertex is at (-1, 0) and right vertex at
 
 @figure("s24-plr-conic-derive", size=(WIDE, 2.2), aspect="equal", alt=ALT)
 def derive(c):
-    c.axes(-3.6, 3.5, -2.0, 2.2, xticks=(-3, -1, 1, 3), yticks=(), zero="")
+    c.axes(-3.6, 4.0, -2.0, 2.2, xticks=(-3, -1, 1, 3), xticklabels=("", "", "1", ""), yticks=(), zero="")
+    for x, pos in ((-3, "below left"), (-1, "below left"), (3, "below right")):   # off the directrix and the ellipse
+        c.label((x, 0), str(x), pos=pos, size="footnotesize", gap=2.6)
     c.segment((-3, -2.0), (-3, 2.2), color="ink", dash="dashed")
     c.label((-3, -2.0), "x = -3", pos="right", size="footnotesize")
     n = 300

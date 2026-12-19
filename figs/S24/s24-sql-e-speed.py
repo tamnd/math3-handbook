@@ -25,7 +25,9 @@ ALT = ("Axes with n from 0 to 20 and a logarithmic height from 10 to the power -
 def speed(c):
     c.axes(0, 21, -10.3, 0.4, xlabel="n", ylabel="", xticks=[5, 10, 15, 20], yticks=[0, -2, -4, -6, -8, -10],
            yticklabels=["1", "10^{-2}", "10^{-4}", "10^{-6}", "10^{-8}", "10^{-10}"], over=1.0, zero="",
-           origin=(0, 0))
+           origin=(0, 0), xticklabels=["", "", "", ""])
+    for x in (5, 10, 15, 20):   # above the axis: the upper error curve runs just under it
+        c.label((x, 0), str(x), pos="above", size="footnotesize", gap=2.6)
     pa = [(n, math.log10(d)) for n, d in ERR_A]
     ps = [(n, math.log10(d)) for n, d in ERR_S]
     c.path(pa, color="ink", width=0.7)

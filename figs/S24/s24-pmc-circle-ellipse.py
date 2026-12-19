@@ -31,7 +31,9 @@ def circ(a, b):
     a.label((-1, 0), r"t = \pi", pos="below left", size="footnotesize")
     a.arrow((math.cos(0.5), math.sin(0.5)), (math.cos(0.62), math.sin(0.62)), color="accent", width=1.4)
     a.caption = r"$x = \cos t,\ y = \sin t$"
-    b.axes(-3.5, 3.5, -3.3, 3.3, xticks=[-3, 3], yticks=())
+    b.axes(-3.5, 4.0, -3.3, 3.3, xticks=[-3, 3], xticklabels=["", ""], yticks=())
+    b.label((-3, 0), "-3", pos="below left", size="footnotesize", gap=2.6)   # outside the curves
+    b.label((3, 0), "3", pos="below right", size="footnotesize", gap=2.6)
     b.circle((0, 0), 3, color="muted", dash="dashed")
     b.curve([(3 * math.cos(i * math.pi / 80), 2 * math.sin(i * math.pi / 80)) for i in range(161)])
     for k in range(12):

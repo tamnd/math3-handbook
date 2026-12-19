@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="191.15pt" viewBox="0 0 302.32 191.15">
 <!-- figure s24-nfo-machines from figs/S24/s24-nfo-machines.py, function machines; fig:nfo-machines -->
-<metadata id="m3-figure">{"name": "s24-nfo-machines", "source": "figs/S24/s24-nfo-machines.py", "function": "machines", "labels": ["fig:nfo-machines"], "sha256": "4cc6f4186e106a3bf2046364869e80a9085d560e7abd24990378e0def511831c", "alt": "Left: three boxes in a column joined by arrows. The number 1.5 enters the first box, square, and 2.25 comes out. It enters the second box, change the sign, and minus 2.25 comes out. It enters the third box, e to the power, and 0.105 comes out. Right: the bell-shaped graph of y = e to the minus x squared, with its top at (0, 1), falling toward the axis on both sides, with the point (1.5, 0.105) marked."}</metadata>
+<metadata id="m3-figure">{"name": "s24-nfo-machines", "source": "figs/S24/s24-nfo-machines.py", "function": "machines", "labels": ["fig:nfo-machines"], "sha256": "f6b8e0f3aedfa0098ebcedefe0d689d0d4c7f8dd7d5312044799cd06f25e23fd", "alt": "Left: three boxes in a column joined by arrows. The number 1.5 enters the first box, square, and 2.25 comes out. It enters the second box, change the sign, and minus 2.25 comes out. It enters the third box, e to the power, and 0.105 comes out. Right: the bell-shaped graph of y = e to the minus x squared, with its top at (0, 1), falling toward the axis on both sides, with the point (1.5, 0.105) marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -252,7 +252,7 @@
 <use xlink:href="#glyph-0-4" x="204.422" y="107.516"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="204.422" y="56.261"/>
+<use xlink:href="#glyph-0-2" x="205.466" y="50.603"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-10" x="250.852" y="140.128"/>

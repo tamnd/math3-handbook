@@ -34,16 +34,22 @@ ALT = ("Two panels with the focus F at the origin and the dashed directrix x = -
 @figure("s24-plr-conics", size=(WIDE, 2.0), panels=2, aspect="equal", alt=ALT)
 def conics(a, b):
     a.view(-1.4, 3.0, -1.8, 1.8)
-    a.axes(-1.4, 2.6, -1.7, 1.5, xticks=(-1, 2), yticks=(), zero="")
+    a.axes(-1.4, 2.6, -1.7, 1.5, xticks=(-1, 2), xticklabels=("", "2"), yticks=(), zero="")
+    a.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)   # off the directrix
     a.segment((-1, -1.8), (-1, 1.8), color="ink", dash="dashed")
     a.curve(run(0.5, 0, 2 * math.pi))
     a.curve(run(1.0, 0.45, 2 * math.pi - 0.45), color="ink")
-    a.point((0, 0), "F", pos="below left")
+    a.point((0, 0), "F", pos="below right")
     a.label((1.0, 0.0), r"e = \tfrac{1}{2}", pos="above right", size="footnotesize")
     a.label(((1.6 ** 2 - 1) / 2, 1.6), "e = 1", pos="right", size="footnotesize")
     a.caption = r"$e = \tfrac{1}{2}$ and $e = 1$"
     b.view(-3.6, 0.8, -1.8, 1.8)
-    b.axes(-3.6, 0.5, -1.7, 1.5, xticks=(-2, -1), yticks=(), zero="")
+    b.axes(-3.6, 0.5, -1.7, 1.5, ylabel="", xticks=(-2, -1), xticklabels=("", ""), yticks=(), zero="")
+    # the y and the -2 go to the right, off the branches; the -1 goes left of the directrix, with a halo on the
+    # asymptote
+    b.label((0, 1.85), "y", pos="below right", gap=2)
+    b.label((-2, 0), "-2", pos="below right", size="footnotesize", gap=2.6)
+    b.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6, halo=True)
     b.segment((-1, -1.8), (-1, 1.8), color="ink", dash="dashed")
     s = math.sqrt(3)
     for m in (s, -s):
