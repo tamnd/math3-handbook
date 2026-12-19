@@ -31,7 +31,7 @@ Bước 1: hàm đơn giản. Cho $f = \sum_{i=1}^k a_i \mathbf{1}_{A_i}$ ở d�
 
 Bước 2: thu hẹp. Đặt $h = \arctan \circ f$, một hàm đo được có giá trị trong $(-\frac{\pi}{2}, \frac{\pi}{2})$. Áp dụng @thm:mfn-simple-approx cho $h + \frac{\pi}{2}$, vốn bị chặn bởi $\pi$. Điều này cho các hàm đơn giản $\psi_n$ với $\psi_n \to h$ đều trên $\mathbb{R}$. Theo bước 1 có các tập đóng $G_n$ với $m(\mathbb{R} \setminus G_n) < \varepsilon 2^{-n}$ mà trên đó $\psi_n$ liên tục. Đặt $F = \bigcap_n G_n$, một tập đóng với $m(\mathbb{R} \setminus F) < \sum_n \varepsilon 2^{-n} = \varepsilon$. Trên $F$ mỗi $\psi_n$ liên tục, và $\psi_n \to h$ đều. Giới hạn đều của các hàm liên tục là liên tục, nên $h$ liên tục trên $F$, và $f = \tan \circ h$ cũng vậy.
 
-Bước 3: mở rộng. Đường thẳng thực là một không gian metric, nên nó chuẩn tắc, và $F$ đóng. Theo @thm:ury-tietze-unbounded, hàm liên tục $f|_F$ có một mở rộng liên tục $g : \mathbb{R} \to \mathbb{R}$.
+Bước 3: mở rộng. Đường thẳng thực là một không gian mêtric, nên nó chuẩn tắc, và $F$ đóng. Theo @thm:ury-tietze-unbounded, hàm liên tục $f|_F$ có một mở rộng liên tục $g : \mathbb{R} \to \mathbb{R}$.
 :::
 
 Trên $\mathbb{R}$, bước 3 không cần một định lý tổng quát nào. Phần bù của $F$ là một hợp đếm được của các khoảng mở rời nhau, và ta có thể nối các giá trị của $f$ tại hai đầu của mỗi khoảng bị chặn bằng một đoạn thẳng, như trong @fig:mfn-lusin. Trên một khoảng không bị chặn ta dùng một hằng số. Cùng chứng minh này đúng trên $\mathbb{R}^n$ khi độ đo Lebesgue ở đó có tính chính quy của @thm:omeas-regularity.

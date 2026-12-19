@@ -6568,10 +6568,10 @@
 - id: metric-outer-measure
   term:
     en: metric outer measure
-    vi: độ đo ngoài metric
+    vi: độ đo ngoài mêtric
   forms:
     en: [metric outer measures]
-    vi: [các độ đo ngoài metric]
+    vi: [các độ đo ngoài mêtric]
   home: N6/13-hausdorff/02-haus-metric-outer
   prerequisites: [outer-measure, metric-space, caratheodory-measurable]
   mathlib: MeasureTheory.OuterMeasure.IsMetric
