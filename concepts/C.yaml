@@ -1486,6 +1486,41 @@
     vi: [Bi-CGSTAB, phương pháp gradient song liên hợp ổn định hóa]
   home: C3/11-gmres/07-gmr-bicg
   prerequisites: [biconjugate-gradient, residual-polynomial]
+
+# Chapter 12 Conjugate gradients and the Chebyshev bound
+- id: energy-norm
+  term:
+    en: energy norm
+    vi: chuẩn năng lượng
+  forms:
+    en: [energy norms, A-norm]
+    vi: [các chuẩn năng lượng, chuẩn A]
+  home: C3/12-conjugate-gradients/02-cgm-derivation
+  prerequisites: [positive-definite, inner-product]
+- id: conjugate-directions
+  term:
+    en: conjugate directions
+    vi: các hướng liên hợp
+  forms:
+    en: [A-conjugate, conjugate direction]
+    vi: [liên hợp theo A, hướng liên hợp]
+  home: C3/12-conjugate-gradients/02-cgm-derivation
+  prerequisites: [energy-norm, positive-definite]
+- id: cgnr
+  term:
+    en: CGNR
+    vi: CGNR
+  forms:
+    en: [CGLS]
+    vi: [CGLS]
+  home: C3/12-conjugate-gradients/07-cgm-normal
+  prerequisites: [conjugate-gradient, normal-equations]
+- id: lsqr
+  term:
+    en: LSQR
+    vi: LSQR
+  home: C3/12-conjugate-gradients/07-cgm-normal
+  prerequisites: [golub-kahan-bidiagonalization, least-squares-solution]
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:

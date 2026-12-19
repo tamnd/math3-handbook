@@ -1,0 +1,12 @@
+key: paige1982
+type: article
+authors: [Christopher C. Paige, Michael A. Saunders]
+title: "LSQR: An algorithm for sparse linear equations and sparse least squares"
+journal: ACM Transactions on Mathematical Software
+volume: 8
+number: 1
+year: 1982
+pages: 43-71
+doi: 10.1145/355984.355989
+open: false
+note: Builds LSQR from the Golub-Kahan bidiagonalization and a QR factorization of the bidiagonal matrix, with stopping rules for least squares.

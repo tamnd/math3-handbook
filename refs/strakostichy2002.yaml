@@ -1,0 +1,11 @@
+key: strakostichy2002
+type: article
+authors: [Zdeněk Strakoš, Petr Tichý]
+title: On error estimation in the conjugate gradient method and why it works in finite precision computations
+journal: Electronic Transactions on Numerical Analysis
+volume: 13
+year: 2002
+pages: 56-80
+url: https://etna.ricam.oeaw.ac.at/vol.13.2002/pp56-80.dir/pp56-80.pdf
+open: true
+note: Estimates the energy norm of the error of conjugate gradients from quantities of the run with a delay, and proves that the estimate stays valid in floating point.

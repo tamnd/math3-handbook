@@ -1,0 +1,12 @@
+key: vandersluisvandervorst1986
+type: article
+authors: [Abraham van der Sluis, Henk A. van der Vorst]
+title: The rate of convergence of conjugate gradients
+journal: Numerische Mathematik
+volume: 48
+number: 5
+year: 1986
+pages: 543-560
+doi: 10.1007/BF01389450
+open: false
+note: Explains the superlinear convergence of conjugate gradients by the Ritz values that converge to the extreme eigenvalues.

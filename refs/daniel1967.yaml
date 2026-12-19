@@ -1,0 +1,12 @@
+key: daniel1967
+type: article
+authors: [James W. Daniel]
+title: The conjugate gradient method for linear and nonlinear operator equations
+journal: SIAM Journal on Numerical Analysis
+volume: 4
+number: 1
+year: 1967
+pages: 10-26
+doi: 10.1137/0704002
+open: false
+note: Proves the bound with the square root of the condition number for conjugate gradients, also for operators on Hilbert space.

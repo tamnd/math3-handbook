@@ -1,0 +1,11 @@
+key: greenbaum1989
+type: article
+authors: [Anne Greenbaum]
+title: Behavior of slightly perturbed Lanczos and conjugate-gradient recurrences
+journal: Linear Algebra and its Applications
+volume: 113
+year: 1989
+pages: 7-63
+doi: 10.1016/0024-3795(89)90285-1
+open: false
+note: Shows that the Lanczos and conjugate gradient recurrences in finite precision act like the exact recurrences for a larger matrix with eigenvalues in small intervals about those of the original.
