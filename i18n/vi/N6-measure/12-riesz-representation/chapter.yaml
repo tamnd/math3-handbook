@@ -1,0 +1,9 @@
+title: "Độ đo Radon và định lý biểu diễn Riesz"
+budget: 27
+concepts: [radon-measure, compactly-supported-continuous-function, positive-linear-functional, riesz-markov-kakutani-theorem, weak-convergence-of-measures, haar-measure]
+figures: [n6-rmk-opening, n6-rmk-urysohn, n6-rmk-partition, n6-rmk-stieltjes, n6-rmk-construction, n6-rmk-regular, n6-rmk-weak, n6-rmk-haar-circle, n6-rmk-haar-multiplicative]
+sources: [riesz1909, radon1913, markov1938, kakutani1941, haar1933, weil1940, folland1999, billingsley1995, mathlib2026]
+source: content/N6-measure/12-riesz-representation/chapter.yaml
+source_hash: "53de8152"
+translator: agent
+reviewed_by: ""
