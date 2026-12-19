@@ -55,7 +55,7 @@ Let $J$ be small and filtered, and let $D \colon J \to \mathsf{Grp}$ be a diagra
 
 1. Show that $[i, x] \cdot [j, y] = [k, D(u)(x) \, D(v)(y)]$, for any $u \colon i \to k$ and $v \colon j \to k$, is a well defined group law on $S$.
 2. Show that $S$ with this law is a colimit of $D$ in $\mathsf{Grp}$, and that the forgetful functor creates filtered colimits.
-3. Use part 2 to show that the union of a chain of abelian groups is abelian, and that the union of a chain of finite groups need not be finite.
+3. Use part 2 to show that the union of a chain of abelian groups is abelian. Give an example to show that the union of a chain of finite groups need not be finite.
 :::
 
 ::: exercise exr:lim-fields-square {level=3}

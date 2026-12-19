@@ -3879,6 +3879,107 @@
     vi: [các đối giới hạn lọc]
   home: F6/05-limits/07-lim-filtered
   prerequisites: [filtered-category, categorical-colimit]
+# F6 Chapter 6: Adjunctions
+- id: adjunction
+  term:
+    en: adjunction
+    vi: phép liên hợp
+  forms:
+    en: [adjunctions, adjoint functors]
+    vi: [các phép liên hợp, hàm tử liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [functor, natural-isomorphism]
+  mathlib: CategoryTheory.Adjunction
+- id: left-adjoint
+  term:
+    en: left adjoint
+    vi: liên hợp trái
+  forms:
+    en: [left adjoints]
+    vi: [các liên hợp trái]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction]
+  mathlib: CategoryTheory.Functor.IsLeftAdjoint
+- id: right-adjoint
+  term:
+    en: right adjoint
+    vi: liên hợp phải
+  forms:
+    en: [right adjoints]
+    vi: [các liên hợp phải]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction]
+  mathlib: CategoryTheory.Functor.IsRightAdjoint
+- id: adjunction-unit
+  term:
+    en: unit of an adjunction
+    vi: đơn vị của phép liên hợp
+  forms:
+    en: [unit of the adjunction, units of adjunctions]
+    vi: [đơn vị của một phép liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction, natural-transformation]
+  mathlib: CategoryTheory.Adjunction.unit
+- id: adjunction-counit
+  term:
+    en: counit of an adjunction
+    vi: đối đơn vị của phép liên hợp
+  forms:
+    en: [counit of the adjunction, counits of adjunctions]
+    vi: [đối đơn vị của một phép liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction, natural-transformation]
+  mathlib: CategoryTheory.Adjunction.counit
+- id: triangle-identities
+  term:
+    en: triangle identities
+    vi: các đẳng thức tam giác
+  forms:
+    en: [triangle identity]
+    vi: [đẳng thức tam giác]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction-unit, adjunction-counit]
+  mathlib: CategoryTheory.Adjunction.right_triangle_components
+- id: universal-arrow
+  term:
+    en: universal arrow
+    vi: mũi tên phổ dụng
+  forms:
+    en: [universal arrows]
+    vi: [các mũi tên phổ dụng]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [functor]
+  mathlib: CategoryTheory.StructuredArrow
+- id: reflective-subcategory
+  term:
+    en: reflective subcategory
+    vi: phạm trù con phản xạ
+  forms:
+    en: [reflective subcategories]
+    vi: [các phạm trù con phản xạ]
+  home: F6/06-adjunctions/04-adj-reflective
+  prerequisites: [full-subcategory, left-adjoint]
+  mathlib: CategoryTheory.Reflective
+- id: galois-connection
+  term:
+    en: Galois connection
+    vi: liên thông Galois
+  forms:
+    en: [Galois connections]
+    vi: [các liên thông Galois]
+  home: F6/06-adjunctions/06-adj-galois
+  prerequisites: [partial-order, adjunction]
+  mathlib: GaloisConnection
+- id: adjoint-equivalence
+  term:
+    en: adjoint equivalence
+    vi: tương đương liên hợp
+  forms:
+    en: [adjoint equivalences]
+    vi: [các tương đương liên hợp]
+  home: F6/06-adjunctions/07-adj-equivalence
+  prerequisites: [equivalence-of-categories, adjunction]
+  mathlib: CategoryTheory.Equivalence
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

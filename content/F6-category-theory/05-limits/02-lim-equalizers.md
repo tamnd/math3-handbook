@@ -52,7 +52,7 @@ A coequalizer is a quotient. In each of our categories it is the quotient by the
 
 In @fig:lim-equalizer the generating pairs are $f(x) \sim g(x)$ for $x = 0, \dots, 5$: these are $0 \sim 0$, $1 \sim 3$, $2 \sim 2$, $3 \sim 1$, $0 \sim 0$ and $1 \sim 3$. So the classes are $\{0\}$, $\{1, 3\}$ and $\{2\}$, and $Q$ has three elements.
 
-Here are more coequalizers. In $\mathsf{Ab}$, the coequalizer of $f, g \colon A \to B$ is $B / \operatorname{im}(f - g)$, since every subgroup of an abelian group is normal. For example, the coequalizer of the map $n \mapsto m n$ and the zero map $\mathbb{Z} \to \mathbb{Z}$ is $\mathbb{Z}/m$. In $\mathsf{Top}$, let $f, g \colon \{\ast\} \to [0, 1]$ pick the points $0$ and $1$. Their coequalizer glues the two ends of the interval, and gives the circle. In the category of a poset, two parallel morphisms are always equal. So a pair $f = g \colon x \to y$ has the coequalizer $1_y$, and the equalizer $1_x$. Coequalizers in a poset tell us nothing new.
+Here are more coequalizers. In $\mathsf{Ab}$, the coequalizer of $f, g \colon A \to B$ is the quotient map $B \to B / \operatorname{im}(f - g)$, since every subgroup of an abelian group is normal. For example, the coequalizer of the map $n \mapsto m n$ and the zero map $\mathbb{Z} \to \mathbb{Z}$ is the quotient map $\mathbb{Z} \to \mathbb{Z}/m$. In $\mathsf{Top}$, let $f, g \colon \{\ast\} \to [0, 1]$ pick the points $0$ and $1$. Their coequalizer glues the two ends of the interval, and gives the circle. In the category of a poset, two parallel morphisms are always equal. So a pair $f = g \colon x \to y$ has the coequalizer $1_y$, and the equalizer $1_x$. Coequalizers in a poset tell us nothing new.
 
 ## Coequalizers by union-find
 
