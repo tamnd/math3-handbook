@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="65.33pt" viewBox="0 0 377.37 65.33">
-<!-- figure c3-qra-step-givens from figs/C3/c3-qra-step-givens.py, function step; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-step-givens", "source": "figs/C3/c3-qra-step-givens.py", "function": "step", "labels": [], "sha256": "b35fc7839c0c77b3ff97888e97fefc56a37f5478cfb257b565cb5ce38c10a780", "alt": "Six grids of 6 by 6 cells in a row. H is upper Hessenberg. After the first rotation from the left the accent rows 1 and 2 have lost the entry (2, 1). R is upper triangular. The rotations from the right turn accent columns 1 and 2 and then 2 and 3, bringing back the entries (2, 1) and (3, 2). The last grid H' is upper Hessenberg again."}</metadata>
+<!-- figure c3-qra-step-givens from figs/C3/c3-qra-step-givens.py, function step; fig:qra-step-givens -->
+<metadata id="m3-figure">{"name": "c3-qra-step-givens", "source": "figs/C3/c3-qra-step-givens.py", "function": "step", "labels": ["fig:qra-step-givens"], "sha256": "41ea39b8740e9ee5e0244e2a961ea8e650d6cd0d46966b99b3d38525daa6544a", "alt": "Six grids of 6 by 6 cells in a row. H is upper Hessenberg. After the first rotation from the left the accent rows 1 and 2 have lost the entry (2, 1). R is upper triangular. The rotations from the right turn accent columns 1 and 2 and then 2 and 3, bringing back the entries (2, 1) and (3, 2). The last grid H' is upper Hessenberg again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

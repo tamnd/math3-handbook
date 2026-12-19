@@ -1,4 +1,4 @@
-"""C3, Chapter 7, fig:qra-step-givens. One QR step H' = R Q with Q = G_1 G_2 ... G_5 on the 6 by 6 upper
+"""C3, Chapter 7, fig:qra-step-givens. One QR step H' = R Q with Q = G_1 G_2 G_3 G_4 G_5 on the 6 by 6 upper
 Hessenberg matrix of lcg_matrix(6, 2), as in @thm:nla-qr-step. The rotations G_k^T from the left zero h_{k+1,k}
 and give R; the same rotations from the right make R Q upper Hessenberg again. The program checks the zero pattern
 of each frame and that H' = Q^T H Q."""

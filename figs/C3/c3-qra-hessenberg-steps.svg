@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="78.56pt" viewBox="0 0 377.37 78.56">
-<!-- figure c3-qra-hessenberg-steps from figs/C3/c3-qra-hessenberg-steps.py, function steps; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-hessenberg-steps", "source": "figs/C3/c3-qra-hessenberg-steps.py", "function": "steps", "labels": [], "sha256": "73b3733c33083bacf1d58289adec6d1b7e80b3e0994976ba443ab9d1b8185e54", "alt": "Five grids of 6 by 6 cells, labelled A and after P_1 to after P_4. The first grid is full. In each later grid one more column has white zero cells below its subdiagonal entry, and accent cells mark the rows and columns the last reflection changed. The last grid is upper Hessenberg."}</metadata>
+<!-- figure c3-qra-hessenberg-steps from figs/C3/c3-qra-hessenberg-steps.py, function steps; fig:qra-hessenberg-steps -->
+<metadata id="m3-figure">{"name": "c3-qra-hessenberg-steps", "source": "figs/C3/c3-qra-hessenberg-steps.py", "function": "steps", "labels": ["fig:qra-hessenberg-steps"], "sha256": "6d7ca39fce5c369382368d86f8b93fb1b40ee3c2beddddd2b029949d0647291b", "alt": "Five grids of 6 by 6 cells, labelled A and after P_1 to after P_4. The first grid is full. In each later grid one more column has white zero cells below its subdiagonal entry, and accent cells mark the rows and columns the last reflection changed. The last grid is upper Hessenberg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

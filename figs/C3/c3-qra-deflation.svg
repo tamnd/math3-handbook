@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132.54pt" height="132.54pt" viewBox="0 0 132.54 132.54">
-<!-- figure c3-qra-deflation from figs/C3/c3-qra-deflation.py, function deflation; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-deflation", "source": "figs/C3/c3-qra-deflation.py", "function": "deflation", "labels": [], "sha256": "b8727d46449062f05420d880780ee8fed8e8aef0ba506bc5240fa342aa59945b", "alt": "An 8 by 8 grid of cells for an upper Hessenberg matrix. The subdiagonal cell in row 5 and column 4 is dark accent and marked 10 to the -17. The two diagonal blocks of order 4 above and below it are light accent, and the block to the upper right is grey."}</metadata>
+<!-- figure c3-qra-deflation from figs/C3/c3-qra-deflation.py, function deflation; fig:qra-deflation -->
+<metadata id="m3-figure">{"name": "c3-qra-deflation", "source": "figs/C3/c3-qra-deflation.py", "function": "deflation", "labels": ["fig:qra-deflation"], "sha256": "651833b781f16dcfd0e4a41d90cd7038708f6dcc63bebd66f892e6c5bb0930ef", "alt": "An 8 by 8 grid of cells for an upper Hessenberg matrix. The subdiagonal cell in row 5 and column 4 is dark accent and marked 10 to the -17. The two diagonal blocks of order 4 above and below it are light accent, and the block to the upper right is grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="65.38pt" viewBox="0 0 377.67 65.38">
-<!-- figure c3-qra-bulge from figs/C3/c3-qra-bulge.py, function bulge; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-bulge", "source": "figs/C3/c3-qra-bulge.py", "function": "bulge", "labels": [], "sha256": "d275491e0cd35b44f752842007487e3199275b9ff8ddd9c46afa8e16b70337fc", "alt": "Six grids of 6 by 6 cells in a row. The first is upper Hessenberg. In the next three a triangle of three accent cells, the bulge, sits below the subdiagonal and moves one place down and right each time. In the fifth only one accent cell, (6, 4), is left. The last grid is upper Hessenberg again."}</metadata>
+<!-- figure c3-qra-bulge from figs/C3/c3-qra-bulge.py, function bulge; fig:qra-bulge -->
+<metadata id="m3-figure">{"name": "c3-qra-bulge", "source": "figs/C3/c3-qra-bulge.py", "function": "bulge", "labels": ["fig:qra-bulge"], "sha256": "ab19d3db201478a426002ac1da65032a57453ee3e83474279c9c1239b5eb3f2d", "alt": "Six grids of 6 by 6 cells in a row. The first is upper Hessenberg. In the next three a triangle of three accent cells, the bulge, sits below the subdiagonal and moves one place down and right each time. In the fifth only one accent cell, (6, 4), is left. The last grid is upper Hessenberg again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

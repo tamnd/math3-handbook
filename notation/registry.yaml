@@ -3529,6 +3529,11 @@ symbols:
     meaning: the departure from normality of a matrix A, the Frobenius norm of the strictly upper part of a Schur form
     concept: departure-from-normality
     volume: C3
+  # C3 Numerical Linear Algebra, Chapter 7
+  - latex: '\bar Q_{.}'
+    meaning: the product of the orthogonal factors Q_1 to Q_k of k steps of the QR algorithm
+    concept: qr-algorithm
+    volume: C3
   # C3 Numerical Linear Algebra, Chapter 5
   - latex: 'd_i'
     meaning: the diagonal entry b_ii of an upper bidiagonal matrix B

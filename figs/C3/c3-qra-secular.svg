@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="151.48pt" viewBox="0 0 302.39 151.48">
-<!-- figure c3-qra-secular from figs/C3/c3-qra-secular.py, function sec; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-secular", "source": "figs/C3/c3-qra-secular.py", "function": "sec", "labels": [], "sha256": "768b9ca240e0e09ea03d16224141834ca357aa18cab606f48faecd6d2ee65bd7", "alt": "A graph over lambda from 0.5 to 6. Dashed vertical lines mark the poles at 1, 2, 3.5 and 4.5. Between two poles the curve rises from minus infinity to plus infinity and crosses zero once, at an accent dot. Right of the last pole it falls toward the level 1 and crosses zero at 4.87."}</metadata>
+<!-- figure c3-qra-secular from figs/C3/c3-qra-secular.py, function sec; fig:qra-secular -->
+<metadata id="m3-figure">{"name": "c3-qra-secular", "source": "figs/C3/c3-qra-secular.py", "function": "sec", "labels": ["fig:qra-secular"], "sha256": "795c2ab54e90f50a877521e3252867b677fcaa9bfac06f1a695647dadce58b9a", "alt": "A graph over lambda from 0.5 to 6. Dashed vertical lines mark the poles at 1, 2, 3.5 and 4.5. Between two poles the curve rises from minus infinity to plus infinity and crosses zero once, at an accent dot. Right of the last pole it falls toward the level 1 and crosses zero at 4.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

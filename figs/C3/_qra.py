@@ -191,7 +191,7 @@ def balance(A):
 
 
 def companion(c):
-    """The companion matrix of x^n + c[n-1] x^(n-1) + ... + c[0], as hqr.Companion."""
+    """The companion matrix of x^n + c[n-1] x^(n-1) + c[n-2] x^(n-2) + and so on down to c[0], as hqr.Companion."""
     n = len(c)
     C = np.zeros((n, n))
     C[1:, :-1] = np.eye(n - 1)

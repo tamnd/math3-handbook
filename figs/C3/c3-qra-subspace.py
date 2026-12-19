@@ -1,7 +1,7 @@
 """C3, Chapter 7, fig:qra-subspace. Simultaneous iteration Q_{k+1} R_{k+1} = A Q_k with A = diag(3, 2, 0.5) in R^3,
 from the orthonormal Q_0 of the columns (1, 0.4, 0.9) and (-0.5, 1, 1.2). The dominant invariant plane is
 span(e_1, e_2). The program checks that the sine of the angle between span(Q_k) and that plane is 0.817, 0.329,
-0.086 and 0.022 for k = 0, ..., 3, so that the ratio tends to lambda_3 / lambda_2 = 0.25, and that the first
+0.086 and 0.022 for k = 0 to 3, so that the ratio tends to lambda_3 / lambda_2 = 0.25, and that the first
 column turns toward e_1 more slowly, at the rate lambda_2 / lambda_1 = 2/3."""
 
 import math

@@ -1,5 +1,5 @@
 """C3, Chapter 7, fig:qra-convergence-rate. The QR iteration with the Rayleigh shift mu = h_66 on two upper
-Hessenberg matrices of order 6. The first is the Hessenberg form of V diag(1, ..., 6) V^-1 with
+Hessenberg matrices of order 6. The first is the Hessenberg form of V diag(1, 2, 3, 4, 5, 6) V^-1 with
 V = I + 0.3 lcg_matrix(6, 3), which is not symmetric and has real eigenvalues. The second is the tridiagonal form
 of S + S^T with S = lcg_matrix(6, 4). The program checks that log|h_65| roughly doubles at each step for the first
 matrix (quadratic convergence, thm:qra-rayleigh-quadratic) and roughly triples for the second (cubic), with the

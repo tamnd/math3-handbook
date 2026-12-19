@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.94pt" height="157.01pt" viewBox="0 0 295.94 157.01">
-<!-- figure c3-qra-opening from figs/C3/c3-qra-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-opening", "source": "figs/C3/c3-qra-opening.py", "function": "opening", "labels": [], "sha256": "b318c2e533aca9333987acf7b300ec69f742c9888dc25be22fd6b7d7844d1678", "alt": "A log plot of the size of the last subdiagonal entry against the step number from 1 to 12, from 1 down to 10 to the -20. The grey line without a shift falls on a straight line to about 10 to the -7. The dashed line of the Rayleigh shift stays flat at 0.45. The accent line of the Wilkinson shift drops steeply, reaching 4.6 times 10 to the -17 at step 4."}</metadata>
+<!-- figure c3-qra-opening from figs/C3/c3-qra-opening.py, function opening; fig:qra-opening -->
+<metadata id="m3-figure">{"name": "c3-qra-opening", "source": "figs/C3/c3-qra-opening.py", "function": "opening", "labels": ["fig:qra-opening"], "sha256": "4c33f2b92d7efe162c32f22031b5ac1ca4d830859ffdcdf7aedc600ff2642bb4", "alt": "A log plot of the size of the last subdiagonal entry against the step number from 1 to 12, from 1 down to 10 to the -20. The grey line without a shift falls on a straight line to about 10 to the -7. The dashed line of the Rayleigh shift stays flat at 0.45. The accent line of the Wilkinson shift drops steeply, reaching 4.6 times 10 to the -17 at step 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.06pt" height="132.74pt" viewBox="0 0 301.06 132.74">
-<!-- figure c3-qra-dc-tree from figs/C3/c3-qra-dc-tree.py, function tree; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-dc-tree", "source": "figs/C3/c3-qra-dc-tree.py", "function": "tree", "labels": [], "sha256": "a6d1eeb53f662f5a45d59e9d5be4796a8b5ce0bad0a0c832e7a232c63ab61f7e", "alt": "A binary tree of five levels. The root is a box labelled 16, its two children are boxes labelled 8, then four boxes of 4, eight of 2 and sixteen of 1. At the right of each level is its merge cost: n cubed, n cubed over 4, over 16 and over 64, and 0 for the leaves."}</metadata>
+<!-- figure c3-qra-dc-tree from figs/C3/c3-qra-dc-tree.py, function tree; fig:qra-dc-tree -->
+<metadata id="m3-figure">{"name": "c3-qra-dc-tree", "source": "figs/C3/c3-qra-dc-tree.py", "function": "tree", "labels": ["fig:qra-dc-tree"], "sha256": "a6d1eeb53f662f5a45d59e9d5be4796a8b5ce0bad0a0c832e7a232c63ab61f7e", "alt": "A binary tree of five levels. The root is a box labelled 16, its two children are boxes labelled 8, then four boxes of 4, eight of 2 and sixteen of 1. At the right of each level is its merge cost: n cubed, n cubed over 4, over 16 and over 64, and 0 for the leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

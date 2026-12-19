@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.64pt" height="158.22pt" viewBox="0 0 259.64 158.22">
-<!-- figure c3-qra-subspace from figs/C3/c3-qra-subspace.py, function subspace; no label -->
-<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": [], "sha256": "f1d9a0580b84a6b7868ca3c7f0277b9952b7fc7a4787f173a6e6bc4996eca782", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
+<!-- figure c3-qra-subspace from figs/C3/c3-qra-subspace.py, function subspace; fig:qra-subspace -->
+<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": ["fig:qra-subspace"], "sha256": "77f61370eb1e12b3c84c224ff58216474531e1c362323258c24a116cb32b60f7", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
