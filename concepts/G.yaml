@@ -4465,3 +4465,129 @@
     vi: [các trường vectơ Hamilton, dòng Hamilton]
   home: G4/08-forms-on-manifolds/08-dfm-symplectic
   prerequisites: [symplectic-form, vector-field, hamiltonian-system]
+- id: vector-space-orientation
+  term:
+    en: orientation of a vector space
+    vi: định hướng của không gian vectơ
+  forms:
+    en: [orientation, orientations, orientations of a vector space, positive basis, positive bases, negative basis, negative bases]
+    vi: [định hướng, các định hướng, cơ sở dương, cơ sở âm]
+  home: G4/09-integration-stokes/01-stk-orientation
+  prerequisites: [vector-space, basis, determinant]
+- id: orientation-of-manifold
+  term:
+    en: orientation of a manifold
+    vi: định hướng của đa tạp
+  forms:
+    en: [orientations of manifolds, oriented manifold, oriented manifolds, pointwise orientation]
+    vi: [đa tạp có định hướng, định hướng từng điểm]
+  home: G4/09-integration-stokes/01-stk-orientation
+  prerequisites: [vector-space-orientation, smooth-manifold, tangent-space-manifold]
+- id: orientable-manifold
+  term:
+    en: orientable manifold
+    vi: đa tạp định hướng được
+  forms:
+    en: [orientable, orientable manifolds, nonorientable, not orientable, orientability]
+    vi: [định hướng được, không định hướng được, các đa tạp định hướng được]
+  home: G4/09-integration-stokes/01-stk-orientation
+  prerequisites: [orientation-of-manifold]
+- id: oriented-atlas
+  term:
+    en: oriented atlas
+    vi: tập bản đồ định hướng
+  forms:
+    en: [oriented atlases]
+    vi: [các tập bản đồ định hướng]
+  home: G4/09-integration-stokes/01-stk-orientation
+  prerequisites: [smooth-atlas, jacobian-determinant, orientation-of-manifold]
+- id: volume-form
+  term:
+    en: volume form
+    vi: dạng thể tích
+  forms:
+    en: [volume forms]
+    vi: [các dạng thể tích]
+  home: G4/09-integration-stokes/02-stk-volume-forms
+  prerequisites: [differential-form-on-manifold, orientable-manifold]
+- id: orientation-preserving
+  term:
+    en: orientation preserving
+    vi: bảo toàn định hướng
+  forms:
+    en: [orientation-preserving, orientation reversing, orientation-reversing]
+    vi: [đảo định hướng]
+  home: G4/09-integration-stokes/02-stk-volume-forms
+  prerequisites: [orientation-of-manifold, local-diffeomorphism]
+- id: orientation-double-cover
+  term:
+    en: orientation double cover
+    vi: phủ kép định hướng
+  forms:
+    en: [orientation double covers, orientation covering]
+    vi: [các phủ kép định hướng]
+  home: G4/09-integration-stokes/02-stk-volume-forms
+  prerequisites: [orientation-of-manifold, local-diffeomorphism]
+- id: boundary-orientation
+  term:
+    en: boundary orientation
+    vi: định hướng biên
+  forms:
+    en: [boundary orientations]
+    vi: [các định hướng biên]
+  home: G4/09-integration-stokes/02-stk-volume-forms
+  prerequisites: [orientation-of-manifold, manifold-with-boundary, boundary-of-manifold]
+- id: jordan-brouwer-separation
+  term:
+    en: Jordan-Brouwer separation theorem
+    vi: định lý tách Jordan-Brouwer
+  forms:
+    en: [Jordan-Brouwer theorem]
+    vi: [định lý Jordan-Brouwer]
+  home: G4/09-integration-stokes/03-stk-hypersurfaces
+  prerequisites: [jordan-curve-theorem, mod-2-degree, embedded-submanifold]
+- id: integral-of-form
+  term:
+    en: integral of a differential form
+    vi: tích phân của dạng vi phân
+  forms:
+    en: [integral of a form, integrals of forms, integrals of differential forms, integration of forms]
+    vi: [tích phân của dạng, tích phân các dạng vi phân]
+  home: G4/09-integration-stokes/04-stk-integration
+  prerequisites: [differential-form-on-manifold, orientation-of-manifold, partition-of-unity, multiple-integral]
+- id: stokes-theorem-manifolds
+  term:
+    en: Stokes's theorem for manifolds
+    vi: định lý Stokes trên đa tạp
+  forms:
+    en: [general Stokes theorem, Stokes's theorem on manifolds]
+    vi: [định lý Stokes tổng quát]
+  home: G4/09-integration-stokes/05-stk-stokes
+  prerequisites: [integral-of-form, exterior-derivative-on-manifold, boundary-orientation, stokes-theorem]
+- id: riemannian-volume-form
+  term:
+    en: Riemannian volume form
+    vi: dạng thể tích Riemann
+  forms:
+    en: [Riemannian volume forms, Riemannian volume]
+    vi: [thể tích Riemann]
+  home: G4/09-integration-stokes/07-stk-riemannian
+  prerequisites: [riemannian-metric, volume-form]
+- id: riemannian-divergence
+  term:
+    en: divergence on a Riemannian manifold
+    vi: độ phân kỳ trên đa tạp Riemann
+  forms:
+    en: [Riemannian divergence]
+    vi: [độ phân kỳ Riemann]
+  home: G4/09-integration-stokes/07-stk-riemannian
+  prerequisites: [riemannian-volume-form, lie-derivative, divergence]
+- id: laplace-beltrami
+  term:
+    en: Laplace-Beltrami operator
+    vi: toán tử Laplace-Beltrami
+  forms:
+    en: [Laplace-Beltrami operators, Laplacian on a manifold]
+    vi: [các toán tử Laplace-Beltrami]
+  home: G4/09-integration-stokes/07-stk-riemannian
+  prerequisites: [riemannian-divergence, riemannian-gradient, laplacian]

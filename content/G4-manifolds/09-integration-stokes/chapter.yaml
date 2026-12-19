@@ -1,0 +1,5 @@
+title: Orientation, integration and Stokes's theorem
+budget: 39
+concepts: [vector-space-orientation, orientation-of-manifold, orientable-manifold, oriented-atlas, volume-form, orientation-preserving, orientation-double-cover, boundary-orientation, jordan-brouwer-separation, integral-of-form, stokes-theorem-manifolds, riemannian-volume-form, riemannian-divergence, laplace-beltrami]
+figures: [g4-stk-opening, g4-stk-projective, g4-stk-double-cover, g4-stk-boundary, g4-stk-hypersurface, g4-stk-partition-integral, g4-stk-half-space, g4-stk-classical, g4-stk-divergence, g4-stk-gauss-bonnet]
+sources: [gauss1813, green1828, ostrogradsky1831, gauss1827, stokes1905, katz1979, volterra1889, poincare1899, cartan1945, jordan1887, brouwer1911c, samelson1969, spivak1965, munkres1991, guillemin1974, lee2013, mathlib2026]

@@ -4813,6 +4813,19 @@ symbols:
     meaning: the Hamiltonian vector field of a function H on a symplectic manifold
     concept: hamiltonian-vector-field
     volume: G4
+  # G4 Manifolds, Chapter 9
+  - latex: '\widetilde{M}'
+    meaning: the orientation double cover of a manifold M
+    concept: orientation-double-cover
+    volume: G4
+  - latex: 'dV_g'
+    meaning: the Riemannian volume form of an oriented Riemannian manifold
+    concept: riemannian-volume-form
+    volume: G4
+  - latex: '\operatorname{div} X'
+    meaning: the divergence of a vector field X on a Riemannian manifold
+    concept: riemannian-divergence
+    volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
     meaning: the zero function
