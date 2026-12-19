@@ -1147,3 +1147,28 @@ A6 Chapter 8 (tensor, symmetric and exterior algebras) chose these words. The re
 | central, central idempotent | nằm trong tâm, lũy đẳng nằm trong tâm |
 | universal enveloping algebra | đại số bao phổ dụng |
 | Koszul complex | phức Koszul |
+
+A6 Chapter 9 (chain conditions, length and the Krull-Schmidt theorem) chose these words. The registry gives môđun Artin, môđun có độ dài hữu hạn, độ dài của môđun, môđun không phân tích được, vành địa phương, định lý Krull-Schmidt, môđun Noether, vành Artin, dãy hợp thành, nhân tử hợp thành, dãy tương đương, vành tự đồng cấu and nhóm Prüfer.
+
+| English | Vietnamese |
+|---|---|
+| chain, ascending chain, descending chain | dây chuyền, dây chuyền tăng, dây chuyền giảm (as in A4) |
+| the chain stops | dây chuyền dừng |
+| chain condition | điều kiện dây chuyền |
+| left / right Noetherian, left / right Artinian | Noether trái / phải, Artin trái / phải |
+| factor (of a chain), simple factors | thương, các thương đơn |
+| refinement | dây chuyền làm mịn (as làm mịn in A3) |
+| Zassenhaus lemma for modules | bổ đề Zassenhaus cho môđun |
+| additive (length) | cộng tính |
+| Fitting's lemma, Fitting decomposition | bổ đề Fitting, phân tích Fitting |
+| decomposition, decompose | phân tích, cách phân tích |
+| split (a module into pieces) | tách thành |
+| pieces | các mảnh |
+| nilpotent or invertible | lũy linh hoặc khả nghịch |
+| non-unit | phần tử không khả nghịch |
+| exchange lemma, exchange argument | bổ đề trao đổi, lập luận trao đổi |
+| projection along $M'$ | phép chiếu dọc theo $M'$ |
+| cancellation | luật giản ước |
+| groups with operators | nhóm có toán tử |
+| Krull-Schmidt-Azumaya theorem | định lý Krull-Schmidt-Azumaya |
+| trial division | phép chia thử |
