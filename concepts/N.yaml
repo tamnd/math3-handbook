@@ -7421,3 +7421,83 @@
   home: N6/11-change-of-variables-rn/04-cvar-polar
   prerequisites: [euclidean-norm]
   mathlib: MeasureTheory.integral_fun_norm_addHaar
+- id: area-preserving-map
+  term:
+    en: area-preserving map
+    vi: ánh xạ bảo toàn diện tích
+  forms:
+    en: [area-preserving maps]
+    vi: [các ánh xạ bảo toàn diện tích]
+  home: N10/12-area-preserving/01-apm-liouville
+  prerequisites: [jacobian-determinant, diffeomorphism, jordan-measurable]
+  mathlib: none
+- id: symplectic-matrix
+  term:
+    en: symplectic matrix
+    vi: ma trận symplectic
+  forms:
+    en: [symplectic matrices]
+    vi: [các ma trận symplectic]
+  home: N10/12-area-preserving/02-apm-symplectic
+  prerequisites: [symplectic-basis, determinant, eigenvalue]
+  mathlib: Matrix.symplecticGroup
+- id: elliptic-fixed-point
+  term:
+    en: elliptic fixed point
+    vi: điểm bất động eliptic
+  forms:
+    en: [elliptic fixed points]
+    vi: [các điểm bất động eliptic]
+  home: N10/12-area-preserving/02-apm-symplectic
+  prerequisites: [fixed-point, trace, area-preserving-map]
+  mathlib: none
+- id: twist-map
+  term:
+    en: twist map
+    vi: ánh xạ xoắn
+  forms:
+    en: [twist maps]
+    vi: [các ánh xạ xoắn]
+  home: N10/12-area-preserving/04-apm-twist
+  prerequisites: [area-preserving-map, annulus]
+  mathlib: none
+- id: standard-map
+  term:
+    en: standard map
+    vi: ánh xạ chuẩn
+  forms:
+    en: [standard maps]
+    vi: [các ánh xạ chuẩn]
+  home: N10/12-area-preserving/04-apm-twist
+  prerequisites: [twist-map, hamiltonian-system]
+  mathlib: none
+- id: invariant-circle
+  term:
+    en: invariant circle
+    vi: đường tròn bất biến
+  forms:
+    en: [invariant circles]
+    vi: [các đường tròn bất biến]
+  home: N10/12-area-preserving/05-apm-kam
+  prerequisites: [twist-map, rotation-number, circle-homeomorphism]
+  mathlib: none
+- id: billiard-map
+  term:
+    en: billiard map
+    vi: ánh xạ bi-a
+  forms:
+    en: [billiard maps]
+    vi: [các ánh xạ bi-a]
+  home: N10/12-area-preserving/06-apm-billiards
+  prerequisites: [convex-set, twist-map]
+  mathlib: none
+- id: caustic
+  term:
+    en: caustic
+    vi: tụ quang
+  forms:
+    en: [caustics]
+    vi: [các tụ quang]
+  home: N10/12-area-preserving/06-apm-billiards
+  prerequisites: [billiard-map, ellipse, conic-section]
+  mathlib: none

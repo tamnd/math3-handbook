@@ -1,0 +1,12 @@
+key: mackay1985
+type: article
+authors: [Robert S. MacKay, Ian C. Percival]
+title: "Converse KAM: theory and practice"
+journal: Communications in Mathematical Physics
+volume: 98
+number: 4
+year: 1985
+pages: 469-512
+doi: 10.1007/BF01209326
+open: false
+note: Gives criteria for the nonexistence of invariant circles of twist maps, and proves with interval arithmetic that the standard map has none for K > 63/64.
