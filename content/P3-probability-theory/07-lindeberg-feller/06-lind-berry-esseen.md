@@ -79,12 +79,12 @@ Since $\lvert e^{-x} - 1 + x \rvert \le x^2/2$ for $x \ge 0$, $\lvert a - b \rve
 $$ \lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert \le e^{-t^2/4} \Big( \frac{\rho \lvert t \rvert^3}{6\sqrt{n}} + \frac{t^4}{8n} \Big) . $$
 Divide by $\lvert t \rvert$ and integrate over $\mathbb{R}$, with $\int t^2 e^{-t^2/4} \, dt = 4\sqrt{\pi}$ and $\int \lvert t \rvert^3 e^{-t^2/4} \, dt = 16$:
 $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert}{\lvert t \rvert} \, dt \le \frac{2}{3\sqrt{\pi}} \cdot \frac{\rho}{\sqrt{n}} + \frac{2}{\pi n} . $$
-Since $\rho \ge 1$ and $n \ge 10$, $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. The three constants are $0.3761$, $0.2013$ and $2.2858$, and their sum is $2.8633 < 3$.
+Since $\rho \ge 1$ and $n \ge 10$, $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. The three constants are $0.3761$, $0.2013$ and $2.2858$, and their sum is $2.8632 < 3$.
 :::
 
 The constant $3$ is not the best. The proof loses in each step: the smoothing kernel is not the best one, the bound on $\lvert \varphi \rvert$ is crude, and the error terms are added. Esseen's first proof gave $7.59$ [@esseen1942]. With much more work, Shevtsova reduced it to $0.4748$ [@shevtsova2011], and P1 quotes her result. No constant below $0.4097$ works for all laws. In the example, the ratio $d_n \sigma^3 \sqrt{n}/\rho$ stays near $0.31$ for $p = 0.1$ and near $0.40$ for the fair coin.
 
-The same method works for independent terms with different laws. Then $\rho/(\sigma^3 \sqrt{n})$ is replaced by Lyapunov's ratio $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 / s_n^3$ of @def:lind-lyapunov with $\delta = 1$. Feller proves the bound $6 \rho_n$ in this form [@feller1971]. For the cycles of @ex:lind-cycles-clt, the ratio $d_n/\rho_n$ is $0.3254$, $0.3007$, $0.2873$, $0.2773$ and $0.2756$ for $n = 10, 10^2, \ldots, 10^5$. So the error of the normal approximation to the number of cycles is about $0.28 \rho_n$, and $\rho_n$ is $0.29$ for $n = 10^5$. @fig:lind-opening shows both.
+The same method works for independent terms with different laws. Then $\rho/(\sigma^3 \sqrt{n})$ is replaced by Lyapunov's ratio $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ of @def:lind-lyapunov with $\delta = 1$. Feller proves the bound $6 \rho_n$ in this form [@feller1971]. For the cycles of @ex:lind-cycles-clt, the ratio $d_n/\rho_n$ is $0.3254$, $0.3007$, $0.2873$, $0.2773$ and $0.2756$ for $n = 10, 10^2, \ldots, 10^5$. So the error of the normal approximation to the number of cycles is about $0.28 \rho_n$, and $\rho_n$ is $0.29$ for $n = 10^5$. @fig:lind-opening shows both.
 
 ::: check chk:lind-berry-esseen
 1. For the fair coin, $\rho/\sigma^3 = 1$. How large must $n$ be for the bound of @thm:lind-berry-esseen to be at most $0.01$? And for the bound $0.4748 \rho/(\sigma^3 \sqrt{n})$?

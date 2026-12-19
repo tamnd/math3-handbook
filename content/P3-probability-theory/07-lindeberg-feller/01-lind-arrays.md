@@ -21,7 +21,7 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 The factor $1 - 1/k + x/k$ is the generating function of $I_k$. By @thm:pgf-sum-independent, the product is the generating function of $I_1 + \cdots + I_n$. Two laws on $\{0, \ldots, n\}$ with the same generating polynomial have the same masses, so the laws agree. The mean and the variance add over independent terms.
 :::
 
-The proof says nothing about which cycle is which, but there is a direct picture. Build the permutation by writing its cycles one element at a time. At step $k$, close the current cycle with the probability $1/(n - k + 1)$. The record count of @ex:clt-records has the same law, since the $k$-th position is a record with the probability $1/k$, independently of the others. In the simulation of the opening, the mean number of records was $7.5049$.
+The proof says nothing about which cycle is which, but there is a direct picture. Build the permutation by writing its cycles one element at a time. At step $k$, close the current cycle with the probability $1/(n - k + 1)$. The record count of @ex:clt-records has the same law, since the $k$-th position is a record with the probability $1/k$, independently of the others. The Go program also counts the records in the $20\,000$ shuffles of the opening, and their mean is $7.5049$, close to $H_{1000} = 7.4855$.
 
 The table gives the exact mean and standard deviation, from the law computed by @alg:lind-cycles.
 

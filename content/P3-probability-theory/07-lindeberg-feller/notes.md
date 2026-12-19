@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Aleksandr Lyapunov proved the central limit theorem in 1901 for independent terms with different laws, under his condition on the moments of the order $2 + \delta$ [@lyapunov1901]. Jarl Waldemar Lindeberg found the weaker condition that now has his name in 1922 [@lindeberg1922]. His proof did not use characteristic functions: he replaced the terms by normal ones, one at a time, as in @thm:lind-replacement. William Feller proved in 1935 that the condition is also necessary when each term is small [@feller1936], and Paul Lévy found the same result at about the same time.
+Aleksandr Lyapunov proved the central limit theorem in 1901 for independent terms with different laws, under his condition on the moments of the order $2 + \delta$ [@lyapunov1901]. Jarl Waldemar Lindeberg found the weaker condition that now has his name in 1922 [@lindeberg1922]. His proof did not use characteristic functions: he replaced the terms by normal ones, one at a time, as in @thm:lind-replacement. William Feller proved in 1936 that the condition is also necessary when each term is small [@feller1936], and Paul Lévy found the same result at about the same time.
 
 Karl Pearson introduced the chi-squared statistic in 1900, to test whether data fit a model [@pearson1900]. The limit law of @prop:lind-pearson was the reason for his test. Andrew Berry in 1941 and Carl-Gustav Esseen in 1942 proved the bound on the error of the normal approximation, independently of each other [@berry1941] [@esseen1942]. The constant has come down from Esseen's $7.59$ to the value $0.4748$ of Irina Shevtsova [@shevtsova2011].
 

@@ -50,9 +50,9 @@ The Go program applies @alg:lind-lindeberg to four arrays. The signs with $a_k =
 
 The columns behave in three ways.
 
-- Cycles: each centered term $I_k - 1/k$ lies in $[-1, 1]$. Once $\varepsilon s_n \ge 1$, no value counts, and $L_n(\varepsilon) = 0$. For $\varepsilon = 0.5$ this needs $s_n \ge 2$, which holds at $n = 1000$, where $s_n = 2.42$. For $\varepsilon = 0.2$ it needs $s_n \ge 5$, so $H_n - \sum 1/k^2 \ge 25$ and $n$ is about $2 \cdot 10^{11}$. The condition holds, but it takes effect slowly, as $s_n$ grows like $\sqrt{\log n}$.
+- Cycles: each centered term $I_k - 1/k$ lies in $[-1, 1]$. Once $\varepsilon s_n \ge 1$, no value counts, and $L_n(\varepsilon) = 0$. For $\varepsilon = 0.5$ it suffices that $s_n \ge 2$, which holds at $n = 1000$, where $s_n = 2.42$. For $\varepsilon = 0.2$ it needs $s_n \ge 5$, so $H_n - \sum 1/k^2 \ge 25$ and $n$ is about $2 \cdot 10^{11}$. The condition holds, but it takes effect slowly, as $s_n$ grows like $\sqrt{\log n}$.
 - Signs with $a_k = k$: the term $k$ is $\pm k / s_n$, and $s_n^2 = n(n + 1)(2n + 1)/6$. Once $n / s_n \le \varepsilon$, no term is above $\varepsilon$. For $\varepsilon = 0.1$ this holds for $n \ge 299$.
-- Signs with $a_k = 1/k$, and the rare values: $L_n(0.1)$ stays near $0.92$ and tends to $1$. The condition fails. In the first case the first few terms carry most of the variance. In the second case each variance is $1$, but it sits on values $\pm k$ of the probability $1/k^2$, far above $\varepsilon \sqrt{n}$.
+- Signs with $a_k = 1/k$, and the rare values: the condition fails. For the signs, $L_n(0.1)$ tends to $\sum_{k \le 7} k^{-2} / (\pi^2/6) = 0.9191$, since the first few terms carry most of the variance. For the rare values, $L_n(0.1)$ tends to $1$: each variance is $1$, but it sits on values $\pm k$ of the probability $1/k^2$, far above $\varepsilon \sqrt{n}$.
 
 @fig:lind-condition draws $L_n(\varepsilon)$ as a function of $\varepsilon$.
 

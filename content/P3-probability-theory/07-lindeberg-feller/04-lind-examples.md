@@ -39,7 +39,7 @@ which has the mean $0$ and the variance $\frac14 + \frac34 = 1$, but is not norm
 On a finer grid, the distance between the mixture and $\Phi$ is $0.0782$. Distribution functions hide the difference well, but the densities do not: the mixture has the density $0.1780$ at $0$, against $0.3989$ for the normal law. @fig:lind-failure shows both.
 
 ::: figure fig:lind-failure {fig=p3-lind-failure width=1.0 panels=2}
-The array with one heavy term. (a) The distribution function of $S_{1000}$ (thin line), the mixture limit (thick line) and $\Phi$ (dashed). The first two almost coincide. (b) The density of the mixture, with two modes at $\pm\sqrt{3}/2$, against the standard normal density (dashed), and a histogram of $10^5$ simulated values of $S_{1000}$.
+The array with one heavy term. (a) The distribution function of $S_{1000}$ (thin line), the mixture limit (thick line) and $\Phi$ (dashed). The first two almost coincide. (b) The density of the mixture, with two modes near $\pm\sqrt{3}/2$, against the standard normal density (dashed), and a histogram of $10^5$ simulated values of $S_{1000}$.
 :::
 
 For this array, $L_n(\varepsilon) \ge \frac34$ for each $\varepsilon < \sqrt{3}/2$, since the heavy term always exceeds $\varepsilon$. Feller's condition fails too. Now replace $\eta \sqrt{3}/2$ by an independent $N(0, \frac34)$ variable $W$. Lindeberg's sum still has $L_n(\varepsilon) \ge \frac34 \mathbb{P}(\lvert W \rvert > \varepsilon)$ for small $\varepsilon$, which does not tend to $0$. But $S_n = T_n + W$ tends to $N(0, \frac14) * N(0, \frac34) = N(0, 1)$. So the central limit theorem can hold without Lindeberg's condition, and part 2 of @thm:lind-lindeberg-feller needs Feller's condition.
@@ -47,7 +47,7 @@ For this array, $L_n(\varepsilon) \ge \frac34$ for each $\varepsilon < \sqrt{3}/
 ## Rare large values
 
 ::: example ex:lind-rare (Variance from rare values)
-Let $Y_k = \pm k$ with the probability $1/(2k^2)$ each, and $Y_k = 0$ otherwise, independent. Each $Y_k$ has the variance $1$, so $s_n = \sqrt{n}$, and the shares $1/n$ satisfy Feller's condition. By the table of @sec:lind-condition, $L_n(0.1) \to 1$, and Lindeberg's condition fails. So by part 2 of @thm:lind-lindeberg-feller, $S_n / \sqrt{n}$ does not tend to $N(0, 1)$.
+Let $Y_k = \pm k$ with the probability $1/(2k^2)$ each, and $Y_k = 0$ otherwise, independent. Each $Y_k$ has the variance $1$, so $s_n = \sqrt{n}$, and the shares $1/n$ satisfy Feller's condition. As @sec:lind-condition computes, $L_n(\varepsilon) = 1 - \lfloor \varepsilon \sqrt{n} \rfloor / n \to 1$, and Lindeberg's condition fails. So by part 2 of @thm:lind-lindeberg-feller, $S_n / \sqrt{n}$ does not tend to $N(0, 1)$.
 
 In fact $S_n / \sqrt{n} \to 0$ almost surely. Since $\sum_k \mathbb{P}(Y_k \ne 0) = \sum_k 1/k^2 < \infty$, the first lemma of Borel and Cantelli (@thm:borel-cantelli-first) says that almost surely only finitely many $Y_k$ are not $0$. On that event $S_n$ is constant for large $n$, and $S_n / \sqrt{n} \to 0$.
 :::

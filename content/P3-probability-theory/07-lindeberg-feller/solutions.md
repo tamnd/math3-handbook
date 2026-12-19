@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:lind-stable
 1. By @thm:lind-stable and @exr:lind-cauchy-limit, $S_n / n$ tends to the law with the characteristic function $e^{-\pi \lvert t \rvert / 2}$, the Cauchy law with the scale $\pi/2$. It does not converge almost surely. For each $k$, $\limsup_n S_n / n$ does not depend on $X_1, \ldots, X_k$, so it is almost surely constant by @thm:indep-kolmogorov-01. An almost sure limit would then be a constant $c$, and $S_n / n \Rightarrow \delta_c$, which is not a Cauchy law.
 2. By @prop:chf-sum the sum has the characteristic function $e^{-c_1 \lvert t \rvert^\alpha} e^{-c_2 \lvert t \rvert^\alpha} = e^{-(c_1 + c_2) \lvert t \rvert^\alpha}$, and @prop:chf-vector-uniqueness in dimension $1$ identifies the law.
-3. Yes. $1/(1 - it) = \big( (1 - it)^{-1/n} \big)^n$, and $(1 - it)^{-1/n}$ is the characteristic function of the gamma law with the shape $1/n$ and the rate $1$ (@exr:chf-gamma).
+3. Yes. $1/(1 - it) = \big( (1 - it)^{-1/n} \big)^n$, and $(1 - it)^{-1/n}$ is the characteristic function of the gamma law with the shape $1/n$ and the rate $1$. The computation of @exr:chf-gamma works for each real shape $a > 0$: differentiation under the integral gives $\varphi'(t) = ia \varphi(t)/(1 - it)$, so $\varphi(t) = (1 - it)^{-a}$.
 :::
 
 ## Exercises
@@ -65,7 +65,7 @@ title: Solutions
 :::
 
 ::: solution exr:lind-records
-1. By @ex:clt-records, $R_n$ is a sum of independent indicators with $\mathbb{P}(I_k = 1) = 1/k$, so it has the law of $K_n$. @ex:lind-cycles-clt gives $(R_n - H_n)/s_n \Rightarrow Z$. Since $H_n - \log n \to 0.5772$ and $s_n / \sqrt{\log n} \to 1$, @prop:clt-affine gives $(R_n - \log n)/\sqrt{\log n} \Rightarrow Z$.
+1. By @ex:clt-records, $R_n$ is a sum of independent indicators with $\mathbb{P}(I_k = 1) = 1/k$, so $\mathbb{E} R_n = H_n$ and $\operatorname{Var} R_n = s_n^2 \le H_n$. For $\varepsilon > 0$, Chebyshev's inequality (@thm:chebyshev-inequality) gives $\mathbb{P}(\lvert R_n - H_n \rvert > \varepsilon \log n) \le H_n / (\varepsilon^2 (\log n)^2) \to 0$, since $H_n \le 1 + \log n$. So $(R_n - H_n)/\log n \to 0$ in probability, and $H_n / \log n \to 1$.
 2. With $H_{1000} = 7.4855$ and $s_{1000} = 2.4169$: $1 - \Phi((11.5 - H_n)/s_n) = 0.0484$, and $1 - \Phi((12 - H_n)/s_n) = 0.0309$. With $\log 1000 = 6.9078$: $1 - \Phi((12 - 6.9078)/2.6283) = 0.0263$.
 3. The first one is the best, and it is still $14\%$ too small. The law of $R_n$ is close to a Poisson law, with a longer right tail than the normal law. The exact value is $\sum_{k \ge 12} \mathbb{P}(K_{1000} = k)$, from the law that @alg:lind-cycles builds by convolution of the $1000$ Bernoulli laws.
 :::
@@ -107,7 +107,7 @@ which tends to $0$, since $\varepsilon \sqrt{v_n}/\lvert a \rvert$ stays above a
 :::
 
 ::: solution exr:lind-sample-mean
-1. The vector $(X_1, \ldots, X_n) \sim N(\mu \mathbf{1}, \sigma^2 I)$ by @prop:lind-uncorrelated-independent and the answer to @chk:lind-multivariate, and the vector of the question is its image under a linear map. Part 2 of @prop:lind-gaussian-linear applies.
+1. The vector $(X_1, \ldots, X_n) \sim N(\mu \mathbf{1}, \sigma^2 I)$ by the answer to @chk:lind-multivariate, and the vector of the question is its image under a linear map. Part 2 of @prop:lind-gaussian-linear applies.
 2. $\operatorname{Cov}(\bar X, X_i) = \sigma^2/n$ and $\operatorname{Var} \bar X = \sigma^2/n$, so $\operatorname{Cov}(\bar X, X_i - \bar X) = 0$. By the two-group form of @prop:lind-uncorrelated-independent, $\bar X$ is independent of the vector $(X_i - \bar X)_i$, and so of the sample variance, which is a function of it.
 3. Let $Z_i = (X_i - \mu)/\sigma$, so $Z \sim N(0, I)$, and let $q = (1, \ldots, 1)/\sqrt{n}$. Then $(X_i - \bar X)/\sigma$ are the coordinates of $PZ$ with $P = I - q q^{\mathsf T}$, and $\sum_i (X_i - \bar X)^2 / \sigma^2 = \lvert PZ \rvert^2 \sim \chi^2(n - 1)$, by the last paragraph of the proof of @prop:lind-pearson.
 :::

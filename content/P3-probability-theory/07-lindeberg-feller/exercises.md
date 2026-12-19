@@ -27,7 +27,7 @@ Let $X \sim N(0, \Sigma)$ with $\Sigma = \begin{pmatrix} 1 & 0.8 \\ 0.8 & 1 \end
 ::: exercise exr:lind-records {level=2}
 Let $R_n$ be the number of records in a uniformly random order of $1, \ldots, n$, as in @ex:clt-records.
 
-1. Prove that $(R_n - \log n)/\sqrt{\log n} \Rightarrow Z$, with the details that @ex:clt-records leaves out.
+1. Prove that $R_n / \log n \to 1$ in probability, with Chebyshev's inequality.
 2. For $n = 1000$, estimate $\mathbb{P}(R_n \ge 12)$ with the normal law, in three ways: with the mean $H_n$ and the spread $s_n$ and the correction $\frac12$ for the lattice, without the correction, and with $\log n$ and $\sqrt{\log n}$.
 3. The exact value is $0.05635$. Which estimate is best? Use @alg:lind-cycles to explain how the exact value is computed.
 :::

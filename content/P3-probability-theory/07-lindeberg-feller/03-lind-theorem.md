@@ -33,7 +33,7 @@ $$ \frac{t^2}{2} - o(1) \le \frac{t^2}{2} \big(1 - L_n(\varepsilon)\big) + \frac
 This holds for each $t$, so $L_n(\varepsilon) \to 0$.
 :::
 
-Part 2 needs Feller's condition. Without it, one large term can be exactly normal, and the sum is then normal for a reason that has nothing to do with Lindeberg's condition. @sec:lind-examples gives such an array. The proof of part 1 uses only the bound @eq:lind-sum-bound and the products. With Lyapunov's condition for $\delta = 1$, the same steps give the explicit bound $\lvert \varphi_{S_n}(t) - e^{-t^2/2} \rvert \le (\lvert t \rvert^3/6) \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 + t^4 m_n / 8$.
+Part 2 needs Feller's condition. Without it, one large term can be exactly normal, and the sum is then normal for a reason that has nothing to do with Lindeberg's condition. @sec:lind-examples gives such an array. The proof of part 1 uses only the bound @eq:lind-sum-bound and the products. With Lyapunov's condition for $\delta = 1$, the same steps give the explicit bound $\lvert \varphi_{S_n}(t) - e^{-t^2/2} \rvert \le (\lvert t \rvert^3/6) \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 + t^4 m_n / 8$ when $t^2 m_n \le 4$. This condition makes each factor $1 - t^2 \sigma_{n,k}^2/2$ at most $1$ in absolute value.
 
 ## Lindeberg's replacement proof
 
