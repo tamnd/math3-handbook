@@ -4917,3 +4917,16 @@ symbols:
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
     volume: C4
+  # N6 Measure, Chapter 10
+  - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
+    meaning: the space of locally integrable functions on \mathbb{R}^n
+    concept: locally-integrable-function
+    volume: N6
+  - latex: 'A_r f'
+    meaning: the average of f over the ball B(x, r), as a function of x
+    concept: lebesgue-differentiation-theorem
+    volume: N6
+  - latex: 'Mf'
+    meaning: the Hardy-Littlewood maximal function of f
+    concept: hardy-littlewood-maximal-function
+    volume: N6

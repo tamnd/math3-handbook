@@ -5,7 +5,7 @@ title: The fundamental theorem of calculus
 For a continuous $f$ the fundamental theorem of calculus says two things: $F(x) = \int_a^x f$ has $F' = f$, and $\int_a^b F' = F(b) - F(a)$ when $F'$ is continuous. For the Lebesgue integral the first holds almost everywhere. The second needs a condition on $F$ that is stronger than continuity.
 
 ::: definition def:ldiff-absolutely-continuous (Absolutely continuous function)
-A function $F : [a, b] \to \mathbb{R}$ on a closed bounded interval is **absolutely continuous** if for every $\varepsilon > 0$ there is $\delta > 0$ such that
+Let $F : [a, b] \to \mathbb{R}$ be a function on a closed bounded interval. It is an **absolutely continuous function** if for every $\varepsilon > 0$ there is $\delta > 0$ such that
 $$ \sum_{i=1}^{k} |F(b_i) - F(a_i)| < \varepsilon $$
 for every finite family of disjoint intervals $(a_i, b_i) \subseteq [a, b]$ with $\sum_i (b_i - a_i) < \delta$.
 :::

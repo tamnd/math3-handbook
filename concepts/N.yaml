@@ -7030,6 +7030,93 @@
   home: N6/09-radon-nikodym/07-radn-conditional
   prerequisites: [radon-nikodym-derivative, integrable-function-measure, conditional-expectation]
   mathlib: MeasureTheory.condExp
+- id: locally-integrable-function
+  term:
+    en: locally integrable function
+    vi: hàm khả tích địa phương
+  forms:
+    en: [locally integrable functions, locally integrable]
+    vi: [các hàm khả tích địa phương, khả tích địa phương]
+  home: N6/10-differentiation/01-ldiff-averages
+  prerequisites: [integrable-function-measure, compact-set, lebesgue-measure]
+  mathlib: MeasureTheory.LocallyIntegrable
+- id: vitali-covering-lemma
+  term:
+    en: Vitali covering lemma
+    vi: bổ đề phủ Vitali
+  forms:
+    en: [Vitali lemma]
+    vi: [bổ đề Vitali]
+  home: N6/10-differentiation/02-ldiff-vitali-lemma
+  prerequisites: [open-ball, lebesgue-measure]
+  mathlib: Vitali.exists_disjoint_subfamily_covering_enlargement
+- id: hardy-littlewood-maximal-function
+  term:
+    en: Hardy-Littlewood maximal function
+    vi: hàm cực đại Hardy-Littlewood
+  forms:
+    en: [Hardy-Littlewood maximal functions, maximal function]
+    vi: [các hàm cực đại Hardy-Littlewood, hàm cực đại]
+  home: N6/10-differentiation/03-ldiff-maximal
+  prerequisites: [locally-integrable-function, open-ball]
+- id: weak-type-inequality
+  term:
+    en: weak type inequality
+    vi: bất đẳng thức kiểu yếu
+  forms:
+    en: [weak type inequalities, weak type bound]
+    vi: [các bất đẳng thức kiểu yếu]
+  home: N6/10-differentiation/03-ldiff-maximal
+  prerequisites: [hardy-littlewood-maximal-function, markov-inequality-measure]
+- id: lebesgue-differentiation-theorem
+  term:
+    en: Lebesgue differentiation theorem
+    vi: định lý vi phân Lebesgue
+  forms:
+    en: [Lebesgue's differentiation theorem]
+    vi: [định lý vi phân của Lebesgue]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [hardy-littlewood-maximal-function, weak-type-inequality, locally-integrable-function, almost-everywhere]
+  mathlib: IsUnifLocDoublingMeasure.ae_tendsto_average
+- id: lebesgue-point
+  term:
+    en: Lebesgue point
+    vi: điểm Lebesgue
+  forms:
+    en: [Lebesgue points]
+    vi: [các điểm Lebesgue]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [locally-integrable-function, open-ball]
+- id: density-point
+  term:
+    en: point of density
+    vi: điểm mật độ
+  forms:
+    en: [points of density, density point, density points]
+    vi: [các điểm mật độ]
+  home: N6/10-differentiation/04-ldiff-theorem
+  prerequisites: [lebesgue-measure, open-ball]
+  mathlib: Besicovitch.ae_tendsto_measure_inter_div
+- id: shrinking-nicely
+  term:
+    en: shrinks nicely
+    vi: co lại đều
+  forms:
+    en: [shrink nicely, shrinking nicely]
+    vi: [co đều]
+  home: N6/10-differentiation/05-ldiff-nicely
+  prerequisites: [open-ball, lebesgue-measure]
+  mathlib: VitaliFamily
+- id: absolutely-continuous-function
+  term:
+    en: absolutely continuous function
+    vi: hàm liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous functions]
+    vi: [các hàm liên tục tuyệt đối]
+  home: N6/10-differentiation/06-ldiff-ftc
+  prerequisites: [bounded-variation, lipschitz-map, lebesgue-integral]
+  mathlib: AbsolutelyContinuousOnInterval
 # N10 Dynamical Systems, Chapter 10
 - id: devaney-chaos
   term:

@@ -16,7 +16,7 @@ Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$. Then almost every point of $\mathb
 $$ \lim_{r \to 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm = f(x) \qquad \text{for almost every } x . $$ {#eq:ldiff-differentiation}
 :::
 
-The idea of the proof is in @fig:ldiff-proof. Write $f = g + h$, with $g$ continuous and $\lVert h \rVert_1$ small. The function $g$ causes no trouble. The function $h$ can be large only on a set of small measure, and the maximal inequality says the same of its averages.
+This is **Lebesgue's differentiation theorem**. The idea of the proof is in @fig:ldiff-proof. Write $f = g + h$, with $g$ continuous and $\lVert h \rVert_1$ small. The function $g$ causes no trouble. The function $h$ can be large only on a set of small measure, and the maximal inequality says the same of its averages.
 
 ::: figure fig:ldiff-proof {fig=n6-ldiff-proof width=0.95}
 Left: a step function $f$ with eight steps on $[0, 1]$ (ink), and a continuous $g$ with $\lVert f - g \rVert_1 \approx 0.025$ (accent), which is linear on short intervals at the jumps. Right: $|h| = |f - g|$ (ink) and $Mh$ (accent). The points where $Mh > \alpha$ for $\alpha = 0.2$ form the thick segments, of total length about $0.18$, below the bound $3 \lVert h \rVert_1 / \alpha \approx 0.38$. Outside them the averages of $f$ stay close to those of $g$.

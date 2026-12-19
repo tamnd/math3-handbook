@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:ldiff-averages
-1. $A_r f(x) = \frac{1}{2r} \int_{x - r}^{x + r} y^2 \, dy = x^2 + \frac{r^2}{3}$. It tends to $x^2$, with the error $\frac{r^2}{3}$.
+1. $A_r f(x) = \frac{1}{2r} \int_{x - r}^{x + r} y^2 \, dy = x^2 + \frac{r^2}{3}$.
 2. The half plane holds exactly half of the disc $B(0, r)$, so $A_r f(0) = \frac12$ for every $r$, while $f(0) = 1$.
 3. Yes. It is bounded away from $0$, and $\int_{-1}^{1} |x|^{-1/2} \, dx = 4$. So its integral over each bounded set is finite.
 :::
@@ -23,7 +23,7 @@ title: Solutions
 
 ::: answer chk:ldiff-theorem
 1. Every point except $0$ and $1$. Near the other points $f$ is constant. At $0$ and $1$ the mean of $|f - f(x)|$ over $B(x, r)$ is $\frac12$ for $r \le 1$.
-2. No: $f(0) = 1$, and $|f(y) - 1| = 1$ for almost every $y$, so the mean is $1$. For the function $0$ the point $0$ is a Lebesgue point. So the Lebesgue points depend on the function, not only on its class in $L^1_{\mathrm{loc}}$.
+2. No: $f(0) = 1$, and $|f(y) - 1| = 1$ for almost every $y$, so the mean is $1$. For the function $0$ the point $0$ is a Lebesgue point.
 3. The continuity of $g$ gives $\Omega g = 0$, through @eq:ldiff-average-error. The small norm $\lVert h \rVert_1$ makes the sets $\{ Mh > \alpha \}$ and $\{ |h| > \alpha \}$ small, through @thm:ldiff-maximal-inequality and @prop:lint-markov.
 :::
 
@@ -57,7 +57,7 @@ Put $c_0 = c_{k+1} = 0$, so that $f = c_i$ just left of $t_i$ and $f = c_{i+1}$ 
 :::
 
 ::: solution exr:ldiff-square-corner
-Let $r < \frac12$. At the corner, $E \cap B(x, r)$ is a quarter of the disc, so the ratio is $\frac14$. At $(\frac12, 0)$ it is half of the disc, so the ratio is $\frac12$. At the interior points the limit is $1$, and outside $E$ it is $0$, as @thm:ldiff-density says for almost every point.
+Let $r < \frac12$. At the corner, $E \cap B(x, r)$ is a quarter of the disc, so the ratio is $\frac14$. At $(\frac12, 0)$ it is half of the disc, so the ratio is $\frac12$.
 :::
 
 ::: solution exr:ldiff-sqrt
@@ -67,7 +67,7 @@ The function $f(t) = \frac{1}{2\sqrt{t}}$ is in $L^1[0, 1]$, with integral $1$, 
 ::: solution exr:ldiff-maximal-log
 For $0 < y < 1$, the derivative of $-\frac{1}{\log t}$ is $\frac{1}{t \log^2 t}$, so $\int_0^y f = \frac{1}{|\log y|}$ for $y \le \frac12$. In particular $\lVert f \rVert_1 = \frac{1}{\log 2}$. For $0 < x < \frac14$, the ball $B(x, x) = (0, 2x)$ gives
 $$ Mf(x) \ge \frac{1}{2x} \int_0^{2x} f = \frac{1}{2x \lvert \log 2x \rvert} \ge \frac{1}{2x \lvert \log x \rvert} , $$
-since $|\log 2x| = |\log x| - \log 2$. The integral of $\frac{1}{2x |\log x|}$ over $(0, \frac14)$ is infinite, because $\frac12 \log |\log x|$ is a primitive. So $Mf$ is not integrable on the bounded set $(0, \frac14)$. A function in $L^1$ can have a maximal function that is not locally integrable.
+since $|\log 2x| = |\log x| - \log 2$. The integral of $\frac{1}{2x |\log x|}$ over $(0, \frac14)$ is infinite, because $\frac12 \log |\log x|$ is a primitive. So $Mf$ is not integrable on the bounded set $(0, \frac14)$.
 :::
 
 ::: solution exr:ldiff-two-indicators
@@ -81,7 +81,7 @@ which is $\frac{1}{2(x - 2)}$ on $[3, 4]$ and $\frac1x$ for $x \ge 4$. On $[0, 3
 ::: solution exr:ldiff-window-average
 We have $\varphi_\varepsilon(x - y) = \frac{1}{2\varepsilon}$ for $|x - y| \le \varepsilon$ and $0$ otherwise. So
 $$ f * \varphi_\varepsilon(x) = \frac{1}{2\varepsilon} \int_{x - \varepsilon}^{x + \varepsilon} f(y) \, dy = A_\varepsilon f(x) , $$
-since the two end points form a null set. For $f = \mathbf{1}_{[0, 1]}$ and $\varepsilon \le 1$, $f * \varphi_\varepsilon(0) = \frac12$, so the limit is $\frac12 \ne f(0)$. The point $0$ is not a Lebesgue point, and @prop:ldiff-approximate-identity says nothing there.
+since the two end points form a null set. For $f = \mathbf{1}_{[0, 1]}$ and $\varepsilon \le 1$, $f * \varphi_\varepsilon(0) = \frac12$, so the limit is $\frac12 \ne f(0)$.
 :::
 
 ::: solution exr:ldiff-ac-bv
@@ -109,7 +109,6 @@ Each ball of $\mathcal{G}$ holds a point with rational coordinates, and disjoint
 ::: solution exr:ldiff-dyadic-maximal
 The set $\{ M_d f > \alpha \}$ is the union of the dyadic intervals $Q$ with $\frac{1}{m(Q)} \int_Q |f| > \alpha$. Such a $Q$ has $m(Q) < \lVert f \rVert_1 / \alpha$. The dyadic intervals that hold a given $Q$ form a chain whose lengths double, so only finitely many of them have this property, and $Q$ lies in a largest one. Two dyadic intervals are disjoint or one holds the other. So the largest intervals $Q_1, Q_2, \dots$ are disjoint, and they cover the set. Then
 $$ m\{ M_d f > \alpha \} = \sum_j m(Q_j) < \sum_j \frac{1}{\alpha} \int_{Q_j} |f| \le \frac{1}{\alpha} \lVert f \rVert_1 . $$
-Here we need no covering lemma, and the constant is $1$, not $3$.
 :::
 
 ::: solution exr:ldiff-lp-points
@@ -136,7 +135,7 @@ $$ m\{ M^+ f > \alpha \} = \sum_k (b_k - a_k) = \frac{1}{\alpha} \sum_k \int_{a_
 :::
 
 ::: solution exr:ldiff-vitali1908
-Let $U$ be a bounded open interval that holds $E$. The intervals of $\mathcal{V}$ that lie in $U$ still form a Vitali cover of $E$, so we use only these. Choose $I_1$. If $I_1, \dots, I_k$ are chosen and do not cover $E$, let $s_k$ be the supremum of the lengths of the intervals of $\mathcal{V}$ that meet none of them. A point of $E$ outside the closed set $I_1 \cup \dots \cup I_k$ lies in such intervals, so $0 < s_k \le m(U)$. Choose $I_{k+1}$ among them with length more than $\frac12 s_k$. If the choice stops, $E$ is covered. Otherwise the $I_k$ are disjoint and lie in $U$, so $\sum_k m(I_k) \le m(U)$, and $m(I_k) \to 0$.
+Let $U$ be a bounded open interval that holds $E$. The intervals of $\mathcal{V}$ that lie in $U$ still form a Vitali cover of $E$, so we use only these. Choose $I_1$. If $I_1, \dots, I_k$ are chosen and do not cover $E$, let $s_k$ be the supremum of the lengths of the intervals of $\mathcal{V}$ that meet none of them. A point of $E$ outside the closed set $I_1 \cup \dots \cup I_k$ lies in such intervals, so $0 < s_k \le m(U)$. Choose $I_{k+1}$ among them with length more than $\frac12 s_k$. If the choice stops, $E$ is covered. Else the $I_k$ are disjoint and lie in $U$, so $\sum_k m(I_k) \le m(U)$, and $m(I_k) \to 0$.
 
 Fix $N$, and let $x \in E$ be outside $I_1 \cup \dots \cup I_N$. There is $I \in \mathcal{V}$ that holds $x$ and meets none of $I_1, \dots, I_N$. If $I$ met no $I_k$, then $m(I) \le s_k < 2 m(I_{k+1})$ for every $k$, so $m(I) = 0$, which is impossible. Let $k > N$ be the first index with $I \cap I_k \ne \emptyset$. Then $I$ meets none of $I_1, \dots, I_{k-1}$, so $m(I) \le s_{k-1} < 2 m(I_k)$. An interval that meets $I_k$ and is less than twice as long lies in $5 I_k$, the interval with the same centre and $5$ times the length. So
 $$ m^*\Big( E \setminus \bigcup_k I_k \Big) \le \sum_{k > N} 5 \, m(I_k) , $$
@@ -153,11 +152,11 @@ The sequence has $13$ ones, so $\sum_j |a_j| = 13$, and no two ones are neighbou
 | $0.25$ | $39$ | $156$ |
 | $0.5$ | $13$ | $78$ |
 
-A single one at $j$ gives $Ma(i) \ge \frac{1}{2|i - j| + 1}$, with equality when no other one is near. So for $\alpha = \frac12$ only the $13$ ones count, and for $\alpha = \frac14$ each one adds itself and its $2$ neighbours, $3 \cdot 13 = 39$. For $\alpha = 0.1$ the distances $|i - j| \le 4$ give $9 \cdot 13 = 117$ points. Counted from $0$, the ones at $245$ and $253$ share the point $249$. The ones at $879$ and $891$ add the $3$ points between their ranges, since $\frac{2}{13} > 0.1$. So the count is $119$. The counts stay well below the bound, which also holds for the worst sequences.
+A single one at $j$ gives $Ma(i) \ge \frac{1}{2|i - j| + 1}$, with equality when no other one is near. So for $\alpha = \frac12$ only the $13$ ones count, and for $\alpha = \frac14$ each one adds itself and its $2$ neighbours, $3 \cdot 13 = 39$. For $\alpha = 0.1$ the distances $|i - j| \le 4$ give $9 \cdot 13 = 117$ points. Counted from $0$, the ones at $245$ and $253$ share the point $249$. The ones at $879$ and $891$ add the $3$ points between their ranges, since $\frac{2}{13} > 0.1$. So the count is $119$. The counts stay well below the bound.
 :::
 
 ::: solution exr:ldiff-lean
-The average over a set $s$ is `⨍ x in s, f x`, and `MeasureTheory.setAverage_const` says that the average of a constant over a set of finite positive measure is the constant. A ball of positive radius has positive and finite measure. We checked this with Lean 4.36.0 and Mathlib.
+By `MeasureTheory.setAverage_const`, the average `⨍ x in s, c` of a constant over a set of finite positive measure is the constant. We checked this with Lean 4.36.0 and Mathlib.
 
 ```lean
 import Mathlib.MeasureTheory.Integral.Average
@@ -173,5 +172,5 @@ theorem average_const_ball (x : ℝ) {r : ℝ} (hr : 0 < r) (c : ℝ) :
 #check @VitaliFamily.ae_tendsto_average
 ```
 
-The `#check` prints the theorem for a Vitali family `v`: if `f` is locally integrable, then for almost every `x` the averages `⨍ y in a, f y ∂μ` tend to `f x` along `v.filterAt x`, the filter of the sets of `v` that shrink to `x`. The balls of $\mathbb{R}^n$, or more generally the sets that shrink nicely, form such a family, through `IsUnifLocDoublingMeasure.vitaliFamily`. The version for balls is `IsUnifLocDoublingMeasure.ae_tendsto_average`.
+The `#check` prints the theorem for a Vitali family `v`: if `f` is locally integrable, then for almost every `x` the averages `⨍ y in a, f y ∂μ` tend to `f x` along `v.filterAt x`, as the sets `a` of `v` shrink to `x`.
 :::

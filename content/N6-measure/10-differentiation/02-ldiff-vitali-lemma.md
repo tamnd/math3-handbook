@@ -2,7 +2,7 @@
 title: The Vitali covering lemma
 ---
 
-To bound the measure of a union of balls, we want disjoint balls, whose measures add. From a family of overlapping balls we pick disjoint ones, and pay with a constant. For a ball $B = B(x, r)$ write $3B = B(x, 3r)$, so that $m(3B) = 3^n m(B)$ by @prop:omeas-dilation.
+To bound the measure of a union of balls, we want disjoint balls, whose measures add. From a family of overlapping balls we pick disjoint ones, and pay with a constant. The **Vitali covering lemma** below does this. For a ball $B = B(x, r)$ write $3B = B(x, 3r)$, so that $m(3B) = 3^n m(B)$ by @prop:omeas-dilation.
 
 ::: theorem thm:ldiff-vitali-lemma (Vitali covering lemma)
 1. Let $B_1, \dots, B_k$ be open balls in $\mathbb{R}^n$. Some of them, $B_{i_1}, \dots, B_{i_j}$, are disjoint and satisfy

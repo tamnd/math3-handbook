@@ -8,7 +8,7 @@ In $\mathbb{R}^n$ with the Euclidean norm $|x|$, let $B(x, r) = \{ y : |y - x| <
 A measurable function $f : \mathbb{R}^n \to \mathbb{R}$ is **locally integrable** if $\int_K |f| \, dm < \infty$ for every compact set $K \subseteq \mathbb{R}^n$. These functions form the space $L^1_{\mathrm{loc}}(\mathbb{R}^n)$.
 :::
 
-Continuous functions are locally integrable, and so is each $f \in L^p(\mathbb{R}^n)$ with $1 \le p \le \infty$, by Hölder's inequality on $K$ (@thm:lsp-holder). The function $1 / |x|$ on $\mathbb{R}$ is not, since its integral over $[-1, 1]$ is infinite. For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$, $x \in \mathbb{R}^n$ and $r > 0$, the **average** of $f$ over $B(x, r)$ is
+Continuous functions are locally integrable, and so is each $f \in L^p(\mathbb{R}^n)$ with $1 \le p \le \infty$, by Hölder's inequality on $K$ (@thm:lsp-holder). The function $1 / |x|$ on $\mathbb{R}$ is not, since its integral over $[-1, 1]$ is infinite. For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$, $x \in \mathbb{R}^n$ and $r > 0$, the average of $f$ over $B(x, r)$ is
 $$ A_r f(x) = \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm . $$ {#eq:ldiff-average}
 On $\mathbb{R}$ it is the window average $A_h f$ of Chapter 1 with $h = r$, since the two ends of the window form a null set. @fig:ldiff-averages shows it as the height of a rectangle.
 
