@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-sysf-relation.py in Vietnamese.
+'Nat': 'Nat'
+'Bool': 'Bool'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{false}$': '$\mathrm{false}$'
+'a relation $R$': 'một quan hệ $R$'
+'$\mathrm{succ}$': '$\mathrm{succ}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$(\mathrm{succ}, \mathrm{not})$ keeps $R$': '$(\mathrm{succ}, \mathrm{not})$ giữ $R$'

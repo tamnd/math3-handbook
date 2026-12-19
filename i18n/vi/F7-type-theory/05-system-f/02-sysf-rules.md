@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc"
 source: content/F7-type-theory/05-system-f/02-sysf-rules.md
-source_hash: "00000000"
+source_hash: "276b5c0c"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tính tham số"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "00000000"
+source_hash: "db24aabe"
 translator: agent
 reviewed_by: ""
 ---

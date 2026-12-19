@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/05-system-f/notes.md
-source_hash: "00000000"
+source_hash: "13cf09a7"
 translator: agent
 reviewed_by: ""
 ---

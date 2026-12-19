@@ -1,7 +1,7 @@
 ---
 title: "Một chương trình cho mọi kiểu"
 source: content/F7-type-theory/05-system-f/01-sysf-why.md
-source_hash: "00000000"
+source_hash: "49106e84"
 translator: agent
 reviewed_by: ""
 ---

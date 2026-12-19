@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/05-system-f/exercises.md
-source_hash: "00000000"
+source_hash: "9bf7f6fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Vậy một hạng thức có kiểu của $\mathrm{map}$ được xác định,
 Cho $D$ là một tập có ít nhất hai phần tử, và cho $F(S) = (S \to D) \to D$ với các tập $S$, trong đó $S \to D$ là tập mọi hàm. Với $g \colon S \to S'$, đặt $F(g)(\varphi) = \lambda q.\varphi(q \circ g)$.
 
 1. Hãy chứng tỏ rằng $F$ là một hàm tử từ $\mathsf{Set}$ tới $\mathsf{Set}$.
-2. Một $F$-đại số là một tập $T$ cùng một hàm $\mathrm{in} \colon F(T) \to T$, và nó là ban đầu nếu với mỗi đại số $(S, a)$ có đúng một $h \colon T \to S$ với $h \circ \mathrm{in} = a \circ F(h)$. Hãy chứng tỏ rằng khi đó $\mathrm{in}$ là một song ánh.
+2. Một $F$-đại số là một tập $T$ cùng một hàm $\mathrm{in} \colon F(T) \to T$, và nó là một đại số đầu nếu với mỗi đại số $(S, a)$ có đúng một $h \colon T \to S$ với $h \circ \mathrm{in} = a \circ F(h)$. Hãy chứng tỏ rằng khi đó $\mathrm{in}$ là một song ánh.
 3. Hãy chứng tỏ bằng định lý Cantor rằng không có đơn ánh nào từ $F(S)$ vào $S$, với mọi tập $S$.
-4. Cho một mô hình như trong @thm:sysf-reynolds, và cho $D$ là tập của $\mathrm{Bool}$. Bước khó của chứng minh dựng, từ tập của kiểu $\forall X.(F(X) \to X) \to X$, một $F$-đại số ban đầu. Hãy coi bước này là đã có, và hoàn tất chứng minh.
+4. Cho một mô hình như trong @thm:sysf-reynolds, và cho $D$ là tập của $\mathrm{Bool}$. Bước khó của chứng minh dựng, từ tập của kiểu $\forall X.(F(X) \to X) \to X$, một $F$-đại số đầu. Hãy coi bước này là đã có, và hoàn tất chứng minh.
 :::
