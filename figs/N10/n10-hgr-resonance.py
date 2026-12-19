@@ -8,6 +8,8 @@ g(2x) = 4 g(x) - x^2, and that f maps the curve of c onto the curve of 4c.
 
 import math
 
+from n10tick import halo_ticks
+
 from mhb.figlib import FULL, figure, style
 
 
@@ -45,4 +47,5 @@ def resonance(a, b):
     for c in CS:
         b.function(lambda x, c=c: c - g(x), -1.5, 1.5, n=301, color="accent" if c == 0 else "muted",
                    width=style.CURVE if c == 0 else style.VECTOR)
+    halo_ticks(b)
     b.caption = r"$y = c + x^2 \log_2|x| / 4$"

@@ -1,0 +1,10 @@
+key: falconer2014
+type: book
+authors: [Kenneth Falconer]
+title: "Fractal Geometry: Mathematical Foundations and Applications"
+edition: 3
+publisher: Wiley
+year: 2014
+isbn: 978-1-119-94239-9
+open: false
+note: A standard text on fractal sets. Chapters 2 to 4 treat Hausdorff measure, Hausdorff dimension, box-counting dimension and the mass distribution principle, with the normalisation that has no constant; Chapter 9 treats self-similar sets and the open set condition.

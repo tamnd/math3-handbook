@@ -54,7 +54,7 @@ def two_cycle(a, b):
     a.label((0.6, 0.8), r"\mu = 3.2", color="accent", pos="center")
     a.label((0.80, 0.60), r"\mu = 2.8", color="muted", pos="center")
     a.point((Q1, Q1), "q_1", pos="above left", color="accent", r=1.6)
-    a.point((Q2, Q2), "q_2", pos="below right", color="accent", r=1.6)
+    a.point((Q2, Q2), "q_2", pos="above", color="accent", r=1.6)
     a.caption = r"$f^2$ near $p$"
     m0, m1 = 2.6, 3.6
     b.view(m0 - 0.05, m1 + 0.12, SY * 0.38 - 0.08, SY * 0.92 + 0.1)

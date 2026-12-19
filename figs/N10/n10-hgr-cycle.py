@@ -80,7 +80,8 @@ def cycle(a, b):
     a.path(DOWN, color="muted", width=style.VECTOR)
     a.path(CYC, color="accent", width=style.CURVE)
     a.caption = "the flow"
-    b.axes(R0, R1, Z0, Z1, xticks=[0.5, 1, 1.5], yticks=[-0.5, 0.5], xlabel="r", ylabel="z", zero="")
+    b.axes(R0 - 0.1, R1 + 0.05, Z0 - 0.08, Z1, xticks=[0.5, 1, 1.5], yticks=[-0.5, 0, 0.5], xlabel="r", ylabel="z",
+           origin=(R0 - 0.1, Z0 - 0.08), zero="")
     b.segment((R0, 0), (R1, 0), color="accent", width=style.CURVE)
     b.segment((1, Z0), (1, Z1), color="accent", width=style.CURVE)
     for O in ORBITS:

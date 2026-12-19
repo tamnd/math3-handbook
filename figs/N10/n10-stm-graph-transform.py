@@ -56,8 +56,8 @@ def graph_transform(c):
     c.view(-2.2, 2.2, -1.2, 4.6)
     c.axes(-2.2, 2.2, -1.2, 4.6, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4], over=0.1)
     for k, s in enumerate(SIG):
-        c.function(s, -2.2, 2.2, n=221, color=tint("ink", 0.8 - 0.17 * k), width=style.VECTOR)
-    c.function(lambda x: x * x, -2.14, 2.14, color="accent", width=style.CURVE)
+        c.function(s, -2.2, 2.2, n=441, ymax=4.45, color=tint("ink", 0.8 - 0.17 * k), width=style.VECTOR)
+    c.function(lambda x: x * x, -2.1, 2.1, color="accent", width=style.CURVE)
     for o in ORBS:
         for p, q in zip(o, o[1:]):
             c.arrow(p, q, color="ink", width=style.CONSTR)

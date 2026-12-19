@@ -1,0 +1,11 @@
+key: luroth1876
+type: article
+authors: [Jacob Lüroth]
+title: "Beweis eines Satzes über rationale Curven"
+journal: Mathematische Annalen
+volume: 9
+year: 1876
+pages: 163-165
+doi: 10.1007/BF01443371
+open: false
+note: In German. Proves that a plane curve parametrized by rational functions of one parameter can be parametrized by a parameter that is itself a rational function of the curve's points, the theorem now named after Lüroth.

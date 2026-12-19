@@ -13,6 +13,7 @@ import math
 import numpy as np
 
 from mhb.figlib import FULL, figure, style
+from n10tick import halo_ticks
 from n10stmpend import MS, MU, P, PL, PR, VS, VU, Pinv, branch, crossings
 
 VMAX = 2.6
@@ -96,8 +97,8 @@ ALT = ("One turn of the cylinder, from the saddle near theta = -pi to the saddle
 @figure("n10-stm-tangle", size=(FULL, 3.1), aspect="auto", alt=ALT)
 def tangle(c):
     c.view(TS - 2 * math.pi, TS + 0.3, -VMAX, VMAX + 0.3)
-    c.axes(TS - 2 * math.pi, TS, -VMAX, VMAX, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], xlabel=r"\theta",
-           ylabel="v", over=0.2)
+    c.axes(TS - 2 * math.pi, TS, -VMAX, VMAX, xticks=[-2, -1, 1, 2], xticklabels=["-2", "-1", "1", ""],
+           yticks=[-1, 1], xlabel=r"\theta", ylabel="v", over=0.2)
     for C in (SUP, SLO):
         for p in pieces(C):
             c.path(thin(p), color="muted", width=style.VECTOR)
@@ -108,3 +109,4 @@ def tangle(c):
         c.segment((x, -VMAX), (x, VMAX), color="muted", width=style.CONSTR, dash="dashed")
     c.point((TS, 0), r=1.8)
     c.point((TS - 2 * math.pi, 0), r=1.8)
+    halo_ticks(c)

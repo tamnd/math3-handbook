@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.7pt" height="175.84pt" viewBox="0 0 233.7 175.84">
 <!-- figure n10-sst-persistence from figs/N10/n10-sst-persistence.py, function persistence; fig:sst-persistence -->
-<metadata id="m3-figure">{"name": "n10-sst-persistence", "source": "figs/N10/n10-sst-persistence.py", "function": "persistence", "labels": ["fig:sst-persistence"], "sha256": "c5499ab3ba7686b04cfa446d7e18fc86c63441a209827b5d4da2a3a700f8203a", "alt": "A cubic curve in the plane of the parameter mu (across) and the fixed point x (up). The upper and lower branches, drawn solid in the accent colour, are attracting fixed points; the middle branch, dashed, is repelling. The middle branch meets the upper one at a fold near mu = -0.385 and the lower one at a fold near mu = 0.385, marked by hollow dots."}</metadata>
+<metadata id="m3-figure">{"name": "n10-sst-persistence", "source": "figs/N10/n10-sst-persistence.py", "function": "persistence", "labels": ["fig:sst-persistence"], "sha256": "6409c84e4fd183e7dae20edb7a4c50bb87081786fc04b435f785a42582bba1d6", "alt": "A cubic curve in the plane of the parameter mu (across) and the fixed point x (up). The upper and lower branches, drawn solid in the accent colour, are attracting fixed points; the middle branch, dashed, is repelling. The middle branch meets the upper one at a fold near mu = -0.385 and the lower one at a fold near mu = 0.385, marked by hollow dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,20 +64,25 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="104.48" y="9.312"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 29.4 93.49 L 19.54 93.49 C 18.99 93.49 18.55 93.94 18.55 94.48 L 18.55 100.34 C 18.55 100.89 18.99 101.33 19.54 101.33 L 29.4 101.33 C 29.95 101.33 30.39 100.89 30.39 100.34 L 30.39 94.48 C 30.39 93.94 29.95 93.49 29.4 93.49 Z M 29.4 93.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="20.041" y="99.823"/>
 <use xlink:href="#glyph-1-1" x="25.199" y="99.823"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 202.71 93.49 L 198.02 93.49 C 197.46 93.49 197.02 93.94 197.02 94.48 L 197.02 100.34 C 197.02 100.89 197.46 101.33 198.02 101.33 L 202.71 101.33 C 203.26 101.33 203.71 100.89 203.71 100.34 L 203.71 94.48 C 203.71 93.94 203.26 93.49 202.71 93.49 Z M 202.71 93.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="198.513" y="99.823"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 125.29 149.77 L 115.44 149.77 C 114.89 149.77 114.44 150.22 114.44 150.77 L 114.44 156.62 C 114.44 157.17 114.89 157.61 115.44 157.61 L 125.29 157.61 C 125.84 157.61 126.29 157.17 126.29 156.62 L 126.29 150.77 C 126.29 150.22 125.84 149.77 125.29 149.77 Z M 125.29 149.77 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="99.276" y="150.145"/>
-<use xlink:href="#glyph-1-1" x="104.434" y="150.145"/>
+<use xlink:href="#glyph-1-0" x="115.935" y="156.105"/>
+<use xlink:href="#glyph-1-1" x="121.093" y="156.105"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 109.4 23.76 L 104.7 23.76 C 104.15 23.76 103.71 24.21 103.71 24.76 L 103.71 30.61 C 103.71 31.16 104.15 31.6 104.7 31.6 L 109.4 31.6 C 109.95 31.6 110.39 31.16 110.39 30.61 L 110.39 24.76 C 110.39 24.21 109.95 23.76 109.4 23.76 Z M 109.4 23.76 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="104.434" y="36.054"/>
+<use xlink:href="#glyph-1-1" x="105.198" y="30.095"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 109.4 92.73 L 104.7 92.73 C 104.15 92.73 103.71 93.17 103.71 93.72 L 103.71 99.65 C 103.71 100.2 104.15 100.65 104.7 100.65 L 109.4 100.65 C 109.95 100.65 110.39 100.2 110.39 99.65 L 110.39 93.72 C 110.39 93.17 109.95 92.73 109.4 92.73 Z M 109.4 92.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="105.198" y="99.075"/>
 </g>

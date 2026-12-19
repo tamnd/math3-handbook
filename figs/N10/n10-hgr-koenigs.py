@@ -60,7 +60,7 @@ def koenigs(a, b):
     a.function(lambda x: x + 4 * x * x + 32 / 3 * x ** 3, -0.32, 0.4, n=80, color="ink", width=style.VECTOR,
                dash="dashed")
     for x in (-1, 0.5):
-        a.segment((x, -0.5), (x, 4), color="muted", width=style.CTRL, dash="dotted")
+        a.segment((x, 0), (x, 4), color="muted", width=style.CTRL, dash="dotted")
     a.caption = r"$\varphi$ on $(-1, \frac12)$"
     b.axes(0, 12.5, -3, 1, xticks=[0, 4, 8, 12], yticks=YT, yticklabels=[f"10^{{{k}}}" for k in YT],
            xlabel="n", ylabel="", origin=(0, -3), zero="")

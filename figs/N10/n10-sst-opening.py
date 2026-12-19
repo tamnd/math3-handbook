@@ -11,6 +11,7 @@ between them is pi eps, and computes the outer branches and a few grey orbits by
 import math
 
 from mhb.figlib import FULL, figure, style
+from n10tick import halo_ticks
 
 X0, X1, Y0, Y1 = -1.75, 1.75, -1.25, 1.25
 EPS = (-0.15, 0.0, 0.15)
@@ -128,6 +129,7 @@ def opening(a, b, c):
         cv.path(branch(eps, -8, 8, ws), color="ink", width=style.CURVE, dash="dashed")
         cv.point((-1, eps), r=1.6)
         cv.point((1, -eps), r=1.6)
+    halo_ticks(a, b, c, every=True)
     a.caption = r"$\varepsilon = -0.15$"
     b.caption = r"$\varepsilon = 0$"
     c.caption = r"$\varepsilon = 0.15$"

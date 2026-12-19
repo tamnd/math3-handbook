@@ -496,6 +496,29 @@ G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm th�
 | characteristic map, characteristic class | ánh xạ đặc trưng, lớp đặc trưng |
 | sign product | tích dấu |
 
+G4 Chapter 7 chose these words. The registry gives trường đối vectơ, tensor hiệp biến, phân thớ tensor, trường tensor, mêtric Riemann, đa tạp Riemann, mêtric cảm sinh, mêtric tròn, khoảng cách Riemann, phép đẳng cự giữa các đa tạp Riemann, các đẳng cấu nhạc, gradient trên đa tạp Riemann, đạo hàm Lie and trường Killing. The vi text writes "tensor" and "gradient", never "tenxơ" or "građien".
+
+| English | Vietnamese |
+|---|---|
+| tensor power, symmetric product | lũy thừa tensor, tích đối xứng |
+| order (of a tensor), argument (of a tensor) | cấp, đối số |
+| raise an index, lower an index | nâng chỉ số, hạ chỉ số |
+| the signs flat, sharp | dấu giáng $\flat$, dấu thăng $\sharp$ |
+| derivation rule | quy tắc Leibniz |
+| stereographic chart, round sphere | bản đồ chiếu nổi, mặt cầu tròn |
+| torus of revolution, flat torus, flat metric | mặt xuyến tròn xoay, xuyến dẹt, mêtric dẹt (as in G3) |
+| line element | phần tử độ dài |
+| antisymmetric | phản đối xứng |
+| glued metric, bundle metric | mêtric dán, mêtric phân thớ |
+| bi-invariant | song bất biến |
+| scaling field, rotation field, radial field | trường co giãn, trường quay, trường xuyên tâm |
+| Killing equation, Killing algebra | phương trình Killing, đại số Killing |
+| angle form, angle chart | dạng góc, bản đồ góc |
+| admissible curve, polygon (inscribed) | đường cong chấp nhận được, đường gấp khúc |
+| infinitesimal motion | chuyển động vô cùng bé |
+| curvature tensor, Levi-Civita connection | tensor độ cong, liên thông Levi-Civita |
+| has no closed form (an integral) | không có công thức tường minh |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
@@ -603,6 +626,27 @@ P3 Chapter 4 chose these words. The registry gives chuỗi ngẫu nhiên, bất 
 | sup distance | khoảng cách sup |
 | entropy of a source | entropy của một nguồn |
 | spread, standard deviation | độ phân tán, độ lệch chuẩn |
+
+P3 Chapter 5 chose these words. The registry gives tập liên tục, định lý portmanteau, định lý ánh xạ liên tục, định lý chọn Helly, chặt (tính chặt, họ chặt), định lý Prokhorov, định lý biểu diễn Skorokhod, bổ đề Slutsky and mêtric Lévy-Prokhorov (forms khoảng cách Lévy, khoảng cách Lévy-Prokhorov).
+
+| English | Vietnamese |
+|---|---|
+| weak convergence, convergence in distribution | hội tụ yếu, hội tụ theo phân phối |
+| histogram | biểu đồ tần suất |
+| strict (inequality) | ngặt (not chặt, which means tight here) |
+| defective distribution function, defective limit | hàm phân phối khuyết, giới hạn khuyết |
+| right continuous, left continuous | liên tục bên phải, liên tục bên trái |
+| open ball, closed ball | hình cầu mở, hình cầu đóng |
+| point mass, atom, jump | khối lượng điểm, nguyên tử, bước nhảy |
+| closed set form, open set form (of the portmanteau theorem) | dạng tập đóng, dạng tập mở |
+| Kolmogorov distance, uniform distance | khoảng cách Kolmogorov, khoảng cách đều |
+| quantile coupling, mean gap | phép ghép cặp phân vị, khoảng cách trung bình |
+| lattice law | phân phối lưới |
+| equicontinuity, totally bounded | tính đồng liên tục, hoàn toàn bị chặn |
+| second countable, Urysohn's metrization theorem | đếm được thứ hai, định lý mêtric hóa Urysohn |
+| path (of a process), Donsker's theorem | quỹ đạo, định lý Donsker |
+| t statistic, level (of a test) | thống kê t, mức ý nghĩa |
+| bisection | phương pháp chia đôi |
 
 ### 5.6 Category theory (F6)
 

@@ -45,7 +45,7 @@ def two_cycle(a, b):
     a.caption = r"the cycle under $f$"
     graph_square(b, 0, 1, ticks=[0.5, 1])
     draw_graph(b, f2, 0, 1)
-    for x, lab, pos in [(Q1, "q_1", "above left"), (P, "p", "below right"), (Q2, "q_2", "below right")]:
+    for x, lab, pos in [(Q1, "q_1", "below right"), (P, "p", "below right"), (Q2, "q_2", "above left")]:
         b.point((x, x), lab, pos=pos, color="accent", r=1.6)
     b.point((0, 0), color="accent", r=1.6)
     b.caption = r"the graph of $f^2$"

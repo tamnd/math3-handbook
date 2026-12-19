@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.27pt" height="173.82pt" viewBox="0 0 355.27 173.82">
 <!-- figure n10-logi-two-cycle from figs/N10/n10-logi-two-cycle.py, function two_cycle; fig:logi-two-cycle -->
-<metadata id="m3-figure">{"name": "n10-logi-two-cycle", "source": "figs/N10/n10-logi-two-cycle.py", "function": "two_cycle", "labels": ["fig:logi-two-cycle"], "sha256": "3a7c6188139a4d572ab85aa8ba3c24b18a1f533eda983bafbf94e7feda444ead", "alt": "Two panels. Left: a magnified square around the fixed point with the dashed diagonal and three graphs of the second iterate, for mu = 2.8, 3 and 3.2; the steepest one, for 3.2, crosses the diagonal three times, at q1, p and q2. Right: x against mu; the fixed point is a rising curve, solid up to mu = 3 and dashed after; at 3 two solid branches split off from it, above and below, and turn dashed at 1 plus the square root of 6."}</metadata>
+<metadata id="m3-figure">{"name": "n10-logi-two-cycle", "source": "figs/N10/n10-logi-two-cycle.py", "function": "two_cycle", "labels": ["fig:logi-two-cycle"], "sha256": "832875001706a9cc9095d1604fdb0cb747764303684020b3f7062dc19da06e43", "alt": "Two panels. Left: a magnified square around the fixed point with the dashed diagonal and three graphs of the second iterate, for mu = 2.8, 3 and 3.2; the steepest one, for 3.2, crosses the diagonal three times, at q1, p and q2. Right: x against mu; the fixed point is a rising curve, solid up to mu = 3 and dashed after; at 3 two solid branches split off from it, above and below, and turn dashed at 1 plus the square root of 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -186,10 +186,10 @@
 <use xlink:href="#glyph-1-0" x="20.337" y="120.787"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-7" x="110.949" y="53.443"/>
+<use xlink:href="#glyph-0-7" x="103.436" y="38.511"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-1" x="114.797" y="55.323"/>
+<use xlink:href="#glyph-1-1" x="107.284" y="40.39"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="53.259" y="166.122"/>

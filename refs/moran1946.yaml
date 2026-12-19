@@ -1,0 +1,12 @@
+key: moran1946
+type: article
+authors: [P. A. P. Moran]
+title: Additive functions of intervals and Hausdorff measure
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 42
+number: 1
+year: 1946
+pages: 15-23
+doi: 10.1017/S0305004100022684
+open: false
+note: Computes the Hausdorff dimension of sets made from similar copies of themselves under a separation condition; the dimension is the root s of the equation that the s-th powers of the ratios add to 1.
