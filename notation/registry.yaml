@@ -271,6 +271,9 @@ symbols:
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
     volume: A1
+    local:
+      - scope: T4
+        meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
   - latex: '. \cap .'
     meaning: the intersection of two subspaces
     concept: subspace-sum
@@ -1894,6 +1897,8 @@ symbols:
     local:
       - scope: T1
         meaning: the Dirichlet convolution of two arithmetic functions, the sum of f(d) g(n/d) over the divisors d of n
+      - scope: T4
+        meaning: the third point of the line through P and Q on a cubic
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -5082,3 +5087,22 @@ symbols:
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
     volume: C4
+  # T4 Elliptic Curves, Chapter 1
+  - latex: '\mathbb{P}^2(.)'
+    meaning: the projective plane over the field K
+    concept: projective-plane-field
+    volume: T4
+  - latex: '\mathbb{P}^1(.)'
+    meaning: the projective line over the field K
+    volume: T4
+  - latex: 'O'
+    meaning: the point [0 : 1 : 0] at infinity of a Weierstrass cubic
+    volume: T4
+  - latex: 'I_{.}(., .)'
+    meaning: the intersection multiplicity of the curve C and the line L at R
+    concept: intersection-multiplicity
+    volume: T4
+  - latex: '\nabla F'
+    meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
+    concept: gradient
+    volume: T4
