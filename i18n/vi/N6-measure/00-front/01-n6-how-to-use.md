@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "cbce9dc6"
+source_hash: "5769d406"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong N2 Giải tích nhiều biến và G1 Tôpô. Nó cũng dành cho những người lớn tự học và muốn có lý thuyết độ đo với chứng minh đầy đủ và nhiều hình vẽ. Lý thuyết độ đo vốn nổi tiếng là khô khan, và cuốn sách này cố gắng để nó không như vậy: mỗi ý tưởng mới trước hết được minh họa trên một hình vẽ hoặc một ví dụ nhỏ. P3 Lý thuyết xác suất và N7 Giải tích hàm bắt đầu từ cuốn sách này. N8 Giải tích Fourier, N16 Lý thuyết ergodic và N20 Lý thuyết độ đo hình học dùng đến nó.
 
-Bạn cần tích phân Riemann, tích phân suy rộng và hội tụ đều của N1, cùng tích phân trên một hộp, định lý Fubini trên một hộp và định lý đổi biến của N2. Từ N3 bạn cần không gian mêtric, tập compact và tập Cantor, không gian định chuẩn và không gian Banach, hàm có biến phân bị chặn, cùng các tập có độ đo không và tiêu chuẩn Lebesgue của N3, Chương 13. Từ G1 bạn cần không gian compact và compact địa phương và bổ đề Urysohn, và từ F1 bạn cần tập đếm được và tập không đếm được. Hãy làm bài kiểm tra @sec:n6-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F1, N1, N2, N3 hoặc G1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần tích phân Riemann, tích phân suy rộng và hội tụ đều của N1, cùng tích phân trên một hộp, định lý Fubini trên một hộp và định lý đổi biến của N2. Từ N3 bạn cần không gian mêtric, tập compact và tập Cantor, không gian định chuẩn và không gian Banach, hàm có biến phân bị chặn, cùng các tập có độ đo không và tiêu chuẩn Lebesgue của N3, Chương 13. Từ G1 bạn cần không gian compact và compact địa phương và bổ đề Urysohn, và từ F1 bạn cần tập đếm được và tập không đếm được. Từ A1 bạn cần định thức và ma trận sơ cấp, mà Chương 11 dùng đến. Hãy làm bài kiểm tra @sec:n6-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F1, N1, N2, N3 hoặc G1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
