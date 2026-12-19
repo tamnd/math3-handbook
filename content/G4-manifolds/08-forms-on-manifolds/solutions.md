@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:dfm-symplectic
 1. $X_H = p \, \partial_q - q \, \partial_p$. Its integral curves are $q = r\cos(t - t_0)$, $p = -r\sin(t - t_0)$, circles about $0$ run clockwise at the angular speed $1$.
-2. $\omega$ is closed, since its coefficients are constant. For $v = (a, b, c, e)$, $i_v \omega = a \, dy - b \, dx + c \, dw - e \, dz$, which is $0$ only for $v = 0$. The two cross terms are equal, since 0forms commute, and $\omega \wedge \omega = 2 \, dx \wedge dy \wedge dz \wedge dw$.
+2. $\omega$ is closed, since its coefficients are constant. For $v = (a, b, c, e)$, $i_v \omega = a \, dy - b \, dx + c \, dw - e \, dz$, which is $0$ only for $v = 0$. The two cross terms are equal, since $2$-forms commute, and $\omega \wedge \omega = 2 \, dx \wedge dy \wedge dz \wedge dw$.
 3. The rotation about the $x$-axis, $X = -z \, \partial_y + y \, \partial_z$. The cyclic change $(x, y, z) \mapsto (y, z, x)$ is a rotation, so it keeps $\omega$, and it carries the case $H = z$ of @sec:dfm-symplectic to this one.
 :::
 
@@ -92,7 +92,7 @@ For $f = x^2 y z$, $\operatorname{grad} f = (2xyz, x^2 z, x^2 y)$, and its curl 
 
 ::: solution exr:dfm-sphere-stereo
 1. At the north pole, $\omega = dx \wedge dy$ on the $(x, y)$-plane, and $d\psi_S$ at $0$ is $2$ times the identity onto that plane. So $\psi_S^*\omega = 4 \, dw_1 \wedge dw_2$ at $0$.
-2. The transition $\tau(u) = u/\lvert u \rvert^2$ is its own inverse, and $\psi_S = \psi_N \circ \tau$ off $0$. Its Jacobian $(I - 2\hat{u}\hat{u}^T)/\lvert u \rvert^2$ has the eigenvalues $-\lvert u \rvert^{-2}$ and $\lvert u \rvert^{-2}$, so $\det D\tau = -\lvert w \rvert^{-4}$. By @prop:dfm-top-pullback and @eq:dfm-area-stereo,
+2. The transition $\tau(u) = u/\lvert u \rvert^2$ is its own inverse, and $\psi_S = \psi_N \circ \tau$ off $0$. Its Jacobian $(I - 2\hat{u}\hat{u}^T)/\lvert u \rvert^2$ has the eigenvalues $-\lvert u \rvert^{-2}$ and $\lvert u \rvert^{-2}$, so $\det D\tau(u) = -\lvert u \rvert^{-4}$. By @prop:dfm-top-pullback and @eq:dfm-area-stereo,
 $$ \psi_S^*\omega = \tau^*\psi_N^*\omega = \frac{-4}{(1 + \lvert w \rvert^{-2})^2} \cdot \big( -\lvert w \rvert^{-4} \big) \, dw_1 \wedge dw_2 = \frac{4}{(1 + \lvert w \rvert^2)^2} \, dw_1 \wedge dw_2 . $$
 At $w = 0$ part 1 gives the same value.
 3. The transition $\tau$ has a negative Jacobian determinant, so the two charts turn the plane in opposite senses relative to $\omega$. Chapter 9 calls this a pair of charts of opposite orientation.

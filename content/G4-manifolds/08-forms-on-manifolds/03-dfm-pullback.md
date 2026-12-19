@@ -80,7 +80,7 @@ Take first the point $q = (1, 0, 0, 0)$. Then $h(q) = (0, 0, 1)$, where $\omega 
 For the other points, use symmetry. A unitary $2 \times 2$ matrix $A$ of determinant $1$ acts on $S^3 \subseteq \mathbb{C}^2$, and it keeps $dx_1 \wedge dy_1 + dx_2 \wedge dy_2$. There is a rotation $R_A$ of $\mathbb{R}^3$ with $h(Az) = R_A \, h(z)$, and a rotation keeps $\omega$, since $\det(Rp, Rv, Rw) = \det(p, v, w)$. These matrices move $q$ to every point of $S^3$, so @eq:dfm-hopf-pullback holds everywhere by rule 3. The package checks the claim at $20$ random points of $S^3$ with random tangent vectors, to $10^{-9}$.
 :::
 
-The fibre field $V = (-y_1, x_1, -y_2, x_2)$ is the velocity of the circle $\lambda = e^{it}$ in the fibre. It satisfies $i_V(h^*\omega) = 0$, since $dh(V) = 0$. So $h^*\omega$ is a $2$-form on a $3$-manifold that is $0$ along the fibres, and it is not $0$ elsewhere. @sec:dfm-closed-exact compares it with $\omega$: the form $h^*\omega$ is the derivative of a $1$-form on $S^3$, while $\omega$ is not one on $S^2$.
+The fibre field $V = (-y_1, x_1, -y_2, x_2)$ is the velocity of the circle $\lambda = e^{it}$ in the fibre. It satisfies $i_V(h^*\omega) = 0$, since $dh(V) = 0$. So $h^*\omega$ is a $2$-form on a $3$-manifold that is $0$ along the fibres, and at each point of $S^3$ its kernel is the line spanned by $V$. @sec:dfm-closed-exact compares it with $\omega$: the form $h^*\omega$ is the derivative of a $1$-form on $S^3$, while $\omega$ is not one on $S^2$.
 
 ::: check chk:dfm-pullback
 1. Compute $c^*(x \, dx + y \, dy)$ for $c(t) = (\cos t, \sin t)$, and explain the result with rule 4.

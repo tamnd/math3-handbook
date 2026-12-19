@@ -105,7 +105,7 @@ $$ (Xf)(Yg) + f \, X(Yg) - (Yf)(Xg) - f \, Y(Xg) - f \, [X, Y]g . $$
 The bracket @eq:vff-bracket cancels the two terms with second derivatives of $g$.
 :::
 
-The three terms on the right are each not $C^\infty(M)$-linear in $X$, but their sum is. For $\omega = d\theta$ on $T^2$ and the constant fields $X = \partial_\theta$ and $Y = \partial_\varphi$, all three terms are $0$. For a $k$-form the same idea gives
+The last two terms on the right are not $C^\infty(M)$-linear in $X$, but their sum is, so the whole right side is. For $\omega = d\theta$ on $T^2$ and the constant fields $X = \partial_\theta$ and $Y = \partial_\varphi$, all three terms are $0$. For a $k$-form the same idea gives
 $$ d\omega(X_0, \dots, X_k) = \sum_{i} (-1)^i X_i\big( \omega(\dots, \widehat{X_i}, \dots) \big) + \sum_{i < j} (-1)^{i+j} \omega([X_i, X_j], \dots, \widehat{X_i}, \dots, \widehat{X_j}, \dots) , $$ {#eq:dfm-invariant-general}
 with the same proof on the forms $f \, dg^1 \wedge \dots \wedge dg^k$. Some books use this formula as the definition of $d$.
 

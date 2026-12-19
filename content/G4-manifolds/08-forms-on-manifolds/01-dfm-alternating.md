@@ -22,7 +22,7 @@ The alternating $k$-tensors form a subspace $\Lambda^k(V^*)$ of $T^k(V^*)$. We s
 
 An alternating tensor is an alternating map in the sense of A2 (@def:wedge-alternating): it is $0$ when two arguments are equal. Indeed, if $v_i = v_j$, then the swap gives $\alpha = -\alpha$. Conversely, expand $\alpha(\dots, v + w, \dots, v + w, \dots) = 0$ to get the sign rule. For a permutation $\sigma$ of $\{1, \dots, k\}$, a product of swaps gives
 $$ \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) = \operatorname{sgn}(\sigma) \, \alpha(v_1, \dots, v_k) . $$ {#eq:dfm-alt-permutation}
-An alternating tensor vanishes on dependent vectors. If $v_k = \sum_{i<k} c_i v_i$, then linearity in the last slot gives a sum of terms with a repeated argument. So $\Lambda^k(V^*) = 0$ for $k > n$.
+An alternating tensor vanishes on dependent vectors. After a reordering, $v_k = \sum_{i<k} c_i v_i$; then linearity in the last slot gives a sum of terms with a repeated argument. So $\Lambda^k(V^*) = 0$ for $k > n$.
 
 The determinant is the first example. On $V = \mathbb{R}^n$, $\det(v_1, \dots, v_n)$ of the matrix with the columns $v_j$ is an alternating $n$-tensor. The dot product of $\mathbb{R}^n$ is a $2$-tensor that is not alternating, since $u \cdot u > 0$ for $u \ne 0$.
 
@@ -36,7 +36,7 @@ With $\omega = dx$ and $\eta = dy$ on $\mathbb{R}^2$ this is the signed area of 
 
 The wedge extends to alternating tensors of any degrees. For $\alpha \in \Lambda^k(V^*)$ and $\beta \in \Lambda^l(V^*)$, the tensor $\alpha \wedge \beta$ is the $(k + l)$-tensor
 $$ (\alpha \wedge \beta)(v_1, \dots, v_{k+l}) = \frac{1}{k! \, l!} \sum_{\sigma} \operatorname{sgn}(\sigma) \, \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) \, \beta(v_{\sigma(k+1)}, \dots, v_{\sigma(k+l)}) , $$ {#eq:dfm-wedge}
-where $\sigma$ runs over the permutations of $\{1, \dots, k + l\}$. A swap of two arguments changes the sign of each term, so $\alpha \wedge \beta$ is alternating. The factor $1/(k! \, l!)$ removes the repeats: the permutations that only reorder the first $k$ or the last $l$ slots give the same term. For $\alpha \in \Lambda^0(V^*) = \mathbb{R}$ the wedge is the product with a number.
+where $\sigma$ runs over the permutations of $\{1, \dots, k + l\}$. A swap of two arguments permutes the terms and changes the sign of each, so $\alpha \wedge \beta$ is alternating. The factor $1/(k! \, l!)$ removes the repeats: the permutations that only reorder the first $k$ or the last $l$ slots give the same term. For $\alpha \in \Lambda^0(V^*) = \mathbb{R}$ the wedge is the product with a number.
 
 The wedge @eq:dfm-wedge agrees with @eq:dfm-wedge-det. For two covectors, the sum has two terms, $\sigma = \mathrm{id}$ and the swap, with the factor $1$. For $k$ covectors, an induction on $k$ with @eq:dfm-wedge shows that the product is the sum of $\operatorname{sgn}(\sigma) \, \omega^1(v_{\sigma(1)}) \cdots \omega^k(v_{\sigma(k)})$ over all $\sigma$. This sum is the determinant. The wedge obeys the rules of N2 (@prop:df-wedge-rules) and of A2 (@prop:wedge-product-rules).
 
@@ -46,7 +46,7 @@ For $\alpha \in \Lambda^k(V^*)$, $\beta \in \Lambda^l(V^*)$ and $\gamma \in \Lam
 2. $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
 3. $\beta \wedge \alpha = (-1)^{kl} \, \alpha \wedge \beta$. In particular $\omega \wedge \omega = 0$ for a covector $\omega$.
 
-Rule 1 is clear from @eq:dfm-wedge. For rule 2, both sides are $1/(k! \, l! \, m!)$ times the sum over the permutations of $k + l + m$ slots, by a regrouping of the sums. For rule 3, the permutation that moves the last $l$ slots in front of the first $k$ is a product of $kl$ swaps. The rule $\omega \wedge \omega = 0$ holds only in odd degree. On $\mathbb{R}^4$,
+Rule 1 is clear from @eq:dfm-wedge. For rule 2, both sides are $1/(k! \, l! \, m!)$ times the sum over the permutations of $k + l + m$ slots, by a regrouping of the sums. For rule 3, the permutation that moves the last $l$ slots in front of the first $k$ is a product of $kl$ swaps. The rule $\omega \wedge \omega = 0$ holds for every $\omega$ of odd degree, but it can fail in even degree. On $\mathbb{R}^4$,
 $$ (dx^1 \wedge dx^2 + dx^3 \wedge dx^4) \wedge (dx^1 \wedge dx^2 + dx^3 \wedge dx^4) = 2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4 , $$ {#eq:dfm-square}
 since the two cross terms are equal by rule 3, and the squares $dx^1 \wedge dx^2 \wedge dx^1 \wedge dx^2$ have a repeated factor.
 

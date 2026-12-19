@@ -20,6 +20,6 @@ Chapter 9 orients manifolds and integrates forms of the top degree. Its theorem 
 
 ## Other books
 
-[@lee2013, Chapters 14 and 22] is the closest source for this chapter: alternating tensors, forms, the exterior derivative, Cartan's formula, closed and exact forms, and symplectic manifolds. [@spivak1965, Chapter 4] gives a short treatment of forms on $\mathbb{R}^n$ and their integrals.
+[@lee2013, Chapters 14 and 22] is the closest source for this chapter. It covers alternating tensors, forms, the exterior derivative, Cartan's formula, closed and exact forms, and symplectic manifolds. [@spivak1965, Chapter 4] gives a short treatment of forms on $\mathbb{R}^n$ and their integrals.
 
 Mathlib has alternating maps as `AlternatingMap`, their continuous version `ContinuousAlternatingMap`, and the exterior algebra `ExteriorAlgebra` of a module [@mathlib2026]. A differential form on a normed space $E$ is a map `E → E [⋀^Fin k]→L[ℝ] ℝ`, with the exterior derivative `extDeriv`. The theorems `extDeriv_extDeriv` and `extDeriv_extDeriv_apply` give $d \circ d = 0$ (@exr:dfm-lean), and `extDeriv_pullback` gives the commutation with the pullback on normed spaces. Mathlib does not yet have differential forms on manifolds, Cartan's formula or symplectic forms.

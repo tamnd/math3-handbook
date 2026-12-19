@@ -5,7 +5,7 @@ H(q, p) = p^2/2 - cos q. The Hamiltonian field X_H = p d/dq - sin q d/dp is tang
 orbits (swings) at H = -0.5, 0, 0.5, the separatrix p = +-2 cos(q/2) at H = 1, and orbits that go round (H = 1.6
 and 2.6), above and below. The arrows follow the curves in the direction of the flow. (b) The same curves on the
 cylinder S^1 x R, where q is the angle around the axis and p the height. The swings and the separatrix sit on the
-front, near the bottom position q = 0.
+front, near the bottom position q = 0. The parts of the curves on the back of the cylinder are thin and dotted.
 
 The program checks that H is constant on the parametrization q = 2 arcsin(k sin s), p = 2k cos s of the swings
 (H = 2k^2 - 1) and on the separatrix and the rotations, that the field X_H satisfies i_{X_H} omega = dH for
@@ -121,15 +121,28 @@ def pendulum(a, b):
     s.surface(CYL, color="muted", edge="muted", width=0.05, k=(0.78, 0.93))
     s.draw()
     eye = s.cam.eye / np.linalg.norm(s.cam.eye)
+
+    def front(qp):
+        return math.sin(qp[0]) * eye[0] - math.cos(qp[0]) * eye[1] > 0
+
     for kind, pts in CURVES:
-        run = []
-        for qp in list(pts) + [None]:
-            if qp is not None and math.sin(qp[0]) * eye[0] - math.cos(qp[0]) * eye[1] > 0.05:
-                run.append(cyl(*qp) * np.array([1.01, 1.01, 1.0]))
-                continue
-            if len(run) > 1:
-                b.path(run, color=COLOR[kind], width=0.7)
-            run = []
+        # Split each curve into runs on the front and on the back of the cylinder; neighbouring runs share a point,
+        # so the curve stays connected. The back runs are thin and dotted, the front runs solid.
+        runs, cur = [], [pts[0]]
+        for qp in pts[1:]:
+            if front(qp) != front(cur[-1]):
+                runs.append(cur)
+                cur = [cur[-1]]
+            cur.append(qp)
+        runs.append(cur)
+        for run in runs:
+            vis = front(run[len(run) // 2]) if len(run) > 2 else front(run[-1])
+            xyz = [cyl(*qp) * np.array([1.01, 1.01, 1.0]) for qp in run]
+            if vis:
+                b.path(xyz, color=COLOR[kind], width=0.7)
+            else:
+                b.path(xyz, color=COLOR[kind], width=0.4, dash="hidden")
         if kind == "swing":
-            b.path([cyl(*qp) * np.array([1.01, 1.01, 1.0]) for qp in pts[14:22]], color=COLOR[kind], width=0.7,
-                   arrow="->")
+            seg = pts[0:7]   # the top of the swing, at q = 0 on the front, moving to the right
+            assert all(front(qp) for qp in seg)
+            b.path([cyl(*qp) * np.array([1.01, 1.01, 1.0]) for qp in seg], color=COLOR[kind], width=0.7, arrow="->")
