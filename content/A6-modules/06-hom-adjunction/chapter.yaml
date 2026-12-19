@@ -1,0 +1,5 @@
+title: Hom and the tensor-Hom adjunction
+budget: 22
+concepts: [dual-module, tensor-hom-adjunction, induced-module]
+figures: [a6-hadj-opening, a6-hadj-cyclic, a6-hadj-left-exact, a6-hadj-double-dual, a6-hadj-currying, a6-hadj-induced, a6-hadj-commuting, a6-hadj-gcd-table]
+sources: [eilenbergmaclane1945, kan1958, frobenius1910, frobenius1898, lang2002, lam1999, dummitfoote2004, mathlib2026]
