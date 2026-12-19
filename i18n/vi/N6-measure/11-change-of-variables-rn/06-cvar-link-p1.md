@@ -32,7 +32,7 @@ Khi đó $X$ và $Y$ độc lập và có [[standard-normal-distribution|phân p
 :::
 
 ::: proof
-Ánh xạ $\varphi(u_1, u_2) = \sqrt{-2 \ln u_1} \, (\cos 2\pi u_2, \sin 2\pi u_2)$ là ánh xạ cực $P$ sau $(u_1, u_2) \mapsto (\sqrt{-2 \ln u_1}, 2\pi u_2)$. Vậy nó là một vi phôi lớp $C^1$ từ $(0, 1)^2$ lên mặt phẳng bỏ đi nửa đường thẳng $\{ (x, 0) : x \ge 0 \}$, với ánh xạ ngược $u_1 = e^{-(x^2 + y^2)/2}$. Với $\rho = \sqrt{-2 \ln u_1}$ ta có $\frac{d\rho}{du_1} = -\frac{1}{\rho u_1}$, nên
+Ánh xạ $\varphi(u_1, u_2) = \sqrt{-2 \ln u_1} \, (\cos 2\pi u_2, \sin 2\pi u_2)$ thu được bằng cách áp dụng $(u_1, u_2) \mapsto (\sqrt{-2 \ln u_1}, 2\pi u_2)$ rồi đến ánh xạ cực $P$. Vậy nó là một vi phôi lớp $C^1$ từ $(0, 1)^2$ lên mặt phẳng bỏ đi nửa đường thẳng $\{ (x, 0) : x \ge 0 \}$, với ánh xạ ngược $u_1 = e^{-(x^2 + y^2)/2}$. Với $\rho = \sqrt{-2 \ln u_1}$ ta có $\frac{d\rho}{du_1} = -\frac{1}{\rho u_1}$, nên
 $$ \det D\varphi(u_1, u_2) = \rho \cdot \Big( -\frac{1}{\rho u_1} \Big) \cdot 2\pi = -\frac{2\pi}{u_1} . $$
 Mật độ của $(U_1, U_2)$ bằng $1$ trên $(0, 1)^2$. Theo @prop:cvar-density, $(X, Y)$ có mật độ $\frac{u_1}{2\pi} = \frac{1}{2\pi} e^{-(x^2 + y^2)/2}$ ngoài một nửa đường thẳng có độ đo không. Đây là tích của hai mật độ chuẩn tắc, nên $X$ và $Y$ độc lập và có phân phối chuẩn tắc theo @thm:independence-product-density.
 :::

@@ -21,7 +21,7 @@ Nếu $K \subseteq U$ compact, thì một $\delta$ dùng được cho mọi đi�
 ::: proof
 Kế hoạch có ba bước. Gần $x$, ánh xạ $\varphi$ gần với đạo hàm $A$ của nó. Nếu $\det A = 0$, ảnh của khối lập phương nằm trong một hộp mỏng. Nếu $\det A \ne 0$, thì $A^{-1}$ kéo ảnh trở về một khối lập phương lớn hơn một chút.
 
-Đặt $A = D\varphi(x)$. Lấy $r > 0$ sao cho tập compact $K_r = \{ y : |y - z| \le r \text{ với một } z \in K \}$ nằm trong $U$, trong đó $K = \{x\}$ cho khẳng định thứ nhất. Đặt $M = \max_{K_r} \lVert D\varphi \rVert$. Cho $\eta > 0$, tính liên tục đều của $D\varphi$ trên $K_r$ cho $\delta \le r / \sqrt{n}$ với $\lVert D\varphi(y) - D\varphi(z) \rVert \le \eta$ khi $z \in K$ và $|y - z| \le \sqrt{n} \, \delta$. Cho $|h| \le \frac{\sqrt n}{2} s$ với $s < \delta$. Bất đẳng thức giá trị trung bình (@thm:mean-value-inequality) cho $y \mapsto \varphi(y) - Ay$ cho
+Đặt $A = D\varphi(x)$. Lấy $r > 0$ sao cho tập compact $K_r = \{ y : |y - z| \le r \text{ với ít nhất một } z \in K \}$ nằm trong $U$, trong đó $K = \{x\}$ cho khẳng định thứ nhất. Đặt $M = \max_{K_r} \lVert D\varphi \rVert$. Cho $\eta > 0$, tính liên tục đều của $D\varphi$ trên $K_r$ cho $\delta \le r / \sqrt{n}$ với $\lVert D\varphi(y) - D\varphi(z) \rVert \le \eta$ khi $z \in K$ và $|y - z| \le \sqrt{n} \, \delta$. Cho $|h| \le \frac{\sqrt n}{2} s$ với $s < \delta$. Áp dụng bất đẳng thức giá trị trung bình (@thm:mean-value-inequality) cho $y \mapsto \varphi(y) - Ay$, ta được
 $$ |\varphi(x + h) - \varphi(x) - Ah| \le \eta \, |h| \le \tfrac{\sqrt{n}}{2} \eta s . $$
 Vậy mỗi điểm của $\varphi(Q(x, s)) - \varphi(x)$ cách tập $A(Q(0, s))$ không quá $\frac{\sqrt n}{2} \eta s$, và các điểm của tập đó có chuẩn không quá $\frac{\sqrt n}{2} M s$.
 
@@ -32,7 +32,7 @@ $$ m\big( \varphi(Q(x, s)) \big) \le |\det A| \, \big( 1 + \sqrt{n} \lVert A^{-1
 và một $\eta$ nhỏ làm cho số này không quá $(|\det A| + \varepsilon) s^n$.
 :::
 
-Ảnh của một tập có độ đo không có độ đo không, nếu ánh xạ không kéo giãn quá nhiều. Đây là cách một ánh xạ lớp $C^1$ giữ tính đo được. @fig:cvar-lipschitz cho thấy ý tưởng với một đoạn thẳng trong mặt phẳng: phủ tập không bằng các hình vuông nhỏ, và ảnh của mỗi hình vuông nằm trong một hình vuông lớn hơn với một hệ số cố định.
+Ảnh của một tập có độ đo không có độ đo không, nếu ánh xạ không kéo giãn quá nhiều. Đây là cách một ánh xạ lớp $C^1$ giữ tính đo được. @fig:cvar-lipschitz cho thấy ý tưởng với một đoạn thẳng trong mặt phẳng: phủ tập không bằng các hình vuông nhỏ, và ảnh của mỗi hình vuông nằm trong một hình vuông lớn hơn theo một hệ số cố định.
 
 ::: figure fig:cvar-lipschitz {fig=n6-cvar-lipschitz width=0.95}
 Bên trái: đoạn thẳng $N = [0.25, 1.25] \times \{0.5\}$, một tập không, được phủ bởi $8$ hình vuông cạnh $s = \frac18$. Bên phải: ảnh của nó qua $\psi(x, y) = (x, y + 0.25 \sin 2\pi x)$, ánh xạ Lipschitz với $L \approx 2.06$. Ảnh của các hình vuông được tô màu, và mỗi ảnh nằm trong một hình vuông cạnh $L \sqrt{2} \, s$. Tổng diện tích của các hình vuông này là $2L^2 / 8 \approx 1.06$, một bội cố định của $\frac18$.
@@ -58,7 +58,7 @@ Tập mở $U$ là hợp đếm được của các hình cầu đóng $B_j \sub
 Một điểm $x \in U$ với $\det D\varphi(x) = 0$ là một điểm tới hạn của $\varphi$, và $\varphi(x)$ là một giá trị tới hạn. Đây không phải là điểm tới hạn của một hàm thực trong N2 (@def:critical-point), nơi gradient bằng $0$. Ở đây $D\varphi(x)$ là một ma trận vuông không khả nghịch.
 
 ::: example ex:cvar-fold
-Phép gấp $\varphi(x, y) = (x, y^2)$ có $\det D\varphi(x, y) = 2y$. Các điểm tới hạn của nó tạo thành đường thẳng $\{ y = 0 \}$, và các giá trị tới hạn của nó tạo thành cùng đường thẳng đó, một tập không. Mỗi điểm $(u, v)$ với $v > 0$ có hai điểm $(u, \pm\sqrt{v})$ nằm trên nó.
+Phép gấp $\varphi(x, y) = (x, y^2)$ có $\det D\varphi(x, y) = 2y$. Các điểm tới hạn của nó tạo thành đường thẳng $\{ y = 0 \}$, và các giá trị tới hạn của nó tạo thành cùng đường thẳng đó, một tập không. Mỗi điểm $(u, v)$ với $v > 0$ có hai điểm $(u, \pm\sqrt{v})$ được ánh xạ tới nó.
 :::
 
 Định lý tiếp theo là trường hợp dễ của **định lý Sard cho ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^n$**: tập các giá trị tới hạn có độ đo không.

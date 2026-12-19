@@ -37,7 +37,7 @@ Thể tích $\omega_n$ của hình cầu đơn vị (hàng dưới) và diện t
 1. cho $n \ge 0$
 2. bắt đầu với $\omega_0 = 1$ và $\omega_1 = 2$, và áp dụng $\omega_k = 2\pi \omega_{k-2} / k$ với $k = 2, \dots, n$
 3. trả về $\omega_n$ và diện tích $n \omega_n$
-4. để kiểm tra, lấy $N$ điểm đều trong $[-1, 1]^n$, đếm $c$ điểm có $|x| < 1$, và so sánh $2^n c / N$ với $\omega_n$
+4. để kiểm tra, lấy $N$ điểm ngẫu nhiên phân phối đều trong $[-1, 1]^n$, đếm $c$ điểm có $|x| < 1$, và so sánh $2^n c / N$ với $\omega_n$
 :::
 
 ```go file=examples/N6/jacobian/jacobian.go region=ball
@@ -49,10 +49,10 @@ for k := 2; k <= n; k++ {
 
 N2 đã tìm ra rằng trong số chiều cao gần như toàn bộ thể tích của một hình cầu nằm gần bề mặt của nó. Một vectơ Gauss cho thấy một hiệu ứng tương tự. Cho $X$ có mật độ $(2\pi)^{-n/2} e^{-|x|^2/2}$ trên $\mathbb{R}^n$. Theo @eq:cvar-radial và @eq:cvar-sphere-area, với $0 \le a < b$,
 $$ \mathbb{P}(a < |X| < b) = \int_a^b q_n(r) \, dr , \qquad q_n(r) = \frac{r^{n-1} e^{-r^2/2}}{2^{n/2 - 1} \, \Gamma(n/2)} . $$
-Mật độ $q_n$ lớn nhất tại $r = \sqrt{n - 1}$, và trung bình của $|X|^2$ là $n$. Vậy $|X|$ gần như luôn nằm gần $\sqrt n$, dù mật độ của $X$ lớn nhất tại $0$. Với $n = 10$, $50$ và $100$, xác suất của $\big| |X| - \sqrt n \big| < 1$ khoảng $0.84$, và xác suất của $\big| |X| - \sqrt n \big| < 2$ lớn hơn $0.995$. @fig:cvar-shell cho thấy $q_n$.
+Mật độ $q_n$ lớn nhất tại $r = \sqrt{n - 1}$, và trung bình của $|X|^2$ là $n$. Vậy $|X|$ gần như luôn nằm gần $\sqrt n$, dù mật độ của $X$ lớn nhất tại $0$. Với $n = 10$, $50$ và $100$, xác suất để $\big| |X| - \sqrt n \big| < 1$ là khoảng $0.84$, và xác suất để $\big| |X| - \sqrt n \big| < 2$ lớn hơn $0.995$. @fig:cvar-shell cho thấy $q_n$.
 
 ::: figure fig:cvar-shell {fig=n6-cvar-shell width=0.9}
-Mật độ $q_n$ của độ dài $|X|$ của một vectơ Gauss chuẩn $X$ trong $\mathbb{R}^n$, với $n = 2$, $10$, $50$ và $100$. Các đỉnh nằm tại $r = \sqrt{n - 1}$, tức là tại $1$, $3$, $7$ và khoảng $9.95$, và chúng có chiều cao gần bằng nhau. Các đường cong dịch sang phải, nhưng chúng không rộng ra.
+Mật độ $q_n$ của độ dài $|X|$ của một vectơ Gauss chuẩn tắc $X$ trong $\mathbb{R}^n$, với $n = 2$, $10$, $50$ và $100$. Các đỉnh nằm tại $r = \sqrt{n - 1}$, tức là tại $1$, $3$, $7$ và khoảng $9.95$, và chúng có chiều cao gần bằng nhau. Các đường cong dịch sang phải, nhưng chúng không rộng ra.
 :::
 
 ::: check chk:cvar-gaussian

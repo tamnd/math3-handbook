@@ -32,14 +32,14 @@ Kế hoạch có bốn bước. Một $T$ suy biến ánh xạ vào một siêu 
 
 Trước hết cho $\det T = 0$. Khi đó $T(\mathbb{R}^n)$ nằm trong một siêu phẳng $H = \{ y : a \cdot y = 0 \}$ với $a \ne 0$. Giả sử $a_n \ne 0$. Với $y_1, \dots, y_{n-1}$ cố định, lát cắt của $H$ theo hướng $y_n$ là một điểm, có độ đo $0$. Vậy $m(H) = 0$ theo định lý Tonelli (@thm:fub-tonelli), và tập con $T(E)$ của $H$ đo được với độ đo $0$, vì độ đo Lebesgue đầy đủ.
 
-Bây giờ cho $T$ khả nghịch. Khi đó $T$ là một đồng phôi, nên nó biến tập Borel thành tập Borel. Với một tập Borel $B$, đặt $\mu(B) = m(T(B))$. Vì $T$ là đơn ánh, $\mu$ là một độ đo. Vì $T(B + x) = T(B) + T(x)$, nó bất biến tịnh tiến. Tập $T((0, 1]^n)$ bị chặn, nên $\mu((0, 1]^n) < \infty$. Theo @thm:omeas-translation-unique có một số $c_T \ge 0$ với $m(T(B)) = c_T \, m(B)$ cho mọi tập Borel $B$.
+Bây giờ cho $T$ khả nghịch. Khi đó $T$ là một đồng phôi, nên nó biến tập Borel thành tập Borel. Với một tập Borel $B$, đặt $\mu(B) = m(T(B))$. Vì $T$ là đơn ánh, $\mu$ là một độ đo. Vì $T(B + x) = T(B) + T(x)$, độ đo này bất biến tịnh tiến. Tập $T((0, 1]^n)$ bị chặn, nên $\mu((0, 1]^n) < \infty$. Theo @thm:omeas-translation-unique có một số $c_T \ge 0$ với $m(T(B)) = c_T \, m(B)$ cho mọi tập Borel $B$.
 
 Với $S$ và $T$ khả nghịch, ta có $m(ST(B)) = c_S c_T \, m(B)$, nên $c_{ST} = c_S c_T$. Ngoài ra $|\det ST| = |\det S| \, |\det T|$ (@thm:det-product). Mọi ma trận khả nghịch là tích của các ma trận sơ cấp (@thm:invertible-elementary), nên chỉ cần chứng minh $c_T = |\det T|$ cho một $T$ sơ cấp. Một phép đổi chỗ biến $(0, 1]^n$ thành chính nó, nên $c_T = 1$. Một phép co giãn một tọa độ với hệ số $c$ biến $(0, 1]^n$ thành một hộp với một cạnh $|c|$ và các cạnh khác bằng $1$, nên $c_T = |c|$. Cho $T$ cộng $c x_j$ vào $x_i$ với $i \ne j$. Cố định mọi tọa độ trừ $x_i$. Lát cắt của $T((0, 1]^n)$ theo hướng $x_i$ là một khoảng có độ dài $1$, được dời đi $c x_j$. Vậy $c_T = 1$ theo định lý Tonelli.
 
 Cuối cùng, cho $E$ đo được. Chứng minh của @thm:omeas-regularity đúng trong $\mathbb{R}^n$ (@sec:omeas-rn), nên $E = B \cup N$ với $B$ là một tập $F_\sigma$ và $m(N) = 0$. Có một tập Borel $Z \supseteq N$ với $m(Z) = 0$. Khi đó $m(T(Z)) = c_T \cdot 0 = 0$, nên $T(N)$ là một tập không. Vậy $T(E) = T(B) \cup T(N)$ đo được, và $m(T(E)) = m(T(B)) = |\det T| \, m(E)$.
 :::
 
-Định lý bao gồm cả các tập không đo được Jordan, như tập các điểm của $[0, 1]^n$ có tọa độ hữu tỉ. Một ánh xạ trực giao giữ nguyên khoảng cách, và nó cũng giữ nguyên độ đo Lebesgue.
+Định lý áp dụng được cho cả những tập không phải là tập đo được Jordan, như tập các điểm của $[0, 1]^n$ có tọa độ hữu tỉ. Một ánh xạ trực giao giữ nguyên khoảng cách, và nó cũng giữ nguyên độ đo Lebesgue.
 
 ::: proposition prop:cvar-rotation (Phép quay giữ nguyên độ đo Lebesgue)
 Cho $R : \mathbb{R}^n \to \mathbb{R}^n$ tuyến tính với $|Rx| = |x|$ cho mọi $x$. Khi đó $m(R(E)) = m(E)$ cho mọi tập đo được $E$.

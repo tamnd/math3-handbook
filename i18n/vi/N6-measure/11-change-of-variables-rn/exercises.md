@@ -55,7 +55,7 @@ Cho $\varphi : U \to \mathbb{R}^n$ thuộc lớp $C^1$ và là đơn ánh trên 
 :::
 
 ::: exercise exr:cvar-sphere-uniform {level=3}
-Cho $X$ có mật độ $(2\pi)^{-n/2} e^{-|x|^2/2}$ trên $\mathbb{R}^n$. Chứng tỏ rằng $\mathbb{P}(X / |X| \in A) = \sigma(A) / \sigma(S^{n-1})$ với các tập Borel $A \subseteq S^{n-1}$, và $|X|$ và $X / |X|$ độc lập.
+Cho $X$ có mật độ $(2\pi)^{-n/2} e^{-|x|^2/2}$ trên $\mathbb{R}^n$. Chứng tỏ rằng $\mathbb{P}(X / |X| \in A) = \sigma(A) / \sigma(S^{n-1})$ với các tập Borel $A \subseteq S^{n-1}$, và rằng $|X|$ và $X / |X|$ độc lập.
 :::
 
 ::: exercise exr:cvar-sphere-moments {level=3}

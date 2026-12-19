@@ -109,7 +109,7 @@ theorem integral_comp_two_mul (f : ℝ → ℝ) :
 #check @MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
 ```
 
-Lệnh `#check` in ra định lý cho một tập đo được `s` và một ánh xạ `f` là đơn ánh trên `s`, với đạo hàm `f' x` tại mỗi điểm của `s` trong `s`. Định lý nói rằng tích phân của `g` trên `f '' s` bằng tích phân của `|(f' x).det| • g (f x)` trên `s`. Nó không đòi hỏi đạo hàm liên tục.
+Lệnh `#check` in ra định lý cho một tập đo được `s` và một ánh xạ `f` là đơn ánh trên `s`, với đạo hàm `f' x` theo tập `s` tại mỗi điểm của `s`. Định lý nói rằng tích phân của `g` trên `f '' s` bằng tích phân của `|(f' x).det| • g (f x)` trên `s`. Nó không đòi hỏi đạo hàm liên tục.
 :::
 
 ::: solution exr:cvar-fold
@@ -129,7 +129,7 @@ $$ \mathbb{P}(|X| \in I, \ X / |X| \in A) = (2\pi)^{-n/2} \, \sigma(A) \int_I e^
 :::
 
 ::: solution exr:cvar-sphere-moments
-Với một ánh xạ tuyến tính $R$ giữ nguyên độ dài, $\int g \circ R \, d\sigma = \int g \, d\sigma$ với các hàm chỉ tiêu $g$, và do đó với mọi hàm khả tích $g$. Với $i \ne j$, phép đối xứng đổi dấu $\xi_i$ biến $\xi_i \xi_j$ thành $-\xi_i \xi_j$, nên tích phân bằng $0$. Các phép đổi chỗ hai tọa độ cho thấy các tích phân của các $\xi_i^2$ bằng nhau. Tổng của chúng là $\int_{S^{n-1}} |\xi|^2 \, d\sigma = \sigma(S^{n-1}) = n \omega_n$, nên mỗi tích phân bằng $\omega_n$. Theo @eq:cvar-polar,
+Với một ánh xạ tuyến tính $R$ giữ nguyên độ dài, $\int g \circ R \, d\sigma = \int g \, d\sigma$ với các hàm chỉ thị $g$, và do đó với mọi hàm khả tích $g$. Với $i \ne j$, phép đối xứng đổi dấu $\xi_i$ biến $\xi_i \xi_j$ thành $-\xi_i \xi_j$, nên tích phân bằng $0$. Các phép đổi chỗ hai tọa độ cho thấy các tích phân của các $\xi_i^2$ bằng nhau. Tổng của chúng là $\int_{S^{n-1}} |\xi|^2 \, d\sigma = \sigma(S^{n-1}) = n \omega_n$, nên mỗi tích phân bằng $\omega_n$. Theo @eq:cvar-polar,
 $$ \int_{B(0, 1)} x_1^2 \, dm = \int_0^1 \Big( \int_{S^{n-1}} r^2 \xi_1^2 \, d\sigma \Big) r^{n-1} \, dr = \omega_n \int_0^1 r^{n+1} \, dr = \frac{\omega_n}{n + 2} . $$
 Với $n = 1$ số này là $\frac23 = \int_{-1}^1 x^2 \, dx$, và với $n = 2$ nó là $\frac{\pi}{4} = \int_0^1 \int_0^{2\pi} r^2 \cos^2\theta \, d\theta \, r \, dr$.
 :::
