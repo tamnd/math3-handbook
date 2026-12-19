@@ -1,5 +1,9 @@
 ---
 title: "Tương ứng Curry-Howard"
+source: content/F7-type-theory/03-curry-howard/index.md
+source_hash: "ef8b9fa7"
+translator: agent
+reviewed_by: ""
 ---
 
 Chương 2 gán cho mỗi hạng thức λ một kiểu, và các quy tắc của nó trông giống các quy tắc của logic: quy tắc ${\to}\mathrm{E}$ cho một phép áp dụng là modus ponens, và quy tắc ${\to}\mathrm{I}$ cho một phép trừu tượng hóa là quy tắc của F2 chứng minh một phép kéo theo từ một phép suy dẫn dưới một giả thiết. Chương này chỉ ra rằng sự giống nhau đó là chính xác. Một kiểu là một công thức, một hạng thức có kiểu đó là một phép suy dẫn của công thức trong suy diễn tự nhiên trực giác, và một bước rút gọn của hạng thức loại bỏ một đường vòng khỏi phép suy dẫn. @fig:cuho-opening cho thấy một phép suy dẫn và hạng thức của nó đặt cạnh nhau.

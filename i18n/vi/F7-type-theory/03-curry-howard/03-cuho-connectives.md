@@ -1,5 +1,9 @@
 ---
 title: Hội, tuyển và mâu thuẫn
+source: content/F7-type-theory/03-curry-howard/03-cuho-connectives.md
+source_hash: "c580ae50"
+translator: agent
+reviewed_by: ""
 ---
 
 Mục này thêm các phép nối khác vào sự tương ứng. Mỗi quy tắc của F2 cho $\wedge$, $\vee$ và $\bot$ trở thành một cách dựng hạng thức của Chương 2, với $\bot$ là một kiểu không có hàm tạo, và chứng minh của @thm:cuho-curry-howard vẫn đi qua với một trường hợp cho mỗi quy tắc. Lean viết cùng các hạng thức đó với các tên mà F4 đã dùng.
@@ -22,7 +26,7 @@ Các quy tắc của F2 (@def:pnd-rule) là các quy tắc của @fig:pnd-rule-c
 | ${\bot}\mathrm{E}$ | $\operatorname{abort}_A M$ | $M : \bot$ |
 | RAA | không có | |
 
-Quy tắc ${\vee}\mathrm{E}$ rút bỏ hai tập giả thiết: các giả thiết của $A$ có nhãn $m$ trong phép suy dẫn của $C$ thứ nhất, và các giả thiết của $B$ có nhãn $n$ trong phép suy dẫn của $C$ thứ hai. Hạng thức case ràng buộc hai biến theo cùng cách, $x_m$ trong $N_1$ và $x_n$ trong $N_2$. Đây là cách đọc BHK của một chứng minh của $A \vee B$ đang vận hành: một hạng thức case nhìn xem chứng minh $M$ cho vế nào, và đi tiếp với nhánh cho vế đó.
+Quy tắc ${\vee}\mathrm{E}$ rút bỏ hai tập giả thiết: các giả thiết của $A$ có nhãn $m$ trong phép suy dẫn của $C$ thứ nhất, và các giả thiết của $B$ có nhãn $n$ trong phép suy dẫn thứ hai. Hạng thức case ràng buộc hai biến theo cùng cách, $x_m$ trong $N_1$ và $x_n$ trong $N_2$. Đây là cách đọc BHK của một chứng minh của $A \vee B$ đang vận hành: một hạng thức case nhìn xem chứng minh $M$ cho vế nào, và đi tiếp với nhánh cho vế đó.
 
 Kiểu $\bot$ không có cách dựng hạng thức riêng và không có phép rút gọn nào tạo ra nó. Nó là kiểu rỗng. Hạng thức $\operatorname{abort}_A M$ nói rằng một chứng minh $M$ của $\bot$ có thể biến thành một chứng minh của một công thức $A$ bất kỳ; vì $\bot$ không có hạng thức đóng, như @sec:cuho-normalization chứng minh, điều này không bao giờ xảy ra trong một ngữ cảnh rỗng. Một phủ định $\neg A$ là kiểu $A \to \bot$ của các hàm vào kiểu rỗng: một chứng minh của $\neg A$ biến mỗi chứng minh của $A$ thành một chứng minh của $\bot$, và vì thế chỉ ra rằng không có chứng minh nào của $A$.
 
@@ -32,7 +36,7 @@ RAA không có cách dựng hạng thức. Không hạng thức nào của phép
 
 Chứng minh của @prop:cuho-proof-to-term trong @sec:cuho-correspondence đã cho các trường hợp của phép kéo theo. Các trường hợp mới đi theo bảng, và ta cho hai trường hợp trong số đó.
 
-Nếu $D$ kết thúc bằng ${\vee}\mathrm{E}^{m,n}$, các phép suy dẫn tiền đề $D_0$ của $A \vee B$, $D_1$ của $C$ và $D_2$ của $C$ cho các hạng thức $M$, $N_1$ và $N_2$ theo giả thiết quy nạp. Các giả thiết mở có nhãn $m$ của $D_1$ có công thức $A$, nên $N_1$ được định kiểu trong ngữ cảnh $\Delta, x_m : A$, và $N_2$ theo cùng cách trong $\Delta, x_n : B$. Phép làm yếu và quy tắc định kiểu cho case cho $\Delta \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x_m \Rightarrow N_1 \mid \operatorname{inr} x_n \Rightarrow N_2 : C$. Theo chiều ngược lại, một hạng thức case trở thành quy tắc ${\vee}\mathrm{E}$ với các nhãn của hai biến ràng buộc của nó.
+Nếu $D$ kết thúc bằng ${\vee}\mathrm{E}^{m,n}$, các phép suy dẫn tiền đề $D_0$ của $A \vee B$, $D_1$ của $C$ và $D_2$ của $C$ cho các hạng thức $M$, $N_1$ và $N_2$ theo giả thiết quy nạp. Các giả thiết mở của $D_1$ có nhãn $m$ có công thức $A$, nên $N_1$ được định kiểu trong ngữ cảnh $\Delta, x_m : A$, và $N_2$ theo cùng cách trong $\Delta, x_n : B$. Phép làm yếu và quy tắc định kiểu cho case cho $\Delta \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x_m \Rightarrow N_1 \mid \operatorname{inr} x_n \Rightarrow N_2 : C$. Theo chiều ngược lại, một hạng thức case trở thành quy tắc ${\vee}\mathrm{E}$ với các nhãn của hai biến ràng buộc của nó.
 
 Nếu $D$ kết thúc bằng ${\bot}\mathrm{E}$ với kết luận $A$, phép suy dẫn tiền đề của $\bot$ cho $\Delta \vdash M : \bot$, và quy tắc ${\bot}\mathrm{E}$ cho hạng thức cho $\Delta \vdash \operatorname{abort}_A M : A$. Các trường hợp của ${\wedge}\mathrm{I}$, ${\wedge}\mathrm{E}$ và ${\vee}\mathrm{I}$ không có việc rút bỏ và đi như trường hợp của ${\to}\mathrm{E}$. Vậy @prop:cuho-proof-to-term và @thm:cuho-curry-howard đúng cho mọi phép nối: $\Gamma \vdash_{\mathrm{i}} A$ khi và chỉ khi $A$ có một hạng thức chứng minh trong một ngữ cảnh gồm các công thức của $\Gamma$.
 

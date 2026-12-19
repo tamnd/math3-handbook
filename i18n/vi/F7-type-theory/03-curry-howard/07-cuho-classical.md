@@ -1,5 +1,9 @@
 ---
 title: Logic cổ điển và điều khiển
+source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
+source_hash: "855e38d3"
+translator: agent
+reviewed_by: ""
 ---
 
 Logic trực giác là một phần của logic cổ điển: nó có ít định lý hơn. Mục này chỉ ra rằng nó cũng có thể được đọc theo chiều ngược lại, như một logic chứa logic cổ điển thông qua một phép dịch. Sau đó mục này nói một hạng thức chứng minh cho RAA sẽ phải làm gì, và Lean làm gì thay vào đó.

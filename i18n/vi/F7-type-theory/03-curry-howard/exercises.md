@@ -1,5 +1,9 @@
 ---
 title: Bài tập
+source: content/F7-type-theory/03-curry-howard/exercises.md
+source_hash: "c24d4a0c"
+translator: agent
+reviewed_by: ""
 ---
 
 ::: exercise exr:cuho-term-of-derivation {level=1}

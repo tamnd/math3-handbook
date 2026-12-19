@@ -1,5 +1,9 @@
 ---
 title: Bài toán cư trú
+source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
+source_hash: "7da8272b"
+translator: agent
+reviewed_by: ""
 ---
 
 Theo @thm:cuho-curry-howard, một công thức suy dẫn được trong logic trực giác khi và chỉ khi, xem như một kiểu, nó có một hạng thức đóng. Mục này đặt câu hỏi thứ hai một cách trực tiếp: cho một kiểu, tìm một hạng thức đóng hoặc chỉ ra rằng không có hạng thức nào. Với các công thức không có $\vee$ một cuộc tìm kiếm qua các hạng thức chuẩn tắc trả lời câu hỏi này, và cây tìm kiếm thất bại giải thích tại sao một công thức như luật Peirce không có chứng minh.

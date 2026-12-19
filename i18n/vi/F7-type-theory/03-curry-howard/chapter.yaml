@@ -3,3 +3,7 @@ budget: 36
 concepts: [bhk-interpretation, curry-howard-correspondence, proof-detour, subformula-property, disjunction-property, type-inhabitation, kripke-model, negative-translation]
 figures: [f7-cuho-opening, f7-cuho-detour, f7-cuho-search, f7-cuho-kripke, f7-cuho-canonical]
 sources: [kolmogorov1932, curry1934, curry1958, howard1980, gentzen1935, prawitz1965, kripke1965, statman1979, griffin1990, lambek1986, sorensen2006, girard1989, vandalen2013]
+source: content/F7-type-theory/03-curry-howard/chapter.yaml
+source_hash: "73c14f58"
+translator: agent
+reviewed_by: ""

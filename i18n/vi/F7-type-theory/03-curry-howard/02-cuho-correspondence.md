@@ -1,5 +1,9 @@
 ---
 title: Công thức là kiểu
+source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
+source_hash: "ecb7fbc8"
+translator: agent
+reviewed_by: ""
 ---
 
 Mục này ghép các phép suy dẫn của suy diễn tự nhiên với các hạng thức có kiểu của Chương 2, trước hết cho phép kéo theo, nơi sự ghép đôi đã trọn vẹn, và chứng minh rằng hai hệ suy dẫn ra cùng các công thức. @sec:cuho-connectives thêm các phép nối khác.

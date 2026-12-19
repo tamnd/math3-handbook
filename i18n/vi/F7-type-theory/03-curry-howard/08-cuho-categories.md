@@ -1,5 +1,9 @@
 ---
 title: "Liên kết: phạm trù"
+source: content/F7-type-theory/03-curry-howard/08-cuho-categories.md
+source_hash: "aef8e6f3"
+translator: agent
+reviewed_by: ""
 ---
 
 Mục này gặp F6. Nó đọc phép tính λ có kiểu đơn giản với các tích như một phạm trù, trong đó các công thức là các vật và các hạng thức chứng minh là các cấu xạ, và phát biểu mặt thứ ba của sự tương ứng, do Lambek tìm ra. Các chương sau không phụ thuộc vào nó.

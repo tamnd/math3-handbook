@@ -1,5 +1,9 @@
 ---
 title: Chuẩn hóa chứng minh
+source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
+source_hash: "58566363"
+translator: agent
+reviewed_by: ""
 ---
 
 Một phép suy dẫn có thể chứng minh một công thức theo một lối vòng vèo: nó đưa vào một phép nối rồi lập tức tháo nó ra lại. Mục này gọi một bước như thế là một đường vòng, chỉ ra rằng việc loại bỏ một đường vòng là một bước rút gọn của hạng thức chứng minh, và dùng các định lý chuẩn hóa của Chương 2 để chứng minh rằng mọi phép suy dẫn đều có thể làm cho không còn đường vòng. Một phép suy dẫn không có đường vòng chỉ dùng các công thức con của điều nó chứng minh, và ba sự kiện suy ra từ đó: logic trực giác là phi mâu thuẫn, nó có tính chất tuyển, và cuộc tìm kiếm của @sec:cuho-inhabitation chỉ cần nhìn vào các hạng thức chuẩn tắc.

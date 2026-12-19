@@ -1,5 +1,9 @@
 ---
 title: Mô hình Kripke
+source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
+source_hash: "833598ac"
+translator: agent
+reviewed_by: ""
 ---
 
 Một cuộc tìm kiếm hạng thức chỉ ra rằng một công thức không có $\vee$ không có chứng minh. Với mọi công thức có một phương pháp thứ hai, phương pháp đóng vai trò đối với logic trực giác như các bảng chân trị đối với logic cổ điển: một công thức không có chứng minh trực giác bị bác bỏ bởi một mô hình hữu hạn thuộc một loại mới. Kripke đưa ra các mô hình này năm 1965 [@kripke1965]. Mục này định nghĩa chúng, chứng minh rằng chúng đúng đắn và đầy đủ đối với logic mệnh đề trực giác, và cho một chương trình tìm một phản mô hình.

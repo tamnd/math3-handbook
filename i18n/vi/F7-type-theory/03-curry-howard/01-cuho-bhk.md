@@ -1,5 +1,9 @@
 ---
 title: Chứng minh là phép dựng
+source: content/F7-type-theory/03-curry-howard/01-cuho-bhk.md
+source_hash: "28100900"
+translator: agent
+reviewed_by: ""
 ---
 
 Mục này cho cách đọc các phép nối mà cả chương dựa vào: một chứng minh là một phép dựng, và mỗi phép nối nói một phép dựng của một công thức phức hợp được tạo nên từ những gì. Theo cách đọc này luật bài trung không có chứng minh, và logic còn lại là logic trực giác của F2.
