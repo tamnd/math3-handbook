@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computability/05-lambda-calculus/notes.md
-source_hash: "00000000"
+source_hash: "f85fe6ab"
 translator: agent
 reviewed_by: ""
 ---

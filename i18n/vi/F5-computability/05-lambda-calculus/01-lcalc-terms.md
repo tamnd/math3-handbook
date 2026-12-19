@@ -1,7 +1,7 @@
 ---
 title: "Hạng thức"
 source: content/F5-computability/05-lambda-calculus/01-lcalc-terms.md
-source_hash: "00000000"
+source_hash: "033eb4a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,9 @@ Một hạng thức là một cây, như @fig:lcalc-tree vẽ, và ta định ng
 
 ## Biến tự do và biến ràng buộc
 
-Một lần xuất hiện của $x$ bị ràng buộc bởi $\lambda x$ gần nhất phía trên nó trong cây, và là tự do nếu không có $\lambda x$ nào như vậy. Đây là [[bound-variable|biến ràng buộc]] của F1, với $\lambda$ đóng vai trò lượng từ ràng buộc thay cho $\forall$. Một biến $x$ là một **biến tự do của λ-hạng thức** $M$ khi $x$ có một lần xuất hiện tự do trong $M$. Tập $\operatorname{FV}(M)$ các biến này thỏa mãn
+Một lần xuất hiện của $x$ bị ràng buộc bởi $\lambda x$ gần nhất phía trên nó trong cây, và là tự do nếu không có nút nào như vậy. Đây là [[bound-variable|biến ràng buộc]] của F1, với $\lambda$ đóng vai trò lượng từ ràng buộc thay cho $\forall$. Một biến $x$ là một **biến tự do của λ-hạng thức** $M$ khi $x$ có một lần xuất hiện tự do trong $M$. Tập $\operatorname{FV}(M)$ các biến này thỏa mãn
 $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname{FV}(M) \cup \operatorname{FV}(N), \qquad \operatorname{FV}(\lambda x.\, M) = \operatorname{FV}(M) \setminus \{ x \}. $$ {#eq:lcalc-fv}
-Một hạng thức không có biến tự do là hạng thức đóng. Trong $x (\lambda x.\, x y)$, $x$ thứ nhất là tự do và $x$ thứ hai bị ràng buộc.
+Một hạng thức không có biến tự do là hạng thức đóng. Trong $x (\lambda x.\, x y)$, $x$ thứ nhất là tự do và biến thứ hai bị ràng buộc.
 
 Hai hạng thức chỉ khác nhau ở tên các biến ràng buộc được gọi là bằng nhau sai khác **tương đương α**, viết là $M =_\alpha N$. Chính xác hơn, $=_\alpha$ là quan hệ tương đương nhỏ nhất chứa $\lambda x.\, M =_\alpha \lambda y.\, M[y/x]$, với $y$ không có trong $M$, và được bảo toàn bởi các quy tắc dựng hạng thức. Từ đây trở đi, ta coi các hạng thức tương đương α là bằng nhau.
 
@@ -34,7 +34,7 @@ Hai hạng thức chỉ khác nhau ở tên các biến ràng buộc được g�
 Cây của $c_2 = \lambda f x.\, f (f x)$, bên trái, và của $(\lambda x.\, x x)(\lambda y.\, y)$, bên phải. Một nút $@$ là một phép áp dụng, với hàm ở bên trái và đối số ở bên phải. Một cung nét đứt nối mỗi lần xuất hiện ràng buộc với $\lambda$ của nó, và số dưới một lá là chỉ số de Bruijn của lá đó.
 :::
 
-Các số trong @fig:lcalc-tree bỏ hẳn tên biến. Thay mỗi lần xuất hiện ràng buộc bằng *chỉ số de Bruijn* của nó, tức số nút $\lambda$ đi qua trên đường đi lên tới $\lambda$ ràng buộc nó. Khi đó $\lambda x y.\, x$ và $\lambda y z.\, y$ đều trở thành $\lambda\, \lambda\, 1$: hai hạng thức tương đương α khi và chỉ khi chúng có cùng cây chỉ số.
+Các số trong @fig:lcalc-tree bỏ hẳn tên biến. Thay mỗi lần xuất hiện ràng buộc bằng *chỉ số de Bruijn* của nó, tức số nút $\lambda$ đi qua trên đường đi lên tới chỗ ràng buộc nó. Khi đó $\lambda x y.\, x$ và $\lambda y z.\, y$ đều trở thành $\lambda\, \lambda\, 1$: hai hạng thức tương đương α khi và chỉ khi chúng có cùng cây chỉ số.
 
 ::: algorithm alg:lcalc-parse (Đọc một hạng thức)
 Đầu vào: một xâu như `\x y. x (y z)`, với `\` thay cho $\lambda$, và một bảng các hạng thức có tên. Đầu ra: cây của hạng thức, với chỉ số de Bruijn cho các biến ràng buộc.

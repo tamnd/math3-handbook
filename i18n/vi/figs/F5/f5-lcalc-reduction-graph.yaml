@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-lcalc-reduction-graph.py in Vietnamese.
+"normal order, 3 steps": "thứ tự chuẩn, 3 bước"
+"applicative order, 2 steps": "thứ tự áp dụng, 2 bước"
+"applicative": "áp dụng"
+"normal": "chuẩn"

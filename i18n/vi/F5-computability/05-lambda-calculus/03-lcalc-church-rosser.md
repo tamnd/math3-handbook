@@ -1,7 +1,7 @@
 ---
 title: "Định lý Church-Rosser"
 source: content/F5-computability/05-lambda-calculus/03-lcalc-church-rosser.md
-source_hash: "00000000"
+source_hash: "9c0d011e"
 translator: agent
 reviewed_by: ""
 ---

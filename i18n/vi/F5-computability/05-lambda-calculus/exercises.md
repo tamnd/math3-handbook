@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/05-lambda-calculus/exercises.md
-source_hash: "00000000"
+source_hash: "b9244014"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/05-lambda-calculus/summary.md
-source_hash: "00000000"
+source_hash: "85405b2f"
 translator: agent
 reviewed_by: ""
 ---

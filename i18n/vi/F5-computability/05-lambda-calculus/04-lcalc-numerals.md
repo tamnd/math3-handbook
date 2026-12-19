@@ -1,7 +1,7 @@
 ---
 title: "Số, giá trị chân lý và cặp"
 source: content/F5-computability/05-lambda-calculus/04-lcalc-numerals.md
-source_hash: "00000000"
+source_hash: "0736199d"
 translator: agent
 reviewed_by: ""
 ---

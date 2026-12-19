@@ -54,7 +54,7 @@ func Bracket(x string, c *CL) *CL {
 Bản dịch thì viết ngắn mà chạy lâu. $\mathsf{K}$ trở thành $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$, với $6$ chữ cái, $c_2$ có $24$, $\mathsf{S}$ có $39$ và $\mathsf{succ}$ có $45$ (@fig:lcalc-ski). Một quy tắc thứ tư, $[x]\, (c\, x) = c$ khi $x$ không có trong $c$, làm kết quả ngắn hơn, nhưng khi đó kết quả chỉ bằng $M$ sai khác quy tắc η $\lambda x.\, c x = c$.
 
 ::: figure fig:lcalc-ski {fig=f5-lcalc-ski width=1.0}
-Trái: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ tới $x$ trong $2$ bước yếu. Phải: cây của bản dịch $c_2 = \lambda f x.\, f (f x)$ sang $\mathsf{S}$ và $\mathsf{K}$, với $24$ lá. Áp dụng cho $f$ và $x$, nó tới $f (f x)$ trong $21$ bước yếu trái nhất ngoài cùng.
+Trái: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ tới $x$ trong $2$ bước yếu. Phải: cây của bản dịch $c_2 = \lambda f x.\, f (f x)$ sang $\mathsf{S}$ và $\mathsf{K}$, với $24$ lá. Áp dụng cho $f$ và $x$, nó tới $f (f x)$ trong $21$ bước yếu trái nhất ngoài nhất.
 :::
 
 Phép rút gọn yếu không phải là phép β-rút gọn: $\mathsf{S}\, \mathsf{K}$ ở dạng chuẩn yếu, nhưng như một λ-hạng thức nó rút gọn về $\lambda y z.\, z$. Một số ngôn ngữ hàm biên dịch chương trình sang $\mathsf{S}$ và $\mathsf{K}$ và rút gọn các đồ thị của chúng.

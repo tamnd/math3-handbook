@@ -1,7 +1,7 @@
 ---
 title: "Phép β-rút gọn"
 source: content/F5-computability/05-lambda-calculus/02-lcalc-beta.md
-source_hash: "00000000"
+source_hash: "a19d9552"
 translator: agent
 reviewed_by: ""
 ---

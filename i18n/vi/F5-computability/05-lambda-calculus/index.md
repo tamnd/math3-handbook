@@ -1,7 +1,7 @@
 ---
 title: "Phép tính lambda như một mô hình tính toán"
 source: content/F5-computability/05-lambda-calculus/index.md
-source_hash: "00000000"
+source_hash: "919dc2a5"
 translator: agent
 reviewed_by: ""
 ---

@@ -15,7 +15,7 @@ Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là **
 2. nếu $f(n)$ không xác định thì $F c_n$ không có dạng chuẩn β.
 :::
 
-*Redex đầu* của $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ là $(\lambda u.\, M) N$. Nó là redex trái nhất ngoài cùng, và một bước trên một redex khác vẫn để nó là redex đầu.
+*Redex đầu* của $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ là $(\lambda u.\, M) N$. Nó là redex trái nhất ngoài nhất, và một bước trên một redex khác vẫn để nó là redex đầu.
 
 ::: lemma lem:lcalc-head (Các bước đầu)
 Nếu $P \twoheadrightarrow_\beta \lambda x y.\, y$ thì thứ tự chuẩn đưa $P A B$ tới $B$.
@@ -32,7 +32,7 @@ Mọi hàm đệ quy bộ phận đều λ-định nghĩa được.
 :::
 
 ::: proof
-*Bước 1: các hàm đệ quy nguyên thủy.* Ta chứng minh, bằng quy nạp theo @def:prec-primitive-recursive, rằng mỗi hàm đệ quy nguyên thủy $f$ có một hạng thức đóng $F$ với $F c_n =_\beta c_{f(n)}$ với mọi $n$. Hàm không là $\lambda x.\, c_0$, hàm kế tiếp là $\mathsf{succ}$, và $\operatorname{proj}^k_i$ là $\lambda x_1 \cdots x_k.\, x_i$. Với một phép hợp $g \circ (f_1, \dots, f_l)$, lấy $\lambda x.\, G (F_1 x) \cdots (F_l x)$, trong đó $x$ thay cho $x_1, \dots, x_k$. Với $h$ cho bởi $h(x, 0) = f(x)$ và $h(x, y + 1) = g(x, y, h(x, y))$, ta lặp trên các cặp, như với hàm tiền bối:
+*Bước 1: các hàm đệ quy nguyên thủy.* Ta chứng minh, bằng quy nạp theo @def:prec-primitive-recursive, rằng mỗi hàm đệ quy nguyên thủy $f$ có một hạng thức đóng $F$ với $F c_n =_\beta c_{f(n)}$ với mọi $n$. Hàm không là $\lambda x.\, c_0$, hàm kế tiếp là $\mathsf{succ}$, và $\operatorname{proj}^k_i$ là $\lambda x_1 \cdots x_k.\, x_i$. Với một phép hợp $g \circ (f_1, \dots, f_l)$, lấy $\lambda x.\, G (F_1 x) \cdots (F_l x)$, trong đó $x$ thay cho $x_1, \dots, x_k$. Với $h$ cho bởi $h(x, 0) = f(x)$ và $h(x, y + 1) = g(x, y, h(x, y))$, ta lặp trên các cặp, như với hàm đứng trước:
 $$ H = \lambda x y.\, \mathsf{snd}\, \bigl( y\, (\lambda p.\, \mathsf{pair}\, (\mathsf{succ}\, (\mathsf{fst}\, p))\, (G x (\mathsf{fst}\, p) (\mathsf{snd}\, p)))\, (\mathsf{pair}\, c_0 (F x)) \bigr). $$
 Bằng quy nạp theo $y$, phép lặp áp dụng $y$ lần thì β-bằng $\mathsf{pair}\, c_y\, c_{h(x, y)}$, nên $H c_x c_y =_\beta c_{h(x, y)}$. Khi không có $x$ và $h(0) = a$, đặt $c_a$ vào chỗ $F x$.
 
