@@ -5,15 +5,15 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:talg-tensor-algebra
-1. $(x + y)^2 = xx + xy + yx + yy$. The cube is the sum of all $8$ words of length $3$, from $xxx$ to $yyy$, each with the coefficient $1$.
+1. $(x + y)^2 = xx + xy + yx + yy$, and $(x + y)^3$ is the sum of all $8$ words of length $3$.
 2. $T^3(\mathbb{Z}^3)$ has rank $3^3 = 27$. The sum has rank $1 + 3 + 9 + 27 = 40$.
 3. $F(yxy) = E_{21}E_{12}E_{21} = E_{22}E_{21} = E_{21}$, and $F((xy)^5) = E_{11}^5 = E_{11}$.
 :::
 
 ::: answer chk:talg-symmetric
-1. $S^3(\mathbb{Z}^2)$ has rank $\binom{4}{3} = 4$, with the basis $x^3, x^2y, xy^2, y^3$. $S^3(\mathbb{Z}^3)$ has rank $\binom{5}{3} = 10$: the cubes $x^3, y^3, z^3$, the six products such as $x^2y$ and $xz^2$, and $xyz$.
+1. Rank $4$: $x^3, x^2y, xy^2, y^3$. Rank $10$: $x^3, y^3, z^3$, the six such as $x^2y$, and $xyz$.
 2. $(x + y)^3 = x^3 + 3x^2y + 3xy^2 + y^3$. The $8$ words fall into classes of sizes $1, 3, 3, 1$.
-3. As in @ex:talg-sym-z2, $T^k(\mathbb{Z}/3) \cong \mathbb{Z}/3$ for $k \geq 1$, and $I = 0$, since $ae \otimes be = be \otimes ae$. So $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
+3. As in @ex:talg-sym-z2, $I = 0$ and $S(\mathbb{Z}/3) \cong \mathbb{Z}[x]/(3x)$.
 :::
 
 ::: answer chk:talg-exterior
@@ -23,14 +23,14 @@ title: Solutions
 :::
 
 ::: answer chk:talg-determinants
-1. The first determinant is $1 - 6 = -5 = 1$ in $\mathbb{Z}/6$, a unit. The inverse is the adjugate $\begin{bmatrix} 1 & 4 \\ 3 & 1 \end{bmatrix}$. The second determinant is $3$, not a unit, so the second matrix is not invertible.
+1. The first determinant is $-5 = 1$, so the inverse is the adjugate $\begin{bmatrix} 1 & 4 \\ 3 & 1 \end{bmatrix}$. The second determinant is $3$, not a unit.
 2. $\chi_A(x) = \det \begin{bmatrix} x & -1 \\ -t & x \end{bmatrix} = x^2 - t$, and $A^2 = tI$.
 3. $f(e_{i+1}) = e_i$, so $f$ is onto, and $f(e_1) = 0$. The module is not finitely generated.
 :::
 
 ::: answer chk:talg-fitting
 1. $\operatorname{Fitt}_0 = (60)$, $\operatorname{Fitt}_1 = (2)$ and $\operatorname{Fitt}_2 = \mathbb{Z}$. So $d_1 = 2$, $d_2 = 30$, and the group is $\mathbb{Z}/2 \oplus \mathbb{Z}/30$.
-2. $\mathbb{Z}^2$ has no relations, so $\operatorname{Fitt}_0 = \operatorname{Fitt}_1 = 0$ and $\operatorname{Fitt}_2 = \mathbb{Z}$. For $\mathbb{Z} \oplus \mathbb{Z}/5$, the matrix is the column $(0, 5)$, so $\operatorname{Fitt}_0 = 0$, $\operatorname{Fitt}_1 = (5)$ and $\operatorname{Fitt}_2 = \mathbb{Z}$.
+2. $\mathbb{Z}^2$: $0$, $0$, $\mathbb{Z}$. $\mathbb{Z} \oplus \mathbb{Z}/5$, with the column $(0, 5)$: $0$, $(5)$, $\mathbb{Z}$.
 3. $R/(x^2)$: $(x^2)$ and $R$. $R/(x) \oplus R/(x)$: $(x^2)$, $(x)$ and $R$. The ideals $\operatorname{Fitt}_0$ agree, but the annihilators $(x^2)$ and $(x)$ do not.
 :::
 
@@ -43,16 +43,16 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:talg-dimensions
-1. $2^3 = 8$, $\binom{4}{3} = 4$ and $\binom{2}{3} = 0$.
-2. $3^3 = 27$, $\binom{5}{3} = 10$ and $\binom{3}{3} = 1$. The basis of $\Lambda^3(k^3)$ is $e_{123}$. The basis of $S^3(k^3)$ is the list in @chk:talg-symmetric.
+1. $8$, $4$ and $0$.
+2. $27$, $10$ and $1$, with the basis $e_{123}$ of $\Lambda^3(k^3)$.
 :::
 
 ::: solution exr:talg-wedge
-$(e_1 + e_2) \wedge (e_1 - e_2) = -e_1 \wedge e_2 + e_2 \wedge e_1 = -2e_{12}$. Next, $(e_1 + 2e_2) \wedge (3e_1 + 4e_2) = 4e_{12} + 6e_2 \wedge e_1 = -2e_{12}$. The coefficients are $\det \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} = -2$ and $\det \begin{bmatrix} 1 & 3 \\ 2 & 4 \end{bmatrix} = -2$, as in @thm:wedge-basis.
+$(e_1 + e_2) \wedge (e_1 - e_2) = -e_1 \wedge e_2 + e_2 \wedge e_1 = -2e_{12}$. Next, $(e_1 + 2e_2) \wedge (3e_1 + 4e_2) = 4e_{12} + 6e_2 \wedge e_1 = -2e_{12}$. Both coefficients are the determinants of the coordinate matrices.
 :::
 
 ::: solution exr:talg-fitting-z4
-$\mathbb{Z}/4$ has the matrix $(4)$, so $\operatorname{Fitt}_0 = (4)$ and $\operatorname{Fitt}_1 = \mathbb{Z}$. $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ gives $(4)$, $(2)$ and $\mathbb{Z}$. The group $\mathbb{Z}$ has one generator and no relations, so $\operatorname{Fitt}_0 = 0$ and $\operatorname{Fitt}_1 = \mathbb{Z}$. The ideal $\operatorname{Fitt}_1$ tells $\mathbb{Z}/4$ and $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ apart.
+$\mathbb{Z}/4$ has the matrix $(4)$, so $\operatorname{Fitt}_0 = (4)$ and $\operatorname{Fitt}_1 = \mathbb{Z}$. $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ gives $(4)$, $(2)$ and $\mathbb{Z}$. $\mathbb{Z}$ gives $0$ and $\mathbb{Z}$. $\operatorname{Fitt}_1$ tells the first two apart.
 :::
 
 ::: solution exr:talg-wedge-z2z2
@@ -62,7 +62,7 @@ $\mathbb{Z}/4$ has the matrix $(4)$, so $\operatorname{Fitt}_0 = (4)$ and $\oper
 :::
 
 ::: solution exr:talg-sym-sum
-The inclusions of $M$ and $N$ in $M \oplus N$ give homomorphisms $S(M) \to S(M \oplus N)$ and $S(N) \to S(M \oplus N)$ by @thm:talg-polynomials. The target is commutative, so part 3 of @thm:tnsm-algebra gives $\Phi: S(M) \otimes S(N) \to S(M \oplus N)$ with $\Phi(a \otimes b) = ab$. Conversely, $(x, y) \mapsto x \otimes 1 + 1 \otimes y$ is linear into a commutative algebra, so it extends to $\Psi: S(M \oplus N) \to S(M) \otimes S(N)$. Both $\Psi\Phi$ and $\Phi\Psi$ fix a set of generators, so they are the identity. For $M = N = R$ this is $R[x] \otimes R[y] \cong R[x, y]$, as in @ex:tnsm-polynomials.
+The inclusions give $S(M), S(N) \to S(M \oplus N)$ (@thm:talg-polynomials), and @thm:tnsm-algebra gives $\Phi(a \otimes b) = ab$. Conversely, $(x, y) \mapsto x \otimes 1 + 1 \otimes y$ extends to $\Psi$. Both composites fix generators. For $M = N = R$ this is @ex:tnsm-polynomials.
 :::
 
 ::: solution exr:talg-det-z6
@@ -73,16 +73,16 @@ The inclusions of $M$ and $N$ in $M \oplus N$ give homomorphisms $S(M) \to S(M \
 
 ::: solution exr:talg-clifford-split
 1. $T(\mathbb{R}) = \mathbb{R}[x]$, and $J_q$ is generated by the elements $a^2x^2 - a^2$, so $J_q = (x^2 - 1)$.
-2. The map $f(a) = (a, -a)$ has $f(a)^2 = (a^2, a^2) = q(a) \cdot 1$, so it extends to $\Phi: \operatorname{Cl}(\mathbb{R}, x^2) \to \mathbb{R} \times \mathbb{R}$. The image contains $(1, 1)$ and $(1, -1)$, so $\Phi$ is onto. Both sides have dimension $2$, so $\Phi$ is an isomorphism. The idempotents are $(1 + e)/2$ and $(1 - e)/2$, the preimages of $(1, 0)$ and $(0, 1)$.
+2. $f(a) = (a, -a)$ has $f(a)^2 = q(a) \cdot 1$, so it extends to $\Phi$, which is onto, between spaces of dimension $2$. The idempotents are $(1 \pm e)/2$.
 :::
 
 ::: solution exr:talg-presented-symmetric
-Let $\pi: R^n \to M$ send $e_i$ to generator $i$. By @thm:talg-polynomials, $\pi$ gives a homomorphism $R[x_1, \dots, x_n] = S(R^n) \to S(M)$ with $x_i \mapsto \pi(e_i)$. It is onto, and it kills each $\ell_j$, the image of column $j$ of $A$. So it gives $\Phi: R[x]/J \to S(M)$. Conversely, $\pi(v) \mapsto \sum_i v_i x_i + J$ is well defined on $M$, since the columns of $A$ go into $J$. The target is commutative, so it extends to $\Psi: S(M) \to R[x]/J$. Both composites fix the generators. For $\mathbb{Z}/2$ we get $\mathbb{Z}[x]/(2x)$. For $\mathbb{Z} \oplus \mathbb{Z}/3$, with the column $(0, 3)$, we get $\mathbb{Z}[x_1, x_2]/(3x_2)$.
+Let $\pi: R^n \to M$ send $e_i$ to generator $i$. By @thm:talg-polynomials it gives $R[x_1, \dots, x_n] \to S(M)$, which kills each $\ell_j$, so it gives $\Phi: R[x]/J \to S(M)$. Conversely, $\pi(v) \mapsto \sum_i v_i x_i + J$ is well defined, so it extends to $\Psi$. Both composites fix generators. For $\mathbb{Z}/2$ we get $\mathbb{Z}[x]/(2x)$. For $\mathbb{Z} \oplus \mathbb{Z}/3$, with the column $(0, 3)$, we get $\mathbb{Z}[x_1, x_2]/(3x_2)$.
 :::
 
 ::: solution exr:talg-fitting-generators
 1. Let $2a + xb = 0$. Then $x$ divides $2a$, and $x$ is prime in the unique factorization domain $\mathbb{Z}[x]$, so $a = xg$. Then $b = -2g$, and $(a, b) = -g(-x, 2)$.
-2. The presentation matrix is the column $(-x, 2)$. So $\operatorname{Fitt}_0(I) = 0$, $\operatorname{Fitt}_1(I) = (2, x)$ and $\operatorname{Fitt}_2(I) = R$. Since $R/(2, x) \cong \mathbb{Z}/2 \neq 0$, $\operatorname{Fitt}_1(I) \neq R$, so $I$ needs two generators.
+2. With the column $(-x, 2)$: $0$, $(2, x)$ and $R$. Since $R/(2, x) \cong \mathbb{Z}/2$, $\operatorname{Fitt}_1(I) \neq R$, and $I$ needs two generators.
 3. $R/I$ has one generator and the matrix $\begin{bmatrix} 2 & x \end{bmatrix}$. So $\operatorname{Fitt}_0 = (2, x)$ and $\operatorname{Fitt}_1 = R$.
 :::
 
@@ -92,7 +92,7 @@ Let $\pi: R^n \to M$ send $e_i$ to generator $i$. By @thm:talg-polynomials, $\pi
 :::
 
 ::: solution exr:talg-even-clifford
-1. By @eq:talg-blade, $e_S e_T$ is a multiple of $e_{S \triangle T}$, and $|S \triangle T| = |S| + |T| - 2|S \cap T|$ is even when $|S|$ and $|T|$ are. The span contains $1$. The number of even subsets is $2^{n-1}$, since $(1 + 1)^n + (1 - 1)^n$ is twice that number.
+1. By @eq:talg-blade, $e_S e_T$ is a multiple of $e_{S \triangle T}$, and $|S \triangle T| = |S| + |T| - 2|S \cap T|$. There are $2^{n-1}$ even subsets, since $(1 + 1)^n + (1 - 1)^n$ is twice that number.
 2. The basis is $1, e_{12}$, with $e_{12}^2 = -1$. So $a + b e_{12} \mapsto a + bi$ is an isomorphism onto $\mathbb{C}$.
 :::
 
@@ -117,9 +117,9 @@ example (u v : Fin 3 → ℚ) :
 :::
 
 ::: solution exr:talg-annihilator-power
-1. The second inclusion is @prop:talg-fitting-annihilator. The ideal $\operatorname{Ann}(M)^n$ is generated by the products $a_1 \cdots a_n$ with $a_i \in \operatorname{Ann}(M)$. The vectors $a_i e_i$ are relations, so $\operatorname{diag}(a_1, \dots, a_n)$ has its columns in $K$, and its determinant $a_1 \cdots a_n$ lies in $\operatorname{Fitt}_0(M)$.
+1. The second inclusion is @prop:talg-fitting-annihilator. For $a_i \in \operatorname{Ann}(M)$, the columns of $\operatorname{diag}(a_1, \dots, a_n)$ are relations, so $a_1 \cdots a_n \in \operatorname{Fitt}_0(M)$.
 2. $\operatorname{Ann}(M) = (2)$, $\operatorname{Ann}(M)^2 = (4)$ and $\operatorname{Fitt}_0(M) = (4)$. The first inclusion is an equality, and the second is not.
-3. If a prime $P$ contains $\operatorname{Fitt}_0(M)$, it contains $\operatorname{Ann}(M)^n$, so it contains $\operatorname{Ann}(M)$. The converse follows from $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$.
+3. A prime that contains $\operatorname{Ann}(M)^n$ contains $\operatorname{Ann}(M)$. Use part 1.
 :::
 
 ::: solution exr:talg-block-det
@@ -127,7 +127,7 @@ By the transfer: over $\mathbb{Q}$ with $\det A \neq 0$,
 $$ \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} = \begin{bmatrix} A & 0 \\ 0 & I \end{bmatrix} \begin{bmatrix} I & A^{-1}B \\ 0 & D \end{bmatrix} , $$
 and expansion along the first columns gives the determinants $\det A$ and $\det D$. So $g = \det \begin{bmatrix} X & Y \\ 0 & Z \end{bmatrix} - \det X \det Z$, a polynomial in the variable entries, vanishes at each integer point with $\det X \neq 0$. Then $g \cdot \det X$ vanishes at all integer points, so it is $0$. The ring of polynomials is a domain, so $g = 0$.
 
-By @eq:talg-det-top: let $N$ be the block matrix. For $j \leq p$, $Ne_j = Ae_j$ lies in the span of $e_1, \dots, e_p$, and $Ne_1 \wedge \dots \wedge Ne_p = \det A \, e_{1 \dots p}$. For $j > p$, $Ne_j$ is the column $j$ of $D$, moved to the last $s$ places, plus a vector in the span of $e_1, \dots, e_p$. Wedged with $e_{1 \dots p}$, that vector gives $0$. What is left is $\det A \det D\, e_{1 \dots p+s}$.
+By @eq:talg-det-top: for the block matrix $N$, $Ne_1 \wedge \dots \wedge Ne_p = \det A \, e_{1 \dots p}$. For $j > p$, $Ne_j$ is a column of $D$ in the last $s$ places plus a vector in the span of $e_1, \dots, e_p$, which dies in the wedge with $e_{1 \dots p}$. What is left is $\det A \det D\, e_{1 \dots p+s}$.
 :::
 
 ::: solution exr:talg-wedge-rank
@@ -139,7 +139,7 @@ By @eq:talg-det-top: let $N$ be the block matrix. For $j \leq p$, $Ne_j = Ae_j$ 
 ::: solution exr:talg-clifford1878
 1. A generator $e_i$ passes the two other factors of $e_{123}$, so $e_i w = w e_i$, and $w$ is central. By @eq:talg-blade, $w^2 = (-1)^3(-1)^3 = 1$. Then $u_\pm^2 = (1 \pm 2w + 1)/4 = u_\pm$, $u_+ + u_- = 1$ and $u_+ u_- = (1 - w^2)/4 = 0$.
 2. $i^2 = e_{23}^2 = -1$, $j^2 = e_{13}^2 = -1$ and $k^2 = -1$. Also $ij = e_2 e_3 e_3 e_1 = -e_2 e_1 = e_{12} = k$, so $ijk = k^2 = -1$. These rules give @eq:rng-hamilton-rules. So $a + bi + cj + dk \mapsto a + be_{23} + ce_3e_1 + de_{12}$ is a homomorphism $\mathbb{H} \to C^0$. It is bijective, since $1, e_{23}, e_{13}, e_{12}$ is a basis of $C^0$.
-3. The map is a homomorphism, since $u_\pm$ are central idempotents. It is injective, since $x = xu_+ + xu_-$, and onto, since $(au_+, bu_-)$ is the image of $au_+ + bu_-$. The blades of odd size are $\pm$ the even blades times $w$, so $C = C^0 + C^0 w$. Since $wu_\pm = \pm u_\pm$, the map $x \mapsto xu_\pm$ takes $C^0$ onto $Cu_\pm$. So each $Cu_\pm$ has dimension at most $4$, and their dimensions add up to $8$. So $C^0 \to Cu_\pm$ is an isomorphism, and $C \cong \mathbb{H} \times \mathbb{H}$.
+3. Since $u_\pm$ are central idempotents with $u_+ + u_- = 1$, the map is an isomorphism of algebras. The odd blades are $\pm$ the even blades times $w$, and $wu_\pm = \pm u_\pm$, so $x \mapsto xu_\pm$ takes $C^0$ onto $Cu_\pm$. The dimensions are at most $4$ and add up to $8$, so $C^0 \cong Cu_\pm$ and $C \cong \mathbb{H} \times \mathbb{H}$.
 :::
 
 ::: solution exr:talg-fitting1936
