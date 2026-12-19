@@ -65,7 +65,7 @@ ALT = ("Two diagrams of rows of cells. Left: rows 8, 7, 6, 3, 2. The last cells 
        "The two orange cells now sit at the ends of the top two rows, and they form the new slope; the base is the "
        "row of 3.")
 S = 0.24
-BLUE = "#1D4ED8"
+BLUE = "series1"
 
 
 @figure("d11-bij-franklin", size=(FULL, 1.7), panels=2, alt=ALT)
@@ -75,7 +75,7 @@ def franklin(left, right):
             for j in range(x):
                 y = -i * S
                 c.polygon([(j * S, y), (j * S + S, y), (j * S + S, y + S), (j * S, y + S)], color=tint("ink", 0.4),
-                          width=0.3, fill=tint("accent", 0.55) if (i, j) in orange else tint("ink", 0.9))
+                          width=0.3, fill=tint("series2", 0.55) if (i, j) in orange else tint("ink", 0.9))
                 if (i, j) in blue:
                     c.polygon([(j * S + 0.03, y + 0.03), (j * S + S - 0.03, y + 0.03), (j * S + S - 0.03, y + S - 0.03),
                                (j * S + 0.03, y + S - 0.03)], color=BLUE, width=1.1)

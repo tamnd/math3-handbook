@@ -41,7 +41,7 @@ DIST = [q for q, _ in IMG]
 assert DIST == [6, 5, 4, 3, 2] and len(set(DIST)) == len(DIST) and sum(DIST) == 20
 assert inverse(DIST) == ODD
 
-COL = {5: tint("accent", 0.35), 3: "#BFD3F7", 1: tint("ink", 0.8)}
+COL = {5: tint("series2", 0.35), 3: tint("series1", 0.75), 1: tint("ink", 0.8)}
 ALT = ("Left: ten rows of cells, of lengths 5, 3, 3, 3, 1, 1, 1, 1, 1, 1, with a colour for each length. Right: "
        "five rows of lengths 6, 5, 4, 3, 2. The rows 4 and 2 are made of ones, the rows 6 and 3 of threes, and the "
        "row 5 is the single five. Thin lines inside a row show the parts that were merged.")
