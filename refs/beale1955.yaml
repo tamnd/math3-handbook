@@ -1,0 +1,12 @@
+key: beale1955
+type: article
+authors: [E. M. L. Beale]
+title: Cycling in the dual simplex algorithm
+journal: Naval Research Logistics Quarterly
+volume: 2
+number: 4
+year: 1955
+pages: 269-275
+doi: 10.1002/nav.3800020406
+open: false
+note: A small linear program on which the simplex method with the rule of the most negative reduced cost returns to its first basis after six degenerate pivots.

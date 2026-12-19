@@ -1,0 +1,12 @@
+key: bartels1969
+type: article
+authors: [Richard H. Bartels, Gene H. Golub]
+title: The simplex method of linear programming using LU decomposition
+journal: Communications of the ACM
+volume: 12
+number: 5
+year: 1969
+pages: 266-268
+doi: 10.1145/362946.362974
+open: false
+note: Keeps an LU factorization of the basis matrix and updates it with partial pivoting after each exchange of a column, in place of the product form of the inverse, for numerical stability.

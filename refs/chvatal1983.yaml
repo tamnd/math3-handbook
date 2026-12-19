@@ -1,0 +1,10 @@
+key: chvatal1983
+type: book
+authors: [Vašek Chvátal]
+title: Linear Programming
+publisher: W. H. Freeman
+address: New York
+year: 1983
+isbn: 978-0-7167-1587-0
+open: false
+note: A textbook of linear programming built on the dictionary form of the simplex method. Chapter 3 treats degeneracy and cycling, and Chapter 4 the Klee-Minty problems in the form used here.

@@ -1,0 +1,12 @@
+key: khachiyan1979
+type: article
+authors: [L. G. Khachiyan]
+title: A polynomial algorithm in linear programming
+journal: Doklady Akademii Nauk SSSR
+volume: 244
+number: 5
+year: 1979
+pages: 1093-1096
+url: https://www.mathnet.ru/eng/dan42319
+open: false
+note: In Russian. Shows with the ellipsoid method that a linear program with integer data can be solved in time polynomial in the length of the data.

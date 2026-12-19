@@ -1,0 +1,11 @@
+key: gale1951
+type: chapter
+authors: [David Gale, Harold W. Kuhn, Albert W. Tucker]
+title: Linear programming and the theory of games
+booktitle: Activity Analysis of Production and Allocation, edited by T. C. Koopmans
+publisher: Wiley
+address: New York
+year: 1951
+pages: 317-329
+open: true
+note: Chapter XIX of Cowles Commission Monograph 13. Proves the duality theorem of linear programming from the lemma of Farkas, and relates the dual pair to matrix games.
