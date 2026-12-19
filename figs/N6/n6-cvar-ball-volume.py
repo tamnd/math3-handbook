@@ -28,7 +28,7 @@ ALT = ("A graph against the dimension n from 1 to 20 with two rows of dots. The 
 
 @figure("n6-cvar-ball-volume", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def ball(c):
-    c.axes(0, 20.5, 0, 35, xlabel="n", ylabel="", xticks=[5, 7, 10, 15, 20], yticks=[5, 10, 20, 30], over=0.6)
+    c.axes(0, 20.5, 0, 35, xlabel="n", ylabel=r"\omega_n, \ n \, \omega_n", xticks=[5, 7, 10, 15, 20], yticks=[5, 10, 20, 30], over=0.6)
     c.path([(n, W[n]) for n in NS], color="series1", width=0.7)
     c.path([(n, n * W[n]) for n in NS], color="series2", width=0.7)
     for n in NS:

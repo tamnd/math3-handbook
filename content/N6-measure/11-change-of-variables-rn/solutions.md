@@ -12,8 +12,8 @@ title: Solutions
 
 ::: answer chk:cvar-cubes
 1. $D\varphi(x, y) = \begin{pmatrix} 2x & -2y \\ 2y & 2x \end{pmatrix}$, so $\det D\varphi(1, 0.5) = 5$, and the parallelogram has the area $5 \cdot 0.16 = 0.8$.
-2. No, since $|\psi(x) - \psi(0)| / |x| = |x|^{-1/2}$ is not bounded. But $\psi$ is Lipschitz on each set $\{ |x| \ge \frac1k \}$, so it still carries null sets to null sets.
-3. $\det D\varphi(x, y) = 2y$, so the critical points form the line $y = 0$, and the critical values form the line $\{ (x, 0) \}$, a null set.
+2. No, since $|\psi(x) - \psi(0)| / |x| = |x|^{-1/2}$ is not bounded. But $\psi$ is Lipschitz on each set $\{ |x| \ge \frac1k \}$, and these sets cover $\mathbb{R} \setminus \{0\}$. The image $\psi(\{0\})$ is a point, so it is null too. So $\psi$ still carries null sets to null sets.
+3. $\det D\varphi(x, y) = 4x^2 + 4y^2$, which is $0$ only at $(0, 0)$. So $(0, 0)$ is the only critical point, and $0 = \varphi(0, 0)$ is the only critical value.
 :::
 
 ::: answer chk:cvar-theorem
@@ -29,9 +29,9 @@ title: Solutions
 :::
 
 ::: answer chk:cvar-gaussian
-1. $\omega_7 = \frac{2\pi}{7} \cdot \frac{8\pi^2}{15} = \frac{16\pi^3}{105} \approx 4.725$.
-2. $\pi^{3/2}$.
-3. $(\frac12)^{10} = \frac{1}{1024}$, about $0.001$.
+1. $\sigma(S^3) = 2\pi^2 / \Gamma(2) = 2\pi^2$.
+2. $\pi^{3/2}$, by @prop:cvar-gaussian.
+3. $q_3(r)$ is a constant times $r^2 e^{-r^2/2}$, with the derivative a constant times $(2r - r^3) e^{-r^2/2}$. So $q_3$ is largest at $r = \sqrt2$.
 :::
 
 ::: answer chk:cvar-link-p1
@@ -46,12 +46,8 @@ title: Solutions
 The determinants are $3 \cdot 2 - 1 = 5$, $4 - 4 = 0$ and $0 + 6 = 6$, so by @thm:cvar-linear the areas are $5$, $0$ and $6$.
 :::
 
-::: solution exr:cvar-polar-jacobian
-$\det DP = \cos\theta \cdot r \cos\theta - (-r \sin\theta) \sin\theta = r$. For the spherical map, expand the determinant along the last row $(\cos\phi, 0, -r \sin\phi)$. The result is $-r^2 \sin\phi$, so $|\det| = r^2 \sin\phi$ for $0 < \phi < \pi$.
-:::
-
-::: solution exr:cvar-gaussian-disc
-By @eq:cvar-polar-plane the integral is $2\pi \int_0^R e^{-r^2} r \, dr = \pi (1 - e^{-R^2})$, which tends to $\pi$.
+::: solution exr:cvar-image-ball
+By @thm:cvar-linear, $m(T(B(0, 1))) = 2 \omega_3 = \frac{8\pi}{3}$. Since $\det T^{-1} = -\frac12$, $m(T^{-1}(B(0, 1))) = \frac{2\pi}{3}$.
 :::
 
 ::: solution exr:cvar-ellipsoid
@@ -68,16 +64,12 @@ $$ f(z) = \frac{2}{2\pi} \int_0^\infty e^{-(1 + z^2) y^2 / 2} \, y \, dy = \frac
 the Cauchy density.
 :::
 
-::: solution exr:cvar-ball-four
-$e^{-|x|^2}$ is radial, and $\int_0^\infty e^{-r^2} r^3 \, dr = \frac12 \int_0^\infty t e^{-t} \, dt = \frac12$ with $t = r^2$. So $\pi^2 = 4 \omega_4 \cdot \frac12$, and $\omega_4 = \frac{\pi^2}{2}$.
-:::
-
 ::: solution exr:cvar-cantor-image
 $c$ is continuous and increasing with $c(0) = 0$ and $c(1) = 1$, so $c([0, 1]) = [0, 1]$. A point $x \notin K$ lies in a removed interval $(a, b)$ with $a \in K$, and $c$ is constant on $[a, b]$, so $c(x) = c(a)$. So $c(K) = [0, 1]$, although $m(K) = 0$. This does not contradict @thm:cvar-lipschitz-null: it shows that $c$ is not Lipschitz.
 :::
 
-::: solution exr:cvar-gaussian-matrix
-By the spectral theorem $A = B^2$ for a symmetric positive definite $B$, and $\det B = \sqrt{\det A}$. Then $x \cdot Ax = |Bx|^2$. Apply @eq:cvar-cov to the linear map $B$ and $f(y) = e^{-|y|^2}$: $\pi^{n/2} = \int e^{-|Bx|^2} \det B \, dm(x)$. Divide by $\det B$.
+::: solution exr:cvar-gaussian-moments
+The function is radial, so by @eq:cvar-radial the integral is $n \omega_n \int_0^\infty r^{n - 1 + k} e^{-r^2} \, dr$. Near $0$ the factor $e^{-r^2}$ is close to $1$, so the integral is infinite when $n - 1 + k \le -1$, that is $k \le -n$. For $k > -n$, put $t = r^2$ as in the proof of @prop:cvar-sphere-area. The integral is $\frac12 \Gamma(\frac{n + k}{2})$, and $n \omega_n = 2\pi^{n/2} / \Gamma(\frac n2)$ gives the formula. For $n = 3$ and $k = -1$ it is $\pi^{3/2} \Gamma(1) / \Gamma(\frac32) = \pi^{3/2} / (\frac12 \sqrt\pi) = 2\pi$.
 :::
 
 ::: solution exr:cvar-lower-dimension
@@ -117,7 +109,7 @@ The `#check` prints the theorem for a measurable set `s` and a map `f` that is o
 :::
 
 ::: solution exr:cvar-fold
-$\det D\varphi = 2y$, so the critical values form the line $\{ (x, 0) \}$. $\varphi(E) = [0, 1]^2$ has the measure $1$, but $\int_E 2|y| \, dm = 2$. Each point $(x, v)$ with $v > 0$ has the two preimages $(x, \pm\sqrt{v})$, so the integral counts $\varphi(E)$ twice.
+$\varphi(E) = [0, 1]^2$ has the measure $1$, but $\int_E 2|y| \, dm = 2$. Let $E^+ = [0, 1] \times (0, 1]$ and $E^- = [0, 1] \times [-1, 0)$. On the open set $\{ y > 0 \}$ the map $\varphi$ is a $C^1$ diffeomorphism onto $\{ v > 0 \}$, with the inverse $(u, v) \mapsto (u, \sqrt v)$, and the same holds on $\{ y < 0 \}$ with $-\sqrt v$. By @thm:cvar-change-of-variables, $m(\varphi(E^+)) = \int_{E^+} |\det D\varphi| \, dm = 1$, and the same for $E^-$. Both images are $[0, 1] \times (0, 1]$. So $N = \mathbf{1}_{\varphi(E^+)} + \mathbf{1}_{\varphi(E^-)}$ outside the null line $\{ v = 0 \}$, and $\int N \, dm = 2 = \int_E |\det D\varphi| \, dm$. The integral counts each point of $\varphi(E)$ as often as it is hit.
 :::
 
 ::: solution exr:cvar-injective
@@ -132,8 +124,10 @@ $$ \mathbb{P}(|X| \in I, \ X / |X| \in A) = (2\pi)^{-n/2} \, \sigma(A) \int_I e^
 This is a product of a function of $A$ and a function of $I$, so $|X|$ and $X / |X|$ are independent. With $I = (0, \infty)$ it is $c \, \sigma(A)$, and $A = S^{n-1}$ gives $c = 1 / \sigma(S^{n-1})$.
 :::
 
-::: solution exr:cvar-ball-recursion
-Write $x = (y, t)$ with $y \in \mathbb{R}^{n-1}$. The section of the ball at $t \in (-1, 1)$ is the ball of radius $\sqrt{1 - t^2}$ in $\mathbb{R}^{n-1}$, of measure $(1 - t^2)^{(n-1)/2} \omega_{n-1}$ by @prop:omeas-dilation. Tonelli's theorem gives the formula. For $n = 3$: $\omega_3 = \pi \int_{-1}^1 (1 - t^2) \, dt = \frac{4\pi}{3}$.
+::: solution exr:cvar-sphere-moments
+For a linear $R$ that keeps lengths, $\int g \circ R \, d\sigma = \int g \, d\sigma$ for indicators $g$, and so for every integrable $g$. For $i \ne j$, the reflection that changes the sign of $\xi_i$ turns $\xi_i \xi_j$ into $-\xi_i \xi_j$, so the integral is $0$. Swaps of two coordinates show that the integrals of the $\xi_i^2$ are equal. Their sum is $\int_{S^{n-1}} |\xi|^2 \, d\sigma = \sigma(S^{n-1}) = n \omega_n$, so each is $\omega_n$. By @eq:cvar-polar,
+$$ \int_{B(0, 1)} x_1^2 \, dm = \int_0^1 \Big( \int_{S^{n-1}} r^2 \xi_1^2 \, d\sigma \Big) r^{n-1} \, dr = \omega_n \int_0^1 r^{n+1} \, dr = \frac{\omega_n}{n + 2} . $$
+For $n = 1$ this is $\frac23 = \int_{-1}^1 x^2 \, dx$, and for $n = 2$ it is $\frac{\pi}{4} = \int_0^1 \int_0^{2\pi} r^2 \cos^2\theta \, d\theta \, r \, dr$.
 :::
 
 ::: solution exr:cvar-jacobi1841

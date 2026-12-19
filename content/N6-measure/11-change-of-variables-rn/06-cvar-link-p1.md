@@ -14,7 +14,7 @@ $$ g(y) = f(\varphi^{-1}(y)) \, |\det D\varphi^{-1}(y)| \quad (y \in V) , \qquad
 :::
 
 ::: proof
-Let $\psi = \varphi^{-1}$ and let $B$ be a Borel set. Then $\mathbb{P}(Y \in B) = \mathbb{P}(X \in \psi(B \cap V)) = \int_U f \, \mathbf{1}_{\psi(B \cap V)} \, dm$. Apply @eq:cvar-cov to the diffeomorphism $\psi : V \to U$. Since $\mathbf{1}_{\psi(B \cap V)} \circ \psi = \mathbf{1}_{B \cap V}$, the integral is $\int_{B \cap V} (f \circ \psi) |\det D\psi| \, dm = \int_B g \, dm$.
+Since $f = 0$ outside $U$, $\mathbb{P}(X \notin U) = 0$. So $X \in U$ almost surely, and $Y = \varphi(X)$ is defined almost surely. Let $\psi = \varphi^{-1}$ and let $B$ be a Borel set. Then $\mathbb{P}(Y \in B) = \mathbb{P}(X \in \psi(B \cap V)) = \int_U f \, \mathbf{1}_{\psi(B \cap V)} \, dm$. Apply @eq:cvar-cov to the diffeomorphism $\psi : V \to U$. Since $\mathbf{1}_{\psi(B \cap V)} \circ \psi = \mathbf{1}_{B \cap V}$, the integral is $\int_{B \cap V} (f \circ \psi) |\det D\psi| \, dm = \int_B g \, dm$.
 :::
 
 Let $X$ and $Y$ be [[independent-random-variables|independent]] with densities $f_X$ and $f_Y$. The vector $(X, Y)$ has the density $f_X(x) f_Y(y)$ by @thm:independence-product-density. The linear map $\varphi(x, y) = (x + y, y)$ has $\det D\varphi = 1$ and the inverse $(s, y) \mapsto (s - y, y)$. So $(X + Y, Y)$ has the density $f_X(s - y) f_Y(y)$, and by Tonelli's theorem $X + Y$ has the density
@@ -36,7 +36,7 @@ The density of $(U_1, U_2)$ is $1$ on $(0, 1)^2$. By @prop:cvar-density, $(X, Y)
 @fig:cvar-box-muller shows the map on $300$ points.
 
 ::: figure fig:cvar-box-muller {fig=n6-cvar-box-muller width=0.9}
-Left: $300$ points $(u_1, u_2)$, uniform in the unit square, with the lines $u_1 = \frac12$ and $u_2 = \frac14$. Right: their images under the Box-Muller map. The line $u_1 = \frac12$ goes to the circle of radius $\sqrt{2 \ln 2} \approx 1.18$, and the line $u_2 = \frac14$ to the positive $y$ axis. The points with $u_1 > \frac12$ land inside the circle.
+Left: $300$ points $(u_1, u_2)$, uniform in the unit square, with the lines $u_1 = \frac12$ and $u_2 = \frac18$. Right: their images under the Box-Muller map. The line $u_1 = \frac12$ goes to the circle of radius $\sqrt{2 \ln 2} \approx 1.18$, and the line $u_2 = \frac18$ to the half line $y = x > 0$. The points with $u_1 > \frac12$ land inside the circle.
 :::
 
 ::: check chk:cvar-link-p1

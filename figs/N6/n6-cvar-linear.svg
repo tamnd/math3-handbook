@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.94pt" height="122.89pt" viewBox="0 0 321.94 122.89">
 <!-- figure n6-cvar-linear from figs/N6/n6-cvar-linear.py, function linear; fig:cvar-linear -->
-<metadata id="m3-figure">{"name": "n6-cvar-linear", "source": "figs/N6/n6-cvar-linear.py", "function": "linear", "labels": ["fig:cvar-linear"], "sha256": "452e4f39bf7503bccd48de950291ea4f45b33b38820892294ea63be9bc4fd904", "alt": "Two panels, each with the unit square drawn in outline. Left: its image under a shear, a parallelogram leaning to the right with corners (0, 0), (1, 0), (2, 1) and (1, 1), area 1. Right: its image under a scaling, a rectangle 2 wide and 1.5 high, area 3."}</metadata>
+<metadata id="m3-figure">{"name": "n6-cvar-linear", "source": "figs/N6/n6-cvar-linear.py", "function": "linear", "labels": ["fig:cvar-linear"], "sha256": "3f313cae38af22adcd9b6f3a6b22481667ce2b9f85fa3ec0ef0402ba9858abaa", "alt": "Two panels, each with the unit square drawn in outline. Left: its image under a shear, a parallelogram leaning to the right with corners (0, 0), (1, 0), (2, 1) and (1, 1), area 1. Right: its image under a scaling, a rectangle 2 wide and 1.5 high, area 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,15 +112,15 @@
 <use xlink:href="#glyph-1-0" x="3.598" y="49.046"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="48.731" y="70.242"/>
-<use xlink:href="#glyph-2-1" x="52.825" y="70.242"/>
+<use xlink:href="#glyph-2-0" x="61.277" y="56.845"/>
+<use xlink:href="#glyph-2-1" x="65.371" y="56.845"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="56.095" y="70.242"/>
-<use xlink:href="#glyph-2-0" x="60.099" y="70.242"/>
+<use xlink:href="#glyph-2-2" x="68.641" y="56.845"/>
+<use xlink:href="#glyph-2-0" x="72.645" y="56.845"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="66.424" y="70.242"/>
+<use xlink:href="#glyph-0-2" x="78.97" y="56.845"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="24.597" y="115.341"/>
@@ -181,15 +181,15 @@
 <use xlink:href="#glyph-1-0" x="201.424" y="49.046"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="246.556" y="59.8"/>
-<use xlink:href="#glyph-2-1" x="250.65" y="59.8"/>
+<use xlink:href="#glyph-2-0" x="261.199" y="38.87"/>
+<use xlink:href="#glyph-2-1" x="265.293" y="38.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="253.92" y="59.8"/>
-<use xlink:href="#glyph-2-0" x="257.925" y="59.8"/>
+<use xlink:href="#glyph-2-2" x="268.562" y="38.87"/>
+<use xlink:href="#glyph-2-0" x="272.567" y="38.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="264.249" y="59.8"/>
+<use xlink:href="#glyph-0-5" x="278.891" y="38.87"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="217.165" y="115.341"/>

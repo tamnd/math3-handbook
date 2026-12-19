@@ -6,12 +6,8 @@ title: Exercises
 Find the area of the image of $[0, 1]^2$ under the matrices $\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$, $\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$ and $\begin{pmatrix} 0 & 2 \\ -3 & 0 \end{pmatrix}$.
 :::
 
-::: exercise exr:cvar-polar-jacobian {level=1}
-Find $\det DP$ for $P(r, \theta) = (r \cos\theta, r \sin\theta)$, and for the spherical map $(r, \theta, \phi) \mapsto (r \sin\phi \cos\theta, r \sin\phi \sin\theta, r \cos\phi)$ of $\mathbb{R}^3$.
-:::
-
-::: exercise exr:cvar-gaussian-disc {level=1}
-Find $\int e^{-(x^2 + y^2)} \, dm$ over the disc $\{ x^2 + y^2 < R^2 \}$, and its limit as $R \to \infty$.
+::: exercise exr:cvar-image-ball {level=1}
+Let $T : \mathbb{R}^3 \to \mathbb{R}^3$ be linear with $\det T = -2$. Find $m(T(B(0, 1)))$ and $m(T^{-1}(B(0, 1)))$.
 :::
 
 ::: exercise exr:cvar-ellipsoid {level=2}
@@ -26,16 +22,12 @@ For which $a$ is $|x|^{-a}$ integrable on the unit ball of $\mathbb{R}^3$? Find 
 Let $X$ and $Y$ be independent and standard normal. Find the density of $X / Y$.
 :::
 
-::: exercise exr:cvar-ball-four {level=2}
-Find the volume of the unit ball of $\mathbb{R}^4$ from @eq:cvar-radial and @prop:cvar-gaussian, with no gamma function.
-:::
-
 ::: exercise exr:cvar-cantor-image {level=2}
 Let $c$ be the Cantor function and $K$ the Cantor set (@prop:ldiff-cantor). Show that $c(K) = [0, 1]$. Why does this not contradict @thm:cvar-lipschitz-null?
 :::
 
-::: exercise exr:cvar-gaussian-matrix {level=2}
-Let $A$ be a symmetric positive definite $n \times n$ matrix. Show that $\int_{\mathbb{R}^n} e^{-x \cdot Ax} \, dm(x) = \pi^{n/2} / \sqrt{\det A}$.
+::: exercise exr:cvar-gaussian-moments {level=2}
+Let $k \in \mathbb{R}$. Show that $\int_{\mathbb{R}^n} |x|^k e^{-|x|^2} \, dm(x) = \pi^{n/2} \, \Gamma(\frac{n + k}{2}) / \Gamma(\frac n2)$ when $k > -n$, and that the integral is infinite when $k \le -n$. Find it for $n = 3$ and $k = -1$.
 :::
 
 ::: exercise exr:cvar-lower-dimension {level=2}
@@ -51,7 +43,7 @@ In Lean with Mathlib, prove $\int f(2x) \, dx = \frac12 \int f(x) \, dx$ for $f 
 :::
 
 ::: exercise exr:cvar-fold {level=3}
-Let $\varphi(x, y) = (x, y^2)$ and $E = [0, 1] \times [-1, 1]$. Find the critical values of $\varphi$, and compare $m(\varphi(E))$ with $\int_E |\det D\varphi| \, dm$. Explain the factor.
+Let $\varphi(x, y) = (x, y^2)$ be the fold of @ex:cvar-fold, and let $E = [0, 1] \times [-1, 1]$. Compare $m(\varphi(E))$ with $\int_E |\det D\varphi| \, dm$. Then show that $\int_E |\det D\varphi| \, dm = \int_{\mathbb{R}^2} N \, dm$, where $N(u, v)$ is the number of points of $E$ that $\varphi$ maps to $(u, v)$.
 :::
 
 ::: exercise exr:cvar-injective {level=3}
@@ -62,8 +54,8 @@ Let $\varphi : U \to \mathbb{R}^n$ be $C^1$ and one-to-one on an open set $U$. S
 Let $X$ have the density $(2\pi)^{-n/2} e^{-|x|^2/2}$ on $\mathbb{R}^n$. Show that $\mathbb{P}(X / |X| \in A) = \sigma(A) / \sigma(S^{n-1})$ for Borel sets $A \subseteq S^{n-1}$, and that $|X|$ and $X / |X|$ are independent.
 :::
 
-::: exercise exr:cvar-ball-recursion {level=3}
-Show by Tonelli's theorem that $\omega_n = \omega_{n-1} \int_{-1}^{1} (1 - t^2)^{(n-1)/2} \, dt$. Find $\omega_3$ from $\omega_2$.
+::: exercise exr:cvar-sphere-moments {level=3}
+Use the rotation invariance of $\sigma$ (@thm:cvar-polar) to show that $\int_{S^{n-1}} \xi_i \xi_j \, d\sigma(\xi)$ is $0$ for $i \ne j$ and $\omega_n$ for $i = j$. Then show that $\int_{B(0, 1)} x_1^2 \, dm(x) = \frac{\omega_n}{n + 2}$, and check this for $n = 1$ and $n = 2$.
 :::
 
 ::: exercise exr:cvar-jacobi1841 {level=4 source=jacobi1841}

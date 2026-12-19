@@ -60,7 +60,7 @@ def opening(a, b):
         a.segment((0.5 + t, 0), (0.5 + t, 1), color="ink", width=0.6)
         a.segment((0.5, t), (1.5, t), color="ink", width=0.6)
     a.caption = r"$Q$ and a small square"
-    b.axes(-0.8, 2.3, 0, 3.1, xlabel="u", ylabel="v", xticks=[1, 2], yticks=[1, 2, 3], over=0.15)
+    b.axes(-0.8, 2.3, 0, 3.5, xlabel="u", ylabel="v", xticks=[1, 2], yticks=[3], over=0.15)
     img = edge((x0, y0), (x1, y0)) + edge((x1, y0), (x1, y1)) + edge((x1, y1), (x0, y1)) + edge((x0, y1), (x0, y0))
     b.region(img, color="accent", k=0.5)
     for i in range(6):

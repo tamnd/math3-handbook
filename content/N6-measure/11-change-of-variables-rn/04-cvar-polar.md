@@ -4,19 +4,25 @@ title: Polar coordinates and the sphere
 
 In the plane, the map $P(r, \theta) = (r \cos\theta, r \sin\theta)$ is a $C^1$ diffeomorphism of $(0, \infty) \times (0, 2\pi)$ onto the plane without the half line $\{ (x, 0) : x \ge 0 \}$, and $\det DP(r, \theta) = r$. @fig:cvar-polar shows a cell and its image. The half line is a null set, so @thm:cvar-change-of-variables and Tonelli's theorem give
 $$ \int_{\mathbb{R}^2} f \, dm = \int_0^\infty \int_0^{2\pi} f(r \cos\theta, r \sin\theta) \, d\theta \; r \, dr $$ {#eq:cvar-polar-plane}
-for every measurable $f \ge 0$ and every integrable $f$ on $\mathbb{R}^2$.
+for every measurable $f \ge 0$ and every integrable $f$ on $\mathbb{R}^2$. N2 proved this formula for continuous functions on regions between two polar curves (@thm:polar-integral), and the formula in spherical coordinates in $\mathbb{R}^3$ (@thm:spherical-integral). Here $f$ can be any measurable function, and the next theorem does the same in every dimension $n$.
 
 ::: figure fig:cvar-polar {fig=n6-cvar-polar width=0.9}
 Left: a grid in the $(r, \theta)$ plane and the cell $W = [2, 2.5] \times [\frac{\pi}{4}, \frac{\pi}{3}]$, of area $0.5 \cdot \frac{\pi}{12} \approx 0.131$. Right: the images under $P(r, \theta) = (r \cos\theta, r \sin\theta)$. The sector $P(W)$ has the area $\frac{2.5^2 - 2^2}{2} \cdot \frac{\pi}{12} \approx 0.295$, which is the area of $W$ times the middle radius $2.25$.
 :::
 
-In $\mathbb{R}^n$ we use the unit sphere $S^{n-1} = \{ \xi \in \mathbb{R}^n : |\xi| = 1 \}$, with its Borel sets, and we write $\omega_n = m(B(0, 1))$ for the volume of the unit ball. Each $x \ne 0$ is $x = r\xi$ with $r = |x| > 0$ and $\xi = x / |x| \in S^{n-1}$. The cone over $A \subseteq S^{n-1}$ is $C_A = \{ r\xi : 0 < r < 1, \ \xi \in A \}$.
+In $\mathbb{R}^n$ we use the unit sphere $S^{n-1} = \{ \xi \in \mathbb{R}^n : |\xi| = 1 \}$, with its Borel sets. We write $\omega_n = m(B(0, 1))$ for the [[unit-ball-volume|volume of the unit ball]], which N2 computed with a recursion (@thm:volume-ball). By @prop:omeas-jordan the Lebesgue measure of the ball is its Jordan content. Each $x \ne 0$ is $x = r\xi$ with $r = |x| > 0$ and $\xi = x / |x| \in S^{n-1}$. The cone over $A \subseteq S^{n-1}$ is $C_A = \{ r\xi : 0 < r < 1, \ \xi \in A \}$.
+
+::: example ex:cvar-sector (Arcs and sectors)
+In the plane, let $A$ be the arc of the unit circle with the angles in $(0, \theta)$, where $0 < \theta \le 2\pi$. Its length is $\theta$. The cone $C_A$ is the open sector of radius $1$ and angle $\theta$, and @eq:cvar-polar-plane gives $m(C_A) = \int_0^1 \theta \, r \, dr = \frac{\theta}{2}$. So the length of $A$ is $2 \, m(C_A)$.
+:::
+
+In $\mathbb{R}^n$ the factor $2$ becomes $n$, as N2 found with thin shells (@rem:cov-sphere-area).
 
 ::: definition def:cvar-surface-measure (Surface measure)
 The **surface measure** on $S^{n-1}$ is $\sigma(A) = n \, m(C_A)$ for the Borel sets $A \subseteq S^{n-1}$.
 :::
 
-The map $x \mapsto (|x|, x / |x|)$ is continuous, so $C_A$ is a Borel set. Disjoint sets $A$ have disjoint cones, so $\sigma$ is a measure, and $\sigma(S^{n-1}) = n \, m(B(0, 1) \setminus \{0\}) = n \omega_n$. For $n = 2$ the cone over an arc of length $\theta$ is a sector of area $\frac{\theta}{2}$, so $\sigma$ is the length of arcs.
+The map $x \mapsto (|x|, x / |x|)$ is continuous, so $C_A$ is a Borel set. Disjoint sets $A$ have disjoint cones, so $\sigma$ is a measure, and $\sigma(S^{n-1}) = n \, m(B(0, 1) \setminus \{0\}) = n \omega_n$. For $n = 2$, @ex:cvar-sector shows that $\sigma$ is the length of arcs.
 
 The next theorem, **integration in polar coordinates**, splits an integral over $\mathbb{R}^n$ into an integral over the radius and an integral over the sphere.
 
@@ -27,6 +33,8 @@ The same holds for every integrable Borel $f$. The measure $\sigma$ is invariant
 :::
 
 ::: proof
+The plan has three steps. Write $m$ as an image measure on $(0, \infty) \times S^{n-1}$. Show that it equals a product measure, by a check on the sets $[a, b) \times A$ and the uniqueness of measures. Then apply Tonelli's theorem to the product.
+
 Let $\Pi(x) = (|x|, x / |x|)$ on $\mathbb{R}^n \setminus \{0\}$, a homeomorphism onto $(0, \infty) \times S^{n-1}$ with the inverse $(r, \xi) \mapsto r\xi$. Let $\mathcal{A}$ be the product of the Borel σ-algebras of $(0, \infty)$ and $S^{n-1}$. Since $\Pi$ is continuous, the image measure $\mu = \Pi_* m$ is defined on $\mathcal{A}$ (@def:mfn-image). Let $\rho$ be the measure on $(0, \infty)$ with $\rho(I) = \int_I r^{n-1} \, dr$.
 
 For $0 < a < b$ and a Borel set $A \subseteq S^{n-1}$, the set $\Pi^{-1}([a, b) \times A)$ is $b C_A \setminus a C_A$. By @prop:omeas-dilation,

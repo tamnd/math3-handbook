@@ -14,6 +14,8 @@ $$ \int_V f \, dm = \int_U (f \circ \varphi) \, |\det D\varphi| \, dm . $$ {#eq:
 :::
 
 ::: proof
+The plan has four steps. The measure $E \mapsto m(\varphi(E))$ has a density $g$. Small cubes and @prop:cvar-cube-image give $g \le |\det D\varphi|$. Monotone convergence carries the inequality to functions. The same inequality for $\varphi^{-1}$ gives equality.
+
 *A measure.* For measurable $E \subseteq U$ put $\nu(E) = m(\varphi(E))$, which is defined by @cor:cvar-c1-measurable. Since $\varphi$ is one-to-one, $\nu$ is a measure. If $m(E) = 0$, then $\nu(E) = 0$, so $\nu \ll m$. A compact set $K \subseteq U$ has the compact image $\varphi(K)$, so $\nu(K) < \infty$, and $U$ is a countable union of compact sets. So $\nu$ is σ-finite, and by @thm:radn-radon-nikodym there is a measurable $g : U \to [0, \infty)$ with $\nu(E) = \int_E g \, dm$ for every measurable $E \subseteq U$.
 
 *The density is at most $|\det D\varphi|$.* Let $K \subseteq U$ be compact. Then $g \mathbf{1}_K$ is integrable on $\mathbb{R}^n$, since $\nu(K) < \infty$, and by @thm:ldiff-lebesgue-differentiation almost every point is a Lebesgue point of it. The interiors of countably many such sets $K$ cover $U$, and for $x$ inside $K$ the small cubes about $x$ lie in $K$. The cubes $Q(x, s)$ lie in the balls $B(x, \sqrt{n} s)$ and fill a fixed part of them, so they shrink nicely to $x$ as $s \to 0$ (@def:ldiff-shrink-nicely). So by @prop:ldiff-nicely and @prop:cvar-cube-image, for almost every $x \in U$ and every $\varepsilon > 0$,
@@ -28,7 +30,7 @@ $$ \int_U (f \circ \varphi) |\det D\varphi| \, dm \le \int_V (h \circ \psi) |\de
 So @eq:cvar-cov holds for $f \ge 0$, and part 1 is the case $f = \mathbf{1}_{\varphi(E)}$. For part 3, apply part 2 to $|f|$, $f^+$ and $f^-$.
 :::
 
-For $f$ continuous on a compact Jordan measurable set, both sides are Riemann integrals, and they agree with the Lebesgue integrals. So @thm:cvar-change-of-variables contains @thm:change-of-variables of N2. The density $g$ in the proof is the Radon-Nikodym derivative $\frac{d\nu}{dm}$, and the proof shows that $\frac{d\nu}{dm} = |\det D\varphi|$.
+For $f$ continuous on a compact Jordan measurable set $D$, both sides are Riemann integrals. The Riemann integral over $D$ is the integral of $f \mathbf{1}_D$ over a box. The proof of @thm:lint-riemann works for boxes in $\mathbb{R}^n$, and with @prop:omeas-jordan it shows that these Riemann integrals agree with the Lebesgue integrals. So @thm:cvar-change-of-variables contains @thm:change-of-variables of N2. The density $g$ in the proof is the Radon-Nikodym derivative $\frac{d\nu}{dm}$, and the proof shows that $\frac{d\nu}{dm} = |\det D\varphi|$.
 
 ::: example ex:cvar-square-map
 For the map $\varphi(x, y) = (x^2 - y^2, 2xy)$ we have $\det D\varphi(x, y) = 4(x^2 + y^2)$. It is one-to-one on $\{ x > 0 \}$. So for $Q = [0.5, 1.5] \times [0, 1]$,

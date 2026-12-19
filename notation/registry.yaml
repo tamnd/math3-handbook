@@ -336,6 +336,8 @@ symbols:
         scope: C1/11-multistep-methods
       - scope: G2/03-space-isometries
         meaning: the cyclic group C_n of the rotations of space by the multiples of 2 pi/n about one axis
+      - scope: N6/11-change-of-variables-rn
+        meaning: the cone C_A of the points r xi with 0 < r < 1 and xi in a set A of the unit sphere
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -5089,5 +5091,5 @@ symbols:
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
-    concept: surface-measure
+    concept: sphere
     volume: N6
