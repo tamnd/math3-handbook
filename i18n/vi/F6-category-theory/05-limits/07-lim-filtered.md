@@ -1,7 +1,7 @@
 ---
 title: Đối giới hạn lọc
 source: content/F6-category-theory/05-limits/07-lim-filtered.md
-source_hash: "33f37aff"
+source_hash: "d84d3507"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ba loại phạm trù sau là lọc.
 2. Một phạm trù có một vật cuối $1$. Với $u, v \colon i \to j$ song song, các hợp thành của $u$ và $v$ với cấu xạ $j \to 1$ bằng nhau, vì chỉ có một cấu xạ $i \to 1$.
 3. Phạm trù đối của tập sắp thứ tự bộ phận các lân cận mở của một điểm $a$ trong một không gian. Hai lân cận $U$ và $V$ chứa lân cận $U \cap V$, và đó là một cận trên theo thứ tự đối.
 
-Phạm trù rời rạc có hai vật không lọc, vì điều kiện 2 không đúng. Cặp song song không lọc: hai cấu xạ $u, v \colon 0 \to 1$ của nó khác nhau, và cấu xạ duy nhất đi ra từ $1$ là $1_1$. Phạm trù $\mathsf{B}G$ của một nhóm $G \ne \{e\}$ cũng không lọc, vì $w g = w$ không đúng khi $g \ne e$. Vậy một đối tích và một bộ đối cân bằng không phải là đối giới hạn lọc.
+Phạm trù rời rạc có hai vật không lọc, vì điều kiện 2 không đúng. Cặp song song không lọc: hai cấu xạ $u, v \colon 0 \to 1$ của nó khác nhau, và cấu xạ duy nhất đi ra từ $1$ là $1_1$. Phạm trù $\mathsf{B}G$ của một nhóm $G \ne \{e\}$ cũng không lọc, vì $w g = w$ không đúng khi $g \ne e$. Vậy hình dạng của một đối tích và hình dạng của một bộ đối cân bằng đều không lọc.
 
 Ba điều kiện cho các đối nón trên các mảnh hữu hạn của $J$. Một phạm trù hữu hạn có hữu hạn vật và hữu hạn cấu xạ.
 
