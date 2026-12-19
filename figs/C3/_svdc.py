@@ -187,18 +187,19 @@ def golub_reinsch(d, e):
 
 def picture(n=48):
     """The grey picture of Section 5.5, values from 0 (white) to 1 (black): a light background that darkens to the
-    right, a dark disc, a mid-grey square and a dark diagonal bar."""
+    right, a dark disc, a mid-grey square and a dark diagonal bar at the upper right."""
     y, x = np.mgrid[0:n, 0:n] + 0.5
     P = 0.08 + 0.12 * x / n
     P = np.where((x - 15) ** 2 + (y - 17) ** 2 <= 10.5 ** 2, 0.85, P)
     P = np.where((x >= 27) & (x <= 43) & (y >= 26) & (y <= 42), 0.5, P)
-    P = np.where((np.abs((x - y) - 8) <= 2.2) & (x >= 20) & (x <= 44) & (y <= 22), 0.95, P)
+    P = np.where((np.abs((x - y) - 22) <= 2.2) & (x >= 26) & (x <= 45), 0.95, P)
     return P
 
 
-def grey(c, M, x0, y0, side, levels=12):
+def grey(c, M, x0, y0, side, levels=16):
     """Draws the matrix M (values from 0 to 1, row 0 on top) as a square of grey cells with lower left corner
-    (x0, y0) and the given side, merging runs of equal grey in a row."""
+    (x0, y0) and the given side, merging runs of equal grey in a row. Each cell reaches a little into the row
+    below, so that no seam shows between the rows."""
     n = M.shape[0]
     h = side / n
     Q = np.clip(np.rint(np.clip(M, 0, 1) * levels), 0, levels).astype(int)
@@ -209,8 +210,9 @@ def grey(c, M, x0, y0, side, levels=12):
             while k + 1 < n and Q[i, k + 1] == Q[i, j]:
                 k += 1
             if Q[i, j] > 0:
-                ya = y0 + side - (i + 1) * h
-                c.polygon([(x0 + j * h, ya), (x0 + (k + 1) * h, ya), (x0 + (k + 1) * h, ya + h),
-                           (x0 + j * h, ya + h)], fill=tint("ink", 1 - Q[i, j] / levels), color=None)
+                ya = y0 + side - (i + 1) * h - (0.3 * h if i < n - 1 else 0)
+                yb = y0 + side - i * h
+                c.polygon([(x0 + j * h, ya), (x0 + (k + 1) * h, ya), (x0 + (k + 1) * h, yb),
+                           (x0 + j * h, yb)], fill=tint("ink", 1 - Q[i, j] / levels), color=None)
             j = k + 1
     c.polygon([(x0, y0), (x0 + side, y0), (x0 + side, y0 + side), (x0, y0 + side)], color="ink", width=0.4)
