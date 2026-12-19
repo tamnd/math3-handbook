@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại của dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/04-jor-existence.md
-source_hash: "7d652e10"
+source_hash: "a4421d71"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vậy trên bao tuyến tính của xích, ma trận của $T$ có $\lambda$ tr�
 Cho $\lambda$ thuộc $F$ và $k \geq 1$. **Khối Jordan** $J_k(\lambda)$ là ma trận cỡ $k \times k$ có $\lambda$ ở mỗi phần tử trên đường chéo, $1$ ở mỗi phần tử $(i, i+1)$, và $0$ ở mọi chỗ khác:
 $$ J_k(\lambda) = \begin{bmatrix} \lambda & 1 & & \\ & \lambda & \ddots & \\ & & \ddots & 1 \\ & & & \lambda \end{bmatrix} = \lambda I_k + N_k. $$
 Ở đây $N_k = J_k(0)$ là phép dịch lũy linh, với $N_k e_1 = 0$ và $N_k e_j = e_{j-1}$.
+:::
+
+::: lean def:jor-block
 :::
 
 Với $k = 1$ khối là ma trận cỡ $1 \times 1$ $[\lambda]$. Khối $J_k(\lambda)$ có một trị riêng duy nhất là $\lambda$, đa thức đặc trưng và đa thức tối tiểu của nó đều là $(x - \lambda)^k$, và không gian riêng của nó là đường thẳng của $e_1$. Vậy một khối với $k \geq 2$ không chéo hóa được.

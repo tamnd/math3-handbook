@@ -1,7 +1,7 @@
 ---
 title: Tổng Fourier và biến đổi Fourier rời rạc
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/07-cip-fourier.md
-source_hash: "b51c3ec2"
+source_hash: "cdff5009"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ vì $\overline{\omega} = \omega^{-1}$. Nếu $j = k$ thì $q = 1$ và tổng b�
 ::: definition def:cip-dft (Biến đổi Fourier rời rạc)
 **Biến đổi Fourier rời rạc** của $x$ trong $\mathbb{C}^N$ là vectơ $X = U^*x$ gồm các tọa độ của nó trong cơ sở Fourier:
 $$ X_k = \langle f_k, x \rangle = \frac{1}{\sqrt N}\sum_{j=0}^{N-1} e^{-2\pi ijk/N}\,x_j, \qquad k = 0, \dots, N - 1 . $$
+:::
+
+::: lean def:cip-dft
 :::
 
 Tọa độ $X_k$ đo xem tín hiệu chứa bao nhiêu sóng $f_k$. Vì $U$ là unita, biến đổi ngược là $x = UX = \sum_k X_kf_k$, với dấu cộng ở số mũ. Theo @eq:cip-parseval biến đổi này giữ nguyên độ dài và tích trong: $\lVert X \rVert = \lVert x \rVert$ và $\langle X, Y \rangle = \langle x, y \rangle$.

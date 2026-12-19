@@ -1,7 +1,7 @@
 ---
 title: Thay toán tử vào đa thức
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/02-minp-evaluation.md
-source_hash: "8ef07ec8"
+source_hash: "5ae123ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nói riêng, $p(T)$ và $q(T)$ giao hoán.
 
 ::: proof
 Hai quy tắc đầu đúng vì các hệ số của $p + q$ và $cp$ là $a_i + b_i$ và $c a_i$. Với tích, cả hai vế đều tuyến tính theo $p$ và theo $q$ nhờ hai quy tắc đầu. Vậy chỉ cần kiểm tra với $p = x^i$ và $q = x^j$, khi đó cả hai vế đều bằng $T^{i+j}$. Vì $pq = qp$, ta được $p(T) q(T) = (pq)(T) = (qp)(T) = q(T) p(T)$.
+:::
+
+::: lean prop:minp-evaluation
 :::
 
 Mệnh đề cho phép ta phân tích thành nhân tử. Chẳng hạn $T^2 - 5T + 6I = (T - 2I)(T - 3I) = (T - 3I)(T - 2I)$, như với các số. Nhưng nói chung các toán tử không giao hoán: $p(S, T)$ với hai toán tử $S$ và $T$ không có các quy tắc như vậy. Chứng minh chỉ dùng các lũy thừa của một toán tử, và chúng giao hoán với nhau.

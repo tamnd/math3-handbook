@@ -22,6 +22,9 @@ So the matrix $xI - A$ describes the module: $F[x]^n$ gives the generators $e_1,
 A matrix is in **rational canonical form** if it is $C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s)$, with $d_1, \dots, d_s$ monic of degree at least $1$ and $d_1 \mid d_2 \mid \dots \mid d_s$.
 :::
 
+::: lean def:rcf-rational-form
+:::
+
 ::: theorem thm:rcf-rational-form (The rational canonical form)
 Let $A$ be $n \times n$ over $F$, with invariant factors $d_1 \mid \dots \mid d_s$. Then $A$ is similar to $C(d_1) \oplus \dots \oplus C(d_s)$, and to no other matrix in rational canonical form. Moreover $m_A = d_s$ and $\chi_A = d_1 \cdots d_s$.
 :::

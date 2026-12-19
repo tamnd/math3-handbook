@@ -1,7 +1,7 @@
 ---
 title: Tích trong Hermite
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/01-cip-hermitian.md
-source_hash: "4dae159d"
+source_hash: "82b37ae0"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $V$ là một không gian vectơ trên $\mathbb{C}$. Một **tích trong Her
 3. $\langle v, v \rangle \ge 0$, và $\langle v, v \rangle = 0$ chỉ khi $v = 0$ (tính dương).
 
 Một **không gian tích trong phức** là một không gian vectơ trên $\mathbb{C}$ cùng với một tích trong Hermite. Độ dài của $v$ là $\lVert v \rVert = \sqrt{\langle v, v \rangle}$, và $u$ và $v$ trực giao khi $\langle u, v \rangle = 0$.
+:::
+
+::: lean def:cip-hermitian-inner-product
 :::
 
 Quy tắc 2 với $u = v$ cho $\langle v, v \rangle = \overline{\langle v, v \rangle}$, nên $\langle v, v \rangle$ là số thực, và quy tắc 3 có nghĩa. Quy tắc 1 và 2 cùng nhau cho cách tích hoạt động ở vị trí thứ nhất:

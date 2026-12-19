@@ -1,7 +1,7 @@
 ---
 title: Dạng chính tắc hữu tỉ
 source: content/A2-advanced-linear-algebra/07-rational-form/05-rcf-rational-form.md
-source_hash: "e1d2fcfd"
+source_hash: "d2f393a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Vậy ma trận $xI - A$ mô tả môđun: $F[x]^n$ cho các phần tử sinh $e
 
 ::: definition def:rcf-rational-form (Dạng chính tắc hữu tỉ)
 Một ma trận ở **dạng chính tắc hữu tỉ** nếu nó là $C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s)$, với $d_1, \dots, d_s$ chuẩn hóa bậc ít nhất $1$ và $d_1 \mid d_2 \mid \dots \mid d_s$.
+:::
+
+::: lean def:rcf-rational-form
 :::
 
 ::: theorem thm:rcf-rational-form (Dạng chính tắc hữu tỉ)

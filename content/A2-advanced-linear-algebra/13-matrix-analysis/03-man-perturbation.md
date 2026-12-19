@@ -15,6 +15,9 @@ $$ \lVert (A + E)^{-1} \rVert \le \frac{\lVert A^{-1} \rVert}{1 - \lVert A^{-1} 
 Write $A + E = A (I + A^{-1} E)$. Since $\lVert -A^{-1} E \rVert \le \lVert A^{-1} \rVert \, \lVert E \rVert < 1$, @prop:man-neumann shows that $I + A^{-1} E$ is invertible, with the inverse of norm at most $1 / (1 - \lVert A^{-1} \rVert \, \lVert E \rVert)$. Then $(A + E)^{-1} = (I + A^{-1} E)^{-1} A^{-1}$.
 :::
 
+::: lean lem:man-near-invertible
+:::
+
 So every matrix $A + E$ with $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ is invertible: $1 / \kappa(A)$ is a lower bound for the relative distance from $A$ to the singular matrices. For the 2-norm it is the distance, as A1 found with the theorem of Eckart and Young.
 
 ::: theorem thm:man-perturbation (Perturbation of a linear system)

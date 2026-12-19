@@ -48,6 +48,9 @@ Let $F$ be $\mathbb{Q}$, $\mathbb{R}$ or $\mathbb{C}$. A nonzero polynomial $m$ 
 The gcd is the same over $F$ and over $\mathbb{C}$, since Euclid's algorithm runs over $F$ and gives the same remainders over $\mathbb{C}$. If $m = (x - \lambda)^2 g$, then $x - \lambda$ divides both $m$ and $m'$. Conversely, let $x - \lambda$ divide $m$ and $m'$, and write $m = (x - \lambda) h$. Then $m' = h + (x - \lambda) h'$, so $x - \lambda$ divides $h$, and $\lambda$ is a repeated root.
 :::
 
+::: lean prop:minp-squarefree
+:::
+
 So a rational matrix is diagonalizable over $\mathbb{C}$ exactly when $\gcd(m_A, m_A') = 1$. Both $m_A$ and the gcd come from exact computations over $\mathbb{Q}$: Krylov and Euclid. The matrix of the opening has $m_A = x^2 - 5x - 2$ and $m_A' = 2x - 5$, with the constant remainder $-\tfrac{33}{4}$, so it is diagonalizable over $\mathbb{R}$, with eigenvalues $\tfrac{1}{2}(5 \pm \sqrt{33})$.
 
 ::: check chk:minp-diagonalizable

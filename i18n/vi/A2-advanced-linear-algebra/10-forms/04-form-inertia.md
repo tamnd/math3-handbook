@@ -1,7 +1,7 @@
 ---
 title: Luật quán tính Sylvester
 source: content/A2-advanced-linear-algebra/10-forms/04-form-inertia.md
-source_hash: "d1eecc87"
+source_hash: "d2baca75"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên $\mathbb{R}$, @thm:form-orthogonal-basis cho mọi dạng đối xứng m�
 
 ::: definition def:form-signature (Ký số)
 Cho $B$ là một dạng song tuyến tính đối xứng trên một không gian thực có số chiều $n$, với một ma trận chéo $\operatorname{diag}(d_1, \dots, d_n)$ trong một cơ sở trực giao nào đó. Cho $n_+$, $n_-$ và $n_0$ đếm các số $d_k$ dương, âm và bằng không. Cặp $(n_+, n_-)$ là **ký số** của $B$, và của dạng toàn phương của nó và ma trận của nó.
+:::
+
+::: lean def:form-signature
 :::
 
 Định nghĩa này chỉ có nghĩa sau định lý tiếp theo.

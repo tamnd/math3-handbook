@@ -39,6 +39,9 @@ The map $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k$ is alternating, 
 For the independence, fix a set $T$ with $k$ elements. The minor $\det(A_T)$ on the rows $T$ is $k$-linear and alternating in $v_1, \dots, v_k$, so it gives a linear form $L_T$ on $\Lambda^k V$. For $v_j = e_{s_j}$, the matrix $A_T$ is the identity if $S = T$, and it has a zero row if $S \ne T$. So $L_T(e_S)$ is 1 for $S = T$ and 0 otherwise. If $\sum_S c_S e_S = 0$, apply $L_T$ to get $c_T = 0$, for each $T$.
 :::
 
+::: lean thm:wedge-basis
+:::
+
 The coefficients in @eq:wedge-coords have a meaning in $\mathbb{R}^n$. For $k = 2$, the coefficient of $e_i \wedge e_j$ is $u_i v_j - u_j v_i$, the signed area of the parallelogram on the vectors $(u_i, u_j)$ and $(v_i, v_j)$ of the plane. That parallelogram is the shadow of the parallelogram on $u$ and $v$ on the plane of the coordinates $i$ and $j$.
 
 ::: example ex:wedge-r3 (A wedge in $\mathbb{R}^3$)

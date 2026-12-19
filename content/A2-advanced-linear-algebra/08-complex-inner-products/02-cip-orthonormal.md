@@ -30,6 +30,9 @@ $$ \lVert v \rVert^2 = |c|^2\lVert u \rVert^2 + \lVert w \rVert^2 \ge |c|^2\lVer
 Multiply by $\lVert u \rVert^2$ and take square roots. Equality holds if and only if $w = 0$, which says that $v = cu$ is a multiple of $u$.
 :::
 
+::: lean thm:cip-cauchy-schwarz
+:::
+
 This is the proof of A1 (@thm:orth-cauchy-schwarz) with $|c|^2$ in place of $c^2$. By @eq:cip-expand and $\operatorname{Re} a \le |a|$,
 $$ \lVert u + v \rVert^2 \le \lVert u \rVert^2 + 2|\langle u, v \rangle| + \lVert v \rVert^2 \le \lVert u \rVert^2 + 2\lVert u \rVert\,\lVert v \rVert + \lVert v \rVert^2 = (\lVert u \rVert + \lVert v \rVert)^2 , $$
 which is the triangle inequality.

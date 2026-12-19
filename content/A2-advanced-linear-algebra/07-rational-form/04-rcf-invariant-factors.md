@@ -19,6 +19,9 @@ If $B = SAS^{-1}$ with $S$ invertible over $F$, then $xI - B \approx xI - A$. So
 $xI - B = S(xI - A)S^{-1}$. By A1, @thm:invertible-elementary, the invertible matrix $S$ over $F$ is a product of elementary matrices over $F$, and so is $S^{-1}$. These are elementary matrices over $F[x]$ too. So $xI - B$ comes from $xI - A$ by elementary operations, and the uniqueness in @thm:rcf-smith-form gives the same Smith form.
 :::
 
+::: lean prop:rcf-similar-same
+:::
+
 The converse is the main theorem of the next section. Before it, we find the invariant factors of the blocks that the theorem uses.
 
 ::: lemma lem:rcf-companion-smith (The Smith form of a companion matrix)

@@ -10,6 +10,9 @@ $$ p \cdot v = p(T) v \qquad (p \in F[x], \; v \in V). $$
 We write it $V_T$. For an $n \times n$ matrix $A$, we write $V_A$ for the module of $A$ on $F^n$.
 :::
 
+::: lean def:rcf-module-of-operator
+:::
+
 The rules of a vector space hold for this multiplication, with polynomials in the place of scalars:
 $$ p \cdot (u + v) = p \cdot u + p \cdot v, \quad (p + q) \cdot v = p \cdot v + q \cdot v, \quad (pq) \cdot v = p \cdot (q \cdot v), \quad 1 \cdot v = v. $$
 The third rule is $(pq)(T) = p(T) q(T)$. A set with an addition and a multiplication by the elements of a ring, with these rules, is a [module]{.idx} over the ring. A6 studies modules in general. Here we need only the module $V_T$, and we use the word as a name for this structure. A constant polynomial $c$ acts as the scalar $c$, and $x$ acts as $T$. So $V_T$ holds the vector space $V$ and the operator $T$ in one object.

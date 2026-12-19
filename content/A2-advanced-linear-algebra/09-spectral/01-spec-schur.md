@@ -10,6 +10,9 @@ Chapter 4 put every complex operator in upper triangular form (@thm:inv-triangul
 Let $A$ be a complex $n \times n$ matrix. A **Schur form** of $A$ is an upper triangular matrix $T$ with $A = QTQ^*$ for a unitary matrix $Q$. The factorization $A = QTQ^*$ is a [Schur decomposition]{.idx} of $A$.
 :::
 
+::: lean def:spec-schur-form
+:::
+
 The diagonal of a Schur form holds the eigenvalues of $A$, each as often as its algebraic multiplicity, because $T$ is similar to $A$.
 
 ::: theorem thm:spec-schur (Schur's theorem)

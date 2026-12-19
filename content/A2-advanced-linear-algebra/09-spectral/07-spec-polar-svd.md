@@ -10,6 +10,9 @@ Every complex number has the polar form $z = e^{i\theta}|z|$, with $|z| = \sqrt{
 A **polar decomposition** of an operator $T$ on a finite-dimensional inner product space is a factorization $T = UP$ with $U$ unitary and $P$ positive.
 :::
 
+::: lean def:spec-polar
+:::
+
 ::: theorem thm:spec-polar (Polar decomposition)
 Every operator $T$ on a finite-dimensional complex inner product space $V$ has a polar decomposition $T = U\sqrt{T^*T}$. In every polar decomposition $T = UP$ the factor $P$ is $\sqrt{T^*T}$. If $T$ is invertible, then $U$ is unique as well.
 :::

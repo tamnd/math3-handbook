@@ -8,6 +8,9 @@ The shear $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ is $I + N$ with $N = \b
 An operator $S$ on a finite-dimensional space over $F$ is a **semisimple operator** when its minimal polynomial is a product of distinct monic irreducible polynomials over $F$.
 :::
 
+::: lean def:minp-semisimple
+:::
+
 Over $\mathbb{C}$ the irreducible polynomials have degree $1$, so by @thm:minp-diagonalizable an operator on a complex space is semisimple exactly when it is diagonalizable. Over $\mathbb{R}$ the rotation by a right angle is semisimple, with $m = x^2 + 1$, but it is not diagonalizable. A real matrix is semisimple exactly when it is diagonalizable over $\mathbb{C}$ (@exr:minp-semisimple-real). The name comes from the theory of modules in Chapter 7: an operator is semisimple exactly when each invariant subspace has an invariant complement.
 
 ::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley decomposition)

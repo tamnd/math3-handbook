@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn Riesz
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/03-cip-riesz.md
-source_hash: "665df57d"
+source_hash: "6eb7b80b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Nếu $e_1, \dots, e_n$ là một cơ sở trực chuẩn của $V$ thì $u = \o
 Sự tồn tại. Đặt $u = \sum_k \overline{\varphi(e_k)}\,e_k$. Viết $v = \sum_k \langle e_k, v \rangle e_k$ theo @eq:cip-coordinates. Vì $\varphi$ tuyến tính, $\varphi(v) = \sum_k \langle e_k, v \rangle\,\varphi(e_k)$. Vị trí thứ nhất tuyến tính liên hợp theo @eq:cip-first-slot, nên
 $$ \langle u, v \rangle = \sum_{k=1}^{n} \overline{\overline{\varphi(e_k)}}\,\langle e_k, v \rangle = \sum_{k=1}^{n} \varphi(e_k)\,\langle e_k, v \rangle = \varphi(v) . $$
 Tính duy nhất. Cho $\langle u, v \rangle = \langle u', v \rangle$ với mọi $v$. Khi đó $\langle u - u', v \rangle = 0$ với mọi $v$. Với $v = u - u'$ điều này cho $\lVert u - u' \rVert^2 = 0$, nên $u = u'$.
+:::
+
+::: lean thm:cip-riesz
 :::
 
 Ta gọi $u$ là **vectơ Riesz** của $\varphi$. Các liên hợp trong công thức của $u$ đến từ vị trí thứ nhất. Chẳng hạn, phiếm hàm $\varphi(z) = z_1 + iz_2$ trên $\mathbb{C}^2$ có vectơ Riesz $u = (1, -i)$, vì $\langle u, z \rangle = \overline{1}\,z_1 + \overline{(-i)}\,z_2 = z_1 + iz_2$.

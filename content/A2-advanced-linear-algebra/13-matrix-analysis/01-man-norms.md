@@ -59,6 +59,9 @@ So $\lVert A \rVert_1$ is the largest column sum of the $|a_{ij}|$, and $\lVert 
 Let $\lVert x \rVert_\infty = 1$. Then $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, so $\lVert A \rVert_\infty$ is at most the largest row sum. Let row $i$ have the largest sum, and put $x_j = \overline{a_{ij}} / |a_{ij}|$, or $x_j = 1$ when $a_{ij} = 0$. Then $\lVert x \rVert_\infty = 1$ and $(Ax)_i = \sum_j |a_{ij}|$, so the bound is reached. The formula for $\lVert A \rVert_1$ is @exr:man-one-norm. For the 2-norm, write $A = U \Sigma V^*$ by @cor:spec-svd. Since $U$ and $V$ are unitary, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ and $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, and the largest stretch of $\Sigma$ is $\sigma_1$, as in @thm:norm-sigma.
 :::
 
+::: lean prop:man-norm-formulas
+:::
+
 For the matrix of @fig:man-operator-norm the column sums are 1.8 and 1.5, and the row sums are 2 and 1.3. So $\lVert A \rVert_1 = 1.8$ and $\lVert A \rVert_\infty = 2$, while $\lVert A \rVert_2 = 1.73$ needs the largest singular value. The 1-norm and the max norm cost one pass over the entries, and the package `examples/A2/cond` computes them in this way.
 
 ::: check chk:man-norms

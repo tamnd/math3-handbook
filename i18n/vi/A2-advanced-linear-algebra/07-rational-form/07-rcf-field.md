@@ -1,7 +1,7 @@
 ---
 title: Sự đồng dạng không phụ thuộc vào trường
 source: content/A2-advanced-linear-algebra/07-rational-form/07-rcf-field.md
-source_hash: "d3ae0604"
+source_hash: "2d1843e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $F \subseteq K$ là các trường, và cho $A$ và $B$ là các ma trận c
 1. Chạy @alg:rcf-smith trên $xI - A$ trên $F[x]$. Mỗi phép biến đổi cũng là một phép biến đổi sơ cấp trên $K[x]$, vì $F[x] \subseteq K[x]$. Kết quả là một ma trận ở dạng Smith, với các phần tử trong $F[x]$, tương đương với $xI - A$ trên $K[x]$. Theo tính duy nhất trong @thm:rcf-smith-form trên $K$, nó là dạng Smith trên $K$.
 2. Nếu $A$ và $B$ đồng dạng trên $K$, chúng có cùng các nhân tử bất biến trên $K$ theo @thm:rcf-similarity trên $K$. Theo phần 1, chúng có cùng các nhân tử bất biến trên $F$. Theo @thm:rcf-similarity trên $F$, chúng đồng dạng trên $F$.
 3. $m_A$ là nhân tử bất biến cuối cùng, theo @thm:rcf-rational-form.
+:::
+
+::: lean thm:rcf-field-independent
 :::
 
 Chứng minh không bao giờ dựng một ma trận $S$ trên $F$ từ ma trận trên $K$. Nó so sánh các bất biến mà cả hai trường tính theo cùng một cách. Cũng có một chứng minh trực tiếp cho $F = \mathbb{R}$ và $K = \mathbb{C}$: viết $S = S_1 + i S_2$ với $S_1, S_2$ thực, và tìm một số thực $t$ sao cho $S_1 + t S_2$ khả nghịch.

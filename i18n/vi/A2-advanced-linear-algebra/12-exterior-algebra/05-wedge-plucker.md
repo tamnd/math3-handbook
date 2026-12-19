@@ -1,7 +1,7 @@
 ---
 title: Không gian con như tích ngoài và tọa độ Plücker
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/05-wedge-plucker.md
-source_hash: "f0f4b662"
+source_hash: "2e3afe7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Mặt phẳng sinh bởi $u = (1.2, 0, 0.3)$ và $v = (0, 1, 0.5)$ trong $\mathb
 
 ::: definition def:wedge-decomposable (Các $k$-vectơ khả phân và tọa độ Plücker)
 Một $k$-vectơ $\omega \in \Lambda^k V$ là một **k-vectơ khả phân** nếu $\omega = v_1 \wedge \dots \wedge v_k$ với các vectơ $v_1, \dots, v_k \in V$ nào đó. Cho $U$ là một không gian con của $F^n$ có số chiều $k$, và cho $A$ là ma trận $n \times k$ có các cột là một cơ sở của $U$. Các số $p_S = \det(A_S)$, ứng với các tập con $k$ phần tử $S$ của $\{1, \dots, n\}$, là các **tọa độ Plücker** của $U$.
+:::
+
+::: lean def:wedge-decomposable
 :::
 
 Theo @eq:wedge-coords, các tọa độ Plücker là các hệ số của tích ngoài của cơ sở, và theo @prop:wedge-subspace, một cơ sở khác nhân tất cả chúng với cùng một số khác không. Vậy các tọa độ Plücker của $U$ được xác định sai khác một thừa số chung, và chúng không đồng thời bằng 0. Với $k = 1$, chúng là các tọa độ của một vectơ sinh ra đường thẳng $U$.

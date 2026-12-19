@@ -10,6 +10,9 @@ We write $A \ge 0$ when every entry of $A$ is at least $0$, and $A > 0$ when eve
 We call a square matrix $A \ge 0$ an **irreducible matrix** if for all $i$ and $j$, also for $i = j$, its graph has a path of length at least 1 from $j$ to $i$.
 :::
 
+::: lean def:man-irreducible
+:::
+
 ::: definition def:man-primitive (Primitive matrix)
 We call a square matrix $A \ge 0$ a **primitive matrix** if $A^m > 0$ for some $m \ge 1$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Cơ sở trực giao
 source: content/A2-advanced-linear-algebra/10-forms/02-form-orthogonal-bases.md
-source_hash: "baeb1d2a"
+source_hash: "cbd41909"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ B(u + w, u + w) = B(u, u) + 2B(u, w) + B(w, w) = 2B(u, w) \neq 0 , $$
 vì $2 \neq 0$ trong $F$. Đặt $v_1 = v$ và $d_1 = B(v_1, v_1)$. Mỗi $u$ trong $V$ tách thành
 $$ u = \frac{B(v_1, u)}{d_1}v_1 + \left(u - \frac{B(v_1, u)}{d_1}v_1\right) , $$
 và phần thứ hai nằm trong $W = \{ w : B(v_1, w) = 0 \}$. Vậy $V = \operatorname{span}(v_1) \oplus W$, và $\dim W = n - 1$. Theo giả thiết quy nạp, $W$ có một cơ sở trực giao $v_2, \dots, v_n$ đối với $B$ thu hẹp trên $W$. Mỗi vectơ trong đó trực giao với $v_1$, nên $v_1, \dots, v_n$ là một cơ sở trực giao của $V$.
+:::
+
+::: lean thm:form-orthogonal-basis
 :::
 
 Điều kiện $1 + 1 \neq 0$ nói rằng đặc số của $F$ khác 2 (@def:fld-characteristic). Điều kiện này là cần thiết. Trên $\mathbb{F}_2$, dạng $B(x, y) = x_1y_2 + x_2y_1$ có $B(x, x) = 2x_1x_2 = 0$ với mọi $x$. Một cơ sở trực giao sẽ cho một ma trận chéo với đường chéo bằng không, nên $B = 0$, điều này sai.

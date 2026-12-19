@@ -1,7 +1,7 @@
 ---
 title: Dạng Hermite
 source: content/A2-advanced-linear-algebra/10-forms/07-form-hermitian.md
-source_hash: "804d148d"
+source_hash: "e0ec9496"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một dạng song tuyến tính trên một không gian phức không thể đo 
 
 ::: definition def:form-hermitian (Dạng Hermite)
 Cho $V$ là một không gian vectơ phức. Một **dạng Hermite** trên $V$ là một ánh xạ $H : V \times V \to \mathbb{C}$ tuyến tính ở vị trí thứ hai và có $H(v, u) = \overline{H(u, v)}$ với mọi $u$ và $v$.
+:::
+
+::: lean def:form-hermitian
 :::
 
 Hai điều kiện này cùng nhau làm cho $H$ tuyến tính liên hợp ở vị trí thứ nhất, $H(cu, v) = \overline{c}H(u, v)$. Chúng cũng làm cho $H(v, v)$ là số thực với mọi $v$. Một tích trong Hermite (@def:cip-hermitian-inner-product) là một dạng Hermite với $H(v, v) > 0$ với mọi $v \neq 0$. Dạng $H(z, w) = \overline{z_1}w_1 - \overline{z_2}w_2$ trên $\mathbb{C}^2$ là Hermite, và $H(z, z) = |z_1|^2 - |z_2|^2$ nhận cả hai dấu.

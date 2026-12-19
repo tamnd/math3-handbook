@@ -1,7 +1,7 @@
 ---
 title: Dạng song tuyến tính
 source: content/A2-advanced-linear-algebra/10-forms/01-form-bilinear.md
-source_hash: "a1c677da"
+source_hash: "cca588b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $V$ là một không gian vectơ trên một trường $F$. Một **dạng song tuyến tính** trên $V$ là một ánh xạ $B : V \times V \to F$ tuyến tính theo mỗi vị trí khi vị trí kia được giữ cố định:
 $$ B(au + bu', v) = aB(u, v) + bB(u', v), \qquad B(u, av + bv') = aB(u, v) + bB(u, v') . $$
 Nó [đối xứng]{.idx} khi $B(u, v) = B(v, u)$ và phản đối xứng khi $B(u, v) = -B(v, u)$, với mọi $u$ và $v$.
+:::
+
+::: lean def:form-bilinear
 :::
 
 Sau đây là bốn ví dụ.

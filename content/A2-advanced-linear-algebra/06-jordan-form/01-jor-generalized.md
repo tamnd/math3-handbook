@@ -13,6 +13,9 @@ The **generalized eigenspace** of $T$ for $\lambda$ is
 $$ G_\lambda(T) = \{ v \in V : (T - \lambda)^k v = 0 \text{ for some } k \geq 1 \}. $$
 :::
 
+::: lean def:jor-generalized-eigenspace
+:::
+
 Each eigenvector is a generalized eigenvector, with $k = 1$. So the eigenspace $E_\lambda = \ker(T - \lambda)$ lies in $G_\lambda$. The set $G_\lambda$ is a subspace: it is the union of the kernels $\ker (T - \lambda)^k$, and these kernels grow with $k$. The next lemma shows that they stop growing, so that $G_\lambda$ is one of them.
 
 ::: lemma lem:jor-kernel-chain (The kernels grow and stop)

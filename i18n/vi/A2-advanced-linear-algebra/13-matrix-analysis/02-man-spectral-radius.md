@@ -1,7 +1,7 @@
 ---
 title: Bán kính phổ
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "c801da2c"
+source_hash: "9f98f4d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $$ c \, \rho(A)^k \le c \lVert A^k \rVert_N \le \lVert A^k \rVert \le C \lVert A
 Lấy căn bậc $k$. Vì $c^{1/k} \to 1$ và $C^{1/k} \to 1$, với $k$ lớn ta được $\rho(A) - \varepsilon \le \lVert A^k \rVert^{1/k} \le \rho(A) + 2\varepsilon$. Điều này chứng minh @eq:man-gelfand.
 
 Nếu $\rho(A) < 1$, chọn $\varepsilon$ với $\rho(A) + \varepsilon < 1$. Khi đó $\lVert A^k \rVert_N \le (\rho(A) + \varepsilon)^k \to 0$. Nếu $\rho(A) \ge 1$, cho $Ax = \lambda x$ với $|\lambda| \ge 1$ và $x \ne 0$. Khi đó $A^k x = \lambda^k x$ không dần tới 0, nên $A^k$ cũng vậy.
+:::
+
+::: lean thm:man-gelfand
 :::
 
 Bán kính phổ cho bạn biết điều gì xảy ra ở cuối, không phải ở đầu. @fig:man-gelfand cho thấy một ma trận tam giác với $\rho(A) = 0.9$ mà các lũy thừa của nó lúc đầu tăng tới hơn năm lần $\lVert A \rVert_2$ rồi mới giảm. Sự tăng như vậy cần một ma trận không chuẩn tắc. Với một ma trận chuẩn tắc, $\lVert A^k \rVert_2 = \rho(A)^k$ với mọi $k$, theo @exr:man-normal-powers.

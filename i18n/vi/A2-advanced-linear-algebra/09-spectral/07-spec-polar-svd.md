@@ -1,7 +1,7 @@
 ---
 title: Phân tích cực và phân tích giá trị kỳ dị
 source: content/A2-advanced-linear-algebra/09-spectral/07-spec-polar-svd.md
-source_hash: "1a38e4fd"
+source_hash: "7bd389fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mọi số phức đều có dạng cực $z = e^{i\theta}|z|$, với $|z| = \sq
 
 ::: definition def:spec-polar (Phân tích cực)
 Một **phân tích cực** của một toán tử $T$ trên một không gian tích trong hữu hạn chiều là một phân tích $T = UP$ với $U$ unita và $P$ dương.
+:::
+
+::: lean def:spec-polar
 :::
 
 ::: theorem thm:spec-polar (Phân tích cực)

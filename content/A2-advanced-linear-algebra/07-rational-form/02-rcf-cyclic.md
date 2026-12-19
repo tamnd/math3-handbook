@@ -10,6 +10,9 @@ $$ Z(v) = \{ p(T)v : p \in F[x] \} = \operatorname{span}(v, Tv, T^2 v, \dots). $
 The operator $T$ is cyclic if $Z(v) = V$ for some $v$, and such a $v$ is a [cyclic vector]{.idx} of $T$.
 :::
 
+::: lean def:rcf-cyclic-subspace
+:::
+
 By part 5 of @prop:rcf-dictionary, $Z(v)$ is the submodule of $V_T$ that $v$ generates. In @ex:rcf-module-diagonal, $v = (1, 1)$ is a cyclic vector of $\operatorname{diag}(2, 3)$. The identity $I$ on $F^2$ is not cyclic: $Z(v)$ is the line of $v$ for each $v$.
 
 ::: definition def:rcf-companion (Companion matrix)

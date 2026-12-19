@@ -23,6 +23,9 @@ Existence, by induction on the degree of $a$. If $\deg a < \deg b$, take $q = 0$
 Uniqueness. If $qb + r = q'b + r'$, then $(q - q')b = r' - r$. The right side has degree less than $\deg b$. If $q \neq q'$, the left side has degree at least $\deg b$. So $q = q'$, and then $r = r'$.
 :::
 
+::: lean prop:minp-division
+:::
+
 The proof is long division, and it works over each field because it divides only by the leading coefficient $\beta \neq 0$ of $b$. We call $q$ the [quotient]{.idx} and $r$ the [remainder]{.idx}. We say that $b$ divides $a$, and write $b \mid a$, when the remainder is $0$.
 
 ::: algorithm alg:minp-divmod (Division with remainder)

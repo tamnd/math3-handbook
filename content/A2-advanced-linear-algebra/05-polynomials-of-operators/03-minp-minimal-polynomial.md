@@ -29,6 +29,9 @@ Let $T$ be an operator on a finite-dimensional space $V \neq \{0\}$ over $F$.
 Part 1 is the dimension count above with @lem:minp-killing. For part 2, let $Tv = \lambda v$ with $v \neq 0$. By @prop:minp-eigen-poly, $0 = m_T(T) v = m_T(\lambda) v$, so $m_T(\lambda) = 0$. Conversely, let $m_T(\lambda) = 0$. By the factor theorem, $m_T = (x - \lambda) q$ with $\deg q < \deg m_T$. Then $q(T) \neq 0$, by the choice of $m_T$, so $w = q(T) v \neq 0$ for some $v$. And $(T - \lambda I) w = m_T(T) v = 0$, so $w$ is an eigenvector with eigenvalue $\lambda$.
 :::
 
+::: lean thm:minp-minimal-polynomial
+:::
+
 The theorem gives the eigenvalues without a determinant. The characteristic polynomial also has the eigenvalues as roots, and Section 5.4 shows that $m_T$ divides it. The two can differ in the exponents of their factors.
 
 ::: example ex:minp-small (Minimal polynomials of small matrices)

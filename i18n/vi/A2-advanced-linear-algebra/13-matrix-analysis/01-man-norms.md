@@ -1,7 +1,7 @@
 ---
 title: Chuẩn của ma trận
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/01-man-norms.md
-source_hash: "e35ab654"
+source_hash: "500bf69f"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Vậy $\lVert A \rVert_1$ là tổng cột lớn nhất của các $|a_{ij}|$, v
 
 ::: proof
 Cho $\lVert x \rVert_\infty = 1$. Khi đó $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, nên $\lVert A \rVert_\infty$ không vượt quá tổng hàng lớn nhất. Giả sử hàng $i$ có tổng lớn nhất, và đặt $x_j = \overline{a_{ij}} / |a_{ij}|$, hoặc $x_j = 1$ khi $a_{ij} = 0$. Khi đó $\lVert x \rVert_\infty = 1$ và $(Ax)_i = \sum_j |a_{ij}|$, nên chặn này đạt được. Công thức cho $\lVert A \rVert_1$ là @exr:man-one-norm. Với chuẩn 2, viết $A = U \Sigma V^*$ theo @cor:spec-svd. Vì $U$ và $V$ là unita, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ và $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, và độ kéo giãn lớn nhất của $\Sigma$ là $\sigma_1$, như trong @thm:norm-sigma.
+:::
+
+::: lean prop:man-norm-formulas
 :::
 
 Với ma trận của @fig:man-operator-norm, các tổng cột là 1.8 và 1.5, và các tổng hàng là 2 và 1.3. Vậy $\lVert A \rVert_1 = 1.8$ và $\lVert A \rVert_\infty = 2$, còn $\lVert A \rVert_2 = 1.73$ cần đến giá trị kỳ dị lớn nhất. Chuẩn 1 và chuẩn max chỉ tốn một lượt duyệt qua các phần tử, và gói `examples/A2/cond` tính chúng theo cách này.

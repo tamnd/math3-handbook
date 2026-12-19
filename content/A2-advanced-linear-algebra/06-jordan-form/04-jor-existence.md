@@ -12,6 +12,9 @@ $$ J_k(\lambda) = \begin{bmatrix} \lambda & 1 & & \\ & \lambda & \ddots & \\ & &
 Here $N_k = J_k(0)$ is the nilpotent shift, with $N_k e_1 = 0$ and $N_k e_j = e_{j-1}$.
 :::
 
+::: lean def:jor-block
+:::
+
 For $k = 1$ the block is the $1 \times 1$ matrix $[\lambda]$. The block $J_k(\lambda)$ has the one eigenvalue $\lambda$, its characteristic polynomial and its minimal polynomial are both $(x - \lambda)^k$, and its eigenspace is the line of $e_1$. So a block with $k \geq 2$ is not diagonalizable.
 
 ::: definition def:jor-form (Jordan matrix, Jordan form)

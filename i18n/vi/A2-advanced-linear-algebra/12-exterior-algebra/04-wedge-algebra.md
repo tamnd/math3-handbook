@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "4e14e6cd"
+source_hash: "2a95915b"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Cho $V$ hữu hạn chiều. Các vectơ $v_1, \dots, v_k \in V$ độc lập tu
 
 ::: proof
 Nếu các vectơ phụ thuộc thì tích ngoài của chúng bằng 0 theo phần 4 của @prop:wedge-alternating-rules. Nếu chúng độc lập, hãy bổ sung chúng thành một cơ sở $v_1, \dots, v_n$ của $V$. Theo @thm:wedge-basis cho cơ sở này, $v_1 \wedge \dots \wedge v_k = e_{\{1, \dots, k\}}$ là một phần tử cơ sở của $\Lambda^k V$, nên nó khác 0.
+:::
+
+::: lean thm:wedge-independence
 :::
 
 Theo tọa độ, $[v_1 \; \cdots \; v_k]$ có hạng $k$ khi và chỉ khi một trong các định thức con $k \times k$ của nó khác 0.

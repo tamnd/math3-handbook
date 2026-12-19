@@ -10,6 +10,9 @@ The signed area $u_1v_2 - u_2v_1$ of the plane gives 0 when $u = v$. Forms with 
 A bilinear form $B$ on $V$ is an **alternating form** when $B(v, v) = 0$ for every $v$ in $V$.
 :::
 
+::: lean def:form-alternating
+:::
+
 An alternating form is skew-symmetric. To see this, expand $0 = B(u + v, u + v) = B(u, u) + B(u, v) + B(v, u) + B(v, v) = B(u, v) + B(v, u)$. Conversely, a skew-symmetric form has $B(v, v) = -B(v, v)$, so $2B(v, v) = 0$, and it is alternating when $1 + 1 \neq 0$. In characteristic 2 skew-symmetric means symmetric, and the alternating forms are the symmetric forms with zero diagonal. In matrices, $B$ is alternating exactly when $A^{\mathsf T} = -A$ and every diagonal entry is 0.
 
 Here are three examples.

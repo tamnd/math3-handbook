@@ -1,7 +1,7 @@
 ---
 title: Toán tử chuẩn tắc
 source: content/A2-advanced-linear-algebra/09-spectral/02-spec-normal.md
-source_hash: "7d49ad3f"
+source_hash: "00bcf460"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Một toán tử $T$ trên một không gian tích trong phức hữu hạn chi�
 Với mọi $v$,
 $$ \lVert Tv \rVert^2 - \lVert T^*v \rVert^2 = \langle Tv, Tv \rangle - \langle T^*v, T^*v \rangle = \langle v, (T^*T - TT^*)v \rangle . $$
 Toán tử $S = T^*T - TT^*$ là tự liên hợp. Nếu $T$ chuẩn tắc thì $S = 0$, và hai chuẩn bằng nhau. Ngược lại, nếu hai chuẩn bằng nhau thì $\langle v, Sv \rangle = 0$ với mọi $v$, và do đó $S = 0$ theo nhận xét sau @thm:cip-self-adjoint-real.
+:::
+
+::: lean prop:spec-normal-norm
 :::
 
 Phép kiểm tra này có ba hệ quả nhanh cho một toán tử chuẩn tắc $T$.

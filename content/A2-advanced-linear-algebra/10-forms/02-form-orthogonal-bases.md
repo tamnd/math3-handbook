@@ -20,6 +20,9 @@ $$ u = \frac{B(v_1, u)}{d_1}v_1 + \left(u - \frac{B(v_1, u)}{d_1}v_1\right) , $$
 and the second part lies in $W = \{ w : B(v_1, w) = 0 \}$. So $V = \operatorname{span}(v_1) \oplus W$, and $\dim W = n - 1$. By induction $W$ has an orthogonal basis $v_2, \dots, v_n$ for $B$ restricted to $W$. Each of them is orthogonal to $v_1$, so $v_1, \dots, v_n$ is an orthogonal basis of $V$.
 :::
 
+::: lean thm:form-orthogonal-basis
+:::
+
 The condition $1 + 1 \neq 0$ says that the characteristic of $F$ is not 2 (@def:fld-characteristic). It is needed. Over $\mathbb{F}_2$ the form $B(x, y) = x_1y_2 + x_2y_1$ has $B(x, x) = 2x_1x_2 = 0$ for every $x$. An orthogonal basis would give a diagonal matrix with zero diagonal, so $B = 0$, which is false.
 
 Over $\mathbb{C}$ we can go one step further. Replace each $v_k$ with $d_k \neq 0$ by $v_k/\sqrt{d_k}$. Then the matrix becomes $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, with $r$ ones for the rank $r$. So two complex symmetric matrices are congruent exactly when they have the same rank. Over $\mathbb{R}$ only positive numbers have square roots, and the best we can reach is entries $1$, $-1$ and $0$. @sec:form-inertia shows that their numbers do not depend on the basis.
