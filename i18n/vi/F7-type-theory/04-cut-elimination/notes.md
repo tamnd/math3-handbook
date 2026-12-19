@@ -16,7 +16,7 @@ Việc tìm kiếm trong LJ có thể lặp vô hạn, và ba người đã tìm
 
 ## Đi tiếp từ đây
 
-Chương 5 thêm các lượng từ trên các kiểu, và System F của nó là logic mệnh đề cấp hai; một phép tính dãy suy diễn cho nó không còn tính chất công thức con, vì một trường hợp của $\forall X.A$ có thể là bất kỳ công thức nào. F13, Lý thuyết chứng minh, tiếp tục với phép tính dãy suy diễn cho logic vị từ và số học: khử cắt cùng các chặn của nó, là các tháp lũy thừa, và chứng minh tính phi mâu thuẫn của số học của Gentzen. Chương 12 quay lại Lean, với những gì các tactic như `itauto` có thể làm và những gì chỉ có nhân làm.
+Chương 5 thêm các lượng từ trên các kiểu, và Hệ F của nó là logic mệnh đề cấp hai; một phép tính dãy suy diễn cho nó không còn tính chất công thức con, vì một trường hợp của $\forall X.A$ có thể là bất kỳ công thức nào. F13, Lý thuyết chứng minh, tiếp tục với phép tính dãy suy diễn cho logic vị từ và số học: khử cắt cùng các chặn của nó, là các tháp lũy thừa, và chứng minh tính phi mâu thuẫn của số học của Gentzen. Chương 12 quay lại Lean, với những gì các tactic như `itauto` có thể làm và những gì chỉ có nhân làm.
 
 ## Sách khác
 
