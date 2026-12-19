@@ -38,10 +38,10 @@ Vectơ $\mathbf{u}$ là một vectơ riêng với trị riêng $2/(s - 1) - 4s/(
 $$ \det D\hat{\pi}(\mathbf{u}) = -\frac{4(s + 1)}{(s - 1)^3} , $$ {#eq:tgt-double-cover-det}
 không bao giờ bằng không khi $s \ne 1$. Tại $\mathbf{u} = (2, 0)$ nó bằng $-20/27$, và tại $\mathbf{u} = (0.5, 0)$ nó bằng $320/27$. Gói `examples/G4/tangent` tính ma trận Jacobi bằng @alg:tgt-pushforward và tìm được $-0.740741$ và $11.851852$, cùng các giá trị đó tới sáu chữ số thập phân.
 
-Dấu của định thức đổi giữa hai bán cầu $s < 1$ và $s > 1$ của bản đồ $\varphi_N$, tức là bán cầu nam và bán cầu bắc. Ánh xạ đối tâm biến bán cầu này thành bán cầu kia, và $\pi$ không phân biệt được chúng. Chương 9 biến điều này thành chứng minh rằng $\mathbb{R}P^2$ không định hướng được. @fig:tgt-double-cover cho thấy hai đĩa nhỏ quanh $\mathbf{p}$ và $-\mathbf{p}$ cùng được biến lên một đĩa của $\mathbb{R}P^2$.
+Dấu của định thức đổi giữa hai bán cầu $s < 1$ và $s > 1$ của bản đồ $\varphi_N$, tức là bán cầu nam và bán cầu bắc. Ánh xạ xuyên tâm đối biến bán cầu này thành bán cầu kia, và $\pi$ không phân biệt được chúng. Chương 9 biến điều này thành chứng minh rằng $\mathbb{R}P^2$ không định hướng được. @fig:tgt-double-cover cho thấy hai đĩa nhỏ quanh $\mathbf{p}$ và $-\mathbf{p}$ cùng được biến lên một đĩa của $\mathbb{R}P^2$.
 
 ::: figure fig:tgt-double-cover {fig=g4-tgt-double-cover width=1.0}
-Phủ kép $S^2 \to \mathbb{R}P^2$. (a) Hai đĩa nhỏ trên $S^2$ quanh hai điểm đối tâm $\mathbf{p}$ và $-\mathbf{p}$, mỗi đĩa có một hướng được đánh dấu. (b) Ảnh chung của chúng trong bản đồ afin $\varphi_3$ của $\mathbb{R}P^2$. Hai hướng được đánh dấu đến nơi bị quay theo hai chiều ngược nhau, vì ánh xạ đối tâm đảo hướng của mặt cầu.
+Phủ kép $S^2 \to \mathbb{R}P^2$. (a) Hai đĩa nhỏ trên $S^2$ quanh hai điểm xuyên tâm đối $\mathbf{p}$ và $-\mathbf{p}$, mỗi đĩa có một hướng được đánh dấu. (b) Ảnh chung của chúng trong bản đồ afin $\varphi_3$ của $\mathbb{R}P^2$. Hai hướng được đánh dấu đến nơi bị quay theo hai chiều ngược nhau, vì ánh xạ xuyên tâm đối đảo hướng của mặt cầu.
 :::
 
 ## Tính bất biến của số chiều và của biên

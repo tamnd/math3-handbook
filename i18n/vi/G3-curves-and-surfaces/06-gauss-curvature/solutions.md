@@ -63,7 +63,7 @@ reviewed_by: ""
 ::: solution exr:gcv-catenoid-helicoid
 1. $\mathbf{x}_u \times \mathbf{x}_v = \cosh v\,(\cos u, \sin u, -\sinh v)$, nên $\mathbf{N} = (\cos u, \sin u, -\sinh v)/\cosh v$. Với $\mathbf{x}_{uu} = (-\cosh v\cos u, -\cosh v\sin u, 0)$, $\mathbf{x}_{uv} = (-\sinh v\sin u, \sinh v\cos u, 0)$ và $\mathbf{x}_{vv} = (\cosh v\cos u, \cosh v\sin u, 0)$ ta được $e = -1$, $f = 0$, $g = 1$. Với $E = G = \cosh^2 v$ và $F = 0$, @eq:gcv-formulas cho $K = -1/\cosh^4 v$ và $H = (-\cosh^2 v + \cosh^2 v)/(2\cosh^4 v) = 0$.
 2. $\mathbf{y}_u = (-w\sin u, w\cos u, 1)$ và $\mathbf{y}_w = (\cos u, \sin u, 0)$ cho $E = 1 + w^2$, $F = 0$, $G = 1$ và $\mathbf{y}_u \times \mathbf{y}_w = (-\sin u, \cos u, -w)$. Khi đó $e = 0$, $f = 1/\sqrt{1 + w^2}$ và $g = 0$. Vậy $K = -f^2/(EG) = -1/(1 + w^2)^2$ và $H = (eG - 2fF + gE)/(2EG) = 0$.
-3. Tại $w = \sinh v$, $1 + w^2 = \cosh^2 v$, nên mặt đinh ốc có $K = -1/\cosh^4 v$ tại $\mathbf{y}(u, \sinh v)$, bằng giá trị của mặt dây xích tại $\mathbf{x}(u, v)$. Hai mặt đẳng cự địa phương theo @prop:ffm-helicoid-catenoid, nhưng mặt dây xích là một mặt tròn xoay còn mặt đinh ốc là một mặt kẻ. Chương 7 chứng minh rằng một phép đẳng cự địa phương giữ nguyên $K$.
+3. Tại $w = \sinh v$, $1 + w^2 = \cosh^2 v$, nên mặt đinh ốc có $K = -1/\cosh^4 v$ tại $\mathbf{y}(u, \sinh v)$, bằng giá trị của mặt dây xích tại $\mathbf{x}(u, v)$. Hai mặt đẳng cự địa phương theo @prop:ffm-helicoid-catenoid, nhưng mặt dây xích là một mặt tròn xoay còn mặt đinh ốc là một mặt kẻ. Chương 7 chứng minh rằng một phép đẳng cự địa phương bảo toàn $K$.
 :::
 
 ::: solution exr:gcv-level-set
@@ -118,7 +118,7 @@ reviewed_by: ""
 
 ::: solution exr:gcv-gauss1827
 1. Với $t = h_x$, $u = h_y$, $T = h_{xx}$, $U = h_{xy}$, $V = h_{yy}$, @eq:gcv-graph cho $K = (TV - U^2)/(1 + t^2 + u^2)^2$, chính là $k$ của Gauss.
-2. Vị trí tương tự nghĩa là $\mathbf{N}$ giữ nguyên hướng của một hình nhỏ, và vị trí ngược lại nghĩa là nó đảo ngược hướng. Theo @lem:gcv-normal-cross, $\mathbf{N}_u \times \mathbf{N}_v = K\,\mathbf{x}_u \times \mathbf{x}_v$, nên hướng được giữ nguyên ở nơi $K > 0$ và bị đảo ngược ở nơi $K < 0$. Nếu thay $\mathbf{N}$ bằng $-\mathbf{N}$, hình ảnh chuyển thành hình đối tâm của nó, và $(-\mathbf{N})_u \times (-\mathbf{N})_v = \mathbf{N}_u \times \mathbf{N}_v$. Hướng của ảnh và hướng của mặt thay đổi cùng nhau, nên dấu không đổi.
+2. Vị trí tương tự nghĩa là $\mathbf{N}$ bảo toàn hướng của một hình nhỏ, và vị trí ngược lại nghĩa là nó đảo ngược hướng. Theo @lem:gcv-normal-cross, $\mathbf{N}_u \times \mathbf{N}_v = K\,\mathbf{x}_u \times \mathbf{x}_v$, nên hướng được bảo toàn ở nơi $K > 0$ và bị đảo ngược ở nơi $K < 0$. Nếu thay $\mathbf{N}$ bằng $-\mathbf{N}$, hình ảnh chuyển thành hình xuyên tâm đối của nó, và $(-\mathbf{N})_u \times (-\mathbf{N})_v = \mathbf{N}_u \times \mathbf{N}_v$. Hướng của ảnh và hướng của mặt thay đổi cùng nhau, nên dấu không đổi.
 3. Tại gốc tọa độ $t = u = U = 0$. Thiết diện bởi mặt phẳng $xz$ là đường cong $z = \frac12 Tx^2 + \cdots$, có độ cong $T$ tại $x = 0$ và bán kính $1/T$; mặt phẳng $yz$ cho $V$ và $1/V$. Vì $U = 0$ và $M = I$ tại đó, $B = \operatorname{diag}(T, V)$ là ma trận của $W$, nên $T$ và $V$ là các độ cong chính và $k = TV$.
 :::
 

@@ -404,7 +404,7 @@ G4 Chapter 2 chose these words. They are not registry concepts.
 | fibre | thớ |
 | zero section | lát cắt không |
 | pushforward | ánh xạ đẩy tới |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | exotic sphere | mặt cầu lạ |
 | homotopy sphere | mặt cầu đồng luân |
 | homotopy equivalent | tương đương đồng luân |
@@ -452,7 +452,7 @@ G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch �
 | transversality | tính hoành |
 | parity, signed count | tính chẵn lẻ, số đếm có dấu |
 | smooth retract (noun) | co rút trơn |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | trefoil, crossing (of a knot projection) | nút ba lá, điểm bắt chéo |
 | Whitney trick, double point | thủ thuật Whitney, điểm kép |
 | simplicial approximation | xấp xỉ đơn hình |
@@ -531,7 +531,7 @@ G4 Chapter 8 chose these words. The registry gives tensor thay phiên, phép nh�
 | gradient, curl, divergence | gradient, rot, độ phân kỳ (as in N2) |
 | work form, flux form | dạng công, dạng thông lượng |
 | bump function, local operator, locality | hàm bướu, toán tử địa phương, tính địa phương |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | closed loop, line integral, primitive, obstruction | vòng kín, tích phân đường, nguyên hàm, vật cản |
 | cone operator | toán tử nón |
 | homogeneous Maxwell equations | các phương trình Maxwell thuần nhất |

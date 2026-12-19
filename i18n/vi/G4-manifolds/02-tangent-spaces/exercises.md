@@ -23,7 +23,7 @@ Cho $\gamma(t) = (\cos t, \sin t, 0)$ là xích đạo của $S^2$. Viết $\gam
 :::
 
 ::: exercise exr:tgt-antipodal {level=1}
-Cho $a(\mathbf{x}) = -\mathbf{x}$ là ánh xạ đối tâm của $S^2$. Chứng minh rằng $\varphi_S \circ a \circ \varphi_N^{-1}(\mathbf{u}) = -\mathbf{u}$. Tìm ma trận của $da_p$ trong các bản đồ này, và định thức của nó. Khi xem như một ánh xạ $\mathbf{p}^\perp \to (-\mathbf{p})^\perp$, $da_{\mathbf{p}}$ là gì?
+Cho $a(\mathbf{x}) = -\mathbf{x}$ là ánh xạ xuyên tâm đối của $S^2$. Chứng minh rằng $\varphi_S \circ a \circ \varphi_N^{-1}(\mathbf{u}) = -\mathbf{u}$. Tìm ma trận của $da_p$ trong các bản đồ này, và định thức của nó. Khi xem như một ánh xạ $\mathbf{p}^\perp \to (-\mathbf{p})^\perp$, $da_{\mathbf{p}}$ là gì?
 :::
 
 ::: exercise exr:tgt-odd-powers {level=2}

@@ -63,7 +63,7 @@ là một $2$-dạng trên $T^2$ khác $0$ tại mọi điểm. Mỗi $2$-dạng
 Một dạng sống trên các không gian tiếp xúc, nên nó không cần một không gian bao quanh đa tạp. Hai ví dụ từ Chương 1 cho thấy điều này.
 
 ::: example ex:dfm-projective (Các dạng trên mặt phẳng xạ ảnh)
-Cho $\pi \colon S^2 \to \mathbb{R}P^2$ gửi $p$ tới đường thẳng $[p]$ (@def:smf-real-projective-space), và cho $a(p) = -p$ là ánh xạ đối tâm. Gần mỗi điểm, $\pi$ là một vi phôi, và $\pi \circ a = \pi$. Vậy một $k$-dạng trên $\mathbb{R}P^2$ cũng chính là một $k$-dạng $\eta$ trên $S^2$ có cùng giá trị tại $p$ và tại $-p$. Ở đây vectơ $v$ tại $p$ ứng với $da_p(v) = -v$ tại $-p$, nên điều kiện có dạng $\eta_{-p}(-v_1, \dots, -v_k) = \eta_p(v_1, \dots, v_k)$.
+Cho $\pi \colon S^2 \to \mathbb{R}P^2$ gửi $p$ tới đường thẳng $[p]$ (@def:smf-real-projective-space), và cho $a(p) = -p$ là ánh xạ xuyên tâm đối. Gần mỗi điểm, $\pi$ là một vi phôi, và $\pi \circ a = \pi$. Vậy một $k$-dạng trên $\mathbb{R}P^2$ cũng chính là một $k$-dạng $\eta$ trên $S^2$ có cùng giá trị tại $p$ và tại $-p$. Ở đây vectơ $v$ tại $p$ ứng với $da_p(v) = -v$ tại $-p$, nên điều kiện có dạng $\eta_{-p}(-v_1, \dots, -v_k) = \eta_p(v_1, \dots, v_k)$.
 
 Dạng diện tích không qua được phép thử này: $\omega_{-p}(-v, -w) = \det(-p, -v, -w) = -\omega_p(v, w)$. Vậy $\omega$ không đến từ một dạng trên $\mathbb{R}P^2$. Dạng $z \, \omega$ thì qua được, vì thừa số $z$ cũng đổi dấu. $1$-dạng $x \, dy - y \, dx$ cũng qua được: tại $-p$ trên $-v$ nó cho $(-x)(-v^2) - (-y)(-v^1) = x v^2 - y v^1$. Vậy $\mathbb{R}P^2$ mang $2$-dạng của $z \, \omega$, dạng này bằng $0$ trên ảnh của xích đạo. Chương 9 chỉ ra rằng mỗi $2$-dạng trên $\mathbb{R}P^2$ đều có một không điểm, vì $\mathbb{R}P^2$ không định hướng được.
 :::
