@@ -3,7 +3,7 @@
 Left: two boxes R and R. Right: two boxes I and J, in the accent colour, with I = (2, 1 + sqrt(-5)) and
 J = (3, 1 + sqrt(-5)). The middle holds the isomorphisms I + J = R + IJ and IJ = (1 + sqrt(-5)) = R. Below: I is not
 isomorphic to R. The program checks the norms N(2) = 4, N(3) = 9, N(1 + sqrt(-5)) = 6, and that 6 is the gcd of the
-norms of the products of the generators of I and J, as it must be for IJ = (1 + sqrt(-5)).
+norms of the products of the generators of I and J, consistent with IJ = (1 + sqrt(-5)).
 """
 
 from math import gcd

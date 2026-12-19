@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:flen-krull-schmidt
 1. $\mathbb{Z}/4 \oplus \mathbb{Z}/3 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/9$. Each $\mathbb{Z}/p^k$ is indecomposable, since its subgroups form a chain.
 2. $V_A = \mathbb{Q}e_1 \oplus \mathbb{Q}e_2 \oplus \mathbb{Q}e_3 \cong \mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 3)$. The summands are not unique: $\mathbb{Q}(e_1 + e_2) \oplus \mathbb{Q}e_2 \oplus \mathbb{Q}e_3$ is another split.
-3. No. Two nonzero subgroups $a\mathbb{Z}$ and $b\mathbb{Z}$ meet in $ab\mathbb{Z} \neq 0$.
+3. No. The meet of two nonzero subgroups $a\mathbb{Z}$ and $b\mathbb{Z}$ contains $ab \neq 0$.
 :::
 
 ## Exercises
@@ -88,8 +88,8 @@ $\mathbb{Z}/27$ is local with $\mathfrak{m} = (3)$. $\mathbb{Z}/12$ is not, sinc
 :::
 
 ::: solution exr:flen-length-lattice
-1. The map $n \mapsto n + K$ from $N$ to $(N + K)/K$ is onto, with kernel $N \cap K$. By @thm:flen-length-additive, $\ell(N + K) - \ell(K) = \ell(N) - \ell(N \cap K)$.
-2. $N + K = (2)$ and $N \cap K = (12)$, with orders $15$, $10$, $30$ and $5$. So $\ell(N + K) + \ell(N \cap K) = 3 + 1$ and $\ell(N) + \ell(K) = 2 + 2$.
+1. By part 2 of @thm:modh-isomorphism-theorems and @thm:flen-length-additive, $\ell(N + K) - \ell(K) = \ell(N) - \ell(N \cap K)$.
+2. $N$ has order $15$ and $K$ has order $10$. $N + K = (2)$ has order $30$, and $N \cap K = (12)$ has order $5$. So $\ell(N + K) + \ell(N \cap K) = 3 + 1$ and $\ell(N) + \ell(K) = 2 + 2$.
 :::
 
 ::: solution exr:flen-noetherian-onto
@@ -104,7 +104,9 @@ Split $M$, $N$ and $N'$ into indecomposable modules by @thm:flen-krull-schmidt. 
 
 ::: solution exr:flen-local-one-minus
 1. If $R$ is local and $x$ and $1 - x$ are non-units, their sum $1$ is a non-unit, which is false. Conversely, let $a, b$ be non-units with $a + b = u$ a unit. Then $x = u^{-1}a$ and $1 - x = u^{-1}b$ are non-units, against the hypothesis.
-2. If $R$ is local, the non-units form an ideal by @prop:flen-local-ideal. If they form a left ideal, the sum of two non-units is a non-unit, and $R$ is local.
+2. If $R$ is local, @prop:flen-local-ideal gives the one maximal left ideal $\mathfrak{m}$. Conversely, let $L$ be the only maximal left ideal. By Zorn's lemma, each left ideal $\neq R$ lies in a maximal left ideal, so in $L$, since a union of a chain of left ideals without $1$ does not contain $1$. A unit is not in $L$. Let $x \notin L$. Then $Rx = R$, so $yx = 1$ for some $y$.
+
+   If $1 - xy \notin L$, then $w(1 - xy) = 1$ for some $w$. Multiply on the right by $x$: $w(x - xyx) = 0$, so $x = 0$, which is false. So $1 - xy \in L$. If $y \in L$, then $xy \in L$ and $1 \in L$, which is false. So $y \notin L$, and $zy = 1$ for some $z$. Then $z = z(yx) = (zy)x = x$, so $x$ is a unit. So $L$ is the set of the non-units, and the sum of two non-units is a non-unit.
 :::
 
 ::: solution exr:flen-length-two
@@ -112,7 +114,7 @@ A $\mathbb{Z}$-module with these factors has a submodule $N \cong \mathbb{Z}/p$ 
 :::
 
 ::: solution exr:flen-remak1911
-1. A subgroup of order $4$ with a summand of order $2$ is cyclic, since $(\mathbb{Z}/2)^2$ is not indecomposable. The cyclic ones are $\langle (1, 0) \rangle$ and $\langle (1, 1) \rangle$, and both contain $(2, 0)$. A summand of order $2$ cannot contain $(2, 0)$, so it is $\langle (0, 1) \rangle$ or $\langle (2, 1) \rangle$. Each of the four pairs works.
+1. An indecomposable subgroup of order $4$ is cyclic, since $(\mathbb{Z}/2)^2$ is decomposable. The cyclic ones are $\langle (1, 0) \rangle$ and $\langle (1, 1) \rangle$, and both contain $(2, 0)$. A summand of order $2$ cannot contain $(2, 0)$, so it is $\langle (0, 1) \rangle$ or $\langle (2, 1) \rangle$. Each of the four pairs works.
 2. $\langle (0, 1) \rangle \neq \langle (2, 1) \rangle$, but both are $\cong \mathbb{Z}/2$.
 3. A finite abelian group is a $\mathbb{Z}$-module of finite length, and its subgroups are its submodules. So @thm:flen-krull-schmidt gives the uniqueness of the indecomposable factors.
 :::
@@ -120,7 +122,7 @@ A $\mathbb{Z}$-module with these factors has a submodule $N \cong \mathbb{Z}/p$ 
 ::: solution exr:flen-lam2001
 1. Fix $a \neq 0$ in $I$. For $b \in I$, $af(b) = f(ab) = bf(a)$, so $f(b) = qb$ with $q = f(a)/a$. If $I = (a)$, then $qa \in (a)$, so $q \in R$.
 2. For $I = 6\mathbb{Z}$, $\operatorname{End}(I) \cong \mathbb{Z}$, and $3 + (-2) = 1$. For $I = (2, 1 + \sqrt{-5})$, $I^2 = (2)$. From $qI \subseteq I$ we get $2qR = qI^2 \subseteq I^2 = 2R$, so $q \in R$, and $\operatorname{End}(I) \cong R$. Again $3 + (-2) = 1$ with non-units $3$ and $-2$.
-3. Here $M' = 0 \oplus \mathbb{Z}$, and $\operatorname{End}(M_1) \cong \mathbb{Z}$ is not local. The determinant of $(1, 2), (0, 1)$ is $1$, so $M = N_2 \oplus M'$. The determinant of $(2, 3), (0, 1)$ is $2$, so $N_1 \oplus M'$ has index $2$. Only $N_2$ can take the place of $M_1$.
+3. The determinant of $(2, 1), (3, 2)$ is $1$, so $M = N_1 \oplus N_2$. The determinant of $(2, 1), (0, 1)$ is $2$, so $N_1 \oplus M'$ has index $2$ in $M$. The determinant of $(3, 2), (0, 1)$ is $3$, so $N_2 \oplus M'$ has index $3$. The lemma does not apply, since $\operatorname{End}(M_1) \cong \mathbb{Z}$ is not local.
 :::
 
 ::: solution exr:flen-compute

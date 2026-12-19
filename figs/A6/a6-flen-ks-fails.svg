@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="62.7pt" viewBox="0 0 377.76 62.7">
 <!-- figure a6-flen-ks-fails from figs/A6/a6-flen-ks-fails.py, function ks_fails; fig:flen-ks-fails -->
-<metadata id="m3-figure">{"name": "a6-flen-ks-fails", "source": "figs/A6/a6-flen-ks-fails.py", "function": "ks_fails", "labels": ["fig:flen-ks-fails"], "sha256": "a3c8951bd9fcead1162d7b38cce035df274c23da2b863eaa98590046327828e2", "alt": "Left: two boxes R and R side by side, the module R plus R. Right: two boxes I and J in the accent colour, the module I plus J, with I the ideal of 2 and 1 plus root minus 5 and J the ideal of 3 and 1 plus root minus 5. Between them: I plus J is isomorphic to R plus I J, and I J is the principal ideal of 1 plus root minus 5, isomorphic to R. Below: I is not isomorphic to R."}</metadata>
+<metadata id="m3-figure">{"name": "a6-flen-ks-fails", "source": "figs/A6/a6-flen-ks-fails.py", "function": "ks_fails", "labels": ["fig:flen-ks-fails"], "sha256": "787604fb644a7688f2a887260eec3a24700d7712ec95cd3798886119d39aef65", "alt": "Left: two boxes R and R side by side, the module R plus R. Right: two boxes I and J in the accent colour, the module I plus J, with I the ideal of 2 and 1 plus root minus 5 and J the ideal of 3 and 1 plus root minus 5. Between them: I plus J is isomorphic to R plus I J, and I J is the principal ideal of 1 plus root minus 5, isomorphic to R. Below: I is not isomorphic to R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

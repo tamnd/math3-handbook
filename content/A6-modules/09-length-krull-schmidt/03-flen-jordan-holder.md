@@ -34,18 +34,18 @@ $$ \frac{A' + (A \cap B)}{A' + (A \cap B')} \cong \frac{A \cap B}{(A' \cap B) + 
 :::
 
 ::: proof
-Map $A \cap B$ to the left side by $x \mapsto x + A' + (A \cap B')$. Each element of $A' + (A \cap B)$ is $a + x$ with $a \in A'$ and $x \in A \cap B$, and $a$ goes to $0$. So the map is onto. Its kernel is the set of $x \in A \cap B$ with $x = a + y$ for some $a \in A'$ and $y \in A \cap B'$. Then $a = x - y \in B$, so $a \in A' \cap B$. So the kernel is $(A' \cap B) + (A \cap B')$, and the first isomorphism theorem gives the first $\cong$. The second $\cong$ is the first one with $A$ and $B$ exchanged.
+Map $A \cap B$ to the left side by $x \mapsto x + A' + (A \cap B')$. Each element of $A' + (A \cap B)$ is $a + x$ with $a \in A'$ and $x \in A \cap B$, and $a$ goes to $0$. So the map is onto. Its kernel is the set of $x \in A \cap B$ with $x = a + y$ for some $a \in A'$ and $y \in A \cap B'$. Then $a = x - y \in B$, so $a \in A' \cap B$. Conversely, $(A' \cap B) + (A \cap B')$ lies in $A \cap B$ and in $A' + (A \cap B')$. So the kernel is $(A' \cap B) + (A \cap B')$, and the first isomorphism theorem gives the first $\cong$. The second $\cong$ is the first one with $A$ and $B$ exchanged.
 :::
 
 ::: theorem thm:flen-jordan-holder (Jordan-Hölder for modules)
 Let $M$ have a composition series of length $n$.
 
 1. Each composition series of $M$ is equivalent to it.
-2. Each strict chain $M = L_0 \supset L_1 \supset \dots \supset L_r = 0$ has $r \leq n$, and we can add terms to it to get a composition series.
+2. Each strict chain $L_0 \supset L_1 \supset \dots \supset L_r$ of submodules of $M$ has $r \leq n$, and we can add terms to it to get a composition series.
 :::
 
 ::: proof
-Let $M = M_0 \supset \dots \supset M_n = 0$ be a composition series and $M = L_0 \supset \dots \supset L_r = 0$ any chain. For $0 \leq i \leq n$ and $0 \leq j \leq r$, put
+Let $M = M_0 \supset \dots \supset M_n = 0$ be a composition series. For part 2, first add $M$ at the top and $0$ at the bottom of the chain if they are missing. This does not make $r$ smaller. So let $M = L_0 \supset \dots \supset L_r = 0$ be a strict chain. For $0 \leq i \leq n$ and $0 \leq j \leq r$, put
 $$ M_{i,j} = M_{i+1} + (M_i \cap L_j) , \qquad L_{j,i} = L_{j+1} + (L_j \cap M_i) , $$
 with $i < n$ in the first and $j < r$ in the second. Then $M_{i,0} = M_i$, $M_{i,r} = M_{i+1}$, $L_{j,0} = L_j$, $L_{j,n} = L_{j+1}$, and the terms decrease in $j$ and in $i$. By @lem:flen-zassenhaus with $A = M_i$, $A' = M_{i+1}$, $B = L_j$ and $B' = L_{j+1}$,
 $$ M_{i,j}/M_{i,j+1} \cong L_{j,i}/L_{j,i+1} \qquad (0 \leq i < n,\ 0 \leq j < r) . $$ {#eq:flen-match}

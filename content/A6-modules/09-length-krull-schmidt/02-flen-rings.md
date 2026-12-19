@@ -30,10 +30,10 @@ and $ab \in B$ since $a \in \mathbb{Z}$. So $L_B$ is a left ideal. The chain $\m
 Now we show that $R$ is right Noetherian. Let $P$ be the right ideal of the matrices with $c = 0$, and $Q$ the right ideal of those with $a = b = 0$. Then $R = P \oplus Q$. Right multiplication on $Q$ is multiplication of $c$ by the elements of $\mathbb{Q}$, so the submodules of $Q$ are $0$ and $Q$. In $P$, the matrices with $a = 0$ form a submodule $P_0$. The submodules of $P_0$ are again $0$ and $P_0$. In $P/P_0 \cong \mathbb{Z}$, right multiplication is multiplication of $a$ by integers, so the submodules are the ideals of $\mathbb{Z}$. All of $Q$, $P_0$ and $P/P_0$ are Noetherian, so $R$ is Noetherian by @prop:flen-extension, used twice.
 :::
 
-@fig:flen-left-right shows the two kinds of ideals. The left ideals see $b$ as an element of the $\mathbb{Z}$-module $\mathbb{Q}$, which has long chains. The right ideals see $b$ as an element of the $\mathbb{Q}$-module $\mathbb{Q}$, which has no chains at all.
+@fig:flen-left-right shows the two kinds of ideals. The left ideals see $b$ as an element of the $\mathbb{Z}$-module $\mathbb{Q}$, which has long chains. The right ideals see $b$ as an element of the $\mathbb{Q}$-module $\mathbb{Q}$, which is simple.
 
 ::: figure fig:flen-left-right {fig=a6-flen-left-right width=0.9}
-The ring $R$ of upper triangular matrices with $a \in \mathbb{Z}$ and $b, c \in \mathbb{Q}$. Left: the left ideals $L_B$ for $B = \mathbb{Z}, \frac{1}{2}\mathbb{Z}, \frac{1}{4}\mathbb{Z}, \dots$ go up for ever, since the left factor multiplies $b$ by an integer. Right: the right ideal $P$ has the chain $P \supset P_0 \supset 0$, since the right factor multiplies $b$ by any rational number.
+The ring $R$ of upper triangular matrices with $a \in \mathbb{Z}$ and $b, c \in \mathbb{Q}$. Left: the left ideals $L_B$ for $B = \mathbb{Z}, \frac{1}{2}\mathbb{Z}, \frac{1}{4}\mathbb{Z}, \dots$ go up for ever, since the left factor multiplies $b$ by an integer. Right: the right ideal $P$ has the chain $P \supset P_0 \supset 0$, with $P/P_0 \cong \mathbb{Z}$ Noetherian and $P_0 \cong \mathbb{Q}$ simple, since the right factor multiplies $b$ by any rational number.
 :::
 
 ## Algebras of finite dimension

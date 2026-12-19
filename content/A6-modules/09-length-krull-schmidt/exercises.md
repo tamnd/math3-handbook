@@ -48,7 +48,7 @@ Decide which rings are local, and find $\mathfrak{m}$ for those that are: $\math
 ::: exercise exr:flen-length-lattice {level=3}
 Let $N$ and $K$ be submodules of a module $M$ of finite length.
 
-1. Show that $(N + K)/K \cong N/(N \cap K)$, and deduce
+1. By the second isomorphism theorem, $(N + K)/K \cong N/(N \cap K)$. Deduce
 $$ \ell(N + K) + \ell(N \cap K) = \ell(N) + \ell(K) . $$
 2. Check the formula for $M = \mathbb{Z}/60$, $N = (4)$ and $K = (6)$.
 :::
@@ -67,7 +67,7 @@ Let $M$, $N$ and $N'$ have finite length, with $M \oplus N \cong M \oplus N'$. U
 Let $R \neq 0$ be a ring.
 
 1. Show that $R$ is local exactly when, for each $x \in R$, $x$ or $1 - x$ is a unit.
-2. Show that $R$ is local exactly when the non-units of $R$ form a left ideal.
+2. Show that $R$ is local exactly when $R$ has exactly one maximal left ideal.
 :::
 
 ::: exercise exr:flen-length-two {level=3}
@@ -87,7 +87,7 @@ Lam shows that the exchange argument needs local endomorphism rings [@lam2001]. 
 
 1. Show that each $R$-linear map $f : I \to I$ is multiplication by an element $q \in F$, with $qI \subseteq I$. Deduce that $\operatorname{End}_R(I) \cong R$ when $I$ is principal.
 2. Show that $\operatorname{End}_R(I)$ is not local for $R = \mathbb{Z}$ and $I = 6\mathbb{Z}$, and for $R = \mathbb{Z}[\sqrt{-5}]$ and $I = (2, 1 + \sqrt{-5})$.
-3. For $M = \mathbb{Z} \oplus \mathbb{Z} = N_1 \oplus N_2$ with $N_1 = \mathbb{Z}(2, 3)$ and $N_2 = \mathbb{Z}(1, 2)$, check the exchange lemma for $M_1 = \mathbb{Z} \oplus 0$. Which $N_j$ can take the place of $M_1$?
+3. Let $M = \mathbb{Z} \oplus \mathbb{Z} = M_1 \oplus M'$ with $M_1 = \mathbb{Z} \oplus 0$ and $M' = 0 \oplus \mathbb{Z}$. Also $M = N_1 \oplus N_2$ with $N_1 = \mathbb{Z}(2, 1)$ and $N_2 = \mathbb{Z}(3, 2)$. Show that neither $N_1 \oplus M'$ nor $N_2 \oplus M'$ is $M$, so the conclusion of @lem:flen-exchange fails.
 :::
 
 ::: exercise exr:flen-compute {level=2 compute=true}

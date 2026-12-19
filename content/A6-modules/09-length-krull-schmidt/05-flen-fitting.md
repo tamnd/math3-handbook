@@ -65,7 +65,7 @@ for {
 A module $M$ is **indecomposable** when $M \neq 0$, and $M = N \oplus K$ implies $N = 0$ or $K = 0$.
 :::
 
-By @thm:lmod-summands-idempotents, $M \neq 0$ is indecomposable exactly when $0$ and $1$ are the only idempotents of $\operatorname{End}_R(M)$. A simple module is indecomposable. So is $\mathbb{Z}$, since two nonzero subgroups $a\mathbb{Z}$ and $b\mathbb{Z}$ meet in $ab\mathbb{Z} \neq 0$. The group $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ is not, and multiplication by $3$ is an idempotent of $\operatorname{End}(\mathbb{Z}/6)$, since $9 = 3$ in $\mathbb{Z}/6$.
+By @thm:lmod-summands-idempotents, $M \neq 0$ is indecomposable exactly when $0$ and $1$ are the only idempotents of $\operatorname{End}_R(M)$. A simple module is indecomposable. So is $\mathbb{Z}$, since two nonzero subgroups $a\mathbb{Z}$ and $b\mathbb{Z}$ have a meet that contains $ab \neq 0$. The group $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ is not, and multiplication by $3$ is an idempotent of $\operatorname{End}(\mathbb{Z}/6)$, since $9 = 3$ in $\mathbb{Z}/6$.
 
 ::: corollary cor:flen-nilpotent-or-unit (Nilpotent or invertible)
 Let $M$ be indecomposable of finite length. Then each endomorphism of $M$ is nilpotent or an automorphism.

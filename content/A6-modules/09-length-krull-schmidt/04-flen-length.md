@@ -39,7 +39,7 @@ Part 3 fails for $\mathbb{Z}$: multiplication by $2$ is injective and not onto. 
 Let $R$ be a principal ideal domain, and let $a = p_1 p_2 \cdots p_t$ with the $p_i$ prime, not always different.
 
 1. $R/(a)$ has length $t$, and its composition factors are the $R/(p_i)$, each as often as it occurs in $a$.
-2. In particular, $\ell(\mathbb{Z}/n)$ is the number $\Omega(n)$ of the prime factors of $n$, counted with multiplicity, and $\ell(k[x]/(f))$ is the number of the monic irreducible factors of $f \neq 0$, counted with multiplicity.
+2. In particular, for $n \geq 1$, $\ell(\mathbb{Z}/n)$ is the number $\Omega(n)$ of the prime factors of $n$, counted with multiplicity, and $\ell(k[x]/(f))$ is the number of the monic irreducible factors of $f \neq 0$, counted with multiplicity.
 3. A finite abelian group $G$ has $\ell(G) = \Omega(|G|)$.
 :::
 
