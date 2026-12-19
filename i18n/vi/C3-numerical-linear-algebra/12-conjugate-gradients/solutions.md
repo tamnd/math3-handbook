@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:cgm-hand
 1. $r_0 = p_0 = (1, 2)$, $A p_0 = (6, 7)$, $\alpha_0 = 5/20 = 1/4$, $x_1 = (1/4, 1/2)$, $r_1 = (-1/2, 1/4)$. Khi đó $\beta_0 = 1/16$, $p_1 = (-7/16, 3/8)$, $A p_1 = (-11/8, 11/16)$, $\alpha_1 = 4/11$, và $x_2 = (1/11, 7/11)$.
 2. $(1, 2) \cdot (-11/8, 11/16) = 0$.
-3. $\delta_1 = 4$, $\eta_1 = \sqrt{\beta_0}/\alpha_0 = 1$, $\delta_2 = 11/4 + 1/4 = 3$. Vậy $J_2 = A$, với các trị riêng $(7 \pm \sqrt{5})/2$, đúng như tính kết thúc đòi hỏi.
+3. $\delta_1 = 4$, $\eta_1 = \sqrt{\beta_0}/\alpha_0 = 1$, $\delta_2 = 11/4 + 1/4 = 3$. Vậy $J_2 = A$, với các trị riêng $(7 \pm \sqrt{5})/2$, đúng như sự kết thúc đòi hỏi.
 :::
 
 ::: solution exr:cgm-sigma
@@ -113,7 +113,7 @@ Quy nạp như với Lanczos: $u_{j + 1}^{\mathsf T} u_j = (v_j^{\mathsf T} A^{\
 :::
 
 ::: solution exr:cgm-hestenes
-Quy nạp trên @alg:cgm-cg cho $p_j = \lVert r_j \rVert^{2} \sum_{i \le j} r_i / \lVert r_i \rVert^{2}$, nên $p_i^{\mathsf T} p_j > 0$ với mọi $i, j$. Nhờ tính kết thúc, $e_k = \sum_{j \ge k} \alpha_j p_j$. Khi đó $\lVert e_k \rVert^{2} - \lVert e_{k + 1} \rVert^{2} = \alpha_k p_k^{\mathsf T} (e_k + e_{k + 1})$, một tổng các số hạng dương.
+Quy nạp trên @alg:cgm-cg cho $p_j = \lVert r_j \rVert^{2} \sum_{i \le j} r_i / \lVert r_i \rVert^{2}$, nên $p_i^{\mathsf T} p_j > 0$ với mọi $i, j$. Nhờ sự kết thúc, $e_k = \sum_{j \ge k} \alpha_j p_j$. Khi đó $\lVert e_k \rVert^{2} - \lVert e_{k + 1} \rVert^{2} = \alpha_k p_k^{\mathsf T} (e_k + e_{k + 1})$, một tổng các số hạng dương.
 :::
 
 ::: solution exr:cgm-greenbaum

@@ -1,7 +1,7 @@
 ---
 title: Chuẩn năng lượng và đa thức
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/03-cgm-polynomial.md
-source_hash: "00000000"
+source_hash: "db7d5e6a"
 translator: agent
 reviewed_by: ""
 ---

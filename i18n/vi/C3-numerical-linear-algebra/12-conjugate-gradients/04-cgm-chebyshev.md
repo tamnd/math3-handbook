@@ -1,7 +1,7 @@
 ---
 title: Bài toán min-max Chebyshev
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/04-cgm-chebyshev.md
-source_hash: "00000000"
+source_hash: "bc293174"
 translator: agent
 reviewed_by: ""
 ---

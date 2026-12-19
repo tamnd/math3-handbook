@@ -1,7 +1,7 @@
 ---
 title: CG từ Lanczos
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/02-cgm-derivation.md
-source_hash: "00000000"
+source_hash: "1cb63d62"
 translator: agent
 reviewed_by: ""
 ---

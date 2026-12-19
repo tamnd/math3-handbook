@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/exercises.md
-source_hash: "00000000"
+source_hash: "575ebb71"
 translator: agent
 reviewed_by: ""
 ---

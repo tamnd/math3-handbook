@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/summary.md
-source_hash: "00000000"
+source_hash: "69d4efc2"
 translator: agent
 reviewed_by: ""
 ---

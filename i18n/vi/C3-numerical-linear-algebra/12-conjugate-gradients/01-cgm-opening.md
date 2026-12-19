@@ -1,7 +1,7 @@
 ---
 title: Cột mốc trong một hình
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/01-cgm-opening.md
-source_hash: "00000000"
+source_hash: "896218f4"
 translator: agent
 reviewed_by: ""
 ---

@@ -21,6 +21,6 @@ chapters:
   - 12-conjugate-gradients
   - 13-preconditioning
 source: content/C3-numerical-linear-algebra/volume.yaml
-source_hash: "25b5ac33"
+source_hash: "df8fe958"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp gradient liên hợp và chặn Chebyshev
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/index.md
-source_hash: "00000000"
+source_hash: "101fab1d"
 translator: agent
 reviewed_by: ""
 ---
