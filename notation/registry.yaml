@@ -1363,6 +1363,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: C3/12-conjugate-gradients
+        meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
         meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
   - latex: '\Gamma(x)'
@@ -1808,6 +1810,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C3/12-conjugate-gradients
+        meaning: 'the rate $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$'
       - scope: C3/03-lu-cholesky
         meaning: the largest entry off the diagonal in column r of the active block, in Bunch-Kaufman pivoting
       - scope: S22/03-standard-deviation
@@ -3997,6 +4001,9 @@ symbols:
     meaning: the central projection x to (x1/x3, x2/x3) from the hyperboloid H^2 onto the Klein model
     concept: klein-model
     volume: G2
+    local:
+      - scope: C3/12-conjugate-gradients
+        meaning: 'the condition number $\lambda_n/\lambda_1$'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance

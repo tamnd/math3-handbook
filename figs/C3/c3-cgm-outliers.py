@@ -4,14 +4,15 @@ equally spaced in [1, 10]; the same with the largest replaced by 1000; the same 
 and four clusters of 25 points, equally spaced within 1 percent about 1, 2, 5 and 10. The dashed line is the bound
 2/(sigma^k + sigma^-k) for kappa = 10. The program checks that the energy norms of the errors fall below 1e-8 at steps
 29, 29, 35 and 16, that the curve with the large outlier stays under the bound 2/(sigma^(k-1) + sigma^-(k-1)) of
-thm:cgm-outlier, and that in plain floating point the large outlier delays the step to 33."""
+thm:cgm-outlier, that in plain floating point the large outlier delays the step to 33, and that the factor
+(10 - 0.01)/0.01 = 999 of a small outlier costs the bound for kappa = 10 about 11 steps."""
 
 import math
 
 import numpy as np
 
 from _arn import ylog_axes
-from _cgm import bound, cg, first_below
+from _cgm import bound, cg, first_below, sigma
 from mhb.figlib import WIDE, figure
 
 BASE = np.linspace(1, 10, 100)
@@ -33,6 +34,7 @@ RUNS = {name: run(d) for name, d in SPECTRA.items()}
 assert [first_below(h, 1e-8) for h in RUNS.values()] == [29, 29, 35, 16]
 assert all(v <= bound(10, k - 1) for k, v in enumerate(RUNS["large"]) if k >= 1 and v > 1e-13)
 assert first_below(run(SPECTRA["large"], full=False), 1e-8) == 33
+assert math.ceil(math.log(999) / math.log(1 / sigma(10))) == 11  # the steps that the factor 999 costs the bound
 
 ALT = ("A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 40 for four "
        "spectra, with a dashed bound line. The curves for the interval from 1 to 10 and for the same interval "

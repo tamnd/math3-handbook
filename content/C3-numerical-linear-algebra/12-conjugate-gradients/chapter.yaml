@@ -1,0 +1,5 @@
+title: Conjugate gradients and the Chebyshev bound
+budget: 28
+concepts: [energy-norm, conjugate-directions, cgnr, lsqr]
+figures: [c3-cgm-opening, c3-cgm-conjugate, c3-cgm-chebyshev-scaled, c3-cgm-equioscillation, c3-cgm-rate, c3-cgm-outliers, c3-cgm-superlinear, c3-cgm-finite, c3-cgm-greenbaum, c3-cgm-estimate, c3-cgm-lsqr]
+sources: [hestenes1952, lanczos1952, chebyshev1854, kaniel1966, daniel1967, paige1982, vandersluisvandervorst1986, greenbaum1989, strakostichy2002, meurantstrakos2006, greenbaum1997, saad2003, liesen2013, golubvanloan2013, trefethenbau1997, bjorck1996, paige1975, higham2002, lanczos1950]
