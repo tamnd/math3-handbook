@@ -1,7 +1,7 @@
 ---
 title: Phép nhân
 source: content/F3-set-theory/05-ordinal-arithmetic/02-oar-multiplication.md
-source_hash: "41ee2c4a"
+source_hash: "0104f6c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với các số thứ tự $\alpha$ và $\beta$, tích $\alpha \cdot \beta$ đư
 3. $\alpha \cdot \lambda = \sup \{\alpha \cdot \beta : \beta < \lambda\}$ với một số thứ tự giới hạn $\lambda$.
 
 Phép toán này là **phép nhân số thứ tự**.
+:::
+
+::: lean def:oar-multiplication
 :::
 
 Như với phép cộng, @thm:tfr-recursion cho hàm $\beta \mapsto \alpha \cdot \beta$, và với số tự nhiên định nghĩa này là tích thông thường. Trường hợp 2 cho $\alpha \cdot 1 = \alpha$ và $\alpha \cdot 2 = \alpha + \alpha$, nên tên $\omega \cdot 2$ của Chương 3 giờ là tổng $\omega + \omega$. Trường hợp 3 cho
@@ -38,6 +41,9 @@ $$
 $$
 :::
 
+::: lean def:oar-ordered-product
+:::
+
 Thứ tự này so sánh tọa độ thứ hai trước. Vậy $A \otimes B$ là một hàng các bản sao của $A$, một bản sao $A \times \{b\}$ cho mỗi $b \in B$, theo thứ tự của $B$. Đây là thứ tự từ điển của Chương 3 với hai tọa độ đọc theo thứ tự ngược lại. Nếu $A$ và $B$ là các thứ tự tốt, thì $A \otimes B$ cũng vậy, theo @prop:wo-lex-product áp dụng cho $B \times A$.
 
 ::: proposition prop:oar-mul-type (Tích như một kiểu thứ tự)
@@ -54,6 +60,9 @@ Như trong @prop:oar-add-type, chỉ cần xét các số thứ tự $\alpha$ v�
 1. Tập $\alpha \otimes 0$ rỗng, có kiểu $0$.
 2. Thứ tự $\alpha \otimes (\beta + 1)$ là $\alpha \otimes \beta$ theo sau bởi thêm một bản sao $\alpha \times \{\beta\}$ của $\alpha$. Vậy nó đẳng cấu với $(\alpha \otimes \beta) \oplus \alpha$, có kiểu $\alpha \cdot \beta + \alpha$ theo @prop:oar-add-type và giả thiết quy nạp.
 3. Với một giới hạn $\lambda$, các tập $\alpha \otimes \beta$ với $\beta < \lambda$ là các đoạn đầu của $\alpha \otimes \lambda$, và hợp của chúng là $\alpha \otimes \lambda$. Áp dụng @lem:oar-union.
+:::
+
+::: lean prop:oar-mul-type
 :::
 
 Hai tích của phần mở đầu trông như sau. Thứ tự $2 \otimes \omega$ là $\omega$ bản sao của một cặp điểm: một hàng có điểm đầu và không có điểm cuối, trong đó mỗi điểm có một điểm tiếp theo, tức là một bản sao của $\omega$. Thứ tự $\omega \otimes 2$ là hai bản sao của $\omega$, bản này sau bản kia. @fig:oar-omega-times-two vẽ hai hàng này.
@@ -88,6 +97,9 @@ Ta dùng @prop:oar-mul-type và phương pháp của @prop:oar-add-laws.
 6. Ánh xạ đồng nhất của $\beta \times \alpha$ là một ánh xạ tăng từ $\beta \otimes \alpha$ vào $\gamma \otimes \alpha$. Áp dụng @lem:oar-embed.
 7. Một tập tích $\alpha \times \beta$ rỗng chỉ khi một trong các thừa số rỗng.
 8. Với $\alpha = 0$ cả hai vế là $0$. Với $\alpha > 0$, lặp lại phần 7 của @prop:oar-add-laws, với phần 4 thay cho phần 3 của chứng minh đó.
+:::
+
+::: lean prop:oar-mul-laws
 :::
 
 Vậy $\beta \mapsto \alpha \cdot \beta$ là một hàm chuẩn tắc với $\alpha > 0$. Ba luật của số tự nhiên không còn đúng. Tính giao hoán sai, vì $2 \cdot \omega \ne \omega \cdot 2$. Luật giản ước bên phải sai, vì $1 \cdot \omega = 2 \cdot \omega$. Và luật phân phối bên phải sai:

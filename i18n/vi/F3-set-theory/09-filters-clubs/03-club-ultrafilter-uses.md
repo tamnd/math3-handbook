@@ -1,7 +1,7 @@
 ---
 title: Siêu lọc trong ứng dụng
 source: content/F3-set-theory/09-filters-clubs/03-club-ultrafilter-uses.md
-source_hash: "9caa0ffa"
+source_hash: "8a68c7e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$
 A \cap R^i_{h_0} \cap R^i_{h_1} \cap \dots \cap R^i_{h_k}
 $$ {#eq:club-ramsey-step}
 là giao của hữu hạn phần tử của $U$, nên nó thuộc $U$. Một siêu lọc không chính không chứa tập hữu hạn nào, nên tập này vô hạn. Gọi $h_{k+1}$ là phần tử nhỏ nhất của nó. Khi đó $h_{k+1} > h_k$, $h_{k+1} \in A$, và $c(h_j, h_{k+1}) = i$ với mỗi $j \le k$. Vậy $H = \{h_k : k \in \omega\}$ vô hạn, và $c(h_j, h_k) = i$ mỗi khi $j < k$.
+:::
+
+::: lean thm:club-ramsey
 :::
 
 Chứng minh không thực hiện lựa chọn nào sau khi cố định $U$: mỗi $h_{k+1}$ là một phần tử nhỏ nhất. @fig:club-ramsey cho thấy một phép tô màu và một tập thuần nhất. Bản thân định lý Ramsey không cần tiên đề chọn. Trong @exr:club-ramsey, bạn thay $U$ bằng một dãy các tập vô hạn. D2 nghiên cứu dạng hữu hạn của định lý, với các số Ramsey.

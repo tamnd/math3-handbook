@@ -8,6 +8,9 @@ Does each set appear at some stage? The stages are built from the empty set, so 
 Let $x$ be a set. Define $x_0 = x$ and $x_{n+1} = \bigcup x_n$ by recursion on $n$. The **transitive closure** of $x$ is the set $\operatorname{TC}(x) = \bigcup_{n \in \omega} x_n$.
 :::
 
+::: lean def:cum-transitive-closure
+:::
+
 The sets $x_n$ exist by the recursion theorem of Chapter 2 (@thm:zrel-recursion), and the union exists by replacement and union. So $\operatorname{TC}(x)$ holds the members of $x$, the members of the members, and so on. It is transitive: if $z \in y \in x_n$, then $z \in x_{n+1}$. It includes $x$, since $x = x_0$. It is the least such set. If $T$ is transitive and $x \subseteq T$, then by induction each $x_n \subseteq T$, so $\operatorname{TC}(x) \subseteq T$. A transitive set is its own transitive closure. @fig:cum-transitive-closure shows an example.
 
 ::: figure fig:cum-transitive-closure {fig=f3-cum-transitive-closure width=0.85}
@@ -22,10 +25,16 @@ Under the axioms of ZF, each set is a member of some stage $V_\alpha$. So $V$ is
 Suppose that some set $x$ is in no stage. Let $T = \operatorname{TC}(\{x\})$, a transitive set with $x \in T$. By separation, $Y = \{z \in T : z \text{ is in no stage}\}$ is a set, and $x \in Y$. By foundation, $Y$ has a member $z$ with $z \cap Y = \emptyset$. Each $w \in z$ is in $T$, since $T$ is transitive, and $w \notin Y$. So each $w \in z$ is in some stage; let $\alpha_w$ be the least $\alpha$ with $w \in V_\alpha$. By replacement, $\alpha = \sup\{\alpha_w : w \in z\}$ exists. Then $w \in V_{\alpha_w} \subseteq V_\alpha$ for each $w \in z$, by @prop:cum-stage-transitive. So $z \subseteq V_\alpha$, and $z \in V_{\alpha + 1}$. This contradicts $z \in Y$.
 :::
 
+::: lean thm:cum-foundation-hierarchy
+:::
+
 Each set appears at a first stage, and we measure the set by it.
 
 ::: definition def:cum-rank (Rank)
 The **rank** of a set $x$, written $\operatorname{rank}(x)$, is the least ordinal $\alpha$ with $x \subseteq V_\alpha$.
+:::
+
+::: lean def:cum-rank
 :::
 
 The least $\alpha$ exists by @thm:cum-foundation-hierarchy: if $x \in V_\beta$, then $x \subseteq V_\beta$ since $V_\beta$ is transitive. Since $x \subseteq V_\alpha$ means $x \in V_{\alpha + 1}$, the rank of $x$ is also the least $\alpha$ with $x \in V_{\alpha + 1}$. Mathlib uses this definition, as Section 10.7 shows. For example, $\operatorname{rank}(\emptyset) = 0$ and $\operatorname{rank}(\{\emptyset\}) = 1$. @fig:cum-rank marks the ranks in a small set.
@@ -51,6 +60,9 @@ Part 2. Let $\alpha = \operatorname{rank}(x)$. Then $y \in x \subseteq V_\alpha$
 Part 3. Let $\alpha$ be the supremum. By part 2, $\operatorname{rank}(y) + 1 \le \operatorname{rank}(x)$ for each $y \in x$, so $\alpha \le \operatorname{rank}(x)$. Conversely, each $y \in x$ has $\operatorname{rank}(y) < \alpha$, so $y \in V_\alpha$ by part 1, and $x \subseteq V_\alpha$. So $\operatorname{rank}(x) \le \alpha$.
 
 Part 4. By induction on $\alpha$ and part 3, $\operatorname{rank}(\alpha) = \sup\{\beta + 1 : \beta < \alpha\} = \alpha$.
+:::
+
+::: lean prop:cum-rank-properties
 :::
 
 Part 4 shows that $V$ contains each ordinal. So $V$ is not a set, by the Burali-Forti paradox of Chapter 3. Part 3 computes the rank from the ranks of the members, with no reference to the stages. For a hereditarily finite set, given by its Ackermann code, this is a short recursion.

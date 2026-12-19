@@ -57,6 +57,9 @@ $$
 Then $M'$ contains $(a, b)$, so it is larger than $M$. @exr:cho-szpilrajn-step asks you to check that $M'$ is a partial order. This contradicts the maximality of $M$. So $M$ is total, and it is a linear extension of $R$.
 :::
 
+::: lean thm:cho-szpilrajn
+:::
+
 Edward Szpilrajn proved the theorem in 1930 [@szpilrajn1930].
 
 ## Finite character
@@ -65,6 +68,9 @@ Many families of sets have this form: a set is in the family exactly when each o
 
 ::: definition def:cho-finite-character (Finite character)
 A family $\mathcal{F}$ of sets has **finite character** if, for each set $X$, $X \in \mathcal{F}$ if and only if each finite subset of $X$ is in $\mathcal{F}$.
+:::
+
+::: lean def:cho-finite-character
 :::
 
 The chains of a poset form a family of finite character, since a set is a chain when each subset with two elements is. So do the independent sets of a graph, and the linearly independent sets of a vector space. A nonempty family of finite character contains $\emptyset$, as $\emptyset$ is a finite subset of each member.
@@ -79,6 +85,9 @@ We call this statement **Tukey's lemma**.
 Order $\mathcal{F}$ by inclusion. The empty chain has the upper bound $\emptyset \in \mathcal{F}$. Let $C$ be a nonempty chain in $\mathcal{F}$, and let $U = \bigcup C$. A finite subset $\{u_1, \dots, u_k\}$ of $U$ has each $u_j$ in some $X_j \in C$. The sets $X_1, \dots, X_k$ are nested, so the largest of them contains all the $u_j$. So each finite subset of $U$ is a subset of a member of $C$, and it is in $\mathcal{F}$ by finite character. So $U \in \mathcal{F}$. By Zorn's lemma, $\mathcal{F}$ has a maximal element.
 :::
 
+::: lean prop:cho-tukey
+:::
+
 ::: proposition prop:cho-hausdorff (The Hausdorff maximal principle)
 Assume the axiom of choice. In each partially ordered set, each chain is a subset of a maximal chain.
 :::
@@ -87,6 +96,9 @@ We call this statement the **Hausdorff maximal principle**.
 
 ::: proof
 Let $C$ be a chain in $P$. Let $\mathcal{F}$ be the family of the sets $X \subseteq P \setminus C$ such that $C \cup X$ is a chain. It contains $\emptyset$, and it has finite character, since $C \cup X$ is a chain when $C \cup X_0$ is a chain for each finite $X_0 \subseteq X$. By Tukey's lemma, $\mathcal{F}$ has a maximal element $X$, and $C \cup X$ is a maximal chain that contains $C$.
+:::
+
+::: lean prop:cho-hausdorff
 :::
 
 ::: example ex:cho-independent-set (A maximal independent set)

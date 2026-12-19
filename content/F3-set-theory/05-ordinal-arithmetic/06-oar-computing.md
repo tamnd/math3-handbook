@@ -71,6 +71,9 @@ $$
 Let $\gamma$ be a limit. Then $\xi < \omega^\delta$ for some $\delta < \gamma$, and the hypothesis gives $\xi + \omega^\eta = \omega^\eta$ for $\delta \le \eta < \gamma$. Taking the supremum over these $\eta$ gives $\xi + \omega^\gamma = \omega^\gamma$.
 :::
 
+::: lean lem:oar-absorb
+:::
+
 ::: lemma lem:oar-normal-arith (Sum and product of normal forms)
 Let $\alpha = \omega^{\beta_1} \cdot c_1 + \rho$ be in Cantor normal form, with $\rho < \omega^{\beta_1}$ the rest of its terms.
 
@@ -83,6 +86,9 @@ Let $\alpha = \omega^{\beta_1} \cdot c_1 + \rho$ be in Cantor normal form, with 
 1. The term $\omega^\beta \cdot c$ is below $\omega^{\beta + 1} \le \omega^{\beta_1}$; apply @lem:oar-absorb. The terms of $\alpha$ below $\beta'$ add up to an ordinal below $\omega^{\beta'}$, by @lem:oar-normal-bound, so they are absorbed by $\omega^{\beta'}$, and by associativity by the leading term of $\alpha'$. The merge is left distributivity.
 2. By induction on $n$. The case $n = 1$ is clear. Then $\alpha \cdot (n + 1) = \alpha \cdot n + \alpha = \omega^{\beta_1} \cdot (c_1 n) + \rho + \omega^{\beta_1} \cdot c_1 + \rho$, and $\rho + \omega^{\beta_1} \cdot c_1 = \omega^{\beta_1} \cdot c_1$ by part 1. Left distributivity gives $\omega^{\beta_1} \cdot (c_1 n + c_1) + \rho$.
 3. By part 2 and @lem:oar-normal-bound, $\omega^{\beta_1} \cdot n \le \alpha \cdot n < \omega^{\beta_1 + 1}$ for each $n \ge 1$. Taking suprema, $\alpha \cdot \omega = \omega^{\beta_1} \cdot \omega = \omega^{\beta_1 + 1}$. For $\beta \ge 1$ write $\beta = 1 + \beta'$ by @thm:oar-division. Then $\alpha \cdot \omega^\beta = \alpha \cdot \omega \cdot \omega^{\beta'} = \omega^{\beta_1 + 1} \cdot \omega^{\beta'} = \omega^{\beta_1 + \beta}$, by part 2 of @prop:oar-exp-laws.
+:::
+
+::: lean lem:oar-normal-arith
 :::
 
 Part 1 gives the sum, and parts 2 and 3 with left distributivity give the product:
@@ -165,6 +171,9 @@ The trees of normal forms are finite as long as each exponent is smaller than th
 An **epsilon number** is an ordinal $\varepsilon$ with $\omega^\varepsilon = \varepsilon$.
 :::
 
+::: lean def:oar-epsilon-number
+:::
+
 The map $\beta \mapsto \omega^\beta$ is a normal function, by parts 4 and 7 of @prop:oar-exp-laws. So @thm:tfr-fixed-point says that it has fixed points above each ordinal, and that the least one is the supremum of the iterates of the map. The tower starts at $\omega$:
 
 $$
@@ -187,6 +196,9 @@ The tower $\omega$, $\omega^\omega$, $\omega^{\omega^\omega}$ and so on, drawn a
 1. The ordinal $\varepsilon_0$ is a limit, and the $e_n$ are cofinal in it, so part 7 of @prop:oar-exp-laws gives $\omega^{\varepsilon_0} = \sup_n \omega^{e_n} = \sup_n e_{n + 1} = \varepsilon_0$. Let $\omega^\varepsilon = \varepsilon$. No natural number $n$ has $\omega^n = n$, so $\varepsilon \ge \omega = e_0$. If $e_n \le \varepsilon$, then $e_{n + 1} = \omega^{e_n} \le \omega^\varepsilon = \varepsilon$. So each $e_n \le \varepsilon$, and $\varepsilon_0 \le \varepsilon$.
 2. Let $\beta_1$ be the leading exponent. Then $\omega^{\beta_1} \le \alpha$, and $\beta_1 \le \omega^{\beta_1}$ by part 6 of @prop:oar-exp-laws. If $\beta_1 = \alpha$, then $\omega^\alpha = \alpha$, an epsilon number below $\varepsilon_0$, which part 1 rules out. So the exponents are at most $\beta_1 < \alpha$.
 3. By part 2, each exponent of $\alpha$ is smaller than $\alpha$, each of its exponents is smaller again, and so on. A descending sequence of ordinals is finite (@prop:wo-basic-facts), so each branch of the tree ends, and the tree is finite by induction on $\alpha$. For the converse, use induction on the height of the tree. The empty tree is $0$. If the exponents of a tree are below $\varepsilon_0$, there are finitely many of them, so all are below one $e_n$. Then @lem:oar-normal-bound puts the tree below $\omega^{\beta_1 + 1} \le \omega^{e_n} = e_{n + 1}$.
+:::
+
+::: lean prop:oar-epsilon-zero
 :::
 
 The next epsilon number $\varepsilon_1$ is the limit of $\varepsilon_0 + 1$, $\omega^{\varepsilon_0 + 1}$, $\omega^{\omega^{\varepsilon_0 + 1}}$, and so on. The normal form of $\varepsilon_0$ is $\omega^{\varepsilon_0}$, a tree that never ends. The package `examples/F3/cnf` knows only finite trees, so it stops below $\varepsilon_0$.

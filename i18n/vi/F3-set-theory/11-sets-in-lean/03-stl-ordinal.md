@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự như một thương của các thứ tự tốt
 source: content/F3-set-theory/11-sets-in-lean/03-stl-ordinal.md
-source_hash: "028d847d"
+source_hash: "ceaa9ffd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Hai thứ tự tốt `r` trên `α` và `s` trên `β`, với `α` và `β` tron
 
 ::: proof
 Quan hệ đẳng cấu giữa các thứ tự tốt phản xạ, đối xứng và bắc cầu, như với các tương đương giữa các kiểu. Mathlib định nghĩa `Ordinal.{u}` là thương theo quan hệ này, và `type r` là lớp của `r`. Hai lớp bằng nhau khi và chỉ khi các thứ tự tốt của chúng đẳng cấu. Thương được dựng từ mọi kiểu của `Type u`, nên nó nằm trong `Type (u + 1)`.
+:::
+
+::: lean prop:stl-ordinal-quotient
 :::
 
 ```lean
@@ -57,6 +60,9 @@ Kiểu `Ordinal.{u}` không tương đương với bất kỳ kiểu nào trong 
 
 ::: proof
 Giả sử `e : Ordinal.{u} ≃ α`, với `α` trong `Type u`. Chuyển thứ tự của các số thứ tự sang `α` dọc theo `e`. Điều này cho một thứ tự tốt trên `α`, và do đó một số thứ tự $o$ trong `Ordinal.{u}`, kiểu của mọi số thứ tự của `Ordinal.{u}`. Các số thứ tự nhỏ hơn $o$ tạo thành một đoạn đầu thực sự của thứ tự này, và kiểu của đoạn đó chính là $o$, như trong chứng minh của @thm:wo-burali-forti. Vậy thứ tự này đẳng cấu với một đoạn đầu thực sự của chính nó, điều mà @prop:wo-no-segment-iso cấm.
+:::
+
+::: lean prop:stl-not-small
 :::
 
 ```lean

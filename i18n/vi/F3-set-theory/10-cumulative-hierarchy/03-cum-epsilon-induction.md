@@ -1,7 +1,7 @@
 ---
 title: Quy nạp theo ∈ và đệ quy theo ∈
 source: content/F3-set-theory/10-cumulative-hierarchy/03-cum-epsilon-induction.md
-source_hash: "833886c8"
+source_hash: "4ab0dc9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\varphi(x)$ là một công thức, có thể có tham số. Giả sử r�
 
 ::: proof
 Giả sử $\varphi(x)$ sai với một $x$ nào đó. Trong các tập mà $\varphi$ sai, chọn một tập có hạng nhỏ nhất, theo @thm:cum-foundation-hierarchy và thứ tự tốt của các số thứ tự; gọi nó là $x$. Mỗi $y \in x$ có hạng nhỏ hơn theo @prop:cum-rank-properties, nên $\varphi(y)$ đúng. Theo giả thiết, $\varphi(x)$ đúng, và đó là một mâu thuẫn.
+:::
+
+::: lean thm:cum-epsilon-induction
 :::
 
 Nguyên lý này là **quy nạp theo ∈**. Bạn cũng có thể chứng minh nó bằng bao đóng bắc cầu thay cho hạng: áp dụng tiên đề chính quy cho tập các phần tử của $\operatorname{TC}(\{x\})$ mà $\varphi$ sai. Đây là một ứng dụng đầu tiên.

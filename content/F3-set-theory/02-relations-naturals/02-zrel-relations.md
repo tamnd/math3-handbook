@@ -14,9 +14,15 @@ For all sets $A$ and $B$ there is exactly one set whose elements are the pairs $
 Let $a \in A$ and $b \in B$. Then $\{a\}$ and $\{a, b\}$ are subsets of $A \cup B$, so they are elements of $\mathcal{P}(A \cup B)$. So $(a, b) = \{\{a\}, \{a, b\}\}$ is a subset of $\mathcal{P}(A \cup B)$, and an element of $\mathcal{P}(\mathcal{P}(A \cup B))$. Separation with the formula $\exists a \in A \; \exists b \in B \; z = (a, b)$ cuts out of this set the elements $z$ that are pairs of this kind. By extensionality there is only one such set.
 :::
 
+::: lean prop:zrel-product-set
+:::
+
 ::: definition def:zrel-product (Product)
 The *product* of the sets $A$ and $B$ is the set of @prop:zrel-product-set:
 $$ A \times B = \{z \in \mathcal{P}(\mathcal{P}(A \cup B)) : \exists a \in A \; \exists b \in B \; z = (a, b)\} . $$
+:::
+
+::: lean def:zrel-product
 :::
 
 The proof uses five axioms: pairing and union for $A \cup B$, power set twice, separation once, and extensionality for uniqueness. @fig:zrel-product-inside shows the sizes for a small case. The set $\mathcal{P}(\mathcal{P}(A \cup B))$ is large, and the product is a small part of it.

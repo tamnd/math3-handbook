@@ -16,6 +16,9 @@ Mathlib proves the following three theorems.
 The listings of this section give the proofs: the first two are the Mathlib theorems `Cardinal.mul_eq_self` and `Cardinal.sum_lt_prod`, and the third is the theorem `continuum_ne_aleph_omega` below.
 :::
 
+::: lean thm:stl-milestone
+:::
+
 ## The product of a cardinal with itself
 
 ```lean

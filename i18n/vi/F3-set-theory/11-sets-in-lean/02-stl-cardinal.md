@@ -1,7 +1,7 @@
 ---
 title: Bản số như một thương của các kiểu
 source: content/F3-set-theory/11-sets-in-lean/02-stl-cardinal.md
-source_hash: "a549fd4a"
+source_hash: "2f6f2ecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Với các kiểu `α` và `β` trong `Type u`, quan hệ “có một tương �
 
 ::: proof
 Một tương đương `α ≃ β` là một song ánh được cho cùng với nghịch đảo của nó. Ánh xạ đồng nhất là một tương đương, nghịch đảo của một tương đương là một tương đương, và hai tương đương hợp thành được với nhau. Vậy quan hệ này phản xạ, đối xứng và bắc cầu. Mathlib định nghĩa `Cardinal.{u}` là thương của `Type u` theo quan hệ này, và `#α` là lớp của `α`. Hai lớp bằng nhau khi và chỉ khi các kiểu của chúng có quan hệ với nhau, đó chính là khẳng định. Thương được dựng từ mọi kiểu của `Type u`, nên nó nằm trong `Type (u + 1)`.
+:::
+
+::: lean prop:stl-cardinal-quotient
 :::
 
 ```lean

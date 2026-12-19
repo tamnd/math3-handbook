@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự đầu và bản số
 source: content/F3-set-theory/06-cardinals/01-crd-cardinals.md
-source_hash: "7810946f"
+source_hash: "afaa2d80"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Mỗi số thứ tự vô hạn cùng lực lượng với nhiều số thứ t�
 Một số thứ tự $\kappa$ là một **số thứ tự đầu** khi không số thứ tự $\alpha < \kappa$ nào cùng lực lượng với $\kappa$.
 :::
 
+::: lean def:crd-initial-ordinal
+:::
+
 Mỗi số tự nhiên $n$ là một số thứ tự đầu, vì một tập hữu hạn không cùng lực lượng với một tập con thực sự của chính nó, theo nguyên lý chuồng bồ câu của F1. Số thứ tự $\omega$ là một số thứ tự đầu, vì mỗi $n < \omega$ là hữu hạn còn $\omega$ thì không. Số thứ tự $\omega + 1$ không phải, theo song ánh ở trên.
 
 ::: proposition prop:crd-initial-limit (Các số thứ tự đầu vô hạn là giới hạn)
@@ -34,6 +37,9 @@ Mỗi số thứ tự đầu vô hạn là một số thứ tự giới hạn.
 
 ::: proof
 Cho $\alpha$ là một số thứ tự vô hạn. Khi đó $\omega \subseteq \alpha$. Ánh xạ $f$ trên $\alpha + 1$ với $f(\alpha) = 0$, $f(n) = n + 1$ với $n < \omega$, và $f(\beta) = \beta$ với $\omega \le \beta < \alpha$ là một song ánh từ $\alpha + 1$ lên $\alpha$. Vậy số thứ tự kế tiếp $\alpha + 1$ cùng lực lượng với số thứ tự nhỏ hơn $\alpha$, và nó không phải là số thứ tự đầu. Một số thứ tự vô hạn không bằng $0$, nên theo @prop:wo-three-kinds một số thứ tự đầu vô hạn là một giới hạn.
+:::
+
+::: lean prop:crd-initial-limit
 :::
 
 Chiều ngược lại sai: $\omega \cdot 2$ là một số thứ tự giới hạn, và nó đếm được.
@@ -50,8 +56,14 @@ Một thứ tự tốt trên $A$ có một kiểu thứ tự $\alpha$, theo @thm
 Cho $\kappa < \kappa'$ là hai số thứ tự đầu cùng lực lượng với $A$. Khi đó $\kappa$ và $\kappa'$ cùng lực lượng, và $\kappa'$ không phải là số thứ tự đầu. Vậy chỉ có một số như thế.
 :::
 
+::: lean prop:crd-unique-initial
+:::
+
 ::: definition def:crd-cardinal (Bản số)
 Một **bản số** là một số thứ tự đầu. Với một tập $A$ có một thứ tự tốt, bản số của $A$, viết là $|A|$, là số thứ tự nhỏ nhất cùng lực lượng với $A$.
+:::
+
+::: lean def:crd-cardinal
 :::
 
 Trong ZF không có tiên đề chọn, một số tập có thể không có thứ tự tốt nào, và khi đó $|A|$ không có nghĩa theo nghĩa của ta. Chương 7 chứng minh rằng tiên đề chọn cho mỗi tập một thứ tự tốt. Từ @sec:crd-exponentiation trở đi ta dùng tiên đề chọn, để mỗi tập có một bản số. Trước đó, mỗi tập nhận một bản số là một tập có một thứ tự tốt mà ta có thể gọi tên.
@@ -72,6 +84,9 @@ Cho $A$ và $B$ là các tập có thứ tự tốt.
 2. Nếu $|A| \le |B|$, thì $|A| \subseteq |B|$, và $A \approx |A| \subseteq |B| \approx B$ cho một đơn ánh từ $A$ vào $B$. Cho $A \preceq B$, và giả sử $|B| < |A|$. Khi đó $|B| \subseteq |A|$, nên $|B| \preceq |A|$. Cũng có $|A| \preceq |B|$, từ $A \preceq B$. Theo @thm:schroeder-bernstein, $|A|$ cùng lực lượng với số thứ tự nhỏ hơn $|B|$, và nó không phải là số thứ tự đầu. Điều này sai, nên $|A| \le |B|$.
 
 3. Hai số thứ tự bất kỳ so sánh được, theo @thm:wo-comparison, nên $|A| \le |B|$ hoặc $|B| \le |A|$. Phần 2 kết thúc chứng minh.
+:::
+
+::: lean prop:crd-compare
 :::
 
 Phần 3 cần các thứ tự tốt. Không có chúng, việc so sánh được hai tập bất kỳ tương đương với tiên đề chọn. Hartogs chứng minh điều này năm 1915, bằng định lý của mục tiếp theo. F1 đã phát biểu nó ở @rem:card-axiom-of-choice.

@@ -43,6 +43,9 @@ For types `α` and `β` in `Type u`, the relation "there is an equivalence `α �
 An equivalence `α ≃ β` is a bijection given with its inverse. The identity is an equivalence, the inverse of an equivalence is one, and two equivalences compose. So the relation is reflexive, symmetric and transitive. Mathlib defines `Cardinal.{u}` as the quotient of `Type u` by this relation, and `#α` as the class of `α`. Two classes are equal exactly when their types are related, which is the claim. The quotient is built from all the types of `Type u`, so it lives in `Type (u + 1)`.
 :::
 
+::: lean prop:stl-cardinal-quotient
+:::
+
 ```lean
 example (α β : Type) (e : α ≃ β) : #α = #β := mk_congr e
 example (α β : Type) : #α = #β ↔ Nonempty (α ≃ β) := Cardinal.eq

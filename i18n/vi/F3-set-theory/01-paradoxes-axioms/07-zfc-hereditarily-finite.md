@@ -1,7 +1,7 @@
 ---
 title: Các tập hữu hạn di truyền
 source: content/F3-set-theory/01-paradoxes-axioms/07-zfc-hereditarily-finite.md
-source_hash: "18488ef3"
+source_hash: "217aa30c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Vậy $H_1 = \{\emptyset\}$, $H_2 = \{\emptyset, \{\emptyset\}\}$ và $H_3 = \{\
 Một tập $x$ là một **tập hữu hạn di truyền** nếu $x \in H_n$ với một số tự nhiên $n$ nào đó. Ta viết $\mathrm{HF}$ cho lớp các tập hữu hạn di truyền.
 :::
 
+::: lean def:zfc-hereditarily-finite
+:::
+
 Cái tên có lý do sau. Mỗi $H_n$ là hữu hạn, nên mỗi tập hữu hạn di truyền là hữu hạn; các phần tử của nó nằm trong $H_{n-1}$, nên chúng cũng hữu hạn; và cứ thế đi xuống. Ngược lại, dưới tiên đề chính quy, một tập là hữu hạn di truyền đúng khi nó hữu hạn, các phần tử của nó hữu hạn, các phần tử của chúng hữu hạn, và cứ thế (@exr:zfc-hf-finite). Với tiên đề vô hạn, $\mathrm{HF} = \bigcup \{H_n : n \in \omega\}$ là một tập theo tiên đề thay thế và tiên đề hợp. Chương 10 gọi nó là $V_\omega$.
 
 ::: lemma lem:zfc-stages (Các tầng lớn dần)
@@ -30,6 +33,9 @@ Với mỗi $n$:
 
 ::: proof
 Phần 3 là định nghĩa của $H_{n+1}$. Ta chứng minh phần 1 và 2 cùng lúc bằng quy nạp theo $n$. Với $n = 0$ không có gì phải chứng minh, vì $H_0$ rỗng. Giả sử cả hai phần đúng với $n$. Cho $x \in H_{n+1}$, nên $x \subseteq H_n$. Theo phần 1 với $n$, $x \subseteq H_{n+1}$, nên $x \in H_{n+2}$. Đây là phần 1 với $n + 1$. Nếu $y \in x$, thì $y \in H_n \subseteq H_{n+1}$. Đây là phần 2 với $n + 1$.
+:::
+
+::: lean lem:zfc-stages
 :::
 
 Theo phần 2, một phần tử của một tập hữu hạn di truyền là hữu hạn di truyền. Một lớp có tính chất này là *bắc cầu*. Chương 2 biến các tập bắc cầu thành một công cụ chính.
@@ -154,6 +160,9 @@ Ta dùng @lem:zfc-stages và @thm:zfc-ackermann. Các phần tử của các t�
 *Chọn.* Cho $\mathcal{F} \in \mathrm{HF}$ là một tập gồm các tập khác rỗng. Đặt $f(X)$ là phần tử của $X$ có mã nhỏ nhất. Hàm $f$ là một tập hữu hạn các cặp có thứ tự gồm các tập hữu hạn di truyền. Với các cặp của Chương 2, mỗi cặp như vậy thuộc $\mathrm{HF}$, nên $f \in \mathrm{HF}$.
 
 *Tiên đề vô hạn không đúng.* Một tập quy nạp chứa các tập khác nhau $\emptyset, S(\emptyset), S(S(\emptyset)), \dots$ (@exr:zfc-successors-differ), nên nó vô hạn. Mỗi tập hữu hạn di truyền là hữu hạn, nên không tập nào trong chúng là tập quy nạp.
+:::
+
+::: lean thm:zfc-hf-model
 :::
 
 Vậy, nếu ZFC phi mâu thuẫn, các tiên đề của ZFC không có tiên đề vô hạn không chứng minh được tiên đề vô hạn. Nếu chúng chứng minh được, chứng minh đó cũng sẽ đúng bên trong $\mathrm{HF}$, nơi tiên đề vô hạn sai, và ZFC sẽ chứng minh được một mâu thuẫn. Theo nghĩa này tiên đề vô hạn là tiên đề duy nhất đưa lý thuyết tập hợp vượt qua cái hữu hạn. Các tiên đề khác chỉ dựng các tập hữu hạn từ các tập hữu hạn.

@@ -8,6 +8,9 @@ A function on a set of ordinals that sends each point below itself presses the p
 Let $S \subseteq \kappa$. A function $f : S \to \kappa$ is **regressive** if $f(\alpha) < \alpha$ for each $\alpha \in S$ with $\alpha > 0$.
 :::
 
+::: lean def:club-regressive
+:::
+
 For example, on the limit ordinals below $\omega_1$, the map that sends $\omega \cdot \beta + \omega$ to $\beta$ and each other limit to $0$ is regressive. On $\omega$, the map $n \mapsto n - 1$ on the positive numbers is regressive and injective. The next theorem says that on a stationary subset of a regular uncountable cardinal, no regressive function is injective, and much more.
 
 ::: theorem thm:club-fodor (Fodor's lemma)
@@ -18,6 +21,9 @@ We call this theorem **Fodor's lemma**, or the *pressing-down lemma*.
 
 ::: proof
 Suppose not. Then for each $\gamma < \kappa$ the set $A_\gamma = \{\alpha \in S : f(\alpha) = \gamma\}$ is not stationary, and there is a club $C_\gamma$ with $C_\gamma \cap A_\gamma = \emptyset$. With the axiom of choice, we fix such a club for each $\gamma$. Let $C = \Delta_{\gamma < \kappa} C_\gamma$. It is a club by @prop:club-diagonal, and so is $C \setminus \{0\}$. As $S$ is stationary, there is $\alpha \in S \cap C$ with $\alpha > 0$. Let $\gamma = f(\alpha)$. Then $\gamma < \alpha$, since $f$ is regressive, and so $\alpha \in C_\gamma$, by the definition of $C$. But $\alpha \in A_\gamma$, and $C_\gamma \cap A_\gamma = \emptyset$. This is a contradiction.
+:::
+
+::: lean thm:club-fodor
 :::
 
 The proof is short because the diagonal intersection does the work. @fig:club-opening at the start of the chapter shows the statement. The theorem fails for $\kappa = \omega$, as the map $n \mapsto n - 1$ shows. There the proof breaks at @prop:club-diagonal, which needs $\operatorname{cf} \kappa > \omega$.

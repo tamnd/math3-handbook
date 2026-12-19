@@ -18,6 +18,9 @@ $$\kappa \le \sum_{\xi < \theta} |f(\xi)| < \prod_{\xi < \theta} \kappa = \kappa
 The strict inequality is König's theorem, since $|f(\xi)| < \kappa$ for each $\xi$.
 :::
 
+::: lean thm:cof-power-cof
+:::
+
 For a regular $\kappa$, the theorem says $\kappa < \kappa^\kappa = 2^\kappa$, which is Cantor's theorem. For a singular $\kappa$ it is new: for example $\aleph_\omega < \aleph_\omega^{\aleph_0}$.
 
 ::: corollary cor:cof-cof-power (The cofinality of a power)
@@ -30,12 +33,18 @@ $$\mu < \mu^{\operatorname{cf} \mu} \le \mu^\kappa = (\lambda^\kappa)^\kappa = \
 This is false, so $\operatorname{cf} \mu > \kappa$.
 :::
 
+::: lean cor:cof-cof-power
+:::
+
 ::: corollary cor:cof-continuum-not-aleph-omega (The continuum is not aleph omega)
 $2^{\aleph_0} \ne \aleph_\omega$.
 :::
 
 ::: proof
 By @cor:cof-cof-power, $\operatorname{cf} 2^{\aleph_0} > \aleph_0$. By @prop:cof-aleph-omega, $\operatorname{cf} \aleph_\omega = \aleph_0$.
+:::
+
+::: lean cor:cof-continuum-not-aleph-omega
 :::
 
 The same proof shows that $2^{\aleph_0}$ is not $\aleph_\alpha$ for any limit $\alpha$ of cofinality $\omega$, such as $\omega \cdot 2$ or $\omega^2$ (@exr:cof-continuum-values). Cantor's theorem rules out $\aleph_0$. Section 8.5 says that ZFC rules out no other aleph.

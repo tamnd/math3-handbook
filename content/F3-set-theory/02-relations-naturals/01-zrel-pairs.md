@@ -14,6 +14,9 @@ $$ (a, b) = \{\{a\}, \{a, b\}\} . $$
 We call $a$ its *first coordinate* and $b$ its *second coordinate*.
 :::
 
+::: lean def:zrel-kuratowski-pair
+:::
+
 The pair exists by the axiom of pairing, used three times: once for $\{a\} = \{a, a\}$, once for $\{a, b\}$, and once for the set of these two. @fig:zrel-kuratowski draws it as a tree. The first coordinate $a$ is in both elements of the pair, and the second coordinate $b$ is in one element only, unless $b = a$.
 
 ::: figure fig:zrel-kuratowski {fig=f3-zrel-kuratowski width=0.85}
@@ -41,6 +44,9 @@ If $a = c$ and $b = d$, then the two pairs are built from the same sets, so they
 Case $a = b$. Then $(a, b) = \{\{a\}\}$ has one element. So $(c, d)$ has one element, and $\{c\} = \{c, d\}$, which gives $c = d$. Then $\{\{a\}\} = \{\{c\}\}$, so $\{a\} = \{c\}$ and $a = c$. So $a = b = c = d$.
 
 Case $a \ne b$. Then $(a, b)$ has two elements, so $(c, d)$ has two elements, and $c \ne d$. The element $\{a\}$ of $(a, b)$ has one element, so in $(c, d)$ it must be the element with one element, which is $\{c\}$. So $\{a\} = \{c\}$ and $a = c$. The other elements must also be equal: $\{a, b\} = \{c, d\} = \{a, d\}$. Since $b \ne a$ and $b \in \{a, d\}$, we get $b = d$.
+:::
+
+::: lean thm:zrel-pair
 :::
 
 So the Kuratowski pair satisfies @def:sets-ordered-pair, and from now on "ordered pair" means this set. A proof in F1 that used only the rule of the pair is still a proof. The set has other properties that the rule does not give, for example $\{a\} \in (a, b)$. Nothing in mathematics depends on them, and a different choice of pair would serve as well. @exr:zrel-other-pair gives one.

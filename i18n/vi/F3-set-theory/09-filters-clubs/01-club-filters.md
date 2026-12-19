@@ -1,7 +1,7 @@
 ---
 title: Bộ lọc và iđêan trên một tập
 source: content/F3-set-theory/09-filters-clubs/01-club-filters.md
-source_hash: "7301a8e9"
+source_hash: "15bfd993"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ Một **bộ lọc** trên $S$ là một họ $F \subseteq \mathcal{P}(S)$ có b
 4. Nếu $A \in F$ và $B \in F$ thì $A \cap B \in F$.
 :::
 
+::: lean def:club-filter
+:::
+
 Hãy đọc $A \in F$ là “$A$ lớn”. Khi đó toàn bộ tập là lớn còn tập rỗng thì không, một tập chứa một tập lớn là lớn, và hai tập lớn giao nhau thành một tập lớn. Bằng quy nạp, giao của hữu hạn phần tử của $F$ thuộc $F$, nên nó khác rỗng. Một số sách bỏ tính chất 2 và gọi một bộ lọc có tính chất 2 là *thực sự*. Mathlib cũng làm vậy, như Mục 9.8 cho thấy.
 
 ::: definition def:club-principal (Bộ lọc chính)
 Cho $A$ là một tập con khác rỗng của $S$. **Bộ lọc chính** của $A$ là họ $\langle A \rangle = \{B \subseteq S : A \subseteq B\}$. Một bộ lọc là *chính* nếu nó bằng $\langle A \rangle$ với một $A$ nào đó, và *không chính* nếu ngược lại.
+:::
+
+::: lean def:club-principal
 :::
 
 Họ $\langle A \rangle$ có bốn tính chất. Nó chứa $S$. Nó không chứa $\emptyset$, vì $A \ne \emptyset$. Một tập chứa một tập chứa $A$ thì chứa $A$, và nếu $B \supseteq A$ và $C \supseteq A$ thì $B \cap C \supseteq A$. Bộ lọc nhỏ nhất trên $S$ là $\langle S \rangle = \{S\}$. Nếu $A \subseteq B$ thì $\langle B \rangle \subseteq \langle A \rangle$: một tập nhỏ hơn cho một bộ lọc lớn hơn.
@@ -37,6 +43,9 @@ Các tập vô hạn có những bộ lọc không phải là bộ lọc chính.
 Cho $S$ là một tập vô hạn. **Bộ lọc Fréchet** trên $S$ là họ các tập con có phần bù hữu hạn của $S$: các tập $A \subseteq S$ sao cho $S \setminus A$ hữu hạn.
 :::
 
+::: lean def:club-frechet
+:::
+
 Bộ lọc Fréchet là một bộ lọc. Tập $S \setminus S = \emptyset$ hữu hạn, còn $S \setminus \emptyset = S$ thì không. Nếu $A \subseteq B$ thì $S \setminus B \subseteq S \setminus A$. Và $S \setminus (A \cap B) = (S \setminus A) \cup (S \setminus B)$ là hợp của hai tập hữu hạn. Bộ lọc Fréchet không chính. Giả sử nó bằng $\langle A \rangle$. Với mỗi $x \in S$, tập $S \setminus \{x\}$ có phần bù hữu hạn, nên $A \subseteq S \setminus \{x\}$. Khi đó $A$ không có phần tử nào, điều này không thể xảy ra.
 
 Trên $\omega$, bộ lọc Fréchet cho các giới hạn của F1 và của giải tích. Một dãy số thực $(x_n)$ hội tụ tới $L$ khi và chỉ khi, với mỗi $\varepsilon > 0$, tập $\{n : |x_n - L| < \varepsilon\}$ thuộc bộ lọc Fréchet. Đây là cụm từ “với mọi $n$ trừ hữu hạn giá trị” dưới một hình thức mới.
@@ -47,6 +56,9 @@ Bộ lọc gom các tập lớn. Iđêan gom các tập nhỏ.
 
 ::: definition def:club-ideal (Iđêan)
 Một **iđêan** trên $S$ là một họ $I \subseteq \mathcal{P}(S)$ sao cho $\emptyset \in I$ và $S \notin I$, mỗi tập con của một phần tử của $I$ thuộc $I$, và hợp của hai phần tử của $I$ thuộc $I$.
+:::
+
+::: lean def:club-ideal
 :::
 
 Hai khái niệm này đối ngẫu nhau. Nếu $F$ là một bộ lọc trên $S$ thì $\{S \setminus A : A \in F\}$ là một iđêan, *iđêan đối ngẫu* của $F$. Bốn tính chất của một iđêan suy ra từ các tính chất của một bộ lọc nhờ luật De Morgan. Cùng ánh xạ đó biến một iđêan thành một bộ lọc, *bộ lọc đối ngẫu* của nó. Các tập con hữu hạn của một tập vô hạn tạo thành iđêan đối ngẫu với bộ lọc Fréchet. Iđêan đối ngẫu của $\langle A \rangle$ là họ các tập con của $S \setminus A$.

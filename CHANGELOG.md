@@ -104,4 +104,5 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `EDITION` pins math3-lean v0.2.15 (commit `a2120f7d8b67044fa9c368a4550becf3469f9016`), which adds the new libraries F2 (Chapters 1 to 11) and F3 (Chapters 1 to 11), and `lean/book.json` is the `book.json` of that release.
 - D11 Chapters 1 to 12 have their `::: lean` boxes, 38 in English and 38 in Vietnamese, for the D11 ties that math3-lean v0.2.14 adds.
 - F2 Chapters 1 to 11 have their `::: lean` boxes, 171 in English and 171 in Vietnamese, for the F2 ties that math3-lean v0.2.15 adds.
+- F3 Chapters 1 to 11 have their `::: lean` boxes, 201 in English and 201 in Vietnamese, for the F3 ties that math3-lean v0.2.15 adds. The 15 boxes of Chapter 11 are for its Lean exercises.
 - A2 Chapters 5 to 10 and 12 to 14 have their `::: lean` boxes, 41 in all, for ties that math3-lean v0.2.14 adds. Chapter 11 has no boxes, because it is over its page budget.

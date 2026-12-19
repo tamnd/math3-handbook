@@ -18,6 +18,9 @@ For pairs of ordinals, $(\alpha, \beta) \lhd (\gamma, \delta)$ when
 This relation is the canonical order of the pairs of ordinals.
 :::
 
+::: lean def:crd-canonical-order
+:::
+
 The order compares the shells first, and inside one shell it is the lexicographic order. So it orders the pairs by the triple $(\max(\alpha, \beta), \alpha, \beta)$, compared from left to right.
 
 ::: proposition prop:crd-canonical-order (The canonical order is a well-order)
@@ -30,6 +33,9 @@ The order compares the shells first, and inside one shell it is the lexicographi
 1. The map $(\alpha, \beta) \mapsto (\max(\alpha, \beta), \alpha, \beta)$ is injective, and it carries the canonical order to the lexicographic order on $\theta \times \theta \times \theta$. This order is a well-order, by @prop:wo-lex-product used twice. A subset of a well-order is well-ordered.
 2. A predecessor $(\alpha, \alpha')$ has $\max(\alpha, \alpha') \le \delta$, so $\alpha \le \delta$ and $\alpha' \le \delta$.
 3. If $(\alpha, \alpha') \lhd (\beta, \gamma)$ and $\beta, \gamma < \theta$, then $\max(\alpha, \alpha') \le \max(\beta, \gamma) < \theta$, so $(\alpha, \alpha') \in \theta \times \theta$.
+:::
+
+::: lean prop:crd-canonical-order
 :::
 
 On $\omega \times \omega$, the square $n \times n$ holds the first $n^2$ pairs. The shell of $m$ holds the $m$ pairs $(0, m), \dots, (m - 1, m)$, and then the $m + 1$ pairs $(m, 0), \dots, (m, m)$. This gives the place of each pair.
@@ -80,6 +86,9 @@ As $\delta < \omega_\alpha$ and $\omega_\alpha$ is an infinite limit ordinal, al
 An order type $\omega_\alpha$ gives a bijection from $\omega_\alpha \times \omega_\alpha$ onto $\omega_\alpha$, so $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$. Each infinite cardinal is some $\aleph_\alpha$.
 :::
 
+::: lean thm:crd-hessenberg
+:::
+
 @fig:crd-canonical-square shows the step of the proof. The pair at place $\omega_\alpha$ would have $\aleph_\alpha$ predecessors, but they fit in a square that is too small.
 
 ::: figure fig:crd-canonical-square {fig=f3-crd-canonical-square width=0.45}
@@ -106,6 +115,9 @@ $$
 $$
 
 using @thm:crd-hessenberg at the end. If $\kappa$ and $\lambda$ are nonzero, then $\mu = \mu \cdot 1 \le \kappa \cdot \lambda \le \mu \cdot \mu = \mu$.
+:::
+
+::: lean prop:crd-max
 :::
 
 So $\aleph_3 + \aleph_5 = \aleph_3 \cdot \aleph_5 = \aleph_5$, and $\aleph_0 \cdot \aleph_1 = \aleph_1$. A set of size $\aleph_\alpha$ is the disjoint union of two sets of size $\aleph_\alpha$, and of $\aleph_\alpha$ sets of size $\aleph_\alpha$. By induction, $\kappa^n = \kappa$ for each infinite $\kappa$ and each natural $n \ge 1$, where $\kappa^n$ is the product of $n$ factors $\kappa$.

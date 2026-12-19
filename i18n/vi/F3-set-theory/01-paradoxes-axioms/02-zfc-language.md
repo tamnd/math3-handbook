@@ -1,7 +1,7 @@
 ---
 title: Ngôn ngữ của lý thuyết tập hợp
 source: content/F3-set-theory/01-paradoxes-axioms/02-zfc-language.md
-source_hash: "865268d2"
+source_hash: "4c70a851"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các *công thức của lý thuyết tập hợp* được dựng theo các quy
 1. Với các biến $x$ và $y$, các chuỗi $x \in y$ và $x = y$ là công thức. Chúng là các công thức nguyên tử.
 2. Nếu $\varphi$ và $\psi$ là công thức, thì $\neg \varphi$, $(\varphi \wedge \psi)$, $(\varphi \vee \psi)$, $(\varphi \to \psi)$ và $(\varphi \leftrightarrow \psi)$ cũng vậy.
 3. Nếu $\varphi$ là một công thức và $x$ là một biến, thì $\forall x \, \varphi$ và $\exists x \, \varphi$ là công thức.
+:::
+
+::: lean def:zfc-formula
 :::
 
 Một biến là *tự do* trong một công thức khi nó có một lần xuất hiện mà không lượng từ nào ràng buộc, như trong F1, Mục 2.2. Ta viết $\varphi(x)$ cho một công thức trong đó $x$ có thể tự do, và $\varphi(x, p_1, \dots, p_k)$ khi ta muốn gọi tên các biến tự do khác, tức là các *tham số*. F2 nghiên cứu các công thức như vậy như những đối tượng. Ở đây ta dùng chúng như một dạng chính xác của “tính chất”, và ta đọc chúng bằng logic của F1.
@@ -43,6 +46,9 @@ Một công thức $\varphi(x)$ với một biến tự do chọn ra các tập 
 
 ::: definition def:zfc-class (Lớp)
 Một **lớp** là một tập hợp có dạng $\{x : \varphi(x, p_1, \dots, p_k)\}$, trong đó $\varphi$ là một công thức và $p_1, \dots, p_k$ là các tập cố định. Phát biểu $a \in \{x : \varphi(x)\}$ là ký hiệu viết tắt của $\varphi(a)$. Một lớp $C$ *là một tập* khi có một tập $c$ với $\forall x \, (x \in c \leftrightarrow x \in C)$. Một lớp không phải là tập là một **lớp thực sự**.
+:::
+
+::: lean def:zfc-class
 :::
 
 Lớp là một cách nói. Khi ta nói “$a$ thuộc lớp $C$”, ta muốn nói rằng $a$ thỏa công thức của $C$. Lớp không phải là đối tượng của lý thuyết, và không biến nào chạy trên chúng. Mỗi tập $c$ là một lớp, cho bởi công thức $x \in c$.

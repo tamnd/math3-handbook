@@ -30,6 +30,9 @@ $$
 by parts 3 and 4 of @prop:oar-mul-laws and parts 3 and 6 of @prop:oar-add-laws. This is a contradiction. So $q = q'$, and then $r = r'$ by left cancellation.
 :::
 
+::: lean thm:oar-division
+:::
+
 We write $\gamma - \alpha$ for the $\beta$ of part 1, and call $q$ and $r$ the quotient and the remainder of $\alpha$ by $\beta$. Mathlib writes them $\alpha / \beta$ and $\alpha \mathbin{\%} \beta$.
 
 ::: example ex:oar-division (Division)

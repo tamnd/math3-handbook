@@ -1,7 +1,7 @@
 ---
 title: So sánh các thứ tự tốt
 source: content/F3-set-theory/03-well-orders-ordinals/03-wo-comparison.md
-source_hash: "f9134a50"
+source_hash: "a01bf404"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ f = \{(a, b) \in A \times B : A_a \cong B_b\} . $$ {#eq:wo-matching}
 *Bước 4: ba trường hợp.* Nếu $D = A$ và $R = B$ thì $A \cong B$. Nếu $D = A$ và $R \ne B$ thì $R = B_b$ với một $b$ nào đó, và $A \cong B_b$. Nếu $D \ne A$ thì $R = B$, và $A_a \cong B$.
 
 *Bước 5: chỉ một trường hợp xảy ra.* Nếu $A \cong B$ và $A \cong B_b$ thì $B \cong B_b$, trái với @prop:wo-no-segment-iso. Nếu $A_a \cong B$ và $A \cong B_b$, gọi $g : A \to B_b$ là một đẳng cấu. Nó ánh xạ $A_a$ lên $B_{g(a)}$, một đoạn của $B_b$, nên $B \cong A_a \cong B_{g(a)}$, lại trái với @prop:wo-no-segment-iso. Trường hợp $A \cong B$ và $A_a \cong B$ là trường hợp thứ nhất với vai trò đổi chỗ. Tính duy nhất của đẳng cấu là @prop:wo-iso-unique, và tính duy nhất của $a$ hoặc $b$ là @prop:wo-segments-distinct.
+:::
+
+::: lean thm:wo-comparison
 :::
 
 Tập $f$ của @eq:wo-matching là một tập nhờ tiên đề tách (@def:zfc-separation), vì nó là một tập con của $A \times B$. Chứng minh không chọn gì cả: mỗi cặp thuộc $f$ hay không là do một tính chất không phụ thuộc vào bất kỳ lựa chọn nào. Chương 4 dựng các ánh xạ loại này bằng đệ quy siêu hạn, và chứng minh trên là một trường hợp sớm của phương pháp đó.

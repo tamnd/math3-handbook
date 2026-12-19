@@ -40,6 +40,9 @@ $$ {#eq:club-ramsey-step}
 is an intersection of finitely many members of $U$, so it is in $U$. A nonprincipal ultrafilter contains no finite set, so this set is infinite. Let $h_{k+1}$ be its least element. Then $h_{k+1} > h_k$, $h_{k+1} \in A$, and $c(h_j, h_{k+1}) = i$ for each $j \le k$. So $H = \{h_k : k \in \omega\}$ is infinite, and $c(h_j, h_k) = i$ whenever $j < k$.
 :::
 
+::: lean thm:club-ramsey
+:::
+
 The proof makes no choices after it fixes $U$: each $h_{k+1}$ is a least element. @fig:club-ramsey shows a colouring and a homogeneous set. Ramsey's theorem itself does not need the axiom of choice. In @exr:club-ramsey you replace $U$ by a sequence of infinite sets. D2 studies the finite form of the theorem, with the Ramsey numbers.
 
 ::: figure fig:club-ramsey {fig=f3-club-ramsey width=0.75}

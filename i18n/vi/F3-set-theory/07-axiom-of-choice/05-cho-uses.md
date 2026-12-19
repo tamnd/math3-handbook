@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Zorn trong thực hành
 source: content/F3-set-theory/07-axiom-of-choice/05-cho-uses.md
-source_hash: "c8f2e6d4"
+source_hash: "433b1e25"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$
 Khi đó $M'$ chứa $(a, b)$, nên nó lớn hơn $M$. @exr:cho-szpilrajn-step yêu cầu bạn kiểm tra rằng $M'$ là một thứ tự bộ phận. Điều này mâu thuẫn với tính tối đại của $M$. Vậy $M$ toàn phần, và nó là một mở rộng tuyến tính của $R$.
 :::
 
+::: lean thm:cho-szpilrajn
+:::
+
 Edward Szpilrajn đã chứng minh định lý này vào năm 1930 [@szpilrajn1930].
 
 ## Đặc trưng hữu hạn
@@ -69,6 +72,9 @@ Nhiều họ tập có dạng sau: một tập thuộc họ đúng khi mỗi ph�
 
 ::: definition def:cho-finite-character (Đặc trưng hữu hạn)
 Một họ $\mathcal{F}$ các tập có **đặc trưng hữu hạn** nếu với mỗi tập $X$, $X \in \mathcal{F}$ khi và chỉ khi mỗi tập con hữu hạn của $X$ thuộc $\mathcal{F}$.
+:::
+
+::: lean def:cho-finite-character
 :::
 
 Các xích của một poset tạo thành một họ có đặc trưng hữu hạn, vì một tập là một xích khi mỗi tập con hai phần tử của nó là xích. Các tập độc lập của một đồ thị cũng vậy, và các tập độc lập tuyến tính của một không gian vectơ cũng vậy. Một họ khác rỗng có đặc trưng hữu hạn chứa $\emptyset$, vì $\emptyset$ là một tập con hữu hạn của mỗi phần tử của họ.
@@ -83,6 +89,9 @@ Ta gọi mệnh đề này là **bổ đề Tukey**.
 Sắp $\mathcal{F}$ theo quan hệ bao hàm. Xích rỗng có cận trên $\emptyset \in \mathcal{F}$. Cho $C$ là một xích khác rỗng trong $\mathcal{F}$, và đặt $U = \bigcup C$. Với một tập con hữu hạn $\{u_1, \dots, u_k\}$ của $U$, mỗi $u_j$ nằm trong một $X_j \in C$ nào đó. Các tập $X_1, \dots, X_k$ lồng nhau, nên tập lớn nhất trong chúng chứa mọi $u_j$. Vậy mỗi tập con hữu hạn của $U$ là tập con của một phần tử của $C$, và nó thuộc $\mathcal{F}$ theo đặc trưng hữu hạn. Vậy $U \in \mathcal{F}$. Theo bổ đề Zorn, $\mathcal{F}$ có một phần tử tối đại.
 :::
 
+::: lean prop:cho-tukey
+:::
+
 ::: proposition prop:cho-hausdorff (Nguyên lý cực đại Hausdorff)
 Giả sử tiên đề chọn. Trong mỗi tập sắp thứ tự bộ phận, mỗi xích là tập con của một xích tối đại.
 :::
@@ -91,6 +100,9 @@ Ta gọi mệnh đề này là **nguyên lý cực đại Hausdorff**.
 
 ::: proof
 Cho $C$ là một xích trong $P$. Cho $\mathcal{F}$ là họ các tập $X \subseteq P \setminus C$ sao cho $C \cup X$ là một xích. Nó chứa $\emptyset$, và nó có đặc trưng hữu hạn, vì $C \cup X$ là một xích khi $C \cup X_0$ là một xích với mỗi $X_0 \subseteq X$ hữu hạn. Theo bổ đề Tukey, $\mathcal{F}$ có một phần tử tối đại $X$, và $C \cup X$ là một xích tối đại chứa $C$.
+:::
+
+::: lean prop:cho-hausdorff
 :::
 
 ::: example ex:cho-independent-set (Một tập độc lập tối đại)

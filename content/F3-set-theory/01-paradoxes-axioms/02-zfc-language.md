@@ -16,6 +16,9 @@ The *formulas of set theory* are built by these rules.
 3. If $\varphi$ is a formula and $x$ is a variable, then $\forall x \, \varphi$ and $\exists x \, \varphi$ are formulas.
 :::
 
+::: lean def:zfc-formula
+:::
+
 A variable is *free* in a formula when it has an occurrence that no quantifier binds, as in F1, Section 2.2. We write $\varphi(x)$ for a formula in which $x$ may be free, and $\varphi(x, p_1, \dots, p_k)$ when we want to name the other free variables, the *parameters*. F2 studies such formulas as objects. Here we use them as a precise form of "property", and we read them with the logic of F1.
 
 All the other signs of this book are abbreviations. Each one stands for a formula in $\in$ and $=$.
@@ -39,6 +42,9 @@ A formula $\varphi(x)$ with one free variable picks out the sets $x$ for which i
 
 ::: definition def:zfc-class (Class)
 A **class** is a collection of the form $\{x : \varphi(x, p_1, \dots, p_k)\}$, where $\varphi$ is a formula and $p_1, \dots, p_k$ are fixed sets. The statement $a \in \{x : \varphi(x)\}$ is an abbreviation of $\varphi(a)$. A class $C$ *is a set* when there is a set $c$ with $\forall x \, (x \in c \leftrightarrow x \in C)$. A class that is not a set is a **proper class**.
+:::
+
+::: lean def:zfc-class
 :::
 
 A class is a manner of speaking. When we say "$a$ is in the class $C$", we mean that $a$ satisfies the formula of $C$. Classes are not objects of the theory, and no variable ranges over them. Each set $c$ is a class, given by the formula $x \in c$.

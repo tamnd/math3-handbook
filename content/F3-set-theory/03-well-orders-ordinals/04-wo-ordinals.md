@@ -16,6 +16,9 @@ The word "transitive" has a second meaning in this chapter: a relation $R$ is tr
 An **ordinal** is a transitive set $\alpha$ that is well-ordered by the relation $\in$, in the strict sense: the relation $\{(x, y) \in \alpha \times \alpha : x \in y\}$ is a well-order of $\alpha$. We use lowercase Greek letters $\alpha, \beta, \gamma, \dots$ for ordinals, and write $\alpha < \beta$ for $\alpha \in \beta$.
 :::
 
+::: lean def:wo-ordinal
+:::
+
 This is von Neumann's definition, in the form of later books. Von Neumann's paper of 1923 starts from the principle that each ordinal is the set of the ordinals before it. The next proposition shows that the two forms agree.
 
 ::: example ex:wo-ordinal-examples (Ordinals)
@@ -50,6 +53,9 @@ $$ f(x) = \beta_{f(x)} = \{f(y) : y \in x\} = \{y : y \in x\} = x , $$
 which is false. So $S$ is empty, $f$ is the identity, and $\alpha = \beta$.
 :::
 
+::: lean prop:wo-ordinal-elements
+:::
+
 Part 1 is von Neumann's form of the definition: an ordinal is the set of the ordinals below it, $\alpha = \{\beta : \beta \in \alpha\}$, and each of these is the segment it marks. Part 2 says that an isomorphism type of well-orders has at most one ordinal in it. @sec:wo-order-types shows that it has exactly one.
 
 ## Any two ordinals are comparable
@@ -62,6 +68,9 @@ For ordinals $\alpha$ and $\beta$, exactly one of $\alpha \in \beta$, $\alpha = 
 By @thm:wo-comparison, $\alpha \cong \beta$, or $\alpha \cong \beta_\gamma$ for some $\gamma \in \beta$, or $\alpha_\delta \cong \beta$ for some $\delta \in \alpha$. By @prop:wo-ordinal-elements, $\beta_\gamma = \gamma$ is an ordinal, so in the second case $\alpha = \gamma \in \beta$, by part 2 of the same proposition. In the same way, the first case gives $\alpha = \beta$ and the third gives $\beta \in \alpha$. At most one holds: $\alpha \in \alpha$ is false, and $\alpha \in \beta \in \alpha$ gives $\alpha \in \alpha$ by transitivity of $\alpha$.
 
 If $\alpha \in \beta$, then $\alpha \subseteq \beta$ as $\beta$ is transitive, and $\alpha \ne \beta$. Conversely, if $\alpha \subsetneq \beta$, then $\alpha = \beta$ is false, and $\beta \in \alpha$ gives $\beta \in \beta$, as $\alpha \subseteq \beta$. So $\alpha \in \beta$.
+:::
+
+::: lean prop:wo-ordinal-trichotomy
 :::
 
 So the order $<$ on ordinals is $\in$, and $\le$ is $\subseteq$. You can read $\alpha \le \beta$ in three ways: $\alpha$ comes before or at $\beta$, $\alpha$ is a part of $\beta$, and the well-order $\alpha$ is isomorphic to an initial segment of $\beta$ or to $\beta$.
@@ -78,6 +87,9 @@ So the order $<$ on ordinals is $\in$, and $\le$ is $\subseteq$. You can read $\
 1. Take $\alpha \in S$. If $\alpha \cap S$ is empty, then no element of $S$ is below $\alpha$, and $\alpha$ is the least element of $S$ by @prop:wo-ordinal-trichotomy. If not, $\alpha \cap S$ is a nonempty subset of $\alpha$, and it has a least element $\beta$ in the order of $\alpha$. Then $\beta$ is the least element of $S$: an element $\gamma \in S$ with $\gamma \in \beta$ is in $\alpha$, as $\alpha$ is transitive, so it is in $\alpha \cap S$ below $\beta$. The least element $\mu$ is a subset of each element of $S$, so $\mu \subseteq \bigcap S$, and $\bigcap S \subseteq \mu$ as $\mu \in S$.
 2. Let $T$ be a transitive set of ordinals. By @prop:wo-ordinal-trichotomy the relation $\in$ is a strict linear order on $T$: it is irreflexive, transitive since the elements of $T$ are transitive sets, and any two elements are comparable. By part 1 each nonempty subset of $T$ has a least element. So $T$ is an ordinal.
 3. The set $\bigcup S$ is a set of ordinals, by @prop:wo-ordinal-elements. It is transitive: if $y \in x \in \bigcup S$, then $x \in \alpha$ for some $\alpha \in S$, and $y \in \alpha$ as $\alpha$ is transitive. By part 2 it is an ordinal. Each $\alpha \in S$ has $\alpha \subseteq \bigcup S$, so $\alpha \le \bigcup S$. If $\alpha \le \gamma$ for each $\alpha \in S$, then $\alpha \subseteq \gamma$ for each $\alpha$, so $\bigcup S \subseteq \gamma$, that is, $\bigcup S \le \gamma$.
+:::
+
+::: lean prop:wo-sup
 :::
 
 We write $\sup S$ for $\bigcup S$, the supremum of $S$. If $S$ has a greatest element, $\sup S$ is that element. For example $\sup \{2, 5, 3\} = 2 \cup 5 \cup 3 = 5$. If not, $\sup S$ is a new ordinal: $\sup \{0, 2, 4, 6, \dots\} = \omega$, which is not in the set.

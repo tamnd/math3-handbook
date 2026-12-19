@@ -1,7 +1,7 @@
 ---
 title: "ZFSet, một mô hình của ZFC trong Lean"
 source: content/F3-set-theory/11-sets-in-lean/05-stl-zfset.md
-source_hash: "c102f86b"
+source_hash: "45286f64"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tập của ZFC được xác định bởi các phần tử của nó, m�
 
 ::: definition def:stl-pre-set (Tiền tập hợp)
 Một **tiền tập hợp** trong vũ trụ `u` là `PSet.mk α A`, trong đó `α` là một kiểu trong `Type u` và `A : α → PSet` cho một tiền tập hợp với mỗi chỉ số. Các tiền tập hợp `A a` là các phần tử. Hai tiền tập hợp `PSet.mk α A` và `PSet.mk β B` là bằng nhau theo nghĩa mở rộng, viết là $\approx$, khi mỗi `A a` bằng theo nghĩa mở rộng với một `B b` nào đó, và mỗi `B b` với một `A a` nào đó.
+:::
+
+::: lean def:stl-pre-set
 :::
 
 Định nghĩa của $\approx$ là một phép đệ quy trên các cây, phép đệ quy này bị chặn dưới tốt vì các cây không có nhánh vô hạn nào đi xuống. @fig:stl-pset-tree cho thấy hai tiền tập hợp khác nhau như các cây nhưng bằng nhau theo nghĩa mở rộng.
@@ -56,6 +59,9 @@ Với quan hệ thuộc mà các tiền tập hợp cho, kiểu `ZFSet.{u}` th�
 
 ::: proof
 Ta mô tả các phép dựng; các đoạn mã bên dưới cho tên của các định lý. Tiên đề mở rộng đúng vì `ZFSet` là một thương theo đẳng thức mở rộng. Tập rỗng là tiền tập hợp rỗng. Cặp của $x$ và $y$ được đánh chỉ số bởi một kiểu có hai phần tử, và hợp của `PSet.mk α A` được đánh chỉ số bởi các cặp gồm một chỉ số của `A` và một chỉ số của phần tử tương ứng của nó. Tập lũy thừa của `PSet.mk α A` được đánh chỉ số bởi `Set α`: mỗi tập con của tập các chỉ số cho một tiền tập hợp. Tiên đề tách giữ lại các chỉ số mà phần tử tương ứng có tính chất. Tiên đề vô hạn đúng với `ZFSet.omega`. Với tiên đề thay thế, ảnh của một tập qua một hàm $f$ được đánh chỉ số bởi các chỉ số của tập đó. Mathlib phát biểu nó cho mỗi hàm $f$ mà nó có thể chuyển sang các tiền tập hợp, và với tiên đề chọn thì đó là mọi hàm. Tiên đề chính quy suy ra từ quy nạp trên các cây. Tiên đề chọn suy ra từ `Classical.choice`.
+:::
+
+::: lean thm:stl-zfset-axioms
 :::
 
 ```lean

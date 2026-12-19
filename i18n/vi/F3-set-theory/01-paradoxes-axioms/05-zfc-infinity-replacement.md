@@ -1,7 +1,7 @@
 ---
 title: Vô hạn và thay thế
 source: content/F3-set-theory/01-paradoxes-axioms/05-zfc-infinity-replacement.md
-source_hash: "595719f4"
+source_hash: "7d1cc682"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,17 @@ Các tập này có $0, 1, 2, 3, \dots$ phần tử. Chương 2 biến chúng th
 Một tập $I$ là một **tập quy nạp** nếu $\emptyset \in I$ và $S(x) \in I$ với mỗi $x \in I$.
 :::
 
+::: lean def:zfc-inductive
+:::
+
 Một tập quy nạp chứa $\emptyset$, $S(\emptyset)$, $S(S(\emptyset))$, và cứ thế. Các tập này đều khác nhau (@exr:zfc-successors-differ), nên một tập quy nạp là vô hạn. Chưa có gì trong các tiên đề cho tới đây nói rằng có một tập như vậy.
 
 ::: definition def:zfc-infinity (Tiên đề vô hạn)
 **Tiên đề vô hạn** phát biểu rằng có một tập quy nạp:
 $$ \exists I \, \bigl( \emptyset \in I \wedge \forall x \, (x \in I \to S(x) \in I) \bigr) . $$
+:::
+
+::: lean def:zfc-infinity
 :::
 
 Trong công thức, $\emptyset \in I$ đại diện cho $\exists e \, (e \in I \wedge \forall z \, \neg (z \in e))$, và $S(x) \in I$ cho một công thức cùng loại. Một tập quy nạp có thể có nhiều phần tử hơn các tập $\emptyset, S(\emptyset), \dots$. Tập quy nạp nhỏ nhất không có phần tử nào khác. Nó là giao của mọi tập quy nạp, là một tập theo @prop:zfc-intersection-set: chọn một tập quy nạp $I$, và đặt
@@ -35,6 +41,9 @@ Cho $A$ là một tập và $F$ là một hàm lớp, cho bởi một công th�
 
 ::: definition def:zfc-replacement (Sơ đồ tiên đề thay thế)
 **Sơ đồ tiên đề thay thế** có một tiên đề cho mỗi công thức $\psi(x, y, p_1, \dots, p_k)$ mà trong đó $B$ không tự do. Nó nói: với mọi $p_1, \dots, p_k$ và $A$, nếu mỗi $x \in A$ có đúng một $y$ với $\psi(x, y, p_1, \dots, p_k)$, thì một tập $B$ nào đó chứa $y$ này với mỗi $x \in A$.
+:::
+
+::: lean def:zfc-replacement
 :::
 
 Với tiên đề tách, $B$ cho ảnh $F[A] = \{y \in B : \exists x \in A \; \psi(x, y)\}$. Vậy tiên đề thay thế nói: ảnh của một tập qua một hàm lớp là một tập. Bạn thay mỗi phần tử $x$ của $A$ bằng $F(x)$, và kết quả lại là một tập. @fig:zfc-replacement cho thấy hình ảnh này.
@@ -59,12 +68,18 @@ $$ \psi(x, y) \;=\; (\varphi(x) \wedge y = x) \vee (\neg \varphi(x) \wedge y = a
 Với mỗi $x \in A$ có đúng một $y$ như vậy: chính tập $x$ nếu $\varphi(x)$, và $a$ trong trường hợp còn lại. Vậy $\psi$ định nghĩa một hàm lớp $F$ trên $A$. Ảnh $F[A]$ của nó chứa mỗi $x \in A$ với $\varphi(x)$, và giá trị $a$, cũng thỏa $\varphi$. Nó không chứa gì khác. Vậy $F[A] = \{x \in A : \varphi(x)\}$, và đây là một tập theo tiên đề thay thế.
 :::
 
+::: lean prop:zfc-replacement-separation
+:::
+
 ::: proposition prop:zfc-pairing-from-replacement (Tiên đề cặp suy từ tiên đề thay thế)
 Tiên đề cặp suy ra từ các tiên đề thay thế, tiên đề tập lũy thừa và sự tồn tại của $\emptyset$.
 :::
 
 ::: proof
 Tập $\mathcal{P}(\mathcal{P}(\emptyset)) = \{\emptyset, \{\emptyset\}\}$ có hai phần tử. Cho $a$ và $b$ là các tập, và đặt $\psi(x, y)$ là $(x = \emptyset \wedge y = a) \vee (x \ne \emptyset \wedge y = b)$. Nó định nghĩa một hàm lớp trên $\{\emptyset, \{\emptyset\}\}$ với các giá trị $a$ và $b$, nên theo tiên đề thay thế $\{a, b\}$ là một tập.
+:::
+
+::: lean prop:zfc-pairing-from-replacement
 :::
 
 Vậy tiên đề tách và tiên đề cặp không cần làm tiên đề khi ta đã có tiên đề thay thế. Phần lớn các sách vẫn giữ chúng, vì chúng dễ dùng và vì chúng cho thấy mỗi phần của lý thuyết làm gì. @fig:zfc-axiom-map cho thấy tiên đề nào chứng minh tiên đề nào.

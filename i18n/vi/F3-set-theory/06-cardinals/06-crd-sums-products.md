@@ -1,7 +1,7 @@
 ---
 title: Hợp và tích của các họ
 source: content/F3-set-theory/06-cardinals/06-crd-sums-products.md
-source_hash: "b46d6140"
+source_hash: "c5635364"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$
 Trong tích ở bên phải, $\prod_{i \in I} \kappa_i$ là tập các hàm $f$ trên $I$ với $f(i) \in \kappa_i$ với mỗi $i$.
 :::
 
+::: lean def:crd-family-sum
+:::
+
 Với $I = \{0, 1\}$ chúng là $\kappa_0 + \kappa_1$ và $\kappa_0 \cdot \kappa_1$. Nếu mỗi $\kappa_i$ là cùng một bản số $\kappa$, thì tổng là $|I \times \kappa| = |I| \cdot \kappa$, và tích là $\kappa^{|I|}$. Tích của một họ các tập khác rỗng là khác rỗng theo tiên đề chọn, @def:zfc-choice. Vậy một tích các bản số khác không là khác không.
 
 ::: proposition prop:crd-sum-sup (Lực lượng của một tổng)
@@ -34,6 +37,9 @@ $$
 
 ::: proof
 Mỗi $\kappa_i \times \{i\}$ là một tập con của $\kappa \times I$, nên tổng nhiều nhất là $|I| \cdot \kappa$. Theo chiều ngược lại, tổng ít nhất là $|I|$, theo đơn ánh $i \mapsto (0, i)$, và ít nhất là mỗi $\kappa_i$. Vậy nó ít nhất là $\max(|I|, \kappa_i)$ với mỗi $i$. Cận trên nhỏ nhất của một tập các bản số là một bản số. Nó là phần tử lớn nhất của tập, hoặc là cận trên nhỏ nhất của vô hạn aleph, là một aleph theo @prop:crd-alephs. Vậy tổng ít nhất là $\max(|I|, \kappa)$. Theo @prop:crd-max, $\max(|I|, \kappa) = |I| \cdot \kappa$.
+:::
+
+::: lean prop:crd-sum-sup
 :::
 
 ## Lực lượng của một hợp
@@ -52,6 +58,9 @@ $$
 Bỏ đi các tập rỗng $A_i$, vốn không thêm gì. Với mỗi $i$, tập $S_i$ các ánh xạ từ $\kappa$ lên $A_i$ khác rỗng, vì $0 < |A_i| \le \kappa$. Theo tiên đề chọn có một hàm $i \mapsto f_i$ với $f_i \in S_i$ với mỗi $i$.
 
 Ánh xạ $F(i, \xi) = f_i(\xi)$ gửi $I \times \kappa$ lên hợp $U$. Với một thứ tự tốt trên $I \times \kappa$, gửi mỗi $u \in U$ tới cặp nhỏ nhất $p$ với $F(p) = u$. Ánh xạ này từ $U$ vào $I \times \kappa$ là đơn ánh, nên $|U| \le |I \times \kappa| = |I| \cdot \kappa$.
+:::
+
+::: lean thm:crd-union-bound
 :::
 
 @fig:crd-union-bound vẽ chứng minh cho đếm được tập đếm được. Phép chọn nằm ở bước đầu tiên. Mỗi $A_i$ có nhiều cách liệt kê, và định lý cần một cách cho mỗi $i$ cùng một lúc. F1 đã thực hiện cùng phép chọn đó trong @prop:card-countable-union, và @rem:card-axiom-of-choice đã ghi nhận điều này. Không có tiên đề chọn, ZF không chứng minh được trường hợp đếm được [@jech2003]. Chương 7 chứng minh định lý một lần nữa, bằng bổ đề Zorn.

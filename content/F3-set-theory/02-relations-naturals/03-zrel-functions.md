@@ -8,6 +8,9 @@ F1 described a function $f \colon A \to B$ as a rule that assigns to each elemen
 A *function* is a relation $f$ such that for each $x \in \operatorname{dom} f$ there is exactly one $y$ with $(x, y) \in f$. We write $f(x)$ for this $y$. A function from $A$ to $B$, written $f \colon A \to B$, is a function $f$ with $\operatorname{dom} f = A$ and $\operatorname{ran} f \subseteq B$.
 :::
 
+::: lean def:zrel-function
+:::
+
 The condition says that no two pairs of $f$ have the same first coordinate and different second coordinates. @fig:zrel-function-graph shows it for a small function: in the grid of $A \times B$, each column has exactly one point of $f$.
 
 ::: figure fig:zrel-function-graph {fig=f3-zrel-function-graph width=0.9}
@@ -28,6 +31,9 @@ For all sets $A$ and $B$ there is exactly one set $B^A$ whose elements are the f
 Each function $f \colon A \to B$ is a set of pairs $(x, y)$ with $x \in A$ and $y \in B$, so $f \subseteq A \times B$ and $f \in \mathcal{P}(A \times B)$. "$f$ is a function from $A$ to $B$" is a formula with the parameters $A$ and $B$. Separation gives
 $$ B^A = \{f \in \mathcal{P}(A \times B) : f \text{ is a function from } A \text{ to } B\} . $$
 Extensionality gives uniqueness.
+:::
+
+::: lean prop:zrel-functions-set
 :::
 
 ::: example ex:zrel-small-exponents (Small sets of functions)

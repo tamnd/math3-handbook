@@ -17,6 +17,9 @@ First, no function $F : S \to P$ is onto. Let $F : S \to P$. For each $i$, the s
 Second, suppose that $g : P \to S$ is an injection. Each $L_i$ is nonempty, so $P$ is nonempty by choice. Then $g$ has a left inverse (@def:left-inverse), a function from $S$ onto $P$. This is false by the first part. So $|P| \le |S|$ is false. By choice, any two cardinals compare (@thm:cho-equivalence), so $|S| < |P|$.
 :::
 
+::: lean thm:cof-konig
+:::
+
 This is **König's theorem**. The proof is a diagonal argument: the point $d$ differs from $F(i, k)$ in place $i$, as Cantor's set differs from $f(x)$ at $x$. @fig:cof-konig-diagonal shows the argument for a finite family.
 
 ::: figure fig:cof-konig-diagonal {fig=f3-cof-konig-diagonal width=0.6}
@@ -31,6 +34,9 @@ For each cardinal $\kappa$, $\kappa < 2^\kappa$.
 
 ::: proof
 Let $I$ be a set of size $\kappa$, and let $\kappa_i = 1$ and $\lambda_i = 2$ for each $i \in I$. The sum $\sum_{i \in I} 1$ is the size of $I \times \{0\}$, which is $\kappa$. The product $\prod_{i \in I} 2$ is the size of the set of functions from $I$ to $2$, which is $2^\kappa$ (@def:crd-power). König's theorem gives $\kappa < 2^\kappa$.
+:::
+
+::: lean prop:cof-cantor-special
 :::
 
 This proof uses choice, and Cantor's proof in F1 does not (@cor:card-power-larger). The hypothesis $\kappa_i < \lambda_i$ cannot be weakened to $\kappa_i \le \lambda_i$. For $\kappa = \lambda = (2, 2)$, the sum and the product are both $4$. For $\kappa_n = \lambda_n = 1$ with $n < \omega$, the sum is $\aleph_0$ and the product is $1$.

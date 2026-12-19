@@ -14,6 +14,9 @@ From this section on, we use the axiom of choice in the form that Chapter 7 prov
 For cardinals $\kappa$ and $\lambda$, the power is $\kappa^\lambda = |{}^{\lambda}\kappa|$, the size of the set of the functions from $\lambda$ to $\kappa$. This operation is **cardinal exponentiation**.
 :::
 
+::: lean def:crd-power
+:::
+
 As with the sum, the cardinal does not depend on the sets: if $A \approx \kappa$ and $B \approx \lambda$, then $|{}^{B}A| = \kappa^\lambda$. A bijection $g \colon A \to \kappa$ and a bijection $h \colon \lambda \to B$ give the bijection $f \mapsto g \circ f \circ h$.
 
 For finite $m$ and $n$, a function from $n$ to $m$ is a list of $n$ values, each one of $m$, so there are $m^n$ of them, as in F1. @fig:crd-exponent-tree draws the $2^3 = 8$ functions from $3$ to $2$. The case $\lambda = 0$ gives $\kappa^0 = 1$, as the empty function is the one function from $\emptyset$. If $\lambda \ge 1$, then $0^\lambda = 0$.
@@ -54,6 +57,9 @@ For all cardinals $\kappa$, $\lambda$ and $\mu$:
 4. If $\kappa = 0$, then $\lambda \ge 1$ and $\kappa^\lambda = 0$. Otherwise fix $a_0 \in \kappa$. Send $f \in {}^{\lambda}\kappa$ to the function on $\lambda'$ that is $f$ on $\lambda$ and $a_0$ off $\lambda$. This is an injection into ${}^{\lambda'}\kappa'$.
 :::
 
+::: lean prop:crd-power-laws
+:::
+
 Part 2 is the rule of F1 that a function of two variables is a function of one variable whose values are functions. Programmers call it currying.
 
 ## The size of the reals
@@ -78,6 +84,9 @@ $$
 $$
 
 with $\aleph_0 \cdot \aleph_0 = \aleph_0$ from @sec:crd-arithmetic.
+:::
+
+::: lean prop:crd-continuum
 :::
 
 The same calculation gives $|\mathbb{R}^n| = \mathfrak{c}^n = 2^{\aleph_0 \cdot n} = \mathfrak{c}$ for $n \ge 1$, and $|\mathbb{R}^{\omega}| = \mathfrak{c}^{\aleph_0} = \mathfrak{c}$. So the plane, and the space of all real sequences, have as many points as the line. Cantor proved the first of these facts in 1878.

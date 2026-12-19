@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự như kiểu thứ tự
 source: content/F3-set-theory/03-well-orders-ordinals/05-wo-order-types.md
-source_hash: "2e5cfd02"
+source_hash: "4dfdad41"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ là một tập. Ta chứng tỏ rằng $D = W$, rằng $\alpha$ là một số 
 *$D = W$.* Bây giờ $F$ là một ánh xạ tăng từ $D$ lên $\alpha$, nên là một đẳng cấu. Nếu $D \ne W$ thì $D = W_c$ với một $c \in W$ nào đó theo @prop:wo-segments-are-wa. Khi đó $W_c \cong \alpha$, nên $c \in D = W_c$, điều này sai. Vậy $D = W$ và $W \cong \alpha$.
 :::
 
+::: lean thm:wo-ordinal-type
+:::
+
 Chứng minh đi theo chứng minh của @thm:wo-comparison, với lớp mọi số thứ tự thay cho $B$. Lớp này không phải là một tập, nên không thể dùng tiên đề tách để tách phép ghép ra từ một tích. Tiên đề thay thế làm việc đó: nó gom các giá trị $F(a)$, mỗi $a$ một giá trị, thành một tập.
 
 Ở đây không thể bỏ tiên đề thay thế. Chương 10 dựng một mô hình của các tiên đề còn lại, trong đó thứ tự tốt $\{0, 1\} \times \omega$ của @ex:wo-first-examples tồn tại, và không số thứ tự nào đẳng cấu với nó. Mô hình đó là tầng $V_{\omega + \omega}$ của phân cấp tích lũy.
@@ -36,6 +39,9 @@ Chứng minh đi theo chứng minh của @thm:wo-comparison, với lớp mọi s
 
 ::: definition def:wo-order-type (Kiểu thứ tự)
 **Kiểu thứ tự** của một tập được sắp tốt $W$ là số thứ tự duy nhất đẳng cấu với $W$. Ta viết nó là $\operatorname{type}(W)$.
+:::
+
+::: lean def:wo-order-type
 :::
 
 Định lý cho hai sự kiện cùng lúc. Thứ nhất, hai thứ tự tốt đẳng cấu khi và chỉ khi chúng có cùng kiểu thứ tự. Vậy kiểu thứ tự làm cho các thứ tự tốt điều mà số phần tử làm cho các tập hữu hạn. Thứ hai, đẳng cấu từ $W$ lên kiểu của nó ánh xạ $a$ tới $\operatorname{type}(W_a)$. Vậy với $a, b \in W$,

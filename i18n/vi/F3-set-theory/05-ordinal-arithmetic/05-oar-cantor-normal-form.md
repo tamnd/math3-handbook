@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Cantor
 source: content/F3-set-theory/05-ordinal-arithmetic/05-oar-cantor-normal-form.md
-source_hash: "f1a34753"
+source_hash: "92f22db8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$
 $$
 :::
 
+::: lean def:oar-normal-form
+:::
+
 Với một số tự nhiên $b$ và một số tự nhiên $\alpha$, các số mũ cũng là số tự nhiên, và dạng chuẩn cơ số $b$ là cách viết thông thường trong cơ số $b$, bỏ đi các chữ số $0$. Ví dụ $35 = 2^5 + 2^1 + 2^0$ trong cơ số 2.
 
 Bổ đề đầu tiên chặn một dạng chuẩn bởi số hạng dẫn đầu của nó.
@@ -38,6 +41,9 @@ $$
 
 ::: proof
 Bất đẳng thức đầu đúng vì $\gamma_1 \ge 1$. Bất đẳng thức cuối đúng vì $\gamma_1 + 1 \le b$. Với bất đẳng thức ở giữa ta dùng quy nạp trên $k$. Với $k = 1$, số hạng $b^{\beta_1} \cdot \gamma_1$ nhỏ hơn $b^{\beta_1} \cdot \gamma_1 + b^{\beta_1} = b^{\beta_1} \cdot (\gamma_1 + 1)$. Với $k > 1$, phần đuôi $b^{\beta_2} \cdot \gamma_2 + \dots$ nhỏ hơn $b^{\beta_2 + 1} \le b^{\beta_1}$, theo giả thiết quy nạp. Cộng $b^{\beta_1} \cdot \gamma_1$ vào bên trái, và dùng phần 3 của @prop:oar-add-laws.
+:::
+
+::: lean lem:oar-normal-bound
 :::
 
 ## Sự tồn tại và tính duy nhất
@@ -62,6 +68,9 @@ $$
 Ở đây $\gamma_1 > 0$, vì nếu không thì $\alpha = \rho < b^{\beta_1}$. Và $\gamma_1 < b$, vì nếu không thì $\alpha \ge b^{\beta_1} \cdot b = b^{\beta_1 + 1}$, và $\beta_1 + 1 \in S$. Giờ $\rho < b^{\beta_1} \le \alpha$, nên $\rho$ có một dạng chuẩn theo giả thiết quy nạp. Nếu $\rho > 0$, số mũ dẫn đầu $\beta_2$ của nó có $b^{\beta_2} \le \rho < b^{\beta_1}$, nên $\beta_2 < \beta_1$ theo phần 4 của @prop:oar-exp-laws. Đặt số hạng $b^{\beta_1} \cdot \gamma_1$ trước dạng chuẩn của $\rho$.
 
 *Tính duy nhất.* Lại bằng quy nạp trên $\alpha$. Lấy một dạng chuẩn @eq:oar-normal-form của $\alpha > 0$. Theo @lem:oar-normal-bound, $b^{\beta_1} \le \alpha < b^{\beta_1 + 1}$, nên $\beta_1$ là $\beta$ lớn nhất với $b^\beta \le \alpha$. Phần đuôi $\rho = b^{\beta_2} \cdot \gamma_2 + \dots$ nhỏ hơn $b^{\beta_2 + 1} \le b^{\beta_1}$, nên $\alpha = b^{\beta_1} \cdot \gamma_1 + \rho$ là một phép chia $\alpha$ cho $b^{\beta_1}$, và $\gamma_1$ và $\rho$ là thương và số dư của @thm:oar-division. Vậy $\beta_1$, $\gamma_1$ và $\rho$ chỉ phụ thuộc vào $\alpha$. Vì $\rho < \alpha$, giả thiết quy nạp nói rằng $\rho$ chỉ có một dạng chuẩn.
+:::
+
+::: lean thm:oar-cantor-normal-form
 :::
 
 Chứng minh là một thuật toán, nếu bạn tính toán được với các số thứ tự liên quan: lấy lũy thừa lớn nhất $b^{\beta_1}$ nhiều nhất là $\alpha$, chia, và lặp lại với số dư. Với số tự nhiên trong cơ số 10, đây là cách thông thường để tìm các chữ số.

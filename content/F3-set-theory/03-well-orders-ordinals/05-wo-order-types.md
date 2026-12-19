@@ -24,6 +24,9 @@ is a set. We show that $D = W$, that $\alpha$ is an ordinal, and that $F$ is an 
 *$D = W$.* Now $F$ is an increasing map of $D$ onto $\alpha$, so an isomorphism. If $D \ne W$, then $D = W_c$ for some $c \in W$ by @prop:wo-segments-are-wa. Then $W_c \cong \alpha$, so $c \in D = W_c$, which is false. So $D = W$ and $W \cong \alpha$.
 :::
 
+::: lean thm:wo-ordinal-type
+:::
+
 The proof follows the proof of @thm:wo-comparison, with the class of all ordinals in place of $B$. The class is not a set, so the matching cannot be cut out of a product by separation. Replacement does the work: it collects the values $F(a)$, one for each $a$, into a set.
 
 Replacement cannot be dropped here. Chapter 10 builds a model of the other axioms in which the well-order $\{0, 1\} \times \omega$ of @ex:wo-first-examples exists, and no ordinal is isomorphic to it. That model is the stage $V_{\omega + \omega}$ of the cumulative hierarchy.
@@ -32,6 +35,9 @@ Replacement cannot be dropped here. Chapter 10 builds a model of the other axiom
 
 ::: definition def:wo-order-type (Order type)
 The **order type** of a well-ordered set $W$ is the unique ordinal isomorphic to $W$. We write it $\operatorname{type}(W)$.
+:::
+
+::: lean def:wo-order-type
 :::
 
 The theorem gives two facts at once. First, two well-orders are isomorphic exactly when they have the same order type. So the order type does for well-orders what the number of elements does for finite sets. Second, the isomorphism of $W$ onto its type maps $a$ to $\operatorname{type}(W_a)$. So for $a, b \in W$,

@@ -1,7 +1,7 @@
 ---
 title: Tích của một bản số với chính nó
 source: content/F3-set-theory/06-cardinals/04-crd-hessenberg.md
-source_hash: "5f1f851d"
+source_hash: "526fedb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với các cặp số thứ tự, $(\alpha, \beta) \lhd (\gamma, \delta)$ khi
 Quan hệ này là thứ tự chính tắc của các cặp số thứ tự.
 :::
 
+::: lean def:crd-canonical-order
+:::
+
 Thứ tự này so sánh các lớp vỏ trước, và bên trong một lớp vỏ nó là thứ tự từ điển. Vậy nó sắp các cặp theo bộ ba $(\max(\alpha, \beta), \alpha, \beta)$, so sánh từ trái sang phải.
 
 ::: proposition prop:crd-canonical-order (Thứ tự chính tắc là một thứ tự tốt)
@@ -34,6 +37,9 @@ Thứ tự này so sánh các lớp vỏ trước, và bên trong một lớp v�
 1. Ánh xạ $(\alpha, \beta) \mapsto (\max(\alpha, \beta), \alpha, \beta)$ là đơn ánh, và nó chuyển thứ tự chính tắc thành thứ tự từ điển trên $\theta \times \theta \times \theta$. Thứ tự này là một thứ tự tốt, theo @prop:wo-lex-product dùng hai lần. Một tập con của một thứ tự tốt được sắp thứ tự tốt.
 2. Một phần tử đứng trước $(\alpha, \alpha')$ có $\max(\alpha, \alpha') \le \delta$, nên $\alpha \le \delta$ và $\alpha' \le \delta$.
 3. Nếu $(\alpha, \alpha') \lhd (\beta, \gamma)$ và $\beta, \gamma < \theta$, thì $\max(\alpha, \alpha') \le \max(\beta, \gamma) < \theta$, nên $(\alpha, \alpha') \in \theta \times \theta$.
+:::
+
+::: lean prop:crd-canonical-order
 :::
 
 Trên $\omega \times \omega$, hình vuông $n \times n$ chứa $n^2$ cặp đầu tiên. Lớp vỏ của $m$ chứa $m$ cặp $(0, m), \dots, (m - 1, m)$, rồi $m + 1$ cặp $(m, 0), \dots, (m, m)$. Điều này cho vị trí của mỗi cặp.
@@ -84,6 +90,9 @@ Vì $\delta < \omega_\alpha$ và $\omega_\alpha$ là một số thứ tự giớ
 Một kiểu thứ tự $\omega_\alpha$ cho một song ánh từ $\omega_\alpha \times \omega_\alpha$ lên $\omega_\alpha$, nên $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$. Mỗi bản số vô hạn là một $\aleph_\alpha$ nào đó.
 :::
 
+::: lean thm:crd-hessenberg
+:::
+
 @fig:crd-canonical-square cho thấy bước của chứng minh. Cặp ở vị trí $\omega_\alpha$ sẽ có $\aleph_\alpha$ phần tử đứng trước, nhưng chúng nằm gọn trong một hình vuông quá nhỏ.
 
 ::: figure fig:crd-canonical-square {fig=f3-crd-canonical-square width=0.45}
@@ -110,6 +119,9 @@ $$
 $$
 
 dùng @thm:crd-hessenberg ở cuối. Nếu $\kappa$ và $\lambda$ khác không, thì $\mu = \mu \cdot 1 \le \kappa \cdot \lambda \le \mu \cdot \mu = \mu$.
+:::
+
+::: lean prop:crd-max
 :::
 
 Vậy $\aleph_3 + \aleph_5 = \aleph_3 \cdot \aleph_5 = \aleph_5$, và $\aleph_0 \cdot \aleph_1 = \aleph_1$. Một tập có lực lượng $\aleph_\alpha$ là hợp rời của hai tập có lực lượng $\aleph_\alpha$, và của $\aleph_\alpha$ tập có lực lượng $\aleph_\alpha$. Bằng quy nạp, $\kappa^n = \kappa$ với mỗi $\kappa$ vô hạn và mỗi số tự nhiên $n \ge 1$, trong đó $\kappa^n$ là tích của $n$ thừa số $\kappa$.

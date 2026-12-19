@@ -1,7 +1,7 @@
 ---
 title: Độ đồng cuối
 source: content/F3-set-theory/08-cofinality-konig/01-cof-cofinality.md
-source_hash: "dfdc1bc7"
+source_hash: "4708f0bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một số tập con của một số thứ tự $\alpha$ vươn tới đỉnh c
 Cho $\alpha$ là một số thứ tự. Một tập con $X \subseteq \alpha$ là một **tập con đồng cuối** của $\alpha$ nếu với mỗi $\beta < \alpha$ có một $\gamma \in X$ với $\beta \le \gamma$. Một hàm nhận giá trị trong $\alpha$ là đồng cuối trong $\alpha$ nếu tập giá trị của nó là một tập con đồng cuối của $\alpha$.
 :::
 
+::: lean def:cof-cofinal
+:::
+
 Vậy $X$ đồng cuối trong $\alpha$ khi không phần tử nào của $\alpha$ nằm trên toàn bộ $X$. Tập rỗng đồng cuối trong $0$. Nếu $\alpha = \beta + 1$, một tập con của $\alpha$ là đồng cuối đúng khi nó chứa $\beta$. Nếu $\alpha$ là một số thứ tự giới hạn, một tập con $X$ là đồng cuối đúng khi $\sup X = \alpha$.
 
 ::: definition def:cof-cofinality (Độ đồng cuối)
 **Độ đồng cuối** của một số thứ tự $\alpha$, ký hiệu $\operatorname{cf} \alpha$, là kiểu thứ tự nhỏ nhất của một tập con đồng cuối của $\alpha$.
+:::
+
+::: lean def:cof-cofinality
 :::
 
 Số thứ tự $\alpha$ là một tập con đồng cuối của chính nó, nên $\operatorname{cf} \alpha \le \alpha$. Nếu $X$ là một tập con đồng cuối có kiểu $\operatorname{cf} \alpha$, phép liệt kê $X$ theo thứ tự tăng là một ánh xạ đồng cuối tăng chặt từ $\operatorname{cf} \alpha$ vào $\alpha$.
@@ -46,6 +52,9 @@ Gọi $\xi < \beta$ là một kỷ lục nếu $h(\eta) < h(\xi)$ với mỗi $\
 Ta chỉ ra rằng $h[R]$ đồng cuối trong $\alpha$. Cho $\gamma < \alpha$. Có một $\xi$ với $h(\xi) \ge \gamma$, vì $h$ đồng cuối. Lấy $\xi$ nhỏ nhất như thế. Với mỗi $\eta < \xi$, ta có $h(\eta) < \gamma \le h(\xi)$, nên $\xi$ là một kỷ lục, và $h(\xi) \in h[R]$ nằm tại hoặc trên $\gamma$. Vậy $\operatorname{cf} \alpha$ nhiều nhất là kiểu của $h[R]$, và kiểu này nhiều nhất là $\beta$.
 :::
 
+::: lean lem:cof-any-map
+:::
+
 ::: proposition prop:cof-cof-cof (Độ đồng cuối là một bản số)
 Cho $\alpha$ là một số thứ tự.
 
@@ -58,6 +67,9 @@ Cho $\alpha$ là một số thứ tự.
 1. Đặt $\theta = \operatorname{cf} \alpha$, và cho $f : \theta \to \alpha$ tăng chặt và đồng cuối. Cho $g : |\theta| \to \theta$ là một song ánh. Ánh xạ $f \circ g$ có cùng tập giá trị với $f$, nên nó đồng cuối trong $\alpha$, và @lem:cof-any-map cho $\theta \le |\theta|$. Vậy $\theta = |\theta|$, và $\theta$ là một bản số.
 2. Đây là @exr:cof-cof-cof.
 3. Một tập con hữu hạn khác rỗng của một số thứ tự giới hạn $\alpha$ có một phần tử lớn nhất $\gamma$, và $\gamma + 1 < \alpha$ nằm trên nó. Vậy một tập con đồng cuối của $\alpha$ là vô hạn.
+:::
+
+::: lean prop:cof-cof-cof
 :::
 
 Với một bản số $\kappa$, ta viết $\operatorname{cf} \kappa$ cho độ đồng cuối của $\kappa$ xem như một số thứ tự, tức số thứ tự đầu của Chương 6. Theo phần 1, $\operatorname{cf} \kappa$ là một bản số, và $\operatorname{cf} \kappa \le \kappa$.

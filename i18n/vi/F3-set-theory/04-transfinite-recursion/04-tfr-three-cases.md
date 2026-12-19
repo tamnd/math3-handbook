@@ -1,7 +1,7 @@
 ---
 title: Đệ quy với ba trường hợp
 source: content/F3-set-theory/04-transfinite-recursion/04-tfr-three-cases.md
-source_hash: "9b2c60c9"
+source_hash: "acbd9aff"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $a$ là một tập, và $G_1$ và $G_2$ là các hàm lớp trên mọi t�
 Định nghĩa một hàm lớp $G$ theo các trường hợp của một tập $g$:
 $$ G(g) = \begin{cases} a & \text{nếu } g = \emptyset , \\ G_1(g(\beta)) & \text{nếu } g \text{ là một hàm có tập xác định } \beta + 1 , \\ G_2(g) & \text{nếu } g \text{ là một hàm có tập xác định là một số thứ tự giới hạn} , \\ \emptyset & \text{trong trường hợp khác} . \end{cases} $$
 Các trường hợp không chồng lên nhau, theo @prop:wo-three-kinds, nên một công thức của lý thuyết tập hợp định nghĩa $G$. Gọi $F$ là hàm của @thm:tfr-recursion ứng với $G$. Khi đó $F \restriction 0 = \emptyset$, nên $F(0) = a$. Hàm $F \restriction (\alpha + 1)$ có tập xác định $\alpha + 1$, nên $F(\alpha + 1) = G_1(F(\alpha))$. Với một giới hạn $\lambda$, $F(\lambda) = G_2(F \restriction \lambda)$. Tính duy nhất suy ra từ @prop:tfr-induction-three, như trong @prop:tfr-recursion-unique.
+:::
+
+::: lean prop:tfr-three-cases
 :::
 
 @fig:tfr-three-cases vẽ quy tắc giới hạn hay gặp nhất, $G_2(g) = \sup \operatorname{ran} g$, cho một hàm có giá trị là các số thứ tự. Khi đó $F(\lambda) = \sup_{\beta < \lambda} F(\beta)$, số thứ tự nhỏ nhất lớn hơn hoặc bằng mọi giá trị trước đó.

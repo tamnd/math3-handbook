@@ -1,7 +1,7 @@
 ---
 title: Cặp, hợp và tập lũy thừa
 source: content/F3-set-theory/01-paradoxes-axioms/04-zfc-pairing-union.md
-source_hash: "47d10725"
+source_hash: "7ad9da26"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tiên đề tách chỉ tạo ra các tập nhỏ hơn: mỗi tập mà nó cho 
 ::: definition def:zfc-pairing (Tiên đề cặp)
 **Tiên đề cặp** phát biểu rằng với hai tập bất kỳ $a$ và $b$ có một tập chứa cả hai:
 $$ \forall a \, \forall b \, \exists c \, (a \in c \wedge b \in c) . $$
+:::
+
+::: lean def:zfc-pairing
 :::
 
 Tiên đề cho một tập $c$ nào đó có $a$ và $b$ ở trong, có thể cùng với các phần tử khác. Sau đó tiên đề tách cắt ra $\{x \in c : x = a \vee x = b\}$, có đúng các phần tử $a$ và $b$. Theo tiên đề mở rộng nó là duy nhất, và ta viết nó là $\{a, b\}$, *cặp* của $a$ và $b$. Với $a = b$ ta được $\{a, a\} = \{a\}$, *tập đơn tử* của $a$.
@@ -28,6 +31,9 @@ Từ $\emptyset$, tiên đề cặp cho $\{\emptyset\}$, rồi $\{\{\emptyset\}\
 ::: definition def:zfc-union (Tiên đề hợp)
 **Tiên đề hợp** phát biểu rằng với mỗi tập $A$ có một tập chứa mỗi phần tử của mỗi phần tử của $A$:
 $$ \forall A \, \exists U \, \forall Y \, \forall x \, \bigl( (x \in Y \wedge Y \in A) \to x \in U \bigr) . $$
+:::
+
+::: lean def:zfc-union
 :::
 
 Với tiên đề tách ta được tập $\bigcup A = \{x \in U : \exists Y \in A \; x \in Y\}$, *hợp* của $A$. Các phần tử của nó là các phần tử của các phần tử của $A$. Với hai tập, $A \cup B = \bigcup \{A, B\}$. Đây là phép hợp của F1, và nó cần hai tiên đề: tiên đề cặp để lập $\{A, B\}$, và tiên đề hợp để mở nó ra. @fig:zfc-pairing-union cho thấy cả hai tiên đề như các phép toán trên cây.
@@ -47,6 +53,9 @@ Với tiên đề cặp và tiên đề hợp ta được mỗi tập hữu hạ
 ::: definition def:zfc-power-set (Tiên đề tập lũy thừa)
 **Tiên đề tập lũy thừa** phát biểu rằng với mỗi tập $A$ có một tập chứa mỗi tập con của $A$:
 $$ \forall A \, \exists P \, \forall x \, (x \subseteq A \to x \in P) . $$
+:::
+
+::: lean def:zfc-power-set
 :::
 
 Với tiên đề tách ta được $\mathcal{P}(A) = \{x \in P : x \subseteq A\}$, *tập lũy thừa* của $A$, mà các phần tử của nó đúng là các tập con của $A$. Theo @thm:cantor-power-set nó lớn hơn $A$: không có toàn ánh nào từ $A$ lên $\mathcal{P}(A)$. Vậy tiên đề tập lũy thừa là tiên đề đầu tiên làm cho các tập lớn hơn về cỡ, chứ không chỉ về số lượng.

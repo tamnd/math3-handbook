@@ -1,7 +1,7 @@
 ---
 title: Định lý König
 source: content/F3-set-theory/08-cofinality-konig/03-cof-konig.md
-source_hash: "2d19c1ed"
+source_hash: "9c14bbb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Thứ nhất, không hàm $F : S \to P$ nào là toàn ánh. Cho $F : S \to P$. 
 Thứ hai, giả sử $g : P \to S$ là một đơn ánh. Mỗi $L_i$ khác rỗng, nên $P$ khác rỗng theo tiên đề chọn. Khi đó $g$ có một nghịch đảo trái (@def:left-inverse), một hàm từ $S$ lên $P$. Điều này sai theo phần thứ nhất. Vậy $|P| \le |S|$ là sai. Theo tiên đề chọn, hai bản số bất kỳ so sánh được (@thm:cho-equivalence), nên $|S| < |P|$.
 :::
 
+::: lean thm:cof-konig
+:::
+
 Đây là **định lý König**. Chứng minh là một lập luận đường chéo: điểm $d$ khác $F(i, k)$ ở vị trí $i$, giống như tập của Cantor khác $f(x)$ tại $x$. @fig:cof-konig-diagonal cho thấy lập luận cho một họ hữu hạn.
 
 ::: figure fig:cof-konig-diagonal {fig=f3-cof-konig-diagonal width=0.6}
@@ -35,6 +38,9 @@ Với mỗi bản số $\kappa$, $\kappa < 2^\kappa$.
 
 ::: proof
 Cho $I$ là một tập có lực lượng $\kappa$, và đặt $\kappa_i = 1$ và $\lambda_i = 2$ với mỗi $i \in I$. Tổng $\sum_{i \in I} 1$ là lực lượng của $I \times \{0\}$, tức là $\kappa$. Tích $\prod_{i \in I} 2$ là lực lượng của tập các hàm từ $I$ vào $2$, tức là $2^\kappa$ (@def:crd-power). Định lý König cho $\kappa < 2^\kappa$.
+:::
+
+::: lean prop:cof-cantor-special
 :::
 
 Chứng minh này dùng tiên đề chọn, còn chứng minh của Cantor trong F1 thì không (@cor:card-power-larger). Giả thiết $\kappa_i < \lambda_i$ không thể làm yếu thành $\kappa_i \le \lambda_i$. Với $\kappa = \lambda = (2, 2)$, tổng và tích đều bằng $4$. Với $\kappa_n = \lambda_n = 1$ và $n < \omega$, tổng là $\aleph_0$ còn tích là $1$.

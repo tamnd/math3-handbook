@@ -1,7 +1,7 @@
 ---
 title: Các tầng V_α
 source: content/F3-set-theory/10-cumulative-hierarchy/01-cum-stages.md
-source_hash: "06c90e15"
+source_hash: "8ae0c851"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 V_0 = \emptyset, \qquad V_{\alpha + 1} = \mathcal{P}(V_\alpha), \qquad V_\lambda = \bigcup_{\alpha < \lambda} V_\alpha \text{ với một số thứ tự giới hạn } \lambda .
 $$ {#eq:cum-stages}
 **Phân cấp tích lũy** là lớp $V = \bigcup_{\alpha} V_\alpha$ gồm các tập $x$ có $x \in V_\alpha$ với một số thứ tự $\alpha$ nào đó.
+:::
+
+::: lean def:cum-stage
 :::
 
 Phép đệ quy có ba trường hợp, như trong @prop:tfr-three-cases, và @thm:tfr-recursion cho đúng một dãy các tập thỏa @eq:cum-stages. Mỗi $V_\alpha$ là một tập, nhưng $V$ là một lớp: Mục 10.2 chỉ ra rằng nó chứa mỗi số thứ tự, nên nó không phải là một tập. Các tầng đầu tiên là
@@ -44,6 +47,9 @@ Cho $\alpha$ là một số thứ tự giới hạn. Một hợp các tập bắ
 Với phần 3, cho $\beta < \alpha$. Khi đó $V_\beta \in \mathcal{P}(V_\beta) = V_{\beta + 1}$, và $V_{\beta + 1} \subseteq V_\alpha$ theo phần 2.
 :::
 
+::: lean prop:cum-stage-transitive
+:::
+
 Các tầng đầu tiên là các tập $H_n$ của Chương 1: phép đệ quy là như nhau. Vậy $V_\omega = \bigcup_n H_n$ là tập $\mathrm{HF}$ các tập hữu hạn di truyền (@def:zfc-hereditarily-finite). @thm:zfc-ackermann mã hóa các tập này bằng các số tự nhiên: mã của $x$ là tổng các $2^{c(y)}$ trên các phần tử $y$ của $x$. Với cách mã hóa này, $V_n$ là tập các mã nhỏ hơn $|V_n|$.
 
 ::: proposition prop:cum-stage-sizes (Lực lượng của các tầng)
@@ -52,6 +58,9 @@ Các tầng đầu tiên là các tập $H_n$ của Chương 1: phép đệ quy 
 
 ::: proof
 Một tập có $m$ phần tử có $2^m$ tập con, nên $|V_{n+1}| = 2^{|V_n|}$, và $|V_n| = t(n)$ bằng quy nạp. Với các mã, ta cũng dùng quy nạp. Các phần tử của $V_{n+1}$ là các tập con của $V_n$. Mã của chúng là các tổng của các lũy thừa phân biệt $2^c$ với $c < t(n)$, tức là các số nhỏ hơn $2^{t(n)} = t(n + 1)$. Tầng $V_\omega$ là một hợp đếm được các tập hữu hạn, và các mã Ackermann liệt kê các phần tử của nó thành các tập có mã $0, 1, 2, \dots$. Vậy $V_\omega$ đếm được, và chứng minh không dùng tiên đề chọn. Khi đó $|V_{\omega + 1}| = 2^{\aleph_0} = \beth_1$, và khẳng định cuối suy ra bằng quy nạp theo $\alpha$ với @def:crd-beth; @exr:cum-v-omega-countable yêu cầu các chi tiết.
+:::
+
+::: lean prop:cum-stage-sizes
 :::
 
 Lực lượng tăng như một tháp lũy thừa của $2$. @fig:cum-stage-sizes vẽ chúng trên một thang đo mà trên đó một tháp trở thành một đường thẳng. Tầng $V_6$ có $2^{65536}$ phần tử, một số có 19729 chữ số thập phân.

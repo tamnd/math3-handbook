@@ -11,6 +11,9 @@ $$
 $$ {#eq:club-diagonal}
 :::
 
+::: lean def:club-diagonal-intersection
+:::
+
 A point $\xi$ is in the diagonal intersection if it is in each set of the sequence whose index is below $\xi$. It need not be in $X_\alpha$ for $\alpha \ge \xi$. For the tails, $\xi > \alpha$ for each $\alpha < \xi$, so the diagonal intersection of the tails is all of $\kappa$. @fig:club-diagonal shows the definition as a table.
 
 ::: figure fig:club-diagonal {fig=f3-club-diagonal width=0.75}
@@ -29,10 +32,16 @@ Let $D_\alpha = \bigcap_{\beta \le \alpha} C_\beta$. It is an intersection of fe
 *Unbounded.* Let $\beta < \kappa$. Let $\beta_0 = \beta$, and let $\beta_{n+1}$ be the least element of $C_{\beta_n}$ above $\beta_n$. Let $\xi = \sup_n \beta_n$. Then $\xi < \kappa$, since $\operatorname{cf} \kappa > \omega$, and $\xi$ is a limit. Let $\alpha < \xi$, and take $n$ with $\alpha < \beta_n$. For each $m \ge n$, $\beta_{m+1} \in C_{\beta_m} \subseteq C_\alpha$, since the sequence decreases. So $\sup (C_\alpha \cap \xi) = \xi$ and $\xi \in C_\alpha$. Thus $\xi \in C$, and $\xi > \beta$.
 :::
 
+::: lean prop:club-diagonal
+:::
+
 A club meets each other club. The sets with this property are the subject of the rest of the chapter.
 
 ::: definition def:club-stationary (Stationary set)
 A set $S \subseteq \kappa$ is **stationary** in $\kappa$ if $S \cap C \ne \emptyset$ for each club $C$ in $\kappa$.
+:::
+
+::: lean def:club-stationary
 :::
 
 Each club is stationary, since two clubs meet in a club. More generally, each set in the club filter is stationary. A set is not stationary exactly when its complement contains a club, so the nonstationary sets form the ideal dual to the club filter, the *nonstationary ideal*. If $S$ is stationary and $C$ is a club, then $S \cap C$ is stationary: for each club $D$, $S \cap C \cap D = S \cap (C \cap D) \ne \emptyset$. If a stationary set is the union of fewer than $\kappa$ sets $S_i$, then some $S_i$ is stationary. If not, take a club $C_i$ disjoint from $S_i$ for each $i$. The club $\bigcap_i C_i$ is disjoint from $S$, a contradiction.

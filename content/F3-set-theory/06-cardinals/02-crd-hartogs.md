@@ -10,6 +10,9 @@ Is there an uncountable ordinal? Cantor's theorem gives an uncountable set, $\ma
 The **Hartogs number** $h(A)$ of a set $A$ is the least ordinal that does not inject into $A$.
 :::
 
+::: lean def:crd-hartogs
+:::
+
 The definition makes sense once we know that such an ordinal exists. For a finite set $A$ with $n$ elements, $h(A) = n + 1$. For $A = \omega$, $h(A)$ is the least uncountable ordinal.
 
 ::: theorem thm:crd-hartogs (Hartogs' theorem)
@@ -28,6 +31,9 @@ An ordinal $\alpha$ is in $H$ exactly when it injects into $A$. If $f \colon \al
 $H$ is a set of ordinals, and it is closed downward: if $\beta < \alpha$ and $\alpha$ injects into $A$, then so does $\beta \subseteq \alpha$. So $H$ is a transitive set of ordinals, which is an ordinal (@def:wo-ordinal). No ordinal is a member of itself, so $H \notin H$, and $H$ does not inject into $A$. Each ordinal below $H$ is in $H$ and injects into $A$. So $H$ is the least ordinal that does not inject into $A$, and $H = h(A)$.
 
 Suppose that some $\beta < h(A)$ were equinumerous to $h(A)$. Then $h(A) \approx \beta$, and $\beta$ injects into $A$, so $h(A)$ would inject into $A$. This is false, so $h(A)$ is an initial ordinal.
+:::
+
+::: lean thm:crd-hartogs
 :::
 
 @fig:crd-hartogs shows the idea. The order types of the well-ordered subsets of $A$ fill an initial segment of the ordinals, and $h(A)$ is the first ordinal past it. The step that needs care is the set $H$. The class of all well-orders that inject into $A$ is not a set, but each one is isomorphic to a well-order of a subset of $A$, and there is only a set of those.
@@ -52,6 +58,9 @@ By recursion on the ordinal $\alpha$, let
 The cardinal $\omega_\alpha$ is also written $\aleph_\alpha$, and it is the **aleph** with index $\alpha$.
 :::
 
+::: lean def:crd-aleph
+:::
+
 The two names $\omega_\alpha$ and $\aleph_\alpha$ are for one set. We write $\omega_\alpha$ when we use it as an ordinal, for example as the domain of a sequence, and $\aleph_\alpha$ when we use it as a size. @fig:crd-cardinal-line shows the first three on the line of ordinals.
 
 ::: figure fig:crd-cardinal-line {fig=f3-crd-cardinal-line width=1}
@@ -70,6 +79,9 @@ The ordinals on a line, with the initial ordinals $\omega$, $\omega_1$ and $\ome
 2. It is strictly increasing by part 1, and continuous by case 3 of the definition. This is @def:tfr-normal.
 
 3. Let $\kappa$ be an infinite cardinal. A strictly increasing function of ordinals satisfies $\alpha \le \omega_\alpha$, by induction, so $\kappa \le \omega_\kappa$. Let $\alpha$ be the least ordinal with $\kappa \le \omega_\alpha$. If $\alpha = 0$, then $\kappa = \omega$. If $\alpha = \gamma + 1$, then $\omega_\gamma < \kappa$. So $\kappa$ does not inject into $\omega_\gamma$, by @prop:crd-compare, and $h(\omega_\gamma) \le \kappa$. Hence $\kappa = \omega_\alpha$. If $\alpha$ is a limit, then $\omega_\gamma < \kappa$ for each $\gamma < \alpha$, so $\omega_\alpha \le \kappa$, and again $\kappa = \omega_\alpha$. The index is unique, by part 1.
+:::
+
+::: lean prop:crd-alephs
 :::
 
 Part 2 and the fixed point theorem of Chapter 4, @thm:tfr-fixed-point, give a cardinal $\kappa$ with $\aleph_\kappa = \kappa$. The least one is the supremum of $\omega$, $\omega_\omega$, $\omega_{\omega_\omega}$ and so on. Such a cardinal has $\kappa$ smaller cardinals below it.

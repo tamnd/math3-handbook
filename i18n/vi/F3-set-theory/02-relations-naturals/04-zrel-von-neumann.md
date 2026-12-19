@@ -1,7 +1,7 @@
 ---
 title: Tập bắc cầu và các số tự nhiên von Neumann
 source: content/F3-set-theory/02-relations-naturals/04-zrel-von-neumann.md
-source_hash: "0173bc09"
+source_hash: "4841cd5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ F1, Chương 11, đã chỉ ra rằng toàn bộ số học suy ra từ một h�
 *Số kế tiếp* của một tập $x$ là tập $S(x) = x \cup \{x\}$.
 :::
 
+::: lean def:zrel-successor
+:::
+
 $S(x)$ là một tập theo tiên đề cặp và tiên đề hợp. Các phần tử của nó là các phần tử của $x$ và chính $x$. Bắt đầu từ $\emptyset$, ta đặt tên cho các tập mà $S$ tạo ra:
 $$ 0 = \emptyset, \quad 1 = S(0) = \{0\}, \quad 2 = S(1) = \{0, 1\}, \quad 3 = S(2) = \{0, 1, 2\}, \quad 4 = S(3) = \{0, 1, 2, 3\} . $$
 Đây là các tập của @fig:zrel-opening. Trong mỗi trường hợp, số $n$ là một tập có $n$ phần tử, và các phần tử của nó là các số đứng trước nó. Vậy $n + 1 = S(n) = n \cup \{n\}$ thêm một phần tử, chính là $n$. Cách chọn này là của von Neumann, và Chương 3 mở rộng nó cho mọi số thứ tự.
@@ -24,6 +27,9 @@ Các tập $0, 1, 2, \dots$ có một tính chất mà phần lớn các tập k
 
 ::: definition def:zrel-transitive (Tập bắc cầu)
 Một tập $x$ là một **tập bắc cầu** nếu mỗi phần tử của một phần tử của $x$ là một phần tử của $x$: nếu $z \in y$ và $y \in x$ thì $z \in x$.
+:::
+
+::: lean def:zrel-transitive
 :::
 
 Cái tên đến từ quan hệ $\in$: trên các phần tử của một tập bắc cầu, $z \in y \in x$ cho $z \in x$, một dạng yếu của tính bắc cầu trong F1 (@def:transitive). Hai dạng khác của định nghĩa cũng có ích. Một tập $x$ là bắc cầu khi và chỉ khi mỗi phần tử của $x$ là một tập con của $x$, và khi và chỉ khi $\bigcup x \subseteq x$. Cả hai đều nói lại rằng các phần tử của các phần tử của $x$ nằm trong $x$.
@@ -53,6 +59,9 @@ $$ \omega = \{x \in I : x \in J \text{ với mọi tập quy nạp } J\} , $$
 trong đó $I$ là một tập quy nạp bất kỳ. Các phần tử của nó là các **số tự nhiên von Neumann**, hay *số tự nhiên*.
 :::
 
+::: lean def:zrel-omega
+:::
+
 Tập này không phụ thuộc vào $I$: với hai tập quy nạp $I$ và $I'$, cả hai cách viết đều cho tập các $x$ nằm trong mọi tập quy nạp. @fig:zrel-omega-inductive cho thấy ý tưởng. Mỗi tập quy nạp chứa xích $0, 1, 2, \dots$ và có thể còn nhiều hơn, và phần chung của tất cả chúng là xích đó.
 
 ::: figure fig:zrel-omega-inductive {fig=f3-zrel-omega-inductive width=0.9}
@@ -69,6 +78,9 @@ Mỗi số tự nhiên là một tập bắc cầu, và $\omega$ là một tập
 Đặt $T = \{n \in \omega : n \text{ bắc cầu}\}$. Khi đó $0 = \emptyset \in T$, và nếu $n \in T$ thì $S(n)$ bắc cầu, như đã chỉ ra ở trên, nên $S(n) \in T$. Vậy $T$ là tập quy nạp, và $\omega \subseteq T$. Do đó $T = \omega$, và mỗi số tự nhiên đều bắc cầu.
 
 Với $\omega$, đặt $U = \{n \in \omega : n \subseteq \omega\}$. Khi đó $\emptyset \in U$. Nếu $n \in U$ thì $n \subseteq \omega$ và $n \in \omega$, nên $S(n) = n \cup \{n\} \subseteq \omega$, và $S(n) \in U$. Vậy $U$ là tập quy nạp và $U = \omega$. Mỗi phần tử của $\omega$ là một tập con của $\omega$, nên $\omega$ bắc cầu.
+:::
+
+::: lean prop:zrel-nat-transitive
 :::
 
 Vậy mỗi phần tử của một số tự nhiên là một số tự nhiên. Trong Mục 2.6 ta chứng minh rằng các phần tử của $n$ đúng là các số tự nhiên nhỏ hơn $n$.

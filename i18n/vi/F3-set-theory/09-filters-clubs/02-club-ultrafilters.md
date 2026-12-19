@@ -1,7 +1,7 @@
 ---
 title: Siêu lọc
 source: content/F3-set-theory/09-filters-clubs/02-club-ultrafilters.md
-source_hash: "81005d8e"
+source_hash: "04e89b09"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một bộ lọc nói rằng một số tập là lớn. Nó không nhất thi�
 
 ::: definition def:club-ultrafilter (Siêu lọc)
 Một **siêu lọc** trên $S$ là một bộ lọc $U$ trên $S$ sao cho $A \in U$ hoặc $S \setminus A \in U$ với mỗi $A \subseteq S$.
+:::
+
+::: lean def:club-ultrafilter
 :::
 
 Không thể cả hai: $A \cap (S \setminus A) = \emptyset$, và một bộ lọc không chứa $\emptyset$. Vậy một siêu lọc chia các tập con của $S$ thành các tập lớn và các tập nhỏ, và phần bù của một tập lớn là nhỏ. Với mỗi điểm $a \in S$, bộ lọc chính $\langle \{a\} \rangle$ là một siêu lọc. Nó chứa $A$ nếu $a \in A$, và chứa $S \setminus A$ nếu $a \notin A$. Ta gọi nó là *siêu lọc chính tại* $a$. @fig:club-ultrafilter-choice cho thấy sự lựa chọn mà một siêu lọc thực hiện.
@@ -38,6 +41,9 @@ Cho $U$ là một bộ lọc trên $S$. Các phát biểu sau là tương đươ
 *2 kéo theo 1.* Cho $U$ tối đại, và giả sử $S \setminus A \notin U$. Mỗi $B \in U$ giao với $A$: nếu $B \cap A = \emptyset$ thì $B \subseteq S \setminus A$, và $S \setminus A \in U$. Giao của hữu hạn phần tử của $U$ thuộc $U$. Vậy $U \cup \{A\}$ có tính chất giao hữu hạn, và bộ lọc mà nó sinh ra chứa $U$ và $A$. Do tính tối đại, bộ lọc này là $U$, nên $A \in U$.
 :::
 
+::: lean prop:club-ultrafilter-char
+:::
+
 ::: proposition prop:club-finite-principal (Siêu lọc chính)
 Một siêu lọc $U$ trên $S$ là bộ lọc chính khi và chỉ khi nó chứa một tập hữu hạn. Khi đó $U = \langle \{a\} \rangle$ với một điểm $a \in S$. Đặc biệt, mỗi siêu lọc trên một tập hữu hạn là bộ lọc chính.
 :::
@@ -46,6 +52,9 @@ Một siêu lọc $U$ trên $S$ là bộ lọc chính khi và chỉ khi nó ch�
 Cho $U = \langle A \rangle$ là một siêu lọc, và cho $a \in A$. Nếu $A$ có một điểm thứ hai $b$ thì cả $\{a\}$ lẫn $S \setminus \{a\}$ đều không chứa $A$. Vậy $A = \{a\}$, và $A$ hữu hạn.
 
 Ngược lại, cho $A \in U$ hữu hạn. Khi đó $A \ne \emptyset$, nên $A = \{a_1\} \cup \dots \cup \{a_k\}$ với $k \ge 1$. Theo phần 3 của @prop:club-ultrafilter-char và quy nạp theo $k$, có một $\{a_i\}$ thuộc $U$. Khi đó $\langle \{a_i\} \rangle \subseteq U$. Bộ lọc $\langle \{a_i\} \rangle$ là một siêu lọc, nên nó tối đại theo phần 2, và $U = \langle \{a_i\} \rangle$.
+:::
+
+::: lean prop:club-finite-principal
 :::
 
 Vậy một tập có $n$ điểm có đúng $n$ siêu lọc. Trên một tập vô hạn, một siêu lọc không chính không chứa tập hữu hạn nào, nên nó chứa mỗi tập có phần bù hữu hạn: nó chứa bộ lọc Fréchet. Định lý sau chỉ ra rằng những siêu lọc như thế tồn tại. Nó cần tiên đề chọn, thông qua bổ đề Zorn.
@@ -58,6 +67,9 @@ Giả sử tiên đề chọn. Mỗi bộ lọc $F$ trên $S$ nằm trong một 
 Gọi $P$ là tập các bộ lọc trên $S$ chứa $F$, sắp thứ tự theo quan hệ bao hàm. Nó chứa $F$. Cho $C$ là một xích trong $P$. Nếu $C$ rỗng thì $F$ là một cận trên của $C$. Nếu không, gọi $G$ là hợp các phần tử của $C$. Khi đó $G$ chứa $F$, nên $S \in G$, và $\emptyset \notin G$, vì $\emptyset$ không thuộc phần tử nào của $C$. Nếu $A \in G$ và $A \subseteq B$ thì $A$ thuộc một phần tử $H$ của $C$, nên $B \in H \subseteq G$. Nếu $A, B \in G$ thì $A \in H_1$ và $B \in H_2$ với các phần tử của $C$. Vì $C$ là một xích, một trong hai chứa cái kia, và $A \cap B$ thuộc cái lớn hơn. Vậy $G$ là một bộ lọc, và nó là một cận trên của $C$ trong $P$.
 
 Theo bổ đề Zorn (@thm:cho-zorn), $P$ có một phần tử tối đại $U$. Mỗi bộ lọc chứa $U$ đều chứa $F$, nên nó thuộc $P$, và nó bằng $U$. Vậy $U$ là một bộ lọc tối đại trên $S$, và là một siêu lọc theo @prop:club-ultrafilter-char.
+:::
+
+::: lean thm:club-ultrafilter-exists
 :::
 
 Hãy áp dụng định lý cho bộ lọc Fréchet trên $\omega$. Kết quả là một siêu lọc $U$ chứa mỗi tập có phần bù hữu hạn. Nó không chứa tập hữu hạn $A$ nào, vì $\omega \setminus A \in U$. Theo @prop:club-finite-principal, $U$ không chính. Cùng lập luận đó đúng trên mỗi tập vô hạn.

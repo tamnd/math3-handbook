@@ -12,6 +12,9 @@ Membership on a transitive set $T$ has a property that follows from the axiom of
 A relation $R$ on a set $A$ is *extensional* if for all $x, y \in A$, $\operatorname{pred}_R(x) = \operatorname{pred}_R(y)$ implies $x = y$.
 :::
 
+::: lean def:tfr-extensional
+:::
+
 ::: example ex:tfr-extensional-examples (Extensional or not)
 1. Membership on a transitive set is extensional, by the axiom of extensionality.
 2. A well-order is extensional. If $x < y$, then $x$ is a predecessor of $y$ and not of $x$.
@@ -25,6 +28,9 @@ A relation $R$ on a set $A$ is *extensional* if for all $x, y \in A$, $\operator
 Let $R$ be a well-founded and extensional relation on a set $A$. There is exactly one transitive set $T$ and exactly one bijection $\pi : A \to T$ such that
 $$ y \mathrel{R} x \iff \pi(y) \in \pi(x) \quad \text{for all } x, y \in A . $$
 It is given by the recursion $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$.
+:::
+
+::: lean thm:tfr-mostowski
 :::
 
 The map $\pi$ is the **Mostowski collapse** of $(A, R)$, and $T$ is the transitive set to which $R$ collapses. @fig:tfr-mostowski computes it for a relation on five points.

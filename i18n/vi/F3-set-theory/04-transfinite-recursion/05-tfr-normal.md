@@ -1,7 +1,7 @@
 ---
 title: Hàm chuẩn tắc và điểm bất động
 source: content/F3-set-theory/04-transfinite-recursion/05-tfr-normal.md
-source_hash: "692730df"
+source_hash: "c25ebba6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nhiều hàm trên các số thứ tự được định nghĩa bằng đệ quy
 Một hàm lớp $f$ từ các số thứ tự vào các số thứ tự là một **hàm chuẩn tắc** nếu
 1. nó tăng ngặt: $\alpha < \beta$ kéo theo $f(\alpha) < f(\beta)$;
 2. nó liên tục: $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$ với mọi số thứ tự giới hạn $\lambda$.
+:::
+
+::: lean def:tfr-normal
 :::
 
 Từ “liên tục” có lý do của nó: trong tôpô thứ tự trên các số thứ tự, điều kiện 2 là tính liên tục theo nghĩa thông thường. @fig:tfr-normal vẽ một mô phỏng của một hàm chuẩn tắc trên đường thẳng thực: một đồ thị tăng không có bước nhảy, nằm trên hoặc phía trên đường chéo.
@@ -38,6 +41,9 @@ Cho $f$ là một hàm chuẩn tắc và $\alpha$ là một số thứ tự.
 2. Cận trên nhỏ nhất của một tập khác rỗng các điểm bất động của $f$ là một điểm bất động.
 
 Vậy các điểm bất động của $f$ tạo thành một lớp không có cận trên, và lớp này đóng với cận trên nhỏ nhất của các tập.
+:::
+
+::: lean thm:tfr-fixed-point
 :::
 
 Sau đây là ý tưởng chứng minh phần 1, và @fig:tfr-fixed-point-chain vẽ nó. Các lần lặp $\alpha \le f(\alpha) \le f^2(\alpha) \le \dots$ tăng dần, theo @ex:tfr-increasing. Nếu hai lần lặp bằng nhau, chẳng hạn $f^{n+1}(\alpha) = f^n(\alpha)$, thì $f^n(\alpha)$ là một điểm bất động, và dãy dừng ở đó. Nếu không, các lần lặp tăng ngặt, và cận trên nhỏ nhất $\beta$ của chúng là một giới hạn. Khi đó tính liên tục cho

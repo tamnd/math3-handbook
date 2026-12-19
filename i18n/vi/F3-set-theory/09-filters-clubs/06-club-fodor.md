@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Fodor
 source: content/F3-set-theory/09-filters-clubs/06-club-fodor.md
-source_hash: "10626c48"
+source_hash: "1b846e7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một hàm trên một tập các số thứ tự gửi mỗi điểm xuống d�
 
 ::: definition def:club-regressive (Hàm lùi)
 Cho $S \subseteq \kappa$. Một hàm $f : S \to \kappa$ là **hàm lùi** nếu $f(\alpha) < \alpha$ với mỗi $\alpha \in S$ có $\alpha > 0$.
+:::
+
+::: lean def:club-regressive
 :::
 
 Chẳng hạn, trên các số thứ tự giới hạn nhỏ hơn $\omega_1$, ánh xạ gửi $\omega \cdot \beta + \omega$ tới $\beta$ và gửi mỗi số thứ tự giới hạn khác tới $0$ là hàm lùi. Trên $\omega$, ánh xạ $n \mapsto n - 1$ trên các số dương là hàm lùi và đơn ánh. Định lý sau nói rằng trên một tập con dừng của một bản số chính quy không đếm được, không có hàm lùi nào là đơn ánh, và còn nhiều hơn thế.
@@ -22,6 +25,9 @@ Ta gọi định lý này là **bổ đề Fodor**, hay *bổ đề đẩy xuố
 
 ::: proof
 Giả sử điều ngược lại. Khi đó với mỗi $\gamma < \kappa$, tập $A_\gamma = \{\alpha \in S : f(\alpha) = \gamma\}$ không phải là tập dừng, và có một tập club $C_\gamma$ với $C_\gamma \cap A_\gamma = \emptyset$. Nhờ tiên đề chọn, ta cố định một tập club như thế cho mỗi $\gamma$. Đặt $C = \Delta_{\gamma < \kappa} C_\gamma$. Nó là một tập club theo @prop:club-diagonal, và $C \setminus \{0\}$ cũng vậy. Vì $S$ là tập dừng, có $\alpha \in S \cap C$ với $\alpha > 0$. Đặt $\gamma = f(\alpha)$. Khi đó $\gamma < \alpha$, vì $f$ là hàm lùi, nên $\alpha \in C_\gamma$, theo định nghĩa của $C$. Nhưng $\alpha \in A_\gamma$, và $C_\gamma \cap A_\gamma = \emptyset$. Đây là một mâu thuẫn.
+:::
+
+::: lean thm:club-fodor
 :::
 
 Chứng minh ngắn vì giao chéo làm phần việc chính. @fig:club-opening ở đầu chương minh họa phát biểu. Định lý không đúng với $\kappa = \omega$, như ánh xạ $n \mapsto n - 1$ cho thấy. Ở đó chứng minh hỏng tại @prop:club-diagonal, vốn cần $\operatorname{cf} \kappa > \omega$.

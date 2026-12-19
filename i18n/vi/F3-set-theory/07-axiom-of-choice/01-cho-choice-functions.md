@@ -1,7 +1,7 @@
 ---
 title: Hàm chọn
 source: content/F3-set-theory/07-axiom-of-choice/01-cho-choice-functions.md
-source_hash: "9f6fa47f"
+source_hash: "14f9c69c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tiên đề chọn nói rằng một hàm nào đó tồn tại, và nó không 
 
 ::: definition def:cho-choice-function (Hàm chọn)
 Cho $\mathcal{F}$ là một tập gồm các tập khác rỗng. Một **hàm chọn** cho $\mathcal{F}$ là một hàm $f$ có tập xác định $\mathcal{F}$ sao cho $f(X) \in X$ với mỗi $X \in \mathcal{F}$.
+:::
+
+::: lean def:cho-choice-function
 :::
 
 Tiên đề chọn (@def:zfc-choice) nói rằng mỗi tập gồm các tập khác rỗng có một hàm chọn. @fig:cho-choice-function cho thấy một hàm chọn cho một họ năm tập. Với nhiều họ, có sẵn một quy tắc, và không cần tiên đề nào. Một họ các tập khác rỗng gồm các số tự nhiên có hàm chọn lấy ra phần tử nhỏ nhất. Một họ hữu hạn có một hàm chọn bằng quy nạp theo số tập của nó, mỗi lần chọn một phần tử. Tiên đề có ý nghĩa với các họ vô hạn không có quy tắc nào, chẳng hạn họ tất cả các tập con khác rỗng của $\mathbb{R}$.
@@ -35,6 +38,9 @@ Trên ZF, các mệnh đề sau tương đương.
 3 kéo theo 4. Đặt $A = \bigcup \mathcal{F}$. Mỗi $x \in A$ nằm trong đúng một $X \in \mathcal{F}$, vì các tập rời nhau. Gọi $f(x)$ là tập $X$ đó. Khi đó $f \colon A \to \mathcal{F}$ là một toàn ánh, vì mỗi $X$ khác rỗng. Cho $g$ là một nghịch đảo phải, và cho $S$ là tập giá trị của $g$. Với $X \in \mathcal{F}$, điểm $g(X)$ thuộc $S \cap X$. Nếu $y = g(Y)$ thuộc $S \cap X$ thì $Y = f(y) = X$, nên $y = g(X)$.
 
 4 kéo theo 1. Cho $\mathcal{F}$ là một tập gồm các tập khác rỗng. Các tập $\{X\} \times X$ với $X \in \mathcal{F}$ khác rỗng và đôi một rời nhau. Cho $S$ gặp mỗi tập đó tại một cặp. Khi đó $S$ là một tập các cặp, và nó là một hàm có tập xác định $\mathcal{F}$ với $S(X) \in X$.
+:::
+
+::: lean prop:cho-forms
 :::
 
 Một tập $S$ như trong phần 4 là một tập đại diện của $\mathcal{F}$. Phần 3 là một bài tập của F1, Chương 5, nơi nó được chứng minh bằng tiên đề chọn (@exr:fun-right-inverse-choice). Chứng minh của 2 kéo theo 3 chính là bài tập đó. Theo ngôn ngữ của Chương 6, phần 2 nói rằng một tích các bản số khác không thì khác không.

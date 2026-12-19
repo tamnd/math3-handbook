@@ -1,7 +1,7 @@
 ---
 title: Phép trừ và phép chia
 source: content/F3-set-theory/05-ordinal-arithmetic/04-oar-division.md
-source_hash: "3171552b"
+source_hash: "dbbd884e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$
 $$
 
 theo các phần 3 và 4 của @prop:oar-mul-laws và các phần 3 và 6 của @prop:oar-add-laws. Đây là một mâu thuẫn. Vậy $q = q'$, và khi đó $r = r'$ theo luật giản ước bên trái.
+:::
+
+::: lean thm:oar-division
 :::
 
 Ta viết $\gamma - \alpha$ cho số $\beta$ của phần 1, và gọi $q$ và $r$ là thương và số dư của $\alpha$ chia cho $\beta$. Mathlib viết chúng là $\alpha / \beta$ và $\alpha \mathbin{\%} \beta$.

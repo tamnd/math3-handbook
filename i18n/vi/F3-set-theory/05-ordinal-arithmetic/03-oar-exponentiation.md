@@ -1,7 +1,7 @@
 ---
 title: Phép lũy thừa
 source: content/F3-set-theory/05-ordinal-arithmetic/03-oar-exponentiation.md
-source_hash: "bf0c62d2"
+source_hash: "e9c8c86f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với các số thứ tự $\alpha$ và $\beta$, lũy thừa $\alpha^\beta$ đư
 3. với một số thứ tự giới hạn $\lambda$, $\alpha^\lambda = \sup \{\alpha^\beta : \beta < \lambda\}$ nếu $\alpha > 0$, và $0^\lambda = 0$.
 
 Phép toán này là **phép lũy thừa số thứ tự**.
+:::
+
+::: lean def:oar-exponentiation
 :::
 
 Trường hợp $\alpha = 0$ là đặc biệt trong trường hợp 3. Với cận trên nhỏ nhất, $0^\omega$ sẽ là $\sup \{1, 0, 0, \dots\} = 1$, và định nghĩa đặt nó bằng $0$ thay vào đó, để $0^\beta = 0$ với mỗi $\beta > 0$.
@@ -90,6 +93,9 @@ $$
 $$
 
 Với $\alpha = 0$, cả hai vế của phần 2 bằng $0$ trừ khi $\beta = \gamma = 0$, khi đó cả hai bằng $1$. Phần 3 là một phép quy nạp trên $\gamma$ theo cùng cách đó, với phần 2 ở bước kế tiếp: $(\alpha^\beta)^{\gamma + 1} = \alpha^{\beta \cdot \gamma} \cdot \alpha^\beta = \alpha^{\beta \cdot \gamma + \beta} = \alpha^{\beta \cdot (\gamma + 1)}$.
+:::
+
+::: lean prop:oar-exp-laws
 :::
 
 Theo các phần 4 và 7, ánh xạ $\beta \mapsto \alpha^\beta$ là một hàm chuẩn tắc với $\alpha > 1$. Một luật của số tự nhiên không còn đúng: $(\alpha \cdot \beta)^\gamma$ không nhất thiết bằng $\alpha^\gamma \cdot \beta^\gamma$. Ta có

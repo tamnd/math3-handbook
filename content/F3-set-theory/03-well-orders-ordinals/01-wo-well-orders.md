@@ -22,6 +22,9 @@ From a total order $\le$ of F1 (@def:total-order) you get a strict linear order:
 A **well-order** on a set $W$ is a strict linear order $<$ on $W$ such that each nonempty subset of $W$ has a least element. The pair $(W, <)$ is then a *well-ordered set*.
 :::
 
+::: lean def:wo-well-order
+:::
+
 The least element of a subset $S$ is an element $m \in S$ with $m \le s$ for each $s \in S$ (@def:least-element). By comparability it is the same as an element $m \in S$ with no $s \in S$ below it. The least element of $S$ is unique.
 
 ::: example ex:wo-first-examples (Well-orders)
@@ -71,6 +74,9 @@ Let $(W, <)$ be a well-ordered set.
 4. The set $\{x_0, x_1, x_2, \dots\}$ would have a least element $x_k$, and $x_{k+1} < x_k$ is also in the set.
 :::
 
+::: lean prop:wo-basic-facts
+:::
+
 Part 3 has no partner for predecessors. In $\mathbb{N} \cup \{\infty\}$, the element $\infty$ has no immediate predecessor: below it are the natural numbers, and there is no greatest one. Points of this kind are the limits of @sec:wo-burali-forti.
 
 The converse of part 4 is true too: a linear order with no infinite descending sequence is a well-order. Its proof chooses the terms of a descending sequence one after the other, and it uses a weak form of the axiom of choice, which Chapter 7 states (@exr:wo-descending).
@@ -87,6 +93,9 @@ If $A$ and $B$ are well-ordered, then $A \times B$ with the lexicographic order 
 
 ::: proof
 The order is a strict linear order: each property follows from the same property of $<_A$ and $<_B$. Let $S \subseteq A \times B$ be nonempty. Let $a_0$ be the least element of the set of first coordinates $\{a : (a, b) \in S \text{ for some } b\}$. Let $b_0$ be the least element of $\{b : (a_0, b) \in S\}$, which is nonempty. Then $(a_0, b_0) \in S$. Each $(a, b) \in S$ has $a_0 \le a$, and if $a = a_0$, then $b_0 \le b$. So $(a_0, b_0)$ is the least element of $S$.
+:::
+
+::: lean prop:wo-lex-product
 :::
 
 For $\mathbb{N} \times \mathbb{N}$, the order goes through the whole row of $(0, n)$ before it reaches $(1, 0)$, as @fig:wo-lex-plane shows. The point $(1, 0)$ has infinitely many points below it, and each point $(m, 0)$ with $m \ge 1$ has no immediate predecessor. This is the fourth row of @fig:wo-opening.

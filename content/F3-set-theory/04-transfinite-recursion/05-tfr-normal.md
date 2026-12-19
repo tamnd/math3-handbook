@@ -12,6 +12,9 @@ A class function $f$ from the ordinals to the ordinals is a **normal function** 
 2. it is continuous: $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$ for each limit ordinal $\lambda$.
 :::
 
+::: lean def:tfr-normal
+:::
+
 The word continuous has a reason: in the order topology on the ordinals, condition 2 is continuity in the usual sense. @fig:tfr-normal draws a model of a normal function on the real line: an increasing graph with no jumps, on or above the diagonal.
 
 ::: figure fig:tfr-normal {fig=f3-tfr-normal width=0.6}
@@ -34,6 +37,9 @@ Let $f$ be a normal function and $\alpha$ an ordinal.
 2. The supremum of a nonempty set of fixed points of $f$ is a fixed point.
 
 So the fixed points of $f$ form a class with no upper bound, and it is closed under suprema of sets.
+:::
+
+::: lean thm:tfr-fixed-point
 :::
 
 Here is the idea of the proof of part 1, and @fig:tfr-fixed-point-chain draws it. The iterates $\alpha \le f(\alpha) \le f^2(\alpha) \le \dots$ rise, by @ex:tfr-increasing. If two of them are equal, say $f^{n+1}(\alpha) = f^n(\alpha)$, then $f^n(\alpha)$ is a fixed point, and the sequence stops there. If not, the iterates strictly increase, and their supremum $\beta$ is a limit. Continuity then gives
