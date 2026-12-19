@@ -14,7 +14,9 @@ for r in roots:
 
 @figure("s17-rrt-monic", size=(WIDE, 2.6), aspect="auto", alt="The graph of x cubed minus 3x plus 1. It crosses the x-axis three times, near minus 1.9, 0.35 and 1.5. The points of the graph over the candidates minus 1 and 1 are marked at the heights 3 and minus 1, off the axis.")
 def monic(c):
-    c.axes(-2.4, 2.4, -3.4, 4.2, xticks=[-2, -1, 1, 2], yticks=[-3, -1, 1, 3], grid=True)
+    c.axes(-2.4, 2.4, -3.4, 4.2, xticks=[-2, -1, 1, 2], yticks=[-3, -1, 1, 3], grid=True, xticklabels=["", "-1", "", "2"])
+    for x in (-2, 1):
+        c.label((x, 0), f"{x}", pos="above", size="footnotesize", gap=2.6)
     c.function(p, -2.2, 2.05, color="series1", ymax=4.2)
     for r in roots:
         c.point((r, 0), color="ink", r=2.2)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="198.3pt" viewBox="0 0 377.81 198.3">
 <!-- figure s17-rfn-reciprocal from figs/S17/s17-rfn-reciprocal.py, function reciprocal; fig:rfn-reciprocal -->
-<metadata id="m3-figure">{"name": "s17-rfn-reciprocal", "source": "figs/S17/s17-rfn-reciprocal.py", "function": "reciprocal", "labels": ["fig:rfn-reciprocal"], "sha256": "0b6a4bffbd01e31214c5d49b47c9f113a41988ec145c25a2691483780e416ec1", "alt": "Left: the hyperbola y = 1/x with one branch in the first quarter and one in the third, and the dotted line y = x through the points (1, 1) and (-1, -1). Right: the graph of y = 1/x squared, with both branches above the x-axis and rising steeply near the y-axis."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rfn-reciprocal", "source": "figs/S17/s17-rfn-reciprocal.py", "function": "reciprocal", "labels": ["fig:rfn-reciprocal"], "sha256": "160b1a0d9f43fcf899a4ce1c68c8a1f8f939ae01bd934dd4f8f152cc9567550a", "alt": "Left: the hyperbola y = 1/x with one branch in the first quarter and one in the third, and the dotted line y = x through the points (1, 1) and (-1, -1). Right: the graph of y = 1/x squared, with both branches above the x-axis and rising steeply near the y-axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -108,17 +108,17 @@
 <use xlink:href="#glyph-1-1" x="126.609" y="102.548"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="73.58" y="137.807"/>
-<use xlink:href="#glyph-1-1" x="78.727" y="137.807"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="78.727" y="74.892"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="78.727" y="53.941"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="79.489" y="101.814"/>
+<use xlink:href="#glyph-1-0" x="90.964" y="137.807"/>
+<use xlink:href="#glyph-1-1" x="96.111" y="137.807"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="90.202" y="101.814"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-4" x="112.517" y="74.646"/>

@@ -16,7 +16,8 @@ for x in range(-4, 8):
 
 @figure("s17-rft-opening", size=(WIDE, 3.0), aspect="auto", alt="The graph of a cubic that crosses the x-axis at minus 1, 2 and 3. Dashed vertical segments go up from the x-axis to the graph at x equals 0, 1 and 4, with the heights 6, 4 and 10 written next to them. The three crossing points are marked as remainder 0.")
 def opening(c):
-    c.axes(-1.8, 4.8, -5, 12, xticks=[-1, 1, 2, 3, 4], yticks=[-4, 4, 8], grid=True)
+    c.axes(-1.8, 4.8, -5, 12, xticks=[-1, 1, 2, 3, 4], yticks=[-4, 4, 8], grid=True, xticklabels=["", "1", "2", "3", "4"])
+    c.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=2.6)
     c.function(p, -1.45, 4.45, color="series1", ymax=12)
     for a, pos in ((0, "right"), (1, "right"), (4, "left")):
         c.segment((a, 0), (a, p(a)), color="muted", dash="dashed", width=0.6)

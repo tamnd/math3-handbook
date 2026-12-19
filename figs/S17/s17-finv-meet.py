@@ -14,7 +14,7 @@ assert f(1) == -1 and f(-1) == 1
 
 @figure("s17-finv-meet", size=(3.2, 3.2), aspect="equal", alt="The falling solid curve y = -x cubed and the falling dashed curve y = -cube root of x cross at three points: (-1, 1), the origin and (1, -1). The dotted line y = x passes through the origin only.")
 def meet(a):
-    a.axes(-2.6, 2.6, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2])
+    a.axes(-2.6, 2.6, -2.6, 2.6, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], zero="")
     a.segment((-2.4, -2.4), (2.4, 2.4), color="muted", dash="dotted")
     a.function(f, -1.35, 1.35, color="ink")
     a.function(g, -2.45, 2.45, n=600, color="accent", dash="dashed")

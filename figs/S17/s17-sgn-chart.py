@@ -35,4 +35,4 @@ def chart(c):
             c.label((xi, y), sg(g(t)), pos="center", size="small", color=col)
         for xz, z in zip(XZ, zeros):
             if g(z) == 0:
-                c.label((xz, y), "0", pos="center", size="footnotesize", color=col)
+                c.label((xz, y), "0", pos="center", size="footnotesize", color=col, halo=True)

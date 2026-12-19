@@ -21,6 +21,6 @@ def split(a):
     a.point((2, 9), "9", pos="left", color="ink", size="footnotesize")
     a.point((2, 5), "5", pos="above left", color="accent", size="footnotesize")
     a.point((2, 4), "4", pos="right", color="accent", size="footnotesize")
-    a.label((-2.3, E(-2.3)), "E", pos="right", size="footnotesize", color="accent")
+    a.label((-2.3, E(-2.3)), "E", pos="above right", size="footnotesize", color="accent")
     a.label((-2.25, O(-2.25)), "O", pos="right", size="footnotesize", color="accent")
     a.label((-1.9, f(-1.9)), "f", pos="left", size="footnotesize")

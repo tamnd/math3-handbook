@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="168.64pt" viewBox="0 0 301.87 168.64">
 <!-- figure s17-dom-height from figs/S17/s17-dom-height.py, function height; fig:dom-height -->
-<metadata id="m3-figure">{"name": "s17-dom-height", "source": "figs/S17/s17-dom-height.py", "function": "height", "labels": ["fig:dom-height"], "sha256": "dd1d41c8d3a4aa6555a584ba673cfc7b9d329f66bb5a0aea105d370993b3d397", "alt": "An upward parabola through the origin and the point (2, 0). Vertical segments rise from -1 and from 3 on the x-axis to the graph at the height 3, and a short segment falls from 1/2 to the depth -3/4."}</metadata>
+<metadata id="m3-figure">{"name": "s17-dom-height", "source": "figs/S17/s17-dom-height.py", "function": "height", "labels": ["fig:dom-height"], "sha256": "a142abea568a2dffe54a00243df8d5d1a005159bdef019f3d4910491655ac3d9", "alt": "An upward parabola through the origin and the point (2, 0). Vertical segments rise from -1 and from 3 on the x-axis to the graph at the height 3, and a short segment falls from 1/2 to the depth -3/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,19 +139,19 @@
 <use xlink:href="#glyph-1-8" x="42.523" y="96.268"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-6" x="122.563" y="158.803"/>
+<use xlink:href="#glyph-1-6" x="100.592" y="158.803"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-7" x="127.239" y="158.803"/>
+<use xlink:href="#glyph-1-7" x="105.269" y="158.803"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-0" x="131.271" y="154.985"/>
+<use xlink:href="#glyph-2-0" x="109.301" y="154.985"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#892c96" stroke-miterlimit="10" d="M -65.34 71.83 L -62.56 71.83 " transform="matrix(0.998, 0, 0, -0.998, 196.472, 228.413)"/>
+<path fill="none" stroke-width="0.518" stroke="#892c96" stroke-miterlimit="10" d="M -65.34 71.83 L -62.56 71.83 " transform="matrix(0.998, 0, 0, -0.998, 174.501, 228.413)"/>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="131.271" y="162.621"/>
+<use xlink:href="#glyph-2-1" x="109.301" y="162.621"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-8" x="135.238" y="158.803"/>
+<use xlink:href="#glyph-1-8" x="113.268" y="158.803"/>
 </g>
 </svg>

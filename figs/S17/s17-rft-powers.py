@@ -13,8 +13,15 @@ for n in cols:
 
 @figure("s17-rft-powers", size=(FULL, 2.6), panels=2, aspect="auto", share=False, alt="Two panels. On the left, the graphs of x to the n minus 1 for n from 2 to 5 all pass through the marked point (1, 0). On the right, the graphs of x to the n plus 1: for n equals 3 and 5 they pass through the marked point (minus 1, 0), and for n equals 2 and 4 they stay above the x-axis.")
 def powers(a, b):
-    a.axes(-1.5, 1.5, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, -1, 1, 2], grid=True)
-    b.axes(-1.5, 1.5, -1.5, 3.5, xticks=[-1, 1], yticks=[-1, 1, 2, 3], grid=True)
+    # the curves meet at the ticks (1, 0) and (0, -1) in (a), (-1, 0) and (0, 1) in (b): the tick labels go where
+    # no curve passes, and the label on the y-axis where all the curves meet is left out
+    a.axes(-1.5, 1.5, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, -1, 1, 2], grid=True, xticklabels=["", ""],
+           yticklabels=["-2", "", "1", "2"])
+    a.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)
+    a.label((1, 0), "1", pos="above left", size="footnotesize", gap=2.6)
+    b.axes(-1.5, 1.5, -1.5, 3.5, xticks=[-1, 1], yticks=[-1, 1, 2, 3], grid=True, xticklabels=["", "1"],
+           yticklabels=["-1", "", "2", "3"])
+    b.label((-1, 0), "-1", pos="below right", size="footnotesize", gap=2.6)
     for n, col in cols.items():
         a.function(lambda x, n=n: x**n - 1, -1.45, min(1.45, 3.5 ** (1 / n)), color=col, ymax=2.5)
         b.function(lambda x, n=n: x**n + 1, -1.45, min(1.45, 2.5 ** (1 / n)), color=col, ymax=3.5)

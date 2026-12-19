@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="183.04pt" viewBox="0 0 302.21 183.04">
 <!-- figure s17-abs-family from figs/S17/s17-abs-family.py, function family; fig:abs-family -->
-<metadata id="m3-figure">{"name": "s17-abs-family", "source": "figs/S17/s17-abs-family.py", "function": "family", "labels": ["fig:abs-family"], "sha256": "578052b7e46adb178cfeff5f057523c2086e53cadd62bba541ccf0137b466cb7", "alt": "Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted upside-down copy with its corner at (-1, 4) that meets the x-axis at -3 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "s17-abs-family", "source": "figs/S17/s17-abs-family.py", "function": "family", "labels": ["fig:abs-family"], "sha256": "6680c9ba5cc8307ccaeeb2acca41c80f128c0ab06bf12e7d14b2c61f2aeb795b", "alt": "Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted upside-down copy with its corner at (-1, 4) that meets the x-axis at -3 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,9 +145,6 @@
 <use xlink:href="#glyph-1-4" x="112.314" y="103.049"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="112.314" y="80.442"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="112.314" y="57.794"/>
 </g>
 <g fill="#1f2328">
@@ -155,6 +152,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="113.075" y="131.645"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-3" x="123.77" y="74.498"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-8" x="190.405" y="111.391"/>

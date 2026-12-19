@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="183.04pt" viewBox="0 0 301.87 183.04">
 <!-- figure s17-sgn-abs from figs/S17/s17-sgn-abs.py, function absfig; fig:sgn-abs -->
-<metadata id="m3-figure">{"name": "s17-sgn-abs", "source": "figs/S17/s17-sgn-abs.py", "function": "absfig", "labels": ["fig:sgn-abs"], "sha256": "c9a3f585c11a6b4ce6381c7ae6c41403b211625f8281df6795fa72c01c48001f", "alt": "A V-shaped graph, y equals the absolute value of 2x minus 3, with its corner at 1.5 on the x-axis, and the line y equals x. They meet at the points 1, 1 and 3, 3. A thick segment on the x-axis from 1 to 3 marks where the V is below the line."}</metadata>
+<metadata id="m3-figure">{"name": "s17-sgn-abs", "source": "figs/S17/s17-sgn-abs.py", "function": "absfig", "labels": ["fig:sgn-abs"], "sha256": "a7e4745d4c5a21a801df14b1817c60a28e9be165d56139ab61e44fbc0a755177", "alt": "A V-shaped graph, y equals the absolute value of 2x minus 3, with its corner at 1.5 on the x-axis, and the line y equals x. They meet at the points 1, 1 and 3, 3. A thick segment on the x-axis from 1 to 3 marks where the V is below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,31 +110,32 @@
 <use xlink:href="#glyph-1-1" x="28.826" y="104.636"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="28.826" y="74.77"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="28.826" y="44.939"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="29.587" y="170.277"/>
+<use xlink:href="#glyph-1-4" x="40.281" y="170.277"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 33.01 68.45 L 28.33 68.45 C 27.78 68.45 27.34 68.89 27.34 69.44 L 27.34 75.34 C 27.34 75.89 27.78 76.34 28.33 76.34 L 33.01 76.34 C 33.55 76.34 34 75.89 34 75.34 L 34 69.44 C 34 68.89 33.55 68.45 33.01 68.45 Z M 33.01 68.45 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="28.826" y="74.77"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-5" x="27.507" y="56.455"/>
+<use xlink:href="#glyph-1-5" x="54.635" y="81.682"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-6" x="33.985" y="56.455"/>
+<use xlink:href="#glyph-1-6" x="61.112" y="81.682"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-7" x="41.326" y="56.455"/>
-<use xlink:href="#glyph-1-1" x="42.952" y="56.455"/>
-<use xlink:href="#glyph-1-8" x="46.639" y="56.455"/>
+<use xlink:href="#glyph-1-7" x="68.454" y="81.682"/>
+<use xlink:href="#glyph-1-1" x="70.079" y="81.682"/>
+<use xlink:href="#glyph-1-8" x="73.766" y="81.682"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="52.688" y="56.455"/>
+<use xlink:href="#glyph-1-9" x="79.816" y="81.682"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="59.594" y="56.455"/>
-<use xlink:href="#glyph-1-7" x="63.281" y="56.455"/>
+<use xlink:href="#glyph-1-2" x="86.721" y="81.682"/>
+<use xlink:href="#glyph-1-7" x="90.408" y="81.682"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-5" x="242.048" y="40.352"/>

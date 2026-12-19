@@ -15,7 +15,7 @@ def squares(a, b):
     a.axes(-2.5, 2.5, -0.4, 5, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4])
     a.function(lambda x: x * x, -2.2, 2.2, color="ink")
     a.function(lambda x: 4 * x * x, -1.1, 1.1, color="accent", dash="dashed")
-    a.label((-1.1, 4.84), "(2x)^2 = 4x^2", pos="left", size="footnotesize", color="accent")
+    a.label((-1.1, 4.84), "(2x)^2 = 4x^2", pos="above", size="footnotesize", color="accent")
     a.label((2.2, 4.84), "x^2", pos="right", size="footnotesize")
     a.caption = "$y = x^2$ and $y = (2x)^2$"
     b.axes(0, 6.5, -0.4, 5.6, xticks=[1, 2, 3, 4, 5, 6], yticks=[1, 2, 3, 4, 5])

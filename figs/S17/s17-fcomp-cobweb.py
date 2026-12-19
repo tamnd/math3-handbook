@@ -29,7 +29,9 @@ def web(x0, n):
 
 @figure("s17-fcomp-cobweb", size=(WIDE, 2.8), aspect="equal", alt="A rising line y = x/2 + 1 and a dotted diagonal line y = x cross at (2, 2). A staircase path starts at (6, 6) and steps down toward (2, 2). Another staircase path starts at (-2, -2) and steps up toward (2, 2).")
 def cobweb(a):
-    a.axes(-3, 7, -3, 7, xticks=[-2, 2, 4, 6], yticks=[-2, 2, 4, 6])
+    a.axes(-3, 7, -3, 7, xticks=[-2, 2, 4, 6], yticks=[-2, 2, 4, 6], xticklabels=["", "2", "4", "6"], zero="")
+    a.label((-2, 0), "-2", pos="below right", size="footnotesize", gap=2.6)
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
     a.segment((-2.8, -2.8), (6.8, 6.8), color="muted", dash="dotted")
     a.function(f, -2.8, 6.8, color="ink")
     a.polyline(web(6, 5), color="accent", width=0.9)

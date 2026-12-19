@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="195.68pt" viewBox="0 0 302.21 195.68">
 <!-- figure s17-eo-split from figs/S17/s17-eo-split.py, function split; fig:eo-split -->
-<metadata id="m3-figure">{"name": "s17-eo-split", "source": "figs/S17/s17-eo-split.py", "function": "split", "labels": ["fig:eo-split"], "sha256": "3ab7a67e3e76b59401045016bf566a76dfdede06f8255c2091570070506d9981", "alt": "Three curves: a cubic, a parabola with its lowest point at (0, 1), and an S-shaped odd cubic through the origin. Above x = 2, the heights 5 and 4 of the parabola and the odd cubic add up to the height 9 of the first cubic."}</metadata>
+<metadata id="m3-figure">{"name": "s17-eo-split", "source": "figs/S17/s17-eo-split.py", "function": "split", "labels": ["fig:eo-split"], "sha256": "7a89605e1a995062884654bfac6843ab674d3135292a02847eeb8e49d2f0511c", "alt": "Three curves: a cubic, a parabola with its lowest point at (0, 1), and an S-shaped odd cubic through the origin. Above x = 2, the heights 5 and 4 of the parabola and the odd cubic add up to the height 9 of the first cubic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,7 +144,7 @@
 <use xlink:href="#glyph-1-3" x="265.204" y="72.155"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-9" x="6.478" y="47.203"/>
+<use xlink:href="#glyph-1-9" x="5.828" y="41.4"/>
 </g>
 <g fill="#892c96">
 <use xlink:href="#glyph-1-10" x="9.475" y="191.71"/>

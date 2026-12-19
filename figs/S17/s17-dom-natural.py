@@ -20,7 +20,9 @@ def natural(a, b):
     a.point((3, 0), color="accent", r=2.4)
     a.label((-4, g(-4)), r"y = \sqrt{3 - x}", pos="below", size="footnotesize")
     a.caption = r"domain $(-\infty, 3]$"
-    b.axes(-2, 6, -4, 4, xticks=[-1, 1, 3, 4, 5], yticks=[-3, -1, 1, 3])
+    b.axes(-2, 6, -4, 4, xticks=[-1, 1, 3, 4, 5], yticks=[-3, -1, 1, 3], xticklabels=["", "1", "3", "4", "5"], zero="")
+    b.label((-1, 0), "-1", pos="above", size="footnotesize", gap=2.6)
+    b.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)
     b.function(h, -2, 1.75, color="ink", ymax=4)
     b.function(h, 2.25, 6, color="ink", ymax=4)
     b.segment((2, -4), (2, 4), color="muted", dash="dashed")

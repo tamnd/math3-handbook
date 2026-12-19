@@ -31,5 +31,5 @@ def opening(a, b):
     for p in PAIRS:
         b.point(p, color="accent")
     b.label((5, 13), "(5, 13)", pos="left", size="footnotesize")
-    b.label((-2, -1), "(-2, -1)", pos="above left", size="footnotesize")
+    b.label((-2, -1), "(-2, -1)", pos="below right", size="footnotesize")
     b.caption = "the points (input, output)"

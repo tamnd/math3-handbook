@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="155.13pt" viewBox="0 0 377.47 155.13">
 <!-- figure s17-abs-pieces from figs/S17/s17-abs-pieces.py, function pieces; fig:abs-pieces -->
-<metadata id="m3-figure">{"name": "s17-abs-pieces", "source": "figs/S17/s17-abs-pieces.py", "function": "pieces", "labels": ["fig:abs-pieces"], "sha256": "896481d5c23e5d5af05d6d68078f311af8c653847b0669da1a4e014d60678da1", "alt": "Left: a piece of the parabola y = x squared to the left of x = 1, joined at (1, 1) to a falling half-line. Right: a rising half-line that ends at an open dot at (0, 1), and a piece of the parabola y = x squared that starts at a filled dot at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "s17-abs-pieces", "source": "figs/S17/s17-abs-pieces.py", "function": "pieces", "labels": ["fig:abs-pieces"], "sha256": "3b6aa40cf6be52dc4564ec4ba9b303f11291f3c4be55e94661fda99977b4f747", "alt": "Left: a piece of the parabola y = x squared to the left of x = 1, joined at (1, 1) to a falling half-line. Right: a rising half-line that ends at an open dot at (0, 1), and a piece of the parabola y = x squared that starts at a filled dot at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -284,9 +284,6 @@
 <use xlink:href="#glyph-1-2" x="287.006" y="112.336"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="287.006" y="75.521"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="287.006" y="57.122"/>
 </g>
 <g fill="#1f2328">
@@ -297,6 +294,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="287.739" y="99.85"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="287.739" y="69.587"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="249.027" y="146.861"/>

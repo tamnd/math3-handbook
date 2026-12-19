@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="197.67pt" viewBox="0 0 301.87 197.67">
 <!-- figure s17-sgn-rational from figs/S17/s17-sgn-rational.py, function rational; fig:sgn-rational -->
-<metadata id="m3-figure">{"name": "s17-sgn-rational", "source": "figs/S17/s17-sgn-rational.py", "function": "rational", "labels": ["fig:sgn-rational"], "sha256": "3fb51bdd24b354b872c87e60b9a5df092d8b11d8ffde9a0beabc0ba07b3b5451", "alt": "The graph of x plus 3 over x minus 1 times x plus 1, in three pieces separated by dashed vertical lines at minus 1 and 1. It crosses the x-axis at minus 3. Thick segments on the x-axis mark the solution: from minus 3 up to minus 1, and to the right of 1."}</metadata>
+<metadata id="m3-figure">{"name": "s17-sgn-rational", "source": "figs/S17/s17-sgn-rational.py", "function": "rational", "labels": ["fig:sgn-rational"], "sha256": "e3bccf37c3db4c1f2e3f5855dd915cc23529655266b2e43f1ef7a0622192bc59", "alt": "The graph of x plus 3 over x minus 1 times x plus 1, in three pieces separated by dashed vertical lines at minus 1 and 1. It crosses the x-axis at minus 3. Thick segments on the x-axis mark the solution: from minus 3 up to minus 1, and to the right of 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -26,10 +26,10 @@
 <path d="M 0.48 -3.72 C 0.48 -3.56 0.64 -3.41 0.8 -3.41 C 0.94 -3.41 1.17 -3.56 1.17 -3.73 C 1.17 -3.8 1.16 -3.84 1.14 -3.89 C 1.12 -3.95 1.08 -4.03 1.08 -4.09 C 1.08 -4.28 1.28 -4.58 1.88 -4.58 C 2.16 -4.58 2.56 -4.38 2.56 -3.61 C 2.56 -3.11 2.38 -2.69 1.91 -2.22 L 1.31 -1.62 C 0.55 -0.83 0.41 -0.45 0.41 0.02 C 0.41 0.02 0.81 0 1.08 0 L 2.47 0 C 2.72 0 3.08 0.02 3.08 0.02 C 3.19 -0.41 3.27 -1 3.28 -1.23 C 3.23 -1.28 3.12 -1.3 3.05 -1.28 C 2.91 -0.72 2.78 -0.52 2.48 -0.52 L 1.08 -0.52 C 1.08 -0.91 1.62 -1.44 1.66 -1.48 L 2.47 -2.25 C 2.92 -2.69 3.27 -3.03 3.27 -3.64 C 3.27 -4.5 2.56 -4.84 1.92 -4.84 C 1.03 -4.84 0.48 -4.2 0.48 -3.72 Z M 0.48 -3.72 "/>
 </g>
 <g id="glyph-1-5">
-<path d="M 2.3 -0.97 L 2.3 -3.73 C 2.3 -4.2 2.3 -4.69 2.31 -4.8 C 2.31 -4.83 2.3 -4.83 2.27 -4.83 C 1.83 -4.56 1.41 -4.36 0.7 -4.05 C 0.72 -3.95 0.75 -3.88 0.83 -3.83 C 1.19 -3.98 1.38 -4.03 1.52 -4.03 C 1.66 -4.03 1.67 -3.83 1.67 -3.56 L 1.67 -0.97 C 1.67 -0.31 1.47 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2.02 0 C 2.39 0 2.58 0.02 2.98 0.02 C 3.03 -0.03 3.03 -0.2 2.98 -0.25 C 2.42 -0.27 2.3 -0.31 2.3 -0.97 Z M 2.3 -0.97 "/>
+<path d="M 1.81 0.08 C 2.42 0.08 3.36 -0.55 3.36 -2.41 C 3.36 -3.2 3.17 -3.88 2.81 -4.33 C 2.61 -4.61 2.28 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.34 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.58 C 1.98 -4.58 2.11 -4.53 2.2 -4.44 C 2.45 -4.23 2.67 -3.62 2.67 -2.56 C 2.67 -1.83 2.64 -1.33 2.53 -0.92 C 2.36 -0.27 1.97 -0.2 1.83 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.58 1.84 -4.58 Z M 1.84 -4.58 "/>
 </g>
 <g id="glyph-1-6">
-<path d="M 1.81 0.08 C 2.42 0.08 3.36 -0.55 3.36 -2.41 C 3.36 -3.2 3.17 -3.88 2.81 -4.33 C 2.61 -4.61 2.28 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.34 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.58 C 1.98 -4.58 2.11 -4.53 2.2 -4.44 C 2.45 -4.23 2.67 -3.62 2.67 -2.56 C 2.67 -1.83 2.64 -1.33 2.53 -0.92 C 2.36 -0.27 1.97 -0.2 1.83 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.58 1.84 -4.58 Z M 1.84 -4.58 "/>
+<path d="M 2.3 -0.97 L 2.3 -3.73 C 2.3 -4.2 2.3 -4.69 2.31 -4.8 C 2.31 -4.83 2.3 -4.83 2.27 -4.83 C 1.83 -4.56 1.41 -4.36 0.7 -4.05 C 0.72 -3.95 0.75 -3.88 0.83 -3.83 C 1.19 -3.98 1.38 -4.03 1.52 -4.03 C 1.66 -4.03 1.67 -3.83 1.67 -3.56 L 1.67 -0.97 C 1.67 -0.31 1.47 -0.27 0.91 -0.25 C 0.86 -0.2 0.86 -0.03 0.91 0.02 C 1.3 0.02 1.58 0 2.02 0 C 2.39 0 2.58 0.02 2.98 0.02 C 3.03 -0.03 3.03 -0.2 2.98 -0.25 C 2.42 -0.27 2.3 -0.31 2.3 -0.97 Z M 2.3 -0.97 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -117,13 +117,6 @@
 <use xlink:href="#glyph-1-4" x="101.635" y="110.941"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="126.307" y="110.925"/>
-<use xlink:href="#glyph-1-5" x="131.463" y="110.925"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="188.541" y="110.925"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="218.397" y="110.941"/>
 </g>
 <g fill="#1f2328">
@@ -147,6 +140,13 @@
 <use xlink:href="#glyph-1-2" x="152.597" y="29.784"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="153.361" y="110.177"/>
+<use xlink:href="#glyph-1-5" x="153.361" y="110.177"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="118.349" y="110.161"/>
+<use xlink:href="#glyph-1-6" x="123.505" y="110.161"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-6" x="193.921" y="110.161"/>
 </g>
 </svg>

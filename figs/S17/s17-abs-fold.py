@@ -16,7 +16,7 @@ def fold(a, b):
     a.function(f, 1, 3, color="accent", dash="dashed")
     a.point((2, 1), "(2, 1)", pos="above", color="accent", size="footnotesize")
     a.caption = "$y = |x^2 - 4x + 3|$"
-    b.axes(-4.3, 4.3, -1.5, 3.5, xticks=[-4, -2, 2, 4], yticks=[-1, 1, 2, 3])
+    b.axes(-4.3, 4.3, -1.5, 3.5, xticks=[-4, -2, 2, 4], yticks=[-1, 1, 2, 3], yticklabels=["-1", "1", "", "3"])
     b.function(g, -4.1, 4.1, n=401, color="ink")
     b.point((-2, -1), color="accent")
     b.point((2, -1), color="accent")

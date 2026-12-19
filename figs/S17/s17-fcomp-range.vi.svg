@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="155.13pt" viewBox="0 0 377.51 155.13">
 <!-- figure s17-fcomp-range from figs/S17/s17-fcomp-range.py, function rng; fig:fcomp-range -->
-<metadata id="m3-figure">{"name": "s17-fcomp-range", "source": "figs/S17/s17-fcomp-range.py", "function": "rng", "labels": ["fig:fcomp-range"], "sha256": "48f083f226de2c650b5dc618f067d78474f81e4bc13b5a74282040d6c8e62234", "alt": "Left: a bell-shaped curve with its top at (0, 1) that comes close to the x-axis on both sides, below a dotted line y = 1. Right: the upper half of a circle with centre at the origin and radius 2, from (-2, 0) over (0, 2) to (2, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "s17-fcomp-range", "source": "figs/S17/s17-fcomp-range.py", "function": "rng", "labels": ["fig:fcomp-range"], "sha256": "918f1faa407da613e67913d821be36ef55c5d57d07c5022f72de3c801df3f98c", "alt": "Left: a bell-shaped curve with its top at (0, 1) that comes close to the x-axis on both sides, below a dotted line y = 1. Right: the upper half of a circle with centre at the origin and radius 2, from (-2, 0) over (0, 2) to (2, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -251,7 +251,7 @@
 <use xlink:href="#glyph-1-6" x="273.929" y="81.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="273.929" y="42.012"/>
+<use xlink:href="#glyph-1-2" x="274.662" y="36.071"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="235.496" y="146.861"/>

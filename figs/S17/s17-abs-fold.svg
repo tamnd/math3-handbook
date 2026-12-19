@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="155.1pt" viewBox="0 0 377.47 155.1">
 <!-- figure s17-abs-fold from figs/S17/s17-abs-fold.py, function fold; fig:abs-fold -->
-<metadata id="m3-figure">{"name": "s17-abs-fold", "source": "figs/S17/s17-abs-fold.py", "function": "fold", "labels": ["fig:abs-fold"], "sha256": "02871260e086016f672c924c1bf58374bdb8b01bb9f524c7dfee64c66cea3089", "alt": "Left: a parabola whose arc between x = 1 and x = 3 is folded above the x-axis, with a local top at (2, 1); the original arc below the axis is dashed. Right: a W-shaped graph, symmetric in the y-axis, with roots at plus and minus 1 and plus and minus 3 and low points at (plus or minus 2, -1)."}</metadata>
+<metadata id="m3-figure">{"name": "s17-abs-fold", "source": "figs/S17/s17-abs-fold.py", "function": "fold", "labels": ["fig:abs-fold"], "sha256": "617b54a1539d535cac54d383ae0281aad3098af8cc27dc1e779ee522b9d8e6dc", "alt": "Left: a parabola whose arc between x = 1 and x = 3 is folded above the x-axis, with a local top at (2, 1); the original arc below the axis is dashed. Right: a W-shaped graph, symmetric in the y-axis, with roots at plus and minus 1 and plus and minus 3 and low points at (plus or minus 2, -1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -221,9 +221,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="275.545" y="74.807"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="275.545" y="50.211"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="275.545" y="25.548"/>

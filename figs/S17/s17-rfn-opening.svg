@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="198.03pt" viewBox="0 0 376.53 198.03">
 <!-- figure s17-rfn-opening from figs/S17/s17-rfn-opening.py, function opening; fig:rfn-opening -->
-<metadata id="m3-figure">{"name": "s17-rfn-opening", "source": "figs/S17/s17-rfn-opening.py", "function": "opening", "labels": ["fig:rfn-opening"], "sha256": "8a0e05f05c8e07b2f4b274472e52def02820afb6dd3ea2e283986be6f3c9d2c1", "alt": "Left: the concentration rises from 0 at time 0 and bends towards the dotted line at 30, reaching 20 at time 40 and 24 at time 80. Right: the same formula for all times except -20 has a second branch on the left, above the line 30, and both branches come close to the dotted lines c = 30 and t = -20."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rfn-opening", "source": "figs/S17/s17-rfn-opening.py", "function": "opening", "labels": ["fig:rfn-opening"], "sha256": "cda37dd473ccced1344bdc50e4a5819f95bffb71088b41bd5d310083540d0328", "alt": "Left: the concentration rises from 0 at time 0 and bends towards the dotted line at 30, reaching 20 at time 40 and 24 at time 80. Right: the same formula for all times except -20 has a second branch on the left, above the line 30, and both branches come close to the dotted lines c = 30 and t = -20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,16 +236,17 @@
 <use xlink:href="#glyph-1-1" x="329.998" y="101.513"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="279.837" y="71.465"/>
-<use xlink:href="#glyph-1-1" x="283.525" y="71.465"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="276.149" y="17.051"/>
 <use xlink:href="#glyph-1-1" x="279.837" y="17.051"/>
 <use xlink:href="#glyph-1-1" x="283.525" y="17.051"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 287.71 65.14 L 279.34 65.14 C 278.79 65.14 278.35 65.58 278.35 66.13 L 278.35 72.04 C 278.35 72.59 278.79 73.03 279.34 73.03 L 287.71 73.03 C 288.26 73.03 288.7 72.59 288.7 72.04 L 288.7 66.13 C 288.7 65.58 288.26 65.14 287.71 65.14 Z M 287.71 65.14 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="284.287" y="100.743"/>
+<use xlink:href="#glyph-1-6" x="279.837" y="71.465"/>
+<use xlink:href="#glyph-1-1" x="283.525" y="71.465"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="284.287" y="88.816"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="260.807" y="189.96"/>

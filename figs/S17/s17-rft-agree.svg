@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="183.04pt" viewBox="0 0 302.21 183.04">
 <!-- figure s17-rft-agree from figs/S17/s17-rft-agree.py, function agree; fig:rft-agree -->
-<metadata id="m3-figure">{"name": "s17-rft-agree", "source": "figs/S17/s17-rft-agree.py", "function": "agree", "labels": ["fig:rft-agree"], "sha256": "207e6c614d42ea1272f230e97beb32c3c6ab3500c84b55514df0679b3e0a4564", "alt": "The graph of y equals x cubed and the line y equals x. They meet at the three marked points (minus 1, minus 1), (0, 0) and (1, 1), and nowhere else."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rft-agree", "source": "figs/S17/s17-rft-agree.py", "function": "agree", "labels": ["fig:rft-agree"], "sha256": "2696849cc2096a65d762816987f92d7defd43783327e0e7076035e359277b4f3", "alt": "The graph of y equals x cubed and the line y equals x. They meet at the three marked points (minus 1, minus 1), (0, 0) and (1, 1), and nowhere else."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,7 +101,7 @@
 <use xlink:href="#glyph-1-2" x="129.149" y="32.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="129.882" y="105.194"/>
+<use xlink:href="#glyph-1-3" x="140.604" y="105.194"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-4" x="243.502" y="26.29"/>

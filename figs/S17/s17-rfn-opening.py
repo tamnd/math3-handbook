@@ -17,7 +17,10 @@ def opening(a, b):
     a.function(c, 0, 205, n=300, color="accent")
     a.point((40, 20), "(40, 20)", pos="below right", color="accent", size="footnotesize")
     a.caption = "the tank, $t \\ge 0$"
-    b.axes(-120, 100, -60, 110, xlabel="t", ylabel="c", xticks=[-100, 50], yticks=[30, 100], over=6)
+    b.axes(-120, 100, -60, 110, xlabel="t", ylabel="c", xticks=[-100, 50], yticks=[30, 100], over=6,
+           yticklabels=["", "100"], zero="")
+    b.label((0, 30), "30", pos="left", size="footnotesize", gap=2.6, halo=True)
+    b.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)
     b.segment((-120, 30), (100, 30), dash="dotted")
     b.segment((-20, -60), (-20, 110), dash="dotted")
     b.function(c, -118, -20.5, n=400, ymax=110, color="accent")

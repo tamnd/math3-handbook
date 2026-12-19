@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.25pt" height="198.33pt" viewBox="0 0 375.25 198.33">
 <!-- figure s17-fcomp-away from figs/S17/s17-fcomp-away.py, function away; fig:fcomp-away -->
-<metadata id="m3-figure">{"name": "s17-fcomp-away", "source": "figs/S17/s17-fcomp-away.py", "function": "away", "labels": ["fig:fcomp-away"], "sha256": "c2cccaca1c75725a7b05a19b9856c83656f3d8918f730ff822bf15b64a993ed0", "alt": "Left: a steep line y = 2x - 2 and the dotted line y = x cross at (2, 2). A staircase path starts at (2.5, 2.5) and climbs away from the crossing. Right: a falling line y = -x/2 + 3 crosses the dotted line y = x at (2, 2). A path starts at (4, 4) and turns around the crossing in a square spiral that closes in on it."}</metadata>
+<metadata id="m3-figure">{"name": "s17-fcomp-away", "source": "figs/S17/s17-fcomp-away.py", "function": "away", "labels": ["fig:fcomp-away"], "sha256": "1543d0a9434dda6b83da9e2d0a114f6905d05659286e9f7fbe8c96f93a565b39", "alt": "Left: a steep line y = 2x - 2 and the dotted line y = x cross at (2, 2). A staircase path starts at (2.5, 2.5) and climbs away from the crossing. Right: a falling line y = -x/2 + 3 crosses the dotted line y = x at (2, 2). A path starts at (4, 4) and turns around the crossing in a square spiral that closes in on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,7 @@
 <use xlink:href="#glyph-1-2" x="5.501" y="34.22"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="6.264" y="171.802"/>
+<use xlink:href="#glyph-1-3" x="16.978" y="171.802"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="62.293" y="121.718"/>
@@ -206,7 +206,7 @@
 <use xlink:href="#glyph-1-2" x="202.837" y="34.22"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="203.6" y="171.802"/>
+<use xlink:href="#glyph-1-3" x="214.314" y="171.802"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="243.844" y="190.243"/>

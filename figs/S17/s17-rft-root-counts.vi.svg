@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="155.13pt" viewBox="0 0 377.44 155.13">
 <!-- figure s17-rft-root-counts from figs/S17/s17-rft-root-counts.py, function counts; fig:rft-root-counts -->
-<metadata id="m3-figure">{"name": "s17-rft-root-counts", "source": "figs/S17/s17-rft-root-counts.py", "function": "counts", "labels": ["fig:rft-root-counts"], "sha256": "894bf453ce20249276ed31b7c13e8fd5bd1301d97b0e2f100a185188b8368e86", "alt": "Three panels with the graphs of three cubics. The first crosses the x-axis three times, at minus 1, 0 and 1. The second crosses at minus 1 and touches the axis at 1. The third crosses only at 0."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rft-root-counts", "source": "figs/S17/s17-rft-root-counts.py", "function": "counts", "labels": ["fig:rft-root-counts"], "sha256": "655f4ac8f937deaff6b7c51c2084ccb21e0bb333d164f4b689ffeb54b276651d", "alt": "Three panels with the graphs of three cubics. The first crosses the x-axis three times, at minus 1, 0 and 1. The second crosses at minus 1 and touches the axis at 1. The third crosses only at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,13 +118,6 @@
 <use xlink:href="#glyph-0-1" x="44.482" y="9.233"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="20.552" y="82.498"/>
-<use xlink:href="#glyph-1-1" x="25.688" y="82.498"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="77.975" y="82.498"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="39.319" y="106.106"/>
 <use xlink:href="#glyph-1-1" x="44.455" y="106.106"/>
 </g>
@@ -133,6 +126,13 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="45.188" y="81.753"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="28.479" y="81.737"/>
+<use xlink:href="#glyph-1-1" x="33.615" y="81.737"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="83.334" y="81.737"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="20.61" y="146.861"/>
@@ -189,13 +189,6 @@
 <use xlink:href="#glyph-0-1" x="175.756" y="9.233"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="151.827" y="82.498"/>
-<use xlink:href="#glyph-1-1" x="156.962" y="82.498"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="209.25" y="82.498"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="170.594" y="106.106"/>
 <use xlink:href="#glyph-1-1" x="175.73" y="106.106"/>
 </g>
@@ -204,6 +197,13 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="176.463" y="81.753"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="159.754" y="81.737"/>
+<use xlink:href="#glyph-1-1" x="164.89" y="81.737"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="209.25" y="82.498"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="136.252" y="146.861"/>
@@ -275,13 +275,6 @@
 <use xlink:href="#glyph-0-1" x="307.003" y="9.233"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="283.073" y="82.498"/>
-<use xlink:href="#glyph-1-1" x="288.209" y="82.498"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="340.497" y="82.498"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="301.841" y="106.106"/>
 <use xlink:href="#glyph-1-1" x="306.977" y="106.106"/>
 </g>
@@ -289,7 +282,14 @@
 <use xlink:href="#glyph-1-1" x="306.977" y="45.528"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="307.71" y="81.753"/>
+<use xlink:href="#glyph-1-0" x="283.073" y="69.136"/>
+<use xlink:href="#glyph-1-1" x="288.209" y="69.136"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="340.497" y="82.498"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="307.71" y="69.834"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="283.311" y="146.861"/>

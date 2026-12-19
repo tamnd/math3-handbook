@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="197.79pt" viewBox="0 0 302.21 197.79">
 <!-- figure s17-rft-two-remainders from figs/S17/s17-rft-two-remainders.py, function two; fig:rft-two-remainders -->
-<metadata id="m3-figure">{"name": "s17-rft-two-remainders", "source": "figs/S17/s17-rft-two-remainders.py", "function": "two", "labels": ["fig:rft-two-remainders"], "sha256": "f388c7806e29f53ee0d05f89f9ae9179ffab48e8d99b80c9c0b46e8bf9b6db8c", "alt": "The graph of a cubic and the line y equals 2x plus 1. They meet at the marked points (1, 3) and (2, 5), and also at x equals 0."}</metadata>
+<metadata id="m3-figure">{"name": "s17-rft-two-remainders", "source": "figs/S17/s17-rft-two-remainders.py", "function": "two", "labels": ["fig:rft-two-remainders"], "sha256": "90e9c4f2539dc118ef68f46fe8bb8c1eae65efd486286e0bbf90f3841e751361", "alt": "The graph of a cubic and the line y equals 2x plus 1. They meet at the marked points (1, 3) and (2, 5), and also at x equals 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -173,19 +173,19 @@
 <use xlink:href="#glyph-1-10" x="220.883" y="27.9"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-11" x="244.557" y="48.655"/>
+<use xlink:href="#glyph-1-11" x="224.01" y="67.202"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-12" x="251.052" y="48.655"/>
+<use xlink:href="#glyph-1-12" x="230.505" y="67.202"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="258.413" y="48.655"/>
-<use xlink:href="#glyph-1-9" x="262.109" y="48.655"/>
+<use xlink:href="#glyph-1-1" x="237.866" y="67.202"/>
+<use xlink:href="#glyph-1-9" x="241.562" y="67.202"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-13" x="268.174" y="48.655"/>
+<use xlink:href="#glyph-1-13" x="247.627" y="67.202"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="275.098" y="48.655"/>
+<use xlink:href="#glyph-1-0" x="254.551" y="67.202"/>
 </g>
 </svg>

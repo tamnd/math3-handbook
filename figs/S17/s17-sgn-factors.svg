@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="168.64pt" viewBox="0 0 302.39 168.64">
 <!-- figure s17-sgn-factors from figs/S17/s17-sgn-factors.py, function factors; fig:sgn-factors -->
-<metadata id="m3-figure">{"name": "s17-sgn-factors", "source": "figs/S17/s17-sgn-factors.py", "function": "factors", "labels": ["fig:sgn-factors"], "sha256": "b51f5810407c5828989ae1c06bff9a2bd7c847c9d9de313e30108aac3579e2f0", "alt": "Two lines through the point 3 on the x-axis. The line y equals 2x minus 6 rises: it is below the axis left of 3 and above it right of 3. The line y equals 6 minus 2x falls and does the opposite."}</metadata>
+<metadata id="m3-figure">{"name": "s17-sgn-factors", "source": "figs/S17/s17-sgn-factors.py", "function": "factors", "labels": ["fig:sgn-factors"], "sha256": "61bffea005288f2e076f55d619c8946961fc99f2a66be1af9699df94c0925a62", "alt": "Two lines through the point 3 on the x-axis. The line y equals 2x minus 6 rises: it is below the axis left of 3 and above it right of 3. The line y equals 6 minus 2x falls and does the opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,10 +130,10 @@
 <use xlink:href="#glyph-1-3" x="8.651" y="39.619"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="8.651" y="15.063"/>
+<use xlink:href="#glyph-1-7" x="9.414" y="94.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="9.414" y="94.658"/>
+<use xlink:href="#glyph-1-5" x="9.414" y="21.037"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-8" x="212.956" y="23.992"/>

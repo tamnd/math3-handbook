@@ -7,6 +7,13 @@ from fractions import Fraction as Fr
 
 from mhb.figlib import FULL, figure
 
+
+def halo_ticks(c, n0=0):
+    """Put a white halo under the labels that axes() added after item n0, so a curve does not run through them."""
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
 L0 = lambda x: (x - 1) * (x - 2) / 2
 L1 = lambda x: -x * (x - 2)
 L2 = lambda x: x * (x - 1) / 2
@@ -19,12 +26,14 @@ for t in range(-3, 5):
 
 @figure("s17-rft-lagrange", size=(FULL, 2.6), panels=2, aspect="auto", share=False, alt="Two panels. On the left, three parabolas over the numbers 0, 1 and 2: each one has the height 1 at one of the numbers and crosses the x-axis at the other two. On the right, the parabola y equals x squared plus x plus 1 through the marked points (0, 1), (1, 3) and (2, 7).")
 def lagrange(a, b):
+    _n = len(a.items)
     a.axes(-0.6, 2.6, -1.2, 2.2, xticks=[1, 2], yticks=[1], grid=True)
+    halo_ticks(a, _n)
     for L, col, t, name, ps in ((L0, "series1", 0, "L_0", "above right"), (L1, "series2", 1, "L_1", "above"), (L2, "series3", 2, "L_2", "above left")):
         a.function(L, -0.5, 2.5, color=col, ymax=2.2)
         a.point((t, 1), color=col, r=2.0)
         a.label((t, 1), name, pos=ps, size="footnotesize", color=col)
-    b.axes(-0.6, 2.6, -1, 9, xticks=[1, 2], yticks=[1, 3, 7], grid=True)
+    b.axes(-0.6, 2.6, -1, 9, xticks=[1, 2], yticks=[1, 3, 7], grid=True, yticklabels=["", "3", "7"])
     b.function(p, -0.5, 2.5, color="series1", ymax=9)
     for t in range(3):
         b.point((t, p(t)), color="ink", r=2.0)

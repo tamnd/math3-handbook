@@ -15,7 +15,10 @@ for x in range(-5, 6):
 
 @figure("s17-pdiv-gcd-roots", size=(WIDE, 2.8), aspect="auto", alt="The graphs of two cubics and, dashed, of the parabola x squared minus 4x plus 3. The first cubic crosses the x-axis at minus 2, 1 and 3; the second at 1, 2 and 3. All three graphs pass through the points 1 and 3 on the x-axis, which are marked.")
 def roots(c):
-    c.axes(-3, 4.5, -8, 10, xticks=[-2, -1, 1, 2, 3, 4], yticks=[-6, -3, 3, 6, 9], grid=True)
+    c.axes(-3, 4.5, -8, 10, xticks=[-2, -1, 1, 2, 3, 4], yticks=[-6, -3, 3, 6, 9], grid=True,
+           xticklabels=["", "-1", "1", "", "", "4"])
+    for x, pos in ((-2, "below right"), (2, "above right"), (3, "below right")):
+        c.label((x, 0), f"{x}", pos=pos, size="footnotesize", gap=2.6)
     c.function(p, -2.6, 4.2, color="series1", ymax=10)
     c.function(s, -0.2, 4.2, color="series2", ymax=10)
     c.function(g, -0.7, 4.5, color="ink", dash="dashed", width=0.7, ymax=10)
