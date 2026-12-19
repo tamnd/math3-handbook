@@ -26,10 +26,19 @@ ALT = ("Three bell-shaped curves on [-1, 1], all symmetric about 0. The lowest a
        "middle one near 1.67 and the tallest and narrowest near 3.23. Each encloses the area 1.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-sw-landau", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)
 def landau(a):
-    a.axes(-1.1, 1.1, 0, 3.5, xlabel="t", ylabel="", xticks=[-1, 0, 1], yticks=[1, 2, 3],
-           xticklabels=["-1", "0", "1"], yticklabels=["1", "2", "3"])
+    halo_axes(a, -1.1, 1.1, 0, 3.5, xlabel="t", ylabel="", xticks=[-1, 0, 1], yticks=[1, 2, 3],
+                 xticklabels=["-1", "0", "1"], yticklabels=["1", "2", "3"])
     for n, col in zip(NS, ("series1", "series2", "series3")):
         a.function(lambda t, n=n: c(n) * (1 - t * t) ** n, -1, 1, n=400, color=col, width=1.0)
     a.label((-0.62, c(2) * (1 - 0.62 ** 2) ** 2), "Q_2", pos="above left", size="footnotesize", color="series1")

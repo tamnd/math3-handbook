@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.18pt" height="169.27pt" viewBox="0 0 307.18 169.27">
 <!-- figure n3-cpt-epsilon-net from figs/N3/n3-cpt-epsilon-net.py, function net; fig:cpt-epsilon-net -->
-<metadata id="m3-figure">{"name": "n3-cpt-epsilon-net", "source": "figs/N3/n3-cpt-epsilon-net.py", "function": "net", "labels": ["fig:cpt-epsilon-net"], "sha256": "13fd58b0949a0f661532c5c0327603063e2edcb931796341b61033713fbfc4e7", "alt": "A crescent-shaped region of the plane. 46 points of it are marked with dots, and a light disc of radius epsilon is drawn about each dot. The discs overlap and together cover the whole crescent."}</metadata>
+<metadata id="m3-figure">{"name": "n3-cpt-epsilon-net", "source": "figs/N3/n3-cpt-epsilon-net.py", "function": "net", "labels": ["fig:cpt-epsilon-net"], "sha256": "554dc53795b6bd4d76b7384a4e807f78738bd87ef993476dfe7d94b97b9e347d", "alt": "A crescent-shaped region of the plane. 46 points of it are marked with dots, and a light disc of radius epsilon is drawn about each dot. The discs overlap and together cover the whole crescent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,6 +134,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="81.223" y="34.835"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 97 86.66 L 93.3 86.66 C 92.76 86.66 92.31 87.1 92.31 87.65 L 92.31 91.79 C 92.31 92.34 92.76 92.79 93.3 92.79 L 97 92.79 C 97.55 92.79 97.99 92.34 97.99 91.79 L 97.99 87.65 C 97.99 87.1 97.55 86.66 97 86.66 Z M 97 86.66 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="93.802" y="91.214"/>
 </g>

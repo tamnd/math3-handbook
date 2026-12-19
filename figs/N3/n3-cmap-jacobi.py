@@ -37,7 +37,7 @@ def jacobi(c):
     c.segment((1.75, 2), (2.25, 0), color="series1", width=style.CURVE)
     c.segment((0, 1.8), (2.75, 0.7), color="series2", width=style.CURVE)
     c.label((1.75, 2), "4x + y = 9", pos="left", size="scriptsize", color="series1")
-    c.label((0.3, 1.68), "2x + 5y = 9", pos="below right", size="scriptsize", color="series2")
+    c.label((0.3, 1.68), "2x + 5y = 9", pos="above right", size="scriptsize", color="series2")
     pts = [(float(x), float(y)) for x, y in IT]
     for p, q in zip(pts, pts[1:]):
         c.arrow(p, q, color="series3", width=0.7)

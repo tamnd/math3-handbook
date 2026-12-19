@@ -50,4 +50,4 @@ def net(c):
     c.label((-2.1, 1.6), "K", pos="center")
     q = NET[0]
     c.segment(q, (q[0] + EPS, q[1]), color="ink", width=0.6)
-    c.label((q[0] + EPS / 2, q[1]), r"\varepsilon", pos="below", size="scriptsize")
+    c.label((q[0] + EPS / 2, q[1]), r"\varepsilon", pos="below", size="scriptsize", halo=True)

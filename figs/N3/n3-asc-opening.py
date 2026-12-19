@@ -27,19 +27,28 @@ ALT = ("Two panels of wave graphs between -1 and 1. Left: four sine waves on 0 t
        "on top of a dashed graph of sin x.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-asc-opening", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(a, b):
     a.view(-0.35, 3.95, -1.35, 1.45)
-    a.axes(0, math.pi + 0.25, -1.1, 1.1, xlabel="x", ylabel="", xticks=[math.pi / 2, math.pi],
-           xticklabels=[r"\pi/2", r"\pi"], yticks=[-1, 1])
+    halo_axes(a, 0, math.pi + 0.25, -1.1, 1.1, xlabel="x", ylabel="", xticks=[math.pi / 2, math.pi],
+                 xticklabels=[r"\pi/2", r"\pi"], yticks=[-1, 1])
     for n, col in zip(N_A, COLS):
         a.curve([(x, math.sin(n * x)) for x in XA], color=col, width=0.7)
     a.label((math.pi / 2, 1.0), r"\sin x", pos="above", size="scriptsize", color=COLS[0])
-    a.label((math.pi / 16, 1.0), r"\sin 8x", pos="above", size="scriptsize", color=COLS[3])
+    a.label((math.pi / 16, 1.0), r"\sin 8x", pos="above right", size="scriptsize", color=COLS[3])
     a.caption = r"$\sin nx$ for $n = 1, 2, 4, 8$"
     b.view(-0.35, 7.3, -1.35, 1.45)
-    b.axes(0, 2 * math.pi + 0.45, -1.1, 1.1, xlabel="x", ylabel="", xticks=[math.pi, 2 * math.pi],
-           xticklabels=[r"\pi", r"2\pi"], yticks=[-1, 1])
+    halo_axes(b, 0, 2 * math.pi + 0.45, -1.1, 1.1, xlabel="x", ylabel="", xticks=[math.pi, 2 * math.pi],
+                 xticklabels=[r"\pi", r"2\pi"], yticks=[-1, 1])
     for n, col in zip(N_B, COLS):
         b.curve([(x, math.sin(x + n)) for x in XB], color=col, width=0.7)
     b.curve([(x, math.sin(x)) for x in XB], color="ink", width=0.6, dash="dashed")

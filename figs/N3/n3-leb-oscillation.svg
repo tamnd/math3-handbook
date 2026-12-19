@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.78pt" height="154.83pt" viewBox="0 0 338.78 154.83">
 <!-- figure n3-leb-oscillation from figs/N3/n3-leb-oscillation.py, function oscillation; fig:leb-oscillation -->
-<metadata id="m3-figure">{"name": "n3-leb-oscillation", "source": "figs/N3/n3-leb-oscillation.py", "function": "oscillation", "labels": ["fig:leb-oscillation"], "sha256": "3714b473e8463ba1b9294884adc56a95255b812e2df3f93378b24c85a715c8e2", "alt": "Two panels. Left: a line rising slowly from 0 to 0.4, an open circle at x = 1, a filled dot at height 0.9, and a line from 1.4 to 1.8; a shaded box around x = 1 spans the values near 1. Right: the graph of sin(1/x), which oscillates between -1 and 1 faster and faster as x approaches 0, with a dot at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n3-leb-oscillation", "source": "figs/N3/n3-leb-oscillation.py", "function": "oscillation", "labels": ["fig:leb-oscillation"], "sha256": "dd582a1b4de74a9a6bf4ca254bd182cd4ed828731345dc9282366c0ce11429ef", "alt": "Two panels. Left: a line rising slowly from 0 to 0.4, an open circle at x = 1, a filled dot at height 0.9, and a line from 1.4 to 1.8; a shaded box around x = 1 spans the values near 1. Right: the graph of sin(1/x), which oscillates between -1 and 1 faster and faster as x approaches 0, with a dot at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,10 +79,10 @@
 <use xlink:href="#glyph-1-0" x="3.559" y="72.695"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="87.125" y="39.097"/>
+<use xlink:href="#glyph-1-2" x="40.558" y="39.097"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="90.445" y="40.769"/>
+<use xlink:href="#glyph-2-0" x="43.877" y="40.769"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="75.023" y="147.528"/>

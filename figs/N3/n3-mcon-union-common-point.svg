@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.22pt" height="138.69pt" viewBox="0 0 207.22 138.69">
 <!-- figure n3-mcon-union-common-point from figs/N3/n3-mcon-union-common-point.py, function union; fig:mcon-union-common-point -->
-<metadata id="m3-figure">{"name": "n3-mcon-union-common-point", "source": "figs/N3/n3-mcon-union-common-point.py", "function": "union", "labels": ["fig:mcon-union-common-point"], "sha256": "3792cbe60465477cfba7e9f4acf97f1e3cad83d0a6dd15bde19242fb36df3e92", "alt": "A segment, a circle and a wavy curve in three colours, all passing through one marked point p."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mcon-union-common-point", "source": "figs/N3/n3-mcon-union-common-point.py", "function": "union", "labels": ["fig:mcon-union-common-point"], "sha256": "c3feac01192ce895cf0cb203315208452a8f9e8aab1893d6a8c68cf92d1004bb", "alt": "A segment, a circle and a wavy curve in three colours, all passing through one marked point p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -41,7 +41,7 @@
 </g>
 <path fill="#1f2328" d="M 103.21 83.59 C 103.21 82.72 102.5 82.01 101.62 82.01 C 100.74 82.01 100.03 82.72 100.03 83.59 C 100.03 84.47 100.74 85.18 101.62 85.18 C 102.5 85.18 103.21 84.47 103.21 83.59 Z M 103.21 83.59 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="104.83" y="90.706"/>
+<use xlink:href="#glyph-0-0" x="99.363" y="91.356"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-1" x="5.458" y="121.855"/>

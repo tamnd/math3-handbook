@@ -27,10 +27,19 @@ ALT = ("Axes with the coefficient c from -3 to 3 across and the roots x from -2 
        "three marked roots.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-bder-roots-move", size=(FULL * 0.6, 2.2), aspect="auto", alt=ALT)
 def roots(c):
     c.view(-3.4, 3.7, -2.5, 2.6)
-    c.axes(-3.1, 3.1, -2.25, 2.25, xlabel="c", ylabel="x", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], over=0.15)
+    halo_axes(c, -3.1, 3.1, -2.25, 2.25, xlabel="c", ylabel="x", xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], over=0.15)
     c.curve([(3 * x - x ** 3, x) for x in X if abs(3 * x - x ** 3) <= 3.1], color="accent", width=1.1)
     c.segment((1, -2.25), (1, 2.25), color="muted", width=0.5, dash="dashed")
     for r in R1:

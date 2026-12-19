@@ -30,12 +30,14 @@ ALT = ("Axes with x from 0 to 2 pi. A shaded band of half width 1/3 follows the 
 
 @figure("n3-cmpl-uniform-limit", size=(FULL, 2.0), alt=ALT)
 def band(c):
-    c.view(-0.4, 7.3, -1.75, 1.75)
+    c.view(-0.4, 7.5, -1.75, 1.75)
     up = [(x, F3(x) + EPS) for x in XS]
     lo = [(x, F3(x) - EPS) for x in XS[::-1]]
     c.region(up + lo, color="series1")
-    c.axes(0, 2 * math.pi + 0.35, -1.4, 1.4, xticks=(math.pi, 2 * math.pi), yticks=(-1, 1),
-           xticklabels=(r"\pi", r"2\pi"), over=0.2)
+    c.axes(0, 2 * math.pi + 0.7, -1.4, 1.4, xticks=(math.pi, 2 * math.pi), yticks=(-1, 1),
+           xticklabels=(r"\pi", ""), over=0.2)
+    # The curves cross the axis at 2 pi, so its tick label sits below right of the tick.
+    c.label((2 * math.pi, 0), r"2\pi", pos="below right", size="footnotesize")
     c.curve([(x, F3(x)) for x in XS], color="series1", width=1.1)
     c.curve([(x, fn(6)(x)) for x in XS], color="series2", width=0.8)
     c.curve([(x, fn(40)(x)) for x in XS], color="series3", width=0.8, dash="dashed")

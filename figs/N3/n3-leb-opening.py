@@ -31,7 +31,8 @@ ALT = ("A number line from 0 to 1 with ten dots at the first rationals. Above it
 
 @figure("n3-leb-opening", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)
 def opening(a):
-    a.axes(-0.2, 1.15, 0, 11, xlabel="", ylabel="k", xticks=[0, 0.5, 1], yticks=[1, 5, 10],
+    # No tick at k = 1: the k = 1 interval would cover its label.
+    a.axes(-0.2, 1.15, 0, 11, xlabel="", ylabel="k", xticks=[0, 0.5, 1], yticks=[5, 10],
            xticklabels=["0", r"\tfrac12", "1"])
     for k, (q, ln) in enumerate(zip(Q, LEN), start=1):
         x = float(q)

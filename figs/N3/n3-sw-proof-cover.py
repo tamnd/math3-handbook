@@ -70,4 +70,4 @@ def proof_cover(a):
         for s, e in rr:
             a.segment((s, lev), (e, lev), color=col, width=2.2)
     a.point((X, f(X)), r=1.8, color="ink")
-    a.label((0.27, f(0.27)), "f", pos="above", size="footnotesize")
+    a.label((0.27, f(0.27)), "f", pos="below", size="footnotesize")

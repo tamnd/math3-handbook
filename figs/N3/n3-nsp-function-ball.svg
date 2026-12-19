@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.46pt" height="106.52pt" viewBox="0 0 225.46 106.52">
 <!-- figure n3-nsp-function-ball from figs/N3/n3-nsp-function-ball.py, function tube; fig:nsp-function-ball -->
-<metadata id="m3-figure">{"name": "n3-nsp-function-ball", "source": "figs/N3/n3-nsp-function-ball.py", "function": "tube", "labels": ["fig:nsp-function-ball"], "sha256": "80ccfc58628ad151b7ee1be34a0a9cb64f00b3ab9acdcb440ae6be8c74bd4382", "alt": "Axes with x from 0 to 1. A shaded tube follows a hump-shaped graph f. A wavy graph g stays inside the tube. A dashed graph h follows f but has a narrow peak near x = 0.7 that leaves the tube."}</metadata>
+<metadata id="m3-figure">{"name": "n3-nsp-function-ball", "source": "figs/N3/n3-nsp-function-ball.py", "function": "tube", "labels": ["fig:nsp-function-ball"], "sha256": "03bb9f3f5ff8b25b52ca3e1aa4185f6229059ea5f4fb465f58939a1b566cfcac", "alt": "Axes with x from 0 to 1. A shaded tube follows a hump-shaped graph f. A wavy graph g stays inside the tube. A dashed graph h follows f but has a narrow peak near x = 0.7 that leaves the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -49,7 +49,7 @@
 <use xlink:href="#glyph-1-0" x="193.963" y="99.423"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="33.506" y="49.634"/>
+<use xlink:href="#glyph-1-1" x="44.627" y="63.537"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-2" x="76.066" y="55.471"/>

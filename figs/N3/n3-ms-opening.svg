@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.5pt" height="176.47pt" viewBox="0 0 176.5 176.47">
 <!-- figure n3-ms-opening from figs/N3/n3-ms-opening.py, function opening; fig:ms-opening -->
-<metadata id="m3-figure">{"name": "n3-ms-opening", "source": "figs/N3/n3-ms-opening.py", "function": "opening", "labels": ["fig:ms-opening"], "sha256": "34c2e10fae49ddcdd8c51f5703488ddc28372f83204da72f8ac5e1fd48cb78d6", "alt": "A grid of the plane from -1.5 to 1.5 with the origin marked. Three nested shapes are drawn around the origin: a square standing on a corner with corners at (1, 0), (0, 1), (-1, 0) and (0, -1), labelled d_1; the disc of radius 1, labelled d_2; and the square with corners at (1, 1), (-1, 1), (-1, -1) and (1, -1), labelled d_infinity. The point q = (0.6, 0.6) is marked: it lies inside the disc and the outer square but outside the square on its corner."}</metadata>
+<metadata id="m3-figure">{"name": "n3-ms-opening", "source": "figs/N3/n3-ms-opening.py", "function": "opening", "labels": ["fig:ms-opening"], "sha256": "04c8b13aa0e9a4e0b8c436b1808e8fc2cdb6073e3251db9bf00c38de20e21412", "alt": "A grid of the plane from -1.5 to 1.5 with the origin marked. Three nested shapes are drawn around the origin: a square standing on a corner with corners at (1, 0), (0, 1), (-1, 0) and (0, -1), labelled d_1; the disc of radius 1, labelled d_2; and the square with corners at (1, 1), (-1, 1), (-1, -1) and (1, -1), labelled d_infinity. The point q = (0.6, 0.6) is marked: it lies inside the disc and the outer square but outside the square on its corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,10 +56,10 @@
 <use xlink:href="#glyph-1-0" x="148.46" y="152.703"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="124.427" y="139.266"/>
+<use xlink:href="#glyph-0-0" x="130.383" y="136.057"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="128.253" y="141.144"/>
+<use xlink:href="#glyph-1-1" x="134.209" y="137.935"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-0" x="104.374" y="109.531"/>
@@ -71,7 +71,7 @@
 <use xlink:href="#glyph-0-1" x="79.841" y="97.415"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="124.031" y="49.801"/>
+<use xlink:href="#glyph-0-2" x="111.853" y="49.801"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="144.634" y="96.03"/>

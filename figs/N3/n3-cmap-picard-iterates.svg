@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.77pt" height="165.74pt" viewBox="0 0 243.77 165.74">
 <!-- figure n3-cmap-picard-iterates from figs/N3/n3-cmap-picard-iterates.py, function iterates; fig:cmap-picard-iterates -->
-<metadata id="m3-figure">{"name": "n3-cmap-picard-iterates", "source": "figs/N3/n3-cmap-picard-iterates.py", "function": "iterates", "labels": ["fig:cmap-picard-iterates"], "sha256": "b8fb8ce398366d5e12615b02f64678afbe38dce611f08b55b42b96b89e721ad4", "alt": "Axes with t from 0 to 1.5 and y from -1.3 to 1.3. A thick bell-shaped curve falls from 1 to about 0.1. Five thin curves start at 1 together with it. Near t = 0 they follow it, and near t = 1.5 they swing above and below it: the first down to -1.25, the second up to 1.28, and the later ones closer."}</metadata>
+<metadata id="m3-figure">{"name": "n3-cmap-picard-iterates", "source": "figs/N3/n3-cmap-picard-iterates.py", "function": "iterates", "labels": ["fig:cmap-picard-iterates"], "sha256": "3eb085674c96d0fc9fbb3664a92fce1443c0cab86cb3ecfa704773402f7446a0", "alt": "Axes with t from 0 to 1.5 and y from -1.3 to 1.3. A thick bell-shaped curve falls from 1 to about 0.1. Five thin curves start at 1 together with it. Near t = 0 they follow it, and near t = 1.5 they swing above and below it: the first down to -1.25, the second up to 1.28, and the later ones closer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,19 +138,19 @@
 <use xlink:href="#glyph-3-3" x="200.028" y="76.184"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-0" x="196.638" y="97.193"/>
+<use xlink:href="#glyph-2-0" x="195.986" y="102.798"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-4" x="200.028" y="98.656"/>
+<use xlink:href="#glyph-3-4" x="199.377" y="104.261"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="128.881" y="70.967"/>
+<use xlink:href="#glyph-2-1" x="61.777" y="49.004"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="131.534" y="68.355"/>
-<use xlink:href="#glyph-3-6" x="134.757" y="68.355"/>
+<use xlink:href="#glyph-3-5" x="64.429" y="46.393"/>
+<use xlink:href="#glyph-3-6" x="67.652" y="46.393"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="136.264" y="66.49"/>
+<use xlink:href="#glyph-3-1" x="69.159" y="44.527"/>
 </g>
 </svg>

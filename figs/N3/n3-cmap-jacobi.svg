@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.25pt" height="156.24pt" viewBox="0 0 188.25 156.24">
 <!-- figure n3-cmap-jacobi from figs/N3/n3-cmap-jacobi.py, function jacobi; fig:cmap-jacobi -->
-<metadata id="m3-figure">{"name": "n3-cmap-jacobi", "source": "figs/N3/n3-cmap-jacobi.py", "function": "jacobi", "labels": ["fig:cmap-jacobi"], "sha256": "41af37408f070f3297207f9f18f2c9ee65e0c661f5393201dc6d357f14405cb6", "alt": "Axes with x from 0 to 2.6 and y from 0 to 2. A steep line and a flat line cross at the point (2, 1). Arrows start at the origin and jump to (2.25, 1.8), then to (1.8, 0.9), and then back and forth around the crossing point with shorter and shorter jumps."}</metadata>
+<metadata id="m3-figure">{"name": "n3-cmap-jacobi", "source": "figs/N3/n3-cmap-jacobi.py", "function": "jacobi", "labels": ["fig:cmap-jacobi"], "sha256": "db894bb9ac8e5f12a139cf95f9ea42729410a10666f9bc55ac20de11bb4c2d6b", "alt": "Axes with x from 0 to 2.6 and y from 0 to 2. A steep line and a flat line cross at the point (2, 1). Arrows start at the origin and jump to (2.25, 1.8), then to (1.8, 0.9), and then back and forth around the crossing point with shorter and shorter jumps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,21 +140,21 @@
 <use xlink:href="#glyph-2-5" x="99.75" y="37.314"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="36.361" y="59.764"/>
-<use xlink:href="#glyph-2-1" x="39.588" y="59.764"/>
+<use xlink:href="#glyph-2-6" x="36.361" y="47.426"/>
+<use xlink:href="#glyph-2-1" x="39.588" y="47.426"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="44.884" y="59.764"/>
+<use xlink:href="#glyph-2-2" x="44.884" y="47.426"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-7" x="50.921" y="59.764"/>
-<use xlink:href="#glyph-2-3" x="54.149" y="59.764"/>
+<use xlink:href="#glyph-2-7" x="50.921" y="47.426"/>
+<use xlink:href="#glyph-2-3" x="54.149" y="47.426"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="59.826" y="59.764"/>
+<use xlink:href="#glyph-2-4" x="59.826" y="47.426"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-5" x="66.252" y="59.764"/>
+<use xlink:href="#glyph-2-5" x="66.252" y="47.426"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-1" x="8.181" y="144.441"/>

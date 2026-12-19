@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.53pt" height="162.07pt" viewBox="0 0 180.53 162.07">
 <!-- figure n3-cmpl-nested-balls from figs/N3/n3-cmpl-nested-balls.py, function nested; fig:cmpl-nested-balls -->
-<metadata id="m3-figure">{"name": "n3-cmpl-nested-balls", "source": "figs/N3/n3-cmpl-nested-balls.py", "function": "nested", "labels": ["fig:cmpl-nested-balls"], "sha256": "cc0fe7f7137ca2b1639bde7f1f352691831d4c657fdc8586fc854051c967b039", "alt": "A large circle B_1 contains a smaller circle B_2, which contains a smaller circle B_3, and so on. Each radius is half the one before. The circles close in on one point x, drawn as a dot."}</metadata>
+<metadata id="m3-figure">{"name": "n3-cmpl-nested-balls", "source": "figs/N3/n3-cmpl-nested-balls.py", "function": "nested", "labels": ["fig:cmpl-nested-balls"], "sha256": "adb7b8c50ad1d0a5385de6aa9146fcfeadd880bf5c24a2ca636036dec697932f", "alt": "A large circle B_1 contains a smaller circle B_2, which contains a smaller circle B_3, and so on. Each radius is half the one before. The circles close in on one point x, drawn as a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,6 +60,6 @@
 <use xlink:href="#glyph-1-2" x="97.619" y="57.345"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="113.7" y="68.575"/>
+<use xlink:href="#glyph-2-0" x="119.647" y="68.575"/>
 </g>
 </svg>

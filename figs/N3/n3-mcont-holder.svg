@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.77pt" height="151.14pt" viewBox="0 0 163.77 151.14">
 <!-- figure n3-mcont-holder from figs/N3/n3-mcont-holder.py, function hol; fig:mcont-holder -->
-<metadata id="m3-figure">{"name": "n3-mcont-holder", "source": "figs/N3/n3-mcont-holder.py", "function": "hol", "labels": ["fig:mcont-holder"], "sha256": "036b56d501ef175746e6d0f88c32b3ac2d031599533335891d321d8efa50b023", "alt": "Three increasing graphs on [0, 1] from (0, 0) to (1, 1): the straight line y = x, the square root above it, and the fourth root above both, which rises almost vertically at 0."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mcont-holder", "source": "figs/N3/n3-mcont-holder.py", "function": "hol", "labels": ["fig:mcont-holder"], "sha256": "1a0e934ce28de8d6c642f87b716f2bc81e720cf1709f7d98be7868b385118698", "alt": "Three increasing graphs on [0, 1] from (0, 0) to (1, 1): the straight line y = x, the square root above it, and the fourth root above both, which rises almost vertically at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,19 +60,19 @@
 <use xlink:href="#glyph-1-1" x="100.779" y="59.805"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="69.238" y="71.946"/>
+<use xlink:href="#glyph-1-1" x="69.802" y="65.125"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="73.525" y="68.974"/>
-<use xlink:href="#glyph-2-1" x="76.289" y="68.974"/>
-<use xlink:href="#glyph-2-2" x="79.41" y="68.974"/>
+<use xlink:href="#glyph-2-0" x="74.089" y="62.153"/>
+<use xlink:href="#glyph-2-1" x="76.853" y="62.153"/>
+<use xlink:href="#glyph-2-2" x="79.974" y="62.153"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-1" x="10.441" y="72.722"/>
+<use xlink:href="#glyph-1-1" x="33.582" y="50.821"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-0" x="14.729" y="69.75"/>
-<use xlink:href="#glyph-2-1" x="17.493" y="69.75"/>
-<use xlink:href="#glyph-2-3" x="20.613" y="69.75"/>
+<use xlink:href="#glyph-2-0" x="37.87" y="47.849"/>
+<use xlink:href="#glyph-2-1" x="40.634" y="47.849"/>
+<use xlink:href="#glyph-2-3" x="43.754" y="47.849"/>
 </g>
 </svg>

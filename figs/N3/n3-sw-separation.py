@@ -36,7 +36,7 @@ def separation(a, b):
     a.segment((-A, A * A), (A, A * A), color="series1", width=0.4, dash="dashed")
     a.segment((-A, g(A)), (A, g(A)), color="series2", width=0.4, dash="dashed")
     a.label((0.95, 0.9), "x^2", pos="left", size="footnotesize", color="series1")
-    a.label((0, 0.5), r"x^4 - x^2 + \tfrac12", pos="above", size="footnotesize", color="series2")
+    a.label((0, 0.5), r"x^4 - x^2 + \tfrac12", pos="above", size="footnotesize", color="series2", halo=True)
     b.axes(0, 1.1, 0, 1.08, xlabel="x", ylabel="", xticks=[X1, X2, 1], yticks=[1],
            xticklabels=["x_1", "x_2", "1"], yticklabels=["1"])
     b.function(lambda x: x * x, 0, 1, n=200, color="series1", width=1.0)

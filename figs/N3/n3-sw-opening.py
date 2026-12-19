@@ -35,7 +35,7 @@ def opening(a):
     a.polyline([(-1, 1), (0, 0), (1, 1)], color="muted", width=1.6)
     for n, col in ((1, "series1"), (2, "series2"), (3, "series3")):
         a.function(lambda x, n=n: p(n, x * x), -1, 1, n=240, color=col, width=1.0)
-    a.label((0.55, p(1, 0.3025)), r"\deg 2", pos="below right", size="footnotesize", color="series1")
-    a.label((-0.62, p(2, 0.3844)), r"\deg 4", pos="below left", size="footnotesize", color="series2")
-    a.label((-0.18, p(3, 0.0324) + 0.02), r"\deg 8", pos="above left", size="footnotesize", color="series3")
-    a.label((0.85, 0.85), "|x|", pos="above left", size="footnotesize", color="muted")
+    a.label((1, p(1, 1)), r"\deg 2", pos="right", size="footnotesize", color="series1")
+    a.label((1, p(2, 1)), r"\deg 4", pos="right", size="footnotesize", color="series2")
+    a.label((1, p(3, 1)), r"\deg 8", pos="right", size="footnotesize", color="series3")
+    a.label((-1, 1), "|x|", pos="left", size="footnotesize", color="muted")

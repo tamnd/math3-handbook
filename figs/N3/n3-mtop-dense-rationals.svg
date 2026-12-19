@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.22pt" height="133.85pt" viewBox="0 0 334.22 133.85">
 <!-- figure n3-mtop-dense-rationals from figs/N3/n3-mtop-dense-rationals.py, function dense; fig:mtop-dense-rationals -->
-<metadata id="m3-figure">{"name": "n3-mtop-dense-rationals", "source": "figs/N3/n3-mtop-dense-rationals.py", "function": "dense", "labels": ["fig:mtop-dense-rationals"], "sha256": "217832c765c70c63335f61113919fb4ae4902e6d8480674dfda52303e56baa9d", "alt": "Two panels. Left: the interval from 0 to 1 with ticks at the fractions with denominators up to 8; the tick at 1/2 is long and the ticks at eighths are short. Right: the unit square with a 7 by 7 grid of dots at the multiples of 1/6, and a small shaded disc that contains several dots."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mtop-dense-rationals", "source": "figs/N3/n3-mtop-dense-rationals.py", "function": "dense", "labels": ["fig:mtop-dense-rationals"], "sha256": "2831e872047bb258985547d5afbdf5fe787a3b08171cce3fa50364d991840e1c", "alt": "Two panels. Left: the interval from 0 to 1 with ticks at the fractions with denominators up to 8; the tick at 1/2 is long and the ticks at eighths are short. Right: the unit square with a 7 by 7 grid of dots at the multiples of 1/6, and a small shaded disc that contains several dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,7 +130,7 @@
 <path fill="none" stroke-width="0.498" stroke="#962c6a" stroke-miterlimit="10" d="M 161.92 -66.93 L 161.92 -63.52 " transform="matrix(0.998, 0, 0, -0.998, -34.692, 2.632)"/>
 <path fill="none" stroke-width="0.498" stroke="#962c6a" stroke-miterlimit="10" d="M 178.22 -74.21 L 178.22 -56.27 " transform="matrix(0.998, 0, 0, -0.998, -34.692, 2.632)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="11.113" y="78.234"/>
+<use xlink:href="#glyph-0-0" x="11.113" y="85.191"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="72.25" y="79.181"/>
@@ -138,7 +138,7 @@
 <use xlink:href="#glyph-0-3" x="80.123" y="79.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="141.261" y="78.218"/>
+<use xlink:href="#glyph-0-1" x="141.261" y="85.176"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="38.772" y="126.191"/>

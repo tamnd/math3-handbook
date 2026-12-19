@@ -39,4 +39,6 @@ def nested(c):
     for n, a, s in ((0, 2.5, 0.8), (1, -2.4, 0.8), (2, 2.6, 0.72)):
         p = CEN[n] + s * R[n] * np.array([math.cos(a), math.sin(a)])
         c.label(tuple(p), f"B_{n + 1}", pos="center", size="footnotesize")
-    c.point(tuple(X), "x", pos="right", color="ink", r=1.4)
+    c.point(tuple(X), color="ink", r=1.4)
+    # The gap puts the label in the ring between B_4 and B_3.
+    c.label(tuple(X), "x", pos="right", gap=9)

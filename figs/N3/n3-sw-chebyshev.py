@@ -25,10 +25,19 @@ ALT = ("A wave-like polynomial curve on [-1, 1] that swings between the dashed l
        "ends of the interval.")
 
 
+def halo_axes(c, *args, **kw):
+    """Draw the axes and put a halo under each tick label, because the curves cross them."""
+    n0 = len(c.items)
+    c.axes(*args, **kw)
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("n3-sw-chebyshev", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)
 def chebyshev(a):
-    a.axes(-1.1, 1.1, -1.25, 1.25, xlabel="x", ylabel="", xticks=[-1, 0, 1], yticks=[-1, 1],
-           xticklabels=["-1", "0", "1"], yticklabels=["-1", "1"])
+    halo_axes(a, -1.1, 1.1, -1.25, 1.25, xlabel="x", ylabel="", xticks=[-1, 0, 1], yticks=[-1, 1],
+                 xticklabels=["-1", "0", "1"], yticklabels=["-1", "1"])
     for v in (-1, 1):
         a.segment((-1, v), (1, v), color="muted", width=0.5, dash="dashed")
     a.function(t5, -1, 1, n=400, color="series1", width=1.1)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="40.11pt" viewBox="0 0 378.1 40.11">
 <!-- figure n3-cpt-hilbert-cube from figs/N3/n3-cpt-hilbert-cube.py, function cube; fig:cpt-hilbert-cube -->
-<metadata id="m3-figure">{"name": "n3-cpt-hilbert-cube", "source": "figs/N3/n3-cpt-hilbert-cube.py", "function": "cube", "labels": ["fig:cpt-hilbert-cube"], "sha256": "e9bb015174d8086ddeeb579d6803a4f4738624df694c584399abd2dd0a59ecac", "alt": "Fourteen vertical bars stand above the numbers 1 to 14 on a horizontal axis. The first bar has height 1, the second 1/2, the third 1/3, and so on, so the bars shrink. Each bar carries one dot, the coordinate of a point x of the Hilbert cube, and the dots are joined by a thin line."}</metadata>
+<metadata id="m3-figure">{"name": "n3-cpt-hilbert-cube", "source": "figs/N3/n3-cpt-hilbert-cube.py", "function": "cube", "labels": ["fig:cpt-hilbert-cube"], "sha256": "82fee4518b18bd3a4b193d25e6bdcbf77d76c988f712c2b93d66e8c3ca051715", "alt": "Fourteen vertical bars stand above the numbers 1 to 14 on a horizontal axis. The first bar has height 1, the second 1/2, the third 1/3, and so on, so the bars shrink. Each bar carries one dot, the coordinate of a point x of the Hilbert cube, and the dots are joined by a thin line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,11 +115,11 @@
 <use xlink:href="#glyph-1-0" x="47.566" y="7.869"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="69.266" y="15.012"/>
+<use xlink:href="#glyph-2-0" x="81.484" y="15.012"/>
 </g>
-<path fill="none" stroke-width="0.453" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 73.04 L -70.24 73.04 " transform="matrix(0.978, 0, 0, -0.978, 140.245, 87.968)"/>
+<path fill="none" stroke-width="0.453" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 73.04 L -70.24 73.04 " transform="matrix(0.978, 0, 0, -0.978, 152.463, 87.968)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="69.266" y="21.563"/>
+<use xlink:href="#glyph-2-1" x="81.484" y="21.563"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-0-1" x="106.687" y="15.04"/>

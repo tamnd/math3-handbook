@@ -74,6 +74,6 @@ def great_circle(c):
     c.segment(u, w, color="ink", width=0.6, dash="dashed")
     c.point(o, "O", pos="below left")
     c.point(u, "u", pos="above left")
-    c.point(w, "w", pos="right")
+    c.point(w, "w", pos="above right")
     mid = CAM.project(gc(TH / 2))
-    c.label(mid, r"d(u, w)", pos="above right", color="accent", size="footnotesize")
+    c.label(mid, r"d(u, w)", pos="above right", color="accent", size="footnotesize", halo=True)

@@ -45,7 +45,9 @@ def remainder(c):
         c.region([(0, 0), (sg, -0.4), (sg, -0.2)], color="accent", k=0.92)
         c.region([(0, 0), (sg, 0.2), (sg, -0.2)], color="accent", k=0.8)
     c.axes(-1, 1, -0.45, 0.42, xlabel="h", ylabel="", xticks=[-1, -0.5, 0.5], yticks=[-0.4, -0.2, 0.2, 0.4],
-           over=0.12)
+           xticklabels=["-1", "", "0.5"], over=0.12)
+    # The curve crosses the place under the tick -0.5, so its label sits to the left (a halo shows on the cones).
+    c.label((-0.5, 0), "-0.5", pos="below left", size="footnotesize", gap=1.5)
     c.curve([(h, r(h)) for h in H], color="ink", width=1.0)
     c.label((1.0, 0.4), r"\varepsilon = 0.4", pos="right", size="scriptsize")
     c.label((1.0, 0.2), r"\varepsilon = 0.2", pos="right", size="scriptsize")

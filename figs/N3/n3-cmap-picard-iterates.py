@@ -52,6 +52,6 @@ def iterates(c):
     c.axes(0, 1.6, -1.35, 1.4, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-1, 1])
     for k in range(1, 6):
         c.curve([(t, ev(PHI[k], t)) for t in TS], color=COLS[k - 1], width=0.8)
-        c.label((1.5, ev(PHI[k], 1.5)), rf"\varphi_{k}", pos="right", size="scriptsize", color=COLS[k - 1])
+        c.label((1.5, ev(PHI[k], 1.5)), rf"\varphi_{k}", pos="below right" if k == 5 else "right", size="scriptsize", color=COLS[k - 1])
     c.curve([(t, math.exp(-t * t)) for t in TS], color="ink", width=style.CURVE)
-    c.label((0.9, math.exp(-0.81)), "e^{-t^2}", pos="above right", size="scriptsize")
+    c.label((0.3, math.exp(-0.09)), "e^{-t^2}", pos="above right", size="scriptsize")

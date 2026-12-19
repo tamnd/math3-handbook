@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.3pt" height="169.27pt" viewBox="0 0 169.3 169.27">
 <!-- figure n3-ms-great-circle from figs/N3/n3-ms-great-circle.py, function great_circle; fig:ms-great-circle -->
-<metadata id="m3-figure">{"name": "n3-ms-great-circle", "source": "figs/N3/n3-ms-great-circle.py", "function": "great_circle", "labels": ["fig:ms-great-circle"], "sha256": "9198d13b7b3eee94ee260f991b92b80a903bf8a84d3962493f3e020858055969", "alt": "A sphere drawn as a circle, with its equator as an ellipse, the far half dashed. Two points u and w on the near side of the sphere are joined by a thick arc of the great circle through them, the rest of that great circle drawn thin, dashed on the far side. A dashed straight chord joins u and w through the inside of the sphere, and two thin radii join the centre O to u and to w."}</metadata>
+<metadata id="m3-figure">{"name": "n3-ms-great-circle", "source": "figs/N3/n3-ms-great-circle.py", "function": "great_circle", "labels": ["fig:ms-great-circle"], "sha256": "0fa73ba35d8a9a3f677d3160af4fb181ca6a6008211f13a29ea010bd94408c7b", "alt": "A sphere drawn as a circle, with its equator as an ellipse, the far half dashed. Two points u and w on the near side of the sphere are joined by a thick arc of the great circle through them, the rest of that great circle drawn thin, dashed on the far side. A dashed straight chord joins u and w through the inside of the sphere, and two thin radii join the centre O to u and to w."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,8 +54,9 @@
 <use xlink:href="#glyph-0-1" x="43.622" y="40.059"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="146.59" y="111.509"/>
+<use xlink:href="#glyph-0-2" x="145.63" y="105.495"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 130.51 60.27 L 107.37 60.27 C 106.82 60.27 106.38 60.71 106.38 61.26 L 106.38 69.52 C 106.38 70.07 106.82 70.51 107.37 70.51 L 130.51 70.51 C 131.05 70.51 131.5 70.07 131.5 69.52 L 131.5 61.26 C 131.5 60.71 131.05 60.27 130.51 60.27 Z M 130.51 60.27 "/>
 <g fill="#962c6a">
 <use xlink:href="#glyph-1-0" x="107.865" y="67.546"/>
 </g>
