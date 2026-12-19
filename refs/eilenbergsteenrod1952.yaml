@@ -1,0 +1,9 @@
+key: eilenbergsteenrod1952
+type: book
+authors: [Samuel Eilenberg, Norman Steenrod]
+title: Foundations of Algebraic Topology
+publisher: Princeton University Press
+series: Princeton Mathematical Series 15
+year: 1952
+open: false
+note: The axioms for homology theories. It treats inverse and direct limits of groups and of spaces, and builds Čech homology as an inverse limit over the open covers of a space.

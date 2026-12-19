@@ -4465,6 +4465,23 @@ symbols:
     meaning: the category of elements of a presheaf F, as el(F)
     concept: category-of-elements
     volume: F6
+  # F6 Category Theory, Chapter 5
+  - latex: 'X \times_Z Y'
+    meaning: the fibre product of two maps f from X to Z and g from Y to Z, the apex of a pullback square
+    concept: pullback-square
+    volume: F6
+  - latex: 'B \sqcup_A C'
+    meaning: the pushout of two maps f from A to B and g from A to C, the gluing of B and C along A
+    concept: pushout-square
+    volume: F6
+  - latex: '\lim .'
+    meaning: the limit of a diagram D, as lim D
+    concept: categorical-limit
+    volume: F6
+  - latex: '\operatorname{colim} .'
+    meaning: the colimit of a diagram D, as colim D
+    concept: categorical-colimit
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel

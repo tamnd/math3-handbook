@@ -3690,6 +3690,195 @@
   home: F6/04-yoneda/06-yon-elements
   prerequisites: [presheaf, category]
   mathlib: CategoryTheory.Functor.Elements
+# F6 Chapter 5: Limits and colimits
+- id: terminal-object
+  term:
+    en: terminal object
+    vi: đối tượng cuối
+  forms:
+    en: [terminal objects]
+    vi: [các đối tượng cuối]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.IsTerminal
+- id: initial-object
+  term:
+    en: initial object
+    vi: đối tượng đầu
+  forms:
+    en: [initial objects]
+    vi: [các đối tượng đầu]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.IsInitial
+- id: categorical-product
+  term:
+    en: product in a category
+    vi: tích trong một phạm trù
+  forms:
+    en: [categorical product, categorical products, products in a category]
+    vi: [tích phạm trù]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.prod
+- id: coproduct
+  term:
+    en: coproduct
+    vi: đối tích
+  forms:
+    en: [coproducts]
+    vi: [các đối tích]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category, categorical-product]
+  mathlib: CategoryTheory.Limits.coprod
+- id: equalizer
+  term:
+    en: equalizer
+    vi: cái cân bằng
+  forms:
+    en: [equalizers]
+    vi: [các cái cân bằng]
+  home: F6/05-limits/02-lim-equalizers
+  prerequisites: [category, monomorphism]
+  mathlib: CategoryTheory.Limits.equalizer
+- id: coequalizer
+  term:
+    en: coequalizer
+    vi: đối cân bằng
+  forms:
+    en: [coequalizers]
+    vi: [các đối cân bằng]
+  home: F6/05-limits/02-lim-equalizers
+  prerequisites: [category, equalizer]
+  mathlib: CategoryTheory.Limits.coequalizer
+- id: pullback-square
+  term:
+    en: pullback square
+    vi: hình vuông kéo lui
+  forms:
+    en: [pullback squares, fibre product, fibre products]
+    vi: [tích thớ]
+  home: F6/05-limits/03-lim-pullbacks
+  prerequisites: [categorical-product, equalizer]
+  mathlib: CategoryTheory.IsPullback
+- id: pushout-square
+  term:
+    en: pushout square
+    vi: hình vuông đẩy ra
+  forms:
+    en: [pushout squares, pushout, pushouts]
+    vi: [đẩy ra]
+  home: F6/05-limits/03-lim-pullbacks
+  prerequisites: [coproduct, coequalizer]
+  mathlib: CategoryTheory.IsPushout
+- id: diagram-in-category
+  term:
+    en: diagram in a category
+    vi: biểu đồ trong một phạm trù
+  forms:
+    en: [diagrams in a category]
+    vi: [các biểu đồ trong một phạm trù]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [functor, small-category]
+- id: cone-over-diagram
+  term:
+    en: cone over a diagram
+    vi: nón trên một biểu đồ
+  forms:
+    en: [cones over a diagram]
+    vi: [các nón trên một biểu đồ]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [diagram-in-category, natural-transformation]
+  mathlib: CategoryTheory.Limits.Cone
+- id: cocone
+  term:
+    en: cocone over a diagram
+    vi: đối nón trên một biểu đồ
+  forms:
+    en: [cocone, cocones, cocones over a diagram]
+    vi: [đối nón]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [diagram-in-category, natural-transformation]
+  mathlib: CategoryTheory.Limits.Cocone
+- id: categorical-limit
+  term:
+    en: limit of a diagram
+    vi: giới hạn của một biểu đồ
+  forms:
+    en: [limits of a diagram, limits of diagrams]
+    vi: [giới hạn của biểu đồ]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [cone-over-diagram, terminal-object]
+  mathlib: CategoryTheory.Limits.IsLimit
+- id: categorical-colimit
+  term:
+    en: colimit of a diagram
+    vi: đối giới hạn của một biểu đồ
+  forms:
+    en: [colimit, colimits, colimits of diagrams]
+    vi: [đối giới hạn]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [cocone, initial-object]
+  mathlib: CategoryTheory.Limits.IsColimit
+- id: complete-category
+  term:
+    en: complete category
+    vi: phạm trù đầy đủ
+  forms:
+    en: [complete categories]
+    vi: [các phạm trù đầy đủ]
+  home: F6/05-limits/05-lim-construction
+  prerequisites: [categorical-limit]
+  mathlib: CategoryTheory.Limits.HasLimits
+- id: cocomplete-category
+  term:
+    en: cocomplete category
+    vi: phạm trù đối đầy đủ
+  forms:
+    en: [cocomplete categories, cocomplete]
+    vi: [các phạm trù đối đầy đủ]
+  home: F6/05-limits/05-lim-construction
+  prerequisites: [categorical-colimit]
+  mathlib: CategoryTheory.Limits.HasColimits
+- id: preserves-limits
+  term:
+    en: preserves limits
+    vi: bảo toàn giới hạn
+  forms:
+    en: [preserve limits, preserving limits]
+    vi: [bảo toàn các giới hạn]
+  home: F6/05-limits/06-lim-preservation
+  prerequisites: [functor, categorical-limit]
+  mathlib: CategoryTheory.Limits.PreservesLimit
+- id: creates-limits
+  term:
+    en: creates limits
+    vi: tạo giới hạn
+  forms:
+    en: [create limits, creating limits]
+    vi: [tạo các giới hạn]
+  home: F6/05-limits/06-lim-preservation
+  prerequisites: [preserves-limits]
+  mathlib: CategoryTheory.CreatesLimit
+- id: filtered-category
+  term:
+    en: filtered category
+    vi: phạm trù lọc
+  forms:
+    en: [filtered categories, filtered]
+    vi: [các phạm trù lọc]
+  home: F6/05-limits/07-lim-filtered
+  prerequisites: [category, directed-set]
+  mathlib: CategoryTheory.IsFiltered
+- id: filtered-colimit
+  term:
+    en: filtered colimit
+    vi: đối giới hạn lọc
+  forms:
+    en: [filtered colimits]
+    vi: [các đối giới hạn lọc]
+  home: F6/05-limits/07-lim-filtered
+  prerequisites: [filtered-category, categorical-colimit]
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

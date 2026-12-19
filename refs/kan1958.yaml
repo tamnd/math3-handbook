@@ -1,0 +1,11 @@
+key: kan1958
+type: article
+authors: [Daniel M. Kan]
+title: Adjoint functors
+journal: Transactions of the American Mathematical Society
+volume: 87
+year: 1958
+pages: 294-329
+doi: 10.1090/S0002-9947-1958-0131451-0
+open: true
+note: The paper that introduced adjoint functors. It defines the direct and inverse limits of a functor from any small category, and describes them as adjoints of the diagonal functor.
