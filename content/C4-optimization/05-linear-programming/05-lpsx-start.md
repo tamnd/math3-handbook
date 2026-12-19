@@ -100,9 +100,9 @@ The two-phase method with Bland's rule stops after finitely many pivots on every
 Phase one stops by @prop:lpsx-phase-one. If $w^* > 0$, the problem is infeasible. Otherwise step 4 gives a feasible basis of the problem with the redundant rows deleted, which has the same feasible set. Phase two then stops by @thm:lpsx-bland, in step 3 with the ray of @prop:lpsx-unbounded or in step 1 with an optimal basis.
 :::
 
-The corollary proves the first part of @thm:lpsx-fundamental again, with an algorithm: if $p^*$ is finite, the minimum is attained at a basic feasible solution.
+The corollary proves both parts of @thm:lpsx-fundamental again, with an algorithm: if $P$ is not empty, phase one finds a basic feasible solution, and if $p^*$ is finite, the minimum is attained at one.
 
-An older way to start is the big-M method. It solves one problem, with the cost $\langle c, x \rangle + M \sum_i a_i$ for a large number $M$. If $M$ is large enough, the artificial variables are $0$ at the optimum whenever $P$ is not empty. But no one knows in advance how large $M$ must be, and in floating point a large $M$ swamps the true costs and spoils the reduced costs. The two-phase method needs no such number, so codes use it or a variant of it.
+An older way to start is the big-M method. It solves one problem, with the cost $\langle c, x \rangle + M \sum_i a_i$ for a large number $M$. If $M$ is large enough, the artificial variables are $0$ at the optimum whenever $P$ is not empty and $p^*$ is finite. But no one knows in advance how large $M$ must be, and in floating point a large $M$ swamps the true costs and spoils the reduced costs. The two-phase method needs no such number, so codes use it or a variant of it.
 
 ::: check chk:lpsx-start
 Phase one of a problem ends with $w^* = 0$, but the artificial variable $a_2$ is still basic, in a row with the entry $0$ in every column of $A$. What does this say about the rows of $A$? What should the method do with the row?

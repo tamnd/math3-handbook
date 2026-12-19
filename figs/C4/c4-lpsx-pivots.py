@@ -37,7 +37,7 @@ assert all(d <= bl for d, bl in zip(MEAN["dantzig"], MEAN["bland"]))
 assert 10 ** 23 < math.comb(80, 40) < 2 * 10 ** 23
 
 ALT = ("Mean pivot counts of the simplex method on random problems with m rows and 2m columns, for m from 5 to 40. "
-       "The accent points of Dantzig's rule stay below about 10; the black points of Bland's rule rise to about 25. "
+       "The accent points of Dantzig's rule stay below about 10; the black points of Bland's rule rise to about 23. "
        "Both grow slowly and roughly in proportion to m.")
 
 

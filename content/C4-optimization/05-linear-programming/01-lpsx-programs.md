@@ -7,14 +7,14 @@ A linear program asks for the best value of a linear function on a set cut out b
 ::: definition def:lpsx-linear-program (Linear program)
 A **linear program** is a problem of the form
 $$ \text{minimize (or maximize) } \langle c, x \rangle \quad \text{subject to} \quad \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , $$
-with $x \in \mathbb{R}^n$, a cost vector $c \in \mathbb{R}^n$, and finitely many constraints, given by the vectors $a_i \in \mathbb{R}^n$, the numbers $b_i$ and three disjoint finite sets $I$, $J$, $E$ of indices. **Linear programming** is the study of such problems and of the methods that solve them.
+with $x \in \mathbb{R}^n$ and a cost vector $c \in \mathbb{R}^n$. The finitely many constraints are given by the vectors $a_i \in \mathbb{R}^n$, the numbers $b_i$ and three disjoint finite sets $I$, $J$, $E$ of indices. **Linear programming** is the study of such problems and of the methods that solve them.
 :::
 
 The feasible set of a linear program is a polyhedron in the sense of @def:cvxs-polyhedron, since each equation is a pair of inequalities. It can be empty or unbounded. The optimal value $p^*$ is defined as in Chapter 3. It is $+\infty$ if the feasible set is empty, and $-\infty$ for a minimization if the cost has no lower bound on the feasible set. In these two cases the problem is called infeasible and unbounded.
 
 ## Three examples
 
-The diet problem @eq:lpsx-diet is a linear program with $n = 2$ variables and five inequalities. We write its variables as $x_1$, $x_2$ from now on. With $m$ nutrients and $n$ foods, let $a_{ij}$ be the amount of nutrient $i$ in a unit of food $j$, let $r_i$ be the demand for nutrient $i$, and let $c_j$ be the price of food $j$. The cheapest diet solves
+The diet problem @eq:lpsx-diet is a linear program with $n = 2$ variables and five inequalities. We write its variables as $x_1$, $x_2$ from now on. With $m$ nutrients and $n$ foods, let $a_{ij}$ be the amount of nutrient $i$ in a unit of food $j$. Let $r_i$ be the demand for nutrient $i$, and let $c_j$ be the price of food $j$. The cheapest diet solves
 $$ \text{minimize } \langle c, x \rangle \quad \text{subject to} \quad Ax \ge r , \quad x \ge 0 . $$
 The inequalities between vectors hold entry by entry.
 
@@ -66,7 +66,7 @@ From now on we assume that the rows of $A$ are linearly independent, so that $A$
 
 A linear program is a convex problem in the sense of @def:kkt-convex-problem, since a linear function is convex and the feasible set is a polyhedron. So every local minimizer is global (@prop:kkt-local-global). The constraints are linear, so the KKT conditions hold at each minimizer with no constraint qualification, by the argument of @sec:kkt-worked. For the standard form they say that some $y \in \mathbb{R}^m$ has
 $$ c - A^{\mathsf T} y \ge 0 \quad \text{and} \quad x_j (c - A^{\mathsf T} y)_j = 0 \ \text{for all } j . $$
-Here $y = -\nu$ for the multipliers $\nu$ of the equations, and $c - A^{\mathsf T} y$ is the vector $\lambda$ of multipliers of $x \ge 0$. The vector $y$ is a feasible point of the dual @eq:ldual-lp-dual of Chapter 4. @sec:lpsx-duality proves these facts again in the language of linear programs, and the simplex method computes $x$ and $y$ together.
+Here $y = -\nu$ for the multipliers $\nu$ of the equations $Ax - b = 0$, and $c - A^{\mathsf T} y$ is the vector $\lambda$ of multipliers of $x \ge 0$. The vector $y$ is a feasible point of the dual @eq:ldual-lp-dual of Chapter 4. @sec:lpsx-duality proves these facts again in the language of linear programs, and the simplex method computes $x$ and $y$ together.
 
 Two things are special about linear programs. First, the optimal value is attained whenever it is finite (@thm:lpsx-fundamental), while $\inf_{x > 0} 1/x = 0$ is not attained. Second, an optimal point can always be found among finitely many points, the corners of $P$. The next section proves both.
 

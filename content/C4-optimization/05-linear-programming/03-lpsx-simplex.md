@@ -69,7 +69,7 @@ $$ \begin{array}{c|c} A_B^{-1} A & A_B^{-1} b \\ \hline \bar c^{\mathsf T} & -\l
 Row $i$ of the top part belongs to the basic variable $x_{B(i)}$, and its last entry is the value of $x_{B(i)}$. The bottom row holds the reduced costs and, in its last place, minus the cost of $x$.
 :::
 
-The column $j$ of the top part is $A_B^{-1} A_j$, so the column $s$ is the vector $d$ of the ratio test, and the basic columns form an identity matrix. A pivot on the entry $(r, s)$ is one step of Gauss-Jordan elimination: divide row $r$ by $d_r$, and subtract multiples of it from the other rows, the bottom row included, to make the other entries of column $s$ zero.
+The column $j$ of the top part is $A_B^{-1} A_j$, so the column $s$ is the vector $d$ of the ratio test, and the basic columns form an identity matrix. A pivot on the entry $(r, s)$ is one step of Gauss-Jordan elimination. It divides row $r$ by $d_r$ and subtracts multiples of it from the other rows, the bottom row included, to make the other entries of column $s$ zero.
 
 ::: proposition prop:lpsx-pivot (A pivot gives the next tableau)
 Let $B'$ be the basis of @prop:lpsx-ratio-test. The pivot on the entry $(r, s)$ turns the tableau of $B$ into the tableau of $B'$.
@@ -154,7 +154,7 @@ return r
 
 Start from the basis $x_1, s_1, s_2$ of the corner $(6, 0)$. Its tableau, with the columns $x_1, x_2, s_1, s_2, s_3$, is
 $$ \begin{array}{c|ccccc|c} & x_1 & x_2 & s_1 & s_2 & s_3 & \\ \hline x_1 & 1 & 3 & 0 & 0 & -1 & 6 \\ s_1 & 0 & 5 & 1 & 0 & -2 & 8 \\ s_2 & 0 & 2 & 0 & 1 & -1 & 3 \\ \hline & 0 & -7 & 0 & 0 & 3 & -18 \end{array} $$
-The reduced cost of $x_2$ is $-7$: each unit of the second food lowers the cost by $7$, when the first food and the two surplus amounts adjust to keep the equations and the third demand stays met exactly. So $x_2$ enters. The ratios in its column are $6/3 = 2$, $8/5$ and $3/2$. The smallest is $\frac32$, in the row of $s_2$, so $s_2$ leaves, and the second demand becomes exact. The pivot gives the corner $(\frac32, \frac32)$ with the cost $18 - 7 \cdot \frac32 = \frac{15}2$. In the new tableau only $s_3$ has a negative reduced cost, $-\frac12$. Its ratios are $3$ and $1$, so $s_1$ leaves, and the walk ends at $(1, 2)$ with the cost $7$. The last bottom row is $(0, 0, 1, 1, 0 \mid -7)$, with no negative entry. @fig:lpsx-tableau shows the three tableaux.
+The reduced cost of $x_2$ is $-7$: each unit of the second food lowers the cost by $7$, while $x_1$, $s_1$ and $s_2$ adjust to keep the equations and $s_3$ stays $0$. So $x_2$ enters. The ratios in its column are $6/3 = 2$, $8/5$ and $3/2$. The smallest is $\frac32$, in the row of $s_2$, so $s_2$ leaves, and the second demand becomes exact. The pivot gives the corner $(\frac32, \frac32)$ with the cost $18 - 7 \cdot \frac32 = \frac{15}2$. In the new tableau only $s_3$ has a negative reduced cost, $-\frac12$. Its ratios are $3$ and $1$, so $s_1$ leaves, and the walk ends at $(1, 2)$ with the cost $7$. The last bottom row is $(0, 0, 1, 1, 0 \mid -7)$, with no negative entry. @fig:lpsx-tableau shows the three tableaux.
 
 ::: figure fig:lpsx-tableau {fig=c4-lpsx-tableau width=0.95}
 The three tableaux of the diet problem, from the corner $(6, 0)$ of cost $18$ through $(\frac32, \frac32)$ of cost $\frac{15}2$ to $(1, 2)$ of cost $7$. Each tableau has a row for each basic variable and the row of reduced costs at the bottom. The pivot entries are boxed: $2$ in the column of $x_2$ and $\frac12$ in the column of $s_3$. The last bottom row has no negative entry, so the last basis is optimal.
@@ -178,7 +178,7 @@ Suppose that every basic feasible solution of @eq:lpsx-standard has $x_B > 0$. T
 At each pivot $x_{B(r)} > 0$ and $d_r > 0$, so $\theta^* > 0$, and by @prop:lpsx-ratio-test the cost falls strictly. A basis determines its point and its cost, so no basis appears twice. There are at most $\binom{n}{m}$ bases, so the method stops after at most $\binom{n}{m}$ pivots. It stops in step 1, where @prop:lpsx-optimality-test applies, or in step 3, where @prop:lpsx-unbounded applies.
 :::
 
-The bound $\binom{n}{m}$ is far above what happens in practice. On the diet problem the method takes $2$ of the $10$ bases, and @sec:lpsx-applications counts the pivots on larger problems.
+The bound $\binom{n}{m}$ is far above what happens in practice. On the diet problem the method makes $2$ pivots and visits $3$ of the $10$ bases, and @sec:lpsx-applications counts the pivots on larger problems.
 
 ::: check chk:lpsx-simplex
 In the first diet tableau, suppose that the price of the second food were $5$ in place of $2$. Compute the reduced cost of $x_2$ at the corner $(6, 0)$. Which variable enters now?

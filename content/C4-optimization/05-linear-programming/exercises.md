@@ -56,7 +56,7 @@ Deduce Farkas's lemma (@thm:cvxs-farkas) from @prop:lpsx-four-cases, applied to 
 :::
 
 ::: exercise exr:lpsx-bland-reverse {level=3}
-Change Bland's rule to choose the largest index in both places: the entering variable with the largest index among those with $\bar c_s < 0$, and on a tie in the ratio test the basic variable with the largest index. Prove that the simplex method with this rule never cycles.
+Change Bland's rule to choose the largest index in both places. The entering variable is the one with the largest index among those with $\bar c_s < 0$. On a tie in the ratio test, the leaving variable is the basic variable with the largest index. Prove that the simplex method with this rule never cycles.
 :::
 
 ::: exercise exr:lpsx-kantorovich {level=4 source=kantorovich1939}
@@ -76,7 +76,7 @@ F. Hitchcock stated the transportation problem in 1941 and gave a method for it.
 :::
 
 ::: exercise exr:lpsx-random-pivots {level=2 compute=true}
-Solve random problems "maximize $\langle c, x \rangle$ subject to $Ax \le b$, $x \ge 0$" with $m$ rows and $m$ columns by the simplex method with Bland's rule and with Dantzig's rule, in exact rational arithmetic, with the entries of $A$ from $1$ to $9$, of $b$ from $10$ to $99$ and of $c$ from $1$ to $9$. For $m = 20$ count the pivots on $20$ problems, and plot the mean count against $m$ for $m = 5, 10, \dots, 40$. Compare with @fig:lpsx-pivots and with $\binom{2m}{m}$.
+Solve random problems "maximize $\langle c, x \rangle$ subject to $Ax \le b$, $x \ge 0$" with $m$ rows and $m$ columns by the simplex method in exact rational arithmetic, with Bland's rule and with Dantzig's rule. Take the entries of $A$ from $1$ to $9$, of $b$ from $10$ to $99$ and of $c$ from $1$ to $9$. For $m = 20$ count the pivots on $20$ problems, and plot the mean count against $m$ for $m = 5, 10, \dots, 40$. Compare with @fig:lpsx-pivots and with $\binom{2m}{m}$.
 :::
 
 ::: exercise exr:lpsx-klee-minty-compute {level=2 compute=true}

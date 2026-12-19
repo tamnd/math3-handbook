@@ -12,7 +12,7 @@ V. Klee and G. Minty showed in 1972 that Dantzig's rule can take $2^n - 1$ pivot
 
 ## Where it goes
 
-Chapter 9 builds interior point methods for linear programs, which follow a central path inside the polyhedron and take a number of steps bounded by a polynomial. It also extends the duality of this chapter to semidefinite programs, where the variable is a positive semidefinite matrix. The volume C7 treats max-flow and min-cut as a pair of dual linear programs, and the volume C3 gives the sparse factorizations that the revised simplex method needs.
+Chapter 9 builds interior point methods for linear programs, which follow a central path inside the polyhedron and take a count of steps bounded by a polynomial in the size of the data. It also extends the duality of this chapter to semidefinite programs, where the variable is a positive semidefinite matrix. The volume C7 treats max-flow and min-cut as a pair of dual linear programs, and the volume C3 gives the sparse factorizations that the revised simplex method needs.
 
 ## Other books
 

@@ -277,8 +277,8 @@ func TestRandomPivots(t *testing.T) {
 		}
 		most = max(most, tab.Pivots)
 	}
-	if most > 100 {
-		t.Errorf("most pivots %d", most)
+	if most != 26 {
+		t.Errorf("most pivots %d, want 26", most)
 	}
 	t.Logf("most pivots on 20 x 40: %d", most)
 }

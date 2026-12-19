@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.63pt" height="150.75pt" viewBox="0 0 297.63 150.75">
-<!-- figure c4-lpsx-pivots from figs/C4/c4-lpsx-pivots.py, function pivots; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-pivots", "source": "figs/C4/c4-lpsx-pivots.py", "function": "pivots", "labels": [], "sha256": "13f7a28b9579607dc40e4eff32e3cca13f8e108953ecf8c4de4d4d856ec34bee", "alt": "Mean pivot counts of the simplex method on random problems with m rows and 2m columns, for m from 5 to 40. The accent points of Dantzig's rule stay below about 10; the black points of Bland's rule rise to about 25. Both grow slowly and roughly in proportion to m."}</metadata>
+<!-- figure c4-lpsx-pivots from figs/C4/c4-lpsx-pivots.py, function pivots; fig:lpsx-pivots -->
+<metadata id="m3-figure">{"name": "c4-lpsx-pivots", "source": "figs/C4/c4-lpsx-pivots.py", "function": "pivots", "labels": ["fig:lpsx-pivots"], "sha256": "0b7b5bfcdc77ff8449dc1eb8a25708a907920f8cebef4bf2d618fcf1e7319c22", "alt": "Mean pivot counts of the simplex method on random problems with m rows and 2m columns, for m from 5 to 40. The accent points of Dantzig's rule stay below about 10; the black points of Bland's rule rise to about 23. Both grow slowly and roughly in proportion to m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
