@@ -39,7 +39,7 @@ assert np.allclose(NS[8], -NS[0], atol=1e-8)
 assert all(NS[k] @ NS[k + 1] > 0.3 for k in range(8))
 BAND = grid(mob, 0, 2 * math.pi, -0.5, 0.5, 56, 3)
 SPH = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 24, 12)
-SPTS = [sphere(u, v) for u, v in [(-0.4, 0.3), (0.5, 0.55), (-1.1, -0.3), (0.3, -0.5), (-0.2, 1.1)]]
+SPTS = [sphere(u, v) for u, v in [(-0.75, 0.45), (0.5, 0.55), (-1.1, -0.3), (0.3, -0.5), (-0.2, 1.1)]]
 C0 = sphere(-0.3, -0.05)
 E1, E2 = tangent_frame(C0)
 CIRC = [C0 + 0.28 * (math.cos(t) * E1 + math.sin(t) * E2) for t in np.linspace(0.2, 1.85 * math.pi, 40)]

@@ -75,7 +75,7 @@ The square $Q = [0, 1]^2$ is a manifold with corners. Let $\omega = P \, dx + Q_
 :::
 
 ::: exercise exr:stk-lie-orientable {level=3}
-Let $G$ be a Lie group of dimension $n$, and let $E_1, \dots, E_n$ be vector fields with $E_i(gh) = d(L_g)_h E_i(h)$ for the left translations $L_g$, which form a basis at the identity.
+Let $G$ be a Lie group of dimension $n$, and let $E_1, \dots, E_n$ be smooth vector fields with $E_i(gh) = d(L_g)_h E_i(h)$ for the left translations $L_g$, which form a basis at the identity.
 
 1. Show that $E_1(g), \dots, E_n(g)$ is a basis of $T_gG$ for each $g$.
 2. Use the dual frame to build a volume form, and conclude that $G$ is orientable.
@@ -103,11 +103,11 @@ Katz traces the history of Stokes's theorem from Green and Ostrogradsky to Carta
 
 1. Stokes set the theorem as question 8 of the Smith's Prize examination of February 1854 [@stokes1905]. Write the statement of the question in the language of @prop:stk-classical-stokes.
 2. The theorem appeared first in a letter from Thomson to Stokes in 1850. Which hypotheses on the surface and its edge did the classical statements leave implicit, and which of them does @thm:stk-stokes make explicit?
-3. Ostrogradsky presented the divergence theorem in Paris in 1826 and 1827, and published it in 1831 [@ostrogradsky1831]. Write his formula in the dictionary of @lem:stk-dictionary.
+3. Ostrogradsky presented the divergence theorem in Paris in 1826 and 1827, and published it in 1831 in a paper on the flow of heat [@ostrogradsky1831]. Write his formula in the dictionary of @lem:stk-dictionary.
 :::
 
 ::: exercise exr:stk-samelson1969 {level=4 source=samelson1969}
-Samelson's note proves that a compact hypersurface of $\mathbb{R}^n$ is orientable [@samelson1969].
+Samelson's note proves that each hypersurface of $\mathbb{R}^n$ that is a closed subset is orientable [@samelson1969]. The chapter proves the compact case by his idea.
 
 1. Which step of the proof of @thm:stk-compact-hypersurface uses compactness? For a hypersurface that is a closed subset of $\mathbb{R}^n$ but not compact, show how a continuous positive function $s_0(p)$ can replace the constant $s_0$ in that step.
 2. Show that the open Möbius band of N2, which is a hypersurface of $\mathbb{R}^3$, is not a closed subset of $\mathbb{R}^3$.

@@ -59,7 +59,7 @@ where $\mathbf{T}$ is the unit tangent of the boundary orientation: $\mathbf{N} 
 Apply @thm:stk-stokes to $\iota^*\omega_{\mathbf{F}}$ on $S$, with $d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}}$, and use @lem:stk-dictionary on both sides. At $p \in \partial S$, let $\mathbf{n}$ be the outward vector of $S$, tangent to $S$. Then $\mathbf{T}$ is positive if $(\mathbf{n}, \mathbf{T})$ is positive in $T_pS$, that is, $\det(\mathbf{N}, \mathbf{n}, \mathbf{T}) > 0$, so $\mathbf{T} = \mathbf{N} \times \mathbf{n}$. Then $\mathbf{N} \times \mathbf{T} = -\mathbf{n}$ points into $S$.
 :::
 
-This is @thm:stokes-surface of N2, the right-hand rule: walk along $\partial S$ with the head along $\mathbf{N}$, and $S$ lies on the left. The four theorems of vector calculus, with the fundamental theorem for line integrals of gradients, are one theorem about forms.
+This is @thm:stokes-surface of N2, the right-hand rule: walk along $\partial S$ with the head along $\mathbf{N}$, and $S$ lies on the left. The theorems of Green, Gauss and Stokes and the fundamental theorem for line integrals of gradients are one theorem about forms.
 
 ## Both sides by computer
 
@@ -89,7 +89,7 @@ func HemisphereStokes(F PolyField, m, n int) (lhs, rhs float64) {
 }
 ```
 
-For three random fields with coefficients of degree at most $4$, the two sides agree to $10^{-10}$ on all three domains, and also on the torus with a disc removed (@exr:stk-compute). For the field $(-y, x, 0)$ on the hemisphere both sides are $2\pi$.
+For three random fields with polynomial components of degree at most $4$, the two sides agree to $10^{-10}$ on all three domains, and also on the torus with a disc removed (@exr:stk-compute). For the field $(-y, x, 0)$ on the hemisphere both sides are $2\pi$.
 
 ::: check chk:stk-classical
 1. Use @prop:stk-gauss to find the flux of $\mathbf{F} = (x, y, z)$ through the unit sphere.

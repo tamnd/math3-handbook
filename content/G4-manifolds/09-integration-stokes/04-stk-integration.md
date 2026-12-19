@@ -15,8 +15,8 @@ with $+$ if $\det dG > 0$ on $U'$ and $-$ if $\det dG < 0$ on $U'$. The integral
 ::: definition def:stk-integral (Integral of a form)
 Let $M$ be an oriented manifold of dimension $n$, with or without boundary, and let $\omega$ be an $n$-form on $M$ with compact support.
 
-1. If $\operatorname{supp} \omega$ lies in the domain $U$ of a positive chart $x$, then $\int_M \omega = \int_{x(U)} (x^{-1})^*\omega$.
-2. In general, take an oriented atlas $\{(U_\alpha, x_\alpha)\}$ and a partition of unity $\{\rho_\alpha\}$ with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$, and put
+1. If $\operatorname{supp} \omega$ lies in the domain $U$ of a chart $x$ that is positive or negative, with the sign $\epsilon = \pm 1$, then $\int_M \omega = \epsilon \int_{x(U)} (x^{-1})^*\omega$.
+2. In general, take an atlas $\{(U_\alpha, x_\alpha)\}$ of charts that are positive or negative and a partition of unity $\{\rho_\alpha\}$ with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$, and put
 $$ \int_M \omega = \sum_\alpha \int_M \rho_\alpha \, \omega . $$ {#eq:stk-integral-sum}
 
 This number is the **integral of a differential form** $\omega$ over $M$. For $n = 0$, $\int_M f$ is the sum of $\pm f(p)$ over the points, with their signs.
@@ -25,15 +25,15 @@ This number is the **integral of a differential form** $\omega$ over $M$. For $n
 The sum in @eq:stk-integral-sum is finite: the compact set $\operatorname{supp} \omega$ meets only finitely many of the supports of the $\rho_\alpha$, since they form a locally finite family. Each term is an integral in one chart, by part 1. @fig:stk-partition-integral shows the sum for the area form of $S^2$ and two stereographic charts.
 
 ::: theorem thm:stk-integral-well-defined (The integral is well defined)
-The integral of @def:stk-integral does not depend on the choice of the charts and of the partition of unity. It is linear in $\omega$, and $\int_{-M} \omega = -\int_M \omega$. If $F \colon N \to M$ is a diffeomorphism that preserves the orientation, then $\int_N F^*\omega = \int_M \omega$. If $\omega$ is a nonnegative multiple of a positive volume form, then $\int_M \omega \ge 0$.
+The integral of @def:stk-integral does not depend on the choice of the charts and of the partition of unity. It is linear in $\omega$, and $\int_{-M} \omega = -\int_M \omega$. If $F \colon N \to M$ is a diffeomorphism that preserves the orientation, then $\int_N F^*\omega = \int_M \omega$. If $\omega$ is a nonnegative multiple of a positive volume form, then $\int_M \omega \ge 0$, and $\int_M \omega > 0$ if the multiple is positive at some point.
 :::
 
 ::: proof
-In part 1 of the definition, let $y$ be a second positive chart on $V \supseteq \operatorname{supp} \omega$. The transition $G = x \circ y^{-1}$ has $\det dG > 0$, and $(y^{-1})^*\omega = G^*(x^{-1})^*\omega$ on $y(U \cap V)$. Both forms have their support in the images of $U \cap V$, so @eq:stk-change-sign with the sign $+$ gives the same number.
+In part 1 of the definition, let $y$ be a second chart on $V \supseteq \operatorname{supp} \omega$, with the sign $\epsilon'$. The transition $G = x \circ y^{-1}$ has $\det dG$ of the sign $\epsilon \epsilon'$, and $(y^{-1})^*\omega = G^*(x^{-1})^*\omega$ on $y(U \cap V)$. Both forms have their support in the images of $U \cap V$, so @eq:stk-change-sign with the sign $\epsilon \epsilon'$ gives $\epsilon' \int (y^{-1})^*\omega = \epsilon \int (x^{-1})^*\omega$.
 
-Let $\{\sigma_\beta\}$ be a second partition of unity for a second oriented atlas. Each product $\rho_\alpha \sigma_\beta \omega$ has compact support in one chart of each atlas, and only finitely many are not $0$. By part 1 and linearity in one chart,
+Let $\{\sigma_\beta\}$ be a second partition of unity for a second such atlas. Each product $\rho_\alpha \sigma_\beta \omega$ has compact support in one chart of each atlas, and only finitely many are not $0$. By part 1 and linearity in one chart,
 $$ \sum_\alpha \int_M \rho_\alpha \omega = \sum_\alpha \sum_\beta \int_M \rho_\alpha \sigma_\beta \omega = \sum_\beta \int_M \sigma_\beta \omega . $$
-Linearity follows from the linearity in each chart. A positive chart of $M$ becomes a negative chart of $-M$, and changing the sign of its first coordinate changes the sign of each chart integral. If $F$ preserves the orientation, then $x \circ F$ is a positive chart of $N$ for each positive chart $x$ of $M$, and $F^*$ of the partition $\rho_\alpha$ is a partition for these charts. The integrals in the charts $x \circ F$ of $F^*(\rho_\alpha \omega)$ and in $x$ of $\rho_\alpha \omega$ are the same integral. Last, in a positive chart a nonnegative multiple of a positive volume form has a coefficient $f \ge 0$.
+Linearity follows from the linearity in each chart. A positive chart of $M$ is a negative chart of $-M$, and the reverse, so each sign $\epsilon$ changes, and so does each term. If $F$ preserves the orientation, then $x \circ F$ is a chart of $N$ with the same sign as $x$, for each chart $x$ of $M$. The functions $\rho_\alpha \circ F$ form a partition of unity for these charts. The integrals in the charts $x \circ F$ of $F^*(\rho_\alpha \omega)$ and in $x$ of $\rho_\alpha \omega$ are the same integral. Last, in a chart with the sign $\epsilon$, a nonnegative multiple of a positive volume form has a coefficient $f$ with $\epsilon f \ge 0$. If the multiple is positive at $p$, take $\alpha$ with $\rho_\alpha(p) > 0$. The term of $\rho_\alpha \omega$ integrates a continuous function $\epsilon \rho_\alpha f \ge 0$ that is positive on an open set, so the term is positive.
 :::
 
 ## Sets of measure zero

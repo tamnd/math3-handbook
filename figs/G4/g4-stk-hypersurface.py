@@ -82,7 +82,7 @@ def hypersurface(a, b):
     s.dot(X3, r=0.045, color="ink", bias=2.1)
     s.draw()
     a.label(X3, "x", pos="right", gap=2.5, size="footnotesize")
-    b.view(-1.8, 1.8, -1.8, 1.8)
+    b.view(-1.8, 1.8, -1.8, 2.15)
     b.region(PROF, color="muted")
     b.path(PROF, color="ink", width=0.8, closed=True)
     for x, d, cs, t in ((XO, DO, CO, 3.3), (XI, DI1, CI1, 1.2), (XI, DI3, CI3, 2.5)):

@@ -17,11 +17,11 @@ A manifold $M$ of dimension $n \ge 1$, with or without boundary, is orientable i
 :::
 
 ::: proof
-Let $\mu$ be a volume form. At each $p$, choose the orientation of $T_pM$ whose positive bases have $\mu_p > 0$. Let $(U, x)$ be a chart with $U$ connected. Then $f = \mu(\partial_1, \dots, \partial_n)$ has no zero on $U$, so it has one sign. If $f < 0$, change the sign of $x^1$. Then the chart is positive, so the pointwise orientation is continuous. Each other orientation for which $\mu$ is positive equals this one at each point. If $\nu$ is a second volume form, then $\nu = g \mu$ for the smooth function $g = \nu(\partial_1, \dots, \partial_n) / f$, and $\nu$ is positive for the same orientation exactly when $g > 0$.
+Let $\mu$ be a volume form. At each $p$, choose the orientation of $T_pM$ whose positive bases have $\mu_p > 0$. Let $(U, x)$ be a chart with $U$ connected. Then $f = \mu(\partial_1, \dots, \partial_n)$ has no zero on $U$, so it has one sign. So the chart is positive if $f > 0$ and negative if $f < 0$, and the pointwise orientation is continuous. Each other orientation for which $\mu$ is positive equals this one at each point. If $\nu$ is a second volume form, then $\nu = g \mu$ for the smooth function $g = \nu(\partial_1, \dots, \partial_n) / f$, and $\nu$ is positive for the same orientation exactly when $g > 0$.
 
-Conversely, let $\{(U_\alpha, x_\alpha)\}$ be an oriented atlas, and let $\{\rho_\alpha\}$ be a partition of unity with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$ (@thm:pou-partition-exists). Put
-$$ \mu = \sum_\alpha \rho_\alpha \, dx_\alpha^1 \wedge \dots \wedge dx_\alpha^n , $$ {#eq:stk-volume-glue}
-where each term is extended by $0$ outside $U_\alpha$. The sum is locally finite, so $\mu$ is smooth. Let $(v_1, \dots, v_n)$ be a positive basis of $T_pM$. Each term gives $\rho_\alpha(p) \det(dx_\alpha^i(v_j)) \ge 0$, and the terms with $\rho_\alpha(p) > 0$ give a positive value. At least one such term exists, since the $\rho_\alpha(p)$ add up to $1$. So $\mu_p(v_1, \dots, v_n) > 0$, and $\mu$ is a volume form.
+Conversely, let $M$ be oriented. Cover $M$ by charts $(U_\alpha, x_\alpha)$ with connected domains, each positive or negative, with the sign $\epsilon_\alpha = \pm 1$, and let $\{\rho_\alpha\}$ be a partition of unity with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$ (@thm:pou-partition-exists). Put
+$$ \mu = \sum_\alpha \epsilon_\alpha \rho_\alpha \, dx_\alpha^1 \wedge \dots \wedge dx_\alpha^n , $$ {#eq:stk-volume-glue}
+where each term is extended by $0$ outside $U_\alpha$. The sum is locally finite, so $\mu$ is smooth. Let $(v_1, \dots, v_n)$ be a positive basis of $T_pM$. Each term gives $\epsilon_\alpha \rho_\alpha(p) \det(dx_\alpha^i(v_j)) \ge 0$, and the terms with $\rho_\alpha(p) > 0$ give a positive value. At least one such term exists, since the $\rho_\alpha(p)$ add up to $1$. So $\mu_p(v_1, \dots, v_n) > 0$, and $\mu$ is a volume form.
 :::
 
 The torus $T^2$ has the volume form $d\theta \wedge d\varphi$ of its angle charts. The open Möbius band has no volume form, by @prop:stk-mobius.

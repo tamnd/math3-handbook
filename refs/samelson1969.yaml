@@ -8,4 +8,4 @@ year: 1969
 pages: 301-302
 doi: 10.1090/S0002-9939-1969-0245026-9
 open: true
-note: A two-page note that proves that a compact hypersurface of R^n is orientable.
+note: A two-page note that proves that each hypersurface of R^n that is a closed subset is orientable.

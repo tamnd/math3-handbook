@@ -106,7 +106,7 @@ The antipodal map of $S^1$ is the rotation by $\pi$, which preserves the orienta
 
 ::: solution exr:stk-lie-orientable
 1. $L_g$ is a diffeomorphism with the inverse $L_{g^{-1}}$, so $d(L_g)_e$ is an isomorphism, and $E_i(g) = d(L_g)_e E_i(e)$ is a basis.
-2. In a chart the components of $E_1, \dots, E_n$ form a smooth matrix that is invertible at each point. The rows of its inverse give smooth $1$-forms $\theta^i$ with $\theta^i(E_j) = \delta^i_j$. Then $\mu = \theta^1 \wedge \dots \wedge \theta^n$ has $\mu(E_1, \dots, E_n) = 1$, so it is a volume form, and $G$ is orientable by @thm:stk-volume-form-orientable.
+2. In a chart the components of the smooth fields $E_1, \dots, E_n$ form a smooth matrix that is invertible at each point. The rows of its inverse give smooth $1$-forms $\theta^i$ with $\theta^i(E_j) = \delta^i_j$. Then $\mu = \theta^1 \wedge \dots \wedge \theta^n$ has $\mu(E_1, \dots, E_n) = 1$, so it is a volume form, and $G$ is orientable by @thm:stk-volume-form-orientable.
 3. $SO(3)$ is a Lie group, so it is orientable. @thm:smf-so3 and @prop:smf-so3-ball identify it with $\mathbb{R}P^3$, which is orientable by @prop:stk-projective since $3$ is odd.
 :::
 
@@ -136,9 +136,9 @@ The antipodal map of $S^1$ is the rotation by $\pi$, which preserves the orienta
 
 ::: solution exr:stk-compute
 1. $\operatorname{div} \mathbf{F} = 3x^2$, and $\iiint_{|x| \le 1} 3x^2 \, dV = \int_0^1 r^2 \cdot 4\pi r^2 \, dr = \frac{4\pi}{5}$. `SphereIntegral` gives this value to rounding error, as `TestSphereExact` checks.
-2. The integrands in the charts are smooth, so the error of the Gauss-Legendre rule falls fast with the number of nodes, and the largest difference is small. `TestStokesRandom` checks the four domains with the tolerance $10^{-9}$.
-3. The angle chart is positive, and the hole lies outside the surface, so its boundary circle runs clockwise in the $(u, v)$ plane, as the inner circle of @exr:stk-annulus does. So the code takes minus the counterclockwise integral. The sum of the two sides over the hole and over its complement is $\int_T d\omega = 0$.
-4. The error falls fast as the number of nodes grows, until it reaches the error of the finite differences in `SO3Density`, near $10^{-9}$. `TestSO3` checks the value to $10^{-8}$.
+2. For $20$ random fields of degree at most $4$ (seed $1$), with $8$ panels of $12$ nodes, the largest difference is about $1.5 \times 10^{-14}$. The integrands in the charts are smooth, so the error of the Gauss-Legendre rule falls fast with the number of nodes.
+3. The angle chart is positive, and the surface lies outside the removed disc in the chart. So the outward vector at the circle points into the disc, and the circle runs clockwise, as the inner circle of @exr:stk-annulus does. So the code takes minus the counterclockwise integral. The sum of the two sides over the hole and over its complement is $\int_T d\omega = 0$.
+4. The error is $-7.2$ with $1$ panel of $2$ nodes, $-1.8 \times 10^{-3}$ with $4$ nodes and $-6.6 \times 10^{-8}$ with $6$ nodes. From $2$ panels of $6$ nodes on it stays near $-7.6 \times 10^{-9}$ ($3.4 \times 10^{-11}$ relative), the error of the finite differences in `SO3Density`. `TestSO3` checks the density at one point only, and the volume to $10^{-8}$.
 :::
 
 ::: solution exr:stk-lean

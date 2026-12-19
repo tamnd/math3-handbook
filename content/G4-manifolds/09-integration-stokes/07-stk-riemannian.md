@@ -52,7 +52,7 @@ The boundary circle $z = c$ has the length $2\pi\sqrt{1 - c^2}$. The outward nor
 :::
 
 ::: figure fig:stk-divergence {fig=g4-stk-divergence width=1.0}
-The divergence theorem on a cap of $S^2$. (a) The field $\operatorname{grad} z$ on the sphere, which flows from the south pole to the north pole, with the cap $z \ge 0.3$ shaded and its boundary circle. (b) The function $\operatorname{div} Y = -2z$ along a meridian, against $z$. (c) The two sides of @eq:stk-divergence-theorem as functions of $c$: the integral of $-2z$ over the cap and the flux through its edge, the same curve $-2\pi(1 - c^2)$.
+The divergence theorem on a cap of $S^2$. (a) The field $\operatorname{grad} z$ on the sphere, which flows from the south pole to the north pole, with the cap $z \ge 0.3$ shaded and its boundary circle. (b) The function $\operatorname{div} Y = -2z$ along a meridian, against $z$. (c) The two sides of @eq:stk-divergence-theorem as functions of $c$: the integral of $-2z$ over the cap as a curve and the flux through its edge as dots, both on $-2\pi(1 - c^2)$.
 :::
 
 The field flows into the cap through its edge and is compressed there, since the divergence is negative where $z > 0$. On the whole sphere, which has no boundary, $\int_{S^2} (-2z) \, dA = 0$, as the theorem requires.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.95pt" height="114.78pt" viewBox="0 0 377.95 114.78">
 <!-- figure g4-stk-opening from figs/G4/g4-stk-opening.py, function opening; fig:stk-opening -->
-<metadata id="m3-figure">{"name": "g4-stk-opening", "source": "figs/G4/g4-stk-opening.py", "function": "opening", "labels": ["fig:stk-opening"], "sha256": "78f327d373218f7563f7ee7723261f71ba14d9b958f875c66c9a1b74efa79816", "alt": "Three panels. On the left, a Moebius band with arrows standing on its central circle; after one trip around, the arrow points the opposite way. In the middle, a sphere with outward arrows and a small circular arrow on its front. On the right, a disc whose edge carries a counterclockwise arrow, with an outward arrow and a tangent arrow at one point of the edge."}</metadata>
+<metadata id="m3-figure">{"name": "g4-stk-opening", "source": "figs/G4/g4-stk-opening.py", "function": "opening", "labels": ["fig:stk-opening"], "sha256": "6ae40dc6e4a87b4b77dad60284f86a88132e2a7fd2d572e8a3ae8816059f8cf0", "alt": "Three panels. On the left, a Moebius band with arrows standing on its central circle; after one trip around, the arrow points the opposite way. In the middle, a sphere with outward arrows and a small circular arrow on its front. On the right, a disc whose edge carries a counterclockwise arrow, with an outward arrow and a tangent arrow at one point of the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -709,8 +709,8 @@
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.066, 0.996, 0.996, 0.066, 196.859, 89.821)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 216.6 -17.72 L 221.91 -8.36 " transform="matrix(0.998, 0, 0, -0.998, -1.527, 2.553)"/>
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.493, -0.868, -0.868, -0.493, 219.042, 12.518)"/>
-<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 226.97 -50.66 L 235.63 -52.96 " transform="matrix(0.998, 0, 0, -0.998, -1.527, 2.553)"/>
-<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.964, 0.257, 0.257, -0.964, 231.849, 54.932)"/>
+<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 213.25 -47.77 L 215.78 -48.6 " transform="matrix(0.998, 0, 0, -0.998, -1.527, 2.553)"/>
+<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.947, 0.314, 0.314, -0.947, 212.069, 50.475)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="199.997" y="107.433"/>
 </g>

@@ -35,7 +35,7 @@ func TestStereoSigns(t *testing.T) {
 	if StereoSign(1) != -1 || StereoSign(-1) != 1 {
 		t.Fatalf("signs %v %v", StereoSign(1), StereoSign(-1))
 	}
-	// The area form in the north chart is -4/(1+u^2+v^2)^2 du^dv (eq:dfm-area-form-stereo).
+	// The area form in the north chart is -4/(1+u^2+v^2)^2 du^dv (eq:dfm-area-stereo).
 	u, v := 0.3, -0.7
 	p, pu, pv := Stereo(1, u, v)
 	D := 1 + u*u + v*v
