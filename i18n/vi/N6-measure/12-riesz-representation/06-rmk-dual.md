@@ -19,7 +19,7 @@ Với một độ đo Radon có dấu $\nu$ trên $X$, ánh xạ $\Lambda_\nu f 
 Ta chứng minh định lý cho các phiếm hàm dương, tức là những phiếm hàm có $\Lambda f \ge 0$ với $f \ge 0$. Một phiếm hàm dương trên $C_0(X)$ thì bị chặn, và độ đo của nó là một độ đo Radon hữu hạn $\mu$ với $\lVert \Lambda \rVert = \mu(X)$.
 
 ::: proof
-Cho $\Lambda$ dương trên $C_0(X)$. Giả sử $\Lambda f$ không bị chặn trên các hàm $f \ge 0$ với $\lVert f \rVert_X \le 1$. Khi đó có các hàm $f_n$ như vậy với $\Lambda f_n \ge 4^n$. Chuỗi $g = \sum_n 2^{-n} f_n$ hội tụ đều, nên $g \in C_0(X)$, và $g \ge 2^{-n} f_n$ cho $\Lambda g \ge 2^n$ với mọi $n$, điều này sai. Vậy $\Lambda f \le M$ với các $f$ này, và $|\Lambda f| \le \Lambda f^+ + \Lambda f^- \le 2M \lVert f \rVert_X$ với mọi $f$.
+Cho $\Lambda$ dương trên $C_0(X)$. Giả sử các giá trị $\Lambda f$ với $f \ge 0$ và $\lVert f \rVert_X \le 1$ không bị chặn. Khi đó có các hàm $f_n$ như vậy với $\Lambda f_n \ge 4^n$. Chuỗi $g = \sum_n 2^{-n} f_n$ hội tụ đều, nên $g \in C_0(X)$, và $g \ge 2^{-n} f_n$ cho $\Lambda g \ge 2^n$ với mọi $n$, điều này sai. Vậy $\Lambda f \le M$ với các $f$ này, và $|\Lambda f| \le \Lambda f^+ + \Lambda f^- \le 2M \lVert f \rVert_X$ với mọi $f$.
 
 Trên $C_c(X)$ phiếm hàm này dương, nên @thm:rmk-riesz cho một độ đo Radon $\mu$ với $\Lambda f = \int f \, d\mu$ với $f \in C_c(X)$. Khi đó $\mu(X) = \sup \{\Lambda f : f \prec X\} \le \lVert \Lambda \rVert$. Vậy $\mu$ hữu hạn, và $|\int f \, d\mu| \le \mu(X) \lVert f \rVert_X$ với $f \in C_0(X)$. Hai phiếm hàm bị chặn $\Lambda$ và $f \mapsto \int f \, d\mu$ bằng nhau trên tập trù mật $C_c(X)$, nên chúng bằng nhau trên $C_0(X)$, và $\lVert \Lambda \rVert \le \mu(X)$. Một độ đo thứ hai như vậy sẽ biểu diễn $\Lambda$ trên $C_c(X)$, nên nó bằng $\mu$ theo @thm:rmk-riesz.
 :::
@@ -62,10 +62,10 @@ for k := 1; k <= n; k++ {
 return s / float64(n)
 ```
 
-@fig:rmk-weak cho thấy các độ đo và các sai số. Với $f(x) = x^2$, với $L = 2$, sai số là $\frac1{2n} + \frac1{6n^2}$, khoảng một nửa cận. Với $f(x) = \sin \pi x$ nó gần $\pi/(6n^2)$, vì $f(0) = f(1)$ làm cho tổng bằng quy tắc hình thang.
+@fig:rmk-weak cho thấy các độ đo và các sai số. Với $f(x) = x^2$, ta có $L = 2$ và sai số là $\frac1{2n} + \frac1{6n^2}$, khoảng một nửa cận. Với $f(x) = \sin \pi x$ nó gần $\pi/(6n^2)$, vì $f(0) = f(1)$ làm cho tổng bằng quy tắc hình thang.
 
 ::: figure fig:rmk-weak {fig=n6-rmk-weak width=0.95}
-Bên trái: các độ đo $\mu_4$, $\mu_8$ và $\mu_{16}$ của @prop:rmk-riemann-sums, vẽ thành các cọc tại các điểm $k/n$. Bên phải: các sai số $|\int f \, d\mu_n - \int_0^1 f \, dx|$ với $n = 4, 8, \dots, 1024$ trên các trục lôgarit, với $x^2$ và $\sin \pi x$, cùng các đường chấm $\frac1{2n}$ và $\pi/(6n^2)$.
+Bên trái: các độ đo $\mu_4$, $\mu_8$ và $\mu_{16}$ của @prop:rmk-riemann-sums, vẽ thành các vạch đứng tại các điểm $k/n$. Bên phải: các sai số $|\int f \, d\mu_n - \int_0^1 f \, dx|$ với $n = 4, 8, \dots, 1024$ trên các trục lôgarit, với $x^2$ và $\sin \pi x$, cùng các đường chấm $\frac1{2n}$ và $\pi/(6n^2)$.
 :::
 
 Hội tụ yếu không cho hội tụ trên mọi tập Borel. Mỗi $\mu_n$ tập trung trên các điểm hữu tỉ, nên $\mu_n(\mathbb{Q} \cap [0, 1]) = 1$ với mọi $n$, trong khi giới hạn cho tập này độ đo $0$.

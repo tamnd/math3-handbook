@@ -27,7 +27,7 @@ Cho $X$ là một không gian Hausdorff compact và $\Lambda$ là một phiếm 
 :::
 
 ::: exercise exr:rmk-haar-positive-reals {level=2}
-Cho $f \in C_c((0, \infty))$ và $c > 0$. Chứng tỏ rằng $\int_0^\infty f(cx) \, dx/x = \int_0^\infty f(x) \, dx/x$ bằng phép đổi biến $x = e^t$. Chứng tỏ rằng độ đo Lebesgue trên $(0, \infty)$ không phải là một độ đo Haar của nhóm $(0, \infty)$ với phép nhân.
+Cho $f \in C_c((0, \infty))$ và $c > 0$. Dùng phép đổi biến $x = e^t$, chứng tỏ rằng $\int_0^\infty f(cx) \, dx/x = \int_0^\infty f(x) \, dx/x$. Chứng tỏ rằng độ đo Lebesgue trên $(0, \infty)$ không phải là một độ đo Haar của nhóm $(0, \infty)$ với phép nhân.
 :::
 
 ::: exercise exr:rmk-weak-riemann {level=2}
@@ -67,7 +67,7 @@ Riesz đã viết các phiếm hàm trên $C[a, b]$ dưới dạng các tích ph
 :::
 
 ::: exercise exr:rmk-haar1933 {level=4 source=haar1933}
-Haar đã đếm các tịnh tiến. Với một tập compact $K \subseteq \mathbb{R}$ và $V_N = (0, 1/N)$, cho $(K : V_N)$ là số nhỏ nhất các tịnh tiến $x + V_N$ phủ $K$. Chứng tỏ rằng $([0, a] : V_N) = \lfloor aN \rfloor + 1$ với $a > 0$. Chứng tỏ rằng $(K : V_N)/([0, 1] : V_N) \to m(K)$ khi $K$ là hợp của hữu hạn khoảng đóng rời nhau.
+Haar đã đếm các bản tịnh tiến. Với một tập compact $K \subseteq \mathbb{R}$ và $V_N = (0, 1/N)$, cho $(K : V_N)$ là số nhỏ nhất các bản tịnh tiến $x + V_N$ phủ $K$. Chứng tỏ rằng $([0, a] : V_N) = \lfloor aN \rfloor + 1$ với $a > 0$. Chứng tỏ rằng $(K : V_N)/([0, 1] : V_N) \to m(K)$ khi $K$ là hợp của hữu hạn khoảng đóng rời nhau.
 :::
 
 ::: exercise exr:rmk-compute {level=2 compute=true}

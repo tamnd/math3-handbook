@@ -62,7 +62,7 @@ for _, h := range hs {
 return lower, upper
 ```
 
-Vì $t_h \prec (a, b)$ và $[a, b] \prec T_h$, các cận đúng theo @eq:rmk-formulas. Khi $h$ giảm, $t_h$ tăng tới $\mathbf{1}_{(a, b)}$ và $T_h$ giảm tới $\mathbf{1}_{[a, b]}$. Vậy các cận dần tới $\mu((a, b))$ và $\mu([a, b])$, theo định lý hội tụ đơn điệu và định lý hội tụ bị chặn. Các phép thử Go kiểm tra các giá trị của @fig:rmk-opening, $1 - 3h$ và $\frac32 + h$, tới $10^{-9}$.
+Vì $t_h \prec (a, b)$ và $[a, b] \prec T_h$, các cận đúng theo @eq:rmk-formulas. Khi $h$ giảm, $t_h$ tăng tới $\mathbf{1}_{(a, b)}$ và $T_h$ giảm tới $\mathbf{1}_{[a, b]}$. Vậy các cận dần tới $\mu((a, b))$ và $\mu([a, b])$, theo định lý hội tụ đơn điệu và định lý hội tụ bị chặn. Các bài kiểm thử Go kiểm tra các giá trị của @fig:rmk-opening, $1 - 3h$ và $\frac32 + h$, tới $10^{-9}$.
 
 ::: check chk:rmk-theorem
 1. Cho $\Lambda f = f(0)$ trên $C_c(\mathbb{R})$. Tìm $\mu((-1, 1))$ và $\mu((0, 1))$ từ @eq:rmk-formulas.

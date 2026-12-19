@@ -32,7 +32,7 @@ Cho $K \subseteq U \subseteq X$ với $K$ compact và $U$ mở.
 :::
 
 ::: proof
-1. Mỗi $x \in K$ nằm trong một tập mở $W_x$ nằm trong một tập compact $C_x$. Hữu hạn tập $W_x$ phủ $K$. Cho $W$ là hợp của chúng và $C$ là hợp của các $C_x$ tương ứng, một tập compact với $K \subseteq W \subseteq C$. Theo @thm:tcpt-one-point, $X^*$ là một không gian Hausdorff compact, nên nó chuẩn tắc theo @thm:sax-compact-normal. Trong $X^*$ tập $K$ đóng theo @thm:tcpt-compact-closed, và $X^* \setminus (W \cap U)$ đóng, vì $W \cap U$ mở trong $X$ và do đó mở trong $X^*$. Các tập đóng này rời nhau, nên có các tập mở rời nhau $V \supseteq K$ và $H \supseteq X^* \setminus (W \cap U)$. Bao đóng của $V$ trong $X^*$ nằm trong tập đóng $X^* \setminus H$, tập này nằm trong $W \cap U \subseteq C$. Vậy bao đóng này đóng trong tập compact $C$, do đó compact, và nó nằm trong $U$.
+1. Mỗi $x \in K$ nằm trong một tập mở $W_x$ chứa trong một tập compact $C_x$. Hữu hạn tập $W_x$ phủ $K$. Cho $W$ là hợp của chúng và $C$ là hợp của các $C_x$ tương ứng, một tập compact với $K \subseteq W \subseteq C$. Theo @thm:tcpt-one-point, $X^*$ là một không gian Hausdorff compact, nên nó chuẩn tắc theo @thm:sax-compact-normal. Trong $X^*$ tập $K$ đóng theo @thm:tcpt-compact-closed, và $X^* \setminus (W \cap U)$ đóng, vì $W \cap U$ mở trong $X$ và do đó mở trong $X^*$. Các tập đóng này rời nhau, nên có các tập mở rời nhau $V \supseteq K$ và $H \supseteq X^* \setminus (W \cap U)$. Bao đóng của $V$ trong $X^*$ nằm trong tập đóng $X^* \setminus H$, tập này nằm trong $W \cap U \subseteq C$. Vậy bao đóng này đóng trong tập compact $C$, do đó compact, và nó nằm trong $U$.
 2. Các tập $K$ và $X^* \setminus V$ rời nhau và đóng trong $X^*$. Theo @thm:ury-urysohn có một hàm liên tục $F : X^* \to [0, 1]$ với $F = 1$ trên $K$ và $F = 0$ ở ngoài $V$. Cho $f$ là thu hẹp của $F$ lên $X$. Khi đó $\{f \ne 0\} \subseteq V$, nên $\operatorname{supp} f \subseteq \overline{V} \subseteq U$, và $\operatorname{supp} f$ compact.
 :::
 
@@ -56,6 +56,6 @@ Chứng minh của @prop:rmk-partition-unity với $K = [0, 3]$ và $U_1 = (-0.5
 
 ::: check chk:rmk-cc
 1. Hàm $f(x) = 1/(1 + x^2)$ có thuộc $C_c(\mathbb{R})$ không?
-2. Cho một công thức của một hàm $f$ trên $\mathbb{R}$ với $[0, 1] \prec f \prec (-1, 2)$.
+2. Hãy viết công thức của một hàm $f$ trên $\mathbb{R}$ với $[0, 1] \prec f \prec (-1, 2)$.
 3. Cho $K \prec f$ và $f \prec U$. Chứng tỏ rằng $\operatorname{supp} f$ nằm giữa $K$ và $U$.
 :::

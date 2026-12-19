@@ -34,7 +34,7 @@ Nó cho $[0, 1]$ độ đo $\infty$. Mọi tập mở chứa $0$ đều vô hạ
 
 Vậy ba điều kiện của @def:rmk-radon nói những điều khác nhau.
 
-Định nghĩa chỉ đòi tính chính quy trong trên các tập mở. Đây là tính chính quy mà @sec:rmk-theorem có thể chứng minh cho mọi phiếm hàm dương. Trên một số không gian, một độ đo Radon không chính quy trong trên mọi tập Borel [@folland1999, Chapter 7]. Nhưng nó chính quy trong trên các tập có độ đo hữu hạn.
+Định nghĩa chỉ đòi tính chính quy trong trên các tập mở. Đây là tính chính quy mà @sec:rmk-theorem có thể chứng minh cho mọi phiếm hàm dương. Trên một số không gian, một độ đo Radon không nhất thiết chính quy trong trên mọi tập Borel [@folland1999, Chapter 7]. Nhưng nó chính quy trong trên các tập có độ đo hữu hạn.
 
 ::: proposition prop:rmk-inner-finite (Tính chính quy trong trên các tập có độ đo hữu hạn)
 Một độ đo Radon $\mu$ chính quy trong trên mọi tập Borel $E$ với $\mu(E) < \infty$.

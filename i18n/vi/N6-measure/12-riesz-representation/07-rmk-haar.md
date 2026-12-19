@@ -9,7 +9,7 @@ reviewed_by: ""
 Độ đo Lebesgue là độ đo bất biến qua phép tịnh tiến trên $\mathbb{R}^n$ (@thm:omeas-translation-unique). Nhiều nhóm có một độ đo như vậy. Một [[topological-group|nhóm tôpô]] là một nhóm $G$ với một tôpô mà trong đó các ánh xạ $(x, y) \mapsto xy$ và $x \mapsto x^{-1}$ liên tục. Với $g \in G$ và $E \subseteq G$ đặt $gE = \{gx : x \in E\}$. Ánh xạ $x \mapsto gx$ là một phép đồng phôi với nghịch đảo $x \mapsto g^{-1} x$, nên $gE$ là một tập Borel khi $E$ là tập Borel.
 
 ::: definition def:rmk-haar (Độ đo Haar)
-Cho $G$ là một nhóm tôpô đồng thời là một không gian Hausdorff compact địa phương. Một **độ đo Haar** trái trên $G$ là một độ đo Radon $\mu \ne 0$ trên $G$ với $\mu(gE) = \mu(E)$ với mọi $g \in G$ và mọi tập Borel $E$. Một độ đo Haar phải thì thay vào đó có $\mu(Eg) = \mu(E)$.
+Cho $G$ là một nhóm tôpô đồng thời là một không gian Hausdorff compact địa phương. Một **độ đo Haar** trái trên $G$ là một độ đo Radon $\mu \ne 0$ trên $G$ sao cho $\mu(gE) = \mu(E)$ với mọi $g \in G$ và mọi tập Borel $E$. Một độ đo Haar phải thì thay vào đó có $\mu(Eg) = \mu(E)$.
 :::
 
 ::: theorem thm:rmk-haar (Sự tồn tại và tính duy nhất của độ đo Haar)
@@ -31,9 +31,9 @@ Trong mỗi trường hợp, nhóm là một tập con mở hoặc đóng của 
 1. Đây là tính bất biến qua phép tịnh tiến của $m_n$, đã chứng minh trong Chương 3.
 2. Phép nhân với $g = e^{is}$ dời tập các góc $t$ đi $s$, theo môđun $2 \pi$. Cắt $[0, 2\pi)$ tại $2\pi - s$ thành hai khoảng, và tịnh tiến mỗi mảnh. Độ đo Lebesgue không thay đổi. @fig:rmk-haar-circle cho thấy một cung $A$ và ảnh $gA$ của nó.
 3. Với $c > 0$, các độ đo $E \mapsto \mu(cE)$ và $\mu$ bằng nhau trên các khoảng $[a, b)$ với $0 < a < b$, vì $\int_{ca}^{cb} dx/x = \log(b/a) = \int_a^b dx/x$. Các khoảng này, cùng với tập rỗng, lập thành một $\pi$-hệ sinh ra các tập Borel của $(0, \infty)$, và $(0, \infty)$ là hợp của các khoảng $[1/k, k)$ có độ đo hữu hạn. Theo @prop:salg-sigma-finite-uniqueness hai độ đo bằng nhau. @fig:rmk-haar-multiplicative cho thấy các diện tích bằng nhau.
-4. Phép nhân ma trận và phép lấy nghịch đảo cho bởi quy tắc Cramer là liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là tập mở $\{\det X \ne 0\}$. Cho $A \in \mathrm{GL}_n(\mathbb{R})$. Ánh xạ tuyến tính $T(X) = AX$ của $\mathbb{R}^{n^2}$ gửi mỗi cột $x_j$ của $X$ tới $A x_j$. Khi các phần tử của $X$ được xếp theo từng cột, ma trận của nó có $n$ khối $A$ trên đường chéo, nên $\det T = (\det A)^n$. Chương 11 chứng minh $m(T(E)) = |\det T| \, m(E)$ với các ánh xạ tuyến tính $T$. Với các hàm đơn giản và sự hội tụ đơn điệu, điều này cho $\int_{T(E)} h(X) \, dX = |\det T| \int_E h(AY) \, dY$ với $h \ge 0$ Borel. Với $h(X) = |\det X|^{-n}$,
+4. Phép nhân ma trận và phép lấy nghịch đảo cho bởi quy tắc Cramer là liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là tập mở $\{\det X \ne 0\}$. Cho $A \in \mathrm{GL}_n(\mathbb{R})$. Ánh xạ tuyến tính $T(X) = AX$ của $\mathbb{R}^{n^2}$ biến mỗi cột $x_j$ của $X$ thành $A x_j$. Khi các phần tử của $X$ được xếp theo từng cột, ma trận của nó có $n$ khối $A$ trên đường chéo, nên $\det T = (\det A)^n$. Chương 11 chứng minh $m(T(E)) = |\det T| \, m(E)$ với các ánh xạ tuyến tính $T$. Với các hàm đơn giản và sự hội tụ đơn điệu, điều này cho $\int_{T(E)} h(X) \, dX = |\det T| \int_E h(AY) \, dY$ với $h \ge 0$ Borel. Với $h(X) = |\det X|^{-n}$,
 $$ \mu(AE) = |\det A|^n \int_E |\det A|^{-n} |\det Y|^{-n} \, dY = \mu(E) . $$
-Ánh xạ $X \mapsto XA$ gửi mỗi hàng $r$ của $X$ tới $rA$, đây là tác động của ma trận $A^{\mathsf T}$ lên $r$, xem như một cột. Định thức của nó là $(\det A^{\mathsf T})^n = (\det A)^n$, và cùng phép tính đó cho $\mu(EA) = \mu(E)$.
+Ánh xạ $X \mapsto XA$ biến mỗi hàng $r$ của $X$ thành $rA$, đây là tác động của ma trận $A^{\mathsf T}$ lên $r$, xem như một cột. Định thức của nó là $(\det A^{\mathsf T})^n = (\det A)^n$, và cùng phép tính đó cho $\mu(EA) = \mu(E)$.
 :::
 
 ::: figure fig:rmk-haar-circle {fig=n6-rmk-haar-circle width=0.45}
@@ -44,7 +44,7 @@ Nhóm đường tròn $\mathbb{T}$ với cung $A$ từ góc $20^\circ$ đến $7
 Đồ thị của $1/x$ và các miền dưới nó trên $[a, 2a]$ với $a = \frac14, \frac12, 1, 2$. Mỗi miền có diện tích $\int_a^{2a} dx/x = \log 2 \approx 0.693$, nên các khoảng $[a, 2a]$ có cùng độ đo Haar.
 :::
 
-Các độ đo Haar trái và phải có thể khác nhau. Trên nhóm các ánh xạ $x \mapsto ax + b$ với $a > 0$, cùng phép tính Jacobi cho độ đo Haar trái $da \, db/a^2$ và độ đo Haar phải $da \, db/a$. Giải tích điều hòa trên các nhóm bắt đầu từ độ đo Haar.
+Các độ đo Haar trái và phải có thể khác nhau. Trên nhóm các ánh xạ $x \mapsto ax + b$ với $a > 0$, cùng phép tính định thức Jacobi cho độ đo Haar trái $da \, db/a^2$ và độ đo Haar phải $da \, db/a$. Giải tích điều hòa trên các nhóm bắt đầu từ độ đo Haar.
 
 ::: check chk:rmk-haar
 1. Tìm độ đo Haar $\int_E dx/x$ của $E = [1, e]$ và của $3E$.

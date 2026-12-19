@@ -89,7 +89,7 @@ Với một hàm liên tục bị chặn $f$, $\int f \, d\delta_{1/n} = f(1/n) 
 :::
 
 ::: solution exr:rmk-cc-dense-l1
-Vì $m(\mathbb{Q}) = 0$, ta có $f = 0$ hầu khắp nơi theo $m$, nhưng $f(0) = 1$ có tính đến với $\delta_0$. Cho $g(x) = \max(0, 1 - |x|/r)$. Khi đó $\int |f - g| \, d\mu = |1 - g(0)| + \int |f - g| \, dm = 0 + \int g \, dm = r$. Lấy $r < \varepsilon$.
+Vì $m(\mathbb{Q}) = 0$, ta có $f = 0$ hầu khắp nơi theo $m$, nhưng với $\delta_0$ thì giá trị $f(0) = 1$ được tính. Cho $g(x) = \max(0, 1 - |x|/r)$. Khi đó $\int |f - g| \, d\mu = |1 - g(0)| + \int |f - g| \, dm = 0 + \int g \, dm = r$. Lấy $r < \varepsilon$.
 :::
 
 ::: solution exr:rmk-cc-not-dense-linf
@@ -117,11 +117,11 @@ Cho $h \to 0$. Nếu $F$ liên tục tại $x$, cả hai đầu đều dần t�
 :::
 
 ::: solution exr:rmk-riesz1909
-Với $a < t < b$ các hàm dốc $h_{t, n}$ của @eq:bv-riesz-ramp giảm về $\mathbf{1}_{[a, t]}$ khi $n \to \infty$, và $0 \le h_{t, n} \le 1$, khả tích vì $\mu([a, b]) < \infty$. Theo định lý hội tụ bị chặn, $\alpha(t) = \lim_n \Lambda h_{t, n} = \lim_n \int h_{t, n} \, d\mu = \mu([a, t])$. Ngoài ra $\alpha(b) = \Lambda 1 = \mu([a, b])$. Vì $\alpha(a) = 0$, một khối lượng điểm tại $a$ hiện ra như một bước nhảy của $\alpha$ tại $a$ từ bên phải: $\lim_{t \downarrow a} \alpha(t) = \mu(\{a\})$, theo @thm:salg-continuity.
+Với $a < t < b$ các hàm dốc $h_{t, n}$ của @eq:bv-riesz-ramp giảm về $\mathbf{1}_{[a, t]}$ khi $n \to \infty$, và $0 \le h_{t, n} \le 1$, trong đó hàm hằng bằng một khả tích vì $\mu([a, b]) < \infty$. Theo định lý hội tụ bị chặn, $\alpha(t) = \lim_n \Lambda h_{t, n} = \lim_n \int h_{t, n} \, d\mu = \mu([a, t])$. Ngoài ra $\alpha(b) = \Lambda 1 = \mu([a, b])$. Vì $\alpha(a) = 0$, một khối lượng điểm tại $a$ hiện ra như một bước nhảy của $\alpha$ tại $a$ từ bên phải: $\lim_{t \downarrow a} \alpha(t) = \mu(\{a\})$, theo @thm:salg-continuity.
 :::
 
 ::: solution exr:rmk-haar1933
-Giả sử $k$ tịnh tiến của $V_N$ phủ $[0, a]$. Hợp của chúng là một tập mở chứa $[0, a]$, nên nó chứa $[-\eta, a + \eta]$ với một $\eta > 0$ nào đó, và $k/N \ge a + 2\eta > a$. Vậy $k \ge \lfloor aN \rfloor + 1$. Ngược lại, cho $k = \lfloor aN \rfloor + 1$, nên $k/N > a$. Với $\eta > 0$ nhỏ, các tịnh tiến theo $-\eta + j (\frac1N - \eta)$, $j = 0, \dots, k - 1$, chồng lên nhau và phủ $(-\eta, k/N - k \eta)$, khoảng này chứa $[0, a]$. Cho $K$ là hợp của các khoảng đóng rời nhau $[a_i, b_i]$, $i = 1, \dots, q$. Khi $1/N$ nhỏ hơn mọi khe hở giữa chúng, một tịnh tiến của $V_N$ gặp nhiều nhất một trong chúng. Vậy $(K : V_N) = \sum_i (\lfloor (b_i - a_i) N \rfloor + 1)$, và
+Giả sử $k$ bản tịnh tiến của $V_N$ phủ $[0, a]$. Hợp của chúng là một tập mở chứa $[0, a]$, nên nó chứa $[-\eta, a + \eta]$ với một $\eta > 0$ nào đó, và $k/N \ge a + 2\eta > a$. Vậy $k \ge \lfloor aN \rfloor + 1$. Ngược lại, cho $k = \lfloor aN \rfloor + 1$, nên $k/N > a$. Với $\eta > 0$ nhỏ, các bản tịnh tiến theo $-\eta + j (\frac1N - \eta)$, $j = 0, \dots, k - 1$, chồng lên nhau và phủ $(-\eta, k/N - k \eta)$, khoảng này chứa $[0, a]$. Cho $K$ là hợp của các khoảng đóng rời nhau $[a_i, b_i]$, $i = 1, \dots, q$. Khi $1/N$ nhỏ hơn mọi khe hở giữa chúng, một bản tịnh tiến của $V_N$ gặp nhiều nhất một trong chúng. Vậy $(K : V_N) = \sum_i (\lfloor (b_i - a_i) N \rfloor + 1)$, và
 $$ \frac{(K : V_N)}{([0, 1] : V_N)} = \frac{\sum_i (\lfloor (b_i - a_i) N \rfloor + 1)}{N + 1} \to \sum_i (b_i - a_i) = m(K) . $$
 :::
 
