@@ -6044,6 +6044,7 @@
     vi: móng ngựa Smale
   forms:
     en: [horseshoe map, horseshoe maps, horseshoe, horseshoes]
+    vi: [ánh xạ móng ngựa, các ánh xạ móng ngựa, móng ngựa, các móng ngựa]
   home: N10/09-horseshoe/01-hors-horseshoe
   prerequisites: [diffeomorphism, cantor-set, two-sided-shift, conjugacy-of-maps]
   mathlib: none
@@ -6053,6 +6054,7 @@
     vi: tập hyperbolic
   forms:
     en: [hyperbolic sets]
+    vi: [các tập hyperbolic]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [diffeomorphism, invariant-set, hyperbolic-fixed-point]
   mathlib: none
@@ -6062,6 +6064,7 @@
     vi: vi phôi Anosov
   forms:
     en: [Anosov diffeomorphisms]
+    vi: [các vi phôi Anosov]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [hyperbolic-set, torus, hyperbolic-toral-automorphism]
   mathlib: none
@@ -6071,6 +6074,7 @@
     vi: cấu trúc tích địa phương
   forms:
     en: [local product structures]
+    vi: [các cấu trúc tích địa phương]
   home: N10/09-horseshoe/04-hors-properties
   prerequisites: [hyperbolic-set, stable-manifold, unstable-manifold, expansive-map]
   mathlib: none
@@ -6080,6 +6084,7 @@
     vi: ánh xạ Hénon
   forms:
     en: [Hénon maps, Henon map]
+    vi: [các ánh xạ Hénon]
   home: N10/09-horseshoe/05-hors-henon
   prerequisites: [diffeomorphism, smale-horseshoe, shift-map]
   mathlib: none
@@ -6089,6 +6094,7 @@
     vi: bổ đề lambda
   forms:
     en: [inclination lemma]
+    vi: [bổ đề độ nghiêng]
   home: N10/09-horseshoe/06-hors-smale-birkhoff
   prerequisites: [stable-manifold, unstable-manifold, transverse-intersection, homoclinic-point, poincare-map]
   mathlib: none
