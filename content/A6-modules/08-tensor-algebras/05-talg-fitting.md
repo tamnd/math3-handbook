@@ -16,11 +16,11 @@ $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operat
 In practice we use a presentation matrix $A$ (@def:modh-presentation), whose columns generate $K$.
 
 ::: lemma lem:talg-fitting-matrix (Minors of a presentation matrix)
-Let $A$ be an $n \times k$ presentation matrix of $M$. Then $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ for $0 \leq j < n$. Also $I_r(PB) = I_r(B)$ for each invertible $n \times n$ matrix $P$ and each $n \times p$ matrix $B$.
+Let the columns of an $n \times k$ matrix $A$ generate the relations $K$ of $m_1, \dots, m_n$. Then $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ for $0 \leq j < n$. For matrices $B$ and $C$, $I_r(BC) \subseteq I_r(B)$, and $I_r(PB) = I_r(B)$ for each invertible $P$.
 :::
 
 ::: proof
-The columns of $A$ are in $K$, so $I_{n-j}(A) \subseteq \operatorname{Fitt}_j(M)$. If the columns of $B$ are in $K$, then $B = AC$. Each column of an $r \times r$ submatrix of $B$ is a combination of columns of $A$ in the same rows. Expand the determinant by linearity in each column: each term is a multiple of an $r \times r$ minor of $A$. So $I_r(B) \subseteq I_r(A)$. The same argument with rows gives $I_r(PB) \subseteq I_r(B)$; apply it to $P^{-1}$ for the other inclusion.
+Each column of an $r \times r$ submatrix of $BC$ is a combination of columns of $B$ in the same rows. Expand the determinant by linearity in each column: each term is a multiple of an $r \times r$ minor of $B$. So $I_r(BC) \subseteq I_r(B)$. The same argument with rows gives $I_r(PB) \subseteq I_r(B)$; apply it to $P^{-1}$ for the other inclusion. The columns of $A$ are in $K$, so $I_{n-j}(A) \subseteq \operatorname{Fitt}_j(M)$. If the columns of $B$ are in $K$, then $B = AC$, so $I_{n-j}(B) \subseteq I_{n-j}(A)$.
 :::
 
 ## The ideals do not depend on the generators
@@ -32,14 +32,14 @@ Let $M$ be a finitely generated module. The ideals $\operatorname{Fitt}_j(M)$ do
 ::: proof
 First add a generator $y = \sum_i c_i m_i$. A vector $(v, s) \in R^{n+1}$ is a new relation exactly when $v + sc \in K$. So the new relations are spanned by the $(v, 0)$ with $v \in K$ and by $(-c, 1)$, and each matrix of new relations is $B'C$ for some $C$ and
 $$ B' = \begin{bmatrix} B & -c \\ 0 & 1 \end{bmatrix} \qquad \text{with the columns of } B \text{ in } K . $$
-Add $c_i$ times the last row to row $i$, for each $i \leq n$. This is $B' \mapsto PB'$ with $P$ invertible, and it gives $B'' = \begin{bmatrix} B & 0 \\ 0 & 1 \end{bmatrix}$. An $(r + 1) \times (r + 1)$ minor of $B''$ is an $r \times r$ minor of $B$, or $0$, or an $(r + 1) \times (r + 1)$ minor of $B$. So $I_{r+1}(B') = I_{r+1}(B'') = I_r(B)$ by @lem:talg-fitting-matrix. With $r = n - j$, the new $\operatorname{Fitt}_j$ is the old one.
+Add $c_i$ times the last row to row $i$, for each $i \leq n$. This is $B' \mapsto PB'$ with $P$ invertible, and it gives $B'' = \begin{bmatrix} B & 0 \\ 0 & 1 \end{bmatrix}$. An $(r + 1) \times (r + 1)$ minor of $B''$ is an $r \times r$ minor of $B$, or $0$, or an $(r + 1) \times (r + 1)$ minor of $B$. So $I_{r+1}(B'C) \subseteq I_{r+1}(B') = I_{r+1}(B'') = I_r(B)$ by @lem:talg-fitting-matrix, and $B'$ is itself a matrix of new relations. With $r = n - j$, the new $\operatorname{Fitt}_j$ is the old one.
 
-For two sets of generators, add the second set to the first one element at a time, and the first to the second. Both give the union, with the same ideals. An isomorphism keeps generators and relations.
+For two sets of generators, add the second set to the first one element at a time, and the first to the second. Both give the union, in two orders. A permutation matrix $P$ does not change the ideals, by @lem:talg-fitting-matrix, so the ideals are the same. An isomorphism keeps generators and relations.
 :::
 
 If $M$ has $j$ generators, then $\operatorname{Fitt}_j(M) = R$. So $\operatorname{Fitt}_j(M) \neq R$ means that $M$ needs more than $j$ generators. Let $\operatorname{Ann}(M) = \{r \in R : rM = 0\}$.
 
-::: proposition prop:talg-fitting-annihilator (The first Fitting ideal kills the module)
+::: proposition prop:talg-fitting-annihilator (The ideal $\operatorname{Fitt}_0$ kills the module)
 For each finitely generated module $M$, $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$.
 :::
 
@@ -51,7 +51,7 @@ Let $B$ be $n \times n$ with its columns in $K$, and $m$ the column of the gener
 
 Over a principal ideal domain, if $M$ has the presentation matrix $\operatorname{diag}(d_1, \dots, d_n)$ with $d_1 \mid d_2 \mid \dots \mid d_n$, then @prop:snf-minors gives
 $$ \operatorname{Fitt}_j(M) = (d_1 d_2 \cdots d_{n-j}) \qquad (0 \leq j \leq n) . $$ {#eq:talg-fitting-pid}
-So the Fitting ideals fix $M$ up to isomorphism.
+So the Fitting ideals fix $M$ up to isomorphism (@exr:talg-fitting1936).
 
 ::: example ex:talg-fitting-zmzn (The groups $\mathbb{Z}/m \oplus \mathbb{Z}/n$)
 The presentation matrix $\operatorname{diag}(m, n)$ gives
@@ -101,7 +101,7 @@ for _, rows := range subsets(n, r) {
 ```
 
 ::: figure fig:talg-fitting {fig=a6-talg-fitting width=0.95}
-The group $M$ with the presentation matrix $A$. The $2 \times 2$ minors give $\operatorname{Fitt}_0(M) = (4)$ and the entries give $\operatorname{Fitt}_1(M) = (2)$. By @eq:talg-fitting-pid, $d_1 = 2$ and $d_1 d_2 = 4$.
+The group $M \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2$ with the presentation matrix $A = \begin{bmatrix} 2 & 0 & 6 \\ 0 & 4 & 2 \end{bmatrix}$. The $2 \times 2$ minors $[ij]$, on the columns $i$ and $j$, give $\operatorname{Fitt}_0(M) = (4)$ and the entries give $\operatorname{Fitt}_1(M) = (2)$. By @eq:talg-fitting-pid, $d_1 = 2$ and $d_1 d_2 = 4$.
 :::
 
 ::: check chk:talg-fitting

@@ -28,7 +28,7 @@ $$ A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A)\, I . $$ {#eq:ta
 :::
 
 ::: proof
-Let $X = (x_{ij})$ be the matrix of variables over $P = \mathbb{Z}[x_{11}, \dots, x_{nn}]$. Each entry $g$ of $X \operatorname{adj}(X) - (\det X) I$ is a polynomial that vanishes at each integer point, by @prop:adjugate over $\mathbb{Q}$. So $g = 0$, by @thm:pring-roots and induction on the number of variables. Now apply the homomorphism $P \to R$ with $x_{ij} \mapsto a_{ij}$ (@prop:pring-universal). The other product is the same.
+Let $X = (x_{ij})$ be the matrix of variables over $P = \mathbb{Z}[x_{11}, \dots, x_{nn}]$. Each entry $g$ of $X \operatorname{adj}(X) - (\det X) I$ is a polynomial that vanishes at each integer point, by @prop:adjugate over $\mathbb{Q}$. So $g = 0$, by @thm:pring-roots and induction on the number of variables. Now apply the homomorphism $P \to R$ with $x_{ij} \mapsto a_{ij}$ (@prop:pring-universal, applied once for each variable). The other product is the same.
 :::
 
 ::: proposition prop:talg-det-unit (Invertible matrices)

@@ -44,7 +44,7 @@ title: Solutions
 
 ::: solution exr:talg-dimensions
 1. $8$, $4$ and $0$.
-2. $27$, $10$ and $1$, with the basis $e_{123}$ of $\Lambda^3(k^3)$.
+2. $\binom{n+1}{2} + \binom{n}{2} = \frac{n(n+1) + n(n-1)}{2} = n^2$.
 :::
 
 ::: solution exr:talg-wedge
@@ -125,15 +125,16 @@ example (u v : Fin 3 → ℚ) :
 ::: solution exr:talg-block-det
 By the transfer: over $\mathbb{Q}$ with $\det A \neq 0$,
 $$ \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} = \begin{bmatrix} A & 0 \\ 0 & I \end{bmatrix} \begin{bmatrix} I & A^{-1}B \\ 0 & D \end{bmatrix} , $$
-and expansion along the first columns gives the determinants $\det A$ and $\det D$. So $g = \det \begin{bmatrix} X & Y \\ 0 & Z \end{bmatrix} - \det X \det Z$, a polynomial in the variable entries, vanishes at each integer point with $\det X \neq 0$. Then $g \cdot \det X$ vanishes at all integer points, so it is $0$. The ring of polynomials is a domain, so $g = 0$.
+and the product rule (@thm:det-product) applies. Expansion along the last columns of the first factor gives $\det A$, and expansion along the first columns of the second gives $\det D$. So $g = \det \begin{bmatrix} X & Y \\ 0 & Z \end{bmatrix} - \det X \det Z$, a polynomial in the variable entries, vanishes at each integer point with $\det X \neq 0$. Then $g \cdot \det X$ vanishes at all integer points, so it is $0$. The ring of polynomials is a domain, so $g = 0$.
 
 By @eq:talg-det-top: for the block matrix $N$, $Ne_1 \wedge \dots \wedge Ne_p = \det A \, e_{1 \dots p}$. For $j > p$, $Ne_j$ is a column of $D$ in the last $s$ places plus a vector in the span of $e_1, \dots, e_p$, which dies in the wedge with $e_{1 \dots p}$. What is left is $\det A \det D\, e_{1 \dots p+s}$.
 :::
 
 ::: solution exr:talg-wedge-rank
-1. By @thm:talg-exterior-basis, $\Lambda^n(R^m)$ has rank $\binom{m}{n}$, which is $0$ for $n > m$ and $1$ for $n = m$.
-2. An isomorphism $R^m \to R^n$ gives an isomorphism $\Lambda^n(R^m) \cong \Lambda^n(R^n) \cong R \neq 0$. So $n \leq m$, and by symmetry $m \leq n$.
-3. Let $g$ be onto. Each $y_1 \wedge \dots \wedge y_n$ is $\Lambda^n(g)(x_1 \wedge \dots \wedge x_n)$ for some $x_i$ with $g(x_i) = y_i$, so $\Lambda^n(g)$ is onto $\Lambda^n(R^n) \cong R \neq 0$. So $\Lambda^n(R^m) \neq 0$, and $m \geq n$ by part 1.
+By @thm:talg-exterior-basis, $\Lambda^n(R^m)$ is free of rank $\binom{m}{n}$, which is $0$ for $n > m$ and $1$ for $n = m$.
+
+1. An isomorphism $R^m \to R^n$ gives $\Lambda^n(R^m) \cong \Lambda^n(R^n) \cong R \neq 0$. So $n \leq m$, and by symmetry $m \leq n$.
+2. Let $g$ be onto. Each $y_1 \wedge \dots \wedge y_n$ is $\Lambda^n(g)(x_1 \wedge \dots \wedge x_n)$ for some $x_i$ with $g(x_i) = y_i$, so $\Lambda^n(g)$ is onto $\Lambda^n(R^n) \cong R \neq 0$. So $\Lambda^n(R^m) \neq 0$, and $m \geq n$.
 :::
 
 ::: solution exr:talg-clifford1878

@@ -6,7 +6,7 @@ title: Exercises
 Let $k$ be a field.
 
 1. Find the dimensions of $T^3(k^2)$, $S^3(k^2)$ and $\Lambda^3(k^2)$.
-2. Do the same for $k^3$, and list a basis of $\Lambda^3(k^3)$ and of $S^3(k^3)$.
+2. For $V = k^n$, show that $\dim S^2(V) + \dim \Lambda^2(V) = \dim T^2(V)$.
 :::
 
 ::: exercise exr:talg-wedge {level=1}
@@ -102,9 +102,8 @@ in two ways: by the transfer from $\mathbb{Q}$ in the proof of @prop:talg-adjuga
 ::: exercise exr:talg-wedge-rank {level=3}
 Let $R \neq 0$ be commutative.
 
-1. Show that $\Lambda^n(R^m) = 0$ for $n > m$ and $\Lambda^n(R^n) \cong R$.
-2. Deduce that $R^m \cong R^n$ implies $m = n$. Compare with @cor:lmod-ibn-commutative.
-3. Let $R^m \to R^n$ be an onto linear map. Show that $\Lambda^n$ of it is onto, and deduce that $m \geq n$.
+1. Use $\Lambda^n$ and @thm:talg-exterior-basis to show that $R^m \cong R^n$ implies $m = n$. Compare with @cor:lmod-ibn-commutative.
+2. Let $R^m \to R^n$ be an onto linear map. Show that $\Lambda^n$ of it is onto, and deduce that $m \geq n$.
 :::
 
 ::: exercise exr:talg-clifford1878 {level=4 source=clifford1878}

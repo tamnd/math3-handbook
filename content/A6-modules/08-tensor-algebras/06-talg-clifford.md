@@ -68,7 +68,7 @@ Input: $a_1, \dots, a_n$ and two subsets $S$, $T$ of $\{1, \dots, n\}$. Output: 
 5. return $c$ and $S \triangle T$
 :::
 
-Step 3 counts the pairs of $N(S, T)$ that contain $i$, and step 4 forms the product over $S \cap T$. The function `BladeMul` in `examples/A6/algebras` stores a set as a bit mask, and its tests check @fig:talg-clifford and @exr:talg-clifford1878.
+Step 3 counts the pairs of $N(S, T)$ that contain $i$, and step 4 forms the product over $S \cap T$. The function `BladeMul` in `examples/A6/algebras` stores a set as a bit mask, and its tests check all $16$ cells of @fig:talg-clifford and @exr:talg-clifford1878.
 
 ```go file=examples/A6/algebras/algebras.go region=blade
 c := int64(1)
