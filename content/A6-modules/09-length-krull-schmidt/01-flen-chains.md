@@ -36,7 +36,7 @@ By @prop:injf-prufer, the submodules other than $\mathbb{Z}(p^\infty)$ are the $
 @fig:flen-chains shows the two chains. In $\mathbb{Z}$ we can go down for ever, and in $\mathbb{Z}(2^\infty)$ we can go up for ever. Each $H_k$ is cyclic, but $\mathbb{Z}(p^\infty)$ is not finitely generated (@exr:flen-prufer-fg).
 
 ::: figure fig:flen-chains {fig=a6-flen-chains width=0.9}
-Left: the descending chain $\mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset \cdots$ in $\mathbb{Z}$, which does not stop. Right: the ascending chain $H_0 \subset H_1 \subset H_2 \subset \cdots$ in $\mathbb{Z}(2^\infty)$, with $H_k$ the multiples of $1/2^k$ modulo $1$, drawn as points on a circle of length $1$. Each $H_k$ has $2^k$ points.
+Left: the descending chain $\mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset \cdots$ in $\mathbb{Z}$, which does not stop. Right: the ascending chain $H_0 \subset H_1 \subset H_2 \subset \cdots$ in $\mathbb{Z}(2^\infty)$, with $H_k$ the multiples of $1/2^k$ modulo $1$, drawn as $2^k$ points on the $k$-th circle, which stands for $\mathbb{Q}/\mathbb{Z}$. The points that are new in $H_k$ are in the accent colour.
 :::
 
 ## Submodules, quotients and extensions

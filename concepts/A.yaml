@@ -4562,3 +4562,62 @@
   home: A6/08-tensor-algebras/06-talg-clifford
   prerequisites: [tensor-algebra, quadratic-form-field]
   mathlib: CliffordAlgebra
+# A6 Modules, Chapter 9: Chain conditions, length and the Krull-Schmidt theorem.
+- id: artinian-module
+  term:
+    en: Artinian module
+    vi: môđun Artin
+  forms:
+    en: [Artinian modules, descending chain condition]
+    vi: [các môđun Artin, điều kiện dây chuyền giảm]
+  home: A6/09-length-krull-schmidt/01-flen-chains
+  prerequisites: [noetherian-module, submodule]
+  mathlib: IsArtinian
+- id: finite-length-module
+  term:
+    en: module of finite length
+    vi: môđun có độ dài hữu hạn
+  forms:
+    en: [modules of finite length, finite length]
+    vi: [các môđun có độ dài hữu hạn, độ dài hữu hạn]
+  home: A6/09-length-krull-schmidt/03-flen-jordan-holder
+  prerequisites: [composition-series, artinian-module, noetherian-module]
+  mathlib: IsFiniteLength
+- id: module-length
+  term:
+    en: length of a module
+    vi: độ dài của môđun
+  forms:
+    en: [lengths of modules]
+    vi: [các độ dài của môđun]
+  home: A6/09-length-krull-schmidt/03-flen-jordan-holder
+  prerequisites: [composition-series, module]
+  mathlib: Module.length
+- id: indecomposable-module
+  term:
+    en: indecomposable module
+    vi: môđun không phân tích được
+  forms:
+    en: [indecomposable modules, indecomposable]
+    vi: [các môđun không phân tích được, không phân tích được]
+  home: A6/09-length-krull-schmidt/05-flen-fitting
+  prerequisites: [direct-sum, module]
+- id: local-ring
+  term:
+    en: local ring
+    vi: vành địa phương
+  forms:
+    en: [local rings]
+    vi: [các vành địa phương]
+  home: A6/09-length-krull-schmidt/06-flen-local
+  prerequisites: [endomorphism-ring]
+  mathlib: IsLocalRing
+- id: krull-schmidt-theorem
+  term:
+    en: Krull-Schmidt theorem
+    vi: định lý Krull-Schmidt
+  forms:
+    en: [Krull-Schmidt]
+    vi: [Krull-Schmidt]
+  home: A6/09-length-krull-schmidt/07-flen-krull-schmidt
+  prerequisites: [indecomposable-module, local-ring, finite-length-module]
