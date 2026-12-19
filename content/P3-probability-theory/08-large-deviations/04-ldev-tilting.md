@@ -56,7 +56,7 @@ For the normal law, $e^{\theta y - m\theta - \sigma^2\theta^2/2} e^{-(y - m)^2/(
 A die has no such family. Its tilted law has the masses $e^{\theta k}/\sum_{j=1}^6 e^{\theta j}$, and the mean $4$ needs $\theta = 0.174629$, from the Go function `Gibbs`. The masses are then $0.1031$, $0.1227$, $0.1461$, $0.1740$, $0.2072$ and $0.2468$, as in panel (a) of @fig:ldev-tilting.
 
 ::: figure fig:ldev-tilting {fig=p3-ldev-tilting width=1.0 panels=2}
-Exponential tilting. (a) The fair die (outlined bars) and its tilted law with the mean $4$ (shaded bars), with the masses $e^{\theta k}/\sum_j e^{\theta j}$ for $\theta = 0.1746$. (b) The law of the number $S_{100}$ of heads for the fair coin (dots) and for its tilt with the head probability $0.6$ (circles). The event $S_{100} \ge 60$, right of the dashed line, has the probability $0.028$ under the first law and $0.543$ under the second.
+Exponential tilting. (a) The fair die (outlined bars) and its tilted law with the mean $4$ (shaded bars), with the masses $e^{\theta k}/\sum_j e^{\theta j}$ for $\theta = 0.1746$. (b) The law of the number $S_{100}$ of heads for the fair coin (dots) and for its tilt with the head probability $0.6$ (circles). The event $S_{100} \ge 60$, at or right of the dashed line, has the probability $0.028$ under the first law and $0.543$ under the second.
 :::
 
 ## A tilted simulation

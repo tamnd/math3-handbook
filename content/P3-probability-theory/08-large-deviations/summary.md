@@ -9,7 +9,7 @@ title: Summary
 - Cramér's theorem (@thm:ldev-cramer): the laws of $S_n/n$ satisfy the large deviation principle with the rate $I$ (@def:ldev-ldp), and $\frac1n \log \mathbb{P}(S_n \ge nx) \to -I(x)$. The lower bound tilts to the mean $x$ and applies the weak law.
 - The relative entropy $H(\nu \mid \mu) = \sum_a \nu_a \log(\nu_a/\mu_a)$ is at least $0$, with equality only for $\nu = \mu$ (@def:ldev-relative-entropy, @prop:ldev-gibbs). The method of types bounds the probability of each empirical law by $e^{-nH(\nu \mid \mu)}$, up to the factor $(n + 1)^k$ (@prop:ldev-types-count).
 - Sanov's theorem (@thm:ldev-sanov): the empirical law on a finite alphabet satisfies the large deviation principle with the rate $H(\cdot \mid \mu)$. By the contraction principle, Cramér's rate is the smallest relative entropy of a law with the mean $x$, attained at the tilted law (@thm:ldev-contraction).
-- The tilted estimate of a rare probability has a relative variance at most $e^{-nI(x)}/p - 1$, which grows only like $n$ (@prop:ldev-importance, @alg:ldev-tilted). Lundberg's inequality bounds the ruin probability by $e^{-Ru}$ (@prop:ldev-lundberg). The Chernoff information @eq:ldev-chernoff-information is the error exponent of the likelihood ratio test between two laws.
+- The tilted estimate of a rare probability has a relative variance at most $e^{-nI(x)}/p - 1$, which for the coin grows at most like $n + 1$ (@prop:ldev-importance, @alg:ldev-tilted). Lundberg's inequality bounds the ruin probability by $e^{-Ru}$ (@prop:ldev-lundberg). The Chernoff information @eq:ldev-chernoff-information is the error exponent of the likelihood ratio test between two laws.
 
 ## Symbols
 

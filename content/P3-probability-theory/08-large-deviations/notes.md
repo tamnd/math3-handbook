@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Filip Lundberg introduced the model of an insurance company with Poisson claims in his thesis of 1903 [@lundberg1903], and later found the exponential bound of @prop:ldev-lundberg. Harald Cramér worked on the same problem for many years. In 1938 he proved the theorem on the sample mean that now has his name, with the tilted law that he called the conjugate distribution [@cramer1938]. His aim was to correct the normal approximation far in the tail, where actuaries need it.
+Filip Lundberg introduced the model of an insurance company with Poisson claims in his thesis of 1903 [@lundberg1903], and later found the exponential bound of @prop:ldev-lundberg. Harald Cramér worked on the same problem for many years. In 1938 he proved the theorem on the sample mean that now has his name, with the tilted law, later called the conjugate distribution [@cramer1938]. His aim was to correct the normal approximation far in the tail, where actuaries need it.
 
 Herman Chernoff gave the bound $e^{-nI(x)}$ in 1952, for tests between two hypotheses, and found the exponent @eq:ldev-chernoff-information of the best test [@chernoff1952]. Wassily Hoeffding proved his inequality for bounded terms in 1963 [@hoeffding1963]. Ivan Sanov proved the theorem on the empirical law in 1957 [@sanov1957]. S. R. S. Varadhan gave the general definition of a large deviation principle in 1966, together with the asymptotics of integrals $\int e^{nF} \, d\nu_n$ that bears his name [@varadhan1966].
 

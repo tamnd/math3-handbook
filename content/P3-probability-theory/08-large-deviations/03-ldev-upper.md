@@ -36,7 +36,7 @@ $$ \mathbb{P}(S_n / n \in F) \le \mathbb{P}(S_n \le n x_-) + \mathbb{P}(S_n \ge 
 where a term with an infinite end is $0$.
 :::
 
-The proof is short, but it gives more than a limit: the bound holds for each $n$, with the constant $1$. So it is a guarantee that a program or a statistician can use for a finite sample. For the die it says that $1000$ rolls have a mean of $4$ or more with the probability at most $1.6 \times 10^{-19}$.
+The proof is short, but it gives more than a limit: the bound holds for each $n$, with the constant $1$ in parts 1 and 2 and the constant $2$ in part 3. So it is a guarantee that a program or a statistician can use for a finite sample. For the die it says that $1000$ rolls have a mean of $4$ or more with the probability at most $1.6 \times 10^{-19}$.
 
 Part 3 is the form that the large deviation principle of @sec:ldev-cramer needs. It says that $\limsup_n \frac1n \log \mathbb{P}(S_n/n \in F) \le -I(F)$. The rate $I(F)$ is set by the point of $F$ that is nearest to the mean in the sense of $I$, and the other points of $F$ do not change the exponent.
 

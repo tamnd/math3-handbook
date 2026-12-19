@@ -9,7 +9,7 @@ Cramér's theorem is about the mean of a sample. For a variable with finitely ma
 Roll a fair die $n$ times, and record the fraction of each face. Panel (a) of @fig:ldev-sanov draws these six fractions for $20$ runs of each length $n = 30$, $300$ and $3000$. By the law of large numbers they approach $\frac16$, and the spread shrinks like $1/\sqrt{n}$. A profile far from the uniform one, such as a third of sixes, becomes exponentially rare.
 
 ::: figure fig:ldev-sanov {fig=p3-ldev-sanov width=1.0 panels=2}
-The empirical law of a fair die. (a) The fractions of the faces $1, \ldots, 6$ in $20$ runs of each length $n = 30$, $300$ and $3000$, one colour for each length, joined by lines; the dashed line is $\frac16$. (b) The exponent $-\frac1n \log \mathbb{P}(S_n \ge 4n)$ for the sum $S_n$ of $n$ dice (dots), computed exactly, against the limit $0.043253$ (line), which is the relative entropy of the tilted die of @fig:ldev-tilting.
+The empirical law of a fair die. (a) The fractions of the faces $1, \ldots, 6$ in $20$ runs of each length $n = 30$, $300$ and $3000$ (numpy seed $8$), one colour for each length, joined by lines; the dashed line is $\frac16$. (b) The exponent $-\frac1n \log \mathbb{P}(S_n \ge 4n)$ for the sum $S_n$ of $n$ dice (dots), computed exactly, against the limit $0.043253$ (line), which is the relative entropy of the tilted die of @fig:ldev-tilting.
 :::
 
 Let $A = \{1, \ldots, k\}$ be a finite alphabet, and let $X_1, X_2, \ldots$ be i.i.d. with the law $\mu$ on $A$, where $\mu_a > 0$ for each $a$. We think of a law on $A$ as a vector in the simplex $\Delta = \{\nu \in \mathbb{R}^k : \nu_a \ge 0, \ \sum_a \nu_a = 1\}$.
@@ -88,7 +88,7 @@ and $\frac1n \log (n + 1)^k \to 0$.
 
 Lower bound. Let $\nu \in \Gamma^\circ$. Define a type $\nu^{(n)}$ of length $n$ by $\nu^{(n)}_a = \lfloor n\nu_a \rfloor / n$ for $a < k$ and $\nu^{(n)}_k = 1 - \sum_{a < k} \nu^{(n)}_a$. Each mass differs from $\nu_a$ by at most $(k - 1)/n$, so $\nu^{(n)} \to \nu$, and $\nu^{(n)} \in \Gamma$ for large $n$. Since every $\mu_a > 0$, the map $\nu \mapsto H(\nu \mid \mu)$ is continuous on $\Delta$, so $H(\nu^{(n)} \mid \mu) \to H(\nu \mid \mu)$. By @eq:ldev-types,
 $$ \frac1n \log \mathbb{P}(L_n \in \Gamma) \ge \frac1n \log \mathbb{P}(L_n = \nu^{(n)}) \ge -\frac{k \log(n + 1)}{n} - H(\nu^{(n)} \mid \mu) \to -H(\nu \mid \mu) . $$
-Take the supremum over $\nu \in \Gamma^\circ$. For the large deviation principle, note that $H(\cdot \mid \mu)$ is continuous, so in particular lower semicontinuous, and that $\Gamma \subseteq \bar\Gamma$ and $\Gamma^\circ \supseteq G$ for $\Gamma = F$ closed or $\Gamma = G$ open.
+Take the supremum over $\nu \in \Gamma^\circ$. For the large deviation principle, note that $H(\cdot \mid \mu)$ is continuous, so in particular lower semicontinuous, and apply the two bounds to $\Gamma = F$ for a closed set $F$ and to $\Gamma = G$ for an open set $G$. Then $\bar\Gamma = F$ in the first case and $\Gamma^\circ = G$ in the second.
 :::
 
 Sanov proved the theorem for laws on $\mathbb{R}$, with the weak convergence of laws as the topology [@sanov1957]. The finite case already contains the main idea: the probability of a set of profiles is decided by its most likely profile, and the number of profiles does not matter on the exponential scale.
@@ -109,7 +109,7 @@ $$ H(\nu \mid \mu) = \theta x - \Lambda(\theta) + H(\nu \mid \mu_\theta) \ge \th
 so $H(\nu \mid \mu) \ge I(x)$. By Step 4 of the proof of @thm:ldev-cramer, there is a $\theta$ with $\Lambda'(\theta) = x$. Then $\mu_\theta$ has the mean $x$ by @prop:ldev-tilted-mean, and $H(\mu_\theta \mid \mu) = \theta x - \Lambda(\theta) = I(x)$ by @eq:ldev-gibbs with $\nu = \mu_\theta$. If $H(\nu \mid \mu) = I(x)$, then $H(\nu \mid \mu_\theta) = 0$, and $\nu = \mu_\theta$ by part 1 of @prop:ldev-gibbs.
 :::
 
-The name comes from a general fact. If laws $\nu_n$ satisfy a large deviation principle with the rate $J$ and $f$ is continuous, then the images of $\nu_n$ under $f$ satisfy one with the rate $y \mapsto \inf\{J(\nu) : f(\nu) = y\}$ [@dembozeitouni1998, Theorem 4.2.1]. The map $f$ contracts the information in $L_n$ to one number.
+The name comes from a general fact. Let laws $\nu_n$ satisfy a large deviation principle with a good rate $J$, that is, one whose sets $\{J \le a\}$ are compact. If $f$ is continuous, then the images of $\nu_n$ under $f$ satisfy one with the rate $y \mapsto \inf\{J(\nu) : f(\nu) = y\}$ [@dembozeitouni1998, Theorem 4.2.1]. On the compact simplex $\Delta$, every lower semicontinuous rate is good. The map $f$ contracts the information in $L_n$ to one number.
 
 For the die and $x = 4$, the Go function `Gibbs` finds the tilted law of @fig:ldev-tilting with $\theta = 0.174629$, and `RelEntropy` gives $H(\mu_\theta \mid \mu) = 0.043253$. The test checks that this equals the value $I(4)$ computed by `Rate`. It also checks that another law with the mean $4$, the law with the mass $\frac12$ on $3$ and on $5$, has a larger relative entropy. The theorem also explains the tables of @sec:ldev-upper: given that the mean of the dice is $4$ or more, the most likely way is that each face appears with the frequency of the tilted law. Panel (b) of @fig:ldev-sanov shows the exponent of $\mathbb{P}(S_n \ge 4n)$ approaching $0.043253$.
 

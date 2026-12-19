@@ -67,7 +67,7 @@ For part 2, the upper bound is part 1 of @thm:ldev-upper. If $x < s$, then $I$ i
 
 So the Chernoff bound is sharp in the exponent: no better exponential rate is possible. The proof also suggests a picture. Given that $S_n/n$ lies near $x$, the terms behave like a sample from the tilted law $\mu_\theta$, the cheapest law with the mean $x$. @sec:ldev-sanov makes this precise for finite laws.
 
-The theorem holds with no condition on $\Lambda$ at all [@dembozeitouni1998, Theorem 2.2.3]. When $\Lambda$ is finite only near $0$, as for the exponential law, Step 4 may fail at points $x$ outside the range of $\Lambda'$, and the proof truncates $X_1$ there. When $D_\Lambda = \{0\}$, as for the Cauchy law, the rate is $0$ everywhere and the theorem says only that the probabilities do not decay exponentially.
+The theorem holds with no condition on $\Lambda$ at all [@dembozeitouni1998, Theorem 2.2.3]. When $D_\Lambda \ne \mathbb{R}$, the range of $\Lambda'$ can be smaller than the interior of the support. An example is the density proportional to $e^{-x}/(1 + x)^3$ on $[0, \infty)$, where $\Lambda'$ stays bounded at the edge $\theta = 1$ of $D_\Lambda$. Step 4 then fails at the points $x$ outside the range of $\Lambda'$, and the general proof truncates $X_1$ there. When $D_\Lambda = \{0\}$, as for the Cauchy law, the rate is $0$ everywhere and the theorem says only that the probabilities do not decay exponentially.
 
 ::: check chk:ldev-cramer
 1. For the fair coin, what does part 2 of @thm:ldev-cramer give for $x = 1$? Check it against $\mathbb{P}(S_n = n)$.
