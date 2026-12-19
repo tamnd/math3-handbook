@@ -21,7 +21,7 @@ Cuốn sách đặt ra ba câu hỏi. Khi nào một tổng các biến ngẫu n
 Khi đọc xong cuốn sách, bạn có thể:
 
 - dựng một mô hình xác suất trên nền độ đo, tính phân phối của một biến ngẫu nhiên, và dùng định lý π-λ để chứng minh hai phân phối trùng nhau;
-- tính kỳ vọng như tích phân, và đổi thứ tự giới hạn và kỳ vọng nhờ các định lý hội tụ đơn điệu, hội tụ bị chặn và hội tụ Vitali;
+- tính kỳ vọng như tích phân, và đổi thứ tự giới hạn và kỳ vọng nhờ các định lý hội tụ đơn điệu, hội tụ bị trội và hội tụ Vitali;
 - chứng minh các σ-đại số độc lập qua các phần tử sinh, và dùng các luật 0-1 của Kolmogorov và của Hewitt và Savage cùng các bổ đề của Borel và Cantelli;
 - chứng minh luật mạnh số lớn bằng bất đẳng thức cực đại của Kolmogorov và định lý ba chuỗi, và quyết định xem một chuỗi ngẫu nhiên có hội tụ hay không;
 - làm việc với sự hội tụ yếu, tính chặt và định lý Prokhorov, và dùng định lý portmanteau, biểu diễn Skorokhod và bổ đề Slutsky;

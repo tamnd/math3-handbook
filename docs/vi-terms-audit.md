@@ -206,6 +206,7 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - hyperbolic: the registry terms hyperbolic-sine, hyperbolic-cosine and hyperbolic-distance-disc, and their uses in N1, N5 and G3 (with the label of n5-conf-types), change from "hypebolic" to "hyperbolic", the form of every other registry term (G2, G3, N5). The hyperbola keeps "hypebol" (section 1).
 - topology, topological: write "tôpô" as one word, never "tô pô". The registry terms in D.yaml (thứ tự tôpô, thuật toán sắp xếp tôpô, minor tôpô) and N.yaml (tính chất tôpô, đường cong sin của nhà tôpô, liên hợp tôpô, bắc cầu tôpô, trộn tôpô, tương đương tôpô địa phương, entropy tôpô), the chapter titles of D12 Ch6 and N10 Ch10, and all vi text use "tôpô". A new translation uses "tôpô" too.
 - eigenvalue: write "trị riêng", never "giá trị riêng", in all volumes (section 1). The N.yaml terms are "bài toán trị riêng" (eigenvalue-problem) and "trị riêng cộng hưởng" (resonant eigenvalues). "giá trị riêng" stays only where it is not an eigenvalue: "giá trị riêng lẻ" (an individual value, S21, S22), "its own value" (F6 Ch4, P3 Ch4) and "separate values" (F4 Ch4).
+- dominated and bounded convergence: the dominated convergence theorem is "định lý hội tụ bị trội" (short form "hội tụ bị trội"; the dominating function is "hàm trội"). The bounded convergence theorem (@cor:mct-bounded) is "định lý hội tụ bị chặn". Write "bị chặn đều" only where the English says "uniformly bounded".
 
 ## 5. Words outside the registry
 
@@ -677,7 +678,7 @@ P3 Chapter 6 chose these words. The registry gives biến ngẫu nhiên phức, 
 
 | English | Vietnamese |
 |---|---|
-| bounded convergence theorem (@cor:mct-bounded) | định lý hội tụ bị chặn đều, as in N6; the dominated one stays định lý hội tụ bị chặn |
+| bounded convergence theorem (@cor:mct-bounded) | định lý hội tụ bị chặn, as in N6; the dominated one is định lý hội tụ bị trội (section 4) |
 | empirical characteristic function | hàm đặc trưng thực nghiệm |
 | tail bound, Taylor bound | cận đuôi, cận Taylor |
 | rate $\lambda$ (exponential law) | cường độ $\lambda$, as in P3 Chapter 2 |

@@ -47,7 +47,7 @@ Các phần tử ngẫu nhiên $X_n$ và $X$ của $S$ *hội tụ theo phân ph
 
 Các biến $X_n$ có thể nằm trên các không gian xác suất khác nhau, vì chỉ các phân phối của chúng tham gia vào định nghĩa. N6 định nghĩa sự hội tụ yếu của các độ đo hữu hạn theo cùng cách (@def:rmk-weak-convergence). Tên gọi “yếu” xuất phát từ giải tích hàm: đó là sự hội tụ của $\mu_n$ khi được thử với từng hàm $f$ một.
 
-Giới hạn là duy nhất. Nếu $\mu_n \Rightarrow \mu$ và $\mu_n \Rightarrow \nu$ thì $\int f \, d\mu = \int f \, d\nu$ với mỗi $f \in C_b(S)$. Với một tập đóng $F$, các hàm $f_k(x) = \max(0, 1 - k \, d(x, F))$ bị chặn và liên tục, và chúng giảm về $\mathbf{1}_F$ khi $k \to \infty$. Theo định lý hội tụ bị chặn (@thm:mct-dominated), $\mu(F) = \nu(F)$. Các tập đóng tạo thành một π-hệ sinh ra $\mathcal{B}(S)$, nên $\mu = \nu$ theo @thm:pspace-law-unique.
+Giới hạn là duy nhất. Nếu $\mu_n \Rightarrow \mu$ và $\mu_n \Rightarrow \nu$ thì $\int f \, d\mu = \int f \, d\nu$ với mỗi $f \in C_b(S)$. Với một tập đóng $F$, các hàm $f_k(x) = \max(0, 1 - k \, d(x, F))$ bị chặn và liên tục, và chúng giảm về $\mathbf{1}_F$ khi $k \to \infty$. Theo định lý hội tụ bị trội (@thm:mct-dominated), $\mu(F) = \nu(F)$. Các tập đóng tạo thành một π-hệ sinh ra $\mathcal{B}(S)$, nên $\mu = \nu$ theo @thm:pspace-law-unique.
 
 ## Trên đường thẳng, đó là hội tụ theo phân phối
 

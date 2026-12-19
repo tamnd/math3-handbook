@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-@prop:mct-series tích phân một chuỗi các hàm không âm từng số hạng, không cần điều kiện nào. Với một chuỗi có các số hạng mang cả hai dấu, hội tụ bị chặn cho cùng quy tắc đó dưới một điều kiện.
+@prop:mct-series tích phân một chuỗi các hàm không âm từng số hạng, không cần điều kiện nào. Với một chuỗi có các số hạng mang cả hai dấu, hội tụ bị trội cho cùng quy tắc đó dưới một điều kiện.
 
 ::: corollary cor:mct-series-signed
 Cho $g_1, g_2, \dots$ đo được với $\sum_k \int |g_k| \, d\mu < \infty$. Khi đó chuỗi $\sum_k g_k(x)$ hội tụ tuyệt đối với hầu hết $x$, tổng của nó khả tích, và

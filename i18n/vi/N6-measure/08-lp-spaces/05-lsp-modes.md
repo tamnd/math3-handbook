@@ -38,7 +38,7 @@ Cho $f_n$ và $f$ là các hàm hữu hạn hầu khắp nơi.
 ::: proof
 1. Theo bất đẳng thức Markov áp dụng cho $|f_n - f|^p$, $\mu\{|f_n - f| > \varepsilon\} \le \varepsilon^{-p} \lVert f_n - f \rVert_p^p \to 0$.
 2. Cố định $\varepsilon > 0$. Tại nơi $f_n \to f$, hàm chỉ thị của $\{|f_n - f| > \varepsilon\}$ bằng $0$ khi $n$ lớn. Vậy các hàm chỉ thị này dần về $0$ hầu khắp nơi, và chúng không quá $1$. Theo @cor:mct-bounded tích phân của chúng dần về $0$.
-3. Khi đó $|f| \le g$ hầu khắp nơi, và $|f_n - f|^p \le 2^p g^p$. Áp dụng định lý hội tụ bị chặn.
+3. Khi đó $|f| \le g$ hầu khắp nơi, và $|f_n - f|^p \le 2^p g^p$. Áp dụng định lý hội tụ bị trội.
 :::
 
 Chiều đảo của phần 2 sai (dãy máy đánh chữ), và một dãy con là nhiều nhất ta có thể lấy lại.

@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mct-link-p1
-1. Hội tụ bị chặn, với hàm bao $|X|$: $|X_n| \le |X|$, và $X_n \to X$ tại mọi kết cục.
+1. Hội tụ bị trội, với hàm bao $|X|$: $|X_n| \le |X|$, và $X_n \to X$ tại mọi kết cục.
 2. $\mathbb{E}[N] = 6$ và $m = \frac72$, nên trung bình của tổng là $21$. Các lần gieo xúc xắc độc lập và $N$ là một thời điểm dừng.
 3. Ở đó $\{N \ge 2\} = \{X_2 = 1\}$. Biến cố này không độc lập với $X_2$.
 :::
@@ -59,9 +59,9 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:mct-hypotheses
-1. Các hàm tăng tới $\mathbf{1}_{[0, \infty)}$, và $\int f_n = n \to \infty = \int f$. Định lý hội tụ đơn điệu áp dụng được. Định lý hội tụ bị chặn thì không: hàm bao nhỏ nhất là $\mathbf{1}_{[0, \infty)}$, hàm này không khả tích.
-2. $x^n \to 0$ với $x < 1$, nên $f = 0$ hầu khắp nơi, và $\int_0^1 x^n \, dx = \frac{1}{n + 1} \to 0$. Hằng số $1$ là một hàm bao khả tích trên $[0, 1]$, nên định lý hội tụ bị chặn áp dụng được. Dãy giảm, nên định lý hội tụ đơn điệu như đã phát biểu không áp dụng được, nhưng @exr:mct-decreasing thì áp dụng được.
-3. $e^{-nx} \to 0$ với $x > 0$, nên $f = 0$ hầu khắp nơi, và $\int_0^\infty e^{-nx} \, dx = \frac1n \to 0$. Hàm bao $e^{-x}$ khả tích, nên định lý hội tụ bị chặn áp dụng được. Một lần nữa dãy giảm.
+1. Các hàm tăng tới $\mathbf{1}_{[0, \infty)}$, và $\int f_n = n \to \infty = \int f$. Định lý hội tụ đơn điệu áp dụng được. Định lý hội tụ bị trội thì không: hàm bao nhỏ nhất là $\mathbf{1}_{[0, \infty)}$, hàm này không khả tích.
+2. $x^n \to 0$ với $x < 1$, nên $f = 0$ hầu khắp nơi, và $\int_0^1 x^n \, dx = \frac{1}{n + 1} \to 0$. Hằng số $1$ là một hàm bao khả tích trên $[0, 1]$, nên định lý hội tụ bị trội áp dụng được. Dãy giảm, nên định lý hội tụ đơn điệu như đã phát biểu không áp dụng được, nhưng @exr:mct-decreasing thì áp dụng được.
+3. $e^{-nx} \to 0$ với $x > 0$, nên $f = 0$ hầu khắp nơi, và $\int_0^\infty e^{-nx} \, dx = \frac1n \to 0$. Hàm bao $e^{-x}$ khả tích, nên định lý hội tụ bị trội áp dụng được. Một lần nữa dãy giảm.
 :::
 
 ::: solution exr:mct-nxn

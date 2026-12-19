@@ -171,7 +171,7 @@ Theo phần 1 với $s = 3$ và tiêu chuẩn M, chuỗi hội tụ đều trên
 :::
 
 ::: solution exr:ent-jensen-proof
-1. Với $r < 1$ hàm $1 - z$ không có không điểm trong $\bar D(0, r)$, nên @eq:ent-jensen cho $\int_0^{2\pi} \log |1 - re^{it}| \, dt = 0$. Với $\frac{1}{2} \le r \le 1$, $|1 - re^{it}|^2 = (1 - r)^2 + 4r \sin^2 \frac{t}{2} \ge 2 \sin^2 \frac{t}{2}$, và $|1 - re^{it}| \le 2$. Vậy $|\log |1 - re^{it}|| \le \log 2 + |\log(\sqrt{2} |\sin \frac{t}{2}|)|$, một hàm khả tích. Theo định lý hội tụ bị chặn, tích phân tại $r = 1$ bằng $0$.
+1. Với $r < 1$ hàm $1 - z$ không có không điểm trong $\bar D(0, r)$, nên @eq:ent-jensen cho $\int_0^{2\pi} \log |1 - re^{it}| \, dt = 0$. Với $\frac{1}{2} \le r \le 1$, $|1 - re^{it}|^2 = (1 - r)^2 + 4r \sin^2 \frac{t}{2} \ge 2 \sin^2 \frac{t}{2}$, và $|1 - re^{it}| \le 2$. Vậy $|\log |1 - re^{it}|| \le \log 2 + |\log(\sqrt{2} |\sin \frac{t}{2}|)|$, một hàm khả tích. Theo định lý hội tụ bị trội, tích phân tại $r = 1$ bằng $0$.
 2. Cho $b_1, \dots, b_k$ là các không điểm trên đường tròn, và $f = g \prod_j (z - b_j)$. Áp dụng @eq:ent-jensen cho $g$. Theo phần 1, sau khi đổi tỉ lệ, trung bình của $\log |re^{it} - b_j|$ là $\log r = \log |b_j|$. Vậy việc cộng thêm $\sum_j \log |z - b_j|$ cộng $k \log r$ vào cả hai vế, và các không điểm $b_j$ thêm các số hạng $\log(r/|b_j|) = 0$.
 3. Viết $f(z) = c \prod_k (z - a_k)$. Trung bình của $\log |f|$ là $\log |c| + \sum_k \log \max(r, |a_k|)$, theo sự kiện của @exr:ent-jensen-polynomial, mà phần 1 mở rộng cho $|a_k| = r$. Giá trị $\log |f(0)|$ là $\log |c| + \sum_k \log |a_k|$. Hiệu của chúng là $\sum_{|a_k| < r} \log \frac{r}{|a_k|}$.
 :::

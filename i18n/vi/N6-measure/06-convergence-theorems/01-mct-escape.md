@@ -63,7 +63,7 @@ Mỗi định lý của chương này cấm một vài trong ba cách thoát. H�
 | Định lý | Giả thiết | Bướu | Gai | Bệ |
 | --- | --- | --- | --- | --- |
 | Hội tụ đơn điệu | $0 \le f_1 \le f_2 \le \cdots$ | không tăng | không tăng | không tăng |
-| Hội tụ bị chặn | một hàm bao khả tích | hàm bao không khả tích | hàm bao không khả tích | hàm bao không khả tích |
+| Hội tụ bị trội | một hàm bao khả tích | hàm bao không khả tích | hàm bao không khả tích | hàm bao không khả tích |
 | Vitali | khả tích đều, $\mu(X) < \infty$ | $\mu(X) = \infty$ | không khả tích đều | $\mu(X) = \infty$ |
 
 Bổ đề Fatou cho phép cả ba. Nó nói rằng khối lượng có thể bị mất trong giới hạn nhưng không bao giờ được tạo ra.

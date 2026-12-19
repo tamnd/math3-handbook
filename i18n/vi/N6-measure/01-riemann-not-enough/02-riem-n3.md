@@ -61,7 +61,7 @@ Tiêu chuẩn này cũng gợi ý một cách chữa. Nếu giá trị của m�
 
 Sau đó N3 đã dựng một tích phân trong đó điều này xảy ra. Một hàm bậc thang $\varphi$ có tích phân $\sum_i c_i (x_i - x_{i-1})$ (@def:leb-step-function). Một hàm trên là giới hạn hầu khắp nơi của một dãy tăng các hàm bậc thang có tích phân bị chặn. Một hàm là [[lebesgue-integrable|khả tích Lebesgue]] nếu nó là hiệu của hai hàm trên, với hiệu các tích phân của chúng là tích phân của nó (@def:leb-integrable, @def:leb-integral). Với một hàm khả tích Riemann, tích phân mới trùng với tích phân cũ (@thm:leb-riemann-agree).
 
-Với tích phân này, cả ba ví dụ của @sec:riem-limits đều được sửa chữa. Hàm Dirichlet bằng $0$ [[almost-everywhere|hầu khắp nơi]], nên nó khả tích với tích phân $0$. Hàm chỉ thị $\mathbf 1_S$ bằng $1 - u$ với hàm trên $u = \lim (1 - \varphi_k)$, nên nó khả tích với tích phân $1 - \frac12 = \frac12$. N3 đã phát biểu định lý hội tụ đơn điệu và định lý hội tụ bị chặn (@thm:leb-monotone-convergence, @thm:leb-dominated-convergence) và tính đầy đủ của $L^1$ (@thm:leb-l1-complete); Chương 6 và 8 chứng minh chúng.
+Với tích phân này, cả ba ví dụ của @sec:riem-limits đều được sửa chữa. Hàm Dirichlet bằng $0$ [[almost-everywhere|hầu khắp nơi]], nên nó khả tích với tích phân $0$. Hàm chỉ thị $\mathbf 1_S$ bằng $1 - u$ với hàm trên $u = \lim (1 - \varphi_k)$, nên nó khả tích với tích phân $1 - \frac12 = \frac12$. N3 đã phát biểu định lý hội tụ đơn điệu và định lý hội tụ bị trội (@thm:leb-monotone-convergence, @thm:leb-dominated-convergence) và tính đầy đủ của $L^1$ (@thm:leb-l1-complete); Chương 6 và 8 chứng minh chúng.
 
 ## Những gì còn lại
 

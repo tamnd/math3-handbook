@@ -27,7 +27,7 @@ Cho $1 \le p \le \infty$. Khi đó $L^p(\mu)$ đầy đủ, nên nó là một k
 ::: proof
 Cho $p < \infty$, và cho $(f_n)$ là một dãy Cauchy trong $L^p$. Chọn $n_1 < n_2 < \cdots$ với $\lVert f_m - f_n \rVert_p \le 2^{-k}$ khi $m, n \ge n_k$, và đặt $h_k = f_{n_k}$. Cho $G$ như trong @eq:lsp-envelope, và cho $G_K = |h_1| + \sum_{j < K} |h_{j+1} - h_j|$ là các tổng riêng của nó, như trong @fig:lsp-fast-cauchy. Theo bất đẳng thức Minkowski, $\lVert G_K \rVert_p \le \lVert h_1 \rVert_p + 1$. Vì $G_K^p \uparrow G^p$, định lý hội tụ đơn điệu cho $\lVert G \rVert_p \le \lVert h_1 \rVert_p + 1 < \infty$. Vậy $G < \infty$ hầu khắp nơi.
 
-Tại nơi $G$ hữu hạn, chuỗi $h_1 + \sum_j (h_{j+1} - h_j)$ hội tụ tuyệt đối, nên $h_k(x)$ có một giới hạn $f(x)$. Đặt $f = 0$ trên tập không nơi $G = \infty$. Khi đó $f$ đo được (@thm:mfn-limits), và $|f| \le G$ vì mỗi $|h_k| \le G$. Vậy $f \in L^p$, và $|h_k - f|^p \le (2G)^p$, một hàm khả tích. Theo định lý hội tụ bị chặn, $\lVert h_k - f \rVert_p \to 0$. Cuối cùng, với $n \ge n_k$,
+Tại nơi $G$ hữu hạn, chuỗi $h_1 + \sum_j (h_{j+1} - h_j)$ hội tụ tuyệt đối, nên $h_k(x)$ có một giới hạn $f(x)$. Đặt $f = 0$ trên tập không nơi $G = \infty$. Khi đó $f$ đo được (@thm:mfn-limits), và $|f| \le G$ vì mỗi $|h_k| \le G$. Vậy $f \in L^p$, và $|h_k - f|^p \le (2G)^p$, một hàm khả tích. Theo định lý hội tụ bị trội, $\lVert h_k - f \rVert_p \to 0$. Cuối cùng, với $n \ge n_k$,
 $$ \lVert f_n - f \rVert_p \le \lVert f_n - h_k \rVert_p + \lVert h_k - f \rVert_p \le 2^{-k} + \lVert h_k - f \rVert_p , $$
 nên $f_n \to f$ trong $L^p$. Nếu ngay từ đầu $f_n \to f$ trong $L^p$, thì $(f_n)$ là một dãy Cauchy, và dãy con $(h_k)$ ở trên hội tụ hầu khắp nơi về một giới hạn bằng $f$ trong $L^p$, nghĩa là bằng $f$ hầu khắp nơi.
 

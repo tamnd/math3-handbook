@@ -68,7 +68,7 @@ Vì $\mathbb{P}(|Z| > 2.5758) = 0.01$, khoảng $[-a, a]$ với $a = M + 2.5758 
 :::
 
 ::: solution exr:wconv-closed-open
-1. Cho $V$ phân phối đều trên $(0, 1)$. Khi đó $\mu_n$ là phân phối của $V/n$, và $\mathbb{E}[f(V/n)] \to f(0)$ với $f \in C_b(\mathbb{R})$ theo định lý hội tụ bị chặn (@thm:mct-dominated).
+1. Cho $V$ phân phối đều trên $(0, 1)$. Khi đó $\mu_n$ là phân phối của $V/n$, và $\mathbb{E}[f(V/n)] \to f(0)$ với $f \in C_b(\mathbb{R})$ theo định lý hội tụ bị trội (@thm:mct-dominated).
 2. $F = \{0\}$ là tập đóng, với $\mu_n(F) = 0 < 1 = \delta_0(F)$. $G = (0, 1)$ là tập mở, với $\mu_n(G) = 1 > 0 = \delta_0(G)$ với mọi $n$.
 3. Các biên là $\{-1, 1\}$, $\{0, 1\}$, $\{0, 2\}$ và $\{1/2\}$. Vậy $(-1, 1)$ và $\{1/2\}$ là các tập liên tục của $\delta_0$, còn $[0, 1]$ và $(0, 2)$ thì không. Với $(-1, 1)$ và $\{1/2\}$ các khối lượng hội tụ, tới $1$ và tới $0$. Với $[0, 1]$ chúng cũng hội tụ, $1 \to 1$, dù tập này không phải là tập liên tục. Với $(0, 2)$ chúng không hội tụ: $\mu_n((0, 2)) = 1$ và $\delta_0((0, 2)) = 0$.
 :::

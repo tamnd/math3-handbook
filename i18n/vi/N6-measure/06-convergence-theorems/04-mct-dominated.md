@@ -1,5 +1,5 @@
 ---
-title: Định lý hội tụ bị chặn
+title: Định lý hội tụ bị trội
 source: content/N6-measure/06-convergence-theorems/04-mct-dominated.md
 source_hash: "e8772ab9"
 translator: agent
@@ -22,12 +22,12 @@ Các hàm $f_n(x) = \frac{n \sin(x/n)}{x(1 + x^2)}$ với $n = 1, 2, 4$ nằm d�
 
 ## Định lý
 
-::: theorem thm:mct-dominated (Định lý hội tụ bị chặn)
+::: theorem thm:mct-dominated (Định lý hội tụ bị trội)
 Cho $f_1, f_2, \dots$ và $f$ là các hàm đo được trên $X$ với giá trị trong $\mathbb{R}$, với $f_n \to f$ hầu khắp nơi. Cho $g$ khả tích, với $|f_n| \le g$ hầu khắp nơi với mọi $n$. Khi đó $f$ khả tích,
 $$ \lim_{n \to \infty} \int |f_n - f| \, d\mu = 0 , \qquad \text{và} \qquad \lim_{n \to \infty} \int f_n \, d\mu = \int f \, d\mu . $$ {#eq:mct-dominated}
 :::
 
-Đây là **định lý hội tụ bị chặn**. Một hàm khả tích $g$ với $|f_n| \le g$ với mọi $n$ là một **hàm trội** của dãy, tức là một hàm bao khả tích theo cách nói của @sec:mct-escape.
+Đây là **định lý hội tụ bị trội**. Một hàm khả tích $g$ với $|f_n| \le g$ với mọi $n$ là một **hàm trội** của dãy, tức là một hàm bao khả tích theo cách nói của @sec:mct-escape.
 
 ::: proof
 Chỉ có đếm được điều kiện, nên chúng cùng đúng bên ngoài một tập không $N$. Trên $N$, đặt mọi hàm bằng $0$; theo @prop:lint-zero-ae không tích phân nào thay đổi. Bây giờ $f_n \to f$ và $|f_n| \le g$ tại mọi điểm, nên $|f| \le g$, và $f$ khả tích.
@@ -48,11 +48,11 @@ Cho $\mu(X) < \infty$, và cho $f_n$ và $f$ đo được, với $f_n \to f$ h�
 Hằng số $C$ khả tích, vì $\int C \, d\mu = C \mu(X) < \infty$.
 :::
 
-Đây là định lý hội tụ bị chặn đều. Nó cần $\mu(X) < \infty$: các bệ và các bướu bị chặn bởi $1$ trên $[0, \infty)$, và chúng làm mất khối lượng.
+Đây là định lý hội tụ bị chặn. Nó cần $\mu(X) < \infty$: các bệ và các bướu bị chặn bởi $1$ trên $[0, \infty)$, và chúng làm mất khối lượng.
 
 ## Các định lý của N3
 
-N3 đã phát biểu các định lý hội tụ đơn điệu và hội tụ bị chặn cho tích phân của nó trên $[a, b]$ và để lại phần chứng minh cho tập sách này. Theo @sec:lint-riemann, tích phân của N3 là tích phân theo độ đo Lebesgue trên $[a, b]$, nên bây giờ ta có thể chứng minh chúng.
+N3 đã phát biểu các định lý hội tụ đơn điệu và hội tụ bị trội cho tích phân của nó trên $[a, b]$ và để lại phần chứng minh cho tập sách này. Theo @sec:lint-riemann, tích phân của N3 là tích phân theo độ đo Lebesgue trên $[a, b]$, nên bây giờ ta có thể chứng minh chúng.
 
 *Chứng minh @thm:leb-dominated-convergence.* Giới hạn $f$ đo được vì độ đo Lebesgue đầy đủ (@prop:mfn-ae-change). Vậy đây là @thm:mct-dominated với $\mu = m$ trên $[a, b]$.
 

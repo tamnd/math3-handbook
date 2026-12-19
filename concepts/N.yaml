@@ -6384,10 +6384,10 @@
 - id: dominated-convergence-theorem
   term:
     en: dominated convergence theorem
-    vi: định lý hội tụ bị chặn
+    vi: định lý hội tụ bị trội
   forms:
     en: [dominated convergence]
-    vi: [hội tụ bị chặn]
+    vi: [hội tụ bị trội]
   home: N6/06-convergence-theorems/04-mct-dominated
   prerequisites: [fatou-lemma, integrable-function-measure]
   mathlib: MeasureTheory.tendsto_integral_of_dominated_convergence

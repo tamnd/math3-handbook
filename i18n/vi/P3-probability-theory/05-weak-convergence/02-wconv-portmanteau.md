@@ -11,7 +11,7 @@ Hội tụ yếu được định nghĩa thông qua các hàm. Mục này dịch
 ## Hai ví dụ
 
 ::: example ex:wconv-shrinking-normal (Một phân phối chuẩn co lại về một điểm)
-Cho $\mu_s$ là phân phối chuẩn $N(0, s^2)$. Khi $s \to 0$, $\mu_s \Rightarrow \delta_0$, khối lượng điểm tại $0$: với $f \in C_b(\mathbb{R})$ và $Z$ chuẩn tắc, $\int f \, d\mu_s = \mathbb{E}[f(sZ)] \to f(0)$ theo định lý hội tụ bị chặn.
+Cho $\mu_s$ là phân phối chuẩn $N(0, s^2)$. Khi $s \to 0$, $\mu_s \Rightarrow \delta_0$, khối lượng điểm tại $0$: với $f \in C_b(\mathbb{R})$ và $Z$ chuẩn tắc, $\int f \, d\mu_s = \mathbb{E}[f(sZ)] \to f(0)$ theo định lý hội tụ bị trội.
 
 Lấy tập đóng $F = [0, 1]$ và tập mở $G = (0, 1)$. Cả hai đều nhận khối lượng $\mu_s(F) = \mu_s(G) = \Phi(1/s) - \frac12$. Giá trị này là $0.4772$ với $s = 0.5$, và được làm tròn thành $0.5000$ với $s = 0.2$ và $s = 0.08$. Giới hạn gán cho $F$ khối lượng $1$ và cho $G$ khối lượng $0$. Vậy
 $$ \lim_{s \to 0} \mu_s(F) = \tfrac12 < 1 = \delta_0(F) , \qquad \lim_{s \to 0} \mu_s(G) = \tfrac12 > 0 = \delta_0(G) . $$
@@ -58,7 +58,7 @@ Cho $\mu_n$ và $\mu$ là các phân phối trên một không gian mêtric $S$.
 
 (2) ⇒ (3). Cho $F$ đóng và $f_k$ như trong @eq:wconv-fk. Vì $\mathbf{1}_F \le f_k$,
 $$ \limsup_n \mu_n(F) \le \lim_n \int f_k \, d\mu_n = \int f_k \, d\mu . $$
-Khi $k \to \infty$, $\int f_k \, d\mu \to \mu(F)$ theo định lý hội tụ bị chặn.
+Khi $k \to \infty$, $\int f_k \, d\mu \to \mu(F)$ theo định lý hội tụ bị trội.
 
 (3) ⇔ (4). Phần bù của một tập mở là tập đóng, và $\mu_n(G) = 1 - \mu_n(G^c)$.
 
@@ -67,7 +67,7 @@ $$ \limsup_n \mu_n(A) \le \limsup_n \mu_n(\overline{A}) \le \mu(\overline{A}) = 
 
 (5) ⇒ (1). Cho $f \in C_b(S)$. Sau phép đổi $f \mapsto af + b$ với các hằng số $a > 0$ và $b$, ta có thể giả sử $0 < f < 1$. Với $t \in (0, 1)$, tập $\{f > t\}$ là mở và bao đóng của nó nằm trong tập đóng $\{f \ge t\}$, nên $\partial \{f > t\} \subseteq \{f = t\}$. Các tập $\{f = t\}$ với các $t$ khác nhau thì rời nhau, nên có không quá đếm được tập trong số đó có khối lượng dương dưới $\mu$. Với mọi $t$ còn lại, $\{f > t\}$ là một tập liên tục và $\mu_n(f > t) \to \mu(f > t)$. Theo công thức đuôi (@prop:fub-tail-formula),
 $$ \int f \, d\mu_n = \int_0^1 \mu_n(f > t) \, dt \to \int_0^1 \mu(f > t) \, dt = \int f \, d\mu , $$
-theo định lý hội tụ bị chặn trên $[0, 1]$: các hàm dưới dấu tích phân bị chặn bởi $1$ và hội tụ bên ngoài một tập đếm được các giá trị $t$, tập này có độ dài $0$.
+theo định lý hội tụ bị trội trên $[0, 1]$: các hàm dưới dấu tích phân bị chặn bởi $1$ và hội tụ bên ngoài một tập đếm được các giá trị $t$, tập này có độ dài $0$.
 :::
 
 Trong @ex:wconv-shrinking-normal, các bất đẳng thức (3) và (4) là ngặt với $F = [0, 1]$ và $G = (0, 1)$. Trong @ex:wconv-point-masses, $A = (0, 1]$ không phải là một tập liên tục của $\delta_0$, và (5) không đúng với tập này. Dạng (2) hữu ích trong các chứng minh, vì các hàm Lipschitz dễ ước lượng. Dạng (5) trên đường thẳng, với $A = (-\infty, x]$, là nửa của @prop:wconv-cdf mà ta đã chứng minh trước.

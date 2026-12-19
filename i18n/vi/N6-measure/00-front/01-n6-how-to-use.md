@@ -16,14 +16,14 @@ Năm phần của cuốn sách này và các chương trong mỗi phần. Một 
 
 Lý thuyết độ đo là ngôn ngữ của phần lớn giải tích hiện đại. Xác suất là lý thuyết độ đo với tổng khối lượng bằng 1: một biến cố là một tập đo được, một biến ngẫu nhiên là một hàm đo được, và một kỳ vọng là một tích phân. Giải tích Fourier làm việc trong các không gian $L^1$ và $L^2$ mà cuốn sách này xây dựng. Phương trình đạo hàm riêng, lý thuyết ergodic và lý thuyết độ đo hình học đều bắt đầu từ các định lý giới hạn của Chương 6 và từ đạo hàm của độ đo trong Chương 9 và 10.
 
-Cuốn sách đặt ra ba câu hỏi. Những tập nào có thể có một kích thước, và kích thước đó được xây dựng thế nào? Ta lấy tích phân theo một kích thước thế nào để giới hạn và tích phân giao hoán với nhau? Ta lấy đạo hàm của một kích thước theo một kích thước khác thế nào? Các câu trả lời là cách xây dựng độ đo Lebesgue của Carathéodory, các định lý hội tụ đơn điệu và hội tụ bị chặn, và định lý Radon-Nikodym. Cột mốc của cuốn sách nối chúng lại với nhau. Định lý vi phân Lebesgue nói rằng trung bình của một hàm khả tích trên các hình cầu nhỏ quanh một điểm tiến tới giá trị của hàm tại hầu khắp mọi điểm.
+Cuốn sách đặt ra ba câu hỏi. Những tập nào có thể có một kích thước, và kích thước đó được xây dựng thế nào? Ta lấy tích phân theo một kích thước thế nào để giới hạn và tích phân giao hoán với nhau? Ta lấy đạo hàm của một kích thước theo một kích thước khác thế nào? Các câu trả lời là cách xây dựng độ đo Lebesgue của Carathéodory, các định lý hội tụ đơn điệu và hội tụ bị trội, và định lý Radon-Nikodym. Cột mốc của cuốn sách nối chúng lại với nhau. Định lý vi phân Lebesgue nói rằng trung bình của một hàm khả tích trên các hình cầu nhỏ quanh một điểm tiến tới giá trị của hàm tại hầu khắp mọi điểm.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - giải thích vì sao tích phân Riemann hỏng khi qua giới hạn, và vì sao không thể định nghĩa độ dài trên mọi tập con của đường thẳng;
 - làm việc với σ-đại số, họ sinh và tập Borel, và chứng minh hai độ đo bằng nhau nhờ định lý π-λ;
 - xây dựng độ đo Lebesgue trên $\mathbb{R}$ và $\mathbb{R}^n$, và độ đo của một hàm tăng, từ một độ đo ngoài;
-- lấy tích phân của một hàm đo được theo một độ đo bất kỳ, và dùng các định lý hội tụ đơn điệu và hội tụ bị chặn cùng bổ đề Fatou;
+- lấy tích phân của một hàm đo được theo một độ đo bất kỳ, và dùng các định lý hội tụ đơn điệu và hội tụ bị trội cùng bổ đề Fatou;
 - tính tích phân kép bằng các định lý Fubini và Tonelli, và biết khi nào thứ tự lấy tích phân là quan trọng;
 - làm việc trong các không gian $L^p$ với các bất đẳng thức Hölder và Minkowski, tích chập và các kiểu hội tụ;
 - tách một độ đo có dấu thành phần dương và phần âm, và tìm đạo hàm của một độ đo theo một độ đo khác;

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hội tụ yếu là một phát biểu về các phân phối. Hội tụ hầu chắc chắn là một phát biểu về các biến trên cùng một không gian, và nó dễ dùng hơn nhiều: giới hạn của các hàm, bổ đề Fatou và hội tụ bị chặn đều áp dụng được. Biểu diễn Skorokhod nói rằng ta luôn có thể đi từ phát biểu thứ nhất sang phát biểu thứ hai, bằng một cách chọn các biến thích hợp. Trên đường thẳng, cách chọn đó là phép biến đổi phân vị của @prop:pspace-quantile-sample.
+Hội tụ yếu là một phát biểu về các phân phối. Hội tụ hầu chắc chắn là một phát biểu về các biến trên cùng một không gian, và nó dễ dùng hơn nhiều: giới hạn của các hàm, bổ đề Fatou và hội tụ bị trội áp dụng được. Biểu diễn Skorokhod nói rằng ta luôn có thể đi từ phát biểu thứ nhất sang phát biểu thứ hai, bằng một cách chọn các biến thích hợp. Trên đường thẳng, cách chọn đó là phép biến đổi phân vị của @prop:pspace-quantile-sample.
 
 ## Ghép cặp phân vị
 

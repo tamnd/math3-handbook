@@ -43,7 +43,7 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Vì $X_n \to X$ theo xác suất nên $\mathbb{P}(A_n) < \delta$ với mọi $n$ đủ lớn, và khi đó vế phải nhỏ hơn $3\varepsilon$. Cuối cùng, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
 :::
 
-Định lý Vitali chứa định lý hội tụ bị chặn, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó lại chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n - 0| = 1$ không tiến tới $0$: định lý nói rằng họ này không thể khả tích đều, điều ta đã thấy trong @ex:pexp-ui-three-families. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.
+Định lý Vitali chứa định lý hội tụ bị trội, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó lại chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n - 0| = 1$ không tiến tới $0$: định lý nói rằng họ này không thể khả tích đều, điều ta đã thấy trong @ex:pexp-ui-three-families. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.
 
 ::: pitfall pit:pexp-vitali-means (Kỳ vọng hội tụ không kéo theo tính khả tích đều)
 Sự hội tụ của các kỳ vọng $\mathbb{E}[X_n] \to \mathbb{E}[X]$ yếu hơn khẳng định 2. Đặt $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$. Khi đó $\mathbb{E}[X_n] = 0$ với mọi $n$ và $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n| = 2$. Hai gai ngược dấu triệt tiêu nhau trong kỳ vọng. Với các biến không âm, sự triệt tiêu này không xảy ra được, và bổ đề Scheffé dưới đây làm cho nhận xét này trở nên chính xác.
@@ -60,7 +60,7 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 :::
 
 ::: proof
-1. Vì $|x| = 2x^+ - x$ nên $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$. Biến $(X - X_n)^+$ tiến tới $0$ hầu chắc chắn và nằm giữa $0$ và $X$, một biến khả tích. Theo định lý hội tụ bị chặn, $\mathbb{E}[(X - X_n)^+] \to 0$. Ngoài ra $\mathbb{E}[X - X_n] \to 0$ theo giả thiết. Vậy $\mathbb{E}|X - X_n| \to 0$.
+1. Vì $|x| = 2x^+ - x$ nên $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$. Biến $(X - X_n)^+$ tiến tới $0$ hầu chắc chắn và nằm giữa $0$ và $X$, một biến khả tích. Theo định lý hội tụ bị trội, $\mathbb{E}[(X - X_n)^+] \to 0$. Ngoài ra $\mathbb{E}[X - X_n] \to 0$ theo giả thiết. Vậy $\mathbb{E}|X - X_n| \to 0$.
 
 2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Chặn tương tự cũng đúng cho $P(A) - P_n(A)$.
 :::

@@ -25,7 +25,7 @@ thay cho hàm sinh mômen. Bốn bước thay đổi như sau.
 
 1. Hàm $\psi_Y$ tồn tại với mọi phân phối và mọi số thực $t$, vì $|e^{itY}| = 1$. Không cần điều kiện nào về các đuôi.
 2. Với các $Y_i$ độc lập, hàm đặc trưng của tổng là tích, theo cùng lập luận như với hàm sinh mômen.
-3. Nếu $\mathbb{E}[Y] = 0$ và $\mathbb{E}[Y^2] = 1$, thì $\psi_Y(s) = 1 - \frac{s^2}{2} + o(s^2)$. Chứng minh dùng cận $|e^{ix} - 1 - ix + \frac{x^2}{2}| \le \min(\frac{|x|^3}{6}, x^2)$ và định lý hội tụ bị chặn, và nó chỉ cần mômen bậc hai.
+3. Nếu $\mathbb{E}[Y] = 0$ và $\mathbb{E}[Y^2] = 1$, thì $\psi_Y(s) = 1 - \frac{s^2}{2} + o(s^2)$. Chứng minh dùng cận $|e^{ix} - 1 - ix + \frac{x^2}{2}| \le \min(\frac{|x|^3}{6}, x^2)$ và định lý hội tụ bị trội, và nó chỉ cần mômen bậc hai.
 4. Phân phối chuẩn tắc có $\psi_Z(t) = e^{-t^2/2}$. Định lý liên tục Lévy nói rằng $\psi_{Z_n}(t) \to \psi_Z(t)$ với mọi số thực $t$ kéo theo $Z_n \xrightarrow{d} Z$.
 
 @lem:clt-exp-limit đúng với $c_n$ phức, với cùng chứng minh, và bước 3 cho $\psi_{Z_n}(t) = \psi_Y(\frac{t}{\sqrt n})^n \to e^{-t^2/2}$. Giải tích của kỳ vọng phức và chứng minh định lý Lévy nằm trong Tập P3. Sách của Billingsley có cả hai [@billingsley1995].

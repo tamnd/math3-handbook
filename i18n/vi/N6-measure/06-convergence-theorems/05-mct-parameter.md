@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nhiều hàm được định nghĩa bằng tích phân, chẳng hạn hàm gamma $\Gamma(s) = \int_0^\infty x^{s - 1} e^{-x} \, dx$ của N1, hoặc
 $$ F(t) = \int_0^\infty e^{-tx} \, \frac{\sin x}{x} \, dx \qquad (t > 0). $$ {#eq:mct-sinc-laplace}
-@fig:mct-parameter cho thấy các hàm dưới dấu tích phân này với vài giá trị của $t$, và hàm $F$ mà chúng cho. $F$ có liên tục không? Ta có thể lấy đạo hàm dưới dấu tích phân không? Cả hai câu hỏi đều về giới hạn của các tích phân, nên hội tụ bị chặn trả lời chúng.
+@fig:mct-parameter cho thấy các hàm dưới dấu tích phân này với vài giá trị của $t$, và hàm $F$ mà chúng cho. $F$ có liên tục không? Ta có thể lấy đạo hàm dưới dấu tích phân không? Cả hai câu hỏi đều về giới hạn của các tích phân, nên hội tụ bị trội trả lời chúng.
 
 ::: figure fig:mct-parameter {fig=n6-mct-parameter width=0.95}
 Trái: các hàm $x \mapsto e^{-tx} \frac{\sin x}{x}$ với $t = 0.2, 0.5, 1$ trên $(0, 12]$. Một $t$ lớn hơn làm tắt các sóng nhanh hơn. Phải: tích phân $F(t)$ của @eq:mct-sinc-laplace với $0 < t \le 4$, mà @prop:mct-sinc-laplace chỉ ra là bằng $\frac{\pi}{2} - \arctan t$.

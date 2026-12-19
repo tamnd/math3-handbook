@@ -36,7 +36,7 @@ Cho $X_n \to X$ trong $L^2$.
 Với dãy máy chữ của @ex:pexp-four-sequences:
 
 1. Tính $\mathbb{E}|X_n|^p$ với mỗi $p \ge 1$, và chứng minh rằng $X_n \to 0$ trong mọi $L^p$.
-2. Chứng minh rằng $\sup_n X_n = 1$ tại mọi điểm. Vậy dãy máy chữ bị chặn bởi hằng số $1$. Vì sao định lý hội tụ bị chặn không cho hội tụ hầu chắc chắn?
+2. Chứng minh rằng $\sup_n X_n = 1$ tại mọi điểm. Vậy dãy máy chữ bị chặn bởi hằng số $1$. Vì sao định lý hội tụ bị trội không cho hội tụ hầu chắc chắn?
 3. Chứng minh rằng dãy con $n_k = 2^{k + 1} - 1$ hội tụ về $0$ tại mọi $\omega \in [0, 1)$.
 :::
 

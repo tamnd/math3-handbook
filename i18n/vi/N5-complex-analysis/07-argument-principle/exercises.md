@@ -68,7 +68,7 @@ Chứng minh phần 1 của @thm:argp-hurwitz mà không dùng định lý Rouch
 ::: exercise exr:argp-szego {level=4 source=szego1924}
 Cho $s_n(w) = \sum_{k = 0}^{n} w^k/k!$.
 
-1. Cho $|z| > 1$. Chứng tỏ rằng $\frac{n!}{(nz)^n} s_n(nz) \to \frac{1}{1 - 1/z}$ khi $n \to \infty$, đều địa phương trong $|z| > 1$. Gợi ý: viết tổng bắt đầu từ số hạng cuối và dùng định lý hội tụ bị chặn.
+1. Cho $|z| > 1$. Chứng tỏ rằng $\frac{n!}{(nz)^n} s_n(nz) \to \frac{1}{1 - 1/z}$ khi $n \to \infty$, đều địa phương trong $|z| > 1$. Gợi ý: viết tổng bắt đầu từ số hạng cuối và dùng định lý hội tụ bị trội.
 2. Cho $|z| < 1$. Chứng tỏ rằng $\frac{n!}{(nz)^n} \big( e^{nz} - s_n(nz) \big) \to \frac{z}{1 - z}$, đều địa phương trong $|z| < 1$.
 3. Dùng công thức Stirling để chứng tỏ rằng $\big| (nz)^n / (n! \, e^{nz}) \big|^{1/n} \to |z e^{1 - z}|$.
 4. Cho $K$ là một tập compact không giao đường tròn $|z| = 1$ và đường cong $|z e^{1 - z}| = 1$, $|z| \le 1$. Suy ra rằng $s_n(nz)$ không có không điểm trong $K$ với $n$ lớn.
