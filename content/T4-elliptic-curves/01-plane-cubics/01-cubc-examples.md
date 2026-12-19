@@ -2,13 +2,13 @@
 title: Lines through rational points
 ---
 
-For conics T1 found all rational points from one point with a family of lines. This section tries the same idea on cubics, where each line gives one new point.
+T1 found all rational points of a conic from one of them by lines. On a cubic each line gives one new point.
 
 ## Conics
 
 The circle $x^2 + y^2 = 1$ has the rational point $(-1, 0)$. The line through it with slope $t$ is $y = t(x + 1)$. Substituting gives
 $$ x^2 + t^2(x + 1)^2 - 1 = (x + 1)\bigl( (1 + t^2)x - (1 - t^2) \bigr) = 0 . $$
-The other root $x = (1 - t^2)/(1 + t^2)$ is rational when $t$ is, and the line from $(-1, 0)$ to a rational point has a rational slope (@fig:cubc-conic-line). T1 proved this for every conic (@prop:dio-conic-line).
+The other root $x = (1 - t^2)/(1 + t^2)$ is rational when $t$ is, and the line from $(-1, 0)$ to a rational point has a rational slope (@fig:cubc-conic-line). T1 proved this for every conic that has a rational point and is not a pair of lines (@prop:dio-conic-line).
 
 ::: figure fig:cubc-conic-line {fig=t4-cubc-conic-line width=0.6}
 The lines through $(-1, 0)$ with slopes $t = 1/3$, $1/2$, $2$ and $-1/2$ meet the circle $x^2 + y^2 = 1$ again at $(4/5, 3/5)$, $(3/5, 4/5)$, $(-3/5, 4/5)$ and $(3/5, -4/5)$. Each rational slope gives a rational point, and every rational point other than $(-1, 0)$ comes from one slope.
@@ -38,7 +38,7 @@ Repeating the construction gives $x = 2\,340\,922\,881/58\,675\,600$, and the de
 
 ## What can go wrong
 
-The count "three points on a line" has three gaps.
+The count of three points on a line has three gaps.
 
 1. Points at infinity. The vertical line $x = 3$ meets $y^2 = x^3 - 2$ only at $(3, \pm 5)$ (@sec:cubc-projective).
 2. Multiplicity. The tangent at $(3, 5)$ meets the curve there twice. @sec:cubc-intersection counts this.

@@ -2,7 +2,7 @@
 title: The chord-and-tangent rule
 ---
 
-On a nonsingular cubic every line through two points has a third point. Over $\mathbb{Q}$ this operation never leaves the rational points, and with the point $O$ it becomes an addition, which Chapter 2 proves to be a group law.
+On a nonsingular cubic every line through two points has a third point. Over $\mathbb{Q}$ it stays rational, and with $O$ it gives an addition, which Chapter 2 proves to be a group law.
 
 ## The third point
 
@@ -11,15 +11,13 @@ Let $C : F = 0$ be a nonsingular plane cubic over $K$. Then no line is contained
 :::
 
 ::: proof
-Suppose the line $Z = 0$, after a change of coordinates over $\overline{K}$, is contained in $C$. Then $F(X, Y, 0)$ vanishes on the infinite set $\mathbb{P}^1(\overline{K})$, so it is 0 and $F = ZG$ with $G$ of degree 2. The line $Z = 0$ meets the conic $G = 0$ in some point $R$ over $\overline{K}$: either the line lies in the conic, or @thm:cubc-line-cubic gives two points. At $R$ the product rule gives $\nabla F(R) = G(R)\nabla Z + Z(R)\nabla G(R) = 0$, so $R$ is a singular point of $C$.
+Suppose the line $Z = 0$, after a change of coordinates over $\overline{K}$, is contained in $C$; the change keeps $C$ nonsingular, since the gradient transforms by an invertible matrix. Then $F(X, Y, 0)$ vanishes on the infinite set $\mathbb{P}^1(\overline{K})$, so it is 0 and $F = ZG$ with $G$ of degree 2. The line $Z = 0$ meets the conic $G = 0$ in some point $R$ over $\overline{K}$: either the line lies in the conic, or @thm:cubc-line-cubic gives two points. At $R$ the product rule gives $\nabla F(R) = G(R)\nabla Z + Z(R)\nabla G(R) = 0$, so $R$ is a singular point of $C$.
 :::
 
 Let $P$ and $Q$ be points of a nonsingular cubic $C$, and $L$ the line through them, or the tangent at $P$ if $P = Q$. By the lemma and @thm:cubc-line-cubic, $L$ meets $C$ in three points counted with multiplicity, and $P$ and $Q$ use up two of them.
 
 ::: definition def:cubc-chord-tangent (The chord-and-tangent rule)
-Let $C$ be a nonsingular plane cubic and $L$ the line through the points $P$ and $Q$ of $C$, or the tangent line at $P$ if $P = Q$. List the points in which $L$ meets $C$ over $\overline{K}$, each as often as its intersection multiplicity, as $P$, $Q$, $R$. The point $P * Q$ is the third point $R$. If $C$ is a Weierstrass cubic with its point $O = [0 : 1 : 0]$, then
-$$ P + Q = O * (P * Q) . $$
-The construction of $P * Q$ and $P + Q$ is the **chord-and-tangent rule**.
+Let $C$ be a nonsingular plane cubic and $L$ the line through the points $P$ and $Q$ of $C$, or the tangent line at $P$ if $P = Q$. List the points in which $L$ meets $C$ over $\overline{K}$, each as often as its intersection multiplicity, as $P$, $Q$, $R$. The point $P * Q$ is the third point $R$. If $C$ is a Weierstrass cubic with its point $O = [0 : 1 : 0]$, then $P + Q = O * (P * Q)$. The construction of $P * Q$ and $P + Q$ is the **chord-and-tangent rule**.
 :::
 
 If the line is tangent at $P$ and $Q \neq P$, then $P * Q = P$. If $P$ is a flex, then $P * P = P$. The operation is symmetric, $P * Q = Q * P$, and $P * (P * Q) = Q$, since the same line passes through all three points.
@@ -30,11 +28,11 @@ If the line is tangent at $P$ and $Q \neq P$, then $P * Q = P$. If $P$ is a flex
 Let $C$ be a nonsingular plane cubic over $K$, and let $P$ and $Q$ be points of $C$ with coordinates in $K$. Then $P * Q$ has coordinates in $K$. If $C$ is a Weierstrass cubic, then $P + Q$ has coordinates in $K$ too.
 :::
 
-The proof is @exr:cubc-rational-third-proof. Restricted to the line, which has an equation over $K$, $F$ is a binary cubic over $K$ with two known roots, and dividing by them leaves a linear factor over $K$. So for $K = \mathbb{Q}$ the rule is an operation on $C(\mathbb{Q})$, which is why the method of Diophantus and Bachet produces rational points.
+The proof is @exr:cubc-rational-third-proof. Restricted to the line, which has an equation over $K$, $F$ is a binary cubic over $K$ with two known roots, and dividing by them leaves a linear factor over $K$. So for $K = \mathbb{Q}$ the rule is an operation on $C(\mathbb{Q})$.
 
 ## The formulas for Weierstrass cubics
 
-Let $C : y^2 = x^3 + ax + b$ with $-4a^3 - 27b^2 \neq 0$, and let $P = (x_1, y_1)$ and $Q = (x_2, y_2)$ be affine points of $C$.
+Let $K$ be a field with $2 \neq 0$ and $C : y^2 = x^3 + ax + b$ with $-4a^3 - 27b^2 \neq 0$, and let $P = (x_1, y_1)$ and $Q = (x_2, y_2)$ be affine points of $C$.
 
 By @ex:cubc-weierstrass-infinity the line through $O$ and $(x_0, y_0)$ is the vertical line $x = x_0$. So $O * (x_0, y_0) = (x_0, -y_0)$, the reflection in the $x$-axis. By @ex:cubc-o-flex, $O * O = O$. Now the affine cases.
 
@@ -43,7 +41,7 @@ By @ex:cubc-weierstrass-infinity the line through $O$ and $(x_0, y_0)$ is the ve
 $$ x_3 = \lambda^2 - x_1 - x_2 , \qquad y_3 = y_1 + \lambda(x_3 - x_1) , $$
 and $P * Q = (x_3, y_3)$ and $P + Q = (x_3, -y_3)$.
 
-In case 2 the line $y = \lambda x + \nu$ gives the cubic $x^3 + ax + b - (\lambda x + \nu)^2$, whose roots add up to $\lambda^2$. The tangent slope is $-f_x/f_y$ by @thm:cubc-singular-test.
+In case 2 the line $y = \lambda x + \nu$ gives $x^3 + ax + b - (\lambda x + \nu)^2$, whose roots add up to $\lambda^2$; the tangent slope is $-f_x/f_y$ (@thm:cubc-singular-test).
 
 So $P + O = O * (O * P) = P$, and $-P = O * P$ has $P + (-P) = O * O = O$.
 
@@ -68,7 +66,7 @@ The package computes the third point with one rule for chords and tangents, with
 2. if $P \neq Q$, put $d = Q - P$; otherwise put $d = (-f_y(P), f_x(P))$, and stop with an error if $d = 0$
 3. compute $g(t) = f(P + td)$ at $t = 0, 1, 2, 3$
 4. find the coefficients $c_3$ and $c_2$ of $t^3$ and $t^2$ in $g$ from the differences of these four values
-5. if $c_3 = 0$, the third point is the point $[d_1 : d_2 : 0]$ at infinity
+5. if $c_3 = c_2 = 0$, stop with an error, since the line lies on the curve; if only $c_3 = 0$, the third point is the point $[d_1 : d_2 : 0]$ at infinity
 6. otherwise put $t_3 = -c_2/c_3 - 1$ for a chord and $t_3 = -c_2/c_3$ for a tangent
 7. return $P + t_3 d$
 :::

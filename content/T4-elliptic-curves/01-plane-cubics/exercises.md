@@ -37,7 +37,7 @@ The point $(-1, 4)$ lies on $y^2 = x^3 + 17$. Find the tangent line there, the t
 :::
 
 ::: exercise exr:cubc-flexes-e2 {level=2}
-Find the flexes of $y^2 = x^3 + 1$ over $\mathbb{C}$. Which of them are rational? (At an affine point $(x_0, y_0)$ with $y_0 \neq 0$, restrict to the tangent line $y = y_0 + m(x - x_0)$ and look at the second derivative of $f(x) - (y_0 + m(x - x_0))^2$ at $x_0$, where $f = x^3 + 1$.)
+Find the flexes of $y^2 = x^3 + 1$ over $\mathbb{C}$. Which of them are rational? (At $(x_0, y_0)$ with $y_0 \neq 0$, take the second derivative of $f(x) - (y_0 + m(x - x_0))^2$ at $x_0$, where $f = x^3 + 1$ and $m$ is the tangent slope.)
 :::
 
 ::: exercise exr:cubc-node-param {level=2}
@@ -94,8 +94,7 @@ Newton's *Enumeratio linearum tertii ordinis* of 1704 sorts the real cubic curve
 ::: exercise exr:cubc-fermat-tangent {level=4 source=weil1984}
 Fermat's tangent method on $y^2 = x^3 - 2$, as Weil tells it [@weil1984, Chapter II], produces from one rational point another.
 
-1. Show that the tangent at a rational point $(x, y)$ with $y \neq 0$ of $y^2 = x^3 + c$ meets the curve again at a point with first coordinate
-$$ x' = \frac{x^4 - 8cx}{4y^2} . $$
+1. Show that the tangent at a rational point $(x, y)$ with $y \neq 0$ of $y^2 = x^3 + c$ meets the curve again at a point with first coordinate $x' = (x^4 - 8cx)/(4y^2)$.
 2. For $c = -2$, start from $(3, 5)$ and apply the formula twice. Check the values $129/100$ and $2\,340\,922\,881/58\,675\,600$ of @sec:cubc-examples.
 3. Let $v(r)$ be the exponent of 2 in a nonzero rational $r$. Show that if $v(x) = -2k$ with $k \geq 1$, then $v(y) = -3k$ and $v(x') = -2k - 2$. Deduce that the tangent method, repeated from $(3, 5)$, gives infinitely many rational points.
 :::

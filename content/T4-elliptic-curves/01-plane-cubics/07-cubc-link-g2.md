@@ -2,7 +2,7 @@
 title: "Link: the projective plane in geometry"
 ---
 
-G2 builds the projective plane from geometry, as the plane of a painter in which parallel lines meet. This section matches it with the algebraic plane of this chapter. The later chapters do not depend on it.
+G2 builds the projective plane from geometry, as the plane of a painter in which parallel lines meet. This section matches it with the plane of this chapter; later chapters do not use it.
 
 ## Points at infinity, charts and conics {#sec:cubc-link-projective link=G2}
 

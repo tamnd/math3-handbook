@@ -2,11 +2,11 @@
 title: Lines meeting curves
 ---
 
-A line meets a cubic in three points, counted the right way. This section says how to count, using one fact: over an algebraically closed field a polynomial of degree $d$ in one variable is a product of $d$ linear factors.
+This section counts the points of a line on a curve, using that over an algebraically closed field a polynomial of degree $d$ in one variable is a product of $d$ linear factors.
 
 ## Restricting a curve to a line
 
-Let $C : F = 0$ be a curve of degree $d$ over $K$, and let $L$ be the line through two distinct points $[p]$ and $[q]$ of $\mathbb{P}^2(K)$. The points of $L$ are $[sp + tq]$ for $[s : t] \in \mathbb{P}^1(K)$. Put $G(s, t) = F(sp + tq)$. Then $G$ is 0 or homogeneous of degree $d$ in $s$ and $t$. If $G = 0$, every point of $L$ lies on $C$, even over an extension of $K$, and we say that $L$ is contained in $C$. A point $R = [s_0p + t_0q]$ lies on $C$ exactly when $G(s_0, t_0) = 0$, that is, by the factor theorem, when the linear form $t_0s - s_0t$ divides $G$.
+Let $C : F = 0$ be a curve of degree $d$ over $K$, and let $L$ be the line through two distinct points $[p]$ and $[q]$ of $\mathbb{P}^2(K)$. The points of $L$ are $[sp + tq]$ for $[s : t] \in \mathbb{P}^1(K)$. Put $G(s, t) = F(sp + tq)$. Then $G$ is 0 or homogeneous of degree $d$. If $G = 0$, every point of $L$ lies on $C$, even over an extension of $K$: $L$ is contained in $C$. A point $R = [s_0p + t_0q]$ lies on $C$ exactly when $G(s_0, t_0) = 0$, that is, by the factor theorem, when the linear form $t_0s - s_0t$ divides $G$.
 
 ::: definition def:cubc-multiplicity (Intersection multiplicity of a line)
 Let $L$ be a line not contained in the curve $C : F = 0$, with points $[sp + tq]$, and let $G(s, t) = F(sp + tq)$. The **intersection multiplicity** $I_R(C, L)$ of $C$ and $L$ at the point $R = [s_0p + t_0q]$ is the exponent of the highest power of $t_0s - s_0t$ that divides $G$. The line $L$ is tangent to $C$ at $R$ when $I_R(C, L) \geq 2$.
@@ -73,13 +73,12 @@ Three lines meet $y^2 = x^3 + 1$. Left: $y = x + 1$ meets it at $(-1, 0)$, $(0, 
 
 ## A conic meets a curve of degree d in 2d points
 
-A conic is a copy of a line, so it meets a curve of degree $d$ in $2d$ points. Let $K$ be algebraically closed with $2 \neq 0$, and let $Q : G = 0$ with $G(v) = v^{\mathsf T}Sv$ for a symmetric invertible $3 \times 3$ matrix $S$. Choose a point $[p_0]$ of $Q$ and a plane $W$ of $K^3$ not containing $p_0$, with basis $w_1$, $w_2$. For $v = sw_1 + tw_2$ put
+Let $K$ be algebraically closed with $2 \neq 0$, and let $Q : G = 0$ with $G(v) = v^{\mathsf T}Sv$ for a symmetric invertible $3 \times 3$ matrix $S$. Choose a point $[p_0]$ of $Q$ and a plane $W$ of $K^3$ not containing $p_0$, with basis $w_1$, $w_2$. For $v = sw_1 + tw_2$ put
 $$ \varphi(s, t) = G(v)\, p_0 - 2\,(p_0^{\mathsf T}Sv)\, v , $$
 the second point in which the line through $[p_0]$ and $[v]$ meets $Q$. Then $[s : t] \mapsto [\varphi(s, t)]$ is a bijection from $\mathbb{P}^1(K)$ onto $Q(K)$, with coordinates homogeneous of degree 2 (@exr:cubc-bezout-conic-param). For a curve $C : F = 0$ of degree $d$, define $I_R(C, Q)$ as the multiplicity of the root $[s_0 : t_0]$ of $F \circ \varphi$, where $R = [\varphi(s_0, t_0)]$.
 
 ::: proposition prop:cubc-bezout-conic (A conic meets a curve of degree d in 2d points)
-Let $K$ be algebraically closed with $2 \neq 0$, let $Q$ be a conic $v^{\mathsf T}Sv = 0$ with $S$ invertible, and let $C$ be a curve of degree $d$ with $Q(K) \not\subseteq C(K)$. Then
-$$ \sum_{R \in Q(K)} I_R(C, Q) = 2d . $$
+Let $K$ be algebraically closed with $2 \neq 0$, let $Q$ be a conic $v^{\mathsf T}Sv = 0$ with $S$ invertible, and let $C$ be a curve of degree $d$ with $Q(K) \not\subseteq C(K)$. Then $\sum_{R \in Q(K)} I_R(C, Q) = 2d$.
 :::
 
 ::: proof
@@ -87,9 +86,7 @@ The polynomial $F \circ \varphi$ is not 0, since $\varphi$ is onto $Q(K)$, so it
 :::
 
 ::: example ex:cubc-parabola-e2 (A parabola and the second curve)
-The parabola $YZ = X^2$ has the simpler bijection $[s : t] \mapsto [st : s^2 : t^2]$. Put it into $F = Y^2Z - X^3 - Z^3$:
-$$ F(st, s^2, t^2) = s^4t^2 - s^3t^3 - t^6 = t^2\,(s^4 - s^3t - t^4) . $$
-The factor $t^2$ says that they meet twice at $O$, where both have the tangent $Z = 0$. The factor $s^4 - s^3t - t^4$ gives the four affine points $(x, x^2)$ with $x^4 - x^3 - 1 = 0$.
+The parabola $YZ = X^2$ has the simpler bijection $[s : t] \mapsto [st : s^2 : t^2]$. Put it into $F = Y^2Z - X^3 - Z^3$: $F(st, s^2, t^2) = t^2\,(s^4 - s^3t - t^4)$. The factor $t^2$ says that they meet twice at $O$, where both have the tangent $Z = 0$. The factor $s^4 - s^3t - t^4$ gives the four affine points $(x, x^2)$ with $x^4 - x^3 - 1 = 0$.
 :::
 
 ::: remark rem:cubc-bezout (Bézout's theorem)

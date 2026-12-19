@@ -34,9 +34,10 @@ def plot(c):
     up = [(x, math.sqrt(max(x ** 3 + 17, 0))) for x in xs]
     c.curve([(x, -y) for x, y in reversed(up)] + up, color="accent")
     c.segment((-3.0, 2.0), (4.8, 9.8), color="ink", width=0.7)
-    c.arrow((4, -10.6), (4, 11.3), color="muted", width=0.6, dash="dashed")
+    c.segment((4, -10.6), (4, -1.5), color="muted", width=0.6, dash="dashed")
+    c.arrow((4, 0), (4, 11.3), color="muted", width=0.6, dash="dashed")
     c.label((4, 11.3), r"\text{to } O", pos="left", color="muted", size="footnotesize")
     c.point(P, r"P", pos="above left", color="ink", size="footnotesize")
     c.point(Q, r"Q", pos="above left", color="ink", size="footnotesize")
     c.point(R, r"P * Q", pos="above left", color="ink", size="footnotesize")
-    c.point((4, -9), r"P + Q", pos="left", color="accent", size="footnotesize")
+    c.point((4, -9), r"P + Q", pos="below left", color="accent", size="footnotesize")

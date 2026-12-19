@@ -10,15 +10,15 @@ Fermat read Bachet's edition and wrote his observations in its margin. He used t
 
 Newton's *Enumeratio linearum tertii ordinis*, printed with the Opticks in 1704 [@newton1704], sorted the real plane cubics. He brought each cubic to one of a few forms, one of them $y^2 = ax^3 + bx^2 + cx + d$, and counted 72 species. He also saw that every cubic is a projection of one of the five divergent parabolas. The five shapes of @exr:cubc-newton are his.
 
-Poincaré's long paper of 1901 on the arithmetic of algebraic curves [@poincare1901] turned the chord-and-tangent rule into a structure. He studied the rational points of a cubic as a set closed under the rule, and asked for the least number of points from which all others come. That number is the rank of Chapter 4. Mordell proved in 1922 that it is finite.
+Poincaré's long paper of 1901 on the arithmetic of algebraic curves [@poincare1901] turned the chord-and-tangent rule into a structure. He studied the rational points of a cubic as a set closed under the rule, and asked for the least number of points from which all others come. Its free part is the rank of Chapter 4. Mordell proved in 1922 that it is finite.
 
 ## Where it goes
 
 Chapter 2 proves that the chord-and-tangent rule makes the points of a nonsingular Weierstrass cubic into an abelian group, with $O$ as zero. The proof of associativity uses the nine points in which two cubics meet, the case $d = e = 3$ of @rem:cubc-bezout. A nonsingular Weierstrass cubic, with its point $O$, is an [[elliptic-curve|elliptic curve]], and over $\mathbb{C}$ it is the complex torus of N5. Chapter 4 measures the growth of the denominators in @exr:cubc-chord-sequence by the height of a point.
 
-Bézout's theorem in general and the genus of a curve belong to algebraic geometry. The genus of a nonsingular plane cubic is 1, which is why @thm:cubc-not-rational holds over every field.
+Bézout's theorem in general and the genus of a curve belong to algebraic geometry. The genus of a nonsingular plane cubic is 1, which is why no nonsingular plane cubic is rational over any field; the curve $y^2 = x^3 - x$ itself is singular in characteristic 2.
 
-The package `examples/T4/cubic` lists the points of a cubic over $\mathbb{F}_p$ (@alg:cubc-proj) and its singular points (@alg:cubc-singular). It computes the third point and the sum exactly (@alg:cubc-third). In Mathlib [@mathlib2026], `WeierstrassCurve` is a Weierstrass equation over a ring. `WeierstrassCurve.Affine.Equation` and `WeierstrassCurve.Affine.equation_iff` say that a point lies on it. `WeierstrassCurve.Affine.Nonsingular` and `WeierstrassCurve.Affine.nonsingular_iff` are the gradient test of @thm:cubc-singular-test. The formulas of @sec:cubc-chord-tangent are `WeierstrassCurve.Affine.slope`, `WeierstrassCurve.Affine.addX` and `WeierstrassCurve.Affine.negY`. The projective form is `WeierstrassCurve.Projective`.
+In Mathlib [@mathlib2026], `WeierstrassCurve` is a Weierstrass equation over a ring, and `WeierstrassCurve.Affine.Equation` says that a point lies on it. `WeierstrassCurve.Affine.Nonsingular` and `WeierstrassCurve.Affine.nonsingular_iff` are the gradient test of @thm:cubc-singular-test. The formulas of @sec:cubc-chord-tangent are `WeierstrassCurve.Affine.slope`, `WeierstrassCurve.Affine.addX` and `WeierstrassCurve.Affine.negY`. The projective form is `WeierstrassCurve.Projective`.
 
 ## Other books
 

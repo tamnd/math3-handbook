@@ -26,7 +26,7 @@ POS = ["below", "above", "below right", "below right"]
 def plot(c):
     c.axes(-1.6, 3.8, -7.4, 7.4, xlabel="x", ylabel="y", xticks=[1, 2, 3], yticks=[-6, 6], zero="", over=0.2)
     for s in (1, -1):
-        c.segment((-1.5, -1.5 * s), (3.6, 3.6 * s), color=tint("ink", 0.6), width=0.5, dash="dashed")
+        c.segment((-0.4, -0.4 * s), (1.0, 1.0 * s), color=tint("ink", 0.6), width=0.5, dash="dashed")
     ts = [-2.1 + 4.2 * i / 400 for i in range(401)]
     c.curve([(t * t - 1, t * (t * t - 1)) for t in ts], color="accent")
     for t, (x, y), nm, pos in zip(SLOPES, POINTS, NAMES, POS):

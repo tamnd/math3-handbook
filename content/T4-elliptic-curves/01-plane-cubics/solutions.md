@@ -80,9 +80,7 @@ example : E.toAffine.Equation 3 5 := by
 :::
 
 ::: solution exr:cubc-tangent-17
-The slope is $3x^2/(2y) = 3/8$ at $(-1, 4)$, so the tangent is $y = 4 + 3(x + 1)/8$. Then $x_3 = 9/64 + 2 = 137/64$ and
-$$ y_3 = 4 + \frac 38\left(\frac{137}{64} + 1\right) = 4 + \frac{603}{512} = \frac{2651}{512} . $$
-Check: $(2651/512)^2 = 7\,027\,801/262\,144$ and $(137/64)^3 + 17 = 2\,571\,353/262\,144 + 4\,456\,448/262\,144$, the same. So $2 \cdot (-1, 4) = (137/64, -2651/512)$.
+The slope is $3x^2/(2y) = 3/8$ at $(-1, 4)$, so the tangent is $y = 4 + 3(x + 1)/8$. Then $x_3 = 9/64 + 2 = 137/64$ and $y_3 = 4 + \frac 38(137/64 + 1) = 4 + 603/512 = 2651/512$. Check: $(2651/512)^2 = 7\,027\,801/262\,144$ and $(137/64)^3 + 17 = 2\,571\,353/262\,144 + 4\,456\,448/262\,144$, the same. So $2 \cdot (-1, 4) = (137/64, -2651/512)$.
 :::
 
 ::: solution exr:cubc-flexes-e2
@@ -102,9 +100,7 @@ For $P + 3P$ with $3P = (-1, -1)$ the slope is $(-1 - 0)/(-1 - 0) = 1$, so $x_3 
 :::
 
 ::: solution exr:cubc-chord-sequence
-Call `Multiples` of the package on $(-2, 3)$ with $n = 10$. The first coordinates are $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ and
-$$ x(10P) = \frac{2621479238320017368}{21550466484219504001} . $$
-The numbers of digits of the denominators are 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. The growth is about quadratic, and the denominators are squares. Chapter 4 explains both with the height of a point. The test `TestChordSequence` checks these digits and $x(10P)$.
+Call `Multiples` of the package on $(-2, 3)$ with $n = 10$. The first coordinates are $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ and $x(10P) = 2621479238320017368/21550466484219504001$. The numbers of digits of the denominators are 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. The growth is about quadratic, and the denominators are squares. Chapter 4 explains both with the height of a point. The test `TestChordSequence` checks these digits and $x(10P)$.
 :::
 
 ::: solution exr:cubc-singular-test-proof
@@ -126,7 +122,7 @@ Let $B(u, v) = u^{\mathsf T}Sv$, so $G(u + v) = G(u) + 2B(u, v) + G(v)$.
 
 1. If $G = 0$ on a plane $U$, then $B = 0$ on $U$, since $2 \neq 0$. So $S$ maps $U$ into the vectors orthogonal to $U$, of dimension 1, against $S$ invertible.
 2. Put $a = G(v)$ and $b = -2B(p_0, v)$. Then $G(ap_0 + bv) = 2abB(p_0, v) + b^2G(v) = b\,(2aB(p_0, v) + bG(v)) = b\,(2G(v)B(p_0, v) - 2B(p_0, v)G(v)) = 0$. If $b \neq 0$, then $\varphi \neq 0$, since $v \notin Kp_0$. If $b = 0$ and $G(v) = 0$, the line through $[p_0]$ and $[v]$ would lie in $Q$, against part 1.
-3. $[\varphi(v)] = [p_0]$ exactly when $B(p_0, v) = 0$, which happens at one point $[v]$ of $W$, since $Sp_0 \neq 0$. A point $R \neq [p_0]$ of $Q$ lies on exactly one line through $[p_0]$, which meets $W$ in one point $[v]$. The two roots of $b(2aB(p_0, v) + bG(v))$ on that line are $[p_0]$ and $[\varphi(v)]$, so $[\varphi(v)] = R$, and the map is a bijection.
+3. $[\varphi(v)] = [p_0]$ exactly when $B(p_0, v) = 0$, which happens at one point $[v]$ of $W$, since $p_0 \notin W$ and $Sp_0 \neq 0$. A point $R \neq [p_0]$ of $Q$ lies on exactly one line through $[p_0]$, which meets $W$ in one point $[v]$. The two roots of $b(2aB(p_0, v) + bG(v))$ on that line are $[p_0]$ and $[\varphi(v)]$, so $[\varphi(v)] = R$. Distinct lines through $[p_0]$ meet only at $[p_0]$, so distinct points $[v]$ other than that one give distinct images, and the map is a bijection.
 :::
 
 ::: solution exr:cubc-nine-flexes
@@ -142,8 +138,7 @@ $$ H(R) = \det\begin{pmatrix} 2a & b & 0 \\ b & 2c & 2 \\ 0 & 2 & 0 \end{pmatrix
 :::
 
 ::: solution exr:cubc-fermat-tangent
-1. The slope of the tangent is $\lambda = 3x^2/(2y)$, and $x' = \lambda^2 - 2x$ by @sec:cubc-chord-tangent. Using $y^2 = x^3 + c$,
-$$ x' = \frac{9x^4 - 8xy^2}{4y^2} = \frac{9x^4 - 8x^4 - 8cx}{4y^2} = \frac{x^4 - 8cx}{4y^2} . $$
+1. The slope of the tangent is $\lambda = 3x^2/(2y)$, and $x' = \lambda^2 - 2x$ by @sec:cubc-chord-tangent. Using $y^2 = x^3 + c$, $x' = (9x^4 - 8xy^2)/(4y^2) = (9x^4 - 8x^4 - 8cx)/(4y^2) = (x^4 - 8cx)/(4y^2)$.
 2. For $(3, 5)$: $x' = (81 + 48)/100 = 129/100$. For $(129/100, 383/1000)$: $x^4 + 16x = 276\,922\,881/10^8 + 2064/100 = 2\,340\,922\,881/10^8$ and $4y^2 = 586\,756/10^6$, so $x' = 2\,340\,922\,881/58\,675\,600$.
 3. Since $v(x^3) = -6k < 1 = v(-2)$, $v(y^2) = v(x^3 - 2) = -6k$ and $v(y) = -3k$. In the numerator $v(x^4) = -8k < 4 - 2k = v(16x)$, so $v(x^4 + 16x) = -8k$. The denominator has $v(4y^2) = 2 - 6k$. So $v(x') = -8k - 2 + 6k = -2k - 2$. Starting from $x = 129/100$, with $k = 1$, the exponents are $-2, -4, -6, \ldots$, all different, so the points are all different. Each has $y \neq 0$, so the tangent can be taken again, and $y^2 = x^3 - 2$ has infinitely many rational points.
 :::

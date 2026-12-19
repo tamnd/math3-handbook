@@ -10,7 +10,7 @@ title: Singular and nonsingular cubics
 Let $C : F = 0$ be a projective plane curve over $K$. A point $R$ of $C$ over a field containing $K$ is a **singular point** of $C$ if $F_X(R) = F_Y(R) = F_Z(R) = 0$. The curve $C$ is a **nonsingular curve** if it has no singular point over an algebraic closure $\overline{K}$ of $K$.
 :::
 
-The condition does not depend on the coordinates of $R$, since each partial derivative is homogeneous. At a nonsingular point $R$ the curve has the single tangent line $\nabla F(R) \cdot X = 0$. The definition asks about $\overline{K}$ because a singular point might have coordinates outside $K$. In the chart two derivatives are enough.
+The condition does not depend on the coordinates of $R$, since each partial derivative is homogeneous. At a nonsingular point $R$ the curve has the single tangent line $F_X(R)X + F_Y(R)Y + F_Z(R)Z = 0$. A singular point might have coordinates outside $K$, hence $\overline{K}$. In the chart two derivatives are enough.
 
 ::: theorem thm:cubc-singular-test (The gradient test in the chart)
 Let $C : F = 0$ be a curve of degree $d$ and $f(x, y) = F(x, y, 1)$. A point $(a, b)$ of the chart is a singular point of $C$ if and only if $f(a, b) = f_x(a, b) = f_y(a, b) = 0$. If $(a, b)$ is a nonsingular point of $C$, its tangent line is $f_x(a, b)(x - a) + f_y(a, b)(y - b) = 0$.
@@ -47,7 +47,7 @@ We prove part 2; part 1 is @exr:cubc-node-param. Let $f = y^2 - x^3$, so $f_x = 
 The point $(t^2, t^3)$ lies on the curve. If $(x, y) \neq (0, 0)$ lies on it, then $x \neq 0$. Put $t = y/x$. Then $t^2 = x^3/x^2 = x$ and $t^3 = tx = y$, and $t = t^3/t^2$ is the only such $t$. Only $t = 0$ goes to $(0, 0)$.
 :::
 
-The parameter $t = y/x$ is the slope of the line through the singular point. @fig:cubc-node-cusp shows the two curves.
+@fig:cubc-node-cusp shows the two curves.
 
 ::: figure fig:cubc-node-cusp {fig=t4-cubc-node-cusp width=0.9}
 Left: the node $y^2 = x^3 + x^2$, with its tangent lines $y = x$ and $y = -x$ at the origin. The loop lies over $-1 \leq x \leq 0$. Right: the cusp $y^2 = x^3$, with its single tangent line $y = 0$ at the origin.
@@ -55,11 +55,10 @@ Left: the node $y^2 = x^3 + x^2$, with its tangent lines $y = x$ and $y = -x$ at
 
 ## Weierstrass cubics
 
-For the Weierstrass cubics of this book the test reduces to the discriminant of A5 (@def:cgal-discriminant), the number $\Delta(f) = a^4\delta^2$ for a cubic $f$ with leading coefficient $a$. It is 0 exactly when $f$ has a multiple root.
+For the Weierstrass cubics of this book the test reduces to the discriminant of A5 (@def:cgal-discriminant), $\Delta(f) = c^4\prod_{i<j}(\alpha_i-\alpha_j)^2$, where $\alpha_1, \alpha_2, \alpha_3$ are the roots of $f$ in $\overline{K}$ and $c$ is its leading coefficient. It is 0 exactly when $f$ has a multiple root.
 
 ::: proposition prop:cubc-weierstrass-smooth (Weierstrass cubics)
-Let $K$ be a field with $2 \neq 0$ and let $f \in K[x]$ be a cubic with leading coefficient 1. The curve $y^2 = f(x)$ is nonsingular if and only if $f$ has no multiple root in $\overline{K}$, that is, if and only if $\Delta(f) \neq 0$. For $f = x^3 + ax + b$,
-$$ \Delta(f) = -4a^3 - 27b^2 . $$
+Let $K$ be a field with $2 \neq 0$ and let $f \in K[x]$ be a cubic with leading coefficient 1. The curve $y^2 = f(x)$ is nonsingular if and only if $f$ has no multiple root in $\overline{K}$, that is, if and only if $\Delta(f) \neq 0$. For $f = x^3 + ax + b$, $\Delta(f) = -4a^3 - 27b^2$.
 :::
 
 The proof is @exr:cubc-weierstrass-smooth-proof, using @thm:sepn-multiple-root of A5; the formula is @prop:cgal-cubic-formula. The running curves give the following numbers.
@@ -71,7 +70,7 @@ The proof is @exr:cubc-weierstrass-smooth-proof, using @thm:sepn-multiple-root o
 | $y^2 = x^3 - x$ | $x^3 - x$ | $4$ |
 | $y^2 + y = x^3 - x$ | $x^3 - x + 1/4$ | $37/16$ |
 
-The fourth curve is $(y + 1/2)^2 = x^3 - x + 1/4$. The four curves are nonsingular over $\mathbb{Q}$. A prime $p \geq 3$ not dividing the numerator of $\Delta$ keeps the curve nonsingular over $\mathbb{F}_p$. The second curve is singular over $\mathbb{F}_3$, at $(2, 0)$, and the fourth over $\mathbb{F}_{37}$.
+The fourth curve is $(y + 1/2)^2 = x^3 - x + 1/4$. All four are nonsingular over $\mathbb{Q}$. A prime $p \geq 3$ not dividing the numerator of $\Delta$ keeps the curve nonsingular over $\mathbb{F}_p$. The second curve is singular over $\mathbb{F}_3$, at $(2, 0)$, and the fourth over $\mathbb{F}_{37}$.
 
 ::: pitfall pit:cubc-char-two (Characteristic 2)
 Over a field with $2 = 0$ every curve $y^2 = f(x)$ is singular. There $f_y = 0$, so take $x_0$ in $\overline{\mathbb{F}_2}$ with $f'(x_0) = 0$ and $y_0$ the square root of $f(x_0)$. The third curve is singular over $\mathbb{F}_2$ at $(1, 0)$. The terms $a_1xy$ and $a_3y$ of the general Weierstrass equation avoid this. The fourth curve $y^2 + y = x^3 - x$ has $f_y = 2y + 1 = 1$ over $\mathbb{F}_2$, so it is nonsingular there.
@@ -85,9 +84,9 @@ Over a field with $2 = 0$ every curve $y^2 = f(x)$ is singular. There $f_y = 0$,
 3. | if $F$, $F_X$, $F_Y$ and $F_Z$ all vanish at $(x, y, z)$ in $\mathbb{F}_p$, output $[x : y : z]$
 :::
 
-The function `SingularPoints` of the package does this, with the derivatives computed formally. Its test finds $[2 : 0 : 1]$ on the first curve over $\mathbb{F}_3$, $[1 : 0 : 1]$ on the third over $\mathbb{F}_2$, and none on the fourth over $\mathbb{F}_2$. For $y^2 = f(x)$ and $p$ odd no point is missed, since a multiple root of a cubic over $\mathbb{F}_p$ lies in $\mathbb{F}_p$ (@exr:cubc-weierstrass-smooth-proof).
+The function `SingularPoints` of the package does this. Its test finds $[2 : 0 : 1]$ on the first curve over $\mathbb{F}_3$, $[1 : 0 : 1]$ on the third over $\mathbb{F}_2$, and none on the fourth over $\mathbb{F}_2$. For $y^2 = f(x)$ and $p$ odd no point is missed, since a multiple root of a cubic over $\mathbb{F}_p$ lies in $\mathbb{F}_p$ (@exr:cubc-weierstrass-smooth-proof).
 
-The discriminant also gives the shape of the real points. With three real roots $\Delta(f) > 0$. With one real root $\alpha$ and roots $\beta$, $\bar\beta$, the factor $(\beta - \bar\beta)^2$ is negative and the rest positive, so $\Delta(f) < 0$. The real curve lives where $f(x) \geq 0$: a half-line with one real root, and $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$ with three. So it has one piece, or an oval and an unbounded piece (@fig:cubc-shapes).
+The discriminant also gives the shape of the real points, which lie over the set where $f(x) \geq 0$. With three real roots $\Delta(f) > 0$, and this set is $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$: an oval and an unbounded piece. With one real root $\alpha$ and roots $\beta$, $\bar\beta$, the factor $(\beta - \bar\beta)^2$ is negative, so $\Delta(f) < 0$, and the curve is one piece (@fig:cubc-shapes).
 
 ::: figure fig:cubc-shapes {fig=t4-cubc-shapes width=1}
 The real points of the four running curves. The first two, with $\Delta < 0$, have one piece. The third and fourth, with $\Delta > 0$, have an oval and an unbounded piece. The fourth is drawn as $(y + 1/2)^2 = x^3 - x + 1/4$, symmetric about the line $y = -1/2$.
