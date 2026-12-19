@@ -41,7 +41,7 @@ for a polynomial $H$. Moreover $p \cdot \nabla F(p) = d\, F(p)$.
 :::
 
 ::: proof
-Both sides are additive in $F$, so take a monomial $X^iY^jZ^k$. In $(sp_1 + tq_1)^i(sp_2 + tq_2)^j(sp_3 + tq_3)^k$ the terms without $t$ give $s^dp_1^ip_2^jp_3^k$, and the terms with one $t$ give $s^{d - 1}t$ times $iq_1p_1^{i - 1}p_2^jp_3^k + jq_2p_1^ip_2^{j - 1}p_3^k + kq_3p_1^ip_2^jp_3^{k - 1}$, the derivative of the monomial at $p$ in the direction $q$. For the second claim put $q = p$: then $F(sp + tp) = (s + t)^dF(p)$, with the coefficient $d\,F(p)$ of $s^{d - 1}t$. This is Euler's identity.
+Both sides are additive in $F$, so take a monomial. Expanding $(sp_1 + tq_1)^i(sp_2 + tq_2)^j(sp_3 + tq_3)^k$, the terms with no $t$ give $s^d$ times its value at $p$. The terms with one $t$ give $s^{d - 1}t$ times its derivative at $p$ in the direction $q$. For the second claim put $q = p$: then $F(sp + tp) = (s + t)^dF(p)$, with the coefficient $d\,F(p)$ of $s^{d - 1}t$. This is Euler's identity.
 :::
 
 Let $R = [p]$ be a point of $C$ and $L$ the line through $[p]$ and $[q]$. By the lemma $t^2$ divides $G$ exactly when $q \cdot \nabla F(p) = 0$.

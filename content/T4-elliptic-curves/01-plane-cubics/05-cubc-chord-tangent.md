@@ -43,9 +43,9 @@ By @ex:cubc-weierstrass-infinity the line through $O$ and $(x_0, y_0)$ is the ve
 $$ x_3 = \lambda^2 - x_1 - x_2 , \qquad y_3 = y_1 + \lambda(x_3 - x_1) , $$
 and $P * Q = (x_3, y_3)$ and $P + Q = (x_3, -y_3)$.
 
-In case 2 the cubic $x^3 + ax + b - (\lambda x + \nu)^2$ has the leading terms $x^3 - \lambda^2x^2$, so its roots add up to $\lambda^2$. The tangent slope is $-f_x/f_y$ by @thm:cubc-singular-test.
+In case 2 the line $y = \lambda x + \nu$ gives the cubic $x^3 + ax + b - (\lambda x + \nu)^2$, whose roots add up to $\lambda^2$. The tangent slope is $-f_x/f_y$ by @thm:cubc-singular-test.
 
-Every affine point $P$ has $P + O = O * (P * O) = O * (O * P) = P$, so $O$ acts as a zero. The point $-P = O * P$ satisfies $P + (-P) = O * (P * (O * P)) = O * O = O$.
+So $P + O = O * (O * P) = P$, and $-P = O * P$ has $P + (-P) = O * O = O$.
 
 For the general equation $y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$ the same argument gives $x_3 = \lambda^2 + a_1\lambda - a_2 - x_1 - x_2$, the same $y_3$, and $O * (x_0, y_0) = (x_0, -y_0 - a_1x_0 - a_3)$.
 
@@ -53,7 +53,7 @@ For the general equation $y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$ the sa
 Let $P = (0, 0)$ on $y^2 + y = x^3 - x$. At $P$, $f_x = f_y = 1$, so the tangent is $y = -x$ with $\lambda = -1$. So $x_3 = 1$, $y_3 = -1$, and $2P = O * (1, -1) = (1, 0)$ by the reflection $(x_0, y_0) \mapsto (x_0, -y_0 - 1)$. The chord through $P = (0, 0)$ and $2P = (1, 0)$ is $y = 0$, which meets the curve where $x^3 - x = 0$. So $P * 2P = (-1, 0)$ and $3P = O * (-1, 0) = (-1, -1)$. @exr:cubc-e4-multiples continues to $4P = (2, -3)$ and $5P = (1/4, -5/8)$.
 :::
 
-@fig:cubc-chord-tangent shows the rule on $y^2 = x^3 + 17$. The points $P = (-2, 3)$ and $Q = (-1, 4)$ lie on the line $y = x + 5$, with $\lambda = 1$. So $x_3 = 1 + 2 + 1 = 4$ and $y_3 = 3 + 1 \cdot (4 + 2) = 9$. Check: $4^3 + 17 = 81 = 9^2$. So $P * Q = (4, 9)$ and $P + Q = (4, -9)$.
+On $y^2 = x^3 + 17$ the points $(-2, 3)$ and $(-1, 4)$ give $\lambda = 1$, $x_3 = 1 + 2 + 1 = 4$ and $y_3 = 3 + 6 = 9$ (@fig:cubc-chord-tangent).
 
 ::: figure fig:cubc-chord-tangent {fig=t4-cubc-chord-tangent width=0.8}
 The chord-and-tangent rule on $y^2 = x^3 + 17$. The line through $P = (-2, 3)$ and $Q = (-1, 4)$ meets the curve again at $P * Q = (4, 9)$. The vertical line through $P * Q$, which passes through $O$, meets it at $P + Q = (4, -9)$.

@@ -11,13 +11,13 @@ title: Solutions
 :::
 
 ::: answer chk:cubc-projective
-1. $[2 : 4 : 6] = [1 : 2 : 3] = [1/3 : 2/3 : 1]$, by the factors 2 and 3. The point $[-1 : -2 : 3]$ is different: a factor $-1$ would make the last coordinate $-3$.
+1. $[2 : 4 : 6] = [1 : 2 : 3] = [1/3 : 2/3 : 1]$. The point $[-1 : -2 : 3]$ is different, since a factor $-1$ would give the last coordinate $-3$.
 2. Here $a = 2$ and $b = -3$, so the point at infinity is $[b : -a : 0] = [-3 : -2 : 0] = [3 : 2 : 0]$. The lines $X - Y = 0$ and $X - Y + Z = 0$ meet where $Z = 0$ and $X = Y$, at $[1 : 1 : 0]$.
 3. $Y^2Z = X^3 - XZ^2$. At $Z = 0$ it says $X^3 = 0$, so the only point at infinity is $O = [0 : 1 : 0]$.
 :::
 
 ::: answer chk:cubc-intersection
-1. $x^3 - x = x(x - 1)(x + 1)$ has three simple roots, so the multiplicity is 1 at each of $(0, 0)$, $(1, 0)$ and $(-1, 0)$. The total is 3, and the line meets the curve at no point at infinity.
+1. $x^3 - x = x(x - 1)(x + 1)$ has three simple roots, so the multiplicity is 1 at each of $(0, 0)$, $(1, 0)$ and $(-1, 0)$.
 2. $F = Y^2Z - X^3 - Z^3$ has $\nabla F = (-3X^2, 2YZ, Y^2 - 3Z^2)$, which is $(-12, 6, 6)$ at $(2, 3, 1)$. The tangent is $-12X + 6Y + 6Z = 0$, that is $y = 2x - 1$.
 3. With $f = y^2 + y - x^3 + x$, $f_x = 1$ and $f_y = 1$ at $(0, 0)$, so the tangent is $y = -x$. Substituting gives $x^2 - x - x^3 + x = x^2(1 - x)$. The multiplicity at $(0, 0)$ is 2, so it is not a flex, and the tangent meets the curve again at $(1, -1)$.
 :::
@@ -31,18 +31,18 @@ title: Solutions
 ::: answer chk:cubc-chord-tangent
 1. The slope is $(3 - 1)/(2 - 0) = 1$, so $x_3 = 1 - 0 - 2 = -1$ and $y_3 = 1 + 1 \cdot (-1 - 0) = 0$. So $(0, 1) * (2, 3) = (-1, 0)$, and $(0, 1) + (2, 3) = (-1, 0)$, its own reflection.
 2. The tangent at $(0, 0)$ is vertical, since $y = 0$ there, so $(0, 0) + (0, 0) = O$. The line through $(1, 0)$ and $(-1, 0)$ is $y = 0$, with third point $(0, 0)$. So $(1, 0) + (-1, 0) = O * (0, 0) = (0, 0)$.
-3. The line meets the curve at least twice at $P$ and at least once at $Q$. That is three points with multiplicity, all of them, so the third point after $P$ and $Q$ is $P$.
+3. The line meets the curve twice at $P$ and once at $Q$, three in all, so the third point after $P$ and $Q$ is $P$.
 :::
 
 ::: answer chk:cubc-rational
 1. $t = y/x = 6/3 = 2$. For $t = 3$ the point is $(9 - 1, 27 - 3) = (8, 24)$; check $24^2 = 576 = 512 + 64$.
 2. $(-3)^3 - 36 \cdot (-3) = -27 + 108 = 81 = 9^2$. The three numbers are $(9 - 36)/9 = -3$, $-36/9 = -4$ and $45/9 = 5$. The triangle with sides 3, 4, 5 has area 6.
-3. Write $\varphi = g/h$. For each value $c$, the equation $\varphi(t) = c$ says $g(t) - ch(t) = 0$, a nonzero polynomial, with at most $\max(\deg g, \deg h)$ roots. So each value is taken at finitely many $t$. The rationals $t$ that are not roots of $h$ are infinite in number, so they give infinitely many values.
+3. With $\varphi = g/h$, each value $c$ is taken at the finitely many roots of the nonzero polynomial $g - ch$, and infinitely many rationals $t$ are not roots of $h$.
 :::
 
 ::: answer chk:cubc-link-g2
 1. The points are $[1 : 1 : 0]$, $[1 : 0 : 1]$ and $[0 : 1 : 1]$. In $\mathbb{F}_2^3$, $(1, 1, 0) + (1, 0, 1) = (0, 1, 1)$.
-2. $Y^3 - XZ^2$ becomes $s^3t^3 - s^2t^4 = s^2t^3(s - t)$, of degree 6. The root $s = 0$ has multiplicity 2 and gives $[0 : 0 : 1]$. The root $t = 0$ has multiplicity 3 and gives $[1 : 0 : 0]$. The root $s = t$ gives $[1 : 1 : 1]$. The total is $2 + 3 + 1 = 6$.
+2. $Y^3 - XZ^2$ becomes $s^3t^3 - s^2t^4 = s^2t^3(s - t)$. The roots $s = 0$, $t = 0$ and $s = t$ give $[0 : 0 : 1]$, $[1 : 0 : 0]$ and $[1 : 1 : 1]$, with multiplicities $2 + 3 + 1 = 6$.
 :::
 
 ## Exercises
@@ -130,7 +130,7 @@ Let $B(u, v) = u^{\mathsf T}Sv$, so $G(u + v) = G(u) + 2B(u, v) + G(v)$.
 :::
 
 ::: solution exr:cubc-nine-flexes
-1. On the line $Y = 0$ take $p = (0, 0, 1)$ and $q = (1, 0, 0)$. Then $F(t, 0, s) = a\,st^2 + et^3$ for the coefficient $e$ of $X^3$ in $F_3$, so $I_R(C, T) \geq 3$ exactly when $a = 0$; the line is not in $C$ by @lem:cubc-no-line. For $H$ write $F = YZ^2 + (aX^2 + bXY + cY^2)Z + F_3(X, Y)$. At $(0, 0, 1)$ the second derivatives are $F_{XX} = 2a$, $F_{XY} = b$, $F_{YY} = 2c$, $F_{XZ} = 0$, $F_{YZ} = 2$ and $F_{ZZ} = 0$, so
+1. On $Y = 0$, $F(t, 0, s) = a\,st^2 + et^3$, so $I_R(C, T) \geq 3$ exactly when $a = 0$. For $H$ write $F = YZ^2 + (aX^2 + bXY + cY^2)Z + F_3(X, Y)$. At $(0, 0, 1)$ the second derivatives are $F_{XX} = 2a$, $F_{XY} = b$, $F_{YY} = 2c$, $F_{XZ} = 0$, $F_{YZ} = 2$ and $F_{ZZ} = 0$, so
 $$ H(R) = \det\begin{pmatrix} 2a & b & 0 \\ b & 2c & 2 \\ 0 & 2 & 0 \end{pmatrix} = -8a . $$
 2. The chain rule for polynomials gives $\operatorname{Hess}(F \circ A)(v) = A^{\mathsf T}\operatorname{Hess}(F)(Av)A$, and taking determinants gives the formula. A change of coordinates keeps flexes and moves any point of $C$ to $[0 : 0 : 1]$ with tangent $Y = 0$, the form of part 1. So $R$ is a flex exactly when $H(R) = 0$.
 3. Near the origin of part 1, $f_y = 1$, so the complex points of $C$ form a graph $y = \phi(x)$ of a power series, and a point is a flex exactly when $\phi'' = 0$ there. If every point were a flex, $\phi$ would be linear, and a line would lie in $C$, against @lem:cubc-no-line. So $H$ does not vanish on all of $C$, and $F$ is irreducible by the same lemma. By Bézout's theorem $C$ and $H = 0$ meet in 9 points counted with multiplicity, so $C$ has at most 9 flexes. The curve $y^2 = x^3 + 1$ has exactly nine (@exr:cubc-flexes-e2).
