@@ -25,7 +25,7 @@ Left: a step function $f$ with eight steps on $[0, 1]$ (ink), and a continuous $
 ::: proof
 For $x \in \mathbb{R}^n$ let
 $$ \Omega f(x) = \limsup_{r \to 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - f(x)| \, dy , $$
-so that $x$ is a Lebesgue point when $\Omega f(x) = 0$. For $|x| < N$ and $r < 1$ the ball $B(x, r)$ lies in $B(0, N + 1)$, so $\Omega f = \Omega (f \mathbf{1}_{B(0, N+1)})$ on $B(0, N)$. A countable union of null sets is null, so it is enough to prove the theorem for each $f \mathbf{1}_{B(0, N+1)}$, which is in $L^1(\mathbb{R}^n)$. So let $f \in L^1(\mathbb{R}^n)$.
+so that $x$ is a Lebesgue point when $\Omega f(x) = 0$. For $|x| < R$ and $r < 1$ the ball $B(x, r)$ lies in $B(0, R + 1)$, so $\Omega f = \Omega (f \mathbf{1}_{B(0, R+1)})$ on $B(0, R)$. A countable union of null sets is null, so it is enough to prove the theorem for each $f \mathbf{1}_{B(0, R+1)}$ with $R = 1, 2, \dots$, which is in $L^1(\mathbb{R}^n)$. So let $f \in L^1(\mathbb{R}^n)$.
 
 Let $\varepsilon > 0$. By @thm:lsp-dense there is a continuous $g$ with compact support and $\lVert f - g \rVert_1 < \varepsilon$. Put $h = f - g$. By @eq:ldiff-average-error, $\Omega g = 0$ everywhere. Since $|f(y) - f(x)| \le |g(y) - g(x)| + |h(y)| + |h(x)|$,
 $$ \Omega f(x) \le \Omega g(x) + Mh(x) + |h(x)| = Mh(x) + |h(x)| . $$
@@ -34,7 +34,7 @@ $$ \frac{3^n}{\alpha} \lVert h \rVert_1 + \frac{1}{\alpha} \lVert h \rVert_1 < \
 This holds for each $\varepsilon > 0$, so $\{ \Omega f > 2\alpha \}$ is a null set, and it is Lebesgue measurable. The union of these sets for $\alpha = 1, \frac12, \frac13, \dots$ is the null set $\{ \Omega f > 0 \}$. The limit @eq:ldiff-differentiation holds at each Lebesgue point, by @eq:ldiff-average-error.
 :::
 
-The averages do not change when $f$ changes on a null set, but the value $f(x)$ in @eq:ldiff-lebesgue-point does. Two functions equal almost everywhere have the same Lebesgue points up to a null set. The theorem also gives $|f| \le Mf$ almost everywhere. On $\mathbb{R}$ it is the statement of @rem:riem-milestone.
+The averages do not change when $f$ changes on a null set, but the value $f(x)$ in @eq:ldiff-lebesgue-point does. The theorem also gives $|f| \le Mf$ almost everywhere. On $\mathbb{R}$ it is the statement of @rem:riem-milestone.
 
 For an indicator function the theorem says something about sets.
 
@@ -51,7 +51,7 @@ Let $E \subseteq \mathbb{R}^n$ be measurable. Then almost every point of $E$ is 
 The function $\mathbf{1}_E$ is locally integrable, and $A_r \mathbf{1}_E(x)$ is the ratio. Apply @thm:ldiff-lebesgue-differentiation.
 :::
 
-So a measurable set can not be spread out evenly. No set $E \subseteq \mathbb{R}$ has $m(E \cap I) = \frac12 m(I)$ for every interval $I$ (@exr:ldiff-half-density). The fat Cantor set $S$ of @ex:omeas-fat-cantor-intervals contains no interval, but almost all its points are points of density. At a boundary point the ratio may tend to a number between $0$ and $1$, as @fig:ldiff-density shows.
+So a measurable set cannot be spread out evenly. No measurable set $E \subseteq \mathbb{R}$ has $m(E \cap I) = \frac12 m(I)$ for every interval $I$ (@exr:ldiff-half-density). The fat Cantor set of @ex:omeas-fat-cantor-intervals contains no interval, but almost all its points are points of density. At a boundary point the ratio may tend to a number between $0$ and $1$, as @fig:ldiff-density shows.
 
 ::: figure fig:ldiff-density {fig=n6-ldiff-density width=0.95}
 Left: an equilateral triangle $E$, with discs of radius $r = 0.15$ around an inner point, a point on a side, a corner and an outer point. Right: the ratio $m(E \cap B(x, r)) / m(B(x, r))$ against $r$ for these four points, each in the colour of its point. As $r \to 0$ it tends to $1$, $\frac12$, $\frac16$ and $0$. The corner has the angle $\frac{\pi}{3}$, a sixth of the full angle.

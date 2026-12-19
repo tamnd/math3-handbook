@@ -43,15 +43,15 @@ Let $J(x) = \sum_{k} d_k \mathbf{1}_{[x_k, \infty)}(x)$ with $d_k > 0$, $\sum_k 
 :::
 
 ::: exercise exr:ldiff-vitali-proof {level=3}
-Prove part 2 of @thm:ldiff-vitali-lemma. Sort the balls into the classes with radii in $(2^{-j-1} R, 2^{-j} R]$. Choose a maximal disjoint subfamily in each class in turn, and show that each ball $B$ meets a chosen ball $B'$ with $B \subseteq 5B'$.
+Prove part 2 of @thm:ldiff-vitali-lemma. Let $R < \infty$ be the supremum of the radii. Sort the balls into the classes with radii in $(2^{-j-1} R, 2^{-j} R]$. Choose a maximal disjoint subfamily in each class in turn, and show that each ball $B$ meets a chosen ball $B'$ with $B \subseteq 5B'$.
 :::
 
 ::: exercise exr:ldiff-dyadic-maximal {level=3}
-For $f \in L^1(\mathbb{R})$, let $M_d f(x)$ be the largest average of $\lvert f \rvert$ over the dyadic intervals $[j 2^{-k}, (j + 1) 2^{-k})$ that hold $x$, with $k \in \mathbb{Z}$. Show that $m\{M_d f > \alpha\} \le \frac{1}{\alpha} \lVert f \rVert_1$. Use the maximal dyadic intervals with average larger than $\alpha$.
+For $f \in L^1(\mathbb{R})$, let $M_d f(x)$ be the supremum of the averages of $\lvert f \rvert$ over the dyadic intervals $[j 2^{-k}, (j + 1) 2^{-k})$ that hold $x$, with $k \in \mathbb{Z}$. Show that $m\{M_d f > \alpha\} \le \frac{1}{\alpha} \lVert f \rVert_1$. Use the maximal dyadic intervals with average larger than $\alpha$.
 :::
 
 ::: exercise exr:ldiff-lp-points {level=3}
-Let $1 \le p < \infty$ and $f \in L^p_{\mathrm{loc}}(\mathbb{R}^n)$. Show that for almost every $x$, $A_r(\lvert f - f(x) \rvert^p)(x) \to 0$ as $r \to 0$. Apply @thm:ldiff-lebesgue-differentiation to $\lvert f - q \rvert^p$ for each rational $q$.
+Let $1 \le p < \infty$, and let $f$ be measurable with $\lvert f \rvert^p \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$. Show that for almost every $x$, $A_r(\lvert f - f(x) \rvert^p)(x) \to 0$ as $r \to 0$. Apply @thm:ldiff-lebesgue-differentiation to $\lvert f - q \rvert^p$ for each rational $q$.
 :::
 
 ::: exercise exr:ldiff-ftc-proof {level=3}
@@ -59,7 +59,7 @@ Let $F$ be absolutely continuous on $[a, b]$. Show that $V_a^b(F) = \int_a^b \lv
 :::
 
 ::: exercise exr:ldiff-hardylittlewood1930 {level=4 source=hardylittlewood1930}
-Hardy and Littlewood [@hardylittlewood1930] used the one-sided maximal function $M^+ f(x) = \sup_{h > 0} \frac1h \int_x^{x + h} \lvert f \rvert$. For $f \in L^1(\mathbb{R})$ and $\alpha > 0$, show that $m\{M^+ f > \alpha\} \le \frac{1}{\alpha} \lVert f \rVert_1$, with the constant $1$. Apply the rising sun lemma to $G(x) = \int_0^x \lvert f \rvert - \alpha x$.
+Hardy and Littlewood [@hardylittlewood1930] took averages over the intervals with an end at $x$. Let $M^+ f(x) = \sup_{h > 0} \frac1h \int_x^{x + h} \lvert f \rvert$. For $f \in L^1(\mathbb{R})$ and $\alpha > 0$, show that $m\{M^+ f > \alpha\} \le \frac{1}{\alpha} \lVert f \rVert_1$, with the constant $1$. Apply the rising sun lemma of F. Riesz to $G(x) = \int_0^x \lvert f \rvert - \alpha x$.
 :::
 
 ::: exercise exr:ldiff-vitali1908 {level=4 source=vitali1908}
@@ -71,5 +71,5 @@ With the Go package `maximal`, which implements @alg:ldiff-maximal, take the seq
 :::
 
 ::: exercise exr:ldiff-lean {level=2 lean=true}
-In Lean with Mathlib, prove that the average of a constant $c$ over a ball $B(x, r)$ in $\mathbb{R}$ with $r > 0$ is $c$. Then find the statement of @thm:ldiff-lebesgue-differentiation for a Vitali family.
+In Lean with Mathlib, prove that the average of a constant over a ball $B(x, r)$ in $\mathbb{R}$ with $r > 0$ is the constant. Then find the statement of @thm:ldiff-lebesgue-differentiation for a Vitali family.
 :::

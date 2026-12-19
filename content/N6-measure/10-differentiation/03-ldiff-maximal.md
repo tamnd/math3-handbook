@@ -10,18 +10,18 @@ $$ Mf(x) = \sup_{r > 0} A_r |f|(x) = \sup_{r > 0} \frac{1}{m(B(x, r))} \int_{B(x
 with values in $[0, \infty]$.
 :::
 
-By @prop:ldiff-continuous-averages each $A_r |f|$ is continuous, so $\{ Mf > \alpha \} = \bigcup_{r > 0} \{ A_r |f| > \alpha \}$ is open for each $\alpha$. So $Mf$ is lower semicontinuous, and in particular Borel measurable. From the definition, $M(f + g) \le Mf + Mg$ and $M(cf) = |c| \, Mf$, and $Mf \le K$ when $|f| \le K$ almost everywhere. @fig:ldiff-maximal draws $Mf$ for a Gaussian.
+By @prop:ldiff-continuous-averages each $A_r |f|$ is continuous, so $\{ Mf > \alpha \} = \bigcup_{r > 0} \{ A_r |f| > \alpha \}$ is open for each $\alpha$. So $Mf$ is lower semicontinuous, and in particular Borel measurable. From the definition, $M(f + g) \le Mf + Mg$ and $M(tf) = |t| \, Mf$, and $Mf \le L$ when $|f| \le L$ almost everywhere. @fig:ldiff-maximal draws $Mf$ for a Gaussian.
 
 ::: figure fig:ldiff-maximal {fig=n6-ldiff-maximal width=0.95}
 The function $f(x) = e^{-x^2}$ (ink) and its maximal function $Mf$ (accent), computed with radii on a fine grid. $Mf(0) = 1$, and $Mf \ge f$. For large $|x|$ the best ball holds almost all the mass $\int f = \sqrt{\pi}$, and $Mf(x)$ behaves like $\frac{\sqrt{\pi}}{2 |x|}$ (dashed), but the ratio tends to $1$ slowly. At $x = 6$, $Mf(x) \approx 0.118$ and $\frac{\sqrt{\pi}}{12} \approx 0.148$.
 :::
 
 ::: proposition prop:ldiff-maximal-not-integrable (The maximal function is not integrable)
-Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ be nonzero on a set of positive measure. Then there are $c > 0$ and $R > 0$ with $Mf(x) \ge c \, |x|^{-n}$ for $|x| \ge R$, and $Mf$ is not integrable on $\mathbb{R}^n$.
+Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ be nonzero on a set of positive measure. Then there are $\kappa > 0$ and $R > 0$ with $Mf(x) \ge \kappa \, |x|^{-n}$ for $|x| \ge R$, and $Mf$ is not integrable on $\mathbb{R}^n$.
 :::
 
 ::: proof
-By monotone convergence $\int_{B(0, k)} |f| \to \int |f| > 0$, so $\delta = \int_{B(0, R)} |f| > 0$ for some $R$. If $|x| \ge R$, then $B(0, R) \subseteq B(x, 2|x|)$, so $Mf(x) \ge \delta / m(B(x, 2|x|)) = c \, |x|^{-n}$ with $c = \delta / (2^n m(B(0, 1)))$. On the shell $S_k = \{ 2^k R \le |x| < 2^{k+1} R \}$, of measure $(2^n - 1) \, 2^{kn} R^n \, m(B(0, 1))$, we have $|x|^{-n} > 2^{-(k+1)n} R^{-n}$. So $\int_{S_k} Mf \ge c (1 - 2^{-n}) \, m(B(0, 1))$, the same positive number for every $k \ge 0$, and the shells are disjoint.
+By monotone convergence $\int_{B(0, k)} |f| \to \int |f| > 0$, so $\beta = \int_{B(0, R)} |f| > 0$ for some $R$. If $|x| \ge R$, then $B(0, R) \subseteq B(x, 2|x|)$, so $Mf(x) \ge \beta / m(B(x, 2|x|)) = \kappa \, |x|^{-n}$ with $\kappa = \beta / (2^n m(B(0, 1)))$. On the shell $D_k = \{ 2^k R \le |x| < 2^{k+1} R \}$, of measure $(2^n - 1) \, 2^{kn} R^n \, m(B(0, 1))$, we have $|x|^{-n} > 2^{-(k+1)n} R^{-n}$. So $\int_{D_k} Mf \ge \kappa (1 - 2^{-n}) \, m(B(0, 1))$, the same positive number for every $k \ge 0$, and the shells are disjoint.
 :::
 
 So $Mf$ is not in $L^1$, even for $f \in L^1$. It is close, though. Markov's inequality gives $m\{ |f| > \alpha \} \le \frac{1}{\alpha} \lVert f \rVert_1$ (@prop:lint-markov), and $Mf$ satisfies the same bound up to a constant.
@@ -36,10 +36,10 @@ Let $E = \{ Mf > \alpha \}$, an open set, and let $K \subseteq E$ be compact. Fo
 $$ m(B(x, r_x)) < \frac{1}{\alpha} \int_{B(x, r_x)} |f| \, dm . $$
 The open balls $B(x, r_x)$ cover $K$, so finitely many of them cover $K$. Part 1 of @thm:ldiff-vitali-lemma gives disjoint balls $B_1, \dots, B_j$ among these with
 $$ m(K) \le 3^n \sum_{l=1}^{j} m(B_l) \le \frac{3^n}{\alpha} \sum_{l=1}^{j} \int_{B_l} |f| \, dm \le \frac{3^n}{\alpha} \lVert f \rVert_1 . $$
-Lebesgue measure on $\mathbb{R}^n$ is inner regular (@thm:omeas-regularity, which holds on $\mathbb{R}^n$ by @sec:omeas-rn), so $m(E)$ is the supremum of $m(K)$ over these $K$.
+By @thm:omeas-regularity, which holds on $\mathbb{R}^n$ by @sec:omeas-rn, there is for each $\varepsilon > 0$ a closed $F \subseteq E$ with $m(E \setminus F) < \varepsilon$. The compact sets $F \cap \{ |x| \le k \}$ have measures increasing to $m(F)$, so $m(E) \le \frac{3^n}{\alpha} \lVert f \rVert_1 + \varepsilon$ for every $\varepsilon$.
 :::
 
-A bound of the form $m\{ |g| > \alpha \} \le \frac{C}{\alpha} \lVert f \rVert_1$ for all $\alpha > 0$ is a **weak type inequality** for $g$. The function $g = f$ satisfies it with $C = 1$, by Markov's inequality. @fig:ldiff-weak-type checks @eq:ldiff-weak-type for one function.
+A bound $m\{ |Tf| > \alpha \} \le \frac{C}{\alpha} \lVert f \rVert_1$ for all $f$ and $\alpha > 0$ is a **weak type inequality** for the map $T$. The identity satisfies it with $C = 1$, by Markov's inequality. @fig:ldiff-weak-type checks @eq:ldiff-weak-type for one function.
 
 ::: figure fig:ldiff-weak-type {fig=n6-ldiff-weak-type width=0.95}
 The function $f$ with two bumps $\max(0, 1 - 4|x|)$ and $\max(0, 1 - 2|x - 2|)$, with $\lVert f \rVert_1 = 0.75$ (ink), and $Mf$ (accent). For $\alpha = 0.3$ the set $\{ Mf > \alpha \}$ is the two thick segments on the axis, of total length about $1.45$. The bound of @eq:ldiff-weak-type is $3 \cdot 0.75 / 0.3 = 7.5$.
@@ -61,7 +61,7 @@ The inner integral is finite because $p > 1$.
 
 The proof fails for $p = 1$ only in the last step, where $\int_0 \alpha^{-1} \, d\alpha = \infty$, and @prop:ldiff-maximal-not-integrable shows that no bound in $L^1$ holds.
 
-The same ideas work for sequences. For $a_1, \dots, a_N$, put $a_j = 0$ for the other integers $j$, and let $Ma(i)$ be the largest average of $|a_j|$ over the windows $i - k \le j \le i + k$ with $k \ge 0$. The greedy choice of @alg:ldiff-vitali works for windows of integers, and gives $\#\{ i : Ma(i) > \alpha \} \le \frac{3}{\alpha} \sum_j |a_j|$.
+The same ideas work for sequences. For $a_1, \dots, a_N$, put $a_j = 0$ for the other integers $j$, and let $Ma(i)$ be the largest average of $|a_j|$ over the windows $i - k \le j \le i + k$ with $k \ge 0$. The greedy choice of @alg:ldiff-vitali works for windows of integers, and gives $\#\{ i : 1 \le i \le N, \ Ma(i) > \alpha \} \le \frac{3}{\alpha} \sum_j |a_j|$.
 
 ::: algorithm alg:ldiff-maximal (Discrete maximal function)
 1. given numbers $a_1, \dots, a_N$

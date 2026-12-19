@@ -1,8 +1,9 @@
 """N6, Chapter 10, fig:ldiff-maximal. The maximal function of a Gaussian.
 
 f(x) = exp(-x^2), with the primitive sqrt(pi)/2 erf(x), so each average over (x - r, x + r) is exact. Mf(x) is the
-largest of these averages over the radii r = 0.0025, 0.005, ..., 15. The dashed curve is sqrt(pi)/(2|x|), the average
-of the whole mass sqrt(pi) over a ball of radius |x|.
+largest of these averages over the radii r = 0.0025, 0.005, ..., 15. The dashed curve is sqrt(pi)/(2|x|), the whole
+mass sqrt(pi) divided by 2|x|. A ball of radius |x| about x holds only half the mass. The best balls reach past 0, hold
+almost all of it, and are a little longer than 2|x|, so Mf stays below the dashed curve.
 
 The program checks Mf(0) = 1, Mf >= f, Mf(6) = 0.118 to three places, and Mf(x) < sqrt(pi)/(2|x|) for |x| >= 2.
 """
@@ -45,7 +46,8 @@ ALT = ("The bell curve exp(-x^2) on [-6, 6] and its maximal function, which equa
 
 @figure("n6-ldiff-maximal", size=(FULL, 1.8), aspect="auto", alt=ALT)
 def maximal(c):
-    c.axes(-6.2, 6.2, 0, 1.15, xlabel="x", ylabel="", xticks=[-6, -4, -2, 2, 4, 6], yticks=[0.5, 1], over=0.25)
+    c.axes(-6.2, 6.2, 0, 1.15, xlabel="x", ylabel="", xticks=[-6, -4, -2, 0, 2, 4, 6], yticks=[0.5, 1],
+           origin=(-6.2, 0), zero="", over=0.25)
     c.function(tail, -6.2, -0.8, n=200, color="muted", width=0.7, dash="dashed")
     c.function(tail, 0.8, 6.2, n=200, color="muted", width=0.7, dash="dashed")
     c.function(f, -6.2, 6.2, n=300, color="ink", width=1.0)

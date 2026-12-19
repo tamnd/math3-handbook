@@ -1,6 +1,6 @@
 """N6, Chapter 10, fig:ldiff-nicely. Sets that shrink nicely, and sets that do not.
 
-Left: for x = 0.3 and k = 1, ..., 5, the dyadic interval I_k = [j 2^-k, (j + 1) 2^-k) that holds x, on row k,
+Left: for x = 0.3 and k = 1, ..., 5, the dyadic interval I_k = (j 2^-k, (j + 1) 2^-k] that holds x, on row k,
 inside the window B(x, 2^(1-k)). Right: the rectangles [0, h] x [0, h^2] for h = 1, 0.7, 0.45, and the quarter
 circles about 0 through their far corners (h, h^2).
 
@@ -19,10 +19,10 @@ def fmt(h):
 X = 0.3
 ROWS = []
 for k in range(1, 6):
-    j = math.floor(X * 2 ** k)
+    j = math.ceil(X * 2 ** k) - 1
     lo, hi = j / 2 ** k, (j + 1) / 2 ** k
     w = 2 ** (1 - k)
-    assert lo <= X < hi and X - w <= lo and hi <= X + w and abs((hi - lo) / (2 * w) - 0.25) < 1e-12
+    assert lo < X <= hi and X - w <= lo and hi <= X + w and abs((hi - lo) / (2 * w) - 0.25) < 1e-12
     ROWS.append((k, lo, hi, w))
 
 HS = [1, 0.7, 0.45]

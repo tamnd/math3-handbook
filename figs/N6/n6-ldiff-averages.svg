@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="133.53pt" viewBox="0 0 375.66 133.53">
 <!-- figure n6-ldiff-averages from figs/N6/n6-ldiff-averages.py, function averages; fig:ldiff-averages -->
-<metadata id="m3-figure">{"name": "n6-ldiff-averages", "source": "figs/N6/n6-ldiff-averages.py", "function": "averages", "labels": ["fig:ldiff-averages"], "sha256": "745e726c472904e98080d81340ab2989ac35dd6d16973014c9c7721acef0b8e2", "alt": "Two graphs. Left: a wavy increasing curve on [0, 2], with a shaded rectangle over the window from 0.4 to 1.6 whose height 1.288 is the average of the curve there. Right: the average at 1 against the radius r from 0 to 1; it starts at 1.321 and moves away slowly, inside two dashed curves that open from the same point."}</metadata>
+<metadata id="m3-figure">{"name": "n6-ldiff-averages", "source": "figs/N6/n6-ldiff-averages.py", "function": "averages", "labels": ["fig:ldiff-averages"], "sha256": "5a2e429542dbf9dfbb1c5439076aac561bcdc91d268c884bd81d50b70689cc79", "alt": "Two graphs. Left: a wavy curve on [0, 2], with a shaded rectangle over the window from 0.4 to 1.6 whose height 1.288 is the average of the curve there. Right: the average at 1 against the radius r from 0 to 1; it starts at 1.321 and moves away slowly, inside two dashed curves that open from the same point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

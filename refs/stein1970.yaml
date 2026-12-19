@@ -7,4 +7,4 @@ series: Princeton Mathematical Series
 year: 1970
 doi: 10.1515/9781400883882
 open: false
-note: Chapter 1 proves the maximal theorem on ℝ^n with a covering lemma, and the differentiation theorem, and uses them for approximate identities and singular integrals.
+note: Chapter I treats the maximal function, covering lemmas, the differentiation theorem and the Calderón-Zygmund decomposition. Chapter II treats singular integrals, and Chapter III Poisson integrals and approximations to the identity.

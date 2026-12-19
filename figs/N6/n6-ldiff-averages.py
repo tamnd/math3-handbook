@@ -35,7 +35,7 @@ A = avg(R)
 assert round(A, 3) == 1.288 and round(f(X0), 3) == 1.321, (A, f(X0))
 assert all(abs(avg(r) - f(X0)) <= omega(r) + 1e-12 for r in [0.01 * k for k in range(1, 101)])
 
-ALT = ("Two graphs. Left: a wavy increasing curve on [0, 2], with a shaded rectangle over the window from 0.4 to 1.6 "
+ALT = ("Two graphs. Left: a wavy curve on [0, 2], with a shaded rectangle over the window from 0.4 to 1.6 "
        "whose height 1.288 is the average of the curve there. Right: the average at 1 against the radius r from 0 to "
        "1; it starts at 1.321 and moves away slowly, inside two dashed curves that open from the same point.")
 
