@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cấu trúc
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "c78198cb"
+source_hash: "296e410a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,8 @@ Ta chứng minh phần 1 bằng quy nạp theo $h$; @exr:cutel-admissible-proof 
 Nếu đó là $\mathrm{L}{\wedge}$ tác động lên $A \wedge B$, tiền đề của nó là $\Gamma, A, B \Rightarrow C$, với một phép suy dẫn chiều cao $h - 1$. Nếu đó là $\mathrm{Ax}$, thì $C$ là một nguyên tử của vế trái, khác $A \wedge B$, nên $C$ nằm trong $\Gamma$ và $\Gamma, A, B \Rightarrow C$ cũng là một tiên đề. Nếu đó là $\mathrm{L}{\bot}$, thì $\bot$ nằm trong $\Gamma$ và điều tương tự đúng. Trong mọi trường hợp khác, quy tắc tác động lên vế phải hoặc lên một công thức của $\Gamma$, và mỗi tiền đề của nó có $A \wedge B$ ở bên trái: một quy tắc trái chỉ bỏ đi công thức chính của nó, và tiền đề trái của $\mathrm{L}{\to}$ không bỏ đi gì cả. Các tiền đề có chiều cao nhỏ hơn $h$, nên giả thiết quy nạp thay $A \wedge B$ bằng $A, B$ trong mỗi tiền đề, với chiều cao không lớn hơn, và cùng quy tắc đó cho $\Gamma, A, B \Rightarrow C$ với chiều cao nhiều nhất là $h$.
 :::
 
+Các hàm `InvOr` và `InvImpL` cho phần 2 và phần 3 có cùng dạng với `InvAnd` cho phần 1. Đây là `InvAnd` và hàm `InvImpR` cho phần 4, hàm này phải làm yếu:
+
 ```go file=examples/F7/seq/admissible.go region=cutel-invert
 // InvAnd turns a derivation of Γ, A ∧ B ⇒ C into one of Γ, A, B ⇒ C, no higher (prop:cutel-inversion).
 func InvAnd(d *Deriv, ab *P) *Deriv {
@@ -60,28 +62,6 @@ func InvAnd(d *Deriv, ab *P) *Deriv {
     }
     edit := func(g []*P) []*P { return with(without(g, ab), ab.A, ab.B) }
     return down(d, edit, func(p *Deriv) *Deriv { return InvAnd(p, ab) })
-}
-
-// InvOr turns a derivation of Γ, A ∨ B ⇒ C into one of Γ, A ⇒ C (side 0) or of Γ, B ⇒ C (side 1).
-func InvOr(d *Deriv, ab *P, side int) *Deriv {
-    if acts(d, ab) {
-        return d.Prem[side]
-    }
-    x := ab.A
-    if side == 1 {
-        x = ab.B
-    }
-    edit := func(g []*P) []*P { return with(without(g, ab), x) }
-    return down(d, edit, func(p *Deriv) *Deriv { return InvOr(p, ab, side) })
-}
-
-// InvImpL turns a derivation of Γ, A → B ⇒ C into one of Γ, B ⇒ C.
-func InvImpL(d *Deriv, ab *P) *Deriv {
-    if acts(d, ab) {
-        return d.Prem[1]
-    }
-    edit := func(g []*P) []*P { return with(without(g, ab), ab.B) }
-    return down(d, edit, func(p *Deriv) *Deriv { return InvImpL(p, ab) })
 }
 
 // InvImpR turns a derivation of Γ ⇒ A → B into one of Γ, A ⇒ B. Every premise of a left rule has A → B on the
@@ -103,7 +83,7 @@ func InvImpR(d *Deriv) *Deriv {
 }
 ```
 
-Hàm `acts` cho biết quy tắc cuối có phải là một quy tắc trái tác động lên một công thức cho trước hay không. Với các tiên đề, các hàm rơi xuống `down`, hàm này giữ một tiên đề là một tiên đề với vế trái mới; đây chính là lập luận của chứng minh.
+Hàm `acts` cho biết quy tắc cuối có phải là một quy tắc trái tác động lên một công thức cho trước hay không. Với các tiên đề, `InvAnd` rơi xuống `down`, hàm này giữ một tiên đề là một tiên đề với vế trái mới; đây chính là lập luận của chứng minh.
 
 Danh sách thiếu một số quy tắc. Các quy tắc $\mathrm{R}{\vee}_1$ và $\mathrm{R}{\vee}_2$ không khả nghịch: $p \vee q \Rightarrow p \vee q$ suy dẫn được theo @lem:cutel-identity, nhưng cả $p \vee q \Rightarrow p$ lẫn $p \vee q \Rightarrow q$ đều không. Tiền đề trái của $\mathrm{L}{\to}$ cũng không được xác định bởi kết luận: $p \to q \Rightarrow p \to q$ suy dẫn được, nhưng $p \to q \Rightarrow p$ thì không. Với $p \vee q \Rightarrow p$, không tiên đề nào áp dụng được, và quy tắc duy nhất còn lại là $\mathrm{L}{\vee}$, có tiền đề $q \Rightarrow p$ không là kết luận của quy tắc nào cả. Với $p \to q \Rightarrow p$, quy tắc duy nhất áp dụng được là $\mathrm{L}{\to}$, có tiền đề trái lại là $p \to q \Rightarrow p$; vậy một phép suy dẫn có chiều cao nhỏ nhất sẽ chứa một phép suy dẫn thấp hơn của cùng dãy suy diễn đó, điều này không thể xảy ra. Một quá trình tìm kiếm phải thử các quy tắc này với quay lui, và @sec:cutel-g4ip xây dựng dựa trên điều này.
 

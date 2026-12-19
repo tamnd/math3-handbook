@@ -53,7 +53,6 @@ func simp(a *P) *P {
 	return a
 }
 
-// region cutel-interpolate
 // Interpolate reads an interpolant off a cut-free derivation of Γ1, Γ2 ⇒ C, where g1 lists Γ1 (thm:cutel-
 // interpolation): a formula I with Γ1 ⇒ I and Γ2, I ⇒ C, whose atoms occur both in Γ1 and in Γ2, C. It goes up
 // the derivation and keeps track of which part each formula of Γ belongs to. At the left premise of L→ the two
@@ -74,6 +73,7 @@ func Interpolate(d *Deriv, g1 []*P) (*P, error) {
 		}
 		return simp(join(a, b)), nil
 	}
+	// region cutel-interpolate
 	switch d.Rule {
 	case Ax:
 		if index(g1, c) >= 0 {
@@ -106,7 +106,6 @@ func Interpolate(d *Deriv, g1 []*P) (*P, error) {
 		}
 		return two(g1, g1, cuho.Cj)
 	}
+	// endregion
 	return nil, fmt.Errorf("%s at %s: the derivation has a cut", d.Rule, d.Seq)
 }
-
-// endregion

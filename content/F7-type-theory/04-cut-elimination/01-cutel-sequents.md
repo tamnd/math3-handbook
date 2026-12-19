@@ -61,86 +61,28 @@ Input: a derivation $d$. Output: nothing if every step of $d$ is an instance of 
 3. For $\mathrm{Ax}$, check that the right side is an atom of the left side, and for $\mathrm{L}{\bot}$, that $\bot$ is on the left. For a right rule, check that the right side has its connective and that each premise is the sequent the rule asks for, with the left sides compared as multisets. For a left rule, check that the principal formula is on the left with the connective of the rule, remove one copy of it, and compare the premises in the same way.
 :::
 
-```go file=examples/F7/seq/seq.go region=cutel-check
-// Check tests that every step of d is an instance of a rule of LJ, and gives the first step that is not.
-func Check(d *Deriv) error {
-    for _, p := range d.Prem {
-        if err := Check(p); err != nil {
-            return err
-        }
-    }
-    return checkStep(d)
-}
+The function `Check` applies `checkStep` to each step after its premises. Here are the cases of the left rules and of the cut. In them, `left` checks the principal formula and removes it from the left side, `prem` compares a premise with a sequent, and `bad` gives the error:
 
-// checkStep tests the last step of d, and not its premises.
-func checkStep(d *Deriv) error {
-    g, c := d.Seq.Gamma, d.Seq.C
-    bad := func(why string) error { return fmt.Errorf("%s at %s: %s", d.Rule, d.Seq, why) }
-    n := map[string]int{Ax: 0, LBot: 0, RAnd: 2, LAnd: 1, ROr1: 1, ROr2: 1, LOr: 2, RImp: 1, LImp: 2, Cut: 2}
-    want, ok := n[d.Rule]
-    if !ok {
-        return bad("no such rule")
+```go file=examples/F7/seq/seq.go region=cutel-check
+case LAnd:
+    rest, ok := left(cuho.And)
+    if !ok || !prem(0, with(rest, d.Main.A, d.Main.B), c) {
+        return bad("the premise is not Γ, A, B ⇒ C")
     }
-    if len(d.Prem) != want {
-        return bad(fmt.Sprintf("%d premises, not %d", len(d.Prem), want))
+case LOr:
+    rest, ok := left(cuho.Or)
+    if !ok || !prem(0, with(rest, d.Main.A), c) || !prem(1, with(rest, d.Main.B), c) {
+        return bad("the premises are not Γ, A ⇒ C and Γ, B ⇒ C")
     }
-    prem := func(i int, gamma []*P, cc *P) bool {
-        s := d.Prem[i].Seq
-        return same(s.Gamma, gamma) && cuho.Equal(s.C, cc)
+case LImp:
+    rest, ok := left(cuho.Imp)
+    if !ok || !prem(0, g, d.Main.A) || !prem(1, with(rest, d.Main.B), c) {
+        return bad("the premises are not Γ, A → B ⇒ A and Γ, B ⇒ C")
     }
-    left := func(k cuho.PKind) ([]*P, bool) {
-        if d.Main == nil || d.Main.Kind != k || index(g, d.Main) < 0 {
-            return nil, false
-        }
-        return without(g, d.Main), true
+case Cut:
+    if d.Main == nil || !prem(0, g, d.Main) || !prem(1, with(g, d.Main), c) {
+        return bad("the premises are not Γ ⇒ D and Γ, D ⇒ C")
     }
-    switch d.Rule {
-    case Ax:
-        if c.Kind != cuho.Atom || index(g, c) < 0 {
-            return bad("the right side is not an atom of the left side")
-        }
-    case LBot:
-        if index(g, cuho.Falsum()) < 0 {
-            return bad("no ⊥ on the left")
-        }
-    case RAnd:
-        if c.Kind != cuho.And || !prem(0, g, c.A) || !prem(1, g, c.B) {
-            return bad("the premises are not Γ ⇒ A and Γ ⇒ B")
-        }
-    case ROr1, ROr2:
-        side := c.A
-        if d.Rule == ROr2 {
-            side = c.B
-        }
-        if c.Kind != cuho.Or || !prem(0, g, side) {
-            return bad("the premise is not Γ ⇒ A or Γ ⇒ B")
-        }
-    case RImp:
-        if c.Kind != cuho.Imp || !prem(0, with(g, c.A), c.B) {
-            return bad("the premise is not Γ, A ⇒ B")
-        }
-    case LAnd:
-        rest, ok := left(cuho.And)
-        if !ok || !prem(0, with(rest, d.Main.A, d.Main.B), c) {
-            return bad("the premise is not Γ, A, B ⇒ C")
-        }
-    case LOr:
-        rest, ok := left(cuho.Or)
-        if !ok || !prem(0, with(rest, d.Main.A), c) || !prem(1, with(rest, d.Main.B), c) {
-            return bad("the premises are not Γ, A ⇒ C and Γ, B ⇒ C")
-        }
-    case LImp:
-        rest, ok := left(cuho.Imp)
-        if !ok || !prem(0, g, d.Main.A) || !prem(1, with(rest, d.Main.B), c) {
-            return bad("the premises are not Γ, A → B ⇒ A and Γ, B ⇒ C")
-        }
-    case Cut:
-        if d.Main == nil || !prem(0, g, d.Main) || !prem(1, with(g, d.Main), c) {
-            return bad("the premises are not Γ ⇒ D and Γ, D ⇒ C")
-        }
-    }
-    return nil
-}
 ```
 
 The function `Show` prints a derivation from the end sequent up, one rule a line, with the premises of a rule indented under it. The example `ExampleCheck` of the package builds the derivation above, checks it, and then replaces the right axiom by a step that claims $q \Rightarrow p$:

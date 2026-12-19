@@ -48,6 +48,8 @@ We prove part 1 by induction on $h$; @exr:cutel-admissible-proof asks for the ot
 If it is $\mathrm{L}{\wedge}$ acting on $A \wedge B$, its premise is $\Gamma, A, B \Rightarrow C$, with a derivation of height $h - 1$. If it is $\mathrm{Ax}$, then $C$ is an atom of the left side, which is not $A \wedge B$, so $C$ is in $\Gamma$ and $\Gamma, A, B \Rightarrow C$ is an axiom too. If it is $\mathrm{L}{\bot}$, then $\bot$ is in $\Gamma$ and the same holds. In every other case the rule acts on the right side or on a formula of $\Gamma$, and each of its premises has $A \wedge B$ on the left: a left rule removes only its principal formula, and the left premise of $\mathrm{L}{\to}$ removes nothing. The premises have heights less than $h$, so the induction hypothesis replaces $A \wedge B$ by $A, B$ in each of them, with no greater height, and the same rule gives $\Gamma, A, B \Rightarrow C$ with height at most $h$.
 :::
 
+The functions `InvOr` and `InvImpL` for parts 2 and 3 have the same form as `InvAnd` for part 1. Here are `InvAnd` and the function `InvImpR` for part 4, which must weaken:
+
 ```go file=examples/F7/seq/admissible.go region=cutel-invert
 // InvAnd turns a derivation of Γ, A ∧ B ⇒ C into one of Γ, A, B ⇒ C, no higher (prop:cutel-inversion).
 func InvAnd(d *Deriv, ab *P) *Deriv {
@@ -56,28 +58,6 @@ func InvAnd(d *Deriv, ab *P) *Deriv {
     }
     edit := func(g []*P) []*P { return with(without(g, ab), ab.A, ab.B) }
     return down(d, edit, func(p *Deriv) *Deriv { return InvAnd(p, ab) })
-}
-
-// InvOr turns a derivation of Γ, A ∨ B ⇒ C into one of Γ, A ⇒ C (side 0) or of Γ, B ⇒ C (side 1).
-func InvOr(d *Deriv, ab *P, side int) *Deriv {
-    if acts(d, ab) {
-        return d.Prem[side]
-    }
-    x := ab.A
-    if side == 1 {
-        x = ab.B
-    }
-    edit := func(g []*P) []*P { return with(without(g, ab), x) }
-    return down(d, edit, func(p *Deriv) *Deriv { return InvOr(p, ab, side) })
-}
-
-// InvImpL turns a derivation of Γ, A → B ⇒ C into one of Γ, B ⇒ C.
-func InvImpL(d *Deriv, ab *P) *Deriv {
-    if acts(d, ab) {
-        return d.Prem[1]
-    }
-    edit := func(g []*P) []*P { return with(without(g, ab), ab.B) }
-    return down(d, edit, func(p *Deriv) *Deriv { return InvImpL(p, ab) })
 }
 
 // InvImpR turns a derivation of Γ ⇒ A → B into one of Γ, A ⇒ B. Every premise of a left rule has A → B on the
@@ -99,7 +79,7 @@ func InvImpR(d *Deriv) *Deriv {
 }
 ```
 
-The function `acts` tells whether the last rule is a left rule that acts on a given formula. On the axioms the functions fall through to `down`, which leaves an axiom an axiom with the new left side; this is the argument of the proof.
+The function `acts` tells whether the last rule is a left rule that acts on a given formula. On the axioms `InvAnd` falls through to `down`, which leaves an axiom an axiom with the new left side; this is the argument of the proof.
 
 Some rules are missing from the list. The rules $\mathrm{R}{\vee}_1$ and $\mathrm{R}{\vee}_2$ are not invertible: $p \vee q \Rightarrow p \vee q$ is derivable by @lem:cutel-identity, but neither $p \vee q \Rightarrow p$ nor $p \vee q \Rightarrow q$ is. The left premise of $\mathrm{L}{\to}$ is not determined by the conclusion either: $p \to q \Rightarrow p \to q$ is derivable, but $p \to q \Rightarrow p$ is not. For $p \vee q \Rightarrow p$, no axiom applies, and the only other rule is $\mathrm{L}{\vee}$, whose premise $q \Rightarrow p$ is the conclusion of no rule at all. For $p \to q \Rightarrow p$, the only rule that applies is $\mathrm{L}{\to}$, whose left premise is $p \to q \Rightarrow p$ again; so a derivation of least height would contain a lower one of the same sequent, which is not possible. A search has to try these rules with backtracking, and @sec:cutel-g4ip builds on this.
 

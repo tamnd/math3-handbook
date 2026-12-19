@@ -29,7 +29,6 @@ func Id(g []*P, a *P) *Deriv {
 	return mk(ga, a, RImp, nil, mk(gaa, a.B, LImp, a, l, r))
 }
 
-// region cutel-from-nd
 // FromTerm turns a proof term m of type C in the context g, a natural deduction derivation written as a term, into
 // a derivation of Γ ⇒ C in LJ, where Γ lists the types of g. An introduction becomes a right rule, and an
 // elimination becomes the left rule for its major premise. If the major premise is not a variable, a cut on its
@@ -41,6 +40,7 @@ func FromTerm(g cuho.Context, m *cuho.Term) (*Deriv, error) {
 	return fromTerm(g, m), nil
 }
 
+// region cutel-from-nd
 // fromTerm is FromTerm for a term that has a type in g, and so has each of its parts.
 func fromTerm(g cuho.Context, m *cuho.Term) *Deriv {
 	gamma := make([]*P, len(g))
@@ -73,6 +73,8 @@ func fromTerm(g cuho.Context, m *cuho.Term) *Deriv {
 	return mk(gamma, c, Cut, a, fromTerm(g, m.M), left(g, with(gamma, a), m, a, c, true))
 }
 
+// endregion
+
 // left gives a derivation of Γ ⇒ C, with a in Γ, that ends with the left rule for a, for the elimination m whose
 // major premise has the type a. Its other premises come from the parts of m. The left rules of LJ drop the formula
 // they act on, except L→ in its left premise, so a case takes a second copy of a and contracts it afterwards. If
@@ -103,8 +105,6 @@ func left(g cuho.Context, gamma []*P, m *cuho.Term, a, c *P, cut bool) *Deriv {
 	}
 	return mk(gamma, c, LBot, nil) // abort
 }
-
-// endregion
 
 // region cutel-to-nd
 // ToTerm reads a proof term off a derivation of Γ ⇒ C in LJ, in a context that names the formulas of Γ: the right

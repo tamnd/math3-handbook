@@ -45,6 +45,26 @@ func InvAnd(d *Deriv, ab *P) *Deriv {
 	return down(d, edit, func(p *Deriv) *Deriv { return InvAnd(p, ab) })
 }
 
+// InvImpR turns a derivation of Γ ⇒ A → B into one of Γ, A ⇒ B. Every premise of a left rule has A → B on the
+// right, except the left premise of L→, which gets A by weakening.
+func InvImpR(d *Deriv) *Deriv {
+	ab := d.Seq.C
+	if d.Rule == RImp {
+		return d.Prem[0]
+	}
+	prem := make([]*Deriv, len(d.Prem))
+	for i, p := range d.Prem {
+		if d.Rule == LImp && i == 0 {
+			prem[i] = Weaken(p, ab.A)
+		} else {
+			prem[i] = InvImpR(p)
+		}
+	}
+	return mk(with(d.Seq.Gamma, ab.A), ab.B, d.Rule, d.Main, prem...)
+}
+
+// endregion
+
 // InvOr turns a derivation of Γ, A ∨ B ⇒ C into one of Γ, A ⇒ C (side 0) or of Γ, B ⇒ C (side 1).
 func InvOr(d *Deriv, ab *P, side int) *Deriv {
 	if acts(d, ab) {
@@ -66,26 +86,6 @@ func InvImpL(d *Deriv, ab *P) *Deriv {
 	edit := func(g []*P) []*P { return with(without(g, ab), ab.B) }
 	return down(d, edit, func(p *Deriv) *Deriv { return InvImpL(p, ab) })
 }
-
-// InvImpR turns a derivation of Γ ⇒ A → B into one of Γ, A ⇒ B. Every premise of a left rule has A → B on the
-// right, except the left premise of L→, which gets A by weakening.
-func InvImpR(d *Deriv) *Deriv {
-	ab := d.Seq.C
-	if d.Rule == RImp {
-		return d.Prem[0]
-	}
-	prem := make([]*Deriv, len(d.Prem))
-	for i, p := range d.Prem {
-		if d.Rule == LImp && i == 0 {
-			prem[i] = Weaken(p, ab.A)
-		} else {
-			prem[i] = InvImpR(p)
-		}
-	}
-	return mk(with(d.Seq.Gamma, ab.A), ab.B, d.Rule, d.Main, prem...)
-}
-
-// endregion
 
 // region cutel-contract
 // Contract turns a derivation of Γ, A, A ⇒ C into one of Γ, A ⇒ C, no higher (thm:cutel-admissible). If the last

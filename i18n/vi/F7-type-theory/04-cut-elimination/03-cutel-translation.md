@@ -1,7 +1,7 @@
 ---
 title: Suy diễn tự nhiên và dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "9e3be5f7"
+source_hash: "ab01d585"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,20 +35,9 @@ Nếu phép suy dẫn không có phép cắt, mọi phép loại bỏ mà cách 
 Câu cuối cùng của định lý suy ra từ các phần 1 và 2 và @thm:cuho-curry-howard.
 :::
 
-Phần thứ nhất là hàm `FromTerm`:
+Phần thứ nhất là hàm `FromTerm`, hàm này kiểm tra kiểu của hạng thức và gọi `fromTerm`. Hàm `left`, được `fromTerm` gọi, dựng quy tắc trái cho một phép loại bỏ, như trong chứng minh. Khi phần chính không phải là một biến, một phép cắt trên kiểu của nó đến trước, và `left` làm yếu các phép suy dẫn của các phần khác bằng kiểu đó:
 
 ```go file=examples/F7/seq/translate.go region=cutel-from-nd
-// FromTerm turns a proof term m of type C in the context g, a natural deduction derivation written as a term, into
-// a derivation of Γ ⇒ C in LJ, where Γ lists the types of g. An introduction becomes a right rule, and an
-// elimination becomes the left rule for its major premise. If the major premise is not a variable, a cut on its
-// type comes first, so that every detour of m becomes a cut on a formula that a right rule made in the step before.
-func FromTerm(g cuho.Context, m *cuho.Term) (*Deriv, error) {
-    if _, err := cuho.TypeOf(g, m); err != nil {
-        return nil, err
-    }
-    return fromTerm(g, m), nil
-}
-
 // fromTerm is FromTerm for a term that has a type in g, and so has each of its parts.
 func fromTerm(g cuho.Context, m *cuho.Term) *Deriv {
     gamma := make([]*P, len(g))
@@ -79,37 +68,6 @@ func fromTerm(g cuho.Context, m *cuho.Term) *Deriv {
         return left(g, gamma, m, a, c, false)
     }
     return mk(gamma, c, Cut, a, fromTerm(g, m.M), left(g, with(gamma, a), m, a, c, true))
-}
-
-// left gives a derivation of Γ ⇒ C, with a in Γ, that ends with the left rule for a, for the elimination m whose
-// major premise has the type a. Its other premises come from the parts of m. The left rules of LJ drop the formula
-// they act on, except L→ in its left premise, so a case takes a second copy of a and contracts it afterwards. If
-// cut is true, a is the cut formula, which g does not have, and the derivations of the parts are weakened by a.
-func left(g cuho.Context, gamma []*P, m *cuho.Term, a, c *P, cut bool) *Deriv {
-    rest := without(gamma, a)
-    sub := func(x string, b *P, n *cuho.Term) *Deriv {
-        h := g
-        if x != "" {
-            h = append(append(cuho.Context{}, g...), cuho.Binding{Name: x, Type: b})
-        }
-        d := fromTerm(h, n)
-        if cut {
-            d = Weaken(d, a)
-        }
-        return d
-    }
-    switch m.Kind {
-    case cuho.App: // L→ from Γ ⇒ A and Γ', C ⇒ C
-        return mk(gamma, c, LImp, a, sub("", nil, m.N), Id(rest, c))
-    case cuho.Fst: // L∧ from Γ', A, B ⇒ A
-        return mk(gamma, c, LAnd, a, Weaken(Id(rest, a.A), a.B))
-    case cuho.Snd:
-        return mk(gamma, c, LAnd, a, Id(with(rest, a.A), a.B))
-    case cuho.Case: // L∨ on a second copy of a, from Γ, A ⇒ C and Γ, B ⇒ C, then contraction
-        d := mk(with(gamma, a), c, LOr, a, sub(m.X, a.A, m.N), sub(m.Y, a.B, m.P))
-        return Contract(d, a)
-    }
-    return mk(gamma, c, LBot, nil) // abort
 }
 ```
 

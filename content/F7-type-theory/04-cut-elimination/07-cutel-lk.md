@@ -45,64 +45,30 @@ Input: a sequent $\Gamma \Rightarrow \Delta$. Output: a derivation in LK, or a t
 3. Otherwise every formula is an atom or $\bot$, no atom is on both sides, and $\bot$ is not on the left. Return the assignment that makes the atoms of $\Gamma$ true and all others false.
 :::
 
+Here is step 2 in the function `ProveLK`, where `step` searches for the premises in turn:
+
 ```go file=examples/F7/seq/lk.go region=cutel-lk
-// ProveLK searches for a derivation of Γ ⇒ Δ in G3cp. Each rule of G3cp loses nothing, so the search takes the
-// first formula that is not an atom and never goes back. If it gets stuck at a sequent of atoms, it gives the
-// assignment that makes the atoms of the left side true and the others false, which refutes Γ ⇒ Δ.
-func ProveLK(g, delta []*P) (*LK, map[string]bool) {
-    for _, c := range delta {
-        if c.Kind == cuho.Atom && index(g, c) >= 0 {
-            return &LK{g, delta, Ax, c, nil}, nil
-        }
+for _, m := range g {
+    rest := without(g, m)
+    switch m.Kind {
+    case cuho.And:
+        return step(LAnd, m, [2][]*P{with(rest, m.A, m.B), delta})
+    case cuho.Or:
+        return step(LOr, m, [2][]*P{with(rest, m.A), delta}, [2][]*P{with(rest, m.B), delta})
+    case cuho.Imp:
+        return step(LImp, m, [2][]*P{rest, with(delta, m.A)}, [2][]*P{with(rest, m.B), delta})
     }
-    if index(g, cuho.Falsum()) >= 0 {
-        return &LK{g, delta, LBot, nil, nil}, nil
+}
+for _, m := range delta {
+    rest := without(delta, m)
+    switch m.Kind {
+    case cuho.And:
+        return step(RAnd, m, [2][]*P{g, with(rest, m.A)}, [2][]*P{g, with(rest, m.B)})
+    case cuho.Or:
+        return step("R∨", m, [2][]*P{g, with(rest, m.A, m.B)})
+    case cuho.Imp:
+        return step(RImp, m, [2][]*P{with(g, m.A), with(rest, m.B)})
     }
-    step := func(rule string, m *P, prem ...[2][]*P) (*LK, map[string]bool) {
-        var ds []*LK
-        for _, p := range prem {
-            d, refute := ProveLK(p[0], p[1])
-            if d == nil {
-                return nil, refute
-            }
-            ds = append(ds, d)
-        }
-        return &LK{g, delta, rule, m, ds}, nil
-    }
-    for _, m := range g {
-        rest := without(g, m)
-        switch m.Kind {
-        case cuho.And:
-            return step(LAnd, m, [2][]*P{with(rest, m.A, m.B), delta})
-        case cuho.Or:
-            return step(LOr, m, [2][]*P{with(rest, m.A), delta}, [2][]*P{with(rest, m.B), delta})
-        case cuho.Imp:
-            return step(LImp, m, [2][]*P{rest, with(delta, m.A)}, [2][]*P{with(rest, m.B), delta})
-        }
-    }
-    for _, m := range delta {
-        rest := without(delta, m)
-        switch m.Kind {
-        case cuho.And:
-            return step(RAnd, m, [2][]*P{g, with(rest, m.A)}, [2][]*P{g, with(rest, m.B)})
-        case cuho.Or:
-            return step("R∨", m, [2][]*P{g, with(rest, m.A, m.B)})
-        case cuho.Imp:
-            return step(RImp, m, [2][]*P{with(g, m.A), with(rest, m.B)})
-        }
-    }
-    refute := map[string]bool{}
-    for _, a := range g {
-        if a.Kind == cuho.Atom {
-            refute[a.Name] = true
-        }
-    }
-    for _, a := range delta {
-        if a.Kind == cuho.Atom {
-            refute[a.Name] = false
-        }
-    }
-    return nil, refute
 }
 ```
 

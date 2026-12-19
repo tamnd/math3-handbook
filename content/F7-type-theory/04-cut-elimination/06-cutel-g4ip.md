@@ -73,88 +73,54 @@ Input: a sequent $\Gamma \Rightarrow C$. Output: a derivation in G4ip, or a bran
 6. Return failure, with the first failed branch.
 :::
 
-By @thm:cutel-g4ip-terminates, the recursion stops. The program counts the sequents that it tries.
+By @thm:cutel-g4ip-terminates, the recursion stops. The program counts the sequents that it tries. Here are steps 2 to 5 in the function `Prove`, where `step` searches for the premises of a rule in turn, and `try` keeps the first failed branch:
 
 ```go file=examples/F7/seq/g4ip.go region=cutel-g4ip
-// Prove searches for a derivation of Γ ⇒ C in G4ip. It first applies the rules that lose nothing (the axiom, L⊥,
-// L∧, L∨, R∧, R→, L0→, L∧→ and L∨→), then tries R∨1, R∨2 and L→→ in turn. Every premise is smaller than its
-// conclusion in the order of thm:cutel-g4ip-terminates, so the search stops. On failure it gives a failed branch:
-// the sequents from Γ ⇒ C up to one at which no rule succeeds. Calls counts the sequents tried.
-func Prove(g []*P, c *P) (d *Deriv, failed []Sequent, calls int) {
-    var prove func(g []*P, c *P) (*Deriv, []Sequent)
-    prove = func(g []*P, c *P) (*Deriv, []Sequent) {
-        calls++
-        s := Sequent{g, c}
-        step := func(rule string, m *P, prem ...Sequent) (*Deriv, []Sequent) {
-            ds := make([]*Deriv, len(prem))
-            for i, p := range prem {
-                d, f := prove(p.Gamma, p.C)
-                if d == nil {
-                    return nil, append([]Sequent{s}, f...)
-                }
-                ds[i] = d
-            }
-            return mk(g, c, rule, m, ds...), nil
-        }
-        if c.Kind == cuho.Atom && index(g, c) >= 0 {
-            return mk(g, c, Ax, c), nil
-        }
-        if index(g, cuho.Falsum()) >= 0 {
-            return mk(g, c, LBot, nil), nil
-        }
-        for _, m := range g {
-            rest := without(g, m)
-            switch {
-            case m.Kind == cuho.And:
-                return step(LAnd, m, Sequent{with(rest, m.A, m.B), c})
-            case m.Kind == cuho.Or:
-                return step(LOr, m, Sequent{with(rest, m.A), c}, Sequent{with(rest, m.B), c})
-            case m.Kind != cuho.Imp:
-            case m.A.Kind == cuho.Atom && index(rest, m.A) >= 0:
-                return step(L0Imp, m, Sequent{with(rest, m.B), c})
-            case m.A.Kind == cuho.And:
-                return step(LAndImp, m, Sequent{with(rest, cuho.Im(m.A.A, cuho.Im(m.A.B, m.B))), c})
-            case m.A.Kind == cuho.Or:
-                return step(LOrImp, m, Sequent{with(rest, cuho.Im(m.A.A, m.B), cuho.Im(m.A.B, m.B)), c})
-            }
-        }
-        switch c.Kind {
-        case cuho.And:
-            return step(RAnd, nil, Sequent{g, c.A}, Sequent{g, c.B})
-        case cuho.Imp:
-            return step(RImp, nil, Sequent{with(g, c.A), c.B})
-        }
-        var first []Sequent
-        try := func(d *Deriv, f []Sequent) *Deriv {
-            if d == nil && first == nil {
-                first = f
-            }
-            return d
-        }
-        if c.Kind == cuho.Or {
-            if d := try(step(ROr1, nil, Sequent{g, c.A})); d != nil {
-                return d, nil
-            }
-            if d := try(step(ROr2, nil, Sequent{g, c.B})); d != nil {
-                return d, nil
-            }
-        }
-        for _, m := range g {
-            if m.Kind == cuho.Imp && m.A.Kind == cuho.Imp {
-                rest := without(g, m)
-                p0 := Sequent{with(rest, cuho.Im(m.A.B, m.B)), m.A}
-                if d := try(step(LImpImp, m, p0, Sequent{with(rest, m.B), c})); d != nil {
-                    return d, nil
-                }
-            }
-        }
-        if first == nil {
-            first = []Sequent{s}
-        }
-        return nil, first
+for _, m := range g {
+    rest := without(g, m)
+    switch {
+    case m.Kind == cuho.And:
+        return step(LAnd, m, Sequent{with(rest, m.A, m.B), c})
+    case m.Kind == cuho.Or:
+        return step(LOr, m, Sequent{with(rest, m.A), c}, Sequent{with(rest, m.B), c})
+    case m.Kind != cuho.Imp:
+    case m.A.Kind == cuho.Atom && index(rest, m.A) >= 0:
+        return step(L0Imp, m, Sequent{with(rest, m.B), c})
+    case m.A.Kind == cuho.And:
+        return step(LAndImp, m, Sequent{with(rest, cuho.Im(m.A.A, cuho.Im(m.A.B, m.B))), c})
+    case m.A.Kind == cuho.Or:
+        return step(LOrImp, m, Sequent{with(rest, cuho.Im(m.A.A, m.B), cuho.Im(m.A.B, m.B)), c})
     }
-    d, failed = prove(g, c)
-    return d, failed, calls
+}
+switch c.Kind {
+case cuho.And:
+    return step(RAnd, nil, Sequent{g, c.A}, Sequent{g, c.B})
+case cuho.Imp:
+    return step(RImp, nil, Sequent{with(g, c.A), c.B})
+}
+var first []Sequent
+try := func(d *Deriv, f []Sequent) *Deriv {
+    if d == nil && first == nil {
+        first = f
+    }
+    return d
+}
+if c.Kind == cuho.Or {
+    if d := try(step(ROr1, nil, Sequent{g, c.A})); d != nil {
+        return d, nil
+    }
+    if d := try(step(ROr2, nil, Sequent{g, c.B})); d != nil {
+        return d, nil
+    }
+}
+for _, m := range g {
+    if m.Kind == cuho.Imp && m.A.Kind == cuho.Imp {
+        rest := without(g, m)
+        p0 := Sequent{with(rest, cuho.Im(m.A.B, m.B)), m.A}
+        if d := try(step(LImpImp, m, p0, Sequent{with(rest, m.B), c})); d != nil {
+            return d, nil
+        }
+    }
 }
 ```
 

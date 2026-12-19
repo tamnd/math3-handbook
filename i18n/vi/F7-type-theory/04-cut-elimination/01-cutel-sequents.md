@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "60656e84"
+source_hash: "0097270c"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,86 +65,28 @@ Gói `examples/F7/seq` dùng các công thức của `examples/F7/cuho`. Một `
 3. Với $\mathrm{Ax}$, kiểm tra rằng vế phải là một nguyên tử của vế trái, và với $\mathrm{L}{\bot}$, kiểm tra rằng $\bot$ nằm ở bên trái. Với một quy tắc phải, kiểm tra rằng vế phải có phép nối của quy tắc và mỗi tiền đề là dãy suy diễn mà quy tắc đòi hỏi, với các vế trái được so sánh như các đa tập. Với một quy tắc trái, kiểm tra rằng công thức chính nằm ở bên trái với phép nối của quy tắc, bỏ đi một bản sao của nó, và so sánh các tiền đề theo cùng cách.
 :::
 
-```go file=examples/F7/seq/seq.go region=cutel-check
-// Check tests that every step of d is an instance of a rule of LJ, and gives the first step that is not.
-func Check(d *Deriv) error {
-    for _, p := range d.Prem {
-        if err := Check(p); err != nil {
-            return err
-        }
-    }
-    return checkStep(d)
-}
+Hàm `Check` áp dụng `checkStep` cho mỗi bước sau các tiền đề của nó. Đây là các trường hợp của các quy tắc trái và của phép cắt. Trong đó, `left` kiểm tra công thức chính và bỏ nó khỏi vế trái, `prem` so sánh một tiền đề với một dãy suy diễn, và `bad` trả về lỗi:
 
-// checkStep tests the last step of d, and not its premises.
-func checkStep(d *Deriv) error {
-    g, c := d.Seq.Gamma, d.Seq.C
-    bad := func(why string) error { return fmt.Errorf("%s at %s: %s", d.Rule, d.Seq, why) }
-    n := map[string]int{Ax: 0, LBot: 0, RAnd: 2, LAnd: 1, ROr1: 1, ROr2: 1, LOr: 2, RImp: 1, LImp: 2, Cut: 2}
-    want, ok := n[d.Rule]
-    if !ok {
-        return bad("no such rule")
+```go file=examples/F7/seq/seq.go region=cutel-check
+case LAnd:
+    rest, ok := left(cuho.And)
+    if !ok || !prem(0, with(rest, d.Main.A, d.Main.B), c) {
+        return bad("the premise is not Γ, A, B ⇒ C")
     }
-    if len(d.Prem) != want {
-        return bad(fmt.Sprintf("%d premises, not %d", len(d.Prem), want))
+case LOr:
+    rest, ok := left(cuho.Or)
+    if !ok || !prem(0, with(rest, d.Main.A), c) || !prem(1, with(rest, d.Main.B), c) {
+        return bad("the premises are not Γ, A ⇒ C and Γ, B ⇒ C")
     }
-    prem := func(i int, gamma []*P, cc *P) bool {
-        s := d.Prem[i].Seq
-        return same(s.Gamma, gamma) && cuho.Equal(s.C, cc)
+case LImp:
+    rest, ok := left(cuho.Imp)
+    if !ok || !prem(0, g, d.Main.A) || !prem(1, with(rest, d.Main.B), c) {
+        return bad("the premises are not Γ, A → B ⇒ A and Γ, B ⇒ C")
     }
-    left := func(k cuho.PKind) ([]*P, bool) {
-        if d.Main == nil || d.Main.Kind != k || index(g, d.Main) < 0 {
-            return nil, false
-        }
-        return without(g, d.Main), true
+case Cut:
+    if d.Main == nil || !prem(0, g, d.Main) || !prem(1, with(g, d.Main), c) {
+        return bad("the premises are not Γ ⇒ D and Γ, D ⇒ C")
     }
-    switch d.Rule {
-    case Ax:
-        if c.Kind != cuho.Atom || index(g, c) < 0 {
-            return bad("the right side is not an atom of the left side")
-        }
-    case LBot:
-        if index(g, cuho.Falsum()) < 0 {
-            return bad("no ⊥ on the left")
-        }
-    case RAnd:
-        if c.Kind != cuho.And || !prem(0, g, c.A) || !prem(1, g, c.B) {
-            return bad("the premises are not Γ ⇒ A and Γ ⇒ B")
-        }
-    case ROr1, ROr2:
-        side := c.A
-        if d.Rule == ROr2 {
-            side = c.B
-        }
-        if c.Kind != cuho.Or || !prem(0, g, side) {
-            return bad("the premise is not Γ ⇒ A or Γ ⇒ B")
-        }
-    case RImp:
-        if c.Kind != cuho.Imp || !prem(0, with(g, c.A), c.B) {
-            return bad("the premise is not Γ, A ⇒ B")
-        }
-    case LAnd:
-        rest, ok := left(cuho.And)
-        if !ok || !prem(0, with(rest, d.Main.A, d.Main.B), c) {
-            return bad("the premise is not Γ, A, B ⇒ C")
-        }
-    case LOr:
-        rest, ok := left(cuho.Or)
-        if !ok || !prem(0, with(rest, d.Main.A), c) || !prem(1, with(rest, d.Main.B), c) {
-            return bad("the premises are not Γ, A ⇒ C and Γ, B ⇒ C")
-        }
-    case LImp:
-        rest, ok := left(cuho.Imp)
-        if !ok || !prem(0, g, d.Main.A) || !prem(1, with(rest, d.Main.B), c) {
-            return bad("the premises are not Γ, A → B ⇒ A and Γ, B ⇒ C")
-        }
-    case Cut:
-        if d.Main == nil || !prem(0, g, d.Main) || !prem(1, with(g, d.Main), c) {
-            return bad("the premises are not Γ ⇒ D and Γ, D ⇒ C")
-        }
-    }
-    return nil
-}
 ```
 
 Hàm `Show` in một phép suy dẫn từ dãy suy diễn cuối trở lên, mỗi dòng một quy tắc, với các tiền đề của một quy tắc được thụt vào dưới nó. Ví dụ `ExampleCheck` của gói xây dựng phép suy dẫn ở trên, kiểm tra nó, rồi thay tiên đề bên phải bằng một bước khẳng định $q \Rightarrow p$:

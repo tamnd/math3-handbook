@@ -140,7 +140,6 @@ func same(g, h []*P) bool {
 	return Sequent{g, cuho.Falsum()}.key() == Sequent{h, cuho.Falsum()}.key()
 }
 
-// region cutel-check
 // Check tests that every step of d is an instance of a rule of LJ, and gives the first step that is not.
 func Check(d *Deriv) error {
 	for _, p := range d.Prem {
@@ -198,6 +197,7 @@ func checkStep(d *Deriv) error {
 		if c.Kind != cuho.Imp || !prem(0, with(g, c.A), c.B) {
 			return bad("the premise is not Γ, A ⇒ B")
 		}
+	// region cutel-check
 	case LAnd:
 		rest, ok := left(cuho.And)
 		if !ok || !prem(0, with(rest, d.Main.A, d.Main.B), c) {
@@ -217,8 +217,7 @@ func checkStep(d *Deriv) error {
 		if d.Main == nil || !prem(0, g, d.Main) || !prem(1, with(g, d.Main), c) {
 			return bad("the premises are not Γ ⇒ D and Γ, D ⇒ C")
 		}
+		// endregion
 	}
 	return nil
 }
-
-// endregion

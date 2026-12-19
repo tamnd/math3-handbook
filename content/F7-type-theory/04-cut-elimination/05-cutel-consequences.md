@@ -76,62 +76,40 @@ Induction on the height of a derivation $d$ in LJ of $\Gamma_1, \Gamma_2 \Righta
 For the last claim, take $\Gamma_1 = A$ and $\Gamma_2$ empty.
 :::
 
-The function `Interpolate` is this proof. It also simplifies with the laws of $\top$ and $\bot$, such as $\top \wedge A = A$, so that the interpolants stay small; the simplified formula is equivalent to the one of the proof and has no new atoms.
+The function `Interpolate` is this proof. It also simplifies with the laws of $\top$ and $\bot$, such as $\top \wedge A = A$, so that the interpolants stay small; the simplified formula is equivalent to the one of the proof and has no new atoms. Here is its case split on the last rule, where `in1` says that the principal formula is in $\Gamma_1$, and `sub` and `two` take the interpolants of the premises for the given $\Gamma_1$:
 
 ```go file=examples/F7/seq/interp.go region=cutel-interpolate
-// Interpolate reads an interpolant off a cut-free derivation of Γ1, Γ2 ⇒ C, where g1 lists Γ1 (thm:cutel-
-// interpolation): a formula I with Γ1 ⇒ I and Γ2, I ⇒ C, whose atoms occur both in Γ1 and in Γ2, C. It goes up
-// the derivation and keeps track of which part each formula of Γ belongs to. At the left premise of L→ the two
-// parts change roles, since the formula A on the right of that premise comes from the part that holds A → B.
-func Interpolate(d *Deriv, g1 []*P) (*P, error) {
-    g2 := minus(d.Seq.Gamma, g1)
-    c, m := d.Seq.C, d.Main
-    in1 := m != nil && index(g1, m) >= 0
-    sub := func(i int, g1 []*P) (*P, error) { return Interpolate(d.Prem[i], g1) }
-    two := func(g1a, g1b []*P, join func(a, b *P) *P) (*P, error) {
-        a, err := sub(0, g1a)
-        if err != nil {
-            return nil, err
-        }
-        b, err := sub(1, g1b)
-        if err != nil {
-            return nil, err
-        }
-        return simp(join(a, b)), nil
+switch d.Rule {
+case Ax:
+    if index(g1, c) >= 0 {
+        return c, nil
     }
-    switch d.Rule {
-    case Ax:
-        if index(g1, c) >= 0 {
-            return c, nil
-        }
-        return Top(), nil
-    case LBot:
-        if index(g1, cuho.Falsum()) >= 0 {
-            return cuho.Falsum(), nil
-        }
-        return Top(), nil
-    case RAnd:
-        return two(g1, g1, cuho.Cj)
-    case ROr1, ROr2, RImp:
-        return sub(0, g1)
-    case LAnd:
-        if in1 {
-            return sub(0, with(without(g1, m), m.A, m.B))
-        }
-        return sub(0, g1)
-    case LOr:
-        if in1 {
-            rest := without(g1, m)
-            return two(with(rest, m.A), with(rest, m.B), cuho.Dj)
-        }
-        return two(g1, g1, cuho.Cj)
-    case LImp:
-        if in1 { // J with Γ2 ⇒ J and Γ1, J ⇒ A; K from the right premise; I = J → K
-            return two(g2, with(without(g1, m), m.B), cuho.Im)
-        }
-        return two(g1, g1, cuho.Cj)
+    return Top(), nil
+case LBot:
+    if index(g1, cuho.Falsum()) >= 0 {
+        return cuho.Falsum(), nil
     }
-    return nil, fmt.Errorf("%s at %s: the derivation has a cut", d.Rule, d.Seq)
+    return Top(), nil
+case RAnd:
+    return two(g1, g1, cuho.Cj)
+case ROr1, ROr2, RImp:
+    return sub(0, g1)
+case LAnd:
+    if in1 {
+        return sub(0, with(without(g1, m), m.A, m.B))
+    }
+    return sub(0, g1)
+case LOr:
+    if in1 {
+        rest := without(g1, m)
+        return two(with(rest, m.A), with(rest, m.B), cuho.Dj)
+    }
+    return two(g1, g1, cuho.Cj)
+case LImp:
+    if in1 { // J with Γ2 ⇒ J and Γ1, J ⇒ A; K from the right premise; I = J → K
+        return two(g2, with(without(g1, m), m.B), cuho.Im)
+    }
+    return two(g1, g1, cuho.Cj)
 }
 ```
 

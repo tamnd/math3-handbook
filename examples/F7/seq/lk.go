@@ -18,7 +18,6 @@ type LK struct {
 	Prem         []*LK
 }
 
-// region cutel-lk
 // ProveLK searches for a derivation of Γ ⇒ Δ in G3cp. Each rule of G3cp loses nothing, so the search takes the
 // first formula that is not an atom and never goes back. If it gets stuck at a sequent of atoms, it gives the
 // assignment that makes the atoms of the left side true and the others false, which refutes Γ ⇒ Δ.
@@ -42,6 +41,7 @@ func ProveLK(g, delta []*P) (*LK, map[string]bool) {
 		}
 		return &LK{g, delta, rule, m, ds}, nil
 	}
+	// region cutel-lk
 	for _, m := range g {
 		rest := without(g, m)
 		switch m.Kind {
@@ -64,6 +64,7 @@ func ProveLK(g, delta []*P) (*LK, map[string]bool) {
 			return step(RImp, m, [2][]*P{with(g, m.A), with(rest, m.B)})
 		}
 	}
+	// endregion
 	refute := map[string]bool{}
 	for _, a := range g {
 		if a.Kind == cuho.Atom {
@@ -77,8 +78,6 @@ func ProveLK(g, delta []*P) (*LK, map[string]bool) {
 	}
 	return nil, refute
 }
-
-// endregion
 
 // String writes Γ ⇒ Δ.
 func (d *LK) String() string {

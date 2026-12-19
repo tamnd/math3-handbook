@@ -61,7 +61,6 @@ func CheckG4(d *Deriv) error {
 	return nil
 }
 
-// region cutel-g4ip
 // Prove searches for a derivation of Γ ⇒ C in G4ip. It first applies the rules that lose nothing (the axiom, L⊥,
 // L∧, L∨, R∧, R→, L0→, L∧→ and L∨→), then tries R∨1, R∨2 and L→→ in turn. Every premise is smaller than its
 // conclusion in the order of thm:cutel-g4ip-terminates, so the search stops. On failure it gives a failed branch:
@@ -88,6 +87,7 @@ func Prove(g []*P, c *P) (d *Deriv, failed []Sequent, calls int) {
 		if index(g, cuho.Falsum()) >= 0 {
 			return mk(g, c, LBot, nil), nil
 		}
+		// region cutel-g4ip
 		for _, m := range g {
 			rest := without(g, m)
 			switch {
@@ -134,6 +134,7 @@ func Prove(g []*P, c *P) (d *Deriv, failed []Sequent, calls int) {
 				}
 			}
 		}
+		// endregion
 		if first == nil {
 			first = []Sequent{s}
 		}
@@ -142,8 +143,6 @@ func Prove(g []*P, c *P) (d *Deriv, failed []Sequent, calls int) {
 	d, failed = prove(g, c)
 	return d, failed, calls
 }
-
-// endregion
 
 // Branch writes a failed branch, one sequent a line.
 func Branch(f []Sequent) string {

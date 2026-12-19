@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "94ab60f0"
+source_hash: "6a25e795"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,62 +80,40 @@ Quy nạp theo chiều cao của một phép suy dẫn $d$ trong LJ của $\Gamm
 Với khẳng định cuối, lấy $\Gamma_1 = A$ và $\Gamma_2$ rỗng.
 :::
 
-Hàm `Interpolate` chính là chứng minh này. Nó còn rút gọn bằng các luật của $\top$ và $\bot$, chẳng hạn $\top \wedge A = A$, để các công thức nội suy giữ được nhỏ; công thức đã rút gọn tương đương với công thức của chứng minh và không có nguyên tử mới.
+Hàm `Interpolate` chính là chứng minh này. Nó còn rút gọn bằng các luật của $\top$ và $\bot$, chẳng hạn $\top \wedge A = A$, để các công thức nội suy giữ được nhỏ; công thức đã rút gọn tương đương với công thức của chứng minh và không có nguyên tử mới. Đây là phép chia trường hợp của nó theo quy tắc cuối, trong đó `in1` cho biết công thức chính nằm trong $\Gamma_1$, còn `sub` và `two` lấy các công thức nội suy của các tiền đề với $\Gamma_1$ đã cho:
 
 ```go file=examples/F7/seq/interp.go region=cutel-interpolate
-// Interpolate reads an interpolant off a cut-free derivation of Γ1, Γ2 ⇒ C, where g1 lists Γ1 (thm:cutel-
-// interpolation): a formula I with Γ1 ⇒ I and Γ2, I ⇒ C, whose atoms occur both in Γ1 and in Γ2, C. It goes up
-// the derivation and keeps track of which part each formula of Γ belongs to. At the left premise of L→ the two
-// parts change roles, since the formula A on the right of that premise comes from the part that holds A → B.
-func Interpolate(d *Deriv, g1 []*P) (*P, error) {
-    g2 := minus(d.Seq.Gamma, g1)
-    c, m := d.Seq.C, d.Main
-    in1 := m != nil && index(g1, m) >= 0
-    sub := func(i int, g1 []*P) (*P, error) { return Interpolate(d.Prem[i], g1) }
-    two := func(g1a, g1b []*P, join func(a, b *P) *P) (*P, error) {
-        a, err := sub(0, g1a)
-        if err != nil {
-            return nil, err
-        }
-        b, err := sub(1, g1b)
-        if err != nil {
-            return nil, err
-        }
-        return simp(join(a, b)), nil
+switch d.Rule {
+case Ax:
+    if index(g1, c) >= 0 {
+        return c, nil
     }
-    switch d.Rule {
-    case Ax:
-        if index(g1, c) >= 0 {
-            return c, nil
-        }
-        return Top(), nil
-    case LBot:
-        if index(g1, cuho.Falsum()) >= 0 {
-            return cuho.Falsum(), nil
-        }
-        return Top(), nil
-    case RAnd:
-        return two(g1, g1, cuho.Cj)
-    case ROr1, ROr2, RImp:
-        return sub(0, g1)
-    case LAnd:
-        if in1 {
-            return sub(0, with(without(g1, m), m.A, m.B))
-        }
-        return sub(0, g1)
-    case LOr:
-        if in1 {
-            rest := without(g1, m)
-            return two(with(rest, m.A), with(rest, m.B), cuho.Dj)
-        }
-        return two(g1, g1, cuho.Cj)
-    case LImp:
-        if in1 { // J with Γ2 ⇒ J and Γ1, J ⇒ A; K from the right premise; I = J → K
-            return two(g2, with(without(g1, m), m.B), cuho.Im)
-        }
-        return two(g1, g1, cuho.Cj)
+    return Top(), nil
+case LBot:
+    if index(g1, cuho.Falsum()) >= 0 {
+        return cuho.Falsum(), nil
     }
-    return nil, fmt.Errorf("%s at %s: the derivation has a cut", d.Rule, d.Seq)
+    return Top(), nil
+case RAnd:
+    return two(g1, g1, cuho.Cj)
+case ROr1, ROr2, RImp:
+    return sub(0, g1)
+case LAnd:
+    if in1 {
+        return sub(0, with(without(g1, m), m.A, m.B))
+    }
+    return sub(0, g1)
+case LOr:
+    if in1 {
+        rest := without(g1, m)
+        return two(with(rest, m.A), with(rest, m.B), cuho.Dj)
+    }
+    return two(g1, g1, cuho.Cj)
+case LImp:
+    if in1 { // J with Γ2 ⇒ J and Γ1, J ⇒ A; K from the right premise; I = J → K
+        return two(g2, with(without(g1, m), m.B), cuho.Im)
+    }
+    return two(g1, g1, cuho.Cj)
 }
 ```
 
