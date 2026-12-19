@@ -51,7 +51,7 @@ with $D_i = \operatorname{End}_R(S_i)$. Chapter 11 turns this into the Artin-Wed
 2. Let $R = R_1 \times \dots \times R_r$, and let $e_i$ be the element with $1$ in place $i$ and $0$ elsewhere. Then $R = Re_1 \oplus \dots \oplus Re_r$ as a left module, and $Re_i = 0 \times \dots \times R_i \times \dots \times 0$. The ring $R$ acts on $Re_i$ through its factor $R_i$, so the $R$-submodules of $Re_i$ are the left ideals of $R_i$. So $Re_i$ is a sum of simple $R$-modules, since $R_i$ is semisimple, and so is $R$.
 :::
 
-So each finite product $\prod M_{n_i}(D_i)$ is semisimple. Fields are semisimple, and so are $\mathbb{Q}[C_n]$ and $\mathbb{Z}/n$ for $n$ without square factor, as products of fields. By @thm:ssm-ring-modules each module over them is semisimple. The ring $\mathbb{Z}/4$ is not semisimple (@fig:ssm-simple), and neither is $\mathbb{F}_2[C_2]$ (@prop:ssm-f2-c2).
+So each finite product $\prod M_{n_i}(D_i)$ is semisimple. Fields are semisimple, and so is $\mathbb{Q}[C_n]$ for every $n$, and $\mathbb{Z}/n$ for $n$ without square factor, as products of fields. By @thm:ssm-ring-modules each module over them is semisimple. The ring $\mathbb{Z}/4$ is not semisimple (@fig:ssm-simple), and neither is $\mathbb{F}_2[C_2]$ (@prop:ssm-f2-c2).
 
 The ring $\mathbb{Z}$ is not semisimple: its nonzero ideals $n\mathbb{Z}$ are isomorphic to $\mathbb{Z}$, so it has no simple submodule. In the third form of the theorem, the module $\mathbb{Z}/2$ is not projective over $\mathbb{Z}$, since it is not free (@thm:proj-pid-free). For the same reasons $k[x]$ is not semisimple. A semisimple ring has finite length (@cor:ssm-ring-finite), and these rings have infinite chains of ideals.
 
