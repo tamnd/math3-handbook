@@ -10,12 +10,18 @@ F1 asked two questions about formulas. Is a formula true in every row of its tab
 Let $\Gamma$ be a set of formulas. A truth assignment $v$ *satisfies* $\Gamma$ when $\overline{v}(\varphi) = 1$ for each $\varphi \in \Gamma$. The set $\Gamma$ is **satisfiable** when some truth assignment satisfies it, and unsatisfiable otherwise. A formula $\varphi$ is satisfiable when the set $\{\varphi\}$ is.
 :::
 
+::: lean def:plf-satisfiable
+:::
+
 The set $\{p \to q, \ q \to r, \ p\}$ is satisfiable, by $p = q = r = 1$. The set $\{p, \neg p\}$ is not. A formula is unsatisfiable exactly when it is a contradiction in the sense of F1, false in every row of its table. Can an infinite set be unsatisfiable while each of its finite subsets is satisfiable? Chapter 4 proves that it cannot: a set of formulas is satisfiable when each of its finite subsets is. That is the compactness theorem of propositional logic.
 
 ## Consequence
 
 ::: definition def:plf-consequence (Semantic consequence)
 Let $\Gamma$ be a set of formulas and $\varphi$ a formula. Then $\varphi$ is a **semantic consequence** of $\Gamma$, written $\Gamma \models \varphi$, when each truth assignment that satisfies $\Gamma$ also satisfies $\varphi$. We write $\psi_1, \dots, \psi_n \models \varphi$ for $\{\psi_1, \dots, \psi_n\} \models \varphi$, and $\models \varphi$ for $\varnothing \models \varphi$.
+:::
+
+::: lean def:plf-consequence
 :::
 
 Since each assignment satisfies $\varnothing$, the statement $\models \varphi$ says that each assignment satisfies $\varphi$: so $\models \varphi$ says that $\varphi$ is a tautology (@def:tautology). In the same way $\varphi \equiv \psi$ holds exactly when $\varphi \models \psi$ and $\psi \models \varphi$, exactly when $\models (\varphi \leftrightarrow \psi)$. The symbol $\models$ is a symbol of the metalanguage: $\Gamma \models \varphi$ is a statement about $\Gamma$ and $\varphi$, true or false, and it is not a formula.
@@ -42,6 +48,9 @@ Assume $\Gamma \models \varphi$, and let $v$ satisfy $\Gamma$. Then $\overline{v
 Conversely, assume that $\Gamma \cup \{\neg \varphi\}$ is unsatisfiable, and let $v$ satisfy $\Gamma$. Then $v$ does not satisfy $\neg \varphi$, so $\overline{v}(\neg \varphi) = 0$ and $\overline{v}(\varphi) = 1$. So $\Gamma \models \varphi$.
 :::
 
+::: lean prop:plf-consequence-unsat
+:::
+
 This is the proof by contradiction of F1, Section 3.4, as a fact about formulas: to show that $\varphi$ follows from $\Gamma$, add $\neg \varphi$ and show that no assignment satisfies all of them. In particular $\varphi$ is a tautology exactly when $\neg \varphi$ is unsatisfiable. So a program that decides satisfiability also decides consequence and tautologies. Chapter 2 builds such a program.
 
 ::: proposition prop:plf-semantic-deduction (Semantic deduction)
@@ -52,6 +61,9 @@ $\Gamma \cup \{\varphi\} \models \psi$ if and only if $\Gamma \models (\varphi \
 Assume $\Gamma \cup \{\varphi\} \models \psi$, and let $v$ satisfy $\Gamma$. If $\overline{v}(\varphi) = 0$, then $\overline{v}(\varphi \to \psi) = 1$. If $\overline{v}(\varphi) = 1$, then $v$ satisfies $\Gamma \cup \{\varphi\}$, so $\overline{v}(\psi) = 1$ and again $\overline{v}(\varphi \to \psi) = 1$.
 
 Conversely, assume $\Gamma \models (\varphi \to \psi)$, and let $v$ satisfy $\Gamma \cup \{\varphi\}$. Then $\overline{v}(\varphi \to \psi) = 1$ and $\overline{v}(\varphi) = 1$, so $\overline{v}(\psi) = 1$ by @eq:plf-truth-functions.
+:::
+
+::: lean prop:plf-semantic-deduction
 :::
 
 The proposition moves a hypothesis into the conclusion and back. A proof in F1 of "if $\varphi$, then $\psi$" assumed $\varphi$ and proved $\psi$; the proposition says that this method is correct for formulas. Chapter 3 proves the same fact for derivations, where it is the deduction theorem.

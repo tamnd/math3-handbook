@@ -1,7 +1,7 @@
 ---
 title: Mô hình hạng thức
 source: content/F2-logic/07-first-order-completeness/04-henk-term-model.md
-source_hash: "dc361f8a"
+source_hash: "d64f1f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong mục này $T$ là một lý thuyết trong một ngôn ngữ $\mathcal{L}
 Với các hạng thức đóng $t$ và $u$ của $\mathcal{L}'$, đặt $t \sim_T u$ nếu $T \vdash t = u$.
 :::
 
+::: lean def:henk-closed-term
+:::
+
 ::: proposition prop:henk-congruence (Đẳng thức chứng minh được là một quan hệ tương đẳng)
 1. Quan hệ $\sim_T$ là một quan hệ tương đương trên $C$ (@def:equivalence-relation).
 2. Cho $f$ là một ký hiệu hàm $n$ ngôi, và cho $t_i \sim_T u_i$ với $i = 1, \dots, n$. Khi đó $f(t_1, \dots, t_n) \sim_T f(u_1, \dots, u_n)$.
@@ -25,6 +28,9 @@ Với các hạng thức đóng $t$ và $u$ của $\mathcal{L}'$, đặt $t \sim
 ::: proof
 1. Tính phản xạ là quy tắc ${=}\mathrm{I}$. Tính đối xứng và tính bắc cầu là các phần của @prop:fnd-equality-derived: từ các phép suy dẫn của $t = u$ và $u = v$ từ $T$, ta có các phép suy dẫn của $u = t$ và $t = v$ từ $T$.
 2. và 3. Đây là các phần về tính tương đẳng của @prop:fnd-equality-derived, áp dụng cho $n$ phép suy dẫn của $t_i = u_i$ từ $T$. Với phần 3, chiều ngược lại dùng tính đối xứng.
+:::
+
+::: lean prop:henk-congruence
 :::
 
 Một quan hệ có các phần 2 và 3 là một *quan hệ tương đẳng*: nó tôn trọng các ký hiệu hàm và ký hiệu quan hệ. Các phần này làm cho định nghĩa tiếp theo không phụ thuộc vào tên mà ta chọn cho các lớp.
@@ -38,6 +44,9 @@ Một quan hệ có các phần 2 và 3 là một *quan hệ tương đẳng*: n
 4. Với một ký hiệu quan hệ $n$ ngôi $R$, $([t_1], \dots, [t_n]) \in R^{\mathfrak{A}_T}$ khi và chỉ khi $T \vdash R(t_1, \dots, t_n)$.
 :::
 
+::: lean def:henk-term-model
+:::
+
 ::: proposition prop:henk-well-defined (Mô hình hạng thức xác định tốt)
 1. Các phần 3 và 4 của @def:henk-term-model không phụ thuộc vào các hạng thức $t_i$ mà ta chọn trong các lớp $[t_i]$.
 2. Với mỗi hạng thức đóng $t$, $t^{\mathfrak{A}_T} = [t]$.
@@ -48,6 +57,9 @@ Một quan hệ có các phần 2 và 3 là một *quan hệ tương đẳng*: n
 1. Cho $[t_i] = [u_i]$ với mỗi $i$, tức là $t_i \sim_T u_i$. Phần 2 của @prop:henk-congruence cho $[f(t_1, \dots, t_n)] = [f(u_1, \dots, u_n)]$, và phần 3 chỉ ra rằng điều kiện của phần 4 không thay đổi.
 2. Bằng quy nạp theo $t$. Với một ký hiệu hằng, $c^{\mathfrak{A}_T} = [c]$ theo định nghĩa. Với $t = f(t_1, \dots, t_n)$, giá trị là $f^{\mathfrak{A}_T}(t_1^{\mathfrak{A}_T}, \dots, t_n^{\mathfrak{A}_T}) = f^{\mathfrak{A}_T}([t_1], \dots, [t_n]) = [f(t_1, \dots, t_n)]$, theo giả thiết quy nạp và phần 3 của định nghĩa.
 3. Theo phần 2, $\mathfrak{A}_T \models t = u$ khi và chỉ khi $[t] = [u]$, tức là $T \vdash t = u$. Và $\mathfrak{A}_T \models R(t_1, \dots, t_n)$ khi và chỉ khi $([t_1], \dots, [t_n]) \in R^{\mathfrak{A}_T}$, theo phần 2, và đó là điều kiện $T \vdash R(t_1, \dots, t_n)$.
+:::
+
+::: lean prop:henk-well-defined
 :::
 
 Vậy mô hình hạng thức làm một câu nguyên tử đúng khi và chỉ khi $T$ suy dẫn ra nó. Với các câu khác, điều này nói chung sai. Lý thuyết $T = \{P(c) \vee Q(c)\}$ không suy dẫn ra $P(c)$ cũng không suy dẫn ra $Q(c)$, nên cả hai đều sai trong $\mathfrak{A}_T$, và $\mathfrak{A}_T$ không phải là một mô hình của $T$. Bổ đề chân trị của mục sau chỉ ra rằng mô hình hạng thức của một lý thuyết Henkin phi mâu thuẫn tối đại không mắc lỗi này. Mỗi phần tử của một mô hình hạng thức là giá trị của một hạng thức đóng. Trong @exr:henk-numerals, mô hình hạng thức của lý thuyết rỗng trong ngôn ngữ $\{0, S\}$ là một bản sao của $\mathbb{N}$.

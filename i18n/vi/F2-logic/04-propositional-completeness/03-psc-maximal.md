@@ -1,7 +1,7 @@
 ---
 title: Tập phi mâu thuẫn tối đại
 source: content/F2-logic/04-propositional-completeness/03-psc-maximal.md
-source_hash: "ed18391e"
+source_hash: "91272d2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một phép gán quyết định mỗi công thức. Trong mục này ta tìm c�
 
 ::: definition def:psc-maximal-consistent (Tập phi mâu thuẫn tối đại)
 Một tập công thức $\Gamma$ là một **tập phi mâu thuẫn tối đại** nếu $\Gamma$ phi mâu thuẫn và, với mỗi công thức $\varphi \notin \Gamma$, tập $\Gamma \cup \{\varphi\}$ là mâu thuẫn.
+:::
+
+::: lean def:psc-maximal-consistent
 :::
 
 Vậy không thể thêm công thức nào vào $\Gamma$ mà không mất tính phi mâu thuẫn. Một ví dụ đến từ một phép gán. Cho $v$ là một phép gán, và cho $\Gamma_v$ là tập các công thức $\varphi$ với $\overline{v}(\varphi) = 1$. Khi đó $\Gamma_v$ phi mâu thuẫn theo @cor:psc-satisfiable-consistent, vì $v$ thỏa nó. Nếu $\varphi \notin \Gamma_v$ thì $\overline{v}(\neg \varphi) = 1$, nên $\neg \varphi \in \Gamma_v$, và $\Gamma_v \cup \{\varphi\}$ chứa $\varphi$ và $\neg \varphi$, hai công thức suy dẫn được $\bot$. Vậy $\Gamma_v$ là phi mâu thuẫn tối đại. Bổ đề chân trị của @sec:psc-completeness chỉ ra rằng mỗi tập phi mâu thuẫn tối đại đều có dạng này (@exr:psc-maximal-is-assignment).
@@ -36,6 +39,9 @@ Cho $\Gamma$ là một tập phi mâu thuẫn tối đại. Với mọi công th
 6. Nếu $\psi \in \Gamma$ thì ${\to}\mathrm{I}$ không rút bỏ lá nào cho $\Gamma \vdash \varphi \to \psi$. Nếu $\varphi \notin \Gamma$ thì $\neg \varphi \in \Gamma$ theo phần 3. Từ $[\varphi]^1$ và $\neg \varphi$, ${\to}\mathrm{E}$ cho $\bot$, ${\bot}\mathrm{E}$ cho $\psi$, và ${\to}\mathrm{I}^1$ cho $\varphi \to \psi$. Ngược lại, nếu $\varphi \to \psi \in \Gamma$ và $\varphi \in \Gamma$ thì ${\to}\mathrm{E}$ cho $\Gamma \vdash \psi$, nên $\psi \in \Gamma$.
 :::
 
+::: lean prop:psc-maximal-properties
+:::
+
 Hãy so sánh các phần 3 tới 6 với các bảng chân trị. Đọc “$\varphi \in \Gamma$” là “$\varphi$ đúng”. Khi đó phần 3 là bảng của $\neg$, phần 4 là bảng của $\wedge$, phần 5 là bảng của $\vee$ và phần 6 là bảng của $\to$. Phần 5 là phần không còn đúng với các tập phi mâu thuẫn nói chung: $\{p \vee q\}$ chứa một phép tuyển nhưng không chứa vế nào của nó.
 
 ## Bổ đề Lindenbaum
@@ -50,6 +56,9 @@ Tập mọi công thức là vô hạn đếm được. Vậy có một danh sá
 Gán cho mỗi ký hiệu một số tự nhiên: $\bot$, $\neg$, $\wedge$, $\vee$, $\to$, $\leftrightarrow$, $($ và $)$ nhận $0$ tới $7$, và biến $p_i$ nhận $8 + i$. Ánh xạ này từ các ký hiệu vào $\mathbb{N}$ là đơn ánh. Khi đó mỗi công thức, một xâu các ký hiệu, trở thành một danh sách hữu hạn các số tự nhiên, và các công thức khác nhau cho các danh sách khác nhau. Theo @prop:card-finite-sequences tập các danh sách này là đếm được, nên tập các công thức là đếm được. Nó vô hạn, vì nó chứa mỗi $p_i$.
 :::
 
+::: lean lem:psc-formulas-countable
+:::
+
 ::: theorem thm:psc-lindenbaum (Bổ đề Lindenbaum)
 Mỗi tập công thức phi mâu thuẫn đều nằm trong một tập phi mâu thuẫn tối đại.
 :::
@@ -62,6 +71,9 @@ Cho $\Gamma^*$ là hợp của mọi $\Gamma_n$. Mỗi $\Gamma_n$ là phi mâu t
 $\Gamma^*$ phi mâu thuẫn. Nếu không, một tập con hữu hạn $\Delta$ của $\Gamma^*$ suy dẫn được $\bot$, theo phần 4 của @prop:psc-consistent-iff. Mỗi công thức của $\Delta$ nằm trong một $\Gamma_n$ nào đó, và các tập $\Gamma_n$ lớn dần theo $n$. Vậy $\Delta \subseteq \Gamma_N$ với $n$ lớn nhất như thế, gọi nó là $N$. Khi đó $\Gamma_N \vdash \bot$ theo phép làm yếu, điều này sai.
 
 $\Gamma^*$ là tối đại. Cho $\varphi \notin \Gamma^*$. Khi đó $\varphi = \varphi_n$ với một $n$ nào đó, và $\varphi_n \notin \Gamma_{n + 1}$. Vậy $\Gamma_n \cup \{\varphi_n\}$ là mâu thuẫn, và tập lớn hơn $\Gamma^* \cup \{\varphi\}$ cũng vậy, theo phép làm yếu.
+:::
+
+::: lean thm:psc-lindenbaum
 :::
 
 **Bổ đề Lindenbaum** là bước đi từ “phi mâu thuẫn” tới “quyết định mỗi công thức”. @fig:psc-lindenbaum theo dõi các bước đầu tiên của nó trên một ví dụ.

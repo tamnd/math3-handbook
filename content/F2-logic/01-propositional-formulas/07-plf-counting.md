@@ -16,6 +16,9 @@ There are $2^{2^n}$ truth functions of $n$ variables. So the formulas in $p_1, \
 The set $\{0, 1\}^n$ has $2^n$ elements. A function from it to $\{0, 1\}$ chooses one of 2 values at each of these $2^n$ elements, independently, so there are $2^{2^n}$ such functions. Equivalent formulas define the same function, and formulas that define the same function are equivalent; so the classes match some of the functions.
 :::
 
+::: lean prop:plf-truth-function-count
+:::
+
 For $n = 1$ there are 4 truth functions: the constants 0 and 1, the identity, and negation. They belong to $\bot$, $\neg \bot$, $p$ and $\neg p$. For $n = 2$ there are 16, among them the functions of $\wedge$, $\vee$, $\to$ and $\leftrightarrow$, and the function of "not both", which F1 met as NAND. Chapter 2 proves that every truth function is the function of some formula, so the number of classes is exactly $2^{2^n}$.
 
 @fig:plf-truth-function-growth compares the two counts on a logarithmic scale. The number of rows grows like $2^n$, which is a straight line there. The number of truth functions grows like $2^{2^n}$, which is itself exponential on that scale: for $n = 5$ there are more than four billion truth functions, each with a table of only 32 rows.
@@ -35,6 +38,9 @@ $$ T_n = \sum_{k=0}^{n-1} T_k \, T_{n-1-k} . $$ {#eq:plf-catalan}
 
 ::: proof
 A formula of this shape with $n \geq 1$ connectives is $(\psi \wedge \chi)$, where $\psi$ and $\chi$ have the same shape. If $\psi$ has $k$ connectives, then $\chi$ has $n - 1 - k$, and $k$ runs from 0 to $n - 1$. For each $k$, there are $T_k$ choices of $\psi$ and $T_{n-1-k}$ choices of $\chi$. Different choices give different formulas, by @thm:plf-unique-readability: the formula determines $\psi$ and $\chi$. So the count is the sum.
+:::
+
+::: lean prop:plf-catalan
 :::
 
 The recursion gives $1, 1, 2, 5, 14, 42, 132$ for $n = 0, \dots, 6$. These are the Catalan numbers, and the closed form is $T_n = \frac{1}{n+1} \binom{2n}{n}$ (@exr:plf-catalan). The proof used unique readability in the step "different choices give different formulas". Without it, the sum would count readings, not strings. The Catalan numbers count the ways to put parentheses into $p \wedge p \wedge \dots \wedge p$, and this is the same count, read the other way.

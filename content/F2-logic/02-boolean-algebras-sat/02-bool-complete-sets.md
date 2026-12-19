@@ -10,6 +10,9 @@ The normal form theorem has a second reading. It starts from a table, not from a
 A **Boolean function** of $n$ arguments is a function $f \colon \{0, 1\}^n \to \{0, 1\}$.
 :::
 
+::: lean def:bool-function
+:::
+
 Chapter 1 called these truth functions and counted them: there are $2^{2^n}$ of them (@prop:plf-truth-function-count). A formula $\varphi$ with $\operatorname{var}(\varphi) \subseteq \{p_1, \dots, p_n\}$ has the Boolean function $f_\varphi$, where $f_\varphi(a_1, \dots, a_n) = \overline{v}(\varphi)$ for the assignment with $v(p_i) = a_i$. Two such formulas are equivalent exactly when they have the same function.
 
 A connective with $k$ places is given by a Boolean function of $k$ arguments, its table. The five connectives of Chapter 1 are of this kind, and $\bot$ is a connective with 0 places. A new example is NAND, written $p \uparrow q$, with value 0 only when both parts have value 1. In F1 it was $\neg(p \wedge q)$; here it is a connective of its own.
@@ -18,12 +21,18 @@ A connective with $k$ places is given by a Boolean function of $k$ arguments, it
 A set $S$ of connectives is **functionally complete** if for each $n \geq 1$, each Boolean function of $n$ arguments is the function of a formula that uses only the connectives of $S$ and the variables $p_1, \dots, p_n$.
 :::
 
+::: lean def:bool-complete-set
+:::
+
 ::: theorem thm:bool-functional-completeness (Functional completeness)
 The set $\{\neg, \wedge, \vee\}$ is functionally complete.
 :::
 
 ::: proof
 Let $f$ be a Boolean function of $n \geq 1$ arguments. If $f$ takes the value 1 somewhere, the formula $\delta$ of the proof of @thm:bool-normal-form, built from the rows $a$ with $f(a) = 1$, has the function $f$, and it uses only $\neg$, $\wedge$ and $\vee$. If $f$ is constant 0, the formula $p_1 \wedge \neg p_1$ has the function $f$.
+:::
+
+::: lean thm:bool-functional-completeness
 :::
 
 ## Other complete sets
@@ -50,6 +59,9 @@ Let $\varphi$ be a formula built from variables with only $\wedge$, $\vee$ and $
 
 ::: proof
 By induction on $\varphi$. A variable $p$ has value $v(p) = 1$. If $\varphi = \psi \circ \chi$ with $\circ \in \{\wedge, \vee, \to\}$, the hypothesis gives value 1 to $\psi$ and $\chi$, and $1 \wedge 1$, $1 \vee 1$ and $1 \to 1$ all equal 1. So no formula over the set has the function $f(a) = 1 - a$ of $\neg p$.
+:::
+
+::: lean prop:bool-monotone-incomplete
 :::
 
 For the set $\{\wedge, \vee\}$ a second property holds. Order $\{0, 1\}^n$ coordinate by coordinate, so $a \leq b$ when $a_i \leq b_i$ for each $i$. A Boolean function $f$ is *monotone* when $a \leq b$ implies $f(a) \leq f(b)$. The functions of $\wedge$ and $\vee$ are monotone, and by induction each formula in $\wedge$ and $\vee$ has a monotone function. In fact each monotone function other than the two constants is the function of such a formula: in the proof of @thm:bool-functional-completeness, delete the negative literals from the conjunctions (@exr:bool-complete-sets).

@@ -28,6 +28,9 @@ A derivation with one node $\varphi$ has $A = \{(\varphi, n)\}$, and $P$ holds. 
 So $P(D)$ holds in each case.
 :::
 
+::: lean thm:psc-soundness
+:::
+
 The case of ${\to}\mathrm{I}$ shows why the claim must speak of the open assumptions and not only of $\Gamma$. Inside the derivation, the premise $\psi$ depends on the extra assumption $\varphi$, and it need not be true under $v$. The induction follows the assumption from the leaf down to the rule that discharges it.
 
 ## Showing that a formula is not derivable
@@ -94,6 +97,9 @@ Two facts about the three values carry the proof. First, for all $a$, $b$, $c$: 
 Write $m(A)$ for the minimum of the values of the formulas of $A$. We prove $\overline{w}(\varphi) \geq m(A)$ by induction on $D$, as in the proof of @thm:psc-soundness. A derivation with one node is clear. For ${\wedge}\mathrm{I}$, ${\wedge}\mathrm{E}$ and ${\vee}\mathrm{I}$ the claim follows from the properties of $\min$ and $\max$. For ${\to}\mathrm{E}$, the first fact with $c = (a \to b)$ gives $\min(a \to b, a) \leq b$. For ${\bot}\mathrm{E}$, $m(A) \leq \overline{w}(\bot) = 0$, so $m(A) = 0$. For ${\to}\mathrm{I}^n$ with the conclusion $\varphi \to \psi$: $A_1 \subseteq A \cup \{(\varphi, n)\}$, so $\min(m(A), \overline{w}(\varphi)) \leq m(A_1) \leq \overline{w}(\psi)$, and the first fact gives $m(A) \leq \overline{w}(\varphi \to \psi)$. For ${\vee}\mathrm{E}$, let $m = m(A)$. Then $m \leq \max(\overline{w}(\varphi), \overline{w}(\psi))$, and $\min(m, \overline{w}(\varphi)) \leq \overline{w}(\chi)$ and $\min(m, \overline{w}(\psi)) \leq \overline{w}(\chi)$ by the two other premises. The second fact gives $m = \min(m, \max(\overline{w}(\varphi), \overline{w}(\psi))) \leq \overline{w}(\chi)$.
 
 Now let $w(p) = \tfrac{1}{2}$ and $w(q) = 0$. Then $\overline{w}(p \vee \neg p) = \max(\tfrac{1}{2}, 0) = \tfrac{1}{2}$ and $\overline{w}(\neg \neg p \to p) = (1 \to \tfrac{1}{2}) = \tfrac{1}{2}$. For Peirce's law, $p \to q = 0$, so $(p \to q) \to p = 1$, and the whole formula has the value $1 \to \tfrac{1}{2} = \tfrac{1}{2}$. None of the three has the value $1$.
+:::
+
+::: lean prop:psc-peirce-not-intuitionistic
 :::
 
 The rule RAA is where the proof breaks, and it must break, since RAA derives all three formulas. In the derivation of $\neg \neg p \to p$, RAA derives $p$ from a derivation of $\bot$ from $\neg \neg p$ and $\neg p$. Under $w(p) = \tfrac{1}{2}$ the assumption $\neg p$ has the value $0$, so the claim for the premise only says $0 \geq 0$. But the conclusion $p$ has the one open assumption $\neg \neg p$, with the value $1$, and $p$ has the value $\tfrac{1}{2}$. @fig:psc-three-valued gives the computations. The three values form a small Heyting algebra, and the proof works for each Heyting algebra in place of these three values. Kripke models do the same work for all formulas that intuitionistic logic does not derive [@vandalen2013].

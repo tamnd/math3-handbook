@@ -10,10 +10,16 @@ Satisfaction says when one structure makes one formula true. This section turns 
 Let $\Gamma$ be a set of sentences of a language $\mathcal{L}$. An $\mathcal{L}$-structure $\mathfrak{A}$ is a **model** of $\Gamma$, written $\mathfrak{A} \models \Gamma$, when $\mathfrak{A} \models \sigma$ for each $\sigma \in \Gamma$. The set $\Gamma$ is *satisfiable* when it has a model.
 :::
 
+::: lean def:fol-model
+:::
+
 Axioms are written as sentences, and their models are the structures that obey them. For a formula $\varphi$ with free variables, we also write $\mathfrak{A} \models \varphi$ when each assignment satisfies $\varphi$. If $\operatorname{FV}(\varphi) = \{x_1, \dots, x_n\}$, this holds exactly when $\mathfrak{A} \models \forall x_1 \cdots \forall x_n \, \varphi$, so the free variables of an axiom are read as universally quantified, as in the usual statement $x + y = y + x$ of a law of algebra.
 
 ::: definition def:fol-consequence (Consequence and validity)
 Let $\Gamma$ be a set of formulas and $\varphi$ a formula of $\mathcal{L}$. Then $\varphi$ is a *consequence* of $\Gamma$, written $\Gamma \models \varphi$, when for each $\mathcal{L}$-structure $\mathfrak{A}$ and each assignment $s$ for $\mathfrak{A}$: if $\mathfrak{A} \models \gamma[s]$ for each $\gamma \in \Gamma$, then $\mathfrak{A} \models \varphi[s]$. A formula $\varphi$ is **valid**, written $\models \varphi$, when $\varnothing \models \varphi$, that is, when each structure satisfies $\varphi$ under each assignment. Two formulas $\varphi$ and $\psi$ are *logically equivalent* when $\varphi \models \psi$ and $\psi \models \varphi$.
+:::
+
+::: lean def:fol-consequence
 :::
 
 For sentences, $\Gamma \models \sigma$ says: each model of $\Gamma$ is a model of $\sigma$. The notation $\models$ now has three uses: $\mathfrak{A} \models \varphi[s]$ with a structure on the left, $\Gamma \models \varphi$ with a set of formulas on the left, and $\models \varphi$ with nothing on the left. The thing on the left tells them apart. Valid formulas play the role of the tautologies, and logical equivalence extends the [[logical-equivalence|logical equivalence]] of F1 to formulas with quantifiers.
@@ -80,6 +86,9 @@ For each structure $\mathfrak{A}$ and each $n \geq 1$:
 
 ::: proof
 By clause 7 of @def:fol-satisfaction, applied $n$ times, $\mathfrak{A} \models \lambda_n$ when there are $a_1, \dots, a_n \in A$ that satisfy each $\neg (x_i = x_j)$, that is, $a_i \neq a_j$ for $i < j$. Such elements exist exactly when $A$ has at least $n$ elements. Parts 2 and 3 follow from part 1.
+:::
+
+::: lean prop:fol-at-least-n
 :::
 
 So "the universe has exactly $n$ elements" and "the universe is infinite" can be said in first-order logic, the first by one sentence and the second by an infinite set of sentences. Chapter 8 shows that "the universe is finite" cannot be said by any set of sentences.

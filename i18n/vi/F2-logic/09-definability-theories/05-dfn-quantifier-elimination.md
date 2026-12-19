@@ -1,7 +1,7 @@
 ---
 title: Khử lượng từ
 source: content/F2-logic/09-definability-theories/05-dfn-quantifier-elimination.md
-source_hash: "d8ebdbb9"
+source_hash: "9602e8bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,6 +131,9 @@ Một tập $X \subseteq \mathbb{N}$ định nghĩa được trong $(\mathbb{N},
 Cấu trúc $(\mathbb{N}, +)$ định nghĩa $0$ bởi $x + x = x$, thứ tự bởi $\exists z \, (\neg (z = 0) \wedge x + z = y)$, số $1$ như phần tử nhỏ nhất nằm trên $0$, và $x \equiv_m y$ bởi $\exists z \, (x = y + m z \vee y = x + m z)$, trong đó $m z$ là một tổng của $m$ số hạng $z$. Vậy nó định nghĩa cùng các tập như $\mathfrak{P}$. Theo tính chất khử lượng từ của $\mathfrak{P}$, một tập $X$ được định nghĩa bởi $\varphi(x)$ với tham số thì được định nghĩa bởi một công thức không có lượng từ. Các công thức nguyên tử của nó so sánh hai hạng thức $k x + c$ và $k' x + c'$ với $k, k', c, c' \in \mathbb{N}$, bằng $=$, $<$ hoặc $\equiv_m$. Một phép so sánh bằng $=$ hoặc $<$ có chân trị không đổi khi $x$ lớn hơn $c + c'$, vì vế có hệ số của $x$ lớn hơn sẽ thắng. Một phép so sánh bằng $\equiv_m$ là tuần hoàn với chu kỳ $m$. Nếu hai tập tuần hoàn từ $N$ và $N'$ với các chu kỳ $p$ và $p'$, thì giao, hợp và các phần bù của chúng tuần hoàn từ $\max(N, N')$ với chu kỳ $p p'$. Vậy $X$ tuần hoàn từ một điểm nào đó trở đi.
 
 Ngược lại, cho $X$ tuần hoàn từ $N$ với chu kỳ $p$. Khi đó $X$ là hợp của tập hữu hạn $X \cap \{0, \dots, N + p - 1\}$ và các tập $\{ x \geq N : x \equiv_p r \}$ với mỗi $r \in X$ có $N \leq r < N + p$. Mỗi mảnh đều định nghĩa được, vì mỗi số đều định nghĩa được.
+:::
+
+::: lean prop:dfn-presburger-periodic
 :::
 
 Vậy tập các số chính phương không định nghĩa được trong $(\mathbb{N}, +)$. Vượt qua mọi $N$, khoảng cách giữa hai số chính phương liên tiếp $n^2$ và $(n + 1)^2$ là $2n + 1$, tăng không bị chặn, nên không chu kỳ $p$ nào dùng được. Phép nhân không định nghĩa được từ phép cộng. Chương 10 và 11 cho thấy khi thêm phép nhân vào, các tập định nghĩa được trở nên phong phú hơn nhiều.

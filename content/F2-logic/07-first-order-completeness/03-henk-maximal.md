@@ -22,6 +22,9 @@ The proof makes no choices: the number of each symbol of $\mathcal{L}^{+}$ is gi
 Let $T$ be a theory in a language $\mathcal{L}'$. Then $T$ is a *maximal consistent theory* if $T$ is consistent and, for each sentence $\sigma$ of $\mathcal{L}'$ with $\sigma \notin T$, the theory $T \cup \{\sigma\}$ is inconsistent. A theory $T$ in $\mathcal{L}'$ is a **Henkin theory** if, for each sentence $\exists x \, \varphi$ of $\mathcal{L}'$, there is a constant symbol $c$ of $\mathcal{L}'$ with $T \vdash \exists x \, \varphi \to \varphi[c/x]$.
 :::
 
+::: lean def:henk-henkin-theory
+:::
+
 For each theory $T$ in $\mathcal{L}$, the theory $T \cup W$ in $\mathcal{L}^{+}$ is a Henkin theory, since each sentence $\exists x \, \varphi$ of $\mathcal{L}^{+}$ has its witness axiom in $W$. Each larger theory in $\mathcal{L}^{+}$ is a Henkin theory as well. The theory $T$ in $\mathcal{L}$ is usually not one: in $\mathcal{L} = \{P\}$ there are no constants at all.
 
 ::: proposition prop:henk-maximal-properties (Properties of maximal consistent Henkin theories)
@@ -42,6 +45,9 @@ Parts 1 to 6 have the proofs of @prop:psc-maximal-properties, with sentences in 
 
 7. Let $\exists x \, \varphi \in T^{*}$. Since $T^{*}$ is a Henkin theory, $T^{*} \vdash \exists x \, \varphi \to \varphi[c/x]$ for a constant $c$, so ${\to}\mathrm{E}$ gives $T^{*} \vdash \varphi[c/x]$. By part 1, $\varphi[c/x] \in T^{*}$, and $c$ is a closed term. Conversely, let $\varphi[t/x] \in T^{*}$ for a closed term $t$. A closed term is substitutable for $x$, so ${\exists}\mathrm{I}$ gives $T^{*} \vdash \exists x \, \varphi$, and part 1 gives $\exists x \, \varphi \in T^{*}$.
 8. If $\forall x \, \varphi \in T^{*}$, then ${\forall}\mathrm{E}$ with the term $t$ gives $T^{*} \vdash \varphi[t/x]$, and part 1 applies. Conversely, suppose that $\forall x \, \varphi \notin T^{*}$. By part 3, $\neg \forall x \, \varphi \in T^{*}$. By part 1 of @prop:fnd-quantifier-negation and part 1, $\exists x \, \neg \varphi \in T^{*}$. By part 7, $\neg \varphi[t/x] \in T^{*}$ for some closed term $t$, since $(\neg \varphi)[t/x] = \neg \varphi[t/x]$. By part 3, $\varphi[t/x] \notin T^{*}$.
+:::
+
+::: lean prop:henk-maximal-properties
 :::
 
 Parts 7 and 8 have the form of the clauses for $\exists$ and $\forall$ in the definition of satisfaction, with closed terms in place of elements. The witnesses are needed for part 7 in the direction from left to right. Part 8 then follows from part 7. Without witnesses, part 7 fails: in $\mathcal{L} = \{c, P\}$, the theory $\{\exists x \, P(x), \neg P(c)\}$ is consistent, and it has a maximal consistent extension that contains $\exists x \, P(x)$ and no sentence $P(t)$ (@exr:henk-no-witness).

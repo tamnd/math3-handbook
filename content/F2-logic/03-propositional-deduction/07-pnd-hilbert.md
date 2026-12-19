@@ -12,6 +12,9 @@ $$ \begin{aligned} &\mathrm{H1} \quad \varphi \to (\psi \to \varphi) \\ &\mathrm
 and the one rule is modus ponens: from $\varphi \to \psi$ and $\varphi$, infer $\psi$. A Hilbert derivation from a set $\Gamma$ is a finite list of formulas $\varphi_1, \dots, \varphi_m$. Each $\varphi_i$ in it is a member of $\Gamma$, an axiom, or follows by modus ponens from $\varphi_j$ and $\varphi_k$ with $j, k < i$. Here modus ponens means that $\varphi_j = \varphi_k \to \varphi_i$. We write $\Gamma \vdash_{\mathrm{H}} \varphi$ if some Hilbert derivation from $\Gamma$ ends with $\varphi$. This is a **Hilbert system**.
 :::
 
+::: lean def:pnd-hilbert-system
+:::
+
 A Hilbert derivation is a list, not a tree, and nothing is ever discharged. A line may be used many times without being copied. The price is that the derivations are hard to find, even for small formulas.
 
 ::: example ex:pnd-hilbert-identity (The identity)
@@ -40,6 +43,9 @@ Conversely, let $\psi_1, \dots, \psi_m$ be a Hilbert derivation from $\Gamma \cu
 3. $\psi_i$ follows from $\psi_j = \psi_k \to \psi_i$ and $\psi_k$ with $j, k < i$. By the hypothesis of the induction, $\Gamma \vdash_{\mathrm{H}} \varphi \to (\psi_k \to \psi_i)$ and $\Gamma \vdash_{\mathrm{H}} \varphi \to \psi_k$. Write the two derivations one after the other, and add the instance $(\varphi \to (\psi_k \to \psi_i)) \to ((\varphi \to \psi_k) \to (\varphi \to \psi_i))$ of H2 and two steps of modus ponens. The last line is $\varphi \to \psi_i$.
 
 For $i = m$ this gives $\Gamma \vdash_{\mathrm{H}} \varphi \to \psi$.
+:::
+
+::: lean thm:pnd-deduction
 :::
 
 The proof is an algorithm: it turns a derivation of $m$ lines from $\Gamma \cup \{\varphi\}$ into one of $\varphi \to \psi$ from $\Gamma$, and the function `Deduce` of examples/F2/nd carries it out. Cases 2 and 3 add three lines for each line, and case 1 adds five lines once, so the result has at most $3m + 2$ lines (@exr:pnd-deduce-bound). The deduction theorem is the reason why H1 and H2 are the axioms: case 2 needs H1, case 3 needs H2, and case 1 needs both.
@@ -91,6 +97,9 @@ Conversely, we show by induction on derivations (@lem:pnd-induction-derivations)
 5. $D$ ends with $\mathrm{RAA}^n$. As in case 3, $\Delta \cup \{\neg \psi\} \vdash_{\mathrm{H}} \bot$, so $\Delta \vdash_{\mathrm{H}} \neg \psi \to \bot$, which is $\neg \neg \psi$. Then H3 and modus ponens give $\psi$.
 
 For $\Delta = \Gamma$ and $D$ a derivation of $\varphi$ this gives $\Gamma \vdash_{\mathrm{H}} \varphi$.
+:::
+
+::: lean thm:pnd-hilbert-equivalent
 :::
 
 The translation of @alg:pnd-hilbert-to-nd can make the tree much larger than the list of lines, since a line that is used twice is copied twice. The converse direction, through the deduction theorem, can also make the list longer: each use of ${\to}\mathrm{I}$ triples it. @exr:pnd-hilbert-all extends the Hilbert system to $\wedge$ and $\vee$ by more axioms.

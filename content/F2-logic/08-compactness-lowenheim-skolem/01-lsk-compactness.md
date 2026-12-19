@@ -16,6 +16,9 @@ Let $T$ be a set of sentences of $\mathcal{L}$. Then $T$ has a model if and only
 One direction was shown above. For the other, let each finite subset of $T$ have a model, and suppose that $T$ has no model. By the model existence theorem (@thm:henk-model-existence, and @prop:henk-any-language when $\mathcal{L}$ is uncountable), $T$ is inconsistent. So there is a derivation of $\bot$ whose open assumptions lie in $T$. A derivation is a finite tree, so it has finitely many open assumptions. Let $T_0$ be the set of them. Then $T_0$ is a finite subset of $T$ and $T_0 \vdash \bot$. But $T_0$ has a model, so it is consistent by @cor:fnd-consistent-if-model. This is a contradiction.
 :::
 
+::: lean thm:lsk-compactness
+:::
+
 We call @thm:lsk-compactness the **compactness theorem for first-order logic**. It says nothing about derivations, but its proof uses them. @sec:lsk-ultraproducts gives a proof that builds the model directly. The theorem has a second form, about consequences.
 
 ::: corollary cor:lsk-compactness-consequence (Compactness for consequences)
@@ -24,6 +27,9 @@ Let $T$ be a set of sentences and $\sigma$ a sentence. If $T \models \sigma$, th
 
 ::: proof
 If $T \models \sigma$, then $T \cup \{\neg \sigma\}$ has no model. By @thm:lsk-compactness some finite subset of $T \cup \{\neg \sigma\}$ has no model. This subset is contained in $T_0 \cup \{\neg \sigma\}$ for a finite $T_0 \subseteq T$, so $T_0 \cup \{\neg \sigma\}$ has no model either. That is, $T_0 \models \sigma$.
+:::
+
+::: lean cor:lsk-compactness-consequence
 :::
 
 ## How compactness is used

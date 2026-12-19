@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cho lượng từ phổ dụng
 source: content/F2-logic/06-first-order-deduction/01-fnd-forall.md
-source_hash: "641fc6d9"
+source_hash: "f4f8ddd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ \dfrac{\forall x \, \varphi}{\varphi[t/x]}\ {\forall}\mathrm{E} \qquad \dfrac
 Không quy tắc nào trong hai quy tắc này rút bỏ một giả thiết.
 :::
 
+::: lean def:fnd-forall-rules
+:::
+
 Quy tắc ${\forall}\mathrm{E}$ là phần đầu của @cor:fol-instance được đọc như một quy tắc. Điều kiện của nó là cần thiết. Trong ngôn ngữ $\{<\}$, hạng thức $y$ không thế được cho $x$ trong $\exists y \, (x < y)$, và công thức $(\exists y \, (x < y))[y/x]$ của một phép thay ẩu sẽ là $\exists y \, (y < y)$. Khi đó từ câu đúng $\forall x \, \exists y \, (x < y)$ về các số tự nhiên, ta sẽ suy ra câu sai $\exists y \, (y < y)$. Để dùng ${\forall}\mathrm{E}$ với một hạng thức như vậy, trước hết hãy đổi tên biến ràng buộc: $\forall x \, \exists z \, (x < z)$ suy dẫn được từ $\forall x \, \exists y \, (x < y)$ (@prop:fnd-renaming), và $y$ thế được cho $x$ trong nó.
 
 Quy tắc ${\forall}\mathrm{I}$ cần một điều kiện thuộc loại mới, một điều kiện trên toàn bộ phép suy dẫn phía trên bước đó.
 
 ::: definition def:fnd-eigenvariable (Điều kiện biến riêng)
 Trong một bước ${\forall}\mathrm{I}$ từ $\varphi$ tới $\forall x \, \varphi$, biến $x$ là *biến riêng* của bước đó. **Điều kiện biến riêng** của bước đó nói rằng $x$ không tự do trong giả thiết mở nào của phép suy dẫn của $\varphi$. Quy tắc ${\exists}\mathrm{E}$ của @sec:fnd-exists có một điều kiện cùng loại, cũng được gọi là điều kiện biến riêng.
+:::
+
+::: lean def:fnd-eigenvariable
 :::
 
 Điều kiện này là dạng hình thức của chữ “tùy ý”. Một giả thiết mở trong đó $x$ tự do nói một điều gì đó về $x$, nên $x$ không tùy ý khi giả thiết đó còn hiệu lực. Điều kiện chỉ xét các giả thiết còn mở trong phép suy dẫn của tiền đề. Một giả thiết được một quy tắc phía trên bước đó rút bỏ thì không tính, còn một giả thiết được một quy tắc phía dưới bước đó rút bỏ thì vẫn tính.

@@ -10,6 +10,9 @@ Chapter 1 asked whether an infinite set of formulas can be unsatisfiable while e
 A set $\Gamma$ of formulas is **finitely satisfiable** if each finite subset of $\Gamma$ is satisfiable.
 :::
 
+::: lean def:psc-finitely-satisfiable
+:::
+
 A satisfiable set is finitely satisfiable, since an assignment that satisfies $\Gamma$ satisfies each subset of $\Gamma$. The converse is the content of the theorem.
 
 ::: theorem thm:psc-compactness (Compactness)
@@ -20,6 +23,9 @@ A satisfiable set is finitely satisfiable, since an assignment that satisfies $\
 ::: proof
 1. Let $\Gamma$ be finitely satisfiable. Each finite subset of $\Gamma$ is satisfiable, so it is consistent by @cor:psc-satisfiable-consistent. By part 4 of @prop:psc-consistent-iff, $\Gamma$ is consistent, and by @thm:psc-completeness it is satisfiable.
 2. If $\Gamma_0 \models \varphi$ for a finite $\Gamma_0 \subseteq \Gamma$, then $\Gamma \models \varphi$, since each $v$ that satisfies $\Gamma$ satisfies $\Gamma_0$. Conversely, let $\Gamma \models \varphi$. By completeness $\Gamma \vdash \varphi$, by @prop:pnd-finite-assumptions $\Gamma_0 \vdash \varphi$ for a finite $\Gamma_0 \subseteq \Gamma$, and by soundness $\Gamma_0 \models \varphi$.
+:::
+
+::: lean thm:psc-compactness
 :::
 
 The **compactness theorem** is a statement about truth. It does not mention derivations, but our proof passes through them, and the finite size of a derivation is what makes it work. @sec:psc-konig gives a second proof that uses no derivations. Part 2 says that a consequence of an infinite set always has a finite reason. Part 1 says the same about unsatisfiability: an unsatisfiable set has a finite unsatisfiable subset.

@@ -28,6 +28,9 @@ $$ \mathfrak{A} \models \varphi[t/x] [s] \iff \mathfrak{A} \models \varphi [s(x 
 So $\mathfrak{A} \models \varphi[u/x] [s]$.
 :::
 
+::: lean thm:fnd-soundness
+:::
+
 ::: figure fig:fnd-soundness-step {fig=f2-fnd-soundness-step width=0.9}
 The case of ${\forall}\mathrm{I}$ in the proof of @thm:fnd-soundness. Left: the step from $\varphi$ to $\forall x \, \varphi$ with the open assumptions $\Gamma$, and the eigenvariable condition below it. Right: the assignment $s$ satisfies $\Gamma$; since $x$ is not free in $\Gamma$, so does $s(x \mid a)$ (coincidence). The induction hypothesis gives $\varphi$ under $s(x \mid a)$ for each $a$, and the clause for $\forall$ gives $\forall x \, \varphi$ under $s$.
 :::
@@ -44,6 +47,9 @@ If a structure $\mathfrak{A}$ and an assignment $s$ satisfy each formula of $\Ga
 
 ::: proof
 If $\Gamma \vdash \varphi$, then $\Gamma \models \varphi$ by @thm:fnd-soundness, and $\mathfrak{A}$ and $s$ would satisfy $\varphi$. For $\nvdash \bot$, take any structure and any assignment.
+:::
+
+::: lean cor:fnd-countermodel
 :::
 
 The examples of this chapter give three uses. First, $P(x) \nvdash \forall x \, P(x)$: in the structure of @fig:fnd-faulty-forall with $s(x) = 0$, the assumption holds and the conclusion fails. Second, $\exists x \, P(x) \wedge \exists x \, Q(x) \nvdash \exists x \, (P(x) \wedge Q(x))$, by the structure with $P = \{0\}$ and $Q = \{1\}$ of @sec:fnd-exists. Third, $\forall y \, \exists x \, R(x, y) \nvdash \exists x \, \forall y \, R(x, y)$, by @fig:fnd-exchange. In each case a failed search for a derivation is only a hint, and the countermodel is the proof.

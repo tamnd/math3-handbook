@@ -12,6 +12,9 @@ In this section $T$ is a theory in a language $\mathcal{L}'$ with at least one c
 For closed terms $t$ and $u$ of $\mathcal{L}'$, let $t \sim_T u$ if $T \vdash t = u$.
 :::
 
+::: lean def:henk-closed-term
+:::
+
 ::: proposition prop:henk-congruence (Provable equality is a congruence)
 1. The relation $\sim_T$ is an equivalence relation on $C$ (@def:equivalence-relation).
 2. Let $f$ be an $n$-ary function symbol, and let $t_i \sim_T u_i$ for $i = 1, \dots, n$. Then $f(t_1, \dots, t_n) \sim_T f(u_1, \dots, u_n)$.
@@ -21,6 +24,9 @@ For closed terms $t$ and $u$ of $\mathcal{L}'$, let $t \sim_T u$ if $T \vdash t 
 ::: proof
 1. Reflexivity is the rule ${=}\mathrm{I}$. Symmetry and transitivity are parts of @prop:fnd-equality-derived: from derivations of $t = u$ and $u = v$ from $T$, we get derivations of $u = t$ and $t = v$ from $T$.
 2. and 3. These are the congruence parts of @prop:fnd-equality-derived, applied to the $n$ derivations of $t_i = u_i$ from $T$. For part 3, the converse direction uses symmetry.
+:::
+
+::: lean prop:henk-congruence
 :::
 
 A relation with parts 2 and 3 is a *congruence*: it respects the function and relation symbols. These parts make the next definition independent of the names that we choose for the classes.
@@ -34,6 +40,9 @@ The **term model** of $T$ is the structure $\mathfrak{A}_T$ with the following p
 4. For an $n$-ary relation symbol $R$, $([t_1], \dots, [t_n]) \in R^{\mathfrak{A}_T}$ if and only if $T \vdash R(t_1, \dots, t_n)$.
 :::
 
+::: lean def:henk-term-model
+:::
+
 ::: proposition prop:henk-well-defined (The term model is well defined)
 1. Parts 3 and 4 of @def:henk-term-model do not depend on the terms $t_i$ that we choose in the classes $[t_i]$.
 2. For each closed term $t$, $t^{\mathfrak{A}_T} = [t]$.
@@ -44,6 +53,9 @@ The **term model** of $T$ is the structure $\mathfrak{A}_T$ with the following p
 1. Let $[t_i] = [u_i]$ for each $i$, that is, $t_i \sim_T u_i$. Part 2 of @prop:henk-congruence gives $[f(t_1, \dots, t_n)] = [f(u_1, \dots, u_n)]$, and part 3 shows that the condition of part 4 does not change.
 2. By induction on $t$. For a constant symbol, $c^{\mathfrak{A}_T} = [c]$ by definition. For $t = f(t_1, \dots, t_n)$, the value is $f^{\mathfrak{A}_T}(t_1^{\mathfrak{A}_T}, \dots, t_n^{\mathfrak{A}_T}) = f^{\mathfrak{A}_T}([t_1], \dots, [t_n]) = [f(t_1, \dots, t_n)]$, by the hypothesis of the induction and part 3 of the definition.
 3. By part 2, $\mathfrak{A}_T \models t = u$ if and only if $[t] = [u]$, that is, $T \vdash t = u$. And $\mathfrak{A}_T \models R(t_1, \dots, t_n)$ if and only if $([t_1], \dots, [t_n]) \in R^{\mathfrak{A}_T}$, by part 2, which is the condition $T \vdash R(t_1, \dots, t_n)$.
+:::
+
+::: lean prop:henk-well-defined
 :::
 
 So the term model makes an atomic sentence true exactly when $T$ derives it. For other sentences this fails in general. The theory $T = \{P(c) \vee Q(c)\}$ derives neither $P(c)$ nor $Q(c)$, so both are false in $\mathfrak{A}_T$, and $\mathfrak{A}_T$ is not a model of $T$. The truth lemma of the next section shows that the term model of a maximal consistent Henkin theory has no such fault. Each element of a term model is the value of a closed term. In @exr:henk-numerals the term model of the empty theory in the language $\{0, S\}$ is a copy of $\mathbb{N}$.

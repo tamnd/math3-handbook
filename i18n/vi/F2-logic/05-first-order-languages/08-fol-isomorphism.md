@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc con, đẳng cấu và dạng chuẩn tiền tố"
 source: content/F2-logic/05-first-order-languages/08-fol-isomorphism.md
-source_hash: "771be9fc"
+source_hash: "5b5a14e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\mathfrak{A}$ và $\mathfrak{B}$ là các $\mathcal{L}$-cấu trúc. Khi đ
 1. $c^{\mathfrak{A}} = c^{\mathfrak{B}}$ với mỗi ký hiệu hằng $c$;
 2. $f^{\mathfrak{A}}(a_1, \dots, a_n) = f^{\mathfrak{B}}(a_1, \dots, a_n)$ với mỗi ký hiệu hàm $n$ ngôi $f$ và mọi $a_1, \dots, a_n \in A$;
 3. $R^{\mathfrak{A}} = R^{\mathfrak{B}} \cap A^n$ với mỗi ký hiệu quan hệ $n$ ngôi $R$.
+:::
+
+::: lean def:fol-substructure
 :::
 
 Vậy một cấu trúc con được cho bởi miền của nó: một [[subset]] khác rỗng $A \subseteq B$ chứa mỗi $c^{\mathfrak{B}}$ và đóng với mỗi $f^{\mathfrak{B}}$. Các quan hệ được cắt xuống $A$. Với một ngôn ngữ chỉ có ký hiệu quan hệ, mỗi tập con khác rỗng là miền của một cấu trúc con.
@@ -34,6 +37,9 @@ Cho $\mathfrak{A} \subseteq \mathfrak{B}$, cho $\varphi$ là một công thức 
 Một phép gán cho $\mathfrak{A}$ cũng là một phép gán cho $\mathfrak{B}$, vì $A \subseteq B$. Bằng quy nạp theo hạng thức, $t^{\mathfrak{A}}[s] = t^{\mathfrak{B}}[s]$ với mỗi hạng thức $t$: điều này đúng với các biến và các ký hiệu hằng theo mệnh đề 1, và nó đi qua các ký hiệu hàm theo mệnh đề 2. Với một công thức nguyên tử $R(t_1, \dots, t_n)$ bộ các giá trị nằm trong $A^n$, và theo mệnh đề 3 nó thuộc $R^{\mathfrak{A}}$ đúng khi nó thuộc $R^{\mathfrak{B}}$. Các đẳng thức và $\bot$ như nhau trong cả hai. Các phép nối suy ra bằng quy nạp.
 :::
 
+::: lean prop:fol-substructure-qf
+:::
+
 Các lượng từ không được giữ. Thứ tự $(\mathbb{Q}, <)$ thỏa mãn câu trù mật
 $$
 \delta = \forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y)) ,
@@ -50,6 +56,9 @@ Cho $\mathfrak{A}$ và $\mathfrak{B}$ là các $\mathcal{L}$-cấu trúc. Một 
 3. $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$ khi và chỉ khi $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$, với mỗi ký hiệu quan hệ $n$ ngôi $R$ và mọi $a_1, \dots, a_n \in A$.
 
 Các cấu trúc là *đẳng cấu*, viết là $\mathfrak{A} \cong \mathfrak{B}$, khi có một đẳng cấu từ $\mathfrak{A}$ tới $\mathfrak{B}$.
+:::
+
+::: lean def:fol-isomorphism
 :::
 
 Một đẳng cấu đổi tên các phần tử và giữ mọi thứ mà ngôn ngữ thấy được. Ở đây song ánh được hiểu theo nghĩa của @def:bijective. Nghịch đảo của một đẳng cấu là một đẳng cấu, và hợp của hai đẳng cấu là một đẳng cấu, nên $\cong$ là một quan hệ tương đương trên các cấu trúc của một ngôn ngữ. Ánh xạ $n \mapsto 2n$ là một đẳng cấu từ $(\mathbb{Z}, 0, +)$ tới cấu trúc con của các số nguyên chẵn, nên một cấu trúc có thể đẳng cấu với một cấu trúc con thực sự của chính nó. @fig:fol-isomorphism cho thấy một đẳng cấu giữa hai đồ thị.
@@ -74,6 +83,9 @@ Với $R(t_1, \dots, t_n)$, mệnh đề 3 và sự kiện về hạng thức ch
 Với $\forall x \, \psi$: lưu ý rằng $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. Vậy $\mathfrak{A} \models \forall x \, \psi[s]$ có nghĩa là $\mathfrak{A} \models \psi[s(x \mid a)]$ với mỗi $a \in A$, mà theo giả thiết quy nạp có nghĩa là $\mathfrak{B} \models \psi[(h \circ s)(x \mid h(a))]$ với mỗi $a \in A$. Vì $h$ toàn ánh, $h(a)$ chạy khắp $B$ khi $a$ chạy khắp $A$, nên điều này có nghĩa là $\mathfrak{B} \models \psi[(h \circ s)(x \mid b)]$ với mỗi $b \in B$, tức là $\mathfrak{B} \models \forall x \, \psi[h \circ s]$. Trường hợp $\exists x \, \psi$ giống vậy.
 :::
 
+::: lean thm:fol-isomorphism-invariance
+:::
+
 Chứng minh dùng mỗi tính chất của $h$ ở một chỗ. Mệnh đề về quan hệ xử lý các ký hiệu quan hệ, tính đơn ánh xử lý $=$, và tính toàn ánh xử lý các lượng từ. Các bài kiểm thử của examples/F2/fol kiểm tra định lý trên cấu trúc $\mathfrak{A}$, được chuyển đi bởi một song ánh của $\{0, 1, 2, 3\}$, cho một danh sách công thức và mọi phép gán.
 
 Định lý là công cụ chính để chỉ ra rằng hai cấu trúc không đẳng cấu: tìm một câu đúng trong cấu trúc này và sai trong cấu trúc kia. @fig:fol-zq-orders cho thấy hai ví dụ với các thứ tự.
@@ -92,6 +104,9 @@ Các lượng từ của một công thức luôn có thể được chuyển l�
 
 ::: definition def:fol-prenex (Dạng chuẩn tiền tố)
 Một công thức ở **dạng chuẩn tiền tố** khi nó là $Q_1 x_1 \, Q_2 x_2 \cdots Q_n x_n \, \theta$, trong đó mỗi $Q_i$ là $\forall$ hoặc $\exists$, các biến $x_1, \dots, x_n$ phân biệt, và $\theta$ không có lượng từ. Xâu $Q_1 x_1 \cdots Q_n x_n$ là *tiền tố*, và $\theta$ là *ma trận*.
+:::
+
+::: lean def:fol-prenex
 :::
 
 Chẳng hạn, câu trù mật $\delta$ không ở dạng chuẩn tiền tố, còn $\forall x \, \forall y \, \exists z \, (x < y \to (x < z \wedge z < y))$ là một công thức dạng tiền tố tương đương logic với nó. Các bước đưa một công thức về dạng chuẩn tiền tố như sau.
@@ -123,6 +138,9 @@ Trước hết thay mỗi phần $\psi \leftrightarrow \chi$ bởi $(\psi \to \c
 Một công thức nguyên tử ở dạng chuẩn tiền tố, với tiền tố rỗng. Nếu $\varphi = Q x \, \psi$, và $\psi$ tương đương với công thức dạng tiền tố $\psi^*$, thì $\varphi$ tương đương với $Q x \, \psi^*$ theo @lem:fol-replacement. Nếu biến $x$ xuất hiện trong tiền tố của $\psi^*$, trước hết đổi tên biến ràng buộc bên trong đó theo @prop:fol-renaming; khi đó $Q x \, \psi^*$ ở dạng chuẩn tiền tố. Nếu $\varphi = \neg \psi$ và $\psi$ tương đương với $Q_1 x_1 \cdots Q_n x_n \, \theta$, thì phần 1 của @lem:fol-prenex-rules, áp dụng $n$ lần, chuyển $\neg$ vào trong qua mỗi lượng từ và đổi mỗi $Q_i$.
 
 Cho $\varphi = \psi \circ \chi$ với $\circ$ là một trong $\wedge$, $\vee$ và $\to$, và cho $\psi^*$ và $\chi^*$ là các dạng chuẩn tiền tố của $\psi$ và $\chi$. Theo @prop:fol-renaming, đổi tên các biến ràng buộc của $\psi^*$ và $\chi^*$ thành các biến mới, để không biến ràng buộc nào của công thức này xuất hiện trong công thức kia, và mọi biến ràng buộc đều phân biệt. Giờ cho $\psi^* = Q x \, \psi'$. Khi đó $x \notin \operatorname{FV}(\chi^*)$, nên các phần 2 và 3 của @lem:fol-prenex-rules chuyển $Q x$ lên đầu của $\psi^* \circ \chi^*$, được đổi khi $\circ$ là $\to$. Lặp lại điều này cho mỗi lượng từ của $\psi^*$, và rồi, với phần 2 và phần 4, cho mỗi lượng từ của $\chi^*$. Kết quả ở dạng chuẩn tiền tố.
+:::
+
+::: lean thm:fol-prenex
 :::
 
 Chứng minh là một thuật toán. @fig:fol-prenex-steps chạy nó trên một công thức.

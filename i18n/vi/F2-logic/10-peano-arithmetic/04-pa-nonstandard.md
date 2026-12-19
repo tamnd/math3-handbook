@@ -1,7 +1,7 @@
 ---
 title: Các mô hình không chuẩn
 source: content/F2-logic/10-peano-arithmetic/04-pa-nonstandard.md
-source_hash: "7e5f13f4"
+source_hash: "1523c263"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 8 đã dựng một mô hình của $\operatorname{Th}(\mathfrak{N})$ k
 
 ::: definition def:pa-standard-element (Phần tử chuẩn)
 Cho $\mathfrak{M}$ là một mô hình của $\mathsf{PA}$. Một phần tử của $M$ là *chuẩn* khi nó là giá trị $\bar{n}^{\mathfrak{M}}$ của một số hạng số, và là *không chuẩn* trong trường hợp ngược lại. Tập các phần tử chuẩn là *phần chuẩn* của $\mathfrak{M}$. Mô hình là *không chuẩn* khi nó có một phần tử không chuẩn.
+:::
+
+::: lean def:pa-standard-element
 :::
 
 ::: proposition prop:pa-standard-initial (Phần chuẩn là một đoạn đầu)
@@ -34,6 +37,9 @@ Cho $T$ là một tập câu của $\mathcal{L}_A$ đúng trong $\mathfrak{N}$, 
 
 ::: proof
 Đây là chứng minh của @prop:lsk-nonstandard-n với $T$ thay cho $\operatorname{Th}(\mathfrak{N})$. Thêm một hằng $c$, và đặt $T' = T \cup \{ \bar{n} < c : n \in \mathbb{N} \}$. Một phần hữu hạn của $T'$ chỉ nhắc tới $\bar{n} < c$ với $n \leq m$, và $\mathfrak{N}$ với $c = m + 1$ là một mô hình của nó. Theo @thm:lsk-compactness và @cor:henk-countable-model, $T'$ có một mô hình đếm được. Trong mô hình đó, $c$ nằm trên mỗi phần tử chuẩn, nên nó không chuẩn.
+:::
+
+::: lean thm:pa-nonstandard-exists
 :::
 
 ## Các khối

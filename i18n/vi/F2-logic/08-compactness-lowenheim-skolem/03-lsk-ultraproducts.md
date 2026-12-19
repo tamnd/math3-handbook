@@ -1,7 +1,7 @@
 ---
 title: Siêu tích
 source: content/F2-logic/08-compactness-lowenheim-skolem/03-lsk-ultraproducts.md
-source_hash: "c6fc95c9"
+source_hash: "2818634c"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $\mathcal{X}$ là một tập gồm các tập con của $I$ sao cho mỗi g
 Gọi $G$ là tập các tập con $Y$ của $I$ sao cho $Y = I$ hoặc $Y \supseteq X_1 \cap \dots \cap X_k$ với một $k \geq 1$ và $X_1, \dots, X_k \in \mathcal{X}$ nào đó. Khi đó $G$ là một lọc của $\mathcal{P}(I)$: nó chứa $I$, nó đóng với phép lấy tập lớn hơn, và nếu $Y \supseteq X_1 \cap \dots \cap X_k$ và $Y' \supseteq X'_1 \cap \dots \cap X'_l$, thì $Y \cap Y'$ chứa giao của mọi $X_j$ và $X'_j$. Nó là lọc thực sự, vì mỗi giao như vậy không rỗng. Theo bổ đề siêu lọc (@thm:bool-ultrafilter-lemma), $G$ nằm trong một siêu lọc $U$, và $\mathcal{X} \subseteq G \subseteq U$.
 :::
 
+::: lean lem:lsk-fip
+:::
+
 ## Siêu tích của các cấu trúc
 
 Cho $(\mathfrak{A}_i)_{i \in I}$ là một họ các $\mathcal{L}$-cấu trúc với các miền $A_i$. *Tích* $\prod_{i \in I} A_i$ là tập các hàm $a$ trên $I$ có $a(i) \in A_i$ với mỗi $i$. Hãy nghĩ về $I$ như một tập các cột, với $\mathfrak{A}_i$ ở cột $i$; một phần tử $a$ của tích chọn một phần tử $a(i)$ trong mỗi cột. Với một công thức $\varphi(x_1, \dots, x_n)$ và $a_1, \dots, a_n$ trong tích, đặt
@@ -43,6 +46,9 @@ Cho $U$ là một siêu lọc trên $I$. Với $a, b \in \prod_{i \in I} A_i$, �
 3. $([a_1], \dots, [a_n]) \in R^{\mathfrak{A}}$ khi $\| R(x_1, \dots, x_n)[a_1, \dots, a_n] \| \in U$.
 
 Khi mọi $\mathfrak{A}_i$ là cùng một cấu trúc $\mathfrak{B}$, siêu tích được gọi là *siêu lũy thừa* $\mathfrak{B}^I / U$.
+:::
+
+::: lean def:lsk-ultraproduct
 :::
 
 Quan hệ $\sim_U$ là một quan hệ tương đương. Nó phản xạ vì $I \in U$, và đối xứng do dạng của nó. Nó bắc cầu theo phần 2 và 3, vì $\{i : a(i) = b(i)\} \cap \{i : b(i) = c(i)\} \subseteq \{i : a(i) = c(i)\}$. Định nghĩa không phụ thuộc vào cách chọn đại diện. Nếu $a_k \sim_U a'_k$ với $k = 1, \dots, n$, thì tập các cột có $a_k(i) = a'_k(i)$ với mọi $k$ là giao của $n$ tập lớn, nên nó lớn. Trong các cột này hai vế của phần 2 bằng nhau, và hai vế của phần 3 cũng vậy. Vậy hai giá trị trong phần 2 tương đương, và hai tập trong phần 3 cùng lớn hoặc cùng không lớn, theo phần 3 của danh sách.
@@ -79,6 +85,9 @@ Quy nạp theo số phép nối và lượng từ trong $\varphi$.
 5. $\exists y \, \varphi(\vec{x}, y)$. Giả sử $\mathfrak{A} \models \exists y \, \varphi[[\vec{a}]]$. Khi đó $\mathfrak{A} \models \varphi[[\vec{a}], [b]]$ với một $b$ nào đó, và theo giả thiết quy nạp $\| \varphi[\vec{a}, b] \| \in U$. Tập này chứa trong $\| \exists y \, \varphi[\vec{a}] \|$, nên tập sau cũng nằm trong $U$. Ngược lại, đặt $X = \| \exists y \, \varphi[\vec{a}] \| \in U$. Với mỗi $i \in X$, chọn $b(i) \in A_i$ có $\mathfrak{A}_i \models \varphi[\vec{a}(i), b(i)]$, và với $i \notin X$, cho $b(i)$ là một phần tử bất kỳ của $A_i$. Khi đó $X \subseteq \| \varphi[\vec{a}, b] \|$, nên tập này nằm trong $U$, và theo giả thiết quy nạp $\mathfrak{A} \models \varphi[[\vec{a}], [b]]$. Vậy $\mathfrak{A} \models \exists y \, \varphi[[\vec{a}]]$.
 
 Các trường hợp $\varphi \to \psi$, $\varphi \leftrightarrow \psi$ và $\forall y \, \varphi$ tương tự, và @exr:lsk-los-forall yêu cầu làm chúng. Câu cuối của định lý là trường hợp $n = 0$.
+:::
+
+::: lean thm:lsk-los
 :::
 
 @fig:lsk-los-step cho thấy trường hợp 5. Đó là chỗ duy nhất trong chứng minh có những lựa chọn: một nhân chứng trong mỗi cột, tức là một lần dùng tiên đề chọn.

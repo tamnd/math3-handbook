@@ -47,6 +47,9 @@ Left: the assumption $p$ has the label 1, and the rule ${\to}\mathrm{I}^1$ disch
 Let $\Gamma$ be a set of formulas and $\varphi$ a formula. Then $\varphi$ is **derivable** from $\Gamma$, written $\Gamma \vdash \varphi$, if there is a derivation with the conclusion $\varphi$ whose open assumptions all have their formulas in $\Gamma$. We write $\vdash \varphi$ when $\Gamma$ is empty, and $\varphi_1, \dots, \varphi_m \vdash \varphi$ for $\{\varphi_1, \dots, \varphi_m\} \vdash \varphi$.
 :::
 
+::: lean def:pnd-derivable
+:::
+
 The set $\Gamma$ may be infinite, and the derivation need not use all of it. The symbol $\vdash$ is read "derives" or "proves". It is the counterpart of $\models$ of @def:plf-consequence: $\Gamma \models \varphi$ is about truth assignments, and $\Gamma \vdash \varphi$ is about trees. Chapter 4 proves that the two relations are equal.
 
 ::: example ex:pnd-discharge (Reading the two trees)

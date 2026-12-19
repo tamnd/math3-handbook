@@ -16,6 +16,9 @@ and the code of the empty sequence is $\langle \rangle = 1$.
 3. The **Gödel number** of a string $s_1 s_2 \cdots s_k$ of symbols is $\ulcorner s_1 \cdots s_k \urcorner = \langle \# s_1, \dots, \# s_k \rangle$. In particular each term and each formula has a Gödel number.
 :::
 
+::: lean def:inc-godel-number
+:::
+
 | Symbol | Number | Symbol | Number | Symbol | Number |
 |---|---|---|---|---|---|
 | $\bot$ | $1$ | $\forall$ | $7$ | $0$ | $12$ |
@@ -49,6 +52,9 @@ The numbers are large, but their size does not matter. We never compute with the
 1. The prime $p_i$ divides $\langle a_1, \dots, a_k \rangle$ exactly $a_i + 1$ times for $i \leq k$, and not at all for $i > k$. By unique factorization, the two codes have the same primes with the same exponents. So $k$, the number of primes that divide the code, equals $m$, and $a_i + 1 = b_i + 1$.
 2. A code has the form stated, with $p_1, \dots, p_k$ dividing it. Conversely, if $n$ has this form, let $e_i \geq 1$ be the number of times that $p_i$ divides $n$. Then $n = \langle e_1 - 1, \dots, e_k - 1 \rangle$. For $n = 1$ the list of primes is empty, and $n$ codes the empty sequence.
 3. Different symbols have different numbers in the table. Two strings with the same Gödel number have the same sequence of symbol numbers by part 1, so they are the same string. Formulas are strings (@def:fol-formula).
+:::
+
+::: lean prop:inc-coding-injective
 :::
 
 Part 2 gives a procedure: divide $n$ by $2, 3, 5, \dots$ in turn, count how often each prime divides, and stop when the quotient is $1$. The number $100 = 2^2 \cdot 5^2$ is not a code, because $5$ divides it and $3$ does not. The number $108 = 2^2 \cdot 3^3$ codes the sequence $(1, 2)$, which is the string $\bot \neg$. This string is not a formula, so $108$ is not the Gödel number of a formula.

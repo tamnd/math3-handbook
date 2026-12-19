@@ -36,12 +36,18 @@ where $x^k$ abbreviates the product of $k$ factors $x$. A monic polynomial suffi
 The **theory of a structure** $\mathfrak{A}$ is the set $\operatorname{Th}(\mathfrak{A})$ of all sentences $\sigma$ of $\mathcal{L}$ with $\mathfrak{A} \models \sigma$. For a class $\mathcal{K}$ of structures, $\operatorname{Th}(\mathcal{K})$ is the set of the sentences true in each member of $\mathcal{K}$.
 :::
 
+::: lean def:dfn-theory-of-structure
+:::
+
 Chapter 8 used $\operatorname{Th}(\mathfrak{A})$ already. It is deductively closed: if $\operatorname{Th}(\mathfrak{A}) \models \sigma$, then $\mathfrak{A}$, a model of $\operatorname{Th}(\mathfrak{A})$, satisfies $\sigma$, so $\sigma \in \operatorname{Th}(\mathfrak{A})$. In the same way $\operatorname{Th}(\mathcal{K})$ is deductively closed. If $\mathcal{K} = \operatorname{Mod}(\Sigma)$, then $\operatorname{Th}(\mathcal{K}) = \operatorname{Cn}(\Sigma)$.
 
 ## Complete theories
 
 ::: definition def:dfn-complete-theory (Complete theory)
 A theory $T$ is **complete** when it has a model and, for each sentence $\sigma$ of $\mathcal{L}$, $T \models \sigma$ or $T \models \neg \sigma$.
+:::
+
+::: lean def:dfn-complete-theory
 :::
 
 A complete theory leaves no question about its models open that a sentence can ask. A deductively closed complete theory contains, for each sentence $\sigma$, exactly one of $\sigma$ and $\neg \sigma$.
@@ -54,6 +60,9 @@ For each structure $\mathfrak{A}$, the theory $\operatorname{Th}(\mathfrak{A})$ 
 The structure $\mathfrak{A}$ is a model of $\operatorname{Th}(\mathfrak{A})$. For each sentence $\sigma$, either $\mathfrak{A} \models \sigma$ or $\mathfrak{A} \models \neg \sigma$, by @def:fol-satisfaction. So $\sigma$ or $\neg \sigma$ lies in $\operatorname{Th}(\mathfrak{A})$, and $\operatorname{Th}(\mathfrak{A})$ entails it.
 :::
 
+::: lean prop:dfn-th-complete
+:::
+
 ::: proposition prop:dfn-complete-iff-equivalent (Complete theories and elementary equivalence)
 Let $T$ have a model. Then $T$ is complete if and only if any two models of $T$ are elementarily equivalent. In that case $\operatorname{Cn}(T) = \operatorname{Th}(\mathfrak{A})$ for each model $\mathfrak{A}$ of $T$.
 :::
@@ -62,6 +71,9 @@ Let $T$ have a model. Then $T$ is complete if and only if any two models of $T$ 
 Let $T$ be complete, and let $\mathfrak{A}$ and $\mathfrak{B}$ be models of $T$. For a sentence $\sigma$, if $T \models \sigma$ then both structures satisfy $\sigma$, and if $T \models \neg \sigma$ then neither does. So they satisfy the same sentences, and $\mathfrak{A} \equiv \mathfrak{B}$.
 
 Conversely, let any two models of $T$ be elementarily equivalent, and fix a model $\mathfrak{A}$. Each sentence of $\operatorname{Cn}(T)$ holds in $\mathfrak{A}$, so $\operatorname{Cn}(T) \subseteq \operatorname{Th}(\mathfrak{A})$. Let $\mathfrak{A} \models \sigma$. Each model $\mathfrak{B}$ of $T$ has $\mathfrak{B} \equiv \mathfrak{A}$, so $\mathfrak{B} \models \sigma$. So $T \models \sigma$, and $\operatorname{Th}(\mathfrak{A}) \subseteq \operatorname{Cn}(T)$. Now $\operatorname{Cn}(T) = \operatorname{Th}(\mathfrak{A})$, which is complete by @prop:dfn-th-complete.
+:::
+
+::: lean prop:dfn-complete-iff-equivalent
 :::
 
 The theory of linear orders is not complete. The sentence $\exists x \, \forall y \, (x = y \vee x < y)$, which says that there is a least element, is true in $(\mathbb{N}, <)$ and false in $(\mathbb{Z}, <)$. The theory of fields is not complete either: $\chi_2$ holds in $\mathbb{F}_2$ and fails in $\mathbb{Q}$. @fig:dfn-theory-models shows the two situations.

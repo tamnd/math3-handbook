@@ -129,6 +129,9 @@ The structure $(\mathbb{N}, +)$ defines $0$ by $x + x = x$, the order by $\exist
 Conversely, let $X$ be periodic from $N$ with period $p$. Then $X$ is the union of the finite set $X \cap \{0, \dots, N + p - 1\}$ and the sets $\{ x \geq N : x \equiv_p r \}$ for each $r \in X$ with $N \leq r < N + p$. Each piece is definable, since each number is definable.
 :::
 
+::: lean prop:dfn-presburger-periodic
+:::
+
 So the set of squares is not definable in $(\mathbb{N}, +)$. Beyond any $N$ the gap between two consecutive squares $n^2$ and $(n + 1)^2$ is $2n + 1$, which grows without bound, so no period $p$ works. Multiplication is not definable from addition. Chapters 10 and 11 show that with multiplication added, the definable sets become much richer.
 
 ::: check chk:dfn-qe

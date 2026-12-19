@@ -49,6 +49,9 @@ $$
 Let $b = t^{\mathfrak{A}}[s]$, and use induction on $u$. If $u = x$, both sides are $b$. If $u$ is another variable $y$, both sides are $s(y)$. If $u$ is a constant symbol $c$, both sides are $c^{\mathfrak{A}}$. If $u = f(u_1, \dots, u_n)$, then $u[t/x] = f(u_1[t/x], \dots, u_n[t/x])$, and the claim follows from the induction hypothesis for each $u_i$ and clause 3 of @prop:fol-term-value.
 :::
 
+::: lean lem:fol-term-substitution
+:::
+
 ::: theorem thm:fol-substitution (Substitution lemma)
 Let $t$ be substitutable for $x$ in $\varphi$. For each structure $\mathfrak{A}$ and each assignment $s$,
 $$
@@ -71,6 +74,9 @@ Case 2: $x \in \operatorname{FV}(\varphi)$. Then $y \neq x$, and since $t$ is su
 - since $x \neq y$, $s(y \mid a)(x \mid b_s) = s(x \mid b_s)(y \mid a)$.
 
 So $\mathfrak{A} \models \varphi[t/x][s]$ holds when, for each $a$, $\mathfrak{A} \models \psi[t/x][s(y \mid a)]$. By the induction hypothesis this means $\mathfrak{A} \models \psi[s(y \mid a)(x \mid b_{s(y \mid a)})]$, and by the two facts it means $\mathfrak{A} \models \psi[s(x \mid b_s)(y \mid a)]$, for each $a$. That is $\mathfrak{A} \models \forall y \, \psi[s(x \mid b_s)]$. The case $\exists y \, \psi$ is the same with "for some $a$".
+:::
+
+::: lean thm:fol-substitution
 :::
 
 The proof uses the hypothesis at one place: $b_{s(y \mid a)} = b_s$ needs $y \notin \operatorname{var}(t)$. In the example of capture, $t = y$, and the value of $t$ changes with $a$, which is exactly the failure.

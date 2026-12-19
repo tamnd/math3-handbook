@@ -1,7 +1,7 @@
 ---
 title: Phép thế
 source: content/F2-logic/05-first-order-languages/07-fol-substitution.md
-source_hash: "ea5a2790"
+source_hash: "e7074ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$
 Đặt $b = t^{\mathfrak{A}}[s]$, và dùng quy nạp theo $u$. Nếu $u = x$, cả hai vế là $b$. Nếu $u$ là một biến khác $y$, cả hai vế là $s(y)$. Nếu $u$ là một ký hiệu hằng $c$, cả hai vế là $c^{\mathfrak{A}}$. Nếu $u = f(u_1, \dots, u_n)$, thì $u[t/x] = f(u_1[t/x], \dots, u_n[t/x])$, và khẳng định suy ra từ giả thiết quy nạp cho mỗi $u_i$ và mệnh đề 3 của @prop:fol-term-value.
 :::
 
+::: lean lem:fol-term-substitution
+:::
+
 ::: theorem thm:fol-substitution (Bổ đề thế)
 Cho $t$ thế được cho $x$ trong $\varphi$. Với mỗi cấu trúc $\mathfrak{A}$ và mỗi phép gán $s$,
 $$
@@ -75,6 +78,9 @@ Trường hợp 2: $x \in \operatorname{FV}(\varphi)$. Khi đó $y \neq x$, và 
 - vì $x \neq y$, $s(y \mid a)(x \mid b_s) = s(x \mid b_s)(y \mid a)$.
 
 Vậy $\mathfrak{A} \models \varphi[t/x][s]$ đúng khi, với mỗi $a$, $\mathfrak{A} \models \psi[t/x][s(y \mid a)]$. Theo giả thiết quy nạp điều này có nghĩa là $\mathfrak{A} \models \psi[s(y \mid a)(x \mid b_{s(y \mid a)})]$, và theo hai sự kiện trên nó có nghĩa là $\mathfrak{A} \models \psi[s(x \mid b_s)(y \mid a)]$, với mỗi $a$. Đó là $\mathfrak{A} \models \forall y \, \psi[s(x \mid b_s)]$. Trường hợp $\exists y \, \psi$ giống vậy với “với một $a$ nào đó”.
+:::
+
+::: lean thm:fol-substitution
 :::
 
 Chứng minh dùng giả thiết ở một chỗ: $b_{s(y \mid a)} = b_s$ cần $y \notin \operatorname{var}(t)$. Trong ví dụ về sự bắt biến, $t = y$, và giá trị của $t$ thay đổi theo $a$, và đó đúng là chỗ thất bại.

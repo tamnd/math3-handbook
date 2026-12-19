@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng của tính compact
 source: content/F2-logic/08-compactness-lowenheim-skolem/02-lsk-uses.md
-source_hash: "7d05159f"
+source_hash: "aa8d100f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $T$ là một tập câu sao cho với mỗi $n$ có một mô hình hữu h
 Đặt $T' = T \cup \{\lambda_n : n \geq 1\}$, với các câu $\lambda_n$ của @prop:fol-at-least-n. Một tập con hữu hạn $T_0$ của $T'$ chỉ chứa $\lambda_n$ với $n$ không vượt quá một cận $m$ nào đó. Theo giả thiết, $T$ có một mô hình hữu hạn có ít nhất $m$ phần tử, và theo @prop:fol-at-least-n nó thỏa $\lambda_n$ với mỗi $n \leq m$. Vậy nó là một mô hình của $T_0$. Theo @thm:lsk-compactness, $T'$ có một mô hình $\mathfrak{A}$. Nó là một mô hình của $T$, và nó thỏa mỗi $\lambda_n$, nên miền của nó vô hạn theo phần 3 của @prop:fol-at-least-n. @fig:lsk-finite-models cho thấy trường hợp của @ex:lsk-infinite.
 :::
 
+::: lean prop:lsk-large-finite-models
+:::
+
 ::: figure fig:lsk-finite-models {fig=f2-lsk-finite-models width=0.95}
 Các mô hình của lý thuyết trong @ex:lsk-infinite. Các mô hình hữu hạn của nó có $2$, $4$, $6$, $\dots$ phần tử, theo từng cặp. Một tập con hữu hạn của $T \cup \{\lambda_n : n \geq 1\}$ nhắc tới hữu hạn câu $\lambda_n$, và một trong các mô hình hữu hạn thỏa chúng. Bên phải là mô hình vô hạn mà @prop:lsk-large-finite-models cho, với vô hạn cặp.
 :::
@@ -30,6 +33,9 @@ Cho $\mathcal{L}$ là một ngôn ngữ. Không có tập câu $T$ nào của $\
 
 ::: proof
 Giả sử các mô hình của $T$ là các cấu trúc hữu hạn. Với mỗi $n$, một cấu trúc có $n$ phần tử với một cách diễn giải bất kỳ các ký hiệu của $\mathcal{L}$ là một mô hình của $T$. Theo @prop:lsk-large-finite-models, $T$ có một mô hình vô hạn, trái với giả thiết. Tiếp theo, giả sử các mô hình của một câu $\sigma$ là các cấu trúc vô hạn. Khi đó các mô hình của $\{\neg \sigma\}$ là các cấu trúc hữu hạn, điều mà phần thứ nhất đã loại trừ.
+:::
+
+::: lean prop:lsk-finite-not-axiomatizable
 :::
 
 Vậy tập $\{\lambda_n : n \geq 1\}$ nói “vô hạn”, nhưng không phần hữu hạn nào của nó nói được điều đó. Một lý thuyết không có mô hình hữu hạn vẫn có thể nói một điều gì đó về mỗi cỡ hữu hạn. Đây là nội dung của @prop:lsk-large-finite-models: các mô hình hữu hạn của một lý thuyết hoặc dừng ở một cỡ nào đó, hoặc lý thuyết đó cũng có một mô hình vô hạn.
@@ -48,6 +54,9 @@ Cho $\sigma$ là một câu của $\mathcal{L}_{\mathrm{ring}}$ đúng trong m�
 
 ::: proof
 Các trường đặc số $0$ là các mô hình của $F \cup \{\neg \chi_n : n \geq 1\}$. Vậy $F \cup \{\neg \chi_n : n \geq 1\} \models \sigma$. Theo @cor:lsk-compactness-consequence có một tập con hữu hạn có cùng hệ quả này, và nó chứa trong $F \cup \{\neg \chi_n : n \leq N\}$ với một $N$ nào đó. Cho $K$ là một trường đặc số $p > N$. Khi đó $K$ thỏa $\neg \chi_n$ với mỗi $n \leq N$, vì số $n$ nhỏ nhất có $\chi_n$ trong $K$ là $p$. Vậy $K$ là một mô hình của $F \cup \{\neg \chi_n : n \leq N\}$, và $K \models \sigma$.
+:::
+
+::: lean prop:lsk-char-p
 :::
 
 Chiều ngược lại không đúng. Câu

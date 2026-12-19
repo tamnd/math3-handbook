@@ -1,7 +1,7 @@
 ---
 title: Định lý Löwenheim-Skolem đi lên
 source: content/F2-logic/08-compactness-lowenheim-skolem/06-lsk-upward.md
-source_hash: "4bee5e69"
+source_hash: "b35d960e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Một tập con hữu hạn $\Sigma_0$ của $\Sigma$ nhắc tới hữu hạn h
 Ngôn ngữ của $\Sigma$ có các ký hiệu của $\mathcal{L}$ và một ký hiệu cho mỗi phần tử của $A$ và của $K$. Tập $K$ vô hạn và lớn ít nhất bằng $A$ và bằng tập các công thức của $\mathcal{L}$. Vậy theo số học bản số của F3, tập các công thức của ngôn ngữ này không lớn hơn $K$. Theo @rem:lsk-downward-general, $\mathfrak{C}'$ có một cấu trúc con sơ cấp $\mathfrak{B}'$ với $D \subseteq B$ và một song ánh từ $K$ lên $B$. Khi đó $\mathfrak{B}' \equiv \mathfrak{C}'$, nên $\mathfrak{B}'$ là một mô hình của $\Sigma$. Theo @lem:lsk-diagram, $\mathcal{L}$-cấu trúc $\mathfrak{B}$ chính là $\mathfrak{B}'$ bỏ đi các hằng mới có một phép nhúng sơ cấp của $\mathfrak{A}$.
 :::
 
+::: lean thm:lsk-upward
+:::
+
 @fig:lsk-sizes cho thấy hai định lý di chuyển giữa các cỡ như thế nào. Gộp lại, chúng cho hệ quả tiếp theo. Ta phát biểu nó cho một ngôn ngữ đếm được, khi đó giả thiết về tập các công thức đúng với mỗi $K$ vô hạn.
 
 ::: corollary cor:lsk-no-fixed-size (Mô hình ở mỗi cỡ vô hạn)
@@ -46,6 +49,9 @@ Cho $\mathcal{L}$ đếm được và cho $T$ là một lý thuyết trong $\mat
 
 ::: proof
 Cho $\mathfrak{A}$ là một mô hình vô hạn của $T$. Theo @thm:lsk-downward, $\mathfrak{A}$ có một cấu trúc con sơ cấp đếm được $\mathfrak{A}_0$, và nó vô hạn, vì nó thỏa các câu $\lambda_n$ mà $\mathfrak{A}$ thỏa. Nếu $K$ đếm được, $\mathfrak{A}_0$ là mô hình cần tìm. Nếu không, $K$ lớn ít nhất bằng $A_0$ và bằng tập đếm được các công thức, và @thm:lsk-upward cho $\mathfrak{B}$ mà $\mathfrak{A}_0$ nhúng sơ cấp vào. Khi đó $\mathfrak{B} \equiv \mathfrak{A}_0 \equiv \mathfrak{A}$, nên $\mathfrak{B}$ là một mô hình của $T$.
+:::
+
+::: lean cor:lsk-no-fixed-size
 :::
 
 ::: figure fig:lsk-sizes {fig=f2-lsk-sizes width=0.95}

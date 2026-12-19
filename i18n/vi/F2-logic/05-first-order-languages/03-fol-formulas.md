@@ -1,7 +1,7 @@
 ---
 title: "Công thức, biến tự do và biến ràng buộc"
 source: content/F2-logic/05-first-order-languages/03-fol-formulas.md
-source_hash: "a54ecca4"
+source_hash: "c33b3d25"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\mathcal{L}$ là một ngôn ngữ. Một *công thức nguyên tử* của
 3. $R t_1 \cdots t_n$ với một ký hiệu quan hệ $n$ ngôi $R$ của $\mathcal{L}$ và các hạng thức $t_1, \dots, t_n$ của $\mathcal{L}$.
 
 Một *dãy cấu tạo công thức* là một dãy hữu hạn các xâu $\sigma_1, \dots, \sigma_m$ trong đó mỗi $\sigma_k$ là nguyên tử, $\neg \sigma_i$, $(\sigma_i \circ \sigma_j)$ với một phép nối hai ngôi $\circ$, $\forall x \, \sigma_i$ hoặc $\exists x \, \sigma_i$, với $i, j < k$. Một **công thức bậc nhất** của $\mathcal{L}$, hay một công thức, là xâu cuối cùng của một dãy cấu tạo công thức nào đó.
+:::
+
+::: lean def:fol-formula
 :::
 
 Vậy các công thức được dựng như các công thức mệnh đề của @def:plf-formula, với hai thay đổi. Các công thức nguyên tử giờ là các xâu hạng thức có một ký hiệu quan hệ hoặc $=$ ở trước, thay cho các biến mệnh đề. Và có hai quy tắc mới: nếu $\varphi$ là một công thức và $x$ là một biến, thì $\forall x \, \varphi$ và $\exists x \, \varphi$ là công thức. Lượng từ $\forall x$ được đọc là “với mỗi $x$”, và $\exists x$ được đọc là “có một $x$ sao cho”, như trong F1 (@def:universal-quantifier, @def:existential-quantifier). Lưu ý rằng $\forall x \, \varphi$ là một công thức với mỗi $\varphi$, kể cả khi $x$ không xuất hiện trong $\varphi$.
@@ -78,6 +81,9 @@ Một công thức nguyên tử không có lượng từ, nên mỗi lần xuấ
 
 ::: definition def:fol-sentence (Câu)
 Một **câu** là một công thức không có xuất hiện tự do nào của một biến, tức là một công thức $\sigma$ với $\operatorname{FV}(\sigma) = \varnothing$.
+:::
+
+::: lean def:fol-sentence
 :::
 
 Câu $\forall x \, \exists y \, (x < y)$ đưa ra một khẳng định về một cấu trúc, đúng hoặc sai. Công thức $\exists y \, (x < y)$ đưa ra một khẳng định về một phần tử $x$, và nó đúng với một số phần tử và sai với các phần tử khác. Theo cách này, một công thức có biến tự do đóng vai một vị từ của F1, và một câu đóng vai một mệnh đề.

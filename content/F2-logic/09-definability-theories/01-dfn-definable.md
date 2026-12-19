@@ -14,6 +14,9 @@ $$
 The $b_j$ are the *parameters*. The set $X$ is definable *without parameters* when this holds with $m = 0$. Then we write $\varphi(\mathfrak{A})$ for $X$. An element $a$ is definable when the set $\{a\}$ is.
 :::
 
+::: lean def:dfn-definable
+:::
+
 With parameters from $A$ itself, each finite set is definable: the formula $x = y_1 \vee \dots \vee x = y_k$ with the parameters $b_1, \dots, b_k$ defines $\{b_1, \dots, b_k\}$. So the interesting question is which sets are definable without parameters, or with few parameters.
 
 The definable sets are closed under the set operations that the connectives and quantifiers express. If $\varphi$ defines $X$ and $\psi$ defines $Y$, then $\neg \varphi$ defines $A^n \setminus X$, $(\varphi \wedge \psi)$ defines $X \cap Y$, and $(\varphi \vee \psi)$ defines $X \cup Y$. If $\varphi(x_1, \dots, x_{n + 1})$ defines $X \subseteq A^{n + 1}$, then $\exists x_{n + 1} \, \varphi$ defines the projection of $X$ onto the first $n$ coordinates.
@@ -60,6 +63,9 @@ So $\pi$ maps $X$ onto $X$.
 
 ::: proof
 Let $\varphi(x_1, \dots, x_n, y_1, \dots, y_m)$ and $b_1, \dots, b_m \in B$ define $X$. Let $s$ be an assignment with $s(x_i) = a_i$ and $s(y_j) = b_j$. By @thm:fol-isomorphism-invariance, $\mathfrak{A} \models \varphi[s]$ if and only if $\mathfrak{A} \models \varphi[\pi \circ s]$. The assignment $\pi \circ s$ sends $x_i$ to $\pi(a_i)$ and $y_j$ to $\pi(b_j) = b_j$. So $(a_1, \dots, a_n) \in X$ exactly when $(\pi(a_1), \dots, \pi(a_n)) \in X$. Then $\pi(X) \subseteq X$, and each $c \in X$ is $\pi(a)$ for $a = \pi^{-1}(c)$, which lies in $X$ by the same equivalence. So $\pi(X) = X$.
+:::
+
+::: lean thm:dfn-automorphism
 :::
 
 ::: example ex:dfn-n-in-z (The natural numbers in the integers)

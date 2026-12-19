@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết Henkin tối đại
 source: content/F2-logic/07-first-order-completeness/03-henk-maximal.md
-source_hash: "b1f5a5c9"
+source_hash: "40470f9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Chứng minh không phải chọn gì cả: số của mỗi ký hiệu của $\
 Cho $T$ là một lý thuyết trong một ngôn ngữ $\mathcal{L}'$. Khi đó $T$ là một *lý thuyết phi mâu thuẫn tối đại* nếu $T$ phi mâu thuẫn và, với mỗi câu $\sigma$ của $\mathcal{L}'$ mà $\sigma \notin T$, lý thuyết $T \cup \{\sigma\}$ mâu thuẫn. Một lý thuyết $T$ trong $\mathcal{L}'$ là một **lý thuyết Henkin** nếu với mỗi câu $\exists x \, \varphi$ của $\mathcal{L}'$, có một ký hiệu hằng $c$ của $\mathcal{L}'$ với $T \vdash \exists x \, \varphi \to \varphi[c/x]$.
 :::
 
+::: lean def:henk-henkin-theory
+:::
+
 Với mỗi lý thuyết $T$ trong $\mathcal{L}$, lý thuyết $T \cup W$ trong $\mathcal{L}^{+}$ là một lý thuyết Henkin, vì mỗi câu $\exists x \, \varphi$ của $\mathcal{L}^{+}$ có tiên đề nhân chứng của nó trong $W$. Mỗi lý thuyết lớn hơn trong $\mathcal{L}^{+}$ cũng là một lý thuyết Henkin. Lý thuyết $T$ trong $\mathcal{L}$ thường không phải: trong $\mathcal{L} = \{P\}$ không có hằng nào cả.
 
 ::: proposition prop:henk-maximal-properties (Tính chất của lý thuyết Henkin phi mâu thuẫn tối đại)
@@ -46,6 +49,9 @@ Các phần 1 tới 6 có chứng minh như trong @prop:psc-maximal-properties, 
 
 7. Cho $\exists x \, \varphi \in T^{*}$. Vì $T^{*}$ là một lý thuyết Henkin, $T^{*} \vdash \exists x \, \varphi \to \varphi[c/x]$ với một hằng $c$ nào đó, nên ${\to}\mathrm{E}$ cho $T^{*} \vdash \varphi[c/x]$. Theo phần 1, $\varphi[c/x] \in T^{*}$, và $c$ là một hạng thức đóng. Ngược lại, cho $\varphi[t/x] \in T^{*}$ với một hạng thức đóng $t$. Một hạng thức đóng thế được cho $x$, nên ${\exists}\mathrm{I}$ cho $T^{*} \vdash \exists x \, \varphi$, và phần 1 cho $\exists x \, \varphi \in T^{*}$.
 8. Nếu $\forall x \, \varphi \in T^{*}$, thì ${\forall}\mathrm{E}$ với hạng thức $t$ cho $T^{*} \vdash \varphi[t/x]$, và áp dụng phần 1. Ngược lại, giả sử $\forall x \, \varphi \notin T^{*}$. Theo phần 3, $\neg \forall x \, \varphi \in T^{*}$. Theo phần 1 của @prop:fnd-quantifier-negation và phần 1, $\exists x \, \neg \varphi \in T^{*}$. Theo phần 7, $\neg \varphi[t/x] \in T^{*}$ với một hạng thức đóng $t$ nào đó, vì $(\neg \varphi)[t/x] = \neg \varphi[t/x]$. Theo phần 3, $\varphi[t/x] \notin T^{*}$.
+:::
+
+::: lean prop:henk-maximal-properties
 :::
 
 Các phần 7 và 8 có dạng của các mệnh đề cho $\exists$ và $\forall$ trong định nghĩa sự thỏa mãn, với hạng thức đóng thay cho phần tử. Các nhân chứng cần cho phần 7 theo chiều từ trái sang phải. Phần 8 khi đó suy ra từ phần 7. Không có nhân chứng thì phần 7 sai: trong $\mathcal{L} = \{c, P\}$, lý thuyết $\{\exists x \, P(x), \neg P(c)\}$ phi mâu thuẫn, và nó có một mở rộng phi mâu thuẫn tối đại chứa $\exists x \, P(x)$ mà không chứa câu $P(t)$ nào (@exr:henk-no-witness).

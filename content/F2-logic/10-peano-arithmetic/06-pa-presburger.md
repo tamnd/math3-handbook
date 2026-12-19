@@ -36,6 +36,9 @@ No formula $\varphi(x, y, z)$ of $\mathcal{L}_+$ defines the set $\{ (x, y, z) \
 Assume that $\varphi$ does. Then $\exists x \, \varphi(x, x, z)$ defines the set of squares $\{0, 1, 4, 9, \dots\}$. Assume that it is periodic from $N$ with period $p$. Take $n \geq \max(N, p)$. Then $n^2 \geq N$ and $n^2$ is a square, so $n^2 + p$ is a square. But $n^2 < n^2 + p < n^2 + 2n + 1 = (n + 1)^2$, so it is not. This contradicts @prop:dfn-presburger-periodic.
 :::
 
+::: lean prop:pa-mul-not-definable
+:::
+
 So $\mathfrak{N}_+$ is a weaker structure than $\mathfrak{N}$. With multiplication added, the definable sets include the primes, the powers of $2$, and as Chapter 11 shows, each set that a program can list. The price is completeness. $\operatorname{Th}(\mathfrak{N})$ is not decidable, and no set of axioms that a program can list decides each sentence of $\mathcal{L}_A$. Chapter 11 states these theorems.
 
 ::: check chk:pa-presburger

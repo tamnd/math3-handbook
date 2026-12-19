@@ -1,7 +1,7 @@
 ---
 title: Đếm và cái giá
 source: content/F2-logic/01-propositional-formulas/07-plf-counting.md
-source_hash: "a448b264"
+source_hash: "e4babffb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Có $2^{2^n}$ hàm chân trị của $n$ biến. Vậy các công thức theo $p
 
 ::: proof
 Tập $\{0, 1\}^n$ có $2^n$ phần tử. Một hàm từ tập đó vào $\{0, 1\}$ chọn một trong 2 giá trị tại mỗi phần tử trong $2^n$ phần tử này, một cách độc lập, nên có $2^{2^n}$ hàm như vậy. Các công thức tương đương xác định cùng một hàm, và các công thức xác định cùng một hàm thì tương đương; vậy các lớp ứng với một số trong các hàm.
+:::
+
+::: lean prop:plf-truth-function-count
 :::
 
 Với $n = 1$, có 4 hàm chân trị: các hằng 0 và 1, hàm đồng nhất, và phép phủ định. Chúng thuộc về $\bot$, $\neg \bot$, $p$ và $\neg p$. Với $n = 2$, có 16 hàm, trong đó có các hàm của $\wedge$, $\vee$, $\to$ và $\leftrightarrow$, và hàm “không phải cả hai”, mà F1 đã gặp dưới tên NAND. Chương 2 chứng minh rằng mọi hàm chân trị là hàm của một công thức nào đó, nên số lớp đúng bằng $2^{2^n}$.
@@ -39,6 +42,9 @@ $$ T_n = \sum_{k=0}^{n-1} T_k \, T_{n-1-k} . $$ {#eq:plf-catalan}
 
 ::: proof
 Một công thức có hình dạng này với $n \geq 1$ phép nối là $(\psi \wedge \chi)$, trong đó $\psi$ và $\chi$ có cùng hình dạng. Nếu $\psi$ có $k$ phép nối thì $\chi$ có $n - 1 - k$ phép nối, và $k$ chạy từ 0 tới $n - 1$. Với mỗi $k$, có $T_k$ cách chọn $\psi$ và $T_{n-1-k}$ cách chọn $\chi$. Theo @thm:plf-unique-readability, các cách chọn khác nhau cho các công thức khác nhau: công thức xác định $\psi$ và $\chi$. Vậy số đếm là tổng đó.
+:::
+
+::: lean prop:plf-catalan
 :::
 
 Công thức truy hồi cho $1, 1, 2, 5, 14, 42, 132$ với $n = 0, \dots, 6$. Đây là các số Catalan, và dạng đóng là $T_n = \frac{1}{n+1} \binom{2n}{n}$ (@exr:plf-catalan). Chứng minh đã dùng tính đọc duy nhất ở bước “các cách chọn khác nhau cho các công thức khác nhau”. Nếu không có nó, tổng sẽ đếm các cách đọc, chứ không phải các xâu. Các số Catalan đếm số cách đặt dấu ngoặc vào $p \wedge p \wedge \dots \wedge p$, và đây là cùng một số đếm, được đọc theo chiều ngược lại.

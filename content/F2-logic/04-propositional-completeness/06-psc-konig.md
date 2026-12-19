@@ -12,10 +12,16 @@ A binary string is a finite sequence of the symbols $0$ and $1$. The empty strin
 A **tree of binary strings** is a set $T$ of binary strings such that each initial segment of a member of $T$ is a member of $T$. The members of $T$ are its nodes.
 :::
 
+::: lean def:psc-string-tree
+:::
+
 So a nonempty tree contains the empty string, its root. The set of all binary strings is a tree, and so is the set of the strings of length at most $5$. The set of the strings that do not contain $11$ is a tree: an initial segment of such a string does not contain $11$ either. The set $\{1, 10\}$ is not a tree, since it does not contain the empty string, an initial segment of $1$.
 
 ::: definition def:psc-infinite-path (Infinite path)
 An *infinite path* through a tree $T$ of binary strings is an infinite sequence $b = (b_0, b_1, b_2, \dots)$ of $0$ and $1$ such that the string $b_0 b_1 \dots b_{n - 1}$ lies in $T$ for each $n$.
+:::
+
+::: lean def:psc-infinite-path
 :::
 
 An infinite path is a function from $\mathbb{N}$ to $\{0, 1\}$ (@def:sequence). A tree with an infinite path is infinite, since it contains an initial segment of the path of each length. The lemma gives the converse.
@@ -30,6 +36,9 @@ Call a node $\sigma$ of $T$ big if infinitely many members of $T$ have $\sigma$ 
 Let $\sigma$ be big. Each member of $T$ with the initial segment $\sigma$ is $\sigma$ itself, or has the initial segment $\sigma 0$, or has the initial segment $\sigma 1$. These are three sets with an infinite union, and the first has one member. So one of the other two is infinite. Say it is the set for $\sigma 0$. It is not empty, and $\sigma 0$ is an initial segment of its members, so $\sigma 0 \in T$, and $\sigma 0$ is big. So each big node has a big child.
 
 Define $b_n$ by recursion: $b_n = 0$ if $b_0 \dots b_{n - 1} 0$ is big, and $b_n = 1$ otherwise. By induction on $n$, the string $b_0 \dots b_{n - 1}$ is big for each $n$. The empty string is big, and if $b_0 \dots b_{n - 1}$ is big, then one of its children is big, and the recursion chooses a big child. Each big string lies in $T$, so $b$ is an infinite path through $T$.
+:::
+
+::: lean thm:psc-konig
 :::
 
 **König's lemma** says that an infinite tree with finite branching must be infinite in depth along one path. @fig:psc-binary-tree shows the tree of the strings without $11$, with one of its infinite paths. The proof does not build the path in a finite time. To decide whether a node is big, we must know about infinitely many nodes below it.
@@ -52,6 +61,9 @@ Each finitely satisfiable set of formulas is satisfiable.
 Let $\Gamma$ be finitely satisfiable. We show that $T_\Gamma$ has a node of each length $n$. Let $\Gamma_n$ be the set of the formulas of $\Gamma$ that the strings of length $n$ decide. The set $\Gamma_n$ can be infinite, but there are only $2^n$ strings of length $n$. For each $\varphi \in \Gamma_n$, let $S_\varphi$ be the set of the strings of length $n$ under which $\varphi$ has the value $1$. There are at most $2^{2^n}$ such sets. Choose, for each set $S$ that occurs as some $S_\varphi$, one formula $\varphi \in \Gamma_n$ with $S_\varphi = S$, and let $\Delta$ be the finite set of the chosen formulas. Then a string of length $n$ lies in all $S_\varphi$ with $\varphi \in \Gamma_n$ exactly when it lies in all $S_\varphi$ with $\varphi \in \Delta$. Since $\Delta$ is finite, some assignment $u$ satisfies it. The string $\sigma = u(p_0) \dots u(p_{n - 1})$ satisfies $\Delta$, so it satisfies $\Gamma_n$. Each formula decided by an initial segment of $\sigma$ lies in $\Gamma_n$, so $\sigma \in T_\Gamma$.
 
 So $T_\Gamma$ is infinite, and by @thm:psc-konig it has an infinite path $b$. Let $v(p_i) = b_i$. Each $\varphi \in \Gamma$ has finitely many variables, so it is decided by $b_0 \dots b_{n - 1}$ for some $n$. This string is in $T_\Gamma$, so $\varphi$ does not have the value $0$ under it, and $\overline{v}(\varphi) = 1$. So $v$ satisfies $\Gamma$.
+:::
+
+::: lean thm:psc-compactness-konig
 :::
 
 For a finite $\Gamma$ the tree $T_\Gamma$ is a search tree. A depth-first search through it, from the root, cuts a node as soon as a formula is false under it, and it stops at the first node that decides all of $\Gamma$. @fig:psc-partial-assignments shows the search on a small example, and the function `Branch` of examples/F2/sat carries it out:

@@ -1,7 +1,7 @@
 ---
 title: Bổ đề König
 source: content/F2-logic/04-propositional-completeness/06-psc-konig.md
-source_hash: "0325f927"
+source_hash: "c462e2c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Một xâu nhị phân là một dãy hữu hạn các ký hiệu $0$ và $1$. X
 Một **cây xâu nhị phân** là một tập $T$ các xâu nhị phân sao cho mỗi đoạn đầu của một phần tử của $T$ đều là một phần tử của $T$. Các phần tử của $T$ là các nút của nó.
 :::
 
+::: lean def:psc-string-tree
+:::
+
 Vậy một cây khác rỗng chứa xâu rỗng, gốc của nó. Tập mọi xâu nhị phân là một cây, và tập các xâu có độ dài nhiều nhất $5$ cũng vậy. Tập các xâu không chứa $11$ là một cây: một đoạn đầu của một xâu như thế cũng không chứa $11$. Tập $\{1, 10\}$ không là một cây, vì nó không chứa xâu rỗng, một đoạn đầu của $1$.
 
 ::: definition def:psc-infinite-path (Đường đi vô hạn)
 Một *đường đi vô hạn* qua một cây xâu nhị phân $T$ là một dãy vô hạn $b = (b_0, b_1, b_2, \dots)$ gồm $0$ và $1$ sao cho xâu $b_0 b_1 \dots b_{n - 1}$ nằm trong $T$ với mỗi $n$.
+:::
+
+::: lean def:psc-infinite-path
 :::
 
 Một đường đi vô hạn là một hàm từ $\mathbb{N}$ vào $\{0, 1\}$ (@def:sequence). Một cây có một đường đi vô hạn thì vô hạn, vì nó chứa một đoạn đầu của đường đi với mỗi độ dài. Bổ đề cho chiều đảo.
@@ -34,6 +40,9 @@ Gọi một nút $\sigma$ của $T$ là lớn nếu có vô hạn phần tử c�
 Cho $\sigma$ lớn. Mỗi phần tử của $T$ có đoạn đầu $\sigma$ là chính $\sigma$, hoặc có đoạn đầu $\sigma 0$, hoặc có đoạn đầu $\sigma 1$. Đây là ba tập có hợp vô hạn, và tập thứ nhất có một phần tử. Vậy một trong hai tập kia là vô hạn. Giả sử đó là tập ứng với $\sigma 0$. Nó khác rỗng, và $\sigma 0$ là một đoạn đầu của các phần tử của nó, nên $\sigma 0 \in T$, và $\sigma 0$ là lớn. Vậy mỗi nút lớn có một con lớn.
 
 Định nghĩa $b_n$ bằng đệ quy: $b_n = 0$ nếu $b_0 \dots b_{n - 1} 0$ là lớn, và $b_n = 1$ nếu ngược lại. Theo quy nạp trên $n$, xâu $b_0 \dots b_{n - 1}$ là lớn với mỗi $n$. Xâu rỗng là lớn, và nếu $b_0 \dots b_{n - 1}$ là lớn thì một trong các con của nó là lớn, và phép đệ quy chọn một con lớn. Mỗi xâu lớn nằm trong $T$, nên $b$ là một đường đi vô hạn qua $T$.
+:::
+
+::: lean thm:psc-konig
 :::
 
 **Bổ đề König** nói rằng một cây vô hạn có phân nhánh hữu hạn phải vô hạn theo chiều sâu dọc theo một đường đi. @fig:psc-binary-tree cho thấy cây các xâu không chứa $11$, với một trong các đường đi vô hạn của nó. Chứng minh không dựng đường đi trong thời gian hữu hạn. Để quyết định một nút có lớn không, ta phải biết về vô hạn nút bên dưới nó.
@@ -56,6 +65,9 @@ Mỗi tập công thức khả thỏa hữu hạn đều thỏa được.
 Cho $\Gamma$ khả thỏa hữu hạn. Ta chỉ ra rằng $T_\Gamma$ có một nút với mỗi độ dài $n$. Cho $\Gamma_n$ là tập các công thức của $\Gamma$ mà các xâu độ dài $n$ quyết định. Tập $\Gamma_n$ có thể vô hạn, nhưng chỉ có $2^n$ xâu độ dài $n$. Với mỗi $\varphi \in \Gamma_n$, cho $S_\varphi$ là tập các xâu độ dài $n$ mà dưới chúng $\varphi$ có giá trị $1$. Có nhiều nhất $2^{2^n}$ tập như thế. Với mỗi tập $S$ xuất hiện dưới dạng một $S_\varphi$ nào đó, chọn một công thức $\varphi \in \Gamma_n$ với $S_\varphi = S$, và cho $\Delta$ là tập hữu hạn các công thức được chọn. Khi đó một xâu độ dài $n$ nằm trong mọi $S_\varphi$ với $\varphi \in \Gamma_n$ đúng khi nó nằm trong mọi $S_\varphi$ với $\varphi \in \Delta$. Vì $\Delta$ hữu hạn, có một phép gán $u$ thỏa nó. Xâu $\sigma = u(p_0) \dots u(p_{n - 1})$ thỏa $\Delta$, nên nó thỏa $\Gamma_n$. Mỗi công thức được một đoạn đầu của $\sigma$ quyết định đều nằm trong $\Gamma_n$, nên $\sigma \in T_\Gamma$.
 
 Vậy $T_\Gamma$ vô hạn, và theo @thm:psc-konig nó có một đường đi vô hạn $b$. Đặt $v(p_i) = b_i$. Mỗi $\varphi \in \Gamma$ có hữu hạn biến, nên nó được $b_0 \dots b_{n - 1}$ quyết định với một $n$ nào đó. Xâu này nằm trong $T_\Gamma$, nên $\varphi$ không có giá trị $0$ dưới nó, và $\overline{v}(\varphi) = 1$. Vậy $v$ thỏa $\Gamma$.
+:::
+
+::: lean thm:psc-compactness-konig
 :::
 
 Với một $\Gamma$ hữu hạn, cây $T_\Gamma$ là một cây tìm kiếm. Một phép tìm kiếm theo chiều sâu qua nó, từ gốc, cắt một nút ngay khi có một công thức sai dưới nút đó, và dừng ở nút đầu tiên quyết định toàn bộ $\Gamma$. @fig:psc-partial-assignments cho thấy phép tìm kiếm trên một ví dụ nhỏ, và hàm `Branch` của examples/F2/sat thực hiện nó:

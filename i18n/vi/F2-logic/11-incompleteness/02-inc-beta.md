@@ -1,7 +1,7 @@
 ---
 title: Mã hóa dãy trong số học
 source: content/F2-logic/11-incompleteness/02-inc-beta.md
-source_hash: "296b6ad4"
+source_hash: "12e23198"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Chương trình của @prop:inc-derivation-check làm việc với các dãy h�
 ::: definition def:inc-beta (Hàm β của Gödel)
 **Hàm β của Gödel** là hàm $\beta : \mathbb{N}^3 \to \mathbb{N}$ với
 $$ \beta(c, d, i) = \text{số dư của } c \text{ khi chia cho } 1 + (i + 1) d . $$
+:::
+
+::: lean def:inc-beta
 :::
 
 Đồ thị của $\beta$ được định nghĩa trong $\mathfrak{N}$ bởi một công thức bị chặn. Công thức $B(c, d, i, w)$ dưới đây nói rằng $w = \beta(c, d, i)$:
@@ -29,6 +32,9 @@ $$ (j + 1) m_i - (i + 1) m_j = (j + 1) - (i + 1) = j - i . $$
 Vậy $p \leq j - i \leq k \leq s$, và $p$ chia hết $s! = d$. Nhưng $p$ chia hết $m_i = 1 + (i + 1) d$, nên $p$ chia hết $1$, điều này sai.
 
 Thứ hai, $a_i \leq s \leq d < m_i$ với mỗi $i$. Theo định lý phần dư Trung Hoa (@thm:chinese-remainder), áp dụng $k$ lần, có $c$ với $c \equiv a_i \pmod{m_i}$ với mỗi $i \leq k$. Vì $0 \leq a_i < m_i$, số dư của $c$ khi chia cho $m_i$ là $a_i$, tức là $\beta(c, d, i) = a_i$.
+:::
+
+::: lean thm:inc-beta
 :::
 
 Số $d$ của chứng minh thường lớn hơn mức cần thiết rất nhiều. Với dãy $3, 1, 4, 1, 5$, chứng minh lấy $s = 5$ và $d = 120$, và các môđun $121, 241, 361, 481, 601$. Nhưng $d = 6$ cũng dùng được: các môđun $7, 13, 19, 25, 31$ nguyên tố cùng nhau từng đôi và lớn hơn các phần tử của dãy. @fig:inc-beta cho thấy việc giải mã.

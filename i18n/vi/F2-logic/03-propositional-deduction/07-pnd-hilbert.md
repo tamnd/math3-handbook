@@ -1,7 +1,7 @@
 ---
 title: Các hệ chứng minh khác
 source: content/F2-logic/03-propositional-deduction/07-pnd-hilbert.md
-source_hash: "f25920c5"
+source_hash: "58757dca"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Suy diễn tự nhiên có nhiều quy tắc và một tiên đề, giả thiế
 Trong mục này các công thức được dựng từ các biến và $\bot$ chỉ bằng $\to$, và $\neg \varphi$ thay cho $\varphi \to \bot$. Các tiên đề là mọi thể hiện của ba lược đồ
 $$ \begin{aligned} &\mathrm{H1} \quad \varphi \to (\psi \to \varphi) \\ &\mathrm{H2} \quad (\varphi \to (\psi \to \chi)) \to ((\varphi \to \psi) \to (\varphi \to \chi)) \\ &\mathrm{H3} \quad \neg \neg \varphi \to \varphi \end{aligned} $$
 và quy tắc duy nhất là modus ponens: từ $\varphi \to \psi$ và $\varphi$, suy ra $\psi$. Một phép suy dẫn Hilbert từ một tập $\Gamma$ là một danh sách hữu hạn các công thức $\varphi_1, \dots, \varphi_m$. Mỗi $\varphi_i$ trong đó là một phần tử của $\Gamma$, một tiên đề, hoặc suy ra bằng modus ponens từ $\varphi_j$ và $\varphi_k$ với $j, k < i$. Ở đây modus ponens có nghĩa là $\varphi_j = \varphi_k \to \varphi_i$. Ta viết $\Gamma \vdash_{\mathrm{H}} \varphi$ nếu có một phép suy dẫn Hilbert nào đó từ $\Gamma$ kết thúc bằng $\varphi$. Đây là một **hệ Hilbert**.
+:::
+
+::: lean def:pnd-hilbert-system
 :::
 
 Một phép suy dẫn Hilbert là một danh sách, không phải một cây, và không có gì bị rút bỏ. Một dòng có thể được dùng nhiều lần mà không cần sao chép. Cái giá phải trả là các phép suy dẫn khó tìm, ngay cả với các công thức nhỏ.
@@ -44,6 +47,9 @@ Ngược lại, cho $\psi_1, \dots, \psi_m$ là một phép suy dẫn Hilbert t�
 3. $\psi_i$ suy ra từ $\psi_j = \psi_k \to \psi_i$ và $\psi_k$ với $j, k < i$. Theo giả thiết quy nạp, $\Gamma \vdash_{\mathrm{H}} \varphi \to (\psi_k \to \psi_i)$ và $\Gamma \vdash_{\mathrm{H}} \varphi \to \psi_k$. Hãy viết hai phép suy dẫn này nối tiếp nhau, và thêm thể hiện $(\varphi \to (\psi_k \to \psi_i)) \to ((\varphi \to \psi_k) \to (\varphi \to \psi_i))$ của H2 cùng hai bước modus ponens. Dòng cuối là $\varphi \to \psi_i$.
 
 Với $i = m$ điều này cho $\Gamma \vdash_{\mathrm{H}} \varphi \to \psi$.
+:::
+
+::: lean thm:pnd-deduction
 :::
 
 Chứng minh là một thuật toán: nó biến một phép suy dẫn $m$ dòng từ $\Gamma \cup \{\varphi\}$ thành một phép suy dẫn của $\varphi \to \psi$ từ $\Gamma$, và hàm `Deduce` của examples/F2/nd thực hiện nó. Các trường hợp 2 và 3 thêm ba dòng cho mỗi dòng, và trường hợp 1 thêm năm dòng một lần, nên kết quả có nhiều nhất $3m + 2$ dòng (@exr:pnd-deduce-bound). Định lý suy diễn là lý do H1 và H2 là các tiên đề: trường hợp 2 cần H1, trường hợp 3 cần H2, và trường hợp 1 cần cả hai.
@@ -95,6 +101,9 @@ Ngược lại, ta chứng minh bằng quy nạp trên phép suy dẫn (@lem:pnd
 5. $D$ kết thúc bằng $\mathrm{RAA}^n$. Như trong trường hợp 3, $\Delta \cup \{\neg \psi\} \vdash_{\mathrm{H}} \bot$, nên $\Delta \vdash_{\mathrm{H}} \neg \psi \to \bot$, tức là $\neg \neg \psi$. Khi đó H3 và modus ponens cho $\psi$.
 
 Với $\Delta = \Gamma$ và $D$ là một phép suy dẫn của $\varphi$, điều này cho $\Gamma \vdash_{\mathrm{H}} \varphi$.
+:::
+
+::: lean thm:pnd-hilbert-equivalent
 :::
 
 Phép chuyển của @alg:pnd-hilbert-to-nd có thể làm cho cây lớn hơn nhiều so với danh sách các dòng, vì một dòng được dùng hai lần thì bị sao chép hai lần. Chiều ngược lại, qua định lý suy diễn, cũng có thể làm cho danh sách dài hơn: mỗi lần dùng ${\to}\mathrm{I}$ làm nó dài gấp ba. @exr:pnd-hilbert-all mở rộng hệ Hilbert cho $\wedge$ và $\vee$ bằng thêm tiên đề.

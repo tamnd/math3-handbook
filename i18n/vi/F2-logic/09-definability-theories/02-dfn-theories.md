@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết
 source: content/F2-logic/09-definability-theories/02-dfn-theories.md
-source_hash: "765b0ddd"
+source_hash: "36078a27"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,12 +40,18 @@ trong đó $x^k$ là cách viết tắt của tích $k$ thừa số $x$. Chỉ c
 **Lý thuyết của một cấu trúc** $\mathfrak{A}$ là tập $\operatorname{Th}(\mathfrak{A})$ gồm mọi câu $\sigma$ của $\mathcal{L}$ với $\mathfrak{A} \models \sigma$. Với một lớp cấu trúc $\mathcal{K}$, $\operatorname{Th}(\mathcal{K})$ là tập các câu đúng trong mỗi phần tử của $\mathcal{K}$.
 :::
 
+::: lean def:dfn-theory-of-structure
+:::
+
 Chương 8 đã dùng $\operatorname{Th}(\mathfrak{A})$. Nó đóng suy diễn: nếu $\operatorname{Th}(\mathfrak{A}) \models \sigma$, thì $\mathfrak{A}$, một mô hình của $\operatorname{Th}(\mathfrak{A})$, thỏa $\sigma$, nên $\sigma \in \operatorname{Th}(\mathfrak{A})$. Theo cùng cách đó, $\operatorname{Th}(\mathcal{K})$ đóng suy diễn. Nếu $\mathcal{K} = \operatorname{Mod}(\Sigma)$, thì $\operatorname{Th}(\mathcal{K}) = \operatorname{Cn}(\Sigma)$.
 
 ## Lý thuyết đầy đủ
 
 ::: definition def:dfn-complete-theory (Lý thuyết đầy đủ)
 Một lý thuyết $T$ là một **lý thuyết đầy đủ** khi nó có một mô hình và, với mỗi câu $\sigma$ của $\mathcal{L}$, $T \models \sigma$ hoặc $T \models \neg \sigma$.
+:::
+
+::: lean def:dfn-complete-theory
 :::
 
 Một lý thuyết đầy đủ không để ngỏ câu hỏi nào về các mô hình của nó mà một câu có thể hỏi. Một lý thuyết đóng suy diễn và đầy đủ chứa, với mỗi câu $\sigma$, đúng một trong hai câu $\sigma$ và $\neg \sigma$.
@@ -58,6 +64,9 @@ Với mỗi cấu trúc $\mathfrak{A}$, lý thuyết $\operatorname{Th}(\mathfra
 Cấu trúc $\mathfrak{A}$ là một mô hình của $\operatorname{Th}(\mathfrak{A})$. Với mỗi câu $\sigma$, hoặc $\mathfrak{A} \models \sigma$ hoặc $\mathfrak{A} \models \neg \sigma$, theo @def:fol-satisfaction. Vậy $\sigma$ hoặc $\neg \sigma$ nằm trong $\operatorname{Th}(\mathfrak{A})$, và $\operatorname{Th}(\mathfrak{A})$ kéo theo câu đó.
 :::
 
+::: lean prop:dfn-th-complete
+:::
+
 ::: proposition prop:dfn-complete-iff-equivalent (Lý thuyết đầy đủ và tương đương sơ cấp)
 Cho $T$ có một mô hình. Khi đó $T$ đầy đủ khi và chỉ khi hai mô hình bất kỳ của $T$ tương đương sơ cấp. Trong trường hợp đó $\operatorname{Cn}(T) = \operatorname{Th}(\mathfrak{A})$ với mỗi mô hình $\mathfrak{A}$ của $T$.
 :::
@@ -66,6 +75,9 @@ Cho $T$ có một mô hình. Khi đó $T$ đầy đủ khi và chỉ khi hai mô
 Cho $T$ đầy đủ, và cho $\mathfrak{A}$ và $\mathfrak{B}$ là các mô hình của $T$. Với một câu $\sigma$, nếu $T \models \sigma$ thì cả hai cấu trúc thỏa $\sigma$, còn nếu $T \models \neg \sigma$ thì không cấu trúc nào thỏa. Vậy chúng thỏa cùng các câu, và $\mathfrak{A} \equiv \mathfrak{B}$.
 
 Ngược lại, cho hai mô hình bất kỳ của $T$ tương đương sơ cấp, và cố định một mô hình $\mathfrak{A}$. Mỗi câu của $\operatorname{Cn}(T)$ đúng trong $\mathfrak{A}$, nên $\operatorname{Cn}(T) \subseteq \operatorname{Th}(\mathfrak{A})$. Cho $\mathfrak{A} \models \sigma$. Mỗi mô hình $\mathfrak{B}$ của $T$ có $\mathfrak{B} \equiv \mathfrak{A}$, nên $\mathfrak{B} \models \sigma$. Vậy $T \models \sigma$, và $\operatorname{Th}(\mathfrak{A}) \subseteq \operatorname{Cn}(T)$. Giờ $\operatorname{Cn}(T) = \operatorname{Th}(\mathfrak{A})$, lý thuyết này đầy đủ theo @prop:dfn-th-complete.
+:::
+
+::: lean prop:dfn-complete-iff-equivalent
 :::
 
 Lý thuyết của các thứ tự tuyến tính không đầy đủ. Câu $\exists x \, \forall y \, (x = y \vee x < y)$, nói rằng có một phần tử nhỏ nhất, đúng trong $(\mathbb{N}, <)$ và sai trong $(\mathbb{Z}, <)$. Lý thuyết của các trường cũng không đầy đủ: $\chi_2$ đúng trong $\mathbb{F}_2$ và sai trong $\mathbb{Q}$. @fig:dfn-theory-models cho thấy hai tình huống này.

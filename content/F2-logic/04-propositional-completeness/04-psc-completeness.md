@@ -24,6 +24,9 @@ By induction on formulas (@thm:plf-induction-formulas). As in @sec:psc-soundness
 5. $\overline{v}(\psi \to \chi) = 1$ if and only if $\overline{v}(\psi) = 0$ or $\overline{v}(\chi) = 1$, if and only if $\psi \notin \Gamma^*$ or $\chi \in \Gamma^*$, if and only if $\psi \to \chi \in \Gamma^*$ by part 6.
 :::
 
+::: lean lem:psc-truth-lemma
+:::
+
 The truth lemma is the place where derivations and truth meet. Each part of @prop:psc-maximal-properties was proved with the rules of one connective, and each case of the induction uses the truth table of the same connective. @fig:psc-truth-lemma follows the induction on one formula.
 
 ::: figure fig:psc-truth-lemma {fig=f2-psc-truth-lemma width=0.8}
@@ -42,6 +45,9 @@ The truth lemma on the formation tree of $(p \wedge \neg q) \to (q \vee r)$, for
 2. This follows from part 1 by @prop:psc-consistent-iff and @prop:psc-completeness-form.
 :::
 
+::: lean thm:psc-completeness
+:::
+
 The **completeness theorem** and the soundness theorem together give the agreement that this chapter set out to prove.
 
 ::: corollary cor:psc-strong-completeness (Soundness and completeness)
@@ -50,6 +56,9 @@ For each set $\Gamma$ of formulas and each formula $\varphi$, $\Gamma \vdash \va
 
 ::: proof
 The first claim is @thm:psc-soundness with part 2 of @thm:psc-completeness. The second is @cor:psc-satisfiable-consistent with part 1 of @thm:psc-completeness. The last claim is the case $\Gamma = \varnothing$, since $\models \varphi$ says that $\varphi$ is a tautology.
+:::
+
+::: lean cor:psc-strong-completeness
 :::
 
 The case $\Gamma = \varnothing$ is called *weak completeness*. The form for each set $\Gamma$, even an infinite one, is *strong completeness*, and it is the form that gives compactness in @sec:psc-compactness. E. Post proved in 1921 that the provable formulas of a system of axioms for propositional logic are exactly the tautologies [@post1921].
@@ -64,6 +73,9 @@ There is an algorithm that decides, for a finite set $\Gamma$ of formulas and a 
 
 ::: proof
 By @cor:psc-strong-completeness, $\Gamma \vdash \varphi$ holds exactly when $\Gamma \models \varphi$. The truth table of the formulas of $\Gamma$ and $\varphi$ decides $\Gamma \models \varphi$ (@alg:plf-truth-table): check the finitely many rows on the variables of $\Gamma$ and $\varphi$.
+:::
+
+::: lean cor:psc-decidable
 :::
 
 This answers a question that Chapter 3 could not answer from the rules. A search for a derivation can run forever when no derivation exists. A search for a countermodel stops after $2^n$ rows. The two searches together decide the question, and so does the table by itself. The program `Countermodel` of @sec:psc-soundness gives the same answer faster on many inputs. In the same way, consistency of a finite set is decidable: $\Gamma$ is consistent exactly when the conjunction of its formulas is satisfiable.

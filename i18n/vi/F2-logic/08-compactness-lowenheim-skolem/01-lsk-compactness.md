@@ -1,7 +1,7 @@
 ---
 title: Tính compact
 source: content/F2-logic/08-compactness-lowenheim-skolem/01-lsk-compactness.md
-source_hash: "250043c1"
+source_hash: "e6651345"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $T$ là một tập câu của $\mathcal{L}$. Khi đó $T$ có một mô hì
 Một chiều đã được chỉ ra ở trên. Với chiều kia, giả sử mỗi tập con hữu hạn của $T$ có một mô hình, và giả sử $T$ không có mô hình. Theo định lý tồn tại mô hình (@thm:henk-model-existence, và @prop:henk-any-language khi $\mathcal{L}$ không đếm được), $T$ mâu thuẫn. Vậy có một phép suy dẫn ra $\bot$ mà các giả thiết mở nằm trong $T$. Một phép suy dẫn là một cây hữu hạn, nên nó có hữu hạn giả thiết mở. Gọi $T_0$ là tập các giả thiết đó. Khi đó $T_0$ là một tập con hữu hạn của $T$ và $T_0 \vdash \bot$. Nhưng $T_0$ có một mô hình, nên nó phi mâu thuẫn theo @cor:fnd-consistent-if-model. Đây là một mâu thuẫn.
 :::
 
+::: lean thm:lsk-compactness
+:::
+
 Ta gọi @thm:lsk-compactness là **định lý compact của logic bậc nhất**. Nó không nói gì về phép suy dẫn, nhưng chứng minh của nó dùng phép suy dẫn. @sec:lsk-ultraproducts cho một chứng minh dựng mô hình một cách trực tiếp. Định lý có một dạng thứ hai, về hệ quả.
 
 ::: corollary cor:lsk-compactness-consequence (Tính compact cho hệ quả)
@@ -28,6 +31,9 @@ Cho $T$ là một tập câu và $\sigma$ là một câu. Nếu $T \models \sigm
 
 ::: proof
 Nếu $T \models \sigma$, thì $T \cup \{\neg \sigma\}$ không có mô hình. Theo @thm:lsk-compactness, một tập con hữu hạn nào đó của $T \cup \{\neg \sigma\}$ không có mô hình. Tập con này chứa trong $T_0 \cup \{\neg \sigma\}$ với một $T_0 \subseteq T$ hữu hạn, nên $T_0 \cup \{\neg \sigma\}$ cũng không có mô hình. Nghĩa là $T_0 \models \sigma$.
+:::
+
+::: lean cor:lsk-compactness-consequence
 :::
 
 ## Tính compact được dùng như thế nào

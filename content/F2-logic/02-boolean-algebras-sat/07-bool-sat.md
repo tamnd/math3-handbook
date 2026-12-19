@@ -8,12 +8,18 @@ We now turn from structure to computation. Many questions of logic become one qu
 The **satisfiability problem**, or SAT, asks: given a finite set $S$ of clauses, is there a truth assignment that satisfies each clause of $S$?
 :::
 
+::: lean def:bool-sat
+:::
+
 The truth table answers it in time of order $2^n \ell$, for $n$ variables and total length $\ell$. No algorithm is known that answers it in time bounded by a polynomial in $\ell$. This section treats a class of inputs with a fast algorithm, and a way to reduce each formula to SAT without the blow-up of @prop:bool-cnf-blowup.
 
 ## Horn formulas
 
 ::: definition def:bool-horn (Horn formula)
 A **Horn formula** is a CNF in which each clause has at most one positive literal.
+:::
+
+::: lean def:bool-horn
 :::
 
 A Horn clause reads as a rule. The clause $\neg p_1 \vee \dots \vee \neg p_k \vee q$ is equivalent to $p_1 \wedge \dots \wedge p_k \to q$: if all of $p_1, \dots, p_k$ hold, then $q$ holds. With $k = 0$ it is the fact $q$. A clause with no positive literal, $\neg p_1 \vee \dots \vee \neg p_k$, says that $p_1, \dots, p_k$ do not all hold; call it a goal. The algorithm marks the variables that each satisfying assignment must make true.

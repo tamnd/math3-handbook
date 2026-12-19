@@ -1,7 +1,7 @@
 ---
 title: Tập định nghĩa được
 source: content/F2-logic/09-definability-theories/01-dfn-definable.md
-source_hash: "cf359515"
+source_hash: "a24a08ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 X = \{ (a_1, \dots, a_n) \in A^n : \mathfrak{A} \models \varphi[a_1, \dots, a_n, b_1, \dots, b_m] \} .
 $$
 Các $b_j$ là các *tham số*. Tập $X$ định nghĩa được *không cần tham số* khi điều này đúng với $m = 0$. Khi đó ta viết $\varphi(\mathfrak{A})$ cho $X$. Một phần tử $a$ là định nghĩa được khi tập $\{a\}$ định nghĩa được.
+:::
+
+::: lean def:dfn-definable
 :::
 
 Với tham số lấy từ chính $A$, mỗi tập hữu hạn đều định nghĩa được: công thức $x = y_1 \vee \dots \vee x = y_k$ với các tham số $b_1, \dots, b_k$ định nghĩa $\{b_1, \dots, b_k\}$. Vậy câu hỏi thú vị là những tập nào định nghĩa được không cần tham số, hoặc với ít tham số.
@@ -64,6 +67,9 @@ Vậy $\pi$ ánh xạ $X$ lên $X$.
 
 ::: proof
 Cho $\varphi(x_1, \dots, x_n, y_1, \dots, y_m)$ và $b_1, \dots, b_m \in B$ định nghĩa $X$. Cho $s$ là một phép gán với $s(x_i) = a_i$ và $s(y_j) = b_j$. Theo @thm:fol-isomorphism-invariance, $\mathfrak{A} \models \varphi[s]$ khi và chỉ khi $\mathfrak{A} \models \varphi[\pi \circ s]$. Phép gán $\pi \circ s$ gửi $x_i$ tới $\pi(a_i)$ và $y_j$ tới $\pi(b_j) = b_j$. Vậy $(a_1, \dots, a_n) \in X$ đúng khi $(\pi(a_1), \dots, \pi(a_n)) \in X$. Khi đó $\pi(X) \subseteq X$, và mỗi $c \in X$ là $\pi(a)$ với $a = \pi^{-1}(c)$, phần tử này nằm trong $X$ theo cùng phép tương đương đó. Vậy $\pi(X) = X$.
+:::
+
+::: lean thm:dfn-automorphism
 :::
 
 ::: example ex:dfn-n-in-z (Các số tự nhiên trong các số nguyên)

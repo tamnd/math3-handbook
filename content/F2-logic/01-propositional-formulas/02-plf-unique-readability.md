@@ -12,6 +12,9 @@ A reading of a formula is a tree. The root holds the connective applied last, an
 A **formation tree** is a finite rooted tree in which each node has a label and its children are in order from left to right, as follows. A leaf is labelled by a variable or by $\bot$. A node labelled $\neg$ has one child. A node labelled by a binary connective has two children, a left one and a right one. The *string of a tree* is defined from the bottom up. A leaf gives its label. A node $\neg$ whose child has the string $\psi$ gives $\neg \psi$, and a node $\circ$ whose children have the strings $\psi$ and $\chi$ gives $(\psi \circ \chi)$.
 :::
 
+::: lean def:plf-formation-tree
+:::
+
 The string of a formation tree is a formula. Each formula is the string of some formation tree: follow a construction sequence, and build a tree for each string from the trees of the earlier strings. @fig:plf-opening shows the tree of $((p \wedge q) \to \neg r)$. The question is whether a formula can be the string of two different trees. Without parentheses, the two readings of $p \wedge q \vee r$ are two such trees. With them, this cannot happen.
 
 ## Counting parentheses
@@ -49,6 +52,9 @@ No proper initial segment of a formula is a formula.
 The empty string is not a formula, since a construction sequence has no empty string. A string that consists only of $\neg$ is not a formula. By @lem:plf-forms it would be $\neg \psi$ with $\psi$ a shorter formula of the same kind, and by induction on the length this ends at the empty string. Now let $\tau$ be a nonempty proper initial segment of a formula. By @lem:plf-parenthesis-count, $c(\tau) > 0$ or $\tau$ consists only of $\neg$. In the first case $\tau$ is not a formula, because each formula has count 0. In the second case it is not a formula either.
 :::
 
+::: lean cor:plf-no-prefix
+:::
+
 ## Unique readability
 
 ::: theorem thm:plf-unique-readability (Unique readability)
@@ -66,6 +72,9 @@ If $\varphi = \neg \psi$, then $\psi$ is $\varphi$ with its first symbol removed
 Let $\varphi = (\psi \circ \chi) = (\psi' \circ' \chi')$ with formulas $\psi, \chi, \psi', \chi'$ and binary connectives $\circ, \circ'$. Remove the first symbol. Then the formulas $\psi$ and $\psi'$ both start at the second symbol of $\varphi$, so one of them is an initial segment of the other. By @cor:plf-no-prefix, neither is a proper initial segment of the other, so $\psi = \psi'$. The next symbol gives $\circ = \circ'$. What remains is $\chi)$ and $\chi')$, so $\chi = \chi'$.
 :::
 
+::: lean thm:plf-unique-readability
+:::
+
 The form of a formula that is not atomic gives its *main connective*: $\neg$ for $\neg \psi$, and $\circ$ for $(\psi \circ \chi)$. The theorem says that the main connective and the parts are well defined.
 
 ::: corollary cor:plf-unique-tree (One tree for each formula)
@@ -74,6 +83,9 @@ Each formula is the string of exactly one formation tree.
 
 ::: proof
 By strong induction on the length of $\varphi$. If $\varphi$ is atomic, the tree is one leaf with the label $\varphi$. If $\varphi = \neg \psi$, the root of any tree for $\varphi$ has the label $\neg$, and its subtree is a tree for $\psi$; by @thm:plf-unique-readability, $\psi$ is unique, and by the hypothesis it has one tree. The case $(\psi \circ \chi)$ is the same with two subtrees.
+:::
+
+::: lean cor:plf-unique-tree
 :::
 
 So we may speak of *the* formation tree of a formula. From now on we pass between a formula and its tree without comment. This is the sense in which the property of **unique readability** holds for formulas: each formula has one tree.

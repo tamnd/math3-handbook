@@ -10,14 +10,23 @@ This section fixes the language and writes down two sets of axioms. The first is
 The *language of arithmetic* $\mathcal{L}_A$ has a constant symbol $0$, a unary function symbol $S$, two binary function symbols $+$ and $\cdot$, and a binary relation symbol $<$.
 :::
 
+::: lean def:pa-language
+:::
+
 This is the language $\mathcal{L}_{\mathrm{ar}}$ of Chapter 5 and $\mathcal{L}_A$ of Chapter 8. We write $x + y$, $x \cdot y$ and $x < y$ between the arguments, $x \leq y$ for $x < y \vee x = y$, and $x \neq y$ for $\neg (x = y)$.
 
 ::: definition def:pa-standard-model (Standard model)
 The **standard model of arithmetic** is the $\mathcal{L}_A$-structure $\mathfrak{N} = (\mathbb{N}, 0, S, +, \cdot, <)$ with universe $\mathbb{N}$, in which $0$ is the number $0$, $S(n) = n + 1$, and $+$, $\cdot$ and $<$ have their usual meaning. Its theory $\operatorname{Th}(\mathfrak{N})$ is called *true arithmetic*.
 :::
 
+::: lean def:pa-standard-model
+:::
+
 ::: definition def:pa-numeral (Numeral)
 For each $n \in \mathbb{N}$ the **numeral** $\bar{n}$ is the closed term defined by recursion: $\bar{0} = 0$ and $\overline{n + 1} = S(\bar{n})$.
+:::
+
+::: lean def:pa-numeral
 :::
 
 So $\bar{3}$ is $S(S(S(0)))$. In $\mathfrak{N}$ the value of $\bar{n}$ is $n$, by induction on $n$. In another structure $\mathfrak{M}$ the value $\bar{n}^{\mathfrak{M}}$ is the element reached from $0^{\mathfrak{M}}$ by $n$ steps of $S^{\mathfrak{M}}$.
@@ -37,6 +46,9 @@ So $\bar{3}$ is $S(S(S(0)))$. In $\mathfrak{N}$ the value of $\bar{n}$ is $n$, b
 | Q6 | $x \cdot 0 = 0$ |
 | Q7 | $x \cdot S(y) = x \cdot y + x$ |
 | Q8 | $x < y \leftrightarrow \exists z \, (x + S(z) = y)$ |
+:::
+
+::: lean def:pa-robinson
 :::
 
 The axioms Q1 to Q7 are the ones of R. M. Robinson. Q8 defines the order from the sum, since our language has the symbol $<$. Each axiom is true in $\mathfrak{N}$. Q4 to Q7 are the recursive definitions of the sum and the product from F1, Chapter 7.
@@ -91,6 +103,9 @@ $$ \forall y_1 \cdots \forall y_m \, \Bigl( \bigl( \varphi(0, \bar{y}) \wedge \f
 where $\bar{y}$ stands for $y_1, \dots, y_m$. The **induction schema** is the set of the sentences $\mathrm{I}_\varphi$ for all formulas $\varphi$.
 :::
 
+::: lean def:pa-induction-schema
+:::
+
 A set of axioms of one shape, with one axiom for each formula, is an **axiom schema**. The induction schema is infinite, but a program can list its members, and can decide whether a given sentence is one of them. @fig:pa-induction-schema lists the first members. The variables $y_j$ are the parameters. In a model $\mathfrak{M}$, the axiom $\mathrm{I}_\varphi$ says that each set defined by $\varphi$ with parameters from $M$ is all of $M$, if it contains $0$ and is closed under $S$.
 
 ::: figure fig:pa-induction-schema {fig=f2-pa-induction-schema width=0.95}
@@ -99,6 +114,9 @@ The induction schema as a column of axioms, one for each formula $\varphi$. Each
 
 ::: definition def:pa-peano-arithmetic (Peano arithmetic)
 **Peano arithmetic** $\mathsf{PA}$ is the set of sentences that consists of the axioms of $\mathsf{Q}$ and the induction schema.
+:::
+
+::: lean def:pa-peano-arithmetic
 :::
 
 Each axiom of $\mathsf{PA}$ is true in $\mathfrak{N}$: each $\mathrm{I}_\varphi$ holds because $\mathbb{N}$ satisfies induction for all subsets. So $\mathfrak{N} \models \mathsf{PA}$, and $\mathsf{PA}$ is consistent (@cor:fnd-consistent-if-model). As in Chapter 9, $\operatorname{Cn}(\mathsf{PA})$ is the set of sentences that $\mathsf{PA}$ derives. It is contained in $\operatorname{Th}(\mathfrak{N})$. Chapter 11 shows that the two sets differ.

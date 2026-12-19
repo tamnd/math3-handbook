@@ -1,7 +1,7 @@
 ---
 title: Ngôn ngữ và hạng thức
 source: content/F2-logic/05-first-order-languages/02-fol-terms.md
-source_hash: "d8912148"
+source_hash: "f1b9933e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Một **ngôn ngữ bậc nhất** $\mathcal{L}$ là một tập các ký hiệu
 3. các ký hiệu quan hệ, mỗi ký hiệu có một số tự nhiên $n \geq 1$, là số ngôi của nó.
 
 Một **ký hiệu hằng**, một **ký hiệu hàm** và một **ký hiệu quan hệ** là các ký hiệu thuộc ba loại này. Một ký hiệu hàm hay quan hệ có số ngôi $n$ là ký hiệu $n$ ngôi; với số ngôi $1$ hay $2$ nó là ký hiệu một ngôi hay hai ngôi.
+:::
+
+::: lean def:fol-language
 :::
 
 Ta viết $x$, $y$, $z$, $u$ và $w$ cho các biến, như ta đã viết $p$, $q$ và $r$ cho các biến mệnh đề. Mỗi biến là một ký hiệu. Một ký hiệu hằng sẽ gọi tên một đối tượng, một ký hiệu hàm $n$ ngôi gọi tên một phép toán có $n$ đầu vào, và một ký hiệu quan hệ $n$ ngôi gọi tên một quan hệ giữa $n$ đối tượng. Nhưng bản thân ngôn ngữ không cho nghĩa nào. Nó là một danh sách các ký hiệu cùng số ngôi của chúng, và @sec:fol-structures thêm nghĩa vào.
@@ -54,6 +57,9 @@ Cho $\mathcal{L}$ là một ngôn ngữ. Một *dãy cấu tạo hạng thức* 
 2. $f \tau_{i_1} \tau_{i_2} \cdots \tau_{i_n}$ với một ký hiệu hàm $n$ ngôi $f$ của $\mathcal{L}$ và các chỉ số $i_1, \dots, i_n < k$.
 
 Một **hạng thức** của $\mathcal{L}$ là xâu cuối cùng của một dãy cấu tạo hạng thức nào đó.
+:::
+
+::: lean def:fol-term
 :::
 
 Như với công thức, mỗi xâu trong một dãy cấu tạo hạng thức là một hạng thức. Mỗi hạng thức là một biến, một ký hiệu hằng, hoặc $f t_1 \cdots t_n$ với một $f$ có $n$ ngôi và các hạng thức ngắn hơn $t_1, \dots, t_n$. Ngược lại, các xâu này là hạng thức. Vậy tập các hạng thức là tập xâu nhỏ nhất chứa các biến và các ký hiệu hằng và đóng với các ký hiệu hàm. Một hạng thức không có biến là một *hạng thức đóng*.
@@ -94,6 +100,9 @@ Mỗi hạng thức $t$ có đúng một trong các dạng: một biến, một 
 
 ::: proof
 Ký hiệu đầu tiên của $t$ quyết định dạng, và trong trường hợp cuối nó là $f$. Giả sử $f t_1 \cdots t_n = f u_1 \cdots u_n$ với các hạng thức $t_i$ và $u_i$. Bỏ $f$ đi: các xâu $t_1 \cdots t_n$ và $u_1 \cdots u_n$ bằng nhau. Khi đó một trong hai hạng thức $t_1$ và $u_1$ là một đoạn đầu của hạng thức kia, nên $t_1 = u_1$ theo @cor:fol-term-no-prefix. Bỏ $t_1$ khỏi cả hai xâu và lặp lại lập luận cho $t_2$ và $u_2$, cứ thế cho tới $t_n = u_n$.
+:::
+
+::: lean thm:fol-unique-readability
 :::
 
 Vậy mỗi hạng thức có một cây cấu tạo, như mỗi công thức mệnh đề có một cây theo @cor:plf-unique-tree. Các lá là các biến và các ký hiệu hằng, và mỗi nút trong là một ký hiệu hàm với một nút con cho mỗi đối số. @fig:fol-term-tree cho thấy cây của hạng thức trong @ex:fol-term.

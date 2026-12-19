@@ -25,6 +25,9 @@ Let $\mathcal{X}$ be a set of subsets of $I$ such that each intersection $X_1 \c
 Let $G$ be the set of the subsets $Y$ of $I$ such that $Y = I$ or $Y \supseteq X_1 \cap \dots \cap X_k$ for some $k \geq 1$ and $X_1, \dots, X_k \in \mathcal{X}$. Then $G$ is a filter of $\mathcal{P}(I)$: it contains $I$, it is closed under supersets, and if $Y \supseteq X_1 \cap \dots \cap X_k$ and $Y' \supseteq X'_1 \cap \dots \cap X'_l$, then $Y \cap Y'$ contains the intersection of all the $X_j$ and $X'_j$. It is proper, since each such intersection is nonempty. By the ultrafilter lemma (@thm:bool-ultrafilter-lemma), $G$ is contained in an ultrafilter $U$, and $\mathcal{X} \subseteq G \subseteq U$.
 :::
 
+::: lean lem:lsk-fip
+:::
+
 ## The ultraproduct of structures
 
 Let $(\mathfrak{A}_i)_{i \in I}$ be a family of $\mathcal{L}$-structures with universes $A_i$. The *product* $\prod_{i \in I} A_i$ is the set of the functions $a$ on $I$ with $a(i) \in A_i$ for each $i$. Think of $I$ as a set of columns, with $\mathfrak{A}_i$ in column $i$; an element $a$ of the product picks one element $a(i)$ in each column. For a formula $\varphi(x_1, \dots, x_n)$ and $a_1, \dots, a_n$ in the product, let
@@ -39,6 +42,9 @@ Let $U$ be an ultrafilter on $I$. For $a, b \in \prod_{i \in I} A_i$ let $a \sim
 3. $([a_1], \dots, [a_n]) \in R^{\mathfrak{A}}$ when $\| R(x_1, \dots, x_n)[a_1, \dots, a_n] \| \in U$.
 
 When all $\mathfrak{A}_i$ are one structure $\mathfrak{B}$, the ultraproduct is the *ultrapower* $\mathfrak{B}^I / U$.
+:::
+
+::: lean def:lsk-ultraproduct
 :::
 
 The relation $\sim_U$ is an equivalence relation. It is reflexive since $I \in U$, and symmetric by its form. It is transitive by parts 2 and 3, since $\{i : a(i) = b(i)\} \cap \{i : b(i) = c(i)\} \subseteq \{i : a(i) = c(i)\}$. The definition does not depend on the choice of the representatives. If $a_k \sim_U a'_k$ for $k = 1, \dots, n$, then the set of the columns where $a_k(i) = a'_k(i)$ for all $k$ is an intersection of $n$ large sets, so it is large. In these columns the two sides of part 2 agree, and so do the two sides of part 3. So the two values of part 2 are equivalent, and the two sets of part 3 are both large or both not large, by part 3 of the list.
@@ -75,6 +81,9 @@ By induction on the number of connectives and quantifiers in $\varphi$.
 5. $\exists y \, \varphi(\vec{x}, y)$. Suppose that $\mathfrak{A} \models \exists y \, \varphi[[\vec{a}]]$. Then $\mathfrak{A} \models \varphi[[\vec{a}], [b]]$ for some $b$, and by the hypothesis of the induction $\| \varphi[\vec{a}, b] \| \in U$. This set is contained in $\| \exists y \, \varphi[\vec{a}] \|$, which is therefore in $U$. Conversely, let $X = \| \exists y \, \varphi[\vec{a}] \| \in U$. For each $i \in X$ choose $b(i) \in A_i$ with $\mathfrak{A}_i \models \varphi[\vec{a}(i), b(i)]$, and for $i \notin X$ let $b(i)$ be any element of $A_i$. Then $X \subseteq \| \varphi[\vec{a}, b] \|$, so this set is in $U$, and by the hypothesis of the induction $\mathfrak{A} \models \varphi[[\vec{a}], [b]]$. So $\mathfrak{A} \models \exists y \, \varphi[[\vec{a}]]$.
 
 The cases $\varphi \to \psi$, $\varphi \leftrightarrow \psi$ and $\forall y \, \varphi$ are similar, and @exr:lsk-los-forall asks for them. The last sentence of the theorem is the case $n = 0$.
+:::
+
+::: lean thm:lsk-los
 :::
 
 @fig:lsk-los-step shows case 5. It is the only place in the proof that makes choices: one witness in each column, which is a use of the axiom of choice.

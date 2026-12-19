@@ -1,7 +1,7 @@
 ---
 title: Bài toán thỏa được
 source: content/F2-logic/02-boolean-algebras-sat/07-bool-sat.md
-source_hash: "47c8a838"
+source_hash: "1c5c14bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Giờ ta chuyển từ cấu trúc sang tính toán. Nhiều câu hỏi của lo
 **Bài toán thỏa được**, viết tắt SAT, hỏi: cho một tập hữu hạn $S$ các mệnh đề tuyển, có phép gán chân trị nào thỏa mọi mệnh đề tuyển của $S$ không?
 :::
 
+::: lean def:bool-sat
+:::
+
 Bảng chân trị trả lời câu hỏi này trong thời gian cỡ $2^n \ell$, với $n$ biến và tổng độ dài $\ell$. Chưa biết thuật toán nào trả lời nó trong thời gian bị chặn bởi một đa thức theo $\ell$. Mục này xét một lớp đầu vào có một thuật toán nhanh, và một cách quy mỗi công thức về SAT mà không bị bùng nổ như ở @prop:bool-cnf-blowup.
 
 ## Công thức Horn
 
 ::: definition def:bool-horn (Công thức Horn)
 Một **công thức Horn** là một CNF trong đó mỗi mệnh đề tuyển có tối đa một literal dương.
+:::
+
+::: lean def:bool-horn
 :::
 
 Một mệnh đề tuyển Horn đọc như một quy tắc. Mệnh đề tuyển $\neg p_1 \vee \dots \vee \neg p_k \vee q$ tương đương với $p_1 \wedge \dots \wedge p_k \to q$: nếu tất cả $p_1, \dots, p_k$ đều đúng thì $q$ đúng. Với $k = 0$ nó là sự kiện $q$. Một mệnh đề tuyển không có literal dương, $\neg p_1 \vee \dots \vee \neg p_k$, nói rằng $p_1, \dots, p_k$ không đồng thời đúng; gọi nó là một mục tiêu. Thuật toán đánh dấu các biến mà mọi phép gán thỏa công thức đều phải làm cho đúng.

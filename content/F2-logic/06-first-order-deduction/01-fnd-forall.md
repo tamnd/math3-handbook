@@ -14,12 +14,18 @@ $$ \dfrac{\forall x \, \varphi}{\varphi[t/x]}\ {\forall}\mathrm{E} \qquad \dfrac
 Neither rule discharges an assumption.
 :::
 
+::: lean def:fnd-forall-rules
+:::
+
 The rule ${\forall}\mathrm{E}$ is the first part of @cor:fol-instance read as a rule. Its condition is needed. In the language $\{<\}$, the term $y$ is not substitutable for $x$ in $\exists y \, (x < y)$, and the formula $(\exists y \, (x < y))[y/x]$ of a careless replacement would be $\exists y \, (y < y)$. From the true sentence $\forall x \, \exists y \, (x < y)$ about the natural numbers we would then infer the false $\exists y \, (y < y)$. To use ${\forall}\mathrm{E}$ with such a term, first rename the bound variable: $\forall x \, \exists z \, (x < z)$ is derivable from $\forall x \, \exists y \, (x < y)$ (@prop:fnd-renaming), and $y$ is substitutable for $x$ in it.
 
 The rule ${\forall}\mathrm{I}$ needs a condition of a new kind, a condition on the whole derivation above the step.
 
 ::: definition def:fnd-eigenvariable (Eigenvariable condition)
 In a step of ${\forall}\mathrm{I}$ from $\varphi$ to $\forall x \, \varphi$, the variable $x$ is the *eigenvariable* of the step. The **eigenvariable condition** of the step says that $x$ is not free in any open assumption of the derivation of $\varphi$. The rule ${\exists}\mathrm{E}$ of @sec:fnd-exists has a condition of the same kind, also called the eigenvariable condition.
+:::
+
+::: lean def:fnd-eigenvariable
 :::
 
 The condition is the formal form of "arbitrary". An open assumption in which $x$ is free says something about $x$, so $x$ is not arbitrary while the assumption is in force. The condition looks only at the assumptions that are open in the derivation of the premise. An assumption that a rule above the step discharges does not count, and an assumption that a rule below the step discharges does count.

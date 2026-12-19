@@ -1,7 +1,7 @@
 ---
 title: Một ứng dụng, định lý Ax-Grothendieck
 source: content/F2-logic/09-definability-theories/07-dfn-ax-grothendieck.md
-source_hash: "b59d368c"
+source_hash: "6301c7ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mục này dùng tính đầy đủ của $\mathrm{ACF}_p$ và tính compact đ�
 
 ::: proposition prop:dfn-ax-grothendieck (Ax-Grothendieck)
 Mỗi ánh xạ đa thức đơn ánh $f \colon \mathbb{C}^n \to \mathbb{C}^n$ là toàn ánh.
+:::
+
+::: lean prop:dfn-ax-grothendieck
 :::
 
 Chứng minh đi qua các trường hữu hạn, như @fig:dfn-ax-grothendieck cho thấy. Với một tập hữu hạn, khẳng định chính là nguyên lý chuồng bồ câu. Bao đóng đại số của $\mathbb{F}_p$ là một hợp của các trường hữu hạn, nên khẳng định đúng ở đó. Tính đầy đủ mang nó tới mọi mô hình của $\mathrm{ACF}_p$, và tính compact mang nó từ các $p$ lớn tới đặc số $0$.
@@ -67,6 +70,9 @@ Từ (2) tới (3). Tập $F \cup \{\alpha_n : n \geq 1\} \cup \{\neg \chi_n : n
 Từ (3) tới (4) không có gì phải chứng minh.
 
 Từ (4) tới (2). Nếu $\mathrm{ACF}_0 \not\models \sigma$, thì $\mathrm{ACF}_0 \models \neg \sigma$ theo tính đầy đủ. Theo bước từ (2) tới (3) áp dụng cho $\neg \sigma$, có $N$ với $\mathrm{ACF}_p \models \neg \sigma$ khi $p > N$. Mỗi $\mathrm{ACF}_p$ có một mô hình, nên $\mathrm{ACF}_p \not\models \sigma$ khi $p > N$. Điều này mâu thuẫn với (4).
+:::
+
+::: lean lem:dfn-lefschetz
 :::
 
 ::: proof (Chứng minh của @prop:dfn-ax-grothendieck)

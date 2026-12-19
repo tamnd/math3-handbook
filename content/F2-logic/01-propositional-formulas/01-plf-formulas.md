@@ -10,6 +10,9 @@ A formula of F1 such as $(p \wedge q) \Rightarrow \neg r$ was a pattern for stat
 The **propositional variables** are the symbols $p_0, p_1, p_2, \dots$, one for each natural number. The other symbols are the constant $\bot$, the connectives $\neg$, $\wedge$, $\vee$, $\to$ and $\leftrightarrow$, and the two parentheses $($ and $)$. A *string* is a finite sequence of symbols.
 :::
 
+::: lean def:plf-propositional-variable
+:::
+
 We also write $p$, $q$ and $r$ for propositional variables. Each variable is one symbol: $p_{12}$ is one symbol and not three. The constant $\bot$, read "falsum", stands for a fixed false statement. The connective $\to$ is the "if ... then" of F1, which F1 wrote as $\Rightarrow$; the reason for the new arrow comes below. A string has a length, the number of its symbols, and two strings are equal when they have the same length and the same symbol at each place. The string $\sigma\tau$ is $\sigma$ followed by $\tau$, and $\sigma$ is an *initial segment* of $\sigma\tau$; it is a proper initial segment when $\tau$ is not empty.
 
 The set of variables is countable (F1, Section 10.3). Some later chapters need more variables, and every result of this chapter holds for any set of variables, with the same proofs.
@@ -28,6 +31,9 @@ A *construction sequence* is a finite sequence of strings $\sigma_1, \dots, \sig
 A string is a **propositional formula**, or a formula, when it is the last string of some construction sequence. The formulas of form 1 are *atomic*.
 :::
 
+::: lean def:plf-formula
+:::
+
 The binary connectives come with a pair of parentheses, and $\neg$ comes with none. We write $\circ$ for any of the four binary connectives, so that form 3 is $(\sigma_i \circ \sigma_j)$.
 
 ::: example ex:plf-construction (A construction sequence)
@@ -44,6 +50,9 @@ Each formula $\varphi$ is a variable, or $\bot$, or $\neg \psi$ for a formula $\
 
 ::: proof
 Take a construction sequence that ends with $\varphi$. The last string is of form 1, 2 or 3 of @def:plf-formula. In case 2 it is $\neg \sigma_i$, and $\sigma_i$ is a formula because $\sigma_1, \dots, \sigma_i$ is a construction sequence. Case 3 is the same with two strings. The string $\neg \psi$ has one symbol more than $\psi$, and $(\psi \circ \chi)$ has three symbols more than $\psi$ and $\chi$ together.
+:::
+
+::: lean lem:plf-forms
 :::
 
 The converse holds too: a variable and $\bot$ are formulas, and if $\psi$ and $\chi$ are formulas, then so are $\neg \psi$ and $(\psi \circ \chi)$. Join a construction sequence for $\psi$ to one for $\chi$, and add the new string at the end. So the formulas are the strings that the three rules produce. In other words, the set of formulas is the smallest set of strings that contains the atomic formulas and is closed under the rules (@exr:plf-smallest-set).

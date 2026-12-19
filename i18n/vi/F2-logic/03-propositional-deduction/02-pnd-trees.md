@@ -1,7 +1,7 @@
 ---
 title: Phép suy dẫn là cây
 source: content/F2-logic/03-propositional-deduction/02-pnd-trees.md
-source_hash: "e597a3c6"
+source_hash: "63503cbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Bên trái: giả thiết $p$ có nhãn 1, và quy tắc ${\to}\mathrm{I}^1$ rú
 
 ::: definition def:pnd-derivable (Suy dẫn được)
 Cho $\Gamma$ là một tập công thức và $\varphi$ là một công thức. Khi đó $\varphi$ là **suy dẫn được** từ $\Gamma$, viết là $\Gamma \vdash \varphi$, nếu có một phép suy dẫn có kết luận $\varphi$ mà các giả thiết mở đều có công thức nằm trong $\Gamma$. Ta viết $\vdash \varphi$ khi $\Gamma$ rỗng, và $\varphi_1, \dots, \varphi_m \vdash \varphi$ thay cho $\{\varphi_1, \dots, \varphi_m\} \vdash \varphi$.
+:::
+
+::: lean def:pnd-derivable
 :::
 
 Tập $\Gamma$ có thể vô hạn, và phép suy dẫn không nhất thiết dùng hết nó. Ký hiệu $\vdash$ được đọc là “suy dẫn ra” hoặc “chứng minh”. Nó là đối ứng của $\models$ của @def:plf-consequence: $\Gamma \models \varphi$ nói về các phép gán chân trị, còn $\Gamma \vdash \varphi$ nói về các cây. Chương 4 chứng minh rằng hai quan hệ này bằng nhau.
