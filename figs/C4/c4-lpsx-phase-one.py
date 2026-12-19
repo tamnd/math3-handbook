@@ -4,8 +4,8 @@ walks on its boundary to the optimum.
 Phase one adds an artificial variable to each of the three rows of the diet problem in standard form and minimizes
 their sum from the basis of the artificials, where x = (0, 0). The program runs the two-phase method of _c4lp with
 Dantzig's rule and checks the path of (x1, x2) and of the phase-one cost: (0, 0) with 13, (0, 2) with 3,
-(6/5, 8/5) with 1/5 and (3/2, 3/2) with 0, three pivots. The first two points lie outside the region and the third is
-a corner of it. Phase two then takes one pivot from (3/2, 3/2) with cost 15/2 to (1, 2) with cost 7."""
+(6/5, 8/5) with 1/5 and (3/2, 3/2) with 0, three pivots. The first three points lie outside the region and the
+last is a corner of it. Phase two then takes one pivot from (3/2, 3/2) with cost 15/2 to (1, 2) with cost 7."""
 
 from fractions import Fraction as Fr
 
@@ -26,7 +26,7 @@ H = [[-2, -1], [-1, -1], [-1, -3], [-1, 0], [0, -1]]
 CORNERS = sorted(vertices(H, [-4, -3, -6, 0, 0])[0])
 X1, Y1 = 4.0, 4.4
 REGION = clip([(0, Y1 + 1), *CORNERS, (X1 + 1, 0), (X1 + 1, Y1 + 1)], 0, X1, 0, Y1)
-for x, y, _ in PATH1[:2]:
+for x, y, _ in PATH1[:3]:
     assert 2 * x + y < 4 or x + y < 3 or x + 3 * y < 6
 
 
@@ -36,7 +36,7 @@ def f(p):
 
 ALT = ("The diet region tinted in the first quadrant. An accent path of three arrows starts at the origin, goes up "
        "to (0, 2), then to (6/5, 8/5) and then to (3/2, 3/2); the sums of the artificial variables there are 13, "
-       "3, 1/5 and 0. The first two points lie outside the region. A black arrow then goes from (3/2, 3/2) to the "
+       "3, 1/5 and 0. The first three points lie outside the region. A black arrow then goes from (3/2, 3/2) to the "
        "optimal corner (1, 2).")
 
 

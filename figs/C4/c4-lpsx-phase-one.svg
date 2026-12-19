@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.79pt" height="175.93pt" viewBox="0 0 166.79 175.93">
 <!-- figure c4-lpsx-phase-one from figs/C4/c4-lpsx-phase-one.py, function phase_one; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-phase-one", "source": "figs/C4/c4-lpsx-phase-one.py", "function": "phase_one", "labels": [], "sha256": "4cde94090703de2aa4be9a76527c4f4eb8c460acc31b98a44039d1550cf35924", "alt": "The diet region tinted in the first quadrant. An accent path of three arrows starts at the origin, goes up to (0, 2), then to (6/5, 8/5) and then to (3/2, 3/2); the sums of the artificial variables there are 13, 3, 1/5 and 0. The first two points lie outside the region. A black arrow then goes from (3/2, 3/2) to the optimal corner (1, 2)."}</metadata>
+<metadata id="m3-figure">{"name": "c4-lpsx-phase-one", "source": "figs/C4/c4-lpsx-phase-one.py", "function": "phase_one", "labels": [], "sha256": "f7a1ba2334ab338a5e05fe5310e316c9e4f1a134a776e049e245a86428e4b771", "alt": "The diet region tinted in the first quadrant. An accent path of three arrows starts at the origin, goes up to (0, 2), then to (6/5, 8/5) and then to (3/2, 3/2); the sums of the artificial variables there are 13, 3, 1/5 and 0. The first three points lie outside the region. A black arrow then goes from (3/2, 3/2) to the optimal corner (1, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
