@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-stlc-rules.py in Vietnamese.
+'$\mathrm{var}$': '$\mathrm{var}$'
+'$x : A \text{ in } \Gamma$': '$x : A \text{ trong } \Gamma$'
+'a variable': 'một biến'
+'an abstraction': 'một phép trừu tượng hóa'
+'an application': 'một phép áp dụng'

@@ -4129,7 +4129,7 @@
 - id: simple-type
   term:
     en: simple type
-    vi: kiểu đơn
+    vi: kiểu đơn giản
   forms:
     en: [simple types]
   home: F7/02-simple-types/02-stlc-rules
@@ -4153,7 +4153,7 @@
 - id: simply-typed-lambda-calculus
   term:
     en: simply typed λ-calculus
-    vi: λ-phép tính định kiểu đơn
+    vi: phép tính λ có kiểu đơn giản
   home: F7/02-simple-types/02-stlc-rules
   prerequisites: [typing-judgement, natural-deduction]
 - id: subject-reduction
@@ -4165,7 +4165,7 @@
 - id: unifier
   term:
     en: unifier
-    vi: phép hợp nhất
+    vi: phép thế hợp nhất
   forms:
     en: [unifiers]
   home: F7/02-simple-types/04-stlc-inference
