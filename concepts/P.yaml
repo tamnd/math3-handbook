@@ -1165,7 +1165,7 @@
     en: Kullback-Leibler divergence
     vi: độ phân kỳ Kullback-Leibler
   forms:
-    en: [KL divergence, relative entropy, Kullback-Leibler divergences]
+    en: [KL divergence, Kullback-Leibler divergences]
   home: P2/04-maximum-likelihood/05-mle-consistency
   prerequisites: [expectation, density]
   mathlib: InformationTheory.klDiv
@@ -2475,3 +2475,70 @@
     en: [infinitely divisible laws, infinitely divisible distribution]
   home: P3/07-lindeberg-feller/07-lind-stable
   prerequisites: [characteristic-function, poisson-distribution]
+- id: cumulant-generating-function
+  term:
+    en: cumulant generating function
+    vi: hàm sinh tích lũy
+  forms:
+    en: [cumulant generating functions]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [moment-generating-function, convex-function]
+  mathlib: ProbabilityTheory.cgf
+- id: legendre-transform
+  term:
+    en: Legendre transform
+    vi: biến đổi Legendre
+  forms:
+    en: [Legendre transforms]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [convex-function, supremum]
+- id: rate-function
+  term:
+    en: rate function
+    vi: hàm tốc độ
+  forms:
+    en: [rate functions]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [legendre-transform, cumulant-generating-function]
+- id: exponential-tilting
+  term:
+    en: exponential tilting
+    vi: phép nghiêng mũ
+  forms:
+    en: [tilted law, tilted laws, tilted measure]
+  home: P3/08-large-deviations/04-ldev-tilting
+  prerequisites: [change-of-probability, cumulant-generating-function]
+  mathlib: MeasureTheory.Measure.tilted
+- id: large-deviation-principle
+  term:
+    en: large deviation principle
+    vi: nguyên lý độ lệch lớn
+  forms:
+    en: [large deviation principles]
+  home: P3/08-large-deviations/05-ldev-cramer
+  prerequisites: [rate-function, distribution]
+- id: cramer-theorem
+  term:
+    en: Cramér's theorem
+    vi: định lý Cramér
+  home: P3/08-large-deviations/05-ldev-cramer
+  prerequisites: [large-deviation-principle, exponential-tilting, independent-random-variables]
+- id: relative-entropy
+  term:
+    en: relative entropy
+    vi: entropy tương đối
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [radon-nikodym-derivative, expectation]
+  mathlib: InformationTheory.klDiv
+- id: method-of-types
+  term:
+    en: method of types
+    vi: phương pháp kiểu
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [relative-entropy, multinomial-coefficient]
+- id: sanov-theorem
+  term:
+    en: Sanov's theorem
+    vi: định lý Sanov
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [relative-entropy, large-deviation-principle, method-of-types]

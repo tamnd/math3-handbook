@@ -1,0 +1,11 @@
+key: cramer1938
+type: incollection
+authors: [Harald Cramér]
+title: Sur un nouveau théorème-limite de la théorie des probabilités
+booktitle: "Colloque consacré à la théorie des probabilités, Actualités scientifiques et industrielles 736"
+publisher: Hermann
+pages: 5-23
+year: 1938
+url: https://arxiv.org/abs/1802.05988
+open: true
+note: In French; the link is an English translation by Hugo Touchette. Finds the exact exponential rate of the tail of a sum of independent variables by a change of the law, and so starts the theory of large deviations.
