@@ -56,6 +56,16 @@ Input: the invariant factors $d_1 \mid d_2 \mid \dots \mid d_k$ of a finite abel
 Since $d_i$ divides $d_{i+1}$, $e_i \leq e_{i+1}$, so the output is again a chain of invariant factors. For $A = \mathbb{Z}/6 \oplus \mathbb{Z}/60$, the localizations are $\mathbb{Z}/2 \oplus \mathbb{Z}/4$ at $2$, $\mathbb{Z}/3 \oplus \mathbb{Z}/3$ at $3$, and $\mathbb{Z}/5$ at $5$. Their orders are $8$, $9$ and $5$, with product $360 = 6 \cdot 60$. In general $A \cong \bigoplus_p A_{(p)}$, by @prop:snf-crt-split applied to each invariant factor. The function `Localize` in `examples/A6/injflat` follows the algorithm, and `TestLocalize` checks this example.
 
 ```go file=examples/A6/injflat/injflat.go region=localize
+var out []int64
+for _, di := range d {
+    q := int64(1)
+    for di%p == 0 {
+        q, di = q*p, di/p
+    }
+    if q > 1 {
+        out = append(out, q)
+    }
+}
 ```
 
 ## Localization is exact

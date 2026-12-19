@@ -46,6 +46,17 @@ Input: a prime $p$, an element $x = a/p^k$ of $\mathbb{Z}(p^\infty)$, and $n \ge
 The proof of part 1 shows that $ny_0 = x$. The other solutions differ from $y_0$ by the solutions of $ny = 0$ in $\mathbb{Z}(p^\infty)$. An element of order $p^l$ has $ny = 0$ exactly when $p^l$ divides $n$, that is, when $l \leq j$. So these solutions are the $p^j$ elements of $H_j$. For $4y = 1/2$ in $\mathbb{Z}(2^\infty)$, $j = 2$ and $m = 1$, and the solutions are $1/8$, $3/8$, $5/8$ and $7/8$ (@fig:injf-divisible). For $6y = 1/4$, $j = 1$, $m = 3$ and $m' = 3$, since $9 \equiv 1 \pmod 8$. The solutions are $3/8$ and $7/8$. In $\mathbb{Q}/\mathbb{Z}$ the same equation has six solutions $(1 + 4t)/24$, $t = 0, \dots, 5$, and $3/8$ and $7/8$ are the two of them whose order is a power of $2$. The function `Divide` in `examples/A6/injflat` follows the algorithm, and the test `TestDivide` checks these solutions.
 
 ```go file=examples/A6/injflat/injflat.go region=divide
+j, m := int64(0), n
+for m%p == 0 {
+    j, m = j+1, m/p
+}
+pk, pj := power(p, k), power(p, j)
+mod := pk * pj
+y0 := inverse(m, mod) * (a % mod) % mod
+var ys []Frac
+for i := int64(0); i < pj; i++ {
+    ys = append(ys, NewFrac(y0+i*pk, mod))
+}
 ```
 
 ::: figure fig:injf-divisible {fig=a6-injf-divisible width=0.6}
