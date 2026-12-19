@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.88pt" height="194.89pt" viewBox="0 0 377.88 194.89">
 <!-- figure t4-glaw-opening from figs/T4/t4-glaw-opening.py, function opening; fig:glaw-opening -->
-<metadata id="m3-figure">{"name": "t4-glaw-opening", "source": "figs/T4/t4-glaw-opening.py", "function": "opening", "labels": ["fig:glaw-opening"], "sha256": "ecd280386be73e3245c354b47dddf874a30f1ce4aed093341a31dd03af455914", "alt": "Two panels showing the same curve, which opens to the right from a point on the x-axis. On the left, a line through P on the upper half and Q = 2P just below the axis climbs to a third point P * Q near the top right, and a dashed vertical segment joins it to P + Q = 3P near the bottom right. On the right, the tangent line at P touches the curve and meets it again just above the axis at P * P, and a dashed vertical segment joins that point to its mirror image 2P just below the axis."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-opening", "source": "figs/T4/t4-glaw-opening.py", "function": "opening", "labels": ["fig:glaw-opening"], "sha256": "359d49e27c320ed82311682bc07c466fabc18f80cb9d825a4045de1ee87d492b", "alt": "Two panels showing the same curve, which opens to the right from a point on the x-axis. On the left, a line through P on the upper half and Q = 2P just below the axis climbs to a third point P * Q near the top right, and a dashed vertical segment joins it to P + Q = 3P near the bottom right. On the right, the tangent line at P touches the curve and meets it again just above the axis at P * P, and a dashed vertical segment joins that point to its mirror image 2P just below the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,29 +164,29 @@
 <use xlink:href="#glyph-0-3" x="38.583" y="86.797"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="118.184" y="25.599"/>
+<use xlink:href="#glyph-0-2" x="119.147" y="17.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="125.532" y="25.599"/>
+<use xlink:href="#glyph-0-4" x="126.495" y="17.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="131.957" y="25.599"/>
+<use xlink:href="#glyph-0-3" x="132.921" y="17.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="96.501" y="159.916"/>
+<use xlink:href="#glyph-0-2" x="97.464" y="167.816"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="103.849" y="159.916"/>
+<use xlink:href="#glyph-0-5" x="104.812" y="167.816"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="111.645" y="159.916"/>
+<use xlink:href="#glyph-0-3" x="112.609" y="167.816"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="120.042" y="159.916"/>
+<use xlink:href="#glyph-0-6" x="121.005" y="167.816"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="128.34" y="159.916"/>
-<use xlink:href="#glyph-0-2" x="132.507" y="159.916"/>
+<use xlink:href="#glyph-0-7" x="129.303" y="167.816"/>
+<use xlink:href="#glyph-0-2" x="133.47" y="167.816"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="65.333" y="187.34"/>
@@ -264,8 +264,8 @@
 <use xlink:href="#glyph-0-2" x="237.016" y="84.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="241.633" y="103.526"/>
-<use xlink:href="#glyph-0-2" x="245.8" y="103.526"/>
+<use xlink:href="#glyph-0-8" x="233.789" y="103.214"/>
+<use xlink:href="#glyph-0-2" x="237.956" y="103.214"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="259.488" y="187.34"/>

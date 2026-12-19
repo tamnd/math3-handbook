@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.07pt" height="224.83pt" viewBox="0 0 162.07 224.83">
 <!-- figure t4-glaw-nine-points from figs/T4/t4-glaw-nine-points.py, function nine; fig:glaw-nine-points -->
-<metadata id="m3-figure">{"name": "t4-glaw-nine-points", "source": "figs/T4/t4-glaw-nine-points.py", "function": "nine", "labels": ["fig:glaw-nine-points"], "sha256": "3ff6dd1afe5b05efb38e7f413d493f9b6677a1eb76cc11878448023a6efe61c8", "alt": "A curve in one piece that opens to the right, with nine marked points: P, Q, R, P * Q, P + Q, Q * R, Q + R and X, and the point O at infinity. Three solid lines and three dashed lines pass through them. Two of the lines are vertical, one solid and one dashed, and they meet at O."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-nine-points", "source": "figs/T4/t4-glaw-nine-points.py", "function": "nine", "labels": ["fig:glaw-nine-points"], "sha256": "8d07fd93e023edf8893d463d1a3b75ffbc52cb44017fcd1e949e8e610a5436ed", "alt": "A curve in one piece that opens to the right, with nine marked points: P, Q, R, P * Q, P + Q, Q * R, Q + R and X, and the point O at infinity. Three solid lines and three dashed lines pass through them. Two of the lines are vertical, one solid and one dashed, and they meet at O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,7 +80,7 @@
 <path fill="#1f2328" d="M 65.11 161.5 C 65.11 160.57 64.36 159.82 63.43 159.82 C 62.5 159.82 61.74 160.57 61.74 161.5 C 61.74 162.43 62.5 163.18 63.43 163.18 C 64.36 163.18 65.11 162.43 65.11 161.5 Z M 65.11 161.5 "/>
 <path fill="#1f2328" d="M 20.35 136.33 C 20.35 135.4 19.6 134.64 18.67 134.64 C 17.74 134.64 16.98 135.4 16.98 136.33 C 16.98 137.26 17.74 138.02 18.67 138.02 C 19.6 138.02 20.35 137.26 20.35 136.33 Z M 20.35 136.33 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="146.395" y="208.29"/>
+<use xlink:href="#glyph-0-0" x="145.437" y="201.371"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="42.365" y="70.772"/>
@@ -125,7 +125,7 @@
 <use xlink:href="#glyph-0-2" x="81.664" y="182.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="6.858" y="139.205"/>
+<use xlink:href="#glyph-0-5" x="4.66" y="139.205"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="88.676" y="9.819"/>

@@ -68,12 +68,12 @@ def opening(a, b):
     a.helper(f(PQ), f(P3))
     a.point(f(P), "P", pos="above left")
     a.point(f(P2), "Q", pos="above left")
-    a.point(f(PQ), "P * Q", pos="left")
-    a.point(f(P3), "P + Q = 3P", pos="left")
+    a.point(f(PQ), "P * Q", pos="above left")
+    a.point(f(P3), "P + Q = 3P", pos="below left")
     a.caption = "The chord"
     b.line((0.6, float(P[1] + LT * (Fr(6, 10) - P[0]))), (5.0, float(P[1] + LT * (5 - P[0]))), color="ink", width=0.6)
     b.helper(f(PP), f(P2))
     b.point(f(P), "P", pos="above left")
     b.point(f(PP), "P * P", pos="above left")
-    b.point(f(P2), "2P", pos="below")
+    b.point(f(P2), "2P", pos=-115)
     b.caption = "The tangent"
