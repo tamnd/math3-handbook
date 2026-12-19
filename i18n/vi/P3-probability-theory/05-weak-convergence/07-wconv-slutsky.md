@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Slutsky và khoảng cách giữa các phân phối
 source: content/P3-probability-theory/05-weak-convergence/07-wconv-slutsky.md
-source_hash: "1bd70498"
+source_hash: "ec10db6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,7 +142,7 @@ Mêtric $\pi$ biến hội tụ yếu thành hội tụ trong một không gian 
 
 ## Thống kê t và phương pháp delta trong thống kê {#sec:wconv-link-p2 link=P2}
 
-Trong P2, kết quả của @thm:wconv-slutsky là [[slutsky-theorem|định lý Slutsky]], và nó được dùng để biện minh cho hầu hết các kiểm định và khoảng tin cậy mẫu lớn. Với các mẫu chuẩn, thống kê @eq:wconv-t có [[t-distribution|phân phối t]] với $n - 1$ bậc tự do. Đuôi chính xác $\mathbb{P}(|T_n| > 1.96)$ của nó bằng $0.1216$, $0.0597$ và $0.0514$ khi $n = 5$, $30$ và $200$, gần với các giá trị mô phỏng của @ex:wconv-t-statistic. Đại lượng $(n-1) s_n^2$, ứng với bình phương của mẫu số, có [[chi-squared-distribution|phân phối khi bình phương]] với $n - 1$ bậc tự do.
+Trong P2, kết quả của @thm:wconv-slutsky là [[slutsky-theorem|định lý Slutsky]], và nó được dùng để biện minh cho hầu hết các kiểm định và khoảng tin cậy mẫu lớn. Với các mẫu chuẩn, thống kê @eq:wconv-t có [[t-distribution|phân phối t]] với $n - 1$ bậc tự do. Đuôi chính xác $\mathbb{P}(|T_n| > 1.96)$ của nó bằng $0.1216$, $0.0597$ và $0.0514$ khi $n = 5$, $30$ và $200$, gần với các giá trị mô phỏng của @ex:wconv-t-statistic. Vì các $X_i$ có phân phối chuẩn tắc, bình phương đã nhân hệ số $(n-1) s_n^2$ của mẫu số có [[chi-squared-distribution|phân phối khi bình phương]] với $n - 1$ bậc tự do.
 
 [[delta-method|Phương pháp delta]] kết hợp bổ đề Slutsky với một khai triển Taylor. Nếu $\sqrt{n}(\hat\theta_n - \theta) \Rightarrow N(0, \sigma^2)$ và $g$ khả vi tại $\theta$, thì $\sqrt{n}(g(\hat\theta_n) - g(\theta)) \Rightarrow N(0, g'(\theta)^2 \sigma^2)$. Ở đây ước lượng $\hat\theta_n$ là một [[consistent-estimator|ước lượng vững]] của $\theta$, và phần dư của khai triển tiến tới $0$ theo xác suất. @exr:wconv-delta-method yêu cầu bạn chứng minh điều này.
 

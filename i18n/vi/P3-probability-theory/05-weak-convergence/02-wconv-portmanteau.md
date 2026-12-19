@@ -1,7 +1,7 @@
 ---
 title: Định lý portmanteau
 source: content/P3-probability-theory/05-weak-convergence/02-wconv-portmanteau.md
-source_hash: "70f21529"
+source_hash: "65b4fba9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,14 +22,14 @@ Các mật độ của $N(0, s^2)$ với $s = 0.5$, $0.2$ và $0.08$, bị cắt
 :::
 
 ::: example ex:wconv-point-masses (Các khối lượng điểm di chuyển)
-Cho $x_n \to x$ trong một không gian mêtric. Khi đó $\delta_{x_n} \Rightarrow \delta_x$, vì $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ với mỗi hàm liên tục $f$. Lấy $x_n = 1/n$ và $x = 0$ trên đường thẳng, và tập $A = (0, 1]$. Khi đó $\delta_{1/n}(A) = 1$ với mỗi $n$, nhưng $\delta_0(A) = 0$. Biên của $A$ là $\{0, 1\}$, và giới hạn đặt toàn bộ khối lượng của nó lên biên này.
+Cho $x_n \to x$ trong một không gian mêtric. Khi đó $\delta_{x_n} \Rightarrow \delta_x$, vì $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ với mỗi hàm liên tục bị chặn $f$. Lấy $x_n = 1/n$ và $x = 0$ trên đường thẳng, và tập $A = (0, 1]$. Khi đó $\delta_{1/n}(A) = 1$ với mỗi $n$, nhưng $\delta_0(A) = 0$. Biên của $A$ là $\{0, 1\}$, và giới hạn đặt toàn bộ khối lượng của nó lên biên này.
 :::
 
 ::: figure fig:wconv-boundary {fig=p3-wconv-boundary width=1.0 panels=2}
 (a) Các nguyên tử $1/n$ của các phân phối $\delta_{1/n}$, tập $A = (0, 1]$, mở tại $0$, và nguyên tử của giới hạn $\delta_0$ tại điểm biên $0$. (b) Các giá trị $\delta_{1/n}(A) = 1$ (tô đặc), không hội tụ đến $\delta_0(A) = 0$ (nét đứt), và các giá trị $f(1/n)$ của hàm liên tục $f(x) = \max(0, 1 - 2x)$ (rỗng), hội tụ đến $f(0) = 1$.
 :::
 
-Trong cả hai ví dụ, rắc rối nằm trên biên của tập. Khối lượng của giới hạn trên một tập đóng chỉ có thể lớn hơn giới hạn của các khối lượng, và trên một tập mở nó chỉ có thể nhỏ hơn. Những tập mà giới hạn không đặt khối lượng nào lên biên thì hành xử tốt.
+Trong cả hai ví dụ, rắc rối nằm trên biên của tập. Trên một tập đóng, khối lượng của giới hạn không nhỏ hơn giới hạn của các khối lượng, còn trên một tập mở thì nó không lớn hơn. Những tập mà giới hạn không đặt khối lượng nào lên biên thì hành xử tốt.
 
 ::: definition def:wconv-continuity-set (Tập liên tục)
 Cho $\mu$ là một phân phối trên một không gian mêtric $S$. Một tập Borel $A \subseteq S$ là một **tập liên tục** của $\mu$ nếu biên $\partial A = \overline{A} \setminus A^\circ$ của nó thỏa mãn $\mu(\partial A) = 0$.

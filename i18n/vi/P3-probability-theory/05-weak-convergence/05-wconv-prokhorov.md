@@ -1,7 +1,7 @@
 ---
 title: Tính chặt và định lý Prokhorov
 source: content/P3-probability-theory/05-weak-convergence/05-wconv-prokhorov.md
-source_hash: "756d17b9"
+source_hash: "64ab8304"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,11 +72,11 @@ $$ \mu(A) = \lim_m \hat\mu\big(\iota(A \cap K_m)\big) = \hat\mu\big(\iota(A \cap
 $$ \limsup_k \mu_{n_k}(F) \le \frac1m + \limsup_k \mu_{n_k}(F \cap K_m) \le \frac1m + \hat\mu\big(\iota(F \cap K_m)\big) \le \frac1m + \mu(F) . $$
 Cho $m \to \infty$. Theo định lý portmanteau, $\mu_{n_k} \Rightarrow \mu$.
 
-Phần 2. Cho $x_1, x_2, \ldots$ trù mật trong $S$, và với $m, k \ge 1$ đặt $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$, một tập mở. Với $m$ cố định, $G_{m,k}$ tăng tới $S$ khi $k \to \infty$. Ta khẳng định: với mỗi $m$ và $\delta > 0$ có $k$ với $\mu(G_{m,k}) > 1 - \delta$ với mọi $\mu \in \Pi$. Nếu không, có các $\mu_k \in \Pi$ với $\mu_k(G_{m,k}) \le 1 - \delta$ với mỗi $k$. Một dãy con $\mu_{k_j}$ hội tụ yếu tới một phân phối $\mu$. Với $k$ cố định và $k_j \ge k$, ta có $G_{m,k} \subseteq G_{m,k_j}$, nên theo dạng tập mở của định lý portmanteau
+Phần 2. Chọn một mêtric đầy đủ cho $S$; hội tụ yếu và tính compact chỉ phụ thuộc vào tôpô, nên ta được phép dùng mêtric này. Cho $x_1, x_2, \ldots$ trù mật trong $S$, và với $m, k \ge 1$ đặt $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$, một tập mở. Với $m$ cố định, $G_{m,k}$ tăng tới $S$ khi $k \to \infty$. Ta khẳng định: với mỗi $m$ và $\delta > 0$ có $k$ với $\mu(G_{m,k}) > 1 - \delta$ với mọi $\mu \in \Pi$. Nếu không, có các $\mu_k \in \Pi$ với $\mu_k(G_{m,k}) \le 1 - \delta$ với mỗi $k$. Một dãy con $\mu_{k_j}$ hội tụ yếu tới một phân phối $\mu$. Với $k$ cố định và $k_j \ge k$, ta có $G_{m,k} \subseteq G_{m,k_j}$, nên theo dạng tập mở của định lý portmanteau
 $$ \mu(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k_j}) \le 1 - \delta . $$
 Điều này mâu thuẫn với $\mu(G_{m,k}) \to 1$ khi $k \to \infty$.
 
-Bây giờ cho $\varepsilon > 0$. Với mỗi $m$, chọn $k_m$ với $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ với mọi $\mu \in \Pi$, và cho $K$ là bao đóng của $\bigcap_m G_{m,k_m}$. Với mỗi $m$, tập $K$ được phủ bởi $k_m$ hình cầu đóng bán kính $1/m$, nên $K$ hoàn toàn bị chặn. Chọn một mêtric đầy đủ cho $S$; hội tụ yếu và tính compact chỉ phụ thuộc vào tôpô. Khi đó $K$ đóng trong không gian đầy đủ $S$, nên nó đầy đủ, và do đó compact. Với mỗi $\mu \in \Pi$,
+Bây giờ cho $\varepsilon > 0$. Với mỗi $m$, chọn $k_m$ với $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ với mọi $\mu \in \Pi$, và cho $K$ là bao đóng của $\bigcap_m G_{m,k_m}$. Với mỗi $m$, tập $K$ được phủ bởi $k_m$ hình cầu đóng bán kính $1/m$, nên $K$ hoàn toàn bị chặn. Nó đóng trong không gian đầy đủ $S$, nên nó đầy đủ, và do đó compact. Với mỗi $\mu \in \Pi$,
 $$ \mu(S \setminus K) \le \sum_m \mu(S \setminus G_{m,k_m}) < \sum_m \varepsilon 2^{-m} = \varepsilon . $$
 :::
 
