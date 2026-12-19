@@ -1,0 +1,9 @@
+title: "Hệ Hamilton và ánh xạ bảo toàn diện tích"
+budget: 24
+concepts: [area-preserving-map, symplectic-matrix, elliptic-fixed-point, twist-map, standard-map, invariant-circle, billiard-map, caustic]
+figures: [n10-apm-opening, n10-apm-area, n10-apm-trace, n10-apm-standard, n10-apm-twist, n10-apm-birkhoff, n10-apm-ellipse, n10-apm-billiard-phase, n10-apm-stadium, n10-apm-henon-heiles]
+sources: [poincare1890, poincare1912, birkhoff1913a, birkhoff1927, kolmogorov1954, arnold1963, moser1962, moser1973, henon1964, chirikov1979, greene1979, mackay1985, mather1984, bunimovich1979, meiss1992, tabachnikov2005, arnold1989, katok1995, guckenheimer1983, mathlib2026]
+source: content/N10-dynamical-systems/12-area-preserving/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
