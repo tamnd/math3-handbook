@@ -5096,7 +5096,7 @@ symbols:
     meaning: the projective line over the field K
     volume: T4
   - latex: 'O'
-    meaning: the point [0 : 1 : 0] at infinity of a Weierstrass cubic
+    meaning: 'the point [0 : 1 : 0] at infinity of a Weierstrass cubic'
     volume: T4
   - latex: 'I_{.}(., .)'
     meaning: the intersection multiplicity of the curve C and the line L at R
