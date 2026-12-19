@@ -41,7 +41,7 @@ Find the flexes of $y^2 = x^3 + 1$ over $\mathbb{C}$. Which of them are rational
 :::
 
 ::: exercise exr:cubc-node-param {level=2}
-Prove part 1 of @prop:cubc-node-cusp: the curve $y^2 = x^3 + x^2$ over a field with $2 \neq 0$ has a node at $(0, 0)$ with tangent lines $y = \pm x$ and no other singular point, and $t \mapsto (t^2 - 1, t^3 - t)$ maps $K$ onto its affine points, one to one except that $\pm 1$ both go to $(0, 0)$.
+Prove part 1 of @prop:cubc-node-cusp. The curve $y^2 = x^3 + x^2$ over a field with $2 \neq 0$ has a node at $(0, 0)$ with tangents $y = \pm x$ and no other singular point. The map $t \mapsto (t^2 - 1, t^3 - t)$ is onto its affine points, one to one except that $\pm 1$ both go to $(0, 0)$.
 :::
 
 ::: exercise exr:cubc-pq-count {level=2}

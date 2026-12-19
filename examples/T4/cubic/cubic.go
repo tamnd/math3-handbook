@@ -217,11 +217,7 @@ var (
 // region third
 
 // Third returns the third point P * Q in which the line through the affine
-// points P and Q of the curve f = 0 meets the curve; for P = Q the line is
-// the tangent at P. It restricts f to the line P + t d, where d = Q - P for
-// a chord and d = (-f_y(P), f_x(P)) for a tangent, so that g(t) = f(P + t d)
-// is a cubic with the known roots 0 and 1, or 0 twice. The sum of the three
-// roots is -c2/c3, where c2 and c3 are the coefficients of t^2 and t^3.
+// points P and Q, or the tangent at P if P = Q, meets the curve f = 0.
 func Third(f Cubic, P, Q Point) (Point, error) {
 	if P.IsInf() || Q.IsInf() {
 		return Point{}, ErrInfinite
