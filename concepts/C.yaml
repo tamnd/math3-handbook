@@ -1751,6 +1751,94 @@
     vi: tăng trưởng tạm thời
   home: C3/06-eigenvalue-perturbation/07-ept-field
   prerequisites: [spectral-radius, pseudospectrum]
+# Chapter 7 The QR algorithm
+- id: qr-algorithm
+  term:
+    en: QR algorithm
+    vi: thuật toán QR
+  forms:
+    en: [QR iteration, shifted QR algorithm]
+    vi: [lặp QR, thuật toán QR có dịch chuyển]
+  home: C3/07-qr-algorithm/01-qra-subspace
+  prerequisites: [qr-factorization, simultaneous-iteration]
+- id: hessenberg-reduction
+  term:
+    en: Hessenberg reduction
+    vi: rút gọn về dạng Hessenberg
+  forms:
+    en: [reduction to Hessenberg form]
+    vi: [đưa về dạng Hessenberg]
+  home: C3/07-qr-algorithm/02-qra-hessenberg
+  prerequisites: [hessenberg-matrix, householder-reflection]
+- id: unreduced-hessenberg
+  term:
+    en: unreduced Hessenberg matrix
+    vi: ma trận Hessenberg không rút gọn
+  forms:
+    en: [unreduced Hessenberg matrices, unreduced Hessenberg]
+    vi: [các ma trận Hessenberg không rút gọn]
+  home: C3/07-qr-algorithm/03-qra-step
+  prerequisites: [hessenberg-matrix]
+- id: implicit-q-theorem
+  term:
+    en: implicit Q theorem
+    vi: định lý Q ẩn
+  home: C3/07-qr-algorithm/03-qra-step
+  prerequisites: [unreduced-hessenberg, krylov-subspace, qr-factorization]
+- id: francis-double-shift
+  term:
+    en: Francis double shift
+    vi: dịch chuyển kép Francis
+  forms:
+    en: [double shift, Francis step, Francis double shift step]
+    vi: [dịch chuyển kép, bước Francis]
+  home: C3/07-qr-algorithm/05-qra-francis
+  prerequisites: [qr-algorithm, implicit-q-theorem]
+- id: bulge-chasing
+  term:
+    en: bulge chasing
+    vi: đuổi chỗ phình
+  forms:
+    en: [bulge, chase the bulge]
+    vi: [chỗ phình]
+  home: C3/07-qr-algorithm/05-qra-francis
+  prerequisites: [hessenberg-matrix, householder-reflection]
+- id: exceptional-shift
+  term:
+    en: exceptional shift
+    vi: dịch chuyển ngoại lệ
+  forms:
+    en: [exceptional shifts]
+    vi: [các dịch chuyển ngoại lệ]
+  home: C3/07-qr-algorithm/05-qra-francis
+  prerequisites: [qr-algorithm]
+- id: real-schur-form
+  term:
+    en: real Schur form
+    vi: dạng Schur thực
+  forms:
+    en: [real Schur decomposition, quasi-triangular]
+    vi: [phân tích Schur thực, tựa tam giác]
+  home: C3/07-qr-algorithm/06-qra-schur
+  prerequisites: [schur-form, orthogonal-matrix]
+- id: secular-equation
+  term:
+    en: secular equation
+    vi: phương trình thế kỷ
+  forms:
+    en: [secular function]
+    vi: [hàm thế kỷ]
+  home: C3/07-qr-algorithm/07-qra-symmetric
+  prerequisites: [eigenvalue, symmetric-matrix]
+- id: divide-and-conquer-eigen
+  term:
+    en: divide and conquer eigenvalue method
+    vi: phương pháp chia để trị cho trị riêng
+  forms:
+    en: [divide and conquer, Cuppen's method]
+    vi: [chia để trị, phương pháp Cuppen]
+  home: C3/07-qr-algorithm/07-qra-symmetric
+  prerequisites: [secular-equation, tridiagonal-matrix]
 # C4 Optimization
 # Chapter 1 Convex sets and separation
 - id: convex-combination
