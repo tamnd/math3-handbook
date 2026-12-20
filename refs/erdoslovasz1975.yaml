@@ -9,4 +9,4 @@ pages: 609-627
 year: 1975
 url: https://users.renyi.hu/~p_erdos/1975-34.pdf
 open: true
-note: The paper that states and proves the local lemma, in its symmetric form, and uses it for colourings of hypergraphs with two colours.
+note: The paper that states and proves the local lemma, in a symmetric form with the condition 4pd <= 1, and uses it for colourings of hypergraphs with two colours. The constant e p (d + 1) <= 1 is due to Spencer (spencer1977).
