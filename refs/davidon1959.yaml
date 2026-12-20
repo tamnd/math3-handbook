@@ -1,0 +1,11 @@
+key: davidon1959
+type: report
+authors: [William C. Davidon]
+title: Variable metric method for minimization
+publisher: Argonne National Laboratory
+address: Lemont, Illinois
+number: ANL-5990
+year: 1959
+url: https://www.osti.gov/biblio/4252678
+open: true
+note: The first quasi-Newton method. It keeps an approximation of the inverse Hessian and changes it after each step from the change of the gradient. Reprinted in SIAM Journal on Optimization 1 (1991), 1-17, doi 10.1137/0801001.

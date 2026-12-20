@@ -1,0 +1,12 @@
+key: wolfe1969
+type: article
+authors: [Philip Wolfe]
+title: Convergence conditions for ascent methods
+journal: SIAM Review
+volume: 11
+number: 2
+year: 1969
+pages: 226-235
+doi: 10.1137/1011036
+open: false
+note: States the conditions of sufficient decrease and of curvature on the step of a line search, now called the Wolfe conditions, and proves that they give convergence.

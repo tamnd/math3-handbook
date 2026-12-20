@@ -1211,6 +1211,8 @@ symbols:
         scope: C4
       - scope: F5/10-arithmetical-hierarchy
         meaning: the relations that are both Sigma_n and Pi_n
+      - scope: C4/08-newton-quasi-newton
+        meaning: the radius Delta_k of the trust region at step k
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -1565,6 +1567,8 @@ symbols:
         meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
       - scope: C3/11-gmres
         meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
+      - scope: C4/08-newton-quasi-newton
+        meaning: the quasi-Newton approximation H_k to the inverse of the Hessian matrix at step k
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2197,6 +2201,9 @@ symbols:
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
     volume: N1
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: the change y_k = \nabla f(x_{k+1}) - \nabla f(x_k) of the gradient over the step s_k
   # N2 Multivariable Calculus, Chapter 2
   - latex: 'B(\mathbf{a}, r)'
     meaning: the open ball of radius r around a point a of R^n
@@ -2816,6 +2823,8 @@ symbols:
         meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
       - scope: C3/05-singular-value-decomposition
         meaning: the symmetric matrix with the blocks 0, A, A^T and 0
+      - scope: C4/08-newton-quasi-newton
+        meaning: the Jacobian matrix J(x) of the residual map r at x in a least squares problem
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -2980,6 +2989,9 @@ symbols:
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
     volume: T1
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: the Newton decrement lambda(x) of f at x, the square root of \nabla f(x)^T \nabla^2 f(x)^{-1} \nabla f(x)
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -3983,6 +3995,8 @@ symbols:
         scope: G2/10-hyperboloid
       - meaning: a Brownian motion at the time t, as B_t
         scope: P3/13-brownian-motion
+      - scope: C4/08-newton-quasi-newton
+        meaning: the quasi-Newton approximation B_k to the Hessian matrix at step k
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -4342,6 +4356,8 @@ symbols:
     local:
       - scope: C1
         meaning: the pivot growth factor rho_n of elimination on a matrix of order n, the largest entry of all the intermediate matrices divided by the largest entry of A
+      - scope: C4/08-newton-quasi-newton
+        meaning: the ratio rho_k of the actual decrease of f to the decrease predicted by the model at step k
   - latex: 'SO(.)'
     meaning: the special orthogonal group of n \times n matrices, as SO(2)
     concept: special-orthogonal-group
@@ -4440,6 +4456,9 @@ symbols:
     meaning: the minimal polynomial of an element α over K, as m_α or m_{α, K}
     concept: element-minimal-polynomial
     volume: A5
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: the quadratic model m_k(p) of f around the point x_k
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -5220,6 +5239,9 @@ symbols:
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
     volume: C3
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: the step s_k = x_{k+1} - x_k of a quasi-Newton method
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization

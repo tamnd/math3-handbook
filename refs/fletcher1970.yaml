@@ -1,0 +1,12 @@
+key: fletcher1970
+type: article
+authors: [R. Fletcher]
+title: A new approach to variable metric algorithms
+journal: The Computer Journal
+volume: 13
+number: 3
+year: 1970
+pages: 317-322
+doi: 10.1093/comjnl/13.3.317
+open: false
+note: One of the four papers of 1970 that found the BFGS update. Fletcher derives it in a family of updates that keep the matrices positive definite.
