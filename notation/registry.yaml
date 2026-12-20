@@ -5049,6 +5049,11 @@ symbols:
     meaning: the map induced on cohomology by a smooth map F
     concept: induced-map-cohomology
     volume: G4
+  # G4 Manifolds, Chapter 11
+  - latex: '\mathcal{D}'
+    meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
+    concept: distribution-on-manifold
+    volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
     meaning: the zero function

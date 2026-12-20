@@ -4710,6 +4710,96 @@
     vi: []
   home: G4/10-de-rham/07-drc-de-rham-theorem
   prerequisites: [de-rham-cohomology, integral-of-form, orientable-manifold]
+- id: distribution-on-manifold
+  term:
+    en: distribution on a manifold
+    vi: phân bố trên đa tạp
+  forms:
+    en: [distribution, distributions, plane field, field of planes]
+    vi: [phân bố]
+  home: G4/11-frobenius/01-frb-plane-fields
+  prerequisites: [tangent-bundle, vector-bundle, vector-field-on-manifold]
+- id: integral-manifold
+  term:
+    en: integral manifold
+    vi: đa tạp tích phân
+  forms:
+    en: [integral manifolds, integral surface, integral surfaces]
+    vi: [các đa tạp tích phân, mặt tích phân]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, immersed-submanifold]
+- id: involutive-distribution
+  term:
+    en: involutive
+    vi: đối hợp
+  forms:
+    en: [involutive distribution, involutivity]
+    vi: [phân bố đối hợp, tính đối hợp]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
+- id: integrable-distribution
+  term:
+    en: integrable distribution
+    vi: phân bố khả tích
+  forms:
+    en: [integrable]
+    vi: [khả tích]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, integral-manifold]
+- id: contact-structure
+  term:
+    en: contact structure
+    vi: cấu trúc tiếp xúc
+  forms:
+    en: [contact form, contact forms, contact structures]
+    vi: [dạng tiếp xúc]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, exterior-derivative-on-manifold]
+- id: frobenius-theorem
+  term:
+    en: Frobenius theorem
+    vi: định lý Frobenius
+  forms:
+    en: [theorem of Frobenius, Frobenius's theorem]
+    vi: []
+  home: G4/11-frobenius/03-frb-frobenius
+  prerequisites: [involutive-distribution, integrable-distribution, flow-box]
+- id: foliation
+  term:
+    en: foliation
+    vi: phân lá
+  forms:
+    en: [foliations]
+    vi: [các phân lá]
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [frobenius-theorem, immersed-submanifold]
+- id: leaf-of-foliation
+  term:
+    en: leaf of a foliation
+    vi: lá của phân lá
+  forms:
+    en: [leaf, leaves]
+    vi: [lá]
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [foliation, integral-manifold]
+- id: reeb-foliation
+  term:
+    en: Reeb foliation
+    vi: phân lá Reeb
+  forms:
+    en: []
+    vi: []
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [foliation, leaf-of-foliation]
+- id: chow-theorem
+  term:
+    en: Chow's theorem
+    vi: định lý Chow
+  forms:
+    en: [Chow-Rashevsky theorem]
+    vi: [định lý Chow-Rashevsky]
+  home: G4/11-frobenius/06-frb-holonomy
+  prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
 
 # G5 Algebraic Topology, Chapter 1: Homotopy and homotopy equivalence.
 - id: homotopy-rel

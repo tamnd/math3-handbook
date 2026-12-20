@@ -1,0 +1,5 @@
+title: Distributions and the Frobenius theorem
+budget: 28
+concepts: [distribution-on-manifold, integral-manifold, involutive-distribution, integrable-distribution, frobenius-theorem, foliation, leaf-of-foliation, reeb-foliation, contact-structure, chow-theorem]
+figures: [g4-frb-opening, g4-frb-contact, g4-frb-bracket-gap, g4-frb-flat-chart, g4-frb-spheres, g4-frb-reeb, g4-frb-total-equation, g4-frb-parking]
+sources: [deahna1840, clebsch1866, frobenius1877, chow1939, rashevsky1938, cartan1945, reeb1952, hawkins2005, lee2013, arnold1989, mathlib2026]
