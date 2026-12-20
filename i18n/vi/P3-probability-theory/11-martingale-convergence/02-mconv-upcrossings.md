@@ -1,7 +1,7 @@
 ---
 title: Các lần vượt lên
 source: content/P3-probability-theory/11-martingale-convergence/02-mconv-upcrossings.md
-source_hash: "01cba74f"
+source_hash: "41c40caf"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,11 @@ Quá trình $1 - H$ khả đoán với giá trị trong $\{0, 1\}$, nên $((1 - 
 $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . \qquad \square $$
 :::
 
-Đây là **bất đẳng thức lần vượt lên**. Cận chỉ phụ thuộc vào điểm cuối $X_n$. Với bước ngẫu nhiên công bằng, $a = 0$ và $b = 2$, cận tại $n = 100$ là $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, từ giá trị $7.9589$ của Chương 10. Hàm Go `WalkUpcrossings` chạy $200\,000$ bước ngẫu nhiên với hạt giống $4$ và tìm được trung bình $1.9875$. Ở đây cận là một đẳng thức. Bước ngẫu nhiên di chuyển theo các bước bằng $1$, nên nó không bao giờ nhảy qua $a$ hay $b$, và tại một thời điểm chẵn, một giao dịch đang mở kết thúc tại một điểm $\le 0$. Với $[-2, 2]$, trung bình là $0.7445$ so với cận $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$.
+Đây là **bất đẳng thức lần vượt lên**. Cận chỉ phụ thuộc vào điểm cuối $X_n$. Với bước ngẫu nhiên công bằng, $a = 0$ và $b = 2$, cận tại $n = 100$ là $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, từ giá trị $7.9589$ của Chương 10. Hàm Go `WalkUpcrossings` chạy $200\,000$ bước ngẫu nhiên với hạt giống $4$ và tìm được trung bình $1.9875$. Ở đây cận là một đẳng thức. Bước ngẫu nhiên di chuyển theo các bước bằng $1$, nên nó không bao giờ nhảy qua $a$ hay $b$, và tại một thời điểm chẵn, một giao dịch đang mở kết thúc tại một điểm $\le 0$. Với $[-2, 2]$, trung bình là $0.7445$ so với cận $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$. @fig:mconv-strategy cho thấy cả hai vế của chứng minh trên $10\,000$ bước ngẫu nhiên: lợi nhuận của chiến lược có trung bình $0$, và trung bình số lần vượt lên luôn nằm dưới cận tại mỗi $n$.
+
+::: figure fig:mconv-strategy {fig=p3-mconv-strategy width=1.0 panels=2}
+Chiến lược của @fig:mconv-upcrossings trên $10\,000$ bước ngẫu nhiên công bằng gồm $200$ bước, từ hạt giống numpy $11$, với $a = -2$ và $b = 2$. (a) Lợi nhuận cuối $(H \cdot X)_{200}$, với trung bình $0.02$ vẽ nét đứt. Mỗi lần vượt lên cộng thêm $4$, còn một giao dịch đang mở có thể lỗ nhiều hơn thế rất nhiều. (b) Trung bình của $U_n[-2, 2]$ sau mỗi $10$ bước (các chấm) và cận $\frac14 \big(\mathbb{E}[(S_n + 2)^+] - 2\big)$ (đường cong). Tại $n = 200$, chúng là $1.1509$ và $1.1728$.
+:::
 
 ::: check chk:mconv-upcrossings
 1. Đếm các lần vượt lên khoảng $[0, 1]$ của dãy $0, 2, -1, 1, 1, 0, 3, 1$.

@@ -1,7 +1,7 @@
 ---
 title: Bình Pólya
 source: content/P3-probability-theory/11-martingale-convergence/01-mconv-polya.md
-source_hash: "bf8f9e72"
+source_hash: "b483c1ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,11 @@ func BetaBinomial(r, b, n, k int) float64 {
 ```
 :::
 
-Phép thử Go kiểm tra rằng @eq:mconv-beta-binomial có tổng bằng $1$ và là phân phối đều khi $r = b = 1$. Hàm `PolyaLimits` chạy $10^5$ bình, mỗi bình $1000$ lần rút. Với hạt giống $2$ và $r = b = 1$, khoảng cách Kolmogorov giữa phân phối của $M_{1000}$ và phân phối đều là $0.00292$. Với hạt giống $3$, $r = 1$ và $b = 2$, khoảng cách tới phân phối có mật độ $2(1 - x)$ là $0.00261$.
+Phép thử Go kiểm tra rằng @eq:mconv-beta-binomial có tổng bằng $1$ và là phân phối đều khi $r = b = 1$. Hàm `PolyaLimits` chạy $10^5$ bình, mỗi bình $1000$ lần rút. Với hạt giống $2$ và $r = b = 1$, khoảng cách Kolmogorov giữa phân phối của $M_{1000}$ và phân phối đều là $0.00292$. Với hạt giống $3$, $r = 1$ và $b = 2$, khoảng cách tới phân phối có mật độ $2(1 - x)$ là $0.00261$. @fig:mconv-polya-limit cho thấy phân phối với $r = 1$, $b = 2$ trên một lần chạy nhỏ hơn, và phân phối với $r = 2$, $b = 3$.
+
+::: figure fig:mconv-polya-limit {fig=p3-mconv-polya-limit width=1.0 panels=2}
+Tỉ lệ $M_{1000}$ của bi đỏ trong $10\,000$ bình từ hạt giống numpy $2$, dưới dạng biểu đồ tần suất cùng với mật độ beta $\beta_{r,b}$. (a) Từ $r = 1$ và $b = 2$, so với $2(1 - x)$; khoảng cách Kolmogorov là $0.0067$. (b) Từ $r = 2$ và $b = 3$, so với $12 x (1 - x)^2$; khoảng cách là $0.0080$.
+:::
 
 ## Câu hỏi
 

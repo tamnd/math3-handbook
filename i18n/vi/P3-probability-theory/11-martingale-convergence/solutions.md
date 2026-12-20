@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P3-probability-theory/11-martingale-convergence/solutions.md
-source_hash: "ceba9515"
+source_hash: "3e450227"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:mconv-doob
 1. Không. $\mathbb{E}\lvert S_n \rvert$ tăng như $\sqrt{2n / \pi}$, nên nó không bị chặn. Bước ngẫu nhiên không hội tụ, vì mỗi bước làm nó thay đổi $1$.
-2. $(X_n)$ là một martingale không âm (@prop:mart-examples), nên nó hội tụ hầu chắc chắn theo @prop:mconv-supermartingale. Vì $\log \xi_1 \le \xi_1 - 1$, luật mạnh cho $\frac1n \log X_n \to \mathbb{E}[\log \xi_1] < 0$. Vậy $\log X_n \to -\infty$ và $X_n \to 0$.
+2. $(X_n)$ là một martingale không âm (@prop:mart-examples), nên nó hội tụ hầu chắc chắn theo @prop:mconv-supermartingale. Vì $\log x \le x - 1$, với dấu bằng chỉ tại $x = 1$, và $\xi_1$ không phải hằng số, ta có $\mathbb{E}[\log \xi_1] < \mathbb{E}[\xi_1] - 1 = 0$, trong đó giá trị $-\infty$ được cho phép. Đặt $Y_k = \max(\log \xi_k, -K)$. Các $Y_1$ giảm tới $\log \xi_1$ khi $K$ tăng và không vượt quá $\xi_1 - 1$, nên theo hội tụ đơn điệu, $\mathbb{E}[Y_1] < 0$ với $K$ đủ lớn. Luật mạnh cho $\frac1n \sum_{k \le n} Y_k \to \mathbb{E}[Y_1]$, và $\log X_n \le \sum_{k \le n} Y_k$. Vậy $\log X_n \to -\infty$ và $X_n \to 0$.
 3. Bước ngẫu nhiên chạm $1$ hầu chắc chắn, nên $X_\infty = 1$ và $\mathbb{E}[X_\infty] = 1 \ne 0$. Sự hội tụ không xảy ra trong $L^1$. Số ít các bước ngẫu nhiên chưa dừng nằm rất xa dưới $0$, và chúng giữ kỳ vọng ở mức $0$.
 :::
 
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:mconv-backward
 1. Các kết cục có $S_3 = 1$ là $100$, $010$ và $001$, mỗi kết quả có xác suất $\frac18$. $X_1 = 1$ ở một trong số đó, nên $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$.
 2. Một martingale ngược là $X_n = \mathbb{E}[X_0 \mid \mathcal{G}_n]$, đóng bởi số hạng đầu tiên của nó, nên @prop:mconv-cexp-ui áp dụng được. Một martingale xuôi không nhất thiết có một biến đóng nó, như bước ngẫu nhiên dừng tại $1$ cho thấy.
-3. Ở khẳng định rằng $(X_k, S_n)$ và $(X_1, S_n)$ có cùng phân phối. Việc đổi chỗ $X_1$ và $X_k$ không làm thay đổi phân phối của dãy chỉ khi các $X_k$ độc lập và có cùng một phân phối.
+3. Ở khẳng định rằng $(X_k, S_n)$ và $(X_1, S_n)$ có cùng phân phối. Việc đổi chỗ $X_1$ và $X_k$ không làm thay đổi phân phối của dãy khi các $X_k$ độc lập và có cùng một phân phối.
 :::
 
 ::: answer chk:mconv-likelihood

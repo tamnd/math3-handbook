@@ -1,7 +1,7 @@
 ---
 title: Định lý hội tụ Doob
 source: content/P3-probability-theory/11-martingale-convergence/03-mconv-doob.md
-source_hash: "a39a32d9"
+source_hash: "ee9e2605"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,6 @@ $W_n = Z_n / m^n$ với hai mươi quá trình phân nhánh có $p_0 = p_1 = \fr
 
 ::: check chk:mconv-doob
 1. Bước ngẫu nhiên công bằng $S_n$ có thỏa mãn điều kiện của @thm:mconv-doob không? Nó có hội tụ không?
-2. Cho $X_n = \prod_{k \le n} \xi_k$ với các $\xi_k \ge 0$ độc lập cùng phân phối, có trung bình $1$ và không phải hằng số. Chứng minh rằng $X_n$ hội tụ hầu chắc chắn, và tìm giới hạn khi $\mathbb{E}[\log \xi_1] < 0$.
+2. Cho $X_n = \prod_{k \le n} \xi_k$ với các $\xi_k \ge 0$ độc lập cùng phân phối, có trung bình $1$ và không phải hằng số. Chứng minh rằng $X_n$ hội tụ hầu chắc chắn, và chứng minh rằng giới hạn bằng $0$.
 3. Trong @prop:mconv-not-l1, vì sao giới hạn không thỏa mãn $\mathbb{E}[X_\infty] = \mathbb{E}[X_0]$?
 :::
