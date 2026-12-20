@@ -34,7 +34,7 @@ vertices.
 
 ::: exercise exr:altr-short-cycles-count {level=2}
 1. Show that the mean number of copies of $K_4$ in $G(n, p)$ is $\binom{n}{4} p^6$.
-2. Show that the mean number of cycles of length $\ell$ through the vertex 1 in $G(n, p)$ is $(n - 1)_{\ell - 1} \, p^\ell / 2$.
+2. Show that the mean number of cycles of length $\ell$ through the vertex 1 in $G(n, p)$ is $(n - 1)^{\underline{\ell - 1}} \, p^\ell / 2$.
 3. Sum the answer of part 2 over all $n$ vertices, and explain why the result is $\ell$ times @eq:altr-cycles-mean.
 :::
 
