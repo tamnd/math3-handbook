@@ -1,0 +1,11 @@
+key: putnam1960
+type: article
+authors: [Hilary Putnam]
+title: An unsolvable problem in number theory
+journal: Journal of Symbolic Logic
+volume: 25
+year: 1960
+pages: 220-232
+doi: 10.2307/2964679
+open: false
+note: Observes that a Diophantine set of positive integers is the set of the positive values of a polynomial, the trick behind the polynomials for the primes.

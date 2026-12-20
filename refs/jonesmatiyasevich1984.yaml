@@ -1,0 +1,11 @@
+key: jonesmatiyasevich1984
+type: article
+authors: [James P. Jones, Yuri Matiyasevich]
+title: Register machine proof of the theorem on exponential Diophantine representation of enumerable sets
+journal: Journal of Symbolic Logic
+volume: 49
+year: 1984
+pages: 818-829
+doi: 10.2307/2274135
+open: false
+note: Writes the run of a register machine as conditions on the base 2 digits of a few numbers, with masking by binomial coefficients, which gives a short proof that every enumerable set is exponential Diophantine.

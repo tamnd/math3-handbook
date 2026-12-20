@@ -1,0 +1,9 @@
+key: koymanspagano2024
+type: article
+authors: [Peter Koymans, Carlo Pagano]
+title: "Hilbert's tenth problem via additive combinatorics"
+journal: arXiv preprint 2412.01768
+year: 2024
+url: https://arxiv.org/abs/2412.01768
+open: true
+note: Proves with elliptic curves and additive combinatorics that Hilbert's tenth problem has a negative answer over every infinite ring finitely generated over the integers, among them the rings of integers of all number fields.

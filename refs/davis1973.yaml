@@ -1,0 +1,11 @@
+key: davis1973
+type: article
+authors: [Martin Davis]
+title: "Hilbert's tenth problem is unsolvable"
+journal: American Mathematical Monthly
+volume: 80
+year: 1973
+pages: 233-269
+doi: 10.1080/00029890.1973.11993265
+open: false
+note: A complete exposition of the negative solution, with Pell equations in place of Fibonacci numbers, the step-down lemma and the bounded quantifier theorem. Its proof is the one formalized in Mathlib.

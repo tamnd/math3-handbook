@@ -1,0 +1,11 @@
+key: jones1976
+type: article
+authors: [James P. Jones, Daihachiro Sato, Hideo Wada, Douglas Wiens]
+title: Diophantine representation of the set of prime numbers
+journal: American Mathematical Monthly
+volume: 83
+year: 1976
+pages: 449-464
+doi: 10.1080/00029890.1976.11994142
+open: false
+note: Writes down a polynomial of degree 25 in 26 variables whose positive values are exactly the primes, as a product of k + 2 and one minus a sum of 14 squares.
