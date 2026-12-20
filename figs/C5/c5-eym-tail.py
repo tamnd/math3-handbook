@@ -3,7 +3,8 @@ Frobenius norm ||A - A_k||_F and the 2-norm ||A - A_k||_2, computed from the mat
 tails (sum_{j > k} sigma_j^2)^{1/2} and sigma_{k + 1} (curves). The program checks that they agree to 1e-9 relative,
 and the values 1355.57, 991.19, 751.79 and 477.71 of the Frobenius error and 542.25, 325.82, 226.32 and 138.58 of
 the 2-norm error at k = 1, 5, 10 and 20. At k = 13 it checks the 2-norm, Frobenius and nuclear errors 195.70,
-652.35 and 3696.86 against the tails."""
+652.35 and 3696.86 against the tails, the nuclear norm 8175.50 of A, the relative errors 0.3451, 0.4440 and
+0.4522 in the three norms, and the Ky Fan 2-norm error 373.68."""
 
 import numpy as np
 
@@ -33,6 +34,12 @@ E13 = np.linalg.svd(Xc - (U[:, :13] * s[:13]) @ Vt[:13], compute_uv=False)
 assert np.allclose([E13[0], np.sqrt((E13 ** 2).sum()), E13.sum()], [195.70, 652.35, 3696.86], atol=0.005)
 assert np.allclose([s[13], np.sqrt((s[13:] ** 2).sum()), s[13:].sum()], [195.70, 652.35, 3696.86], atol=0.005)
 assert round(s[0], 2) == 567.01 and round(np.sqrt((s[13:] ** 2).sum()) / FRO[0], 4) == 0.4440
+# The solution of the compute exercise: the nuclear norm of A, the three relative errors at k = 13, and the
+# Ky Fan 2-norm error sigma_14 + sigma_15.
+assert round(s.sum(), 2) == 8175.50
+REL13 = [s[13] / s[0], np.sqrt((s[13:] ** 2).sum() / (s ** 2).sum()), s[13:].sum() / s.sum()]
+assert [round(r, 4) for r in REL13] == [0.3451, 0.4440, 0.4522]
+assert round(s[13] + s[14], 2) == 373.68
 
 ALT = ("A plot of two falling curves against k from 0 to 40, each with dots on it. The upper curve, the Frobenius "
        "error, starts at 1469 and falls to about 200. The lower curve, the 2-norm error, starts at 567 and falls to "

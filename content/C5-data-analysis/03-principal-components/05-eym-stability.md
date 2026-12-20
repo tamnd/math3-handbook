@@ -28,7 +28,7 @@ We apply the theorem of Davis and Kahan in the form of C3 (@thm:ept-davis-kahan)
 The second claim uses Weyl's theorem, and @exr:eym-direction-stability asks for it.
 :::
 
-The bound @eq:eym-stability has the sample eigenvalue $\lambda_k(S)$ in the gap, so it can be computed from the data and $\Sigma$ alone. The second form has the true gap $g$. Under moment conditions of P2 the entries of $S - \Sigma$ are of order $1 / \sqrt n$. Then the angle is of order $1 / (g \sqrt n)$: it falls slowly with the size of the sample and fast with the gap. For a cluster of close eigenvalues the single directions are unstable, but the subspace of the whole cluster is stable when the cluster is separated from the rest.
+The bound @eq:eym-stability has the sample eigenvalue $\lambda_k(S)$ in its gap $\delta$. The second form has the true gap $g$. Under moment conditions of P2 the entries of $S - \Sigma$ are of order $1 / \sqrt n$. Then the angle is of order $1 / (g \sqrt n)$: it falls slowly with the size of the sample and fast with the gap. For a cluster of close eigenvalues the single directions are unstable, but the subspace of the whole cluster is stable when the cluster is separated from the rest.
 
 ## Simulated samples
 

@@ -10,7 +10,7 @@ The 1797 digits of @sec:eym-opening on their first two principal scores $z_1$ an
 
 The two numbers are the first two principal scores of A1 Chapter 14. This chapter takes principal components from a tool of linear algebra to a method of data analysis. It computes them by the SVD of the centred data, asks how many to keep, and proves that they give the best approximation of low rank in every unitarily invariant norm. This last result is the Eckart-Young-Mirsky theorem, the milestone of the chapter.
 
-The proof uses three steps. A unitarily invariant norm is a symmetric gauge function of the singular values, a gauge function grows with the absolute values of its entries, and Weyl's inequality compares the singular values of $A - B$ with those of $A$. The chapter then asks how far the sample directions can lie from the true ones. It also places points from a table of distances alone, and it ends with the biplot, a probabilistic model and the failure of principal components under one outlier.
+The proof uses three steps. First, a unitarily invariant norm is a symmetric gauge function of the singular values. Next, a gauge function grows with the absolute values of its entries. Last, Weyl's inequality compares the singular values of $A - B$ with those of $A$. The chapter then asks how far the sample directions can lie from the true ones. It also places points when only a table of their distances is known, and it ends with the biplot, a probabilistic model and the failure of principal components under one outlier.
 
 The programs are in `examples/C5/pca/`.
 
