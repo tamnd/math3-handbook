@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.56pt" height="169.19pt" viewBox="0 0 297.56 169.19">
-<!-- figure c5-linm-spline-fit from figs/C5/c5-linm-spline-fit.py, function spline_fit; no label -->
-<metadata id="m3-figure">{"name": "c5-linm-spline-fit", "source": "figs/C5/c5-linm-spline-fit.py", "function": "spline_fit", "labels": [], "sha256": "a1ca4c00a8fdb2435490aa1069167e29e6ff8956a45ccf61e9977e2c5c9a657e", "alt": "A scatter plot of 392 cars with horsepower from 46 to 230 across and miles per gallon from 9 to 46.6 up. Dashed vertical lines mark the knots 75, 93 and 125. The accent spline curve has a top of 35.2 miles per gallon near 55 horsepower, falls fast to 21.8 at 100 and then more slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. A dashed straight line crosses it, below the curve at both ends and above it in the middle."}</metadata>
+<!-- figure c5-linm-spline-fit from figs/C5/c5-linm-spline-fit.py, function spline_fit; fig:linm-spline-fit -->
+<metadata id="m3-figure">{"name": "c5-linm-spline-fit", "source": "figs/C5/c5-linm-spline-fit.py", "function": "spline_fit", "labels": ["fig:linm-spline-fit"], "sha256": "e4f8c280259d35bd60fe59ca9297198d2878236a6b62bb97c409ec5788a058bd", "alt": "A scatter plot of 392 cars with horsepower from 46 to 230 across and miles per gallon from 9 to 46.6 up. Dashed vertical lines mark the knots 75, 93 and 125. The accent spline curve has a top of 35.2 miles per gallon near 55 horsepower, falls fast to 21.8 at 100 and then more slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. A dashed straight line lies above the curve from 80 to 165 horsepower and below it from 47 to 80 and from 165 to 230."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
