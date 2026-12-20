@@ -94,7 +94,7 @@ Let $M$ read $\widehat{\ell}$ and then $\ell$ bits $u$, print $u$, and have no o
 :::
 
 ::: solution exr:kolm-immune
-Suppose an infinite c.e. set $A$ of incompressible strings exists. Let $B$ on $p$ set $L = \mathrm{num}(p)$, list $A$, and print the first member $x$ with $|x| > L$. Only finitely many strings have length at most $L$, so $B$ is total. Then $L < |x| \le C(x) \le \log_2(L + 1) + c_B$, which fails for large $L$. The set $\{ x : C(x) < |x| \}$ is c.e. by @prop:kolm-from-above, via $\mathrm{num}$. Its complement is infinite by @thm:kolm-incompressible and contains no infinite c.e. set, so it is simple.
+Suppose that $A$ is an infinite c.e. set of incompressible strings. Let $B$ on $p$ set $L = \mathrm{num}(p)$, list $A$, and print the first member $x$ with $|x| > L$. Then $B$ is total, and $L < |x| \le C(x) \le \log_2(L + 1) + c_B$, which fails for large $L$. The set $\{ x : C(x) < |x| \}$ is c.e. by @prop:kolm-from-above, and its complement is infinite by @thm:kolm-incompressible.
 :::
 
 ::: solution exr:kolm-partial
@@ -102,11 +102,11 @@ Suppose that $g$ is unbounded on its domain. Let $B$ on $p$ set $L = \mathrm{num
 :::
 
 ::: solution exr:kolm-kraft-converse
-Let $c_i = \sum_{j < i} 2^{-\ell_j}$, a rational computable from $i$, and let $p_i$ be the first $\ell_i$ binary digits of $c_i$. As in @prop:grd-kraft, $c_i$ is a multiple of $2^{-\ell_i}$, the intervals $[c_i, c_i + 2^{-\ell_i})$ are disjoint, and no $p_i$ is a prefix of another. The $\ell_i$ grow without bound, since the sum is finite. So $M$ on $p$ can compute $p_0, p_1, \dots$ until $\ell_i > |p|$, print $\mathrm{str}(i)$ if $p = p_i$, and run forever otherwise.
+Let $c_i = \sum_{j < i} 2^{-\ell_j}$ and let $p_i$ be the first $\ell_i$ binary digits of $c_i$. As in @prop:grd-kraft, no $p_i$ is a prefix of another. The $\ell_i$ are unbounded, since the sum is finite. So $M$ on $p$ computes $p_0, p_1, \dots$ until $\ell_i > |p|$, prints $\mathrm{str}(i)$ if $p = p_i$, and runs forever otherwise.
 :::
 
 ::: solution exr:kolm-omega-degree
-$K \le_T A$: with the $g$ of @sec:kolm-prefix, $e \in K$ exactly when $V$ halts on $\widehat{g(e)}$. Ask $A$ for the first $|\widehat{g(e)}|$ bits of $\Omega$ and use part 3 of @thm:kolm-omega-halting. $A \le_T K$: let $a$ be the first $i$ bits of $\Omega$ as a binary fraction. Since $\Omega$ is irrational, $a < \Omega < a + 2^{-i}$, so the first $i$ bits of $\Omega_{V, s}$ equal those of $\Omega$ for all large $s$. So $A$ is limit computable, and $A \le_T \emptyset'$ by @thm:ahier-limit. Last, $\emptyset' \equiv_T K$ by @prop:ahier-empty-jump.
+$K \le_T A$: with the $g$ of @sec:kolm-prefix, $e \in K$ exactly when $V$ halts on $\widehat{g(e)}$, and part 3 of @thm:kolm-omega-halting decides this from the first $|\widehat{g(e)}|$ bits of $\Omega$. $A \le_T K$: since $\Omega$ is irrational and $\Omega_{V, s}$ increases to $\Omega$, the first $i$ bits of $\Omega_{V, s}$ equal those of $\Omega$ for all large $s$. So $A$ is limit computable, and $A \le_T \emptyset' \equiv_T K$ by @thm:ahier-limit and @prop:ahier-empty-jump.
 :::
 
 ::: solution exr:kolm-kolmogorov1965
@@ -120,7 +120,7 @@ Chaitin measures a formal system by the size of a program that lists its theorem
 ::: solution exr:kolm-compute
 1. The pairs $(C_D, 8 \cdot \text{flate})$ for the pattern, $\pi$ and the flips are $(14, 72)$, $(65, 120)$, $(65, 112)$ for $n = 64$, and $(28, 112)$, $(8193, 8272)$, $(8193, 8272)$ for $n = 8192$. $D$ wins every time: its literal costs one extra bit, while `compress/flate` adds headers.
 2. Every count lies below its bound. `Count(n, 0)` is zero for $n \le 9$, by @chk:kolm-incompressible.
-3. $\Omega_{H, s}$ first reaches $3/4$ at $s = 3$ and $7/8$ at $s = 8$.
+3. $\Omega_{H, s}$ first reaches $3/4$ at $s = 3$ and $7/8$ at $s = 7$.
 :::
 
 ::: solution exr:kolm-lean

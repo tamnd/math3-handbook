@@ -2,7 +2,7 @@
 title: Uses
 ---
 
-An incompressible string has no regular feature that a program could exploit. A proof can pick such a string and show that some object built from it would give a short description. This is the *incompressibility method* [@li2019].
+A proof can pick an incompressible string and show that an object built from it would give a short description of it. This is the *incompressibility method* [@li2019].
 
 ## Infinitely many primes
 
@@ -11,9 +11,7 @@ There are infinitely many prime numbers.
 :::
 
 ::: proof
-Suppose that $p_1, \dots, p_k$ are all the primes. Each $n \ge 1$ is $p_1^{e_1} \cdots p_k^{e_k}$ with $e_i \le \log_2 n$, since $p_i \ge 2$. Let $M$ be the machine that reads $\hat{e}_1 \cdots \hat{e}_k$ and prints $\mathrm{str}(p_1^{e_1} \cdots p_k^{e_k})$. The numbers $k$ and $p_1, \dots, p_k$ are part of $M$. Each $\hat{e}_i$ has length $2 \lfloor \log_2(e_i + 1) \rfloor + 1$, so by @thm:kolm-invariance
-$$ C(\mathrm{str}(n)) \le k \bigl( 2 \log_2(\log_2 n + 1) + 1 \bigr) + c_M . $$
-Take an incompressible string $x$ of length $m \ge 1$ (@thm:kolm-incompressible), and let $n = \mathrm{num}(x)$. Then $1 \le n < 2^{m + 1}$, so $\log_2 n < m + 1$, and $m \le C(x) \le k(2 \log_2(m + 2) + 1) + c_M$. This fails for all large $m$.
+Suppose that $p_1, \dots, p_k$ are all the primes. Each $n \ge 1$ is $p_1^{e_1} \cdots p_k^{e_k}$ with $e_i \le \log_2 n$, since $p_i \ge 2$. Let $M$, which knows $k$ and the $p_i$, read $\hat{e}_1 \cdots \hat{e}_k$ and print $\mathrm{str}(p_1^{e_1} \cdots p_k^{e_k})$. Each $\hat{e}_i$ has length at most $2 \log_2(\log_2 n + 1) + 1$. Now let $x$ be incompressible of length $m \ge 1$ and $n = \mathrm{num}(x)$, so $1 \le n < 2^{m + 1}$. By @thm:kolm-invariance, $m \le C(x) \le k(2 \log_2(m + 2) + 1) + c_M$, which fails for large $m$.
 :::
 
 ## Palindromes on one tape
