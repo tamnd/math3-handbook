@@ -1198,6 +1198,8 @@ symbols:
         meaning: the height of the standard normal curve at z
       - scope: N6/13-hausdorff
         meaning: the sum of the powers r_i^s of the ratios of a family of similarities
+      - scope: C5/07-k-means
+        meaning: the k-means cost of centres M, the sum of the squared distances of the points to their nearest centres
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2179,6 +2181,8 @@ symbols:
         scope: N3
       - meaning: the distance from a point P to a line, the least distance from P to a point of the line
         scope: D11
+      - meaning: the linkage dissimilarity of two disjoint clusters A and B
+        scope: C5/07-k-means
       - meaning: the distance from a point P to a line, measured along the perpendicular
         scope: S24/05-focus-directrix
       - meaning: the distance from a point P to a line, measured along the perpendicular
@@ -2849,6 +2853,9 @@ symbols:
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
     volume: D11
+    local:
+      - scope: C5/07-k-means
+        meaning: the silhouette of the point x_i in a partition
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -3339,6 +3346,8 @@ symbols:
     local:
       - scope: C3
         meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
+      - scope: C5/07-k-means
+        meaning: the within-cluster sum of squares of a partition or of one cluster
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -3824,6 +3833,8 @@ symbols:
         meaning: the matrix W_k of the left vectors w_1, ..., w_k of the Lanczos biorthogonalization
       - scope: F5
         meaning: the domain of phi_e, the set of inputs on which P_e halts, as W_e
+      - scope: C5/07-k-means
+        meaning: the least within-cluster sum of squares over the partitions into at most k clusters
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -3972,6 +3983,9 @@ symbols:
     meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
     concept: kullback-leibler-divergence
     volume: P2
+    local:
+      - scope: C5/07-k-means
+        meaning: the distance of a point x to the nearest centre chosen so far
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5308,6 +5322,8 @@ symbols:
         meaning: the volume V_d of the unit ball in R^d
       - scope: C5/03-pca
         meaning: the p by k matrix of the first k loadings
+      - scope: C5/07-k-means
+        meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -6561,4 +6577,13 @@ symbols:
   - latex: '\varepsilon^*'
     meaning: the finite-sample breakdown point of an estimator
     concept: breakdown-point
+    volume: C5
+  # C5 Data Analysis, Chapter 7
+  - latex: '\operatorname{ARI}(., .)'
+    meaning: the adjusted Rand index of two partitions of the same points
+    concept: adjusted-rand-index
+    volume: C5
+  - latex: '\operatorname{Gap}(.)'
+    meaning: the gap statistic, the mean log W_k of uniform reference sets minus the log W_k of the data
+    concept: gap-statistic
     volume: C5
