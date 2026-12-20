@@ -86,10 +86,11 @@ def ruler(c, lo_mm=0, hi_mm=100, u=0.6, at=(0.0, 0.0), h=0.8, unit="cm", size="n
 
     rect(c, X(lo_mm) - 0.25, y0 - h, X(hi_mm) + 0.25, y0, fill=LIGHT)
     for mm in range(lo_mm, hi_mm + 1):
-        t = 0.4 if mm % 10 == 0 else (0.27 if mm % 5 == 0 else 0.16)
+        # short ticks, so that the numbers under the long ones stay inside the ruler
+        t = 0.3 if mm % 10 == 0 else (0.2 if mm % 5 == 0 else 0.12)
         c.segment((X(mm), y0), (X(mm), y0 - t), color="ink", width=0.7 if mm % 10 == 0 else 0.35)
         if mm % (10 * every) == 0:
-            c.label((X(mm), y0 - 0.42), str(mm // 10), pos="below", size=size, gap=0.5)
+            c.label((X(mm), y0 - 0.3), str(mm // 10), pos="below", size=size, gap=0.3)
     if unit:
         c.text((X(hi_mm) + 0.3, y0 - 0.5), unit, pos="right", size=size)
     return X

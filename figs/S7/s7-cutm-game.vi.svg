@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.96pt" height="78.07pt" viewBox="0 0 378.96 78.07">
 <!-- figure s7-cutm-game from figs/S7/s7-cutm-game.py, function cutm_game; fig:cutm-game -->
-<metadata id="m3-figure">{"name": "s7-cutm-game", "source": "figs/S7/s7-cutm-game.py", "function": "cutm_game", "labels": ["fig:cutm-game"], "sha256": "d034416348ef6b5953409e776fb86177b22adc8c77e1309133e01ad5437159c1", "alt": "Dot paper with four shapes, each with an area of 6 squares and its corners on dots: a rectangle 3 by 2, a parallelogram with base 3 and height 2, a triangle with base 4 and height 3, and a trapezoid with parallel sides 4 and 2 and height 2. Under them, the names Lan, Ben, Lan and Ben show who drew each one."}</metadata>
+<metadata id="m3-figure">{"name": "s7-cutm-game", "source": "figs/S7/s7-cutm-game.py", "function": "cutm_game", "labels": ["fig:cutm-game"], "sha256": "f798302382f0ad03b1e3b1a8c8dcd3a79a5fe2d9eafc3b6d3d10e4ded559c64f", "alt": "Dot paper with four shapes, each with an area of 6 squares and its corners on dots: a rectangle 3 by 2, a parallelogram with base 3 and height 2, a triangle with base 4 and height 3, and a trapezoid with parallel sides 4 and 2 and height 2. Under them, the names Lan, Ben, Lan and Ben show who drew each one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,7 +128,7 @@
 <use xlink:href="#glyph-0-2" x="143.156" y="73.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="138.912" y="44.413"/>
+<use xlink:href="#glyph-0-3" x="148.604" y="44.413"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="231.188" y="73.617"/>
@@ -144,6 +144,6 @@
 <use xlink:href="#glyph-0-2" x="337.147" y="73.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="332.903" y="44.413"/>
+<use xlink:href="#glyph-0-3" x="342.595" y="44.413"/>
 </g>
 </svg>

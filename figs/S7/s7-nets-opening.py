@@ -63,5 +63,5 @@ def nets_opening(a, b):
     a.caption = "a box of cereal"
     for name, (x0, y0, x1, y1) in NET.items():
         b.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], fill=FILL[name], width=0.9)
-        b.text(((x0 + x1) / 2, (y0 + y1) / 2), name, size="normalsize" if x1 - x0 > 6 else "small")
+        b.text(((x0 + x1) / 2, (y0 + y1) / 2), name, size="normalsize" if x1 - x0 > 6 else "footnotesize")
     b.caption = "the box opened out"

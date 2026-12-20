@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.61pt" height="145.45pt" viewBox="0 0 378.61 145.45">
 <!-- figure s7-circum-double from figs/S7/s7-circum-double.py, function circum_double; fig:circum-double -->
-<metadata id="m3-figure">{"name": "s7-circum-double", "source": "figs/S7/s7-circum-double.py", "function": "circum_double", "labels": ["fig:circum-double"], "sha256": "861b5ce196fd016fc9eccd7e63782595d8f160fe176d0e42b1c831217a95913f", "alt": "A circle 2 cm across with its circumference laid straight, 6.28 cm, and a circle 4 cm across with its circumference laid straight, 12.56 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-double", "source": "figs/S7/s7-circum-double.py", "function": "circum_double", "labels": ["fig:circum-double"], "sha256": "0aabf467ac29f98f3ce0a5001c8651ba6990a36fe6e97384f4bc4ffa567cc3f1", "alt": "A circle 2 cm across with its circumference laid straight, 6.28 cm, and a circle 4 cm across with its circumference laid straight, 12.56 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

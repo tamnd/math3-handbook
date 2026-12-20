@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.63pt" height="108.7pt" viewBox="0 0 370.63 108.7">
 <!-- figure s7-circum-three-diameters from figs/S7/s7-circum-three-diameters.py, function circum_three; fig:circum-three-diameters -->
-<metadata id="m3-figure">{"name": "s7-circum-three-diameters", "source": "figs/S7/s7-circum-three-diameters.py", "function": "circum_three", "labels": ["fig:circum-three-diameters"], "sha256": "418006b9c141a47eaa2f76830cc53434fdc40b424acfbf9b5d65ba7882b69f71", "alt": "(a) A circle with its diameter d. (b) The circumference laid straight, and under it three diameters end to end with a small piece left over."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-three-diameters", "source": "figs/S7/s7-circum-three-diameters.py", "function": "circum_three", "labels": ["fig:circum-three-diameters"], "sha256": "26c1447747eb7408962ed93b11f0f269dd2073d302a54b32a990223fbffa4b87", "alt": "(a) A circle with its diameter d. (b) The circumference laid straight, and under it three diameters end to end with a small piece left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

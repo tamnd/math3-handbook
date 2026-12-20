@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.28pt" height="158.35pt" viewBox="0 0 281.28 158.35">
 <!-- figure s7-circum-track from figs/S7/s7-circum-track.py, function circum_track; fig:circum-track -->
-<metadata id="m3-figure">{"name": "s7-circum-track", "source": "figs/S7/s7-circum-track.py", "function": "circum_track", "labels": ["fig:circum-track"], "sha256": "3f9b68f3727da328f882e4a9e9a2ace52e45dbde225d42a5f0584effe64c7987", "alt": "A running track, with lanes drawn wider than to scale, with two straights of 85 m and a semicircle at each end. The inner line of lane 1 goes round semicircles with a diameter of 70 m. Lane 2 is outside it, and its start line is further on than the start line of lane 1."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-track", "source": "figs/S7/s7-circum-track.py", "function": "circum_track", "labels": ["fig:circum-track"], "sha256": "4494c003cf6a9ca656e5c7f864b33416d0a610c1dc65545b3bef4d8e0d5f1394", "alt": "A running track, with lanes drawn wider than to scale, with two straights of 85 m and a semicircle at each end. The inner line of lane 1 goes round semicircles with a diameter of 70 m. Lane 2 is outside it, and its start line is further on than the start line of lane 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

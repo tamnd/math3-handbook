@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.16pt" height="164.77pt" viewBox="0 0 163.16 164.77">
 <!-- figure s7-circum-window from figs/S7/s7-circum-window.py, function circum_window; fig:circum-window -->
-<metadata id="m3-figure">{"name": "s7-circum-window", "source": "figs/S7/s7-circum-window.py", "function": "circum_window", "labels": ["fig:circum-window"], "sha256": "0ad18114b42ae78647339a9c879b63785839ac99b1b8bb4cbc2c615acfc45f89", "alt": "A window: a rectangle 1 m wide and 1.5 m high with a semicircle on top. The frame goes all round it."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-window", "source": "figs/S7/s7-circum-window.py", "function": "circum_window", "labels": ["fig:circum-window"], "sha256": "2ad55766a2e1e0a86563155bedcc300d8f41d6023bd5d473c7c3d275a1a1f29e", "alt": "A window: a rectangle 1 m wide and 1.5 m high with a semicircle on top. The frame goes all round it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

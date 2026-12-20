@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.1pt" height="113.29pt" viewBox="0 0 277.1 113.29">
 <!-- figure s7-circum-opening from figs/S7/s7-circum-opening.py, function circum_opening; fig:circum-opening -->
-<metadata id="m3-figure">{"name": "s7-circum-opening", "source": "figs/S7/s7-circum-opening.py", "function": "circum_opening", "labels": ["fig:circum-opening"], "sha256": "073be65c3cc19a1ec3a0c331e3012cc75fc778f46c49f7d63fe9c59097d82303", "alt": "A bicycle wheel 50 cm across with a chalk mark at the bottom. It rolls one whole turn along the ground. The chalk mark goes up over the wheel and comes down again 157 cm further on."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-opening", "source": "figs/S7/s7-circum-opening.py", "function": "circum_opening", "labels": ["fig:circum-opening"], "sha256": "856a4ae7e551f07c0798bcbbc2b7fb62c1b59e04b676a6649252ec091a88fc8d", "alt": "A bicycle wheel 50 cm across with a chalk mark at the bottom. It rolls one whole turn along the ground. The chalk mark goes up over the wheel and comes down again 157 cm further on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

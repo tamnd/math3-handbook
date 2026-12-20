@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="105.88pt" height="100.34pt" viewBox="0 0 105.88 100.34">
 <!-- figure s7-symm-rect-diagonal from figs/S7/s7-symm-rect-diagonal.py, function symm_rect_diagonal; fig:symm-rect-diagonal -->
-<metadata id="m3-figure">{"name": "s7-symm-rect-diagonal", "source": "figs/S7/s7-symm-rect-diagonal.py", "function": "symm_rect_diagonal", "labels": ["fig:symm-rect-diagonal"], "sha256": "645d2235c4136855ae8bf778cecbfbbb0b5a36e3f840c9a672fd67922802a7c8", "alt": "A rectangle ABCD with its diagonal AC drawn as a fold line. The triangle ABC folded over AC lands on a dashed triangle whose corner B' sticks out above the top side DC."}</metadata>
+<metadata id="m3-figure">{"name": "s7-symm-rect-diagonal", "source": "figs/S7/s7-symm-rect-diagonal.py", "function": "symm_rect_diagonal", "labels": ["fig:symm-rect-diagonal"], "sha256": "f0ab4f68374256f6215da13d2575fa306d1bbd0e843a216550a4c565a7e1b668", "alt": "A rectangle ABCD with its diagonal AC drawn as a fold line. The triangle ABC folded over AC lands on a dashed triangle whose corner B' sticks out above the top side DC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -40,7 +40,7 @@
 <path fill="#1f2328" d="M 16.2 34.5 C 16.2 33.68 15.53 33.02 14.71 33.02 C 13.89 33.02 13.22 33.68 13.22 34.5 C 13.22 35.32 13.89 35.98 14.71 35.98 C 15.53 35.98 16.2 35.32 16.2 34.5 Z M 16.2 34.5 "/>
 <path fill="#1f2328" d="M 46.16 14.5 C 46.16 13.68 45.49 13.02 44.67 13.02 C 43.85 13.02 43.19 13.68 43.19 14.5 C 43.19 15.32 43.85 15.99 44.67 15.99 C 45.49 15.99 46.16 15.32 46.16 14.5 Z M 46.16 14.5 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="4.52" y="96.202"/>
+<use xlink:href="#glyph-0-0" x="17.941" y="96.202"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="95.864" y="96.093"/>

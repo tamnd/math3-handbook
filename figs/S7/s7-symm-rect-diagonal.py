@@ -25,7 +25,7 @@ def symm_rect_diagonal(c):
     c.polygon([A, B, C, D], fill=LIGHT, width=0.9)
     c.polygon([A, B2, C], fill=None, color="accent", width=0.9, dash="dashed")
     mirror(c, (-0.3, -0.2), (3.3, 2.2))
-    for p, n, pos in ((A, "A", "below left"), (B, "B", "below right"), (C, "C", "below right"), (D, "D", "left"),
+    for p, n, pos in ((A, "A", "below right"), (B, "B", "below right"), (C, "C", "below right"), (D, "D", "left"),
                       (B2, "B'", "above")):
         c.point(p, r=1.5)
         c.label(p, n, pos=pos)

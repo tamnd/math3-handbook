@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.8pt" height="82.59pt" viewBox="0 0 379.8 82.59">
 <!-- figure s7-circum-arcs from figs/S7/s7-circum-arcs.py, function circum_arcs; fig:circum-arcs -->
-<metadata id="m3-figure">{"name": "s7-circum-arcs", "source": "figs/S7/s7-circum-arcs.py", "function": "circum_arcs", "labels": ["fig:circum-arcs"], "sha256": "91b6240a945c4e6522bab4c911cb0fe638bfc389f8faff2d533c488e915382f1", "alt": "Three ways from A to B, which are 8 cm apart: one semicircle, two semicircles and four semicircles. Each way is 12.56 cm long."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-arcs", "source": "figs/S7/s7-circum-arcs.py", "function": "circum_arcs", "labels": ["fig:circum-arcs"], "sha256": "e878c5e0c4a1fff8dd62d85b9741712a70a7b576f742e6e2c57314961b9e17f0", "alt": "Three ways from A to B, which are 8 cm apart: one semicircle, two semicircles and four semicircles. Each way is 12.56 cm long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

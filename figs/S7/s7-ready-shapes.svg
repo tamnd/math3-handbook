@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="153.6pt" viewBox="0 0 377.76 153.6">
 <!-- figure s7-ready-shapes from figs/S7/s7-ready-shapes.py, function ready_shapes; fig:s7-ready-shapes -->
-<metadata id="m3-figure">{"name": "s7-ready-shapes", "source": "figs/S7/s7-ready-shapes.py", "function": "ready_shapes", "labels": ["fig:s7-ready-shapes"], "sha256": "6d1919b0799ed43d729126b107438261144265c33c174e6013a3a33528ab2800", "alt": "Six flat shapes A to F: three rectangles, one of them a turned square, two triangles and a circle. Four solids P to S: a cylinder, a cube, a cone and a sphere."}</metadata>
+<metadata id="m3-figure">{"name": "s7-ready-shapes", "source": "figs/S7/s7-ready-shapes.py", "function": "ready_shapes", "labels": ["fig:s7-ready-shapes"], "sha256": "b14a159b2626406e795fcfaf38da7c0e4ee154aa3451f4500ffe9c1d2bd0fa87", "alt": "Six flat shapes A to F: three rectangles, one of them a turned square, two triangles and a circle. Four solids P to S: a cylinder, a cube, a cone and a sphere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

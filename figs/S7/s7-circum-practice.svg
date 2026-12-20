@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.74pt" height="76.34pt" viewBox="0 0 355.74 76.34">
 <!-- figure s7-circum-practice from figs/S7/s7-circum-practice.py, function circum_practice; fig:circum-practice -->
-<metadata id="m3-figure">{"name": "s7-circum-practice", "source": "figs/S7/s7-circum-practice.py", "function": "circum_practice", "labels": ["fig:circum-practice"], "sha256": "73d4865e57cca51cbcb7adf08753c28dc691a89dd11db0a2759cdc7178f23b2b", "alt": "Four shapes. A: a rectangle 6 cm by 4 cm with a semicircle on one short side. B: a quarter circle with a radius of 10 cm. C: a square with sides of 4 cm with a semicircle cut out of the top side. D: a leaf made of two quarter circles in a square with sides of 4 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-practice", "source": "figs/S7/s7-circum-practice.py", "function": "circum_practice", "labels": ["fig:circum-practice"], "sha256": "73a9947b521562bfebb277c3650c94a4a3367787d02f78943c45efa94b94eb02", "alt": "Four shapes. A: a rectangle 6 cm by 4 cm with a semicircle on one short side. B: a quarter circle with a radius of 10 cm. C: a square with sides of 4 cm with a semicircle cut out of the top side. D: a leaf made of two quarter circles in a square with sides of 4 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

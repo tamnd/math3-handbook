@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.97pt" height="144.31pt" viewBox="0 0 296.97 144.31">
 <!-- figure s7-perim-same-twenty from figs/S7/s7-perim-same-twenty.py, function same_twenty; fig:perim-same-twenty -->
-<metadata id="m3-figure">{"name": "s7-perim-same-twenty", "source": "figs/S7/s7-perim-same-twenty.py", "function": "same_twenty", "labels": ["fig:perim-same-twenty"], "sha256": "15d9c209ca8b1809c9691b449aa67c99fea25a04b5a18ea7aaa7fbfb96681e4e", "alt": "Five rectangles on square paper, each with a perimeter of 20 centimetres: 9 by 1, 8 by 2, 7 by 3, 6 by 4 and 5 by 5. Their areas are 9, 16, 21, 24 and 25 squares."}</metadata>
+<metadata id="m3-figure">{"name": "s7-perim-same-twenty", "source": "figs/S7/s7-perim-same-twenty.py", "function": "same_twenty", "labels": ["fig:perim-same-twenty"], "sha256": "95521315eab4dba9e42f86dc77a7c3c80b106bc6a58aebf3b3cf4fb4f22f83e4", "alt": "Five rectangles on square paper, each with a perimeter of 20 centimetres: 9 by 1, 8 by 2, 7 by 3, 6 by 4 and 5 by 5. Their areas are 9, 16, 21, 24 and 25 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,8 +151,8 @@
 <use xlink:href="#glyph-0-3" x="136.313" y="53.13"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-3" x="54.528" y="53.728"/>
-<use xlink:href="#glyph-1-4" x="58.678" y="53.728"/>
+<use xlink:href="#glyph-1-3" x="61.44" y="46.788"/>
+<use xlink:href="#glyph-1-4" x="65.59" y="46.788"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="104.854" y="115.422"/>
@@ -179,8 +179,8 @@
 <use xlink:href="#glyph-0-7" x="288.628" y="32.367"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-5" x="220.669" y="33"/>
-<use xlink:href="#glyph-1-6" x="224.818" y="33"/>
+<use xlink:href="#glyph-1-5" x="227.609" y="26.06"/>
+<use xlink:href="#glyph-1-6" x="231.758" y="26.06"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="257.17" y="108.51"/>

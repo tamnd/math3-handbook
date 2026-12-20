@@ -35,7 +35,7 @@ def prot_tear(c):
     c.polygon([A, B, C], width=1.0)
     c.label(polar(A, 0.55, DA / 2), deg(DA), pos="center", size="small")
     c.label(polar(B, 0.55, 180 - DB / 2), deg(DB), pos="center", size="small")
-    c.label(polar(C, 0.45, 270 - (DA - DB) / 2), deg(DC), pos="center", size="small")
+    c.label(polar(C, 0.45, 270 + (DA - DB) / 2), deg(DC), pos="center", size="small")
     c.text((2.5, -0.5), "(a) a paper triangle", size="normalsize")
     c.segment((V[0] - 2.2, 0), (V[0] + 2.2, 0), width=0.6, color="muted")
     for name, d0, d1 in PARTS:

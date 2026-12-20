@@ -57,7 +57,7 @@ def nets_room(c):
     rect(c, CEILING, LIGHT)
     c.text((5, 11), "ceiling", size="small")
     rect(c, DOOR, "white", 0.7)
-    c.text((4, 1.5), "door", pos="left", size="footnotesize")
+    c.text((3.25, 1.5), "door", size="footnotesize")
     rect(c, WINDOW, "white", 0.7)
     c.text((8.75, 5.6), "window", size="scriptsize")
     c.text((5, 0), "5 m", pos="below", size="small")

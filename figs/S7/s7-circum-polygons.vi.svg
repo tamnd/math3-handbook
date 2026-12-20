@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.83pt" height="108.39pt" viewBox="0 0 354.83 108.39">
 <!-- figure s7-circum-polygons from figs/S7/s7-circum-polygons.py, function circum_polygons; fig:circum-polygons -->
-<metadata id="m3-figure">{"name": "s7-circum-polygons", "source": "figs/S7/s7-circum-polygons.py", "function": "circum_polygons", "labels": ["fig:circum-polygons"], "sha256": "22205e0398a7a8271f56a31b6e3206d9c735c66dfddad044252398d03f8be834", "alt": "Three circles with a diameter of 1 m. Inside them are regular polygons with 6, 12 and 24 sides. The way round them is 3.00 m, 3.11 m and 3.13 m."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-polygons", "source": "figs/S7/s7-circum-polygons.py", "function": "circum_polygons", "labels": ["fig:circum-polygons"], "sha256": "b8d6d6bf56e7b105b9abf5fb5382827ca4f9d18f2ca71fdb3acbed0cdfd9e520", "alt": "Three circles with a diameter of 1 m. Inside them are regular polygons with 6, 12 and 24 sides. The way round them is 3.00 m, 3.11 m and 3.13 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

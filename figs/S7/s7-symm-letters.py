@@ -42,5 +42,5 @@ def symm_letters(c):
     kid(c, "normalsize")
     for k, ch in enumerate(ORDER):
         letter(c, ch, at=(1.6 * k + (0.4 if k >= 6 else 0), 0), s=0.42)
-    for k in (6, 7, 8):
-        c.text((1.6 * k + 0.4 + 0.42, -0.4), "no line", size="normalsize")
+    # one note under the last three letters, so that the longer vi words do not run into each other
+    c.text((1.6 * 7 + 0.4 + 0.42, -0.4), "no line", size="normalsize")

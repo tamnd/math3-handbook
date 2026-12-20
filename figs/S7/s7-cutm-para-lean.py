@@ -28,7 +28,7 @@ def cutm_para_lean(a, b, c):
         for p in f:
             k.point(p, r=1.5)
         dim(k, f[0], f[1], "6 cm", "below")
-        dim(k, f[0], f[3], "5 cm", "left")
+        dim(k, f[0], f[3], "5 cm", "left" if h == 5 else "above left")
         if h < 5:
             height(k, f[3], (f[3][0], 0), f[1], f"{h} cm", pos="right")
         k.caption = cap

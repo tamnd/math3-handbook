@@ -52,5 +52,9 @@ def shp_iso_fold(a, b):
         v = EQU[i]
         inward = mid(*side(EQU, (i + 1) % 3))
         d = math.dist(v, inward)
-        b.label((v[0] + 0.5 * (inward[0] - v[0]) / d, v[1] + 0.5 * (inward[1] - v[1]) / d), "60^\\circ", pos="center", size="small")
+        # the label sits a little off the fold line, turned 15 degrees from it inside the corner
+        ux, uy = (inward[0] - v[0]) / d, (inward[1] - v[1]) / d
+        t = math.radians(15)
+        wx, wy = ux * math.cos(t) - uy * math.sin(t), ux * math.sin(t) + uy * math.cos(t)
+        b.label((v[0] + 0.7 * wx, v[1] + 0.7 * wy), "60^\\circ", pos="center", size="footnotesize")
     b.caption = "equilateral"
