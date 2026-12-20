@@ -4,6 +4,6 @@ concepts: [left-preconditioning, right-preconditioning, split-preconditioning, f
 figures: [c3-pcd-opening, c3-pcd-spectra, c3-pcd-kappa-h, c3-pcd-ilu-pattern, c3-pcd-ilut, c3-pcd-scaling, c3-pcd-spai, c3-pcd-saddle, c3-pcd-saddle-minres, c3-pcd-flexible]
 sources: [vandersluis1969, meijerink1977, gustafsson1978, dupont1968, saad1993, axelsson1994, grote1997, murphy2000, benzi2002, benzigolubliesen2005, saad2003, greenbaum1997, golubvanloan2013, liesen2013, varga2000]
 source: content/C3-numerical-linear-algebra/13-preconditioning/chapter.yaml
-source_hash: "00000000"
+source_hash: "d2bfb13c"
 translator: agent
 reviewed_by: ""

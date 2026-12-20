@@ -1,7 +1,7 @@
 ---
 title: Cùng một bài toán, nhanh hơn nhiều lần
 source: content/C3-numerical-linear-algebra/13-preconditioning/01-pcd-opening.md
-source_hash: "00000000"
+source_hash: "0946137e"
 translator: agent
 reviewed_by: ""
 ---

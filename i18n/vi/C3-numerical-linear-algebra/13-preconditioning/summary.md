@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C3-numerical-linear-algebra/13-preconditioning/summary.md
-source_hash: "00000000"
+source_hash: "6545bcbb"
 translator: agent
 reviewed_by: ""
 ---

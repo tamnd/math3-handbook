@@ -1,7 +1,7 @@
 ---
 title: Phép tách, đa thức và nghịch đảo xấp xỉ
 source: content/C3-numerical-linear-algebra/13-preconditioning/05-pcd-splitting.md
-source_hash: "00000000"
+source_hash: "097ad1fb"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tiền điều kiện đi tiếp về đâu
 source: content/C3-numerical-linear-algebra/13-preconditioning/07-pcd-next.md
-source_hash: "00000000"
+source_hash: "e41d823d"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/13-preconditioning/solutions.md
-source_hash: "00000000"
+source_hash: "062e1fce"
 translator: agent
 reviewed_by: ""
 ---

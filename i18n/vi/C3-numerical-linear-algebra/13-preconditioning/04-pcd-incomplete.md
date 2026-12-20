@@ -1,7 +1,7 @@
 ---
 title: Các phân tích không đầy đủ
 source: content/C3-numerical-linear-algebra/13-preconditioning/04-pcd-incomplete.md
-source_hash: "00000000"
+source_hash: "c247e37b"
 translator: agent
 reviewed_by: ""
 ---

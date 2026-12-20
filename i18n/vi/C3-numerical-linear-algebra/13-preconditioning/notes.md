@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C3-numerical-linear-algebra/13-preconditioning/notes.md
-source_hash: "00000000"
+source_hash: "be156a07"
 translator: agent
 reviewed_by: ""
 ---
