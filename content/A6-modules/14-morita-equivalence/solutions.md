@@ -101,14 +101,14 @@ By @thm:mrt-morita and @exr:mrt-converse, the rings Morita equivalent to $R$ are
 
 ::: solution exr:mrt-trace
 1. The image of an $R$-linear map $f \colon P \to R$ is a left ideal, and $x \mapsto f(x)r$ is $R$-linear with image $f(P)r$. So $\tau(P)$ is a two-sided ideal. If $P$ is a generator, a surjective map $P^n \to R$ has image in $\tau(P)$, so $\tau(P) = R$. If $\tau(P) = R$, then $1 = \sum_{i=1}^n f_i(p_i)$, and $(x_i) \mapsto \sum_i f_i(x_i)$ maps $P^n$ onto $R$. So $P$ is a generator by @lem:mrt-generator.
-2. By @prop:mrt-full-idempotent, the maps $Re \to R$ are $x \mapsto xc$ with $c \in eR$, with images $Rec$. Their sum is $ReR$.
-3. $\mathbb{Z}/2 \cong Re$ with the idempotent $e = 3$, as $9 = 3$ in $\mathbb{Z}/6$. So $\tau(\mathbb{Z}/2) = ReR = 3R = \{0, 3\}$.
+2. $P$ is a summand of a free module $R^{(I)}$. Let $f_i \colon P \to R$ be the coordinates of the inclusion, and $p_i \in P$ the projection of the basis vector $e_i$. Then $x = \sum_i f_i(x)p_i$ for $x \in P$, a finite sum, with each $f_i(x) \in \tau(P)$. So $P \subseteq \tau(P)P \subseteq P$.
+3. $\mathbb{Z}/2 \cong Re$ with the idempotent $e = 3$, as $9 = 3$ in $\mathbb{Z}/6$. The maps $Re \to R$ are $x \mapsto xc$ with $c \in eR$, by @prop:mrt-full-idempotent, so $\tau(\mathbb{Z}/2) = ReR = 3R = \{0, 3\}$.
 :::
 
 ::: solution exr:mrt-basic-unique
-By @thm:flen-krull-schmidt, two decompositions $R = \bigoplus Re_i = \bigoplus Rf_j$ into principal indecomposable modules have the same classes with the same multiplicities. So for two choices $e$ and $e'$, the modules $Re$ and $Re'$ are both sums of one module from each class, and $Re \cong Re'$. By @prop:mrt-full-idempotent, $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_R(Re')^{\mathrm{op}} \cong e'Re'$.
+The ring $R$ has finite length by @thm:jrad-hopkins-levitzki. By @thm:flen-krull-schmidt, two decompositions $R = \bigoplus Re_i = \bigoplus Rf_j$ into principal indecomposable modules have the same classes with the same multiplicities. So for two choices $e$ and $e'$, the modules $Re$ and $Re'$ are both sums of one module from each class, and $Re \cong Re'$. By @prop:mrt-full-idempotent, $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_R(Re')^{\mathrm{op}} \cong e'Re'$.
 
-Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence of left Artinian rings. Over a left Artinian ring, the indecomposable finitely generated projective modules are the principal indecomposable modules up to isomorphism, by @thm:flen-krull-schmidt applied to the summands of $R^n$. By @thm:mrt-keeps, $F$ maps these modules for $R$ to these modules for $S$, and it is a bijection on classes, as in @exr:mrt-k-kk. So $F(Re) \cong Sf$, where $f$ is a choice of idempotent for $S$ as in @thm:mrt-basic. Then $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_S(Sf)^{\mathrm{op}} \cong fSf$.
+Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence of left Artinian rings. Over a left Artinian ring, which has finite length by @thm:jrad-hopkins-levitzki, the indecomposable finitely generated projective modules are the principal indecomposable modules up to isomorphism, by @thm:flen-krull-schmidt applied to the summands of $R^n$. By @thm:mrt-keeps, $F$ maps these modules for $R$ to these modules for $S$, and it is a bijection on classes, as in @exr:mrt-k-kk. So $F(Re) \cong Sf$, where $f$ is a choice of idempotent for $S$ as in @thm:mrt-basic. Then $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_S(Sf)^{\mathrm{op}} \cong fSf$.
 :::
 
 ::: solution exr:mrt-morita1958
@@ -132,7 +132,7 @@ The program gives:
 
 | $p$ | sizes | $\dim R$ | $\dim ReR$ | $\dim eRe$ |
 |---|---|---|---|---|
-| $2$ | $2, 3$ | $13$ | $13$ | $2$ |
+| $2$ | $2, 2, 3$ | $17$ | $17$ | $3$ |
 | $3$ | $1, 2, 2$ | $9$ | $9$ | $3$ |
 | $5$ | $3, 1, 1, 2$ | $15$ | $15$ | $4$ |
 

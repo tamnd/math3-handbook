@@ -4872,8 +4872,8 @@
     en: generator of a module category
     vi: môđun sinh của phạm trù môđun
   forms:
-    en: [generator, generators]
-    vi: [môđun sinh]
+    en: [generator of a module]
+    vi: [môđun sinh của một môđun]
   home: A6/14-morita-equivalence/03-mrt-progenerators
   prerequisites: [left-module, module-direct-sum]
   mathlib: CategoryTheory.IsSeparator
@@ -4891,7 +4891,7 @@
     en: basic algebra
     vi: đại số cơ bản
   forms:
-    en: [basic ring, basic]
+    en: [basic ring]
     vi: [vành cơ bản]
   home: A6/14-morita-equivalence/06-mrt-basic
   prerequisites: [principal-indecomposable-module, morita-equivalence]

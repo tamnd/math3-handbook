@@ -46,9 +46,9 @@ A two-sided ideal $I$ of $R$ gives the class $\mathcal{C}_I$ of the left modules
 :::
 
 ::: proof
-1. $\mathcal{C}_I$ is closed as stated. Conversely, let $\mathcal{C}$ be closed, and let $I$ be the set of $r$ with $rM = 0$ for all $M \in \mathcal{C}$, a two-sided ideal. For each $r \notin I$ choose $M_r \in \mathcal{C}$ and $m_r \in M_r$ with $rm_r \neq 0$. The map $R \to \prod_{r \notin I} M_r$, $x \mapsto (xm_r)_r$, has kernel $I$: it contains $I$, and it misses each $r \notin I$. So $R/I$ is a submodule of a product and lies in $\mathcal{C}$. Each module over $R/I$ is a quotient of a direct sum of copies of $R/I$, which is a submodule of a product, so $\mathcal{C}_I \subseteq \mathcal{C}$. Also $\mathcal{C} \subseteq \mathcal{C}_I$ by the choice of $I$. The ideal $I$ is the set of $r$ with $r(R/I) = 0$, so it is unique, and the last claim follows.
+1. $\mathcal{C}_I$ is closed as stated. Conversely, let $\mathcal{C}$ be closed, and let $I$ be the set of $a$ with $aM = 0$ for all $M \in \mathcal{C}$, a two-sided ideal. For each $a \notin I$ choose $X_a \in \mathcal{C}$ and $y_a \in X_a$ with $ay_a \neq 0$. The map $R \to \prod_{a \notin I} X_a$, $x \mapsto (xy_a)_a$, has kernel $I$: it contains $I$, and it misses each $a \notin I$. So $R/I$ is a submodule of a product and lies in $\mathcal{C}$. Each module over $R/I$ is a quotient of a direct sum of copies of $R/I$, which is a submodule of a product, so $\mathcal{C}_I \subseteq \mathcal{C}$. Also $\mathcal{C} \subseteq \mathcal{C}_I$ by the choice of $I$. The ideal $I$ is the set of $a$ with $a(R/I) = 0$, so it is unique, and the last claim follows.
 
-2. An equivalence keeps injective and surjective maps by @thm:mrt-keeps. It keeps products, since a product is a module with maps $\pi_i$ such that the maps into it are the families of maps into the factors, and $F$ is fully faithful. So $F$ and $G$ give inverse bijections between the closed classes of $R\text{-Mod}$ and of $S\text{-Mod}$, and 1 completes the proof.
+2. An equivalence keeps injective and surjective maps by @thm:mrt-keeps. It keeps products, since a product is a module with maps $\pi_i$ such that the maps into it are the families of maps into the factors, and $F$ is fully faithful. Each $S$-module is isomorphic to some $FM$. So $F$ and $G$, with images taken up to isomorphism, give inverse bijections between the closed classes of $R\text{-Mod}$ and of $S\text{-Mod}$. Then 1 completes the proof.
 :::
 
 ## Semisimple rings
@@ -60,10 +60,10 @@ Let $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ with division rings $D_i
 :::
 
 ::: proof
-By @thm:mrt-morita and its converse, the rings $S$ with $R \sim S$ are the rings $\operatorname{End}_R(P)^{\mathrm{op}}$ with $P$ a progenerator. Let $V_i = D_i^{n_i}$ be the simple module of the factor $M_{n_i}(D_i)$, with $\operatorname{End}_R(V_i) \cong D_i^{\mathrm{op}}$ by @thm:artw-matrix-simple. Each finitely generated module is $P = V_1^{m_1} \oplus \dots \oplus V_r^{m_r}$ by @thm:ssm-ring-modules, and it is projective since $R$ is semisimple. Since $R \cong V_1^{n_1} \oplus \dots \oplus V_r^{n_r}$, @thm:flen-krull-schmidt shows that $R$ is a summand of some $P^n$ exactly when all $m_i \geq 1$. So these are the progenerators. By @thm:ssm-end-isotypic, $\operatorname{End}_R(P) \cong \prod_i M_{m_i}(D_i^{\mathrm{op}})$, and the transpose gives $\operatorname{End}_R(P)^{\mathrm{op}} \cong \prod_i M_{m_i}(D_i)$.
+By @thm:mrt-morita and its converse, the rings $S$ with $R \sim S$ are the rings $\operatorname{End}_R(P)^{\mathrm{op}}$ with $P$ a progenerator. Let $V_i = D_i^{n_i}$ be the simple module of the factor $M_{n_i}(D_i)$, with $\operatorname{End}_R(V_i) \cong D_i^{\mathrm{op}}$ by @thm:artw-matrix-simple. Each module is semisimple by @thm:ssm-ring-modules. A simple module $U$ is $e_iU$ for one of the central idempotents $e_i$ of the factors, so $U \cong V_i$ by @thm:artw-matrix-simple. So each finitely generated module is $P = V_1^{m_1} \oplus \dots \oplus V_r^{m_r}$, and it is projective since $R$ is semisimple. Since $R \cong V_1^{n_1} \oplus \dots \oplus V_r^{n_r}$, @thm:flen-krull-schmidt shows that $R$ is a summand of some $P^n$ exactly when all $m_i \geq 1$. So these are the progenerators. By @thm:ssm-end-isotypic, $\operatorname{End}_R(P) \cong \prod_i M_{m_i}(D_i^{\mathrm{op}})$, and the transpose gives $\operatorname{End}_R(P)^{\mathrm{op}} \cong \prod_i M_{m_i}(D_i)$.
 :::
 
-So the semisimple rings in one Morita class are the products with the same division rings and any sizes. For $r = 1$: the rings Morita equivalent to a division ring $D$ are the $M_m(D)$.
+For $r = 1$: the rings Morita equivalent to a division ring $D$ are the $M_m(D)$.
 
 ::: check chk:mrt-invariants
 1. Are $\mathbb{Q} \times \mathbb{Q}$ and $M_2(\mathbb{Q})$ Morita equivalent?

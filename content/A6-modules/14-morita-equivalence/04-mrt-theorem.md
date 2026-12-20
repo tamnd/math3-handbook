@@ -39,7 +39,7 @@ Two choices of $P$ give rings that we know.
 Let $e$ be a full idempotent of $R$. Then $R$ and $eRe$ are Morita equivalent, with $M \mapsto eM$ and $N \mapsto Re \otimes_{eRe} N$.
 :::
 
-With $R = M_n(R')$ and $e = E_{11}$, @ex:mrt-matrix-progenerator gives $eRe \cong R'$, and the corollary is @thm:mrt-matrix again: $M_n(R')E_{11}$ is $R'^n$ as a right $R'$-module, so $T(M) \cong M^n$. @fig:mrt-theorem shows the two functors.
+With $R = M_n(R')$ and $e = E_{11}$ this gives @thm:mrt-matrix back. @fig:mrt-theorem shows the two functors.
 
 ::: figure fig:mrt-theorem {fig=a6-mrt-theorem width=0.9}
 The Morita theorem for a progenerator $P$ with $S = \operatorname{End}_R(P)^{\mathrm{op}}$. The functor $\operatorname{Hom}_R(P, -)$ sends $P$ to $S$, and $P \otimes_S -$ sends $S$ back to $P$. The maps $\mu$ and $\nu$ are isomorphisms on these two modules first, and then on each module by a presentation and the five lemma.
@@ -49,7 +49,7 @@ The Morita theorem for a progenerator $P$ with $S = \operatorname{End}_R(P)^{\ma
 Let $R = k \times k$ with $e_1 = (1, 0)$ and $e_2 = (0, 1)$, and let $P = Re_1 \oplus Re_1 \oplus Re_2$. It is finitely generated and projective, and it is a generator since it contains $Re_1 \oplus Re_2 = R$ as a summand. The only map from $Re_1$ to $Re_2$ is $0$, since $e_1x = x$ on $Re_1$ and $e_1Re_2 = 0$, and in the same way back. So $\operatorname{End}_R(P) \cong \operatorname{End}_R(Re_1^2) \times \operatorname{End}_R(Re_2) \cong M_2(k) \times k$, and the transpose makes its opposite isomorphic to $M_2(k) \times k$ again. Thus $k \times k \sim M_2(k) \times k$.
 :::
 
-The converse also holds. Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, and put $P = G(S)$. Then $P$ is a progenerator, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$, and $F \cong \operatorname{Hom}_R(P, -)$, since $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. So each equivalence of module categories comes from a progenerator. @exr:mrt-converse asks for the details. In particular, $R \sim S$ exactly when $S \cong \operatorname{End}_R(P)^{\mathrm{op}}$ for a progenerator $P$ of $R\text{-Mod}$.
+The converse also holds. Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, and put $P = G(S)$. Then $P$ is a progenerator, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$, and $F \cong \operatorname{Hom}_R(P, -)$, since $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. So each equivalence of module categories comes from a progenerator. @exr:mrt-converse asks for the details.
 
 ::: check chk:mrt-theorem
 1. Which ring does the progenerator $R^2$ give?

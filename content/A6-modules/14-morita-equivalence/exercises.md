@@ -54,7 +54,7 @@ Let $R$ be a local ring. Show that the rings Morita equivalent to $R$ are, up to
 The trace ideal $\tau(P)$ of a left $R$-module $P$ is the sum of the images of all maps $P \to R$.
 
 1. Show that $\tau(P)$ is a two-sided ideal, and that $P$ is a generator exactly when $\tau(P) = R$.
-2. Show that $\tau(Re) = ReR$ for an idempotent $e$.
+2. Show that $\tau(P)P = P$ when $P$ is projective.
 3. Find $\tau(\mathbb{Z}/2)$ over $\mathbb{Z}/6$.
 :::
 
@@ -78,7 +78,7 @@ Bass's book of 1968 describes an equivalence by a pair of bimodules. Let $P$ be 
 :::
 
 ::: exercise exr:mrt-compute-basic {level=2 compute=true}
-For a prime $p$ and sizes $n_1, \dots, n_r$, let $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, as block diagonal matrices, and let $e$ have one $1$ in each block. For $p = 2$ with sizes $(2, 3)$, $p = 3$ with $(1, 2, 2)$, and $p = 5$ with $(3, 1, 1, 2)$, find $\dim R$, $\dim ReR$ and $\dim eRe$ with a program, such as `BasicAlgebra` of `examples/A6/morita`. Explain why $\dim eRe = r$, and why the program must reject $e = 1$ when some $n_i > 1$.
+For a prime $p$ and sizes $n_1, \dots, n_r$, let $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, as block diagonal matrices, and let $e$ have one $1$ in each block. For $p = 2$ with sizes $(2, 2, 3)$, $p = 3$ with $(1, 2, 2)$, and $p = 5$ with $(3, 1, 1, 2)$, find $\dim R$, $\dim ReR$ and $\dim eRe$ with a program, such as `BasicAlgebra` of `examples/A6/morita`. Explain why $\dim eRe = r$, and why the program must reject $e = 1$ when some $n_i > 1$.
 :::
 
 ::: exercise exr:mrt-lean {level=1 lean=true}
