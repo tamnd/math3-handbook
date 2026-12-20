@@ -82,7 +82,7 @@ def legendre_fig(first, left, right):
     first.function(poly(0), -1, 1, n=2, color="ink", width=1.0)
     first.label((-0.55, 1.0), "P_0 = 1", pos="above", size="scriptsize", color="ink", gap=1.5)
     places = {1: (0.45, "below right"), 2: (-0.3, "below"), 3: (-0.45, "above"), 4: (0.06, "above right"),
-              5: (0.83, "below")}
+              5: (0.87, "below right")}
     for n in range(1, 6):
         col, dash = f"series{n}", ("solid", "dashed", "dotted", "dash dot", "densely dashed")[n - 1]
         first.function(poly(n), -1, 1, n=300, color=col, width=0.9, dash=dash)

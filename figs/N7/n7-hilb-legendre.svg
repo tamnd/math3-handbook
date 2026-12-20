@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.95pt" height="140.79pt" viewBox="0 0 376.95 140.79">
 <!-- figure n7-hilb-legendre from figs/N7/n7-hilb-legendre.py, function legendre_fig; fig:hilb-legendre -->
-<metadata id="m3-figure">{"name": "n7-hilb-legendre", "source": "figs/N7/n7-hilb-legendre.py", "function": "legendre_fig", "labels": ["fig:hilb-legendre"], "sha256": "7d95c37634e170e9ff31878f3f7242d1da79bc5a20c2b1fe8d92bba105bc83c6", "alt": "Three panels. Left: the Legendre polynomials of the degrees 0 to 5 on the interval from -1 to 1. The polynomial of degree n has n roots inside the interval, and each of them has the value 1 at the right end. Middle: the V-shaped graph of |x| and three smooth even polynomials close to it, of the degrees 2, 4 and 10. The higher the degree, the closer the polynomial follows the corner at 0. Right: dots for the error of the projection of degree n, for n = 0, 2, 4, 6, 8 and 10, falling from about 0.41 to about 0.017."}</metadata>
+<metadata id="m3-figure">{"name": "n7-hilb-legendre", "source": "figs/N7/n7-hilb-legendre.py", "function": "legendre_fig", "labels": ["fig:hilb-legendre"], "sha256": "4c1e09b722093dc828320f184d3073ae7a8002a4375302c9dc577498b2e686c1", "alt": "Three panels. Left: the Legendre polynomials of the degrees 0 to 5 on the interval from -1 to 1. The polynomial of degree n has n roots inside the interval, and each of them has the value 1 at the right end. Middle: the V-shaped graph of |x| and three smooth even polynomials close to it, of the degrees 2, 4 and 10. The higher the degree, the closer the polynomial follows the corner at 0. Right: dots for the error of the projection of degree n, for n = 0, 2, 4, 6, 8 and 10, falling from about 0.41 to about 0.017."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -243,10 +243,10 @@
 <use xlink:href="#glyph-3-4" x="68.43" y="43.333"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-0" x="100.442" y="89.321"/>
+<use xlink:href="#glyph-2-0" x="108.488" y="81.905"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-5" x="103.944" y="90.783"/>
+<use xlink:href="#glyph-3-5" x="111.991" y="83.367"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="43.478" y="133.146"/>
