@@ -1,0 +1,9 @@
+title: "Phạm trù monoidal và phạm trù đóng Descartes"
+budget: 32
+concepts: [monoidal-category, monoidal-unit, coherence-theorem, monoidal-functor, braided-monoidal-category, symmetric-monoidal-category, monoid-object, closed-monoidal-category, internal-hom, cartesian-closed-category, exponential-object]
+figures: [f6-mcc-curry, f6-mcc-pentagon, f6-mcc-triangle, f6-mcc-hexagon, f6-mcc-monoid-object, f6-mcc-endofunctors, f6-mcc-evaluation, f6-mcc-not-ccc, f6-mcc-lambda]
+sources: [maclane1963natural, eilenbergkelly1966, lawvere1969, lambek1986, maclane1998, mathlib2026]
+source: content/F6-category-theory/10-monoidal-closed/chapter.yaml
+source_hash: "c6370452"
+translator: agent
+reviewed_by: ""

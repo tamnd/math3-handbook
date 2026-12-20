@@ -1266,6 +1266,30 @@ F6 Chapter 9 (additive and abelian categories) chose these words. The registry g
 | alternating product | tích đan dấu |
 | (figure labels) epi, mono, iso, not onto, free | toàn cấu, đơn cấu, đẳng cấu, không toàn ánh, tự do |
 
+F6 Chapter 10 (monoidal and cartesian closed categories) chose these words. The registry gives phạm trù monoidal, vật đơn vị, định lý nhất quán, hàm tử monoidal (lỏng, mạnh), phạm trù monoidal bện, phép bện, phạm trù monoidal đối xứng, vật vị nhóm, phạm trù monoidal đóng, hom trong, phạm trù đóng Descartes and vật lũy thừa. F6 keeps “ánh xạ thế giá trị” for the evaluation map, as in Chapter 6; the registry entry “ánh xạ định giá” (G1) is unchanged.
+
+| English | Vietnamese |
+|---|---|
+| associator; left unitor, right unitor | phép kết hợp; phép đơn vị trái, phép đơn vị phải |
+| monoidal product; pure tensor | tích monoidal; tensor thuần |
+| bracketing; right bracketed word; rebracket | cách đặt dấu ngoặc; từ đặt ngoặc về bên phải; đặt lại dấu ngoặc |
+| formal morphism; word; measure (of a word) | cấu xạ hình thức; từ; độ đo |
+| long path, short path; top path, bottom path | đường đi dài, đường đi ngắn; đường trên, đường dưới |
+| swap | phép đổi chỗ |
+| interchange law; horizontal composite | luật hoán đổi; hợp thành ngang |
+| graded vector space; homogeneous; degree; sign rule | không gian vectơ phân bậc; thuần nhất; bậc; quy tắc dấu |
+| signed permutation matrix; Kronecker order | ma trận hoán vị có dấu; thứ tự Kronecker |
+| strand; braid group; string diagram | sợi; nhóm bện; biểu đồ dây |
+| discrete category; free monoidal category | phạm trù rời rạc; phạm trù monoidal tự do |
+| topological monoid; biadditive; list monad | vị nhóm tôpô; song cộng tính; đơn tử danh sách |
+| curried form; currying, uncurrying | dạng curry; phép currying, uncurrying |
+| exponential law; exponentiable | luật mũ; có lũy thừa, lũy thừa hóa được |
+| compactly generated; bouquet of circles | sinh compact; bó hoa các đường tròn |
+| enriched category | phạm trù làm giàu |
+| typing judgement; base type; type former | phán đoán định kiểu; kiểu cơ sở; phép tạo kiểu |
+| application; substitution; internal language | phép áp dụng; phép thế; ngôn ngữ nội tại |
+| proof term (registry); term | hạng thức chứng minh; số hạng |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
