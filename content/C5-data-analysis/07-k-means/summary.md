@@ -2,14 +2,13 @@
 title: Summary
 ---
 
-- The k-means problem asks for a partition into at most $k$ clusters with the least within-cluster sum of squares $W_k$ (@def:kmc-objective). The mean is the best centre of a cluster (@prop:kmc-mean), and $W(C)$ is a sum over the pairs of the cluster (@eq:kmc-pairs). The total sum of squares splits as $T = W + B$ (@eq:kmc-total).
-- For given centres the Voronoi partition is best, and the least value of $\varphi$ over all centres is $W_k$ (@def:kmc-voronoi, @prop:kmc-voronoi). The problem is NP-hard in general [@dasgupta2008; @aloise2009].
-- Lloyd's algorithm alternates the assignment step and the update step (@def:kmc-lloyd, @alg:kmc-lloyd). Its cost never rises, it stops after finitely many steps, and without ties it stops at a local minimum of $\varphi$ (@thm:kmc-lloyd-terminates). The local minimum can be poor, and restarts help when good runs are common.
-- k-means++ chooses each new seed with a probability proportional to $D(x)^2$ (@def:kmc-plusplus, @alg:kmc-plusplus). Its expected cost is at most $8 (\ln k + 2) W_k$ (@thm:kmc-plusplus), by @lem:kmc-first-centre and @lem:kmc-uncovered-cluster. On nine groups with a known optimum it reaches the optimum in 94 of 100 runs, and uniform seeds in 4.
-- Agglomerative clustering joins the two nearest clusters at each step, for a linkage criterion (@def:kmc-linkage, @alg:kmc-agglomerative). The Lance-Williams update gives the new dissimilarities (@thm:kmc-lance-williams), and a Ward merge costs $\frac{ab}{a + b} \lVert \bar a - \bar b \rVert^2$ (@prop:kmc-ward). Single linkage is the cut of the minimum spanning tree (@thm:kmc-single-mst). The dendrogram draws the merges at their heights.
-- The silhouette compares the mean distance of a point to its own cluster and to the nearest other one (@def:kmc-silhouette, @alg:kmc-silhouette). The gap statistic compares $\log W_k$ with uniform reference sets (@eq:kmc-gap). For the penguins the silhouette picks 2 clusters and the gap statistic 5.
-- The adjusted Rand index compares two partitions through their pairs, with the expected value 0 for random labels and the value 1 for equal partitions (@def:kmc-ari, @alg:kmc-ari). k-means with $k = 3$ finds the penguin species with the index 0.7928.
-- No clustering function is scale invariant, rich and consistent (@thm:kmc-kleinberg). k-means prefers round clusters of similar spread and splits two rings into halves.
+- The k-means problem asks for the least within-cluster sum of squares $W_k$ over the partitions into at most $k$ clusters (@def:kmc-objective). The mean is the best centre (@prop:kmc-mean), and $T = W + B$ (@eq:kmc-total).
+- For given centres the Voronoi partition is best, and $\min_M \varphi(M) = W_k$ (@prop:kmc-voronoi). The problem is NP-hard.
+- Lloyd's algorithm never raises the cost, and it stops. Without ties it stops at a local minimum of $\varphi$ (@alg:kmc-lloyd, @thm:kmc-lloyd-terminates). The local minimum can be poor.
+- k-means++ seeds by $D^2$ sampling, with $E \, \varphi(M) \le 8 (\ln k + 2) W_k$ (@alg:kmc-plusplus, @thm:kmc-plusplus).
+- Agglomerative clustering joins the two nearest clusters for a linkage criterion, with the Lance-Williams update (@def:kmc-linkage, @thm:kmc-lance-williams, @prop:kmc-ward). Single linkage is the cut of the minimum spanning tree (@thm:kmc-single-mst).
+- The silhouette and the gap statistic choose $k$, and the adjusted Rand index compares two partitions (@def:kmc-silhouette, @eq:kmc-gap, @def:kmc-ari). For the penguins they pick 2 and 5 clusters, and k-means with $k = 3$ finds the species with the index 0.7928.
+- No clustering function is scale invariant, rich and consistent (@thm:kmc-kleinberg). k-means prefers round clusters of similar spread.
 
 ## Symbols
 

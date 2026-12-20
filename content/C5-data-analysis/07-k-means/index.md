@@ -10,7 +10,7 @@ The 342 penguins by bill length and bill depth in mm. Left: the species hidden. 
 
 The three groups match the three species for 313 of the 342 birds. The program did not know that there are species. It looked for three groups of points that lie near their own centre, and the species happen to form such groups. This chapter studies such programs. Clustering asks for groups in data without labels, and in general no answer is the right one. Here the species give a check that most data sets do not have.
 
-The chapter has two families of methods. The k-means problem asks for $k$ centres that make the sum of squared distances to the nearest centre least. The problem is hard, and Lloyd's algorithm finds a local minimum fast. A good start by k-means++ comes within a factor $O(\log k)$ of the optimum in expectation. Hierarchical clustering joins the nearest clusters, two at a time, and draws the result as a tree. Single linkage turns out to be the minimum spanning tree of D1 in another form. The chapter then asks how many clusters there are and how good they are, and it ends with what no clustering method can do.
+The chapter has two families of methods. The k-means problem asks for $k$ centres with the least sum of squared distances to the nearest centre, and Lloyd's algorithm with the seeds of k-means++ attacks it. Hierarchical clustering joins the nearest clusters two at a time, and single linkage is the minimum spanning tree of D1 in another form.
 
 The programs are in `examples/C5/cluster/`.
 

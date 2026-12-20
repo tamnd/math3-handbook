@@ -50,7 +50,7 @@ This exercise varies @lem:kmc-first-centre.
 :::
 
 ::: exercise exr:kmc-single-spacing {level=3}
-The spacing of a partition into $k \ge 2$ clusters is the least distance $e_{il}$ over the pairs of points in different clusters. Let the distances be distinct. Show that the $k$ clusters of single linkage have the largest spacing among all partitions into $k$ clusters, and that this spacing is the length of the $(k-1)$-th longest edge of the minimum spanning tree. Use @thm:kmc-single-mst.
+The spacing of a partition into $k \ge 2$ clusters is the least distance $e_{il}$ over the pairs of points in different clusters. Let the distances be distinct. Show that the $k$ clusters of single linkage have the largest spacing among all partitions into $k$ clusters. Show that this spacing is the length of the $(k-1)$-th longest edge of the minimum spanning tree. Use @thm:kmc-single-mst.
 :::
 
 ::: exercise exr:kmc-lance-williams {level=3}

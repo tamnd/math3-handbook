@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:kmc-opening
 1. $S(4, 2) = 7$. The partitions are $\{a\}, \{b, c, d\}$; $\{b\}, \{a, c, d\}$; $\{c\}, \{a, b, d\}$; $\{d\}, \{a, b, c\}$; $\{a, b\}, \{c, d\}$; $\{a, c\}, \{b, d\}$; and $\{a, d\}, \{b, c\}$.
-2. Yes. Both put the first two points together, the next two together and the last point alone in its cluster. Only the names of the clusters differ.
+2. Yes. Both put the first two points together, the next two together and the last point in a cluster of its own. Only the names of the clusters differ.
 3. The best match gives the large cluster to the Adelie birds and the other one to the Gentoo birds. The 68 Chinstrap birds have no cluster of their own, so 68 birds are misplaced.
 :::
 
@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:kmc-plusplus
 1. The squared distances to the nearest centre are 1 for the point 1, 16 for the point 4 and 1 for the point 9, with the sum 18. So the probabilities are $\frac{1}{18}$, $\frac{16}{18}$ and $\frac{1}{18}$. The centres 0 and 10 have the probability 0.
 2. The seeds give the first partition of Lloyd's algorithm, with the cost $\varphi$ of the seeds. By part 1 of @thm:kmc-lloyd-terminates the cost never rises after that, so the final cost is also at most $8 (\ln k + 2) W_k$ in expectation.
-3. The partition $\{0, \dots, 0, 1, \dots, 1\}, \{L\}$ has $W = 2m \cdot \frac14 = \frac{m}{2}$. Any partition that puts the point $L$ with other points costs more than $\frac{m}{2}$ for large $L$. So $W_2 = \frac{m}{2}$. Two uniform seeds from the $2m + 1$ points both miss $L$ with the probability $\frac{2m}{2m + 1} \cdot \frac{2m - 1}{2m} = \frac{2m - 1}{2m + 1}$. Then both seeds lie in $[0, 1]$, and the point $L$ alone costs at least $(L - 1)^2$. So the ratio to $W_2$ is at least $2 (L - 1)^2 / m$, which grows without bound.
+3. The partition $\{0, \dots, 0, 1, \dots, 1\}, \{L\}$ has $W = 2m \cdot \frac14 = \frac{m}{2}$. Any partition that puts the point $L$ with other points costs more than $\frac{m}{2}$ for large $L$. So $W_2 = \frac{m}{2}$. Two uniform seeds from the $2m + 1$ points both miss $L$ with the probability $\frac{2m}{2m + 1} \cdot \frac{2m - 1}{2m} = \frac{2m - 1}{2m + 1}$. Then both seeds lie in $[0, 1]$, and the point $L$ by itself costs at least $(L - 1)^2$. So the ratio to $W_2$ is at least $2 (L - 1)^2 / m$, which grows without bound.
 :::
 
 ::: answer chk:kmc-hierarchical
@@ -102,7 +102,7 @@ $$ \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert \le \sum_
 :::
 
 ::: solution exr:kmc-single-spacing
-Let $e_1, \dots, e_{n-1}$ be the edges of the minimum spanning tree $T$ in increasing order, as in the proof of @thm:kmc-single-mst, and let $\Gamma$ be the components of $F_{n-k} = \{e_1, \dots, e_{n-k}\}$, the $k$ clusters of single linkage. The proof shows that $e_{n-k+1}$ is the shortest edge between two components of $F_{n-k}$. So the spacing of $\Gamma$ is the length of $e_{n-k+1}$, the $(k - 1)$-th longest edge of $T$.
+Let $e_1, \dots, e_{n-1}$ be the edges of the minimum spanning tree $T$ in increasing order, as in the proof of @thm:kmc-single-mst. Let $\Gamma$ be the components of $F_{n-k} = \{e_1, \dots, e_{n-k}\}$, the $k$ clusters of single linkage. The proof shows that $e_{n-k+1}$ is the shortest edge between two components of $F_{n-k}$. So the spacing of $\Gamma$ is the length of $e_{n-k+1}$, the $(k - 1)$-th longest edge of $T$.
 
 Let $\Delta \ne \Gamma$ be another partition into $k$ nonempty clusters. If each cluster of $\Gamma$ lay inside one cluster of $\Delta$, then $\Gamma$ would refine $\Delta$, and with the same number of clusters $\Gamma = \Delta$. So some cluster of $\Gamma$ meets two clusters of $\Delta$. This cluster is a tree with edges from $F_{n-k}$, and one of its edges joins two clusters of $\Delta$. The edge is shorter than $e_{n-k+1}$, so the spacing of $\Delta$ is smaller than that of $\Gamma$. Kleinberg and Tardos use this argument [@kleinberg2006].
 :::
@@ -132,7 +132,7 @@ Finally $H_{k-1} \le 1 + \ln k$ gives $8 (\ln k + 2) W_k$.
 :::
 
 ::: solution exr:kmc-kleinberg
-Let $f$ be scale invariant and consistent. Suppose that $\Gamma_0 = f(d_0)$ is a proper refinement of $\Gamma_1 = f(d_1)$. Choose $\varepsilon$ with $0 < \varepsilon \le \min d_0 / \max d_0$ and $L \ge \max d_1 / \min d_1$, over the pairs $i \ne j$. Define $d(i, j) = \varepsilon$ for $i$ and $j$ in one cluster of $\Gamma_0$, $d(i, j) = 1$ for $i$ and $j$ in one cluster of $\Gamma_1$ but in different clusters of $\Gamma_0$, and $d(i, j) = L$ for $i$ and $j$ in different clusters of $\Gamma_1$.
+Let $f$ be scale invariant and consistent. Suppose that $\Gamma_0 = f(d_0)$ is a proper refinement of $\Gamma_1 = f(d_1)$. Choose $\varepsilon$ with $0 < \varepsilon \le \min d_0 / \max d_0$ and $L \ge \max d_1 / \min d_1$, over the pairs $i \ne j$. Let $d(i, j) = \varepsilon$ for $i$ and $j$ in one cluster of $\Gamma_0$. Let $d(i, j) = 1$ for $i$ and $j$ in one cluster of $\Gamma_1$ but in different clusters of $\Gamma_0$. Let $d(i, j) = L$ for $i$ and $j$ in different clusters of $\Gamma_1$.
 
 By scale invariance $f(\beta d_0) = \Gamma_0$ with $\beta = 1 / \max d_0$, and all values of $\beta d_0$ lie in $[\varepsilon, 1]$. Inside the clusters of $\Gamma_0$, $d = \varepsilon \le \beta d_0$, and between them $d \ge 1 \ge \beta d_0$. So consistency gives $f(d) = \Gamma_0$.
 

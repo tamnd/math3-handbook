@@ -39,30 +39,6 @@ So $a(i)$ is the mean distance of $x_i$ to the rest of its cluster, and $b(i)$ t
 
 The function `Silhouette` of the package `cluster` follows the lines. In line 2 the sum $\sigma_C$ includes $e_{ii} = 0$, so line 4 divides by $|C| - 1$.
 
-```go file=examples/C5/cluster/validity.go region=kmc-silhouette
-n, k := len(X), count(lab)
-s := make([]float64, n)
-for i := range n {
-    sum := make([]float64, k) // the sum of the distances from point i to each cluster
-    cnt := make([]int, k)
-    for j := range n {
-        sum[lab[j]] += math.Sqrt(SqDist(X[i], X[j]))
-        cnt[lab[j]]++
-    }
-    own := lab[i]
-    if cnt[own] == 1 {
-        continue
-    }
-    a, b := sum[own]/float64(cnt[own]-1), math.Inf(1)
-    for c := range k {
-        if c != own && cnt[c] > 0 {
-            b = math.Min(b, sum[c]/float64(cnt[c]))
-        }
-    }
-    s[i] = (b - a) / math.Max(a, b)
-}
-```
-
 A rule picks the $k$ with the largest silhouette coefficient. For the penguins the coefficients of the k-means partitions for $k = 2, \dots, 8$ are 0.5315, 0.4472, 0.3996, 0.3789, 0.3693, 0.3309 and 0.2855. So the rule picks $k = 2$, with the Gentoo birds in one cluster and the rest in the other. For $k = 3$, five birds have a negative silhouette.
 
 ## The gap statistic
@@ -101,43 +77,11 @@ Here $I$ counts the pairs that are together in both partitions, and $R$ and $K$ 
 5. return $(I - E) / \bigl( \frac12 (R + K) - E \bigr)$
 :::
 
-The function `ARI` of the package `cluster` follows the lines in $O(n + rs)$ operations. The test `TestARISelf` checks that the index of a partition with itself is 1, and also with the labels renamed.
-
-```go file=examples/C5/cluster/validity.go region=kmc-ari
-n, ku, kv := len(u), count(u), count(v)
-T := make([][]float64, ku) // the contingency table
-for a := range T {
-    T[a] = make([]float64, kv)
-}
-for i := range n {
-    T[u[i]][v[i]]++
-}
-pairs := func(x float64) float64 { return x * (x - 1) / 2 }
-index, rows, cols := 0.0, 0.0, 0.0
-for a := range ku {
-    r := 0.0
-    for b := range kv {
-        index += pairs(T[a][b])
-        r += T[a][b]
-    }
-    rows += pairs(r)
-}
-for b := range kv {
-    c := 0.0
-    for a := range ku {
-        c += T[a][b]
-    }
-    cols += pairs(c)
-}
-expected := rows * cols / pairs(float64(n))
-if top := (rows+cols)/2 - expected; top != 0 {
-    return (index - expected) / top
-}
-```
+The function `ARI` of the package `cluster` follows the lines in $O(n + rs)$ operations, with the table of the $n_{ab}$ in line 1. The test `TestARISelf` checks that the index of a partition with itself is 1, and also with the labels renamed.
 
 ## The species found again
 
-With $k = 3$, k-means finds the three species of penguins up to 29 misplaced birds, with $\operatorname{ARI} = 0.7928$. With $k = 2$, the index is 0.6551, since the Adelie and Chinstrap birds share one cluster. For the iris flowers, the cuts at three clusters have the indices 0.5638 for single linkage, 0.6423 for complete, 0.7592 for average and 0.7312 for Ward linkage, and k-means has 0.7302. The test `TestPenguins` checks the numbers of the penguins in this section and in @sec:kmc-opening.
+With $k = 3$, k-means finds the three species of penguins up to 29 misplaced birds, with $\operatorname{ARI} = 0.7928$. With $k = 2$, the index is 0.6551, since the Adelie and Chinstrap birds share one cluster. For the iris flowers, the cuts at three clusters have the indices 0.5638 for single linkage and 0.6423 for complete linkage. Average linkage has 0.7592, Ward linkage 0.7312 and k-means 0.7302. The test `TestPenguins` checks the numbers of the penguins in this section and in @sec:kmc-opening.
 
 The index measures agreement with one set of classes. A clustering with a low index may still find a real structure that the classes do not record, such as the sex of the birds.
 
