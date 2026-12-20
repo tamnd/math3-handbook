@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/14-morita-equivalence/solutions.md
-source_hash: "43caf4ef"
+source_hash: "c94df2df"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:mrt-simple-modules
-Theo @thm:mrt-matrix, mỗi môđun là $M^3$ với $M$ là một không gian vectơ trên $\mathbb{Q}$, và $M^3$ đơn khi và chỉ khi $M$ đơn, tức là khi $\dim M = 1$. Do đó $\mathbb{Q}^3$ là môđun đơn duy nhất. Xét như môđun trái, $M_3(\mathbb{Q}) = M^3$ với $M = \mathbb{Q}^3$, tức là các ma trận có các hàng thuộc $\mathbb{Q}^3$. Các môđun con của nó là các $L^3$, tức là các ma trận có các hàng thuộc một không gian con $L$. Do đó các iđêan trái đơn là các tập $\{cv^{\mathsf{T}} : c \in \mathbb{Q}^3\}$, mỗi tập ứng với một đường thẳng $\mathbb{Q}v$ của các vectơ hàng, và có vô hạn tập như vậy.
+Theo @thm:mrt-matrix, mỗi môđun là $M^3$ với $M$ là một không gian vectơ trên $\mathbb{Q}$, và $M^3$ đơn khi và chỉ khi $M$ đơn, tức là khi $\dim M = 1$. Do đó $\mathbb{Q}^3$ là môđun đơn duy nhất. Xét như môđun trái, $M_3(\mathbb{Q}) = M^3$ với $M = \mathbb{Q}^3$, tức là các ma trận có các hàng thuộc $\mathbb{Q}^3$. Các môđun con của nó là các $L^3$, tức là các ma trận có các hàng thuộc một không gian con $L$. Do đó các iđêan trái đơn là các tập $\{cv^{\mathsf{T}} : c \in \mathbb{Q}^3\}$, mỗi tập ứng với một đường thẳng $\mathbb{Q}v^{\mathsf{T}}$ của các vectơ hàng, và có vô hạn tập như vậy.
 :::
 
 ::: solution exr:mrt-center-matrix
@@ -71,7 +71,7 @@ Các lũy đẳng nguyên thủy $(E_{ii}, 0)$ đều cho môđun cột $k^2$, c
 :::
 
 ::: solution exr:mrt-k-kk
-Một tương đương $F$ gửi môđun đơn tới môđun đơn (@thm:mrt-keeps). Nếu $FM \cong FM'$, thì $M \cong GFM \cong GFM' \cong M'$, và sai khác một đẳng cấu, mỗi $S$-môđun đơn là ảnh qua $F$ của môđun đơn $G(N)$. Do đó $F$ cho một song ánh giữa các lớp môđun đơn. Một $k$-môđun đơn có số chiều $1$, nên chỉ có một lớp. Một $(k \times k)$-môđun đơn $M$ là $e_1M \oplus e_2M$, nên nó là $k \times 0$ hoặc $0 \times k$, và hai môđun này không đẳng cấu, vì $e_1$ tác động như $1$ trên môđun thứ nhất và như $0$ trên môđun thứ hai. Do đó có hai lớp, và $k \not\sim k \times k$.
+Một tương đương $F$ gửi môđun đơn tới môđun đơn (@thm:mrt-keeps). Nếu $FM \cong FM'$, thì $M \cong GFM \cong GFM' \cong M'$, và sai khác một đẳng cấu, mỗi $S$-môđun đơn $N$ là ảnh qua $F$ của môđun đơn $G(N)$. Do đó $F$ cho một song ánh giữa các lớp môđun đơn. Một $k$-môđun đơn có số chiều $1$, nên chỉ có một lớp. Một $(k \times k)$-môđun đơn $M$ là $e_1M \oplus e_2M$, nên nó là $k \times 0$ hoặc $0 \times k$, và hai môđun này không đẳng cấu, vì $e_1$ tác động như $1$ trên môđun thứ nhất và như $0$ trên môđun thứ hai. Do đó có hai lớp, và $k \not\sim k \times k$.
 :::
 
 ::: solution exr:mrt-z6
