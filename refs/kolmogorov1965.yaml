@@ -1,0 +1,12 @@
+key: kolmogorov1965
+type: article
+authors: [Andrei N. Kolmogorov]
+last_names: [Kolmogorov]
+title: Three approaches to the quantitative definition of information
+journal: Problems of Information Transmission
+volume: 1
+number: 1
+year: 1965
+pages: 1-7
+open: false
+note: Compares the combinatorial, the probabilistic and the algorithmic definitions of the amount of information in an object, defines the complexity of a string as the length of its shortest description, and proves the invariance theorem.
