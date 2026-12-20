@@ -26,6 +26,6 @@ def perp(c):
     assert d2(Q, A) + d2(Q, B) == d2(A, B)
     c.path([P(A), P(B)], color="ink", width=0.7, dash="dotted")
     c.right_angle(P(Q), P(A), P(B))
-    dot(c, P, Q, label="P", pos="left", check=L1)
+    dot(c, P, Q, label="P", pos="below left", check=L1)
     dot(c, P, A, label="A", pos="left", check=L1)
     dot(c, P, B, label="B", pos="below", check=L2)

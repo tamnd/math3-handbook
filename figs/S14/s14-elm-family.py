@@ -13,7 +13,7 @@ BOX = (0, 10, 0, 8)
 def family(c):
     P = plane(c, *BOX, ux=0.34, uy=0.34, xevery=2, yevery=2)
     line(c, P, *L1, BOX, label="x + y = 10", at=3, pos="above right")
-    line(c, P, *L2, BOX, dash="dashed", label="x - y = 4", at=10, pos="left")
+    line(c, P, *L2, BOX, dash="dashed", label="x - y = 4", at=10, pos="above left")
     q = meet(*L1, *L2)
     assert q == (7, 3)
     vline(c, P, 7, BOX, color="ink", width=0.8, dash="dotted", label="x = 7", pos="above")

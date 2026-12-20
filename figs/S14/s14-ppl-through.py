@@ -24,5 +24,5 @@ def through(c):
     assert F == (3, 5)
     c.path([P(PT), P(F)], color="ink", width=LINE * 1.6)
     c.right_angle(P(F), P((F[0] + 1, F[1] + M)), P(PT))
-    dot(c, P, PT, label="P = (7, 3)", pos="above right", check=(mp, bperp))
-    dot(c, P, F, label="(3, 5)", pos="left", check=(M, B))
+    dot(c, P, PT, label="P = (7, 3)", pos=15, check=(mp, bperp))
+    dot(c, P, F, label="(3, 5)", pos=200, check=(M, B))

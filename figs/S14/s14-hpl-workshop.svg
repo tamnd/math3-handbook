@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.3pt" height="183.82pt" viewBox="0 0 203.3 183.82">
 <!-- figure s14-hpl-workshop from figs/S14/s14-hpl-workshop.py, function workshop; fig:hpl-workshop -->
-<metadata id="m3-figure">{"name": "s14-hpl-workshop", "source": "figs/S14/s14-hpl-workshop.py", "function": "workshop", "labels": ["fig:hpl-workshop"], "sha256": "da131314128f57b598189ac34b84ea28526df12b6bebeb10157ea550da2c5cf7", "alt": "A coordinate plane with tables x across, from 0 to 13, and chairs y up, from 0 to 21. The solid lines 2x + y = 20 and x + y = 12 cross at (8, 4). The region under both lines, down to the axes, is shaded, with the corners (0, 0), (10, 0), (8, 4) and (0, 12). The earnings at the corners are 0, 300, 320 and 240, and the corner (8, 4) with 320 is the best."}</metadata>
+<metadata id="m3-figure">{"name": "s14-hpl-workshop", "source": "figs/S14/s14-hpl-workshop.py", "function": "workshop", "labels": ["fig:hpl-workshop"], "sha256": "e854082260edcccf0e7054189b42c92eae15f0f48e985deb5b47c6465892a82b", "alt": "A coordinate plane with tables x across, from 0 to 13, and chairs y up, from 0 to 21. The solid lines 2x + y = 20 and x + y = 12 cross at (8, 4). The region under both lines, down to the axes, is shaded, with the corners (0, 0), (10, 0), (8, 4) and (0, 12). The earnings at the corners are 0, 300, 320 and 240, and the corner (8, 4) with 320 is the best."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -247,8 +247,8 @@
 <use xlink:href="#glyph-2-5" x="84.826" y="150.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="19.671" y="101.355"/>
-<use xlink:href="#glyph-2-8" x="23.826" y="101.355"/>
-<use xlink:href="#glyph-2-5" x="27.981" y="101.355"/>
+<use xlink:href="#glyph-2-0" x="18.399" y="93.819"/>
+<use xlink:href="#glyph-2-8" x="22.554" y="93.819"/>
+<use xlink:href="#glyph-2-5" x="26.71" y="93.819"/>
 </g>
 </svg>

@@ -20,4 +20,4 @@ def workshop(c):
     dot(c, P, (0, 0), label="0", pos="above right")
     dot(c, P, (10, 0), label="300", pos="above left")
     dot(c, P, (8, 4), label="320", pos="left")
-    dot(c, P, (0, 12), label="240", pos="right")
+    dot(c, P, (0, 12), label="240", pos="above right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.01pt" height="173.99pt" viewBox="0 0 186.01 173.99">
 <!-- figure s14-elm-multiply from figs/S14/s14-elm-multiply.py, function multiply; fig:elm-multiply -->
-<metadata id="m3-figure">{"name": "s14-elm-multiply", "source": "figs/S14/s14-elm-multiply.py", "function": "multiply", "labels": ["fig:elm-multiply"], "sha256": "810aac907b9d6ef9625f88ea3e5762bdddbb8afa4cd0ea2b5ccecf107af46d94", "alt": "A coordinate plane from 0 to 7 across and -1 to 5 up. The line x + 2y = 7 falls gently from (0, 3.5). The line 3x - y = 7 rises steeply. They meet at the point (3, 2). A dotted vertical line, x = 3, passes through the same point."}</metadata>
+<metadata id="m3-figure">{"name": "s14-elm-multiply", "source": "figs/S14/s14-elm-multiply.py", "function": "multiply", "labels": ["fig:elm-multiply"], "sha256": "332a69ce505b4baf169a4cb384fe573ac5a284bb6cad5ed071039aca9c7aa3e8", "alt": "A coordinate plane from 0 to 7 across and -1 to 5 up. The line x + 2y = 7 falls gently from (0, 3.5). The line 3x - y = 7 rises steeply. They meet at the point (3, 2). A dotted vertical line, x = 3, passes through the same point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -203,12 +203,12 @@
 <use xlink:href="#glyph-0-8" x="82.697" y="31.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="78.875" y="96.308"/>
-<use xlink:href="#glyph-0-6" x="82.051" y="96.308"/>
-<use xlink:href="#glyph-0-10" x="86.198" y="96.308"/>
+<use xlink:href="#glyph-0-9" x="78.283" y="88.368"/>
+<use xlink:href="#glyph-0-6" x="81.459" y="88.368"/>
+<use xlink:href="#glyph-0-10" x="85.606" y="88.368"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="89.641" y="96.308"/>
-<use xlink:href="#glyph-0-11" x="93.788" y="96.308"/>
+<use xlink:href="#glyph-0-3" x="89.049" y="88.368"/>
+<use xlink:href="#glyph-0-11" x="93.196" y="88.368"/>
 </g>
 </svg>

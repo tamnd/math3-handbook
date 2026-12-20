@@ -17,4 +17,4 @@ def fractions_fig(c):
     line(c, P, *L2, BOX, dash="dashed", label="5x - 4y = 7", at=5.4, pos="right")
     q = meet(*L1, *L2)
     assert q == (3, 2) and 2 * q[0] + 3 * q[1] == 12 and 5 * q[0] - 4 * q[1] == 7
-    dot(c, P, q, label="(3, 2)", pos="below right", check=L1)
+    dot(c, P, q, label="(3, 2)", pos="right", check=L1)

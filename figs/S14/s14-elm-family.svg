@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.71pt" height="173.86pt" viewBox="0 0 205.71 173.86">
 <!-- figure s14-elm-family from figs/S14/s14-elm-family.py, function family; fig:elm-family -->
-<metadata id="m3-figure">{"name": "s14-elm-family", "source": "figs/S14/s14-elm-family.py", "function": "family", "labels": ["fig:elm-family"], "sha256": "992c0ae7d1e1fac2d49816802a462616a33738a3a9c6d019908c99660042e62c", "alt": "A coordinate plane from 0 to 10 across and 0 to 8 up. The line x + y = 10 falls, and the line x - y = 4 rises. They meet at the point (7, 3). A dotted vertical line x = 7 and a dotted horizontal line y = 3 also pass through (7, 3)."}</metadata>
+<metadata id="m3-figure">{"name": "s14-elm-family", "source": "figs/S14/s14-elm-family.py", "function": "family", "labels": ["fig:elm-family"], "sha256": "ffd5410162bef0db09234152afca1bf6af4497884e00d69362274bbd12509b64", "alt": "A coordinate plane from 0 to 10 across and 0 to 8 up. The line x + y = 10 falls, and the line x - y = 4 rises. They meet at the point (7, 3). A dotted vertical line x = 7 and a dotted horizontal line y = 3 also pass through (7, 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -188,19 +188,19 @@
 <use xlink:href="#glyph-0-5" x="97.675" y="45.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="132.802" y="68.246"/>
+<use xlink:href="#glyph-0-0" x="133.538" y="61.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="139.634" y="68.246"/>
+<use xlink:href="#glyph-0-6" x="140.37" y="61.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="147.424" y="68.246"/>
+<use xlink:href="#glyph-0-1" x="148.16" y="61.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="154.748" y="68.246"/>
+<use xlink:href="#glyph-0-3" x="155.484" y="61.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="163.039" y="68.246"/>
+<use xlink:href="#glyph-0-7" x="163.775" y="61.021"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="113.684" y="30.39"/>

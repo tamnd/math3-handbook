@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.69pt" height="206.25pt" viewBox="0 0 205.69 206.25">
 <!-- figure s14-ppl-perp from figs/S14/s14-ppl-perp.py, function perp; fig:ppl-perp -->
-<metadata id="m3-figure">{"name": "s14-ppl-perp", "source": "figs/S14/s14-ppl-perp.py", "function": "perp", "labels": ["fig:ppl-perp"], "sha256": "74d989281f9dd8e303af3b585d1bc5aabc377b157695da4c32d4190b6c00009e", "alt": "A coordinate plane from -1 to 6 across and -1 to 6 up. The line y = 2x - 1 rises steeply and the line y = -one half x + 4 falls gently. They meet at P = (2, 3), where a square mark shows a right angle. The point A = (3, 5) is on the first line and B = (4, 2) is on the second, and a dotted segment joins A and B."}</metadata>
+<metadata id="m3-figure">{"name": "s14-ppl-perp", "source": "figs/S14/s14-ppl-perp.py", "function": "perp", "labels": ["fig:ppl-perp"], "sha256": "767127730f49fbe9d7653db7e6b54d91f3f55eb717fe8ba92988ac80ae6247c2", "alt": "A coordinate plane from -1 to 6 across and -1 to 6 up. The line y = 2x - 1 rises steeply and the line y = -one half x + 4 falls gently. They meet at P = (2, 3), where a square mark shows a right angle. The point A = (3, 5) is on the first line and B = (4, 2) is on the second, and a dotted segment joins A and B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -201,7 +201,7 @@
 <use xlink:href="#glyph-0-7" x="192.893" y="123.044"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="74.04" y="102.231"/>
+<use xlink:href="#glyph-0-8" x="75.311" y="109.956"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="94.059" y="60.335"/>
