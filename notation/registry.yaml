@@ -310,6 +310,8 @@ symbols:
         meaning: the nim-sum of two natural numbers, their binary digits added without carry
       - scope: F5/11-turing-degrees
         meaning: the join of two sets, A on the even numbers and B on the odd numbers
+      - scope: F6/09-abelian-categories
+        meaning: the biproduct of two objects of a preadditive category
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -386,6 +388,8 @@ symbols:
     local:
       - scope: A3
         meaning: the kernel of a group homomorphism, the elements that it sends to the identity
+      - scope: F6/09-abelian-categories
+        meaning: the kernel of a morphism f, a universal morphism k with f k = 0
   - latex: '\operatorname{im} .'
     meaning: the image of a linear map, the vectors T v that it reaches
     concept: image
@@ -393,6 +397,8 @@ symbols:
     local:
       - scope: A3
         meaning: the image of a group homomorphism
+      - scope: F6/09-abelian-categories
+        meaning: the image of a morphism f, the kernel of its cokernel
   - latex: '. \cong .'
     meaning: two vector spaces are isomorphic
     concept: isomorphism
@@ -3627,6 +3633,9 @@ symbols:
     meaning: the cokernel of a module homomorphism, the quotient of its target by its image
     concept: module-homomorphism
     volume: A4
+    local:
+      - scope: F6/09-abelian-categories
+        meaning: the cokernel of a morphism f, a universal morphism c with c f = 0
   # A4 Rings, Chapter 9
   - latex: '\Delta_{.}(.)'
     meaning: the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain
@@ -5118,6 +5127,11 @@ symbols:
   - latex: '\mathcal{C}^T'
     meaning: 'the Eilenberg-Moore category of the algebras for a monad $T$ on a category $\mathcal{C}$'
     concept: eilenberg-moore-category
+    volume: F6
+  # F6 Category Theory, Chapter 9
+  - latex: '\operatorname{coim} .'
+    meaning: the coimage of a morphism f, the cokernel of its kernel
+    concept: coimage
     volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'

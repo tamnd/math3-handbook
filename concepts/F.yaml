@@ -4151,6 +4151,156 @@
   home: F6/08-monads/05-mnd-beck
   prerequisites: [monadic-functor, split-coequalizer, creates-limits]
   mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
+# F6 Chapter 9: Additive and abelian categories
+- id: zero-object
+  term:
+    en: zero object
+    vi: vật không
+  forms:
+    en: [zero objects]
+    vi: [các vật không]
+  home: F6/09-abelian-categories/01-abc-zero
+  prerequisites: [initial-object, terminal-object]
+  mathlib: CategoryTheory.Limits.HasZeroObject
+- id: zero-morphism
+  term:
+    en: zero morphism
+    vi: cấu xạ không
+  forms:
+    en: [zero morphisms, zero map]
+    vi: [các cấu xạ không]
+  home: F6/09-abelian-categories/01-abc-zero
+  prerequisites: [zero-object]
+  mathlib: CategoryTheory.Limits.HasZeroMorphisms
+- id: preadditive-category
+  term:
+    en: preadditive category
+    vi: phạm trù tiền cộng tính
+  forms:
+    en: [preadditive categories, preadditive]
+    vi: [các phạm trù tiền cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [category, abelian-group]
+  mathlib: CategoryTheory.Preadditive
+- id: biproduct
+  term:
+    en: biproduct
+    vi: song tích
+  forms:
+    en: [biproducts]
+    vi: [các song tích]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, categorical-product, coproduct]
+  mathlib: CategoryTheory.Limits.biprod
+- id: additive-category
+  term:
+    en: additive category
+    vi: phạm trù cộng tính
+  forms:
+    en: [additive categories]
+    vi: [các phạm trù cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, zero-object, biproduct]
+  mathlib: CategoryTheory.Limits.HasFiniteBiproducts
+- id: additive-functor
+  term:
+    en: additive functor
+    vi: hàm tử cộng tính
+  forms:
+    en: [additive functors]
+    vi: [các hàm tử cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, functor]
+  mathlib: CategoryTheory.Functor.Additive
+- id: categorical-kernel
+  term:
+    en: kernel of a morphism
+    vi: hạt nhân của cấu xạ
+  forms:
+    en: [kernels of morphisms]
+    vi: [các hạt nhân của cấu xạ]
+  home: F6/09-abelian-categories/03-abc-kernels
+  prerequisites: [zero-morphism, equalizer]
+  mathlib: CategoryTheory.Limits.kernel
+- id: cokernel
+  term:
+    en: cokernel
+    vi: đối hạt nhân
+  forms:
+    en: [cokernels]
+    vi: [các đối hạt nhân]
+  home: F6/09-abelian-categories/03-abc-kernels
+  prerequisites: [zero-morphism, coequalizer]
+  mathlib: CategoryTheory.Limits.cokernel
+- id: coimage
+  term:
+    en: coimage
+    vi: đối ảnh
+  forms:
+    en: [coimages]
+    vi: [các đối ảnh]
+  home: F6/09-abelian-categories/04-abc-abelian
+  prerequisites: [categorical-kernel, cokernel]
+  mathlib: CategoryTheory.Abelian.coimage
+- id: abelian-category
+  term:
+    en: abelian category
+    vi: phạm trù abel
+  forms:
+    en: [abelian categories]
+    vi: [các phạm trù abel]
+  home: F6/09-abelian-categories/04-abc-abelian
+  prerequisites: [additive-category, categorical-kernel, cokernel, monomorphism, epimorphism]
+  mathlib: CategoryTheory.Abelian
+- id: left-exact-functor
+  term:
+    en: left exact functor
+    vi: hàm tử khớp trái
+  forms:
+    en: [left exact functors, left exact]
+    vi: [các hàm tử khớp trái, khớp trái]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [additive-functor, abelian-category, exact-sequence]
+  mathlib: CategoryTheory.Limits.PreservesFiniteLimits
+- id: right-exact-functor
+  term:
+    en: right exact functor
+    vi: hàm tử khớp phải
+  forms:
+    en: [right exact functors, right exact]
+    vi: [các hàm tử khớp phải, khớp phải]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [additive-functor, abelian-category, exact-sequence]
+  mathlib: CategoryTheory.Limits.PreservesFiniteColimits
+- id: exact-functor
+  term:
+    en: exact functor
+    vi: hàm tử khớp
+  forms:
+    en: [exact functors]
+    vi: [các hàm tử khớp]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [left-exact-functor, right-exact-functor]
+  mathlib: CategoryTheory.Functor.PreservesHomology
+- id: diagram-chase
+  term:
+    en: diagram chase
+    vi: săn biểu đồ
+  forms:
+    en: [diagram chases, diagram chasing]
+    vi: [các phép săn biểu đồ]
+  home: F6/09-abelian-categories/06-abc-chase
+  prerequisites: [abelian-category, exact-sequence, commutative-diagram]
+- id: freyd-mitchell-theorem
+  term:
+    en: Freyd-Mitchell embedding theorem
+    vi: định lý nhúng Freyd-Mitchell
+  forms:
+    en: [Freyd-Mitchell theorem, embedding theorem]
+    vi: [định lý Freyd-Mitchell]
+  home: F6/09-abelian-categories/07-abc-embedding
+  prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
+  mathlib: CategoryTheory.Abelian.freyd_mitchell
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
