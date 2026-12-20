@@ -18,7 +18,7 @@ The Galois action of @prop:ctor-galois-torsion leads to the open image theorem o
 
 [@silverman2009, Chapter VI] covers this chapter in more depth. [@mckeanmoll1997] builds the theory from the function side, with the AGM and the modular group. [@cremona1997, Chapter 3] gives the AGM algorithms for the periods and the elliptic logarithm.
 
-In Mathlib [@mathlib2026], `PeriodPair` is a lattice given by a basis, and `PeriodPair.weierstrassP` and `PeriodPair.derivWeierstrassP` are $\wp$ and $\wp'$. The differential equation of @eq:ell-differential-equation is `PeriodPair.derivWeierstrassP_sq`.
+In Mathlib [@mathlib2026], `PeriodPair` is a lattice given by a basis, and `PeriodPair.weierstrassP` and `PeriodPair.derivWeierstrassP` are $\wp$ and $\wp'$.
 
 ## Links
 
