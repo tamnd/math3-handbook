@@ -2882,57 +2882,76 @@
 - id: one-hot-encoding
   term:
     en: one-hot encoding
+    vi: mã hóa one-hot
   forms:
     en: [one-hot encodings]
+    vi: [các mã hóa one-hot]
   home: C5/01-data-as-matrices/02-dmx-variables
   prerequisites: [data-matrix, indicator-variable]
 - id: standardized-data
   term:
     en: standardized data
+    vi: dữ liệu chuẩn hóa
+  forms:
+    vi: [dữ liệu đã chuẩn hóa]
   home: C5/01-data-as-matrices/03-dmx-scaling
   prerequisites: [centred-data, standard-deviation]
 - id: correlation-matrix-data
   term:
     en: sample correlation matrix
+    vi: ma trận tương quan mẫu
   forms:
     en: [sample correlation matrices]
+    vi: [các ma trận tương quan mẫu]
   home: C5/01-data-as-matrices/03-dmx-scaling
   prerequisites: [sample-covariance, correlation]
 - id: mahalanobis-distance
   term:
     en: Mahalanobis distance
+    vi: khoảng cách Mahalanobis
   forms:
     en: [Mahalanobis distances]
+    vi: [các khoảng cách Mahalanobis]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [sample-covariance, positive-semidefinite]
 - id: whitening
   term:
     en: whitening
+    vi: phép làm trắng
   forms:
     en: [whitened data]
+    vi: [làm trắng, dữ liệu đã làm trắng]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [mahalanobis-distance, cholesky-factorization]
 - id: cosine-similarity
   term:
     en: cosine similarity
+    vi: độ tương đồng cosin
+  forms:
+    vi: [tương đồng cosin]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [euclidean-norm]
 - id: dissimilarity-matrix
   term:
     en: dissimilarity matrix
+    vi: ma trận bất tương đồng
   forms:
     en: [dissimilarity matrices, distance matrix of data]
+    vi: [các ma trận bất tương đồng, ma trận khoảng cách của dữ liệu]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [data-matrix, euclidean-norm]
 - id: missing-data
   term:
     en: missing data
+    vi: dữ liệu bị thiếu
   forms:
     en: [missing values]
+    vi: [giá trị bị thiếu, các giá trị bị thiếu]
   home: C5/01-data-as-matrices/05-dmx-missing
   prerequisites: [data-matrix]
 - id: curse-of-dimensionality
   term:
     en: curse of dimensionality
+    vi: lời nguyền của số chiều
   home: C5/01-data-as-matrices/06-dmx-dimension
   prerequisites: [euclidean-norm]
