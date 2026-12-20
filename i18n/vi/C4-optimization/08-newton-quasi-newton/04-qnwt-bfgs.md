@@ -66,10 +66,10 @@ $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qn
 Điều kiện thứ nhất là [[armijo-condition|điều kiện Armijo]] @eq:gdes-armijo, và điều kiện thứ hai là **điều kiện độ cong**. Các điều kiện Wolfe mạnh thay @eq:qnwt-curvature bằng $\lvert \nabla f(x + tp)^{\mathsf T} p \rvert \le c_2 \lvert \nabla f(x)^{\mathsf T} p \rvert$ [@wolfe1969].
 :::
 
-Điều kiện độ cong loại các bước quá ngắn, sau đó $\varphi$ vẫn còn giảm dốc. Với $s = tp$ nó cho $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$. Vậy theo @prop:qnwt-bfgs-positive, BFGS với các bước Wolfe giữ mọi $H_k$ xác định dương. Các hằng số thường dùng là $c_1 = 10^{-4}$ và $c_2 = 0.9$ [@nocedal2006, Section 3.1]. @fig:qnwt-wolfe cho thấy các bước thỏa mãn cả hai điều kiện.
+Điều kiện độ cong loại các bước quá ngắn, tức là các bước mà sau đó $\varphi$ vẫn còn giảm dốc. Với $s = tp$ nó cho $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$. Vậy theo @prop:qnwt-bfgs-positive, BFGS với các bước Wolfe giữ mọi $H_k$ xác định dương. Các hằng số thường dùng là $c_1 = 10^{-4}$ và $c_2 = 0.9$ [@nocedal2006, Section 3.1]. @fig:qnwt-wolfe cho thấy các bước thỏa mãn cả hai điều kiện.
 
 ::: figure fig:qnwt-wolfe {fig=c4-qnwt-wolfe width=0.8}
-Các bước Wolfe cho $\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ với $c_1 = 0.1$ (lớn, để thấy rõ đường thẳng) và $c_2 = 0.5$. Điều kiện độ cong không thỏa với $t < 0.220$. Đường gạch của @eq:qnwt-armijo-w nằm dưới $\varphi$ trên $(1.578, 1.8)$ và với $t > 3.422$. Còn lại các bước tô đậm $[0.220, 1.578] \cup [1.8, 3.422]$.
+Các bước Wolfe cho $\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ với $c_1 = 0.1$ (lớn, để thấy rõ đường thẳng) và $c_2 = 0.5$. Điều kiện độ cong không thỏa với $t < 0.220$. Đường nét đứt của @eq:qnwt-armijo-w nằm dưới $\varphi$ trên $(1.578, 1.8)$ và với $t > 3.422$. Còn lại các bước được tô màu $[0.220, 1.578] \cup [1.8, 3.422]$.
 :::
 
 ::: theorem thm:qnwt-wolfe-exists (Các bước Wolfe tồn tại)
@@ -107,7 +107,7 @@ Nocedal và Wright chọn các bước thử bằng nội suy [@nocedal2006, Alg
 ::: algorithm alg:qnwt-bfgs (Phương pháp BFGS)
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$ và một dung sai $\varepsilon$.
 1. đặt $x = x_0$, $H = I$ và $g = \nabla f(x)$
-2. với $k = 0, 1, 2, \dots$ khi $\lVert g \rVert \ge \varepsilon$:
+2. với $k = 0, 1, 2, \dots$ trong khi $\lVert g \rVert \ge \varepsilon$:
 3. | đặt $p = -H g$, và tìm $t$ bằng @alg:qnwt-wolfe-search với $c_1 = 10^{-4}$ và $c_2 = 0.9$
 4. | đặt $s = tp$, $x = x + s$, $y = \nabla f(x) - g$ và $g = \nabla f(x)$
 5. | nếu $k = 0$, đặt $H = (s^{\mathsf T} y / y^{\mathsf T} y) \, I$
@@ -138,7 +138,7 @@ Trên hàm Rosenbrock từ $(-1.2, 1)$, BFGS đưa $\lVert \nabla f \rVert$ xu�
 Trên một hàm bậc hai lồi chặt với tìm kiếm theo đường chính xác, BFGS tới điểm cực tiểu sau nhiều nhất $n$ bước. Nếu nó cần đúng $n$ bước, thì $B_n$ là ma trận Hesse [@nocedal2006, Chapter 6] (@fig:qnwt-bfgs).
 
 ::: figure fig:qnwt-bfgs {fig=c4-qnwt-bfgs width=0.7}
-Các elip $z^{\mathsf T} B_k z = 1$ của BFGS trên $\frac12 x^{\mathsf T} A x$, với $A$ có các hàng $(6, 2)$ và $(2, 3)$, từ $x_0 = (1, 1.5)$, $B_0 = I$, với tìm kiếm theo đường chính xác. $B_1$ có các trị riêng $0.985$ và $6.978$, và $B_2 = A$. Vì $B_1 s_0 = A s_0$, các elip của $B_1$ và $A$ gặp nhau trên đường thẳng của $s_0$ (đường gạch).
+Các elip $z^{\mathsf T} B_k z = 1$ của BFGS trên $\frac12 x^{\mathsf T} A x$, với $A$ có các hàng $(6, 2)$ và $(2, 3)$, từ $x_0 = (1, 1.5)$, $B_0 = I$, với tìm kiếm theo đường chính xác. $B_1$ có các trị riêng $0.985$ và $6.978$, và $B_2 = A$. Vì $B_1 s_0 = A s_0$, các elip của $B_1$ và $A$ gặp nhau trên đường thẳng của $s_0$ (nét đứt).
 :::
 
 Cập nhật DFP cũ hơn [@davidon1959] là @eq:qnwt-bfgs-h với $B$ thay cho $H$ và $y$ đổi chỗ với $s$. Nó sửa một ma trận kém chậm hơn [@nocedal2006, Section 6.1]. Cập nhật đối xứng hạng một $B_{k+1} = B_k + v v^{\mathsf T} / (v^{\mathsf T} s)$, $v = y - B_k s$, thỏa mãn phương trình cát tuyến, nhưng nó có thể mất tính xác định dương (@exr:qnwt-sr1).
@@ -161,7 +161,7 @@ Chạy BFGS trên một hàm $f$ khả vi liên tục hai lần với các bư�
 2. Nếu $x_k \to x^*$, trong đó $\nabla^2 f(x^*)$ xác định dương và $\nabla^2 f$ Lipschitz gần $x^*$, và $\sum_k \lVert x_k - x^* \rVert < \infty$, thì $t_k = 1$ với mọi $k$ đủ lớn, và sự hội tụ là siêu tuyến tính.
 :::
 
-Chúng ta phát biểu định lý mà không chứng minh [@nocedal2006, Theorems 6.5 and 6.6]. Dưới phần 1 các điểm lặp hội tụ tuyến tính, nên tổng trong phần 2 hữu hạn, và chứng minh của phần 2 kiểm tra @eq:qnwt-dennis-more. Trên hàm Rosenbrock, chuẩn của gradient giảm từ $1.1$ sau bước $26$ xuống dưới $10^{-8}$ sau bước $33$ (@fig:qnwt-rates). Với $f$ không lồi, chưa có kết quả toàn cục tổng quát nào cho BFGS.
+Chúng ta phát biểu định lý mà không chứng minh [@nocedal2006, Theorems 6.5 and 6.6]. Dưới các giả thiết của phần 1, các điểm lặp hội tụ tuyến tính, nên tổng trong phần 2 hữu hạn, và chứng minh của phần 2 kiểm tra @eq:qnwt-dennis-more. Trên hàm Rosenbrock, chuẩn của gradient giảm từ $1.1$ sau bước $26$ xuống dưới $10^{-8}$ sau bước $33$ (@fig:qnwt-rates). Với $f$ không lồi, chưa có kết quả toàn cục tổng quát nào cho BFGS.
 
 ::: check chk:qnwt-bfgs
 Trong một biến cho $b_k = 2$, $s_k = 1$ và $y_k = 3$. Tính $b_{k+1}$ bằng @eq:qnwt-bfgs-b và $h_{k+1}$ bằng @eq:qnwt-bfgs-h. Điều gì sai nếu $y_k = -1$, và điều kiện nào của một phép tìm kiếm theo đường Wolfe ngăn điều đó?

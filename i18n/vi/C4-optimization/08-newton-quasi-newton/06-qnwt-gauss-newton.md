@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một mô hình với các tham số $x \in \mathbb{R}^n$ dự đoán $N \ge n$ phép đo. Các độ lệch tạo thành ánh xạ phần dư $r : \mathbb{R}^n \to \mathbb{R}^N$, và ta cực tiểu hóa $f(x) = \frac12 \lVert r(x) \rVert^2$. Cho $J(x)$ là [[jacobian-matrix|ma trận Jacobi]] cỡ $N \times n$ của $r$, với các hàng $\nabla r_i(x)^{\mathsf T}$. Quy tắc dây chuyền cho
 $$ \nabla f(x) = J(x)^{\mathsf T} r(x) , \qquad \nabla^2 f(x) = J(x)^{\mathsf T} J(x) + \sum_{i=1}^N r_i(x) \, \nabla^2 r_i(x) . $$ {#eq:qnwt-ls-hessian}
-Số hạng thứ nhất chỉ cần đạo hàm bậc nhất. Số hạng thứ hai nhỏ khi các phần dư nhỏ hoặc khi $r$ gần với một ánh xạ affine.
+Số hạng thứ nhất chỉ cần đạo hàm bậc nhất. Số hạng thứ hai nhỏ khi các phần dư nhỏ hoặc khi $r$ gần với một ánh xạ afin.
 
 ## Phương pháp Gauss-Newton
 
@@ -48,10 +48,10 @@ Ta khớp một đường tròn với tâm $c$ và bán kính $R$ vào các đi�
 
 Các điểm $(4, 2)$, $(1, 5)$, $(-2, 2)$ và $(1 + 3\cos 1, 2 + 3\sin 1)$ nằm trên đường tròn tâm $(1, 2)$ bán kính $3$, nên phần dư tại nghiệm bằng không. Từ $(0, 0, 1)$ các giá trị của $f$ là $25.04$, $2.854$, $0.04366$, $7.86 \cdot 10^{-6}$, $5.6 \cdot 10^{-13}$, $6 \cdot 10^{-27}$ và $0$. Số mũ gần như gấp đôi sau mỗi bước, và phương pháp khôi phục $(1, 2, 3)$ tới $10^{-10}$ (`TestCircle`).
 
-@fig:qnwt-circle-fit có 14 điểm có nhiễu, và tại phép khớp $\lvert r_i \rvert$ lớn nhất là $0.226$. Các sai số $\lVert x_k - x^* \rVert$ giảm từ $3.0$ xuống $2.7 \cdot 10^{-12}$ trong sáu bước. Từ $k = 3$ trở đi, mỗi sai số khoảng $0.003$ lần sai số trước: hội tụ tuyến tính nhưng nhanh. Tại $x^*$ ta có $s^2 = 1.604$ và $\lVert S \rVert / s^2 = 0.012$, nên @eq:qnwt-gn-rate cho phép hệ số $0.012$.
+@fig:qnwt-circle-fit có 14 điểm có nhiễu, và tại nghiệm khớp $\lvert r_i \rvert$ lớn nhất là $0.226$. Các sai số $\lVert x_k - x^* \rVert$ giảm từ $3.0$ xuống $2.7 \cdot 10^{-12}$ trong sáu bước. Từ $k = 3$ trở đi, mỗi sai số khoảng $0.003$ lần sai số trước: hội tụ tuyến tính nhưng nhanh. Tại $x^*$ ta có $s^2 = 1.604$ và $\lVert S \rVert / s^2 = 0.012$, nên @eq:qnwt-gn-rate cho phép hệ số $0.012$.
 
 ::: figure fig:qnwt-circle-fit {fig=c4-qnwt-circle-fit width=0.8}
-Gauss-Newton khớp một đường tròn vào 14 điểm có nhiễu. Đường tròn gạch là điểm xuất phát $x_0 = (0, 0, 1)$, đường tròn chấm là $x_1$, và đường tròn liền là phép khớp $x^*$, với tâm $c = (1.034, 1.987)$ và bán kính $3.004$.
+Gauss-Newton khớp một đường tròn vào 14 điểm có nhiễu. Đường tròn nét đứt là điểm xuất phát $x_0 = (0, 0, 1)$, đường tròn nét chấm là $x_1$, và đường tròn liền là phép khớp $x^*$, với tâm $c = (1.034, 1.987)$ và bán kính $3.004$.
 :::
 
 ## Phương pháp Levenberg-Marquardt

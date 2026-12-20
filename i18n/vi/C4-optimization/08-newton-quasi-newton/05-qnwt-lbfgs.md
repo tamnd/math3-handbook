@@ -31,7 +31,7 @@ Vì $V_i q = q - (\sigma_i s_i^{\mathsf T} q) y_i$, vòng thứ nhất tính $q_
 ::: algorithm alg:qnwt-lbfgs (L-BFGS)
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$, bộ nhớ $m$ và một dung sai $\varepsilon$.
 1. đặt $x = x_0$ và $g = \nabla f(x)$, chưa lưu cặp nào
-2. khi $\lVert g \rVert \ge \varepsilon$:
+2. trong khi $\lVert g \rVert \ge \varepsilon$:
 3. | tính $r = H g$ bằng @prop:qnwt-two-loop với $\gamma$ của @eq:qnwt-gamma ($\gamma = 1$ khi chưa có cặp nào), và đặt $p = -r$
 4. | tìm $t$ bằng @alg:qnwt-wolfe-search với $c_1 = 10^{-4}$ và $c_2 = 0.9$
 5. | đặt $s = tp$, $x = x + s$, $y = \nabla f(x) - g$ và $g = \nabla f(x)$

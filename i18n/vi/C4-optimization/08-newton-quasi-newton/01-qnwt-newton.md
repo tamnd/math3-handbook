@@ -20,7 +20,7 @@ $$ \nabla^2 f(x_k) \, p = - \nabla f(x_k) , $$ {#eq:qnwt-newton-system}
 tức là điểm cực tiểu của mô hình @eq:qnwt-model. **Phương pháp Newton cho bài toán cực tiểu** bắt đầu tại $x_0$ và đặt $x_{k+1} = x_k + p_k$ với $k = 0, 1, 2, \dots$
 :::
 
-Vậy đây là [[newton-method|phương pháp Newton]] của N1 (@alg:newton) và N2 (@alg:newton-rn) áp dụng cho $\nabla f = 0$, với ma trận Jacobi là ma trận Hesse. Với một biến, bước là $x_{k+1} = x_k - f'(x_k) / f''(x_k)$. Bài toán cực tiểu thêm ba điều: ma trận Hesse đối xứng, nó xác định dương gần một điểm cực tiểu chặt (@prop:kkt-second-order-unconstrained), và các giá trị của $f$ có thể đánh giá một bước.
+Vậy đây là [[newton-method|phương pháp Newton]] của N1 (@alg:newton) và N2 (@alg:newton-rn) áp dụng cho $\nabla f = 0$, mà ma trận Jacobi của nó là ma trận Hesse. Với một biến, bước là $x_{k+1} = x_k - f'(x_k) / f''(x_k)$. Bài toán cực tiểu thêm ba điều: ma trận Hesse đối xứng, nó xác định dương gần một điểm cực tiểu chặt (@prop:kkt-second-order-unconstrained), và các giá trị của $f$ có thể đánh giá một bước.
 
 Ví dụ, cho $f(x) = x - \log x$ trên $x > 0$. Khi đó $f'(x) = 1 - 1/x$ và $f''(x) = 1/x^2$, nên $f$ lồi chặt với điểm cực tiểu $x^* = 1$. Tại $x_0 = 0.5$ ta có $f'(0.5) = -1$ và $f''(0.5) = 4$, nên mô hình là $f(0.5) - (x - 0.5) + 2 (x - 0.5)^2$. Điểm cực tiểu của nó là $x_1 = 0.5 + \frac14 = 0.75$. @fig:qnwt-model cho thấy mô hình và hàm.
 
@@ -72,7 +72,7 @@ $$ 1 - x_{k+1} = (1 - x_k)^2 $$
 một cách chính xác. Từ $x_0 = 0.5$ các điểm lặp là $0.75$, $0.9375$, $0.99609375$, $0.9999847412109375$, và sai số $1 - x_k$ là $0.5^{2^k}$ (`TestXMinusLog`). @fig:qnwt-quadratic vẽ sai số này.
 
 ::: figure fig:qnwt-quadratic {fig=c4-qnwt-quadratic width=0.8}
-Sai số $1 - x_k$ trên thang logarit với $f(x) = x - \log x$ từ $x_0 = 0.5$. Với phương pháp Newton, $\log_{10} (1 - x_k)$ là $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ tại $k = 1, \dots, 5$. Phương pháp hạ gradient với bước $\frac14 = 1/L$, trong đó $L = 4$ chặn $f''$ trên $[0.5, \infty)$, giảm sai số khoảng $\frac34$ lần mỗi bước và vẫn ở mức $0.0076$ tại $k = 12$.
+Sai số $1 - x_k$ trên thang logarit với $f(x) = x - \log x$ từ $x_0 = 0.5$. Với phương pháp Newton, $\log_{10} (1 - x_k)$ là $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ tại $k = 1, \dots, 5$. Phương pháp hạ gradient với bước $\frac14 = 1/L$, trong đó $L = 4$ chặn $f''$ trên $[0.5, \infty)$, nhân sai số với một hệ số gần $\frac34$ mỗi bước và vẫn ở mức $0.0076$ tại $k = 12$.
 :::
 
 Định lý này thận trọng. Ở đây $\mu = f''(1) = 1$ và $L = \max \lvert f''' \rvert = 2/(1 - r)^3$ trên $[1 - r, 1 + r]$, nên $r = \mu/(2L)$ cho $r \approx 0.152$. Nhưng công thức chính xác cho thấy sự hội tụ từ mọi $x_0 \in (0, 2)$.
