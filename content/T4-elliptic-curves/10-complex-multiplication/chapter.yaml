@@ -1,0 +1,5 @@
+title: A first look at complex multiplication
+budget: 28
+concepts: [complex-multiplication, imaginary-quadratic-order, binary-quadratic-form, reduced-quadratic-form, form-class-number, singular-modulus, hilbert-class-polynomial]
+figures: [t4-cmul-opening, t4-cmul-orders, t4-cmul-fundamental-domain, t4-cmul-reduction, t4-cmul-class-numbers, t4-cmul-class-one, t4-cmul-j-values, t4-cmul-q-series, t4-cmul-gaussian]
+sources: [gauss1801, weber1908, deuring1941, heegner1952, stark1967, cox2013, atkin1993, serre1973, silverman2009, irelandrosen1990, washington2008]

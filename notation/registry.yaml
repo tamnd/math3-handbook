@@ -501,6 +501,8 @@ symbols:
         scope: C1/12-stiffness
       - scope: D4
         meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
+      - scope: T4/10-complex-multiplication
+        meaning: the multipliers c with c Lambda inside Lambda
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -925,6 +927,8 @@ symbols:
         scope: F3
       - meaning: the relaxation parameter of successive over-relaxation
         scope: C1/08-iterative-methods
+      - scope: T4/10-complex-multiplication
+        meaning: the cube root of 1 given by (-1 + sqrt(-3))/2
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2360,6 +2364,8 @@ symbols:
         meaning: the k-th homology of a chain complex C
       - scope: G5
         meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, and the relative homology H_n(X, A) of a pair
+      - scope: T4/10-complex-multiplication
+        meaning: the Hilbert class polynomial of D
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -3596,6 +3602,8 @@ symbols:
         meaning: the logarithmic height log H(x) of a rational number, and the naive height h(x(P)) of a point
       - meaning: the entropy -\sum_a \nu_a \log \nu_a
         scope: P3/08-large-deviations
+      - scope: T4/10-complex-multiplication
+        meaning: the class number of a discriminant D
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -4425,6 +4433,9 @@ symbols:
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
     volume: G2
+    local:
+      - scope: T4/10-complex-multiplication
+        meaning: the discriminant of an imaginary quadratic field K
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
@@ -4496,6 +4507,9 @@ symbols:
     meaning: the octahedral group, the rotation group of a cube or a regular octahedron with centre 0
     concept: octahedral-group
     volume: G2
+    local:
+      - scope: T4/10-complex-multiplication
+        meaning: an order in an imaginary quadratic field
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -5663,6 +5677,9 @@ symbols:
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
     volume: G4
+    local:
+      - scope: T4/10-complex-multiplication
+        meaning: the automorphism (x, y) -> (omega x, y) of y^2 = x^3 + 1
   - latex: 'F^*'
     meaning: the map induced on cohomology by a smooth map F
     concept: induced-map-cohomology
@@ -6242,6 +6259,19 @@ symbols:
     meaning: the image curve of the isogeny with kernel G given by Velu's formulas
     concept: velu-formulas
     volume: T4
+  # T4 Elliptic Curves, Chapter 10
+  - latex: '[i]'
+    meaning: the automorphism (x, y) -> (-x, iy) of y^2 = x^3 - x
+    concept: complex-multiplication
+    volume: T4
+  - latex: '\mathcal{O}_{.}'
+    meaning: the order of discriminant D, or the ring of integers O_K of a field K
+    concept: imaginary-quadratic-order
+    volume: T4
+  - latex: '[., ., .]'
+    meaning: the binary quadratic form a x^2 + b x y + c y^2
+    concept: binary-quadratic-form
+    volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'
     meaning: the space of the real sequences that tend to 0, with the sup norm
@@ -6540,6 +6570,8 @@ symbols:
     local:
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
+      - scope: T4/10-complex-multiplication
+        meaning: the number e^(2 pi i tau)
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
