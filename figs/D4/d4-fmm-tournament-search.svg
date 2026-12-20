@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.43pt" height="162.3pt" viewBox="0 0 376.43 162.3">
-<!-- figure d4-fmm-tournament-search from figs/D4/d4-fmm-tournament-search.py, function search; no label -->
-<metadata id="m3-figure">{"name": "d4-fmm-tournament-search", "source": "figs/D4/d4-fmm-tournament-search.py", "function": "search", "labels": [], "sha256": "db42fff966bf7da87ec70dd08c3b8951c310703974378f148c4aa3e85300e281", "alt": "Two panels. (a) Seven dots on a circle with an arrow for each of the 21 games of the first tournament with property S_2 that the search finds. (b) Dots for the fraction of random tournaments with S_2, rising from near 0 at n = 7 to about 0.7 at n = 25, above a curve for the bound of the union bound, which is positive from n = 21 on."}</metadata>
+<!-- figure d4-fmm-tournament-search from figs/D4/d4-fmm-tournament-search.py, function search; fig:fmm-tournament-search -->
+<metadata id="m3-figure">{"name": "d4-fmm-tournament-search", "source": "figs/D4/d4-fmm-tournament-search.py", "function": "search", "labels": ["fig:fmm-tournament-search"], "sha256": "db42fff966bf7da87ec70dd08c3b8951c310703974378f148c4aa3e85300e281", "alt": "Two panels. (a) Seven dots on a circle with an arrow for each of the 21 games of the first tournament with property S_2 that the search finds. (b) Dots for the fraction of random tournaments with S_2, rising from near 0 at n = 7 to about 0.7 at n = 25, above a curve for the bound of the union bound, which is positive from n = 21 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

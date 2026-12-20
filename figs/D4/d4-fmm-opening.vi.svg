@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.28pt" height="172.82pt" viewBox="0 0 349.28 172.82">
-<!-- figure d4-fmm-opening from figs/D4/d4-fmm-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d4-fmm-opening", "source": "figs/D4/d4-fmm-opening.py", "function": "opening", "labels": [], "sha256": "5bd1d4082c5562bfc1afc5d886f612e9121dae2c2e6d3baf6f26c896c4a1e583", "alt": "Two panels, each with seven dots on a circle labelled 0 to 6. (a) Arrows for all 21 games: each player beats the players 1, 2 and 4 steps further around. (b) Three pairs of players are colored, and from the common winner of each pair two arrows of the same color point to the pair: 6 beats 0 and 1, 1 beats 2 and 4, and 2 beats 3 and 6."}</metadata>
+<!-- figure d4-fmm-opening from figs/D4/d4-fmm-opening.py, function opening; fig:fmm-opening -->
+<metadata id="m3-figure">{"name": "d4-fmm-opening", "source": "figs/D4/d4-fmm-opening.py", "function": "opening", "labels": ["fig:fmm-opening"], "sha256": "ad887658ebb095e9247dc9c4681e92fd088f983f98a28d2113cc979b45b72063", "alt": "Two panels, each with seven dots on a circle labeled 0 to 6. (a) Arrows for all 21 games: each player beats the players 1, 2 and 4 steps further around. (b) Three pairs of players are colored, and from the common winner of each pair two arrows of the same color point to the pair: 6 beats 0 and 1, 0 beats 2 and 4, and 2 beats 3 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

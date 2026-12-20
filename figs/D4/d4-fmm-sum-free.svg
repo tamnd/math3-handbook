@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.96pt" height="169.5pt" viewBox="0 0 376.96 169.5">
-<!-- figure d4-fmm-sum-free from figs/D4/d4-fmm-sum-free.py, function sum_free; no label -->
-<metadata id="m3-figure">{"name": "d4-fmm-sum-free", "source": "figs/D4/d4-fmm-sum-free.py", "function": "sum_free", "labels": [], "sha256": "3ab66fcd73174a3eebdb67355d78bfa2b0f4532fd3cec3961d013755386e8953", "alt": "Two panels. (a) A circle with the residues 0 to 16 modulo 17 marked, a thick arc over 6 to 11, and six dots for 2b with b in B, three of them on the arc, labelled 3, 5 and 13. (b) Bars for the multipliers x from 1 to 16, each of height 2 or 3, with a dashed line at the mean 2.25 just above a dotted line at 2."}</metadata>
+<!-- figure d4-fmm-sum-free from figs/D4/d4-fmm-sum-free.py, function sum_free; fig:fmm-sum-free -->
+<metadata id="m3-figure">{"name": "d4-fmm-sum-free", "source": "figs/D4/d4-fmm-sum-free.py", "function": "sum_free", "labels": ["fig:fmm-sum-free"], "sha256": "4eb08a4e540c505b20f3b14a8bfb85cdf4ef473d969f1c77c8b2960c6882aec1", "alt": "Two panels. (a) A circle with the residues 0 to 16 modulo 17 marked, a thick arc over 6 to 11, and six dots for 2b with b in B, three of them on the arc, labeled 3, 5 and 13. (b) Bars for the multipliers x from 1 to 16, each of height 2 or 3, with a dashed line at the mean 2.25 just above a dotted line at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
