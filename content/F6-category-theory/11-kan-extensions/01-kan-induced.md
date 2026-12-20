@@ -51,10 +51,6 @@ We prove the second count, and @exr:kan-induced-orbits gives the first one. Let 
 
 @fig:kan-induced shows an instance in $S_3$, where $X$ is $H$ acting on itself by $s^k \mapsto s^k \cdot 0$. So $G \times_H X$ is $G$ acting on itself, by $[g, h] \mapsto g h$.
 
-::: figure fig:kan-induced {fig=f6-kan-induced width=0.95}
-The induced $S_3$-set $G \times_H X$ for $H = \{e, s\}$ with $s = (1\,2)$, and $X = \{0, 1\}$ with $s$ acting as the swap. Left: the $12$ pairs $(g, x)$, with one column for each $g \in S_3$ and the columns of each left coset $g H$ side by side. A segment joins the two pairs $(g s, x)$ and $(g, s \cdot x)$ of one class. Right: the $6$ classes $[g, x]$ in $3$ blocks, one for each coset $g H$, and the action of $t = (1\,2\,3)$, which moves each block to the next one. The program finds $6$ classes of $2$ pairs each, so $|G \times_H X| = [G : H] \, |X| = 3 \cdot 2$. For the trivial action of $H$ on $X$ it finds $6$ classes in $2$ orbits.
-:::
-
 Three more instances show the range of the construction.
 
 1. *One point.* For the $H$-set $X = \{\ast\}$, the class $[g, \ast]$ is the coset $g H$, so $G \times_H \{\ast\}$ is the $G$-set $G / H$ of left cosets.
