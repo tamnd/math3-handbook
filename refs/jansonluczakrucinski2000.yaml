@@ -1,0 +1,11 @@
+key: jansonluczakrucinski2000
+type: book
+authors: [Svante Janson, Tomasz Łuczak, Andrzej Ruciński]
+title: Random Graphs
+publisher: Wiley
+series: Wiley-Interscience Series in Discrete Mathematics and Optimization
+year: 2000
+isbn: 978-0-471-17541-4
+doi: 10.1002/9781118032718
+open: false
+note: A standard book on random graphs, with Janson's inequality, thresholds of small subgraphs, the phase transition and the chromatic number.

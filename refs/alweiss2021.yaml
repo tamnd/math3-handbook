@@ -1,0 +1,13 @@
+key: alweiss2021
+type: article
+authors: [Ryan Alweiss, Shachar Lovett, Kewen Wu, Jiapeng Zhang]
+title: Improved bounds for the sunflower lemma
+journal: Annals of Mathematics
+volume: 194
+number: 3
+year: 2021
+pages: 795-815
+doi: 10.4007/annals.2021.194.3.5
+url: https://arxiv.org/abs/1908.08483
+open: true
+note: Proves that a family of more than (C p^3 log w log log w)^w sets of size w has a sunflower with p petals, by a spread lemma for random sets.

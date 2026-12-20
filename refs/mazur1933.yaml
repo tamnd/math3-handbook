@@ -1,0 +1,11 @@
+key: mazur1933
+type: article
+authors: [Stanisław Mazur]
+title: "Über konvexe Mengen in linearen normierten Räumen"
+journal: Studia Mathematica
+volume: 4
+year: 1933
+pages: 70-84
+doi: 10.4064/sm-4-1-70-84
+open: true
+note: In German. Proves that an open convex set in a normed space and a point outside it are separated by a closed hyperplane, with the Minkowski functional of the set, and draws the consequences for closed convex sets. Verified through the DOI record of the Institute of Mathematics of the Polish Academy of Sciences.

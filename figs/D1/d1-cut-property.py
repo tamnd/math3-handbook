@@ -31,5 +31,5 @@ ALT = ("Seven dots a to g with eleven edges, each with a number from 1 to 11. A 
 def cut_property(c):
     graph_plot(c, POS, EDGES, labels=LAB, lpos=LPOS, accent=[E], light=[e for e in EDGES if e not in CUT])
     weights(c)
-    c.rounded_rect(1.15, 0.8, 3.1, 1.95, 0.15, color="muted", dash="dashed", width=0.5)
-    c.label((3.15, 1.9), "S", pos="right", color="muted")
+    c.rounded_rect(1.15, 0.8, 3.3, 1.95, 0.15, color="muted", dash="dashed", width=0.5)
+    c.label((3.35, 1.9), "S", pos="right", color="muted")

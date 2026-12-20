@@ -1,0 +1,12 @@
+key: raghavan1988
+type: article
+authors: [Prabhakar Raghavan]
+title: "Probabilistic construction of deterministic algorithms: approximating packing integer programs"
+journal: Journal of Computer and System Sciences
+volume: 37
+number: 2
+year: 1988
+pages: 130-143
+doi: 10.1016/0022-0000(88)90003-7
+open: false
+note: Introduces pessimistic estimators, which turn a proof by the Chernoff bound into a deterministic rounding algorithm.

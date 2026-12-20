@@ -1,0 +1,9 @@
+title: "Dữ liệu dưới dạng ma trận"
+budget: 26
+concepts: [one-hot-encoding, standardized-data, correlation-matrix-data, mahalanobis-distance, whitening, cosine-similarity, dissimilarity-matrix, missing-data, curse-of-dimensionality]
+figures: [c5-dmx-opening, c5-dmx-table, c5-dmx-scatter-matrix, c5-dmx-scaling, c5-dmx-correlation, c5-dmx-mahalanobis, c5-dmx-whitening, c5-dmx-missing, c5-dmx-concentration, c5-dmx-parallel]
+sources: [fisher1936, anderson1935, bezdek1999, gorman2014, azzalini1990, cortez2009, street1993, alpaydin1998, quinlan1993, zachary1977, geonames, mahalanobis1936, schoenberg1935, rubin1976, tukey1977, bellman1961, jolliffe2002, strang2019]
+source: content/C5-data-analysis/01-data-as-matrices/chapter.yaml
+source_hash: "904ee14f"
+translator: agent
+reviewed_by: ""

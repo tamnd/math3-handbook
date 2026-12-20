@@ -57,6 +57,6 @@ def recursion(c):
         for p in pts:
             c.point(p, r=1.9)
         c.label((ctr[0] + RX, ctr[1]), name, pos="right", size="small")
-        c.label(pts[2], cl, pos="above" if name == "A" else "below", size="scriptsize")
+        c.label(pts[2], cl, pos="right", size="scriptsize")
     c.point(V, r=2.4)
     c.label(V, "v", pos="left", size="small")

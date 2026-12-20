@@ -1,0 +1,12 @@
+key: bollobas1988
+type: article
+authors: [Béla Bollobás]
+title: The chromatic number of random graphs
+journal: Combinatorica
+volume: 8
+number: 1
+year: 1988
+pages: 49-55
+doi: 10.1007/BF02122551
+open: false
+note: Proves that the chromatic number of a random graph with edge probability 1/2 is asymptotic to n/(2 log_2 n), by a martingale bound on the clique number.

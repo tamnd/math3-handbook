@@ -1686,3 +1686,29 @@ N7 Chapter 3 (bounded operators and dual spaces) chose these words. The registry
 | jump, slope (figure labels) | nhảy, hệ số góc |
 | conjugate space (Banach's term), Banach limit | không gian liên hợp, giới hạn Banach |
 | rank-nullity theorem | định lý hạng và số khuyết |
+
+N7 Chapter 4 (the Hahn-Banach theorem) chose these words. The registry gives phiếm hàm dưới tuyến tính, định lý Hahn-Banach, song đối ngẫu của không gian định chuẩn, phép nhúng chính tắc vào song đối ngẫu, tập hút, tập cân, phiếm hàm Minkowski (form: cỡ), định lý tách Hahn-Banach and giới hạn Banach. This pull request changes the registry word for the bidual from “đối ngẫu thứ hai” to “song đối ngẫu”, the word of A2 and N7 Chapters 1 to 3.
+
+| English | Vietnamese |
+|---|---|
+| gauge | cỡ |
+| subadditive; positively homogeneous; dominated by | dưới cộng tính; thuần nhất dương; bị trội bởi |
+| norm-preserving extension; one step of the extension | mở rộng bảo toàn chuẩn; một bước mở rộng |
+| norming functional; enough functionals; separate points | phiếm hàm đạt chuẩn; đủ phiếm hàm; tách điểm |
+| chain; totally ordered; comparable; transfinite induction | xích; được sắp thứ tự toàn phần; so sánh được; quy nạp siêu hạn |
+| evaluation map | ánh xạ lấy giá trị (as in A2) |
+| complemented (subspace); annihilator | bù được; linh hóa tử |
+| unit ball, closed ball, open ball; unit sphere | hình cầu đơn vị, hình cầu đóng, hình cầu mở; mặt cầu đơn vị (as in N7 Chapters 1 to 3) |
+| piece, rising piece, falling piece (of a piecewise linear function); slope | khúc, khúc đi lên, khúc đi xuống; độ dốc |
+| half-space; half-plane; strip, band | nửa không gian; nửa mặt phẳng; dải |
+| strict separation; separating line | tách chặt; đường thẳng tách |
+| ring (annulus); comb; polygon; box | vành khuyên; cái lược; đa giác; hình hộp |
+| outer normal; counterclockwise | vectơ pháp tuyến hướng ra ngoài; ngược chiều kim đồng hồ |
+| relative interior point; affine span | điểm trong tương đối; bao afin |
+| strictly convex; uniformly convex | lồi chặt; lồi đều |
+| supremum; infimum | cận trên đúng; cận dưới đúng |
+| finitely additive; natural density; window | cộng tính hữu hạn; mật độ tự nhiên; cửa sổ |
+| weakly bounded; weakly closed | bị chặn yếu; đóng yếu |
+| strong duality theorem; feasible point | định lý đối ngẫu mạnh; điểm chấp nhận được |
+| convex conjugate; subdifferential; optimal control | liên hợp lồi; dưới vi phân; điều khiển tối ưu |
+| well defined | xác định tốt |

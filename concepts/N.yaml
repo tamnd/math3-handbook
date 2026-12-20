@@ -7809,3 +7809,87 @@
   home: N7/03-bounded-operators/07-bop-isometry
   prerequisites: [isomorphism-normed, isometry]
   mathlib: LinearIsometryEquiv
+- id: sublinear-functional
+  term:
+    en: sublinear functional
+    vi: phiếm hàm dưới tuyến tính
+  forms:
+    en: [sublinear functionals, sublinear]
+    vi: [các phiếm hàm dưới tuyến tính, dưới tuyến tính]
+  home: N7/04-hahn-banach/02-hahn-analytic
+  prerequisites: [linear-functional]
+  mathlib: none
+- id: hahn-banach-theorem
+  term:
+    en: Hahn-Banach theorem
+    vi: định lý Hahn-Banach
+  home: N7/04-hahn-banach/02-hahn-analytic
+  prerequisites: [sublinear-functional, zorns-lemma, normed-dual-space]
+  mathlib: exists_extension_of_le_sublinear
+- id: absorbing-set
+  term:
+    en: absorbing set
+    vi: tập hút
+  forms:
+    en: [absorbing sets, absorbing]
+    vi: [các tập hút, hút]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [convex-set]
+  mathlib: Absorbent
+- id: balanced-set
+  term:
+    en: balanced set
+    vi: tập cân
+  forms:
+    en: [balanced sets, balanced]
+    vi: [các tập cân, cân]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [convex-set]
+  mathlib: Balanced
+- id: minkowski-functional
+  term:
+    en: Minkowski functional
+    vi: phiếm hàm Minkowski
+  forms:
+    en: [Minkowski functionals, gauge]
+    vi: [các phiếm hàm Minkowski, cỡ]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [absorbing-set, sublinear-functional]
+  mathlib: gauge
+- id: hahn-banach-separation
+  term:
+    en: Hahn-Banach separation theorem
+    vi: định lý tách Hahn-Banach
+  home: N7/04-hahn-banach/06-hahn-separation
+  prerequisites: [minkowski-functional, hahn-banach-theorem, hyperplane]
+  mathlib: geometric_hahn_banach_open
+- id: normed-bidual
+  term:
+    en: bidual of a normed space
+    vi: song đối ngẫu của không gian định chuẩn
+  forms:
+    en: [bidual, biduals of normed spaces]
+    vi: [song đối ngẫu, không gian song đối ngẫu]
+  home: N7/04-hahn-banach/04-hahn-bidual
+  prerequisites: [normed-dual-space, double-dual]
+  mathlib: none
+- id: canonical-embedding-bidual
+  term:
+    en: canonical embedding into the bidual
+    vi: phép nhúng chính tắc vào song đối ngẫu
+  forms:
+    en: [canonical embedding]
+    vi: [phép nhúng chính tắc]
+  home: N7/04-hahn-banach/04-hahn-bidual
+  prerequisites: [normed-bidual, isometry]
+  mathlib: NormedSpace.inclusionInDoubleDualLi
+- id: banach-limit
+  term:
+    en: Banach limit
+    vi: giới hạn Banach
+  forms:
+    en: [Banach limits]
+    vi: [các giới hạn Banach]
+  home: N7/04-hahn-banach/07-hahn-banach-limit
+  prerequisites: [normed-dual-space, sequence-space, hahn-banach-theorem]
+  mathlib: none

@@ -1,0 +1,5 @@
+title: "The Hahn-Banach theorem"
+budget: 30
+concepts: [sublinear-functional, hahn-banach-theorem, normed-bidual, canonical-embedding-bidual, absorbing-set, balanced-set, minkowski-functional, hahn-banach-separation, banach-limit]
+figures: [n7-hahn-opening, n7-hahn-sublinear, n7-hahn-one-step, n7-hahn-supporting, n7-hahn-gauge, n7-hahn-separation, n7-hahn-strict, n7-hahn-not-convex, n7-hahn-banach-limit]
+sources: [banach1923, hahn1927, banach1929, banach1929b, banach1932, mazur1933, bohnenblustsobczyk1938, folland1999, brezis2011, mathlib2026]

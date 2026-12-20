@@ -1,0 +1,13 @@
+key: foxsudakov2011
+type: article
+authors: [Jacob Fox, Benny Sudakov]
+title: Dependent random choice
+journal: Random Structures and Algorithms
+volume: 38
+number: 1-2
+year: 2011
+pages: 68-99
+doi: 10.1002/rsa.20344
+url: https://arxiv.org/abs/0909.3271
+open: true
+note: A survey of dependent random choice, with its uses for Turán numbers of bipartite graphs, Ramsey numbers of sparse graphs and additive combinatorics.

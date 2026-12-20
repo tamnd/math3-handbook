@@ -8,6 +8,7 @@ and the root question a <= b. The leaves are placed one unit apart in the order 
 above the middle of its two children.
 """
 
+import math
 from itertools import permutations
 
 from mhb.figlib import FULL, figure, style, tint
@@ -81,8 +82,10 @@ def decision_tree(c):
             ch = pre + (ans,)
             cx, cy = place(ch), -len(ch) * DY
             c.segment((x, y - BH / 2), (cx, cy + BH / 2), color="muted", width=style.CTRL)
-            mx, my = (x + cx) / 2, (y + cy) / 2
-            c.text((mx, my), "yes" if ans else "no", pos="left" if ans else "right", size="footnotesize",
+            mx, my = x + 0.6 * (cx - x), y + 0.6 * (cy - y)
+            # the word goes on the outer side of the branch, square to it, so it does not touch the line
+            nx, ny = (cy - y, x - cx) if ans else (y - cy, cx - x)
+            c.text((mx, my), "yes" if ans else "no", pos=math.degrees(math.atan2(ny, nx)), size="footnotesize",
                    color="muted", gap=3)
     for pre, v in TREE.items():
         x, y = place(pre), -len(pre) * DY

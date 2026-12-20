@@ -1,0 +1,12 @@
+key: erdoslovasz1975
+type: inproceedings
+authors: [Paul Erdős, László Lovász]
+title: Problems and results on 3-chromatic hypergraphs and some related questions
+venue: "Infinite and Finite Sets (Colloquia Mathematica Societatis János Bolyai 10), Keszthely, 1973"
+editors: [András Hajnal, Richard Rado, Vera T. Sós]
+publisher: North-Holland
+pages: 609-627
+year: 1975
+url: https://users.renyi.hu/~p_erdos/1975-34.pdf
+open: true
+note: The paper that states and proves the local lemma, in a symmetric form with the condition 4pd <= 1, and uses it for colourings of hypergraphs with two colours. The constant e p (d + 1) <= 1 is due to Spencer (spencer1977).

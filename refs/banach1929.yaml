@@ -1,0 +1,11 @@
+key: banach1929
+type: article
+authors: [Stefan Banach]
+title: Sur les fonctionnelles linéaires
+journal: Studia Mathematica
+volume: 1
+year: 1929
+pages: 211-216
+doi: 10.4064/sm-1-1-211-216
+open: true
+note: In French. Proves the extension of a linear functional dominated by a sublinear functional on a real vector space, the form of the Hahn-Banach theorem in Section 4.2. Verified through the DOI record of the Institute of Mathematics of the Polish Academy of Sciences.
