@@ -1,7 +1,7 @@
 # The labels of figs/F7/f7-cic-family.py in Vietnamese.
-'calculus of constructions': 'phép tính kiến thiết'
+'calculus of constructions': 'phép tính các cấu trúc'
 'Coquand and Huet 1988': 'Coquand và Huet 1988'
-'calculus of inductive constructions': 'phép tính kiến thiết quy nạp'
+'calculus of inductive constructions': 'phép tính các cấu trúc quy nạp'
 'Coquand and Paulin 1990': 'Coquand và Paulin 1990'
 'Coq': 'Coq'
 'cumulative universes, fix with a guard': 'vũ trụ tích lũy, fix có điều kiện canh'
