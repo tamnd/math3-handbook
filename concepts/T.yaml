@@ -1258,9 +1258,10 @@
 - id: homothetic-lattices
   term:
     en: homothetic lattices
-    vi: các lưới vị tự
+    vi: các dàn vị tự
   forms:
     en: [homothetic lattice, homothetic, homothety of lattices]
+    vi: [dàn vị tự, vị tự]
   home: T4/08-complex-tori/02-ctor-uniformization
   prerequisites: [period-lattice]
 - id: periods-of-curve
