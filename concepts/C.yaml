@@ -2958,10 +2958,10 @@
 - id: principal-loading
   term:
     en: loading
-    vi: véc tơ tải
+    vi: vectơ tải
   forms:
     en: [loadings, loading vector]
-    vi: [các véc tơ tải]
+    vi: [các vectơ tải]
   home: C5/03-pca/02-eym-svd
   prerequisites: [principal-direction, svd]
 - id: scree-plot
@@ -2996,7 +2996,7 @@
 - id: double-centring
   term:
     en: double centring
-    vi: định tâm kép
+    vi: quy tâm kép
   home: C5/03-pca/06-eym-mds
   prerequisites: [centred-data]
 - id: classical-mds

@@ -20,6 +20,6 @@ chapters:
   - 11-kernel-methods
   - 12-matrix-completion
 source: content/C5-data-analysis/volume.yaml
-source_hash: "235df1ec"
+source_hash: "4fa7b639"
 translator: agent
 reviewed_by: ""
