@@ -617,6 +617,30 @@ G4 Chapter 11 (distributions and the Frobenius theorem) chose these words. The r
 | bilinear covariant (Frobenius), complete system (Clebsch) | hiệp biến song tuyến tính, hệ đầy đủ |
 | ideal of forms, closed under $d$ | iđêan các dạng, đóng đối với $d$ |
 
+G4 Chapter 12 (a first look at Lie groups) chose these words. The registry gives nhóm Lie, nhóm các quaternion đơn vị, nhóm Lie ma trận, trường vectơ bất biến trái, đại số Lie, đại số Lie của một nhóm Lie, nhóm con một tham số, ánh xạ mũ của một nhóm Lie, công thức Rodrigues, đồng cấu nhóm Lie, định lý nhóm con đóng, công thức tích Lie, tác động trơn, không gian thuần nhất trơn, phần tử sinh vô cùng bé and phủ kép của SO(3).
+
+| English | Vietnamese |
+| --- | --- |
+| A first look at (chapter title) | Bước đầu về |
+| unitary group, special unitary group, special linear group | nhóm unita, nhóm unita đặc biệt, nhóm tuyến tính đặc biệt |
+| affine group, classical groups, topological group | nhóm afin, các nhóm cổ điển, nhóm tôpô |
+| left / right translation, left / right invariant | phép tịnh tiến trái / phải, bất biến trái / phải |
+| commutator $AB - BA$, structure constants, Jacobi identity | hoán tử, hằng số cấu trúc, đồng nhất thức Jacobi (as G4 Chapter 5) |
+| adjoint representation, conjugation | biểu diễn phụ hợp, phép liên hợp |
+| Lie subalgebra, Lie algebra homomorphism, simple, semisimple | đại số Lie con, đồng cấu đại số Lie, đơn, nửa đơn |
+| boost (Lorentz) | phép tăng tốc (as G2) |
+| upper sheet (of the hyperboloid) | tầng trên (as G2) |
+| pure quaternion, Hamilton product | quaternion thuần ảo, tích Hamilton |
+| identity component, identity element | thành phần đơn vị, phần tử đơn vị |
+| loop, constant loop, lift | vòng lặp, vòng lặp hằng, nâng (as G4 Chapter 1) |
+| turn (about a unit vector), rotation | phép xoay, phép quay |
+| orbit map, Hopf map, Hopf circles, submersion | ánh xạ quỹ đạo, ánh xạ Hopf, đường tròn Hopf, phép ngập |
+| parallelizable, immersed subgroup | khả song, nhóm con dìm |
+| closed form (of a formula) | công thức tường minh (not dạng đóng) |
+| row-sum norm, spanned by | chuẩn tổng hàng, sinh bởi |
+| belt trick | mẹo thắt lưng |
+| symmetric spaces, root systems, Klein geometry | không gian đối xứng, hệ nghiệm, hình học Klein |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.

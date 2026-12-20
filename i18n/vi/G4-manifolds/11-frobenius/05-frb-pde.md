@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân toàn phần
 source: content/G4-manifolds/11-frobenius/05-frb-pde.md
-source_hash: "86f2e6ad"
+source_hash: "bfa4e582"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ func SolveYX(f, g Slope, u0, a, b float64, n int) float64 {
 Với $u_x = yu$, $u_y = xu$, cả hai thứ tự đều cho $u(1, 0.5) = e^{0.5} \approx 1.6487$ chính xác đến $10^{-10}$, với $200$ bước trên mỗi chặng. Với các mặt phẳng của cấu trúc tiếp xúc, $z_x = y$ và $z_y = 0$, điều kiện trở thành $1 = 0$. Đi theo $x$ trước, chương trình cho $z(a, b) = 0$, còn đi theo $y$ trước nó cho $z(a, b) = ab$. @fig:frb-total-equation vẽ mặt nghiệm của ví dụ thứ nhất.
 
 ::: figure fig:frb-total-equation {fig=g4-frb-total-equation width=1.0}
-Nghiệm $u = e^{xy}$ của $u_x = yu$, $u_y = xu$ qua $(0, 0, 1)$. (a) Mặt trên miền $\lvert x \rvert, \lvert y \rvert \le 1$, với các hình vuông nhỏ của các mặt phẳng $du = yu \, dx + xu \, dy$ tại vài điểm, chúng nằm trong mặt. (b) Hai đường đi của phương pháp từ $(0, 0, 1)$ đến điểm nằm trên $(1, 0.5)$: theo $x$ rồi $y$, và theo $y$ rồi $x$. Cả hai đều kết thúc tại độ cao $e^{0.5}$.
+Nghiệm $u = e^{xy}$ của $u_x = yu$, $u_y = xu$ qua $(0, 0, 1)$. (a) Mặt trên miền $\lvert x \rvert, \lvert y \rvert \le 1$, với các hình vuông nhỏ của các mặt phẳng $du = yu \, dx + xu \, dy$ tại vài điểm, chúng tiếp xúc với mặt. (b) Hai đường đi của phương pháp từ $(0, 0, 1)$ đến điểm nằm trên $(1, 0.5)$: theo $x$ rồi $y$, và theo $y$ rồi $x$. Cả hai đều kết thúc tại độ cao $e^{0.5}$.
 :::
 
 ## Dạng khớp
