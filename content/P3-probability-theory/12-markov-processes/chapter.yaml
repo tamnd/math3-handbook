@@ -1,0 +1,5 @@
+title: Markov processes
+budget: 34
+concepts: [markov-kernel, canonical-markov-chain, ionescu-tulcea-theorem, strong-markov-property, poisson-process, thinning-of-process, continuous-time-markov-chain, jump-chain, holding-time, q-matrix, birth-death-chain, mm1-queue]
+figures: [p3-mkv-opening, p3-mkv-kernel, p3-mkv-strong-markov, p3-mkv-poisson, p3-mkv-order-statistics, p3-mkv-thinning, p3-mkv-inspection, p3-mkv-q-matrix, p3-mkv-matrix-exponential, p3-mkv-queue]
+sources: [markov1906, erlang1909, kolmogorov1931b, ionescutulcea1949, kingman1993, norris1997, gillespie1977, levin2017, durrett2019, mathlib2026]
