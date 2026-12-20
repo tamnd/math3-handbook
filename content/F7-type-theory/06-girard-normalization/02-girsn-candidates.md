@@ -24,6 +24,12 @@ We write $\mathcal{C}$ for the set of all candidates.
 
 A neutral term in normal form has no reduct, so CR3 puts it in every candidate. In particular every candidate contains every variable, and so it is not empty.
 
+CR3 also fills a candidate from below. Let a neutral term be in SN, and let every term that it reaches be neutral. Then CR3 puts the normal ones in first and then each term whose reducts are already in, in the order of $\nu$ (@fig:girsn-conditions). An abstraction stops this, since CR3 says nothing about it.
+
+::: figure fig:girsn-conditions {fig=f7-girsn-conditions width=1.0}
+CR3 on two reduction graphs. Left, the four terms that $(\lambda x.x\,y)\,((\lambda z.z)\,w)$ reaches are all neutral. The numbers give the order in which CR3 puts them in every candidate: first $w\,y$, which has no reduct, then the two terms with $\nu = 1$, in either order, then the top term with $\nu = 2$. Right, the only reduct of $(\lambda x.x)\,(\lambda y.y)$ is the abstraction $\lambda y.y$, so CR3 forces neither term into every candidate.
+:::
+
 ::: proposition prop:girsn-sn-candidate (SN is a candidate)
 The set SN is a candidate, and it contains every candidate.
 :::

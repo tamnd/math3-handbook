@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Girard"
 source: content/F7-type-theory/06-girard-normalization/04-girsn-girard.md
-source_hash: "c85f3480"
+source_hash: "421a4a8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,12 @@ Nếu quy tắc cuối là ${\forall}\mathrm{E}$, thì $B = A[X := C]$ với $\G
 :::
 
 Trường hợp ${\forall}\mathrm{E}$ là chỗ tính phi vị từ đi vào. Ứng viên $[\![C]\!]\rho$ có thể là diễn giải của một kiểu lớn hơn $\forall X.A$, thậm chí của chính $\forall X.A$, và phép giao bao được nó vì phép giao chạy trên mọi ứng viên. Mệnh đề @eq:girsn-tait-forall của Tait thất bại đúng tại chỗ này.
+
+@fig:girsn-adequacy theo dõi phép quy nạp trên một phép suy dẫn của $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, mà quy tắc cuối lấy $C = \mathrm{Nat}$.
+
+::: figure fig:girsn-adequacy {fig=f7-girsn-adequacy width=1.0}
+Tính thích đáng trên một phép suy dẫn của $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, mỗi phán đoán một dòng, với quy tắc của nó và sự kiện mà @thm:girsn-adequacy chứng minh cho nó. Hai dòng đầu ở dưới $\rho[X \mapsto R]$ với một ứng viên $R$. Dòng cuối được đánh dấu dùng giao trên mọi $R$ tại ứng viên $R = [\![\mathrm{Nat}]\!]\rho$, bản thân nó là một giao trên mọi ứng viên.
+:::
 
 ## Tính chuẩn hóa mạnh
 
@@ -114,4 +120,8 @@ func (l *Longest) Nu(m *ulc.Term) (int, error) {
 | 3 | 1 | 1 | 6 | 6 | 13 |
 | 3 | 2 | 8 | 14 | 14 | 412 |
 
-Trong bảng, với $n \ge 1$, thứ tự chuẩn tìm được một phép rút gọn dài nhất. Với $n = 0$ và $m \ge 2$ thì không: $\overline{0}$ bỏ đi đối số thứ nhất của nó, và thứ tự chuẩn bỏ đi các redex bên trong đối số đó trước khi rút gọn chúng. Số hạng thức tăng nhanh hơn $\nu$. Lệnh `girsn -nu` với hạng thức $\overline{3}\,\overline{3}$ và giới hạn $300000$ cho $\nu = 26$ sau khi tìm kiếm $175646$ hạng thức, việc này mất vài phút.
+Trong bảng, với $n \ge 1$, thứ tự chuẩn tìm được một phép rút gọn dài nhất. Với $n = 0$ và $m \ge 2$ thì không: $\overline{0}$ bỏ đi đối số thứ nhất của nó, và thứ tự chuẩn bỏ đi các redex bên trong đối số đó trước khi rút gọn chúng. Số hạng thức tăng nhanh hơn $\nu$ (@fig:girsn-longest). Lệnh `girsn -nu` với hạng thức $\overline{3}\,\overline{3}$ và giới hạn $300000$ cho $\nu = 26$ sau khi tìm kiếm $175646$ hạng thức, việc này mất vài phút.
+
+::: figure fig:girsn-longest {fig=f7-girsn-longest width=1.0}
+Bảng được vẽ thành đồ thị, có thêm dòng $\overline{3}\,\overline{3}$. Bên trái, $\nu(\overline{m}\,\overline{n})$ theo $n$ với $m = 1, 2, 3$. Bên phải, số hạng thức trong đồ thị rút gọn, theo thang logarit. Với $m = 3$, từ $n = 2$ đến $n = 3$, số này đi từ $412$ đến $175646$ trong khi $\nu$ đi từ $14$ đến $26$.
+:::

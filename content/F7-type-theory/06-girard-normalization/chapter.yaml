@@ -1,5 +1,5 @@
 title: "Strong normalization of System F"
 budget: 24
 concepts: [reducibility-candidate, neutral-term, girard-normalization-theorem]
-figures: [f7-girsn-opening, f7-girsn-circle, f7-girsn-lattice, f7-girsn-strength]
+figures: [f7-girsn-opening, f7-girsn-circle, f7-girsn-lattice, f7-girsn-strength, f7-girsn-conditions, f7-girsn-interpretation, f7-girsn-adequacy, f7-girsn-longest]
 sources: [girard1971, girard1972, tait1967, gallier1990, girard1989, ackermann1928, peter1935, robinson1948]

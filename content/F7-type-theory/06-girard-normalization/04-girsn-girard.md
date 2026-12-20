@@ -38,6 +38,12 @@ If the last rule is ${\forall}\mathrm{E}$, then $B = A[X := C]$ with $\Gamma \vd
 
 The case of ${\forall}\mathrm{E}$ is where impredicativity enters. The candidate $[\![C]\!]\rho$ may be the interpretation of a type larger than $\forall X.A$, even of $\forall X.A$ itself, and the intersection covers it because it ranges over all candidates. Tait's clause @eq:girsn-tait-forall failed at exactly this point.
 
+@fig:girsn-adequacy follows the induction on a derivation of $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, whose last rule takes $C = \mathrm{Nat}$.
+
+::: figure fig:girsn-adequacy {fig=f7-girsn-adequacy width=1.0}
+Adequacy on a derivation of $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, one row for each judgement, with its rule and the fact that @thm:girsn-adequacy proves for it. The first two rows are under $\rho[X \mapsto R]$ for a candidate $R$. The marked last row uses the intersection over all $R$ at the candidate $R = [\![\mathrm{Nat}]\!]\rho$, which is itself an intersection over all candidates.
+:::
+
 ## Strong normalization
 
 ::: theorem thm:girsn-girard (Girard's normalization theorem)
@@ -110,4 +116,8 @@ func (l *Longest) Nu(m *ulc.Term) (int, error) {
 | 3 | 1 | 1 | 6 | 6 | 13 |
 | 3 | 2 | 8 | 14 | 14 | 412 |
 
-In the table, for $n \ge 1$, normal order finds a longest reduction. For $n = 0$ and $m \ge 2$ it does not: $\overline{0}$ discards its first argument, and normal order discards the redexes inside it before it contracts them. The number of terms grows faster than $\nu$. The command `girsn -nu` with the term $\overline{3}\,\overline{3}$ and a limit of $300000$ gives $\nu = 26$ after it searches $175646$ terms, which takes some minutes.
+In the table, for $n \ge 1$, normal order finds a longest reduction. For $n = 0$ and $m \ge 2$ it does not: $\overline{0}$ discards its first argument, and normal order discards the redexes inside it before it contracts them. The number of terms grows faster than $\nu$ (@fig:girsn-longest). The command `girsn -nu` with the term $\overline{3}\,\overline{3}$ and a limit of $300000$ gives $\nu = 26$ after it searches $175646$ terms, which takes some minutes.
+
+::: figure fig:girsn-longest {fig=f7-girsn-longest width=1.0}
+The table plotted, with the row $\overline{3}\,\overline{3}$ added. Left, $\nu(\overline{m}\,\overline{n})$ against $n$ for $m = 1, 2, 3$. Right, the number of terms in the reduction graph, on a logarithmic scale. For $m = 3$, from $n = 2$ to $n = 3$, the count goes from $412$ to $175646$ while $\nu$ goes from $14$ to $26$.
+:::

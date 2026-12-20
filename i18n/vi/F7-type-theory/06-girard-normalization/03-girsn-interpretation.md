@@ -1,7 +1,7 @@
 ---
 title: "Diễn giải các kiểu"
 source: content/F7-type-theory/06-girard-normalization/03-girsn-interpretation.md
-source_hash: "6373f0d1"
+source_hash: "7017a2ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,11 @@ Một phép gán $\rho$ gán một ứng viên $\rho X$ cho mỗi biến kiểu 
 $$ [\![X]\!]\rho = \rho X, \qquad [\![A \to B]\!]\rho = [\![A]\!]\rho \to [\![B]\!]\rho, \qquad [\![\forall X.A]\!]\rho = \bigcap_{R \in \mathcal{C}} [\![A]\!]\rho[X \mapsto R]. $$
 :::
 
-Mệnh đề cho $\forall X.A$ chỉ dùng $A$, với các phép gán khác, nên định nghĩa là một phép đệ quy theo kiểu. Diễn giải của các kiểu nằm trong số các ứng viên $R$ của mệnh đề thứ ba, như @thm:girsn-candidates chỉ ra, nhưng định nghĩa không cần điều này. Ví dụ đầu tiên, $[\![\forall X.X]\!]\rho$ là giao của mọi ứng viên, tức là $\mathrm{N}_0$ theo @prop:girsn-forall. Hạng thức $\lambda x.x$ thuộc $[\![\forall X.X \to X]\!]\rho$: với mỗi ứng viên $R$ và mỗi $N \in R$, hạng thức $(\lambda x.x) N$ là trung tính. Các kết quả rút gọn một bước của nó là $N$ và các hạng thức $(\lambda x.x) N'$ với $N \to_\beta N'$, nên nó thuộc $R$ theo CR3 và một phép quy nạp theo $\nu(N)$. Hạng thức $\lambda x.\lambda y.y$ không thuộc tập đó, vì với $R = \mathrm{N}_0$ và $N = x$, hạng thức $(\lambda x.\lambda y.y)\,x$ rút gọn về phép trừu tượng hóa $\lambda y.y$.
+Mệnh đề cho $\forall X.A$ chỉ dùng $A$, với các phép gán khác, nên định nghĩa là một phép đệ quy theo kiểu. @fig:girsn-interpretation áp dụng các mệnh đề này cho kiểu $\mathrm{Nat}$. Diễn giải của các kiểu nằm trong số các ứng viên $R$ của mệnh đề thứ ba, như @thm:girsn-candidates chỉ ra, nhưng định nghĩa không cần điều này. Ví dụ đầu tiên, $[\![\forall X.X]\!]\rho$ là giao của mọi ứng viên, tức là $\mathrm{N}_0$ theo @prop:girsn-forall. Hạng thức $\lambda x.x$ thuộc $[\![\forall X.X \to X]\!]\rho$: với mỗi ứng viên $R$ và mỗi $N \in R$, hạng thức $(\lambda x.x) N$ là trung tính. Các kết quả rút gọn một bước của nó là $N$ và các hạng thức $(\lambda x.x) N'$ với $N \to_\beta N'$, nên nó thuộc $R$ theo CR3 và một phép quy nạp theo $\nu(N)$. Hạng thức $\lambda x.\lambda y.y$ không thuộc tập đó, vì với $R = \mathrm{N}_0$ và $N = x$, hạng thức $(\lambda x.\lambda y.y)\,x$ rút gọn về phép trừu tượng hóa $\lambda y.y$.
+
+::: figure fig:girsn-interpretation {fig=f7-girsn-interpretation width=1.0}
+Kiểu $\mathrm{Nat} = \forall X.(X \to X) \to X \to X$ dưới dạng một cây, với tập mà @def:girsn-interpretation gán cho mỗi nút dưới $\rho[X \mapsto R]$. Mỗi lá $X$ cho $R$, mỗi mũi tên cho mũi tên của các ứng viên của hai nút con của nó, và gốc lấy giao trên mọi ứng viên $R$.
+:::
 
 ::: theorem thm:girsn-candidates (Các kiểu là ứng viên)
 Với mọi kiểu $A$ và mọi phép gán $\rho$, tập $[\![A]\!]\rho$ là một ứng viên.

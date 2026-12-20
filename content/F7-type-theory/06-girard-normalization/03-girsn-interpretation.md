@@ -9,7 +9,11 @@ A valuation $\rho$ assigns a candidate $\rho X$ to each type variable $X$, and $
 $$ [\![X]\!]\rho = \rho X, \qquad [\![A \to B]\!]\rho = [\![A]\!]\rho \to [\![B]\!]\rho, \qquad [\![\forall X.A]\!]\rho = \bigcap_{R \in \mathcal{C}} [\![A]\!]\rho[X \mapsto R]. $$
 :::
 
-The clause for $\forall X.A$ uses only $A$, with other valuations, so the definition is a recursion on the type. The interpretations of types are among the candidates $R$ of the third clause, as @thm:girsn-candidates shows, but the definition does not need this. As a first example, $[\![\forall X.X]\!]\rho$ is the intersection of all candidates, which is $\mathrm{N}_0$ by @prop:girsn-forall. The term $\lambda x.x$ is in $[\![\forall X.X \to X]\!]\rho$: for each candidate $R$ and each $N \in R$, the term $(\lambda x.x) N$ is neutral. Its reducts are $N$ and terms $(\lambda x.x) N'$ with $N \to_\beta N'$, so it is in $R$ by CR3 and an induction on $\nu(N)$. The term $\lambda x.\lambda y.y$ is not in it, since for $R = \mathrm{N}_0$ and $N = x$, the term $(\lambda x.\lambda y.y)\,x$ reduces to the abstraction $\lambda y.y$.
+The clause for $\forall X.A$ uses only $A$, with other valuations, so the definition is a recursion on the type. @fig:girsn-interpretation applies the clauses to the type $\mathrm{Nat}$. The interpretations of types are among the candidates $R$ of the third clause, as @thm:girsn-candidates shows, but the definition does not need this. As a first example, $[\![\forall X.X]\!]\rho$ is the intersection of all candidates, which is $\mathrm{N}_0$ by @prop:girsn-forall. The term $\lambda x.x$ is in $[\![\forall X.X \to X]\!]\rho$: for each candidate $R$ and each $N \in R$, the term $(\lambda x.x) N$ is neutral. Its reducts are $N$ and terms $(\lambda x.x) N'$ with $N \to_\beta N'$, so it is in $R$ by CR3 and an induction on $\nu(N)$. The term $\lambda x.\lambda y.y$ is not in it, since for $R = \mathrm{N}_0$ and $N = x$, the term $(\lambda x.\lambda y.y)\,x$ reduces to the abstraction $\lambda y.y$.
+
+::: figure fig:girsn-interpretation {fig=f7-girsn-interpretation width=1.0}
+The type $\mathrm{Nat} = \forall X.(X \to X) \to X \to X$ as a tree, with the set that @def:girsn-interpretation gives each node under $\rho[X \mapsto R]$. Each leaf $X$ gives $R$, each arrow gives the arrow of the candidates of its two children, and the root takes the intersection over all candidates $R$.
+:::
 
 ::: theorem thm:girsn-candidates (Types are candidates)
 For every type $A$ and every valuation $\rho$, the set $[\![A]\!]\rho$ is a candidate.

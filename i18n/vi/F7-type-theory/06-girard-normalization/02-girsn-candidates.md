@@ -1,7 +1,7 @@
 ---
 title: "Các ứng viên khả quy"
 source: content/F7-type-theory/06-girard-normalization/02-girsn-candidates.md
-source_hash: "e47bb9e7"
+source_hash: "b6497ea9"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,12 @@ Ta viết $\mathcal{C}$ cho tập mọi ứng viên.
 :::
 
 Một hạng thức trung tính ở dạng chuẩn không có kết quả rút gọn nào, nên CR3 đặt nó vào mọi ứng viên. Đặc biệt mọi ứng viên chứa mọi biến, và vì thế nó khác rỗng.
+
+CR3 cũng lấp đầy một ứng viên từ dưới lên. Cho một hạng thức trung tính thuộc SN, và cho mọi hạng thức mà nó đạt tới đều trung tính. Khi đó CR3 đặt các hạng thức chuẩn vào trước, rồi đến mỗi hạng thức có mọi kết quả rút gọn đã ở trong, theo thứ tự của $\nu$ (@fig:girsn-conditions). Một phép trừu tượng hóa chặn quá trình này, vì CR3 không nói gì về nó.
+
+::: figure fig:girsn-conditions {fig=f7-girsn-conditions width=1.0}
+CR3 trên hai đồ thị rút gọn. Bên trái, bốn hạng thức mà $(\lambda x.x\,y)\,((\lambda z.z)\,w)$ đạt tới đều trung tính. Các con số cho thứ tự mà CR3 đặt chúng vào mọi ứng viên: trước tiên là $w\,y$, hạng thức không có kết quả rút gọn, rồi đến hai hạng thức với $\nu = 1$, theo thứ tự bất kỳ, rồi đến hạng thức trên cùng với $\nu = 2$. Bên phải, kết quả rút gọn duy nhất của $(\lambda x.x)\,(\lambda y.y)$ là phép trừu tượng hóa $\lambda y.y$, nên CR3 không buộc hạng thức nào trong hai hạng thức đó vào mọi ứng viên.
+:::
 
 ::: proposition prop:girsn-sn-candidate (SN là một ứng viên)
 Tập SN là một ứng viên, và nó chứa mọi ứng viên.
