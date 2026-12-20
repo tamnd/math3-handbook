@@ -1,9 +1,10 @@
 """C5, Chapter 7, fig:kmc-local-min. Lloyd's algorithm on 100 simulated points, 25 around each corner of the
 rectangle with corners (0, 0), (6, 0), (0, 5), (6, 5), standard deviation 0.6 (seed 20261225). Left: from the
 start (0, -0.5), (0, 0.5), (0, 5), (6, 2.5) the algorithm stops after one step at a local minimum: two centres
-share the lower left group, and one centre sits between the two right groups. Right: the global minimum, one centre
-in each group. The program checks the objectives 377.35 and 76.6746, that the left partition is stable, and that 133
-of 200 runs from random starts (seed 9) reach the global minimum while the rest stop between 364.21 and 529.88."""
+share the lower left group, and one centre sits between the two right groups. Right: the four groups, one centre in
+each, the least cost that any run finds. The program checks the objectives 377.35 and 76.6746, that the left
+partition is stable, and that 133 of 200 runs from random starts (seed 9) reach the four groups while the rest stop
+between 364.21 and 529.88."""
 
 import numpy as np
 
