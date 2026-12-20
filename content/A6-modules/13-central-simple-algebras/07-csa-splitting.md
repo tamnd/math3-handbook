@@ -10,7 +10,7 @@ Over an algebraic closure each central simple algebra becomes a matrix ring (@pr
 Let $A$ be central simple over $k$ of degree $n$. A field $K \supseteq k$ splits $A$ when $A \otimes K \cong M_n(K)$ as algebras over $K$. Such a field is a **splitting field of an algebra** $A$.
 :::
 
-An algebraic closure $\bar k$ splits each $A$, by @prop:csa-dimension-square. The field $k$ splits $A$ exactly when $A \cong M_n(k)$, that is, when $[A] = 1$ in $\operatorname{Br}(k)$. If $K$ splits $A$ and $L \supseteq K$ is a larger field, then $L$ splits $A$, since $M_n(K) \otimes_K L \cong M_n(L)$.
+An algebraic closure $\bar k$ splits each $A$, by @prop:csa-dimension-square. The field $k$ splits $A$ exactly when $A \cong M_n(k)$, that is, when $[A] = 1$ in $\operatorname{Br}(k)$. If $K$ splits $A$ and $L \supseteq K$ is a larger field, then $L$ splits $A$, since $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$.
 
 ## The quaternions over the complex numbers
 
@@ -44,7 +44,7 @@ Let $A$ be central simple over $k$ of degree $n$, and let $K \subseteq A$ be a s
 Let $K$ act on $A$ from the right, $x \cdot c = xc$. This makes $A$ a vector space over $K$ of dimension $n^2/n = n$, so $\operatorname{End}_K(A) \cong M_n(K)$. For $a \in A$ and $c \in K$, the maps $x \mapsto ax$ and $x \mapsto xc$ are $K$-linear, since $K$ is commutative, and they commute. By @lem:csa-commuting there is a homomorphism $h : A \otimes K \to \operatorname{End}_K(A)$ with $h(a \otimes c)(x) = axc$, and it is $K$-linear. The domain is simple by @thm:csa-tensor, so $h$ is injective. Both sides have dimension $n^3$ over $k$. The last sentence follows from @prop:csa-maximal-subfield.
 :::
 
-For example, if $a$ is not a square, then $k(\sqrt a) \cong k + ki$ splits $(a, b)_k$. Each class in $\operatorname{Br}(k)$ is split by a field of finite degree over $k$, a maximal subfield of its division algebra.
+For example, if $a$ is not a square, then $k(\sqrt a) \cong k + ki$ splits $(a, b)_k$. Each class in $\operatorname{Br}(k)$ is split by a field of finite degree over $k$, a maximal subfield of its division algebra. Over a finite extension of $\mathbb{Q}$ more is true: by the theorem of Albert, Brauer, Hasse and Noether [@brauerhassenoether1932], each central division algebra is cyclic, so it has a maximal subfield that is a Galois extension with cyclic Galois group.
 
 ::: check chk:csa-splitting
 1. Name a field of degree $2$ over $\mathbb{Q}$ that splits $(-1, -1)_{\mathbb{Q}}$.

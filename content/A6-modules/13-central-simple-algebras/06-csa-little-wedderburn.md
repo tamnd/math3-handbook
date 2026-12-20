@@ -2,7 +2,7 @@
 title: Wedderburn's little theorem
 ---
 
-Over $\mathbb{R}$ there is a division algebra that is not commutative, the quaternions. Over a finite field there is none. This section proves it with the class equation, and then splits each quaternion algebra over $\mathbb{F}_p$ by an algorithm.
+Over $\mathbb{R}$ there is a division algebra that is not commutative, the quaternions. Over a finite field there is none. This section proves it twice, with the class equation and with maximal subfields, and then splits each quaternion algebra over $\mathbb{F}_p$ by an algorithm.
 
 ::: theorem thm:csa-little-wedderburn (Wedderburn's little theorem)
 Each finite division ring is commutative, so it is a field.
@@ -40,23 +40,29 @@ Suppose a division ring had center $\mathbb{F}_2$ and $2^6 = 64$ elements. The p
 The values $\Phi_n(q)$ for $n = 2, \dots, 6$, with $q = 2$ on the left and $q = 3$ on the right, on a scale of logarithms. The dashed line is $q - 1$. Each value lies above the line: for $q = 2$ the values are $3, 7, 5, 31, 3$, and for $q = 3$ they are $4, 13, 10, 121, 7$.
 :::
 
+## A proof by maximal subfields
+
+Let $D$ and $Z = \mathbb{F}_q$ be as above. By @prop:csa-dimension-square, $\dim_Z D = n^2$. Each $x \in D$ lies in a maximal subfield, since $Z[x]$ is a field (as in the proof of @prop:csa-maximal-subfield) and a subfield of largest dimension that contains it is maximal. Each maximal subfield $K$ has $[K : Z] = n$ by @prop:csa-maximal-subfield. So two of them, $K$ and $K'$, are splitting fields of $t^{q^n} - t$ over $Z$, and they are isomorphic over $Z$. By @thm:csa-skolem-noether, $K' = uKu^{-1}$ for a unit $u$. So the group $G = D^\times$ is the union of the conjugates of its subgroup $H = K^\times$.
+
+If $n \geq 2$, then $H$ has some index $m \geq 2$ in $G$. The conjugate $uHu^{-1}$ depends only on the coset $uH$, so there are at most $m$ conjugates, each with $|H|$ elements, all containing $1$. Their union has at most $m(|H| - 1) + 1 = |G| - m + 1 < |G|$ elements, a contradiction. So $n = 1$ and $D = Z$.
+
 ## The Brauer group of a finite field
 
 A central division algebra over $\mathbb{F}_q$ is a finite division ring, so it is a field by @thm:csa-little-wedderburn, and it equals its center $\mathbb{F}_q$. Thus
 $$ \operatorname{Br}(\mathbb{F}_q) = 0 , $$
-and each central simple algebra over $\mathbb{F}_q$ is a matrix ring $M_n(\mathbb{F}_q)$. For $q = p$ odd, each $(a, b)_{\mathbb{F}_p}$ is $M_2(\mathbb{F}_p)$. The norm of $x + yi + j$ is $x^2 - ay^2 - b$ by @eq:csa-norm. As in @sec:csa-quaternions, the sets $\{x^2\}$ and $\{b + ay^2\}$ each have $(p + 1)/2$ elements, so they meet, and the norm has a zero. The next algorithm turns it into matrices.
+and each central simple algebra over $\mathbb{F}_q$ is a matrix ring $M_n(\mathbb{F}_q)$. For $q = p$ odd, each $(a, b)_{\mathbb{F}_p}$ is $M_2(\mathbb{F}_p)$. The norm of $x + yi + j$ is $x^2 - ay^2 - b$ by @eq:csa-norm. The squares $x^2$ with $x \in \mathbb{F}_p$ take $(p + 1)/2$ values, and so do the elements $b + ay^2$. Since $(p + 1)/2 + (p + 1)/2 > p$, the two sets meet, and the norm has a zero. The next algorithm turns it into matrices.
 
 ::: algorithm alg:csa-split (Splitting a quaternion algebra over a prime field)
 Input: an odd prime $p$ and $a, b \in \mathbb{F}_p$ with $a, b \neq 0$. Output: $x, y \in \mathbb{F}_p$ with $x^2 - ay^2 = b$, and matrices $I, J \in M_2(\mathbb{F}_p)$ that give an isomorphism $(a, b)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ with $i \mapsto I$, $j \mapsto J$.
 
 1. for $x = 0, 1, \dots, p - 1$ and $y = 0, 1, \dots, p - 1$: stop at the first pair with $x^2 - ay^2 = b$
 2. put $I = \begin{bmatrix} 0 & a \\ 1 & 0 \end{bmatrix}$ and $J = \begin{bmatrix} x & -ay \\ y & -x \end{bmatrix}$
-3. check $I^2 = a$, $J^2 = b$, $IJ = -JI$, that $1, I, J, IJ$ are linearly independent, and that the map is multiplicative on the $16$ pairs of basis vectors; return $x, y, I, J$
+3. check $I^2 = a$, $J^2 = b$ and $IJ = -JI$; return $x, y, I, J$
 :::
 
 Step 1 ends by the counting argument, after at most $p^2$ trials. In step 2, $J^2 = (x^2 - ay^2) \cdot 1 = b$, and $IJ = \begin{bmatrix} ay & -ax \\ x & -ay \end{bmatrix} = -JI$. So @lem:csa-quaternion-maps gives the map, and it is injective by @prop:csa-quaternion-simple. For $a = b = -1$ the matrices are those of @eq:csa-fp-matrices. The function `Split` of `examples/A6/quaternion` follows the algorithm.
 
-Its tests run it for each odd prime $p < 60$ and many pairs $a, b$, and give its check a wrong $J$ to see the check fail. @exr:csa-compute-split asks for the table of zeros for $p < 50$.
+Its tests run it for each odd prime $p < 60$ and many pairs $a, b$, and give its check a wrong $I$, a wrong $J$ and a wrong zero, to see each test of the check fail. @exr:csa-compute-split asks for the table of zeros for $p < 50$.
 
 ::: check chk:csa-little-wedderburn
 1. Find $\Phi_4(t)$ and $\Phi_4(3)$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.29pt" height="172.98pt" viewBox="0 0 303.29 172.98">
 <!-- figure a6-csa-norm from figs/A6/a6-csa-norm.py, function norm_fig; fig:csa-norm -->
-<metadata id="m3-figure">{"name": "a6-csa-norm", "source": "figs/A6/a6-csa-norm.py", "function": "norm_fig", "labels": ["fig:csa-norm"], "sha256": "8e0ebd953117cfc446e18cd17ebe694ab9ad798e0c7baf249c79fd997d82019b", "alt": "Two pictures in space with axes labelled i, j and ij. Left: the unit sphere, drawn by its outline and its equator, where the norm x1 squared plus x2 squared plus x3 squared equals 1. Right: a double cone around the ij axis, drawn by two circles and the two lines of its outline through the origin, where x3 squared equals x1 squared plus x2 squared, so the norm is 0."}</metadata>
+<metadata id="m3-figure">{"name": "a6-csa-norm", "source": "figs/A6/a6-csa-norm.py", "function": "norm_fig", "labels": ["fig:csa-norm"], "sha256": "a19695d3ed87ab9c97986f66698d869b3bd6b3f82d50e6fb5f8baea9bc7ed099", "alt": "Two pictures in space with axes labelled i, j and ij. Left: the unit sphere, drawn by its outline and its equator, where the norm x1 squared plus x2 squared plus x3 squared equals 1. Right: a double cone around the ij axis, drawn by two circles and the two lines of its outline through the origin, where x3 squared equals x1 squared plus x2 squared, so the norm is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

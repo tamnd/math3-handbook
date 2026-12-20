@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.11pt" height="130.36pt" viewBox="0 0 143.11 130.36">
 <!-- figure a6-csa-centralizer from figs/A6/a6-csa-centralizer.py, function centralizer; fig:csa-centralizer -->
-<metadata id="m3-figure">{"name": "a6-csa-centralizer", "source": "figs/A6/a6-csa-centralizer.py", "function": "centralizer", "labels": ["fig:csa-centralizer"], "sha256": "dfef93380572f3ee27ee6558b37047acd0fa2619b0fa28ba68d1d0b0bda2f207", "alt": "Two towers of three dots joined by vertical lines. Left: k at the bottom, K in the middle, D at the top, with the dimensions 1, n and n squared beside them, and under it the note C D of K equals K. Right: R, C and H with the dimensions 1, 2 and 4, and under it the note C H of C equals C."}</metadata>
+<metadata id="m3-figure">{"name": "a6-csa-centralizer", "source": "figs/A6/a6-csa-centralizer.py", "function": "centralizer", "labels": ["fig:csa-centralizer"], "sha256": "759ae9a53a5c5e6dab06334554ba291455df3805b0b1e2c546ff180336b0d7eb", "alt": "Two towers of three dots joined by vertical lines. Left: k at the bottom, K in the middle, D at the top, with the dimensions 1, n and n squared beside them, and under it the note C D of K equals K. Right: R, C and H with the dimensions 1, 2 and 4, and under it the note C H of C equals C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -71,7 +71,7 @@ The center of $(a, b)_k$ is $k$, and $(a, b)_k$ is a simple ring. It is a divisi
 ::: proof
 Let $x = x_0 + x_1 i + x_2 j + x_3 ij$. From the table, $ix - xi = 2x_2\, ij + 2ax_3\, j$ and $jx - xj = -2x_1\, ij - 2bx_3\, i$. Since $2 \neq 0$, $a \neq 0$ and $b \neq 0$, an element of the center has $x_1 = x_2 = x_3 = 0$. So the center is $k$.
 
-For simplicity, follow the proof for $\mathbb{H}_p$ in @sec:artw-wedderburn. Let $J \neq 0$ be an ideal and $0 \neq x \in J$. Conjugation by $i$ fixes $1$ and $i$, and changes the signs of $j$ and $ij$. So $x + ixi^{-1} = 2(x_0 + x_1 i) \in J$. Conjugation by $j$ then gives $4x_0 \in J$. The elements $xi$, $xj$ and $x\,ij$ have the coefficients $ax_1$, $bx_2$ and $-abx_3$ at $1$, so in the same way $4ax_1, 4bx_2, 4abx_3 \in J$. One of these numbers is nonzero, so $J$ contains a unit and $J = (a, b)_k$.
+To prove simplicity, follow the proof for $\mathbb{H}_p$ in @sec:artw-wedderburn, with general $a, b$. Let $J$ be an ideal and $0 \neq x \in J$. Conjugation by $i$ and then by $j$ gives $4x_0 \in J$. The elements $xi$, $xj$ and $x\,ij$ have the coefficients $ax_1$, $bx_2$ and $-abx_3$ at $1$, so also $4ax_1, 4bx_2, 4abx_3 \in J$. One of these is nonzero, so $J$ contains a unit and $J = (a, b)_k$.
 
 So $(a, b)_k$ is simple of dimension $4$, with $k$ in its center. The count in @sec:artw-wedderburn makes it a division ring or $M_2(k)$. A division ring has $N(x) \neq 0$ for each $x \neq 0$, by @prop:csa-quaternion-norm. In $M_2(k)$ the matrix $E_{11} \neq 0$ is not a unit. So in the case $(a, b)_k \cong M_2(k)$, the element $x$ that maps to $E_{11}$ is not a unit, and $N(x) = 0$.
 :::
@@ -84,11 +84,9 @@ Then $I^2 = 1$ and $J^2 = b$, so @lem:csa-quaternion-maps gives $\varphi : (1, b
 
 ## The quaternions modulo a prime
 
-Let $p$ be an odd prime. @sec:artw-wedderburn showed that $\mathbb{H}_p = (-1, -1)_{\mathbb{F}_p}$ is $M_2(\mathbb{F}_p)$ for $p = 3$, from a zero divisor. A zero of $x^2 + y^2 + 1$ gives the isomorphism for each $p$.
-
-The squares $x^2$ with $x \in \mathbb{F}_p$ take $(p + 1)/2$ values, and so do the elements $-1 - y^2$. Since $(p + 1)/2 + (p + 1)/2 > p$, the two sets meet, and some $x, y$ satisfy $x^2 + y^2 + 1 = 0$. By @eq:csa-norm with $a = b = -1$, the element $x + yi + j$ has norm $x^2 + y^2 + 1 = 0$. Now put
+Let $p$ be an odd prime. @sec:artw-wedderburn showed that $\mathbb{H}_p = (-1, -1)_{\mathbb{F}_p}$ is $M_2(\mathbb{F}_p)$, from a zero divisor. A zero of $x^2 + y^2 + 1$ in $\mathbb{F}_p$ gives explicit matrices, and @sec:csa-little-wedderburn shows by counting that such a zero exists for each $p$. For such $x, y$ the element $x + yi + j$ has norm $0$ by @eq:csa-norm. Put
 $$ I = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}, \qquad J = \begin{bmatrix} x & y \\ y & -x \end{bmatrix}, \qquad IJ = \begin{bmatrix} -y & x \\ x & y \end{bmatrix} = -JI . $$ {#eq:csa-fp-matrices}
-Then $I^2 = -1$ and $J^2 = (x^2 + y^2) \cdot 1 = -1$. So @lem:csa-quaternion-maps gives $\varphi : (-1, -1)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$. Its kernel is an ideal that does not contain $1$, so it is $0$ by @prop:csa-quaternion-simple. Both sides have dimension $4$, and $\varphi$ is an isomorphism.
+Then $I^2 = -1$ and $J^2 = (x^2 + y^2) \cdot 1 = -1$. So @lem:csa-quaternion-maps gives $\varphi : (-1, -1)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$, injective by @prop:csa-quaternion-simple, and an isomorphism since both sides have dimension $4$.
 
 For $p = 3$ take $x = y = 1$; for $p = 5$ take $x = 0$, $y = 2$; for $p = 7$ take $x = 2$, $y = 3$. This gives
 $$ J_3 = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}, \qquad J_5 = \begin{bmatrix} 0 & 2 \\ 2 & 0 \end{bmatrix}, \qquad J_7 = \begin{bmatrix} 2 & 3 \\ 3 & 5 \end{bmatrix} . $$
@@ -98,7 +96,44 @@ $$ J_3 = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}, \qquad J_5 = \begin{bmatr
 The points $(x, y)$ of $\mathbb{F}_p^2$ with $x^2 + y^2 + 1 = 0$, for $p = 3$, $5$ and $7$. There are $4$, $4$ and $8$ of them. Each gives the zero $x + yi + j$ of the norm form of $(-1, -1)_{\mathbb{F}_p}$, and the matrices @eq:csa-fp-matrices. The ringed point is the one used in the text.
 :::
 
-The package `examples/A6/quaternion` computes products, norms and inverses in $(a, b)_k$ for $k = \mathbb{Q}$ and $k = \mathbb{F}_p$, by @fig:csa-quaternion-table and @prop:csa-quaternion-norm.
+## Computing in a quaternion algebra
+
+::: algorithm alg:csa-quaternion (Arithmetic in a quaternion algebra)
+Input: nonzero $a, b \in k$ with $1 + 1 \neq 0$, and $x, y \in (a, b)_k$ by their coordinates in the basis $1, i, j, ij$. Output: $xy$, $N(x)$, and $x^{-1}$ when $N(x) \neq 0$.
+
+1. put $xy = \sum_{s, t} x_s y_t\, e_s e_t$, where $e_0, \dots, e_3$ is the basis $1, i, j, ij$ and each $e_s e_t$ is read from @fig:csa-quaternion-table
+2. put $N(x) = x_0^2 - ax_1^2 - bx_2^2 + abx_3^2$, and check $x\bar x = N(x)$ with step 1
+3. if $N(x) = 0$, stop: $x$ is not a unit; else put $x^{-1} = N(x)^{-1}\bar x$, check $xx^{-1} = x^{-1}x = 1$, and return
+:::
+
+Steps 2 and 3 are @prop:csa-quaternion-norm. The functions `Mul`, `Norm` and `Inv` of `examples/A6/quaternion` follow it over $\mathbb{Q}$ and over $\mathbb{F}_p$. The product, collected by coordinates, is
+
+```go file=examples/A6/quaternion/quaternion.go region=mul
+ab := m(a, b)
+c0 := f.Add(f.Add(m(x[0], y[0]), m(a, m(x[1], y[1]))),
+    f.Sub(m(b, m(x[2], y[2])), m(ab, m(x[3], y[3]))))
+c1 := f.Add(f.Add(m(x[0], y[1]), m(x[1], y[0])),
+    m(b, f.Sub(m(x[3], y[2]), m(x[2], y[3]))))
+c2 := f.Add(f.Add(m(x[0], y[2]), m(x[2], y[0])),
+    m(a, f.Sub(m(x[1], y[3]), m(x[3], y[1]))))
+c3 := f.Add(f.Add(m(x[0], y[3]), m(x[3], y[0])),
+    f.Sub(m(x[1], y[2]), m(x[2], y[1])))
+return Q[E]{c0, c1, c2, c3}
+```
+
+and the inverse, after $N(x)$ is found and inverted, is
+
+```go file=examples/A6/quaternion/quaternion.go region=inv
+c := h.Conj(x)
+var y Q[E]
+for t := range 4 {
+    y[t] = h.F.Mul(c[t], ninv)
+}
+one := h.Elem(1, 0, 0, 0)
+if !h.Equal(h.Mul(x, y), one) || !h.Equal(h.Mul(y, x), one) {
+    return Q[E]{}, errors.New("quaternion: the inverse does not check")
+}
+```
 
 ::: check chk:csa-quaternions
 1. In $(2, 3)_{\mathbb{Q}}$, find $(i + j)^2$ and $N(1 + i + j)$.

@@ -4,7 +4,7 @@ title: Crossed products
 
 ## Crossed products {#sec:csa-link-a5 link=A5}
 
-This optional section links to Galois theory. A5 studies a finite [[galois-extension|Galois extension]] $L/k$ through its [[galois-group|Galois group]] $G$. Such an extension builds central simple algebras that contain $L$ as a maximal subfield. Over a finite extension of $\mathbb{Q}$, each central division algebra arises in this way, by a theorem of Brauer, Hasse and Noether [@brauerhassenoether1932] and of Albert. This section states the facts; A10 proves them with Galois cohomology.
+This optional section links to Galois theory. A5 studies a finite [[galois-extension|Galois extension]] $L/k$ through its [[galois-group|Galois group]] $G$. Such an extension builds central simple algebras that contain $L$ as a maximal subfield. By a theorem of Brauer, Hasse and Noether and of Albert, each central division algebra over a finite extension of $\mathbb{Q}$ is a cyclic algebra, in particular a crossed product [@brauerhassenoether1932]. This section states the facts; A10 proves them with Galois cohomology.
 
 **Crossed products.** Let $L/k$ be Galois of degree $n$ with group $G$. Let $c : G \times G \to L^\times$ satisfy
 $$ c(\sigma, \tau)\, c(\sigma\tau, \rho) = \sigma\bigl(c(\tau, \rho)\bigr)\, c(\sigma, \tau\rho) \quad \text{for all } \sigma, \tau, \rho \in G . $$ {#eq:csa-cocycle}

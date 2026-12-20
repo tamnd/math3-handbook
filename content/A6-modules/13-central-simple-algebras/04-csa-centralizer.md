@@ -55,7 +55,7 @@ For part 3, the center of $C$ is now $k$. By @lem:csa-commuting, $b \otimes c \m
 A subfield of $A$ is a subalgebra that is a field. It contains $k$, since it is a subalgebra.
 
 ::: proposition prop:csa-maximal-subfield (Maximal subfields)
-Let $A$ be central simple over $k$ of degree $n$, and let $K$ be a subfield of $A$. Then $[K : k] \leq n$, with equality exactly when $C_A(K) = K$. If $A = D$ is a division algebra, then $K$ is a maximal subfield of $D$ exactly when $[K : k] = n$.
+Let $A$ be central simple over $k$ of degree $n$, and let $K$ be a subfield of $A$. Then $[K : k] \leq n$, with equality exactly when $C_A(K) = K$. If $A = D$ is a division algebra, then $K$ is a maximal subfield of $D$ (a subfield contained in no larger subfield) exactly when $[K : k] = n$.
 :::
 
 ::: proof

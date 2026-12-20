@@ -190,10 +190,24 @@ func TestCheckFails(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	f := s.F
 	bad := *s
+	bad.I = Mat{{0, 1}, {1, 0}}
+	bad.IJ = f.matMul(bad.I, bad.J)
+	if bad.check() == nil {
+		t.Error("check accepted I with I^2 = 1")
+	}
+	bad = *s
 	bad.J = Mat{{1, 0}, {0, 1}}
+	bad.IJ = f.matMul(bad.I, bad.J)
 	if bad.check() == nil {
 		t.Error("check accepted J = 1")
+	}
+	bad = *s
+	bad.J = s.I // J^2 = a = b, but IJ = JI
+	bad.IJ = f.matMul(bad.I, bad.J)
+	if bad.check() == nil {
+		t.Error("check accepted J = I")
 	}
 	bad = *s
 	for y := range int64(7) {
@@ -204,6 +218,9 @@ func TestCheckFails(t *testing.T) {
 	}
 	if bad.check() == nil {
 		t.Error("check accepted a wrong zero of the norm form")
+	}
+	if s.check() != nil {
+		t.Error("check rejected the right splitting")
 	}
 }
 

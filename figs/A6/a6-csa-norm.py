@@ -36,8 +36,7 @@ def check(v, a, b):
 
 T = np.linspace(0, 2 * math.pi, 73)
 EQUATOR = [(math.cos(t), math.sin(t), 0.0) for t in T]
-MERIDIAN = [(math.cos(t), 0.0, math.sin(t)) for t in T]
-for v in EQUATOR + MERIDIAN:
+for v in EQUATOR:
     assert abs(check(v, -1, -1) - 1) < 1e-12
 RIMS = [[(h * math.cos(t), h * math.sin(t), h) for t in T] for h in (1.0, -1.0)]
 for v in [p for rim in RIMS for p in rim]:

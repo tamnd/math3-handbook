@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:csa-centralizer
 1. A matrix that commutes with $E_{11}$, $E_{22}$ and $E_{33}$ is diagonal, so the centralizer is the algebra itself. It is $\mathbb{Q}^3$, which is not simple. Here $3 \cdot 3 = 9$ holds, though the theorem does not apply.
 2. Degree $3$, by @prop:csa-maximal-subfield.
-3. As in @sec:csa-centralizer, $jx - xj = -2x_1\, ij + 2x_3\, i$ for $a = b = -1$. So $C_{\mathbb{H}}(j) = \mathbb{R} + \mathbb{R}j$.
+3. By the proof of @prop:csa-quaternion-simple, $jx - xj = -2x_1\, ij + 2x_3\, i$ for $a = b = -1$. So $C_{\mathbb{H}}(j) = \mathbb{R} + \mathbb{R}j$.
 :::
 
 ::: answer chk:csa-brauer
@@ -112,7 +112,7 @@ The matrix $U$ must map $e_1 \mapsto e_1$ and $Ae_1 = e_2 \mapsto Be_1 = e_1 + e
 ::: solution exr:csa-count-zeros
 Let $p \equiv 1 \pmod 4$, so $-1 = s^2$ for some $s$. The map $(x, y) \mapsto (u, v) = (x + sy, x - sy)$ is a bijection of $\mathbb{F}_p^2$, since $2s \neq 0$. The equation becomes $uv = -1$, with the $p - 1$ solutions $(u, -u^{-1})$.
 
-Let $p \equiv 3 \pmod 4$. Then $-1$ is not a square. Take a solution $(x_0, y_0)$, which exists by @sec:csa-quaternions. The line $(x_0 + s, y_0 + ts)$ meets the curve where $s\bigl((1 + t^2)s + 2(x_0 + ty_0)\bigr) = 0$. Since $1 + t^2 \neq 0$, each of the $p$ slopes $t$ gives exactly one more point, which is $(x_0, y_0)$ for a tangent. The line $x = x_0$ gives $y = \pm y_0$. Each point other than $(x_0, y_0)$ lies on exactly one of these $p + 1$ lines, and exactly one line is tangent. So there are $p + 1$ points.
+Let $p \equiv 3 \pmod 4$. Then $-1$ is not a square. Take a solution $(x_0, y_0)$, which exists by @sec:csa-little-wedderburn; $y_0 \neq 0$, since $x_0^2 = -1$ has no solution. The line $(x_0 + \lambda, y_0 + t\lambda)$ meets the curve where $\lambda\bigl((1 + t^2)\lambda + 2(x_0 + ty_0)\bigr) = 0$. As $1 + t^2 \neq 0$, each of the $p$ slopes $t$ gives one more point, which is $(x_0, y_0)$ again only for the one tangent slope with $x_0 + ty_0 = 0$. The line $x = x_0$ adds $(x_0, -y_0)$. Each other point lies on exactly one of these lines, so there are $1 + (p - 1) + 1 = p + 1$ points.
 :::
 
 ::: solution exr:csa-degree-two
@@ -129,7 +129,7 @@ The map $i \mapsto -i$ is an automorphism of $K = k(i)$. By @thm:csa-skolem-noet
 
 ::: solution exr:csa-brauer1929
 1. Each module over a division ring is free, as a vector space is. Here $\dim_k V = nm$ and $\dim_k D = n^2$, so $V \cong D^r$ with $nm = rn^2$. Thus $n \mid m$.
-2. Now $r = 1$, so $V \cong D$. The isomorphism $D \otimes K \cong M_n(K)$ is $K$-linear, so each $d \in D$ acts on $V$ by a $K$-linear matrix. Thus the scalars $c \in K$ act on $V$ by $D$-linear maps, and $c \mapsto (v \mapsto cv)$ is an injective homomorphism $K \to \operatorname{End}_D(V) \cong \operatorname{End}_D(D) \cong D^{\mathrm{op}}$. Its image is a commutative subring, so it is also a subfield of $D$. It has degree $n$, so it is maximal by @prop:csa-maximal-subfield.
+2. Now $r = 1$, so $V \cong D$. The action of $D$ on $V$ is $K$-linear, so $c \in K$ acts on $V$ by a $D$-linear map, and $c \mapsto (v \mapsto cv)$ is an injective homomorphism $K \to \operatorname{End}_D(V) \cong \operatorname{End}_D(D) \cong D^{\mathrm{op}}$. Its image is a commutative subring, so it is also a subfield of $D$. It has degree $n$, so it is maximal by @prop:csa-maximal-subfield.
 :::
 
 ::: solution exr:csa-cartan-brauer-hua

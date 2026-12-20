@@ -144,13 +144,13 @@ func (h *Algebra[E]) Equal(x, y Q[E]) bool {
 	return true
 }
 
-// region mul
 // Mul returns the product x y, by the table
 // i^2 = a, j^2 = b, ji = -ij, (ij)^2 = -ab,
 // i(ij) = aj, (ij)i = -aj, j(ij) = -bi, (ij)j = bi.
 func (h *Algebra[E]) Mul(x, y Q[E]) Q[E] {
 	f, a, b := h.F, h.A, h.B
 	m := f.Mul
+	// region mul
 	ab := m(a, b)
 	c0 := f.Add(f.Add(m(x[0], y[0]), m(a, m(x[1], y[1]))),
 		f.Sub(m(b, m(x[2], y[2])), m(ab, m(x[3], y[3]))))
@@ -161,9 +161,8 @@ func (h *Algebra[E]) Mul(x, y Q[E]) Q[E] {
 	c3 := f.Add(f.Add(m(x[0], y[3]), m(x[3], y[0])),
 		f.Sub(m(x[1], y[2]), m(x[2], y[1])))
 	return Q[E]{c0, c1, c2, c3}
+	// endregion
 }
-
-// endregion
 
 // Conj returns the conjugate x0 - x1 i - x2 j - x3 ij.
 func (h *Algebra[E]) Conj(x Q[E]) Q[E] {
@@ -172,7 +171,6 @@ func (h *Algebra[E]) Conj(x Q[E]) Q[E] {
 	return Q[E]{x[0], f.Sub(z, x[1]), f.Sub(z, x[2]), f.Sub(z, x[3])}
 }
 
-// region norm
 // Norm returns N(x) = x0^2 - a x1^2 - b x2^2 + ab x3^2. It checks that
 // x times its conjugate is N(x) times 1.
 func (h *Algebra[E]) Norm(x Q[E]) (E, error) {
@@ -196,6 +194,7 @@ func (h *Algebra[E]) Inv(x Q[E]) (Q[E], error) {
 	if err != nil {
 		return Q[E]{}, ErrNotInvertible
 	}
+	// region inv
 	c := h.Conj(x)
 	var y Q[E]
 	for t := range 4 {
@@ -205,10 +204,9 @@ func (h *Algebra[E]) Inv(x Q[E]) (Q[E], error) {
 	if !h.Equal(h.Mul(x, y), one) || !h.Equal(h.Mul(y, x), one) {
 		return Q[E]{}, errors.New("quaternion: the inverse does not check")
 	}
+	// endregion
 	return y, nil
 }
-
-// endregion
 
 // Conjugation returns the 3 x 3 matrix of x -> u x u^{-1} on the pure
 // quaternions, in the basis i, j, ij: column t holds the image of the t-th
@@ -280,8 +278,7 @@ func (s *Splitting) Image(x Q[int64]) Mat {
 //
 //	I = [0 a; 1 0],  J = [x -ay; y -x],
 //
-// and checks I^2 = a, J^2 = b, IJ = -JI, that 1, I, J, IJ are linearly
-// independent, and that the map is multiplicative on the basis.
+// and checks I^2 = a, J^2 = b and IJ = -JI.
 func Split(p, a, b int64) (*Splitting, error) {
 	f, err := NewFp(p)
 	if err != nil {
@@ -314,65 +311,26 @@ search:
 
 // endregion
 
+// check tests the relations I^2 = a, J^2 = b and IJ = -JI, and that
+// x + y i + j has norm 0. By the lemma on maps out of a quaternion algebra
+// the relations give a homomorphism, and it is injective since (a, b) is
+// simple; so linear independence and products need no separate test.
 func (s *Splitting) check() error {
 	f, h := s.F, s.H
-	if f.matMul(s.I, s.I) != f.scalar(h.A) || f.matMul(s.J, s.J) != f.scalar(h.B) {
-		return errors.New("quaternion: I^2 = a or J^2 = b fails")
+	if f.matMul(s.I, s.I) != f.scalar(h.A) {
+		return errors.New("quaternion: I^2 = a fails")
 	}
-	ji := f.matMul(s.J, s.I)
-	if ji != (Mat{{f.red(-s.IJ[0][0]), f.red(-s.IJ[0][1])}, {f.red(-s.IJ[1][0]), f.red(-s.IJ[1][1])}}) {
+	if f.matMul(s.J, s.J) != f.scalar(h.B) {
+		return errors.New("quaternion: J^2 = b fails")
+	}
+	ij, ji := f.matMul(s.I, s.J), f.matMul(s.J, s.I)
+	if ij != s.IJ || ji != (Mat{{f.red(-ij[0][0]), f.red(-ij[0][1])}, {f.red(-ij[1][0]), f.red(-ij[1][1])}}) {
 		return errors.New("quaternion: IJ = -JI fails")
 	}
 	if n, _ := h.Norm(h.Elem(s.X, s.Y, 1, 0)); n != 0 {
 		return errors.New("quaternion: x + y i + j does not have norm 0")
 	}
-	// The 4 x 4 matrix whose columns are 1, I, J, IJ read row by row.
-	var m [4][4]int64
-	for t, e := range []Mat{f.scalar(1), s.I, s.J, s.IJ} {
-		for r := range 4 {
-			m[r][t] = e[r/2][r%2]
-		}
-	}
-	if f.det4(m) == 0 {
-		return errors.New("quaternion: 1, I, J, IJ are linearly dependent")
-	}
-	for u := range 4 {
-		for v := range 4 {
-			eu, ev := h.Elem(0, 0, 0, 0), h.Elem(0, 0, 0, 0)
-			eu[u], ev[v] = 1, 1
-			if s.Image(h.Mul(eu, ev)) != f.matMul(s.Image(eu), s.Image(ev)) {
-				return fmt.Errorf("quaternion: the map is not multiplicative on e_%d e_%d", u, v)
-			}
-		}
-	}
 	return nil
-}
-
-// det4 returns the determinant of a 4 x 4 matrix over F_p, by elimination.
-func (f Fp) det4(m [4][4]int64) int64 {
-	d := int64(1)
-	for c := range 4 {
-		r := c
-		for r < 4 && f.red(m[r][c]) == 0 {
-			r++
-		}
-		if r == 4 {
-			return 0
-		}
-		if r != c {
-			m[r], m[c] = m[c], m[r]
-			d = f.red(-d)
-		}
-		d = f.Mul(d, m[c][c])
-		inv, _ := f.Inv(m[c][c])
-		for r2 := c + 1; r2 < 4; r2++ {
-			k := f.Mul(m[r2][c], inv)
-			for c2 := c; c2 < 4; c2++ {
-				m[r2][c2] = f.Sub(m[r2][c2], f.Mul(k, m[c][c2]))
-			}
-		}
-	}
-	return d
 }
 
 // CountZeros returns the number of pairs (x, y) in F_p^2 with

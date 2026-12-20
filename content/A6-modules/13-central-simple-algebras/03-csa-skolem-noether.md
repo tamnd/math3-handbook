@@ -15,12 +15,12 @@ Skolem proved it in 1927 [@skolem1927], and Noether gave it again in 1933 [@noet
 ::: proof
 Let $R = B \otimes A^{\mathrm{op}}$. The map $b \otimes a \mapsto a \otimes b$ is an isomorphism $R \cong A^{\mathrm{op}} \otimes B$, so $R$ is simple by @thm:csa-tensor. It has finite dimension.
 
-Let $M_f$ be the space $A$ with the action $(b \otimes a) \cdot x = f(b)\, x\, a$. This is a left $R$-module: the maps $x \mapsto f(b)x$ and $x \mapsto xa$ commute, and @lem:csa-commuting gives a homomorphism $R \to \operatorname{End}_k(A)$, as in the proof of @prop:csa-opposite. Define $M_g$ in the same way with $g$. Both modules have dimension $\dim_k A$, so by @sec:csa-central-simple there is an isomorphism $\varphi : M_f \to M_g$ of $R$-modules.
+Let $M_f$ be the space $A$ with the action $(b \otimes a) \cdot x = f(b)\, x\, a$. This is a left $R$-module: the maps $x \mapsto f(b)x$ and $x \mapsto xa$ commute, and @lem:csa-commuting gives a homomorphism $R \to \operatorname{End}_k(A)$, as in the proof of @prop:csa-opposite. Define $M_g$ in the same way with $g$. Both modules have dimension $\dim_k A$. The module argument after @eq:csa-dim-mnd uses only that $R$ is simple of finite dimension: $R \cong M_m(D')$ by Wedderburn, and each $R$-module is a direct sum of copies of its one simple module. So there is an isomorphism $\varphi : M_f \to M_g$ of $R$-modules.
 
 The action of $1 \otimes a$ gives $\varphi(xa) = \varphi(x)a$, so $\varphi(x) = \varphi(1)x = ux$ with $u = \varphi(1)$. The action of $b \otimes 1$ gives $\varphi(f(b)x) = g(b)\varphi(x)$, and with $x = 1$ this says $uf(b) = g(b)u$. Since $\varphi$ is onto, $ux = 1$ for some $x \in A$. Then $x \mapsto ux$ is a bijection of $A$, and $u(xu) = u = u \cdot 1$ gives $xu = 1$. So $u$ is a unit and $g(b) = uf(b)u^{-1}$. For an automorphism $g$ of $A$, take $B = A$ and $f = \mathrm{id}$.
 :::
 
-Both conditions on $A$ are needed. In the commutative algebras $k \times k$, which is not simple, and $\mathbb{C}$ over $\mathbb{R}$, each inner automorphism is the identity. So the swap $(x, y) \mapsto (y, x)$ and $z \mapsto \bar z$ are not inner.
+The theorem fails without the hypotheses. In the commutative algebras $k \times k$ (not simple, not central) and $\mathbb{C}$ over $\mathbb{R}$ (simple, not central) each inner automorphism is the identity. So the swap $(x, y) \mapsto (y, x)$ and $z \mapsto \bar z$ are not inner.
 
 ## Automorphisms of a matrix ring
 
@@ -34,13 +34,13 @@ Then $I'^2 = J'^2 = 1$ and $J'I' = -I'J'$. As in @ex:csa-one-b, $i \mapsto I'$, 
 $$ U = \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}, \qquad \det U = -2 \neq 0 . $$
 :::
 
-With $B$ a field, the theorem says that $x, y \in A$ with the same irreducible minimal polynomial $m$ are conjugate, since $k[x] \cong k[t]/(m) \cong k[y]$. For example, $jij^{-1} = -i$ in $(a, b)_k$.
+With $B$ a field, the theorem says that $x, y \in A$ with the same irreducible minimal polynomial $m$ are conjugate, since $k[x] \cong k[t]/(m) \cong k[y]$. For example, $jij^{-1} = -i$ in $(a, b)_k$ (when $a$ is not a square in $k$; a direct computation gives it in all cases).
 
 ## The automorphisms of the quaternions
 
-Let $P = \{ v \in \mathbb{H} : \bar v = -v \} = \mathbb{R}i + \mathbb{R}j + \mathbb{R}ij$, the space of pure quaternions. We identify $P$ with $\mathbb{R}^3$ by the basis $i, j, ij$. On $P$ the norm $N(v) = x_1^2 + x_2^2 + x_3^2$ is the square of the length. The table of @fig:csa-quaternion-table with $a = b = -1$ gives, for $v, v' \in P$,
+Let $P = \{ v \in \mathbb{H} : \bar v = -v \} = \mathbb{R}i + \mathbb{R}j + \mathbb{R}ij$, the space of pure quaternions, identified with $\mathbb{R}^3$ by the basis $i, j, ij$. On $P$ the norm is the square of the length, and the table of @fig:csa-quaternion-table with $a = b = -1$ gives, for $v, v' \in P$,
 $$ vv' = -\langle v, v' \rangle + v \times v' , $$ {#eq:csa-pure-product}
-where $\langle\,,\rangle$ is the dot product and $\times$ the cross product of $\mathbb{R}^3$. It is enough to check this on basis vectors: $i \cdot i = -1$, $i \cdot j = ij$, $j \cdot ij = i$ and $ij \cdot i = j$. Let $S^3 = \{ u \in \mathbb{H} : N(u) = 1 \}$, a group under the product, with $u^{-1} = \bar u$.
+where $\langle\,,\rangle$ is the dot product and $\times$ the cross product of $\mathbb{R}^3$. Let $S^3 = \{ u \in \mathbb{H} : N(u) = 1 \}$, a group under the product, with $u^{-1} = \bar u$.
 
 ::: proposition prop:csa-rotations (The automorphisms of the quaternions are rotations)
 For $u \in S^3$, the map $c_u(v) = uv\bar u$ maps $P$ to $P$ and is a rotation. Let $w \in P$ with $N(w) = 1$, and let $u = \cos(\theta/2) + \sin(\theta/2)\, w$. Then $c_u$ is the rotation by the angle $\theta$ about the axis $w$. The map $u \mapsto c_u$ is a surjective homomorphism $S^3 \to \mathrm{SO}(3)$ with kernel $\{\pm 1\}$, and
@@ -54,7 +54,7 @@ The map $c_u$ is an automorphism of $\mathbb{H}$, so $c_u(ww') = c_u(w)c_u(w') =
 
 **The homomorphism.** Each $u \in S^3$ is $u_0 + v$ with $v \in P$ and $u_0^2 + N(v) = 1$. If $v = 0$, then $u = \pm 1$ and $c_u = \mathrm{id}$. Else take $w = v/\sqrt{N(v)}$ and $\theta \in (0, 2\pi)$ with $\cos(\theta/2) = u_0$. So each $c_u$ is a rotation, and $c_{uu'} = c_u c_{u'}$. If $c_u$ is the identity, then $u$ commutes with $i$ and $j$, so $u \in \mathbb{R}$ by @prop:csa-quaternion-simple, and $u = \pm 1$.
 
-**Onto.** Let $R \in \mathrm{SO}(3)$. Then $\det(R - I) = \det(R - RR^{\mathsf{T}}) = \det R \det(I - R^{\mathsf{T}}) = \det(I - R) = -\det(R - I)$. So $R$ has a unit vector $w$ with $Rw = w$. It maps the plane $w^\perp$ to itself with determinant $1$, so it rotates $w^\perp$ by some angle $\theta$. Then $R = c_u$ for $u = \cos(\theta/2) + \sin(\theta/2)w$.
+**Onto.** Let $R \in \mathrm{SO}(3)$. Then $\det(R - I) = \det(R - RR^{\mathsf{T}}) = \det R \det(I - R^{\mathsf{T}}) = \det(I - R) = -\det(R - I)$, the last step since $R$ has odd size $3$. So $R$ has a unit vector $w$ with $Rw = w$. It maps the plane $w^\perp$ to itself with determinant $1$, so it rotates $w^\perp$ by some angle $\theta$. Then $R = c_u$ for $u = \cos(\theta/2) + \sin(\theta/2)w$.
 
 **Automorphisms.** By @thm:csa-skolem-noether, an automorphism of $\mathbb{H}$ is $x \mapsto uxu^{-1}$ for a unit $u$. Replacing $u$ by $u/\sqrt{N(u)}$ does not change it, so $u \in S^3$ and $u^{-1} = \bar u$. An automorphism fixes $1$, so it is fixed by its action on $P$.
 :::
