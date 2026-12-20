@@ -10,7 +10,7 @@ This book checked every claim about prediction on data that the fit did not see.
 
 ## C30 Topological Data Analysis
 
-Chapters 7 and 9 looked for groups, the simplest kind of shape. Points sampled near a circle form one group with a loop that no clustering sees. C30 measures such shape by persistent homology. It builds a complex on the data at every scale and records when each component, loop or void is born and dies, in a barcode. In dimension $0$ the barcode is single linkage clustering: the components die at the lengths of the edges of the minimum spanning tree of Section 7.5. The milestone of C30 is the isometry theorem: the interleaving distance between two persistence modules equals the bottleneck distance between their barcodes. So a small change in the data changes the barcode by a small amount. C30 needs G5 Algebraic Topology and P3 Probability Theory as well as this book.
+Chapters 7 and 9 looked for groups, which are the simplest shapes in data. Points sampled near a circle form one group with a loop that no clustering sees. C30 measures such shape by persistent homology. It builds a complex on the data at every scale and records when each component, loop or void is born and dies, in a barcode. In dimension $0$ the barcode is single linkage clustering: the components die at the lengths of the edges of the minimum spanning tree of Section 7.5. The milestone of C30 is the isometry theorem: the interleaving distance between two persistence modules equals the bottleneck distance between their barcodes. So a small change in the data changes the barcode by a small amount. C30 needs G5 Algebraic Topology and P3 Probability Theory as well as this book.
 
 ## C26 Randomized Numerical Linear Algebra
 

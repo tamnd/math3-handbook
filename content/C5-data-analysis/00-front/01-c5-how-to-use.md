@@ -17,7 +17,7 @@ A1, P2, C3, C4 and D3 proved the theorems of least squares, principal components
 When you finish the book, you can:
 
 - load a table of data, encode its variables, centre and scale it, and choose a distance for it;
-- fit a linear model with basis expansions, a robust loss or a quantile loss, and read its diagnostics;
+- fit a linear model with basis expansions, the Huber loss or a quantile loss, and read its diagnostics;
 - compute principal components, choose their number, prove the theorem of Eckart, Young and Mirsky in every unitarily invariant norm, and place points from a table of distances by classical scaling;
 - fit ridge regression and the lasso, follow the lasso path, and say when the lasso finds the true support;
 - build a classifier by discriminant analysis, logistic regression or nearest neighbours, and measure it by a confusion matrix and a ROC curve;
