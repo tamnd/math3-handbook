@@ -13,6 +13,9 @@ A set $A \subseteq \mathbb{R}$ has **measure zero** if for each $\varepsilon > 0
 $$ A \subseteq \bigcup_{k \ge 1} I_k \qquad \text{and} \qquad \sum_{k \ge 1} |I_k| < \varepsilon . $$
 :::
 
+::: lean def:leb-measure-zero
+:::
+
 The list of intervals may be finite or infinite. A subset of a set of measure zero has measure zero, since the same intervals cover it. A single point $c$ has measure zero: the interval $(c - \varepsilon/3, c + \varepsilon/3)$ covers it. Closed intervals or half-open intervals would give the same notion (@exr:leb-interval-kinds).
 
 ::: proposition prop:leb-countable-union (Countable unions)
@@ -21,6 +24,9 @@ If each of the sets $A_1, A_2, \dots$ has measure zero, then their union $A = \b
 
 ::: proof
 Let $\varepsilon > 0$. For each $n$ choose open intervals $I_{n, 1}, I_{n, 2}, \dots$ that cover $A_n$ with total length less than $\varepsilon / 2^{n}$. Together these intervals form a countable family, since $\mathbb{N} \times \mathbb{N}$ is countable. They cover $A$, and the sum of all their lengths is less than $\sum_n \varepsilon / 2^n = \varepsilon$. A countable set is a countable union of points, and each point has measure zero.
+:::
+
+::: lean prop:leb-countable-union
 :::
 
 So the rationals have measure zero, although they are dense in $\mathbb{R}$. This is the cover of @fig:leb-opening. Uncountable sets can have measure zero too.
@@ -43,6 +49,9 @@ By the Heine-Borel theorem (@thm:cpt-heine-borel) the interval $[a, b]$ is compa
 Let $m \ge 2$. Some interval $(c, d)$ of the cover contains $a$, so $c < a < d$. If $d > b$, this interval has length more than $b - a$. Otherwise $a < d \le b$, and the points of $[d, b]$ do not lie in $(c, d)$. So the other $m - 1$ intervals cover $[d, b]$, and by induction their lengths add up to at least $b - d$. The total is at least $(d - c) + (b - d) > b - a$.
 
 If $[a, b]$ had measure zero, a cover of total length less than $b - a$ would exist. The inequality excludes it.
+:::
+
+::: lean thm:leb-interval-not-null
 :::
 
 A set of measure zero contains no interval of positive length, so it has no interior points. The converse is false: the set of irrationals in $[0, 1]$ has no interior points, but it does not have measure zero. If it had, its union with the rationals of $[0, 1]$ would have measure zero, and this union is $[0, 1]$.

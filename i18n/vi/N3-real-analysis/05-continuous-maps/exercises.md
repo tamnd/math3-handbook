@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/05-continuous-maps/exercises.md
-source_hash: "937a1b42"
+source_hash: "4d12d5b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Cho $X$ là một không gian mêtric, và trang bị cho $X \times X$ mêtric t
 
 ::: exercise exr:mcont-lean {level=2 lean=true}
 Trong Mathlib, `Continuous f` nói rằng `f` liên tục, và `LipschitzWith K f` nói rằng `f` là một ánh xạ Lipschitz với hằng số `K`. Hãy chứng minh trong Lean rằng $x \mapsto d(x, p)$ liên tục trên một không gian mêtric, bằng `Continuous.dist`, và hàm khoảng cách liên tục trên $X \times X$, bằng `continuous_dist`. Chứng minh rằng một ánh xạ Lipschitz là liên tục, bằng `LipschitzWith.continuous`. Sau đó suy ra dạng $\varepsilon$ và $\delta$ của tính liên tục từ `Metric.continuous_iff`.
+:::
+
+::: lean exr:mcont-lean
 :::
 
 ::: exercise exr:mcont-closed-map {level=3}

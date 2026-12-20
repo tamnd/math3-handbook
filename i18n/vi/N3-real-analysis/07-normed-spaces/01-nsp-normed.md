@@ -1,7 +1,7 @@
 ---
 title: Không gian định chuẩn
 source: content/N3-real-analysis/07-normed-spaces/01-nsp-normed.md
-source_hash: "a9a9d499"
+source_hash: "1b19a6db"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một [chuẩn]{.idx} trên một không gian vectơ thực $V$ là một hàm $
 Một không gian vectơ với một chuẩn là một **không gian định chuẩn**.
 :::
 
+::: lean def:nsp-normed-space
+:::
+
 Tính chất thứ ba là bất đẳng thức tam giác. Tính chất thứ hai cho $\lVert 0 \rVert = 0$ và $\lVert -x \rVert = \lVert x \rVert$.
 
 ::: proposition prop:nsp-norm-metric (Mêtric của một chuẩn)
@@ -29,6 +32,9 @@ $$ d(x + z, y + z) = d(x, y) , \qquad d(cx, cy) = |c| \, d(x, y) , \qquad \big| 
 
 ::: proof
 Tính chất thứ nhất của chuẩn cho $d(x, y) \ge 0$, với dấu bằng chỉ khi $x = y$. Vì $y - x = (-1)(x - y)$ nên tính chất thứ hai cho tính đối xứng. Vì $x - z = (x - y) + (y - z)$ nên tính chất thứ ba cho bất đẳng thức tam giác. Hai quy tắc cho $d$ suy ra từ $(x + z) - (y + z) = x - y$ và $cx - cy = c(x - y)$. Cuối cùng, $\lVert x \rVert \le \lVert x - y \rVert + \lVert y \rVert$, và điều tương tự đúng khi đổi chỗ $x$ và $y$.
+:::
+
+::: lean prop:nsp-norm-metric
 :::
 
 Vậy mỗi không gian định chuẩn là một không gian mêtric, và mọi khái niệm của Chương 2 tới Chương 6 đều áp dụng được cho nó: tập mở, giới hạn, dãy Cauchy, tập compact. Một dãy $x_n$ hội tụ tới $x$ khi và chỉ khi $\lVert x_n - x \rVert \to 0$. Bất đẳng thức cuối của mệnh đề nói rằng chuẩn là một hàm Lipschitz với hằng số $1$.
@@ -57,6 +63,9 @@ $$ \lVert c_n x_n - c x \rVert \le |c_n| \, \lVert x_n - x \rVert + |c_n - c| \,
 Các số $|c_n|$ bị chặn, nên vế phải dần tới $0$. Cho $W$ là một không gian con và cho $x, y$ nằm trong bao đóng của nó. Theo @thm:mtop-closure-limits, có $x_n \to x$ và $y_n \to y$ với $x_n, y_n \in W$. Khi đó $x_n + y_n \in W$ và $c x_n \in W$ dần tới $x + y$ và $c x$, do đó các điểm này nằm trong bao đóng.
 :::
 
+::: lean prop:nsp-operations
+:::
+
 ## Hình cầu và các chuẩn tương đương
 
 Trong một không gian định chuẩn, mỗi hình cầu là một bản sao của hình cầu đơn vị. Ánh xạ $y \mapsto x + r y$ gửi $B(0, 1)$ lên $B(x, r)$, theo hai quy tắc của @prop:nsp-norm-metric. Hình cầu đơn vị cũng chứa đoạn thẳng nối hai điểm bất kỳ của nó: nếu $\lVert x \rVert, \lVert y \rVert < 1$ và $0 \le t \le 1$ thì
@@ -72,6 +81,9 @@ Hai chuẩn trên cùng một không gian có thể cho cùng các dãy hội t�
 ::: definition def:nsp-equivalent-norms (Các chuẩn tương đương)
 Hai chuẩn $\lVert \cdot \rVert$ và $\lVert \cdot \rVert'$ trên một không gian vectơ $V$ là [các chuẩn tương đương]{.idx} khi có các hằng số $a, b > 0$ với
 $$ a \lVert x \rVert \le \lVert x \rVert' \le b \lVert x \rVert \quad \text{với mọi } x \in V . $$
+:::
+
+::: lean def:nsp-equivalent-norms
 :::
 
 Với các chuẩn tương đương, ánh xạ đồng nhất của $V$ là một ánh xạ Lipschitz theo cả hai chiều. Vậy hai chuẩn cho cùng các tập mở, theo @prop:mtop-equivalent-same-open, và cùng các dãy hội tụ và các dãy Cauchy. Nói riêng, $V$ đầy đủ với chuẩn này khi và chỉ khi nó đầy đủ với chuẩn kia. Trên $\mathbb{R}^n$, các bất đẳng thức $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1 \le n \lVert x \rVert_\infty$ chỉ ra rằng ba chuẩn là tương đương, và @sec:nsp-finite-dim chứng minh rằng mọi chuẩn trên $\mathbb{R}^n$ đều tương đương.

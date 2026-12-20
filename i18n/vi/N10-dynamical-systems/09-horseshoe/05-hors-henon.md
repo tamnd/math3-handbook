@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ Hénon
 source: content/N10-dynamical-systems/09-horseshoe/05-hors-henon.md
-source_hash: "5d8431cc"
+source_hash: "e519db4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,31 @@ Chứng minh là một thuật toán. Một mã tuần hoàn cho một dãy tu�
 4. Trả về quỹ đạo, có các điểm là $(u_k, u_{k-1})$, và giá trị lớn nhất của $\lvert G(u)_k \rvert$.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=periodic
+u := make([]float64, n)
+sign := func(k int) float64 {
+    if w[k] == 0 {
+        return -1
+    }
+    return 1
+}
+for k := range u {
+    u[k] = sign(k) * Radius(a, b)
+}
+// the contraction T(u)_k = s_k sqrt(a - u_{k+1} + b u_{k-1})
+for it := 0; it < 60; it++ {
+    v := make([]float64, n)
+    for k := range v {
+        v[k] = sign(k) * math.Sqrt(a-u[(k+1)%n]+b*u[(k+n-1)%n])
+    }
+    u = v
+}
+// Newton's method on G(u)_k = u_{k+1} - a + u_k^2 - b u_{k-1}
+for it := 0; it < 3; it++ {
+    du := newton(a, b, u)
+    for k := range u {
+        u[k] -= du[k]
+    }
+}
 ```
 :::
 
@@ -83,6 +108,43 @@ Thuật toán thứ hai tìm chính $\Lambda_F$, sai khác một dung sai, bằn
 4. Nếu hộp lớn hơn dung sai, hoặc mã của nó có một dấu đánh dấu và hộp lớn hơn một phần sáu mươi tư của dung sai, cắt nó làm đôi theo cạnh dài hơn và trở lại bước 2 với mỗi nửa. Nếu không, xuất nó ra.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=boxes
+var visit func(B Box)
+visit = func(B Box) {
+    c := make([]int, 2*n)
+    for _, back := range []bool{false, true} {
+        C := B
+        for k := 0; k <= n; k++ {
+            if k > 0 {
+                C = image(a, b, C, back)
+            }
+            if !meets(C, r) {
+                return
+            }
+            i := n + k
+            if back {
+                i = n - k
+            }
+            if i >= 0 && i < 2*n {
+                c[i] = signOf(C.U)
+            }
+        }
+    }
+    side := math.Max(B.U.Hi-B.U.Lo, B.W.Hi-B.W.Lo)
+    if side <= tol && (decided(c) || side <= tol/64) {
+        out, codes = append(out, B), append(codes, c)
+        return
+    }
+    if B.U.Hi-B.U.Lo >= B.W.Hi-B.W.Lo {
+        mid := (B.U.Lo + B.U.Hi) / 2
+        visit(Box{Interval{B.U.Lo, mid}, B.W})
+        visit(Box{Interval{mid, B.U.Hi}, B.W})
+    } else {
+        mid := (B.W.Lo + B.W.Hi) / 2
+        visit(Box{B.U, Interval{B.W.Lo, mid}})
+        visit(Box{B.U, Interval{mid, B.W.Hi}})
+    }
+}
+visit(Box{Interval{-r, r}, Interval{-r, r}})
 ```
 :::
 

@@ -10,6 +10,9 @@ $$ d_Y(f(x'), f(x)) < \varepsilon \quad \text{for all } x' \in X \text{ with } d
 The map $f$ is a **continuous map** when it is continuous at each point of $X$.
 :::
 
+::: lean def:mcont-continuous
+:::
+
 In the language of balls, $f$ is continuous at $x$ when each ball $B(f(x), \varepsilon)$ contains the image $f(B(x, \delta))$ of some ball about $x$. For a function on a set of real numbers with the distance $|x - y|$, this is the definition of N1 (@def:continuous-at). The number $\delta$ may depend on $\varepsilon$ and on the point $x$.
 
 Continuity at $x$ looks only at the points near $x$. So when $x$ is an isolated point of $X$ (@def:mtop-isolated-point), each map on $X$ is continuous at $x$: a ball $B(x, \delta)$ that contains only $x$ works for each $\varepsilon$. In particular, each map from a space with the discrete metric is continuous. Each constant map is continuous, and so is the identity map of $X$.
@@ -28,6 +31,9 @@ Let $f$ be continuous at $x$, let $x_n \to x$, and let $\varepsilon > 0$. Choose
 Conversely, let $f$ not be continuous at $x$. Then some $\varepsilon > 0$ has no $\delta$. So for each $n$ the number $\delta = 1/n$ fails, and there is a point $x_n$ with $d(x_n, x) < 1/n$ and $d(f(x_n), f(x)) \ge \varepsilon$. The sequence $(x_n)$ converges to $x$, and $(f(x_n))$ does not converge to $f(x)$.
 :::
 
+::: lean prop:mcont-sequential
+:::
+
 The sequence form makes the rules for combining continuous maps short.
 
 ::: proposition prop:mcont-composition (Compositions and combinations)
@@ -38,6 +44,9 @@ The sequence form makes the rules for combining continuous maps short.
 ::: proof
 1. Let $x_n \to x$. Then $f(x_n) \to f(x)$ by @prop:mcont-sequential, and so $g(f(x_n)) \to g(f(x))$, again by @prop:mcont-sequential.
 2. Let $x_n \to x$. Then $f(x_n) \to f(x)$ and $g(x_n) \to g(x)$, and the limit laws for real sequences give the limits of $f(x_n) + g(x_n)$, $f(x_n) g(x_n)$ and $f(x_n)/g(x_n)$. For the maximum, use $\max(a, b) = \tfrac12 (a + b + |a - b|)$ and the continuity of the absolute value.
+:::
+
+::: lean prop:mcont-composition
 :::
 
 ## Examples

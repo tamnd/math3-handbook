@@ -14,6 +14,9 @@ If $K$ is a single point $x$, then some $g \in A$ has $g(x) \ne 0$. Each $f \in 
 Let $K$ have at least two points, and let $L = \overline A$. By @prop:sw-closure-algebra, $L$ is an algebra, and by @prop:sw-square-root and @eq:sw-max-min, it is a lattice. By @lem:sw-two-points, applied to $A$, the set $A \subseteq L$ takes all values $a$ and $b$ at all pairs of points $x \ne y$. So @thm:sw-lattice applies to $L$, and $L$ is dense in $C(K)$. Since $L$ is closed, $L = C(K)$.
 :::
 
+::: lean thm:sw-stone-weierstrass
+:::
+
 The proof has three steps: the iteration for $\sqrt t$, the algebra of @lem:sw-two-points, and the compactness argument of @thm:sw-lattice. The first step uses particular polynomials of one variable, not Weierstrass's theorem. So we get a third proof of that theorem.
 
 ::: example ex:sw-weierstrass-again (Polynomials, again)

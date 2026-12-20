@@ -10,6 +10,9 @@ In $\mathbb{Q}$ we can divide by every nonzero number. In $\mathbb{Z}$ we can di
 Let $R$ be a ring. An element $a$ of $R$ is a **unit** when there is an element $b$ of $R$ with $ab = ba = 1$. The set of units of $R$ is written $R^{\times}$.
 :::
 
+::: lean def:rng-unit
+:::
+
 If $b$ and $b'$ are two such elements, then $b = b(ab') = (ba)b' = b'$. So the element $b$ is unique. We call it the inverse of $a$ and write $a^{-1}$.
 
 ::: proposition prop:rng-units-group (The units form a group)
@@ -18,6 +21,9 @@ For every ring $R$, the set $R^{\times}$ of units is a group under the multiplic
 
 ::: proof
 The identity $1$ is a unit, since $1 \cdot 1 = 1$. If $a$ and $b$ are units, then $(ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aa^{-1} = 1$, and in the same way $(b^{-1}a^{-1})(ab) = 1$. So $ab$ is a unit. The multiplication is associative in $R$, so it is associative in $R^{\times}$. Finally, the inverse $a^{-1}$ of a unit is a unit, with inverse $a$.
+:::
+
+::: lean prop:rng-units-group
 :::
 
 We call $R^{\times}$ the group of units of $R$. This group is abelian when $R$ is commutative.
@@ -36,6 +42,9 @@ We call $R^{\times}$ the group of units of $R$. This group is abelian when $R$ i
 Let $R$ be a ring. An element $a$ of $R$ is a **zero divisor** when $a \neq 0$ and there is an element $b \neq 0$ with $ab = 0$ or $ba = 0$.
 :::
 
+::: lean def:rng-zero-divisor
+:::
+
 The products of @sec:rng-examples give many zero divisors. In $\mathbb{Z}/6$, $2 \cdot 3 = 0$, so $2$ and $3$ are zero divisors. In $M_2(\mathbb{R})$, $E_{12}E_{12} = 0$. In $C[0, 1]$, the two functions $f$ and $g$ with disjoint supports are zero divisors. In $\mathbb{Z} \times \mathbb{Z}$, $(1, 0)(0, 1) = (0, 0)$. The rings $\mathbb{Z}$, $\mathbb{Z}[i]$ and every field have no zero divisors.
 
 A unit is never a zero divisor. Indeed, let $a$ be a unit with $ab = 0$. Then $b = a^{-1}ab = a^{-1}0 = 0$, and the case $ba = 0$ is the same. So the units and the zero divisors are two disjoint sets of nonzero elements. In $\mathbb{Z}$ they do not cover all nonzero elements: $2$ is neither a unit nor a zero divisor. In $\mathbb{Z}/n$ they do.
@@ -46,6 +55,9 @@ Let $n \geq 2$, and let $a$ be a nonzero element of $\mathbb{Z}/n$. If $\gcd(a, 
 
 ::: proof
 If $\gcd(a, n) = 1$, then by Bézout's theorem (@thm:bezout) there are integers $s$ and $t$ with $sa + tn = 1$. So $sa = 1$ in $\mathbb{Z}/n$, and $a$ is a unit. If $d = \gcd(a, n) > 1$, put $b = n/d$. Then $0 < b < n$, so $b \neq 0$ in $\mathbb{Z}/n$. But $ab = (a/d)n$ is a multiple of $n$, so $ab = 0$ in $\mathbb{Z}/n$, and $a$ is a zero divisor. A unit is not a zero divisor, as we saw above.
+:::
+
+::: lean prop:rng-zn-unit-or-zero-divisor
 :::
 
 So $\mathbb{Z}/n$ has $\varphi(n)$ units and $n - 1 - \varphi(n)$ zero divisors. @fig:rng-units-zn draws the two kinds for each $n$ up to $30$. The rows of the primes have no zero divisors: for a prime $p$ every nonzero element of $\mathbb{Z}/p$ is a unit, and $\mathbb{Z}/p$ is the field $\mathbb{F}_p$ of A1. In the row of $n$, the column of $a$ is a zero divisor exactly when $a$ shares a prime factor with $n$, so each prime factor $p$ of $n$ marks the columns $p, 2p, 3p, \dots$.
@@ -106,8 +118,14 @@ For example, in $\mathbb{Z}/26$ the algorithm finds $s = -11$ for $a = 7$, since
 An element $a$ of a ring $R$ is a **nilpotent element** when $a^m = 0$ for some integer $m \geq 1$.
 :::
 
+::: lean def:rng-nilpotent
+:::
+
 ::: definition def:rng-idempotent (Idempotent element)
 An element $e$ of a ring $R$ is an **idempotent element** when $e^2 = e$.
+:::
+
+::: lean def:rng-idempotent
 :::
 
 The element $0$ is nilpotent, and $0$ and $1$ are idempotent in every ring. A nonzero nilpotent element $a$ is a zero divisor: if $m$ is the least exponent with $a^m = 0$, then $m \geq 2$ and $a \cdot a^{m-1} = 0$ with $a^{m-1} \neq 0$. An idempotent $e$ other than $0$ and $1$ is a zero divisor too, since $e(1 - e) = e - e^2 = 0$, and $1 - e \neq 0$.
@@ -128,6 +146,9 @@ A [[field]] is a commutative ring with $1 \neq 0$ in which every nonzero element
 
 ::: definition def:rng-division-ring (Division ring)
 A **division ring** is a ring with $1 \neq 0$ in which every nonzero element is a unit.
+:::
+
+::: lean def:rng-division-ring
 :::
 
 A field is a commutative division ring. A division ring has no zero divisors, since its nonzero elements are units. The quaternions $\mathbb{H}$ are a division ring that is not a field, by @eq:rng-quaternion-norm. Some books call a division ring a skew field.

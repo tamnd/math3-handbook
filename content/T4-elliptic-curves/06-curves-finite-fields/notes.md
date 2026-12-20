@@ -12,7 +12,7 @@ Max Deuring classified the endomorphism rings of elliptic curves over all fields
 
 ## Where it goes
 
-Chapter 7 uses the groups $E(\mathbb{F}_p)$ for cryptography and for Lenstra's factoring method, where Hasse's bound controls the group orders. Chapter 9 proves the facts of @prop:ecff-degree, including the dual endomorphism. Chapter 10 explains Gauss's formula $a_p = 2A$ by complex multiplication. In Chapter 12 the numbers $a_p$ for all primes $p$ build the $L$-function of a curve over $\mathbb{Q}$.
+Chapter 7 uses the groups $E(\mathbb{F}_p)$ for cryptography and for Lenstra's factoring method, where Hasse's bound controls the group orders. Chapter 9 proves the facts of @prop:ecff-degree, given cited results on the dual and on differentials. Chapter 10 explains Gauss's formula $a_p = 2A$ by complex multiplication. In Chapter 12 the numbers $a_p$ for all primes $p$ build the $L$-function of a curve over $\mathbb{Q}$.
 
 ## Other books
 

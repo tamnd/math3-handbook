@@ -34,6 +34,9 @@ $$ \int_c^d f_D(x, y) \, dy = \int_{g(x)}^{h(x)} f(x, y) \, dy . $$
 So the hypotheses of @thm:fubini-box hold for $f_D$ with $A = [a, b]$ and $B = [c, d]$, and it gives @eq:mult-fubini-type-1. The second type is the same with the roles of $x$ and $y$ exchanged.
 :::
 
+::: lean thm:fubini-region
+:::
+
 For $f = 1$ the theorem gives the area $v(D) = \int_a^b \big( h(x) - g(x) \big) dx$, the formula of N1 for the area between two graphs.
 
 ::: example ex:mult-region (A region of both types)

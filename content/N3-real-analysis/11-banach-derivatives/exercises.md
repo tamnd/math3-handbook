@@ -82,6 +82,9 @@ Use the program `newtonbvp` of @sec:bder-newton, or write your own.
 In Mathlib a bounded bilinear map is `IsBoundedBilinearMap 𝕜 b` for a map `b : E × F → G`, and its derivative at `p` is `h.deriv p`. State and prove in Lean that a bounded bilinear map has the derivative @eq:bder-bilinear at each point, and apply it to the product of real numbers. Use `IsBoundedBilinearMap.hasFDerivAt` and `isBoundedBilinearMap_mul`.
 :::
 
+::: lean exr:bder-lean
+:::
+
 ::: exercise exr:bder-global-inverse {level=3}
 Let $X$ and $Y$ be Banach spaces, let $A \in L(X, Y)$ be invertible with $\beta = \lVert A^{-1} \rVert$, and let $f \colon X \to Y$ be $C^1$ with $\lVert Df(x) - A \rVert \le 1/(2\beta)$ for all $x \in X$.
 

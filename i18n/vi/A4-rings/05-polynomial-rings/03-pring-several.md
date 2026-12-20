@@ -1,7 +1,7 @@
 ---
 title: Nhiều biến
 source: content/A4-rings/05-polynomial-rings/03-pring-several.md
-source_hash: "7181a343"
+source_hash: "6d3cfb3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $R$ là một miền nguyên. Khi đó $R[x_1, \dots, x_n]$ là một miền
 Bằng quy nạp theo $n$. Trường hợp $n = 1$ là @prop:pring-degree và @prop:pring-units. Vành $R[x_1, \dots, x_n]$ là vành đa thức theo $x_n$ trên $R[x_1, \dots, x_{n-1}]$, vốn là một miền nguyên với các phần tử khả nghịch của $R$, theo quy nạp. Trường hợp $n = 1$ áp dụng cho vành này cho khẳng định.
 :::
 
+::: lean prop:pring-several-domain
+:::
+
 Trên một miền nguyên, bậc toàn phần của một tích là tổng các bậc toàn phần. Viết $f = f_d + (\text{các số hạng có bậc toàn phần thấp hơn})$, trong đó $f_d$ là tổng các số hạng có bậc toàn phần $d = \deg f$, và tương tự cho $g$ với $g_e$. Các số hạng có bậc toàn phần $d + e$ trong $fg$ là $f_d g_e$, và $f_d g_e \neq 0$ vì $R[x, y]$ là một miền nguyên.
 
 ## Một iđêan không phải iđêan chính
@@ -50,6 +53,9 @@ Cho $F$ là một trường. Iđêan $(x, y)$ của $F[x, y]$ là tập các đa
 Mọi phần tử $xg + yh$ của $(x, y)$ đều có hệ số tự do bằng $0$. Ngược lại, trong một đa thức có hệ số tự do bằng $0$, mọi đơn thức đều có $x$ hoặc $y$ làm nhân tử. Vậy nó thuộc $(x, y)$. Tập này là hạt nhân của phép thế giá trị tại $(0, 0)$, vốn là toàn ánh lên $F$. Vậy $F[x, y]/(x, y) \cong F$ là một trường, và $(x, y)$ là tối đại theo @thm:rquo-prime-maximal.
 
 Cho $(x, y) = (h)$. Khi đó $h$ chia hết $x$, chẳng hạn $x = hk$. Các bậc toàn phần cho $\deg h + \deg k = 1$. Nếu $\deg h = 0$, thì $h$ là một hằng số khác không, nên nó khả nghịch, và $(h) = F[x, y]$. Nhưng $1$ có hệ số tự do $1$, nên $1 \notin (x, y)$. Nếu $\deg h = 1$, thì $k$ là một hằng số khác không và $h = k^{-1}x$. Khi đó $h$ chia hết $y$, chẳng hạn $y = k^{-1}x \, l$. Đặt $x = 0$: điều này cho $y = 0$ trong $F[y]$, điều này sai. Vậy không có $h$ nào như vậy.
+:::
+
+::: lean prop:pring-not-principal
 :::
 
 @fig:pring-not-principal biểu diễn iđêan $(x, y)$ trong hình các đơn thức. Mọi điểm trừ góc $(0, 0)$ đều là một đơn thức của iđêan. Các bội của $x$ lấp đầy các cột bên phải trục $i = 0$, các bội của $y$ lấp đầy các hàng phía trên trục $j = 0$, và hai tập này cùng nhau phủ phần còn lại. Iđêan chính $(x)$ chỉ chứa các đơn thức của một bản sao dịch chuyển của góc phần tư, và $(y)$ cũng vậy. Không bản sao nào phủ cả hai trục.

@@ -12,6 +12,9 @@ The sign of $\mathbf{F} \cdot \mathbf{n}$ tells us the direction. It is positive
 Let $S$ be a surface. An **orientation** of $S$ is a continuous map $\mathbf{n}$ that assigns to each smooth point $\mathbf{p}$ of $S$ a unit vector $\mathbf{n}(\mathbf{p})$ orthogonal to the tangent plane of $S$ at $\mathbf{p}$. A surface together with an orientation is an [oriented surface]{.idx}, and a surface that has an orientation is [orientable]{.idx}.
 :::
 
+::: lean def:orientation-surface
+:::
+
 At each smooth point there are two unit vectors orthogonal to the tangent plane, and an orientation picks one of them in a continuous way. If $\mathbf{n}$ is an orientation, then so is $-\mathbf{n}$.
 
 A regular surface patch $\mathbf{r}$ gives an orientation of the points $\mathbf{r}(u, v)$ with $(u, v)$ inside $D$:

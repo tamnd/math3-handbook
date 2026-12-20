@@ -1,0 +1,12 @@
+key: buchsbaum1955
+type: article
+authors: [David A. Buchsbaum]
+title: Exact categories and duality
+journal: Transactions of the American Mathematical Society
+volume: 80
+number: 1
+year: 1955
+pages: 1-34
+doi: 10.1090/S0002-9947-1955-0074407-6
+open: true
+note: Buchsbaum's thesis work. It sets axioms for a category with kernels, cokernels and exact sequences, which he calls an exact category, and proves a duality principle for them.

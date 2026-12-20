@@ -11,6 +11,9 @@ with $a_i < b_i$ for each $i$. Its volume is the product of the lengths of its s
 $$ v(Q) = (b_1 - a_1)(b_2 - a_2) \cdots (b_n - a_n) . $$
 :::
 
+::: lean def:box
+:::
+
 In $\mathbb{R}^2$ the volume is the area, and in $\mathbb{R}^1$ a box is a closed interval and its volume is its length. A box is closed and bounded, so it is compact by @thm:heine-borel.
 
 ## Partitions of a box

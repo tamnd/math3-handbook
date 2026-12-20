@@ -18,5 +18,5 @@ def tikz() -> str:
     out += text(nl_x(240, 0, U) + 0.6, -0.33, "$d$ (km)", size="\\small", anchor="west")
     for a in ds[:-1]:
         out += f"\\draw[accent, line width={VECTOR}pt, -{{Stealth[length=4pt]}}] ({nl_x(a, 0, U) + 0.1:.2f},0.8) to[bend left=35] ({nl_x(a + V, 0, U) - 0.1:.2f},0.8);\n"
-        out += text(nl_x(a + V / 2, 0, U), 1.3, "$+60$", size="\\small", color="accent")
+        out += text(nl_x(a + V / 2, 0, U), 1.55, "$+60$", size="\\small", color="accent")
     return out

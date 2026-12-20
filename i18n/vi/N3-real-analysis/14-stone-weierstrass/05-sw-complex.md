@@ -1,7 +1,7 @@
 ---
 title: Dạng phức và các đa thức lượng giác
 source: content/N3-real-analysis/14-stone-weierstrass/05-sw-complex.md
-source_hash: "a37dbd8d"
+source_hash: "f5c8e255"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,12 +30,18 @@ thuộc $A_{\mathbb{R}}$, vì $A$ đóng với phép lấy liên hợp. Nếu $f
 Cho $h = u + iv \in C(K, \mathbb{C})$ với $u$ và $v$ thực, và cho $\varepsilon > 0$. Chọn $a, b \in A_{\mathbb{R}}$ với $\lVert u - a \rVert_\infty < \varepsilon/2$ và $\lVert v - b \rVert_\infty < \varepsilon/2$. Khi đó $a + ib \in A$, và $\lVert h - (a + ib) \rVert_\infty \le \lVert u - a \rVert_\infty + \lVert v - b \rVert_\infty < \varepsilon$.
 :::
 
+::: lean thm:sw-complex
+:::
+
 ## Các đa thức lượng giác
 
 ::: definition def:sw-trigonometric-polynomial (Đa thức lượng giác)
 Một **đa thức lượng giác** bậc nhiều nhất là $n$ là một hàm
 $$ P(\theta) = \sum_{k=-n}^{n} c_k e^{ik\theta} \qquad (\theta \in \mathbb{R}) $$
 với các hệ số phức $c_k$. Với $e^{ik\theta} = \cos k\theta + i \sin k\theta$, nó cũng có dạng $a_0 + \sum_{k=1}^{n} (a_k \cos k\theta + b_k \sin k\theta)$, và $P$ là thực đúng khi các $a_k$ và $b_k$ là thực.
+:::
+
+::: lean def:sw-trigonometric-polynomial
 :::
 
 Mỗi đa thức lượng giác có chu kỳ $2\pi$. Một hàm $f \colon \mathbb{R} \to \mathbb{C}$ có chu kỳ $2\pi$ xác định một hàm $F$ trên đường tròn bởi $F(e^{i\theta}) = f(\theta)$. Nếu $f$ liên tục thì $F$ cũng vậy. Để thấy điều này, cho $C$ là một tập đóng của $\mathbb{C}$. Tập $F^{-1}(C)$ là ảnh của tập compact $\{ \theta \in [0, 2\pi] : f(\theta) \in C \}$ qua ánh xạ liên tục $\theta \mapsto e^{i\theta}$. Vậy nó compact theo @thm:mcont-compact-image, do đó đóng, và $F$ liên tục.

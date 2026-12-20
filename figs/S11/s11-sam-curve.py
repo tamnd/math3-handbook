@@ -9,6 +9,10 @@ SX, SY = 1.1, 0.28
 
 def tikz() -> str:
     out = axes(-0.5, 3.2, -0.5, 17.5, SX, SY, ystep=1, ylabel_every=2, yletter="\\text{value}")
+    # the dot at (0, 2) covers the tick label 2; the label (0, 2) gives that value, so the tick label is left out
+    tick2 = f"\\node[ink, left, font=\\scriptsize] at (0,{2 * SY:.3f}) {{$2$}};\n"
+    assert tick2 in out
+    out = out.replace(tick2, "")
     out += line(3, 2, -0.5, 3.1, -0.5, 17, SX, SY, style="accent", label="3x + 2", at=3.0, pos="below right")
     f = lambda x: x * x + 2 * x + 2
     pts = [(-0.5 + k * 0.05, f(-0.5 + k * 0.05)) for k in range(0, 71)]

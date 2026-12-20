@@ -1,0 +1,13 @@
+key: martinlof1966
+type: article
+authors: [Per Martin-Löf]
+last_names: [Martin-Löf]
+title: The definition of random sequences
+journal: Information and Control
+volume: 9
+number: 6
+year: 1966
+pages: 602-619
+doi: 10.1016/S0019-9958(66)80018-9
+open: true
+note: Defines a random infinite binary sequence as one that passes every effective statistical test, by a universal test built from c.e. sequences of open sets of small measure.

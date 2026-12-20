@@ -1,7 +1,7 @@
 ---
 title: Độ dài cung
 source: content/N2-multivariable-calculus/03-curves/02-cur-arc-length.md
-source_hash: "e1e0628e"
+source_hash: "224b40c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ là một đường con
 
 ::: proof
 Một phân hoạch $P_1$ của $[a, c]$ và một phân hoạch $P_2$ của $[c, b]$ gộp lại thành một phân hoạch $P$ của $[a, b]$ với $\ell(\boldsymbol{\gamma}, P) = \ell(\boldsymbol{\gamma}, P_1) + \ell(\boldsymbol{\gamma}, P_2)$. Ta lấy cận trên đúng theo $P_1$ rồi theo $P_2$, và được rằng độ dài trên $[a, b]$ không nhỏ hơn tổng. Với bất đẳng thức kia, cho $P$ là một phân hoạch của $[a, b]$ và thêm điểm $c$ vào nó. Điều này không làm đường gấp khúc ngắn đi, và phân hoạch mới tách thành các phân hoạch $P_1$ của $[a, c]$ và $P_2$ của $[c, b]$. Vậy $\ell(\boldsymbol{\gamma}, P)$ không vượt quá tổng hai độ dài, và cận trên đúng của nó cũng vậy.
+:::
+
+::: lean prop:cur-length-additive
 :::
 
 ## Độ dài của một đường cong trơn

@@ -1,7 +1,7 @@
 ---
 title: Phần tử bất khả quy và phần tử nguyên tố
 source: content/A4-rings/04-factorization-domains/02-ufd-irreducible.md
-source_hash: "a8fb6d7e"
+source_hash: "fe6bdbf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ F1 định nghĩa số nguyên tố theo hai cách, và hóa ra hai cách này t
 Một phần tử $p$ của một miền nguyên $R$ là một **phần tử bất khả quy** khi $p$ khác không và không khả nghịch, và $p = ab$ kéo theo $a$ hoặc $b$ khả nghịch.
 :::
 
+::: lean def:ufd-irreducible
+:::
+
 ::: definition def:ufd-prime (Phần tử nguyên tố)
 Một phần tử $p$ của một miền nguyên $R$ là một **phần tử nguyên tố** khi $p$ khác không và không khả nghịch, và $p \mid ab$ kéo theo $p \mid a$ hoặc $p \mid b$.
+:::
+
+::: lean def:ufd-prime
 :::
 
 Vậy một phần tử bất khả quy chỉ có các phân tích tầm thường $p = u \cdot (u^{-1}p)$. Trong $\mathbb{Z}$ các phần tử bất khả quy là các số $\pm p$ với $p$ nguyên tố, và theo @thm:euclid-lemma chúng cũng là các phần tử nguyên tố. Trong $F[x]$ các phần tử bất khả quy là các [[irreducible-polynomial|đa thức bất khả quy]] của A2, và @lem:minp-euclid chỉ ra rằng chúng cũng nguyên tố. Cả hai tính chất đều truyền sang các phần tử liên kết (@exr:ufd-associate-of-prime).
@@ -30,12 +36,18 @@ Một phần tử khác không $p$ của một miền nguyên $R$ là nguyên t�
 Theo @def:rquo-prime-ideal, $(p)$ là nguyên tố khi $(p) \neq R$, và $ab \in (p)$ kéo theo $a \in (p)$ hoặc $b \in (p)$. Mà $(p) \neq R$ có nghĩa là $p$ không khả nghịch, và $x \in (p)$ có nghĩa là $p \mid x$. Vậy hai điều kiện nói cùng một điều.
 :::
 
+::: lean prop:ufd-prime-ideal
+:::
+
 ::: proposition prop:ufd-prime-irreducible (Một phần tử nguyên tố là bất khả quy)
 Trong một miền nguyên, mọi phần tử nguyên tố đều bất khả quy.
 :::
 
 ::: proof
 Cho $p$ nguyên tố và $p = ab$. Khi đó $p \mid ab$, nên $p \mid a$ hoặc $p \mid b$. Giả sử $p \mid a$, tức là $a = pc$. Khi đó $p = pcb$, và giản ước $p \neq 0$ cho $cb = 1$. Vậy $b$ khả nghịch. Trường hợp $p \mid b$ tương tự.
+:::
+
+::: lean prop:ufd-prime-irreducible
 :::
 
 Chiều ngược lại sai. Chuẩn tìm ra phản ví dụ.
@@ -56,6 +68,9 @@ Bốn phần tử có các chuẩn 4, 9, 6 và 6. Không phần tử nào có ch
 Giả sử một trong bốn phần tử bằng $yz$ với cả hai nhân tử đều không khả nghịch. Khi đó $N(y) > 1$ và $N(z) > 1$, và $N(y) N(z)$ bằng 4, 9 hoặc 6. Vậy một trong hai số $N(y)$ và $N(z)$ bằng 2 hoặc 3, điều này không thể xảy ra. Vậy cả bốn phần tử đều bất khả quy.
 
 Bây giờ $2$ chia hết $6 = (1 + \sqrt{-5})(1 - \sqrt{-5})$. Nhưng $2$ không chia hết nhân tử nào, vì $\tfrac12 (1 \pm \sqrt{-5})$ không thuộc $R$. Vậy $2$ không nguyên tố. Tương tự, $3$ chia hết tích nhưng không chia hết nhân tử nào, và $1 \pm \sqrt{-5}$ chia hết $2 \cdot 3$ nhưng không chia hết $2$ cũng không chia hết $3$, theo các chuẩn: $6 \nmid 4$ và $6 \nmid 9$. Cuối cùng, các phần tử liên kết có cùng chuẩn, và các chuẩn 4 và 9 khác 6.
+:::
+
+::: lean prop:ufd-sqrt-minus-five
 :::
 
 ::: figure fig:ufd-sqrt-minus-five {fig=a4-ufd-sqrt-minus-five width=0.85}

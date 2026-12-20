@@ -23,7 +23,7 @@ assert MASS % 50 == 0 and WATER % 50 == 0
 def practice(a, b, c):
     for k in (a, b, c):
         kid(k, "normalsize")
-    X = ruler(a, 0, 7, u=0.6, at=(0.0, 0.0), h=0.8, size="footnotesize")
+    X = ruler(a, 0, 7, u=0.6, at=(0.0, 0.0), h=0.95, size="footnotesize")
     y = 0.3
     rect(a, X(0), y, X(PENCIL) - 0.35, y + 0.28, fill=FILL)
     a.polygon([(X(PENCIL) - 0.35, y), (X(PENCIL), y + 0.14), (X(PENCIL) - 0.35, y + 0.28)], color="ink", width=0.8,

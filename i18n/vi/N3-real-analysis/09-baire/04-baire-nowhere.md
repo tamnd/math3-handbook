@@ -1,7 +1,7 @@
 ---
 title: Các hàm không đâu khả vi
 source: content/N3-real-analysis/09-baire/04-baire-nowhere.md
-source_hash: "ee57fee3"
+source_hash: "0a6c212c"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Các dây cung của hàm Takagi vắt qua $x_0 = \tfrac{3}{10}$. (a) Đồ th�
 ::: definition def:baire-weierstrass-function (Hàm Weierstrass)
 Cho $0 < a < 1$ và $b > 1$. **Hàm Weierstrass** với các hằng số $a$ và $b$ là
 $$ W(x) = \sum_{k=0}^\infty a^k \cos(b^k \pi x) , \qquad x \in \mathbb{R} . $$ {#eq:baire-weierstrass}
+:::
+
+::: lean def:baire-weierstrass-function
 :::
 
 Các số hạng liên tục, và $|a^k \cos(b^k \pi x)| \le a^k$ với $\sum a^k < \infty$. Vậy chuỗi hội tụ đều theo tiêu chuẩn M Weierstrass (@thm:weierstrass-m-test), và $W$ liên tục. Khi $ab < 1$, chuỗi các đạo hàm, với các số hạng $-\pi (ab)^k \sin(b^k \pi x)$, cũng hội tụ đều, và $W$ khả vi tại mọi điểm. Trường hợp thú vị là $ab \ge 1$. Năm 1872, Weierstrass chứng minh rằng $W$ không có đạo hàm tại điểm nào khi $b$ là một số nguyên lẻ và $ab > 1 + \tfrac{3\pi}{2}$ [@duboisreymond1875]. Ta trình bày chứng minh của ông.

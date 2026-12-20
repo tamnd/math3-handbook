@@ -1,7 +1,7 @@
 ---
 title: Các mêtric tương đương
 source: content/N3-real-analysis/02-open-closed/06-mtop-equivalent.md
-source_hash: "0c0b2148"
+source_hash: "2bee80ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các tập mở và các dãy hội tụ của một không gian chỉ phụ thu
 
 ::: definition def:mtop-equivalent-metrics (Các mêtric tương đương)
 Hai mêtric $d$ và $d'$ trên cùng một tập $X$ là **các mêtric tương đương** khi chúng cho cùng các tập mở.
+:::
+
+::: lean def:mtop-equivalent-metrics
 :::
 
 ::: proposition prop:mtop-equivalent-same-open (Các tiêu chuẩn cho mêtric tương đương)
@@ -32,6 +35,9 @@ Từ 2 suy ra 3: cho $d'(x_n, x) \to 0$ và $r > 0$. Chọn $s$ như trong 2. V�
 Từ 3 suy ra 2: giả sử 2 sai với một $x$ và một $r$ nào đó, chẳng hạn không hình cầu $B_{d'}(x, s)$ nào nằm trong $B_d(x, r)$. Với mỗi $n$ chọn $x_n \in B_{d'}(x, 1/n)$ với $d(x_n, x) \ge r$. Khi đó $x_n \to x$ đối với $d'$ nhưng không đối với $d$, mâu thuẫn với 3.
 
 Với khẳng định cuối cùng, $B_{d'}(x, a r) \subseteq B_d(x, r)$ và $B_d(x, r/b) \subseteq B_{d'}(x, r)$, nên 2 đúng.
+:::
+
+::: lean prop:mtop-equivalent-same-open
 :::
 
 ::: figure fig:mtop-equivalent-balls {fig=n3-mtop-equivalent-balls width=0.5}

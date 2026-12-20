@@ -1,0 +1,12 @@
+key: levenberg1944
+type: article
+authors: [Kenneth Levenberg]
+title: A method for the solution of certain non-linear problems in least squares
+journal: Quarterly of Applied Mathematics
+volume: 2
+number: 2
+year: 1944
+pages: 164-168
+doi: 10.1090/qam/10666
+open: false
+note: Adds a multiple of the identity to the matrix of the Gauss-Newton step, so that the step becomes shorter and turns toward the negative gradient.

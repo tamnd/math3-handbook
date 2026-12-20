@@ -1,0 +1,12 @@
+key: hampel1971
+type: article
+authors: [Frank R. Hampel]
+title: A General Qualitative Definition of Robustness
+journal: The Annals of Mathematical Statistics
+volume: 42
+number: 6
+year: 1971
+pages: 1887-1896
+doi: 10.1214/aoms/1177693054
+open: true
+note: Defines qualitative robustness of a sequence of estimators and the breakdown point.

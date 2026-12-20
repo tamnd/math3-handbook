@@ -1,7 +1,7 @@
 ---
 title: Diện tích mặt
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "e6a976c7"
+source_hash: "3a5955c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Mặt cầu bán kính $a$ có diện tích $4\pi a^2$.
 ::: proof
 Theo @ex:surf-sphere-normal, mảnh của @ex:surf-sphere có $\lVert \mathbf{N} \rVert = a^2 \sin\varphi$, không âm với $0 \le \varphi \le \pi$. Theo định lý Fubini,
 $$ \operatorname{area} = \int_0^{2\pi} \int_0^\pi a^2 \sin\varphi \, d\varphi \, d\theta = 2\pi a^2 \big[ -\cos\varphi \big]_0^\pi = 4\pi a^2 . $$
+:::
+
+::: lean prop:sphere-area
 :::
 
 Cùng phép tính đó trên $0 \le \varphi \le \varphi_0$ cho diện tích của một chỏm cầu, $2\pi a^2 (1 - \cos\varphi_0)$. Chỏm cầu đi xuống đến độ cao $a \cos\varphi_0$, nên diện tích của nó bằng $2\pi a$ nhân với chiều cao $a - a\cos\varphi_0$ của nó. Archimedes đã biết điều này: một đới cầu nằm giữa hai mặt phẳng song song có diện tích bằng $2\pi a$ nhân với khoảng cách giữa hai mặt phẳng. @exr:surf-hat-box yêu cầu bạn chứng minh điều đó.

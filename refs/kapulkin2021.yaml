@@ -1,0 +1,14 @@
+key: kapulkin2021
+type: article
+authors: [Krzysztof Kapulkin, Peter LeFanu Lumsdaine]
+last_names: [Kapulkin, Lumsdaine]
+title: The simplicial model of univalent foundations (after Voevodsky)
+venue: Journal of the European Mathematical Society
+volume: 23
+number: 6
+pages: 2071-2126
+year: 2021
+doi: 10.4171/JEMS/1050
+url: https://arxiv.org/abs/1211.2851
+open: true
+note: Writes out the model of Voevodsky in Kan simplicial sets. It interprets Martin-Löf type theory with Π-types, Σ-types, identity types and a univalent universe, so the univalence axiom is consistent with the rules, relative to ZFC with inaccessible cardinals.

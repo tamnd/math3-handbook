@@ -1,7 +1,7 @@
 ---
 title: Tập liên thông đường
 source: content/N2-multivariable-calculus/02-open-sets-continuity/06-top-connected.md
-source_hash: "d96620fb"
+source_hash: "c994e7ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $A \subseteq \mathbb{R}^n$ liên thông đường và cho $f \colon A \to \m
 
 ::: proof
 Cho $\boldsymbol{\gamma}$ là một đường đi trong $A$ từ $\mathbf{a}$ tới $\mathbf{b}$. Hàm $g = f \circ \boldsymbol{\gamma} \colon [0, 1] \to \mathbb{R}$ liên tục theo @prop:top-continuity-rules, với $g(0) = f(\mathbf{a})$ và $g(1) = f(\mathbf{b})$. Theo @thm:intermediate-value có một $t \in [0, 1]$ với $g(t) = c$. Lấy $\mathbf{x} = \boldsymbol{\gamma}(t)$.
+:::
+
+::: lean prop:path-connected-ivt
 :::
 
 Mệnh đề này chứng minh rằng một tập không liên thông đường. Trên tập $A = \{(x, y) : |x| \ge 1\}$ của @fig:top-path-connected (b), hàm $f(x, y) = x$ nhận các giá trị $-1$ và $1$ nhưng không nhận giá trị 0. Vậy $A$ không liên thông đường. Theo cùng cách, tập $\{(x, y) : xy \ne 0\}$, mặt phẳng bỏ đi hai trục, không liên thông đường: $f(x, y) = xy$ nhận các giá trị $\pm 1$ nhưng không nhận 0.

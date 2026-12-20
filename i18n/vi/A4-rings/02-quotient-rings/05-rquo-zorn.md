@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại của iđêan tối đại
 source: content/A4-rings/02-quotient-rings/05-rquo-zorn.md
-source_hash: "f0fd1d0f"
+source_hash: "d92f61a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Hơn nữa $I \subseteq U$, và $1 \notin U$, vì $1$ không thuộc iđêan th�
 Theo bổ đề Zorn, $\mathcal{S}$ có một [[maximal-element|phần tử tối đại]] $M$. Khi đó $M$ là một iđêan tối đại. Thật vậy, cho $J$ là một iđêan với $M \subseteq J \neq R$. Khi đó $J \in \mathcal{S}$, nên $J = M$ theo cách chọn $M$.
 :::
 
+::: lean prop:rquo-maximal-exists
+:::
+
 Bước cần cẩn thận là $1 \notin U$. Một iđêan thực sự là một iđêan không chứa $1$, và một hợp các iđêan không chứa $1$ thì không chứa $1$. Đây là chỗ vành cần có phần tử đơn vị.
 
 ::: corollary cor:rquo-nonunit-maximal (Mọi phần tử không khả nghịch đều nằm trong một iđêan tối đại)
@@ -47,6 +50,9 @@ Cho $R$ là một vành giao hoán với $1 \neq 0$.
 ::: proof
 1. Áp dụng @prop:rquo-maximal-exists cho $I = \{0\}$, là iđêan thực sự vì $1 \neq 0$.
 2. Iđêan $(a) = \{ra : r \in R\}$ chứa $1$ khi và chỉ khi $ra = 1$ với một $r$ nào đó, tức là khi $a$ khả nghịch. Vậy $(a)$ là iđêan thực sự, và @prop:rquo-maximal-exists áp dụng được cho nó.
+:::
+
+::: lean cor:rquo-nonunit-maximal
 :::
 
 ::: pitfall pit:rquo-no-one (Một vành không có phần tử đơn vị)

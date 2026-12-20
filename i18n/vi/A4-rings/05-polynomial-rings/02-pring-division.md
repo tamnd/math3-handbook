@@ -1,7 +1,7 @@
 ---
 title: Phép chia có dư
 source: content/A4-rings/05-polynomial-rings/02-pring-division.md
-source_hash: "70207dd4"
+source_hash: "4b59d4b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ f = qg + r , \qquad r = 0 \text{ hoặc } \deg r < n . $$
 Sự tồn tại, bằng quy nạp theo bậc của $f$. Nếu $f = 0$ hoặc $\deg f < n$, lấy $q = 0$ và $r = f$. Cho $\deg f = m \geq n$, với hệ số cao nhất $a$. Khi đó $f_1 = f - a x^{m - n} g$ không có số hạng bậc $m$, vì $g$ là monic. Vậy $f_1 = 0$ hoặc $\deg f_1 < m$. Theo quy nạp $f_1 = q_1 g + r$ với $r = 0$ hoặc $\deg r < n$, và $f = (a x^{m-n} + q_1) g + r$.
 
 Tính duy nhất. Cho $qg + r = q'g + r'$, cả hai đều có số dư đúng loại. Khi đó $(q - q')g = r' - r$. Nếu $q \neq q'$, hệ số cao nhất của $(q - q')g$ là hệ số cao nhất của $q - q'$ nhân với $1$, nên nó khác không. Theo @prop:pring-degree vế trái có bậc ít nhất là $n$, còn vế phải bằng $0$ hoặc có bậc nhỏ hơn $n$. Vậy $q = q'$, và khi đó $r = r'$. Nếu hệ số cao nhất $u$ của $g$ là một phần tử khả nghịch, áp dụng kết quả cho đa thức monic $u^{-1}g$.
+:::
+
+::: lean thm:pring-division
 :::
 
 Chứng minh này là phép chia dài, như trong các tập sách phổ thông. Mỗi bước loại bỏ số hạng cao nhất của số dư. @fig:pring-long-division trình bày các bước chia $x^4 + 3x + 1$ cho $x^2 - x + 2$.
@@ -75,6 +78,9 @@ Cho $R$ là một vành giao hoán, $f \in R[x]$ và $c \in R$.
 Theo @thm:pring-division, $f = (x - c)q + r$ với $r$ là một hằng số. Phép thế giá trị tại $c$ là một đồng cấu (@prop:pring-universal), nên $f(c) = 0 \cdot q(c) + r = r$. Đây là phần 1, và phần 2 suy ra từ nó. Hạt nhân của phép thế giá trị gồm các $f$ với $f(c) = 0$, tức là các bội của $x - c$ theo phần 2. Ánh xạ là toàn ánh, vì một hằng số $a$ đi tới $a$. Định lý đẳng cấu thứ nhất (@thm:rquo-first-isomorphism) cho phần 3.
 :::
 
+::: lean prop:pring-factor-theorem
+:::
+
 ## Có bao nhiêu nghiệm
 
 Chương 3 đã chứng minh rằng một đa thức khác không trên một miền nguyên có không quá số nghiệm bằng bậc của nó (@prop:idom-roots). Định lý về nghiệm và nhân tử cho một dạng mạnh hơn.
@@ -89,6 +95,9 @@ Vậy $f$ có nhiều nhất $n$ nghiệm trong $R$.
 Quy nạp theo $k$. Với $k = 1$ đây là @prop:pring-factor-theorem. Cho $k \geq 2$. Viết $f = (x - c_1)q$. Với $j \geq 2$,
 $$ 0 = f(c_j) = (c_j - c_1) q(c_j) , $$
 và $c_j - c_1 \neq 0$. Vì $R$ là một miền nguyên, $q(c_j) = 0$. Vậy $c_2, \dots, c_k$ là $k - 1$ nghiệm phân biệt của $q$, và theo quy nạp $(x - c_2) \cdots (x - c_k)$ chia hết $q$. Khi đó tích của cả $k$ nhân tử chia hết $f$. Tích này là monic bậc $k$, nên các bội khác không của nó có bậc ít nhất là $k$ theo @prop:pring-degree. Vậy $k \leq n$.
+:::
+
+::: lean thm:pring-roots
 :::
 
 Giả thiết miền nguyên là cần thiết. Trong $\mathbb{Z}/8$, đa thức $x^2 - 1$ có bốn nghiệm $1, 3, 5, 7$ (@fig:pring-roots-z8). Nó cũng có hai phân tích khác nhau thành các nhân tử tuyến tính monic,

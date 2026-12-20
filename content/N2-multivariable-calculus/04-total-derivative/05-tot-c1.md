@@ -8,6 +8,9 @@ The definition of the total derivative asks for a limit over all directions at o
 A map $\mathbf{f} \colon U \to \mathbb{R}^m$ is of class $C^1$ on $U$, or a **continuously differentiable map**, if all the partial derivatives $\partial_j f_i$ exist at each point of $U$ and are continuous on $U$. We write $C^1(U)$ for the set of these maps.
 :::
 
+::: lean def:class-c1-rn
+:::
+
 ::: theorem thm:c1-implies-differentiable (Continuous partial derivatives give a derivative)
 Let $\mathbf{f} \colon U \to \mathbb{R}^m$ be of class $C^1$ on $U$. Then $\mathbf{f}$ is differentiable at each point $\mathbf{a}$ of $U$, and $D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h}$.
 :::

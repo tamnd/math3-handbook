@@ -15,6 +15,9 @@ Each $L_d(I)$ is an ideal of $R$, and $L_0(I) \subseteq L_1(I) \subseteq L_2(I) 
 Let $a, b \in L_d(I)$ and $r \in R$. If $a$ and $b$ are not $0$, choose $f, g \in I$ of degree $d$ with the leading coefficients $a$ and $b$. The polynomial $f - g$ lies in $I$, and its coefficient of $x^d$ is $a - b$. If $a - b \neq 0$, then $f - g$ has degree $d$ and leading coefficient $a - b$, so $a - b \in L_d(I)$. If $a - b = 0$, then $a - b \in L_d(I)$ as well. The cases with $a = 0$ or $b = 0$ are the same, with $0$ in place of $f$ or $g$. In the same way $rf \in I$ has the coefficient $ra$ of $x^d$, so $ra \in L_d(I)$. So $L_d(I)$ is an ideal. If $f \in I$ has degree $d$ and leading coefficient $a$, then $xf \in I$ has degree $d + 1$ and the same leading coefficient. So $L_d(I) \subseteq L_{d+1}(I)$.
 :::
 
+::: lean lem:noeth-leading
+:::
+
 ::: example ex:noeth-leading (Leading coefficients in the integers)
 Let $I = (4, 2x + 2, x^2 + 3)$ in $\mathbb{Z}[x]$. We find the first ideals $L_d(I)$. The homomorphism $\mathbb{Z}[x] \to \mathbb{Z}/4$ with $x \mapsto 1$ kills the three generators, so it kills $I$. A constant $c$ in $I$ therefore has $c \equiv 0$ modulo $4$, and $L_0(I) = (4)$. The polynomial $2x + 2$ gives $2 \in L_1(I)$. If $x + c$ were in $I$, its image $x + c$ in $\mathbb{F}_2[x]$ would lie in the image of $I$, which is the ideal $(x^2 + 1) = ((x + 1)^2)$ of $\mathbb{F}_2[x]$. A polynomial of degree $1$ is not a multiple of $(x + 1)^2$. So $L_1(I) = (2)$. Last, $x^2 + 3$ gives $1 \in L_2(I)$, and $L_d(I) = (1)$ for $d \geq 2$. The chain is
 $$ (4) \subsetneq (2) \subsetneq (1) = (1) = \cdots , $$
@@ -41,6 +44,9 @@ $$ g = f - x^{e - d} (r_1 f_{d,1} + \dots + r_k f_{d,k}) $$
 lies in $I$. The subtracted polynomial has degree at most $e$, and its coefficient of $x^e$ is $r_1 c_1 + \dots + r_k c_k = a$. So the term $a x^e$ cancels, and $g$ is $0$ or has degree less than $e$. By the hypothesis of the induction $g \in J$. So $f = g + x^{e - d}(\dots)$ lies in $J$. Hence $I = J$ is finitely generated.
 :::
 
+::: lean thm:noeth-hilbert-basis
+:::
+
 In @ex:noeth-leading we can take $N = 2$, and the proof gives the generators $4$, $2x + 2$ and $x^2 + 3$ back. The proof shows more than the statement. If every ideal of $R$ has at most $s$ generators, it does not bound the number of generators of an ideal of $R[x]$: we get $k_0 + \dots + k_N$ of them, and $N$ depends on $I$.
 
 The proof is not a construction. It does not tell how to find $N$ or the polynomials $f_{d,j}$ from a given infinite description of $I$. Over a field, Gröbner bases and Buchberger's algorithm make it constructive. The computation shelf treats them, and @sec:noeth-dickson takes the first step.
@@ -53,6 +59,9 @@ If $R$ is Noetherian, then so is $R[x_1, \dots, x_n]$. In particular $F[x_1, \do
 
 ::: proof
 The ring $R[x_1, \dots, x_n]$ is $R[x_1, \dots, x_{n-1}][x_n]$, a ring of polynomials in one variable over a ring of polynomials in $n - 1$ variables. Use @thm:noeth-hilbert-basis and induction on $n$. The fields and $\mathbb{Z}$ are Noetherian by @prop:noeth-pid, and quotients are Noetherian by @prop:noeth-quotient.
+:::
+
+::: lean cor:noeth-polynomials
 :::
 
 The rings that come from a Noetherian ring $R$ by adjoining finitely many elements are of this kind. Let $S$ be a ring with a homomorphism $R \to S$, and let $s_1, \dots, s_n \in S$ be such that every element of $S$ is a polynomial in $s_1, \dots, s_n$ with coefficients in the image of $R$. We say that $S$ is a *finitely generated algebra* over $R$. The homomorphism $R[x_1, \dots, x_n] \to S$ that sends $x_i$ to $s_i$ is onto, so $S$ is a quotient of $R[x_1, \dots, x_n]$, and $S$ is Noetherian.

@@ -14,4 +14,5 @@ def tikz() -> str:
     assert all(t * v == D for t, v in zip(ts, VS))
     rows = [["{speed $v$}"] + [num(v) for v in VS] + ["0"], ["{time $t$}"] + [num(t) for t in ts] + ["{none}"]]
     n = len(VS) + 1
-    return table(0, 0, rows, [2.0] + [0.9] * n, rowh=0.6, shade={(0, n), (1, n)})
+    # the last column is wider, so that the words (also in vi, "không có") fit in the cell
+    return table(0, 0, rows, [2.0] + [0.9] * (n - 1) + [1.55], rowh=0.6, shade={(0, n), (1, n)})

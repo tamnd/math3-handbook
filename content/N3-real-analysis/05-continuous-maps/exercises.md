@@ -65,6 +65,9 @@ The graph of a map $f \colon X \to Y$ is the set $G = \{ (x, f(x)) : x \in X \}$
 In Mathlib, `Continuous f` says that `f` is continuous, and `LipschitzWith K f` says that `f` is a Lipschitz map with the constant `K`. Prove in Lean that $x \mapsto d(x, p)$ is continuous on a metric space, with `Continuous.dist`, and that the distance is continuous on $X \times X$, with `continuous_dist`. Show that a Lipschitz map is continuous, with `LipschitzWith.continuous`. Then derive the $\varepsilon$ and $\delta$ form of continuity from `Metric.continuous_iff`.
 :::
 
+::: lean exr:mcont-lean
+:::
+
 ::: exercise exr:mcont-closed-map {level=3}
 A map $f \colon X \to Y$ is closed when $f(F)$ is closed in $Y$ for each closed set $F$ of $X$.
 

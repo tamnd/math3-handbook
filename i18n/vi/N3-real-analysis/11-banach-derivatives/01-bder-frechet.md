@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm như một ánh xạ tuyến tính
 source: content/N3-real-analysis/11-banach-derivatives/01-bder-frechet.md
-source_hash: "02002207"
+source_hash: "d4dbb404"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Dạng này có nghĩa cho các ánh xạ giữa các không gian định chuẩ
 Cho $U \subseteq X$ mở, cho $f \colon U \to Y$, và cho $a \in U$. Ánh xạ $f$ khả vi tại $a$ khi có một ánh xạ tuyến tính bị chặn $A \in L(X, Y)$ với
 $$ \lim_{h \to 0} \frac{\lVert f(a + h) - f(a) - A h \rVert}{\lVert h \rVert} = 0 . $$ {#eq:bder-frechet}
 Khi đó $A$ là **đạo hàm Fréchet** của $f$ tại $a$, và ta viết $Df(a) = A$. Ánh xạ $f$ khả vi trên $U$ khi nó khả vi tại mỗi điểm của $U$.
+:::
+
+::: lean def:bder-frechet
 :::
 
 Giới hạn được lấy trên các $h \ne 0$ trong $X$ với $a + h \in U$, và $U$ chứa một hình cầu quanh $a$. Nói bằng lời, phần dư $r(h) = f(a + h) - f(a) - A h$ thỏa mãn $\lVert r(h) \rVert \le \varepsilon \lVert h \rVert$ với $\lVert h \rVert < \delta$. Vậy với mỗi $\varepsilon > 0$, đồ thị của phần dư nằm trong hình nón độ dốc $\varepsilon$ gần $h = 0$, như @fig:bder-remainder cho thấy với hàm sin.
@@ -34,6 +37,9 @@ Cho $f \colon U \to Y$ khả vi tại $a \in U$. Khi đó ánh xạ $A$ trong @e
 Cho $A$ và $B$ cùng thỏa mãn @eq:bder-frechet. Theo bất đẳng thức tam giác,
 $$ \lVert (A - B) h \rVert \le \lVert f(a + h) - f(a) - A h \rVert + \lVert f(a + h) - f(a) - B h \rVert , $$
 nên $\lVert (A - B) h \rVert / \lVert h \rVert \to 0$ khi $h \to 0$. Cố định $v \ne 0$ và đặt $h = t v$ với $t > 0$ nhỏ. Thương bằng $\lVert (A - B) v \rVert / \lVert v \rVert$ với mọi $t$, nên nó bằng $0$, và $Av = Bv$. Về tính liên tục, cận $\lVert f(a + h) - f(a) \rVert \le \lVert A \rVert \, \lVert h \rVert + \lVert r(h) \rVert$ tiến tới $0$ cùng với $h$.
+:::
+
+::: lean prop:bder-unique
 :::
 
 Chứng minh dùng việc $U$ mở: các điểm $a + tv$ nằm trong $U$ với $t$ nhỏ. Cùng lập luận đó cho thấy một ánh xạ tuyến tính bị chặn $A$ với $\lVert A h \rVert / \lVert h \rVert \to 0$ là ánh xạ không.
@@ -74,6 +80,9 @@ $$ B^{-1} - A^{-1} + A^{-1} H A^{-1} = (A^{-1} - B^{-1}) H A^{-1} = B^{-1} H A^{
 Chuẩn của vế phải nhiều nhất là $2\beta \cdot \beta^2 \lVert H \rVert^2$, tức là $o(\lVert H \rVert)$. Ánh xạ $H \mapsto -A^{-1} H A^{-1}$ tuyến tính với chuẩn nhiều nhất là $\beta^2$.
 
 3. Cận $\lVert B^{-1} - A^{-1} \rVert \le 2\beta^2 \lVert H \rVert$ từ phần 2 cho tính liên tục tại $A$. Phần 3 cũng suy ra từ phần 2 và @prop:bder-unique.
+:::
+
+::: lean prop:bder-inverse-operators
 :::
 
 Với $X = Y = \mathbb{R}^n$, mệnh đề nói rằng các ma trận khả nghịch tạo thành một tập mở, và các phần tử của $B^{-1}$ phụ thuộc trơn vào các phần tử của $B$. Quy tắc Cramer cho cùng điều đó bằng định thức, nhưng định thức không tồn tại trong không gian vô hạn chiều.

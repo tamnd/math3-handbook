@@ -14,6 +14,9 @@ as $R$-modules, by $a + (d) \mapsto (a + (p_1^{e_1}), \dots, a + (p_k^{e_k}))$.
 For $i \neq j$ the elements $p_i^{e_i}$ and $p_j^{e_j}$ have no irreducible factor in common, so by unique factorization they have the gcd $1$. By @prop:ufd-pid-bezout, $(p_i^{e_i}) + (p_j^{e_j}) = R$, so the ideals are pairwise coprime. Their product is $(p_1^{e_1} \cdots p_k^{e_k}) = (d)$. By @thm:rcrt-crt the map of the statement is an isomorphism of rings $R/(d) \to R/(p_1^{e_1}) \times \dots \times R/(p_k^{e_k})$. It preserves sums and multiplication by elements of $R$, so it is an isomorphism of $R$-modules, and the product of finitely many modules is their direct sum.
 :::
 
+::: lean prop:snf-crt-split
+:::
+
 ::: definition def:snf-elementary-divisors (Elementary divisors of a module)
 Let $M$ be a finitely generated $R$-module with the invariant factors $d_1, \dots, d_t$. Write each $d_i$ as a unit times a product of powers $p^e$, $e \geq 1$, of irreducible elements, no two of them associates. The powers $p^e$ that occur, for all $i$ together and counted with repetition, are the **elementary divisors of a module** $M$. Each is defined up to a unit.
 :::

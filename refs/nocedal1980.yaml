@@ -1,0 +1,12 @@
+key: nocedal1980
+type: article
+authors: [Jorge Nocedal]
+title: Updating quasi-Newton matrices with limited storage
+journal: Mathematics of Computation
+volume: 35
+number: 151
+year: 1980
+pages: 773-782
+doi: 10.1090/S0025-5718-1980-0572855-7
+open: true
+note: The limited-memory BFGS method. It keeps the last m pairs of steps and changes of the gradient and applies the inverse update by a recursion of two loops.

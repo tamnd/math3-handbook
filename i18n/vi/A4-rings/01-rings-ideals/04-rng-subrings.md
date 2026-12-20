@@ -1,7 +1,7 @@
 ---
 title: Vành con
 source: content/A4-rings/01-rings-ideals/04-rng-subrings.md
-source_hash: "57bc1c4d"
+source_hash: "d9ef73e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các số nguyên Gauss nằm trong $\mathbb{C}$, và chúng dùng các phép to
 
 ::: definition def:rng-subring (Vành con)
 Một tập con $S$ của một vành $R$ là một **vành con** của $R$ khi $S$ là một vành với phép cộng và phép nhân của $R$, với cùng phần tử đơn vị $1$ như $R$.
+:::
+
+::: lean def:rng-subring
 :::
 
 Như với nhóm con, ta không cần kiểm tra mọi tiên đề. Các luật kết hợp và phân phối đúng trong $S$ vì chúng đúng trong $R$.
@@ -26,6 +29,9 @@ Một tập con $S$ của một vành $R$ là một vành con đúng khi:
 
 ::: proof
 Một vành con có các tính chất này, vì nó đóng với các phép toán và chứa $1$ cùng các phần tử đối của các phần tử của nó. Ngược lại, giả sử $S$ có ba tính chất. Theo các phần 1 và 2, $S$ khác rỗng và đóng với $a - b$, nên nó là một nhóm con của $(R, +)$ theo tiêu chuẩn nhóm con của A3 (@prop:cos-subgroup-test). Nó abel vì $R$ abel. Theo phần 3, phép nhân của $R$ cho một phép nhân trên $S$. Phép nhân này có tính kết hợp và phân phối đối với phép cộng, vì các luật này đúng với mọi phần tử của $R$. Cuối cùng, $1 \in S$ là phần tử đơn vị của $S$.
+:::
+
+::: lean prop:rng-subring-test
 :::
 
 ::: example ex:rng-subrings (Vành con)
@@ -56,6 +62,9 @@ Ví dụ, vành con của $\mathbb{C}$ sinh bởi $i$ là $\mathbb{Z}[i]$. Thậ
 Tâm của một vành $R$ là tập $Z(R) = \{a \in R : ab = ba \text{ với mọi } b \in R\}$.
 :::
 
+::: lean def:rng-center
+:::
+
 Tâm là một vành con. Nó chứa $1$. Nếu $a$ và $a'$ giao hoán với mọi $b$, thì $(a - a')b = ab - a'b = ba - ba' = b(a - a')$ và $(aa')b = a(ba') = (ab)a' = b(aa')$. Vậy $Z(R)$ thỏa mãn tiêu chuẩn vành con. Vành $R$ giao hoán đúng khi $Z(R) = R$. Tâm của nhóm $R^{\times}$ theo nghĩa của A3 là một tập khác: [[center-of-group|tâm]] của nhóm các phần tử khả nghịch.
 
 ::: proposition prop:rng-matrix-center (Tâm của một vành ma trận)
@@ -64,6 +73,9 @@ Cho $F$ là một trường và cho $n \geq 1$. Tâm của $M_n(F)$ là tập c�
 
 ::: proof
 Một ma trận vô hướng giao hoán với mọi ma trận, vì $(cI_n)B = cB = B(cI_n)$. Ngược lại, cho $A$ giao hoán với mọi ma trận, và dùng các ma trận $E_{ij}$ của @eq:rng-matrix-units. Tích $AE_{ij}$ có cột $j$ bằng cột $i$ của $A$ và bằng $0$ ở các chỗ khác. Tích $E_{ij}A$ có hàng $i$ bằng hàng $j$ của $A$ và bằng $0$ ở các chỗ khác. So sánh hai tích tại vị trí $(i, j)$ và tại các vị trí khác của hàng $i$ và cột $j$. Với $i \neq j$ điều này cho $A_{ii} = A_{jj}$ và $A_{ki} = 0$ với $k \neq i$. Vậy $A$ là ma trận đường chéo với các phần tử đường chéo bằng nhau.
+:::
+
+::: lean prop:rng-matrix-center
 :::
 
 Tâm của các quaternion là $\mathbb{R}$, tức là các quaternion $a + 0i + 0j + 0k$. Một số thực giao hoán với mọi quaternion. Ngược lại, nếu $q = a + bi + cj + dk$ giao hoán với $i$, thì $c = d = 0$, và nếu nó cũng giao hoán với $j$, thì $b = 0$.

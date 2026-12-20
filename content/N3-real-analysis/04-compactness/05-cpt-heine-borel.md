@@ -14,6 +14,9 @@ A subset of $\mathbb{R}^m$, with any of the metrics $d_1$, $d_2$ and $d_\infty$,
 A compact set is closed and bounded by @prop:cpt-closed-bounded. Conversely, let $K$ be closed and bounded. The space $\mathbb{R}^m$ is complete (@prop:cmpl-rm-complete), so $K$ is complete by @thm:cmpl-closed-subspace. It is totally bounded by @prop:cpt-rm-totally-bounded. By @thm:cpt-sequential-equivalence it is compact.
 :::
 
+::: lean thm:cpt-heine-borel
+:::
+
 This proof goes through sequences, since the main theorem does. The original proofs worked with covers only, by halving. Here is such a proof. It does not use sequences, except inside Cantor's intersection theorem.
 
 ::: proof (A second proof, by bisection)
@@ -52,6 +55,9 @@ Compact sets in $\ell^2$ exist, but they must be thin far out. The standard exam
 The **Hilbert cube** is the set
 $$ H = \{ x \in \ell^2 : 0 \le x_n \le 1/n \text{ for each } n \ge 1 \} $$
 with the metric $d_2$ of $\ell^2$.
+:::
+
+::: lean def:cpt-hilbert-cube
 :::
 
 Each sequence with $0 \le x_n \le 1/n$ lies in $\ell^2$, since $\sum 1/n^2$ converges. So $H$ is the product of the intervals $[0, 1/n]$, placed inside $\ell^2$ (@fig:cpt-hilbert-cube).

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.79pt" height="149.76pt" viewBox="0 0 288.79 149.76">
 <!-- figure s20-inf-achilles from figs/S20/s20-inf-achilles.py, function achilles; fig:inf-achilles -->
-<metadata id="m3-figure">{"name": "s20-inf-achilles", "source": "figs/S20/s20-inf-achilles.py", "function": "achilles", "labels": ["fig:inf-achilles"], "sha256": "c9125d47d9f3b1b7edcf8786d09df4fd39b1ec22a448c10a83b5bc1d11f8d014", "alt": "A graph of place in metres against time in seconds. A steep line for Achilles starts at 0. A flat line for the tortoise starts at 10 metres. Dots on the steep line at the times 1, 1.1 and 1.11 seconds crowd towards the point where the lines meet, at ten ninths of a second and about 11.1 metres."}</metadata>
+<metadata id="m3-figure">{"name": "s20-inf-achilles", "source": "figs/S20/s20-inf-achilles.py", "function": "achilles", "labels": ["fig:inf-achilles"], "sha256": "c6995bdce6e627e4fcc2f43f59bbe23197da8d1b4c9f86ce5c20b87d48c1efdd", "alt": "A graph of place in metres against time in seconds. A steep line for Achilles starts at 0. A flat line for the tortoise starts at 10 metres. Dots on the steep line at the times 1, 1.1 and 1.11 seconds crowd towards the point where the lines meet, at ten ninths of a second and about 11.1 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,16 +156,16 @@
 <use xlink:href="#glyph-2-0" x="12.431" y="60.506"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-3-0" x="91.54" y="108.063"/>
+<use xlink:href="#glyph-3-0" x="90.918" y="114.127"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-3-1" x="96.983" y="108.063"/>
-<use xlink:href="#glyph-3-2" x="100.389" y="108.063"/>
-<use xlink:href="#glyph-3-3" x="104.67" y="108.063"/>
-<use xlink:href="#glyph-3-4" x="106.827" y="108.063"/>
-<use xlink:href="#glyph-3-4" x="108.927" y="108.063"/>
-<use xlink:href="#glyph-3-5" x="111.028" y="108.063"/>
-<use xlink:href="#glyph-3-6" x="114.585" y="108.063"/>
+<use xlink:href="#glyph-3-1" x="96.361" y="114.127"/>
+<use xlink:href="#glyph-3-2" x="99.766" y="114.127"/>
+<use xlink:href="#glyph-3-3" x="104.047" y="114.127"/>
+<use xlink:href="#glyph-3-4" x="106.204" y="114.127"/>
+<use xlink:href="#glyph-3-4" x="108.305" y="114.127"/>
+<use xlink:href="#glyph-3-5" x="110.405" y="114.127"/>
+<use xlink:href="#glyph-3-6" x="113.962" y="114.127"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-7" x="41.634" y="52.584"/>

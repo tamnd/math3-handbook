@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi và phương pháp hạ gradient
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "2e5e7759"
+source_hash: "3af43844"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Cho $C \subseteq \mathbb{R}^n$ mở và lồi, cho $f \colon C \to \mathbb{R}$ l
 
 ::: proof
 Theo @prop:ext-convex-tangent với $\nabla f(\mathbf{a}) = \mathbf{0}$, $f(\mathbf{x}) \ge f(\mathbf{a}) + \mathbf{0} \cdot (\mathbf{x} - \mathbf{a}) = f(\mathbf{a})$ với mọi $\mathbf{x} \in C$. Giả sử $f$ lồi ngặt, và $f(\mathbf{b}) = f(\mathbf{a})$ với $\mathbf{b} \ne \mathbf{a}$. Trung điểm $\mathbf{m} = \tfrac12 (\mathbf{a} + \mathbf{b})$ nằm trong $C$, và $f(\mathbf{m}) < \tfrac12 f(\mathbf{a}) + \tfrac12 f(\mathbf{b}) = f(\mathbf{a})$. Điều này mâu thuẫn với phần đầu.
+:::
+
+::: lean thm:convex-critical-global
 :::
 
 Vậy với một hàm lồi khả vi, phương trình $\nabla f = \mathbf{0}$ là tất cả những gì cần biết: mỗi nghiệm là một điểm cực tiểu toàn cục, và không cần đến đạo hàm cấp hai. Cực tiểu của @ex:ext-three-variables và các nghiệm bình phương tối thiểu của @prop:least-squares-minimum là những ví dụ. Với hàm bậc hai của @ex:ext-convex-examples có $A$ xác định dương, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, và điểm cực tiểu duy nhất là $A^{-1}\mathbf{b}$.

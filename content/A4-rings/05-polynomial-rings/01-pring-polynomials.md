@@ -13,6 +13,9 @@ Let $R$ be a commutative ring. The **polynomial ring** $R[x]$ is the set of the 
 $$ c_k = \sum_{i + j = k} a_i b_j = a_0 b_k + a_1 b_{k-1} + \dots + a_k b_0 . $$
 :::
 
+::: lean def:pring-polynomial-ring
+:::
+
 The ring axioms are a direct check. The sum of each $c_k$ is finite, and at most finitely many $c_k$ are nonzero. The zero is $(0, 0, \dots)$ and the identity is $(1, 0, 0, \dots)$. For associativity, the coefficient of index $k$ in both $(fg)h$ and $f(gh)$ is the sum of $a_i b_j c_l$ over $i + j + l = k$. The product is commutative since $R$ is.
 
 Let $x = (0, 1, 0, 0, \dots)$. The product rule gives $x^n = (0, \dots, 0, 1, 0, \dots)$ with the $1$ at index $n$. Identify $a$ in $R$ with $(a, 0, 0, \dots)$, as Chapter 1 did. Then
@@ -68,6 +71,9 @@ Let $f$ and $g$ be nonzero polynomials in $R[x]$ with leading coefficients $a$ a
 Let $m = \deg f$ and $n = \deg g$. Every coefficient of index above $\max(m, n)$ is zero in $f$ and in $g$, so it is zero in $f + g$. In the product, $c_k$ is a sum of terms $a_i b_j$ with $i + j = k$. For $k > m + n$, each term has $i > m$ or $j > n$, so it is zero. For $k = m + n$, the only term that can be nonzero is $a_m b_n = ab$. This gives parts 1 and 2. Part 3 follows from part 2. In a domain, $ab \neq 0$ for $a \neq 0$ and $b \neq 0$, so $fg \neq 0$.
 :::
 
+::: lean prop:pring-degree
+:::
+
 Over a ring with zero divisors the degree can drop: in $(\mathbb{Z}/6)[x]$, $(2x + 1)(3x + 1) = 6x^2 + 5x + 1 = 5x + 1$.
 
 ::: proposition prop:pring-units (The units of a polynomial ring)
@@ -76,6 +82,9 @@ Let $R$ be a domain. Then the units of $R[x]$ are the constant polynomials $a$ w
 
 ::: proof
 A unit $a$ of $R$ is a unit of $R[x]$, with the same inverse. Conversely, let $fg = 1$ in $R[x]$. Then $f \neq 0$ and $g \neq 0$, and @prop:pring-degree gives $\deg f + \deg g = \deg 1 = 0$. So $f = a$ and $g = b$ are constants, and $ab = 1$ in $R$.
+:::
+
+::: lean prop:pring-units
 :::
 
 So the units of $\mathbb{Z}[x]$ are $\pm 1$, and the units of $F[x]$ are the nonzero constants, as in A2. The domain is needed: Chapter 1 found $(2x + 1)^2 = 1$ in $(\mathbb{Z}/4)[x]$. @exr:pring-nilpotent-units finds all the units of $R[x]$ for every commutative ring $R$.
@@ -93,6 +102,9 @@ $$ \Phi(a_0 + a_1 x + \dots + a_m x^m) = \varphi(a_0) + \varphi(a_1) s + \dots +
 A homomorphism $\Phi$ with the two properties has $\Phi(a_i x^i) = \Phi(a_i)\Phi(x)^i = \varphi(a_i) s^i$, and it respects sums. So it must be given by the formula, and there is at most one. Now define $\Phi$ by the formula. It respects sums, and $\Phi(1) = \varphi(1) = 1$. For the product of $f = \sum a_i x^i$ and $g = \sum b_j x^j$,
 $$ \Phi(f)\Phi(g) = \sum_{i, j} \varphi(a_i)\varphi(b_j) s^{i + j} = \sum_k \Big( \sum_{i + j = k} \varphi(a_i b_j) \Big) s^k = \Phi(fg) . $$
 The first step uses $s^i \varphi(b_j) = \varphi(b_j) s^i$, so it needs $S$ to be commutative.
+:::
+
+::: lean prop:pring-universal
 :::
 
 We write $f(s)$ for $\Phi(f)$ when $\varphi$ is clear. The proposition gives most of the homomorphisms of this volume.

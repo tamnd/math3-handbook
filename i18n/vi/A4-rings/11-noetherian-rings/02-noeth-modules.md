@@ -1,7 +1,7 @@
 ---
 title: Môđun Noether
 source: content/A4-rings/11-noetherian-rings/02-noeth-modules.md
-source_hash: "ed557d03"
+source_hash: "74147113"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ L_m \cap N = L_n \cap N \quad \text{và} \quad L_m + N = L_n + N . $$
 Ta chứng minh $L_m = L_n$. Cho $x \in L_m$. Vì $x \in L_m + N = L_n + N$, ta có thể viết $x = y + z$ với $y \in L_n$ và $z \in N$. Khi đó $z = x - y$ nằm trong $L_m$, vì $L_n \subseteq L_m$. Vậy $z \in L_m \cap N = L_n \cap N$, và $x = y + z \in L_n$. Vậy $L_m = L_n$ với $m \geq n$.
 :::
 
+::: lean prop:noeth-module-extension
+:::
+
 Bước cuối chứng minh một sự kiện nhỏ mà ta sẽ dùng lại: nếu $L \subseteq L'$ là các môđun con có cùng giao với $N$ và cùng tổng với $N$, thì $L = L'$.
 
 ::: corollary cor:noeth-direct-sum (Tổng trực tiếp hữu hạn)
@@ -32,12 +35,18 @@ Một tổng trực tiếp $M_1 \oplus \dots \oplus M_n$ các môđun Noether l�
 Với $n = 2$, môđun $M_1$ là một môđun con của $M_1 \oplus M_2$ với thương $M_2$, và áp dụng @prop:noeth-module-extension. Quy nạp theo $n$ làm nốt phần còn lại.
 :::
 
+::: lean cor:noeth-direct-sum
+:::
+
 ::: proposition prop:noeth-fg-module (Môđun hữu hạn sinh trên một vành Noether)
 Cho $R$ là một vành Noether. Mọi $R$-môđun hữu hạn sinh đều là môđun Noether. Vậy mọi môđun con của một $R$-môđun hữu hạn sinh đều hữu hạn sinh.
 :::
 
 ::: proof
 Nếu $M$ được sinh bởi $n$ phần tử, thì $M$ là một thương của $R^n$ (@prop:modh-quotient-of-free). Môđun $R^n$ là môđun Noether theo @cor:noeth-direct-sum, và thương $M$ của nó là môđun Noether theo @prop:noeth-module-extension.
+:::
+
+::: lean prop:noeth-fg-module
 :::
 
 Do đó, trên một vành Noether, mọi môđun hữu hạn sinh có một biểu diễn bởi một ma trận có hữu hạn cột, theo nghĩa của @def:modh-presentation. Môđun các quan hệ là một môđun con của $R^n$, và nó hữu hạn sinh. Trên $\mathbb{Z}$, đây là sự kiện mà Chương 9 dùng. @exr:modh-not-finitely-generated của Chương 8 chỉ ra một vành mà ở đó điều này sai.
@@ -56,6 +65,9 @@ Cho $R$ là một vành Noether và $I$ là một iđêan. Khi đó $R/I$ là m�
 
 ::: proof
 Theo định lý tương ứng cho vành (@thm:rquo-correspondence), các iđêan của $R/I$ là các $J/I$ với các iđêan $J \supseteq I$ của $R$, và phép tương ứng giữ nguyên quan hệ bao hàm. Một dây chuyền các iđêan của $R/I$ đến từ một dây chuyền các iđêan của $R$, và dây chuyền này dừng. Với phần thứ hai, $S \cong R/\ker\varphi$ theo định lý đẳng cấu thứ nhất (@thm:rquo-first-isomorphism).
+:::
+
+::: lean prop:noeth-quotient
 :::
 
 Các iđêan của $R/I$ là các $R$-môđun con của $R/I$, nên mệnh đề này cũng là trường hợp $M = R$, $N = I$ của @prop:noeth-module-extension.

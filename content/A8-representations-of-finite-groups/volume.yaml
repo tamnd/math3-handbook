@@ -1,0 +1,20 @@
+code: A8
+title: Representations of Finite Groups
+slug: representations-of-finite-groups
+level: undergraduate
+year: 3
+budget: 350
+prerequisites: [A6]
+lean_lib: A8
+chapters:
+  - 01-representations-modules
+  - 02-maschke
+  - 03-characters-orthogonality
+  - 04-character-tables
+  - 05-induction
+  - 06-mackey-theory
+  - 07-burnside-paqb
+  - 08-symmetric-group
+  - 09-young-tableaux
+  - 10-frobenius-schur
+  - 11-modular-representations

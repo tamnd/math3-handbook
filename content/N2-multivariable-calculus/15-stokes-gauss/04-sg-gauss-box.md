@@ -26,6 +26,9 @@ $$ \iint_A \big( F_1(b_1, x_2, x_3) - F_1(a_1, x_2, x_3) \big) \, dx_2 \, dx_3 =
 by the fundamental theorem of calculus in $x_1$ for fixed $(x_2, x_3)$. The function $\partial F_1 / \partial x_1$ is continuous on $Q$, so Fubini's theorem (@thm:fubini-box) turns the iterated integral into $\iiint_Q \partial F_1 / \partial x_1 \, dV$.
 :::
 
+::: lean thm:gauss-box
+:::
+
 The same proof works for a box in $\mathbb{R}^n$, with $2n$ faces. For $n = 2$ it is the flux form of Green's theorem on a rectangle (@prop:green-flux-form).
 
 ::: example ex:sg-cube-again (The cube of Chapter 14)

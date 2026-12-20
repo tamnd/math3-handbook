@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-univ-elimination.py in Vietnamese.
+'proposition': 'mệnh đề'
+'constructors': 'số hàm tạo'
+'data, not an index': 'dữ liệu, không phải chỉ số'
+'eliminates into': 'khử vào'
+'none': 'không có'
+'every sort': 'mọi sort'
+'$\mathrm{Prop}$ only': 'chỉ $\mathrm{Prop}$'
+'$\mathrm{val} : \alpha$': '$\mathrm{val} : \alpha$'

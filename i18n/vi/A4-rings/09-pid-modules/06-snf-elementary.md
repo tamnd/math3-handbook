@@ -1,7 +1,7 @@
 ---
 title: Định lý cấu trúc, dạng ước sơ cấp
 source: content/A4-rings/09-pid-modules/06-snf-elementary.md
-source_hash: "ac0bb6e4"
+source_hash: "8c27e46a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ như các $R$-môđun, qua $a + (d) \mapsto (a + (p_1^{e_1}), \dots, a + (p_k^{e
 
 ::: proof
 Với $i \neq j$, các phần tử $p_i^{e_i}$ và $p_j^{e_j}$ không có nhân tử bất khả quy chung, nên theo tính phân tích duy nhất chúng có ước chung lớn nhất $1$. Theo @prop:ufd-pid-bezout, $(p_i^{e_i}) + (p_j^{e_j}) = R$, nên các iđêan đôi một nguyên tố cùng nhau. Tích của chúng là $(p_1^{e_1} \cdots p_k^{e_k}) = (d)$. Theo @thm:rcrt-crt, ánh xạ trong phát biểu là một đẳng cấu vành $R/(d) \to R/(p_1^{e_1}) \times \dots \times R/(p_k^{e_k})$. Nó bảo toàn tổng và phép nhân với các phần tử của $R$, nên nó là một đẳng cấu $R$-môđun, và tích của hữu hạn môđun là tổng trực tiếp của chúng.
+:::
+
+::: lean prop:snf-crt-split
 :::
 
 ::: definition def:snf-elementary-divisors (Ước sơ cấp của một môđun)

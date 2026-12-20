@@ -10,6 +10,9 @@ Turn the chain condition upside down.
 A ring $R$ is an **Artinian ring** if every descending chain of ideals $I_1 \supseteq I_2 \supseteq I_3 \supseteq \cdots$ stops: there is an $n$ with $I_m = I_n$ for all $m \geq n$. A module is *Artinian* if every descending chain of submodules stops.
 :::
 
+::: lean def:noeth-artinian
+:::
+
 The integers are Noetherian, and they are not Artinian. The chain
 $$ 2\mathbb{Z} \supsetneq 4\mathbb{Z} \supsetneq 8\mathbb{Z} \supsetneq 16\mathbb{Z} \supsetneq \cdots $$
 never stops, as @fig:noeth-artinian shows. Each ideal in it has index $2$ in the one before. Any prime $p$ gives such a chain with $p^k \mathbb{Z}$.
@@ -28,6 +31,9 @@ Let $R$ be an Artinian domain. Then $R$ is a field.
 Let $a \in R$ be nonzero. The chain $(a) \supseteq (a^2) \supseteq (a^3) \supseteq \cdots$ stops, so $(a^n) = (a^{n+1})$ for some $n$. Then $a^n = r a^{n+1}$ for some $r \in R$, and $a^n (1 - ra) = 0$. Since $R$ is a domain and $a^n \neq 0$, we get $ra = 1$. So $a$ is a unit.
 :::
 
+::: lean prop:noeth-artinian-domain
+:::
+
 A quotient $R/I$ of an Artinian ring is Artinian, by the correspondence of @thm:rquo-correspondence, as in @prop:noeth-quotient. If $P$ is a prime ideal of an Artinian ring $R$, then $R/P$ is an Artinian domain, and so a field. So in an Artinian ring every prime ideal is maximal.
 
 ## Examples
@@ -40,6 +46,9 @@ A quotient $R/I$ of an Artinian ring is Artinian, by the correspondence of @thm:
 ::: proof
 1. In a strict chain of ideals of a finite ring, the number of elements changes at each step. So a strict chain in either direction has fewer than $|R|$ steps.
 2. Every ideal of $R$ is a subspace over $F$, since it is closed under multiplication by the elements of $F \subseteq R$. A strict inclusion of subspaces changes the dimension. So a strict chain in either direction has at most $\dim_F R$ steps. The ring $F[x]/(f)$ has dimension $\deg f$ over $F$.
+:::
+
+::: lean prop:noeth-artinian-examples
 :::
 
 So $\mathbb{Z}/n$ for $n \geq 1$, the fields, $F[x]/(x^2)$ and $\mathbb{C}[x, y]/(x^2, y^3)$ are Artinian. The ring $F[x]$ is not, since $(x) \supsetneq (x^2) \supsetneq \cdots$ never stops.

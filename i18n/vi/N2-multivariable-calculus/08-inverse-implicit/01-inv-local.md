@@ -1,7 +1,7 @@
 ---
 title: Tính khả nghịch địa phương
 source: content/N2-multivariable-calculus/08-inverse-implicit/01-inv-local.md
-source_hash: "f22e2112"
+source_hash: "552278a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ D\mathbf{g}(\mathbf{b}) = D\mathbf{f}(\mathbf{a})^{-1} . $$ {#eq:inv-inverse-
 
 ::: proof
 Với mọi $\mathbf{x}$ thuộc $V$ ta có $\mathbf{g}(\mathbf{f}(\mathbf{x})) = \mathbf{x}$. Ánh xạ $\mathbf{f}$ khả vi tại $\mathbf{a}$, và $\mathbf{g}$ khả vi tại $\mathbf{f}(\mathbf{a})$, nên quy tắc dây chuyền (@thm:chain-rule-rn) cho $D\mathbf{g}(\mathbf{b}) \, D\mathbf{f}(\mathbf{a}) = I$, ma trận Jacobi của ánh xạ đồng nhất. Tương tự, $\mathbf{f}(\mathbf{g}(\mathbf{y})) = \mathbf{y}$ trên $W$ cho $D\mathbf{f}(\mathbf{a}) \, D\mathbf{g}(\mathbf{b}) = I$. Vậy hai ma trận vuông này là nghịch đảo của nhau.
+:::
+
+::: lean prop:inverse-derivative-rn
 :::
 
 Vậy một ánh xạ chỉ có thể có một ánh xạ ngược địa phương khả vi gần $\mathbf{a}$ khi $\det D\mathbf{f}(\mathbf{a}) \ne 0$. Định thức này là định thức Jacobi của Chương 5. Với $x^3$ tại $0$, đạo hàm bằng $0$, và hàm ngược không thể khả vi tại $0$. Mệnh đề không nói rằng điều kiện này là đủ. Định lý hàm ngược của @sec:inv-inverse nói rằng nó đủ với các ánh xạ thuộc lớp $C^1$.

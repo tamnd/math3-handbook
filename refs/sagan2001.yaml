@@ -1,0 +1,12 @@
+key: sagan2001
+type: book
+authors: [Bruce E. Sagan]
+title: "The Symmetric Group: Representations, Combinatorial Algorithms, and Symmetric Functions"
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 203
+year: 2001
+isbn: 978-0-387-95067-9
+doi: 10.1007/978-1-4757-6804-6
+open: false
+note: Builds the Specht modules of the symmetric group from tableaux and polytabloids, proves the branching rule and the hook length formula, and treats the Robinson-Schensted-Knuth correspondence and symmetric functions with the Frobenius characteristic map.

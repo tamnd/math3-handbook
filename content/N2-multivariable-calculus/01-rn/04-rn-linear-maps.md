@@ -20,6 +20,9 @@ $$ \lVert A\mathbf{x} \rVert^2 \le \big( \lVert \mathbf{r}_1 \rVert^2 + \dots + 
 and the sum in brackets is the sum of all $a_{ij}^2$. For the second claim take $\mathbf{x} = \mathbf{e}_j$. Then $A\mathbf{e}_j$ is column $j$ of $A$, and its norm is at least the size $|a_{ij}|$ of its coordinate $i$ by @eq:rn-coordinate-bound.
 :::
 
+::: lean prop:operator-norm-bound
+:::
+
 The number in brackets in @eq:rn-frobenius-bound is the Frobenius norm $\lVert A \rVert_F$ of A1 (@def:frobenius-norm). So the set of the numbers $\lVert A\mathbf{x} \rVert$ with $\lVert \mathbf{x} \rVert \le 1$ is bounded above by $\lVert A \rVert_F$, and it has a supremum by the completeness of $\mathbb{R}$.
 
 ::: definition def:operator-norm (Operator norm)

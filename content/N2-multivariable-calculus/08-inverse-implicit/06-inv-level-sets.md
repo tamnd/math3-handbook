@@ -10,6 +10,9 @@ A level set $\{\mathbf{x} : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$ can be a smoo
 Let $U \subseteq \mathbb{R}^n$ be open, and let $\mathbf{F} \colon U \to \mathbb{R}^m$ be of class $C^1$ with $m \le n$. A point $\mathbf{x}$ of $U$ is a **regular point** of $\mathbf{F}$ when the matrix $D\mathbf{F}(\mathbf{x})$ has rank $m$. A vector $\mathbf{c}$ of $\mathbb{R}^m$ is a **regular value** of $\mathbf{F}$ when every point $\mathbf{x}$ of $U$ with $\mathbf{F}(\mathbf{x}) = \mathbf{c}$ is a regular point. When $\mathbf{F}(\mathbf{a}) = \mathbf{c}$ and $\mathbf{a}$ is a regular point, we say that $\mathbf{c}$ is a regular value near $\mathbf{a}$.
 :::
 
+::: lean def:regular-value
+:::
+
 The rank $m$ is the largest possible rank of an $m \times n$ matrix. It means that the $m$ rows of $D\mathbf{F}(\mathbf{x})$, the gradients of the components $F_1, \dots, F_m$, are linearly independent. For one function, $m = 1$, a point is regular when $\nabla F(\mathbf{x}) \ne \mathbf{0}$, so the points that are not regular are the critical points of Chapter 7 (@def:critical-point). A value that $\mathbf{F}$ does not take is a regular value, since there is nothing to check.
 
 The words "regular value near $\mathbf{a}$" are justified by continuity. If $D\mathbf{F}(\mathbf{a})$ has rank $m$, then some $m$ of its columns form a matrix with a nonzero determinant. This determinant is a polynomial in the entries of $D\mathbf{F}(\mathbf{x})$ (@thm:det-formula), so it is a continuous function of $\mathbf{x}$, and it stays nonzero on a ball around $\mathbf{a}$. So all the points near $\mathbf{a}$ are regular points too.

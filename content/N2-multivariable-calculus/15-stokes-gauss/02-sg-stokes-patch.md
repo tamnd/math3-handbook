@@ -23,6 +23,9 @@ $$ (P_y - Q_x) w_2 + (P_z - R_x) w_3 = c_2 w_3 - c_3 w_2 , $$
 the first coordinate of $\mathbf{c} \times \mathbf{w}$. The other two coordinates are the same computation with the letters moved in a cycle. For the second formula, $\mathbf{v} \cdot J\mathbf{u} - \mathbf{u} \cdot J\mathbf{v} = \mathbf{v} \cdot J\mathbf{u} - \mathbf{v} \cdot J^{\mathsf{T}}\mathbf{u} = \mathbf{v} \cdot (\mathbf{c} \times \mathbf{u})$. By the rule of the triple product in A1 (@prop:triple-product) this is $\mathbf{c} \cdot (\mathbf{u} \times \mathbf{v})$.
 :::
 
+::: lean lem:sg-curl-antisymmetric
+:::
+
 ::: theorem thm:stokes-patch (Stokes's theorem for a patch)
 Let $R = [a, b] \times [c, d]$, and let $\mathbf{r}$ be a map of class $C^2$ from an open set that contains $R$ to $\mathbb{R}^3$. Let $\mathbf{F}$ be a vector field of class $C^1$ on an open set $U$ that contains $\mathbf{r}(R)$. Then
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \iint_R \operatorname{curl} \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, du \, dv . $$ {#eq:sg-stokes-patch}

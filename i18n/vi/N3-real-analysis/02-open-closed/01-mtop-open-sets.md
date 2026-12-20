@@ -1,7 +1,7 @@
 ---
 title: Tập mở
 source: content/N3-real-analysis/02-open-closed/01-mtop-open-sets.md
-source_hash: "4cb23773"
+source_hash: "6e2f7341"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong chương này $(X, d)$ là một không gian mêtric, và các hình cầu
 
 ::: definition def:mtop-open-set (Tập mở)
 Một tập $U \subseteq X$ là một **tập mở** của $X$ khi với mỗi $x \in U$ có một bán kính $r > 0$ với $B(x, r) \subseteq U$. Khi đó ta cũng nói rằng $U$ là **mở** trong $X$.
+:::
+
+::: lean def:mtop-open-set
 :::
 
 Bán kính có thể phụ thuộc vào điểm. Trong $\mathbb{R}$, khoảng $(0, 1)$ là mở: với $x \in (0, 1)$, bán kính $r = \min(x, 1 - x)$ thỏa mãn. Khoảng $[0, 1)$ không mở, vì mỗi hình cầu $(-r, r)$ quanh $0$ chứa các số âm. Cụm từ “với mỗi $x \in U$” cũng làm cho tập rỗng là mở, vì nó không có điểm nào cần kiểm tra.
@@ -22,6 +25,9 @@ Với mỗi $x \in X$ và $r > 0$, hình cầu $B(x, r)$ là một tập mở.
 Cho $y \in B(x, r)$, và đặt $s = r - d(x, y)$, là một số dương. Với $z \in B(y, s)$, bất đẳng thức tam giác cho
 $$ d(x, z) \le d(x, y) + d(y, z) < d(x, y) + s = r , $$
 nên $z \in B(x, r)$. Vậy $B(y, s) \subseteq B(x, r)$ (@fig:mtop-ball-is-open).
+:::
+
+::: lean prop:mtop-ball-open
 :::
 
 ::: figure fig:mtop-ball-is-open {fig=n3-mtop-ball-is-open width=0.5}
@@ -40,6 +46,9 @@ Chứng minh chỉ dùng bất đẳng thức tam giác và không gì khác, n�
 
 ::: proof
 Với phần 1, tập rỗng không có điểm nào, và mỗi hình cầu của $X$ nằm trong $X$. Với phần 2, cho $x$ thuộc hợp của một họ các tập mở $U_i$. Khi đó $x \in U_i$ với một $i$ nào đó, và một hình cầu $B(x, r)$ nào đó nằm trong $U_i$, nên nó nằm trong hợp. Với phần 3, cho $x$ thuộc $U_1 \cap \dots \cap U_n$. Với mỗi $k$ có một $r_k > 0$ với $B(x, r_k) \subseteq U_k$. Bán kính $r = \min(r_1, \dots, r_n)$ là dương, và $B(x, r)$ nằm trong mỗi $U_k$.
+:::
+
+::: lean thm:mtop-open-set-algebra
 :::
 
 Chữ “hữu hạn” là quan trọng, vì giá trị nhỏ nhất của vô hạn bán kính có thể bằng 0. Trong $\mathbb{R}$, các khoảng mở $(-1/n, 1/n)$ có giao là $\{0\}$, không phải tập mở. Theo phần 2, mỗi hợp các hình cầu mở là mở. Ngược lại, mỗi tập mở $U$ là một hợp các hình cầu: với mỗi $x \in U$ chọn một hình cầu $B(x, r_x) \subseteq U$, và $U$ là hợp của các hình cầu này.

@@ -1,7 +1,7 @@
 ---
 title: Các ánh xạ khả vi liên tục
 source: content/N3-real-analysis/11-banach-derivatives/05-bder-c1.md
-source_hash: "9526e83f"
+source_hash: "5aa608bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $U \subseteq X$ mở, và cho $f \colon U \to Y$ khả vi. Khi đó đạo h
 
 ::: definition def:bder-c1 (Ánh xạ lớp $C^1$)
 Một ánh xạ $f \colon U \to Y$ là một **ánh xạ lớp $C^1$** khi nó khả vi trên $U$ và ánh xạ $Df \colon U \to L(X, Y)$ liên tục đối với chuẩn toán tử. Ta cũng nói rằng $f$ khả vi liên tục, và viết $f \in C^1(U, Y)$.
+:::
+
+::: lean def:bder-c1
 :::
 
 Tính liên tục là đối với chuẩn toán tử: $\lVert Df(x) - Df(a) \rVert \to 0$ khi $x \to a$. Với $X = Y = \mathbb{R}$, định nghĩa cho các hàm có đạo hàm liên tục. Với $X = \mathbb{R}^n$ và $Y = \mathbb{R}^m$, chuẩn toán tử tương đương với giá trị lớn nhất của các phần tử của ma trận Jacobi, nên $f$ thuộc lớp $C^1$ đúng khi các đạo hàm riêng của nó liên tục. Các ánh xạ của những mục trước đều thuộc lớp $C^1$.
@@ -55,6 +58,9 @@ $$ \lim_{\substack{x, x' \to a \\ x \ne x'}} \frac{\lVert f(x) - f(x') - A (x - 
 Khi đó ta nói rằng $f$ khả vi chặt tại $a$.
 :::
 
+::: lean def:bder-strict
+:::
+
 Với $x' = a$, @eq:bder-strict chính là @eq:bder-frechet, nên một đạo hàm chặt là một đạo hàm Fréchet. Chiều ngược lại không đúng. Hàm $f(x) = x^2 \sin(1/x)$ với $f(0) = 0$ có $f'(0) = 0$, vì $|f(x)| \le x^2$. Lấy $x_n = 1/(2\pi n)$ và $x_n' = 1/(2\pi n + \pi/2)$. Khi đó $f(x_n) = 0$ và $f(x_n') = x_n'^2$, và
 $$ \frac{f(x_n) - f(x_n')}{x_n - x_n'} = -\frac{x_n'^2}{x_n - x_n'} = -\frac{2\pi n}{(2\pi n + \pi/2)(\pi/2)} \to -\frac{2}{\pi} . $$
 Các hệ số góc của cát tuyến gần $0$ không tiến tới $f'(0) = 0$, nên $f$ không khả vi chặt tại $0$. Một đạo hàm chặt có ý nghĩa đối với tính đơn ánh. Hàm $x + 2 x^2 \sin(1/x)$ có đạo hàm $1$ tại $0$, nhưng nó không là đơn ánh trên bất kỳ khoảng nào quanh $0$ (@exr:bder-strict-needed).
@@ -68,6 +74,9 @@ $$ \lVert f(x) - f(x') \rVert \le (\lVert Df(a) \rVert + \varepsilon) \lVert x -
 Cho $\varepsilon > 0$. Do tính liên tục của $Df$, có $\delta > 0$ với $B(a, \delta) \subseteq U$ và $\lVert Df(z) - Df(a) \rVert \le \varepsilon$ với $z \in B(a, \delta)$. Hình cầu là lồi, nên với $x, x' \in B(a, \delta)$, đoạn thẳng $[x', x]$ nằm trong nó. Dạng @eq:bder-mean-value của bất đẳng thức giá trị trung bình với $T = Df(a)$ cho
 $$ \lVert f(x) - f(x') - Df(a)(x - x') \rVert \le \varepsilon \lVert x - x' \rVert . $$
 Đây là @eq:bder-strict. Bất đẳng thức tam giác cho cận Lipschitz.
+:::
+
+::: lean prop:bder-c1-strict
 :::
 
 Ước lượng trong chứng minh là dạng mà định lý hàm ngược dùng giả thiết. Mathlib phát biểu định lý hàm ngược của nó cho các ánh xạ có đạo hàm chặt, một giả thiết yếu hơn $C^1$.

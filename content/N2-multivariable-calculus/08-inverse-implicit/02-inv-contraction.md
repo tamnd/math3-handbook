@@ -27,6 +27,9 @@ $$ \mathbf{g}(\mathbf{p}) = \lim_{k \to \infty} \mathbf{g}(\mathbf{x}_k) = \lim_
 So $\mathbf{p}$ is a fixed point. If $\mathbf{q}$ in $E$ is another fixed point, then $\lVert \mathbf{p} - \mathbf{q} \rVert = \lVert \mathbf{g}(\mathbf{p}) - \mathbf{g}(\mathbf{q}) \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$. Since $L < 1$, this forces $\lVert \mathbf{p} - \mathbf{q} \rVert = 0$. This proves parts 1 and 2. For part 3, let $m \to \infty$ in the bound for $\lVert \mathbf{x}_m - \mathbf{x}_k \rVert$. The norm is continuous, so $\lVert \mathbf{p} - \mathbf{x}_k \rVert \le L^k d/(1 - L)$.
 :::
 
+::: lean thm:contraction-rn
+:::
+
 The bound @eq:inv-contraction-error uses only the first step and the constant $L$. So before you compute, you know how many steps you need for a given accuracy. Both conditions of the theorem matter. The set $E$ must be closed: the map $\mathbf{x} \mapsto \mathbf{x}/2$ is a contraction of the set $\{\mathbf{x} : 0 < \lVert \mathbf{x} \rVert \le 1\}$ into itself, and it has no fixed point there, since the limit $\mathbf{0}$ of its iterates is missing. And $\mathbf{g}$ must send $E$ into $E$, or the iterates can leave the set where the bound holds.
 
 ## A bound on the derivative

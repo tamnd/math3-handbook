@@ -1,7 +1,7 @@
 ---
 title: Không gian Banach
 source: content/N3-real-analysis/07-normed-spaces/03-nsp-banach.md
-source_hash: "59c3e9dc"
+source_hash: "3dc7a559"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các kết quả về tính đầy đủ của Chương 3 nói về các không 
 
 ::: definition def:nsp-banach-space (Không gian Banach)
 Một **không gian Banach** là một không gian định chuẩn đầy đủ đối với mêtric $d(x, y) = \lVert x - y \rVert$.
+:::
+
+::: lean def:nsp-banach-space
 :::
 
 Mỗi không gian con đóng của một không gian Banach là một không gian Banach, theo @thm:cmpl-closed-subspace. Hai chuẩn tương đương trên cùng một không gian cho cùng các dãy Cauchy, nên không gian là không gian Banach với cả hai chuẩn hoặc với không chuẩn nào. Định lý tiếp theo tập hợp các không gian Banach của những chương trước và thêm một không gian mới, không gian các hàm liên tục bị chặn trên một không gian mêtric.
@@ -31,6 +34,9 @@ $$ \sum_{k = 1}^{K} \big| x^{(n)}_k - x^{(m)}_k \big| < \varepsilon . $$
 Cho $m \to \infty$ trong tổng hữu hạn này, rồi cho $K \to \infty$. Ta được $\sum_k |x^{(n)}_k - x_k| \le \varepsilon$. Vậy $x^{(n)} - x$ nằm trong $\ell^1$, và $x = x^{(n)} - (x^{(n)} - x)$ cũng vậy. Ngoài ra $\lVert x^{(n)} - x \rVert_1 \le \varepsilon$ với mọi $n \ge N$, và $x^{(n)} \to x$ trong $\ell^1$.
 :::
 
+::: lean thm:nsp-ck-banach
+:::
+
 Cùng chứng minh đó chỉ ra rằng $\ell^p$ là một không gian Banach với $1 \le p < \infty$, với chuẩn của @exr:ms-lp-spaces. @exr:nsp-c0-closed chỉ ra rằng $c_0$ là một không gian con đóng của $\ell^\infty$, nên nó cũng là một không gian Banach.
 
 Có những không gian định chuẩn không đầy đủ. Không gian $C[0, 1]$ với $\lVert \cdot \rVert_1$ không đầy đủ, theo @prop:cmpl-l1-incomplete. Không gian $c_{00}$ không đóng trong $\ell^\infty$, theo @chk:nsp-normed, nên nó không đầy đủ. Các đa thức trên $[0, 1]$ với chuẩn sup tạo thành một không gian con của $C[0, 1]$, và các đa thức Taylor $\sum_{k \le n} x^k/k!$ hội tụ đều tới $e^x$ ở đó. Hàm $e^x$ không phải là một đa thức, vì không đạo hàm nào của nó bằng $0$. Vậy không gian con các đa thức không đóng, và nó không đầy đủ. Định lý xấp xỉ Weierstrass của N1 (@thm:weierstrass-approximation) nói nhiều hơn: bao đóng của không gian con này là toàn bộ $C[0, 1]$.
@@ -50,6 +56,9 @@ $$ \lVert s_m - s_n \rVert = \Big\lVert \sum_{k = n+1}^{m} x_k \Big\rVert \le \s
 Vế phải là một phần dư của một chuỗi số thực hội tụ, nên nó dần tới $0$ khi $n \to \infty$. Vậy $(s_n)$ là một dãy Cauchy, và nó hội tụ vì $V$ đầy đủ. Bất đẳng thức $\lVert s_n \rVert \le \sum_{k \le n} \lVert x_k \rVert$ đúng với mỗi $n$, và chuẩn là liên tục, nên cận cho tổng suy ra khi $n \to \infty$. Chiều ngược lại là @exr:nsp-absolute-series.
 :::
 
+::: lean thm:nsp-absolute-series
+:::
+
 Tiêu chuẩn M của N1 (@thm:weierstrass-m-test) chính là định lý này trong không gian Banach $B(X)$. Bây giờ $X$ có thể là một tập bất kỳ, và các hàm có thể là các ánh xạ vào $\mathbb{R}^m$ hay vào một không gian Banach khác.
 
 ::: proposition prop:nsp-m-test (Tiêu chuẩn M Weierstrass)
@@ -60,6 +69,9 @@ Nếu $X$ là một không gian mêtric và mỗi $u_k$ liên tục thì $f$ li�
 
 ::: proof
 Chuỗi $\sum u_k$ hội tụ tuyệt đối trong $B(X)$, vì $\sum \lVert u_k \rVert_\infty \le \sum M_k$. Không gian $B(X)$ đầy đủ, nên chuỗi hội tụ trong $B(X)$ theo @thm:nsp-absolute-series, và hội tụ trong $B(X)$ là hội tụ đều. Hiệu $f - s_n$ là tổng của chuỗi $\sum_{k > n} u_k$, và cận của @thm:nsp-absolute-series cho cận của phần dư. Nếu mỗi $u_k$ liên tục thì các tổng riêng nằm trong không gian con đóng $C_b(X)$, và giới hạn $f$ của chúng cũng vậy.
+:::
+
+::: lean prop:nsp-m-test
 :::
 
 ::: example ex:nsp-cosine-series (Một chuỗi côsin)

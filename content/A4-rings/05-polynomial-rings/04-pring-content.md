@@ -14,10 +14,16 @@ In a UFD every finite set of elements has a greatest common divisor, unique up t
 Let $f = a_0 + a_1 x + \dots + a_n x^n$ be a nonzero polynomial in $R[x]$. The **content** of $f$, written $\operatorname{cont}(f)$, is a greatest common divisor of the coefficients $a_0, \dots, a_n$.
 :::
 
+::: lean def:pring-content
+:::
+
 The content is defined up to associates. In $\mathbb{Z}[x]$ we choose the sign so that $f / \operatorname{cont}(f)$ has a positive leading coefficient, and this is what the package `zpoly` returns. So $\operatorname{cont}(12x^2 + 18x + 6) = 6$ and $\operatorname{cont}(-6x^2 + 4) = -2$.
 
 ::: definition def:pring-primitive (Primitive polynomial)
 A nonzero polynomial $f$ in $R[x]$ is a **primitive polynomial** when its content is a unit. Equivalently, no prime element of $R$ divides all coefficients of $f$.
+:::
+
+::: lean def:pring-primitive
 :::
 
 The two forms agree, since a non-unit content has a prime factor, and that prime divides every coefficient. Every monic polynomial is primitive. Over a field every nonzero element is a unit, so every nonzero polynomial is primitive, and the idea gives nothing.
@@ -40,6 +46,9 @@ The content $c$ divides each coefficient $a_i$, so $a_i = c b_i$ with $b_i \in R
 Now let $f = d g_1$ with $g_1$ primitive. The same count of exponents, with $d$ in place of $c$, shows that $d$ is a gcd of the coefficients of $f$. So $d \sim c$ (@def:ufd-associates), say $d = uc$. Then $c f_1 = uc g_1$, and since $R[x]$ is a domain, $f_1 = u g_1$.
 :::
 
+::: lean prop:pring-content-primitive
+:::
+
 We call $f_1$ the *primitive part* of $f$. It is unique up to a unit of $R$. @fig:pring-content shows the split for $12x^2 + 18x + 6$.
 
 ::: figure fig:pring-content {fig=a4-pring-content width=0.85}
@@ -54,6 +63,9 @@ Every nonzero $h$ in $K[x]$ is a product $h = c f_1$ with $c \in K$, $c \neq 0$,
 
 ::: proof
 Let $b \in R$ be the product of the denominators of the coefficients of $h$. Then $bh$ lies in $R[x]$, and @prop:pring-content-primitive gives $bh = c' f_1$. So $h = (c'/b) f_1$. For uniqueness, let $c f_1 = d g_1$, and write $d/c = s/t$ with $s, t \in R$ nonzero. Then $t f_1 = s g_1$ in $R[x]$. Both sides are an element of $R$ times a primitive polynomial, so $s = ut$ for a unit $u$ of $R$ by @prop:pring-content-primitive. Then $d/c = u$, and $f_1 = u g_1$.
+:::
+
+::: lean prop:pring-content-fraction
 :::
 
 ::: example ex:pring-content-fraction (Clearing denominators)

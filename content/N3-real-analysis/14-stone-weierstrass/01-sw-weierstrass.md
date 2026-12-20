@@ -52,6 +52,9 @@ The first integral is at most $\varepsilon/2$, and by @lem:sw-landau-kernel the 
 For a general $g \in C[0, 1]$, the function $f(x) = g(x) - g(0) - x\big(g(1) - g(0)\big)$ vanishes at $0$ and $1$. Polynomials close to $f$, plus the linear function $g(0) + x(g(1) - g(0))$, are close to $g$. An interval $[a, b]$ goes to $[0, 1]$ by the change of variable of the proof of @thm:weierstrass-approximation.
 :::
 
+::: lean thm:sw-weierstrass
+:::
+
 The proof needs two facts about the kernel: it is a polynomial, and its mass gathers at $0$. Weierstrass used the kernel $e^{-t^2/s}$ of the heat equation in 1885. It is not a polynomial, and he replaced it by a part of its power series.
 
 For the tent $f(x) = \frac12 - |x - \frac12|$ the largest error of $P_n$ occurs at $x = \frac12$, with the values $0.1839$, $0.0978$, $0.0496$ and $0.0249$ for $n = 8$, $32$, $128$ and $512$. Four times the degree halves the error, as for the Bernstein polynomials in N1. The Bernstein polynomial of the same degree $2n$ has about half the error.

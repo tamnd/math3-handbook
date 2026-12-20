@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu
 source: content/A4-rings/08-modules/03-modh-homomorphisms.md
-source_hash: "8950d901"
+source_hash: "cdcc330f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ (r\varphi)(sm) = r\varphi(sm) = r(s\varphi(m)) = (rs)\varphi(m) = (sr)\varphi
 Các tiên đề môđun đúng trong $\operatorname{Hom}_R(M, N)$, vì chúng đúng trong $N$ tại mỗi điểm $m$.
 :::
 
+::: lean prop:modh-hom-module
+:::
+
 ::: pitfall pit:modh-noncommutative (Các vô hướng phải giao hoán)
 Trên một vành không giao hoán, $m \mapsto r\varphi(m)$ không nhất thiết là một đồng cấu. Với vành ma trận $R = M_2(\mathbb{R})$ tác động lên $M = \mathbb{R}^2$, ánh xạ đồng nhất là một đồng cấu, nhưng $m \mapsto rm$ không phải đồng cấu trừ khi $r$ giao hoán với mọi ma trận. Vậy trên một vành như vậy $\operatorname{Hom}_R(M, N)$ chỉ là một nhóm abel. Cuốn sách này giữ $R$ giao hoán.
 :::
@@ -28,6 +31,9 @@ Một đồng cấu đi ra từ $R$ được cố định bởi một giá trị
 
 ::: proposition prop:modh-hom-from-r (Ánh xạ đi ra từ vành)
 Ánh xạ $\operatorname{Hom}_R(R, M) \to M$, $\varphi \mapsto \varphi(1)$, là một đẳng cấu $R$-môđun.
+:::
+
+::: lean prop:modh-hom-from-r
 :::
 
 ## Hạt nhân, ảnh và đối hạt nhân

@@ -1,0 +1,11 @@
+key: jamesliebeck2001
+type: book
+authors: [Gordon James, Martin Liebeck]
+title: Representations and Characters of Groups
+edition: 2
+publisher: Cambridge University Press
+year: 2001
+isbn: 978-0-521-00392-6
+doi: 10.1017/CBO9780511814532
+open: false
+note: A first course on representations and characters over the complex numbers for undergraduates. It works with modules over the group algebra, computes the character tables of many small groups in full, and proves Burnside's theorem on groups of order p^a q^b.

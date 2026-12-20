@@ -1,7 +1,7 @@
 ---
 title: Định lý Arzelà-Ascoli
 source: content/N3-real-analysis/10-arzela-ascoli/03-asc-theorem.md
-source_hash: "94075f18"
+source_hash: "ec6035a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mục này tìm các tập compact của $C(K)$. Một tập compact thì đóng
 
 ::: definition def:asc-relatively-compact (Tập compact tương đối)
 Một tập con $A$ của một không gian mêtric $X$ là một **tập compact tương đối** trong $X$ khi bao đóng $\overline{A}$ của nó compact.
+:::
+
+::: lean def:asc-relatively-compact
 :::
 
 ::: proposition prop:asc-relatively-compact (Các phép thử cho tính compact tương đối)
@@ -22,6 +25,9 @@ Cho $A$ là một tập con của một không gian mêtric $X$.
 ::: proof
 1. Nếu $\overline{A}$ compact, nó compact theo dãy (@thm:cpt-sequential-equivalence), và một dãy trong $A$ là một dãy trong $\overline{A}$. Ngược lại, cho $(y_n)$ là một dãy trong $\overline{A}$. Chọn $a_n \in A$ với $d(a_n, y_n) < \tfrac1n$. Một dãy con $a_{n_k}$ hội tụ tới một $x \in X$ nào đó, và khi đó $y_{n_k} \to x$ cũng vậy. Vì $\overline{A}$ đóng, $x \in \overline{A}$. Vậy $\overline{A}$ compact theo dãy, nên nó compact.
 2. Một tập con của một tập hoàn toàn bị chặn thì hoàn toàn bị chặn, nên một tập compact tương đối thì hoàn toàn bị chặn. Ngược lại, cho $A$ hoàn toàn bị chặn. Một $\varepsilon$-lưới hữu hạn của $A$ là một $2\varepsilon$-lưới hữu hạn của $\overline{A}$, nên $\overline{A}$ hoàn toàn bị chặn. Nó đóng trong không gian đầy đủ $X$, nên nó đầy đủ (@thm:cmpl-closed-subspace), và nó compact theo @cor:cpt-closed-totally-bounded.
+:::
+
+::: lean prop:asc-relatively-compact
 :::
 
 ## Lập luận đường chéo
@@ -86,6 +92,9 @@ Một tập bị chặn của $C(K)$ thì bị chặn từng điểm, nên 2 ké
 Giả sử có 3, và cho $(f_n)$ là một dãy trong $\mathcal{F}$. Không gian compact $K$ có một tập trù mật đếm được $D$ (@prop:cpt-separable). Theo @prop:asc-diagonal, áp dụng cho các hạn chế trên $D$, có một dãy con hội tụ tại mỗi điểm của $D$. Dãy con này đồng liên tục, nên nó hội tụ trong $C(K)$ theo @lem:asc-dense-convergence. Theo phần 1 của @prop:asc-relatively-compact, $\mathcal{F}$ compact tương đối.
 
 Với khẳng định cuối, một tập compact thì đóng và compact tương đối. Một tập đóng thỏa 2 thì compact tương đối và bằng bao đóng của nó, nên nó compact.
+:::
+
+::: lean thm:asc-arzela-ascoli
 :::
 
 Chứng minh của chiều 1 kéo theo 2 cho thấy một tập compact tương đối của $C(K)$ còn đồng liên tục đều. Cùng với @prop:asc-uniform-bound, các điều kiện 2 và 3 tương đương một cách trực tiếp. Định lý và chứng minh của nó vẫn đúng cho các ánh xạ $K \to \mathbb{R}^m$, với chuẩn $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ cho một chuẩn $|\cdot|$ trên $\mathbb{R}^m$. Thay đổi duy nhất là @prop:asc-diagonal dùng @prop:cpt-rm-sequential thay cho @thm:bolzano-weierstrass.

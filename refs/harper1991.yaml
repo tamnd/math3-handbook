@@ -1,0 +1,12 @@
+key: harper1991
+type: article
+authors: [Robert Harper, Robert Pollack]
+last_names: [Harper, Pollack]
+title: Type checking with universes
+venue: Theoretical Computer Science
+volume: 89
+pages: 107-136
+year: 1991
+doi: 10.1016/0304-3975(90)90108-T
+open: false
+note: Gives an algorithm that checks terms of the calculus of constructions with a cumulative hierarchy of universes, where the levels are left as variables and the checker solves the constraints between them.

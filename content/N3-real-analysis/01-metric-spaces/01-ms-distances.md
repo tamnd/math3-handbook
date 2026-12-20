@@ -59,6 +59,9 @@ $$ q(t) = \sum_{k=1}^n (t a_k + b_k)^2 = A t^2 + 2 C t + B $$
 is at least 0. Take $t = -C/A$, where the quadratic $q$ has its least value. Then $q(-C/A) = B - C^2/A \ge 0$, so $C^2 \le AB$. Taking square roots gives $|C| \le \sqrt{A}\sqrt{B}$.
 :::
 
+::: lean lem:ms-cauchy-schwarz-sums
+:::
+
 ::: proposition prop:ms-euclidean-triangle (Triangle inequality for the Euclidean distance)
 For all points $x$, $y$ and $z$ of $\mathbb{R}^n$, with $d_2(x, y) = \big( \sum_{k=1}^n (x_k - y_k)^2 \big)^{1/2}$,
 $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
@@ -68,6 +71,9 @@ $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
 Put $a_k = x_k - y_k$ and $b_k = y_k - z_k$, so that $a_k + b_k = x_k - z_k$. By @lem:ms-cauchy-schwarz-sums,
 $$ \sum (a_k + b_k)^2 = \sum a_k^2 + 2 \sum a_k b_k + \sum b_k^2 \le \sum a_k^2 + 2 \Big(\sum a_k^2\Big)^{1/2} \Big(\sum b_k^2\Big)^{1/2} + \sum b_k^2 . $$
 The right side is the square of $(\sum a_k^2)^{1/2} + (\sum b_k^2)^{1/2}$. So $d_2(x, z)^2 \le \big(d_2(x, y) + d_2(y, z)\big)^2$, and the square root of both sides gives the claim.
+:::
+
+::: lean prop:ms-euclidean-triangle
 :::
 
 The same formulas define $d_1$, $d_2$ and $d_\infty$ on $\mathbb{R}^n$ for each $n$, with sums and maxima over $n$ coordinates. The proofs above work for each $n$ without change. In place of @eq:ms-plane-comparison we get $d_\infty \le d_2 \le d_1 \le n\, d_\infty$, since a sum of $n$ terms is at most $n$ times the largest one.

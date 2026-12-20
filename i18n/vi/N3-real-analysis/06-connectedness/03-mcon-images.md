@@ -1,7 +1,7 @@
 ---
 title: Ảnh, hợp và bao đóng
 source: content/N3-real-analysis/06-connectedness/03-mcon-images.md
-source_hash: "fa0de7cb"
+source_hash: "756beda1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $f \colon X \to Y$ liên tục và cho $A \subseteq X$ liên thông. Khi đ�
 
 ::: proof
 Cho $g \colon f(A) \to \{ 0, 1 \}$ liên tục. Ánh xạ $g \circ f$ từ không gian con $A$ vào $\{ 0, 1 \}$ là liên tục, nên nó là hằng, vì $A$ liên thông. Mỗi điểm của $f(A)$ là $f(a)$ với một $a \in A$ nào đó, nên $g$ là hằng trên $f(A)$. Vậy $f(A)$ vượt qua phép thử của @prop:mcon-two-values.
+:::
+
+::: lean thm:mcon-image
 :::
 
 Một phép đồng phôi và ánh xạ ngược của nó đều biến các tập liên thông thành các tập liên thông. Vậy tính liên thông là một tính chất tôpô theo nghĩa của @def:mcont-topological-property. Với một hàm thực, định lý cùng với @thm:mcon-intervals cho kết quả của N1 rằng ảnh của một khoảng là một khoảng (@cor:int-image-interval).
@@ -45,6 +48,9 @@ Hợp của hai tập liên thông có thể rã ra, như $[0, 1] \cup [2, 3]$ c
 *Phần 2.* Nếu $A_0$ rỗng, thì không có tập $A_i$ nào và không có gì để chứng minh. Trong trường hợp còn lại, lấy $p \in A_0$. Với mỗi $i$, chọn một điểm $q_i \in A_0 \cap A_i$. Phần 1 với điểm chung $q_i$ cho thấy $A_0 \cup A_i$ là một tập liên thông. Các tập này đều chứa $p$, và phần 1 lại áp dụng được cho chúng.
 :::
 
+::: lean prop:mcon-unions
+:::
+
 ::: figure fig:mcon-union-common-point {fig=n3-mcon-union-common-point width=0.6}
 Một đoạn thẳng $A_1$, một đường tròn $A_2$ và một đường lượn sóng $A_3$, mỗi tập đều liên thông, đi qua một điểm chung $p$. Hợp của chúng là một tập liên thông.
 :::
@@ -59,6 +65,9 @@ Cho $A$ là một tập liên thông và cho $A \subseteq B \subseteq \overline{
 
 ::: proof
 Cho $g \colon B \to \{ 0, 1 \}$ liên tục. Nếu $A$ rỗng, thì $B$ cũng vậy. Trong trường hợp còn lại, $g$ là hằng trên $A$, với một giá trị $v$. Mỗi $b \in B$ nằm trong $\overline{A}$, nên theo @thm:mtop-closure-limits có một dãy $(a_n)$ trong $A$ với $a_n \to b$. Vì $g$ liên tục, $g(b) = \lim g(a_n) = v$. Vậy $g$ là hằng trên $B$.
+:::
+
+::: lean prop:mcon-closure
 :::
 
 Thêm các điểm giới hạn vào một tập liên thông thì tập vẫn liên thông. Khoảng $(0, 1)$ cho các khoảng $(0, 1]$, $[0, 1)$ và $[0, 1]$ theo cách này. Một trường hợp kém hiền lành hơn là đồ thị $G$ của $\sin(1/x)$ với $0 < x \le 1$. Nó là một tập liên thông theo @ex:mcon-images, và bao đóng của nó cũng vậy. @sec:mcon-paths chỉ ra rằng bao đóng này có hai điểm mà không đường cong liên tục nào nối được.

@@ -1,7 +1,7 @@
 ---
 title: Tính chất giao hữu hạn và các tích
 source: content/N3-real-analysis/04-compactness/06-cpt-products.md
-source_hash: "a7995c38"
+source_hash: "b3328193"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phủ mở của một không gian $K$ là một họ các tập mở có 
 
 ::: definition def:cpt-fip (Tính chất giao hữu hạn)
 Một họ các tập $(F_i)_{i \in I}$ có **tính chất giao hữu hạn** khi mỗi họ con hữu hạn có giao khác rỗng: $F_{i_1} \cap \dots \cap F_{i_n} \ne \emptyset$ với mọi $i_1, \dots, i_n \in I$.
+:::
+
+::: lean def:cpt-fip
 :::
 
 Các tập đóng $[n, \infty)$ của $\mathbb{R}$, với $n \ge 1$, có tính chất giao hữu hạn, vì một giao hữu hạn của chúng là tập có $n$ lớn nhất. Giao của chúng là rỗng. Trong $(0, 1]$, các tập đóng $(0, 1/n]$ cũng hành xử như vậy. Cả hai không gian đều không compact, và mệnh đề tiếp theo nói rằng đây là lý do.
@@ -24,6 +27,9 @@ Cho $K$ compact, và cho $(F_i)$ là một họ các tập đóng của $K$ có 
 Ngược lại, cho $(U_i)$ là một phủ mở của $K$ không có phủ con hữu hạn. Các tập $F_i = K \setminus U_i$ là đóng. Một giao hữu hạn $F_{i_1} \cap \dots \cap F_{i_n}$ là phần bù của $U_{i_1} \cup \dots \cup U_{i_n}$, mà tập này không phải là toàn bộ $K$, nên giao đó khác rỗng. Nhưng $\bigcap_i F_i = K \setminus \bigcup_i U_i$ là rỗng. Vậy điều kiện không thỏa mãn.
 :::
 
+::: lean prop:cpt-fip
+:::
+
 Một dãy lồng nhau các tập khác rỗng có tính chất giao hữu hạn, vì một giao hữu hạn của chúng là tập nhỏ nhất trong số đó. Điều này cho dạng compact của các khoảng lồng nhau.
 
 ::: corollary cor:cpt-nested-compact (Các tập compact lồng nhau)
@@ -32,6 +38,9 @@ Cho $K_1 \supseteq K_2 \supseteq K_3 \supseteq \cdots$ là các tập compact kh
 
 ::: proof
 Mỗi $K_n$ đóng trong $X$ theo @prop:cpt-closed-bounded, nên nó là một tập đóng của không gian compact $K_1$. Các tập này lồng nhau và khác rỗng, nên chúng có tính chất giao hữu hạn. Theo @prop:cpt-fip, áp dụng cho không gian $K_1$, giao của chúng khác rỗng. Giao này đóng và nằm trong $K_1$, nên nó compact theo @prop:cpt-closed-subset.
+:::
+
+::: lean cor:cpt-nested-compact
 :::
 
 Hãy so sánh điều này với định lý giao Cantor (@thm:cmpl-cantor-intersection). Định lý đó cần một không gian đầy đủ và các đường kính dần tới $0$, và nó cho đúng một điểm chung. Ở đây tính compact của các tập thay cho cả hai điều kiện, và giao có thể lớn, như trong @fig:cpt-fip. Với các khoảng đóng bị chặn $K_n = [a_n, b_n]$, hệ quả cho tính chất khoảng lồng nhau của N1 (@prop:reals-nested-intervals) một cách đầy đủ, không cần điều kiện về độ dài.
@@ -50,6 +59,9 @@ Nếu $X$ và $Y$ là các không gian mêtric compact, thì $X \times Y$ compac
 
 ::: proof
 Ta chứng minh rằng $X \times Y$ compact theo dãy, rồi dùng @thm:cpt-sequential-equivalence. Cho $(x_n, y_n)$ là một dãy trong $X \times Y$. Vì $X$ compact theo dãy, một dãy con $(x_{n_k})$ hội tụ trong $X$. Vì $Y$ compact theo dãy, dãy $(y_{n_k})$ có một dãy con $(y_{n_{k_j}})$ hội tụ trong $Y$. Dãy $(x_{n_{k_j}})$ là một dãy con của một dãy hội tụ, nên nó vẫn hội tụ. Vậy $(x_{n_{k_j}}, y_{n_{k_j}})$ hội tụ trong $X \times Y$.
+:::
+
+::: lean prop:cpt-product-two
 :::
 
 Bằng quy nạp, tích của hữu hạn không gian compact là compact. Điều này cho một chứng minh thứ ba rằng các khối lập phương $[-R, R]^m$ của $\mathbb{R}^m$ là compact, như tích của $m$ khoảng compact.

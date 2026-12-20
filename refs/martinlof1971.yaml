@@ -1,0 +1,9 @@
+key: martinlof1971
+type: report
+authors: [Per Martin-Löf]
+last_names: [Martin-Löf]
+title: A theory of types
+publisher: Department of Mathematics, University of Stockholm (preprint 71-3)
+year: 1971
+open: false
+note: The first form of the intuitionistic theory of types, with a universe V that contains itself, V in V. Girard showed that this system is inconsistent.

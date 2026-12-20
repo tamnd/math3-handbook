@@ -8,6 +8,9 @@ We now have three properties of a set $K$ of a metric space: compact, sequential
 Let $\mathcal{U}$ be an open cover of a set $K$ of a metric space. A number $\delta > 0$ is a **Lebesgue number** of $\mathcal{U}$ when for each $x \in K$ the ball $B(x, \delta)$ lies inside some member of $\mathcal{U}$.
 :::
 
+::: lean def:cpt-lebesgue-number
+:::
+
 Each smaller positive number is again a Lebesgue number. A cover need not have one. The cover of $(0, 1]$ by the intervals $(1/n, 2)$ has none: the ball $B(x, \delta)$ about a point $x < \delta$ contains points near $0$ and lies in no $U_n$.
 
 ::: theorem thm:cpt-lebesgue-number (Lebesgue number lemma)
@@ -18,6 +21,9 @@ Let $K$ be a sequentially compact set of a metric space $X$. Then each open cove
 Let $\mathcal{U}$ be an open cover of $K$ without a Lebesgue number. Then for each $n$ the number $1/n$ fails, so some point $x_n \in K$ has a ball $B(x_n, 1/n)$ that lies in no member of $\mathcal{U}$. A subsequence $(x_{n_k})$ converges to a point $x \in K$. Choose a member $U$ of $\mathcal{U}$ with $x \in U$, and $r > 0$ with $B(x, r) \subseteq U$.
 
 Choose $k$ with $d(x_{n_k}, x) < r/2$ and $1/n_k < r/2$. For $y \in B(x_{n_k}, 1/n_k)$, the triangle inequality gives $d(y, x) < 1/n_k + r/2 < r$. So $B(x_{n_k}, 1/n_k) \subseteq B(x, r) \subseteq U$, which contradicts the choice of $x_{n_k}$.
+:::
+
+::: lean thm:cpt-lebesgue-number
 :::
 
 @fig:cpt-lebesgue-number shows a Lebesgue number of a cover of a rectangle. The program that draws it computes, for each point $x$ of a fine grid of $K$, the number $\max_i (r_i - |x - c_i|)$, where $U_i$ is the disc about $c_i$ of radius $r_i$. The ball of this radius about $x$ lies inside the best disc. The least of these numbers over $K$ is the largest Lebesgue number, and it is about $0.14$.
@@ -46,12 +52,18 @@ For a subset $K$ of a metric space $X$, the following are equivalent.
 *(2) implies (1).* Let $\mathcal{U}$ be an open cover of $K$. By @thm:cpt-lebesgue-number it has a Lebesgue number $\delta$. By the part already proved and @prop:cpt-net-inside, $K$ has a finite $\delta$-net $\{ s_1, \dots, s_m \}$ of points of $K$. Each ball $B(s_j, \delta)$ lies inside some member $U_j$ of $\mathcal{U}$. Since the balls cover $K$, so do $U_1, \dots, U_m$.
 :::
 
+::: lean thm:cpt-sequential-equivalence
+:::
+
 The proof of (3) implies (2) is the bisection of N1 in a new form. There, an interval was halved, and the half with infinitely many terms was kept. Here, a ball of radius $1/k$ with infinitely many terms is kept. The completeness of $K$ replaces the completeness of $\mathbb{R}$.
 
 In a complete space $X$, a subset is complete exactly when it is closed, by @thm:cmpl-closed-subspace. This gives a form of the theorem that is often the easiest to check.
 
 ::: corollary cor:cpt-closed-totally-bounded (Compact sets of a complete space)
 In a complete metric space, a set is compact exactly when it is closed and totally bounded.
+:::
+
+::: lean cor:cpt-closed-totally-bounded
 :::
 
 So in a complete space, compactness and closed bounded sets differ only in the gap between bounded and totally bounded. @sec:cpt-heine-borel uses this in $\mathbb{R}^m$ and in $\ell^2$.
@@ -66,6 +78,9 @@ Each compact metric space $K$ is separable.
 
 ::: proof
 By the theorem, $K$ is totally bounded. For each $n \ge 1$ choose a finite $(1/n)$-net $S_n$ of points of $K$, by @prop:cpt-net-inside. The union $D = \bigcup_n S_n$ is countable. Each ball $B(x, r)$ of $K$ contains a point of $S_n$ for $1/n < r$, so $D$ is dense in $K$.
+:::
+
+::: lean prop:cpt-separable
 :::
 
 So a space that is not separable, such as $\ell^\infty$ by @thm:mtop-linf-not-separable, is not compact. A second consequence is a form of Cantor's intersection theorem without the diameters, proved in @sec:cpt-products.

@@ -1,0 +1,12 @@
+key: mitchell1964
+type: article
+authors: [Barry Mitchell]
+title: The full imbedding theorem
+journal: American Journal of Mathematics
+volume: 86
+number: 3
+year: 1964
+pages: 619-637
+doi: 10.2307/2373027
+open: false
+note: Proves that every small abelian category has an exact, full and faithful functor into a category of modules over a ring.

@@ -17,6 +17,9 @@ The relation $\sim$ is an [[equivalence-relation|equivalence relation]] on $R \t
 It is reflexive, since $ab = ba$, and symmetric, since $ad = bc$ gives $cb = da$. For transitivity, let $ad = bc$ and $cf = de$. Multiply the first equation by $f$ and use the second: $adf = bcf = bde$. So $d(af - be) = 0$. Since $d \neq 0$ and $R$ is a domain, $af = be$, and $(a, b) \sim (e, f)$.
 :::
 
+::: lean prop:idom-pairs-relation
+:::
+
 This is the proof of the companion volume, word for word. Its only step beyond the ring rules is the cancellation of $d$. Without it the relation fails to be transitive. In $\mathbb{Z}/6$, allow all pairs with a nonzero second entry. Then $(1, 1) \sim (3, 3)$, since $1 \cdot 3 = 1 \cdot 3$, and $(3, 3) \sim (3, 1)$, since $3 \cdot 1 = 3 \cdot 3 = 3$. But $(1, 1) \not\sim (3, 1)$, since $1 \cdot 1 \neq 1 \cdot 3$. @fig:idom-pairs shows the pairs in both cases.
 
 ::: figure fig:idom-pairs {fig=a4-idom-pairs width=0.95}
@@ -39,6 +42,9 @@ So the results for $(a, b)$ and for $(a', b')$ agree. The same argument applies 
 Let $R$ be an integral domain. The **field of fractions** of $R$ is the set $\operatorname{Frac} R$ of the classes $a/b$ with $a, b \in R$ and $b \neq 0$, with the operations of @eq:idom-frac-ops.
 :::
 
+::: lean def:idom-field-of-fractions
+:::
+
 ::: theorem thm:idom-fraction-field (The field of fractions is a field)
 Let $R$ be an integral domain.
 
@@ -51,6 +57,9 @@ Let $R$ be an integral domain.
 1. The rules of a commutative ring hold for the classes, because each one is an identity between expressions in $a, b, c, d, e, f$. For example, both sides of the distributive law reduce to $(acf + ade)/(bdf)$, after the factor $b$ is cancelled with $a/b = ac/bc$. The checks are those of @prop:rat-pair-field-ops, with $R$ in place of $\mathbb{Z}$. Next, $1/1 \neq 0/1$, since $1 \cdot 1 \neq 0 \cdot 1$. Let $a/b \neq 0/1$. Then $a \neq 0$, so $b/a$ is a class, and $(a/b)(b/a) = ab/ba = 1/1$. So $\operatorname{Frac} R$ is a field.
 2. By @eq:idom-frac-ops, $a/1 + c/1 = (a + c)/1$ and $(a/1)(c/1) = ac/1$, and $\iota(1) = 1/1$. If $a/1 = 0/1$, then $a \cdot 1 = 0 \cdot 1$, so $a = 0$. So the kernel of $\iota$ is $0$.
 3. $a/b = (a/1)(1/b)$, and $1/b$ is the inverse of $b/1$.
+:::
+
+::: lean thm:idom-fraction-field
 :::
 
 As for the rationals, we identify $a$ with $a/1$. Then $R$ is a subring of $\operatorname{Frac} R$, and $a/b = ab^{-1}$ is a quotient in this field.

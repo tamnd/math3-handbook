@@ -27,6 +27,9 @@ By @ex:surf-sphere-normal, the patch of @ex:surf-sphere has $\lVert \mathbf{N} \
 $$ \operatorname{area} = \int_0^{2\pi} \int_0^\pi a^2 \sin\varphi \, d\varphi \, d\theta = 2\pi a^2 \big[ -\cos\varphi \big]_0^\pi = 4\pi a^2 . $$
 :::
 
+::: lean prop:sphere-area
+:::
+
 The same computation over $0 \le \varphi \le \varphi_0$ gives the area of a polar cap, $2\pi a^2 (1 - \cos\varphi_0)$. The cap reaches down to the height $a \cos\varphi_0$, so its area is $2\pi a$ times its height $a - a\cos\varphi_0$. Archimedes knew this: a zone of a sphere between two parallel planes has the area $2\pi a$ times the distance of the planes. @exr:surf-hat-box asks you to prove it.
 
 ::: proposition prop:graph-surface-area (Area of a graph)

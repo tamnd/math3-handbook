@@ -1,7 +1,7 @@
 ---
 title: Tập mở và tập đóng
 source: content/N2-multivariable-calculus/02-open-sets-continuity/01-top-open-sets.md
-source_hash: "8e94b409"
+source_hash: "4c356318"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \lVert \mathbf{y} - \mathbf{a} \rVert \le \lVert \mathbf{y} - \mathbf{x} \rVe
 nên $B(\mathbf{x}, s) \subseteq B(\mathbf{a}, r)$. Với hình cầu đóng, cho $\mathbf{x}$ là một điểm của phần bù, nên $\lVert \mathbf{x} - \mathbf{a} \rVert > r$, và đặt $s = \lVert \mathbf{x} - \mathbf{a} \rVert - r > 0$. Với $\mathbf{y} \in B(\mathbf{x}, s)$,
 $$ \lVert \mathbf{y} - \mathbf{a} \rVert \ge \lVert \mathbf{x} - \mathbf{a} \rVert - \lVert \mathbf{x} - \mathbf{y} \rVert > \lVert \mathbf{x} - \mathbf{a} \rVert - s = r . $$
 Vậy $B(\mathbf{x}, s)$ nằm trong phần bù, và phần bù là mở.
+:::
+
+::: lean prop:top-balls-open
 :::
 
 ::: example ex:top-open-closed-sets (Mở, đóng, hay không phải cả hai)

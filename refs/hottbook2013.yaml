@@ -1,0 +1,10 @@
+key: hottbook2013
+type: book
+authors: [The Univalent Foundations Program]
+title: "Homotopy Type Theory: Univalent Foundations of Mathematics"
+publisher: Institute for Advanced Study
+address: Princeton
+year: 2013
+url: https://homotopytypetheory.org/book/
+open: true
+note: Free under CC BY-SA, also as arXiv:1308.0729. Chapter 2 treats types as spaces, paths, transport, equivalences, function extensionality and univalence. Section 4.9 proves function extensionality from univalence, and Chapter 9 treats univalent categories.

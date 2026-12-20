@@ -11,6 +11,9 @@ Let $\Sigma^n$ be the set of the words of length $n$ over the alphabet $\Sigma$.
 $$ d_H(u, v) = \#\{ i : 1 \le i \le n, \ u_i \ne v_i \} . $$
 :::
 
+::: lean def:ms-hamming-distance
+:::
+
 For instance $d_H(\mathtt{karolin}, \mathtt{kathrin}) = 3$, since the two words differ at the places 3, 4 and 5, and $d_H(\mathtt{1011101}, \mathtt{1001001}) = 2$. The Hamming distance is a metric on $\Sigma^n$. It is at least 0, and it is 0 only when the words agree at each place. It is symmetric. For the triangle inequality, take three words $u$, $v$ and $w$. If $u_i \ne w_i$ at some place $i$, then $u_i \ne v_i$ or $v_i \ne w_i$, since otherwise $u_i = v_i = w_i$. So the set of the places where $u$ and $w$ differ lies in the union of two sets: the places where $u$ and $v$ differ and the places where $v$ and $w$ differ. Counting gives $d_H(u, w) \le d_H(u, v) + d_H(v, w)$.
 
 For bits there is a picture. A word of $\{0, 1\}^n$ is a corner of the cube $[0, 1]^n$, and $d_H(u, v)$ is the least number of edges of the cube on a path from $u$ to $v$ (@fig:ms-hamming-cube). Each edge changes one bit, so a path from $u$ to $v$ needs at least $d_H(u, v)$ edges, and changing the differing bits one by one gives a path with exactly that many. For bits, $d_H(u, v) = \sum_i |u_i - v_i|$ is also the taxicab distance $d_1$ of $\mathbb{R}^n$ between the two corners.
@@ -124,6 +127,9 @@ Let $C$ be a binary code with minimum distance at least $2e + 1$. If a code word
 ::: proof
 Let $r$ be the received word, so that $d_H(c, r) \le e$. For each other code word $c'$, the triangle inequality gives
 $$ d_H(c', r) \ge d_H(c', c) - d_H(c, r) \ge (2e + 1) - e = e + 1 > d_H(c, r) . $$
+:::
+
+::: lean prop:ms-code-corrects
 :::
 
 The proof uses the triangle inequality only, so it holds in each metric space. A good code needs a large minimum distance and many code words, and the next theorem shows that the two goals compete.

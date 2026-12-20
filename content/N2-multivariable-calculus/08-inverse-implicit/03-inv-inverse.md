@@ -53,6 +53,9 @@ As $\mathbf{k} \to \mathbf{0}$, also $\mathbf{h} \to \mathbf{0}$ by Step 3, and 
 *Step 5: the inverse is of class $C^1$.* By the formula for the inverse with the adjugate (@prop:adjugate), each entry of $M^{-1}$ is a polynomial in the entries of $M$, divided by $\det M$. The entries of $D\mathbf{f}(\mathbf{g}(\mathbf{y}))$ are continuous functions of $\mathbf{y}$, as compositions of the continuous partial derivatives of $\mathbf{f}$ with the continuous map $\mathbf{g}$. The determinant is not zero on $W$. So the entries of $D\mathbf{g}(\mathbf{y})$, which are the partial derivatives of $\mathbf{g}$, are continuous on $W$, and $\mathbf{g}$ is of class $C^1$ (@def:class-c1-rn).
 :::
 
+::: lean thm:inverse-function
+:::
+
 The proof gives more than the theorem states. It gives a size for $W$ in terms of the number $r$ of @eq:inv-ift-ball. It also gives a method to compute $\mathbf{g}(\mathbf{y})$: iterate $\boldsymbol{\varphi}_{\mathbf{y}}$ from $\mathbf{a}$, and each step halves the error at least. The method uses the one matrix $A^{-1}$ in all steps. Newton's method in @sec:inv-newton updates the matrix at each step and converges much faster.
 
 The condition that $\mathbf{f}$ is of class $C^1$ is needed. In @exr:inv-not-c1, a function of one variable is differentiable everywhere, with $f'(0) = 1$, and it is not one to one on any interval around $0$. Its derivative is not continuous at $0$, so Step 1 fails.

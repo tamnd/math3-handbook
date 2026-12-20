@@ -18,6 +18,9 @@ Let $D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\
 $$ \iint_E f \, dA = \iint_D f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta = \int_\alpha^\beta \int_{g(\theta)}^{h(\theta)} f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta . $$
 :::
 
+::: lean thm:polar-integral
+:::
+
 In short: $dA = r \, dr \, d\theta$. @fig:cov-polar-area-element at the start of this chapter shows where the factor comes from. The lines $r = \text{const}$ and $\theta = \text{const}$ cut the plane into small polar rectangles. One of them has the sides $\Delta r$ in the radial direction and $r \, \Delta\theta$ along the circle, so its area is about $r \, \Delta r \, \Delta\theta$. The exact area is $\frac12 \big( (r + \Delta r)^2 - r^2 \big) \Delta\theta = (r + \frac12 \Delta r) \, \Delta r \, \Delta\theta$.
 
 ::: example ex:cov-disc (Discs and rings)

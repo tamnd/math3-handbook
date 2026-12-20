@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.44pt" height="164.79pt" viewBox="0 0 288.44 164.79">
 <!-- figure d12-grd-huffman from figs/D12/d12-grd-huffman.py, function huffman; fig:grd-huffman -->
-<metadata id="m3-figure">{"name": "d12-grd-huffman", "source": "figs/D12/d12-grd-huffman.py", "function": "huffman", "labels": ["fig:grd-huffman"], "sha256": "6f95a23b3bf002bb688a244a8440aedf7f11210e52b483634a9fd658fcf860da", "alt": "A binary tree with root weight 11. Each node shows its weight, the left edges are labelled 0 and the right edges 1. The inner nodes are marked merge 1 for the weight 2, merge 2 for the weight 4, merge 3 for the weight 6 and merge 4 for the root. The leaves show the letters with their counts and code words: a 5 with 0, c 1 with 100, d 1 with 101, b 2 with 110, r 2 with 111."}</metadata>
+<metadata id="m3-figure">{"name": "d12-grd-huffman", "source": "figs/D12/d12-grd-huffman.py", "function": "huffman", "labels": ["fig:grd-huffman"], "sha256": "9b76a43781bd7588ef0cf7ca1ddddccb2e6df5b185c1dffbcedcd1cc713770d4", "alt": "A binary tree with root weight 11. Each node shows its weight, the left edges are labelled 0 and the right edges 1. The inner nodes are marked merge 1 for the weight 2, merge 2 for the weight 4, merge 3 for the weight 6 and merge 4 for the root. The leaves show the letters with their counts and code words: a 5 with 0, c 1 with 100, d 1 with 101, b 2 with 110, r 2 with 111."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,28 +96,28 @@
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 232.81 -61.34 C 232.81 -55.63 228.18 -51 222.46 -51 C 216.75 -51 212.12 -55.63 212.12 -61.34 C 212.12 -67.06 216.75 -71.69 222.46 -71.69 C 228.18 -71.69 232.81 -67.06 232.81 -61.34 Z M 232.81 -61.34 " transform="matrix(0.998, 0, 0, -0.998, -45.377, 1.208)"/>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 150.61 -23.78 C 150.61 -18.07 145.97 -13.44 140.26 -13.44 C 134.54 -13.44 129.91 -18.07 129.91 -23.78 C 129.91 -29.5 134.54 -34.13 140.26 -34.13 C 145.97 -34.13 150.61 -29.5 150.61 -23.78 Z M 150.61 -23.78 " transform="matrix(0.998, 0, 0, -0.998, -45.377, 1.208)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="87.477" y="120.792"/>
+<use xlink:href="#glyph-0-0" x="87.42" y="114.992"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="131.298" y="120.813"/>
+<use xlink:href="#glyph-0-1" x="131.355" y="115.048"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="218.751" y="120.792"/>
+<use xlink:href="#glyph-0-0" x="218.695" y="114.992"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="262.573" y="120.813"/>
+<use xlink:href="#glyph-0-1" x="262.629" y="115.048"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="136.705" y="83.277"/>
+<use xlink:href="#glyph-0-0" x="137.412" y="76.855"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="213.345" y="83.298"/>
+<use xlink:href="#glyph-0-1" x="212.666" y="76.91"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="46.454" y="45.762"/>
+<use xlink:href="#glyph-0-0" x="47.388" y="39.227"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="139.503" y="45.783"/>
+<use xlink:href="#glyph-0-1" x="138.569" y="39.282"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="10.715" y="64.818"/>

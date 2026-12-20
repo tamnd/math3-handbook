@@ -44,6 +44,9 @@ $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{n} \, ds = \iint_D \operatorname{d
 Apply Green's theorem to the field $\mathbf{G} = (-Q, P)$, which is $\mathbf{F}$ turned by a quarter turn counterclockwise. Its scalar curl is $\partial P / \partial x - \partial (-Q) / \partial y = \operatorname{div} \mathbf{F}$, and its line integral is $\int_{\partial D} -Q \, dx + P \, dy$, the flux of $\mathbf{F}$ across $\partial D$.
 :::
 
+::: lean prop:green-flux-form
+:::
+
 In @fig:green-flux-boundary the field $\mathbf{F}(x, y) = (x, y)/2$ crosses the boundary of a disc. Its divergence is $1/2 + 1/2 = 1$, so the flux is the area of the disc.
 
 ::: figure fig:green-flux-boundary {fig=n2-flux-boundary width=0.7}

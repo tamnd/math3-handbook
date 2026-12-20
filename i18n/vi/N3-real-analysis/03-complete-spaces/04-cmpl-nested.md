@@ -1,7 +1,7 @@
 ---
 title: Các tập đóng lồng nhau
 source: content/N3-real-analysis/03-complete-spaces/04-cmpl-nested.md
-source_hash: "94f138cc"
+source_hash: "9d474471"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X$ là một không gian mêtric đầy đủ, và cho $F_1 \supseteq F_2 \
 Với mỗi $n$, chọn một điểm $x_n \in F_n$. Với $m \ge n$, cả $x_m$ và $x_n$ đều nằm trong $F_n$, vì $F_m \subseteq F_n$. Vậy $d(x_m, x_n) \le \operatorname{diam} F_n$. Cho $\varepsilon > 0$, chọn $N$ với $\operatorname{diam} F_N < \varepsilon$. Với $m, n \ge N$ ta được $d(x_m, x_n) \le \operatorname{diam} F_{\min(m, n)} \le \operatorname{diam} F_N < \varepsilon$. Vậy $(x_n)$ là một dãy Cauchy, và nó có một giới hạn $x$ vì $X$ đầy đủ.
 
 Cố định $n$. Các số hạng $x_m$ với $m \ge n$ nằm trong $F_n$, và chúng hội tụ về $x$. Vì $F_n$ đóng, $x \in F_n$ theo @thm:mtop-closed-sequential. Điều này đúng với mỗi $n$, nên $x$ nằm trong giao. Nếu $y$ là một điểm thứ hai của giao, thì $d(x, y) \le \operatorname{diam} F_n$ với mỗi $n$, nên $d(x, y) = 0$ và $y = x$.
+:::
+
+::: lean thm:cmpl-cantor-intersection
 :::
 
 Các hình cầu đóng của @fig:cmpl-nested-balls là một trường hợp điển hình. Mỗi hình cầu nằm trong hình cầu trước nó và có bán kính bằng một nửa, và các tâm tạo thành một dãy Cauchy hội tụ về điểm chung.

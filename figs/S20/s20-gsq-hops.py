@@ -19,7 +19,11 @@ def arc(c, x0, x1, up):
 
 @figure("s20-gsq-hops", size=(FULL, 1.6), aspect="auto", alt="A number line from minus 10 to 18. Dots at 16, minus 8, 4, minus 2, 1, minus one half and one quarter. Arcs join them in this order, in turn above and below the line, each crossing 0 and each about half as long as the one before.")
 def hops(c):
+    n0 = len(c.items)
     c.number_line(-10, 18, 1, every=2, size="scriptsize")
+    for it in c.items[n0:]:  # the hops below the line start and end on these numbers: draw them on a white box
+        if it["kind"] == "label" and it["text"] in ("$-2$", "$0$"):
+            it["halo"] = True
     for i, (x0, x1) in enumerate(zip(T, T[1:])):
         arc(c, x0, x1, i % 2 == 0)
     for i, x in enumerate(T):

@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục tại một điểm
 source: content/N3-real-analysis/05-continuous-maps/01-mcont-continuity.md
-source_hash: "1dcb16bb"
+source_hash: "170c74a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong suốt chương này, $X$ và $Y$ là các không gian mêtric với các 
 Một ánh xạ $f \colon X \to Y$ là liên tục tại điểm $x \in X$ khi với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho
 $$ d_Y(f(x'), f(x)) < \varepsilon \quad \text{với mọi } x' \in X \text{ mà } d_X(x', x) < \delta . $$
 Ánh xạ $f$ là một **ánh xạ liên tục** khi nó liên tục tại mỗi điểm của $X$.
+:::
+
+::: lean def:mcont-continuous
 :::
 
 Theo ngôn ngữ hình cầu, $f$ liên tục tại $x$ khi mỗi hình cầu $B(f(x), \varepsilon)$ chứa ảnh $f(B(x, \delta))$ của một hình cầu nào đó quanh $x$. Với một hàm trên một tập số thực với khoảng cách $|x - y|$, đây là định nghĩa của N1 (@def:continuous-at). Số $\delta$ có thể phụ thuộc vào $\varepsilon$ và vào điểm $x$.
@@ -32,6 +35,9 @@ Cho $f$ liên tục tại $x$, cho $x_n \to x$, và cho $\varepsilon > 0$. Chọ
 Ngược lại, cho $f$ không liên tục tại $x$. Khi đó một $\varepsilon > 0$ nào đó không có $\delta$. Vậy với mỗi $n$, số $\delta = 1/n$ không dùng được, và có một điểm $x_n$ với $d(x_n, x) < 1/n$ và $d(f(x_n), f(x)) \ge \varepsilon$. Dãy $(x_n)$ hội tụ tới $x$, còn $(f(x_n))$ không hội tụ tới $f(x)$.
 :::
 
+::: lean prop:mcont-sequential
+:::
+
 Dạng dãy làm cho các quy tắc kết hợp các ánh xạ liên tục trở nên ngắn gọn.
 
 ::: proposition prop:mcont-composition (Hợp và các phép kết hợp)
@@ -42,6 +48,9 @@ Dạng dãy làm cho các quy tắc kết hợp các ánh xạ liên tục trở
 ::: proof
 1. Cho $x_n \to x$. Khi đó $f(x_n) \to f(x)$ theo @prop:mcont-sequential, và do đó $g(f(x_n)) \to g(f(x))$, lại theo @prop:mcont-sequential.
 2. Cho $x_n \to x$. Khi đó $f(x_n) \to f(x)$ và $g(x_n) \to g(x)$, và các quy tắc giới hạn cho dãy thực cho các giới hạn của $f(x_n) + g(x_n)$, $f(x_n) g(x_n)$ và $f(x_n)/g(x_n)$. Với giá trị lớn nhất, dùng $\max(a, b) = \tfrac12 (a + b + |a - b|)$ và tính liên tục của giá trị tuyệt đối.
+:::
+
+::: lean prop:mcont-composition
 :::
 
 ## Các ví dụ

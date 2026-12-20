@@ -1,7 +1,7 @@
 ---
 title: Rút gọn modulo một số nguyên tố
 source: content/A4-rings/06-irreducibility/02-irrt-mod-p.md
-source_hash: "d28dbafb"
+source_hash: "031ade41"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phân tích trên $\mathbb{Z}$ vẫn là một phân tích khi ta đọc m
 Cho $p$ là một số nguyên tố. Với $f = a_n x^n + \dots + a_1 x + a_0$ trong $\mathbb{Z}[x]$, **rút gọn modulo $p$** của $f$ là đa thức
 $$ \overline{f} = \overline{a_n} x^n + \dots + \overline{a_1} x + \overline{a_0} \quad \text{trong } \mathbb{F}_p[x] , $$
 trong đó $\overline{a}$ là lớp của số nguyên $a$ modulo $p$.
+:::
+
+::: lean def:irrt-reduction
 :::
 
 Tổng và tích của hai đa thức được tính từ tổng và tích các hệ số của chúng. Ánh xạ $a \mapsto \overline{a}$ từ $\mathbb{Z}$ vào $\mathbb{F}_p$ là một đồng cấu vành, nên
@@ -32,6 +35,9 @@ Cho $f \in \mathbb{Z}[x]$ là đa thức nguyên bản bậc $n \geq 1$, và cho
 Giả sử $f = gh$ trong $\mathbb{Z}[x]$, trong đó cả $g$ lẫn $h$ đều không là phần tử khả nghịch. Nếu $g$ là một hằng số $c$, thì $c$ chia hết mọi hệ số của $f$, nên $c = \pm 1$ vì $f$ nguyên bản, và $g$ là phần tử khả nghịch. Vậy $\deg g \geq 1$, và tương tự $\deg h \geq 1$.
 
 Hệ số cao nhất $a_n$ của $f$ là tích các hệ số cao nhất của $g$ và $h$. Vì $p \nmid a_n$, số nguyên tố $p$ không chia hết hệ số nào trong hai hệ số đó. Vậy $\deg \overline{g} = \deg g \geq 1$ và $\deg \overline{h} = \deg h \geq 1$. Phép rút gọn là một đồng cấu, nên $\overline{f} = \overline{g} \, \overline{h}$ là tích của hai đa thức có bậc nhỏ hơn. Điều này mâu thuẫn với tính bất khả quy của $\overline{f}$. Vậy $f$ bất khả quy trong $\mathbb{Z}[x]$, và theo @prop:pring-irreducible-over-fraction-field nó cũng bất khả quy trong $\mathbb{Q}[x]$.
+:::
+
+::: lean thm:irrt-mod-p
 :::
 
 Giả thiết về hệ số cao nhất là cần thiết.

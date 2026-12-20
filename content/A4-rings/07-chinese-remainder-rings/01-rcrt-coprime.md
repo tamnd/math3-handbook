@@ -10,6 +10,9 @@ In F1 two integers $m$ and $n$ are coprime when $\gcd(m, n) = 1$. Bézout's iden
 Let $R$ be a commutative ring. Two ideals $I$ and $J$ of $R$ are **coprime ideals** when $I + J = R$. Ideals $I_1, \dots, I_k$ are pairwise coprime when $I_i + I_j = R$ for all $i \neq j$.
 :::
 
+::: lean def:rcrt-coprime
+:::
+
 The sum $I + J$ is an ideal (@prop:rng-ideal-operations), and an ideal that contains $1$ is the whole ring. So $I$ and $J$ are coprime exactly when there are elements $a \in I$ and $b \in J$ with
 $$ a + b = 1 . $$ {#eq:rcrt-one}
 The elements $a$ and $b$ are the tools of the whole chapter. Modulo $I$ the element $b = 1 - a$ is $1$, and modulo $J$ it is $0$. In the same way $a$ is $0$ modulo $I$ and $1$ modulo $J$.
@@ -56,6 +59,9 @@ Let $I$, $J$, $J_1, \dots, J_k$ be ideals of a commutative ring $R$.
 3. Apply part 2 to $I$ and $n$ copies of $J$: then $I$ and $J^n$ are coprime. Apply part 2 again to $J^n$ and $m$ copies of $I$.
 :::
 
+::: lean lem:rcrt-coprime-product
+:::
+
 ## Products and intersections
 
 For any ideals, $IJ \subseteq I \cap J$ (@prop:rng-ideal-operations). The inclusion can be strict. In $\mathbb{Z}$, $4\mathbb{Z} \cdot 6\mathbb{Z} = 24\mathbb{Z}$, while $4\mathbb{Z} \cap 6\mathbb{Z} = 12\mathbb{Z}$, the multiples of the least common multiple. For coprime ideals the two are equal.
@@ -72,6 +78,9 @@ The term $ca = ac$ lies in $IJ$, since $a \in I$ and $c \in J$. The term $cb$ li
 
 For $k$ ideals we use induction on $k$. The case $k = 2$ is done. Let $k \geq 3$, and assume $I_1 \cdots I_{k-1} = I_1 \cap \dots \cap I_{k-1}$. By @lem:rcrt-coprime-product, $I_k$ is coprime to the product $I_1 \cdots I_{k-1}$. The case $k = 2$ gives
 $$ I_1 \cdots I_{k-1} I_k = (I_1 \cdots I_{k-1}) \cap I_k = I_1 \cap \dots \cap I_k . $$
+:::
+
+::: lean prop:rcrt-product-inter
 :::
 
 In $\mathbb{Z}$ the proposition says that $\operatorname{lcm}(m, n) = mn$ when $\gcd(m, n) = 1$. In $F[x]$ it says that if $f$ and $g$ have no common factor, then every common multiple of $f$ and $g$ is a multiple of $fg$.

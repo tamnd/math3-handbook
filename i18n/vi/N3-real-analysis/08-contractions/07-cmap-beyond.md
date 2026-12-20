@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động không cần tính co
 source: content/N3-real-analysis/08-contractions/07-cmap-beyond.md
-source_hash: "3ed9f55b"
+source_hash: "0e2ec81c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Khi đó $f$ có đúng một điểm bất động $p$, và với mỗi $x_0 \i
 Ánh xạ $f$ là một ánh xạ Lipschitz với hằng số $1$, nên nó liên tục, và $g(x) = d(x, f(x))$ cũng vậy. Theo @thm:mcont-extreme-value, $g$ đạt giá trị nhỏ nhất tại một điểm $p$ nào đó. Nếu $f(p) \ne p$, thì
 $$ g(f(p)) = d(f(p), f(f(p))) < d(p, f(p)) = g(p) , $$
 mâu thuẫn với cách chọn $p$. Vậy $f(p) = p$. Nếu $q$ là một điểm bất động thứ hai, thì $d(p, q) = d(f(p), f(q)) < d(p, q)$ trừ khi $p = q$. Sự hội tụ của các bước lặp là @exr:cmap-edelstein-iterates.
+:::
+
+::: lean prop:cmap-edelstein
 :::
 
 Định lý không cho tốc độ hội tụ, và các bước lặp có thể chậm.

@@ -1,0 +1,16 @@
+key: hofmann1998
+type: chapter
+authors: [Martin Hofmann, Thomas Streicher]
+last_names: [Hofmann, Streicher]
+title: The groupoid interpretation of type theory
+booktitle: Twenty-Five Years of Constructive Type Theory
+editors: [Giovanni Sambin, Jan M. Smith]
+publisher: Oxford University Press
+series: Oxford Logic Guides
+volume: 36
+pages: 83-111
+year: 1998
+doi: 10.1093/oso/9780198501275.003.0008
+isbn: 978-0-19-850127-5
+open: false
+note: Interprets each type of intensional Martin-Löf type theory as a groupoid, and the identity type at two points as the set of arrows between them. The model has a type with two different loops at a point, so uniqueness of identity proofs is not provable from the rules. Proceedings of a meeting in Venice in 1995.

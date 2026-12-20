@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhiều phương pháp trong tập này hỏi hai đối tượng gần nhau đến đâu. Phép phân cụm xếp các đối tượng gần nhau vào một nhóm, một bộ phân loại láng giềng gần nhất chép nhãn của đối tượng gần nhất, còn thang đo đa chiều vẽ các đối tượng sao cho khoảng cách trên giấy khớp với những khoảng cách đã cho. Mỗi phương pháp này cần một khoảng cách giữa các hàng của $X$, và việc chọn khoảng cách là một phần của mô hình.
+Nhiều phương pháp trong tập này hỏi hai đối tượng gần nhau đến đâu. Phép phân cụm xếp các đối tượng gần nhau vào một nhóm, một bộ phân loại láng giềng gần nhất chép nhãn của đối tượng gần nhất, còn phép co giãn đa chiều vẽ các đối tượng sao cho khoảng cách trên giấy khớp với những khoảng cách đã cho. Mỗi phương pháp này cần một khoảng cách giữa các hàng của $X$, và việc chọn khoảng cách là một phần của mô hình.
 
 ## Ba khoảng cách
 

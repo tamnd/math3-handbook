@@ -1,7 +1,7 @@
 ---
 title: Chặn từng điểm và chặn đều
 source: content/N3-real-analysis/10-arzela-ascoli/02-asc-bounded.md
-source_hash: "33df6e43"
+source_hash: "ea00633e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Từ đây trở đi, $K$ là một không gian mêtric compact và $C(K)$ là k
 
 ::: definition def:asc-pointwise-bounded (Họ bị chặn từng điểm)
 Một họ $\mathcal{F}$ các hàm thực trên một tập $X$ là một **họ bị chặn từng điểm** khi $\sup_{f \in \mathcal{F}} |f(x)| < \infty$ với mỗi $x \in X$. Nó **bị chặn đều** khi $\sup_{f \in \mathcal{F}} \sup_{x \in X} |f(x)| < \infty$.
+:::
+
+::: lean def:asc-pointwise-bounded
 :::
 
 Một tập con của $C(K)$ bị chặn đều khi và chỉ khi nó là một tập bị chặn của không gian định chuẩn $C(K)$. Một họ bị chặn đều thì bị chặn từng điểm. Chiều ngược lại sai, ngay cả trên $[0, 1]$.
@@ -27,6 +30,9 @@ Cho $\mathcal{F} \subseteq C(K)$ đồng liên tục và bị chặn từng đi�
 ::: proof
 Theo @thm:asc-uniform-equicontinuity, họ là đồng liên tục đều. Lấy $\delta$ ứng với $\varepsilon = 1$ trong @eq:asc-uniformly-equicontinuous. Không gian compact $K$ hoàn toàn bị chặn, nên nó có một $\delta$-lưới hữu hạn $x_1, \dots, x_m$ (@def:cpt-epsilon-net). Đặt $M_i = \sup_{f \in \mathcal{F}} |f(x_i)|$, số này hữu hạn vì họ bị chặn từng điểm. Với $x \in K$, chọn $i$ sao cho $d(x, x_i) < \delta$. Khi đó với mỗi $f \in \mathcal{F}$,
 $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
+:::
+
+::: lean prop:asc-uniform-bound
 :::
 
 Chứng minh dùng hữu hạn điểm tại đó các giá trị đã được biết, và tính đồng liên tục mang cận từ các điểm đó tới toàn bộ $K$. Định lý Arzelà và Ascoli trong @sec:asc-theorem dùng cùng ý này cho sự hội tụ thay cho các cận.

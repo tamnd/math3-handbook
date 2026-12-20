@@ -75,6 +75,9 @@ State these facts in Lean 4 with Mathlib, and prove each with a lemma of the lib
 4. In a Banach space, an absolutely convergent series converges (@thm:nsp-absolute-series).
 :::
 
+::: lean exr:nsp-lean
+:::
+
 ::: exercise exr:nsp-certified-sup-compute {level=2 compute=true}
 1. Write a program for @alg:nsp-certified-sup. Check it on $x^n (1 - x)$ on $[0, 1]$, whose maximum is $n^n/(n + 1)^{n+1}$, with the Lipschitz constant $2n + 1$.
 2. Write an adaptive version, which splits a cell only while its bound exceeds the best value so far by more than a tolerance $\tau$. Compare the numbers of values of $f$ that the two versions need for $n = 20$ and $\tau = 10^{-6}$.

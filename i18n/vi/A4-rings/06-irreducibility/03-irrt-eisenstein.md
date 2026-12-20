@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Eisenstein
 source: content/A4-rings/06-irreducibility/03-irrt-eisenstein.md
-source_hash: "0ec03536"
+source_hash: "73e5bbda"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $f = a_n x^n + \dots + a_1 x + a_0$ trong $\mathbb{Z}[x]$ có bậc $n \geq 
 1. $p$ chia hết $a_0, a_1, \dots, a_{n-1}$;
 2. $p$ không chia hết $a_n$;
 3. $p^2$ không chia hết $a_0$.
+:::
+
+::: lean def:irrt-eisenstein
 :::
 
 Chẳng hạn, $x^3 + 6x^2 - 9x + 3$ là một đa thức Eisenstein tại 3, và $2x^5 - 10x + 15$ là một đa thức Eisenstein tại 5. Đa thức $x^2 + 2x + 4$ không phải đa thức Eisenstein tại 2, vì $4$ chia hết cho $2^2$.
@@ -38,6 +41,9 @@ Vì $m \geq 1$ và $k \geq 1$, hệ số tự do của $\overline{g}$ và $\over
 Nếu $f$ nguyên bản, thì một phân tích trong $\mathbb{Z}[x]$ thành các phần tử không khả nghịch không có nhân tử hằng nào ngoài $\pm 1$, như trong chứng minh của @thm:irrt-mod-p. Vậy nó sẽ có hai nhân tử bậc ít nhất 1, điều mà ta đã loại trừ.
 :::
 
+::: lean thm:irrt-eisenstein
+:::
+
 Chứng minh chỉ dùng điều kiện thứ ba ở cuối, và điều kiện đó là cần thiết. Đa thức $x^2 - 4 = (x - 2)(x + 2)$ thỏa hai điều kiện đầu tại số nguyên tố 2. Các nhân tử của nó rút gọn thành $x$ và $x$, và $2^2$ chia hết $-4$.
 
 ## Hai hệ quả
@@ -48,6 +54,9 @@ Với mọi $n \geq 1$ và mọi số nguyên tố $p$, đa thức $x^n - p$ b�
 
 ::: proof
 Đa thức này là một đa thức Eisenstein tại $p$: số nguyên tố $p$ chia hết mọi hệ số dưới hệ số cao nhất, hệ số cao nhất bằng 1, và $p^2 \nmid -p$.
+:::
+
+::: lean cor:irrt-x-n-minus-p
 :::
 
 Vậy $\mathbb{Q}[x]$ có đa thức bất khả quy ở mọi bậc. Trên $\mathbb{C}$ chỉ có bậc 1, theo định lý cơ bản của đại số, và trên $\mathbb{R}$ chỉ có bậc 1 và 2. Hệ quả này cũng chỉ ra rằng $\sqrt[n]{p}$ là số vô tỉ với $n \geq 2$. Một nghiệm hữu tỉ của $x^n - p$ sẽ cho một nhân tử bậc 1. Cùng chứng minh đó dùng được cho $x^n - m$ khi có một số nguyên tố $p$ chia hết $m$ còn $p^2$ thì không.
@@ -70,6 +79,9 @@ Cho $R$ là một miền nguyên, $f \in R[x]$ và $a \in R$. Khi đó $f(x)$ b�
 Ánh xạ $\sigma : R[x] \to R[x]$ với $\sigma(g)(x) = g(x + a)$ là một đồng cấu vành, vì phép thế bảo toàn tổng và tích. Ánh xạ $\tau$ với $\tau(g)(x) = g(x - a)$ cũng là một đồng cấu, và $\sigma$ và $\tau$ là nghịch đảo của nhau. Vậy $\sigma$ là một đẳng cấu vành. Một đẳng cấu biến phần tử khả nghịch thành phần tử khả nghịch và tích thành tích. Vậy nó biến phần tử bất khả quy thành phần tử bất khả quy, và nghịch đảo của nó cũng vậy.
 :::
 
+::: lean prop:irrt-shift
+:::
+
 Ví dụ chính là đa thức $\Phi_p(x) = x^{p - 1} + x^{p - 2} + \dots + x + 1 = (x^p - 1)/(x - 1)$ với một số nguyên tố $p$. Các nghiệm của nó là các căn bậc $p$ của đơn vị khác $1$.
 
 ::: proposition prop:irrt-cyclotomic-prime (Đa thức $\Phi_p$)
@@ -80,6 +92,9 @@ Với mọi số nguyên tố $p$, đa thức $\Phi_p(x) = x^{p-1} + \dots + x +
 Theo @prop:irrt-shift, chỉ cần chỉ ra rằng $\Phi_p(x + 1)$ bất khả quy. Từ $(x - 1)\Phi_p(x) = x^p - 1$ ta có $x \, \Phi_p(x + 1) = (x + 1)^p - 1$. Định lý nhị thức cho
 $$ \Phi_p(x + 1) = \frac{(x + 1)^p - 1}{x} = \sum_{k=1}^{p} \binom{p}{k} x^{k - 1} = x^{p-1} + \binom{p}{p-1} x^{p-2} + \dots + \binom{p}{2} x + p . $$
 Hệ số cao nhất bằng 1. Mọi hệ số khác $\binom{p}{k}$ với $1 \leq k \leq p - 1$ chia hết cho $p$ (@lem:idom-binomial-mod-p), và hệ số tự do $p$ không chia hết cho $p^2$. Vậy $\Phi_p(x + 1)$ là một đa thức Eisenstein tại $p$, và nó bất khả quy. @fig:irrt-shift cho thấy trường hợp $p = 5$.
+:::
+
+::: lean prop:irrt-cyclotomic-prime
 :::
 
 ::: figure fig:irrt-shift {fig=a4-irrt-shift width=0.9}

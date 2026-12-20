@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/01-metric-spaces/exercises.md
-source_hash: "774e8a87"
+source_hash: "3421a882"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ Hãy dùng gói Go `examples/N3/editdist`, hoặc tự viết chương trình c�
 
 ::: exercise exr:ms-hamming-lean {level=2 lean=true}
 Trong Mathlib, `hammingDist x y` là khoảng cách Hamming của hai hàm `x y : ι → β` trên một kiểu hữu hạn `ι`; một từ độ dài $n$ trên bảng chữ cái $\{0, 1\}$ là một hàm `Fin n → Bool`. Hãy chứng minh trong Lean bất đẳng thức tam giác và tính đối xứng của khoảng cách Hamming cho các từ này, cùng với sự kiện $d_H(u, u) = 0$.
+:::
+
+::: lean exr:ms-hamming-lean
 :::
 
 ::: exercise exr:ms-lp-spaces {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Cực trị trên một đường cong
 source: content/N2-multivariable-calculus/09-lagrange/01-lag-curve.md
-source_hash: "7713b04e"
+source_hash: "40b31682"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0) = 0 . $$ {#eq:lag-velocity
 
 ::: proof
 Xét một cực đại địa phương; với cực tiểu, dùng $-f$. Chọn $r > 0$ sao cho $f(\mathbf{x}) \le f(\mathbf{a})$ với $\mathbf{x}$ thuộc $S \cap B(\mathbf{a}, r)$. Đường cong liên tục tại 0, nên tồn tại $\eta$ thuộc $(0, \delta)$ sao cho $\boldsymbol{\gamma}(t)$ thuộc $B(\mathbf{a}, r)$ với $|t| < \eta$. Khi đó $\varphi(t) = f(\boldsymbol{\gamma}(t))$ thỏa mãn $\varphi(t) \le \varphi(0)$ với $|t| < \eta$, nên $\varphi$ có cực đại địa phương tại 0. Theo quy tắc dây chuyền (@thm:chain-rule-rn), $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0)$. Theo quy tắc Fermat cho một biến (@thm:fermat-extremum), $\varphi'(0) = 0$.
+:::
+
+::: lean prop:lag-curve-velocity
 :::
 
 ## Các gradient thẳng hàng

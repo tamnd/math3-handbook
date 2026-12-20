@@ -10,6 +10,9 @@ $$ \mathbf{r}(u, v) = \big( x(u, v), \ y(u, v), \ z(u, v) \big) , $$
 and we call the image $S = \mathbf{r}(D)$ the surface that $\mathbf{r}$ parametrizes.
 :::
 
+::: lean def:parametrized-surface
+:::
+
 We also call a parametrized surface a [patch]{.idx}, since its image is often one piece of a larger surface.
 
 We ask for an open set $U$ around $D$ for the same reason as in Chapter 13. Then the partial derivatives $\mathbf{r}_u = \partial \mathbf{r} / \partial u$ and $\mathbf{r}_v = \partial \mathbf{r} / \partial v$ exist also on the boundary of $D$, and they are continuous on $D$. Each coordinate of $\mathbf{r}_u$ is the partial derivative of the coordinate of $\mathbf{r}$, so $\mathbf{r}_u = (x_u, y_u, z_u)$.

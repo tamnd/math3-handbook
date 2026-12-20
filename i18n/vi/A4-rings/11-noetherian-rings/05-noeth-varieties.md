@@ -1,7 +1,7 @@
 ---
 title: Đa tạp và iđêan
 source: content/A4-rings/11-noetherian-rings/05-noeth-varieties.md
-source_hash: "2caabf36"
+source_hash: "2eda18b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một **đa tạp affine** trong $F^n$ là một tập có dạng $V(S)$. Với 
 $$ I(X) = \{ f \in F[x_1, \dots, x_n] : f(a) = 0 \text{ với mọi } a \in X \} . $$
 :::
 
+::: lean def:noeth-variety
+:::
+
 Ta viết $V(f_1, \dots, f_m)$ cho $V(\{f_1, \dots, f_m\})$. Trong $\mathbb{R}^2$, đường tròn $V(x^2 + y^2 - 1)$, parabol $V(y - x^2)$, hai trục $V(xy)$ và một điểm $V(x - 1, y - 2)$ là các đa tạp affine. $F^n = V(0)$ và $\emptyset = V(1)$ cũng vậy. Trong $\mathbb{R}^1$, tập $V(x^2 + 1)$ là rỗng, còn trong $\mathbb{C}^1$ nó là $\{ i, -i \}$: đa tạp phụ thuộc vào trường.
 
 Tập $I(X)$ là một iđêan. Nếu $f$ và $g$ triệt tiêu trên $X$, thì $f - g$ và $hf$ với mọi đa thức $h$ cũng vậy. Tương tự, một điểm mà tại đó mọi đa thức của $S$ triệt tiêu là một điểm mà tại đó mọi tổ hợp $h_1 f_1 + \dots + h_k f_k$ với $f_j \in S$ triệt tiêu. Vậy $V(S) = V((S))$: một đa tạp là tập không điểm của một iđêan.
@@ -29,6 +32,9 @@ Hợp và giao của hai đa tạp affine là các đa tạp affine.
 
 ::: proof
 Iđêan $IJ$ được sinh bởi các tích $fg$ với $f \in I$ và $g \in J$. Nếu $a \in V(I)$, thì $f(a) g(a) = 0$ với mọi tích đó, nên $a \in V(IJ)$; điều tương tự đúng với $a \in V(J)$. Nếu $a$ không nằm trong tập nào, chọn $f \in I$ và $g \in J$ với $f(a) \neq 0$ và $g(a) \neq 0$. Khi đó $(fg)(a) \neq 0$, vì $F$ là một trường, và $a \notin V(IJ)$. Một điểm nằm trong $V(I + J)$ khi và chỉ khi mọi $f + g$ với $f \in I$ và $g \in J$ triệt tiêu tại đó, tức là khi nó nằm trong $V(I)$ và trong $V(J)$.
+:::
+
+::: lean prop:noeth-variety-operations
 :::
 
 Giao của đường tròn và parabol là $V(x^2 + y^2 - 1, y - x^2)$, và @fig:noeth-varieties vẽ nó. Thay $x^2 = y$ vào phương trình đầu: $y^2 + y - 1 = 0$, nên $y = (-1 \pm \sqrt5)/2$. Chỉ nghiệm $y = (\sqrt5 - 1)/2 \approx 0.618$ là bình phương của một số thực, và $x = \pm \sqrt{y} \approx \pm 0.786$. Giao có hai điểm.
@@ -47,6 +53,9 @@ Ba đa tạp affine trong $\mathbb{R}^2$. Bên trái, đường tròn $V(x^2 + y
 ::: proof
 1. Cho $V = V(S)$. Iđêan $(S)$ hữu hạn sinh theo @cor:noeth-polynomials, chẳng hạn bởi $f_1, \dots, f_m$. Vậy $V = V((S)) = V(f_1, \dots, f_m)$.
 2. Trước hết, $V(I(V)) = V$ với mọi đa tạp affine $V$. Mỗi điểm của $V$ là một không điểm của mọi đa thức của $I(V)$, nên $V \subseteq V(I(V))$. Nếu $V = V(S)$, thì $S \subseteq I(V)$, và một tập đa thức nhỏ hơn có tập không điểm lớn hơn, nên $V(I(V)) \subseteq V(S) = V$. Bây giờ dây chuyền các đa tạp cho dây chuyền các iđêan $I(V_1) \subseteq I(V_2) \subseteq \cdots$, vì một đa thức triệt tiêu trên $V_k$ thì triệt tiêu trên tập nhỏ hơn $V_{k+1}$. Theo @cor:noeth-polynomials, dây chuyền này dừng, $I(V_k) = I(V_{k+1}) = \cdots$. Áp dụng $V$ để được $V_k = V_{k+1} = \cdots$.
+:::
+
+::: lean prop:noeth-varieties-stop
 :::
 
 Phần 1 có một dạng cụ thể. Lấy vô hạn phương trình, chẳng hạn $x^k y = 0$ với mọi $k \geq 1$ và $y^k = 0$ với mọi $k \geq 5$. Iđêan mà chúng sinh ra là $(xy, y^5)$, nên hai phương trình có cùng tập nghiệm: trục $x$. Chứng minh không cho tập hữu hạn đó. Sự tồn tại của nó đến từ điều kiện dây chuyền.

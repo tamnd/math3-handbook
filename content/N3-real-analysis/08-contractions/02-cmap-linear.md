@@ -24,6 +24,9 @@ $$ (I - T) S_n = S_n (I - T) = I - T^{n+1} . $$
 The terms of a convergent series tend to $0$, so $\lVert T^{n+1} \rVert \to 0$. Multiplication by the fixed operator $I - T$ is a bounded linear map of $L(V)$, so it is continuous, and $(I - T) S_n \to (I - T) S$. In the limit, $(I - T) S = S (I - T) = I$. So $I - T$ is a bijection with the inverse $S$.
 :::
 
+::: lean prop:cmap-neumann
+:::
+
 The series $\sum_k T^k$ is the **Neumann series** of $T$. It is the geometric series $1/(1 - t) = \sum t^k$, with an operator in place of the number $t$. Its partial sums are the iterates above, so @prop:cmap-a-posteriori gives an error bound for them. The condition $\sum \lVert T^k \rVert < \infty$ is weaker than $\lVert T \rVert < 1$. @sec:cmap-integral-equations uses it for operators whose powers shrink fast while the operator itself is not small.
 
 The proposition also shows that a bounded operator close to an invertible one is invertible. This fact returns in Chapter 11, in the proof of the inverse function theorem.
@@ -34,6 +37,9 @@ Let $V$ be a Banach space, and let $A \in L(V)$ have a bounded inverse. If $B \i
 
 ::: proof
 Write $B = A(I - T)$ with $T = A^{-1}(A - B)$. Then $\lVert T \rVert \le \lVert A^{-1} \rVert \, \lVert A - B \rVert < 1$, so $I - T$ has a bounded inverse by @prop:cmap-neumann. So $B$ has the bounded inverse $(I - T)^{-1} A^{-1}$.
+:::
+
+::: lean cor:cmap-invertible-open
 :::
 
 ## The Jacobi iteration

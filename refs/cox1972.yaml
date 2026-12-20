@@ -1,0 +1,12 @@
+key: cox1972
+type: article
+authors: [M. G. Cox]
+title: The Numerical Evaluation of B-Splines
+journal: IMA Journal of Applied Mathematics
+volume: 10
+number: 2
+year: 1972
+pages: 134-149
+doi: 10.1093/imamat/10.2.134
+open: false
+note: Evaluates B-splines by a stable three-term recursion on the degree, one of the two independent sources of the recursion of Cox and de Boor.

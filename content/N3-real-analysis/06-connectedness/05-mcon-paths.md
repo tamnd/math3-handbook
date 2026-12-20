@@ -10,8 +10,14 @@ A set looks connected when we can walk from each of its points to each other poi
 A **path** in a metric space $X$ is a continuous map $\gamma \colon [0, 1] \to X$. It joins its start $\gamma(0)$ to its end $\gamma(1)$.
 :::
 
+::: lean def:mcon-path
+:::
+
 ::: definition def:mcon-path-connected (Path-connected space)
 A metric space $X$ is **path-connected** when any two of its points are joined by a path in $X$. A subset is path-connected when it is so with the subspace metric.
+:::
+
+::: lean def:mcon-path-connected
 :::
 
 We can reverse paths and put them one after the other. If $\gamma$ joins $x$ to $y$, then $t \mapsto \gamma(1 - t)$ joins $y$ to $x$. If $\delta$ joins $y$ to $z$, the map
@@ -26,6 +32,9 @@ Each path-connected metric space is connected.
 
 ::: proof
 Let $X$ be path-connected and not empty, and fix $p \in X$. For each $x \in X$ choose a path $\gamma_x$ from $p$ to $x$. Its image $\gamma_x([0, 1])$ is connected by @thm:mcon-intervals and @thm:mcon-image, and it contains $p$ and $x$. So $X$ is the union of these images, which have the common point $p$, and it is connected by @prop:mcon-unions.
+:::
+
+::: lean thm:mcon-path-connected
 :::
 
 ## The topologist's sine curve
@@ -70,6 +79,9 @@ Assume that $U$ is not empty, and fix $p \in U$. Let $W$ be the set of points of
 *$U \setminus W$ is open.* If $q \notin W$ and some $z \in B(q, r)$ were in $W$, then a polygonal path from $p$ to $z$ followed by the segment from $z$ to $q$ would put $q$ in $W$. So $B(q, r) \subseteq U \setminus W$.
 
 So $W$ is open and closed in $U$, and not empty. Since $U$ is connected, $W = U$ by @prop:mcon-two-values.
+:::
+
+::: lean thm:mcon-open-path-connected
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}

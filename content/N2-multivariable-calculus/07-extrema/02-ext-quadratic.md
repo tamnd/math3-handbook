@@ -52,6 +52,9 @@ Let $D < 0$. If $a \ne 0$, then $a Q(1, 0) = a^2 > 0$ and $a Q(-b, a) = 0 + D a^
 Let $D = 0$. If $a \ne 0$, then $aQ(h, k) = (ah + bk)^2 \ge 0$, so $Q$ has the sign of $a$ or is 0, and $Q(-b, a) = 0$. If $a = 0$, then $b = 0$, so $Q = ck^2$, which has one sign and is 0 at $(1, 0)$.
 :::
 
+::: lean prop:ext-two-by-two-forms
+:::
+
 The eigenvalues give the same result. By @thm:trace-det-eigenvalues, the two eigenvalues of $A$ have the product $D$ and the sum $a + c$, the trace. If $D > 0$, they have the same sign, which is the sign of the trace, and also of $a$. If $D < 0$, they have opposite signs.
 
 ::: example ex:ext-three-forms (Three forms and their level curves)

@@ -1,7 +1,7 @@
 ---
 title: Cực trị toàn cục trên tập compact
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "a443be14"
+source_hash: "3e90a3ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K \subseteq \mathbb{R}^n$ là tập compact khác rỗng, và cho $f \colon
 
 ::: proof
 Các giá trị đó tồn tại theo @thm:extreme-value-rn. Giả sử $f(\mathbf{q})$ là giá trị lớn nhất. Nếu $\mathbf{q}$ là một điểm trong của $K$ (@def:interior), có một quả cầu $B(\mathbf{q}, r) \subseteq K$. Trên quả cầu mở này, $f$ có cực đại địa phương tại $\mathbf{q}$, nên $\nabla f(\mathbf{q}) = \mathbf{0}$ theo @thm:fermat-rn. Nếu $\mathbf{q}$ không phải là điểm trong, mỗi quả cầu quanh $\mathbf{q}$ đều giao với phần bù của $K$, và nó chứa $\mathbf{q}$, một điểm của $K$. Vậy $\mathbf{q} \in \partial K$ (@def:boundary). Lập luận tương tự áp dụng cho giá trị nhỏ nhất.
+:::
+
+::: lean prop:ext-candidates
 :::
 
 Điều này cho một phương pháp gồm ba bước.

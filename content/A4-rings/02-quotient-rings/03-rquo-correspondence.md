@@ -18,6 +18,9 @@ Let $\varphi : R \to S$ be a ring homomorphism.
 2. The image of a subgroup is a subgroup. Let $s \in S$ and $b \in \varphi(I)$, say $b = \varphi(a)$ with $a \in I$. Since $\varphi$ is onto, $s = \varphi(r)$ for some $r$, and $sb = \varphi(ra) \in \varphi(I)$. In the same way $bs \in \varphi(I)$.
 :::
 
+::: lean prop:rquo-image-preimage
+:::
+
 Part 2 needs $\varphi$ onto. The inclusion $\mathbb{Z} \to \mathbb{Q}$ maps the ideal $2\mathbb{Z}$ to $2\mathbb{Z}$, which is not an ideal of $\mathbb{Q}$, since it does not contain $\tfrac12 \cdot 2 = 1$.
 
 ## The correspondence theorem
@@ -28,6 +31,9 @@ Let $I$ be an ideal of $R$, and let $\pi : R \to R/I$ be the quotient map. The r
 
 ::: proof
 By @thm:hom-correspondence for the additive groups, $J \mapsto \pi(J)$ is a bijection from the subgroups of $(R, +)$ that contain $I$ to the subgroups of $(R/I, +)$, with inverse $K \mapsto \pi^{-1}(K)$, and both maps keep inclusion. By @prop:rquo-image-preimage, $\pi$ maps ideals to ideals, since it is onto, and $\pi^{-1}$ maps ideals to ideals. So the bijection restricts to a bijection between the ideals.
+:::
+
+::: lean thm:rquo-correspondence
 :::
 
 ::: example ex:rquo-z12 (The ideals of $\mathbb{Z}/12$)
@@ -43,6 +49,9 @@ Left: the ideals $d\mathbb{Z}$ of $\mathbb{Z}$ that contain $12\mathbb{Z}$, with
 ::: proposition prop:rquo-third-isomorphism (Third isomorphism theorem for rings)
 Let $I \subseteq J$ be ideals of $R$. Then $J/I$ is an ideal of $R/I$, and
 $$ (R/I)/(J/I) \cong R/J, \qquad (a + I) + J/I \mapsto a + J . $$
+:::
+
+::: lean prop:rquo-third-isomorphism
 :::
 
 The proof is @exr:rquo-third-proof. Apply @prop:rquo-universal to the quotient map $R \to R/J$, and then @thm:rquo-first-isomorphism. For example, $(\mathbb{Z}/12)/(\bar 4) \cong \mathbb{Z}/4$: to reduce modulo 12 and then modulo 4 is to reduce modulo 4.
@@ -70,6 +79,9 @@ $$ S/(S \cap I) \cong (S + I)/I, \qquad s + S \cap I \mapsto s + I . $$
 The set $S + I$ contains 1 and is closed under differences. It is closed under products, since
 $$ (s + a)(s' + a') = ss' + (sa' + as' + aa') $$
 with $ss' \in S$ and the bracket in $I$. Let $\psi : S \to R/I$ be $\psi(s) = s + I$, the quotient map restricted to $S$. It is a ring homomorphism with kernel $S \cap I$, which is therefore an ideal of $S$. Its image is the set of classes $s + I$, and each class $(s + a) + I$ with $a \in I$ is one of them. So the image is $(S + I)/I$, and @thm:rquo-first-isomorphism gives the isomorphism.
+:::
+
+::: lean prop:rquo-second-isomorphism
 :::
 
 ::: example ex:rquo-second-z5 (A second look at $\mathbb{Z}[i]/(2 + i)$)

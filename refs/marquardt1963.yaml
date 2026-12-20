@@ -1,0 +1,12 @@
+key: marquardt1963
+type: article
+authors: [Donald W. Marquardt]
+title: An algorithm for least-squares estimation of nonlinear parameters
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 11
+number: 2
+year: 1963
+pages: 431-441
+doi: 10.1137/0111030
+open: false
+note: Rediscovers the damped Gauss-Newton step of Levenberg and gives a rule that changes the damping parameter from step to step.

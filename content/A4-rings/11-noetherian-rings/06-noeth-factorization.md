@@ -14,6 +14,9 @@ Let $R$ be a Noetherian domain. Every nonzero element of $R$ that is not a unit 
 Let $\mathcal{S}$ be the set of the principal ideals $(a)$ such that $a$ is a nonzero nonunit and not a product of irreducible elements. Suppose that $\mathcal{S}$ is not empty. By @thm:noeth-equivalent it has a maximal element $(a)$. Then $a$ is not irreducible, so $a = bc$ with $b$ and $c$ not units. Both are nonzero, and $(a) \subseteq (b)$. The inclusion is strict: if $(a) = (b)$, then $a$ and $b$ are associates by @prop:ufd-associates-ideal, and $c$ would be a unit. In the same way $(a) \subsetneq (c)$. By the maximality of $(a)$, the ideals $(b)$ and $(c)$ are not in $\mathcal{S}$. So $b$ and $c$ are products of irreducible elements, and so is $a = bc$. This contradicts $(a) \in \mathcal{S}$.
 :::
 
+::: lean prop:noeth-factorization-exists
+:::
+
 The proof is the proof of Chapter 4 in the language of maximal elements. It uses only principal ideals, so it works in every domain in which ascending chains of principal ideals stop.
 
 ## Noetherian and UFD are different conditions
@@ -41,6 +44,9 @@ Let $R$ be a Noetherian ring and $I \neq R$ an ideal. Then $I$ lies in a maximal
 
 ::: proof
 The set of the proper ideals that contain $I$ is not empty, since it contains $I$. By @thm:noeth-equivalent it has a maximal element $M$. An ideal $J$ with $M \subsetneq J \subsetneq R$ would be a larger member of the set. So $M$ is a maximal ideal.
+:::
+
+::: lean prop:noeth-maximal-ideal
 :::
 
 The proof of @thm:noeth-equivalent made a sequence of choices, by dependent choice. This is weaker than the axiom of choice, which Zorn's lemma needs.

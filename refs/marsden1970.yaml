@@ -1,0 +1,12 @@
+key: marsden1970
+type: article
+authors: [Martin J. Marsden]
+title: An identity for spline functions with applications to variation-diminishing spline approximation
+journal: Journal of Approximation Theory
+volume: 3
+number: 1
+year: 1970
+pages: 7-49
+doi: 10.1016/0021-9045(70)90058-4
+open: false
+note: Writes each power (x - y)^k as a combination of B-splines whose coefficients are products of the shifts t_j - y, and uses it for spline approximation that does not add sign changes.

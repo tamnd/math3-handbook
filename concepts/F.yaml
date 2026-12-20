@@ -4151,6 +4151,156 @@
   home: F6/08-monads/05-mnd-beck
   prerequisites: [monadic-functor, split-coequalizer, creates-limits]
   mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
+# F6 Chapter 9: Additive and abelian categories
+- id: zero-object
+  term:
+    en: zero object
+    vi: vật không
+  forms:
+    en: [zero objects]
+    vi: [các vật không]
+  home: F6/09-abelian-categories/01-abc-zero
+  prerequisites: [initial-object, terminal-object]
+  mathlib: CategoryTheory.Limits.HasZeroObject
+- id: zero-morphism
+  term:
+    en: zero morphism
+    vi: cấu xạ không
+  forms:
+    en: [zero morphisms, zero map]
+    vi: [các cấu xạ không]
+  home: F6/09-abelian-categories/01-abc-zero
+  prerequisites: [zero-object]
+  mathlib: CategoryTheory.Limits.HasZeroMorphisms
+- id: preadditive-category
+  term:
+    en: preadditive category
+    vi: phạm trù tiền cộng tính
+  forms:
+    en: [preadditive categories, preadditive]
+    vi: [các phạm trù tiền cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [category, abelian-group]
+  mathlib: CategoryTheory.Preadditive
+- id: biproduct
+  term:
+    en: biproduct
+    vi: song tích
+  forms:
+    en: [biproducts]
+    vi: [các song tích]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, categorical-product, coproduct]
+  mathlib: CategoryTheory.Limits.biprod
+- id: additive-category
+  term:
+    en: additive category
+    vi: phạm trù cộng tính
+  forms:
+    en: [additive categories]
+    vi: [các phạm trù cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, zero-object, biproduct]
+  mathlib: CategoryTheory.Limits.HasFiniteBiproducts
+- id: additive-functor
+  term:
+    en: additive functor
+    vi: hàm tử cộng tính
+  forms:
+    en: [additive functors]
+    vi: [các hàm tử cộng tính]
+  home: F6/09-abelian-categories/02-abc-additive
+  prerequisites: [preadditive-category, functor]
+  mathlib: CategoryTheory.Functor.Additive
+- id: categorical-kernel
+  term:
+    en: kernel of a morphism
+    vi: hạt nhân của cấu xạ
+  forms:
+    en: [kernels of morphisms]
+    vi: [các hạt nhân của cấu xạ]
+  home: F6/09-abelian-categories/03-abc-kernels
+  prerequisites: [zero-morphism, equalizer]
+  mathlib: CategoryTheory.Limits.kernel
+- id: cokernel
+  term:
+    en: cokernel
+    vi: đối hạt nhân
+  forms:
+    en: [cokernels]
+    vi: [các đối hạt nhân]
+  home: F6/09-abelian-categories/03-abc-kernels
+  prerequisites: [zero-morphism, coequalizer]
+  mathlib: CategoryTheory.Limits.cokernel
+- id: coimage
+  term:
+    en: coimage
+    vi: đối ảnh
+  forms:
+    en: [coimages]
+    vi: [các đối ảnh]
+  home: F6/09-abelian-categories/04-abc-abelian
+  prerequisites: [categorical-kernel, cokernel]
+  mathlib: CategoryTheory.Abelian.coimage
+- id: abelian-category
+  term:
+    en: abelian category
+    vi: phạm trù abel
+  forms:
+    en: [abelian categories]
+    vi: [các phạm trù abel]
+  home: F6/09-abelian-categories/04-abc-abelian
+  prerequisites: [additive-category, categorical-kernel, cokernel, monomorphism, epimorphism]
+  mathlib: CategoryTheory.Abelian
+- id: left-exact-functor
+  term:
+    en: left exact functor
+    vi: hàm tử khớp trái
+  forms:
+    en: [left exact functors, left exact]
+    vi: [các hàm tử khớp trái, khớp trái]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [additive-functor, abelian-category, exact-sequence]
+  mathlib: CategoryTheory.Limits.PreservesFiniteLimits
+- id: right-exact-functor
+  term:
+    en: right exact functor
+    vi: hàm tử khớp phải
+  forms:
+    en: [right exact functors, right exact]
+    vi: [các hàm tử khớp phải, khớp phải]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [additive-functor, abelian-category, exact-sequence]
+  mathlib: CategoryTheory.Limits.PreservesFiniteColimits
+- id: exact-functor
+  term:
+    en: exact functor
+    vi: hàm tử khớp
+  forms:
+    en: [exact functors]
+    vi: [các hàm tử khớp]
+  home: F6/09-abelian-categories/05-abc-exact
+  prerequisites: [left-exact-functor, right-exact-functor]
+  mathlib: CategoryTheory.Functor.PreservesHomology
+- id: diagram-chase
+  term:
+    en: diagram chase
+    vi: săn biểu đồ
+  forms:
+    en: [diagram chases, diagram chasing]
+    vi: [các phép săn biểu đồ]
+  home: F6/09-abelian-categories/06-abc-chase
+  prerequisites: [abelian-category, exact-sequence, commutative-diagram]
+- id: freyd-mitchell-theorem
+  term:
+    en: Freyd-Mitchell embedding theorem
+    vi: định lý nhúng Freyd-Mitchell
+  forms:
+    en: [Freyd-Mitchell theorem, embedding theorem]
+    vi: [định lý Freyd-Mitchell]
+  home: F6/09-abelian-categories/07-abc-embedding
+  prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
+  mathlib: CategoryTheory.Abelian.freyd_mitchell
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -4819,6 +4969,63 @@
     vi: [các họ quy nạp]
   home: F7/08-inductive-types/06-indt-families
   prerequisites: [inductive-type, dependent-function-type]
+- id: cumulative-universe
+  term:
+    en: cumulative universe
+    vi: vũ trụ tích lũy
+  forms:
+    en: [cumulative universes, cumulativity]
+    vi: [các vũ trụ tích lũy, tính tích lũy]
+  home: F7/10-universes/02-univ-hierarchy
+  prerequisites: [universe-of-types]
+- id: level-expression
+  term:
+    en: level expression
+    vi: biểu thức cấp
+  forms:
+    en: [level expressions]
+    vi: [các biểu thức cấp]
+  home: F7/10-universes/03-univ-levels
+  prerequisites: [universe-of-types]
+- id: universe-polymorphism
+  term:
+    en: universe polymorphism
+    vi: tính đa hình vũ trụ
+  forms:
+    en: [universe polymorphic]
+    vi: [đa hình vũ trụ]
+  home: F7/10-universes/03-univ-levels
+  prerequisites: [level-expression]
+- id: impredicative-universe
+  term:
+    en: impredicative universe
+    vi: vũ trụ phi vị từ
+  home: F7/10-universes/04-univ-prop
+  prerequisites: [universe-of-types, impredicative-encoding]
+- id: large-elimination
+  term:
+    en: large elimination
+    vi: phép khử lớn
+  home: F7/10-universes/04-univ-prop
+  prerequisites: [eliminator, inductive-type]
+- id: girard-paradox
+  term:
+    en: Girard's paradox
+    vi: nghịch lý Girard
+  home: F7/10-universes/05-univ-girard-paradox
+  prerequisites: [pure-type-system]
+- id: subsingleton-elimination
+  term:
+    en: subsingleton elimination
+    vi: phép khử đơn tử
+  home: F7/10-universes/06-univ-irrelevance
+  prerequisites: [large-elimination, proof-irrelevance]
+- id: definitional-proof-irrelevance
+  term:
+    en: definitional proof irrelevance
+    vi: tính không phân biệt chứng minh theo định nghĩa
+  home: F7/10-universes/06-univ-irrelevance
+  prerequisites: [proof-irrelevance]
 - id: pi-type
   term:
     en: Π-type
@@ -4913,6 +5120,78 @@
     en: [guard conditions]
   home: F7/09-inductive-constructions/04-cic-recursion
   prerequisites: [structural-recursion, recursor]
+- id: identity-type
+  term:
+    en: identity type
+    vi: kiểu đồng nhất
+  forms:
+    en: [identity types]
+    vi: [các kiểu đồng nhất]
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [inductive-family, definitional-equality]
+- id: path-induction
+  term:
+    en: path induction
+    vi: quy nạp đường
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [identity-type, eliminator]
+- id: transport-along-path
+  term:
+    en: transport along a path
+    vi: vận chuyển dọc một đường
+  home: F7/11-identity-types/03-idty-groupoid
+  prerequisites: [identity-type, path-induction]
+- id: uniqueness-of-identity-proofs
+  term:
+    en: uniqueness of identity proofs
+    vi: tính duy nhất của chứng minh đồng nhất
+  forms:
+    en: [UIP]
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, proof-irrelevance]
+- id: axiom-k
+  term:
+    en: axiom K
+    vi: tiên đề K
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, path-induction]
+- id: groupoid-model
+  term:
+    en: groupoid model
+    vi: mô hình grupoit
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, uniqueness-of-identity-proofs]
+- id: contractible-type
+  term:
+    en: contractible type
+    vi: kiểu co rút được
+  forms:
+    en: [contractible types]
+    vi: [các kiểu co rút được]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, sigma-type]
+- id: bi-invertible-map
+  term:
+    en: bi-invertible map
+    vi: ánh xạ khả nghịch hai phía
+  forms:
+    en: [bi-invertible maps, bi-invertible]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, function-extensionality]
+- id: univalence-axiom
+  term:
+    en: univalence axiom
+    vi: tiên đề đơn trị
+  forms:
+    en: [univalence]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [bi-invertible-map, identity-type]
+- id: homotopy-type-theory
+  term:
+    en: homotopy type theory
+    vi: lý thuyết kiểu đồng luân
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, univalence-axiom]
 - id: many-one-reduction
   term:
     en: many-one reduction
@@ -5161,3 +5440,116 @@
     vi: [hàm tính được theo giới hạn]
   home: F5/10-arithmetical-hierarchy/06-ahier-limit
   prerequisites: [decidable-set, indicator-function]
+- id: many-one-degree
+  term:
+    en: m-degree
+    vi: bậc m
+  forms:
+    en: [m-degrees, many-one degree, many-one degrees, m-equivalent]
+    vi: [các bậc m, tương đương m]
+  home: F5/11-turing-degrees/01-tdeg-m-degrees
+  prerequisites: [many-one-reduction]
+- id: productive-set
+  term:
+    en: productive
+    vi: sản sinh
+  forms:
+    en: [productive set, productive sets, productive function]
+    vi: [tập sản sinh, hàm sản sinh]
+  home: F5/11-turing-degrees/02-tdeg-creative
+  prerequisites: [computably-enumerable-set]
+- id: creative-set
+  term:
+    en: creative
+    vi: sáng tạo
+  forms:
+    en: [creative set, creative sets]
+    vi: [tập sáng tạo]
+  home: F5/11-turing-degrees/02-tdeg-creative
+  prerequisites: [productive-set, halting-set]
+- id: simple-set
+  term:
+    en: simple
+    vi: đơn
+  forms:
+    en: [simple set, simple sets]
+    vi: [tập đơn]
+  home: F5/11-turing-degrees/04-tdeg-simple
+  prerequisites: [computably-enumerable-set, creative-set]
+- id: turing-degree
+  term:
+    en: Turing degree
+    vi: bậc Turing
+  forms:
+    en: [Turing degrees, degree of unsolvability, c.e. degree, c.e. degrees]
+    vi: [các bậc Turing, bậc khả liệt kê]
+  home: F5/11-turing-degrees/05-tdeg-degrees
+  prerequisites: [turing-reducible, turing-jump]
+- id: priority-method
+  term:
+    en: priority method
+    vi: phương pháp ưu tiên
+  forms:
+    en: [priority construction, priority argument]
+    vi: [cách dựng ưu tiên]
+  home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
+  prerequisites: [turing-degree, computably-enumerable-set, use-principle]
+- id: finite-injury
+  term:
+    en: finite injury
+    vi: tổn thương hữu hạn
+  forms:
+    en: [finite-injury method, finite injury method]
+    vi: [phương pháp tổn thương hữu hạn]
+  home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
+  prerequisites: [priority-method]
+- id: kolmogorov-complexity
+  term:
+    en: Kolmogorov complexity
+    vi: độ phức tạp Kolmogorov
+  forms:
+    en: [plain complexity, descriptional complexity]
+    vi: [độ phức tạp mô tả]
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [universal-turing-machine, computable-function]
+- id: invariance-theorem
+  term:
+    en: invariance theorem
+    vi: định lý bất biến
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [kolmogorov-complexity]
+- id: incompressible-string
+  term:
+    en: incompressible string
+    vi: chuỗi không nén được
+  forms:
+    en: [incompressible strings, incompressible, $c$-incompressible]
+    vi: [không nén được]
+  home: F5/12-kolmogorov-complexity/02-kolm-incompressible
+  prerequisites: [kolmogorov-complexity]
+- id: prefix-free-machine
+  term:
+    en: prefix-free machine
+    vi: máy không tiền tố
+  forms:
+    en: [prefix-free machines, self-delimiting machine]
+    vi: [các máy không tiền tố]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-code, kolmogorov-complexity]
+- id: prefix-free-complexity
+  term:
+    en: prefix-free complexity
+    vi: độ phức tạp không tiền tố
+  forms:
+    en: [prefix complexity, self-delimiting complexity]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, invariance-theorem]
+- id: chaitin-omega
+  term:
+    en: Chaitin's $\Omega$
+    vi: số $\Omega$ của Chaitin
+  forms:
+    en: [halting probability, Chaitin's constant]
+    vi: [xác suất dừng]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]

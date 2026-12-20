@@ -1,0 +1,13 @@
+key: chaitin1975
+type: article
+authors: [Gregory J. Chaitin]
+last_names: [Chaitin]
+title: A theory of program size formally identical to information theory
+journal: Journal of the ACM
+volume: 22
+number: 3
+year: 1975
+pages: 329-340
+doi: 10.1145/321892.321894
+open: false
+note: Introduces the complexity of programs from a prefix-free set, the halting probability of a universal machine of this kind, and proves that its binary digits form a random sequence.

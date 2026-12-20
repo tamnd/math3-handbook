@@ -14,7 +14,7 @@ Các tập dữ liệu có lịch sử riêng của chúng. R. A. Fisher dùng c
 
 ## Đi tiếp từ đây
 
-Chương 2 khớp các mô hình tuyến tính cho các chiếc xe, với các cách mã hóa của @sec:dmx-variables. Chương 3 tính các thành phần chính của dữ liệu chuẩn hóa và chứng minh định lý Schoenberg cho thang đo đa chiều. Chương 5 phân lớp bằng khoảng cách Mahalanobis và bằng các láng giềng gần nhất, nơi @thm:dmx-distance-concentration quay trở lại. Chương 8 điền các giá trị mã lực bị thiếu bằng EM, và Chương 12 hoàn thiện một ma trận có nhiều lỗ hổng.
+Chương 2 khớp các mô hình tuyến tính cho các chiếc xe, với các cách mã hóa của @sec:dmx-variables. Chương 3 tính các thành phần chính của dữ liệu chuẩn hóa và chứng minh định lý Schoenberg cho phép co giãn đa chiều. Chương 5 phân lớp bằng khoảng cách Mahalanobis và bằng các láng giềng gần nhất, nơi @thm:dmx-distance-concentration quay trở lại. Chương 8 điền các giá trị mã lực bị thiếu bằng EM, và Chương 12 hoàn thiện một ma trận có nhiều lỗ hổng.
 
 ## Sách khác
 

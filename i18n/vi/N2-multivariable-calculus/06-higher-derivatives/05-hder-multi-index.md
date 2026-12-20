@@ -1,7 +1,7 @@
 ---
 title: Công thức Taylor cấp cao
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "dfa91df5"
+source_hash: "9e417538"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với các cấp trên hai, các tổng theo các chỉ số $i_1, \dots, i_m$ t
 Một **đa chỉ số** độ dài $n$ là một dãy $\alpha = (\alpha_1, \dots, \alpha_n)$ các số nguyên $\alpha_i \ge 0$. Cấp của nó là $|\alpha| = \alpha_1 + \dots + \alpha_n$, và giai thừa của nó là $\alpha! = \alpha_1! \cdots \alpha_n!$. Với $\mathbf{h} \in \mathbb{R}^n$ ta viết $\mathbf{h}^\alpha = h_1^{\alpha_1} \cdots h_n^{\alpha_n}$. Với một hàm $f$ thuộc lớp $C^{|\alpha|}$ ta viết
 $$ \partial^\alpha f = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n} f , $$
 là đạo hàm riêng với $\alpha_i$ lần lấy đạo hàm theo $x_i$ với mỗi $i$, theo thứ tự bất kỳ.
+:::
+
+::: lean def:multi-index
 :::
 
 Chẳng hạn, với hai biến, đa chỉ số $\alpha = (1, 2)$ có cấp $3$ và giai thừa $1! \, 2! = 2$, và $\mathbf{h}^\alpha = h k^2$ và $\partial^\alpha f = f_{xyy}$ với $\mathbf{h} = (h, k)$. Đa chỉ số $(0, 0)$ cho $\partial^{(0,0)} f = f$. @fig:hder-multi-index-grid vẽ các đa chỉ số cấp không quá 3 với hai biến.

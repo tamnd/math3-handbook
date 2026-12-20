@@ -19,9 +19,10 @@ def tikz() -> str:
     K = [0, 1, 2, 3, 4]
     r2 = [["k"] + [num(k) for k in K], ["k - 2"] + [num(k - 2) for k in K], ["x"] + [solve(k - 2, k - 2) for k in K]]
     assert solve(0, 6) == "{none}" and solve(0, 0) == "{every}"
-    out = table(0, 0, r1, [1.0] + [0.95] * len(A), mark={(0, 4), (1, 4)})
+    # the special columns are wider, so that the words (also in vi, "không có" and "mọi số") fit in the frame
+    out = table(0, 0, r1, [1.0] + [1.55 if a == 0 else 0.95 for a in A], mark={(0, 4), (1, 4)})
     out += text(0, 0.35, "$ax = 6$", anchor="west")
     y = -1.9
-    out += table(0, y, r2, [1.0] + [0.95] * len(K), mark={(0, 3), (1, 3), (2, 3)})
+    out += table(0, y, r2, [1.0] + [1.55 if k == 2 else 0.95 for k in K], mark={(0, 3), (1, 3), (2, 3)})
     out += text(0, y + 0.35, "$(k - 2)x = k - 2$", anchor="west")
     return out

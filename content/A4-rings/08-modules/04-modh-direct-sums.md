@@ -8,6 +8,9 @@ title: Direct sums and products
 Let $M_1, \dots, M_k$ be $R$-modules. Their **direct sum of modules** $M_1 \oplus \dots \oplus M_k$ is the set of the tuples $(m_1, \dots, m_k)$ with $m_i \in M_i$, with the sum and the product by scalars entry by entry.
 :::
 
+::: lean def:modh-direct-sum
+:::
+
 The axioms hold entry by entry. The module $R^n$ is the direct sum of $n$ copies of $R$. For two modules the maps
 $$ \iota_1(m) = (m, 0), \quad \iota_2(n) = (0, n), \quad p_1(m, n) = m, \quad p_2(m, n) = n $$
 are homomorphisms, with $p_1 \iota_1 = \mathrm{id}$, $p_2 \iota_2 = \mathrm{id}$ and $\iota_1 p_1 + \iota_2 p_2 = \mathrm{id}$.
@@ -24,6 +27,9 @@ Let $N$ and $K$ be submodules of $M$ with $N + K = M$ and $N \cap K = 0$. Then $
 
 ::: proof
 The map $\alpha$ is a homomorphism, and it is onto since $N + K = M$. If $\alpha(n, k) = 0$, then $n = -k$ lies in $N \cap K = 0$, so $n = k = 0$. So $\alpha$ is injective (@prop:modh-kernel-image). The last sentence restates that $\alpha$ is a bijection.
+:::
+
+::: lean prop:modh-internal
 :::
 
 When $N + K = M$ and $N \cap K = 0$ we write $M = N \oplus K$, and call it an internal direct sum. Then $K$ is a *complement* of $N$, and $N$ is a *direct summand* of $M$.
@@ -53,6 +59,9 @@ A submodule $N$ of $M$ is a direct summand of $M$ exactly when there is a homomo
 
 ::: proof
 If $M = N \oplus K$, write $m = n + k$ and put $p(m) = n$. This is well defined by @prop:modh-internal, it is a homomorphism, and $p(n) = n$ for $n \in N$. Conversely, let $p$ be given, and put $K = \ker p$. Each $m$ is $p(m) + (m - p(m))$, with $p(m) \in N$ and $p(m - p(m)) = p(m) - p(m) = 0$. So $N + K = M$. If $n \in N \cap K$, then $n = p(n) = 0$. So $M = N \oplus K$.
+:::
+
+::: lean prop:modh-summand
 :::
 
 A direct sum is also fixed by its maps in and out. A homomorphism $M \oplus N \to P$ is a pair of homomorphisms $M \to P$ and $N \to P$, and a homomorphism $P \to M \oplus N$ is a pair $P \to M$ and $P \to N$. In symbols,

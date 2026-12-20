@@ -8,6 +8,9 @@ An open cover of a space $K$ is a family of open sets whose union is $K$. Their 
 A family $(F_i)_{i \in I}$ of sets has the **finite intersection property** when each finite subfamily has a nonempty intersection: $F_{i_1} \cap \dots \cap F_{i_n} \ne \emptyset$ for all $i_1, \dots, i_n \in I$.
 :::
 
+::: lean def:cpt-fip
+:::
+
 The closed sets $[n, \infty)$ of $\mathbb{R}$, with $n \ge 1$, have the finite intersection property, since a finite intersection of them is the one with the largest $n$. Their intersection is empty. In $(0, 1]$ the closed sets $(0, 1/n]$ behave in the same way. Both spaces fail to be compact, and the next proposition says that this is the reason.
 
 ::: proposition prop:cpt-fip (Compactness by closed sets)
@@ -20,6 +23,9 @@ Let $K$ be compact, and let $(F_i)$ be a family of closed sets of $K$ with the f
 Conversely, let $(U_i)$ be an open cover of $K$ without a finite subcover. The sets $F_i = K \setminus U_i$ are closed. A finite intersection $F_{i_1} \cap \dots \cap F_{i_n}$ is the complement of $U_{i_1} \cup \dots \cup U_{i_n}$, which is not all of $K$, so it is nonempty. But $\bigcap_i F_i = K \setminus \bigcup_i U_i$ is empty. So the condition fails.
 :::
 
+::: lean prop:cpt-fip
+:::
+
 A nested sequence of nonempty sets has the finite intersection property, since a finite intersection of them is the smallest one among them. This gives the compact form of nested intervals.
 
 ::: corollary cor:cpt-nested-compact (Nested compact sets)
@@ -28,6 +34,9 @@ Let $K_1 \supseteq K_2 \supseteq K_3 \supseteq \cdots$ be nonempty compact sets 
 
 ::: proof
 Each $K_n$ is closed in $X$ by @prop:cpt-closed-bounded, so it is a closed set of the compact space $K_1$. The sets are nested and nonempty, so they have the finite intersection property. By @prop:cpt-fip, applied to the space $K_1$, their intersection is nonempty. The intersection is closed and lies in $K_1$, so it is compact by @prop:cpt-closed-subset.
+:::
+
+::: lean cor:cpt-nested-compact
 :::
 
 Compare this with Cantor's intersection theorem (@thm:cmpl-cantor-intersection). That theorem needs a complete space and diameters that tend to $0$, and it gives exactly one common point. Here compactness of the sets replaces both conditions, and the intersection can be large, as in @fig:cpt-fip. For closed bounded intervals $K_n = [a_n, b_n]$ the corollary gives the nested interval property of N1 (@prop:reals-nested-intervals) in full, without a condition on the lengths.
@@ -46,6 +55,9 @@ If $X$ and $Y$ are compact metric spaces, then $X \times Y$ is compact for each 
 
 ::: proof
 We show that $X \times Y$ is sequentially compact, and use @thm:cpt-sequential-equivalence. Let $(x_n, y_n)$ be a sequence in $X \times Y$. Since $X$ is sequentially compact, a subsequence $(x_{n_k})$ converges in $X$. Since $Y$ is sequentially compact, the sequence $(y_{n_k})$ has a subsequence $(y_{n_{k_j}})$ that converges in $Y$. The sequence $(x_{n_{k_j}})$ is a subsequence of a convergent sequence, so it still converges. So $(x_{n_{k_j}}, y_{n_{k_j}})$ converges in $X \times Y$.
+:::
+
+::: lean prop:cpt-product-two
 :::
 
 By induction, a product of finitely many compact spaces is compact. This gives a third proof that the cubes $[-R, R]^m$ of $\mathbb{R}^m$ are compact, as products of $m$ compact intervals.

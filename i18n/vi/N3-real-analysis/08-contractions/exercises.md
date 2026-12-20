@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/08-contractions/exercises.md
-source_hash: "d6af5587"
+source_hash: "09c49c61"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Phát biểu các sự kiện sau trong Lean 4 với Mathlib. Mathlib viết `Co
 2. Cận tiên nghiệm @eq:cmap-apriori.
 3. Với một ánh xạ $g$ của $[0, 1]$ vào chính nó có các giá trị $\cos x$, giả sử có một chứng minh của `ContractingWith K g`, và suy ra rằng $\cos p = p$ với đúng một $p \in [0, 1]$.
 4. Trong một vành định chuẩn đầy đủ, $(1 - x) \sum_k x^k = 1$ khi $\lVert x \rVert < 1$.
+:::
+
+::: lean exr:cmap-lean
 :::
 
 ::: exercise exr:cmap-power-contraction {level=3}

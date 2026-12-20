@@ -12,6 +12,9 @@ $$ \overline{f} = \overline{a_n} x^n + \dots + \overline{a_1} x + \overline{a_0}
 where $\overline{a}$ is the class of the integer $a$ modulo $p$.
 :::
 
+::: lean def:irrt-reduction
+:::
+
 The sum and the product of two polynomials are computed from sums and products of their coefficients. The map $a \mapsto \overline{a}$ from $\mathbb{Z}$ to $\mathbb{F}_p$ is a ring homomorphism, so
 $$ \overline{f + g} = \overline{f} + \overline{g} , \qquad \overline{fg} = \overline{f} \, \overline{g} , \qquad \overline{1} = 1 . $$
 So $f \mapsto \overline{f}$ is a ring homomorphism from $\mathbb{Z}[x]$ onto $\mathbb{F}_p[x]$. Its kernel is the ideal $p\mathbb{Z}[x]$ of the polynomials whose coefficients are all divisible by $p$. The degree can only fall: $\deg \overline{f} \leq \deg f$, with equality exactly when $p$ does not divide the leading coefficient $a_n$.
@@ -28,6 +31,9 @@ Let $f \in \mathbb{Z}[x]$ be primitive of degree $n \geq 1$, and let $p$ be a pr
 Suppose $f = gh$ in $\mathbb{Z}[x]$, where neither $g$ nor $h$ is a unit. If $g$ were a constant $c$, then $c$ would divide every coefficient of $f$, so $c = \pm 1$ since $f$ is primitive, and $g$ would be a unit. So $\deg g \geq 1$, and in the same way $\deg h \geq 1$.
 
 The leading coefficient $a_n$ of $f$ is the product of the leading coefficients of $g$ and $h$. Since $p \nmid a_n$, the prime $p$ divides neither of them. So $\deg \overline{g} = \deg g \geq 1$ and $\deg \overline{h} = \deg h \geq 1$. Reduction is a homomorphism, so $\overline{f} = \overline{g} \, \overline{h}$ is a product of two polynomials of smaller degree. This contradicts the irreducibility of $\overline{f}$. So $f$ is irreducible in $\mathbb{Z}[x]$, and by @prop:pring-irreducible-over-fraction-field it is irreducible in $\mathbb{Q}[x]$ too.
+:::
+
+::: lean thm:irrt-mod-p
 :::
 
 The hypothesis on the leading coefficient is needed.

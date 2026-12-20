@@ -1,7 +1,7 @@
 ---
 title: Các chuẩn khác
 source: content/N2-multivariable-calculus/01-rn/03-rn-other-norms.md
-source_hash: "da9aee25"
+source_hash: "5b93c6fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Mỗi tọa độ của $\mathbf{x}_k$ nằm trong $[-1, 1]$ theo @eq:rn-coordin
 Theo bất đẳng thức tam giác đảo của @exr:rn-reverse-triangle, $\big| \lVert \mathbf{x}_{k_j} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$, nên $\lVert \mathbf{a} \rVert = 1$. Theo quy tắc 3 và chặn trên,
 $$ \nu(\mathbf{a}) \le \nu(\mathbf{x}_{k_j}) + \nu(\mathbf{a} - \mathbf{x}_{k_j}) < \frac{1}{k_j} + C \lVert \mathbf{a} - \mathbf{x}_{k_j} \rVert . $$
 Vế phải dần tới 0, nên $\nu(\mathbf{a}) = 0$ và $\mathbf{a} = \mathbf{0}$ theo quy tắc 1. Điều này mâu thuẫn với $\lVert \mathbf{a} \rVert = 1$.
+:::
+
+::: lean thm:norms-equivalent
 :::
 
 Bước với các dãy con là định lý Bolzano-Weierstrass trong $\mathbb{R}^n$, mà Chương 2 chứng minh đầy đủ (@thm:bolzano-weierstrass-rn). @exr:rn-norms-compact cho một chứng minh thứ hai của chặn dưới, bằng định lý giá trị cực trị của Chương 2.

@@ -69,7 +69,8 @@ def butterfly(c):
             c.segment((x0, Y_(bot)), (x1, Y_(top)), color=col, width=style.CTRL)
             c.point((x0, Y_(bot)), color=col, r=1.3)
             c.point((x0, Y_(top)), color=col, r=1.3)
-            c.label((x0, Y_(bot)), r"\omega_{%d}^{%d}" % (m, k), pos="below right", size="tiny", gap=1.5,
+            c.label((x0, Y_(bot)), r"\omega_{%d}^{%d}" % (m, k),
+                    pos="below left" if s == 2 else "below right", size="tiny", gap=1.5,
                     color=col)
         c.label(((x0 + x1) / 2, Y_(0) + 0.15), r"m = %d" % (2 ** (s + 1)), pos="above", size="footnotesize",
                 gap=2)

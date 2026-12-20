@@ -1,0 +1,9 @@
+key: bass1968
+type: book
+authors: [Hyman Bass]
+title: Algebraic K-Theory
+publisher: W. A. Benjamin
+address: New York
+year: 1968
+open: false
+note: A book on the groups K_0 and K_1 of rings. Chapter II gives the Morita theorems in the form with progenerators and pairs of bimodules, which later books follow.

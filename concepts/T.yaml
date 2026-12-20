@@ -1296,3 +1296,69 @@
     en: [curves of genus one, genus-one curve, genus-one curves]
   home: T4/08-complex-tori/07-ctor-link-g3
   prerequisites: [elliptic-curve-field, torus]
+
+# T4 Elliptic Curves, Chapter 9
+- id: isogeny
+  term:
+    en: isogeny
+    vi: đẳng giống
+  forms:
+    en: [isogenies, isogenous, isogenous curves]
+  home: T4/09-isogenies/01-isog-isogenies
+  prerequisites: [elliptic-curve-field, group-law-elliptic]
+- id: multiplication-by-n
+  term:
+    en: multiplication-by-n map
+    vi: ánh xạ nhân với n
+  forms:
+    en: [multiplication-by-n maps, multiplication by n]
+  home: T4/09-isogenies/01-isog-isogenies
+  prerequisites: [isogeny]
+- id: isogeny-degree
+  term:
+    en: degree of an isogeny
+    vi: bậc của một đẳng giống
+  forms:
+    en: [degrees of isogenies, separable isogeny, inseparable isogeny]
+  home: T4/09-isogenies/02-isog-degree
+  prerequisites: [isogeny]
+- id: velu-formulas
+  term:
+    en: Vélu's formulas
+    vi: công thức Vélu
+  forms:
+    en: [Velu's formulas, Vélu formulas]
+  home: T4/09-isogenies/03-isog-velu
+  prerequisites: [isogeny, isogeny-degree]
+- id: dual-isogeny
+  term:
+    en: dual isogeny
+    vi: đẳng giống đối ngẫu
+  forms:
+    en: [dual isogenies, dual of an isogeny]
+  home: T4/09-isogenies/04-isog-dual
+  prerequisites: [isogeny-degree, multiplication-by-n]
+- id: curve-endomorphism-ring
+  term:
+    en: endomorphism ring of an elliptic curve
+    vi: vành tự đồng cấu của một đường cong eliptic
+  forms:
+    en: [endomorphism rings of elliptic curves]
+  home: T4/09-isogenies/05-isog-endomorphisms
+  prerequisites: [dual-isogeny, frobenius-endomorphism]
+- id: weil-pairing
+  term:
+    en: Weil pairing
+    vi: cặp ghép Weil
+  forms:
+    en: [Weil pairings]
+  home: T4/09-isogenies/06-isog-weil
+  prerequisites: [torsion-point, dual-isogeny]
+- id: tate-module
+  term:
+    en: Tate module
+    vi: môđun Tate
+  forms:
+    en: [Tate modules]
+  home: T4/09-isogenies/06-isog-weil
+  prerequisites: [torsion-point, inverse-limit, weil-pairing]

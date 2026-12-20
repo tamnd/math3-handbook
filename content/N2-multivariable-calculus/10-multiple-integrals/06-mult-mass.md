@@ -16,6 +16,9 @@ $$ \bar x_i = \frac{1}{m} \int_D x_i \, \rho(\mathbf{x}) \, d\mathbf{x} , \qquad
 When $\rho$ is constant, $\bar{\mathbf{x}}$ does not depend on $\rho$, and it is the centroid of $D$.
 :::
 
+::: lean def:centre-of-mass
+:::
+
 The definition says that $\int_D (x_i - \bar x_i) \rho(\mathbf{x}) \, d\mathbf{x} = 0$ for each $i$: the plate balances on each line through $\bar{\mathbf{x}}$ that is parallel to an axis. The integral $\int_D x_i \rho$ is the moment of the plate about the plane $x_i = 0$. A centroid is an average: $\bar x_i$ is the average value $\frac{1}{v(D)} \int_D x_i$ of the coordinate $x_i$ over $D$.
 
 Symmetry saves work. Suppose that $D$ and $\rho$ do not change under the reflection $x_1 \mapsto -x_1$. Then the contributions of $\mathbf{x}$ and of its mirror point to $\int_D x_1 \rho$ cancel, so $\bar x_1 = 0$. For a region of the second type, this is the fact that the integral of an odd function over $[-q, q]$ is 0, applied to the inner integral.

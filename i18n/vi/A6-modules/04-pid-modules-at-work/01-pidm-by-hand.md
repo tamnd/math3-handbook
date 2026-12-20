@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Smith bằng tay
 source: content/A6-modules/04-pid-modules-at-work/01-pidm-by-hand.md
-source_hash: "95d931b4"
+source_hash: "ad448220"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $R$ là một miền iđêan chính. Theo @thm:snf-smith, mọi ma trận $A
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 trong đó $r$ là hạng của $D$. Một hạng tử $R/(d_i)$ với $d_i$ khả nghịch thì bằng $0$.
 
-Mục này chạy thuật toán bằng tay trên năm ma trận. Ta dùng các phép biến đổi sơ cấp của A4, chúng cho một ma trận tương đương với ma trận ban đầu theo nghĩa của @def:snf-equivalent: đổi chỗ hai hàng hoặc hai cột, cộng một bội của một hàng (hoặc cột) vào một hàng (hoặc cột) khác, và nhân một hàng hoặc một cột với một phần tử khả nghịch. Ta viết $R_i$ cho hàng $i$ và $C_j$ cho cột $j$, nên $R_2 - 4R_1$ nghĩa là “trừ $4$ lần hàng $1$ khỏi hàng $2$”. Tích của các phép biến đổi hàng, áp dụng lên $I_n$ theo cùng thứ tự, là $P$, và tích của các phép biến đổi cột, áp dụng lên $I_k$, là $Q$. Hãy giữ hai danh sách này riêng rẽ, vì phép biến đổi hàng và phép biến đổi cột tác động ở hai phía khác nhau.
+Mục này chạy thuật toán bằng tay trên năm ma trận. Ta dùng các phép biến đổi sơ cấp của A4, chúng cho một ma trận tương đương với ma trận ban đầu theo nghĩa của @def:snf-equivalent: đổi chỗ hai hàng hoặc hai cột, cộng một bội của một hàng (hoặc cột) vào một hàng (hoặc cột) khác, và nhân một hàng hoặc một cột với một phần tử khả nghịch. Ta viết $R_i$ cho hàng $i$ và $C_j$ cho cột $j$, nên $R_2 - 4R_1$ nghĩa là “trừ $4$ lần hàng $1$ khỏi hàng $2$”. Tích của các phép biến đổi hàng, áp dụng lên $I_n$ theo cùng thứ tự, là $P$, và tích của các phép biến đổi cột, áp dụng lên $I_k$, là $Q$.
 
 Để kiểm tra một kết quả, hãy dùng @prop:snf-minors. Cho $\Delta_j(A)$ là một ước chung lớn nhất của các định thức con cỡ $j \times j$ của $A$. Khi đó $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, nên $d_1 \sim \Delta_1$ và $d_j \sim \Delta_j / \Delta_{j-1}$ chừng nào $\Delta_{j-1} \neq 0$. @fig:pidm-opening cho thấy lần chạy đầu tiên, trên ma trận của @ex:pidm-diag-246.
 
@@ -26,7 +26,7 @@ $$ P = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 1 \\ 0 & -3 & 2 \end{pmatrix}, \qqu
 Các định thức con khớp với kết quả: $\Delta_1 = 2$, các định thức con cỡ $2 \times 2$ là $8$, $12$ và $24$ với ước chung lớn nhất $4 = 2 \cdot 2$, và $\Delta_3 = 48 = 2 \cdot 2 \cdot 12$. Vậy $\mathbb{Z}/2 \oplus \mathbb{Z}/4 \oplus \mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12$.
 :::
 
-Phép biến đổi $C_2 + C_3$ đưa $4$ và $6$ vào cùng một cột, để thuật toán Euclid có thể làm việc trên chúng. Một ma trận đường chéo như $\operatorname{diag}(2, 3)$, có các phần tử không xếp được thành một chuỗi chia hết bằng các phép đổi chỗ và đổi dấu, luôn cần một phép biến đổi như vậy, vì không có phần tử khác không nào khác nằm cùng hàng hoặc cùng cột với một phần tử trên đường chéo.
+Phép biến đổi $C_2 + C_3$ đưa $4$ và $6$ vào cùng một cột, để thuật toán Euclid có thể làm việc trên chúng.
 
 ::: example ex:pidm-unimodular-block (Một ma trận có một phần tử khả nghịch)
 Cho $A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$. Phần tử $1$ ở góc làm sạch hàng và cột của nó: $R_2 - 4R_1$, $R_3 - 7R_1$, $C_2 - 2C_1$, $C_3 - 3C_1$. Phần còn lại là khối $\begin{pmatrix} -3 & -6 \\ -6 & -11 \end{pmatrix}$, và $R_3 - 2R_2$ biến hàng thứ hai của khối thành $(0, 1)$. Đổi chỗ $R_2$ và $R_3$, đổi chỗ $C_2$ và $C_3$, làm sạch bằng $R_3 + 6R_2$, và đổi dấu $R_3$:

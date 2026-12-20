@@ -1,13 +1,16 @@
 ---
 title: Không gian đầy đủ
 source: content/N3-real-analysis/03-complete-spaces/02-cmpl-complete.md
-source_hash: "46be9b2a"
+source_hash: "cb6f34f9"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:cmpl-complete (Không gian mêtric đầy đủ)
 Một không gian mêtric $X$ là một **không gian mêtric đầy đủ**, hay là **đầy đủ**, khi mỗi dãy Cauchy trong $X$ hội tụ về một điểm của $X$.
+:::
+
+::: lean def:cmpl-complete
 :::
 
 Cụm từ “của $X$” là quan trọng. Dãy các xấp xỉ thập phân của $\sqrt 2$ hội tụ trong $\mathbb{R}$, nhưng nó không có giới hạn trong $\mathbb{Q}$, nên $\mathbb{Q}$ không đầy đủ. Theo @prop:cmpl-cauchy-bounded, một không gian là đầy đủ khi và chỉ khi các dãy Cauchy của nó cũng chính là các dãy hội tụ của nó.
@@ -20,6 +23,9 @@ Không gian $\mathbb{R}^m$ là đầy đủ với mỗi mêtric $d_1$, $d_2$ và
 
 ::: proof
 Ba mêtric có cùng các dãy Cauchy và cùng các dãy hội tụ, nên chỉ cần xét $d_\infty$. Cho $(x_n)$ là một dãy Cauchy đối với $d_\infty$, với các tọa độ $x_n = (x_{n,1}, \dots, x_{n,m})$. Với mỗi $k$ ta có $|x_{n,k} - x_{l,k}| \le d_\infty(x_n, x_l)$, nên các tọa độ thứ $k$ tạo thành một dãy Cauchy các số thực. Theo tiêu chuẩn Cauchy, nó có một giới hạn $y_k$. Đặt $y = (y_1, \dots, y_m)$. Cho $\varepsilon > 0$, với mỗi $k$ có một $N_k$ với $|x_{n,k} - y_k| < \varepsilon$ với $n \ge N_k$. Với $n \ge \max(N_1, \dots, N_m)$ ta được $d_\infty(x_n, y) < \varepsilon$. Vậy $x_n \to y$.
+:::
+
+::: lean prop:cmpl-rm-complete
 :::
 
 Phép lấy cực đại trên hữu hạn tọa độ là bước không còn đúng với các dãy, và @sec:cmpl-function-spaces xét các không gian dãy và không gian hàm bằng một lập luận khác.
@@ -41,6 +47,9 @@ Vậy một tập con của một không gian đầy đủ là đầy đủ khi 
 Với phần 1, cho $y_n \in Y$ và $y_n \to x$ trong $X$. Theo @prop:cmpl-cauchy-bounded, dãy $(y_n)$ là một dãy Cauchy. Các khoảng cách trong $Y$ là các khoảng cách trong $X$, nên nó là một dãy Cauchy của $Y$, và nó có một giới hạn $y \in Y$. Khi đó nó cũng hội tụ về $y$ trong $X$, và giới hạn trong $X$ là duy nhất, nên $x = y \in Y$. Theo @thm:mtop-closed-sequential, $Y$ đóng.
 
 Với phần 2, cho $(y_n)$ là một dãy Cauchy của $Y$. Nó là một dãy Cauchy của $X$, nên nó có một giới hạn $x$ trong $X$. Vì $Y$ đóng, @thm:mtop-closed-sequential cho $x \in Y$. Vậy $(y_n)$ hội tụ trong $Y$.
+:::
+
+::: lean thm:cmpl-closed-subspace
 :::
 
 Phần 1 đúng trong mỗi không gian mêtric $X$, đầy đủ hay không. Nó nói rằng một không gian đầy đủ là đóng trong mỗi không gian chứa nó với cùng các khoảng cách. Phần 2 cho ta nhiều không gian đầy đủ cùng một lúc.

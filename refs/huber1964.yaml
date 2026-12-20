@@ -1,0 +1,12 @@
+key: huber1964
+type: article
+authors: [Peter J. Huber]
+title: Robust Estimation of a Location Parameter
+journal: The Annals of Mathematical Statistics
+volume: 35
+number: 1
+year: 1964
+pages: 73-101
+doi: 10.1214/aoms/1177703732
+open: true
+note: Defines M-estimators of location and the loss that is quadratic near 0 and linear beyond a cut-off, and shows that it minimizes the largest asymptotic variance over a neighbourhood of the normal law.

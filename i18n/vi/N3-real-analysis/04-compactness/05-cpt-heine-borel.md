@@ -1,7 +1,7 @@
 ---
 title: Các tập compact của R^m và của các không gian dãy
 source: content/N3-real-analysis/04-compactness/05-cpt-heine-borel.md
-source_hash: "7e201c7b"
+source_hash: "72c445cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một tập con của $\mathbb{R}^m$, với một mêtric bất kỳ trong các 
 
 ::: proof
 Một tập compact là đóng và bị chặn theo @prop:cpt-closed-bounded. Ngược lại, cho $K$ đóng và bị chặn. Không gian $\mathbb{R}^m$ là đầy đủ (@prop:cmpl-rm-complete), nên $K$ đầy đủ theo @thm:cmpl-closed-subspace. Nó hoàn toàn bị chặn theo @prop:cpt-rm-totally-bounded. Theo @thm:cpt-sequential-equivalence, nó compact.
+:::
+
+::: lean thm:cpt-heine-borel
 :::
 
 Chứng minh này đi qua các dãy, vì định lý chính làm vậy. Các chứng minh ban đầu chỉ làm việc với phủ, bằng cách chia đôi. Đây là một chứng minh như vậy. Nó không dùng dãy, trừ bên trong định lý giao Cantor.
@@ -56,6 +59,9 @@ Các tập compact trong $\ell^2$ tồn tại, nhưng chúng phải mỏng ở x
 **Khối lập phương Hilbert** là tập
 $$ H = \{ x \in \ell^2 : 0 \le x_n \le 1/n \text{ với mỗi } n \ge 1 \} $$
 với mêtric $d_2$ của $\ell^2$.
+:::
+
+::: lean def:cpt-hilbert-cube
 :::
 
 Mỗi dãy với $0 \le x_n \le 1/n$ nằm trong $\ell^2$, vì $\sum 1/n^2$ hội tụ. Vậy $H$ là tích của các khoảng $[0, 1/n]$, đặt bên trong $\ell^2$ (@fig:cpt-hilbert-cube).

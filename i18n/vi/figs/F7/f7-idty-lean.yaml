@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-idty-lean.py in Vietnamese.
+'UIP and axiom K by definition': 'UIP và tiên đề K theo định nghĩa'
+'many terms': 'nhiều hạng tử'
+'univalence': 'tính đơn trị'
+'$\mathrm{rf\mkern1mu l}$': '$\mathrm{rf\mkern1mu l}$'
+'$\mathrm{id}$': '$\mathrm{id}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{Bool} = \mathrm{Bool}$': '$\mathrm{Bool} = \mathrm{Bool}$'
+'$\mathrm{Bool} \simeq \mathrm{Bool}$': '$\mathrm{Bool} \simeq \mathrm{Bool}$'
+'$\mathrm{Prop}$': '$\mathrm{Prop}$'
+'$\mathrm{Type}\,u$': '$\mathrm{Type}\,u$'

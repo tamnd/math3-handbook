@@ -8,7 +8,7 @@ An abelian group is often given by generators and relations. Take generators $e_
 $$ 2e_1 + 2e_2 = 0, \qquad -2e_1 + 4e_2 = 0 . $$
 Write each relation as a column of coefficients. The group is $G = \mathbb{Z}^2 / A\mathbb{Z}^2$ with
 $$ A = \begin{pmatrix} 2 & -2 \\ 2 & 4 \end{pmatrix} , $$
-since the elements $a_1e_1 + a_2e_2$ that the relations force to be $0$ are the integer combinations of the columns. Here $\Delta_1 = 2$ and $\Delta_2 = \det A = 12$, so the Smith normal form is $\operatorname{diag}(2, 6)$ and $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations draws the lattice $A\mathbb{Z}^2$ inside $\mathbb{Z}^2$. Its basis cell has area $|\det A| = 12$, and it holds $12$ points of $\mathbb{Z}^2$, one for each element of $G$.
+since the elements $a_1e_1 + a_2e_2$ that the relations force to be $0$ are the integer combinations of the columns. Here $\Delta_1 = 2$ and $\Delta_2 = \det A = 12$, so the Smith normal form is $\operatorname{diag}(2, 6)$ and $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations draws the lattice $A\mathbb{Z}^2$ inside $\mathbb{Z}^2$.
 
 ::: figure fig:pidm-relations {fig=a6-pidm-relations width=0.9}
 Left: the lattice $\mathbb{Z}^2$, with the points of $A\mathbb{Z}^2$ spanned by the relations $(2, 2)$ and $(-2, 4)$ marked. The cell spanned by the two relations is tinted, and its $12$ points, counted with one corner, are the elements of $G = \mathbb{Z}^2 / A\mathbb{Z}^2$. Right: the same $12$ elements as a grid of $2 \times 6$ cells, the group $\mathbb{Z}/2 \oplus \mathbb{Z}/6$ that the Smith normal form gives.
@@ -20,7 +20,7 @@ The steps for any finitely generated abelian group are these.
 2. Find the Smith normal form $\operatorname{diag}(d_1, \dots, d_r, 0, \dots)$ of $A$, with $d_i > 0$.
 3. Read off $G \cong \mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_r \oplus \mathbb{Z}^{n - r}$ by @eq:pidm-presented, and drop the summands with $d_i = 1$.
 
-The remaining $d_i$ are the invariant factors of @cor:snf-abelian-groups, and $n - r$ is the rank. For the three matrices of @sec:pidm-by-hand this gives $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12$, then $\mathbb{Z}/3$, then $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/36$. When $A$ is square with $\det A \neq 0$, the group is finite of order $|\det A|$, as in @prop:fab-index-det.
+The remaining $d_i$ are the invariant factors of @cor:snf-abelian-groups, and $n - r$ is the rank. When $A$ is square with $\det A \neq 0$, the group is finite of order $|\det A|$, as in @prop:fab-index-det.
 
 ## The abelian groups of order 360
 
@@ -44,7 +44,7 @@ In $\mathbb{Z}/d$ the equation $px = 0$, for a prime $p$, has $\gcd(p, d)$ solut
 The six abelian groups of order $360$, in the order of @prop:pidm-count-360. Each group chooses a partition of $3$ for the prime $2$ and a partition of $2$ for the prime $3$, drawn as columns of boxes with the largest part first, one row for each prime; the prime $5$ adds one box to the first column. The invariant factors are the products down the columns. The two numbers under each group count its elements of order $2$ and of order $3$.
 :::
 
-The cyclic group $\mathbb{Z}/360$ has $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ elements of order $360$. The other five groups have none, since in $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ every element $x$ satisfies $d_t x = 0$, and $d_t < 360$ when $t \geq 2$. This gives another proof that $\mathbb{Z}/360$ is the only cyclic one.
+The cyclic group $\mathbb{Z}/360$ has $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ elements of order $360$. The other five groups have none, since in $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ every element $x$ satisfies $d_t x = 0$, and $d_t < 360$ when $t \geq 2$.
 
 ::: check chk:pidm-abelian
 1. Find the group with generators $e_1, e_2, e_3$ and the relations $2e_1 = 0$, $4e_2 = 0$, $6e_3 = 0$, $e_1 + e_2 + e_3 = 0$.

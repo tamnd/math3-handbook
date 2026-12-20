@@ -30,6 +30,9 @@ By @prop:cpt-separable the space $K$ has a countable dense set $\{a_1, a_2, \dot
 Let $A_{\mathbb{Q}}$ be the set of the polynomials in the $\varphi_k$ with rational coefficients. It is countable, as a countable union of countable sets. Each element of $A$ is a uniform limit of elements of $A_{\mathbb{Q}}$, since we can change one coefficient at a time by a small amount, and each $\varphi_k$ is bounded on $K$. So $A_{\mathbb{Q}}$ is dense in $C(K)$.
 :::
 
+::: lean cor:sw-separable
+:::
+
 The space $\ell^\infty$ of the bounded sequences is the space $C_b(\mathbb{N})$ of the bounded continuous functions on $\mathbb{N}$, and it is not separable (@thm:mtop-linf-not-separable). The set $\mathbb{N}$ is not compact, so this agrees with @cor:sw-separable. For $C[a, b]$ there is a shorter proof: the polynomials with rational coefficients are dense (@ex:mtop-separable-spaces).
 
 ## Moments

@@ -10,6 +10,9 @@ A bounded linear map $A$ with a bounded inverse is a bijection of $X$ onto $Y$. 
 Let $U \subseteq X$ be open, let $f \colon U \to Y$, and let $a \in U$. Let $U_0 \subseteq U$ be an open set that contains $a$, and let $V_0 \subseteq Y$ be an open set that contains $f(a)$, such that $f$ maps $U_0$ bijectively onto $V_0$. The inverse $g \colon V_0 \to U_0$ of this bijection is a **local inverse** of $f$ at $a$.
 :::
 
+::: lean def:bder-local-inverse
+:::
+
 A local inverse describes all solutions $x \in U_0$ of the equation $f(x) = y$ for $y \in V_0$: there is exactly one, and it is $g(y)$. Other solutions may lie outside $U_0$.
 
 ## The theorem
@@ -45,6 +48,9 @@ $$ g(y + k) - g(y) - B^{-1} k = h - B^{-1}\big( f(x + h) - f(x) \big) = -B^{-1} 
 Let $\varepsilon > 0$. For small $k$, $h$ is small, $\lVert r_x(h) \rVert \le \varepsilon \lVert h \rVert$, and the right side has norm at most $2\beta \varepsilon \cdot 2\beta \lVert k \rVert$. So $g$ is differentiable at $y$ with $Dg(y) = B^{-1}$, which is @eq:bder-inverse-derivative-g.
 
 *Step 6: continuity.* The map $Dg$ is the composition of $g$, of $Df$ and of the inversion $B \mapsto B^{-1}$. All three are continuous, the last by @prop:bder-inverse-operators. So $g$ is $C^1$.
+:::
+
+::: lean thm:bder-inverse-function
 :::
 
 The proof gives the radii from two numbers: the norm $\beta$ of $A^{-1}$, and a radius on which $Df$ stays within $1/(2\beta)$ of $A$. @fig:bder-inverse-balls shows them for the complex square.

@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng
 source: content/N3-real-analysis/14-stone-weierstrass/06-sw-applications.md
-source_hash: "8273f474"
+source_hash: "b3460dc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Với mỗi không gian mêtric compact $K$, không gian $C(K)$ khả li.
 Theo @prop:cpt-separable, không gian $K$ có một tập trù mật đếm được $\{a_1, a_2, \dots\}$. Đặt $\varphi_k(x) = d(x, a_k)$. Cho $A$ là đại số các đa thức theo hữu hạn hàm $\varphi_k$, có hệ số tự do. Nó chứa $1$. Với $x \ne y$, đặt $r = d(x, y)$ và chọn $a_k$ với $d(x, a_k) < r/2$. Khi đó $d(y, a_k) \ge r - d(x, a_k) > r/2$, nên $\varphi_k(x) < \varphi_k(y)$. Theo @thm:sw-stone-weierstrass, $A$ trù mật trong $C(K)$.
 
 Cho $A_{\mathbb{Q}}$ là tập các đa thức theo các $\varphi_k$ với hệ số hữu tỉ. Nó đếm được, vì là hợp đếm được của các tập đếm được. Mỗi phần tử của $A$ là giới hạn đều của các phần tử của $A_{\mathbb{Q}}$, vì ta có thể thay đổi từng hệ số một một lượng nhỏ, và mỗi $\varphi_k$ bị chặn trên $K$. Vậy $A_{\mathbb{Q}}$ trù mật trong $C(K)$.
+:::
+
+::: lean cor:sw-separable
 :::
 
 Không gian $\ell^\infty$ các dãy bị chặn là không gian $C_b(\mathbb{N})$ các hàm liên tục bị chặn trên $\mathbb{N}$, và nó không khả li (@thm:mtop-linf-not-separable). Tập $\mathbb{N}$ không compact, nên điều này phù hợp với @cor:sw-separable. Với $C[a, b]$ có một chứng minh ngắn hơn: các đa thức với hệ số hữu tỉ trù mật (@ex:mtop-separable-spaces).

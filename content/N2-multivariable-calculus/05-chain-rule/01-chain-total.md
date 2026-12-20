@@ -43,6 +43,9 @@ $$ \frac{\lVert \mathbf{s}(\mathbf{k}(\mathbf{h})) \rVert}{\lVert \mathbf{h} \rV
 Since $\varepsilon$ is arbitrary, this quotient tends to 0. Thus $\mathbf{g} \circ \mathbf{f}$ is differentiable at $\mathbf{a}$ with derivative $BA$.
 :::
 
+::: lean thm:chain-rule-rn
+:::
+
 The vector $\mathbf{k}(\mathbf{h})$ can be $\mathbf{0}$ for some $\mathbf{h} \ne \mathbf{0}$, for example when $\mathbf{f}$ is constant along a line. A proof that divides by $\lVert \mathbf{k}(\mathbf{h}) \rVert$ fails at such $\mathbf{h}$. The proof above never divides by $\lVert \mathbf{k} \rVert$: it multiplies by it, in the bound $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$, which holds at $\mathbf{k} = \mathbf{0}$ too. The proof in N1 meets the same difficulty in one variable.
 
 The theorem asks for the total derivative of $\mathbf{g}$, not only for its partial derivatives. The next example shows that the formula fails without it.

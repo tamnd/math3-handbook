@@ -19,6 +19,9 @@ The map $g$ is uniformly continuous. Let $\varepsilon > 0$, and let $\delta$ bel
 For uniqueness, let $h \colon X \to Y$ be uniformly continuous with $h = f$ on $A$. If $a_n \to x$ with $a_n \in A$, then $d(a_n, x) < \delta$ for large $n$ gives $d_Y(h(a_n), h(x)) < \varepsilon$, so $h(a_n) \to h(x)$. But $h(a_n) = f(a_n) \to g(x)$. So $h(x) = g(x)$.
 :::
 
+::: lean thm:cmpl-extension
+:::
+
 The proof of uniqueness used only that $h$ keeps the limits of sequences. So the extension is unique even among the continuous maps of Chapter 5. The theorem fails without uniform continuity, as the next example shows.
 
 ::: example ex:cmpl-no-extension (Continuous maps without an extension)

@@ -9,6 +9,9 @@ Let $U \subseteq \mathbb{R}^n$ be open and let $f \colon U \to \mathbb{R}$ be of
 $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{\partial x_n^2} = \operatorname{tr} H_f . $$
 :::
 
+::: lean def:laplacian
+:::
+
 ::: definition def:harmonic (Harmonic functions)
 A function $u$ of class $C^2$ on an open set $U \subseteq \mathbb{R}^n$ is **harmonic** on $U$ when $\Delta u = 0$ on $U$.
 :::

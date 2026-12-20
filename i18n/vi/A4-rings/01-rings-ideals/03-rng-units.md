@@ -1,7 +1,7 @@
 ---
 title: Phần tử khả nghịch và ước của không
 source: content/A4-rings/01-rings-ideals/03-rng-units.md
-source_hash: "09bc14ce"
+source_hash: "dab96735"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong $\mathbb{Q}$ ta chia được cho mọi số khác không. Trong $\mathbb{
 Cho $R$ là một vành. Một phần tử $a$ của $R$ là một **phần tử khả nghịch** khi có một phần tử $b$ của $R$ với $ab = ba = 1$. Tập các phần tử khả nghịch của $R$ được viết là $R^{\times}$.
 :::
 
+::: lean def:rng-unit
+:::
+
 Nếu $b$ và $b'$ là hai phần tử như vậy, thì $b = b(ab') = (ba)b' = b'$. Vậy phần tử $b$ là duy nhất. Ta gọi nó là nghịch đảo của $a$ và viết $a^{-1}$.
 
 ::: proposition prop:rng-units-group (Các phần tử khả nghịch tạo thành một nhóm)
@@ -22,6 +25,9 @@ Với mọi vành $R$, tập $R^{\times}$ các phần tử khả nghịch là m�
 
 ::: proof
 Phần tử đơn vị $1$ khả nghịch, vì $1 \cdot 1 = 1$. Nếu $a$ và $b$ khả nghịch, thì $(ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aa^{-1} = 1$, và tương tự $(b^{-1}a^{-1})(ab) = 1$. Vậy $ab$ khả nghịch. Phép nhân có tính kết hợp trong $R$, nên nó có tính kết hợp trong $R^{\times}$. Cuối cùng, nghịch đảo $a^{-1}$ của một phần tử khả nghịch cũng khả nghịch, với nghịch đảo là $a$.
+:::
+
+::: lean prop:rng-units-group
 :::
 
 Ta gọi $R^{\times}$ là nhóm các phần tử khả nghịch của $R$. Nhóm này abel khi $R$ giao hoán.
@@ -40,6 +46,9 @@ Ta gọi $R^{\times}$ là nhóm các phần tử khả nghịch của $R$. Nhóm
 Cho $R$ là một vành. Một phần tử $a$ của $R$ là một **ước của không** khi $a \neq 0$ và có một phần tử $b \neq 0$ với $ab = 0$ hoặc $ba = 0$.
 :::
 
+::: lean def:rng-zero-divisor
+:::
+
 Các tích trong @sec:rng-examples cho nhiều ước của không. Trong $\mathbb{Z}/6$, $2 \cdot 3 = 0$, nên $2$ và $3$ là các ước của không. Trong $M_2(\mathbb{R})$, $E_{12}E_{12} = 0$. Trong $C[0, 1]$, hai hàm $f$ và $g$ với giá rời nhau là các ước của không. Trong $\mathbb{Z} \times \mathbb{Z}$, $(1, 0)(0, 1) = (0, 0)$. Các vành $\mathbb{Z}$, $\mathbb{Z}[i]$ và mọi trường không có ước của không.
 
 Một phần tử khả nghịch không bao giờ là ước của không. Thật vậy, cho $a$ khả nghịch với $ab = 0$. Khi đó $b = a^{-1}ab = a^{-1}0 = 0$, và trường hợp $ba = 0$ cũng vậy. Vậy các phần tử khả nghịch và các ước của không là hai tập rời nhau gồm các phần tử khác không. Trong $\mathbb{Z}$ chúng không phủ hết các phần tử khác không: $2$ không khả nghịch cũng không là ước của không. Trong $\mathbb{Z}/n$ thì chúng phủ hết.
@@ -50,6 +59,9 @@ Cho $n \geq 2$, và cho $a$ là một phần tử khác không của $\mathbb{Z}
 
 ::: proof
 Nếu $\gcd(a, n) = 1$, thì theo định lý Bézout (@thm:bezout) có các số nguyên $s$ và $t$ với $sa + tn = 1$. Vậy $sa = 1$ trong $\mathbb{Z}/n$, và $a$ khả nghịch. Nếu $d = \gcd(a, n) > 1$, đặt $b = n/d$. Khi đó $0 < b < n$, nên $b \neq 0$ trong $\mathbb{Z}/n$. Nhưng $ab = (a/d)n$ là một bội của $n$, nên $ab = 0$ trong $\mathbb{Z}/n$, và $a$ là một ước của không. Một phần tử khả nghịch không là ước của không, như ta đã thấy ở trên.
+:::
+
+::: lean prop:rng-zn-unit-or-zero-divisor
 :::
 
 Vậy $\mathbb{Z}/n$ có $\varphi(n)$ phần tử khả nghịch và $n - 1 - \varphi(n)$ ước của không. @fig:rng-units-zn vẽ hai loại này với mỗi $n$ tới $30$. Các hàng của số nguyên tố không có ước của không: với số nguyên tố $p$, mọi phần tử khác không của $\mathbb{Z}/p$ đều khả nghịch, và $\mathbb{Z}/p$ là trường $\mathbb{F}_p$ của A1. Trong hàng của $n$, cột của $a$ là một ước của không đúng khi $a$ có chung một thừa số nguyên tố với $n$, nên mỗi thừa số nguyên tố $p$ của $n$ đánh dấu các cột $p, 2p, 3p, \dots$.
@@ -110,8 +122,14 @@ Ví dụ, trong $\mathbb{Z}/26$ thuật toán tìm được $s = -11$ với $a =
 Một phần tử $a$ của một vành $R$ là một **phần tử lũy linh** khi $a^m = 0$ với một số nguyên $m \geq 1$ nào đó.
 :::
 
+::: lean def:rng-nilpotent
+:::
+
 ::: definition def:rng-idempotent (Phần tử lũy đẳng)
 Một phần tử $e$ của một vành $R$ là một **phần tử lũy đẳng** khi $e^2 = e$.
+:::
+
+::: lean def:rng-idempotent
 :::
 
 Phần tử $0$ lũy linh, và $0$ và $1$ lũy đẳng trong mọi vành. Một phần tử lũy linh khác không $a$ là một ước của không: nếu $m$ là số mũ nhỏ nhất với $a^m = 0$, thì $m \geq 2$ và $a \cdot a^{m-1} = 0$ với $a^{m-1} \neq 0$. Một phần tử lũy đẳng $e$ khác $0$ và $1$ cũng là một ước của không, vì $e(1 - e) = e - e^2 = 0$, và $1 - e \neq 0$.
@@ -132,6 +150,9 @@ Một [[field]] là một vành giao hoán với $1 \neq 0$ trong đó mọi ph�
 
 ::: definition def:rng-division-ring (Vành chia)
 Một **vành chia** là một vành với $1 \neq 0$ trong đó mọi phần tử khác không đều khả nghịch.
+:::
+
+::: lean def:rng-division-ring
 :::
 
 Một trường là một vành chia giao hoán. Một vành chia không có ước của không, vì các phần tử khác không của nó khả nghịch. Các quaternion $\mathbb{H}$ là một vành chia không phải là trường, theo @eq:rng-quaternion-norm. Một số sách gọi vành chia là thể.

@@ -1,7 +1,7 @@
 ---
 title: Tập đóng, điểm giới hạn và điểm cô lập
 source: content/N3-real-analysis/02-open-closed/03-mtop-closed-sets.md
-source_hash: "272125a4"
+source_hash: "ae15ccfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,18 @@ reviewed_by: ""
 Một tập $F \subseteq X$ là một **tập đóng** của $X$ khi phần bù $X \setminus F$ của nó là mở. Khi đó ta cũng nói rằng $F$ là **đóng** trong $X$.
 :::
 
+::: lean def:mtop-closed-set
+:::
+
 Khoảng $[a, b]$ là một tập đóng của $\mathbb{R}$, vì phần bù của nó là hợp của các tập mở $(-\infty, a)$ và $(b, \infty)$. Mỗi hình cầu đóng $\overline{B}(x, r)$ là một tập đóng. Nếu $d(x, y) > r$, thì hình cầu quanh $y$ bán kính $s = d(x, y) - r$ không giao $\overline{B}(x, r)$: một điểm $z$ với $d(y, z) < s$ có $d(x, z) \ge d(x, y) - d(y, z) > r$. Cùng lập luận đó dùng được cho $r = 0$, nên mỗi tập $\{x\}$ có một điểm là đóng.
 
 Mở và đóng không phải là hai điều trái ngược. Khoảng $[0, 1)$ không mở cũng không đóng trong $\mathbb{R}$. Các tập $\emptyset$ và $X$ vừa mở vừa đóng, và trong mêtric rời rạc mỗi tập đều vừa mở vừa đóng, vì phần bù của nó là mở. Lấy phần bù trong @thm:mtop-open-set-algebra, với các quy tắc De Morgan (@prop:sets-de-morgan-families), ta được các quy tắc cho tập đóng.
 
 ::: corollary cor:mtop-closed-set-algebra (Giao và hợp của các tập đóng)
 Các tập $\emptyset$ và $X$ là đóng. Giao của một họ bất kỳ các tập đóng là đóng, và hợp của hữu hạn tập đóng là đóng.
+:::
+
+::: lean cor:mtop-closed-set-algebra
 :::
 
 Một lần nữa chữ “hữu hạn” là quan trọng: các khoảng đóng $[1/n, 1]$ có hợp là $(0, 1]$, tập này không chứa điểm giới hạn $0$ của nó. Mỗi tập hữu hạn là đóng, vì nó là hợp hữu hạn các tập có một điểm.
@@ -34,6 +40,9 @@ Cho $F$ là đóng, và cho $x_n \in F$ với $x_n \to x$. Giả sử $x \notin 
 Ngược lại, cho $F$ có tính chất đó, và cho $x \notin F$. Ta chứng minh rằng một hình cầu nào đó quanh $x$ không giao $F$. Nếu không, mỗi hình cầu $B(x, 1/n)$ chứa một điểm $x_n$ của $F$. Khi đó $d(x_n, x) < 1/n$, nên $x_n \to x$, và tính chất đó cho $x \in F$, một mâu thuẫn. Vậy phần bù của $F$ là mở, và $F$ là đóng.
 :::
 
+::: lean thm:mtop-closed-sequential
+:::
+
 Định lý biến một câu hỏi về mọi điểm của phần bù thành một câu hỏi về các dãy, và dạng thứ hai thường dễ kiểm tra hơn (@fig:mtop-closed-limit). Câu trả lời cho câu hỏi một tập có đóng hay không có thể phụ thuộc vào mêtric, như ví dụ tiếp theo cho thấy.
 
 ::: figure fig:mtop-closed-limit {fig=n3-mtop-closed-limit width=0.55}
@@ -50,8 +59,14 @@ Cho $F$ là tập các hàm liên tục $f$ trên $[0, 1]$ với $f(0) = 0$. V�
 Cho $A \subseteq X$. Một điểm $x \in X$ là một **điểm giới hạn** của $A$ khi mỗi hình cầu $B(x, r)$ chứa một điểm của $A$ khác $x$.
 :::
 
+::: lean def:mtop-limit-point
+:::
+
 ::: definition def:mtop-isolated-point (Điểm cô lập)
 Một điểm $a \in A$ là một **điểm cô lập** của $A$ khi một hình cầu $B(a, r)$ nào đó không chứa điểm nào của $A$ khác $a$.
+:::
+
+::: lean def:mtop-isolated-point
 :::
 
 Một điểm giới hạn của $A$ không nhất thiết thuộc $A$, và một điểm của $A$ hoặc là một điểm giới hạn của $A$ hoặc là một điểm cô lập của $A$. Trong $\mathbb{R}$, mỗi điểm của $[0, 1]$ là một điểm giới hạn của $(0, 1)$. Mỗi điểm của $\mathbb{Z}$ là một điểm cô lập của $\mathbb{Z}$, và $\mathbb{Z}$ không có điểm giới hạn nào. Mỗi số thực là một điểm giới hạn của $\mathbb{Q}$. Trong mêtric rời rạc, không tập nào có điểm giới hạn.
@@ -74,6 +89,9 @@ Với $A \subseteq X$ và $x \in X$, các điều sau là tương đương:
 
 ::: proof
 Từ 1 suy ra 2: chọn $a_n \in A \cap B(x, 1/n)$ với $a_n \ne x$; khi đó $a_n \to x$. Từ 2 suy ra 3: cho $a_n \to x$ với $a_n \in A \setminus \{x\}$, và cho $r > 0$. Nếu $B(x, r)$ chỉ chứa hữu hạn điểm của $A$, các số dương $d(a_n, x)$ sẽ chỉ nhận hữu hạn giá trị, và chúng không thể dần tới 0. Từ 3 suy ra 1: một hình cầu chứa vô hạn điểm của $A$ có một điểm khác $x$.
+:::
+
+::: lean prop:mtop-limit-point-sequence
 :::
 
 Theo @thm:mtop-closed-sequential và phần 2, một tập đóng chứa mọi điểm giới hạn của nó. Ngược lại, một tập $F$ chứa các điểm giới hạn của nó là đóng: nếu $x_n \in F$ và $x_n \to x$, thì hoặc $x_n = x$ với một $n$ nào đó, hoặc $x$ là một điểm giới hạn của $F$ theo phần 2. Trong cả hai trường hợp $x \in F$. Vậy một tập là đóng khi và chỉ khi nó chứa mọi điểm giới hạn của nó. Đây là định nghĩa đầu tiên của tập đóng, do Cantor đưa ra năm 1884, cho các tập số.

@@ -13,7 +13,8 @@ U = 0.45
 def mirror(c):
     X = signed_line(c, -5, 5, unit=U)
     for v, below in [(3, False), (-2, True)]:
-        end = move(c, X, v, Fraction(-2 * v), rise=0.5, below=below, label=r"\times(-1)")
+        end = move(c, X, v, Fraction(-2 * v), y=-0.27 if below else 0.0, rise=0.5, below=below,
+                   label=r"\times(-1)")  # the arc below starts under the numbers
         assert end == -1 * v
         dot(c, X, v, hollow=True)
         dot(c, X, end)

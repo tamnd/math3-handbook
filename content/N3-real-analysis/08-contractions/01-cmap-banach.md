@@ -10,6 +10,9 @@ $$ d(f(x), f(y)) \le L \, d(x, y) \qquad \text{for all } x, y \in X . $$ {#eq:cm
 Such a number $L$ is a contraction constant of $f$.
 :::
 
+::: lean def:cmap-contraction
+:::
+
 A contraction is a Lipschitz map with a constant less than $1$ (@def:mcont-lipschitz), so it is continuous. In @fig:cmap-shrinking-images a contraction of the plane maps a disc into a smaller disc, then into a smaller one again, and the images close on one point.
 
 ::: figure fig:cmap-shrinking-images {fig=n3-cmap-shrinking-images width=0.55}
@@ -33,6 +36,9 @@ For $n \ge 1$, @eq:cmap-contraction gives $d(x_n, x_{n+1}) = d(f(x_{n-1}), f(x_n
 The map $f$ is continuous, so $f(x_n) \to f(p)$. But $f(x_n) = x_{n+1} \to p$, and a sequence has at most one limit (@prop:mtop-limit-unique). So $f(p) = p$. If $q$ is a second fixed point, then $d(p, q) = d(f(p), f(q)) \le L \, d(p, q)$. Since $L < 1$, this forces $d(p, q) = 0$, so $q = p$. This proves parts 1 and 2. For part 3, let $m \to \infty$ in the bound for $d(x_n, x_m)$, with the continuity of the distance.
 :::
 
+::: lean thm:cmap-banach
+:::
+
 The a priori bound tells in advance how many steps give a required accuracy. A second bound uses the last step of the iteration, and it is often much sharper.
 
 ::: proposition prop:cmap-a-posteriori (The a posteriori bound)
@@ -43,6 +49,9 @@ and the iterates satisfy $d(x_n, p) \le \dfrac{L}{1 - L} \, d(x_{n-1}, x_n)$ for
 
 ::: proof
 By the triangle inequality, $d(x, p) \le d(x, f(x)) + d(f(x), f(p)) \le d(x, f(x)) + L \, d(x, p)$. Move the last term to the left side and divide by $1 - L$. For the second bound, $d(x_n, p) = d(f(x_{n-1}), f(p)) \le L \, d(x_{n-1}, p)$, and @eq:cmap-distance-bound with $x = x_{n-1}$ gives $d(x_{n-1}, p) \le d(x_{n-1}, x_n)/(1 - L)$.
+:::
+
+::: lean prop:cmap-a-posteriori
 :::
 
 The bound @eq:cmap-distance-bound says more than the bound on the iterates. A point that $f$ moves only a little is close to the fixed point. So the size of $d(x, f(x))$ tests any approximate solution, from any source.

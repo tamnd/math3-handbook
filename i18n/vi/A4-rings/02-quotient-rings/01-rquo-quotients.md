@@ -1,7 +1,7 @@
 ---
 title: Vành thương
 source: content/A4-rings/02-quotient-rings/01-rquo-quotients.md
-source_hash: "8bde4fd2"
+source_hash: "14ba4b43"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,16 +28,25 @@ Các số hạng $ay$, $xb$ và $xy$ thuộc $I$, vì $I$ hấp thụ các tích
 Ngược lại, giả sử quy tắc được xác định tốt, và cho $x \in I$ và $r \in R$. Khi đó $x + I = 0 + I$. Quy tắc cho $(x + I)(r + I) = xr + I$ và cũng cho $(0 + I)(r + I) = 0 + I$, nên $xr \in I$. Tương tự, $(r + I)(x + I) = (r + I)(0 + I)$ cho $rx \in I$. Vậy $I$ là một iđêan.
 :::
 
+::: lean prop:rquo-well-defined
+:::
+
 Chứng minh này là chứng minh của @prop:hom-quotient-group trong A3, với một tích thay cho luật nhóm. Ở đó, tính chuẩn tắc làm cho tích của các lớp kề được xác định tốt. Ở đây, tính hấp thụ của @def:rng-ideal làm cùng việc đó.
 
 ::: definition def:rquo-quotient-ring (Vành thương)
 Cho $I$ là một iđêan của $R$. Tập $R/I$ các lớp kề $a + I$, với phép cộng $(a + I) + (b + I) = (a + b) + I$ và phép nhân @eq:rquo-product, là **vành thương** của $R$ theo $I$, đọc là “$R$ modulo $I$”. Ánh xạ $\pi : R \to R/I$, $\pi(a) = a + I$, là ánh xạ thương.
 :::
 
+::: lean def:rquo-quotient-ring
+:::
+
 Các tiên đề vành đúng trong $R/I$ vì chúng đúng với các đại diện: chẳng hạn, $(\bar a \bar b)\bar c = \overline{(ab)c} = \overline{a(bc)} = \bar a(\bar b \bar c)$. Phần tử không của $R/I$ là $\bar 0 = I$ và phần tử đơn vị của nó là $\bar 1$. Nếu $R$ giao hoán thì $R/I$ cũng giao hoán. Ánh xạ thương $\pi$ là một đồng cấu vành, theo định nghĩa của các phép toán, và nó là toàn ánh. Hạt nhân của nó là tập các $a$ với $a + I = I$, tức là $I$. Vậy mọi iđêan đều là hạt nhân của một đồng cấu vành. Cùng với @thm:rng-kernel-ideal, điều này cho sự kiện sau.
 
 ::: proposition prop:rquo-ideals-kernels (Iđêan là hạt nhân)
 Một tập con của $R$ là một iđêan khi và chỉ khi nó là [[ring-kernel|hạt nhân]] của một [[ring-homomorphism|đồng cấu vành]] đi từ $R$.
+:::
+
+::: lean prop:rquo-ideals-kernels
 :::
 
 Thương $R/R$ là vành không, và $R/\{0\}$ là một bản sao của $R$.

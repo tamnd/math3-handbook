@@ -1,0 +1,13 @@
+key: kleenepost1954
+type: article
+authors: [Stephen C. Kleene, Emil L. Post]
+last_names: [Kleene, Post]
+title: The upper semi-lattice of degrees of recursive unsolvability
+journal: Annals of Mathematics
+volume: 59
+number: 3
+year: 1954
+pages: 379-407
+doi: 10.2307/1969708
+open: false
+note: Studies the Turing degrees as an upper semi-lattice and builds incomparable degrees below the degree of the halting problem by finite extensions.

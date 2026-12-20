@@ -1,7 +1,7 @@
 ---
 title: Hình cầu, tập bị chặn và đường kính
 source: content/N3-real-analysis/01-metric-spaces/06-ms-balls.md
-source_hash: "e6eaae58"
+source_hash: "b797ad10"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $(X, d)$ là một không gian mêtric, $x \in X$ và $r > 0$. **Hình cầu
 $$ B(x, r) = \{ y \in X : d(x, y) < r \} , $$
 và **hình cầu đóng** bán kính $r$ quanh $x$ là
 $$ \overline{B}(x, r) = \{ y \in X : d(x, y) \le r \} . $$
+:::
+
+::: lean def:ms-ball
 :::
 
 Mỗi hình cầu chứa tâm $x$ của nó, vì $d(x, x) = 0 < r$. Trong $\mathbb{R}$, hình cầu mở $B(x, r)$ là khoảng $(x - r, x + r)$ và hình cầu đóng là $[x - r, x + r]$. Trong mặt phẳng, các hình cầu bán kính 1 quanh gốc tọa độ là ba tập của @fig:ms-opening, mỗi tập ứng với một trong các mêtric $d_1$, $d_2$ và $d_\infty$. Trong một không gian con $Y$ của $X$, hình cầu quanh một điểm $y$ của $Y$ là hình cầu của $X$ thu hẹp lại trên $Y$: nó là $B(y, r) \cap Y$. Ví dụ, trong $[0, 1]$ xem như một không gian con của $\mathbb{R}$, hình cầu mở bán kính $\tfrac12$ quanh $0$ là $[0, \tfrac12)$.
@@ -40,6 +43,9 @@ Các hình cầu mở theo ba mêtric. (a) Theo mêtric rời rạc trên mặt 
 Một tập $A$ của một không gian mêtric $X$ là một **tập bị chặn** khi nó nằm trong một hình cầu nào đó: có một điểm $x \in X$ và một bán kính $r > 0$ với $A \subseteq B(x, r)$. Tập rỗng là bị chặn.
 :::
 
+::: lean def:ms-bounded
+:::
+
 Vậy $A$ là một **tập bị chặn** khi các khoảng cách từ một điểm tới các điểm của $A$ có một cận trên. Việc chọn điểm nào không quan trọng. Nếu $A \subseteq B(x, r)$ và $z$ là một điểm bất kỳ khác, thì mỗi $a \in A$ có $d(z, a) \le d(z, x) + d(x, a) < d(z, x) + r$, nên $A \subseteq B(z, r + d(z, x))$. Trong $\mathbb{R}$, các tập bị chặn là các tập của N1 có một cận dưới và một cận trên (@def:reals-bounded).
 
 Một tập có bị chặn hay không phụ thuộc vào mêtric. Đường thẳng $\mathbb{R}$ không bị chặn theo mêtric thông thường. Theo mêtric $|\arctan x - \arctan y|$ của @ex:ms-metric-from-injection, nó nằm trong hình cầu bán kính 4 quanh 0, nên nó bị chặn. Theo mêtric rời rạc, mọi tập đều bị chặn. Một kích thước của một tập không phụ thuộc vào tâm là đường kính của nó.
@@ -48,6 +54,9 @@ Một tập có bị chặn hay không phụ thuộc vào mêtric. Đường th�
 **Đường kính** của một tập khác rỗng $A$ của một không gian mêtric là
 $$ \operatorname{diam} A = \sup \{ d(x, y) : x, y \in A \} , $$
 một số không âm hoặc $\infty$. Đường kính của tập rỗng bằng 0.
+:::
+
+::: lean def:ms-diameter
 :::
 
 Một tập khác rỗng là bị chặn khi và chỉ khi đường kính của nó hữu hạn. Nếu $A \subseteq B(x, r)$ thì $d(a, b) \le d(a, x) + d(x, b) < 2r$ với mọi $a$ và $b$ thuộc $A$, nên $\operatorname{diam} A \le 2r$. Ngược lại, nếu $\operatorname{diam} A = D$ hữu hạn và $a \in A$, thì mỗi điểm của $A$ có khoảng cách tới $a$ không quá $D$, nên $A \subseteq B(a, D + 1)$.
@@ -66,6 +75,9 @@ Khoảng cách từ một thị trấn tới bờ biển, hay từ một điểm
 ::: definition def:ms-distance-to-set (Khoảng cách từ một điểm đến một tập)
 Cho $A$ là một tập khác rỗng của một không gian mêtric $X$, và $x \in X$. **Khoảng cách đến một tập** $A$ từ điểm $x$ là
 $$ d(x, A) = \inf \{ d(x, a) : a \in A \} . $$
+:::
+
+::: lean def:ms-distance-to-set
 :::
 
 Cận dưới đúng tồn tại, vì các khoảng cách không nhỏ hơn 0 (@def:reals-infimum). Số $d(x, A)$ là bán kính của hình cầu mở lớn nhất quanh $x$ không chạm vào $A$. Hình cầu $B(x, d(x, A))$ không chứa điểm nào của $A$, vì mỗi $a \in A$ có $d(x, a) \ge d(x, A)$. Mỗi hình cầu lớn hơn $B(x, r)$ với $r > d(x, A)$ thì có chứa một điểm của $A$, vì $r$ không phải là một cận dưới của các khoảng cách (@fig:ms-distance-to-set).
@@ -88,6 +100,9 @@ $$ |d(x, A) - d(y, A)| \le d(x, y) . $$
 
 ::: proof
 Với mỗi $a \in A$, bất đẳng thức tam giác cho $d(x, A) \le d(x, a) \le d(x, y) + d(y, a)$. Vậy $d(x, A) - d(x, y)$ là một cận dưới của các số $d(y, a)$ với $a \in A$. Cận dưới đúng là cận dưới lớn nhất, nên $d(x, A) - d(x, y) \le d(y, A)$, tức là $d(x, A) - d(y, A) \le d(x, y)$. Đổi chỗ $x$ và $y$ ta được cận cho $d(y, A) - d(x, A)$.
+:::
+
+::: lean prop:ms-distance-to-set-lipschitz
 :::
 
 Với $A = \{z\}$, đây là @prop:ms-reverse-triangle. Trong ngôn ngữ của N1, hàm $x \mapsto d(x, A)$ thỏa mãn một điều kiện Lipschitz với hằng số 1. Chương 5 dùng hàm này để xây dựng các hàm liên tục nhận các giá trị cho trước trên hai tập đóng rời nhau.

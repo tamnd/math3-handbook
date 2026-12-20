@@ -1,0 +1,9 @@
+title: "Phức CW và sự phân loại mặt"
+budget: 38
+concepts: [cw-complex, cw-skeleton, characteristic-map, attaching-map, cw-subcomplex, complex-projective-space, closed-manifold, klein-bottle, surface-word, connected-sum, surface-classification-theorem]
+figures: [g5-cw-opening, g5-cw-sphere-cells, g5-cw-rp2, g5-cw-skeleta, g5-cw-connected-sum, g5-cw-klein-cut, g5-cw-normal-form, g5-cw-surface-list, g5-cw-triangulation, g5-cw-crosscaps]
+sources: [mobius1863, listing1862, riemann1857, dehn1907, brahana1921, kerekjarto1923, rado1925, whitehead1949, moise1977, thomassen1992, samelson1969, massey1991, stillwell1993, hatcher2002, mathlib2026]
+source: content/G5-algebraic-topology/05-cw-complexes-surfaces/chapter.yaml
+source_hash: "fc553745"
+translator: agent
+reviewed_by: ""

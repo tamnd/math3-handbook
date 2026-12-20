@@ -1,0 +1,11 @@
+key: serre1977
+type: book
+authors: [Jean-Pierre Serre]
+title: Linear Representations of Finite Groups
+publisher: Springer
+series: Graduate Texts in Mathematics 42
+year: 1977
+isbn: 978-0-387-90190-9
+doi: 10.1007/978-1-4684-9458-7
+open: false
+note: Translated from the French by Leonard L. Scott. Part I treats representations and characters over the complex numbers in a short and complete form, with the orthogonality relations and the decomposition of the regular representation. Part II treats induction, the theorems of Artin and Brauer on induced characters, and rationality questions. Part III gives an introduction to Brauer's theory of modular representations.

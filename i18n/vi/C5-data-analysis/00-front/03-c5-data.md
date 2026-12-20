@@ -45,7 +45,7 @@ Zachary [@zachary1977] ghi lại các mối quan hệ giữa 34 thành viên c�
 
 ## Các thành phố thế giới
 
-Tệp `cities.csv` cho 20 thành phố lớn trên sáu châu lục, lấy từ tệp `cities15000` của danh bạ địa danh GeoNames [@geonames], theo giấy phép CC BY 4.0. Một hàng là một thành phố, với tên, mã quốc gia, mã định danh GeoNames, vĩ độ và kinh độ. Chương 3 dùng khoảng cách giữa các thành phố cho phép thang đo đa chiều.
+Tệp `cities.csv` cho 20 thành phố lớn trên sáu châu lục, lấy từ tệp `cities15000` của danh bạ địa danh GeoNames [@geonames], theo giấy phép CC BY 4.0. Một hàng là một thành phố, với tên, mã quốc gia, mã định danh GeoNames, vĩ độ và kinh độ. Chương 3 dùng khoảng cách giữa các thành phố cho phép co giãn đa chiều.
 
 ## Dữ liệu mô phỏng
 

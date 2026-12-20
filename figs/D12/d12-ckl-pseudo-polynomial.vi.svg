@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.88pt" height="165.15pt" viewBox="0 0 317.88 165.15">
 <!-- figure d12-ckl-pseudo-polynomial from figs/D12/d12-ckl-pseudo-polynomial.py, function pseudo; fig:ckl-pseudo-polynomial -->
-<metadata id="m3-figure">{"name": "d12-ckl-pseudo-polynomial", "source": "figs/D12/d12-ckl-pseudo-polynomial.py", "function": "pseudo", "labels": ["fig:ckl-pseudo-polynomial"], "sha256": "c15307ef7cc1c8d5e6f2ea8328f59b43d1902a58dd284b5a3a70c85aa20089d4", "alt": "A plot against the number of bits b from 1 to 40, with a logarithmic vertical axis from 2^0 to 2^50. The steps n 2^b of the subset sum table, for n = 20, rise on a straight line to about 2^44. The size n b of the input stays between 2^4 and 2^10, and its square between 2^9 and 2^20. The table passes the square of the size at b = 12."}</metadata>
+<metadata id="m3-figure">{"name": "d12-ckl-pseudo-polynomial", "source": "figs/D12/d12-ckl-pseudo-polynomial.py", "function": "pseudo", "labels": ["fig:ckl-pseudo-polynomial"], "sha256": "eb21380e2d53439d9c600a163d10b208e63e73b7ede6b140345cf6ba733ab664", "alt": "A plot against the number of bits b from 1 to 40, with a logarithmic vertical axis from 2^0 to 2^50. The steps n 2^b of the subset sum table, for n = 20, rise on a straight line to about 2^44. The size n b of the input stays between 2^4 and 2^10, and its square between 2^9 and 2^20. The table passes the square of the size at b = 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,13 +162,13 @@
 <use xlink:href="#glyph-2-0" x="10.676" y="20.911"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-1-5" x="267.325" y="38.973"/>
+<use xlink:href="#glyph-1-5" x="289.284" y="47.081"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-1-2" x="272.376" y="38.973"/>
+<use xlink:href="#glyph-1-2" x="294.334" y="47.081"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-2-6" x="276.069" y="36"/>
+<use xlink:href="#glyph-2-6" x="298.027" y="44.107"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="274.395" y="123.086"/>

@@ -1,7 +1,7 @@
 ---
 title: Xoắn, tự do và cyclic
 source: content/A4-rings/09-pid-modules/08-snf-corollaries.md
-source_hash: "b025940f"
+source_hash: "7f10ff56"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một môđun hữu hạn sinh trên một miền iđêan chính không có ph�
 
 ::: proof
 Trong @thm:snf-structure, mỗi hạng tử $R/(d_i)$ với $d_i$ không khả nghịch có phần tử xoắn $1 + (d_i) \neq 0$, vì $d_i \cdot 1 \in (d_i)$ và $d_i \neq 0$. Vậy một môđun không xoắn có $t = 0$, và $M \cong R^s$.
+:::
+
+::: lean cor:snf-torsion-free
 :::
 
 Cả hai điều kiện đều quan trọng. Môđun $\mathbb{Q}$ trên $\mathbb{Z}$ không xoắn, nhưng nó không hữu hạn sinh và không tự do (@prop:modh-q-not-free). Iđêan $(2, x)$ của $\mathbb{Z}[x]$ không xoắn và hữu hạn sinh, nhưng $\mathbb{Z}[x]$ không phải miền iđêan chính, và iđêan này không tự do (@pit:snf-not-pid).

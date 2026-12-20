@@ -29,7 +29,7 @@ def achilles(c):
            xticks=[0.5 * SX, 1 * SX], xticklabels=["0.5", "1"], yticks=[5 * SY, 10 * SY], yticklabels=["5", "10"])
     c.segment(P(0, 0), P(F(14, 10), 14), color="accent", width=1.2)
     c.segment(P(0, 10), P(tmax, 10 + F(14, 10)), color="ink", width=1.0)
-    c.text(P(F(4, 10), 4), "Achilles", pos="right", size="footnotesize", color="accent")
+    c.text(P(F(4, 10), 4), "Achilles", pos="below right", size="footnotesize", color="accent")
     c.text(P(F(2, 10), F(102, 10)), "tortoise", pos="above", size="footnotesize")
     for s in stages:
         c.point(P(s, 10 * s), color="accent", r=1.8)

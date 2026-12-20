@@ -1,7 +1,7 @@
 ---
 title: Tích phân trên một hộp
 source: content/N2-multivariable-calculus/10-multiple-integrals/01-mult-boxes.md
-source_hash: "4cbfcacb"
+source_hash: "3f149985"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một **hộp** trong $\mathbb{R}^n$ là một tập
 $$ Q = [a_1, b_1] \times [a_2, b_2] \times \dots \times [a_n, b_n] = \{ \mathbf{x} \in \mathbb{R}^n : a_i \le x_i \le b_i \text{ với } i = 1, \dots, n \} , $$
 với $a_i < b_i$ cho mỗi $i$. Thể tích của nó là tích các độ dài cạnh của nó,
 $$ v(Q) = (b_1 - a_1)(b_2 - a_2) \cdots (b_n - a_n) . $$
+:::
+
+::: lean def:box
 :::
 
 Trong $\mathbb{R}^2$ thể tích là diện tích, và trong $\mathbb{R}^1$ một hộp là một khoảng đóng và thể tích của nó là độ dài của nó. Một hộp là đóng và bị chặn, nên nó compact theo @thm:heine-borel.

@@ -22,6 +22,9 @@ $$ \omega = \sum_{I} a_I \, dx_I , $$
 where the sum runs over the increasing lists $I$ of length $k$ and the coefficients $a_I$ are functions on $U$. At a point $\mathbf{x}$ it takes $k$ vectors to the number $\omega(\mathbf{x})(\mathbf{v}_1, \dots, \mathbf{v}_k) = \sum_I a_I(\mathbf{x}) \, dx_I(\mathbf{v}_1, \dots, \mathbf{v}_k)$. A $0$-form is a function on $U$.
 :::
 
+::: lean def:k-form
+:::
+
 There are $\binom{n}{k}$ increasing lists of length $k$, so a $k$-form on $\mathbb{R}^n$ has $\binom{n}{k}$ coefficients, and for $k > n$ the only $k$-form is 0. By the rules for the determinant (@def:determinant), $\omega(\mathbf{x})$ is linear in each vector, it changes its sign when two vectors change places, and it is 0 when two vectors are equal. The form $dx_1 \wedge \dots \wedge dx_n$ of degree $n$ gives the determinant of the $n$ vectors, the signed volume of their parallelepiped.
 
 ## The wedge product

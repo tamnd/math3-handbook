@@ -1,7 +1,7 @@
 ---
 title: Vành đa thức
 source: content/A4-rings/05-polynomial-rings/01-pring-polynomials.md
-source_hash: "77950d7e"
+source_hash: "898d0b5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Chữ $x$ là gì? Ở trường phổ thông nó đại diện cho một số. 
 ::: definition def:pring-polynomial-ring (Vành đa thức)
 Cho $R$ là một vành giao hoán. **Vành đa thức** $R[x]$ là tập các dãy $(a_0, a_1, a_2, \dots)$ các phần tử của $R$ chỉ có hữu hạn $a_i \neq 0$. Tổng được lấy theo từng số hạng. Tích của $(a_i)$ và $(b_j)$ là $(c_k)$ với
 $$ c_k = \sum_{i + j = k} a_i b_j = a_0 b_k + a_1 b_{k-1} + \dots + a_k b_0 . $$
+:::
+
+::: lean def:pring-polynomial-ring
 :::
 
 Các tiên đề vành được kiểm tra trực tiếp. Tổng cho mỗi $c_k$ là hữu hạn, và chỉ có hữu hạn $c_k$ khác không. Phần tử không là $(0, 0, \dots)$ và phần tử đơn vị là $(1, 0, 0, \dots)$. Về tính kết hợp, hệ số chỉ số $k$ trong cả $(fg)h$ và $f(gh)$ đều là tổng các $a_i b_j c_l$ trên $i + j + l = k$. Phép nhân giao hoán vì $R$ giao hoán.
@@ -72,6 +75,9 @@ Cho $f$ và $g$ là các đa thức khác không trong $R[x]$ với các hệ s�
 Đặt $m = \deg f$ và $n = \deg g$. Mọi hệ số có chỉ số lớn hơn $\max(m, n)$ đều bằng không trong $f$ và trong $g$, nên nó bằng không trong $f + g$. Trong tích, $c_k$ là tổng các số hạng $a_i b_j$ với $i + j = k$. Với $k > m + n$, mỗi số hạng có $i > m$ hoặc $j > n$, nên nó bằng không. Với $k = m + n$, số hạng duy nhất có thể khác không là $a_m b_n = ab$. Điều này cho phần 1 và phần 2. Phần 3 suy ra từ phần 2. Trong một miền nguyên, $ab \neq 0$ khi $a \neq 0$ và $b \neq 0$, nên $fg \neq 0$.
 :::
 
+::: lean prop:pring-degree
+:::
+
 Trên một vành có ước của không, bậc có thể giảm: trong $(\mathbb{Z}/6)[x]$, $(2x + 1)(3x + 1) = 6x^2 + 5x + 1 = 5x + 1$.
 
 ::: proposition prop:pring-units (Các phần tử khả nghịch của một vành đa thức)
@@ -80,6 +86,9 @@ Cho $R$ là một miền nguyên. Khi đó các phần tử khả nghịch của
 
 ::: proof
 Một phần tử khả nghịch $a$ của $R$ là một phần tử khả nghịch của $R[x]$, với cùng nghịch đảo. Ngược lại, cho $fg = 1$ trong $R[x]$. Khi đó $f \neq 0$ và $g \neq 0$, và @prop:pring-degree cho $\deg f + \deg g = \deg 1 = 0$. Vậy $f = a$ và $g = b$ là các hằng số, và $ab = 1$ trong $R$.
+:::
+
+::: lean prop:pring-units
 :::
 
 Vậy các phần tử khả nghịch của $\mathbb{Z}[x]$ là $\pm 1$, và các phần tử khả nghịch của $F[x]$ là các hằng số khác không, như trong A2. Giả thiết miền nguyên là cần thiết: Chương 1 đã tìm thấy $(2x + 1)^2 = 1$ trong $(\mathbb{Z}/4)[x]$. @exr:pring-nilpotent-units tìm mọi phần tử khả nghịch của $R[x]$ với mọi vành giao hoán $R$.
@@ -97,6 +106,9 @@ $$ \Phi(a_0 + a_1 x + \dots + a_m x^m) = \varphi(a_0) + \varphi(a_1) s + \dots +
 Một đồng cấu $\Phi$ có hai tính chất trên thỏa $\Phi(a_i x^i) = \Phi(a_i)\Phi(x)^i = \varphi(a_i) s^i$, và nó bảo toàn tổng. Vậy nó phải được cho bởi công thức, và có nhiều nhất một đồng cấu như vậy. Bây giờ định nghĩa $\Phi$ bằng công thức. Nó bảo toàn tổng, và $\Phi(1) = \varphi(1) = 1$. Với tích của $f = \sum a_i x^i$ và $g = \sum b_j x^j$,
 $$ \Phi(f)\Phi(g) = \sum_{i, j} \varphi(a_i)\varphi(b_j) s^{i + j} = \sum_k \Big( \sum_{i + j = k} \varphi(a_i b_j) \Big) s^k = \Phi(fg) . $$
 Bước đầu tiên dùng $s^i \varphi(b_j) = \varphi(b_j) s^i$, nên nó cần $S$ giao hoán.
+:::
+
+::: lean prop:pring-universal
 :::
 
 Ta viết $f(s)$ cho $\Phi(f)$ khi $\varphi$ đã rõ. Mệnh đề này cho phần lớn các đồng cấu của tập sách này.

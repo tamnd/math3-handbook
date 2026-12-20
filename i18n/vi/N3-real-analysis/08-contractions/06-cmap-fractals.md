@@ -1,7 +1,7 @@
 ---
 title: Hệ hàm lặp
 source: content/N3-real-analysis/08-contractions/06-cmap-fractals.md
-source_hash: "090f7c7b"
+source_hash: "832e4973"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $(X, d)$ là một không gian mêtric, và cho $\mathcal{K}(X)$ là tập c
 ::: definition def:cmap-hausdorff-distance (Khoảng cách Hausdorff)
 **Khoảng cách Hausdorff** của $A, B \in \mathcal{K}(X)$ là
 $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big) . $$
+:::
+
+::: lean def:cmap-hausdorff-distance
 :::
 
 Vậy $d_H(A, B) \le \varepsilon$ khi và chỉ khi $A \subseteq B_\varepsilon$ và $B \subseteq A_\varepsilon$. Mỗi tập phải nằm gần tập kia, và một bao hàm là chưa đủ. Trong @fig:cmap-hausdorff-distance, hình tròn nằm gần đoạn thẳng, trong khi một đầu của đoạn thẳng ở xa hình tròn.
@@ -33,6 +36,9 @@ Các tập compact bị chặn (@prop:cpt-closed-bounded), nên $d_H(A, B)$ hữ
 Với bất đẳng thức tam giác, cho $A, B, C \in \mathcal{K}(X)$ và $a \in A$. Theo @cor:mcont-nearest-point, có một $b \in B$ với $d(a, b) = d(a, B)$. Khi đó
 $$ d(a, C) \le d(a, b) + d(b, C) \le d_H(A, B) + d_H(B, C) . $$
 Cận cho $d(c, A)$ với $c \in C$ cũng vậy, với vai trò của $A$ và $C$ đổi cho nhau.
+:::
+
+::: lean prop:cmap-hausdorff-metric
 :::
 
 ::: example ex:cmap-hausdorff-cantor (Các bước dựng tập Cantor)
@@ -56,11 +62,17 @@ $$ A = \{ x \in X : d(x, A_k) \to 0 \text{ khi } k \to \infty \} . $$
 *Bước 3: $A$ compact.* Hàm $x \mapsto d(x, A_k)$ là một hàm Lipschitz với hằng số $1$ (@prop:ms-distance-to-set-lipschitz). Cho $y_m \in A$ với $y_m \to y$. Khi đó $d(y, A_k) \le d(y, y_m) + d(y_m, A_k) \le d(y, y_m) + 2^{1-k}$ theo Bước 2, nên $d(y, A_k) \to 0$, và $y \in A$. Vậy $A$ đóng, và đầy đủ theo @thm:cmpl-closed-subspace. Cho $\varepsilon > 0$, lấy $k$ với $2^{1-k} < \varepsilon$, và một $\varepsilon$-lưới hữu hạn $N$ của tập compact $A_k$. Mỗi điểm của $A$ cách $A_k$ không quá $2^{1-k}$ theo Bước 2, nên cách $N$ không quá $2\varepsilon$. Vậy $A$ hoàn toàn bị chặn, và compact theo @cor:cpt-closed-totally-bounded. Theo Bước 1 và 2, $d_H(A_k, A) \le 2^{1-k} \to 0$.
 :::
 
+::: lean thm:cmap-hausdorff-complete
+:::
+
 ## Hệ hàm lặp
 
 ::: definition def:cmap-ifs (Hệ hàm lặp)
 Cho $X$ là một không gian mêtric đầy đủ. Một **hệ hàm lặp** trên $X$ là một danh sách hữu hạn $f_1, \dots, f_m$ các ánh xạ co của $X$. Toán tử Hutchinson của nó biến một tập $A \subseteq X$ thành
 $$ H(A) = f_1(A) \cup f_2(A) \cup \cdots \cup f_m(A) . $$
+:::
+
+::: lean def:cmap-ifs
 :::
 
 ::: theorem thm:cmap-hutchinson (Định lý Hutchinson)

@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-abc-left-exact.py in Vietnamese.
+'(a)~a short exact sequence': '(a)~một dãy khớp ngắn'
+'$\text{not onto}$': '$\text{không toàn ánh}$'
+'(b)~after $\operatorname{Hom}(\mathbb{Z}/2, -)$': '(b)~sau khi áp dụng $\operatorname{Hom}(\mathbb{Z}/2, -)$'

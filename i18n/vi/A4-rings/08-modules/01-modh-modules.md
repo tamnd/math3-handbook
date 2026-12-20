@@ -1,7 +1,7 @@
 ---
 title: Môđun
 source: content/A4-rings/08-modules/01-modh-modules.md
-source_hash: "fb4e3157"
+source_hash: "ca0ed92a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $R$ là một vành giao hoán. Một **môđun** trên $R$, hay một $R$-m
 4. $1m = m$.
 :::
 
+::: lean def:modh-module
+:::
+
 Đây là các tiên đề của một không gian vectơ, với trường được thay bằng một vành. Các phần tử của $R$ là các *vô hướng*. Các quy tắc dấu suy ra từ các tiên đề, như đối với không gian vectơ.
 
 ::: proposition prop:modh-signs (Quy tắc dấu)
@@ -27,6 +30,9 @@ Trong một $R$-môđun $M$, với mọi $r \in R$ và $m \in M$: $0m = 0$, $r0 
 
 ::: proof
 Theo tiên đề 2, $0m = (0 + 0)m = 0m + 0m$, và cộng $-(0m)$ vào hai vế cho $0m = 0$. Tương tự tiên đề 1 cho $r0 = r0 + r0$, nên $r0 = 0$. Khi đó $rm + (-r)m = (r + (-r))m = 0m = 0$, nên $(-r)m = -(rm)$. Lấy $r = 1$ và dùng tiên đề 4 để được $(-1)m = -m$.
+:::
+
+::: lean prop:modh-signs
 :::
 
 ## Ví dụ
@@ -49,6 +55,9 @@ Mọi nhóm abel $A$ là một $\mathbb{Z}$-môđun, với $na$ như trên, và 
 Bốn tiên đề là các luật của bội: $n(a + b) = na + nb$ vì $A$ abel, $(n + k)a = na + ka$, $(nk)a = n(ka)$ và $1a = a$. Về tính duy nhất, giả sử $(n, a) \mapsto n * a$ là một phép nhân khác như vậy. Các tiên đề 4 và 2 cho $1 * a = a$ và $(n + 1) * a = n * a + a$, nên bằng quy nạp $n * a = na$ với $n \geq 0$. Theo @prop:modh-signs, $(-n) * a = -(n * a) = -(na)$, nên $n * a = na$ với mọi $n$.
 :::
 
+::: lean prop:modh-abelian-z
+:::
+
 Vậy một $\mathbb{Z}$-môđun không gì khác hơn là một nhóm abel. Mọi điều chương này chứng minh về môđun đều đúng cho nhóm abel, và A3, Chương 8 là trường hợp $R = \mathbb{Z}$ của Chương 9.
 
 Họ thứ ba đến từ A2, Chương 7. Cho $T$ là một toán tử tuyến tính trên một không gian vectơ $V$ trên một trường $F$. Với một đa thức $f \in F[x]$, đặt $f \cdot v = f(T) v$. Điều này biến $V$ thành một $F[x]$-môđun, viết là $V_T$ (@def:rcf-module-of-operator). Các tiên đề đúng vì $(fg)(T) = f(T) g(T)$ và $(f + g)(T) = f(T) + g(T)$. Các hằng số tác động như vô hướng, và $x$ tác động như $T$.
@@ -69,6 +78,9 @@ Môđun $V_T$ có nhiều cấu trúc hơn không gian vectơ $V$. Một không 
 Cho $M$ và $N$ là các $R$-môđun. Một **đồng cấu môđun** $\varphi: M \to N$, hay một ánh xạ $R$-tuyến tính, là một ánh xạ với
 $$ \varphi(m + m') = \varphi(m) + \varphi(m') \quad\text{và}\quad \varphi(rm) = r \varphi(m) $$
 với mọi $m, m' \in M$ và $r \in R$. Một đồng cấu là song ánh là một *đẳng cấu*, và $M \cong N$ có nghĩa là có một đẳng cấu như vậy.
+:::
+
+::: lean def:modh-homomorphism
 :::
 
 Nghịch đảo của một đẳng cấu là một đồng cấu, theo cùng chứng minh ngắn như với ánh xạ tuyến tính. Hợp của các đồng cấu là một đồng cấu.

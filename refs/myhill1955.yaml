@@ -1,0 +1,12 @@
+key: myhill1955
+type: article
+authors: [John Myhill]
+last_names: [Myhill]
+title: Creative sets
+journal: Zeitschrift für mathematische Logik und Grundlagen der Mathematik
+volume: 1
+year: 1955
+pages: 97-108
+doi: 10.1002/malq.19550010205
+open: false
+note: Proves that creative sets are one-one complete and that one-one equivalent sets are recursively isomorphic.

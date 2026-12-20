@@ -1,7 +1,7 @@
 ---
 title: Tập mở và tính liên tục
 source: content/N3-real-analysis/05-continuous-maps/02-mcont-open-preimage.md
-source_hash: "d3282976"
+source_hash: "3259f123"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với một ánh xạ $f \colon X \to Y$ giữa các không gian mêtric, các �
 *(2) suy ra (1).* Cho $x \in X$ và $\varepsilon > 0$. Hình cầu $V = B(f(x), \varepsilon)$ là mở, nên $f^{-1}(V)$ là một tập mở chứa $x$. Một hình cầu $B(x, \delta)$ nào đó nằm trong nó, và điều này nói rằng $f(B(x, \delta)) \subseteq B(f(x), \varepsilon)$.
 
 *(2) tương đương với (3).* Một tập là đóng khi và chỉ khi phần bù của nó là mở, và $f^{-1}(Y \setminus V) = X \setminus f^{-1}(V)$.
+:::
+
+::: lean thm:mcont-open-preimage
 :::
 
 Định lý cho một cách nhanh để thấy một tập là mở hay đóng: viết nó dưới dạng một nghịch ảnh. Với một hàm liên tục $g \colon X \to \mathbb{R}$ và một số $c$, tập $\{ x : g(x) < c \}$ là nghịch ảnh của khoảng mở $(-\infty, c)$, nên nó mở. Các tập $\{ x : g(x) \le c \}$ và $\{ x : g(x) = c \}$ là nghịch ảnh của các tập đóng, nên chúng đóng. Đặc biệt, tập không điểm của một hàm liên tục là đóng.

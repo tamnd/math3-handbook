@@ -20,6 +20,9 @@ $$ L(\boldsymbol{\delta}) = \int_c^d \lVert \boldsymbol{\gamma}'(\varphi(u)) \rV
 If $\varphi' < 0$ then $|\varphi'| = -\varphi'$, the ends change places, and the same computation gives the same result.
 :::
 
+::: lean prop:cur-length-invariant
+:::
+
 ## The arc length function
 
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be a regular curve. Its **arc length function** measures the distance along the curve from the start:

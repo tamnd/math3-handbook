@@ -24,6 +24,9 @@ Let $A \subseteq \mathbb{R}^n$ be path-connected and let $f \colon A \to \mathbb
 Let $\boldsymbol{\gamma}$ be a path in $A$ from $\mathbf{a}$ to $\mathbf{b}$. The function $g = f \circ \boldsymbol{\gamma} \colon [0, 1] \to \mathbb{R}$ is continuous by @prop:top-continuity-rules, with $g(0) = f(\mathbf{a})$ and $g(1) = f(\mathbf{b})$. By @thm:intermediate-value there is a $t \in [0, 1]$ with $g(t) = c$. Take $\mathbf{x} = \boldsymbol{\gamma}(t)$.
 :::
 
+::: lean prop:path-connected-ivt
+:::
+
 The proposition proves that a set is not path-connected. On the set $A = \{(x, y) : |x| \ge 1\}$ of @fig:top-path-connected (b), the function $f(x, y) = x$ takes the values $-1$ and $1$ but not the value 0. So $A$ is not path-connected. In the same way, the set $\{(x, y) : xy \ne 0\}$, the plane with the two axes removed, is not path-connected: $f(x, y) = xy$ takes the values $\pm 1$ but not 0.
 
 ::: example ex:top-sphere-antipodal (Temperatures on a circle)

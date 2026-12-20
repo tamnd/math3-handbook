@@ -1,7 +1,7 @@
 ---
 title: Các không gian hàm là đầy đủ
 source: content/N3-real-analysis/03-complete-spaces/03-cmpl-function-spaces.md
-source_hash: "e391921b"
+source_hash: "9197e9ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon . $$
 Cho $m \to \infty$. Vế trái dần tới $|f_n(x) - f(x)|$, nên $|f_n(x) - f(x)| \le \varepsilon$. Điều này đúng với mỗi $x$ với cùng một $N$. Lấy $n = N$ ta được $|f(x)| \le |f_N(x)| + \varepsilon$, nên $f$ bị chặn và nằm trong $B(X)$. Lấy cận trên đúng theo $x$ ta được $d_\infty(f_n, f) \le \varepsilon$ với mỗi $n \ge N$. Vậy $f_n \to f$ trong $B(X)$.
 :::
 
+::: lean thm:cmpl-bounded-functions
+:::
+
 Giới hạn $f$ trong chứng minh là giới hạn từng điểm của các $f_n$, và sự hội tụ là đều, như trong tiêu chuẩn Cauchy cho hội tụ đều của N1 (@prop:uniform-cauchy). @fig:cmpl-uniform-limit cho thấy dải có nửa bề rộng $\varepsilon$ quanh $f_N$ chứa mọi số hạng về sau và giới hạn.
 
 ::: figure fig:cmpl-uniform-limit {fig=n3-cmpl-uniform-limit width=0.8}
@@ -36,6 +39,9 @@ Không gian $C[a, b]$ với khoảng cách đều $d_\infty$ là đầy đủ.
 Một giới hạn trong $B([a, b])$ của các hàm liên tục là một giới hạn đều, nên nó liên tục theo @thm:uniform-limit-continuous. Vậy $C[a, b]$ là một tập đóng của $B([a, b])$ theo @thm:mtop-closed-sequential, và nó đầy đủ theo @thm:cmpl-closed-subspace.
 :::
 
+::: lean cor:cmpl-continuous-functions
+:::
+
 Cùng ý tưởng cố định $N$ và cho chỉ số còn lại dần tới vô cùng áp dụng được cho tổng các bình phương trong $\ell^2$, xét từng tổng riêng một.
 
 ::: proposition prop:cmpl-l2-complete (Không gian $\ell^2$ là đầy đủ)
@@ -48,6 +54,9 @@ Cho $(x^{(n)})$ là một dãy Cauchy của $\ell^2$, và viết $x^{(n)}_k$ cho
 Cho $\varepsilon > 0$, và chọn $N$ với $d_2(x^{(n)}, x^{(m)}) < \varepsilon$ với $m, n \ge N$. Cố định $n \ge N$ và một số $K$. Với $m \ge N$,
 $$ \sum_{k=1}^K \big( x^{(n)}_k - x^{(m)}_k \big)^2 \le d_2\big(x^{(n)}, x^{(m)}\big)^2 < \varepsilon^2 . $$
 Cho $m \to \infty$ trong tổng hữu hạn này: $\sum_{k=1}^K (x^{(n)}_k - y_k)^2 \le \varepsilon^2$. Cận này đúng với mỗi $K$, nên chuỗi $\sum_k (x^{(n)}_k - y_k)^2$ hội tụ với tổng không quá $\varepsilon^2$. Vậy dãy $x^{(n)} - y$ nằm trong $\ell^2$. Vì $(a - b)^2 \le 2a^2 + 2b^2$ với $a$ và $b$ thực, hiệu của hai dãy thuộc $\ell^2$ nằm trong $\ell^2$. Vậy $y = x^{(n)} - (x^{(n)} - y)$ nằm trong $\ell^2$. Cuối cùng $d_2(x^{(n)}, y) \le \varepsilon$ với mỗi $n \ge N$, nên $x^{(n)} \to y$.
+:::
+
+::: lean prop:cmpl-l2-complete
 :::
 
 Cùng chứng minh đó với tổng các giá trị tuyệt đối cho thấy $\ell^1$ là đầy đủ (@exr:cmpl-l1-complete).

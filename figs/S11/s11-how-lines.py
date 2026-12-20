@@ -10,11 +10,25 @@ X0, X1, Y0, Y1 = -3.5, 3, -2, 12
 W = (X1 - X0) * SX + 0.5
 
 
+def ticks_on_top(code: str) -> tuple[str, str]:
+    """Split the axes code into the drawing and the tick labels. The tick labels get a white halo (with the same
+    place as before) and are drawn after the lines, which cross some of them."""
+    rest, ticks = [], []
+    for ln in code.splitlines(keepends=True):
+        if ln.startswith("\\node[ink, ") and "font=\\scriptsize" in ln:
+            ticks.append(ln.replace("\\node[ink, ", "\\node[ink, fill=white, inner sep=1pt, outer sep=1.5pt, ", 1))
+        else:
+            rest.append(ln)
+    return "".join(rest), "".join(ticks)
+
+
 def graph(lines, meet=None, extra=""):
     out = f"\\begin{{scope}}[shift={{({-X0 * SX:.3f},{-Y0 * SY:.3f})}}]\n"
-    out += axes(X0, X1, Y0, Y1, SX, SY, ystep=2, ylabel_every=4, xlabel_every=2)
+    code, ticks = ticks_on_top(axes(X0, X1, Y0, Y1, SX, SY, ystep=2, ylabel_every=4, xlabel_every=2))
+    out += code
     for a, b, style, lab, at, pos in lines:
         out += line(a, b, X0, X1, Y0, Y1, SX, SY, style=style, label=lab, at=at, pos=pos)
+    out += ticks
     if meet:
         out += dot(meet[0] * SX, meet[1] * SY, True, r=0.07)
     return out + extra + "\\end{scope}\n"

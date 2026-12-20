@@ -1,7 +1,7 @@
 ---
 title: Phép đổi biến tuyến tính
 source: content/N2-multivariable-calculus/11-change-of-variables/01-cov-linear.md
-source_hash: "05d5879c"
+source_hash: "89d9cb9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Cho $A$ là một ma trận khả nghịch cỡ $n \times n$ và cho $D \subsete
 $$ v\big( A(D) \big) = |\det A| \, v(D) . $$ {#eq:cov-linear-volume}
 Nếu $f$ bị chặn và liên tục trên $A(D)$, thì
 $$ \int_{A(D)} f = |\det A| \int_D f \circ A . $$ {#eq:cov-linear-integral}
+:::
+
+::: lean thm:linear-change-volume
 :::
 
 @fig:cov-det-volume cho thấy hình ảnh trong mặt phẳng. Lưới các hình vuông đơn vị biến thành một lưới các hình bình hành bằng nhau, và mỗi hình bình hành có diện tích $|\det A|$. Một tập gồm nhiều hình vuông nhỏ biến thành một tập gồm cùng số hình bình hành nhỏ.

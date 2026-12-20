@@ -10,6 +10,9 @@ $$ d_Y(f(x), f(x')) = d_X(x, x') \quad \text{for all } x, x' \in X . $$
 An **isometry** is an isometric embedding that is onto $Y$. When there is an isometry from $X$ onto $Y$, the two spaces are **isometric**.
 :::
 
+::: lean def:ms-isometry
+:::
+
 An isometric embedding is injective: if $f(x) = f(x')$, then $d_X(x, x') = 0$, so $x = x'$. An isometry is thus a bijection, and its inverse is an isometry from $Y$ onto $X$. The composite of two isometric embeddings is an isometric embedding. Each property of a metric space that is stated in terms of the metric only, such as being bounded or the diameter of a set, is the same for two isometric spaces.
 
 An isometric embedding $f \colon X \to Y$ makes $X$ an isometric copy of the subspace $f(X)$ of $Y$. So a space that seems new is often a subspace of a known one up to isometry. By @exr:ms-kuratowski, each metric space is isometric to a subspace of a space $B(X)$ of bounded functions.
@@ -43,6 +46,9 @@ $$ d_1(p, q) = a + b , \qquad d_2(p, q) = \sqrt{a^2 + b^2} , \qquad d_\infty(p, 
 These three functions are the **product metrics** on $X \times Y$.
 :::
 
+::: lean def:ms-product-metric
+:::
+
 ::: proposition prop:ms-product-metric (The product metrics are metrics)
 The functions $d_1$, $d_2$ and $d_\infty$ are metrics on $X \times Y$, and
 $$ d_\infty \le d_2 \le d_1 \le 2\, d_\infty . $$ {#eq:ms-product-comparison}
@@ -56,6 +62,9 @@ $$ d_2(p, r) = \sqrt{a''^2 + b''^2} \le \sqrt{(a + a')^2 + (b + b')^2} \le \sqrt
 The last step is the triangle inequality of $d_2$ in the plane (@prop:ms-euclidean-triangle) for the vectors $(a, b)$ and $(a', b')$.
 
 The comparison holds for any two numbers $a, b \ge 0$, as in @eq:ms-plane-comparison: $\max(a, b)^2 \le a^2 + b^2 \le (a + b)^2$, and $a + b \le 2 \max(a, b)$.
+:::
+
+::: lean prop:ms-product-metric
 :::
 
 The product with any of the three metrics makes the maps $x \mapsto (x, y_0)$ isometric embeddings of $X$ in $X \times Y$, for each fixed $y_0 \in Y$. For $X = Y = \mathbb{R}$ the three product metrics are the metrics $d_1$, $d_2$ and $d_\infty$ of the plane. The construction extends to $n$ factors with the same formulas, $\sum a_i$, $(\sum a_i^2)^{1/2}$ and $\max a_i$, and the comparison becomes $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.

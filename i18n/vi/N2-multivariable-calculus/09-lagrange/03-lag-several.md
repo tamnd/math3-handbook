@@ -1,7 +1,7 @@
 ---
 title: Nhiều ràng buộc
 source: content/N2-multivariable-calculus/09-lagrange/03-lag-several.md
-source_hash: "3b0fa0c9"
+source_hash: "262c6518"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ \nabla f(\mathbf{a}) = \lambda_1 \nabla g_1(\mathbf{a}) + \dots + \lambda_m \
 Nếu $m = n$, $n$ gradient độc lập lập thành một cơ sở của $\mathbb{R}^n$, và khẳng định là hiển nhiên. Vậy cho $m < n$, và đặt $M = D\mathbf{g}(\mathbf{a})$. Với mỗi $\mathbf{v}$ thuộc không gian null $N(M)$, @lem:lag-tangent-curves cho một đường cong trong $S$ đi qua $\mathbf{a}$ với vận tốc $\mathbf{v}$, và @prop:lag-curve-velocity cho $\nabla f(\mathbf{a}) \cdot \mathbf{v} = 0$. Vậy $\nabla f(\mathbf{a})$ thuộc $N(M)^\perp$.
 
 Theo @prop:fundamental-orthogonality, $N(M) = C(M^T)^\perp$, và theo @thm:complement, $N(M)^\perp = (C(M^T)^\perp)^\perp = C(M^T)$. Không gian cột $C(M^T)$ là tập các tổ hợp của các hàng của $M$, tức là các gradient $\nabla g_i(\mathbf{a})$. Vậy $\nabla f(\mathbf{a})$ là một tổ hợp như vậy, và đó là @eq:lag-several-rule. Các số $\lambda_i$ là duy nhất vì các gradient độc lập.
+:::
+
+::: lean thm:lagrange-several-constraints
 :::
 
 Các số $\lambda_1, \dots, \lambda_m$ lại là các nhân tử Lagrange, mỗi số cho một ràng buộc, và hàm Lagrange là

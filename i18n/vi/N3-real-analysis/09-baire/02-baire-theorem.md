@@ -1,7 +1,7 @@
 ---
 title: Định lý phạm trù Baire
 source: content/N3-real-analysis/09-baire/02-baire-theorem.md
-source_hash: "b204322a"
+source_hash: "85b5af9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $n \ge 2$, và giả sử đã chọn được $B_{n-1} = \overline{B}(c_{n-
 $$ B_n \subseteq B_{n-1} \cap U_n , \qquad r_n \le 2^{1-n} . $$ {#eq:baire-nested}
 
 Các tập $B_n$ khác rỗng, đóng và lồng nhau, và đường kính của chúng không quá $2r_n \to 0$. Vì $X$ đầy đủ, chúng có một điểm chung $x$ theo định lý giao Cantor (@thm:cmpl-cantor-intersection). Với mỗi $n$, $x \in B_n \subseteq U_n$ theo @eq:baire-nested, và $x \in B_1 \subseteq W$. Vậy $W$ giao với $\bigcap_n U_n$. Vì $W$ là một tập mở khác rỗng tùy ý, $\bigcap_n U_n$ trù mật.
+:::
+
+::: lean thm:baire-category
 :::
 
 @fig:baire-nested-balls minh họa cách dựng trong mặt phẳng, ở đó mỗi $U_n$ là phần bù của một đường cong. Các đường cong là tập đóng và không chứa hình tròn nào, nên phần bù của chúng là các tập mở trù mật. Mỗi hình cầu mới nằm trong hình cầu trước và không giao với đường cong tiếp theo.
@@ -49,6 +52,9 @@ Cho $X$ là một không gian mêtric đầy đủ khác rỗng.
 3. Tập $A_n = F_n \setminus \operatorname{int} F_n$ là tập đóng, vì là giao của $F_n$ với tập đóng $X \setminus \operatorname{int} F_n$. Phần trong của nó rỗng: một tập mở nằm trong $A_n$ thì nằm trong $F_n$, nên nằm trong $\operatorname{int} F_n$, và nó cũng không giao với $\operatorname{int} F_n$. Vậy mỗi $A_n$ không đâu trù mật. Cho $V$ là tập mở $X \setminus \overline{\bigcup_n \operatorname{int} F_n}$. Mỗi điểm của $V$ nằm trong một $F_n$ nào đó và không nằm trong $\operatorname{int} F_n$ nào, nên nó nằm trong một $A_n$ nào đó. Vậy $V \subseteq \bigcup_n A_n$ là tập gầy, và $V = \varnothing$ theo phần 2. Điều này nói rằng $\bigcup_n \operatorname{int} F_n$ trù mật.
 :::
 
+::: lean cor:baire-category
+:::
+
 Phần 3 là dạng mà phần lớn các ứng dụng dùng. Một không gian đầy đủ được phủ bởi đếm được các tập đóng thì có một hình cầu nằm trong một tập trong số đó. Các ứng dụng ở những mục sau chọn các tập đóng $F_n$ bằng một cận phụ thuộc số $n$, rồi phần 3 cho một hình cầu trên đó cận ấy đúng.
 
 ## Không gian Baire
@@ -57,6 +63,9 @@ Kết luận của @thm:baire-category chỉ nói về các tập mở và các 
 
 ::: definition def:baire-space (Không gian Baire)
 Một không gian mêtric $X$ là một **không gian Baire** khi mỗi giao đếm được của các tập mở trù mật của $X$ đều trù mật trong $X$.
+:::
+
+::: lean def:baire-space
 :::
 
 Vậy @thm:baire-category nói rằng mỗi không gian mêtric đầy đủ là một không gian Baire. Các chứng minh của @prop:baire-residual-dense-open và @cor:baire-category chỉ dùng tính chất này, nên hệ quả đúng trong mỗi không gian Baire khác rỗng.

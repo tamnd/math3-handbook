@@ -75,6 +75,9 @@ $$ \nu(\mathbf{a}) \le \nu(\mathbf{x}_{k_j}) + \nu(\mathbf{a} - \mathbf{x}_{k_j}
 The right side tends to 0, so $\nu(\mathbf{a}) = 0$ and $\mathbf{a} = \mathbf{0}$ by rule 1. This contradicts $\lVert \mathbf{a} \rVert = 1$.
 :::
 
+::: lean thm:norms-equivalent
+:::
+
 The step with the subsequences is the Bolzano-Weierstrass theorem in $\mathbb{R}^n$, which Chapter 2 proves in full (@thm:bolzano-weierstrass-rn). @exr:rn-norms-compact gives a second proof of the lower bound, with the extreme value theorem of Chapter 2.
 
 Chapter 2 defines the limit of a sequence of points: $\mathbf{x}_k \to \mathbf{a}$ when $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$. If $\nu$ is another norm, then $c \lVert \mathbf{x}_k - \mathbf{a} \rVert \le \nu(\mathbf{x}_k - \mathbf{a}) \le C \lVert \mathbf{x}_k - \mathbf{a} \rVert$, so $\nu(\mathbf{x}_k - \mathbf{a}) \to 0$ exactly when $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$. All norms give the same convergent sequences with the same limits, and so the same continuous functions. With the max norm, $\mathbf{x}_k \to \mathbf{a}$ means that each coordinate converges. We may choose in each proof the norm that makes it shortest.

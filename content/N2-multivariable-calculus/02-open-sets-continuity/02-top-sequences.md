@@ -20,6 +20,9 @@ $$ \lVert \mathbf{x}_k - \mathbf{a} \rVert \le |x_{k,1} - a_1| + \dots + |x_{k,n
 If each coordinate converges, the right side is a sum of $n$ sequences that tend to 0, so it tends to 0, and $\mathbf{x}_k \to \mathbf{a}$ by the squeeze theorem.
 :::
 
+::: lean prop:coordinatewise-convergence
+:::
+
 ::: example ex:top-sequence-limits (Limits in $\mathbb{R}^3$)
 The sequence $\mathbf{x}_k = \big( 1/k, \ k/(k + 1), \ 2^{-k} \big)$ converges to $(0, 1, 0)$, since the three coordinates converge to 0, 1 and 0. The sequence $\mathbf{y}_k = \big( 1/k, (-1)^k \big)$ in $\mathbb{R}^2$ diverges: its second coordinate has no limit. Its points jump between two clusters, near $(0, 1)$ and near $(0, -1)$.
 :::

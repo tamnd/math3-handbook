@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ co và định lý điểm bất động
 source: content/N3-real-analysis/08-contractions/01-cmap-banach.md
-source_hash: "fd40286a"
+source_hash: "9d51e966"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một [điểm bất động]{.idx} của một ánh xạ $f \colon X \to X$ là
 Cho $(X, d)$ là một không gian mêtric. Một ánh xạ $f \colon X \to X$ là một **ánh xạ co trên không gian mêtric**, hay gọn hơn là một ánh xạ co, nếu có một số $L$ với $0 \le L < 1$ và
 $$ d(f(x), f(y)) \le L \, d(x, y) \qquad \text{với mọi } x, y \in X . $$ {#eq:cmap-contraction}
 Một số $L$ như vậy là một hằng số co của $f$.
+:::
+
+::: lean def:cmap-contraction
 :::
 
 Một ánh xạ co là một ánh xạ Lipschitz với hằng số nhỏ hơn $1$ (@def:mcont-lipschitz), nên nó liên tục. Trong @fig:cmap-shrinking-images, một ánh xạ co của mặt phẳng biến một hình tròn vào một hình tròn nhỏ hơn, rồi lại vào một hình tròn nhỏ hơn nữa, và các ảnh khép lại tại một điểm.
@@ -37,6 +40,9 @@ Với $n \ge 1$, @eq:cmap-contraction cho $d(x_n, x_{n+1}) = d(f(x_{n-1}), f(x_n
 Ánh xạ $f$ liên tục, nên $f(x_n) \to f(p)$. Nhưng $f(x_n) = x_{n+1} \to p$, và một dãy có nhiều nhất một giới hạn (@prop:mtop-limit-unique). Vậy $f(p) = p$. Nếu $q$ là một điểm bất động thứ hai, thì $d(p, q) = d(f(p), f(q)) \le L \, d(p, q)$. Vì $L < 1$, điều này buộc $d(p, q) = 0$, nên $q = p$. Điều này chứng minh phần 1 và 2. Với phần 3, cho $m \to \infty$ trong cận của $d(x_n, x_m)$, dùng tính liên tục của khoảng cách.
 :::
 
+::: lean thm:cmap-banach
+:::
+
 Cận tiên nghiệm cho biết trước cần bao nhiêu bước để đạt một độ chính xác mong muốn. Một cận thứ hai dùng bước cuối cùng của phép lặp, và nó thường sắc hơn nhiều.
 
 ::: proposition prop:cmap-a-posteriori (Cận hậu nghiệm)
@@ -47,6 +53,9 @@ và các bước lặp thỏa mãn $d(x_n, p) \le \dfrac{L}{1 - L} \, d(x_{n-1},
 
 ::: proof
 Theo bất đẳng thức tam giác, $d(x, p) \le d(x, f(x)) + d(f(x), f(p)) \le d(x, f(x)) + L \, d(x, p)$. Chuyển số hạng cuối sang vế trái và chia cho $1 - L$. Với cận thứ hai, $d(x_n, p) = d(f(x_{n-1}), f(p)) \le L \, d(x_{n-1}, p)$, và @eq:cmap-distance-bound với $x = x_{n-1}$ cho $d(x_{n-1}, p) \le d(x_{n-1}, x_n)/(1 - L)$.
+:::
+
+::: lean prop:cmap-a-posteriori
 :::
 
 Cận @eq:cmap-distance-bound nói nhiều hơn cận cho các bước lặp. Một điểm mà $f$ chỉ dịch đi một chút thì ở gần điểm bất động. Vậy độ lớn của $d(x, f(x))$ kiểm tra được mọi nghiệm xấp xỉ, dù nó đến từ đâu.

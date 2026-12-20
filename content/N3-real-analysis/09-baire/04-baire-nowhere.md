@@ -21,6 +21,9 @@ Let $0 < a < 1$ and $b > 1$. The **Weierstrass function** with the constants $a$
 $$ W(x) = \sum_{k=0}^\infty a^k \cos(b^k \pi x) , \qquad x \in \mathbb{R} . $$ {#eq:baire-weierstrass}
 :::
 
+::: lean def:baire-weierstrass-function
+:::
+
 The terms are continuous, and $|a^k \cos(b^k \pi x)| \le a^k$ with $\sum a^k < \infty$. So the series converges uniformly by the Weierstrass M-test (@thm:weierstrass-m-test), and $W$ is continuous. When $ab < 1$ the series of the derivatives, with the terms $-\pi (ab)^k \sin(b^k \pi x)$, also converges uniformly, and $W$ is differentiable at each point. The interesting case is $ab \ge 1$. Weierstrass proved in 1872 that $W$ has no derivative at any point when $b$ is an odd integer and $ab > 1 + \tfrac{3\pi}{2}$ [@duboisreymond1875]. We give his proof.
 
 ::: proposition prop:baire-weierstrass-function (Weierstrass's function has no derivative)

@@ -8,8 +8,14 @@ A bounded set lies in one ball. In $\mathbb{R}^m$ a bounded set also lies in fin
 Let $A$ be a subset of a metric space $X$ and let $\varepsilon > 0$. A set $S \subseteq X$ is an **ε-net** of $A$ when each point of $A$ lies at distance less than $\varepsilon$ from some point of $S$. In other words, $A \subseteq \bigcup_{s \in S} B(s, \varepsilon)$.
 :::
 
+::: lean def:cpt-epsilon-net
+:::
+
 ::: definition def:cpt-totally-bounded (Totally bounded set)
 A subset $A$ of a metric space is **totally bounded** when for each $\varepsilon > 0$ it has a finite $\varepsilon$-net.
+:::
+
+::: lean def:cpt-totally-bounded
 :::
 
 The points of an $\varepsilon$-net may lie outside $A$. This makes it plain that a subset of a totally bounded set is totally bounded, since an $\varepsilon$-net of the larger set is one of the smaller set. In the proofs below we often want the points inside $A$, and the next proposition shows that we lose only a factor of 2.
@@ -20,6 +26,9 @@ If $A$ has a finite $\varepsilon$-net with $n$ points, then $A$ has a $2\varepsi
 
 ::: proof
 Let $S$ be an $\varepsilon$-net of $A$ with $n$ points. For each $s \in S$ whose ball $B(s, \varepsilon)$ meets $A$, choose a point $a_s \in A \cap B(s, \varepsilon)$. Each $x \in A$ lies in some $B(s, \varepsilon)$, and then $d(x, a_s) \le d(x, s) + d(s, a_s) < 2\varepsilon$. So the points $a_s$ form a $2\varepsilon$-net of $A$.
+:::
+
+::: lean prop:cpt-net-inside
 :::
 
 For a set $A$ and $\varepsilon > 0$, the least number of points of an $\varepsilon$-net of $A$ that consists of points of $A$ is the [covering number]{.idx} $N(A, \varepsilon)$. It is finite for each $\varepsilon$ exactly when $A$ is totally bounded, and it grows as $\varepsilon$ shrinks. For the interval $[0, 1]$, the open intervals of length $2\varepsilon$ about $n$ points cover $[0, 1]$ exactly when $2\varepsilon n > 1$ for a good choice of the points, so $N([0, 1], \varepsilon) = \lfloor 1/(2\varepsilon) \rfloor + 1$. The net in @fig:cpt-epsilon-net consists of points of the set itself, as @prop:cpt-net-inside allows.
@@ -38,6 +47,9 @@ Each bounded subset of $\mathbb{R}^m$, with any of the metrics $d_1$, $d_2$ and 
 
 ::: proof
 Let $A$ be bounded, so that $A$ lies in a cube $[-R, R]^m$. Let $\varepsilon > 0$, put $h = \varepsilon / m$, and let $G$ be the set of the points whose coordinates are integer multiples of $h$ in $[-R - h, R + h]$. It is finite. Each $x \in A$ has a point $g \in G$ with $|x_j - g_j| \le h/2$ for each $j$, by rounding each coordinate to a nearest multiple of $h$. Then $d_\infty(x, g) \le d_2(x, g) \le d_1(x, g) \le mh/2 < \varepsilon$. So $G$ is a finite $\varepsilon$-net of $A$ for each of the three metrics.
+:::
+
+::: lean prop:cpt-rm-totally-bounded
 :::
 
 In infinite dimension, bounded sets need not be totally bounded.

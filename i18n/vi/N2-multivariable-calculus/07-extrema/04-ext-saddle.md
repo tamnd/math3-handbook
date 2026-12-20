@@ -1,7 +1,7 @@
 ---
 title: Điểm yên ngựa và các trường hợp suy biến
 source: content/N2-multivariable-calculus/07-extrema/04-ext-saddle.md
-source_hash: "bd88bec1"
+source_hash: "6ef0ef53"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một điểm tới hạn không phải là cực trị có tên riêng. Tên g�
 
 ::: definition def:saddle-point (Điểm yên ngựa)
 Cho $U \subseteq \mathbb{R}^n$ là tập mở, và cho $\mathbf{a}$ là một điểm tới hạn của $f \colon U \to \mathbb{R}$. Điểm $\mathbf{a}$ là một **điểm yên ngựa** của $f$ khi $f$ không có cực trị địa phương tại $\mathbf{a}$. Như vậy mỗi quả cầu quanh $\mathbf{a}$ chứa các điểm $\mathbf{x}$ và $\mathbf{y}$ sao cho $f(\mathbf{x}) < f(\mathbf{a}) < f(\mathbf{y})$.
+:::
+
+::: lean def:saddle-point
 :::
 
 ::: example ex:ext-saddle (Yên ngựa chuẩn)

@@ -8,6 +8,9 @@ The integral operator of @sec:nsp-operators sends each function $f$ of the unit 
 Let $V$ and $W$ be normed spaces, and let $B = \{ x \in V : \lVert x \rVert \le 1 \}$ be the closed unit ball of $V$. A linear map $T \colon V \to W$ is a **compact operator** when the set $T(B)$ is relatively compact in $W$.
 :::
 
+::: lean def:asc-compact-operator
+:::
+
 Three facts follow at once from the definition. First, a compact operator is bounded, since a relatively compact set is bounded and $\lVert Tx \rVert \le \sup T(B)$ for $\lVert x \rVert \le 1$. Second, a bounded set $A \subseteq V$ lies in some ball $rB$, so $T(A) \subseteq r T(B)$ is relatively compact as well. Third, by @prop:asc-relatively-compact, $T$ is compact exactly when for each bounded sequence $(x_n)$ in $V$ the sequence $(T x_n)$ has a subsequence that converges in $W$. The limit need not be of the form $Tx$.
 
 ::: example ex:asc-compact-operators (Compact and not compact)
@@ -49,6 +52,9 @@ Let $V$ be a normed space, and let $W$ be a Banach space. Let $T_n \colon V \to 
 
 ::: proof
 By @prop:asc-relatively-compact part 2 it is enough to show that $T(B)$ is totally bounded. Let $\varepsilon > 0$, and take $n$ with $\lVert T_n - T \rVert < \varepsilon/2$. The set $T_n(B)$ is relatively compact, so it is totally bounded, and it has a finite $\varepsilon/2$-net $\{ w_1, \dots, w_m \}$. Let $x \in B$. Some $w_j$ has $\lVert T_n x - w_j \rVert < \varepsilon/2$, and $\lVert Tx - T_n x \rVert < \varepsilon/2$. So $\lVert Tx - w_j \rVert < \varepsilon$, and the points $w_j$ form a finite $\varepsilon$-net of $T(B)$.
+:::
+
+::: lean prop:asc-compact-limit
 :::
 
 This gives a second proof of @thm:asc-integral-operator. Divide $[a, b]$ by the points $x_i = a + i(b - a)/m$ for $i = 0, \dots, m$, and let $\varphi_i$ be the hat function with $\varphi_i(x_i) = 1$ that is linear on each piece and vanishes at the other points. Then $\sum_i \varphi_i = 1$ on $[a, b]$, and $\varphi_i(x) \ne 0$ only for $|x - x_i| < (b - a)/m$. The kernel

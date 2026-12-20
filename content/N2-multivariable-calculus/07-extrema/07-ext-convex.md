@@ -72,6 +72,9 @@ Let $C \subseteq \mathbb{R}^n$ be open and convex, let $f \colon C \to \mathbb{R
 By @prop:ext-convex-tangent with $\nabla f(\mathbf{a}) = \mathbf{0}$, $f(\mathbf{x}) \ge f(\mathbf{a}) + \mathbf{0} \cdot (\mathbf{x} - \mathbf{a}) = f(\mathbf{a})$ for all $\mathbf{x} \in C$. Let $f$ be strictly convex, and suppose that $f(\mathbf{b}) = f(\mathbf{a})$ with $\mathbf{b} \ne \mathbf{a}$. The midpoint $\mathbf{m} = \tfrac12 (\mathbf{a} + \mathbf{b})$ lies in $C$, and $f(\mathbf{m}) < \tfrac12 f(\mathbf{a}) + \tfrac12 f(\mathbf{b}) = f(\mathbf{a})$. This contradicts the first part.
 :::
 
+::: lean thm:convex-critical-global
+:::
+
 So for a convex differentiable function, the equation $\nabla f = \mathbf{0}$ is the whole story: each solution is a global minimum point, and no second derivatives are needed. The minimum of @ex:ext-three-variables and the least squares solutions of @prop:least-squares-minimum are examples. For the quadratic function of @ex:ext-convex-examples with $A$ positive definite, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, and the only minimum point is $A^{-1}\mathbf{b}$.
 
 ## Gradient descent

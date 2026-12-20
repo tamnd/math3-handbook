@@ -39,6 +39,9 @@ In this chapter $R$ is a principal ideal domain, unless we say otherwise. The ne
 Let $R$ be a commutative ring. Two $n \times k$ matrices $A$ and $B$ over $R$ are *equivalent* when $B = PAQ$ for an invertible $n \times n$ matrix $P$ and an invertible $k \times k$ matrix $Q$ over $R$.
 :::
 
+::: lean def:snf-equivalent
+:::
+
 Equivalence is an equivalence relation, since the invertible matrices of each size form a group. By @prop:modh-free-matrices a square matrix over $R$ is invertible exactly when its determinant is a unit of $R$. By @prop:modh-change-presentation equivalent matrices present isomorphic modules. The converse is false: the $1 \times 1$ matrix $(2)$ and the $2 \times 2$ matrix $\operatorname{diag}(1, 2)$ both present $\mathbb{Z}/2$, and matrices of different sizes are never equivalent. @sec:snf-uniqueness finds the right invariant of the module.
 
 The *elementary operations* on the rows of a matrix over $R$ are these:

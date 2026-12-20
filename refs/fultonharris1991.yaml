@@ -1,0 +1,11 @@
+key: fultonharris1991
+type: book
+authors: [William Fulton, Joe Harris]
+title: "Representation Theory: A First Course"
+publisher: Springer
+series: Graduate Texts in Mathematics 129
+year: 1991
+isbn: 978-0-387-97495-8
+doi: 10.1007/978-1-4612-0979-9
+open: false
+note: Part I treats the representations of finite groups through examples, among them the symmetric groups with Young symmetrizers and the groups GL_2 over finite fields. The rest of the book treats Lie groups and Lie algebras and their representations.

@@ -1,7 +1,7 @@
 ---
 title: Tập có thể tích không
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "7244f480"
+source_hash: "90e4761b"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $$ \int_{D_1 \cup D_2} f = \int_{D_1} f + \int_{D_2} f . $$
 Mỗi điểm biên của $D_1 \cup D_2$ là một điểm biên của $D_1$ hoặc của $D_2$, nên $\partial(D_1 \cup D_2)$ nằm trong $\partial D_1 \cup \partial D_2$, tập có thể tích không. Đặt $D = D_1 \cup D_2$. Trên một hộp $Q$ chứa $D$,
 $$ f_D = f_{D_1} + f_{D_2} - f_{D_1 \cap D_2} . $$
 Hàm cuối cùng bị chặn và bằng không bên ngoài $D_1 \cap D_2$, một tập có thể tích không. Theo nhận xét sau @thm:mult-integrable-content-zero, nó khả tích với tích phân bằng 0. Quy tắc suy ra từ phần 1 của @thm:mult-integral-properties.
+:::
+
+::: lean prop:volume-additive
 :::
 
 Vậy hai miền chỉ gặp nhau dọc theo một đường cong có diện tích cộng lại, như ta mong đợi. Một hình vuông bị đường chéo cắt ra là hai tam giác, và mỗi tam giác có diện tích bằng nửa diện tích hình vuông.

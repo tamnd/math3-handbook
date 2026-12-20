@@ -1,0 +1,12 @@
+key: dennis1974
+type: article
+authors: [J. E. Dennis, Jorge J. Moré]
+title: A characterization of superlinear convergence and its application to quasi-Newton methods
+journal: Mathematics of Computation
+volume: 28
+number: 126
+year: 1974
+pages: 549-560
+doi: 10.1090/S0025-5718-1974-0343581-1
+open: true
+note: Proves that a quasi-Newton method with unit steps converges superlinearly if and only if its matrices act like the Hessian along the steps, the Dennis-Moré condition.

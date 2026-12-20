@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ẩn
 source: content/N3-real-analysis/11-banach-derivatives/07-bder-implicit.md
-source_hash: "95689519"
+source_hash: "f44b36db"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ D\Phi(a, b)(h, k) = \big( h, \; D_1 F(a, b) h + D_2 F(a, b) k \big) . $$
 Đặt $U_0 = \{ x \in X : (x, 0) \in V_0 \}$. Tập này mở, chứa $a$, và ta đặt $g(x) = \psi(x, 0)$. Khi đó $g$ thuộc lớp $C^1$ và $g(a) = b$. Với $(x, y) \in W_0$, $F(x, y) = 0$ có nghĩa là $\Phi(x, y) = (x, 0)$. Vì $\Phi$ là một song ánh từ $W_0$ lên $V_0$ với ánh xạ ngược $\Psi$, điều này đúng khi và chỉ khi $(x, 0) \in V_0$ và $(x, y) = \Psi(x, 0)$, tức là khi $x \in U_0$ và $y = g(x)$.
 
 Tập các toán tử khả nghịch là mở (@prop:bder-inverse-operators), và $x \mapsto D_2 F(x, g(x))$ liên tục. Vậy, sau khi thu nhỏ $U_0$, $D_2 F(x, g(x))$ khả nghịch với $x \in U_0$. Quy tắc dây chuyền áp dụng cho $F(x, g(x)) = 0$ cho $D_1 F(x, g(x)) + D_2 F(x, g(x)) \, Dg(x) = 0$, đó chính là @eq:bder-implicit-derivative.
+:::
+
+::: lean thm:bder-implicit-function
 :::
 
 Công thức cho $Dg$ là điều ta nhận được khi lấy đạo hàm $F(x, g(x)) = 0$ và giải ra $Dg$. Định lý bảo đảm rằng $g$ tồn tại và thuộc lớp $C^1$, nên phép tính đó là hợp lệ. Với đường tròn đơn vị $F(x, y) = x^2 + y^2 - 1$, công thức cho $g'(x) = -x/y$. @fig:bder-implicit cho thấy hai trường hợp của giả thiết.

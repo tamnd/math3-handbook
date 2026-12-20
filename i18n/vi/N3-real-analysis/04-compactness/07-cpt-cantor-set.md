@@ -1,7 +1,7 @@
 ---
 title: Tập Cantor
 source: content/N3-real-analysis/04-compactness/07-cpt-cantor-set.md
-source_hash: "f7213ab0"
+source_hash: "c875869a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ trong đó $\tfrac13 C_n$ là tập các số $x/3$ với $x \in C_n$, và $\tfr
 
 ::: definition def:cpt-cantor-set (Tập Cantor)
 **Tập Cantor** là tập $C = \bigcap_{n \ge 0} C_n$.
+:::
+
+::: lean def:cpt-cantor-set
 :::
 
 ::: figure fig:cpt-cantor-steps {fig=n3-cpt-cantor-steps width=0.8}
@@ -41,6 +44,9 @@ $$ s_{w'} - s_w \ge 2 \cdot 3^{-j} - \sum_{k = j+1}^{n} 2 \cdot 3^{-k} = 3^{-j} 
 nên các khoảng $I_w$ và $I_{w'}$ không giao nhau.
 
 Với phần 2, cho $x = \sum_k a_k 3^{-k}$ với mỗi $a_k \in \{0, 2\}$. Với mỗi $n$, phần đuôi $\sum_{k > n} a_k 3^{-k}$ nằm giữa $0$ và $3^{-n}$, nên $x$ nằm trong $I_{a_1 \dots a_n} \subseteq C_n$. Vậy $x \in C$. Ngược lại, cho $x \in C$. Với mỗi $n$, $x$ nằm trong đúng một khoảng $I_{w_n}$ của $C_n$, với $w_n$ độ dài $n$, theo phần 1. Khoảng $I_{w_{n+1}}$ nằm trong khoảng của $C_n$ được gọi tên bởi $n$ chữ cái đầu của $w_{n+1}$, nên từ đó là $w_n$. Vậy các từ $w_n$ kéo dài lẫn nhau, và chúng là $n$ chữ cái đầu của một dãy $(a_k)$. Vì $x$ và $s_{w_n}$ đều nằm trong $I_{w_n}$, ta có $|x - s_{w_n}| \le 3^{-n}$, và do đó $x = \sum_k a_k 3^{-k}$. Hai dãy khác nhau gồm các chữ số 0 và 2 khác nhau lần đầu ở một vị trí $j$ nào đó, và khi đó chúng gọi tên hai khoảng rời nhau của $C_j$. Vậy chúng cho các số khác nhau.
+:::
+
+::: lean prop:cpt-cantor-digits
 :::
 
 Vậy các điểm của $C$ là các số có chữ số tam phân tránh $1$, trong đó với một đầu mút như $\tfrac13$ ta lấy dạng $0.0222\dots_3$. Chẳng hạn $\tfrac{1}{10} = 0.\overline{0022}_3$, với khối $0022$ lặp lại, nên $\tfrac{1}{10} \in C$. Số $\tfrac12 = 0.111\dots_3$ chỉ có dạng này, và nó không nằm trong $C$, vì nó nằm trong khoảng một phần ba ở giữa đầu tiên. @fig:cpt-cantor-tree biểu diễn các chữ số như một cây: mỗi điểm của $C$ là một đường đi vô hạn từ gốc.

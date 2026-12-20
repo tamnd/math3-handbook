@@ -13,6 +13,9 @@ A **unique factorization domain**, or UFD, is a domain $R$ with two properties.
 2. If also $a = q_1 q_2 \cdots q_m$ with irreducible $q_j$, then $m = n$, and after a change of the order of the $q_j$, $q_i \sim p_i$ for each $i$.
 :::
 
+::: lean def:ufd-ufd
+:::
+
 $\mathbb{Z}$ is a UFD by F1, and $F[x]$ is a UFD by @prop:minp-unique-factorization. The ring $\mathbb{Z}[\sqrt{-5}]$ satisfies part 1, since the norm of a factor is smaller than the norm of the product (@exr:ufd-factor-length). It fails part 2, by @prop:ufd-sqrt-minus-five.
 
 In a UFD, collect the associate factors. Choose one irreducible element from each class of associates, as in @ex:ufd-associates. Then each nonzero $a$ is
@@ -33,6 +36,9 @@ $$ (a_1 \cdots a_r)(b_1 \cdots b_s) = p \, (c_1 \cdots c_t) , $$
 up to a unit factor, which we absorb into one of the irreducibles. Both sides are factorizations of $ab$, so $p$ is an associate of some $a_i$ or some $b_j$. Then $p$ divides $a$ or $b$.
 :::
 
+::: lean prop:ufd-ufd-irreducible-prime
+:::
+
 ::: proposition prop:ufd-prime-criterion (A test for unique factorization)
 Let $R$ be a domain in which every nonzero nonunit is a product of irreducible elements, and every irreducible element is prime. Then $R$ is a UFD.
 :::
@@ -41,6 +47,9 @@ Let $R$ be a domain in which every nonzero nonunit is a product of irreducible e
 We prove part 2 of @def:ufd-ufd by induction on $n$. Let $p_1 \cdots p_n = q_1 \cdots q_m$ with all factors irreducible. Then $p_n$ is prime and divides the product of the $q_j$. So it divides one of them, and after a change of order, $p_n \mid q_m$. Since $q_m$ is irreducible and $p_n$ is not a unit, $q_m = u p_n$ with a unit $u$. Cancel $p_n$:
 $$ p_1 \cdots p_{n-1} = (u q_1) q_2 \cdots q_{m-1} . $$
 If $n = 1$, the left side is $1$, so $m = 1$, since a product of irreducibles is not a unit. Otherwise the induction hypothesis applies, since $uq_1$ is irreducible.
+:::
+
+::: lean prop:ufd-prime-criterion
 :::
 
 In a UFD, gcds exist (@exr:ufd-lcm). If $a = u \prod p_j^{e_j}$ and $b = v \prod p_j^{f_j}$, with exponents $0$ allowed, then $\gcd(a, b) = \prod p_j^{\min(e_j, f_j)}$, as for integers in F1.
@@ -59,6 +68,9 @@ $$ I = (d) \subseteq I_n \subseteq I_m \subseteq I , $$
 so $I_m = I_n$.
 :::
 
+::: lean lem:ufd-ascending-principal
+:::
+
 In $\mathbb{Z}$ a chain of principal ideals stops because each strict step divides the generator by a number larger than 1. @fig:ufd-chain shows such a chain.
 
 ::: figure fig:ufd-chain {fig=a4-ufd-chain width=0.9}
@@ -75,6 +87,9 @@ Every principal ideal domain is a unique factorization domain.
 First, every nonzero nonunit $a$ is a product of irreducibles. Suppose that $a_0$ is a nonzero nonunit that is not such a product. Then $a_0$ is not irreducible, so $a_0 = bc$ with $b$ and $c$ not units. If $b$ and $c$ were both products of irreducibles, so would be $a_0$. So one of them, call it $a_1$, is not. Then $(a_0) \subseteq (a_1)$, and the inclusion is strict: if $(a_0) = (a_1)$, then $a_0 \sim a_1$ by @prop:ufd-associates-ideal, and the other factor would be a unit. Repeat with $a_1$ in place of $a_0$, and so on. This gives a chain $(a_0) \subsetneq (a_1) \subsetneq (a_2) \subsetneq \cdots$ that never stops, against @lem:ufd-ascending-principal.
 
 Second, every irreducible element is prime, by @prop:ufd-pid-irreducible-maximal. So $R$ is a UFD by @prop:ufd-prime-criterion.
+:::
+
+::: lean thm:ufd-pid-ufd
 :::
 
 With @thm:ufd-euclidean-pid this gives the chain of classes of domains in @fig:ufd-hierarchy:

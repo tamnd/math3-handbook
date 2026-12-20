@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.09pt" height="176.87pt" viewBox="0 0 139.09 176.87">
 <!-- figure s11-sam-curve from figs/S11/s11-sam-curve.py; fig:sam-curve -->
-<metadata id="m3-figure">{"name": "s11-sam-curve", "source": "figs/S11/s11-sam-curve.py", "function": "", "labels": ["fig:sam-curve"], "sha256": "e0357dc86493690902b7979ba57bcd6ed37e95d0ff2a5db35c182824f147f3e4"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-curve", "source": "figs/S11/s11-sam-curve.py", "function": "", "labels": ["fig:sam-curve"], "sha256": "40def0a37ed504de383005b96b3c9e02a2cf66ab142cda14955eedf20f1dc921"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,9 +131,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="109.388" y="170.883"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="11.344" y="149.495"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="11.344" y="133.724"/>

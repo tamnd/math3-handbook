@@ -16,6 +16,9 @@ $$ |x|_p = p^{-v_p(x)} \quad \text{for } x \ne 0 , \qquad |0|_p = 0 . $$
 The **p-adic distance** of two rational numbers $x$ and $y$ is $|x - y|_p$.
 :::
 
+::: lean def:ms-p-adic
+:::
+
 So a rational number is $p$-adically small when its numerator is divisible by a high power of $p$. The powers $p, p^2, p^3, \dots$ have $|p^n|_p = p^{-n}$, which tends to 0, while the fraction $1/p^n$ has the large absolute value $p^n$.
 
 ::: example ex:ms-p-adic-values (Some p-adic absolute values)
@@ -42,6 +45,9 @@ $$ x + y = p^k \, \frac{ad + p^{l-k} bc}{bd} . $$
 The numerator $ad + p^{l-k} bc$ is an integer and $p$ does not divide $bd$, so $v_p(x + y) \ge k = \min(v_p(x), v_p(y))$. This is the inequality. If $k < l$, then $p$ divides $p^{l-k} bc$ and not $ad$, so it does not divide the numerator, and $v_p(x + y) = k$. That is the case of equality.
 :::
 
+::: lean prop:ms-p-adic-rules
+:::
+
 By rule 3, with $x - y$ and $y - z$ in place of $x$ and $y$,
 $$ |x - z|_p \le \max\big(|x - y|_p, |y - z|_p\big) \le |x - y|_p + |y - z|_p . $$
 So the $p$-adic distance is a metric on $\mathbb{Q}$, and its triangle inequality holds in the stronger form with the maximum.
@@ -58,6 +64,9 @@ So the partial sums come as close to $-1$ as we like in the 2-adic distance. The
 A metric $d$ on a set $X$ is an **ultrametric** when it satisfies the **ultrametric inequality**
 $$ d(x, z) \le \max\big( d(x, y), d(y, z) \big) \qquad \text{for all } x, y, z \in X . $$
 A metric space with an ultrametric is an **ultrametric space**.
+:::
+
+::: lean def:ms-ultrametric
 :::
 
 The ultrametric inequality implies the triangle inequality, since the maximum of two nonnegative numbers is at most their sum. The $p$-adic distance on $\mathbb{Q}$ is an ultrametric, and so is the discrete metric: if $x \ne z$, then $y$ differs from $x$ or from $z$, and the maximum on the right is 1. The usual distance on $\mathbb{R}$ is not, since $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
@@ -77,6 +86,9 @@ Let $(X, d)$ be an ultrametric space.
 For part 1, let $b \in B(a, r)$ and $x \in B(a, r)$. Then $d(b, x) \le \max(d(b, a), d(a, x)) < r$, so $x \in B(b, r)$. This shows $B(a, r) \subseteq B(b, r)$. Now $a \in B(b, r)$ by symmetry, so the same argument with $a$ and $b$ exchanged gives the other inclusion. For closed balls, replace $<$ by $\le$.
 
 For part 2, let $B(a, r)$ and $B(b, s)$ have a common point $c$, and let $r \le s$. By part 1, $B(a, r) = B(c, r)$ and $B(b, s) = B(c, s)$. Since $r \le s$, $B(c, r) \subseteq B(c, s)$. So $B(a, r) \subseteq B(b, s)$. The proof for closed balls is the same.
+:::
+
+::: lean thm:ms-ultrametric-balls
 :::
 
 In the integers with the 2-adic distance, the closed ball of radius $2^{-k}$ about $a$ is the set of the integers $x$ with $2^k$ dividing $x - a$, the class $a + 2^k\mathbb{Z}$. Each such ball splits into two balls of half the radius, about $a$ and about $a + 2^k$. So the balls form a binary tree, as in @fig:ms-p-adic-tree, and two balls are nested when one lies below the other in the tree and disjoint otherwise.

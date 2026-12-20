@@ -8,10 +8,16 @@ A set is covered by a family of sets when each of its points lies in one of them
 Let $A$ be a subset of a metric space $X$. A family $\mathcal{U} = (U_i)_{i \in I}$ of open sets of $X$ is an **open cover** of $A$ when $A \subseteq \bigcup_{i \in I} U_i$. A **subcover** of $\mathcal{U}$ is a subfamily $(U_i)_{i \in J}$, with $J \subseteq I$, that is still an open cover of $A$. The subcover is finite when $J$ is finite.
 :::
 
+::: lean def:cpt-open-cover
+:::
+
 The index set $I$ can be finite, countable or uncountable. The intervals $(x - 1, x + 1)$, one for each $x \in \mathbb{R}$, form an open cover of $\mathbb{R}$ indexed by $\mathbb{R}$. The intervals $(n - 1, n + 1)$ with $n \in \mathbb{Z}$ form a subcover, and it is countable. No finite subfamily covers $\mathbb{R}$, since a finite union of bounded intervals is bounded.
 
 ::: definition def:cpt-compact (Compact set)
 A subset $K$ of a metric space $X$ is a **compact set**, or is **compact**, when each open cover of $K$ has a finite subcover. The metric space $X$ is compact when it is a compact set of itself.
+:::
+
+::: lean def:cpt-compact
 :::
 
 The definition asks for a finite subcover of each open cover. To show that $K$ is not compact, one open cover without a finite subcover suffices. To show that $K$ is compact, we must handle all open covers at once.
@@ -41,6 +47,9 @@ If $K$ is empty, there is nothing to prove. Otherwise fix a point $a \in K$. The
 For closedness, take a point $x \notin K$ and put $U_n = \{ y \in X : d(y, x) > 1/n \}$. Each $U_n$ is open: if $d(y, x) > 1/n$, the triangle inequality puts the ball $B(y, d(y, x) - 1/n)$ inside $U_n$. Each $y \in K$ differs from $x$, so $d(y, x) > 0$ and $y \in U_n$ for large $n$. So the sets $U_n$ cover $K$. They grow with $n$, so a finite subcover gives $K \subseteq U_N$ for one $N$. Then the ball $B(x, 1/N)$ misses $K$. So the complement of $K$ is open, and $K$ is closed.
 :::
 
+::: lean prop:cpt-closed-bounded
+:::
+
 The converse fails in general. In part 3 of @ex:cpt-first-examples the space $\mathbb{N}$ with the discrete metric is closed in itself and bounded, since all distances are at most 1, but it is not compact. @sec:cpt-totally-bounded gives a closed bounded set of $\ell^2$ that is not compact, and there are such sets in $\ell^1$, $\ell^\infty$ and $C[0, 1]$ as well. In $\mathbb{R}^m$ the converse holds, and this is the theorem of Heine and Borel in @sec:cpt-heine-borel.
 
 ::: proposition prop:cpt-closed-subset (Closed subsets of compact sets)
@@ -49,6 +58,9 @@ Let $K$ be a compact set of a metric space $X$, and let $F \subseteq K$ be a clo
 
 ::: proof
 Let $\mathcal{U}$ be an open cover of $F$. The complement $X \setminus F$ is open, and adding it to $\mathcal{U}$ gives an open cover of $X$, so of $K$. A finite subcover of $K$ covers $F$. It may contain $X \setminus F$, which has no point of $F$, so after we remove it the remaining finitely many members of $\mathcal{U}$ cover $F$.
+:::
+
+::: lean prop:cpt-closed-subset
 :::
 
 ## Compactness does not depend on the larger space
@@ -61,6 +73,9 @@ Let $K$ be a subset of a metric space $X$. Then $K$ is a compact set of $X$ exac
 
 ::: proof
 By @prop:mtop-relatively-open, the open sets of the space $K$ are the sets $U \cap K$ with $U$ open in $X$. Suppose that $K$ is compact in $X$, and let $(V_i)$ be a cover of $K$ by open sets of $K$. Write $V_i = U_i \cap K$ with $U_i$ open in $X$. The sets $U_i$ form an open cover of $K$ in $X$, so finitely many of them cover $K$, and the corresponding $V_i$ cover $K$. The other direction is the same argument read backwards: from an open cover $(U_i)$ in $X$, pass to the cover $(U_i \cap K)$ of the space $K$.
+:::
+
+::: lean prop:cpt-intrinsic
 :::
 
 So a compact set of $X$ is a compact metric space in its own right, and a compact metric space is compact in each space that contains it with the same distances. By @prop:cpt-closed-bounded it is then closed in each such space. Compare part 1 of @thm:cmpl-closed-subspace, which says the same for complete spaces. Completeness is not enough to make a set compact, since $\mathbb{R}$ is complete and not compact. Compactness, on the other hand, gives completeness, as the next sections show.

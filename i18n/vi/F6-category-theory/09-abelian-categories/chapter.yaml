@@ -1,0 +1,9 @@
+title: "Phạm trù cộng tính và phạm trù abel"
+budget: 34
+concepts: [zero-object, zero-morphism, preadditive-category, biproduct, additive-category, additive-functor, categorical-kernel, cokernel, coimage, abelian-category, left-exact-functor, right-exact-functor, exact-functor, diagram-chase, freyd-mitchell-theorem]
+figures: [f6-abc-exact, f6-abc-biproduct, f6-abc-matrices, f6-abc-kernel, f6-abc-coimage-image, f6-abc-not-abelian, f6-abc-left-exact, f6-abc-five, f6-abc-snake]
+sources: [maclane1950, buchsbaum1955, grothendieck1957, freyd1964, mitchell1964, maclane1998, mathlib2026]
+source: content/F6-category-theory/09-abelian-categories/chapter.yaml
+source_hash: "93801eba"
+translator: agent
+reviewed_by: ""

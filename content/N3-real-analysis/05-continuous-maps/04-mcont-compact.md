@@ -12,6 +12,9 @@ Let $f \colon X \to Y$ be continuous, and let $K \subseteq X$ be compact. Then $
 Let $\mathcal{V}$ be an open cover of $f(K)$. For each $V \in \mathcal{V}$, the preimage $f^{-1}(V)$ is open by @thm:mcont-open-preimage, and these preimages cover $K$. Since $K$ is compact, finitely many of them, $f^{-1}(V_1), \dots, f^{-1}(V_m)$, cover $K$. Then $V_1, \dots, V_m$ cover $f(K)$.
 :::
 
+::: lean thm:mcont-compact-image
+:::
+
 A proof with sequences is as short. A sequence of $f(K)$ has the form $f(x_n)$ with $x_n \in K$. Some subsequence $x_{n_k}$ converges to a point $x \in K$, and then $f(x_{n_k}) \to f(x)$ by @prop:mcont-sequential.
 
 The theorem gives new compact sets. The circle $S$ is the image of the compact interval $[0, 2\pi]$ under $t \mapsto (\cos t, \sin t)$. The graph of a continuous function $g \colon [a, b] \to \mathbb{R}$ is the image of $[a, b]$ under $t \mapsto (t, g(t))$. Both are compact, with no need for the theorem of Heine and Borel. A continuous image of $[0, 1]$ can also be large: @exr:mcont-hilbert-curve builds a continuous map from $[0, 1]$ onto the square $[0, 1]^2$.
@@ -25,6 +28,9 @@ $$ f(p) \le f(x) \le f(q) \quad \text{for all } x \in K . $$
 
 ::: proof
 By @thm:mcont-compact-image, the set $f(K)$ is a compact subset of $\mathbb{R}$. It is bounded and closed by @prop:cpt-closed-bounded, and it is not empty. Its supremum $M$ is a limit of points of $f(K)$, so it lies in $f(K)$ by @thm:mtop-closed-sequential. So $M = f(q)$ for some $q \in K$. The infimum works in the same way.
+:::
+
+::: lean thm:mcont-extreme-value
 :::
 
 For $K = [a, b]$ this is the extreme value theorem of N1 (@thm:extreme-value). @fig:mcont-extreme-value shows it for a linear function on a compact set of the plane. The largest value is where the last level line of the function meets the set.
@@ -47,6 +53,9 @@ The theorem needs compactness. On $(0, 1]$ the function $1/x$ is not bounded, an
 3. The function $x \mapsto d(x, F)$ is continuous on $K$, and it is positive there: $d(x, F) = 0$ would put $x$ in the closure of $F$, which is $F$. Its least value $r$ on $K$ is positive, and $d(x, y) \ge d(x, F) \ge r$.
 :::
 
+::: lean cor:mcont-nearest-point
+:::
+
 Part 3 fails for two closed sets. In $\mathbb{R}^2$ the $x$-axis and the hyperbola $xy = 1$ are closed and disjoint, and the points $(n, 0)$ and $(n, 1/n)$ are at distance $1/n$.
 
 ## Inverse maps
@@ -59,6 +68,9 @@ Let $K$ be a compact metric space and let $f \colon K \to Y$ be a continuous bij
 
 ::: proof
 We show that $g = f^{-1}$ is continuous with (3) of @thm:mcont-open-preimage. Let $F$ be closed in $K$. Then $F$ is compact by @prop:cpt-closed-subset, so $f(F)$ is compact by @thm:mcont-compact-image, and it is closed in $Y$ by @prop:cpt-closed-bounded. But $f(F)$ is the preimage $g^{-1}(F)$. So the preimage of each closed set under $g$ is closed, and $g$ is continuous.
+:::
+
+::: lean thm:mcont-compact-bijection
 :::
 
 The proof shows more: a continuous map from a compact space sends closed sets to closed sets (@exr:mcont-closed-map). For $K = [a, b]$ the theorem gives a second proof of @thm:continuous-inverse on closed intervals. It also shows that the parametrization $t \mapsto (\cos t, \sin t)$ of the circle becomes a homeomorphism when we glue the ends of $[0, 2\pi]$ together. The next check makes this precise.

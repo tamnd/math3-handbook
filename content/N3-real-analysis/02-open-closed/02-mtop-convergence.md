@@ -8,6 +8,9 @@ A sequence in $X$ is a list $x_1, x_2, x_3, \dots$ of points of $X$, written $(x
 A sequence $(x_n)$ in $X$ converges to $x \in X$ when $d(x_n, x) \to 0$: for each $\varepsilon > 0$ there is an $N$ with $d(x_n, x) < \varepsilon$ for all $n \ge N$. The point $x$ is then the **limit** of the sequence, and we write $x_n \to x$ or $\lim_{n \to \infty} x_n = x$.
 :::
 
+::: lean def:mtop-limit
+:::
+
 In words, each ball $B(x, \varepsilon)$ contains all the terms $x_n$ from some index on. Since each open set that contains $x$ contains a ball about $x$, an equivalent form is: each open set that contains $x$ contains $x_n$ for all large $n$. This form uses only the open sets and no numbers, and Chapter 5 and G1 build on it.
 
 ::: proposition prop:mtop-limit-unique (Limits are unique)
@@ -16,6 +19,9 @@ A sequence in a metric space has at most one limit. A convergent sequence is bou
 
 ::: proof
 Let $x_n \to x$ and $x_n \to y$. For each $n$, $d(x, y) \le d(x, x_n) + d(x_n, y)$, and the right side tends to 0. So $d(x, y) \le \varepsilon$ for each $\varepsilon > 0$, which gives $d(x, y) = 0$ and $x = y$. If $x_n \to x$, there is an $N$ with $d(x_n, x) < 1$ for $n \ge N$. The finitely many terms before $x_N$ are at finite distances from $x$, so all terms lie in a ball $B(x, R)$ with $R = 1 + \max_{n < N} d(x_n, x)$.
+:::
+
+::: lean prop:mtop-limit-unique
 :::
 
 The proof of uniqueness uses positivity: $d(x, y) = 0$ only for $x = y$. A function that obeys the other two rules but has $d(x, y) = 0$ for some $x \ne y$ lets a sequence have two limits.

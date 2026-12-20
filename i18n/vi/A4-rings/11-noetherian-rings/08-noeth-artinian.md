@@ -1,7 +1,7 @@
 ---
 title: Điều kiện dây chuyền giảm
 source: content/A4-rings/11-noetherian-rings/08-noeth-artinian.md
-source_hash: "de4f744f"
+source_hash: "a9a206ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Lật ngược điều kiện dây chuyền.
 
 ::: definition def:noeth-artinian (Vành Artin)
 Một vành $R$ là một **vành Artin** nếu mọi dây chuyền giảm các iđêan $I_1 \supseteq I_2 \supseteq I_3 \supseteq \cdots$ đều dừng: có một $n$ với $I_m = I_n$ với mọi $m \geq n$. Một môđun là *môđun Artin* nếu mọi dây chuyền giảm các môđun con đều dừng.
+:::
+
+::: lean def:noeth-artinian
 :::
 
 Các số nguyên là vành Noether, nhưng không phải là vành Artin. Dây chuyền
@@ -32,6 +35,9 @@ Cho $R$ là một miền Artin. Khi đó $R$ là một trường.
 Cho $a \in R$ khác không. Dây chuyền $(a) \supseteq (a^2) \supseteq (a^3) \supseteq \cdots$ dừng, nên $(a^n) = (a^{n+1})$ với một $n$ nào đó. Khi đó $a^n = r a^{n+1}$ với một $r \in R$ nào đó, và $a^n (1 - ra) = 0$. Vì $R$ là một miền và $a^n \neq 0$, ta được $ra = 1$. Vậy $a$ khả nghịch.
 :::
 
+::: lean prop:noeth-artinian-domain
+:::
+
 Một thương $R/I$ của một vành Artin là vành Artin, theo phép tương ứng của @thm:rquo-correspondence, như trong @prop:noeth-quotient. Nếu $P$ là một iđêan nguyên tố của một vành Artin $R$, thì $R/P$ là một miền Artin, nên là một trường. Vậy trong một vành Artin, mọi iđêan nguyên tố đều tối đại.
 
 ## Các ví dụ
@@ -44,6 +50,9 @@ Một thương $R/I$ của một vành Artin là vành Artin, theo phép tương
 ::: proof
 1. Trong một dây chuyền thực sự các iđêan của một vành hữu hạn, số phần tử thay đổi sau mỗi bước. Vậy một dây chuyền thực sự theo chiều nào cũng có ít hơn $|R|$ bước.
 2. Mọi iđêan của $R$ là một không gian con trên $F$, vì nó đóng với phép nhân với các phần tử của $F \subseteq R$. Một bao hàm thực sự giữa các không gian con làm thay đổi số chiều. Vậy một dây chuyền thực sự theo chiều nào cũng có không quá $\dim_F R$ bước. Vành $F[x]/(f)$ có số chiều $\deg f$ trên $F$.
+:::
+
+::: lean prop:noeth-artinian-examples
 :::
 
 Vậy $\mathbb{Z}/n$ với $n \geq 1$, các trường, $F[x]/(x^2)$ và $\mathbb{C}[x, y]/(x^2, y^3)$ là vành Artin. Vành $F[x]$ thì không, vì $(x) \supsetneq (x^2) \supsetneq \cdots$ không bao giờ dừng.

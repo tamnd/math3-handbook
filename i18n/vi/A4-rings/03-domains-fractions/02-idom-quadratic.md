@@ -1,7 +1,7 @@
 ---
 title: Vành số nguyên bậc hai
 source: content/A4-rings/03-domains-fractions/02-idom-quadratic.md
-source_hash: "eb5026a1"
+source_hash: "7354d028"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các số nguyên Gauss $\mathbb{Z}[i]$ của Chương 1 thêm một căn bậc 
 
 ::: definition def:idom-quadratic-ring (Vành số nguyên bậc hai)
 Cho $d$ là một số nguyên không phải là số chính phương, nên $d \neq 0, 1$. Đặt $\sqrt d = i\sqrt{\lvert d \rvert}$ khi $d < 0$. **Vành số nguyên bậc hai** $\mathbb{Z}[\sqrt d]$ là tập các số phức $a + b\sqrt d$ với $a$ và $b$ nguyên.
+:::
+
+::: lean def:idom-quadratic-ring
 :::
 
 Tập $\mathbb{Z}[\sqrt d]$ chứa $1$ và đóng với phép trừ. Nó đóng với phép nhân, vì $(\sqrt d)^2 = d$ cho
@@ -25,6 +28,9 @@ Liên hợp của $x = a + b\sqrt d$ trong $\mathbb{Z}[\sqrt d]$ là $\bar x = a
 $$ N(x) = x \bar x = a^2 - db^2 . $$
 :::
 
+::: lean def:idom-norm
+:::
+
 Với $d < 0$ liên hợp là liên hợp phức, và $N(x) = \lvert x \rvert^2 = a^2 + \lvert d \rvert b^2$ là bình phương khoảng cách từ $x$ tới $0$. Đây là bình phương bán kính trong @fig:idom-opening. Với $d > 0$ liên hợp không phải là liên hợp phức, và chuẩn có thể âm: $N(1 + \sqrt 2) = 1 - 2 = -1$. Trong cả hai trường hợp $N(x) = 0$ chỉ khi $x = 0$, vì $a^2 = db^2$ với $b \neq 0$ sẽ làm $d = (a/b)^2$ thành một số chính phương.
 
 ::: proposition prop:idom-norm-multiplicative (Chuẩn có tính nhân)
@@ -33,6 +39,9 @@ Với mọi $x$ và $y$ trong $\mathbb{Z}[\sqrt d]$, $\overline{xy} = \bar x \ba
 
 ::: proof
 Cho $x = a + b\sqrt d$ và $y = c + e\sqrt d$. Theo @eq:idom-product với $-b$ và $-e$ thay cho $b$ và $e$, $\bar x \bar y = (ac + dbe) - (ae + bc)\sqrt d$, và đây là $\overline{xy}$. Vậy $N(xy) = xy \, \overline{xy} = x \bar x \, y \bar y = N(x)N(y)$, vì vành giao hoán.
+:::
+
+::: lean prop:idom-norm-multiplicative
 :::
 
 Viết ra cụ thể, mệnh đề này là đẳng thức
@@ -49,6 +58,9 @@ Một phần tử $x$ của $\mathbb{Z}[\sqrt d]$ là khả nghịch khi và ch�
 
 ::: proof
 Cho $xy = 1$. Khi đó $N(x)N(y) = N(1) = 1$ theo @prop:idom-norm-multiplicative. Cả hai nhân tử là số nguyên, nên $N(x) = \pm 1$. Ngược lại, cho $N(x) = \pm 1$. Khi đó $x \cdot N(x)\bar x = N(x)^2 = 1$, và $N(x)\bar x$ nằm trong $\mathbb{Z}[\sqrt d]$.
+:::
+
+::: lean prop:idom-units-norm
 :::
 
 ::: example ex:idom-units-imaginary (Phần tử khả nghịch với d < 0)
@@ -83,6 +95,9 @@ Các phần tử khả nghịch của $\mathbb{Z}[\sqrt 2]$ là các số $\pm(1
 Đặt $\varepsilon = 1 + \sqrt 2$. Trước hết cho $v = a + b\sqrt 2$ là một phần tử khả nghịch với $v > 1$. Ta chứng minh rằng $v \geq \varepsilon$. Ta có $v\bar v = \pm 1$, nên $\lvert \bar v \rvert = 1/v < 1$. Khi đó $2a = v + \bar v > 1 - 1 = 0$ và $2b\sqrt 2 = v - \bar v > 1 - 1 = 0$. Vậy $a$ và $b$ là các số nguyên dương, và $v = a + b\sqrt 2 \geq 1 + \sqrt 2 = \varepsilon$.
 
 Bây giờ cho $u$ là một phần tử khả nghịch bất kỳ. Thay $u$ bằng $-u$ nếu cần, để $u > 0$. Vì $\varepsilon > 1$, có một số nguyên $n$ với $\varepsilon^n \leq u < \varepsilon^{n+1}$. Phần tử khả nghịch $v = u\varepsilon^{-n}$ thỏa mãn $1 \leq v < \varepsilon$. Theo phần đầu, $v$ không lớn hơn $1$, nên $v = 1$ và $u = \varepsilon^n$.
+:::
+
+::: lean prop:idom-sqrt2-units
 :::
 
 Cùng lập luận này đúng với mọi $d > 1$, một khi đã biết một phần tử khả nghịch khác $\pm 1$. Khi đó nó cho một phần tử khả nghịch nhỏ nhất $\varepsilon > 1$, và mọi phần tử khả nghịch đều là $\pm \varepsilon^n$. @exr:idom-sqrt3-units làm điều này với $d = 3$, và @exr:idom-pell với mọi $d$.

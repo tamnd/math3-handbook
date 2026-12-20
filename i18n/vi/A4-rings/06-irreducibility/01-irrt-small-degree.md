@@ -1,7 +1,7 @@
 ---
 title: Đa thức bậc nhỏ
 source: content/A4-rings/06-irreducibility/01-irrt-small-degree.md
-source_hash: "d65bde72"
+source_hash: "e4b32e7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $F$ là một trường, và cho $f \in F[x]$ có bậc 2 hoặc 3. Khi đó
 Giả sử $f$ có một nghiệm $c$ trong $F$. Theo định lý về nghiệm và nhân tử (@prop:pring-factor-theorem), $f = (x - c)q$, và $q$ có bậc $\deg f - 1 \geq 1$. Vậy $f$ là tích của hai đa thức có bậc nhỏ hơn, và $f$ khả quy.
 
 Ngược lại, giả sử $f = gh$ với $1 \leq \deg g$ và $1 \leq \deg h$. Tổng các bậc bằng 2 hoặc 3, nên một nhân tử, chẳng hạn $g$, có bậc 1. Khi đó $g = ax + b$ với $a \neq 0$, và $c = -b/a$ là một nghiệm của $g$. Vậy $f(c) = g(c) h(c) = 0$, và $f$ có một nghiệm.
+:::
+
+::: lean thm:irrt-degree-three
 :::
 
 Chứng minh chỉ dùng sự kiện rằng một phân tích của một đa thức bậc không quá 3 có một nhân tử bậc 1. Với bậc 4 các nhân tử có thể có bậc 2 và 2, và việc tìm nghiệm không thấy được chúng.
