@@ -1,0 +1,12 @@
+key: artin1927
+type: article
+authors: [Emil Artin]
+title: Zur Theorie der hyperkomplexen Zahlen
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 5
+number: 1
+year: 1927
+pages: 251-260
+doi: 10.1007/BF02952526
+open: false
+note: In German. Artin replaces the finite dimension of Wedderburn's algebras by the minimum condition on left ideals, and proves that a simple ring with this condition is a matrix ring over a division ring, and that a semisimple one is a finite product of such rings.

@@ -1,0 +1,12 @@
+key: rieffel1965
+type: article
+authors: [Marc A. Rieffel]
+title: A general Wedderburn theorem
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 54
+number: 6
+year: 1965
+pages: 1513
+doi: 10.1073/pnas.54.6.1513
+open: true
+note: A one-page proof that a simple ring acts on each of its nonzero left ideals L as the full ring of endomorphisms of L over End(L). Wedderburn's theorem follows at once.

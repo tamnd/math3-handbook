@@ -4680,3 +4680,39 @@
   home: A6/10-semisimple-modules/07-ssm-rings
   prerequisites: [semisimple-module, projective-module]
   mathlib: IsSemisimpleRing
+# A6 Modules, Chapter 11: Artinian rings and the Artin-Wedderburn theorem.
+- id: minimal-left-ideal
+  term:
+    en: minimal left ideal
+    vi: iđêan trái tối tiểu
+  forms:
+    en: [minimal left ideals]
+    vi: [các iđêan trái tối tiểu]
+  home: A6/11-artin-wedderburn/01-artw-matrix-rings
+  prerequisites: [simple-module]
+- id: simple-ring
+  term:
+    en: simple ring
+    vi: vành đơn
+  forms:
+    en: [simple rings]
+    vi: [các vành đơn]
+  home: A6/11-artin-wedderburn/01-artw-matrix-rings
+  prerequisites: [division-ring]
+  mathlib: IsSimpleRing
+- id: artin-wedderburn-theorem
+  term:
+    en: Artin-Wedderburn theorem
+    vi: định lý Artin-Wedderburn
+  home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
+  prerequisites: [semisimple-ring, simple-ring]
+  mathlib: IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing
+- id: semisimple-algebra
+  term:
+    en: semisimple algebra
+    vi: đại số nửa đơn
+  forms:
+    en: [semisimple algebras]
+    vi: [các đại số nửa đơn]
+  home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
+  prerequisites: [semisimple-ring]
