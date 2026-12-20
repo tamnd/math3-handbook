@@ -980,7 +980,7 @@ F6 Chapter 6 (Adjunctions) chose these words. The registry gives phép liên h�
 
 | English | Vietnamese |
 |---|---|
-| Hom-set | tập Hom |
+| hom-set | tập hom, as in F6 Chapters 1 to 4 (Chapter 6 now follows this too) |
 | transpose (under an adjunction) | chuyển vị |
 | free object, underlying set | vật tự do, tập nền |
 | monoid, free monoid, reduced word, empty word | vị nhóm, vị nhóm tự do, từ rút gọn, từ rỗng |
@@ -1008,6 +1008,32 @@ F6 Chapter 6 (Adjunctions) chose these words. The registry gives phép liên h�
 | monad, Kan extension | đơn tử, mở rộng Kan |
 | quantifier, substitution, comprehension | lượng từ, phép thế, tiên đề tách |
 | cofinite topology, line with two origins | tôpô đối hữu hạn, đường thẳng có hai gốc |
+
+F6 Chapter 7 (The adjoint functor theorems) chose these words. The registry gives tập đầu yếu, phạm trù dấu phẩy, điều kiện tập nghiệm, định lý hàm tử liên hợp tổng quát, vật con, phạm trù lũy thừa tốt, tập đối tách, vật đối tách and định lý hàm tử liên hợp đặc biệt.
+
+| English | Vietnamese |
+|---|---|
+| ordinal, truncation (of Ord^op) | số thứ tự, phần cắt |
+| obstruction | vật cản |
+| cone, leg (of a cone), limit cone, cone condition | nón, cạnh (as in F6 Chapter 5), nón giới hạn, điều kiện nón |
+| diagram, Hasse diagram | biểu đồ, biểu đồ Hasse, as in F6 Chapter 5 |
+| complete Boolean algebra, complete homomorphism, complete subalgebra | đại số Boole đầy đủ, đồng cấu đầy đủ, đại số con đầy đủ |
+| meet, join (in a poset) | cận dưới lớn nhất, cận trên nhỏ nhất |
+| joint equalizer | bộ cân bằng chung |
+| weakly terminal set, cocomplete | tập cuối yếu, đối đầy đủ |
+| underlying object | vật nền |
+| representing object, universal element, test for representability | vật biểu diễn, phần tử phổ dụng, tiêu chuẩn biểu diễn được |
+| generating pair, generators and relations | cặp sinh, phần tử sinh và hệ thức |
+| word problem, normal form | bài toán từ, dạng chuẩn |
+| infinitary operations | phép toán vô hạn ngôi |
+| indiscrete space, Sierpiński space | không gian thô, không gian Sierpiński |
+| subspace topology, final topology | tôpô con, tôpô cuối |
+| clopen, regular open set | vừa đóng vừa mở, tập mở chính quy |
+| Stone-Čech compactification, Tychonoff's theorem | compact hóa Stone-Čech, định lý Tychonoff |
+| Stonean space, extremally disconnected | không gian Stonean, không liên thông cực trị |
+| pointed connected CW complexes, wedge, homotopy category | các phức CW liên thông có điểm gốc, tổng nêm, phạm trù đồng luân |
+| odometer | đồng hồ đo đường |
+| a priori | thoạt nhìn |
 
 ### 5.7 Modules (A6)
 

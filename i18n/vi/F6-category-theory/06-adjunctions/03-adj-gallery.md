@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Khi đã biết cần tìm gì, ta thấy các phép liên hợp xuất hiện trong mọi phần của các cuốn trước. Mục này tập hợp các ví dụ từ nhóm, vành, không gian, không gian vectơ và tập hợp. Với mỗi ví dụ, ta đưa ra song ánh giữa các tập Hom, và thường cả đơn vị lẫn đối đơn vị.
+Khi đã biết cần tìm gì, ta thấy các phép liên hợp xuất hiện trong mọi phần của các cuốn trước. Mục này tập hợp các ví dụ từ nhóm, vành, không gian, không gian vectơ và tập hợp. Với mỗi ví dụ, ta đưa ra song ánh giữa các tập hom, và thường cả đơn vị lẫn đối đơn vị.
 
 ## Abel hóa
 

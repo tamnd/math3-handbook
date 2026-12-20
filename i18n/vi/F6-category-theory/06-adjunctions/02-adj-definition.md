@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này định nghĩa phép liên hợp theo ba cách: bằng một song ánh tự nhiên giữa các tập Hom, bằng một đơn vị và một đối đơn vị, và bằng các mũi tên phổ dụng. Ba định nghĩa cho cùng một khái niệm, và mỗi định nghĩa dễ dùng hơn trong một số ví dụ.
+Mục này định nghĩa phép liên hợp theo ba cách: bằng một song ánh tự nhiên giữa các tập hom, bằng một đơn vị và một đối đơn vị, và bằng các mũi tên phổ dụng. Ba định nghĩa cho cùng một khái niệm, và mỗi định nghĩa dễ dùng hơn trong một số ví dụ.
 
-## Song ánh tự nhiên giữa các tập Hom
+## Song ánh tự nhiên giữa các tập hom
 
-Song ánh của @prop:adj-free-group có hai hàm tử, mỗi hàm tử đi theo một chiều, và một song ánh giữa các tập Hom tự nhiên theo cả hai phía. Sau đây là dạng tổng quát.
+Song ánh của @prop:adj-free-group có hai hàm tử, mỗi hàm tử đi theo một chiều, và một song ánh giữa các tập hom tự nhiên theo cả hai phía. Sau đây là dạng tổng quát.
 
 ::: definition def:adj-adjunction (Phép liên hợp)
 Cho $\mathcal{C}$ và $\mathcal{D}$ là các phạm trù nhỏ địa phương, và cho $F \colon \mathcal{C} \to \mathcal{D}$ và $G \colon \mathcal{D} \to \mathcal{C}$ là các hàm tử. Một **phép liên hợp** giữa $F$ và $G$ là một họ song ánh
@@ -20,7 +20,7 @@ $$ \varphi_{X', Y'}(k \circ h \circ F(u)) = G(k) \circ \varphi_{X, Y}(h) \circ u
 Khi đó $F$ là một **liên hợp trái** của $G$, và $G$ là một **liên hợp phải** của $F$. Ta viết $F \dashv G$.
 :::
 
-Cấu xạ $\varphi(h) \colon X \to G(Y)$ là chuyển vị của $h \colon F(X) \to Y$, và $\varphi^{-1}(f)$ là chuyển vị của $f$. Ta thường bỏ các chỉ số của $\varphi$. Liên hợp trái $F$ là hàm tử xuất hiện ở bên trái của một tập Hom, ở vị trí thứ nhất, và liên hợp phải $G$ xuất hiện ở vị trí thứ hai.
+Cấu xạ $\varphi(h) \colon X \to G(Y)$ là chuyển vị của $h \colon F(X) \to Y$, và $\varphi^{-1}(f)$ là chuyển vị của $f$. Ta thường bỏ các chỉ số của $\varphi$. Liên hợp trái $F$ là hàm tử xuất hiện ở bên trái của một tập hom, ở vị trí thứ nhất, và liên hợp phải $G$ xuất hiện ở vị trí thứ hai.
 
 Phương trình @eq:adj-natural đúng với $u = 1_X$ hoặc với $k = 1_Y$, và hai trường hợp này suy ra trường hợp tổng quát. Vậy $\varphi$ tự nhiên theo $X$ và theo $Y$ một cách riêng rẽ theo nghĩa của Chương 2: hai hàm tử $\mathcal{D}(F(-), -)$ và $\mathcal{C}(-, G(-))$ từ $\mathcal{C}^{\mathrm{op}} \times \mathcal{D}$ đến $\mathsf{Set}$ đẳng cấu tự nhiên. Song ánh ngược cũng tự nhiên: áp dụng $\varphi^{-1}$ cho cả hai vế của @eq:adj-natural cho
 $$ \varphi^{-1}(G(k) \circ f \circ u) = k \circ \varphi^{-1}(f) \circ F(u) $$ {#eq:adj-natural-inverse}
@@ -35,7 +35,7 @@ Ta đã có sẵn ba ví dụ.
 @fig:adj-hom-sets cho thấy song ánh của ví dụ thứ ba với $S = \{a, b\}$ và vị nhóm $\mathbb{Z}/2$ với phép cộng. Một đồng cấu được xác định bởi các giá trị của nó trên $a$ và $b$. Bốn cặp giá trị cho bốn đồng cấu: ánh xạ không, số chữ cái $a$ theo môđulô $2$, số chữ cái $b$ theo môđulô $2$, và độ dài theo môđulô $2$.
 
 ::: figure fig:adj-hom-sets {fig=f6-adj-hom-sets width=0.85}
-Song ánh tự nhiên giữa các tập Hom của phép liên hợp vị nhóm tự do, vẽ thành hai cột mũi tên. Bên trái: bốn đồng cấu vị nhóm từ vị nhóm tự do trên $S = \{a, b\}$ đến vị nhóm $\mathbb{Z}/2$ với phép cộng, trong đó $|w|_a$ là số chữ cái $a$ trong từ $w$. Bên phải: bốn ánh xạ từ $S$ đến $U(\mathbb{Z}/2)$. Song ánh gửi một đồng cấu $h$ đến thu hẹp của nó lên các chữ cái, tức là ánh xạ $U(h) \circ \eta_S$. Chương trình liệt kê mọi ánh xạ từ các từ có độ dài nhiều nhất $3$ đến $\mathbb{Z}/2$, và giữ lại những ánh xạ gửi từ rỗng đến $0$ và gửi một phép ghép nối $uv$ đến $h(u) + h(v)$. Nó kiểm tra rằng còn lại đúng bốn ánh xạ, rằng đó là bốn ánh xạ của cột bên trái, và rằng phép thu hẹp là một song ánh lên các ánh xạ $S \to \mathbb{Z}/2$.
+Song ánh tự nhiên giữa các tập hom của phép liên hợp vị nhóm tự do, vẽ thành hai cột mũi tên. Bên trái: bốn đồng cấu vị nhóm từ vị nhóm tự do trên $S = \{a, b\}$ đến vị nhóm $\mathbb{Z}/2$ với phép cộng, trong đó $|w|_a$ là số chữ cái $a$ trong từ $w$. Bên phải: bốn ánh xạ từ $S$ đến $U(\mathbb{Z}/2)$. Song ánh gửi một đồng cấu $h$ đến thu hẹp của nó lên các chữ cái, tức là ánh xạ $U(h) \circ \eta_S$. Chương trình liệt kê mọi ánh xạ từ các từ có độ dài nhiều nhất $3$ đến $\mathbb{Z}/2$, và giữ lại những ánh xạ gửi từ rỗng đến $0$ và gửi một phép ghép nối $uv$ đến $h(u) + h(v)$. Nó kiểm tra rằng còn lại đúng bốn ánh xạ, rằng đó là bốn ánh xạ của cột bên trái, và rằng phép thu hẹp là một song ánh lên các ánh xạ $S \to \mathbb{Z}/2$.
 :::
 
 ## Đơn vị và đối đơn vị
