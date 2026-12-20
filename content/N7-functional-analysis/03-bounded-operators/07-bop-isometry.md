@@ -16,7 +16,7 @@ and $C(K)^*$ is isometrically isomorphic to the space of signed Radon measures o
 
 A sequence space and a function space can be the same Hilbert space. The functions
 $$ u_1 = 1 , \qquad u_{2k} = \sqrt2 \cos(2\pi k x) , \qquad u_{2k+1} = \sqrt2 \sin(2\pi k x) \qquad (k \ge 1) $$
-form an orthonormal system in $L^2[0, 1]$. It is complete, by the completeness of the trigonometric system (@thm:hilb-trig-complete) after the change of variable $t = 2\pi x$.
+form an orthonormal system in $L^2[0, 1]$. It is complete, by the completeness of the trigonometric system (@thm:hilb-trig-complete) after the change of variable $t = 2\pi x - \pi$, since $\cos nt$ and $\sin nt$ are linear combinations of $e^{int}$ and $e^{-int}$.
 
 ::: example ex:bop-ell2-l2 (An isometric isomorphism of $\ell^2$ onto $L^2[0, 1]$)
 For $a \in \ell^2$ let $U a = \sum_{n \ge 1} a_n u_n$. By Parseval's identity (@thm:hilb-parseval), the series converges in $L^2[0, 1]$ and $\lVert U a \rVert = \lVert a \rVert_2$. Each $f \in L^2[0, 1]$ is $f = \sum_n \langle f, u_n \rangle u_n$, so $f = U a$ with $a_n = \langle f, u_n \rangle$, and $U$ is onto. So $U$ is an isometric isomorphism, and $\ell^2 \cong L^2[0, 1]$. For $f(x) = x$, $\langle f, u_1 \rangle = \frac12$, $\langle f, u_{2k} \rangle = 0$ and $\langle f, u_{2k+1} \rangle = -\sqrt2/(2\pi k)$. Then $\lVert a \rVert_2^2 = \frac14 + \sum_k 1/(2\pi^2 k^2) = \frac14 + \frac1{12} = \frac13 = \lVert f \rVert^2$.
@@ -44,7 +44,7 @@ So the step from finite dimension to infinite dimension breaks the rule that one
 
 ## Unitary operators
 
-A2 calls an operator $U$ on a complex inner product space of finite dimension unitary when it keeps inner products (@def:cip-unitary). On a Hilbert space $H$ we call $U \in B(H)$ a unitary operator when it is onto and keeps inner products. In real scalars it is also called orthogonal. By the polarization identity (@prop:cip-polarization), and its real form $\langle x, y \rangle = \frac14 (\lVert x + y \rVert^2 - \lVert x - y \rVert^2)$, a linear map keeps inner products exactly when it keeps norms. So a unitary operator is an isometric isomorphism of $H$ onto itself, and $U^* U = U U^* = I$.
+A2 calls an operator $U$ on a complex inner product space of finite dimension unitary when it keeps inner products (@def:cip-unitary). On a Hilbert space $H$ the same word is used for an operator $U \in B(H)$ that is onto and keeps inner products, as in Chapter 2. In real scalars such a $U$ is also called orthogonal. By the polarization identity (@prop:cip-polarization), and its real form $\langle x, y \rangle = \frac14 (\lVert x + y \rVert^2 - \lVert x - y \rVert^2)$, a linear map keeps inner products exactly when it keeps norms. So a unitary operator is an isometric isomorphism of $H$ onto itself.
 
 ::: example ex:bop-unitary (Unitary operators on $L^2[0, 1]$)
 The reflection $(R f)(x) = f(1 - x)$ is unitary, and $R^2 = I$. The operator $M_g$ is unitary when $|g| = 1$ almost everywhere, for example $g = 1$ on $[0, \frac12)$ and $g = -1$ on $[\frac12, 1]$. The right shift $S$ on $\ell^2$ and the map $W$ above are not unitary, since they are not onto.
@@ -52,7 +52,7 @@ The reflection $(R f)(x) = f(1 - x)$ is unitary, and $R^2 = I$. The operator $M_
 
 ## From matrices to operators
 
-This chapter has met three facts about matrices that fail for operators. A one to one operator need not be onto. The range of an operator need not be closed. A functional need not be bounded, and the dual of a space can be larger than the space, as for $C[0, 1]$. Other facts survive with a new proof. The norm of $V$ is still a largest singular value, and the inverse of $I - \lambda V$ is still a geometric series.
+This chapter has met three facts about matrices that fail for operators. A one to one operator need not be onto. The range of an operator need not be closed. A functional need not be bounded, and the dual of a space can be larger than the space, as for $C[0, 1]$. Other facts survive with a new proof. The norm of $V$ is still attained at a test function, and the inverse of $I - \lambda V$ is still a geometric series.
 
 Chapters 8 to 10 continue this comparison. Chapter 8 defines the adjoint and the spectrum, and shows that $V$ has no eigenvalues. Chapter 9 studies compact operators such as $V$ and $K$, for which most of the theory of matrices survives. Chapter 10 proves the spectral theorem for compact self-adjoint operators, which diagonalizes $K$.
 

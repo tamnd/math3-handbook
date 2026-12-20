@@ -68,7 +68,7 @@ $A^{\mathsf{T}} A$ has the rows $(1, 2)$ and $(2, 5)$, with the eigenvalues $3 \
 
 ::: solution exr:bop-dual-c
 1. $|f_a(x)| \le |a_0| \, |\lim x| + \sum_{k \ge 1} |a_k| |x_k| \le \lVert a \rVert_1 \lVert x \rVert_\infty$. For the lower bound fix $n$, and let $x = (\operatorname{sgn} a_1, \dots, \operatorname{sgn} a_n, \operatorname{sgn} a_0, \operatorname{sgn} a_0, \ldots)$. Then $\lim x = \operatorname{sgn} a_0$ and $f_a(x) \ge |a_0| + \sum_{k \le n} |a_k| - \sum_{k > n} |a_k|$, which tends to $\lVert a \rVert_1$.
-2. The restriction of $f$ to $c_0$ is $\varphi_b$ for some $b \in \ell^1$, with $b_k = f(e_k)$. Let $a_k = b_k$ for $k \ge 1$ and $a_0 = f(\mathbf{1}) - \sum_{k \ge 1} b_k$. For $x = L \mathbf{1} + y$ with $L = \lim x$,
+2. The restriction of $f$ to $c_0$ is $\varphi_b$ for some $b \in \ell^1$, with $b_k = f(e_k)$ (@thm:bop-dual-ell1, @exr:nsp-dual-c0). Let $a_k = b_k$ for $k \ge 1$ and $a_0 = f(\mathbf{1}) - \sum_{k \ge 1} b_k$. For $x = L \mathbf{1} + y$ with $L = \lim x$,
 $$ f(x) = L f(\mathbf{1}) + \sum_{k \ge 1} b_k (x_k - L) = L a_0 + \sum_{k \ge 1} a_k x_k = f_a(x) . $$
 If $f = f_a$, then $a_k = f(e_k)$ for $k \ge 1$ and $a_0 = f(\mathbf{1}) - \sum_{k \ge 1} a_k$, so $a$ is unique.
 3. Two spaces that are not isometrically isomorphic can have isometrically isomorphic duals. So the dual does not determine the space.

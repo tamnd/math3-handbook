@@ -2,7 +2,7 @@
 title: The dual of $C(K)$
 ---
 
-N3, Chapter 14 promised that N7 describes the dual of $C(K)$ by measures. N6 has done the work. For a compact space $K$, each continuous function vanishes at infinity, so $C(K) = C_0(K)$, and @thm:rmk-dual gives the dual.
+N3, Chapter 14 promised that N7 describes the dual of $C(K)$ by measures. N6 has done the work. For a compact Hausdorff space $K$, each continuous function vanishes at infinity, so $C(K) = C_0(K)$, and @thm:rmk-dual gives the dual.
 
 Each $f \in C(K)^*$ is $f = \Lambda_\nu$ for exactly one signed Radon measure $\nu$ on $K$, where
 $$ \Lambda_\nu(u) = \int_K u \, d\nu , \qquad \lVert \Lambda_\nu \rVert = |\nu|(K) . $$
@@ -22,7 +22,7 @@ Positive functionals are simpler still. If $f(u) \ge 0$ for each $u \ge 0$, then
 
 ## Functions of bounded variation
 
-On $[a, b]$ there is an older form of the same theorem. Riesz proved in 1909 that each $f \in C[a, b]^*$ is a Riemann-Stieltjes integral $f(u) = \int_a^b u \, d\alpha$ for some $\alpha$ of bounded variation, with $V_a^b(\alpha) = \lVert f \rVert$ (@thm:bv-riesz, [@riesz1909]). The measure and the function are linked by $\alpha(x) = \nu([a, x])$ when we fix $\alpha(a) = 0$ and continuity from the right inside $(a, b)$. A jump of $\alpha$ is a point mass of $\nu$, and a part where $\alpha$ is smooth is a density $\alpha'$.
+On $[a, b]$ there is an older form of the same theorem. Riesz proved in 1909 that each $f \in C[a, b]^*$ is a Riemann-Stieltjes integral $f(u) = \int_a^b u \, d\alpha$ for some $\alpha$ of bounded variation, with $V_a^b(\alpha) = \lVert f \rVert$ (@thm:bv-riesz, [@riesz1909]). The measure and the function are linked by $\alpha(x) = \nu([a, x])$ for $x > a$ and $\alpha(a) = 0$. So $\alpha$ is continuous from the right inside $(a, b)$. A jump of $\alpha$ is a point mass of $\nu$, and a part where $\alpha$ is smooth is a density $\alpha'$.
 
 ::: example ex:bop-variation (A jump and a slope)
 On $C[0, 1]$, let $f(u) = \int_0^1 u(x) \, dx - u(\frac12)$. Its measure is $\nu = m - \delta_{1/2}$, where $m$ is Lebesgue measure, and its function is

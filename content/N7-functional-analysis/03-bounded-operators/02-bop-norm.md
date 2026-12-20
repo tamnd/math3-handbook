@@ -2,18 +2,18 @@
 title: The operator norm
 ---
 
-The norm of $T \in B(X, Y)$ is $\lVert T \rVert = \sup \{ \lVert T x \rVert : \lVert x \rVert \le 1 \}$ (@def:nsp-operator-norm). It is the least $C$ with $\lVert T x \rVert \le C \lVert x \rVert$ for all $x$, and $\lVert S T \rVert \le \lVert S \rVert \, \lVert T \rVert$ (@thm:nsp-bounded-continuous). To find a norm we need two bounds. An inequality gives $\lVert T x \rVert \le C \lVert x \rVert$ for all $x$, and a test vector, or a sequence of them, shows that no smaller $C$ works.
+The norm of $T \in B(X, Y)$ is $\lVert T \rVert = \sup \{ \lVert T x \rVert : \lVert x \rVert \le 1 \}$ (@def:nsp-operator-norm). It is the least $C$ with $\lVert T x \rVert \le C \lVert x \rVert$ for all $x$, and $\lVert T_1 T_2 \rVert \le \lVert T_1 \rVert \, \lVert T_2 \rVert$ (@thm:nsp-bounded-continuous). To find a norm we need two bounds. An inequality gives $\lVert T x \rVert \le C \lVert x \rVert$ for all $x$, and a test vector, or a sequence of them, shows that no smaller $C$ works.
 
 ## Matrices
 
 For a matrix $A$ from $\mathbb{R}^n$ to $\mathbb{R}^m$ with the Euclidean norms, the norm is the largest singular value $\sigma_1$, by A1 (@thm:norm-sigma). So $\lVert A \rVert^2$ is the largest eigenvalue of $A^{\mathsf{T}} A$. Geometrically, $A$ maps the unit sphere onto an ellipsoid, and $\lVert A \rVert$ is its longest half-axis.
 
 ::: example ex:bop-matrix-norm (The norm of a shear)
-Let $A$ have the rows $(1, 1)$ and $(0, 1)$. Then $A^{\mathsf{T}} A$ has the rows $(1, 1)$ and $(1, 2)$, with the eigenvalues $(3 \pm \sqrt5)/2$. Their square roots are $\varphi = (1 + \sqrt5)/2 \approx 1.618$ and $1/\varphi \approx 0.618$. So $\lVert A \rVert = \varphi$, while the entries of $A$ and its eigenvalues are at most $1$. @fig:bop-matrix-norm shows the unit circle and its image.
+Let $A$ have the rows $(1, 1)$ and $(0, 1)$. Then $A^{\mathsf{T}} A$ has the rows $(1, 1)$ and $(1, 2)$, with the eigenvalues $(3 \pm \sqrt5)/2$. Their square roots are $(1 + \sqrt5)/2 \approx 1.618$ and $(\sqrt5 - 1)/2 \approx 0.618$. So $\lVert A \rVert = (1 + \sqrt5)/2$, while the entries of $A$ and its eigenvalues are at most $1$. @fig:bop-matrix-norm shows the unit circle and its image.
 :::
 
 ::: figure fig:bop-matrix-norm {fig=n7-bop-matrix-norm width=0.6}
-The unit circle and its image under the shear with the rows $(1, 1)$ and $(0, 1)$. The image is an ellipse with the half-axes $\varphi \approx 1.618$ and $1/\varphi \approx 0.618$. The longer half-axis, drawn as an arrow, is the norm of the shear.
+The unit circle and its image under the shear with the rows $(1, 1)$ and $(0, 1)$. The image is an ellipse with the half-axes $(1 + \sqrt5)/2 \approx 1.618$ and $(\sqrt5 - 1)/2 \approx 0.618$. The longer half-axis, drawn as an arrow, is the norm of the shear.
 :::
 
 ## Completeness of $B(X, Y)$
@@ -24,7 +24,7 @@ N3 proved that $B(X, Y)$ is a Banach space when $Y$ is one. The converse also ho
 Let $X$ and $Y$ be normed spaces.
 
 1. If $Y$ is a Banach space, then $B(X, Y)$ is a Banach space.
-2. Suppose that there is a bounded linear map $\varphi \colon X \to \mathbb{R}$ with $\varphi \ne 0$. If $B(X, Y)$ is a Banach space, then $Y$ is a Banach space.
+2. Suppose that there is a bounded linear functional $\varphi$ on $X$, real or complex as the scalars of $X$, with $\varphi \ne 0$. If $B(X, Y)$ is a Banach space, then $Y$ is a Banach space.
 :::
 
 ::: proof
@@ -69,7 +69,7 @@ For $V$ the bound is $1/\sqrt2$ again. For $K$ it is better: $\lVert k \rVert_{L
 A sharper bound uses two positive weight functions, one for each variable.
 
 ::: proposition prop:bop-schur (The Schur test)
-Let $(A, \mu)$ and $(B, \nu)$ be $\sigma$-finite measure spaces, and let $k \ge 0$ be measurable on $A \times B$. Suppose that there are measurable functions $p > 0$ on $A$ and $q > 0$ on $B$, and numbers $\alpha, \beta > 0$, with
+Let $(A, \mu)$ and $(B, \nu)$ be $\sigma$-finite measure spaces, and let $k \ge 0$ be measurable on $A \times B$. Suppose that there are measurable functions $p$ on $A$ and $q$ on $B$ that are positive almost everywhere, and numbers $\alpha, \beta > 0$, with
 $$ \int_B k(x, y) \, q(y) \, d\nu(y) \le \alpha \, p(x) , \qquad \int_A k(x, y) \, p(x) \, d\mu(x) \le \beta \, q(y) $$
 for almost every $x \in A$ and almost every $y \in B$. Then $(T f)(x) = \int_B k(x, y) f(y) \, d\nu(y)$ defines a bounded operator $T \colon L^2(\nu) \to L^2(\mu)$ with $\lVert T \rVert \le \sqrt{\alpha \beta}$.
 :::
@@ -90,11 +90,11 @@ $$ \int_0^x \cos \frac{\pi y}{2} \, dy = \frac2\pi \sin \frac{\pi x}{2} , \qquad
 So the Schur test applies with $\alpha = \beta = 2/\pi$, and $\lVert V \rVert \le 2/\pi$. With the test function $\cos(\pi x/2)$ above, $\lVert V \rVert = 2/\pi$.
 :::
 
-In the same way the weight $\sin(\pi x)$ gives $\lVert K \rVert = 1/\pi^2$ (@exr:bop-k-norm). Chapter 10 explains why these weights work: $\sin(\pi x)$ is an eigenfunction of $K$, and $\cos(\pi x/2)$ is an eigenfunction of $V^* V$.
+In the same way the weight $\sin(\pi x)$ gives $\lVert K \rVert = 1/\pi^2$ (@exr:bop-k-norm). Chapter 10 explains why these weights work. The function $\sin(\pi x)$ is an eigenfunction of $K$, and $\cos(\pi x/2)$ is an eigenfunction of the operator $V^* V$ of Chapter 8, where $(V^* g)(x)$ is the integral of $g$ from $x$ to $1$.
 
 ## Hilbert's inequality
 
-The Schur test also works for sums, with counting measure on $\mathbb{N} = \{1, 2, \ldots\}$. Hilbert proved the next inequality with the constant $2\pi$ in his lectures on integral equations. Schur found the best constant $\pi$ in 1911 [@schur1911], and the proof below uses his test.
+The Schur test also works for sums, with counting measure on $\mathbb{N} = \{1, 2, \ldots\}$. The next inequality carries Hilbert's name. Schur found the best constant $\pi$ in 1911 [@schur1911], and the proof below uses his test.
 
 ::: theorem thm:bop-hilbert-inequality (Hilbert's inequality)
 The Hilbert matrix $H$ with the entries $h_{ij} = 1/(i + j - 1)$ for $i, j \ge 1$ defines a bounded operator on $\ell^2$ with $\lVert H \rVert \le \pi$. So for all $a, b \in \ell^2$,

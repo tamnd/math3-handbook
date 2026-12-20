@@ -7774,8 +7774,8 @@
     en: invertible operator
     vi: toán tử khả nghịch
   forms:
-    en: [invertible operators, invertible]
-    vi: [các toán tử khả nghịch, khả nghịch]
+    en: [invertible operators]
+    vi: [các toán tử khả nghịch]
   home: N7/03-bounded-operators/03-bop-inverse
   prerequisites: [bounded-operator, operator-space]
   mathlib: Units.isOpen

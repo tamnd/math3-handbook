@@ -4,7 +4,7 @@ Written by `mhb figs --index --volume N7`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
-| <img src="n7-bop-dual-c0.svg" width="220" alt="n7-bop-dual-c0"><br>n7-bop-dual-c0 | [n7-bop-dual-c0.py `dual_c0`](n7-bop-dual-c0.py#L48) | fig:bop-dual-c0 | [N7-functional-analysis/03-bounded-operators/04-bop-dual.md:35](../../content/N7-functional-analysis/03-bounded-operators/04-bop-dual.md#L35) |
+| <img src="n7-bop-dual-c0.svg" width="220" alt="n7-bop-dual-c0"><br>n7-bop-dual-c0 | [n7-bop-dual-c0.py `dual_c0`](n7-bop-dual-c0.py#L48) | fig:bop-dual-c0 | [N7-functional-analysis/03-bounded-operators/04-bop-dual.md:34](../../content/N7-functional-analysis/03-bounded-operators/04-bop-dual.md#L34) |
 | <img src="n7-bop-kernel.svg" width="220" alt="n7-bop-kernel"><br>n7-bop-kernel | [n7-bop-kernel.py `kernel_levels`](n7-bop-kernel.py#L47) | fig:bop-kernel | [N7-functional-analysis/03-bounded-operators/01-bop-examples.md:33](../../content/N7-functional-analysis/03-bounded-operators/01-bop-examples.md#L33) |
 | <img src="n7-bop-matrix-norm.svg" width="220" alt="n7-bop-matrix-norm"><br>n7-bop-matrix-norm | [n7-bop-matrix-norm.py `matrix_norm`](n7-bop-matrix-norm.py#L36) | fig:bop-matrix-norm | [N7-functional-analysis/03-bounded-operators/02-bop-norm.md:15](../../content/N7-functional-analysis/03-bounded-operators/02-bop-norm.md#L15) |
 | <img src="n7-bop-neumann.svg" width="220" alt="n7-bop-neumann"><br>n7-bop-neumann | [n7-bop-neumann.py `neumann`](n7-bop-neumann.py#L43) | fig:bop-neumann | [N7-functional-analysis/03-bounded-operators/03-bop-inverse.md:60](../../content/N7-functional-analysis/03-bounded-operators/03-bop-inverse.md#L60) |

@@ -483,8 +483,6 @@ symbols:
         scope: G2/11-disc-half-plane
       - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
         scope: G2/12-erlangen
-      - meaning: the pairing of a vector x of a normed space X with a functional f in X^*, the number f(x)
-        scope: N7
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement

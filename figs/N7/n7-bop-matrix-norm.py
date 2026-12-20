@@ -29,7 +29,7 @@ assert abs(TIP[1] / TIP[0] - 1 / PHI) < 1e-12              # along the eigenvect
 
 ALT = ("The unit circle about the origin, and the ellipse into which the shear maps it. The ellipse is tilted, with "
        "its long axis along a line of slope about 0.62 through the origin. An arrow from the origin to the end of the "
-       "long half-axis is marked phi. A dot on the circle marks the unit vector v that the shear maps to the tip of "
+       "long half-axis is marked with the norm of A. A dot on the circle marks the unit vector v that the shear maps to the tip of "
        "the arrow.")
 
 
@@ -41,7 +41,7 @@ def matrix_norm(c):
     c.circle((0, 0), 1, color="muted", width=0.8)
     c.path(IMAGE, color="accent", width=1.1, closed=True)
     c.arrow((0, 0), TIP, color="accent", width=1.0)
-    c.label((TIP[0] / 2, TIP[1] / 2), r"\varphi", pos="below right", size="footnotesize", color="accent", gap=2)
+    c.label((0.42 * TIP[0], 0.42 * TIP[1]), r"\lVert A \rVert", pos="below right", size="footnotesize", color="accent", gap=2)
     c.point(V, r=1.6)
     c.label(V, "v", pos="below", size="footnotesize", gap=5)
     c.label((TIP[0], TIP[1]), "Av", pos="above right", size="footnotesize", color="accent", gap=2)

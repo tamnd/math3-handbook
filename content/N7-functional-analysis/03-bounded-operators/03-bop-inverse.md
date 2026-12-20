@@ -89,7 +89,7 @@ for m := 1; m <= maxTerms; m++ {
 return f, maxTerms
 ```
 
-For the matrix of $V$ with $\frac{h}{2}$ on the diagonal and $g = 1$, the terms $A^m g$ are close to $x^m/m!$, so $18$ terms reach $\tau = 10^{-15}$. The largest gap between $f$ and $e^{x_i}$ is $5.3 \cdot 10^{-3}$ for $n = 10$, $5.6 \cdot 10^{-5}$ for $n = 100$ and $5.7 \cdot 10^{-7}$ for $n = 1000$. It falls by the factor $100$ when $n$ grows by the factor $10$, so the error is of the order $h^2$.
+For the matrix of $V$ with $\frac{h}{2}$ on the diagonal and $g = 1$, the terms $A^m g$ are close to $x^m/m!$, so $18$ terms reach $\tau = 10^{-15}$ for $n = 100$ and $n = 1000$, and $19$ terms for $n = 10$. The largest gap between $f$ and $e^{x_i}$ is $5.3 \cdot 10^{-3}$ for $n = 10$, $5.6 \cdot 10^{-5}$ for $n = 100$ and $5.7 \cdot 10^{-7}$ for $n = 1000$. It falls by the factor $100$ when $n$ grows by the factor $10$, so the error is of the order $h^2$.
 
 ::: check chk:bop-inverse
 1. Solve $f - V f = e^x$.

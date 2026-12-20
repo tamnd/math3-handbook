@@ -49,4 +49,5 @@ def volterra_powers(c):
     c.label((0.6, 0.6), "n = 1", pos="above left", size="scriptsize", color=COLORS[1], gap=1.5)
     c.label((1, 0.5), "n = 2", pos="right", size="scriptsize", color=COLORS[2], gap=3)
     c.label((1, 1 / 6), "n = 3", pos="right", size="scriptsize", color=COLORS[3], gap=3)
-    c.label((1, 0.06), "n = 4, 5", pos="right", size="scriptsize", color="ink", gap=3)
+    c.label((1, 0.095), "n = 4", pos="right", size="scriptsize", color=COLORS[4], gap=3)
+    c.label((1, 0.03), "n = 5", pos="right", size="scriptsize", color=COLORS[5], gap=3)

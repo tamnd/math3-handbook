@@ -2,12 +2,11 @@
 title: Dual spaces
 ---
 
-A bounded linear functional on $X$ is a bounded linear map from $X$ to $\mathbb{R}$. Linear algebra already has a dual space $V^*$, made of all the linear functionals on $V$ (@def:dual-space). On a normed space we keep only the bounded ones.
+A bounded linear functional on $X$ is a bounded linear map from $X$ to $\mathbb{R}$. Linear algebra already has a dual space $W^*$, made of all the linear functionals on a vector space $W$ (@def:dual-space). On a normed space we keep only the bounded ones.
 
 ::: definition def:bop-dual (Dual of a normed space)
 Let $X$ be a normed space. The **dual of a normed space** $X$ is the space $X^* = B(X, \mathbb{R})$ of the bounded linear functionals on $X$. The **norm of a functional** $f \in X^*$ is its operator norm
 $$ \lVert f \rVert = \sup \{ |f(x)| : x \in X, \ \lVert x \rVert \le 1 \} . $$
-For $x \in X$ and $f \in X^*$ we write $\langle x, f \rangle = f(x)$.
 :::
 
 In finite dimension each linear functional is bounded, so $X^*$ is the dual space of A2 with a norm. In infinite dimension the two spaces differ. On $c_{00}$ with the sup norm, the functional $f(x) = \sum_k k \, x_k$ is linear, since each sum is finite. It is not bounded, since $f(e_k) = k$ while $\lVert e_k \rVert_\infty = 1$. A Hamel basis gives such a functional on each normed space of infinite dimension (@exr:bop-unbounded-functional).
@@ -66,7 +65,7 @@ The bound $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ gives $s_N
 For $\varphi = \varphi_b$ with any $b \in \ell^q$ this gives $\lVert b \rVert_q \le \lVert \varphi_b \rVert$. With the first paragraph, $\lVert \varphi_b \rVert = \lVert b \rVert_q$, so the map is one to one.
 :::
 
-The test vector $x$ in the proof is the case of equality in Hölder's inequality. For $p = 2$ it is $b$ itself, and the theorem says that each functional on $\ell^2$ is $x \mapsto \langle x, b \rangle$. This is the Riesz-Fréchet theorem for $\ell^2$ (@thm:hilb-riesz-frechet).
+The test vector $x$ in the proof is the case of equality in Hölder's inequality. For $p = 2$ it is $b$ itself, and the theorem says that each functional on $\ell^2$ is $x \mapsto \langle x, b \rangle$. This is the Riesz-Fréchet theorem for $\ell^2$ (@thm:hilb-riesz-frechet), and N6 proved it for $L^2(\mu)$ (@prop:lsp-l2-functional).
 
 ::: example ex:bop-harmonic-functional (One sequence, three norms)
 Let $b_k = 1/k$, and let $\varphi(x) = \sum_k x_k/k$. On $\ell^2$, $\lVert \varphi \rVert = \lVert b \rVert_2 = (\sum_k 1/k^2)^{1/2} = \pi/\sqrt6 \approx 1.283$, attained at $x = b$. On $\ell^1$, $\lVert \varphi \rVert = \lVert b \rVert_\infty = 1$, attained at $e_1$. On $c_0$ the sum does not define a bounded functional, since $b \notin \ell^1$. For $x_k = 1/\log(k + 1)$ in $c_0$ the series diverges.
