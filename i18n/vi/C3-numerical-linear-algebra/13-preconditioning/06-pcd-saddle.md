@@ -1,7 +1,7 @@
 ---
 title: Các hệ điểm yên ngựa
 source: content/C3-numerical-linear-algebra/13-preconditioning/06-pcd-saddle.md
-source_hash: "00000000"
+source_hash: "e03a1250"
 translator: agent
 reviewed_by: ""
 ---

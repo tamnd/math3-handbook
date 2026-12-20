@@ -1,7 +1,7 @@
 ---
 title: Ba cách tiền điều kiện
 source: content/C3-numerical-linear-algebra/13-preconditioning/02-pcd-forms.md
-source_hash: "00000000"
+source_hash: "c481911e"
 translator: agent
 reviewed_by: ""
 ---

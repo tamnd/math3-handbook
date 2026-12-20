@@ -1,7 +1,7 @@
 ---
 title: Tương đương phổ và chia tỉ lệ đường chéo
 source: content/C3-numerical-linear-algebra/13-preconditioning/03-pcd-equivalence.md
-source_hash: "00000000"
+source_hash: "782301c3"
 translator: agent
 reviewed_by: ""
 ---
