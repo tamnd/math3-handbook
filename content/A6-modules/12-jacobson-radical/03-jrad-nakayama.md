@@ -19,7 +19,7 @@ Let $M$ be a finitely generated left $R$-module, and $J = J(R)$.
 2. The quotient $M/N$ is finitely generated, and $J(M/N) = (JM + N)/N = M/N$. By 1, $M/N = 0$.
 :::
 
-This is [[nakayama-lemma|Nakayama's lemma]]. The proof extends @exr:proj-kaplansky from local commutative rings to any ring.
+This is **Nakayama's lemma**. The proof extends @exr:proj-kaplansky from local commutative rings to any ring.
 
 The lemma needs finite generation. Let $R = \mathbb{Z}_{(p)}$, the fractions $a/b$ with $p \nmid b$. Its radical is $p\mathbb{Z}_{(p)}$, since $R$ is local. The module $M = \mathbb{Q}$ has $pM = M$, since $x = p \cdot (x/p)$, so $J(R)M = M$ and $M \neq 0$. Here $\mathbb{Q}$ is not finitely generated over $\mathbb{Z}_{(p)}$. For finitely many fractions there is an $e$ such that $p^e$ times each of them has no $p$ in its denominator. The same holds for their combinations, and so $1/p^{e+1}$ is not one of them.
 
