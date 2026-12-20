@@ -1,0 +1,3 @@
+# The labels of figs/N7/n7-hilb-galerkin.py in Vietnamese.
+'(a)~$u$, $u_1$ and $u_4$': '(a)~$u$, $u_1$ và $u_4$'
+'(b)~the error $\lVert u - u_n \rVert$ against $h$': '(b)~sai số $\lVert u - u_n \rVert$ theo $h$'

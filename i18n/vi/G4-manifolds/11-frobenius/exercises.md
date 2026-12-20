@@ -55,9 +55,9 @@ Cho $\theta^1$ và $\theta^2$ là các $1$-dạng trên $M$ độc lập tại m
 ::: exercise exr:frb-leaf-space {level=3}
 Cho $\mathcal{D}$ là phân bố Kronecker của @prop:frb-kronecker-leaves, và cho $T^2/\mathcal{D}$ là tập các lá của nó, với tôpô thương.
 
-1. Với $\alpha$ hữu tỷ, chứng minh rằng $T^2/\mathcal{D}$ đồng phôi với một đường tròn.
-2. Với $\alpha$ vô tỷ, chứng minh rằng các tập mở duy nhất của $T^2/\mathcal{D}$ là tập rỗng và toàn bộ không gian.
-3. Chứng minh rằng với $\alpha$ vô tỷ, không có hàm trơn nào trên $T^2$ hằng trên mỗi lá, ngoài các hàm hằng.
+1. Với $\alpha$ hữu tỉ, chứng minh rằng $T^2/\mathcal{D}$ đồng phôi với một đường tròn.
+2. Với $\alpha$ vô tỉ, chứng minh rằng các tập mở duy nhất của $T^2/\mathcal{D}$ là tập rỗng và toàn bộ không gian.
+3. Chứng minh rằng với $\alpha$ vô tỉ, không có hàm trơn nào trên $T^2$ hằng trên mỗi lá, ngoài các hàm hằng.
 :::
 
 ::: exercise exr:frb-frobenius1877 {level=4 source=frobenius1877}

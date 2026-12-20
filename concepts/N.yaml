@@ -7705,10 +7705,10 @@
 - id: separable-hilbert-space
   term:
     en: separable Hilbert space
-    vi: không gian Hilbert khả ly
+    vi: không gian Hilbert khả li
   forms:
     en: [separable Hilbert spaces]
-    vi: [các không gian Hilbert khả ly]
+    vi: [các không gian Hilbert khả li]
   home: N7/02-hilbert-spaces/05-hilb-orthonormal
   prerequisites: [hilbert-space, separable-space]
   mathlib: none

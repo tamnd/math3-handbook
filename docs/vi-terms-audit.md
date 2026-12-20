@@ -1512,7 +1512,7 @@ N7 Chapter 1 (normed and Banach spaces) chose these words. The registry gives kh
 | max norm | chuẩn max |
 | corners (of a unit ball), corners (of a piecewise linear function) | đỉnh, điểm gãy |
 | flat piece, nearest point | mảnh phẳng, điểm gần nhất |
-| parallelogram law, Clarkson's inequalities | luật hình bình hành, bất đẳng thức Clarkson |
+| parallelogram law, Clarkson's inequalities | đẳng thức hình bình hành (the registry term, from Chapter 2), bất đẳng thức Clarkson |
 | extreme point | điểm cực biên |
 | isometric isomorphism, isometry | đẳng cấu đẳng cự, phép đẳng cự |
 | linear bijection, bounded both ways | song ánh tuyến tính, bị chặn theo cả hai chiều |
@@ -1522,3 +1522,27 @@ N7 Chapter 1 (normed and Banach spaces) chose these words. The registry gives kh
 | step functions | các hàm bậc thang |
 | golden section search | phép tìm kiếm lát cắt vàng |
 | instance (Lean) | thể hiện |
+
+N7 Chapter 2 (Hilbert spaces) chose these words. The registry gives đẳng thức hình bình hành, định lý Riesz-Fréchet, hệ trực chuẩn đầy đủ, đẳng thức Parseval, dạng song tuyến tính cưỡng bức, định lý Lax-Milgram and không gian Hilbert khả li (the registry had khả ly; this PR spells it khả li, as the 158 other uses and section 2.1 do). N7 Chapter 1 now also writes đẳng thức hình bình hành.
+
+| English | Vietnamese |
+|---|---|
+| projection theorem, projection (of a vector), decomposition theorem | định lý hình chiếu (as in N6), hình chiếu, định lý phân tích |
+| orthogonal sum, double complement | tổng trực giao, phần bù kép |
+| polarization identity, conjugate linear | đẳng thức phân cực, tuyến tính liên hợp |
+| point evaluation, point value | phép lấy giá trị tại điểm, giá trị tại điểm |
+| representing vector | vectơ biểu diễn |
+| hat (Galerkin basis function), tent ($G_a$) | hàm lều (as in N7 Chapter 1), hàm lều |
+| corner (of $\lvert x \rvert$ at $0$) | điểm gãy (as in N7 Chapter 1) |
+| Hilbert basis, Haar system, Haar function | cơ sở Hilbert, hệ Haar, hàm Haar |
+| Gram matrix, Gram-Schmidt process, Bessel inequality | ma trận Gram, quá trình Gram-Schmidt, bất đẳng thức Bessel |
+| badly conditioned, leading minors | có điều kiện xấu, định thức con chính góc (as in A2) |
+| Céa's lemma, Galerkin solution, stiffness matrix, load vector | bổ đề Céa, nghiệm Galerkin, ma trận độ cứng, vectơ tải |
+| weak solution, weak formulation, energy norm | nghiệm yếu, dạng yếu, chuẩn năng lượng |
+| tridiagonal, mesh width $h$ | ba đường chéo, bước lưới $h$ |
+| square-summable, square on its corner | bình phương khả tổng, hình vuông đứng trên một đỉnh |
+| median (of a triangle), half axes (of an ellipse) | đường trung tuyến, các bán trục |
+| up to conjugation | sai khác một phép liên hợp |
+| even, odd extension | thác triển chẵn, thác triển lẻ |
+| cut it down to $[-1, 1]$, cut it down so that it vanishes at $\pm \pi$ | thu hẹp về $[-1, 1]$, cắt lại để nó triệt tiêu tại $\pm \pi$ |
+| dyadic number | số hữu tỉ nhị phân |
