@@ -2,7 +2,7 @@
 title: O(3) and the Lorentz group
 ---
 
-G2 studied three planes through their groups of isometries, the program of a [[klein-geometry|Klein geometry]] (@def:erl-klein-geometry). Two of those groups are matrix groups of this chapter. This section reads them as Lie groups and compares their Lie algebras.
+G2 studied three planes through their groups of isometries, the program of a Klein geometry (@def:erl-klein-geometry). Two of those groups are matrix groups of this chapter. This section reads them as Lie groups and compares their Lie algebras.
 
 ## The sphere and the hyperbolic plane {#sec:lgp-link-g2-groups link=G2}
 
@@ -26,7 +26,7 @@ The two algebras are not isomorphic. In $\mathfrak{so}(3)$ each $\operatorname{a
 
 ## The Möbius group {#sec:lgp-link-g2-mobius link=G2}
 
-By @thm:pdh-half-plane-isometries the orientation-preserving isometries of the upper half-plane are the Möbius maps $z \mapsto \frac{az + b}{cz + d}$ with real coefficients and $ad - bc = 1$. The matrices $g$ and $-g$ give the same map, so this group is $PSL(2, \mathbb{R}) = SL(2, \mathbb{R})/\{\pm I\}$, a Lie group of dimension $3$ with the Lie algebra $\mathfrak{sl}(2, \mathbb{R})$. It is isomorphic to the identity component of $O^+(2, 1)$, a hyperbolic version of @thm:lgp-su2-so3 with $\{\pm I\}$ again as the kernel. The affine group of @sec:lgp-lie-groups is the subgroup of the matrices with $c = 0$ and $a > 0$, which act by $z \mapsto a^2 z + ab$, and by @sec:lgp-actions it acts simply transitively on $\mathbf{H}^2$.
+By @thm:pdh-half-plane-isometries the orientation-preserving isometries of the upper half-plane are the Möbius maps $z \mapsto \frac{az + b}{cz + d}$ with real coefficients and $ad - bc = 1$. The matrices $g$ and $-g$ give the same map, so this group is $PSL(2, \mathbb{R}) = SL(2, \mathbb{R})/\{\pm I\}$, a Lie group of dimension $3$ with the Lie algebra $\mathfrak{sl}(2, \mathbb{R})$. It is isomorphic to the identity component of $O^+(2, 1)$, a hyperbolic version of @thm:lgp-su2-so3 with $\{\pm I\}$ again as the kernel. The affine group of @sec:lgp-lie-groups is the subgroup of the matrices with $c = 0$ and $a > 0$, which act by $z \mapsto a^2 z + ab$, and by @sec:lgp-actions it acts transitively on $\mathbf{H}^2$ with trivial stabilizers.
 
 G12 continues with the structure of Lie groups: the classification of the compact ones by their Lie algebras, their representations, and the invariant metrics that make them Riemannian manifolds. The three model planes of G2 return there as the simplest symmetric spaces.
 

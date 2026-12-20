@@ -109,7 +109,7 @@ $R_{(c, d)}(a, b) = (ac, ad + b)$, so $v_1^R(c, d) = c \, \partial/\partial a + 
 
 ::: solution exr:lgp-closed-real
 1. The set is a linear subspace of $\mathbb{R}$, so it is $\{0\}$ or $\mathbb{R}$.
-2. If there were $x_k \in H$ with $x_k \ne 0$ and $x_k \to 0$, then for each $t$ the multiples $m_k x_k$ with $m_k$ the integer part of $t/x_k$ lie in $H$ and tend to $t$, so $t \in H$ and the set of part 1 is $\mathbb{R}$. So in the first case $H \cap (-\varepsilon, \varepsilon) = \{0\}$, and $H$ is discrete. If $H \ne \{0\}$, let $c$ be the least positive element, which exists since $H$ is closed and discrete. For $h \in H$, $h - c\lfloor h/c \rfloor \in H \cap [0, c)$, so it is $0$, and $H = c\mathbb{Z}$. In the second case $H = \mathbb{R}$.
+2. If there were $x_k \in H$ with $x_k \ne 0$ and $x_k \to 0$, then for each $t$ the multiples $m_k x_k$ with $m_k$ the integer part of $t/x_k$ lie in $H$ and tend to $t$. So $t \in H$, and the set of part 1 is $\mathbb{R}$. So in the first case $H \cap (-\varepsilon, \varepsilon) = \{0\}$, and $H$ is discrete. If $H \ne \{0\}$, let $c$ be the least positive element, which exists since $H$ is closed and discrete. For $h \in H$, $h - c\lfloor h/c \rfloor \in H \cap [0, c)$, so it is $0$, and $H = c\mathbb{Z}$. In the second case $H = \mathbb{R}$.
 3. A closed subgroup of $S^1$ has a closed preimage $H$ in $\mathbb{R}$ under $t \mapsto e^{it}$, which contains $2\pi\mathbb{Z}$. So $H = \mathbb{R}$ or $H = c\mathbb{Z}$ with $2\pi = mc$, and the image is $S^1$ or the cyclic group of order $m$.
 :::
 

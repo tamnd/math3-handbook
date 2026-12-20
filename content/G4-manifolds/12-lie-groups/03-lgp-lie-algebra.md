@@ -38,7 +38,7 @@ Let $G$ be a Lie group.
 ::: proof
 1. The field $v^L$ is the field $E_k$ of @prop:lgp-orientable for $v_k = v$, so it is smooth. For $g, h \in G$ the chain rule and $L_g \circ L_h = L_{gh}$ give
 $$ d(L_g)_h \, v^L(h) = d(L_g)_h \, d(L_h)_e \, v = d(L_{gh})_e \, v = v^L(gh) , $$
-so $v^L$ is left-invariant. If $X$ is left-invariant, then $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$. The map $v \mapsto v^L$ is linear, it is one to one since $v^L(e) = v$, and it is onto the left-invariant fields by what we just proved.
+so $v^L$ is left-invariant. If $X$ is left-invariant, then $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$. The map $v \mapsto v^L$ is linear, it is one to one since $v^L(e) = v$, and it is onto the left-invariant fields by what we have proved.
 2. Let $X$ and $Y$ be left-invariant. For each $g$, both are $L_g$-related to themselves. By item 4 of @thm:vff-bracket-jacobi, $[X, Y]$ is $L_g$-related to itself, so it is left-invariant.
 3. By 1 and 2, $[v^L, w^L] = u^L$ for $u = [v^L, w^L](e) = [v, w]$. So the isomorphism of 1 carries the bracket of $T_eG$ to the bracket of fields. The bracket of fields is bilinear, antisymmetric and satisfies the Jacobi identity (@thm:vff-bracket-jacobi), so the bracket of $T_eG$ does too.
 :::

@@ -26,7 +26,7 @@ So $v^L$ is $F$-related to $\varphi(v)^L$, and $w^L$ to $\varphi(w)^L$. By item 
 3. Let $F_1$ and $F_2$ be homomorphisms with the same derivative at $e$. By 1 they agree on $\exp(\mathfrak{g})$, and so on the subgroup it generates. That subgroup is $G$ by @lem:lgp-generated.
 :::
 
-Part 3 does not say that each Lie algebra homomorphism comes from a group homomorphism. The identity of $\mathbb{R}$ is the derivative of $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, but no homomorphism $S^1 \to \mathbb{R}$ has the identity as its derivative, since the image of a compact group in $\mathbb{R}$ is a compact subgroup, which is $\{0\}$. @sec:lgp-su2-so3 meets the same failure in $SO(3)$.
+Part 3 does not say that each Lie algebra homomorphism comes from a group homomorphism. The identity of $\mathbb{R}$ is the derivative of $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, but no homomorphism $S^1 \to \mathbb{R}$ has the identity as its derivative. The image of a compact group in $\mathbb{R}$ would be a compact subgroup, so $\{0\}$. @sec:lgp-su2-so3 meets the same failure in $SO(3)$.
 
 The first consequence is a formula that is hard to prove by hand.
 

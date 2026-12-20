@@ -8,7 +8,7 @@ The group $SO(3)$ moves the points of $S^2$, and it can move each point to each 
 A **smooth action** of a Lie group $G$ on a manifold $M$ is a smooth map $G \times M \to M$, $(g, x) \mapsto g \cdot x$, with $e \cdot x = x$ and $g \cdot (h \cdot x) = (gh) \cdot x$ for all $g, h \in G$ and $x \in M$.
 :::
 
-The orbit $G \cdot x$ and the stabilizer $G_x$ are those of the underlying [[group-action|group action]] (@def:act-stabilizer), and the action is transitive if there is one orbit. For each $g$ the map $\theta_g(x) = g \cdot x$ is a diffeomorphism with the inverse $\theta_{g^{-1}}$. Some examples:
+The orbit $G \cdot x$ and the stabilizer $G_x$ are those of the underlying group action (@def:act-stabilizer), and the action is transitive if there is one orbit. For each $g$ the map $\theta_g(x) = g \cdot x$ is a diffeomorphism with the inverse $\theta_{g^{-1}}$. Some examples:
 
 1. $\mathrm{GL}_n(\mathbb{R})$ acts on $\mathbb{R}^n$ by $A \cdot x = Ax$, with the two orbits $\{0\}$ and $\mathbb{R}^n \setminus \{0\}$. Its subgroup $SO(n)$ acts on each sphere $\lVert x \rVert = r$.
 2. The affine group acts on $\mathbb{R}$ by $(a, b) \cdot x = ax + b$. The stabilizer of $0$ is the subgroup $b = 0$, a copy of $\mathbb{R}_{>0}$.
@@ -24,7 +24,7 @@ The map $\pi \colon SO(3) \to S^2$, $\pi(A) = A e_3$, is a surjective submersion
 The map $\pi$ is the restriction of a linear map, so it is smooth. Each unit vector $u$ is the third column of some $A \in SO(3)$: complete $u$ to an orthonormal basis $(v, w, u)$ and swap $v$ and $w$ if the determinant is $-1$. So $\pi$ is onto. By @prop:lgp-exp-local, $d\pi_I(\hat{\mathbf{w}}) = \hat{\mathbf{w}} e_3 = \mathbf{w} \times e_3$, and as $\mathbf{w}$ runs over $\mathbb{R}^3$ these vectors fill the plane $e_3^{\perp} = T_{e_3} S^2$. So $d\pi_I$ is onto. For $B \in SO(3)$, $\pi \circ L_B = B \circ \pi$, where $B$ acts on $S^2$ as a diffeomorphism. Differentiate at $I$: $d\pi_B \circ d(L_B)_I = B \circ d\pi_I$, which is onto, so $d\pi_B$ is onto. Finally $\pi(A) = \pi(B)$ means $A^{-1} B e_3 = e_3$, which means $A^{-1}B \in SO(2)$ (@lem:smf-axis).
 :::
 
-The fibres of $\pi$ are circles, one for each point of $S^2$. A rotation $A$ is a positive orthonormal frame $(Ae_1, Ae_2, Ae_3)$, so $\pi$ sends the frame to its third vector, and the fibre over $u$ is the circle of frames at $u$ that differ by a turn about $u$ (@fig:lgp-sphere-quotient). The same map identifies $SO(3)$ with the unit tangent bundle of $S^2$, since $Ae_1$ is a unit vector tangent to $S^2$ at $Ae_3$, and $Ae_2 = Ae_3 \times Ae_1$ is then fixed.
+The fibres of $\pi$ are circles, one for each point of $S^2$. A rotation $A$ is a positive orthonormal frame $(Ae_1, Ae_2, Ae_3)$, and $\pi$ sends the frame to its third vector. The fibre over $u$ is the circle of frames at $u$ that differ by a turn about $u$ (@fig:lgp-sphere-quotient). The same map identifies $SO(3)$ with the unit tangent bundle of $S^2$. Indeed $Ae_1$ is a unit vector tangent to $S^2$ at $Ae_3$, and $Ae_2 = Ae_3 \times Ae_1$ is then fixed.
 
 ::: figure fig:lgp-sphere-quotient {fig=g4-lgp-sphere-quotient width=1.0}
 The submersion $\pi(A) = Ae_3$ from $SO(3)$ onto $S^2$, with a rotation drawn as the frame $(Ae_1, Ae_2, Ae_3)$. (a) Frames over four points: each frame is placed at the point $Ae_3$, which is its image. (b) The fibre over one point $u$, six frames of the coset $A \, SO(2)$ that differ by turns about $u$.
@@ -33,7 +33,7 @@ The submersion $\pi(A) = Ae_3$ from $SO(3)$ onto $S^2$, with a rotation drawn as
 The pattern holds for every transitive action.
 
 ::: definition def:lgp-homogeneous-space (Smooth homogeneous space)
-A **smooth homogeneous space** of a Lie group $G$ is a manifold $M$ with a transitive smooth action of $G$. It is a [[homogeneous-space|homogeneous space]] in the sense of @def:erl-homogeneous-space with smoothness added.
+A **smooth homogeneous space** of a Lie group $G$ is a manifold $M$ with a transitive smooth action of $G$. It is a homogeneous space in the sense of @def:erl-homogeneous-space with smoothness added.
 :::
 
 ::: theorem thm:lgp-homogeneous (Homogeneous spaces are quotients)
@@ -54,10 +54,10 @@ The theorem rebuilds many manifolds of this volume from groups.
 4. The hyperbolic plane $\mathbf{H}^2$ of @def:hyb-hyperboloid is $O^+(2, 1) / O(2)$. By @lem:hyb-transitive the group $O^+(2, 1)$ acts transitively on the upper sheet, and the stabilizer of $e_3$ is the group of matrices $\operatorname{diag}(Q, 1)$ with $Q \in O(2)$ (@fig:lgp-hyperboloid).
 
 ::: figure fig:lgp-hyperboloid {fig=g4-lgp-hyperboloid width=1.0}
-The hyperbolic plane as a homogeneous space. (a) The upper sheet of $x^2 + y^2 - z^2 = -1$. The stabilizer $O(2)$ of $e_3$ moves points along the horizontal circles, and the boosts $B_r$ in the $xz$-plane move $e_3$ along a hyperbola. A rotation after a boost reaches each point. (b) The affine group acting on the upper half-plane: the subgroup $b = 0$ moves $i$ up the imaginary axis, the subgroup $a = 1$ moves points along horizontal lines, and the grid shows the images of $i$ under $(a, b)$.
+The hyperbolic plane as a homogeneous space. (a) The upper sheet of $x^2 + y^2 - z^2 = -1$. The stabilizer $O(2)$ of $e_3$ moves points along the horizontal circles, and the boosts $B_r$ in the $xz$-plane move $e_3$ along a hyperbola. A rotation after a boost reaches each point. (b) The affine group acting on the upper half-plane: the subgroup $b = 0$ moves $i$ up the imaginary axis, and the subgroup $a = 1$ moves points along horizontal lines. The grid shows the images of $i$ under $(a, b)$.
 :::
 
-The upper half-plane is also a model of $\mathbf{H}^2$ (@thm:pdh-half-plane-isometries). Example 3 shows that the affine group acts on it simply transitively. The maps $z \mapsto az + b$ with $a > 0$ are isometries of the half-plane, so the affine group is a $2$-dimensional group of isometries that acts on $\mathbf{H}^2$ like the group acts on itself.
+The upper half-plane is also a model of $\mathbf{H}^2$ (@thm:pdh-half-plane-isometries). Example 3 shows that the affine group acts on it transitively with trivial stabilizers. The maps $z \mapsto az + b$ with $a > 0$ are isometries of the half-plane, so the affine group is a $2$-dimensional group of isometries that acts on $\mathbf{H}^2$ like the group acts on itself.
 
 ## Fields of an action
 

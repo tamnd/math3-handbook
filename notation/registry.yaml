@@ -5104,6 +5104,10 @@ symbols:
     concept: distribution-on-manifold
     volume: G4
   # G4 Manifolds, Chapter 12
+  - latex: 'SU(.)'
+    meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
+    concept: matrix-lie-group
+    volume: G4
   - latex: '\mathfrak{g}'
     meaning: the Lie algebra of a Lie group G, the tangent space at e with the bracket of left-invariant fields
     concept: lie-algebra-of-group

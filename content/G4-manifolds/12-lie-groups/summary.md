@@ -20,11 +20,12 @@ title: Summary
 | --- | --- | --- |
 | $L_g$ | the left translation $h \mapsto gh$ | @sec:lgp-lie-groups |
 | $\mathbb{H}$ | the quaternions, with $i^2 = j^2 = k^2 = ijk = -1$ | @sec:lgp-lie-groups |
-| $U(n)$, $SU(n)$ | the unitary and special unitary groups | @sec:lgp-matrix-groups |
+| $U(n)$ | the unitary group | @sec:lgp-matrix-groups |
+| $SU(n)$ | the special unitary group | @sec:lgp-matrix-groups |
 | $v^L$ | the left-invariant field with the value $v$ at $e$ | @sec:lgp-lie-algebra |
 | $\mathfrak{g}$ | the Lie algebra of $G$ | @sec:lgp-lie-algebra |
 | $\mathfrak{so}(n)$, $\mathfrak{su}(n)$, $\mathfrak{sl}(n, \mathbb{R})$ | the Lie algebras of $SO(n)$, $SU(n)$, $SL(n, \mathbb{R})$ | @sec:lgp-lie-algebra |
-| $\exp$ | the exponential map $\mathfrak{g} \to G$ | @sec:lgp-exponential |
+| $\exp X$ | the exponential map $\mathfrak{g} \to G$ at $X$ | @sec:lgp-exponential |
 | $\operatorname{Ad}(g)$ | the derivative at $e$ of the conjugation by $g$ | @sec:lgp-closed-subgroups |
 | $G_x$ | the stabilizer of $x$ under an action | @sec:lgp-actions |
 | $V_v$ | the infinitesimal generator of $v$ for an action | @sec:lgp-actions |
