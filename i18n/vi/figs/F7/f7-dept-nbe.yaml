@@ -2,7 +2,7 @@
 '$\text{term}$': '$\text{hạng thức}$'
 '$\text{value}$': '$\text{giá trị}$'
 '$\text{neutral}$': '$\text{trung tính}$'
-'$\text{normal form}$': '$\text{dạng chuẩn}$'
+'$\text{normal form}$': '$\text{dạng chuẩn tắc}$'
 '$\text{eval}$': '$\text{định giá}$'
 '$\text{apply to fresh } x$': '$\text{áp dụng cho } x \text{ mới}$'
 '$\text{quote}$': '$\text{đọc ngược}$'

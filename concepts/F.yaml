@@ -4761,7 +4761,7 @@
 - id: calculus-of-constructions
   term:
     en: calculus of constructions
-    vi: phép tính kiến thiết
+    vi: phép tính các cấu trúc
   home: F7/07-dependent-types/05-dept-coc
   prerequisites: [lambda-cube]
 - id: conversion-rule
