@@ -55,7 +55,7 @@ LABELS = ("i", "j", "ij")
 
 @figure("a6-csa-norm", size=(FULL, 2.5), panels=2, view=(-55, 20), alt=ALT)
 def norm_fig(left, right):
-    left.axes3(1.45, labels=LABELS)
+    left.axes3(1.7, labels=LABELS)
     cam = left.camera
     # the outline of the sphere: the circle of radius 1 in the plane at right angles to the eye
     e = cam.eye

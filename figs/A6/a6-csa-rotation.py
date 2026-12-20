@@ -52,9 +52,9 @@ ALT = ("Axes i, j and ij in space, with the unit vectors on them drawn as arrows
 
 @figure("a6-csa-rotation", size=(FULL, 2.6), view=(25, 22), alt=ALT)
 def rotation(c):
-    c.axes3(1.35, labels=None)
-    for name, t in zip(("i", "j", "ij"), TIPS):
-        c.arrow3((0, 0, 0), t, color="ink", label=name)
+    c.axes3(1.4, labels=("i", "j", "ij"))
+    for t in TIPS:
+        c.arrow3((0, 0, 0), t, color="ink")
     c.segment3((0, 0, 0), 1.5 * W, color="accent", dash="dashed")
     c.label(tuple(1.5 * W), "w", pos="above", color="accent")
     c.path([tuple(on_circle(t)) for t in np.linspace(0, 2 * math.pi, 145)], color="muted", width=0.5)
