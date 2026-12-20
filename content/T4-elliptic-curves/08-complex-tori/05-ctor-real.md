@@ -187,7 +187,7 @@ func (c Curve) Log(x, y float64) (complex128, error) {
 
 For $y^2 + y = x^3 - x$ take $P = (0, 0)$. In @eq:ctor-37a it is $(X, Y) = (0, 1)$, and $e_3 \leq 0 \leq e_2$, so $P$ lies on the oval. The algorithm gives
 $$ z(P) = \frac{\omega_2}{2} + 0.9295927152853957\ldots , \qquad z(2P) = 1.8591854305707913\ldots $$
-for $2P = (1, 0)$, on the branch. Indeed $2z(P) = \omega_2 + 2 \cdot 0.92959\ldots \equiv z(2P)$, and the test `TestLog` checks this. The point $P$ generates $E(\mathbb{Q})$, as a later chapter shows. Since $z(nP) = nz(P)$ has imaginary part $\equiv n\operatorname{Im}\omega_2/2$, the multiples $nP$ lie on the oval for odd $n$ and on the branch for even $n$.
+for $2P = (1, 0)$, on the branch. Indeed $2z(P) = \omega_2 + 2 \cdot 0.92959\ldots \equiv z(2P)$, and the test `TestLog` checks this. Cremona's tables list $P$ as a generator of $E(\mathbb{Q}) \cong \mathbb{Z}$ [@cremona1997]. Since $z(nP) = nz(P)$ has imaginary part $\equiv n\operatorname{Im}\omega_2/2$, the multiples $nP$ lie on the oval for odd $n$ and on the branch for even $n$.
 
 ::: check chk:ctor-real
 1. Which of $y^2 = x^3 - x$, $y^2 = x^3 - 2$ and $y^2 + y = x^3 - x$ have a rectangular lattice?
