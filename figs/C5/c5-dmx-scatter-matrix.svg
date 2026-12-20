@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="240.54pt" viewBox="0 0 301.77 240.54">
 <!-- figure c5-dmx-scatter-matrix from figs/C5/c5-dmx-scatter-matrix.py, function scatter_matrix; fig:dmx-scatter-matrix -->
-<metadata id="m3-figure">{"name": "c5-dmx-scatter-matrix", "source": "figs/C5/c5-dmx-scatter-matrix.py", "function": "scatter_matrix", "labels": ["fig:dmx-scatter-matrix"], "sha256": "6277df2cb3013150d5fb512d91206c598837948b4f3b26f112a00dfdd3d6c410", "alt": "A 4 by 4 grid of cells for bill length, bill depth, flipper length and body mass. The diagonal cells name the variables and their ranges. The six cells below the diagonal are scatter plots of the 342 birds with a dot, a triangle or a square for the species. The six cells above give the correlations, from -0.58 to 0.87. Flipper length and body mass lie close to a line."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-scatter-matrix", "source": "figs/C5/c5-dmx-scatter-matrix.py", "function": "scatter_matrix", "labels": ["fig:dmx-scatter-matrix"], "sha256": "a6eccc58c5a2e2f79bb246e5f9bd2bee68638ee2d6a326af70bfd5a3c879d7c5", "alt": "A 4 by 4 grid of cells for bill length, bill depth, flipper length and body mass. The diagonal cells name the variables and their ranges. The six cells below the diagonal are scatter plots of the 342 birds with a dot, a triangle or a square for the species. The six cells above give the correlations, from -0.58 to 0.87. Flipper length and body mass lie close to a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.55pt" height="139.29pt" viewBox="0 0 299.55 139.29">
 <!-- figure c5-dmx-scaling from figs/C5/c5-dmx-scaling.py, function scaling; fig:dmx-scaling -->
-<metadata id="m3-figure">{"name": "c5-dmx-scaling", "source": "figs/C5/c5-dmx-scaling.py", "function": "scaling", "labels": ["fig:dmx-scaling"], "sha256": "cdaf5be3dda01e49441abb44e4e9fc2187bbbc994411d71ae7ba2f079c8b1b78", "alt": "Two bar charts of the four entries of the first principal direction, for bill length, bill depth, flipper length and body mass. Left, raw data: the bar for body mass reaches 1.00 and the other three are near 0. Right, standardized data: the bars are 0.46, -0.40, 0.58 and 0.55."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-scaling", "source": "figs/C5/c5-dmx-scaling.py", "function": "scaling", "labels": ["fig:dmx-scaling"], "sha256": "b127623805584de1f7f4c08c47e7128471c4c1e128cd0ad5e08c4165344f401d", "alt": "Two bar charts of the four entries of the first principal direction, for bill length, bill depth, flipper length and body mass. Left, raw data: the bar for body mass reaches 1.00 and the other three are near 0. Right, standardized data: the bars are 0.46, -0.40, 0.58 and 0.55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

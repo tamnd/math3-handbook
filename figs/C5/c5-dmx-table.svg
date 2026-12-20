@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.52pt" height="158.43pt" viewBox="0 0 292.52 158.43">
 <!-- figure c5-dmx-table from figs/C5/c5-dmx-table.py, function table; fig:dmx-table -->
-<metadata id="m3-figure">{"name": "c5-dmx-table", "source": "figs/C5/c5-dmx-table.py", "function": "table", "labels": ["fig:dmx-table"], "sha256": "e5efd3f364539ec65da9a00143614f1fa3def341ca4714818e2d0055f2763cd3", "alt": "A table with four columns headed bill length, bill depth, flipper and body mass, and five rows of numbers, the first five complete birds, then a row of dots and the word 342 rows. Row 2 is shaded and marked one bird. The column flipper is shaded and marked one variable."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-table", "source": "figs/C5/c5-dmx-table.py", "function": "table", "labels": ["fig:dmx-table"], "sha256": "51c7352c034642e886e02f1639117b2827fea11595c13022251d005072253ddc", "alt": "A table with four columns headed bill length, bill depth, flipper and body mass, and five rows of numbers, the first five complete birds, then a row of dots and the word 342 rows. Row 2 is shaded and marked one bird. The column flipper is shaded and marked one variable."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

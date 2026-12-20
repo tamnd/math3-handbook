@@ -86,6 +86,16 @@ Whitening is not unique, since any $Q w_i$ also works. The choice $Q = I$ with t
 The algorithm never forms $S^{-1}$. Since $u^{\mathsf T} u = (x - y)^{\mathsf T} L^{-\mathsf T} L^{-1} (x - y) = (x - y)^{\mathsf T} S^{-1} (x - y)$, the norm of $u$ is the distance.
 
 ```go file=examples/C5/describe/describe.go region=mahalanobis
+d := make([]float64, len(x))
+for j := range x {
+    d[j] = x[j] - y[j]
+}
+z := forward(L, d) // L z = x - y, so z^T z = (x - y)^T S^-1 (x - y)
+s := 0.0
+for _, v := range z {
+    s += v * v
+}
+return math.Sqrt(s)
 ```
 
 The tests of the package check the theorem on Old Faithful. They map the data by a fixed invertible matrix that changes the wait to hours and mixes the two columns, compare the distances before and after, and check that the whitened data has covariance $I$.
@@ -122,6 +132,25 @@ The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{
 :::
 
 ```go file=examples/C5/describe/describe.go region=gram
+n := len(X)
+G := make([][]float64, n)
+for i := range G {
+    G[i] = make([]float64, n)
+    for j := 0; j <= i; j++ {
+        for k := range X[i] {
+            G[i][j] += X[i][k] * X[j][k]
+        }
+        G[j][i] = G[i][j]
+    }
+}
+D := make([][]float64, n)
+for i := range D {
+    D[i] = make([]float64, n)
+    for j := range D[i] {
+        D[i][j] = G[i][i] + G[j][j] - 2*G[i][j]
+    }
+    D[i][i] = 0 // exact on the diagonal
+}
 ```
 
 The product $X X^{\mathsf T}$ runs fast on modern machines, which is why libraries compute distances this way. The price is cancellation. If the points lie far from the origin, then $g_{ii}$, $g_{jj}$ and $2 g_{ij}$ are large, and their difference is small. Centring $X$ first removes most of this loss. On the iris data the tests compare the result with the direct sums $\sum_k (x_{ik} - x_{jk})^2$, and the largest difference is $5.5 \times 10^{-14}$.

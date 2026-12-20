@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.24pt" height="164.66pt" viewBox="0 0 288.24 164.66">
 <!-- figure c5-dmx-parallel from figs/C5/c5-dmx-parallel.py, function parallel; fig:dmx-parallel -->
-<metadata id="m3-figure">{"name": "c5-dmx-parallel", "source": "figs/C5/c5-dmx-parallel.py", "function": "parallel", "labels": ["fig:dmx-parallel"], "sha256": "e442fc1eb08feac85f383996a62af4e5c50b38aee9f95f4b897e582143886a81", "alt": "Four vertical axes for sepal length, sepal width, petal length and petal width, each from its least to its largest value. 150 broken lines cross them. The setosa lines, solid, run low on the two petal axes and high on sepal width. The versicolor and virginica lines, dashed and dotted, run high on the petal axes and overlap each other."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-parallel", "source": "figs/C5/c5-dmx-parallel.py", "function": "parallel", "labels": ["fig:dmx-parallel"], "sha256": "1fe6fac9a073d7dfcdd82aa3958e4a1520d6f8ac5ccf05b578f61f708bd5916c", "alt": "Four vertical axes for sepal length, sepal width, petal length and petal width, each from its least to its largest value. 150 broken lines cross them. The setosa lines, solid, run low on the two petal axes and high on sepal width. The versicolor and virginica lines, dashed and dotted, run high on the petal axes and overlap each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

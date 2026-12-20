@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.2pt" height="204.64pt" viewBox="0 0 216.2 204.64">
 <!-- figure c5-dmx-mahalanobis from figs/C5/c5-dmx-mahalanobis.py, function mahalanobis; fig:dmx-mahalanobis -->
-<metadata id="m3-figure">{"name": "c5-dmx-mahalanobis", "source": "figs/C5/c5-dmx-mahalanobis.py", "function": "mahalanobis", "labels": ["fig:dmx-mahalanobis"], "sha256": "2a432df48a6fea9cfe610ae2db91265596303dceeeca9469b8ecf777237a7ad8", "alt": "A scatter plot of 221 points in standardized units, falling from upper left to lower right. Around the origin are two dashed circles of radius 1 and 2, and two tilted ellipses for Mahalanobis distance 1 and 2, long along the falling diagonal. Point A, at the upper right, is on the outer circle but far outside the ellipses. Point B, at the lower right, is on the same circle and inside the outer ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-mahalanobis", "source": "figs/C5/c5-dmx-mahalanobis.py", "function": "mahalanobis", "labels": ["fig:dmx-mahalanobis"], "sha256": "3ea2a3a613e293ba3a65a0cf477aaab5875acf96749929686bb348fac934a530", "alt": "A scatter plot of 221 points in standardized units, falling from upper left to lower right. Around the origin are two dashed circles of radius 1 and 2, and two tilted ellipses for Mahalanobis distance 1 and 2, long along the falling diagonal. Point A, at the upper right, is on the outer circle but far outside the ellipses. Point B, at the lower right, is on the same circle and inside the outer ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

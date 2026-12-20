@@ -70,6 +70,27 @@ Standardization is a choice and not a rule. If all columns share one unit and th
 The Go function computes the deviations from the mean in a second pass. It does not use the one-pass formula $\sum x^2 - n \bar{x}^2$, which loses digits when the mean is large against the spread.
 
 ```go file=examples/C5/describe/describe.go region=standardize
+n, p := len(X), len(X[0])
+m = Mean(X)
+s = make([]float64, p)
+for _, x := range X {
+    for j := range x {
+        s[j] += (x[j] - m[j]) * (x[j] - m[j])
+    }
+}
+for j := range s {
+    s[j] = math.Sqrt(s[j] / float64(n-1)) // the sample standard deviation
+    if s[j] == 0 {
+        return nil, nil, nil, errors.New("describe: a constant column")
+    }
+}
+Z = make([][]float64, n)
+for i, x := range X {
+    Z[i] = make([]float64, p)
+    for j := range x {
+        Z[i][j] = (x[j] - m[j]) / s[j]
+    }
+}
 ```
 
 The program keeps $\bar{x}$ and $s$, because a new item must be scaled with the numbers of the training data and not with its own.

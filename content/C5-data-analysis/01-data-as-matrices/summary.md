@@ -15,8 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $n, p$ | the numbers of rows and columns of $X$ | @sec:dmx-opening |
 | $\bar{x}$ | the mean of the rows | @sec:dmx-opening |
+| $X_c$ | the centred data $X - \mathbf{1} \bar{x}^{\mathsf T}$ | @sec:dmx-opening |
+| $S$ | the sample covariance matrix | @sec:dmx-opening |
 | $E$ | a one-hot encoding | @sec:dmx-variables |
 | $D_s$ | the diagonal matrix of the standard deviations | @sec:dmx-scaling |
 | $Z$ | the standardized data | @sec:dmx-scaling |
