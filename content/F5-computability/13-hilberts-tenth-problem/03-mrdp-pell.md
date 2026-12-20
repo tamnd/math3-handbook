@@ -22,7 +22,7 @@ $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} 
 By the addition formula $y_{m + 1} = x_m + a y_m > y_m$, so $y_n$ increases and $y_n \ge n$, and likewise $x_n$ increases. The recurrence then gives $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$, so $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ (@fig:mrdp-growth). A common divisor of $x_n$ and $y_n$ divides $x_n^2 - d y_n^2 = 1$, so $\gcd(x_n, y_n) = 1$.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
-$y_n(a)$ for $a = 2, 4, 10$ and $n \le 12$, on a logarithmic scale. Each sequence lies between the lines $(2a - 1)^{n - 1}$ and $(2a)^{n - 1}$, so the slope tells $a$.
+$y_n(a)$ for $a = 2, 4, 10$ and $1 \le n \le 12$, on a logarithmic scale. Each sequence lies between the lines $(2a - 1)^{n - 1}$ and $(2a)^{n - 1}$, so the slope tells $a$.
 :::
 
 ::: theorem thm:mrdp-pell-solutions (All solutions)
