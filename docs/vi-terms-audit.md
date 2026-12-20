@@ -1893,3 +1893,23 @@ F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đ�
 | univalent foundations; Rezk completion | nền tảng đơn trị; đầy đủ hóa Rezk |
 | formation, introduction, elimination, computation rule | quy tắc hình thành, đưa vào, khử, tính toán |
 | sort (Sort); the kernel checks | loại; nhân kiểm tra xét |
+
+F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now say nhân kiểm tra for the kernel. Tactic stays chiến thuật and elaborator stays bộ tinh chế, as in Chapters 1 to 10.
+
+| English | Vietnamese |
+|---|---|
+| parser; tactic; type class; coercion; notation | bộ phân tích cú pháp; chiến thuật; lớp kiểu; phép ép kiểu; ký pháp |
+| elaborator; metaprogram; tag; unification | bộ tinh chế; siêu chương trình; thẻ; phép hợp nhất |
+| literal; raw literal; binder; locally nameless | literal; literal thô; toán tử ràng buộc; locally nameless |
+| local context; level parameter; instantiated | ngữ cảnh cục bộ; tham số cấp; được cụ thể hóa |
+| reducibility hint; regular (hint); height | gợi ý rút gọn; thông thường; độ cao |
+| opaque constant; unfold; quick test; heuristic | hằng mờ; mở; phép kiểm tra nhanh; quy tắc kinh nghiệm |
+| mutual inductive block; nested inductive type; nested occurrence | khối quy nạp tương hỗ; kiểu quy nạp lồng; lần xuất hiện lồng |
+| large elimination; minor premise | phép khử lớn; tiền đề phụ |
+| well-founded recursion; measure; fuel | đệ quy có cơ sở; số đo; nhiên liệu |
+| export (noun); export file; export format | bản xuất; tệp xuất; định dạng xuất |
+| strongly connected components; chain of uses | thành phần liên thông mạnh; chuỗi các lần dùng |
+| Boolean topos; choice function; axiom of extensionality | topos Boole; hàm chọn; tiên đề ngoại diên |
+| toolchain; header; replay; spine; fragment | bộ công cụ; phần đầu tệp; chạy lại; xương sống; mảnh |
+| compiler; cache; metadata; ill-typed | trình biên dịch; bộ nhớ đệm; siêu dữ liệu; định kiểu sai |
+| verified kernel; reference manual | nhân kiểm tra đã được kiểm chứng; tài liệu tham khảo |

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho Hệ F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới hạt nhân của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho Hệ F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới nhân kiểm tra của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
 
 ## F13 Lý thuyết chứng minh
 
@@ -18,7 +18,7 @@ Chương 11 đã đọc một chứng minh của một đẳng thức như một
 
 ## F24 Hình thức hóa quy mô lớn
 
-Chương 12 đã đọc hạt nhân của Lean và các tiên đề mà một định lý dùng. F24 nói về đầu bên kia: một dự án lớn về toán học hình thức được thiết kế, lập kế hoạch và kiểm tra thế nào, với Mathlib là ví dụ chính. Nó cũng cần A10 Đại số đồng điều.
+Chương 12 đã đọc nhân kiểm tra của Lean và các tiên đề mà một định lý dùng. F24 nói về đầu bên kia: một dự án lớn về toán học hình thức được thiết kế, lập kế hoạch và kiểm tra thế nào, với Mathlib là ví dụ chính. Nó cũng cần A10 Đại số đồng điều.
 
 ## F6 Lý thuyết phạm trù
 
