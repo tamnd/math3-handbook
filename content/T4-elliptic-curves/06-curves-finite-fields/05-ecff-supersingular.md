@@ -50,7 +50,17 @@ Hasse's bound leaves room for $2\lfloor 2\sqrt{p} \rfloor + 1$ counts over $\mat
 Let $p$ be a prime and $a$ an integer with $|a| \le 2\sqrt{p}$. Then some elliptic curve over $\mathbb{F}_p$ has exactly $p + 1 - a$ points.
 :::
 
-Deuring proved it by lifting curves to characteristic 0 and counting curves with complex multiplication [@deuring1941]. We do not prove it. For $p = 101$ the interval is $[82, 122]$, and the curves $y^2 = x^3 + ax + b$ with $a, b \in \mathbb{F}_{101}$ give all 41 counts (@fig:ecff-hasse-interval). The counts near the middle occur more often than those at the ends. William Waterhouse found in 1969 which traces occur over $\mathbb{F}_q$ for every prime power $q$.
+Deuring proved it by lifting curves to characteristic 0 and counting curves with complex multiplication [@deuring1941]. We do not prove it. For $p = 101$ the interval is $[82, 122]$, and the curves $y^2 = x^3 + ax + b$ with $a, b \in \mathbb{F}_{101}$ give all 41 counts (@fig:ecff-hasse-interval). The two ends occur least often, 25 times each, and the middle count 102 most often. William Waterhouse found in 1969 which traces occur over $\mathbb{F}_q$ for every prime power $q$.
+
+Over $\mathbb{F}_5$ the bound allows the nine counts $2, \dots, 10$. The 20 pairs $(a, b) \in \mathbb{F}_5^2$ with $4a^3 + 27b^2 \ne 0$ give all of them.
+
+| $\#E(\mathbb{F}_5)$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| $a_5$ | 4 | 3 | 2 | 1 | 0 | $-1$ | $-2$ | $-3$ | $-4$ |
+| pairs $(a, b)$ | 1 | 2 | 3 | 2 | 4 | 2 | 3 | 2 | 1 |
+| $f(x)$ for a curve $y^2 = f(x)$ | $x^3 + 2x$ | $x^3 + 4x + 2$ | $x^3 + x$ | $x^3 + 3x + 2$ | $x^3 + 1$ | $x^3 + 2x + 1$ | $x^3 + 4x$ | $x^3 + x + 1$ | $x^3 + 3x$ |
+
+The counts $N$ and $12 - N$ occur equally often. The reason works for every $p \ge 5$, and pairs $N$ with $2p + 2 - N$. Fix a nonsquare $d \in \mathbb{F}_p$, and let $f(x) = x^3 + ax + b$ and $f_d(x) = x^3 + d^2 a x + d^3 b$. Then $f_d(dx) = d^3 f(x)$, and $d^3$ is a nonsquare. So $\left(\frac{f_d(dx)}{p}\right) = -\left(\frac{f(x)}{p}\right)$. As $x$ runs over $\mathbb{F}_p$ so does $dx$, and @eq:ecff-legendre-count turns the trace $a_p$ of $y^2 = f(x)$ into $-a_p$ for $y^2 = f_d(x)$. The map $(a, b) \mapsto (d^2 a, d^3 b)$ is a bijection of the pairs. Over $\mathbb{F}_5$ with $d = 2$ the curve $y^2 = x^3 + 2x$ becomes $y^2 = x^3 + 3x$.
 
 ::: figure fig:ecff-hasse-interval {fig=t4-ecff-hasse-interval width=0.9}
 For each of the 41 integers $N$ in the Hasse interval $[82, 122]$ for $p = 101$, the number of pairs $(a, b) \in \mathbb{F}_{101}^2$ with $4a^3 + 27b^2 \ne 0$ for which $y^2 = x^3 + ax + b$ has $N$ points. Every bar is positive. The 10 100 pairs give 700 curves with 102 points, the supersingular ones.

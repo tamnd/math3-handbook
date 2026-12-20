@@ -33,7 +33,7 @@ For $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ we have $a = -3$ and $\alpha = (-3 +
 Let $\mathbb{Q}[[T]]$ be the ring of formal power series with rational coefficients. For a series $f$ with constant term 0 put $\exp(f) = \sum_{k \ge 0} f^k/k!$. Each coefficient of $\exp(f)$ is a finite sum, and $\exp(f + g) = \exp(f)\exp(g)$.
 
 ::: definition def:ecff-zeta (The zeta function of a curve)
-Let $E$ be an elliptic curve over $\mathbb{F}_q$ and $N_n = \#E(\mathbb{F}_{q^n})$. The **zeta function of a curve over a finite field** is the series
+Let $E$ be an elliptic curve over $\mathbb{F}_q$ and $N_n = \#E(\mathbb{F}_{q^n})$. The **zeta function of a curve** $E$ over $\mathbb{F}_q$ is the series
 $$ Z(E/\mathbb{F}_q, T) = \exp\Big( \sum_{n \ge 1} \frac{N_n}{n} T^n \Big) \in \mathbb{Q}[[T]] . $$
 :::
 

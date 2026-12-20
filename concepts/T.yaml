@@ -1163,13 +1163,13 @@
     vi: tự đồng cấu Frobenius
   forms:
     en: [Frobenius endomorphisms]
-  home: T4/06-finite-fields/02-ecff-frobenius
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
   prerequisites: [frobenius-automorphism, elliptic-curve-field, group-law-elliptic]
 - id: trace-of-frobenius
   term:
     en: trace of Frobenius
     vi: vết Frobenius
-  home: T4/06-finite-fields/02-ecff-frobenius
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
   prerequisites: [frobenius-endomorphism]
 - id: hasse-bound
   term:
@@ -1177,7 +1177,7 @@
     vi: chặn Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
-  home: T4/06-finite-fields/03-ecff-hasse
+  home: T4/06-curves-finite-fields/03-ecff-hasse
   prerequisites: [trace-of-frobenius, quadratic-form]
 - id: supersingular-curve
   term:
@@ -1185,7 +1185,7 @@
     vi: đường cong eliptic siêu kỳ dị
   forms:
     en: [supersingular elliptic curves, supersingular curve, supersingular curves]
-  home: T4/06-finite-fields/05-ecff-supersingular
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
   prerequisites: [trace-of-frobenius]
 - id: ordinary-curve
   term:
@@ -1193,13 +1193,13 @@
     vi: đường cong eliptic thường
   forms:
     en: [ordinary elliptic curves, ordinary curve, ordinary curves]
-  home: T4/06-finite-fields/05-ecff-supersingular
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
   prerequisites: [trace-of-frobenius]
 - id: curve-zeta-function
   term:
-    en: zeta function of a curve over a finite field
-    vi: hàm zeta của một đường cong trên trường hữu hạn
+    en: zeta function of a curve
+    vi: hàm zeta của một đường cong
   forms:
-    en: [zeta functions of curves over finite fields]
-  home: T4/06-finite-fields/06-ecff-zeta
+    en: [zeta functions of curves, zeta function of a curve over a finite field]
+  home: T4/06-curves-finite-fields/06-ecff-zeta
   prerequisites: [trace-of-frobenius, formal-power-series, riemann-zeta-function]

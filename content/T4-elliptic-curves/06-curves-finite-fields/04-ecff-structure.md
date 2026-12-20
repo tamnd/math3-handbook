@@ -131,9 +131,11 @@ The exponent $n_2$ is the largest order of a point. A few random points find it 
 Input: a curve $y^2 = x^3 + ax + b$ over $\mathbb{F}_p$, $p \ge 5$, and a number $t$ of trials.
 1. $N \gets \#E(\mathbb{F}_p)$ by @alg:ecff-count
 2. $n_2 \gets 1$
-3. repeat $t$ times: pick a uniform random point $P$ (a random $x$ and sign, retried when $x^3 + ax + b$ is not a square) and set $n_2 \gets \operatorname{lcm}(n_2, d)$, with $d$ the order of $P$ by @alg:ecff-order
+3. repeat $t$ times: pick a uniform random point $P$, then set $n_2 \gets \operatorname{lcm}(n_2, d)$ for the order $d$ of $P$ (@alg:ecff-order)
 4. return $n_1 = N/n_2$ and $n_2$
 :::
+
+The Go function `Random` draws $x \in \mathbb{F}_p$, or a symbol that stands for $O$, and a sign. It tries again when they give no point, or when $O$ or a point with $y = 0$ comes with the second sign.
 
 The lcm always divides the exponent $n_2$. For a prime $\ell \mid n_2$, the points whose order has a smaller power of $\ell$ than $n_2$ are those killed by $n_2/\ell$. They form a proper subgroup, of index at least $\ell$. So all $t$ points miss the full power of $\ell$ with probability at most $\ell^{-t}$, and the answer is wrong with probability at most $\sum_{\ell \mid n_2} \ell^{-t}$. The Go function `Structure` finds $\mathbb{Z}/2 \times \mathbb{Z}/510$ for $y^2 = x^3 - x$ over $\mathbb{F}_{1019}$ with 30 points.
 

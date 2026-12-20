@@ -37,7 +37,7 @@ ALT = ("A scatter plot of a_p against p for odd primes p below 200, between the 
 @figure("t4-ecff-supersingular", size=(FULL * 0.9, 2.6), aspect="auto", alt=ALT)
 def supersingular(c):
     c.view(-22, 238, -34, 34)
-    c.axes(0, 220, -30, 30, xlabel="p", ylabel="a_p", xticks=[50, 100, 150, 200], yticks=[-20, -10, 10, 20],
+    c.axes(0, 220, -30, 30, xlabel="p", ylabel="a_p", xticks=[60, 120, 180], yticks=[-20, -10, 10, 20],
            over=3, zero="")
     for s in (1, -1):
         c.function(lambda x, s=s: s * 2 * sqrt(x), 0, 200, n=200, color="muted", width=0.6)

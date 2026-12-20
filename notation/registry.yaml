@@ -741,7 +741,7 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
-      - scope: T4/06-finite-fields
+      - scope: T4/06-curves-finite-fields
         meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
@@ -2714,6 +2714,8 @@ symbols:
         meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
       - scope: C4/04-lagrange-duality
         meaning: the normalizing sum of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
+      - scope: T4/06-curves-finite-fields
+        meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences

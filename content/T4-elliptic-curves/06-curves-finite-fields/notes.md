@@ -16,10 +16,10 @@ Chapter 7 uses the groups $E(\mathbb{F}_p)$ for cryptography and for Lenstra's f
 
 ## Other books
 
-[@silverman2009, Chapter V] proves Hasse's bound (Theorem V.1.1), the rationality of the zeta function and the Riemann hypothesis for elliptic curves (Section V.2), and several descriptions of supersingular curves (Theorem V.3.1). [@silvermantate2015, Chapter 4] counts points over finite fields at the level of this chapter, with the reduction of curves over $\mathbb{Q}$.
+[@silverman2009, Chapter V] proves Hasse's bound (Theorem V.1.1), and the rationality of the zeta function and the Riemann hypothesis for elliptic curves (Section V.2). It also gives several descriptions of supersingular curves (Theorem V.3.1). [@silvermantate2015, Chapter 4] counts points over finite fields at the level of this chapter, with the reduction of curves over $\mathbb{Q}$.
 
 In Mathlib [@mathlib2026], `WeierstrassCurve.baseChange` moves a curve from $\mathbb{F}_q$ to an extension such as $\mathbb{F}_{q^n}$. For a curve over a local field with good reduction, `WeierstrassCurve.localPolynomial` is the polynomial $1 - aT + qT^2$ of @eq:ecff-zeta-rational for the reduced curve, and `WeierstrassCurve.localEulerFactor` is the Euler factor built from it.
 
 ## Links
 
-A5, Chapter 5 builds the finite fields and the Frobenius automorphism (@def:ffld-frobenius), and A5, Chapter 12 identifies the Galois group of $\overline{\mathbb{F}}_p$ over $\mathbb{F}_p$ with the profinite integers, in which the powers of the Frobenius automorphism are the ordinary integers (@thm:igal-galois-fp). T1, Chapter 2 gives baby steps and giant steps (@alg:ord-bsgs), and T1, Chapter 3 gives the Legendre symbol and Euler's criterion (@thm:qres-euler-criterion). N5, Chapter 12 states the Riemann hypothesis for the Riemann zeta function, of which @sec:ecff-zeta proves the analogue for $E$.
+A5, Chapter 5 builds the finite fields and the Frobenius automorphism (@def:ffld-frobenius). A5, Chapter 12 identifies the Galois group of $\overline{\mathbb{F}}_p$ over $\mathbb{F}_p$ with the profinite integers, and the $k$th power of the Frobenius automorphism with the integer $k$ (@thm:igal-galois-fp). T1, Chapter 2 gives baby steps and giant steps (@alg:ord-bsgs), and T1, Chapter 3 gives the Legendre symbol and Euler's criterion (@thm:qres-euler-criterion). N5, Chapter 12 states the Riemann hypothesis for the Riemann zeta function, of which @sec:ecff-zeta proves the analogue for $E$.

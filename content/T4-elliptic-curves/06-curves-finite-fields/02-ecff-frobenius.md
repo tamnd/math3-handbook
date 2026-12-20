@@ -2,7 +2,7 @@
 title: The Frobenius endomorphism
 ---
 
-The points over $\mathbb{F}_q$ are hard to single out by counting alone. A better idea is to put all the finite fields of characteristic $p$ into one field and to find $E(\mathbb{F}_q)$ there as the fixed points of a map.
+The points over $\mathbb{F}_q$ are hard to single out by counting. A better idea is to put all the finite fields of characteristic $p$ into one field and to find $E(\mathbb{F}_q)$ there as the fixed points of a map.
 
 ## The points over the closure
 
