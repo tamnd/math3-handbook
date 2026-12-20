@@ -1,0 +1,12 @@
+key: bohman2009
+type: article
+authors: [Tom Bohman]
+title: The triangle-free process
+journal: Advances in Mathematics
+volume: 221
+number: 5
+year: 2009
+pages: 1653-1677
+doi: 10.1016/j.aim.2009.02.018
+open: true
+note: Analyzes the process that adds random edges and never closes a triangle, and proves with it that R(3, k) is at least c k^2/ln k.

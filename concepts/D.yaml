@@ -4313,3 +4313,30 @@
     vi: [tính chất B của siêu đồ thị]
   home: D4/01-first-moment/03-fmm-property-b
   prerequisites: [hypergraph, monochromatic]
+- id: deletion-method
+  term:
+    en: deletion method
+    vi: phương pháp xóa
+  forms:
+    en: [method of alterations, alteration method]
+    vi: [phương pháp sửa đổi]
+  home: D4/02-alterations/01-altr-opening
+  prerequisites: [probabilistic-method, expectation-finite]
+- id: dominating-set
+  term:
+    en: dominating set
+    vi: tập thống trị
+  forms:
+    en: [dominating sets, domination number]
+    vi: [các tập thống trị, số thống trị]
+  home: D4/02-alterations/04-altr-dominating
+  prerequisites: [simple-graph]
+- id: crossing-number
+  term:
+    en: crossing number
+    vi: số giao cắt
+  forms:
+    en: [crossing numbers]
+    vi: [các số giao cắt]
+  home: D4/02-alterations/05-altr-crossing
+  prerequisites: [planar-graph]

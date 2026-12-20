@@ -1,0 +1,12 @@
+key: alon1990
+type: article
+authors: [Noga Alon]
+title: Transversal numbers of uniform hypergraphs
+journal: Graphs and Combinatorics
+volume: 6
+number: 1
+year: 1990
+pages: 1-4
+doi: 10.1007/BF01787474
+open: false
+note: Shows that the bound (1 + ln k) n/k for the transversal number of k-uniform hypergraphs with n edges and of the domination number of graphs is sharp up to a factor 1 + o(1).

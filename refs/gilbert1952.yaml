@@ -1,0 +1,12 @@
+key: gilbert1952
+type: article
+authors: [E. N. Gilbert]
+title: A Comparison of Signalling Alphabets
+journal: Bell System Technical Journal
+volume: 31
+number: 3
+year: 1952
+pages: 504-522
+doi: 10.1002/j.1538-7305.1952.tb01393.x
+open: false
+note: Proves that a binary code of length n with minimum distance d and at least 2^n/V(n, d-1) words exists, by a greedy choice of words. This is the Gilbert part of the Gilbert-Varshamov bound.
