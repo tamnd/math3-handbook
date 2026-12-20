@@ -4716,3 +4716,55 @@
     vi: [các đại số nửa đơn]
   home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
   prerequisites: [semisimple-ring]
+# A6 Modules, Chapter 12: The Jacobson radical and Nakayama's lemma.
+- id: jacobson-radical
+  term:
+    en: Jacobson radical
+    vi: căn Jacobson
+  home: A6/12-jacobson-radical/01-jrad-radical
+  prerequisites: [simple-module, maximal-ideal]
+  mathlib: Ring.jacobson
+- id: nil-ideal
+  term:
+    en: nil ideal
+    vi: iđêan nil
+  forms:
+    en: [nil ideals, nil left ideal, nil left ideals]
+    vi: [các iđêan nil]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+- id: nilpotent-ideal
+  term:
+    en: nilpotent ideal
+    vi: iđêan lũy linh
+  forms:
+    en: [nilpotent ideals, nilpotent left ideal, nilpotent left ideals]
+    vi: [các iđêan lũy linh]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+  mathlib: IsNilpotent
+- id: nakayama-lemma
+  term:
+    en: Nakayama's lemma
+    vi: bổ đề Nakayama
+  home: A6/12-jacobson-radical/03-jrad-nakayama
+  prerequisites: [jacobson-radical]
+  mathlib: Submodule.eq_bot_of_le_smul_of_le_jacobson
+- id: primitive-idempotent
+  term:
+    en: primitive idempotent
+    vi: lũy đẳng nguyên thủy
+  forms:
+    en: [primitive idempotents]
+    vi: [các lũy đẳng nguyên thủy]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [idempotent-element]
+- id: principal-indecomposable-module
+  term:
+    en: principal indecomposable module
+    vi: môđun không phân tích được chính
+  forms:
+    en: [principal indecomposable modules]
+    vi: [các môđun không phân tích được chính]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [primitive-idempotent, projective-module]
