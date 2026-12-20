@@ -8,7 +8,7 @@ Morita proved the theorems of this chapter in 1958 [@morita1958], in a paper on 
 
 ## Where it goes
 
-A8 uses basic algebras and quivers for representations of finite dimensional algebras: by a theorem of Gabriel, each basic algebra over an algebraically closed field is a quotient of a path algebra $kQ$. In algebraic K-theory, the groups $K_0(R)$ of finitely generated projective modules are Morita invariant, since an equivalence keeps these modules and direct sums. A10 studies the Brauer group through Azumaya algebras, which are the invertible objects for Morita equivalence over a commutative ring.
+A8 studies modules over group algebras and other finite dimensional algebras, and there each algebra can be replaced by its basic ring. By a theorem of Gabriel, each basic algebra over an algebraically closed field is a quotient of a path algebra $kQ$. A10 uses equivalences in homological algebra: an equivalence keeps projective and injective modules and exact sequences, so Morita equivalent rings have the same global dimension.
 
 In Mathlib [@mathlib2026], `MoritaEquivalence R A B` is an equivalence `ModuleCat A ≌ ModuleCat B` that is linear over `R`, and `IsMoritaEquivalent R A B` says that one exists, with `refl`, `symm` and `trans`. `ModuleCat.matrixEquivalence` is the equivalence of @thm:mrt-matrix, and `IsMoritaEquivalent.matrix` gives $R \sim M_n(R)$ for a nonempty index type. A TODO in `Mathlib.RingTheory.Morita.Basic` lists progenerators, full idempotents, invertible bimodules and the invariance of simple rings as missing, and a TODO in `Mathlib.Algebra.BrauerGroup.Defs` states @prop:mrt-brauer. A search of Mathlib finds no theorem on basic rings and no proof that the center is Morita invariant.
 

@@ -41,7 +41,19 @@ We call $eRe$ the **basic ring** of $R$. @exr:mrt-basic-unique shows that it doe
 Three Morita classes and their basic rings. Left: $M_2(k) \times k$ has three principal indecomposable modules, two of them isomorphic, and its basic ring $k \times k$ has two vertices. Middle: $T_2(k)$ and $kA_2$ are basic, with two vertices and one arrow. Right: $M_3(k)$ is in the class of $k$, one vertex.
 :::
 
-The function `BasicAlgebra` of `examples/A6/morita` tests @thm:mrt-basic for an algebra over $\mathbb{F}_p$ given by a basis of matrices. It checks that $e$ is an idempotent in $R$, that $ReR = R$, and that $eRe$ is commutative, as it is when $R$ is a product of matrix rings over $\mathbb{F}_p$. @exr:mrt-compute-basic uses it.
+For a product of matrix rings, the basic ring can be found and checked by a program.
+
+::: algorithm alg:mrt-basic (The basic ring of a product of matrix rings)
+Input: a prime $p$ and sizes $n_1, \dots, n_r$. Output: the idempotent $e$ of @thm:mrt-basic for $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, and the dimensions of $R$, $ReR$ and $eRe$.
+
+1. write $R$ as the block diagonal matrices of size $n_1 + \dots + n_r$, with the basis of the matrix units of the blocks
+2. let $e$ have a $1$ in the first place of each block and $0$ elsewhere
+3. check that $e^2 = e$ and that $e$ lies in the span of the basis
+4. compute $\dim ReR$ from the products $aeb$ of basis elements, and check that it is $\dim R$
+5. compute $eRe$ from the products $eae$, and check that it is commutative; return $e$ and the three dimensions
+:::
+
+The function `BasicAlgebra` of `examples/A6/morita` does steps 3 to 5 for any algebra given by a basis of matrices. Step 4 is @prop:mrt-full-idempotent. @exr:mrt-compute-basic uses it.
 
 ## Brauer equivalence is Morita equivalence
 

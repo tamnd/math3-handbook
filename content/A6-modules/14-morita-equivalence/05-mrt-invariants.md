@@ -26,7 +26,7 @@ Let $F$, $G$, $\eta$, $\varepsilon$ be an equivalence. For $\alpha \in \mathcal{
 Naturality of $\alpha$ for $\eta_M \colon M \to GFM$ gives $\alpha_{GFM} = \eta_M\alpha_M\eta_M^{-1}$. So $\beta_{FM} = \theta^{-1}F(\alpha_M)\theta$ with $\theta = (\varepsilon_{FM}F(\eta_M))^{-1}$, an automorphism of $FM$. As $F$ is fully faithful, $\theta = F(c)$ for an automorphism $c$ of $M$. Naturality of $\alpha$ for $c$ gives $c\alpha_M = \alpha_Mc$, so $\theta$ commutes with $F(\alpha_M)$, and $\beta_{FM} = F(\alpha_M)$. Then $\alpha'_M = \eta_M^{-1}GF(\alpha_M)\eta_M = \alpha_M$ by the naturality of $\eta$. With @lem:mrt-center-functor, $Z(R) \cong \mathcal{Z}(R) \cong \mathcal{Z}(S) \cong Z(S)$.
 :::
 
-::: corollary cor:mrt-commutative (Commutative rings)
+::: theorem thm:mrt-commutative (Commutative rings)
 Commutative rings are Morita equivalent exactly when they are isomorphic.
 :::
 
