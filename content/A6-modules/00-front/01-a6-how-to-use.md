@@ -73,7 +73,7 @@ Part I, Chapters 1 to 4, gives the language: modules over any ring, bimodules an
 You can read the book in order. The paths below are shorter, and each one leads to a group of later books.
 
 - The core, for every reader: Chapters 1 to 3, 5 and 6.
-- The path to representations of finite groups (A8): Chapters 1 to 3, 5 and 9 to 12.
+- The path to representations of finite groups (A8): Chapters 1 to 3, 5, 6 and 9 to 12.
 - The path to commutative algebra (A7): Chapters 1 to 7 and 9, and Sections 12.1 to 12.3 on the radical and Nakayama's lemma.
 - The path to homological algebra (A10): Chapters 1 to 3 and 5 to 7.
 - The path to Lie algebras and noncommutative rings (A9 and A18): Chapters 1, 2, 5, 8, 9 and 10.
