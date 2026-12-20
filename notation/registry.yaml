@@ -333,6 +333,8 @@ symbols:
     local:
       - scope: T1
         meaning: the Mersenne number 2^p - 1
+      - scope: N7/03-bounded-operators
+        meaning: the multiplication operator M_g f = g f by a bounded function g
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -481,6 +483,8 @@ symbols:
         scope: G2/11-disc-half-plane
       - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
         scope: G2/12-erlangen
+      - meaning: the pairing of a vector x of a normed space X with a functional f in X^*, the number f(x)
+        scope: N7
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -577,6 +581,8 @@ symbols:
         meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
         meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
+      - scope: N7/03-bounded-operators
+        meaning: the right shift on a sequence space
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2082,6 +2088,8 @@ symbols:
         scope: N3
       - meaning: the de Bruijn graph B(k, n), whose vertices are the words of length n - 1 over k letters
         scope: D3/09-directed-graphs
+      - meaning: the space of the bounded linear maps from X to Y, with the operator norm, as B(X, Y); B(X) = B(X, X)
+        scope: N7
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -3857,6 +3865,9 @@ symbols:
     meaning: the one-point compactification of a space X
     concept: one-point-compactification
     volume: G1
+    local:
+      - meaning: the dual of a normed space X, the space of the bounded linear functionals on X with the operator norm
+        scope: N7
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -5296,6 +5307,8 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
+      - scope: N7
+        meaning: the operator of the string on L^2[0, 1], with the kernel min(x, y) - xy
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -5581,4 +5594,13 @@ symbols:
   - latex: '\psi_{j,k}'
     meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
     concept: complete-orthonormal-system
+    volume: N7
+  # N7 Functional Analysis, Chapter 3
+  - latex: 'V'
+    meaning: the Volterra operator on L^2[0, 1], Vf(x) = the integral of f from 0 to x
+    concept: volterra-operator
+    volume: N7
+  - latex: 'S^*'
+    meaning: the left shift on a sequence space, the adjoint of the right shift S
+    concept: shift-operator
     volume: N7
