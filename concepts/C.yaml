@@ -2732,3 +2732,84 @@
     vi: khối lập phương Klee-Minty
   home: C4/05-linear-programming/07-lpsx-applications
   prerequisites: [simplex-method]
+- id: descent-direction
+  term:
+    en: descent direction
+    vi: hướng giảm
+  forms:
+    en: [descent directions]
+    vi: [các hướng giảm]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: step-size
+  term:
+    en: step size
+    vi: cỡ bước
+  forms:
+    en: [learning rate, step sizes]
+    vi: [tốc độ học, các cỡ bước]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: first-order-method
+  term:
+    en: first-order method
+    vi: phương pháp bậc nhất
+  forms:
+    en: [first-order methods]
+    vi: [các phương pháp bậc nhất]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: sublinear-convergence
+  term:
+    en: sublinear convergence
+    vi: hội tụ dưới tuyến tính
+  forms:
+    en: [sublinear rate]
+    vi: [tốc độ dưới tuyến tính]
+  home: C4/06-gradient-descent/02-gdes-convex
+  prerequisites: [order-of-convergence]
+- id: line-search
+  term:
+    en: line search
+    vi: tìm kiếm theo đường
+  forms:
+    en: [backtracking line search]
+    vi: [tìm kiếm quay lui]
+  home: C4/06-gradient-descent/05-gdes-line-search
+  prerequisites: [step-size, descent-direction]
+- id: armijo-condition
+  term:
+    en: Armijo condition
+    vi: điều kiện Armijo
+  forms:
+    en: [sufficient decrease condition]
+    vi: [điều kiện giảm đủ]
+  home: C4/06-gradient-descent/05-gdes-line-search
+  prerequisites: [line-search]
+- id: projected-gradient-method
+  term:
+    en: projected gradient method
+    vi: phương pháp gradient chiếu
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [gradient-descent, convex-projection]
+- id: gradient-mapping
+  term:
+    en: gradient mapping
+    vi: ánh xạ gradient
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [projected-gradient-method]
+- id: frank-wolfe-method
+  term:
+    en: Frank-Wolfe method
+    vi: phương pháp Frank-Wolfe
+  forms:
+    en: [conditional gradient method]
+    vi: [phương pháp gradient có điều kiện]
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [first-order-method, linear-program]
+- id: coordinate-descent
+  term:
+    en: coordinate descent
+    vi: hạ theo tọa độ
+  home: C4/06-gradient-descent/07-gdes-practice
+  prerequisites: [gradient-descent]

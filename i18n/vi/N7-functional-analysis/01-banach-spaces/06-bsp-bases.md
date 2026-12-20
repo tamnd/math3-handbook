@@ -1,7 +1,7 @@
 ---
 title: Tính khả li và cơ sở
 source: content/N7-functional-analysis/01-banach-spaces/06-bsp-bases.md
-source_hash: "322ceea2"
+source_hash: "6a0bd751"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,8 @@ Một dãy $(e_n)_{n \ge 1}$ trong một không gian Banach $X$ là một **cơ 
 
 Thứ tự các số hạng là quan trọng, vì chuỗi không nhất thiết hội tụ tuyệt đối. Các vectơ đơn vị $e_n$ tạo thành một cơ sở Schauder của $\ell^p$ với $p < \infty$ và của $c_0$. Tổng riêng $\sum_{n \le N} x_n e_n$ sai khác $x$ một phần đuôi của $x$, mà phần đuôi này dần về $0$. Các hệ số là duy nhất, vì số hạng thứ $k$ của một tổng $\sum a_n e_n$ hội tụ theo chuẩn là $a_k$. Trong $\ell^\infty$ các vectơ đơn vị không phải là một cơ sở: mỗi tổ hợp hữu hạn của chúng có khoảng cách ít nhất là $1$ đến $\mathbf{1} = (1, 1, \ldots)$.
 
+Không gian $c$ có cơ sở Schauder $\mathbf{1}, e_1, e_2, \ldots$ (@exr:bsp-basis-c).
+
 ## Hệ Faber-Schauder
 
 Một cơ sở của $C[0, 1]$ được dựng từ các hàm lều. Với $j \ge 0$ và $0 \le k < 2^j$, hàm lều $h_{j,k}$ ở mức $j$ và vị trí $k$ là hàm bằng $0$ ngoài $[k 2^{-j}, (k + 1) 2^{-j}]$, bằng $1$ tại trung điểm của khoảng này, và tuyến tính trên mỗi nửa. **Hệ Faber-Schauder** là dãy
@@ -46,7 +48,7 @@ với các mức theo thứ tự và các vị trí theo thứ tự bên trong m
 Các hàm lều ở các mức $0$, $1$ và $2$ của hệ Faber-Schauder: một hàm lều trên $[0, 1]$, hai hàm trên các nửa, và bốn hàm trên các phần tư. Mỗi hàm lều có chiều cao $1$ tại trung điểm của khoảng của nó.
 :::
 
-Các hệ số của một hàm $f \in C[0, 1]$ đến từ các giá trị của nó tại các điểm nhị phân $m/2^n$. Cho $L_n f$ là đường gấp khúc đi qua các điểm $(m/2^n, f(m/2^n))$, $m = 0, \dots, 2^n$. Khi đó $L_0 f = f(0) + (f(1) - f(0)) x$. Hiệu $L_{j+1} f - L_j f$ là một đường gấp khúc triệt tiêu tại các điểm $m/2^j$, nên nó là một tổng các hàm lều ở mức $j$. Giá trị của nó tại trung điểm của một hàm lều cho hệ số
+Các hệ số của một hàm $f \in C[0, 1]$ đến từ các giá trị của nó tại các điểm nhị phân $m/2^n$. Cho $L_n f$ là đường gấp khúc đi qua các điểm $(m/2^n, f(m/2^n))$, $m = 0, \dots, 2^n$, hàm nội suy của $f$ ở mức $n$. Khi đó $L_0 f = f(0) + (f(1) - f(0)) x$. Hiệu $L_{j+1} f - L_j f$ là một đường gấp khúc triệt tiêu tại các điểm $m/2^j$, nên nó là một tổng các hàm lều ở mức $j$. Giá trị của nó tại trung điểm của một hàm lều cho hệ số
 $$ a_{j,k} = f\big((2k + 1) 2^{-j-1}\big) - \tfrac12 \big( f(k 2^{-j}) + f((k + 1) 2^{-j}) \big) , $$
 và $L_n f = f(0) + (f(1) - f(0)) x + \sum_{j < n} \sum_k a_{j,k} h_{j,k}$.
 

@@ -1,0 +1,12 @@
+key: wright2015
+type: article
+authors: [Stephen J. Wright]
+title: Coordinate descent algorithms
+journal: Mathematical Programming
+volume: 151
+number: 1
+year: 2015
+pages: 3-34
+doi: 10.1007/s10107-015-0892-3
+open: false
+note: A survey of coordinate descent, cyclic and random, with the rates for smooth convex functions and for functions with a separable nonsmooth part.

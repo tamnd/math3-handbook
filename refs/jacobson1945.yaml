@@ -1,0 +1,12 @@
+key: jacobson1945
+type: article
+authors: [Nathan Jacobson]
+title: The Radical and Semi-Simplicity for Arbitrary Rings
+journal: American Journal of Mathematics
+volume: 67
+number: 2
+year: 1945
+pages: 300-320
+doi: 10.2307/2371731
+open: false
+note: Defines the radical of an arbitrary ring by quasi-regular elements. For a ring with identity it is the intersection of the maximal right ideals, and the left and right radicals agree. A ring is semisimple in this sense when its radical is 0.

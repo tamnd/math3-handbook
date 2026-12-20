@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/01-banach-spaces/solutions.md
-source_hash: "8c43d843"
+source_hash: "f19cbac9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:bsp-complete
 1. $\lVert u_k \rVert_\infty = 1/k!$ và $\sum 1/k! = e$, nên chuỗi hội tụ tuyệt đối. Chặn phần đuôi của @thm:nsp-absolute-series cho $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, vì mỗi số hạng không vượt quá một nửa số hạng đứng trước nó.
-2. Không. Các dãy $(1, \frac14, \dots, \frac1{N^2}, 0, \ldots)$ tạo thành một dãy Cauchy theo $\lVert \cdot \rVert_1$, và giới hạn $(1/k^2)$ của chúng trong $\ell^1$ không thuộc $c_{00}$. Bổ sung đầy đủ là $\ell^1$, vì $c_{00}$ trù mật trong không gian Banach $\ell^1$: các phần đuôi của một $x \in \ell^1$ dần tới $0$.
+2. Không. Các dãy $(1, \frac12, \dots, \frac1N, 0, \ldots)$ tạo thành một dãy Cauchy theo $\lVert \cdot \rVert_2$, vì $\sum_{k > n} 1/k^2 < 1/n$. Giới hạn $(1/k)$ của chúng trong $\ell^2$ không thuộc $c_{00}$, và cũng không thuộc $\ell^1$. Bổ sung đầy đủ là $\ell^2$, vì $c_{00}$ trù mật trong không gian Banach $\ell^2$: với $x \in \ell^2$ các phần đuôi $\sum_{k > n} |x_k|^2$ dần tới $0$.
 3. Với $K$ cố định, tổng theo $k \le K$ là hữu hạn, nên ta qua giới hạn $L \to \infty$ được theo từng số hạng, với các giới hạn $y_k - s^N_k$. Khi đó chặn đúng với mỗi $K$, và $K \to \infty$ là một giới hạn tăng. Theo thứ tự ngược lại, ta sẽ cần sự hội tụ trong $\ell^p$, chính là điều ta muốn chứng minh.
 :::
 
@@ -33,8 +33,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsp-convexity
-1. $\lVert (\frac12, \frac12) \rVert_4 = (2 \cdot \frac1{16})^{1/4} = 2^{-3/4} \approx 0.595$. Trong $\ell^1$ trung điểm có chuẩn $1$.
-2. Trong $\ell^2$, $\delta = 1 - \sqrt{3/4} \approx 0.134$. Trong $\ell^4$, $\delta = 1 - (15/16)^{1/4} \approx 0.016$.
+1. $\lVert (\frac34, \frac14) \rVert_4 = ((81 + 1)/256)^{1/4} = (41/128)^{1/4} \approx 0.752$. Trong $\ell^1$ điểm này có chuẩn $1$, như mọi điểm của đoạn thẳng từ $x$ đến $y$.
+2. Trong $\ell^2$, $\delta = 1 - \sqrt{1 - \frac1{16}} = 1 - \sqrt{15/16} \approx 0.0318$. Trong $\ell^4$, $\delta = 1 - (1 - (\frac14)^4)^{1/4} = 1 - (255/256)^{1/4} \approx 0.00098$.
 3. Bước 1 cần $\frac12 (c_m + c_n) \in C$, và bước 3 cần $\frac12 (c + c') \in C$.
 :::
 
@@ -86,8 +86,9 @@ Về tính duy nhất, giả sử $a \mathbf{1} + \sum b_n e_n = 0$, với chu�
 :::
 
 ::: solution exr:bsp-c-c0-norms
-1. Chứng minh cho $\lVert T \rVert \le 2$ và $\lVert T^{-1} \rVert \le 2$. Với $x = (1, -1, -1, \ldots)$, $L = -1$, và $T x = (-1, 2, 0, 0, \ldots)$ có chuẩn $2 = 2 \lVert x \rVert_\infty$. Với $y = (1, 1, 0, 0, \ldots) \in c_0$, $T^{-1} y = (y_{n+1} + y_1)_n = (2, 1, 1, \ldots)$ có chuẩn $2 = 2 \lVert y \rVert_\infty$.
-2. Với mỗi $x$, $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. Nếu $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$, cả hai đều là đẳng thức, nên $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. Khi đó $S / \lVert S \rVert$ là một đẳng cấu đẳng cự từ $c$ lên $c_0$, điều mà @prop:bsp-c-c0 loại trừ.
+1. $T_a$ tuyến tính, và $T_a x \in c_0$ vì $x_n - L \to 0$. Từ $|a L| \le a \lVert x \rVert_\infty$ và $|x_n - L| \le 2 \lVert x \rVert_\infty$ ta được $\lVert T_a \rVert \le \max(a, 2)$. Dãy $x = (-1, 1, 1, \ldots)$ có chuẩn $1$ và $L = 1$, và $T_a x = (a, -2, 0, 0, \ldots)$ có chuẩn $\max(a, 2)$. Vậy $\lVert T_a \rVert = \max(a, 2)$. Với $y \in c_0$ cho $(R y)_n = y_{n+1} + y_1/a$. Khi đó $R y$ hội tụ tới $y_1/a$, và $T_a R y = (y_1, y_2, \ldots) = y$. Với $x \in c$, $T_a x$ có $y_1 = a L$ và $y_{n+1} = x_n - L$, nên $R T_a x = x$. Vậy $T_a$ là một song ánh với $T_a^{-1} = R$. Ngoài ra $\lVert R y \rVert_\infty \le (1 + 1/a) \lVert y \rVert_\infty$, và $y = (1, 1, 0, 0, \ldots)$ cho $(R y)_1 = 1 + 1/a$. Vậy $\lVert T_a^{-1} \rVert = 1 + 1/a$.
+2. Tích là $\max(a, 2) (1 + 1/a)$. Với $a \le 2$ nó bằng $2 + 2/a \ge 3$, với đẳng thức tại $a = 2$. Với $a \ge 2$ nó bằng $a + 1 \ge 3$. Theo định nghĩa của $d$ như một cận dưới đúng, $d(c, c_0) \le 3$.
+3. Với mỗi $x$, $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. Nếu $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$, cả hai đều là đẳng thức, nên $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. Khi đó $S / \lVert S \rVert$ là một đẳng cấu đẳng cự từ $c$ lên $c_0$, điều mà @prop:bsp-c-c0 loại trừ.
 :::
 
 ::: solution exr:bsp-dist-c0
@@ -123,8 +124,8 @@ Khoảng cách từ $(1, 0)$ tới $(t, t)$ là $|1 - t| + |t| \ge |(1 - t) + t|
 
 ::: solution exr:bsp-banach-1922
 1. $F(0) = F(0 + 0) = 2 F(0)$, nên $F(0) = 0$ và $F(-x) = -F(x)$. Theo quy nạp, $F(n x) = n F(x)$ với các số nguyên $n \ge 0$. Với $q \ge 1$, $F(x) = F(q \cdot x/q) = q F(x/q)$. Vậy $F(\frac{p}{q} x) = \frac{p}{q} F(x)$ với mọi số nguyên $p$ và $q \ge 1$.
-2. Với $\lambda$ thực, lấy các số hữu tỉ $r_n \to \lambda$. Khi đó $r_n x \to \lambda x$, và $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$.
-3. Nếu $\lVert x \rVert \le 1/n$, thì $\lVert n x \rVert \le 1$, và $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. Vậy $F(x_k) \to 0$ khi $x_k \to 0$. Khi đó $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$ khi $y \to x$, nên $F$ liên tục, và tuyến tính theo phần 2.
+2. Nếu $\lVert x \rVert \le 1/n$, thì $\lVert n x \rVert \le 1$, và $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. Vậy $F(x_k) \to 0$ khi $x_k \to 0$. Khi đó $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$ khi $y \to x$, nên $F$ liên tục.
+3. Với $\lambda$ thực, lấy các số hữu tỉ $r_n \to \lambda$. Khi đó $r_n x \to \lambda x$, và theo phần 1 cùng tính liên tục của $F$, $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$. Vậy $F$ tuyến tính. Một ánh xạ cộng tính bị chặn trên hình cầu đơn vị là liên tục theo phần 2, nên nó tuyến tính, và một ánh xạ tuyến tính liên tục thì bị chặn (@thm:nsp-bounded-continuous).
 :::
 
 ::: solution exr:bsp-clarkson-1936

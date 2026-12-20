@@ -1415,6 +1415,29 @@ A6 Chapter 11 (Artinian rings and the Artin-Wedderburn theorem) chose these word
 | minimum condition, descending chain condition | điều kiện tối tiểu, điều kiện dây chuyền giảm |
 | countably infinite dimension | số chiều vô hạn đếm được |
 
+A6 Chapter 12 (the Jacobson radical and Nakayama's lemma) chose these words. The registry gives căn Jacobson, bổ đề Nakayama, iđêan nil, iđêan lũy linh, lũy đẳng nguyên thủy and môđun không phân tích được chính.
+
+| English | Vietnamese |
+|---|---|
+| maximal left ideal; one-sided ideal; proper ideal | iđêan trái tối đại; iđêan một phía; iđêan thực sự |
+| unit, non-unit, invertible | phần tử khả nghịch, phần tử không khả nghịch, khả nghịch |
+| left quasi-regular | tựa chính quy trái |
+| top of a module ($M/JM$); layer, radical layers; radical series | đỉnh; tầng, các tầng căn; chuỗi căn |
+| Loewy length | độ dài Loewy |
+| generating set, minimal generating set, finite generation | tập sinh, tập sinh tối tiểu, tính hữu hạn sinh |
+| orthogonal idempotents, complete set of orthogonal idempotents | các lũy đẳng trực giao, hệ đầy đủ các lũy đẳng trực giao |
+| lift (an idempotent), lifting step, a lift (element) | nâng, bước nâng, lũy đẳng nâng / phần tử nâng |
+| error ($a^2 - a$) | sai số |
+| killed by $J$ | bị triệt tiêu bởi $J$ |
+| triangular ring, strictly upper triangular | vành tam giác, tam giác trên ngặt |
+| power series; residue field; annihilator | chuỗi lũy thừa; trường thặng dư; linh hóa tử |
+| minimum / maximum condition | điều kiện tối tiểu / điều kiện tối đại |
+| trace test; trace; structure constants | phép kiểm tra vết; vết; hằng số cấu trúc |
+| constant term; geometric series | hệ số tự do; chuỗi hình học |
+| modular representation theory | lý thuyết biểu diễn modular |
+| Prüfer group; trivial module | nhóm Prüfer; môđun tầm thường |
+| membership test | phép kiểm tra tính thuộc |
+
 ### 5.8 Algebraic topology (G5)
 
 The vi text of the G5 front and back matter chose these words. Where G4 uses a word, G5 uses the G4 word (see 5.4). The G5 chapters will make many of these words concepts, and the registry term is the word below.

@@ -1,0 +1,12 @@
+key: polyak1963
+type: article
+authors: [B. T. Polyak]
+title: Gradient methods for the minimisation of functionals
+journal: USSR Computational Mathematics and Mathematical Physics
+volume: 3
+number: 4
+year: 1963
+pages: 864-878
+doi: 10.1016/0041-5553(63)90382-3
+open: false
+note: Proves the linear rate of gradient descent under the condition f(x) - f* ≤ ‖∇f(x)‖²/(2μ), which holds for strongly convex functions and for some functions that are not convex. The condition is now called the Polyak-Łojasiewicz inequality.

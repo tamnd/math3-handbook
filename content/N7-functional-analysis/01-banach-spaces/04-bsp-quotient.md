@@ -76,6 +76,12 @@ Let $M$ be a closed subspace of a Banach space $X$ with $X/M$ of finite dimensio
 Take a basis $\xi_1, \dots, \xi_n$ of $X/M$ and points $x_k \in X$ with $\pi x_k = \xi_k$. Write each $\xi \in X/M$ as $\xi = \sum_k c_k(\xi) \xi_k$. The coordinate maps $c_k$ are linear on a space of finite dimension, so they are bounded (@cor:nsp-finite-dim). So $Q x = \sum_k c_k(\pi x) \, x_k$ is a bounded linear map with $\pi Q x = \pi x$. Let $P = I - Q$. Then $\pi P x = 0$, so $P x \in M$. For $m \in M$, $\pi m = 0$ gives $Q m = 0$ and $P m = m$. So $P$ is a bounded projection with range $M$.
 :::
 
+::: example ex:bsp-codim-two (Functions that vanish at both ends)
+In $X = C[0, 1]$ let $M = \{ f : f(0) = f(1) = 0 \}$. The map $f \mapsto (f(0), f(1))$ is linear from $X$ onto $\mathbb{R}^2$ with kernel $M$, so $X/M$ has dimension $2$. The proof above, with $x_1(t) = 1 - t$ and $x_2(t) = t$, gives $Q f(t) = f(0) (1 - t) + f(1) t$, the line through the end points of the graph of $f$, and the projection $P f = f - Q f$ onto $M$. Each value $Q f(t)$ lies between $f(0)$ and $f(1)$, so
+$$ \lVert Q f \rVert_\infty = \max(|f(0)|, |f(1)|) \le \lVert f \rVert_\infty , \qquad \lVert P \rVert \le 2 . $$
+For $q(x) = 1 - 8x(1 - x)$ of @ex:bsp-quadratics, $Q q = 1$ and $P q(\frac12) = -2$, while $\lVert q \rVert_\infty = 1$. So $\lVert P \rVert = 2$. Each $g \in M$ has $\lVert f - g \rVert_\infty \ge |f(0)|$ and $\lVert f - g \rVert_\infty \ge |f(1)|$, and $g = P f$ gives $f - g = Q f$. So the quotient norm is $\lVert [f] \rVert = \max(|f(0)|, |f(1)|)$.
+:::
+
 Chapter 4 proves that a subspace of finite dimension is complemented too. Not every closed subspace is complemented: Section 5.6 states Phillips's theorem that $c_0$ is not complemented in $\ell^\infty$.
 
 ::: check chk:bsp-quotient

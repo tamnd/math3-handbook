@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/01-banach-spaces/exercises.md
-source_hash: "42ab53ae"
+source_hash: "5721ea42"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,8 +40,9 @@ Chứng minh rằng $\mathbf{1} = (1, 1, \ldots)$ theo sau là $e_1, e_2, \ldots
 ::: exercise exr:bsp-c-c0-norms {level=2}
 Cho $T \colon c \to c_0$ là đẳng cấu trong chứng minh của @prop:bsp-c-c0.
 
-1. Chứng minh rằng $\lVert T \rVert = 2$ và $\lVert T^{-1} \rVert = 2$.
-2. Cho $S$ là một đẳng cấu bất kỳ từ $c$ lên $c_0$. Chứng minh rằng $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$.
+1. Với $a > 0$ cho $T_a x = (a L, x_1 - L, x_2 - L, \ldots)$, với $L = \lim x_n$, vậy $T_1 = T$. Chứng minh rằng $T_a$ là một đẳng cấu từ $c$ lên $c_0$ với $\lVert T_a \rVert = \max(a, 2)$ và $\lVert T_a^{-1} \rVert = 1 + 1/a$.
+2. Chứng minh rằng $\lVert T_a \rVert \, \lVert T_a^{-1} \rVert \ge 3$, với đẳng thức khi $a = 2$. Suy ra $d(c, c_0) \le 3$.
+3. Cho $S$ là một đẳng cấu bất kỳ từ $c$ lên $c_0$. Chứng minh rằng $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$.
 :::
 
 ::: exercise exr:bsp-dist-c0 {level=2}
@@ -79,8 +80,8 @@ Trong mặt phẳng với $\lVert \cdot \rVert_1$, tìm mọi điểm của đư
 Luận án của Banach [@banach1922] lấy làm tiên đề các quy tắc của một không gian vectơ thực, một chuẩn, và tính đầy đủ. Sau đó luận án nghiên cứu các phép toán cộng tính và liên tục. Cho $X$ và $Y$ là các không gian định chuẩn và $F \colon X \to Y$ với $F(x + y) = F(x) + F(y)$ với mọi $x, y$.
 
 1. Chứng minh rằng $F(r x) = r F(x)$ với mỗi số hữu tỉ $r$.
-2. Nếu $F$ liên tục, chứng minh rằng $F$ tuyến tính.
-3. Nếu $\lVert F(x) \rVert \le B$ với $\lVert x \rVert \le 1$, chứng minh rằng $F$ liên tục.
+2. Nếu $\lVert F(x) \rVert \le B$ với $\lVert x \rVert \le 1$, chứng minh rằng $F$ liên tục.
+3. Nếu $F$ liên tục, chứng minh rằng $F$ tuyến tính. Suy ra một ánh xạ cộng tính bị chặn trên hình cầu đơn vị là một ánh xạ tuyến tính bị chặn.
 :::
 
 ::: exercise exr:bsp-clarkson-1936 {level=4 source=clarkson1936}

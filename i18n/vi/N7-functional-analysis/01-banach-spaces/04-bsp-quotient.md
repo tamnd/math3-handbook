@@ -1,7 +1,7 @@
 ---
 title: Không gian thương và phần bù
 source: content/N7-functional-analysis/01-banach-spaces/04-bsp-quotient.md
-source_hash: "ffffd1fe"
+source_hash: "4951ee30"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,12 @@ Cho $M$ là một không gian con đóng của một không gian Banach $X$ vớ
 
 ::: proof
 Lấy một cơ sở $\xi_1, \dots, \xi_n$ của $X/M$ và các điểm $x_k \in X$ với $\pi x_k = \xi_k$. Viết mỗi $\xi \in X/M$ dưới dạng $\xi = \sum_k c_k(\xi) \xi_k$. Các ánh xạ tọa độ $c_k$ tuyến tính trên một không gian hữu hạn chiều, nên chúng bị chặn (@cor:nsp-finite-dim). Vậy $Q x = \sum_k c_k(\pi x) \, x_k$ là một ánh xạ tuyến tính bị chặn với $\pi Q x = \pi x$. Đặt $P = I - Q$. Khi đó $\pi P x = 0$, nên $P x \in M$. Với $m \in M$, $\pi m = 0$ cho $Q m = 0$ và $P m = m$. Vậy $P$ là một phép chiếu bị chặn với ảnh $M$.
+:::
+
+::: example ex:bsp-codim-two (Các hàm triệt tiêu tại cả hai đầu)
+Trong $X = C[0, 1]$ cho $M = \{ f : f(0) = f(1) = 0 \}$. Ánh xạ $f \mapsto (f(0), f(1))$ tuyến tính từ $X$ lên $\mathbb{R}^2$ với hạt nhân $M$, nên $X/M$ có số chiều $2$. Chứng minh trên, với $x_1(t) = 1 - t$ và $x_2(t) = t$, cho $Q f(t) = f(0) (1 - t) + f(1) t$, đường thẳng đi qua các điểm mút của đồ thị của $f$, và phép chiếu $P f = f - Q f$ lên $M$. Mỗi giá trị $Q f(t)$ nằm giữa $f(0)$ và $f(1)$, nên
+$$ \lVert Q f \rVert_\infty = \max(|f(0)|, |f(1)|) \le \lVert f \rVert_\infty , \qquad \lVert P \rVert \le 2 . $$
+Với $q(x) = 1 - 8x(1 - x)$ của @ex:bsp-quadratics, $Q q = 1$ và $P q(\frac12) = -2$, trong khi $\lVert q \rVert_\infty = 1$. Vậy $\lVert P \rVert = 2$. Mỗi $g \in M$ có $\lVert f - g \rVert_\infty \ge |f(0)|$ và $\lVert f - g \rVert_\infty \ge |f(1)|$, và $g = P f$ cho $f - g = Q f$. Vậy chuẩn thương là $\lVert [f] \rVert = \max(|f(0)|, |f(1)|)$.
 :::
 
 Chương 4 chứng minh rằng một không gian con hữu hạn chiều cũng có bù. Không phải mọi không gian con đóng đều có bù: Mục 5.6 phát biểu định lý Phillips rằng $c_0$ không có bù trong $\ell^\infty$.
