@@ -4301,6 +4301,116 @@
   home: F6/09-abelian-categories/07-abc-embedding
   prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
   mathlib: CategoryTheory.Abelian.freyd_mitchell
+- id: monoidal-category
+  term:
+    en: monoidal category
+    vi: phạm trù monoidal
+  forms:
+    en: [monoidal categories, monoidal structure, tensor product of objects]
+    vi: [các phạm trù monoidal, cấu trúc monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [category, product-category, natural-isomorphism]
+  mathlib: CategoryTheory.MonoidalCategory
+- id: monoidal-unit
+  term:
+    en: unit object
+    vi: vật đơn vị
+  forms:
+    en: [unit objects, monoidal unit]
+    vi: [đơn vị monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.MonoidalCategory.tensorUnit
+- id: coherence-theorem
+  term:
+    en: coherence theorem
+    vi: định lý nhất quán
+  forms:
+    en: [coherence, Mac Lane's coherence theorem]
+    vi: [định lý nhất quán của Mac Lane]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, commutative-diagram]
+  mathlib: CategoryTheory.FreeMonoidalCategory
+- id: monoidal-functor
+  term:
+    en: monoidal functor
+    vi: hàm tử monoidal
+  forms:
+    en: [monoidal functors, lax monoidal functor, strong monoidal functor]
+    vi: [các hàm tử monoidal, hàm tử monoidal lỏng, hàm tử monoidal mạnh]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, functor, natural-transformation]
+  mathlib: CategoryTheory.Functor.Monoidal
+- id: braided-monoidal-category
+  term:
+    en: braided monoidal category
+    vi: phạm trù monoidal bện
+  forms:
+    en: [braided monoidal categories, braiding, braidings]
+    vi: [các phạm trù monoidal bện, phép bện]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.BraidedCategory
+- id: symmetric-monoidal-category
+  term:
+    en: symmetric monoidal category
+    vi: phạm trù monoidal đối xứng
+  forms:
+    en: [symmetric monoidal categories]
+    vi: [các phạm trù monoidal đối xứng]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [braided-monoidal-category]
+  mathlib: CategoryTheory.SymmetricCategory
+- id: monoid-object
+  term:
+    en: monoid object
+    vi: vật vị nhóm
+  forms:
+    en: [monoid objects, monoid in a monoidal category]
+    vi: [các vật vị nhóm]
+  home: F6/10-monoidal-closed/05-mcc-monoid-objects
+  prerequisites: [monoidal-category, monoid]
+  mathlib: CategoryTheory.MonObj
+- id: closed-monoidal-category
+  term:
+    en: closed monoidal category
+    vi: phạm trù monoidal đóng
+  forms:
+    en: [closed monoidal categories, monoidal closed category, closed category]
+    vi: [các phạm trù monoidal đóng]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [monoidal-category, right-adjoint]
+  mathlib: CategoryTheory.MonoidalClosed
+- id: internal-hom
+  term:
+    en: internal hom
+    vi: hom trong
+  forms:
+    en: [internal homs, internal hom functor]
+    vi: [hàm tử hom trong]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [closed-monoidal-category]
+  mathlib: CategoryTheory.ihom
+- id: cartesian-closed-category
+  term:
+    en: cartesian closed category
+    vi: phạm trù đóng Descartes
+  forms:
+    en: [cartesian closed categories, cartesian closed]
+    vi: [các phạm trù đóng Descartes]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [categorical-product, terminal-object, closed-monoidal-category]
+  mathlib: CategoryTheory.CartesianMonoidalCategory
+- id: exponential-object
+  term:
+    en: exponential object
+    vi: vật lũy thừa
+  forms:
+    en: [exponential objects]
+    vi: [các vật lũy thừa]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [cartesian-closed-category, evaluation-map]
+  mathlib: CategoryTheory.ihom
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
