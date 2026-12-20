@@ -210,6 +210,8 @@ symbols:
         scope: G2/10-hyperboloid
       - meaning: the projection P_C(y) of a point y onto a closed convex set C, the point of C nearest to y
         scope: C4
+      - scope: G5/04-covering-spaces
+        meaning: the pure braid group on n strands, as P_n
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -280,6 +282,8 @@ symbols:
         scope: P3/07-lindeberg-feller
       - meaning: the normal law with the mean 0 and the variance t
         scope: P3/13-brownian-motion
+      - scope: G5/04-covering-spaces
+        meaning: the normalizer N(H) of a subgroup H in the fundamental group
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -541,6 +545,8 @@ symbols:
         meaning: the hat matrix X(X^T X)^{-1}X^T
       - scope: G4/12-lie-groups
         meaning: the basis element diag(1, -1) of sl(2, R), and a homotopy H(t, u) of loops
+      - scope: G5/04-covering-spaces
+        meaning: the subgroup p_* pi_1 of a covering space, the image of its fundamental group
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1402,6 +1408,8 @@ symbols:
         meaning: the loss L(theta, a) of the estimate a when the parameter is theta
       - meaning: the Lévy distance of two distribution functions
         scope: P3/05-weak-convergence
+      - scope: G5/04-covering-spaces
+        meaning: the lens space L(m, r), the orbit space of S^3 by Z/m
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1820,6 +1828,8 @@ symbols:
     local:
       - meaning: the number of blue balls in Pólya's urn
         scope: P3/11-martingale-convergence
+      - scope: G5/04-covering-spaces
+        meaning: the braid group on n strands, the fundamental group of the space of n points in the plane
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -5315,6 +5325,9 @@ symbols:
     meaning: the Hamiltonian vector field of a function H on a symplectic manifold
     concept: hamiltonian-vector-field
     volume: G4
+    local:
+      - scope: G5/04-covering-spaces
+        meaning: the covering space that belongs to a subgroup H of the fundamental group
   # G4 Manifolds, Chapter 9
   - latex: '\widetilde{M}'
     meaning: the orientation double cover of a manifold M
@@ -5999,9 +6012,12 @@ symbols:
     concept: basepoint-change
     volume: G5
   - latex: '\tilde{f}'
-    meaning: a lift of a path f in the circle to the real line
-    concept: loop-degree
+    meaning: a lift of a map f through a covering map
+    concept: map-lift
     volume: G5
+    local:
+      - scope: G5/02-fundamental-group
+        meaning: a lift of a path f in the circle to the real line
   - latex: '[f]'
     meaning: the homotopy class of a map f, or the path homotopy class of a path f
     concept: path-homotopy
@@ -6157,6 +6173,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the mean time in the system
         scope: P3/12-markov-processes
+      - scope: G5/04-covering-spaces
+        meaning: the Hawaiian earring, the union of the circles of radius 1/n through the origin
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -6283,3 +6301,28 @@ symbols:
     meaning: the Gram matrix X X^T of the rows of a data matrix
     concept: dissimilarity-matrix
     volume: C5
+  # G5 Algebraic Topology, Chapter 4
+  - latex: '\tilde{X}'
+    meaning: a covering space of X
+    concept: covering-space
+    volume: G5
+  - latex: 'p^{-1}(.)'
+    meaning: the fiber p^{-1}(x) of a covering map p over a point x
+    concept: covering-map
+    volume: G5
+  - latex: '\operatorname{Deck}(.)'
+    meaning: the deck group of a covering space
+    concept: deck-transformation
+    volume: G5
+  - latex: 'X_k'
+    meaning: the bouquet of k circles
+    volume: G5
+  - latex: '\Sigma_H'
+    meaning: the Schreier graph of a subgroup H of a free group
+    volume: G5
+  - latex: '\mathrm{Conf}_n'
+    meaning: the space of the ordered n-tuples of distinct points in the plane
+    volume: G5
+  - latex: '\mathrm{UConf}_n'
+    meaning: the space of the sets of n points in the plane
+    volume: G5
