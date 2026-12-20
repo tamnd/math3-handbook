@@ -4969,6 +4969,63 @@
     vi: [các họ quy nạp]
   home: F7/08-inductive-types/06-indt-families
   prerequisites: [inductive-type, dependent-function-type]
+- id: cumulative-universe
+  term:
+    en: cumulative universe
+    vi: vũ trụ tích lũy
+  forms:
+    en: [cumulative universes, cumulativity]
+    vi: [các vũ trụ tích lũy, tính tích lũy]
+  home: F7/10-universes/02-univ-hierarchy
+  prerequisites: [universe-of-types]
+- id: level-expression
+  term:
+    en: level expression
+    vi: biểu thức cấp
+  forms:
+    en: [level expressions]
+    vi: [các biểu thức cấp]
+  home: F7/10-universes/03-univ-levels
+  prerequisites: [universe-of-types]
+- id: universe-polymorphism
+  term:
+    en: universe polymorphism
+    vi: tính đa hình vũ trụ
+  forms:
+    en: [universe polymorphic]
+    vi: [đa hình vũ trụ]
+  home: F7/10-universes/03-univ-levels
+  prerequisites: [level-expression]
+- id: impredicative-universe
+  term:
+    en: impredicative universe
+    vi: vũ trụ phi vị từ
+  home: F7/10-universes/04-univ-prop
+  prerequisites: [universe-of-types, impredicative-encoding]
+- id: large-elimination
+  term:
+    en: large elimination
+    vi: phép khử lớn
+  home: F7/10-universes/04-univ-prop
+  prerequisites: [eliminator, inductive-type]
+- id: girard-paradox
+  term:
+    en: Girard's paradox
+    vi: nghịch lý Girard
+  home: F7/10-universes/05-univ-girard-paradox
+  prerequisites: [pure-type-system]
+- id: subsingleton-elimination
+  term:
+    en: subsingleton elimination
+    vi: phép khử đơn tử
+  home: F7/10-universes/06-univ-irrelevance
+  prerequisites: [large-elimination, proof-irrelevance]
+- id: definitional-proof-irrelevance
+  term:
+    en: definitional proof irrelevance
+    vi: tính không phân biệt chứng minh theo định nghĩa
+  home: F7/10-universes/06-univ-irrelevance
+  prerequisites: [proof-irrelevance]
 - id: pi-type
   term:
     en: Π-type

@@ -4812,6 +4812,23 @@ symbols:
     meaning: 'an annotation, a term c with its type A given, written (c : A) in the rules'
     concept: bidirectional-type-checking
     volume: F7
+  # F7 Type Theory, Chapter 10
+  - latex: '\triangle'
+    meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
+    concept: girard-paradox
+    volume: F7
+  - latex: '\mathrm{El}'
+    meaning: the decoding of a universe à la Tarski, which sends a code to its type
+    concept: universe-of-types
+    volume: F7
+  - latex: '\mathrm{imax}\,l\,m'
+    meaning: the level that is 0 if m is 0, and the maximum of l and m otherwise
+    concept: level-expression
+    volume: F7
+  - latex: '\mathcal{P}X'
+    meaning: the type X → * of the predicates on a type or kind X
+    concept: girard-paradox
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module

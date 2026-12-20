@@ -1,0 +1,5 @@
+title: "Universes, impredicativity and proof irrelevance"
+budget: 24
+concepts: [cumulative-universe, level-expression, universe-polymorphism, impredicative-universe, large-elimination, girard-paradox, subsingleton-elimination, definitional-proof-irrelevance]
+figures: [f7-univ-opening, f7-univ-cumulative, f7-univ-imax, f7-univ-constraints, f7-univ-prop, f7-univ-hurkens, f7-univ-loop, f7-univ-elimination, f7-univ-sizes]
+sources: [russell1908, martinlof1971, girard1972, coquand1986, hurkens1995, harper1991, carneiro2019]
