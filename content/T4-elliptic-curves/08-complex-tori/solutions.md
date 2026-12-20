@@ -54,7 +54,7 @@ An element $m + n(\tfrac12 + i) = (m + \tfrac n2) + ni$ is real when $n = 0$, so
 With $g_3 = 0$ the term $27 \cdot 0^2$ vanishes, and $g_2^3 \neq 0$ cancels.
 
 ```lean
-import Mathlib.Data.Complex.Basic
+import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.NormNum
 
 example (g₂ : ℂ) (h : g₂ ≠ 0) :
