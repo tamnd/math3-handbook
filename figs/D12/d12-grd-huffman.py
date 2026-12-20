@@ -7,6 +7,7 @@ writes each leaf's letter and code word, and the number of the merge above each 
 """
 
 import heapq
+import math
 from itertools import product
 
 from mhb.figlib import FULL, figure, style, tint
@@ -82,8 +83,10 @@ def huffman(c):
             for bit, child in enumerate(t):
                 cx, cy = at[id(child)]
                 c.segment((x, y), (cx, cy), color="ink", width=style.VECTOR)
-                c.label(((x + cx) / 2, (y + cy) / 2), str(bit), pos="left" if bit == 0 else "right",
-                        size="scriptsize", color="muted")
+                # the bit goes square to its edge, on the upper (outer) side
+                nx, ny = (cy - y, x - cx) if bit == 0 else (y - cy, cx - x)
+                c.label(((x + cx) / 2, (y + cy) / 2), str(bit), pos=round(math.degrees(math.atan2(ny, nx))),
+                        gap=3.0, size="scriptsize", color="muted")
     for t, x, y in pos:
         leaf = isinstance(t, str)
         c.circle((x, y), 0.22, color="accent" if leaf else "ink", width=style.CTRL,

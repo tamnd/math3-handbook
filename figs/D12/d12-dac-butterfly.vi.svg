@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.52pt" height="169.83pt" viewBox="0 0 319.52 169.83">
 <!-- figure d12-dac-butterfly from figs/D12/d12-dac-butterfly.py, function butterfly; fig:dac-butterfly -->
-<metadata id="m3-figure">{"name": "d12-dac-butterfly", "source": "figs/D12/d12-dac-butterfly.py", "function": "butterfly", "labels": ["fig:dac-butterfly"], "sha256": "2c180f56053272361de690bbd8bca24d24abf6878da0559d7540c953c9e1bc7a", "alt": "Eight horizontal wires. On the left they carry a_0, a_4, a_2, a_6, a_1, a_5, a_3 and a_7 from top to bottom; on the right they carry y_0 to y_7 in order. Three stages of crossing lines join pairs of wires: in the first stage neighbours, in the second wires two apart, in the third wires four apart. Each crossing is a butterfly, and the lower wire of each butterfly is marked with its power of omega."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dac-butterfly", "source": "figs/D12/d12-dac-butterfly.py", "function": "butterfly", "labels": ["fig:dac-butterfly"], "sha256": "7bba13174c5c9f7a8dc79acc91b26fc36db218c993f4d3533eb53692a4491d9d", "alt": "Eight horizontal wires. On the left they carry a_0, a_4, a_2, a_6, a_1, a_5, a_3 and a_7 from top to bottom; on the right they carry y_0 to y_7 in order. Three stages of crossing lines join pairs of wires: in the first stage neighbours, in the second wires two apart, in the third wires four apart. Each crossing is a butterfly, and the lower wire of each butterfly is marked with its power of omega."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -315,40 +315,40 @@
 <use xlink:href="#glyph-0-5" x="151.988" y="8.382"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="206.409" y="104.901"/>
+<use xlink:href="#glyph-2-0" x="194.969" y="104.901"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="209.532" y="102.961"/>
+<use xlink:href="#glyph-2-1" x="198.093" y="102.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="209.323" y="106.791"/>
+<use xlink:href="#glyph-2-5" x="197.884" y="106.791"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-2-0" x="206.409" y="124.607"/>
+<use xlink:href="#glyph-2-0" x="194.969" y="124.607"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-2-4" x="209.532" y="122.707"/>
+<use xlink:href="#glyph-2-4" x="198.093" y="122.707"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-2-5" x="209.323" y="126.498"/>
+<use xlink:href="#glyph-2-5" x="197.884" y="126.498"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="206.409" y="144.402"/>
+<use xlink:href="#glyph-2-0" x="194.969" y="144.402"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="209.532" y="142.502"/>
+<use xlink:href="#glyph-2-2" x="198.093" y="142.502"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="209.323" y="146.292"/>
+<use xlink:href="#glyph-2-5" x="197.884" y="146.292"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="206.409" y="164.198"/>
+<use xlink:href="#glyph-2-0" x="194.969" y="164.198"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="209.532" y="162.259"/>
+<use xlink:href="#glyph-2-6" x="198.093" y="162.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="209.323" y="166.088"/>
+<use xlink:href="#glyph-2-5" x="197.884" y="166.088"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="225.098" y="8.382"/>

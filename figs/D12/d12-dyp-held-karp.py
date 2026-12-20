@@ -70,11 +70,11 @@ def lattice(c):
             if j not in S:
                 T = S | {j}
                 hot = S in chain and T in chain and chain[T] == j
-                c.segment((POS[S][0], POS[S][1] + 0.13), (POS[T][0], POS[T][1] - 0.13),
+                c.segment((POS[S][0], POS[S][1] + 0.17), (POS[T][0], POS[T][1] - 0.17),
                           color="accent" if hot else "muted", width=style.VECTOR if hot else 0.3)
     for S, (x, y) in POS.items():
         hot = S in chain
-        c.polygon([(x - 0.5, y - 0.13), (x + 0.5, y - 0.13), (x + 0.5, y + 0.13), (x - 0.5, y + 0.13)],
+        c.polygon([(x - 0.5, y - 0.17), (x + 0.5, y - 0.17), (x + 0.5, y + 0.17), (x - 0.5, y + 0.17)],
                   color="accent" if hot else "muted", width=style.CTRL,
                   fill=tint("accent", 0.6) if hot else "white")
         c.label((x, y), name(S), pos="center", size="scriptsize")

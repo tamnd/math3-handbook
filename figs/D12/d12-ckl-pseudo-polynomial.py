@@ -37,7 +37,7 @@ def pseudo(c):
     c.curve([P(b, y) for b, y in TABLE], color="accent", width=style.CURVE)
     c.curve([P(b, y) for b, y in SIZE], color="ink", width=style.CTRL)
     c.curve([P(b, y) for b, y in SQUARE], color="ink", width=style.CTRL, dash="dashed")
-    c.label(P(*TABLE[-1]), r"n\,2^b", pos="left", size="footnotesize", color="accent", gap=4)
+    c.label(P(*TABLE[-1]), r"n\,2^b", pos="below right", size="footnotesize", color="accent", gap=4)
     c.label(P(*SIZE[-1]), r"nb", pos="above left", size="footnotesize")
     c.label(P(*SQUARE[-1]), r"(nb)^2", pos="above left", size="footnotesize")
     c.text(P(0, 53), "steps", pos="right", size="footnotesize")
