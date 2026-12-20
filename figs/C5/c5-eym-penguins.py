@@ -1,0 +1,56 @@
+"""C5, Chapter 3, fig:eym-penguins. The biplot of the 342 standardized penguins: each bird at its first two scores
+divided by their standard deviations, g_i = (z_i1 / sqrt(lambda_1), z_i2 / sqrt(lambda_2)), with one mark for each
+species, and each variable as an arrow h_j = (sqrt(lambda_1) v_j1, sqrt(lambda_2) v_j2), its correlations with the
+two scores. The inner product of g_i and h_j approximates the standardized value of variable j for bird i. The
+program checks the loadings v_1 = (0.455, -0.400, 0.576, 0.548) and v_2 = (0.597, 0.798, 0.002, 0.084), the
+arrows, and the share 88.16 percent of the two components."""
+
+import numpy as np
+
+from _eym import PENGUIN_SPECIES, pca, penguins, standardize
+from mhb.figlib import WIDE, figure
+
+P, SP = penguins()
+Z = standardize(P)
+_, LAM, V, S, _ = pca(Z)
+assert np.allclose(V[:, 0], [0.455, -0.400, 0.576, 0.548], atol=0.0005)
+assert np.allclose(V[:, 1], [0.597, 0.798, 0.002, 0.084], atol=0.0005)
+assert abs(100 * LAM[:2].sum() / 4 - 88.16) < 0.005
+G = S[:, :2] / np.sqrt(LAM[:2])
+H = V[:, :2] * np.sqrt(LAM[:2])
+assert np.allclose(H, [[0.755, 0.525], [-0.664, 0.701], [0.956, 0.002], [0.910, 0.074]], atol=0.0005)
+assert G[:, 0].min() > -1.7 and G[:, 0].max() < 2.35 and G[:, 1].min() > -2.4 and G[:, 1].max() < 3.0
+# The rank 2 biplot reproduces the standardized data with the error of the two dropped components.
+assert abs(np.linalg.norm(Z - G @ H.T) ** 2 - 341 * LAM[2:].sum()) < 1e-8
+
+ALT = ("A scatter plot of 342 birds in three groups: Adelie filled dots on the left, Chinstrap hollow dots above "
+       "the middle, Gentoo crosses on the right. Four arrows start at the origin. Flipper length and body mass point "
+       "right, along the first axis. Bill length points up and to the right. Bill depth points up and to the left. "
+       "The Gentoo birds lie in the direction of flipper and mass, away from bill depth.")
+
+
+def cross(c, p, s, color):
+    x, y = p
+    c.segment((x - s, y - s), (x + s, y + s), color=color, width=0.5)
+    c.segment((x - s, y + s), (x + s, y - s), color=color, width=0.5)
+
+
+@figure("c5-eym-penguins", size=(WIDE, 3.0), alt=ALT)
+def penguins_biplot(c):
+    c.axes(-1.8, 2.5, -2.5, 3.1, xlabel="g_1", ylabel="g_2", xticks=[-1, 2], yticks=[-2, -1, 1, 2],
+           zero="", over=0.15)
+    for g, s in zip(G, SP):
+        k = PENGUIN_SPECIES.index(s)
+        if k == 0:
+            c.point(tuple(g), color="series1", r=0.9)
+        elif k == 1:
+            c.point(tuple(g), color="series2", hollow=True, r=1.1)
+        else:
+            cross(c, tuple(g), 0.035, "series3")
+    for h, name, pos in zip(H, ("bill length", "bill depth", "flipper", "body mass"),
+                            ("above right", "left", "below left", "above right")):
+        c.arrow((0, 0), tuple(h), color="ink", width=0.9)
+        c.text(tuple(h), name, pos=pos, size="footnotesize", halo=True)
+    c.text((-0.45, -1.85), "Adelie", color="series1", size="footnotesize", halo=True)
+    c.text((-0.5, 2.7), "Chinstrap", color="series2", size="footnotesize", halo=True)
+    c.text((1.95, -1.4), "Gentoo", color="series3", size="footnotesize", halo=True)
