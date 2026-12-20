@@ -5,7 +5,7 @@ A slide rule. The D scale (fixed, below) has the mark x at 10 log x. The C scale
 """
 import math
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, tint
 
 X = lambda v: 10 * math.log10(v)
 S = X(2)
@@ -28,7 +28,7 @@ def scale(c, shift, d, halo_at=()):
 def fig(c):
     c.polygon([(-0.3, -1.0), (10.3, -1.0), (10.3, 0), (-0.3, 0)], color="muted", width=0.5)
     c.polygon([(S - 0.3, 0), (S + 10.3, 0), (S + 10.3, 1.0), (S - 0.3, 1.0)], color="muted", width=0.5,
-              fill="black!4")
+              fill=tint("ink", 0.96))
     # the cursor at 7 and the dashed line at 2 run through these numbers, so they get a halo
     scale(c, S, 1, halo_at=(1,))
     scale(c, 0, -1, halo_at=(2, 7))

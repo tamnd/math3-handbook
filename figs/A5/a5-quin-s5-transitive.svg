@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.93pt" height="203.35pt" viewBox="0 0 162.93 203.35">
 <!-- figure a5-quin-s5-transitive from figs/A5/a5-quin-s5-transitive.py, function transitive; fig:quin-s5-transitive -->
-<metadata id="m3-figure">{"name": "a5-quin-s5-transitive", "source": "figs/A5/a5-quin-s5-transitive.py", "function": "transitive", "labels": ["fig:quin-s5-transitive"], "sha256": "db02f2700b74ae34dc358f557f3a7792b994ee2e165ba102d6838f33dd6ec993", "alt": "A lattice of five groups ordered by inclusion, with S 5 at the top and C 5 at the bottom. C 5 lies under D 5 with index 2. D 5 lies under F 20 with index 2 and under A 5 with index 6. F 20 lies under S 5 with index 6, and A 5 under S 5 with index 2. Beside each group are its order and the degree of the splitting field over the field of one root: 5 and 1, 10 and 2, 20 and 4, 60 and 12, 120 and 24. C 5, D 5 and F 20, the solvable groups, sit on shaded boxes."}</metadata>
+<metadata id="m3-figure">{"name": "a5-quin-s5-transitive", "source": "figs/A5/a5-quin-s5-transitive.py", "function": "transitive", "labels": ["fig:quin-s5-transitive"], "sha256": "04ac4541630eec4a66172375c09ae4d8390f85ed7d7be465ffdcde16587a3a40", "alt": "A lattice of five groups ordered by inclusion, with S 5 at the top and C 5 at the bottom. C 5 lies under D 5 with index 2. D 5 lies under F 20 with index 2 and under A 5 with index 6. F 20 lies under S 5 with index 6, and A 5 under S 5 with index 2. Beside each group are its order and the degree of the splitting field over the field of one root: 5 and 1, 10 and 2, 20 and 4, 60 and 12, 120 and 24. C 5, D 5 and F 20, the solvable groups, sit on shaded boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,9 +81,9 @@
 </g>
 </g>
 </defs>
-<path fill="#efdfe5" d="M 16.27 99.5 L 46.61 99.5 L 46.61 77.21 L 16.27 77.21 Z M 16.27 99.5 "/>
-<path fill="#efdfe5" d="M 61.81 150.11 L 92.16 150.11 L 92.16 127.84 L 61.81 127.84 Z M 61.81 150.11 "/>
 <path fill="#efdfe5" d="M 61.81 200.72 L 92.16 200.72 L 92.16 178.45 L 61.81 178.45 Z M 61.81 200.72 "/>
+<path fill="#efdfe5" d="M 61.81 150.11 L 92.16 150.11 L 92.16 127.84 L 61.81 127.84 Z M 61.81 150.11 "/>
+<path fill="#efdfe5" d="M 16.27 99.5 L 46.61 99.5 L 46.61 77.21 L 16.27 77.21 Z M 16.27 99.5 "/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 152.82 -148.37 L 152.82 -178.84 " transform="matrix(0.997, 0, 0, -0.997, -75.343, 1.199)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 107.12 -97.6 L 152.82 -128.04 " transform="matrix(0.997, 0, 0, -0.997, -75.343, 1.199)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 198.51 -67.12 L 152.82 -128.04 " transform="matrix(0.997, 0, 0, -0.997, -75.343, 1.199)"/>

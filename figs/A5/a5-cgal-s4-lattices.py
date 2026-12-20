@@ -120,7 +120,7 @@ XL, XR, PAD = -1.45, 1.45, 0.13
 
 
 def draw(c, x0, names):
-    for a, b in EDGES:
+    for a, b in sorted(EDGES):
         pa, pb = (x0 + X[a], y(a)), (x0 + X[b], y(b))
         v = np.subtract(pb, pa)
         u = v / np.hypot(*v)

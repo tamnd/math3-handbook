@@ -81,7 +81,7 @@ ALT = ("A lattice of five groups ordered by inclusion, with S 5 at the top and C
 
 @figure("a5-quin-s5-transitive", size=(4.4, 2.9), alt=ALT)
 def transitive(c):
-    for k in SOLV:
+    for k in sorted(SOLV):
         x, y = POS[k]
         c.region([(x - 0.3, y - 0.22), (x + 0.3, y - 0.22), (x + 0.3, y + 0.22), (x - 0.3, y + 0.22)], color="accent")
     for lo, hi in EDGES:

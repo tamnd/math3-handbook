@@ -55,7 +55,7 @@ def cases(a, b):
     bold = dict(color="accent", width=style.CURVE * 1.4)
     for c, pos, sub, branch in ((a, POS2, K5, (90, 210, 330)), (b, POS3, K33, (90, 180, 270, 0))):
         c.circle((0.0, 0.0), 1.0, **bold)
-        for u, v in sub:
+        for u, v in sorted(sub):
             if u in ("x", "y") or v in ("x", "y"):
                 edge(c, pos[u], pos[v], **bold)
         for t in range(0, 360, 30):

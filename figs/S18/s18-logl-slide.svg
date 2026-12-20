@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.41pt" height="111.54pt" viewBox="0 0 378.41 111.54">
 <!-- figure s18-logl-slide from figs/S18/s18-logl-slide.py, function fig; fig:logl-slide -->
-<metadata id="m3-figure">{"name": "s18-logl-slide", "source": "figs/S18/s18-logl-slide.py", "function": "fig", "labels": ["fig:logl-slide"], "sha256": "362d577b23a8d42c97b7fbbc11c1307b8902ee189db0c8e931248695153eacab", "alt": "Two logarithmic scales, one above the other. The upper scale C is moved to the right so that its 1 is above the 2 of the lower scale D. A vertical cursor line passes through 3.5 on the C scale and 7 on the D scale."}</metadata>
+<metadata id="m3-figure">{"name": "s18-logl-slide", "source": "figs/S18/s18-logl-slide.py", "function": "fig", "labels": ["fig:logl-slide"], "sha256": "968f7f3f0e0baad96c0a77e01dbf760265f5027d884b6d2eb8de043a2a989f4f", "alt": "Two logarithmic scales, one above the other. The upper scale C is moved to the right so that its 1 is above the 2 of the lower scale D. A vertical cursor line passes through 3.5 on the C scale and 7 on the D scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -52,7 +52,7 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 4.31 -94.25 L 281.43 -94.25 L 281.43 -53.27 L 4.31 -53.27 Z M 4.31 -94.25 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
-<path fill="#f5f5f5" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 83.03 -53.27 L 360.12 -53.27 L 360.12 -12.3 L 83.03 -12.3 Z M 83.03 -53.27 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
+<path fill="#f6f6f6" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 83.03 -53.27 L 360.12 -53.27 L 360.12 -12.3 L 83.03 -12.3 Z M 83.03 -53.27 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 90.85 -53.27 L 90.85 -36.88 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 169.54 -53.27 L 169.54 -36.88 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 215.58 -53.27 L 215.58 -36.88 " transform="matrix(0.996, 0, 0, -0.996, -1.575, 2.485)"/>

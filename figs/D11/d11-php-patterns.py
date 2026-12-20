@@ -65,14 +65,14 @@ ALT = ("Left: five dots, three forming a large triangle and two inside it. A sha
 @figure("d11-php-patterns", size=(FULL, 2.4), panels=2, alt=ALT)
 def patterns(left, right):
     s = 0.62
-    left.polygon([(x * s, y * s) for x, y in QUAD], color="accent", width=1.0, fill=tint("accent", 0.8))
+    left.polygon([(x * s, y * s) for x, y in QUAD], color="series1", width=1.0, fill=tint("series1", 0.8))
     left.polygon([(x * s, y * s) for x, y in TRI], color=tint("ink", 0.4), width=0.6)
     for p in KLEIN:
         left.point((p[0] * s, p[1] * s), r=2.2)
     t = 0.24
     pts = [(x * 0.48, y * t) for x, y in SIX]
-    right.path([(x * 0.48, y * t) for x, y in CUP], color="#1D4ED8", width=1.1)
-    right.path([(x * 0.48, y * t) for x, y in CAP], color="#B45309", width=1.1, dash="dashed")
+    right.path([(x * 0.48, y * t) for x, y in CUP], color="series1", width=1.1)
+    right.path([(x * 0.48, y * t) for x, y in CAP], color="series2", width=1.1, dash="dashed")
     for p in pts:
         right.point(p, r=2.2)
     right.text((2.5 * 0.48, -0.45), "solid: a cup;  dashed: a cap", size="footnotesize")

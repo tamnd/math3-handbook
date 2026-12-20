@@ -9,8 +9,7 @@ the second colour, and checks that each gives a solution of x + y = z in that co
 import math
 from itertools import combinations
 
-from mhb.figlib import FULL, figure
-from mhb.figlib.style import tint as hextint
+from mhb.figlib import FULL, figure, tint
 
 COL = {1: 0, 2: 1, 3: 1, 4: 0, 5: 1}
 EDGE = {(i, j): COL[j - i] for i, j in combinations(range(6), 2)}
@@ -19,7 +18,7 @@ assert MONO == [(0, 2, 5), (0, 3, 5)]
 assert all(EDGE[(t[0], t[1])] == 1 for t in MONO)
 assert sorted({tuple(sorted((t[1] - t[0], t[2] - t[1]))) + (t[2] - t[0],) for t in MONO}) == [(2, 3, 5)]
 
-C0, C1 = "#B45309", "#1D4ED8"
+C0, C1 = "series2", "series1"
 ALT = ("Left: the numbers 1 to 5 in boxes; 1 and 4 are orange, 2, 3 and 5 are blue. Right: six vertices 0 to 5 on a "
        "hexagon, every pair joined by an edge in the colour of the difference of the two vertex numbers: orange "
        "dashed for differences 1 and 4, blue for 2, 3 and 5. The triangle 0, 2, 5 is drawn thick: all three of its "
@@ -33,7 +32,7 @@ def schur(left, right):
         x = (k - 1) * (s + 0.1)
         col = C0 if COL[k] == 0 else C1
         left.polygon([(x, 0), (x + s, 0), (x + s, s), (x, s)], color=col, width=1.0,
-                     fill="#" + hextint(col, 0.75) if COL[k] == 1 else "white")
+                     fill=tint(col, 0.75) if COL[k] == 1 else "white")
         left.label((x + s / 2, s / 2), str(k), pos="center", size="footnotesize")
     left.text((1.25, -0.35), "1 and 4: orange, dashed edges", size="footnotesize")
     left.text((1.25, -0.7), "2, 3 and 5: blue, shaded", size="footnotesize")

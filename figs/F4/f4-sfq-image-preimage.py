@@ -60,9 +60,9 @@ def panel(c, x0, left, right, title, lname, rname, lacc, racc):
     c.text((x0 + 1.0, 2.2), title, size="footnotesize")
     c.text((xa, 2.0), tt("α"), size="scriptsize", color="muted")
     c.text((xb, 2.0), tt("β"), size="scriptsize", color="muted")
-    for n in left:
+    for n in sorted(left):
         c.rounded_rect(xa - 0.14, YA[n] - 0.13, xa + 0.14, YA[n] + 0.13, 0.12, color=None, fill=tint("accent", 0.8))
-    for b in right:
+    for b in sorted(right):
         c.rounded_rect(xb - 0.14, YB[b] - 0.13, xb + 0.14, YB[b] + 0.13, 0.12, color=None, fill=tint("accent", 0.8))
     for n, b in F.items():
         hot = (n in left and b in right)
