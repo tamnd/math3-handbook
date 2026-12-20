@@ -3,7 +3,7 @@
 The foliation of R^3 minus 0 by spheres. (a) The spheres of radius 0.5, 1 and 1.5. The outer one is drawn as its
 back half, the middle one with a cap toward the eye cut away, so that the inner one shows. Small squares of the
 planes p^perp sit at points of the middle sphere. The middle sphere has a finer grid, so that the edge of the hole
-is smooth. (b) A flat chart: the coordinates (u, v, r), with u the
+is smooth. Faces hidden behind other faces are not drawn, which keeps the file small. (b) A flat chart: the coordinates (u, v, r), with u the
 longitude, v the latitude and r the radius, turn the pieces of the three spheres with |u|, |v| <= 0.6 into three
 parallel planes r = 0.5, 1, 1.5.
 
@@ -58,11 +58,17 @@ def spheres(a, b):
     def centre(P, i, j):
         return (P[i, j] + P[i + 1, j + 1]) / 2
 
+    def hidden_middle(c):
+        """The cap c > 0.7 is cut away. Of the back half, only the ring seen through the hole beside the inner
+        sphere is visible, -0.9 < c < -0.62; the rest is hidden by the front half or by the inner sphere."""
+        return c > 0.7 or -0.62 < c < -0.1 or c < -0.9
+
     s.surface(SPH[2], color="muted", edge="muted", width=0.05, k=(0.82, 0.94),
               skip=lambda i, j: centre(SPH[2], i, j) @ eye > -0.05)
     s.surface(SPH[1], color="series1", edge="series1", width=0.05, k=(0.7, 0.88),
-              skip=lambda i, j: centre(SPH[1], i, j) @ eye > 0.7)
-    s.surface(SPH[0], color="series2", edge="series2", width=0.05, k=(0.5, 0.8))
+              skip=lambda i, j: hidden_middle(centre(SPH[1], i, j) @ eye))
+    s.surface(SPH[0], color="series2", edge="series2", width=0.05, k=(0.5, 0.8),
+              skip=lambda i, j: centre(SPH[0], i, j) @ eye < -0.2)
     s.draw()
     for p, e1, e2 in ring_squares(eye):
         s.surface(patch(1.01 * p, e1, e2, 0.13, n=1), color="series3", edge="series3", width=0.4, k=(0.45, 0.6))
