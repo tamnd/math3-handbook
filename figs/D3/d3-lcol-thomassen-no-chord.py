@@ -32,7 +32,7 @@ assert chords(REST, INNER) == []
 NAME = {"v1": "v_1", "v2": "v_2", "v3": "v_3", "v4": "v_4", "v5": "v_{k-1}", "vk": "v_k", "u1": "u_1",
         "u2": "u_2", "u3": "u_3", "z": "z"}
 LPOS = {"v1": "below left", "v2": "below right", "v3": "right", "v4": "above right", "v5": "above left",
-        "vk": "left", "u1": "below right", "u2": "right", "u3": "above right", "z": "right"}
+        "vk": "left", "u1": "left", "u2": "above right", "u3": "left", "z": "above right"}
 
 ALT = ("Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. "
        "(a) The outer cycle is thick; v(k) is joined to v1, to three inner dots u1, u2, u3 and to v(k-1), and these "

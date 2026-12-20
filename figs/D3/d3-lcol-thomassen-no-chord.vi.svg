@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.88pt" height="142.41pt" viewBox="0 0 291.88 142.41">
 <!-- figure d3-lcol-thomassen-no-chord from figs/D3/d3-lcol-thomassen-no-chord.py, function nochord; fig:lcol-thomassen-no-chord -->
-<metadata id="m3-figure">{"name": "d3-lcol-thomassen-no-chord", "source": "figs/D3/d3-lcol-thomassen-no-chord.py", "function": "nochord", "labels": ["fig:lcol-thomassen-no-chord"], "sha256": "feedfcfa453c5e822aa21e68cac60f75df41523e827a9a3c3d57eed5364cceb3", "alt": "Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. (a) The outer cycle is thick; v(k) is joined to v1, to three inner dots u1, u2, u3 and to v(k-1), and these edges are drawn thick. (b) v(k) and its edges are grey, and the new outer cycle v1, v2, v3, v4, v(k-1), u3, u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle."}</metadata>
+<metadata id="m3-figure">{"name": "d3-lcol-thomassen-no-chord", "source": "figs/D3/d3-lcol-thomassen-no-chord.py", "function": "nochord", "labels": ["fig:lcol-thomassen-no-chord"], "sha256": "a32f073cf64b46b2ef7a9ea3655c6cfd5e35988320df9d63da91ce2a9736f2a5", "alt": "Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. (a) The outer cycle is thick; v(k) is joined to v1, to three inner dots u1, u2, u3 and to v(k-1), and these edges are drawn thick. (b) v(k) and its edges are grey, and the new outer cycle v1, v2, v3, v4, v(k-1), u3, u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,25 +194,25 @@
 <use xlink:href="#glyph-1-4" x="7.417" y="62.947"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="51.487" y="93.04"/>
+<use xlink:href="#glyph-0-1" x="33.664" y="85.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="55.559" y="94.915"/>
+<use xlink:href="#glyph-1-0" x="37.736" y="87.389"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="62.469" y="61.095"/>
+<use xlink:href="#glyph-0-1" x="61.227" y="53.569"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="66.541" y="62.971"/>
+<use xlink:href="#glyph-1-1" x="65.299" y="55.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="51.487" y="29.102"/>
+<use xlink:href="#glyph-0-1" x="33.664" y="36.652"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="55.559" y="30.978"/>
+<use xlink:href="#glyph-1-2" x="37.736" y="38.528"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="95.752" y="62.008"/>
+<use xlink:href="#glyph-0-2" x="94.538" y="55.349"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="28.227" y="134.408"/>
@@ -319,25 +319,25 @@
 <use xlink:href="#glyph-1-0" x="187.439" y="9.269"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="203.505" y="93.04"/>
+<use xlink:href="#glyph-0-1" x="185.682" y="85.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="207.577" y="94.915"/>
+<use xlink:href="#glyph-1-0" x="189.754" y="87.389"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="214.487" y="61.095"/>
+<use xlink:href="#glyph-0-1" x="213.273" y="53.569"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="218.558" y="62.971"/>
+<use xlink:href="#glyph-1-1" x="217.345" y="55.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="203.505" y="29.102"/>
+<use xlink:href="#glyph-0-1" x="185.682" y="36.652"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="207.577" y="30.978"/>
+<use xlink:href="#glyph-1-2" x="189.754" y="38.528"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="247.798" y="62.008"/>
+<use xlink:href="#glyph-0-2" x="246.556" y="55.349"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="177.537" y="134.408"/>

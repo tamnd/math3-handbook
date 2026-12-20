@@ -44,7 +44,7 @@ def theta(a, b):
     for u, v in K24:
         edge(a, P24[u], P24[v])
     for v, p in P24.items():
-        dot(a, p, label=lst(L24[v]), pos={"x": "left", "y": "right"}.get(v, "above"))
+        dot(a, p, label=lst(L24[v]), pos={"x": "left", "y": "right", MID[-1]: "below"}.get(v, "above"))
     for u, v in TH:
         edge(b, PTH[u], PTH[v])
     for v, p in PTH.items():

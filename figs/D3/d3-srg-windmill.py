@@ -44,7 +44,7 @@ def windmill(a, b):
         on = (u, v) in path
         edge(a, place(u), place(v), color="series1" if on else "ink",
              width=style.CURVE * 1.5 if on else style.VECTOR)
-    names = {0: ("w", "below"), X: ("x", "right"), Y: ("y", "left")}
+    names = {0: ("w", "left"), X: ("x", "right"), Y: ("y", "left")}
     for v in range(2 * M + 1):
         if v in names:
             a.point(place(v), names[v][0], pos=names[v][1], color="series1", lcolor="ink", r=2.6)

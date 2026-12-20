@@ -5569,3 +5569,16 @@ symbols:
     meaning: the face space of a simplicial complex K
     concept: finite-topological-space
     volume: G5
+  # N7 Functional Analysis, Chapter 2
+  - latex: 'H_0^1'
+    meaning: the space of the absolutely continuous functions f on [0, 1] with f' in L^2 and f(0) = f(1) = 0, with the inner product of the derivatives
+    concept: hilbert-space
+    volume: N7
+  - latex: 'P_M'
+    meaning: the orthogonal projection of a Hilbert space on a closed subspace M
+    concept: orthogonal-projection
+    volume: N7
+  - latex: '\psi_{j,k}'
+    meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
+    concept: complete-orthonormal-system
+    volume: N7

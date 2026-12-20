@@ -37,5 +37,5 @@ def carowei(c):
     for u, v in EDGES:
         edge(c, POS[u], POS[v])
     for v, p in POS.items():
-        lp = "above" if p[1] > 0 else "below" if p[1] < 0 else "above left" if v in (0, 3) else "above"
+        lp = "above" if p[1] > 0 else "below" if p[1] < 0 else "above left" if v == 0 else "above"
         dot(c, p, 1 if v in S else None, str(PLACE[v]), pos=lp, hollow=v not in S)

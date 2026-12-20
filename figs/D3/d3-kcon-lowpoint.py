@@ -52,6 +52,9 @@ ALT = ("A tree drawn downwards from a at the top: a, b, c, d, e in a column, the
        "low-point. Dashed curves join c to a, e and f to c, j to g, and l to e.")
 
 
+LPOS = {5: "below right", 4: "above right", 6: "left"}
+
+
 @figure("d3-kcon-lowpoint", size=(WIDE * 0.75, 3.0), alt=ALT)
 def lowpoint(c):
     for u, v in BACK:
@@ -67,5 +70,5 @@ def lowpoint(c):
         c.segment(POS[k[0]], POS[k[1]], color="accent", width=style.CURVE)
     for v in range(12):
         cut = v in RULE
-        c.point(POS[v], fr"{G1_NAMES[v]}\;\, {PRE[v]}, {LOW[v]}", pos="right", hollow=cut, r=3.0 if cut else 2.0,
-                size="footnotesize")
+        c.point(POS[v], fr"{G1_NAMES[v]}\;\, {PRE[v]}, {LOW[v]}", pos=LPOS.get(v, "right"), hollow=cut,
+                r=3.0 if cut else 2.0, size="footnotesize")

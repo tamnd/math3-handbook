@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.48pt" height="117.12pt" viewBox="0 0 330.48 117.12">
 <!-- figure d3-fctr-walecki from figs/D3/d3-fctr-walecki.py, function walecki; fig:fctr-walecki -->
-<metadata id="m3-figure">{"name": "d3-fctr-walecki", "source": "figs/D3/d3-fctr-walecki.py", "function": "walecki", "labels": ["fig:fctr-walecki"], "sha256": "fc3f1f474600d373599f96053645382a1d0ece962815850277ddf7891ef0755b", "alt": "Three copies of a hexagon of dots 0 to 5 with a dot 6 inside, a little right of the center. In each copy one Hamiltonian cycle is thick in its own color: from the dot 6 to a dot i, a zigzag of parallel chords across the hexagon, and back to the dot 6. The other lines are light grey."}</metadata>
+<metadata id="m3-figure">{"name": "d3-fctr-walecki", "source": "figs/D3/d3-fctr-walecki.py", "function": "walecki", "labels": ["fig:fctr-walecki"], "sha256": "186d8be1fe0a4f3fcfd78e07c4bfd3e4c23f6e969e596331018c1cae541af10c", "alt": "Three copies of a hexagon of dots 0 to 5 with a dot 6 inside, a little right of the center. In each copy one Hamiltonian cycle is thick in its own color: from the dot 6 to a dot i, a zigzag of parallel chords across the hexagon, and back to the dot 6. The other lines are light grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,6 +227,6 @@
 <use xlink:href="#glyph-0-5" x="320.244" y="31.783"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="290.383" y="69.182"/>
+<use xlink:href="#glyph-0-6" x="290.383" y="52.378"/>
 </g>
 </svg>

@@ -52,6 +52,10 @@ def hs(c):
         mark = (t, h, j) in {u for e in CROSS for u in e}
         c.point(p, r=2.3 if mark else 1.8, color="series1" if mark else "ink")
         d = ((p[0] - cx) / R * 0.15, (p[1] - cy) / R * 0.15)
+        if t == "Q" and j in (1, 4):
+            d = (d[0] * 0.4, 0.13)
+        elif mark and t == "P":
+            d = (0.16, 0.02)
         c.label((p[0] + d[0], p[1] + d[1]), str(j), pos="center", size="scriptsize")
     for h in range(5):
         c.label((GAP * (h - 2), 1.68), f"P_{h}", pos="center")

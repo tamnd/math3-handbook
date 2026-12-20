@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.74pt" height="136.83pt" viewBox="0 0 255.74 136.83">
 <!-- figure d3-kur-fragments from figs/D3/d3-kur-fragments.py, function fragments; fig:kur-fragments -->
-<metadata id="m3-figure">{"name": "d3-kur-fragments", "source": "figs/D3/d3-kur-fragments.py", "function": "fragments", "labels": ["fig:kur-fragments"], "sha256": "d65961261dc2095bc9a86b13b750c96c5654c50b72e6accf345c5df10c4abaf0", "alt": "Two hexagons. (a) Inside the hexagon, a diagonal B 1 from the top vertex to the bottom vertex, and a small star B 3 in the right half: one vertex joined to three hexagon vertices. Outside, a curve B 2 joins the two neighbours of the top vertex around it. (b) The three long diagonals, slightly bent, cross in pairs at three points."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kur-fragments", "source": "figs/D3/d3-kur-fragments.py", "function": "fragments", "labels": ["fig:kur-fragments"], "sha256": "26029655d44a333e7d73a24db44b9e23876b0d2835472ea91a534f780aa8db4b", "alt": "Two hexagons. (a) Inside the hexagon, a diagonal B 1 from the top vertex to the bottom vertex, and a small star B 3 in the right half: one vertex joined to three hexagon vertices. Outside, a curve B 2 joins the two neighbours of the top vertex around it. (b) The three long diagonals, slightly bent, cross in pairs at three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,10 +103,10 @@
 <use xlink:href="#glyph-1-1" x="23.458" y="11.521"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-1" x="65.73" y="84.072"/>
+<use xlink:href="#glyph-0-1" x="76.334" y="63.791"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-2" x="70.763" y="85.952"/>
+<use xlink:href="#glyph-1-2" x="81.367" y="65.671"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="55.708" y="21.594"/>
