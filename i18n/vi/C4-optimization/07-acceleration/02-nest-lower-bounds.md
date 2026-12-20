@@ -57,7 +57,7 @@ $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i
 7. trả về $A$, $b$, $x^*$ và $f^*$
 :::
 
-Các hàm `Worst` và `WorstMin` trong `examples/C4/accel/` làm theo thuật toán. Phép thử `TestWorst` kiểm tra, với $n = 201$ và $L = 1$, rằng gradient tại $x^*$ bằng không và $f(x^*) = f^*$.
+Các hàm `Worst` và `WorstMin` trong `examples/C4/accel/` làm theo thuật toán. Phép kiểm thử `TestWorst` kiểm tra, với $n = 201$ và $L = 1$, rằng gradient tại $x^*$ bằng không và $f(x^*) = f^*$.
 
 ## Mỗi gradient một tọa độ
 

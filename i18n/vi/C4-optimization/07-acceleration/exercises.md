@@ -47,7 +47,7 @@ Cho $\lambda_1 < \dots < \lambda_k$ là các nghiệm của $c_k$ trong @eq:nest
 :::
 
 ::: exercise exr:nest-heavy-ball-proof {level=3}
-Chứng minh @thm:nest-heavy-ball-quadratic: chứng minh rằng mọi trị riêng của $T$ có môđun $\sqrt\beta$, và suy ra cận với $C_\varepsilon$ từ công thức Gelfand. Sau đó chứng minh rằng không thể bỏ $\varepsilon$ khi $L$ là một trị riêng của $A$: tìm thành phần sai số ứng với $\lambda = L$ dưới dạng hiển.
+Chứng minh @thm:nest-heavy-ball-quadratic: chứng minh rằng mọi trị riêng của $T$ có môđun $\sqrt\beta$, và suy ra cận với $C_\varepsilon$ từ công thức Gelfand. Sau đó chứng minh rằng không thể bỏ $\varepsilon$ khi $L$ là một trị riêng của $A$: tìm thành phần sai số ứng với $\lambda = L$ dưới dạng tường minh.
 :::
 
 ::: exercise exr:nest-lower-convex-proof {level=3}
