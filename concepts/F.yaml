@@ -5431,3 +5431,53 @@
     vi: [phương pháp tổn thương hữu hạn]
   home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
   prerequisites: [priority-method]
+- id: kolmogorov-complexity
+  term:
+    en: Kolmogorov complexity
+    vi: độ phức tạp Kolmogorov
+  forms:
+    en: [plain complexity, descriptional complexity]
+    vi: [độ phức tạp mô tả]
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [universal-turing-machine, computable-function]
+- id: invariance-theorem
+  term:
+    en: invariance theorem
+    vi: định lý bất biến
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [kolmogorov-complexity]
+- id: incompressible-string
+  term:
+    en: incompressible string
+    vi: chuỗi không nén được
+  forms:
+    en: [incompressible strings, incompressible, c-incompressible]
+    vi: [không nén được]
+  home: F5/12-kolmogorov-complexity/02-kolm-incompressible
+  prerequisites: [kolmogorov-complexity]
+- id: prefix-free-machine
+  term:
+    en: prefix-free machine
+    vi: máy không tiền tố
+  forms:
+    en: [prefix-free machines, self-delimiting machine]
+    vi: [các máy không tiền tố]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-code, kolmogorov-complexity]
+- id: prefix-free-complexity
+  term:
+    en: prefix-free complexity
+    vi: độ phức tạp không tiền tố
+  forms:
+    en: [prefix complexity, self-delimiting complexity]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, invariance-theorem]
+- id: chaitin-omega
+  term:
+    en: Chaitin's $\Omega$
+    vi: số $\Omega$ của Chaitin
+  forms:
+    en: [halting probability, Chaitin's constant]
+    vi: [xác suất dừng]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]

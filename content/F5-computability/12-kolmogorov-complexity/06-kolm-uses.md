@@ -31,7 +31,7 @@ steps.
 ::: proof
 For a string $x$ of length $n$ let $w_x = x \, 0^{2n} \, x^R$, where $x^R$ is $x$ reversed, and let $S_b(x)$ be the crossing sequence of $M$ on $w_x$ at $b$. If $n \le b \le 3n$ and $y \ne x$, then $S_b(y) \ne S_b(x)$. Otherwise cut and paste at $b$ gives a run on $x \, 0^{2n} \, y^R$ that ends as one of the two runs ends, with $1$ under the head. But this word is not a palindrome.
 
-So $x$ is the only string of length $n$ with $S_b(x) = S$, for $S = S_b(x)$. A machine $M_1$ that knows $M$ can read $\hat{n}$, $\hat{b}$ and the $k$-bit codes of the states of $S$, run $M$ on $w_y$ for every $y$ of length $n$, and print the $y$ with $S_b(y) = S$. With $c_1$ the constant of @thm:kolm-invariance for $M_1$,
+So $x$ is the only string of length $n$ with $S_b(x) = S$, for $S = S_b(x)$. A machine $M_1$ that knows $M$ can read $\hat{n}$, $\hat{b}$ and the $k$-bit codes of the states of $S$. It runs $M$ on $w_y$ for every $y$ of length $n$ and prints the $y$ with $S_b(y) = S$. With $c_1$ the constant of @thm:kolm-invariance for $M_1$,
 $$ C(x) \le 2 \log_2(n + 1) + 2 \log_2(3n + 1) + 2 + k |S_b(x)| + c_1 . $$
 Now take $x$ incompressible, and $b$ in $n, \dots, 3n$ with $S_b(x)$ shortest. The run on $w_x$ crosses each of these $2n + 1$ boundaries at least $|S_b(x)|$ times. With $C(x) \ge n$ and $c = c_1 + 2$ this gives the bound.
 :::

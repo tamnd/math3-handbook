@@ -2,6 +2,7 @@ package kolm
 
 import (
 	"math/big"
+	"os"
 	"strings"
 	"testing"
 
@@ -64,6 +65,10 @@ func TestUpper(t *testing.T) {
 	const prog = "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() { fmt.Print(strings.Repeat(\"01\", 4096)) }\n"
 	if len(prog) != 98 {
 		t.Errorf("Go program has %d bytes", len(prog))
+	}
+	src, err := os.ReadFile("pattern/main.go")
+	if err != nil || string(src) != "// region program\n"+prog+"\n// endregion\n" {
+		t.Error("pattern/main.go is not the program of the solution")
 	}
 }
 

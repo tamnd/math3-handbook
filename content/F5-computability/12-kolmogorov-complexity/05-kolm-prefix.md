@@ -65,7 +65,7 @@ By the s-m-n theorem (@thm:halt-smn) there is a total computable $g$ such that $
 $\Omega$ itself is out of reach, but a small prefix-free machine shows the approximations. Let $H$ be the machine with $H(\hat{e}) = \mathrm{str}(\varphi_e(0))$, which halts on no other program. Its domain is the prefix-free set of the codes $\hat{e}$ with $\varphi_e(0) \downarrow$, which is undecidable by @thm:rice-rice. Each code $\hat{e}$ has weight $2^{-(2 |\mathrm{str}(e)| + 1)}$. In Go, `RunH` is $H$ and `OmegaStages` computes the sums below.
 
 ::: algorithm alg:kolm-omega (Lower approximations of $\Omega_H$)
-Input: a number of stages $S$.
+Input: the last stage $S$.
 
 1. For each $e < S$, run $P_e$ on input $0$ for $S$ steps. If it halts after $t$ steps, $\hat{e}$ enters at stage $\max(e + 1, t)$.
 2. For $s = 0, \dots, S$, let $\Omega_{H, s}$ be the exact sum of $2^{-(2 |\mathrm{str}(e)| + 1)}$ over the $e$ that have entered by stage $s$.

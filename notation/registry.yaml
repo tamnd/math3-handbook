@@ -264,6 +264,8 @@ symbols:
         scope: F6/02-functors
       - meaning: the points of the curve C with coordinates in the field L
         scope: T4
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the Kolmogorov complexity C(x) of a binary string x, the length of a shortest program of U for x
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -373,6 +375,8 @@ symbols:
         meaning: the cone C_A of the points r xi with 0 < r < 1 and xi in a set A of the unit sphere
       - scope: T4/05-two-descent
         meaning: the 2-covering C_{d_1,d_2} of an elliptic curve, an intersection of two quadrics in projective 3-space
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the complexity C_M(x) for a machine M, or the stage-s approximation C_s(x) from above
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1616,6 +1620,8 @@ symbols:
     local:
       - meaning: the term (λx. x x)(λx. x x), which reduces only to itself
         scope: F5/05-lambda-calculus
+      - scope: F5/12-kolmogorov-complexity
+        meaning: Chaitin's Omega, the halting probability of the universal prefix-free machine V
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -1760,6 +1766,8 @@ symbols:
     local:
       - scope: F5/06-halting-problem
         meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the complexity K_M(x) for a prefix-free machine M
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3986,6 +3994,8 @@ symbols:
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
         meaning: the Kreiss constant K(A), the supremum of (|z| - 1) ||(zI - A)^(-1)|| over |z| > 1
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the prefix-free complexity K(x) of a binary string x
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -4270,6 +4280,8 @@ symbols:
     local:
       - scope: G4/12-lie-groups
         meaning: the left translation h \mapsto gh of a Lie group, as L_g
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the bound L_T of Chaitin's theorem for a theory T
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -4312,6 +4324,8 @@ symbols:
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the Sigma_1 formula kappa(u, v) that defines the pairs (n, L) with C(str(n)) <= L
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5771,6 +5785,20 @@ symbols:
     volume: F5
   - latex: '\varphi^\tau_e'
     meaning: the run of oracle program e with the answers of a finite string tau
+    volume: F5
+  # F5 Computability, Chapter 12
+  - latex: '\mathrm{str}(.)'
+    meaning: the binary string with the number n, the binary digits of n + 1 without the leading 1
+    volume: F5
+  - latex: '\mathrm{num}(.)'
+    meaning: the number of a binary string x, the inverse of str
+    volume: F5
+  - latex: '\hat{.}'
+    meaning: the self-delimiting code 1^{|s|} 0 s of a binary string s, as \hat{s}
+    volume: F5
+  - latex: '\Omega_{.}'
+    meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
+    concept: chaitin-omega
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'

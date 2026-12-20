@@ -51,12 +51,12 @@ There are $2^k$ strings of length $k$, so $1 + 2 + \dots + 2^{n - 1} = 2^n - 1$ 
 :::
 
 ::: solution exr:kolm-go-program
-```go
+```go file=examples/F5/kolm/pattern/main.go region=program
 package main
 
 import (
-	"fmt"
-	"strings"
+    "fmt"
+    "strings"
 )
 
 func main() { fmt.Print(strings.Repeat("01", 4096)) }
