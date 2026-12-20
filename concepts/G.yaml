@@ -5354,19 +5354,19 @@
 - id: cw-complex
   term:
     en: CW complex
-    vi: CW phức
+    vi: phức CW
   forms:
     en: [CW complexes, CW structure]
-    vi: [các CW phức]
+    vi: [các phức CW]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cell-attachment, final-topology, hausdorff-space]
 - id: cw-skeleton
   term:
     en: n-skeleton of a CW complex
-    vi: khung n chiều của CW phức
+    vi: khung n chiều của phức CW
   forms:
     en: [$n$-skeleton, n-skeleton, $n$-skeleta, n-skeleta]
-    vi: [khung n chiều]
+    vi: [khung n chiều, khung $n$ chiều]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cw-complex]
 - id: characteristic-map
@@ -5390,7 +5390,7 @@
 - id: cw-subcomplex
   term:
     en: subcomplex of a CW complex
-    vi: phức con của CW phức
+    vi: phức con của phức CW
   forms:
     en: [subcomplex, subcomplexes]
     vi: [phức con]
