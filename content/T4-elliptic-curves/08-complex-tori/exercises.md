@@ -78,6 +78,5 @@ Eisenstein built elliptic functions from the sums $E_k(z) = \sum_{\omega \in \La
 
 1. The torus makes the group law plain, yet the book proves it with chords. What does each proof give that the other does not?
 2. Over $\mathbb{R}$ the group $E(\mathbb{R})[n]$ has at most $2n$ points. What does this say about $E(\mathbb{Q})$, and what does it leave open?
-3. The AGM gives 20 digits of $\Omega_E$ in five steps. Where in the book does a number computed to many digits serve as evidence?
-4. Teach it: explain to a classmate, with @fig:ctor-real, why a cubic with $\Delta < 0$ has one real piece. Use no formulas beyond the lattice.
-5. Project: use `Log` to compute $z(P)$ for $P = (3, 5)$ on $y^2 = x^3 - 2$, and plot $nz(P)$ modulo $\omega_1$ on a circle for $n \leq 50$. Describe how the points fill the circle.
+3. Teach it: explain to a classmate, with @fig:ctor-real, why a cubic with $\Delta < 0$ has one real piece. Use no formulas beyond the lattice.
+4. Project: use `Log` to compute $z(P)$ for $P = (3, 5)$ on $y^2 = x^3 - 2$, and plot $nz(P)$ modulo $\omega_1$ on a circle for $n \leq 50$. Describe how the points fill the circle.

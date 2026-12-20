@@ -56,6 +56,8 @@ func (c Curve) Periods() (w1, w2 complex128, err error) {
 	return complex(p, 0), complex(p/2, math.Pi/m2), nil
 }
 
+// endregion
+
 // RealPeriod returns the real period: w1 times the number of components
 // of E(R), which is 2 when disc > 0 and 1 when disc < 0.
 func (c Curve) RealPeriod() (float64, error) {
@@ -68,8 +70,6 @@ func (c Curve) RealPeriod() (float64, error) {
 	}
 	return real(w1), nil
 }
-
-// endregion
 
 // bigAGM is the arithmetic-geometric mean of a, b > 0 at precision prec.
 func bigAGM(a, b *big.Float, prec uint) *big.Float {
