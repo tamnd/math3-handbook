@@ -47,7 +47,7 @@ $$ u_{k+1} + V(2 u_k u_{k+1} - u_k^2) = g . $$
 On a grid, the trapezoid rule turns it into one pass from left to right. The equation at $x_i$ contains only the values at $x_0, \dots, x_i$. So each grid step solves one linear equation in one unknown, with the coefficient $1 + h \, a(x_i)$, which is not $0$ when $h \lVert a \rVert_\infty < 1$.
 
 ::: algorithm alg:omap-newton (Newton's method for the Volterra equation)
-1. given $g$, a number $m$ of grid steps and a number of Newton steps
+1. given $g$, the number $m$ of grid steps and the number of Newton steps
 2. let $h = 1/m$, $x_i = i h$ and $u_0 = 0$
 3. for each Newton step, let $a = u_k$, and compute $v = u_{k+1}$ at the grid points:
 4. | let $v(x_0) = g(0)$
@@ -60,18 +60,18 @@ h := 1 / float64(m)
 a := make([]float64, m+1) // u_0 = 0
 iterates := [][]float64{a}
 for k := 0; k < steps; k++ {
-	u := make([]float64, m+1)
-	u[0] = g(0)
-	sum := 0.0 // the trapezoid sum of 2 a u - a^2 up to the last point
-	for i := 1; i <= m; i++ {
-		f0 := 2*a[i-1]*u[i-1] - a[i-1]*a[i-1]
-		sum += h / 2 * f0
-		// u_i + sum + (h/2)(2 a_i u_i - a_i^2) = g(x_i)
-		u[i] = (g(float64(i)*h) - sum + h/2*a[i]*a[i]) / (1 + h*a[i])
-		sum += h / 2 * (2*a[i]*u[i] - a[i]*a[i])
-	}
-	iterates = append(iterates, u)
-	a = u
+    u := make([]float64, m+1)
+    u[0] = g(0)
+    sum := 0.0 // the trapezoid sum of 2 a u - a^2 up to the last point
+    for i := 1; i <= m; i++ {
+        f0 := 2*a[i-1]*u[i-1] - a[i-1]*a[i-1]
+        sum += h / 2 * f0
+        // u_i + sum + (h/2)(2 a_i u_i - a_i^2) = g(x_i)
+        u[i] = (g(float64(i)*h) - sum + h/2*a[i]*a[i]) / (1 + h*a[i])
+        sum += h / 2 * (2*a[i]*u[i] - a[i]*a[i])
+    }
+    iterates = append(iterates, u)
+    a = u
 }
 return iterates
 ```

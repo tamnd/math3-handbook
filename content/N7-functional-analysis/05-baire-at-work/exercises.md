@@ -98,6 +98,6 @@ Banach and Steinhaus called this the condensation of singularities.
 ::: exercise exr:omap-polya-1933 {level=4 source=polya1933}
 Pólya proved @prop:omap-quadrature in 1933, together with these two facts.
 
-1. The Gauss rule with $n$ nodes on $[0, 1]$ has as nodes the zeros $x_1, \dots, x_n$ of a polynomial of degree $n$ orthogonal to all polynomials of lower degree, and the weights $w_j = \int_0^1 \ell_j$ with the Lagrange polynomials $\ell_j$. It is exact for the polynomials of degree less than $2n$. Show that $w_j = \int_0^1 \ell_j^2 > 0$, and deduce that the Gauss rules converge for each $f \in C[0, 1]$.
+1. The nodes of the Gauss rule with $n$ nodes on $[0, 1]$ are the zeros $x_1, \dots, x_n$ of a polynomial of degree $n$ orthogonal to all polynomials of lower degree. Its weights are $w_j = \int_0^1 \ell_j$ with the Lagrange polynomials $\ell_j$. It is exact for the polynomials of degree less than $2n$. Show that $w_j = \int_0^1 \ell_j^2 > 0$, and deduce that the Gauss rules converge for each $f \in C[0, 1]$.
 2. Let the rules $Q_n$ have positive weights and converge for each $f \in C[0, 1]$. Show that $Q_n f \to \int_0^1 f$ for each Riemann integrable $f$. For $\varepsilon > 0$, find continuous $g \le f \le h$ with $\int_0^1 (h - g) < \varepsilon$.
 :::

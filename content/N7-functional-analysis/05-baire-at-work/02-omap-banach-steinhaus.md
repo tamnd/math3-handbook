@@ -43,23 +43,23 @@ Let $C_{2\pi}$ be the Banach space of the continuous functions $f$ on $[-\pi, \p
 ```go file=examples/N7/baire/baire.go region=lebesgue
 total := 0.0
 for j := 0; j <= n; j++ {
-	a := 2 * math.Pi * float64(j) / float64(2*n+1)
-	b := math.Min(2*math.Pi*float64(j+1)/float64(2*n+1), math.Pi)
-	h := (b - a) / float64(m)
-	s := math.Abs(dirichlet(n, a)) + math.Abs(dirichlet(n, b))
-	for i := 1; i < m; i++ {
-		c := 2.0
-		if i%2 == 1 {
-			c = 4
-		}
-		s += c * math.Abs(dirichlet(n, a+float64(i)*h))
-	}
-	total += s * h / 3
+    a := 2 * math.Pi * float64(j) / float64(2*n+1)
+    b := math.Min(2*math.Pi*float64(j+1)/float64(2*n+1), math.Pi)
+    h := (b - a) / float64(m)
+    s := math.Abs(dirichlet(n, a)) + math.Abs(dirichlet(n, b))
+    for i := 1; i < m; i++ {
+        c := 2.0
+        if i%2 == 1 {
+            c = 4
+        }
+        s += c * math.Abs(dirichlet(n, a+float64(i)*h))
+    }
+    total += s * h / 3
 }
 return total / math.Pi
 ```
 
-It gives $L_{10} = 2.2234$, $L_{100} = 3.1388$ and $L_{1000} = 4.0702$. The constants grow like $\frac{4}{\pi^2} \log n$, very slowly, but they grow without bound.
+It gives $L_{10} = 2.2234$, $L_{100} = 3.1388$ and $L_{1000} = 4.0702$. The constants grow like $\frac{4}{\pi^2} \log n$. They grow slowly, but without bound.
 
 Averages of the partial sums behave better. By @eq:baire-dirichlet-kernel and a translation, $S_k f(x) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(x - t) D_k(t) \, dt$. The Fejér means $\sigma_n f = (S_0 f + \dots + S_n f)/(n + 1)$ have the same form with the kernel $K_n = (D_0 + \dots + D_n)/(n + 1)$. The identity $2 \sin \frac{t}{2} \sin (k + \frac12) t = \cos k t - \cos (k + 1) t$ makes the sum telescope, and
 $$ K_n(t) = \frac{1}{n + 1} \, \frac{\sin^2 \big( (n + 1) t / 2 \big)}{\sin^2 (t/2)} \ge 0 . $$
@@ -95,30 +95,30 @@ If the weights are positive and $Q_n 1 = 1$, then $\sum_j |w_{n, j}| = Q_n 1 = 1
 ```go file=examples/N7/baire/baire.go region=weights
 w := make([]*big.Rat, n+1)
 for j := 0; j <= n; j++ {
-	// the coefficients of the Lagrange polynomial, lowest degree first
-	p := []*big.Rat{big.NewRat(1, 1)}
-	for i := 0; i <= n; i++ {
-		if i == j {
-			continue
-		}
-		// multiply by (x - i/n) / (j/n - i/n) = (n x - i) / (j - i)
-		q := make([]*big.Rat, len(p)+1)
-		for k := range q {
-			q[k] = new(big.Rat)
-		}
-		d := big.NewRat(1, int64(j-i))
-		for k, c := range p {
-			t := new(big.Rat).Mul(c, d)
-			q[k+1].Add(q[k+1], new(big.Rat).Mul(t, big.NewRat(int64(n), 1)))
-			q[k].Sub(q[k], new(big.Rat).Mul(t, big.NewRat(int64(i), 1)))
-		}
-		p = q
-	}
-	// integrate over [0, 1]: x^k gives 1/(k + 1)
-	w[j] = new(big.Rat)
-	for k, c := range p {
-		w[j].Add(w[j], new(big.Rat).Mul(c, big.NewRat(1, int64(k+1))))
-	}
+    // the coefficients of the Lagrange polynomial, lowest degree first
+    p := []*big.Rat{big.NewRat(1, 1)}
+    for i := 0; i <= n; i++ {
+        if i == j {
+            continue
+        }
+        // multiply by (x - i/n) / (j/n - i/n) = (n x - i) / (j - i)
+        q := make([]*big.Rat, len(p)+1)
+        for k := range q {
+            q[k] = new(big.Rat)
+        }
+        d := big.NewRat(1, int64(j-i))
+        for k, c := range p {
+            t := new(big.Rat).Mul(c, d)
+            q[k+1].Add(q[k+1], new(big.Rat).Mul(t, big.NewRat(int64(n), 1)))
+            q[k].Sub(q[k], new(big.Rat).Mul(t, big.NewRat(int64(i), 1)))
+        }
+        p = q
+    }
+    // integrate over [0, 1]: x^k gives 1/(k + 1)
+    w[j] = new(big.Rat)
+    for k, c := range p {
+        w[j].Add(w[j], new(big.Rat).Mul(c, big.NewRat(1, int64(k+1))))
+    }
 }
 return w
 ```

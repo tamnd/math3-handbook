@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N3 you need the theorem of Baire (@thm:baire-category, @cor:baire-category) and the uniform boundedness principle (@thm:baire-uniform-boundedness), Weierstrass's theorem (@thm:sw-weierstrass), and the inverse function theorem and Newton's method in Banach spaces (@thm:bder-inverse-function, @thm:bder-newton). From Chapter 1 you need quotients and complemented subspaces (@def:bsp-quotient-norm, @def:bsp-complemented). From Chapter 2 you need orthogonal projections (@prop:hilb-projection-operator). From Chapter 3 you need the dual space and the Volterra operator (@def:bop-dual, @def:bop-volterra), and from Chapter 4 the bidual (@def:hahn-bidual).
+From N3 you need the theorem of Baire (@thm:baire-category, @cor:baire-category) and the uniform boundedness principle (@thm:baire-uniform-boundedness). You also need Weierstrass's theorem (@thm:sw-weierstrass), and the inverse function theorem and Newton's method in Banach spaces (@thm:bder-inverse-function, @thm:bder-newton). From Chapter 1 you need quotients and complemented subspaces (@def:bsp-quotient-norm, @def:bsp-complemented). From Chapter 2 you need orthogonal projections (@prop:hilb-projection-operator). From Chapter 3 you need the dual space and the Volterra operator (@def:bop-dual, @def:bop-volterra), and from Chapter 4 the bidual (@def:hahn-bidual).
 
 The scalars are real. All operators are linear, and an operator on a normed space is bounded unless the text gives it a domain.
