@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.73pt" height="184.11pt" viewBox="0 0 183.73 184.11">
 <!-- figure g1-fil-compact from figs/G1/g1-fil-compact.py, function compact; fig:fil-compact -->
-<metadata id="m3-figure">{"name": "g1-fil-compact", "source": "figs/G1/g1-fil-compact.py", "function": "compact", "labels": ["fig:fil-compact"], "sha256": "a81dcfb943dc5a4ae87c6a181fd1e96fece4c30fbf590a4117bf6fe8cef2978f", "alt": "A unit square with four nested smaller squares, each a quarter of the one before, tinted darker as they shrink: sides one half, one quarter, one eighth and one sixteenth. Dashed lines cut each chosen square into four. All the squares hold a point x a little right of the middle and below it."}</metadata>
+<metadata id="m3-figure">{"name": "g1-fil-compact", "source": "figs/G1/g1-fil-compact.py", "function": "compact", "labels": ["fig:fil-compact"], "sha256": "4cf22d33a41240d70fe33c8400230e9aa864728f263089d7d5bfdbdbc70ef808", "alt": "A unit square with four nested smaller squares, each a quarter of the one before, tinted darker as they shrink: sides one half, one quarter, one eighth and one sixteenth. Dashed lines cut each chosen square into four. All the squares hold a point x a little right of the middle and below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,7 +30,7 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 33.31 -174.11 L 195.68 -174.11 L 195.68 -11.71 L 33.31 -11.71 Z M 33.31 -174.11 " transform="matrix(0.995, 0, 0, -0.995, -22.196, -0.883)"/>
 <path fill="#1f2328" d="M 109.07 115.82 C 109.07 115.17 108.54 114.63 107.88 114.63 C 107.23 114.63 106.69 115.17 106.69 115.82 C 106.69 116.48 107.23 117.01 107.88 117.01 C 108.54 117.01 109.07 116.48 109.07 115.82 Z M 109.07 115.82 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="110.979" y="112.658"/>
+<use xlink:href="#glyph-0-0" x="106.005" y="120.556"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="4.628" y="179.687"/>

@@ -17,6 +17,10 @@ assert RES == [1, 3, 4, 9, 10, 12]
 assert all(sum(1 for x in SQ if SQ[x] == r) == 2 for r in RES)
 
 
+# Inner labels 3 and 9 sit on the chord between outer 3 and inner 9, so they move a little along the circle.
+NUDGE = {3: (-0.4, 0.43), 9: (0.4, 0.36)}
+
+
 def at(a, r):
     t = math.radians(90 - 360 * (a - 1) / (P - 1))
     return (r * math.cos(t), r * math.sin(t))
@@ -42,4 +46,6 @@ def clock(c):
             c.point(at(a, r), color="series2", r=1.8)
         else:
             c.point(at(a, r), color="muted", hollow=True, r=1.6)
-        c.label(at(a, r - 0.14), str(a), pos="center", size="scriptsize", color="series2" if a in RES else "muted")
+        da, rl = NUDGE.get(a, (0, r - 0.14))
+        c.label(at(a + da, rl), str(a), pos="center", size="scriptsize", color="series2" if a in RES else "muted",
+                halo=True)

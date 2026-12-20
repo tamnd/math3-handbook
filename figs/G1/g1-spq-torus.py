@@ -50,5 +50,5 @@ def torus_steps(a, b):
     tube = [F(0, v) + (F(0, v) - inside(F(0, v))) * 0.03 for v in us]
     surface(b, F, 0, 2 * math.pi, 0, 2 * math.pi, 48, 24, inside=inside,
             curves=[(ring, {"color": "accent", "width": 1.4}), (tube, {"color": "ink", "width": 1.4})])
-    b.label(F(math.radians(-62), math.pi / 2), "a", pos="above", color="accent", size="footnotesize", gap=4)
-    b.label(F(0, 0), "b", pos="right", size="footnotesize", gap=4)
+    b.label(F(math.radians(118), math.pi / 2), "a", pos="above", color="accent", size="footnotesize", gap=4)
+    b.label(F(0, 0), "b", pos="right", size="footnotesize", gap=9)

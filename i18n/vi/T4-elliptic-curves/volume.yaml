@@ -12,7 +12,7 @@ chapters:
   - 03-torsion
   - 04-mordell
   - 05-two-descent
-  - 06-finite-fields
+  - 06-curves-finite-fields
   - 07-cryptography
   - 08-complex-tori
   - 09-isogenies
@@ -20,6 +20,6 @@ chapters:
   - 11-congruent-numbers
   - 12-bsd-modularity
 source: content/T4-elliptic-curves/volume.yaml
-source_hash: "1199143d"
+source_hash: "98cfd1da"
 translator: agent
 reviewed_by: ""

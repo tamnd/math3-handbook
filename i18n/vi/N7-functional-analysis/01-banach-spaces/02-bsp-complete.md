@@ -1,7 +1,7 @@
 ---
 title: Tính đầy đủ
 source: content/N7-functional-analysis/01-banach-spaces/02-bsp-complete.md
-source_hash: "e33d7e09"
+source_hash: "6d7a8158"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,8 +47,14 @@ Chứng minh bắt đầu từ bổ sung đầy đủ mêtric của @thm:cmpl-co
 
 Nếu $X$ là một không gian con trù mật của một không gian Banach $Y$, thì $Y$ cùng với phép bao hàm là một bổ sung đầy đủ của $X$. Chẳng hạn, các đa thức $P$ với chuẩn sup trên $[0, 1]$ không đầy đủ (@exr:nsp-polynomials-incomplete). Theo định lý xấp xỉ Weierstrass (@thm:weierstrass-approximation), $P$ trù mật trong không gian Banach $C[0, 1]$, nên bổ sung đầy đủ của $P$ là $C[0, 1]$. Tương tự, bổ sung đầy đủ của $C[0, 1]$ với chuẩn $\lVert \cdot \rVert_1$ là $L^1[0, 1]$ (@prop:cmpl-l1-incomplete). Thật vậy, hãy mở rộng $f \in L^1[0, 1]$ bằng $0$ lên $\mathbb{R}$, lấy một hàm liên tục $g$ có giá compact gần nó trong $L^1(\mathbb{R})$ (@thm:lsp-dense), và thu hẹp $g$ lên $[0, 1]$.
 
+::: example ex:bsp-c00-completion (Bổ sung đầy đủ của $c_{00}$ trong $\ell^1$)
+Xét không gian $c_{00}$ các dãy hữu hạn với chuẩn $\lVert \cdot \rVert_1$. Cho $x^{(n)} = (1, \frac14, \frac19, \ldots, \frac1{n^2}, 0, 0, \ldots)$. Với $m > n$,
+$$ \lVert x^{(m)} - x^{(n)} \rVert_1 = \sum_{k = n + 1}^{m} \frac1{k^2} < \sum_{k = n + 1}^{\infty} \frac1{k (k - 1)} = \frac1n , $$
+nên $(x^{(n)})$ là một dãy Cauchy. Trong $\ell^1$ nó hội tụ tới $x = (1/k^2)_k$, với $\lVert x - x^{(n)} \rVert_1 < 1/n$. Mọi số hạng của $x$ đều khác không, nên $x \notin c_{00}$, và dãy không có giới hạn trong $c_{00}$. Mỗi $y \in \ell^1$ là giới hạn của các phần cắt cụt của nó, vì $\sum_{k > n} |y_k| \to 0$. Vậy $c_{00}$ trù mật trong không gian Banach $\ell^1$, và bổ sung đầy đủ của nó là $\ell^1$.
+:::
+
 ::: check chk:bsp-complete
 1. Cho $u_k(x) = x^k / k!$ trên $[0, 1]$. Hãy chứng minh rằng $\sum u_k$ hội tụ tuyệt đối trong $C[0, 1]$, và cho một chặn của $\lVert e^x - s_n \rVert_\infty$.
-2. Không gian $c_{00}$ với chuẩn $\lVert \cdot \rVert_1$ có đầy đủ không? Bổ sung đầy đủ của nó là gì?
+2. Không gian $c_{00}$ với chuẩn $\lVert \cdot \rVert_2$ có đầy đủ không? Bổ sung đầy đủ của nó là gì?
 3. Trong chứng minh của @thm:bsp-ellp-complete, vì sao ta cho $L \to \infty$ trước $K \to \infty$?
 :::

@@ -1,0 +1,10 @@
+key: hilbertbernays1939
+type: book
+authors: [David Hilbert, Paul Bernays]
+last_names: [Hilbert, Bernays]
+title: Grundlagen der Mathematik II
+publisher: Springer
+series: Die Grundlehren der mathematischen Wissenschaften
+year: 1939
+open: false
+note: The second volume of the foundations of mathematics. It gives the first full proof of Gödel's second incompleteness theorem, from conditions on the provability predicate.

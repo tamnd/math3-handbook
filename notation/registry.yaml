@@ -558,6 +558,8 @@ symbols:
         meaning: the curvature of a curve at the parameter s
       - scope: C1/09-eigenvalue-computation
         meaning: the condition number of a simple eigenvalue lambda, the ratio of the lengths of its eigenvectors to the size of their product
+      - scope: F5/09-incompleteness-theorems
+        meaning: the Sigma_1 formula that defines the halting set K
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -741,6 +743,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: T4/06-curves-finite-fields
+        meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
       - scope: C3/03-lu-cholesky
@@ -1171,6 +1175,8 @@ symbols:
     local:
       - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
         scope: F1/10-cardinality
+      - meaning: the formula that says some v has v + x = y, as x \preceq y
+        scope: F5/09-incompleteness-theorems
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -2712,6 +2718,8 @@ symbols:
         meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
       - scope: C4/04-lagrange-duality
         meaning: the normalizing sum of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
+      - scope: T4/06-curves-finite-fields
+        meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -5283,6 +5291,47 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
+  # F5 Computability, Chapters 7 and 8
+  - latex: '\mathrm{Tot}'
+    meaning: the indices of total functions, the e with phi_e total
+    concept: index-set
+    volume: F5
+  - latex: '\mathrm{Eq}'
+    meaning: the pairs of indices of the same function
+    concept: index-set
+    volume: F5
+  - latex: 'E'
+    meaning: the indices of the empty function, the e with W_e empty
+    concept: index-set
+    volume: F5
+  - latex: '\mathrm{Fin}'
+    meaning: the indices with a finite domain, the e with W_e finite
+    volume: F5
+  - latex: '\mathrm{PCP}'
+    meaning: the instances of Post's correspondence problem that have a match
+    concept: post-correspondence-problem
+    volume: F5
+  - latex: 'D_{M, w}'
+    meaning: the correspondence instance built from a machine M and an input w, with a match if and only if M halts on w
+    concept: post-correspondence-problem
+    volume: F5
+  # F5 Computability, Chapter 9
+  - latex: '\Sigma_1'
+    meaning: the formulas with a block of existential quantifiers in front of a bounded formula
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\Pi_1'
+    meaning: the formulas with a block of universal quantifiers in front of a bounded formula
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\mathrm{Graph}_{.}'
+    meaning: the Sigma_1 formula of the graph of a register program P, as Graph_P
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\Box .'
+    meaning: the provability formula Prov_T at the numeral of the code of a sentence, as Box phi
+    concept: provability-predicate
+    volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
     meaning: the epigraph of a function f, the set of the points (x, s) with f(x) <= s
@@ -5454,6 +5503,15 @@ symbols:
     volume: T4
   - latex: '\bar{E}'
     meaning: the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny
+    volume: T4
+  # T4 Elliptic Curves, Chapter 6
+  - latex: '\varphi'
+    meaning: the Frobenius endomorphism (x, y) -> (x^q, y^q) of an elliptic curve over F_q
+    concept: frobenius-endomorphism
+    volume: T4
+  - latex: 'a_p'
+    meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
+    concept: trace-of-frobenius
     volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'

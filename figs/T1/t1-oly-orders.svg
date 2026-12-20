@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.88pt" height="158.37pt" viewBox="0 0 278.88 158.37">
 <!-- figure t1-oly-orders from figs/T1/t1-oly-orders.py, function plot; fig:oly-orders -->
-<metadata id="m3-figure">{"name": "t1-oly-orders", "source": "figs/T1/t1-oly-orders.py", "function": "plot", "labels": ["fig:oly-orders"], "sha256": "56736c67379153f21c0c1fdd4d88582ce5e650d077ec6833b5a7209ad025c42c", "alt": "A scatter plot of the order of 2 modulo p against the odd primes p below 200. Many points lie on the line order = p - 1, drawn solid; others lie on the dashed lines (p - 1)/2, (p - 1)/3 and lower. The point for p = 127, with order 7, sits near the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "t1-oly-orders", "source": "figs/T1/t1-oly-orders.py", "function": "plot", "labels": ["fig:oly-orders"], "sha256": "268c3bea47fe0a81a7503fd00c5d8465f19e027ecc06bbbe6193d94cdc64072f", "alt": "A scatter plot of the order of 2 modulo p against the odd primes p below 200. Many points lie on the line order = p - 1, drawn solid; others lie on the dashed lines (p - 1)/2, (p - 1)/3 and lower. The point for p = 127, with order 7, sits near the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,17 +187,17 @@
 <use xlink:href="#glyph-4-0" x="30.781" y="149.5"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-1" x="59.072" y="148.238"/>
-<use xlink:href="#glyph-4-2" x="61.379" y="148.238"/>
+<use xlink:href="#glyph-4-1" x="59.693" y="143.46"/>
+<use xlink:href="#glyph-4-2" x="62" y="143.46"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="108.567" y="145.745"/>
-<use xlink:href="#glyph-4-1" x="110.874" y="145.745"/>
+<use xlink:href="#glyph-4-0" x="109.216" y="140.978"/>
+<use xlink:href="#glyph-4-1" x="111.524" y="140.978"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-2" x="172.208" y="146.987"/>
-<use xlink:href="#glyph-4-3" x="174.515" y="146.987"/>
-<use xlink:href="#glyph-4-0" x="176.822" y="146.987"/>
+<use xlink:href="#glyph-4-2" x="172.857" y="142.22"/>
+<use xlink:href="#glyph-4-3" x="175.164" y="142.22"/>
+<use xlink:href="#glyph-4-0" x="177.471" y="142.22"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-4-4" x="258.887" y="22.253"/>

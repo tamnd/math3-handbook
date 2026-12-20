@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.64pt" height="140.47pt" viewBox="0 0 252.64 140.47">
 <!-- figure g1-cplt-baire-lch from figs/G1/g1-cplt-baire-lch.py, function baire_lch; fig:cplt-baire-lch -->
-<metadata id="m3-figure">{"name": "g1-cplt-baire-lch", "source": "figs/G1/g1-cplt-baire-lch.py", "function": "baire_lch", "labels": ["fig:cplt-baire-lch"], "sha256": "c832af0486259b30d9d0f0b45de454014a2f753d7406947e978dc9d402f37a98", "alt": "Four nested ovals. The outer oval is labelled W, and inside it lie ovals V_1, V_2 and V_3, each inside the one before, shaded more darkly towards the centre. A curve C_2 runs through V_1 to the left of V_2, and a short curve C_3 runs through V_2 above V_3. A point p lies inside V_3."}</metadata>
+<metadata id="m3-figure">{"name": "g1-cplt-baire-lch", "source": "figs/G1/g1-cplt-baire-lch.py", "function": "baire_lch", "labels": ["fig:cplt-baire-lch"], "sha256": "2e29eb3d72784b655ad110ed81d178a246f16a11cf6621b5e1f18a4a582d0221", "alt": "Four nested ovals. The outer oval is labelled W, and inside it lie ovals V_1, V_2 and V_3, each inside the one before, shaded more darkly towards the centre. A curve C_2 runs through V_1 to the left of V_2, and a short curve C_3 runs through V_2 above V_3. A point p lies inside V_3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,10 +50,10 @@
 <use xlink:href="#glyph-1-0" x="72.566" y="40.198"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="115.266" y="59.919"/>
+<use xlink:href="#glyph-0-1" x="122.976" y="63.788"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="118.795" y="61.378"/>
+<use xlink:href="#glyph-1-1" x="126.505" y="65.247"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="146.076" y="84.186"/>

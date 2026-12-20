@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.66pt" height="151.54pt" viewBox="0 0 245.66 151.54">
 <!-- figure g1-tcpt-separate from figs/G1/g1-tcpt-separate.py, function separate; fig:tcpt-separate -->
-<metadata id="m3-figure">{"name": "g1-tcpt-separate", "source": "figs/G1/g1-tcpt-separate.py", "function": "separate", "labels": ["fig:tcpt-separate"], "sha256": "88a915eb08de115ec2a295e06230516c240a0974b27e35bfc9c7299a828e8811", "alt": "An oval region K on the left, with three marked points y_1, y_2, y_3 in it; three dashed circles U_1, U_2, U_3 about these points together cover the oval. On the right a point x, with three circles V_1, V_2, V_3 that each hold x and stay away from the matching circle U_i. The common part of the three circles V_i is shaded round x."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tcpt-separate", "source": "figs/G1/g1-tcpt-separate.py", "function": "separate", "labels": ["fig:tcpt-separate"], "sha256": "43a629bec88b2971f6b50286b1d5d0ba027084e381633e6801ca32ddcb28a0d2", "alt": "An oval region K on the left, with three marked points y_1, y_2, y_3 in it; three dashed circles U_1, U_2, U_3 about these points together cover the oval. On the right a point x, with three circles V_1, V_2, V_3 that each hold x and stay away from the matching circle U_i. The common part of the three circles V_i is shaded round x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -58,13 +58,13 @@
 <path fill="#1f2328" d="M 97.77 84.22 C 97.77 83.45 97.15 82.83 96.38 82.83 C 95.61 82.83 94.99 83.45 94.99 84.22 C 94.99 84.99 95.61 85.61 96.38 85.61 C 97.15 85.61 97.77 84.99 97.77 84.22 Z M 97.77 84.22 "/>
 <path fill="#1f2328" d="M 174.28 79.02 C 174.28 78.14 173.57 77.43 172.69 77.43 C 171.81 77.43 171.1 78.14 171.1 79.02 C 171.1 79.89 171.81 80.61 172.69 80.61 C 173.57 80.61 174.28 79.89 174.28 79.02 Z M 174.28 79.02 "/>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-0" x="42.787" y="109.306"/>
+<use xlink:href="#glyph-0-0" x="17.126" y="88.506"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="39.684" y="78.925"/>
+<use xlink:href="#glyph-1-0" x="45.704" y="79.49"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="42.771" y="80.385"/>
+<use xlink:href="#glyph-2-0" x="48.791" y="80.951"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="67.436" y="80.649"/>
@@ -115,6 +115,6 @@
 <use xlink:href="#glyph-2-2" x="238.839" y="78.497"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="162.97" y="80.936"/>
+<use xlink:href="#glyph-3-0" x="163.902" y="74.98"/>
 </g>
 </svg>

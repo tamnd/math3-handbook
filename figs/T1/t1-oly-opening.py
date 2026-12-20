@@ -35,6 +35,6 @@ def plot(c):
             c.arrow(p, q, color=col, width=0.8)
         for p in ch:
             c.point(p, color=col, r=1.6)
-    for p, pos in [((30, 8), "below"), ((2, 8), "above"), ((2, 0), "right"), ((8, 30), "right"),
-                   ((8, 2), "right"), ((0, 2), "above left")]:
+    for p, pos in [((30, 8), "below"), ((2, 8), "below right"), ((2, 0), "below"), ((8, 30), "right"),
+                   ((8, 2), "above left"), ((0, 2), "above left")]:
         c.label(p, f"({p[0]}, {p[1]})", pos=pos, size="scriptsize", math=False)

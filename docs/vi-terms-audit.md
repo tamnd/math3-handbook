@@ -594,6 +594,29 @@ G4 Chapter 10 (de Rham cohomology) chose these words. The registry gives đối 
 | homogeneous space | không gian thuần nhất |
 | oriented (surface) | đã định hướng |
 
+G4 Chapter 11 (distributions and the Frobenius theorem) chose these words. The registry gives phân bố trên đa tạp, đa tạp tích phân, đối hợp (phân bố đối hợp, tính đối hợp), phân bố khả tích, định lý Frobenius, phân lá, lá của phân lá, phân lá Reeb, cấu trúc tiếp xúc and định lý Chow.
+
+| English | Vietnamese |
+|---|---|
+| plane field, line field, field of $k$-planes | trường mặt phẳng, trường đường thẳng, trường các $k$-phẳng |
+| contact form, contact frame | dạng tiếp xúc, khung tiếp xúc |
+| contact planes | các mặt phẳng của cấu trúc tiếp xúc (mặt phẳng tiếp xúc stays tangent plane) |
+| nowhere zero, with no zero (form, field) | không triệt tiêu ở đâu |
+| flat chart, slice | bản đồ phẳng, lát |
+| gap (of four flows, of a parking loop) | độ hở (as in G4 Chapter 5) |
+| obstruction | vật cản |
+| total differential equation | phương trình vi phân toàn phần |
+| compatibility condition, defect | điều kiện tương thích, độ lệch |
+| integral surface, integrating factor | mặt tích phân, thừa số tích phân |
+| Kronecker foliation, Kronecker lines | phân lá Kronecker, các đường Kronecker |
+| solid torus, solid cylinder, boundary torus | xuyến đặc, hình trụ đặc, mặt xuyến biên |
+| holonomy | holonomy (as in G3) |
+| configuration space, heading, wheelbase | không gian cấu hình, hướng, khoảng cách trục |
+| iterated brackets, bracket-generating | các móc lặp, sinh bởi móc |
+| controllability, control theory, contact geometry | tính điều khiển được, lý thuyết điều khiển, hình học tiếp xúc |
+| bilinear covariant (Frobenius), complete system (Clebsch) | hiệp biến song tuyến tính, hệ đầy đủ |
+| ideal of forms, closed under $d$ | iđêan các dạng, đóng đối với $d$ |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
@@ -867,6 +890,32 @@ P3 Chapter 11 (martingale convergence) chose these words. The registry gives bì
 | completing the square | đưa về bình phương đủ |
 | irreducible recurrent chain, stationary sequence | xích tối giản hồi quy, dãy dừng |
 | contagion | sự lây nhiễm |
+
+P3 Chapter 12 (Markov processes) chose these words. The registry gives hạch Markov, xích chính tắc, định lý Ionescu-Tulcea, tính Markov mạnh, quá trình Poisson, phép tỉa, ma trận Q, xích nhảy, thời gian lưu, xích Markov thời gian liên tục, xích sinh tử and hàng đợi M/M/1.
+
+| English | Vietnamese |
+|---|---|
+| rate of a Poisson process or exponential law; arrival rate | cường độ; cường độ đến (as P1 Chapter 6) |
+| rates $q(x, y)$ of a chain, rate out of $x$, birth, death and service rates | các tốc độ $q(x, y)$, tốc độ rời khỏi $x$, tốc độ sinh, tốc độ chết, tốc độ phục vụ |
+| kernel, probability kernel | hạch, hạch xác suất (the P3 front matter and Chapter 1 plan now say hạch Markov, not nhân Markov) |
+| state space, initial law, stationary law | không gian trạng thái, phân phối ban đầu, phân phối dừng (as P1 Chapter 12) |
+| visit, first visit; return; excursion | thăm, lần thăm đầu tiên (as P1); lần quay lại; chuyến đi |
+| hitting time, first step analysis, harmonic | thời điểm chạm, phân tích bước đầu, điều hòa |
+| shift (operator), shifted process, coordinate process, path space | phép dịch, quá trình dịch, quá trình tọa độ, không gian quỹ đạo |
+| Chapman-Kolmogorov equation; backward / forward equation | phương trình Chapman-Kolmogorov; phương trình ngược / phương trình xuôi Kolmogorov |
+| matrix exponential, semigroup, explosion, jump times, jump matrix | hàm mũ ma trận, nửa nhóm, sự bùng nổ, các thời điểm nhảy, ma trận nhảy |
+| stochastic matrix | ma trận ngẫu nhiên (as P1) |
+| arrival, arrival time, interarrival gap, counting process | lần đến, thời điểm đến, khoảng cách (giữa hai lần đến), quá trình đếm |
+| superposition, merging, marked, colouring theorem | phép chồng chất, phép gộp, được đánh dấu, định lý tô màu |
+| inspection paradox, covering gap, age, residual time, length bias | nghịch lý kiểm tra, khoảng cách phủ, tuổi, thời gian còn lại, thiên lệch theo độ dài |
+| order statistics, simplex, finite-dimensional laws | thống kê thứ tự, đơn hình, các phân phối hữu hạn chiều |
+| queue, customer, server, service time, in service, turned away | hàng đợi, khách hàng, người phục vụ, thời gian phục vụ, đang được phục vụ, bị từ chối |
+| the number in the system, the line (waiting customers) | số khách trong hệ thống, hàng chờ |
+| load or traffic intensity $\lambda/\mu$, Little's law, stationary regime | cường độ tải, định luật Little, chế độ dừng |
+| event-driven (simulation) | điều khiển bởi sự kiện |
+| drift; time average; second moment | độ trôi; trung bình theo thời gian; mômen bậc hai |
+| scaling and squaring | phương pháp chia tỉ lệ và bình phương |
+| molecule, form (of the molecule) | phân tử, dạng |
 
 ### 5.6 Category theory (F6)
 

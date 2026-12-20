@@ -1,0 +1,11 @@
+key: tennenbaum1959
+type: article
+authors: [Stanley Tennenbaum]
+last_names: [Tennenbaum]
+title: Non-archimedean models for arithmetic
+venue: Notices of the American Mathematical Society
+volume: 6
+pages: "270"
+year: 1959
+open: false
+note: A conference abstract. It states that no nonstandard model of Peano arithmetic has a computable addition or a computable multiplication.

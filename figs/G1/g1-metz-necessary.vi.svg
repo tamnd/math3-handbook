@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.41pt" height="130.97pt" viewBox="0 0 320.41 130.97">
 <!-- figure g1-metz-necessary from figs/G1/g1-metz-necessary.py, function necessary; fig:metz-necessary -->
-<metadata id="m3-figure">{"name": "g1-metz-necessary", "source": "figs/G1/g1-metz-necessary.py", "function": "necessary", "labels": ["fig:metz-necessary"], "sha256": "7870890767a2cc291107e5480cd45ac85c2e43e7be92afc0866da3b0684fed10", "alt": "A rounded box labelled Hausdorff holds two overlapping ellipses, labelled normal on the left and first countable on the right. In their overlap is a small ellipse labelled metrizable, with R inside it. The Sorgenfrey line is in the overlap but outside the small ellipse. The spaces zero to omega one closed and the cube indexed by R are in the normal ellipse only. The Moore plane is in the first countable ellipse only."}</metadata>
+<metadata id="m3-figure">{"name": "g1-metz-necessary", "source": "figs/G1/g1-metz-necessary.py", "function": "necessary", "labels": ["fig:metz-necessary"], "sha256": "6cbe0c8ff7982b6c5ba774836216b5569ea36ebddcd5e1a4d6d5a4c6e4f906bc", "alt": "A rounded box labelled Hausdorff holds two overlapping ellipses, labelled normal on the left and first countable on the right. In their overlap is a small ellipse labelled metrizable, with R inside it. The Sorgenfrey line is in the overlap but outside the small ellipse. The spaces zero to omega one closed and the cube indexed by R are in the normal ellipse only. The Moore plane is in the first countable ellipse only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,16 +174,16 @@
 <use xlink:href="#glyph-0-7" x="39.913" y="13.037"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="26.051" y="31.001"/>
-<use xlink:href="#glyph-0-9" x="29.456" y="31.001"/>
-<use xlink:href="#glyph-0-2" x="33.736" y="31.001"/>
-<use xlink:href="#glyph-0-10" x="37.961" y="31.001"/>
-<use xlink:href="#glyph-0-11" x="41.596" y="31.001"/>
+<use xlink:href="#glyph-0-8" x="20.138" y="27.068"/>
+<use xlink:href="#glyph-0-9" x="23.543" y="27.068"/>
+<use xlink:href="#glyph-0-2" x="27.823" y="27.068"/>
+<use xlink:href="#glyph-0-10" x="32.047" y="27.068"/>
+<use xlink:href="#glyph-0-11" x="35.683" y="27.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="47.897" y="31.001"/>
-<use xlink:href="#glyph-0-13" x="50.411" y="31.001"/>
-<use xlink:href="#glyph-0-8" x="54.047" y="31.001"/>
+<use xlink:href="#glyph-0-12" x="41.983" y="27.068"/>
+<use xlink:href="#glyph-0-13" x="44.497" y="27.068"/>
+<use xlink:href="#glyph-0-8" x="48.133" y="27.068"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="247.48" y="15.498"/>

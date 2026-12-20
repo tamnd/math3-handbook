@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:bsp-complete
 1. $\lVert u_k \rVert_\infty = 1/k!$ and $\sum 1/k! = e$, so the series converges absolutely. The tail bound of @thm:nsp-absolute-series gives $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, since each term is at most half the term before.
-2. No. The sequences $(1, \frac14, \dots, \frac1{N^2}, 0, \ldots)$ form a Cauchy sequence for $\lVert \cdot \rVert_1$, and their limit $(1/k^2)$ in $\ell^1$ is not in $c_{00}$. The completion is $\ell^1$, since $c_{00}$ is dense in the Banach space $\ell^1$: the tails of an $x \in \ell^1$ tend to $0$.
+2. No. The sequences $(1, \frac12, \dots, \frac1N, 0, \ldots)$ form a Cauchy sequence for $\lVert \cdot \rVert_2$, since $\sum_{k > n} 1/k^2 < 1/n$. Their limit $(1/k)$ in $\ell^2$ is not in $c_{00}$, and it is not in $\ell^1$ either. The completion is $\ell^2$, since $c_{00}$ is dense in the Banach space $\ell^2$: for $x \in \ell^2$ the tails $\sum_{k > n} |x_k|^2$ tend to $0$.
 3. For a fixed $K$ the sum over $k \le K$ is finite, so it passes to the limit $L \to \infty$ term by term, with the limits $y_k - s^N_k$. The bound then holds for each $K$, and $K \to \infty$ is an increasing limit. In the other order we would need the convergence in $\ell^p$ that we want to prove.
 :::
 
@@ -29,8 +29,8 @@ title: Solutions
 :::
 
 ::: answer chk:bsp-convexity
-1. $\lVert (\frac12, \frac12) \rVert_4 = (2 \cdot \frac1{16})^{1/4} = 2^{-3/4} \approx 0.595$. In $\ell^1$ the midpoint has the norm $1$.
-2. In $\ell^2$, $\delta = 1 - \sqrt{3/4} \approx 0.134$. In $\ell^4$, $\delta = 1 - (15/16)^{1/4} \approx 0.016$.
+1. $\lVert (\frac34, \frac14) \rVert_4 = ((81 + 1)/256)^{1/4} = (41/128)^{1/4} \approx 0.752$. In $\ell^1$ the point has the norm $1$, as each point of the segment from $x$ to $y$ has.
+2. In $\ell^2$, $\delta = 1 - \sqrt{1 - \frac1{16}} = 1 - \sqrt{15/16} \approx 0.0318$. In $\ell^4$, $\delta = 1 - (1 - (\frac14)^4)^{1/4} = 1 - (255/256)^{1/4} \approx 0.00098$.
 3. Step 1 needs $\frac12 (c_m + c_n) \in C$, and step 3 needs $\frac12 (c + c') \in C$.
 :::
 
@@ -82,8 +82,9 @@ For uniqueness, let $a \mathbf{1} + \sum b_n e_n = 0$, with the series in norm. 
 :::
 
 ::: solution exr:bsp-c-c0-norms
-1. The proof gives $\lVert T \rVert \le 2$ and $\lVert T^{-1} \rVert \le 2$. For $x = (1, -1, -1, \ldots)$, $L = -1$, and $T x = (-1, 2, 0, 0, \ldots)$ has norm $2 = 2 \lVert x \rVert_\infty$. For $y = (1, 1, 0, 0, \ldots) \in c_0$, $T^{-1} y = (y_{n+1} + y_1)_n = (2, 1, 1, \ldots)$ has norm $2 = 2 \lVert y \rVert_\infty$.
-2. For each $x$, $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. If $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$, both are equalities, so $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. Then $S / \lVert S \rVert$ is an isometric isomorphism of $c$ onto $c_0$, which @prop:bsp-c-c0 excludes.
+1. $T_a$ is linear, and $T_a x \in c_0$ since $x_n - L \to 0$. From $|a L| \le a \lVert x \rVert_\infty$ and $|x_n - L| \le 2 \lVert x \rVert_\infty$ we get $\lVert T_a \rVert \le \max(a, 2)$. The sequence $x = (-1, 1, 1, \ldots)$ has norm $1$ and $L = 1$, and $T_a x = (a, -2, 0, 0, \ldots)$ has norm $\max(a, 2)$. So $\lVert T_a \rVert = \max(a, 2)$. For $y \in c_0$ let $(R y)_n = y_{n+1} + y_1/a$. Then $R y$ converges to $y_1/a$, and $T_a R y = (y_1, y_2, \ldots) = y$. For $x \in c$, $T_a x$ has $y_1 = a L$ and $y_{n+1} = x_n - L$, so $R T_a x = x$. So $T_a$ is a bijection with $T_a^{-1} = R$. Also $\lVert R y \rVert_\infty \le (1 + 1/a) \lVert y \rVert_\infty$, and $y = (1, 1, 0, 0, \ldots)$ gives $(R y)_1 = 1 + 1/a$. So $\lVert T_a^{-1} \rVert = 1 + 1/a$.
+2. The product is $\max(a, 2) (1 + 1/a)$. For $a \le 2$ it is $2 + 2/a \ge 3$, with equality at $a = 2$. For $a \ge 2$ it is $a + 1 \ge 3$. By the definition of $d$ as an infimum, $d(c, c_0) \le 3$.
+3. For each $x$, $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. If $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$, both are equalities, so $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. Then $S / \lVert S \rVert$ is an isometric isomorphism of $c$ onto $c_0$, which @prop:bsp-c-c0 excludes.
 :::
 
 ::: solution exr:bsp-dist-c0
@@ -119,8 +120,8 @@ The distance from $(1, 0)$ to $(t, t)$ is $|1 - t| + |t| \ge |(1 - t) + t| = 1$,
 
 ::: solution exr:bsp-banach-1922
 1. $F(0) = F(0 + 0) = 2 F(0)$, so $F(0) = 0$ and $F(-x) = -F(x)$. By induction $F(n x) = n F(x)$ for integers $n \ge 0$. For $q \ge 1$, $F(x) = F(q \cdot x/q) = q F(x/q)$. So $F(\frac{p}{q} x) = \frac{p}{q} F(x)$ for all integers $p$ and $q \ge 1$.
-2. For real $\lambda$ take rationals $r_n \to \lambda$. Then $r_n x \to \lambda x$, and $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$.
-3. If $\lVert x \rVert \le 1/n$, then $\lVert n x \rVert \le 1$, and $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. So $F(x_k) \to 0$ when $x_k \to 0$. Then $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$ as $y \to x$, so $F$ is continuous, and linear by part 2.
+2. If $\lVert x \rVert \le 1/n$, then $\lVert n x \rVert \le 1$, and $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. So $F(x_k) \to 0$ when $x_k \to 0$. Then $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$ as $y \to x$, so $F$ is continuous.
+3. For real $\lambda$ take rationals $r_n \to \lambda$. Then $r_n x \to \lambda x$, and by part 1 and the continuity of $F$, $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$. So $F$ is linear. An additive map that is bounded on the unit ball is continuous by part 2, so it is linear, and a continuous linear map is bounded (@thm:nsp-bounded-continuous).
 :::
 
 ::: solution exr:bsp-clarkson-1936

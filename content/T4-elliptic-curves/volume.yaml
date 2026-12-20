@@ -12,7 +12,7 @@ chapters:
   - 03-torsion
   - 04-mordell
   - 05-two-descent
-  - 06-finite-fields
+  - 06-curves-finite-fields
   - 07-cryptography
   - 08-complex-tori
   - 09-isogenies

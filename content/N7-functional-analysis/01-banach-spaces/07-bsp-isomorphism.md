@@ -24,13 +24,23 @@ For $x \in c$ with limit $L$, let $T x = (L, x_1 - L, x_2 - L, \ldots)$. It is l
 A point $u$ of a convex set $K$ is an extreme point of $K$ if it is not the midpoint of two different points of $K$; Section 7.7 studies these points. An isometric isomorphism maps the unit ball onto the unit ball and keeps midpoints, so it maps extreme points to extreme points. The point $\mathbf{1} = (1, 1, \ldots)$ is an extreme point of the unit ball of $c$. Indeed, if $\mathbf{1} = \frac12 (y + z)$ with $|y_n|, |z_n| \le 1$, then $y_n = z_n = 1$ for each $n$. The unit ball of $c_0$ has no extreme point. For $x$ in it, $x_n \to 0$, so there is an $N$ with $|x_N| < \frac12$. Then $x \pm \frac12 e_N$ are two different points of the ball with midpoint $x$.
 :::
 
-The decomposition behind $T$ is $x = (x - L \mathbf{1}) + L \mathbf{1}$, which writes $c$ as $c_0$ plus the line through $\mathbf{1}$, as in @sec:bsp-quotient. Then $T$ puts the coordinate along $\mathbf{1}$ in front of the null sequence. @exr:bsp-c-c0-norms shows that $\lVert T \rVert = \lVert T^{-1} \rVert = 2$.
+The decomposition behind $T$ is $x = (x - L \mathbf{1}) + L \mathbf{1}$, which writes $c$ as $c_0$ plus the line through $\mathbf{1}$, as in @sec:bsp-quotient. Then $T$ puts the coordinate along $\mathbf{1}$ in front of the null sequence. In the basis $\mathbf{1}, e_1, e_2, \ldots$ of $c$ (@exr:bsp-basis-c), $T$ lists the coefficients of $x$.
+
+::: example ex:bsp-c-c0-attained (The bounds are attained)
+Let $x_n = 1 - \frac2n$, so $x = (-1, 0, \frac13, \frac12, \frac35, \ldots)$. It converges to $L = 1$, and $\lVert x \rVert_\infty = 1$, taken at $n = 1$. Its image has the terms $(T x)_{n+1} = x_n - 1 = -\frac2n$:
+$$ T x = (1, -2, -1, -\tfrac23, -\tfrac12, -\tfrac25, \ldots) . $$
+So $\lVert T x \rVert_\infty = 2 = 2 \lVert x \rVert_\infty$, and $\lVert T \rVert = 2$, attained at $x$. @fig:bsp-c-c0 shows $x$ and $T x$. For the inverse, $y = (1, 1, 0, 0, \ldots) \in c_0$ has $T^{-1} y = (y_{n+1} + y_1)_n = (2, 1, 1, \ldots)$. So $\lVert T^{-1} y \rVert_\infty = 2 = 2 \lVert y \rVert_\infty$, and $\lVert T^{-1} \rVert = 2$ is attained too.
+:::
+
+::: figure fig:bsp-c-c0 {fig=n7-bsp-c-c0 width=0.95}
+Left: the first twelve terms of the convergent sequence $x_n = 1 - 2/n$, which rise toward the dashed line at its limit $L = 1$. Right: the first thirteen terms of $T x$, a null sequence. Its first term holds $L$, and its second term $x_1 - L = -2$ gives $\lVert T x \rVert_\infty = 2 \lVert x \rVert_\infty$.
+:::
 
 ## Banach's question
 
 Banach asked in his book which separable Banach spaces of infinite dimension are isomorphic to each other [@banach1932]. The number
 $$ d(X, Y) = \inf \{ \lVert T \rVert \, \lVert T^{-1} \rVert : T \colon X \to Y \text{ an isomorphism} \} $$
-measures how far two isomorphic spaces are from being isometric. It is now called the Banach-Mazur distance. By @prop:bsp-c-c0, $d(c, c_0) \le 4$, and @exr:bsp-c-c0-norms shows that $\lVert T \rVert \, \lVert T^{-1} \rVert > 1$ for each isomorphism $T$ of $c$ onto $c_0$. We only name this distance here.
+measures how far two isomorphic spaces are from being isometric. It is now called the Banach-Mazur distance. By @prop:bsp-c-c0, $d(c, c_0) \le 4$. @exr:bsp-c-c0-norms changes the first term of $T$ to bring this down to $d(c, c_0) \le 3$, and shows that $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$ for each isomorphism $S$ of $c$ onto $c_0$. We only name this distance here.
 
 ::: check chk:bsp-isomorphism
 1. Compute $T x$ for the sequence $x$ with $x_n = 1 + \frac1n$, with $T$ as in the proof of @prop:bsp-c-c0.

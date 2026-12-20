@@ -32,6 +32,8 @@ A sequence $(e_n)_{n \ge 1}$ in a Banach space $X$ is a **Schauder basis** if ea
 
 The order of the terms matters, since the series need not converge absolutely. The unit vectors $e_n$ form a Schauder basis of $\ell^p$ for $p < \infty$ and of $c_0$. The partial sum $\sum_{n \le N} x_n e_n$ differs from $x$ by the tail of $x$, which tends to $0$. The coefficients are unique, since the $k$-th term of a sum $\sum a_n e_n$ that converges in norm is $a_k$. In $\ell^\infty$ the unit vectors are not a basis: each finite combination of them is at distance at least $1$ from $\mathbf{1} = (1, 1, \ldots)$.
 
+The space $c$ has the Schauder basis $\mathbf{1}, e_1, e_2, \ldots$ (@exr:bsp-basis-c).
+
 ## The Faber-Schauder system
 
 A basis of $C[0, 1]$ is built from hats. For $j \ge 0$ and $0 \le k < 2^j$, the hat $h_{j,k}$ of level $j$ and place $k$ is the function that is $0$ outside $[k 2^{-j}, (k + 1) 2^{-j}]$, $1$ at the midpoint of this interval, and linear on each half. The **Faber-Schauder system** is the sequence
@@ -42,7 +44,7 @@ with the levels in order and the places in order inside a level. @fig:bsp-faber-
 The hats of levels $0$, $1$ and $2$ of the Faber-Schauder system: one hat on $[0, 1]$, two on the halves, and four on the quarters. Each hat has height $1$ at the midpoint of its interval.
 :::
 
-The coefficients of a function $f \in C[0, 1]$ come from its values at the dyadic points $m/2^n$. Let $L_n f$ be the broken line through the points $(m/2^n, f(m/2^n))$, $m = 0, \dots, 2^n$. Then $L_0 f = f(0) + (f(1) - f(0)) x$. The difference $L_{j+1} f - L_j f$ is a broken line that vanishes at the points $m/2^j$, so it is a sum of hats of level $j$. Its value at the midpoint of a hat gives the coefficient
+The coefficients of a function $f \in C[0, 1]$ come from its values at the dyadic points $m/2^n$. Let $L_n f$ be the broken line through the points $(m/2^n, f(m/2^n))$, $m = 0, \dots, 2^n$, the interpolant of $f$ of level $n$. Then $L_0 f = f(0) + (f(1) - f(0)) x$. The difference $L_{j+1} f - L_j f$ is a broken line that vanishes at the points $m/2^j$, so it is a sum of hats of level $j$. Its value at the midpoint of a hat gives the coefficient
 $$ a_{j,k} = f\big((2k + 1) 2^{-j-1}\big) - \tfrac12 \big( f(k 2^{-j}) + f((k + 1) 2^{-j}) \big) , $$
 and $L_n f = f(0) + (f(1) - f(0)) x + \sum_{j < n} \sum_k a_{j,k} h_{j,k}$.
 

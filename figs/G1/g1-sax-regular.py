@@ -43,7 +43,7 @@ def common(c):
     c.polygon(ellipse(F), fill=tint("accent", 0.6), color="accent", width=0.6)
     c.label(F[0], "F", pos="center", size="footnotesize", color="accent")
     c.path(ellipse(W), color="ink", width=0.7, dash="dashed", closed=True)
-    c.label((W[0][0] + 0.5, W[0][1] + 0.72), "W", pos="center", size="scriptsize")
+    c.label((W[0][0] + 0.56, W[0][1] + 0.8), "W", pos="center", size="scriptsize")
     c.point(X0, "x", pos="above", r=1.5)
 
 

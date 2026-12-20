@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-ginc-halting-to-theory.py in Vietnamese.
+'list the theorems of T': 'liệt kê các định lý của T'
+'$\mathsf{Q} \vdash \kappa(\bar{e}) \text{ for each } e \in K$': '$\mathsf{Q} \vdash \kappa(\bar{e}) \text{ với mọi } e \in K$'
+'$\text{always? then } K \text{ is decidable}$': '$\text{luôn luôn? khi đó } K \text{ quyết định được}$'

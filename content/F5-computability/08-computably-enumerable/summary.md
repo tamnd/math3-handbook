@@ -10,7 +10,7 @@ title: Summary
 - Some program outputs its own number, and a Go program prints its own text by a template with a hole. The diagonal lemma of F2 is the same construction (@prop:cenum-quine, @fig:cenum-quine).
 - $\{ e : \varphi_e(e) = 0 \}$ and $\{ e : \varphi_e(e) = 1 \}$ are c.e., disjoint and recursively inseparable (@def:cenum-inseparable, @thm:cenum-inseparable, @fig:cenum-inseparable).
 
-| Symbol | Meaning | Where |
+| Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\overline{A}$ | the complement $\mathbb{N} \setminus A$ | @sec:cenum-complement |
 | $\theta \subseteq \psi$ | $\psi$ extends the finite function $\theta$ | @sec:cenum-rice-shapiro |

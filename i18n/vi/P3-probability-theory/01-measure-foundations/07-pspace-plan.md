@@ -29,7 +29,7 @@ Con đường của cuốn sách. Mỗi hàng nối một phát biểu của P1,
 | Cận Chernoff (@thm:chernoff-bound) | chỉ có cận trên | Chương 8: định lý Cramér, tốc độ mũ chính xác |
 | Kỳ vọng có điều kiện (@thm:conditional-expectation-exists) | theo một biến, qua N6 | Chương 9: theo một σ-đại số, phân phối có điều kiện chính quy |
 | Đẳng thức Wald (@thm:wald-identity) | một số đếm $N$ độc lập với các số hạng | Chương 10 và 11: định lý dừng tùy chọn, sự hội tụ martingale |
-| Sự hội tụ của xích (@thm:markov-convergence) | thời gian rời rạc | Chương 12: nhân Markov, quá trình Poisson, xích trong thời gian liên tục |
+| Sự hội tụ của xích (@thm:markov-convergence) | thời gian rời rạc | Chương 12: hạch Markov, quá trình Poisson, xích trong thời gian liên tục |
 | Mô phỏng chuyển động Brown (P1, Chương 13) | bước ngẫu nhiên với các bước nhỏ | Chương 13: cách dựng của Lévy và các tính chất đầu tiên |
 
 Các Chương 1 đến 4 đặt nền móng và chứng minh luật mạnh số lớn. Các Chương 5 đến 8 nghiên cứu các giới hạn theo phân phối: hội tụ yếu, hàm đặc trưng, định lý giới hạn trung tâm và độ lệch lớn. Các Chương 9 đến 11 nghiên cứu phép lấy điều kiện và martingale. Các Chương 12 và 13 là cái nhìn đầu tiên về các quá trình trong thời gian liên tục.

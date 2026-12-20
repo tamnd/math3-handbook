@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.26pt" height="147.24pt" viewBox="0 0 256.26 147.24">
 <!-- figure g1-fil-opening from figs/G1/g1-fil-opening.py, function opening; fig:fil-opening -->
-<metadata id="m3-figure">{"name": "g1-fil-opening", "source": "figs/G1/g1-fil-opening.py", "function": "opening", "labels": ["fig:fil-opening"], "sha256": "19f7c384c2550ca9452042dcafeb1a490bb8a439a8a114e78460b4f36d5746a7", "alt": "Five nested sets around a point p: a large rounded rectangle, an ellipse inside it, a disc inside the ellipse, a square inside the disc and a tiny disc round p. The sets are tinted darker from the outside in. In the part of each set outside the next one lies a dot, labelled x with the index U 1, U 2, U 3 and U 4. The dots come closer to p as the sets shrink."}</metadata>
+<metadata id="m3-figure">{"name": "g1-fil-opening", "source": "figs/G1/g1-fil-opening.py", "function": "opening", "labels": ["fig:fil-opening"], "sha256": "024696206d6924c4cc6eb8c6f2d2c125bfcdd196876c25654951a4c8a39984f0", "alt": "Five nested sets around a point p: a large rounded rectangle, an ellipse inside it, a disc inside the ellipse, a square inside the disc and a tiny disc round p. The sets are tinted darker from the outside in. In the part of each set outside the next one lies a dot, labelled x with the index U 1, U 2, U 3 and U 4. The dots come closer to p as the sets shrink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,13 +91,13 @@
 <use xlink:href="#glyph-3-1" x="35.189" y="40.122"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="71.07" y="112.536"/>
+<use xlink:href="#glyph-2-0" x="79.63" y="97.83"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="74.262" y="113.993"/>
+<use xlink:href="#glyph-3-0" x="82.821" y="99.287"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="76.898" y="115.232"/>
+<use xlink:href="#glyph-3-2" x="85.458" y="100.526"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="121.128" y="58.305"/>
@@ -109,13 +109,13 @@
 <use xlink:href="#glyph-3-3" x="126.956" y="61.001"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="159.904" y="94.6"/>
+<use xlink:href="#glyph-2-0" x="150.386" y="86.768"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="163.096" y="96.057"/>
+<use xlink:href="#glyph-3-0" x="153.578" y="88.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="165.732" y="97.296"/>
+<use xlink:href="#glyph-3-4" x="156.214" y="89.464"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="142.286" y="66.284"/>

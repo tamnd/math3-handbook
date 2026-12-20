@@ -2766,3 +2766,91 @@
     vi: lưỡng phân Kakutani
   home: P3/11-martingale-convergence/08-mconv-likelihood
   prerequisites: [product-measure, absolutely-continuous-measure, martingale-convergence-theorem]
+- id: markov-kernel
+  term:
+    en: Markov kernel
+    vi: hạch Markov
+  forms:
+    en: [Markov kernels]
+  home: P3/12-markov-processes/01-mkv-kernels
+  prerequisites: [probability-kernel, markov-chain]
+  mathlib: ProbabilityTheory.IsMarkovKernel
+- id: canonical-markov-chain
+  term:
+    en: canonical chain
+    vi: xích chính tắc
+  home: P3/12-markov-processes/02-mkv-canonical
+  prerequisites: [markov-kernel, product-sigma-algebra]
+- id: ionescu-tulcea-theorem
+  term:
+    en: Ionescu-Tulcea theorem
+    vi: định lý Ionescu-Tulcea
+  home: P3/12-markov-processes/02-mkv-canonical
+  prerequisites: [markov-kernel, product-sigma-algebra]
+  mathlib: ProbabilityTheory.Kernel.traj
+- id: strong-markov-property
+  term:
+    en: strong Markov property
+    vi: tính Markov mạnh
+  home: P3/12-markov-processes/03-mkv-strong-markov
+  prerequisites: [canonical-markov-chain, stopping-time]
+- id: poisson-process
+  term:
+    en: Poisson process
+    vi: quá trình Poisson
+  forms:
+    en: [Poisson processes]
+  home: P3/12-markov-processes/04-mkv-poisson
+  prerequisites: [poisson-distribution, exponential-distribution]
+- id: thinning-of-process
+  term:
+    en: thinning
+    vi: phép tỉa
+  home: P3/12-markov-processes/05-mkv-poisson-operations
+  prerequisites: [poisson-process]
+- id: q-matrix
+  term:
+    en: Q-matrix
+    vi: ma trận Q
+  forms:
+    en: [Q-matrices]
+  home: P3/12-markov-processes/06-mkv-continuous-time
+  prerequisites: [transition-matrix]
+- id: jump-chain
+  term:
+    en: jump chain
+    vi: xích nhảy
+  forms:
+    en: [jump chains]
+  home: P3/12-markov-processes/06-mkv-continuous-time
+  prerequisites: [q-matrix, markov-chain]
+- id: holding-time
+  term:
+    en: holding time
+    vi: thời gian lưu
+  forms:
+    en: [holding times]
+  home: P3/12-markov-processes/06-mkv-continuous-time
+  prerequisites: [jump-chain, exponential-distribution]
+- id: continuous-time-markov-chain
+  term:
+    en: Markov chain in continuous time
+    vi: xích Markov thời gian liên tục
+  forms:
+    en: [Markov chains in continuous time]
+  home: P3/12-markov-processes/06-mkv-continuous-time
+  prerequisites: [jump-chain, holding-time]
+- id: birth-death-chain
+  term:
+    en: birth and death chain
+    vi: xích sinh tử
+  forms:
+    en: [birth and death chains]
+  home: P3/12-markov-processes/06-mkv-continuous-time
+  prerequisites: [continuous-time-markov-chain]
+- id: mm1-queue
+  term:
+    en: M/M/1 queue
+    vi: hàng đợi M/M/1
+  home: P3/12-markov-processes/07-mkv-queue
+  prerequisites: [birth-death-chain, poisson-process]

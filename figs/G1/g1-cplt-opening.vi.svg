@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="162.07pt" viewBox="0 0 339.92 162.07">
 <!-- figure g1-cplt-opening from figs/G1/g1-cplt-opening.py, function opening; fig:cplt-opening -->
-<metadata id="m3-figure">{"name": "g1-cplt-opening", "source": "figs/G1/g1-cplt-opening.py", "function": "opening", "labels": ["fig:cplt-opening"], "sha256": "cbc487b9cb0208da6950acc2eae7ae99c3a3a56decbd8868553dcc2ef47e8fb5", "alt": "A tree drawn from a root at the top. The root has children labelled 0, 1, 2 and 3, followed by dots. The child 1 has children 10, 11 and 12, and the child 10 has children 100, 101 and 102, each followed by dots. A bold path runs from the root through 1 and 10 to 102 and continues downward as an arrow labelled x. A shaded triangle below the node 10 is labelled N_s."}</metadata>
+<metadata id="m3-figure">{"name": "g1-cplt-opening", "source": "figs/G1/g1-cplt-opening.py", "function": "opening", "labels": ["fig:cplt-opening"], "sha256": "64c180b815b631132ee30ae37d7ff9ca1c4780f8af70354386f2ca0f79dde082", "alt": "A tree drawn from a root at the top. The root has children labelled 0, 1, 2 and 3, followed by dots. The child 1 has children 10, 11 and 12, and the child 10 has children 100, 101 and 102, each followed by dots. A bold path runs from the root through 1 and 10 to 102 and continues downward as an arrow labelled x. A shaded triangle below the node 10 is labelled N_s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,7 +102,7 @@
 <use xlink:href="#glyph-2-2" x="35.852" y="49.464"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="110.74" y="49.519"/>
+<use xlink:href="#glyph-2-3" x="101.076" y="49.519"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="198.114" y="49.519"/>
@@ -111,8 +111,8 @@
 <use xlink:href="#glyph-2-5" x="273.03" y="49.464"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="64.968" y="85.343"/>
-<use xlink:href="#glyph-2-2" x="68.192" y="85.343"/>
+<use xlink:href="#glyph-2-3" x="52.078" y="85.343"/>
+<use xlink:href="#glyph-2-2" x="55.303" y="85.343"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="110.74" y="85.399"/>
@@ -123,9 +123,9 @@
 <use xlink:href="#glyph-2-4" x="159.737" y="85.399"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="31.681" y="121.223"/>
-<use xlink:href="#glyph-2-2" x="34.905" y="121.223"/>
-<use xlink:href="#glyph-2-2" x="38.13" y="121.223"/>
+<use xlink:href="#glyph-2-3" x="15.567" y="121.223"/>
+<use xlink:href="#glyph-2-2" x="18.792" y="121.223"/>
+<use xlink:href="#glyph-2-2" x="22.016" y="121.223"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="64.968" y="121.223"/>

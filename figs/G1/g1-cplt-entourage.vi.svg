@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.5pt" height="155.15pt" viewBox="0 0 298.5 155.15">
 <!-- figure g1-cplt-entourage from figs/G1/g1-cplt-entourage.py, function entourage; fig:cplt-entourage -->
-<metadata id="m3-figure">{"name": "g1-cplt-entourage", "source": "figs/G1/g1-cplt-entourage.py", "function": "entourage", "labels": ["fig:cplt-entourage"], "sha256": "3421f6571da42cbcdd8c3541382bc072d589cf6e4668c1f2a88ae2d9a497f854", "alt": "Two panels, each a unit square with its diagonal. Left: a shaded band of width epsilon on each side of the diagonal, labelled U, and a thick vertical segment through a point x on the bottom edge, the part of the vertical line at x inside the band, labelled U[x]. Right: the same band U lightly shaded, with a narrower band V of half the width darker inside it, and three points (x, y), (y, z) in V and (x, z) in U."}</metadata>
+<metadata id="m3-figure">{"name": "g1-cplt-entourage", "source": "figs/G1/g1-cplt-entourage.py", "function": "entourage", "labels": ["fig:cplt-entourage"], "sha256": "fdaff5b721ad2d6c3e3eed1d3b4e1e94298b708d3e010504df0a51c4ef8e6ec2", "alt": "Two panels, each a unit square with its diagonal. Left: a shaded band of width epsilon on each side of the diagonal, labelled U, and a thick vertical segment through a point x on the bottom edge, the part of the vertical line at x inside the band, labelled U[x]. Right: the same band U lightly shaded, with a narrower band V of half the width darker inside it, and three points (x, y), (y, z) in V and (x, z) in U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,17 +117,17 @@
 <use xlink:href="#glyph-0-0" x="165.725" y="13.356"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="205.58" y="78.768"/>
-<use xlink:href="#glyph-2-2" x="207.344" y="78.768"/>
+<use xlink:href="#glyph-2-1" x="187.692" y="73.146"/>
+<use xlink:href="#glyph-2-2" x="189.456" y="73.146"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="210.024" y="78.768"/>
+<use xlink:href="#glyph-2-3" x="192.136" y="73.146"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="211.937" y="78.768"/>
+<use xlink:href="#glyph-2-4" x="194.048" y="73.146"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="214.612" y="78.768"/>
+<use xlink:href="#glyph-2-5" x="196.723" y="73.146"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="219.508" y="64.842"/>

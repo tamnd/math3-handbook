@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/08-computably-enumerable/summary.md
-source_hash: "51a88c24"
+source_hash: "79001744"
 translator: agent
 reviewed_by: ""
 ---

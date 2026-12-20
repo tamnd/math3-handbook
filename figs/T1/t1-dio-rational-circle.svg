@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.25pt" height="190.24pt" viewBox="0 0 203.25 190.24">
 <!-- figure t1-dio-rational-circle from figs/T1/t1-dio-rational-circle.py, function plot; fig:dio-rational-circle -->
-<metadata id="m3-figure">{"name": "t1-dio-rational-circle", "source": "figs/T1/t1-dio-rational-circle.py", "function": "plot", "labels": ["fig:dio-rational-circle"], "sha256": "b1cda67714d1318dfee13a25d080129895a391480774a88f882dfa8367a78688", "alt": "The unit circle with the point (-1, 0) marked. A line through (-1, 0) with slope t = 1/2 crosses the y-axis at (0, t) and meets the circle again at the point (3/5, 4/5)."}</metadata>
+<metadata id="m3-figure">{"name": "t1-dio-rational-circle", "source": "figs/T1/t1-dio-rational-circle.py", "function": "plot", "labels": ["fig:dio-rational-circle"], "sha256": "e053999bc8720061b0ecadf19889ced6109a5004683d85733022f83a5831b602", "alt": "The unit circle with the point (-1, 0) marked. A line through (-1, 0) with slope t = 1/2 crosses the y-axis at (0, t) and meets the circle again at the point (3/5, 4/5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,14 +81,14 @@
 <use xlink:href="#glyph-1-0" x="91.475" y="104.902"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="3.504" y="105.638"/>
-<use xlink:href="#glyph-2-1" x="5.977" y="105.638"/>
-<use xlink:href="#glyph-2-2" x="10.478" y="105.638"/>
-<use xlink:href="#glyph-2-3" x="13.708" y="105.638"/>
+<use xlink:href="#glyph-2-0" x="3.504" y="91.271"/>
+<use xlink:href="#glyph-2-1" x="5.977" y="91.271"/>
+<use xlink:href="#glyph-2-2" x="10.478" y="91.271"/>
+<use xlink:href="#glyph-2-3" x="13.708" y="91.271"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="16.389" y="105.638"/>
-<use xlink:href="#glyph-2-5" x="19.619" y="105.638"/>
+<use xlink:href="#glyph-2-4" x="16.389" y="91.271"/>
+<use xlink:href="#glyph-2-5" x="19.619" y="91.271"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="81.692" y="54.99"/>
@@ -102,26 +102,26 @@
 <use xlink:href="#glyph-2-5" x="92.181" y="54.99"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-2-7" x="147.16" y="40.239"/>
+<use xlink:href="#glyph-2-7" x="134.232" y="30.446"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-3-0" x="151.414" y="36.821"/>
+<use xlink:href="#glyph-3-0" x="138.486" y="27.028"/>
 </g>
-<path fill="none" stroke-width="0.453" stroke="#84962c" stroke-miterlimit="10" d="M -76.48 71.57 L -74.17 71.57 " transform="matrix(0.996, 0, 0, -0.996, 227.589, 109.636)"/>
+<path fill="none" stroke-width="0.453" stroke="#84962c" stroke-miterlimit="10" d="M -76.48 71.57 L -74.16 71.57 " transform="matrix(0.996, 0, 0, -0.996, 214.661, 99.843)"/>
 <g fill="#84962c">
-<use xlink:href="#glyph-3-1" x="151.414" y="43.49"/>
-</g>
-<g fill="#84962c">
-<use xlink:href="#glyph-2-3" x="154.911" y="40.156"/>
+<use xlink:href="#glyph-3-1" x="138.486" y="33.697"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-3-2" x="158.788" y="36.821"/>
-</g>
-<path fill="none" stroke-width="0.453" stroke="#84962c" stroke-miterlimit="10" d="M -69.07 71.57 L -66.76 71.57 " transform="matrix(0.996, 0, 0, -0.996, 227.589, 109.636)"/>
-<g fill="#84962c">
-<use xlink:href="#glyph-3-1" x="158.788" y="43.49"/>
+<use xlink:href="#glyph-2-3" x="141.984" y="30.362"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-2-8" x="162.286" y="40.239"/>
+<use xlink:href="#glyph-3-2" x="145.86" y="27.028"/>
+</g>
+<path fill="none" stroke-width="0.453" stroke="#84962c" stroke-miterlimit="10" d="M -69.08 71.57 L -66.76 71.57 " transform="matrix(0.996, 0, 0, -0.996, 214.661, 99.843)"/>
+<g fill="#84962c">
+<use xlink:href="#glyph-3-1" x="145.86" y="33.697"/>
+</g>
+<g fill="#84962c">
+<use xlink:href="#glyph-2-8" x="149.358" y="30.446"/>
 </g>
 </svg>

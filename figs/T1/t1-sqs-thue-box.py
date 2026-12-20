@@ -28,5 +28,5 @@ def box(c):
     for (x, y), r in RES.items():
         hot = (x, y) in COLL[0]
         c.point((x, y), color="series2" if hot else "series1", r=1.8 if hot else 1.4)
-        c.label((x, y), str(r), pos="above right", size="scriptsize", math=False, gap=1.0,
-                color="series2" if hot else "ink")
+        pos = "above left" if (x, y) == (0, 0) else "above right"
+        c.label((x, y), str(r), pos=pos, size="scriptsize", math=False, gap=1.0, color="series2" if hot else "ink")

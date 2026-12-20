@@ -43,8 +43,14 @@ The proof starts from the metric completion of @thm:cmpl-completion-exists, whos
 
 If $X$ is a dense subspace of a Banach space $Y$, then $Y$ with the inclusion is a completion of $X$. For example, the polynomials $P$ with the sup norm on $[0, 1]$ are not complete (@exr:nsp-polynomials-incomplete). By the Weierstrass approximation theorem (@thm:weierstrass-approximation), $P$ is dense in the Banach space $C[0, 1]$, so the completion of $P$ is $C[0, 1]$. In the same way, the completion of $C[0, 1]$ with the norm $\lVert \cdot \rVert_1$ is $L^1[0, 1]$ (@prop:cmpl-l1-incomplete). Indeed, extend $f \in L^1[0, 1]$ by $0$ to $\mathbb{R}$, take a continuous $g$ with compact support close to it in $L^1(\mathbb{R})$ (@thm:lsp-dense), and restrict $g$ to $[0, 1]$.
 
+::: example ex:bsp-c00-completion (The completion of $c_{00}$ in $\ell^1$)
+Give the space $c_{00}$ of finite sequences the norm $\lVert \cdot \rVert_1$. Let $x^{(n)} = (1, \frac14, \frac19, \ldots, \frac1{n^2}, 0, 0, \ldots)$. For $m > n$,
+$$ \lVert x^{(m)} - x^{(n)} \rVert_1 = \sum_{k = n + 1}^{m} \frac1{k^2} < \sum_{k = n + 1}^{\infty} \frac1{k (k - 1)} = \frac1n , $$
+so $(x^{(n)})$ is a Cauchy sequence. In $\ell^1$ it converges to $x = (1/k^2)_k$, with $\lVert x - x^{(n)} \rVert_1 < 1/n$. Each term of $x$ is nonzero, so $x \notin c_{00}$, and the sequence has no limit in $c_{00}$. Each $y \in \ell^1$ is the limit of its truncations, since $\sum_{k > n} |y_k| \to 0$. So $c_{00}$ is dense in the Banach space $\ell^1$, and its completion is $\ell^1$.
+:::
+
 ::: check chk:bsp-complete
 1. Let $u_k(x) = x^k / k!$ on $[0, 1]$. Show that $\sum u_k$ converges absolutely in $C[0, 1]$, and give a bound for $\lVert e^x - s_n \rVert_\infty$.
-2. Is $c_{00}$ with the norm $\lVert \cdot \rVert_1$ complete? What is its completion?
+2. Is $c_{00}$ with the norm $\lVert \cdot \rVert_2$ complete? What is its completion?
 3. In the proof of @thm:bsp-ellp-complete, why do we let $L \to \infty$ before $K \to \infty$?
 :::

@@ -22,7 +22,7 @@ def plot(c):
     c.axes(-1.3, 1.35, -1.25, 1.25, xlabel="x", ylabel="y", xticks=[], yticks=[], over=0.05, grid=False)
     c.circle((0, 0), 1, color="ink")
     c.segment((-1.25, -0.125), (1.3, 1.15), color="accent")
-    c.point((-1, 0), label="(-1, 0)", pos="below left", size="scriptsize")
+    c.point((-1, 0), label="(-1, 0)", pos="above left", size="scriptsize")
     c.point((0, 0.5), label="(0, t)", pos="above left", size="scriptsize")
-    c.point((float(X), float(Y)), color="accent", label=r"\left(\tfrac35, \tfrac45\right)", pos="right",
+    c.point((float(X), float(Y)), color="accent", label=r"\left(\tfrac35, \tfrac45\right)", pos=70,
             size="scriptsize")
