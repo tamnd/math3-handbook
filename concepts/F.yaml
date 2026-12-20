@@ -5302,6 +5302,52 @@
     vi: lý thuyết kiểu đồng luân
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
+- id: kernel-expression
+  term:
+    en: kernel expression
+    vi: biểu thức của nhân kiểm tra
+  forms:
+    en: [kernel expressions]
+  home: F7/12-lean-kernel/02-lkern-expressions
+  prerequisites: [proof-kernel, de-bruijn-index]
+- id: delta-reduction
+  term:
+    en: δ-reduction
+    vi: phép δ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: zeta-reduction
+  term:
+    en: ζ-reduction
+    vi: phép ζ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: structure-eta
+  term:
+    en: η for structures
+    vi: η cho cấu trúc
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [eta-reduction, structure-type, definitional-equality]
+- id: diaconescu-theorem
+  term:
+    en: Diaconescu's theorem
+    vi: định lý Diaconescu
+  home: F7/12-lean-kernel/05-lkern-axioms
+  prerequisites: [axiom-of-choice, propositional-extensionality, function-extensionality]
+- id: axiom-dependency
+  term:
+    en: axioms of a declaration
+    vi: các tiên đề của một khai báo
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [standard-axioms, proof-kernel]
+- id: independent-checker
+  term:
+    en: independent checker
+    vi: trình kiểm tra độc lập
+  forms:
+    en: [independent checkers]
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [proof-kernel, de-bruijn-criterion]
 - id: many-one-reduction
   term:
     en: many-one reduction

@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-lkern-lazy.py in Vietnamese.
+'$\mathrm{two} \equiv s\,(s\,z)$: four steps': '$\mathrm{two} \equiv s\,(s\,z)$: bốn bước'
+'$\mathrm{two} \equiv s \,( s \,z )$': '$\mathrm{two} \equiv s \,( s \,z )$'
+'$\mathrm{twice} \,s \,z \equiv s \,( s \,z )$': '$\mathrm{twice} \,s \,z \equiv s \,( s \,z )$'
+'$\delta \,\mathrm{two}$': '$\delta \,\mathrm{two}$'
+'$\delta \,\mathrm{twice}$': '$\delta \,\mathrm{twice}$'
+'$\mathrm{two} \equiv \mathrm{twice}\,s\,z$: heights 2 and 1': '$\mathrm{two} \equiv \mathrm{twice}\,s\,z$: độ cao 2 và 1'
+'$\mathrm{two} \equiv \mathrm{twice} \,s \,z$': '$\mathrm{two} \equiv \mathrm{twice} \,s \,z$'
+'$\mathrm{twice} \,s \,z \equiv \mathrm{twice} \,s \,z$': '$\mathrm{twice} \,s \,z \equiv \mathrm{twice} \,s \,z$'
+'same head: compare arguments': 'cùng đầu: so sánh các đối số'
+'twice is never unfolded': 'twice không bao giờ được mở'

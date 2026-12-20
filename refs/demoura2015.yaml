@@ -1,0 +1,16 @@
+key: demoura2015
+type: chapter
+authors: [Leonardo de Moura, Soonho Kong, Jeremy Avigad, Floris van Doorn, Jakob von Raumer]
+last_names: [de Moura, Kong, Avigad, van Doorn, von Raumer]
+title: The Lean theorem prover (system description)
+booktitle: Automated Deduction, CADE-25
+editors: [Amy P. Felty, Aart Middeldorp]
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 9195
+pages: 378-388
+year: 2015
+doi: 10.1007/978-3-319-21401-6_26
+isbn: 978-3-319-21400-9
+open: false
+note: The first description of Lean, with its small kernel for the calculus of inductive constructions, its universe levels and its separation of the elaborator from the kernel.

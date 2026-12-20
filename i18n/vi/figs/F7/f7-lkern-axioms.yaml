@@ -1,0 +1,13 @@
+# The labels of figs/F7/f7-lkern-axioms.py in Vietnamese.
+'Nat.Prime.two\_le': 'Nat.Prime.two\_le'
+'Nat.gcd\_comm': 'Nat.gcd\_comm'
+'Nat.exists\_infinite\_primes': 'Nat.exists\_infinite\_primes'
+'propext': 'propext'
+'Quot.sound': 'Quot.sound'
+'Classical.choice': 'Classical.choice'
+'a simp lemma': 'một bổ đề simp'
+'eq\_false': 'eq\_false'
+'forall\_const, a simp lemma': 'forall\_const, một bổ đề simp'
+'equation of Nat.gcd, funext': 'phương trình của Nat.gcd, funext'
+'forall\_congr, funext': 'forall\_congr, funext'
+'Classical.propDecidable': 'Classical.propDecidable'

@@ -1,0 +1,13 @@
+# The labels of figs/F7/f7-lkern-opening.py in Vietnamese.
+'source text': 'văn bản nguồn'
+'parser': 'bộ phân tích cú pháp'
+'elaborator': 'bộ tinh chế'
+'kernel': 'nhân kiểm tra'
+'environment': 'môi trường'
+'tactics, simp, decide, type classes': 'tactic, simp, decide, lớp kiểu'
+'declaration': 'khai báo'
+'no metavariables': 'không có biến meta'
+'trusted': 'được tin cậy'
+'.olean file, export': 'tệp .olean, bản xuất'
+'independent checkers': 'trình kiểm tra độc lập'
+'yes or no': 'có hoặc không'
