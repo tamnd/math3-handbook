@@ -1,0 +1,11 @@
+key: weil1929
+type: article
+authors: [André Weil]
+title: "L'arithmétique sur les courbes algébriques"
+journal: Acta Mathematica
+volume: 52
+year: 1929
+pages: 281-315
+doi: 10.1007/BF02547409
+open: false
+note: In French. Weil's thesis. Extends Mordell's theorem to Jacobians of curves over number fields, that is, the divisor classes of degree 0 on such a curve form a finitely generated group. It does not treat general abelian varieties.

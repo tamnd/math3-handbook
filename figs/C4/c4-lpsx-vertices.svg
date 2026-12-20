@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.17pt" height="172.46pt" viewBox="0 0 354.17 172.46">
-<!-- figure c4-lpsx-vertices from figs/C4/c4-lpsx-vertices.py, function walks; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-vertices", "source": "figs/C4/c4-lpsx-vertices.py", "function": "walks", "labels": [], "sha256": "d3f79d885aee27979330f1debd93af78721b8cc122d5c437036a523d1144aa5a", "alt": "Two copies of a unit cube with one corner cut off, drawn as ten vertices and fifteen edges. (a) Accent arrows along three edges from the origin up to (0, 0, 1), across to (0, 1, 1) and on to (1/2, 1, 1): Dantzig's rule, 3 pivots. (b) Accent arrows along four edges from the origin to (1, 0, 0), (1, 1, 0), (1, 1, 1/2) and (1/2, 1, 1): Bland's rule, 4 pivots. Both paths end at the same vertex."}</metadata>
+<!-- figure c4-lpsx-vertices from figs/C4/c4-lpsx-vertices.py, function walks; fig:lpsx-vertices -->
+<metadata id="m3-figure">{"name": "c4-lpsx-vertices", "source": "figs/C4/c4-lpsx-vertices.py", "function": "walks", "labels": ["fig:lpsx-vertices"], "sha256": "d3f79d885aee27979330f1debd93af78721b8cc122d5c437036a523d1144aa5a", "alt": "Two copies of a unit cube with one corner cut off, drawn as ten vertices and fifteen edges. (a) Accent arrows along three edges from the origin up to (0, 0, 1), across to (0, 1, 1) and on to (1/2, 1, 1): Dantzig's rule, 3 pivots. (b) Accent arrows along four edges from the origin to (1, 0, 0), (1, 1, 0), (1, 1, 1/2) and (1/2, 1, 1): Bland's rule, 4 pivots. Both paths end at the same vertex."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

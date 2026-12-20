@@ -1,0 +1,9 @@
+title: "Các định lý hàm tử liên hợp"
+budget: 28
+concepts: [weakly-initial-set, comma-category, solution-set-condition, general-adjoint-functor-theorem, subobject, well-powered-category, coseparating-set, special-adjoint-functor-theorem]
+figures: [f6-aft-question, f6-aft-weakly-initial, f6-aft-solution-set, f6-aft-general, f6-aft-free-group, f6-aft-stone-cech, f6-aft-subobjects, f6-aft-coseparator]
+sources: [freyd1964, gaifman1964, hales1964, kan1958, maclane1998, riehl2016, leinster2014, mathlib2026]
+source: content/F6-category-theory/07-adjoint-functor-theorems/chapter.yaml
+source_hash: "52f83f8d"
+translator: agent
+reviewed_by: ""

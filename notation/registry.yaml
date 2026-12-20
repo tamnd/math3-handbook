@@ -683,6 +683,9 @@ symbols:
     meaning: the correlation coefficient of a list of pairs
     concept: data-correlation-coefficient
     volume: S22
+    local:
+      - scope: T4
+        meaning: the rank of the group E(Q) of an elliptic curve over Q
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -809,6 +812,8 @@ symbols:
         scope: A4/06-irreducibility
       - meaning: an algebraic closure of a field K, as \overline{K}
         scope: A5/11-algebraic-closure
+      - meaning: the complement N \ A of a set A of natural numbers, as \overline{A}
+        scope: F5/08-computably-enumerable
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1403,6 +1408,8 @@ symbols:
     local:
       - meaning: the degree of a nonzero polynomial f, the largest power of x with a nonzero coefficient
         scope: A4/05-polynomial-rings
+      - meaning: the degree of a smooth map F between compact connected oriented manifolds of the same dimension
+        scope: G4/10-de-rham
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1434,6 +1441,8 @@ symbols:
         scope: T1/06-sums-of-squares
       - meaning: the Euler characteristic V - E + F of a triangulation, of a regular region or of a compact surface
         scope: G3/10-global-gauss-bonnet
+      - meaning: the Euler characteristic of a manifold M, the alternating sum of its Betti numbers
+        scope: G4/10-de-rham
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -1445,6 +1454,8 @@ symbols:
     local:
       - scope: D12
         meaning: the inverse Ackermann function, the least k with A_k(1) >= n
+      - scope: T4/04-mordell
+        meaning: the map from E(Q) to Q^x/Q^x2 that sends a point to the class of its x-coordinate
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -1688,6 +1699,8 @@ symbols:
     local:
       - meaning: a test function, the chance phi(x) that a randomized test rejects at the data x
         scope: P2/06-hypothesis-tests
+      - scope: T4/04-mordell
+        meaning: the 2-isogeny from y^2 = x^3 + ax^2 + bx to y^2 = x^3 - 2ax^2 + (a^2 - 4b)x
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -1697,6 +1710,8 @@ symbols:
         scope: P2/11-analysis-of-variance
       - meaning: the Cayley map z to i(1 + z)/(1 - z) from the disc to the upper half-plane
         scope: G2/11-disc-half-plane
+      - scope: T4/04-mordell
+        meaning: the 2-isogeny back from y^2 = x^3 - 2ax^2 + (a^2 - 4b)x to y^2 = x^3 + ax^2 + bx
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -2916,6 +2931,9 @@ symbols:
     meaning: the set of the subformulas of a formula
     concept: subformula
     volume: F2
+    local:
+      - meaning: the subobjects of an object X
+        scope: F6/07-adjoint-functor-theorems
   - latex: '\operatorname{var}(.)'
     meaning: the set of the variables that occur in a formula
     concept: propositional-variable
@@ -3201,6 +3219,8 @@ symbols:
     local:
       - scope: C4/04-lagrange-duality
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
+      - scope: T4
+        meaning: the height max(|p|, |q|) of a rational number p/q in lowest terms
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -3296,6 +3316,9 @@ symbols:
     meaning: the Hartogs number of A, the least ordinal that does not inject into A
     concept: hartogs-number
     volume: F3
+    local:
+      - scope: T4
+        meaning: the logarithmic height log H(x) of a rational number, and the naive height h(x(P)) of a point
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -3472,6 +3495,9 @@ symbols:
     meaning: the bias b_T(\theta) of an estimator T of g(\theta), the mean of T under P_\theta minus g(\theta)
     concept: estimator-bias
     volume: P2
+    local:
+      - meaning: the k-th Betti number b_k(M) of a manifold, the dimension of H^k(M)
+        scope: G4/10-de-rham
   - latex: '\operatorname{MSE}_{.}(.)'
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
@@ -3531,6 +3557,9 @@ symbols:
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
     volume: C3
+    local:
+      - scope: T4/04-mordell
+        meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4216,6 +4245,9 @@ symbols:
     meaning: the product of the differences alpha_i - alpha_j with i < j of the roots of a polynomial, whose square is the discriminant up to a factor
     concept: polynomial-discriminant
     volume: A5
+    local:
+      - meaning: the connecting map of the Mayer-Vietoris sequence
+        scope: G4/10-de-rham
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -4746,6 +4778,11 @@ symbols:
     meaning: the inverse image of subsets under a map f
     concept: preimage
     volume: F6
+  # F6 Category Theory, Chapter 7
+  - latex: '(X \downarrow G)'
+    meaning: the comma category of the morphisms from X to the values of a functor G
+    concept: comma-category
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
@@ -4961,6 +4998,19 @@ symbols:
   - latex: '\operatorname{div} X'
     meaning: the divergence of a vector field X on a Riemannian manifold
     concept: riemannian-divergence
+    volume: G4
+  # G4 Manifolds, Chapter 10
+  - latex: 'H^{.}(.)'
+    meaning: the k-th de Rham cohomology group H^k(M) of a manifold M
+    concept: de-rham-cohomology
+    volume: G4
+  - latex: '[\omega]'
+    meaning: the cohomology class of a closed form omega
+    concept: cohomology-class
+    volume: G4
+  - latex: 'F^*'
+    meaning: the map induced on cohomology by a smooth map F
+    concept: induced-map-cohomology
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
@@ -5351,4 +5401,12 @@ symbols:
   - latex: '\tilde{P}'
     meaning: the reduction modulo p of a point P of E(Q), a point of the reduced curve
     concept: reduction-of-curve
+    volume: T4
+  # T4 Elliptic Curves, Chapter 4
+  - latex: '\hat{h}(.)'
+    meaning: the canonical height of a point P, the limit of h(2^n P)/4^n
+    concept: canonical-height
+    volume: T4
+  - latex: '\bar{E}'
+    meaning: the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny
     volume: T4

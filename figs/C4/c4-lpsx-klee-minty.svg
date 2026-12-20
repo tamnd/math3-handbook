@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.78pt" height="166.8pt" viewBox="0 0 365.78 166.8">
-<!-- figure c4-lpsx-klee-minty from figs/C4/c4-lpsx-klee-minty.py, function klee; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-klee-minty", "source": "figs/C4/c4-lpsx-klee-minty.py", "function": "klee", "labels": [], "sha256": "2f2e30560b30723df701b81e2dd4ba45ec298aa4d6b188bcf0ed3ff1e6978575", "alt": "Two panels. (a) A slightly squeezed cube in space drawn with grey edges; accent arrows run along seven of its edges from the origin and visit all eight vertices before they stop at the top vertex above the origin. (b) Pivot counts for n from 3 to 10 on a logarithmic scale: the accent dots of Dantzig's rule rise in a straight line from 7 to 1023, and the black dots of Bland's rule rise more slowly from 5 to 177."}</metadata>
+<!-- figure c4-lpsx-klee-minty from figs/C4/c4-lpsx-klee-minty.py, function klee; fig:lpsx-klee-minty -->
+<metadata id="m3-figure">{"name": "c4-lpsx-klee-minty", "source": "figs/C4/c4-lpsx-klee-minty.py", "function": "klee", "labels": ["fig:lpsx-klee-minty"], "sha256": "2f2e30560b30723df701b81e2dd4ba45ec298aa4d6b188bcf0ed3ff1e6978575", "alt": "Two panels. (a) A slightly squeezed cube in space drawn with grey edges; accent arrows run along seven of its edges from the origin and visit all eight vertices before they stop at the top vertex above the origin. (b) Pivot counts for n from 3 to 10 on a logarithmic scale: the accent dots of Dantzig's rule rise in a straight line from 7 to 1023, and the black dots of Bland's rule rise more slowly from 5 to 177."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

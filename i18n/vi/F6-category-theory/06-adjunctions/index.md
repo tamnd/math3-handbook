@@ -12,7 +12,7 @@ Mỗi tập trước đều có một vật tự do. Nhóm tự do trên một t
 Một ánh xạ từ một tập hai phần tử đến $S_3$ và đồng cấu từ nhóm tự do mà nó xác định. Bên trái: tập $S = \{a, b\}$, phép nhúng các phần tử sinh $\eta_S \colon S \to U F(S)$, một ánh xạ $\varphi \colon S \to U(S_3)$, và đồng cấu $\bar\varphi \colon F(S) \to S_3$, với ánh xạ nền $U(\bar\varphi)$ vẽ nét đứt và $U(\bar\varphi) \circ \eta_S = \varphi$. Bên phải: các từ $e$, $a$, $b$, $ab$, $ba$ và $b^2$ của $F(S)$ và ảnh của chúng trong $S_3$, với $\varphi(a) = (1\,2)$ và $\varphi(b) = (1\,2\,3)$. Chương trình tính giá trị của mọi từ rút gọn có độ dài nhiều nhất $4$. Nó kiểm tra rằng $\bar\varphi(uv) = \bar\varphi(u) \bar\varphi(v)$ với mọi $u$ và $v$ như vậy mà $uv$ có độ dài nhiều nhất $4$, rằng $\bar\varphi$ trùng với $\varphi$ trên $a$ và $b$, và rằng $\bar\varphi$ là toàn ánh lên $S_3$.
 :::
 
-Chương này đọc tính chất phổ dụng như một song ánh giữa hai tập Hom, mỗi tập nằm trong một trong hai phạm trù:
+Chương này đọc tính chất phổ dụng như một song ánh giữa hai tập hom, mỗi tập nằm trong một trong hai phạm trù:
 $$ \mathsf{Grp}(F(S), G) \cong \mathsf{Set}(S, U(G)) . $$
 Ở đây $F$ là hàm tử tự do và $U$ là hàm tử quên. Song ánh này tự nhiên theo $S$ và theo $G$, và một song ánh tự nhiên như vậy là một phép liên hợp. Hàm tử tự do là liên hợp trái của hàm tử quên.
 
@@ -24,8 +24,8 @@ Một gói Go `galois` tính các liên hợp của các ánh xạ đơn điệu
 
 Sau chương này, bạn có thể:
 
-- viết các tính chất phổ dụng của nhóm tự do, môđun tự do, vành đa thức và abel hóa dưới dạng các song ánh tự nhiên giữa các tập Hom;
-- định nghĩa một phép liên hợp bằng các tập Hom, bằng một đơn vị và một đối đơn vị với các đẳng thức tam giác, và bằng các mũi tên phổ dụng, và chuyển qua lại giữa ba định nghĩa;
+- viết các tính chất phổ dụng của nhóm tự do, môđun tự do, vành đa thức và abel hóa dưới dạng các song ánh tự nhiên giữa các tập hom;
+- định nghĩa một phép liên hợp bằng các tập hom, bằng một đơn vị và một đối đơn vị với các đẳng thức tam giác, và bằng các mũi tên phổ dụng, và chuyển qua lại giữa ba định nghĩa;
 - nhận ra các phép liên hợp chuẩn giữa tập, nhóm, vành, không gian và tập sắp thứ tự bộ phận, và quyết định trong các trường hợp đơn giản xem một hàm tử có liên hợp trái hay liên hợp phải hay không;
 - mô tả một phạm trù con phản xạ, và tính phản xạ vào các nhóm abel, vào các không gian Hausdorff và vào các không gian Hausdorff compact;
 - chứng minh rằng liên hợp là duy nhất, rằng các phép liên hợp hợp thành được, và rằng liên hợp phải bảo toàn giới hạn, và dùng điều này để chỉ ra rằng một hàm tử không có liên hợp;

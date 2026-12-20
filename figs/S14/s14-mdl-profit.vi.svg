@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.05pt" height="191.77pt" viewBox="0 0 229.05 191.77">
 <!-- figure s14-mdl-profit from figs/S14/s14-mdl-profit.py, function profit; fig:mdl-profit -->
-<metadata id="m3-figure">{"name": "s14-mdl-profit", "source": "figs/S14/s14-mdl-profit.py", "function": "profit", "labels": ["fig:mdl-profit"], "sha256": "cb6999522d7fcbeed772be5f0b08fb2aabf72b094fd129bafc841b5090ab1ece", "alt": "A coordinate plane with the number of bracelets across, from 0 to 40, and the amount up, from 0 to 320. The cost line C = 3n + 120 starts at 120 and rises slowly. The income line R = 8n starts at the origin and rises steeply. They cross at the break-even point (24, 192). The thin region between the lines to the left of the crossing is marked loss, and the region between them to the right is marked profit."}</metadata>
+<metadata id="m3-figure">{"name": "s14-mdl-profit", "source": "figs/S14/s14-mdl-profit.py", "function": "profit", "labels": ["fig:mdl-profit"], "sha256": "281fcc54bdef5e2a216edaf84f4e25704f2324d4d450d9d3ee7f123bbe81ea5c", "alt": "A coordinate plane with the number of bracelets across, from 0 to 40, and the amount up, from 0 to 320. The cost line C = 3n + 120 starts at 120 and rises slowly. The income line R = 8n starts at the origin and rises steeply. They cross at the break-even point (24, 192). The thin region between the lines to the left of the crossing is marked loss, and the region between them to the right is marked profit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -261,8 +261,8 @@
 <use xlink:href="#glyph-0-12" x="40.403" y="139.15"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="135.517" y="66.485"/>
-<use xlink:href="#glyph-0-13" x="137.612" y="66.485"/>
-<use xlink:href="#glyph-0-9" x="141.24" y="66.485"/>
+<use xlink:href="#glyph-0-11" x="142.518" y="70.86"/>
+<use xlink:href="#glyph-0-13" x="144.613" y="70.86"/>
+<use xlink:href="#glyph-0-9" x="148.241" y="70.86"/>
 </g>
 </svg>

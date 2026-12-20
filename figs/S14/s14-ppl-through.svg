@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.6pt" height="217.19pt" viewBox="0 0 216.6 217.19">
 <!-- figure s14-ppl-through from figs/S14/s14-ppl-through.py, function through; fig:ppl-through -->
-<metadata id="m3-figure">{"name": "s14-ppl-through", "source": "figs/S14/s14-ppl-through.py", "function": "through", "labels": ["fig:ppl-through"], "sha256": "83665c542331494ccb13bf837f71568229132efcac77460fc2a07eb43e4bccf6", "alt": "A coordinate plane from -1 to 9 across and -2 to 8 up. The line y = 2x - 1 rises steeply on the left. A dashed line parallel to it, y = 2x - 11, passes through the point P = (7, 3). A third line through P falls gently and meets the first line at (3, 5), where a square mark shows a right angle. The segment from P to (3, 5) is drawn thick."}</metadata>
+<metadata id="m3-figure">{"name": "s14-ppl-through", "source": "figs/S14/s14-ppl-through.py", "function": "through", "labels": ["fig:ppl-through"], "sha256": "41d9a0406f547ba1d34661e5b3bcc2eb50f90753b536bbe308f4a6b8c33e518b", "alt": "A coordinate plane from -1 to 9 across and -2 to 8 up. The line y = 2x - 1 rises steeply on the left. A dashed line parallel to it, y = 2x - 11, passes through the point P = (7, 3). A third line through P falls gently and meets the first line at (3, 5), where a square mark shows a right angle. The segment from P to (3, 5) is drawn thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -229,27 +229,27 @@
 <use xlink:href="#glyph-0-5" x="174.727" y="51.48"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="155.315" y="108.329"/>
+<use xlink:href="#glyph-0-6" x="156.445" y="116.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="163.131" y="108.329"/>
+<use xlink:href="#glyph-0-2" x="164.261" y="116.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="171.403" y="108.329"/>
-<use xlink:href="#glyph-0-8" x="174.583" y="108.329"/>
-<use xlink:href="#glyph-0-9" x="178.737" y="108.329"/>
+<use xlink:href="#glyph-0-7" x="172.533" y="116.085"/>
+<use xlink:href="#glyph-0-8" x="175.713" y="116.085"/>
+<use xlink:href="#glyph-0-9" x="179.867" y="116.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="182.194" y="108.329"/>
-<use xlink:href="#glyph-0-11" x="186.348" y="108.329"/>
+<use xlink:href="#glyph-0-10" x="183.324" y="116.085"/>
+<use xlink:href="#glyph-0-11" x="187.478" y="116.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="61.378" y="84.708"/>
-<use xlink:href="#glyph-0-10" x="64.558" y="84.708"/>
-<use xlink:href="#glyph-0-9" x="68.712" y="84.708"/>
+<use xlink:href="#glyph-0-7" x="61.661" y="86.205"/>
+<use xlink:href="#glyph-0-10" x="64.841" y="86.205"/>
+<use xlink:href="#glyph-0-9" x="68.995" y="86.205"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="72.16" y="84.708"/>
-<use xlink:href="#glyph-0-11" x="76.314" y="84.708"/>
+<use xlink:href="#glyph-0-12" x="72.443" y="86.205"/>
+<use xlink:href="#glyph-0-11" x="76.597" y="86.205"/>
 </g>
 </svg>

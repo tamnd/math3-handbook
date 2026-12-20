@@ -19,4 +19,4 @@ def multiply(c):
     q = meet(*L1, *L2)
     assert q == (3, 2) and 2 * (3 * q[0] - q[1]) + (q[0] + 2 * q[1]) == 21 and 7 * q[0] == 21
     vline(c, P, 3, BOX, color="ink", width=0.8, dash="dotted", label="7x = 21", pos="above")
-    dot(c, P, q, label="(3, 2)", pos="right", check=L1)
+    dot(c, P, q, label="(3, 2)", pos=30, check=L1)

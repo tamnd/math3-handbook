@@ -4591,3 +4591,122 @@
     vi: [các toán tử Laplace-Beltrami]
   home: G4/09-integration-stokes/07-stk-riemannian
   prerequisites: [riemannian-divergence, riemannian-gradient, laplacian]
+
+# G4 Manifolds, Chapter 10: De Rham cohomology.
+- id: de-rham-cohomology
+  term:
+    en: de Rham cohomology
+    vi: đối đồng điều de Rham
+  forms:
+    en: [de Rham group, de Rham groups, de Rham cohomology group]
+    vi: [nhóm de Rham, các nhóm de Rham]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [closed-form, exact-form, differential-form-on-manifold]
+- id: cohomology-class
+  term:
+    en: cohomology class
+    vi: lớp đối đồng điều
+  forms:
+    en: [cohomology classes, cohomologous]
+    vi: [các lớp đối đồng điều]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [de-rham-cohomology]
+- id: induced-map-cohomology
+  term:
+    en: induced map
+    vi: ánh xạ cảm sinh
+  forms:
+    en: [induced maps, induced map on cohomology]
+    vi: [các ánh xạ cảm sinh]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [de-rham-cohomology, pullback-of-form-manifold]
+- id: homotopy-operator
+  term:
+    en: homotopy operator
+    vi: toán tử đồng luân
+  forms:
+    en: [homotopy operators]
+    vi: [các toán tử đồng luân]
+  home: G4/10-de-rham/02-drc-homotopy
+  prerequisites: [differential-form-on-manifold, cartan-formula]
+- id: homotopy-invariance-de-rham
+  term:
+    en: homotopy invariance
+    vi: tính bất biến đồng luân
+  forms:
+    en: [homotopy invariance of de Rham cohomology]
+    vi: [bất biến đồng luân]
+  home: G4/10-de-rham/02-drc-homotopy
+  prerequisites: [homotopy-operator, smooth-homotopy, induced-map-cohomology]
+- id: mayer-vietoris-sequence
+  term:
+    en: Mayer-Vietoris sequence
+    vi: dãy Mayer-Vietoris
+  forms:
+    en: [Mayer-Vietoris sequences, Mayer-Vietoris]
+    vi: [các dãy Mayer-Vietoris]
+  home: G4/10-de-rham/03-drc-mayer-vietoris
+  prerequisites: [de-rham-cohomology, exact-sequence, connecting-homomorphism, partition-of-unity]
+- id: betti-number
+  term:
+    en: Betti number
+    vi: số Betti
+  forms:
+    en: [Betti numbers]
+    vi: [các số Betti]
+  home: G4/10-de-rham/04-drc-spheres-tori
+  prerequisites: [de-rham-cohomology]
+- id: euler-characteristic-of-manifold
+  term:
+    en: Euler characteristic of a manifold
+    vi: đặc trưng Euler của đa tạp
+  forms:
+    en: [Euler characteristics of manifolds]
+    vi: []
+  home: G4/10-de-rham/04-drc-spheres-tori
+  prerequisites: [betti-number, euler-characteristic]
+- id: degree-of-smooth-map
+  term:
+    en: degree of a smooth map
+    vi: bậc của ánh xạ trơn
+  forms:
+    en: [degrees of smooth maps, degree of a map, Brouwer degree]
+    vi: [bậc Brouwer]
+  home: G4/10-de-rham/06-drc-degree
+  prerequisites: [integral-of-form, orientable-manifold, regular-value, mod-2-degree, degree-of-circle-map]
+- id: hairy-ball-even-spheres
+  term:
+    en: hairy ball theorem for even spheres
+    vi: định lý quả cầu lông cho mặt cầu chẵn chiều
+  forms:
+    en: []
+    vi: []
+  home: G4/10-de-rham/06-drc-degree
+  prerequisites: [degree-of-smooth-map, hairy-ball-theorem]
+- id: good-cover
+  term:
+    en: good cover
+    vi: phủ tốt
+  forms:
+    en: [good covers]
+    vi: [các phủ tốt]
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology]
+- id: de-rham-theorem
+  term:
+    en: de Rham theorem
+    vi: định lý de Rham
+  forms:
+    en: [de Rham's theorem]
+    vi: []
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology, stokes-theorem-manifolds, homology-of-complex]
+- id: poincare-duality
+  term:
+    en: Poincaré duality
+    vi: đối ngẫu Poincaré
+  forms:
+    en: [Poincare duality]
+    vi: []
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology, integral-of-form, orientable-manifold]

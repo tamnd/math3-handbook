@@ -100,7 +100,7 @@ Cho $f \colon \{0, 1, 2, 3\} \to \{0, 1, 2\}$ là ánh xạ có bảng giá tr�
 :::
 
 ::: exercise exr:adj-lean-triangle {level=2 lean=true}
-Trong Mathlib, một phép liên hợp `adj : F ⊣ G` là một cấu trúc với các trường `unit` và `counit`, và trường `right_triangle_components` phát biểu đẳng thức tam giác thứ hai tại mỗi vật. Song ánh giữa các tập Hom là `adj.homEquiv X Y`, và `Adjunction.homEquiv_unit` phát biểu @eq:adj-transpose. Hãy chứng minh đẳng thức tam giác thứ hai, rồi chứng minh rằng chuyển vị của đối đơn vị $\varepsilon_Y$ là cấu xạ đồng nhất của $G(Y)$:
+Trong Mathlib, một phép liên hợp `adj : F ⊣ G` là một cấu trúc với các trường `unit` và `counit`, và trường `right_triangle_components` phát biểu đẳng thức tam giác thứ hai tại mỗi vật. Song ánh giữa các tập hom là `adj.homEquiv X Y`, và `Adjunction.homEquiv_unit` phát biểu @eq:adj-transpose. Hãy chứng minh đẳng thức tam giác thứ hai, rồi chứng minh rằng chuyển vị của đối đơn vị $\varepsilon_Y$ là cấu xạ đồng nhất của $G(Y)$:
 
 ```lean
 import Mathlib.CategoryTheory.Adjunction.Basic
@@ -123,7 +123,7 @@ Lưu ý rằng Mathlib viết phép hợp thành theo thứ tự của các mũi
 ## Cùng trao đổi
 
 - Nhóm tự do, nhóm abel tự do, môđun tự do và vành đa thức là bốn cách dựng trong các tập trước. Hãy giải thích cho một người bạn @def:adj-adjunction nói gì về cả bốn cùng lúc, và vì sao tính tự nhiên là một phần của định nghĩa.
-- Một phép liên hợp có thể được cho bởi các tập Hom, bởi một đơn vị và một đối đơn vị, hoặc bởi các mũi tên phổ dụng. Định nghĩa nào dễ kiểm tra nhất trong các ví dụ của @sec:adj-gallery, và định nghĩa nào dễ dùng nhất trong chứng minh?
+- Một phép liên hợp có thể được cho bởi các tập hom, bởi một đơn vị và một đối đơn vị, hoặc bởi các mũi tên phổ dụng. Định nghĩa nào dễ kiểm tra nhất trong các ví dụ của @sec:adj-gallery, và định nghĩa nào dễ dùng nhất trong chứng minh?
 - Một liên hợp phải bảo toàn giới hạn. Hãy thảo luận vì sao các hàm tử quên của đại số có liên hợp trái, trong khi hàm tử quên từ các trường đến các tập thì không.
 - Liên thông Galois xuất hiện trong tôpô, đại số, lý thuyết thứ tự và logic. Hãy tìm thêm một liên thông Galois trong một môn bạn biết, và mô tả các phần tử đóng của nó.
 - Một dự án nhỏ: với gói `galois`, hãy tìm mọi cặp ánh xạ đơn điệu giữa xích $0 < 1 < 2$ và tập sắp thứ tự bộ phận các tập con của $\{0, 1\}$ tạo thành liên thông Galois, và đếm chúng.

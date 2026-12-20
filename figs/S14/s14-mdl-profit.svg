@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.19pt" height="190.74pt" viewBox="0 0 220.19 190.74">
 <!-- figure s14-mdl-profit from figs/S14/s14-mdl-profit.py, function profit; fig:mdl-profit -->
-<metadata id="m3-figure">{"name": "s14-mdl-profit", "source": "figs/S14/s14-mdl-profit.py", "function": "profit", "labels": ["fig:mdl-profit"], "sha256": "cb6999522d7fcbeed772be5f0b08fb2aabf72b094fd129bafc841b5090ab1ece", "alt": "A coordinate plane with the number of bracelets across, from 0 to 40, and the amount up, from 0 to 320. The cost line C = 3n + 120 starts at 120 and rises slowly. The income line R = 8n starts at the origin and rises steeply. They cross at the break-even point (24, 192). The thin region between the lines to the left of the crossing is marked loss, and the region between them to the right is marked profit."}</metadata>
+<metadata id="m3-figure">{"name": "s14-mdl-profit", "source": "figs/S14/s14-mdl-profit.py", "function": "profit", "labels": ["fig:mdl-profit"], "sha256": "281fcc54bdef5e2a216edaf84f4e25704f2324d4d450d9d3ee7f123bbe81ea5c", "alt": "A coordinate plane with the number of bracelets across, from 0 to 40, and the amount up, from 0 to 320. The cost line C = 3n + 120 starts at 120 and rises slowly. The income line R = 8n starts at the origin and rises steeply. They cross at the break-even point (24, 192). The thin region between the lines to the left of the crossing is marked loss, and the region between them to the right is marked profit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,12 +257,12 @@
 <use xlink:href="#glyph-0-7" x="44.424" y="137.73"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="130.534" y="64.539"/>
-<use xlink:href="#glyph-0-1" x="134.655" y="64.539"/>
+<use xlink:href="#glyph-0-12" x="137.538" y="68.916"/>
+<use xlink:href="#glyph-0-1" x="141.659" y="68.916"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="137.554" y="64.539"/>
-<use xlink:href="#glyph-0-13" x="141.556" y="64.539"/>
-<use xlink:href="#glyph-0-6" x="146.003" y="64.539"/>
+<use xlink:href="#glyph-0-9" x="144.558" y="68.916"/>
+<use xlink:href="#glyph-0-13" x="148.56" y="68.916"/>
+<use xlink:href="#glyph-0-6" x="153.007" y="68.916"/>
 </g>
 </svg>

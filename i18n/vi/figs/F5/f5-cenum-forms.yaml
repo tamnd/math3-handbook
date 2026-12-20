@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-cenum-forms.py in Vietnamese.
+'$3.\ A = \emptyset \text{ or } A = \operatorname{ran} f, \ f \text{ total}$': '$3.\ A = \emptyset \text{ hoặc } A = \operatorname{ran} f, \ f \text{ toàn phần}$'
+'$\text{Kleene''s } T$': '$T \text{ của Kleene}$'
+'$\text{total is partial}$': '$\text{toàn phần là bộ phận}$'
+'$\text{search over } (u, t)$': '$\text{tìm trên các cặp } (u, t)$'

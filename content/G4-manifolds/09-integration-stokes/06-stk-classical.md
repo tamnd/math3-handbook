@@ -47,7 +47,7 @@ $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} 
 Apply @thm:stk-stokes to $\Phi_{\mathbf{F}}$, with $d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol}$. The boundary orientation puts the outward normal first, so it is the orientation of $\partial D$ by $\mathbf{N}$, and @lem:stk-dictionary turns $\int_{\partial D} \Phi_{\mathbf{F}}$ into the flux.
 :::
 
-This keeps @thm:gauss-general of N2 for smooth boundaries. Boundaries with edges, such as the cube, are manifolds with corners, as in @sec:stk-stokes.
+This recovers @thm:gauss-general of N2 for smooth boundaries. Domains with edges, such as the cube, are manifolds with corners, as in @sec:stk-stokes.
 
 ::: proposition prop:stk-classical-stokes (Stokes's theorem for surfaces)
 Let $S \subseteq \mathbb{R}^3$ be a compact oriented surface with boundary, with the unit normal $\mathbf{N}$ of its orientation, and let $\mathbf{F}$ be a smooth vector field near $S$. Then

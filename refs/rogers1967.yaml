@@ -1,0 +1,9 @@
+key: rogers1967
+type: book
+authors: [Hartley Rogers, Jr.]
+last_names: [Rogers]
+title: Theory of Recursive Functions and Effective Computability
+publisher: McGraw-Hill
+year: 1967
+open: false
+note: The standard text of classical recursion theory, written with informal algorithms; it treats index sets, the recursion theorem and recursively inseparable sets.

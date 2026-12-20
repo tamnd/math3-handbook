@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-cenum-rice-shapiro.py in Vietnamese.
+'$\mathcal{C} = \{ \psi : \psi \text{ takes the value } 0 \}$': '$\mathcal{C} = \{ \psi : \psi \text{ nhận giá trị } 0 \}$'
+'$\theta = \psi \text{ on } \{0, 1, 2\}$': '$\theta = \psi \text{ trên } \{0, 1, 2\}$'
+'$\theta(2) = 0, \text{ so } \theta \in \mathcal{C}$': '$\theta(2) = 0, \text{ nên } \theta \in \mathcal{C}$'

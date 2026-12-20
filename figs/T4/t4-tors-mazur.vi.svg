@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.02pt" viewBox="0 0 378.1 168.02">
 <!-- figure t4-tors-mazur from figs/T4/t4-tors-mazur.py, function mazur; fig:tors-mazur -->
-<metadata id="m3-figure">{"name": "t4-tors-mazur", "source": "figs/T4/t4-tors-mazur.py", "function": "mazur", "labels": ["fig:tors-mazur"], "sha256": "c9f135aad3853391fa3dd63e5560f3a720e9a9d0472b85ce328da07b5f942b41", "alt": "A bar chart with fifteen bars. The first eleven, in one colour, are labelled 1 to 10 and 12 and have those heights; a gap marks the missing 11. The last four, in a second colour, are labelled 2 x 2, 2 x 4, 2 x 6 and 2 x 8 and have heights 4, 8, 12 and 16."}</metadata>
+<metadata id="m3-figure">{"name": "t4-tors-mazur", "source": "figs/T4/t4-tors-mazur.py", "function": "mazur", "labels": ["fig:tors-mazur"], "sha256": "4ff593d86174d1b2418f82cf015bcd6f5d5ad5169674a0d21afd8975ac80f200", "alt": "A bar chart with fifteen bars. The first eleven, in one colour, are labelled 1 to 10 and 12 and have those heights; a gap marks the missing 11. The last four, in a second colour, are labelled 2 x 2, 2 x 4, 2 x 6 and 2 x 8 and have heights 4, 8, 12 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

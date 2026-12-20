@@ -21,7 +21,7 @@ def between(c):
     Y = M * X + B
     assert Y == 14
     c.path([P((X, 0)), P((X, Y)), P((0, Y))], color="muted", width=0.6, dash="dashed")
-    for p, pos in ((P1, "below right"), (P2, "above left")):
+    for p, pos in ((P1, "below"), (P2, "above left")):
         dot(c, P, p, label=f"({p[0]}, {p[1]})", pos=pos, check=(M, B), size="scriptsize")
     dot(c, P, (X, Y), hollow=True, check=(M, B))
     c.label(P((X, Y)), nf(Y), pos="below right", size="scriptsize", gap=3)

@@ -18,4 +18,4 @@ def profit(c):
     line(c, P, 8, 0, BOX, arrow="->", label="R = 8n", at=38, pos="left")
     dot(c, P, M, label="(24, 192)", pos="below right", color="ink", check=(8, 0))
     c.text(P((7, 100)), "loss", size="footnotesize")
-    c.text(P((35, 265)), "profit", size="footnotesize")
+    c.text(P((37, 255)), "profit", size="footnotesize")

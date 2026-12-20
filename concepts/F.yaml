@@ -3980,6 +3980,86 @@
   home: F6/06-adjunctions/07-adj-equivalence
   prerequisites: [equivalence-of-categories, adjunction]
   mathlib: CategoryTheory.Equivalence
+# F6 Chapter 7: The adjoint functor theorems
+- id: weakly-initial-set
+  term:
+    en: weakly initial set
+    vi: tập đầu yếu
+  forms:
+    en: [weakly initial sets, weakly initial]
+    vi: [các tập đầu yếu]
+  home: F6/07-adjoint-functor-theorems/02-aft-initial
+  prerequisites: [initial-object]
+- id: comma-category
+  term:
+    en: comma category
+    vi: phạm trù dấu phẩy
+  forms:
+    en: [comma categories]
+    vi: [các phạm trù dấu phẩy]
+  home: F6/07-adjoint-functor-theorems/03-aft-general
+  prerequisites: [functor, category-of-elements]
+  mathlib: CategoryTheory.StructuredArrow
+- id: solution-set-condition
+  term:
+    en: solution set condition
+    vi: điều kiện tập nghiệm
+  forms:
+    en: [solution set conditions]
+    vi: [các điều kiện tập nghiệm]
+  home: F6/07-adjoint-functor-theorems/03-aft-general
+  prerequisites: [comma-category, weakly-initial-set]
+  mathlib: CategoryTheory.SolutionSetCondition
+- id: general-adjoint-functor-theorem
+  term:
+    en: general adjoint functor theorem
+    vi: định lý hàm tử liên hợp tổng quát
+  forms:
+    en: [general adjoint functor theorems]
+    vi: [định lý liên hợp tổng quát]
+  home: F6/07-adjoint-functor-theorems/03-aft-general
+  prerequisites: [solution-set-condition, left-adjoint, preserves-limits, complete-category]
+  mathlib: CategoryTheory.isRightAdjoint_of_preservesLimits_of_solutionSetCondition
+- id: subobject
+  term:
+    en: subobject
+    vi: vật con
+  forms:
+    en: [subobjects]
+    vi: [các vật con]
+  home: F6/07-adjoint-functor-theorems/06-aft-special
+  prerequisites: [monomorphism]
+  mathlib: CategoryTheory.Subobject
+- id: well-powered-category
+  term:
+    en: well-powered category
+    vi: phạm trù lũy thừa tốt
+  forms:
+    en: [well-powered categories, well-powered]
+    vi: [các phạm trù lũy thừa tốt, lũy thừa tốt]
+  home: F6/07-adjoint-functor-theorems/06-aft-special
+  prerequisites: [subobject]
+  mathlib: CategoryTheory.WellPowered
+- id: coseparating-set
+  term:
+    en: coseparating set
+    vi: tập đối tách
+  forms:
+    en: [coseparating sets, coseparator, coseparators]
+    vi: [các tập đối tách, vật đối tách]
+  home: F6/07-adjoint-functor-theorems/06-aft-special
+  prerequisites: [category]
+  mathlib: CategoryTheory.ObjectProperty.IsCoseparating
+- id: special-adjoint-functor-theorem
+  term:
+    en: special adjoint functor theorem
+    vi: định lý hàm tử liên hợp đặc biệt
+  forms:
+    en: [special adjoint functor theorems]
+    vi: [định lý liên hợp đặc biệt]
+  home: F6/07-adjoint-functor-theorems/06-aft-special
+  prerequisites: [well-powered-category, coseparating-set, left-adjoint, preserves-limits, complete-category]
+  mathlib: CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -4643,3 +4723,54 @@
     vi: định lý Church
   home: F5/07-reductions/06-rice-church
   prerequisites: [valid-formula, first-order-sentence, turing-machine-model, many-one-reduction]
+- id: computably-enumerable-set
+  term:
+    en: computably enumerable set
+    vi: tập đếm được một cách hiệu quả
+  forms:
+    en: [c.e. set, c.e. sets, listable set, listable sets, computably enumerable sets, computably enumerable]
+    vi: [tập c.e., tập liệt kê được]
+  home: F5/08-computably-enumerable/01-cenum-sets
+  prerequisites: [program-index, decidable-set, dovetailing]
+- id: co-ce-set
+  term:
+    en: co-c.e. set
+    vi: tập đối c.e.
+  forms:
+    en: [co-c.e. sets, co-c.e.]
+    vi: [các tập đối c.e.]
+  home: F5/08-computably-enumerable/02-cenum-complement
+  prerequisites: [computably-enumerable-set]
+- id: rice-shapiro-theorem
+  term:
+    en: Rice-Shapiro theorem
+    vi: định lý Rice-Shapiro
+  home: F5/08-computably-enumerable/04-cenum-rice-shapiro
+  prerequisites: [computably-enumerable-set, index-set, rice-theorem]
+- id: kleene-recursion-theorem
+  term:
+    en: Kleene's recursion theorem
+    vi: định lý đệ quy Kleene
+  forms:
+    en: [second recursion theorem, recursion theorem of Kleene]
+    vi: [định lý đệ quy thứ hai]
+  home: F5/08-computably-enumerable/05-cenum-recursion
+  prerequisites: [smn-theorem, universal-function, program-index]
+- id: quine
+  term:
+    en: quine
+    vi: quine
+  forms:
+    en: [quines]
+    vi: [chương trình tự in]
+  home: F5/08-computably-enumerable/06-cenum-quines
+  prerequisites: [kleene-recursion-theorem]
+- id: recursively-inseparable
+  term:
+    en: recursively inseparable
+    vi: không tách được bằng tập quyết định được
+  forms:
+    en: [recursively inseparable sets]
+    vi: [các tập không tách được bằng tập quyết định được]
+  home: F5/08-computably-enumerable/07-cenum-inseparable
+  prerequisites: [computably-enumerable-set, decidable-set]

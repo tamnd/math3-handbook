@@ -19,6 +19,6 @@ def beyond(c):
     c.label(P((32, 170)), "170", pos="right", size="scriptsize", gap=2)
     for p in (P1, P2):
         dot(c, P, p, check=(M, B))
-    c.label(P(P2), "(6, 114)", pos="right", size="scriptsize", gap=4)
+    c.label(P(P2), "(6, 114)", pos="below right", size="scriptsize", gap=4)
     c.label(P(P1), "(2, 86)", pos="below right", size="scriptsize", gap=4)
-    dot(c, P, (30, 282), hollow=True, label="(30, 282)", pos="left", check=(M, B), size="scriptsize")
+    dot(c, P, (30, 282), hollow=True, label="(30, 282)", pos="above left", check=(M, B), size="scriptsize")

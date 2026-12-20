@@ -1,0 +1,12 @@
+key: shapiro1956
+type: article
+authors: [Norman Shapiro]
+last_names: [Shapiro]
+title: Degrees of computability
+journal: Transactions of the American Mathematical Society
+volume: 82
+year: 1956
+pages: 281-299
+doi: 10.1090/S0002-9947-1956-0085187-1
+open: true
+note: Studies the degrees of sets of indices, and proves with them the Rice-Shapiro theorem on the classes of functions whose indices can be listed.

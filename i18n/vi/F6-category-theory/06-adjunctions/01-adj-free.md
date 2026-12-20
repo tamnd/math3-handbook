@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một vật tự do là vật tổng quát nhất mà một tập phần tử sinh có thể cho. Mục này viết tính chất phổ dụng của nhóm tự do thành một song ánh giữa các tập Hom, và kiểm tra rằng song ánh đó là tự nhiên. Nhóm abel tự do, môđun tự do và vành đa thức đi theo cùng một khuôn mẫu.
+Một vật tự do là vật tổng quát nhất mà một tập phần tử sinh có thể cho. Mục này viết tính chất phổ dụng của nhóm tự do thành một song ánh giữa các tập hom, và kiểm tra rằng song ánh đó là tự nhiên. Nhóm abel tự do, môđun tự do và vành đa thức đi theo cùng một khuôn mẫu.
 
 ## Nhóm tự do
 
@@ -14,9 +14,9 @@ Cho $S$ là một tập. Nhóm tự do $F(S)$ là nhóm các từ rút gọn the
 $$ \eta_S \colon S \to U(F(S)), \qquad s \mapsto s , $$
 trong đó $U \colon \mathsf{Grp} \to \mathsf{Set}$ là hàm tử quên. Theo @ex:fnt-free, $F$ là một hàm tử $\mathsf{Set} \to \mathsf{Grp}$: một ánh xạ $u \colon S' \to S$ cho đồng cấu $F(u)$ thay mỗi chữ cái $s'$ bằng $u(s')$ rồi rút gọn.
 
-A3 đã chứng minh tính chất phổ dụng của nhóm tự do (@thm:pres-universal): với một nhóm $G$ và một ánh xạ $f \colon S \to G$, có đúng một đồng cấu $\bar f \colon F(S) \to G$ với $\bar f(s) = f(s)$ với mọi $s \in S$. Bây giờ ta đọc điều này như một phát biểu về hai tập Hom. Tập $\mathsf{Grp}(F(S), G)$ chứa các đồng cấu $F(S) \to G$, và tập $\mathsf{Set}(S, U(G))$ chứa mọi ánh xạ từ $S$ đến tập nền của $G$.
+A3 đã chứng minh tính chất phổ dụng của nhóm tự do (@thm:pres-universal): với một nhóm $G$ và một ánh xạ $f \colon S \to G$, có đúng một đồng cấu $\bar f \colon F(S) \to G$ với $\bar f(s) = f(s)$ với mọi $s \in S$. Bây giờ ta đọc điều này như một phát biểu về hai tập hom. Tập $\mathsf{Grp}(F(S), G)$ chứa các đồng cấu $F(S) \to G$, và tập $\mathsf{Set}(S, U(G))$ chứa mọi ánh xạ từ $S$ đến tập nền của $G$.
 
-::: proposition prop:adj-free-group (Nhóm tự do như một song ánh giữa các tập Hom)
+::: proposition prop:adj-free-group (Nhóm tự do như một song ánh giữa các tập hom)
 Với mỗi tập $S$ và mỗi nhóm $G$, ánh xạ
 $$ \varphi_{S, G} \colon \mathsf{Grp}(F(S), G) \to \mathsf{Set}(S, U(G)), \qquad h \mapsto U(h) \circ \eta_S , $$
 là một song ánh. Nó tự nhiên theo $S$ và theo $G$: với các ánh xạ $u \colon S' \to S$ và các đồng cấu $k \colon G \to G'$,
@@ -37,7 +37,7 @@ Song ánh này đếm các đồng cấu. Một ánh xạ $\{a, b\} \to S_3$ là
 
 ## Vì sao tính tự nhiên quan trọng
 
-Bản thân một song ánh giữa hai tập Hom nói lên rất ít: hai tập có cùng lực lượng luôn có các song ánh giữa chúng. Song ánh $\varphi$ hữu ích vì nó không phụ thuộc vào các lựa chọn. Phương trình của @prop:adj-free-group nói rằng ta có thể đổi tập phần tử sinh hoặc nhóm đích trước hoặc sau khi lấy $\varphi$, và nhận được cùng một kết quả.
+Bản thân một song ánh giữa hai tập hom nói lên rất ít: hai tập có cùng lực lượng luôn có các song ánh giữa chúng. Song ánh $\varphi$ hữu ích vì nó không phụ thuộc vào các lựa chọn. Phương trình của @prop:adj-free-group nói rằng ta có thể đổi tập phần tử sinh hoặc nhóm đích trước hoặc sau khi lấy $\varphi$, và nhận được cùng một kết quả.
 
 Sau đây là một ứng dụng của tính tự nhiên theo $G$. Cho $h \colon F(S) \to G$ là một đồng cấu, và cho $k \colon G \to G'$ là một đồng cấu. Khi đó $k \circ h$ là đồng cấu có các giá trị trên các chữ cái là $k(h(s))$. Tính tự nhiên theo $S$ nói điều tương tự cho các phần tử sinh. Với phép nhúng $u \colon S' \to S$ của một tập con, $h \circ F(u)$ là thu hẹp của $h$ lên nhóm con sinh bởi $S'$, và các giá trị của nó trên các chữ cái là các giá trị của $h$.
 

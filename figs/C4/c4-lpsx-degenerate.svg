@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.43pt" height="165.1pt" viewBox="0 0 348.43 165.1">
-<!-- figure c4-lpsx-degenerate from figs/C4/c4-lpsx-degenerate.py, function degenerate; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-degenerate", "source": "figs/C4/c4-lpsx-degenerate.py", "function": "degenerate", "labels": [], "sha256": "8f6e4f23d322124944e8341ebf0c8330b7635de6bfb5b7694288d22358933b84", "alt": "Two panels. (a) A unit square tinted in the plane with the line x + y = 2 drawn through its corner (1, 1); three lines meet at that accent corner. (b) A square pyramid in space with base the unit square and apex (1/2, 1/2, 1); its four triangular faces meet at the accent apex, so four planes pass through it."}</metadata>
+<!-- figure c4-lpsx-degenerate from figs/C4/c4-lpsx-degenerate.py, function degenerate; fig:lpsx-degenerate -->
+<metadata id="m3-figure">{"name": "c4-lpsx-degenerate", "source": "figs/C4/c4-lpsx-degenerate.py", "function": "degenerate", "labels": ["fig:lpsx-degenerate"], "sha256": "8f6e4f23d322124944e8341ebf0c8330b7635de6bfb5b7694288d22358933b84", "alt": "Two panels. (a) A unit square tinted in the plane with the line x + y = 2 drawn through its corner (1, 1); three lines meet at that accent corner. (b) A square pyramid in space with base the unit square and apex (1/2, 1/2, 1); its four triangular faces meet at the accent apex, so four planes pass through it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
