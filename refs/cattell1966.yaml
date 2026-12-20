@@ -1,0 +1,12 @@
+key: cattell1966
+type: article
+authors: [Raymond B. Cattell]
+title: The scree test for the number of factors
+journal: Multivariate Behavioral Research
+volume: 1
+number: 2
+year: 1966
+pages: 245-276
+doi: 10.1207/s15327906mbr0102_10
+open: false
+note: Plots the eigenvalues in decreasing order and keeps the components before the point where the curve flattens into rubble, the scree.

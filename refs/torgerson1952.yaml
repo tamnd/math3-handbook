@@ -1,0 +1,12 @@
+key: torgerson1952
+type: article
+authors: [Warren S. Torgerson]
+title: "Multidimensional scaling: I. Theory and method"
+journal: Psychometrika
+volume: 17
+number: 4
+year: 1952
+pages: 401-419
+doi: 10.1007/BF02288916
+open: false
+note: Places objects in a Euclidean space from their distances by double centring the squared distances and taking the top eigenvectors, the method now called classical scaling.

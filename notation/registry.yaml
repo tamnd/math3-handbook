@@ -1919,6 +1919,8 @@ symbols:
         meaning: the increment function of a one-step method, as Phi(t, y; h)
       - scope: F5/06-halting-problem
         meaning: the universal function of one argument, Phi_1(e, x)
+      - scope: C5/03-principal-components
+        meaning: a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -2688,6 +2690,8 @@ symbols:
     local:
       - scope: C3/05-singular-value-decomposition
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
+      - scope: C5/03-principal-components
+        meaning: the double centred matrix -JDJ/2 of a matrix D of squared distances
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5587,3 +5591,12 @@ symbols:
     meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
     concept: complete-orthonormal-system
     volume: N7
+  # C5 Data Analysis, Chapter 3
+  - latex: 'V_k'
+    meaning: the p by k matrix of the first k loadings
+    concept: principal-loading
+    volume: C5
+  - latex: '\lVert . \rVert_*'
+    meaning: the nuclear norm of a matrix, the sum of its singular values
+    concept: schatten-norm
+    volume: C5

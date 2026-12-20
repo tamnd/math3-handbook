@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.37pt" height="187.21pt" viewBox="0 0 373.37 187.21">
 <!-- figure c5-eym-cities from figs/C5/c5-eym-cities.py, function cities_map; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-cities", "source": "figs/C5/c5-eym-cities.py", "function": "cities_map", "labels": [], "sha256": "ecb4e64d139c4a9568b4e708638ff6eab2e182c010254cadc928532a193dfffa", "alt": "Left: twenty labelled dots, a flat map of the cities. Europe, Africa and Moscow crowd at the top, with London close to Lagos. Asia runs down the right side to Sydney and Auckland at the bottom right. The Americas lie on the left, from New York down to Lima and Sao Paulo. Right: 190 dots of distance in the plane against distance on the sphere, from 0 to 19000 km. Many lie near the diagonal line, but some fall far below it."}</metadata>
+<metadata id="m3-figure">{"name": "c5-eym-cities", "source": "figs/C5/c5-eym-cities.py", "function": "cities_map", "labels": [], "sha256": "a057de4f0c42b307e096065989e5e07d68f32ed6aac6ab769235a261de750564", "alt": "Left: twenty labelled dots, a flat map of the cities. Europe, Africa and Moscow crowd at the top, with London close to Lagos. Asia runs down the right side to Sydney and Auckland at the bottom right. The Americas lie on the left, from New York down to Lima and Sao Paulo. Right: 190 dots of distance in the plane against distance on the sphere, from 0 to 19000 km. Many lie near the diagonal line, but some fall far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

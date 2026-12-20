@@ -2,7 +2,8 @@
 Frobenius norm ||A - A_k||_F and the 2-norm ||A - A_k||_2, computed from the matrix A - A_k (dots), and the
 tails (sum_{j > k} sigma_j^2)^{1/2} and sigma_{k + 1} (curves). The program checks that they agree to 1e-9 relative,
 and the values 1355.57, 991.19, 751.79 and 477.71 of the Frobenius error and 542.25, 325.82, 226.32 and 138.58 of
-the 2-norm error at k = 1, 5, 10 and 20."""
+the 2-norm error at k = 1, 5, 10 and 20. At k = 13 it checks the 2-norm, Frobenius and nuclear errors 195.70,
+652.35 and 3696.86 against the tails."""
 
 import numpy as np
 
@@ -26,6 +27,12 @@ assert np.allclose(FRO, TF, rtol=1e-9) and np.allclose(TWO, T2, rtol=1e-9)
 assert np.allclose([FRO[k] for k in (1, 5, 10, 20)], [1355.57, 991.19, 751.79, 477.71], atol=0.005)
 assert np.allclose([TWO[k] for k in (1, 5, 10, 20)], [542.25, 325.82, 226.32, 138.58], atol=0.005)
 assert abs(FRO[0] - 1469.37) < 0.005
+# The check of the text at k = 13: the three norms of A - A_13 and the tails sigma_14, the root of the sum of
+# squares and the sum of sigma_14, sigma_15, and so on.
+E13 = np.linalg.svd(Xc - (U[:, :13] * s[:13]) @ Vt[:13], compute_uv=False)
+assert np.allclose([E13[0], np.sqrt((E13 ** 2).sum()), E13.sum()], [195.70, 652.35, 3696.86], atol=0.005)
+assert np.allclose([s[13], np.sqrt((s[13:] ** 2).sum()), s[13:].sum()], [195.70, 652.35, 3696.86], atol=0.005)
+assert round(s[0], 2) == 567.01 and round(np.sqrt((s[13:] ** 2).sum()) / FRO[0], 4) == 0.4440
 
 ALT = ("A plot of two falling curves against k from 0 to 40, each with dots on it. The upper curve, the Frobenius "
        "error, starts at 1469 and falls to about 200. The lower curve, the 2-norm error, starts at 567 and falls to "

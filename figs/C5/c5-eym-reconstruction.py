@@ -1,6 +1,7 @@
 """C5, Chapter 3, fig:eym-reconstruction. The first digit of the file, a zero, and its reconstructions m + V_k V_k^T
 (x - m) from k = 1, 2, 5, 10 and 20 components. The program checks the label and the relative errors
-||(x - m) - V_k V_k^T (x - m)|| / ||x - m|| of the centred image, 1.00, 0.74, 0.48, 0.38 and 0.26."""
+||(x - m) - V_k V_k^T (x - m)|| / ||x - m|| of the centred image, 1.00, 0.74, 0.48, 0.38 and 0.26, and the first two
+scores -1.26 and -21.27 of the digit."""
 
 import numpy as np
 
@@ -8,10 +9,11 @@ from _eym import digits, grey, pca
 from mhb.figlib import FULL, figure
 
 X, LAB = digits()
-M, _, V, _, _ = pca(X)
+M, _, V, Z, _ = pca(X)
 KS = (1, 2, 5, 10, 20)
 x = X[0]
 assert LAB[0] == 0
+assert np.allclose(Z[0, :2], [-1.26, -21.27], atol=0.005)   # the first two scores of this zero, quoted in the text
 REC = {k: M + V[:, :k] @ (V[:, :k].T @ (x - M)) for k in KS}
 ERR = [np.linalg.norm(x - REC[k]) / np.linalg.norm(x - M) for k in KS]
 assert np.allclose(ERR, [1.00, 0.74, 0.48, 0.38, 0.26], atol=0.005)

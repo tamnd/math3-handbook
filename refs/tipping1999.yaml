@@ -1,0 +1,12 @@
+key: tipping1999
+type: article
+authors: [Michael E. Tipping, Christopher M. Bishop]
+title: Probabilistic principal component analysis
+journal: "Journal of the Royal Statistical Society: Series B (Statistical Methodology)"
+volume: 61
+number: 3
+year: 1999
+pages: 611-622
+doi: 10.1111/1467-9868.00196
+open: false
+note: Writes principal components as the maximum likelihood estimate of a Gaussian latent variable model with isotropic noise, and finds the estimate from the eigenvectors of the sample covariance.

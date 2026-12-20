@@ -3,7 +3,8 @@ divided by their standard deviations, g_i = (z_i1 / sqrt(lambda_1), z_i2 / sqrt(
 species, and each variable as an arrow h_j = (sqrt(lambda_1) v_j1, sqrt(lambda_2) v_j2), its correlations with the
 two scores. The inner product of g_i and h_j approximates the standardized value of variable j for bird i. The
 program checks the loadings v_1 = (0.455, -0.400, 0.576, 0.548) and v_2 = (0.597, 0.798, 0.002, 0.084), the
-arrows, and the share 88.16 percent of the two components."""
+arrows, and the share 88.16 percent of the two components. It also checks the four variances 2.754, 0.773,
+0.365 and 0.108."""
 
 import numpy as np
 
@@ -16,6 +17,7 @@ _, LAM, V, S, _ = pca(Z)
 assert np.allclose(V[:, 0], [0.455, -0.400, 0.576, 0.548], atol=0.0005)
 assert np.allclose(V[:, 1], [0.597, 0.798, 0.002, 0.084], atol=0.0005)
 assert abs(100 * LAM[:2].sum() / 4 - 88.16) < 0.005
+assert np.allclose(LAM, [2.754, 0.773, 0.365, 0.108], atol=0.0005)   # the variances quoted in the text
 G = S[:, :2] / np.sqrt(LAM[:2])
 H = V[:, :2] * np.sqrt(LAM[:2])
 assert np.allclose(H, [[0.755, 0.525], [-0.664, 0.701], [0.956, 0.002], [0.910, 0.074]], atol=0.0005)

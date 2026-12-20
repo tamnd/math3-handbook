@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.95pt" height="211.84pt" viewBox="0 0 164.95 211.84">
 <!-- figure c5-eym-penguins from figs/C5/c5-eym-penguins.py, function penguins_biplot; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-penguins", "source": "figs/C5/c5-eym-penguins.py", "function": "penguins_biplot", "labels": [], "sha256": "87c90ff52b403ef892c8d6ac1977eb42f06d0e031d73ac0ca47d3751e784591b", "alt": "A scatter plot of 342 birds in three groups: Adelie filled dots on the left, Chinstrap hollow dots above the middle, Gentoo crosses on the right. Four arrows start at the origin. Flipper length and body mass point right, along the first axis. Bill length points up and to the right. Bill depth points up and to the left. The Gentoo birds lie in the direction of flipper and mass, away from bill depth."}</metadata>
+<metadata id="m3-figure">{"name": "c5-eym-penguins", "source": "figs/C5/c5-eym-penguins.py", "function": "penguins_biplot", "labels": [], "sha256": "bed38fc9a4f5b02b401bcf1e870c023ae2e9cd6f0b13879dc53082b6b510b26e", "alt": "A scatter plot of 342 birds in three groups: Adelie filled dots on the left, Chinstrap hollow dots above the middle, Gentoo crosses on the right. Four arrows start at the origin. Flipper length and body mass point right, along the first axis. Bill length points up and to the right. Bill depth points up and to the left. The Gentoo birds lie in the direction of flipper and mass, away from bill depth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

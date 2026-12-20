@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.67pt" height="163.21pt" viewBox="0 0 299.67 163.21">
 <!-- figure c5-eym-tail from figs/C5/c5-eym-tail.py, function tail; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-tail", "source": "figs/C5/c5-eym-tail.py", "function": "tail", "labels": [], "sha256": "b01b93179bdb1c9454b2c114e57f28f4ccdf2d59070468bc66816075e84e64e7", "alt": "A plot of two falling curves against k from 0 to 40, each with dots on it. The upper curve, the Frobenius error, starts at 1469 and falls to about 200. The lower curve, the 2-norm error, starts at 567 and falls to about 60. Every dot, an error computed from the matrix, lies on its curve, the tail of the singular values."}</metadata>
+<metadata id="m3-figure">{"name": "c5-eym-tail", "source": "figs/C5/c5-eym-tail.py", "function": "tail", "labels": [], "sha256": "74dae824702441d5b5807e5cce6d1de26e020d7f084267b4ad43f257d32cf638", "alt": "A plot of two falling curves against k from 0 to 40, each with dots on it. The upper curve, the Frobenius error, starts at 1469 and falls to about 200. The lower curve, the 2-norm error, starts at 567 and falls to about 60. Every dot, an error computed from the matrix, lies on its curve, the tail of the singular values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

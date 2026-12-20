@@ -2,8 +2,9 @@
 sphere of radius 6371 km. Left: the configuration in the plane from the two largest eigenvalues of B = -J D J / 2,
 with the names. Right: the 190 distances of the plane against the great-circle distances, with the line of
 equality. The program checks that B has 10 positive and 9 negative eigenvalues, that the top two hold 75.07 percent
-of the positive ones, that London and Lagos, 5020 km apart, land 668 km apart, that Sydney and Auckland, 2156 km
-apart, land 3575 km apart, and that the chord distances in R^3 give back the points to 1e-9 km."""
+of the positive ones and the top three 95.42 percent, that London and Lagos, 5020 km apart, land 668 km apart, that
+Sydney and Auckland, 2156 km apart, land 3575 km apart, and that the chord distances in R^3 give back the points to
+1e-9 km."""
 
 import numpy as np
 
@@ -15,6 +16,7 @@ DG, U = great_circle(LL)
 LAM, Y = classical_mds(DG ** 2, 2)
 assert (LAM > 1e-9 * LAM[0]).sum() == 10 and (LAM < -1e-9 * LAM[0]).sum() == 9
 assert round(LAM[:2].sum() / LAM[LAM > 0].sum(), 4) == 0.7507
+assert round(LAM[:3].sum() / LAM[LAM > 0].sum(), 4) == 0.9542
 DE = np.sqrt(((Y[:, None] - Y[None]) ** 2).sum(-1))
 IU = np.triu_indices(20, 1)
 
