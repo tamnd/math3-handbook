@@ -1239,6 +1239,33 @@ F6 Chapter 8 (Monads and their algebras) chose these words. The registry gives �
 | strength (Moggi) | độ mạnh (strength) |
 | standard construction, triple (old names of a monad) | “cấu trúc chuẩn”, “bộ ba” |
 
+F6 Chapter 9 (additive and abelian categories) chose these words. The registry gives vật không, cấu xạ không, phạm trù tiền cộng tính, song tích, phạm trù cộng tính, hàm tử cộng tính, hạt nhân của cấu xạ, đối hạt nhân, đối ảnh, phạm trù abel, hàm tử khớp trái, hàm tử khớp phải, hàm tử khớp, săn biểu đồ and định lý nhúng Freyd-Mitchell.
+
+| English | Vietnamese |
+|---|---|
+| pointed set; base point | tập có điểm gốc; điểm gốc |
+| zero map; zero ring; zero module | ánh xạ không; vành không; môđun không |
+| matrix of morphisms; entry | ma trận các cấu xạ; phần tử (của ma trận) |
+| diagonal; codiagonal | ánh xạ đường chéo; ánh xạ đối đường chéo |
+| normal mono, normal epi | đơn cấu chuẩn tắc, toàn cấu chuẩn tắc |
+| connecting map; connecting homomorphism | ánh xạ nối; đồng cấu nối |
+| three by three lemma; short five lemma; splitting lemma | bổ đề chín; bổ đề năm ngắn; bổ đề chẻ ra |
+| six-term (exact) sequence | dãy (khớp) sáu số hạng |
+| commuting square; commuting ladder | hình vuông giao hoán; cái thang giao hoán |
+| element chase; lift | phép săn phần tử; nâng, phần tử nâng |
+| full (functor), fullness; faithfulness | đầy, tính đầy; tính trung thành |
+| opposite category; constant functor | phạm trù đối; hàm tử hằng |
+| injective object; enough injectives | vật nội xạ; đủ vật nội xạ |
+| derived functor; resolution; cohomology | hàm tử dẫn xuất; giải thức; đối đồng điều |
+| directed set; directed colimit | tập định hướng; đối giới hạn có hướng |
+| abelian bicategory; exact category | song phạm trù abel; phạm trù khớp |
+| full embedding theorem | định lý nhúng đầy đủ |
+| minor (of a matrix); primitive vector; null space | định thức con; vectơ nguyên thủy; không gian null |
+| free product; reduced word | tích tự do; từ rút gọn |
+| sign map; alternating group | ánh xạ dấu; nhóm thay phiên |
+| alternating product | tích đan dấu |
+| (figure labels) epi, mono, iso, not onto, free | toàn cấu, đơn cấu, đẳng cấu, không toàn ánh, tự do |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
