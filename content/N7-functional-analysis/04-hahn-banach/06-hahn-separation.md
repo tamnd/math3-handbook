@@ -29,7 +29,7 @@ Let $C = A - B = \{ a - b : a \in A, \ b \in B \}$. It is convex, since $A$ and 
 Let $c = \sup_A f$. Then $c$ is finite, and $f(a) \le c \le f(b)$. Also $f \ne 0$, so $f(z) = 1$ for some $z$. For $a \in A$ the point $a + s z$ lies in $A$ for some $s > 0$, since $A$ is open. So $f(a) < f(a) + s = f(a + s z) \le c$.
 :::
 
-@fig:hahn-separation shows the theorem in the plane.
+@thm:hahn-separation-open is the **Hahn-Banach separation theorem**. @fig:hahn-separation shows it in the plane.
 
 ::: figure fig:hahn-separation {fig=n7-hahn-separation width=0.55}
 An open disc $A$, drawn with a dashed edge, and a closed triangle $B$. The line $f = c$ for $f(x, y) = x + 0.3 y$ and $c = 0.25$ separates them: $f < c$ on $A$ and $f > c$ on $B$.
@@ -81,7 +81,7 @@ Left: a ring and a disc in its hole. Right: two combs with interlocking teeth. I
 
 ## Computing a separating line
 
-In the plane, let $P$ and $Q$ be finite sets. Their convex hulls are compact polygons, and they are disjoint exactly when $0$ is not in the set $K$ of the differences $x - y$, with $x$ in the hull of $P$ and $y$ in the hull of $Q$. The set $K$ is the convex hull of the finite set $D = P - Q$. Let $z$ be the point of $K$ nearest to $0$.
+In the plane, let $P$ and $Q$ be finite sets. Their convex hulls are compact polygons. The hulls are disjoint exactly when $0$ is not in the set $K$ of the differences $x - y$, with $x$ in the hull of $P$ and $y$ in the hull of $Q$. The set $K$ is the convex hull of the finite set $D = P - Q$. Let $z$ be the point of $K$ nearest to $0$.
 
 If $0 \notin K$, then $z$ lies on the boundary of $K$, so on a segment between two points of $D$. For each $k \in K$ the segment from $z$ to $k$ lies in $K$, so $\lvert z + \lambda (k - z) \rvert^2 \ge \lvert z \rvert^2$ for $0 \le \lambda \le 1$. The derivative at $\lambda = 0$ gives $\langle z, k \rangle \ge \lvert z \rvert^2$. Conversely, if $\langle z, s \rangle \ge \lvert z \rvert^2 > 0$ for each $s \in D$, then the same holds on $K$, and $0 \notin K$. In this case $f(x) = \langle z, x \rangle$ has $f(p) - f(q) \ge \lvert z \rvert^2$ for $p \in P$ and $q \in Q$. This is the proof of @thm:hahn-separation-strict made concrete: $\lvert z \rvert$ is the distance between the two hulls.
 

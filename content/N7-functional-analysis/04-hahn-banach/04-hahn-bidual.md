@@ -21,8 +21,6 @@ $$ \lVert x \rVert = \max \{ |f(x)| : \lVert f \rVert \le 1 \} = \lVert J x \rVe
 If $X$ is complete, then $J(X)$ is complete, since $J$ keeps distances. A complete subspace of a metric space is closed.
 :::
 
-The first half of the proof uses only the definitions. The equality $\lVert J x \rVert = \lVert x \rVert$ needs functionals that attain the norm, and so it needs the Hahn-Banach theorem.
-
 ## Is the embedding onto?
 
 In linear algebra the evaluation map $V \to V^{**}$ is onto exactly when $V$ has finite dimension (@prop:dual-double-dual-infinite). The canonical embedding of a normed space behaves differently, because $X^*$ contains only the bounded functionals. It is onto for each space of finite dimension, and also for some spaces of infinite dimension.

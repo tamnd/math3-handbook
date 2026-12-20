@@ -118,7 +118,7 @@ Let $\mathcal{C}$ be a chain in $\mathcal{P}$. If $\mathcal{C}$ is empty, $(M, f
 By Zorn's lemma, $\mathcal{P}$ has a maximal element $(N, g)$. Suppose $N \ne X$, and let $x_0 \in X$ with $x_0 \notin N$. @prop:hahn-one-step extends $g$ to $N + \mathbb{R} x_0$ below $p$. This gives a larger element of $\mathcal{P}$, which contradicts the maximality. So $N = X$, and $F = g$ is the functional we want.
 :::
 
-The proof gives no formula for $F$, and in general $F$ is not unique. In @ex:hahn-plane with $\lVert \cdot \rVert_1$ the theorem gives one of the functionals $x + c y$ with $|c| \le 1$, and the proof does not say which one.
+@thm:hahn-dominated is the **Hahn-Banach theorem** in its analytic form. The proof gives no formula for $F$, and in general $F$ is not unique.
 
 ## Separable spaces
 

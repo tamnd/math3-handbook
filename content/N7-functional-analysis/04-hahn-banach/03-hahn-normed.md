@@ -44,8 +44,6 @@ and the maximum is attained.
 For part 2, apply @thm:hahn-norming to $x_0 = x - y \ne 0$. The functional $f$ has $f(x) - f(y) = \lVert x - y \rVert \ne 0$. Part 1 follows from part 2, since $X$ has two different points. For part 3, each $f$ with $\lVert f \rVert \le 1$ has $|f(x)| \le \lVert x \rVert$. For $x \ne 0$ the norming functional of @thm:hahn-norming attains this bound, and for $x = 0$ the functional $0$ attains it.
 :::
 
-Part 3 is dual to the definition of the norm of a functional, $\lVert f \rVert = \sup \{ |f(x)| : \lVert x \rVert \le 1 \}$. There is one difference. The supremum over $x$ need not be attained, as for the functionals on $c_0$ of Chapter 3, but the maximum over $f$ is always attained.
-
 Part 1 completes an argument of Chapter 3. There we needed one functional $\varphi \ne 0$ on $X$ to show that $B(X, Y)$ is complete only when $Y$ is complete. Part 1 gives such a functional on each normed space $X \ne \{0\}$. So $B(X, Y)$ is a Banach space exactly when $Y$ is a Banach space.
 
 ## The distance to a subspace
