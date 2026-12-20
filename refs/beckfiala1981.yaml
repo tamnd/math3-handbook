@@ -1,0 +1,12 @@
+key: beckfiala1981
+type: article
+authors: [József Beck, Tibor Fiala]
+title: "\"Integer-making\" theorems"
+journal: Discrete Applied Mathematics
+volume: 3
+number: 1
+year: 1981
+pages: 1-8
+doi: 10.1016/0166-218X(81)90022-6
+open: false
+note: Proves that a set system in which each point lies in at most t sets has discrepancy less than 2t, by rounding a fractional colouring.

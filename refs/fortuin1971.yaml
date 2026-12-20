@@ -1,0 +1,12 @@
+key: fortuin1971
+type: article
+authors: [C. M. Fortuin, P. W. Kasteleyn, J. Ginibre]
+title: Correlation inequalities on some partially ordered sets
+journal: Communications in Mathematical Physics
+volume: 22
+number: 2
+year: 1971
+pages: 89-103
+doi: 10.1007/BF01651330
+open: false
+note: Proves the FKG inequality, that increasing functions are positively correlated under a log-supermodular measure on a distributive lattice.

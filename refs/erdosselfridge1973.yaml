@@ -1,0 +1,12 @@
+key: erdosselfridge1973
+type: article
+authors: [Paul Erdős, John L. Selfridge]
+title: On a combinatorial game
+journal: Journal of Combinatorial Theory, Series A
+volume: 14
+number: 3
+year: 1973
+pages: 298-301
+doi: 10.1016/0097-3165(73)90005-8
+open: false
+note: Proves that the second player of a positional game keeps the first player from filling a winning set when the sum of 2 to the minus size of the winning sets is less than 1/2, by a potential function.

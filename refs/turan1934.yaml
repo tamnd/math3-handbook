@@ -1,0 +1,12 @@
+key: turan1934
+type: article
+authors: [Paul Turán]
+title: On a theorem of Hardy and Ramanujan
+journal: Journal of the London Mathematical Society
+volume: s1-9
+number: 4
+year: 1934
+pages: 274-276
+doi: 10.1112/jlms/s1-9.4.274
+open: false
+note: Proves that almost all integers n have about log log n prime factors, by a bound on the variance of the number of prime factors.

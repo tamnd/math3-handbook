@@ -1,0 +1,12 @@
+key: molloy2002
+type: book
+authors: [Michael Molloy, Bruce Reed]
+title: Graph Colouring and the Probabilistic Method
+publisher: Springer
+series: Algorithms and Combinatorics
+volume: 23
+year: 2002
+isbn: 978-3-642-04015-3
+doi: 10.1007/978-3-642-04016-0
+open: false
+note: A book on colourings of graphs by random methods, with the local lemma, Talagrand's inequality and the semi-random method. It proves bounds on the chromatic number and the list chromatic index.

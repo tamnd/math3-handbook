@@ -1,0 +1,13 @@
+key: mosertardos2010
+type: article
+authors: [Robin A. Moser, Gábor Tardos]
+title: A constructive proof of the general Lovász local lemma
+journal: Journal of the ACM
+volume: 57
+number: 2
+year: 2010
+pages: "11:1-11:15"
+doi: 10.1145/1667053.1667060
+url: https://arxiv.org/abs/0903.0544
+open: true
+note: Gives a randomized algorithm that resamples violated events and finds a point outside all of them in expected polynomial time under the condition of the general local lemma.

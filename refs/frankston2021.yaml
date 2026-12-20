@@ -1,0 +1,13 @@
+key: frankston2021
+type: article
+authors: [Keith Frankston, Jeff Kahn, Bhargav Narayanan, Jinyoung Park]
+title: Thresholds versus fractional expectation-thresholds
+journal: Annals of Mathematics
+volume: 194
+number: 2
+year: 2021
+pages: 475-495
+doi: 10.4007/annals.2021.194.2.2
+url: https://arxiv.org/abs/1910.13433
+open: true
+note: Proves the fractional form of the Kahn-Kalai conjecture, with spread measures, and gets the thresholds for perfect matchings in hypergraphs and for bounded-degree spanning trees up to constants.
