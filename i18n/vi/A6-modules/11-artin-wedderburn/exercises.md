@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/11-artin-wedderburn/exercises.md
-source_hash: "bace0543"
+source_hash: "d6f0c431"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Cho $k$ là một trường với $\operatorname{char} k = p > 0$, và cho $A$ l
 :::
 
 ::: exercise exr:artw-central-idempotents {level=3}
-Cho $R \cong R_1 \times \dots \times R_r$ với mỗi $R_i$ đơn. Chứng minh rằng mỗi iđêan hai phía của $R$ là một tích $\prod_{i \in S} R_i$ với một tập con $S$, nên $R$ có đúng $2^r$ iđêan hai phía. Chứng minh rằng $e_1, \dots, e_r$ là các lũy đẳng tâm $e \neq 0$ duy nhất không phải là tổng của hai lũy đẳng tâm trực giao khác $0$.
+Cho $R \cong R_1 \times \dots \times R_r$ với mỗi $R_i$ đơn. Chứng minh rằng mỗi iđêan hai phía của $R$ là một tích $\prod_{i \in S} R_i$ với một tập con $S$, nên $R$ có đúng $2^r$ iđêan hai phía. Gọi $e_i$ là phần tử đơn vị của $R_i$, xem như một phần tử của $R$. Chứng minh rằng $e_1, \dots, e_r$ là các lũy đẳng tâm $e \neq 0$ duy nhất không phải là tổng của hai lũy đẳng tâm trực giao khác $0$.
 :::
 
 ::: exercise exr:artw-dim8 {level=3}

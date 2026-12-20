@@ -1,7 +1,7 @@
 ---
 title: Định lý Wedderburn
 source: content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md
-source_hash: "b5b612de"
+source_hash: "b3d556e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $R$ là một vành đơn Artin trái. Khi đó $R \cong M_n(D)$ với một
 Chứng minh gồm bốn bước (@fig:artw-wedderburn-plan). Vành $R$ có một iđêan trái tối tiểu $L$. Khi đó ${}_R R$ là tổng của các bản sao của $L$. Các tự đồng cấu của ${}_R R$ lập thành vành $R^{\mathrm{op}}$, và các tự đồng cấu của $L^n$ là các ma trận.
 
 ::: figure fig:artw-wedderburn-plan {fig=a6-artw-wedderburn-plan width=1.0}
-Bốn bước của chứng minh @thm:artw-wedderburn, với $E = \operatorname{End}_R(L)$. Điều kiện Artin cho $L$, @lem:artw-minimal-semisimple cho $R \cong L^n$, @thm:lmod-end-of-r cho $\operatorname{End}_R(R) \cong R^{\mathrm{op}}$, và @thm:ssm-end-isotypic cho các ma trận.
+Bốn bước của chứng minh @thm:artw-wedderburn, với $E = \operatorname{End}_R(L)$. Điều kiện Artin cho $L$, @lem:artw-minimal-semisimple cho $R \cong L^n$, @thm:lmod-end-of-r cho $\operatorname{End}_R({}_R R) \cong R^{\mathrm{op}}$, và @thm:ssm-end-isotypic cho các ma trận.
 :::
 
 ::: proof
@@ -75,6 +75,6 @@ $$ R \cong \operatorname{End}_E(E^n) \cong M_n(E^{\mathrm{op}}) . $$
 
 ::: check chk:artw-wedderburn
 1. Với $R = M_3(\mathbb{H})$, $n$ và $D$ trong @thm:artw-wedderburn là gì?
-2. Cho $R$ là vành đơn và Artin trái, có một môđun đơn với số chiều $6$ trên một trường $k$ nằm trong tâm. Nếu $\dim_k R = 36$, các giá trị có thể có của $n$ là gì?
+2. Cho $R$ là vành đơn và Artin trái, có một môđun đơn với số chiều $6$ trên một trường $k$ nằm trong tâm. Nếu $\dim_k R = 36$, hãy tìm $n$ và $\dim_k D$, trong đó $R \cong M_n(D)$.
 3. Trong định lý Rieffel với $R = M_2(\mathbb{Q})$ và $L = R$, $E$ là gì?
 :::

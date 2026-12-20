@@ -1,7 +1,7 @@
 ---
 title: Tính đại số nhóm bằng tay
 source: content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md
-source_hash: "71652cc3"
+source_hash: "e2d72393"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,20 +24,20 @@ với $a = 1$ khi $n$ lẻ và $a = 2$ khi $n$ chẵn. Chẳng hạn $\mathbb{R}
 
 ## Nhóm đối xứng $S_3$
 
-Cho $S_3$ hoán vị các tọa độ của $k^3$, và đặt $V = \{ v \in k^3 : v_1 + v_2 + v_3 = 0 \}$, với cơ sở $u_1 = e_1 - e_2$, $u_2 = e_2 - e_3$. Với phép chuyển vị $t = (1\,2)$ và $3$-chu trình $c = (1\,2\,3)$, ta được $tu_1 = -u_1$, $tu_2 = u_1 + u_2$, $cu_1 = u_2$ và $cu_2 = -u_1 - u_2$. Vậy
+Cho $S_3$ hoán vị các tọa độ của $k^3$, và đặt $V = \{ v \in k^3 : v_1 + v_2 + v_3 = 0 \}$, với cơ sở chuẩn $b_1, b_2, b_3$ của $k^3$ và cơ sở $u_1 = b_1 - b_2$, $u_2 = b_2 - b_3$ của $V$. Với phép chuyển vị $t = (1\,2)$ và $3$-chu trình $c = (1\,2\,3)$, ta được $tu_1 = -u_1$, $tu_2 = u_1 + u_2$, $cu_1 = u_2$ và $cu_2 = -u_1 - u_2$. Vậy
 $$ \rho(t) = \begin{bmatrix} -1 & 1 \\ 0 & 1 \end{bmatrix} , \qquad \rho(c) = \begin{bmatrix} 0 & -1 \\ 1 & -1 \end{bmatrix} , \qquad \rho(tc) = \begin{bmatrix} 1 & 0 \\ 1 & -1 \end{bmatrix} . $$
 Hai môđun còn lại có số chiều $1$. Trên môđun tầm thường $\varepsilon(g) = 1$ với mọi $g$, và trên môđun dấu $g$ tác động như $\operatorname{sgn}(g) = \pm 1$.
 
 ::: proposition prop:artw-cs3 (Đại số nhóm của $S_3$)
-Cho $k$ là $\mathbb{Q}$, $\mathbb{R}$ hoặc $\mathbb{C}$. Ánh xạ $x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ là một đẳng cấu
+Cho $k$ là $\mathbb{Q}$, $\mathbb{R}$ hoặc $\mathbb{C}$. Ánh xạ $\theta : x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ là một đẳng cấu
 $$ k[S_3] \cong k \times k \times M_2(k) . $$
 Môđun tầm thường, môđun dấu và môđun $2$ chiều là các $k[S_3]$-môđun đơn, và $6 = 1^2 + 1^2 + 2^2$.
 :::
 
 ::: proof
-Ánh xạ $\Phi$ là một đồng cấu vành, vì $\varepsilon$, $\operatorname{sgn}$ và $\rho$ bảo toàn tích. Đặt $e_1 = \tfrac{1}{6} \sum_g g$, $e_2 = \tfrac{1}{6} \sum_g \operatorname{sgn}(g) g$ và $e_3 = 1 - e_1 - e_2 = \tfrac{1}{3}(2 - c - c^2)$. Với $v \in V$, vectơ $w = \sum_g gv$ được $c$ giữ cố định, nên $w_1 = w_2 = w_3$, và $w = 0$ vì $w \in V$. Vậy $\rho(\sum_g g) = 0$. Tương tự, $w = \sum_g \operatorname{sgn}(g) gv$ thỏa mãn $hw = \operatorname{sgn}(h) w$, nên $c$ giữ cố định $w$ và $w = 0$. Cùng với $\sum_g \operatorname{sgn}(g) = 0$, điều này cho
-$$ \Phi(e_1) = (1, 0, 0) , \qquad \Phi(e_2) = (0, 1, 0) , \qquad \Phi(e_3) = (0, 0, I) . $$
-Các ma trận $I$, $\rho(t)$, $\rho(c)$, $\rho(tc)$ độc lập tuyến tính: xem như các vectơ $(a_{11}, a_{12}, a_{21}, a_{22})$, định thức của chúng là $-3 \neq 0$. Vậy $\rho$ ánh xạ $k[S_3]$ lên $M_2(k)$, và $\Phi(e_3 x) = (0, 0, \rho(x))$ lấp đầy nhân tử thứ ba. Cùng với $\Phi(e_1)$ và $\Phi(e_2)$, ánh xạ $\Phi$ là toàn ánh. Cả hai vế đều có số chiều $6$, nên $\Phi$ là một đẳng cấu. Các môđun đơn của tích là $k$, $k$ và $k^2$ (@thm:artw-artin-wedderburn), và chúng là ba môđun ở trên.
+Ánh xạ $\theta$ là một đồng cấu vành, vì $\varepsilon$, $\operatorname{sgn}$ và $\rho$ bảo toàn tích. Đặt $e_1 = \tfrac{1}{6} \sum_g g$, $e_2 = \tfrac{1}{6} \sum_g \operatorname{sgn}(g) g$ và $e_3 = 1 - e_1 - e_2 = \tfrac{1}{3}(2 - c - c^2)$. Với $v \in V$, vectơ $w = \sum_g gv$ được $c$ giữ cố định, nên $w_1 = w_2 = w_3$, và $w = 0$ vì $w \in V$. Vậy $\rho(\sum_g g) = 0$. Tương tự, $w = \sum_g \operatorname{sgn}(g) gv$ thỏa mãn $hw = \operatorname{sgn}(h) w$, nên $c$ giữ cố định $w$ và $w = 0$. Cùng với $\sum_g \operatorname{sgn}(g) = 0$, điều này cho
+$$ \theta(e_1) = (1, 0, 0) , \qquad \theta(e_2) = (0, 1, 0) , \qquad \theta(e_3) = (0, 0, I) . $$
+Các ma trận $I$, $\rho(t)$, $\rho(c)$, $\rho(tc)$ độc lập tuyến tính: xem như các vectơ $(a_{11}, a_{12}, a_{21}, a_{22})$, định thức của chúng là $-3 \neq 0$. Vậy $\rho$ ánh xạ $k[S_3]$ lên $M_2(k)$, và $\theta(e_3 x) = (0, 0, \rho(x))$ lấp đầy nhân tử thứ ba. Cùng với $\theta(e_1)$ và $\theta(e_2)$, ánh xạ $\theta$ là toàn ánh. Cả hai vế đều có số chiều $6$, nên $\theta$ là một đẳng cấu. Các môđun đơn của tích là $k$, $k$ và $k^2$ (@thm:artw-artin-wedderburn), và chúng là ba môđun ở trên.
 :::
 
 Trên $\mathbb{C}$, đây là bức tranh của @fig:artw-opening. Chứng minh cũng cho thấy $V$ đơn, vì $M_2(k)$ tác động trên $k^2$ mà không có đường thẳng bất biến nào. Các lũy đẳng cần đến $1/6$, nên chúng không dùng được trên $\mathbb{F}_2$ và $\mathbb{F}_3$. Trên $\mathbb{F}_3$, định thức $-3$ cũng bằng $0$, nên bốn ma trận không còn là một cơ sở. Thực ra $\mathbb{F}_2[S_3]$ và $\mathbb{F}_3[S_3]$ không nửa đơn (@sec:artw-nilpotent).
