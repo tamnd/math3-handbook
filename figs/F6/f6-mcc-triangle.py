@@ -3,7 +3,7 @@
 (a) The associator α_{A, I, B} followed by 1_A ⊗ λ_B equals ρ_A ⊗ 1_B, as maps (A ⊗ I) ⊗ B → A ⊗ B. (b) In Set with the
 product and the point 1 = {∗}, both paths send ((a, ∗), b) to (a, b). The program checks the triangle on all six
 elements for A = {0, 1} and B = {0, 1, 2}. It also checks the pentagon for the associator ((a, b), c) ↦ (a, (b, c)) on
-all 24 elements of four sets of sizes 2, 1, 3 and 2.
+all 12 elements of four sets of sizes 2, 1, 3 and 2.
 """
 
 from itertools import product

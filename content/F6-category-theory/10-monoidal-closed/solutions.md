@@ -125,7 +125,7 @@ The interpretation is a functor by the substitution rule of @sec:mcc-lambda, and
 :::
 
 ::: solution exr:mcc-compute
-Rational arithmetic is exact, so the checks have no rounding errors. On spaces with only even vectors `Assoc` gives identity matrices, as in @fig:mcc-pentagon. The Kronecker product is associative, so both sides of the naturality equal $a \otimes b \otimes c$. `Natural` returns true for all random choices, as @sec:mcc-opening predicts. `Pentagon` and `Hexagons` return true on all graded dimensions, by @prop:mcc-graded-symmetric. For sets with at most $3$ elements, `AllMaps` lists $|Z|^{|X| |Y|}$ maps, and `Curry` sends them one to one onto the $(|Z|^{|Y|})^{|X|}$ maps $X \to Z^Y$. For $|X| = |Y| = |Z| = 3$ both numbers are $3^9 = 19683$.
+Rational arithmetic is exact, so the checks have no rounding errors. `Assoc` gives identity matrices on all graded spaces, as in @fig:mcc-pentagon. The Kronecker product is associative, so both sides of the naturality equal $a \otimes b \otimes c$. `Natural` returns true for all random choices, as @sec:mcc-opening predicts. `Pentagon` returns true by @sec:mcc-monoidal, and `Hexagons` by @prop:mcc-graded-symmetric. For sets with at most $3$ elements, `AllMaps` lists $|Z|^{|X| |Y|}$ maps, and `Curry` sends them one to one onto the $(|Z|^{|Y|})^{|X|}$ maps $X \to Z^Y$. For $|X| = |Y| = |Z| = 3$ both numbers are $3^9 = 19683$.
 :::
 
 ::: solution exr:mcc-lean

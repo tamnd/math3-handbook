@@ -574,7 +574,7 @@ symbols:
     volume: A1
     local:
       - scope: F6/10-monoidal-closed
-        meaning: the braiding of a braided monoidal category, as \sigma_{A, B} from A \otimes B to B \otimes A
+        meaning: 'the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$'
       - scope: S22
         meaning: the standard deviation of the x-values, or of the y-values, of a list of pairs
       - scope: G2/07-spherical-geometry
@@ -3418,7 +3418,7 @@ symbols:
     volume: D3
     local:
       - scope: F6/10-monoidal-closed
-        meaning: the left unitor of a monoidal category, as \lambda_A from I \otimes A to A
+        meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4399,7 +4399,7 @@ symbols:
     volume: G2
     local:
       - scope: F6/10-monoidal-closed
-        meaning: the right unitor of a monoidal category, as \rho_A from A \otimes I to A
+        meaning: 'the right unitor of a monoidal category, from $A \otimes I$ to $A$'
       - scope: C1
         meaning: the pivot growth factor rho_n of elimination on a matrix of order n, the largest entry of all the intermediate matrices divided by the largest entry of A
       - scope: C4/08-newton-quasi-newton
@@ -5283,7 +5283,7 @@ symbols:
     volume: F6
   # F6 Category Theory, Chapter 10
   - latex: '\alpha_{.}'
-    meaning: the associator of a monoidal category, as \alpha_{A, B, C} from (A \otimes B) \otimes C to A \otimes (B \otimes C)
+    meaning: 'the associator of a monoidal category, from $(A \otimes B) \otimes C$ to $A \otimes (B \otimes C)$'
     concept: monoidal-category
     volume: F6
   # A6 Modules, Chapter 2

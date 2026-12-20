@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.19pt" height="83.63pt" viewBox="0 0 368.19 83.63">
-<!-- figure f6-mcc-triangle from figs/F6/f6-mcc-triangle.py, function triangle_fig; no label -->
-<metadata id="m3-figure">{"name": "f6-mcc-triangle", "source": "figs/F6/f6-mcc-triangle.py", "function": "triangle_fig", "labels": [], "sha256": "baffcd410ae7e14f370d5a6ae8a1d8e8b65b69b1316512307b5e2b6180657143", "alt": "Left: a triangle with (A tensor I) tensor B at the top left, A tensor (I tensor B) at the top right and A tensor B at the bottom, with the arrows alpha, 1 tensor lambda and rho tensor 1. Right: the same triangle for sets, with the elements ((a, star), b), (a, (star, b)) and (a, b)."}</metadata>
+<!-- figure f6-mcc-triangle from figs/F6/f6-mcc-triangle.py, function triangle_fig; fig:mcc-triangle -->
+<metadata id="m3-figure">{"name": "f6-mcc-triangle", "source": "figs/F6/f6-mcc-triangle.py", "function": "triangle_fig", "labels": ["fig:mcc-triangle"], "sha256": "fadc92c68f9863bc641b213f0ea2ea21ba561c1ebe1b687b30acbcadda0b3a5e", "alt": "Left: a triangle with (A tensor I) tensor B at the top left, A tensor (I tensor B) at the top right and A tensor B at the bottom, with the arrows alpha, 1 tensor lambda and rho tensor 1. Right: the same triangle for sets, with the elements ((a, star), b), (a, (star, b)) and (a, b)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

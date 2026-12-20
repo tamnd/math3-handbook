@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.4pt" height="86.68pt" viewBox="0 0 346.4 86.68">
-<!-- figure f6-mcc-not-ccc from figs/F6/f6-mcc-not-ccc.py, function not_ccc; no label -->
-<metadata id="m3-figure">{"name": "f6-mcc-not-ccc", "source": "figs/F6/f6-mcc-not-ccc.py", "function": "not_ccc", "labels": [], "sha256": "57ca7c8822e2053193260b58095f105cd00032f7d743f32b6dab703158bf358e", "alt": "Left: the real line with dots at the integers 0 to 3, an arrow q down to a bouquet of circles that meet at one point marked star. Right: a plane with a shaded strip on the left of x = 1/2, and near x = 1, 2, 3, 4 shaded bow ties pinched at the heights c_1 to c_4, which shrink towards the axis y = 0. A dashed band around y = 0 marks |y| &lt; delta."}</metadata>
+<!-- figure f6-mcc-not-ccc from figs/F6/f6-mcc-not-ccc.py, function not_ccc; fig:mcc-not-ccc -->
+<metadata id="m3-figure">{"name": "f6-mcc-not-ccc", "source": "figs/F6/f6-mcc-not-ccc.py", "function": "not_ccc", "labels": ["fig:mcc-not-ccc"], "sha256": "427140bec223abc5cb554a713ca2955e356b61d518559bcdd399c68fb32a0315", "alt": "Left: the real line with dots at the integers 0 to 3, an arrow q down to a bouquet of circles that meet at one point marked star. Right: a plane with a shaded strip on the left of x = 1/2, and near x = 1, 2, 3, 4 shaded bow ties pinched at the heights c_1 to c_4, which shrink towards the axis y = 0. A dashed band around y = 0 marks |y| &lt; delta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,10 +17,10 @@ title: Summary
 | --- | --- | --- |
 | $A \otimes B$ | the monoidal product of two objects or of two morphisms of a monoidal category | @sec:mcc-monoidal |
 | $I$ | the unit object of a monoidal category | @sec:mcc-monoidal |
-| $\alpha_{A, B, C}$ | the associator of a monoidal category, as \alpha_{A, B, C} from (A \otimes B) \otimes C to A \otimes (B \otimes C) | @sec:mcc-monoidal |
-| $\lambda_{A}$ | the left unitor of a monoidal category, as \lambda_A from I \otimes A to A | @sec:mcc-monoidal |
-| $\rho_{A}$ | the right unitor of a monoidal category, as \rho_A from A \otimes I to A | @sec:mcc-monoidal |
-| $\sigma_{A, B}$ | the braiding of a braided monoidal category, as \sigma_{A, B} from A \otimes B to B \otimes A | @sec:mcc-braided |
+| $\alpha_{A, B, C}$ | the associator of a monoidal category, from $(A \otimes B) \otimes C$ to $A \otimes (B \otimes C)$ | @sec:mcc-monoidal |
+| $\lambda_{A}$ | the left unitor of a monoidal category, from $I \otimes A$ to $A$ | @sec:mcc-monoidal |
+| $\rho_{A}$ | the right unitor of a monoidal category, from $A \otimes I$ to $A$ | @sec:mcc-monoidal |
+| $\sigma_{A, B}$ | the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$ | @sec:mcc-braided |
 | $[A, B]$ | the internal hom of two objects A and B of a closed monoidal category | @sec:mcc-closed |
 | $B^{A}$ | the exponential object of A and B in a cartesian closed category | @sec:mcc-closed |
 | $\operatorname{ev}$ | the evaluation morphism of an internal hom or of an exponential object | @sec:mcc-closed |

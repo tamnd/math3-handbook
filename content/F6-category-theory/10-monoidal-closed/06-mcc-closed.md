@@ -12,7 +12,7 @@ $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed
 natural in $X$ and $Y$. The object $[A, Y]$ is the **internal hom** of $A$ and $Y$. The counit of the adjunction is the evaluation $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
 :::
 
-By @thm:adj-unique the right adjoint is unique up to a unique isomorphism, so being closed is a property of a monoidal category. A morphism $u \colon A' \to A$ gives a natural transformation $- \otimes A' \Rightarrow - \otimes A$, and its transpose is a morphism $[A, Y] \to [A', Y]$. So the internal hom is a functor $\mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{C}$, like the hom-functor. Mathlib asks for a right adjoint of $A \otimes -$ instead. In a symmetric monoidal category the braiding turns one form into the other.
+By @thm:adj-unique the right adjoint is unique up to a unique isomorphism, so being closed is a property of a monoidal category. For a morphism $u \colon A' \to A$, the transpose of $\operatorname{ev} \circ (1_{[A, Y]} \otimes u) \colon [A, Y] \otimes A' \to Y$ is a morphism $[A, Y] \to [A', Y]$. So the internal hom is a functor $\mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{C}$, like the hom-functor. Mathlib asks for a right adjoint of $A \otimes -$ instead. In a symmetric monoidal category the braiding turns one form into the other.
 
 ::: theorem thm:mcc-vect-closed (Vector spaces are closed)
 Let $K$ be a field. The monoidal category $(\mathsf{Vect}_K, \otimes, K)$ is closed, with $[V, W] = \operatorname{Hom}(V, W)$, the space of linear maps, and with $\operatorname{ev}(f \otimes v) = f(v)$.
@@ -34,7 +34,7 @@ Not every monoidal category is closed. In $(\mathsf{Set}, +, \varnothing)$ the f
 
 A partially ordered set with a top element $1$ and the meets $a \wedge b$ is a monoidal category, since in a poset all diagrams commute. It is closed when for all $a$ and $b$ there is an element $a \Rightarrow b$ with
 $$ c \wedge a \le b \iff c \le (a \Rightarrow b) . $$
-Such a lattice is a Heyting algebra. In a Boolean algebra $a \Rightarrow b = \neg a \vee b$. The open sets of a space form a Heyting algebra, in which $U \Rightarrow V$ is the interior of $(X \setminus U) \cup V$.
+If the poset also has finite joins, it is a Heyting algebra. In a Boolean algebra $a \Rightarrow b = \neg a \vee b$. The open sets of a space form a Heyting algebra, in which $U \Rightarrow V$ is the interior of $(X \setminus U) \cup V$.
 
 ## Cartesian closed categories
 
@@ -45,7 +45,7 @@ A category $\mathcal{C}$ with finite products is a **cartesian closed category**
 $$ \operatorname{ev} \circ (\hat{f} \times 1_A) = f . $$ {#eq:mcc-transpose}
 :::
 
-The explicit form is the universal arrow form of the adjunction (@thm:adj-universal-arrows). So a cartesian closed category is a closed monoidal category whose tensor product is the product.
+The explicit form is the dual of the universal arrow form of the adjunction (@thm:adj-universal-arrows). So a cartesian closed category is a closed monoidal category whose tensor product is the product.
 
 ::: theorem thm:mcc-set-ccc (Sets are cartesian closed)
 The category $\mathsf{Set}$ is cartesian closed, with $B^A$ the set of all maps $A \to B$ and $\operatorname{ev}(g, a) = g(a)$.
@@ -112,7 +112,7 @@ Then $x \in q^{-1}(V)$ and $|y| < \delta$, so $(q(x), y)$ is in the image. But $
 @fig:mcc-not-ccc draws $U$ near four integers.
 
 ::: figure fig:mcc-not-ccc {fig=f6-mcc-not-ccc width=0.95}
-The product of a quotient map with $\mathbb{Q}$ need not be a quotient map, in outline. (a) The quotient map $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ that collapses the integers to one point $\ast$. The space $\mathbb{R}/\mathbb{Z}$ is a bouquet of circles, one for each interval $[n, n + 1]$. (b) An open set $U$ of $\mathbb{R} \times \mathbb{Q}$ that contains $\mathbb{Z} \times \mathbb{Q}$, drawn for $n = 1, 2, 3, 4$. Near $\{n\} \times \mathbb{Q}$ the set $U$ is the region $|x - n| < |y - c_n|$ with $c_n = \sqrt{2}/(2n)$, pinched at the irrational height $c_n$. The set $U$ is a union of fibres of $q \times 1$, but its image is not open near $(\ast, 0)$: each band $|y| < \delta$ contains points of the form $(n + |y - c_n|, y)$ outside $U$. The program checks with exact rational arithmetic that $U$ contains $\{n\} \times \mathbb{Q}$ at sample heights, and finds such points outside $U$ for $\delta = 1/2^k$ with $k$ up to $6$.
+The product of a quotient map with $\mathbb{Q}$ need not be a quotient map, in outline. (a) The quotient map $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ that collapses the integers to one point $\ast$. The space $\mathbb{R}/\mathbb{Z}$ is a bouquet of circles, one for each interval $[n, n + 1]$. (b) An open set $U$ of $\mathbb{R} \times \mathbb{Q}$ that contains $\mathbb{Z} \times \mathbb{Q}$, drawn for $n = 1, 2, 3, 4$. Near $\{n\} \times \mathbb{Q}$ the set $U$ is the region $|x - n| < |y - c_n|$ with $c_n = \sqrt{2}/(2n)$, pinched at the irrational height $c_n$. The set $U$ is a union of fibres of $q \times 1$, but its image is not open near $(\ast, 0)$: each band $|y| < \delta$ contains points $(x, y)$ with $|y - c_n| \le |x - n| < 1/4$, which are outside $U$. The program checks with exact rational arithmetic that $U$ contains $\{n\} \times \mathbb{Q}$ at sample heights, and finds such points outside $U$ for $\delta = 1/2^k$ with $k$ up to $6$.
 :::
 
 Some spaces still have an exponential, by the exponential law of G1.

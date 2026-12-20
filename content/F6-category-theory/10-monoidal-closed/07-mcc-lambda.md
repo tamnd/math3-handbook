@@ -47,7 +47,7 @@ Read a type as a proposition: $A \times B$ as "$A$ and $B$", $A \to B$ as "$A$ i
 
 Lambek's result has two directions [@lambek1986]. The types and the terms, up to the equations above, form the free cartesian closed category on the base types, and the functor that it gives to $\mathcal{C}$ is the interpretation $t \mapsto [t]$. Conversely, each cartesian closed category has an internal language, whose types are its objects and whose terms are its morphisms. So an equation of terms holds in all cartesian closed categories exactly when the rules prove it.
 
-A Heyting algebra is a cartesian closed category in which all morphisms between two objects are equal. There $[A \to B] = [A] \Rightarrow [B]$, and a term only says that $[\Gamma] \le [B]$: the proof is forgotten and only provability is kept.
+A Heyting algebra is a cartesian closed category with at most one morphism between two objects. There $[A \to B] = [A] \Rightarrow [B]$, and a term only says that $[\Gamma] \le [B]$: the proof is forgotten and only provability is kept.
 
 ## Type theory and Lean {#sec:mcc-link-f7 link=F7,F4}
 

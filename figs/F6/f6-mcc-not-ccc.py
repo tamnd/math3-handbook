@@ -1,11 +1,11 @@
 """F6, Chapter 10, fig:mcc-not-ccc. The product of a quotient map with Q need not be a quotient map, in outline.
 
-(a) The quotient map q : R → R/Z that collapses the integers to one point ∗. The space R/Z is a bouquet of circles, one
-for each interval [n, n + 1]. (b) An open set U of R × Q that contains Z × Q, drawn for n = 1, 2, 3, 4. Near {n} × Q the
-set U is the region |x - n| < |y - c_n| with c_n = √2 / (2n), pinched at the irrational height c_n. The set U is a union
-of fibres of q × 1, but its image is not open near (∗, 0): each band |y| < δ contains points of the form (n + |y - c_n|,
-y) outside U. The program checks with exact rational arithmetic that U contains {n} × Q at sample heights, and finds
-such points outside U for δ = 1/2^k with k up to 6.
+(a) The quotient map q : R → R/Z that collapses the integers to one point ∗. The space R/Z is a bouquet of circles,
+one for each interval [n, n + 1]. (b) An open set U of R × Q that contains Z × Q, drawn for n = 1, 2, 3, 4. Near {n}
+× Q the set U is the region |x - n| < |y - c_n| with c_n = √2 / (2n), pinched at the irrational height c_n. The set U
+is a union of fibres of q × 1, but its image is not open near (∗, 0): each band |y| < δ contains points (x, y) with
+|y - c_n| ≤ |x - n| < 1/4, which are outside U. The program checks with exact rational arithmetic that U contains {n}
+× Q at sample heights, and finds such points outside U for δ = 1/2^k with k up to 6.
 """
 
 import math
