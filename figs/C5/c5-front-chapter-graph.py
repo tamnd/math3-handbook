@@ -19,7 +19,7 @@ PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in chs}
 assert sorted(PART_OF) == list(range(1, 13))
 # The chapters that each chapter uses, from the plan. 5.5 IRLS uses 2.6; 6.1 refits the cars of 2.3, 6.2 and 6.3 use
 # ridge (4.2) and nearest neighbours (5.6); 8.5 uses Lloyd (7.3) and 8.6 BIC (6.4); 9.5 runs k-means; 10.1 starts
-# from principal components and 10.7 from nearest neighbours; 11 uses kernel ridge (4), the tumours and logistic
+# from principal components and 10.7 from nearest neighbours; 11 uses ridge regression (4), the tumours and logistic
 # fits of 5, cross-validation (6) and random projections (10); 12.3 uses soft thresholding (4.3) and 3.4.
 USES = {1: [], 2: [1], 3: [1], 4: [1], 5: [1, 2], 6: [1, 2, 4, 5], 7: [1], 8: [1, 6, 7], 9: [1, 7], 10: [1, 3, 5],
         11: [1, 3, 4, 5, 6, 10], 12: [1, 3, 4]}
@@ -95,7 +95,7 @@ PATHS = {
     "one semester": sections([*R(1, 8), 9]),
 }
 assert all(closed(p) for p in PATHS.values()), [k for k, p in PATHS.items() if not closed(p)]
-# The paths of the plan before this check, and why each of three was not closed.
+# The paths of the plan before this check, and why each of the four was not closed.
 assert not closed(sections([1, 2, 3, 4, 6]))              # 6 uses 5
 assert not closed(sections([1, 2, 4, 5, 6, 11]))          # 11 uses 3 and 10
 assert not closed(sections([1, 3, 7, 8, 9]))              # 8.6 uses 6
@@ -136,6 +136,9 @@ assert set(ARROW_X) == set(PART_ARROWS)
 for (p, q), x in ARROW_X.items():   # each arrow is vertical and starts and ends inside its two boxes
     assert BOX[p][0] + 0.3 < x < BOX[p][2] - 0.3 and BOX[q][0] + 0.3 < x < BOX[q][2] - 0.3
 HEIGHT = BOX["III"][3]
+# A strut gives every line the same height, so that letters below the line (as in "projections") do not move
+# a line up.
+STRUT = r"\strut"
 
 ALT = ("Four rounded boxes, one for each part of the book, with the numbers and short titles of its chapters. Part I, "
        "Data and linear models, with Chapters 1 to 4, is a wide shaded band along the bottom, under the other three "
@@ -148,17 +151,17 @@ ALT = ("Four rounded boxes, one for each part of the book, with the numbers and 
 def chapter_graph(c):
     x0, y0, x1, y1 = BAND
     c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent", width=0.6, fill=tint("accent", 0.88))
-    c.text((x0 + 0.2, y1 - 0.3), PARTS["I"][0], pos="right", color="accent")
+    c.text((x0 + 0.2, y1 - 0.3), PARTS["I"][0] + STRUT, pos="right", color="accent")
     for i, n in enumerate(PARTS["I"][1]):
         col, row = i % 2, i // 2
-        c.text((x0 + 0.2 + (W + 1.3) * col, y1 - TOP - LINE * row - 0.15), f"{n} {TITLES[n]}", pos="right")
+        c.text((x0 + 0.2 + (W + 1.3) * col, y1 - TOP - LINE * row - 0.15), f"{n} {TITLES[n]}" + STRUT, pos="right")
     for p in X:
         name, chapters = PARTS[p]
         x0, y0, x1, y1 = BOX[p]
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="ink", width=0.6, fill="white")
-        c.text((x0 + 0.2, y1 - 0.3), name, pos="right", color="accent")
+        c.text((x0 + 0.2, y1 - 0.3), name + STRUT, pos="right", color="accent")
         for i, n in enumerate(chapters):
-            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), f"{n} {TITLES[n]}", pos="right")
+            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), f"{n} {TITLES[n]}" + STRUT, pos="right")
     gap = 0.08
     for (p, q), x in ARROW_X.items():
         c.arrow((x, BOX[p][3] + gap), (x, BOX[q][1] - gap), width=0.6)

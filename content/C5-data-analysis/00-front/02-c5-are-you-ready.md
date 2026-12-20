@@ -2,9 +2,9 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from P2 Statistics, C3 Numerical Linear Algebra, C4 Optimization and D3 Graph Theory, and from A1 Linear Algebra and P1 Probability in their closure. It has 15 questions. Do them with a pencil and no computer, or work through them with a friend and compare. Most people need about an hour. The answers are at the back of the book, in @sec:c5-answers, and each answer names the section that teaches the skill.
+This test checks the skills that this book uses from P2 Statistics, C3 Numerical Linear Algebra, C4 Optimization and D3 Graph Theory. It has 15 questions. Do them with a pencil and no computer, or work through them with a friend and compare. Most people need about 45 minutes. The answers are at the back of the book, in @sec:c5-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 8 are needed for Chapter 2, and Questions 3 and 4 for Chapter 3. Questions 9, 10 and 12 are needed for Chapter 4, Question 5 for Chapters 5 and 8, and Questions 6 and 7 for Chapter 6. Questions 13 and 14 are needed for Chapter 9, Question 15 for Chapter 10, and Question 11 for Chapter 11.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 8 are needed for Chapter 2, and Questions 3 and 4 for Chapter 3. Questions 9, 10 and 12 are needed for Chapter 4, Question 5 for Chapters 5 and 8, and Questions 6 and 7 for Chapter 6. Questions 13 and 14 are needed for Chapter 9, Question 15 for Chapter 10, and Question 11 for Chapters 2 and 11.
 
 ## Linear algebra and least squares
 

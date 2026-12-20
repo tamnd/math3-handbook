@@ -2,7 +2,7 @@
 title: The data of this book
 ---
 
-Nine public data sets run through this book. Each has a cited source and a licence that allows a copy. The copies are CSV files with a header row, commas and the value `NA` for a missing entry, in the folder `examples/C5/data/`, and each is smaller than 300 KB. The file `README.md` of that folder records the source, the DOI or address, the licence, the date of the download and the SHA-256 sum of each file. The programs of `examples/C5` and `figs/C5` read only these files. A chapter that meets a data set for the first time repeats its source, its size and the meaning of one row.
+Nine public data sets run through this book. The copies are CSV files with a header row, commas and the value `NA` for a missing entry, in the folder `examples/C5/data/`, and each is smaller than 300 KB. The file `README.md` of that folder records the source, the DOI or address, the licence, the date of the download and the SHA-256 sum of each file. The programs of `examples/C5` and `figs/C5` read only these files. A chapter that meets a data set for the first time repeats its source, its size and the meaning of one row.
 
 ## Iris
 
@@ -22,7 +22,7 @@ The wine data of Cortez and others [@cortez2009] give 1599 red wines of the Vinh
 
 ## Breast tumours
 
-The Wisconsin diagnostic data of Street, Wolberg and Mangasarian [@street1993] describe 569 breast tumours, 212 malignant and 357 benign. One row is one tumour, with an id, the diagnosis `M` or `B`, and 30 measurements of the cell nuclei in an image: the mean, the standard error and the largest value of 10 quantities. The source is the file `wdbc.data` of the UCI repository, DOI 10.24432/C5DW2B, under the CC BY 4.0 licence. The copy `wdbc.csv` adds a header with the names of the file `wdbc.names`. The 30 measurements separate the two classes by a hyperplane, so the logistic fits of Chapter 5 use the 10 columns of means. Chapters 5 and 11 use it.
+The Wisconsin diagnostic data of Street, Wolberg and Mangasarian [@street1993] describe 569 breast tumours, 212 malignant and 357 benign. One row is one tumour, with an id, the diagnosis `M` or `B`, and 30 measurements of the cell nuclei in an image. They are the mean, the standard error and the mean of the three largest values of 10 quantities. The source is the file `wdbc.data` of the UCI repository, DOI 10.24432/C5DW2B, under the CC BY 4.0 licence. The copy `wdbc.csv` adds a header with the names of the file `wdbc.names`. The 30 measurements separate the two classes by a hyperplane, so the logistic fits of Chapter 5 use the 10 columns of means. Chapters 5 and 11 use it.
 
 ## Handwritten digits
 
@@ -33,7 +33,7 @@ The digits of Alpaydin and Kaynak [@alpaydin1998] are the test set of 1797 handw
 
 ## Cars
 
-The Auto MPG data of Quinlan [@quinlan1993] give 398 cars. One row is one car, with its miles per gallon, cylinders, displacement, horsepower, weight, acceleration, model year, origin and name. Six cars lack the horsepower, so 392 rows are complete. The source is the file `auto-mpg.data` of the UCI repository, DOI 10.24432/C5859H, under the CC BY 4.0 licence. The copy `auto-mpg.csv` uses commas, adds a header and writes `NA` for the missing horsepower. Chapters 1, 2, 6 and 8 use it.
+The Auto MPG data of Quinlan [@quinlan1993] give 398 cars. One row is one car, with its miles per gallon, cylinders, displacement, horsepower, weight, acceleration, model year, origin and name. Six cars lack the horsepower, so 392 rows are complete. The source is the file `auto-mpg.data` of the UCI repository, DOI 10.24432/C5859H, under the CC BY 4.0 licence. The copy `auto-mpg.csv` uses commas, adds a header and writes `NA` for the missing horsepower. Chapters 1, 2, 6, 8 and 11 use it.
 
 ## Zachary's karate club
 

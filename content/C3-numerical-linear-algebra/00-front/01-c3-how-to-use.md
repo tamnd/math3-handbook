@@ -76,6 +76,6 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - Dense eigenvalue problems: Chapters 1, 2, 5, 6 and 7.
 - Sparse and iterative methods: Chapter 1, then Chapters 8 to 13.
 - The path to C10 Numerical PDE: Chapters 1, 3, 8, 9, 12 and 13.
-- The path to C5 Data Analysis and C26 Randomized Numerical Linear Algebra: Chapters 1, 2, 4, 5 and 10.
+- The path to C5 Data Analysis and C26 Randomized Numerical Linear Algebra: Chapters 1, 2, 4, 5, 6 and 10.
 - For scientists and engineers: Chapters 1, 3, 4, 5, 8, 11, 12 and 13, with every (Compute) exercise.
 - A course of one semester: Chapters 1 to 5, 7 and 12.

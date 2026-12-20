@@ -2,8 +2,6 @@
 title: Where to go next
 ---
 
-You can now turn a table of data into a matrix, fit and check a linear model, and compute principal components with the proof that the truncated SVD is the best approximation of lower rank. You can shrink a fit by ridge regression or the lasso, build a classifier and measure it on held-out data, and choose a model by cross-validation. You can cluster data by k-means, by EM or by the eigenvectors of a graph Laplacian. You can project data into fewer dimensions with a proved bound, fit a model with a kernel, and complete a matrix from a few of its entries. These skills open several roads.
-
 ## C12 Mathematics of Machine Learning
 
 This book checked every claim about prediction on data that the fit did not see. C12 asks when a proof can replace that check, for the classifiers of Chapter 5 and the choice of a model in Chapter 6. It bounds the error of a classifier on new data by its error on the training data plus a term for the size of the sample and the richness of the class. Its milestone is the fundamental theorem of PAC learning: a class of classifiers can be learned from a finite sample exactly when its VC dimension is finite. C12 goes on to Rademacher complexity, margins, the reproducing kernel Hilbert spaces of Chapter 11, stability, where the ridge penalty of Chapter 4 explains why a method generalizes, boosting and neural networks. C12 needs P8 High-Dimensional Probability as well as this book.
@@ -18,11 +16,11 @@ Chapter 10 solved least squares on a sketch, and Section 10.7 read the randomize
 
 ## P3 Probability Theory
 
-The proofs of Chapter 10 rest on bounds for the tail of a sum of independent variables. P3 builds probability on measure and puts these bounds in place. Its Section 8.5 proves Cramér's theorem, the exact exponential rate of such tails, of which the chi-squared bound of Section 10.3 is an upper bound. Its Section 8.6 proves Sanov's theorem with the relative entropy, which in Chapter 8 is the gap between the log-likelihood and the lower bound that EM raises. Its Section 10.8 proves the inequality of Azuma and Hoeffding for martingales with bounded steps. P3 needs P1 Probability and N6 Measure.
+The proofs of Chapter 10 rest on bounds for the tail of a sum of independent variables. P3 builds probability on measure and puts these bounds in place. Its Section 8.5 proves Cramér's theorem, the exact exponential rate of such tails. The chi-squared bound of Section 10.3 has a smaller exponent, $(\varepsilon^2/2 - \varepsilon^3/3)/2$ against $(\varepsilon - \ln(1 + \varepsilon))/2$, so it is a weaker upper bound. Its Section 8.6 proves Sanov's theorem with the relative entropy, which in Chapter 8 is the gap between the log-likelihood and the lower bound that EM raises. Its Section 10.8 proves the inequality of Azuma and Hoeffding for martingales with bounded steps. P3 needs P1 Probability and N6 Measure.
 
 ## N7 Functional Analysis
 
-Chapter 11 built a Hilbert space of functions from a kernel. N7 is the theory of such spaces. Its Chapter 2 proves the theorem of orthogonal projection in a Hilbert space, the step behind the representer theorem. Its Chapter 10 proves the spectral theorem for compact self-adjoint operators, and its Section 10.6 proves Mercer's theorem. A continuous positive definite kernel on a compact set is a uniformly convergent sum of products of the eigenfunctions of its integral operator. This sum writes the feature map of Chapter 11 as a sequence of coordinates, and kernel principal components approximate the eigenfunctions at the data points. N7 needs N6 Measure and A2 Advanced Linear Algebra.
+Chapter 11 built a Hilbert space of functions from a kernel. N7 is the theory of such spaces. Its Chapter 2 builds orthogonal projections in a Hilbert space from the projection theorem of N6, the step behind the representer theorem. Its Chapter 10 proves the spectral theorem for compact self-adjoint operators, and its Section 10.6 proves Mercer's theorem. A continuous positive definite kernel on a compact set is a uniformly convergent sum of products of the eigenfunctions of its integral operator. This sum writes the feature map of Chapter 11 as a sequence of coordinates, and kernel principal components approximate the eigenfunctions at the data points. N7 needs N6 Measure and A2 Advanced Linear Algebra.
 
 ## Other books
 
