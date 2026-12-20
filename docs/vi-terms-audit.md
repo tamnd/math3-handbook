@@ -1540,6 +1540,24 @@ A6 Chapter 12 (the Jacobson radical and Nakayama's lemma) chose these words. The
 | Prüfer group; trivial module | nhóm Prüfer; môđun tầm thường |
 | membership test | phép kiểm tra tính thuộc |
 
+A6 Chapter 13 (central simple algebras and the Brauer group) chose these words. The registry gives đại số quaternion, chuẩn của quaternion, đại số đơn tâm, đại số chia, định lý Skolem-Noether, tâm hóa tử của đại số con, định lý tâm hóa tử kép, tương đương Brauer, nhóm Brauer, định lý nhỏ Wedderburn and trường phân rã của đại số.
+
+| English | Vietnamese |
+|---|---|
+| pure quaternion; conjugate | quaternion thuần ảo; liên hợp |
+| central division algebra; "not central" | đại số chia tâm; không phải đại số tâm |
+| homomorphism of algebras; inner automorphism | đồng cấu đại số; tự đẳng cấu trong |
+| opposite algebra; algebraic closure | đại số đối; bao đóng đại số |
+| split (algebra), splits | phân rã |
+| maximal subfield; minimal polynomial | trường con tối đại; đa thức tối tiểu |
+| crossed product; cyclic algebra | tích chéo; đại số cyclic |
+| Galois cohomology; local field; global field | đối đồng điều Galois; trường địa phương; trường toàn cục |
+| square (number); division with remainder | số chính phương; phép chia có dư |
+| zero divisor; norm form; quadratic form | ước của không; dạng chuẩn; dạng toàn phương |
+| Morita equivalence | tương đương Morita |
+| dot product; cross product; positive orthonormal basis | tích vô hướng; tích có hướng; cơ sở trực chuẩn định hướng dương |
+| transpose map; swap | ánh xạ chuyển vị; phép hoán đổi |
+
 ### 5.8 Algebraic topology (G5)
 
 The vi text of the G5 front and back matter chose these words. Where G4 uses a word, G5 uses the G4 word (see 5.4). The G5 chapters will make many of these words concepts, and the registry term is the word below.
