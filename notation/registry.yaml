@@ -5058,11 +5058,11 @@ symbols:
     volume: F6
   # F6 Category Theory, Chapter 8
   - latex: '\mathcal{C}_T'
-    meaning: the Kleisli category of a monad T on a category C
+    meaning: 'the Kleisli category of a monad $T$ on a category $\mathcal{C}$'
     concept: kleisli-category
     volume: F6
   - latex: '\mathcal{C}^T'
-    meaning: the Eilenberg-Moore category of the algebras for a monad T on a category C
+    meaning: 'the Eilenberg-Moore category of the algebras for a monad $T$ on a category $\mathcal{C}$'
     concept: eilenberg-moore-category
     volume: F6
   # A6 Modules, Chapter 2
