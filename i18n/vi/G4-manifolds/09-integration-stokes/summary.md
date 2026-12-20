@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G4-manifolds/09-integration-stokes/summary.md
-source_hash: "e252d2a8"
+source_hash: "4a30f377"
 translator: agent
 reviewed_by: ""
 ---

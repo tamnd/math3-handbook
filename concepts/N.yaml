@@ -7581,3 +7581,93 @@
   home: N10/13-julia-sets/07-jul-link-n5
   prerequisites: [julia-set, complement]
   mathlib: none
+- id: c0-space
+  term:
+    en: space of null sequences
+    vi: không gian các dãy dần về 0
+  forms:
+    en: [spaces of null sequences]
+    vi: [các không gian dãy dần về 0]
+  home: N7/01-banach-spaces/01-bsp-examples
+  prerequisites: [banach-space, sequence-space]
+  mathlib: ZeroAtInftyContinuousMap
+- id: quotient-norm
+  term:
+    en: quotient norm
+    vi: chuẩn thương
+  forms:
+    en: [quotient norms]
+    vi: [các chuẩn thương]
+  home: N7/01-banach-spaces/04-bsp-quotient
+  prerequisites: [normed-space, quotient-space, closed-set]
+  mathlib: Submodule.Quotient.normedAddCommGroup
+- id: complemented-subspace
+  term:
+    en: complemented subspace
+    vi: không gian con có bù
+  forms:
+    en: [complemented subspaces, complemented]
+    vi: [các không gian con có bù, có bù]
+  home: N7/01-banach-spaces/04-bsp-quotient
+  prerequisites: [banach-space, subspace, projection-operator]
+  mathlib: Submodule.ClosedComplemented
+- id: strictly-convex-space
+  term:
+    en: strictly convex space
+    vi: không gian lồi chặt
+  forms:
+    en: [strictly convex spaces]
+    vi: [các không gian lồi chặt]
+  home: N7/01-banach-spaces/05-bsp-convexity
+  prerequisites: [normed-space, convex-set]
+  mathlib: StrictConvexSpace
+- id: uniformly-convex-space
+  term:
+    en: uniformly convex space
+    vi: không gian lồi đều
+  forms:
+    en: [uniformly convex spaces, uniformly convex]
+    vi: [các không gian lồi đều, lồi đều]
+  home: N7/01-banach-spaces/05-bsp-convexity
+  prerequisites: [strictly-convex-space, banach-space]
+  mathlib: UniformConvexSpace
+- id: schauder-basis
+  term:
+    en: Schauder basis
+    vi: cơ sở Schauder
+  forms:
+    en: [Schauder bases]
+    vi: [các cơ sở Schauder]
+  home: N7/01-banach-spaces/06-bsp-bases
+  prerequisites: [banach-space, hamel-basis]
+  mathlib: SchauderBasis
+- id: faber-schauder-system
+  term:
+    en: Faber-Schauder system
+    vi: hệ Faber-Schauder
+  forms:
+    en: [Faber-Schauder systems]
+    vi: [các hệ Faber-Schauder]
+  home: N7/01-banach-spaces/06-bsp-bases
+  prerequisites: [schauder-basis, uniform-norm]
+  mathlib: none
+- id: approximation-property
+  term:
+    en: approximation property
+    vi: tính chất xấp xỉ
+  forms:
+    en: [approximation properties]
+    vi: [các tính chất xấp xỉ]
+  home: N7/01-banach-spaces/06-bsp-bases
+  prerequisites: [banach-space, bounded-operator, compact-set]
+  mathlib: none
+- id: isomorphism-normed
+  term:
+    en: isomorphism of normed spaces
+    vi: đẳng cấu không gian định chuẩn
+  forms:
+    en: [isomorphisms of normed spaces]
+    vi: [các đẳng cấu không gian định chuẩn]
+  home: N7/01-banach-spaces/07-bsp-isomorphism
+  prerequisites: [normed-space, bounded-operator, isomorphism]
+  mathlib: ContinuousLinearEquiv

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.72pt" height="110.6pt" viewBox="0 0 376.72 110.6">
 <!-- figure s7-front-measures from figs/S7/s7-front-measures.py, function front_measures; fig:s7-front-measures -->
-<metadata id="m3-figure">{"name": "s7-front-measures", "source": "figs/S7/s7-front-measures.py", "function": "front_measures", "labels": ["fig:s7-front-measures"], "sha256": "5afbd6c25792e793bc7b67cb25db9fa3b5117fb5023cd947db78321f416b2e63", "alt": "Three measures. A garden 6 by 4 units with a fence around it of length 20 units. The same garden covered by 24 unit squares. A box filled with 24 unit cubes in 2 layers."}</metadata>
+<metadata id="m3-figure">{"name": "s7-front-measures", "source": "figs/S7/s7-front-measures.py", "function": "front_measures", "labels": ["fig:s7-front-measures"], "sha256": "e2fc62eb8e862d33e82aa2e493c246ada4a7566cdd136790b92cce735ee52e0f", "alt": "Three measures. A garden 6 by 4 units with a fence around it of length 20 units. The same garden covered by 24 unit squares. A box filled with 24 unit cubes in 2 layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.13pt" height="104.95pt" viewBox="0 0 235.13 104.95">
 <!-- figure s7-shp-iso-fold from figs/S7/s7-shp-iso-fold.py, function shp_iso_fold; fig:shp-iso-fold -->
-<metadata id="m3-figure">{"name": "s7-shp-iso-fold", "source": "figs/S7/s7-shp-iso-fold.py", "function": "shp_iso_fold", "labels": ["fig:shp-iso-fold"], "sha256": "913133342da9a0ed73ced1e70772081f215eb7c5507cf1fe058e092c23fb76d1", "alt": "Two triangles. An isosceles triangle ABC with a dashed fold line from A down to the middle M of BC; the angles at B and C have one arc each. An equilateral triangle with three dashed fold lines, one from each corner to the middle of the opposite side, and the label 60 degrees in each corner."}</metadata>
+<metadata id="m3-figure">{"name": "s7-shp-iso-fold", "source": "figs/S7/s7-shp-iso-fold.py", "function": "shp_iso_fold", "labels": ["fig:shp-iso-fold"], "sha256": "d4b0f64a7dc2b0d64dfb6510f9ce68018811aeae0435a4cf4887c2b1c79645fa", "alt": "Two triangles. An isosceles triangle ABC with a dashed fold line from A down to the middle M of BC; the angles at B and C have one arc each. An equilateral triangle with three dashed fold lines, one from each corner to the middle of the opposite side, and the label 60 degrees in each corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,10 +62,10 @@
 <path d="M 1.94 0.09 C 2.28 0.09 2.7 -0.09 3.14 -0.45 C 3.19 -0.48 3.27 -0.5 3.28 -0.44 C 3.31 -0.22 3.38 0.09 3.38 0.09 C 3.45 0.11 3.5 0.11 3.55 0.09 C 3.75 -0.08 4.06 -0.2 4.61 -0.27 C 4.66 -0.33 4.66 -0.45 4.61 -0.52 C 4.03 -0.55 3.95 -0.72 3.95 -1.16 L 3.95 -2.88 C 3.95 -3.14 3.98 -3.8 3.98 -3.8 C 3.98 -3.83 3.95 -3.86 3.92 -3.86 C 3.88 -3.84 3.73 -3.83 3.61 -3.83 C 3.31 -3.83 3 -3.84 2.69 -3.86 C 2.64 -3.8 2.64 -3.61 2.69 -3.56 C 3.12 -3.53 3.25 -3.42 3.25 -2.83 L 3.25 -1.11 C 3.25 -0.94 3.22 -0.86 3.09 -0.77 C 2.77 -0.47 2.44 -0.33 2.2 -0.33 C 1.94 -0.33 1.5 -0.45 1.5 -1.25 L 1.5 -2.88 C 1.5 -3.14 1.53 -3.8 1.53 -3.8 C 1.53 -3.83 1.5 -3.86 1.45 -3.86 C 1.41 -3.84 1.28 -3.83 1.14 -3.83 C 0.86 -3.83 0.53 -3.84 0.23 -3.86 C 0.17 -3.8 0.17 -3.61 0.23 -3.56 C 0.66 -3.52 0.78 -3.42 0.78 -2.84 L 0.78 -1.12 C 0.78 -0.52 1.05 0.09 1.94 0.09 Z M 1.94 0.09 "/>
 </g>
 <g id="glyph-2-0">
-<path d="M 1.28 -3.06 C 1.53 -3.88 2.09 -4.78 3.28 -5.23 C 3.28 -5.33 3.25 -5.42 3.19 -5.45 C 2.28 -5.19 1.72 -4.81 1.22 -4.23 C 0.67 -3.59 0.39 -2.78 0.39 -2.08 C 0.39 -0.27 1.42 0.09 2.11 0.09 C 3.28 0.09 3.77 -1.03 3.77 -1.81 C 3.77 -2.58 3.36 -3.27 2.14 -3.27 C 1.91 -3.27 1.56 -3.19 1.28 -3.06 Z M 1.2 -2.75 C 1.5 -2.94 1.8 -2.95 1.95 -2.95 C 2.83 -2.95 3.02 -2.09 3.02 -1.64 C 3.02 -0.66 2.64 -0.22 2.2 -0.22 C 1.64 -0.22 1.14 -0.52 1.14 -2.05 C 1.14 -2.25 1.16 -2.48 1.2 -2.75 Z M 1.2 -2.75 "/>
+<path d="M 1.14 -2.72 C 1.36 -3.44 1.86 -4.25 2.92 -4.64 C 2.92 -4.73 2.89 -4.81 2.83 -4.84 C 2.03 -4.61 1.53 -4.28 1.09 -3.77 C 0.59 -3.19 0.34 -2.47 0.34 -1.84 C 0.34 -0.23 1.27 0.09 1.88 0.09 C 2.91 0.09 3.34 -0.92 3.34 -1.61 C 3.34 -2.28 2.97 -2.89 1.89 -2.89 C 1.69 -2.89 1.38 -2.83 1.14 -2.72 Z M 1.08 -2.44 C 1.33 -2.61 1.59 -2.62 1.73 -2.62 C 2.52 -2.62 2.69 -1.86 2.69 -1.45 C 2.69 -0.59 2.34 -0.19 1.95 -0.19 C 1.45 -0.19 1.02 -0.45 1.02 -1.81 C 1.02 -2 1.03 -2.2 1.08 -2.44 Z M 1.08 -2.44 "/>
 </g>
 <g id="glyph-2-1">
-<path d="M 2.03 0.09 C 2.72 0.09 3.77 -0.61 3.77 -2.7 C 3.77 -3.59 3.56 -4.36 3.16 -4.88 C 2.94 -5.19 2.56 -5.45 2.08 -5.45 C 1.19 -5.45 0.34 -4.39 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.03 0.09 Z M 2.08 -5.14 C 2.22 -5.14 2.38 -5.08 2.47 -4.98 C 2.75 -4.75 3 -4.08 3 -2.88 C 3 -2.06 2.97 -1.5 2.84 -1.03 C 2.64 -0.3 2.2 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.73 1.67 -5.14 2.08 -5.14 Z M 2.08 -5.14 "/>
+<path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.55 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.81 -4.33 C 2.61 -4.61 2.27 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.11 -4.52 2.2 -4.42 C 2.44 -4.22 2.66 -3.62 2.66 -2.56 C 2.66 -1.83 2.64 -1.33 2.53 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
 </g>
 <g id="glyph-3-0">
 <path d="M 0.3 -1.55 C 0.3 -1.14 0.62 -0.8 1.05 -0.8 C 1.45 -0.8 1.78 -1.14 1.78 -1.55 C 1.78 -1.95 1.45 -2.3 1.05 -2.3 C 0.62 -2.3 0.3 -1.95 0.3 -1.55 Z M 0.59 -1.55 C 0.59 -1.8 0.8 -2 1.05 -2 C 1.28 -2 1.48 -1.8 1.48 -1.55 C 1.48 -1.3 1.28 -1.09 1.05 -1.09 C 0.8 -1.09 0.59 -1.3 0.59 -1.55 Z M 0.59 -1.55 "/>
@@ -129,25 +129,25 @@
 <path fill="none" stroke-width="0.598" stroke="#892c96" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 187.71 -68.32 L 233.52 -41.9 " transform="matrix(0.996, 0, 0, -0.996, -24.748, -1.535)"/>
 <path fill="none" stroke-width="0.598" stroke="#892c96" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 248.77 -68.32 L 202.99 -41.9 " transform="matrix(0.996, 0, 0, -0.996, -24.748, -1.535)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="169.989" y="61.705"/>
-<use xlink:href="#glyph-2-1" x="174.143" y="61.705"/>
+<use xlink:href="#glyph-2-0" x="172.343" y="54.068"/>
+<use xlink:href="#glyph-2-1" x="176.035" y="54.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="178.297" y="58.354"/>
+<use xlink:href="#glyph-3-0" x="179.728" y="51.09"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="204.501" y="61.705"/>
-<use xlink:href="#glyph-2-1" x="208.655" y="61.705"/>
+<use xlink:href="#glyph-2-0" x="197.563" y="63.614"/>
+<use xlink:href="#glyph-2-1" x="201.256" y="63.614"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="212.809" y="58.354"/>
+<use xlink:href="#glyph-3-0" x="204.948" y="60.636"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="187.245" y="31.824"/>
-<use xlink:href="#glyph-2-1" x="191.399" y="31.824"/>
+<use xlink:href="#glyph-2-0" x="193.214" y="37.009"/>
+<use xlink:href="#glyph-2-1" x="196.906" y="37.009"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="195.553" y="28.474"/>
+<use xlink:href="#glyph-3-0" x="200.599" y="34.031"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="163.415" y="97.313"/>

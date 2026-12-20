@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.97pt" height="126.85pt" viewBox="0 0 348.97 126.85">
 <!-- figure s7-circum-half-quarter from figs/S7/s7-circum-half-quarter.py, function circum_half_quarter; fig:circum-half-quarter -->
-<metadata id="m3-figure">{"name": "s7-circum-half-quarter", "source": "figs/S7/s7-circum-half-quarter.py", "function": "circum_half_quarter", "labels": ["fig:circum-half-quarter"], "sha256": "42faa15576b6bb68f16fbbafebbed23e3dac3e6369d5b23cf4e6957c3fb78e7a", "alt": "(a) A semicircle on a diameter of 10 cm; its curved edge is 15.7 cm. (b) A quarter circle with two radii of 4 cm; its curved edge is 6.28 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-half-quarter", "source": "figs/S7/s7-circum-half-quarter.py", "function": "circum_half_quarter", "labels": ["fig:circum-half-quarter"], "sha256": "db943c729bc92c64e6f42b4ebe82891ab55f2639146f919d81ea5d70871cb5da", "alt": "(a) A semicircle on a diameter of 10 cm; its curved edge is 15.7 cm. (b) A quarter circle with two radii of 4 cm; its curved edge is 6.28 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

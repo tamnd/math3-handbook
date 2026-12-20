@@ -36,6 +36,6 @@ def nets_fold(a, b):
     v, f = box(2, 2, 2)
     solid(b, v, f, fills=[SHADE, SHADE, MID, MID, LIGHT, LIGHT])
     b.text(proj((1, 2, 1)), "top", size="small")
-    b.text(proj((1, 1, 0)), "front", size="small")
+    b.text(proj((1.2, 1, 0)), "front", size="small")
     b.text(proj((2, 1, 1)), "right", size="small")
     b.caption = "the cube"

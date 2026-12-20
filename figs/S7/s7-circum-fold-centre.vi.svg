@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.64pt" height="121.7pt" viewBox="0 0 331.64 121.7">
 <!-- figure s7-circum-fold-centre from figs/S7/s7-circum-fold-centre.py, function circum_fold; fig:circum-fold-centre -->
-<metadata id="m3-figure">{"name": "s7-circum-fold-centre", "source": "figs/S7/s7-circum-fold-centre.py", "function": "circum_fold", "labels": ["fig:circum-fold-centre"], "sha256": "c68278115c17b5f5a3495fdcdde0c37a35a3bd9f5423e27a679d5e3a0bc4ed07", "alt": "(a) A paper circle with one fold through the middle. (b) The same circle with a second fold. The two folds cross at the centre."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-fold-centre", "source": "figs/S7/s7-circum-fold-centre.py", "function": "circum_fold", "labels": ["fig:circum-fold-centre"], "sha256": "c62f52a295ac27e18d26f50df0dd34013af94331830c0e647db5d8397aaa878e", "alt": "(a) A paper circle with one fold through the middle. (b) The same circle with a second fold. The two folds cross at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -36,5 +36,5 @@ def symm_diagonal_mirror(c):
     c.right_angle(M, P, (N, N), s=5)
     c.point(P, r=1.7)
     c.point(P2, r=1.7)
-    c.label(P, "P", pos="right")
+    c.label(P, "P", pos="above right")
     c.label(P2, "P'", pos="above")

@@ -5,8 +5,8 @@ the ordinals 0, 1, 2, ω, ω + 1 and an arrow from each of them to the next smal
 from Ord^op to the category 1 with one object *, and the missing left adjoint, dashed, which would send * to a
 largest ordinal. Right: the truncations {0, 1, ..., n} of Ord^op for n ≤ 4, each with its initial object n marked.
 The initial object moves up as n grows, and Ord^op itself has none. The program takes each truncation with n ≤ 8. It
-checks that each subset has a greatest lower bound, its largest element, and that n is the only object with a
-morphism to every object. It also checks that a set of objects is weakly initial exactly when it contains n.
+checks that each nonempty subset has a greatest lower bound, its largest element, and that n is the only object with
+a morphism to every object. It also checks that a set of objects is weakly initial exactly when it contains n.
 """
 
 from itertools import combinations

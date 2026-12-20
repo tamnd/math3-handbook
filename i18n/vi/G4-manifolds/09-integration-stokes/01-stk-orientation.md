@@ -1,7 +1,7 @@
 ---
 title: Định hướng
 source: content/G4-manifolds/09-integration-stokes/01-stk-orientation.md
-source_hash: "9e69da49"
+source_hash: "f2a71fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Cho $n$ lẻ. Tại $[p] = \pi(p)$, cho $T_{[p]}\mathbb{R}P^n$ định hướng 
 Cho $n$ chẵn, và giả sử $\mathbb{R}P^n$ có một định hướng. Kéo lùi nó về $S^n$ theo $\pi$, như trong phép chứng minh của @prop:stk-mobius. Vì $S^n$ liên thông, kéo lùi này là định hướng hướng ra ngoài hoặc định hướng ngược của nó. Vì $\pi \circ a = \pi$, ánh xạ $a$ bảo toàn kéo lùi, nhưng $a$ đảo ngược định hướng của $S^n$. Đây là một mâu thuẫn.
 :::
 
-Theo @thm:smf-so3, $SO(3)$ vi phôi với $\mathbb{R}P^3$, nên $SO(3)$ định hướng được. Mọi nhóm Lie đều định hướng được, nhờ một khung các trường vectơ bất biến trái (@exr:stk-lie-orientable). Chương 12 trở lại với các trường này.
+Theo @prop:smf-so3-ball, $SO(3)$ đồng phôi với $\mathbb{R}P^3$. Nó định hướng được, vì mọi nhóm Lie đều định hướng được, nhờ một khung các trường vectơ bất biến trái (@exr:stk-lie-orientable). Chương 12 trở lại với các trường này.
 
 Các định hướng của mặt trong N2 và G3 là các trường hợp riêng. Một [[surface-orientation|định hướng của mặt]] $S$ trong $\mathbb{R}^3$ là một pháp tuyến đơn vị liên tục $N$. Nó định hướng $T_pS$ bằng các cơ sở $(v, w)$ có $\det(N, v, w) > 0$, và các bản đồ dương của G3 là các bản đồ dương của định hướng này. @prop:stk-mobius, áp dụng cho dải của N2 sau khi bỏ đi bờ của nó, cho @prop:mobius-not-orientable, vì một tập con mở của một mặt định hướng được là định hướng được.
 

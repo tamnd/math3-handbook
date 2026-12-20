@@ -35,4 +35,7 @@ def same_twenty(c):
         grid(c, x, y, l, w, color="muted", width=0.3)
         rect(c, x, y, x + l, y + w, fill=None, width=1.2)
         c.label((x + l, y + w / 2), f"{l} \\text{{ by }} {w}", pos="right", gap=3)
-        c.text((x + l / 2, y + w / 2), f"{l * w}", size="small", color="accent")
+        # the number goes in the middle of a square, not on a grid line
+        cx = x + l // 2 + 0.5 if l % 2 == 0 else x + l / 2
+        cy = y + w // 2 + 0.5 if w % 2 == 0 else y + w / 2
+        c.text((cx, cy), f"{l * w}", size="small", color="accent")

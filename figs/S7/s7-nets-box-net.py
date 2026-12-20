@@ -49,8 +49,8 @@ def nets_box_net(a, b):
     a.caption = "the box"
     for name, (x0, y0, x1, y1) in NET.items():
         b.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], fill=FILL[name], width=0.9)
-        b.text(((x0 + x1) / 2, (y0 + y1) / 2), name, size="small" if x1 - x0 > 2 else "footnotesize")
+        b.text(((x0 + x1) / 2, (y0 + y1) / 2), name, size="small" if x1 - x0 > 2 else "scriptsize")
     b.text((5, 0), "6 cm", pos="below", size="small")
     b.text((0, 4), "4 cm", pos="left", size="small")
-    b.text((9, 2), "2 cm", pos="below", size="small")
+    b.text((8, 1), "2 cm", pos="right", size="small")
     b.caption = "a net"

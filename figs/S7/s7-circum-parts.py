@@ -29,12 +29,12 @@ def circum_parts(a, b):
     for c in (a, b):
         kid(c)
         c.circle(O, R, color="accent", width=1.3, fill=LIGHT)
-        c.point(O, "O", pos="below left")
+        c.point(O, "O", pos="below left" if c is a else "below right")
     for k, p in enumerate(RAD):
         a.segment(O, p, color="ink", width=1.0 if k == 0 else 0.5)
         a.point(p)
     a.label(RAD[0], "A", pos="right")
-    a.text((RAD[0][0] / 2, RAD[0][1] / 2), "radius", pos="above left")
+    a.text((0.7 * RAD[0][0], 0.7 * RAD[0][1]), "radius", pos="above left")
     a.caption = "the centre and radii"
     b.segment(B, C, color="ink", width=1.0)
     b.equal_marks(O, B, 1)

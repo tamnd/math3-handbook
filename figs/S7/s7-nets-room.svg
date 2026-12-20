@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.44pt" height="179.34pt" viewBox="0 0 149.44 179.34">
 <!-- figure s7-nets-room from figs/S7/s7-nets-room.py, function nets_room; fig:nets-room -->
-<metadata id="m3-figure">{"name": "s7-nets-room", "source": "figs/S7/s7-nets-room.py", "function": "nets_room", "labels": ["fig:nets-room"], "sha256": "aae790a85708de105edbf68d0c24eb256fe04850ec5337b1bbbbf9a088ec520f", "alt": "The net of a room: the floor in the middle, four walls round it, and the ceiling beyond the back wall. The front wall has a door and the right wall has a window."}</metadata>
+<metadata id="m3-figure">{"name": "s7-nets-room", "source": "figs/S7/s7-nets-room.py", "function": "nets_room", "labels": ["fig:nets-room"], "sha256": "e2ded99b283f47d8ca46bb4a72117f296acf0de17b3f28087929a8f3408da70b", "alt": "The net of a room: the floor in the middle, four walls round it, and the ceiling beyond the back wall. The front wall has a door and the right wall has a window."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,12 +192,12 @@
 <use xlink:href="#glyph-0-12" x="72.964" y="29.63"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="33.78" y="149.669"/>
-<use xlink:href="#glyph-1-1" x="37.798" y="149.669"/>
+<use xlink:href="#glyph-1-7" x="35.754" y="149.669"/>
+<use xlink:href="#glyph-1-1" x="39.771" y="149.669"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="41.856" y="149.669"/>
-<use xlink:href="#glyph-1-9" x="45.857" y="149.669"/>
+<use xlink:href="#glyph-1-1" x="43.829" y="149.669"/>
+<use xlink:href="#glyph-1-9" x="47.831" y="149.669"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="100.876" y="97.79"/>

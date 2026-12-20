@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.67pt" height="114.41pt" viewBox="0 0 369.67 114.41">
 <!-- figure s7-circum-trundle from figs/S7/s7-circum-trundle.py, function circum_trundle; fig:circum-trundle -->
-<metadata id="m3-figure">{"name": "s7-circum-trundle", "source": "figs/S7/s7-circum-trundle.py", "function": "circum_trundle", "labels": ["fig:circum-trundle"], "sha256": "94d56cb2dfd7c1f71c00938ae8e8031501e7c904c10cbd28d61d09acd0a330c5", "alt": "A measuring wheel with a handle, 31.8 cm across, on the ground. Ticks on the ground at 0, 1 m, 2 m and 3 m show where it clicked."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-trundle", "source": "figs/S7/s7-circum-trundle.py", "function": "circum_trundle", "labels": ["fig:circum-trundle"], "sha256": "1a3af705b8e777290ded94cbbde83c2ce90d56a00d23bbc01f926f6d578c0a8e", "alt": "A measuring wheel with a handle, 31.8 cm across, on the ground. Ticks on the ground at 0, 1 m, 2 m and 3 m show where it clicked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

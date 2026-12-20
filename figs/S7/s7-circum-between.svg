@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.82pt" height="141.18pt" viewBox="0 0 305.82 141.18">
 <!-- figure s7-circum-between from figs/S7/s7-circum-between.py, function circum_between; fig:circum-between -->
-<metadata id="m3-figure">{"name": "s7-circum-between", "source": "figs/S7/s7-circum-between.py", "function": "circum_between", "labels": ["fig:circum-between"], "sha256": "c7af5fe385c57c1b9a7574e1cba1aac8bd82181abe556d671783ad9b7c5f5c48", "alt": "(a) A regular hexagon inside a circle, cut into six equilateral triangles with sides equal to the radius r. (b) A square around the same circle, with sides equal to the diameter d."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-between", "source": "figs/S7/s7-circum-between.py", "function": "circum_between", "labels": ["fig:circum-between"], "sha256": "e8b328fe584aa2048e3e4ec2949dfd63e5ceeb83957d0a15f9a8da0434a1e27e", "alt": "(a) A regular hexagon inside a circle, cut into six equilateral triangles with sides equal to the radius r. (b) A square around the same circle, with sides equal to the diameter d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

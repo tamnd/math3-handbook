@@ -32,7 +32,7 @@ def cutm_composite(a, b):
     a.segment((0, 3), (6, 3), width=0.5, dash="dashed")
     a.polygon(DOOR, fill="white", width=0.9)
     height(a, (3, 5), (3, 3), (6, 3))
-    a.text((3.05, 3.95), "2 m", pos="right", size="small")
+    a.text((2.95, 3.65), "2 m", pos="left", size="footnotesize")
     dim(a, (0, 0), (6, 0), "6 m", "below")
     dim(a, (0, 0), (0, 3), "3 m", "left")
     a.text((4.8, 1.0), "door", size="small")

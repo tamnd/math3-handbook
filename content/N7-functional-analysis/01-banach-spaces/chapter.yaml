@@ -1,0 +1,5 @@
+title: "Normed and Banach spaces"
+budget: 30
+concepts: [c0-space, quotient-norm, complemented-subspace, strictly-convex-space, uniformly-convex-space, schauder-basis, faber-schauder-system, approximation-property, isomorphism-normed]
+figures: [n7-bsp-opening, n7-bsp-unit-balls, n7-bsp-absolute-series, n7-bsp-riesz-lemma, n7-bsp-quotient, n7-bsp-convexity, n7-bsp-faber-schauder, n7-bsp-interpolants, n7-bsp-nonseparable]
+sources: [frechet1906, riesz1910, banach1922, schauder1927, banach1932, clarkson1936, jordanvonneumann1935, enflo1973, pietsch2007, folland1999, brezis2011, albiackalton2016, mathlib2026]

@@ -40,7 +40,8 @@ def nets_pyramid_net(a, b, c):
     a.caption = "the pyramid"
     star(b, T)
     b.segment((S / 2, S), (S / 2, S + T), width=0.5, dash="dashed")
-    b.text((S / 2 + 0.25, S + T / 2), "5 cm", pos="right", size="small")
+    # low on the dashed height and smaller, so that the words fit inside the triangle
+    b.text((S / 2 + 0.05, S + 0.1 * T), "5 cm", pos="right", size="scriptsize")
     b.text((S / 2, 0), "6 cm", pos="above", size="small")
     b.caption = "a net"
     star(c, SHORT)

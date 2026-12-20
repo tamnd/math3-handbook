@@ -23,12 +23,12 @@ def arect_missing(a, b):
     kid(a)
     kid(b)
     a.polygon(A, fill=LIGHT, width=0.9)
-    a.label((3, 2), r"\text{area } 24\ \text{m}^2")
+    a.label((3, 2), r"\text{area } 24\ \text{m}^2", size="footnotesize")
     dim(a, (0, 0), (6, 0), "6 m", "below")
     dim(a, (0, 0), (0, 4), "?", "left")
     a.caption = "a rectangle"
     b.polygon(B, fill=LIGHT, width=0.9)
-    b.label((3.5, 3.5), r"\text{area } 49\ \text{cm}^2")
+    b.label((3.5, 3.5), r"\text{area } 49\ \text{cm}^2", size="footnotesize")
     dim(b, (0, 0), (7, 0), "?", "below")
     for p, q in zip(B, B[1:] + B[:1]):
         b.equal_marks(p, q, 1)

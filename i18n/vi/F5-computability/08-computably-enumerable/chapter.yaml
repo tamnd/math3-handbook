@@ -1,0 +1,9 @@
+title: "Tập đếm được một cách hiệu quả và định lý đệ quy"
+budget: 22
+concepts: [computably-enumerable-set, co-ce-set, rice-shapiro-theorem, kleene-recursion-theorem, quine, recursively-inseparable]
+figures: [f5-cenum-opening, f5-cenum-forms, f5-cenum-two-listers, f5-cenum-theory, f5-cenum-rice-shapiro, f5-cenum-landscape, f5-cenum-recursion, f5-cenum-quine, f5-cenum-inseparable]
+sources: [post1944, kleene1938, kleene1952, rice1953, rice1956, shapiro1956, hofstadter1979, thompson1984, rogers1967, soare1996, cutland1980, mathlib2026]
+source: content/F5-computability/08-computably-enumerable/chapter.yaml
+source_hash: "541efe92"
+translator: agent
+reviewed_by: ""

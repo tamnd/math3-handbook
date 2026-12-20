@@ -32,7 +32,7 @@ def circum_string(a, b):
     a.point((D / 2 + 0.2, 0), r=2.8, color="ink")
     span(a, (-D / 2, 0), (D / 2, 0), "7.4 cm", off=(0, -D / 2 - 1.0), pos="below")
     a.caption = "a string around a can"
-    X = ruler(b, 0, 25, u=0.8, at=(0, 0), h=0.9, every=5)
+    X = ruler(b, 0, 25, u=0.8, at=(0, 0), h=1.3, every=5)
     b.segment((X(0), 0.3), (X(C), 0.3), color="accent", width=1.4, dash="dashed")
     b.point((X(0), 0.3), r=2.2, color="accent")
     b.point((X(C), 0.3), r=2.8, color="ink")

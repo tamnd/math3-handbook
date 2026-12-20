@@ -34,4 +34,7 @@ def cutm_game(c):
         c.polygon(s, fill=LIGHT if k % 2 == 0 else SHADE, width=1.0)
         xs = [p[0] for p in s]
         c.text(((min(xs) + max(xs)) / 2, -0.15), who, pos="below", size="small")
-        c.text(mid(s), "6", size="small")
+        m = mid(s)
+        if abs(m[0] - round(m[0])) < 0.01 and abs(m[1] - round(m[1])) < 0.01:
+            m = (m[0] + 0.5, m[1])                     # keep the number off the dot under it
+        c.text(m, "6", size="small")

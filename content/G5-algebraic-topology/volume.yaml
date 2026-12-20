@@ -1,0 +1,21 @@
+code: G5
+title: Algebraic Topology
+slug: algebraic-topology
+level: undergraduate
+year: 3
+budget: 500
+prerequisites: [G1, A4]
+lean_lib: G5
+chapters:
+  - 01-homotopy
+  - 02-fundamental-group
+  - 03-van-kampen
+  - 04-covering-spaces
+  - 05-cw-complexes-surfaces
+  - 06-singular-homology
+  - 07-exact-sequences-excision
+  - 08-cellular-homology
+  - 09-cohomology
+  - 10-cup-products
+  - 11-poincare-duality
+  - 12-lefschetz

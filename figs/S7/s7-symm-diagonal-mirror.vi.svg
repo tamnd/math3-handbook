@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133.34pt" height="133.33pt" viewBox="0 0 133.34 133.33">
 <!-- figure s7-symm-diagonal-mirror from figs/S7/s7-symm-diagonal-mirror.py, function symm_diagonal_mirror; fig:symm-diagonal-mirror -->
-<metadata id="m3-figure">{"name": "s7-symm-diagonal-mirror", "source": "figs/S7/s7-symm-diagonal-mirror.py", "function": "symm_diagonal_mirror", "labels": ["fig:symm-diagonal-mirror"], "sha256": "9b27cf6dcbb9926513eae6956d9a8cc6f2a8eabb8ca56e911ceed9affa6cd8a5", "alt": "A 6 by 6 grid with a line of symmetry from the bottom left corner to the top right corner. A shape in the lower right and its mirror image in the upper left. A point P and its image P' are joined by a dashed segment that meets the line at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "s7-symm-diagonal-mirror", "source": "figs/S7/s7-symm-diagonal-mirror.py", "function": "symm_diagonal_mirror", "labels": ["fig:symm-diagonal-mirror"], "sha256": "042eca80487870b05da62cd5468c785d45f5fd224abbece4eedecf22045066ef", "alt": "A 6 by 6 grid with a line of symmetry from the bottom left corner to the top right corner. A shape in the lower right and its mirror image in the upper left. A point P and its image P' are joined by a dashed segment that meets the line at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -51,7 +51,7 @@
 <path fill="#1f2328" d="M 105.52 85.07 C 105.52 84.14 104.77 83.39 103.84 83.39 C 102.91 83.39 102.16 84.14 102.16 85.07 C 102.16 86 102.91 86.76 103.84 86.76 C 104.77 86.76 105.52 86 105.52 85.07 Z M 105.52 85.07 "/>
 <path fill="#1f2328" d="M 49.29 28.83 C 49.29 27.9 48.53 27.14 47.6 27.14 C 46.67 27.14 45.91 27.9 45.91 28.83 C 45.91 29.76 46.67 30.52 47.6 30.52 C 48.53 30.52 49.29 29.76 49.29 28.83 Z M 49.29 28.83 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="107.725" y="88.304"/>
+<use xlink:href="#glyph-0-0" x="107.076" y="81.844"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="42.873" y="24.926"/>

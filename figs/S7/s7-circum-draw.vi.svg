@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.73pt" height="141.13pt" viewBox="0 0 352.73 141.13">
 <!-- figure s7-circum-draw from figs/S7/s7-circum-draw.py, function circum_draw; fig:circum-draw -->
-<metadata id="m3-figure">{"name": "s7-circum-draw", "source": "figs/S7/s7-circum-draw.py", "function": "circum_draw", "labels": ["fig:circum-draw"], "sha256": "6ee2799707c5fdc2f58cb893868eb905ce27a5c867edc3912f5d01f25bc10f46", "alt": "(a) A compass with its point at the centre and its pencil 3 cm away, drawing a circle. (b) A pin at the centre, a tight string and a pencil drawing a circle 3 cm from the pin."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-draw", "source": "figs/S7/s7-circum-draw.py", "function": "circum_draw", "labels": ["fig:circum-draw"], "sha256": "79357afab7320e938952c3e7333cd5d85815fad3d7807317ced7caa06bde204e", "alt": "(a) A compass with its point at the centre and its pencil 3 cm away, drawing a circle. (b) A pin at the centre, a tight string and a pencil drawing a circle 3 cm from the pin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -52,6 +52,8 @@ title: Solutions
 3. $\int_{T^2} K \, dA = 2\pi\chi(T^2) = 0$. By @prop:drc-torus, which proves the injectivity in part 1 of @thm:drc-top-cohomology for $T^2$, the class is $0$, so $K \, dA$ is exact. The positive curvature of the outer part and the negative curvature of the inner part cancel.
 :::
 
+## Exercises
+
 ::: solution exr:drc-two-circles
 $H^0 \cong \mathbb{R}^2$, with the basis of the functions that are $1$ on one circle and $0$ on the other. A $1$-form is a pair of $1$-forms, so $H^1 \cong H^1(S^1) \oplus H^1(S^1) \cong \mathbb{R}^2$ by @prop:drc-circle. A basis is the class of $(d\theta, 0)$ and the class of $(0, d\theta)$.
 :::

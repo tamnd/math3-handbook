@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.32pt" height="167.57pt" viewBox="0 0 333.32 167.57">
 <!-- figure f6-aft-question from figs/F6/f6-aft-question.py, function question; fig:aft-question -->
-<metadata id="m3-figure">{"name": "f6-aft-question", "source": "figs/F6/f6-aft-question.py", "function": "question", "labels": ["fig:aft-question"], "sha256": "7d518bb79cfaa5f06fe9010011f50048cb13ff96de26b661e8a6069024129166", "alt": "Left: a column of ordinals 0, 1, 2, omega, omega plus 1 with arrows downward, an arrow G to a single point, and a dashed arrow with a question mark back from the point. Right: five columns of dots of heights 1 to 5, with the top dot of each column marked."}</metadata>
+<metadata id="m3-figure">{"name": "f6-aft-question", "source": "figs/F6/f6-aft-question.py", "function": "question", "labels": ["fig:aft-question"], "sha256": "19a87dd8c665d35ea413decb4e0f2d3a5fade88c41eaf36e039fed615d63142a", "alt": "Left: a column of ordinals 0, 1, 2, omega, omega plus 1 with arrows downward, an arrow G to a single point, and a dashed arrow with a question mark back from the point. Right: five columns of dots of heights 1 to 5, with the top dot of each column marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

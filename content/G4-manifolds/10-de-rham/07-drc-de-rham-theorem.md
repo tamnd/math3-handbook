@@ -10,7 +10,7 @@ N2 integrated forms over singular cubes and chains of cubes (@def:singular-cube)
 $$ \int_c d\eta = \int_{\partial c} \eta $$ {#eq:drc-chain-stokes}
 for each chain $c$ in $M$. A chain $z$ is a cycle if $\partial z = 0$ and a boundary if $z = \partial c$. In the cubical theory one also divides out the degenerate cubes, those that do not depend on one of their variables. Their integrals are $0$.
 
-Let $\omega$ be closed and $z$ a cycle. By @eq:drc-chain-stokes, $\int_z (\omega + d\eta) = \int_z \omega + \int_{\partial z} \eta = \int_z \omega$, and $\int_{z + \partial c} \omega = \int_z \omega + \int_c d\omega = \int_z \omega$. So the integral depends only on the class $[\omega]$ and on the class of $z$ in the smooth singular homology $H_k(M; \mathbb{R})$, the cycles modulo the boundaries. The integrals $\int_z \omega$ over cycles are the periods of $\omega$.
+Let $\omega$ be closed and $z$ a cycle. By @eq:drc-chain-stokes, $\int_z (\omega + d\eta) = \int_z \omega + \int_{\partial z} \eta = \int_z \omega$, and $\int_{z + \partial c} \omega = \int_z \omega + \int_c d\omega = \int_z \omega$. So the integral depends only on the class $[\omega]$ and on the class of $z$ in the smooth singular homology $H_k(M; \mathbb{R})$, the cycles modulo the boundaries. The integrals $\int_z \omega$ over cycles are the periods of $\omega$ (@fig:drc-chains).
 
 ::: figure fig:drc-chains {fig=g4-drc-chains width=1.0}
 Periods on the torus. (a) The torus with the two cycles $a$ and $b$ and a third loop $a + b$ that winds once in each direction, each drawn at a homologous position. (b) The square $[0, 2\pi]^2$ of the angles, where the loops are segments. For the closed form $\omega = (2 + \cos\theta) \, d\theta - d\varphi$ the periods are $4\pi$ on $a$, $-2\pi$ on $b$, and their sum $2\pi$ on $a + b$.
@@ -26,7 +26,7 @@ On $S^1$ the homology $H_1$ is spanned by the circle, and $I$ is the isomorphism
 A **good cover** of a manifold $M$ of dimension $n$ is an open cover $\{U_\alpha\}$ of $M$ in which each nonempty finite intersection $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ is diffeomorphic to $\mathbb{R}^n$.
 :::
 
-Each manifold has a good cover. Choose a Riemannian metric, and cover $M$ by small geodesically convex balls. An intersection of such balls is convex, and a convex ball is diffeomorphic to $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. A compact manifold has a finite good cover. The circle has the good cover by three arcs, but not by two, since two arcs meet in two pieces.
+Each manifold has a good cover. Choose a Riemannian metric, and cover $M$ by small geodesically convex balls. An intersection of such balls is again geodesically convex, and a geodesically convex open set is diffeomorphic to $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. A compact manifold has a finite good cover. The circle has the good cover by three arcs, but not by two, since two arcs meet in two pieces.
 
 ::: theorem thm:drc-de-rham (De Rham's theorem)
 For each manifold $M$ and each $k$, the de Rham map @eq:drc-de-rham-map is an isomorphism. It maps the wedge product @eq:drc-wedge to the cup product of singular cohomology.

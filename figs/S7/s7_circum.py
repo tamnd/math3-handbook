@@ -68,18 +68,19 @@ def ruler(c, lo=0, hi=10, u=1.0, at=(0.0, 0.0), h=0.6, unit="cm", size="normalsi
     def X(cm):
         return x0 + (cm - lo) * u
 
-    c.polygon([(X(lo) - 0.2, y0 - h), (X(hi) + 0.2, y0 - h), (X(hi) + 0.2, y0), (X(lo) - 0.2, y0)], fill=PALE,
+    c.polygon([(X(lo) - 0.45, y0 - h), (X(hi) + 0.45, y0 - h), (X(hi) + 0.45, y0), (X(lo) - 0.45, y0)], fill=PALE,
               width=LINE)
     steps = (hi - lo) * (10 if mm else 1)
     for k in range(steps + 1):
         v = lo + k / (10 if mm else 1)
         big = (k % 10 == 0) if mm else True
-        t = 0.45 if big else (0.3 if k % 5 == 0 else 0.18)
+        # short ticks, so that the numbers under the long ones stay inside the ruler
+        t = 0.33 if big else (0.22 if k % 5 == 0 else 0.13)
         c.segment((X(v), y0), (X(v), y0 - t * h), color="ink", width=0.6 if big else 0.3)
         if big and round(v) % every == 0:
-            c.label((X(v), y0 - 0.45 * h), str(round(v)), pos="below", size=size, gap=0.5)
+            c.label((X(v), y0 - 0.33 * h), str(round(v)), pos="below", size=size, gap=0.3)
     if unit:
-        c.text((X(hi) + 0.3, y0 - 0.5 * h), unit, pos="right", size=size)
+        c.text((X(hi) + 0.55, y0 - 0.5 * h), unit, pos="right", size=size)
     return X
 
 

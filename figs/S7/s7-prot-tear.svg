@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.28pt" height="132.13pt" viewBox="0 0 348.28 132.13">
 <!-- figure s7-prot-tear from figs/S7/s7-prot-tear.py, function prot_tear; fig:prot-tear -->
-<metadata id="m3-figure">{"name": "s7-prot-tear", "source": "figs/S7/s7-prot-tear.py", "function": "prot_tear", "labels": ["fig:prot-tear"], "sha256": "860dbd0e72435de7863834c8a6bcc82939056a41c14472fadd8af14127afb02e", "alt": "A triangle with corners of 50, 60 and 70 degrees, and the three corners torn off and put together on a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s7-prot-tear", "source": "figs/S7/s7-prot-tear.py", "function": "prot_tear", "labels": ["fig:prot-tear"], "sha256": "101811667c499f12a8e05ba064d4573ad5c1dae920ca3da195ff37954a1221c8", "alt": "A triangle with corners of 50, 60 and 70 degrees, and the three corners torn off and put together on a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,11 +119,11 @@
 <use xlink:href="#glyph-1-0" x="141.54" y="99.34"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="87.662" y="18.639"/>
-<use xlink:href="#glyph-0-1" x="91.804" y="18.639"/>
+<use xlink:href="#glyph-0-3" x="85.325" y="18.639"/>
+<use xlink:href="#glyph-0-1" x="89.467" y="18.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="95.946" y="15.298"/>
+<use xlink:href="#glyph-1-0" x="93.609" y="15.298"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="39.787" y="125.448"/>

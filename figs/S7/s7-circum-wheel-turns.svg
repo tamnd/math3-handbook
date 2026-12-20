@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="68.65pt" viewBox="0 0 377.96 68.65">
 <!-- figure s7-circum-wheel-turns from figs/S7/s7-circum-wheel-turns.py, function circum_wheel_turns; fig:circum-wheel-turns -->
-<metadata id="m3-figure">{"name": "s7-circum-wheel-turns", "source": "figs/S7/s7-circum-wheel-turns.py", "function": "circum_wheel_turns", "labels": ["fig:circum-wheel-turns"], "sha256": "af089f9a8f78fae0261e80af65beb3fd1787723a0556d4f6b9eea8440f0f2788", "alt": "A wheel 50 cm across at the start of a road and after one, two and three turns. The chalk mark touches the ground at 0, 157, 314 and 471 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-wheel-turns", "source": "figs/S7/s7-circum-wheel-turns.py", "function": "circum_wheel_turns", "labels": ["fig:circum-wheel-turns"], "sha256": "8b759733b475ecf12527d3bb0d8ca15b2c07bf34ac94a61c94f4b0ad2bf9c431", "alt": "A wheel 50 cm across at the start of a road and after one, two and three turns. The chalk mark touches the ground at 0, 157, 314 and 471 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
