@@ -3,7 +3,7 @@
 Left: f: X → X + 1 sends 0, 1, 3 to 1, 3, 0 and 2 to the new point ⋆, and g: X → X + 1 sends 0, 2, 3 to 2, 3, 1 and 1
 to ⋆. The map T(g) extends g by ⋆ ↦ ⋆, and μ merges the two new points. Right: the composite μ ∘ T(g) ∘ f is the
 composite of the partial maps. It is defined at 2 of the 4 points, with 1 ↦ 1 and 3 ↦ 2. The program computes the
-composite both ways and checks that they agree, It checks the identity laws of the Kleisli category on all 625 maps
+composite both ways and checks that they agree. It checks the identity laws of the Kleisli category on all 625 maps
 from X to X + 1, and the associative law for f between any two of them.
 """
 
