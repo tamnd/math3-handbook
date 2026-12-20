@@ -3,8 +3,8 @@
 The comb space is the base [0, 1] x {0} with the teeth {x} x [0, 1] for x = 0 and x = 1/n, n = 1, ..., 12 (the
 figure stops at n = 12). The shaded band is the set U of points with y > 1/2. The points x_n = (1/n, 1) are marked and
 come close to (0, 1). The program checks that the teeth are 13 segments, that the tops x_n tend to (0, 1) (the
-distance at n = 12 is 1/12), and that distinct teeth inside U are at a positive distance apart, so each tooth top in
-U is open and closed in U.
+distance at n = 12 is 1/12), and that the teeth have distinct x coordinates. In U the top of each tooth at x = 1/n
+is open and closed, while the top of the tooth at x = 0 is closed but not open.
 """
 
 from mhb.figlib import WIDE, figure

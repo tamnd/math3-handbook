@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.63pt" height="56.62pt" viewBox="0 0 371.63 56.62">
 <!-- figure g5-htpy-letters from figs/G5/g5-htpy-letters.py, function plot; fig:htpy-letters -->
-<metadata id="m3-figure">{"name": "g5-htpy-letters", "source": "figs/G5/g5-htpy-letters.py", "function": "plot", "labels": ["fig:htpy-letters"], "sha256": "007a9e9132522f75306fe4acd896c77e38feea44ca8a1d3a49716bcfab71ab71", "alt": "The capital letters drawn in grey, in two rows. The top row has the 19 letters C, E, F, G, H, I, J, K, L, M, N, S, T, U, V, W, X, Y and Z, each with a coloured dot on it. The bottom row has A, D, O, P, Q and R, each with its loop drawn in colour, and then B with both of its loops in colour."}</metadata>
+<metadata id="m3-figure">{"name": "g5-htpy-letters", "source": "figs/G5/g5-htpy-letters.py", "function": "plot", "labels": ["fig:htpy-letters"], "sha256": "584912afe549065b2bb90337c5957d94eb2343ae77a3eecbd0ffe87e5a7ea1b4", "alt": "The capital letters drawn in grey, in two rows. The top row has the 19 letters C, E, F, G, H, I, J, K, L, M, N, S, T, U, V, W, X, Y and Z, each with a coloured dot on it. The bottom row has A, D, O, P, Q and R, each with its loop drawn in colour, and then B with both of its loops in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -868,14 +868,13 @@
 <path fill="none" stroke-width="2.192" stroke="#c9ced6" stroke-miterlimit="10" d="M 185.08 -32.06 L 190.15 -32.06 L 190.69 -32.09 L 191.23 -32.2 L 191.77 -32.37 L 192.25 -32.6 L 192.7 -32.91 L 193.13 -33.28 L 193.5 -33.7 L 193.81 -34.16 L 194.04 -34.64 L 194.23 -35.18 L 194.32 -35.72 L 194.37 -36.26 L 194.32 -36.82 L 194.23 -37.36 L 194.04 -37.87 L 193.81 -38.38 L 193.5 -38.84 L 193.13 -39.23 L 192.7 -39.6 L 192.25 -39.91 L 191.77 -40.17 L 191.23 -40.34 L 190.69 -40.45 L 190.15 -40.48 L 185.08 -40.48 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 </g>
 <g clip-path="url(#clip-100)">
-<path fill="none" stroke-width="2.192" stroke="#c9ced6" stroke-miterlimit="10" d="M 185.08 -40.48 L 190.49 -40.48 L 191.03 -40.51 L 191.57 -40.62 L 192.11 -40.79 L 192.59 -41.05 L 193.04 -41.36 L 193.47 -41.7 L 193.84 -42.12 L 194.15 -42.58 L 194.37 -43.09 L 194.54 -43.6 L 194.66 -44.14 L 194.68 -44.7 L 194.66 -45.24 L 194.54 -45.78 L 194.37 -46.29 L 194.15 -46.8 L 193.84 -47.26 L 193.47 -47.68 L 193.04 -48.05 L 192.59 -48.33 L 192.11 -48.59 L 191.57 -48.76 L 191.03 -48.87 L 190.49 -48.9 L 185.08 -48.9 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
+<path fill="none" stroke-width="2.192" stroke="#c9ced6" stroke-miterlimit="10" d="M 190.15 -40.48 L 190.49 -40.48 L 191.03 -40.51 L 191.57 -40.62 L 192.11 -40.79 L 192.59 -41.05 L 193.04 -41.36 L 193.47 -41.7 L 193.84 -42.12 L 194.15 -42.58 L 194.37 -43.09 L 194.54 -43.6 L 194.66 -44.14 L 194.68 -44.7 L 194.66 -45.24 L 194.54 -45.78 L 194.37 -46.29 L 194.15 -46.8 L 193.84 -47.26 L 193.47 -47.68 L 193.04 -48.05 L 192.59 -48.33 L 192.11 -48.59 L 191.57 -48.76 L 191.03 -48.87 L 190.49 -48.9 L 185.08 -48.9 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 </g>
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 185.08 -40.48 L 185.08 -48.9 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 193.13 -33.28 L 192.7 -32.91 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <g clip-path="url(#clip-101)">
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 191.57 -40.62 L 192.11 -40.79 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 </g>
-<path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 190.49 -40.48 L 185.08 -40.48 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <g clip-path="url(#clip-102)">
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 194.66 -45.24 L 194.68 -44.7 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 </g>
@@ -919,6 +918,7 @@
 </g>
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 193.81 -34.16 L 194.04 -34.64 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 194.04 -37.87 L 194.2 -37.36 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
+<path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 190.49 -40.48 L 190.15 -40.48 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 194.2 -37.36 L 194.32 -36.82 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>
 <g clip-path="url(#clip-114)">
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 191.57 -48.76 L 191.03 -48.87 " transform="matrix(0.993, 0, 0, -0.993, -8.324, 3.758)"/>

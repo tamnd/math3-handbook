@@ -162,3 +162,14 @@ func ExampleCore_triangle() {
 	fmt.Println(removed, c.Names)
 	// Output: [01 0 1 02 2 12] [012]
 }
+
+// TestFacePosetVertices checks that FacePoset refuses a vertex that its face
+// names cannot write.
+func TestFacePosetVertices(t *testing.T) {
+	defer func() {
+		if recover() == nil {
+			t.Error("FacePoset accepted the vertex 10")
+		}
+	}()
+	FacePoset([][]int{{9, 10}})
+}

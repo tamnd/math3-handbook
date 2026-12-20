@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.99pt" height="180.33pt" viewBox="0 0 196.99 180.33">
 <!-- figure g5-htpy-comb from figs/G5/g5-htpy-comb.py, function plot; fig:htpy-comb -->
-<metadata id="m3-figure">{"name": "g5-htpy-comb", "source": "figs/G5/g5-htpy-comb.py", "function": "plot", "labels": ["fig:htpy-comb"], "sha256": "cfd440e9c963cbb62d2ce348851af811c9015ca57a385f950cbd66f1dc28ad9d", "alt": "A comb: a horizontal base with vertical teeth at x = 0 and at x = 1/n for n from 1 to 12, crowding toward the left. The upper half of the picture is shaded. Dots mark the tops of the teeth and the top of the tooth at x = 0."}</metadata>
+<metadata id="m3-figure">{"name": "g5-htpy-comb", "source": "figs/G5/g5-htpy-comb.py", "function": "plot", "labels": ["fig:htpy-comb"], "sha256": "16ba717dae5240f56f1dac2b3004e2018d6bde3312682d482afa48d9573d734e", "alt": "A comb: a horizontal base with vertical teeth at x = 0 and at x = 1/n for n from 1 to 12, crowding toward the left. The upper half of the picture is shaded. Dots mark the tops of the teeth and the top of the tooth at x = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

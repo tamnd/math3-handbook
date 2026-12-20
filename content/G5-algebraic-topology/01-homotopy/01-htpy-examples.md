@@ -2,7 +2,7 @@
 title: Spaces up to deformation
 ---
 
-Draw the capital letters of a sans serif font as unions of segments and arcs in the plane. N3 told some of them apart up to homeomorphism by their cut points (@ex:mcon-letters): removing the crossing point of X leaves four pieces, while no point of T does that. Now let the strokes bend, stretch and shrink, but forbid cutting and gluing. Then the letter T can shrink to a point, and so can X: pull each arm into the centre. The letter O cannot do this, and the letter B seems different again, with two holes. Which letters are alike in this sense? Section 1.3 gives the answer, three classes, and Chapter 2 proves that the three classes differ.
+Draw the capital letters of a sans serif font as unions of segments and arcs in the plane. N3 told some of them apart up to homeomorphism by their cut points (@ex:mcon-letters). Now let the strokes bend, stretch and shrink, but forbid cutting and gluing. Then T and X can shrink to a point, while O and B seem not to. Which letters are alike in this sense? Section 1.3 gives the answer, three classes, and Chapter 2 proves that the three classes differ.
 
 To make "alike" precise we need maps that deform. That is the notion of homotopy of G1, Section 12.4, which this section recalls. First we recall the spaces on which the volume computes.
 
@@ -12,7 +12,7 @@ Each new invariant of G5 is first computed on six spaces. Each is a polygon or a
 
 1. The circle $S^1$, the interval $[0, 1]$ with $0$ glued to $1$ (@prop:spq-circle).
 2. The figure eight $S^1 \vee S^1$, two circles glued at one point (@def:spq-wedge).
-3. The spheres $S^n = \{ x \in \mathbb{R}^{n+1} : |x| = 1 \}$, the one point compactifications of $\mathbb{R}^n$ (@prop:tcpt-sphere). Each $S^n$ is the boundary of the closed disc $D^{n+1} = \{ x \in \mathbb{R}^{n+1} : |x| \le 1 \}$.
+3. The spheres $S^n = \{ x \in \mathbb{R}^{n+1} : |x| = 1 \}$. For $n \ge 1$, $S^n$ is the one point compactification of $\mathbb{R}^n$ (@prop:tcpt-sphere). Each $S^n$ is the boundary of the closed disc $D^{n+1} = \{ x \in \mathbb{R}^{n+1} : |x| \le 1 \}$.
 4. The torus $T^2$, the square with the word $a b a^{-1} b^{-1}$.
 5. The projective plane $\mathbb{R}P^2$, the square with the word $abab$. It is also the disc $D^2$ with the word $aa$ on its boundary: each boundary point $z$ is glued to $-z$.
 6. The Klein bottle $K$, the square with the word $a b a b^{-1}$.
@@ -49,7 +49,7 @@ So to deform the torus we deform the square, with a formula that agrees on the p
 
 ## The plan of the volume
 
-A homotopy equivalence (@sec:htpy-equivalence) shows that two spaces are alike. To show that two spaces are not alike we need invariants, objects that do not change under homotopy equivalence. Part I of the volume builds the first one, the fundamental group, in Chapters 2 to 4. Part II builds homology from cells and from singular simplices, in Chapters 5 to 8, and Part III builds cohomology, its products and Poincaré duality, in Chapters 9 to 12. Each invariant tells some of the six spaces apart. In this chapter only finite spaces have such a proof: there a combinatorial test decides everything (@sec:htpy-finite).
+A homotopy equivalence (@sec:htpy-equivalence) shows that two spaces are alike. To show that two spaces are not alike we need invariants, objects that do not change under homotopy equivalence. Part I of the volume builds the first one, the fundamental group, in Chapters 2 to 4. Part II builds homology from cells and from singular simplices, in Chapters 5 to 8, and Part III builds cohomology, its products and Poincaré duality, in Chapters 9 to 12. Each invariant tells some of the six spaces apart. In this chapter only finite spaces have such a proof: Stong's test decides the homotopy type (@sec:htpy-finite).
 
 ::: check chk:htpy-examples
 1. Write a homotopy from the map $x \mapsto x^2$ of $\mathbb{R}$ to the constant map $0$.

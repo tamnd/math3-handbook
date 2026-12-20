@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:htpy-retraction
 1. No: $[0, 1]$ is connected, and the image of a connected space under a map is connected, but $\{ 0, 1 \}$ is not. Yes for $\mathbb{R} \setminus \{ \tfrac12 \}$: let $r(x) = 0$ for $x < \tfrac12$ and $r(x) = 1$ for $x > \tfrac12$. It is continuous, since both half lines are open.
 2. $H((z, s), t) = (z, (1 - t) s)$.
-3. At $s = 1$ and $t = 1/2$ we have $s \ge (1 + t)/2 = 3/4$, so $G_{1/2}(a(1)) = c(2 + \tfrac12 - 2) = c(\tfrac12)$.
+3. Let $H((x, 1), t) = ((1 - t) x, 1)$ on the bar and let $H$ fix each point of the stem. The two formulas agree at $(0, 1)$, where the bar meets the stem, so $H$ is continuous by the pasting lemma. It starts at the identity, ends in the stem and fixes the stem.
 :::
 
 ::: answer chk:htpy-cylinder
@@ -49,7 +49,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:htpy-letters-word
-The letters T, L, G and Y are contractible. The letters O, P and O, O have the homotopy type of the circle. So the word has two classes: $\{ T, L, G, Y \}$ and $\{ O, P \}$. The letters O and P have the same homotopy type but are not homeomorphic. Removing any one point from O leaves a connected space. Removing from P the point where the tail meets the loop leaves two pieces, the open arc of the loop and the tail. A homeomorphism keeps this property, so O and P are not homeomorphic. In the same way T and L are not homeomorphic: one point of T cuts it into three pieces, and no point of L does.
+The letters T, L, G and Y are contractible. The letters O (three times) and P have the homotopy type of the circle. So the word has two classes: $\{ T, L, G, Y \}$ and $\{ O, P \}$. The letters O and P have the same homotopy type but are not homeomorphic. Removing any one point from O leaves a connected space. Removing from P the point where the tail meets the loop leaves two pieces, the open arc of the loop and the tail. A homeomorphism keeps this property, so O and P are not homeomorphic. In the same way T and L are not homeomorphic: one point of T cuts it into three pieces, and no point of L does.
 :::
 
 ::: solution exr:htpy-rn-contract
@@ -62,10 +62,12 @@ Let $r \colon X \to A$ be a retraction, and $i \colon A \to X$ the inclusion. If
 For a space that is not Hausdorff, take the two points $a < b$ with the open sets $\varnothing$, $\{ a \}$ and $\{ a, b \}$. The constant map at $a$ is continuous, so it is a retraction onto $\{ a \}$. But $\{ a \}$ is not closed, since $\{ b \}$ is not open.
 :::
 
-::: solution exr:htpy-sphere-minus-point
-Write $x = (x', x_{n+1})$. For $x$ on $S^n$ with $x_{n+1} \ne 1$ and $y = p(x)$, we have $|y|^2 = (1 - x_{n+1}^2)/(1 - x_{n+1})^2 = (1 + x_{n+1})/(1 - x_{n+1})$. So $|y|^2 + 1 = 2/(1 - x_{n+1})$ and $|y|^2 - 1 = 2 x_{n+1}/(1 - x_{n+1})$, and the formula for $p^{-1}$ gives $(x', x_{n+1})$ back. In the same way $p(p^{-1}(y)) = y$. Both maps are continuous, so $p$ is a homeomorphism of $S^n \setminus \{ N \}$ onto $\mathbb{R}^n$, and $\mathbb{R}^n$ is contractible (@exr:htpy-rn-contract).
+::: solution exr:htpy-mobius-minus-core
+In the square $[0, 1] \times [-1, 1]$, the set $M \setminus C$ comes from $U = \{ (s, y) : y \ne 0 \}$. It is open and a union of classes, so the quotient map restricted to $U$ is a quotient map onto $M \setminus C$, as in @ex:htpy-punctured-torus. On $U$ let
+$$ J((s, y), t) = \Big(s, \frac{y}{|y|} \big((1 - t) |y| + t\big)\Big) . $$
+It moves each point along its vertical segment to $y = 1$ or $y = -1$, and it fixes the points with $|y| = 1$. The second coordinate is an odd function of $y$, so $J((0, y), t)$ is glued to $J((1, -y), t)$. By @cor:htpy-quotient-homotopy, $J$ gives a deformation retraction of $M \setminus C$ onto the image $E$ of the two edges $y = \pm 1$.
 
-For two points, first rotate $S^n$ so that one of them is $N$; a rotation is a homeomorphism. Then $p$ maps $S^n$ minus the two points onto $\mathbb{R}^n$ minus one point. So $S^n$ minus two points has the homotopy type of $S^{n-1}$, by @prop:htpy-punctured-space.
+The gluing joins $(0, 1)$ to $(1, -1)$ and $(0, -1)$ to $(1, 1)$, so the two edges form one circle. With $w(u) = (\cos 2 \pi u, \sin 2 \pi u)$, send $(s, 1)$ to $w(s/2)$ and $(s, -1)$ to $w((s + 1)/2)$. This respects the gluing, so it gives a continuous bijection $E \to S^1$, by @thm:spq-quotient-universal and the closed form of the argument above. The space $E$ is compact and $S^1$ is Hausdorff, so $E \cong S^1$ by @thm:tcpt-homeomorphism.
 :::
 
 ::: solution exr:htpy-lean-contractible
@@ -103,9 +105,9 @@ Let $\Phi((\cos \theta, \sin \theta), (u, v)) = ((2 + u) \cos \theta, (2 + u) \s
 :::
 
 ::: solution exr:htpy-projective-minus-point
-Let $q \colon D^2 \to \mathbb{R}P^2$ be the quotient map and $U = D^2 \setminus \{ 0 \}$. As in @ex:htpy-punctured-torus, $q$ is closed, since $D^2$ is compact and $\mathbb{R}P^2$ is Hausdorff, and its restriction to the saturated set $U$ is a quotient map onto $\mathbb{R}P^2$ minus the class of $0$. The homotopy $J(x, t) = (1 - t) x + t x / |x|$ of $U$ fixes each point of $S^1$, so $q \circ J$ is constant on each class $\{ x, -x \}$. By @cor:htpy-quotient-homotopy it gives a homotopy of $q(U)$, which is a deformation retraction onto $q(S^1)$.
+Let $q \colon D^2 \to \mathbb{R}P^2$ be the quotient map and $U = D^2 \setminus \{ 0 \}$. The set $U$ is open in $D^2$ and a union of classes, so as in @ex:htpy-punctured-torus the restriction of $q$ to $U$ is a quotient map onto $\mathbb{R}P^2$ minus the class of $0$. The homotopy $J(x, t) = (1 - t) x + t x / |x|$ of $U$ fixes each point of $S^1$, so $q \circ J$ is constant on each class $\{ x, -x \}$. By @cor:htpy-quotient-homotopy it gives a homotopy of $q(U)$, which is a deformation retraction onto $q(S^1)$.
 
-The image $q(S^1)$ is $S^1$ with $z$ and $-z$ glued. The map $z \mapsto z^2$ of $S^1$ to itself is onto and takes the same value exactly on such pairs. By @thm:spq-quotient-universal it gives a continuous bijection from $q(S^1)$ onto $S^1$. The space $q(S^1)$ is compact and $S^1$ is Hausdorff, so this is a homeomorphism (@thm:tcpt-homeomorphism).
+The image $q(S^1)$ is $S^1$ with $z$ and $-z$ glued. The circle $S^1$ is closed in $D^2$ and a union of classes, so $q$ restricted to $S^1$ is a quotient map onto $q(S^1)$ in the same way. The map $z \mapsto z^2$ of $S^1$ to itself is onto and takes the same value exactly on such pairs. By @thm:spq-quotient-universal it gives a continuous bijection from $q(S^1)$ onto $S^1$. The space $q(S^1)$ is compact and $S^1$ is Hausdorff, so this is a homeomorphism (@thm:tcpt-homeomorphism).
 :::
 
 ::: solution exr:htpy-cone-cylinder
@@ -148,13 +150,13 @@ In the first case $r(x, t)$ lies in $D^n \times \{ 0 \}$. In the second case $|x
 :::
 
 ::: solution exr:htpy-comb
-Let $x_0 \in [0, 1]$. The homotopy $F((x, y), t) = (x, (1 - t) y)$ of @sec:htpy-equivalence keeps the base fixed. Follow it by $G((x, y), t) = ((1 - t) x + t x_0, 0)$, which moves the base inside itself to $(x_0, 0)$ and keeps $(x_0, 0)$ fixed. The composite homotopy, $F$ at double speed and then $G$ at double speed, is continuous by the pasting lemma, since $F_1 = G_0$. It goes from the identity to the constant map at $(x_0, 0)$ and keeps $(x_0, 0)$ fixed.
+Let $x_0 \in [0, 1]$. In the contraction of $P$ in @sec:htpy-retraction, replace the second half by $H((x, y), t) = ((2 - 2t) x + (2t - 1) x_0, 0)$ for $t \ge \tfrac12$, which moves the base inside itself to $(x_0, 0)$. The two halves agree at $t = \tfrac12$, so $H$ is continuous by the pasting lemma. It goes from the identity to the constant map at $(x_0, 0)$, and both halves keep $(x_0, 0)$ fixed.
 
-Now let $0 < y_0 \le 1$, $p = (0, y_0)$, and let $H$ be a deformation retraction of $K$ onto $p$. Let $U$ be the set of points of $K$ with $y > y_0/2$. It is open in $K$ and contains $p$. The set $H^{-1}(U)$ is open and contains $\{ p \} \times I$, so by @thm:tcpt-tube it contains $W \times I$ for an open set $W \ni p$. For large $n$ the point $q = (1/n, y_0)$ lies in $W$, and the path $t \mapsto H(q, t)$ lies in $U$ and goes from $q$ to $p$. But $U$ is the union of the segments $\{ 1/m \} \times (y_0/2, 1]$ and $\{ 0 \} \times (y_0/2, 1]$, and the segment with $x = 1/n$ is open and closed in $U$. A path in $U$ that starts in it stays in it, so it cannot reach $p$. This is a contradiction.
+Now let $0 < y_0 \le 1$, $c = (0, y_0)$, and let $H$ be a deformation retraction of $P$ onto $c$. Let $U$ be the set of points of $P$ with $y > y_0/2$. It is open in $P$ and contains $c$. The set $H^{-1}(U)$ is open and contains $\{ c \} \times I$, so by @thm:tcpt-tube it contains $W \times I$ for an open set $W \ni c$. For large $n$ the point $q = (1/n, y_0)$ lies in $W$, and the path $t \mapsto H(q, t)$ lies in $U$ and goes from $q$ to $c$. But $U$ is the union of the segments $\{ 1/m \} \times (y_0/2, 1]$ and $\{ 0 \} \times (y_0/2, 1]$, and the segment with $x = 1/n$ is open and closed in $U$. A path in $U$ that starts in it stays in it, so it cannot reach $c$. This is a contradiction.
 :::
 
 ::: solution exr:htpy-triangle-boundary-core
-The points are the vertices $0$, $1$, $2$ and the edges $01$, $02$, $12$, with a vertex below an edge when it is an end of the edge. The Hasse diagram is a cycle of six edges, through $0$, $01$, $1$, $12$, $2$, $02$ and back to $0$, with the vertices low and the edges high. Each vertex lies below two edges, which have no least element, and each edge lies above two vertices, which have no greatest element. So there is no beat point, and $X$ is a minimal finite space with $6$ points. It is its own core by @cor:htpy-core-unique. A homeomorphism is a bijection, so $X$ is not homeomorphic to the four point circle, and by @thm:htpy-stong the two spaces have different homotopy types. The face space of the boundary of a square, with $4$ vertices and $4$ edges, is a cycle of $8$ points in the same way and has no beat point.
+The points are the vertices $0$, $1$, $2$ and the edges $01$, $02$, $12$, with a vertex below an edge when it is an end of the edge. The Hasse diagram is a cycle of six edges, through $0$, $01$, $1$, $12$, $2$, $02$ and back to $0$, with the vertices low and the edges high. Each vertex lies below two edges, which have no least element, and each edge lies above two vertices, which have no greatest element. So there is no beat point, and $X$ is a minimal finite space with $6$ points. So it is its own core, by the definition of a core. A homeomorphism is a bijection, so $X$ is not homeomorphic to the four point circle, and by @thm:htpy-stong the two spaces have different homotopy types. The face space of the boundary of a square, with $4$ vertices and $4$ edges, is a cycle of $8$ points in the same way and has no beat point.
 :::
 
 ::: solution exr:htpy-stong

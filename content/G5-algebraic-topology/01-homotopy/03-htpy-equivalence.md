@@ -45,7 +45,7 @@ For $n = 1$ the proposition says that $\mathbb{R} \setminus \{ 0 \}$ has the hom
 ## The Möbius band and the solid torus
 
 ::: example ex:htpy-mobius (The Möbius band)
-Let the Möbius band $M$ be the square $[0, 1] \times [-1, 1]$ with $(0, y)$ glued to $(1, -y)$ for each $y$. The middle segment $y = 0$ becomes a circle $C$ in $M$, by @prop:spq-circle. Define a homotopy on the square by
+Let the Möbius band $M$ be the square $[0, 1] \times [-1, 1]$ with $(0, y)$ glued to $(1, -y)$ for each $y$. The middle segment $y = 0$ becomes a subspace $C$ of $M$. The map $(s, y) \mapsto (\cos 2 \pi s, \sin 2 \pi s)$ respects the gluing, so it gives a map $M \to S^1$ (@thm:spq-quotient-universal). Its restriction to $C$ is a continuous bijection from a compact space to a Hausdorff one, so $C \cong S^1$ by @thm:tcpt-homeomorphism. Define a homotopy on the square by
 $$ J((s, y), t) = (s, (1 - t) y) . $$
 It respects the gluing: $J((0, y), t) = (0, (1 - t) y)$ is glued to $(1, -(1 - t) y) = J((1, -y), t)$. So it gives a homotopy $H$ on $M$ by @cor:htpy-quotient-homotopy. Now $H_0 = \mathrm{id}_M$, the map $H_1$ sends $M$ onto $C$, and each $H_t$ fixes the points of $C$. With the inclusion $i \colon C \to M$ and $r = H_1 \colon M \to C$ we get $r i = \mathrm{id}_C$ and $i r = H_1 \simeq \mathrm{id}_M$. So $M \simeq C \cong S^1$ (@fig:htpy-mobius).
 :::
@@ -70,11 +70,11 @@ Draw the capital letters as in @fig:htpy-letters, as unions of segments and arcs
 The 26 capital letters of a sans serif font, in grey, sorted into three homotopy types. There are 19 contractible letters, 6 letters with the homotopy type of the circle, and the letter B with the homotopy type of the figure eight. Over each letter the part that is left after the arms are removed is drawn in colour: a point, a loop or two loops.
 :::
 
-So there are at most three classes. Are a point, the circle and the figure eight of different homotopy types? None is homeomorphic to another, by the count of cut points, but that does not settle homotopy type: a point and a segment are not homeomorphic, but they have the same homotopy type. Chapter 2 shows that the circle is not contractible, and Chapter 3 shows that the figure eight does not have the homotopy type of the circle.
+So there are at most three classes. Are a point, the circle and the figure eight of different homotopy types? Chapter 2 shows that the circle is not contractible, and Chapter 3 shows that the figure eight does not have the homotopy type of the circle.
 
 ## The comb space
 
-The comb space $K$ of @prop:tcon-comb is the base $[0, 1] \times \{ 0 \}$ with the teeth $\{ 0 \} \times [0, 1]$ and $\{ 1/n \} \times [0, 1]$ for $n \ge 1$. It is contractible. The homotopy $F((x, y), t) = (x, (1 - t) y)$ pushes each tooth down onto the base and keeps the base fixed, so it stays in $K$. It goes from the identity to the map $(x, y) \mapsto (x, 0)$. Then $G((x, y), t) = ((1 - t) x, 0)$ moves the base to the point $(0, 0)$, and it goes from $F_1$ to the constant map. By @thm:htpy-equivalence-relation the identity of $K$ is nullhomotopic. The comb space is not locally path-connected, and @sec:htpy-retraction shows what this costs: not every point of $K$ can stay fixed during a contraction.
+The comb space $P$ of @prop:tcon-comb, the base $[0, 1] \times \{ 0 \}$ with the teeth $\{ 0 \} \times [0, 1]$ and $\{ 1/n \} \times [0, 1]$ for $n \ge 1$, is contractible too. @sec:htpy-retraction gives a contraction and shows that not every point of $P$ can stay fixed during one.
 
 ::: check chk:htpy-equivalence
 1. Show that the inclusion of $\{ 1 \}$ into $\mathbb{R} \setminus \{ 0 \}$ is not a homotopy equivalence. (Look at $[\{ * \}, \cdot\,]$.)

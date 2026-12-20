@@ -14,8 +14,8 @@ Write a homotopy from the identity of $\mathbb{R}^n$ to the constant map at a po
 Prove @prop:htpy-retract-closed: a retract $A$ of a Hausdorff space $X$ is closed. (Show that $A = \{ x : r(x) = x \}$ and that the complement is open.) Give an example of a retract of a space that is not Hausdorff which is not closed.
 :::
 
-::: exercise exr:htpy-sphere-minus-point {level=1}
-Show that $S^n$ minus the north pole $N = (0, \dots, 0, 1)$ is contractible, by the stereographic projection $p(x) = (x_1, \dots, x_n)/(1 - x_{n+1})$ onto $\mathbb{R}^n$, with the inverse $p^{-1}(y) = (2y, |y|^2 - 1)/(|y|^2 + 1)$. What is $S^n$ minus two points, up to homotopy type?
+::: exercise exr:htpy-mobius-minus-core {level=1}
+Let $M$ be the Möbius band of @ex:htpy-mobius and $C$ its core circle. Show that $M \setminus C$ has the homotopy type of $S^1$. Push each point away from the core onto the edge of the band.
 :::
 
 ::: exercise exr:htpy-lean-contractible {level=1 lean=true}
@@ -55,7 +55,7 @@ Show that the mapping cylinder of the map from $X$ to a point is homeomorphic to
 :::
 
 ::: exercise exr:htpy-core-compute {level=2 compute=true}
-Use the function `Core` of the Go package `finitespace` on the face spaces of ten complexes. The first five are a point, an edge, a path of three vertices, the boundary of a triangle and the triangle. The other five are the boundary of a square, two triangles on an edge, two triangle boundaries with one common vertex, the theta graph with each edge cut in two, and the boundary of a tetrahedron. List the number of points of each face space and of its core. Which of the cores are one point, and why are those complexes the contractible ones?
+Use the function `Core` of the Go package `finitespace` on the face spaces of ten complexes. The first five are a point, an edge, a path of three vertices, the boundary of a triangle and the triangle. The next three are the boundary of a square, two triangles on an edge, and two triangle boundaries with one common vertex. The last two are the theta graph with each edge cut in two and the boundary of a tetrahedron. List the number of points of each face space and of its core. Which of the cores are one point, and why are those complexes the contractible ones?
 :::
 
 ::: exercise exr:htpy-mapping-cylinder-proof {level=3}
@@ -67,7 +67,7 @@ Complete the proof of @thm:htpy-disc-hep. Show that the two formulas for $r$ agr
 :::
 
 ::: exercise exr:htpy-comb {level=3}
-Let $K$ be the comb space. Show that $K$ has a deformation retraction onto each point $(x, 0)$ of its base. Then show that for $0 < y \le 1$ it has no deformation retraction onto the point $(0, y)$, as in @prop:htpy-comb-no-retraction.
+Let $P$ be the comb space. Show that $P$ has a deformation retraction onto each point $(x, 0)$ of its base. Then show that for $0 < y \le 1$ it has no deformation retraction onto the point $(0, y)$, as in @prop:htpy-comb-no-retraction.
 :::
 
 ::: exercise exr:htpy-triangle-boundary-core {level=3}

@@ -189,7 +189,7 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
-      - scope: G5/01-homotopy
+      - scope: G5
         meaning: the unit interval [0, 1]
       - scope: N2/10-multiple-integrals
         meaning: the moment of inertia of a body about an axis
@@ -4947,7 +4947,7 @@ symbols:
     concept: lie-bracket-vector-fields
     volume: G4
     local:
-      - scope: G5/01-homotopy
+      - scope: G5
         meaning: the set of homotopy classes of maps from X to Y
   # G4 Manifolds, Chapter 7
   - latex: '\mathfrak{X}^*(M)'
@@ -5480,6 +5480,10 @@ symbols:
   - latex: 'S X'
     meaning: the suspension of X
     concept: suspension-of-space
+    volume: G5
+  - latex: 'M_f'
+    meaning: the mapping cylinder of a map f
+    concept: mapping-cylinder
     volume: G5
   - latex: 'U_x'
     meaning: the smallest open set that contains a point x of a finite space

@@ -25,12 +25,12 @@ Each point $[x, s]$ slides up its segment to the top, where it meets $Y$ at $f(x
 The retraction $r = H_1$ sends $[x, s]$ to $f(x)$, so $r j = f$. Thus each map $f$ is the composite of the map $j$, which puts $X$ into $M_f$ as its bottom, and the homotopy equivalence $r$. Up to homotopy equivalence, every map is the inclusion of a subspace.
 
 ::: figure fig:htpy-mapping-cylinder {fig=g5-htpy-mapping-cylinder width=0.8}
-The mapping cylinder of $f(z) = z^2$ on the circle. The bottom circle is $X$, the top circle is $Y$, and the segment over the point at angle $\theta$ of $X$ ends at the point at angle $2\theta$ of $Y$. Sixteen segments are drawn; the segments over $z$ and $-z$ end at the same point. The arrows show the deformation retraction onto $Y$.
+A schematic picture of the mapping cylinder of $f(z) = z^2$ on the circle. The bottom circle is $X$, the top circle is $Y$, and the segment over the point at angle $\theta$ of $X$ ends at the point at angle $2\theta$ of $Y$. Sixteen segments are drawn; the segments over $z$ and $-z$ end at the same point. The arrows show the deformation retraction onto $Y$.
 :::
 
 ## The cone
 
-The **cone on a space** $X$ is $C X = (X \times I) / (X \times \{ 1 \})$, as in G1 after @def:spq-adjunction. The class of $X \times \{ 1 \}$ is its apex. The cone is the mapping cylinder of the map from $X$ to a point (@exr:htpy-cone-cylinder). The cone on $S^1$ is homeomorphic to the disc $D^2$, and in general $C S^n \cong D^{n+1}$ (@exr:spq-cone-suspension).
+The **cone on a space** $X$ is $C X = (X \times I) / (X \times \{ 1 \})$, as in G1 after @def:spq-adjunction. The class of $X \times \{ 1 \}$ is its apex. The cone is the mapping cylinder of the map from $X$ to a point (@exr:htpy-cone-cylinder). The map $(p, t) \mapsto (1 - t) p$ gives a continuous bijection $C S^n \to D^{n+1}$ from a compact space to a Hausdorff one, so $C S^n \cong D^{n+1}$ by @thm:tcpt-homeomorphism. For $n = 1$ this is @exr:spq-cone-suspension.
 
 ::: proposition prop:htpy-cone-contractible (Cones are contractible)
 For each space $X$, the cone $C X$ has a deformation retraction onto its apex. So $C X$ is contractible.

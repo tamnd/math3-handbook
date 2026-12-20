@@ -166,8 +166,16 @@ func Core(p Poset, last bool) (Poset, []string) {
 // with the given maximal simplices, each a list of vertices
 // (alg:htpy-face-poset). The points are the nonempty faces, ordered by
 // inclusion, so that the smallest open set of a face is the set of its
-// faces. A face is named by its vertices, as "013".
+// faces. A face is named by its vertices, as "013", so the vertices must be
+// 0 to 9; FacePoset panics on other vertices.
 func FacePoset(maximal [][]int) Poset {
+	for _, s := range maximal {
+		for _, v := range s {
+			if v < 0 || v > 9 {
+				panic("finitespace: FacePoset needs vertices 0 to 9")
+			}
+		}
+	}
 	seen := map[string][]int{}
 	// region faceposet
 	for _, s := range maximal {
@@ -206,6 +214,7 @@ func FacePoset(maximal [][]int) Poset {
 	return p
 }
 
+// name writes a face as its digits; the vertices are 0 to 9 (see FacePoset).
 func name(f []int) string {
 	b := make([]byte, len(f))
 	for i, v := range f {

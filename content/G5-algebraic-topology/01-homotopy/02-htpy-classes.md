@@ -38,7 +38,7 @@ The three homotopies in the proof of @thm:htpy-equivalence-relation keep $A$ fix
 
 The class of $f$ under $\simeq$ is its **homotopy class** $[f]$, and $[X, Y]$ is the set of homotopy classes of maps from $X$ to $Y$. By @prop:htpy-composition the rule $[g] \circ [f] = [g \circ f]$ is well defined, from $[Y, Z] \times [X, Y]$ to $[X, Z]$. Two cases are easy to compute.
 
-- A map from a point $\{ * \}$ to $Y$ is a point of $Y$, and a homotopy between two such maps is a path (@def:mcon-path). So $[\{ * \}, Y]$ is the set of path components of $Y$ (@def:tcon-path-component).
+- A map from a point $\{ * \}$ to $Y$ is a point of $Y$, and a homotopy between two such maps is a path (@def:mcon-path, @def:tcon-path-connected). So $[\{ * \}, Y]$ is the set of path components of $Y$ (@def:tcon-path-component).
 - Any two maps into $\mathbb{R}^n$ are homotopic, by the straight line. So $[X, \mathbb{R}^n]$ has exactly one element.
 
 The second case holds for every convex set, and the homotopy keeps fixed the points where the two maps agree.
@@ -66,7 +66,7 @@ The proof needs less than convexity. A set $C$ is star-shaped about a point $c$ 
 A map $f \colon X \to Y$ is a **nullhomotopic map** when it is homotopic to a constant map.
 :::
 
-Every map into a convex or star-shaped set is nullhomotopic. Each map $f \colon X \to S^n$ that is not onto is nullhomotopic too. If $f$ misses the point $p$, then $f$ maps into $S^n \setminus \{ p \}$, which is homeomorphic to $\mathbb{R}^n$ by @prop:tcpt-sphere, and in $\mathbb{R}^n$ the straight line gives the homotopy. For maps from a sphere there is a test by extension.
+Every map into a convex or star-shaped set is nullhomotopic. Each map $f \colon X \to S^n$ that is not onto is nullhomotopic too. If $f$ misses the point $p$, then $f$ maps into $S^n \setminus \{ p \}$. This set is homeomorphic to $\mathbb{R}^n$ by the stereographic projection in the proof of @prop:tcpt-sphere, after a rotation, and in $\mathbb{R}^n$ the straight line gives the homotopy. For maps from a sphere there is a test by extension.
 
 ::: proposition prop:htpy-nullhomotopic-extends (Nullhomotopic maps of spheres)
 A map $f \colon S^n \to Y$ is nullhomotopic exactly when it extends to a map $F \colon D^{n+1} \to Y$.

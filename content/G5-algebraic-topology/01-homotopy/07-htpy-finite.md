@@ -2,7 +2,7 @@
 title: Finite spaces
 ---
 
-A space with finitely many points seems too small for homotopy theory. A finite set with the discrete topology is a finite set of points, and each map into it from $I$ is constant. But other topologies on a finite set give spaces with the same homotopy theory as the circle and as each finite polyhedron. Here the homotopy type can be decided by a finite computation.
+A space with finitely many points seems too small for homotopy theory. A finite set with the discrete topology is a finite set of points, and each map into it from $I$ is constant. But other topologies on a finite set give spaces with the same homotopy groups and homology as the circle and as each finite polyhedron. Here the homotopy type can be decided by a finite computation.
 
 ## Finite spaces as orders
 
@@ -12,7 +12,7 @@ A **finite topological space** is a topological space with a finite set of point
 
 There are finitely many open sets, so $U_x$ is open, and it is the smallest open set that contains $x$. The relation $\le$ is reflexive, since $x \in U_x$. It is transitive: if $x \in U_y$ and $y \in U_z$, then $U_y \subseteq U_z$, since $U_z$ is an open set that contains $y$, so $x \in U_z$. A relation that is reflexive and transitive is a *preorder*. So $x \le y$ exactly when $U_x \subseteq U_y$.
 
-A set $U \subseteq X$ is a *down set* when $y \in U$ and $x \le y$ give $x \in U$. The open sets of $X$ are exactly the down sets. An open set $U$ that contains $y$ contains $U_y$, so it is a down set. A down set $U$ is the union of the open sets $U_y$ for $y \in U$, so it is open. Thus the topology gives the preorder, and the preorder gives the topology back. Conversely, for each preorder on a finite set the down sets form a topology, with this preorder as its order. So finite spaces and finite preorders are the same thing.
+A set $U \subseteq X$ is a *down set* when $y \in U$ and $x \le y$ give $x \in U$. The open sets of $X$ are exactly the down sets. An open set $U$ that contains $y$ contains $U_y$, so it is a down set. A down set $U$ is the union of the open sets $U_y$ for $y \in U$, so it is open. Thus the topology gives the preorder, and the preorder gives the topology back. Conversely, for each preorder on a finite set the down sets form a topology, with this preorder as its order. So finite spaces and finite preorders are the same thing. A subspace $A$ of $X$ has the smallest open sets $U_z \cap A$ for $z \in A$, so $A$ carries the restricted order.
 
 The space $X$ is $T_0$ (@def:sax-t0) exactly when the preorder is antisymmetric, that is, a [[partial-order|partial order]]. Two points $x$ and $y$ with $x \le y$ and $y \le x$ have $U_x = U_y$, so each open set contains both or neither. So a finite $T_0$ space is a finite partial order, and we draw it by its [[hasse-diagram|Hasse diagram]], with the smaller points lower. The open points are the minimal points, and the closed points are the maximal points. For example, a set of two points $a$ and $b$ with $a < b$ is the space with the open sets $\varnothing$, $\{ a \}$ and $\{ a, b \}$.
 
@@ -101,7 +101,7 @@ All cores of a finite $T_0$ space are homeomorphic. A finite $T_0$ space is cont
 :::
 
 ::: proof
-Two cores of $X$ have the same homotopy type as $X$, so they are homeomorphic by @thm:htpy-stong. One point is a minimal finite space. If $X$ is contractible, then its core has the homotopy type of a point, so it is a point by @thm:htpy-stong.
+Two cores of $X$ have the same homotopy type as $X$, so they are homeomorphic by @thm:htpy-stong. One point is a minimal finite space. If $X$ is contractible, then its core has the homotopy type of a point, so it is a point by @thm:htpy-stong. Conversely, if the core is one point, then $X$ has the homotopy type of a point, so $X$ is contractible.
 :::
 
 ## The four point circle
@@ -125,30 +125,11 @@ In @fig:htpy-finite (a), both $e$ and $c$ are beat points. The removal of $e$ gi
 4. remove $x$ from $X$ and go to step 2
 :::
 
-The function `Core` of the Go package `finitespace` follows the algorithm. It takes the beat point of least index, or of greatest index on request, so that one can test that the result does not depend on the choice.
-
-```go file=examples/G5/finitespace/finitespace.go region=core
-for {
-    x := -1
-    for y := 0; y < p.Len(); y++ {
-        if _, ok := p.Beat(y); ok {
-            x = y
-            if !last {
-                break
-            }
-        }
-    }
-    if x < 0 {
-        return p, removed // no beat point: p is minimal
-    }
-    removed = append(removed, p.Names[x])
-    p = p.Remove(x) // a strong deformation retract of p
-}
-```
+The function `Core` in `examples/G5/finitespace/finitespace.go` follows the algorithm. It takes the beat point of least index, or of greatest index on request, so that one can test that the result does not depend on the choice.
 
 Each round tests at most $n$ points and removes one, and each test looks only at the points below and above one point. So the time is bounded by a polynomial in $n$.
 
-Finite spaces come from simplicial complexes, which Chapter 4 treats. A simplicial complex on the vertices $0, 1, \dots, m$ is a set $K$ of nonempty subsets, its faces, such that each nonempty subset of a face is a face. Its *face space* $\mathcal{X}(K)$ is the set of faces, ordered by inclusion.
+Finite spaces come from simplicial complexes, which Chapter 6 treats. A simplicial complex on the vertices $0, 1, \dots, m$ is a set $K$ of nonempty subsets, its faces, such that each nonempty subset of a face is a face. Its *face space* $\mathcal{X}(K)$ is the set of faces, ordered by inclusion.
 
 ::: algorithm alg:htpy-face-poset (The face space of a simplicial complex)
 1. input: the maximal faces $\sigma_1, \dots, \sigma_k$ of a simplicial complex $K$
@@ -157,33 +138,7 @@ Finite spaces come from simplicial complexes, which Chapter 4 treats. A simplici
 4. return the faces, with $\tau \le \sigma$ when $\tau \subseteq \sigma$
 :::
 
-The function `FacePoset` follows the algorithm, with the subsets of $\sigma_j$ listed by bit masks.
-
-```go file=examples/G5/finitespace/finitespace.go region=faceposet
-for _, s := range maximal {
-    k := len(s)
-    for mask := 1; mask < 1<<k; mask++ { // the nonempty subsets of s
-        var f []int
-        for i := 0; i < k; i++ {
-            if mask>>i&1 == 1 {
-                f = append(f, s[i])
-            }
-        }
-        sort.Ints(f)
-        seen[name(f)] = f
-    }
-}
-faces := make([][]int, 0, len(seen))
-for _, f := range seen {
-    faces = append(faces, f)
-}
-sort.Slice(faces, func(i, j int) bool { // by dimension, then by name
-    if len(faces[i]) != len(faces[j]) {
-        return len(faces[i]) < len(faces[j])
-    }
-    return name(faces[i]) < name(faces[j])
-})
-```
+The function `FacePoset` in the same file follows the algorithm for the vertices $0$ to $9$, with the subsets of $\sigma_j$ listed by bit masks.
 
 ::: example ex:htpy-triangle-core (The triangle)
 The triangle with the vertices $0$, $1$ and $2$ has $7$ faces: three vertices, three edges and the face $012$. Its face space has the greatest element $012$, so each edge is an up beat point. The program removes the faces in the order $01$, $0$, $1$, $02$, $2$, $12$ and leaves the core $\{ 012 \}$. After $01$ is removed, the vertex $0$ lies below $02$ and $012$ only, and $02 < 012$, so $0$ is an up beat point. So the face space of the triangle is contractible.

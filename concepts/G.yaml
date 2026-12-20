@@ -4776,7 +4776,7 @@
     en: retraction onto a subspace
     vi: phép co rút lên một không gian con
   forms:
-    en: [retractions onto a subspace, retract]
+    en: [retractions onto a subspace]
     vi: [các phép co rút lên không gian con]
   home: G5/01-homotopy/04-htpy-retraction
   prerequisites: [top-continuous-map, subspace-topology]
@@ -4833,7 +4833,7 @@
     en: [finite topological spaces, finite space, finite spaces]
     vi: [không gian hữu hạn]
   home: G5/01-homotopy/07-htpy-finite
-  prerequisites: [topological-space, t0-space, partial-order]
+  prerequisites: [topological-space, partial-order]
 - id: beat-point
   term:
     en: beat point
