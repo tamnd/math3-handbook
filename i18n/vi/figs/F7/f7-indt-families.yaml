@@ -4,3 +4,5 @@
 "4 values": "4 giá trị"
 "8 values": "8 giá trị"
 'values counted for $\alpha = \mathrm{Bool}$': 'số giá trị khi $\alpha = \mathrm{Bool}$'
+'$\mathrm{cons}\,a$': '$\mathrm{cons}\,a$'
+'$\mathrm{nil}$': '$\mathrm{nil}$'
