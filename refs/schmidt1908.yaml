@@ -1,0 +1,11 @@
+key: schmidt1908
+type: article
+authors: [Erhard Schmidt]
+title: "Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten"
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 25
+number: 1
+year: 1908
+pages: 53-77
+doi: 10.1007/BF03029116
+note: In German. Schmidt treats the square-summable sequences as the points of a space with a distance, with orthogonality and projections on closed subspaces. He uses this language to solve linear systems in infinitely many unknowns.

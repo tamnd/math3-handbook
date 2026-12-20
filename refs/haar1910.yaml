@@ -1,0 +1,12 @@
+key: haar1910
+type: article
+authors: [Alfred Haar]
+title: Zur Theorie der orthogonalen Funktionensysteme
+journal: Mathematische Annalen
+volume: 69
+number: 3
+year: 1910
+pages: 331-371
+doi: 10.1007/BF01456326
+open: false
+note: In German. Haar's thesis. Its third part builds the orthonormal system of step functions on [0, 1] that now carries his name, and shows that the expansion of each continuous function in it converges uniformly.

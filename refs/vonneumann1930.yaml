@@ -1,0 +1,12 @@
+key: vonneumann1930
+type: article
+authors: [John von Neumann]
+title: Allgemeine Eigenwerttheorie Hermitescher Funktionaloperatoren
+journal: Mathematische Annalen
+volume: 102
+number: 1
+year: 1930
+pages: 49-131
+doi: 10.1007/BF01782338
+open: false
+note: In German. Gives the axioms of an abstract Hilbert space, complete and separable, and builds the spectral theory of unbounded self-adjoint operators on it.
