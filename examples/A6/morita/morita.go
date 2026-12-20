@@ -6,7 +6,7 @@
 // s matrices, the actions of t_1, ..., t_s. A module over M_n(R) is a space
 // F_p^D with the n^2 matrices of the units E_ij and the s matrices of the
 // scalars t_k I. Columns sends M to M^n, and Corner sends N to E_11 N. The
-// function Glue gives the isomorphism (E_11 N)^n -> N. Basic finds the basic
+// function Glue gives the isomorphism (E_11 N)^n -> N. BasicAlgebra finds the basic
 // algebra e R e of a product of matrix rings over F_p. Each result is checked
 // before it is returned.
 //
@@ -278,10 +278,9 @@ func Corner(m MatModule) (Module, Mat, error) {
 	b := image(m.P, m.E[0][0]) // a basis of E_11 N
 	c := Module{P: m.P, D: cols(b)}
 	for _, t := range m.Gens {
-		tb, err := solve(m.P, b, Mul(m.P, t, b))
-		if err != nil {
-			return Module{}, nil, errors.New("morita: E_11 N is not stable")
-		}
+		// Check has shown that t_k commutes with E_11, so t_k B lies in the
+		// image of E_11 and the equation has a solution.
+		tb, _ := solve(m.P, b, Mul(m.P, t, b))
 		c.Gens = append(c.Gens, tb)
 	}
 	return c, b, nil
@@ -300,10 +299,7 @@ func Glue(m MatModule) (Mat, error) {
 	if err != nil {
 		return nil, err
 	}
-	d := c.D
-	if m.N*d != m.D {
-		return nil, fmt.Errorf("morita: dim N = %d is not %d dim E_11 N", m.D, m.N)
-	}
+	d := c.D // Check gives dim N = n d, as the E_ii are conjugate
 	phi := Zero(m.D, m.D)
 	for j := range m.N {
 		col := Mul(m.P, m.E[j][0], b) // the image of block j

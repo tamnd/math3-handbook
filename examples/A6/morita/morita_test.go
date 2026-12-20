@@ -139,13 +139,25 @@ func TestChecksCatchWrongInput(t *testing.T) {
 	wantErr(t, err, "is wrong")
 
 	bad = conjugate(good, Ident(4), Ident(4))
-	bad.Gens[0] = addTo(p, bad.Gens[0], good.E[0][1]) // t + E_12 is not central
+	bad.Gens[0] = addTo(p, bad.Gens[0], good.E[0][1]) // t + E_12 fails with E_11
 	_, err = Glue(bad)
 	wantErr(t, err, "does not commute")
 
 	bad = conjugate(good, Ident(4), Ident(4))
 	bad.E[1][1] = Zero(4, 4)
 	wantErr(t, bad.Check(), "is wrong")
+
+	// The E_ii of M^2 padded with a zero row and column add up to 1 - E_55.
+	pad := MatModule{P: p, N: 2, D: 5}
+	pad.E = [][]Mat{{Zero(5, 5), Zero(5, 5)}, {Zero(5, 5), Zero(5, 5)}}
+	for i := range 2 {
+		for j := range 2 {
+			for a := range 4 {
+				copy(pad.E[i][j][a], good.E[i][j][a])
+			}
+		}
+	}
+	wantErr(t, pad.Check(), "do not add up to 1")
 
 	// A wrong map: twice the identity on block 0 only.
 	phi, err := Glue(good)
@@ -156,6 +168,13 @@ func TestChecksCatchWrongInput(t *testing.T) {
 	cor, _, _ := Corner(good)
 	wantErr(t, IsoCheck(Columns(cor, 2), good, wrong), "does not respect E_")
 	wantErr(t, IsoCheck(Columns(cor, 2), good, Zero(4, 4)), "not invertible")
+	wantErr(t, IsoCheck(Columns(cor, 1), good, phi), "different shapes")
+	moved := conjugate(good, Ident(4), Ident(4))
+	moved.Gens[0] = addTo(p, moved.Gens[0], Ident(4)) // t + 1 commutes with all E_ij
+	if err := moved.Check(); err != nil {
+		t.Fatal(err)
+	}
+	wantErr(t, IsoCheck(Columns(cor, 2), moved, phi), "does not respect t_1")
 
 	// Basic algebras of M_2 x M_1.
 	ns := []int{2, 1}
@@ -208,7 +227,7 @@ func TestComputeExercise(t *testing.T) {
 	for _, c := range []struct {
 		p  int
 		ns []int
-	}{{2, []int{2, 3}}, {3, []int{1, 2, 2}}, {5, []int{3, 1, 1, 2}}} {
+	}{{2, []int{2, 2, 3}}, {3, []int{1, 2, 2}}, {5, []int{3, 1, 1, 2}}} {
 		b, err := BasicAlgebra(c.p, Product(c.ns), CornerIdempotent(c.ns))
 		if err != nil {
 			t.Fatal(err)
