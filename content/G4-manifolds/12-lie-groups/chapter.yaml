@@ -1,0 +1,5 @@
+title: A first look at Lie groups
+budget: 35
+concepts: [lie-group, quaternion, left-translation, matrix-lie-group, left-invariant-vector-field, lie-algebra, lie-algebra-of-group, one-parameter-subgroup, lie-exponential-map, rodrigues-formula, lie-group-homomorphism, closed-subgroup-theorem, lie-product-formula, smooth-group-action, smooth-homogeneous-space, infinitesimal-generator, spin-double-cover]
+figures: [g4-lgp-opening, g4-lgp-left-invariant, g4-lgp-orthogonal, g4-lgp-exponential, g4-lgp-sl2, g4-lgp-dense-subgroup, g4-lgp-sphere-quotient, g4-lgp-hyperboloid, g4-lgp-su2, g4-lgp-belt]
+sources: [hamilton1844, rodrigues1840, lie1888, killing1888, cartan1929, cartan1930, vonneumann1929, chevalley1946, hawkins2000, stillwell2008, hall2015, lee2013, tu2011, mathlib2026]

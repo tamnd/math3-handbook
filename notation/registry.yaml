@@ -1355,6 +1355,8 @@ symbols:
         meaning: the units modulo n under multiplication, the group of units
       - scope: F5/04-partial-recursive
         meaning: the output function, the content of R_0 in the last configuration coded in s
+      - scope: G4/12-lie-groups
+        meaning: the unitary group of n \times n complex matrices, as U(2)
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -1565,6 +1567,9 @@ symbols:
     meaning: the exponential function, the sum of the series of x^n/n!
     concept: exponential-function
     volume: N1
+    local:
+      - scope: G4/12-lie-groups
+        meaning: the exponential map of a Lie group, from its Lie algebra to the group
   - latex: '\ln .'
     meaning: the natural logarithm, the inverse of exp
     concept: natural-logarithm
@@ -1815,6 +1820,8 @@ symbols:
         meaning: a sequence that is at most a constant times the absolute value of g(n) for all large n
       - scope: G2
         meaning: the orthogonal group of n \times n matrices, as O(2)
+      - scope: G4/12-lie-groups
+        meaning: the orthogonal group of n \times n matrices, as O(3)
   # P1 Probability, Chapter 3
   - latex: '\mu_X'
     meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets
@@ -4058,6 +4065,9 @@ symbols:
     meaning: the hyperbolic line with the unit spacelike normal n, the points x of H^2 with <x, n> = 0, as L_n
     concept: hyperbolic-line
     volume: G2
+    local:
+      - scope: G4/12-lie-groups
+        meaning: the left translation h \mapsto gh of a Lie group, as L_g
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -5092,6 +5102,31 @@ symbols:
   - latex: '\mathcal{D}'
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
     concept: distribution-on-manifold
+    volume: G4
+  # G4 Manifolds, Chapter 12
+  - latex: '\mathfrak{g}'
+    meaning: the Lie algebra of a Lie group G, the tangent space at e with the bracket of left-invariant fields
+    concept: lie-algebra-of-group
+    volume: G4
+  - latex: '.^L'
+    meaning: the left-invariant vector field v^L with the value v at the identity
+    concept: left-invariant-vector-field
+    volume: G4
+  - latex: '\mathfrak{so}(.)'
+    meaning: the Lie algebra of SO(n), the skew-symmetric n \times n matrices with the commutator
+    concept: lie-algebra-of-group
+    volume: G4
+  - latex: '\mathfrak{su}(.)'
+    meaning: the Lie algebra of SU(n), the skew-Hermitian n \times n matrices of trace 0
+    concept: lie-algebra-of-group
+    volume: G4
+  - latex: '\mathfrak{sl}(., .)'
+    meaning: the Lie algebra of SL(n, R), the n \times n matrices of trace 0, as \mathfrak{sl}(2, \mathbb{R})
+    concept: lie-algebra-of-group
+    volume: G4
+  - latex: '\operatorname{Ad}(.)'
+    meaning: the derivative at e of the conjugation h \mapsto g h g^{-1}, X \mapsto g X g^{-1} for matrix groups
+    concept: lie-group-homomorphism
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'

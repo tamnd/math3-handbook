@@ -1,0 +1,11 @@
+key: cartan1930
+type: book
+authors: [Élie Cartan]
+title: La théorie des groupes finis et continus et l'Analysis situs
+series: Mémorial des sciences mathématiques 42
+publisher: Gauthier-Villars
+address: Paris
+year: 1930
+url: https://www.numdam.org/issue/MSM_1952__42__1_0.pdf
+open: true
+note: In French. A survey of Lie groups as global objects. Its section on the subgroups of a Lie group proves that each closed subgroup of a Lie group is a Lie subgroup.
