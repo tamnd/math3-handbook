@@ -12,7 +12,7 @@ Let $E$ be an elliptic curve over $\mathbb{F}_q$, $q = p^k$, with trace of Frobe
 
 For a prime $q = p \ge 5$, Hasse's bound gives $|a_p| \le 2\sqrt{p} < p$, since $p > 4$. So $p \mid a_p$ only when $a_p = 0$: the curve is supersingular exactly when $\#E(\mathbb{F}_p) = p + 1$. For $p = 2$ and $p = 3$ the values $a_p = \pm p$ are also allowed. The curve $y^2 + y = x^3 - x$ has $a_3 = -3$, so it is supersingular at 3, though its count $7$ differs from $4$.
 
-There are other descriptions. A curve over $\mathbb{F}_q$ is supersingular exactly when $E[p]$ is trivial, and ordinary when $E[p] \cong \mathbb{Z}/p$ [@silverman2009, Theorem V.3.1]. Chapter 10 shows that the endomorphisms of a supersingular curve form a noncommutative ring.
+There are other descriptions. Write $E[p]$ for the group of points $P \in E(\overline{\mathbb{F}}_q)$ with $pP = O$. Then $E$ is supersingular exactly when $E[p] = \{O\}$, and ordinary exactly when $E[p] \cong \mathbb{Z}/p$ [@silverman2009, Theorem V.3.1]. Chapter 9 shows that the endomorphisms of a supersingular curve can form a noncommutative ring.
 
 ## Two families
 
