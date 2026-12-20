@@ -40,7 +40,7 @@ Over $\mathbb{C}$ this is the picture of @fig:artw-opening. The proof also shows
 
 ## The quaternion group
 
-Let $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ be the quaternion group (@def:cos-quaternion), and write $z = -1 \in Q_8$. In $\mathbb{R}[Q_8]$ the element $z$ is a basis vector, not the number $-1$. It is central with $z^2 = 1$.
+Let $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ be the quaternion group (@def:cos-quaternion), and write $z = -1 \in Q_8$. In $\mathbb{R}[Q_8]$ the element $z$ is a basis vector, not the number $-1$. It is central with $z^2 = 1$, and the idempotents $\tfrac{1}{2}(1 \pm z)$ split the algebra into two parts (@fig:artw-rq8).
 
 ::: proposition prop:artw-rq8 (The real group algebra of $Q_8$)
 $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$. So $\mathbb{R}[Q_8]$ has five simple modules: four of dimension $1$, and $\mathbb{H}$ of dimension $4$.

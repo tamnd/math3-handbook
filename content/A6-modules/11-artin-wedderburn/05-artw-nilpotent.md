@@ -44,6 +44,8 @@ Thus $J' \in \mathcal{J}$, and $J' \subsetneq J$ since $L \neq 0$. This contradi
 
 For a finite-dimensional algebra $A$ over a field, the left and the two-sided versions agree. If $L$ is a nilpotent left ideal with $L^m = 0$, then $LA$ is a two-sided ideal, and $(LA)^m \subseteq L^m A = 0$, since $AL \subseteq L$. So @thm:artw-no-nilpotent is Wedderburn's condition. Without the Artinian condition the theorem fails: $\mathbb{Z}$ has no nilpotent ideal other than $0$, and it is not semisimple. Chapter 12 studies the largest nilpotent ideal of an Artinian ring, the Jacobson radical.
 
+The theorem also gives the converse of Maschke's theorem. Let $G$ be a finite group, $k$ a field with $\operatorname{char} k$ dividing $|G|$, and $s = \sum_{g \in G} g \in k[G]$. Then $hs = sh = s$ for each $h \in G$, so $ks$ is a two-sided ideal. Also $s^2 = \sum_{h} hs = |G| \, s = 0$. So $ks$ is a nonzero nilpotent ideal, and $k[G]$ is not semisimple. For example $\mathbb{F}_2[S_3]$ and $\mathbb{F}_3[S_3]$ are not semisimple, while $\mathbb{F}_5[S_3]$ is semisimple by Maschke's theorem. For $G = C_2$ and $k = \mathbb{F}_2$, $ks$ is the line $L = \{0, 1 + g\}$ of @prop:ssm-f2-c2.
+
 ::: check chk:artw-nilpotent
 1. Find a nonzero nilpotent ideal of $\mathbb{Z}/12$. Is $\mathbb{Z}/30$ semisimple?
 2. In $M_2(\mathbb{Q})$, let $L$ be the matrices whose first column is $0$, and $a = E_{12} + 3E_{22}$. Is $La = L$? Find $e \in L$ with $ea = a$.

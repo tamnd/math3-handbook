@@ -17,7 +17,7 @@ Let $D$ be a division ring and $n \geq 1$. For a left subspace $W$ of $D^{1 \tim
 :::
 
 ::: proof
-The rows of $BA$ are combinations of the rows of $A$, so $L_W$ is a left ideal. Let $L$ be a left ideal, and let $W$ be the set of all rows of all elements of $L$. If $r$ is row $i$ of $A \in L$, then $E_{1i} A \in L$ has first row $r$ and other rows $0$. So $E_{1i}A + E_{1j}A'$ has first row $r + r'$, and $(d E_{11})E_{1i}A$ has first row $dr$. Thus $W$ is a left subspace. Clearly $L \subseteq L_W$. Conversely, let $A \in L_W$ with rows $a_1, \dots, a_n$. Each $a_i$ is row $j_i$ of some $A_i \in L$, so $E_{i j_i} A_i \in L$ has row $i$ equal to $a_i$ and the other rows $0$. Their sum is $A$, so $A \in L$. Hence $L = L_W$. The subspace $W$ is the set of rows of $L_W$, so $W \mapsto L_W$ is injective.
+The rows of $BA$ are combinations of the rows of $A$, so $L_W$ is a left ideal. Let $L$ be a left ideal, and let $W$ be the set of all rows of all elements of $L$. If $r$ is row $i$ of $A \in L$, then $E_{1i} A \in L$ has first row $r$ and other rows $0$. So $E_{1i}A + E_{1j}A'$ has first row $r + r'$, and $(d E_{11})E_{1i}A$ has first row $dr$. Thus $W$ is a left subspace, and $L \subseteq L_W$ by the choice of $W$. Conversely, let $A \in L_W$ with rows $a_1, \dots, a_n$. Each $a_i$ is row $j_i$ of some $A_i \in L$, so $E_{i j_i} A_i \in L$ has row $i$ equal to $a_i$ and the other rows $0$. Their sum is $A$, so $A \in L$. Hence $L = L_W$. The subspace $W$ is the set of rows of $L_W$, so $W \mapsto L_W$ is injective.
 :::
 
 So the left ideals of $M_n(D)$ form the same lattice as the subspaces of $D^n$. For $D = \mathbb{F}_2$ and $n = 2$ there are five subspaces, which gives the five left ideals above.

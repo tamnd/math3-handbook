@@ -38,6 +38,16 @@ Wedderburn's theorem answers a question of Chapter 9. A simple left Artinian rin
 The Artinian condition cannot be dropped, and neither can simplicity. The Weyl algebra is simple and not Artinian. The ring $\mathbb{Z}/4$ is Artinian and not simple, and it is not a product of matrix rings over division rings, since its element $2$ is nilpotent and nonzero. Note that the theorem uses the left Artinian condition, not the condition on two-sided ideals: a simple ring has only two two-sided ideals, so that condition holds for each simple ring.
 :::
 
+## Quaternions over other rings
+
+Wedderburn's theorem also tells a matrix ring from a division ring by counting. Let $R$ be a simple ring that contains a field $k$ inside its center, with $\dim_k R = 4$. Its left ideals are subspaces, so $R$ is left Artinian, and $4 = n^2 \dim_k D$ by @thm:artw-wedderburn, so $R$ is a division ring ($n = 1$), or $R \cong M_2(k)$. A nonzero zero divisor rules out the first case.
+
+Let $\mathbb{H}_{\mathbb{Z}} = \{ a + bi + cj + dk : a, b, c, d \in \mathbb{Z} \}$, a subring of $\mathbb{H}$, and let $\mathbb{H}_m = \mathbb{H}_{\mathbb{Z}} / m \mathbb{H}_{\mathbb{Z}}$. For an odd prime $p$ the ring $\mathbb{H}_p$ is simple. Let $J \neq 0$ be an ideal and $x = a + bi + cj + dk \in J$, $x \neq 0$. Conjugation by $i$ fixes $1$ and $i$ and changes the signs of $j$ and $k$. So $x + ixi^{-1} = 2(a + bi)$ lies in $J$, and conjugation by $j$ then gives $4a, 4bi \in J$. In the same way $4cj, 4dk \in J$. One coefficient is nonzero, and $4$, $i$, $j$, $k$ are units, so $J$ contains a unit.
+
+For $p = 3$ the ring $\mathbb{H}_3$ is simple of dimension $4$ over $\mathbb{F}_3$, and $\mathbb{F}_3$ lies in its center. It has a zero divisor:
+$$ (1 + i + j)(1 - i - j) = 1 - (i + j)^2 = 1 - (i^2 + ij + ji + j^2) = 1 + 2 = 3 = 0 . $$
+So $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$. The same holds for each odd prime $p$, since a finite division ring is commutative (@exr:rng-wedderburn) and $ij \neq ji$ in $\mathbb{H}_p$. Over $\mathbb{Q}$ the rational quaternions are a division ring, since $(a + bi + cj + dk)(a - bi - cj - dk) = a^2 + b^2 + c^2 + d^2$.
+
 ## Rieffel's proof
 
 Rieffel gave in 1965 a proof on one page that does not use semisimple modules [@rieffel1965]. Let $L$ be a nonzero left ideal of a ring $R$, and let $E = \operatorname{End}_R(L)$. Then $L$ is a left $E$-module by $f \cdot x = f(x)$. Each $r \in R$ gives the map $\lambda(r) : L \to L$, $x \mapsto rx$. It commutes with each $f \in E$, so $\lambda(r) \in \operatorname{End}_E(L)$, and $\lambda : R \to \operatorname{End}_E(L)$ is a ring homomorphism.

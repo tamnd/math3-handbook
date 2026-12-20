@@ -30,7 +30,11 @@ The proof shows how to read the product. The number $r$ of factors is the number
 
 For example, $\mathbb{Q} \times M_2(\mathbb{Q})$ has two simple modules, $\mathbb{Q}$ and $\mathbb{Q}^2$. The ring $\mathbb{Q}(i) \times \mathbb{Q}(i)$ has two simple modules too. They are both $\mathbb{Q}(i)$ as abelian groups, and they are not isomorphic as modules, since $(1, 0)$ acts as $1$ on one and as $0$ on the other.
 
-A semisimple ring is left Artinian and right Artinian, since each factor $M_{n_i}(D_i)$ is. A simple ring is semisimple exactly when it is left Artinian: one direction is @lem:artw-minimal-semisimple, and the other is the Artinian property just shown. Then $r = 1$ and @thm:artw-artin-wedderburn is @thm:artw-wedderburn.
+Finite rings show how much the theorem fixes. Let $R$ be a finite semisimple ring. Each $D_i$ is a finite division ring, so it is a field $\mathbb{F}_{q_i}$ by Wedderburn's theorem of 1905 (@exr:rng-wedderburn). Then $R \cong \prod M_{n_i}(\mathbb{F}_{q_i})$ and $|R| = \prod q_i^{n_i^2}$. For $|R| = 16$ write $q_i = 2^{f_i}$, so that $\sum f_i n_i^2 = 4$. A factor with $n_i = 2$ needs $f_i = 1$ and uses up the sum. So there are exactly six semisimple rings with $16$ elements:
+$$ M_2(\mathbb{F}_2) , \quad \mathbb{F}_{16} , \quad \mathbb{F}_8 \times \mathbb{F}_2 , \quad \mathbb{F}_4 \times \mathbb{F}_4 , \quad \mathbb{F}_4 \times \mathbb{F}_2^2 , \quad \mathbb{F}_2^4 . $$
+Only the first is not commutative. Rings such as $\mathbb{Z}/16$ or $\mathbb{F}_2[C_4]$ also have $16$ elements, and they are not on the list, since they have nonzero nilpotent elements ($4$ and $1 + x$).
+
+A semisimple ring is left Artinian and right Artinian, since each factor $M_{n_i}(D_i)$ is. A simple ring is semisimple exactly when it is left Artinian: one direction is @lem:artw-minimal-semisimple, and the other is the first sentence of this paragraph. Then $r = 1$ and @thm:artw-artin-wedderburn is @thm:artw-wedderburn.
 
 ## Semisimple algebras
 
