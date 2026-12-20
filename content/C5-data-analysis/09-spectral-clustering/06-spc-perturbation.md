@@ -27,7 +27,7 @@ Now apply @thm:ept-davis-kahan with $A = L_0$, $A + E = L$, $\hat X = \hat U$ an
 
 The gap $\delta$ compares two things. $\lambda_{k + 1}(L_0)$ measures how well each group holds together, by @sec:spc-cheeger. $\lambda_k(L) \le \lVert E \rVert$ measures how strongly the groups are joined. By Weyl again, $\delta \ge \lambda_{k + 1}(L_0) - \lVert E \rVert$. So the bound is useful when the between weights are small compared with the connectivity inside the groups.
 
-A small angle means that $\hat U$ is close to $Z Q$ for some orthogonal $Q$, in the Frobenius norm (@exr:spc-perturbation-rows). The rows of $Z Q$ are the ideal rows $q_j / \sqrt{\lvert A_j \rvert}$ of @thm:spc-ideal, so few rows of $\hat U$ can lie far from their ideal row. k-means on the rows then finds the groups, up to a few points. Ng, Jordan and Weiss prove a bound of this kind for $L_{\mathrm{sym}}$ and their scaled rows [@ngjordanweiss2002]. For $L_{\mathrm{sym}}$ the argument is less clean, since the between edges also change the degrees in $D^{-1/2}$.
+A small angle means that $\hat U$ is close to $Z Q$ for some orthogonal $Q$, in the Frobenius norm (@exr:spc-perturbation-rows). The rows of $Z Q$ are the ideal rows $q_j / \sqrt{\lvert A_j \rvert}$ of @thm:spc-ideal, so few rows of $\hat U$ can lie far from their ideal row. Then k-means on the rows finds the groups, up to a few points. Ng, Jordan and Weiss prove a bound of this kind for $L_{\mathrm{sym}}$ and their scaled rows [@ngjordanweiss2002]. For $L_{\mathrm{sym}}$ the argument is less clean, since the between edges also change the degrees in $D^{-1/2}$.
 
 ## A path from the ideal case
 
