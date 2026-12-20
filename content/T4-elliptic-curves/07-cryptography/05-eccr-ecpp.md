@@ -29,7 +29,7 @@ Goldwasser and Kilian turned the theorem into an algorithm [@goldwasser1999]. St
 3. Find a point $P$ with $kP \neq O$; then $q(kP) = O$. If a computation fails, $N$ is composite.
 4. Prove $q$ prime in the same way.
 
-How many curves does step 2 need? The orders spread over the interval of @thm:ecff-hasse. Let $k$ be the part of the order made of primes below a small bound, so that $q$ is near $N/k$. By the [[prime-number-theorem|prime number theorem]], a number of that size is prime with chance about $1/\ln N$, and more once its small factors are gone. So the search tries on the order of $\ln N$ curves, each with its own count of points.
+How many curves does step 2 need? The orders spread over the interval of @thm:ecff-hasse. Let $k$ be the part of the order made of primes below a small bound, so that $q$ is near $N/k$. By the [[prime-number-theorem|prime number theorem]], a random number of that size is prime with chance about $1/\ln N$, and more once its small factors are gone. So the search tries on the order of $\ln N$ curves, each with its own count of points.
 
 Each step roughly divides the number by $k$, so the chain has about $\log N$ links. It ends at a prime small enough for trial division. The list of the links, with the curves and the points, is an **elliptic curve primality proving** certificate. Anyone can check it with a few multiples per link, much faster than it was found.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.3pt" height="205.27pt" viewBox="0 0 328.3 205.27">
 <!-- figure t4-eccr-key-sizes from figs/T4/t4-eccr-key-sizes.py, function key_sizes; fig:eccr-key-sizes -->
-<metadata id="m3-figure">{"name": "t4-eccr-key-sizes", "source": "figs/T4/t4-eccr-key-sizes.py", "function": "key_sizes", "labels": ["fig:eccr-key-sizes"], "sha256": "2959e54e86f287f015498f3052940ccc994bea10282c933b078a4b224bbb946c", "alt": "A chart with the security level in bits across, 80, 112, 128, 192 and 256, and the key size in bits up, on a logarithmic scale from 128 to 16384. The upper broken line, RSA modulus, rises through 1024, 2048, 3072, 7680 and 15360. The lower broken line, curve group, rises through 160, 224, 256, 384 and 512."}</metadata>
+<metadata id="m3-figure">{"name": "t4-eccr-key-sizes", "source": "figs/T4/t4-eccr-key-sizes.py", "function": "key_sizes", "labels": ["fig:eccr-key-sizes"], "sha256": "a47f65f71013e7c8140957edf58274a8fe29c6bb308f01e642c0ea70863ac0a1", "alt": "A chart with the security level in bits across, 80, 112, 128, 192 and 256, and the key size in bits up, on a logarithmic scale from 128 to 16384. The upper broken line, RSA modulus, rises through 1024, 2048, 3072, 7680 and 15360. The lower broken line, curve group, rises through 160, 224, 256, 384 and 512."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -282,9 +282,9 @@
 <use xlink:href="#glyph-1-0" x="320.802" y="26.565"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="68.901" y="173.142"/>
-<use xlink:href="#glyph-0-6" x="72.594" y="173.142"/>
-<use xlink:href="#glyph-0-1" x="76.287" y="173.142"/>
+<use xlink:href="#glyph-0-2" x="50.718" y="167.459"/>
+<use xlink:href="#glyph-0-6" x="54.411" y="167.459"/>
+<use xlink:href="#glyph-0-1" x="58.104" y="167.459"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="105.875" y="162.74"/>

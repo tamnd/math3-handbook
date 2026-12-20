@@ -62,7 +62,7 @@ For the multiplicative group of a finite field, the index calculus combines smoo
 RSA (@prop:pc-rsa-correct) is broken by factoring $n$, and the number field sieve factors in subexponential time. So an RSA modulus must be much longer than a curve for the same work. @fig:eccr-key-sizes compares the sizes of the NIST table.
 
 ::: figure fig:eccr-key-sizes {fig=t4-eccr-key-sizes width=0.9}
-Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. For security levels of 80, 112, 128, 192 and 256 bits, an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits, and a curve group needs 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.
+Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. The security levels are 80, 112, 128, 192 and 256 bits. For them an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits. A curve group needs 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.
 :::
 
 ## Choosing a curve
@@ -78,6 +78,6 @@ The curve of @ex:eccr-f101 fails the first test. Its order $105 = 3 \cdot 5 \cdo
 
 ::: check chk:eccr-attacks
 1. A curve group has prime order $n \approx 2^{160}$. About how many group operations and how many stored points does baby steps and giant steps need?
-2. Pohlig-Hellman on a group of order $2^{10} \cdot q$, with $q$ prime: how many logarithms in a group of order 2 does it solve, and how many in a group of order $q$?
+2. Run Pohlig-Hellman on a group of order $2^{10} \cdot q$, with $q$ prime. How many logarithms in a group of order 2 does it solve, and how many in a group of order $q$?
 3. Why does a check like $47G = Q$ end @ex:eccr-rho?
 :::

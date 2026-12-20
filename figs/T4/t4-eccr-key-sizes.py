@@ -53,5 +53,5 @@ def key_sizes(c):
         c.polyline(pts, color=col, width=0.9)
         for p, b in zip(pts, data):
             c.point(p, color=col, r=1.8)
-            c.label(p, str(b), pos=where, size="footnotesize", color=col)
+            c.label(p, str(b), pos="left" if b == 160 else where, size="footnotesize", color=col)
         c.text((pts[-1][0] + 0.25, pts[-1][1]), name, pos="right", size="footnotesize", color=col)
