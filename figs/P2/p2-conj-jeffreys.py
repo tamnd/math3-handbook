@@ -27,5 +27,5 @@ def jeffreys(a):
            zero="", over=0.05)
     a.segment((0, 1), (1, 1), color="muted", width=style.VECTOR, dash="dashed")
     a.curve(graph(lambda p: beta_pdf(p, 0.5, 0.5), X0, 1 - X0, 400), color="accent", width=style.CURVE)
-    a.label((0.5, 2 / math.pi), r"\operatorname{Beta}(\tfrac12, \tfrac12)", pos="below", color="accent")
+    a.label((0.3, 2 / math.pi), r"\operatorname{Beta}(\tfrac12, \tfrac12)", pos="below", color="accent")
     a.text((0.5, 1.0), "uniform", pos="above")

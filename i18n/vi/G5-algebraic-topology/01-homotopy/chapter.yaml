@@ -1,0 +1,9 @@
+title: Đồng luân và tương đương đồng luân
+budget: 32
+concepts: [homotopy-rel, homotopy-class-of-maps, nullhomotopic-map, homotopy-equivalence, homotopy-type, contractible-space, topological-retraction, deformation-retraction, mapping-cylinder, cone-on-space, suspension-of-space, homotopy-extension-property, finite-topological-space, beat-point, minimal-finite-space]
+figures: [g5-htpy-opening, g5-htpy-straight-line, g5-htpy-punctured-plane, g5-htpy-mobius, g5-htpy-letters, g5-htpy-punctured-torus, g5-htpy-comb, g5-htpy-mapping-cylinder, g5-htpy-cone-suspension, g5-htpy-finite]
+sources: [poincare1895, brouwer1911, hurewicz1935, stong1966, mccord1966, barmak2011, hatcher2002, munkres2000, mathlib2026]
+source: content/G5-algebraic-topology/01-homotopy/chapter.yaml
+source_hash: "75fc4b4d"
+translator: agent
+reviewed_by: ""

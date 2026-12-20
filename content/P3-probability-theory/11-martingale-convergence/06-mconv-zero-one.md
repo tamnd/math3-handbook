@@ -25,9 +25,15 @@ Let $(\mathcal{F}_n)$ be a filtration and $A \in \mathcal{F}_\infty$. Then $\mat
 Apply @thm:mconv-levy-upward to $X = 1_A$, with $\mathbb{E}[1_A \mid \mathcal{F}_\infty] = 1_A$.
 :::
 
-This is **Lévy's 0-1 law**. It holds for each event that the whole history decides, with no independence. With independence it gives Kolmogorov's law.
+This is **Lévy's 0-1 law**. It holds for each event that the whole history decides, with no independence. With independence it gives a second proof of Kolmogorov's 0-1 law (@thm:indep-kolmogorov-01).
 
-A second proof of Kolmogorov's 0-1 law (@thm:indep-kolmogorov-01) runs as follows. Let $X_1, X_2, \ldots$ be independent, $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$, and let $A$ be a tail event. Then $A \in \sigma(X_{n+1}, X_{n+2}, \ldots)$, which is independent of $\mathcal{F}_n$ by the grouping lemma (@thm:indep-grouping). So $\mathbb{P}(A \mid \mathcal{F}_n) = \mathbb{P}(A)$ by @prop:cexp-independent. Also $A \in \mathcal{F}_\infty$, so by @prop:mconv-levy-01 the constant $\mathbb{P}(A)$ tends to $1_A$ almost surely. So $1_A$ is almost surely a constant, and $\mathbb{P}(A)$ is $0$ or $1$.
+::: proposition prop:mconv-kolmogorov-01 (Kolmogorov's 0-1 law by martingales)
+Let $X_1, X_2, \ldots$ be independent and let $A$ be a tail event. Then $\mathbb{P}(A)$ is $0$ or $1$.
+:::
+
+::: proof
+Let $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$. Then $A \in \sigma(X_{n+1}, X_{n+2}, \ldots)$, which is independent of $\mathcal{F}_n$ by the grouping lemma (@thm:indep-grouping). So $\mathbb{P}(A \mid \mathcal{F}_n) = \mathbb{P}(A)$ by @prop:cexp-independent. Also $A \in \mathcal{F}_\infty$, so by @prop:mconv-levy-01 the constant $\mathbb{P}(A)$ tends to $1_A$ almost surely. So $1_A$ is almost surely a constant, and $\mathbb{P}(A)$ is $0$ or $1$.
+:::
 
 The two laws differ in what they say about the path of guesses. In the urn, the guess $\mathbb{P}(A \mid \mathcal{F}_n)$ moves with the draws and settles at $0$ or $1$ in the end. For a tail event of an independent sequence, the guess never moves, so it must start at $0$ or $1$.
 

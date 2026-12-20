@@ -48,7 +48,11 @@ func BetaBinomial(r, b, n, k int) float64 {
 ```
 :::
 
-The Go test checks that @eq:mconv-beta-binomial sums to $1$ and is uniform for $r = b = 1$. The function `PolyaLimits` runs $10^5$ urns for $1000$ draws. With seed $2$ and $r = b = 1$, the Kolmogorov distance between the law of $M_{1000}$ and the uniform law is $0.00292$. With seed $3$, $r = 1$ and $b = 2$, the distance to the law with the density $2(1 - x)$ is $0.00261$.
+The Go test checks that @eq:mconv-beta-binomial sums to $1$ and is uniform for $r = b = 1$. The function `PolyaLimits` runs $10^5$ urns for $1000$ draws. With seed $2$ and $r = b = 1$, the Kolmogorov distance between the law of $M_{1000}$ and the uniform law is $0.00292$. With seed $3$, $r = 1$ and $b = 2$, the distance to the law with the density $2(1 - x)$ is $0.00261$. @fig:mconv-polya-limit shows the law for $r = 1$, $b = 2$ on a smaller run, and the law for $r = 2$, $b = 3$.
+
+::: figure fig:mconv-polya-limit {fig=p3-mconv-polya-limit width=1.0 panels=2}
+The fraction $M_{1000}$ of red balls in $10\,000$ urns from numpy seed $2$, as a histogram with the beta density $\beta_{r,b}$. (a) From $r = 1$ and $b = 2$, against $2(1 - x)$; the Kolmogorov distance is $0.0067$. (b) From $r = 2$ and $b = 3$, against $12 x (1 - x)^2$; the distance is $0.0080$.
+:::
 
 ## The question
 

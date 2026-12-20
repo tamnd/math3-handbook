@@ -58,7 +58,7 @@ Let $k$ be a field with $\operatorname{char} k = p > 0$, and let $A$ be the ring
 :::
 
 ::: exercise exr:artw-central-idempotents {level=3}
-Let $R \cong R_1 \times \dots \times R_r$ with each $R_i$ simple. Show that each two-sided ideal of $R$ is a product $\prod_{i \in S} R_i$ for a subset $S$, so $R$ has exactly $2^r$ two-sided ideals. Show that $e_1, \dots, e_r$ are the only central idempotents $e \neq 0$ that are not a sum of two orthogonal central idempotents other than $0$.
+Let $R \cong R_1 \times \dots \times R_r$ with each $R_i$ simple. Show that each two-sided ideal of $R$ is a product $\prod_{i \in S} R_i$ for a subset $S$, so $R$ has exactly $2^r$ two-sided ideals. Let $e_i$ be the identity of $R_i$, as an element of $R$. Show that $e_1, \dots, e_r$ are the only central idempotents $e \neq 0$ that are not a sum of two orthogonal central idempotents other than $0$.
 :::
 
 ::: exercise exr:artw-dim8 {level=3}
@@ -67,7 +67,7 @@ Let $R \cong R_1 \times \dots \times R_r$ with each $R_i$ simple. Show that each
 :::
 
 ::: exercise exr:artw-end-infinite {level=3}
-Let $V$ be a vector space of countable infinite dimension over a field $k$, and $R = \operatorname{End}_k(V)$. Show that the maps of finite rank form a two-sided ideal $I$ with $0 \neq I \neq R$. Let $v_1, v_2, \dots$ be a basis of $V$ and $W_m = \langle v_1, \dots, v_m \rangle$. Use the left ideals $\{f : f(W_m) = 0\}$ to show that $R$ is not left Artinian.
+Let $V$ be a vector space of countably infinite dimension over a field $k$, and $R = \operatorname{End}_k(V)$. Show that the maps of finite rank form a two-sided ideal $I$ with $0 \neq I \neq R$. Let $v_1, v_2, \dots$ be a basis of $V$ and $W_m = \langle v_1, \dots, v_m \rangle$. Use the left ideals $\{f : f(W_m) = 0\}$ to show that $R$ is not left Artinian.
 :::
 
 ::: exercise exr:artw-wedderburn1908 {level=4 source=wedderburn1908}

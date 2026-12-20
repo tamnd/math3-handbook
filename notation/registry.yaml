@@ -189,6 +189,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: G5
+        meaning: the unit interval [0, 1]
       - scope: N2/10-multiple-integrals
         meaning: the moment of inertia of a body about an axis
       - scope: D11/10-combinatorial-geometry
@@ -4944,6 +4946,9 @@ symbols:
     meaning: the Lie bracket of the vector fields X and Y
     concept: lie-bracket-vector-fields
     volume: G4
+    local:
+      - scope: G5
+        meaning: the set of homotopy classes of maps from X to Y
   # G4 Manifolds, Chapter 7
   - latex: '\mathfrak{X}^*(M)'
     meaning: the vector space of the smooth covector fields on a manifold M
@@ -5043,6 +5048,11 @@ symbols:
   - latex: 'F^*'
     meaning: the map induced on cohomology by a smooth map F
     concept: induced-map-cohomology
+    volume: G4
+  # G4 Manifolds, Chapter 11
+  - latex: '\mathcal{D}'
+    meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
+    concept: distribution-on-manifold
     volume: G4
   # F5 Computability, Chapter 3
   - latex: '\operatorname{zero}'
@@ -5239,6 +5249,9 @@ symbols:
     meaning: Turing's fixed point combinator A A, with A = λx f. f (x x f)
     concept: fixed-point-combinator
     volume: F5
+    local:
+      - scope: G5/01-homotopy
+        meaning: the theta graph
   - latex: '\mathsf{S}'
     meaning: the combinator λx y z. x z (y z)
     concept: combinator
@@ -5464,3 +5477,32 @@ symbols:
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
     concept: selmer-group
     volume: T4
+  # G5 Algebraic Topology, Chapter 1
+  - latex: 'C X'
+    meaning: the cone on X
+    concept: cone-on-space
+    volume: G5
+  - latex: 'S X'
+    meaning: the suspension of X
+    concept: suspension-of-space
+    volume: G5
+  - latex: 'M_f'
+    meaning: the mapping cylinder of a map f
+    concept: mapping-cylinder
+    volume: G5
+  - latex: 'U_x'
+    meaning: the smallest open set that contains a point x of a finite space
+    concept: finite-topological-space
+    volume: G5
+  - latex: '\hat{U}_x'
+    meaning: the points below x in a finite space
+    concept: beat-point
+    volume: G5
+  - latex: '\hat{F}_x'
+    meaning: the points above x in a finite space
+    concept: beat-point
+    volume: G5
+  - latex: '\mathcal{X}(K)'
+    meaning: the face space of a simplicial complex K
+    concept: finite-topological-space
+    volume: G5

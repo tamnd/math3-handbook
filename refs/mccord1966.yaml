@@ -1,0 +1,12 @@
+key: mccord1966
+type: article
+authors: [Michael C. McCord]
+title: Singular homology groups and homotopy groups of finite topological spaces
+journal: Duke Mathematical Journal
+volume: 33
+number: 3
+year: 1966
+pages: 465-474
+doi: 10.1215/S0012-7094-66-03352-7
+open: false
+note: Proves that for each finite simplicial complex there is a finite space, the space of its faces, with a weak homotopy equivalence from the complex to it, and the converse. So finite spaces have the singular homology of all finite polyhedra.

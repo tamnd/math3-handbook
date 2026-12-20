@@ -1,12 +1,16 @@
 ---
 title: Martingale ngược và luật mạnh
 source: content/P3-probability-theory/11-martingale-convergence/07-mconv-backward.md
-source_hash: "acea8c88"
+source_hash: "a86a6a3b"
 translator: agent
 reviewed_by: ""
 ---
 
-Tung một đồng xu cân đối ba lần, với $X_k = 1$ khi ra mặt ngửa, và giả sử bạn chỉ biết $S_3 = 2$. Mỗi dãy trong ba dãy $110$, $101$ và $011$ có xác suất $\frac18$, và $X_1 = 1$ trong hai dãy. Vậy $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$. Cùng tính đối xứng đó cho $\mathbb{E}[X_1 \mid S_n] = S_n / n$ với mỗi $n$. Khi $n$ tăng, điều kiện $S_n$ quên đi nhiều hơn về $X_1$, và dự đoán $S_n / n$ phải dần tới kỳ vọng. Ở đây các σ-đại số giảm, và martingale chạy ngược thời gian.
+Tung một đồng xu cân đối ba lần, với $X_k = 1$ khi ra mặt ngửa, và giả sử bạn chỉ biết $S_3 = 2$. Mỗi dãy trong ba dãy $110$, $101$ và $011$ có xác suất $\frac18$, và $X_1 = 1$ trong hai dãy. Vậy $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$. Cùng tính đối xứng đó cho $\mathbb{E}[X_1 \mid S_n] = S_n / n$ với mỗi $n$. Khi $n$ tăng, điều kiện $S_n$ quên đi nhiều hơn về $X_1$, và dự đoán $S_n / n$ phải dần tới kỳ vọng. Ở đây các σ-đại số giảm, và martingale chạy ngược thời gian. @fig:mconv-backward vẽ điều này cho bốn đồng xu, và cho các lần chạy dài.
+
+::: figure fig:mconv-backward {fig=p3-mconv-backward width=1.0 panels=2}
+Bộ lọc ngược $\mathcal{G}_n = \sigma(S_n, X_{n+1}, X_{n+2}, \ldots)$ của các đồng xu cân đối. (a) $16$ kết quả của bốn đồng xu. Trong cột $n$, hai kết quả nằm chung một ô khi chúng có cùng $S_n$ và cùng các đồng xu về sau, và mỗi ô ghi $\mathbb{E}[X_1 \mid \mathcal{G}_n] = S_n / n$. Các ô lớn dần theo $n$. (b) $S_n / n$ cho năm lần chạy từ hạt giống numpy $12$, với $n \le 10^4$, cùng với kỳ vọng $\frac12$ vẽ nét đứt.
+:::
 
 ::: definition def:mconv-backward (Martingale ngược)
 Cho $\mathcal{G}_0 \supseteq \mathcal{G}_1 \supseteq \mathcal{G}_2 \supseteq \cdots$ là các σ-đại số, và cho $\mathcal{G}_\infty = \bigcap_n \mathcal{G}_n$. Một dãy $(X_n)_{n \ge 0}$ các biến khả tích là một **martingale ngược** nếu mỗi $X_n$ là $\mathcal{G}_n$-đo được và
@@ -45,7 +49,13 @@ Theo @thm:mconv-backward, $S_n / n \to L$ hầu chắc chắn và trong $L^1$. V
 
 Mỗi biến cố của $\mathcal{G}_\infty$ đều khả hoán (@def:indep-exchangeable), vì một hoán vị của $X_1, \ldots, X_n$ không làm thay đổi $S_n$ hay các biến sau đó. Vậy luật Hewitt-Savage (@thm:indep-hewitt-savage) cũng chỉ ra rằng $\mathcal{G}_\infty$ là tầm thường, và cho $L = \mu$ theo một cách thứ hai.
 
-Cùng phương pháp đó chứng minh một định lý của de Finetti [@definetti1937]. Bình Pólya không phải là một dãy độc lập cùng phân phối, nhưng các lần rút của nó hoán đổi được: theo @eq:mconv-mixture, khi $M_\infty = \theta$, chúng là các đồng xu độc lập với xác suất ra bi đỏ là $\theta$. Định lý de Finetti nói rằng mỗi dãy vô hạn hoán đổi được gồm các số $0$ và $1$ đều có dạng này, với một biến ngẫu nhiên $\Theta$ nào đó nhận giá trị trong $[0, 1]$. Chứng minh áp dụng @thm:mconv-backward cho các σ-đại số khả hoán, và $\Theta = \lim_n S_n / n$. Đồng xu có độ lệch ngẫu nhiên của Chương 9 (@prop:cexp-random-bias) là trường hợp $\Theta$ có phân phối đều, và nó có cùng phân phối với bình Pólya bắt đầu từ một bi đỏ và một bi xanh.
+Cùng phương pháp đó chứng minh một định lý của de Finetti [@definetti1937]. Bình Pólya không phải là một dãy độc lập cùng phân phối, nhưng các lần rút của nó hoán đổi được: theo @eq:mconv-mixture, khi $M_\infty = \theta$, chúng là các đồng xu độc lập với xác suất ra bi đỏ là $\theta$. Định lý de Finetti nói rằng mỗi dãy vô hạn hoán đổi được gồm các số $0$ và $1$ đều có dạng này.
+
+::: proposition prop:mconv-de-finetti (Định lý de Finetti)
+Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên nhận giá trị trong $\{0, 1\}$ có phân phối đồng thời không thay đổi qua các hoán vị hữu hạn của các số hạng. Khi đó có một biến ngẫu nhiên $\Theta$ nhận giá trị trong $[0, 1]$ sao cho, khi $\Theta = \theta$, các $X_k$ độc lập với $\mathbb{P}(X_k = 1) = \theta$.
+:::
+
+Ta chỉ phác thảo chứng minh. Gọi $\mathcal{E}_n$ là σ-đại số gồm các biến cố không thay đổi qua các hoán vị của $X_1, \ldots, X_n$. Các $\mathcal{E}_n$ giảm, và tính đối xứng cho $\mathbb{E}[X_1 \mid \mathcal{E}_n] = S_n / n$. Chứng minh áp dụng @thm:mconv-backward cho chúng, và $\Theta = \lim_n S_n / n$. Đồng xu có độ lệch ngẫu nhiên của Chương 9 (@prop:cexp-random-bias) là trường hợp $\Theta$ có phân phối đều, và nó có cùng phân phối với bình Pólya bắt đầu từ một bi đỏ và một bi xanh.
 
 ::: check chk:mconv-backward
 1. Kiểm tra $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$ cho ba đồng xu cân đối bằng cách liệt kê các kết quả.

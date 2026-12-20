@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="389.81pt" height="136.99pt" viewBox="0 0 389.81 136.99">
 <!-- figure p2-pest-expfam from figs/P2/p2-pest-expfam.py, function expfam; fig:pest-expfam -->
-<metadata id="m3-figure">{"name": "p2-pest-expfam", "source": "figs/P2/p2-pest-expfam.py", "function": "expfam", "labels": ["fig:pest-expfam"], "sha256": "a763723fbf161b3c051f9e96645f95d83bd130c758ab9360796651291bd24f2e", "alt": "An increasing convex curve, the exponential function A of eta, for eta from minus 2 to 1.6. At eta equal to log 2 the curve has height 2, and a straight tangent line there has the slope 2. A label says that the slope is the mean of the Poisson law with lambda equal to 2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-pest-expfam", "source": "figs/P2/p2-pest-expfam.py", "function": "expfam", "labels": ["fig:pest-expfam"], "sha256": "3031cad95de7e190add0214cfa026d709c6885256ec8fff1020d48a28e10c7b1", "alt": "An increasing convex curve, the exponential function A of eta, for eta from minus 2 to 1.6. At eta equal to log 2 the curve has height 2, and a straight tangent line there has the slope 2. A label says that the slope is the mean of the Poisson law with lambda equal to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,50 +145,50 @@
 <use xlink:href="#glyph-1-1" x="257.146" y="133.452"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="304.898" y="55.325"/>
-<use xlink:href="#glyph-3-1" x="308.648" y="55.325"/>
+<use xlink:href="#glyph-3-0" x="304.898" y="59.999"/>
+<use xlink:href="#glyph-3-1" x="308.648" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="313.507" y="55.325"/>
-<use xlink:href="#glyph-3-3" x="316.225" y="55.325"/>
+<use xlink:href="#glyph-3-2" x="313.507" y="59.999"/>
+<use xlink:href="#glyph-3-3" x="316.225" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="321.481" y="55.325"/>
-<use xlink:href="#glyph-3-5" x="324.966" y="55.325"/>
+<use xlink:href="#glyph-3-4" x="321.481" y="59.999"/>
+<use xlink:href="#glyph-3-5" x="324.966" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="328.528" y="55.325"/>
+<use xlink:href="#glyph-3-6" x="328.528" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="333.254" y="55.325"/>
+<use xlink:href="#glyph-4-0" x="333.254" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-5-0" x="338.154" y="52.71"/>
+<use xlink:href="#glyph-5-0" x="338.154" y="57.385"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="340.554" y="55.325"/>
+<use xlink:href="#glyph-4-1" x="340.554" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="343.036" y="55.325"/>
-<use xlink:href="#glyph-3-8" x="344.876" y="55.325"/>
+<use xlink:href="#glyph-3-7" x="343.036" y="59.999"/>
+<use xlink:href="#glyph-3-8" x="344.876" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="349.816" y="55.325"/>
-<use xlink:href="#glyph-4-3" x="353.057" y="55.325"/>
+<use xlink:href="#glyph-4-2" x="349.816" y="59.999"/>
+<use xlink:href="#glyph-4-3" x="353.057" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-4" x="357.469" y="55.325"/>
+<use xlink:href="#glyph-4-4" x="357.469" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="363.924" y="55.325"/>
+<use xlink:href="#glyph-4-2" x="363.924" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-4" x="369.103" y="55.325"/>
+<use xlink:href="#glyph-4-4" x="369.103" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-5" x="375.557" y="55.325"/>
+<use xlink:href="#glyph-4-5" x="375.557" y="59.999"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-6" x="380.771" y="55.325"/>
+<use xlink:href="#glyph-4-6" x="380.771" y="59.999"/>
 </g>
 </svg>

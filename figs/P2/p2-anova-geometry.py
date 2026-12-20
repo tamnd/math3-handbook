@@ -28,7 +28,7 @@ def geometry(c):
     c.polygon3(PATCH, k=0.88, edge="muted")
     c.label(PATCH[1], r"\text{treatment space}", pos="below left", color="muted", size="footnotesize")
     O = np.zeros(3)
-    c.arrow3(O, P, color="accent", label=r"\operatorname{SSB} = 85", pos="below right")
+    c.arrow3(O, P, color="accent", label=r"\operatorname{SSB} = 85", pos="below")
     c.arrow3(O, Y, color="ink", label=r"\operatorname{SST} = 133", pos="above left")
     c.segment3(P, Y, color="ink", width=style.VECTOR, dash="dashed")
     c.label((P + Y) / 2, r"\operatorname{SSW} = 48", pos="right", size="footnotesize")

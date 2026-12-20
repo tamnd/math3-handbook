@@ -36,6 +36,9 @@ ALT = ("Four density curves on x from 0 to 5. F(1, 10) rises steeply toward the 
        "horizontal axis mark the upper 5 percent points 4.965, 3.098, 2.978 and 1.649.")
 
 
+GAPS = {p: 2.2 for p in PAIRS} | {(3, 20): 8}   # F(3, 20) sits higher, clear of the F(1, 10) and F(10, 10) curves
+
+
 @figure("p2-sdist-f-densities", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def fdens(c):
     c.axes(0, 5.3, 0, 1.6, xlabel="x", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[0.5, 1.0, 1.5], origin=(0, 0),
@@ -43,6 +46,6 @@ def fdens(c):
     for (m, n), u, col in zip(PAIRS, UPPER, COLORS):
         c.function(pdf(m, n), 0.003, 5.2, n=600, ymax=1.6, color=col)
         c.point((u, 0), color=col, r=2.0)
-    for (m, n), col, x, pos in zip(PAIRS, COLORS, (0.1, 0.3, 1.9, 1.25),
+    for (m, n), col, x, pos in zip(PAIRS, COLORS, (0.1, 0.4, 1.9, 1.25),
                                     ("right", "above", "above right", "right")):
-        c.label((x, pdf(m, n)(x)), rf"F({m}, {n})", pos=pos, color=col, size="footnotesize")
+        c.label((x, pdf(m, n)(x)), rf"F({m}, {n})", pos=pos, color=col, size="footnotesize", gap=GAPS[(m, n)])

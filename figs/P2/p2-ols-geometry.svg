@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="160.91pt" viewBox="0 0 377.37 160.91">
 <!-- figure p2-ols-geometry from figs/P2/p2-ols-geometry.py, function geometry; fig:ols-geometry -->
-<metadata id="m3-figure">{"name": "p2-ols-geometry", "source": "figs/P2/p2-ols-geometry.py", "function": "geometry", "labels": ["fig:ols-geometry"], "sha256": "65cca523189cd1a4ff82961b1a8fa322fe856aef1c6a39a4d02a0a7fe9973d6d", "alt": "A tilted plane through the origin, labelled the column space of X, with two arrows in it for the columns. An arrow y leaves the plane. Its foot in the plane is the arrow y-hat, and the segment e from y-hat up to y meets the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "p2-ols-geometry", "source": "figs/P2/p2-ols-geometry.py", "function": "geometry", "labels": ["fig:ols-geometry"], "sha256": "3c7b3664a45d15749705c0d260d8481c1957b90bc7a3872daf89b8afecf07172", "alt": "A tilted plane through the origin, labelled the column space of X, with two arrows in it for the columns. An arrow y leaves the plane. Its foot in the plane is the arrow y-hat, and the segment e from y-hat up to y meets the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,12 +88,12 @@
 <path fill="none" stroke-width="0.797" stroke="#2c2c96" stroke-miterlimit="10" d="M 78.18 -61.63 L 280.12 -91.46 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.275)"/>
 <path fill="#2c2c96" stroke-width="0.794" stroke="#2c2c96" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.988, 0.146, 0.146, -0.988, 275.701, 93.307)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="354.345" y="87.485"/>
-<use xlink:href="#glyph-0-1" x="357.751" y="87.485"/>
-<use xlink:href="#glyph-0-2" x="361.761" y="87.485"/>
+<use xlink:href="#glyph-0-0" x="345.94" y="81.449"/>
+<use xlink:href="#glyph-0-1" x="349.345" y="81.449"/>
+<use xlink:href="#glyph-0-2" x="353.356" y="81.449"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="365.188" y="87.485"/>
+<use xlink:href="#glyph-1-0" x="356.783" y="81.449"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-0" x="165.837" y="97.664"/>
@@ -120,21 +120,21 @@
 <use xlink:href="#glyph-2-2" x="272.131" y="24.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="284.243" y="63.961"/>
+<use xlink:href="#glyph-4-0" x="284.243" y="47.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="290.345" y="63.961"/>
+<use xlink:href="#glyph-1-1" x="290.345" y="47.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="297.711" y="63.961"/>
+<use xlink:href="#glyph-4-1" x="297.711" y="47.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="303.919" y="63.961"/>
+<use xlink:href="#glyph-1-2" x="303.919" y="47.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="314.16" y="63.961"/>
+<use xlink:href="#glyph-1-3" x="314.16" y="47.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="310.844" y="63.961"/>
+<use xlink:href="#glyph-4-1" x="310.844" y="47.972"/>
 </g>
 </svg>

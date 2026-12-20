@@ -1,0 +1,11 @@
+key: stong1966
+type: article
+authors: [R. E. Stong]
+title: Finite topological spaces
+journal: Transactions of the American Mathematical Society
+volume: 123
+year: 1966
+pages: 325-340
+doi: 10.1090/S0002-9947-1966-0195042-2
+open: true
+note: Studies finite T0 spaces as partial orders, defines the core of a finite space by the removal of points that are now called beat points, and proves that two finite T0 spaces have the same homotopy type exactly when their cores are homeomorphic.

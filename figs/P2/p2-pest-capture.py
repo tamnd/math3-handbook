@@ -42,4 +42,4 @@ def capture(a, b):
            origin=(100, 0), over=0.01, zero="")
     b.curve([(N, LIK[N]) for N in NS], color="accent")
     b.segment((250, 0), (250, LIK[250]), color="ink", width=style.CTRL, dash="dashed")
-    b.label((250, LIK[250]), r"\hat N = nM/k = 250", pos="right", size="scriptsize")
+    b.label((250, LIK[250]), r"\hat N = nM/k = 250", pos="right", size="scriptsize", gap=6)

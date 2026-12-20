@@ -69,5 +69,5 @@ def densities(a, b):
     for k, col in zip(KS, COLORS):
         b.curve(TAILS[k], color=col)
         b.label(TAILS[k][-1], rf"t({k})", pos="right", color=col, size="footnotesize")
-    b.label(NORMAL[-1], r"\mathcal{N}(0, 1)", pos="above left", size="footnotesize")
+    b.label(NORMAL[45], r"\mathcal{N}(0, 1)", pos="right", size="footnotesize")
     b.caption = r"$\mathbb{P}(T > x)$, log scale"

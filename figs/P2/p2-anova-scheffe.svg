@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.84pt" height="168.54pt" viewBox="0 0 185.84 168.54">
 <!-- figure p2-anova-scheffe from figs/P2/p2-anova-scheffe.py, function scheffe; fig:anova-scheffe -->
-<metadata id="m3-figure">{"name": "p2-anova-scheffe", "source": "figs/P2/p2-anova-scheffe.py", "function": "scheffe", "labels": ["fig:anova-scheffe"], "sha256": "c8cb7170a7a478e9ff9334631ff6f0129f0f73b148fcc43270f51cfee1146c9e", "alt": "A circle of radius 2.45 about the origin of a plane. An arrow w from the origin ends inside the circle. Five lines through the origin stand for five contrasts, and the foot of the perpendicular from the tip of w to each line marks the projection. All feet lie inside the circle, and within the length of w."}</metadata>
+<metadata id="m3-figure">{"name": "p2-anova-scheffe", "source": "figs/P2/p2-anova-scheffe.py", "function": "scheffe", "labels": ["fig:anova-scheffe"], "sha256": "11aca5fece6997f444cd0c3f08f505c7e220cec3e50342140ef66c66ca676400", "alt": "A circle of radius 2.45 about the origin of a plane. An arrow w from the origin ends inside the circle. Five lines through the origin stand for five contrasts, and the foot of the perpendicular from the tip of w to each line marks the projection. All feet lie inside the circle, and within the length of w."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,7 +75,7 @@
 <path fill="#1f2328" d="M 110.29 96.7 C 110.29 95.98 109.71 95.4 108.99 95.4 C 108.28 95.4 107.7 95.98 107.7 96.7 C 107.7 97.41 108.28 97.98 108.99 97.98 C 109.71 97.98 110.29 97.41 110.29 96.7 Z M 110.29 96.7 "/>
 <path fill="#1f2328" d="M 136.52 50.33 C 136.52 49.62 135.94 49.04 135.23 49.04 C 134.52 49.04 133.94 49.62 133.94 50.33 C 133.94 51.04 134.52 51.62 135.23 51.62 C 135.94 51.62 136.52 51.04 136.52 50.33 Z M 136.52 50.33 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="138.754" y="47.404"/>
+<use xlink:href="#glyph-0-0" x="132.064" y="46.754"/>
 </g>
 <g fill="#2c2c96">
 <use xlink:href="#glyph-1-0" x="141.948" y="152.264"/>

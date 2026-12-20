@@ -28,8 +28,9 @@ assert sorted(ARROWS) == sorted([("II", "III"), ("II", "IV"), ("III", "IV")])
 ORDER = ["I", "II", "III", "IV"]
 assert all(ORDER.index(a) < ORDER.index(b) for a, b in ALL)   # no cycle: every arrow goes forward
 
-W, LINE, TOP = 5.0, 0.5, 0.62
-X = {"II": 0.0, "III": 5.65, "IV": 11.3}
+LINE, TOP = 0.5, 0.62
+W = {"II": 4.6, "III": 5.0, "IV": 5.6}   # Part IV is widest: its Vietnamese names are the longest
+X = {"II": 0.0, "III": 5.25, "IV": 10.9}
 Y0 = 1.55
 
 
@@ -37,8 +38,8 @@ def height(p):
     return TOP + LINE * len(PARTS[p][1]) + 0.2
 
 
-BOX = {p: (X[p], Y0, X[p] + W, Y0 + height(p)) for p in X}
-BOX["I"] = (0.0, 0.0, 16.3, 1.15)
+BOX = {p: (X[p], Y0, X[p] + W[p], Y0 + height(p)) for p in X}
+BOX["I"] = (0.0, 0.0, 16.5, 1.15)
 
 ALT = ("Four rounded boxes, one for each part of the book, with the numbers and short titles of its chapters. Part I, "
        "Samples, is a wide band along the bottom, under the other three parts. Above it, Part II, Estimation, is on "

@@ -45,5 +45,5 @@ def cochran(c):
         c.arrow3(O, LEN[i] * E[i], color=f"series{i + 1}", label=None if i == 1 else names[i], pos=poss[i])
         c.label(LEN[i] * E[i] * 0.5, dims[i], pos=["above", "above left", "right"][i], size="footnotesize",
                 color=f"series{i + 1}")
-    c.label(np.array([0.9, LEN[1], 0]), names[1], pos="below", color="series2")
+    c.label(np.array([0.9, LEN[1], 0]), names[1], pos="below left", color="series2")
     c.arrow3(O, Y, color="ink", width=style.CURVE, label=r"\mathbf{y}", pos="above")

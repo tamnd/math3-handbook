@@ -50,6 +50,6 @@ def moments(a, b):
     for be in GRID_B:   # beta fixed: the line v = m/beta
         pts = [fwd(0.7 + 3.6 * t / 60, be) for t in range(61)]
         b.curve([p for p in pts if p[0] <= 5.2 and p[1] <= 5.2], color="muted", width=style.VECTOR)
-    b.point((2, 2), r"(2, 2)", pos="right")
+    b.point((2, 2), r"(2, 2)", pos="above left")
     b.label((5.2, 0.4), r"m = \alpha/\beta,\ v = \alpha/\beta^2", pos="left", size="scriptsize")
-    b.label((5.2, 4.8), r"\alpha = m^2/v,\ \beta = m/v", pos="left", size="scriptsize")
+    b.label((0.3, 4.8), r"\alpha = m^2/v,\ \beta = m/v", pos="right", size="scriptsize")

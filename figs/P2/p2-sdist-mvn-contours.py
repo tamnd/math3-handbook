@@ -38,8 +38,8 @@ NAMES = [r"$\Sigma = I$", r"$\Sigma = \mathrm{diag}(2, 0.5)$", r"$\rho = 0.8$"]
 
 @figure("p2-sdist-mvn-contours", size=(FULL, 1.9), panels=3, aspect="equal", alt=ALT)
 def contours(*cs):
-    for c, s, name in zip(cs, SIGMAS, NAMES):
-        c.axes(-4.5, 4.5, -4.5, 4.5, xlabel="x_1", ylabel="x_2", xticks=[-2, 2], yticks=[-2, 2])
+    for c, s, name, xmax in zip(cs, SIGMAS, NAMES, (4.5, 5.3, 4.5)):   # panel (b) is wider: room for x_1 past the outer ellipse
+        c.axes(-4.5, xmax, -4.5, 4.5, xlabel="x_1", ylabel="x_2", xticks=[-2, 2], yticks=[-2, 2])
         es, axes = ellipses(s)
         for e, w in zip(es, (1.2, 0.8, 0.5)):
             c.curve(list(e), color="series1", width=w)

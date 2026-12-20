@@ -49,4 +49,4 @@ def kl(a):
     a.point((1 / XB100, average(XB100)(1 / XB100)), color="ink", r=1.4)
     a.label((1.75, -1.06), r"E_1 \ln f(X;\lambda)", pos="right", color="accent", size="scriptsize")
     a.label((2.75, average(XB10)(2.75)), r"n = 10", pos="above", size="scriptsize")
-    a.label((2.75, average(XB100)(2.75)), r"n = 100", pos="below", size="scriptsize")
+    a.label((2.75, average(XB100)(2.75)), r"n = 100", pos="below", size="scriptsize", gap=5)

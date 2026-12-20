@@ -63,7 +63,11 @@ The process $1 - H$ is predictable with values in $\{0, 1\}$, so $((1 - H) \cdot
 $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . \qquad \square $$
 :::
 
-This is the **upcrossing inequality**. The bound depends on the end point $X_n$ only. For the fair walk with $a = 0$ and $b = 2$, the bound at $n = 100$ is $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, from the value $7.9589$ of Chapter 10. The Go function `WalkUpcrossings` runs $200\,000$ walks with seed $4$ and finds the mean $1.9875$. Here the bound is an equality. The walk moves in steps of $1$, so it never overshoots $a$ or $b$, and at an even time an open trade ends at a point $\le 0$. For $[-2, 2]$ the mean is $0.7445$ against the bound $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$.
+This is the **upcrossing inequality**. The bound depends on the end point $X_n$ only. For the fair walk with $a = 0$ and $b = 2$, the bound at $n = 100$ is $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, from the value $7.9589$ of Chapter 10. The Go function `WalkUpcrossings` runs $200\,000$ walks with seed $4$ and finds the mean $1.9875$. Here the bound is an equality. The walk moves in steps of $1$, so it never overshoots $a$ or $b$, and at an even time an open trade ends at a point $\le 0$. For $[-2, 2]$ the mean is $0.7445$ against the bound $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$. @fig:mconv-strategy shows both sides of the proof on $10\,000$ walks: the gains of the strategy average $0$, and the mean count of upcrossings stays under the bound at each $n$.
+
+::: figure fig:mconv-strategy {fig=p3-mconv-strategy width=1.0 panels=2}
+The strategy of @fig:mconv-upcrossings on $10\,000$ fair walks of $200$ steps from numpy seed $11$, with $a = -2$ and $b = 2$. (a) The final gain $(H \cdot X)_{200}$, with its mean $0.02$ dashed. Each upcrossing adds $4$, and an open trade can lose much more. (b) The mean of $U_n[-2, 2]$ every $10$ steps (dots) and the bound $\frac14 \big(\mathbb{E}[(S_n + 2)^+] - 2\big)$ (curve). At $n = 200$ they are $1.1509$ and $1.1728$.
+:::
 
 ::: check chk:mconv-upcrossings
 1. Count the upcrossings of $[0, 1]$ by $0, 2, -1, 1, 1, 0, 3, 1$.

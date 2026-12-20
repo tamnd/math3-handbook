@@ -37,5 +37,5 @@ def helmert(c):
     c.segment3((0, 0, 0), tuple(X), color="ink", width=0.8, arrow=True)
     c.point(tuple(X), r"\mathbf{x}", pos="above")
     c.point(tuple(P), r"\overline{x}\mathbf{1}", pos="right", color="series1")
-    c.label(tuple(E), r"\mathbf{x} - \overline{x}\mathbf{1}", pos="left", color="series2", size="footnotesize")
+    c.label(tuple(E), r"\mathbf{x} - \overline{x}\mathbf{1}", pos="right", color="series2", size="footnotesize")
     c.label(tuple(5.2 * ONE), r"\mathbf{1}", pos="right", color="muted")

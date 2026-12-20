@@ -1336,6 +1336,36 @@ A6 Chapter 10 (simple and semisimple modules) chose these words. The registry gi
 | roots of unity | căn của đơn vị (as in A5) |
 | mod $n$ | modulo $n$ |
 
+A6 Chapter 11 (Artinian rings and the Artin-Wedderburn theorem) chose these words. The registry gives vành đơn, iđêan trái tối tiểu, định lý Artin-Wedderburn, đại số nửa đơn, môđun Artin, lớp liên hợp, đại số nhóm, vành đối, nhóm quaternion, vành nửa đơn, môđun đơn, đại số Weyl and chuyển vị (transposition).
+
+| English | Vietnamese |
+|---|---|
+| Artinian ring, left Artinian, Artinian condition | vành Artin, vành Artin trái, điều kiện Artin |
+| simple algebra, simplicity, minimality | đại số đơn, tính đơn, tính tối tiểu |
+| matrix unit $E_{ij}$ | ma trận đơn vị cơ sở |
+| row space, row vector, left subspace | không gian hàng, vectơ hàng, không gian con trái |
+| left vector space | không gian vectơ trái |
+| left / right multiplication | phép nhân trái / phép nhân bên phải (both forms are in A4 and A6) |
+| scalar matrices, transpose | ma trận vô hướng, phép chuyển vị |
+| commutator | hoán tử |
+| order (of a Weyl algebra element) | cấp |
+| Wedderburn's theorem, Rieffel's theorem | định lý Wedderburn, định lý Rieffel |
+| Brauer's lemma | bổ đề Brauer |
+| nilpotent ideal | iđêan lũy linh |
+| trivial module, sign module, sign character | môđun tầm thường, môđun dấu, đặc trưng dấu |
+| class sum, class sizes | tổng lớp, cỡ của các lớp |
+| $3$-cycle | $3$-chu trình |
+| orthogonal (central) idempotents, primitive idempotent | các lũy đẳng (tâm) trực giao, lũy đẳng nguyên thủy |
+| the sum of squares (formula) | công thức tổng bình phương |
+| dihedral group of the square | nhóm nhị diện của hình vuông |
+| splitting field, no repeated root | trường phân rã, không có nghiệm bội |
+| Lagrange polynomials | đa thức Lagrange |
+| residue field | trường dư |
+| hypercomplex number system | hệ thống số siêu phức |
+| full matrix algebra | đại số ma trận đầy đủ |
+| minimum condition, descending chain condition | điều kiện tối tiểu, điều kiện dây chuyền giảm |
+| countably infinite dimension | số chiều vô hạn đếm được |
+
 ### 5.8 Algebraic topology (G5)
 
 The vi text of the G5 front and back matter chose these words. Where G4 uses a word, G5 uses the G4 word (see 5.4). The G5 chapters will make many of these words concepts, and the registry term is the word below.
