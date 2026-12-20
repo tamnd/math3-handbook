@@ -1,0 +1,9 @@
+title: "Phương pháp Newton và tựa Newton"
+budget: 32
+concepts: [newton-method-minimization, newton-decrement, trust-region-method, secant-equation, quasi-newton-method, bfgs-method, wolfe-conditions, superlinear-rate, limited-memory-bfgs, gauss-newton-method, levenberg-marquardt-method]
+figures: [c4-qnwt-opening, c4-qnwt-model, c4-qnwt-quadratic, c4-qnwt-damped, c4-qnwt-indefinite, c4-qnwt-trust-region, c4-qnwt-wolfe, c4-qnwt-bfgs, c4-qnwt-rates, c4-qnwt-circle-fit]
+sources: [davidon1959, broyden1965, broyden1970, fletcher1970, goldfarb1970, shanno1970, wolfe1969, nocedal1980, levenberg1944, marquardt1963, dennis1974, gauss1809, nocedal2006, boyd2004, rosenbrock1960, nesterov2018, liu1989]
+source: content/C4-optimization/08-newton-quasi-newton/chapter.yaml
+source_hash: "4e270e95"
+translator: agent
+reviewed_by: ""

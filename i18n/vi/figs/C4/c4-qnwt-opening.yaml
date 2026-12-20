@@ -1,0 +1,5 @@
+# The labels of figs/C4/c4-qnwt-opening.py in Vietnamese.
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{gradient descent}$': '$\text{hạ gradient}$'
+'(a)~the two paths': '(a)~hai đường đi'
+'(b)~$\lVert \nabla f(x_k) \rVert$ against $k$': '(b)~$\lVert \nabla f(x_k) \rVert$ theo $k$'
