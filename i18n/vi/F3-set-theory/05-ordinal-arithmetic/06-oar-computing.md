@@ -1,7 +1,7 @@
 ---
 title: Tính toán với dạng chuẩn
 source: content/F3-set-theory/05-ordinal-arithmetic/06-oar-computing.md
-source_hash: "acd8cf50"
+source_hash: "183bf4b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $$
 Cho $\gamma$ là một giới hạn. Khi đó $\xi < \omega^\delta$ với một $\delta < \gamma$ nào đó, và giả thiết quy nạp cho $\xi + \omega^\eta = \omega^\eta$ với $\delta \le \eta < \gamma$. Lấy cận trên nhỏ nhất trên các $\eta$ này cho $\xi + \omega^\gamma = \omega^\gamma$.
 :::
 
+::: lean lem:oar-absorb
+:::
+
 ::: lemma lem:oar-normal-arith (Tổng và tích của các dạng chuẩn)
 Cho $\alpha = \omega^{\beta_1} \cdot c_1 + \rho$ ở dạng chuẩn Cantor, với $\rho < \omega^{\beta_1}$ là phần còn lại của các số hạng.
 
@@ -87,6 +90,9 @@ Cho $\alpha = \omega^{\beta_1} \cdot c_1 + \rho$ ở dạng chuẩn Cantor, vớ
 1. Số hạng $\omega^\beta \cdot c$ nằm dưới $\omega^{\beta + 1} \le \omega^{\beta_1}$; áp dụng @lem:oar-absorb. Các số hạng của $\alpha$ dưới $\beta'$ cộng lại thành một số thứ tự dưới $\omega^{\beta'}$, theo @lem:oar-normal-bound, nên chúng bị hấp thụ bởi $\omega^{\beta'}$, và theo tính kết hợp, bởi số hạng dẫn đầu của $\alpha'$. Việc gộp là luật phân phối bên trái.
 2. Bằng quy nạp trên $n$. Trường hợp $n = 1$ là rõ ràng. Khi đó $\alpha \cdot (n + 1) = \alpha \cdot n + \alpha = \omega^{\beta_1} \cdot (c_1 n) + \rho + \omega^{\beta_1} \cdot c_1 + \rho$, và $\rho + \omega^{\beta_1} \cdot c_1 = \omega^{\beta_1} \cdot c_1$ theo phần 1. Luật phân phối bên trái cho $\omega^{\beta_1} \cdot (c_1 n + c_1) + \rho$.
 3. Theo phần 2 và @lem:oar-normal-bound, $\omega^{\beta_1} \cdot n \le \alpha \cdot n < \omega^{\beta_1 + 1}$ với mỗi $n \ge 1$. Lấy cận trên nhỏ nhất, $\alpha \cdot \omega = \omega^{\beta_1} \cdot \omega = \omega^{\beta_1 + 1}$. Với $\beta \ge 1$ viết $\beta = 1 + \beta'$ theo @thm:oar-division. Khi đó $\alpha \cdot \omega^\beta = \alpha \cdot \omega \cdot \omega^{\beta'} = \omega^{\beta_1 + 1} \cdot \omega^{\beta'} = \omega^{\beta_1 + \beta}$, theo phần 2 của @prop:oar-exp-laws.
+:::
+
+::: lean lem:oar-normal-arith
 :::
 
 Phần 1 cho tổng, và các phần 2 và 3 cùng luật phân phối bên trái cho tích:
@@ -169,6 +175,9 @@ Các cây của dạng chuẩn hữu hạn chừng nào mỗi số mũ còn nh�
 Một **số epsilon** là một số thứ tự $\varepsilon$ với $\omega^\varepsilon = \varepsilon$.
 :::
 
+::: lean def:oar-epsilon-number
+:::
+
 Ánh xạ $\beta \mapsto \omega^\beta$ là một hàm chuẩn tắc, theo các phần 4 và 7 của @prop:oar-exp-laws. Vậy @thm:tfr-fixed-point nói rằng nó có điểm bất động trên mỗi số thứ tự, và điểm bất động nhỏ nhất là cận trên nhỏ nhất của các lần lặp của ánh xạ. Tháp bắt đầu tại $\omega$:
 
 $$
@@ -191,6 +200,9 @@ Tháp $\omega$, $\omega^\omega$, $\omega^{\omega^\omega}$ và tiếp theo, vẽ 
 1. Số thứ tự $\varepsilon_0$ là một giới hạn, và các $e_n$ đồng cuối trong nó, nên phần 7 của @prop:oar-exp-laws cho $\omega^{\varepsilon_0} = \sup_n \omega^{e_n} = \sup_n e_{n + 1} = \varepsilon_0$. Cho $\omega^\varepsilon = \varepsilon$. Không số tự nhiên $n$ nào có $\omega^n = n$, nên $\varepsilon \ge \omega = e_0$. Nếu $e_n \le \varepsilon$, thì $e_{n + 1} = \omega^{e_n} \le \omega^\varepsilon = \varepsilon$. Vậy mỗi $e_n \le \varepsilon$, và $\varepsilon_0 \le \varepsilon$.
 2. Gọi $\beta_1$ là số mũ dẫn đầu. Khi đó $\omega^{\beta_1} \le \alpha$, và $\beta_1 \le \omega^{\beta_1}$ theo phần 6 của @prop:oar-exp-laws. Nếu $\beta_1 = \alpha$, thì $\omega^\alpha = \alpha$, một số epsilon dưới $\varepsilon_0$, điều mà phần 1 loại trừ. Vậy các số mũ nhiều nhất là $\beta_1 < \alpha$.
 3. Theo phần 2, mỗi số mũ của $\alpha$ nhỏ hơn $\alpha$, mỗi số mũ của nó lại nhỏ hơn nữa, và cứ thế. Một dãy giảm các số thứ tự là hữu hạn (@prop:wo-basic-facts), nên mỗi nhánh của cây đều kết thúc, và cây là hữu hạn bằng quy nạp trên $\alpha$. Cho chiều ngược lại, dùng quy nạp trên chiều cao của cây. Cây rỗng là $0$. Nếu các số mũ của một cây nằm dưới $\varepsilon_0$, thì có hữu hạn số mũ, nên tất cả nằm dưới một $e_n$. Khi đó @lem:oar-normal-bound đặt cây dưới $\omega^{\beta_1 + 1} \le \omega^{e_n} = e_{n + 1}$.
+:::
+
+::: lean prop:oar-epsilon-zero
 :::
 
 Số epsilon tiếp theo $\varepsilon_1$ là giới hạn của $\varepsilon_0 + 1$, $\omega^{\varepsilon_0 + 1}$, $\omega^{\omega^{\varepsilon_0 + 1}}$, và cứ thế. Dạng chuẩn của $\varepsilon_0$ là $\omega^{\varepsilon_0}$, một cây không bao giờ kết thúc. Gói `examples/F3/cnf` chỉ biết các cây hữu hạn, nên nó dừng dưới $\varepsilon_0$.

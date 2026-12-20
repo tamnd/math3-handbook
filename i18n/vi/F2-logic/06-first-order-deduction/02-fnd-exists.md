@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cho lượng từ tồn tại
 source: content/F2-logic/06-first-order-deduction/02-fnd-exists.md
-source_hash: "dc4ba8a8"
+source_hash: "d513cfac"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\varphi$ và $\psi$ là các công thức, $x$ là một biến và $t$ là
 2. Quy tắc ${\exists}\mathrm{E}$ có hai tiền đề, $\exists x \, \varphi$ và $\psi$, và kết luận $\psi$. Nó rút bỏ các giả thiết mở $\varphi$ mang nhãn $n$ của nó trong phép suy dẫn của tiền đề thứ hai. Biến riêng của nó là $x$, và điều kiện biến riêng của nó nói rằng $x$ không tự do trong $\psi$ và không tự do trong giả thiết mở nào khác của phép suy dẫn của $\psi$.
 
 $$ \dfrac{\varphi[t/x]}{\exists x \, \varphi}\ {\exists}\mathrm{I} \qquad \dfrac{\exists x \, \varphi \quad \begin{matrix} [\varphi]^{n} \\ \vdots \\ \psi \end{matrix}}{\psi}\ {\exists}\mathrm{E}^{n} $$
+:::
+
+::: lean def:fnd-exists-rules
 :::
 
 Quy tắc ${\exists}\mathrm{I}$ là phần thứ hai của @cor:fol-instance được đọc như một quy tắc. Hạng thức $t$ là nhân chứng. Trong ${\exists}\mathrm{E}$, biến riêng $x$ đóng vai trò của cái tên $c$ trong F1. Giả thiết $\varphi$ nói rằng $x$ là một nhân chứng, và điều kiện nói rằng cái tên đó là mới: không có giả thiết mở nào khác nói về $x$, và kết luận $\psi$ không nhắc tới nó. Tiền đề thứ nhất $\exists x \, \varphi$ là tiền đề chính, và phép suy dẫn của nó có thể có các giả thiết mở trong đó $x$ tự do; điều kiện không xét các giả thiết này.

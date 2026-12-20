@@ -14,11 +14,17 @@ These sets have $0, 1, 2, 3, \dots$ elements. Chapter 2 makes them the natural n
 A set $I$ is an **inductive set** if $\emptyset \in I$ and $S(x) \in I$ for each $x \in I$.
 :::
 
+::: lean def:zfc-inductive
+:::
+
 An inductive set contains $\emptyset$, $S(\emptyset)$, $S(S(\emptyset))$, and so on. These sets are all different (@exr:zfc-successors-differ), so an inductive set is infinite. Nothing in the axioms so far says that one exists.
 
 ::: definition def:zfc-infinity (Axiom of infinity)
 The **axiom of infinity** states that there is an inductive set:
 $$ \exists I \, \bigl( \emptyset \in I \wedge \forall x \, (x \in I \to S(x) \in I) \bigr) . $$
+:::
+
+::: lean def:zfc-infinity
 :::
 
 In the formula, $\emptyset \in I$ stands for $\exists e \, (e \in I \wedge \forall z \, \neg (z \in e))$, and $S(x) \in I$ for a formula of the same kind. An inductive set can have more elements than the sets $\emptyset, S(\emptyset), \dots$. The least inductive set has no others. It is the intersection of all inductive sets, which is a set by @prop:zfc-intersection-set: choose one inductive set $I$, and let
@@ -31,6 +37,9 @@ Let $A$ be a set and $F$ a class function, given by a formula $\psi(x, y)$ such 
 
 ::: definition def:zfc-replacement (Axiom schema of replacement)
 The **axiom schema of replacement** has one axiom for each formula $\psi(x, y, p_1, \dots, p_k)$ in which $B$ is not free. It says: for all $p_1, \dots, p_k$ and $A$, if each $x \in A$ has exactly one $y$ with $\psi(x, y, p_1, \dots, p_k)$, then some set $B$ contains this $y$ for each $x \in A$.
+:::
+
+::: lean def:zfc-replacement
 :::
 
 With separation, $B$ gives the image $F[A] = \{y \in B : \exists x \in A \; \psi(x, y)\}$. So replacement says: the image of a set under a class function is a set. You replace each element $x$ of $A$ by $F(x)$, and the result is again a set. @fig:zfc-replacement shows the picture.
@@ -55,12 +64,18 @@ $$ \psi(x, y) \;=\; (\varphi(x) \wedge y = x) \vee (\neg \varphi(x) \wedge y = a
 For each $x \in A$ there is exactly one such $y$: the set $x$ itself if $\varphi(x)$, and $a$ otherwise. So $\psi$ defines a class function $F$ on $A$. Its image $F[A]$ contains each $x \in A$ with $\varphi(x)$, and the value $a$, which also satisfies $\varphi$. It contains nothing else. So $F[A] = \{x \in A : \varphi(x)\}$, and this is a set by replacement.
 :::
 
+::: lean prop:zfc-replacement-separation
+:::
+
 ::: proposition prop:zfc-pairing-from-replacement (Pairing from replacement)
 The axiom of pairing follows from the axioms of replacement, power set and the existence of $\emptyset$.
 :::
 
 ::: proof
 The set $\mathcal{P}(\mathcal{P}(\emptyset)) = \{\emptyset, \{\emptyset\}\}$ has two elements. Let $a$ and $b$ be sets, and let $\psi(x, y)$ be $(x = \emptyset \wedge y = a) \vee (x \ne \emptyset \wedge y = b)$. It defines a class function on $\{\emptyset, \{\emptyset\}\}$ with the values $a$ and $b$, so by replacement $\{a, b\}$ is a set.
+:::
+
+::: lean prop:zfc-pairing-from-replacement
 :::
 
 So separation and pairing are not needed as axioms once we have replacement. Most books keep them, because they are easy to use and because they show what each part of the theory does. @fig:zfc-axiom-map shows which axioms prove which.

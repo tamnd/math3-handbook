@@ -10,6 +10,9 @@ Isomorphic structures satisfy the same formulas (@thm:fol-isomorphism-invariance
 Two $\mathcal{L}$-structures $\mathfrak{A}$ and $\mathfrak{B}$ are **elementarily equivalent**, written $\mathfrak{A} \equiv \mathfrak{B}$, when they satisfy the same sentences of $\mathcal{L}$, that is, when $\operatorname{Th}(\mathfrak{A}) = \operatorname{Th}(\mathfrak{B})$.
 :::
 
+::: lean def:lsk-elementary-equivalence
+:::
+
 By @thm:fol-isomorphism-invariance, isomorphic structures are elementarily equivalent. The converse fails. The structure $\mathfrak{M}$ of @prop:lsk-nonstandard-n is a model of $\operatorname{Th}(\mathfrak{N})$, so $\operatorname{Th}(\mathfrak{N}) \subseteq \operatorname{Th}(\mathfrak{M})$. For each sentence $\sigma$, one of $\sigma$ and $\neg \sigma$ lies in $\operatorname{Th}(\mathfrak{N})$, and $\mathfrak{M}$ does not satisfy both. So $\operatorname{Th}(\mathfrak{M}) = \operatorname{Th}(\mathfrak{N})$ and $\mathfrak{M} \equiv \mathfrak{N}$, but $\mathfrak{M} \not\cong \mathfrak{N}$. The same argument shows that the models of $\operatorname{Th}(\mathfrak{A})$ are exactly the structures elementarily equivalent to $\mathfrak{A}$.
 
 ## Elementary substructures
@@ -20,6 +23,9 @@ A substructure satisfies the same formulas with no quantifiers as the larger str
 Let $\mathfrak{A} \subseteq \mathfrak{B}$. Then $\mathfrak{A}$ is an **elementary substructure** of $\mathfrak{B}$, written $\mathfrak{A} \preccurlyeq \mathfrak{B}$, when for each formula $\varphi(x_1, \dots, x_n)$ and all $a_1, \dots, a_n \in A$,
 $$ \mathfrak{A} \models \varphi[a_1, \dots, a_n] \quad \text{if and only if} \quad \mathfrak{B} \models \varphi[a_1, \dots, a_n] . $$
 We also say that $\mathfrak{B}$ is an *elementary extension* of $\mathfrak{A}$.
+:::
+
+::: lean def:lsk-elementary-substructure
 :::
 
 The case $n = 0$ shows that $\mathfrak{A} \preccurlyeq \mathfrak{B}$ implies $\mathfrak{A} \equiv \mathfrak{B}$. The converse fails: @exr:lsk-shifted-n gives a substructure that is isomorphic to the larger structure, and so elementarily equivalent to it, but is not an elementary substructure. The relation behaves well along chains.
@@ -55,6 +61,9 @@ Let $\mathfrak{A} \preccurlyeq \mathfrak{B}$ and $\mathfrak{B} \models \exists y
 Conversely, let the test hold. We show by induction on the number of connectives and quantifiers in $\varphi$ that $\mathfrak{A} \models \varphi[\vec{a}]$ if and only if $\mathfrak{B} \models \varphi[\vec{a}]$, for all $\vec{a}$ in $A$. For atomic $\varphi$ this is @prop:fol-substructure-qf. The cases of the connectives follow from the clauses of @def:fol-satisfaction and the hypothesis of the induction. Let $\varphi$ be $\exists y \, \psi(\vec{x}, y)$. If $\mathfrak{A} \models \varphi[\vec{a}]$, then $\mathfrak{A} \models \psi[\vec{a}, b]$ for some $b \in A$, so $\mathfrak{B} \models \psi[\vec{a}, b]$ by the hypothesis of the induction, and $\mathfrak{B} \models \varphi[\vec{a}]$. If $\mathfrak{B} \models \varphi[\vec{a}]$, then the test gives $b \in A$ with $\mathfrak{B} \models \psi[\vec{a}, b]$. By the hypothesis of the induction $\mathfrak{A} \models \psi[\vec{a}, b]$, so $\mathfrak{A} \models \varphi[\vec{a}]$. Let $\varphi$ be $\forall y \, \psi(\vec{x}, y)$. Then $\mathfrak{B} \models \varphi[\vec{a}]$ fails if and only if $\mathfrak{B} \models \exists y \, \neg \psi[\vec{a}]$. By the test applied to $\neg \psi$, this holds if and only if $\mathfrak{B} \models \neg \psi[\vec{a}, b]$ for some $b \in A$. By the hypothesis of the induction, this holds if and only if $\mathfrak{A} \models \neg \psi[\vec{a}, b]$ for some $b \in A$, that is, if and only if $\mathfrak{A} \models \varphi[\vec{a}]$ fails.
 :::
 
+::: lean thm:lsk-tarski-vaught
+:::
+
 ::: figure fig:lsk-tarski-vaught {fig=f2-lsk-tarski-vaught width=0.9}
 The Tarski-Vaught test. The universe $A$ is a part of $B$. For parameters $\vec{a}$ in $A$, the formula $\varphi(\vec{a}, y)$ has witnesses in $B$ (dots). The test asks that at least one of them lie in $A$, as the filled dot does. If all witnesses lie outside $A$, as for the formula $\exists y \, (y < x)$ at $0$ in $\mathbb{N} \subseteq \mathbb{Z}$, then $\mathfrak{A}$ is not an elementary substructure.
 :::
@@ -70,6 +79,9 @@ Let $\mathfrak{A}$ and $\mathfrak{B}$ be $\mathcal{L}$-structures. An **elementa
 $$ \mathfrak{A} \models \varphi[a_1, \dots, a_n] \quad \text{if and only if} \quad \mathfrak{B} \models \varphi[h(a_1), \dots, h(a_n)] . $$
 :::
 
+::: lean def:lsk-elementary-embedding
+:::
+
 An elementary embedding is injective: apply the definition to $x_1 = x_2$. With the atomic formulas $c = x_1$, $f(x_1, \dots, x_n) = x_{n + 1}$ and $R(x_1, \dots, x_n)$, it follows that the image $h[A]$ is the universe of a substructure of $\mathfrak{B}$ and that $h$ is an isomorphism from $\mathfrak{A}$ onto it. The image is an elementary substructure of $\mathfrak{B}$. Conversely, the inclusion map of an elementary substructure is an elementary embedding, and so is each isomorphism. So an elementary embedding is an isomorphism onto an elementary substructure. Ultrapowers give elementary embeddings.
 
 ::: proposition prop:lsk-diagonal (The diagonal embedding)
@@ -78,6 +90,9 @@ Let $\mathfrak{B}$ be an $\mathcal{L}$-structure and $U$ an ultrafilter on $I$. 
 
 ::: proof
 Let $\varphi(x_1, \dots, x_n)$ be a formula and $b_1, \dots, b_n \in B$, and let $\hat{b}_k$ be the constant function with value $b_k$. In each column $i$, the structure is $\mathfrak{B}$ and the values are $b_1, \dots, b_n$. So $\| \varphi[\hat{b}_1, \dots, \hat{b}_n] \|$ is $I$ if $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$, and $\emptyset$ otherwise. By @thm:lsk-los, $\mathfrak{B}^I / U \models \varphi[d(b_1), \dots, d(b_n)]$ if and only if $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$.
+:::
+
+::: lean prop:lsk-diagonal
 :::
 
 In @ex:lsk-ultrapower-n, $d(n)$ is the value of $\bar{n}$, so the values of the numerals form an elementary substructure of $\mathfrak{M}$, isomorphic to $\mathfrak{N}$. In the same way the field $\mathfrak{R}$ of the real numbers embeds elementarily into the ultrapower of @sec:lsk-ultraproducts that contains the infinitely small element $\varepsilon$.

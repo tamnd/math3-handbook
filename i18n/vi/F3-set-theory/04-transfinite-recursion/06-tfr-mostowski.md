@@ -1,7 +1,7 @@
 ---
 title: Phép co Mostowski
 source: content/F3-set-theory/04-transfinite-recursion/06-tfr-mostowski.md
-source_hash: "3ece6da6"
+source_hash: "1cedb33e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Quan hệ thuộc trên một tập bắc cầu $T$ có một tính chất suy r
 
 ::: definition def:tfr-extensional (Quan hệ mở rộng)
 Một quan hệ $R$ trên một tập $A$ là *mở rộng* nếu với mọi $x, y \in A$, $\operatorname{pred}_R(x) = \operatorname{pred}_R(y)$ kéo theo $x = y$.
+:::
+
+::: lean def:tfr-extensional
 :::
 
 ::: example ex:tfr-extensional-examples (Mở rộng hay không)
@@ -29,6 +32,9 @@ Một quan hệ $R$ trên một tập $A$ là *mở rộng* nếu với mọi $x
 Cho $R$ là một quan hệ bị chặn dưới tốt và mở rộng trên một tập $A$. Có đúng một tập bắc cầu $T$ và đúng một song ánh $\pi : A \to T$ sao cho
 $$ y \mathrel{R} x \iff \pi(y) \in \pi(x) \quad \text{với mọi } x, y \in A . $$
 Nó được cho bởi phép đệ quy $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$.
+:::
+
+::: lean thm:tfr-mostowski
 :::
 
 Ánh xạ $\pi$ là **phép co Mostowski** của $(A, R)$, và $T$ là tập bắc cầu mà $R$ co về. @fig:tfr-mostowski tính nó cho một quan hệ trên năm điểm.

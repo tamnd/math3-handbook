@@ -1,0 +1,12 @@
+key: wedderburn1908
+type: article
+authors: [Joseph Henry Maclagan Wedderburn]
+title: On Hypercomplex Numbers
+journal: Proceedings of the London Mathematical Society
+volume: s2-6
+number: 1
+year: 1908
+pages: 77-118
+doi: 10.1112/plms/s2-6.1.77
+open: false
+note: Wedderburn proves that a finite-dimensional semisimple algebra over a field is a product of matrix algebras over division algebras, and that each finite-dimensional algebra is a semisimple one extended by a nilpotent ideal.

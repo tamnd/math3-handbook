@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho System F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới hạt nhân của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho Hệ F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới hạt nhân của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
 
 ## F13 Lý thuyết chứng minh
 
-Các Chương 4 và 6 đã chứng minh định lý khử phép cắt cho logic mệnh đề trực giác và tính chuẩn hóa của System F, và Chương 13 đã so sánh sức mạnh của các lý thuyết. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của số học Peano bằng phép khử phép cắt tới số thứ tự $\varepsilon_0$. Nó cũng cần F3 và F5.
+Các Chương 4 và 6 đã chứng minh định lý khử phép cắt cho logic mệnh đề trực giác và tính chuẩn hóa của Hệ F, và Chương 13 đã so sánh sức mạnh của các lý thuyết. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của số học Peano bằng phép khử phép cắt tới số thứ tự $\varepsilon_0$. Nó cũng cần F3 và F5.
 
 ## F11 Lý thuyết kiểu đồng luân
 

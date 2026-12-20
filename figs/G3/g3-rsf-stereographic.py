@@ -65,5 +65,5 @@ def stereo(ax):
     ax.label(N, r"\mathbf{n}", pos="above")
     ax.label(P1, r"\mathbf{p}_1", pos="right")
     ax.label(proj(P1), r"\pi_{\mathbf{n}}(\mathbf{p}_1)", pos="left")
-    ax.label(P2, r"\mathbf{p}_2", pos="above left")
+    ax.label(P2, r"\mathbf{p}_2", pos="above")
     ax.label(proj(P2), r"\pi_{\mathbf{n}}(\mathbf{p}_2)", pos="below")

@@ -8,8 +8,14 @@ Many proofs in analysis make countably many choices, one for each natural number
 The axiom of **countable choice**, $\mathsf{CC}$, says that each countable set of nonempty sets has a choice function.
 :::
 
+::: lean def:cho-countable-choice
+:::
+
 ::: definition def:cho-dependent-choice (Dependent choice)
 The axiom of **dependent choice**, $\mathsf{DC}$, says: let $R$ be a relation on a nonempty set $A$ such that for each $x \in A$ there is $y \in A$ with $x \mathrel{R} y$. Then there is a sequence $(x_n)_{n \in \omega}$ in $A$ with $x_n \mathrel{R} x_{n+1}$ for each $n$.
+:::
+
+::: lean def:cho-dependent-choice
 :::
 
 In dependent choice each choice may depend on the one before, as in a walk along $R$. The axiom of choice implies $\mathsf{DC}$: take a choice function $g$ for the nonempty subsets of $A$, and define $x_0 = g(A)$ and $x_{n+1} = g(\{y : x_n \mathrel{R} y\})$ by recursion on $\omega$. In turn, $\mathsf{DC}$ implies $\mathsf{CC}$ (@exr:cho-dc-cc). @fig:cho-weak-forms shows the three axioms and a statement that each one proves.
@@ -30,6 +36,9 @@ Assume $\mathsf{CC}$. Let $(A_n)_{n \in \omega}$ be countable sets. Then $\bigcu
 We may drop the empty sets. For each $n$, the set $E_n$ of the surjections from $\omega$ onto $A_n$ is nonempty, since $A_n$ is countable and nonempty. By $\mathsf{CC}$, there is a choice function, which gives one surjection $f_n \in E_n$ for each $n$. The map $(n, k) \mapsto f_n(k)$ is a surjection from $\omega \times \omega$ onto the union. Composed with the inverse of Cantor's pairing (@alg:crd-cantor-pairing), it gives a surjection $s$ from $\omega$ onto the union. Then $x \mapsto \min s^{-1}[\{x\}]$ is an injection of the union into $\omega$, with no further choice.
 :::
 
+::: lean prop:cho-countable-union
+:::
+
 @fig:cho-countable-union shows the grid of the proof. The countably many enumerations $f_n$ are the countably many choices. Without them, ZF cannot do the proof: Chapter 6 noted that ZF does not prove this proposition, if ZF is consistent [@jech2003].
 
 ::: figure fig:cho-countable-union {fig=f3-cho-countable-union width=0.6}
@@ -46,6 +55,9 @@ Assume $\mathsf{DC}$. A relation $R$ on a set $A$ is well-founded if and only if
 
 ::: proof
 If $R$ is well-founded, the set of the terms of such a sequence would have no minimal element, so there is no such sequence. Conversely, suppose that $R$ is not well-founded. Then some nonempty $S \subseteq A$ has no minimal element: for each $x \in S$ there is $y \in S$ with $y \mathrel{R} x$. Apply $\mathsf{DC}$ to $S$ and the relation $x \mathrel{R'} y$ if and only if $y \mathrel{R} x$. It gives a sequence with $x_{n+1} \mathrel{R} x_n$ for each $n$.
+:::
+
+::: lean prop:cho-descending
 :::
 
 ## The independence of choice

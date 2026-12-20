@@ -12,12 +12,21 @@ A long disjunction $\psi_1 \vee \psi_2 \vee \psi_3$ stands for $((\psi_1 \vee \p
 A **literal** is a variable $p$ or the negation $\neg p$ of a variable. The literals $p$ and $\neg p$ are complementary, and we write $\overline{\ell}$ for the literal complementary to $\ell$. A **clause** is a disjunction $\ell_1 \vee \dots \vee \ell_k$ of literals. The clause with $k = 0$ is the empty clause $\bot$.
 :::
 
+::: lean def:bool-literal
+:::
+
 ::: definition def:bool-cnf (Conjunctive normal form)
 A formula is in **conjunctive normal form**, or CNF, when it is a conjunction $C_1 \wedge \dots \wedge C_m$ of clauses.
 :::
 
+::: lean def:bool-cnf
+:::
+
 ::: definition def:bool-dnf (Disjunctive normal form)
 A formula is in **disjunctive normal form**, or DNF, when it is a disjunction $D_1 \vee \dots \vee D_m$ in which each $D_i$ is a conjunction of literals.
+:::
+
+::: lean def:bool-dnf
 :::
 
 For example, $(p \vee \neg q) \wedge \neg r$ is in CNF with two clauses, and $(p \wedge \neg q) \vee (\neg p \wedge q)$ is in DNF. A single literal is in both forms.
@@ -34,6 +43,9 @@ Each formula $\varphi$ is logically equivalent to a formula in DNF and to a form
 Let $\operatorname{var}(\varphi) = \{p_1, \dots, p_n\}$. For an assignment $v$ on these variables, let $\mu_v = \ell_1 \wedge \dots \wedge \ell_n$, where $\ell_i = p_i$ if $v(p_i) = 1$ and $\ell_i = \neg p_i$ if $v(p_i) = 0$. An assignment $w$ satisfies $\mu_v$ exactly when $w$ agrees with $v$ on $p_1, \dots, p_n$. Let $\delta$ be the disjunction of the $\mu_v$ over the assignments $v$ with $\overline{v}(\varphi) = 1$. Then $w$ satisfies $\delta$ exactly when $w$ agrees on $\operatorname{var}(\varphi)$ with an assignment that satisfies $\varphi$, and by @prop:plf-coincidence this happens exactly when $w$ satisfies $\varphi$. So $\delta$ is a DNF equivalent to $\varphi$. If no $v$ satisfies $\varphi$, then $\delta = \bot$; to keep the variables of $\varphi$ we can use $p_1 \wedge \neg p_1$ instead.
 
 For the CNF, apply the first part to $\neg \varphi$: it gives a DNF $\mu_1 \vee \dots \vee \mu_m$ equivalent to $\neg \varphi$. Then $\varphi$ is equivalent to $\neg(\mu_1 \vee \dots \vee \mu_m)$, and by De Morgan's laws (@prop:de-morgan-logic) and replacement (@prop:plf-replacement) to $\neg \mu_1 \wedge \dots \wedge \neg \mu_m$. By De Morgan's laws again, $\neg(\ell_1 \wedge \dots \wedge \ell_n)$ is equivalent to the clause $\overline{\ell_1} \vee \dots \vee \overline{\ell_n}$, since $\neg \neg p$ is equivalent to $p$.
+:::
+
+::: lean thm:bool-normal-form
 :::
 
 The proof reads the DNF off the table, as in F1: one conjunction for each row with value 1 (@fig:bool-dnf-from-table). The CNF has one clause for each row with value 0, and that clause excludes the row.

@@ -1,7 +1,7 @@
 ---
 title: Thứ tự tốt
 source: content/F3-set-theory/03-well-orders-ordinals/01-wo-well-orders.md
-source_hash: "4c2e1912"
+source_hash: "102bc993"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Từ một thứ tự toàn phần $\le$ của F1 (@def:total-order) bạn nhậ
 
 ::: definition def:wo-well-order (Thứ tự tốt)
 Một **thứ tự tốt** trên một tập $W$ là một thứ tự tuyến tính chặt $<$ trên $W$ sao cho mỗi tập con khác rỗng của $W$ có một phần tử nhỏ nhất. Khi đó cặp $(W, <)$ là một *tập được sắp tốt*.
+:::
+
+::: lean def:wo-well-order
 :::
 
 Phần tử nhỏ nhất của một tập con $S$ là một phần tử $m \in S$ với $m \le s$ với mỗi $s \in S$ (@def:least-element). Nhờ tính so sánh được, nó cũng là một phần tử $m \in S$ mà không có $s \in S$ nào nằm dưới nó. Phần tử nhỏ nhất của $S$ là duy nhất.
@@ -75,6 +78,9 @@ Cho $(W, <)$ là một tập được sắp tốt.
 4. Tập $\{x_0, x_1, x_2, \dots\}$ sẽ có một phần tử nhỏ nhất $x_k$, mà $x_{k+1} < x_k$ cũng thuộc tập này.
 :::
 
+::: lean prop:wo-basic-facts
+:::
+
 Phần 3 không có phiên bản tương ứng cho phần tử liền trước. Trong $\mathbb{N} \cup \{\infty\}$, phần tử $\infty$ không có phần tử liền trước: nằm dưới nó là các số tự nhiên, và không có số lớn nhất. Các điểm loại này là các giới hạn của @sec:wo-burali-forti.
 
 Chiều ngược lại của phần 4 cũng đúng: một thứ tự tuyến tính không có dãy giảm vô hạn là một thứ tự tốt. Chứng minh của nó chọn lần lượt các số hạng của một dãy giảm, và nó dùng một dạng yếu của tiên đề chọn, mà Chương 7 phát biểu (@exr:wo-descending).
@@ -91,6 +97,9 @@ Nếu $A$ và $B$ được sắp tốt thì $A \times B$ với thứ tự từ �
 
 ::: proof
 Thứ tự này là một thứ tự tuyến tính chặt: mỗi tính chất suy ra từ cùng tính chất đó của $<_A$ và $<_B$. Cho $S \subseteq A \times B$ khác rỗng. Gọi $a_0$ là phần tử nhỏ nhất của tập các tọa độ thứ nhất $\{a : (a, b) \in S \text{ với một } b \text{ nào đó}\}$. Gọi $b_0$ là phần tử nhỏ nhất của $\{b : (a_0, b) \in S\}$, một tập khác rỗng. Khi đó $(a_0, b_0) \in S$. Mỗi $(a, b) \in S$ có $a_0 \le a$, và nếu $a = a_0$ thì $b_0 \le b$. Vậy $(a_0, b_0)$ là phần tử nhỏ nhất của $S$.
+:::
+
+::: lean prop:wo-lex-product
 :::
 
 Với $\mathbb{N} \times \mathbb{N}$, thứ tự đi qua toàn bộ hàng các $(0, n)$ trước khi tới $(1, 0)$, như @fig:wo-lex-plane cho thấy. Điểm $(1, 0)$ có vô hạn điểm nằm dưới nó, và mỗi điểm $(m, 0)$ với $m \ge 1$ không có phần tử liền trước. Đây là hàng thứ tư của @fig:wo-opening.

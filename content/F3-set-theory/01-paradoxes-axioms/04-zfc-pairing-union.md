@@ -11,6 +11,9 @@ The **axiom of pairing** states that for any sets $a$ and $b$ there is a set tha
 $$ \forall a \, \forall b \, \exists c \, (a \in c \wedge b \in c) . $$
 :::
 
+::: lean def:zfc-pairing
+:::
+
 The axiom gives some set $c$ with $a$ and $b$ in it, perhaps with other elements too. Separation then cuts out $\{x \in c : x = a \vee x = b\}$, which has exactly the elements $a$ and $b$. By extensionality it is unique, and we write it $\{a, b\}$, the *pair* of $a$ and $b$. For $a = b$ we get $\{a, a\} = \{a\}$, the *singleton* of $a$.
 
 Many books state the axiom with "exactly": there is a set whose elements are exactly $a$ and $b$. The weak form of the axiom is easier to check in a model, and with separation it gives the strong form. We use the same pattern for union and power set.
@@ -24,6 +27,9 @@ From $\emptyset$, pairing gives $\{\emptyset\}$, and then $\{\{\emptyset\}\}$ an
 ::: definition def:zfc-union (Axiom of union)
 The **axiom of union** states that for each set $A$ there is a set that contains each element of each element of $A$:
 $$ \forall A \, \exists U \, \forall Y \, \forall x \, \bigl( (x \in Y \wedge Y \in A) \to x \in U \bigr) . $$
+:::
+
+::: lean def:zfc-union
 :::
 
 With separation we get the set $\bigcup A = \{x \in U : \exists Y \in A \; x \in Y\}$, the *union* of $A$. Its elements are the elements of the elements of $A$. For two sets, $A \cup B = \bigcup \{A, B\}$. This is the union of F1, and it needs two axioms: pairing to form $\{A, B\}$, and union to open it. @fig:zfc-pairing-union shows both axioms as operations on trees.
@@ -43,6 +49,9 @@ With pairing and union we get each finite set that we can list. The set $\{a, b,
 ::: definition def:zfc-power-set (Axiom of power set)
 The **axiom of power set** states that for each set $A$ there is a set that contains each subset of $A$:
 $$ \forall A \, \exists P \, \forall x \, (x \subseteq A \to x \in P) . $$
+:::
+
+::: lean def:zfc-power-set
 :::
 
 With separation we get $\mathcal{P}(A) = \{x \in P : x \subseteq A\}$, the *power set* of $A$, whose elements are exactly the subsets of $A$. By @thm:cantor-power-set it is larger than $A$: there is no surjection from $A$ onto $\mathcal{P}(A)$. So the power set axiom is the first axiom that makes sets larger in size, and not only in number.

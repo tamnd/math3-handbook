@@ -20,6 +20,9 @@ $$
 Suppose that $a_\alpha \ne A$ for each $\alpha < h(A)$, the Hartogs number of @thm:crd-hartogs. Then each $a_\alpha$ with $\alpha < h(A)$ is an element of $A$ that differs from all the $a_\beta$ with $\beta < \alpha$. So $\alpha \mapsto a_\alpha$ is an injection of $h(A)$ into $A$. This contradicts @thm:crd-hartogs. So there is a least $\theta$ with $a_\theta = A$. Then $A = \{a_\beta : \beta < \theta\}$, and the map $\beta \mapsto a_\beta$ is a bijection from $\theta$ onto $A$. The order $a_\beta < a_\gamma$ if and only if $\beta < \gamma$ is a well-order on $A$, as it is a copy of the order of $\theta$.
 :::
 
+::: lean thm:cho-well-ordering
+:::
+
 @fig:cho-zermelo shows the recursion on a set of seven points. The choice function makes all the choices at once, before the recursion starts. This is the point of the proof: the recursion needs a rule for each step, and $f$ is that rule.
 
 ::: figure fig:cho-zermelo {fig=f3-cho-zermelo width=0.7}
@@ -34,6 +37,9 @@ Assume the axiom of choice. Then each set $A$ is equinumerous to a unique cardin
 
 ::: proof
 By @thm:cho-well-ordering, $A$ has a well-order, and @prop:crd-compare gives the rest.
+:::
+
+::: lean cor:cho-cardinal
 :::
 
 No one can write down a well-order of $\mathbb{R}$. The theorem says that one exists, and its proof does not say how to find one.

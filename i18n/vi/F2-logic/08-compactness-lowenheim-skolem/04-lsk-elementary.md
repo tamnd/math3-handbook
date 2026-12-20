@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc con sơ cấp
 source: content/F2-logic/08-compactness-lowenheim-skolem/04-lsk-elementary.md
-source_hash: "40f8b457"
+source_hash: "9301ab09"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các cấu trúc đẳng cấu thỏa cùng các công thức (@thm:fol-isomorph
 Hai $\mathcal{L}$-cấu trúc $\mathfrak{A}$ và $\mathfrak{B}$ là **tương đương sơ cấp**, viết là $\mathfrak{A} \equiv \mathfrak{B}$, khi chúng thỏa cùng các câu của $\mathcal{L}$, tức là khi $\operatorname{Th}(\mathfrak{A}) = \operatorname{Th}(\mathfrak{B})$.
 :::
 
+::: lean def:lsk-elementary-equivalence
+:::
+
 Theo @thm:fol-isomorphism-invariance, các cấu trúc đẳng cấu thì tương đương sơ cấp. Chiều ngược lại không đúng. Cấu trúc $\mathfrak{M}$ của @prop:lsk-nonstandard-n là một mô hình của $\operatorname{Th}(\mathfrak{N})$, nên $\operatorname{Th}(\mathfrak{N}) \subseteq \operatorname{Th}(\mathfrak{M})$. Với mỗi câu $\sigma$, một trong hai câu $\sigma$ và $\neg \sigma$ nằm trong $\operatorname{Th}(\mathfrak{N})$, và $\mathfrak{M}$ không thỏa cả hai. Vậy $\operatorname{Th}(\mathfrak{M}) = \operatorname{Th}(\mathfrak{N})$ và $\mathfrak{M} \equiv \mathfrak{N}$, nhưng $\mathfrak{M} \not\cong \mathfrak{N}$. Cùng lập luận đó chỉ ra rằng các mô hình của $\operatorname{Th}(\mathfrak{A})$ đúng là các cấu trúc tương đương sơ cấp với $\mathfrak{A}$.
 
 ## Cấu trúc con sơ cấp
@@ -24,6 +27,9 @@ Một cấu trúc con thỏa cùng các công thức không có lượng từ nh
 Cho $\mathfrak{A} \subseteq \mathfrak{B}$. Khi đó $\mathfrak{A}$ là một **cấu trúc con sơ cấp** của $\mathfrak{B}$, viết là $\mathfrak{A} \preccurlyeq \mathfrak{B}$, khi với mỗi công thức $\varphi(x_1, \dots, x_n)$ và mọi $a_1, \dots, a_n \in A$,
 $$ \mathfrak{A} \models \varphi[a_1, \dots, a_n] \quad \text{khi và chỉ khi} \quad \mathfrak{B} \models \varphi[a_1, \dots, a_n] . $$
 Ta cũng nói rằng $\mathfrak{B}$ là một *mở rộng sơ cấp* của $\mathfrak{A}$.
+:::
+
+::: lean def:lsk-elementary-substructure
 :::
 
 Trường hợp $n = 0$ cho thấy $\mathfrak{A} \preccurlyeq \mathfrak{B}$ kéo theo $\mathfrak{A} \equiv \mathfrak{B}$. Chiều ngược lại không đúng: @exr:lsk-shifted-n cho một cấu trúc con đẳng cấu với cấu trúc lớn hơn, nên tương đương sơ cấp với nó, nhưng không phải là cấu trúc con sơ cấp. Quan hệ này hành xử tốt dọc theo các xích.
@@ -59,6 +65,9 @@ Cho $\mathfrak{A} \preccurlyeq \mathfrak{B}$ và $\mathfrak{B} \models \exists y
 Ngược lại, giả sử tiêu chuẩn đúng. Ta chứng minh bằng quy nạp theo số phép nối và lượng từ trong $\varphi$ rằng $\mathfrak{A} \models \varphi[\vec{a}]$ khi và chỉ khi $\mathfrak{B} \models \varphi[\vec{a}]$, với mọi $\vec{a}$ trong $A$. Với $\varphi$ nguyên tử, đây là @prop:fol-substructure-qf. Các trường hợp phép nối suy ra từ các mệnh đề của @def:fol-satisfaction và giả thiết quy nạp. Cho $\varphi$ là $\exists y \, \psi(\vec{x}, y)$. Nếu $\mathfrak{A} \models \varphi[\vec{a}]$, thì $\mathfrak{A} \models \psi[\vec{a}, b]$ với một $b \in A$ nào đó, nên $\mathfrak{B} \models \psi[\vec{a}, b]$ theo giả thiết quy nạp, và $\mathfrak{B} \models \varphi[\vec{a}]$. Nếu $\mathfrak{B} \models \varphi[\vec{a}]$, thì tiêu chuẩn cho $b \in A$ với $\mathfrak{B} \models \psi[\vec{a}, b]$. Theo giả thiết quy nạp $\mathfrak{A} \models \psi[\vec{a}, b]$, nên $\mathfrak{A} \models \varphi[\vec{a}]$. Cho $\varphi$ là $\forall y \, \psi(\vec{x}, y)$. Khi đó $\mathfrak{B} \models \varphi[\vec{a}]$ sai khi và chỉ khi $\mathfrak{B} \models \exists y \, \neg \psi[\vec{a}]$. Theo tiêu chuẩn áp dụng cho $\neg \psi$, điều này đúng khi và chỉ khi $\mathfrak{B} \models \neg \psi[\vec{a}, b]$ với một $b \in A$ nào đó. Theo giả thiết quy nạp, điều này đúng khi và chỉ khi $\mathfrak{A} \models \neg \psi[\vec{a}, b]$ với một $b \in A$ nào đó, tức là khi và chỉ khi $\mathfrak{A} \models \varphi[\vec{a}]$ sai.
 :::
 
+::: lean thm:lsk-tarski-vaught
+:::
+
 ::: figure fig:lsk-tarski-vaught {fig=f2-lsk-tarski-vaught width=0.9}
 Tiêu chuẩn Tarski-Vaught. Miền $A$ là một phần của $B$. Với các tham số $\vec{a}$ trong $A$, công thức $\varphi(\vec{a}, y)$ có các nhân chứng trong $B$ (các chấm). Tiêu chuẩn đòi hỏi ít nhất một nhân chứng nằm trong $A$, như chấm đặc. Nếu mọi nhân chứng nằm ngoài $A$, như với công thức $\exists y \, (y < x)$ tại $0$ trong $\mathbb{N} \subseteq \mathbb{Z}$, thì $\mathfrak{A}$ không phải là một cấu trúc con sơ cấp.
 :::
@@ -74,6 +83,9 @@ Cho $\mathfrak{A}$ và $\mathfrak{B}$ là các $\mathcal{L}$-cấu trúc. Một 
 $$ \mathfrak{A} \models \varphi[a_1, \dots, a_n] \quad \text{khi và chỉ khi} \quad \mathfrak{B} \models \varphi[h(a_1), \dots, h(a_n)] . $$
 :::
 
+::: lean def:lsk-elementary-embedding
+:::
+
 Một phép nhúng sơ cấp là đơn ánh: áp dụng định nghĩa cho $x_1 = x_2$. Với các công thức nguyên tử $c = x_1$, $f(x_1, \dots, x_n) = x_{n + 1}$ và $R(x_1, \dots, x_n)$, ta suy ra ảnh $h[A]$ là miền của một cấu trúc con của $\mathfrak{B}$ và $h$ là một đẳng cấu từ $\mathfrak{A}$ lên cấu trúc con đó. Ảnh này là một cấu trúc con sơ cấp của $\mathfrak{B}$. Ngược lại, ánh xạ bao hàm của một cấu trúc con sơ cấp là một phép nhúng sơ cấp, và mỗi đẳng cấu cũng vậy. Vậy một phép nhúng sơ cấp là một đẳng cấu lên một cấu trúc con sơ cấp. Các siêu lũy thừa cho ta các phép nhúng sơ cấp.
 
 ::: proposition prop:lsk-diagonal (Phép nhúng đường chéo)
@@ -82,6 +94,9 @@ Cho $\mathfrak{B}$ là một $\mathcal{L}$-cấu trúc và $U$ là một siêu l
 
 ::: proof
 Cho $\varphi(x_1, \dots, x_n)$ là một công thức và $b_1, \dots, b_n \in B$, và cho $\hat{b}_k$ là hàm hằng có giá trị $b_k$. Trong mỗi cột $i$, cấu trúc là $\mathfrak{B}$ và các giá trị là $b_1, \dots, b_n$. Vậy $\| \varphi[\hat{b}_1, \dots, \hat{b}_n] \|$ là $I$ nếu $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$, và là $\emptyset$ nếu ngược lại. Theo @thm:lsk-los, $\mathfrak{B}^I / U \models \varphi[d(b_1), \dots, d(b_n)]$ khi và chỉ khi $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$.
+:::
+
+::: lean prop:lsk-diagonal
 :::
 
 Trong @ex:lsk-ultrapower-n, $d(n)$ là giá trị của $\bar{n}$, nên giá trị của các số hạng số tạo thành một cấu trúc con sơ cấp của $\mathfrak{M}$, đẳng cấu với $\mathfrak{N}$. Cũng như vậy, trường $\mathfrak{R}$ các số thực nhúng sơ cấp vào siêu lũy thừa của @sec:lsk-ultraproducts chứa phần tử vô cùng bé $\varepsilon$.

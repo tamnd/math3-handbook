@@ -1,7 +1,7 @@
 ---
 title: Những gì số học Peano chứng minh được
 source: content/F2-logic/10-peano-arithmetic/03-pa-proves.md
-source_hash: "f9288381"
+source_hash: "7f2a78a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ $$ \forall x < t \; \varphi \quad \text{thay cho} \quad \forall x \, (x < t \to 
 
 ::: definition def:pa-delta-zero (Công thức bị chặn)
 Các **công thức bị chặn**, hay các công thức $\Delta_0$, của $\mathcal{L}_A$ tạo thành tập công thức nhỏ nhất chứa các công thức nguyên tử và đóng với các phép nối và với các lượng từ bị chặn $\forall x < t$ và $\exists x < t$.
+:::
+
+::: lean def:pa-delta-zero
 :::
 
 Công thức $\exists z < S(y) \; (x \cdot z = y)$ nói rằng $x$ chia hết $y$. Công thức

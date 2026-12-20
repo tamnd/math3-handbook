@@ -18,6 +18,9 @@ For a well-order $(W, <)$ and $a \in W$, the segment $W_a = \{x \in W : x < a\}$
 2. Suppose $\varphi(\gamma)$ fails for some ordinal $\gamma$. By separation, $S = \{\beta \in \gamma + 1 : \neg \varphi(\beta)\}$ is a set. It is a nonempty set of ordinals, as $\gamma \in S$, so it has a least element $\alpha$ by @prop:wo-sup. Each $\beta < \alpha$ is in $\gamma + 1$ and not in $S$, so $\varphi(\beta)$ holds. The hypothesis gives $\varphi(\alpha)$, a contradiction.
 :::
 
+::: lean thm:tfr-induction
+:::
+
 The principle of the theorem is **transfinite induction**. The hypothesis is the induction step, and there is no separate base case. For the least point $a$ of $W$, the segment $W_a$ is empty, so the step for $a$ asks you to prove $a \in A$ with no help.
 
 Part 2 is a statement about the class of all ordinals, which is not a set (@thm:wo-burali-forti). So it is a schema: one theorem for each formula $\varphi$. The proof moves to the set $\gamma + 1$ to find a least counterexample, since the class of all counterexamples need not be a set.
@@ -37,6 +40,9 @@ Then $\varphi(\alpha)$ holds for each ordinal $\alpha$.
 
 ::: proof
 We check the hypothesis of @thm:tfr-induction. Let $\alpha$ be an ordinal with $\varphi(\beta)$ for all $\beta < \alpha$. If $\alpha = 0$, then $\varphi(\alpha)$ holds by 1. If $\alpha = \beta + 1$, then $\beta < \alpha$, so $\varphi(\beta)$ holds, and 2 gives $\varphi(\alpha)$. If $\alpha$ is a limit, 3 gives $\varphi(\alpha)$.
+:::
+
+::: lean prop:tfr-induction-three
 :::
 
 ::: example ex:tfr-increasing (Increasing maps go up)

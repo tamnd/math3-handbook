@@ -14,6 +14,9 @@ $$ \forall x \, \bigl( x \ne \emptyset \to \exists y \, (y \in x \wedge y \cap x
 It is also called the axiom of regularity.
 :::
 
+::: lean def:zfc-foundation
+:::
+
 This is the same as the well-ordering principle of F1 (@thm:well-ordering), with $\in$ in place of $<$: each nonempty set has an element with nothing below it in the set. @fig:zfc-foundation shows a set and its $\in$-minimal elements. Foundation does not say that the $\in$-minimal element is unique. A set can have several.
 
 ::: figure fig:zfc-foundation {fig=f3-zfc-foundation width=0.9}
@@ -32,6 +35,9 @@ Assume foundation. Then:
 2. Let $a \in b$ and $b \in a$. Apply foundation to $\{a, b\}$, and let $y$ be an $\in$-minimal element. If $y = a$, then $b \in a \cap \{a, b\}$. If $y = b$, then $a \in b \cap \{a, b\}$. Both are contradictions.
 :::
 
+::: lean thm:zfc-no-self-member
+:::
+
 The same argument forbids each finite loop $a_1 \in a_2 \in \dots \in a_n \in a_1$ (@exr:zfc-no-loops). It also forbids an infinite descending chain $\dots \in a_2 \in a_1 \in a_0$: the set $\{a_0, a_1, a_2, \dots\}$ is a set by replacement on $\omega$, and it has no $\in$-minimal element. In the other direction, with the axiom of choice, a set with no infinite descending chain has an $\in$-minimal element. So foundation says that each descent along $\in$ ends after finitely many steps. Chapter 4 makes this exact as a theorem about well-founded relations, and Chapter 10 proves that each set is in some level $V_\alpha$ of the cumulative hierarchy.
 
 ::: pitfall
@@ -44,6 +50,9 @@ Foundation does not help to prove that sets exist. Its use is the other way: it 
 The **axiom of choice** states that for each set $\mathcal{F}$ of nonempty sets there is a function $f$ with domain $\mathcal{F}$ such that $f(X) \in X$ for each $X \in \mathcal{F}$. Such an $f$ is a *choice function* for $\mathcal{F}$.
 :::
 
+::: lean def:zfc-choice
+:::
+
 If $\mathcal{F}$ is finite, we do not need an axiom: one choice for each set, by induction on the number of sets, gives the function. If each set in $\mathcal{F}$ is a set of natural numbers, we do not need the axiom either: let $f(X)$ be the least element of $X$. The axiom is necessary for infinite families with no rule to pick an element. A standard example is a choice of one sock from each pair in an infinite set of pairs of socks, where the two socks of a pair are the same.
 
 Choice is different from the other axioms in one way. The other axioms that give sets say what the set is: separation gives $\{x \in A : \varphi(x)\}$, union gives $\bigcup A$, and so on. Choice says that a function exists, but not which one. This made it a subject of debate after Zermelo used it in 1904 to prove that each set can be well-ordered [@zermelo1904]. Chapter 7 proves that choice is equivalent to the well-ordering theorem and to Zorn's lemma, and gives the results in algebra and analysis that depend on it.
@@ -52,6 +61,9 @@ Choice is different from the other axioms in one way. The other axioms that give
 
 ::: definition def:zfc-zfc (ZFC)
 **ZFC** is the theory in the language $\{\in\}$ with these axioms: extensionality, separation (a schema), pairing, union, power set, infinity, replacement (a schema), foundation and choice. The theory ZF is ZFC without choice.
+:::
+
+::: lean def:zfc-zfc
 :::
 
 The letters are for Zermelo, Fraenkel and choice. The table lists the axioms and what each one gives.

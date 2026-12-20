@@ -16,6 +16,9 @@ For ordinals $\alpha$ and $\beta$, the power $\alpha^\beta$ is defined by recurs
 This operation is **ordinal exponentiation**.
 :::
 
+::: lean def:oar-exponentiation
+:::
+
 The case $\alpha = 0$ is special in case 3. With the supremum, $0^\omega$ would be $\sup \{1, 0, 0, \dots\} = 1$, and the definition sets it to $0$ instead, so that $0^\beta = 0$ for each $\beta > 0$.
 
 For natural numbers this is the usual power. Case 3 gives a first surprise:
@@ -86,6 +89,9 @@ $$
 $$
 
 For $\alpha = 0$, both sides of part 2 are $0$ unless $\beta = \gamma = 0$, when both are $1$. Part 3 is an induction on $\gamma$ in the same way, with part 2 in the successor step: $(\alpha^\beta)^{\gamma + 1} = \alpha^{\beta \cdot \gamma} \cdot \alpha^\beta = \alpha^{\beta \cdot \gamma + \beta} = \alpha^{\beta \cdot (\gamma + 1)}$.
+:::
+
+::: lean prop:oar-exp-laws
 :::
 
 By parts 4 and 7, the map $\beta \mapsto \alpha^\beta$ is a normal function for $\alpha > 1$. One law of the natural numbers fails: $(\alpha \cdot \beta)^\gamma$ need not be $\alpha^\gamma \cdot \beta^\gamma$. For

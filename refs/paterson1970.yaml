@@ -1,0 +1,11 @@
+key: paterson1970
+type: article
+authors: [Michael S. Paterson]
+title: Unsolvability in 3 x 3 matrices
+journal: Studies in Applied Mathematics
+volume: 49
+year: 1970
+pages: 105-107
+doi: 10.1002/sapm1970491105
+open: false
+note: Proves that the mortality of finite sets of 3 by 3 integer matrices is undecidable, by a reduction from the Post correspondence problem.

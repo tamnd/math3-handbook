@@ -1,0 +1,12 @@
+key: chvatalsankoff1975
+type: article
+authors: [Václav Chvátal, David Sankoff]
+title: Longest common subsequences of two random sequences
+journal: Journal of Applied Probability
+volume: 12
+number: 2
+year: 1975
+pages: 306-315
+doi: 10.2307/3212444
+open: false
+note: Proves that the mean length of a longest common subsequence of two random words grows linearly, and bounds the constant.

@@ -13,6 +13,9 @@ Let $\varphi$ and $\psi$ be formulas, $x$ a variable and $t$ a term.
 $$ \dfrac{\varphi[t/x]}{\exists x \, \varphi}\ {\exists}\mathrm{I} \qquad \dfrac{\exists x \, \varphi \quad \begin{matrix} [\varphi]^{n} \\ \vdots \\ \psi \end{matrix}}{\psi}\ {\exists}\mathrm{E}^{n} $$
 :::
 
+::: lean def:fnd-exists-rules
+:::
+
 The rule ${\exists}\mathrm{I}$ is the second part of @cor:fol-instance read as a rule. The term $t$ is the witness. In ${\exists}\mathrm{E}$ the eigenvariable $x$ plays the role of the name $c$ of F1. The assumption $\varphi$ says that $x$ is a witness, and the condition says that the name is new: no other open assumption speaks about $x$, and the conclusion $\psi$ does not mention it. The first premise $\exists x \, \varphi$ is the major premise, and its derivation may have open assumptions in which $x$ is free; the condition does not look at them.
 
 @fig:fnd-exists-elim draws the rule with a box around the derivation of the second premise. Inside the box, $x$ is the witness, and we may use $\varphi$ as often as we like. Outside the box, nothing may depend on the choice of $x$. This is the box of the layout in lines of @sec:pnd-checking, with the eigenvariable written at its top.

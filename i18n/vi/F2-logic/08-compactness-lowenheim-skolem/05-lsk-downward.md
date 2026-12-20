@@ -1,7 +1,7 @@
 ---
 title: Định lý Löwenheim-Skolem đi xuống
 source: content/F2-logic/08-compactness-lowenheim-skolem/05-lsk-downward.md
-source_hash: "b7cdbe0c"
+source_hash: "e6cd7337"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cấu trúc có thể lớn, trong khi một ngôn ngữ đếm được c
 
 ::: definition def:lsk-skolem-function (Hàm Skolem)
 Cho $\mathfrak{B}$ là một $\mathcal{L}$-cấu trúc và $\varphi(x_1, \dots, x_n, y)$ là một công thức. Một **hàm Skolem** cho $\varphi$ trong $\mathfrak{B}$ là một hàm $f_{\varphi} \colon B^n \to B$ sao cho với mọi $b_1, \dots, b_n \in B$: nếu $\mathfrak{B} \models \exists y \, \varphi[b_1, \dots, b_n]$, thì $\mathfrak{B} \models \varphi[b_1, \dots, b_n, f_{\varphi}(b_1, \dots, b_n)]$.
+:::
+
+::: lean def:lsk-skolem-function
 :::
 
 Với $n = 0$, một hàm Skolem là một phần tử của $B$, một nhân chứng cho câu $\exists y \, \varphi$ nếu câu đó có nhân chứng. Hàm Skolem tồn tại: với mỗi bộ $\vec{b}$ có $\mathfrak{B} \models \exists y \, \varphi[\vec{b}]$, tập các nhân chứng không rỗng, và ta chọn một phần tử của nó. Với các bộ còn lại, ta chọn một phần tử bất kỳ của $B$. Nói chung không có quy tắc nào chọn ra các nhân chứng, nên bước này dùng tiên đề chọn (@rem:card-axiom-of-choice). Trong một số cấu trúc thì có quy tắc như vậy. Trong $\mathfrak{N}$ ta có thể lấy nhân chứng nhỏ nhất, và trong @ex:lsk-q-in-r chứng minh đã cho một nhân chứng hữu tỉ theo một quy tắc.
@@ -34,6 +37,9 @@ Mỗi $A_k$ đếm được, bằng quy nạp theo $k$. Tập $A_0$ đếm đư�
 Tiếp theo, $A$ là miền của một cấu trúc con của $\mathfrak{B}$. Cho $f$ là một ký hiệu hàm $n$ ngôi và $a_1, \dots, a_n \in A$. Vì các giai đoạn tăng dần, mọi $a_i$ nằm trong cùng một giai đoạn $A_k$. Công thức $f(x_1, \dots, x_n) = y$ có đúng một nhân chứng, đó là $f^{\mathfrak{B}}(a_1, \dots, a_n)$, nên hàm Skolem cho ra nó, và nó nằm trong $A_{k + 1}$. Cũng như vậy, công thức $c = y$ đưa $c^{\mathfrak{B}}$ vào $A_1$. Vậy $A$ chứa các hằng và đóng với các hàm của $\mathfrak{B}$, và $A$ không rỗng. Gọi $\mathfrak{A}$ là cấu trúc con của $\mathfrak{B}$ có miền $A$.
 
 Cuối cùng, ta áp dụng tiêu chuẩn Tarski-Vaught (@thm:lsk-tarski-vaught). Cho $a_1, \dots, a_n \in A$ và $\mathfrak{B} \models \exists y \, \varphi[a_1, \dots, a_n]$. Mọi $a_i$ nằm trong cùng một giai đoạn $A_k$, nên $b = f_{\varphi}(a_1, \dots, a_n)$ nằm trong $A_{k + 1} \subseteq A$, và $\mathfrak{B} \models \varphi[a_1, \dots, a_n, b]$. Vậy $\mathfrak{A} \preccurlyeq \mathfrak{B}$, và $X \subseteq A_0 \subseteq A$.
+:::
+
+::: lean thm:lsk-downward
 :::
 
 ::: figure fig:lsk-skolem-hull {fig=f2-lsk-skolem-hull width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: Tính phạm trù và tiêu chuẩn Vaught
 source: content/F2-logic/09-definability-theories/03-dfn-categoricity.md
-source_hash: "ef7b8d11"
+source_hash: "ea5bafd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 \forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y)) , \qquad \forall x \, \exists y \, (y < x) , \qquad \forall x \, \exists y \, (x < y) .
 $$
 Câu đầu tiên nói rằng thứ tự là *trù mật*, và hai câu kia nói rằng không có phần tử nhỏ nhất và không có phần tử lớn nhất. Gọi $\mathrm{DLO}$ là lý thuyết được tiên đề hóa bởi ba câu này cùng ba tiên đề của thứ tự tuyến tính.
+:::
+
+::: lean def:dfn-dlo
 :::
 
 Các số hữu tỉ $(\mathbb{Q}, <)$ và các số thực $(\mathbb{R}, <)$ là các mô hình của $\mathrm{DLO}$, và mỗi khoảng mở của chúng cũng vậy. Thứ tự $(\mathbb{Z}, <)$ không trù mật, vì không số nguyên nào nằm giữa $0$ và $1$. Một mô hình của $\mathrm{DLO}$ là vô hạn: từ một phần tử $a$, các tiên đề cho $b > a$, rồi $c > b$, v.v.
@@ -45,6 +48,9 @@ Cho $(A, <)$ và $(B, <)$ là các mô hình đếm được. Chúng vô hạn, 
 Gọi $p$ là hợp của mọi $p_k$. Nó là một ánh xạ, vì các $p_k$ mở rộng lẫn nhau. Nó giữ thứ tự, vì hai điểm bất kỳ của miền xác định của nó nằm trong miền xác định của một $p_k$ nào đó. Các bước tiến đưa $a_0, \dots, a_n$ vào miền xác định chậm nhất ở bước $2n + 1$, vì mỗi bước tiến lấy phần tử đầu tiên còn thiếu. Vậy miền xác định là $A$, và nhờ các bước lùi, tập giá trị là $B$. Vậy $p$ là một song ánh từ $A$ lên $B$ giữ thứ tự. Ánh xạ ngược của nó cũng giữ thứ tự: nếu $p(a) < p(a')$, thì $a' < a$ và $a' = a$ đều không thể xảy ra. Vậy $p$ là một đẳng cấu.
 :::
 
+::: lean thm:dfn-cantor
+:::
+
 @fig:dfn-back-and-forth cho thấy một bước tiến và một bước lùi. Phương pháp này được gọi là **phương pháp tiến lùi**. Một chứng minh chỉ dùng các bước tiến cho một ánh xạ xác định trên toàn bộ $A$ và giữ thứ tự, nhưng nó có thể bỏ sót các điểm của $B$. Các bước lùi làm cho ánh xạ là toàn ánh.
 
 ::: figure fig:dfn-back-and-forth {fig=f2-dfn-back-and-forth width=0.95}
@@ -57,6 +63,9 @@ Hai bước của chứng minh @thm:dfn-cantor, với hai cặp đã được gh
 Cho $K$ là một tập vô hạn. Một lý thuyết $T$ là một **lý thuyết phạm trù** ở cỡ của $K$ khi $T$ có một mô hình mà miền của nó song ánh với $K$, và hai mô hình như vậy bất kỳ đều đẳng cấu với nhau. Nó là *phạm trù đếm được* khi điều này đúng với $K = \mathbb{N}$.
 :::
 
+::: lean def:dfn-categorical
+:::
+
 Theo @thm:dfn-cantor, $\mathrm{DLO}$ là phạm trù đếm được. Nó không phạm trù ở cỡ của $\mathbb{R}$. Các thứ tự $(\mathbb{R}, <)$ và $\mathbb{R} \setminus \{0\}$ với thứ tự thông thường đều là mô hình, và cả hai đều có cỡ của $\mathbb{R}$. Trong $(\mathbb{R}, <)$, mỗi tập không rỗng có cận trên thì có cận trên nhỏ nhất. Trong thứ tự thứ hai, tập các số âm có cận trên $1$ nhưng không có cận trên nhỏ nhất. Một đẳng cấu giữ các cận trên nhỏ nhất, nên hai thứ tự này không đẳng cấu với nhau.
 
 ::: theorem thm:dfn-vaught (Tiêu chuẩn Vaught)
@@ -67,12 +76,18 @@ Cho $\mathcal{L}$ đếm được, và cho $T$ là một lý thuyết trong $\ma
 Giả sử $T$ không đầy đủ. Khi đó có một câu $\sigma$ với $T \not\models \sigma$ và $T \not\models \neg \sigma$. Vậy $T \cup \{\neg \sigma\}$ và $T \cup \{\sigma\}$ đều có mô hình, và các mô hình này vô hạn, vì $T$ không có mô hình hữu hạn. Theo @cor:lsk-no-fixed-size, mỗi lý thuyết trong hai lý thuyết này có một mô hình mà miền của nó song ánh với $K$. Cả hai mô hình đều là mô hình của $T$, nên chúng đẳng cấu với nhau. Nhưng một mô hình thỏa $\sigma$ còn mô hình kia thì không, điều này mâu thuẫn với @thm:fol-isomorphism-invariance.
 :::
 
+::: lean thm:dfn-vaught
+:::
+
 ::: proposition prop:dfn-dlo-complete (DLO là đầy đủ)
 Lý thuyết $\mathrm{DLO}$ là đầy đủ. Vậy $\operatorname{Th}(\mathbb{Q}, <) = \operatorname{Th}(\mathbb{R}, <) = \mathrm{DLO}$, và $(\mathbb{Q}, <) \equiv (\mathbb{R}, <)$.
 :::
 
 ::: proof
 Lý thuyết $\mathrm{DLO}$ có mô hình $(\mathbb{Q}, <)$, nó không có mô hình hữu hạn, và nó phạm trù đếm được theo @thm:dfn-cantor. Theo @thm:dfn-vaught, nó đầy đủ. Phần còn lại suy ra từ @prop:dfn-complete-iff-equivalent.
+:::
+
+::: lean prop:dfn-dlo-complete
 :::
 
 Vậy các câu của $\{<\}$ đúng trong $(\mathbb{Q}, <)$ đúng là những câu suy ra từ sáu tiên đề. Để quyết định $(\mathbb{Q}, <)$ có thỏa $\sigma$ hay không, ta có thể nhìn vào một mô hình bất kỳ của $\mathrm{DLO}$, ở cỡ bất kỳ. @sec:dfn-quantifier-elimination cho một chứng minh thứ hai của @prop:dfn-dlo-complete, chứng minh này còn cho một thuật toán.
@@ -87,6 +102,9 @@ Cho $p$ là $0$ hoặc một số nguyên tố. Hai trường đóng đại số
 
 ::: proof
 Ta lấy khẳng định thứ nhất từ đại số. Với khẳng định thứ hai, $\mathrm{ACF}_p$ có một mô hình: với $p = 0$ là trường $\mathbb{C}$, và với $p$ nguyên tố là một bao đóng đại số của $\mathbb{F}_p$. Nó không có mô hình hữu hạn. Nếu $K = \{c_1, \dots, c_n\}$ là một trường hữu hạn, thì đa thức $(x - c_1) \cdots (x - c_n) + 1$ nhận giá trị $1$ tại mỗi phần tử, nên nó không có nghiệm trong $K$. Ngôn ngữ $\mathcal{L}_{\mathrm{ring}}$ đếm được. Theo @thm:dfn-vaught, $\mathrm{ACF}_p$ đầy đủ.
+:::
+
+::: lean prop:dfn-acf-complete
 :::
 
 $\mathrm{ACF}_0$ không phạm trù đếm được. Trường các số phức là nghiệm của các đa thức với hệ số hữu tỉ là đếm được và đóng đại số. Một bao đóng đại số của trường các hàm hữu tỉ $\mathbb{Q}(t)$ cũng đếm được, và nó chứa phần tử $t$, phần tử này không là nghiệm của đa thức nào như vậy. Một đẳng cấu trường là ánh xạ đồng nhất trên $\mathbb{Q}$, nên nó giữ tính chất này, và hai trường đó không đẳng cấu với nhau.

@@ -20,4 +20,7 @@ Let the variables form any set $V$. Each consistent set of formulas is contained
 Let $\Gamma$ be consistent, and let $P$ be the set of the consistent sets that contain $\Gamma$, ordered by $\subseteq$. It is not empty, since $\Gamma \in P$. Let $C$ be a nonempty [[chain-in-order|chain]] in $P$ (@def:fld-chain), and let $U$ be the union of its members. If $U \vdash \bot$, then a finite subset $\{\psi_1, \dots, \psi_k\}$ of $U$ derives $\bot$. Each $\psi_i$ lies in a member $C_i$ of $C$, and since $C$ is a chain, one of $C_1, \dots, C_k$ contains the others. That member derives $\bot$ by weakening, which is false. So $U$ is consistent, $U \in P$, and $U$ is an upper bound of $C$. By Zorn's lemma (@thm:fld-zorn), $P$ has a maximal element $\Gamma^*$. If $\Gamma^* \cup \{\varphi\}$ were consistent for some $\varphi \notin \Gamma^*$, it would be a larger member of $P$. So $\Gamma^*$ is maximal consistent.
 :::
 
+::: lean thm:psc-lindenbaum-zorn
+:::
+
 The proofs of the truth lemma, of completeness and of compactness do not use that $V$ is countable. With @thm:psc-lindenbaum-zorn in place of @thm:psc-lindenbaum, they hold for any set of variables. Then the map of @ex:psc-four-colors can have any number of countries, and an infinite graph can be colored with $k$ colors when each of its finite subgraphs can (@exr:psc-three-colors). Chapter 7 uses the same proof for first-order languages of any size.

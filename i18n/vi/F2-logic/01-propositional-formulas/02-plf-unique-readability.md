@@ -1,7 +1,7 @@
 ---
 title: Cây cấu tạo và tính đọc duy nhất
 source: content/F2-logic/01-propositional-formulas/02-plf-unique-readability.md
-source_hash: "0ab9cb9b"
+source_hash: "dd2231c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một cách đọc của một công thức là một cây. Gốc chứa phép n
 
 ::: definition def:plf-formation-tree (Cây cấu tạo)
 Một **cây cấu tạo** là một cây có gốc hữu hạn trong đó mỗi nút có một nhãn và các nút con của nó được xếp thứ tự từ trái sang phải, như sau. Một lá được gán nhãn bằng một biến hoặc bằng $\bot$. Một nút có nhãn $\neg$ có một nút con. Một nút có nhãn là một phép nối hai ngôi có hai nút con, một nút bên trái và một nút bên phải. *Xâu của một cây* được định nghĩa từ dưới lên. Một lá cho nhãn của nó. Một nút $\neg$ có nút con mang xâu $\psi$ cho $\neg \psi$, và một nút $\circ$ có các nút con mang các xâu $\psi$ và $\chi$ cho $(\psi \circ \chi)$.
+:::
+
+::: lean def:plf-formation-tree
 :::
 
 Xâu của một cây cấu tạo là một công thức. Mỗi công thức là xâu của một cây cấu tạo nào đó: đi theo một dãy cấu tạo, và dựng một cây cho mỗi xâu từ các cây của những xâu đứng trước. @fig:plf-opening cho thấy cây của $((p \wedge q) \to \neg r)$. Câu hỏi là một công thức có thể là xâu của hai cây khác nhau hay không. Không có dấu ngoặc, hai cách đọc của $p \wedge q \vee r$ là hai cây như thế. Có dấu ngoặc, điều này không thể xảy ra.
@@ -53,6 +56,9 @@ Không đoạn đầu thực sự nào của một công thức là một công 
 Xâu rỗng không phải là công thức, vì một dãy cấu tạo không chứa xâu rỗng. Một xâu chỉ gồm $\neg$ không phải là công thức. Theo @lem:plf-forms, nó sẽ là $\neg \psi$ với $\psi$ là một công thức ngắn hơn cùng loại, và theo quy nạp trên độ dài, quá trình này dừng ở xâu rỗng. Bây giờ cho $\tau$ là một đoạn đầu thực sự khác rỗng của một công thức. Theo @lem:plf-parenthesis-count, $c(\tau) > 0$ hoặc $\tau$ chỉ gồm $\neg$. Trong trường hợp thứ nhất, $\tau$ không phải là công thức, vì mỗi công thức có số đếm 0. Trong trường hợp thứ hai, nó cũng không phải là công thức.
 :::
 
+::: lean cor:plf-no-prefix
+:::
+
 ## Tính đọc duy nhất
 
 ::: theorem thm:plf-unique-readability (Tính đọc duy nhất)
@@ -70,6 +76,9 @@ Nếu $\varphi = \neg \psi$ thì $\psi$ là $\varphi$ bỏ đi ký hiệu đầu
 Cho $\varphi = (\psi \circ \chi) = (\psi' \circ' \chi')$ với các công thức $\psi, \chi, \psi', \chi'$ và các phép nối hai ngôi $\circ, \circ'$. Bỏ ký hiệu đầu tiên. Khi đó các công thức $\psi$ và $\psi'$ đều bắt đầu tại ký hiệu thứ hai của $\varphi$, nên một trong hai là một đoạn đầu của công thức kia. Theo @cor:plf-no-prefix, không công thức nào là một đoạn đầu thực sự của công thức kia, nên $\psi = \psi'$. Ký hiệu tiếp theo cho $\circ = \circ'$. Phần còn lại là $\chi)$ và $\chi')$, nên $\chi = \chi'$.
 :::
 
+::: lean thm:plf-unique-readability
+:::
+
 Dạng của một công thức không nguyên tử cho ta *phép nối chính* của nó: $\neg$ đối với $\neg \psi$, và $\circ$ đối với $(\psi \circ \chi)$. Định lý nói rằng phép nối chính và các phần được xác định tốt.
 
 ::: corollary cor:plf-unique-tree (Mỗi công thức một cây)
@@ -78,6 +87,9 @@ Mỗi công thức là xâu của đúng một cây cấu tạo.
 
 ::: proof
 Bằng quy nạp mạnh theo độ dài của $\varphi$. Nếu $\varphi$ là nguyên tử, cây là một lá có nhãn $\varphi$. Nếu $\varphi = \neg \psi$, gốc của mọi cây cho $\varphi$ có nhãn $\neg$, và cây con của nó là một cây cho $\psi$; theo @thm:plf-unique-readability, $\psi$ là duy nhất, và theo giả thiết quy nạp, nó có một cây. Trường hợp $(\psi \circ \chi)$ giống vậy với hai cây con.
+:::
+
+::: lean cor:plf-unique-tree
 :::
 
 Vậy ta có thể nói về *cái* cây cấu tạo của một công thức. Từ nay ta chuyển qua lại giữa một công thức và cây của nó mà không bình luận gì thêm. Đây là nghĩa mà theo đó tính chất **tính đọc duy nhất** đúng cho các công thức: mỗi công thức có một cây.

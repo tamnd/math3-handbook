@@ -24,6 +24,9 @@ A **first-order language** $\mathcal{L}$ is a set of further symbols, disjoint f
 A **constant symbol**, a **function symbol** and a **relation symbol** are the symbols of these three kinds. A function or relation symbol with arity $n$ is $n$-ary; with arity $1$ or $2$ it is unary or binary.
 :::
 
+::: lean def:fol-language
+:::
+
 We write $x$, $y$, $z$, $u$ and $w$ for variables, as we wrote $p$, $q$ and $r$ for propositional variables. Each variable is one symbol. A constant symbol will name one object, an $n$-ary function symbol an operation with $n$ inputs, and an $n$-ary relation symbol a relation between $n$ objects. But the language itself gives no meaning. It is a list of symbols with their arities, and @sec:fol-structures adds the meaning.
 
 The equality symbol is a logical symbol, and it will always mean equality. A relation symbol is also called a predicate symbol, since a unary relation symbol stands for a predicate (@def:predicate).
@@ -50,6 +53,9 @@ Let $\mathcal{L}$ be a language. A *construction sequence of terms* is a finite 
 2. $f \tau_{i_1} \tau_{i_2} \cdots \tau_{i_n}$ for an $n$-ary function symbol $f$ of $\mathcal{L}$ and indices $i_1, \dots, i_n < k$.
 
 A **term** of $\mathcal{L}$ is the last string of some construction sequence of terms.
+:::
+
+::: lean def:fol-term
 :::
 
 As for formulas, each string in a construction sequence of terms is a term. Each term is a variable, a constant symbol, or $f t_1 \cdots t_n$ for an $n$-ary $f$ and shorter terms $t_1, \dots, t_n$. Conversely, these strings are terms. So the set of terms is the smallest set of strings that contains the variables and the constant symbols and is closed under the function symbols. A term with no variables is a *closed term*.
@@ -90,6 +96,9 @@ Each term $t$ is of exactly one of the forms: a variable, a constant symbol, or 
 
 ::: proof
 The first symbol of $t$ decides the form, and in the last case it is $f$. Suppose that $f t_1 \cdots t_n = f u_1 \cdots u_n$ with terms $t_i$ and $u_i$. Remove $f$: the strings $t_1 \cdots t_n$ and $u_1 \cdots u_n$ are equal. Then one of $t_1$ and $u_1$ is an initial segment of the other, so $t_1 = u_1$ by @cor:fol-term-no-prefix. Remove $t_1$ from both strings and repeat the argument for $t_2$ and $u_2$, and so on up to $t_n = u_n$.
+:::
+
+::: lean thm:fol-unique-readability
 :::
 
 So each term has one formation tree, as each propositional formula had by @cor:plf-unique-tree. The leaves are the variables and constant symbols, and each inner node is a function symbol with one child for each argument. @fig:fol-term-tree shows the tree of the term of @ex:fol-term.

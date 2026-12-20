@@ -1,7 +1,7 @@
 ---
 title: Cặp có thứ tự như những tập hợp
 source: content/F3-set-theory/02-relations-naturals/01-zrel-pairs.md
-source_hash: "db19c60b"
+source_hash: "5ff04b66"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong F1, một cặp có thứ tự $(a, b)$ là một loại đối tượng m
 Với các tập $a$ và $b$, **cặp Kuratowski** của $a$ và $b$ là tập
 $$ (a, b) = \{\{a\}, \{a, b\}\} . $$
 Ta gọi $a$ là *tọa độ thứ nhất* và $b$ là *tọa độ thứ hai* của nó.
+:::
+
+::: lean def:zrel-kuratowski-pair
 :::
 
 Cặp này tồn tại nhờ tiên đề cặp, dùng ba lần: một lần cho $\{a\} = \{a, a\}$, một lần cho $\{a, b\}$, và một lần cho tập gồm hai tập này. @fig:zrel-kuratowski vẽ nó thành một cây. Tọa độ thứ nhất $a$ nằm trong cả hai phần tử của cặp, còn tọa độ thứ hai $b$ chỉ nằm trong một phần tử, trừ khi $b = a$.
@@ -45,6 +48,9 @@ Nếu $a = c$ và $b = d$ thì hai cặp được dựng từ cùng các tập, 
 Trường hợp $a = b$. Khi đó $(a, b) = \{\{a\}\}$ có một phần tử. Vậy $(c, d)$ có một phần tử, và $\{c\} = \{c, d\}$, suy ra $c = d$. Khi đó $\{\{a\}\} = \{\{c\}\}$, nên $\{a\} = \{c\}$ và $a = c$. Vậy $a = b = c = d$.
 
 Trường hợp $a \ne b$. Khi đó $(a, b)$ có hai phần tử, nên $(c, d)$ có hai phần tử, và $c \ne d$. Phần tử $\{a\}$ của $(a, b)$ có một phần tử, nên trong $(c, d)$ nó phải là phần tử có một phần tử, tức là $\{c\}$. Vậy $\{a\} = \{c\}$ và $a = c$. Các phần tử còn lại cũng phải bằng nhau: $\{a, b\} = \{c, d\} = \{a, d\}$. Vì $b \ne a$ và $b \in \{a, d\}$, ta được $b = d$.
+:::
+
+::: lean thm:zrel-pair
 :::
 
 Vậy cặp Kuratowski thỏa @def:sets-ordered-pair, và từ đây “cặp có thứ tự” nghĩa là tập này. Một chứng minh trong F1 chỉ dùng quy tắc của cặp vẫn là một chứng minh. Tập này có những tính chất khác mà quy tắc không cho, chẳng hạn $\{a\} \in (a, b)$. Không có gì trong toán học phụ thuộc vào chúng, và một cách chọn cặp khác cũng dùng được. @exr:zrel-other-pair đưa ra một cách như vậy.

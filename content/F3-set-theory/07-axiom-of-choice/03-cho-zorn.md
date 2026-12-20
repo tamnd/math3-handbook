@@ -8,6 +8,9 @@ Most proofs in algebra that use choice do not build a well-order. They take a ma
 Let $(P, \le)$ be a partially ordered set. A **chain** in $P$ is a subset $C \subseteq P$ such that $x \le y$ or $y \le x$ for all $x, y \in C$.
 :::
 
+::: lean def:cho-chain
+:::
+
 The empty set is a chain, and so is each set with one element. In a total order each subset is a chain. @fig:cho-chain shows a chain in the subsets of $\{1, 2, 3\}$, and two upper bounds of it.
 
 ::: figure fig:cho-chain {fig=f3-cho-chain width=0.55}
@@ -24,6 +27,9 @@ We call this statement **Zorn's lemma**. A2, Chapter 1 used it as an axiom. The 
 Suppose that $P$ has no maximal element. Let $C$ be a chain, and let $u$ be an upper bound of $C$. Since $u$ is not maximal, there is $v$ with $u < v$, and $v$ is a strict upper bound of $C$: $c < v$ for each $c \in C$. So the set $U(C)$ of the strict upper bounds of $C$ is nonempty for each chain $C$.
 
 Let $g$ be a choice function for the nonempty subsets of $P$. By transfinite recursion, let $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$, as long as $\{x_\beta : \beta < \alpha\}$ is a chain. By induction on $\alpha$, it is always a chain: each $x_\alpha$ is a strict upper bound of the earlier ones, so $x_\beta < x_\gamma$ for $\beta < \gamma$. So the recursion never stops, and $\alpha \mapsto x_\alpha$ is injective. Its restriction to the Hartogs number $h(P)$ is an injection of $h(P)$ into $P$, which contradicts @thm:crd-hartogs.
+:::
+
+::: lean thm:cho-zorn
 :::
 
 @fig:cho-zorn-proof shows the climb of the proof. It is the proof of @thm:cho-well-ordering in another dress: a choice function makes all the choices, the recursion follows them, and Hartogs' theorem makes the climb stop.

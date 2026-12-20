@@ -8,6 +8,9 @@ On $\omega$, the cofinite sets are the natural large sets. On $\omega_1$ there a
 Let $C \subseteq \kappa$. The set $C$ is *closed* in $\kappa$ if $\alpha \in C$ for each limit ordinal $\alpha < \kappa$ with $\sup(C \cap \alpha) = \alpha$. It is *unbounded* in $\kappa$ if for each $\beta < \kappa$ there is $\gamma \in C$ with $\gamma \ge \beta$. A **club** in $\kappa$ is a closed unbounded subset of $\kappa$.
 :::
 
+::: lean def:club-club
+:::
+
 A set $C$ is closed if and only if $\sup X \in C$ for each nonempty $X \subseteq C$ with $\sup X < \kappa$. If $X$ has a greatest element, $\sup X$ is that element. If not, $\alpha = \sup X$ is a limit ordinal and $\sup (C \cap \alpha) = \alpha$. So the limit of each increasing sequence of points of $C$ is in $C$, if it is below $\kappa$. @fig:club-club shows a club in $\omega_1$.
 
 ::: figure fig:club-club {fig=f3-club-club width=0.9}
@@ -33,6 +36,9 @@ For the bound, let $\beta < \kappa$. We build $\beta_0 < \beta_1 < \dots$ below 
 *Part 2.* The set $\kappa$ is a club. The empty set contains no club, since a club is unbounded and so not empty. A superset of a set that contains a club contains it too. If $A_\xi \supseteq C_\xi$ for $\xi < \lambda < \kappa$, then $\bigcap_\xi A_\xi$ contains the club $\bigcap_\xi C_\xi$, by part 1. A bounded set contains no unbounded set, so it contains no club.
 :::
 
+::: lean thm:club-club-filter
+:::
+
 For $\kappa = \omega_1$, the club filter is closed under countable intersections, and it contains no countable set. Section 9.7 shows that it is not an ultrafilter. Normal functions give many clubs. Chapter 4 defined them on all the ordinals (@def:tfr-normal). Here a function $f : \kappa \to \kappa$ is *normal* if it is strictly increasing and $f(\alpha) = \sup_{\beta < \alpha} f(\beta)$ for each limit $\alpha < \kappa$. As in Chapter 4, $f(\beta) \ge \beta$ for each $\beta$ (@lem:wo-increasing).
 
 ::: proposition prop:club-fixed-points (Clubs from normal functions)
@@ -43,6 +49,9 @@ Let $\kappa$ be a regular uncountable cardinal, and let $f : \kappa \to \kappa$ 
 *The range.* It is unbounded, since $f(\beta) \ge \beta$. Let $\alpha < \kappa$ be a limit with $\sup(\operatorname{ran} f \cap \alpha) = \alpha$. The set $\{\beta : f(\beta) < \alpha\}$ is an initial segment of $\kappa$, so it is an ordinal $\delta$, and $0 < \delta \le \alpha$. If $\delta = \gamma + 1$, then $f(\gamma)$ is the greatest element of $\operatorname{ran} f \cap \alpha$, and the supremum is $f(\gamma) < \alpha$. So $\delta$ is a limit, and $f(\delta) = \sup_{\beta < \delta} f(\beta) = \sup(\operatorname{ran} f \cap \alpha) = \alpha$.
 
 *The fixed points.* Let $\alpha < \kappa$ be a limit with $\sup(D \cap \alpha) = \alpha$, where $D$ is the set of the fixed points. Then $f(\alpha) = \sup_{\beta < \alpha} f(\beta) = \sup_{\beta \in D \cap \alpha} f(\beta) = \sup (D \cap \alpha) = \alpha$, since $f$ is increasing and $D \cap \alpha$ is cofinal in $\alpha$. So $D$ is closed. For the bound, let $\beta < \kappa$, and let $\beta_0 = \beta + 1$ and $\beta_{n+1} = f(\beta_n)$. The sequence does not decrease, and $\alpha = \sup_n \beta_n < \kappa$ since $\operatorname{cf} \kappa > \omega$. If the sequence is constant from some $n$ on, $\alpha = \beta_n$ is a fixed point. If not, $\alpha$ is a limit, and $f(\alpha) = \sup_n f(\beta_n) = \sup_n \beta_{n+1} = \alpha$. In both cases $\alpha > \beta$.
+:::
+
+::: lean prop:club-fixed-points
 :::
 
 The second half is @thm:tfr-fixed-point inside $\kappa$. For example, $\alpha \mapsto \omega^\alpha$ is normal by @prop:oar-exp-laws, and it sends $\omega_1$ to $\omega_1$. So the epsilon numbers below $\omega_1$ form a club in $\omega_1$. The map $\alpha \mapsto \omega \cdot \alpha$ is normal too, and its range is $0$ together with the countable limit ordinals.

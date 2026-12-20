@@ -12,6 +12,9 @@ $$ {#eq:cum-stages}
 The **cumulative hierarchy** is the class $V = \bigcup_{\alpha} V_\alpha$ of the sets $x$ with $x \in V_\alpha$ for some ordinal $\alpha$.
 :::
 
+::: lean def:cum-stage
+:::
+
 The recursion has three cases, as in @prop:tfr-three-cases, and @thm:tfr-recursion gives exactly one sequence of sets that satisfies @eq:cum-stages. Each $V_\alpha$ is a set, but $V$ is a class: Section 10.2 shows that it contains each ordinal, so it is not a set. The first stages are
 $$
 V_1 = \{\emptyset\}, \qquad V_2 = \{\emptyset, \{\emptyset\}\}, \qquad V_3 = \{\emptyset, \{\emptyset\}, \{\{\emptyset\}\}, \{\emptyset, \{\emptyset\}\}\} .
@@ -40,6 +43,9 @@ Let $\alpha$ be a limit. A union of transitive sets is transitive, so $V_\alpha$
 For part 3, let $\beta < \alpha$. Then $V_\beta \in \mathcal{P}(V_\beta) = V_{\beta + 1}$, and $V_{\beta + 1} \subseteq V_\alpha$ by part 2.
 :::
 
+::: lean prop:cum-stage-transitive
+:::
+
 The first stages are the sets $H_n$ of Chapter 1: the recursion is the same. So $V_\omega = \bigcup_n H_n$ is the set $\mathrm{HF}$ of the hereditarily finite sets (@def:zfc-hereditarily-finite). @thm:zfc-ackermann codes these sets by natural numbers: the code of $x$ is the sum of $2^{c(y)}$ over the members $y$ of $x$. Under this coding, $V_n$ is the set of the codes below $|V_n|$.
 
 ::: proposition prop:cum-stage-sizes (The sizes of the stages)
@@ -48,6 +54,9 @@ Let $t(0) = 0$ and $t(n + 1) = 2^{t(n)}$. Then $|V_n| = t(n)$ for each $n \in \o
 
 ::: proof
 A set with $m$ members has $2^m$ subsets, so $|V_{n+1}| = 2^{|V_n|}$, and $|V_n| = t(n)$ by induction. For the codes, also use induction. The members of $V_{n+1}$ are the subsets of $V_n$. Their codes are the sums of distinct powers $2^c$ with $c < t(n)$, which are the numbers below $2^{t(n)} = t(n + 1)$. The stage $V_\omega$ is a countable union of finite sets, and the Ackermann codes list its members as the sets with codes $0, 1, 2, \dots$. So $V_\omega$ is countable, and the proof uses no choice. Then $|V_{\omega + 1}| = 2^{\aleph_0} = \beth_1$, and the last claim follows by induction on $\alpha$ with @def:crd-beth; @exr:cum-v-omega-countable asks for the details.
+:::
+
+::: lean prop:cum-stage-sizes
 :::
 
 The sizes grow as a tower of powers of $2$. @fig:cum-stage-sizes plots them on a scale on which a tower becomes a line. The stage $V_6$ has $2^{65536}$ members, a number with 19729 decimal digits.

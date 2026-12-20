@@ -1,7 +1,7 @@
 ---
 title: Quy nạp siêu hạn
 source: content/F3-set-theory/04-transfinite-recursion/01-tfr-induction.md
-source_hash: "7d5fcc84"
+source_hash: "e8656d7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với một thứ tự tốt $(W, <)$ và $a \in W$, đoạn $W_a = \{x \in W : 
 ::: proof
 1. Giả sử $A \ne W$. Khi đó $W \setminus A$ là một tập con khác rỗng của $W$, nên nó có một phần tử nhỏ nhất $a$. Mỗi $x < a$ thuộc $A$, vì $a$ nhỏ nhất, nên $W_a \subseteq A$. Giả thiết cho $a \in A$, mâu thuẫn.
 2. Giả sử $\varphi(\gamma)$ sai với một số thứ tự $\gamma$ nào đó. Theo tiên đề tách, $S = \{\beta \in \gamma + 1 : \neg \varphi(\beta)\}$ là một tập. Đây là một tập khác rỗng các số thứ tự, vì $\gamma \in S$, nên nó có một phần tử nhỏ nhất $\alpha$ theo @prop:wo-sup. Mỗi $\beta < \alpha$ thuộc $\gamma + 1$ và không thuộc $S$, nên $\varphi(\beta)$ đúng. Giả thiết cho $\varphi(\alpha)$, mâu thuẫn.
+:::
+
+::: lean thm:tfr-induction
 :::
 
 Nguyên lý của định lý này là **quy nạp siêu hạn**. Giả thiết là bước quy nạp, và không có bước cơ sở riêng. Với điểm nhỏ nhất $a$ của $W$, đoạn $W_a$ rỗng, nên bước cho $a$ đòi bạn chứng minh $a \in A$ mà không có gì trợ giúp.
@@ -41,6 +44,9 @@ Khi đó $\varphi(\alpha)$ đúng với mọi số thứ tự $\alpha$.
 
 ::: proof
 Ta kiểm tra giả thiết của @thm:tfr-induction. Cho $\alpha$ là một số thứ tự sao cho $\varphi(\beta)$ đúng với mọi $\beta < \alpha$. Nếu $\alpha = 0$, thì $\varphi(\alpha)$ đúng theo 1. Nếu $\alpha = \beta + 1$, thì $\beta < \alpha$, nên $\varphi(\beta)$ đúng, và 2 cho $\varphi(\alpha)$. Nếu $\alpha$ là một số thứ tự giới hạn, 3 cho $\varphi(\alpha)$.
+:::
+
+::: lean prop:tfr-induction-three
 :::
 
 ::: example ex:tfr-increasing (Ánh xạ tăng thì đi lên)

@@ -22,8 +22,14 @@ $$
 This operation is **cardinal addition**.
 :::
 
+::: lean def:crd-sum
+:::
+
 ::: definition def:crd-product (Product of two cardinals)
 For cardinals $\kappa$ and $\lambda$, the product is $\kappa \cdot \lambda = |\kappa \times \lambda|$. This operation is **cardinal multiplication**.
+:::
+
+::: lean def:crd-product
 :::
 
 Both sets have well-orders with no use of choice. The set $(\kappa \times \{0\}) \cup (\lambda \times \{1\})$ is the ordered sum of Chapter 5, which puts the copy of $\kappa$ first. The product $\kappa \times \lambda$ has the lexicographic order of @prop:wo-lex-product. So the two cardinals exist. As ordinals, these well-orders have the types $\kappa + \lambda$ and $\lambda \cdot \kappa$ of Chapter 5, and the cardinals are the sizes of these ordinals.
@@ -56,6 +62,9 @@ Each part names a bijection or an injection between the sets of the definitions.
 3. The set $\kappa \times (B \cup C)$, for disjoint $B$ and $C$, is the disjoint union of $\kappa \times B$ and $\kappa \times C$.
 4. The empty set adds nothing, $\kappa \times 1 = \kappa \times \{0\}$ is a copy of $\kappa$, and $\kappa \times \emptyset = \emptyset$.
 5. Here $\kappa \subseteq \kappa'$ and $\lambda \subseteq \lambda'$, so each set for $\kappa$ and $\lambda$ is a subset of the set for $\kappa'$ and $\lambda'$. Part 2 of @prop:crd-compare ends the proof.
+:::
+
+::: lean prop:crd-laws
 :::
 
 Two laws of the natural numbers fail. There is no cancellation: $1 + \aleph_0 = 2 + \aleph_0$ while $1 \ne 2$. And strict inequalities do not survive: $1 < 2$, but $1 + \aleph_0 = 2 + \aleph_0$. So there is no subtraction and no division of infinite cardinals.

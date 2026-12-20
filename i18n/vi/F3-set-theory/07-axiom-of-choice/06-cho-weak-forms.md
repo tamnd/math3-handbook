@@ -1,7 +1,7 @@
 ---
 title: Các dạng yếu và cái giá của tiên đề chọn
 source: content/F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md
-source_hash: "a3976bea"
+source_hash: "df487619"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Nhiều chứng minh trong giải tích thực hiện đếm được lần ch�
 **Tiên đề chọn đếm được**, $\mathsf{CC}$, nói rằng mỗi tập đếm được gồm các tập khác rỗng có một hàm chọn.
 :::
 
+::: lean def:cho-countable-choice
+:::
+
 ::: definition def:cho-dependent-choice (Tiên đề chọn phụ thuộc)
 **Tiên đề chọn phụ thuộc**, $\mathsf{DC}$, nói rằng: cho $R$ là một quan hệ trên một tập khác rỗng $A$ sao cho với mỗi $x \in A$ có $y \in A$ với $x \mathrel{R} y$. Khi đó có một dãy $(x_n)_{n \in \omega}$ trong $A$ với $x_n \mathrel{R} x_{n+1}$ cho mỗi $n$.
+:::
+
+::: lean def:cho-dependent-choice
 :::
 
 Trong tiên đề chọn phụ thuộc, mỗi lần chọn có thể phụ thuộc vào lần chọn trước, như trong một cuộc đi dọc theo $R$. Tiên đề chọn kéo theo $\mathsf{DC}$: lấy một hàm chọn $g$ cho các tập con khác rỗng của $A$, và định nghĩa $x_0 = g(A)$ và $x_{n+1} = g(\{y : x_n \mathrel{R} y\})$ bằng đệ quy trên $\omega$. Đến lượt mình, $\mathsf{DC}$ kéo theo $\mathsf{CC}$ (@exr:cho-dc-cc). @fig:cho-weak-forms cho thấy ba tiên đề và một mệnh đề mà mỗi tiên đề chứng minh được.
@@ -34,6 +40,9 @@ Giả sử $\mathsf{CC}$. Cho $(A_n)_{n \in \omega}$ là các tập đếm đư�
 Ta có thể bỏ đi các tập rỗng. Với mỗi $n$, tập $E_n$ các toàn ánh từ $\omega$ lên $A_n$ khác rỗng, vì $A_n$ đếm được và khác rỗng. Theo $\mathsf{CC}$, có một hàm chọn, nó cho một toàn ánh $f_n \in E_n$ với mỗi $n$. Ánh xạ $(n, k) \mapsto f_n(k)$ là một toàn ánh từ $\omega \times \omega$ lên hợp. Hợp thành với nghịch đảo của hàm ghép cặp Cantor (@alg:crd-cantor-pairing), nó cho một toàn ánh $s$ từ $\omega$ lên hợp. Khi đó $x \mapsto \min s^{-1}[\{x\}]$ là một đơn ánh từ hợp vào $\omega$, không cần thêm lần chọn nào.
 :::
 
+::: lean prop:cho-countable-union
+:::
+
 @fig:cho-countable-union cho thấy lưới của chứng minh. Đếm được phép liệt kê $f_n$ chính là đếm được lần chọn. Không có chúng, ZF không làm được chứng minh này: Chương 6 đã ghi nhận rằng ZF không chứng minh được mệnh đề này, nếu ZF phi mâu thuẫn [@jech2003].
 
 ::: figure fig:cho-countable-union {fig=f3-cho-countable-union width=0.6}
@@ -50,6 +59,9 @@ Giả sử $\mathsf{DC}$. Một quan hệ $R$ trên một tập $A$ là bị ch�
 
 ::: proof
 Nếu $R$ bị chặn dưới tốt, tập các số hạng của một dãy như thế sẽ không có phần tử tối tiểu, nên không có dãy như thế. Ngược lại, giả sử $R$ không bị chặn dưới tốt. Khi đó có một $S \subseteq A$ khác rỗng không có phần tử tối tiểu: với mỗi $x \in S$ có $y \in S$ với $y \mathrel{R} x$. Áp dụng $\mathsf{DC}$ cho $S$ và quan hệ $x \mathrel{R'} y$ khi và chỉ khi $y \mathrel{R} x$. Nó cho một dãy với $x_{n+1} \mathrel{R} x_n$ cho mỗi $n$.
+:::
+
+::: lean prop:cho-descending
 :::
 
 ## Tính độc lập của tiên đề chọn

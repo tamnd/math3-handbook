@@ -1,7 +1,7 @@
 ---
 title: Hàm như những tập hợp
 source: content/F3-set-theory/02-relations-naturals/03-zrel-functions.md
-source_hash: "de61ff10"
+source_hash: "a31b2637"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ F1 mô tả một hàm $f \colon A \to B$ như một quy tắc gán cho mỗi ph
 
 ::: definition def:zrel-function (Hàm)
 Một *hàm* là một quan hệ $f$ sao cho với mỗi $x \in \operatorname{dom} f$ có đúng một $y$ với $(x, y) \in f$. Ta viết $f(x)$ cho $y$ này. Một hàm từ $A$ vào $B$, viết là $f \colon A \to B$, là một hàm $f$ với $\operatorname{dom} f = A$ và $\operatorname{ran} f \subseteq B$.
+:::
+
+::: lean def:zrel-function
 :::
 
 Điều kiện này nói rằng không có hai cặp nào của $f$ có cùng tọa độ thứ nhất mà tọa độ thứ hai khác nhau. @fig:zrel-function-graph minh họa nó cho một hàm nhỏ: trong lưới $A \times B$, mỗi cột có đúng một điểm của $f$.
@@ -32,6 +35,9 @@ Với mọi tập $A$ và $B$ có đúng một tập $B^A$ mà các phần tử 
 Mỗi hàm $f \colon A \to B$ là một tập các cặp $(x, y)$ với $x \in A$ và $y \in B$, nên $f \subseteq A \times B$ và $f \in \mathcal{P}(A \times B)$. “$f$ là một hàm từ $A$ vào $B$” là một công thức với các tham số $A$ và $B$. Tiên đề tách cho
 $$ B^A = \{f \in \mathcal{P}(A \times B) : f \text{ là một hàm từ } A \text{ vào } B\} . $$
 Tiên đề mở rộng cho tính duy nhất.
+:::
+
+::: lean prop:zrel-functions-set
 :::
 
 ::: example ex:zrel-small-exponents (Các tập hàm nhỏ)

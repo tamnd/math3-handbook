@@ -1,7 +1,7 @@
 ---
 title: "Mô hình, tính hằng đúng và hệ quả"
 source: content/F2-logic/05-first-order-languages/06-fol-models.md
-source_hash: "0d3ac1dd"
+source_hash: "f2425fa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Sự thỏa mãn cho biết khi nào một cấu trúc làm một công thức �
 Cho $\Gamma$ là một tập câu của một ngôn ngữ $\mathcal{L}$. Một $\mathcal{L}$-cấu trúc $\mathfrak{A}$ là một **mô hình** của $\Gamma$, viết là $\mathfrak{A} \models \Gamma$, khi $\mathfrak{A} \models \sigma$ với mỗi $\sigma \in \Gamma$. Tập $\Gamma$ là *thỏa được* khi nó có một mô hình.
 :::
 
+::: lean def:fol-model
+:::
+
 Các tiên đề được viết thành câu, và các mô hình của chúng là các cấu trúc tuân theo chúng. Với một công thức $\varphi$ có biến tự do, ta cũng viết $\mathfrak{A} \models \varphi$ khi mỗi phép gán thỏa mãn $\varphi$. Nếu $\operatorname{FV}(\varphi) = \{x_1, \dots, x_n\}$, điều này đúng khi $\mathfrak{A} \models \forall x_1 \cdots \forall x_n \, \varphi$, nên các biến tự do của một tiên đề được đọc như có lượng từ với mọi đứng trước, như trong phát biểu thông thường $x + y = y + x$ của một luật đại số.
 
 ::: definition def:fol-consequence (Hệ quả và tính hằng đúng logic)
 Cho $\Gamma$ là một tập công thức và $\varphi$ là một công thức của $\mathcal{L}$. Khi đó $\varphi$ là một *hệ quả* của $\Gamma$, viết là $\Gamma \models \varphi$, khi với mỗi $\mathcal{L}$-cấu trúc $\mathfrak{A}$ và mỗi phép gán $s$ cho $\mathfrak{A}$: nếu $\mathfrak{A} \models \gamma[s]$ với mỗi $\gamma \in \Gamma$, thì $\mathfrak{A} \models \varphi[s]$. Một công thức $\varphi$ là **hằng đúng logic**, viết là $\models \varphi$, khi $\varnothing \models \varphi$, tức là khi mỗi cấu trúc thỏa mãn $\varphi$ dưới mỗi phép gán. Hai công thức $\varphi$ và $\psi$ là *tương đương logic* khi $\varphi \models \psi$ và $\psi \models \varphi$.
+:::
+
+::: lean def:fol-consequence
 :::
 
 Với các câu, $\Gamma \models \sigma$ nói rằng: mỗi mô hình của $\Gamma$ là một mô hình của $\sigma$. Ký hiệu $\models$ giờ có ba cách dùng: $\mathfrak{A} \models \varphi[s]$ với một cấu trúc ở bên trái, $\Gamma \models \varphi$ với một tập công thức ở bên trái, và $\models \varphi$ với không gì ở bên trái. Thứ đứng bên trái phân biệt chúng. Các công thức hằng đúng logic đóng vai các hằng đúng, và tương đương logic mở rộng [[logical-equivalence|tương đương logic]] của F1 cho các công thức có lượng từ.
@@ -84,6 +90,9 @@ Với mỗi cấu trúc $\mathfrak{A}$ và mỗi $n \geq 1$:
 
 ::: proof
 Theo mệnh đề 7 của @def:fol-satisfaction, áp dụng $n$ lần, $\mathfrak{A} \models \lambda_n$ khi có $a_1, \dots, a_n \in A$ thỏa mãn mỗi $\neg (x_i = x_j)$, tức là $a_i \neq a_j$ với $i < j$. Các phần tử như vậy tồn tại đúng khi $A$ có ít nhất $n$ phần tử. Các phần 2 và 3 suy ra từ phần 1.
+:::
+
+::: lean prop:fol-at-least-n
 :::
 
 Vậy “miền có đúng $n$ phần tử” và “miền là vô hạn” nói được trong logic bậc nhất, điều thứ nhất bằng một câu và điều thứ hai bằng một tập vô hạn các câu. Chương 8 chỉ ra rằng “miền là hữu hạn” không nói được bằng tập câu nào.

@@ -1,0 +1,10 @@
+key: berger1966
+type: book
+authors: [Robert Berger]
+title: The undecidability of the domino problem
+series: Memoirs of the American Mathematical Society 66
+publisher: American Mathematical Society
+year: 1966
+doi: 10.1090/memo/0066
+open: false
+note: Proves that no algorithm decides whether a set of Wang tiles tiles the plane, and gives the first set of tiles that tiles the plane only without a period.

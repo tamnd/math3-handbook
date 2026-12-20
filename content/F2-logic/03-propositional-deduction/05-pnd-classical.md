@@ -18,6 +18,9 @@ For each formula $\varphi$, $\vdash \varphi \vee \neg \varphi$.
 Assume $[\neg (\varphi \vee \neg \varphi)]^1$. From $[\varphi]^2$ get $\varphi \vee \neg \varphi$ by ${\vee}\mathrm{I}$, and with assumption 1 get $\bot$ by ${\to}\mathrm{E}$. So $\neg \varphi$ by ${\to}\mathrm{I}^2$, and $\varphi \vee \neg \varphi$ by ${\vee}\mathrm{I}$. With assumption 1 again we get $\bot$, and $\mathrm{RAA}^1$ gives $\varphi \vee \neg \varphi$. The left tree of @fig:pnd-raa is this derivation for $\varphi = p$.
 :::
 
+::: lean prop:pnd-excluded-middle
+:::
+
 ::: figure fig:pnd-raa {fig=f2-pnd-raa width=0.95}
 Two trees with the same upper part, which derives $\bot$ from the assumption $\neg (p \vee \neg p)$. Left: RAA ends the tree with $p \vee \neg p$. Right: ${\to}\mathrm{I}$ ends it with $\neg \neg (p \vee \neg p)$. The right tree uses no RAA.
 :::
@@ -30,6 +33,9 @@ For each formula $\varphi$, $\vdash \neg \neg \varphi \to \varphi$.
 $$ \dfrac{\dfrac{\dfrac{[\neg \neg \varphi]^1 \quad [\neg \varphi]^2}{\bot}\ {\to}\mathrm{E}}{\varphi}\ \mathrm{RAA}^2}{\neg \neg \varphi \to \varphi}\ {\to}\mathrm{I}^1 $$
 :::
 
+::: lean prop:pnd-double-negation
+:::
+
 ::: proposition prop:pnd-peirce (Peirce's law)
 For all formulas $\varphi$ and $\psi$, $\vdash ((\varphi \to \psi) \to \varphi) \to \varphi$.
 :::
@@ -39,12 +45,18 @@ Assume $[(\varphi \to \psi) \to \varphi]^1$ and $[\neg \varphi]^2$. From $[\varp
 $$ \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad \dfrac{[(\varphi \to \psi) \to \varphi]^1 \quad \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad [\varphi]^3}{\bot}\ {\to}\mathrm{E}}{\psi}\ {\bot}\mathrm{E}}{\varphi \to \psi}\ {\to}\mathrm{I}^3}{\varphi}\ {\to}\mathrm{E}}{\bot}\ {\to}\mathrm{E}}{\varphi}\ \mathrm{RAA}^2}{((\varphi \to \psi) \to \varphi) \to \varphi}\ {\to}\mathrm{I}^1 $$
 :::
 
+::: lean prop:pnd-peirce
+:::
+
 Peirce's law has only the connective $\to$, and still the derivation needs $\bot$ and RAA. Chapter 4 shows that each derivation of it uses RAA.
 
 ## Intuitionistic logic
 
 ::: definition def:pnd-intuitionistic (Intuitionistic derivation)
 A derivation that does not use the rule RAA is intuitionistic. We write $\Gamma \vdash_{\mathrm{i}} \varphi$ if there is an intuitionistic derivation of $\varphi$ whose open assumptions have their formulas in $\Gamma$. The system of the nine rules other than RAA is **intuitionistic logic**, and the system with RAA is classical logic.
+:::
+
+::: lean def:pnd-intuitionistic
 :::
 
 Each intuitionistic derivation is a derivation, so $\Gamma \vdash_{\mathrm{i}} \varphi$ implies $\Gamma \vdash \varphi$. The derivations of @sec:pnd-and-implies and @sec:pnd-or-negation are intuitionistic, and so is the right tree of @fig:pnd-raa: $\vdash_{\mathrm{i}} \neg \neg (p \vee \neg p)$. The converse fails: $\nvdash_{\mathrm{i}} p \vee \neg p$, and $\nvdash_{\mathrm{i}} \neg \neg p \to p$. These are facts about all intuitionistic derivations, and Chapter 4 proves them with a table of three truth values in place of two.

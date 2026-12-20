@@ -1,7 +1,7 @@
 ---
 title: Số học Presburger
 source: content/F2-logic/10-peano-arithmetic/06-pa-presburger.md
-source_hash: "353d214c"
+source_hash: "68f9906d"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Không có công thức $\varphi(x, y, z)$ nào của $\mathcal{L}_+$ định ng
 
 ::: proof
 Giả sử $\varphi$ định nghĩa được. Khi đó $\exists x \, \varphi(x, x, z)$ định nghĩa tập các số chính phương $\{0, 1, 4, 9, \dots\}$. Giả sử nó tuần hoàn từ $N$ với chu kỳ $p$. Lấy $n \geq \max(N, p)$. Khi đó $n^2 \geq N$ và $n^2$ là số chính phương, nên $n^2 + p$ là số chính phương. Nhưng $n^2 < n^2 + p < n^2 + 2n + 1 = (n + 1)^2$, nên nó không phải. Điều này mâu thuẫn với @prop:dfn-presburger-periodic.
+:::
+
+::: lean prop:pa-mul-not-definable
 :::
 
 Vậy $\mathfrak{N}_+$ là một cấu trúc yếu hơn $\mathfrak{N}$. Khi thêm phép nhân, các tập định nghĩa được bao gồm các số nguyên tố, các lũy thừa của $2$, và, như Chương 11 chỉ ra, mỗi tập mà một chương trình có thể liệt kê. Cái giá phải trả là tính đầy đủ. $\operatorname{Th}(\mathfrak{N})$ không quyết định được, và không tập tiên đề nào mà một chương trình có thể liệt kê lại quyết định được mọi câu của $\mathcal{L}_A$. Chương 11 phát biểu các định lý này.

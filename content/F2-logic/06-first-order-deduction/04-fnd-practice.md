@@ -27,6 +27,9 @@ $$ \dfrac{\dfrac{\neg \forall x \, \varphi \qquad \dfrac{\dfrac{\dfrac{[\neg \ex
 At ${\forall}\mathrm{I}$ the open assumptions of the premise are $\neg \exists x \, \neg \varphi$, discharged later by $\mathrm{RAA}^2$, and nothing else, since $\mathrm{RAA}^1$ has discharged $\neg \varphi$. The variable $x$ is bound in $\neg \exists x \, \neg \varphi$. Parts 2 and 4 are @exr:fnd-negation-laws.
 :::
 
+::: lean prop:fnd-quantifier-negation
+:::
+
 ## Exchange of quantifiers
 
 ::: proposition prop:fnd-exchange (Exchange of quantifiers)
@@ -37,6 +40,9 @@ For each formula $\varphi$ and all variables $x$ and $y$, $\exists x \, \forall 
 Use the assumption early, by ${\exists}\mathrm{E}$ with the eigenvariable $x$:
 $$ \dfrac{\dfrac{\exists x \, \forall y \, \varphi \qquad \dfrac{\dfrac{[\forall y \, \varphi]^1}{\varphi}\ {\forall}\mathrm{E}}{\exists x \, \varphi}\ {\exists}\mathrm{I}}{\exists x \, \varphi}\ {\exists}\mathrm{E}^1}{\forall y \, \exists x \, \varphi} \ {\forall}\mathrm{I} $$
 The steps ${\forall}\mathrm{E}$ and ${\exists}\mathrm{I}$ use the terms $y$ and $x$. At ${\exists}\mathrm{E}$, $x$ is bound in the conclusion $\exists x \, \varphi$, and the minor derivation has no other open assumption. At ${\forall}\mathrm{I}$, $y$ is bound in the open assumption $\exists x \, \forall y \, \varphi$.
+:::
+
+::: lean prop:fnd-exchange
 :::
 
 The converse $\forall y \, \exists x \, \varphi \vdash \exists x \, \forall y \, \varphi$ fails for $\varphi = R(x, y)$. Try to derive it. From the assumption, ${\forall}\mathrm{E}$ with $y$ gives $\exists x \, R(x, y)$, and ${\exists}\mathrm{E}$ gives the assumption $R(x, y)$. To reach $\forall y \, R(x, y)$, the step ${\forall}\mathrm{I}$ on $y$ would need an assumption in which $y$ is not free, and $R(x, y)$ is not one. The witness $x$ depends on $y$. A failed search proves nothing, but the structure of @fig:fnd-exchange does: by the soundness theorem of @sec:fnd-soundness, no derivation exists.
@@ -55,6 +61,9 @@ Read $D(x)$ as "$x$ drinks", with the people in a bar as the universe. The formu
 
 ::: proof
 By excluded middle (@prop:pnd-excluded-middle), $\vdash \forall y \, D(y) \vee \neg \forall y \, D(y)$, and ${\vee}\mathrm{E}$ splits the proof into the two cases of @fig:fnd-drinker. If $\forall y \, D(y)$ holds, each person is a witness: ${\to}\mathrm{I}$ gives $D(x) \to \forall y \, D(y)$ with no assumption discharged, and ${\exists}\mathrm{I}$ uses the term $x$. If $\neg \forall y \, D(y)$ holds, part 1 of @prop:fnd-quantifier-negation gives $\exists y \, \neg D(y)$, and ${\exists}\mathrm{E}$ takes a person $y$ who does not drink. For this $y$, the assumption $D(y)$ gives $\bot$ and then $\forall y \, D(y)$ by ${\bot}\mathrm{E}$, so ${\to}\mathrm{I}$ gives $D(y) \to \forall y \, D(y)$ and ${\exists}\mathrm{I}$ uses the term $y$. At ${\exists}\mathrm{E}$, $y$ is bound in the conclusion, and the only other open assumption of the minor derivation is discharged by ${\to}\mathrm{I}$.
+:::
+
+::: lean prop:fnd-drinker
 :::
 
 ::: figure fig:fnd-drinker {fig=f2-fnd-drinker width=0.95}
@@ -79,6 +88,9 @@ $\mathrm{G2} \vdash \forall y \, (\forall x \, (y \cdot x = x) \to y = e)$.
 In F1 the proof is one line: $y = y \cdot e = e$. As a derivation:
 $$ \dfrac{\dfrac{\dfrac{\dfrac{\dfrac{\mathrm{G2}}{y \cdot e = y \wedge e \cdot y = y}\ {\forall}\mathrm{E}}{y \cdot e = y}\ {\wedge}\mathrm{E} \qquad \dfrac{[\forall x \, (y \cdot x = x)]^1}{y \cdot e = e}\ {\forall}\mathrm{E}}{y = e}\ {=}\mathrm{E}}{\forall x \, (y \cdot x = x) \to y = e}\ {\to}\mathrm{I}^1}{\forall y \, (\forall x \, (y \cdot x = x) \to y = e)}\ {\forall}\mathrm{I} $$
 The two steps of ${\forall}\mathrm{E}$ use the terms $y$ and $e$. The step ${=}\mathrm{E}$ has $t = y \cdot e$, $u = y$ and $\varphi$ the formula $x = e$, so that $\varphi[t/x]$ is $y \cdot e = e$ and $\varphi[u/x]$ is $y = e$. At ${\forall}\mathrm{I}$ the open assumption is the sentence G2.
+:::
+
+::: lean prop:fnd-group-identity
 :::
 
 The derivation uses G2 only, and of G2 only the part $x \cdot e = x$. A derivation shows exactly which axioms a proof needs. @exr:fnd-inverse-unique derives in the same way that inverses are unique.

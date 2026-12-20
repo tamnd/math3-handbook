@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/12-area-preserving/solutions.md
-source_hash: "f02cb39e"
+source_hash: "7000dbc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,7 +110,7 @@ theorem standard_jacobian_det (K θ : ℝ) :
   ring
 ```
 
-`Matrix.det_fin_two_of` viết định thức của `!![a, b; c, d]` thành `a * d - b * c`, và `ring` chứng minh $(1 + Kc) - Kc = 1$.
+`Matrix.det_fin_two_of` viết định thức của `!![a, b; c, d]` thành `a * d - b * c`, và `ring` chứng minh $(1 + Kc) - Kc = 1$. Tệp đã được kiểm tra với Mathlib.
 :::
 
 ::: solution exr:apm-eigenvalues-proof

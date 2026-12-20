@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự von Neumann
 source: content/F3-set-theory/03-well-orders-ordinals/04-wo-ordinals.md
-source_hash: "00f42ce9"
+source_hash: "a48ee2be"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Từ “bắc cầu” có nghĩa thứ hai trong chương này: một quan hệ
 
 ::: definition def:wo-ordinal (Số thứ tự)
 Một **số thứ tự** là một tập bắc cầu $\alpha$ được sắp tốt bởi quan hệ $\in$, theo nghĩa chặt: quan hệ $\{(x, y) \in \alpha \times \alpha : x \in y\}$ là một thứ tự tốt trên $\alpha$. Ta dùng các chữ cái Hy Lạp thường $\alpha, \beta, \gamma, \dots$ cho các số thứ tự, và viết $\alpha < \beta$ thay cho $\alpha \in \beta$.
+:::
+
+::: lean def:wo-ordinal
 :::
 
 Đây là định nghĩa của von Neumann, theo dạng của các sách về sau. Bài báo năm 1923 của von Neumann xuất phát từ nguyên tắc rằng mỗi số thứ tự là tập các số thứ tự đứng trước nó. Mệnh đề tiếp theo chỉ ra rằng hai dạng này trùng nhau.
@@ -54,6 +57,9 @@ $$ f(x) = \beta_{f(x)} = \{f(y) : y \in x\} = \{y : y \in x\} = x , $$
 điều này sai. Vậy $S$ rỗng, $f$ là ánh xạ đồng nhất, và $\alpha = \beta$.
 :::
 
+::: lean prop:wo-ordinal-elements
+:::
+
 Phần 1 là dạng định nghĩa của von Neumann: một số thứ tự là tập các số thứ tự nằm dưới nó, $\alpha = \{\beta : \beta \in \alpha\}$, và mỗi số thứ tự đó là đoạn mà nó đánh dấu. Phần 2 nói rằng một kiểu đẳng cấu của các thứ tự tốt chứa nhiều nhất một số thứ tự. @sec:wo-order-types chỉ ra rằng nó chứa đúng một số thứ tự.
 
 ## Hai số thứ tự bất kỳ đều so sánh được
@@ -66,6 +72,9 @@ Với các số thứ tự $\alpha$ và $\beta$, đúng một trong các điều
 Theo @thm:wo-comparison, $\alpha \cong \beta$, hoặc $\alpha \cong \beta_\gamma$ với một $\gamma \in \beta$ nào đó, hoặc $\alpha_\delta \cong \beta$ với một $\delta \in \alpha$ nào đó. Theo @prop:wo-ordinal-elements, $\beta_\gamma = \gamma$ là một số thứ tự, nên trong trường hợp thứ hai $\alpha = \gamma \in \beta$, theo phần 2 của cùng mệnh đề. Tương tự, trường hợp thứ nhất cho $\alpha = \beta$ và trường hợp thứ ba cho $\beta \in \alpha$. Nhiều nhất một điều xảy ra: $\alpha \in \alpha$ sai, và $\alpha \in \beta \in \alpha$ cho $\alpha \in \alpha$ do tính bắc cầu của $\alpha$.
 
 Nếu $\alpha \in \beta$ thì $\alpha \subseteq \beta$ vì $\beta$ bắc cầu, và $\alpha \ne \beta$. Ngược lại, nếu $\alpha \subsetneq \beta$ thì $\alpha = \beta$ sai, và $\beta \in \alpha$ cho $\beta \in \beta$, vì $\alpha \subseteq \beta$. Vậy $\alpha \in \beta$.
+:::
+
+::: lean prop:wo-ordinal-trichotomy
 :::
 
 Vậy thứ tự $<$ trên các số thứ tự là $\in$, và $\le$ là $\subseteq$. Bạn có thể đọc $\alpha \le \beta$ theo ba cách: $\alpha$ đứng trước hoặc tại $\beta$, $\alpha$ là một phần của $\beta$, và thứ tự tốt $\alpha$ đẳng cấu với một đoạn đầu của $\beta$ hoặc với $\beta$.
@@ -82,6 +91,9 @@ Vậy thứ tự $<$ trên các số thứ tự là $\in$, và $\le$ là $\subse
 1. Lấy $\alpha \in S$. Nếu $\alpha \cap S$ rỗng thì không phần tử nào của $S$ nằm dưới $\alpha$, và $\alpha$ là phần tử nhỏ nhất của $S$ theo @prop:wo-ordinal-trichotomy. Nếu không, $\alpha \cap S$ là một tập con khác rỗng của $\alpha$, và nó có một phần tử nhỏ nhất $\beta$ theo thứ tự của $\alpha$. Khi đó $\beta$ là phần tử nhỏ nhất của $S$: một phần tử $\gamma \in S$ với $\gamma \in \beta$ thuộc $\alpha$, vì $\alpha$ bắc cầu, nên nó thuộc $\alpha \cap S$ và nằm dưới $\beta$. Phần tử nhỏ nhất $\mu$ là một tập con của mỗi phần tử của $S$, nên $\mu \subseteq \bigcap S$, và $\bigcap S \subseteq \mu$ vì $\mu \in S$.
 2. Cho $T$ là một tập bắc cầu gồm các số thứ tự. Theo @prop:wo-ordinal-trichotomy, quan hệ $\in$ là một thứ tự tuyến tính chặt trên $T$: nó không phản xạ, bắc cầu vì các phần tử của $T$ là các tập bắc cầu, và hai phần tử bất kỳ đều so sánh được. Theo phần 1, mỗi tập con khác rỗng của $T$ có một phần tử nhỏ nhất. Vậy $T$ là một số thứ tự.
 3. Tập $\bigcup S$ là một tập các số thứ tự, theo @prop:wo-ordinal-elements. Nó bắc cầu: nếu $y \in x \in \bigcup S$ thì $x \in \alpha$ với một $\alpha \in S$ nào đó, và $y \in \alpha$ vì $\alpha$ bắc cầu. Theo phần 2 nó là một số thứ tự. Mỗi $\alpha \in S$ có $\alpha \subseteq \bigcup S$, nên $\alpha \le \bigcup S$. Nếu $\alpha \le \gamma$ với mỗi $\alpha \in S$ thì $\alpha \subseteq \gamma$ với mỗi $\alpha$, nên $\bigcup S \subseteq \gamma$, tức là $\bigcup S \le \gamma$.
+:::
+
+::: lean prop:wo-sup
 :::
 
 Ta viết $\sup S$ thay cho $\bigcup S$, cận trên đúng của $S$. Nếu $S$ có một phần tử lớn nhất thì $\sup S$ là phần tử đó. Chẳng hạn $\sup \{2, 5, 3\} = 2 \cup 5 \cup 3 = 5$. Nếu không, $\sup S$ là một số thứ tự mới: $\sup \{0, 2, 4, 6, \dots\} = \omega$, không thuộc tập đó.

@@ -1,7 +1,7 @@
 ---
 title: Số học và thứ tự trên omega
 source: content/F3-set-theory/02-relations-naturals/06-zrel-arithmetic.md
-source_hash: "b1ff4f50"
+source_hash: "a04bd95b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Vậy $S(n) \in A$, và $A = \omega$ theo @thm:zrel-omega-induction.
 Với phần 2, cho $m \in n$. Vì $n$ bắc cầu nên $m \subseteq n$. Và $m \ne n$, vì $m \in m$ là sai (@thm:zfc-no-self-member). Vậy $m \subsetneq n$.
 :::
 
+::: lean prop:zrel-order-membership
+:::
+
 Chiều ngược lại của phần 2 cũng đúng: với các số tự nhiên, $m \subsetneq n$ kéo theo $m \in n$. Chứng minh của nó cần cẩn thận hơn, và @exr:zrel-subset-member yêu cầu chứng minh đó. Với nó, ba quan hệ $m < n$, $m \in n$ và $m \subsetneq n$ trùng nhau trên $\omega$. Vậy ta đọc được thứ tự ngay từ các tập: $1 \in 3$ vì $3 = \{0, 1, 2\}$, và $\{0\} \subsetneq \{0, 1, 2\}$.
 
 ## omega được sắp thứ tự tốt
@@ -59,6 +62,9 @@ Mỗi tập con khác rỗng $X$ của $\omega$ có một phần tử nhỏ nh�
 
 ::: proof
 Theo tiên đề chính quy (@def:zfc-foundation), $X$ có một phần tử $m$ với $m \cap X = \emptyset$. Cho $k \in X$. Nếu $k < m$ thì $k \in m$ theo @prop:zrel-order-membership, nên $k \in m \cap X$, mà tập này rỗng. Vậy $k < m$ là sai, và $m \le k$, vì thứ tự của $\omega$ là toàn phần (F1, @prop:nq-nat-order).
+:::
+
+::: lean prop:zrel-omega-well-ordered
 :::
 
 Vậy $\omega$ với $\in$ là một tập được sắp thứ tự tốt: một thứ tự toàn phần trong đó mỗi tập con khác rỗng có một phần tử nhỏ nhất. Chương 3 gọi một tập bắc cầu được sắp thứ tự tốt bởi $\in$ là một số thứ tự, và khi đó mỗi số tự nhiên và chính $\omega$ đều là số thứ tự. Chúng là các số thứ tự đầu tiên, và $\omega$ là số thứ tự nhỏ nhất không phải là số tự nhiên.

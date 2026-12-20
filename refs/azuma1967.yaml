@@ -1,0 +1,12 @@
+key: azuma1967
+type: article
+authors: [Kazuoki Azuma]
+title: Weighted sums of certain dependent random variables
+journal: Tôhoku Mathematical Journal
+volume: 19
+number: 3
+year: 1967
+pages: 357-367
+doi: 10.2748/tmj/1178243286
+open: false
+note: Extends the exponential bounds of Hoeffding from independent sums to martingales with bounded increments.

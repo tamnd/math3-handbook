@@ -16,6 +16,9 @@ By recursion on the ordinal $\alpha$, let
 The cardinal $\beth_\alpha$ is the **beth number** with index $\alpha$.
 :::
 
+::: lean def:crd-beth
+:::
+
 So $\beth_1 = 2^{\aleph_0} = \mathfrak{c}$, and $\beth_2 = 2^{\mathfrak{c}}$. The letter $\beth$ is the second letter of the Hebrew alphabet, after $\aleph$. By Cantor's theorem, $\beth_\alpha < \beth_{\alpha + 1}$, and the map $\alpha \mapsto \beth_\alpha$ is a normal function, as with the alephs.
 
 By induction on $\alpha$, $\aleph_\alpha \le \beth_\alpha$. The case $\alpha = 0$ is an equation. If $\aleph_\alpha \le \beth_\alpha$, then $\aleph_{\alpha + 1}$ is the least cardinal larger than $\aleph_\alpha$, and $\beth_{\alpha + 1} > \beth_\alpha \ge \aleph_\alpha$. So $\aleph_{\alpha + 1} \le \beth_{\alpha + 1}$. Limits take suprema on both sides.
@@ -48,6 +51,9 @@ $$
 $$
 
 by @prop:crd-power-laws and @thm:crd-hessenberg.
+:::
+
+::: lean prop:crd-continuous-functions
 :::
 
 So $C(\mathbb{R})$ lies on the rung $\beth_1$ and $\mathbb{R}^{\mathbb{R}}$ on the rung $\beth_2$. Most functions from $\mathbb{R}$ to $\mathbb{R}$ are not continuous, in the sense of size: the continuous ones form a set of the smaller cardinal $\mathfrak{c} < 2^{\mathfrak{c}}$.

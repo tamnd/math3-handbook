@@ -12,6 +12,9 @@ Over ZF, suppose that for any two sets $A$ and $B$, $A$ injects into $B$ or $B$ 
 Let $A$ be a set, and let $h(A)$ be its Hartogs number, from @thm:crd-hartogs. By definition, $h(A)$ does not inject into $A$. By the hypothesis, $A$ injects into $h(A)$. Let $i \colon A \to h(A)$ be injective, and define $a \prec b$ if and only if $i(a) < i(b)$. The map $i$ is an isomorphism of $(A, \prec)$ onto a subset of the ordinal $h(A)$. A subset of a well-ordered set is well-ordered, so $\prec$ is a well-order on $A$.
 :::
 
+::: lean prop:cho-comparability
+:::
+
 The proof uses Hartogs' theorem, which needs no choice. Hartogs worked in Zermelo's axioms without choice, and his paper gives this proof [@hartogs1915].
 
 ::: theorem thm:cho-equivalence (Choice, well-ordering, Zorn and comparability)
@@ -35,6 +38,9 @@ Over ZF, these statements are equivalent.
 4 implies 2 is @prop:cho-comparability.
 
 So 1, 2 and 4 are equivalent, and 3 is equivalent to 1. This proves all the arrows of @fig:cho-opening.
+:::
+
+::: lean thm:cho-equivalence
 :::
 
 In the proof that 3 implies 1, the step "pick one $x \in X$" is one choice from one set, and needs no axiom (Section 7.1). Zorn's lemma does the infinitely many choices at once.

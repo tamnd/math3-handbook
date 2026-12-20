@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.53pt" height="205.27pt" viewBox="0 0 227.53 205.27">
 <!-- figure g3-gpc-schmidt from figs/G3/g3-gpc-schmidt.py, function schmidt; fig:gpc-schmidt -->
-<metadata id="m3-figure">{"name": "g3-gpc-schmidt", "source": "figs/G3/g3-gpc-schmidt.py", "function": "schmidt", "labels": ["fig:gpc-schmidt"], "sha256": "3f97edeeaed6713efa68224c772e5c12ef728e2a5498fa06061c626c02fcc058", "alt": "A closed wavy curve between two vertical dashed lines, touching each line once. A circle of the same width touches the same lines. A vertical dashed segment joins a point of the curve to the point of the upper half circle with the same first coordinate."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-schmidt", "source": "figs/G3/g3-gpc-schmidt.py", "function": "schmidt", "labels": ["fig:gpc-schmidt"], "sha256": "fb964818edbb0fe8a37be49013a2d68817a676e95086fb76d1f7ed2ade5f6e5f", "alt": "A closed wavy curve between two vertical dashed lines, touching each line once. A circle of the same width touches the same lines. A vertical dashed segment joins a point of the curve to the point of the upper half circle with the same first coordinate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -46,27 +46,27 @@
 <path fill="#1f2328" d="M 191.88 91.21 C 191.88 90.28 191.12 89.52 190.19 89.52 C 189.26 89.52 188.5 90.28 188.5 91.21 C 188.5 92.14 189.26 92.9 190.19 92.9 C 191.12 92.9 191.88 92.14 191.88 91.21 Z M 191.88 91.21 "/>
 <path fill="#1f2328" d="M 38.56 91.21 C 38.56 90.28 37.8 89.52 36.87 89.52 C 35.94 89.52 35.18 90.28 35.18 91.21 C 35.18 92.14 35.94 92.9 36.87 92.9 C 37.8 92.9 38.56 92.14 38.56 91.21 Z M 38.56 91.21 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="119.984" y="64.99"/>
+<use xlink:href="#glyph-0-0" x="131.315" y="65.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="125.077" y="64.99"/>
-<use xlink:href="#glyph-0-2" x="128.258" y="64.99"/>
+<use xlink:href="#glyph-0-1" x="136.407" y="65.951"/>
+<use xlink:href="#glyph-0-2" x="139.588" y="65.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="131.456" y="64.99"/>
+<use xlink:href="#glyph-0-3" x="142.787" y="65.951"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-4" x="124.407" y="25.76"/>
+<use xlink:href="#glyph-0-4" x="135.702" y="24.799"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-5" x="120.056" y="25.778"/>
+<use xlink:href="#glyph-0-5" x="131.35" y="24.817"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-1" x="125.077" y="25.778"/>
-<use xlink:href="#glyph-0-2" x="128.258" y="25.778"/>
+<use xlink:href="#glyph-0-1" x="136.372" y="24.817"/>
+<use xlink:href="#glyph-0-2" x="139.552" y="24.817"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-3" x="131.456" y="25.778"/>
+<use xlink:href="#glyph-0-3" x="142.751" y="24.817"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="194.054" y="197.584"/>

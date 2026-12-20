@@ -106,7 +106,7 @@ theorem standard_jacobian_det (K θ : ℝ) :
   ring
 ```
 
-`Matrix.det_fin_two_of` writes the determinant of `!![a, b; c, d]` as `a * d - b * c`, and `ring` proves $(1 + Kc) - Kc = 1$.
+`Matrix.det_fin_two_of` writes the determinant of `!![a, b; c, d]` as `a * d - b * c`, and `ring` proves $(1 + Kc) - Kc = 1$. The file was checked against Mathlib.
 :::
 
 ::: solution exr:apm-eigenvalues-proof

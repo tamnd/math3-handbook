@@ -41,7 +41,7 @@ def cross(c):
     c.polygon3(SQ, fill="accent", k=0.85, opacity=0.6, edge="muted")
     c.path([g(t) for t in np.linspace(-1.7, 0, 80)], color="ink", width=1.1, dash="dashed")
     c.path([g(t) for t in np.linspace(0, 1.7, 80)], color="ink", width=1.3)
-    c.arrow3(P0, P0 + 0.6 * T, color="ink", width=0.8, label=r"\mathbf{T}", pos="above left")
+    c.arrow3(P0, P0 + 0.6 * T, color="ink", width=0.8, label=r"\mathbf{T}", pos="below right")
     c.arrow3(P0, P0 + 0.6 * N, color="ink", width=0.8, label=r"\mathbf{N}", pos="left")
     c.arrow3(P0, P0 + 0.6 * B, color="ink", width=0.8, label=r"\mathbf{B}", pos="above")
     c.point(P0, r=1.5)

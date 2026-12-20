@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.43pt" height="154.83pt" viewBox="0 0 317.43 154.83">
 <!-- figure g3-gcv-angle-defect from figs/G3/g3-gcv-angle-defect.py, function defect; fig:gcv-angle-defect -->
-<metadata id="m3-figure">{"name": "g3-gcv-angle-defect", "source": "figs/G3/g3-gcv-angle-defect.py", "function": "defect", "labels": ["fig:gcv-angle-defect"], "sha256": "d2ec32bdc16a882d997f17b78aeda51a93bdc42120fb8f1563500b3de29c7ba6", "alt": "Two panels. Left: a low five-sided pyramid seen from the side, its apex marked as the vertex. Right: the five triangles of the pyramid laid out flat around a point, like a fan; they do not close up, and the wedge left open between the first and the last edge is marked as the angle defect."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gcv-angle-defect", "source": "figs/G3/g3-gcv-angle-defect.py", "function": "defect", "labels": ["fig:gcv-angle-defect"], "sha256": "b8658e496bb7e4c3e02b683f8ccd7a019efdcf4d0d13d96c83371cc1c00d56e1", "alt": "Two panels. Left: a low five-sided pyramid seen from the side, its apex marked as the vertex. Right: the five triangles of the pyramid laid out flat around a point, like a fan; they do not close up, and the wedge left open between the first and the last edge is marked as the angle defect."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,10 +81,10 @@
 <use xlink:href="#glyph-1-0" x="269.768" y="82.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="233.358" y="75.428"/>
+<use xlink:href="#glyph-4-0" x="233.358" y="61.564"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="238.379" y="77.307"/>
+<use xlink:href="#glyph-1-0" x="238.379" y="63.444"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="239.439" y="147.479"/>

@@ -10,6 +10,9 @@ An assignment decides each formula. In this section we find sets of formulas tha
 A set $\Gamma$ of formulas is a **maximal consistent set** if $\Gamma$ is consistent and, for each formula $\varphi \notin \Gamma$, the set $\Gamma \cup \{\varphi\}$ is inconsistent.
 :::
 
+::: lean def:psc-maximal-consistent
+:::
+
 So no formula can be added to $\Gamma$ without loss of consistency. One example comes from an assignment. Let $v$ be an assignment, and let $\Gamma_v$ be the set of formulas $\varphi$ with $\overline{v}(\varphi) = 1$. Then $\Gamma_v$ is consistent by @cor:psc-satisfiable-consistent, since $v$ satisfies it. If $\varphi \notin \Gamma_v$, then $\overline{v}(\neg \varphi) = 1$, so $\neg \varphi \in \Gamma_v$, and $\Gamma_v \cup \{\varphi\}$ contains $\varphi$ and $\neg \varphi$, which derive $\bot$. So $\Gamma_v$ is maximal consistent. The truth lemma of @sec:psc-completeness shows that each maximal consistent set is of this form (@exr:psc-maximal-is-assignment).
 
 ::: proposition prop:psc-maximal-properties (Properties of maximal consistent sets)
@@ -32,6 +35,9 @@ Let $\Gamma$ be a maximal consistent set. For all formulas $\varphi$ and $\psi$:
 6. If $\psi \in \Gamma$, then ${\to}\mathrm{I}$ with no discharged leaf gives $\Gamma \vdash \varphi \to \psi$. If $\varphi \notin \Gamma$, then $\neg \varphi \in \Gamma$ by part 3. From $[\varphi]^1$ and $\neg \varphi$, ${\to}\mathrm{E}$ gives $\bot$, ${\bot}\mathrm{E}$ gives $\psi$, and ${\to}\mathrm{I}^1$ gives $\varphi \to \psi$. Conversely, if $\varphi \to \psi \in \Gamma$ and $\varphi \in \Gamma$, then ${\to}\mathrm{E}$ gives $\Gamma \vdash \psi$, so $\psi \in \Gamma$.
 :::
 
+::: lean prop:psc-maximal-properties
+:::
+
 Compare parts 3 to 6 with the truth tables. Read "$\varphi \in \Gamma$" as "$\varphi$ is true". Then part 3 is the table of $\neg$, part 4 the table of $\wedge$, part 5 the table of $\vee$ and part 6 the table of $\to$. Part 5 is the one that fails for consistent sets in general: $\{p \vee q\}$ contains a disjunction and neither of its parts.
 
 ## Lindenbaum's lemma
@@ -46,6 +52,9 @@ The set of all formulas is countably infinite. So there is a list $\varphi_0, \v
 Give each symbol a natural number: $\bot$, $\neg$, $\wedge$, $\vee$, $\to$, $\leftrightarrow$, $($ and $)$ get $0$ to $7$, and the variable $p_i$ gets $8 + i$. This map from symbols to $\mathbb{N}$ is injective. Then each formula, a string of symbols, becomes a finite list of natural numbers, and different formulas give different lists. By @prop:card-finite-sequences the set of these lists is countable, so the set of formulas is countable. It is infinite, since it contains each $p_i$.
 :::
 
+::: lean lem:psc-formulas-countable
+:::
+
 ::: theorem thm:psc-lindenbaum (Lindenbaum's lemma)
 Each consistent set of formulas is contained in a maximal consistent set.
 :::
@@ -58,6 +67,9 @@ Let $\Gamma^*$ be the union of all $\Gamma_n$. Each $\Gamma_n$ is consistent, by
 $\Gamma^*$ is consistent. If not, a finite subset $\Delta$ of $\Gamma^*$ derives $\bot$, by part 4 of @prop:psc-consistent-iff. Each formula of $\Delta$ lies in some $\Gamma_n$, and the sets $\Gamma_n$ grow with $n$. So $\Delta \subseteq \Gamma_N$ for the largest such $n$, call it $N$. Then $\Gamma_N \vdash \bot$ by weakening, which is false.
 
 $\Gamma^*$ is maximal. Let $\varphi \notin \Gamma^*$. Then $\varphi = \varphi_n$ for some $n$, and $\varphi_n \notin \Gamma_{n + 1}$. So $\Gamma_n \cup \{\varphi_n\}$ is inconsistent, and so is the larger set $\Gamma^* \cup \{\varphi\}$, by weakening.
+:::
+
+::: lean thm:psc-lindenbaum
 :::
 
 **Lindenbaum's lemma** is the step from "consistent" to "decides each formula". @fig:psc-lindenbaum follows its first steps on an example.

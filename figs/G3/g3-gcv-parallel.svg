@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.64pt" height="177.94pt" viewBox="0 0 232.64 177.94">
 <!-- figure g3-gcv-parallel from figs/G3/g3-gcv-parallel.py, function par; fig:gcv-parallel -->
-<metadata id="m3-figure">{"name": "g3-gcv-parallel", "source": "figs/G3/g3-gcv-parallel.py", "function": "par", "labels": ["fig:gcv-parallel"], "sha256": "792389dd4eb60d6a378a26f663ef95bce62fbb613a086913230f4ca7dbadb6bd", "alt": "An ellipse drawn thick, with a larger oval around it and a smaller oval inside it at a fixed distance, and a dashed star-shaped curve with four pointed tips inside, the evolute. A third parallel curve, further in, is a small square with curved sides whose four sharp corners lie on the dashed star."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gcv-parallel", "source": "figs/G3/g3-gcv-parallel.py", "function": "par", "labels": ["fig:gcv-parallel"], "sha256": "1557c72a7cfaf6d3107702f0ea63b0f34bfa423714f03bf809addf7c2f0f6cba", "alt": "An ellipse drawn thick, with a larger oval around it and a smaller oval inside it at a fixed distance, and a dashed star-shaped curve with four pointed tips inside, the evolute. A third parallel curve, further in, is a small square with curved sides whose four sharp corners lie on the dashed star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,15 +62,15 @@
 <use xlink:href="#glyph-0-3" x="57.793" y="33.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="78.736" y="56.891"/>
+<use xlink:href="#glyph-0-0" x="92.554" y="57.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.352" y="56.891"/>
+<use xlink:href="#glyph-0-1" x="97.17" y="57.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="90.721" y="56.891"/>
-<use xlink:href="#glyph-0-4" x="94.421" y="56.891"/>
-<use xlink:href="#glyph-0-5" x="96.172" y="56.891"/>
+<use xlink:href="#glyph-0-3" x="104.539" y="57.514"/>
+<use xlink:href="#glyph-0-4" x="108.239" y="57.514"/>
+<use xlink:href="#glyph-0-5" x="109.99" y="57.514"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="105.574" y="111.37"/>

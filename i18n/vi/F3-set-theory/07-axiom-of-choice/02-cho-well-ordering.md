@@ -1,7 +1,7 @@
 ---
 title: Định lý sắp thứ tự tốt
 source: content/F3-set-theory/07-axiom-of-choice/02-cho-well-ordering.md
-source_hash: "1a78d5e8"
+source_hash: "3f4eade5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$
 Giả sử $a_\alpha \ne A$ với mỗi $\alpha < h(A)$, số Hartogs của @thm:crd-hartogs. Khi đó mỗi $a_\alpha$ với $\alpha < h(A)$ là một phần tử của $A$ khác mọi $a_\beta$ với $\beta < \alpha$. Vậy $\alpha \mapsto a_\alpha$ là một đơn ánh từ $h(A)$ vào $A$. Điều này mâu thuẫn với @thm:crd-hartogs. Vậy có một $\theta$ nhỏ nhất với $a_\theta = A$. Khi đó $A = \{a_\beta : \beta < \theta\}$, và ánh xạ $\beta \mapsto a_\beta$ là một song ánh từ $\theta$ lên $A$. Thứ tự $a_\beta < a_\gamma$ khi và chỉ khi $\beta < \gamma$ là một thứ tự tốt trên $A$, vì nó là một bản sao của thứ tự của $\theta$.
 :::
 
+::: lean thm:cho-well-ordering
+:::
+
 @fig:cho-zermelo cho thấy phép đệ quy trên một tập bảy điểm. Hàm chọn thực hiện mọi lần chọn cùng một lúc, trước khi phép đệ quy bắt đầu. Đây là điểm mấu chốt của chứng minh: phép đệ quy cần một quy tắc cho mỗi bước, và $f$ chính là quy tắc đó.
 
 ::: figure fig:cho-zermelo {fig=f3-cho-zermelo width=0.7}
@@ -38,6 +41,9 @@ Giả sử tiên đề chọn. Khi đó mỗi tập $A$ cùng lực lượng v�
 
 ::: proof
 Theo @thm:cho-well-ordering, $A$ có một thứ tự tốt, và @prop:crd-compare cho phần còn lại.
+:::
+
+::: lean cor:cho-cardinal
 :::
 
 Không ai có thể viết ra một thứ tự tốt của $\mathbb{R}$. Định lý nói rằng một thứ tự như thế tồn tại, và chứng minh của nó không nói cách tìm ra nó.

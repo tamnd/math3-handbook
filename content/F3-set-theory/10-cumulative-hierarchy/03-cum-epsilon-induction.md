@@ -12,6 +12,9 @@ Let $\varphi(x)$ be a formula, possibly with parameters. Suppose that for each s
 Suppose that $\varphi(x)$ fails for some $x$. Among the sets for which $\varphi$ fails, choose one of least rank, by @thm:cum-foundation-hierarchy and the well-order of the ordinals; call it $x$. Each $y \in x$ has a smaller rank by @prop:cum-rank-properties, so $\varphi(y)$ holds. By the hypothesis, $\varphi(x)$ holds, which is a contradiction.
 :::
 
+::: lean thm:cum-epsilon-induction
+:::
+
 The principle is **∈-induction**. You can also prove it with the transitive closure in place of the rank: apply foundation to the set of the members of $\operatorname{TC}(\{x\})$ for which $\varphi$ fails. Here is a first use.
 
 ::: example ex:cum-no-cycles (No membership cycles)

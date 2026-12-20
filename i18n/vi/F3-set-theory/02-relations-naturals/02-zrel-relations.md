@@ -1,7 +1,7 @@
 ---
 title: Tích và quan hệ như những tập hợp
 source: content/F3-set-theory/02-relations-naturals/02-zrel-relations.md
-source_hash: "af53349f"
+source_hash: "9320dae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,15 @@ Với mọi tập $A$ và $B$ có đúng một tập mà các phần tử của 
 Cho $a \in A$ và $b \in B$. Khi đó $\{a\}$ và $\{a, b\}$ là các tập con của $A \cup B$, nên chúng là phần tử của $\mathcal{P}(A \cup B)$. Vậy $(a, b) = \{\{a\}, \{a, b\}\}$ là một tập con của $\mathcal{P}(A \cup B)$, và là một phần tử của $\mathcal{P}(\mathcal{P}(A \cup B))$. Tiên đề tách với công thức $\exists a \in A \; \exists b \in B \; z = (a, b)$ cắt ra từ tập này các phần tử $z$ là cặp loại đó. Theo tiên đề mở rộng, chỉ có một tập như vậy.
 :::
 
+::: lean prop:zrel-product-set
+:::
+
 ::: definition def:zrel-product (Tích)
 *Tích* của các tập $A$ và $B$ là tập của @prop:zrel-product-set:
 $$ A \times B = \{z \in \mathcal{P}(\mathcal{P}(A \cup B)) : \exists a \in A \; \exists b \in B \; z = (a, b)\} . $$
+:::
+
+::: lean def:zrel-product
 :::
 
 Chứng minh dùng năm tiên đề: tiên đề cặp và tiên đề hợp cho $A \cup B$, tiên đề tập lũy thừa hai lần, tiên đề tách một lần, và tiên đề mở rộng cho tính duy nhất. @fig:zrel-product-inside cho thấy các kích thước trong một trường hợp nhỏ. Tập $\mathcal{P}(\mathcal{P}(A \cup B))$ rất lớn, còn tích chỉ là một phần nhỏ của nó.

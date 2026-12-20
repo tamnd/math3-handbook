@@ -1,7 +1,7 @@
 ---
 title: Tính compact
 source: content/F2-logic/04-propositional-completeness/05-psc-compactness.md
-source_hash: "2dd55ddd"
+source_hash: "f5450dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 1 đã hỏi liệu một tập công thức vô hạn có thể không
 Một tập công thức $\Gamma$ là **khả thỏa hữu hạn** nếu mỗi tập con hữu hạn của $\Gamma$ đều thỏa được.
 :::
 
+::: lean def:psc-finitely-satisfiable
+:::
+
 Một tập thỏa được là khả thỏa hữu hạn, vì một phép gán thỏa $\Gamma$ thì thỏa mỗi tập con của $\Gamma$. Chiều đảo là nội dung của định lý.
 
 ::: theorem thm:psc-compactness (Tính compact)
@@ -24,6 +27,9 @@ Một tập thỏa được là khả thỏa hữu hạn, vì một phép gán t
 ::: proof
 1. Cho $\Gamma$ khả thỏa hữu hạn. Mỗi tập con hữu hạn của $\Gamma$ thỏa được, nên nó phi mâu thuẫn theo @cor:psc-satisfiable-consistent. Theo phần 4 của @prop:psc-consistent-iff, $\Gamma$ phi mâu thuẫn, và theo @thm:psc-completeness nó thỏa được.
 2. Nếu $\Gamma_0 \models \varphi$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn thì $\Gamma \models \varphi$, vì mỗi $v$ thỏa $\Gamma$ đều thỏa $\Gamma_0$. Ngược lại, cho $\Gamma \models \varphi$. Theo tính đầy đủ $\Gamma \vdash \varphi$, theo @prop:pnd-finite-assumptions $\Gamma_0 \vdash \varphi$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn, và theo tính đúng đắn $\Gamma_0 \models \varphi$.
+:::
+
+::: lean thm:psc-compactness
 :::
 
 **Định lý compact** là một phát biểu về chân trị. Nó không nhắc tới các phép suy dẫn, nhưng chứng minh của ta đi qua chúng, và kích thước hữu hạn của một phép suy dẫn là điều làm cho chứng minh chạy được. @sec:psc-konig cho một chứng minh thứ hai không dùng phép suy dẫn nào. Phần 2 nói rằng một hệ quả của một tập vô hạn luôn có một lý do hữu hạn. Phần 1 nói điều tương tự về tính không thỏa được: một tập không thỏa được có một tập con hữu hạn không thỏa được.

@@ -14,6 +14,9 @@ Let $A \subseteq \omega$. If $0 \in A$, and $S(n) \in A$ for each $n \in A$, the
 The hypotheses say that $A$ is inductive. Each inductive set contains $\omega$, so $\omega \subseteq A$. With $A \subseteq \omega$ this gives $A = \omega$.
 :::
 
+::: lean thm:zrel-omega-induction
+:::
+
 In practice we prove a property $\varphi(n)$ for all $n \in \omega$. Separation gives the set $A = \{n \in \omega : \varphi(n)\}$, and the theorem applies to $A$. So the induction of F1 holds for each property that a formula of set theory can state. We used this form twice in the proof of @prop:zrel-nat-transitive.
 
 ::: example ex:zrel-zero-or-successor (Each natural other than 0 is a successor)
@@ -34,6 +37,9 @@ The set $s$ is cut out of $\omega \times \omega$ by separation, since $S(n) \in 
 3. The induction axiom is @thm:zrel-omega-induction.
 :::
 
+::: lean thm:zrel-omega-peano
+:::
+
 The proof of injectivity used the axiom of foundation, through @thm:zfc-no-self-member. Without foundation we can still prove $n \notin n$ for each $n \in \omega$, by induction (@exr:zrel-no-self-member-nat). So ZF without foundation also proves the theorem.
 
 ## Recursion
@@ -47,6 +53,9 @@ $$ f(0) = a \quad \text{and} \quad f(S(n)) = g(f(n)) \text{ for each } n \in \om
 
 ::: proof
 By @thm:zrel-omega-peano, $(\omega, 0, s)$ is a Peano system, so F1's @thm:recursion-theorem gives exactly one such $f$. Its proof is a proof in ZF. The closed sets of that proof are subsets of $\omega \times X$, so they are elements of the set $\mathcal{P}(\omega \times X)$. The set of the closed sets is cut out of $\mathcal{P}(\omega \times X)$ by separation, and their intersection is a set by @prop:zfc-intersection-set. Each other step is a step of logic or a use of the Peano axioms.
+:::
+
+::: lean thm:zrel-recursion
 :::
 
 F1's proof builds $f$ from above, as the least set of pairs that obeys the two rules. A second proof builds $f$ from below, as the union of its finite pieces. Call a function $h$ an *approximation* if its domain is $S(k)$ for some $k \in \omega$, if $h(0) = a$, and if $h(S(i)) = g(h(i))$ for each $i \in k$. So an approximation is a piece of $f$ on $\{0, 1, \dots, k\}$. @fig:zrel-recursion-approx shows the approximations for $a = 1$ and $g(x) = 2x$.

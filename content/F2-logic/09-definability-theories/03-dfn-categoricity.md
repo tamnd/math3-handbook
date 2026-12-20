@@ -14,6 +14,9 @@ $$
 The first sentence says that the order is *dense*, and the other two say that there is no least and no greatest element. Let $\mathrm{DLO}$ be the theory axiomatized by these three sentences and the three axioms of linear orders.
 :::
 
+::: lean def:dfn-dlo
+:::
+
 The rationals $(\mathbb{Q}, <)$ and the reals $(\mathbb{R}, <)$ are models of $\mathrm{DLO}$, and so is each open interval of them. The order $(\mathbb{Z}, <)$ is not dense, since no integer lies between $0$ and $1$. A model of $\mathrm{DLO}$ is infinite: from one element $a$, the axioms give $b > a$, then $c > b$, and so on.
 
 ## Cantor's theorem
@@ -41,6 +44,9 @@ Let $(A, <)$ and $(B, <)$ be countable models. They are infinite, so we can list
 Let $p$ be the union of all $p_k$. It is a map, since the $p_k$ extend each other. It keeps the order, since any two points of its domain lie in the domain of one $p_k$. The forth steps put $a_0, \dots, a_n$ into the domain by step $2n + 1$, since each forth step takes the first missing element. So the domain is $A$, and by the back steps the range is $B$. So $p$ is a bijection from $A$ onto $B$ that keeps the order. Its inverse keeps the order too: if $p(a) < p(a')$, then $a' < a$ and $a' = a$ are impossible. So $p$ is an isomorphism.
 :::
 
+::: lean thm:dfn-cantor
+:::
+
 @fig:dfn-back-and-forth shows one forth step and one back step. The method is called **back and forth**. A proof that uses only forth steps gives a map defined on all of $A$ that keeps the order, but it may miss points of $B$. The back steps make the map onto.
 
 ::: figure fig:dfn-back-and-forth {fig=f2-dfn-back-and-forth width=0.95}
@@ -53,6 +59,9 @@ Two steps of the proof of @thm:dfn-cantor, with two pairs matched before. Forth:
 Let $K$ be an infinite set. A theory $T$ is **categorical** in the size of $K$ when $T$ has a model whose universe is in bijection with $K$, and any two such models are isomorphic. It is *countably categorical* when this holds for $K = \mathbb{N}$.
 :::
 
+::: lean def:dfn-categorical
+:::
+
 By @thm:dfn-cantor, $\mathrm{DLO}$ is countably categorical. It is not categorical in the size of $\mathbb{R}$. The orders $(\mathbb{R}, <)$ and $\mathbb{R} \setminus \{0\}$ with the usual order are both models, and both have the size of $\mathbb{R}$. In $(\mathbb{R}, <)$ each nonempty set with an upper bound has a least upper bound. In the second order the set of negative numbers has the upper bound $1$ but no least upper bound. An isomorphism keeps least upper bounds, so the two orders are not isomorphic.
 
 ::: theorem thm:dfn-vaught (Vaught's test)
@@ -63,12 +72,18 @@ Let $\mathcal{L}$ be countable, and let $T$ be a theory in $\mathcal{L}$ with a 
 Suppose that $T$ is not complete. Then there is a sentence $\sigma$ with $T \not\models \sigma$ and $T \not\models \neg \sigma$. So $T \cup \{\neg \sigma\}$ and $T \cup \{\sigma\}$ both have models, and these models are infinite, since $T$ has no finite models. By @cor:lsk-no-fixed-size each of the two theories has a model whose universe is in bijection with $K$. Both models are models of $T$, so they are isomorphic. But one satisfies $\sigma$ and the other does not, which contradicts @thm:fol-isomorphism-invariance.
 :::
 
+::: lean thm:dfn-vaught
+:::
+
 ::: proposition prop:dfn-dlo-complete (DLO is complete)
 The theory $\mathrm{DLO}$ is complete. So $\operatorname{Th}(\mathbb{Q}, <) = \operatorname{Th}(\mathbb{R}, <) = \mathrm{DLO}$, and $(\mathbb{Q}, <) \equiv (\mathbb{R}, <)$.
 :::
 
 ::: proof
 The theory $\mathrm{DLO}$ has the model $(\mathbb{Q}, <)$, it has no finite models, and it is countably categorical by @thm:dfn-cantor. By @thm:dfn-vaught it is complete. The rest follows from @prop:dfn-complete-iff-equivalent.
+:::
+
+::: lean prop:dfn-dlo-complete
 :::
 
 So the sentences of $\{<\}$ that are true in $(\mathbb{Q}, <)$ are exactly those that follow from six axioms. To decide whether $(\mathbb{Q}, <)$ satisfies $\sigma$, we may look at any model of $\mathrm{DLO}$, of any size. @sec:dfn-quantifier-elimination gives a second proof of @prop:dfn-dlo-complete that also gives an algorithm.
@@ -83,6 +98,9 @@ Let $p$ be $0$ or a prime. Any two algebraically closed fields of characteristic
 
 ::: proof
 We take the first claim from algebra. For the second, $\mathrm{ACF}_p$ has a model: for $p = 0$ the field $\mathbb{C}$, and for a prime $p$ an algebraic closure of $\mathbb{F}_p$. It has no finite model. If $K = \{c_1, \dots, c_n\}$ is a finite field, then the polynomial $(x - c_1) \cdots (x - c_n) + 1$ takes the value $1$ at each element, so it has no root in $K$. The language $\mathcal{L}_{\mathrm{ring}}$ is countable. By @thm:dfn-vaught, $\mathrm{ACF}_p$ is complete.
+:::
+
+::: lean prop:dfn-acf-complete
 :::
 
 $\mathrm{ACF}_0$ is not countably categorical. The field of the complex numbers that are roots of polynomials with rational coefficients is countable and algebraically closed. An algebraic closure of the field of rational functions $\mathbb{Q}(t)$ is also countable, and it contains the element $t$, which is not a root of any such polynomial. An isomorphism of fields is the identity on $\mathbb{Q}$, so it keeps this property, and the two fields are not isomorphic.

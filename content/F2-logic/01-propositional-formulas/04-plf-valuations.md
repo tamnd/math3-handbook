@@ -10,6 +10,9 @@ Up to now a formula was a string with no meaning. Meaning comes in when we give 
 A **truth assignment** is a function $v$ from a set of propositional variables to $\{0, 1\}$. When the domain of $v$ contains $\operatorname{var}(\varphi)$, we say that $v$ is an assignment for $\varphi$.
 :::
 
+::: lean def:plf-truth-assignment
+:::
+
 The rules of the connectives are the truth tables of F1, Chapter 1, written as functions on $\{0, 1\}$:
 $$ \neg a = 1 - a, \quad a \wedge b = \min(a, b), \quad a \vee b = \max(a, b), \quad (a \to b) = \max(1 - a, b), \quad (a \leftrightarrow b) = \begin{cases} 1 & a = b \\ 0 & a \neq b. \end{cases} $$ {#eq:plf-truth-functions}
 For example $a \to b$ is 0 only when $a = 1$ and $b = 0$, as in F1.
@@ -20,6 +23,9 @@ Let $v$ be a truth assignment on the set of all variables. There is exactly one 
 
 ::: proof
 This is @thm:plf-recursion-formulas with $X = \{0, 1\}$, $a(p) = v(p)$, $a(\bot) = 0$, $g_\neg(x) = 1 - x$, and $g_\circ$ the function of $\circ$ in @eq:plf-truth-functions.
+:::
+
+::: lean thm:plf-valuation-extension
 :::
 
 The number $\overline{v}(\varphi)$ is the *value* of $\varphi$ under $v$. When $\overline{v}(\varphi) = 1$, we say that $v$ satisfies $\varphi$. The value flows up the tree from the leaves, as @fig:plf-valuation-flow shows.
@@ -38,6 +44,9 @@ Let $v$ and $w$ be truth assignments that agree on $\operatorname{var}(\varphi)$
 
 ::: proof
 By induction on $\varphi$, we prove the claim for all $v$ and $w$ at once. If $\varphi$ is a variable $p$, then $p \in \operatorname{var}(\varphi)$, so $\overline{v}(p) = v(p) = w(p) = \overline{w}(p)$. If $\varphi = \bot$, both values are 0. If $\varphi = \neg \psi$, then $\operatorname{var}(\psi) = \operatorname{var}(\varphi)$, so $v$ and $w$ agree on $\operatorname{var}(\psi)$, and by the hypothesis $\overline{v}(\psi) = \overline{w}(\psi)$; so $\overline{v}(\varphi) = 1 - \overline{v}(\psi) = \overline{w}(\varphi)$. If $\varphi = (\psi \circ \chi)$, then $v$ and $w$ agree on $\operatorname{var}(\psi)$ and on $\operatorname{var}(\chi)$, since both are subsets of $\operatorname{var}(\varphi)$. The hypothesis gives equal values for $\psi$ and for $\chi$, and so for $\varphi$.
+:::
+
+::: lean prop:plf-coincidence
 :::
 
 So we may speak of the value of $\varphi$ under an assignment whose domain is any set that contains $\operatorname{var}(\varphi)$. Extend it in any way to all variables; by @prop:plf-coincidence the value does not depend on the choice.

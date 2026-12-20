@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn
 source: content/F2-logic/02-boolean-algebras-sat/01-bool-normal-forms.md
-source_hash: "9d3dbdb9"
+source_hash: "26fecb8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,21 @@ Một phép tuyển dài $\psi_1 \vee \psi_2 \vee \psi_3$ là cách viết tắt
 Một **literal** là một biến $p$ hoặc phủ định $\neg p$ của một biến. Hai literal $p$ và $\neg p$ là bù nhau, và ta viết $\overline{\ell}$ cho literal bù với $\ell$. Một **mệnh đề tuyển** là một phép tuyển $\ell_1 \vee \dots \vee \ell_k$ của các literal. Mệnh đề tuyển với $k = 0$ là mệnh đề tuyển rỗng $\bot$.
 :::
 
+::: lean def:bool-literal
+:::
+
 ::: definition def:bool-cnf (Dạng chuẩn hội)
 Một công thức ở **dạng chuẩn hội**, viết tắt CNF, khi nó là một phép hội $C_1 \wedge \dots \wedge C_m$ của các mệnh đề tuyển.
 :::
 
+::: lean def:bool-cnf
+:::
+
 ::: definition def:bool-dnf (Dạng chuẩn tuyển)
 Một công thức ở **dạng chuẩn tuyển**, viết tắt DNF, khi nó là một phép tuyển $D_1 \vee \dots \vee D_m$ trong đó mỗi $D_i$ là một phép hội của các literal.
+:::
+
+::: lean def:bool-dnf
 :::
 
 Ví dụ, $(p \vee \neg q) \wedge \neg r$ ở dạng CNF với hai mệnh đề tuyển, và $(p \wedge \neg q) \vee (\neg p \wedge q)$ ở dạng DNF. Một literal đơn lẻ ở cả hai dạng.
@@ -38,6 +47,9 @@ Mỗi công thức $\varphi$ tương đương logic với một công thức ở
 Cho $\operatorname{var}(\varphi) = \{p_1, \dots, p_n\}$. Với một phép gán $v$ trên các biến này, đặt $\mu_v = \ell_1 \wedge \dots \wedge \ell_n$, trong đó $\ell_i = p_i$ nếu $v(p_i) = 1$ và $\ell_i = \neg p_i$ nếu $v(p_i) = 0$. Một phép gán $w$ thỏa $\mu_v$ khi và chỉ khi $w$ trùng với $v$ trên $p_1, \dots, p_n$. Gọi $\delta$ là phép tuyển của các $\mu_v$ trên các phép gán $v$ có $\overline{v}(\varphi) = 1$. Khi đó $w$ thỏa $\delta$ khi và chỉ khi $w$ trùng trên $\operatorname{var}(\varphi)$ với một phép gán thỏa $\varphi$, và theo @prop:plf-coincidence điều này xảy ra khi và chỉ khi $w$ thỏa $\varphi$. Vậy $\delta$ là một DNF tương đương với $\varphi$. Nếu không có $v$ nào thỏa $\varphi$ thì $\delta = \bot$; để giữ các biến của $\varphi$ ta có thể dùng $p_1 \wedge \neg p_1$ thay thế.
 
 Với CNF, áp dụng phần thứ nhất cho $\neg \varphi$: ta được một DNF $\mu_1 \vee \dots \vee \mu_m$ tương đương với $\neg \varphi$. Khi đó $\varphi$ tương đương với $\neg(\mu_1 \vee \dots \vee \mu_m)$, và theo luật De Morgan (@prop:de-morgan-logic) và phép thay thế (@prop:plf-replacement), tương đương với $\neg \mu_1 \wedge \dots \wedge \neg \mu_m$. Lại theo luật De Morgan, $\neg(\ell_1 \wedge \dots \wedge \ell_n)$ tương đương với mệnh đề tuyển $\overline{\ell_1} \vee \dots \vee \overline{\ell_n}$, vì $\neg \neg p$ tương đương với $p$.
+:::
+
+::: lean thm:bool-normal-form
 :::
 
 Chứng minh đọc DNF từ bảng, như ở F1: mỗi hàng có giá trị 1 cho một phép hội (@fig:bool-dnf-from-table). CNF có một mệnh đề tuyển cho mỗi hàng có giá trị 0, và mệnh đề tuyển đó loại hàng này ra.

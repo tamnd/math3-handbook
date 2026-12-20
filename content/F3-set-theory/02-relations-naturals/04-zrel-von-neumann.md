@@ -10,6 +10,9 @@ F1, Chapter 11, showed that all of arithmetic follows from a Peano system, a set
 The *successor* of a set $x$ is the set $S(x) = x \cup \{x\}$.
 :::
 
+::: lean def:zrel-successor
+:::
+
 $S(x)$ is a set by pairing and union. Its elements are the elements of $x$ and $x$ itself. Starting from $\emptyset$, we name the sets that $S$ gives:
 $$ 0 = \emptyset, \quad 1 = S(0) = \{0\}, \quad 2 = S(1) = \{0, 1\}, \quad 3 = S(2) = \{0, 1, 2\}, \quad 4 = S(3) = \{0, 1, 2, 3\} . $$
 These are the sets of @fig:zrel-opening. In each case the number $n$ is a set with $n$ elements, and its elements are the numbers before it. So $n + 1 = S(n) = n \cup \{n\}$ adds one element, $n$ itself. This choice is due to von Neumann, and Chapter 3 extends it to all ordinals.
@@ -20,6 +23,9 @@ The sets $0, 1, 2, \dots$ have a property that most sets lack. Each element of $
 
 ::: definition def:zrel-transitive (Transitive set)
 A set $x$ is a **transitive set** if each element of an element of $x$ is an element of $x$: if $z \in y$ and $y \in x$, then $z \in x$.
+:::
+
+::: lean def:zrel-transitive
 :::
 
 The name comes from the relation $\in$: on the elements of a transitive set, $z \in y \in x$ gives $z \in x$, a weak form of the transitivity of F1 (@def:transitive). Two other forms of the definition are useful. A set $x$ is transitive if and only if each element of $x$ is a subset of $x$, and if and only if $\bigcup x \subseteq x$. Both say again that the elements of the elements of $x$ are in $x$.
@@ -49,6 +55,9 @@ $$ \omega = \{x \in I : x \in J \text{ for each inductive set } J\} , $$
 where $I$ is any inductive set. Its elements are the **von Neumann naturals**, or *natural numbers*.
 :::
 
+::: lean def:zrel-omega
+:::
+
 The set does not depend on $I$: for two inductive sets $I$ and $I'$, both versions are the set of the $x$ that are in every inductive set. @fig:zrel-omega-inductive shows the idea. Each inductive set holds the chain $0, 1, 2, \dots$ and perhaps more, and the part that they all share is the chain.
 
 ::: figure fig:zrel-omega-inductive {fig=f3-zrel-omega-inductive width=0.9}
@@ -65,6 +74,9 @@ Each natural number is a transitive set, and $\omega$ is a transitive set.
 Let $T = \{n \in \omega : n \text{ is transitive}\}$. Then $0 = \emptyset \in T$, and if $n \in T$, then $S(n)$ is transitive, as shown above, so $S(n) \in T$. So $T$ is inductive, and $\omega \subseteq T$. So $T = \omega$, and each natural is transitive.
 
 For $\omega$, let $U = \{n \in \omega : n \subseteq \omega\}$. Then $\emptyset \in U$. If $n \in U$, then $n \subseteq \omega$ and $n \in \omega$, so $S(n) = n \cup \{n\} \subseteq \omega$, and $S(n) \in U$. So $U$ is inductive and $U = \omega$. Each element of $\omega$ is a subset of $\omega$, so $\omega$ is transitive.
+:::
+
+::: lean prop:zrel-nat-transitive
 :::
 
 So each element of a natural number is a natural number. In Section 2.6 we prove that the elements of $n$ are exactly the natural numbers less than $n$.

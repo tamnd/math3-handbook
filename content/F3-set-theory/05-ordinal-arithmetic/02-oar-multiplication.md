@@ -16,6 +16,9 @@ For ordinals $\alpha$ and $\beta$, the product $\alpha \cdot \beta$ is defined b
 This operation is **ordinal multiplication**.
 :::
 
+::: lean def:oar-multiplication
+:::
+
 As for addition, @thm:tfr-recursion gives the function $\beta \mapsto \alpha \cdot \beta$, and for natural numbers the definition is the usual product. Case 2 gives $\alpha \cdot 1 = \alpha$ and $\alpha \cdot 2 = \alpha + \alpha$, so the name $\omega \cdot 2$ of Chapter 3 is now the sum $\omega + \omega$. Case 3 gives
 
 $$
@@ -34,6 +37,9 @@ $$
 $$
 :::
 
+::: lean def:oar-ordered-product
+:::
+
 The order compares the second coordinates first. So $A \otimes B$ is a row of copies of $A$, one copy $A \times \{b\}$ for each $b \in B$, in the order of $B$. This is the lexicographic order of Chapter 3 with the two coordinates read in the reverse order. If $A$ and $B$ are well-orders, then so is $A \otimes B$, by @prop:wo-lex-product applied to $B \times A$.
 
 ::: proposition prop:oar-mul-type (Product as an order type)
@@ -50,6 +56,9 @@ As in @prop:oar-add-type, it is enough to treat ordinals $\alpha$ and $\beta$, b
 1. The set $\alpha \otimes 0$ is empty, of type $0$.
 2. The order $\alpha \otimes (\beta + 1)$ is $\alpha \otimes \beta$ followed by one more copy $\alpha \times \{\beta\}$ of $\alpha$. So it is isomorphic to $(\alpha \otimes \beta) \oplus \alpha$, of type $\alpha \cdot \beta + \alpha$ by @prop:oar-add-type and the hypothesis.
 3. For a limit $\lambda$, the sets $\alpha \otimes \beta$ with $\beta < \lambda$ are initial segments of $\alpha \otimes \lambda$, and their union is $\alpha \otimes \lambda$. Apply @lem:oar-union.
+:::
+
+::: lean prop:oar-mul-type
 :::
 
 The two products of the introduction look like this. The order $2 \otimes \omega$ is $\omega$ copies of a pair of points: a row with a first point and no last point, in which each point has a next one, a copy of $\omega$. The order $\omega \otimes 2$ is two copies of $\omega$, one after the other. @fig:oar-omega-times-two shows the two rows.
@@ -84,6 +93,9 @@ We use @prop:oar-mul-type and the method of @prop:oar-add-laws.
 6. The identity map of $\beta \times \alpha$ is an increasing map of $\beta \otimes \alpha$ into $\gamma \otimes \alpha$. Apply @lem:oar-embed.
 7. A product set $\alpha \times \beta$ is empty only when one of the factors is empty.
 8. For $\alpha = 0$ both sides are $0$. For $\alpha > 0$, repeat part 7 of @prop:oar-add-laws, with part 4 in place of part 3 of that proof.
+:::
+
+::: lean prop:oar-mul-laws
 :::
 
 So $\beta \mapsto \alpha \cdot \beta$ is a normal function for $\alpha > 0$. Three laws of the natural numbers fail. Commutativity fails, as $2 \cdot \omega \ne \omega \cdot 2$. Right cancellation fails, as $1 \cdot \omega = 2 \cdot \omega$. And right distributivity fails:

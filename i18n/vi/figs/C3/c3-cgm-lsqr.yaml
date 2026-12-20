@@ -1,0 +1,4 @@
+# The labels of figs/C3/c3-cgm-lsqr.py in Vietnamese.
+"$A^{\\mathsf T} A \\text{ formed}$": "$A^{\\mathsf T} A \\text{ đã lập}$"
+"LSQR": "LSQR"
+"CGLS": "CGLS"

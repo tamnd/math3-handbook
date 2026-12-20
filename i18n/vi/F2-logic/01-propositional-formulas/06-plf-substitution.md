@@ -1,7 +1,7 @@
 ---
 title: Phép thế và phép thay
 source: content/F2-logic/01-propositional-formulas/06-plf-substitution.md
-source_hash: "2a9f3d76"
+source_hash: "9ca7ff03"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ p[\psi/p] = \psi, \qquad q[\psi/p] = q \text{ với mỗi biến } q \neq p, 
 $$ (\neg \theta)[\psi/p] = \neg \theta[\psi/p], \qquad (\theta \circ \chi)[\psi/p] = (\theta[\psi/p] \circ \chi[\psi/p]) . $$
 :::
 
+::: lean def:plf-substitution
+:::
+
 Nói bằng lời, $\varphi[\psi/p]$ là $\varphi$ với mỗi lần xuất hiện của $p$ được thay bằng xâu $\psi$. Chẳng hạn, $(p \vee \neg p)[\psi/p]$ là $(\psi \vee \neg \psi)$. Tương tự, $\varphi[\psi_1/p_1, \dots, \psi_n/p_n]$ thay đồng thời mỗi $p_i$ bằng $\psi_i$, với các biến phân biệt $p_1, \dots, p_n$. Điều này không giống với $n$ phép thế lần lượt nối tiếp nhau: $(p \wedge q)[q/p, p/q]$ là $(q \wedge p)$, trong khi $(p \wedge q)[q/p][p/q]$ là $(p \wedge p)$.
 
 Giá trị của $\varphi[\psi/p]$ dưới $v$ là giá trị của $\varphi$ dưới một phép gán cho $p$ giá trị của $\psi$.
@@ -28,12 +31,18 @@ Cho $v$ là một phép gán chân trị, và cho $w$ là phép gán với $w(p)
 Bằng quy nạp theo $\varphi$. Nếu $\varphi = p$, cả hai vế đều là $\overline{v}(\psi)$. Nếu $\varphi$ là một biến $q \neq p$, cả hai vế đều là $v(q)$. Nếu $\varphi = \bot$, cả hai đều bằng 0. Nếu $\varphi = \neg \theta$ thì $\overline{v}(\neg \theta[\psi/p]) = 1 - \overline{v}(\theta[\psi/p]) = 1 - \overline{w}(\theta) = \overline{w}(\neg \theta)$ theo giả thiết quy nạp cho $\theta$. Trường hợp hai ngôi giống vậy với hai phần.
 :::
 
+::: lean lem:plf-substitution-values
+:::
+
 ::: proposition prop:plf-substitution (Phép thế giữ hệ quả)
 Nếu $\Gamma \models \varphi$ thì $\Gamma[\psi/p] \models \varphi[\psi/p]$, trong đó $\Gamma[\psi/p]$ là tập các $\gamma[\psi/p]$ với $\gamma \in \Gamma$. Đặc biệt, nếu $\varphi$ là một hằng đúng thì $\varphi[\psi/p]$ cũng vậy.
 :::
 
 ::: proof
 Cho $v$ thỏa $\Gamma[\psi/p]$, và định nghĩa $w$ như trong @lem:plf-substitution-values. Với mỗi $\gamma \in \Gamma$, bổ đề cho $\overline{w}(\gamma) = \overline{v}(\gamma[\psi/p]) = 1$. Vậy $w$ thỏa $\Gamma$, và $\overline{w}(\varphi) = 1$. Lại theo bổ đề, $\overline{v}(\varphi[\psi/p]) = \overline{w}(\varphi) = 1$. Khẳng định thứ hai là trường hợp $\Gamma = \varnothing$.
+:::
+
+::: lean prop:plf-substitution
 :::
 
 Cùng chứng minh đó đúng cho một phép thế đồng thời $n$ công thức. Vậy mỗi luật của F1 về các chữ cái đúng cho mọi công thức. Từ $\models \neg (p \wedge q) \leftrightarrow (\neg p \vee \neg q)$ ta được $\models \neg (\varphi \wedge \psi) \leftrightarrow (\neg \varphi \vee \neg \psi)$ với mọi $\varphi$ và $\psi$, và do đó $\neg (\varphi \wedge \psi) \equiv \neg \varphi \vee \neg \psi$. Một luật viết bằng chữ cái là một lược đồ: một lần kiểm tra bảng chứng minh vô hạn hằng đúng.
@@ -50,6 +59,9 @@ Cho $\chi$ là một công thức và $p$ là một biến. Nếu $\psi \equiv \
 
 ::: proof
 Cho $v$ là một phép gán. Vì $\psi \equiv \psi'$, ta có $\overline{v}(\psi) = \overline{v}(\psi')$, nên hai phép gán được dựng từ $\psi$ và từ $\psi'$ trong @lem:plf-substitution-values là cùng một phép gán $w$. Theo bổ đề, $\overline{v}(\chi[\psi/p]) = \overline{w}(\chi) = \overline{v}(\chi[\psi'/p])$. Điều này đúng với mỗi $v$.
+:::
+
+::: lean prop:plf-replacement
 :::
 
 ::: example ex:plf-replacement (Thay bằng De Morgan)

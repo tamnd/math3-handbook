@@ -1,7 +1,7 @@
 ---
 title: Cột mốc trong Lean
 source: content/F3-set-theory/11-sets-in-lean/06-stl-milestone.md
-source_hash: "71e804a0"
+source_hash: "232cb559"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Mathlib chứng minh ba định lý sau.
 
 ::: proof
 Các đoạn mã của mục này cho các chứng minh: hai định lý đầu là các định lý Mathlib `Cardinal.mul_eq_self` và `Cardinal.sum_lt_prod`, và định lý thứ ba là định lý `continuum_ne_aleph_omega` ở bên dưới.
+:::
+
+::: lean thm:stl-milestone
 :::
 
 ## Tích của một bản số với chính nó

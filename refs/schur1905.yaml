@@ -1,0 +1,9 @@
+key: schur1905
+type: article
+authors: [Issai Schur]
+title: Neue Begründung der Theorie der Gruppencharaktere
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1905
+pages: 406-432
+open: true
+note: In German. Schur rebuilds the theory of the characters of a finite group from one lemma, that a matrix commuting with an irreducible representation is a scalar. He derives the orthogonality relations from it by averaging over the group.

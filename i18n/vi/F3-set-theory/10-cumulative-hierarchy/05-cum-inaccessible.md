@@ -1,7 +1,7 @@
 ---
 title: Bản số không đạt tới được
 source: content/F3-set-theory/10-cumulative-hierarchy/05-cum-inaccessible.md
-source_hash: "c9d8bf7b"
+source_hash: "224a545c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tầng $V_{\omega + \omega}$ không thỏa tiên đề thay thế vì một tậ
 
 ::: definition def:cum-inaccessible (Bản số không đạt tới được)
 Một bản số $\kappa$ là một **bản số không đạt tới được** nếu nó không đếm được, chính quy (@def:cof-regular) và là một bản số giới hạn mạnh (@def:cof-strong-limit): $2^\mu < \kappa$ với mỗi bản số $\mu < \kappa$.
+:::
+
+::: lean def:cum-inaccessible
 :::
 
 Bản số $\aleph_0$ chính quy và là một bản số giới hạn mạnh, nhưng nó đếm được; định nghĩa đòi hỏi nhiều hơn. Dưới giả thuyết continuum suy rộng, $2^\mu = \mu^+$, nên một bản số giới hạn mạnh là một bản số giới hạn. Không có giả thuyết đó, một bản số chính quy và là một bản số giới hạn, nhưng có thể không phải giới hạn mạnh, được gọi là *không đạt tới được yếu*.

@@ -1,0 +1,12 @@
+key: li1980
+type: article
+authors: [Shuo-Yen Robert Li]
+title: A martingale approach to the study of occurrence of sequence patterns in repeated experiments
+journal: The Annals of Probability
+volume: 8
+number: 6
+year: 1980
+pages: 1171-1176
+doi: 10.1214/aop/1176994578
+open: false
+note: Finds the mean waiting time of a pattern with a casino of gamblers and the optional stopping theorem.

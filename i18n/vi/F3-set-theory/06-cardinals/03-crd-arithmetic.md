@@ -1,7 +1,7 @@
 ---
 title: Phép cộng và phép nhân
 source: content/F3-set-theory/06-cardinals/03-crd-arithmetic.md
-source_hash: "b3ba55d7"
+source_hash: "9b3f3af1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,8 +26,14 @@ $$
 Phép toán này là **phép cộng bản số**.
 :::
 
+::: lean def:crd-sum
+:::
+
 ::: definition def:crd-product (Tích của hai bản số)
 Với các bản số $\kappa$ và $\lambda$, tích là $\kappa \cdot \lambda = |\kappa \times \lambda|$. Phép toán này là **phép nhân bản số**.
+:::
+
+::: lean def:crd-product
 :::
 
 Cả hai tập đều có thứ tự tốt mà không cần dùng tiên đề chọn. Tập $(\kappa \times \{0\}) \cup (\lambda \times \{1\})$ là tổng có thứ tự của Chương 5, đặt bản sao của $\kappa$ lên trước. Tích $\kappa \times \lambda$ có thứ tự từ điển của @prop:wo-lex-product. Vậy hai bản số tồn tại. Như các số thứ tự, các thứ tự tốt này có các kiểu $\kappa + \lambda$ và $\lambda \cdot \kappa$ của Chương 5, và các bản số là lực lượng của các số thứ tự này.
@@ -60,6 +66,9 @@ Mỗi phần gọi tên một song ánh hoặc một đơn ánh giữa các tậ
 3. Tập $\kappa \times (B \cup C)$, với $B$ và $C$ rời nhau, là hợp rời của $\kappa \times B$ và $\kappa \times C$.
 4. Tập rỗng không thêm gì, $\kappa \times 1 = \kappa \times \{0\}$ là một bản sao của $\kappa$, và $\kappa \times \emptyset = \emptyset$.
 5. Ở đây $\kappa \subseteq \kappa'$ và $\lambda \subseteq \lambda'$, nên mỗi tập cho $\kappa$ và $\lambda$ là một tập con của tập cho $\kappa'$ và $\lambda'$. Phần 2 của @prop:crd-compare kết thúc chứng minh.
+:::
+
+::: lean prop:crd-laws
 :::
 
 Hai luật của số tự nhiên không còn đúng. Không có luật giản ước: $1 + \aleph_0 = 2 + \aleph_0$ trong khi $1 \ne 2$. Và các bất đẳng thức ngặt không được giữ: $1 < 2$, nhưng $1 + \aleph_0 = 2 + \aleph_0$. Vậy không có phép trừ và không có phép chia các bản số vô hạn.

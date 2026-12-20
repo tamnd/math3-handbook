@@ -1,7 +1,7 @@
 ---
 title: Đánh số Gödel
 source: content/F2-logic/11-incompleteness/01-inc-numbering.md
-source_hash: "26d929c5"
+source_hash: "01102df7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \langle a_1, \dots, a_k \rangle = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{
 và mã của dãy rỗng là $\langle \rangle = 1$.
 2. Mỗi ký hiệu $s$ của các xâu chính thức của $\mathcal{L}_A$ nhận số $\# s$ trong bảng dưới đây. Biến $v_i$ nhận $\# v_i = 17 + i$.
 3. **Số Gödel** của một xâu ký hiệu $s_1 s_2 \cdots s_k$ là $\ulcorner s_1 \cdots s_k \urcorner = \langle \# s_1, \dots, \# s_k \rangle$. Đặc biệt, mỗi hạng thức và mỗi công thức đều có một số Gödel.
+:::
+
+::: lean def:inc-godel-number
 :::
 
 | Ký hiệu | Số | Ký hiệu | Số | Ký hiệu | Số |
@@ -53,6 +56,9 @@ Các số này lớn, nhưng kích thước của chúng không quan trọng. Ta
 1. Số nguyên tố $p_i$ chia hết $\langle a_1, \dots, a_k \rangle$ đúng $a_i + 1$ lần với $i \leq k$, và không chia hết với $i > k$. Theo tính duy nhất của sự phân tích, hai mã có cùng các số nguyên tố với cùng các số mũ. Vậy $k$, số các số nguyên tố chia hết mã, bằng $m$, và $a_i + 1 = b_i + 1$.
 2. Một mã có dạng đã nêu, với $p_1, \dots, p_k$ chia hết nó. Ngược lại, nếu $n$ có dạng này, cho $e_i \geq 1$ là số lần $p_i$ chia hết $n$. Khi đó $n = \langle e_1 - 1, \dots, e_k - 1 \rangle$. Với $n = 1$, danh sách các số nguyên tố là rỗng, và $n$ mã hóa dãy rỗng.
 3. Các ký hiệu khác nhau có các số khác nhau trong bảng. Hai xâu có cùng số Gödel thì có cùng dãy số ký hiệu theo phần 1, nên chúng là cùng một xâu. Công thức là xâu (@def:fol-formula).
+:::
+
+::: lean prop:inc-coding-injective
 :::
 
 Phần 2 cho một thủ tục: lần lượt chia $n$ cho $2, 3, 5, \dots$, đếm xem mỗi số nguyên tố chia hết bao nhiêu lần, và dừng khi thương bằng $1$. Số $100 = 2^2 \cdot 5^2$ không phải là một mã, vì $5$ chia hết nó còn $3$ thì không. Số $108 = 2^2 \cdot 3^3$ mã hóa dãy $(1, 2)$, tức là xâu $\bot \neg$. Xâu này không phải là một công thức, nên $108$ không phải là số Gödel của một công thức.

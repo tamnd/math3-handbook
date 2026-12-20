@@ -1,0 +1,10 @@
+key: matiyasevich1970
+type: article
+authors: [Yuri Matiyasevich]
+title: Enumerable sets are Diophantine
+journal: Soviet Mathematics Doklady
+volume: 11
+year: 1970
+pages: 354-357
+open: false
+note: Completes the proof that every listable set is Diophantine, so Hilbert's tenth problem has no algorithmic solution.

@@ -14,6 +14,9 @@ $$ \dfrac{\phantom{t}}{t = t}\ {=}\mathrm{I} \qquad \dfrac{t = u \quad \varphi[t
 These two rules are the **rules for equality**.
 :::
 
+::: lean def:fnd-equality-rules
+:::
+
 In ${=}\mathrm{E}$ the formula $\varphi$ marks with $x$ the places where $u$ replaces $t$. Other occurrences of $t$ may stay. @fig:fnd-equality shows one step: from $y = z$ and $f(y) \cdot y = e$, with $\varphi$ the formula $f(x) \cdot y = e$, the rule gives $f(z) \cdot y = e$. Only the leaf $y$ below $f$ changes.
 
 ::: figure fig:fnd-equality {fig=f2-fnd-equality width=0.95}
@@ -37,6 +40,9 @@ $$ \dfrac{t = u \qquad \dfrac{\phantom{t}}{t = t}\ {=}\mathrm{I}}{u = t}\ {=}\ma
 For part 2, let $\varphi$ be $t = x$. From $u = v$ and $\varphi[u/x]$, which is $t = u$, the rule gives $\varphi[v/x]$, which is $t = v$. For part 3, start with $f(t_1, \dots, t_n) = f(t_1, \dots, t_n)$ by ${=}\mathrm{I}$ and replace one argument on the right in each step. Step $i$ uses $t_i = u_i$ and the formula $f(t_1, \dots, t_n) = f(u_1, \dots, u_{i-1}, x, t_{i+1}, \dots, t_n)$. After $n$ steps the right side is $f(u_1, \dots, u_n)$. Part 4 is the same with $R(u_1, \dots, u_{i-1}, x, t_{i+1}, \dots, t_n)$ and the premise $R(t_1, \dots, t_n)$. No formula here has a quantifier, so each term is substitutable.
 :::
 
+::: lean prop:fnd-equality-derived
+:::
+
 So $=$ is an equivalence relation that the function and relation symbols respect, and this is all that the rules can say about it. Chapter 7 uses this: it builds structures in which $=$ is first read as an equivalence relation of this kind and then made into identity.
 
 ## First-order derivations
@@ -45,6 +51,9 @@ We can now collect the rules.
 
 ::: definition def:fnd-derivable (First-order derivation)
 Let $\mathcal{L}$ be a first-order language. A **first-order derivation** is a derivation of @def:pnd-derivation whose formulas are formulas of $\mathcal{L}$ and whose steps are instances of the rules of @fig:pnd-rule-chart, of @def:fnd-forall-rules, of @def:fnd-exists-rules or of @def:fnd-equality-rules, with their conditions. Its open assumptions are those of @def:pnd-open-assumption. For a set $\Gamma$ of formulas and a formula $\varphi$ of $\mathcal{L}$, $\Gamma \vdash \varphi$ means that a first-order derivation has the conclusion $\varphi$ and all its open assumptions in $\Gamma$.
+:::
+
+::: lean def:fnd-derivable
 :::
 
 @fig:fnd-quantifier-rules shows the six new rules. Induction on derivations (@lem:pnd-induction-derivations) works for first-order derivations, with one more case for each new rule. Weakening (@prop:pnd-weakening) holds with the same proof, since a derivation from $\Gamma$ is a derivation from each larger set. The proof of @prop:pnd-move-assumption uses only ${\to}\mathrm{I}$ and ${\to}\mathrm{E}$, which have no conditions, so $\Gamma \cup \{\varphi\} \vdash \psi$ if and only if $\Gamma \vdash \varphi \to \psi$. Cut follows: from $\Gamma \vdash \varphi$ and $\Delta \cup \{\varphi\} \vdash \psi$ we get $\Delta \vdash \varphi \to \psi$, and ${\to}\mathrm{E}$ gives $\Gamma \cup \Delta \vdash \psi$. Grafting the derivation of $\varphi$ onto the leaves $\varphi$ would also work, but it can break a condition above those leaves, and this route avoids the problem. The derived rules of Chapter 3, such as excluded middle (@prop:pnd-excluded-middle), hold for all first-order formulas.

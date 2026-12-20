@@ -1,7 +1,7 @@
 ---
 title: Sự tương đương
 source: content/F3-set-theory/07-axiom-of-choice/04-cho-equivalence.md
-source_hash: "06613a71"
+source_hash: "bc5b6ddd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trên ZF, giả sử với hai tập bất kỳ $A$ và $B$, có một đơn án
 
 ::: proof
 Cho $A$ là một tập, và cho $h(A)$ là số Hartogs của nó, từ @thm:crd-hartogs. Theo định nghĩa, không có đơn ánh nào từ $h(A)$ vào $A$. Theo giả thiết, có một đơn ánh từ $A$ vào $h(A)$. Cho $i \colon A \to h(A)$ là đơn ánh, và định nghĩa $a \prec b$ khi và chỉ khi $i(a) < i(b)$. Ánh xạ $i$ là một đẳng cấu từ $(A, \prec)$ lên một tập con của số thứ tự $h(A)$. Một tập con của một tập được sắp thứ tự tốt thì được sắp thứ tự tốt, nên $\prec$ là một thứ tự tốt trên $A$.
+:::
+
+::: lean prop:cho-comparability
 :::
 
 Chứng minh dùng định lý Hartogs, định lý này không cần tiên đề chọn. Hartogs làm việc trong các tiên đề của Zermelo không có tiên đề chọn, và bài báo của ông đưa ra chứng minh này [@hartogs1915].
@@ -39,6 +42,9 @@ Trên ZF, các mệnh đề sau tương đương.
 4 kéo theo 2 là @prop:cho-comparability.
 
 Vậy 1, 2 và 4 tương đương, và 3 tương đương với 1. Điều này chứng minh mọi mũi tên của @fig:cho-opening.
+:::
+
+::: lean thm:cho-equivalence
 :::
 
 Trong chứng minh 3 kéo theo 1, bước “chọn một $x \in X$” là một lần chọn từ một tập, và không cần tiên đề nào (Mục 7.1). Bổ đề Zorn thực hiện vô hạn lần chọn cùng một lúc.

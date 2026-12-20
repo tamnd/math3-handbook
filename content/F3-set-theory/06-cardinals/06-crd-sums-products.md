@@ -18,6 +18,9 @@ $$
 In the product on the right, $\prod_{i \in I} \kappa_i$ is the set of the functions $f$ on $I$ with $f(i) \in \kappa_i$ for each $i$.
 :::
 
+::: lean def:crd-family-sum
+:::
+
 For $I = \{0, 1\}$ these are $\kappa_0 + \kappa_1$ and $\kappa_0 \cdot \kappa_1$. If each $\kappa_i$ is the same cardinal $\kappa$, then the sum is $|I \times \kappa| = |I| \cdot \kappa$, and the product is $\kappa^{|I|}$. The product of a family of nonempty sets is nonempty by the axiom of choice, @def:zfc-choice. So a product of nonzero cardinals is nonzero.
 
 ::: proposition prop:crd-sum-sup (The size of a sum)
@@ -30,6 +33,9 @@ $$
 
 ::: proof
 Each $\kappa_i \times \{i\}$ is a subset of $\kappa \times I$, so the sum is at most $|I| \cdot \kappa$. In the other direction, the sum is at least $|I|$, by the injection $i \mapsto (0, i)$, and at least each $\kappa_i$. So it is at least $\max(|I|, \kappa_i)$ for each $i$. A supremum of a set of cardinals is a cardinal. It is the largest element of the set, or else a supremum of infinitely many alephs, which is an aleph by @prop:crd-alephs. So the sum is at least $\max(|I|, \kappa)$. By @prop:crd-max, $\max(|I|, \kappa) = |I| \cdot \kappa$.
+:::
+
+::: lean prop:crd-sum-sup
 :::
 
 ## The size of a union
@@ -48,6 +54,9 @@ $$
 Drop the empty sets $A_i$, which add nothing. For each $i$, the set $S_i$ of the maps from $\kappa$ onto $A_i$ is nonempty, as $0 < |A_i| \le \kappa$. By the axiom of choice there is a function $i \mapsto f_i$ with $f_i \in S_i$ for each $i$.
 
 The map $F(i, \xi) = f_i(\xi)$ sends $I \times \kappa$ onto the union $U$. With a well-order on $I \times \kappa$, send each $u \in U$ to the least pair $p$ with $F(p) = u$. This map from $U$ to $I \times \kappa$ is injective, so $|U| \le |I \times \kappa| = |I| \cdot \kappa$.
+:::
+
+::: lean thm:crd-union-bound
 :::
 
 @fig:crd-union-bound draws the proof for countably many countable sets. The choice is in the first step. Each $A_i$ has many enumerations, and the theorem needs one for each $i$ at once. F1 made the same choice in @prop:card-countable-union, and @rem:card-axiom-of-choice noted it. Without choice, ZF does not prove the countable case [@jech2003]. Chapter 7 proves the theorem again, with Zorn's lemma.

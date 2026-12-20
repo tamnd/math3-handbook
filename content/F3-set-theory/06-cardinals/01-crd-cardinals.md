@@ -22,6 +22,9 @@ Each infinite ordinal is equinumerous to many larger ordinals. The map that send
 An ordinal $\kappa$ is an **initial ordinal** when no ordinal $\alpha < \kappa$ is equinumerous to $\kappa$.
 :::
 
+::: lean def:crd-initial-ordinal
+:::
+
 Each natural number $n$ is an initial ordinal, since a finite set is not equinumerous to a proper subset of itself, by the pigeonhole principle of F1. The ordinal $\omega$ is an initial ordinal, since each $n < \omega$ is finite and $\omega$ is not. The ordinal $\omega + 1$ is not, by the bijection above.
 
 ::: proposition prop:crd-initial-limit (Infinite initial ordinals are limits)
@@ -30,6 +33,9 @@ Each infinite initial ordinal is a limit ordinal.
 
 ::: proof
 Let $\alpha$ be an infinite ordinal. Then $\omega \subseteq \alpha$. The map $f$ on $\alpha + 1$ with $f(\alpha) = 0$, $f(n) = n + 1$ for $n < \omega$, and $f(\beta) = \beta$ for $\omega \le \beta < \alpha$ is a bijection from $\alpha + 1$ to $\alpha$. So the successor $\alpha + 1$ is equinumerous to the smaller ordinal $\alpha$, and it is not initial. An infinite ordinal is not $0$, so by @prop:wo-three-kinds an infinite initial ordinal is a limit.
+:::
+
+::: lean prop:crd-initial-limit
 :::
 
 The converse fails: $\omega \cdot 2$ is a limit ordinal, and it is countable.
@@ -46,8 +52,14 @@ A well-order on $A$ has an order type $\alpha$, by @thm:wo-ordinal-type, and the
 Let $\kappa < \kappa'$ be two initial ordinals equinumerous to $A$. Then $\kappa$ and $\kappa'$ are equinumerous, and $\kappa'$ is not initial. So there is only one.
 :::
 
+::: lean prop:crd-unique-initial
+:::
+
 ::: definition def:crd-cardinal (Cardinal)
 A **cardinal number**, or cardinal, is an initial ordinal. For a set $A$ with a well-order, the cardinal of $A$, written $|A|$, is the least ordinal equinumerous to $A$.
+:::
+
+::: lean def:crd-cardinal
 :::
 
 In ZF without choice, some sets may have no well-order, and then $|A|$ has no meaning in our sense. Chapter 7 proves that the axiom of choice gives each set a well-order. From @sec:crd-exponentiation on we use the axiom of choice, so that each set has a cardinal. Until then, each set that gets a cardinal is one with a well-order that we can name.
@@ -68,6 +80,9 @@ Let $A$ and $B$ be sets with well-orders.
 2. If $|A| \le |B|$, then $|A| \subseteq |B|$, and $A \approx |A| \subseteq |B| \approx B$ gives an injection from $A$ into $B$. Let $A \preceq B$, and suppose that $|B| < |A|$. Then $|B| \subseteq |A|$, so $|B| \preceq |A|$. Also $|A| \preceq |B|$, from $A \preceq B$. By @thm:schroeder-bernstein, $|A|$ is equinumerous to the smaller ordinal $|B|$, and it is not initial. This is false, so $|A| \le |B|$.
 
 3. Any two ordinals compare, by @thm:wo-comparison, so $|A| \le |B|$ or $|B| \le |A|$. Part 2 ends the proof.
+:::
+
+::: lean prop:crd-compare
 :::
 
 Part 3 needs well-orders. Without them, the comparison of any two sets is equivalent to the axiom of choice. Hartogs proved this in 1915, with the theorem of the next section. F1 stated it in @rem:card-axiom-of-choice.

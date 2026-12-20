@@ -16,6 +16,9 @@ Two well-orders `r` on `α` and `s` on `β`, with `α` and `β` in `Type u`, hav
 Isomorphism of well-orders is reflexive, symmetric and transitive, as for equivalences of types. Mathlib defines `Ordinal.{u}` as the quotient by this relation, and `type r` as the class of `r`. Two classes are equal exactly when their well-orders are isomorphic. The quotient is built from all the types of `Type u`, so it lives in `Type (u + 1)`.
 :::
 
+::: lean prop:stl-ordinal-quotient
+:::
+
 ```lean
 open Ordinal
 
@@ -53,6 +56,9 @@ The type `Ordinal.{u}` is not equivalent to any type in `Type u`.
 
 ::: proof
 Suppose that `e : Ordinal.{u} ≃ α`, with `α` in `Type u`. Move the order of the ordinals to `α` along `e`. This gives a well-order on `α`, and so an ordinal $o$ in `Ordinal.{u}`, the type of all the ordinals of `Ordinal.{u}`. The ordinals below $o$ form a proper initial segment of this order, and its type is $o$ itself, as in the proof of @thm:wo-burali-forti. So the order is isomorphic to a proper initial segment of itself, which @prop:wo-no-segment-iso forbids.
+:::
+
+::: lean prop:stl-not-small
 :::
 
 ```lean

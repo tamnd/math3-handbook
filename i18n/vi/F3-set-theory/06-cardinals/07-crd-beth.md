@@ -1,7 +1,7 @@
 ---
 title: Số beth và lực lượng trong giải tích
 source: content/F3-set-theory/06-cardinals/07-crd-beth.md
-source_hash: "ca6c68e0"
+source_hash: "f16dc0db"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bằng đệ quy trên số thứ tự $\alpha$, đặt
 3. $\beth_\lambda = \sup \{\beth_\alpha : \alpha < \lambda\}$ với một số thứ tự giới hạn $\lambda$.
 
 Bản số $\beth_\alpha$ là **số beth** với chỉ số $\alpha$.
+:::
+
+::: lean def:crd-beth
 :::
 
 Vậy $\beth_1 = 2^{\aleph_0} = \mathfrak{c}$, và $\beth_2 = 2^{\mathfrak{c}}$. Chữ $\beth$ là chữ cái thứ hai của bảng chữ cái Hebrew, sau $\aleph$. Theo định lý Cantor, $\beth_\alpha < \beth_{\alpha + 1}$, và ánh xạ $\alpha \mapsto \beth_\alpha$ là một hàm chuẩn tắc, như với các aleph.
@@ -52,6 +55,9 @@ $$
 $$
 
 theo @prop:crd-power-laws và @thm:crd-hessenberg.
+:::
+
+::: lean prop:crd-continuous-functions
 :::
 
 Vậy $C(\mathbb{R})$ nằm trên bậc $\beth_1$ và $\mathbb{R}^{\mathbb{R}}$ trên bậc $\beth_2$. Phần lớn các hàm từ $\mathbb{R}$ vào $\mathbb{R}$ không liên tục, theo nghĩa lực lượng: các hàm liên tục tạo thành một tập có bản số nhỏ hơn $\mathfrak{c} < 2^{\mathfrak{c}}$.

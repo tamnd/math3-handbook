@@ -786,6 +786,35 @@ P3 Chapter 9 (conditional expectation) chose these words. The registry gives xá
 | strongly measurable | đo được mạnh |
 | in the wide sense (Doob) | theo nghĩa rộng |
 
+P3 Chapter 10 (martingales) chose these words. The registry gives bộ lọc, thích nghi, martingale, martingale dưới, martingale trên, khả đoán, phép biến đổi martingale, thời điểm dừng, σ-đại số của quá khứ, quá trình dừng, định lý dừng tùy chọn, phân tích Doob, bất đẳng thức cực đại Doob, bất đẳng thức $L^p$ của Doob and bất đẳng thức Azuma-Hoeffding.
+
+| English | Vietnamese |
+|---|---|
+| fair game | trò chơi công bằng |
+| fair walk, stopped walk | bước ngẫu nhiên công bằng, bước ngẫu nhiên dừng |
+| doubling strategy, betting strategy, betting system | chiến lược gấp đôi, chiến lược đặt cược, hệ thống đặt cược |
+| stake, round, gain | tiền cược, ván, lãi |
+| gambler, a casino of gamblers | con bạc, một sòng bạc đầy con bạc |
+| gambler's ruin, ruin probability | bài toán phá sản của con bạc, xác suất phá sản |
+| increment, bounded increments, bounded differences | số gia, số gia bị chặn, hiệu bị chặn |
+| compensator | quá trình bù |
+| natural filtration | bộ lọc tự nhiên |
+| hitting time, exit time | thời điểm chạm, thời điểm thoát |
+| Wald's identities | các đẳng thức Wald |
+| Pólya's urn | bình Pólya |
+| overlap (of a word) | độ chồng |
+| waiting time of a word | thời gian chờ một từ |
+| empty bins, bin | các hộp rỗng, hộp |
+| chromatic number, independence number | sắc số, số độc lập |
+| longest common subsequence | dãy con chung dài nhất |
+| McDiarmid's inequality, Hoeffding's lemma | bất đẳng thức McDiarmid, bổ đề Hoeffding |
+| running maximum | cực đại tích lũy |
+| predictable quadratic variation | biến phân bậc hai khả đoán |
+| drift, overshoot | độ trôi, phần vượt quá |
+| discrete stochastic integral | tích phân ngẫu nhiên rời rạc |
+| house edge, bold play | lợi thế của nhà cái, lối chơi táo bạo |
+| Doob's semi-martingale, lower semi-martingale | kept in English inside quotation marks |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -1200,3 +1229,30 @@ A6 Chapter 9 (chain conditions, length and the Krull-Schmidt theorem) chose thes
 | groups with operators | nhóm có toán tử |
 | Krull-Schmidt-Azumaya theorem | định lý Krull-Schmidt-Azumaya |
 | trial division | phép chia thử |
+
+A6 Chapter 10 (simple and semisimple modules) chose these words. The registry gives môđun đơn, bổ đề Schur, môđun nửa đơn, thành phần đẳng hình, đế, vành nửa đơn, toán tử nửa đơn, môđun của toán tử, đại số nhóm, môđun xạ ảnh and bổ đề Zorn.
+
+| English | Vietnamese |
+|---|---|
+| semisimplicity, not semisimple | tính nửa đơn, không nửa đơn |
+| isotypic decomposition | phân tích đẳng hình |
+| type (of a simple summand), of type $S$ | loại, thuộc loại $S$ |
+| copies (of a simple module) | bản sao |
+| complement, invariant complement | phần bù, phần bù bất biến |
+| splits, rings whose modules all split | chẻ ra, các vành mà mọi môđun đều chẻ ra |
+| chain (in Zorn's lemma) | xích (other chains stay dây chuyền) |
+| algebraically closed field | trường đóng đại số |
+| the converse fails | điều ngược lại sai |
+| opposite ring, two-sided ideal, center | vành đối, iđêan hai phía, tâm |
+| eigenvalue, eigenvector, eigenspace | trị riêng, vectơ riêng, không gian riêng |
+| matrix ring, column module | vành ma trận, môđun cột |
+| permutation module | môđun hoán vị |
+| block diagonal matrix | ma trận chéo khối |
+| squarefree, squarefree part | không có nhân tử bình phương, phần không có nhân tử bình phương |
+| Maschke's theorem, Artin-Wedderburn theorem | định lý Maschke, định lý Artin-Wedderburn |
+| complete reducibility | tính khả quy hoàn toàn |
+| intertwines | đan xen |
+| discrete Fourier transform | biến đổi Fourier rời rạc |
+| division algebra | đại số chia |
+| roots of unity | căn của đơn vị (as in A5) |
+| mod $n$ | modulo $n$ |

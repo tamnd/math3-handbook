@@ -14,6 +14,9 @@ So $H_1 = \{\emptyset\}$, $H_2 = \{\emptyset, \{\emptyset\}\}$ and $H_3 = \{\emp
 A set $x$ is a **hereditarily finite set** if $x \in H_n$ for some natural number $n$. We write $\mathrm{HF}$ for the class of hereditarily finite sets.
 :::
 
+::: lean def:zfc-hereditarily-finite
+:::
+
 The name has this reason. Each $H_n$ is finite, so each hereditarily finite set is finite; its elements are in $H_{n-1}$, so they are also finite; and so on down. Conversely, under foundation, a set is hereditarily finite exactly when it is finite, its elements are finite, their elements are finite, and so on (@exr:zfc-hf-finite). With the axiom of infinity, $\mathrm{HF} = \bigcup \{H_n : n \in \omega\}$ is a set by replacement and union. Chapter 10 calls it $V_\omega$.
 
 ::: lemma lem:zfc-stages (The stages grow)
@@ -26,6 +29,9 @@ For each $n$:
 
 ::: proof
 Part 3 is the definition of $H_{n+1}$. We prove parts 1 and 2 together by induction on $n$. For $n = 0$ there is nothing to prove, since $H_0$ is empty. Assume both parts for $n$. Let $x \in H_{n+1}$, so $x \subseteq H_n$. By part 1 for $n$, $x \subseteq H_{n+1}$, so $x \in H_{n+2}$. This is part 1 for $n + 1$. If $y \in x$, then $y \in H_n \subseteq H_{n+1}$. This is part 2 for $n + 1$.
+:::
+
+::: lean lem:zfc-stages
 :::
 
 By part 2, an element of a hereditarily finite set is hereditarily finite. A class with this property is *transitive*. Chapter 2 makes transitive sets a main tool.
@@ -150,6 +156,9 @@ We use @lem:zfc-stages and @thm:zfc-ackermann. Elements of hereditarily finite s
 *Choice.* Let $\mathcal{F} \in \mathrm{HF}$ be a set of nonempty sets. Let $f(X)$ be the element of $X$ with the least code. The function $f$ is a finite set of ordered pairs of hereditarily finite sets. With the pairs of Chapter 2, each such pair is in $\mathrm{HF}$, so $f \in \mathrm{HF}$.
 
 *Infinity fails.* An inductive set contains the different sets $\emptyset, S(\emptyset), S(S(\emptyset)), \dots$ (@exr:zfc-successors-differ), so it is infinite. Each hereditarily finite set is finite, so none is inductive.
+:::
+
+::: lean thm:zfc-hf-model
 :::
 
 So, if ZFC is consistent, the axioms of ZFC without infinity do not prove infinity. If they did, the proof would also work inside $\mathrm{HF}$, where infinity is false, and ZFC would prove a contradiction. In this sense infinity is the one axiom that takes set theory past the finite. The other axioms only build finite sets from finite sets.

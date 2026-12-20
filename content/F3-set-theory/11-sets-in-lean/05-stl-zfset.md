@@ -12,6 +12,9 @@ A set of ZFC is determined by its members, which are sets again. A tree describe
 A **pre-set** in universe `u` is `PSet.mk α A`, where `α` is a type in `Type u` and `A : α → PSet` gives a pre-set for each index. The pre-sets `A a` are the members. Two pre-sets `PSet.mk α A` and `PSet.mk β B` are extensionally equal, written $\approx$, when each `A a` is extensionally equal to some `B b`, and each `B b` to some `A a`.
 :::
 
+::: lean def:stl-pre-set
+:::
+
 The definition of $\approx$ is a recursion on the trees, which is well founded since the trees have no infinite branch downwards. @fig:stl-pset-tree shows two pre-sets that differ as trees but are extensionally equal.
 
 ::: figure fig:stl-pset-tree {fig=f3-stl-pset-tree width=0.7}
@@ -52,6 +55,9 @@ With the membership that pre-sets give, the type `ZFSet.{u}` satisfies each axio
 
 ::: proof
 We describe the constructions; the listings below give the names of the theorems. Extensionality holds since `ZFSet` is a quotient by extensional equality. The empty set is the empty pre-set. The pair of $x$ and $y$ is indexed by a type with two members, and the union of `PSet.mk α A` is indexed by the pairs of an index of `A` and an index of its member. The power set of `PSet.mk α A` is indexed by `Set α`: each subset of the indices gives a pre-set. Separation keeps the indices whose member has the property. Infinity holds for `ZFSet.omega`. For replacement, the image of a set under a function $f$ is indexed by the indices of the set. Mathlib states it for each function $f$ that it can transport to pre-sets, and with choice that is each function. Foundation follows from induction on the trees. Choice follows from `Classical.choice`.
+:::
+
+::: lean thm:stl-zfset-axioms
 :::
 
 ```lean

@@ -34,6 +34,9 @@ A finite subset $\Sigma_0$ of $\Sigma$ mentions finitely many constants $d_k$. S
 The language of $\Sigma$ has the symbols of $\mathcal{L}$ and one symbol for each element of $A$ and of $K$. The set $K$ is infinite and at least as large as $A$ and the set of formulas of $\mathcal{L}$. So by the cardinal arithmetic of F3, the set of its formulas is not larger than $K$. By @rem:lsk-downward-general, $\mathfrak{C}'$ has an elementary substructure $\mathfrak{B}'$ with $D \subseteq B$ and a bijection from $K$ onto $B$. Then $\mathfrak{B}' \equiv \mathfrak{C}'$, so $\mathfrak{B}'$ is a model of $\Sigma$. By @lem:lsk-diagram, the $\mathcal{L}$-structure $\mathfrak{B}$ that is $\mathfrak{B}'$ without the new constants has an elementary embedding of $\mathfrak{A}$.
 :::
 
+::: lean thm:lsk-upward
+:::
+
 @fig:lsk-sizes shows how the two theorems move between sizes. Together they give the next corollary. We state it for a countable language, where the hypothesis on the set of formulas holds for each infinite $K$.
 
 ::: corollary cor:lsk-no-fixed-size (Models of each infinite size)
@@ -42,6 +45,9 @@ Let $\mathcal{L}$ be countable and let $T$ be a theory in $\mathcal{L}$ with an 
 
 ::: proof
 Let $\mathfrak{A}$ be an infinite model of $T$. By @thm:lsk-downward, $\mathfrak{A}$ has a countable elementary substructure $\mathfrak{A}_0$, which is infinite, since it satisfies the sentences $\lambda_n$ that $\mathfrak{A}$ satisfies. If $K$ is countable, $\mathfrak{A}_0$ is the model. Otherwise $K$ is at least as large as $A_0$ and as the countable set of formulas, and @thm:lsk-upward gives $\mathfrak{B}$ with $\mathfrak{A}_0$ embedded elementarily. Then $\mathfrak{B} \equiv \mathfrak{A}_0 \equiv \mathfrak{A}$, so $\mathfrak{B}$ is a model of $T$.
+:::
+
+::: lean cor:lsk-no-fixed-size
 :::
 
 ::: figure fig:lsk-sizes {fig=f2-lsk-sizes width=0.95}

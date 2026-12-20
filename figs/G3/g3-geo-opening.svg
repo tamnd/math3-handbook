@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.3pt" height="182.57pt" viewBox="0 0 238.3 182.57">
 <!-- figure g3-geo-opening from figs/G3/g3-geo-opening.py, function opening; fig:geo-opening -->
-<metadata id="m3-figure">{"name": "g3-geo-opening", "source": "figs/G3/g3-geo-opening.py", "function": "opening", "labels": ["fig:geo-opening"], "sha256": "a5a1fc46273f7a36496e8664757c39f5ddcd32cec33dddd5f8a39bd43b4b332e", "alt": "A doughnut-shaped surface seen from above at an angle. From one point on its upper outer side, twelve curves of equal length run out in all directions; some wind over the top, some go round the outside, and some dive through the hole."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-opening", "source": "figs/G3/g3-geo-opening.py", "function": "opening", "labels": ["fig:geo-opening"], "sha256": "1afcd956a282e31b3639a7d6b3b809ba792da87d3784acae6b4d2a1251fc0a02", "alt": "A doughnut-shaped surface seen from above at an angle. From one point on its upper outer side, twelve curves of equal length run out in all directions; some wind over the top, some go round the outside, and some dive through the hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -4155,7 +4155,8 @@
 <path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 158.37 -141.25 L 157.21 -141.73 " transform="matrix(0.997, 0, 0, -0.997, -42.909, 2.055)"/>
 <path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 156.05 -142.24 L 154.89 -142.73 " transform="matrix(0.997, 0, 0, -0.997, -42.909, 2.055)"/>
 <path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 157.21 -141.73 L 156.05 -142.24 " transform="matrix(0.997, 0, 0, -0.997, -42.909, 2.055)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 226.36 107.39 L 220.18 107.39 C 219.62 107.39 219.18 107.84 219.18 108.39 L 219.18 115.45 C 219.18 115.99 219.62 116.44 220.18 116.44 L 226.36 116.44 C 226.91 116.44 227.36 115.99 227.36 115.45 L 227.36 108.39 C 227.36 107.84 226.91 107.39 226.36 107.39 Z M 226.36 107.39 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="220.022" y="119.13"/>
+<use xlink:href="#glyph-0-0" x="220.672" y="112.855"/>
 </g>
 </svg>

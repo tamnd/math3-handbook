@@ -84,6 +84,9 @@ These are the *bounded quantifiers*.
 The **bounded formulas**, or $\Delta_0$ formulas, of $\mathcal{L}_A$ form the least set of formulas that contains the atomic formulas and is closed under the connectives and under the bounded quantifiers $\forall x < t$ and $\exists x < t$.
 :::
 
+::: lean def:pa-delta-zero
+:::
+
 The formula $\exists z < S(y) \; (x \cdot z = y)$ says that $x$ divides $y$. The formula
 $$ \bar{1} < x \wedge \forall y < x \; \forall z < x \; \neg (y \cdot z = x) $$
 says that $x$ is prime. The formula $\exists y \, (y + y = x)$ is not bounded, but it is equivalent in $\mathfrak{N}$ to the bounded formula $\exists y < S(x) \; (y + y = x)$.

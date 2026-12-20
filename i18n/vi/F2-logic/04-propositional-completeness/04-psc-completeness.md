@@ -1,7 +1,7 @@
 ---
 title: Định lý đầy đủ
 source: content/F2-logic/04-propositional-completeness/04-psc-completeness.md
-source_hash: "77561346"
+source_hash: "27c74112"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Bằng quy nạp theo công thức (@thm:plf-induction-formulas). Như trong @se
 5. $\overline{v}(\psi \to \chi) = 1$ khi và chỉ khi $\overline{v}(\psi) = 0$ hoặc $\overline{v}(\chi) = 1$, khi và chỉ khi $\psi \notin \Gamma^*$ hoặc $\chi \in \Gamma^*$, khi và chỉ khi $\psi \to \chi \in \Gamma^*$ theo phần 6.
 :::
 
+::: lean lem:psc-truth-lemma
+:::
+
 Bổ đề chân trị là nơi các phép suy dẫn và chân trị gặp nhau. Mỗi phần của @prop:psc-maximal-properties được chứng minh bằng các quy tắc của một phép nối, và mỗi trường hợp của phép quy nạp dùng bảng chân trị của cùng phép nối đó. @fig:psc-truth-lemma theo dõi phép quy nạp trên một công thức.
 
 ::: figure fig:psc-truth-lemma {fig=f2-psc-truth-lemma width=0.8}
@@ -46,6 +49,9 @@ Bổ đề chân trị trên cây cấu tạo của $(p \wedge \neg q) \to (q \v
 2. Điều này suy ra từ phần 1 theo @prop:psc-consistent-iff và @prop:psc-completeness-form.
 :::
 
+::: lean thm:psc-completeness
+:::
+
 **Định lý đầy đủ** cùng với định lý đúng đắn cho sự trùng nhau mà chương này đặt ra để chứng minh.
 
 ::: corollary cor:psc-strong-completeness (Tính đúng đắn và tính đầy đủ)
@@ -54,6 +60,9 @@ Với mỗi tập công thức $\Gamma$ và mỗi công thức $\varphi$, $\Gamm
 
 ::: proof
 Khẳng định thứ nhất là @thm:psc-soundness cùng với phần 2 của @thm:psc-completeness. Khẳng định thứ hai là @cor:psc-satisfiable-consistent cùng với phần 1 của @thm:psc-completeness. Khẳng định cuối là trường hợp $\Gamma = \varnothing$, vì $\models \varphi$ nói rằng $\varphi$ là một hằng đúng.
+:::
+
+::: lean cor:psc-strong-completeness
 :::
 
 Trường hợp $\Gamma = \varnothing$ được gọi là *tính đầy đủ yếu*. Dạng cho mỗi tập $\Gamma$, kể cả tập vô hạn, là *tính đầy đủ mạnh*, và đó là dạng cho ta tính compact trong @sec:psc-compactness. Năm 1921 E. Post đã chứng minh rằng các công thức chứng minh được của một hệ tiên đề cho logic mệnh đề chính là các hằng đúng [@post1921].
@@ -68,6 +77,9 @@ Có một thuật toán quyết định, với một tập hữu hạn $\Gamma$ 
 
 ::: proof
 Theo @cor:psc-strong-completeness, $\Gamma \vdash \varphi$ đúng khi và chỉ khi $\Gamma \models \varphi$. Bảng chân trị của các công thức của $\Gamma$ và $\varphi$ quyết định $\Gamma \models \varphi$ (@alg:plf-truth-table): kiểm tra hữu hạn hàng trên các biến của $\Gamma$ và $\varphi$.
+:::
+
+::: lean cor:psc-decidable
 :::
 
 Điều này trả lời một câu hỏi mà Chương 3 không thể trả lời từ các quy tắc. Việc tìm một phép suy dẫn có thể chạy mãi khi không có phép suy dẫn nào. Việc tìm một phản mô hình dừng sau $2^n$ hàng. Hai cuộc tìm kiếm cùng nhau quyết định câu hỏi, và tự bảng cũng làm được điều đó. Chương trình `Countermodel` của @sec:psc-soundness cho cùng câu trả lời nhanh hơn trên nhiều đầu vào. Theo cùng cách, tính phi mâu thuẫn của một tập hữu hạn là quyết định được: $\Gamma$ phi mâu thuẫn đúng khi phép hội các công thức của nó thỏa được.

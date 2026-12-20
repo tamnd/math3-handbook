@@ -1,7 +1,7 @@
 ---
 title: Tập phi mâu thuẫn
 source: content/F2-logic/04-propositional-completeness/02-psc-consistent.md
-source_hash: "3c6b5a80"
+source_hash: "1bb23db3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tính đầy đủ nói: nếu $\Gamma \models \varphi$ thì $\Gamma \vdash \var
 
 ::: definition def:psc-consistent (Tập phi mâu thuẫn)
 Một **tập phi mâu thuẫn** các công thức là một tập $\Gamma$ với $\Gamma \nvdash \bot$. Một tập $\Gamma$ với $\Gamma \vdash \bot$ là mâu thuẫn.
+:::
+
+::: lean def:psc-consistent
 :::
 
 Tính phi mâu thuẫn là một tính chất của các phép suy dẫn, còn tính thỏa được (@def:plf-satisfiable) là một tính chất của các phép gán. Tập $\{p, p \to q, \neg q\}$ là mâu thuẫn: ${\to}\mathrm{E}$ cho $q$ từ hai công thức đầu, và ${\to}\mathrm{E}$ với $\neg q = q \to \bot$ cho $\bot$. Tập rỗng là phi mâu thuẫn, vì $\bot$ có giá trị $0$ dưới mỗi phép gán và tính đúng đắn cho $\nvdash \bot$. Mệnh đề tiếp theo gom các sự kiện nối tính phi mâu thuẫn với tính suy dẫn được.
@@ -32,6 +35,9 @@ Với mỗi tập công thức $\Gamma$ và mỗi công thức $\varphi$:
 4. Nếu $\Gamma \vdash \bot$ thì $\Gamma_0 \vdash \bot$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn, theo @prop:pnd-finite-assumptions. Ngược lại, nếu một tập con hữu hạn suy dẫn được $\bot$ thì $\Gamma$ cũng vậy, theo phép làm yếu (@prop:pnd-weakening).
 :::
 
+::: lean prop:psc-consistent-iff
+:::
+
 Phần 2 là chỗ duy nhất trong chứng minh tính đầy đủ mà quy tắc RAA tham gia. Nó là dạng hình thức của chứng minh bằng phản chứng: để suy dẫn $\varphi$, hãy chỉ ra rằng $\neg \varphi$ dẫn tới $\bot$. Không có RAA, phần 2 không còn đúng, và tính đầy đủ với các giá trị $0$ và $1$ cũng vậy. Theo @prop:psc-peirce-not-intuitionistic, hằng đúng $p \vee \neg p$ không có phép suy dẫn trực giác nào.
 
 ## Thỏa được và phi mâu thuẫn
@@ -44,6 +50,9 @@ Mỗi tập công thức thỏa được đều phi mâu thuẫn.
 Cho $v$ thỏa $\Gamma$. Nếu $\Gamma \vdash \bot$ thì $\Gamma \models \bot$ theo @thm:psc-soundness, nên $\overline{v}(\bot) = 1$. Nhưng $\overline{v}(\bot) = 0$.
 :::
 
+::: lean cor:psc-satisfiable-consistent
+:::
+
 Vậy tập $\{p_n \to p_{n + 1} : n \in \mathbb{N}\}$ là phi mâu thuẫn: phép gán có giá trị $1$ trên mỗi biến thỏa nó. Ở đây tập vô hạn không gây rắc rối gì, vì một phép gán lo được mọi công thức của nó. Chiều đảo của @cor:psc-satisfiable-consistent là chiều khó, và nó là cốt lõi của tính đầy đủ.
 
 ::: proposition prop:psc-completeness-form (Hai dạng của tính đầy đủ)
@@ -52,6 +61,9 @@ Giả sử mỗi tập công thức phi mâu thuẫn đều thỏa được. Khi
 
 ::: proof
 Giả sử $\Gamma \nvdash \varphi$. Theo phần 2 của @prop:psc-consistent-iff, $\Gamma \cup \{\neg \varphi\}$ là phi mâu thuẫn, nên theo giả thiết có một $v$ thỏa nó. $v$ này thỏa $\Gamma$ và cho $\varphi$ giá trị $0$, nên $\Gamma \not\models \varphi$.
+:::
+
+::: lean prop:psc-completeness-form
 :::
 
 Phần còn lại của chứng minh tính đầy đủ dựng một phép gán thỏa cho một tập phi mâu thuẫn $\Gamma$. Một phép gán quyết định mỗi biến, và do đó quyết định mỗi công thức: với mỗi $\varphi$, nó làm $\varphi$ hoặc $\neg \varphi$ đúng. Một tập phi mâu thuẫn không nhất thiết quyết định điều gì. Tập $\{p \vee q\}$ là phi mâu thuẫn, nhưng nó không chứa $p$ cũng không chứa $\neg p$, và nó không suy dẫn được công thức nào trong hai công thức đó. Mục tiếp theo mở rộng một tập phi mâu thuẫn cho tới khi nó quyết định mỗi công thức, và khi đó có thể đọc ra phép gán.

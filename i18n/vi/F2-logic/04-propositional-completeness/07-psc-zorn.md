@@ -1,7 +1,7 @@
 ---
 title: Cây và bổ đề Zorn
 source: content/F2-logic/04-propositional-completeness/07-psc-zorn.md
-source_hash: "47446483"
+source_hash: "2df9a1f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho các biến tạo thành một tập $V$ bất kỳ. Mỗi tập công thứ
 
 ::: proof
 Cho $\Gamma$ phi mâu thuẫn, và cho $P$ là tập các tập phi mâu thuẫn chứa $\Gamma$, sắp thứ tự bởi $\subseteq$. Nó khác rỗng, vì $\Gamma \in P$. Cho $C$ là một [[chain-in-order|xích]] khác rỗng trong $P$ (@def:fld-chain), và cho $U$ là hợp các phần tử của nó. Nếu $U \vdash \bot$ thì một tập con hữu hạn $\{\psi_1, \dots, \psi_k\}$ của $U$ suy dẫn được $\bot$. Mỗi $\psi_i$ nằm trong một phần tử $C_i$ của $C$, và vì $C$ là một xích, một trong các tập $C_1, \dots, C_k$ chứa các tập còn lại. Phần tử đó suy dẫn được $\bot$ theo phép làm yếu, điều này sai. Vậy $U$ phi mâu thuẫn, $U \in P$, và $U$ là một cận trên của $C$. Theo bổ đề Zorn (@thm:fld-zorn), $P$ có một phần tử tối đại $\Gamma^*$. Nếu $\Gamma^* \cup \{\varphi\}$ phi mâu thuẫn với một $\varphi \notin \Gamma^*$ nào đó, nó sẽ là một phần tử lớn hơn của $P$. Vậy $\Gamma^*$ là phi mâu thuẫn tối đại.
+:::
+
+::: lean thm:psc-lindenbaum-zorn
 :::
 
 Các chứng minh của bổ đề chân trị, của tính đầy đủ và của tính compact không dùng việc $V$ đếm được. Với @thm:psc-lindenbaum-zorn thay cho @thm:psc-lindenbaum, chúng đúng với một tập biến bất kỳ. Khi đó bản đồ của @ex:psc-four-colors có thể có số nước bất kỳ, và một đồ thị vô hạn tô được bằng $k$ màu khi mỗi đồ thị con hữu hạn của nó tô được (@exr:psc-three-colors). Chương 7 dùng cùng chứng minh đó cho các ngôn ngữ bậc nhất có kích thước bất kỳ.

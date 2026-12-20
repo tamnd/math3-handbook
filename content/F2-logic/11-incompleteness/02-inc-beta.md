@@ -9,6 +9,9 @@ The program of @prop:inc-derivation-check works with finite sequences: the seque
 $$ \beta(c, d, i) = \text{the remainder of } c \text{ divided by } 1 + (i + 1) d . $$
 :::
 
+::: lean def:inc-beta
+:::
+
 The graph of $\beta$ is defined in $\mathfrak{N}$ by a bounded formula. The formula $B(c, d, i, w)$ below says that $w = \beta(c, d, i)$:
 $$ w < S(S(i) \cdot d) \wedge \exists q < S(c) \; \bigl( c = q \cdot S(S(i) \cdot d) + w \bigr) . $$
 By @prop:pa-delta-zero-absolute, $\mathsf{Q}$ decides each instance of $B$ with numerals.
@@ -25,6 +28,9 @@ $$ (j + 1) m_i - (i + 1) m_j = (j + 1) - (i + 1) = j - i . $$
 So $p \leq j - i \leq k \leq s$, and $p$ divides $s! = d$. But $p$ divides $m_i = 1 + (i + 1) d$, so $p$ divides $1$, which is false.
 
 Second, $a_i \leq s \leq d < m_i$ for each $i$. By the Chinese remainder theorem (@thm:chinese-remainder), applied $k$ times, there is $c$ with $c \equiv a_i \pmod{m_i}$ for each $i \leq k$. Since $0 \leq a_i < m_i$, the remainder of $c$ divided by $m_i$ is $a_i$, that is, $\beta(c, d, i) = a_i$.
+:::
+
+::: lean thm:inc-beta
 :::
 
 The $d$ of the proof is often far larger than needed. For the sequence $3, 1, 4, 1, 5$ the proof takes $s = 5$ and $d = 120$, and the moduli $121, 241, 361, 481, 601$. But $d = 6$ also works: the moduli $7, 13, 19, 25, 31$ are pairwise coprime and larger than the entries. @fig:inc-beta shows the decoding.

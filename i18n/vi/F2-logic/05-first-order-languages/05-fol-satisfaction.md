@@ -1,7 +1,7 @@
 ---
 title: Sự thỏa mãn
 source: content/F2-logic/05-first-order-languages/05-fol-satisfaction.md
-source_hash: "a5ed8b24"
+source_hash: "c591f8f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cấu trúc cho nghĩa các ký hiệu của một ngôn ngữ, nhưng kh�
 
 ::: definition def:fol-assignment (Phép gán biến)
 Cho $\mathfrak{A}$ là một cấu trúc có miền $A$. Một **phép gán biến** cho $\mathfrak{A}$ là một hàm $s$ từ tập các biến vào $A$. Với một biến $x$ và một phần tử $a \in A$, phép gán $s(x \mid a)$ là phép gán trùng với $s$ tại mỗi biến khác $x$ và nhận giá trị $a$ tại $x$.
+:::
+
+::: lean def:fol-assignment
 :::
 
 Vậy $s(x \mid a)(x) = a$, và $s(x \mid a)(y) = s(y)$ với $y \neq x$. Phép gán $s(x \mid a)(y \mid b)$ đổi $x$ trước rồi đổi $y$. Khi $x \neq y$, thứ tự của hai lần đổi không quan trọng, và $s(x \mid a)(y \mid b) = s(y \mid b)(x \mid a)$. Khi $x = y$, lần đổi thứ hai thắng: $s(x \mid a)(x \mid b) = s(x \mid b)$.
@@ -28,6 +31,9 @@ Cho $\mathfrak{A}$ là một cấu trúc và $s$ là một phép gán cho $\math
 Ba mệnh đề định nghĩa giá trị bằng đệ quy theo hạng thức. Theo @thm:fol-unique-readability mỗi hạng thức có đúng một trong ba dạng, và các phần của nó được xác định, nên phép đệ quy cho đúng một hàm, như trong chứng minh của @thm:plf-recursion-formulas.
 :::
 
+::: lean prop:fol-term-value
+:::
+
 Phần tử $t^{\mathfrak{A}}[s]$ là *giá trị* của $t$ trong $\mathfrak{A}$ dưới $s$. Với hạng thức $(x + S(0)) \cdot y$ của @ex:fol-term trong $\mathfrak{N}$, với $s(x) = 2$ và $s(y) = 3$, các mệnh đề cho $0^{\mathfrak{N}}[s] = 0$, rồi $S(0)^{\mathfrak{N}}[s] = 1$, rồi $(x + S(0))^{\mathfrak{N}}[s] = 3$, và giá trị là $3 \cdot 3 = 9$. Phép tính đi theo cây cấu tạo của @fig:fol-term-tree từ các lá lên gốc. Trong cấu trúc $\mathfrak{A}$ của @fig:fol-structure-tables hạng thức đóng $f(f(c))$ có giá trị $f^{\mathfrak{A}}(f^{\mathfrak{A}}(0)) = f^{\mathfrak{A}}(1) = 2$ dưới mỗi phép gán.
 
 ## Định nghĩa của Tarski
@@ -42,6 +48,9 @@ Cho $\mathfrak{A}$ là một $\mathcal{L}$-cấu trúc. **Quan hệ thỏa mãn*
 5. $\mathfrak{A} \models (\psi \wedge \chi)[s]$ khi $\mathfrak{A} \models \psi[s]$ và $\mathfrak{A} \models \chi[s]$, và tương tự với các bảng chân trị của $\vee$, $\to$ và $\leftrightarrow$;
 6. $\mathfrak{A} \models \forall x \, \psi[s]$ khi $\mathfrak{A} \models \psi[s(x \mid a)]$ với mỗi $a \in A$;
 7. $\mathfrak{A} \models \exists x \, \psi[s]$ khi $\mathfrak{A} \models \psi[s(x \mid a)]$ với một $a \in A$ nào đó.
+:::
+
+::: lean def:fol-satisfaction
 :::
 
 Các mệnh đề 1 tới 5 là các quy tắc mệnh đề của @thm:plf-valuation-extension, với các công thức nguyên tử thay cho các biến. Các mệnh đề 6 và 7 là mới. Chúng đổi phép gán: để quyết định $\forall x \, \psi$ dưới $s$, ta quyết định $\psi$ dưới nhiều phép gán khác, mỗi phép gán cho một phần tử của $A$. Vậy phép đệ quy định nghĩa, với mỗi công thức $\psi$, tập mọi phép gán thỏa mãn $\psi$, và nó làm vậy cho mọi phép gán cùng một lúc. Định nghĩa là một phép đệ quy theo công thức theo nghĩa của @thm:plf-recursion-formulas, với giá trị trong các tập phép gán, và @prop:fol-formula-readability làm cho nó được xác định tốt.
@@ -79,6 +88,9 @@ Trước hết ta cần cùng sự kiện cho hạng thức: nếu $s_1$ và $s_
 Với một công thức nguyên tử $R(t_1, \dots, t_n)$, tập $\operatorname{FV}(\varphi)$ chứa $\operatorname{var}(t_i)$ với mỗi $i$ theo @lem:fol-free-variables. Vậy $t_i^{\mathfrak{A}}[s_1] = t_i^{\mathfrak{A}}[s_2]$ với mỗi $i$, và hai vế của mệnh đề 3 như nhau. Các công thức $t_1 = t_2$ và $\bot$ tương tự. Các phép nối suy ra từ giả thiết quy nạp, vì $\operatorname{FV}(\psi)$ và $\operatorname{FV}(\chi)$ là các tập con của $\operatorname{FV}((\psi \circ \chi))$.
 
 Cho $\varphi = \forall x \, \psi$, để $\operatorname{FV}(\varphi) = \operatorname{FV}(\psi) \setminus \{x\}$. Với mỗi $a \in A$, các phép gán $s_1(x \mid a)$ và $s_2(x \mid a)$ trùng nhau trên $\operatorname{FV}(\psi)$: tại $x$ cả hai có giá trị $a$, và tại mỗi biến khác của $\operatorname{FV}(\psi)$ chúng trùng với $s_1$ và $s_2$, mà hai phép gán này trùng nhau ở đó. Theo giả thiết quy nạp $\mathfrak{A} \models \psi[s_1(x \mid a)]$ khi và chỉ khi $\mathfrak{A} \models \psi[s_2(x \mid a)]$, với mỗi $a$. Vậy hai điều kiện của mệnh đề 6 như nhau. Trường hợp $\exists x \, \psi$ giống vậy với mệnh đề 7.
+:::
+
+::: lean thm:fol-coincidence
 :::
 
 Với một câu $\sigma$ tập $\operatorname{FV}(\sigma)$ là rỗng, nên mọi phép gán đều trùng nhau trên nó. Khi đó hoặc mỗi phép gán thỏa mãn $\sigma$ hoặc không phép gán nào thỏa mãn. Ta viết $\mathfrak{A} \models \sigma$, và nói rằng $\sigma$ *đúng* trong $\mathfrak{A}$, khi mỗi phép gán thỏa mãn $\sigma$, và nói rằng $\sigma$ sai trong $\mathfrak{A}$ trong trường hợp ngược lại. Vậy một câu đúng hoặc sai trong một cấu trúc, như một mệnh đề của F1 đúng hoặc sai.

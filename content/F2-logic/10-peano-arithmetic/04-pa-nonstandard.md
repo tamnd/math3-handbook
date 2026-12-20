@@ -10,6 +10,9 @@ Chapter 8 built a model of $\operatorname{Th}(\mathfrak{N})$ that is not isomorp
 Let $\mathfrak{M}$ be a model of $\mathsf{PA}$. An element of $M$ is *standard* when it is the value $\bar{n}^{\mathfrak{M}}$ of a numeral, and *nonstandard* otherwise. The set of standard elements is the *standard part* of $\mathfrak{M}$. The model is *nonstandard* when it has a nonstandard element.
 :::
 
+::: lean def:pa-standard-element
+:::
+
 ::: proposition prop:pa-standard-initial (The standard part is an initial segment)
 Let $\mathfrak{M} \models \mathsf{PA}$.
 
@@ -30,6 +33,9 @@ Let $T$ be a set of sentences of $\mathcal{L}_A$ that are true in $\mathfrak{N}$
 
 ::: proof
 This is the proof of @prop:lsk-nonstandard-n with $T$ in place of $\operatorname{Th}(\mathfrak{N})$. Add a constant $c$, and let $T' = T \cup \{ \bar{n} < c : n \in \mathbb{N} \}$. A finite part of $T'$ mentions $\bar{n} < c$ only for $n \leq m$, and $\mathfrak{N}$ with $c = m + 1$ is a model of it. By @thm:lsk-compactness and @cor:henk-countable-model, $T'$ has a countable model. In it, $c$ lies above each standard element, so it is nonstandard.
+:::
+
+::: lean thm:pa-nonstandard-exists
 :::
 
 ## Blocks

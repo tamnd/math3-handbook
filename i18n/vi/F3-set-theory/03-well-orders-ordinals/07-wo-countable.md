@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự đếm được
 source: content/F3-set-theory/03-well-orders-ordinals/07-wo-countable.md
-source_hash: "f977c368"
+source_hash: "43aa0dd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $(A, <)$ là một thứ tự tuyến tính đếm được. Khi đó có m�
 Liệt kê các phần tử của $A$ thành $a_0, a_1, a_2, \dots$, không lặp lại (một danh sách hữu hạn nếu $A$ hữu hạn). Ta định nghĩa $f(a_n)$ bằng đệ quy theo $n$, sao cho ở mỗi bước $f$ tăng trên $\{a_0, \dots, a_n\}$. Đặt $f(a_0) = 0$. Giả sử $f(a_0), \dots, f(a_{n-1})$ đã được định nghĩa. Gọi $L$ là tập các $f(a_i)$ với $i < n$ và $a_i < a_n$, và $U$ là tập các $f(a_i)$ với $i < n$ và $a_i > a_n$. Mỗi phần tử của $L$ nằm dưới mỗi phần tử của $U$, vì cho tới lúc này $f$ tăng. Đặt
 $$ f(a_n) = \begin{cases} (\max L + \min U)/2 & \text{nếu } L \text{ và } U \text{ khác rỗng,} \\ \max L + 1 & \text{nếu chỉ } L \text{ khác rỗng,} \\ \min U - 1 & \text{nếu chỉ } U \text{ khác rỗng,} \\ 0 & \text{nếu } n = 0 . \end{cases} $$
 Khi đó $f(a_n)$ nằm trên mỗi phần tử của $L$ và nằm dưới mỗi phần tử của $U$, nên $f$ tăng trên $\{a_0, \dots, a_n\}$. Vậy $f$ tăng trên $A$. Để rơi vào $(0, 1)$, hãy hợp $f$ với ánh xạ tăng $x \mapsto \tfrac{1}{2} + \tfrac{x}{2(1 + |x|)}$, ánh xạ đưa $\mathbb{Q}$ vào $\mathbb{Q} \cap (0, 1)$.
+:::
+
+::: lean thm:wo-countable-in-q
 :::
 
 Chứng minh chỉ dùng một tính chất của $\mathbb{Q}$: giữa hai số hữu tỉ có một số hữu tỉ thứ ba, và không có số hữu tỉ nhỏ nhất hay lớn nhất. Nó không lựa chọn gì ngoài danh sách của $A$, vì mỗi giá trị được cho bởi một công thức. Nó là một nửa của phương pháp tiến lùi của Cantor, phương pháp chỉ ra rằng mỗi thứ tự tuyến tính trù mật đếm được không có điểm đầu mút đều đẳng cấu với $\mathbb{Q}$ (@exr:wo-embed-in-q).

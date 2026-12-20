@@ -1,7 +1,7 @@
 ---
 title: Số học Robinson và số học Peano
 source: content/F2-logic/10-peano-arithmetic/02-pa-axioms.md
-source_hash: "033b4bd4"
+source_hash: "f77c13b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ Mục này cố định ngôn ngữ và viết ra hai tập tiên đề. Tập t
 *Ngôn ngữ của số học* $\mathcal{L}_A$ có một ký hiệu hằng $0$, một ký hiệu hàm một ngôi $S$, hai ký hiệu hàm hai ngôi $+$ và $\cdot$, và một ký hiệu quan hệ hai ngôi $<$.
 :::
 
+::: lean def:pa-language
+:::
+
 Đây là ngôn ngữ $\mathcal{L}_{\mathrm{ar}}$ của Chương 5 và $\mathcal{L}_A$ của Chương 8. Ta viết $x + y$, $x \cdot y$ và $x < y$ với ký hiệu đặt giữa các đối số, viết $x \leq y$ cho $x < y \vee x = y$, và $x \neq y$ cho $\neg (x = y)$.
 
 ::: definition def:pa-standard-model (Mô hình chuẩn)
 **Mô hình chuẩn của số học** là $\mathcal{L}_A$-cấu trúc $\mathfrak{N} = (\mathbb{N}, 0, S, +, \cdot, <)$ với tập nền $\mathbb{N}$, trong đó $0$ là số $0$, $S(n) = n + 1$, và $+$, $\cdot$ và $<$ có nghĩa thông thường. Lý thuyết $\operatorname{Th}(\mathfrak{N})$ của nó được gọi là *số học đúng*.
 :::
 
+::: lean def:pa-standard-model
+:::
+
 ::: definition def:pa-numeral (Số hạng số)
 Với mỗi $n \in \mathbb{N}$, **số hạng số** $\bar{n}$ là hạng thức đóng được định nghĩa bằng đệ quy: $\bar{0} = 0$ và $\overline{n + 1} = S(\bar{n})$.
+:::
+
+::: lean def:pa-numeral
 :::
 
 Vậy $\bar{3}$ là $S(S(S(0)))$. Trong $\mathfrak{N}$, giá trị của $\bar{n}$ là $n$, bằng quy nạp theo $n$. Trong một cấu trúc $\mathfrak{M}$ khác, giá trị $\bar{n}^{\mathfrak{M}}$ là phần tử đạt được từ $0^{\mathfrak{M}}$ sau $n$ bước của $S^{\mathfrak{M}}$.
@@ -41,6 +50,9 @@ Vậy $\bar{3}$ là $S(S(S(0)))$. Trong $\mathfrak{N}$, giá trị của $\bar{n
 | Q6 | $x \cdot 0 = 0$ |
 | Q7 | $x \cdot S(y) = x \cdot y + x$ |
 | Q8 | $x < y \leftrightarrow \exists z \, (x + S(z) = y)$ |
+:::
+
+::: lean def:pa-robinson
 :::
 
 Các tiên đề Q1 đến Q7 là các tiên đề của R. M. Robinson. Q8 định nghĩa thứ tự từ phép cộng, vì ngôn ngữ của ta có ký hiệu $<$. Mỗi tiên đề đều đúng trong $\mathfrak{N}$. Q4 đến Q7 là các định nghĩa đệ quy của phép cộng và phép nhân trong F1, Chương 7.
@@ -95,6 +107,9 @@ $$ \forall y_1 \cdots \forall y_m \, \Bigl( \bigl( \varphi(0, \bar{y}) \wedge \f
 trong đó $\bar{y}$ thay cho $y_1, \dots, y_m$. **Lược đồ quy nạp** là tập các câu $\mathrm{I}_\varphi$ với mọi công thức $\varphi$.
 :::
 
+::: lean def:pa-induction-schema
+:::
+
 Một tập tiên đề cùng một dạng, với một tiên đề cho mỗi công thức, là một **lược đồ tiên đề**. Lược đồ quy nạp là vô hạn, nhưng một chương trình có thể liệt kê các phần tử của nó, và có thể quyết định một câu cho trước có phải là một trong số chúng hay không. @fig:pa-induction-schema liệt kê các phần tử đầu tiên. Các biến $y_j$ là các tham số. Trong một mô hình $\mathfrak{M}$, tiên đề $\mathrm{I}_\varphi$ nói rằng mỗi tập được định nghĩa bởi $\varphi$ với các tham số từ $M$ là toàn bộ $M$, nếu nó chứa $0$ và đóng với $S$.
 
 ::: figure fig:pa-induction-schema {fig=f2-pa-induction-schema width=0.95}
@@ -103,6 +118,9 @@ Lược đồ quy nạp như một cột các tiên đề, một tiên đề cho
 
 ::: definition def:pa-peano-arithmetic (Số học Peano)
 **Số học Peano** $\mathsf{PA}$ là tập các câu gồm các tiên đề của $\mathsf{Q}$ và lược đồ quy nạp.
+:::
+
+::: lean def:pa-peano-arithmetic
 :::
 
 Mỗi tiên đề của $\mathsf{PA}$ đều đúng trong $\mathfrak{N}$: mỗi $\mathrm{I}_\varphi$ đúng vì $\mathbb{N}$ thỏa quy nạp cho mọi tập con. Vậy $\mathfrak{N} \models \mathsf{PA}$, và $\mathsf{PA}$ phi mâu thuẫn (@cor:fnd-consistent-if-model). Như trong Chương 9, $\operatorname{Cn}(\mathsf{PA})$ là tập các câu mà $\mathsf{PA}$ suy ra được. Nó nằm trong $\operatorname{Th}(\mathfrak{N})$. Chương 11 chỉ ra rằng hai tập này khác nhau.

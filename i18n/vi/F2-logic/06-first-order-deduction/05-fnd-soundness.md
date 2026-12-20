@@ -1,7 +1,7 @@
 ---
 title: Tính đúng đắn
 source: content/F2-logic/06-first-order-deduction/05-fnd-soundness.md
-source_hash: "fea53092"
+source_hash: "334cfc2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathfrak{A} \models \varphi[t/x] [s] \iff \mathfrak{A} \models \varphi [s(x 
 Vậy $\mathfrak{A} \models \varphi[u/x] [s]$.
 :::
 
+::: lean thm:fnd-soundness
+:::
+
 ::: figure fig:fnd-soundness-step {fig=f2-fnd-soundness-step width=0.9}
 Trường hợp ${\forall}\mathrm{I}$ trong chứng minh của @thm:fnd-soundness. Bên trái: bước từ $\varphi$ tới $\forall x \, \varphi$ với các giả thiết mở $\Gamma$, và điều kiện biến riêng ở bên dưới. Bên phải: phép gán $s$ thỏa $\Gamma$; vì $x$ không tự do trong $\Gamma$, $s(x \mid a)$ cũng vậy (tính trùng khớp). Giả thiết quy nạp cho $\varphi$ dưới $s(x \mid a)$ với mỗi $a$, và mệnh đề cho $\forall$ cho $\forall x \, \varphi$ dưới $s$.
 :::
@@ -48,6 +51,9 @@ Nếu một cấu trúc $\mathfrak{A}$ và một phép gán $s$ thỏa mỗi cô
 
 ::: proof
 Nếu $\Gamma \vdash \varphi$, thì $\Gamma \models \varphi$ theo @thm:fnd-soundness, và $\mathfrak{A}$ và $s$ sẽ thỏa $\varphi$. Với $\nvdash \bot$, lấy một cấu trúc bất kỳ và một phép gán bất kỳ.
+:::
+
+::: lean cor:fnd-countermodel
 :::
 
 Các ví dụ của chương này cho ba cách dùng. Thứ nhất, $P(x) \nvdash \forall x \, P(x)$: trong cấu trúc của @fig:fnd-faulty-forall với $s(x) = 0$, giả thiết đúng và kết luận sai. Thứ hai, $\exists x \, P(x) \wedge \exists x \, Q(x) \nvdash \exists x \, (P(x) \wedge Q(x))$, nhờ cấu trúc với $P = \{0\}$ và $Q = \{1\}$ của @sec:fnd-exists. Thứ ba, $\forall y \, \exists x \, R(x, y) \nvdash \exists x \, \forall y \, R(x, y)$, nhờ @fig:fnd-exchange. Trong mỗi trường hợp, một lần tìm phép suy dẫn thất bại chỉ là một gợi ý, còn phản mô hình mới là chứng minh.

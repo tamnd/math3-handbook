@@ -14,6 +14,9 @@ example : ∀ c : Cardinal, c < 2 ^ c := cantor
 ```
 :::
 
+::: lean exr:stl-read
+:::
+
 ::: exercise exr:stl-names {level=1 lean=true compute=true}
 Find the Mathlib name of each result, and replace each `sorry` with it. Use the Lean sections of Chapters 3, 6 and 8, or a search of Mathlib as in F1, Chapter 12.
 
@@ -25,6 +28,9 @@ example (α β : Type) (f : α → β) (g : β → α)
 example (κ : Cardinal) (h : ℵ₀ ≤ κ) : κ * κ = κ := sorry
 example : ¬ Small.{0} Ordinal.{0} := sorry
 ```
+:::
+
+::: lean exr:stl-names
 :::
 
 ::: exercise exr:stl-set-ops {level=1 lean=true compute=true}
@@ -39,6 +45,9 @@ example : 3 ∈ evens' ∪ threes := sorry
 ```
 :::
 
+::: lean exr:stl-set-ops
+:::
+
 ::: exercise exr:stl-card-bool {level=1 lean=true compute=true}
 Prove that `Bool` has the cardinal $2$, and that `Fin 2` and `Bool` have the same cardinal. For the second, find an equivalence in Mathlib.
 
@@ -46,6 +55,9 @@ Prove that `Bool` has the cardinal $2$, and that `Fin 2` and `Bool` have the sam
 example : #Bool = 2 := sorry
 example : #(Fin 2) = #Bool := sorry
 ```
+:::
+
+::: lean exr:stl-card-bool
 :::
 
 ::: exercise exr:stl-set-ext {level=2 lean=true compute=true}
@@ -59,6 +71,9 @@ example {α : Type} (A B : Set α) : (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ := by
 ```
 :::
 
+::: lean exr:stl-set-ext
+:::
+
 ::: exercise exr:stl-set-diff {level=2 lean=true compute=true}
 Prove two facts about the difference of sets: the first with a term, the second with `ext`.
 
@@ -69,6 +84,9 @@ example {α : Type} (A B : Set α) : (A \ B) ∩ B = ∅ := by
 ```
 :::
 
+::: lean exr:stl-set-diff
+:::
+
 ::: exercise exr:stl-card-fin {level=2 lean=true compute=true}
 Prove that `Fin n` has $n$ members, as a cardinal, and compute the cardinal of `Fin 3 × Fin 4`.
 
@@ -76,6 +94,9 @@ Prove that `Fin n` has $n$ members, as a cardinal, and compute the cardinal of `
 example (n : ℕ) : #(Fin n) = n := sorry
 example : #(Fin 3 × Fin 4) = 12 := sorry
 ```
+:::
+
+::: lean exr:stl-card-fin
 :::
 
 ::: exercise exr:stl-aleph0 {level=2 lean=true compute=true}
@@ -88,6 +109,9 @@ example : ℵ₀ * ℵ₀ = ℵ₀ := sorry
 ```
 :::
 
+::: lean exr:stl-aleph0
+:::
+
 ::: exercise exr:stl-card-set-nat {level=2 lean=true compute=true}
 Prove that $\#\mathcal{P}(\mathbb{N}) = 2^{\aleph_0}$, and that $\mathbb{N}$ is smaller than its power set.
 
@@ -95,6 +119,9 @@ Prove that $\#\mathcal{P}(\mathbb{N}) = 2^{\aleph_0}$, and that $\mathbb{N}$ is 
 example : #(Set ℕ) = 2 ^ ℵ₀ := sorry
 example : #ℕ < #(Set ℕ) := sorry
 ```
+:::
+
+::: lean exr:stl-card-set-nat
 :::
 
 ::: exercise exr:stl-continuum-omega-omega {level=3 lean=true compute=true}
@@ -106,6 +133,9 @@ theorem cof_aleph_omega_add : (ℵ_ (ω + ω)).ord.cof = ℵ₀ := by
 example : (2 : Cardinal) ^ ℵ₀ ≠ ℵ_ (ω + ω) := by
   sorry
 ```
+:::
+
+::: lean exr:stl-continuum-omega-omega
 :::
 
 ::: exercise exr:stl-omega-transitive {level=3 lean=true compute=true}
@@ -120,6 +150,9 @@ example : ZFSet.omega.IsTransitive := by
 ```
 :::
 
+::: lean exr:stl-omega-transitive
+:::
+
 ::: exercise exr:stl-not-small {level=3 lean=true compute=true}
 Prove that `Ordinal.{0}` is not small, and then that no type of `Type 0` is equivalent to it. Explain why the second statement is the Burali-Forti paradox of Chapter 3.
 
@@ -128,6 +161,9 @@ example : ¬ Small.{0} Ordinal.{0} := sorry
 example : ¬ ∃ α : Type, Nonempty (Ordinal.{0} ≃ α) := by
   sorry
 ```
+:::
+
+::: lean exr:stl-not-small
 :::
 
 ::: exercise exr:stl-pset-equal {level=3 lean=true compute=true}
@@ -139,6 +175,9 @@ example : ZFSet.mk (PSet.mk Bool (fun _ => ∅)) = {∅} := by
 ```
 :::
 
+::: lean exr:stl-pset-equal
+:::
+
 ::: exercise exr:stl-axioms {level=4 source=mathlib2020 lean=true compute=true}
 Read the account of Lean and its logic in the paper on Mathlib. Then run `#print axioms` on the theorem below, and on two theorems of your choice from the Lean sections of this volume. Which of them use `Classical.choice`? For one that does, find where the proof uses it.
 
@@ -148,6 +187,9 @@ theorem pow_example : (2 : Cardinal) ^ ℵ₀ ≠ ℵ₀ := (cantor ℵ₀).ne'
 ```
 :::
 
+::: lean exr:stl-axioms
+:::
+
 ::: exercise exr:stl-ch-formal {level=4 source=han2020 lean=true compute=true}
 The continuum hypothesis for `Cardinal.{0}` is a statement of Lean. Write it as a definition, and check the second line. Then read the paper of Han and van Doorn on their formal proof of the independence of the continuum hypothesis. Explain why that result is about ZFC as a theory in first-order logic, and not about the statement `CH` below.
 
@@ -155,4 +197,7 @@ The continuum hypothesis for `Cardinal.{0}` is a statement of Lean. Write it as 
 def CH : Prop := (2 : Cardinal.{0}) ^ ℵ₀ = ℵ_ 1
 example : CH ↔ (2 : Cardinal.{0}) ^ ℵ₀ = ℵ_ 1 := Iff.rfl
 ```
+:::
+
+::: lean exr:stl-ch-formal
 :::

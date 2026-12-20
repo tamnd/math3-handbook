@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.84pt" height="153.03pt" viewBox="0 0 234.84 153.03">
 <!-- figure g3-gcv-opening from figs/G3/g3-gcv-opening.py, function opening; fig:gcv-opening -->
-<metadata id="m3-figure">{"name": "g3-gcv-opening", "source": "figs/G3/g3-gcv-opening.py", "function": "opening", "labels": ["fig:gcv-opening"], "sha256": "a90d99f8485825cf0f1780161d1830623a4c8bdc52d102aa7f90ed49935144fb", "alt": "A smooth round bump on a flat base. The cap around the top has one colour and the skirt around it another; a thick circle runs where they meet. Three dots mark a point on the top, a point on the circle and a point on the skirt."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gcv-opening", "source": "figs/G3/g3-gcv-opening.py", "function": "opening", "labels": ["fig:gcv-opening"], "sha256": "d05c59a2972bf5bf9a3cc26d1c4f843e46f7a5b58f29f9a2e528a5f1ebbc60bc", "alt": "A smooth round bump on a flat base. The cap around the top has one colour and the skirt around it another; a thick circle runs where they meet. Three dots mark a point on the top, a point on the circle and a point on the skirt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1111,17 +1111,17 @@
 <use xlink:href="#glyph-0-5" x="123.902" y="8.991"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="141.292" y="65.293"/>
-<use xlink:href="#glyph-0-6" x="145.403" y="65.293"/>
-<use xlink:href="#glyph-0-7" x="149.022" y="65.293"/>
-<use xlink:href="#glyph-0-6" x="151.968" y="65.293"/>
-<use xlink:href="#glyph-0-8" x="155.588" y="65.293"/>
+<use xlink:href="#glyph-0-3" x="140.644" y="72.216"/>
+<use xlink:href="#glyph-0-6" x="144.755" y="72.216"/>
+<use xlink:href="#glyph-0-7" x="148.374" y="72.216"/>
+<use xlink:href="#glyph-0-6" x="151.32" y="72.216"/>
+<use xlink:href="#glyph-0-8" x="154.94" y="72.216"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="159.572" y="65.293"/>
-<use xlink:href="#glyph-0-1" x="163.563" y="65.293"/>
-<use xlink:href="#glyph-0-2" x="165.654" y="65.293"/>
-<use xlink:href="#glyph-0-5" x="167.8" y="65.293"/>
+<use xlink:href="#glyph-0-9" x="158.923" y="72.216"/>
+<use xlink:href="#glyph-0-1" x="162.915" y="72.216"/>
+<use xlink:href="#glyph-0-2" x="165.006" y="72.216"/>
+<use xlink:href="#glyph-0-5" x="167.152" y="72.216"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="59.891" y="127.736"/>

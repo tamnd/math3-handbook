@@ -1,7 +1,7 @@
 ---
 title: Định lý Hartogs và các aleph
 source: content/F3-set-theory/06-cardinals/02-crd-hartogs.md
-source_hash: "630e70ee"
+source_hash: "90b7a23c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Có tồn tại một số thứ tự không đếm được không? Định lý
 
 ::: definition def:crd-hartogs (Số Hartogs)
 **Số Hartogs** $h(A)$ của một tập $A$ là số thứ tự nhỏ nhất không đơn ánh vào $A$.
+:::
+
+::: lean def:crd-hartogs
 :::
 
 Định nghĩa có nghĩa một khi ta biết rằng một số thứ tự như thế tồn tại. Với một tập hữu hạn $A$ có $n$ phần tử, $h(A) = n + 1$. Với $A = \omega$, $h(A)$ là số thứ tự không đếm được nhỏ nhất.
@@ -32,6 +35,9 @@ Một số thứ tự $\alpha$ nằm trong $H$ khi và chỉ khi nó đơn ánh 
 $H$ là một tập các số thứ tự, và nó đóng xuống dưới: nếu $\beta < \alpha$ và $\alpha$ đơn ánh vào $A$, thì $\beta \subseteq \alpha$ cũng vậy. Vậy $H$ là một tập bắc cầu các số thứ tự, tức là một số thứ tự (@def:wo-ordinal). Không số thứ tự nào là phần tử của chính nó, nên $H \notin H$, và $H$ không đơn ánh vào $A$. Mỗi số thứ tự dưới $H$ nằm trong $H$ và đơn ánh vào $A$. Vậy $H$ là số thứ tự nhỏ nhất không đơn ánh vào $A$, và $H = h(A)$.
 
 Giả sử có một $\beta < h(A)$ cùng lực lượng với $h(A)$. Khi đó $h(A) \approx \beta$, và $\beta$ đơn ánh vào $A$, nên $h(A)$ sẽ đơn ánh vào $A$. Điều này sai, nên $h(A)$ là một số thứ tự đầu.
+:::
+
+::: lean thm:crd-hartogs
 :::
 
 @fig:crd-hartogs cho thấy ý tưởng. Các kiểu thứ tự của các tập con được sắp thứ tự tốt của $A$ lấp đầy một đoạn đầu của các số thứ tự, và $h(A)$ là số thứ tự đầu tiên vượt qua nó. Bước cần cẩn thận là tập $H$. Lớp mọi thứ tự tốt đơn ánh vào $A$ không phải là một tập, nhưng mỗi thứ tự như vậy đẳng cấu với một thứ tự tốt của một tập con của $A$, và chỉ có một tập những thứ tự như thế.
@@ -56,6 +62,9 @@ Bằng đệ quy trên số thứ tự $\alpha$, đặt
 Bản số $\omega_\alpha$ cũng được viết là $\aleph_\alpha$, và nó là **aleph** với chỉ số $\alpha$.
 :::
 
+::: lean def:crd-aleph
+:::
+
 Hai tên $\omega_\alpha$ và $\aleph_\alpha$ dành cho cùng một tập. Ta viết $\omega_\alpha$ khi dùng nó như một số thứ tự, ví dụ như miền xác định của một dãy, và $\aleph_\alpha$ khi dùng nó như một kích thước. @fig:crd-cardinal-line cho thấy ba số đầu tiên trên đường thẳng các số thứ tự.
 
 ::: figure fig:crd-cardinal-line {fig=f3-crd-cardinal-line width=1}
@@ -74,6 +83,9 @@ Các số thứ tự trên một đường thẳng, với các số thứ tự �
 2. Nó tăng ngặt theo phần 1, và liên tục theo trường hợp 3 của định nghĩa. Đây là @def:tfr-normal.
 
 3. Cho $\kappa$ là một bản số vô hạn. Một hàm số thứ tự tăng ngặt thỏa $\alpha \le \omega_\alpha$, bằng quy nạp, nên $\kappa \le \omega_\kappa$. Gọi $\alpha$ là số thứ tự nhỏ nhất với $\kappa \le \omega_\alpha$. Nếu $\alpha = 0$, thì $\kappa = \omega$. Nếu $\alpha = \gamma + 1$, thì $\omega_\gamma < \kappa$. Vậy $\kappa$ không đơn ánh vào $\omega_\gamma$, theo @prop:crd-compare, và $h(\omega_\gamma) \le \kappa$. Do đó $\kappa = \omega_\alpha$. Nếu $\alpha$ là một giới hạn, thì $\omega_\gamma < \kappa$ với mỗi $\gamma < \alpha$, nên $\omega_\alpha \le \kappa$, và một lần nữa $\kappa = \omega_\alpha$. Chỉ số là duy nhất, theo phần 1.
+:::
+
+::: lean prop:crd-alephs
 :::
 
 Phần 2 và định lý điểm bất động của Chương 4, @thm:tfr-fixed-point, cho một bản số $\kappa$ với $\aleph_\kappa = \kappa$. Bản số nhỏ nhất như thế là cận trên nhỏ nhất của $\omega$, $\omega_\omega$, $\omega_{\omega_\omega}$ và cứ thế. Một bản số như vậy có $\kappa$ bản số nhỏ hơn nằm dưới nó.

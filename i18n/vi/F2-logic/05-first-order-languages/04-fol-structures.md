@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc
 source: content/F2-logic/05-first-order-languages/04-fol-structures.md
-source_hash: "17d5d8ab"
+source_hash: "26219f54"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $\mathcal{L}$ là một ngôn ngữ. Một $\mathcal{L}$-**cấu trúc** $\m
 4. với mỗi ký hiệu quan hệ $n$ ngôi $R$ của $\mathcal{L}$, một quan hệ $R^{\mathfrak{A}} \subseteq A^n$.
 
 Phần tử $c^{\mathfrak{A}}$, hàm $f^{\mathfrak{A}}$ và quan hệ $R^{\mathfrak{A}}$ là các *diễn giải* của $c$, $f$ và $R$ trong $\mathfrak{A}$.
+:::
+
+::: lean def:fol-structure
 :::
 
 Ở đây $A^n$ là tích Descartes của $n$ bản sao của $A$ (@def:cartesian-product). Một hàm $A^n \to A$ là một hàm như trong @def:function, và $R^{\mathfrak{A}} \subseteq A^n$ là một quan hệ của F1 (@def:relation) với $n$ vị trí. Ta viết các cấu trúc bằng các chữ Fraktur $\mathfrak{A}$, $\mathfrak{B}$ và $\mathfrak{N}$, và các miền của chúng bằng các chữ Latinh $A$, $B$ và $N$. Khi ngôn ngữ hữu hạn, ta liệt kê cấu trúc thành một bộ, như $\mathfrak{A} = (A, c^{\mathfrak{A}}, f^{\mathfrak{A}}, R^{\mathfrak{A}})$, và ta thường viết tên thông thường của một hàm hay một quan hệ thay cho $f^{\mathfrak{A}}$ hay $R^{\mathfrak{A}}$.

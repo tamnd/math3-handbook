@@ -32,6 +32,9 @@ $$ f = \{(a, b) \in A \times B : A_a \cong B_b\} . $$ {#eq:wo-matching}
 *Step 5: only one case holds.* If $A \cong B$ and $A \cong B_b$, then $B \cong B_b$, against @prop:wo-no-segment-iso. If $A_a \cong B$ and $A \cong B_b$, let $g : A \to B_b$ be an isomorphism. It maps $A_a$ onto $B_{g(a)}$, a segment of $B_b$, so $B \cong A_a \cong B_{g(a)}$, against @prop:wo-no-segment-iso again. The case $A \cong B$ and $A_a \cong B$ is the first case with the roles exchanged. The uniqueness of the isomorphism is @prop:wo-iso-unique, and the uniqueness of $a$ or $b$ is @prop:wo-segments-distinct.
 :::
 
+::: lean thm:wo-comparison
+:::
+
 The set $f$ of @eq:wo-matching is a set by separation (@def:zfc-separation), as a subset of $A \times B$. The proof chooses nothing: each pair is in $f$ or not, by a property that does not depend on any choice. Chapter 4 builds maps of this kind by transfinite recursion, and the proof above is an early case of that method.
 
 @fig:wo-comparison shows case 2. The matching takes each natural number to itself, the first point after the copy of $\mathbb{N}$ in $A$ to the first point after it in $B$, and the second to the second. Then $A$ runs out, and $B$ runs on.

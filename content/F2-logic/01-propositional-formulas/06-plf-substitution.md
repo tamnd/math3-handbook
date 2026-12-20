@@ -12,6 +12,9 @@ $$ p[\psi/p] = \psi, \qquad q[\psi/p] = q \text{ for each variable } q \neq p, \
 $$ (\neg \theta)[\psi/p] = \neg \theta[\psi/p], \qquad (\theta \circ \chi)[\psi/p] = (\theta[\psi/p] \circ \chi[\psi/p]) . $$
 :::
 
+::: lean def:plf-substitution
+:::
+
 In words, $\varphi[\psi/p]$ is $\varphi$ with each occurrence of $p$ replaced by the string $\psi$. For example $(p \vee \neg p)[\psi/p]$ is $(\psi \vee \neg \psi)$. In the same way, $\varphi[\psi_1/p_1, \dots, \psi_n/p_n]$ replaces each $p_i$ by $\psi_i$ at the same time, for distinct variables $p_1, \dots, p_n$. This is not the same as $n$ substitutions one after another: $(p \wedge q)[q/p, p/q]$ is $(q \wedge p)$, while $(p \wedge q)[q/p][p/q]$ is $(p \wedge p)$.
 
 The value of $\varphi[\psi/p]$ under $v$ is the value of $\varphi$ under an assignment that gives $p$ the value of $\psi$.
@@ -24,12 +27,18 @@ Let $v$ be a truth assignment, and let $w$ be the assignment with $w(p) = \overl
 By induction on $\varphi$. If $\varphi = p$, both sides are $\overline{v}(\psi)$. If $\varphi$ is a variable $q \neq p$, both sides are $v(q)$. If $\varphi = \bot$, both are 0. If $\varphi = \neg \theta$, then $\overline{v}(\neg \theta[\psi/p]) = 1 - \overline{v}(\theta[\psi/p]) = 1 - \overline{w}(\theta) = \overline{w}(\neg \theta)$ by the hypothesis for $\theta$. The binary case is the same with two parts.
 :::
 
+::: lean lem:plf-substitution-values
+:::
+
 ::: proposition prop:plf-substitution (Substitution keeps consequence)
 If $\Gamma \models \varphi$, then $\Gamma[\psi/p] \models \varphi[\psi/p]$, where $\Gamma[\psi/p]$ is the set of the $\gamma[\psi/p]$ for $\gamma \in \Gamma$. In particular, if $\varphi$ is a tautology, then so is $\varphi[\psi/p]$.
 :::
 
 ::: proof
 Let $v$ satisfy $\Gamma[\psi/p]$, and define $w$ as in @lem:plf-substitution-values. For each $\gamma \in \Gamma$, the lemma gives $\overline{w}(\gamma) = \overline{v}(\gamma[\psi/p]) = 1$. So $w$ satisfies $\Gamma$, and $\overline{w}(\varphi) = 1$. By the lemma again, $\overline{v}(\varphi[\psi/p]) = \overline{w}(\varphi) = 1$. The second claim is the case $\Gamma = \varnothing$.
+:::
+
+::: lean prop:plf-substitution
 :::
 
 The same proof works for a substitution of $n$ formulas at once. So each law of F1 about letters holds for all formulas. From $\models \neg (p \wedge q) \leftrightarrow (\neg p \vee \neg q)$ we get $\models \neg (\varphi \wedge \psi) \leftrightarrow (\neg \varphi \vee \neg \psi)$ for all $\varphi$ and $\psi$, and so $\neg (\varphi \wedge \psi) \equiv \neg \varphi \vee \neg \psi$. A law with letters is a scheme: one check of a table proves infinitely many tautologies.
@@ -46,6 +55,9 @@ Let $\chi$ be a formula and $p$ a variable. If $\psi \equiv \psi'$, then $\chi[\
 
 ::: proof
 Let $v$ be an assignment. Since $\psi \equiv \psi'$, we have $\overline{v}(\psi) = \overline{v}(\psi')$, so the two assignments built from $\psi$ and from $\psi'$ in @lem:plf-substitution-values are the same assignment $w$. By the lemma, $\overline{v}(\chi[\psi/p]) = \overline{w}(\chi) = \overline{v}(\chi[\psi'/p])$. This holds for each $v$.
+:::
+
+::: lean prop:plf-replacement
 :::
 
 ::: example ex:plf-replacement (Replacing by De Morgan)

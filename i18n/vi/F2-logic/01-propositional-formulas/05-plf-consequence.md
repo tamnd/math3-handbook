@@ -1,7 +1,7 @@
 ---
 title: Tính thỏa được và hệ quả
 source: content/F2-logic/01-propositional-formulas/05-plf-consequence.md
-source_hash: "2a709b0c"
+source_hash: "6604dd9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ F1 đặt hai câu hỏi về các công thức. Một công thức có đúng �
 Cho $\Gamma$ là một tập công thức. Một phép gán chân trị $v$ *thỏa* $\Gamma$ khi $\overline{v}(\varphi) = 1$ với mỗi $\varphi \in \Gamma$. Tập $\Gamma$ là **thỏa được** khi có một phép gán chân trị thỏa nó, và là không thỏa được nếu ngược lại. Một công thức $\varphi$ là thỏa được khi tập $\{\varphi\}$ là thỏa được.
 :::
 
+::: lean def:plf-satisfiable
+:::
+
 Tập $\{p \to q, \ q \to r, \ p\}$ là thỏa được, nhờ $p = q = r = 1$. Tập $\{p, \neg p\}$ thì không. Một công thức là không thỏa được đúng khi nó là một mâu thuẫn theo nghĩa của F1, tức sai ở mọi dòng của bảng của nó. Một tập vô hạn có thể không thỏa được trong khi mỗi tập con hữu hạn của nó đều thỏa được không? Chương 4 chứng minh rằng không thể: một tập công thức là thỏa được khi mỗi tập con hữu hạn của nó là thỏa được. Đó là định lý compact của logic mệnh đề.
 
 ## Hệ quả
 
 ::: definition def:plf-consequence (Hệ quả ngữ nghĩa)
 Cho $\Gamma$ là một tập công thức và $\varphi$ là một công thức. Khi đó $\varphi$ là một **hệ quả ngữ nghĩa** của $\Gamma$, viết là $\Gamma \models \varphi$, khi mỗi phép gán chân trị thỏa $\Gamma$ cũng thỏa $\varphi$. Ta viết $\psi_1, \dots, \psi_n \models \varphi$ thay cho $\{\psi_1, \dots, \psi_n\} \models \varphi$, và $\models \varphi$ thay cho $\varnothing \models \varphi$.
+:::
+
+::: lean def:plf-consequence
 :::
 
 Vì mỗi phép gán đều thỏa $\varnothing$, phát biểu $\models \varphi$ nói rằng mỗi phép gán đều thỏa $\varphi$: vậy $\models \varphi$ nói rằng $\varphi$ là một hằng đúng (@def:tautology). Tương tự, $\varphi \equiv \psi$ đúng khi và chỉ khi $\varphi \models \psi$ và $\psi \models \varphi$, khi và chỉ khi $\models (\varphi \leftrightarrow \psi)$. Ký hiệu $\models$ là một ký hiệu của siêu ngôn ngữ: $\Gamma \models \varphi$ là một phát biểu về $\Gamma$ và $\varphi$, đúng hoặc sai, và nó không phải là một công thức.
@@ -46,6 +52,9 @@ Giả sử $\Gamma \models \varphi$, và cho $v$ thỏa $\Gamma$. Khi đó $\ove
 Ngược lại, giả sử $\Gamma \cup \{\neg \varphi\}$ không thỏa được, và cho $v$ thỏa $\Gamma$. Khi đó $v$ không thỏa $\neg \varphi$, nên $\overline{v}(\neg \varphi) = 0$ và $\overline{v}(\varphi) = 1$. Vậy $\Gamma \models \varphi$.
 :::
 
+::: lean prop:plf-consequence-unsat
+:::
+
 Đây là phép chứng minh bằng phản chứng của F1, Mục 3.4, dưới dạng một sự kiện về các công thức: để chỉ ra rằng $\varphi$ suy ra từ $\Gamma$, hãy thêm $\neg \varphi$ và chỉ ra rằng không phép gán nào thỏa tất cả chúng. Đặc biệt, $\varphi$ là một hằng đúng đúng khi $\neg \varphi$ không thỏa được. Vậy một chương trình quyết định tính thỏa được cũng quyết định được hệ quả và hằng đúng. Chương 2 dựng một chương trình như thế.
 
 ::: proposition prop:plf-semantic-deduction (Diễn dịch ngữ nghĩa)
@@ -56,6 +65,9 @@ $\Gamma \cup \{\varphi\} \models \psi$ khi và chỉ khi $\Gamma \models (\varph
 Giả sử $\Gamma \cup \{\varphi\} \models \psi$, và cho $v$ thỏa $\Gamma$. Nếu $\overline{v}(\varphi) = 0$ thì $\overline{v}(\varphi \to \psi) = 1$. Nếu $\overline{v}(\varphi) = 1$ thì $v$ thỏa $\Gamma \cup \{\varphi\}$, nên $\overline{v}(\psi) = 1$ và lại có $\overline{v}(\varphi \to \psi) = 1$.
 
 Ngược lại, giả sử $\Gamma \models (\varphi \to \psi)$, và cho $v$ thỏa $\Gamma \cup \{\varphi\}$. Khi đó $\overline{v}(\varphi \to \psi) = 1$ và $\overline{v}(\varphi) = 1$, nên $\overline{v}(\psi) = 1$ theo @eq:plf-truth-functions.
+:::
+
+::: lean prop:plf-semantic-deduction
 :::
 
 Mệnh đề chuyển một giả thiết vào kết luận và ngược lại. Một chứng minh trong F1 cho “nếu $\varphi$ thì $\psi$” đã giả sử $\varphi$ và chứng minh $\psi$; mệnh đề nói rằng phương pháp này đúng đối với các công thức. Chương 3 chứng minh cùng sự kiện này cho các phép suy dẫn, nơi nó là định lý diễn dịch.

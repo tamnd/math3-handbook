@@ -16,6 +16,9 @@ Let $\mathcal{L}$ be a language. An *atomic formula* of $\mathcal{L}$ is a strin
 A *construction sequence of formulas* is a finite sequence of strings $\sigma_1, \dots, \sigma_m$ in which each $\sigma_k$ is atomic, $\neg \sigma_i$, $(\sigma_i \circ \sigma_j)$ for a binary connective $\circ$, $\forall x \, \sigma_i$ or $\exists x \, \sigma_i$, with $i, j < k$. A **first-order formula** of $\mathcal{L}$, or a formula, is the last string of some construction sequence of formulas.
 :::
 
+::: lean def:fol-formula
+:::
+
 So the formulas are built as the propositional formulas of @def:plf-formula were, with two changes. The atomic formulas are now strings of terms with a relation symbol or $=$ in front, in place of propositional variables. And there are two new rules: if $\varphi$ is a formula and $x$ is a variable, then $\forall x \, \varphi$ and $\exists x \, \varphi$ are formulas. The quantifier $\forall x$ is read "for each $x$", and $\exists x$ is read "there is an $x$ such that", as in F1 (@def:universal-quantifier, @def:existential-quantifier). Note that $\forall x \, \varphi$ is a formula for each $\varphi$, also when $x$ does not occur in $\varphi$.
 
 As with terms, we write atomic formulas in the usual notation: $t_1 = t_2$ for $= t_1 t_2$, $R(t_1, \dots, t_n)$ for $R t_1 \cdots t_n$, and $t_1 < t_2$ for a binary relation symbol that is not a letter. We leave out the outermost parentheses, as in Chapter 1. We put parentheses around an atomic formula in the usual notation after $\neg$ or a quantifier, and write $\neg (x = y)$ and $\forall x \, (x < y)$, so that the reader sees where the atomic formula ends.
@@ -74,6 +77,9 @@ An atomic formula has no quantifier, so each occurrence of a variable in it is f
 
 ::: definition def:fol-sentence (Sentence)
 A **sentence** is a formula with no free occurrence of a variable, that is, a formula $\sigma$ with $\operatorname{FV}(\sigma) = \varnothing$.
+:::
+
+::: lean def:fol-sentence
 :::
 
 The sentence $\forall x \, \exists y \, (x < y)$ makes a claim about a structure, true or false. The formula $\exists y \, (x < y)$ makes a claim about an element $x$, and it is true for some elements and false for others. In this way a formula with free variables acts as a predicate of F1, and a sentence acts as a statement.

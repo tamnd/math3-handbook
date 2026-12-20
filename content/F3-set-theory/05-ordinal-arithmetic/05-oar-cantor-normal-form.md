@@ -20,6 +20,9 @@ $$
 $$
 :::
 
+::: lean def:oar-normal-form
+:::
+
 For a natural number $b$ and a natural number $\alpha$, the exponents are natural numbers too, and the base-$b$ normal form is the usual notation in base $b$, with the digits $0$ left out. For example $35 = 2^5 + 2^1 + 2^0$ in base 2.
 
 The first lemma bounds a normal form by its leading term.
@@ -34,6 +37,9 @@ $$
 
 ::: proof
 The first inequality holds as $\gamma_1 \ge 1$. The last holds as $\gamma_1 + 1 \le b$. For the middle one we use induction on $k$. For $k = 1$, the term $b^{\beta_1} \cdot \gamma_1$ is less than $b^{\beta_1} \cdot \gamma_1 + b^{\beta_1} = b^{\beta_1} \cdot (\gamma_1 + 1)$. For $k > 1$, the tail $b^{\beta_2} \cdot \gamma_2 + \dots$ is less than $b^{\beta_2 + 1} \le b^{\beta_1}$, by the hypothesis. Add $b^{\beta_1} \cdot \gamma_1$ on the left, and use part 3 of @prop:oar-add-laws.
+:::
+
+::: lean lem:oar-normal-bound
 :::
 
 ## Existence and uniqueness
@@ -58,6 +64,9 @@ $$
 Here $\gamma_1 > 0$, since otherwise $\alpha = \rho < b^{\beta_1}$. And $\gamma_1 < b$, since otherwise $\alpha \ge b^{\beta_1} \cdot b = b^{\beta_1 + 1}$, and $\beta_1 + 1 \in S$. Now $\rho < b^{\beta_1} \le \alpha$, so $\rho$ has a normal form by the hypothesis. If $\rho > 0$, its leading exponent $\beta_2$ has $b^{\beta_2} \le \rho < b^{\beta_1}$, so $\beta_2 < \beta_1$ by part 4 of @prop:oar-exp-laws. Put the term $b^{\beta_1} \cdot \gamma_1$ in front of the normal form of $\rho$.
 
 *Uniqueness.* Again by induction on $\alpha$. Take a normal form @eq:oar-normal-form of $\alpha > 0$. By @lem:oar-normal-bound, $b^{\beta_1} \le \alpha < b^{\beta_1 + 1}$, so $\beta_1$ is the greatest $\beta$ with $b^\beta \le \alpha$. The tail $\rho = b^{\beta_2} \cdot \gamma_2 + \dots$ is less than $b^{\beta_2 + 1} \le b^{\beta_1}$, so $\alpha = b^{\beta_1} \cdot \gamma_1 + \rho$ is a division of $\alpha$ by $b^{\beta_1}$, and $\gamma_1$ and $\rho$ are the quotient and the remainder of @thm:oar-division. So $\beta_1$, $\gamma_1$ and $\rho$ depend only on $\alpha$. As $\rho < \alpha$, the hypothesis says that $\rho$ has only one normal form.
+:::
+
+::: lean thm:oar-cantor-normal-form
 :::
 
 The proof is an algorithm, if you can compute with the ordinals involved: take the greatest power $b^{\beta_1}$ that is at most $\alpha$, divide, and repeat with the remainder. For the natural numbers in base 10, this is the usual way to find the digits.

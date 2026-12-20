@@ -13,10 +13,16 @@ A **filter** on $S$ is a family $F \subseteq \mathcal{P}(S)$ with these four pro
 4. If $A \in F$ and $B \in F$, then $A \cap B \in F$.
 :::
 
+::: lean def:club-filter
+:::
+
 Read $A \in F$ as "$A$ is large". Then the whole set is large and the empty set is not, a superset of a large set is large, and two large sets meet in a large set. By induction, the intersection of finitely many members of $F$ is in $F$, so it is not empty. Some books drop property 2 and call a filter with property 2 *proper*. Mathlib does so too, as Section 9.8 shows.
 
 ::: definition def:club-principal (Principal filter)
 Let $A$ be a nonempty subset of $S$. The **principal filter** of $A$ is the family $\langle A \rangle = \{B \subseteq S : A \subseteq B\}$. A filter is *principal* if it is $\langle A \rangle$ for some $A$, and *nonprincipal* if it is not.
+:::
+
+::: lean def:club-principal
 :::
 
 The family $\langle A \rangle$ has the four properties. It contains $S$. It does not contain $\emptyset$, since $A \ne \emptyset$. A superset of a superset of $A$ contains $A$, and if $B \supseteq A$ and $C \supseteq A$, then $B \cap C \supseteq A$. The least filter on $S$ is $\langle S \rangle = \{S\}$. If $A \subseteq B$, then $\langle B \rangle \subseteq \langle A \rangle$: a smaller set gives a larger filter.
@@ -33,6 +39,9 @@ Infinite sets have filters that are not principal.
 Let $S$ be an infinite set. The **Fréchet filter** on $S$ is the family of the cofinite subsets of $S$: the sets $A \subseteq S$ such that $S \setminus A$ is finite.
 :::
 
+::: lean def:club-frechet
+:::
+
 The Fréchet filter is a filter. The set $S \setminus S = \emptyset$ is finite, and $S \setminus \emptyset = S$ is not. If $A \subseteq B$, then $S \setminus B \subseteq S \setminus A$. And $S \setminus (A \cap B) = (S \setminus A) \cup (S \setminus B)$ is the union of two finite sets. The Fréchet filter is nonprincipal. Suppose that it is $\langle A \rangle$. For each $x \in S$ the set $S \setminus \{x\}$ is cofinite, so $A \subseteq S \setminus \{x\}$. Then $A$ has no element, which is impossible.
 
 On $\omega$, the Fréchet filter gives the limits of F1 and of analysis. A sequence $(x_n)$ of real numbers converges to $L$ if and only if, for each $\varepsilon > 0$, the set $\{n : |x_n - L| < \varepsilon\}$ is in the Fréchet filter. This is the phrase "for all but finitely many $n$" in a new form.
@@ -43,6 +52,9 @@ Filters collect the large sets. Ideals collect the small sets.
 
 ::: definition def:club-ideal (Ideal)
 An **ideal** on $S$ is a family $I \subseteq \mathcal{P}(S)$ such that $\emptyset \in I$ and $S \notin I$, each subset of a member of $I$ is in $I$, and the union of two members of $I$ is in $I$.
+:::
+
+::: lean def:club-ideal
 :::
 
 The two notions are dual. If $F$ is a filter on $S$, then $\{S \setminus A : A \in F\}$ is an ideal, the *dual ideal* of $F$. The four properties of an ideal come from those of a filter by De Morgan's laws. The same map turns an ideal into a filter, its *dual filter*. The finite subsets of an infinite set form the ideal dual to the Fréchet filter. The dual ideal of $\langle A \rangle$ is the family of the subsets of $S \setminus A$.

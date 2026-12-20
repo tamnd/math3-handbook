@@ -19,6 +19,9 @@ $$ G(g) = \begin{cases} a & \text{if } g = \emptyset , \\ G_1(g(\beta)) & \text{
 The cases do not overlap, by @prop:wo-three-kinds, so a formula of set theory defines $G$. Let $F$ be the function of @thm:tfr-recursion for $G$. Then $F \restriction 0 = \emptyset$, so $F(0) = a$. The function $F \restriction (\alpha + 1)$ has domain $\alpha + 1$, so $F(\alpha + 1) = G_1(F(\alpha))$. For a limit $\lambda$, $F(\lambda) = G_2(F \restriction \lambda)$. Uniqueness follows from @prop:tfr-induction-three, as in @prop:tfr-recursion-unique.
 :::
 
+::: lean prop:tfr-three-cases
+:::
+
 @fig:tfr-three-cases shows the most common limit rule, $G_2(g) = \sup \operatorname{ran} g$, for a function whose values are ordinals. Then $F(\lambda) = \sup_{\beta < \lambda} F(\beta)$, the least ordinal at or above all the earlier values.
 
 ::: figure fig:tfr-three-cases {fig=f3-tfr-three-cases width=0.7}

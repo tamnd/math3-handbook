@@ -68,6 +68,6 @@ def area(a, b):
     s.arrow(p, p + DU * XU, bias=5, color="ink", width=0.8)
     s.arrow(p, p + DV * XV, bias=5, color="ink", width=0.8)
     s.draw()
-    b.label(p + DU * XU, r"\Delta u\,\mathbf{x}_u", pos="below right", size="footnotesize")
+    b.label(p + DU * XU, r"\Delta u\,\mathbf{x}_u", pos="above right", size="footnotesize")
     b.label(p + DV * XV, r"\Delta v\,\mathbf{x}_v", pos="above left", size="footnotesize")
     b.label(torus(U1, V1), "R", pos="above")

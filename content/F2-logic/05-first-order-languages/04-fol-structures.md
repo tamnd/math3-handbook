@@ -17,6 +17,9 @@ Let $\mathcal{L}$ be a language. An $\mathcal{L}$-**structure** $\mathfrak{A}$ c
 The element $c^{\mathfrak{A}}$, the function $f^{\mathfrak{A}}$ and the relation $R^{\mathfrak{A}}$ are the *interpretations* of $c$, $f$ and $R$ in $\mathfrak{A}$.
 :::
 
+::: lean def:fol-structure
+:::
+
 Here $A^n$ is the Cartesian product of $n$ copies of $A$ (@def:cartesian-product). A function $A^n \to A$ is a function as in @def:function, and $R^{\mathfrak{A}} \subseteq A^n$ is a relation of F1 (@def:relation) with $n$ places. We write structures with Fraktur letters $\mathfrak{A}$, $\mathfrak{B}$ and $\mathfrak{N}$, and their universes with the Latin letters $A$, $B$ and $N$. When the language is finite, we list the structure as a tuple, as in $\mathfrak{A} = (A, c^{\mathfrak{A}}, f^{\mathfrak{A}}, R^{\mathfrak{A}})$, and we often write the usual name of a function or relation in place of $f^{\mathfrak{A}}$ or $R^{\mathfrak{A}}$.
 
 Two rules in the definition are choices. First, the universe is not empty. Each structure has an element, so the sentence $\exists x \, (x = x)$ will be true in each structure, and @lem:fol-prenex-rules needs this. Second, there is no interpretation for $=$. The equality symbol is a logical symbol, and in each structure it means equality of elements.

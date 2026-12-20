@@ -12,6 +12,9 @@ Let $R$ be a relation on a set $A$, that is, $R \subseteq A \times A$, and write
 A relation $R$ on a set $A$ is **well-founded** if each nonempty subset $X$ of $A$ has an $R$-minimal element.
 :::
 
+::: lean def:tfr-well-founded
+:::
+
 A well-order is well-founded, since a least element is minimal. But a well-founded relation need not be an order. It need not be transitive, and two points need not be comparable.
 
 ::: example ex:tfr-wf-examples (Well-founded or not)
@@ -30,6 +33,9 @@ If $R$ is well-founded, there is no sequence $x_0, x_1, x_2, \dots$ in $A$ with 
 Let $R$ be a well-founded relation on a set $A$, and let $X \subseteq A$. Suppose that for each $x \in A$, if $\operatorname{pred}_R(x) \subseteq X$ then $x \in X$. Then $X = A$.
 :::
 
+::: lean prop:tfr-well-founded-induction
+:::
+
 The proof is the proof of part 1 of @thm:tfr-induction, with a minimal element in place of a least element. You write it out in @exr:tfr-wf-induction-proof. Each well-order is a well-founded relation, and for a well-order $\operatorname{pred}_<(a) = W_a$, so the proposition contains part 1 of @thm:tfr-induction.
 
 ## Membership is well-founded
@@ -44,6 +50,9 @@ The axiom of foundation (@def:zfc-foundation) says that each nonempty set $x$ ha
 ::: proof
 1. Let $X \subseteq A$ be nonempty. Foundation gives $m \in X$ with $m \cap X = \emptyset$, and this $m$ is $\in$-minimal in $X$.
 2. Take $x \in C$. If $x \cap C = \emptyset$, then $x$ is $\in$-minimal. If not, we need a transitive set that contains $x$ as a subset. By the recursion theorem on $\omega$ (@thm:zrel-recursion) there is a sequence with $T_0 = x$ and $T_{n+1} = \bigcup T_n$. By replacement and union, $T = \bigcup_{n \in \omega} T_n$ is a set. It is transitive: if $u \in v \in T_n$, then $u \in T_{n+1}$. Now $T \cap C$ is a set by separation, and it is nonempty, as it contains $x \cap C$. Foundation gives $m \in T \cap C$ with $m \cap (T \cap C) = \emptyset$. Each element of $m$ is in $T$, as $T$ is transitive. So $m \cap C = \emptyset$.
+:::
+
+::: lean prop:tfr-epsilon-well-founded
 :::
 
 The set $T$ in the proof is the transitive closure of $x$, the least transitive set that contains $x$ as a subset. Chapter 10 studies it, and proves induction and recursion on $\in$ over the whole universe. For this chapter, part 1 is enough.

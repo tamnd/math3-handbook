@@ -14,6 +14,9 @@ Let $\mathfrak{A}$ and $\mathfrak{B}$ be $\mathcal{L}$-structures. Then $\mathfr
 3. $R^{\mathfrak{A}} = R^{\mathfrak{B}} \cap A^n$ for each $n$-ary relation symbol $R$.
 :::
 
+::: lean def:fol-substructure
+:::
+
 So a substructure is given by its universe: a nonempty [[subset]] $A \subseteq B$ that contains each $c^{\mathfrak{B}}$ and is closed under each $f^{\mathfrak{B}}$. The relations are cut down to $A$. For a language with only relation symbols, each nonempty subset is the universe of a substructure.
 
 ::: example ex:fol-substructures (Substructures)
@@ -28,6 +31,9 @@ Let $\mathfrak{A} \subseteq \mathfrak{B}$, let $\varphi$ be a formula with no qu
 
 ::: proof
 An assignment for $\mathfrak{A}$ is also an assignment for $\mathfrak{B}$, since $A \subseteq B$. By induction on terms, $t^{\mathfrak{A}}[s] = t^{\mathfrak{B}}[s]$ for each term $t$: this holds for variables and constant symbols by clause 1, and it passes through function symbols by clause 2. For an atomic formula $R(t_1, \dots, t_n)$ the tuple of values lies in $A^n$, and by clause 3 it is in $R^{\mathfrak{A}}$ exactly when it is in $R^{\mathfrak{B}}$. Equations and $\bot$ are the same in both. The connectives follow by induction.
+:::
+
+::: lean prop:fol-substructure-qf
 :::
 
 Quantifiers are not kept. The order $(\mathbb{Q}, <)$ satisfies the density sentence
@@ -46,6 +52,9 @@ Let $\mathfrak{A}$ and $\mathfrak{B}$ be $\mathcal{L}$-structures. An **isomorph
 3. $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$ if and only if $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$, for each $n$-ary relation symbol $R$ and all $a_1, \dots, a_n \in A$.
 
 The structures are *isomorphic*, written $\mathfrak{A} \cong \mathfrak{B}$, when there is an isomorphism from $\mathfrak{A}$ to $\mathfrak{B}$.
+:::
+
+::: lean def:fol-isomorphism
 :::
 
 An isomorphism renames the elements and keeps everything that the language can see. Here bijective is meant in the sense of @def:bijective. The inverse of an isomorphism is an isomorphism, and the composition of two isomorphisms is an isomorphism, so $\cong$ is an equivalence relation on the structures of a language. The map $n \mapsto 2n$ is an isomorphism from $(\mathbb{Z}, 0, +)$ to the substructure of the even integers, so a structure can be isomorphic to a proper substructure of itself. @fig:fol-isomorphism shows an isomorphism between two graphs.
@@ -70,6 +79,9 @@ For $R(t_1, \dots, t_n)$, clause 3 and the fact about terms give the claim. For 
 For $\forall x \, \psi$: note that $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. So $\mathfrak{A} \models \forall x \, \psi[s]$ means that $\mathfrak{A} \models \psi[s(x \mid a)]$ for each $a \in A$, which by the induction hypothesis means that $\mathfrak{B} \models \psi[(h \circ s)(x \mid h(a))]$ for each $a \in A$. Since $h$ is surjective, $h(a)$ runs over all of $B$ when $a$ runs over $A$, so this means that $\mathfrak{B} \models \psi[(h \circ s)(x \mid b)]$ for each $b \in B$, which is $\mathfrak{B} \models \forall x \, \psi[h \circ s]$. The case $\exists x \, \psi$ is the same.
 :::
 
+::: lean thm:fol-isomorphism-invariance
+:::
+
 The proof uses each property of $h$ at one place. The relation clause handles relation symbols, injectivity handles $=$, and surjectivity handles the quantifiers. The tests of examples/F2/fol check the theorem on the structure $\mathfrak{A}$, moved by a bijection of $\{0, 1, 2, 3\}$, for a list of formulas and all assignments.
 
 The theorem is the main tool to show that two structures are not isomorphic: find a sentence that is true in one and false in the other. @fig:fol-zq-orders shows two examples with orders.
@@ -88,6 +100,9 @@ The quantifiers of a formula can always be moved to the front.
 
 ::: definition def:fol-prenex (Prenex form)
 A formula is in **prenex form** when it is $Q_1 x_1 \, Q_2 x_2 \cdots Q_n x_n \, \theta$, where each $Q_i$ is $\forall$ or $\exists$, the variables $x_1, \dots, x_n$ are distinct, and $\theta$ has no quantifiers. The string $Q_1 x_1 \cdots Q_n x_n$ is the *prefix*, and $\theta$ is the *matrix*.
+:::
+
+::: lean def:fol-prenex
 :::
 
 For example, the density sentence $\delta$ is not in prenex form, and $\forall x \, \forall y \, \exists z \, (x < y \to (x < z \wedge z < y))$ is a prenex formula that is logically equivalent to it. The moves that bring a formula into prenex form are the following.
@@ -119,6 +134,9 @@ First replace each part $\psi \leftrightarrow \chi$ by $(\psi \to \chi) \wedge (
 An atomic formula is in prenex form, with an empty prefix. If $\varphi = Q x \, \psi$, and $\psi$ is equivalent to the prenex formula $\psi^*$, then $\varphi$ is equivalent to $Q x \, \psi^*$ by @lem:fol-replacement. If the variable $x$ occurs in the prefix of $\psi^*$, rename that inner bound variable first by @prop:fol-renaming; then $Q x \, \psi^*$ is in prenex form. If $\varphi = \neg \psi$ and $\psi$ is equivalent to $Q_1 x_1 \cdots Q_n x_n \, \theta$, then part 1 of @lem:fol-prenex-rules, applied $n$ times, moves the $\neg$ inward past each quantifier and switches each $Q_i$.
 
 Let $\varphi = \psi \circ \chi$ with $\circ$ one of $\wedge$, $\vee$ and $\to$, and let $\psi^*$ and $\chi^*$ be prenex forms of $\psi$ and $\chi$. By @prop:fol-renaming, rename the bound variables of $\psi^*$ and $\chi^*$ to new variables, so that no bound variable of one formula occurs in the other formula, and all the bound variables are distinct. Now let $\psi^* = Q x \, \psi'$. Then $x \notin \operatorname{FV}(\chi^*)$, so parts 2 and 3 of @lem:fol-prenex-rules move $Q x$ to the front of $\psi^* \circ \chi^*$, switched when $\circ$ is $\to$. Repeat this for each quantifier of $\psi^*$, and then, with part 2 and part 4, for each quantifier of $\chi^*$. The result is in prenex form.
+:::
+
+::: lean thm:fol-prenex
 :::
 
 The proof is an algorithm. @fig:fol-prenex-steps runs it on one formula.

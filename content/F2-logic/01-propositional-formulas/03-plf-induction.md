@@ -20,6 +20,9 @@ Then $P(\varphi)$ holds for each formula $\varphi$.
 Let $Q(n)$ say that $P(\varphi)$ holds for each formula $\varphi$ of length $n$. We prove $Q(n)$ for all $n \geq 1$ by strong induction (@thm:strong-induction). Let $\varphi$ have length $n$, and assume $Q(m)$ for all $m < n$. By @lem:plf-forms, $\varphi$ is atomic, or $\neg \psi$, or $(\psi \circ \chi)$, where $\psi$ and $\chi$ are shorter than $\varphi$. In the first case assumption 1 gives $P(\varphi)$. In the other cases the hypothesis gives $P(\psi)$, and $P(\chi)$, and assumption 2 or 3 gives $P(\varphi)$.
 :::
 
+::: lean thm:plf-induction-formulas
+:::
+
 A proof that uses this theorem is a proof by **induction on formulas**. Assumption 1 is the base case, and assumptions 2 and 3 are the inductive steps, one for each way to build a formula. The proof of @lem:plf-parenthesis-count was one, written as an induction on length.
 
 ::: example ex:plf-length (The length of a formula)
@@ -47,6 +50,9 @@ Uniqueness. Let $F$ and $F'$ both satisfy @eq:plf-recursion. By induction on for
 Existence. For each $n \geq 1$ we define a function $F_n$ on the formulas of length at most $n$ that satisfies @eq:plf-recursion for those formulas, such that $F_{n}$ extends $F_{n-1}$. Let $F_1 = a$, since the formulas of length 1 are the atomic ones. Given $F_{n-1}$, let $\varphi$ have length $n \geq 2$. By @thm:plf-unique-readability, $\varphi$ is $\neg \psi$ for exactly one $\psi$, or $(\psi \circ \chi)$ for exactly one triple $\psi$, $\circ$, $\chi$, and these parts are shorter than $\varphi$. So we may set $F_n(\varphi) = g_\neg(F_{n-1}(\psi))$ in the first case and $F_n(\varphi) = g_\circ(F_{n-1}(\psi), F_{n-1}(\chi))$ in the second. On the shorter formulas let $F_n = F_{n-1}$. Now define $F(\varphi) = F_n(\varphi)$ for $n$ the length of $\varphi$. Since the $F_n$ extend each other, $F$ satisfies @eq:plf-recursion.
 :::
 
+::: lean thm:plf-recursion-formulas
+:::
+
 Unique readability was used once, in the existence proof, and it is the whole point. The parts of $\varphi$ must be unique, or "the value of the parts" has no meaning. The next example shows what goes wrong without it.
 
 ::: example ex:plf-recursion-fails (A recursion that fails)
@@ -59,6 +65,9 @@ A definition of this kind is a definition by *recursion on formulas*. Here are t
 The set $\operatorname{Sub}(\varphi)$ of the **subformulas** of $\varphi$ is defined by recursion:
 $$ \operatorname{Sub}(\alpha) = \{\alpha\}, \quad \operatorname{Sub}(\neg \psi) = \{\neg \psi\} \cup \operatorname{Sub}(\psi), \quad \operatorname{Sub}((\psi \circ \chi)) = \{(\psi \circ \chi)\} \cup \operatorname{Sub}(\psi) \cup \operatorname{Sub}(\chi) . $$
 The *depth* $d(\varphi)$ is defined by $d(\alpha) = 0$, $d(\neg \psi) = d(\psi) + 1$ and $d((\psi \circ \chi)) = \max(d(\psi), d(\chi)) + 1$. The set $\operatorname{var}(\varphi)$ of the variables of $\varphi$ is defined by $\operatorname{var}(p) = \{p\}$, $\operatorname{var}(\bot) = \varnothing$, $\operatorname{var}(\neg \psi) = \operatorname{var}(\psi)$ and $\operatorname{var}((\psi \circ \chi)) = \operatorname{var}(\psi) \cup \operatorname{var}(\chi)$.
+:::
+
+::: lean def:plf-subformula
 :::
 
 Each of these is an instance of @thm:plf-recursion-formulas. For $\operatorname{Sub}$, the set $X$ is the set of all finite sets of formulas, and $g_\circ(A, B) = \{(\psi \circ \chi)\} \cup A \cup B$. This $g_\circ$ depends on $\psi$ and $\chi$ too, and the theorem with values in pairs covers this case (@exr:plf-recursion-parts). In the tree, the subformulas of $\varphi$ are the strings of the subtrees, one for each node, and the depth is the length of the longest path from the root to a leaf. The length is the number of symbols, as before; by @ex:plf-length it is also given by a recursion.

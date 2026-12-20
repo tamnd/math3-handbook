@@ -10,6 +10,9 @@ The recursion theorem of Chapter 2 defines a function on $\omega$ from a start v
 A *class function* $F$ is given by a formula $\psi(x, y)$, possibly with parameters, such that for each $x$ there is at most one $y$ with $\psi(x, y)$. The *domain* of $F$ is the class of the $x$ for which such a $y$ exists, and $F(x)$ is this $y$. We say $F$ is a class function on a class $D$ when its domain is $D$.
 :::
 
+::: lean def:tfr-class-function
+:::
+
 Chapter 1 used class functions in the axiom of replacement (@def:zfc-replacement): for a set $A$ in the domain of $F$, the image $F[A] = \{F(x) : x \in A\}$ is a set. The same axiom gives the restriction $F \restriction A = \{(x, F(x)) : x \in A\}$, which is a set and a function in the sense of @def:zrel-function. A class function such as $x \mapsto \{x\}$ on all sets is not a set, as its domain is not a set.
 
 For a class function $F$ on the ordinals and an ordinal $\alpha$, the set $F \restriction \alpha$ is the function that lists the values of $F$ below $\alpha$. The recursion theorem says that we may give $F(\alpha)$ as a rule applied to this list.
@@ -35,6 +38,9 @@ is a set, and a function with domain $\alpha$. Let $\gamma < \beta < \alpha$. Th
 *Claim 3: the definition of $F$.* Let $\psi(\alpha, y)$ say: $\alpha$ is an ordinal, and there is an $\alpha$-approximation $g$ with $y = G(g)$. By Claims 1 and 2 this defines a class function $F$ on the ordinals, with $F(\alpha) = G(g_\alpha)$. For $\beta < \alpha$ the function $g_\alpha \restriction \beta$ is $g_\beta$, so $g_\alpha(\beta) = G(g_\beta) = F(\beta)$. Hence $F \restriction \alpha = g_\alpha$, and $F(\alpha) = G(F \restriction \alpha)$.
 :::
 
+::: lean thm:tfr-recursion
+:::
+
 @fig:tfr-approximations shows the approximations. Each one is a function on an ordinal, and a longer one continues each shorter one. So their union is a function on all the ordinals, and this union is $F$. But the union of a class of sets is in general a class and not a set, and the proof does not form it as a set. It gives $F$ by the formula $\psi$.
 
 ::: figure fig:tfr-approximations {fig=f3-tfr-approximations width=0.9}
@@ -55,6 +61,9 @@ Let $F$ and $F'$ be class functions on the ordinals with $F(\alpha) = G(F \restr
 By part 2 of @thm:tfr-induction. If $F(\beta) = F'(\beta)$ for each $\beta < \alpha$, then $F \restriction \alpha = F' \restriction \alpha$, so $F(\alpha) = G(F \restriction \alpha) = G(F' \restriction \alpha) = F'(\alpha)$.
 :::
 
+::: lean prop:tfr-recursion-unique
+:::
+
 ## Recursion on a well-founded relation
 
 The same proof works on a well-founded relation $R$ on a set $A$. A value $F(x)$ may then depend on $x$ and on the values at the predecessors of $x$. The restriction $F \restriction \operatorname{pred}_R(x)$ takes the place of $F \restriction \alpha$, and @prop:tfr-well-founded-induction takes the place of @thm:tfr-induction.
@@ -62,6 +71,9 @@ The same proof works on a well-founded relation $R$ on a set $A$. A value $F(x)$
 ::: theorem thm:tfr-recursion-wf (Recursion on a well-founded relation)
 Let $R$ be a well-founded relation on a set $A$, and let $G$ be a class function of two variables on all pairs of sets. There is exactly one function $F$ with domain $A$ such that
 $$ F(x) = G(x, F \restriction \operatorname{pred}_R(x)) \quad \text{for each } x \in A . $$
+:::
+
+::: lean thm:tfr-recursion-wf
 :::
 
 The rank of @sec:tfr-well-founded is an example: $G(x, g)$ is the largest value of $g$ plus one, or $0$ when $g$ is empty. Here $F$ is a set, since its domain is the set $A$. In @exr:tfr-recursion-proof you write the proof, with approximations defined on the subsets of $A$ that are closed downward under $R$.

@@ -1,7 +1,7 @@
 ---
 title: Quan hệ bị chặn dưới tốt
 source: content/F3-set-theory/04-transfinite-recursion/02-tfr-well-founded.md
-source_hash: "879e1471"
+source_hash: "f8e738cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $R$ là một quan hệ trên một tập $A$, tức là $R \subseteq A \tim
 
 ::: definition def:tfr-well-founded (Quan hệ bị chặn dưới tốt)
 Một quan hệ $R$ trên một tập $A$ là một **quan hệ bị chặn dưới tốt** nếu mỗi tập con khác rỗng $X$ của $A$ có một phần tử $R$-tối tiểu.
+:::
+
+::: lean def:tfr-well-founded
 :::
 
 Một thứ tự tốt là bị chặn dưới tốt, vì một phần tử nhỏ nhất là tối tiểu. Nhưng một quan hệ bị chặn dưới tốt chưa chắc là một thứ tự. Nó có thể không bắc cầu, và hai điểm có thể không so sánh được.
@@ -34,6 +37,9 @@ Nếu $R$ bị chặn dưới tốt, thì không có dãy $x_0, x_1, x_2, \dots$
 Cho $R$ là một quan hệ bị chặn dưới tốt trên một tập $A$, và $X \subseteq A$. Giả sử với mỗi $x \in A$, nếu $\operatorname{pred}_R(x) \subseteq X$ thì $x \in X$. Khi đó $X = A$.
 :::
 
+::: lean prop:tfr-well-founded-induction
+:::
+
 Chứng minh là chứng minh phần 1 của @thm:tfr-induction, với một phần tử tối tiểu thay cho một phần tử nhỏ nhất. Bạn viết nó ra trong @exr:tfr-wf-induction-proof. Mỗi thứ tự tốt là một quan hệ bị chặn dưới tốt, và với một thứ tự tốt thì $\operatorname{pred}_<(a) = W_a$, nên mệnh đề này chứa phần 1 của @thm:tfr-induction.
 
 ## Quan hệ thuộc là bị chặn dưới tốt
@@ -48,6 +54,9 @@ Tiên đề chính quy (@def:zfc-foundation) nói rằng mỗi tập khác rỗn
 ::: proof
 1. Cho $X \subseteq A$ khác rỗng. Tiên đề chính quy cho $m \in X$ với $m \cap X = \emptyset$, và $m$ này là $\in$-tối tiểu trong $X$.
 2. Lấy $x \in C$. Nếu $x \cap C = \emptyset$, thì $x$ là $\in$-tối tiểu. Nếu không, ta cần một tập bắc cầu chứa $x$ như một tập con. Theo định lý đệ quy trên $\omega$ (@thm:zrel-recursion) có một dãy với $T_0 = x$ và $T_{n+1} = \bigcup T_n$. Theo tiên đề thay thế và tiên đề hợp, $T = \bigcup_{n \in \omega} T_n$ là một tập. Nó bắc cầu: nếu $u \in v \in T_n$, thì $u \in T_{n+1}$. Bây giờ $T \cap C$ là một tập theo tiên đề tách, và nó khác rỗng, vì nó chứa $x \cap C$. Tiên đề chính quy cho $m \in T \cap C$ với $m \cap (T \cap C) = \emptyset$. Mỗi phần tử của $m$ thuộc $T$, vì $T$ bắc cầu. Vậy $m \cap C = \emptyset$.
+:::
+
+::: lean prop:tfr-epsilon-well-founded
 :::
 
 Tập $T$ trong chứng minh là bao đóng bắc cầu của $x$, tập bắc cầu nhỏ nhất chứa $x$ như một tập con. Chương 10 nghiên cứu nó, và chứng minh quy nạp và đệ quy trên $\in$ trên toàn bộ vũ trụ. Với chương này, phần 1 là đủ.

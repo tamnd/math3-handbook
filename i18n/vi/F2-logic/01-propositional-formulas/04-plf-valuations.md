@@ -1,7 +1,7 @@
 ---
 title: Phép gán chân trị
 source: content/F2-logic/01-propositional-formulas/04-plf-valuations.md
-source_hash: "33b27aab"
+source_hash: "665848c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho tới giờ, một công thức là một xâu không có ý nghĩa. Ý ngh�
 Một **phép gán chân trị** là một hàm $v$ từ một tập các biến mệnh đề vào $\{0, 1\}$. Khi miền xác định của $v$ chứa $\operatorname{var}(\varphi)$, ta nói rằng $v$ là một phép gán cho $\varphi$.
 :::
 
+::: lean def:plf-truth-assignment
+:::
+
 Các quy tắc của các phép nối là các bảng chân trị của F1, Chương 1, được viết thành các hàm trên $\{0, 1\}$:
 $$ \neg a = 1 - a, \quad a \wedge b = \min(a, b), \quad a \vee b = \max(a, b), \quad (a \to b) = \max(1 - a, b), \quad (a \leftrightarrow b) = \begin{cases} 1 & a = b \\ 0 & a \neq b. \end{cases} $$ {#eq:plf-truth-functions}
 Chẳng hạn, $a \to b$ bằng 0 chỉ khi $a = 1$ và $b = 0$, như trong F1.
@@ -24,6 +27,9 @@ Cho $v$ là một phép gán chân trị trên tập mọi biến. Có đúng m�
 
 ::: proof
 Đây là @thm:plf-recursion-formulas với $X = \{0, 1\}$, $a(p) = v(p)$, $a(\bot) = 0$, $g_\neg(x) = 1 - x$, và $g_\circ$ là hàm của $\circ$ trong @eq:plf-truth-functions.
+:::
+
+::: lean thm:plf-valuation-extension
 :::
 
 Số $\overline{v}(\varphi)$ là *giá trị* của $\varphi$ dưới $v$. Khi $\overline{v}(\varphi) = 1$, ta nói rằng $v$ thỏa $\varphi$. Giá trị chảy ngược lên cây từ các lá, như @fig:plf-valuation-flow cho thấy.
@@ -42,6 +48,9 @@ Cho $v$ và $w$ là các phép gán chân trị trùng nhau trên $\operatorname
 
 ::: proof
 Bằng quy nạp theo $\varphi$, ta chứng minh khẳng định cho mọi $v$ và $w$ cùng lúc. Nếu $\varphi$ là một biến $p$ thì $p \in \operatorname{var}(\varphi)$, nên $\overline{v}(p) = v(p) = w(p) = \overline{w}(p)$. Nếu $\varphi = \bot$, cả hai giá trị đều bằng 0. Nếu $\varphi = \neg \psi$ thì $\operatorname{var}(\psi) = \operatorname{var}(\varphi)$, nên $v$ và $w$ trùng nhau trên $\operatorname{var}(\psi)$, và theo giả thiết quy nạp $\overline{v}(\psi) = \overline{w}(\psi)$; vậy $\overline{v}(\varphi) = 1 - \overline{v}(\psi) = \overline{w}(\varphi)$. Nếu $\varphi = (\psi \circ \chi)$ thì $v$ và $w$ trùng nhau trên $\operatorname{var}(\psi)$ và trên $\operatorname{var}(\chi)$, vì cả hai đều là tập con của $\operatorname{var}(\varphi)$. Giả thiết quy nạp cho các giá trị bằng nhau với $\psi$ và với $\chi$, và do đó với $\varphi$.
+:::
+
+::: lean prop:plf-coincidence
 :::
 
 Vậy ta có thể nói về giá trị của $\varphi$ dưới một phép gán mà miền xác định là một tập bất kỳ chứa $\operatorname{var}(\varphi)$. Hãy mở rộng nó theo một cách bất kỳ cho mọi biến; theo @prop:plf-coincidence, giá trị không phụ thuộc vào cách chọn.

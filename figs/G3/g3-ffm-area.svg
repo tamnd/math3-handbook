@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.81pt" height="161.81pt" viewBox="0 0 362.81 161.81">
 <!-- figure g3-ffm-area from figs/G3/g3-ffm-area.py, function area; fig:ffm-area -->
-<metadata id="m3-figure">{"name": "g3-ffm-area", "source": "figs/G3/g3-ffm-area.py", "function": "area", "labels": ["fig:ffm-area"], "sha256": "a98cfe4a2a230c745d8bd9cacee8043000bd2bd133498965e411c665a9d58d66", "alt": "Two panels. Left: a rectangle Q in the (u, v) plane with a grid and one small shaded cell. Right: a torus with a shaded curved region, the image of the rectangle, and on it a small curved cell with two arrows from one corner along the coordinate directions spanning a parallelogram."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ffm-area", "source": "figs/G3/g3-ffm-area.py", "function": "area", "labels": ["fig:ffm-area"], "sha256": "54fe674e17d2f476e3c2aac8aa4397806a315a72fc21b282c39865f53e10b10c", "alt": "Two panels. Left: a rectangle Q in the (u, v) plane with a grid and one small shaded cell. Right: a torus with a shaded curved region, the image of the rectangle, and on it a small curved cell with two arrows from one corner along the coordinate directions spanning a parallelogram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1791,14 +1791,14 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 251.64 -117.92 L 251.89 -111.86 " transform="matrix(0.999, 0, 0, -0.999, -1.947, 2.02)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.041, -0.998, -0.998, -0.041, 249.567, 115.606)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="278.153" y="129.877"/>
-<use xlink:href="#glyph-2-1" x="283.216" y="129.877"/>
+<use xlink:href="#glyph-2-0" x="278.153" y="116.409"/>
+<use xlink:href="#glyph-2-1" x="283.216" y="116.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="288.459" y="129.877"/>
+<use xlink:href="#glyph-3-0" x="288.459" y="116.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="292.925" y="131.549"/>
+<use xlink:href="#glyph-4-0" x="292.925" y="118.081"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="228.499" y="105.921"/>

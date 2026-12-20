@@ -1,7 +1,7 @@
 ---
 title: Quy nạp và đệ quy trên omega
 source: content/F3-set-theory/02-relations-naturals/05-zrel-recursion.md
-source_hash: "84bd126b"
+source_hash: "bff2fd31"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $A \subseteq \omega$. Nếu $0 \in A$, và $S(n) \in A$ với mỗi $n \in A
 
 ::: proof
 Các giả thiết nói rằng $A$ là tập quy nạp. Mỗi tập quy nạp đều chứa $\omega$, nên $\omega \subseteq A$. Cùng với $A \subseteq \omega$, ta được $A = \omega$.
+:::
+
+::: lean thm:zrel-omega-induction
 :::
 
 Trong thực hành, ta chứng minh một tính chất $\varphi(n)$ với mọi $n \in \omega$. Tiên đề tách cho tập $A = \{n \in \omega : \varphi(n)\}$, và định lý áp dụng cho $A$. Vậy phép quy nạp của F1 đúng với mọi tính chất mà một công thức của lý thuyết tập hợp phát biểu được. Ta đã dùng dạng này hai lần trong chứng minh của @prop:zrel-nat-transitive.
@@ -38,6 +41,9 @@ Tập $s$ được tiên đề tách cắt ra từ $\omega \times \omega$, vì $
 3. Tiên đề quy nạp chính là @thm:zrel-omega-induction.
 :::
 
+::: lean thm:zrel-omega-peano
+:::
+
 Chứng minh tính đơn ánh đã dùng tiên đề chính quy, qua @thm:zfc-no-self-member. Không có tiên đề chính quy, ta vẫn chứng minh được $n \notin n$ với mỗi $n \in \omega$, bằng quy nạp (@exr:zrel-no-self-member-nat). Vậy ZF không có tiên đề chính quy cũng chứng minh được định lý này.
 
 ## Đệ quy
@@ -51,6 +57,9 @@ $$ f(0) = a \quad \text{và} \quad f(S(n)) = g(f(n)) \text{ với mỗi } n \in 
 
 ::: proof
 Theo @thm:zrel-omega-peano, $(\omega, 0, s)$ là một hệ Peano, nên @thm:recursion-theorem của F1 cho đúng một hàm $f$ như vậy. Chứng minh của định lý đó là một chứng minh trong ZF. Các tập đóng của chứng minh đó là tập con của $\omega \times X$, nên chúng là phần tử của tập $\mathcal{P}(\omega \times X)$. Tập các tập đóng được tiên đề tách cắt ra từ $\mathcal{P}(\omega \times X)$, và giao của chúng là một tập theo @prop:zfc-intersection-set. Mỗi bước khác là một bước logic hoặc một lần dùng các tiên đề Peano.
+:::
+
+::: lean thm:zrel-recursion
 :::
 
 Chứng minh của F1 dựng $f$ từ trên xuống, như tập các cặp nhỏ nhất tuân theo hai quy tắc. Một chứng minh thứ hai dựng $f$ từ dưới lên, như hợp của các mảnh hữu hạn của nó. Ta gọi một hàm $h$ là một *xấp xỉ* nếu tập xác định của nó là $S(k)$ với một $k \in \omega$ nào đó, nếu $h(0) = a$, và nếu $h(S(i)) = g(h(i))$ với mỗi $i \in k$. Vậy một xấp xỉ là một mảnh của $f$ trên $\{0, 1, \dots, k\}$. @fig:zrel-recursion-approx cho thấy các xấp xỉ với $a = 1$ và $g(x) = 2x$.

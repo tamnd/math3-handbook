@@ -10,6 +10,9 @@ Each natural number has a next one. Each ordinal has one too, so the line of ord
 The *successor* of an ordinal $\alpha$ is $\alpha + 1 = \alpha \cup \{\alpha\}$. An ordinal $\beta$ is a **successor ordinal** if $\beta = \alpha + 1$ for some ordinal $\alpha$.
 :::
 
+::: lean def:wo-successor
+:::
+
 ::: proposition prop:wo-successor-least (The successor is the next ordinal)
 For each ordinal $\alpha$, the set $\alpha + 1$ is an ordinal, $\alpha < \alpha + 1$, and there is no ordinal $\beta$ with $\alpha < \beta < \alpha + 1$.
 :::
@@ -18,12 +21,18 @@ For each ordinal $\alpha$, the set $\alpha + 1$ is an ordinal, $\alpha < \alpha 
 The set $\alpha \cup \{\alpha\}$ is a set of ordinals. It is transitive: an element of $\alpha$ has its elements in $\alpha$, and the elements of $\alpha$ are in $\alpha \cup \{\alpha\}$. So it is an ordinal by @prop:wo-sup. It contains $\alpha$, so $\alpha < \alpha + 1$. If $\beta \in \alpha + 1$, then $\beta \in \alpha$ or $\beta = \alpha$, that is, $\beta \le \alpha$. So no $\beta$ lies strictly between them.
 :::
 
+::: lean prop:wo-successor-least
+:::
+
 For a natural number $n$ the successor $n \cup \{n\}$ is $n + 1$, as in Chapter 2. The successor of $\omega$ is $\omega + 1$, the ordinal of @ex:wo-order-types. The map $\alpha \mapsto \alpha + 1$ is injective: $\alpha$ is the greatest element of $\alpha + 1$, so it can be read back from $\alpha + 1$.
 
 ## Limits
 
 ::: definition def:wo-limit (Limit ordinal)
 A **limit ordinal** is an ordinal that is neither $0$ nor a successor ordinal.
+:::
+
+::: lean def:wo-limit
 :::
 
 ::: proposition prop:wo-three-kinds (Zero, successor or limit)
@@ -38,6 +47,9 @@ The three kinds do not overlap: $0$ is not a successor, as $\alpha + 1$ contains
 
 1. The greatest element of $\beta + 1$ is $\beta$. Conversely, let $\beta$ be the greatest element of $\alpha$. Then each element of $\alpha$ is $\le \beta$, so $\alpha \subseteq \beta + 1$. Also $\beta + 1 \subseteq \alpha$, as $\beta \in \alpha$ and $\beta \subseteq \alpha$. So $\alpha = \beta + 1$.
 2. Let $\alpha \ne 0$. The union $\sup \alpha = \bigcup \alpha$ is the least upper bound of the elements of $\alpha$, by @prop:wo-sup. If $\alpha$ has a greatest element $\beta$, then $\sup \alpha = \beta \ne \alpha$. If not, each $\beta < \alpha$ has some $\gamma$ with $\beta < \gamma < \alpha$, so $\beta + 1 \le \gamma < \alpha$; the elements of $\alpha$ have no upper bound below $\alpha$, and $\sup \alpha = \alpha$.
+:::
+
+::: lean prop:wo-three-kinds
 :::
 
 ::: example ex:wo-limits (Limit ordinals)
@@ -64,6 +76,9 @@ There is no set whose elements are exactly the ordinals. More strongly, no set c
 Suppose $\Omega$ is a set that contains all the ordinals. By separation the set $\mathrm{On} = \{x \in \Omega : x \text{ is an ordinal}\}$ exists, and it is the set of all ordinals. It is transitive, as each element of an ordinal is an ordinal (@prop:wo-ordinal-elements). By @prop:wo-sup it is an ordinal itself. So $\mathrm{On} \in \mathrm{On}$, and no ordinal is an element of itself.
 :::
 
+::: lean thm:wo-burali-forti
+:::
+
 The argument that leads to this contradiction is the **Burali-Forti paradox**: the ordinals are well-ordered, so they have an order type, which is an ordinal. This ordinal is the greatest one, yet it has a successor. In naive set theory, where each property defines a set, the argument is a contradiction. In ZFC it is a theorem: the property "$x$ is an ordinal" does not define a set. It defines a class (@def:zfc-class), the class of all ordinals. We write it $\mathbf{Ord}$, and @fig:wo-burali-forti draws it.
 
 ::: figure fig:wo-burali-forti {fig=f3-wo-burali-forti width=0.95}
@@ -78,6 +93,9 @@ A class of ordinals is a set exactly when it has an upper bound among the ordina
 
 ::: proof
 If a class $C$ of ordinals is a set, then $\sup C$ is an upper bound by @prop:wo-sup. If $C$ has an upper bound $\beta$, then each element of $C$ is in $\beta + 1$, and $C = \{x \in \beta + 1 : x \in C\}$ is a set by separation.
+:::
+
+::: lean prop:wo-bounded
 :::
 
 In @sec:wo-countable we use the proposition to show that the countable ordinals form a set. Chapter 6 builds from them the first ordinal that is not countable.

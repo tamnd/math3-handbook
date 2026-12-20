@@ -14,6 +14,9 @@ Let $T$ be a set of sentences such that for each $n$ there is a finite model of 
 Let $T' = T \cup \{\lambda_n : n \geq 1\}$, with the sentences $\lambda_n$ of @prop:fol-at-least-n. A finite subset $T_0$ of $T'$ contains $\lambda_n$ only for $n$ up to some bound $m$. By the hypothesis, $T$ has a finite model with at least $m$ elements, and by @prop:fol-at-least-n it satisfies $\lambda_n$ for each $n \leq m$. So it is a model of $T_0$. By @thm:lsk-compactness, $T'$ has a model $\mathfrak{A}$. It is a model of $T$, and it satisfies each $\lambda_n$, so its universe is infinite by part 3 of @prop:fol-at-least-n. @fig:lsk-finite-models shows the case of @ex:lsk-infinite.
 :::
 
+::: lean prop:lsk-large-finite-models
+:::
+
 ::: figure fig:lsk-finite-models {fig=f2-lsk-finite-models width=0.95}
 The models of the theory of @ex:lsk-infinite. Its finite models have $2$, $4$, $6$, $\dots$ elements, in pairs. A finite subset of $T \cup \{\lambda_n : n \geq 1\}$ names finitely many $\lambda_n$, and one of the finite models satisfies them. On the right is the infinite model that @prop:lsk-large-finite-models gives, with infinitely many pairs.
 :::
@@ -26,6 +29,9 @@ Let $\mathcal{L}$ be a language. There is no set $T$ of sentences of $\mathcal{L
 
 ::: proof
 Suppose that the models of $T$ are the finite structures. For each $n$, a structure with $n$ elements and any interpretation of the symbols of $\mathcal{L}$ is a model of $T$. By @prop:lsk-large-finite-models, $T$ has an infinite model, which contradicts the hypothesis. Next suppose that the models of a sentence $\sigma$ are the infinite structures. Then the models of $\{\neg \sigma\}$ are the finite structures, which the first part excludes.
+:::
+
+::: lean prop:lsk-finite-not-axiomatizable
 :::
 
 So the set $\{\lambda_n : n \geq 1\}$ says "infinite", but no finite part of it does. A theory with no finite model may still say something about each finite size. This is the content of @prop:lsk-large-finite-models: the finite models of a theory either stop at some size, or the theory has an infinite model too.
@@ -44,6 +50,9 @@ Let $\sigma$ be a sentence of $\mathcal{L}_{\mathrm{ring}}$ that is true in each
 
 ::: proof
 The fields of characteristic $0$ are the models of $F \cup \{\neg \chi_n : n \geq 1\}$. So $F \cup \{\neg \chi_n : n \geq 1\} \models \sigma$. By @cor:lsk-compactness-consequence there is a finite subset with the same consequence, and it is contained in $F \cup \{\neg \chi_n : n \leq N\}$ for some $N$. Let $K$ be a field of characteristic $p > N$. Then $K$ satisfies $\neg \chi_n$ for each $n \leq N$, since the least $n$ with $\chi_n$ in $K$ is $p$. So $K$ is a model of $F \cup \{\neg \chi_n : n \leq N\}$, and $K \models \sigma$.
+:::
+
+::: lean prop:lsk-char-p
 :::
 
 The converse fails. The sentence

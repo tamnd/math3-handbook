@@ -1,7 +1,7 @@
 ---
 title: Lập luận cổ điển
 source: content/F2-logic/03-propositional-deduction/05-pnd-classical.md
-source_hash: "a44b94e9"
+source_hash: "1c4ec5e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với mỗi công thức $\varphi$, $\vdash \varphi \vee \neg \varphi$.
 Giả sử $[\neg (\varphi \vee \neg \varphi)]^1$. Từ $[\varphi]^2$ được $\varphi \vee \neg \varphi$ bằng ${\vee}\mathrm{I}$, và cùng với giả thiết 1 được $\bot$ bằng ${\to}\mathrm{E}$. Vậy được $\neg \varphi$ bằng ${\to}\mathrm{I}^2$, và $\varphi \vee \neg \varphi$ bằng ${\vee}\mathrm{I}$. Cùng với giả thiết 1 một lần nữa ta được $\bot$, và $\mathrm{RAA}^1$ cho $\varphi \vee \neg \varphi$. Cây bên trái của @fig:pnd-raa là phép suy dẫn này với $\varphi = p$.
 :::
 
+::: lean prop:pnd-excluded-middle
+:::
+
 ::: figure fig:pnd-raa {fig=f2-pnd-raa width=0.95}
 Hai cây có cùng phần trên, phần này suy dẫn $\bot$ từ giả thiết $\neg (p \vee \neg p)$. Bên trái: RAA kết thúc cây bằng $p \vee \neg p$. Bên phải: ${\to}\mathrm{I}$ kết thúc cây bằng $\neg \neg (p \vee \neg p)$. Cây bên phải không dùng RAA.
 :::
@@ -34,6 +37,9 @@ Với mỗi công thức $\varphi$, $\vdash \neg \neg \varphi \to \varphi$.
 $$ \dfrac{\dfrac{\dfrac{[\neg \neg \varphi]^1 \quad [\neg \varphi]^2}{\bot}\ {\to}\mathrm{E}}{\varphi}\ \mathrm{RAA}^2}{\neg \neg \varphi \to \varphi}\ {\to}\mathrm{I}^1 $$
 :::
 
+::: lean prop:pnd-double-negation
+:::
+
 ::: proposition prop:pnd-peirce (Luật Peirce)
 Với mọi công thức $\varphi$ và $\psi$, $\vdash ((\varphi \to \psi) \to \varphi) \to \varphi$.
 :::
@@ -43,12 +49,18 @@ Giả sử $[(\varphi \to \psi) \to \varphi]^1$ và $[\neg \varphi]^2$. Từ $[\
 $$ \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad \dfrac{[(\varphi \to \psi) \to \varphi]^1 \quad \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad [\varphi]^3}{\bot}\ {\to}\mathrm{E}}{\psi}\ {\bot}\mathrm{E}}{\varphi \to \psi}\ {\to}\mathrm{I}^3}{\varphi}\ {\to}\mathrm{E}}{\bot}\ {\to}\mathrm{E}}{\varphi}\ \mathrm{RAA}^2}{((\varphi \to \psi) \to \varphi) \to \varphi}\ {\to}\mathrm{I}^1 $$
 :::
 
+::: lean prop:pnd-peirce
+:::
+
 Luật Peirce chỉ có phép nối $\to$, vậy mà phép suy dẫn vẫn cần $\bot$ và RAA. Chương 4 cho thấy mọi phép suy dẫn của nó đều dùng RAA.
 
 ## Logic trực giác
 
 ::: definition def:pnd-intuitionistic (Phép suy dẫn trực giác)
 Một phép suy dẫn không dùng quy tắc RAA là trực giác. Ta viết $\Gamma \vdash_{\mathrm{i}} \varphi$ nếu có một phép suy dẫn trực giác của $\varphi$ mà các giả thiết mở có công thức nằm trong $\Gamma$. Hệ gồm chín quy tắc khác RAA là **logic trực giác**, và hệ có RAA là logic cổ điển.
+:::
+
+::: lean def:pnd-intuitionistic
 :::
 
 Mỗi phép suy dẫn trực giác là một phép suy dẫn, nên $\Gamma \vdash_{\mathrm{i}} \varphi$ kéo theo $\Gamma \vdash \varphi$. Các phép suy dẫn của @sec:pnd-and-implies và @sec:pnd-or-negation là trực giác, và cây bên phải của @fig:pnd-raa cũng vậy: $\vdash_{\mathrm{i}} \neg \neg (p \vee \neg p)$. Chiều ngược lại không đúng: $\nvdash_{\mathrm{i}} p \vee \neg p$, và $\nvdash_{\mathrm{i}} \neg \neg p \to p$. Đây là các sự kiện về mọi phép suy dẫn trực giác, và Chương 4 chứng minh chúng bằng một bảng với ba giá trị chân lý thay cho hai.

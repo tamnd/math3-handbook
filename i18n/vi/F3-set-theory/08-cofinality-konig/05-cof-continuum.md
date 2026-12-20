@@ -1,7 +1,7 @@
 ---
 title: Giả thuyết continuum
 source: content/F3-set-theory/08-cofinality-konig/05-cof-continuum.md
-source_hash: "18fe1c29"
+source_hash: "1094d160"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ F1 đã phát biểu giả thuyết continuum bằng lời (@rem:card-continuum-
 **Giả thuyết continuum**, $\mathsf{CH}$, là mệnh đề $2^{\aleph_0} = \aleph_1$.
 :::
 
+::: lean def:cof-ch
+:::
+
 ::: definition def:cof-gch (Giả thuyết continuum suy rộng)
 **Giả thuyết continuum suy rộng**, $\mathsf{GCH}$, là mệnh đề $2^\kappa = \kappa^+$ với mỗi bản số vô hạn $\kappa$. Một cách tương đương, $2^{\aleph_\alpha} = \aleph_{\alpha + 1}$ với mỗi số thứ tự $\alpha$.
+:::
+
+::: lean def:cof-gch
 :::
 
 Theo @prop:crd-continuum, $2^{\aleph_0}$ là bản số của $\mathbb{R}$. Một tập số thực có lực lượng nhiều nhất là $2^{\aleph_0}$. Vậy dưới $\mathsf{CH}$, mỗi tập số thực hoặc đếm được hoặc có lực lượng $\aleph_1 = |\mathbb{R}|$.

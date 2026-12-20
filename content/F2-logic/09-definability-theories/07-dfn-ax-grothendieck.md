@@ -8,6 +8,9 @@ This section uses the completeness of $\mathrm{ACF}_p$ and compactness to prove 
 Each injective polynomial map $f \colon \mathbb{C}^n \to \mathbb{C}^n$ is surjective.
 :::
 
+::: lean prop:dfn-ax-grothendieck
+:::
+
 The proof goes through the finite fields, as @fig:dfn-ax-grothendieck shows. For a finite set the claim is the pigeonhole principle. The algebraic closure of $\mathbb{F}_p$ is a union of finite fields, so the claim holds there. Completeness carries it to all models of $\mathrm{ACF}_p$, and compactness carries it from large $p$ to characteristic $0$.
 
 ::: figure fig:dfn-ax-grothendieck {fig=f2-dfn-ax-grothendieck width=0.95}
@@ -63,6 +66,9 @@ From (2) to (3). The set $F \cup \{\alpha_n : n \geq 1\} \cup \{\neg \chi_n : n 
 From (3) to (4) there is nothing to prove.
 
 From (4) to (2). If $\mathrm{ACF}_0 \not\models \sigma$, then $\mathrm{ACF}_0 \models \neg \sigma$ by completeness. By the step from (2) to (3) for $\neg \sigma$, there is $N$ with $\mathrm{ACF}_p \models \neg \sigma$ for $p > N$. Each $\mathrm{ACF}_p$ has a model, so $\mathrm{ACF}_p \not\models \sigma$ for $p > N$. This contradicts (4).
+:::
+
+::: lean lem:dfn-lefschetz
 :::
 
 ::: proof (Proof of @prop:dfn-ax-grothendieck)

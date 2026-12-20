@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Zorn
 source: content/F3-set-theory/07-axiom-of-choice/03-cho-zorn.md
-source_hash: "f643b417"
+source_hash: "b4ac22c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phần lớn các chứng minh trong đại số có dùng tiên đề chọn kh
 
 ::: definition def:cho-chain (Xích)
 Cho $(P, \le)$ là một tập sắp thứ tự bộ phận. Một **xích** trong $P$ là một tập con $C \subseteq P$ sao cho $x \le y$ hoặc $y \le x$ với mọi $x, y \in C$.
+:::
+
+::: lean def:cho-chain
 :::
 
 Tập rỗng là một xích, và mỗi tập có một phần tử cũng vậy. Trong một thứ tự toàn phần, mỗi tập con là một xích. @fig:cho-chain cho thấy một xích trong các tập con của $\{1, 2, 3\}$, và hai cận trên của nó.
@@ -28,6 +31,9 @@ Ta gọi mệnh đề này là **bổ đề Zorn**. A2, Chương 1 đã dùng n�
 Giả sử $P$ không có phần tử tối đại. Cho $C$ là một xích, và cho $u$ là một cận trên của $C$. Vì $u$ không tối đại, có $v$ với $u < v$, và $v$ là một cận trên chặt của $C$: $c < v$ với mỗi $c \in C$. Vậy tập $U(C)$ các cận trên chặt của $C$ khác rỗng với mỗi xích $C$.
 
 Cho $g$ là một hàm chọn cho các tập con khác rỗng của $P$. Bằng đệ quy siêu hạn, đặt $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$, chừng nào $\{x_\beta : \beta < \alpha\}$ còn là một xích. Bằng quy nạp theo $\alpha$, nó luôn là một xích: mỗi $x_\alpha$ là một cận trên chặt của các phần tử đứng trước, nên $x_\beta < x_\gamma$ với $\beta < \gamma$. Vậy phép đệ quy không bao giờ dừng, và $\alpha \mapsto x_\alpha$ là đơn ánh. Thu hẹp của nó lên số Hartogs $h(P)$ là một đơn ánh từ $h(P)$ vào $P$, điều này mâu thuẫn với @thm:crd-hartogs.
+:::
+
+::: lean thm:cho-zorn
 :::
 
 @fig:cho-zorn-proof cho thấy quá trình leo lên của chứng minh. Đó là chứng minh của @thm:cho-well-ordering trong một bộ áo khác: một hàm chọn thực hiện mọi lần chọn, phép đệ quy đi theo chúng, và định lý Hartogs làm cho việc leo lên phải dừng.

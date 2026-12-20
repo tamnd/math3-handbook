@@ -10,6 +10,9 @@ A structure gives meaning to the symbols of a language, but not to the variables
 Let $\mathfrak{A}$ be a structure with universe $A$. A **variable assignment** for $\mathfrak{A}$ is a function $s$ from the set of variables to $A$. For a variable $x$ and an element $a \in A$, the assignment $s(x \mid a)$ is the assignment that agrees with $s$ at each variable other than $x$ and takes the value $a$ at $x$.
 :::
 
+::: lean def:fol-assignment
+:::
+
 So $s(x \mid a)(x) = a$, and $s(x \mid a)(y) = s(y)$ for $y \neq x$. The assignment $s(x \mid a)(y \mid b)$ first changes $x$ and then $y$. When $x \neq y$, the order of the two changes does not matter, and $s(x \mid a)(y \mid b) = s(y \mid b)(x \mid a)$. When $x = y$, the second change wins: $s(x \mid a)(x \mid b) = s(x \mid b)$.
 
 ::: proposition prop:fol-term-value (The value of a term)
@@ -22,6 +25,9 @@ Let $\mathfrak{A}$ be a structure and $s$ an assignment for $\mathfrak{A}$. Ther
 
 ::: proof
 The three clauses define the value by recursion on terms. By @thm:fol-unique-readability each term has exactly one of the three forms, and its parts are determined, so the recursion gives exactly one function, as in the proof of @thm:plf-recursion-formulas.
+:::
+
+::: lean prop:fol-term-value
 :::
 
 The element $t^{\mathfrak{A}}[s]$ is the *value* of $t$ in $\mathfrak{A}$ under $s$. For the term $(x + S(0)) \cdot y$ of @ex:fol-term in $\mathfrak{N}$, with $s(x) = 2$ and $s(y) = 3$, the clauses give $0^{\mathfrak{N}}[s] = 0$, then $S(0)^{\mathfrak{N}}[s] = 1$, then $(x + S(0))^{\mathfrak{N}}[s] = 3$, and the value is $3 \cdot 3 = 9$. The computation follows the formation tree of @fig:fol-term-tree from the leaves to the root. In the structure $\mathfrak{A}$ of @fig:fol-structure-tables the closed term $f(f(c))$ has the value $f^{\mathfrak{A}}(f^{\mathfrak{A}}(0)) = f^{\mathfrak{A}}(1) = 2$ under each assignment.
@@ -38,6 +44,9 @@ Let $\mathfrak{A}$ be an $\mathcal{L}$-structure. The **satisfaction relation** 
 5. $\mathfrak{A} \models (\psi \wedge \chi)[s]$ when $\mathfrak{A} \models \psi[s]$ and $\mathfrak{A} \models \chi[s]$, and the same with the truth tables of $\vee$, $\to$ and $\leftrightarrow$;
 6. $\mathfrak{A} \models \forall x \, \psi[s]$ when $\mathfrak{A} \models \psi[s(x \mid a)]$ for each $a \in A$;
 7. $\mathfrak{A} \models \exists x \, \psi[s]$ when $\mathfrak{A} \models \psi[s(x \mid a)]$ for some $a \in A$.
+:::
+
+::: lean def:fol-satisfaction
 :::
 
 Clauses 1 to 5 are the propositional rules of @thm:plf-valuation-extension, with atomic formulas in place of variables. Clauses 6 and 7 are new. They change the assignment: to decide $\forall x \, \psi$ under $s$, we decide $\psi$ under many other assignments, one for each element of $A$. So the recursion defines, for each formula $\psi$, the set of all assignments that satisfy $\psi$, and it does so for all assignments at once. The definition is a recursion on formulas in the sense of @thm:plf-recursion-formulas, with values in the sets of assignments, and @prop:fol-formula-readability makes it well defined.
@@ -75,6 +84,9 @@ We first need the same fact for terms: if $s_1$ and $s_2$ agree on $\operatornam
 For an atomic formula $R(t_1, \dots, t_n)$, the set $\operatorname{FV}(\varphi)$ contains $\operatorname{var}(t_i)$ for each $i$ by @lem:fol-free-variables. So $t_i^{\mathfrak{A}}[s_1] = t_i^{\mathfrak{A}}[s_2]$ for each $i$, and the two sides of clause 3 are the same. The formulas $t_1 = t_2$ and $\bot$ are similar. The connectives follow from the induction hypothesis, since $\operatorname{FV}(\psi)$ and $\operatorname{FV}(\chi)$ are subsets of $\operatorname{FV}((\psi \circ \chi))$.
 
 Let $\varphi = \forall x \, \psi$, so that $\operatorname{FV}(\varphi) = \operatorname{FV}(\psi) \setminus \{x\}$. For each $a \in A$, the assignments $s_1(x \mid a)$ and $s_2(x \mid a)$ agree on $\operatorname{FV}(\psi)$: at $x$ both have the value $a$, and at each other variable of $\operatorname{FV}(\psi)$ they agree with $s_1$ and $s_2$, which agree there. By the induction hypothesis $\mathfrak{A} \models \psi[s_1(x \mid a)]$ if and only if $\mathfrak{A} \models \psi[s_2(x \mid a)]$, for each $a$. So the two conditions of clause 6 are the same. The case $\exists x \, \psi$ is the same with clause 7.
+:::
+
+::: lean thm:fol-coincidence
 :::
 
 For a sentence $\sigma$ the set $\operatorname{FV}(\sigma)$ is empty, so all assignments agree on it. Then either each assignment satisfies $\sigma$ or none does. We write $\mathfrak{A} \models \sigma$, and say that $\sigma$ is *true* in $\mathfrak{A}$, when each assignment satisfies $\sigma$, and that $\sigma$ is false in $\mathfrak{A}$ otherwise. So a sentence is true or false in a structure, as a statement of F1 is true or false.

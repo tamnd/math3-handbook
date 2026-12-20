@@ -1,0 +1,12 @@
+key: shamirspencer1987
+type: article
+authors: [E. Shamir, J. Spencer]
+title: "Sharp concentration of the chromatic number on random graphs G_{n,p}"
+journal: Combinatorica
+volume: 7
+number: 1
+year: 1987
+pages: 121-129
+doi: 10.1007/BF02579208
+open: false
+note: Uses the vertex exposure martingale to show that the chromatic number of a random graph is within O(√n) of its mean with high probability.

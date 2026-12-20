@@ -1,7 +1,7 @@
 ---
 title: Siêu lọc trong trường hợp tổng quát
 source: content/F2-logic/02-boolean-algebras-sat/06-bool-zorn.md
-source_hash: "2a2ec811"
+source_hash: "fd3a7fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $B$ là một đại số Boole. Mỗi lọc thực sự $F$ của $B$ nằm
 
 ::: proof
 Gọi $P$ là tập các lọc thực sự của $B$ chứa $F$, sắp thứ tự theo $\subseteq$. Tập này khác rỗng, vì $F \in P$. Cho $C$ là một xích khác rỗng trong $P$ và $G$ là hợp của các phần tử của nó. Hai phần tử của $G$ nằm trong hai phần tử $G_1$ và $G_2$ của $C$, và một trong hai lọc này chứa lọc kia vì $C$ là một xích. Vậy cả hai phần tử nằm trong cùng một lọc thực sự của $C$, và các điều kiện của một lọc đúng với $G$. Ngoài ra $0 \notin G$. Vậy $G \in P$, và $G$ là một cận trên của $C$. Theo bổ đề Zorn, $P$ có một phần tử tối đại $U$. Một lọc thực sự $U_1 \supseteq U$ cũng chứa $F$, nên nó thuộc $P$, và $U_1 = U$ theo tính tối đại. Vậy $U$ là một siêu lọc.
+:::
+
+::: lean thm:bool-ultrafilter-lemma
 :::
 
 Cùng với @thm:bool-stone, mỗi đại số Boole đẳng cấu với một đại số tập hợp. Chứng minh của @lem:bool-ultrafilter-exists đưa ra một danh sách các quyết định; bổ đề Zorn thay thế danh sách đó, và nó không cho phương pháp nào để tìm $U$.

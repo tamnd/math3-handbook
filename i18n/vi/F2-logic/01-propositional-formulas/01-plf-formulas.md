@@ -1,7 +1,7 @@
 ---
 title: Công thức như những đối tượng
 source: content/F2-logic/01-propositional-formulas/01-plf-formulas.md
-source_hash: "f18056ef"
+source_hash: "be3a7627"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một công thức của F1 như $(p \wedge q) \Rightarrow \neg r$ là một khu
 
 ::: definition def:plf-propositional-variable (Biến mệnh đề và ký hiệu)
 Các **biến mệnh đề** là các ký hiệu $p_0, p_1, p_2, \dots$, mỗi ký hiệu ứng với một số tự nhiên. Các ký hiệu khác là hằng $\bot$, các phép nối $\neg$, $\wedge$, $\vee$, $\to$ và $\leftrightarrow$, và hai dấu ngoặc $($ và $)$. Một *xâu* là một dãy hữu hạn các ký hiệu.
+:::
+
+::: lean def:plf-propositional-variable
 :::
 
 Ta cũng viết $p$, $q$ và $r$ cho các biến mệnh đề. Mỗi biến là một ký hiệu: $p_{12}$ là một ký hiệu chứ không phải ba. Hằng $\bot$, đọc là “falsum”, đại diện cho một phát biểu sai cố định. Phép nối $\to$ là “nếu ... thì” của F1, mà F1 viết là $\Rightarrow$; lý do cho mũi tên mới được nói ở dưới. Một xâu có một độ dài, là số ký hiệu của nó, và hai xâu bằng nhau khi chúng có cùng độ dài và cùng ký hiệu ở mỗi vị trí. Xâu $\sigma\tau$ là $\sigma$ theo sau bởi $\tau$, và $\sigma$ là một *đoạn đầu* của $\sigma\tau$; nó là một đoạn đầu thực sự khi $\tau$ khác rỗng.
@@ -32,6 +35,9 @@ Một *dãy cấu tạo* là một dãy hữu hạn các xâu $\sigma_1, \dots, 
 Một xâu là một **công thức mệnh đề**, hay một công thức, khi nó là xâu cuối cùng của một dãy cấu tạo nào đó. Các công thức có dạng 1 là các công thức *nguyên tử*.
 :::
 
+::: lean def:plf-formula
+:::
+
 Các phép nối hai ngôi đi kèm một cặp dấu ngoặc, còn $\neg$ không đi kèm dấu ngoặc nào. Ta viết $\circ$ cho một phép nối bất kỳ trong bốn phép nối hai ngôi, nên dạng 3 là $(\sigma_i \circ \sigma_j)$.
 
 ::: example ex:plf-construction (Một dãy cấu tạo)
@@ -48,6 +54,9 @@ Mỗi công thức $\varphi$ là một biến, hoặc $\bot$, hoặc $\neg \psi$
 
 ::: proof
 Lấy một dãy cấu tạo kết thúc bằng $\varphi$. Xâu cuối cùng có dạng 1, 2 hoặc 3 của @def:plf-formula. Trong trường hợp 2, nó là $\neg \sigma_i$, và $\sigma_i$ là một công thức vì $\sigma_1, \dots, \sigma_i$ là một dãy cấu tạo. Trường hợp 3 giống vậy với hai xâu. Xâu $\neg \psi$ có nhiều hơn $\psi$ một ký hiệu, và $(\psi \circ \chi)$ có nhiều hơn $\psi$ và $\chi$ gộp lại ba ký hiệu.
+:::
+
+::: lean lem:plf-forms
 :::
 
 Chiều ngược lại cũng đúng: một biến và $\bot$ là công thức, và nếu $\psi$ và $\chi$ là công thức thì $\neg \psi$ và $(\psi \circ \chi)$ cũng vậy. Nối một dãy cấu tạo cho $\psi$ với một dãy cấu tạo cho $\chi$, và thêm xâu mới vào cuối. Vậy các công thức là những xâu mà ba quy tắc sinh ra. Nói cách khác, tập các công thức là tập xâu nhỏ nhất chứa các công thức nguyên tử và đóng đối với các quy tắc (@exr:plf-smallest-set).

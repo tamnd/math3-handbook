@@ -1,7 +1,7 @@
 ---
 title: Tính đúng đắn
 source: content/F2-logic/04-propositional-completeness/01-psc-soundness.md
-source_hash: "1edb55ec"
+source_hash: "3d070491"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Một phép suy dẫn có một nút $\varphi$ có $A = \{(\varphi, n)\}$, và $
 5. $\mathrm{RAA}^n$, với kết luận $\varphi$. Nếu $\overline{v}(\varphi) = 0$ thì $\overline{v}(\neg \varphi) = 1$, và $v$ thỏa các công thức của $A_1 \subseteq A \cup \{(\neg \varphi, n)\}$. Theo $P(D_1)$, $\overline{v}(\bot) = 1$, điều này không thể xảy ra. Vậy $\overline{v}(\varphi) = 1$.
 
 Vậy $P(D)$ đúng trong mọi trường hợp.
+:::
+
+::: lean thm:psc-soundness
 :::
 
 Trường hợp ${\to}\mathrm{I}$ cho thấy vì sao khẳng định phải nói về các giả thiết mở chứ không chỉ về $\Gamma$. Bên trong phép suy dẫn, tiền đề $\psi$ phụ thuộc vào giả thiết thêm $\varphi$, và nó không nhất thiết đúng dưới $v$. Phép quy nạp theo dõi giả thiết từ lá xuống tới quy tắc rút bỏ nó.
@@ -98,6 +101,9 @@ Hai sự kiện về ba giá trị là xương sống của chứng minh. Thứ 
 Viết $m(A)$ cho cực tiểu của các giá trị của các công thức của $A$. Ta chứng minh $\overline{w}(\varphi) \geq m(A)$ bằng quy nạp trên $D$, như trong chứng minh của @thm:psc-soundness. Một phép suy dẫn có một nút là hiển nhiên. Với ${\wedge}\mathrm{I}$, ${\wedge}\mathrm{E}$ và ${\vee}\mathrm{I}$ khẳng định suy ra từ các tính chất của $\min$ và $\max$. Với ${\to}\mathrm{E}$, sự kiện thứ nhất với $c = (a \to b)$ cho $\min(a \to b, a) \leq b$. Với ${\bot}\mathrm{E}$, $m(A) \leq \overline{w}(\bot) = 0$, nên $m(A) = 0$. Với ${\to}\mathrm{I}^n$ có kết luận $\varphi \to \psi$: $A_1 \subseteq A \cup \{(\varphi, n)\}$, nên $\min(m(A), \overline{w}(\varphi)) \leq m(A_1) \leq \overline{w}(\psi)$, và sự kiện thứ nhất cho $m(A) \leq \overline{w}(\varphi \to \psi)$. Với ${\vee}\mathrm{E}$, đặt $m = m(A)$. Khi đó $m \leq \max(\overline{w}(\varphi), \overline{w}(\psi))$, và $\min(m, \overline{w}(\varphi)) \leq \overline{w}(\chi)$ và $\min(m, \overline{w}(\psi)) \leq \overline{w}(\chi)$ theo hai tiền đề còn lại. Sự kiện thứ hai cho $m = \min(m, \max(\overline{w}(\varphi), \overline{w}(\psi))) \leq \overline{w}(\chi)$.
 
 Bây giờ đặt $w(p) = \tfrac{1}{2}$ và $w(q) = 0$. Khi đó $\overline{w}(p \vee \neg p) = \max(\tfrac{1}{2}, 0) = \tfrac{1}{2}$ và $\overline{w}(\neg \neg p \to p) = (1 \to \tfrac{1}{2}) = \tfrac{1}{2}$. Với luật Peirce, $p \to q = 0$, nên $(p \to q) \to p = 1$, và cả công thức có giá trị $1 \to \tfrac{1}{2} = \tfrac{1}{2}$. Không công thức nào trong ba công thức có giá trị $1$.
+:::
+
+::: lean prop:psc-peirce-not-intuitionistic
 :::
 
 Quy tắc RAA là chỗ chứng minh đổ vỡ, và nó phải đổ vỡ, vì RAA suy dẫn được cả ba công thức. Trong phép suy dẫn của $\neg \neg p \to p$, RAA suy dẫn $p$ từ một phép suy dẫn của $\bot$ từ $\neg \neg p$ và $\neg p$. Dưới $w(p) = \tfrac{1}{2}$ giả thiết $\neg p$ có giá trị $0$, nên khẳng định cho tiền đề chỉ nói $0 \geq 0$. Nhưng kết luận $p$ có một giả thiết mở duy nhất $\neg \neg p$, với giá trị $1$, và $p$ có giá trị $\tfrac{1}{2}$. @fig:psc-three-valued cho các phép tính. Ba giá trị tạo thành một đại số Heyting nhỏ, và chứng minh vẫn đúng với mỗi đại số Heyting thay cho ba giá trị này. Các mô hình Kripke làm cùng việc đó cho mọi công thức mà logic trực giác không suy dẫn được [@vandalen2013].

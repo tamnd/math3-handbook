@@ -43,6 +43,9 @@ So $S(n) \in A$, and $A = \omega$ by @thm:zrel-omega-induction.
 For part 2, let $m \in n$. Since $n$ is transitive, $m \subseteq n$. And $m \ne n$, since $m \in m$ is false (@thm:zfc-no-self-member). So $m \subsetneq n$.
 :::
 
+::: lean prop:zrel-order-membership
+:::
+
 The converse of part 2 also holds: for naturals, $m \subsetneq n$ implies $m \in n$. Its proof needs more care, and @exr:zrel-subset-member asks for it. With it, the three relations $m < n$, $m \in n$ and $m \subsetneq n$ agree on $\omega$. So we can read the order off the sets: $1 \in 3$ since $3 = \{0, 1, 2\}$, and $\{0\} \subsetneq \{0, 1, 2\}$.
 
 ## omega is well ordered
@@ -55,6 +58,9 @@ Each nonempty subset $X$ of $\omega$ has a least element: an $m \in X$ with $m \
 
 ::: proof
 By the axiom of foundation (@def:zfc-foundation), $X$ has an element $m$ with $m \cap X = \emptyset$. Let $k \in X$. If $k < m$, then $k \in m$ by @prop:zrel-order-membership, so $k \in m \cap X$, which is empty. So $k < m$ is false, and $m \le k$, since the order of $\omega$ is total (F1, @prop:nq-nat-order).
+:::
+
+::: lean prop:zrel-omega-well-ordered
 :::
 
 So $\omega$ with $\in$ is a well-ordered set: a total order in which each nonempty subset has a least element. Chapter 3 calls a transitive set that is well ordered by $\in$ an ordinal, and then each natural number and $\omega$ itself are ordinals. They are the first ordinals, and $\omega$ is the least ordinal that is not a natural number.

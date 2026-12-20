@@ -1,7 +1,7 @@
 ---
 title: Phép cộng
 source: content/F3-set-theory/05-ordinal-arithmetic/01-oar-addition.md
-source_hash: "561de2a6"
+source_hash: "5448b9dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với các số thứ tự $\alpha$ và $\beta$, tổng $\alpha + \beta$ đượ
 Phép toán này là **phép cộng số thứ tự**.
 :::
 
+::: lean def:oar-addition
+:::
+
 Ba trường hợp là các trường hợp của @prop:wo-three-kinds, và định lý đệ quy của Chương 4, @thm:tfr-recursion, cho một hàm lớp duy nhất $\beta \mapsto \alpha + \beta$ với mỗi $\alpha$. Trong trường hợp 3 tập $\{\alpha + \beta : \beta < \lambda\}$ tồn tại theo tiên đề thay thế, và cận trên nhỏ nhất của nó là hợp của nó, theo @prop:wo-sup. Trường hợp 2 với $\beta = 0$ cho $\alpha + 1 = \alpha \cup \{\alpha\}$, nên ký hiệu mới khớp với ký hiệu cũ.
 
 Với số tự nhiên, các trường hợp 1 và 2 là phép đệ quy của F1, Chương 11, nên $m + n$ là tổng thông thường. Trường hợp 3 là mới. Nó cho
@@ -40,6 +43,9 @@ Phép đệ quy thuận tiện cho các chứng minh bằng quy nạp, nhưng n�
 Cho $(A, <_A)$ và $(B, <_B)$ là các thứ tự tuyến tính. *Tổng có thứ tự* $A \oplus B$ của chúng là tập $(\{0\} \times A) \cup (\{1\} \times B)$, được sắp sao cho mỗi phần tử của phần thứ nhất đứng trước mỗi phần tử của phần thứ hai, và mỗi phần giữ thứ tự riêng của nó.
 :::
 
+::: lean def:oar-ordered-sum
+:::
+
 Bạn có thể nghĩ về $A \oplus B$ như một bản sao của $A$ theo sau bởi một bản sao của $B$. Các nhãn 0 và 1 làm cho hai bản sao rời nhau, kể cả khi $A$ và $B$ có chung phần tử. Nếu $A$ và $B$ là các thứ tự tốt, thì $A \oplus B$ cũng vậy. Một tập con khác rỗng hoặc gặp phần thứ nhất hoặc không, và phần tử nhỏ nhất của nó là phần tử nhỏ nhất của phần của nó trong $A$, hoặc nếu không thì trong $B$.
 
 Trước hết là hai bổ đề về kiểu. Cả hai dùng các sự kiện của @sec:wo-segments.
@@ -52,12 +58,18 @@ Cho $A$ và $B$ là các thứ tự tốt, và $f : A \to B$ là hàm tăng. Khi
 Nếu không, thì $\operatorname{type}(B) < \operatorname{type}(A)$, và theo @thm:wo-comparison có một đẳng cấu $g$ từ $B$ lên một đoạn $A_a$. Ánh xạ $g \circ f : A \to A$ tăng, nên $g(f(a)) \ge a$ theo @lem:wo-increasing. Nhưng $g(f(a)) \in A_a$, nên $g(f(a)) < a$. Đây là một mâu thuẫn.
 :::
 
+::: lean lem:oar-embed
+:::
+
 ::: lemma lem:oar-union (Hợp của các đoạn)
 Cho $W$ là một thứ tự tốt, và $S$ là một tập khác rỗng các đoạn đầu của $W$ có hợp là $W$. Khi đó $\operatorname{type}(W) = \sup \{\operatorname{type}(I) : I \in S\}$.
 :::
 
 ::: proof
 Gọi $\gamma$ là cận trên nhỏ nhất. Mỗi $I \in S$ là một tập con của $W$, nên $\operatorname{type}(I) \le \operatorname{type}(W)$ theo @lem:oar-embed, và $\gamma \le \operatorname{type}(W)$. Cho chiều ngược lại, gọi $f_I$ là đẳng cấu từ $I$ lên kiểu của nó. Nếu $I \subseteq J$, thì thu hẹp của $f_J$ trên $I$ là một đẳng cấu từ $I$ lên một đoạn đầu của $\operatorname{type}(J)$, là một số thứ tự theo @prop:wo-ordinal-elements. Vậy nó bằng $f_I$, theo @prop:wo-iso-unique. Như thế các ánh xạ $f_I$ trùng nhau ở nơi hai trong chúng cùng xác định, và hợp của chúng là một ánh xạ tăng $f$ từ $W$ vào $\gamma$. Theo @lem:oar-embed, $\operatorname{type}(W) \le \gamma$.
+:::
+
+::: lean lem:oar-union
 :::
 
 ::: proposition prop:oar-add-type (Tổng như một kiểu thứ tự)
@@ -74,6 +86,9 @@ Kiểu của một thứ tự tốt không đổi qua đẳng cấu, và $A \opl
 1. Với $\beta = 0$, thứ tự $\alpha \oplus 0$ là một bản sao của $\alpha$, có kiểu $\alpha = \alpha + 0$.
 2. Thứ tự $\alpha \oplus (\beta + 1)$ là $\alpha \oplus \beta$ cùng thêm một điểm, $(1, \beta)$, đứng sau toàn bộ nó. Nếu $\alpha \oplus \beta$ có kiểu $\alpha + \beta$, thì thứ tự mới có kiểu $(\alpha + \beta) + 1$, tức là $\alpha + (\beta + 1)$.
 3. Cho $\lambda$ là một giới hạn. Với mỗi $\beta < \lambda$, tập $\alpha \oplus \beta$ là một đoạn đầu của $\alpha \oplus \lambda$, và hợp của các đoạn này là $\alpha \oplus \lambda$, vì mỗi phần tử của $\lambda$ nằm trong một $\beta < \lambda$ nào đó. Theo @lem:oar-union và giả thiết quy nạp, $\operatorname{type}(\alpha \oplus \lambda) = \sup \{\alpha + \beta : \beta < \lambda\} = \alpha + \lambda$.
+:::
+
+::: lean prop:oar-add-type
 :::
 
 Giờ thì $1 + \omega = \omega$ có một hình ảnh. Thứ tự $1 \oplus \omega$ là một điểm theo sau bởi một bản sao của $\omega$. Đó lại là một hàng điểm có điểm đầu và không có điểm cuối, trong đó mỗi điểm có một điểm tiếp theo, và nó là một bản sao của $\omega$. Thứ tự $\omega \oplus 1$ là một bản sao của $\omega$ với một điểm đứng sau toàn bộ nó. Điểm đó có vô hạn điểm bên dưới, nên thứ tự này không là một bản sao của $\omega$. @fig:oar-one-plus-omega vẽ cả hai.
@@ -112,6 +127,9 @@ Ta dùng @prop:oar-add-type trong suốt chứng minh.
 5. Ánh xạ là phép bao hàm $\beta \subseteq \gamma$ trên bản sao thứ nhất và là ánh xạ đồng nhất trên bản sao thứ hai là một ánh xạ tăng từ $\beta \oplus \alpha$ vào $\gamma \oplus \alpha$. Áp dụng @lem:oar-embed.
 6. Bản sao thứ nhất là một đoạn của $\alpha \oplus \beta$, và bản sao thứ hai là một tập con. Áp dụng @lem:oar-embed cho mỗi bản.
 7. Nếu $S$ có phần tử lớn nhất $\delta$, cả hai vế là $\alpha + \delta$, theo phần 3. Nếu không, thì $\lambda = \sup S$ là một số thứ tự giới hạn và không thuộc $S$, và mỗi $\beta < \lambda$ nằm dưới một phần tử nào đó của $S$. Theo phần 3 các tập $\{\alpha + \beta : \beta < \lambda\}$ và $\{\alpha + \beta : \beta \in S\}$ có cùng các cận trên, nên chúng có cùng cận trên nhỏ nhất, là $\alpha + \lambda$ theo định nghĩa.
+:::
+
+::: lean prop:oar-add-laws
 :::
 
 Phần 3 nói rằng $\beta \mapsto \alpha + \beta$ tăng ngặt, và phần 7 nói rằng nó liên tục. Theo ngôn ngữ của Chương 4, nó là một hàm chuẩn tắc (@def:tfr-normal). Phần 5 yếu hơn phần 3. Nó không thể ngặt: $0 < 1$, nhưng $0 + \omega = 1 + \omega$. Vậy cũng không có luật giản ước bên phải.

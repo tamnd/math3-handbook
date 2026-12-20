@@ -8,8 +8,14 @@ F1 stated the continuum hypothesis in words (@rem:card-continuum-hypothesis). Wi
 The **continuum hypothesis**, $\mathsf{CH}$, is the statement $2^{\aleph_0} = \aleph_1$.
 :::
 
+::: lean def:cof-ch
+:::
+
 ::: definition def:cof-gch (Generalized continuum hypothesis)
 The **generalized continuum hypothesis**, $\mathsf{GCH}$, is the statement that $2^\kappa = \kappa^+$ for each infinite cardinal $\kappa$. Equivalently, $2^{\aleph_\alpha} = \aleph_{\alpha + 1}$ for each ordinal $\alpha$.
+:::
+
+::: lean def:cof-gch
 :::
 
 By @prop:crd-continuum, $2^{\aleph_0}$ is the cardinal of $\mathbb{R}$. A set of reals has size at most $2^{\aleph_0}$. So under $\mathsf{CH}$, each set of reals is countable or has size $\aleph_1 = |\mathbb{R}|$.

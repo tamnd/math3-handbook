@@ -48,4 +48,4 @@ def opening(a):
         s.curve(pts, color=COLORS[k % 3], width=0.9, bias=0.06)
     s.dot(X(0.0, V0), r=0.06, bias=0.3)
     s.draw()
-    a.label(X(0.0, V0), r"\mathbf{p}", pos="below right")
+    a.label(X(0.0, V0), r"\mathbf{p}", pos="right", halo=True)

@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dẫn xuất
 source: content/F2-logic/03-propositional-deduction/06-pnd-derived-rules.md
-source_hash: "450fc351"
+source_hash: "c8571e52"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $P$ là một tính chất của các phép suy dẫn. Giả sử $P$ đúng
 Bằng quy nạp mạnh theo số nút. Một phép suy dẫn $D$ có một nút có tính chất $P$. Một phép suy dẫn lớn hơn được dựng bằng bước 2 từ các phép suy dẫn $D_1, \dots, D_k$ có ít nút hơn, mà các phép này có $P$ theo giả thiết quy nạp, nên $D$ có $P$.
 :::
 
+::: lean lem:pnd-induction-derivations
+:::
+
 Đây là cùng nguyên lý với quy nạp trên công thức (@thm:plf-induction-formulas), và có cùng lý do: các phép suy dẫn tạo thành tập nhỏ nhất chứa các cây một nút và đóng dưới các quy tắc. Ứng dụng đầu tiên là một nhận xét về nhãn. Cho $D$ là một phép suy dẫn và $(\varphi, n)$ là một giả thiết mở của nó. Hãy gán cho mỗi lá mang cặp này nhãn $0$ thay vào đó. Bằng quy nạp trên $D$, kết quả là một phép suy dẫn có cùng kết luận, mà các giả thiết mở là các giả thiết mở của $D$ với $(\varphi, n)$ được thay bằng $(\varphi, 0)$. Điều kiện của bước 2 chỉ xét các cặp có nhãn là nhãn của quy tắc, và $0$ không bao giờ là một nhãn như vậy. Vậy, khi có ích, ta có thể giả sử rằng mọi giả thiết mở đều có nhãn $0$.
 
 ::: proposition prop:pnd-weakening (Làm yếu)
@@ -28,12 +31,18 @@ Nếu $\Gamma \vdash \varphi$ và $\Gamma \subseteq \Delta$ thì $\Delta \vdash 
 Một phép suy dẫn của $\varphi$ mà các giả thiết mở có công thức nằm trong $\Gamma$ thì có chúng nằm trong $\Delta$.
 :::
 
+::: lean prop:pnd-weakening
+:::
+
 ::: proposition prop:pnd-finite-assumptions (Hữu hạn giả thiết)
 Nếu $\Gamma \vdash \varphi$ thì $\Gamma_0 \vdash \varphi$ với một tập con hữu hạn $\Gamma_0$ của $\Gamma$.
 :::
 
 ::: proof
 Theo @lem:pnd-induction-derivations, mỗi phép suy dẫn có hữu hạn lá. Cho $\Gamma_0$ là tập các công thức của các giả thiết mở của một phép suy dẫn của $\varphi$ từ $\Gamma$.
+:::
+
+::: lean prop:pnd-finite-assumptions
 :::
 
 @prop:pnd-finite-assumptions không có đối ứng nào dễ như vậy về phía các bảng. Mệnh đề “nếu $\Gamma \models \varphi$ thì $\Gamma_0 \models \varphi$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn” là định lý compact của Chương 4, và chứng minh của nó ở đó đi qua tính đầy đủ và @prop:pnd-finite-assumptions.
@@ -48,6 +57,9 @@ Nếu $\Gamma \vdash \varphi$ và $\Delta \cup \{\varphi\} \vdash \psi$ thì $\G
 Cho $D$ suy dẫn $\varphi$ từ $\Gamma$, với mọi giả thiết mở có nhãn $0$, và cho $E$ suy dẫn $\psi$ từ $\Delta \cup \{\varphi\}$. Hãy thay mỗi lá mở của $E$ có công thức $\varphi$ bằng một bản sao của $D$, như trong @fig:pnd-cut. Ta chứng minh bằng quy nạp trên $E$ rằng kết quả $E'$ là một phép suy dẫn của $\psi$, mà các giả thiết mở là các giả thiết mở của $E$ trừ các lá $\varphi$, cùng với các giả thiết mở của $D$. Một lá của $E$ hoặc giữ nguyên hoặc trở thành $D$. Tại một bước của $E$, các tiền đề là các phép suy dẫn theo giả thiết quy nạp, và điều kiện của bước 2 được thỏa. Các cặp mà các bản sao của $D$ thêm vào có nhãn $0$, nên không quy tắc nào của $E$ rút bỏ chúng, và điều kiện không xét tới chúng. Các cặp còn lại là các cặp của $E$. Vậy các giả thiết mở của $E'$ có công thức nằm trong $\Gamma \cup \Delta$.
 :::
 
+::: lean prop:pnd-cut
+:::
+
 ::: figure fig:pnd-cut {fig=f2-pnd-cut width=0.95}
 Một phép cắt. Lá $p$ của phép suy dẫn của $p \wedge r$ từ $p$ và $r$ được thay bằng phép suy dẫn của $p$ từ $p \wedge q$. Kết quả suy dẫn $p \wedge r$ từ $p \wedge q$ và $r$.
 :::
@@ -60,6 +72,9 @@ Với mỗi tập $\Gamma$ và mọi công thức $\varphi$ và $\psi$: $\Gamma 
 
 ::: proof
 Cho $D$ suy dẫn $\psi$ từ $\Gamma \cup \{\varphi\}$. Hãy chọn một nhãn $n \geq 1$ không xuất hiện ở đâu trong $D$, và gán cho mỗi lá mở $\varphi$ nhãn $n$. Như trong nhận xét về nhãn, kết quả là một phép suy dẫn, và không quy tắc nào của nó có nhãn $n$, nên các lá này vẫn mở. Khi đó ${\to}\mathrm{I}^n$ rút bỏ tất cả chúng và cho $\varphi \to \psi$ từ $\Gamma$. Ngược lại, từ một phép suy dẫn của $\varphi \to \psi$ từ $\Gamma$ và lá mới $\varphi$, quy tắc ${\to}\mathrm{E}$ cho $\psi$ từ $\Gamma \cup \{\varphi\}$.
+:::
+
+::: lean prop:pnd-move-assumption
 :::
 
 @prop:pnd-move-assumption là đối ứng của diễn dịch ngữ nghĩa của Chương 1 (@prop:plf-semantic-deduction). Lặp lại nhiều lần, nó cho $\varphi_1, \dots, \varphi_m \vdash \psi$ khi và chỉ khi $\vdash \varphi_1 \to (\varphi_2 \to \dots (\varphi_m \to \psi) \dots)$.
@@ -84,6 +99,9 @@ Phần đầu của 1 là @ex:pnd-de-morgan-or. Với phần thứ hai, giả s�
 Với 2, giả sử $[\varphi \wedge \psi]^1$. Trong trường hợp $[\neg \varphi]^2$, được $\varphi$ bằng ${\wedge}\mathrm{E}$ và $\bot$ bằng ${\to}\mathrm{E}$; trường hợp $[\neg \psi]^3$ cũng vậy. ${\vee}\mathrm{E}^{2, 3}$ trên $\neg \varphi \vee \neg \psi$ cho $\bot$, và ${\to}\mathrm{I}^1$ cho $\neg (\varphi \wedge \psi)$.
 
 Với 3, giả sử $[\neg (\neg \varphi \vee \neg \psi)]^1$. Từ $[\neg \varphi]^2$ được $\neg \varphi \vee \neg \psi$ bằng ${\vee}\mathrm{I}$, rồi $\bot$ cùng với giả thiết 1, và $\varphi$ bằng $\mathrm{RAA}^2$. Tương tự, với $[\neg \psi]^3$ và $\mathrm{RAA}^3$, được $\psi$. Khi đó ${\wedge}\mathrm{I}$ cho $\varphi \wedge \psi$, và cùng với $\neg (\varphi \wedge \psi)$ quy tắc ${\to}\mathrm{E}$ cho $\bot$. Cuối cùng $\mathrm{RAA}^1$ cho $\neg \varphi \vee \neg \psi$.
+:::
+
+::: lean prop:pnd-de-morgan
 :::
 
 Phép suy dẫn cho phần 3 dùng RAA ba lần, và không thể tránh RAA: $\neg (p \wedge q) \nvdash_{\mathrm{i}} \neg p \vee \neg q$. Bảng ba giá trị của Chương 4 không cho thấy điều này, và một chứng minh dùng các mô hình Kripke của logic trực giác [@vandalen2013]. Các bảng của F1 không nhận ra sự khác biệt, vì hai vế của mỗi luật có cùng bảng (@prop:de-morgan-logic).

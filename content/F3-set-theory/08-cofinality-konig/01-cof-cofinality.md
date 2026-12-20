@@ -8,10 +8,16 @@ Some subsets of an ordinal $\alpha$ reach to the top of $\alpha$, and others sto
 Let $\alpha$ be an ordinal. A subset $X \subseteq \alpha$ is a **cofinal subset** of $\alpha$ if for each $\beta < \alpha$ there is a $\gamma \in X$ with $\beta \le \gamma$. A function with values in $\alpha$ is cofinal in $\alpha$ if its range is a cofinal subset of $\alpha$.
 :::
 
+::: lean def:cof-cofinal
+:::
+
 So $X$ is cofinal in $\alpha$ when no element of $\alpha$ lies above all of $X$. The empty set is cofinal in $0$. If $\alpha = \beta + 1$, a subset of $\alpha$ is cofinal exactly when it contains $\beta$. If $\alpha$ is a limit, a subset $X$ is cofinal exactly when $\sup X = \alpha$.
 
 ::: definition def:cof-cofinality (Cofinality)
 The **cofinality** of an ordinal $\alpha$, written $\operatorname{cf} \alpha$, is the least order type of a cofinal subset of $\alpha$.
+:::
+
+::: lean def:cof-cofinality
 :::
 
 The ordinal $\alpha$ is a cofinal subset of itself, so $\operatorname{cf} \alpha \le \alpha$. If $X$ is a cofinal subset of type $\operatorname{cf} \alpha$, the enumeration of $X$ in increasing order is a strictly increasing cofinal map from $\operatorname{cf} \alpha$ to $\alpha$.
@@ -42,6 +48,9 @@ Call $\xi < \beta$ a record if $h(\eta) < h(\xi)$ for each $\eta < \xi$, and let
 We show that $h[R]$ is cofinal in $\alpha$. Let $\gamma < \alpha$. Some $\xi$ has $h(\xi) \ge \gamma$, since $h$ is cofinal. Take the least such $\xi$. For each $\eta < \xi$ we have $h(\eta) < \gamma \le h(\xi)$, so $\xi$ is a record, and $h(\xi) \in h[R]$ lies at or above $\gamma$. So $\operatorname{cf} \alpha$ is at most the type of $h[R]$, and that is at most $\beta$.
 :::
 
+::: lean lem:cof-any-map
+:::
+
 ::: proposition prop:cof-cof-cof (The cofinality is a cardinal)
 Let $\alpha$ be an ordinal.
 
@@ -54,6 +63,9 @@ Let $\alpha$ be an ordinal.
 1. Let $\theta = \operatorname{cf} \alpha$, and let $f : \theta \to \alpha$ be strictly increasing and cofinal. Let $g : |\theta| \to \theta$ be a bijection. The map $f \circ g$ has the same range as $f$, so it is cofinal in $\alpha$, and @lem:cof-any-map gives $\theta \le |\theta|$. So $\theta = |\theta|$, and $\theta$ is a cardinal.
 2. This is @exr:cof-cof-cof.
 3. A finite nonempty subset of a limit $\alpha$ has a greatest element $\gamma$, and $\gamma + 1 < \alpha$ lies above it. So a cofinal subset of $\alpha$ is infinite.
+:::
+
+::: lean prop:cof-cof-cof
 :::
 
 For a cardinal $\kappa$, we write $\operatorname{cf} \kappa$ for the cofinality of $\kappa$ as an ordinal, the initial ordinal of Chapter 6. By part 1, $\operatorname{cf} \kappa$ is a cardinal, and $\operatorname{cf} \kappa \le \kappa$.

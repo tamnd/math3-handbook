@@ -1,7 +1,7 @@
 ---
 title: Hạng và tiên đề chính quy
 source: content/F3-set-theory/10-cumulative-hierarchy/02-cum-rank.md
-source_hash: "d927c5c1"
+source_hash: "7fd251e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mỗi tập có xuất hiện ở một tầng nào đó không? Các tầng đ�
 
 ::: definition def:cum-transitive-closure (Bao đóng bắc cầu)
 Cho $x$ là một tập. Định nghĩa $x_0 = x$ và $x_{n+1} = \bigcup x_n$ bằng đệ quy theo $n$. **Bao đóng bắc cầu** của $x$ là tập $\operatorname{TC}(x) = \bigcup_{n \in \omega} x_n$.
+:::
+
+::: lean def:cum-transitive-closure
 :::
 
 Các tập $x_n$ tồn tại theo định lý đệ quy của Chương 2 (@thm:zrel-recursion), và hợp tồn tại theo tiên đề thay thế và tiên đề hợp. Vậy $\operatorname{TC}(x)$ chứa các phần tử của $x$, các phần tử của các phần tử, và cứ thế. Nó là bắc cầu: nếu $z \in y \in x_n$ thì $z \in x_{n+1}$. Nó chứa $x$, vì $x = x_0$. Nó là tập nhỏ nhất như thế. Nếu $T$ bắc cầu và $x \subseteq T$ thì bằng quy nạp mỗi $x_n \subseteq T$, nên $\operatorname{TC}(x) \subseteq T$. Một tập bắc cầu là bao đóng bắc cầu của chính nó. @fig:cum-transitive-closure cho một ví dụ.
@@ -26,10 +29,16 @@ Dưới các tiên đề của ZF, mỗi tập là một phần tử của một
 Giả sử có một tập $x$ không nằm trong tầng nào. Đặt $T = \operatorname{TC}(\{x\})$, một tập bắc cầu với $x \in T$. Theo tiên đề tách, $Y = \{z \in T : z \text{ không nằm trong tầng nào}\}$ là một tập, và $x \in Y$. Theo tiên đề chính quy, $Y$ có một phần tử $z$ với $z \cap Y = \emptyset$. Mỗi $w \in z$ thuộc $T$, vì $T$ bắc cầu, và $w \notin Y$. Vậy mỗi $w \in z$ nằm trong một tầng nào đó; đặt $\alpha_w$ là $\alpha$ nhỏ nhất với $w \in V_\alpha$. Theo tiên đề thay thế, $\alpha = \sup\{\alpha_w : w \in z\}$ tồn tại. Khi đó $w \in V_{\alpha_w} \subseteq V_\alpha$ với mỗi $w \in z$, theo @prop:cum-stage-transitive. Vậy $z \subseteq V_\alpha$, và $z \in V_{\alpha + 1}$. Điều này mâu thuẫn với $z \in Y$.
 :::
 
+::: lean thm:cum-foundation-hierarchy
+:::
+
 Mỗi tập xuất hiện ở một tầng đầu tiên, và ta đo tập đó bằng tầng này.
 
 ::: definition def:cum-rank (Hạng)
 **Hạng** của một tập $x$, ký hiệu $\operatorname{rank}(x)$, là số thứ tự $\alpha$ nhỏ nhất với $x \subseteq V_\alpha$.
+:::
+
+::: lean def:cum-rank
 :::
 
 Số $\alpha$ nhỏ nhất tồn tại theo @thm:cum-foundation-hierarchy: nếu $x \in V_\beta$ thì $x \subseteq V_\beta$ vì $V_\beta$ bắc cầu. Vì $x \subseteq V_\alpha$ nghĩa là $x \in V_{\alpha + 1}$, hạng của $x$ cũng là $\alpha$ nhỏ nhất với $x \in V_{\alpha + 1}$. Mathlib dùng định nghĩa này, như Mục 10.7 chỉ ra. Ví dụ, $\operatorname{rank}(\emptyset) = 0$ và $\operatorname{rank}(\{\emptyset\}) = 1$. @fig:cum-rank đánh dấu các hạng trong một tập nhỏ.
@@ -55,6 +64,9 @@ Phần 2. Đặt $\alpha = \operatorname{rank}(x)$. Khi đó $y \in x \subseteq 
 Phần 3. Đặt $\alpha$ là cận trên nhỏ nhất đó. Theo phần 2, $\operatorname{rank}(y) + 1 \le \operatorname{rank}(x)$ với mỗi $y \in x$, nên $\alpha \le \operatorname{rank}(x)$. Ngược lại, mỗi $y \in x$ có $\operatorname{rank}(y) < \alpha$, nên $y \in V_\alpha$ theo phần 1, và $x \subseteq V_\alpha$. Vậy $\operatorname{rank}(x) \le \alpha$.
 
 Phần 4. Bằng quy nạp theo $\alpha$ và phần 3, $\operatorname{rank}(\alpha) = \sup\{\beta + 1 : \beta < \alpha\} = \alpha$.
+:::
+
+::: lean prop:cum-rank-properties
 :::
 
 Phần 4 chỉ ra rằng $V$ chứa mỗi số thứ tự. Vậy $V$ không phải là một tập, theo nghịch lý Burali-Forti của Chương 3. Phần 3 tính hạng từ hạng của các phần tử, không nhắc đến các tầng. Với một tập hữu hạn di truyền, cho bởi mã Ackermann của nó, đây là một phép đệ quy ngắn.

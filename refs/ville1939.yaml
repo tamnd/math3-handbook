@@ -1,0 +1,8 @@
+key: ville1939
+type: book
+authors: [Jean Ville]
+title: Étude critique de la notion de collectif
+publisher: Gauthier-Villars
+year: 1939
+open: false
+note: Ville's thesis. It names the martingale as a betting system, proves the maximal inequality for nonnegative martingales, and shows that martingales test randomness better than the selection rules of von Mises.

@@ -10,6 +10,9 @@ A structure may be large, while a countable language can say only countably many
 Let $\mathfrak{B}$ be an $\mathcal{L}$-structure and $\varphi(x_1, \dots, x_n, y)$ a formula. A **Skolem function** for $\varphi$ in $\mathfrak{B}$ is a function $f_{\varphi} \colon B^n \to B$ such that for all $b_1, \dots, b_n \in B$: if $\mathfrak{B} \models \exists y \, \varphi[b_1, \dots, b_n]$, then $\mathfrak{B} \models \varphi[b_1, \dots, b_n, f_{\varphi}(b_1, \dots, b_n)]$.
 :::
 
+::: lean def:lsk-skolem-function
+:::
+
 For $n = 0$ a Skolem function is an element of $B$, a witness for the sentence $\exists y \, \varphi$ if there is one. Skolem functions exist: for each tuple $\vec{b}$ with $\mathfrak{B} \models \exists y \, \varphi[\vec{b}]$, the set of witnesses is not empty, and we choose one element of it. For the other tuples we choose any element of $B$. In general there is no rule that selects the witnesses, so this step uses the axiom of choice (@rem:card-axiom-of-choice). In some structures a rule exists. In $\mathfrak{N}$ we can take the least witness, and in @ex:lsk-q-in-r the proof gave a rational witness by a rule.
 
 ## The theorem
@@ -30,6 +33,9 @@ Each $A_k$ is countable, by induction on $k$. The set $A_0$ is countable. If $A_
 Next, $A$ is the universe of a substructure of $\mathfrak{B}$. Let $f$ be an $n$-ary function symbol and $a_1, \dots, a_n \in A$. Since the stages increase, all $a_i$ lie in one stage $A_k$. The formula $f(x_1, \dots, x_n) = y$ has exactly one witness, namely $f^{\mathfrak{B}}(a_1, \dots, a_n)$, so the Skolem function gives it, and it lies in $A_{k + 1}$. In the same way the formula $c = y$ puts $c^{\mathfrak{B}}$ into $A_1$. So $A$ contains the constants and is closed under the functions of $\mathfrak{B}$, and $A$ is not empty. Let $\mathfrak{A}$ be the substructure of $\mathfrak{B}$ with universe $A$.
 
 Last, we apply the Tarski-Vaught test (@thm:lsk-tarski-vaught). Let $a_1, \dots, a_n \in A$ and $\mathfrak{B} \models \exists y \, \varphi[a_1, \dots, a_n]$. All $a_i$ lie in one stage $A_k$, so $b = f_{\varphi}(a_1, \dots, a_n)$ lies in $A_{k + 1} \subseteq A$, and $\mathfrak{B} \models \varphi[a_1, \dots, a_n, b]$. So $\mathfrak{A} \preccurlyeq \mathfrak{B}$, and $X \subseteq A_0 \subseteq A$.
+:::
+
+::: lean thm:lsk-downward
 :::
 
 ::: figure fig:lsk-skolem-hull {fig=f2-lsk-skolem-hull width=0.9}

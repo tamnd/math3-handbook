@@ -1,7 +1,7 @@
 ---
 title: Phép lũy thừa
 source: content/F3-set-theory/06-cardinals/05-crd-exponentiation.md
-source_hash: "ee588646"
+source_hash: "3f6910bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Từ mục này trở đi, ta dùng tiên đề chọn ở dạng mà Chương 7
 
 ::: definition def:crd-power (Lũy thừa của các bản số)
 Với các bản số $\kappa$ và $\lambda$, lũy thừa là $\kappa^\lambda = |{}^{\lambda}\kappa|$, lực lượng của tập các hàm từ $\lambda$ vào $\kappa$. Phép toán này là **phép lũy thừa bản số**.
+:::
+
+::: lean def:crd-power
 :::
 
 Như với tổng, bản số không phụ thuộc vào các tập: nếu $A \approx \kappa$ và $B \approx \lambda$, thì $|{}^{B}A| = \kappa^\lambda$. Một song ánh $g \colon A \to \kappa$ và một song ánh $h \colon \lambda \to B$ cho song ánh $f \mapsto g \circ f \circ h$.
@@ -58,6 +61,9 @@ Với mọi bản số $\kappa$, $\lambda$ và $\mu$:
 4. Nếu $\kappa = 0$, thì $\lambda \ge 1$ và $\kappa^\lambda = 0$. Ngược lại, cố định $a_0 \in \kappa$. Gửi $f \in {}^{\lambda}\kappa$ tới hàm trên $\lambda'$ bằng $f$ trên $\lambda$ và bằng $a_0$ ngoài $\lambda$. Đây là một đơn ánh vào ${}^{\lambda'}\kappa'$.
 :::
 
+::: lean prop:crd-power-laws
+:::
+
 Phần 2 là quy tắc của F1 rằng một hàm hai biến là một hàm một biến có giá trị là các hàm. Các lập trình viên gọi nó là currying.
 
 ## Lực lượng của các số thực
@@ -82,6 +88,9 @@ $$
 $$
 
 với $\aleph_0 \cdot \aleph_0 = \aleph_0$ từ @sec:crd-arithmetic.
+:::
+
+::: lean prop:crd-continuum
 :::
 
 Cùng phép tính đó cho $|\mathbb{R}^n| = \mathfrak{c}^n = 2^{\aleph_0 \cdot n} = \mathfrak{c}$ với $n \ge 1$, và $|\mathbb{R}^{\omega}| = \mathfrak{c}^{\aleph_0} = \mathfrak{c}$. Vậy mặt phẳng, và không gian mọi dãy số thực, có nhiều điểm như đường thẳng. Cantor chứng minh sự kiện đầu tiên trong số này năm 1878.

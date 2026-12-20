@@ -1,7 +1,7 @@
 ---
 title: Tập đóng không bị chặn
 source: content/F3-set-theory/09-filters-clubs/04-club-clubs.md
-source_hash: "16c19b15"
+source_hash: "02970c44"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên $\omega$, các tập có phần bù hữu hạn là các tập lớn tự 
 
 ::: definition def:club-club (Tập club)
 Cho $C \subseteq \kappa$. Tập $C$ là *đóng* trong $\kappa$ nếu $\alpha \in C$ với mỗi số thứ tự giới hạn $\alpha < \kappa$ có $\sup(C \cap \alpha) = \alpha$. Nó *không bị chặn* trong $\kappa$ nếu với mỗi $\beta < \kappa$ có $\gamma \in C$ với $\gamma \ge \beta$. Một **tập club** trong $\kappa$ là một tập con đóng không bị chặn của $\kappa$.
+:::
+
+::: lean def:club-club
 :::
 
 Một tập $C$ là đóng khi và chỉ khi $\sup X \in C$ với mỗi $X \subseteq C$ khác rỗng có $\sup X < \kappa$. Nếu $X$ có một phần tử lớn nhất thì $\sup X$ là phần tử đó. Nếu không, $\alpha = \sup X$ là một số thứ tự giới hạn và $\sup (C \cap \alpha) = \alpha$. Vậy giới hạn của mỗi dãy tăng các điểm của $C$ thuộc $C$, nếu nó nhỏ hơn $\kappa$. @fig:club-club cho thấy một tập club trong $\omega_1$.
@@ -37,6 +40,9 @@ Về tính không bị chặn, cho $\beta < \kappa$. Ta dựng $\beta_0 < \beta_
 *Phần 2.* Tập $\kappa$ là một tập club. Tập rỗng không chứa tập club nào, vì một tập club không bị chặn nên khác rỗng. Một tập chứa một tập chứa tập club thì cũng chứa tập club đó. Nếu $A_\xi \supseteq C_\xi$ với $\xi < \lambda < \kappa$ thì $\bigcap_\xi A_\xi$ chứa tập club $\bigcap_\xi C_\xi$, theo phần 1. Một tập bị chặn không chứa tập không bị chặn nào, nên nó không chứa tập club nào.
 :::
 
+::: lean thm:club-club-filter
+:::
+
 Với $\kappa = \omega_1$, bộ lọc club đóng với các giao đếm được, và nó không chứa tập đếm được nào. Mục 9.7 chỉ ra rằng nó không phải là một siêu lọc. Các hàm chuẩn tắc cho nhiều tập club. Chương 4 đã định nghĩa chúng trên mọi số thứ tự (@def:tfr-normal). Ở đây một hàm $f : \kappa \to \kappa$ là *chuẩn tắc* nếu nó tăng chặt và $f(\alpha) = \sup_{\beta < \alpha} f(\beta)$ với mỗi số thứ tự giới hạn $\alpha < \kappa$. Như trong Chương 4, $f(\beta) \ge \beta$ với mỗi $\beta$ (@lem:wo-increasing).
 
 ::: proposition prop:club-fixed-points (Tập club từ hàm chuẩn tắc)
@@ -47,6 +53,9 @@ Cho $\kappa$ là một bản số chính quy không đếm được, và cho $f 
 *Tập giá trị.* Nó không bị chặn, vì $f(\beta) \ge \beta$. Cho $\alpha < \kappa$ là một số thứ tự giới hạn có $\sup(\operatorname{ran} f \cap \alpha) = \alpha$. Tập $\{\beta : f(\beta) < \alpha\}$ là một đoạn đầu của $\kappa$, nên nó là một số thứ tự $\delta$, và $0 < \delta \le \alpha$. Nếu $\delta = \gamma + 1$ thì $f(\gamma)$ là phần tử lớn nhất của $\operatorname{ran} f \cap \alpha$, và cận trên nhỏ nhất là $f(\gamma) < \alpha$. Vậy $\delta$ là một số thứ tự giới hạn, và $f(\delta) = \sup_{\beta < \delta} f(\beta) = \sup(\operatorname{ran} f \cap \alpha) = \alpha$.
 
 *Các điểm bất động.* Cho $\alpha < \kappa$ là một số thứ tự giới hạn có $\sup(D \cap \alpha) = \alpha$, trong đó $D$ là tập các điểm bất động. Khi đó $f(\alpha) = \sup_{\beta < \alpha} f(\beta) = \sup_{\beta \in D \cap \alpha} f(\beta) = \sup (D \cap \alpha) = \alpha$, vì $f$ tăng và $D \cap \alpha$ đồng cuối trong $\alpha$. Vậy $D$ đóng. Về tính không bị chặn, cho $\beta < \kappa$, và đặt $\beta_0 = \beta + 1$ và $\beta_{n+1} = f(\beta_n)$. Dãy này không giảm, và $\alpha = \sup_n \beta_n < \kappa$ vì $\operatorname{cf} \kappa > \omega$. Nếu dãy là hằng từ một $n$ nào đó trở đi thì $\alpha = \beta_n$ là một điểm bất động. Nếu không, $\alpha$ là một số thứ tự giới hạn, và $f(\alpha) = \sup_n f(\beta_n) = \sup_n \beta_{n+1} = \alpha$. Trong cả hai trường hợp $\alpha > \beta$.
+:::
+
+::: lean prop:club-fixed-points
 :::
 
 Nửa sau chính là @thm:tfr-fixed-point bên trong $\kappa$. Chẳng hạn, $\alpha \mapsto \omega^\alpha$ là hàm chuẩn tắc theo @prop:oar-exp-laws, và nó gửi $\omega_1$ vào $\omega_1$. Vậy các số epsilon nhỏ hơn $\omega_1$ tạo thành một tập club trong $\omega_1$. Ánh xạ $\alpha \mapsto \omega \cdot \alpha$ cũng là hàm chuẩn tắc, và tập giá trị của nó gồm $0$ cùng với các số thứ tự giới hạn đếm được.
