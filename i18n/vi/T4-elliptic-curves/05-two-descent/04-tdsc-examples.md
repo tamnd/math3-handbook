@@ -1,7 +1,7 @@
 ---
 title: Số đồng dư bằng phép xuống thang
 source: content/T4-elliptic-curves/05-two-descent/04-tdsc-examples.md
-source_hash: "00000000"
+source_hash: "c2bbb6ea"
 translator: agent
 reviewed_by: ""
 ---

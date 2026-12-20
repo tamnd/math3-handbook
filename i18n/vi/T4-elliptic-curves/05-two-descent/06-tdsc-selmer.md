@@ -1,7 +1,7 @@
 ---
 title: Nhóm Selmer và vật cản của nó
 source: content/T4-elliptic-curves/05-two-descent/06-tdsc-selmer.md
-source_hash: "00000000"
+source_hash: "a211d5a7"
 translator: agent
 reviewed_by: ""
 ---

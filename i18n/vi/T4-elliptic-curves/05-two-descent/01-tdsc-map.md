@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ xuống thang
 source: content/T4-elliptic-curves/05-two-descent/01-tdsc-map.md
-source_hash: "00000000"
+source_hash: "72b24f04"
 translator: agent
 reviewed_by: ""
 ---

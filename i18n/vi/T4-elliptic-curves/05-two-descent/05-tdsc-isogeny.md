@@ -1,7 +1,7 @@
 ---
 title: Phép xuống thang qua đẳng giống bậc 2
 source: content/T4-elliptic-curves/05-two-descent/05-tdsc-isogeny.md
-source_hash: "00000000"
+source_hash: "7902978c"
 translator: agent
 reviewed_by: ""
 ---
