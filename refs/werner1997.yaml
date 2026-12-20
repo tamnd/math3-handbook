@@ -1,0 +1,14 @@
+key: werner1997
+type: inproceedings
+authors: [Benjamin Werner]
+last_names: [Werner]
+title: Sets in types, types in sets
+booktitle: "Theoretical Aspects of Computer Software, Third International Symposium, TACS'97, Sendai, Japan"
+publisher: Springer
+series: Lecture Notes in Computer Science
+pages: 530-546
+year: 1997
+doi: 10.1007/BFb0014566
+isbn: 978-3-540-63388-4
+open: false
+note: Builds a set model of the calculus of inductive constructions with universes read as stages of the cumulative hierarchy at inaccessible cardinals, and encodes ZFC in the calculus with sets as well-founded trees, checked in Coq. The two hierarchies, with n universes and with n inaccessibles, interleave.

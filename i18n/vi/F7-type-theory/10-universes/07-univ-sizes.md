@@ -1,7 +1,7 @@
 ---
 title: "Liên hệ: cỡ của các vũ trụ"
 source: content/F7-type-theory/10-universes/07-univ-sizes.md
-source_hash: "528a7d7d"
+source_hash: "2f339d17"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này gặp F3, tập đã dựng phân cấp tích lũy của các tập h
 
 F3 đã gặp các vũ trụ của Lean dưới dạng các [[universe-level|cấp vũ trụ]] của @def:stl-universe-level: `Type u : Type (u + 1)`, và một kiểu lượng hóa trên `Type u` nằm cao hơn một cấp. Chương này thêm `Prop` ở cấp 0, các biểu thức cấp với `imax`, và quy tắc rằng `Prop` là phi vị từ. F3 cũng định nghĩa một [[inaccessible-cardinal|bản số không đạt tới được]] (@def:cum-inaccessible): một bản số giới hạn mạnh chính quy không đếm được $\kappa$. Nếu $\kappa$ không đạt tới được, thì tầng $V_\kappa$ của phân cấp tích lũy là một mô hình của ZFC (@thm:cum-inaccessible-model).
 
-Mô hình tập hợp của Lean đọc một kiểu như một tập hợp, một hạng thức như một phần tử, và một kiểu Π như tập các hàm phụ thuộc. Một mệnh đề được đọc như một tập hợp có nhiều nhất một phần tử, nên `Prop` được đọc như tập $\{\emptyset, \{\emptyset\}\}$ gồm hai giá trị chân lý. Khi đó mọi chứng minh của một mệnh đề có cùng một giá trị, điều này xác nhận tính không phân biệt chứng minh theo định nghĩa (@prop:univ-irrelevance). Một kiểu Π đi vào `Prop` khi đó là một tích của những tập như vậy, có nhiều nhất một phần tử, như @sec:univ-prop đã nói.
+Mô hình tập hợp của Lean đọc một kiểu như một tập hợp, một hạng thức như một phần tử, và một kiểu Π như tập các hàm phụ thuộc. Một mệnh đề được đọc như một tập hợp có nhiều nhất một phần tử, nên `Prop` được đọc như tập $\{\emptyset, \{\emptyset\}\}$ gồm hai giá trị chân lý. Khi đó mọi chứng minh của một mệnh đề có cùng một giá trị, điều này xác nhận tính không phân biệt chứng minh theo định nghĩa (@prop:univ-irrelevance). Một kiểu Π đi vào `Prop` là một mệnh đề, nên mô hình cũng đọc nó như một giá trị chân lý: là $\{\emptyset\}$ nếu mọi thừa số đều khác rỗng, và là $\emptyset$ trong trường hợp ngược lại, như @sec:tstr-set-model giải thích.
 
 `Type u` được đọc như $V_{\kappa_u}$, trong đó $\kappa_0 < \kappa_1 < \kappa_2 < \dots$ là các bản số không đạt tới được. Vũ trụ phải đóng dưới các kiểu Π trên các phần tử của nó. Một tích của ít hơn $\kappa$ tập hợp, mỗi tập có ít hơn $\kappa$ phần tử, có ít hơn $\kappa$ phần tử khi $\kappa$ là một bản số giới hạn mạnh chính quy, và đây là chỗ tính không đạt tới được xuất hiện. Vũ trụ `Type u` là một phần tử của `Type (u + 1)`, nên $V_{\kappa_u} \in V_{\kappa_{u+1}}$, và các bản số phải tăng dần. Carneiro dựng một mô hình như vậy của lý thuyết kiểu của Lean trong ZFC với các bản số không đạt tới được, một bản số cho mỗi vũ trụ [@carneiro2019]. @fig:univ-sizes cho thấy bức tranh này.
 

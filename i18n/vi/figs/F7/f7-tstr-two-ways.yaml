@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-tstr-two-ways.py in Vietnamese.
+'by normalization': 'bằng chuẩn hóa'
+'$t \to^{*} t'' \text{ normal}, \ \vdash t'' : \bot$': '$t \to^{*} t'' \text{ chuẩn tắc}, \ \vdash t'' : \bot$'
+'$t'' = c\,\vec{a}, \ c \text{ a constructor of } \bot$': '$t'' = c\,\vec{a}, \ c \text{ là một hàm tạo của } \bot$'
+'conditions 1 and 2': 'điều kiện 1 và 2'
+'condition 3': 'điều kiện 3'
+'System T: proof in second-order arithmetic': 'Hệ T: chứng minh trong số học bậc hai'
+'by a model': 'bằng một mô hình'
+'soundness': 'tính đúng đắn'
+'the model of $\bot$': 'mô hình của $\bot$'
+'Lean: proof in ZFC with inaccessibles': 'Lean: chứng minh trong ZFC với các bản số không đạt tới được'

@@ -4889,6 +4889,8 @@ symbols:
     local:
       - meaning: the candidate that a type gives under a valuation of its type variables by candidates
         scope: F7/06-girard-normalization
+      - meaning: the set that the set model gives to a type at an environment
+        scope: F7/13-strength
   # F7 Type Theory, Chapter 6
   - latex: '\mathrm{SN}'
     meaning: the set of the strongly normalizing terms
@@ -5006,11 +5008,27 @@ symbols:
     meaning: the element that choice gives for a proof h of an existence statement
     concept: axiom-of-choice
     volume: F7
+  # F7 Type Theory, Chapter 13
+  - latex: '\mathrm{Con}_T'
+    meaning: the sentence of arithmetic that says that the theory T is consistent
+    concept: relative-consistency
+    volume: F7
+  - latex: '\mathsf{ZFC}_n'
+    meaning: ZFC with the axiom that there are n inaccessible cardinals
+    concept: consistency-strength
+    volume: F7
+  - latex: '\mathrm{CIC}_n'
+    meaning: the calculus of inductive constructions with the n universes Type_1 to Type_n, in the numbering of Werner
+    concept: consistency-strength
+    volume: F7
   # F7 Type Theory, Chapter 8
   - latex: '\underline{k}'
     meaning: the numeral of k in System T, S applied k times to 0
     concept: system-t
     volume: F7
+    local:
+      - meaning: the numeral of k in the calculus of inductive constructions, Nat.succ applied k times to Nat.zero
+        scope: F7/13-strength
   - latex: 'T.\mathrm{rec}'
     meaning: the recursor of an inductive type T
     concept: eliminator
