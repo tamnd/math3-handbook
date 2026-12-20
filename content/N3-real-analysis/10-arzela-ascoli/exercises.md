@@ -69,6 +69,9 @@ In Lean with Mathlib, the family $F \colon \iota \to (\beta \to \alpha)$ is unif
 3. Find the statement of `BoundedContinuousFunction.arzela_ascoli`, and compare its hypotheses with those of @thm:asc-arzela-ascoli.
 :::
 
+::: lean exr:asc-lean
+:::
+
 ::: exercise exr:asc-total-boundedness {level=3}
 This exercise gives a second proof that a bounded equicontinuous set $A \subseteq C(K)$ is totally bounded. Let $|f| \le C$ for $f \in A$, and let $\varepsilon > 0$.
 

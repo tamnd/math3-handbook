@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ và đường dòng
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "f34d2089"
+source_hash: "73ba0ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bản đồ thời tiết biểu diễn gió bằng những mũi tên nh�
 
 ::: definition def:vector-field (Trường vectơ)
 Cho $U$ là một tập mở của $\mathbb{R}^n$. Một **trường vectơ** trên $U$ là một ánh xạ $\mathbf{F} \colon U \to \mathbb{R}^n$. Nó liên tục, hoặc thuộc lớp $C^1$, nếu ánh xạ $\mathbf{F}$ liên tục, hoặc thuộc lớp $C^1$.
+:::
+
+::: lean def:vector-field
 :::
 
 Ta vẽ một trường vectơ bằng các mũi tên của nó: tại một điểm $\mathbf{p}$ ta vẽ vectơ $\mathbf{F}(\mathbf{p})$ với gốc tại $\mathbf{p}$. Các mũi tên của một trường thực tế thường quá dài so với hình vẽ, nên ta vẽ $c \, \mathbf{F}(\mathbf{p})$ với một hệ số cố định $c > 0$ cho cả hình. Trong mặt phẳng ta viết $\mathbf{F} = (P, Q)$, với hai hàm $P, Q \colon U \to \mathbb{R}$, và trong không gian $\mathbf{F} = (P, Q, R)$.

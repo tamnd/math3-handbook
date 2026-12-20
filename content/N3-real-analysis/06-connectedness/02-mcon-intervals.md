@@ -22,6 +22,9 @@ The set $S$ contains $a$ and is bounded above by $b$, so it has a supremum $s$ b
 Both cases are impossible, so $I$ has no separation.
 :::
 
+::: lean thm:mcon-intervals
+:::
+
 ::: figure fig:mcon-supremum-proof {fig=n3-mcon-supremum-proof width=0.85}
 The two cases of the proof. The thick segment from $a$ to $s$ is the set $S$, which lies in $U$. Top: if $s \in U$, an interval about $s$ lies in $U$, and $S$ goes past $s$. Bottom: if $s \in V$, an interval about $s$ lies in $V$ and meets $S$.
 :::
@@ -40,6 +43,9 @@ Let $X$ be a connected metric space and let $f \colon X \to \mathbb{R}$ be conti
 Suppose that $f$ does not take the value $c$. The sets
 $$ U = f^{-1}\big( (-\infty, c) \big) , \qquad V = f^{-1}\big( (c, \infty) \big) $$
 are open by @thm:mcont-open-preimage, they are disjoint, and they cover $X$. One of them contains $x$ and the other contains $y$, unless $c = f(x)$ or $c = f(y)$, and then $c$ is a value of $f$. So $(U, V)$ is a separation of $X$, which is impossible.
+:::
+
+::: lean cor:mcon-ivt
 :::
 
 With $X = [a, b]$, which is connected by @thm:mcon-intervals, this is @thm:intermediate-value of N1. The work of the N1 proof is now in the theorem on intervals, and the corollary itself is a short argument with preimages.

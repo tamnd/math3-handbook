@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dây chuyền cho đạo hàm toàn phần
 source: content/N2-multivariable-calculus/05-chain-rule/01-chain-total.md
-source_hash: "a932768a"
+source_hash: "5d8ca7b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \lVert \mathbf{k}(\mathbf{h}) \rVert \le \lVert A \rVert \, \lVert \mathbf{h}
 Cho $\varepsilon > 0$. Có $\eta > 0$ sao cho $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ khi $\lVert \mathbf{k} \rVert < \eta$; với $\mathbf{k} = \mathbf{0}$ điều này đúng vì $\mathbf{s}(\mathbf{0}) = \mathbf{0}$. Đặt $\delta = \min(\delta_0, \eta / (\lVert A \rVert + 1))$. Với $0 < \lVert \mathbf{h} \rVert < \delta$, @eq:chain-k-bound cho $\lVert \mathbf{k}(\mathbf{h}) \rVert < \eta$, và do đó
 $$ \frac{\lVert \mathbf{s}(\mathbf{k}(\mathbf{h})) \rVert}{\lVert \mathbf{h} \rVert} \le \frac{\varepsilon \lVert \mathbf{k}(\mathbf{h}) \rVert}{\lVert \mathbf{h} \rVert} \le \varepsilon (\lVert A \rVert + 1) . $$
 Vì $\varepsilon$ tùy ý, thương này dần tới 0. Vậy $\mathbf{g} \circ \mathbf{f}$ khả vi tại $\mathbf{a}$ với đạo hàm $BA$.
+:::
+
+::: lean thm:chain-rule-rn
 :::
 
 Vectơ $\mathbf{k}(\mathbf{h})$ có thể bằng $\mathbf{0}$ với một số $\mathbf{h} \ne \mathbf{0}$, chẳng hạn khi $\mathbf{f}$ không đổi dọc theo một đường thẳng. Một chứng minh chia cho $\lVert \mathbf{k}(\mathbf{h}) \rVert$ sẽ thất bại tại những $\mathbf{h}$ như vậy. Chứng minh ở trên không bao giờ chia cho $\lVert \mathbf{k} \rVert$: nó nhân với đại lượng này, trong cận $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$, cận này cũng đúng tại $\mathbf{k} = \mathbf{0}$. Chứng minh trong N1 gặp cùng khó khăn đó với một biến.

@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "a52331b7"
+source_hash: "552d7275"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ và tương tự với ba biến.
 ::: theorem thm:change-of-variables (Đổi biến)
 Cho $U$ và $V$ là các tập mở trong $\mathbb{R}^n$, cho $\boldsymbol{\Phi} \colon U \to V$ là một vi phôi, và cho $D \subseteq U$ compact và đo được Jordan. Khi đó $\boldsymbol{\Phi}(D)$ compact và đo được Jordan, và với mỗi hàm $f$ liên tục trên $\boldsymbol{\Phi}(D)$,
 $$ \int_{\boldsymbol{\Phi}(D)} f = \int_D (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$ {#eq:cov-formula}
+:::
+
+::: lean thm:change-of-variables
 :::
 
 Với hai biến, với $\boldsymbol{\Phi}(u, v) = (x, y)$, công thức có dạng

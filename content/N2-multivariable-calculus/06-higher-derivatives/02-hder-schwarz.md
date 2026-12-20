@@ -29,6 +29,9 @@ $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Now let $h = k \to 0$. Both points tend to $(a, b)$, since they lie in the rectangle with corners $(a, b)$ and $(a + h, b + k)$. By the continuity of $f_{xy}$ and $f_{yx}$ at $(a, b)$, the left side tends to $f_{xy}(a, b)$ and the right side to $f_{yx}(a, b)$. So the two limits agree.
 :::
 
+::: lean thm:schwarz
+:::
+
 In $n$ variables two of the coordinates play the roles of $x$ and $y$ and the others stay fixed. So the theorem gives $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ whenever both mixed partial derivatives are continuous at $\mathbf{a}$.
 
 ::: proposition prop:hessian-symmetric (The Hessian matrix is symmetric)

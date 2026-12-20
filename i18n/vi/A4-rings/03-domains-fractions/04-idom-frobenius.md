@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ Frobenius
 source: content/A4-rings/03-domains-fractions/04-idom-frobenius.md
-source_hash: "a6767a69"
+source_hash: "287506cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $p$ là một số nguyên tố và $0 < k < p$. Khi đó $p$ chia hết $\b
 Ta có $p! = \binom{p}{k} \, k! \, (p - k)!$. Số nguyên tố $p$ chia hết vế trái. Nó không chia hết $k!$ hay $(p - k)!$, là tích của các số nhỏ hơn $p$, theo bổ đề Euclid (@thm:euclid-lemma). Vậy, lại theo bổ đề Euclid, $p$ chia hết $\binom{p}{k}$.
 :::
 
+::: lean lem:idom-binomial-mod-p
+:::
+
 Với $p = 5$ các hệ số là $1, 5, 10, 10, 5, 1$, và bốn hệ số ở giữa là bội của $5$. Với $n = 4$, không phải số nguyên tố, chúng là $1, 4, 6, 4, 1$, và $6$ không phải là bội của $4$.
 
 ## Ánh xạ Frobenius
@@ -32,6 +35,9 @@ Ngoài ra $(ab)^p = a^p b^p$, vì $R$ giao hoán, và $1^p = 1$.
 
 ::: definition def:idom-frobenius (Ánh xạ Frobenius)
 Cho $R$ là một vành giao hoán có đặc số nguyên tố $p$. **Ánh xạ Frobenius** của $R$ là ánh xạ $\operatorname{Fr} : R \to R$ với $\operatorname{Fr}(x) = x^p$.
+:::
+
+::: lean def:idom-frobenius
 :::
 
 ::: proposition prop:idom-frobenius-hom (Ánh xạ Frobenius là một đồng cấu)
@@ -48,6 +54,9 @@ Cho $R$ là một vành giao hoán có đặc số nguyên tố $p$.
 3. Một trường là một miền nguyên, nên $\operatorname{Fr}$ là đơn ánh theo phần 2. Một đơn ánh từ một tập hữu hạn vào chính nó là toàn ánh.
 :::
 
+::: lean prop:idom-frobenius-hom
+:::
+
 Bằng quy nạp, $(a + b)^{p^k} = a^{p^k} + b^{p^k}$ với mọi $k \geq 1$: ánh xạ $x \mapsto x^{p^k}$ là lũy thừa $\operatorname{Fr}^k$ của $\operatorname{Fr}$. Ngoài ra $(a - b)^p = a^p - b^p$, vì $\operatorname{Fr}$ bảo toàn hiệu. Ở đặc số $0$ không có quy tắc như vậy: trong $\mathbb{Z}$, $(1 + 1)^2 = 4 \neq 2$.
 
 ## Định lý Fermat nhỏ
@@ -60,6 +69,9 @@ Cho $p$ là một số nguyên tố. Khi đó $a^p = a$ với mọi $a$ trong $\
 
 ::: proof
 Ánh xạ Frobenius của $\mathbb{F}_p$ là một đồng cấu, nên nó giữ cố định $1$ và bảo toàn tổng. Vậy với $m \geq 0$, $\operatorname{Fr}(m \cdot 1) = \operatorname{Fr}(1 + \dots + 1) = \operatorname{Fr}(1) + \dots + \operatorname{Fr}(1) = m \cdot 1$. Mọi phần tử của $\mathbb{F}_p$ đều là một bội $m \cdot 1$ như vậy.
+:::
+
+::: lean cor:idom-fermat
 :::
 
 Viết thành một phép quy nạp theo $a$, chứng minh nói rằng $(a + 1)^p = a^p + 1 = a + 1$. Tập sách đi kèm đã chứng minh cùng định lý này dưới dạng $a^{p-1} \equiv 1$ với $p \nmid a$ (@thm:fermat-little), bằng một hoán vị của các lớp khác không. Hai dạng là như nhau: nhân với $a$, hoặc giản ước $a$ trong miền nguyên $\mathbb{F}_p$. Vậy [[fermat-little-theorem|định lý Fermat nhỏ]] là một sự kiện về ánh xạ Frobenius, và @exr:idom-gauss-fermat cho phiên bản của Gauss cho chứng minh ở trên.

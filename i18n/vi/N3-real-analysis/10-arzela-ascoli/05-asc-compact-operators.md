@@ -1,7 +1,7 @@
 ---
 title: Các toán tử compact
 source: content/N3-real-analysis/10-arzela-ascoli/05-asc-compact-operators.md
-source_hash: "1473960d"
+source_hash: "d850e83a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Toán tử tích phân của @sec:nsp-operators biến mỗi hàm $f$ của hìn
 
 ::: definition def:asc-compact-operator (Toán tử compact)
 Cho $V$ và $W$ là các không gian định chuẩn, và cho $B = \{ x \in V : \lVert x \rVert \le 1 \}$ là hình cầu đơn vị đóng của $V$. Một ánh xạ tuyến tính $T \colon V \to W$ là một **toán tử compact** khi tập $T(B)$ compact tương đối trong $W$.
+:::
+
+::: lean def:asc-compact-operator
 :::
 
 Ba sự kiện suy ra ngay từ định nghĩa. Thứ nhất, một toán tử compact thì bị chặn, vì một tập compact tương đối thì bị chặn và $\lVert Tx \rVert \le \sup T(B)$ với $\lVert x \rVert \le 1$. Thứ hai, một tập bị chặn $A \subseteq V$ nằm trong một hình cầu $rB$ nào đó, nên $T(A) \subseteq r T(B)$ cũng compact tương đối. Thứ ba, theo @prop:asc-relatively-compact, $T$ compact khi và chỉ khi với mỗi dãy bị chặn $(x_n)$ trong $V$, dãy $(T x_n)$ có một dãy con hội tụ trong $W$. Giới hạn không nhất thiết có dạng $Tx$.
@@ -53,6 +56,9 @@ Cho $V$ là một không gian định chuẩn, và cho $W$ là một không gian
 
 ::: proof
 Theo phần 2 của @prop:asc-relatively-compact, chỉ cần chứng minh $T(B)$ hoàn toàn bị chặn. Cho $\varepsilon > 0$, và lấy $n$ với $\lVert T_n - T \rVert < \varepsilon/2$. Tập $T_n(B)$ compact tương đối, nên nó hoàn toàn bị chặn, và nó có một $\varepsilon/2$-lưới hữu hạn $\{ w_1, \dots, w_m \}$. Cho $x \in B$. Có một $w_j$ với $\lVert T_n x - w_j \rVert < \varepsilon/2$, và $\lVert Tx - T_n x \rVert < \varepsilon/2$. Vậy $\lVert Tx - w_j \rVert < \varepsilon$, và các điểm $w_j$ tạo thành một $\varepsilon$-lưới hữu hạn của $T(B)$.
+:::
+
+::: lean prop:asc-compact-limit
 :::
 
 Điều này cho một chứng minh thứ hai của @thm:asc-integral-operator. Chia $[a, b]$ bởi các điểm $x_i = a + i(b - a)/m$ với $i = 0, \dots, m$, và cho $\varphi_i$ là hàm mũ với $\varphi_i(x_i) = 1$, tuyến tính trên mỗi mảnh và triệt tiêu tại các điểm còn lại. Khi đó $\sum_i \varphi_i = 1$ trên $[a, b]$, và $\varphi_i(x) \ne 0$ chỉ khi $|x - x_i| < (b - a)/m$. Nhân

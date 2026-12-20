@@ -10,6 +10,9 @@ Let $M$ be a finitely generated $R$-module, spanned by $m_1, \dots, m_n$. By @pr
 Let $A$ be an $n \times k$ matrix over $R$, and let $AR^k$ be the submodule of $R^n$ spanned by its columns. The matrix $A$ is a **presentation matrix** of the module $R^n / AR^k$, and of every module isomorphic to it.
 :::
 
+::: lean def:modh-presentation
+:::
+
 The module $R^n/AR^k$ has $n$ generators, the classes of $e_1, \dots, e_n$, and $k$ relations, the columns of $A$. It is the cokernel of the map $R^k \to R^n$, $v \mapsto Av$. In the form of an exact sequence,
 $$ R^k \xrightarrow{\ A\ } R^n \to M \to 0 . $$
 
@@ -32,6 +35,9 @@ Let $A$ be an $n \times k$ matrix over $R$, and let $P$ and $Q$ be invertible ma
 
 ::: proof
 Since $Q$ is invertible, $v \mapsto Qv$ maps $R^k$ onto $R^k$, so $(AQ)R^k = A(QR^k) = AR^k$. The map $v \mapsto Pv$ is an automorphism of $R^n$, and it maps $AR^k$ onto $PAR^k$. So it induces an isomorphism $R^n/AR^k \to R^n/PAR^k$, by the first isomorphism theorem applied to $R^n \to R^n/PAR^k$, $v \mapsto Pv + PAR^k$. Apply this to $AQ$ in place of $A$.
+:::
+
+::: lean prop:modh-change-presentation
 :::
 
 Over $\mathbb{Z}$ the invertible matrices are those with determinant $\pm 1$ (@prop:modh-free-matrices). So the elementary operations of A3, Chapter 8 are allowed. They swap two rows or two columns, add an integer multiple of one row or column to another, and change the sign of a row or a column. The Smith form of A3 (@thm:fab-smith) uses them to make $A$ diagonal, and then the module is read off as in Example 3. Chapter 9 does the same over every principal ideal domain.

@@ -1,7 +1,7 @@
 ---
 title: Các iđêan nguyên tố cùng nhau
 source: content/A4-rings/07-chinese-remainder-rings/01-rcrt-coprime.md
-source_hash: "f09e52de"
+source_hash: "496ddb78"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong F1 hai số nguyên $m$ và $n$ nguyên tố cùng nhau khi $\gcd(m, n) = 
 
 ::: definition def:rcrt-coprime (Các iđêan nguyên tố cùng nhau)
 Cho $R$ là một vành giao hoán. Hai iđêan $I$ và $J$ của $R$ là **các iđêan nguyên tố cùng nhau** khi $I + J = R$. Các iđêan $I_1, \dots, I_k$ đôi một nguyên tố cùng nhau khi $I_i + I_j = R$ với mọi $i \neq j$.
+:::
+
+::: lean def:rcrt-coprime
 :::
 
 Tổng $I + J$ là một iđêan (@prop:rng-ideal-operations), và một iđêan chứa $1$ là toàn bộ vành. Vậy $I$ và $J$ nguyên tố cùng nhau khi và chỉ khi có các phần tử $a \in I$ và $b \in J$ với
@@ -60,6 +63,9 @@ Cho $I$, $J$, $J_1, \dots, J_k$ là các iđêan của một vành giao hoán $R
 3. Áp dụng phần 2 cho $I$ và $n$ bản sao của $J$: khi đó $I$ và $J^n$ nguyên tố cùng nhau. Áp dụng phần 2 lần nữa cho $J^n$ và $m$ bản sao của $I$.
 :::
 
+::: lean lem:rcrt-coprime-product
+:::
+
 ## Tích và giao
 
 Với mọi iđêan, $IJ \subseteq I \cap J$ (@prop:rng-ideal-operations). Bao hàm này có thể là thực sự. Trong $\mathbb{Z}$, $4\mathbb{Z} \cdot 6\mathbb{Z} = 24\mathbb{Z}$, trong khi $4\mathbb{Z} \cap 6\mathbb{Z} = 12\mathbb{Z}$, các bội của bội chung nhỏ nhất. Với các iđêan nguyên tố cùng nhau, hai tập này bằng nhau.
@@ -76,6 +82,9 @@ Số hạng $ca = ac$ nằm trong $IJ$, vì $a \in I$ và $c \in J$. Số hạng
 
 Với $k$ iđêan ta dùng quy nạp theo $k$. Trường hợp $k = 2$ đã xong. Cho $k \geq 3$, và giả sử $I_1 \cdots I_{k-1} = I_1 \cap \dots \cap I_{k-1}$. Theo @lem:rcrt-coprime-product, $I_k$ nguyên tố cùng nhau với tích $I_1 \cdots I_{k-1}$. Trường hợp $k = 2$ cho
 $$ I_1 \cdots I_{k-1} I_k = (I_1 \cdots I_{k-1}) \cap I_k = I_1 \cap \dots \cap I_k . $$
+:::
+
+::: lean prop:rcrt-product-inter
 :::
 
 Trong $\mathbb{Z}$ mệnh đề nói rằng $\operatorname{lcm}(m, n) = mn$ khi $\gcd(m, n) = 1$. Trong $F[x]$ nó nói rằng nếu $f$ và $g$ không có nhân tử chung, thì mọi bội chung của $f$ và $g$ đều là bội của $fg$.

@@ -1,13 +1,16 @@
 ---
 title: Đường cong tham số hóa
 source: content/N2-multivariable-calculus/03-curves/01-cur-parametrized.md
-source_hash: "58379561"
+source_hash: "55a140f7"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:parametrized-curve (Đường cong tham số hóa)
 Một **đường cong tham số hóa** trong $\mathbb{R}^n$ là một ánh xạ liên tục $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ trên một khoảng $I$ của $\mathbb{R}$. Các tọa độ của nó là các hàm $\gamma_1, \dots, \gamma_n \colon I \to \mathbb{R}$ với $\boldsymbol{\gamma}(t) = (\gamma_1(t), \dots, \gamma_n(t))$. Tập $\boldsymbol{\gamma}(I)$ là [vết]{.idx} của đường cong.
+:::
+
+::: lean def:parametrized-curve
 :::
 
 Khi $I = [0, 1]$ một đường cong tham số hóa là một đường đi theo nghĩa của @def:path-connected. Ta gọi tắt là đường cong. Biến $t$ là tham số; trong nhiều ví dụ nó là thời gian.

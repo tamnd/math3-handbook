@@ -8,10 +8,16 @@ A set splits into two pieces when we can put each piece in an open set of its ow
 A **separation** of a metric space $X$ is a pair $(U, V)$ of open sets of $X$ that are disjoint and nonempty, with $U \cup V = X$.
 :::
 
+::: lean def:mcon-separation
+:::
+
 The two sets of a separation are complements of each other, so each of them is closed as well as open. So a separation is the same as a set $U$ that is open and closed, with $U \ne \emptyset$ and $U \ne X$, together with its complement $V = X \setminus U$.
 
 ::: definition def:mcon-connected (Connected set)
 A metric space $X$ is **connected** when it has no separation. A subset $A$ of a metric space is a **connected set** when $A$ with the subspace metric is a connected space.
+:::
+
+::: lean def:mcon-connected
 :::
 
 The empty space is connected, and so is each space with one point. By @prop:mtop-relatively-open, the open sets of the subspace $A$ are the sets $A \cap U$ with $U$ open in $X$. So $A$ is not connected exactly when there are open sets $U$ and $V$ of $X$ with
@@ -43,6 +49,9 @@ For a metric space $X$, the following are equivalent.
 *(2) implies (3).* The sets $\{ 0 \}$ and $\{ 1 \}$ are open in $\{ 0, 1 \}$, since the balls of radius $\tfrac12$ about the two points are the points themselves. So $f^{-1}(\{ 0 \})$ and $f^{-1}(\{ 1 \})$ are open by @thm:mcont-open-preimage, and they are complements of each other. So $f^{-1}(\{ 0 \})$ is open and closed. By (2) it is $X$ or $\emptyset$, and $f$ is constant.
 
 *(3) implies (1).* Let $(U, V)$ be a separation. The map that is $0$ on $U$ and $1$ on $V$ is continuous, since the preimage of each subset of $\{ 0, 1 \}$ is one of the open sets $\emptyset$, $U$, $V$ and $X$. It is not constant, against (3).
+:::
+
+::: lean prop:mcon-two-values
 :::
 
 Part 3 holds for maps to any space with the discrete metric. A continuous map from a connected space to such a space is constant: if $f$ took two values, the preimage of one of them would be open and closed.

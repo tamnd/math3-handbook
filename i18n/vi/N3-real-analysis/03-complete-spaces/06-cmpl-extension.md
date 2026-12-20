@@ -1,7 +1,7 @@
 ---
 title: Thác triển ánh xạ lên bổ sung đầy đủ
 source: content/N3-real-analysis/03-complete-spaces/06-cmpl-extension.md
-source_hash: "d44bda81"
+source_hash: "26ee8ea5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $x \in X$. Vì $A$ trù mật, @thm:mtop-closure-limits cho một dãy $a_n 
 Ánh xạ $g$ liên tục đều. Cho $\varepsilon > 0$, và cho $\delta$ ứng với $\varepsilon$ đối với $f$. Cho $d(x, x') < \delta$, và chọn $a_n \to x$ và $a'_n \to x'$ trong $A$. Khi đó $d(a_n, a'_n) \to d(x, x') < \delta$, nên $d(a_n, a'_n) < \delta$ khi $n$ lớn, và khi đó $d_Y(f(a_n), f(a'_n)) < \varepsilon$. Qua giới hạn, $d_Y(g(x), g(x')) \le \varepsilon$. Vậy $\delta$ ứng với $2\varepsilon$ đối với $g$.
 
 Về tính duy nhất, cho $h \colon X \to Y$ liên tục đều với $h = f$ trên $A$. Nếu $a_n \to x$ với $a_n \in A$, thì $d(a_n, x) < \delta$ khi $n$ lớn cho $d_Y(h(a_n), h(x)) < \varepsilon$, nên $h(a_n) \to h(x)$. Nhưng $h(a_n) = f(a_n) \to g(x)$. Vậy $h(x) = g(x)$.
+:::
+
+::: lean thm:cmpl-extension
 :::
 
 Chứng minh tính duy nhất chỉ dùng việc $h$ giữ các giới hạn của dãy. Vậy thác triển là duy nhất ngay cả trong số các ánh xạ liên tục của Chương 5. Định lý không còn đúng khi không có tính liên tục đều, như ví dụ tiếp theo cho thấy.

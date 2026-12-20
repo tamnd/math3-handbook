@@ -1,7 +1,7 @@
 ---
 title: Tích phân đường
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "e6617f4d"
+source_hash: "18eb5d2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,6 +129,9 @@ Cho $\mathbf{F}$ và $\mathbf{G}$ là các trường vectơ liên tục trên m�
 
 ::: proof
 Phần 1 là tính tuyến tính của tích phân trên mỗi khúc. Với phần 2, đường cong nối trên $[a, b + d - c]$ là $\boldsymbol{\gamma}_1$ trên $[a, b]$ và $t \mapsto \boldsymbol{\gamma}_2(t - b + c)$ trên $[b, b + d - c]$. Tích phân trên khoảng thứ hai là tích phân của $\boldsymbol{\gamma}_2$ trên $[c, d]$ sau phép tịnh tiến $u = t - b + c$, có $du = dt$. Với phần 3, bất đẳng thức Cauchy-Schwarz cho $|\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)| \le M \lVert \boldsymbol{\gamma}'(t) \rVert$. Lấy tích phân trên mỗi khúc rồi cộng lại. Tổng các tích phân của $\lVert \boldsymbol{\gamma}' \rVert$ là $L$ theo @thm:arc-length-integral.
+:::
+
+::: lean prop:li-rules
 :::
 
 ## Đường cong cho bởi các điểm

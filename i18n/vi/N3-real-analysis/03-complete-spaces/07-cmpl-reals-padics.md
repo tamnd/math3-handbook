@@ -1,7 +1,7 @@
 ---
 title: Các số thực và các số p-adic
 source: content/N3-real-analysis/03-complete-spaces/07-cmpl-reals-padics.md
-source_hash: "ba513bf5"
+source_hash: "160c10ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cố định một số nguyên tố $p$. Theo Chương 1, khoảng cách $p$-ad
 
 ::: definition def:cmpl-p-adic-numbers (Số p-adic)
 Bổ sung đầy đủ của $\mathbb{Q}$ đối với khoảng cách $p$-adic là không gian $\mathbb{Q}_p$ của **các số p-adic**. Hình cầu đóng đơn vị $\mathbb{Z}_p = \{ \xi \in \mathbb{Q}_p : |\xi|_p \le 1 \}$ là tập các **số nguyên p-adic**. Ở đây $|\xi|_p$ là khoảng cách từ $\xi$ đến $0$ trong $\mathbb{Q}_p$.
+:::
+
+::: lean def:cmpl-p-adic-numbers
 :::
 
 Tổng và tích của các số hữu tỉ thác triển lên $\mathbb{Q}_p$ như với các số thực. Tổng của các lớp của $(x_n)$ và $(y_n)$ là lớp của $(x_n + y_n)$, và tích là lớp của $(x_n y_n)$. Với các phép toán này, $\mathbb{Q}_p$ là một trường, và các quy tắc $|\xi \eta|_p = |\xi|_p |\eta|_p$ và $|\xi + \eta|_p \le \max(|\xi|_p, |\eta|_p)$ đúng ở đó (@exr:cmpl-qp-field). Nói riêng, $\mathbb{Q}_p$ là một không gian siêu mêtric. Trường $\mathbb{Q}_p$ khác $\mathbb{R}$ theo nhiều cách. Phần cuối của mục này cho thấy một cách: trong $\mathbb{Q}_5$ số $-1$ có một căn bậc hai, nên $\mathbb{Q}_5$ không phải là một trường sắp thứ tự.
@@ -46,6 +49,9 @@ $$ x_{k+1}^2 + 1 = 5^k (c + 2 x_k t) + t^2 5^{2k} . $$
 Số hạng cuối chia hết cho $5^{k+1}$, nên ta cần $c + 2 x_k t \equiv 0 \pmod 5$. Vì $2 x_k \equiv 4 \equiv -1 \pmod 5$, điều kiện là $c - t \equiv 0$, và $t$ là số dư của $c$ modulo $5$. Điều này cho $x_{k+1}$, và $x_{k+1} \equiv x_k \equiv 2 \pmod 5$. Với $x_1 = 2$ ta có $c = 1$, nên $t = 1$ và $x_2 = 7$. Tiếp theo $50 = 25 \cdot 2$ cho $t = 2$ và $x_3 = 57$, và $3250 = 125 \cdot 26$ cho $t = 1$ và $x_4 = 182$.
 
 Theo cách dựng, $|x_{k+1} - x_k|_5 \le 5^{-k}$, nên $(x_k)$ là một dãy Cauchy theo @prop:cmpl-geometric-steps, với một giới hạn $\xi$ trong $\mathbb{Q}_5$. Mỗi $x_k$ là một số nguyên, nên $|x_k|_5 \le 1$ và $|\xi|_5 \le 1$. Tích trong $\mathbb{Q}_5$ là lớp của các tích, nên $\xi^2 + 1$ là giới hạn của $x_k^2 + 1$. Vì $|x_k^2 + 1|_5 \le 5^{-k} \to 0$, giới hạn này bằng $0$, và $\xi^2 = -1$.
+:::
+
+::: lean prop:cmpl-hensel-five
 :::
 
 Các chữ số của $\xi$ trong cơ số 5 là các số $t$ của chứng minh, như trong @fig:cmpl-five-adic-digits:

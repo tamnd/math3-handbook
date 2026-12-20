@@ -10,6 +10,9 @@ A space with a separation falls into pieces. This section finds the largest conn
 Let $X$ be a metric space and let $x \in X$. The **component** of $x$ is the union $C(x)$ of all connected subsets of $X$ that contain $x$.
 :::
 
+::: lean def:mcon-component
+:::
+
 ::: theorem thm:mcon-components (Components)
 Let $X$ be a metric space.
 
@@ -27,6 +30,9 @@ Let $X$ be a metric space.
 *Part 3.* A connected set $A$ that contains a point $x$ lies in $C(x)$ by part 1.
 
 *Part 4.* The closure of $C(x)$ is connected by @prop:mcon-closure, and it contains $x$. So it lies in $C(x)$, and $C(x)$ is closed. If there are finitely many components, the complement of one of them is the union of the others. It is a finite union of closed sets, and so it is closed. So the component is open.
+:::
+
+::: lean thm:mcon-components
 :::
 
 @fig:mcon-components shows a set with three components.
@@ -47,6 +53,9 @@ The last part of @thm:mcon-components needs finitely many components. In the nex
 
 ::: definition def:mcon-totally-disconnected (Totally disconnected space)
 A metric space is **totally disconnected** when each of its components is a single point.
+:::
+
+::: lean def:mcon-totally-disconnected
 :::
 
 Equivalently, no connected subset has two or more points. A connected subset $A$ of a subspace $Y \subseteq X$ is connected as a subset of $X$, since it has the same metric. We use this in the examples.

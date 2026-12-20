@@ -10,6 +10,9 @@ The words of A1 carry over. A family $(e_i)_{i \in I}$ of elements of an $R$-mod
 An $R$-module is a **free module** when it has a basis.
 :::
 
+::: lean def:modh-free
+:::
+
 If $(e_i)$ is a basis of $M$, then each $m \in M$ is a combination of the $e_i$ in exactly one way, as in A1. So $M$ is isomorphic to the direct sum of copies of $R$, one for each $i$. When the basis has $n$ elements, $M \cong R^n$.
 
 ::: example ex:modh-free (Free and not free)
@@ -37,6 +40,9 @@ Let $M$ be a free $R$-module with basis $(e_i)_{i \in I}$, and let $N$ be an $R$
 Each $m \in M$ is $\sum_i r_i e_i$ for exactly one family $(r_i)$ with only finitely many $r_i \neq 0$. Put $\varphi(m) = \sum_i r_i n_i$. This is well defined by the uniqueness of the $r_i$. It is a homomorphism, since the coefficients of $m + m'$ and of $rm$ are $r_i + r'_i$ and $r r_i$. It sends $e_i$ to $n_i$. Any homomorphism $\psi$ with $\psi(e_i) = n_i$ has $\psi(m) = \sum_i r_i \psi(e_i) = \varphi(m)$, so $\varphi$ is the only one.
 :::
 
+::: lean thm:modh-free-universal
+:::
+
 The theorem shows that every module is a quotient of a free module.
 
 ::: proposition prop:modh-quotient-of-free (Every module is a quotient of a free module)
@@ -45,6 +51,9 @@ Let $(m_i)_{i \in I}$ be a family that spans the $R$-module $M$, and let $F$ be 
 
 ::: proof
 The map $\pi$ exists by @thm:modh-free-universal. Its image contains every $m_i$, so it is $M$. Apply the first isomorphism theorem (@thm:modh-isomorphism-theorems).
+:::
+
+::: lean prop:modh-quotient-of-free
 :::
 
 ## Matrices
@@ -57,6 +66,9 @@ The map $A \mapsto (v \mapsto Av)$ is an isomorphism of $R$-modules from the $n 
 
 ::: proof
 By @thm:modh-free-universal each homomorphism comes from exactly one matrix, its matrix of columns $\varphi(e_j)$. The sums, scalar multiples and composites match, as in A1. For the last part, the determinant and the adjugate are defined over every commutative ring by the same formulas as over a field. The identities $\det(AB) = \det A \det B$ and $A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A) I$ hold there too. Each entry of each side is a polynomial in the entries of $A$ and $B$, with integer coefficients. The two sides agree for all real entries, so they are equal as polynomials, and then they agree for entries in any commutative ring. If $\det A = u$ is a unit, then $u^{-1}\operatorname{adj}(A)$ is an inverse of $A$. If $AB = I$, then $\det A \det B = 1$, so $\det A$ is a unit.
+:::
+
+::: lean prop:modh-free-matrices
 :::
 
 So the automorphisms of $\mathbb{Z}^n$ are the integer matrices with determinant $\pm 1$, as in A3 (@prop:fab-unimodular). Over $F[x]$ they are the polynomial matrices whose determinant is a nonzero constant.
@@ -79,8 +91,14 @@ Let $\varphi: R^m \to R^n$ be an isomorphism. It maps $\mathfrak{m}R^m$ into $\m
 If $M$ has bases with $m$ and with $n$ elements, then $R^m \cong M \cong R^n$, and so $m = n$.
 :::
 
+::: lean thm:modh-rank
+:::
+
 ::: definition def:modh-rank (Rank of a free module)
 The **rank of a free module** $M$ with a finite basis is the number of elements of a basis.
+:::
+
+::: lean def:modh-rank
 :::
 
 For $R = \mathbb{Z}$ the rank is the rank of a free abelian group (A3, @thm:fab-rank-invariant). The proof there reduces modulo $2$, which is the same proof with $\mathfrak{m} = 2\mathbb{Z}$.
@@ -97,6 +115,9 @@ The $\mathbb{Z}$-module $\mathbb{Q}$ is not free.
 Any two nonzero elements $a/b$ and $c/d$ of $\mathbb{Q}$ are linearly dependent over $\mathbb{Z}$:
 $$ bc \cdot \frac{a}{b} - ad \cdot \frac{c}{d} = ac - ac = 0 , $$
 and $bc \neq 0$. So a basis of $\mathbb{Q}$ has at most one element. It is not empty, since $\mathbb{Q} \neq 0$. If $\{q\}$ were a basis, then $q \neq 0$ and $\mathbb{Q} = \mathbb{Z}q$. But $q/2 \notin \mathbb{Z}q$, since $q/2 = nq$ gives $n = 1/2$.
+:::
+
+::: lean prop:modh-q-not-free
 :::
 
 @fig:modh-q-not-free shows the idea of the proof. Every cyclic submodule $\mathbb{Z}q$ misses $q/2$, and the chain $\mathbb{Z} \subset \tfrac12\mathbb{Z} \subset \tfrac14\mathbb{Z} \subset \cdots$ never stops inside $\mathbb{Q}$. The same proof shows that $\mathbb{Q}$ is not finitely generated over $\mathbb{Z}$ (@exr:modh-q-not-free).

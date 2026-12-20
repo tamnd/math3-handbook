@@ -1,7 +1,7 @@
 ---
 title: Tổng trực tiếp và tích trực tiếp
 source: content/A4-rings/08-modules/04-modh-direct-sums.md
-source_hash: "09494ca7"
+source_hash: "1eb94033"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:modh-direct-sum (Tổng trực tiếp của các môđun)
 Cho $M_1, \dots, M_k$ là các $R$-môđun. **Tổng trực tiếp của các môđun** $M_1 \oplus \dots \oplus M_k$ là tập các bộ $(m_1, \dots, m_k)$ với $m_i \in M_i$, với phép cộng và phép nhân với vô hướng theo từng thành phần.
+:::
+
+::: lean def:modh-direct-sum
 :::
 
 Các tiên đề đúng theo từng thành phần. Môđun $R^n$ là tổng trực tiếp của $n$ bản sao của $R$. Với hai môđun, các ánh xạ
@@ -28,6 +31,9 @@ Cho $N$ và $K$ là các môđun con của $M$ với $N + K = M$ và $N \cap K =
 
 ::: proof
 Ánh xạ $\alpha$ là một đồng cấu, và nó là toàn ánh vì $N + K = M$. Nếu $\alpha(n, k) = 0$, thì $n = -k$ nằm trong $N \cap K = 0$, nên $n = k = 0$. Vậy $\alpha$ là đơn ánh (@prop:modh-kernel-image). Câu cuối phát biểu lại rằng $\alpha$ là một song ánh.
+:::
+
+::: lean prop:modh-internal
 :::
 
 Khi $N + K = M$ và $N \cap K = 0$ ta viết $M = N \oplus K$, và gọi nó là một tổng trực tiếp trong. Khi đó $K$ là một *phần bù* của $N$, và $N$ là một *hạng tử trực tiếp* của $M$.
@@ -57,6 +63,9 @@ Một môđun con $N$ của $M$ là một hạng tử trực tiếp của $M$ kh
 
 ::: proof
 Nếu $M = N \oplus K$, viết $m = n + k$ và đặt $p(m) = n$. Ánh xạ này được xác định tốt theo @prop:modh-internal, nó là một đồng cấu, và $p(n) = n$ với $n \in N$. Ngược lại, cho $p$, và đặt $K = \ker p$. Mỗi $m$ bằng $p(m) + (m - p(m))$, với $p(m) \in N$ và $p(m - p(m)) = p(m) - p(m) = 0$. Vậy $N + K = M$. Nếu $n \in N \cap K$, thì $n = p(n) = 0$. Vậy $M = N \oplus K$.
+:::
+
+::: lean prop:modh-summand
 :::
 
 Một tổng trực tiếp cũng được cố định bởi các ánh xạ đi vào và đi ra. Một đồng cấu $M \oplus N \to P$ là một cặp đồng cấu $M \to P$ và $N \to P$, và một đồng cấu $P \to M \oplus N$ là một cặp $P \to M$ và $P \to N$. Viết bằng ký hiệu,

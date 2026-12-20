@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/11-banach-derivatives/exercises.md
-source_hash: "0dfc009b"
+source_hash: "6f3bd033"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Dùng chương trình `newtonbvp` của @sec:bder-newton, hoặc chương trình
 
 ::: exercise exr:bder-lean {level=2 lean=true}
 Trong Mathlib một ánh xạ song tuyến tính bị chặn là `IsBoundedBilinearMap 𝕜 b` với một ánh xạ `b : E × F → G`, và đạo hàm của nó tại `p` là `h.deriv p`. Phát biểu và chứng minh trong Lean rằng một ánh xạ song tuyến tính bị chặn có đạo hàm @eq:bder-bilinear tại mỗi điểm, và áp dụng nó cho tích của các số thực. Dùng `IsBoundedBilinearMap.hasFDerivAt` và `isBoundedBilinearMap_mul`.
+:::
+
+::: lean exr:bder-lean
 :::
 
 ::: exercise exr:bder-global-inverse {level=3}

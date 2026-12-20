@@ -1,7 +1,7 @@
 ---
 title: Đặc số
 source: content/A4-rings/03-domains-fractions/03-idom-characteristic.md
-source_hash: "7cb4c2dd"
+source_hash: "1a6e8ebe"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Khung bên trái của @fig:idom-characteristic cho thấy vì sao $6$ không th
 Cho $R$ là một miền nguyên với $n = \operatorname{char} R > 0$. Khi đó $n \neq 1$, vì $1 \neq 0$ trong $R$. Cho $n = ab$ với các số nguyên $1 \leq a, b \leq n$. Khi đó $(a \cdot 1)(b \cdot 1) = (ab) \cdot 1 = 0$, nên $a \cdot 1 = 0$ hoặc $b \cdot 1 = 0$. Theo cách chọn $n$, điều này cho $a = n$ hoặc $b = n$. Vậy $n$ không có ước nào khác $1$ và $n$, và $n$ là số nguyên tố.
 :::
 
+::: lean thm:idom-characteristic
+:::
+
 Một chứng minh thứ hai dùng ảnh của $\chi$. Nó là một vành con của miền nguyên $R$, nên nó là một miền nguyên, và nó đẳng cấu với $\mathbb{Z}/n$. Theo @thm:rquo-prime-maximal, khi đó $(n)$ là một iđêan nguyên tố của $\mathbb{Z}$, nên $n = 0$ hoặc $n$ là một số nguyên tố. Chứng minh cho trường trong A2 là chứng minh thứ nhất. Nó chỉ dùng nghịch đảo để chỉ ra rằng một trường không có ước của không.
 
 Định lý không còn đúng với các vành có ước của không, như $\mathbb{Z}/6$ cho thấy. Chiều ngược lại cũng sai: $\mathbb{Z}/5 \times \mathbb{Z}/5$ có đặc số nguyên tố $5$, nhưng $(1, 0)(0, 1) = (0, 0)$.
@@ -61,6 +64,9 @@ Một miền nguyên hữu hạn $R$ là một trường có đặc số $p$ v�
 
 ::: proof
 $R$ là một trường theo @thm:idom-finite-domain-field. Đặc số của nó dương theo @pit:idom-char-not-size, nên nó là một số nguyên tố $p$ theo @thm:idom-characteristic. Là một không gian vectơ trên $\mathbb{F}_p$ có số chiều $k$ nào đó, $R$ có $p^k$ phần tử.
+:::
+
+::: lean cor:idom-finite-domain-size
 :::
 
 Vậy không có miền nguyên nào có $6$ hoặc $10$ phần tử. Với một trường $F$, A2 gọi trường con nhỏ nhất của $F$ là [[prime-field|trường nguyên tố]] (@def:fld-prime-field). Nó là $\mathbb{F}_p$ ở đặc số $p$, và là $\mathbb{Q}$ ở đặc số $0$. Một miền nguyên $R$ có đặc số $0$ chứa một bản sao của $\mathbb{Z}$, nhưng không nhất thiết chứa $\mathbb{Q}$: $\mathbb{Z}$ là một ví dụ. @sec:idom-universal chỉ ra rằng trường các thương của một $R$ như vậy chứa $\mathbb{Q}$.

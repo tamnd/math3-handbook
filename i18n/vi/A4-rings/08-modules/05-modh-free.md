@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do
 source: content/A4-rings/08-modules/05-modh-free.md
-source_hash: "7238cda1"
+source_hash: "1963dbcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các thuật ngữ của A1 được chuyển sang. Một họ $(e_i)_{i \in I}$
 
 ::: definition def:modh-free (Môđun tự do)
 Một $R$-môđun là một **môđun tự do** khi nó có một cơ sở.
+:::
+
+::: lean def:modh-free
 :::
 
 Nếu $(e_i)$ là một cơ sở của $M$, thì mỗi $m \in M$ là một tổ hợp của các $e_i$ theo đúng một cách, như trong A1. Vậy $M$ đẳng cấu với tổng trực tiếp của các bản sao của $R$, mỗi bản cho một $i$. Khi cơ sở có $n$ phần tử, $M \cong R^n$.
@@ -41,6 +44,9 @@ Cho $M$ là một $R$-môđun tự do với cơ sở $(e_i)_{i \in I}$, và cho 
 Mỗi $m \in M$ bằng $\sum_i r_i e_i$ với đúng một họ $(r_i)$ chỉ có hữu hạn $r_i \neq 0$. Đặt $\varphi(m) = \sum_i r_i n_i$. Ánh xạ này được xác định tốt nhờ tính duy nhất của các $r_i$. Nó là một đồng cấu, vì các hệ số của $m + m'$ và của $rm$ là $r_i + r'_i$ và $r r_i$. Nó biến $e_i$ thành $n_i$. Mọi đồng cấu $\psi$ với $\psi(e_i) = n_i$ có $\psi(m) = \sum_i r_i \psi(e_i) = \varphi(m)$, nên $\varphi$ là đồng cấu duy nhất.
 :::
 
+::: lean thm:modh-free-universal
+:::
+
 Định lý cho thấy mọi môđun là một thương của một môđun tự do.
 
 ::: proposition prop:modh-quotient-of-free (Mọi môđun là một thương của một môđun tự do)
@@ -49,6 +55,9 @@ Cho $(m_i)_{i \in I}$ là một họ sinh ra $R$-môđun $M$, và cho $F$ tự d
 
 ::: proof
 Ánh xạ $\pi$ tồn tại theo @thm:modh-free-universal. Ảnh của nó chứa mọi $m_i$, nên nó là $M$. Áp dụng định lý đẳng cấu thứ nhất (@thm:modh-isomorphism-theorems).
+:::
+
+::: lean prop:modh-quotient-of-free
 :::
 
 ## Ma trận
@@ -61,6 +70,9 @@ Một đồng cấu $\varphi: R^m \to R^n$ được cố định bởi các cộ
 
 ::: proof
 Theo @thm:modh-free-universal mỗi đồng cấu đến từ đúng một ma trận, ma trận gồm các cột $\varphi(e_j)$ của nó. Tổng, bội vô hướng và phép hợp khớp nhau, như trong A1. Với phần cuối, định thức và ma trận phụ hợp được định nghĩa trên mọi vành giao hoán bằng cùng các công thức như trên một trường. Các đồng nhất thức $\det(AB) = \det A \det B$ và $A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A) I$ cũng đúng ở đó. Mỗi phần tử của mỗi vế là một đa thức theo các phần tử của $A$ và $B$, với hệ số nguyên. Hai vế bằng nhau với mọi phần tử thực, nên chúng bằng nhau như các đa thức, và do đó chúng bằng nhau với các phần tử trong một vành giao hoán bất kỳ. Nếu $\det A = u$ là một phần tử khả nghịch, thì $u^{-1}\operatorname{adj}(A)$ là một nghịch đảo của $A$. Nếu $AB = I$, thì $\det A \det B = 1$, nên $\det A$ là một phần tử khả nghịch.
+:::
+
+::: lean prop:modh-free-matrices
 :::
 
 Vậy các tự đẳng cấu của $\mathbb{Z}^n$ là các ma trận nguyên có định thức $\pm 1$, như trong A3 (@prop:fab-unimodular). Trên $F[x]$ chúng là các ma trận đa thức có định thức là một hằng số khác không.
@@ -83,8 +95,14 @@ Cho $\varphi: R^m \to R^n$ là một đẳng cấu. Nó biến $\mathfrak{m}R^m$
 Nếu $M$ có các cơ sở với $m$ và với $n$ phần tử, thì $R^m \cong M \cong R^n$, và do đó $m = n$.
 :::
 
+::: lean thm:modh-rank
+:::
+
 ::: definition def:modh-rank (Hạng của môđun tự do)
 **Hạng của môđun tự do** $M$ có một cơ sở hữu hạn là số phần tử của một cơ sở.
+:::
+
+::: lean def:modh-rank
 :::
 
 Với $R = \mathbb{Z}$, hạng là hạng của một nhóm abel tự do (A3, @thm:fab-rank-invariant). Chứng minh ở đó rút gọn modulo $2$, đó là cùng chứng minh này với $\mathfrak{m} = 2\mathbb{Z}$.
@@ -101,6 +119,9 @@ $\mathbb{Z}$-môđun $\mathbb{Q}$ không tự do.
 Hai phần tử khác không bất kỳ $a/b$ và $c/d$ của $\mathbb{Q}$ phụ thuộc tuyến tính trên $\mathbb{Z}$:
 $$ bc \cdot \frac{a}{b} - ad \cdot \frac{c}{d} = ac - ac = 0 , $$
 và $bc \neq 0$. Vậy một cơ sở của $\mathbb{Q}$ có tối đa một phần tử. Nó không rỗng, vì $\mathbb{Q} \neq 0$. Nếu $\{q\}$ là một cơ sở, thì $q \neq 0$ và $\mathbb{Q} = \mathbb{Z}q$. Nhưng $q/2 \notin \mathbb{Z}q$, vì $q/2 = nq$ cho $n = 1/2$.
+:::
+
+::: lean prop:modh-q-not-free
 :::
 
 @fig:modh-q-not-free cho thấy ý tưởng của chứng minh. Mọi môđun con cyclic $\mathbb{Z}q$ đều thiếu $q/2$, và dãy $\mathbb{Z} \subset \tfrac12\mathbb{Z} \subset \tfrac14\mathbb{Z} \subset \cdots$ không bao giờ dừng bên trong $\mathbb{Q}$. Cùng chứng minh đó cho thấy $\mathbb{Q}$ không hữu hạn sinh trên $\mathbb{Z}$ (@exr:modh-q-not-free).

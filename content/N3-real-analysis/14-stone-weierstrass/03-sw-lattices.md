@@ -28,6 +28,9 @@ So $g_n \to |f|$ uniformly, and $|f| \in \overline A$. For $f = 0$ the claim hol
 Now let $f \in \overline A$. By @prop:sw-closure-algebra, $\overline A$ is an algebra, and the first part applied to $\overline A$ gives $|f| \in \overline{\overline A} = \overline A$.
 :::
 
+::: lean prop:sw-square-root
+:::
+
 The proof gives an algorithm. On a grid of points $t_i$ in $[0, 1]$ we run the iteration at each point and record the largest error.
 
 ::: algorithm alg:sw-square-root (The iteration for the square root)
@@ -66,6 +69,9 @@ Two functions $f$ and $g$ on $[0, 1]$ (thin lines) and their maximum $\max(f, g)
 A set $L \subseteq C(K)$ is a **lattice of functions** when $\max(f, g) \in L$ and $\min(f, g) \in L$ for all $f, g \in L$.
 :::
 
+::: lean def:sw-lattice
+:::
+
 By induction, a lattice contains the maximum and the minimum of each finite family of its elements. By @prop:sw-square-root and @eq:sw-max-min, the closure of a subalgebra of $C(K)$ is a lattice. The polynomials on $[0, 1]$ do not form a lattice, but their closure does.
 
 ## The lattice form of the theorem
@@ -84,6 +90,9 @@ is open, since $h_y - f$ is continuous, and it contains $y$. The sets $U_y$ cove
 The set
 $$ V_x = \{ t \in K : g_x(t) < f(t) + \varepsilon \} $$
 is open and contains $x$. Finitely many of these sets, $V_{x_1}, \dots, V_{x_k}$, cover $K$. Let $g = \min(g_{x_1}, \dots, g_{x_k})$. Then $g \in L$. Each $g_{x_i}$ exceeds $f - \varepsilon$, so $g > f - \varepsilon$. Each $t$ lies in some $V_{x_i}$, so $g(t) \le g_{x_i}(t) < f(t) + \varepsilon$. So $|f(t) - g(t)| < \varepsilon$ for all $t$. The continuous function $|f - g|$ takes its maximum on $K$ (@thm:mcont-extreme-value), so $\lVert f - g \rVert_\infty < \varepsilon$.
+:::
+
+::: lean thm:sw-lattice
 :::
 
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}

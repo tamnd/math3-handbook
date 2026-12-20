@@ -1,7 +1,7 @@
 ---
 title: Tính bị chặn đều
 source: content/N3-real-analysis/09-baire/06-baire-uniform-boundedness.md
-source_hash: "2209f496"
+source_hash: "be4e74df"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Vậy $\lVert T_i u \rVert \le 2n/s$, và cho $s \to r$ ta được $\lVert T_i 
 2. Nếu các chuẩn không bị chặn thì không $A_n$ nào chứa một hình cầu. Vậy mỗi tập đóng $A_n$ có phần trong rỗng, và nó không đâu trù mật. Các điểm với $\sup_i \lVert T_i x \rVert < \infty$ tạo thành tập gầy $\bigcup_n A_n$. Phần bù của nó là tập phần dư, và trù mật theo @cor:baire-category.
 :::
 
+::: lean thm:baire-uniform-boundedness
+:::
+
 Banach và Steinhaus gọi phần 2 là nguyên lý ngưng tụ các điểm kỳ dị [@banachsteinhaus1927]. Nếu các chuẩn không bị chặn thì các điểm xấu không hiếm, mà là điển hình.
 
 ::: corollary cor:baire-pointwise-limit (Giới hạn từng điểm của các ánh xạ tuyến tính bị chặn)
@@ -50,6 +53,9 @@ Cho $V$ là một không gian Banach, $W$ là một không gian định chuẩn,
 
 ::: proof
 Ánh xạ $T$ tuyến tính, vì giới hạn bảo toàn tổng và bội. Một dãy hội tụ thì bị chặn, nên $\sup_k \lVert T_k x \rVert < \infty$ với mỗi $x$, và $C = \sup_k \lVert T_k \rVert$ hữu hạn theo @thm:baire-uniform-boundedness. Khi đó $\lVert T x \rVert = \lim_k \lVert T_k x \rVert \le C \lVert x \rVert$.
+:::
+
+::: lean cor:baire-pointwise-limit
 :::
 
 Tính đầy đủ của $V$ là cần thiết.

@@ -1,7 +1,7 @@
 ---
 title: Hầu khắp nơi và khoảng cách $L^1$
 source: content/N3-real-analysis/13-lebesgue/05-leb-almost-everywhere.md
-source_hash: "7dafdbfb"
+source_hash: "805e97d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tiêu chuẩn Lebesgue nói rằng một hàm khả tích thì liên tục trừ
 
 ::: definition def:leb-almost-everywhere (Hầu khắp nơi)
 Một tính chất của các điểm $x$ của $[a, b]$ đúng **hầu khắp nơi**, viết tắt là h.k.n., nếu tập các điểm mà tại đó nó không đúng có độ đo không.
+:::
+
+::: lean def:leb-almost-everywhere
 :::
 
 Chẳng hạn, hàm Dirichlet và hàm Thomae đều bằng $0$ hầu khắp nơi, vì tập các số hữu tỉ có độ đo không. Hai hàm $f$ và $g$ bằng nhau hầu khắp nơi nếu $\{x : f(x) \ne g(x)\}$ có độ đo không. Với ngôn ngữ này, @thm:leb-criterion nói rằng một hàm bị chặn trên $[a, b]$ khả tích Riemann khi và chỉ khi nó liên tục hầu khắp nơi.
@@ -28,6 +31,9 @@ Cho $f$ khả tích Riemann trên $[a, b]$, và cho $f = 0$ hầu khắp nơi. K
 Cho $P$ là một phân hoạch. Mỗi mảnh của $P$ có độ dài dương, nên nó không có độ đo không (@thm:leb-interval-not-null). Vậy nó chứa một điểm mà $f = 0$, và cận dưới đúng và cận trên đúng của $f$ trên mảnh đó thỏa mãn $m_i \le 0 \le M_i$. Khi đó $L(f, P) \le 0 \le U(f, P)$ với mọi $P$, và tích phân, vốn nằm giữa mọi tổng dưới và tổng trên, bằng $0$. Với mệnh đề thứ hai, áp dụng mệnh đề thứ nhất cho $f - g$.
 :::
 
+::: lean prop:leb-ae-zero-integral
+:::
+
 Không thể bỏ giả thiết $f$ khả tích: hàm Dirichlet bằng $0$ hầu khắp nơi, và nó không có tích phân Riemann. Tích phân Riemann nhìn thấy các tập có độ đo không qua tính khả tích của hàm số, mặc dù nó bỏ qua chúng trong giá trị.
 
 ## Hàm bậc thang và khoảng cách $L^1$
@@ -36,6 +42,9 @@ Các hàm dùng để xây dựng tích phân Lebesgue là các hàm bậc thang
 
 ::: definition def:leb-step-function (Hàm bậc thang trên một khoảng)
 Một **hàm bậc thang trên một khoảng** $[a, b]$ là một hàm $\varphi \colon [a, b] \to \mathbb{R}$ cùng với một phân hoạch $a = x_0 < \dots < x_m = b$ và các số $c_1, \dots, c_m$ sao cho $\varphi(x) = c_i$ với mọi $x$ trong mảnh mở $(x_{i-1}, x_i)$. Các giá trị $\varphi(x_i)$ là tùy ý.
+:::
+
+::: lean def:leb-step-function
 :::
 
 Một hàm bậc thang thì khả tích, với $\int_a^b \varphi = \sum_i c_i (x_i - x_{i-1})$. Tổng, tích, giá trị lớn nhất $\varphi \vee \psi$ và giá trị nhỏ nhất $\varphi \wedge \psi$ của hai hàm bậc thang là các hàm bậc thang: dùng một phân hoạch mịn hơn chung của hai phân hoạch. Hai hàm bậc thang bằng nhau hầu khắp nơi chỉ khác nhau tại hữu hạn điểm, vì một tập có độ đo không không chứa mảnh mở nào.

@@ -1,0 +1,14 @@
+key: ahrens2015
+type: article
+authors: [Benedikt Ahrens, Krzysztof Kapulkin, Michael Shulman]
+last_names: [Ahrens, Kapulkin, Shulman]
+title: Univalent categories and the Rezk completion
+venue: Mathematical Structures in Computer Science
+volume: 25
+number: 5
+pages: 1010-1039
+year: 2015
+doi: 10.1017/S0960129514000486
+url: https://arxiv.org/abs/1303.0584
+open: true
+note: Defines categories in univalent foundations and calls a category univalent when its isomorphisms are its identities. Between univalent categories the type of equivalences is equivalent to the type of identities, so equivalent univalent categories are equal.

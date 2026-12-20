@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-idty-univalence.py in Vietnamese.
+'$\mathrm{Id}_{\mathrm{Type}}(A, B)$': '$\mathrm{Id}_{\mathrm{Type}}(A, B)$'
+'$\mathrm{id}$': '$\mathrm{id}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{ref\mkern1mu l}$': '$\mathrm{ref\mkern1mu l}$'
+'$\mathrm{ua}(\mathrm{not})$': '$\mathrm{ua}(\mathrm{not})$'
+'$\mathrm{idtoeqv}$': '$\mathrm{idtoeqv}$'
+'$\mathrm{ua}$': '$\mathrm{ua}$'
+'$\mathrm{idtoeqv}(\mathrm{ref\mkern1mu l}_A) = \mathrm{id}_A$': '$\mathrm{idtoeqv}(\mathrm{ref\mkern1mu l}_A) = \mathrm{id}_A$'

@@ -24,6 +24,9 @@ $$ \omega_n = \omega_{n-2} \int_0^{2\pi} \int_0^1 (1 - r^2)^{(n-2)/2} \, r \, dr
 For even $n = 2k$, apply the recursion $k - 1$ times, down to $\omega_2 = \pi$: $\omega_{2k} = \frac{2\pi}{2k} \cdot \frac{2\pi}{2k - 2} \cdots \frac{2\pi}{4} \cdot \pi = \frac{\pi^k}{k!}$. For odd $n = 2k + 1$, go down to $\omega_1 = 2$: $\omega_{2k+1} = \frac{2\pi}{2k+1} \cdots \frac{2\pi}{3} \cdot 2 = \frac{2^{k+1} \pi^k}{3 \cdot 5 \cdots (2k+1)}$.
 :::
 
+::: lean thm:volume-ball
+:::
+
 For $n = 3$ the recursion gives $\omega_3 = \frac{2\pi}{3} \cdot 2 = \frac43 \pi$, the value of @ex:cov-ball-volume. The two formulas are one formula with the gamma function of N1 (@def:gamma-function): $\omega_n = \pi^{n/2} / \Gamma\big( \frac{n}{2} + 1 \big)$ for all $n$, because $\Gamma(k + 1) = k!$ and $\Gamma(\frac12) = \sqrt\pi$. @exr:cov-ball-recursion asks you to check this.
 
 ## Large dimensions

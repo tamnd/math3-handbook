@@ -20,6 +20,9 @@ $$ D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h} \qqu
 By @prop:tot-directional-linear the partial derivative $\partial_j \mathbf{f}(\mathbf{a})$ exists and equals $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$. Its coordinates are the numbers $\partial_j f_i(\mathbf{a})$, so it is column $j$ of $J_{\mathbf{f}}(\mathbf{a})$. By @thm:matrix-of-map, the matrix with the columns $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$ is the matrix of $D\mathbf{f}(\mathbf{a})$.
 :::
 
+::: lean thm:jacobian-represents-derivative
+:::
+
 So for a differentiable map, we compute the derivative with partial derivatives, which are derivatives in one variable. In coordinates, @eq:tot-jacobian-derivative says
 $$ \mathbf{f}(\mathbf{a} + \mathbf{h}) \approx \mathbf{f}(\mathbf{a}) + J_{\mathbf{f}}(\mathbf{a})\mathbf{h} , \qquad f_i(\mathbf{a} + \mathbf{h}) \approx f_i(\mathbf{a}) + \sum_{j=1}^n \partial_j f_i(\mathbf{a}) \, h_j , $$
 with an error that is small compared with $\lVert \mathbf{h} \rVert$.

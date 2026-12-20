@@ -7,7 +7,7 @@ first has an arrow into it.
 """
 from mhb.figlib import FULL, figure
 
-W, H = 2.0, 0.72
+W, H = 2.2, 0.72
 DX = 2.55
 POS = {1: (0, 1), 2: (DX, 1), 3: (2 * DX, 1.9), 4: (2 * DX, 0.1), 6: (3 * DX, 1.9), 5: (3 * DX, 0.1),
        7: (4 * DX, 1.9), 8: (5 * DX, 1.9), 9: (6 * DX, 1.9), 10: (4.5 * DX, 0.1), 11: (6 * DX, 0.1)}

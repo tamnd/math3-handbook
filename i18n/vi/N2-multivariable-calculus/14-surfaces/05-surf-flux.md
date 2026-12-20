@@ -1,7 +1,7 @@
 ---
 title: Định hướng và thông lượng
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "2f241f07"
+source_hash: "44ac0502"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Dấu của $\mathbf{F} \cdot \mathbf{n}$ cho ta biết chiều. Nó dương khi
 
 ::: definition def:orientation-surface (Định hướng của một mặt)
 Cho $S$ là một mặt. Một **định hướng** của $S$ là một ánh xạ liên tục $\mathbf{n}$ gán cho mỗi điểm trơn $\mathbf{p}$ của $S$ một vectơ đơn vị $\mathbf{n}(\mathbf{p})$ trực giao với mặt phẳng tiếp xúc của $S$ tại $\mathbf{p}$. Một mặt cùng với một định hướng là một [mặt định hướng]{.idx}, và một mặt có một định hướng là [định hướng được]{.idx}.
+:::
+
+::: lean def:orientation-surface
 :::
 
 Tại mỗi điểm trơn, có hai vectơ đơn vị trực giao với mặt phẳng tiếp xúc, và một định hướng chọn một trong hai vectơ đó một cách liên tục. Nếu $\mathbf{n}$ là một định hướng, thì $-\mathbf{n}$ cũng vậy.

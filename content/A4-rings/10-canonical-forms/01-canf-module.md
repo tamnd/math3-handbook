@@ -10,6 +10,9 @@ $$ f \cdot v = f(T)\,v \qquad (f \in F[x],\ v \in V) . $$
 For an $n \times n$ matrix $A$ over $F$, $V_A$ is the module $V_T$ of $T(v) = Av$ on $F^n$.
 :::
 
+::: lean def:canf-module-of-operator
+:::
+
 The constants of $F[x]$ act as the scalars of $V$, so a basis of $V$ over $F$ generates $V_T$ over $F[x]$. So $V_T$ is finitely generated. The module $V_T$ also remembers $T$, since $x \cdot v = Tv$. By @ex:modh-homomorphisms, $V_A \cong V_B$ exactly when $A$ and $B$ are similar. So the classes of matrices up to similarity are the classes of modules $V_A$ up to isomorphism.
 
 ::: proposition prop:canf-submodules-invariant (Submodules and cyclic submodules)
@@ -26,6 +29,9 @@ Let $T$ be an operator on $V$, with $\dim V = n$.
 3. The $n + 1$ vectors $v, Tv, \dots, T^n v$ are dependent, so $\sum_{k=0}^{n} c_k T^k v = 0$ with some $c_k \neq 0$. Then $f = \sum c_k x^k$ is a nonzero polynomial with $f \cdot v = 0$. A torsion module has rank $0$, by the uniqueness of the rank in @thm:snf-uniqueness.
 :::
 
+::: lean prop:canf-submodules-invariant
+:::
+
 The proof of part 3 does not use the Cayley-Hamilton theorem. @sec:canf-cayley-hamilton proves that theorem again from the structure theorem, so it must not appear among the tools.
 
 The annihilator of a module is the ideal of the ring elements that kill every element (@sec:modh-torsion). For $V_T$ it is an old friend.
@@ -36,6 +42,9 @@ $\operatorname{Ann}(V_T) = (m_T)$, where $m_T$ is the minimal polynomial of $T$.
 
 ::: proof
 A polynomial $f$ lies in $\operatorname{Ann}(V_T)$ exactly when $f(T) v = 0$ for all $v$, that is when $f(T) = 0$. By @thm:minp-minimal-polynomial, these $f$ are the multiples of $m_T$. In the same way $f \cdot v = 0$ exactly when $m_{T,v} \mid f$.
+:::
+
+::: lean prop:canf-annihilator-minpoly
 :::
 
 So the minimal polynomial of A2 is the annihilator of Chapter 8, and the minimal polynomial of a vector is the annihilator of an element. By @prop:modh-cyclic, the cyclic submodule $F[x]\,v$ is isomorphic to $F[x]/(m_{T,v})$. The dimension of $F[x]/(f)$ over $F$ is $\deg f$, by division with remainder. So $\dim Z(v) = \deg m_{T,v}$, as in @thm:rcf-cyclic-companion.

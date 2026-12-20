@@ -1,0 +1,12 @@
+key: hedberg1998
+type: article
+authors: [Michael Hedberg]
+title: A coherence theorem for Martin-Löf's type theory
+venue: Journal of Functional Programming
+volume: 8
+number: 4
+pages: 413-436
+year: 1998
+doi: 10.1017/S0956796898003153
+open: false
+note: Proves that a type with decidable equality satisfies uniqueness of identity proofs, by the rules of intensional Martin-Löf type theory with no added axiom.

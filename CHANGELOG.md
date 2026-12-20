@@ -102,7 +102,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - A2 Chapter 4 has its `::: lean` boxes, for the 17 ties that math3-lean v0.2.13 adds.
 - `EDITION` pins math3-lean v0.2.14 (commit `e8d01eff25338931984a8e92c46e805f2204e77a`), which adds A2 Chapters 5 to 14 and the new library D11 (Chapters 1 to 12), and `lean/book.json` is the `book.json` of that release.
 - `EDITION` pins math3-lean v0.2.15 (commit `a2120f7d8b67044fa9c368a4550becf3469f9016`), which adds the new libraries F2 (Chapters 1 to 11) and F3 (Chapters 1 to 11), and `lean/book.json` is the `book.json` of that release.
+- `EDITION` pins math3-lean v0.2.16 (commit `a4a57951cee3767a1fbce7cf048ad57e802a746d`), which completes N2 (Chapters 1 to 16) and adds the new libraries F4 (Chapters 1 to 11), A3 (Chapters 1 to 10), A4 (Chapters 1 to 11) and N3 (Chapters 1 to 14), and `lean/book.json` is the `book.json` of that release.
 - D11 Chapters 1 to 12 have their `::: lean` boxes, 38 in English and 38 in Vietnamese, for the D11 ties that math3-lean v0.2.14 adds.
 - F2 Chapters 1 to 11 have their `::: lean` boxes, 171 in English and 171 in Vietnamese, for the F2 ties that math3-lean v0.2.15 adds.
 - F3 Chapters 1 to 11 have their `::: lean` boxes, 201 in English and 201 in Vietnamese, for the F3 ties that math3-lean v0.2.15 adds. The 15 boxes of Chapter 11 are for its Lean exercises.
+- A4 Chapters 1 to 11 have their `::: lean` boxes, 207 in English and 207 in Vietnamese, for the A4 ties that math3-lean v0.2.16 adds.
+- N3 Chapters 1 to 14 have their `::: lean` boxes, 244 in English and 244 in Vietnamese, for the N3 ties that math3-lean v0.2.16 adds. The 14 boxes for the Lean exercises follow the exercises.
 - A2 Chapters 5 to 10 and 12 to 14 have their `::: lean` boxes, 41 in all, for ties that math3-lean v0.2.14 adds. Chapter 11 has no boxes, because it is over its page budget.
+- N2 Chapters 1 to 16 have their `::: lean` boxes, 84 in English and 84 in Vietnamese, at most one in each section, for the N2 ties that math3-lean v0.2.16 adds.

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "2025a522"
+source_hash: "e7de10df"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ: môđun trên một v�
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm sách về sau.
 
 - Phần cốt lõi, cho mọi bạn đọc: các Chương 1 đến 3, 5 và 6.
-- Lộ trình hướng tới biểu diễn của nhóm hữu hạn (A8): các Chương 1 đến 3, 5 và 9 đến 12.
+- Lộ trình hướng tới biểu diễn của nhóm hữu hạn (A8): các Chương 1 đến 3, 5, 6 và 9 đến 13.
 - Lộ trình hướng tới đại số giao hoán (A7): các Chương 1 đến 7 và 9, và các Mục 12.1 đến 12.3 về căn và bổ đề Nakayama.
 - Lộ trình hướng tới đại số đồng điều (A10): các Chương 1 đến 3 và 5 đến 7.
 - Lộ trình hướng tới đại số Lie và vành không giao hoán (A9 và A18): các Chương 1, 2, 5, 8, 9 và 10.

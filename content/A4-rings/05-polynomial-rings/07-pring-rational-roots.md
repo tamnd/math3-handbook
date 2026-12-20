@@ -16,6 +16,9 @@ Let $f = a_0 + a_1 x + \dots + a_n x^n$ in $R[x]$ with $n \geq 1$ and $a_n \neq 
 By the factor theorem over the field $K$ (@prop:pring-factor-theorem), $x - a/b$ divides $f$ in $K[x]$, so $bx - a$ does too. The polynomial $bx - a$ is primitive, since its coefficients have gcd $1$. By @lem:pring-divides-primitive, $f = (bx - a) g$ with $g = c_0 + \dots + c_{n-1} x^{n-1}$ in $R[x]$. Compare the leading coefficients and the constant terms: $a_n = b c_{n-1}$ and $a_0 = -a c_0$. So $b \mid a_n$ and $a \mid a_0$. If $f$ is monic, then $b \mid 1$, so $b$ is a unit and $a/b \in R$.
 :::
 
+::: lean cor:pring-rational-roots
+:::
+
 For $R = \mathbb{Z}$ this is @thm:rrt-rational-root, and the monic case is @cor:rrt-monic. The proof here uses no inequalities and no Euclid's lemma, only Gauss's lemma, so it also works over $F[t]$.
 
 ::: example ex:pring-rational-roots (Roots that are not there)

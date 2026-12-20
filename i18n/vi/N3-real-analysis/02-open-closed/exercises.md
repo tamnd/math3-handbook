@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/02-open-closed/exercises.md
-source_hash: "3d03ea71"
+source_hash: "42081b8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Với $A \subseteq X$, gọi $A'$ là tập các điểm giới hạn của $A$,
 
 ::: exercise exr:mtop-closed-lean {level=2 lean=true}
 Trong Mathlib, `IsClosed s` nói rằng một tập `s` của một không gian mêtric là tập đóng, và `Filter.Tendsto x Filter.atTop (nhds a)` nói rằng dãy `x` hội tụ tới `a`. Hãy chứng minh trong Lean rằng `Metric.closedBall a r` là tập đóng, và nếu `x n ∈ s` với mọi `n` và `x` hội tụ tới `a`, với `s` đóng, thì `a ∈ s`.
+:::
+
+::: lean exr:mtop-closed-lean
 :::
 
 ::: exercise exr:mtop-binary-compute {level=2 compute=true}

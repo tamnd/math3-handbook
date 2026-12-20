@@ -39,6 +39,9 @@ The characteristic of an integral domain is $0$ or a prime.
 Let $R$ be a domain with $n = \operatorname{char} R > 0$. Then $n \neq 1$, since $1 \neq 0$ in $R$. Let $n = ab$ with integers $1 \leq a, b \leq n$. Then $(a \cdot 1)(b \cdot 1) = (ab) \cdot 1 = 0$, so $a \cdot 1 = 0$ or $b \cdot 1 = 0$. By the choice of $n$, this gives $a = n$ or $b = n$. So $n$ has no divisors other than $1$ and $n$, and $n$ is prime.
 :::
 
+::: lean thm:idom-characteristic
+:::
+
 A second proof uses the image of $\chi$. It is a subring of the domain $R$, so it is a domain, and it is isomorphic to $\mathbb{Z}/n$. By @thm:rquo-prime-maximal, $(n)$ is then a prime ideal of $\mathbb{Z}$, so $n = 0$ or $n$ is a prime. The proof for fields in A2 is the first proof. It uses the inverses only to show that a field has no zero divisors.
 
 The theorem fails for rings with zero divisors, as $\mathbb{Z}/6$ shows. Its converse fails too: $\mathbb{Z}/5 \times \mathbb{Z}/5$ has the prime characteristic $5$, but $(1, 0)(0, 1) = (0, 0)$.
@@ -57,6 +60,9 @@ A finite integral domain $R$ is a field of characteristic $p$ for some prime $p$
 
 ::: proof
 $R$ is a field by @thm:idom-finite-domain-field. Its characteristic is positive by @pit:idom-char-not-size, so it is a prime $p$ by @thm:idom-characteristic. As a vector space over $\mathbb{F}_p$ of some dimension $k$, $R$ has $p^k$ elements.
+:::
+
+::: lean cor:idom-finite-domain-size
 :::
 
 So there is no domain with $6$ or $10$ elements. For a field $F$, A2 calls the smallest subfield of $F$ the [[prime-field|prime field]] (@def:fld-prime-field). It is $\mathbb{F}_p$ in characteristic $p$, and $\mathbb{Q}$ in characteristic $0$. A domain $R$ of characteristic $0$ contains a copy of $\mathbb{Z}$, but it need not contain $\mathbb{Q}$: $\mathbb{Z}$ is an example. @sec:idom-universal shows that the field of fractions of such an $R$ contains $\mathbb{Q}$.

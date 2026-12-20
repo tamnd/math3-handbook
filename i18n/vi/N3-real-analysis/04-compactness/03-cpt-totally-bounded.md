@@ -1,7 +1,7 @@
 ---
 title: Tập hoàn toàn bị chặn
 source: content/N3-real-analysis/04-compactness/03-cpt-totally-bounded.md
-source_hash: "9b2a8d6e"
+source_hash: "fd7cf589"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một tập bị chặn nằm trong một hình cầu. Trong $\mathbb{R}^m$, m�
 Cho $A$ là một tập con của một không gian mêtric $X$ và cho $\varepsilon > 0$. Một tập $S \subseteq X$ là một **ε-lưới** của $A$ khi mỗi điểm của $A$ nằm cách một điểm nào đó của $S$ một khoảng nhỏ hơn $\varepsilon$. Nói cách khác, $A \subseteq \bigcup_{s \in S} B(s, \varepsilon)$.
 :::
 
+::: lean def:cpt-epsilon-net
+:::
+
 ::: definition def:cpt-totally-bounded (Tập hoàn toàn bị chặn)
 Một tập con $A$ của một không gian mêtric là **hoàn toàn bị chặn** khi với mỗi $\varepsilon > 0$ nó có một $\varepsilon$-lưới hữu hạn.
+:::
+
+::: lean def:cpt-totally-bounded
 :::
 
 Các điểm của một $\varepsilon$-lưới có thể nằm ngoài $A$. Điều này cho thấy rõ rằng một tập con của một tập hoàn toàn bị chặn là hoàn toàn bị chặn, vì một $\varepsilon$-lưới của tập lớn hơn cũng là một lưới như vậy của tập nhỏ hơn. Trong các chứng minh dưới đây, ta thường muốn các điểm nằm trong $A$, và mệnh đề tiếp theo cho thấy ta chỉ mất một hệ số 2.
@@ -24,6 +30,9 @@ Nếu $A$ có một $\varepsilon$-lưới hữu hạn với $n$ điểm, thì $A
 
 ::: proof
 Cho $S$ là một $\varepsilon$-lưới của $A$ với $n$ điểm. Với mỗi $s \in S$ mà hình cầu $B(s, \varepsilon)$ của nó giao $A$, chọn một điểm $a_s \in A \cap B(s, \varepsilon)$. Mỗi $x \in A$ nằm trong một $B(s, \varepsilon)$ nào đó, và khi đó $d(x, a_s) \le d(x, s) + d(s, a_s) < 2\varepsilon$. Vậy các điểm $a_s$ tạo thành một $2\varepsilon$-lưới của $A$.
+:::
+
+::: lean prop:cpt-net-inside
 :::
 
 Với một tập $A$ và $\varepsilon > 0$, số điểm nhỏ nhất của một $\varepsilon$-lưới của $A$ gồm các điểm của $A$ là [số phủ]{.idx} $N(A, \varepsilon)$. Nó hữu hạn với mỗi $\varepsilon$ khi và chỉ khi $A$ hoàn toàn bị chặn, và nó tăng khi $\varepsilon$ giảm. Với khoảng $[0, 1]$, các khoảng mở độ dài $2\varepsilon$ quanh $n$ điểm phủ $[0, 1]$ khi và chỉ khi $2\varepsilon n > 1$ với một cách chọn điểm tốt, nên $N([0, 1], \varepsilon) = \lfloor 1/(2\varepsilon) \rfloor + 1$. Lưới trong @fig:cpt-epsilon-net gồm các điểm của chính tập đó, như @prop:cpt-net-inside cho phép.
@@ -42,6 +51,9 @@ Mỗi tập con bị chặn của $\mathbb{R}^m$, với một mêtric bất kỳ
 
 ::: proof
 Cho $A$ bị chặn, để $A$ nằm trong một khối lập phương $[-R, R]^m$. Cho $\varepsilon > 0$, đặt $h = \varepsilon / m$, và cho $G$ là tập các điểm có các tọa độ là bội nguyên của $h$ trong $[-R - h, R + h]$. Tập này hữu hạn. Mỗi $x \in A$ có một điểm $g \in G$ với $|x_j - g_j| \le h/2$ với mỗi $j$, bằng cách làm tròn mỗi tọa độ tới một bội gần nhất của $h$. Khi đó $d_\infty(x, g) \le d_2(x, g) \le d_1(x, g) \le mh/2 < \varepsilon$. Vậy $G$ là một $\varepsilon$-lưới hữu hạn của $A$ với mỗi mêtric trong ba mêtric.
+:::
+
+::: lean prop:cpt-rm-totally-bounded
 :::
 
 Trong số chiều vô hạn, các tập bị chặn không nhất thiết hoàn toàn bị chặn.

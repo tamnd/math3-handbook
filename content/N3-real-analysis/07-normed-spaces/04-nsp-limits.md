@@ -53,6 +53,9 @@ Let $K$ be a compact metric space, and let $f_n, f \colon K \to \mathbb{R}$ be c
 Let $g_n = f - f_n$. Each $g_n$ is continuous, $g_n \ge g_{n+1} \ge 0$, and $g_n(x) \to 0$ for each $x$. Let $\varepsilon > 0$, and let $U_n = \{ x \in K : g_n(x) < \varepsilon \}$. Each $U_n$ is open, as the preimage of an open set under a continuous map. Since $g_{n+1} \le g_n$, we have $U_n \subseteq U_{n+1}$. Each $x$ lies in some $U_n$, since $g_n(x) \to 0$. So the sets $U_n$ form an open cover of $K$, and finitely many of them cover $K$. These sets increase, so the largest of them, $U_N$, is all of $K$. For $n \ge N$ and all $x$ this gives $0 \le g_n(x) \le g_N(x) < \varepsilon$. For decreasing $f_n$, apply this to $-f_n$.
 :::
 
+::: lean prop:nsp-dini
+:::
+
 The proof needs all four hypotheses. On $[0, 1)$, which is not compact, the functions $x^n$ decrease to the continuous limit $0$, and the convergence is not uniform. On $[0, 1]$ they decrease to a limit that is not continuous. @exr:nsp-dini-fails asks for examples without the monotone condition.
 
 ::: example ex:nsp-dini-exp (An increasing sequence)

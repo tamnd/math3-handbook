@@ -10,6 +10,9 @@ $$ \partial^\alpha f = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n} f , $$
 the partial derivative with $\alpha_i$ derivatives by $x_i$ for each $i$, in any order.
 :::
 
+::: lean def:multi-index
+:::
+
 For example, in two variables the multi-index $\alpha = (1, 2)$ has the order $3$ and the factorial $1! \, 2! = 2$, and $\mathbf{h}^\alpha = h k^2$ and $\partial^\alpha f = f_{xyy}$ for $\mathbf{h} = (h, k)$. The multi-index $(0, 0)$ gives $\partial^{(0,0)} f = f$. @fig:hder-multi-index-grid shows the multi-indices of order at most 3 in two variables.
 
 ::: figure fig:hder-multi-index-grid {fig=n2-multi-index-grid width=0.55}

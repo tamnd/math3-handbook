@@ -17,6 +17,9 @@ Then $g$ is a continuous map from $X$ to $[0, 1]$, with $g(x) = 0$ exactly when 
 The denominator is positive at each point: if $d(x, A) + d(x, B) = 0$, then both distances are $0$, and by @eq:mcont-zero-set the point $x$ lies in $A \cap B$, which is empty. The numerator and the denominator are continuous by @ex:mcont-distance, so $g$ is continuous by @prop:mcont-composition. The values lie in $[0, 1]$ since the numerator is at most the denominator. Finally $g(x) = 0$ exactly when $d(x, A) = 0$, and $g(x) = 1$ exactly when $d(x, B) = 0$. By @eq:mcont-zero-set these are the points of $A$ and of $B$.
 :::
 
+::: lean prop:mcont-urysohn
+:::
+
 @fig:mcont-urysohn shows the level curves of $g$ for a square $A$ and a disc $B$ of the plane. The function $a + (b - a) g$ is continuous, equal to $a$ on $A$ and to $b$ on $B$, for any two numbers $a$ and $b$.
 
 ::: figure fig:mcont-urysohn {fig=n3-mcont-urysohn width=0.95}
@@ -41,6 +44,9 @@ Let $X$ be a metric space.
 1. Take $f(x) = d(x, A)$ when $A$ is not empty, and $f = 1$ when $A$ is empty.
 2. Each $U_n$ is open by @thm:mcont-open-preimage and contains $A$. A point in all the $U_n$ has $d(x, A) = 0$, so it lies in $A$ by @eq:mcont-zero-set.
 3. When $A$ or $B$ is empty, take $U = A$ and $V = X$, or the other way round. Otherwise take $U = \{ g < \tfrac12 \}$ and $V = \{ g > \tfrac12 \}$, with $g$ from @prop:mcont-urysohn. Both are open by @thm:mcont-open-preimage, and they are disjoint.
+:::
+
+::: lean cor:mcont-closed-sets
 :::
 
 Part 2 says that each closed set is a countable intersection of open sets. Taking complements, each open set is a countable union of closed sets. Chapter 9 and Chapter 13 return to sets of these kinds.

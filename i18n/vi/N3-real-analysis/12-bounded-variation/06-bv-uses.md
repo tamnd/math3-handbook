@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng của tích phân
 source: content/N3-real-analysis/12-bounded-variation/06-bv-uses.md
-source_hash: "ebb6e11c"
+source_hash: "f073ae84"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \sum_{n = 1}^{N} a_n f(n) = A(N) f(N) - \int_1^N A(x) f'(x) \, dx . $$ {#eq:b
 Hàm $A$ là một hàm bậc thang trên $[1, N]$ với bước nhảy $a_n$ tại mỗi số nguyên $n \ge 2$. Theo @prop:bv-step-integrator, $\int_1^N f \, dA = \sum_{n = 2}^{N} a_n f(n)$, vì quy ước $A(1^-) = A(1)$ bỏ đi bước nhảy tại $1$. Theo @thm:bv-parts và $A(1) = a_1$,
 $$ \sum_{n = 2}^{N} a_n f(n) = A(N) f(N) - a_1 f(1) - \int_1^N A \, df . $$
 Hàm bậc thang $A$ khả tích Riemann, nên @prop:bv-smooth-integrator cho $\int_1^N A \, df = \int_1^N A f' \, dx$. Cộng $a_1 f(1)$ vào hai vế.
+:::
+
+::: lean prop:bv-abel-summation
 :::
 
 ::: example ex:bv-harmonic (Các số điều hòa)

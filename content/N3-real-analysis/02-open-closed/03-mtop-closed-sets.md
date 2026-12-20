@@ -6,12 +6,18 @@ title: Closed sets, limit points and isolated points
 A set $F \subseteq X$ is a **closed set** of $X$ when its complement $X \setminus F$ is open. We then also say that $F$ is **closed** in $X$.
 :::
 
+::: lean def:mtop-closed-set
+:::
+
 The interval $[a, b]$ is a closed set of $\mathbb{R}$, since its complement is the union of the open sets $(-\infty, a)$ and $(b, \infty)$. Each closed ball $\overline{B}(x, r)$ is a closed set. If $d(x, y) > r$, then the ball about $y$ of radius $s = d(x, y) - r$ misses $\overline{B}(x, r)$: a point $z$ with $d(y, z) < s$ has $d(x, z) \ge d(x, y) - d(y, z) > r$. The same argument works for $r = 0$, so each set $\{x\}$ with one point is closed.
 
 Open and closed are not opposites. The interval $[0, 1)$ is neither open nor closed in $\mathbb{R}$. The sets $\emptyset$ and $X$ are both open and closed, and in the discrete metric each set is both, since its complement is open. Taking complements in @thm:mtop-open-set-algebra, with the rules of De Morgan (@prop:sets-de-morgan-families), gives the rules for closed sets.
 
 ::: corollary cor:mtop-closed-set-algebra (Intersections and unions of closed sets)
 The sets $\emptyset$ and $X$ are closed. The intersection of any family of closed sets is closed, and the union of finitely many closed sets is closed.
+:::
+
+::: lean cor:mtop-closed-set-algebra
 :::
 
 Again "finitely" matters: the closed intervals $[1/n, 1]$ have the union $(0, 1]$, which misses its limit point $0$. Each finite set is closed, as a finite union of sets with one point.
@@ -30,6 +36,9 @@ Let $F$ be closed, and let $x_n \in F$ with $x_n \to x$. Suppose $x \notin F$. T
 Conversely, let $F$ have the property, and let $x \notin F$. We show that some ball about $x$ misses $F$. If not, each ball $B(x, 1/n)$ contains a point $x_n$ of $F$. Then $d(x_n, x) < 1/n$, so $x_n \to x$, and the property gives $x \in F$, a contradiction. So the complement of $F$ is open, and $F$ is closed.
 :::
 
+::: lean thm:mtop-closed-sequential
+:::
+
 The theorem turns a question about all points of the complement into a question about sequences, and the second form is often easier to check (@fig:mtop-closed-limit). The answer to the question whether a set is closed can depend on the metric, as the next example shows.
 
 ::: figure fig:mtop-closed-limit {fig=n3-mtop-closed-limit width=0.55}
@@ -46,8 +55,14 @@ Let $F$ be the set of the continuous functions $f$ on $[0, 1]$ with $f(0) = 0$. 
 Let $A \subseteq X$. A point $x \in X$ is a **limit point** of $A$ when each ball $B(x, r)$ contains a point of $A$ other than $x$.
 :::
 
+::: lean def:mtop-limit-point
+:::
+
 ::: definition def:mtop-isolated-point (Isolated point)
 A point $a \in A$ is an **isolated point** of $A$ when some ball $B(a, r)$ contains no point of $A$ other than $a$.
+:::
+
+::: lean def:mtop-isolated-point
 :::
 
 A limit point of $A$ need not lie in $A$, and a point of $A$ is either a limit point of $A$ or an isolated point of $A$. In $\mathbb{R}$, each point of $[0, 1]$ is a limit point of $(0, 1)$. Each point of $\mathbb{Z}$ is an isolated point of $\mathbb{Z}$, and $\mathbb{Z}$ has no limit points. Each real number is a limit point of $\mathbb{Q}$. In the discrete metric no set has a limit point.
@@ -70,6 +85,9 @@ For $A \subseteq X$ and $x \in X$ these are equivalent:
 
 ::: proof
 From 1 to 2: choose $a_n \in A \cap B(x, 1/n)$ with $a_n \ne x$; then $a_n \to x$. From 2 to 3: let $a_n \to x$ with $a_n \in A \setminus \{x\}$, and let $r > 0$. If $B(x, r)$ contained only finitely many points of $A$, the positive numbers $d(a_n, x)$ would take only finitely many values, and they could not tend to 0. From 3 to 1: a ball with infinitely many points of $A$ has one other than $x$.
+:::
+
+::: lean prop:mtop-limit-point-sequence
 :::
 
 By @thm:mtop-closed-sequential and part 2, a closed set contains all its limit points. Conversely, a set $F$ that contains its limit points is closed: if $x_n \in F$ and $x_n \to x$, then either $x_n = x$ for some $n$, or $x$ is a limit point of $F$ by part 2. In both cases $x \in F$. So a set is closed exactly when it contains all its limit points. This was the first definition of a closed set, by Cantor in 1884, for sets of numbers.

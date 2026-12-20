@@ -31,6 +31,9 @@ $$ D\mathbf{g}(\mathbf{b}) = D\mathbf{f}(\mathbf{a})^{-1} . $$ {#eq:inv-inverse-
 For all $\mathbf{x}$ in $V$ we have $\mathbf{g}(\mathbf{f}(\mathbf{x})) = \mathbf{x}$. The map $\mathbf{f}$ is differentiable at $\mathbf{a}$, and $\mathbf{g}$ is differentiable at $\mathbf{f}(\mathbf{a})$, so the chain rule (@thm:chain-rule-rn) gives $D\mathbf{g}(\mathbf{b}) \, D\mathbf{f}(\mathbf{a}) = I$, the Jacobian matrix of the identity. In the same way $\mathbf{f}(\mathbf{g}(\mathbf{y})) = \mathbf{y}$ on $W$ gives $D\mathbf{f}(\mathbf{a}) \, D\mathbf{g}(\mathbf{b}) = I$. So the two square matrices are inverses of each other.
 :::
 
+::: lean prop:inverse-derivative-rn
+:::
+
 So a map can have a differentiable local inverse near $\mathbf{a}$ only when $\det D\mathbf{f}(\mathbf{a}) \ne 0$. This determinant is the Jacobian determinant of Chapter 5. For $x^3$ at $0$ the derivative is $0$, and the inverse cannot be differentiable at $0$. The proposition does not say that the condition is enough. The inverse function theorem of @sec:inv-inverse says that it is enough for maps of class $C^1$.
 
 ## Examples in the plane

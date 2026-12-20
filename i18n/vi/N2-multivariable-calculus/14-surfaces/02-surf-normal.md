@@ -1,7 +1,7 @@
 ---
 title: Vectơ pháp tuyến và mặt phẳng tiếp xúc
 source: content/N2-multivariable-calculus/14-surfaces/02-surf-normal.md
-source_hash: "b07aa1d6"
+source_hash: "615e6f7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tại một điểm của một đường cong, vận tốc $\boldsymbol{\gamma}
 ::: definition def:normal-vector (Vectơ pháp tuyến của một mảnh)
 Cho $\mathbf{r}$ là một mặt tham số hóa với miền tham số $D$. **Vectơ pháp tuyến của mảnh** tại $(u, v) \in D$ là
 $$ \mathbf{N}(u, v) = \mathbf{r}_u(u, v) \times \mathbf{r}_v(u, v) . $$
+:::
+
+::: lean def:normal-vector
 :::
 
 Theo @prop:cross-orthogonal, vectơ $\mathbf{N}$ trực giao với $\mathbf{r}_u$ và với $\mathbf{r}_v$, và độ dài của nó là diện tích của hình bình hành dựng trên $\mathbf{r}_u$ và $\mathbf{r}_v$. Cũng mệnh đề đó nói rằng $\mathbf{N} = \mathbf{0}$ đúng khi $\mathbf{r}_u$ và $\mathbf{r}_v$ song song, tức là khi một vectơ là bội của vectơ kia. Trong tọa độ,

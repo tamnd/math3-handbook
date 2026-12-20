@@ -1,7 +1,7 @@
 ---
 title: Dạng cổ điển của quy tắc dây chuyền
 source: content/N2-multivariable-calculus/05-chain-rule/03-chain-classical.md
-source_hash: "7fe4ab9f"
+source_hash: "184ca6f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $f \colon U \to \mathbb{R}$ khả vi, và cho $\boldsymbol{\gamma} \colon I 
 
 ::: proof
 Hàm $t \mapsto f(\boldsymbol{\gamma}(t))$ không đổi, nên đạo hàm của nó bằng 0. Theo @eq:chain-along-curve đạo hàm này là $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
+:::
+
+::: lean prop:chain-gradient-level-set
 :::
 
 Trong @fig:chain-curve (a) các gradient của $f$ chỉ cắt ngang các elip, và vận tốc của một đường cong chạy dọc theo một elip sẽ trực giao với chúng. Chương 8 chứng minh rằng gần một điểm mà $\nabla f \ne \mathbf{0}$, một tập mức trong mặt phẳng là một đường cong, nên những đường cong như vậy tồn tại.

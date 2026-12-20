@@ -4857,3 +4857,41 @@
     vi: trường phân rã của đại số
   home: A6/13-central-simple-algebras/07-csa-splitting
   prerequisites: [central-simple-algebra, field-extension]
+- id: morita-equivalence
+  term:
+    en: Morita equivalence
+    vi: tương đương Morita
+  forms:
+    en: [Morita equivalent]
+    vi: [tương đương Morita với nhau]
+  home: A6/14-morita-equivalence/02-mrt-equivalences
+  prerequisites: [left-module, equivalence-of-categories]
+  mathlib: IsMoritaEquivalent
+- id: module-generator
+  term:
+    en: generator of a module category
+    vi: môđun sinh của phạm trù môđun
+  forms:
+    en: [generator of a module]
+    vi: [môđun sinh của một môđun]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [left-module, module-direct-sum]
+  mathlib: CategoryTheory.IsSeparator
+- id: progenerator
+  term:
+    en: progenerator
+    vi: môđun sinh xạ ảnh
+  forms:
+    en: [progenerators]
+    vi: [môđun sinh xạ ảnh hữu hạn sinh]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [projective-module, module-generator]
+- id: basic-algebra
+  term:
+    en: basic algebra
+    vi: đại số cơ bản
+  forms:
+    en: [basic ring]
+    vi: [vành cơ bản]
+  home: A6/14-morita-equivalence/06-mrt-basic
+  prerequisites: [principal-indecomposable-module, morita-equivalence]

@@ -17,6 +17,9 @@ $$ g(f(a + h)) - g(f(a)) - B A h = B \, r_f(h) + r_g(k) . $$
 The first term has norm at most $\lVert B \rVert \, \lVert r_f(h) \rVert$, which is $o(\lVert h \rVert)$. For the second term, choose $\eta > 0$ with $\lVert r_f(h) \rVert \le \lVert h \rVert$ for $\lVert h \rVert < \eta$. Then $\lVert k \rVert \le (\lVert A \rVert + 1) \lVert h \rVert$. Let $\varepsilon > 0$, and choose $\delta > 0$ with $\lVert r_g(k) \rVert \le \varepsilon \lVert k \rVert$ for $\lVert k \rVert < \delta$. For $\lVert h \rVert < \min(\eta, \delta / (\lVert A \rVert + 1))$ we get $\lVert r_g(k) \rVert \le \varepsilon (\lVert A \rVert + 1) \lVert h \rVert$. So the second term is $o(\lVert h \rVert)$ too, and $BA$ is a bounded linear map by @thm:nsp-bounded-continuous.
 :::
 
+::: lean thm:bder-chain-rule
+:::
+
 In words, the derivative of a composition is the composition of the derivatives. For $X = Y = Z = \mathbb{R}$ this is the chain rule of N1 (@thm:chain-rule). For $f$ from $\mathbb{R}$, $Df(a) h = h f'(a)$, where $f'(a) \in Y$ is the velocity of the curve $f$.
 
 Sums and multiples of differentiable maps are differentiable, with $D(f + g) = Df + Dg$ and $D(c f) = c \, Df$, since the remainders add. A map $x \mapsto (f(x), g(x))$ into $Y_1 \times Y_2$ with the max norm is differentiable at $a$ exactly when $f$ and $g$ are, and its derivative is $h \mapsto (Df(a) h, Dg(a) h)$. With @eq:bder-bilinear and the chain rule this gives the product rule.
@@ -24,6 +27,9 @@ Sums and multiples of differentiable maps are differentiable, with $D(f + g) = D
 ::: corollary cor:bder-product-rule (Product rule)
 Let $b \colon Y_1 \times Y_2 \to Z$ be a bounded bilinear map, and let $f \colon U \to Y_1$ and $g \colon U \to Y_2$ be differentiable at $a$. Then $p(x) = b(f(x), g(x))$ is differentiable at $a$, and
 $$ Dp(a) h = b(Df(a) h, g(a)) + b(f(a), Dg(a) h) . $$
+:::
+
+::: lean cor:bder-product-rule
 :::
 
 The product rule covers the products of real functions, the dot product of two curves in $\mathbb{R}^n$, and the product of two maps with values in $L(X)$.
@@ -48,6 +54,9 @@ $$ \lVert \varphi(s) - \varphi(c) \rVert \le \lVert \varphi'(c) \rVert (s - c) +
 With $c \in T$ this gives $\lVert \varphi(s) - \varphi(0) \rVert \le (M + \varepsilon) s + \varepsilon$ for these $s$. So $T$ contains points larger than $c$, which is a contradiction. Hence $c = 1$, and $\lVert \varphi(1) - \varphi(0) \rVert \le M + 2 \varepsilon$. Let $\varepsilon \to 0$.
 :::
 
+::: lean lem:bder-mean-value-curve
+:::
+
 The proof does not use a point $\xi$, so it works in any normed space. The [segment]{.idx} from $a$ to $b$ in $X$ is the set $[a, b] = \{ a + t (b - a) : 0 \le t \le 1 \}$.
 
 ::: theorem thm:bder-mean-value (Mean value inequality)
@@ -59,6 +68,9 @@ $$ \lVert f(b) - f(a) - T (b - a) \rVert \le \sup_{x \in [a, b]} \lVert Df(x) - 
 
 ::: proof
 The first form is the case $T = 0$ of the second. Let $g(x) = f(x) - T x$, so $Dg(x) = Df(x) - T$, and let $M$ be the supremum in @eq:bder-mean-value. Put $\varphi(t) = g(a + t(b - a))$ for $t \in [0, 1]$. The map $t \mapsto a + t(b - a)$ has the derivative $s \mapsto s (b - a)$, so by the chain rule $\varphi'(t) = Dg(a + t(b - a))(b - a)$, and $\lVert \varphi'(t) \rVert \le M \lVert b - a \rVert$. The map $\varphi$ is continuous by @prop:bder-unique. @lem:bder-mean-value-curve gives $\lVert g(b) - g(a) \rVert \le M \lVert b - a \rVert$, which is @eq:bder-mean-value.
+:::
+
+::: lean thm:bder-mean-value
 :::
 
 The second form is the one we use most. It says that $f$ is close to its linear part $T$ on a set where $Df$ is close to $T$. A set $C$ is [convex]{.idx} when it contains the segment between any two of its points. On a convex open set with $\lVert Df \rVert \le M$, the map $f$ is Lipschitz with constant $M$. Balls are convex, so a map whose derivative is bounded near each point is locally Lipschitz.
@@ -73,6 +85,9 @@ Let $U \subseteq X$ be open and connected, and let $f \colon U \to Y$ be differe
 
 ::: proof
 Let $x \in U$, and let $B(x, r) \subseteq U$. The ball is convex, so @thm:bder-mean-value with the bound $0$ shows that $f$ is constant on $B(x, r)$. Fix $x_0 \in U$, and let $A = \{ x \in U : f(x) = f(x_0) \}$. Each point of $A$ has a ball in $A$, and each point of $U \setminus A$ has a ball in $U \setminus A$. So $A$ and $U \setminus A$ are open, and $A$ contains $x_0$. Since $U$ is connected (@def:mcon-connected), $U \setminus A$ is empty, and $f = f(x_0)$ on $U$.
+:::
+
+::: lean prop:bder-zero-derivative
 :::
 
 The proof is part 1 of @exr:mcon-discrete-values for locally constant functions. The set $U$ must be connected: on the union of two disjoint balls a function with two values has zero derivative.

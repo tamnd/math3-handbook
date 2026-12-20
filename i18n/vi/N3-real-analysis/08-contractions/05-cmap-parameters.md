@@ -1,7 +1,7 @@
 ---
 title: Sự phụ thuộc vào dữ liệu
 source: content/N3-real-analysis/08-contractions/05-cmap-parameters.md
-source_hash: "00581483"
+source_hash: "671416f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ và ánh xạ $\mu \mapsto p(\mu)$ liên tục. Nếu $d(f(x, \mu), f(x, \nu)) \
 
 ::: proof
 Điểm bất động $p(\mu)$ tồn tại theo @thm:cmap-banach. Áp dụng @eq:cmap-distance-bound cho ánh xạ co $f(\cdot, \mu)$ tại điểm $x = p(\nu)$. Vì $p(\nu) = f(p(\nu), \nu)$, khoảng cách $d(x, f(x, \mu))$ là tử số của @eq:cmap-parameter. Khi $\mu \to \nu$, tử số này dần tới $0$ theo điều kiện 2, nên $p(\mu) \to p(\nu)$. Khẳng định cuối suy ra từ @eq:cmap-parameter.
+:::
+
+::: lean prop:cmap-parameter
 :::
 
 Mệnh đề cần một hằng số $L$ chung cho mọi tham số. Thiếu điều đó, điểm bất động có thể nhảy. Trên $[0, 1]$, ánh xạ $x \mapsto \mu x$ có điểm bất động $0$ khi $0 \le \mu < 1$, và mọi điểm đều bất động khi $\mu = 1$.

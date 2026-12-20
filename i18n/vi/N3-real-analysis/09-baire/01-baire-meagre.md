@@ -1,7 +1,7 @@
 ---
 title: Tập không đâu trù mật và tập gầy
 source: content/N3-real-analysis/09-baire/01-baire-meagre.md
-source_hash: "8d09e51b"
+source_hash: "843fa296"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta dùng phần trong và bao đóng của Chương 2 (@def:mtop-interior, @def:
 
 ::: definition def:baire-nowhere-dense (Tập không đâu trù mật)
 Cho $X$ là một không gian mêtric. Một tập $A \subseteq X$ là một **tập không đâu trù mật** của $X$, hay **không đâu trù mật** trong $X$, khi bao đóng của nó có phần trong rỗng: $\operatorname{int} \overline{A} = \varnothing$.
+:::
+
+::: lean def:baire-nowhere-dense
 :::
 
 Cái tên nói rằng $A$ không trù mật trong hình cầu nào. Nếu $A$ trù mật trong một hình cầu $B(x, r)$, mỗi điểm của hình cầu sẽ nằm trong $\overline{A}$, và hình cầu sẽ nằm trong phần trong của $\overline{A}$. Kết quả tiếp theo cho dạng của định nghĩa mà các chứng minh trong chương này dùng.
@@ -30,6 +33,9 @@ Cho $A$ và $A'$ là các tập con của một không gian mêtric $X$.
 1. Giả sử $\operatorname{int} \overline{A} = \varnothing$, và cho $U$ là tập mở khác rỗng. Khi đó $U \not\subseteq \overline{A}$, vì nếu không thì $U \subseteq \operatorname{int} \overline{A}$. Vậy $V = U \setminus \overline{A}$ khác rỗng. Nó là tập mở, vì là giao của $U$ với tập mở $X \setminus \overline{A}$, và nó không giao với $A$. Ngược lại, giả sử $U = \operatorname{int} \overline{A}$ khác rỗng, và cho $V \subseteq U$ là tập mở khác rỗng. Một điểm $x \in V$ nằm trong $\overline{A}$, và tập mở $V$ chứa một hình cầu tâm $x$, nên $V$ giao với $A$. Vậy không có $V$ nào như thế tránh được $A$.
 2. Một tập $D$ trù mật khi và chỉ khi mỗi tập mở khác rỗng đều giao với nó. Tập $X \setminus \overline{A}$ giao với mỗi tập mở khác rỗng $U$ khi và chỉ khi không có $U$ nào như thế nằm trong $\overline{A}$, nghĩa là khi $\operatorname{int} \overline{A} = \varnothing$.
 3. Cho $U$ là tập mở khác rỗng. Theo phần 1, có một tập mở khác rỗng $V \subseteq U$ không giao với $A$, rồi một tập mở khác rỗng $V' \subseteq V$ không giao với $A'$. Vậy $V'$ không giao với $A \cup A'$. Mỗi tập không giao với $A$ thì cũng không giao với một tập con của $A$.
+:::
+
+::: lean prop:baire-nowhere-dense-balls
 :::
 
 Bằng quy nạp, một hợp hữu hạn của các tập không đâu trù mật là không đâu trù mật. Một hợp đếm được thì không nhất thiết, như tập số hữu tỉ cho thấy dưới đây.
@@ -57,6 +63,9 @@ Tập số hữu tỉ là một hợp đếm được của các điểm, và m�
 Cho $X$ là một không gian mêtric. Một tập $M \subseteq X$ là một **tập gầy** của $X$, hay **gầy** trong $X$, khi nó là một hợp đếm được $M = \bigcup_{n \ge 1} A_n$ của các tập không đâu trù mật $A_n$ của $X$.
 :::
 
+::: lean def:baire-meagre
+:::
+
 Một tập con của một tập gầy là tập gầy, theo phần 3 của @prop:baire-nowhere-dense-balls. Một hợp đếm được của các tập gầy là tập gầy, vì một hợp đếm được của các họ đếm được là một họ đếm được.
 
 ::: example ex:baire-meagre (Các tập gầy)
@@ -72,6 +81,9 @@ Phần bù của một tập nhỏ là một tập lớn.
 Cho $X$ là một không gian mêtric. Một tập $R \subseteq X$ là một **tập phần dư** của $X$, hay là phần dư trong $X$, khi phần bù $X \setminus R$ của nó gầy trong $X$.
 :::
 
+::: lean def:baire-residual
+:::
+
 Một số sách gọi tập phần dư là tập đối gầy. Tập số vô tỉ là một tập phần dư của $\mathbb{R}$, vì phần bù $\mathbb{Q}$ của nó là tập gầy. Một giao đếm được của các tập phần dư là tập phần dư, và một tập chứa một tập phần dư là tập phần dư. Các tập phần dư có một mô tả qua các tập mở trù mật.
 
 ::: proposition prop:baire-residual-dense-open (Tập phần dư qua các tập mở trù mật)
@@ -84,6 +96,9 @@ $$ \bigcap_n U_n = X \setminus \bigcup_n \overline{A_n} \subseteq X \setminus \b
 Ngược lại, giả sử $\bigcap_n U_n \subseteq R$ với mỗi $U_n$ mở và trù mật. Tập $F_n = X \setminus U_n$ là tập đóng. Một tập mở khác rỗng nằm trong $F_n$ sẽ không giao với tập trù mật $U_n$, nên $F_n$ có phần trong rỗng, và nó không đâu trù mật, vì nó là bao đóng của chính nó. Khi đó $X \setminus R \subseteq \bigcup_n F_n$, một tập gầy, nên $X \setminus R$ là tập gầy.
 :::
 
+::: lean prop:baire-residual-dense-open
+:::
+
 ## Tập G-delta và tập F-sigma
 
 Các giao trong @prop:baire-residual-dense-open có một cái tên. Một hợp của các tập mở là tập mở, và một giao hữu hạn của các tập mở là tập mở, nhưng một giao đếm được thì không nhất thiết: các khoảng $(-\tfrac1n, \tfrac1n)$ có giao là $\{0\}$.
@@ -92,8 +107,14 @@ Các giao trong @prop:baire-residual-dense-open có một cái tên. Một hợp
 Một tập của một không gian mêtric $X$ là một **tập G-delta**, viết là $G_\delta$, khi nó là giao của đếm được các tập mở của $X$.
 :::
 
+::: lean def:baire-g-delta
+:::
+
 ::: definition def:baire-f-sigma (Tập F-sigma)
 Một tập của một không gian mêtric $X$ là một **tập F-sigma**, viết là $F_\sigma$, khi nó là hợp của đếm được các tập đóng của $X$.
+:::
+
+::: lean def:baire-f-sigma
 :::
 
 Các chữ cái này đến từ Hausdorff. Chữ $G$ là từ tiếng Đức Gebiet, một miền mở, và $\delta$ là từ Durchschnitt, một phép giao. Chữ $F$ là từ tiếng Pháp fermé, đóng, và $\sigma$ là từ Summe, một phép hợp. Theo các quy tắc de Morgan, một tập là $G_\delta$ khi và chỉ khi phần bù của nó là $F_\sigma$.

@@ -31,6 +31,9 @@ Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be a curve and let $a <
 A partition $P_1$ of $[a, c]$ and a partition $P_2$ of $[c, b]$ together form a partition $P$ of $[a, b]$ with $\ell(\boldsymbol{\gamma}, P) = \ell(\boldsymbol{\gamma}, P_1) + \ell(\boldsymbol{\gamma}, P_2)$. We take the supremum over $P_1$ and then over $P_2$, and get that the length on $[a, b]$ is at least the sum. For the other inequality, let $P$ be a partition of $[a, b]$ and add the point $c$ to it. This does not make the polygon shorter, and the new partition splits into partitions $P_1$ of $[a, c]$ and $P_2$ of $[c, b]$. So $\ell(\boldsymbol{\gamma}, P)$ is at most the sum of the two lengths, and so is its supremum.
 :::
 
+::: lean prop:cur-length-additive
+:::
+
 ## The length of a smooth curve
 
 For a curve of class $C^1$ the length is an integral. We need one inequality first. The integral of a continuous function $\mathbf{f} \colon [a, b] \to \mathbb{R}^n$ is the vector of the integrals of its coordinates, $\int_a^b \mathbf{f} = \big( \int_a^b f_1, \dots, \int_a^b f_n \big)$. It is linear, and the fundamental theorem of N1 (@thm:ftc-second) gives $\int_a^b \boldsymbol{\gamma}' = \boldsymbol{\gamma}(b) - \boldsymbol{\gamma}(a)$ for a curve of class $C^1$, coordinate by coordinate.

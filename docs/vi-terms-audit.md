@@ -1585,6 +1585,26 @@ A6 Chapter 13 (central simple algebras and the Brauer group) chose these words. 
 | dot product; cross product; positive orthonormal basis | tích vô hướng; tích có hướng; cơ sở trực chuẩn định hướng dương |
 | transpose map; swap | ánh xạ chuyển vị; phép hoán đổi |
 
+A6 Chapter 14 (Morita equivalence) chose these words. The registry gives tương đương Morita, môđun sinh của phạm trù môđun, môđun sinh xạ ảnh and đại số cơ bản (vành cơ bản).
+
+| English | Vietnamese |
+|---|---|
+| passage ($M \mapsto M^n$) | phép chuyển |
+| matrix unit | ma trận đơn vị cơ sở |
+| quasi-inverse; inverse equivalence | giả nghịch đảo (as in F6); tương đương nghịch đảo |
+| full idempotent ($e$ is full) | lũy đẳng đầy đủ ($e$ là đầy đủ) |
+| reflects; keeps inclusions | phản ánh; bảo toàn quan hệ bao hàm |
+| meet and join (lattice) | cận dưới đúng và cận trên đúng |
+| directed family | họ có hướng |
+| Morita class; Morita invariant | lớp Morita; bất biến Morita |
+| closed under submodules, quotients and products | đóng với môđun con, thương và tích |
+| projective generator (of an abelian category) | vật sinh xạ ảnh |
+| triangular ring; block diagonal matrices | vành tam giác; ma trận chéo khối |
+| path algebra; quiver; vertex, arrow; oriented cycle | đại số đường đi; quiver; đỉnh, mũi tên; chu trình có hướng |
+| algebraic K-theory; global dimension | K-lý thuyết đại số; chiều toàn cục |
+| sizes $n_1, \dots, n_r$ | các cỡ |
+| scalar matrix; row vector | ma trận vô hướng; vectơ hàng |
+
 ### 5.8 Algebraic topology (G5)
 
 The vi text of the G5 front and back matter chose these words. Where G4 uses a word, G5 uses the G4 word (see 5.4). The G5 chapters will make many of these words concepts, and the registry term is the word below.

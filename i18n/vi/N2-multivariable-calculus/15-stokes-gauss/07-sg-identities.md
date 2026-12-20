@@ -1,7 +1,7 @@
 ---
 title: Grad, rot và div
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "a500f1f4"
+source_hash: "51bd23f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $f$ thuộc lớp $C^2$ trên một tập mở $U \subseteq \mathbb{R}^3$. K
 
 ::: proof
 Với $\nabla f = (f_x, f_y, f_z)$, tọa độ thứ nhất của rot là $\partial_y f_z - \partial_z f_y = f_{zy} - f_{yz}$. Nó bằng 0 theo định lý Schwarz (@thm:schwarz). Hai tọa độ còn lại tương tự, với các chữ cái được hoán vị vòng quanh.
+:::
+
+::: lean prop:curl-grad-zero
 :::
 
 ::: proposition prop:div-curl-zero (Độ phân kỳ của một rot bằng không)

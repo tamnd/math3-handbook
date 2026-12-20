@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes cho một mảnh
 source: content/N2-multivariable-calculus/15-stokes-gauss/02-sg-stokes-patch.md
-source_hash: "480445fb"
+source_hash: "ef8446f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ (J - J^{\mathsf{T}}) \mathbf{w} = \mathbf{c} \times \mathbf{w} , \qquad \math
 Ma trận $J$ có phần tử $\partial F_i / \partial x_j$ ở hàng $i$ và cột $j$. Tọa độ thứ nhất của $(J - J^{\mathsf{T}}) \mathbf{w}$ là
 $$ (P_y - Q_x) w_2 + (P_z - R_x) w_3 = c_2 w_3 - c_3 w_2 , $$
 tọa độ thứ nhất của $\mathbf{c} \times \mathbf{w}$. Hai tọa độ còn lại là cùng phép tính với các chữ cái được hoán vị vòng quanh. Với công thức thứ hai, $\mathbf{v} \cdot J\mathbf{u} - \mathbf{u} \cdot J\mathbf{v} = \mathbf{v} \cdot J\mathbf{u} - \mathbf{v} \cdot J^{\mathsf{T}}\mathbf{u} = \mathbf{v} \cdot (\mathbf{c} \times \mathbf{u})$. Theo quy tắc của tích hỗn tạp trong A1 (@prop:triple-product), biểu thức này bằng $\mathbf{c} \cdot (\mathbf{u} \times \mathbf{v})$.
+:::
+
+::: lean lem:sg-curl-antisymmetric
 :::
 
 ::: theorem thm:stokes-patch (Định lý Stokes cho một mảnh)

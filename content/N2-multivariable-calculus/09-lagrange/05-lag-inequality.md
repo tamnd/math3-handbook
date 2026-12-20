@@ -14,6 +14,9 @@ $$ \psi'(0) = -\lVert \nabla g(\mathbf{a}) \rVert^2 < 0 , \qquad \varphi'(0) = -
 A function with a negative derivative at 0 is smaller than its value at 0 for small $t > 0$, and with a positive derivative it is larger. So for small $t > 0$ we have $g(\mathbf{x}(t)) < c$, so $\mathbf{x}(t)$ lies in $D$, and $f(\mathbf{x}(t)) > f(\mathbf{a})$. This is false at a local maximum on $D$, so $\lambda \ge 0$. For a minimum, use $-f$.
 :::
 
+::: lean prop:lag-boundary-sign
+:::
+
 The sign has a plain meaning. The gradient $\nabla g$ points out of the region, since $g$ grows in its direction. At a maximum on the edge, $f$ must not grow into the region, so $\nabla f$ points out of the region too, or is zero.
 
 For a compact region the method becomes:

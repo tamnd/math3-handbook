@@ -8,6 +8,9 @@ An isometry keeps all distances, and so it keeps everything that the metric defi
 A **homeomorphism** from $X$ to $Y$ is a bijection $f \colon X \to Y$ such that $f$ and its inverse map $f^{-1} \colon Y \to X$ are both continuous. Two metric spaces are homeomorphic when there is a homeomorphism from one to the other.
 :::
 
+::: lean def:mcont-homeomorphism
+:::
+
 By @thm:mcont-open-preimage, a bijection $f$ is a homeomorphism exactly when for each $U \subseteq X$ the set $U$ is open in $X$ exactly when $f(U)$ is open in $Y$. Indeed, $f(U)$ is the preimage of $U$ under $f^{-1}$. So a homeomorphism matches the open sets of $X$ with those of $Y$. The inverse of a homeomorphism and the composition of two homeomorphisms are homeomorphisms, by @prop:mcont-composition.
 
 Each isometry from $X$ onto $Y$ is a homeomorphism. Two metrics $d$ and $d'$ on one set are equivalent exactly when the identity map from $(X, d)$ to $(X, d')$ is a homeomorphism, by @cor:mcont-equivalent-metrics.
@@ -42,6 +45,9 @@ A property that the open sets determine passes from a space to each space homeom
 A property of metric spaces is a **topological property** when each metric space homeomorphic to a space with the property has the property too.
 :::
 
+::: lean def:mcont-topological-property
+:::
+
 Being bounded and being complete are not topological properties, by @ex:mcont-line-homeomorphism. Being totally bounded is not one either, since $(-1, 1)$ is totally bounded and $\mathbb{R}$ is not. The next proposition lists properties that are topological.
 
 ::: proposition prop:mcont-topological (Properties kept by homeomorphisms)
@@ -60,6 +66,9 @@ Let $f \colon X \to Y$ be a homeomorphism. Then:
 3. A point $x$ is isolated when $\{ x \}$ is open.
 4. A countable dense set of $X$ goes to a countable dense set of $Y$, by part 2, and $f^{-1}$ does the same in the other direction.
 5. A space is compact exactly when it is sequentially compact (@thm:cpt-sequential-equivalence). Let $X$ be sequentially compact, and let $(y_n)$ be a sequence of $Y$. A subsequence of $(f^{-1}(y_n))$ converges, and by part 1 the same subsequence of $(y_n)$ converges. The other direction follows in the same way with $f^{-1}$.
+:::
+
+::: lean prop:mcont-topological
 :::
 
 So $[0, 1]$ and $(0, 1)$ are not homeomorphic, since one is compact and the other is not. The circle $S$ and $[0, 2\pi)$ are not homeomorphic for the same reason, and so no map at all repairs @ex:mcont-circle-bijection. Other pairs need other properties. The intervals $[0, 1)$ and $(0, 1)$ are both separable, not compact and without isolated points. They are not homeomorphic: removing the point $0$ from $[0, 1)$ leaves an interval, while removing any point from $(0, 1)$ leaves two pieces. Chapter 6 makes the word pieces precise, and @exr:mcont-circle-interval uses this idea with the intermediate value theorem.

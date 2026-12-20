@@ -34,6 +34,9 @@ $$ \lVert \mathbf{y} - \mathbf{a} \rVert \ge \lVert \mathbf{x} - \mathbf{a} \rVe
 So $B(\mathbf{x}, s)$ lies in the complement, and the complement is open.
 :::
 
+::: lean prop:top-balls-open
+:::
+
 ::: example ex:top-open-closed-sets (Open, closed, or neither)
 1. The half-plane $\{(x, y) : y > 0\}$ is open: for a point $(a, b)$ with $b > 0$, the ball $B((a, b), b)$ lies in it, since each of its points has $|y - b| < b$.
 2. The half-plane $\{(x, y) : y \ge 0\}$ is closed, since its complement $\{y < 0\}$ is open by the same argument.

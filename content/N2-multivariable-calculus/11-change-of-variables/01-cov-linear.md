@@ -36,6 +36,9 @@ If $f$ is bounded and continuous on $A(D)$, then
 $$ \int_{A(D)} f = |\det A| \int_D f \circ A . $$ {#eq:cov-linear-integral}
 :::
 
+::: lean thm:linear-change-volume
+:::
+
 @fig:cov-det-volume shows the picture in the plane. The grid of unit squares goes to a grid of equal parallelograms, and each of them has the area $|\det A|$. A set that is made of many small squares goes to a set made of as many small parallelograms.
 
 ::: figure fig:cov-det-volume {fig=n2-det-volume width=0.85}

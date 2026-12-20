@@ -8,6 +8,9 @@ This section finds the compact sets of $C(K)$. A compact set is closed, so many 
 A subset $A$ of a metric space $X$ is **relatively compact** in $X$ when its closure $\overline{A}$ is compact.
 :::
 
+::: lean def:asc-relatively-compact
+:::
+
 ::: proposition prop:asc-relatively-compact (Tests for relative compactness)
 Let $A$ be a subset of a metric space $X$.
 
@@ -18,6 +21,9 @@ Let $A$ be a subset of a metric space $X$.
 ::: proof
 1. If $\overline{A}$ is compact, it is sequentially compact (@thm:cpt-sequential-equivalence), and a sequence in $A$ is a sequence in $\overline{A}$. Conversely, let $(y_n)$ be a sequence in $\overline{A}$. Choose $a_n \in A$ with $d(a_n, y_n) < \tfrac1n$. A subsequence $a_{n_k}$ converges to some $x \in X$, and then $y_{n_k} \to x$ as well. Since $\overline{A}$ is closed, $x \in \overline{A}$. So $\overline{A}$ is sequentially compact, and it is compact.
 2. A subset of a totally bounded set is totally bounded, so a relatively compact set is totally bounded. Conversely, let $A$ be totally bounded. A finite $\varepsilon$-net of $A$ is a finite $2\varepsilon$-net of $\overline{A}$, so $\overline{A}$ is totally bounded. It is closed in the complete space $X$, so it is complete (@thm:cmpl-closed-subspace), and it is compact by @cor:cpt-closed-totally-bounded.
+:::
+
+::: lean prop:asc-relatively-compact
 :::
 
 ## The diagonal argument
@@ -82,6 +88,9 @@ A bounded set of $C(K)$ is pointwise bounded, so 2 implies 3.
 Suppose 3, and let $(f_n)$ be a sequence in $\mathcal{F}$. The compact space $K$ has a countable dense set $D$ (@prop:cpt-separable). By @prop:asc-diagonal, applied to the restrictions to $D$, a subsequence converges at each point of $D$. This subsequence is equicontinuous, so it converges in $C(K)$ by @lem:asc-dense-convergence. By part 1 of @prop:asc-relatively-compact, $\mathcal{F}$ is relatively compact.
 
 For the last claim, a compact set is closed and relatively compact. A closed set that satisfies 2 is relatively compact and equal to its closure, so it is compact.
+:::
+
+::: lean thm:asc-arzela-ascoli
 :::
 
 The proof of 1 implies 2 shows that a relatively compact set of $C(K)$ is even uniformly equicontinuous. With @prop:asc-uniform-bound, the conditions 2 and 3 are equivalent directly. The theorem and its proof hold for maps $K \to \mathbb{R}^m$, with the norm $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ for a norm $|\cdot|$ on $\mathbb{R}^m$. The only change is that @prop:asc-diagonal uses @prop:cpt-rm-sequential in place of @thm:bolzano-weierstrass.

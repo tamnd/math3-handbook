@@ -14,6 +14,9 @@ For each $n$ choose a point $x_n \in F_n$. For $m \ge n$ both $x_m$ and $x_n$ li
 Fix $n$. The terms $x_m$ with $m \ge n$ lie in $F_n$, and they converge to $x$. Since $F_n$ is closed, $x \in F_n$ by @thm:mtop-closed-sequential. This holds for each $n$, so $x$ lies in the intersection. If $y$ is a second point of the intersection, then $d(x, y) \le \operatorname{diam} F_n$ for each $n$, so $d(x, y) = 0$ and $y = x$.
 :::
 
+::: lean thm:cmpl-cantor-intersection
+:::
+
 The closed balls of @fig:cmpl-nested-balls are a typical case. Each ball lies inside the one before and has half its radius, and the centres form a Cauchy sequence that converges to the common point.
 
 ::: figure fig:cmpl-nested-balls {fig=n3-cmpl-nested-balls width=0.5}

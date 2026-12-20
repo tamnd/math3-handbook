@@ -31,6 +31,9 @@ If $\varphi$ keeps the direction, the limits are $a$ and $b$, and we get $\int_a
 For part 3 the integrand is $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, |\varphi'(u)|$, with the absolute value of $\varphi'$. If $\varphi' > 0$, the substitution gives $\int_a^b f(\boldsymbol{\gamma}(t)) \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$. If $\varphi' < 0$, then $|\varphi'| = -\varphi'$, and the substitution gives $-\int_b^a$ of the same function, which is again $\int_a^b$.
 :::
 
+::: lean thm:line-integral-reparametrization
+:::
+
 So the line integral of a vector field depends on the trace and on a direction, which we call an orientation of the curve. The line integral of a function depends on the trace only. @fig:li-reversal shows the reason. When the direction changes, each velocity vector turns around and each dot product $\mathbf{F} \cdot \boldsymbol{\gamma}'$ changes sign, but the speed $\lVert \boldsymbol{\gamma}' \rVert$ stays the same.
 
 ::: figure fig:li-reversal {fig=n2-reversal width=0.85}

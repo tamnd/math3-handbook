@@ -16,6 +16,9 @@ Let $n \geq 1$, and let $\pi: R^n \to R$ send a vector to its last entry. It is 
 If $d = 0$, then $N = N'$ and we are done. Otherwise choose $h \in N$ with $\pi(h) = d$. We show that $h_1, \dots, h_k, h$ is a basis of $N$. Let $v \in N$. Then $\pi(v) = cd$ for some $c \in R$, so $v - ch$ lies in $N$ and has last entry $0$. So $v - ch \in N'$, and $v - ch = a_1 h_1 + \dots + a_k h_k$ for some $a_i \in R$. This writes $v$ as a combination. For independence, let $a_1 h_1 + \dots + a_k h_k + ch = 0$. Apply $\pi$: $cd = 0$. Since $R$ is a domain and $d \neq 0$, $c = 0$. Then $a_1 = \dots = a_k = 0$, since the $h_i$ are independent. So $N$ is free of rank $k + 1 \leq n$.
 :::
 
+::: lean thm:snf-submodule-free
+:::
+
 The proof is the proof of @thm:fab-subgroup-free in A3, with one change. A3 used that a subgroup of $\mathbb{Z}$ is $d\mathbb{Z}$. Here we use that an ideal of $R$ is $(d)$, and that $R$ has no zero divisors. These are the two places where the hypothesis on $R$ enters.
 
 ::: example ex:snf-submodules (Bases of submodules)
@@ -42,6 +45,9 @@ Let $R$ be a principal ideal domain and $M$ an $R$-module spanned by $n$ element
 
 ::: proof
 Let $\pi: R^n \to M$ send $e_i$ to the $i$-th generator. It is onto, by @prop:modh-quotient-of-free. For a submodule $L$ of $M$, the preimage $\pi^{-1}(L)$ is a submodule of $R^n$. By @thm:snf-submodule-free it has a basis of at most $n$ elements, and their images span $L$. This proves part 1. For part 2, take $L = 0$: the kernel $K = \ker \pi$ has a basis $c_1, \dots, c_k$ with $k \leq n$. The matrix with the columns $c_j$ spans $K$, so it presents $R^n / K \cong M$, and its columns are independent.
+:::
+
+::: lean prop:snf-presentation-exists
 :::
 
 Over $\mathbb{Z}$ the first part is @cor:fab-subgroup-fg of A3. Over a ring that is not a principal ideal domain it can fail. Chapter 11 studies the rings for which every submodule of a finitely generated module is finitely generated, and @exr:modh-not-finitely-generated gives a ring for which this is false.

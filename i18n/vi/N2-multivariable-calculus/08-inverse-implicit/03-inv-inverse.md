@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược
 source: content/N2-multivariable-calculus/08-inverse-implicit/03-inv-inverse.md
-source_hash: "dfe197a5"
+source_hash: "97c6f7fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \frac{\lVert \mathbf{g}(\mathbf{y} + \mathbf{k}) - \mathbf{g}(\mathbf{y}) - M
 Khi $\mathbf{k} \to \mathbf{0}$, theo Bước 3 cũng có $\mathbf{h} \to \mathbf{0}$, và vế phải dần tới $0$. Vậy $\mathbf{g}$ khả vi tại $\mathbf{y}$ với $D\mathbf{g}(\mathbf{y}) = M^{-1} = D\mathbf{f}(\mathbf{g}(\mathbf{y}))^{-1}$. Đây là @eq:inv-ift-derivative.
 
 *Bước 5: ánh xạ ngược thuộc lớp $C^1$.* Theo công thức ma trận nghịch đảo bằng ma trận phụ hợp (@prop:adjugate), mỗi phần tử của $M^{-1}$ là một đa thức của các phần tử của $M$, chia cho $\det M$. Các phần tử của $D\mathbf{f}(\mathbf{g}(\mathbf{y}))$ là các hàm liên tục của $\mathbf{y}$, vì chúng là hợp của các đạo hàm riêng liên tục của $\mathbf{f}$ với ánh xạ liên tục $\mathbf{g}$. Định thức khác không trên $W$. Vậy các phần tử của $D\mathbf{g}(\mathbf{y})$, tức là các đạo hàm riêng của $\mathbf{g}$, liên tục trên $W$, và $\mathbf{g}$ thuộc lớp $C^1$ (@def:class-c1-rn).
+:::
+
+::: lean thm:inverse-function
 :::
 
 Chứng minh cho nhiều hơn những gì định lý phát biểu. Nó cho kích thước của $W$ theo số $r$ của @eq:inv-ift-ball. Nó cũng cho một phương pháp để tính $\mathbf{g}(\mathbf{y})$: lặp $\boldsymbol{\varphi}_{\mathbf{y}}$ từ $\mathbf{a}$, và mỗi bước giảm sai số ít nhất một nửa. Phương pháp này dùng một ma trận $A^{-1}$ duy nhất trong mọi bước. Phương pháp Newton trong @sec:inv-newton cập nhật ma trận ở mỗi bước và hội tụ nhanh hơn nhiều.

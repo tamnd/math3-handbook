@@ -27,6 +27,9 @@ In $F[x]/(f)$ the class of $sf$ is zero, so $\bar t \bar g = \bar 1$. So each no
 Suppose that $f$ is not irreducible, say $f = gh$ with $g$ and $h$ of degree between 1 and $n - 1$. The classes $\bar g$ and $\bar h$ are not zero, since $f$ does not divide a nonzero polynomial of smaller degree. But $\bar g \bar h = \bar f = \bar 0$. So $F[x]/(f)$ is not a domain.
 :::
 
+::: lean prop:rquo-irreducible-maximal
+:::
+
 The proof is also a method. To invert $\bar g$, run the [[extended-euclidean-algorithm|extended Euclidean algorithm]] on $f$ and $g$, and read off $t$.
 
 ## Kronecker's construction
@@ -47,6 +50,9 @@ Let $f \in F[x]$ be irreducible of degree $n$. Let $K = F[x]/(f)$, and let $\alp
 4. This is @prop:quo-polys-mod-p: the classes of $1, x, \dots, x^{n-1}$ form a basis of $F[x]/(f)$.
 :::
 
+::: lean thm:rquo-adjoin-root
+:::
+
 We identify $F$ with its copy in $K$, and we write $K = F(\alpha)$. The class $\alpha$ is an **adjoined root** of $f$. Each element of $K$ is $a_0 + a_1\alpha + \cdots + a_{n-1}\alpha^{n-1}$ for exactly one choice of $a_i$ in $F$. To multiply two elements, multiply them as polynomials in $\alpha$ and then reduce with the rule $f(\alpha) = 0$. The number $n$ is the [[extension-degree|degree]] of $K$ over $F$.
 
 ::: corollary cor:rquo-root-exists (Every polynomial has a root somewhere)
@@ -55,6 +61,9 @@ Let $g \in F[x]$ have degree at least 1. Then there is a field $K$ that contains
 
 ::: proof
 An irreducible factor $f$ of $g$ exists: take a factor of $g$ of the least degree $\geq 1$. Then $f$ has a root $\alpha$ in $K = F[x]/(f)$ by @thm:rquo-adjoin-root, and $g(\alpha) = 0$ since $f$ divides $g$.
+:::
+
+::: lean cor:rquo-root-exists
 :::
 
 Repeat the corollary, one root at a time, and $g$ splits into linear factors over a large enough field. A5 starts from this point.

@@ -54,6 +54,9 @@ $$ |\mathbf{a} \cdot \mathbf{q} - b| = |\mathbf{a} \cdot (\mathbf{q} - \mathbf{x
 Dividing by $\lVert \mathbf{a} \rVert$ gives the inequality. If it is an equality and $\mathbf{q} \notin H$, then $\mathbf{q} - \mathbf{x}$ is a multiple $t\mathbf{a}$ by the case of equality, and $\mathbf{a} \cdot (\mathbf{q} - t\mathbf{a}) = b$ forces $t = s$, so $\mathbf{x} = \mathbf{f}$. If $\mathbf{q} \in H$, then both sides are 0 only for $\mathbf{x} = \mathbf{q} = \mathbf{f}$.
 :::
 
+::: lean prop:rn-distance-hyperplane
+:::
+
 The point $\mathbf{f}$ is the [foot]{.idx} of the perpendicular from $\mathbf{q}$ to $H$, and the number $|\mathbf{a} \cdot \mathbf{q} - b| / \lVert \mathbf{a} \rVert$ is the distance from $\mathbf{q}$ to $H$. @fig:rn-distance-point-plane shows the picture in the plane. If $\mathbf{a}$ is a unit vector, the distance is $|\mathbf{a} \cdot \mathbf{q} - b|$ itself.
 
 ::: figure fig:rn-distance-point-plane {fig=n2-distance-point-plane width=0.7}

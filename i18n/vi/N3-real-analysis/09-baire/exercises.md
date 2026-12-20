@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/09-baire/exercises.md
-source_hash: "e1948593"
+source_hash: "722f2075"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Phát biểu các sự kiện sau trong Lean 4 với Mathlib. Mathlib viết `De
 2. Tập các số vô tỉ là một tập $G_\delta$ của $\mathbb{R}$.
 3. Tập các điểm mà một hàm $f \colon \mathbb{R} \to \mathbb{R}$ liên tục tại đó là một tập $G_\delta$.
 4. Nguyên lý bị chặn đều, phần 1 của @thm:baire-uniform-boundedness.
+:::
+
+::: lean exr:baire-lean
 :::
 
 ::: exercise exr:baire-hamel {level=3}

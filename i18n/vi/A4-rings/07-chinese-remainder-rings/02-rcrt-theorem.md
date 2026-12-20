@@ -1,7 +1,7 @@
 ---
 title: Định lý
 source: content/A4-rings/07-chinese-remainder-rings/02-rcrt-theorem.md
-source_hash: "cc57b15d"
+source_hash: "41b6815e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ vì $e_i = 1 - a_i$, và $e_i$ nằm trong $P_i \subseteq I_j$ với $j \neq i$.
 Cho $(r_1 + I_1, \dots, r_k + I_k)$ là một phần tử bất kỳ của tích. Đặt
 $$ r = r_1 e_1 + r_2 e_2 + \dots + r_k e_k . $$
 Modulo $I_i$ mọi số hạng trừ $r_i e_i$ đều bằng $0$, và $r_i e_i \equiv r_i$. Vậy $\varphi(r) = (r_1 + I_1, \dots, r_k + I_k)$, và $\varphi$ là toàn ánh. Hạt nhân của nó là $I_1 \cap \dots \cap I_k$, bằng $I_1 \cdots I_k$ theo @prop:rcrt-product-inter. Định lý đẳng cấu thứ nhất cho đẳng cấu.
+:::
+
+::: lean thm:rcrt-crt
 :::
 
 Các phần tử $e_i$ làm toàn bộ công việc. Các lớp của chúng modulo $I = I_1 \cdots I_k$ thỏa
@@ -58,6 +61,9 @@ có nghiệm, và hai nghiệm bất kỳ sai khác nhau một bội của $M$.
 
 ::: proof
 Các iđêan $m_i \mathbb{Z}$ đôi một nguyên tố cùng nhau theo @ex:rcrt-coprime-z, và tích của chúng là $M\mathbb{Z}$. Áp dụng @thm:rcrt-crt. Một nghiệm của hệ là một $x$ với $\varphi(x) = (a_1, \dots, a_k)$. Nó tồn tại vì $\varphi$ là toàn ánh, và hai nghiệm sai khác nhau một phần tử của hạt nhân $M\mathbb{Z}$.
+:::
+
+::: lean cor:rcrt-f1
 :::
 
 Hệ quả này chứa @thm:chinese-remainder và @cor:pc-crt-many của F1. Nó cũng chứa đẳng cấu nhóm $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ của A3 (@thm:sdp-crt), vì một đẳng cấu vành bảo toàn phép cộng. Chứng minh cho một phương pháp. Vì $M_i = M / m_i$ nguyên tố cùng nhau với $m_i$, nó có một nghịch đảo $u_i$ modulo $m_i$, và $e_i = u_i M_i$ nằm trong $M_i \mathbb{Z}$, tích của các iđêan còn lại.

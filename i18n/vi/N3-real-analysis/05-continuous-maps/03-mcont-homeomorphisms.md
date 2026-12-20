@@ -1,7 +1,7 @@
 ---
 title: Phép đồng phôi
 source: content/N3-real-analysis/05-continuous-maps/03-mcont-homeomorphisms.md
-source_hash: "4c15629d"
+source_hash: "104043b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phép đẳng cự giữ mọi khoảng cách, và vì vậy nó giữ m�
 
 ::: definition def:mcont-homeomorphism (Phép đồng phôi)
 Một **phép đồng phôi** từ $X$ lên $Y$ là một song ánh $f \colon X \to Y$ sao cho $f$ và ánh xạ ngược $f^{-1} \colon Y \to X$ của nó đều liên tục. Hai không gian mêtric là **đồng phôi** khi có một phép đồng phôi từ không gian này lên không gian kia.
+:::
+
+::: lean def:mcont-homeomorphism
 :::
 
 Theo @thm:mcont-open-preimage, một song ánh $f$ là một phép đồng phôi khi và chỉ khi với mỗi $U \subseteq X$, tập $U$ mở trong $X$ khi và chỉ khi $f(U)$ mở trong $Y$. Thật vậy, $f(U)$ là nghịch ảnh của $U$ qua $f^{-1}$. Vậy một phép đồng phôi làm khớp các tập mở của $X$ với các tập mở của $Y$. Ánh xạ ngược của một phép đồng phôi và hợp của hai phép đồng phôi là các phép đồng phôi, theo @prop:mcont-composition.
@@ -46,6 +49,9 @@ Một tính chất được các tập mở xác định thì truyền từ mộ
 Một tính chất của các không gian mêtric là một **tính chất tôpô** khi mỗi không gian mêtric đồng phôi với một không gian có tính chất đó cũng có tính chất đó.
 :::
 
+::: lean def:mcont-topological-property
+:::
+
 Bị chặn và đầy đủ không phải là các tính chất tôpô, theo @ex:mcont-line-homeomorphism. Hoàn toàn bị chặn cũng không phải, vì $(-1, 1)$ hoàn toàn bị chặn còn $\mathbb{R}$ thì không. Mệnh đề tiếp theo liệt kê các tính chất là tôpô.
 
 ::: proposition prop:mcont-topological (Các tính chất được phép đồng phôi giữ nguyên)
@@ -64,6 +70,9 @@ Cho $f \colon X \to Y$ là một phép đồng phôi. Khi đó:
 3. Một điểm $x$ là cô lập khi $\{ x \}$ là mở.
 4. Một tập trù mật đếm được của $X$ đi tới một tập trù mật đếm được của $Y$, theo phần 2, và $f^{-1}$ làm điều tương tự theo chiều ngược lại.
 5. Một không gian là compact khi và chỉ khi nó compact theo dãy (@thm:cpt-sequential-equivalence). Cho $X$ compact theo dãy, và cho $(y_n)$ là một dãy của $Y$. Một dãy con của $(f^{-1}(y_n))$ hội tụ, và theo phần 1, cùng dãy con đó của $(y_n)$ hội tụ. Chiều kia suy ra theo cùng cách với $f^{-1}$.
+:::
+
+::: lean prop:mcont-topological
 :::
 
 Vậy $[0, 1]$ và $(0, 1)$ không đồng phôi, vì một tập compact còn tập kia thì không. Đường tròn $S$ và $[0, 2\pi)$ không đồng phôi vì cùng lý do đó, và vì vậy không ánh xạ nào sửa được @ex:mcont-circle-bijection. Các cặp khác cần các tính chất khác. Các khoảng $[0, 1)$ và $(0, 1)$ đều khả li, không compact và không có điểm cô lập. Chúng không đồng phôi: bỏ điểm $0$ khỏi $[0, 1)$ còn lại một khoảng, trong khi bỏ một điểm bất kỳ khỏi $(0, 1)$ còn lại hai mảnh. Chương 6 làm chính xác chữ “mảnh”, và @exr:mcont-circle-interval dùng ý tưởng này cùng với định lý giá trị trung gian.

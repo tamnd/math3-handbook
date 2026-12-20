@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/N2-multivariable-calculus/16-differential-forms/05-df-pullback.md
-source_hash: "fb4f5028"
+source_hash: "e16a76f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Với một hàm $f$ trên $V$, quy tắc dây chuyền cho
 $$ \boldsymbol{\varphi}^{*}(df) = \sum_{i=1}^{n} \Big( \frac{\partial f}{\partial y_i} \circ \boldsymbol{\varphi} \Big) \sum_{j=1}^{m} \frac{\partial \varphi_i}{\partial x_j} \, dx_j = \sum_{j=1}^{m} \frac{\partial (f \circ \boldsymbol{\varphi})}{\partial x_j} \, dx_j = d(f \circ \boldsymbol{\varphi}) . $$
 Giờ cho $\omega = a \, dy_I$. Khi đó $\boldsymbol{\varphi}^{*} \omega = (a \circ \boldsymbol{\varphi}) \, d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k}$. Mỗi $d\varphi_i$ là khớp, nên $d(d\varphi_i) = 0$ theo @thm:d-squared-zero, và quy tắc tích @eq:df-d-product cho $d(d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k}) = 0$. Lại theo quy tắc tích, và theo trường hợp của các hàm,
 $$ d(\boldsymbol{\varphi}^{*} \omega) = d(a \circ \boldsymbol{\varphi}) \wedge d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k} = \boldsymbol{\varphi}^{*}(da) \wedge \boldsymbol{\varphi}^{*}(dy_I) = \boldsymbol{\varphi}^{*}(da \wedge dy_I) = \boldsymbol{\varphi}^{*}(d\omega) . $$
+:::
+
+::: lean thm:pullback-commutes-d
 :::
 
 ## Đổi biến

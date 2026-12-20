@@ -1,7 +1,7 @@
 ---
 title: Dãy Cauchy trong một không gian mêtric
 source: content/N3-real-analysis/03-complete-spaces/01-cmpl-cauchy.md
-source_hash: "113b6683"
+source_hash: "880f85d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một dãy hội tụ khi các số hạng của nó tiến sát một điểm. 
 ::: definition def:cmpl-cauchy (Dãy Cauchy)
 Một dãy $(x_n)$ trong $X$ là một **dãy Cauchy** khi với mỗi $\varepsilon > 0$ có một $N$ sao cho
 $$ d(x_m, x_n) < \varepsilon \quad \text{với mọi } m, n \ge N . $$
+:::
+
+::: lean def:cmpl-cauchy
 :::
 
 Với khoảng cách thông thường trên $\mathbb{R}$, đây là định nghĩa của N1 (@def:cauchy-sequence). Nói cách khác, phần đuôi của dãy kể từ $N$ có đường kính không quá $\varepsilon$. Nói riêng, mọi số hạng $x_n$ với $n \ge N$ nằm trong hình cầu bán kính $\varepsilon$ quanh $x_N$, như trong @fig:cmpl-cauchy-tail.
@@ -37,6 +40,9 @@ Với phần 2, lấy $\varepsilon = 1$ và một $N$ thỏa mãn với nó. Khi
 Với phần 3, cho $x_{n_k} \to x$ và $\varepsilon > 0$. Chọn $N$ với $d(x_m, x_n) < \varepsilon/2$ với $m, n \ge N$, rồi chọn $k$ với $n_k \ge N$ và $d(x_{n_k}, x) < \varepsilon/2$. Với $n \ge N$ ta được $d(x_n, x) \le d(x_n, x_{n_k}) + d(x_{n_k}, x) < \varepsilon$.
 :::
 
+::: lean prop:cmpl-cauchy-bounded
+:::
+
 Chiều ngược lại của phần 1 sai trong nhiều không gian, và sự thất bại này là chủ đề của chương.
 
 ::: example ex:cmpl-cauchy-examples (Dãy Cauchy có và không có giới hạn)
@@ -58,6 +64,9 @@ Cho $C \ge 0$ và $0 \le r < 1$, và cho $d(x_n, x_{n+1}) \le C r^n$ với mỗi
 Với $m > n$, bất đẳng thức tam giác, áp dụng $m - n - 1$ lần, và tổng của một chuỗi cấp số nhân cho
 $$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
 Vế phải dần tới $0$ khi $n \to \infty$, nên với mỗi $\varepsilon > 0$ có một $N$ với $C r^N / (1 - r) < \varepsilon$, và khi đó $d(x_n, x_m) < \varepsilon$ với $m > n \ge N$.
+:::
+
+::: lean prop:cmpl-geometric-steps
 :::
 
 Phép thử cần một cận cho các bước có tổng hữu hạn. Các bước nhỏ là chưa đủ: các tổng riêng $1 + \tfrac12 + \dots + \tfrac1n$ của chuỗi điều hòa có các bước $\tfrac{1}{n+1} \to 0$, và chúng không phải là một dãy Cauchy của $\mathbb{R}$.

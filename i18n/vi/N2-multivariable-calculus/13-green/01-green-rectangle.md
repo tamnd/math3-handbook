@@ -1,7 +1,7 @@
 ---
 title: Định lý Green cho hình chữ nhật
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "02589e71"
+source_hash: "36011d03"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Với $\mathbf{F} = (-y, x)$, ta được $\operatorname{curl} \mathbf{F} = 1 - 
 ::: theorem thm:green-rectangle (Định lý Green cho hình chữ nhật)
 Cho $R = [a, b] \times [c, d]$, cho $U$ là một tập mở chứa $R$, và cho $\mathbf{F} = (P, Q)$ là một trường vectơ thuộc lớp $C^1$ trên $U$. Khi đó
 $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$ {#eq:green-formula}
+:::
+
+::: lean thm:green-rectangle
 :::
 
 Công thức @eq:green-formula là **định lý Green**. Ở đây ta chứng minh nó cho một hình chữ nhật và mở rộng nó cho các miền khác trong các mục tiếp theo. @fig:green-rectangle cho thấy bốn cạnh và ý tưởng của chứng minh.

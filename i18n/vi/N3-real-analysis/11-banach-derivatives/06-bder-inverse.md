@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược
 source: content/N3-real-analysis/11-banach-derivatives/06-bder-inverse.md
-source_hash: "a6d71442"
+source_hash: "096f4056"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ánh xạ tuyến tính bị chặn $A$ có nghịch đảo bị chặn l�
 
 ::: definition def:bder-local-inverse (Nghịch đảo địa phương)
 Cho $U \subseteq X$ mở, cho $f \colon U \to Y$, và cho $a \in U$. Cho $U_0 \subseteq U$ là một tập mở chứa $a$, và cho $V_0 \subseteq Y$ là một tập mở chứa $f(a)$, sao cho $f$ biến $U_0$ song ánh lên $V_0$. Ánh xạ ngược $g \colon V_0 \to U_0$ của song ánh này là một **nghịch đảo địa phương** của $f$ tại $a$.
+:::
+
+::: lean def:bder-local-inverse
 :::
 
 Một nghịch đảo địa phương mô tả mọi nghiệm $x \in U_0$ của phương trình $f(x) = y$ với $y \in V_0$: có đúng một nghiệm, và đó là $g(y)$. Các nghiệm khác có thể nằm ngoài $U_0$.
@@ -49,6 +52,9 @@ $$ g(y + k) - g(y) - B^{-1} k = h - B^{-1}\big( f(x + h) - f(x) \big) = -B^{-1} 
 Cho $\varepsilon > 0$. Với $k$ nhỏ, $h$ nhỏ, $\lVert r_x(h) \rVert \le \varepsilon \lVert h \rVert$, và vế phải có chuẩn nhiều nhất là $2\beta \varepsilon \cdot 2\beta \lVert k \rVert$. Vậy $g$ khả vi tại $y$ với $Dg(y) = B^{-1}$, đó chính là @eq:bder-inverse-derivative-g.
 
 *Bước 6: tính liên tục.* Ánh xạ $Dg$ là hợp của $g$, của $Df$ và của phép nghịch đảo $B \mapsto B^{-1}$. Cả ba đều liên tục, ánh xạ cuối theo @prop:bder-inverse-operators. Vậy $g$ thuộc lớp $C^1$.
+:::
+
+::: lean thm:bder-inverse-function
 :::
 
 Chứng minh cho các bán kính từ hai số: chuẩn $\beta$ của $A^{-1}$, và một bán kính mà trên đó $Df$ cách $A$ không quá $1/(2\beta)$. @fig:bder-inverse-balls cho thấy chúng với phép bình phương phức.

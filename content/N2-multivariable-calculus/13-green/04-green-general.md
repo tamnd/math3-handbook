@@ -8,6 +8,9 @@ So far the region came first, and its boundary followed. In many problems a clos
 A **simple closed curve** is a curve $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ with $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ that is injective on $[a, b)$.
 :::
 
+::: lean def:simple-closed-curve
+:::
+
 A circle, the boundary of a rectangle and the boundary of a convex polygon are simple closed curves. A figure eight is a closed curve but not a simple one, since it passes through its centre twice.
 
 It seems clear that a simple closed curve cuts the plane into an inside and an outside. For a general continuous curve this is a hard theorem.

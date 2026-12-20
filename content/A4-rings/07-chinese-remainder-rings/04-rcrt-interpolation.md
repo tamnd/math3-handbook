@@ -23,6 +23,9 @@ By @eq:rcrt-values there is a class modulo $m$ whose values are $b_0, \dots, b_n
 For the formula, follow the proof of @thm:rcrt-crt. The element $e_i$ must lie in the product of the ideals $(x - a_j)$ for $j \neq i$, and it must be $1$ modulo $x - a_i$. The polynomial $l_i$ is a multiple of each $x - a_j$ with $j \neq i$, and $l_i(a_i) = 1$. So $e_i = l_i$ works, and $f = \sum b_i l_i$ has the values $b_i$. Each $l_i$ has degree $n$, so $f$ is $0$ or has degree at most $n$.
 :::
 
+::: lean thm:rcrt-interpolation
+:::
+
 The $l_i$ are the Lagrange basis of A2, and the theorem is @prop:dual-lagrange. The equations @eq:rcrt-idempotents become the identities
 $$ l_i \, l_j \equiv 0 \ (i \neq j), \qquad l_i^2 \equiv l_i, \qquad l_0 + l_1 + \dots + l_n \equiv 1 \pmod m . $$
 The last one is an equation of polynomials, not only a congruence. Both sides have degree at most $n$ and the same values at the $n + 1$ nodes.

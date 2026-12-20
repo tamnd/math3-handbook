@@ -75,6 +75,9 @@ In Mathlib the length of subsets of $\mathbb{R}$ is the measure `volume`. A set 
 Use `Set.countable_range`, `Set.Countable.measure_zero`, `MeasureTheory.measure_sdiff_null` and `Real.volume_Icc`.
 :::
 
+::: lean exr:leb-lean
+:::
+
 ::: exercise exr:leb-bad-length {level=3}
 Let $\beta_n(\varepsilon)$ be the bad length of @prop:leb-bad-length for the cells of $[0, 1]$.
 

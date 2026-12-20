@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dây chuyền và bất đẳng thức giá trị trung bình
 source: content/N3-real-analysis/11-banach-derivatives/04-bder-rules.md
-source_hash: "6defa5f6"
+source_hash: "3cd0d47f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ g(f(a + h)) - g(f(a)) - B A h = B \, r_f(h) + r_g(k) . $$
 Số hạng thứ nhất có chuẩn nhiều nhất là $\lVert B \rVert \, \lVert r_f(h) \rVert$, tức là $o(\lVert h \rVert)$. Với số hạng thứ hai, chọn $\eta > 0$ với $\lVert r_f(h) \rVert \le \lVert h \rVert$ khi $\lVert h \rVert < \eta$. Khi đó $\lVert k \rVert \le (\lVert A \rVert + 1) \lVert h \rVert$. Cho $\varepsilon > 0$, và chọn $\delta > 0$ với $\lVert r_g(k) \rVert \le \varepsilon \lVert k \rVert$ khi $\lVert k \rVert < \delta$. Với $\lVert h \rVert < \min(\eta, \delta / (\lVert A \rVert + 1))$ ta được $\lVert r_g(k) \rVert \le \varepsilon (\lVert A \rVert + 1) \lVert h \rVert$. Vậy số hạng thứ hai cũng là $o(\lVert h \rVert)$, và $BA$ là một ánh xạ tuyến tính bị chặn theo @thm:nsp-bounded-continuous.
 :::
 
+::: lean thm:bder-chain-rule
+:::
+
 Nói bằng lời, đạo hàm của một hàm hợp là hợp của các đạo hàm. Với $X = Y = Z = \mathbb{R}$, đây là quy tắc dây chuyền của N1 (@thm:chain-rule). Với $f$ đi từ $\mathbb{R}$, $Df(a) h = h f'(a)$, trong đó $f'(a) \in Y$ là vận tốc của đường cong $f$.
 
 Tổng và bội của các ánh xạ khả vi là khả vi, với $D(f + g) = Df + Dg$ và $D(c f) = c \, Df$, vì các phần dư cộng lại. Một ánh xạ $x \mapsto (f(x), g(x))$ vào $Y_1 \times Y_2$ với chuẩn max khả vi tại $a$ đúng khi $f$ và $g$ khả vi tại đó, và đạo hàm của nó là $h \mapsto (Df(a) h, Dg(a) h)$. Cùng với @eq:bder-bilinear và quy tắc dây chuyền, điều này cho quy tắc đạo hàm tích.
@@ -28,6 +31,9 @@ Tổng và bội của các ánh xạ khả vi là khả vi, với $D(f + g) = D
 ::: corollary cor:bder-product-rule (Quy tắc đạo hàm tích)
 Cho $b \colon Y_1 \times Y_2 \to Z$ là một ánh xạ song tuyến tính bị chặn, và cho $f \colon U \to Y_1$ và $g \colon U \to Y_2$ khả vi tại $a$. Khi đó $p(x) = b(f(x), g(x))$ khả vi tại $a$, và
 $$ Dp(a) h = b(Df(a) h, g(a)) + b(f(a), Dg(a) h) . $$
+:::
+
+::: lean cor:bder-product-rule
 :::
 
 Quy tắc đạo hàm tích bao gồm tích của các hàm thực, tích vô hướng của hai đường cong trong $\mathbb{R}^n$, và tích của hai ánh xạ có giá trị trong $L(X)$.
@@ -52,6 +58,9 @@ $$ \lVert \varphi(s) - \varphi(c) \rVert \le \lVert \varphi'(c) \rVert (s - c) +
 Cùng với $c \in T$, điều này cho $\lVert \varphi(s) - \varphi(0) \rVert \le (M + \varepsilon) s + \varepsilon$ với các $s$ đó. Vậy $T$ chứa những điểm lớn hơn $c$, mâu thuẫn. Do đó $c = 1$, và $\lVert \varphi(1) - \varphi(0) \rVert \le M + 2 \varepsilon$. Cho $\varepsilon \to 0$.
 :::
 
+::: lean lem:bder-mean-value-curve
+:::
+
 Chứng minh không dùng một điểm $\xi$, nên nó đúng trong mọi không gian định chuẩn. [Đoạn thẳng]{.idx} từ $a$ đến $b$ trong $X$ là tập $[a, b] = \{ a + t (b - a) : 0 \le t \le 1 \}$.
 
 ::: theorem thm:bder-mean-value (Bất đẳng thức giá trị trung bình)
@@ -63,6 +72,9 @@ $$ \lVert f(b) - f(a) - T (b - a) \rVert \le \sup_{x \in [a, b]} \lVert Df(x) - 
 
 ::: proof
 Dạng thứ nhất là trường hợp $T = 0$ của dạng thứ hai. Đặt $g(x) = f(x) - T x$, nên $Dg(x) = Df(x) - T$, và gọi $M$ là cận trên đúng trong @eq:bder-mean-value. Đặt $\varphi(t) = g(a + t(b - a))$ với $t \in [0, 1]$. Ánh xạ $t \mapsto a + t(b - a)$ có đạo hàm $s \mapsto s (b - a)$, nên theo quy tắc dây chuyền $\varphi'(t) = Dg(a + t(b - a))(b - a)$, và $\lVert \varphi'(t) \rVert \le M \lVert b - a \rVert$. Ánh xạ $\varphi$ liên tục theo @prop:bder-unique. @lem:bder-mean-value-curve cho $\lVert g(b) - g(a) \rVert \le M \lVert b - a \rVert$, đó chính là @eq:bder-mean-value.
+:::
+
+::: lean thm:bder-mean-value
 :::
 
 Dạng thứ hai là dạng ta dùng nhiều nhất. Nó nói rằng $f$ gần với phần tuyến tính $T$ của nó trên một tập mà ở đó $Df$ gần $T$. Một tập $C$ là [lồi]{.idx} khi nó chứa đoạn thẳng nối hai điểm bất kỳ của nó. Trên một tập mở lồi với $\lVert Df \rVert \le M$, ánh xạ $f$ là Lipschitz với hằng số $M$. Các hình cầu là lồi, nên một ánh xạ có đạo hàm bị chặn gần mỗi điểm là Lipschitz địa phương.
@@ -77,6 +89,9 @@ Cho $U \subseteq X$ mở và liên thông, và cho $f \colon U \to Y$ khả vi v
 
 ::: proof
 Cho $x \in U$, và cho $B(x, r) \subseteq U$. Hình cầu là lồi, nên @thm:bder-mean-value với cận $0$ cho thấy $f$ là hằng trên $B(x, r)$. Cố định $x_0 \in U$, và đặt $A = \{ x \in U : f(x) = f(x_0) \}$. Mỗi điểm của $A$ có một hình cầu nằm trong $A$, và mỗi điểm của $U \setminus A$ có một hình cầu nằm trong $U \setminus A$. Vậy $A$ và $U \setminus A$ mở, và $A$ chứa $x_0$. Vì $U$ liên thông (@def:mcon-connected), $U \setminus A$ rỗng, và $f = f(x_0)$ trên $U$.
+:::
+
+::: lean prop:bder-zero-derivative
 :::
 
 Chứng minh này là phần 1 của @exr:mcon-discrete-values cho các hàm hằng địa phương. Tập $U$ phải liên thông: trên hợp của hai hình cầu rời nhau, một hàm nhận hai giá trị có đạo hàm bằng không.

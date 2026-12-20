@@ -8,6 +8,9 @@ The space $\mathbb{Q}$ is not complete, but it sits inside the complete space $\
 A **completion** of a metric space $X$ is a complete metric space $\widehat{X}$ together with an isometric embedding $\iota \colon X \to \widehat{X}$ whose image $\iota(X)$ is dense in $\widehat{X}$.
 :::
 
+::: lean def:cmpl-completion
+:::
+
 So $\mathbb{R}$, with the inclusion of $\mathbb{Q}$, is a completion of $\mathbb{Q}$. More generally, if $X$ is a subset of a complete space $Y$, then the closure $\overline{X}$ is complete by @thm:cmpl-closed-subspace, and $X$ is dense in it. So $\overline{X}$ with the inclusion is a completion of $X$. This gives the completions of $(0, 1)$, which is $[0, 1]$, and of $\{ 1/n : n \ge 1 \}$, which is the same set with the point $0$ added. A complete space is its own completion.
 
 When no larger complete space is at hand, we build one. The idea comes from @fig:cmpl-opening: a gap of $X$ is known by the Cauchy sequences that close in on it. Two Cauchy sequences close in on the same gap when the distance between their terms tends to $0$, as for the two sequences of @fig:cmpl-completion-classes. So we take as new points the classes of Cauchy sequences, with two sequences in one class when their distance tends to $0$.
@@ -28,6 +31,9 @@ If $(x_n)$ and $(y_n)$ are Cauchy sequences in $X$, then the real numbers $d(x_n
 By the reverse triangle inequality (@prop:ms-reverse-triangle), used twice,
 $$ |d(x_m, y_m) - d(x_n, y_n)| \le |d(x_m, y_m) - d(x_n, y_m)| + |d(x_n, y_m) - d(x_n, y_n)| \le d(x_m, x_n) + d(y_m, y_n) . $$
 The right side is less than $\varepsilon$ for $m$ and $n$ large. So $(d(x_n, y_n))$ is a Cauchy sequence of real numbers, and it converges by the Cauchy criterion.
+:::
+
+::: lean lem:cmpl-distance-limit
 :::
 
 On $\mathcal{C}$ define the relation $(x_n) \sim (y_n)$ when $d(x_n, y_n) \to 0$. It is reflexive and symmetric, and it is transitive by the triangle inequality $d(x_n, z_n) \le d(x_n, y_n) + d(y_n, z_n)$. So it is an equivalence relation (@def:equivalence-relation). Let $\widehat{X} = \mathcal{C}/{\sim}$ be the quotient set (@def:quotient-set), and write $[x_n]$ for the class of $(x_n)$. For two classes put
@@ -53,6 +59,9 @@ $$ d(x_k, x_l) = \widehat{d}(\iota(x_k), \iota(x_l)) < \tfrac1k + \widehat{d}(\x
 so $(x_k)$ is a Cauchy sequence of $X$. Let $\xi$ be its class. By @eq:cmpl-iota-limit, $\iota(x_k) \to \xi$, and so $\widehat{d}(\xi_k, \xi) < 1/k + \widehat{d}(\iota(x_k), \xi) \to 0$. So $\xi_k \to \xi$.
 
 Part 2 follows from the extension theorem of the next section, and we prove it there.
+:::
+
+::: lean thm:cmpl-completion-exists
 :::
 
 The proof shows what the new points are. The class $\xi = [x_n]$ is the limit in $\widehat{X}$ of the points $\iota(x_n)$, so each Cauchy sequence of $X$ converges in $\widehat{X}$ to the class it defines. The space $X$ is complete exactly when $\iota$ is onto, that is, when each class contains a constant sequence.

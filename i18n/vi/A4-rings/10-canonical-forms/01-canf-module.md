@@ -1,7 +1,7 @@
 ---
 title: Môđun của một toán tử
 source: content/A4-rings/10-canonical-forms/01-canf-module.md
-source_hash: "21653644"
+source_hash: "197a7374"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $V$ là một không gian vectơ có số chiều hữu hạn $n$ trên mộ
 [[module-of-operator|Môđun của toán tử]] $T$ là $F[x]$-môđun $V_T$ có các phần tử là các vectơ của $V$, phép cộng của $V$, và phép nhân
 $$ f \cdot v = f(T)\,v \qquad (f \in F[x],\ v \in V) . $$
 Với một ma trận $A$ cỡ $n \times n$ trên $F$, $V_A$ là môđun $V_T$ của $T(v) = Av$ trên $F^n$.
+:::
+
+::: lean def:canf-module-of-operator
 :::
 
 Các hằng số của $F[x]$ tác động như các vô hướng của $V$, nên một cơ sở của $V$ trên $F$ sinh ra $V_T$ trên $F[x]$. Vậy $V_T$ hữu hạn sinh. Môđun $V_T$ cũng ghi nhớ $T$, vì $x \cdot v = Tv$. Theo @ex:modh-homomorphisms, $V_A \cong V_B$ khi và chỉ khi $A$ và $B$ đồng dạng. Vậy các lớp ma trận sai khác đồng dạng chính là các lớp môđun $V_A$ sai khác đẳng cấu.
@@ -30,6 +33,9 @@ Cho $T$ là một toán tử trên $V$, với $\dim V = n$.
 3. $n + 1$ vectơ $v, Tv, \dots, T^n v$ phụ thuộc, nên $\sum_{k=0}^{n} c_k T^k v = 0$ với một $c_k \neq 0$ nào đó. Khi đó $f = \sum c_k x^k$ là một đa thức khác không với $f \cdot v = 0$. Một môđun xoắn có hạng $0$, theo tính duy nhất của hạng trong @thm:snf-uniqueness.
 :::
 
+::: lean prop:canf-submodules-invariant
+:::
+
 Chứng minh của phần 3 không dùng định lý Cayley-Hamilton. @sec:canf-cayley-hamilton chứng minh lại định lý đó từ định lý cấu trúc, nên nó không được xuất hiện trong số các công cụ.
 
 Linh hóa tử của một môđun là iđêan gồm các phần tử của vành triệt tiêu mọi phần tử (@sec:modh-torsion). Với $V_T$, đó là một người bạn cũ.
@@ -40,6 +46,9 @@ $\operatorname{Ann}(V_T) = (m_T)$, trong đó $m_T$ là đa thức tối tiểu 
 
 ::: proof
 Một đa thức $f$ nằm trong $\operatorname{Ann}(V_T)$ khi và chỉ khi $f(T) v = 0$ với mọi $v$, tức là khi $f(T) = 0$. Theo @thm:minp-minimal-polynomial, các $f$ này là các bội của $m_T$. Tương tự, $f \cdot v = 0$ khi và chỉ khi $m_{T,v} \mid f$.
+:::
+
+::: lean prop:canf-annihilator-minpoly
 :::
 
 Vậy đa thức tối tiểu của A2 là linh hóa tử của Chương 8, và đa thức tối tiểu của một vectơ là linh hóa tử của một phần tử. Theo @prop:modh-cyclic, môđun con cyclic $F[x]\,v$ đẳng cấu với $F[x]/(m_{T,v})$. Số chiều của $F[x]/(f)$ trên $F$ là $\deg f$, theo phép chia có dư. Vậy $\dim Z(v) = \deg m_{T,v}$, như trong @thm:rcf-cyclic-companion.

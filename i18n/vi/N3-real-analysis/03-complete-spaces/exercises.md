@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/03-complete-spaces/exercises.md
-source_hash: "f63ffab4"
+source_hash: "6eeb6da6"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Trên $\mathbb{N} = \{1, 2, 3, \dots\}$, đặt $d(m, n) = |1/m - 1/n|$.
 
 ::: exercise exr:cmpl-closed-lean {level=2 lean=true}
 Trong Mathlib, `CompleteSpace X` nói rằng mỗi dãy Cauchy của `X` đều hội tụ, và `IsComplete s` nói điều tương tự cho một tập `s`. Hãy chứng minh trong Lean rằng một tập đóng `s` của một không gian mêtric đầy đủ là đầy đủ, bằng `IsClosed.isComplete`, và kiểu con của `s` là một không gian đầy đủ, bằng `IsClosed.completeSpace_coe`. Sau đó chứng minh rằng `Set.Icc (0 : ℝ) 1` đầy đủ.
+:::
+
+::: lean exr:cmpl-closed-lean
 :::
 
 ::: exercise exr:cmpl-hensel-compute {level=2 compute=true}

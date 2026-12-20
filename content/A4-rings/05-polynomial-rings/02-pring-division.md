@@ -18,6 +18,9 @@ Existence, by induction on the degree of $f$. If $f = 0$ or $\deg f < n$, take $
 Uniqueness. Let $qg + r = q'g + r'$, both with remainders of the right kind. Then $(q - q')g = r' - r$. If $q \neq q'$, the leading coefficient of $(q - q')g$ is that of $q - q'$, times $1$, so it is not zero. By @prop:pring-degree the left side has degree at least $n$, while the right side is $0$ or has degree less than $n$. So $q = q'$, and then $r = r'$. If the leading coefficient $u$ of $g$ is a unit, apply the result to the monic polynomial $u^{-1}g$.
 :::
 
+::: lean thm:pring-division
+:::
+
 The proof is long division, as in the school volumes. Each step removes the leading term of the remainder. @fig:pring-long-division lays out the steps for $x^4 + 3x + 1$ divided by $x^2 - x + 2$.
 
 ::: figure fig:pring-long-division {fig=a4-pring-long-division width=0.85}
@@ -71,6 +74,9 @@ Let $R$ be a commutative ring, $f \in R[x]$ and $c \in R$.
 By @thm:pring-division, $f = (x - c)q + r$ with $r$ a constant. Evaluation at $c$ is a homomorphism (@prop:pring-universal), so $f(c) = 0 \cdot q(c) + r = r$. This is part 1, and part 2 follows from it. The kernel of evaluation consists of the $f$ with $f(c) = 0$, which are the multiples of $x - c$ by part 2. The map is onto, since a constant $a$ goes to $a$. The first isomorphism theorem (@thm:rquo-first-isomorphism) gives part 3.
 :::
 
+::: lean prop:pring-factor-theorem
+:::
+
 ## How many roots
 
 Chapter 3 proved that a nonzero polynomial over a domain has at most as many roots as its degree (@prop:idom-roots). The factor theorem gives a sharper form.
@@ -85,6 +91,9 @@ So $f$ has at most $n$ roots in $R$.
 Induction on $k$. For $k = 1$ this is @prop:pring-factor-theorem. Let $k \geq 2$. Write $f = (x - c_1)q$. For $j \geq 2$,
 $$ 0 = f(c_j) = (c_j - c_1) q(c_j) , $$
 and $c_j - c_1 \neq 0$. Since $R$ is a domain, $q(c_j) = 0$. So $c_2, \dots, c_k$ are $k - 1$ distinct roots of $q$, and by induction $(x - c_2) \cdots (x - c_k)$ divides $q$. Then the product of all $k$ factors divides $f$. This product is monic of degree $k$, so its multiples that are not zero have degree at least $k$ by @prop:pring-degree. So $k \leq n$.
+:::
+
+::: lean thm:pring-roots
 :::
 
 The domain is needed. In $\mathbb{Z}/8$, the polynomial $x^2 - 1$ has the four roots $1, 3, 5, 7$ (@fig:pring-roots-z8). It also has two different factorizations into monic linear factors,

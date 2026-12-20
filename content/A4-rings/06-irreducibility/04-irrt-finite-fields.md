@@ -31,6 +31,9 @@ Let $F$ be a field and $f, g \in F[x]$. If $g^2$ divides $f$, then $g$ divides $
 Write $f = g^2 h$. By the product rule, $Df = 2g(Dg)h + g^2 Dh = g \cdot (2(Dg)h + g Dh)$.
 :::
 
+::: lean lem:irrt-squarefree
+:::
+
 ::: proposition prop:irrt-frobenius-product (The factors of $x^{p^n} - x$)
 Let $p$ be a prime and $n \geq 1$. In $\mathbb{F}_p[x]$,
 $$ x^{p^n} - x = \prod g , $$

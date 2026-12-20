@@ -1,7 +1,7 @@
 ---
 title: Phần tử sinh và quan hệ
 source: content/A4-rings/08-modules/08-modh-presentations.md
-source_hash: "50435050"
+source_hash: "427d2232"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $M$ là một $R$-môđun hữu hạn sinh, sinh ra bởi $m_1, \dots, m_n$.
 
 ::: definition def:modh-presentation (Ma trận biểu diễn)
 Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $AR^k$ là môđun con của $R^n$ sinh ra bởi các cột của nó. Ma trận $A$ là một **ma trận biểu diễn** của môđun $R^n / AR^k$, và của mọi môđun đẳng cấu với nó.
+:::
+
+::: lean def:modh-presentation
 :::
 
 Môđun $R^n/AR^k$ có $n$ phần tử sinh, là các lớp của $e_1, \dots, e_n$, và $k$ quan hệ, là các cột của $A$. Nó là đối hạt nhân của ánh xạ $R^k \to R^n$, $v \mapsto Av$. Dưới dạng một dãy khớp,
@@ -36,6 +39,9 @@ Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $P$ và $Q$ là
 
 ::: proof
 Vì $Q$ khả nghịch, $v \mapsto Qv$ ánh xạ $R^k$ lên $R^k$, nên $(AQ)R^k = A(QR^k) = AR^k$. Ánh xạ $v \mapsto Pv$ là một tự đẳng cấu của $R^n$, và nó ánh xạ $AR^k$ lên $PAR^k$. Vậy nó cảm sinh một đẳng cấu $R^n/AR^k \to R^n/PAR^k$, theo định lý đẳng cấu thứ nhất áp dụng cho $R^n \to R^n/PAR^k$, $v \mapsto Pv + PAR^k$. Áp dụng điều này cho $AQ$ thay cho $A$.
+:::
+
+::: lean prop:modh-change-presentation
 :::
 
 Trên $\mathbb{Z}$ các ma trận khả nghịch là các ma trận có định thức $\pm 1$ (@prop:modh-free-matrices). Vậy các phép biến đổi sơ cấp của A3, Chương 8 được phép dùng. Chúng đổi chỗ hai hàng hoặc hai cột, cộng một bội nguyên của một hàng hoặc cột vào một hàng hoặc cột khác, và đổi dấu một hàng hoặc một cột. Dạng Smith của A3 (@thm:fab-smith) dùng chúng để làm $A$ thành ma trận đường chéo, và khi đó ta đọc ra môđun như trong Ví dụ 3. Chương 9 làm điều tương tự trên mọi miền iđêan chính.

@@ -14,6 +14,9 @@ Let $X$ be a set. A **metric** on $X$ is a function $d \colon X \times X \to \ma
 A **metric space** is a pair $(X, d)$ of a set $X$ and a metric $d$ on $X$. The number $d(x, y)$ is the distance between $x$ and $y$.
 :::
 
+::: lean def:ms-metric-space
+:::
+
 A metric is also called a **distance function**. When the metric is clear from the context, we write $X$ for the metric space $(X, d)$. One set can carry many metrics, and then we must name the metric: the plane with $d_1$ and the plane with $d_2$ are two different metric spaces on the same set.
 
 The first examples are those of @sec:ms-distances. The line $\mathbb{R}$ with $d(x, y) = |x - y|$ is a metric space, and when we speak of $\mathbb{R}$ as a metric space we mean this metric. The space $\mathbb{R}^n$ with $d_1$, with $d_2$ or with $d_\infty$ is a metric space, by @prop:ms-euclidean-triangle and the argument before it. When we speak of $\mathbb{R}^n$ as a metric space with no metric named, we mean $d_2$.
@@ -40,6 +43,9 @@ A part of a metric space is a metric space in its own right, with the same dista
 
 ::: definition def:ms-subspace-metric (Subspace)
 Let $(X, d)$ be a metric space and $Y \subseteq X$. The restriction of $d$ to $Y \times Y$ is a metric on $Y$, the **subspace metric**. The set $Y$ with this metric is a **metric subspace** of $X$, or a **subspace**.
+:::
+
+::: lean def:ms-subspace-metric
 :::
 
 The three rules hold for points of $Y$ since they hold for all points of $X$. So the rational numbers $\mathbb{Q}$, the interval $[0, 1]$ and the integers $\mathbb{Z}$ are subspaces of $\mathbb{R}$. The unit circle $\{x \in \mathbb{R}^2 : x_1^2 + x_2^2 = 1\}$ is a subspace of the plane. Its subspace metric measures the chord between two points of the circle, not the arc. The arc gives another metric, as the sphere shows next.
@@ -85,6 +91,9 @@ $$ |d(x, z) - d(y, z)| \le d(x, y) . $$
 
 ::: proof
 The triangle inequality gives $d(x, z) \le d(x, y) + d(y, z)$, so $d(x, z) - d(y, z) \le d(x, y)$. Exchanging $x$ and $y$ and using symmetry gives $d(y, z) - d(x, z) \le d(x, y)$. The two inequalities together are the claim.
+:::
+
+::: lean prop:ms-reverse-triangle
 :::
 
 In words: two points that are close have nearly the same distance to each third point. This is the first sign that the function $x \mapsto d(x, z)$ is continuous, and @sec:ms-balls proves the same for the distance to a set.

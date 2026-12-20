@@ -1,7 +1,7 @@
 ---
 title: Dao độ
 source: content/N3-real-analysis/13-lebesgue/02-leb-oscillation.md
-source_hash: "c17fa540"
+source_hash: "36d2d71f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $f$ bị chặn trên $[a, b]$, và cho $x \in [a, b]$. Với $\delta > 0$, 
 $$ \omega_f(x) = \lim_{\delta \to 0^+} \operatorname{osc}(f, J_\delta) = \inf_{\delta > 0} \operatorname{osc}(f, J_\delta) . $$ {#eq:leb-oscillation}
 :::
 
+::: lean def:leb-oscillation
+:::
+
 Giới hạn tồn tại vì $\operatorname{osc}(f, J_\delta)$ giảm khi $\delta$ giảm và không nhỏ hơn $0$.
 
 ::: proposition prop:leb-oscillation-continuity (Dao độ và tính liên tục)
@@ -25,6 +28,9 @@ Một hàm bị chặn $f$ trên $[a, b]$ liên tục tại $x$ khi và chỉ kh
 
 ::: proof
 Cho $f$ liên tục tại $x$, và cho $\varepsilon > 0$. Có $\delta > 0$ sao cho $|f(y) - f(x)| < \varepsilon$ với $y \in J_\delta$. Khi đó $|f(y) - f(z)| < 2 \varepsilon$ với $y, z \in J_\delta$, nên $\omega_f(x) \le 2 \varepsilon$. Ngược lại, nếu $\omega_f(x) = 0$ và $\varepsilon > 0$, có $\delta$ sao cho $\operatorname{osc}(f, J_\delta) < \varepsilon$. Vì $x \in J_\delta$, điều này cho $|f(y) - f(x)| < \varepsilon$ với mọi $y \in J_\delta$.
+:::
+
+::: lean prop:leb-oscillation-continuity
 :::
 
 ::: example ex:leb-oscillations (Các dao độ)

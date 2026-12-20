@@ -1,7 +1,7 @@
 ---
 title: Biến phân toàn phần
 source: content/N3-real-analysis/12-bounded-variation/01-bv-variation.md
-source_hash: "5e98bc73"
+source_hash: "c9cfd675"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,18 @@ $$ V_a^b(f) = \sup_P V(f, P) , $$
 cận trên đúng lấy theo mọi phân hoạch $P$ của $[a, b]$. Nó là một số trong $[0, \infty]$.
 :::
 
+::: lean def:bv-variation
+:::
+
 Nếu ta thêm một điểm $y$ giữa $x_{i-1}$ và $x_i$, số hạng $|f(x_i) - f(x_{i-1})|$ trở thành $|f(y) - f(x_{i-1})| + |f(x_i) - f(y)|$, và theo bất đẳng thức tam giác, số này không nhỏ hơn số hạng cũ. Vậy một phân hoạch mịn hơn $Q$ của $P$ cho
 $$ V(f, Q) \ge V(f, P) . $$ {#eq:bv-refinement}
 Phân hoạch $\{a, b\}$ cho $V_a^b(f) \ge |f(b) - f(a)|$. Với hàm số của @fig:bv-opening, phân hoạch tại bốn điểm đổi chiều cho tổng $6.08$, và mỗi phân hoạch mịn hơn vẫn giữ giá trị này, vì $f$ đơn điệu giữa các điểm đổi chiều. Vậy $V_0^3(f) = 6.08$.
 
 ::: definition def:bv-bounded-variation (Biến phân bị chặn)
 Một hàm số $f \colon [a, b] \to \mathbb{R}$ có **biến phân bị chặn** khi $V_a^b(f) < \infty$. Ta viết $BV[a, b]$ cho tập các hàm số này.
+:::
+
+::: lean def:bv-bounded-variation
 :::
 
 Một hàm có biến phân bị chặn thì bị chặn. Với $x \in [a, b]$, phân hoạch $\{a, x, b\}$ cho $|f(x) - f(a)| \le V_a^b(f)$, nên $|f(x)| \le |f(a)| + V_a^b(f)$. Bất đẳng thức tam giác cho $V(f + g, P) \le V(f, P) + V(g, P)$ và $V(cf, P) = |c| \, V(f, P)$. Vậy tổng và bội của các hàm có biến phân bị chặn có biến phân bị chặn, và $BV[a, b]$ là một không gian vectơ. Tích được xét trong @exr:bv-algebra.
@@ -42,6 +48,9 @@ $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
 ::: proof
 1. Với mỗi phân hoạch, $V(f, P) \le \sum L (x_i - x_{i-1}) = L (b - a)$.
 2. Theo định lý cơ bản của giải tích (@thm:ftc-second), $|f(x_i) - f(x_{i-1})| = \big| \int_{x_{i-1}}^{x_i} f' \big| \le \int_{x_{i-1}}^{x_i} |f'|$. Cộng theo $i$, ta được $V(f, P) \le \int_a^b |f'|$. Với bất đẳng thức ngược lại, định lý giá trị trung bình (@thm:mean-value) cho một điểm $s_i \in (x_{i-1}, x_i)$ với $f(x_i) - f(x_{i-1}) = f'(s_i)(x_i - x_{i-1})$. Vậy $V(f, P) = \sum |f'(s_i)| (x_i - x_{i-1})$ không nhỏ hơn tổng dưới của $|f'|$ ứng với $P$. Cận trên đúng của các tổng dưới theo $P$ là $\int_a^b |f'|$, nên $V_a^b(f) \ge \int_a^b |f'|$.
+:::
+
+::: lean prop:bv-lipschitz
 :::
 
 Chẳng hạn, $V_0^{2\pi}(\sin) = \int_0^{2\pi} |\cos x| \, dx = 4$. Hàm sin tăng thêm $1$, giảm bớt $2$ rồi tăng thêm $1$. Hàm số $x^2 \sin(1/x)$ với giá trị $0$ tại $0$ có đạo hàm $2x \sin(1/x) - \cos(1/x)$ khi $x \ne 0$ và $0$ tại $0$. Đạo hàm bị chặn bởi $3$ trên $[0, 1]$, nên định lý giá trị trung bình làm cho hàm số là Lipschitz với hằng số $3$, và nó có biến phân bị chặn trên $[0, 1]$. Thừa số $x^2$ đóng vai trò quyết định.
@@ -64,6 +73,9 @@ Cho $a < c < b$. Khi đó $V_a^b(f) = V_a^c(f) + V_c^b(f)$, với các quy tắc
 
 ::: proof
 Một phân hoạch $P_1$ của $[a, c]$ và một phân hoạch $P_2$ của $[c, b]$ cùng tạo thành một phân hoạch $P$ của $[a, b]$ với $V(f, P) = V(f, P_1) + V(f, P_2)$. Lấy cận trên đúng theo $P_1$ rồi theo $P_2$, ta được $V_a^b(f) \ge V_a^c(f) + V_c^b(f)$. Ngược lại, cho $P$ là một phân hoạch của $[a, b]$, và đặt $Q = P \cup \{c\}$. Theo @eq:bv-refinement, $V(f, P) \le V(f, Q)$, và $Q$ tách thành các phân hoạch của $[a, c]$ và $[c, b]$. Vậy $V(f, P) \le V_a^c(f) + V_c^b(f)$, và cận trên đúng cũng vậy.
+:::
+
+::: lean prop:bv-additive
 :::
 
 ## Tính biến phân

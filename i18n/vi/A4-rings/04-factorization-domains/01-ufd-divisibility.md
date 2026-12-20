@@ -1,7 +1,7 @@
 ---
 title: Quan hệ chia hết trong một miền nguyên
 source: content/A4-rings/04-factorization-domains/01-ufd-divisibility.md
-source_hash: "a2d6a141"
+source_hash: "bc09a948"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ Với $a$ và $b$ thuộc $R$, $b \mid a$ khi và chỉ khi $(a) \subseteq (b)$.
 Nếu $a = bc$, thì mỗi bội $ra = (rc)b$ của $a$ là một bội của $b$, nên $(a) \subseteq (b)$. Ngược lại, nếu $(a) \subseteq (b)$, thì $a \in (b)$, nên $a = cb$ với một $c$ nào đó.
 :::
 
+::: lean prop:ufd-divides-ideal
+:::
+
 Vậy một ước cho một iđêan lớn hơn. Trong $\mathbb{Z}$, $2 \mid 6$ và $(6) \subseteq (2)$: các bội của 6 nằm trong các bội của 2. Thoạt nhìn chiều bao hàm có vẻ ngược, nên hãy đọc nó là “$(6)$ là một tập nhỏ hơn”.
 
 ## Phần tử liên kết
 
 ::: definition def:ufd-associates (Phần tử liên kết)
 Hai phần tử $a$ và $b$ của $R$ là **liên kết**, viết $a \sim b$, khi $a = ub$ với một phần tử khả nghịch $u$ của $R$.
+:::
+
+::: lean def:ufd-associates
 :::
 
 Quan hệ $\sim$ là một quan hệ tương đương, vì các phần tử khả nghịch tạo thành một nhóm. Các phần tử liên kết chia hết lẫn nhau: $a = ub$ và $b = u^{-1}a$.
@@ -38,6 +44,9 @@ Với $a$ và $b$ thuộc một miền nguyên $R$, các điều sau tương đ�
 
 ::: proof
 Ta đã chứng minh rằng các phần tử liên kết chia hết lẫn nhau, và theo @prop:ufd-divides-ideal điều kiện thứ hai và thứ ba là như nhau. Giả sử $a = bc$ và $b = ad$. Khi đó $a = adc$. Nếu $a = 0$, thì $b = ad = 0$ và $a = 1 \cdot b$. Nếu $a \neq 0$, luật giản ước cho $dc = 1$, nên $c$ khả nghịch và $a \sim b$.
+:::
+
+::: lean prop:ufd-associates-ideal
 :::
 
 Chứng minh dùng luật giản ước. Trong một vành có ước của không, hai phần tử sinh của cùng một iđêan không nhất thiết liên kết, nhưng các vành như vậy không xuất hiện trong chương này.
@@ -58,6 +67,9 @@ Trong mỗi vành này, ta chọn một dạng chuẩn cho mỗi lớp các ph�
 
 ::: definition def:ufd-gcd (Ước chung lớn nhất)
 Cho $a$ và $b$ là các phần tử của $R$. Một phần tử $d$ của $R$ là một **ước chung lớn nhất** của $a$ và $b$ khi $d \mid a$ và $d \mid b$, và mọi ước chung $c$ của $a$ và $b$ đều chia hết $d$.
+:::
+
+::: lean def:ufd-gcd
 :::
 
 “Lớn nhất” ở đây có nghĩa là “lớn nhất theo quan hệ chia hết”, không phải “lớn nhất về độ lớn”. Nếu $d$ và $d'$ đều là ước chung lớn nhất, thì $d \mid d'$ và $d' \mid d$, nên $d \sim d'$ theo @prop:ufd-associates-ideal. Vậy một ước chung lớn nhất là duy nhất sai khác các phần tử liên kết, và ta viết $\gcd(a, b)$ cho một ước bất kỳ trong số đó. Trong $\mathbb{Z}$, $\gcd(12, 18)$ là $6$ hoặc $-6$, và F1 chọn số dương.

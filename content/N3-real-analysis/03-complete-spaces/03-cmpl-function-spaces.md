@@ -16,6 +16,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon . $$
 Let $m \to \infty$. The left side tends to $|f_n(x) - f(x)|$, so $|f_n(x) - f(x)| \le \varepsilon$. This holds for each $x$ with the same $N$. Taking $n = N$ gives $|f(x)| \le |f_N(x)| + \varepsilon$, so $f$ is bounded and lies in $B(X)$. Taking the supremum over $x$ gives $d_\infty(f_n, f) \le \varepsilon$ for each $n \ge N$. So $f_n \to f$ in $B(X)$.
 :::
 
+::: lean thm:cmpl-bounded-functions
+:::
+
 The limit $f$ in the proof is the pointwise limit of the $f_n$, and the convergence is uniform, as in the Cauchy criterion for uniform convergence of N1 (@prop:uniform-cauchy). @fig:cmpl-uniform-limit shows the band of half width $\varepsilon$ about $f_N$ that holds all later terms and the limit.
 
 ::: figure fig:cmpl-uniform-limit {fig=n3-cmpl-uniform-limit width=0.8}
@@ -32,6 +35,9 @@ The space $C[a, b]$ with the uniform distance $d_\infty$ is complete.
 A limit in $B([a, b])$ of continuous functions is a uniform limit, so it is continuous by @thm:uniform-limit-continuous. So $C[a, b]$ is a closed set of $B([a, b])$ by @thm:mtop-closed-sequential, and it is complete by @thm:cmpl-closed-subspace.
 :::
 
+::: lean cor:cmpl-continuous-functions
+:::
+
 The same idea of fixing $N$ and letting the other index tend to infinity works for the sum of squares in $\ell^2$, one partial sum at a time.
 
 ::: proposition prop:cmpl-l2-complete (The space $\ell^2$ is complete)
@@ -44,6 +50,9 @@ Let $(x^{(n)})$ be a Cauchy sequence of $\ell^2$, and write $x^{(n)}_k$ for the 
 Let $\varepsilon > 0$, and choose $N$ with $d_2(x^{(n)}, x^{(m)}) < \varepsilon$ for $m, n \ge N$. Fix $n \ge N$ and a number $K$. For $m \ge N$,
 $$ \sum_{k=1}^K \big( x^{(n)}_k - x^{(m)}_k \big)^2 \le d_2\big(x^{(n)}, x^{(m)}\big)^2 < \varepsilon^2 . $$
 Let $m \to \infty$ in this finite sum: $\sum_{k=1}^K (x^{(n)}_k - y_k)^2 \le \varepsilon^2$. The bound holds for each $K$, so the series $\sum_k (x^{(n)}_k - y_k)^2$ converges with a sum at most $\varepsilon^2$. So the sequence $x^{(n)} - y$ lies in $\ell^2$. Since $(a - b)^2 \le 2a^2 + 2b^2$ for real $a$ and $b$, the difference of two sequences of $\ell^2$ lies in $\ell^2$. So $y = x^{(n)} - (x^{(n)} - y)$ lies in $\ell^2$. Finally $d_2(x^{(n)}, y) \le \varepsilon$ for each $n \ge N$, so $x^{(n)} \to y$.
+:::
+
+::: lean prop:cmpl-l2-complete
 :::
 
 The same proof with sums of absolute values shows that $\ell^1$ is complete (@exr:cmpl-l1-complete).

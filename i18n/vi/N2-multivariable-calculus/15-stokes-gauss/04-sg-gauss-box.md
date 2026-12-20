@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss cho một hình hộp và cho các khối sơ cấp
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "0582637d"
+source_hash: "03f05097"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Ta chứng minh rằng hai mặt có các pháp tuyến $\pm \mathbf{e}_1$ cho $
 Trên mặt $x_1 = b_1$, ta có $\mathbf{F} \cdot \mathbf{n} = F_1$, và trên mặt $x_1 = a_1$, ta có $\mathbf{F} \cdot \mathbf{n} = -F_1$. Mỗi mặt là một hình chữ nhật $A = [a_2, b_2] \times [a_3, b_3]$ được dời trong không gian, với $dS = dx_2 \, dx_3$. Vậy hai mặt cho
 $$ \iint_A \big( F_1(b_1, x_2, x_3) - F_1(a_1, x_2, x_3) \big) \, dx_2 \, dx_3 = \iint_A \int_{a_1}^{b_1} \frac{\partial F_1}{\partial x_1}(x_1, x_2, x_3) \, dx_1 \, dx_2 \, dx_3 , $$
 theo định lý cơ bản của giải tích theo $x_1$ với $(x_2, x_3)$ cố định. Hàm $\partial F_1 / \partial x_1$ liên tục trên $Q$, nên định lý Fubini (@thm:fubini-box) biến tích phân lặp thành $\iiint_Q \partial F_1 / \partial x_1 \, dV$.
+:::
+
+::: lean thm:gauss-box
 :::
 
 Cùng chứng minh đó đúng cho một hình hộp trong $\mathbb{R}^n$, với $2n$ mặt. Với $n = 2$, đó là dạng thông lượng của định lý Green trên một hình chữ nhật (@prop:green-flux-form).

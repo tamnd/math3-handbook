@@ -1,7 +1,7 @@
 ---
 title: Tích của các vành
 source: content/A4-rings/07-chinese-remainder-rings/03-rcrt-products.md
-source_hash: "62e4970a"
+source_hash: "6cce171b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $R_1, \dots, R_k$ là các vành. **Tích của các vành** $R_1 \times \dots \times R_k$ là tập các bộ $(r_1, \dots, r_k)$ với $r_i \in R_i$, với các phép toán tại từng vị trí:
 $$ (r_i) + (s_i) = (r_i + s_i), \qquad (r_i)(s_i) = (r_i s_i) . $$
 Phần tử không của nó là $(0, \dots, 0)$ và phần tử đơn vị của nó là $(1, \dots, 1)$.
+:::
+
+::: lean def:rcrt-product-ring
 :::
 
 Các tiên đề vành đúng tại từng vị trí, nên chúng đúng với các bộ. Tích là giao hoán khi mọi nhân tử đều giao hoán. Phép chiếu $\pi_i \colon (r_1, \dots, r_k) \mapsto r_i$ là một đồng cấu toàn ánh, với hạt nhân là các bộ có $0$ ở vị trí $i$.
@@ -42,6 +45,9 @@ Cho $R_1, \dots, R_k$ là các vành giao hoán, và cho $P = R_1 \times \dots \
 3. $(e_i)^2 = (e_i^2)$, bằng $(e_i)$ khi và chỉ khi $e_i^2 = e_i$ tại mỗi vị trí.
 :::
 
+::: lean prop:rcrt-units-product
+:::
+
 Phần 2 cho các vành thương và các iđêan tối đại. Thương của $P$ theo $I_1 \times \dots \times I_k$ là $R_1/I_1 \times \dots \times R_k/I_k$, theo định lý đẳng cấu thứ nhất áp dụng cho ánh xạ rút gọn tại từng vị trí. Thương này là một trường khi và chỉ khi một nhân tử $R_i/I_i$ là một trường và mọi nhân tử khác bằng không. Vậy các iđêan tối đại của $R \times S$ là $M \times S$ và $R \times N$, với $M$ tối đại trong $R$ và $N$ tối đại trong $S$.
 
 Phần 3 đếm các phần tử lũy đẳng. Một miền nguyên $D$ chỉ có các phần tử lũy đẳng $0$ và $1$: nếu $e^2 = e$, thì $e(1 - e) = 0$, nên $e = 0$ hoặc $e = 1$. Vậy một tích của $k$ miền nguyên có đúng $2^k$ phần tử lũy đẳng, các bộ gồm các số không và số một. @fig:rcrt-idempotents cho thấy chúng với $\mathbb{Z}/30 \cong \mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/5$.
@@ -68,6 +74,9 @@ Ta có $(1 - e)^2 = 1 - 2e + e^2 = 1 - e$ và $e(1 - e) = e - e^2 = 0$. Các iđ
 Ánh xạ $R \to Re$, $r \mapsto re$, có tính cộng tính và bảo toàn tích, vì $(rs)e = (re)(se)$ khi $e^2 = e$. Nó biến $1$ thành $e$, và $e$ là phần tử đơn vị của $Re$. Nó là toàn ánh, và hạt nhân của nó là tập các $r$ với $re = 0$. Mọi phần tử của $(1 - e)$ có $r(1 - e)e = 0$, và nếu $re = 0$ thì $r = r(1 - e)$. Vậy hạt nhân là $(1 - e)$, và $Re \cong R/(1 - e)$.
 
 Cho $e \neq 0, 1$. Nếu $1 = r(1 - e)$, nhân với $e$ để được $e = r(1 - e)e = 0$, điều này sai. Vậy $(1 - e) \neq R$, và $R/(1 - e)$ khác không. Tương tự $R/(e) \neq 0$, khi đổi vai trò của $e$ và $1 - e$. Với câu cuối, dùng $(1, 0)$ cho một chiều và đẳng cấu cho chiều kia.
+:::
+
+::: lean prop:rcrt-idempotent-split
 :::
 
 Vậy $R$ tách thành $Re \times R(1 - e)$. Tập $Re$ không phải một vành con của $R$ theo nghĩa của Chương 1, vì phần tử đơn vị $e$ của nó không phải phần tử đơn vị $1$ của $R$. Nhưng tự nó là một vành.

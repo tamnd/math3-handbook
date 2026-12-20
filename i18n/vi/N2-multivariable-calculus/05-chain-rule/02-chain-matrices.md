@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dây chuyền dưới dạng ma trận
 source: content/N2-multivariable-calculus/05-chain-rule/02-chain-matrices.md
-source_hash: "4c511023"
+source_hash: "cfb63cf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \frac{\partial (g_i \circ \mathbf{f})}{\partial x_j}(\mathbf{a}) = \sum_{k=1}
 
 ::: proof
 Theo @thm:jacobian-represents-derivative, $J_{\mathbf{f}}(\mathbf{a})$ là ma trận của $D\mathbf{f}(\mathbf{a})$, và điều tương tự đúng cho $\mathbf{g}$ tại $\mathbf{f}(\mathbf{a})$ và cho $\mathbf{g} \circ \mathbf{f}$ tại $\mathbf{a}$. Theo @thm:chain-rule-rn, $D(\mathbf{g} \circ \mathbf{f})(\mathbf{a})$ là hợp $D\mathbf{g}(\mathbf{f}(\mathbf{a})) \circ D\mathbf{f}(\mathbf{a})$, và theo @thm:composition-matrix ma trận của nó là tích của hai ma trận. Công thức @eq:chain-entries là quy tắc tính phần tử ở hàng $i$ và cột $j$ của một tích (@def:matrix-product).
+:::
+
+::: lean thm:jacobian-product
 :::
 
 Các cỡ khớp nhau: $J_{\mathbf{g}}$ cỡ $p \times m$ và $J_{\mathbf{f}}$ cỡ $m \times n$, nên tích có cỡ $p \times n$, đúng cỡ ma trận Jacobi của một ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^p$. Chỉ số $k$ của tổng chạy qua các biến trung gian, là $m$ tọa độ của $\mathbb{R}^m$.

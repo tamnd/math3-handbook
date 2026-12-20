@@ -31,6 +31,9 @@ $$ \sum_{i=1}^{n} |u_i v_i| \le \sum_{i=1}^{n} \frac{u_i^2 + v_i^2}{2} = \frac{1
 Since $|x_i y_i| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert \, |u_i v_i|$, multiplying by $\lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ gives the second inequality.
 :::
 
+::: lean prop:rn-cauchy-schwarz-sums
+:::
+
 The proof also shows when equality holds. The step $2|u_i||v_i| \le u_i^2 + v_i^2$ is an equality only when $|u_i| = |v_i|$, and the first inequality is an equality only when all the products $x_i y_i$ have one sign. Together, $|\mathbf{x} \cdot \mathbf{y}| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ holds for nonzero vectors only when $\mathbf{u} = \mathbf{v}$ or $\mathbf{u} = -\mathbf{v}$, that is, when $\mathbf{y}$ is a multiple of $\mathbf{x}$. This agrees with A1.
 
 By the inequality, the quotient $\mathbf{x} \cdot \mathbf{y} / (\lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert)$ lies between $-1$ and $1$ for nonzero vectors, and the angle of A1 (@def:angle) exists in each $\mathbb{R}^n$. As in A1, the triangle inequality follows (@thm:triangle-inequality):

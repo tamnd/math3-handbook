@@ -1,7 +1,7 @@
 ---
 title: Iđêan
 source: content/A4-rings/01-rings-ideals/06-rng-ideals.md
-source_hash: "72d6b867"
+source_hash: "1d007279"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hạt nhân của phép rút gọn $\mathbb{Z} \to \mathbb{Z}/n$ là $n\mathbb{Z
 Cho $R$ là một vành. Một **iđêan** của $R$ là một nhóm con $I$ của $(R, +)$ sao cho $ra \in I$ và $ar \in I$ với mọi $r \in R$ và $a \in I$.
 :::
 
+::: lean def:rng-ideal
+:::
+
 Một nhóm con với $ra \in I$ với mọi $r$ và $a$ là một **iđêan trái**, và một nhóm con với $ar \in I$ với mọi $r$ và $a$ là một **iđêan phải**. Một iđêan là cả hai, và đôi khi được gọi là một **iđêan hai phía** cho rõ. Trong một vành giao hoán ba khái niệm trùng nhau. Mọi vành $R$ có các iđêan $\{0\}$ và $R$. Ta viết $0$ cho iđêan $\{0\}$.
 
 ::: proposition prop:rng-ideal-test (Tiêu chuẩn iđêan)
@@ -22,6 +25,9 @@ Cho $R$ là một vành. Một tập con khác rỗng $I$ của $R$ là một i�
 
 ::: proof
 Điều kiện thứ nhất làm $I$ thành một nhóm con của $(R, +)$ theo @prop:cos-subgroup-test, và điều kiện thứ hai là phần còn lại của @def:rng-ideal. Nếu $I$ chứa một phần tử khả nghịch $u$, thì $1 = u^{-1}u \in I$, và khi đó $r = r1 \in I$ với mọi $r$, nên $I = R$. Ngược lại, $R$ chứa phần tử khả nghịch $1$.
+:::
+
+::: lean prop:rng-ideal-test
 :::
 
 Vậy iđêan duy nhất là vành con là chính $R$. Iđêan không phải là các vành nhỏ bên trong $R$. Chúng là các tập mà một đồng cấu có thể gửi tới $0$.
@@ -34,6 +40,9 @@ Hạt nhân của một đồng cấu vành $\varphi : R \to S$ là một iđêa
 Hạt nhân là một nhóm con của $(R, +)$, vì $\varphi$ là một đồng cấu của các nhóm cộng. Nếu $a \in \ker \varphi$ và $r \in R$, thì $\varphi(ra) = \varphi(r)\varphi(a) = \varphi(r)0 = 0$ theo @prop:rng-basic-rules, và tương tự $\varphi(ar) = 0$. Vậy $ra$ và $ar$ nằm trong hạt nhân.
 :::
 
+::: lean thm:rng-kernel-ideal
+:::
+
 Chương 2 chứng minh chiều ngược lại: mỗi iđêan $I$ là hạt nhân của một đồng cấu lên một vành thương $R/I$. Vậy các iđêan của một vành đóng vai trò của các nhóm con chuẩn tắc của một nhóm.
 
 ## Iđêan sinh bởi các phần tử
@@ -44,6 +53,9 @@ Trong một vành giao hoán, các iđêan đơn giản nhất là các bội c�
 Cho $R$ là một vành giao hoán và cho $a_1, \dots, a_n \in R$. **Iđêan sinh bởi** $a_1, \dots, a_n$ là tập
 $$ (a_1, \dots, a_n) = \{ r_1 a_1 + r_2 a_2 + \dots + r_n a_n : r_1, \dots, r_n \in R \} . $$
 Một iđêan có dạng $(a) = \{ra : r \in R\}$, sinh bởi một phần tử, là một **iđêan chính**.
+:::
+
+::: lean def:rng-generated-ideal
 :::
 
 Tập $(a_1, \dots, a_n)$ là một iđêan theo tiêu chuẩn: hiệu của hai tổng như vậy là một tổng như vậy, và $r$ nhân với một tổng như vậy cũng thế. Nó chứa mỗi $a_i$. Mỗi iđêan chứa $a_1, \dots, a_n$ thì chứa mọi tổng $r_1 a_1 + \dots + r_n a_n$. Vậy $(a_1, \dots, a_n)$ là iđêan nhỏ nhất chứa $a_1, \dots, a_n$.
@@ -77,6 +89,9 @@ Hơn nữa, $IJ \subseteq I \cap J \subseteq I \subseteq I + J$. Tổng $I + J$ 
 Mỗi tích $ab$ với $a \in I$ và $b \in J$ nằm trong $I$, vì $I$ là một iđêan, và nằm trong $J$, vì $J$ là một iđêan. Vậy $IJ \subseteq I \cap J$. Các bao hàm còn lại là rõ ràng, vì $a = a + 0$.
 :::
 
+::: lean prop:rng-ideal-operations
+:::
+
 Trong $\mathbb{Z}$, cả ba đều là iđêan chính. @fig:rng-ideal-z cho thấy trường hợp $I = 4\mathbb{Z}$ và $J = 6\mathbb{Z}$. Tổng $4\mathbb{Z} + 6\mathbb{Z} = (4, 6) = 2\mathbb{Z}$. Giao là tập các bội chung của $4$ và $6$, nên $4\mathbb{Z} \cap 6\mathbb{Z} = 12\mathbb{Z}$. Tích là $4\mathbb{Z} \cdot 6\mathbb{Z} = 24\mathbb{Z}$, nhỏ hơn giao. Tổng quát, $m\mathbb{Z} + n\mathbb{Z} = \gcd(m, n)\mathbb{Z}$, $m\mathbb{Z} \cap n\mathbb{Z} = \operatorname{lcm}(m, n)\mathbb{Z}$ và $(m\mathbb{Z})(n\mathbb{Z}) = mn\mathbb{Z}$.
 
 ::: figure fig:rng-ideal-z {fig=a4-rng-ideal-z width=1.0}
@@ -93,6 +108,9 @@ Mọi iđêan của $\mathbb{Z}$ là $n\mathbb{Z} = (n)$ với đúng một số
 
 ::: proof
 Một iđêan $I$ là một nhóm con của $\mathbb{Z}$, nên $I = n\mathbb{Z}$ với một $n \geq 0$ nào đó theo @thm:cos-subgroups-of-z. Với $I \neq 0$ số nguyên $n$ là phần tử dương nhỏ nhất của $I$, và với $I = 0$ nó là $0$. Vậy $n$ là duy nhất.
+:::
+
+::: lean thm:rng-ideals-of-z
 :::
 
 Chứng minh của @thm:cos-subgroups-of-z dùng phép chia có dư: phần tử dương nhỏ nhất $n$ của $I$ chia hết mỗi $a$ trong $I$, vì phần dư $a - qn$ nằm trong $I$ và nhỏ hơn $n$. Chương 4 lặp lại lập luận này trong các vành khác có phép chia, như $F[x]$ và $\mathbb{Z}[i]$.

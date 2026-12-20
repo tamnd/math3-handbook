@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm toàn phần
 source: content/N2-multivariable-calculus/04-total-derivative/03-tot-derivative.md
-source_hash: "2fa9fe28"
+source_hash: "66de6a9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Cho $\mathbf{f} \colon U \to \mathbb{R}^m$ và $\mathbf{a} \in U$. Nếu các á
 Cho $\mathbf{u}$ là một vectơ đơn vị. Với $t > 0$ nhỏ điểm $\mathbf{a} + t\mathbf{u}$ nằm trong $U$, và $\lVert t\mathbf{u} \rVert = t$. Đặt $\mathbf{h} = t\mathbf{u}$. Theo bất đẳng thức tam giác,
 $$ \lVert (T - S)(t\mathbf{u}) \rVert \le \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - S\mathbf{h} \rVert + \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h} \rVert . $$
 Vế trái bằng $t \, \lVert (T - S)\mathbf{u} \rVert$, vì $T - S$ tuyến tính. Ta chia cho $t = \lVert \mathbf{h} \rVert$ và cho $t \to 0$. Cả hai số hạng ở vế phải dần tới 0 theo @eq:tot-derivative, nên $(T - S)\mathbf{u} = \mathbf{0}$. Mỗi vectơ khác không là một bội của một vectơ đơn vị, nên $T - S$ là ánh xạ không.
+:::
+
+::: lean thm:total-derivative-unique
 :::
 
 Chứng minh dùng sự kiện $U$ mở: từ $\mathbf{a}$ ta có thể di chuyển một chút theo mọi hướng $\mathbf{u}$. Kết quả tiếp theo nối đạo hàm toàn phần với các đạo hàm theo hướng.

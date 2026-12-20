@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp
 source: content/A4-rings/08-modules/06-modh-exact.md
-source_hash: "245a5c7e"
+source_hash: "e565f5de"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các ví dụ 3 và 5 trông giống nhau: trong mỗi ví dụ, môđun ở gi�
 Một dãy khớp ngắn $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ là một **dãy khớp chẻ ra**, hay *chẻ ra*, khi có một đồng cấu $s: P \to M$ với $g s = \mathrm{id}_P$.
 :::
 
+::: lean def:modh-split
+:::
+
 ::: theorem thm:modh-split (Bổ đề chẻ ra)
 Với một dãy khớp ngắn $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ của các $R$-môđun, các điều sau tương đương.
 
@@ -48,6 +51,9 @@ Với một dãy khớp ngắn $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 
 1 kéo theo 3. Đặt $h(n, p) = f(n) + s(p)$. Nó là một đồng cấu, $h(n, 0) = f(n)$, và $g h(n, p) = gf(n) + gs(p) = 0 + p = p$, vì $gf = 0$. Nó là đơn ánh: nếu $f(n) + s(p) = 0$, áp dụng $g$ để được $p = 0$, và khi đó $f(n) = 0$ cho $n = 0$. Nó là toàn ánh: với $m \in M$ đặt $p = g(m)$. Khi đó $g(m - s(p)) = p - p = 0$, nên $m - s(p) = f(n)$ với một $n$ nào đó, theo tính khớp tại $M$, và $m = h(n, p)$.
 
 Việc 2 kéo theo 3 là @exr:modh-splitting-lemma. Bài tập đó dựng $h^{-1}(m) = (r(m), g(m))$.
+:::
+
+::: lean thm:modh-split
 :::
 
 Vậy một dãy khớp ngắn chẻ ra khi và chỉ khi môđun ở giữa là tổng trực tiếp của hai đầu, theo một cách khớp với các ánh xạ. Khi đó $f(N)$ là một hạng tử trực tiếp của $M$, với phần bù $s(P)$.
@@ -70,6 +76,9 @@ Nếu $P$ tự do, thì mọi dãy khớp ngắn $0 \to N \to M \xrightarrow{g} 
 
 ::: proof
 Cho $(e_i)$ là một cơ sở của $P$. Vì $g$ là toàn ánh, chọn $m_i \in M$ với $g(m_i) = e_i$. Theo @thm:modh-free-universal có một đồng cấu $s: P \to M$ với $s(e_i) = m_i$. Khi đó $gs$ và $\mathrm{id}_P$ bằng nhau trên cơ sở, nên $gs = \mathrm{id}_P$ theo tính duy nhất trong cùng định lý đó.
+:::
+
+::: lean prop:modh-free-splits
 :::
 
 Chẳng hạn, cho $\varphi: M \to \mathbb{Z}^k$ là một đồng cấu toàn ánh giữa các nhóm abel. Khi đó $M \cong \ker\varphi \oplus \mathbb{Z}^k$. Chương 9 dùng điều này để tách phần tự do ra khỏi một môđun trên một miền iđêan chính.

@@ -10,6 +10,9 @@ From now on, $K$ is a compact metric space and $C(K)$ is the Banach space of the
 A set $A \subseteq C(K)$ is an **algebra of functions** on $K$, or a subalgebra of $C(K)$, when it is a linear subspace of $C(K)$ and $fg \in A$ for all $f, g \in A$.
 :::
 
+::: lean def:sw-subalgebra
+:::
+
 ::: example ex:sw-algebras (Algebras of functions)
 1. The polynomials, as functions on $[a, b]$. The even polynomials on $[-1, 1]$, which satisfy $p(-x) = p(x)$.
 2. The functions $f \in C[0, 1]$ with $f(0) = 0$. The polynomials without a constant term.
@@ -30,12 +33,18 @@ $$ \lVert f_n g_n - f g \rVert_\infty \le \lVert f_n \rVert_\infty \lVert g_n - 
 This tends to $0$, so $fg$ is a limit of elements $f_n g_n$ of $A$, and $fg \in \overline A$.
 :::
 
+::: lean prop:sw-closure-algebra
+:::
+
 ## Two necessary conditions
 
 When is a subalgebra $A$ dense in $C(K)$? Suppose that two points $x \ne y$ of $K$ have $f(x) = f(y)$ for all $f \in A$. The set of the functions $h$ with $h(x) = h(y)$ is closed in $C(K)$, since uniform limits keep this equality. So it contains $\overline A$. The function $h = d(\cdot, x)$ is continuous, with $h(x) = 0 \ne h(y)$, so $h$ is not in $\overline A$ and $A$ is not dense. In the same way, if some point $x$ has $f(x) = 0$ for all $f \in A$, then $\overline A$ contains only functions that vanish at $x$, and the constant $1$ is not in $\overline A$.
 
 ::: definition def:sw-separates-points (Separating points)
 A set $A$ of functions on $K$ **separates points** when for all $x \ne y$ in $K$ some $f \in A$ has $f(x) \ne f(y)$. The set $A$ vanishes at no point of $K$ when for each $x \in K$ some $f \in A$ has $f(x) \ne 0$.
+:::
+
+::: lean def:sw-separates-points
 :::
 
 So a dense subalgebra separates points and vanishes at no point. The Stone-Weierstrass theorem of @sec:sw-theorem is the converse. An algebra that contains the constants vanishes at no point. An algebra that contains one injective function separates points, as the polynomials on $[a, b]$ do with $x$.
@@ -60,6 +69,9 @@ $$ u = g k - g(x_1) k , \qquad v = g h - g(x_2) h . $$
 These lie in $A$, since $A$ is closed under products and linear combinations. They satisfy $u(x_1) = 0$, $u(x_2) = \big(g(x_2) - g(x_1)\big) k(x_2) \ne 0$, $v(x_2) = 0$ and $v(x_1) = \big(g(x_1) - g(x_2)\big) h(x_1) \ne 0$. The function
 $$ f = \frac{c_1}{v(x_1)} v + \frac{c_2}{u(x_2)} u $$
 lies in $A$ and has the values $c_1$ at $x_1$ and $c_2$ at $x_2$.
+:::
+
+::: lean lem:sw-two-points
 :::
 
 The proof needs no constants in $A$. For the polynomials without a constant term on $[1, 2]$, with $g = h = k = x$, it gives $u = x^2 - x_1 x$ and $v = x^2 - x_2 x$.

@@ -11,6 +11,9 @@ An $n \times k$ matrix $D$ over $R$ is in **Smith normal form over a PID** when 
 $$ d_1 \mid d_2 \mid \dots \mid d_m . $$
 :::
 
+::: lean def:snf-smith-form
+:::
+
 Since $0$ divides only $0$, the zero entries of the diagonal come last. So $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ with $d_1, \dots, d_r$ nonzero, and we call $r$ the *rank* of $D$. Each $d_i$ may be replaced by an associate $u_i d_i$, with $u_i$ a unit, by multiplying row $i$ by $u_i$. Over $\mathbb{Z}$ we make the $d_i$ positive and get the form of @def:fab-smith-form in A3. Over $F[x]$ we make them monic and get the form of @def:rcf-smith-form in A2.
 
 ## The Bézout step
@@ -24,6 +27,9 @@ $$ U = \begin{pmatrix} s & t \\ -b/g & a/g \end{pmatrix} \quad \text{has} \quad 
 
 ::: proof
 Since $g$ divides $a$ and $b$, the entries $a/g$ and $b/g$ lie in $R$. Then $\det U = s \cdot a/g + t \cdot b/g = (sa + tb)/g = 1$. The first entry of $U(a, b)$ is $sa + tb = g$, and the second is $-ba/g + ab/g = 0$.
+:::
+
+::: lean lem:snf-bezout-step
 :::
 
 To use $U$ on rows $i$ and $j$ of a matrix, take the identity matrix and put the entries of $U$ in the places $(i, i)$, $(i, j)$, $(j, i)$ and $(j, j)$. The result has determinant $1$, so it is invertible, and multiplying by it on the left replaces rows $i$ and $j$ by the combinations $s \cdot \text{row } i + t \cdot \text{row } j$ and $-b/g \cdot \text{row } i + a/g \cdot \text{row } j$. On the columns we multiply on the right by the transpose of $U$, which sends the row $(a \ \ b)$ to $(g \ \ 0)$. @fig:snf-bezout-step shows a Bézout step over $\mathbb{Z}$.

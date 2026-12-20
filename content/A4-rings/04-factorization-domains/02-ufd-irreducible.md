@@ -10,8 +10,14 @@ F1 defines a prime number in two ways that turn out to agree. A prime $p$ has no
 An element $p$ of a domain $R$ is an **irreducible element** when $p$ is not zero and not a unit, and $p = ab$ implies that $a$ or $b$ is a unit.
 :::
 
+::: lean def:ufd-irreducible
+:::
+
 ::: definition def:ufd-prime (Prime element)
 An element $p$ of a domain $R$ is a **prime element** when $p$ is not zero and not a unit, and $p \mid ab$ implies $p \mid a$ or $p \mid b$.
+:::
+
+::: lean def:ufd-prime
 :::
 
 So an irreducible element has only the trivial factorizations $p = u \cdot (u^{-1}p)$. In $\mathbb{Z}$ the irreducible elements are the numbers $\pm p$ for the primes $p$, and by @thm:euclid-lemma they are also the prime elements. In $F[x]$ the irreducible elements are the [[irreducible-polynomial|irreducible polynomials]] of A2, and @lem:minp-euclid shows that they are prime too. Both properties pass to associates (@exr:ufd-associate-of-prime).
@@ -26,12 +32,18 @@ A nonzero element $p$ of a domain $R$ is prime exactly when the principal ideal 
 By @def:rquo-prime-ideal, $(p)$ is prime when $(p) \neq R$, and $ab \in (p)$ implies $a \in (p)$ or $b \in (p)$. Now $(p) \neq R$ means that $p$ is not a unit, and $x \in (p)$ means $p \mid x$. So the two conditions say the same thing.
 :::
 
+::: lean prop:ufd-prime-ideal
+:::
+
 ::: proposition prop:ufd-prime-irreducible (A prime element is irreducible)
 In a domain every prime element is irreducible.
 :::
 
 ::: proof
 Let $p$ be prime and $p = ab$. Then $p \mid ab$, so $p \mid a$ or $p \mid b$. Say $p \mid a$, so $a = pc$. Then $p = pcb$, and cancellation of $p \neq 0$ gives $cb = 1$. So $b$ is a unit. The case $p \mid b$ is the same.
+:::
+
+::: lean prop:ufd-prime-irreducible
 :::
 
 The converse fails. The norm finds the counterexample.
@@ -52,6 +64,9 @@ The four elements have the norms 4, 9, 6 and 6. No element has norm 2 or 3, sinc
 Suppose that one of the four elements is $yz$ with neither factor a unit. Then $N(y) > 1$ and $N(z) > 1$, and $N(y) N(z)$ is 4, 9 or 6. So one of $N(y)$ and $N(z)$ is 2 or 3, which is impossible. So all four are irreducible.
 
 Now $2$ divides $6 = (1 + \sqrt{-5})(1 - \sqrt{-5})$. But $2$ divides neither factor, since $\tfrac12 (1 \pm \sqrt{-5})$ is not in $R$. So $2$ is not prime. In the same way $3$ divides the product and neither factor, and $1 \pm \sqrt{-5}$ divides $2 \cdot 3$ and neither $2$ nor $3$, by the norms: $6 \nmid 4$ and $6 \nmid 9$. Finally, associates have the same norm, and the norms 4 and 9 differ from 6.
+:::
+
+::: lean prop:ufd-sqrt-minus-five
 :::
 
 ::: figure fig:ufd-sqrt-minus-five {fig=a4-ufd-sqrt-minus-five width=0.85}

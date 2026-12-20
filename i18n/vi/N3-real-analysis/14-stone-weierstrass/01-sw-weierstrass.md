@@ -1,7 +1,7 @@
 ---
 title: Định lý Weierstrass, một lần nữa
 source: content/N3-real-analysis/14-stone-weierstrass/01-sw-weierstrass.md
-source_hash: "c64881ed"
+source_hash: "664f0a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ |P_n(x) - f(x)| = \Big| \int_{-1}^{1} \big( f(x + t) - f(x) \big) Q_n(t) \, d
 Tích phân thứ nhất nhiều nhất là $\varepsilon/2$, và theo @lem:sw-landau-kernel tích phân thứ hai nhiều nhất là $4M\sqrt n\,(1 - \delta^2)^n$. Số này nhỏ hơn $\varepsilon/2$ với mọi $n$ đủ lớn, với một cận không phụ thuộc vào $x$.
 
 Với một $g \in C[0, 1]$ tổng quát, hàm $f(x) = g(x) - g(0) - x\big(g(1) - g(0)\big)$ bằng không tại $0$ và $1$. Các đa thức gần $f$, cộng với hàm tuyến tính $g(0) + x(g(1) - g(0))$, thì gần $g$. Một khoảng $[a, b]$ được đưa về $[0, 1]$ bằng phép đổi biến trong chứng minh của @thm:weierstrass-approximation.
+:::
+
+::: lean thm:sw-weierstrass
 :::
 
 Chứng minh cần hai tính chất của nhân: nó là một đa thức, và khối lượng của nó tập trung tại $0$. Năm 1885, Weierstrass dùng nhân $e^{-t^2/s}$ của phương trình truyền nhiệt. Nhân này không phải là một đa thức, và ông thay nó bằng một phần của chuỗi lũy thừa của nó.

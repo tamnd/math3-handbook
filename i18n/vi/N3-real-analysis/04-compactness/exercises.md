@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/04-compactness/exercises.md
-source_hash: "9757bb3e"
+source_hash: "15844c09"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Cho $B$ là hình cầu đóng đơn vị của $\ell^1$.
 
 ::: exercise exr:cpt-compact-lean {level=2 lean=true}
 Trong Mathlib, `IsCompact s` nói rằng mỗi phủ mở của tập `s` có một phủ con hữu hạn, và `Bornology.IsBounded s` nói rằng `s` bị chặn. Hãy chứng minh trong Lean rằng `Set.Icc (0 : ℝ) 1` compact, bằng `isCompact_Icc`. Sau đó chứng minh rằng một tập compact của một không gian mêtric là đóng và bị chặn, bằng `IsCompact.isClosed` và `IsCompact.isBounded`, và một tập đóng bị chặn của $\mathbb{R}$ là compact, bằng `Metric.isCompact_of_isClosed_isBounded`.
+:::
+
+::: lean exr:cpt-compact-lean
 :::
 
 ::: exercise exr:cpt-lebesgue-fails {level=2}

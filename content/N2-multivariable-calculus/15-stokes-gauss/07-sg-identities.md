@@ -18,6 +18,9 @@ Let $f$ be of class $C^2$ on an open set $U \subseteq \mathbb{R}^3$. Then $\oper
 With $\nabla f = (f_x, f_y, f_z)$, the first coordinate of the curl is $\partial_y f_z - \partial_z f_y = f_{zy} - f_{yz}$. It is 0 by Schwarz's theorem (@thm:schwarz). The other two coordinates are the same with the letters moved in a cycle.
 :::
 
+::: lean prop:curl-grad-zero
+:::
+
 ::: proposition prop:div-curl-zero (The divergence of a curl is zero)
 Let $\mathbf{F} = (P, Q, R)$ be of class $C^2$ on an open set $U \subseteq \mathbb{R}^3$. Then $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ on $U$.
 :::

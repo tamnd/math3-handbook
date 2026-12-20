@@ -77,6 +77,9 @@ State these facts in Lean 4 with Mathlib, and prove each with a lemma of the lib
 3. A path-connected set is connected (@thm:mcon-path-connected).
 :::
 
+::: lean exr:mcon-lean
+:::
+
 ::: exercise exr:mcon-comb {level=3}
 Let $K = ([0, 1] \times \{ 0 \}) \cup \bigcup_{n \ge 1} (\{ 1/n \} \times [0, 1])$, a comb with a base and teeth, and let $C = K \cup \{ (0, 1) \}$.
 

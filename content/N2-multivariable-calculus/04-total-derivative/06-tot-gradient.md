@@ -39,6 +39,9 @@ $$ \lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w} 
 Both left sides are at least 0, so $-1 \le \mathbf{u} \cdot \mathbf{w} \le 1$. Equality on the right holds only when $\mathbf{u} - \mathbf{w} = \mathbf{0}$, and on the left only when $\mathbf{u} + \mathbf{w} = \mathbf{0}$. The last statement holds because $\lVert \nabla f(\mathbf{a}) \rVert \ne 0$.
 :::
 
+::: lean thm:gradient-steepest
+:::
+
 So the gradient points in the direction in which $f$ grows fastest, and its length is this fastest rate. The function decreases fastest in the opposite direction, and it does not change to first order across the gradient. A walker on a hill who wants to climb fast follows the gradient. A walker who wants to keep the height walks at right angles to it. @fig:tot-steepest-ascent shows the rates $D_{\mathbf{u}} f(\mathbf{a})$ for many directions.
 
 ::: figure fig:tot-steepest-ascent {fig=n2-steepest-ascent width=0.6}

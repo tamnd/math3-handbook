@@ -12,6 +12,9 @@ Let $\boldsymbol{\beta}$ be a curve of unit speed and of class $C^2$, and write 
 The **curvature** of a unit speed curve $\boldsymbol{\beta}$ of class $C^2$ is $\kappa(s) = \lVert \boldsymbol{\beta}''(s) \rVert = \lVert \mathbf{T}'(s) \rVert$. The curvature of a regular curve $\boldsymbol{\gamma}$ of class $C^2$ at $t$ is the curvature of its reparametrization by arc length (@thm:arc-length-parametrization) at the point $s(t)$.
 :::
 
+::: lean def:curvature
+:::
+
 Two unit speed parametrizations differ by $s \mapsto \pm s + c$, so they have the same $\boldsymbol{\beta}''$ up to the order of the points, and the curvature does not depend on the choice. If we turn the direction around, $\mathbf{T}$ changes sign but $\lVert \mathbf{T}' \rVert$ does not.
 
 ::: example ex:cur-line-circle (Lines and circles)

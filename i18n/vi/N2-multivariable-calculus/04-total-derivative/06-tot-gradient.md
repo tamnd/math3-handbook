@@ -1,7 +1,7 @@
 ---
 title: Gradient và mặt phẳng tiếp xúc
 source: content/N2-multivariable-calculus/04-total-derivative/06-tot-gradient.md
-source_hash: "646ce442"
+source_hash: "9357da25"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Cận trên đạt dấu bằng chỉ với $\mathbf{u} = \mathbf{w}$, và cận
 Theo @prop:directional-from-gradient, $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = \lVert \nabla f(\mathbf{a}) \rVert \, (\mathbf{w} \cdot \mathbf{u})$. Với các vectơ đơn vị $\mathbf{u}$ và $\mathbf{w}$,
 $$ \lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w} , \qquad \lVert \mathbf{u} + \mathbf{w} \rVert^2 = 2 + 2\,\mathbf{u} \cdot \mathbf{w} . $$
 Cả hai vế trái đều không âm, nên $-1 \le \mathbf{u} \cdot \mathbf{w} \le 1$. Dấu bằng ở bên phải chỉ xảy ra khi $\mathbf{u} - \mathbf{w} = \mathbf{0}$, và ở bên trái chỉ khi $\mathbf{u} + \mathbf{w} = \mathbf{0}$. Khẳng định cuối cùng đúng vì $\lVert \nabla f(\mathbf{a}) \rVert \ne 0$.
+:::
+
+::: lean thm:gradient-steepest
 :::
 
 Vậy gradient chỉ theo hướng mà $f$ tăng nhanh nhất, và độ dài của nó là tốc độ nhanh nhất này. Hàm giảm nhanh nhất theo hướng ngược lại, và nó không thay đổi ở bậc nhất theo hướng vuông góc với gradient. Một người đi bộ trên đồi muốn leo nhanh thì đi theo gradient. Một người muốn giữ nguyên độ cao thì đi vuông góc với nó. @fig:tot-steepest-ascent cho thấy các tốc độ $D_{\mathbf{u}} f(\mathbf{a})$ theo nhiều hướng.

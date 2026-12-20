@@ -1,0 +1,13 @@
+key: cohen2018
+type: article
+authors: [Cyril Cohen, Thierry Coquand, Simon Huber, Anders Mörtberg]
+last_names: [Cohen, Coquand, Huber, Mörtberg]
+title: "Cubical type theory: a constructive interpretation of the univalence axiom"
+venue: 21st International Conference on Types for Proofs and Programs (TYPES 2015), LIPIcs
+volume: 69
+pages: "5:1-5:34"
+year: 2018
+doi: 10.4230/LIPIcs.TYPES.2015.5
+url: https://arxiv.org/abs/1611.02108
+open: true
+note: A type theory in which a path is a map from an abstract interval, with a model in cubical sets. Univalence and function extensionality are theorems of the theory, and transport computes.
