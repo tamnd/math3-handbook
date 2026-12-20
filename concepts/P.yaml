@@ -2694,3 +2694,75 @@
     vi: bất đẳng thức Azuma-Hoeffding
   home: P3/10-martingales/08-mart-azuma
   prerequisites: [martingale]
+
+# P3 Probability Theory, Chapter 11
+- id: polya-urn
+  term:
+    en: Pólya's urn
+    vi: bình Pólya
+  home: P3/11-martingale-convergence/01-mconv-polya
+  prerequisites: [martingale]
+- id: upcrossing
+  term:
+    en: upcrossing
+    vi: lần vượt lên
+  forms:
+    en: [upcrossings]
+  home: P3/11-martingale-convergence/02-mconv-upcrossings
+  prerequisites: [stopping-time]
+  mathlib: MeasureTheory.upcrossings
+- id: upcrossing-inequality
+  term:
+    en: upcrossing inequality
+    vi: bất đẳng thức lần vượt lên
+  home: P3/11-martingale-convergence/02-mconv-upcrossings
+  prerequisites: [upcrossing, submartingale, martingale-transform]
+  mathlib: MeasureTheory.Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part
+- id: martingale-convergence-theorem
+  term:
+    en: martingale convergence theorem
+    vi: định lý hội tụ martingale
+  home: P3/11-martingale-convergence/03-mconv-doob
+  prerequisites: [upcrossing-inequality, almost-sure-convergence]
+  mathlib: MeasureTheory.Submartingale.ae_tendsto_limitProcess
+- id: uniformly-integrable-martingale
+  term:
+    en: uniformly integrable martingale
+    vi: martingale khả tích đều
+  forms:
+    en: [uniformly integrable martingales]
+  home: P3/11-martingale-convergence/04-mconv-ui
+  prerequisites: [martingale, uniformly-integrable-family]
+- id: closed-martingale
+  term:
+    en: closed martingale
+    vi: martingale đóng
+  home: P3/11-martingale-convergence/04-mconv-ui
+  prerequisites: [martingale]
+- id: levy-upward-theorem
+  term:
+    en: Lévy's upward theorem
+    vi: định lý đi lên của Lévy
+  home: P3/11-martingale-convergence/05-mconv-levy-upward
+  prerequisites: [uniformly-integrable-martingale, conditional-expectation-sigma-algebra]
+  mathlib: MeasureTheory.tendsto_ae_condExp
+- id: levy-zero-one-law
+  term:
+    en: Lévy's 0-1 law
+    vi: luật 0-1 của Lévy
+  home: P3/11-martingale-convergence/06-mconv-zero-one
+  prerequisites: [levy-upward-theorem]
+- id: backward-martingale
+  term:
+    en: backward martingale
+    vi: martingale ngược
+  forms:
+    en: [backward martingales]
+  home: P3/11-martingale-convergence/07-mconv-backward
+  prerequisites: [martingale]
+- id: kakutani-dichotomy
+  term:
+    en: Kakutani's dichotomy
+    vi: lưỡng phân Kakutani
+  home: P3/11-martingale-convergence/08-mconv-likelihood
+  prerequisites: [product-measure, absolutely-continuous-measure, martingale-convergence-theorem]

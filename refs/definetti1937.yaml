@@ -1,0 +1,11 @@
+key: definetti1937
+type: article
+authors: [Bruno de Finetti]
+title: "La prévision : ses lois logiques, ses sources subjectives"
+journal: Annales de l'Institut Henri Poincaré
+volume: 7
+year: 1937
+pages: 1-68
+url: https://www.numdam.org/item/AIHP_1937__7_1_1_0/
+open: true
+note: Proves that an exchangeable sequence of events is a mixture of independent sequences with a common chance, and uses it to found subjective probability.
