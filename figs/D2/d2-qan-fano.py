@@ -54,7 +54,7 @@ def fano(c):
     for v, p in POS.items():
         c.point(p, color="ink")
         if v == (1, 1, 1):
-            c.text(p, "111", pos=-20, size="footnotesize")
+            c.text(p, "111", pos=0, size="footnotesize", gap=5.5)
             continue
         ang = math.degrees(math.atan2(p[1] - g[1], p[0] - g[0]))
         c.text(p, "".join(map(str, v)), pos=round(ang), size="footnotesize")

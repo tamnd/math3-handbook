@@ -58,7 +58,7 @@ def subspace(c):
     for v in LINES:
         hot = v in HOT
         c.point(p1[v], color="series1" if hot else "ink")
-        c.label(p1[v], name(v), pos="right", size="scriptsize", math=False, color="series1" if hot else "ink")
+        c.label(p1[v], name(v), pos=16, size="scriptsize", math=False, gap=3.6, color="series1" if hot else "ink")
     for P in PLANES:
         hot = P == HOT
         x, y = p2[P]

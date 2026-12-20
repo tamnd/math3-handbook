@@ -60,6 +60,7 @@ def chains(c):
     c.label(top, r"\mathbb{F}_2^3", pos="above", size="footnotesize")
     for v in ORDER:
         c.point(p1[v])
-        c.label(p1[v], rf"\langle {name(v)} \rangle", pos="right", size="scriptsize")
+        c.label(p1[v], rf"\langle {name(v)} \rangle", pos="left" if v == ORDER[0] else 16, size="scriptsize",
+                gap=2.2 if v == ORDER[0] else 3.6)
         c.point(p2[v])
-        c.label(p2[v], rf"{name(v)}^{{\perp}}", pos="right", size="scriptsize")
+        c.label(p2[v], rf"{name(v)}^{{\perp}}", pos="left" if v == ORDER[0] else "right", size="scriptsize")

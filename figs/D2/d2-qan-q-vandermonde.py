@@ -66,7 +66,7 @@ def vdm(c):
     c.segment((-0.5, MM + 0.5), (MM + 0.3, -0.3), color="muted", dash="dashed", width=style.CTRL)
     c.polyline(path(U), color="ink", width=style.VECTOR)
     c.point(CUT, color="accent")
-    c.label(CUT, r"(j, m - j)", pos=-25, size="footnotesize")
+    c.label(CUT, r"(j, m - j)", pos=-25, size="footnotesize", halo=True)
     c.label((K + 0.2, TOP), r"(k, m + n - k)", pos="right", size="footnotesize")
     c.label((0, 0), r"(0, 0)", pos="left", size="footnotesize")
     c.label((MM + 0.3, -0.3), r"x + y = m", pos="right", size="footnotesize", color="muted")

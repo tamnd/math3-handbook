@@ -29,7 +29,8 @@ for step in STEPS:
 assert [MU[x] for x in "abcd1"] == [-1, -1, -1, 1, 1]
 
 NAME = {"0": r"\hat{0}", "1": r"\hat{1}", "a": "a", "b": "b", "c": "c", "d": "d"}
-SIDE = {"0": "left", "a": "left", "b": "right", "c": "right", "d": "left", "1": "left"}
+NPOS = {"0": "below", "a": "below left", "b": "below right", "c": "below right", "d": "left", "1": "left"}
+MPOS = {"0": "left", "a": "above left", "b": "above right", "c": "above right", "d": "above left", "1": "right"}
 
 
 def hull(names, r=0.32, n=24):
@@ -73,9 +74,9 @@ def recursion(c):
         for x, (px, py) in POS.items():
             new = x in step
             c.point((px + dx, py), color="series2" if new else "ink", r=2.2 if new else 1.7)
-            c.label((px + dx, py), NAME[x], pos="below " + SIDE[x] if x != "1" else "left", size="scriptsize")
+            c.label((px + dx, py), NAME[x], pos=NPOS[x], size="scriptsize")
             if x in known or new:
-                c.label((px + dx, py), str(MU[x]), pos="above " + SIDE[x] if x != "1" else "right", size="scriptsize",
+                c.label((px + dx, py), str(MU[x]), pos=MPOS[x], size="scriptsize",
                         color="series2" if new else "ink")
         known |= set(step)
         c.text((dx, -0.75), f"step {k + 1}", size="footnotesize")

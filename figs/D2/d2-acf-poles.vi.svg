@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="131.3pt" viewBox="0 0 377.44 131.3">
 <!-- figure d2-acf-poles from figs/D2/d2-acf-poles.py, function poles; fig:acf-poles -->
-<metadata id="m3-figure">{"name": "d2-acf-poles", "source": "figs/D2/d2-acf-poles.py", "function": "poles", "labels": ["fig:acf-poles"], "sha256": "b951ba65f06d9655f8d6febbfb0ae0682038cc26a4f6e930d3d6be1907aca7c2", "alt": "Three panels, each the complex plane from -2.2 to 2.2 with the unit circle dashed and the roots of a polynomial as dots. Left: the roots 0.618, coloured, and -1.618 of 1 - x - x squared. Middle: the roots of (1 - x)(1 - x squared)(1 - x cubed), all on the unit circle: 1, coloured and marked with multiplicity 3, -1 with multiplicity 2, and the two cube roots of unity other than 1. Right: the four real roots of 1 - 4 x squared + x to the fourth, plus and minus 0.518, coloured, and plus and minus 1.932."}</metadata>
+<metadata id="m3-figure">{"name": "d2-acf-poles", "source": "figs/D2/d2-acf-poles.py", "function": "poles", "labels": ["fig:acf-poles"], "sha256": "a3e1f16a38ff8dc660ac8dc64084a389ed898c57ac6870b3704722952b25438f", "alt": "Three panels, each the complex plane from -2.2 to 2.2 with the unit circle dashed and the roots of a polynomial as dots. Left: the roots 0.618, coloured, and -1.618 of 1 - x - x squared. Middle: the roots of (1 - x)(1 - x squared)(1 - x cubed), all on the unit circle: 1, coloured and marked with multiplicity 3, -1 with multiplicity 2, and the two cube roots of unity other than 1. Right: the four real roots of 1 - 4 x squared + x to the fourth, plus and minus 0.518, coloured, and plus and minus 1.932."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,7 +97,7 @@
 <path fill="#1f2328" d="M 177.85 35.11 C 177.85 34.18 177.09 33.42 176.16 33.42 C 175.23 33.42 174.48 34.18 174.48 35.11 C 174.48 36.04 175.23 36.79 176.16 36.79 C 177.09 36.79 177.85 36.04 177.85 35.11 Z M 177.85 35.11 "/>
 <path fill="#1f2328" d="M 177.85 77.77 C 177.85 76.84 177.09 76.08 176.16 76.08 C 175.23 76.08 174.48 76.84 174.48 77.77 C 174.48 78.7 175.23 79.45 176.16 79.45 C 177.09 79.45 177.85 78.7 177.85 77.77 Z M 177.85 77.77 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="216.336" y="53.117"/>
+<use xlink:href="#glyph-3-0" x="220.03" y="49.423"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="167.049" y="53.172"/>
