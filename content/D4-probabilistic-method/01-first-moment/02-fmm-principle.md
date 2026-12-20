@@ -2,7 +2,7 @@
 title: The first moment principle
 ---
 
-The proof of @thm:fmm-erdos-tournament has a pattern that this volume uses again and again. We choose a random object, we count the bad features of it, and we show that the mean count is less than 1. This section states the pattern, recalls its two tools from D1 and P1, and uses it to sharpen the lower bound for the Ramsey numbers.
+The proof of @thm:fmm-erdos-tournament has a pattern that this volume uses again and again. We choose a random object, we count the bad features of it, and we show that the mean count is less than 1.
 
 ## Counts and their means
 
@@ -22,7 +22,7 @@ So if $\mathbb{E} X < 1$, then $P(X = 0) > 0$, and some outcome has none of the 
 The **first moment method** proves that an object with a property exists in four steps. First, choose a probability space of objects. Second, write the number of bad features of a random object as a sum of indicators $X$. Third, compute $\mathbb{E} X$ with @eq:fmm-mean-count. Fourth, conclude from $\mathbb{E} X < 1$ that some object has no bad feature, or from $\mathbb{E} X \ge t$ that some object has at least $t$ good features. The word "first" refers to the first moment $\mathbb{E} X$; Chapter 3 uses the second moment $\mathbb{E} X^2$.
 :::
 
-The method has two forms. The form with $\mathbb{E} X < 1$ proves that a count can be zero, as in @thm:fmm-erdos-tournament. The form with the mean itself proves that a count can be large or small. The large cut of D1 is the second form: a random set of vertices cuts each edge with probability $1/2$, so some set cuts at least half of the edges (@prop:large-cut).
+The large cut of D1 uses the second form: a random set of vertices cuts each edge with probability $1/2$, so some set cuts at least half of the edges (@prop:large-cut).
 
 ## Monochromatic cliques
 
@@ -36,7 +36,7 @@ For $n = 17$ this is $2380/32 = 74.375$. So some coloring of $K_{17}$ has at mos
 The number $X$ of monochromatic $K_4$ in colorings of $K_{17}$. (a) The Paley coloring, with the vertices $0, \dots, 16$: the edge $\{i, j\}$ is red when $i - j$ is a nonzero square modulo 17, and blue otherwise. It has no monochromatic $K_4$. (b) The law of $X$ in 2000 random colorings (numpy seed 2), with the mean $\mathbb{E} X = 74.375$ dashed. The sample has no coloring with $X = 0$.
 :::
 
-The gap is large. Since $R(4,4) = 18$, some coloring of $K_{17}$ has no monochromatic $K_4$, and the Paley coloring is one. A random coloring is far from it: in the sample of 2000 colorings (numpy seed 2), the fewest monochromatic $K_4$ is 31. The first moment method gives the value 74 and no better. To prove that $X$ can be zero, we need a mean below 1, and here the mean is above 1 for every $n \ge 7$.
+The gap is large. Since $R(4,4) = 18$, the Paley coloring exists, but in the sample of 2000 colorings (numpy seed 2) the fewest monochromatic $K_4$ is 31. To prove that $X$ can be zero, we need a mean below 1, and here the mean is above 1 for every $n \ge 7$.
 
 ## Ramsey numbers
 
@@ -72,7 +72,7 @@ The curve $k 2^{k/2}/(e\sqrt 2)$ is larger than $2^{k/2}$ by the factor $k/(e\sq
 Bounds for $R(k,k)$ on a logarithmic scale with base 2, for $k = 3, \dots, 20$. The dots are the largest $n$ with $\binom{n}{k} 2^{1 - \binom{k}{2}} < 1$. They follow the curve $k 2^{k/2}/(e\sqrt 2)$ of @prop:fmm-ramsey-sharper and stay above the dashed curve $2^{k/2}$. The upper curve is the bound $\binom{2k-2}{k-1}$ of @thm:ramsey-upper-bound. The hollow dots are $R(k,k) - 1$ for $k = 3, 4$, and the known range for $k = 5$.
 :::
 
-The known values are $R(3,3) = 6$ and $R(4,4) = 18$, and $43 \le R(5,5) \le 46$. The gap between $2^{k/2}$ and the upper bound $4^k$ of @thm:ramsey-upper-bound is still open in its exponent: nobody has found a constant $c > 1/2$ with $R(k,k) > 2^{ck}$ for large $k$. Chapter 2 gains a factor $\sqrt 2$ by deleting bad cliques, and Chapter 5 gains a factor 2 with the local lemma [@spencer1977]. No construction is known that comes close: the best explicit colorings without a monochromatic $K_k$ have far fewer than $2^{k/2}$ vertices.
+The known values are $R(3,3) = 6$ and $R(4,4) = 18$, and $43 \le R(5,5) \le 46$. Chapter 2 gains a factor $\sqrt 2$ by deleting bad cliques, and Chapter 5 gains a factor 2 with the local lemma [@spencer1977].
 
 ::: check chk:fmm-principle
 1. Let $X$ count the fixed points of a random permutation of $\{1, \dots, n\}$. What is $\mathbb{E} X$?

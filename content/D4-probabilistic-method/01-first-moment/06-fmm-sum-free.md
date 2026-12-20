@@ -2,9 +2,9 @@
 title: Sum-free subsets
 ---
 
-A set $A$ of integers is [[sum-free-set|sum-free]] if there are no $x, y \in A$ with $x + y \in A$, where $x = y$ is allowed. We use the definition of D1 (@def:sum-free) for any set of integers. D1 used sum-free sets for Schur's theorem, which says that the numbers $1, \dots, N$ cannot be split into $r$ sum-free sets once $N$ is large (@thm:schur). Here we ask the opposite question. Given $n$ nonzero integers, how large a sum-free subset must they contain?
+A set $A$ of integers is [[sum-free-set|sum-free]] if there are no $x, y \in A$ with $x + y \in A$, where $x = y$ is allowed. We use the definition of D1 (@def:sum-free) for any set of integers. D1 used sum-free sets for Schur's theorem, which says that the numbers $1, \dots, N$ cannot be split into $r$ sum-free sets once $N$ is large (@thm:schur). Given $n$ nonzero integers, how large a sum-free subset must they contain?
 
-The numbers $1, \dots, n$ contain the sum-free set of the numbers above $n/2$, about half of them. For an arbitrary set no such interval need exist. A random multiplier moves the set into a sum-free interval modulo a prime, and the mean of a count does the rest.
+The numbers $1, \dots, n$ contain the sum-free set of the numbers above $n/2$, about half of them. For an arbitrary set, a random multiplier moves it into a sum-free interval modulo a prime.
 
 ## The middle third
 
@@ -40,17 +40,15 @@ The set $A_x$ is sum-free. If $b, b', b'' \in A_x$ had $b + b' = b''$, then $xb 
 A random multiplier for $B = \{2, 3, 5, 7, 11, 13\}$ with $p = 17 = 3 \cdot 5 + 2$ and the middle third $C = \{6, \dots, 11\}$. (a) The residues $2b$ modulo 17 on a circle, with $C$ as a thick arc. Three of them, $6$, $10$ and $9$, fall in $C$; they come from the sum-free set $\{3, 5, 13\}$. (b) The number of $b \in B$ with $xb \bmod 17 \in C$ for each $x = 1, \dots, 16$. The mean over $x$, dashed, is $6 \cdot 6/16 = 2.25$, above the dotted level $n/3 = 2$.
 :::
 
-The proof works modulo $p$ and returns to the integers at the end. A relation $b + b' = b''$ among integers survives reduction modulo $p$, but a relation modulo $p$ need not come from one among integers. So the set $A_x$ may be sum-free for a stronger reason than we need. The choice of a prime matters too. It makes $x \mapsto xb$ a bijection of the nonzero residues, so that each $b$ falls into $C$ with the same probability.
+The proof works modulo $p$ and returns to the integers at the end. A relation $b + b' = b''$ among integers survives reduction modulo $p$, but a relation modulo $p$ need not come from one among integers. The prime makes $x \mapsto xb$ a bijection of the nonzero residues, so that each $b$ falls into $C$ with the same probability.
 
 ## The constant $1/3$
 
-Is $1/3$ the right constant? For the set $\{1, \dots, n\}$ we found about $n/2$. Bourgain improved the bound to $(n + 2)/3$ with Fourier analysis. In the other direction, Eberhard, Green and Manners proved that the constant cannot be raised.
+Bourgain improved the bound to $(n + 2)/3$ with Fourier analysis, but the constant $1/3$ cannot be raised.
 
 ::: remark rem:fmm-sum-free-sharp
-For every $\varepsilon > 0$ and every large $n$ there is a set of $n$ positive integers whose largest sum-free subset has fewer than $(1/3 + \varepsilon) n$ elements [@eberhard2014]. So $1/3$ is the best constant in @thm:fmm-sum-free. The proof uses the structure of sets with many additive relations and is far beyond this chapter.
+For every $\varepsilon > 0$ and every large $n$ there is a set of $n$ positive integers whose largest sum-free subset has fewer than $(1/3 + \varepsilon) n$ elements [@eberhard2014]. So $1/3$ is the best constant in @thm:fmm-sum-free.
 :::
-
-The random multiplier is a common tool. It replaces an arbitrary set by a well spread set, and the mean of the count then sees only the size of the target, here the middle third.
 
 ::: check chk:fmm-sum-free
 1. Find a sum-free subset of $\{1, 2, 3, 4\}$ with more than $4/3$ elements.

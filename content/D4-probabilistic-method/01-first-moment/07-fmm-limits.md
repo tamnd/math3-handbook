@@ -2,11 +2,11 @@
 title: Hamiltonian paths and the limits of the mean
 ---
 
-The last application uses the mean in the other direction: a count is at least its mean somewhere. Then we look at what the mean cannot tell us, which is the subject of the next two chapters.
+The last application uses the mean in the other direction: a count is at least its mean somewhere. Then we look at what the mean cannot tell us.
 
 ## Szele's theorem
 
-A [[hamiltonian-path|Hamiltonian path]] of a tournament is an order $v_1, \dots, v_n$ of all players in which $v_i$ beats $v_{i+1}$ for each $i$. Rédei proved that every tournament has one (@thm:dig-redei), and in fact an odd number of them. How many can a tournament have? The transitive tournament has exactly one. In 1943 Szele asked for the largest number, and he found the first lower bound with a random tournament [@szele1943]. It is one of the first uses of probability in combinatorics.
+A [[hamiltonian-path|Hamiltonian path]] of a tournament is an order $v_1, \dots, v_n$ of all players in which $v_i$ beats $v_{i+1}$ for each $i$. Rédei proved that every tournament has one (@thm:dig-redei), and in fact an odd number of them. How many can a tournament have? The transitive tournament has exactly one. In 1943 Szele asked for the largest number, and he found the first lower bound with a random tournament [@szele1943].
 
 ::: proposition prop:fmm-szele (Szele)
 For every $n \ge 1$, some tournament on $n$ players has at least $n!/2^{n-1}$ Hamiltonian paths.
@@ -20,7 +20,7 @@ $$
 and by @prop:dp-first-moment some tournament has $X \ge n!/2^{n-1}$.
 :::
 
-The function `HamPaths` of the package `examples/D4/tournament` counts Hamiltonian paths by dynamic programming over the sets of players. For $n = 3, 4, 5, 6$ the bound is $1.5$, $3$, $7.5$ and $22.5$, and the true maxima are $3$, $5$, $15$ and $45$. The tournament $Q_7$ of @fig:fmm-opening has 189 Hamiltonian paths, against the bound $7!/2^6 = 78.75$. Alon proved that no tournament on $n$ players has more than $c \, n^{3/2} \, n!/2^{n-1}$ Hamiltonian paths, for a constant $c$. So the random tournament is optimal up to a factor polynomial in $n$, although $n!/2^{n-1}$ itself grows faster than any exponential.
+The function `HamPaths` of the package `examples/D4/tournament` counts Hamiltonian paths by dynamic programming over the sets of players. For $n = 3, 4, 5, 6$ the bound is $1.5$, $3$, $7.5$ and $22.5$, and the true maxima are $3$, $5$, $15$ and $45$. The tournament $Q_7$ of @fig:fmm-opening has 189 Hamiltonian paths, against the bound $7!/2^6 = 78.75$. Alon proved that no tournament on $n$ players has more than $c \, n^{3/2} \, n!/2^{n-1}$ Hamiltonian paths, for a constant $c$. So the random tournament is optimal up to a factor polynomial in $n$.
 
 ## A large mean and a zero count
 
@@ -36,13 +36,13 @@ P(X > 0) \le P(Y > 0) \le \mathbb{E} Y \le n^{-0.2} \to 0.
 $$
 So $X$ has a mean that tends to infinity, and $X = 0$ with probability tending to 1. The mean is large because, on the rare event that $G$ has a $K_4$, that $K_4$ has many pendant vertices.
 
-The same happens in @fig:fmm-mean in reverse: the mean of the number of monochromatic $K_4$ is $74.375$, but the count can be $0$. The mean is a single number and it does not see the shape of the law.
+The same happens in @fig:fmm-mean in reverse: the mean of the number of monochromatic $K_4$ is $74.375$, but the count can be $0$.
 
 To prove that a count is positive with high probability, we need more than its mean. Chapter 3 bounds $P(X = 0)$ by the variance: $P(X = 0) \le \operatorname{Var} X / (\mathbb{E} X)^2$, the second moment method. It applies when the copies of a structure are nearly independent, which fails for $H$ above. Chapter 2 keeps the first moment but repairs the random object: it deletes the bad features instead of asking for none.
 
 ## What the chapter did not cover
 
-Besides Chapters 2 and 3, the local lemma of Chapter 5 gives a coloring when each edge of a hypergraph meets few others, even if the hypergraph has many edges. The proofs of this chapter give existence, and Chapter 11 turns several of them into deterministic algorithms by conditional expectations. Explicit constructions, such as the quadratic residue tournaments of @rem:fmm-paley, need the bounds on character sums of number theory, which this volume does not develop. The averaging arguments behind the first moment, written as double counting without probability, are the subject of Chapter 6 of the volume on olympiad combinatorics. The volume on combinatorics gives sharper estimates of binomial coefficients through generating functions.
+The local lemma of Chapter 5 colors hypergraphs whose edges meet few others, and Chapter 11 turns several proofs of this chapter into deterministic algorithms. Explicit constructions, such as those of @rem:fmm-paley, need character sums, which this volume does not develop. Chapter 6 of the volume on olympiad combinatorics writes such averaging arguments as double counting.
 
 ::: check chk:fmm-limits
 1. What is the mean number of Hamiltonian paths in a random tournament on 4 players?

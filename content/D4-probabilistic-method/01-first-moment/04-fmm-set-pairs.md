@@ -54,9 +54,7 @@ Choose a uniformly random order of $V(G)$, and let $I$ be the set of the vertice
 $$
 \mathbb{E}|I| = \sum_{v} \frac{1}{\deg v + 1},
 $$
-and by @prop:dp-first-moment some order gives an independent set at least this large. Turán's theorem on the edges of graphs without a $K_{r+1}$ follows by passing to the complement, as in D3.
-
-The two proofs share one fact: in a random order, a fixed set of $s$ elements has each of its $s!$ inner orders with probability $1/s!$. Chapter 11 turns the random order into an algorithm by fixing the elements one at a time.
+and by @prop:dp-first-moment some order gives an independent set at least this large.
 
 ::: check chk:fmm-set-pairs
 1. In a random order of $\{1, \dots, 6\}$, what is the probability that $1$ and $2$ both come before $3$, $4$ and $5$?

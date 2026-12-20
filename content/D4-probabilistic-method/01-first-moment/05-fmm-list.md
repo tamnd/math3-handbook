@@ -2,7 +2,7 @@
 title: Random splits of colors
 ---
 
-In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds the choice number of the complete bipartite graph $K_{n,n}$ up to a factor $1 + o(1)$, with a random split for the upper bound and property B for the lower bound.
+In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds $\operatorname{ch}(K_{n,n})$ up to a factor $1 + o(1)$.
 
 ## The upper bound
 
@@ -32,7 +32,7 @@ A random split of the colors for $K_{4,4}$, with lists of 3 colors from $\{0, \d
 
 ## The lower bound
 
-The lists of the upper bound come from a hypergraph, and a hypergraph without property B gives lists that defeat every split.
+A hypergraph without property B gives lists that defeat every split.
 
 ::: proposition prop:fmm-list-lower (Lists from a hypergraph)
 Let $H$ be a $k$-uniform hypergraph with $m$ edges and without property B. Then $K_{m,m}$ is not $k$-choosable. Hence $\operatorname{ch}(K_{n,n}) > k$ for every $n \ge m(k)$.
@@ -54,7 +54,7 @@ Now combine the two bounds. By @thm:fmm-property-b-upper, $m(k) < k^2 2^k$. Give
 $$
 \log_2 n - 3 \log_2 \log_2 n < \operatorname{ch}(K_{n,n}) \le \log_2 n + 2,
 $$
-and so $\operatorname{ch}(K_{n,n}) = (1 + o(1)) \log_2 n$. Both bounds come from the first moment method, one with a random split of colors, the other with a random hypergraph. This answers the question that D3 left open after @thm:lcol-bipartite-not-choosable. Erdős, Rubin and Taylor found the answer in their paper on choosability [@erdos1979].
+and so $\operatorname{ch}(K_{n,n}) = (1 + o(1)) \log_2 n$. This answers the question that D3 left open after @thm:lcol-bipartite-not-choosable [@erdos1979].
 
 ::: check chk:fmm-list
 1. What bound on $\operatorname{ch}(K_{3,3})$ does @thm:fmm-list-knn give?

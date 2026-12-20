@@ -10,7 +10,7 @@ Let $1 \le k < n$. A tournament $T$ on $n$ players has property $S_k$ if for eve
 
 The cyclic tournament on three players, in which $0$ beats $1$, $1$ beats $2$ and $2$ beats $0$, has property $S_1$: every player loses a game. Property $S_k$ gives $S_j$ for each $j < k$, since we can add players to a set of $j$ players until it has $k$ of them.
 
-Call a set $D$ of players dominating when every player outside $D$ is beaten by some player of $D$. A set $K$ is not dominating exactly when some player outside $K$ beats every player of $K$. So a tournament has property $S_k$ exactly when it has no dominating set of $k$ or fewer players. For $k = 1$ this says that no single player beats everyone. Every tournament has a king, a player who reaches every other player in at most two steps (@thm:dig-landau-king), but with $S_k$ no small group of players beats everyone directly.
+Call a set $D$ of players dominating when every player outside $D$ is beaten by some player of $D$. So a tournament has property $S_k$ exactly when it has no dominating set of $k$ or fewer players.
 
 ## Small cases by computer
 
@@ -94,7 +94,7 @@ The search over the $2^{15}$ tournaments on 6 players finds none with $S_2$. On 
 Tournaments with property $S_2$. (a) The first tournament on 7 players that @alg:fmm-tournament-search finds; it is a relabeling of the tournament of @fig:fmm-opening. (b) The fraction of random tournaments on $n$ players with $S_2$, from 4000 samples for each $n = 7, \dots, 25$ (numpy seed 1), and the lower bound $1 - \binom{n}{2} (3/4)^{n-2}$ of the union bound, which is positive from $n = 21$ on.
 :::
 
-For $k = 3$ the search space is out of reach: on 15 players there are $2^{105}$ tournaments. We need an argument that does not look at them one by one.
+For $k = 3$ the search space is out of reach: on 15 players there are $2^{105}$ tournaments.
 
 ## The theorem of Erdős
 
@@ -132,20 +132,20 @@ $$
 Now $\ln k \le k/e$, $\ln 2 < 0.694$, $2 - \ln 2 > 1.306$, and $k 2^{-k} \le 1/2$. Hence $g(n_0) \le -0.570 k^2 + 0.694 k + 0.5 - \ln k!$. The quadratic part decreases for $k \ge 1$ and is $-0.392$ at $k = 2$, so $g(n_0) < 0$ for all $k \ge 2$. Then $g(n) < 0$ for all $n \ge n_0$, which gives @eq:fmm-tournament-bound.
 :::
 
-So $n = O(k^2 2^k)$ players suffice for property $S_k$. The proof gives no tournament, but it says more than existence: when the bound is small, most tournaments work. @fig:fmm-union shows the bound for $k = 2, 3, 4$.
+So $n = O(k^2 2^k)$ players suffice for property $S_k$. @fig:fmm-union shows the bound for $k = 2, 3, 4$.
 
 ::: figure fig:fmm-union {fig=d4-fmm-union width=0.95}
 The bound $\binom{n}{k} (1 - 2^{-k})^{n-k}$ of @eq:fmm-tournament-bound against $n$, on a logarithmic scale with base 10, for $k = 2, 3, 4$. The dashed line is the level 1. The bound first rises, since $\binom{n}{k}$ grows faster at the start, and then falls below 1 at $n = 21$, $91$ and $311$.
 :::
 
-For $k = 2$ the bound needs 21 players, while 7 suffice. The union bound counts a tournament with two failing pairs twice, and for small $n$ most tournaments have many failing pairs. The first values of the least $n$ with @eq:fmm-tournament-bound are 21, 91, 311, 931 and 2581 for $k = 2, \dots, 6$.
+For $k = 2$ the bound needs 21 players, while 7 suffice: the union bound counts a tournament with two failing pairs twice.
 
 ## Explicit tournaments
 
 For a prime $p$ with $p \equiv 3 \pmod 4$, the number $-1$ is not a square modulo $p$ (@exr:srg-minus-one). So for $i \ne j$ exactly one of $j - i$ and $i - j$ is a nonzero square. The quadratic residue tournament $Q_p$ on the residues modulo $p$ lets $i$ beat $j$ when $j - i$ is a nonzero square. The tournament of @fig:fmm-opening is $Q_7$. The test of @alg:fmm-property-sk shows that $Q_{11}$ fails $S_3$ and that $Q_{19}$ has it.
 
 ::: remark rem:fmm-paley
-Graham and Spencer proved that $Q_p$ has property $S_k$ for every prime $p \equiv 3 \pmod 4$ with $p > k^2 4^{k-1}$ [@grahamspencer1971]. Their proof bounds sums of the quadratic character over polynomials, by a theorem of Weil that this volume does not prove. This explicit bound $k^2 4^{k-1}$ is $2^{k-3}$ times the bound $2k^2 2^k$ of @thm:fmm-erdos-tournament. The two are equal at $k = 3$, and the random bound is smaller for every $k \ge 4$.
+Graham and Spencer proved that $Q_p$ has property $S_k$ for every prime $p \equiv 3 \pmod 4$ with $p > k^2 4^{k-1}$ [@grahamspencer1971]. Their proof uses Weil's bound on character sums, which this volume does not prove. This explicit bound $k^2 4^{k-1}$ is $2^{k-3}$ times the bound $2k^2 2^k$ of @thm:fmm-erdos-tournament. The two are equal at $k = 3$, and the random bound is smaller for every $k \ge 4$.
 :::
 
 ::: check chk:fmm-opening

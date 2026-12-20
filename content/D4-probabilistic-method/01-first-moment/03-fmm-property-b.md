@@ -16,13 +16,13 @@ A 2-uniform hypergraph is a simple graph. The lines of the plane through 7 point
 A hypergraph $H = (V, E)$ has **property B** if there is a coloring of $V$ in two colors, red and blue, such that no edge is monochromatic. Such a coloring is good for $H$.
 :::
 
-The name honors Felix Bernstein, who studied such colorings for families of infinite sets in 1908. A graph has property B exactly when it is a [[bipartite-graph|bipartite graph]]. Removing edges keeps property B, and adding edges can destroy it. So we ask how few edges a $k$-uniform hypergraph without property B can have.
+The name honors F. Bernstein (1908). A graph has property B exactly when it is a [[bipartite-graph|bipartite graph]]. Removing edges keeps property B, so we ask how few edges a $k$-uniform hypergraph without property B can have.
 
 ::: definition def:fmm-m-k (The number $m(k)$)
 For $k \ge 2$, let $m(k)$ be the least number of edges of a $k$-uniform hypergraph without property B.
 :::
 
-The triangle has no 2-coloring of its vertices in which every edge has both colors, and every graph with at most 2 edges is a forest, which is bipartite. So $m(2) = 3$. The complete $k$-uniform hypergraph on $2k - 1$ points has no property B: in any coloring, one color has at least $k$ points, and these contain an edge. So $m(k) \le \binom{2k-1}{k} < 4^k$. D3 used this family to build bipartite graphs that are not $k$-choosable (@thm:lcol-bipartite-not-choosable), and @sec:fmm-list does the same with a smaller family.
+The triangle has no 2-coloring of its vertices in which every edge has both colors, and every graph with at most 2 edges is a forest, which is bipartite. So $m(2) = 3$. The complete $k$-uniform hypergraph on $2k - 1$ points has no property B: in any coloring, one color has at least $k$ points, and these contain an edge. So $m(k) \le \binom{2k-1}{k} < 4^k$.
 
 ## A random coloring
 
@@ -61,8 +61,6 @@ func RandomColoring(rng *rand.Rand, h Hypergraph, tries int) (red uint64, used i
 The test of the package takes a 5-uniform family of 15 random edges on 20 points, so the bound says each draw is good with probability at least $1/16$. In $10\,000$ runs with the generator PCG(2, 0) the mean number of draws was about $2.27$. The bound $|E| \, 2^{1-k}$ counts a coloring with two bad edges twice, so the true probability of a good draw is much larger.
 
 ## A random hypergraph
-
-For an upper bound on $m(k)$ we choose the edges at random. Many independent edges defeat a fixed coloring with probability near 1, and the union bound over all colorings finishes the proof.
 
 ::: theorem thm:fmm-property-b-upper (Erdős)
 For every $k \ge 2$, $m(k) < k^2 2^k$. Moreover $m(k) \le (1 + o(1)) \frac{\sqrt e \ln 2}{2} k^2 2^k$ as $k \to \infty$.
@@ -139,7 +137,7 @@ func PropertyB(h Hypergraph) (red uint64, ok bool) {
 ```
 :::
 
-The Fano plane is a minimal example in a strong sense. Remove any line $L$, color the points of $L$ red and the other four points blue. Each other line meets $L$ in exactly one point, so it has one red point and two blue points. The value $m(4) = 23$ is also known, from a long computer search, and $m(k)$ is unknown for every $k \ge 5$. Radhakrishnan and Srinivasan improved the lower bound to $c \sqrt{k/\ln k} \, 2^k$ with a random coloring followed by a careful recoloring. The upper bound $C k^2 2^k$ is still the best known.
+The Fano plane is a minimal example in a strong sense. Remove any line $L$, color the points of $L$ red and the other four points blue. Each other line meets $L$ in exactly one point, so it has one red point and two blue points. A computer search gives $m(4) = 23$, and $m(k)$ is unknown for $k \ge 5$. Radhakrishnan and Srinivasan raised the lower bound to $c \sqrt{k/\ln k} \, 2^k$, and the upper bound $C k^2 2^k$ is still the best known.
 
 ::: check chk:fmm-property-b
 1. Does a hypergraph with an edge of one point have property B?
