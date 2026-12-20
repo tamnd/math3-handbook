@@ -1,7 +1,7 @@
 ---
 title: Các ứng viên và các phủ
 source: content/T4-elliptic-curves/05-two-descent/02-tdsc-candidates.md
-source_hash: "00000000"
+source_hash: "f1f2ea95"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Các phép thử địa phương
 source: content/T4-elliptic-curves/05-two-descent/03-tdsc-local.md
-source_hash: "00000000"
+source_hash: "99a70b86"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Vậy $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ có bốn phần tử khi $p
 :::
 
 ::: proof
-Nếu $\xi = \eta^2$ thì $k = 2v_p(\eta)$ chẵn, và $\epsilon$ là bình phương của đơn vị $\eta/p^{k/2}$. Rút gọn modulo $p$, hoặc modulo 8, cho thấy $\epsilon$ là một bình phương ở đó. Một bình phương lẻ đồng dư 1 modulo 8 theo @prop:qres-mod-2k.
+Nếu $\xi = \eta^2$ thì $k = 2v_p(\eta)$ chẵn, và $\epsilon$ là bình phương của đơn vị $\eta/p^{k/2}$. Rút gọn modulo $p$, hoặc modulo 8, cho thấy $\epsilon$ là một bình phương ở đó. Một bình phương lẻ đồng dư $1$ modulo 8 theo @prop:qres-mod-2k.
 
 Ngược lại, cho $k$ chẵn. Chỉ cần tìm một căn bậc hai của $\epsilon$. Với $p$ lẻ, cho $a$ là một số nguyên với $a^2 \equiv \epsilon \pmod p$. Áp dụng @thm:zn-hensel cho $X^2 - c_j$, trong đó $c_j$ là một số nguyên với $c_j \equiv \epsilon \pmod{p^j}$. Vì $p \nmid 2a$, điều này cho các số nguyên $a_j$ với $a_j^2 \equiv \epsilon \pmod{p^j}$. Theo tính duy nhất trong @thm:zn-hensel, các phép nâng tương thích với nhau, nên $a_{j+1} \equiv a_j \pmod{p^j}$. Các $a_j$ lập thành một dãy Cauchy với khoảng cách $p$-adic, và giới hạn $\eta$ của nó có $\eta^2 = \epsilon$.
 
