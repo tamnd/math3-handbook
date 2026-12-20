@@ -102,9 +102,9 @@ $$ \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert \le \sum_
 :::
 
 ::: solution exr:kmc-single-spacing
-Let $e_1, \dots, e_{n-1}$ be the edges of the minimum spanning tree $T$ in increasing order, as in the proof of @thm:kmc-single-mst. Let $\Gamma$ be the components of $F_{n-k} = \{e_1, \dots, e_{n-k}\}$, the $k$ clusters of single linkage. The proof shows that $e_{n-k+1}$ is the shortest edge between two components of $F_{n-k}$. So the spacing of $\Gamma$ is the length of $e_{n-k+1}$, the $(k - 1)$-th longest edge of $T$.
+Let $e_1, \dots, e_{n-1}$ be the edges of the minimum spanning tree $F_{n-1}$ in increasing order, as in the proof of @thm:kmc-single-mst. Let $\Gamma$ be the components of $F_{n-k} = \{e_1, \dots, e_{n-k}\}$, the $k$ clusters of single linkage. The proof shows that $e_{n-k+1}$ is the shortest edge between two components of $F_{n-k}$. So the spacing of $\Gamma$ is the length of $e_{n-k+1}$, the $(k - 1)$-th longest edge of $F_{n-1}$.
 
-Let $\Delta \ne \Gamma$ be another partition into $k$ nonempty clusters. If each cluster of $\Gamma$ lay inside one cluster of $\Delta$, then $\Gamma$ would refine $\Delta$, and with the same number of clusters $\Gamma = \Delta$. So some cluster of $\Gamma$ meets two clusters of $\Delta$. This cluster is a tree with edges from $F_{n-k}$, and one of its edges joins two clusters of $\Delta$. The edge is shorter than $e_{n-k+1}$, so the spacing of $\Delta$ is smaller than that of $\Gamma$. Kleinberg and Tardos use this argument [@kleinberg2006].
+Let $\Gamma' \ne \Gamma$ be another partition into $k$ nonempty clusters. If each cluster of $\Gamma$ lay inside one cluster of $\Gamma'$, then $\Gamma$ would refine $\Gamma'$, and with the same number of clusters $\Gamma = \Gamma'$. So some cluster of $\Gamma$ meets two clusters of $\Gamma'$. This cluster is a tree with edges from $F_{n-k}$, and one of its edges joins two clusters of $\Gamma'$. The edge is shorter than $e_{n-k+1}$, so the spacing of $\Gamma'$ is smaller than that of $\Gamma$. Kleinberg and Tardos use this argument [@kleinberg2006].
 :::
 
 ::: solution exr:kmc-lance-williams
