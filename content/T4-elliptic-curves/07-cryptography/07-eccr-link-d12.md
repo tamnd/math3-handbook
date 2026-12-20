@@ -4,13 +4,13 @@ title: "Link: running times in algorithms"
 
 D12 measures algorithms by their running time on a model machine. This section places the methods of this chapter on its scale; later chapters do not use it.
 
-## Polynomial, subexponential and exponential time {#sec:eccr-link-d12 link=D12}
+## Polynomial, subexponential and exponential time {#sec:eccr-link-running-time link=D12}
 
 D12 counts the steps of a program on the [[word-ram|word RAM]] (@def:amz-word-ram), whose words hold integers of $w$ bits. The [[worst-case-cost|worst-case cost]] $T(n)$ is the largest number of steps over the inputs of size $n$ (@def:amz-worst-case). A method runs in [[polynomial-time|polynomial time]] if $T(n) = O(n^k)$ for a constant $k$ (@def:npc-class-p).
 
 For arithmetic the size of the input is the number of bits, not the number itself. An integer $n$ has size $\ell = \log_2 n$. Trial division up to $\sqrt{n}$ takes about $2^{\ell/2}$ steps, which is exponential in $\ell$. Addition modulo $n$ takes $O(\ell)$ word steps when $w$ is fixed. Multiplication by the school method takes $O(\ell^2)$, and Karatsuba's method takes $\Theta(\ell^{\log_2 3})$ (@thm:dac-karatsuba, the [[karatsuba-algorithm|Karatsuba algorithm]]). An inversion by Euclid's algorithm takes $O(\ell^2)$. So one group operation on a curve over $\mathbb{F}_p$ costs $O(\ell^2)$, and double-and-add computes $nP$ in $O(\ell^3)$ steps: polynomial time.
 
-The function $L_x[\alpha, c]$ of @eq:eccr-L interpolates between the two ends. With $\alpha = 0$ it is $(\ln x)^c$, a polynomial in $\ell$. With $\alpha = 1$ it is $x^c = 2^{c\ell}$, exponential in $\ell$. A method with $0 < \alpha < 1$ is called subexponential. The table puts the methods of this chapter on this scale, as functions of the group order $n$ or of the factor $p$ they find.
+The function $L_x[\alpha, c]$ of @eq:eccr-subexp interpolates between the two ends. With $\alpha = 0$ it is $(\ln x)^c$, a polynomial in $\ell$. With $\alpha = 1$ it is $x^c = 2^{c\ell}$, exponential in $\ell$. A method with $0 < \alpha < 1$ is called subexponential. The table puts the methods of this chapter on this scale, as functions of the group order $n$ or of the factor $p$ they find.
 
 | Method | Problem | Running time |
 |---|---|---|

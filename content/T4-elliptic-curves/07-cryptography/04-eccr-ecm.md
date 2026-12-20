@@ -23,7 +23,7 @@ Let $p$ be a prime factor of $n$ with $p \nmid 4a^3 + 27b^2$. Then the curve mod
 Lenstra's **elliptic curve method** runs on one curve after another. On each curve it computes $Q = B!P$ step by step: $Q \leftarrow kQ$ for $k = 2, 3, \dots, B$.
 
 ::: algorithm alg:eccr-ecm (Lenstra's elliptic curve method)
-Input: an integer $n$ with $\gcd(n, 6) = 1$ that is not a prime power, a bound $B$, and a number of curves $C$.
+Input: an integer $n$ with $\gcd(n, 6) = 1$ that is not a prime power, a bound $B$, and a count $C$ of curves.
 
 1. Repeat $C$ times:
 2. Choose random residues $a$, $x_0$, $y_0$ modulo $n$, and put $b = y_0^2 - x_0^3 - ax_0$ and $P = (x_0, y_0)$.
@@ -61,7 +61,7 @@ Lenstra's method on $455839$ with $y^2 = x^3 + 5x - 5$ and $P = (1, 1)$. The box
 
 Why 599 and why at $k = 8$? A count of points gives $\#E(\mathbb{F}_{599}) = 640$, and $P$ has order $640 = 2^7 \cdot 5$ modulo 599. Since $7! = 2^4 \cdot 3^2 \cdot 5 \cdot 7$, the point $7!P$ has order $640/80 = 8$ modulo 599. Two doublings give a point of order 2, and indeed $157537 = 599 \cdot 263$, so $y \equiv 0 \pmod{599}$. The third doubling divides by $2y$.
 
-Modulo 761 the count gives $\#E(\mathbb{F}_{761}) = 777 = 3 \cdot 7 \cdot 37$, and $P$ has order 777. Since $37 \nmid 8!$, nothing happens modulo 761, and the gcd is 599 alone. Both counts obey @thm:ecff-hasse: $|600 - 640| = 40 < 2\sqrt{599}$ and $|762 - 777| = 15 < 2\sqrt{761}$.
+Modulo 761 the count gives $\#E(\mathbb{F}_{761}) = 777 = 3 \cdot 7 \cdot 37$, and $P$ has order 777. Since $37 \nmid 8!$, nothing happens modulo 761, and the gcd is 599, not $n$. Both counts obey @thm:ecff-hasse: $|600 - 640| = 40 < 2\sqrt{599}$ and $|762 - 777| = 15 < 2\sqrt{761}$.
 
 For this $n$, Pollard's method would also succeed, with $B = 19$, since $760 = 2^3 \cdot 5 \cdot 19$. The point of Lenstra's method is that a failure is not final: each new curve gives a new order.
 
@@ -74,26 +74,26 @@ The step of the method that finds the factor is the failed inversion. In Go, `el
 // returns a proper factor of n and the k where it appeared, or nil when
 // the bound is reached or the gcd is n itself.
 func ECMCurve(n *big.Int, a, x0, y0 int64, bound int) (*big.Int, int) {
-	m := ellcurve.ModBig(n)
-	x, y := m.Int(x0), m.Int(y0)
-	b := m.Sub(m.Mul(y, y), m.Add(m.Mul(m.Mul(x, x), x), m.Mul(m.Int(a), x)))
-	E := ellcurve.Short(m, m.Int(a), b)
-	Q := E.Point(x, y)
-	for k := 2; k <= bound; k++ {
-		var err error
-		Q, _, _, err = DoubleAdd(E, big.NewInt(int64(k)), Q)
-		var bad *ellcurve.NotInvertibleError
-		if errors.As(err, &bad) {
-			if bad.Factor.Cmp(n) == 0 {
-				return nil, k // every prime of n at once: try another curve
-			}
-			return bad.Factor, k
-		}
-		if Q.Inf {
-			return nil, k
-		}
-	}
-	return nil, bound
+    m := ellcurve.ModBig(n)
+    x, y := m.Int(x0), m.Int(y0)
+    b := m.Sub(m.Mul(y, y), m.Add(m.Mul(m.Mul(x, x), x), m.Mul(m.Int(a), x)))
+    E := ellcurve.Short(m, m.Int(a), b)
+    Q := E.Point(x, y)
+    for k := 2; k <= bound; k++ {
+        var err error
+        Q, _, _, err = DoubleAdd(E, big.NewInt(int64(k)), Q)
+        var bad *ellcurve.NotInvertibleError
+        if errors.As(err, &bad) {
+            if bad.Factor.Cmp(n) == 0 {
+                return nil, k // every prime of n at once: try another curve
+            }
+            return bad.Factor, k
+        }
+        if Q.Inf {
+            return nil, k
+        }
+    }
+    return nil, bound
 }
 ```
 
@@ -106,7 +106,7 @@ The orders $\#E(\mathbb{F}_{599})$ of the 1000 curves $y^2 = x^3 + ax + b$ with 
 :::
 
 To state the cost we use the function
-$$ L_x[\alpha, c] = \exp\left( (c + o(1)) (\ln x)^{\alpha} (\ln \ln x)^{1 - \alpha} \right) , $$ {#eq:eccr-L}
+$$ L_x[\alpha, c] = \exp\left( (c + o(1)) (\ln x)^{\alpha} (\ln \ln x)^{1 - \alpha} \right) , $$ {#eq:eccr-subexp}
 for $0 \leq \alpha \leq 1$ and $c > 0$. For $\alpha = 0$ it is a power of $\ln x$, and for $\alpha = 1$ a power of $x$; values in between are called subexponential. The [[smooth-number|smooth]] numbers near $p$ have a density that can be estimated. With $B = L_p[1/2, 1/\sqrt{2}]$, one expects $L_p[1/2, 1/\sqrt{2}]$ curves, each costing about $B$ operations. The total is $L_p[1/2, \sqrt{2}]$ operations modulo $n$. Lenstra proved this under a hypothesis on smooth numbers in short intervals, which is still open [@lenstra1987].
 
 The cost depends on $p$, the smallest prime factor, and on $n$ only through the cost of arithmetic modulo $n$. So the method is the first choice for factors that are small compared with $n$. Real implementations multiply by the prime powers up to $B$ in place of $2, 3, \dots, B$, and add a second stage that allows one larger prime in the order [@montgomery1987].

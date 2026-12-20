@@ -63,29 +63,29 @@ Here is the toy version in Go. Its group is a curve over the 61-bit prime $2^{61
 // random in [1, N - 1] and never used twice: r = x(kG) mod N and
 // s = (h + rd)/k mod N.
 func (g Group) Sign(d, h, k *big.Int) (Signature, error) {
-	r := new(big.Int).Mod(g.Mul(k, g.G).X, g.N)
-	s := new(big.Int).Mul(r, d)
-	s.Add(s, h).Mul(s, new(big.Int).ModInverse(k, g.N)).Mod(s, g.N)
-	if r.Sign() == 0 || s.Sign() == 0 {
-		return Signature{}, ErrBadNonce
-	}
-	return Signature{r, s}, nil
+    r := new(big.Int).Mod(g.Mul(k, g.G).X, g.N)
+    s := new(big.Int).Mul(r, d)
+    s.Add(s, h).Mul(s, new(big.Int).ModInverse(k, g.N)).Mod(s, g.N)
+    if r.Sign() == 0 || s.Sign() == 0 {
+        return Signature{}, ErrBadNonce
+    }
+    return Signature{r, s}, nil
 }
 
 // Verify checks a signature of h for the public key Q: with w = 1/s,
 // the point (hw)G + (rw)Q must have x-coordinate r modulo N.
 func (g Group) Verify(Q Point, h *big.Int, sig Signature) bool {
-	if sig.R.Sign() <= 0 || sig.R.Cmp(g.N) >= 0 || sig.S.Sign() <= 0 || sig.S.Cmp(g.N) >= 0 {
-		return false
-	}
-	w := new(big.Int).ModInverse(sig.S, g.N)
-	u1 := new(big.Int).Mul(h, w)
-	u2 := new(big.Int).Mul(sig.R, w)
-	X, err := g.E.Add(g.Mul(u1, g.G), g.Mul(u2, Q))
-	if err != nil || X.Inf {
-		return false
-	}
-	return new(big.Int).Mod(X.X, g.N).Cmp(sig.R) == 0
+    if sig.R.Sign() <= 0 || sig.R.Cmp(g.N) >= 0 || sig.S.Sign() <= 0 || sig.S.Cmp(g.N) >= 0 {
+        return false
+    }
+    w := new(big.Int).ModInverse(sig.S, g.N)
+    u1 := new(big.Int).Mul(h, w)
+    u2 := new(big.Int).Mul(sig.R, w)
+    X, err := g.E.Add(g.Mul(u1, g.G), g.Mul(u2, Q))
+    if err != nil || X.Inf {
+        return false
+    }
+    return new(big.Int).Mod(X.X, g.N).Cmp(sig.R) == 0
 }
 ```
 

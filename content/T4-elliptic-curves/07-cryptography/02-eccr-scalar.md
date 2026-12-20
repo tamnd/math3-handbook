@@ -37,24 +37,24 @@ For a random $n$ of 256 bits, about half the digits are 1. So $nP$ costs about 2
 // digits of n from the left. It also returns the number of doublings and
 // the number of additions it made.
 func DoubleAdd(E *Curve, n *big.Int, P Point) (Point, int, int, error) {
-	if n.Sign() == 0 {
-		return E.O(), 0, 0, nil
-	}
-	R, dbl, add := P, 0, 0 // the leading digit 1 gives R = P
-	for i := n.BitLen() - 2; i >= 0; i-- {
-		var err error
-		if R, err = Add(E, R, R); err != nil {
-			return R, dbl, add, err
-		}
-		dbl++
-		if n.Bit(i) == 1 {
-			if R, err = Add(E, R, P); err != nil {
-				return R, dbl, add, err
-			}
-			add++
-		}
-	}
-	return R, dbl, add, nil
+    if n.Sign() == 0 {
+        return E.O(), 0, 0, nil
+    }
+    R, dbl, add := P, 0, 0 // the leading digit 1 gives R = P
+    for i := n.BitLen() - 2; i >= 0; i-- {
+        var err error
+        if R, err = Add(E, R, R); err != nil {
+            return R, dbl, add, err
+        }
+        dbl++
+        if n.Bit(i) == 1 {
+            if R, err = Add(E, R, P); err != nil {
+                return R, dbl, add, err
+            }
+            add++
+        }
+    }
+    return R, dbl, add, nil
 }
 ```
 
@@ -99,27 +99,27 @@ The ladder for $11 = 1011_2$. The two registers hold consecutive multiples $(m, 
 // one addition and one doubling, whatever its value, and R1 - R0 = P
 // before and after each step.
 func Ladder(E *Curve, n *big.Int, P Point) (Point, error) {
-	R0, R1 := E.O(), P
-	for i := n.BitLen() - 1; i >= 0; i-- {
-		var err error
-		if n.Bit(i) == 0 {
-			if R1, err = Add(E, R0, R1); err == nil {
-				R0, err = Add(E, R0, R0)
-			}
-		} else {
-			if R0, err = Add(E, R0, R1); err == nil {
-				R1, err = Add(E, R1, R1)
-			}
-		}
-		if err != nil {
-			return R0, err
-		}
-	}
-	return R0, nil
+    R0, R1 := E.O(), P
+    for i := n.BitLen() - 1; i >= 0; i-- {
+        var err error
+        if n.Bit(i) == 0 {
+            if R1, err = Add(E, R0, R1); err == nil {
+                R0, err = Add(E, R0, R0)
+            }
+        } else {
+            if R0, err = Add(E, R0, R1); err == nil {
+                R1, err = Add(E, R1, R1)
+            }
+        }
+        if err != nil {
+            return R0, err
+        }
+    }
+    return R0, nil
 }
 ```
 
-The listing shows the order of the steps, not a protected implementation: the branch on the digit and the field arithmetic must also run in fixed time. The fixed difference $R_1 - R_0 = P$ has a second use. On a curve $By^2 = x^3 + Ax^2 + x$, the $x$-coordinate of $R_0 + R_1$ follows from the $x$-coordinates of $R_0$, $R_1$ and $P$. So the ladder can run on $x$-coordinates alone [@montgomery1987]. Curve25519 in @sec:eccr-ecdsa is built for this.
+The listing shows the order of the steps, not a protected implementation: the branch on the digit and the field arithmetic must also run in fixed time. The fixed difference $R_1 - R_0 = P$ has a second use. On a curve $By^2 = x^3 + Ax^2 + x$, the $x$-coordinate of $R_0 + R_1$ follows from the $x$-coordinates of $R_0$, $R_1$ and $P$. So the ladder can run on $x$-coordinates only [@montgomery1987]. Curve25519 in @sec:eccr-ecdsa is built for this.
 
 ::: check chk:eccr-scalar
 1. List the multiples of $P$ that double-and-add passes through for $n = 13$, and count the doublings and additions.
