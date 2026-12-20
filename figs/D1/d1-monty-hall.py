@@ -40,7 +40,9 @@ def monty(c):
         c.segment(ROOT, m, width=style.VECTOR)
         c.label(((ROOT[0] + m[0]) / 2, (ROOT[1] + m[1]) / 2), frac(F(1, 3)), pos="above", size="footnotesize")
         c.point(m, r=1.8)
-        c.text((m[0], m[1]), f"car {car}", pos="above", size="footnotesize", gap=3.5)
+        # a branch that comes steeply down to m would cross a centred name, so that name goes to the right
+        c.text((m[0], m[1]), f"car {car}", pos="above right" if m[1] < ROOT[1] - 0.5 else "above",
+               size="footnotesize", gap=3.5)
     for car, d, p in LEAVES:
         m = MID[car]
         e = (3.6, END_Y[(car, d)])

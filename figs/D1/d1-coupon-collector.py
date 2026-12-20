@@ -58,11 +58,11 @@ def coupon(a, b):
     a.label((50, 50 * float(harmonic(50))), r"n H_n", pos="above left", size="footnotesize")
     a.label((50, 50 * math.log(50)), r"n \ln n", pos="below right", size="footnotesize", color="muted")
     a.caption = "the mean number of boxes"
-    b.axes(-0.6, 10, 0, 10.5, xlabel="i", ylabel="", xticks=list(range(10)), yticks=[5, 10])
+    b.axes(-1.0, 10, 0, 10.5, xlabel="i", ylabel="", xticks=list(range(10)), yticks=[5, 10], origin=(-1.0, 0))
     for i, s in enumerate(STAGES):
         x = i - 0.35
         b.polygon([(x, 0), (x + 0.7, 0), (x + 0.7, float(s)), (x, float(s))], fill=tint("accent", 0.5),
                   color="accent", width=style.AXIS)
-    b.label((9, 10), r"10/1", pos="left", size="footnotesize")
+    b.label((8.65, 10), r"10/1", pos="left", size="footnotesize")
     b.label((0, 1), r"10/10", pos="above", size="footnotesize")
     b.caption = r"the stages for $n = 10$"

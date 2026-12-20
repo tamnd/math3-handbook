@@ -81,7 +81,7 @@ def dfs(c):
     for u, v in BACK:
         p, q = POS[u], POS[v]
         dx, dy = q[0] - p[0], q[1] - p[1]
-        bend = 0.25
+        bend = 0.25 if abs(DEPTH[u] - DEPTH[v]) < 3 else 0.45  # a long edge bends wider, clear of the numbers
         mid = ((p[0] + q[0]) / 2 + bend * dy, (p[1] + q[1]) / 2 - bend * dx)
         pts = [((1 - t) ** 2 * p[0] + 2 * t * (1 - t) * mid[0] + t * t * q[0],
                 (1 - t) ** 2 * p[1] + 2 * t * (1 - t) * mid[1] + t * t * q[1]) for t in [i / 30 for i in range(31)]]
