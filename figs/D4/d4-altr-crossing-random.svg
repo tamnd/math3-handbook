@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.49pt" height="150.77pt" viewBox="0 0 300.49 150.77">
 <!-- figure d4-altr-crossing-random from figs/D4/d4-altr-crossing-random.py, function crossing_random; fig:altr-crossing-random -->
-<metadata id="m3-figure">{"name": "d4-altr-crossing-random", "source": "figs/D4/d4-altr-crossing-random.py", "function": "crossing_random", "labels": ["fig:altr-crossing-random"], "sha256": "0adad52974f7cb214e35d8af9f7fae3ae2e98f8d5e4341037b95072acc9cb39a", "alt": "A plot against n from 9 to 80 of two ratios to Guy's count. The solid curve starts at 0.25 and falls toward a dotted level line at 1/8. The dashed curve starts at about 0.42 and falls toward 0."}</metadata>
+<metadata id="m3-figure">{"name": "d4-altr-crossing-random", "source": "figs/D4/d4-altr-crossing-random.py", "function": "crossing_random", "labels": ["fig:altr-crossing-random"], "sha256": "13b02fae060e1592570b10ec439dcf0cded8423a135995f6f4ff9c29523fcc0a", "alt": "A plot against n from 9 to 80 of two ratios to Hill's count. The solid curve starts at 0.25 and falls toward a dotted level line at 1/8. The dashed curve starts at about 0.42 and falls toward 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

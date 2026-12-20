@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.33pt" height="219.34pt" viewBox="0 0 300.33 219.34">
 <!-- figure d4-altr-incidences from figs/D4/d4-altr-incidences.py, function incidences; fig:altr-incidences -->
-<metadata id="m3-figure">{"name": "d4-altr-incidences", "source": "figs/D4/d4-altr-incidences.py", "function": "incidences", "labels": ["fig:altr-incidences"], "sha256": "f3e2cba7fe4ec44655c8fed47866b4fd74eafbd9079fd1e2a11d478b5a1a6705", "alt": "Three columns of 18 dots at x = 1, 2 and 3, and 27 grey segments, each through one dot of each column. Three of the segments are colored; they all pass through the dot at x = 2, y = 9."}</metadata>
+<metadata id="m3-figure">{"name": "d4-altr-incidences", "source": "figs/D4/d4-altr-incidences.py", "function": "incidences", "labels": ["fig:altr-incidences"], "sha256": "67b5f6ae234f25be57bc421e510ce264535b078049fa3c5e8e26f5db03ff85a2", "alt": "Three columns of 18 dots at x = 1, 2 and 3, and 27 gray segments, each through one dot of each column. Three of the segments are colored; they all pass through the dot at x = 2, y = 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
