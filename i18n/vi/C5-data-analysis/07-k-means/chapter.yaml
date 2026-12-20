@@ -1,0 +1,9 @@
+title: "Phân cụm k-means và phân cụm phân cấp"
+budget: 28
+concepts: [k-means-problem, within-cluster-sum-of-squares, voronoi-partition, lloyds-algorithm, k-means-plus-plus, hierarchical-clustering, linkage-criterion, dendrogram, silhouette-coefficient, adjusted-rand-index, gap-statistic]
+figures: [c5-kmc-opening, c5-kmc-voronoi, c5-kmc-lloyd, c5-kmc-local-min, c5-kmc-plusplus, c5-kmc-linkage, c5-kmc-mst, c5-kmc-dendrogram, c5-kmc-elbow, c5-kmc-rings]
+sources: [gorman2014, fisher1936, anderson1935, bezdek1999, steinhaus1956, lloyd1982, macqueen1967, ward1963, lance1967, gower1969, rousseeuw1987, hubert1985, tibshirani2001, arthur2007, kleinberg2002, aloise2009, dasgupta2008, kruskal1956, hastie2009, bishop2006, kleinberg2006]
+source: content/C5-data-analysis/07-k-means/chapter.yaml
+source_hash: "91eee878"
+translator: agent
+reviewed_by: ""

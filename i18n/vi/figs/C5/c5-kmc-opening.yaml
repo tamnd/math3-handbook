@@ -1,0 +1,5 @@
+# The labels of figs/C5/c5-kmc-opening.py in Vietnamese.
+"$\\text{bill length (mm)}$": "$\\text{chiều dài mỏ (mm)}$"
+"$\\text{bill depth (mm)}$": "$\\text{chiều sâu mỏ (mm)}$"
+"(a)~species hidden": "(a)~loài bị ẩn đi"
+"(b)~three k-means clusters": "(b)~ba cụm của k-means"

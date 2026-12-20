@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-kmc-elbow.py in Vietnamese.
+"(a)~within-cluster sum of squares": "(a)~tổng bình phương trong cụm"
+"(b)~mean silhouette": "(b)~silhouette trung bình"
+"(c)~gap statistic": "(c)~thống kê khoảng cách"

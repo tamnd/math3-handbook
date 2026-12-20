@@ -1,0 +1,12 @@
+key: chung1997
+type: book
+authors: [Fan R. K. Chung]
+title: Spectral Graph Theory
+publisher: American Mathematical Society
+series: CBMS Regional Conference Series in Mathematics
+volume: 92
+year: 1997
+isbn: 978-0-8218-0315-8
+doi: 10.1090/cbms/092
+open: false
+note: The spectrum of the normalized Laplacian of a graph, with Cheeger inequalities for the conductance, random walks and expanders.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.32pt" height="132.28pt" viewBox="0 0 377.32 132.28">
 <!-- figure s21-rvr-spread from figs/S21/s21-rvr-spread.py, function spread; fig:rvr-spread -->
-<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "cefdde5af05db73e59060547e0d9d5201d78c84d1d5b9dd5a7984bf4c43fa748", "alt": "Three bar charts side by side, each with the wins from 0 to 20 on the horizontal axis and a dashed line at the mean 2. Game A: one bar of height 1 at 2, standard deviation 0. Game B: two bars of height one half at 0 and 4, standard deviation 2. Game C: a bar of height 0.9 at 0 and a bar of height 0.1 at 20, standard deviation 6."}</metadata>
+<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "adbc7d18d2a0c433fed064f43ce274da7208c9aa021bac4e889536fd283f20c7", "alt": "Three bar charts side by side, each with the wins from 0 to 20 on the horizontal axis and a dashed line at the mean 2. Game A: one bar of height 1 at 2, standard deviation 0. Game B: two bars of height one half at 0 and 4, standard deviation 2. Game C: a bar of height 0.9 at 0 and a bar of height 0.1 at 20, standard deviation 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,6 +104,7 @@
 <use xlink:href="#glyph-0-2" x="102.295" y="106.792"/>
 <use xlink:href="#glyph-0-0" x="105.981" y="106.792"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 21.03 18.12 L 16.36 18.12 C 15.81 18.12 15.36 18.56 15.36 19.11 L 15.36 24.93 C 15.36 25.48 15.81 25.93 16.36 25.93 L 21.03 25.93 C 21.58 25.93 22.02 25.48 22.02 24.93 L 22.02 19.11 C 22.02 18.56 21.58 18.12 21.03 18.12 Z M 21.03 18.12 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="16.851" y="24.423"/>
 </g>
@@ -154,11 +155,13 @@
 <use xlink:href="#glyph-0-2" x="233.788" y="106.792"/>
 <use xlink:href="#glyph-0-0" x="237.474" y="106.792"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 148.16 52.73 L 138.06 52.73 C 137.51 52.73 137.07 53.17 137.07 53.72 L 137.07 59.64 C 137.07 60.19 137.51 60.63 138.06 60.63 L 148.16 60.63 C 148.71 60.63 149.16 60.19 149.16 59.64 L 149.16 53.72 C 149.16 53.17 148.71 52.73 148.16 52.73 Z M 148.16 52.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="138.553" y="59.058"/>
 <use xlink:href="#glyph-0-3" x="142.239" y="59.058"/>
 <use xlink:href="#glyph-0-4" x="143.983" y="59.058"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 167.05 52.73 L 156.95 52.73 C 156.4 52.73 155.96 53.17 155.96 53.72 L 155.96 59.64 C 155.96 60.19 156.4 60.63 156.95 60.63 L 167.05 60.63 C 167.6 60.63 168.05 60.19 168.05 59.64 L 168.05 53.72 C 168.05 53.17 167.6 52.73 167.05 52.73 Z M 167.05 52.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="157.443" y="59.058"/>
 <use xlink:href="#glyph-0-3" x="161.129" y="59.058"/>
@@ -214,11 +217,13 @@
 <use xlink:href="#glyph-0-2" x="363.76" y="106.792"/>
 <use xlink:href="#glyph-0-0" x="367.446" y="106.792"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 279.43 24.96 L 269.33 24.96 C 268.78 24.96 268.34 25.4 268.34 25.95 L 268.34 31.87 C 268.34 32.42 268.78 32.86 269.33 32.86 L 279.43 32.86 C 279.98 32.86 280.43 32.42 280.43 31.87 L 280.43 25.95 C 280.43 25.4 279.98 24.96 279.43 24.96 Z M 279.43 24.96 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="269.822" y="31.279"/>
 <use xlink:href="#glyph-0-3" x="273.508" y="31.279"/>
 <use xlink:href="#glyph-0-5" x="275.252" y="31.279"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 372.5 80.49 L 362.39 80.49 C 361.84 80.49 361.4 80.93 361.4 81.48 L 361.4 87.38 C 361.4 87.93 361.84 88.38 362.39 88.38 L 372.5 88.38 C 373.05 88.38 373.49 87.93 373.49 87.38 L 373.49 81.48 C 373.49 80.93 373.05 80.49 372.5 80.49 Z M 372.5 80.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="362.888" y="86.808"/>
 <use xlink:href="#glyph-0-3" x="366.574" y="86.808"/>

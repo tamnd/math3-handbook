@@ -49,7 +49,7 @@ def exists_elim(c):
     x0, y0 = (W - m["w"]) / 2, H - 0.5 - F.height(m)
     F.draw(c, m, x0, y0, SZ)
     o, k = m["kids"][1]
-    c.rounded_rect(x0 + o - 0.12, y0 + F.ROW - 0.24, x0 + o + k["w"] + 0.08, y0 + F.ROW + F.height(k) + 0.3, 0.2,
+    c.rounded_rect(x0 + o - 0.12, y0 + F.ROW - 0.18, x0 + o + k["w"] + 0.08, y0 + F.ROW + F.height(k) + 0.3, 0.2,
                    color="accent", width=0.6, dash="dashed")
     texts = [f"{i + 1}.\\ " + s for i, (s, _) in enumerate(LINES)]
     lw = max(F.T.width(t, SZ) for t in texts)

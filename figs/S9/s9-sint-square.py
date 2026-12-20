@@ -20,7 +20,7 @@ def square(c):
     c.label((s / 2, s / 2), "1", size="normalsize")
     c.label((s + r / 2, s / 2), "r", size="small")
     c.label((s / 2, s + r / 2), "r", size="small")
-    c.label((s + r / 2, s + r / 2), "r^2", size="small")
+    c.label((s + r / 2, s + r / 2 - 0.06), "r^2", size="small")  # a little low, so the exponent clears the top edge
     c.brace((s, -0.15), (0, -0.15), "1", size="small")
     c.brace((s + r, -0.15), (s, -0.15), "r", size="small")
     c.brace((s + r + 0.15, s), (s + r + 0.15, 0), "1", size="small")

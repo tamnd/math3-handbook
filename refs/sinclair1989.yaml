@@ -1,0 +1,12 @@
+key: sinclair1989
+type: article
+authors: [Alistair Sinclair, Mark Jerrum]
+title: Approximate counting, uniform generation and rapidly mixing Markov chains
+journal: Information and Computation
+volume: 82
+number: 1
+year: 1989
+pages: 93-133
+doi: 10.1016/0890-5401(89)90067-9
+open: false
+note: Defines the conductance of a reversible Markov chain and bounds its second eigenvalue by the conductance, so that a chain with large conductance mixes fast.

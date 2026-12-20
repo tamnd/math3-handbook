@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-kmc-linkage.py in Vietnamese.
+"(a)~single linkage, ARI = 1": "(a)~liên kết đơn, ARI = 1"
+"(b)~complete linkage, ARI = 0.206": "(b)~liên kết đầy đủ, ARI = 0.206"
+"(c)~Ward linkage, ARI = 0.298": "(c)~liên kết Ward, ARI = 0.298"

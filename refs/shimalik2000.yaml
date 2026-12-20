@@ -1,0 +1,12 @@
+key: shimalik2000
+type: article
+authors: [Jianbo Shi, Jitendra Malik]
+title: Normalized cuts and image segmentation
+journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+volume: 22
+number: 8
+year: 2000
+pages: 888-905
+doi: 10.1109/34.868688
+open: false
+note: Defines the normalized cut of a graph, relaxes its minimization to the generalized eigenproblem (D - W) y = lambda D y, and segments images by the eigenvectors.

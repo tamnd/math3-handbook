@@ -23,5 +23,5 @@ def facts(a, b):
     b.text((w / 2, h * 0.66), "distance", pos="center", size="small")
     b.text((w * 0.31, h * 0.2), "speed", pos="center", size="small")
     b.text((w * 0.69, h * 0.2), "time", pos="center", size="small")
-    b.label((w / 2, h * 0.2), r"\times", pos="center", color="accent")
+    b.label((w / 2, h * 0.2), r"\times", pos="center", color="accent", halo=True)
     b.caption = "a memory aid"

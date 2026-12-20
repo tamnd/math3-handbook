@@ -387,6 +387,9 @@ symbols:
     meaning: the volume of a region of R^n, its area for n = 2
     concept: parallelepiped
     volume: A1
+    local:
+      - scope: C5/09-spectral-clustering
+        meaning: the volume of a vertex set, the sum of the degrees of its vertices
   - latex: '\ker .'
     meaning: the kernel of a linear map, the vectors that it sends to 0
     concept: kernel
@@ -503,6 +506,8 @@ symbols:
         meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
       - scope: T4/10-complex-multiplication
         meaning: the multipliers c with c Lambda inside Lambda
+      - scope: C5/09-spectral-clustering
+        meaning: the Rayleigh quotient g^T L g / g^T D g of a graph Laplacian with the degree matrix
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -957,6 +962,8 @@ symbols:
     local:
       - scope: C5
         meaning: the matrix of squared distances between the rows of a data matrix
+      - scope: C5/09-spectral-clustering
+        meaning: the diagonal matrix of the degrees of a weighted graph
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1216,6 +1223,8 @@ symbols:
         meaning: the sum of the powers r_i^s of the ratios of a family of similarities
       - scope: C5/07-k-means
         meaning: the k-means cost of centres M, the sum of the squared distances of the points to their nearest centres
+      - scope: C5/09-spectral-clustering
+        meaning: the conductance of a vertex set S, w(S, complement of S) / min(vol S, vol of the complement), and of a graph, the least conductance of a set
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2505,6 +2514,8 @@ symbols:
     local:
       - meaning: the weight of a formula in the calculus G4ip, a count of its symbols with each conjunction counted twice
         scope: F7/04-cut-elimination
+      - scope: C5/09-spectral-clustering
+        meaning: the sum w(A, B) of the weights w_ij with i in A and j in B
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -3466,6 +3477,8 @@ symbols:
     local:
       - scope: F6/10-monoidal-closed
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
+      - scope: C5/09-spectral-clustering
+        meaning: the j-th smallest eigenvalue of a graph Laplacian, as lambda_j
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -3939,6 +3952,8 @@ symbols:
     local:
       - scope: G5/06-singular-homology
         meaning: the i-th face map d_i of a Delta complex, from X_n to X_{n-1}; also the i-th invariant factor of an integer matrix
+      - scope: C5/09-spectral-clustering
+        meaning: the degree of vertex i of a weighted graph, the sum of the weights at i
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -3987,6 +4002,8 @@ symbols:
     local:
       - scope: C4/07-acceleration
         meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
+      - scope: C5/09-spectral-clustering
+        meaning: the point t_i of vertex i in the spectral embedding
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -4395,6 +4412,8 @@ symbols:
         meaning: the left translation h \mapsto gh of a Lie group, as L_g
       - scope: F5/12-kolmogorov-complexity
         meaning: the bound L_T of Chaitin's theorem for a theory T
+      - scope: C5/09-spectral-clustering
+        meaning: the normalized Laplacian L_sym = D^(-1/2) L D^(-1/2) and the random walk Laplacian L_rw = D^(-1) L of a weighted graph
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -4647,6 +4666,8 @@ symbols:
     local:
       - meaning: the connecting map of the Mayer-Vietoris sequence
         scope: G4/10-de-rham
+      - scope: C5/09-spectral-clustering
+        meaning: the eigenvalue gap lambda_(k+1)(L_0) - lambda_k(L) in the Davis-Kahan bound
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -5986,6 +6007,8 @@ symbols:
         meaning: the nilpotent basis element E_12 of sl(2, R), and the nilpotent matrix of a Jordan block
       - scope: C5/01-data-as-matrices
         meaning: the one-hot encoding of a categorical variable
+      - scope: C5/09-spectral-clustering
+        meaning: the Laplacian of the weights between the groups, the perturbation of the block Laplacian
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6313,6 +6336,9 @@ symbols:
     meaning: the broken line through the points (m/2^n, f(m/2^n)), the Faber-Schauder interpolant of level n of f
     concept: faber-schauder-system
     volume: N7
+    local:
+      - meaning: the Lebesgue constant L_n, the norm of the n-th Fourier partial sum on C_{2 pi}
+        scope: N7/05-baire-at-work
   # T4 Elliptic Curves, Chapter 5
   - latex: 'S^{(2)}(.)'
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
@@ -6393,6 +6419,15 @@ symbols:
         scope: C5
       - scope: C5/08-mixture-models
         meaning: the derivative of the EM map at its limit
+  # N7 Functional Analysis, Chapter 5
+  - latex: 'B_X'
+    meaning: the open unit ball of a normed space X, the x with ||x|| < 1
+    concept: open-ball
+    volume: N7
+  - latex: 'C_{2\pi}'
+    meaning: the space of the continuous functions f on [-pi, pi] with f(-pi) = f(pi), with the max norm
+    concept: continuous-function
+    volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -6583,6 +6618,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: G5/04-covering-spaces
         meaning: the Hawaiian earring, the union of the circles of radius 1/n through the origin
+      - scope: C5/09-spectral-clustering
+        meaning: the matrix of the weights w_ij of a similarity graph
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -6853,6 +6890,15 @@ symbols:
     meaning: the map (y, z) -> k_* y + l_* z of the Mayer-Vietoris sequence in homology
     concept: mayer-vietoris-homology
     volume: G5
+  # C5 Data Analysis, Chapter 9
+  - latex: '\operatorname{RatioCut}(.)'
+    meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
+    concept: ratio-cut
+    volume: C5
+  - latex: '\operatorname{Ncut}(.)'
+    meaning: the normalized cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / vol A_j
+    concept: normalized-cut
+    volume: C5
   # C5 Data Analysis, Chapter 8
   - latex: '\pi_{.}'
     meaning: the weight pi_j of the j-th component of a finite mixture, positive with sum 1

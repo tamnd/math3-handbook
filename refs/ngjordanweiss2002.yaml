@@ -1,0 +1,11 @@
+key: ngjordanweiss2002
+type: inproceedings
+authors: [Andrew Y. Ng, Michael I. Jordan, Yair Weiss]
+title: "On spectral clustering: analysis and an algorithm"
+venue: Advances in Neural Information Processing Systems 14 (NIPS 2001)
+publisher: MIT Press
+pages: 849-856
+year: 2002
+url: https://papers.nips.cc/paper_files/paper/2001/hash/801272ee79cfde7fa5960571fee36b9b-Abstract.html
+open: true
+note: Clusters by k-means on the rows, scaled to unit length, of the k leading eigenvectors of D^(-1/2) W D^(-1/2), and argues by matrix perturbation theory that the rows lie near k orthogonal points when the clusters are well separated.

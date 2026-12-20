@@ -1,0 +1,12 @@
+key: alon1985
+type: article
+authors: [N. Alon, V. D. Milman]
+title: "lambda_1, isoperimetric inequalities for graphs, and superconcentrators"
+journal: Journal of Combinatorial Theory, Series B
+volume: 38
+number: 1
+year: 1985
+pages: 73-88
+doi: 10.1016/0095-8956(85)90092-9
+open: false
+note: Relates the second smallest eigenvalue of the Laplacian of a graph to the expansion of its vertex sets, a discrete form of Cheeger's inequality, and uses it to build superconcentrators.

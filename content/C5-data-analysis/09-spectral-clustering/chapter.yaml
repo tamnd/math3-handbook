@@ -1,0 +1,5 @@
+title: Graph Laplacians and spectral clustering
+budget: 28
+concepts: [similarity-graph, normalized-laplacian, random-walk-laplacian, ratio-cut, normalized-cut, conductance, spectral-clustering, spectral-embedding, sweep-cut]
+figures: [c5-spc-opening, c5-spc-fiedler, c5-spc-graphs, c5-spc-spectrum, c5-spc-cuts, c5-spc-rings, c5-spc-embedding, c5-spc-perturbation, c5-spc-cheeger, c5-spc-digits]
+sources: [zachary1977, donath1973, fiedler1973, cheeger1970, alon1985, sinclair1989, chung1997, shimalik2000, ngjordanweiss2002, vonluxburg2007, alpaydin1998]

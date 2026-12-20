@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.87pt" height="171.14pt" viewBox="0 0 274.87 171.14">
 <!-- figure s21-bay-doors from figs/S21/s21-bay-doors.py, function doors; fig:bay-doors -->
-<metadata id="m3-figure">{"name": "s21-bay-doors", "source": "figs/S21/s21-bay-doors.py", "function": "doors", "labels": ["fig:bay-doors"], "sha256": "01e1f3ef768414344092cf19b62ce06888b2b34efbfba75b9b50ef42177f38a4", "alt": "A tree that grows to the right. From the start, three branches, each marked one third, go to car behind door 1, door 2 and door 3. From car behind door 1, two branches marked one half go to host opens 2 and host opens 3, with the path probabilities one sixth and one sixth. From car behind door 2, a branch marked 1 goes to host opens 3, with one third. From car behind door 3, a branch marked 1 goes to host opens 2, with one third. The two leaves where the host opens door 3 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bay-doors", "source": "figs/S21/s21-bay-doors.py", "function": "doors", "labels": ["fig:bay-doors"], "sha256": "a3d4bd6071497a2b999ec7bb161095d6a28d45cdbd113053c593f4213d1a033c", "alt": "A tree that grows to the right. From the start, three branches, each marked one third, go to car behind door 1, door 2 and door 3. From car behind door 1, two branches marked one half go to host opens 2 and host opens 3, with the path probabilities one sixth and one sixth. From car behind door 2, a branch marked 1 goes to host opens 3, with one third. From car behind door 3, a branch marked 1 goes to host opens 2, with one third. The two leaves where the host opens door 3 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,12 +86,12 @@
 <path fill="#892c96" d="M 234.04 100.33 C 234.04 99.4 233.29 98.65 232.36 98.65 C 231.43 98.65 230.67 99.4 230.67 100.33 C 230.67 101.27 231.43 102.02 232.36 102.02 C 233.29 102.02 234.04 101.27 234.04 100.33 Z M 234.04 100.33 "/>
 <path fill="#1f2328" d="M 234.04 161.17 C 234.04 160.24 233.29 159.49 232.36 159.49 C 231.43 159.49 230.67 160.24 230.67 161.17 C 230.67 162.1 231.43 162.86 232.36 162.86 C 233.29 162.86 234.04 162.1 234.04 161.17 Z M 234.04 161.17 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="109.527" y="34.477"/>
-<use xlink:href="#glyph-0-1" x="113.345" y="34.477"/>
-<use xlink:href="#glyph-0-2" x="117.422" y="34.477"/>
+<use xlink:href="#glyph-0-0" x="96.732" y="35.436"/>
+<use xlink:href="#glyph-0-1" x="100.55" y="35.436"/>
+<use xlink:href="#glyph-0-2" x="104.627" y="35.436"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="122.971" y="34.477"/>
+<use xlink:href="#glyph-1-0" x="110.177" y="35.436"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="54.129" y="59.047"/>
@@ -116,12 +116,12 @@
 <use xlink:href="#glyph-2-1" x="59.938" y="96.417"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="109.527" y="156.126"/>
-<use xlink:href="#glyph-0-1" x="113.345" y="156.126"/>
-<use xlink:href="#glyph-0-2" x="117.422" y="156.126"/>
+<use xlink:href="#glyph-0-0" x="122.321" y="157.085"/>
+<use xlink:href="#glyph-0-1" x="126.14" y="157.085"/>
+<use xlink:href="#glyph-0-2" x="130.217" y="157.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="122.971" y="156.126"/>
+<use xlink:href="#glyph-1-2" x="135.766" y="157.085"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="54.129" y="137.592"/>

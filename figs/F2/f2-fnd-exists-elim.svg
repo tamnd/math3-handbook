@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure f2-fnd-exists-elim from figs/F2/f2-fnd-exists-elim.py, function exists_elim; fig:fnd-exists-elim -->
-<metadata id="m3-figure">{"name": "f2-fnd-exists-elim", "source": "figs/F2/f2-fnd-exists-elim.py", "function": "exists_elim", "labels": ["fig:fnd-exists-elim"], "sha256": "abd7967605822ddcc2dd3aed356c6afbba651e9d5999c58e53f1b612c8934dc6", "alt": "Top: a derivation tree. The first premise is there exists x such that P of x and Q of x. The second premise is derived inside a dashed box: from the discharged assumption P of x and Q of x, labelled 1, two branches give P of x and Q of x, then there exists x P of x and there exists x Q of x, and conjunction introduction joins them. Existential elimination with label 1 gives the conclusion. Below: the same proof in six lines; lines 2 to 5, from 'let x be such that' to the conjunction, are in a dashed box."}</metadata>
+<metadata id="m3-figure">{"name": "f2-fnd-exists-elim", "source": "figs/F2/f2-fnd-exists-elim.py", "function": "exists_elim", "labels": ["fig:fnd-exists-elim"], "sha256": "00f579eff8b279703d0b5e5afbb13ace9bd6a3b7bc95cc1be1384db74ec49886", "alt": "Top: a derivation tree. The first premise is there exists x such that P of x and Q of x. The second premise is derived inside a dashed box: from the discharged assumption P of x and Q of x, labelled 1, two branches give P of x and Q of x, then there exists x P of x and there exists x Q of x, and conjunction introduction joins them. Existential elimination with label 1 gives the conclusion. Below: the same proof in six lines; lines 2 to 5, from 'let x be such that' to the conjunction, are in a dashed box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 142 2.06 L 315 2.06 L 315 85 L 142 85 Z M 142 2.06 "/>
+<path clip-rule="nonzero" d="M 142 2.06 L 315 2.06 L 315 83 L 142 83 Z M 142 2.06 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 75.63 -75.69 L 260.54 -75.69 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
@@ -142,7 +142,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 248.94 -40.54 L 282.39 -40.54 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 238.08 -22.96 L 293.28 -22.96 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.598" stroke="#962c8d" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 302.57 -73.7 L 304.05 -73.5 L 305.41 -72.94 L 306.57 -72.03 L 307.48 -70.87 L 308.04 -69.51 L 308.24 -68.03 L 308.24 -11.34 L 308.04 -9.86 L 307.48 -8.5 L 306.57 -7.31 L 305.41 -6.43 L 304.05 -5.87 L 302.57 -5.67 L 158.26 -5.67 L 156.79 -5.87 L 155.43 -6.43 L 154.26 -7.31 L 153.36 -8.5 L 152.79 -9.86 L 152.59 -11.34 L 152.59 -68.03 L 152.79 -69.51 L 153.36 -70.87 L 154.26 -72.03 L 155.43 -72.94 L 156.79 -73.5 L 158.26 -73.7 Z M 302.57 -73.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
+<path fill="none" stroke-width="0.598" stroke="#962c8d" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 302.57 -72 L 304.05 -71.8 L 305.41 -71.24 L 306.57 -70.33 L 307.48 -69.16 L 308.04 -67.81 L 308.24 -66.33 L 308.24 -11.34 L 308.04 -9.86 L 307.48 -8.5 L 306.57 -7.31 L 305.41 -6.43 L 304.05 -5.87 L 302.57 -5.67 L 158.26 -5.67 L 156.79 -5.87 L 155.43 -6.43 L 154.26 -7.31 L 153.36 -8.5 L 152.79 -9.86 L 152.59 -11.34 L 152.59 -66.33 L 152.79 -67.81 L 153.36 -69.16 L 154.26 -70.33 L 155.43 -71.24 L 156.79 -71.8 L 158.26 -72 Z M 302.57 -72 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
 </g>
 <path fill="none" stroke-width="0.598" stroke="#962c8d" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 256.65 -171.78 L 258.1 -171.58 L 259.49 -171.02 L 260.65 -170.11 L 261.56 -168.95 L 262.12 -167.59 L 262.32 -166.11 L 262.32 -119.06 L 262.12 -117.58 L 261.56 -116.22 L 260.65 -115.03 L 259.49 -114.15 L 258.1 -113.59 L 256.65 -113.39 L 124.95 -113.39 L 123.51 -113.59 L 122.12 -114.15 L 120.95 -115.03 L 120.05 -116.22 L 119.48 -117.58 L 119.28 -119.06 L 119.28 -166.11 L 119.48 -167.59 L 120.05 -168.95 L 120.95 -170.11 L 122.12 -171.02 L 123.51 -171.58 L 124.95 -171.78 Z M 256.65 -171.78 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.625)"/>
 <g fill="#1f2328">

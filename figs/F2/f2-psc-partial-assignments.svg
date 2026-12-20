@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="136.87pt" viewBox="0 0 302.5 136.87">
 <!-- figure f2-psc-partial-assignments from figs/F2/f2-psc-partial-assignments.py, function partial; fig:psc-partial-assignments -->
-<metadata id="m3-figure">{"name": "f2-psc-partial-assignments", "source": "figs/F2/f2-psc-partial-assignments.py", "function": "partial", "labels": ["fig:psc-partial-assignments"], "sha256": "e902493832e9756fa3528a88c63de5478203156e096973790c4064f190ead8be", "alt": "A tree with levels for p, q and r. The root has children 0 and 1. The node 1 is light and crossed, with the formula not p beside it, and nothing is drawn below it. Under 0 are 00, crossed with p or q, and 01. Under 01 are 010, crossed with q implies r, and 011, which is in colour with the path from the root: it satisfies all three formulas."}</metadata>
+<metadata id="m3-figure">{"name": "f2-psc-partial-assignments", "source": "figs/F2/f2-psc-partial-assignments.py", "function": "partial", "labels": ["fig:psc-partial-assignments"], "sha256": "3b4c14f9b064d50af8c7d8b4e85602c1abc26f0166d358df44262fe6976a0ad1", "alt": "A tree with levels for p, q and r. The root has children 0 and 1. The node 1 is light and crossed, with the formula not p beside it, and nothing is drawn below it. Under 0 are 00, crossed with p or q, and 01. Under 01 are 010, crossed with q implies r, and 011, which is in colour with the path from the root: it satisfies all three formulas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,22 +78,22 @@
 <use xlink:href="#glyph-0-2" x="8.491" y="104.985"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="118.382" y="31.574"/>
+<use xlink:href="#glyph-1-0" x="119.174" y="25.008"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="177.811" y="31.595"/>
+<use xlink:href="#glyph-1-1" x="177.019" y="25.029"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="73.101" y="68.364"/>
+<use xlink:href="#glyph-1-0" x="73.243" y="62.251"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="121.211" y="68.385"/>
+<use xlink:href="#glyph-1-1" x="121.07" y="62.272"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="115.551" y="105.154"/>
+<use xlink:href="#glyph-1-0" x="115.297" y="99.352"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="162.247" y="105.174"/>
+<use xlink:href="#glyph-1-1" x="161.935" y="98.92"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-2-0" x="96.925" y="50.267"/>

@@ -24,4 +24,4 @@ def meet(c):
     c.text(P(12, 9), "Leo", pos="above right", size="footnotesize")
     c.point(P(t, d), color="accent", r=2.6)
     c.path([P(t, 0), P(t, d)], color="muted", width=0.5, dash="dashed")
-    c.label(P(t, d), r"(36,\,3)", pos="above right", size="footnotesize")
+    c.label(P(t, d), r"(36,\,3)", pos=60, gap=6, size="footnotesize")

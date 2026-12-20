@@ -26,7 +26,7 @@ def tree(c):
     for a in ("ill", "healthy"):
         c.segment(root, mid[a])
         n = f"{first[a]:,}".replace(",", r"\,")
-        c.point(mid[a], rf"{n}\ \text{{{a}}}", pos="above" if a == "ill" else "below")
+        c.point(mid[a], rf"{n}\ \text{{{a}}}", pos="above left" if a == "ill" else "below left")  # off the leaf branches
         c.label(((root[0] + mid[a][0]) / 2, (root[1] + mid[a][1]) / 2), rate[a],
                 pos="above left" if a == "ill" else "below left", size="footnotesize")
         for b in "+-":

@@ -3281,6 +3281,71 @@
     vi: chỉ số Rand hiệu chỉnh
   home: C5/07-k-means/06-kmc-validity
   prerequisites: [partition, expected-value]
+- id: similarity-graph
+  term:
+    en: similarity graph
+    vi: đồ thị tương tự
+  forms:
+    en: [similarity graphs]
+  home: C5/09-spectral-clustering/02-spc-graphs
+  prerequisites: [simple-graph, vertex-degree, dissimilarity-matrix, euclidean-distance]
+- id: normalized-laplacian
+  term:
+    en: normalized Laplacian
+    vi: ma trận Laplace chuẩn hóa
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [graph-laplacian, similarity-graph, rayleigh-quotient]
+- id: random-walk-laplacian
+  term:
+    en: random walk Laplacian
+    vi: ma trận Laplace bước ngẫu nhiên
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [normalized-laplacian, markov-chain, simple-random-walk]
+- id: ratio-cut
+  term:
+    en: ratio cut
+    vi: lát cắt tỉ lệ
+  forms:
+    en: [RatioCut]
+    vi: [RatioCut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [graph-cut, partition, similarity-graph]
+- id: normalized-cut
+  term:
+    en: normalized cut
+    vi: lát cắt chuẩn hóa
+  forms:
+    en: [Ncut]
+    vi: [Ncut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [ratio-cut, vertex-degree]
+- id: spectral-embedding
+  term:
+    en: spectral embedding
+    vi: nhúng phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [normalized-laplacian, eigenvector, orthonormal-basis]
+- id: spectral-clustering
+  term:
+    en: spectral clustering
+    vi: phân cụm phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [spectral-embedding, k-means-problem, similarity-graph, normalized-cut]
+- id: conductance
+  term:
+    en: conductance of a vertex set
+    vi: độ dẫn của tập đỉnh
+  forms:
+    en: [conductance]
+    vi: [độ dẫn]
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [graph-cut, vertex-degree, normalized-cut]
+- id: sweep-cut
+  term:
+    en: sweep cut
+    vi: lát cắt quét
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [conductance, eigenvector, normalized-laplacian]
 - id: mixture-model
   term:
     en: mixture model
