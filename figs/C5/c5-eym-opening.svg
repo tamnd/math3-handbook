@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.39pt" height="224.28pt" viewBox="0 0 242.39 224.28">
 <!-- figure c5-eym-opening from figs/C5/c5-eym-opening.py, function opening; fig:eym-opening -->
-<metadata id="m3-figure">{"name": "c5-eym-opening", "source": "figs/C5/c5-eym-opening.py", "function": "opening", "labels": ["fig:eym-opening"], "sha256": "cfc896f44dbaf70e59eacf98f09fd61a71cb99486da5ea356779204c8139eec9", "alt": "A scatter plot of 1797 small squares and triangles in five colours, the first score across from -30 to 30 and the second score up from -30 to 28. Each digit forms a cloud marked by its numeral. The zeros sit at the bottom, the sixes at the lower right, the fours at the right, the ones and sevens at the top, the twos and threes at the left and the nines at the lower left. The fives and eights lie in the middle and overlap other digits."}</metadata>
+<metadata id="m3-figure">{"name": "c5-eym-opening", "source": "figs/C5/c5-eym-opening.py", "function": "opening", "labels": ["fig:eym-opening"], "sha256": "11a8919e4ea5291c6e5e254e46b43ccbb834e561d57af8b586d51dfd4ed97403", "alt": "A scatter plot of 1797 small squares and triangles in five colours, the first score across from -30 to 30 and the second score up from -30 to 28. Each digit forms a cloud marked by its numeral in large black type. The zeros sit at the bottom, the sixes at the lower right and the fours at the right. The ones and sevens sit at the top, the twos and threes at the left and the nines at the lower left. The fives and eights lie in the middle and overlap other digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
