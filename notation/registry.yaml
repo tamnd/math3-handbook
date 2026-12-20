@@ -558,6 +558,8 @@ symbols:
         meaning: the curvature of a curve at the parameter s
       - scope: C1/09-eigenvalue-computation
         meaning: the condition number of a simple eigenvalue lambda, the ratio of the lengths of its eigenvectors to the size of their product
+      - scope: F5/09-incompleteness-theorems
+        meaning: the Sigma_1 formula that defines the halting set K
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -1173,6 +1175,8 @@ symbols:
     local:
       - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
         scope: F1/10-cardinality
+      - meaning: the formula that says some v has v + x = y, as x \preceq y
+        scope: F5/09-incompleteness-theorems
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -5287,6 +5291,23 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
+  # F5 Computability, Chapter 9
+  - latex: '\Sigma_1'
+    meaning: the formulas with a block of existential quantifiers in front of a bounded formula
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\Pi_1'
+    meaning: the formulas with a block of universal quantifiers in front of a bounded formula
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\mathrm{Graph}_{.}'
+    meaning: the Sigma_1 formula of the graph of a register program P, as Graph_P
+    concept: sigma-one-formula
+    volume: F5
+  - latex: '\Box .'
+    meaning: the provability formula Prov_T at the numeral of the code of a sentence, as Box phi
+    concept: provability-predicate
+    volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
     meaning: the epigraph of a function f, the set of the points (x, s) with f(x) <= s

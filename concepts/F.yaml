@@ -4796,3 +4796,53 @@
     vi: [các tập không tách được bằng tập quyết định được]
   home: F5/08-computably-enumerable/07-cenum-inseparable
   prerequisites: [computably-enumerable-set, decidable-set]
+- id: sigma-one-formula
+  term:
+    en: $\Sigma_1$ formula
+    vi: công thức Σ₁
+  forms:
+    en: [$\Sigma_1$ formulas, Σ₁ formula, Σ₁ formulas]
+    vi: [các công thức Σ₁]
+  home: F5/09-incompleteness-theorems/01-ginc-sigma-one
+  prerequisites: [delta-zero-formula, standard-model-of-arithmetic]
+- id: sigma-one-completeness
+  term:
+    en: $\Sigma_1$-completeness
+    vi: tính Σ₁-đầy đủ
+  forms:
+    en: [Σ₁-completeness]
+  home: F5/09-incompleteness-theorems/01-ginc-sigma-one
+  prerequisites: [sigma-one-formula, robinson-arithmetic]
+- id: undecidable-theory
+  term:
+    en: undecidable theory
+    vi: lý thuyết không quyết định được
+  forms:
+    en: [undecidable theories, undecidable]
+    vi: [không quyết định được]
+  home: F5/09-incompleteness-theorems/05-ginc-undecidable
+  prerequisites: [decidable-set, consistent-theory]
+- id: essentially-undecidable
+  term:
+    en: essentially undecidable
+    vi: không quyết định được một cách cốt yếu
+  forms:
+    en: [essentially undecidable theory, essential undecidability]
+  home: F5/09-incompleteness-theorems/05-ginc-undecidable
+  prerequisites: [undecidable-theory, robinson-arithmetic]
+- id: lob-theorem
+  term:
+    en: Löb's theorem
+    vi: định lý Löb
+  forms:
+    en: [theorem of Löb]
+  home: F5/09-incompleteness-theorems/06-ginc-second
+  prerequisites: [provability-predicate, diagonal-lemma, incompleteness-theorem]
+- id: tennenbaum-theorem
+  term:
+    en: Tennenbaum's theorem
+    vi: định lý Tennenbaum
+  forms:
+    en: [theorem of Tennenbaum]
+  home: F5/09-incompleteness-theorems/07-ginc-tennenbaum
+  prerequisites: [nonstandard-model, overspill, recursively-inseparable]
