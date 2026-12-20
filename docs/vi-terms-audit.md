@@ -1739,3 +1739,40 @@ N7 Chapter 4 (the Hahn-Banach theorem) chose these words. The registry gives phi
 | strong duality theorem; feasible point | định lý đối ngẫu mạnh; điểm chấp nhận được |
 | convex conjugate; subdifferential; optimal control | liên hợp lồi; dưới vi phân; điều khiển tối ưu |
 | well defined | xác định tốt |
+
+### 5.10 Probabilistic method (D4)
+
+The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| player (tournament); score sequence; kings | đấu thủ; dãy điểm; các vua |
+| fair coin; fair bits; heads | đồng xu cân đối; bit cân đối; mặt ngửa |
+| explicit construction; deterministic algorithm | cách dựng tường minh; thuật toán tất định |
+| increasing property; increasing family; increasing event | tính chất tăng; họ tăng; biến cố tăng |
+| expectation threshold; critical probability | ngưỡng kỳ vọng; xác suất tới hạn |
+| logarithmic factor | thừa số lôgarit |
+| deletion method; first moment principle | phương pháp xóa; nguyên lý moment bậc nhất |
+| coupling; pairwise independence | phép ghép cặp; tính độc lập từng đôi |
+| lemmas of Borel and Cantelli; Azuma and Hoeffding | các bổ đề Borel-Cantelli; bất đẳng thức Azuma-Hoeffding |
+| property B; sum-free set; dominating set | tính chất B; tập không chứa tổng; tập trội |
+| crossing lemma; giant component; connectivity | bổ đề giao cắt; thành phần khổng lồ; tính liên thông |
+| four functions theorem; product measure | định lý bốn hàm; độ đo tích |
+| hereditary discrepancy; choice number; independence number; clique number | độ chênh lệch di truyền; số chọn; số độc lập; số clique |
+| longest increasing subsequence; distinct subset sums | dãy con tăng dài nhất; các tổng tập con đôi một khác nhau |
+| seed; small sample spaces | hạt giống; không gian mẫu nhỏ |
+| sunflowers; spanning trees of bounded degree | các hoa hướng dương; cây khung có bậc bị chặn |
+| whp (with high probability) | whp (giữ nguyên chữ viết tắt) |
+| regularity lemma; removal lemma; cap set problem | bổ đề chính quy; bổ đề xóa bỏ; bài toán tập mũ |
+| flag algebras; graph limits; hypergraph container theorem | các đại số cờ; giới hạn đồ thị; định lý container cho siêu đồ thị |
+| Fourier expansion; influence; junta theorem | khai triển Fourier; ảnh hưởng; định lý junta |
+| hypercontractivity; invariance principle; majority is stablest | tính siêu co; nguyên lý bất biến; hàm đa số là ổn định nhất |
+| gap amplification; balls into bins; hashing | phép khuếch đại khoảng cách; bỏ bi vào hộp; băm |
+| polynomial identity testing; streaming | kiểm tra đồng nhất thức đa thức; xử lý luồng dữ liệu |
+| rotations of Pósa; spanning structures; cavity method; stochastic block model | các phép quay của Pósa; các cấu trúc khung; phương pháp hốc; mô hình khối ngẫu nhiên |
+| sub-Gaussian; convex distance inequality; matrix concentration | dưới Gauss; bất đẳng thức khoảng cách lồi; sự tập trung của ma trận |
+| chaining; majorizing measure theorem | phương pháp xâu chuỗi; định lý độ đo trội |
+| distributive lattice; partial coloring lemma; list edge coloring | dàn phân phối; bổ đề tô màu một phần; tô màu cạnh theo danh sách |
+| Boolean Functions (D9); Information Theory (P5) | Hàm Boole; Lý thuyết thông tin |
+| lower tail; uniform variable; girth | đuôi dưới; biến đều; chu vi vòng |
+| complete 3-partite graph; Landau's condition; Landau's king theorem | đồ thị 3-phần đầy đủ; điều kiện Landau; định lý Landau về vua |
