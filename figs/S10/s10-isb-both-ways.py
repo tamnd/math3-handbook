@@ -14,7 +14,7 @@ A, B = 5, -3
 def both_ways(c):
     X = signed_line(c, -5, 7, unit=U)
     up = move(c, X, B, Fraction(A - B), rise=0.55)
-    down = move(c, X, A, Fraction(B - A), rise=0.55, below=True)
+    down = move(c, X, A, Fraction(B - A), y=-0.27, rise=0.55, below=True)  # under the numbers
     assert up == A and down == B and (A - B) == -(B - A) == 8
     dot(c, X, A)
     dot(c, X, B)

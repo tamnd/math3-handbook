@@ -8,9 +8,19 @@ A = (3, 2)
 IMAGES = [((A[0], -A[1]), "below right"), ((-A[0], A[1]), "above left"), ((-A[0], -A[1]), "below left")]
 
 
+def halo_labels(c, n0):
+    """Give a halo to the labels drawn since item n0 (the numbers of the plane), so that the lines of the
+    figure that cross them stop short of the text."""
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True
+
+
 @figure("s10-quad-mirror", size=(FULL * 0.62, 3.0), alt="A coordinate plane from -4 to 4 across and -3 to 3 up. The point A at (3, 2) and its images (3, -2), (-3, 2) and (-3, -2). Dashed lines join A to (3, -2) across the x-axis, A to (-3, 2) across the y-axis, and A to (-3, -2) through the origin. The four points are the corners of a rectangle with its centre at the origin.")
 def mirror(c):
+    n0 = len(c.items)
     P = plane(c, -4, 4, -3, 3, unit=0.5)
+    halo_labels(c, n0)
     for (a, b), _ in IMAGES:
         c.path([P(A), P((a, b))], color="muted", width=0.6, dash="dashed")
     c.point(P(A), color="accent", r=2.8)
