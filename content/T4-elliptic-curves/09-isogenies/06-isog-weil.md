@@ -79,7 +79,7 @@ func MillerF[E any](c *ellcurve.Curve[E], n int, P, Q ellcurve.Point[E]) (E, err
 
 ```
 
-Take $y^2 = x^3 + 2$ over $\mathbb{F}_7$. It has 9 points, and each has order dividing 3, so $E(\mathbb{F}_7) = E[3]$. Let $P = (0, 3)$ and $Q = (3, 1)$, so $P + Q = (6, 1)$. Since $2P = -P$, we have $\ell_{2P,P} = v_{2P}$, so $f_{3,P} = \ell_{P,P}$ is the tangent at $P$. The slope there is $3x_P^2/(2y_P) = 0$, so $f_{3,P} = y - 3$. The tangent at $Q$ has slope $27/2 = 3$, so $f_{3,Q} = y - 3x + 1$. Then
+Take $y^2 = x^3 + 2$ over $\mathbb{F}_7$. It has the 9 points $O$, $(0, 3)$, $(0, 4)$, $(3, 1)$, $(3, 6)$, $(5, 1)$, $(5, 6)$, $(6, 1)$ and $(6, 6)$, and each has order dividing 3, so $E(\mathbb{F}_7) = E[3]$. Let $P = (0, 3)$ and $Q = (3, 1)$, so $P + Q = (6, 1)$. Since $2P = -P$, we have $\ell_{2P,P} = v_{2P}$, so $f_{3,P} = \ell_{P,P}$ is the tangent at $P$. The slope there is $3x_P^2/(2y_P) = 0$, so $f_{3,P} = y - 3$. The tangent at $Q$ has slope $27/2 = 3$, so $f_{3,Q} = y - 3x + 1$. Then
 $$ e_3(P, Q) = - \frac{f_{3,P}(Q)}{f_{3,Q}(P)} = - \frac{1 - 3}{3 - 0 + 1} = \frac{2}{4} = 4 , $$
 a primitive cube root of 1 in $\mathbb{F}_7$. By bilinearity $e_3(aP + bQ, cP + dQ) = 4^{ad - bc}$, and @fig:isog-weil shows the values on three points.
 
@@ -91,7 +91,7 @@ The values $e_3(S, T)$ on $y^2 = x^3 + 2$ over $\mathbb{F}_7$, for $S$ and $T$ a
 If $E[n] \subseteq E(K)$ with $p \nmid n$, then $\mu_n \subseteq K$. So $E[n] \not\subseteq E(\mathbb{Q})$ for $n \geq 3$, and $n \mid q - 1$ when $E[n] \subseteq E(\mathbb{F}_q)$ and $p \nmid n$.
 :::
 
-The proof is @exr:isog-roots-of-unity.
+The proof is @exr:isog-roots-of-unity. In the example above, $3 \mid 7 - 1$.
 
 ## The Tate module
 

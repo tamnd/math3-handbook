@@ -14,7 +14,7 @@ For endomorphisms over $\mathbb{F}_q$ this is @def:ecff-degree. Three examples:
 2. The 2-isogeny of $y^2 = x^3 - x$ has $r = (x^2 - 1)/x$, of degree 2, and $r' = 1 + 1/x^2 \neq 0$. It is separable.
 3. For $[2]$ on @eq:isog-curve the tangent at $P$ has slope $f'(x)/(2y)$, and the sum of the three roots of the cubic it cuts out is $\lambda^2 - a_2$. So
 $$ x(2P) = \frac{f'(x)^2 - 4(2x + a_2)f(x)}{4f(x)} . $$ {#eq:isog-duplication}
-The numerator has leading term $x^4$, and at a root $e$ of $f$ it is $f'(e)^2 \neq 0$, so numerator and denominator are coprime. Hence $\deg[2] = 4$.
+The numerator has leading term $9x^4 - 8x^4 = x^4$, and at a root $e$ of $f$ it is $f'(e)^2 \neq 0$, so numerator and denominator are coprime. Hence $\deg[2] = 4$. For the short form the numerator is $x^4 - 2ax^2 - 8bx + a^2$, as in Chapter 6.
 
 ## Degree as a field degree
 
@@ -67,7 +67,7 @@ So the kernel of an isogeny is finite. The Frobenius endomorphism has degree $q$
 
 ## The constant of an isogeny
 
-For an isogeny with @eq:isog-form put $c_\phi = r'/s \in \overline{K}(x)$. For the 2-isogeny of $y^2 = x^3 - x$ we find $c_\phi = 1$.
+For an isogeny with @eq:isog-form put $c_\phi = r'/s \in \overline{K}(x)$. For the 2-isogeny of $y^2 = x^3 - x$ we find $c_\phi = 1$, for $[-1]$ we find $-1$, and for $[i]$ we find $-1/i = i$.
 
 ::: lemma lem:isog-differential (The constant of an isogeny)
 Let $\phi, \psi : E \to E'$ and $\chi : E' \to E''$ be isogenies.

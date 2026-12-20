@@ -84,7 +84,7 @@ The proof follows @lem:ecff-quadratic, with @thm:isog-dual in place of the facts
 
 ## Hasse's bound with the dual of Frobenius
 
-Chapter 6 proved Hasse's bound (@thm:ecff-hasse) from @prop:ecff-degree. Its parts now follow: (a) by @lem:isog-field-degree and @prop:isog-deg-n, (b) by @thm:isog-kernel-degree and @lem:isog-differential, (c) by @thm:isog-dual, and (d) by @prop:isog-deg-n. Since $\varphi$ is inseparable, its dual exists by the cited [@silverman2009, Theorem III.6.1]. Then @lem:ecff-char-poly gives $\hat{\varphi} = a - \varphi$, where $a$ is the trace.
+Chapter 6 proved Hasse's bound (@thm:ecff-hasse) from @prop:ecff-degree. Its parts now follow: (a) by @lem:isog-field-degree and @prop:isog-deg-n, (b) by @thm:isog-kernel-degree and @lem:isog-differential, (c) by @thm:isog-dual, and (d) by @prop:isog-deg-n. Since $\varphi$ is inseparable, its dual exists by the cited [@silverman2009, Theorem III.6.1]. Then @lem:ecff-char-poly gives $\hat{\varphi} = a - \varphi$, where $a$ is the trace. For $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$, with $a = -3$, this is $\hat{\varphi} = -3 - \varphi$. Indeed $\varphi^2 + 3\varphi + 5 = 0$ gives $(-3 - \varphi)\varphi = 5$.
 
 These proofs rest on three cited facts. They are the dual of the inseparable $\varphi$, the sum rule of duals, and the constancy and sum rule of $c_\phi$. The sum rule of duals gives $\deg[n] = n^2$ and the bilinearity of $B$. Sections 9.1 to 9.3 also cite the extension of rational maps, @thm:isog-homomorphism and Vélu's formulas. So this chapter completes Hasse's bound $|a| \leq 2\sqrt{q}$ given the cited facts, not from first principles.
 

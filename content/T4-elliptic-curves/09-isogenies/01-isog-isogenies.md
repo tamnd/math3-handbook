@@ -20,7 +20,7 @@ Let $E$ and $E'$ be elliptic curves over $K$. An **isogeny** $\phi : E \to E'$ i
 
 1. For an integer $n \neq 0$, the **multiplication-by-n map** $[n] : E \to E$ sends $P$ to $nP$. It is a rational map by @prop:glaw-formulas. For odd $n$ it fixes the points of order 2, and @sec:isog-degree treats $n = 2$ and composites, so it is not constant. Its kernel is the group $E[n]$ of points with $nP = O$ (@def:tors-torsion-point).
 2. For $E$ over $\mathbb{F}_q$, the Frobenius endomorphism $\varphi(x, y) = (x^q, y^q)$ of @def:ecff-frobenius is an endomorphism.
-3. The map $\phi$ of @prop:mord-two-isogeny is an isogeny from $y^2 = x^3 + ax^2 + bx$ to $\bar{E}$. For $y^2 = x^3 - x$ it is the map of @fig:isog-opening.
+3. The map $\phi$ of @prop:mord-two-isogeny is an isogeny from $y^2 = x^3 + ax^2 + bx$ to $\bar{E}$. For $y^2 = x^3 - x$ it is $\phi(x, y) = (x - 1/x, \ y(1 + 1/x^2))$ onto $y^2 = x^3 + 4x$ (@fig:isog-opening).
 4. If $K$ contains a square root $i$ of $-1$, then $[i](x, y) = (-x, iy)$ is an endomorphism of $y^2 = x^3 - x$, since $(iy)^2 = -(x^3 - x) = (-x)^3 - (-x)$.
 
 A translation $P \mapsto P + T$ with $T \neq O$ is not an isogeny, since it moves $O$. The definition does not ask that $\phi$ respect addition, and the next theorem says that this comes for free.
@@ -48,7 +48,7 @@ Let $\sigma$ be the automorphism $a + by \mapsto a - by$ of $\overline{K}(E)$ ov
 If $s = 0$, then $g(r) = 0$, so $r$ is a root of $g$ and $\phi$ is constant. If $r$ is a constant $c$, then $f s^2 = g(c)$, and $f$ would be a constant times a square. So $r$ is not constant and $s \neq 0$.
 :::
 
-For the isogeny $\phi$ of $y^2 = x^3 - x$ above, $r = (x^2 - 1)/x$ and $s = (x^2 + 1)/x^2$. Its kernel is $\{O, T\}$ with $T = (0, 0)$, the point where $r$ has a pole.
+For the isogeny $\phi$ of $y^2 = x^3 - x$ above, $r = (x^2 - 1)/x$ and $s = (x^2 + 1)/x^2$. Its kernel is $\{O, T\}$ with $T = (0, 0)$, the point where $r$ has a pole. The point $P = (2, \sqrt6)$ on the branch and $P + T = (-\tfrac12, \tfrac{\sqrt6}{4})$ on the oval both go to $(\tfrac32, \tfrac54\sqrt6)$.
 
 Each point of order 2 of $y^2 = x^3 - x$ gives an isogeny of this kind, onto three different curves (@fig:isog-kernel). Section 9.3 gives the formulas.
 

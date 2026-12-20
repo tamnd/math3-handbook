@@ -15,7 +15,7 @@ $$ \det \alpha_\ell = \deg \alpha , \qquad \operatorname{tr} \alpha_\ell = \alph
 For the trace, apply the first formula to $1 - \alpha$. Here $\det(I - A) = 1 - \operatorname{tr} A + \det A$ for a 2 by 2 matrix $A$, and $\deg(1 - \alpha) = 1 - (\alpha + \hat{\alpha}) + \deg \alpha$ by the proof of @thm:isog-endomorphism-classification. So the characteristic polynomial of $\alpha_\ell$ is the polynomial $T^2 - tT + \deg \alpha$ of that theorem. For the Frobenius endomorphism of a curve over $\mathbb{F}_q$,
 $$ \#E(\mathbb{F}_q) = \deg(1 - \varphi) = \det(I - \varphi_\ell) . $$
 
-For $[i]$ on $y^2 = x^3 - x$, the matrix $A = [i]_2$ has $A^2 = -I$, trace 0 and determinant 1. Modulo 2 it is the action on $E[2]$, which swaps $(1, 0)$ and $(-1, 0)$. In the basis $P_1 = (1, 0)$, $Q_1 = (-1, 0)$ we get $A \equiv \bigl(\begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix}\bigr)$.
+For $[i]$ on $y^2 = x^3 - x$, the matrix $A = [i]_2$ has $A^2 = -I$, trace 0 and determinant 1. Modulo 2 it is the action on $E[2]$, which swaps $(1, 0)$ and $(-1, 0)$. In the basis $P_1 = (1, 0)$, $Q_1 = (-1, 0)$ we get $A \equiv \bigl(\begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix}\bigr)$. Its square is $I$, which is $-I$ modulo 2, as it should be.
 
 The injectivity of @eq:isog-tate-rep extends to the map $\operatorname{End}(E) \otimes \mathbb{Z}_\ell \to M_2(\mathbb{Z}_\ell)$ [@silverman2009, Theorem III.7.4]. Since $M_2(\mathbb{Z}_\ell)$ has rank 4, this bounds the rank of $\operatorname{End}(E)$ by 4, the first step towards part 2 of @thm:isog-endomorphism-classification.
 
