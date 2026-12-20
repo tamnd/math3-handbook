@@ -28,6 +28,14 @@ func TestTwoIsogenyX3MinusX(t *testing.T) {
 		t.Fatal(err)
 	}
 	want(t, coeffs(D), "0", "4", "0")
+	// The kernels {O, (1, 0)} and {O, (-1, 0)} give the other two curves.
+	for _, tc := range []struct {
+		e  int64
+		a6 string
+	}{{1, "-14"}, {-1, "14"}} {
+		D1, _ := Velu(E, OrderTwo(ellcurve.Rat(tc.e, 1)))
+		want(t, coeffs(D1), "0", "-11", tc.a6)
+	}
 	img, err := Apply(E, D, k, E.PointInt(1, 0))
 	if err != nil || !D.OnCurve(img) || img.X.Sign() != 0 {
 		t.Fatalf("image of (1, 0) is %s, %v", D.FormatPoint(img), err)
@@ -70,9 +78,14 @@ func TestThreeIsogenyFp(t *testing.T) {
 		roots []string
 		image [][]string
 		count int
+		j     []int64 // j-invariant of each image curve
+		kern  []int   // rational points of each kernel
+		img   []int   // size of the image of E(F_p)
 	}{
-		{5, []string{"1", "2"}, [][]string{{"0", "1", "1"}, {"0", "1", "4"}}, 9},
-		{101, []string{"17", "28"}, [][]string{{"0", "7", "62"}, {"0", "4", "84"}}, 105},
+		{5, []string{"1", "2"}, [][]string{{"0", "1", "1"}, {"0", "1", "4"}}, 9,
+			[]int64{2, 2}, []int{1, 3}, []int{9, 3}},
+		{101, []string{"17", "28"}, [][]string{{"0", "7", "62"}, {"0", "4", "84"}}, 105,
+			[]int64{82, 15}, []int{1, 3}, []int{105, 35}},
 	}
 	for _, tc := range cases {
 		E := ellcurve.NewFp(tc.p, 0, 0, 0, 1, 1)
@@ -92,11 +105,23 @@ func TestThreeIsogenyFp(t *testing.T) {
 			if len(pts) != tc.count {
 				t.Fatalf("p = %d: image has %d points", tc.p, len(pts))
 			}
+			if j, err := jValue(D); err != nil || j != tc.j[i] {
+				t.Fatalf("p = %d: j = %d, %v", tc.p, j, err)
+			}
 			src, _ := E.Points()
+			kern, img := 0, map[string]bool{}
 			for _, P := range src {
-				if Q, err := Apply(E, D, k, P); err != nil || !D.OnCurve(Q) {
+				Q, err := Apply(E, D, k, P)
+				if err != nil || !D.OnCurve(Q) {
 					t.Fatalf("p = %d: bad image", tc.p)
 				}
+				if Q.Inf {
+					kern++
+				}
+				img[D.FormatPoint(Q)] = true
+			}
+			if kern != tc.kern[i] || len(img) != tc.img[i] {
+				t.Fatalf("p = %d: kernel %d, image %d", tc.p, kern, len(img))
 			}
 		}
 	}

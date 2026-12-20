@@ -21,7 +21,7 @@ title: Solutions
 :::
 
 ::: answer chk:isog-endomorphisms
-1. $\hat{\alpha} = 1 - [i]$, so $t = 2$ and $\deg \alpha = 2$. The equation is $\alpha^2 - 2\alpha + 2 = 0$; indeed $(1 + [i])^2 = 1 + 2[i] - 1 = 2[i]$. 2. $\deg(1 - \varphi) = 1 + 3 + 5 = 9$ by @lem:ecff-char-poly. Since $1 - \varphi$ is separable, this is the number of points of $E(\mathbb{F}_5)$. 3. For $p \equiv 1 \pmod 4$, $i \in \mathbb{F}_p$, so $i^p = i$ and $\varphi[i] = [i]\varphi$. Then $E$ is ordinary and its endomorphism ring is commutative.
+1. $\hat{\alpha} = 1 - [i]$, so $t = 2$ and $\deg \alpha = 2$. The equation is $\alpha^2 - 2\alpha + 2 = 0$; indeed $(1 + [i])^2 = 1 + 2[i] - 1 = 2[i]$. 2. $\deg(1 - \varphi) = 1 + 3 + 5 = 9$ by @lem:ecff-char-poly. Since $1 - \varphi$ is separable, this is the number of points of $E(\mathbb{F}_5)$. 3. For $p \equiv 1 \pmod 4$, $i \in \mathbb{F}_p$, so $i^p = i$ and $\varphi[i] = [i]\varphi$. Then $E$ is ordinary, since $a_p = 2A \neq 0$ by @sec:ecff-supersingular and $|a_p| \leq 2\sqrt{p} < p$. So its endomorphism ring is commutative.
 :::
 
 ::: answer chk:isog-weil
@@ -39,7 +39,7 @@ title: Solutions
 :::
 
 ::: solution exr:isog-deg-three
-By @prop:tors-division-recursion, $\psi_3$ has leading term $3x^4$, so $\psi_3^2$ has degree 8 with leading term $9x^8$. Also $\psi_2\psi_4 = 8y^2(x^6 + \dots) = 8x^9 + \dots$, so $\phi_3 = x\psi_3^2 - \psi_2\psi_4$ has leading term $x^9$. The two are coprime [@washington2008, Section 3.2], so $x([3]P) = \phi_3/\psi_3^2$ gives $\deg[3] = 9$. For $p \neq 3$, $c_{[3]} = 3 \neq 0$, so $[3]$ is separable and $\#E[3] = 9$ by @thm:isog-kernel-degree. The 8 points of order 3 have $y \neq 0$, since they do not have order 2. They form 4 pairs $\pm P$, one for each root of $\psi_3$, so $\psi_3$ has 4 distinct roots.
+Chapter 3 states $x([3]P) = (x\psi_3^2 - \psi_2\psi_4)/\psi_3^2$ in characteristic 0 only (@prop:tors-division-recursion). The formula holds in every characteristic other than 2, with coprime numerator and denominator [@washington2008, Section 3.2]. By part 1 of the proposition, $\psi_3^2$ has leading term $9x^8$. Also $\psi_2\psi_4 = 8y^2(x^6 + \dots) = 8x^9 + \dots$, so the numerator has leading term $x^9$, and $\deg[3] = 9$. For $p \neq 3$, $c_{[3]} = 3 \neq 0$, so $[3]$ is separable and $\#E[3] = 9$ by @thm:isog-kernel-degree. The 8 points of order 3 have $y \neq 0$, since they do not have order 2. They form 4 pairs $\pm P$, one for each root of $\psi_3$, so $\psi_3$ has 4 distinct roots.
 :::
 
 ::: solution exr:isog-negation
@@ -78,7 +78,7 @@ example (a b : ℤ) : (-2 * a) ^ 2 - 4 * (a ^ 2 - 4 * b) = 16 * b := by
 :::
 
 ::: solution exr:isog-velu-compute
-(a) The roots are 17 and 28. (b) The root 28 gives $y^2 = x^3 + 4x + 84$ with $j = 15$, and 17 gives $y^2 = x^3 + 7x + 62$ with $j = 82$. Both have 105 points, as @exr:isog-isogenous-count predicts. (c) $f(28)$ is a square in $\mathbb{F}_{101}$, so the kernel has 3 rational points and the image of $E(\mathbb{F}_{101})$ has 35 points. $f(17)$ is not a square, so the kernel meets $E(\mathbb{F}_{101})$ only in $O$, and the map is a bijection $E(\mathbb{F}_{101}) \to E'(\mathbb{F}_{101})$. The test `TestThreeIsogenyFp` checks these values. (d) The curve has $j = 74$, and its component has 12 vertices. The j-invariants 28, 30 and 65 form a triangle. Each has one more neighbour, 27, 98 and 60, and each of these has two leaves: 45 and 68, 22 and 74, 39 and 62. The curve $y^2 = x^3 + 2x + 3$ has 96 points, so trace 6. The test `TestVolcano101` checks this shape.
+(a) The roots are 17 and 28. (b) The root 28 gives $y^2 = x^3 + 4x + 84$ with $j = 15$, and 17 gives $y^2 = x^3 + 7x + 62$ with $j = 82$. Both have 105 points, as @exr:isog-isogenous-count predicts. (c) $f(28)$ is a square in $\mathbb{F}_{101}$, so the kernel has 3 rational points and the image of $E(\mathbb{F}_{101})$ has 35 points. $f(17)$ is not a square, so the kernel meets $E(\mathbb{F}_{101})$ only in $O$, and the map is a bijection $E(\mathbb{F}_{101}) \to E'(\mathbb{F}_{101})$. The test `TestThreeIsogenyFp` checks the curves, their j-invariants, the kernel counts and the image sizes. (d) The curve has $j = 74$, and its component has 12 vertices. The j-invariants 28, 30 and 65 form a triangle. Each has one more neighbour, 27, 98 and 60, and each of these has two leaves: 45 and 68, 22 and 74, 39 and 62. The curve $y^2 = x^3 + 2x + 3$ has 96 points, so trace 6. The test `TestVolcano101` checks this shape.
 :::
 
 ::: solution exr:isog-isogenous-count

@@ -10,7 +10,7 @@ The 2-isogeny $\phi$ from $E : y^2 = x^3 - x$ (left) to $E' : y^2 = x^3 + 4x$ (r
 
 Chapters 4 and 6 took facts about such maps on credit, and this chapter proves most of them. The degree of a separable isogeny counts its kernel. Vélu's formulas build an isogeny with a given finite kernel, and every isogeny has a dual.
 
-The dual completes the proof of Hasse's bound. The endomorphism ring of a curve is $\mathbb{Z}$, an order in an imaginary quadratic field or an order in a quaternion algebra. The Weil pairing forces roots of unity into fields that contain $E[n]$. On the Tate module the absolute Galois group acts by $2 \times 2$ matrices.
+Given the facts it cites, the dual completes the proof of Hasse's bound. The endomorphism ring of a curve is $\mathbb{Z}$, an order in an imaginary quadratic field or an order in a quaternion algebra. The Weil pairing forces roots of unity into fields that contain $E[n]$. On the Tate module the absolute Galois group acts by $2 \times 2$ matrices.
 
 ## Goals
 

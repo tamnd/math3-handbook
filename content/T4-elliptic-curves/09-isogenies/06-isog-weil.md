@@ -2,7 +2,7 @@
 title: The Weil pairing and the Tate module
 ---
 
-In this section $n \geq 2$ and $p \nmid n$, so $E[n] \cong (\mathbb{Z}/n)^2$ by @prop:isog-deg-n. The proof of @thm:ecff-structure took on credit a pairing on $E[n]$ with values in the roots of unity. We now define it.
+In this section $n \geq 2$ and $p \nmid n$, so $E[n] \cong (\mathbb{Z}/n)^2$ by @prop:isog-deg-n. The proof of @thm:ecff-structure took on credit a pairing on $E[n]$ with values in the roots of unity. We now define it, but we cite its bilinearity and nondegeneracy.
 
 ## Miller's functions
 
@@ -15,7 +15,7 @@ Let $P, Q \in E[n]$ both have order $n$, with $Q \notin \langle P \rangle$. The 
 $$ e_n(P, Q) = (-1)^n \frac{f_{n,P}(Q)}{f_{n,Q}(P)} . $$ {#eq:isog-weil}
 :::
 
-Since $Q \notin \langle P \rangle$, the point $Q$ is not a zero or pole of any factor in @eq:isog-miller. Also $P \notin \langle Q \rangle$, so the quotient is defined. Part 1 of the next theorem extends $e_n$ to all of $E[n]$. Some books use the inverse convention. Miller proved that @eq:isog-weil agrees with Weil's definition [@miller2004].
+Since $Q \notin \langle P \rangle$, the point $Q$ is not a zero or pole of any factor in @eq:isog-miller. Also $P \notin \langle Q \rangle$, so the quotient is defined. Part 1 of the next theorem extends $e_n$ to all of $E[n]$. Miller proved that @eq:isog-weil agrees with Weil's definition [@miller2004].
 
 ::: theorem thm:isog-weil-properties (Properties of the Weil pairing)
 Let $E$ be an elliptic curve over $K$ and $p \nmid n$. Let $\mu_n \subseteq \overline{K}^{\times}$ be the group of $n$-th roots of 1.
@@ -30,10 +30,12 @@ Let $E$ be an elliptic curve over $K$ and $p \nmid n$. Let $\mu_n \subseteq \ove
 ::: proof
 Part 4 follows from the definition. The coefficients of $E$ lie in $K$, so $\sigma$ maps the lines for $P$ to those for $\sigma P$. Hence $f_{n,\sigma P}(\sigma Q) = \sigma(f_{n,P}(Q))$, and the same with $P$ and $Q$ swapped.
 
-The second claim of part 5 follows from the first: $e_n(\alpha P, \alpha Q) = e_n(P, \hat{\alpha}\alpha Q) = e_n(P, Q)^{\deg \alpha}$, by bilinearity. The second claim of part 3 follows from the first. The image is a subgroup $\mu_d$ of $\mu_n$, so $e_n(dP, Q) = e_n(P, Q)^d = 1$ for all $Q$. Then $dP = O$ for all $P \in E[n]$, and $d = n$. In part 2, the second claim follows from the first by expanding $e_n(P + Q, P + Q) = 1$.
+The second claim of part 5 follows from the first: $e_n(\alpha P, \alpha Q) = e_n(P, \hat{\alpha}\alpha Q) = e_n(P, Q)^{\deg \alpha}$, by bilinearity. The second claim of part 3 follows from the first. Take a basis $P_1, Q_1$ of $E[n]$ and put $\zeta = e_n(P_1, Q_1)$. By parts 1 and 2 every value is $\zeta^{ad - bc}$ for integers $a, b, c, d$, so the image is $\langle \zeta \rangle$, of order $m$ say. Then $e_n(mP, Q) = e_n(P, Q)^m = 1$ for all $Q$, so $mP = O$ for all $P \in E[n]$, and $m = n$. In part 2, the second claim follows from the first by expanding $e_n(P + Q, P + Q) = 1$.
 
-The other claims are in [@silverman2009, Proposition III.8.1] and [@washington2008, Theorem 11.7]. There $e_n(P, Q)$ is $g(X + Q)/g(X)$, for a function $g$ with $g(X)^n = f_{n,P}(nX)$.
+We cite part 1 and the first claims of parts 2, 3 and 5 from [@silverman2009, Propositions III.8.1 and III.8.2] and [@washington2008, Theorem 11.7]. There the pairing of $S$ and $T$ is $g(X + S)/g(X)$, for a function $g$ with $g(X)^n = f_{n,T}(nX)$. It is @eq:isog-weil or its inverse [@miller2004], and the cited claims hold for both.
 :::
+
+For the Frobenius endomorphism of a curve over $\mathbb{F}_q$, part 5 gives $e_n(\varphi P, \varphi Q) = e_n(P, Q)^{\deg \varphi} = e_n(P, Q)^q$. With bilinearity and part 3, this is what @thm:ecff-structure used.
 
 ::: algorithm alg:isog-miller (The Weil pairing by Miller's functions)
 Input: $P, Q \in E[n]$ of order $n$ with $Q \notin \langle P \rangle$.
@@ -86,7 +88,7 @@ The values $e_3(S, T)$ on $y^2 = x^3 + 2$ over $\mathbb{F}_7$, for $S$ and $T$ a
 :::
 
 ::: proposition prop:isog-roots-of-unity (Torsion forces roots of unity)
-If $E[n] \subseteq E(K)$ with $p \nmid n$, then $\mu_n \subseteq K$. So $E[n] \not\subseteq E(\mathbb{Q})$ for $n \geq 3$, and $n \mid q - 1$ when $E[n] \subseteq E(\mathbb{F}_q)$.
+If $E[n] \subseteq E(K)$ with $p \nmid n$, then $\mu_n \subseteq K$. So $E[n] \not\subseteq E(\mathbb{Q})$ for $n \geq 3$, and $n \mid q - 1$ when $E[n] \subseteq E(\mathbb{F}_q)$ and $p \nmid n$.
 :::
 
 The proof is @exr:isog-roots-of-unity. Over $\mathbb{Q}$ it agrees with the list of @thm:tors-mazur.
@@ -101,7 +103,7 @@ $$ T_\ell(E) = \varprojlim E[\ell^k] = \{ (P_1, P_2, \dots) : P_k \in E[\ell^k],
 with coordinatewise addition. It is a $\mathbb{Z}_\ell$-module: for $c = (c_k)$ in $\mathbb{Z}_\ell = \varprojlim \mathbb{Z}/\ell^k$ put $c(P_k) = (c_kP_k)$.
 :::
 
-Choose a basis $P_1, Q_1$ of $E[\ell]$. Given a basis $P_k, Q_k$ of $E[\ell^k]$, pick $P_{k+1}, Q_{k+1}$ with $\ell P_{k+1} = P_k$ and $\ell Q_{k+1} = Q_k$. The group $H$ they generate maps onto $E[\ell^k]$ and contains the kernel $E[\ell]$, so $\#H = \ell^{2k + 2}$ and $H = E[\ell^{k+1}]$. With these compatible bases, $(c_k, d_k) \mapsto (c_kP_k + d_kQ_k)$ is an isomorphism $\mathbb{Z}_\ell^2 \to T_\ell(E)$. @fig:isog-tate-tower draws the first three groups for $\ell = 2$.
+Choose a basis $P_1, Q_1$ of $E[\ell]$. Given a basis $P_k, Q_k$ of $E[\ell^k]$, pick $P_{k+1}, Q_{k+1}$ with $\ell P_{k+1} = P_k$ and $\ell Q_{k+1} = Q_k$, so $\ell^kP_{k+1} = P_1$ and $\ell^kQ_{k+1} = Q_1$. The group $H$ they generate maps onto $E[\ell^k]$ and contains the kernel $E[\ell]$, so $\#H = \ell^{2k + 2}$ and $H = E[\ell^{k+1}]$. With these compatible bases, $(c_k, d_k) \mapsto (c_kP_k + d_kQ_k)$ is an isomorphism $\mathbb{Z}_\ell^2 \to T_\ell(E)$. @fig:isog-tate-tower draws the first three groups for $\ell = 2$.
 
 ::: figure fig:isog-tate-tower {fig=t4-isog-tate-tower width=0.9}
 The groups $E[2]$, $E[4]$ and $E[8]$ behind $T_2(E)$, as grids of 4, 16 and 64 dots, where $(a, b)$ stands for $aP_k + bQ_k$. The two arrows are multiplication by 2. In each grid the 4 tinted dots form $E[2]$.
@@ -110,7 +112,7 @@ The groups $E[2]$, $E[4]$ and $E[8]$ behind $T_2(E)$, as grids of 4, 16 and 64 d
 Now let $E$ be defined over $\mathbb{Q}$ and $\sigma$ in the absolute Galois group $G_{\mathbb{Q}}$ of @sec:igal-absolute. It commutes with the group law, so it acts on $T_\ell(E)$ by $\mathbb{Z}_\ell$-linear maps. Its matrix in the basis above, with images as columns, is $\rho_\ell(\sigma) \in \operatorname{GL}_2(\mathbb{Z}_\ell)$.
 
 ::: proposition prop:isog-galois-gl2 (The Galois representation on the Tate module)
-The map $\rho_\ell : G_{\mathbb{Q}} \to \operatorname{GL}_2(\mathbb{Z}_\ell)$ is a homomorphism. It is continuous for the Krull topology of @def:igal-krull and the $\ell$-adic topology, and $\det \rho_\ell = \chi_\ell$ is the cyclotomic character of @thm:igal-cyclotomic.
+The map $\rho_\ell : G_{\mathbb{Q}} \to \operatorname{GL}_2(\mathbb{Z}_\ell)$ is a homomorphism. It is continuous for the Krull topology of @def:igal-krull and the $\ell$-adic topology, and $\det \rho_\ell = \chi_\ell$. Here the cyclotomic character $\chi_\ell$ is the restriction $G_{\mathbb{Q}} \to \operatorname{Gal}(\mathbb{Q}(\zeta_{\ell^\infty})/\mathbb{Q})$ followed by the isomorphism onto $\mathbb{Z}_\ell^{\times}$ of @thm:igal-cyclotomic.
 :::
 
 ::: proof

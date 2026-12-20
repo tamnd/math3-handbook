@@ -29,7 +29,7 @@ Let $E$ be an elliptic curve over $\mathbb{F}_q$ and $\psi$, $\chi$ endomorphism
 :::
 
 ::: proof
-Chapter 9 proves these facts. See [@silverman2009, Sections III.4 to III.6] for (a), (c) and (d), and [@silverman2009, Section III.5] for the separability of $r + s\varphi$ in (b).
+Chapter 9 proves these facts from three cited results: the dual of an inseparable isogeny, the sum rule $\widehat{\psi + \chi} = \hat{\psi} + \hat{\chi}$, and the effect of a sum on the invariant differential. See [@silverman2009, Sections III.4 to III.6] for (a), (c) and (d), and [@silverman2009, Section III.5] for the separability of $r + s\varphi$ in (b).
 :::
 
 ## Degree as a quadratic form

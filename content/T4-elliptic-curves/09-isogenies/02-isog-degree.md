@@ -63,7 +63,7 @@ The image of $\phi$ is a subgroup that contains every point with $a \notin A$. A
 If $\phi$ is separable, a repeated root $x_0$ of $u - av$ would satisfy $u(x_0) = av(x_0)$ and $u'(x_0) = av'(x_0)$. Then $(u'v - uv')(x_0) = 0$, so $a = r(x_0) \in A$, which we excluded. So $k = d$. If $\phi$ is inseparable, then $u' = v' = 0$ by @lem:isog-inseparable, so $(u - av)' = 0$ and every root of $u - av$ is multiple. Then $k \leq d/2 < d$.
 :::
 
-So the kernel of an isogeny is finite. The Frobenius endomorphism has degree $q$ and trivial kernel, so it is a bijection on $E(\overline{\mathbb{F}}_q)$. The isogeny $[2]$ is separable of degree 4, so $\#E[2] = 4$.
+So the kernel of an isogeny is finite. The Frobenius endomorphism has degree $q$ and trivial kernel, so it is a bijection on $E(\overline{\mathbb{F}}_q)$. The kernel of $[2]$ is $O$ and the three points $(e, 0)$, and $\deg[2] = 4$, so $[2]$ is separable.
 
 ## The constant of an isogeny
 
@@ -80,10 +80,10 @@ Let $\phi, \psi : E \to E'$ and $\chi : E' \to E''$ be isogenies.
 ::: proof
 The second claim in 1 holds as $s \neq 0$. For 2, the composite has first coordinate $r_\chi(r_\phi)$ and second coordinate $ys_\phi\,s_\chi(r_\phi)$, so the chain rule gives
 $$ c_{\chi\phi} = \frac{r_\chi'(r_\phi)\,r_\phi'}{s_\phi\,s_\chi(r_\phi)} = c_\chi(r_\phi)\,c_\phi . $$
-Once $c_\chi$ is known to be constant, this is $c_\chi c_\phi$. The constancy in 1 and the sum rule 3 we take on credit. In [@silverman2009, Section III.5], $c_\phi$ is the factor by which $\phi$ multiplies the invariant differential $dx/(2y)$. Proposition III.5.1 and Theorem III.5.2 there prove the two claims.
+Once $c_\chi$ is known to be constant, this is $c_\chi c_\phi$. The constancy in 1 and the sum rule 3 we take on credit. In [@silverman2009, Section III.5], $c_\phi$ is the factor by which $\phi$ multiplies the invariant differential $dx/(2y)$. It is constant because the holomorphic differentials form a space of dimension 1, as noted there before Proposition III.5.1. Theorem III.5.2 there proves the sum rule.
 :::
 
-Since $c_{[1]} = 1$ and $[n] \neq 0$ for $n \neq 0$, the sum rule gives $c_{[n]} = n$ by induction, and $c_{[-n]} = c_{[-1]}c_{[n]} = -n$. So $[n]$ is separable exactly when $p \nmid n$. Over $\mathbb{F}_q$, the Frobenius endomorphism has $c_\varphi = 0$, so $c_{r + s\varphi} = r$ for integers $r$ and $s$. Hence $r + s\varphi$ is separable, and in particular not zero, when $p \nmid r$. This and @thm:isog-kernel-degree prove part (b) of @prop:ecff-degree.
+Since $c_{[1]} = 1$ and $[n] \neq 0$ for $n \neq 0$, the sum rule gives $c_{[n]} = n$ by induction, and $c_{[-n]} = c_{[-1]}c_{[n]} = -n$. So $[n]$ is separable exactly when $p \nmid n$. Over $\mathbb{F}_q$, the Frobenius endomorphism has $c_\varphi = 0$. Let $r$ and $s$ be integers with $p \nmid r$. If $s = 0$, then $r + s\varphi = [r]$ is separable. If $s \neq 0$ and $r + s\varphi = 0$, then $s\varphi = [-r]$, but $c_{s\varphi} = c_{[s]}c_\varphi = 0$ and $c_{[-r]} = -r \neq 0$. So $r + s\varphi \neq 0$, and the sum rule gives $c_{r + s\varphi} = r \neq 0$. Hence $r + s\varphi$ is separable. This and @thm:isog-kernel-degree prove part (b) of @prop:ecff-degree.
 
 ::: check chk:isog-degree
 1. Find the degree of $[-1]$ and of $[i]$, and say whether each is separable.

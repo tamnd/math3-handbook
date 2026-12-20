@@ -5,9 +5,9 @@ of y^2 = x^3 + x + 1 over F_5 with kernel {O, (2, 1), (2, 4)}, onto E' : y^2 = x
 phihat : E' -> E has phihat phi = [3] on E and phi phihat = [3] on E'. Under each map the program records the order
 of the kernel over the algebraic closure: 3 for phi and phihat, 9 for [3].
 
-The method: the program checks that E(F_5) has 9 points, that (2, 1) and (2, 4) are the points of order 3 in it,
-and that Velu's formulas give a4' = 1 - 5v = 1 and a6' = 1 - 7w = 4 modulo 5 with v = 2(3 * 4 + 1) and
-w = 4 f(2) + 2v.
+The method: the program checks that E(F_5) has 9 points, that (2, 1) and (2, 4) are its points of order 3, as the
+affine points where psi_3 = 3x^4 + 6x^2 + 12x - 1 vanishes, and that Velu's formulas give a4' = 1 - 5v = 1 and
+a6' = 1 - 7w = 4 modulo 5 with v = 2(3 * 4 + 1) and w = 4 f(2) + 2v.
 """
 
 from mhb.figlib import figure
@@ -15,6 +15,7 @@ from mhb.figlib import figure
 PR = 5
 PTS = [(x, y) for x in range(PR) for y in range(PR) if (y * y - x ** 3 - x - 1) % PR == 0]
 assert len(PTS) + 1 == 9
+assert [P for P in PTS if (3 * P[0] ** 4 + 6 * P[0] ** 2 + 12 * P[0] - 1) % PR == 0] == [(2, 1), (2, 4)]
 v = 2 * (3 * 4 + 1)
 w = 4 * (8 + 2 + 1) + 2 * v
 assert ((1 - 5 * v) % PR, (1 - 7 * w) % PR) == (1, 4)

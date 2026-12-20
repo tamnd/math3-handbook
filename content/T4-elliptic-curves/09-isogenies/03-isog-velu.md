@@ -22,7 +22,7 @@ is a separable isogeny $E \to E'$ with kernel $G$ and degree $\#G$. If $\prod_{Q
 
 We do not prove the theorem; see [@velu1971] or [@washington2008, Section 12.3]. In outline, @eq:isog-velu-map equals @eq:isog-velu-sum, so it is constant on cosets of $G$, with poles at the points of $G$. Expanding it and the second coordinate near $O$ shows that they satisfy @eq:isog-velu-curve. @exr:isog-velu1971 does the case of order 2. The formulas for $v$ and $w$ together are **Vélu's formulas**, and $E'$ is written $E/G$.
 
-The degree can be read off @eq:isog-velu-map. If $t$ points of $G$ have order 2 and $\#G = 1 + t + 2m$, the denominator of $X$ has degree $t + 2m$ and the numerator one more. They are coprime, since $v_Q = f'(x_Q) \neq 0$ when $2Q = O$ and $u_Q = 4y_Q^2 \neq 0$ otherwise. Since the second coordinate is $y\,X'$, we have $s = X'$ and $c_\phi = 1$ in @lem:isog-differential. The condition on $K$ holds when every automorphism of $\overline{K}$ over $K$ maps $G$ to itself.
+The degree can be read off @eq:isog-velu-map. If $t$ points of $G$ have order 2 and $\#G = 1 + t + 2m$, the denominator of $X$ has degree $t + 2m$ and the numerator one more. They are coprime, since $v_Q = f'(x_Q) \neq 0$ when $2Q = O$ and $u_Q = 4y_Q^2 \neq 0$ otherwise. Since the second coordinate is $y\,X'$, we have $s = X'$ and $c_\phi = 1$ in @lem:isog-differential. Let $K$ be perfect, or let the points of $G$ have coordinates separable over $K$. Then the condition on $K$ holds when every automorphism of $\overline{K}$ over $K$ maps $G$ to itself.
 
 ::: algorithm alg:isog-velu (Vélu's formulas)
 Input: $a_2, a_4, a_6$; the first coordinates $x_Q$ of a set $S$ as in @thm:isog-velu, each marked as of order 2 or not.

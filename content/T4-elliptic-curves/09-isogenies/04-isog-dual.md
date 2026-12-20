@@ -65,7 +65,7 @@ Let $n \neq 0$ be an integer.
 ::: proof
 1. By part 5 of @thm:isog-dual, $[n][n] = \widehat{[n]}[n] = [\deg[n]]$, so $[n^2 - \deg[n]] = 0$. Since $[k] \neq 0$ for $k \neq 0$, we get $\deg[n] = n^2$.
 
-2. By @sec:isog-degree, $[n]$ is separable when $p \nmid n$, so $\#E[n] = n^2$ by @thm:isog-kernel-degree. By @thm:fab-structure, $E[n] \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ with $d_1 \mid \dots \mid d_t$, and $d_t \mid n$. Let $\ell$ be a prime factor of $d_1$. The elements killed by $\ell$ form a group $(\mathbb{Z}/\ell)^t$ inside $E[\ell]$, which has $\ell^2$ points since $p \nmid \ell$. So $t \leq 2$. Then $n^2 = d_1 \cdots d_t \leq n^t$ forces $t = 2$ and $d_1 = d_2 = n$.
+2. For $|n| = 1$ there is nothing to prove, so let $|n| \geq 2$. By @sec:isog-degree, $[n]$ is separable when $p \nmid n$, so $\#E[n] = n^2$ by @thm:isog-kernel-degree. By @thm:fab-structure, $E[n] \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ with $d_1 \mid \dots \mid d_t$, and $d_t \mid n$. Let $\ell$ be a prime factor of $d_1$. The elements killed by $\ell$ form a group $(\mathbb{Z}/\ell)^t$ inside $E[\ell]$, which has $\ell^2$ points since $p \nmid \ell$. So $t \leq 2$. Then $n^2 = d_1 \cdots d_t \leq |n|^t$ forces $t = 2$ and $d_1 = d_2 = |n|$.
 
 3. The map $[p]$ is inseparable, so $\#E[p] < p^2$. Every nonzero element of $E[p]$ has order $p$, so $E[p] \cong (\mathbb{Z}/p)^t$ with $p^t < p^2$, and $t \leq 1$.
 :::
@@ -84,9 +84,9 @@ The proof follows @lem:ecff-quadratic, with @thm:isog-dual in place of the facts
 
 ## Hasse's bound with the dual of Frobenius
 
-Chapter 6 proved Hasse's bound (@thm:ecff-hasse) from @prop:ecff-degree. Its parts are now proved: (a) by @lem:isog-field-degree and @prop:isog-deg-n, (b) by @thm:isog-kernel-degree and @lem:isog-differential, (c) by @thm:isog-dual, and (d) by @prop:isog-deg-n. By @lem:ecff-char-poly the dual of Frobenius is $\hat{\varphi} = a - \varphi$, where $a$ is the trace.
+Chapter 6 proved Hasse's bound (@thm:ecff-hasse) from @prop:ecff-degree. Its parts now follow: (a) by @lem:isog-field-degree and @prop:isog-deg-n, (b) by @thm:isog-kernel-degree and @lem:isog-differential, (c) by @thm:isog-dual, and (d) by @prop:isog-deg-n. Since $\varphi$ is inseparable, its dual exists by the cited [@silverman2009, Theorem III.6.1]. Then @lem:ecff-char-poly gives $\hat{\varphi} = a - \varphi$, where $a$ is the trace.
 
-Sections 9.1 to 9.4 take five facts on credit. They are the extension of rational maps, @thm:isog-homomorphism, the constancy and sum rule of $c_\phi$, Vélu's formulas, and the inseparable dual with its sum rule. With these facts granted, the proof of Hasse's bound $|a| \leq 2\sqrt{q}$ is complete.
+These proofs rest on three cited facts. They are the dual of the inseparable $\varphi$, the sum rule of duals, and the constancy and sum rule of $c_\phi$. The sum rule of duals gives $\deg[n] = n^2$ and the bilinearity of $B$. Sections 9.1 to 9.3 also cite the extension of rational maps, @thm:isog-homomorphism and Vélu's formulas. So this chapter completes Hasse's bound $|a| \leq 2\sqrt{q}$ given the cited facts, not from first principles.
 
 ::: check chk:isog-dual
 1. What is the dual of $[i]$ on $y^2 = x^3 - x$?

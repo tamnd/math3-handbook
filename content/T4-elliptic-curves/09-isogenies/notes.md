@@ -14,7 +14,7 @@ Weil defined his pairing in the 1940s as part of his proof of the Riemann hypoth
 
 ## Links
 
-Chapter 4 used the 2-isogeny of @prop:mord-two-isogeny for the weak Mordell theorem (@thm:mord-weak). Chapter 6 took the facts of @prop:ecff-degree on credit for Hasse's bound, and Section 9.4 proves them. A5, Chapter 12, defined the Krull topology and the cyclotomic character used in @prop:isog-galois-gl2. A6, Chapter 1, gives the endomorphism ring of a module used in the last section.
+Chapter 4 used the 2-isogeny of @prop:mord-two-isogeny for the weak Mordell theorem (@thm:mord-weak). Chapter 6 took the facts of @prop:ecff-degree on credit for Hasse's bound. Section 9.4 proves them from cited facts on the dual and on $c_\phi$. A5, Chapter 12, defined the Krull topology and the cyclotomic character used in @prop:isog-galois-gl2. A6, Chapter 1, gives the endomorphism ring of a module used in the last section.
 
 ## Where it goes
 
