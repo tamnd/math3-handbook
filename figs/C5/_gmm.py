@@ -336,8 +336,6 @@ def ellipse(mu, S, r=2.0, n=97):
     return [tuple(mu + r * L @ np.array([math.cos(u), math.sin(u)])) for u in t]
 
 
-def mix(g, a="1D4ED8", b="B45309"):
-    """The colour g a + (1 - g) b of two hex colours, series1 and series2 by default, as "#RRGGBB"."""
-    ca = [int(a[i:i + 2], 16) for i in (0, 2, 4)]
-    cb = [int(b[i:i + 2], 16) for i in (0, 2, 4)]
-    return "#" + "".join(f"{round(g * u + (1 - g) * v):02X}" for u, v in zip(ca, cb))
+def mix(g):
+    """The colour g series1 + (1 - g) series2, as an xcolor mix of the two palette colours."""
+    return f"series1!{round(100 * g)}!series2"
