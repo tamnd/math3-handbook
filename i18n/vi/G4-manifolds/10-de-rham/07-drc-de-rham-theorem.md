@@ -1,7 +1,7 @@
 ---
 title: Định lý de Rham
 source: content/G4-manifolds/10-de-rham/07-drc-de-rham-theorem.md
-source_hash: "f0bbf753"
+source_hash: "adbff1bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ N2 đã tích phân các dạng trên các hình lập phương kỳ dị và c�
 $$ \int_c d\eta = \int_{\partial c} \eta $$ {#eq:drc-chain-stokes}
 với mỗi xích $c$ trong $M$. Một xích $z$ là một chu trình nếu $\partial z = 0$ và là một biên nếu $z = \partial c$. Trong lý thuyết lập phương, ta còn lấy thương theo các hình lập phương suy biến, tức những hình lập phương không phụ thuộc vào một trong các biến của chúng. Tích phân trên chúng bằng $0$.
 
-Cho $\omega$ đóng và $z$ là một chu trình. Theo @eq:drc-chain-stokes, $\int_z (\omega + d\eta) = \int_z \omega + \int_{\partial z} \eta = \int_z \omega$, và $\int_{z + \partial c} \omega = \int_z \omega + \int_c d\omega = \int_z \omega$. Vậy tích phân chỉ phụ thuộc vào lớp $[\omega]$ và vào lớp của $z$ trong đồng điều kỳ dị trơn $H_k(M; \mathbb{R})$, tức các chu trình modulo các biên. Các tích phân $\int_z \omega$ trên các chu trình là các chu kỳ của $\omega$.
+Cho $\omega$ đóng và $z$ là một chu trình. Theo @eq:drc-chain-stokes, $\int_z (\omega + d\eta) = \int_z \omega + \int_{\partial z} \eta = \int_z \omega$, và $\int_{z + \partial c} \omega = \int_z \omega + \int_c d\omega = \int_z \omega$. Vậy tích phân chỉ phụ thuộc vào lớp $[\omega]$ và vào lớp của $z$ trong đồng điều kỳ dị trơn $H_k(M; \mathbb{R})$, tức các chu trình modulo các biên. Các tích phân $\int_z \omega$ trên các chu trình là các chu kỳ của $\omega$ (@fig:drc-chains).
 
 ::: figure fig:drc-chains {fig=g4-drc-chains width=1.0}
 Các chu kỳ trên mặt xuyến. (a) Mặt xuyến với hai chu trình $a$ và $b$ và một vòng thứ ba $a + b$ quấn một lần theo mỗi hướng, mỗi vòng được vẽ ở một vị trí đồng điều. (b) Hình vuông $[0, 2\pi]^2$ của các góc, trong đó các vòng là các đoạn thẳng. Với dạng đóng $\omega = (2 + \cos\theta) \, d\theta - d\varphi$, các chu kỳ là $4\pi$ trên $a$, $-2\pi$ trên $b$, và tổng của chúng $2\pi$ trên $a + b$.
@@ -30,7 +30,7 @@ Trên $S^1$, đồng điều $H_1$ được sinh bởi đường tròn, và $I$ 
 Một **phủ tốt** của một đa tạp $M$ có số chiều $n$ là một phủ mở $\{U_\alpha\}$ của $M$ trong đó mỗi giao hữu hạn khác rỗng $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ vi phôi với $\mathbb{R}^n$.
 :::
 
-Mỗi đa tạp đều có một phủ tốt. Hãy chọn một mêtric Riemann, và phủ $M$ bằng các quả cầu nhỏ lồi trắc địa. Một giao của các quả cầu như vậy là lồi, và một quả cầu lồi vi phôi với $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. Một đa tạp compact có một phủ tốt hữu hạn. Đường tròn có phủ tốt gồm ba cung, nhưng không có phủ tốt gồm hai cung, vì hai cung gặp nhau theo hai mảnh.
+Mỗi đa tạp đều có một phủ tốt. Hãy chọn một mêtric Riemann, và phủ $M$ bằng các quả cầu nhỏ lồi trắc địa. Một giao của các quả cầu như vậy lại lồi trắc địa, và một tập mở lồi trắc địa vi phôi với $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. Một đa tạp compact có một phủ tốt hữu hạn. Đường tròn có phủ tốt gồm ba cung, nhưng không có phủ tốt gồm hai cung, vì hai cung gặp nhau theo hai mảnh.
 
 ::: theorem thm:drc-de-rham (Định lý de Rham)
 Với mỗi đa tạp $M$ và mỗi $k$, ánh xạ de Rham @eq:drc-de-rham-map là một đẳng cấu. Nó biến tích ngoài @eq:drc-wedge thành tích cup của đối đồng điều kỳ dị.

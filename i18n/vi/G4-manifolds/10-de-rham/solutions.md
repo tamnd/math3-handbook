@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/10-de-rham/solutions.md
-source_hash: "3ff70e73"
+source_hash: "43a0fefe"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,8 @@ reviewed_by: ""
 2. $\chi(\Sigma_3) = -4$, nên $\deg N = \frac{1}{2}\chi = -2$ theo @eq:drc-gauss-map-degree.
 3. $\int_{T^2} K \, dA = 2\pi\chi(T^2) = 0$. Theo @prop:drc-torus, mệnh đề chứng minh tính đơn ánh trong phần 1 của @thm:drc-top-cohomology cho $T^2$, lớp này bằng $0$, nên $K \, dA$ khớp. Độ cong dương của phần ngoài và độ cong âm của phần trong triệt tiêu lẫn nhau.
 :::
+
+## Bài tập
 
 ::: solution exr:drc-two-circles
 $H^0 \cong \mathbb{R}^2$, với cơ sở gồm các hàm bằng $1$ trên một đường tròn và bằng $0$ trên đường tròn kia. Một $1$-dạng là một cặp $1$-dạng, nên $H^1 \cong H^1(S^1) \oplus H^1(S^1) \cong \mathbb{R}^2$ theo @prop:drc-circle. Một cơ sở gồm lớp của $(d\theta, 0)$ và lớp của $(0, d\theta)$.

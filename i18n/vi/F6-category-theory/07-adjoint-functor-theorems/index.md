@@ -1,7 +1,7 @@
 ---
 title: Các định lý hàm tử liên hợp
 source: content/F6-category-theory/07-adjoint-functor-theorems/index.md
-source_hash: "e7faf14c"
+source_hash: "804940be"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Chương 6 đã chứng minh rằng một liên hợp phải bảo toàn giới hạn. Chương này hỏi điều ngược lại: nếu một hàm tử bảo toàn giới hạn, thì nó có liên hợp trái không? Câu trả lời nói chung là không. @fig:aft-question cho thấy một hàm tử bảo toàn mọi giới hạn nhưng không có liên hợp trái, từ phạm trù đối của phạm trù các số thứ tự đến phạm trù có một vật.
 
 ::: figure fig:aft-question {fig=f6-aft-question width=0.85}
-Một hàm tử bảo toàn giới hạn nhưng không có liên hợp trái. Các số thứ tự tạo thành một phạm trù $\mathsf{Ord}$, với một cấu xạ từ $\alpha$ đến $\beta$ khi $\alpha \le \beta$. Bên trái: phạm trù đối $\mathsf{Ord}^{\mathrm{op}}$, với các số thứ tự $0$, $1$, $2$, $\omega$, $\omega + 1$ và một mũi tên từ mỗi số đến số nhỏ hơn liền trước nó. Hình cũng cho thấy hàm tử $G$ từ $\mathsf{Ord}^{\mathrm{op}}$ đến phạm trù $\mathbf{1}$ có một vật $\ast$, và liên hợp trái bị thiếu, vẽ nét đứt, liên hợp này sẽ gửi $\ast$ đến một số thứ tự lớn nhất. Bên phải: các phần cắt $\{0, 1, \dots, n\}$ của $\mathsf{Ord}^{\mathrm{op}}$ với $n \le 4$, mỗi phần cắt có vật đầu $n$ được đánh dấu. Vật đầu dịch lên khi $n$ tăng, và bản thân $\mathsf{Ord}^{\mathrm{op}}$ không có vật đầu. Chương trình xét mỗi phần cắt với $n \le 8$. Nó kiểm tra rằng mỗi tập con có một cận dưới lớn nhất, là phần tử lớn nhất của tập con đó, và rằng $n$ là vật duy nhất có một cấu xạ đến mọi vật. Nó cũng kiểm tra rằng một tập các vật là đầu yếu khi và chỉ khi nó chứa $n$.
+Một hàm tử bảo toàn giới hạn nhưng không có liên hợp trái. Các số thứ tự tạo thành một phạm trù $\mathsf{Ord}$, với một cấu xạ từ $\alpha$ đến $\beta$ khi $\alpha \le \beta$. Bên trái: phạm trù đối $\mathsf{Ord}^{\mathrm{op}}$, với các số thứ tự $0$, $1$, $2$, $\omega$, $\omega + 1$ và một mũi tên từ mỗi số đến số nhỏ hơn liền trước nó. Hình cũng cho thấy hàm tử $G$ từ $\mathsf{Ord}^{\mathrm{op}}$ đến phạm trù $\mathbf{1}$ có một vật $\ast$, và liên hợp trái bị thiếu, vẽ nét đứt, liên hợp này sẽ gửi $\ast$ đến một số thứ tự lớn nhất. Bên phải: các phần cắt $\{0, 1, \dots, n\}$ của $\mathsf{Ord}^{\mathrm{op}}$ với $n \le 4$, mỗi phần cắt có vật đầu $n$ được đánh dấu. Vật đầu dịch lên khi $n$ tăng, và bản thân $\mathsf{Ord}^{\mathrm{op}}$ không có vật đầu. Chương trình xét mỗi phần cắt với $n \le 8$. Nó kiểm tra rằng mỗi tập con khác rỗng có một cận dưới lớn nhất, là phần tử lớn nhất của tập con đó, và rằng $n$ là vật duy nhất có một cấu xạ đến mọi vật. Nó cũng kiểm tra rằng một tập các vật là đầu yếu khi và chỉ khi nó chứa $n$.
 :::
 
 Khó khăn trong @fig:aft-question là cỡ. Phạm trù $\mathsf{Ord}^{\mathrm{op}}$ có mọi giới hạn, nhưng nó quá lớn để có một vật đầu. Freyd đã tìm ra điều kiện bổ sung cần thiết, một chặn về cỡ gọi là điều kiện tập nghiệm, và ông chứng minh rằng điều kiện đó là đủ [@freyd1964]. Với điều kiện này, một hàm tử từ một phạm trù đầy đủ có liên hợp trái khi và chỉ khi nó bảo toàn giới hạn. Đây là định lý hàm tử liên hợp tổng quát. Một dạng thứ hai, định lý hàm tử liên hợp đặc biệt, thay điều kiện tập nghiệm bằng các điều kiện chỉ trên phạm trù.

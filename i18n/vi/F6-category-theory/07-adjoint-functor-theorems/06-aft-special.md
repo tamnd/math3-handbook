@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm tử liên hợp đặc biệt
 source: content/F6-category-theory/07-adjoint-functor-theorems/06-aft-special.md
-source_hash: "ae46ad73"
+source_hash: "6946171e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cấu xạ $u$ trong $m = m' \circ u$ là duy nhất, vì $m'$ là một đơn c
 4. Trong $\mathsf{CHaus}$, một đơn cấu $m \colon A \to K$ là đơn ánh, như các ánh xạ từ không gian một điểm cho thấy. Ảnh của một tập con đóng của $A$ là compact, nên đóng trong $K$ theo @thm:tcpt-compact-closed. Vậy $m$ là một phép đồng phôi lên một tập con đóng, và $\operatorname{Sub}(K)$ là tập các tập con đóng của $K$.
 
 ::: figure fig:aft-subobjects {fig=f6-aft-subobjects width=0.9}
-Các vật con của một tập có $3$ phần tử là $8$ tập con của nó. Một đơn cấu vào $X = \{1, 2, 3\}$ trong $\mathsf{Set}$ là một ánh xạ đơn ánh $m \colon \{1, \dots, k\} \to X$, và hai đơn cấu cho cùng một vật con khi chúng sai khác một song ánh của $\{1, \dots, k\}$. Trái: hai đơn cấu từ một tập có $2$ phần tử lên tập con $\{1, 3\}$, sai khác nhau bởi phép đổi chỗ $1$ và $2$. Phải: $8$ tập con của $X$ theo biểu đồ Hasse của chúng, mỗi tập con kèm số $k!$ các đơn cấu $\{1, \dots, k\} \to X$ có nó làm ảnh. Chương trình liệt kê $16$ ánh xạ đơn ánh $\{1, \dots, k\} \to X$ với $k \le 3$, phân loại chúng theo quan hệ $m' = m \circ \sigma$ với một song ánh $\sigma$. Nó kiểm tra rằng có $8$ lớp, rằng ảnh của các lớp là $8$ tập con, và rằng lớp của một tập con có $k$ phần tử gồm $k!$ phần tử.
+Các vật con của một tập có $3$ phần tử là $8$ tập con của nó. Một đơn cấu vào $X = \{1, 2, 3\}$ trong $\mathsf{Set}$ là một ánh xạ đơn ánh $m \colon \{1, \dots, k\} \to X$, và hai đơn cấu cho cùng một vật con khi chúng sai khác một song ánh của $\{1, \dots, k\}$. Trái: hai đơn cấu từ một tập có $2$ phần tử lên tập con $\{1, 3\}$, sai khác nhau bởi phép đổi chỗ $1$ và $2$. Phải: $8$ tập con của $X$ theo biểu đồ Hasse của chúng, mỗi tập con kèm số $k!$ các đơn cấu $\{1, \dots, k\} \to X$ có nó làm ảnh. Chương trình liệt kê $16$ ánh xạ đơn ánh $\{1, \dots, k\} \to X$ với $k \le 3$, và phân loại chúng theo quan hệ $m' = m \circ \sigma$ với một song ánh $\sigma$. Nó kiểm tra rằng có $8$ lớp, rằng ảnh của các lớp là $8$ tập con, và rằng lớp của một tập con có $k$ phần tử gồm $k!$ phần tử.
 :::
 
 Một lớp tương đương có thể là một lớp thực sự, vì $A$ có thể được thay bằng bất kỳ vật nào đẳng cấu với nó. Vậy thoạt nhìn $\operatorname{Sub}(X)$ là một lớp các lớp. Trong bốn ví dụ trên, nó song ánh với một tập.
@@ -92,7 +92,7 @@ Về tính duy nhất, cho $f, g \colon M \to Y$, và cho $e \colon E \to M$ là
 $$ m \circ e \circ v^{-1} \circ n_i = m_i \circ n_i = m , $$
 nên $e \circ v^{-1} \circ n_i = 1_M$, vì $m$ là một đơn cấu. Vậy $f = f \circ e \circ v^{-1} \circ n_i = g \circ e \circ v^{-1} \circ n_i = g$.
 
-Về sự tồn tại, cho $Y$ là một vật. Cho $J$ là tập các cặp $(q, h)$ với $q \in Q$ và $h \colon Y \to q$. Cho $j \colon Y \to \prod_{(q, h) \in J} q$ có các thành phần $h$, và cho $k \colon P \to \prod_{(q, h) \in J} q$ có các thành phần $\pi_q$. Nếu $j \circ a = j \circ b$, thì $h \circ a = h \circ b$ với mọi $(q, h) \in J$, nên $a = b$, vì $Q$ đối tách. Vậy $j$ là một đơn cấu. Cho $(V, v_1, v_2)$ là một tích thớ của $k$ và $j$, với $v_1 \colon V \to P$ và $v_2 \colon V \to Y$. Theo @prop:lim-mono-pullback, $v_1$ là một đơn cấu, nên $[m] \le [v_1]$, và $m = v_1 \circ w$ với một $w$ nào đó. Khi đó ta có cấu xạ $v_2 \circ w \colon M \to Y$.
+Về sự tồn tại, cho $Y$ là một vật. Cho $J$ là tập các cặp $(q, h)$ với $q \in Q$ và $h \colon Y \to q$. Cho $j \colon Y \to \prod_{(q, h) \in J} q$ có các thành phần $h$, và cho $k \colon P \to \prod_{(q, h) \in J} q$ có các thành phần $\pi_q$. Nếu $j \circ a = j \circ b$, thì $h \circ a = h \circ b$ với mọi $(q, h) \in J$, nên $a = b$, vì $Q$ đối tách. Vậy $j$ là một đơn cấu. Cho $(V, v_1, v_2)$ là một tích thớ của $k$ và $j$, với $v_1 \colon V \to P$ và $v_2 \colon V \to Y$. Theo @prop:lim-mono-pullback, $v_1$ là một đơn cấu, nên $[m] \le [v_1]$, và $m = v_1 \circ w$ với một $w$ nào đó. Khi đó $v_2 \circ w$ là một cấu xạ từ $M$ đến $Y$, nên $Y$ nhận một cấu xạ từ $M$.
 :::
 
 ::: theorem thm:aft-special (Định lý hàm tử liên hợp đặc biệt)

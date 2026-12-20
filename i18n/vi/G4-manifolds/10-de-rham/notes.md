@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/10-de-rham/notes.md
-source_hash: "add11e86"
+source_hash: "d7007713"
 translator: agent
 reviewed_by: ""
 ---

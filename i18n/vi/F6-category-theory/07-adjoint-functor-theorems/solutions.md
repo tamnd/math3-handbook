@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-category-theory/07-adjoint-functor-theorems/solutions.md
-source_hash: "765063a0"
+source_hash: "7216b264"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Phạm trù $\mathsf{CRing}$ đầy đủ: tích được lấy theo từng tọ
 :::
 
 ::: solution exr:aft-monoid-complete
-Một tích của các bản sao của vật $\ast$ đánh chỉ số bởi một tập $I$ là một tập cấu xạ $M$ với $I$ phép chiếu, sao cho $m \mapsto (p_i \circ m)_i$ là một song ánh $M \to M^I$. Với $M$ hữu hạn có $|M| \ge 2$ và $|I| = 2$, điều này sẽ cho $|M| = |M|^2$, điều không thể xảy ra. Với $M$ vô hạn và $|I| = |M|$, nó sẽ cho $|M| = |M|^{|M|} \ge 2^{|M|}$, mâu thuẫn với @thm:cantor-power-set. Trong cả hai trường hợp, $M$ không đầy đủ, như @thm:aft-freyd-preorder dự đoán, vì $M$ nhỏ và không phải là một tiền thứ tự.
+Một tích của các bản sao của vật $\ast$ đánh chỉ số bởi một tập $I$ là một tập cấu xạ $M$ với các phép chiếu $p_i$, $i \in I$, sao cho $m \mapsto (p_i \circ m)_i$ là một song ánh $M \to M^I$. Với $M$ hữu hạn có $|M| \ge 2$ và $|I| = 2$, điều này sẽ cho $|M| = |M|^2$, điều không thể xảy ra. Với $M$ vô hạn và $|I| = |M|$, nó sẽ cho $|M| = |M|^{|M|} \ge 2^{|M|}$, mâu thuẫn với @thm:cantor-power-set. Trong cả hai trường hợp, $M$ không đầy đủ, như @thm:aft-freyd-preorder dự đoán, vì $M$ nhỏ và không phải là một tiền thứ tự.
 :::
 
 ::: solution exr:aft-ab-solution-set
