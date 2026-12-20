@@ -8,7 +8,7 @@ Gauss built the theory of binary quadratic forms in Section V of the *Disquisiti
 
 Kronecker saw that the singular moduli generate abelian extensions of imaginary quadratic fields, and he hoped to build all of them in this way. Weber's *Lehrbuch der Algebra* worked out the theory of the class polynomials and tabulated many singular moduli [@weber1908]. Deuring classified the endomorphism rings in 1941 [@deuring1941], and later he described how a CM curve reduces modulo $p$.
 
-Heegner solved the class number one problem in 1952 [@heegner1952], but his paper was not accepted at first. Baker and Stark gave independent proofs in 1966 and 1967 [@stark1967]. Stark then showed in 1969 that Heegner's proof was correct after all.
+Heegner solved the class number one problem in 1952 [@heegner1952], but his paper was not accepted at first. Baker and Stark gave independent proofs in 1966 and 1967 [@baker1966; @stark1967]. Stark then showed in 1969 that Heegner's proof was correct after all.
 
 ## Other books
 

@@ -6,7 +6,7 @@ Chapter 6 counted the points of $y^2 = x^3 - x$ over $\mathbb{F}_p$ for $p \equi
 
 ## Frobenius and [i]
 
-Let $p$ be an odd prime and $E : y^2 = x^3 - x$ over $\mathbb{F}_p$, with discriminant $64 \neq 0$. Fix $i \in \mathbb{F}_{p^2}$ with $i^2 = -1$. The formula $[i](x, y) = (-x, iy)$ defines an endomorphism of $E$ over $\overline{\mathbb{F}}_p$, and the argument of Chapter 9 gives $[i]^2 = [-1]$ and $\deg(a + b[i]) = a^2 + b^2$ (@sec:isog-endomorphisms). Both use only the group law, so they hold in every characteristic other than 2. Let $\varphi(x, y) = (x^p, y^p)$ be the Frobenius endomorphism (@def:ecff-frobenius). Then
+Let $p$ be an odd prime and $E : y^2 = x^3 - x$ over $\mathbb{F}_p$, with discriminant $64 \neq 0$. Fix $i \in \mathbb{F}_{p^2}$ with $i^2 = -1$. The formula $[i](x, y) = (-x, iy)$ defines an endomorphism of $E$ over $\overline{\mathbb{F}}_p$, and the argument of Chapter 9 gives $[i]^2 = [-1]$ and $\deg(a + b[i]) = a^2 + b^2$ (@sec:isog-endomorphisms). The relation $[i]^2 = [-1]$ is immediate from the formula, and the degree formula follows from part 1 of @thm:isog-endomorphism-classification with $t = 0$. Both hold in every characteristic other than 2. Let $\varphi(x, y) = (x^p, y^p)$ be the Frobenius endomorphism (@def:ecff-frobenius). Then
 $$ \varphi[i](x, y) = \bigl((-x)^p, \ (iy)^p\bigr) = (-x^p, \ i^p y^p) . $$
 Since $i^p = i \cdot (i^2)^{(p - 1)/2} = (-1)^{(p - 1)/2} i$, there are two cases.
 
@@ -58,7 +58,7 @@ Take $p = 13$ by hand. Since $13 = 3^2 + 2^2$, the candidates with $B$ even are 
 The Frobenius endomorphisms $\varphi = A \pm B[i]$ of $y^2 = x^3 - x$ over $\mathbb{F}_p$, drawn as the Gaussian integers $A \pm Bi$, for the 21 primes $p \equiv 1 \pmod 4$ below 200. The 42 filled dots lie on circles of radius $\sqrt{p}$, drawn for $p = 5$, $13$ and $197$. Small grey dots mark the points of $1 + (2 + 2i)\mathbb{Z}[i]$ in the window, and every filled dot is one of them.
 :::
 
-The points with $A$ odd, $B$ even and $A + B \equiv 1 \pmod 4$ are $1 + (2 + 2i)\mathbb{Z}[i]$, since $1 + (2 + 2i)(u + vi) = (1 + 2u - 2v) + (2u + 2v)i$. So the theorem says $\varphi \equiv 1$ modulo $2 + 2i$, of norm 8. @exr:cmul-gaussian-factor derives this a second way, through the isogeny $2 + 2[i]$.
+The points with $A$ odd, $B$ even and $A + B \equiv 1 \pmod 4$ are $1 + (2 + 2i)\mathbb{Z}[i]$, since $1 + (2 + 2i)(u + vi) = (1 + 2u - 2v) + (2u + 2v)i$, and conversely each such $A + Bi$ arises from the integers $u = (A + B - 1)/4$ and $v = (B - A + 1)/4$. So the theorem says $\varphi \equiv 1$ modulo $2 + 2i$, of norm 8. @exr:cmul-gaussian-factor derives this a second way, through the isogeny $2 + 2[i]$.
 
 ## The curve y^2 = x^3 + 1
 

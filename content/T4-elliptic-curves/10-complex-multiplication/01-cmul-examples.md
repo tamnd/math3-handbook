@@ -27,7 +27,7 @@ When $\omega\Lambda = \Lambda$, the substitution $\lambda = \omega\mu$ permutes 
 
 The same holds for every curve over $\mathbb{C}$. By @thm:ctor-maps the holomorphic maps $\mathbb{C}/\Lambda \to \mathbb{C}/\Lambda$ that fix 0 are the maps $z \mapsto \alpha z$ with $\alpha\Lambda \subseteq \Lambda$. Each of them is given by rational functions, and every endomorphism comes from one of them [@silverman2009, Theorem VI.4.1]. So, as in the proof of part 3 of @thm:isog-endomorphism-classification,
 $$ \operatorname{End}(E) \cong R(\Lambda) = \{ \alpha \in \mathbb{C} : \alpha\Lambda \subseteq \Lambda \} , $$ {#eq:cmul-end-lattice}
-and the endomorphism $\alpha$ has degree $[\Lambda : \alpha\Lambda] = |\alpha|^2$ by the remark after @thm:ctor-maps. Since $R(c\Lambda) = R(\Lambda)$, we may take $\Lambda = \Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$ with $\tau$ in the upper half plane $\mathbb{H}$.
+and the endomorphism $\alpha$ has degree $[\Lambda : \alpha\Lambda] = |\alpha|^2$ by the remark after @thm:ctor-maps and @thm:isog-kernel-degree, since every isogeny is separable in characteristic 0. Since $R(c\Lambda) = R(\Lambda)$, we may take $\Lambda = \Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$ with $\tau$ in the upper half plane $\mathbb{H}$.
 
 ::: lemma lem:cmul-quadratic-tau (Extra multipliers)
 Let $\tau \in \mathbb{H}$. Then $R(\Lambda_\tau) \neq \mathbb{Z}$ if and only if $a\tau^2 + b\tau + c = 0$ for some integers $a, b, c$ with $a \neq 0$. In that case $a\tau \in R(\Lambda_\tau)$.

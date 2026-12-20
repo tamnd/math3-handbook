@@ -109,7 +109,7 @@ The roots $\tau_f$ of the 132 primitive reduced forms of the 50 discriminants $-
 
 @fig:cmul-class-numbers plots $h(D)$ for $-2000 \le D \le -3$. Exactly 13 of these discriminants have class number 1:
 $$ D = -3, -4, -7, -8, -11, -12, -16, -19, -27, -28, -43, -67, -163 . $$ {#eq:cmul-class-one-list}
-A search with `ClassNumber` up to $|D| = 5000$ finds no others. Section 10.4 states that there are none at all.
+The figure and a search up to $|D| = 5000$ find no others. Section 10.4 states that there are none at all.
 
 ::: figure fig:cmul-class-numbers {fig=t4-cmul-class-numbers width=0.95}
 The class number $h(D)$ for the 1000 discriminants $-2000 \le D \le -3$, plotted against $|D|$. The 13 discriminants with $h(D) = 1$ are ringed, the last at $|D| = 163$. The largest value is $h(-1991) = 56$.

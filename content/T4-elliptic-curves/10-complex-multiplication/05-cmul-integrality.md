@@ -65,7 +65,7 @@ $$ |R| \le x^2e^{4\pi}\sum_{n \ge 2} c_ne^{-2\pi n} < 449 \cdot e^{4\pi} \cdot x
 So $\varepsilon = 196884x - R$ lies strictly between 0 and $10^{-12}$.
 :::
 
-The proposition does not name the integer. A computation to 20 digits does, and so does `J` (@fig:cmul-q-series):
+The proposition does not name the integer. A computation to 35 digits does, and so does `J` (@fig:cmul-q-series):
 $$ e^{\pi\sqrt{163}} = 262537412640768743.99999999999925\ldots , \qquad j(\tau) = -640320^3 . $$
 
 ::: figure fig:cmul-q-series {fig=t4-cmul-q-series width=0.85}

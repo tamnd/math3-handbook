@@ -99,7 +99,7 @@ Gauss's tables of forms suggested that the list @eq:cmul-class-one-list is compl
 Let $D < 0$ with $D \equiv 0, 1 \pmod 4$. Then $h(D) = 1$ if and only if $D$ is one of the 13 discriminants $-3$, $-4$, $-7$, $-8$, $-11$, $-12$, $-16$, $-19$, $-27$, $-28$, $-43$, $-67$ and $-163$.
 :::
 
-We do not prove this theorem. One direction is the finite check of Section 10.3. Heegner [@heegner1952], Baker and Stark [@stark1967] proved the other, as the Notes tell.
+We do not prove this theorem. One direction is the finite check of Section 10.3. Heegner [@heegner1952], Baker [@baker1966] and Stark [@stark1967] proved the other, as the Notes tell.
 
 | $D$ | $\tau_f$ | $j(\tau_f)$ |
 | --- | --- | --- |
