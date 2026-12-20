@@ -34,11 +34,11 @@ def condition(c):
            yticklabels=[r"10^{5}", r"10^{10}", r"10^{15}", r"10^{20}", r"10^{25}"], zero="1", over=0.3)
     c.segment((0, LOG_U), (10.8, LOG_U), color="muted", width=0.5, dash="dashed")
     c.label((0.2, LOG_U), r"1/u = 2^{52}", pos="above right", color="muted", size="footnotesize")
-    for ys, col, text, at in ((RAW, "series1", r"\text{raw powers}", 7.6),
-                              (UNIT, "series2", r"\text{mapped onto } [-1, 1]", 7.6)):
+    for ys, col, text, at in ((RAW, "series1", r"\text{raw powers}", 7),
+                              (UNIT, "series2", r"\text{mapped onto } [-1, 1]", 7)):
         pts = [(d, np.log10(k)) for d, k in zip(D, ys)]
         c.polyline(pts, color=col)
         for p in pts:
             c.point(p, color=col, r=1.3)
-        c.label((at, np.log10(ys[int(at) - 1])), text, pos="above left" if col == "series1" else "above",
+        c.label((at, np.log10(ys[int(at) - 1])), text, pos="left" if col == "series1" else "above",
                 color=col, size="footnotesize")

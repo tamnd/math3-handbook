@@ -38,4 +38,5 @@ def quantile(c):
     for k, t in enumerate(TAUS):
         a, b, _, _ = LINES[t]
         c.curve([(1.5, a + 1.5 * b), (5.25, a + 5.25 * b)], color=f"series{k + 1}", width=1.1)
-        c.label((5.25, a + 5.25 * b), rf"\tau = {t}", pos="right", color=f"series{k + 1}", size="footnotesize")
+        c.label((5.27, a + 5.25 * b + 2.2 * (k - 1)), rf"\tau = {t}", pos="right", color=f"series{k + 1}",
+                size="footnotesize")

@@ -28,5 +28,4 @@ def opening(c):
     for w, y in zip(WK, MPG):
         c.point((w, y), color="muted", r=0.9)
     c.curve([(1.5, B[0] + B[1] * 1.5), (5.25, B[0] + B[1] * 5.25)], color="accent")
-    c.label((4.0, B[0] + B[1] * 4.0), r"\hat y = 46.22 - 7.647\,w", pos="above right", color="accent",
-            size="footnotesize")
+    c.label((3.6, 40), r"\hat y = 46.22 - 7.647\,w", pos="right", color="accent", size="footnotesize")

@@ -35,5 +35,5 @@ def robust(c):
         c.point((x, y), color="ink", r=1.5, hollow=True)
     c.segment((0, LS[0]), (10.3, LS[0] + 10.3 * LS[1]), color="ink", width=0.7, dash="dashed")
     c.curve([(0, HU[0]), (10.3, HU[0] + 10.3 * HU[1])], color="accent")
-    c.label((10.3, HU[0] + 10.3 * HU[1]), r"\text{Huber}", pos="above left", color="accent", size="footnotesize")
-    c.label((10.3, LS[0] + 10.3 * LS[1]), r"\text{least squares}", pos="below left", size="footnotesize")
+    c.label((4.4, HU[0] + 4.4 * HU[1]), r"\text{Huber}", pos="above left", color="accent", size="footnotesize")
+    c.label((4.6, LS[0] + 4.6 * LS[1]), r"\text{least squares}", pos="below right", size="footnotesize")

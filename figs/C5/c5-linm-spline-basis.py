@@ -28,12 +28,12 @@ ALT = ("A plot of seven bell-shaped and corner curves over horsepower from 46 to
 
 @figure("c5-linm-spline-basis", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def spline_basis(c):
-    c.axes(40, 240, 0, 1.12, xlabel=r"\text{horsepower}", ylabel="",
-           xticks=[46, 75, 93, 125, 230], yticks=[0.5, 1], origin=(40, 0), zero="0", over=8)
+    c.axes(40, 240, 0, 112, xlabel=r"\text{horsepower}", ylabel="", xticks=[46, 75, 93, 125, 230],
+           yticks=[50, 100], yticklabels=["0.5", "1"], origin=(40, 0), zero="0", over=8)
     for k in [46, 75, 93, 125, 230]:
-        c.segment((k, 0), (k, 1.05), color="muted", width=0.4, dash="dashed")
+        c.segment((k, 0), (k, 105), color="muted", width=0.4, dash="dashed")
     for j in range(7):
         col = "series1" if j % 2 == 0 else "series2"
-        c.curve(list(zip(X, B[:, j])), color=col, width=1.0)
-        top = B[:, j].max()
+        c.curve(list(zip(X, 100 * B[:, j])), color=col, width=1.0)
+        top = 100 * B[:, j].max()
         c.label((PEAK[j], top), rf"B_{{{j}}}", pos="above", color=col, size="scriptsize")
