@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.46pt" height="133.23pt" viewBox="0 0 337.46 133.23">
 <!-- figure s20-igs-perpetuity from figs/S20/s20-igs-perpetuity.py, function perpetuity; fig:igs-perpetuity -->
-<metadata id="m3-figure">{"name": "s20-igs-perpetuity", "source": "figs/S20/s20-igs-perpetuity.py", "function": "perpetuity", "labels": ["fig:igs-perpetuity"], "sha256": "0327169f15e60b1324e633a941105aec042bfe5ad3b637c5c773a9c48a3b9f42", "alt": "Two graphs for years 1 to 40. Left: bars of the present values of 100 a year at 5 percent, starting at about 95 and shrinking to about 14. Right: their running total, a curve that rises steeply at first and then slowly, reaching about 1716 after 40 years, below a dashed line at 2000."}</metadata>
+<metadata id="m3-figure">{"name": "s20-igs-perpetuity", "source": "figs/S20/s20-igs-perpetuity.py", "function": "perpetuity", "labels": ["fig:igs-perpetuity"], "sha256": "19d9f0f8f4c8e170de854468d0972aa19d1060a49fd85948ec352b7cf29cef85", "alt": "Two graphs for years 1 to 40. Left: bars of the present values of 100 a year at 5 percent, starting at about 95 and shrinking to about 14. Right: their running total, a curve that rises steeply at first and then slowly, reaching about 1716 after 40 years, below a dashed line at 2000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -201,10 +201,10 @@
 <use xlink:href="#glyph-1-1" x="193.578" y="11.342"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="302.897" y="29.776"/>
-<use xlink:href="#glyph-1-6" x="306.581" y="29.776"/>
-<use xlink:href="#glyph-1-0" x="310.266" y="29.776"/>
-<use xlink:href="#glyph-1-7" x="313.951" y="29.776"/>
+<use xlink:href="#glyph-1-0" x="302.897" y="18.367"/>
+<use xlink:href="#glyph-1-6" x="306.581" y="18.367"/>
+<use xlink:href="#glyph-1-0" x="310.266" y="18.367"/>
+<use xlink:href="#glyph-1-7" x="313.951" y="18.367"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="252.07" y="125.365"/>

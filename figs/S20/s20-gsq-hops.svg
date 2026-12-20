@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.27pt" height="111.34pt" viewBox="0 0 377.27 111.34">
 <!-- figure s20-gsq-hops from figs/S20/s20-gsq-hops.py, function hops; fig:gsq-hops -->
-<metadata id="m3-figure">{"name": "s20-gsq-hops", "source": "figs/S20/s20-gsq-hops.py", "function": "hops", "labels": ["fig:gsq-hops"], "sha256": "097bb63e6fb1c68383270b058b19ef794b4f97c66a17cc008df8e9d6de293135", "alt": "A number line from minus 10 to 18. Dots at 16, minus 8, 4, minus 2, 1, minus one half and one quarter. Arcs join them in this order, in turn above and below the line, each crossing 0 and each about half as long as the one before."}</metadata>
+<metadata id="m3-figure">{"name": "s20-gsq-hops", "source": "figs/S20/s20-gsq-hops.py", "function": "hops", "labels": ["fig:gsq-hops"], "sha256": "9bd7926b7f05b6804cde0de92a7f7a04e5b1e868aae546169b1a5056aa53e993", "alt": "A number line from minus 10 to 18. Dots at 16, minus 8, 4, minus 2, 1, minus one half and one quarter. Arcs join them in this order, in turn above and below the line, each crossing 0 and each about half as long as the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,10 +136,12 @@
 <use xlink:href="#glyph-0-0" x="82.701" y="78.038"/>
 <use xlink:href="#glyph-0-5" x="87.194" y="78.038"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 116.53 72.32 L 107.82 72.32 C 107.27 72.32 106.83 72.77 106.83 73.31 L 106.83 78.55 C 106.83 79.09 107.27 79.54 107.82 79.54 L 116.53 79.54 C 117.07 79.54 117.52 79.09 117.52 78.55 L 117.52 73.31 C 117.52 72.77 117.07 72.32 116.53 72.32 Z M 116.53 72.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="108.317" y="78.038"/>
 <use xlink:href="#glyph-0-6" x="112.809" y="78.038"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 139.93 72.32 L 135.71 72.32 C 135.16 72.32 134.72 72.77 134.72 73.31 L 134.72 78.6 C 134.72 79.15 135.16 79.59 135.71 79.59 L 139.93 79.59 C 140.47 79.59 140.91 79.15 140.91 78.6 L 140.91 73.31 C 140.91 72.77 140.47 72.32 139.93 72.32 Z M 139.93 72.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="136.207" y="78.038"/>
 </g>
