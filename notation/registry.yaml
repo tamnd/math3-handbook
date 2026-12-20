@@ -3259,6 +3259,8 @@ symbols:
     local:
       - scope: A5
         meaning: the power sum x_1^k + ... + x_n^k
+      - scope: N7/04-hahn-banach
+        meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -5921,6 +5923,15 @@ symbols:
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
+    volume: N7
+  # N7 Functional Analysis, Chapter 4
+  - latex: 'X^{**}'
+    meaning: the bidual of a normed space X, the dual of its dual
+    concept: normed-bidual
+    volume: N7
+  - latex: 'J'
+    meaning: the canonical embedding of a normed space X into its bidual, (Jx)(f) = f(x)
+    concept: canonical-embedding-bidual
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
