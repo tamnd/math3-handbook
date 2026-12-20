@@ -5161,3 +5161,66 @@
     vi: [hàm tính được theo giới hạn]
   home: F5/10-arithmetical-hierarchy/06-ahier-limit
   prerequisites: [decidable-set, indicator-function]
+- id: many-one-degree
+  term:
+    en: m-degree
+    vi: bậc m
+  forms:
+    en: [m-degrees, many-one degree, many-one degrees, m-equivalent]
+    vi: [các bậc m, tương đương m]
+  home: F5/11-turing-degrees/01-tdeg-m-degrees
+  prerequisites: [many-one-reduction]
+- id: productive-set
+  term:
+    en: productive
+    vi: sản sinh
+  forms:
+    en: [productive set, productive sets, productive function]
+    vi: [tập sản sinh, hàm sản sinh]
+  home: F5/11-turing-degrees/02-tdeg-creative
+  prerequisites: [computably-enumerable-set]
+- id: creative-set
+  term:
+    en: creative
+    vi: sáng tạo
+  forms:
+    en: [creative set, creative sets]
+    vi: [tập sáng tạo]
+  home: F5/11-turing-degrees/02-tdeg-creative
+  prerequisites: [productive-set, halting-set]
+- id: simple-set
+  term:
+    en: simple
+    vi: đơn
+  forms:
+    en: [simple set, simple sets]
+    vi: [tập đơn]
+  home: F5/11-turing-degrees/04-tdeg-simple
+  prerequisites: [computably-enumerable-set, creative-set]
+- id: turing-degree
+  term:
+    en: Turing degree
+    vi: bậc Turing
+  forms:
+    en: [Turing degrees, degree of unsolvability, c.e. degree, c.e. degrees]
+    vi: [các bậc Turing, bậc khả liệt kê]
+  home: F5/11-turing-degrees/05-tdeg-degrees
+  prerequisites: [turing-reducible, turing-jump]
+- id: priority-method
+  term:
+    en: priority method
+    vi: phương pháp ưu tiên
+  forms:
+    en: [priority construction, priority argument]
+    vi: [cách dựng ưu tiên]
+  home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
+  prerequisites: [turing-degree, computably-enumerable-set, use-principle]
+- id: finite-injury
+  term:
+    en: finite injury
+    vi: tổn thương hữu hạn
+  forms:
+    en: [finite-injury method, finite injury method]
+    vi: [phương pháp tổn thương hữu hạn]
+  home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
+  prerequisites: [priority-method]

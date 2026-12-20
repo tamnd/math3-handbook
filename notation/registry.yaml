@@ -120,6 +120,9 @@ symbols:
     meaning: the zero vector
     concept: zero-vector
     volume: A1
+    local:
+      - scope: F5/11-turing-degrees
+        meaning: the Turing degree of the decidable sets, the least degree
   - latex: '\operatorname{span}(.)'
     meaning: the span of a list of vectors
     concept: span
@@ -301,6 +304,8 @@ symbols:
     local:
       - scope: D11/12-games
         meaning: the nim-sum of two natural numbers, their binary digits added without carry
+      - scope: F5/11-turing-degrees
+        meaning: the join of two sets, A on the even numbers and B on the odd numbers
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -1486,6 +1491,8 @@ symbols:
         scope: G4/10-de-rham
       - meaning: the degree of a loop in the circle, or of a loop in the plane without the origin
         scope: G5/02-fundamental-group
+      - scope: F5/11-turing-degrees
+        meaning: the Turing degree of a set A, the class of the sets B with B equiv_T A
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -5685,6 +5692,17 @@ symbols:
     volume: F5
   - latex: '\mathrm{Tr}_{\Sigma_n}'
     meaning: the codes of the true Sigma_n sentences
+    volume: F5
+  # F5 Computability, Chapter 11
+  - latex: '\deg_m(.)'
+    meaning: the m-degree of a set A, the class of the sets B with B equiv_m A
+    concept: many-one-degree
+    volume: F5
+  - latex: '\mathrm{Thm}_T'
+    meaning: the set of the codes of the theorems of a theory T
+    volume: F5
+  - latex: '\varphi^\tau_e'
+    meaning: the run of oracle program e with the answers of a finite string tau
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
