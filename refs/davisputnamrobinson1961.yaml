@@ -1,0 +1,11 @@
+key: davisputnamrobinson1961
+type: article
+authors: [Martin Davis, Hilary Putnam, Julia Robinson]
+title: The decision problem for exponential Diophantine equations
+journal: Annals of Mathematics
+volume: 74
+year: 1961
+pages: 425-436
+doi: 10.2307/1970289
+open: false
+note: Proves that every recursively enumerable set is exponential Diophantine, by removing the bounded universal quantifier of the normal form with the Chinese remainder theorem.

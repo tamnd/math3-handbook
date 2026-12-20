@@ -1,0 +1,9 @@
+title: "Mở rộng Kan"
+budget: 28
+concepts: [left-kan-extension, right-kan-extension, pointwise-kan-extension, density-theorem, coend]
+figures: [f6-kan-induced, f6-kan-left, f6-kan-right, f6-kan-comma, f6-kan-adjoints, f6-kan-density, f6-kan-yoneda-extension, f6-kan-coend]
+sources: [kan1958, maclane1998, gabrielulmer1971, riehl2016, mathlib2026]
+source: content/F6-category-theory/11-kan-extensions/chapter.yaml
+source_hash: "34c604d2"
+translator: agent
+reviewed_by: ""

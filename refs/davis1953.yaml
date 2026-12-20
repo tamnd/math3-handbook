@@ -1,0 +1,11 @@
+key: davis1953
+type: article
+authors: [Martin Davis]
+title: Arithmetical problems and recursively enumerable predicates
+journal: Journal of Symbolic Logic
+volume: 18
+year: 1953
+pages: 33-41
+doi: 10.2307/2266325
+open: false
+note: Shows that every recursively enumerable set has a normal form with existential quantifiers and one bounded universal quantifier in front of a polynomial equation, and conjectures that the bounded quantifier can be removed.

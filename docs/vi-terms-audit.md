@@ -1290,6 +1290,28 @@ F6 Chapter 10 (monoidal and cartesian closed categories) chose these words. The 
 | application; substitution; internal language | phép áp dụng; phép thế; ngôn ngữ nội tại |
 | proof term (registry); term | hạng thức chứng minh; số hạng |
 
+F6 Chapter 11 (Kan extensions) chose these words. The registry gives mở rộng Kan trái, mở rộng Kan phải, mở rộng Kan theo điểm, định lý trù mật and đối mút.
+
+| English | Vietnamese |
+|---|---|
+| Kan extension; Lan, Ran (in math); absolute Kan extension | mở rộng Kan; Lan, Ran; mở rộng Kan tuyệt đối |
+| restriction along $K$; precomposition | thu hẹp dọc theo $K$; hợp thành trước |
+| induced G-set, coinduced G-set; induction | $G$-tập cảm sinh, $G$-tập đối cảm sinh; phép cảm sinh |
+| induced representation; Frobenius reciprocity | biểu diễn cảm sinh; luật thuận nghịch Frobenius |
+| equivariant map; free G-set; trivial action; right G-set | ánh xạ đẳng biến; $G$-tập tự do; tác động tầm thường; $G$-tập phải |
+| up to (a relation); up to isomorphism | lấy thương theo; sai khác một đẳng cấu |
+| coproduct injection, coprojection; subset inclusion | phép nhúng; phép bao hàm (as in F6 Chapter 5) |
+| end, coend; wedge, cowedge; universal cowedge | mút, đối mút; nêm, đối nêm; đối nêm phổ dụng |
+| dinatural; balanced product | song tự nhiên; tích cân bằng |
+| dense; codensity | trù mật; đối trù mật |
+| Yoneda extension; covariant Yoneda lemma | mở rộng Yoneda; bổ đề Yoneda hiệp biến |
+| cocompletion; free cocompletion; locally presentable category | đối đầy đủ hóa; đối đầy đủ hóa tự do; phạm trù trình bày được địa phương |
+| nerve; realization; geometric realization | thần kinh; hiện thực hóa; hiện thực hình học |
+| simplicial set; simplex category; standard n-simplex; singular complex | tập đơn hình; phạm trù đơn hình; $n$-đơn hình chuẩn; phức kỳ dị |
+| faces, degeneracies; loop (at a point) | các mặt, các suy biến; vòng |
+| full subposet; permutation module | tập sắp thứ tự bộ phận con đầy; môđun hoán vị |
+| cone point, apex; compatible family | đỉnh nón, đỉnh; họ tương thích |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.

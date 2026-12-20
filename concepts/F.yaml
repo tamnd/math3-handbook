@@ -5759,3 +5759,47 @@
     vi: [xác suất dừng]
   home: F5/12-kolmogorov-complexity/05-kolm-prefix
   prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]
+- id: diophantine-set
+  term:
+    en: Diophantine set
+    vi: tập Diophantus
+  forms:
+    en: [Diophantine relation, Diophantine sets, Diophantine relations]
+    vi: [quan hệ Diophantus, các tập Diophantus]
+  home: F5/13-hilberts-tenth-problem/01-mrdp-problem
+  prerequisites: [diophantine-equation]
+- id: mrdp-theorem
+  term:
+    en: MRDP theorem
+    vi: định lý MRDP
+  forms:
+    en: [Matiyasevich's theorem, theorem of Matiyasevich, Robinson, Davis and Putnam]
+    vi: [định lý Matiyasevich]
+  home: F5/13-hilberts-tenth-problem/02-mrdp-goal
+  prerequisites: [diophantine-set, computably-enumerable-set]
+- id: universal-diophantine-equation
+  term:
+    en: universal Diophantine equation
+    vi: phương trình Diophantus phổ dụng
+  forms:
+    en: [universal Diophantine equations]
+  home: F5/13-hilberts-tenth-problem/02-mrdp-goal
+  prerequisites: [mrdp-theorem]
+- id: pell-sequence
+  term:
+    en: Pell sequence
+    vi: dãy Pell
+  forms:
+    en: [Pell sequences]
+    vi: [các dãy Pell]
+  home: F5/13-hilberts-tenth-problem/03-mrdp-pell
+  prerequisites: [pell-equation]
+- id: exponential-diophantine
+  term:
+    en: exponential Diophantine relation
+    vi: quan hệ Diophantus mũ
+  forms:
+    en: [exponential Diophantine, exponential Diophantine relations, exponential Diophantine set]
+    vi: [Diophantus mũ]
+  home: F5/13-hilberts-tenth-problem/04-mrdp-exponential
+  prerequisites: [diophantine-set]

@@ -1,0 +1,11 @@
+key: jones1982
+type: article
+authors: [James P. Jones]
+title: Universal Diophantine equation
+journal: Journal of Symbolic Logic
+volume: 47
+year: 1982
+pages: 549-571
+doi: 10.2307/2273588
+open: false
+note: Gives explicit universal Diophantine equations and the trade-off between the number of unknowns and the degree, among them 9 unknowns, and degree 4 with 58 unknowns.
