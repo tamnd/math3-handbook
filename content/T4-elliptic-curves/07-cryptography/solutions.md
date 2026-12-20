@@ -107,7 +107,7 @@ With $u = \ln n$, $\log_2 L_n[1/3, c] = c\, u^{1/3} (\ln u)^{2/3} / \ln 2$ with 
 ::: solution exr:eccr-ecm-compute
 `TestECMTwelveDigits` in `examples/T4/ecc` runs this. The curves $a = 1, \dots, 16$ fail: for each, the order of $P$ modulo $p$ and modulo $q$ has a prime factor above $10^4$. The curve $a = 17$ splits $n$ at $k = 6329$, after 17 curves, and gives $p$. Modulo $p$ the order of $P$ is
 $$ 100000136674 = 2 \cdot 1399 \cdot 5647 \cdot 6329 , $$
-which lies in the Hasse interval of Chapter 6 and so is $\#E(\mathbb{F}_p)$. Its largest prime is 6329, so $6329!P = O$ modulo $p$ but $6328!P$ is not. Modulo $q$ the order of $P$ is $2 \cdot 3 \cdot 13 \cdot 241 \cdot 26598541$, with a prime above $10^4$. So only $p$ divides the denominator.
+which lies in the interval of @thm:ecff-hasse and so is $\#E(\mathbb{F}_p)$. Its largest prime is 6329, so $6329!P = O$ modulo $p$ but $6328!P$ is not. Modulo $q$ the order of $P$ is $2 \cdot 3 \cdot 13 \cdot 241 \cdot 26598541$, with a prime above $10^4$. So only $p$ divides the denominator.
 :::
 
 ::: solution exr:eccr-ladder-proof
@@ -135,13 +135,13 @@ Since $1 \leq k < N$ and $N$ is the order of $G$, $X = kG \neq O$, and $x(X) \bm
 
 (b) The map $y \mapsto y^2 + y$ is additive over $\mathbb{F}_2$, with kernel $\{0, 1\}$. So its image has $q/2$ elements, and each value in the image has two preimages. The trace satisfies $\operatorname{Tr}(y^2) = \operatorname{Tr}(y)$, so $\operatorname{Tr}(y^2 + y) = 0$ and the image lies in the kernel of $\operatorname{Tr}$. The trace is a nonzero polynomial of degree $2^{m-1} < q$, so it is not identically 0, and its kernel has $q/2$ elements. So the image is exactly the kernel.
 
-(c) By (b), $x$ gives two points when $\operatorname{Tr}(x^3) = 0$ and none otherwise. By (a), $x^3$ runs over $\mathbb{F}_q$ as $x$ does. So there are $2 \cdot q/2 = q$ affine points, and $\#E(\mathbb{F}_q) = q + 1$. The curve is nonsingular, since the partial derivative in $y$ is $2y + 1 = 1 \neq 0$.
+(c) By (b), $x$ gives two points when $\operatorname{Tr}(x^3) = 0$ and none otherwise. By (a), $x^3$ runs over $\mathbb{F}_q$ as $x$ does. So there are $2 \cdot q/2 = q$ affine points, and $\#E(\mathbb{F}_q) = q + 1$. The curve is nonsingular, since the partial derivative in $y$ is $2y + 1 = 1 \neq 0$. Its trace of Frobenius is $q + 1 - \#E(\mathbb{F}_q) = 0$, and $2 \mid 0$, so $E$ is supersingular.
 
 (d) The order $N$ of a base point divides $q + 1$, which divides $q^2 - 1$. So the Weil pairing maps the logarithm problem in $E(\mathbb{F}_q)$ into $\mathbb{F}_{q^2}^\times$ [@washington2008, Chapter 5]. There index calculus runs in subexponential time, so this curve gives far less security than its size suggests.
 :::
 
 ::: solution exr:eccr-ecm-fixed-order
-(a) Let $f(x) = x^3 - x$, so $f(-x) = -f(x)$. As $p \equiv 3 \pmod 4$, $-1$ is not a square modulo $p$. For $x \notin \{0, 1, -1\}$, $f(x) \neq 0$, so exactly one of $f(x)$ and $f(-x)$ is a square. Then one of $x$ and $-x$ gives two points and the other none. The $(p - 3)/2$ pairs $\{x, -x\}$ give $p - 3$ points. The three roots of $f$ give three points, and $O$ is one more. In all there are $p + 1$ points.
+(a) By @prop:ecff-x3-minus-x, $\#E(\mathbb{F}_p) = p + 1$. The order of $P$ modulo $p$ divides the group order, so it divides $p + 1$ and hence $B!$. The discriminant of the curve is 64, prime to $p$. So @thm:eccr-ecm-works applies: step 4 meets a denominator $d$ with $\gcd(d, n) > 1$, or it reaches $Q = O$ modulo $n$.
 
-(b) On this curve the order of $P$ divides $p + 1$, so the method finds $p$ only when $p + 1$ is smooth enough. That is a fixed condition on $p$, like the condition on $p - 1$ in Pollard's method, and it fails for most $p$. Random curves give orders spread over the interval of Chapter 6, so each new curve is a new chance at a smooth order.
+(b) On this curve the order of $P$ divides $p + 1$, so the method finds $p$ only when $p + 1$ is smooth enough. That is a fixed condition on $p$, like the condition on $p - 1$ in Pollard's method, and it fails for most $p$. Random curves give orders spread over the interval of @thm:ecff-hasse, so each new curve is a new chance at a smooth order.
 :::

@@ -4,7 +4,7 @@ title: Lenstra's factoring method
 
 [[pollard-p-minus-one|Pollard's $p - 1$ method]] finds a prime factor $p$ of $n$ when $p - 1$ is smooth. It computes $a^L$ modulo $n$ for $L = \operatorname{lcm}(1, 2, \dots, B)$, and $p$ divides $\gcd(a^L - 1, n)$ by @prop:prt-pollard-p-1. The method works in the group $(\mathbb{Z}/p\mathbb{Z})^\times$ without knowing $p$, and its order $p - 1$ is fixed. When $p - 1$ has a large prime factor, nothing helps.
 
-Lenstra replaced $(\mathbb{Z}/p\mathbb{Z})^\times$ by $E(\mathbb{F}_p)$ [@lenstra1987]. By Chapter 6, $\#E(\mathbb{F}_p)$ lies between $p + 1 - 2\sqrt{p}$ and $p + 1 + 2\sqrt{p}$, and it changes with the curve. If one curve fails, the next has another order, and another chance to be smooth.
+Lenstra replaced $(\mathbb{Z}/p\mathbb{Z})^\times$ by $E(\mathbb{F}_p)$ [@lenstra1987]. By Hasse's bound (@thm:ecff-hasse), $\#E(\mathbb{F}_p)$ lies between $p + 1 - 2\sqrt{p}$ and $p + 1 + 2\sqrt{p}$, and it changes with the curve. If one curve fails, the next has another order, and another chance to be smooth.
 
 ## Arithmetic modulo $n$
 
@@ -61,7 +61,7 @@ Lenstra's method on $455839$ with $y^2 = x^3 + 5x - 5$ and $P = (1, 1)$. The box
 
 Why 599 and why at $k = 8$? A count of points gives $\#E(\mathbb{F}_{599}) = 640$, and $P$ has order $640 = 2^7 \cdot 5$ modulo 599. Since $7! = 2^4 \cdot 3^2 \cdot 5 \cdot 7$, the point $7!P$ has order $640/80 = 8$ modulo 599. Two doublings give a point of order 2, and indeed $157537 = 599 \cdot 263$, so $y \equiv 0 \pmod{599}$. The third doubling divides by $2y$.
 
-Modulo 761 the count gives $\#E(\mathbb{F}_{761}) = 777 = 3 \cdot 7 \cdot 37$, and $P$ has order 777. Since $37 \nmid 8!$, nothing happens modulo 761, and the gcd is 599 alone. Both counts lie in the interval of Chapter 6: $|600 - 640| = 40 < 2\sqrt{599}$ and $|762 - 777| = 15 < 2\sqrt{761}$.
+Modulo 761 the count gives $\#E(\mathbb{F}_{761}) = 777 = 3 \cdot 7 \cdot 37$, and $P$ has order 777. Since $37 \nmid 8!$, nothing happens modulo 761, and the gcd is 599 alone. Both counts obey @thm:ecff-hasse: $|600 - 640| = 40 < 2\sqrt{599}$ and $|762 - 777| = 15 < 2\sqrt{761}$.
 
 For this $n$, Pollard's method would also succeed, with $B = 19$, since $760 = 2^3 \cdot 5 \cdot 19$. The point of Lenstra's method is that a failure is not final: each new curve gives a new order.
 

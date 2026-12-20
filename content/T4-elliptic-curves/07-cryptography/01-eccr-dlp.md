@@ -19,7 +19,7 @@ Take $E : y^2 = x^3 + x + 1$ over $\mathbb{F}_{101}$ and $G = (8, 4)$, a point s
 $$ x(2G) = 62^2 - 2 \cdot 8 \equiv 91 , \qquad y(2G) = 62(8 - 91) - 4 \equiv 1 . $$
 The chord through $G$ and $2G$ has slope $(1 - 4)/(91 - 8) = -3/83 \equiv 17$, and gives $3G = (89, 33)$. The tangent at $3G$ has slope $29/66 \equiv 54$, and gives $6G = (11, 38)$.
 
-The point $G$ has order 105. Indeed $105G = O$, while $35G$, $21G$ and $15G$ are not $O$. So 105 divides $\#E(\mathbb{F}_{101})$. Hasse's bound of Chapter 6 gives $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, so $\#E(\mathbb{F}_{101}) = 105$ and $G$ generates the group.
+The point $G$ has order 105. Indeed $105G = O$, while $35G$, $21G$ and $15G$ are not $O$. So 105 divides $\#E(\mathbb{F}_{101})$. Hasse's bound (@thm:ecff-hasse) gives $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, so $\#E(\mathbb{F}_{101}) = 105$ and $G$ generates the group.
 :::
 
 The multiples of $G$ visit all 105 points, in an order that looks random (@fig:eccr-opening). The point $Q = (64, 66)$ is $47G$, but nothing in the coordinates says so.

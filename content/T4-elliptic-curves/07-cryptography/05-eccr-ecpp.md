@@ -15,7 +15,7 @@ Let $N > 1$ with $\gcd(N, 6) = 1$. Let $E : y^2 = x^3 + ax + b$ with $\gcd(4a^3 
 ::: proof
 Suppose $N$ is composite, and let $p$ be its least prime factor, so $p \leq \sqrt{N}$. Then $p > 3$ and $p \nmid 4a^3 + 27b^2$, so $E$ modulo $p$ is an elliptic curve. Every inverse exists, so by @sec:eccr-ecm the computations reduce modulo $p$ to the group law of $E(\mathbb{F}_p)$.
 
-The point $P'$ is affine, so $P' \bmod p \neq O$, while $q(P' \bmod p) = O$. As $q$ is prime, $P' \bmod p$ has order $q$, and $q \leq \#E(\mathbb{F}_p)$. Hasse's bound of Chapter 6 gives $\#E(\mathbb{F}_p) \leq p + 1 + 2\sqrt{p} = (\sqrt{p} + 1)^2$. With $\sqrt{p} \leq N^{1/4}$ this gives $q \leq (N^{1/4} + 1)^2$, a contradiction.
+The point $P'$ is affine, so $P' \bmod p \neq O$, while $q(P' \bmod p) = O$. As $q$ is prime, $P' \bmod p$ has order $q$, and $q \leq \#E(\mathbb{F}_p)$. Hasse's bound (@thm:ecff-hasse) gives $\#E(\mathbb{F}_p) \leq p + 1 + 2\sqrt{p} = (\sqrt{p} + 1)^2$. With $\sqrt{p} \leq N^{1/4}$ this gives $q \leq (N^{1/4} + 1)^2$, a contradiction.
 :::
 
 The theorem has the shape of Pocklington's test. The prime $q$ plays the part of the factored part $F$, and the bound $(N^{1/4} + 1)^2$, about $\sqrt{N}$, is the same size. But $q$ must itself be proved prime. It is smaller than $N$, so the proof can recurse.
@@ -32,7 +32,7 @@ Goldwasser and Kilian turned the theorem into an algorithm [@goldwasser1999]. St
 Each step roughly divides the number by $k$, so the chain has about $\log N$ links. It ends at a prime small enough for trial division. The list of the links, with the curves and the points, is an **elliptic curve primality proving** certificate. Anyone can check it with a few multiples per link, much faster than it was found.
 
 ::: example ex:eccr-ecpp-chain (A chain from $10^9 + 7$)
-Let $N = 1000000007$, the curve $y^2 = x^3 + 3x + 1$ and $P = (0, 1)$. A search with baby steps and giant steps in the interval of Chapter 6 gives $m = 1000037829$ with $mP = O$. Here $m = 21 \cdot 47620849$, and $q = 47620849$ is above $(N^{1/4} + 1)^2 \approx 31979$. The point $21P$ is affine, and $q \cdot 21P = O$. So $N$ is prime once $q$ is.
+Let $N = 1000000007$, the curve $y^2 = x^3 + 3x + 1$ and $P = (0, 1)$. A search with baby steps and giant steps in the Hasse interval (@alg:ecff-order) gives $m = 1000037829$ with $mP = O$. Here $m = 21 \cdot 47620849$, and $q = 47620849$ is above $(N^{1/4} + 1)^2 \approx 31979$. The point $21P$ is affine, and $q \cdot 21P = O$. So $N$ is prime once $q$ is.
 
 The chain continues with the curves $y^2 = x^3 + ax + 1$ and $P = (0, 1)$ for other values of $a$, down to 37 (@fig:eccr-ecpp).
 :::

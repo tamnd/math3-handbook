@@ -67,9 +67,9 @@ Prove @prop:eccr-ecdsa-correct.
 :::
 
 ::: exercise exr:eccr-supersingular {level=4 source=koblitz1987}
-Koblitz proposed curves over $\mathbb{F}_{2^m}$ such as $y^2 + y = x^3$, and Miller made the same proposal over prime fields [@koblitz1987; @miller1986]. Let $m$ be odd and $q = 2^m$. (a) Show that $x \mapsto x^3$ is a bijection of $\mathbb{F}_q$. (b) Show that $y^2 + y = c$ has two solutions $y$ when $\operatorname{Tr}(c) = 0$ and none otherwise, where $\operatorname{Tr}(c) = c + c^2 + c^4 + \dots + c^{2^{m-1}}$. (c) Deduce that $\#E(\mathbb{F}_q) = q + 1$. (d) Explain why the MOV attack of @sec:eccr-attacks makes this curve weak.
+Koblitz proposed curves over $\mathbb{F}_{2^m}$ such as $y^2 + y = x^3$, and Miller made the same proposal over prime fields [@koblitz1987; @miller1986]. Let $m$ be odd and $q = 2^m$. (a) Show that $x \mapsto x^3$ is a bijection of $\mathbb{F}_q$. (b) Show that $y^2 + y = c$ has two solutions $y$ when $\operatorname{Tr}(c) = 0$ and none otherwise, where $\operatorname{Tr}(c) = c + c^2 + c^4 + \dots + c^{2^{m-1}}$. (c) Deduce that $\#E(\mathbb{F}_q) = q + 1$, so $E$ is supersingular (@def:ecff-supersingular). (d) Explain why the MOV attack of @sec:eccr-attacks makes this curve weak.
 :::
 
 ::: exercise exr:eccr-ecm-fixed-order {level=4 source=lenstra1987}
-Lenstra stresses that ECM gains over Pollard's $p - 1$ method because the group order varies with the curve [@lenstra1987]. (a) Let $p \equiv 3 \pmod 4$ be prime. Show that $y^2 = x^3 - x$ has exactly $p + 1$ points over $\mathbb{F}_p$, by pairing $x$ with $-x$. (b) Explain why ECM with this one curve is no better than a method of order $p + 1$, while random curves give orders spread over the interval of Chapter 6.
+Lenstra stresses that ECM gains over Pollard's $p - 1$ method because the group order varies with the curve [@lenstra1987]. (a) Let $p \equiv 3 \pmod 4$ be a prime factor of $n$, and run ECM with the one curve $y^2 = x^3 - x$. Use @prop:ecff-x3-minus-x to show that the bound $B$ suffices for $p$ whenever $p + 1$ divides $B!$. (b) Explain why ECM with this one curve is no better than a method of order $p + 1$, while random curves give orders spread over the interval of @thm:ecff-hasse.
 :::
