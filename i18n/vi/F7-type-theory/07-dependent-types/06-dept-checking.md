@@ -38,7 +38,7 @@ Với phần 3, chạy @alg:dept-pts với $\equiv$ thay cho đẳng thức β. 
 Bộ kiểm tra của chương này là $\lambda C$, với các loại $\mathrm{Type} : \mathrm{Kind}$, và các kiểu Σ trên $\mathrm{Type}$. Chứng minh phần 3 của @thm:dept-decidable chỉ chuyển sang được cho nó nếu các hạng thức có kiểu của nó chuẩn hóa mạnh, và ở đây ta không chứng minh điều đó.
 
 ::: remark rem:dept-sn-hypothesis (Giả thiết chuẩn hóa mạnh)
-Trong mục này ta lấy làm giả thiết rằng mọi hạng thức có kiểu của $\lambda C$ với các kiểu Σ trên $\mathrm{Type}$ đều chuẩn hóa mạnh. Khi không có các kiểu Σ, đây là @thm:dept-coc-sn [@coquand1988]. Luo chứng minh tính chuẩn hóa mạnh cho phép tính kiến thiết mở rộng, hệ thêm các kiểu Σ vào $\lambda C$ trên một tháp các vũ trụ vị từ nằm trên loại phi vị từ [@luo1994]. Các kiểu Σ của ta nằm ngay trên loại phi vị từ $\mathrm{Type}$, một trường hợp mà định lý của ông không bao hàm. Vì vậy tính quyết định được của việc kiểm tra kiểu và tính dừng của bộ kiểm tra dưới đây dựa trên giả thiết này.
+Trong mục này ta lấy làm giả thiết rằng mọi hạng thức có kiểu của $\lambda C$ với các kiểu Σ trên $\mathrm{Type}$ đều chuẩn hóa mạnh. Khi không có các kiểu Σ, đây là @thm:dept-coc-sn [@coquand1988]. Luo chứng minh tính chuẩn hóa mạnh cho phép tính các cấu trúc mở rộng, hệ thêm các kiểu Σ vào $\lambda C$ trên một tháp các vũ trụ vị từ nằm trên loại phi vị từ [@luo1994]. Các kiểu Σ của ta nằm ngay trên loại phi vị từ $\mathrm{Type}$, một trường hợp mà định lý của ông không bao hàm. Vì vậy tính quyết định được của việc kiểm tra kiểu và tính dừng của bộ kiểm tra dưới đây dựa trên giả thiết này.
 :::
 
 ## Kiểm tra và suy luận kiểu
