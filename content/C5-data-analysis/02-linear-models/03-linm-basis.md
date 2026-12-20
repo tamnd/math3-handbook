@@ -22,7 +22,7 @@ The table gives the fit and the condition number of each design. The raw column 
 
 | degree | RSS | $R^2$ | $\kappa_2$, raw | $\kappa_2$, mapped |
 | --- | --- | --- | --- | --- |
-| 1 | 9385.9 | 0.6060 | $3.22 \cdot 10^{2}$ | 2.77 |
+| 1 | 9385.9 | 0.6059 | $3.22 \cdot 10^{2}$ | 2.77 |
 | 2 | 7442.0 | 0.6876 | $1.29 \cdot 10^{5}$ | 5.60 |
 | 3 | 7426.4 | 0.6882 | $5.53 \cdot 10^{7}$ | 10.9 |
 | 4 | 7399.5 | 0.6893 | $2.73 \cdot 10^{10}$ | 27.4 |
@@ -130,10 +130,10 @@ for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+
 
 ## A spline for the cars
 
-Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. The two fits agree to $3.5 \cdot 10^{-13}$, and the test `TestBSpline` checks this and the sum 1. @fig:linm-spline-fit shows the fit.
+Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. In the Go program the two fits agree to $3.5 \cdot 10^{-13}$, and the test `TestBSpline` checks this and the sum 1. @fig:linm-spline-fit shows the fit.
 
 ::: figure fig:linm-spline-fit {fig=c5-linm-spline-fit width=0.85}
-The cubic regression spline of the fuel economy against the horsepower, with the knots 75, 93 and 125 (dashed). It has a top of 35.2 miles per gallon near 55 horsepower and falls fast to 21.8 at 100. Then it falls slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. The dashed straight line lies below the curve at both ends and above it in the middle.
+The cubic regression spline of the fuel economy against the horsepower, with the knots 75, 93 and 125 (dashed). It has a top of 35.2 miles per gallon near 55 horsepower and falls fast to 21.8 at 100. Then it falls slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. The dashed straight line lies above the curve from 80 to 165 horsepower and below it from 47 to 80 and from 165 to 230.
 :::
 
 The spline has $\mathrm{RSS} = 7096.9$ and $R^2 = 0.702$, against 7150.3 for the polynomial of degree 6 with as many coefficients. The F test of P2 (@thm:nlm-f-test) compares it with the line:

@@ -31,7 +31,7 @@ Take the three points $(0, 1)$, $(1, 0)$ and $(2, 4)$ and $\tau = 1/2$. Write th
 :::
 
 ::: exercise exr:linm-irls-general {level=3}
-Let $\rho$ be even and differentiable, with $\rho(0) = 0$, and suppose that $g(u) = \rho(\sqrt u)$ is concave on $[0, \infty)$ and that $w(r) = \rho'(r)/r$ is positive. Show that one step of IRLS (@def:linm-irls) does not raise $\sum_i \rho(y_i - x_i^{\mathsf T} \beta)$. Check that the condition holds for the Huber loss, for $\rho(r) = \sqrt{1 + r^2} - 1$, and for $\rho(r) = \log(1 + r^2)$, and find $w$ for each.
+Let $\rho$ be even and differentiable, with $\rho(0) = 0$, and suppose that $g(u) = \rho(\sqrt u)$ is concave on $[0, \infty)$ and that $w(r) = \rho'(r)/r$ is positive, with a finite limit $w(0)$ at 0. Let $X$ have rank $p$. Show that one step of IRLS (@def:linm-irls) does not raise $\sum_i \rho(y_i - x_i^{\mathsf T} \beta)$. Check that the condition holds for the Huber loss, for $\rho(r) = \sqrt{1 + r^2} - 1$, and for $\rho(r) = \log(1 + r^2)$, and find $w$ for each.
 :::
 
 ::: exercise exr:linm-quantile-subgradient {level=3}
@@ -43,7 +43,7 @@ Derive the dual @eq:linm-quantile-dual of the standard form of @eq:linm-quantile
 :::
 
 ::: exercise exr:linm-bases-same {level=3}
-Let $B_{0,k}, \ldots, B_{K+k,k}$ be the B-splines of degree $k$ on a knot sequence with the simple interior knots $\xi_1, \ldots, \xi_K$ and the ends repeated $k + 1$ times. Take as given the identity of Marsden: for every real $y$ and every $x$ in $[a, b]$,
+Let $B_{0,k}, \ldots, B_{K+k,k}$ be the B-splines of degree $k$ on a knot sequence with the simple interior knots $\xi_1, \ldots, \xi_K$ and the ends repeated $k + 1$ times. Take as given the identity of Marsden [@marsden1970]: for every real $y$ and every $x$ in $[a, b]$,
 $$ (x - y)^k = \sum_{j} \psi_j(y)\, B_{j,k}(x) , \qquad \psi_j(y) = (t_{j+1} - y) \cdots (t_{j+k} - y) . $$
 Show that $1, x, \ldots, x^k$ and each $(x - \xi_m)_+^k$ are combinations of the B-splines. For the second, split the sum at the B-splines whose $\psi_j(\xi_m)$ is 0. Deduce that the B-splines are linearly independent.
 :::

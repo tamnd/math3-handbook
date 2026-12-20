@@ -98,7 +98,7 @@ For the fuel economy on the weight in 1000 pounds, the three levels give these f
 
 | $\tau$ | line | $F_\tau$ | pivots | cars on the line | below |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | $35.952 - 5.825\, x$ | 244.273 | 26 | Ford Pinto (sw), Plymouth Volare Premier V8 | 38 |
+| 0.1 | $35.951 - 5.825\, x$ | 244.273 | 26 | Ford Pinto (sw), Plymouth Volare Premier V8 | 38 |
 | 0.5 | $44.103 - 7.105\, x$ | 636.552 | 23 | Plymouth Fury Gran Sedan, Subaru DL | 195 |
 | 0.9 | $55.456 - 8.858\, x$ | 328.227 | 19 | Ford Country, Peugeot 504 | 352 |
 

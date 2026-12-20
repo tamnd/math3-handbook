@@ -81,7 +81,7 @@ The variables are $(\beta_0^+, \beta_1^+, \beta_0^-, \beta_1^-, u_1, u_2, u_3, v
 :::
 
 ::: solution exr:linm-irls-general
-The proof of @thm:linm-irls-descent uses only that $g$ is concave and differentiable on $(0, \infty)$ with $g'(r^2) = \rho'(r)/(2r) = \frac12 w(r)$. The tangent line inequality for the concave $g$ gives $\rho(r) \le \rho(r_0) + \frac12 w(r_0)(r^2 - r_0^2)$. Adding over $i$ gives a weighted quadratic $G \ge F$ with $G(\beta^t) = F(\beta^t)$, minimized by the step, and $F(\beta^{t+1}) \le G(\beta^{t+1}) \le G(\beta^t) = F(\beta^t)$.
+The proof of @thm:linm-irls-descent uses only that $g$ is concave and differentiable on $(0, \infty)$ with $g'(r^2) = \rho'(r)/(2r) = \frac12 w(r)$. The tangent line inequality for the concave $g$ gives $\rho(r) \le \rho(r_0) + \frac12 w(r_0)(r^2 - r_0^2)$. Adding over $i$ gives a weighted quadratic $G \ge F$ with $G(\beta^t) = F(\beta^t)$, minimized by the step, and $F(\beta^{t+1}) \le G(\beta^{t+1}) \le G(\beta^t) = F(\beta^t)$. The finite limit $w(0)$ gives each residual 0 a weight, and since all weights are positive and $X$ has rank $p$, the matrix $X^{\mathsf T} W X$ is positive definite, so the step is unique.
 
 For the Huber loss the proof of the theorem shows that $g$ is concave, with $w = \min(1, c/\lvert r \rvert)$. For $\rho(r) = \sqrt{1 + r^2} - 1$, $g(u) = \sqrt{1 + u} - 1$ has $g''(u) = -\frac14 (1 + u)^{-3/2} < 0$, and $w(r) = 1/\sqrt{1 + r^2}$. For $\rho(r) = \log(1 + r^2)$, $g(u) = \log(1 + u)$ has $g'' = -(1 + u)^{-2} < 0$, and $w(r) = 2/(1 + r^2)$. The last loss is not convex, so IRLS still goes downhill but may stop at a local minimum.
 :::

@@ -18,7 +18,7 @@ There are two fixes. A basis expansion adds curvature: the quadratic gives $R^2 
 
 ## A spread that grows
 
-@fig:linm-residuals shows a second pattern. The residuals spread more on the right, where the fitted fuel economy is high. For the line in the weight, split the cars into thirds by the fitted value. The standard deviations of the residuals are 2.67, 4.34 and 5.35 from the lowest third to the highest.
+@fig:linm-residuals shows a second pattern. The residuals spread more on the right, where the fitted fuel economy is high. For the line in the weight, sort the cars by the fitted value and split them into thirds of 131, 130 and 131 cars. The sample standard deviations of the residuals are 2.67, 4.34 and 5.35 from the lowest third to the highest, and the test `TestThirds` checks them.
 
 A spread that grows with the mean breaks the assumption of equal variance. The estimator stays unbiased, but its standard errors from P2 are wrong. [[weighted-least-squares|Weighted least squares]] with known variances is one cure (@def:nlm-gls). A change of the scale of the response is another.
 
@@ -32,7 +32,7 @@ The fuel economy $y$ is a distance per gallon. The fuel use $100/y$, in gallons 
 | $\log y$ | 0.767 | 0.689 | 0.788 |
 | $100/y$ | 0.783 | 0.731 | 0.815 |
 
-These values of $R^2$ measure different responses. Mapped back to miles per gallon, the fit of $\log y$ on the weight gives $R^2 = 0.711$ and the fit of $100/y$ gives 0.697, against 0.693. The spread decides more. With the cars in thirds by the fitted value, the residuals have these standard deviations.
+These values of $R^2$ measure different responses. Mapped back to miles per gallon, the fit of $\log y$ on the weight gives $R^2 = 0.711$ and the fit of $100/y$ gives 0.697, against 0.693. The spread decides more. With the cars in thirds by the fitted value of each fit, made in the same way, the residuals have these standard deviations.
 
 | response | lowest third | middle third | highest third | largest over smallest |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ The fuel use reverses the pattern: now the heavy cars spread most. The logarithm
 
 ## Hat values and Cook's distance
 
-For the line of $y$ in the weight, the hat values add up to $p = 2$ and lie between 0.0026 and 0.0191 (@prop:ols-hat-value-bounds). The largest is that of the Pontiac Safari station wagon, at 5140 pounds the heaviest car. A common rule marks the cars with $h_{ii} > 2p/n = 0.0102$, and 23 cars pass it, all at the light or the heavy end.
+For the line of $y$ in the weight, the hat values add up to $p = 2$ and lie between 0.0026 and 0.0191 (@prop:ols-hat-value-bounds). The largest is that of the Pontiac Safari station wagon, at 5140 pounds the heaviest car. A common rule marks the cars with $h_{ii} > 2p/n = 0.0102$, and 23 cars pass it, all at the heavy end, from 4456 to 5140 pounds.
 
 P2 wrote Cook's distance as $D_i = e_i^2 h_{ii} / (p s^2 (1 - h_{ii})^2)$, with the residual $e_i$ (@eq:ols-cook-formula). The five largest are these.
 

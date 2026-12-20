@@ -9,6 +9,7 @@ Least squares gives each car a pull in proportion to its residual, so a typing e
 ::: definition def:linm-breakdown-point (Breakdown point)
 Let $T$ map a data set $Z$ of $n$ points to a vector $T(Z)$ in $\mathbb{R}^p$. For $1 \le m \le n$, let $Z_m$ be any data set got from $Z$ by replacing $m$ of its points with arbitrary points. The **breakdown point** of $T$ at $Z$ is
 $$ \varepsilon^*(T, Z) = \min \Bigl\{ \frac{m}{n} : \sup_{Z_m} \lVert T(Z_m) - T(Z) \rVert = \infty \Bigr\} . $$
+If $T(Z_m)$ is not defined for some $Z_m$, the supremum is taken as $\infty$.
 :::
 
 It is the smallest fraction of bad points that can carry the estimate as far as we like. For a regression a point is a pair $(x_i, y_i)$.
@@ -54,7 +55,7 @@ $$ \sum_{i=1}^{n} \psi_c(y_i - x_i^{\mathsf T} \beta)\, x_i = 0 . $$ {#eq:linm-h
 Let $\rho : \mathbb{R} \to [0, \infty)$ be even, with $\rho(0) = 0$, and nondecreasing on $[0, \infty)$, and let $s > 0$ be a scale. An **M-estimator** of $\beta$ is a minimizer of $\sum_i \rho\bigl( (y_i - x_i^{\mathsf T} \beta)/s \bigr)$.
 :::
 
-The loss $r^2/2$ gives least squares, $\lvert r \rvert$ gives least absolute deviations, and $\rho_k$ gives Huber's estimator. The M stands for maximum likelihood, which $\rho = -\log f$ gives for an error density $f$.
+The loss $r^2/2$ gives least squares, $\lvert r \rvert$ gives least absolute deviations, and $\rho_k$ gives Huber's estimator. The M stands for maximum likelihood type, since $\rho = -\log f$ gives the maximum likelihood estimator for an error density $f$.
 
 The scale $s$ must not itself be pulled by the outliers, so we take $s = 1.4826 \cdot \operatorname{MAD}$ of the least squares residuals (@def:desc-mad). Since $\rho_k(r/s) = \rho_{ks}(r)/s^2$, we work with $\rho_c$ and $c = ks$, with the usual $k = 1.345$. For normal errors and a location parameter, the [[asymptotic-relative-efficiency|asymptotic relative efficiency]] of Huber's estimator against the mean is
 $$ \frac{(2\Phi(k) - 1)^2}{2\Phi(k) - 1 - 2k\varphi(k) + 2k^2 (1 - \Phi(k))} , $$
@@ -124,7 +125,7 @@ Simulated data: 35 points near the line $y = 2 + 0.5x$ (grey) and five outliers 
 
 The least squares residuals give $s = 1.051$ and $c = 1.413$. IRLS reaches the Huber line in 7 steps, and the objective falls from 51.622 to 43.303, 42.985 and 42.983 in the first three. The test `TestIRLSDescent` checks that it never rises. The five outliers end with weights between 0.21 and 0.25, and all 35 good points keep the weight 1.
 
-For the fuel economy in the weight of the cars, $c = 4.908$, and IRLS gives $45.016 - 7.354\, x$ in 9 steps, against $46.217 - 7.647\, x$ for least squares. The change is small, as the Cook's distances predicted. Of the 88 cars with a weight below 1, 12 have a weight below 0.5, the lowest being the Mazda GLC with 0.287 and the VW Dasher diesel with 0.316.
+For the fuel economy in the weight of the cars, $c = 4.908$, and IRLS gives $45.016 - 7.354\, x$ in 9 steps, against $46.217 - 7.647\, x$ for least squares. The change is small, as the Cook's distances predicted. Of the 88 cars with an IRLS weight $w_i$ below 1, 12 have a weight below 0.5, the lowest being the Mazda GLC with 0.287 and the VW Dasher diesel with 0.316.
 
 ## Least trimmed squares
 

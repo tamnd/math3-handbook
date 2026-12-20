@@ -79,6 +79,7 @@ func TestQRNormalAgree(t *testing.T) {
 		t.Fatal(err)
 	}
 	near(t, "cond [1 w hp]", k, 11474.2, 0.5)
+	near(t, "relative difference quoted", worst, 6.6e-16, 0.05e-16)
 	t.Logf("relative difference %.3g, cond %.6g, cond squared %.6g", worst, k, k*k)
 }
 
@@ -128,6 +129,10 @@ func TestPolynomial(t *testing.T) {
 	c := cars(t)
 	u := ToUnit(c.HP)
 	prev := math.Inf(1)
+	wantRSS := []float64{9385.9, 7442.0, 7426.4, 7399.5, 7223.4, 7150.3, 7086.6, 7081.9, 7066.6, 7059.7}
+	wantR2 := []float64{0.6059, 0.6876, 0.6882, 0.6893, 0.6967, 0.6998, 0.7025, 0.7027, 0.7033, 0.7036}
+	wantRaw := []float64{3.22e2, 1.29e5, 5.53e7, 2.73e10, 1.32e13, 6.86e15, 3.88e18, 2.30e21, 1.26e24, 7.01e26}
+	wantUnit := []float64{2.77, 5.60, 10.9, 27.4, 56.7, 140, 311, 783, 1660, 4098}
 	for d := 1; d <= 10; d++ {
 		f := FitQR(Powers(u, d), c.MPG)
 		if f.RSS > prev*(1+1e-12) {
@@ -145,6 +150,10 @@ func TestPolynomial(t *testing.T) {
 		if ku < math.Pow(2, float64(d-1)) {
 			t.Errorf("degree %d: scaled cond %g below 2^(d-1)", d, ku)
 		}
+		near(t, "RSS", f.RSS, wantRSS[d-1], 0.05)
+		near(t, "R2", r2(f, c.MPG), wantR2[d-1], 5e-5)
+		near(t, "raw cond", kr/wantRaw[d-1], 1, 0.005/(wantRaw[d-1]/math.Pow(10, math.Floor(math.Log10(wantRaw[d-1])))))
+		near(t, "mapped cond", ku/wantUnit[d-1], 1, 0.0051)
 		t.Logf("degree %2d  RSS %10.4f  R2 %.5f  cond raw %.4g  cond scaled %.4g", d, f.RSS, r2(f, c.MPG), kr, ku)
 	}
 	k1, _ := Cond(Powers(c.HP, 1))
@@ -187,6 +196,14 @@ func TestBSpline(t *testing.T) {
 	}
 	kb, _ := Cond(B)
 	kp, _ := Cond(PowerBasisDesign(c.HP, knots, 3))
+	near(t, "knot 1", knots[0], 75, 0)
+	near(t, "knot 2", knots[1], 93, 0)
+	near(t, "knot 3", knots[2], 125, 0)
+	near(t, "spline RSS", fb.RSS, 7096.9, 0.05)
+	near(t, "spline R2", r2(fb, c.MPG), 0.702, 5e-4)
+	near(t, "cond B-spline", kb, 9.16, 0.005)
+	near(t, "cond power basis", kp/1e9, 1.0, 0.05)
+	near(t, "difference of the two fits (Householder QR)", worst, 3.5e-13, 0.05e-13)
 	t.Logf("knots %v; spline RSS %.4f R2 %.5f; cond B-spline %.4g, cond power basis %.4g; difference %.3g",
 		knots, fb.RSS, r2(fb, c.MPG), kb, kp, worst)
 	t.Logf("spline coefficients %.5g", fb.Beta)
@@ -213,6 +230,8 @@ func TestInteraction(t *testing.T) {
 	full := FitQR(Design(d2, d3, w, wd2, wd3), c.MPG)
 	add := FitQR(Design(d2, d3, w), c.MPG)
 	rss := 0.0
+	wantLine := [][]float64{{43.148, -6.854}, {44.273, -6.850}, {54.260, -10.719}}
+	wantN := []int{245, 68, 79}
 	for o := 1; o <= 3; o++ {
 		var x, y []float64
 		var idx []int
@@ -226,9 +245,23 @@ func TestInteraction(t *testing.T) {
 		for k, i := range idx {
 			near(t, "fitted", full.Fitted[i], f.Fitted[k], 1e-9)
 		}
+		if len(x) != wantN[o-1] {
+			t.Errorf("origin %d: %d cars, want %d", o, len(x), wantN[o-1])
+		}
+		near(t, "region intercept", f.Beta[0], wantLine[o-1][0], 5e-4)
+		near(t, "region slope", f.Beta[1], wantLine[o-1][1], 5e-4)
 		t.Logf("origin %d: n %d, line %.5g", o, len(x), f.Beta)
 	}
 	near(t, "RSS", full.RSS, rss, 1e-6)
+	for j, v := range []float64{43.148, 1.125, 11.112, -6.854, 0.004, -3.865} {
+		near(t, "full model", full.Beta[j], v, 5e-4)
+	}
+	for j, v := range []float64{43.732, 0.971, 2.327, -7.027} {
+		near(t, "additive model", add.Beta[j], v, 5e-4)
+	}
+	near(t, "full RSS", full.RSS, 6982.8, 0.05)
+	near(t, "additive RSS", add.RSS, 7097.1, 0.05)
+	near(t, "F", ((add.RSS-full.RSS)/2)/(full.RSS/386), 3.16, 0.005)
 	t.Logf("full model %.5g RSS %.4f; additive model %.5g RSS %.4f", full.Beta, full.RSS, add.Beta, add.RSS)
 	// Without the main effects of region, the three lines meet at weight 0, and moving the origin of weight
 	// changes the fit. With them, the shift changes only the coefficients.
@@ -247,6 +280,8 @@ func TestInteraction(t *testing.T) {
 	}
 	fullShift := FitQR(Design(d2, d3, ws, wsd2, wsd3), c.MPG)
 	near(t, "full model after the shift", fullShift.RSS, full.RSS, 1e-6)
+	near(t, "no main effects", noMain.RSS, 7157.6, 0.05)
+	near(t, "no main effects, shifted", noMainShift.RSS, 7019.6, 0.05)
 	t.Logf("without the main effects of region: RSS %.4f, after a shift by 3000 lb %.4f", noMain.RSS, noMainShift.RSS)
 }
 
@@ -267,6 +302,8 @@ func TestBreakdown(t *testing.T) {
 		near(t, "step 0", s[0], step[0], 1e-9)
 		near(t, "step 1", s[1], step[1], 1e-9)
 	}
+	near(t, "slope per mile per gallon", step[1], 0.001866, 5e-7)
+	near(t, "slope change for 162", 162*step[1], 0.30, 0.005)
 	t.Logf("car 0 (%s) moves the slope by %.4g per mile per gallon", c.Name[0], step[1])
 }
 
@@ -285,7 +322,26 @@ func TestDiagnostics(t *testing.T) {
 		idx[i] = i
 	}
 	sort.Slice(idx, func(a, b int) bool { return d[idx[a]] > d[idx[b]] })
-	for _, i := range idx[:5] {
+	wantCook := []struct {
+		name                 string
+		d, h, r, weight, mpg float64
+	}{
+		{"mazda glc", 0.0383, 0.0052, 16.52, 2110, 46.6},
+		{"honda civic 1500 gl", 0.0299, 0.0071, 12.53, 1850, 44.6},
+		{"vw rabbit c (diesel)", 0.0285, 0.0054, 14.03, 2085, 44.3},
+		{"vw pickup", 0.0272, 0.0051, 14.07, 2130, 44.0},
+		{"vw dasher (diesel)", 0.0244, 0.0040, 15.04, 2335, 43.4},
+	}
+	for k, i := range idx[:5] {
+		w := wantCook[k]
+		if c.Name[i] != w.name {
+			t.Errorf("Cook rank %d: %s, want %s", k+1, c.Name[i], w.name)
+		}
+		near(t, "Cook", d[i], w.d, 5e-5)
+		near(t, "hat", f.Hat[i], w.h, 5e-5)
+		near(t, "residual", f.Resid[i], w.r, 5e-3)
+		near(t, "weight", c.Weight[i], w.weight, 0)
+		near(t, "mpg", c.MPG[i], w.mpg, 1e-9)
 		t.Logf("Cook %.4f hat %.4f resid %.3f %s weight %.0f mpg %.1f", d[i], f.Hat[i], f.Resid[i], c.Name[i], c.Weight[i], c.MPG[i])
 	}
 	hi := 0
@@ -294,14 +350,31 @@ func TestDiagnostics(t *testing.T) {
 			hi = i
 		}
 	}
+	lo := 0
+	high, lightest := 0, math.Inf(1)
+	for i := range f.Hat {
+		if f.Hat[i] < f.Hat[lo] {
+			lo = i
+		}
+		if f.Hat[i] > 4.0/392 {
+			high++
+			lightest = math.Min(lightest, c.Weight[i])
+		}
+	}
+	near(t, "largest hat", f.Hat[hi], 0.0191, 5e-5)
+	near(t, "smallest hat", f.Hat[lo], 0.0026, 5e-5)
+	near(t, "heaviest car", c.Weight[hi], 5140, 0)
+	if high != 23 || lightest != 4456 {
+		t.Errorf("%d cars above 2p/n, the lightest %g pounds; want 23 and 4456", high, lightest)
+	}
 	t.Logf("largest hat value %.4f at %s weight %.0f; 2p/n = %.4f", f.Hat[hi], c.Name[hi], c.Weight[hi], 4.0/392)
 	g := FitQR(Design(c.HP), c.MPG)
-	lo, mid, hiR := 0.0, 0.0, 0.0
+	low, mid, hiR := 0.0, 0.0, 0.0
 	var nl, nm, nh int
 	for i, v := range c.HP {
 		switch {
 		case v < 75:
-			lo += g.Resid[i]
+			low += g.Resid[i]
 			nl++
 		case v < 150:
 			mid += g.Resid[i]
@@ -311,8 +384,14 @@ func TestDiagnostics(t *testing.T) {
 			nh++
 		}
 	}
+	near(t, "mean residual hp < 75", low/float64(nl), 2.82, 0.005)
+	near(t, "mean residual 75 to 149", mid/float64(nm), -1.33, 0.005)
+	near(t, "mean residual from 150", hiR/float64(nh), 1.17, 0.006)
+	if nl != 85 || nm != 240 || nh != 67 {
+		t.Errorf("groups %d, %d, %d; want 85, 240, 67", nl, nm, nh)
+	}
 	t.Logf("mean residual of mpg ~ hp: hp<75 %.3f (%d), 75-150 %.3f (%d), >=150 %.3f (%d)",
-		lo/float64(nl), nl, mid/float64(nm), nm, hiR/float64(nh), nh)
+		low/float64(nl), nl, mid/float64(nm), nm, hiR/float64(nh), nh)
 }
 
 // The Huber objective decreases at each step of IRLS.
@@ -328,6 +407,31 @@ func TestIRLSDescent(t *testing.T) {
 			t.Errorf("step %d: objective %g above %g", k, obj[k], obj[k-1])
 		}
 	}
+	near(t, "simulated LS intercept", ls.Beta[0], 2.430, 5e-4)
+	near(t, "simulated LS slope", ls.Beta[1], 0.283, 5e-4)
+	near(t, "simulated scale", s, 1.051, 5e-4)
+	near(t, "simulated c", c, 1.413, 5e-4)
+	near(t, "simulated Huber intercept", beta[0], 1.900, 5e-4)
+	near(t, "simulated Huber slope", beta[1], 0.470, 5e-4)
+	if len(obj)-1 != 7 {
+		t.Errorf("simulated: %d steps, want 7", len(obj)-1)
+	}
+	for k, v := range []float64{51.622, 43.303, 42.985, 42.983} {
+		near(t, "simulated objective", obj[k], v, 5e-4)
+	}
+	fs := X.MulVec(beta)
+	wlo, whi, ones := math.Inf(1), 0.0, 0
+	for i := range y {
+		w := math.Min(1, c/math.Abs(y[i]-fs[i]))
+		if i >= 35 {
+			wlo, whi = math.Min(wlo, w), math.Max(whi, w)
+		} else if w == 1 {
+			ones++
+		}
+	}
+	if math.Round(100*wlo) != 21 || math.Round(100*whi) != 25 || ones != 35 {
+		t.Errorf("simulated weights: outliers in [%g, %g], %d good points with weight 1", wlo, whi, ones)
+	}
 	t.Logf("simulated: LS %.5g, scale %.5g, c %.5g, Huber %.5g after %d steps, objective %.6g to %.6g",
 		ls.Beta, s, c, beta, len(obj)-1, obj[0], obj[len(obj)-1])
 	t.Logf("simulated objectives %.6g", obj)
@@ -341,6 +445,30 @@ func TestIRLSDescent(t *testing.T) {
 			t.Errorf("cars step %d: objective %g above %g", k, oc[k], oc[k-1])
 		}
 	}
+	near(t, "cars c", 1.345*sc, 4.908, 5e-4)
+	near(t, "cars Huber intercept", bc[0], 45.016, 5e-4)
+	near(t, "cars Huber slope", bc[1], -7.354, 5e-4)
+	if len(oc)-1 != 9 {
+		t.Errorf("cars: %d steps, want 9", len(oc)-1)
+	}
+	fc := Xc.MulVec(bc)
+	below1, below05 := 0, 0
+	wt := map[string]float64{}
+	for i := range cr.MPG {
+		w := math.Min(1, 1.345*sc/math.Abs(cr.MPG[i]-fc[i]))
+		if w < 1 {
+			below1++
+		}
+		if w < 0.5 {
+			below05++
+		}
+		wt[cr.Name[i]] = w
+	}
+	if below1 != 88 || below05 != 12 {
+		t.Errorf("cars: %d weights below 1 and %d below 0.5; want 88 and 12", below1, below05)
+	}
+	near(t, "weight of the Mazda GLC", wt["mazda glc"], 0.287, 5e-4)
+	near(t, "weight of the VW Dasher diesel", wt["vw dasher (diesel)"], 0.316, 5e-4)
 	t.Logf("cars: scale %.5g, Huber %.5g after %d steps", sc, bc, len(oc)-1)
 }
 
@@ -360,6 +488,15 @@ func TestHuberEfficiency(t *testing.T) {
 func TestQuantile(t *testing.T) {
 	c := cars(t)
 	X := Design(Scale(c.Weight, 1e-3))
+	want := map[float64]struct {
+		b0, b1, value float64
+		pivots, below int
+		on            [2]string
+	}{
+		0.1: {35.951, -5.825, 244.273, 26, 38, [2]string{"ford pinto (sw)", "plymouth volare premier v8"}},
+		0.5: {44.103, -7.105, 636.552, 23, 195, [2]string{"plymouth fury gran sedan", "subaru dl"}},
+		0.9: {55.456, -8.858, 328.227, 19, 352, [2]string{"ford country", "peugeot 504"}},
+	}
 	for _, tau := range []float64{0.1, 0.5, 0.9} {
 		q, err := QuantileFit(X, c.MPG, tau)
 		if err != nil {
@@ -399,6 +536,13 @@ func TestQuantile(t *testing.T) {
 		for _, i := range q.Zero {
 			names = append(names, c.Name[i])
 		}
+		w := want[tau]
+		near(t, "quantile intercept", q.Beta[0], w.b0, 5e-4)
+		near(t, "quantile slope", q.Beta[1], w.b1, 5e-4)
+		near(t, "quantile objective", q.Value, w.value, 5e-4)
+		if q.Pivots != w.pivots || below != w.below || len(names) != 2 || names[0] != w.on[0] || names[1] != w.on[1] {
+			t.Errorf("tau %g: %d pivots, %d below, on the line %v; want %d, %d, %v", tau, q.Pivots, below, names, w.pivots, w.below, w.on)
+		}
 		t.Logf("tau %.1f: line %.6g, value %.6g, %d pivots, %d below, on the line %v", tau, q.Beta, q.Value, q.Pivots, below, names)
 	}
 }
@@ -424,5 +568,65 @@ func TestQuantileConstant(t *testing.T) {
 			t.Fatal(err)
 		}
 		near(t, "objective", q.Value, CheckObjective(X, c.MPG, []float64{Quantile(c.MPG, tau)}, tau), 1e-9)
+	}
+}
+
+// thirdsSD sorts the cars by the fitted value, cuts them at round(n/3)
+// and round(2n/3), and returns the sample standard deviation of the
+// residuals in each group, from the lowest fitted values to the highest.
+func thirdsSD(f *Fit) ([3]float64, [3]int) {
+	n := len(f.Fitted)
+	idx := make([]int, n)
+	for i := range idx {
+		idx[i] = i
+	}
+	sort.SliceStable(idx, func(a, b int) bool { return f.Fitted[idx[a]] < f.Fitted[idx[b]] })
+	cuts := []int{0, int(math.Round(float64(n) / 3)), int(math.Round(2 * float64(n) / 3)), n}
+	var sd [3]float64
+	var size [3]int
+	for g := 0; g < 3; g++ {
+		part := idx[cuts[g]:cuts[g+1]]
+		size[g] = len(part)
+		m := 0.0
+		for _, i := range part {
+			m += f.Resid[i]
+		}
+		m /= float64(len(part))
+		ss := 0.0
+		for _, i := range part {
+			ss += (f.Resid[i] - m) * (f.Resid[i] - m)
+		}
+		sd[g] = math.Sqrt(ss / float64(len(part)-1))
+	}
+	return sd, size
+}
+
+func TestThirds(t *testing.T) {
+	c := cars(t)
+	X := Design(Scale(c.Weight, 1e-3))
+	logy, fuel := make([]float64, len(c.MPG)), make([]float64, len(c.MPG))
+	for i, v := range c.MPG {
+		logy[i], fuel[i] = math.Log(v), 100/v
+	}
+	want := []struct {
+		name string
+		y    []float64
+		sd   [3]float64
+		tol  float64
+	}{
+		{"y", c.MPG, [3]float64{2.67, 4.34, 5.35}, 0.005},
+		{"log y", logy, [3]float64{0.141, 0.178, 0.172}, 5e-4},
+		{"100/y", fuel, [3]float64{0.591, 0.777, 0.916}, 5e-4},
+	}
+	for _, w := range want {
+		f := FitQR(X, w.y)
+		sd, size := thirdsSD(f)
+		if size != [3]int{131, 130, 131} {
+			t.Errorf("%s: group sizes %v", w.name, size)
+		}
+		for g := range sd {
+			near(t, w.name+" third", sd[g], w.sd[g], w.tol)
+		}
+		t.Logf("%s: line %.5g, thirds SD %.4g, sizes %v", w.name, f.Beta, sd, size)
 	}
 }
