@@ -26,7 +26,7 @@ The proof uses nothing but the valuation $v_p$. It works word for word for point
 
 ## The rank from the image
 
-The size of the image gives the rank. Recall from Chapter 4 that $E(\mathbb{Q})$ is finitely generated, and that its rank $r$ is the number of factors $\mathbb{Z}$.
+The size of the image gives the rank. Recall from @thm:mord-mordell that $E(\mathbb{Q})$ is finitely generated, and from @def:mord-rank that its rank $r$ is the number of factors $\mathbb{Z}$.
 
 ::: theorem thm:tdsc-rank-formula (The rank formula)
 Let $E$ be the curve @eq:tdsc-full-two with distinct integers $e_i$, and let $r$ be the rank of $E(\mathbb{Q})$. Then $\delta(E(\mathbb{Q}))$ has exactly $2^{r + 2}$ elements.

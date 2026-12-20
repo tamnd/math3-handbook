@@ -22,4 +22,4 @@ In Mathlib [@mathlib2026], the cubic whose roots are the $e_i$ is `WeierstrassCu
 
 ## Links
 
-T1, Chapter 1 gives Hensel lifting (@thm:zn-hensel), the engine of the $p$-adic tests. T1, Chapter 3 gives the Legendre symbol (@def:qres-legendre) and the squares modulo $2^k$ (@prop:qres-mod-2k). T1, Chapter 9 proves Legendre's theorem on conics (@thm:dio-legendre), the Hasse principle that fails for the coverings of @sec:tdsc-selmer. N3, Chapter 3 builds the $p$-adic numbers (@def:cmpl-p-adic-numbers). Chapter 4 of this volume proves Mordell's theorem, which @thm:tdsc-rank-formula uses.
+T1, Chapter 1 gives Hensel lifting (@thm:zn-hensel), the engine of the $p$-adic tests. T1, Chapter 3 gives the Legendre symbol (@def:qres-legendre) and the squares modulo $2^k$ (@prop:qres-mod-2k). T1, Chapter 9 proves Legendre's theorem on conics (@thm:dio-legendre), the Hasse principle that fails for the coverings of @sec:tdsc-selmer. N3, Chapter 3 builds the $p$-adic numbers (@def:cmpl-p-adic-numbers). Chapter 4 of this volume proves Mordell's theorem (@thm:mord-mordell), which @thm:tdsc-rank-formula uses, and the index formula (@prop:mord-index-formula) behind @sec:tdsc-isogeny.

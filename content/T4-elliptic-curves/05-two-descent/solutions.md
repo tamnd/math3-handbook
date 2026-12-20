@@ -106,7 +106,7 @@ If $y^2 = \prod (x - e_i)$, then $(c^3y)^2 = \prod (c^2x - c^2e_i)$, so $(c^2x, 
 :::
 
 ::: solution exr:tdsc-torsion-index
-By Mordell's theorem of Chapter 4 and @thm:fab-structure, $E(\mathbb{Q}) \cong T \times \mathbb{Z}^r$ with $T$ finite. Then $E(\mathbb{Q})/2E(\mathbb{Q}) \cong T/2T \times (\mathbb{Z}/2\mathbb{Z})^r$. Multiplication by 2 on $T$ has kernel $T[2]$ and image $2T$, so $|T/2T| = |T|/|2T| = |T[2]|$. Every point with $2P = O$ is a torsion point, so $|T[2]| = t$. A curve with one rational point of order 2 has $t = 2$, so $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+1}$.
+By Mordell's theorem (@thm:mord-mordell) and @thm:fab-structure, $E(\mathbb{Q}) \cong T \times \mathbb{Z}^r$ with $T$ finite. Then $E(\mathbb{Q})/2E(\mathbb{Q}) \cong T/2T \times (\mathbb{Z}/2\mathbb{Z})^r$. Multiplication by 2 on $T$ has kernel $T[2]$ and image $2T$, so $|T/2T| = |T|/|2T| = |T[2]|$. Every point with $2P = O$ is a torsion point, so $|T[2]| = t$. A curve with one rational point of order 2 has $t = 2$, so $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+1}$.
 :::
 
 ::: solution exr:tdsc-odd-classes

@@ -2,17 +2,17 @@
 title: Descent by 2-isogeny
 ---
 
-Complete 2-descent needs all three points of order 2 to be rational. Many curves have only one, such as $y^2 = x^3 + px$ for a prime $p$. Section 4.5 of Chapter 4 handles such curves with a pair of maps, and this section turns that proof into a computation. The method is **descent by 2-isogeny**.
+Complete 2-descent needs all three points of order 2 to be rational. Many curves have only one, such as $y^2 = x^3 + px$ for a prime $p$. @sec:mord-weak handles such curves with a pair of maps, and this section turns that proof into a computation. The method is **descent by 2-isogeny**.
 
 ## The two maps
 
 Move the rational point of order 2 to $T = (0, 0)$, so that
 $$ E : y^2 = x^3 + ax^2 + bx , \qquad a, b \in \mathbb{Z} , \quad b(a^2 - 4b) \neq 0 . $$
-Chapter 4 pairs $E$ with the curve $\bar{E} : y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$, and defines the map $\alpha$ from $E(\mathbb{Q})$ to the square classes. It sends $O$ to 1, $T$ to $b$, and every other point $(x, y)$ to $x$, each modulo squares. The same recipe on $\bar{E}$ gives $\bar{\alpha}$, with $\bar{\alpha}(\bar{T}) = a^2 - 4b$.
+@prop:mord-two-isogeny pairs $E$ with the curve $\bar{E} : y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$. Write $\Gamma = E(\mathbb{Q})$ and $\bar{\Gamma} = \bar{E}(\mathbb{Q})$. @prop:mord-alpha-hom defines the map $\alpha$ from $\Gamma$ to the square classes. It sends $O$ to 1, $T$ to $b$, and every other point $(x, y)$ to $x$, each modulo squares. The same recipe on $\bar{E}$ gives $\bar{\alpha}$, with $\bar{\alpha}(\bar{T}) = a^2 - 4b$.
 
-Chapter 4 proves three facts about these maps. Both are homomorphisms. Every value of $\alpha$ is a squarefree divisor $d$ of $b$, of either sign. And if $r$ is the rank of $E$, then
-$$ 2^r = \frac{|\alpha(E(\mathbb{Q}))|\,|\bar{\alpha}(\bar{E}(\mathbb{Q}))|}{4} . $$ {#eq:tdsc-isogeny-index}
-A point with $\alpha = d$ and $x = dM^2/e^2$ in lowest terms gives a solution of
+Three facts about these maps carry the computation. Both are homomorphisms (@prop:mord-alpha-hom). Every value of $\alpha$ is a squarefree divisor $d$ of $b$, of either sign (@prop:mord-alpha-image). And if $r$ is the rank of $E$, then @prop:mord-index-formula gives
+$$ 2^r = \frac{|\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|}{4} . $$ {#eq:tdsc-isogeny-index}
+A point with $\alpha = d$ and $x = dM^2/e^2$ in lowest terms (@lem:mord-shape) gives a solution of the quartic @eq:mord-quartic,
 $$ N^2 = dM^4 + aM^2e^2 + \frac{b}{d}e^4 , \qquad \gcd(M, e) = 1 , \quad M \neq 0 , $$ {#eq:tdsc-quartic}
 and each such solution gives back a point. So $d$ lies in the image of $\alpha$ exactly when @eq:tdsc-quartic has an integer solution.
 
@@ -48,7 +48,7 @@ So $\bar{\alpha}$ has image $\{1\}$, and $2^r = 8 \cdot 1/4 = 2$. This is again 
 
 ## Silverman and Tate's family
 
-Silverman and Tate run this descent on $y^2 = x^3 + px$ for a prime $p$ [@silvermantate2015, Chapter 3]. The same real test as for $b = 3$ gives $\alpha(E(\mathbb{Q})) = \{1, p\}$. The partner is $y^2 = x^3 - 4px$, and the image of $\bar{\alpha}$ lies among the eight classes $\pm 1$, $\pm 2$, $\pm p$, $\pm 2p$. So
+Silverman and Tate run this descent on $y^2 = x^3 + px$ for a prime $p$ [@silvermantate2015, Chapter 3]. The same real test as for $b = 3$ gives $\alpha(\Gamma) = \{1, p\}$. The partner is $y^2 = x^3 - 4px$, and the image of $\bar{\alpha}$ lies among the eight classes $\pm 1$, $\pm 2$, $\pm p$, $\pm 2p$. So
 $$ 2^r \leq \frac{2 \cdot 8}{4} = 4 , \qquad r \leq 2 . $$
 Congruences on $p$ cut this further. Silverman and Tate show that the rank is 0 when $p \equiv 7$ or $11 \pmod{16}$, and at most 1 when $p \equiv 3$, 5, 13 or $15 \pmod{16}$. The examples $p = 3$ and $p = 5$ reach this bound, with the points $(1, 2)$ and $(1/4, 9/8)$.
 
