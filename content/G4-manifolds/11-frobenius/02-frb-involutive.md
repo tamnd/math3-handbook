@@ -37,7 +37,7 @@ On $\iota(V)$ the field $X$ is tangent to $S$, so its components $X^{k+1}, \dots
 So the planes $\ker(dz - y \, dx)$ have no integral manifold through any point, which @sec:frb-plane-fields proved by hand. @fig:frb-bracket-gap compares the two cases with the gap of four flows of @prop:vff-bracket-gap. For the contact frame the four flows from $0$ give exactly $(0, 0, -t^2) = t^2 [X, Y]$.
 
 ::: figure fig:frb-bracket-gap {fig=g4-frb-bracket-gap width=1.0}
-The gap of four flows. (a) The rotation fields $L_z$ and $L_x$ lie in the planes $p^\perp$. Their four flows from a point of the unit sphere stay on the sphere, and the gap is tangent to it. (b) The fields $X$ and $Y$ of @eq:frb-contact-frame. The flows of $X$, $Y$, $-X$, $-Y$ for the time $t$ from $0$ end at $(0, 0, -t^2)$, straight below the start and off every surface through $0$ tangent to $X$ and $Y$.
+The gap of four flows. (a) The rotation fields $L_z$ and $L_x$ lie in the planes $p^\perp$. Their four flows from a point of the unit sphere stay on the sphere, and the gap is nearly tangent to it. (b) The fields $X$ and $Y$ of @eq:frb-contact-frame. The flows of $X$, $Y$, $-X$, $-Y$ for the time $t$ from $0$ end at $(0, 0, -t^2)$, straight below the start and off every surface through $0$ tangent to $X$ and $Y$.
 :::
 
 ## The test with forms
@@ -86,6 +86,47 @@ Output: involutive when $\theta \wedge d\theta = 0$, or when the determinant is 
 :::
 
 ```go file=examples/G4/frobenius/frobenius.go region=involutive
+// PField is a vector field on R^n with polynomial components.
+type PField []forms.Poly
+
+// Bracket returns the Lie bracket [X, Y] = DY X - DX Y of two polynomial fields, with exact integer arithmetic.
+func Bracket(X, Y PField) PField {
+    out := make(PField, len(X))
+    for i := range X {
+        s := forms.Poly{}
+        for j := range X {
+            s = s.Add(Y[i].Deriv(j).Mul(X[j]))
+            s = s.Add(X[i].Deriv(j).Mul(Y[j]).Scale(-1))
+        }
+        out[i] = s
+    }
+    return out
+}
+
+// Det3 returns the determinant of the 3 x 3 matrix with the columns X, Y and Z, a polynomial on R^3.
+func Det3(X, Y, Z PField) forms.Poly {
+    term := func(a, b, c forms.Poly) forms.Poly { return a.Mul(b).Mul(c) }
+    d := term(X[0], Y[1], Z[2]).Add(term(Y[0], Z[1], X[2])).Add(term(Z[0], X[1], Y[2]))
+    d = d.Add(term(Z[0], Y[1], X[2]).Scale(-1)).Add(term(X[0], Z[1], Y[2]).Scale(-1))
+    return d.Add(term(Y[0], X[1], Z[2]).Scale(-1))
+}
+
+// FieldsInvolutive reports whether the plane field spanned by X and Y on R^3 is involutive: [X, Y] lies in the
+// span of X and Y wherever they are independent, which for polynomials means that det(X, Y, [X, Y]) is 0.
+func FieldsInvolutive(X, Y PField) bool {
+    return len(Det3(X, Y, Bracket(X, Y))) == 0
+}
+
+// ThetaDTheta returns the 3-form theta ∧ d theta of a 1-form theta on R^3.
+func ThetaDTheta(theta forms.Form) forms.Form {
+    return theta.Wedge(theta.D())
+}
+
+// FormInvolutive reports whether the plane field ker theta of a nowhere zero 1-form theta on R^3 is involutive,
+// by the criterion theta ∧ d theta = 0.
+func FormInvolutive(theta forms.Form) bool {
+    return len(ThetaDTheta(theta).C) == 0
+}
 ```
 
 The tests confirm $\theta \wedge d\theta = dx \wedge dy \wedge dz$ for $\theta = dz - y \, dx$, and $[X, Y] = -\partial/\partial z$ for its frame. The fields $(-y, x, 0)$ and $(-z, 0, x)$, tangent to the spheres, pass the test.

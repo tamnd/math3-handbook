@@ -28,6 +28,33 @@ Uniqueness: on the segment from $(x_0, y_0)$ to $(x, y_0)$ a solution satisfies 
 The proof of uniqueness is also a method: solve along $x$, then along $y$. When @eq:frb-compatibility fails, the result depends on the order. The package `examples/G4/frobenius` follows the plane field in both orders, with the Runge-Kutta flows of Chapter 5.
 
 ```go file=examples/G4/frobenius/frobenius.go region=surface
+// Slope is the right side f(x, y, u) or g(x, y, u) of the total equation u_x = f, u_y = g.
+type Slope func(x, y, u float64) float64
+
+// lift returns the field (1, 0, f) or (0, 1, g) on R^3 whose integral curves run along x or along y and stay
+// tangent to the plane field du = f dx + g dy.
+func lift(h Slope, alongX bool) flow.Field {
+    return func(p []float64) []float64 {
+        v := h(p[0], p[1], p[2])
+        if alongX {
+            return []float64{1, 0, v}
+        }
+        return []float64{0, 1, v}
+    }
+}
+
+// SolveXY returns u(a, b) from u(0, 0) = u0 by following the plane field first along the x-axis to (a, 0) and then
+// along the line x = a to (a, b), with n Runge-Kutta steps on each leg.
+func SolveXY(f, g Slope, u0, a, b float64, n int) float64 {
+    p := flow.Flow(lift(f, true), []float64{0, 0, u0}, a, n)
+    return flow.Flow(lift(g, false), p, b, n)[2]
+}
+
+// SolveYX returns u(a, b) by following the plane field first along the y-axis and then along the line y = b.
+func SolveYX(f, g Slope, u0, a, b float64, n int) float64 {
+    p := flow.Flow(lift(g, false), []float64{0, 0, u0}, b, n)
+    return flow.Flow(lift(f, true), p, a, n)[2]
+}
 ```
 
 For $u_x = yu$, $u_y = xu$ both orders give $u(1, 0.5) = e^{0.5} \approx 1.6487$ to $10^{-10}$, with $200$ steps on each leg. For the contact planes, $z_x = y$ and $z_y = 0$, the condition reads $1 = 0$. Along $x$ first, the program gives $z(a, b) = 0$, and along $y$ first it gives $z(a, b) = ab$. @fig:frb-total-equation shows the solution surface of the first example.

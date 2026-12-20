@@ -58,7 +58,7 @@ cups that rise without bound near the wall. On the wall, $\ker\theta$ is the tan
 The form does not change under $z \mapsto z + 1$, so it passes to the solid torus $D^2 \times S^1$, with $z$ modulo $1$. This is the **Reeb foliation** of the solid torus. The boundary torus is one leaf. Each other leaf is a copy of the open disc, a plane, that winds around the torus infinitely often as it approaches the boundary leaf. @fig:frb-reeb draws the leaves.
 
 ::: figure fig:frb-reeb {fig=g4-frb-reeb width=1.0}
-The Reeb foliation. (a) The section $y = 0$ of the solid cylinder: the curves $z = 1/(1 - x^2) + c$ for several $c$, and the two lines of the wall, which is a leaf. (b) Two leaves @eq:frb-reeb-leaves as surfaces in the solid cylinder, with the wall drawn as a grid. In the solid torus the cups wind around and approach the boundary torus.
+The Reeb foliation. (a) The section $y = 0$ of the solid cylinder: the curves $z = 1/(1 - x^2) + c$ for several $c$, and the two lines of the wall, which is a leaf. (b) Two leaves @eq:frb-reeb-leaves as surfaces in the solid cylinder, cut in half, with the wall drawn as a grid. The heights are drawn at a reduced scale. In the solid torus the cups wind around and approach the boundary torus.
 :::
 
 The sphere $S^3$ is the union of the two solid tori $\lvert z_1 \rvert \le \lvert z_2 \rvert$ and $\lvert z_1 \rvert \ge \lvert z_2 \rvert$ in $\mathbb{C}^2$, glued along the torus $\lvert z_1 \rvert = \lvert z_2 \rvert$. A Reeb foliation on each, with a suitable choice of the function $1/(1 - r^2)$, glues to a smooth foliation of $S^3$ by surfaces. Reeb found it in his thesis [@reeb1952]. Its leaves are one torus and planes.

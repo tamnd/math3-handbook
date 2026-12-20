@@ -25,7 +25,7 @@ Since $t(1 - \cos t) = t^3/2 + O(t^5)$ and $t \sin t = t^2 + O(t^4)$, the gap is
 So a short cycle of moves shifts the car sideways, by an amount of the second order in $t$. This is why parking in a tight space takes several moves back and forth: each cycle gains a little to the side. @fig:frb-parking draws one cycle.
 
 ::: figure fig:frb-parking {fig=g4-frb-parking width=1.0}
-Parallel parking with the moves of @prop:frb-parking for $t = 0.8$. (a) The car in the plane at the start and after each of the four moves, with the path of the rear axle. It ends with the heading of the start, shifted by $t\sin t \approx 0.57$ to the right and by $t(1 - \cos t) \approx 0.24$ forward. (b) The same path in the configuration space with the coordinates $(x, y, \varphi)$, with the planes spanned by $V$ and $S$ at the corners.
+Parallel parking with the moves of @prop:frb-parking for $t = 0.8$. (a) The car in the plane at the start and after each of the four moves, with the path of the rear axle. It ends with the heading of the start, shifted by $t\sin t \approx 0.57$ to the right and by $t(1 - \cos t) \approx 0.24$ forward. (b) The same path in the configuration space with the coordinates $(x, y, \varphi)$, with the planes spanned by $V$ and $S$ at the corners. The dashed arrow joins the start to the end.
 :::
 
 ::: algorithm alg:frb-parking (The gap of the parking moves)
@@ -38,6 +38,30 @@ Output: the gap, and the error of the quotient, which is $O(t)$.
 :::
 
 ```go file=examples/G4/frobenius/frobenius.go region=parking
+// Drive and Steer are the two motions of the car on R^2 x S^1 with the coordinates (x, y, phi):
+// drive is cos phi d/dx + sin phi d/dy and steer is d/dphi.
+func Drive(p []float64) []float64 { return []float64{math.Cos(p[2]), math.Sin(p[2]), 0} }
+
+// Steer turns the car in place.
+func Steer(p []float64) []float64 { return []float64{0, 0, 1} }
+
+// DriveFlow and SteerFlow are the exact flows of the two fields.
+func DriveFlow(p []float64, t float64) []float64 {
+    return []float64{p[0] + t*math.Cos(p[2]), p[1] + t*math.Sin(p[2]), p[2]}
+}
+
+// SteerFlow turns the car by the angle t.
+func SteerFlow(p []float64, t float64) []float64 { return []float64{p[0], p[1], p[2] + t} }
+
+// Park returns the gap of the four moves drive t, steer t, drive -t, steer -t from p. By @prop:vff-bracket-gap it
+// is t^2 [D, S](p) + O(t^3), and [D, S] = sin phi d/dx - cos phi d/dy is the sideways motion.
+func Park(p []float64, t float64) []float64 {
+    q := SteerFlow(DriveFlow(SteerFlow(DriveFlow(p, t), t), -t), -t)
+    return []float64{q[0] - p[0], q[1] - p[1], q[2] - p[2]}
+}
+
+// Sideways returns [D, S](p) = (sin phi, -cos phi, 0).
+func Sideways(p []float64) []float64 { return []float64{math.Sin(p[2]), -math.Cos(p[2]), 0} }
 ```
 
 At $p = (0.3, -0.2, 0.7)$ the tests check that the error of the quotient stays below $2t$ and falls as $t$ halves, from $t = 0.1$ to $t = 0.025$. The heading returns exactly. From $0$ the gap matches the formula of @prop:frb-parking to $10^{-15}$.
