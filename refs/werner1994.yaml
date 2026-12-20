@@ -1,0 +1,10 @@
+key: werner1994
+type: thesis
+authors: [Benjamin Werner]
+last_names: [Werner]
+title: Une théorie des constructions inductives
+school: Université Paris VII (thèse de doctorat)
+year: 1994
+url: https://theses.hal.science/tel-00196524
+open: true
+note: Proves strong normalization of the calculus of constructions with inductive types, recursors that eliminate into types (strong elimination) and η-conversion, and proves confluence of the typed terms from it.

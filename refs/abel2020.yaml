@@ -1,0 +1,13 @@
+key: abel2020
+type: article
+authors: [Andreas Abel, Thierry Coquand]
+last_names: [Abel, Coquand]
+title: Failure of normalization in impredicative type theory with proof-irrelevant propositional equality
+venue: Logical Methods in Computer Science
+volume: 16
+pages: "14:1-14:5"
+year: 2020
+doi: 10.23638/LMCS-16(2:14)2020
+url: https://arxiv.org/abs/1911.08174
+open: true
+note: Gives a typed term with no normal form in a type theory with an impredicative sort of propositions and a proof-irrelevant equality, as in Lean, by adapting Girard's counterexample for System F with a decider for type equality. It refutes a conjecture of Werner.

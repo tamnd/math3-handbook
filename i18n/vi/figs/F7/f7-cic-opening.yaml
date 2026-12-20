@@ -1,0 +1,13 @@
+# The labels of figs/F7/f7-cic-opening.py in Vietnamese.
+'sort': 'sort'
+'var': 'var'
+'Chapter 2': 'Chương 2'
+'const': 'const'
+'new': 'mới'
+'Chapter 7': 'Chương 7'
+'$\Pi x{:}A.B : \mathrm{Sort}\,(\mathrm{imax}(u, v))$': '$\Pi x{:}A.B : \mathrm{Sort}\,(\mathrm{imax}(u, v))$'
+'app': 'app'
+'conv': 'conv'
+'inductive': 'quy nạp'
+'Chapter 8': 'Chương 8'
+'$T,\ T.c,\ T.\mathrm{rec},\ \to_\iota$': '$T,\ T.c,\ T.\mathrm{rec},\ \to_\iota$'

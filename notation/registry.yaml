@@ -4702,6 +4702,26 @@ symbols:
   - latex: '\mathsf{PA}_2'
     meaning: second-order arithmetic, with induction and comprehension for all formulas
     volume: F7
+  # F7 Type Theory, Chapter 9
+  - latex: '\mathcal{E}'
+    meaning: a global environment of axioms, definitions and inductive declarations
+    concept: typing-environment
+    volume: F7
+  - latex: '. ; . \vdash . : .'
+    meaning: the judgement that a term has a type in a global environment and a context
+    volume: F7
+  - latex: '\mathrm{Sort}\,u'
+    meaning: the sort at the universe level u, with Prop for Sort 0 and Type u for Sort (u + 1)
+    concept: universe-level
+    volume: F7
+  - latex: '\mathrm{imax}(.,.)'
+    meaning: the level of a Π-type, 0 when the second level is 0 and the maximum otherwise
+    concept: universe-level
+    volume: F7
+  - latex: '. \to_\delta .'
+    meaning: one δ-step, which unfolds a definition of the global environment
+    concept: typing-environment
+    volume: F7
   # F7 Type Theory, Chapter 8
   - latex: '\underline{k}'
     meaning: the numeral of k in System T, S applied k times to 0
