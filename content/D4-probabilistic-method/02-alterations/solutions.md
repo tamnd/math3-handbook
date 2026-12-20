@@ -57,7 +57,7 @@ The bound is $(1 + \ln 4)/4 \approx 0.597$ of $n$. The Petersen graph has $n = 1
 :::
 
 ::: solution exr:altr-crossing-k6
-For $K_6$ the bound is $15 - 18 + 6 = 3$. The drawing in @fig:altr-crossing (b) has 3 crossings, so $\operatorname{cr}(K_6) = 3$. For $K_7$ the bound is $21 - 21 + 6 = 6$, while $Z(7) = \tfrac{1}{4} \cdot 3 \cdot 3 \cdot 2 \cdot 2 = 9$, which is the crossing number of $K_7$.
+For $K_6$ the bound is $15 - 18 + 6 = 3$. The drawing in @fig:altr-crossing (b) has 3 crossings, so $\operatorname{cr}(K_6) = 3$. For $K_7$ the bound is $21 - 21 + 6 = 6$, while $H(7) = \tfrac{1}{4} \cdot 3 \cdot 3 \cdot 2 \cdot 2 = 9$, which is the crossing number of $K_7$.
 :::
 
 ::: solution exr:altr-codes-15
@@ -76,8 +76,8 @@ Put each vertex into $S$ with probability $p$. Let $X = \lvert S \rvert$ and let
 
 ::: solution exr:altr-short-cycles-count
 1. There are $\binom{n}{4}$ sets of 4 vertices, and each spans a copy of $K_4$ when its 6 pairs are edges, with probability $p^6$ by @lem:vcol-random-pairs.
-2. A cycle of length $\ell$ through 1 comes from the sequences $(1, v_2, \dots, v_\ell)$ of distinct vertices. There are $(n - 1)_{\ell - 1}$ of them, and each cycle comes from two, one for each direction. Each cycle is present with probability $p^\ell$.
-3. The sum is $n (n - 1)_{\ell - 1} p^\ell / 2 = (n)_\ell \, p^\ell / 2$. Each cycle has $\ell$ vertices, so the sum over the vertices counts each cycle $\ell$ times. Dividing by $\ell$ gives @eq:altr-cycles-mean.
+2. A cycle of length $\ell$ through 1 comes from the sequences $(1, v_2, \dots, v_\ell)$ of distinct vertices. There are $(n - 1)^{\underline{\ell - 1}}$ of them, and each cycle comes from two, one for each direction. Each cycle is present with probability $p^\ell$.
+3. The sum is $n (n - 1)^{\underline{\ell - 1}} p^\ell / 2 = n^{\underline{\ell}} \, p^\ell / 2$. Each cycle has $\ell$ vertices, so the sum over the vertices counts each cycle $\ell$ times. Dividing by $\ell$ gives @eq:altr-cycles-mean.
 :::
 
 ::: solution exr:altr-greedy-steps
@@ -87,8 +87,8 @@ Put each vertex into $S$ with probability $p$. Let $X = \lvert S \rvert$ and let
 :::
 
 ::: solution exr:altr-crossing-bipartite
-1. A tree with $n \ge 3$ vertices has $n - 1 \le 2n - 4$ edges. Otherwise each face of a plane drawing has a boundary walk of length at least 4, since there is no triangle, and each edge lies on at most two face boundaries. So $4f \le 2m$. With $n - m + f = 2$ from @thm:euler-formula, $m \le 2n - 4$.
-2. Remove one edge of each crossing of a good drawing with $\operatorname{cr}(G)$ crossings. The planar graph $H$ that remains has no triangle. A component with $n_i$ vertices has at most $2 n_i - 2$ edges, by part 1 or because $n_i \le 2$. As in the proof of @prop:altr-crossing-euler, $H$ has at most $2n - 4$ edges, so $m - \operatorname{cr}(G) \le 2n - 4$.
+1. A connected graph is covered by @prop:planar-edge-bound. Otherwise there are $c \ge 2$ components, with $n_1, \dots, n_c$ vertices. A component with $n_i \ge 3$ has at most $2 n_i - 4 \le 2 n_i - 2$ edges, and a component with $n_i \le 2$ has $n_i - 1 \le 2 n_i - 2$ edges. The sum is at most $2n - 2c \le 2n - 4$.
+2. Remove one edge of each crossing of a good drawing with $\operatorname{cr}(G)$ crossings. The planar graph $H$ that remains has $n$ vertices and no triangle. By part 1 it has at most $2n - 4$ edges, so $m - \operatorname{cr}(G) \le 2n - 4$.
 3. $K_{3,3}$ has $n = 6$ and $m = 9$, so $\operatorname{cr} \ge 1$. $K_{4,4}$ has $n = 8$ and $m = 16$, so $\operatorname{cr} \ge 4$. Both bounds are the true values.
 :::
 
@@ -109,7 +109,7 @@ The constant $4/243 \approx 1/60.75$ is a little larger than $1/64$, but it need
 :::
 
 ::: hint exr:altr-unit-circles
-1. Remove the circles with at most two points of $P$. They give at most $2 \lvert C \rvert$ incidences. On each other circle, join consecutive points by arcs, so a circle with $k$ points gives $k$ edges. Two points lie on at most two unit circles, so each pair is joined at most twice. Keep one edge of each pair: at least half of the edges remain, and they form a graph. Two circles meet at most twice, so the drawing has at most $2 \lvert C \rvert^2$ crossing points. The drawing need not be good, but by the fact quoted after @def:altr-crossing-number, $\operatorname{cr}(G)$ is at most this number. Apply the crossing lemma as in the proof of @thm:altr-szemeredi-trotter.
+1. Remove the circles with at most two points of $P$. They give at most $2 \lvert C \rvert$ incidences. On each other circle, join consecutive points by arcs, so a circle with $k$ points gives $k$ edges. Two points lie on at most two unit circles, so each pair is joined at most twice. Keep one edge of each pair: at least half of the edges remain, and they form a graph. Two circles meet at most twice, and several arcs can pass through one point, so count pairs of arcs and not points. A crossing pair of edges lies on two distinct circles, and each pair of circles gives at most 2 crossing pairs of arcs. So the drawing has at most $2 \binom{\lvert C \rvert}{2} \le \lvert C \rvert^2$ crossing pairs of edges. The drawing need not be good, but by the fact quoted after @def:altr-crossing-number, $\operatorname{cr}(G)$ is at most this number. Apply the crossing lemma as in the proof of @thm:altr-szemeredi-trotter.
 2. Take for $C$ the $n$ unit circles centered at the points of $P$. A pair at distance 1 gives two incidences, so their number is at most $I(P, C)/2 \le c'' n^{4/3}$.
 :::
 
@@ -119,12 +119,12 @@ Let $p = n^{-1/2}$. The mean number of copies of $K_4$ is at most $n^4 p^6 / 24 
 
 ::: hint exr:altr-ajtai-averaging
 Let $N = \binom{n}{s}$. A vertex lies in $\binom{n - 1}{s - 1}$ of the sets, an edge in $\binom{n - 2}{s - 2}$, and a crossing in $\binom{n - 4}{s - 4}$, since its four ends are distinct. So the average gives
-$$ \operatorname{cr}(G) \frac{(s)_4}{(n)_4} \ge m \frac{(s)_2}{(n)_2} - 3s . $$
-Take $s$ near $8 n^2 / m$, which lies between 4 and $n$ when $m \ge 8n$, and use $(s)_4 / (n)_4 \le (s/n)^4$ and $(s)_2 / (n)_2 \ge \bigl( (s - 1)/n \bigr)^2$. The case $4n \le m < 8n$ follows from $\operatorname{cr}(G) \ge m - 3n$, as then $m - 3n \ge m/4 \ge m^3 / (256 n^2)$.
+$$ \operatorname{cr}(G) \frac{s^{\underline{4}}}{n^{\underline{4}}} \ge m \frac{s^{\underline{2}}}{n^{\underline{2}}} - 3s . $$
+Take $s$ near $8 n^2 / m$, which lies between 4 and $n$ when $m \ge 8n$, and use $s^{\underline{4}} / n^{\underline{4}} \le (s/n)^4$ and $s^{\underline{2}} / n^{\underline{2}} \ge \bigl( (s - 1)/n \bigr)^2$. The case $4n \le m < 8n$ follows from $\operatorname{cr}(G) \ge m - 3n$, as then $m - 3n \ge m/4 \ge m^3 / (256 n^2)$.
 :::
 
 ::: hint exr:altr-distinct-distances
-Remove the circles with at most two points, which lose at most $2nt$ incidences out of $n(n - 1)$. Join consecutive points on each other circle. A pair of points $u, v$ is joined by an arc of a circle only if the center lies on the bisector line of $u v$. If the pair is joined more than $k$ times, then the bisector holds more than $k$ centers. Use @exr:altr-rich-lines to bound the number of bisectors with many centers, and delete the edges of high multiplicity. The rest form a graph with multiplicity at most $k$ and at least $c n^2$ edges. Two circles meet at most twice, so the drawing has at most $2 (nt)^2$ crossing points, and $\operatorname{cr}$ is at most this number. A crossing lemma for multigraphs with multiplicity at most $k$, $\operatorname{cr} \ge m^3 / (64 k n^2)$, then gives $n^4 / (k n^2) \le c \, n^2 t^2$. With $k$ near $n^{2/5}$ this gives $t \ge c \, n^{4/5}$.
+Remove the circles with at most two points, which lose at most $2nt$ incidences out of $n(n - 1)$. Join consecutive points on each other circle. A pair of points $u, v$ is joined by an arc of a circle only if the center lies on the bisector line of $u v$. If the pair is joined more than $k$ times, then the bisector holds more than $k$ centers. Use @exr:altr-rich-lines to bound the number of bisectors with many centers, and delete the edges of high multiplicity. The rest form a graph with multiplicity at most $k$ and at least $c n^2$ edges. Each pair of circles meets at most twice, so, counting pairs of arcs as in @exr:altr-unit-circles, the drawing has at most $2 \binom{nt}{2} \le (nt)^2$ crossing pairs of edges, and $\operatorname{cr}$ is at most this number. A crossing lemma for multigraphs with multiplicity at most $k$ says that $\operatorname{cr} \ge m^3 / (64 k n^2)$ when $m \ge 4kn$. Here $m \ge c n^2 \ge 4kn$ for large $n$, since $k$ is much smaller than $n$. This gives $n^4 / (k n^2) \le c \, n^2 t^2$. With $k$ near $n^{2/5}$ this gives $t \ge c \, n^{4/5}$.
 :::
 
 ::: solution exr:altr-dominating-compute

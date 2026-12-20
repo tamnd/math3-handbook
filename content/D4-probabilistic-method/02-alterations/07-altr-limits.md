@@ -22,7 +22,7 @@ For $k \ge 11$ we have $k - 2 > k/2$, so $n^{2/3} > k / (26 \ln k)$. Hence
 $$ R(3, k) > \frac{n}{2} > \frac{1}{2 \cdot 26^{3/2}} \left( \frac{k}{\ln k} \right)^{3/2} > \frac{1}{300} \left( \frac{k}{\ln k} \right)^{3/2} . $$
 :::
 
-The exponent $3/2$ comes from the balance in the proof. The triangles force $p \le c \, n^{-2/3}$, and then the independent sets force $k \ge c' \, n^{2/3} \ln n$. Without the deletion, the mean number of triangles must be less than 1. That forces $p < n^{-1}$, and then a random graph has independent sets of size about $n/2$, which gives no useful bound.
+The exponent $3/2$ comes from the balance in the proof. The triangles force $p \le c \, n^{-2/3}$, and then the independent sets force $k \ge c' \, n^{2/3} \ln n$. Without the deletion, the mean number of triangles must be less than 1. That forces $p$ to be of order at most $1/n$, and then a random graph has independent sets of linear size, which gives no useful bound.
 
 ## Better bounds
 
@@ -30,7 +30,7 @@ The truth is larger. The local lemma of Chapter 5 gives $R(3, k) \ge c (k / \ln 
 
 ## What the chapter did not cover
 
-The deletion method has many more uses. It gives lower bounds for the Turán numbers of hypergraphs and for the extremal numbers of bipartite graphs, and it gives sets with no three points in arithmetic progression. Rödl's nibble removes a random part of the bad structure in many small rounds, and it finds almost perfect matchings in hypergraphs. The book of Alon and Spencer [@alon2016, Chapter 3] has more examples, and the book of Molloy and Reed [@molloy2002] uses the nibble for graph colorings.
+The deletion method has many more uses. It gives lower bounds for the Turán numbers of hypergraphs and for the extremal numbers of bipartite graphs, and it gives sets with no three points in arithmetic progression. Rödl's nibble chooses a small random part of the object in each of many rounds and deletes the conflicts, and it finds almost perfect matchings in hypergraphs. The book of Alon and Spencer [@alon2016, Chapter 3] has more examples, and the book of Molloy and Reed [@molloy2002] uses the nibble for graph colorings.
 
 ::: check chk:altr-limits
 1. Where does the proof of @prop:altr-r3k use that $p (a - 1)/2 \ge 2 \ln n$?

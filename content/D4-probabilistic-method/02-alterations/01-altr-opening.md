@@ -85,7 +85,7 @@ for v := 0; v < n; v++ {
 return color, kept, bad
 ```
 
-The test of the program checks ten seeds with $n = 18$ and $k = 4$. Each time the kept vertices span no monochromatic $K_4$, and at least $n - X$ vertices are kept. The program removes at most one vertex for each bad set, and it removes none when an earlier removal has hit the set.
+The test of the program checks ten seeds with $n = 10$ and $k = 4$, where the bound $10 - 210/32 \approx 3.4$ of @thm:altr-ramsey-deletion is positive. Each time the kept vertices span no monochromatic $K_4$, and at least $n - X$ vertices are kept. The program removes at most one vertex for each bad set, and it removes none when an earlier removal has hit the set.
 
 ::: check chk:altr-opening
 1. Why does the proof fix a coloring with $X \le \mathbb{E}[X]$, and not a coloring with $X = 0$?

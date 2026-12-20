@@ -11,7 +11,7 @@ Compute the bound of @thm:altr-dominating for graphs with minimum degree $\delta
 :::
 
 ::: exercise exr:altr-crossing-k6 {level=1}
-Compute the bound $m - 3n + 6$ of @prop:altr-crossing-euler for $K_6$ and for $K_7$. Use @fig:altr-crossing to find $\operatorname{cr}(K_6)$. For $K_7$, compare the bound with Guy's count $Z(7)$.
+Compute the bound $m - 3n + 6$ of @prop:altr-crossing-euler for $K_6$ and for $K_7$. Use @fig:altr-crossing to find $\operatorname{cr}(K_6)$. For $K_7$, compare the bound with Hill's count $H(7)$.
 :::
 
 ::: exercise exr:altr-codes-15 {level=1}
@@ -47,7 +47,7 @@ Let $u_t$ be the number of undominated vertices after $t$ steps of @alg:altr-gre
 :::
 
 ::: exercise exr:altr-crossing-bipartite {level=2}
-1. Show that a connected planar graph with $n \ge 3$ vertices and no triangle has at most $2n - 4$ edges. Use Euler's formula, and count the pairs of a face and an edge on its boundary.
+1. By @prop:planar-edge-bound, a connected planar graph with $n \ge 3$ vertices and no triangle has at most $2n - 4$ edges. Show that the same bound holds for each planar graph with $n \ge 3$ vertices and no triangle, connected or not.
 2. Prove, as in @prop:altr-crossing-euler, that $\operatorname{cr}(G) \ge m - 2n + 4$ for each graph with $n \ge 3$ vertices and no triangle.
 3. Deduce $\operatorname{cr}(K_{3,3}) \ge 1$ and $\operatorname{cr}(K_{4,4}) \ge 4$.
 :::

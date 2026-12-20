@@ -17,7 +17,7 @@ HERE = (2, 9)
 THROUGH = [ab for ab in LINES if HERE in INC[ab]]
 assert THROUGH == [(1, 7), (2, 5), (3, 3)]
 
-ALT = ("Three columns of 18 dots at x = 1, 2 and 3, and 27 grey segments, each through one dot of each column. Three "
+ALT = ("Three columns of 18 dots at x = 1, 2 and 3, and 27 gray segments, each through one dot of each column. Three "
        "of the segments are colored; they all pass through the dot at x = 2, y = 9.")
 
 

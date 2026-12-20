@@ -8,13 +8,13 @@ The first step needs the mean number of short cycles. D3 bounded it by $n^i p^i$
 
 ::: proposition prop:altr-short-cycles (Short cycles in a random graph)
 Let $3 \le \ell \le n$. The mean number of cycles of length $\ell$ in $G(n, p)$ is
-$$ \frac{(n)_\ell \, p^\ell}{2 \ell} , \qquad (n)_\ell = n (n - 1) \cdots (n - \ell + 1) . $$ {#eq:altr-cycles-mean}
+$$ \frac{n^{\underline{\ell}} \, p^\ell}{2 \ell} , \qquad n^{\underline{\ell}} = n (n - 1) \cdots (n - \ell + 1) . $$ {#eq:altr-cycles-mean}
 So the mean number $X_g$ of cycles of length at most $g$ satisfies
-$$ \mathbb{E}[X_g] = \sum_{\ell = 3}^{g} \frac{(n)_\ell \, p^\ell}{2 \ell} \le \sum_{\ell = 3}^{g} \frac{(np)^\ell}{2 \ell} . $$
+$$ \mathbb{E}[X_g] = \sum_{\ell = 3}^{g} \frac{n^{\underline{\ell}} \, p^\ell}{2 \ell} \le \sum_{\ell = 3}^{g} \frac{(np)^\ell}{2 \ell} . $$
 :::
 
 ::: proof
-A sequence $(v_1, \dots, v_\ell)$ of distinct vertices gives the cycle with the edges $v_1 v_2, \dots, v_{\ell - 1} v_\ell, v_\ell v_1$ in $K_n$. There are $(n)_\ell$ such sequences. Each cycle comes from $2 \ell$ sequences: the cycle has $\ell$ vertices at which a sequence can start, and two directions. So $K_n$ has $(n)_\ell / (2 \ell)$ cycles of length $\ell$. A fixed cycle has $\ell$ edges, so by @lem:vcol-random-pairs it is in $G(n, p)$ with probability $p^\ell$. Linearity of expectation gives @eq:altr-cycles-mean, and the sum over $\ell$ gives the second claim, with $(n)_\ell \le n^\ell$.
+A sequence $(v_1, \dots, v_\ell)$ of distinct vertices gives the cycle with the edges $v_1 v_2, \dots, v_{\ell - 1} v_\ell, v_\ell v_1$ in $K_n$. There are $n^{\underline{\ell}}$ such sequences. Each cycle comes from $2 \ell$ sequences: the cycle has $\ell$ vertices at which a sequence can start, and two directions. So $K_n$ has $n^{\underline{\ell}} / (2 \ell)$ cycles of length $\ell$. A fixed cycle has $\ell$ edges, so by @lem:vcol-random-pairs it is in $G(n, p)$ with probability $p^\ell$. Linearity of expectation gives @eq:altr-cycles-mean, and the sum over $\ell$ gives the second claim, with $n^{\underline{\ell}} \le n^\ell$.
 :::
 
 With $p = n^{\theta - 1}$ we get $np = n^\theta$, and the bound is at most $g \, n^{\theta g}$. Since $\theta g < 1$, this is a small part of $n$ for large $n$. @fig:altr-girth shows how fast the mean falls behind $n$.
@@ -35,7 +35,7 @@ edges. For $g = 4$ the graph has no $C_3$ and no $C_4$, and it has about $n^{4/3
 
 The same proof works for set systems. A $k$-uniform hypergraph is a family of $k$-sets, its edges, from a set of vertices. Its chromatic number is the least number of colors in a coloring of the vertices in which no edge is monochromatic. A cycle of length $\ell \ge 2$ is a sequence of distinct vertices $v_1, \dots, v_\ell$ and distinct edges $e_1, \dots, e_\ell$ with $v_i, v_{i+1} \in e_i$, where $v_{\ell + 1} = v_1$. A cycle of length 2 is a pair of edges that share two vertices.
 
-::: theorem thm:altr-hypergraph-girth (Erdős and Hajnal)
+::: proposition prop:altr-hypergraph-girth (Erdős and Hajnal)
 For all integers $k \ge 2$, $g \ge 2$ and $r \ge 2$, there is a $k$-uniform hypergraph with no cycle of length at most $g$ and chromatic number more than $r$.
 :::
 

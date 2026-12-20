@@ -4,7 +4,7 @@ title: The crossing lemma
 
 A graph is [[planar-graph|planar]] when it has a drawing in the plane in which no two edges cross. A graph with many edges is not planar, and it seems plain that it must have many crossings. The crossing lemma makes this exact, and its proof deletes vertices at random.
 
-A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if it has three properties. Two edges meet in finitely many points. Two edges with a common end meet only at that end. Two edges with no common end meet at most once, where they cross. A crossing is a pair of edges that meet. Drawings with straight edges in which no three vertices lie on a line are good. @fig:altr-crossing shows two such drawings of $K_6$.
+A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if it has three properties. Two edges meet in finitely many points. Two edges with a common end meet only at that end. Two edges with no common end meet at most once, where they cross. A crossing is a pair of edges with no common end that meet. Drawings with straight edges in which no three vertices lie on a line are good. @fig:altr-crossing shows two such drawings of $K_6$.
 
 ::: definition def:altr-crossing-number (Crossing number)
 The **crossing number** $\operatorname{cr}(G)$ of a graph $G$ is the least number of crossings in a good drawing of $G$.
@@ -52,12 +52,12 @@ $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^
 
 The proof uses the weak bound $m - 3n$ on a random part of the graph. The part has $p^2 m$ edges and $pn$ vertices, so for the right $p$ the weak bound is strong for the part. Each crossing of the part is a crossing of $G$, and it survives with probability $p^4$.
 
-For $K_n$ we have $m = n(n - 1)/2$, and $m \ge 4n$ when $n \ge 9$. The lemma gives $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. R. K. Guy found drawings of $K_n$ with
-$$ Z(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
-crossings, about $n^4/64$, and $Z(n)$ is the crossing number for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. @fig:altr-crossing-random shows the two bounds against $Z(n)$.
+For $K_n$ we have $m = n(n - 1)/2$, and $m \ge 4n$ when $n \ge 9$. The lemma gives $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill found drawings of $K_n$ with
+$$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
+crossings, about $n^4/64$, and R. K. Guy conjectured that they are optimal. The conjecture is proved for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. @fig:altr-crossing-random shows the two bounds against $H(n)$.
 
 ::: figure fig:altr-crossing-random {fig=d4-altr-crossing-random width=1}
-Lower bounds for $\operatorname{cr}(K_n)$ as parts of Guy's count $Z(n)$, for $9 \le n \le 80$. The solid curve is the crossing lemma, which tends to $1/8$. The dashed curve is the bound $m - 3n + 6$ of @prop:altr-crossing-euler, which tends to 0.
+Lower bounds for $\operatorname{cr}(K_n)$ as parts of Hill's count $H(n)$, for $9 \le n \le 80$. The solid curve is the crossing lemma, which tends to $1/8$. The dashed curve is the bound $m - 3n + 6$ of @prop:altr-crossing-euler, which tends to 0.
 :::
 
 The lemma is sharp up to a constant factor for all $m \ge 4n$. Take $n/k$ disjoint copies of $K_k$ with $k$ about $2m/n$. The graph has about $m$ edges. Draw each copy on a regular polygon, with $\binom{k}{4}$ crossings, and keep the copies apart. The total is about $(n/k) k^4 / 24 = m^3 / (3 n^2)$.

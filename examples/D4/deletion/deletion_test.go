@@ -7,9 +7,12 @@ import (
 )
 
 func TestRamseyRepair(t *testing.T) {
+	// For n = 10 and k = 4 the mean number of monochromatic K_4 is C(10, 4)/2^5 = 6.5625, so n - bad is positive
+	// for many seeds, and the bound kept >= n - bad says something.
+	positive := 0
 	for seed := uint64(1); seed <= 10; seed++ {
 		rng := rand.New(rand.NewPCG(seed, 2))
-		n, k := 18, 4
+		n, k := 10, 4
 		color, kept, bad := RamseyRepair(n, k, rng)
 		if c := CountMonochromatic(color, kept, k); c != 0 {
 			t.Fatalf("seed %d: %d monochromatic K_%d after the repair", seed, c, k)
@@ -17,12 +20,17 @@ func TestRamseyRepair(t *testing.T) {
 		if len(kept) < n-bad {
 			t.Fatalf("seed %d: kept %d vertices, fewer than n - bad = %d", seed, len(kept), n-bad)
 		}
+		if n-bad > 0 {
+			positive++
+		}
+	}
+	if positive < 3 {
+		t.Fatalf("only %d seeds have n - bad > 0", positive)
 	}
 }
 
 func TestRamseyRepairMean(t *testing.T) {
-	// For n = 18 and k = 4 the mean number of monochromatic K_4 is C(18, 4)/2^5 = 95.625, so the bound of the
-	// theorem is negative. For n = 10 it is 10 - 210/32 = 3.4375, and some seed keeps at least 4 vertices.
+	// For n = 10 the bound of the theorem is 10 - 210/32 = 3.4375, so some coloring keeps at least 4 vertices.
 	best := 0
 	for seed := uint64(1); seed <= 20; seed++ {
 		_, kept, _ := RamseyRepair(10, 4, rand.New(rand.NewPCG(seed, 2)))

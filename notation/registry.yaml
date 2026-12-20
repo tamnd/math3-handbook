@@ -499,6 +499,8 @@ symbols:
         scope: D11/01-attack
       - meaning: the stability function of a method, the factor with y_1 = R(z) y_0 on the test equation y' = lambda y, z = h lambda
         scope: C1/12-stiffness
+      - scope: D4
+        meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -3475,6 +3477,8 @@ symbols:
         meaning: the height max(|p|, |q|) of a rational number p/q in lowest terms
       - meaning: the relative entropy of \nu with respect to \mu
         scope: P3/08-large-deviations
+      - scope: D4/02-alterations
+        meaning: the number of crossings of Hill's drawings of K_n, (1/4) floor(n/2) floor((n-1)/2) floor((n-2)/2) floor((n-3)/2), as H(n)
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -3994,6 +3998,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
       - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
         scope: P3/08-large-deviations
+      - scope: D4/02-alterations
+        meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
