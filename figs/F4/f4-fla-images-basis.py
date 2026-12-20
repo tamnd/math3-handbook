@@ -37,12 +37,12 @@ def images_basis(c):
     c.segment3(-1.6 * V1, 2.6 * V1, color="ink", width=1.0)
     c.label(2.6 * V1, "C", pos="below")
     for t in TS:
-        c.point(t * V1, r"%s\mathbf{v}_1" % {1: "", -1: "-", 2: "2"}[t], pos="below" if t == 2 else "above")
+        c.point(t * V1, r"%s\mathbf{v}_1" % {1: "", -1: "-", 2: "2"}[t], pos="above left" if t == 2 else "above")
     ax = OFF
     c.arrow(ax + S2 * np.array([-1.5, 0]), ax + S2 * np.array([2.6, 0]), color="muted", width=0.5)
     c.arrow(ax + S2 * np.array([0, -2.8]), ax + S2 * np.array([0, 4.8]), color="muted", width=0.5)
     c.segment(ax - 1.3 * S2 * W1, ax + 2.3 * S2 * W1, color="ink", width=1.0)
     c.label(ax + 2.3 * S2 * W1, r"\operatorname{im} T", pos="right")
     for t in TS:
-        c.point(ax + t * S2 * W1, r"%s(1, 2)" % {1: "", -1: "-", 2: "2"}[t], pos="right")
+        c.point(ax + t * S2 * W1, r"%s(1, 2)" % {1: "", -1: "-", 2: "2"}[t], pos="left" if t == -1 else "right")
     c.point(ax, r"\mathbf{0}", pos="below right", color="accent")

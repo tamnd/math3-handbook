@@ -34,4 +34,4 @@ def basis_extension(c):
     c.arrow3(O, K1, color="accent", width=1.2, label=r"\mathbf{k}_1", pos="above")
     c.arrow3(O, K2, color="accent", width=1.2, label=r"\mathbf{k}_2", pos="left")
     c.arrow3(O, V1, color="ink", width=1.2, label=r"\mathbf{v}_1", pos="above left")
-    c.point(O, r"\mathbf{0}", pos="below right")
+    c.point(O, r"\mathbf{0}", pos="below")

@@ -56,12 +56,12 @@ def opening(c):
     for i, (a, b, sec, cost) in enumerate(STEPS):
         x, y = 0.5 + i * DX, 1.3 - i * DY
         box(c, x, y, W, H, accent=(i == len(STEPS) - 1))
-        c.text((x, y + 0.12), a if i != 1 else tt(a), size="scriptsize")
-        c.text((x, y - 0.06), b if i not in (0, 1, 2) else
+        c.text((x, y + 0.14), a if i != 1 else tt(a), size="scriptsize")
+        c.text((x, y - 0.04), b if i not in (0, 1, 2) else
                {0: tt("#check") + ", the hover", 1: tt("apply?") + ", " + tt("rw?"),
                 2: "Loogle, " + tt("#find")}[i], size="tiny", color="muted")
-        c.text((x, y - 0.18), "Section " + sec, size="tiny", color="muted")
-        c.text((x, y - H / 2 - 0.08), cost, size="tiny", color="muted")
+        c.text((x, y - 0.16), "Section " + sec, size="tiny", color="muted")
+        c.text((x, y - H / 2 - 0.1), cost, size="tiny", color="muted")
         if i < len(STEPS) - 1:
             c.arrow((x + W / 2 + 0.01, y - 0.05), (x + DX - W / 2 - 0.01, y - DY - 0.05), width=0.5)
             c.arrow((x, y + H / 2 + 0.01), (x, top - 0.01), color="accent", width=0.5)

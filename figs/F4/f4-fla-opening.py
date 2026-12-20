@@ -71,7 +71,8 @@ CW = 0.052
 
 
 def width(words):
-    return CW * len(words) + 0.2
+    """The box width; the box of "linear map" is wider so that the longer vi words fit."""
+    return CW * len(words) + 0.2 + (0.4 if words == "linear map" else 0)
 
 
 def edge_point(n, other):
@@ -104,4 +105,4 @@ def opening(c):
         c.rounded_rect(x - w / 2, ROW[r] - H / 2, x + w / 2, ROW[r] + H / 2, 0.05, color=col, width=0.7,
                        fill=tint(col, 0.85))
         c.text((x, ROW[r]), words, size="scriptsize")
-        c.text((x - w / 2 + 0.02, ROW[r] + H / 2 + 0.08), sec, pos="right", size="tiny", color=col)
+        c.text((x - w / 2 + 0.02, ROW[r] + H / 2 + 0.08), sec, pos="right", size="tiny", color=col, halo=True)
