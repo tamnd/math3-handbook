@@ -22,7 +22,7 @@ $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} 
 By the addition formula $y_{m + 1} = x_m + a y_m > y_m$, so $y_n$ increases and $y_n \ge n$, and likewise $x_n$ increases. The recurrence then gives $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$, so $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ (@fig:mrdp-growth). A common divisor of $x_n$ and $y_n$ divides $x_n^2 - d y_n^2 = 1$, so $\gcd(x_n, y_n) = 1$.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
-$y_n(a)$ for $a = 2, 4, 10$ and $n \le 12$, on a logarithmic scale. Each sequence lies between the lines $(2a - 1)^{n - 1}$ and $(2a)^{n - 1}$, so the slope tells $a$. This is what makes $y_n(a)$ a stand-in for a power.
+$y_n(a)$ for $a = 2, 4, 10$ and $n \le 12$, on a logarithmic scale. Each sequence lies between the lines $(2a - 1)^{n - 1}$ and $(2a)^{n - 1}$, so the slope tells $a$.
 :::
 
 ::: theorem thm:mrdp-pell-solutions (All solutions)
@@ -35,7 +35,7 @@ $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{that is,} \qu
 Then $x'^2 - d y'^2 = 1$ by the same rule as above. We have $y' < y$, since $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ by $(a - 1)^2 < d$. We have $y' \ge 0$, since $x^2 = 1 + d y^2 \le a^2 y^2$ by $y \ge 1$. And $x' > 0$, since $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ by $d < a^2$. By the invariant, $(x', y') = (x_m, y_m)$ for some $m$, and $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ gives $(x, y) = (x_{m + 1}, y_{m + 1})$.
 :::
 
-The proof runs the solutions down by the unit $a - \sqrt{d}$ until it reaches $(1, 0)$. @fig:mrdp-pell shows the way up for $a = 2$.
+@fig:mrdp-pell shows the steps for $a = 2$.
 
 ::: figure fig:mrdp-pell {fig=f5-mrdp-pell width=0.9}
 The hyperbola $x^2 - 3 y^2 = 1$ with its solutions $(1, 0)$, $(2, 1)$, $(7, 4)$, $(26, 15)$ in $\mathbb{N}^2$. Each arrow multiplies $x + y \sqrt{3}$ by the unit $2 + \sqrt{3}$, which sends $(x, y)$ to $(2x + 3y, x + 2y)$.
@@ -76,8 +76,7 @@ Let $n \ge 1$, $0 < i \le n$ and $0 \le j < 4n$. If $x_i \equiv x_j \pmod{x_n}$,
 ::: proof
 First, $2 x_{n - 1} < x_n$ unless $a = 2$ and $n = 1$. For $n \ge 2$ the recurrence gives $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$, and for $n = 1$, $x_0 = 1$ and $x_1 = a$. The residues of $x_0 < \cdots < x_{n - 1}$ then lie in $(0, x_n / 2)$, the residue of $x_n$ is $0$, and by part 5 of @prop:mrdp-congruences the residues of $x_{n + 1}, \dots, x_{2n}$ are $x_n - x_{n - 1}, \dots, x_n - x_0$, in $(x_n / 2, x_n)$. So $x_0, \dots, x_{2n}$ are pairwise incongruent modulo $x_n$. For $a = 2$ and $n = 1$ the residues of $x_0, x_1, x_2$ are $1, 0, 1$, and the only coincidence is between the indices $0$ and $2$.
 
-If $j \le 2n$, this gives $j = i$, since $0 < i \le n$ keeps $i$ out of that coincidence.
- If $2n < j < 4n$, then $x_j \equiv x_{4n - j}$ by part 5, with $0 < 4n - j < 2n$, so $4n - j = i$.
+If $j \le 2n$, this gives $j = i$, since $0 < i \le n$ keeps $i$ out of that coincidence. If $2n < j < 4n$, then $x_j \equiv x_{4n - j}$ by part 5, with $0 < 4n - j < 2n$, so $4n - j = i$.
 :::
 
 ::: figure fig:mrdp-step-down {fig=f5-mrdp-step-down width=1.0}
@@ -90,7 +89,7 @@ The step-down lemma for $a = 2$ and $n = 3$, with $x_3 = 26$. Top: $j = 0, \dots
 Input: $a \ge 2$ and a bound $N$.
 
 1. Set $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$, and compute $x_k, y_k$ for $k \le N$ by the recurrences, in big integers.
-2. Check $x_k^2 - d y_k^2 = 1$, the addition formulas, the bounds on $y_k$, each part of @prop:mrdp-congruences and @prop:mrdp-step-down for all indices up to $N$.
+2. Check $x_k^2 - d y_k^2 = 1$, the addition formulas, the bounds on $y_k$, parts 1, 3, 4 and 5 of @prop:mrdp-congruences and @prop:mrdp-step-down for all indices up to $N$.
 :::
 
 ```go file=examples/F5/dioph/pell.go region=pell
@@ -100,7 +99,8 @@ for k := 2; k <= n; k++ {
 }
 ```
 
-`CheckPell` runs the checks for every $a \le 20$ with $N = 50$ and finds no failure. The numbers grow fast: $y_{20}(10)$ has $25$ digits, as $20^{19}$ does.
+`CheckPell` runs the checks for every $a \le 20$ with $N = 50$ and finds no failure, and `TestShift` checks part 2. The numbers grow fast: $y_{20}(10)$ has $25$ digits.
+
 
 ::: check chk:mrdp-pell
 1. Compute $x_3(3)$ and $y_3(3)$, and check that they solve $x^2 - 8 y^2 = 1$.

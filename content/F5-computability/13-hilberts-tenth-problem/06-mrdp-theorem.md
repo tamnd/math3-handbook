@@ -18,8 +18,7 @@ $\wedge$, $\vee$ and $\exists z < t$. The first two are @prop:mrdp-closure, and 
 $\forall z < t \, \psi$. Let $\psi$ define the Diophantine relation $R(z, b)$, where $b$ lists the other free variables. Then $\forall z < t \, \psi$ holds exactly when $t = 0$, or there is $y$ with $y + 1 = t$ and $\forall z \le y \, R(z, b)$. The last relation is Diophantine by @cor:mrdp-bounded, and substituting the polynomial $t$ keeps it so.
 :::
 
-With @thm:mrdp-ce, the c.e. sets are exactly the Diophantine sets. Chapter 1 asked what a computer can do, and Chapter 6 found the halting problem
-; the answer now reaches back to a question about integers that Hilbert posed in 1900. By @thm:mrdp-tenth, no program decides whether a polynomial equation with integer coefficients has a solution. The proof took seventy years and four steps (@fig:mrdp-history).
+With @thm:mrdp-ce, the c.e. sets are exactly the Diophantine sets. Chapter 1 asked what a computer can do, and Chapter 6 found the halting problem; the answer now reaches back to a question about integers that Hilbert posed in 1900. By @thm:mrdp-tenth, no program decides whether a polynomial equation with integer coefficients has a solution. The proof took seventy years and four steps (@fig:mrdp-history).
 
 ::: figure fig:mrdp-history {fig=f5-mrdp-history width=1.0}
 A time line from Hilbert's problem of 1900 to the theorem. Davis's normal form came in 1953 and Julia Robinson's hypothesis in 1952. Davis, Putnam and Robinson proved in 1961 that c.e. sets are exponential Diophantine, and Matiyasevich proved the hypothesis in 1970. Later papers gave the prime polynomial in 1976 and the register proof in 1984.

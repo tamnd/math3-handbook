@@ -8,7 +8,7 @@ In 1900 Hilbert asked for a method that decides whether a polynomial equation wi
 The plan of the proof. Pell sequences grow like powers, so exponentiation is Diophantine. A bounded universal quantifier can be packed into one number by the Chinese remainder theorem. Together they turn every $\Sigma_1$ formula into an equation. The register machines of Chapter 1 give a second route.
 :::
 
-The proof joins the work of four people over twenty years: Davis, Putnam, Julia Robinson and Matiyasevich. It ends the volume's march from programs to sets, since a program, a $\Sigma_1$ formula and a polynomial now define the same sets. The Go package is `examples/F5/dioph`.
+The proof joins the work of four people over twenty years: Davis, Putnam, Julia Robinson and Matiyasevich. It closes a circle in the volume: a program, a $\Sigma_1$ formula and a polynomial now define the same sets. The Go package is `examples/F5/dioph`.
 
 ## Goals
 
@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Register machines and the pairing function (@def:rgm-program, @def:rgm-configuration, @alg:rgm-pair), c.e. sets (@def:cenum-ce, @thm:cenum-equivalent-forms, @prop:cenum-projection, @prop:cenum-k-ce), $\Sigma_1$ formulas (@def:ginc-sigma-one, @thm:ginc-ce-sigma-one) and bounded formulas (@def:pa-delta-zero). Pell's equation of T1 (@def:pell-equation) helps but is not needed.
+Register machines and the pairing function (@def:rgm-program, @def:rgm-configuration, @alg:rgm-pair), c.e. sets (@def:cenum-ce, @thm:cenum-equivalent-forms, @prop:cenum-k-ce), $\Sigma_1$ formulas (@def:ginc-sigma-one, @thm:ginc-ce-sigma-one) and bounded formulas (@def:pa-delta-zero). Pell's equation of T1 (@def:pell-equation) helps but is not needed.

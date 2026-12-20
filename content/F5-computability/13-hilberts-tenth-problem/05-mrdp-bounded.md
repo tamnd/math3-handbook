@@ -31,17 +31,7 @@ Each condition is Diophantine. In (1), $Q$ is a polynomial in $y, u, a$, and $t 
 Packing the witnesses $1, 4, 9$ of $x = k^2$ for $k = 1, 2, 3$, with $t = 6$. The moduli are $7, 13, 19$ and $1 + 6c = 1729$ gives $c = 288$, which is $1, 2, 3$ modulo them. The witness $e = 1681$ is $1, 4, 9$ modulo them, so $1729 \mid e - c^2$, one condition in place of three.
 :::
 
-`Pack` computes $c$ and builds $e$ one modulus at a time.
-
-```go file=examples/F5/dioph/bounded.go region=pack
-e, m := bi(0), bi(1) // e ≡ w_j (mod 1 + jt) for j < k, m = product
-for k, mk := range moduli {
-    // e + m h ≡ w_k (mod m_k), with h = (w_k - e) m^{-1} mod m_k
-    h := mod(mul(sub(bi(w[k]), e), new(big.Int).ModInverse(m, mk)), mk)
-    e = add(e, mul(m, h))
-    m = mul(m, mk)
-}
-```
+`Pack` in the Go package computes $c$ and $e$.
 
 The bound $u$ on the witnesses can be dropped, and $k$ may start at $0$.
 
@@ -53,8 +43,7 @@ If $R(k, y, a) \subseteq \mathbb{N}^{2 + n}$ is Diophantine, then so is $\{ (y, 
 Let $R(k, y, a) \iff \exists x \, P(k, y, a, x) = 0$. If $\forall k \le y \, R(k, y, a)$, let $u$ be the largest of the least witnesses for $k = 0, \dots, y$. So $\forall k \le y \, R$ holds exactly when $\exists u \, \forall k \le y \, \exists x \le u \, P = 0$. Put $y' = y + 1$ and $k' = k + 1$; then $k'$ runs over $1, \dots, y'$, and $P(k' - 1, y' - 1, a, x)$ is a polynomial in $y', k', x, a$. Apply @thm:mrdp-bounded and project out $u$ and $y'$.
 :::
 
-Davis proved in 1953 that every c.e. set has the form $\{ a : \exists y \, \forall k \le y \, \exists x_1 \cdots \exists x_m \, P(a, k, y, x) = 0 \}$, his normal form [@davis1953]. By the corollary, the one bounded $\forall$ left in it is harmless. In 1961 Davis, Putnam and Robinson used exponentiation to remove that $\forall$, and showed that every c.e. set is exponential Diophantine [@davisputnamrobinson1961].
- What remained was Julia Robinson's hypothesis of 1952: some Diophantine relation grows exponentially, and then $m = n^k$ is Diophantine [@robinson1952]. Matiyasevich found such a relation in 1970, $v = F_{2u}$ with $F$ the Fibonacci numbers [@matiyasevich1970]. The Pell sequences of @sec:mrdp-pell play the same part.
+Davis proved in 1953 that every c.e. set has the form $\{ a : \exists y \, \forall k \le y \, \exists x \, P(a, k, y, x) = 0 \}$, his normal form [@davis1953]. By the corollary, its bounded $\forall$ is harmless once exponentiation is Diophantine. Davis, Putnam and Robinson proved in 1961 that every c.e. set is exponential Diophantine [@davisputnamrobinson1961]. Robinson had shown in 1952 that one Diophantine relation of exponential growth would make $m = n^k$ Diophantine [@robinson1952]. Matiyasevich found one in 1970, $v = F_{2u}$ with $F$ the Fibonacci numbers [@matiyasevich1970].
 
 ::: check chk:mrdp-bounded
 1. In the proof, why must every prime factor of $1 + kt$ exceed $Q$?

@@ -28,7 +28,7 @@ Four examples, with unknowns in $\mathbb{N}$:
 The last example uses two equations. Over $\mathbb{N}$, as over $\mathbb{Z}$, $p = 0$ and $q = 0$ hold together exactly when $p^2 + q^2 = 0$. @fig:mrdp-examples shows the first example.
 
 ::: figure fig:mrdp-examples {fig=f5-mrdp-examples width=1.0}
-The composites as the values of $(x_1 + 2)(x_2 + 2)$. Left: the value at each point $(x_1, x_2)$ with $x_1, x_2 \le 6$. Right: the numbers up to $40$ that these values hit are exactly the composites. The primes and $0$, $1$ are never hit.
+The composites as the values of $(x_1 + 2)(x_2 + 2)$. Left: the value at each point $(x_1, x_2)$ with $x_1, x_2 \le 6$. Right: the numbers up to $40$, with the values at the points with $x_1, x_2 \le 18$ marked. They are exactly the composites, since a composite up to $40$ has a factor pair with both factors from $2$ to $20$.
 :::
 
 ::: proposition prop:mrdp-closure (Closure properties)
@@ -41,7 +41,7 @@ The composites as the values of $(x_1 + 2)(x_2 + 2)$. Left: the value at each po
 Let $R$ be defined by $p(a, x) = 0$ and $S$ by $q(a, z) = 0$, with disjoint unknowns. Then $p^2 + q^2 = 0$ defines $R \cap S$, since a sum of squares is $0$ only when each square is, and $pq = 0$ defines $R \cup S$. For part 2, make $y$ an unknown. For part 3, put $q_i(a)$ in place of the $i$-th parameter of $p$.
 :::
 
-So a list of equations and conditions such as $a < b$ and $a \mid b$, joined by "and" and "or", with "for some" in front, defines a Diophantine relation. A function $f \colon \mathbb{N}^n \to \mathbb{N}$ is Diophantine when its graph is.
+So a list of equations and conditions such as $a < b$ and $a \mid b$, joined by "and" and "or", with "for some" in front, defines a Diophantine relation.
 
 ## One equation of degree four
 

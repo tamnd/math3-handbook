@@ -8,7 +8,7 @@ A polynomial has a fixed degree, so it grows at most like a fixed power of its i
 An **exponential Diophantine relation** is a relation $R \subseteq \mathbb{N}^n$ of the form $R(a) \iff \exists x_1 \cdots \exists x_k \, E(a, x) = F(a, x)$, where $E$ and $F$ are built from the variables and constants in $\mathbb{N}$ by $+$, $\cdot$ and $u^v$.
 :::
 
-For example, $\{ (a, b, c) : \exists n \, (a^{n + 3} + b^{n + 3} = c^{n + 3}) \}$ is exponential Diophantine. Each Diophantine relation is exponential Diophantine. The next theorem gives the converse: replace each subterm $u^v$, innermost first, by a new unknown $w$ with $w = u^v$, and use @prop:mrdp-closure.
+Each Diophantine relation is exponential Diophantine. The next theorem gives the converse: replace each subterm $u^v$, innermost first, by a new unknown $w$ with $w = u^v$, and use @prop:mrdp-closure.
 
 ::: theorem thm:mrdp-exponential (Exponentiation is Diophantine)
 The relation $\{ (a, k, y) : a \ge 2, \, k \ge 1, \, y = y_k(a) \}$ and the relation $\{ (m, n, k) : m = n^k \}$ are Diophantine. Hence every exponential Diophantine relation is Diophantine.

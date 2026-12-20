@@ -284,3 +284,21 @@ func TestRegister(t *testing.T) {
 		}
 	}
 }
+
+// TestRegisterSmall checks the numbers of exr:mrdp-register-small: the
+// program dec(1, 2) on the input 3.
+func TestRegisterSmall(t *testing.T) {
+	p := regm.Program{regm.D(1, 2)}
+	a, ok := Arithmetize(p, 100, 3)
+	if !ok || !Normal(p) {
+		t.Fatal("dec(1, 2) does not reach line 2")
+	}
+	got := []int64{int64(a.S), int64(a.K), a.I.Int64(), a.R[1].Int64(), a.Z[1].Int64(),
+		a.L[1].Int64(), a.L[2].Int64(), a.M[1].Int64(), a.X[1].Int64()}
+	if !slices.Equal(got, []int64{1, 4, 17, 35, 17, 1, 16, 1, 16}) {
+		t.Errorf("s, K, I, R_1, Z_1, L_1, L_2, M_1, X_1 = %v", got)
+	}
+	if bad := a.Check(p, 3); len(bad) > 0 {
+		t.Errorf("conditions fail: %v", bad)
+	}
+}

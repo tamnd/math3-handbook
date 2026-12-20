@@ -1272,6 +1272,8 @@ symbols:
         scope: F1/10-cardinality
       - meaning: the formula that says some v has v + x = y, as x \preceq y
         scope: F5/09-incompleteness-theorems
+      - meaning: binary masking, a \preceq b when each binary digit 1 of a is a digit 1 of b
+        scope: F5/13-hilberts-tenth-problem
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -6053,6 +6055,15 @@ symbols:
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
+    volume: F5
+  # F5 Computability, Chapter 13
+  - latex: 'x_{.}(.)'
+    meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
+    concept: pell-sequence
+    volume: F5
+  - latex: 'y_{.}(.)'
+    meaning: the Pell sequence y_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
+    concept: pell-sequence
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'

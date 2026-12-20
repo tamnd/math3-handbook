@@ -112,10 +112,10 @@ func CheckPell(a int64, n int) error {
 // the step-down lemma for m, with 4m <= len(x) - 1.
 func checkPeriod(a int64, m int, x []*big.Int) error {
 	xm := x[m]
-	for j := 0; j <= m; j++ {
+	ok := func(k int, want *big.Int) bool { return k >= len(x) || congruent(x[k], want, xm) }
+	for j := 0; j <= 2*m; j++ {
 		neg := new(big.Int).Neg(x[j])
-		if !congruent(x[2*m+j], neg, xm) || !congruent(x[2*m-j], neg, xm) ||
-			!congruent(x[4*m-j], x[j], xm) || 4*m+j < len(x) && !congruent(x[4*m+j], x[j], xm) {
+		if !ok(2*m+j, neg) || !ok(2*m-j, neg) || !ok(4*m-j, x[j]) || !ok(4*m+j, x[j]) {
 			return fmt.Errorf("a=%d: periods modulo x_%d at j=%d", a, m, j)
 		}
 	}
