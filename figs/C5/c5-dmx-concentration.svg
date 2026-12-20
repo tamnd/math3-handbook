@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.33pt" height="154.39pt" viewBox="0 0 300.33 154.39">
 <!-- figure c5-dmx-concentration from figs/C5/c5-dmx-concentration.py, function concentration; fig:dmx-concentration -->
-<metadata id="m3-figure">{"name": "c5-dmx-concentration", "source": "figs/C5/c5-dmx-concentration.py", "function": "concentration", "labels": ["fig:dmx-concentration"], "sha256": "d2660b2929a06770d38b3aa04634119b46fb254668305a1b3f800eaf3384e42e", "alt": "A falling curve on log-log axes, dimension from 2 to 1000 across and the ratio of the largest to the smallest distance from 1 to 100 up, with a shaded band around it. The ratio is about 16 at dimension 2, 2.6 at 10, 1.3 at 100 and 1.09 at 1000, and the band narrows as it falls."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-concentration", "source": "figs/C5/c5-dmx-concentration.py", "function": "concentration", "labels": ["fig:dmx-concentration"], "sha256": "19e7c91843ed6043aa37a58ead66b4470267076ab6f045e10caaed3ced7b65b8", "alt": "A falling curve on log-log axes, dimension from 2 to 1000 across and the ratio of the largest to the smallest distance from 1 to 100 up, with a shaded band around it. The ratio is about 16 at dimension 2, 2.6 at 10, 1.3 at 100 and 1.09 at 1000, and the band narrows as it falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,6 +48,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 107.94 -144.51 L 107.94 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 193.58 -144.51 L 193.58 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 279.19 -144.51 L 279.19 -141.51 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -143.01 L 23.84 -143.01 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -124.59 L 23.84 -124.59 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -100.2 L 23.84 -100.2 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -81.75 L 23.84 -81.75 " transform="matrix(0.996, 0, 0, -0.996, -3.159, -1.314)"/>
@@ -94,6 +95,9 @@
 <use xlink:href="#glyph-2-1" x="271.238" y="150.232"/>
 <use xlink:href="#glyph-2-1" x="274.929" y="150.232"/>
 <use xlink:href="#glyph-2-1" x="278.621" y="150.232"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="11.114" y="143.538"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="11.114" y="125.193"/>

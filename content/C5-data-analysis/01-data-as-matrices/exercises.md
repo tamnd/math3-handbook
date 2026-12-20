@@ -71,7 +71,7 @@ For each penguin species, compute the Mahalanobis distance of each bird to its s
 :::
 
 ::: exercise exr:dmx-digits-ratio {level=2 compute=true}
-For each digit image, compute the ratio of the largest to the smallest distance to the other images, and find the median. Do the same for 1797 points with 64 independent uniform coordinates. Explain the difference.
+@sec:dmx-dimension finds a median ratio of 4.12 between the largest and the smallest distance for the digit images. Take 1797 points with $d$ independent uniform coordinates on $[0, 1]$. Find the smallest $d$ for which the median ratio falls below 4.12, and explain what this $d$ tells us about the digits.
 :::
 
 ## Talk about it

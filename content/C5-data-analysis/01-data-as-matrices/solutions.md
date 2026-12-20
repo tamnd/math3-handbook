@@ -122,7 +122,7 @@ Write the joint density as $f(X_{\mathrm{obs}}, X_{\mathrm{mis}} \mid \theta) \,
 :::
 
 ::: solution exr:dmx-compute-shares
-The program loads the penguins, keeps the 342 complete birds and calls `Shares(Covariance(X))`, then `Standardize` and `Shares` again, then divides the mass column by 1000.
+Load the penguins with `examples/C5/dataset` and keep the 342 complete birds. Call `Shares` and `FirstDirection` of `examples/C5/describe` on the covariance of each version of the data. The versions are $X$, $X$ with the mass column divided by 1000, and the output of `Standardize`. The test `TestFirstDirections` checks the numbers below.
 
 | data | shares in percent | first direction |
 | --- | --- | --- |
@@ -164,5 +164,11 @@ The Chinstrap bird has the longest bill of its species, 58.0 mm, and a flipper o
 :::
 
 ::: solution exr:dmx-digits-ratio
-The median ratio over the 1797 images is 4.12, with 80 percent of the ratios between 3.03 and 5.57. For 1797 uniform points in $\mathbb{R}^{64}$ the median is 1.60. The pixels of a digit are strongly dependent, and the images lie near a set of low dimension, so @thm:dmx-distance-concentration does not apply to them and their distances stay spread out.
+Three random samples for each $d$ give these medians.
+
+| $d$ | 8 | 9 | 10 | 11 |
+| --- | --- | --- | --- | --- |
+| median ratio | 5.06 to 5.09 | 4.49 to 4.51 | 4.03 to 4.08 | 3.70 to 3.73 |
+
+The smallest $d$ is 10. In this sense the digit images have the spread of distances of about 10 independent coordinates, not 64. Their pixels are strongly dependent, and the images lie near a set of low dimension. So nearest neighbours still work on them. With 64 independent coordinates the median is near 1.61, and the ratio moves toward 1 as @thm:dmx-distance-concentration predicts.
 :::

@@ -1,8 +1,8 @@
 // Package describe has the programs of Chapter 1 of C5: the mean, the centred data and the sample covariance of a
-// data matrix, standardized data and the sample correlation matrix, the eigenvalues of a symmetric matrix by the
-// cyclic Jacobi method with the shares of variance, the Mahalanobis distance and whitening through the Cholesky
-// factor of the covariance, the matrix of squared distances from the Gram matrix, mean imputation, and the ratio of
-// the largest to the smallest distance from a point.
+// data matrix, standardized data and the sample correlation matrix, the eigenvalues and eigenvectors of a symmetric
+// matrix by the cyclic Jacobi method with the shares of variance and the first principal direction, the Mahalanobis
+// distance and whitening through the Cholesky factor of the covariance, the matrix of squared distances from the
+// Gram matrix, mean imputation, and the ratio of the largest to the smallest distance from a point.
 //
 // A data matrix is a slice of rows: X[i][j] is variable j of item i. The figure programs in figs/C5/_dmx.py compute
 // the same quantities with numpy, so that the numbers of the text agree.
@@ -103,12 +103,17 @@ func Correlation(X [][]float64) ([][]float64, error) {
 	return Covariance(Z), nil
 }
 
-// Eigenvalues returns the eigenvalues of the symmetric matrix A in decreasing order, by the cyclic Jacobi method.
-func Eigenvalues(A [][]float64) []float64 {
+// Eigen returns the eigenvalues of the symmetric matrix A in decreasing order and the matrix V whose column k is a
+// unit eigenvector for value k, by the cyclic Jacobi method. Each rotation J replaces B by J^T B J and V by V J, so
+// at the end B = V^T A V is diagonal. The sign of each column is chosen so that its entries have a positive sum.
+func Eigen(A [][]float64) ([]float64, [][]float64) {
 	p := len(A)
 	B := make([][]float64, p)
+	V := make([][]float64, p)
 	for i := range A {
 		B[i] = append([]float64(nil), A[i]...)
+		V[i] = make([]float64, p)
+		V[i][i] = 1
 	}
 	for sweep := 0; sweep < 100; sweep++ {
 		off, norm := 0.0, 0.0
@@ -132,9 +137,11 @@ func Eigenvalues(A [][]float64) []float64 {
 				t := math.Copysign(1, theta) / (math.Abs(theta) + math.Sqrt(theta*theta+1))
 				c := 1 / math.Sqrt(t*t+1)
 				s := t * c
-				for i := 0; i < p; i++ { // B <- B J
+				for i := 0; i < p; i++ { // B <- B J and V <- V J
 					bk, bl := B[i][k], B[i][l]
 					B[i][k], B[i][l] = c*bk-s*bl, s*bk+c*bl
+					vk, vl := V[i][k], V[i][l]
+					V[i][k], V[i][l] = c*vk-s*vl, s*vk+c*vl
 				}
 				for j := 0; j < p; j++ { // B <- J^T B
 					bk, bl := B[k][j], B[l][j]
@@ -143,12 +150,48 @@ func Eigenvalues(A [][]float64) []float64 {
 			}
 		}
 	}
-	ev := make([]float64, p)
-	for i := range ev {
-		ev[i] = B[i][i]
+	order := make([]int, p)
+	for i := range order {
+		order[i] = i
 	}
-	sort.Sort(sort.Reverse(sort.Float64Slice(ev)))
+	sort.SliceStable(order, func(a, b int) bool { return B[order[a]][order[a]] > B[order[b]][order[b]] })
+	ev := make([]float64, p)
+	W := make([][]float64, p)
+	for i := range W {
+		W[i] = make([]float64, p)
+	}
+	for k, o := range order {
+		ev[k] = B[o][o]
+		sum := 0.0
+		for i := 0; i < p; i++ {
+			sum += V[i][o]
+		}
+		sign := 1.0
+		if sum < 0 {
+			sign = -1
+		}
+		for i := 0; i < p; i++ {
+			W[i][k] = sign * V[i][o]
+		}
+	}
+	return ev, W
+}
+
+// Eigenvalues returns the eigenvalues of the symmetric matrix A in decreasing order.
+func Eigenvalues(A [][]float64) []float64 {
+	ev, _ := Eigen(A)
 	return ev
+}
+
+// FirstDirection returns the first principal direction of a covariance matrix S: a unit eigenvector for its largest
+// eigenvalue, with entries of positive sum.
+func FirstDirection(S [][]float64) []float64 {
+	_, V := Eigen(S)
+	d := make([]float64, len(V))
+	for i := range V {
+		d[i] = V[i][0]
+	}
+	return d
 }
 
 // Shares returns the shares of variance of the principal components of a covariance matrix S, in percent: the

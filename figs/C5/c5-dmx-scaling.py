@@ -31,7 +31,7 @@ def scaling(a, b):
             x0, x1 = 0.35 + k, 0.95 + k
             c.polygon([(x0, 0), (x1, 0), (x1, w), (x0, w)], fill=tint("accent", 0.55), color="accent",
                       width=0.5)
-            c.label(((x0 + x1) / 2, w), f"{w:.2f}", pos="above" if w >= 0 else "below",
+            c.label(((x0 + x1) / 2, w), f"{w:.3f}", pos="above" if w >= 0 else "below",
                     size="scriptsize")
             c.text(((x0 + x1) / 2, -0.72), SHORT[k], size="scriptsize")
         c.text((2.1, 1.3), title, size="footnotesize")

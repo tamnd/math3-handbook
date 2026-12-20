@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.24pt" height="224.06pt" viewBox="0 0 344.24 224.06">
 <!-- figure c5-dmx-correlation from figs/C5/c5-dmx-correlation.py, function correlation; fig:dmx-correlation -->
-<metadata id="m3-figure">{"name": "c5-dmx-correlation", "source": "figs/C5/c5-dmx-correlation.py", "function": "correlation", "labels": ["fig:dmx-correlation"], "sha256": "a81742f96bfbad931f58b7e3595f4f8e48ec0607a3fcc999fb32da5aa28bfa58", "alt": "An 11 by 11 grid of coloured cells for the correlations of the wine measurements, with the names on the left and the numbers 1 to 11 on top. The diagonal is dark blue. Most other cells are pale. The darkest are fixed acidity with citric acid and with density, 0.67, free with total sulfur dioxide, 0.67, and fixed acidity with pH, -0.68, in orange."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-correlation", "source": "figs/C5/c5-dmx-correlation.py", "function": "correlation", "labels": ["fig:dmx-correlation"], "sha256": "d36602ad51b4f1c5104205864134e0b01570f4360f66c337eb81035c76084137", "alt": "An 11 by 11 grid of coloured cells for the correlations of the wine measurements, with the names on the left and the numbers 1 to 11 on top. The diagonal is dark blue. Most other cells are pale. The darkest are fixed acidity with citric acid and with density, 0.67, free with total sulfur dioxide, 0.67, and fixed acidity with pH, -0.68, in orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -279,22 +279,22 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="84.391" y="8.362"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="118.709" y="22.328"/>
 <use xlink:href="#glyph-1-1" x="121.938" y="22.328"/>
 <use xlink:href="#glyph-1-2" x="123.466" y="22.328"/>
 <use xlink:href="#glyph-1-3" x="126.695" y="22.328"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="213.923" y="22.328"/>
 <use xlink:href="#glyph-1-1" x="217.153" y="22.328"/>
 <use xlink:href="#glyph-1-2" x="218.68" y="22.328"/>
 <use xlink:href="#glyph-1-3" x="221.91" y="22.328"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="230.727" y="22.324"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="235.228" y="22.324"/>
 <use xlink:href="#glyph-1-1" x="238.457" y="22.324"/>
 <use xlink:href="#glyph-1-2" x="239.985" y="22.324"/>
@@ -327,10 +327,10 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="103.417" y="8.37"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="116.459" y="41.379"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="120.959" y="41.379"/>
 <use xlink:href="#glyph-1-1" x="124.188" y="41.379"/>
 <use xlink:href="#glyph-1-5" x="125.716" y="41.379"/>
@@ -356,25 +356,25 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="122.472" y="8.339"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="80.629" y="60.408"/>
 <use xlink:href="#glyph-1-1" x="83.858" y="60.408"/>
 <use xlink:href="#glyph-1-2" x="85.386" y="60.408"/>
 <use xlink:href="#glyph-1-3" x="88.615" y="60.408"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="97.405" y="60.405"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="101.905" y="60.405"/>
 <use xlink:href="#glyph-1-1" x="105.134" y="60.405"/>
 <use xlink:href="#glyph-1-5" x="106.662" y="60.405"/>
 <use xlink:href="#glyph-1-5" x="109.891" y="60.405"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="230.727" y="60.405"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="235.228" y="60.405"/>
 <use xlink:href="#glyph-1-1" x="238.457" y="60.405"/>
 <use xlink:href="#glyph-1-5" x="239.985" y="60.405"/>
@@ -457,7 +457,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="179.606" y="8.339"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="194.869" y="117.542"/>
 <use xlink:href="#glyph-1-1" x="198.098" y="117.542"/>
 <use xlink:href="#glyph-1-2" x="199.626" y="117.542"/>
@@ -495,7 +495,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-24" x="198.632" y="8.343"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="175.843" y="136.597"/>
 <use xlink:href="#glyph-1-1" x="179.073" y="136.597"/>
 <use xlink:href="#glyph-1-2" x="180.6" y="136.597"/>
@@ -516,7 +516,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-25" x="217.686" y="8.339"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="80.629" y="155.622"/>
 <use xlink:href="#glyph-1-1" x="83.858" y="155.622"/>
 <use xlink:href="#glyph-1-2" x="85.386" y="155.622"/>
@@ -532,19 +532,19 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-27" x="236.74" y="8.331"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="78.379" y="174.673"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="82.879" y="174.673"/>
 <use xlink:href="#glyph-1-1" x="86.108" y="174.673"/>
 <use xlink:href="#glyph-1-2" x="87.636" y="174.673"/>
 <use xlink:href="#glyph-1-4" x="90.865" y="174.673"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="116.459" y="174.673"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="120.959" y="174.673"/>
 <use xlink:href="#glyph-1-1" x="124.188" y="174.673"/>
 <use xlink:href="#glyph-1-5" x="125.716" y="174.673"/>

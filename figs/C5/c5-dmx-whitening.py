@@ -36,7 +36,8 @@ def whitening(a, b):
     a.point(tuple(M), color="accent", r=1.6)
     a.caption = "before, in minutes"
     b.aspect = "equal"
-    b.axes(-3, 3, -3, 3, xlabel=r"w_1", ylabel=r"w_2", xticks=[-2, 2], yticks=[-2, 2], zero="", over=0.2)
+    b.axes(-3, 3, -3, 3, xlabel=r"w_1", ylabel=r"w_2", xticks=[-2, 0, 2], yticks=[-2, 0, 2],
+           origin=(-3, -3), zero="", over=0.2)
     for w in W:
         b.point(tuple(w), color="muted", r=0.9)
     b.path([tuple(u) for u in CIRCLE], color="accent", width=1.1)

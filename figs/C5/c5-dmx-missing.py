@@ -1,4 +1,4 @@
-"""C5, Chapter 1, fig:dmx-missing. The 398 cars of Auto MPG on a scatter of weight against horsepower. The 392 cars
+"""C5, Chapter 1, fig:dmx-missing. The 398 cars of Auto MPG on a scatter of horsepower against weight. The 392 cars
 with a horsepower are grey dots; the 6 cars without one get the mean horsepower 104.47 and are drawn as accent dots
 on the dashed line of the mean. The program checks the 6 names and weights, the mean, the sample variance 1481.57 of
 the observed values, the variance 1459.18 after mean imputation, and the factor 391/397 between them."""
@@ -22,7 +22,9 @@ assert abs(V_FILL / V_OBS - 391 / 397) < 1e-12
 
 ALT = ("A scatter plot of cars with weight from 1600 to 5100 pounds across and horsepower from 46 to 230 up. The "
        "grey points rise from light, weak cars to heavy, strong cars. Six accent points sit on a dashed horizontal "
-       "line at 104.5, at weights from 1835 to 3035, above the grey cars of the same weight.")
+       "line at 104.5, at weights from 1835 to 3035. The three lightest, at 1835, 2046 and 2320 "
+       "pounds, lie above every grey car within 100 pounds of their weight, except one car near 2320 pounds. "
+       "The other three lie inside the grey cloud.")
 
 
 @figure("c5-dmx-missing", size=(WIDE, 2.4), aspect="auto", alt=ALT)

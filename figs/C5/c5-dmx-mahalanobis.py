@@ -39,8 +39,8 @@ def ellipse(r, n=160):
 
 @figure("c5-dmx-mahalanobis", size=(WIDE, 2.9), alt=ALT)
 def mahalanobis(c):
-    c.axes(-2.6, 2.7, -2.6, 2.4, xlabel=r"z_{\text{wait}}", ylabel=r"z_{\text{dur}}", xticks=[-2, -1, 1, 2],
-           yticks=[-2, -1, 1, 2], zero="", over=0.2)
+    c.axes(-2.6, 2.7, -2.6, 2.4, xlabel=r"z_{\text{wait}}", ylabel=r"z_{\text{dur}}", xticks=[-2, -1, 0, 1, 2],
+           yticks=[-2, -1, 0, 1, 2], origin=(-2.6, -2.6), zero="", over=0.2)
     for z in Z:
         c.point(tuple(z), color="muted", r=0.9)
     for r in (1, 2):

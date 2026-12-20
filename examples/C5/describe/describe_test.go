@@ -50,6 +50,52 @@ func TestPenguinShares(t *testing.T) {
 	near(t, "r(bill, depth)", R[0][1], -0.2351, 0.00005)
 }
 
+// The first principal directions of exr:dmx-compute-shares: the mass axis for the raw data, mostly the flipper with
+// the mass in kilograms, and a mix of all four after standardization. Each check A v = lambda v holds to 1e-9.
+func TestFirstDirections(t *testing.T) {
+	X := penguins(t)
+	kg := make([][]float64, len(X))
+	for i, x := range X {
+		kg[i] = append([]float64(nil), x...)
+		kg[i][3] /= 1000
+	}
+	Z, _, _, err := Standardize(X)
+	if err != nil {
+		t.Fatal(err)
+	}
+	cases := []struct {
+		name   string
+		X      [][]float64
+		shares []float64
+		dir    []float64
+	}{
+		{"raw", X, []float64{99.989, 0.008, 0.0025, 0.0004}, []float64{0.004, -0.001, 0.015, 1.000}},
+		{"mass in kg", kg, []float64{91.97, 6.94, 1.02, 0.07}, []float64{0.265, -0.078, 0.960, 0.048}},
+		{"standardized", Z, []float64{68.84, 19.31, 9.13, 2.71}, []float64{0.455, -0.400, 0.576, 0.548}},
+	}
+	for _, c := range cases {
+		S := Covariance(c.X)
+		sh := Shares(S)
+		for k, w := range c.shares {
+			near(t, c.name+" share", sh[k], w, 0.005)
+		}
+		d := FirstDirection(S)
+		for k, w := range c.dir {
+			near(t, c.name+" direction", d[k], w, 0.0006)
+		}
+		ev, V := Eigen(S)
+		for k := range ev {
+			for i := range S {
+				av := 0.0
+				for j := range S {
+					av += S[i][j] * V[j][k]
+				}
+				near(t, c.name+" A v = lambda v", av, ev[k]*V[i][k], 1e-9*ev[0])
+			}
+		}
+	}
+}
+
 // The iris covariance has the eigenvalues 4.2282, 0.2427, 0.0782 and 0.0238, and the first share is 92.46 percent.
 func TestIris(t *testing.T) {
 	iris, err := dataset.Iris(dir)

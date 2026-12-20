@@ -7,4 +7,4 @@ address: Princeton, New Jersey
 year: 1961
 doi: 10.1515/9781400874668
 open: false
-note: Names the "curse of dimensionality", the exponential growth of the work of dynamic programming and of a grid search with the number of variables.
+note: Bellman used the phrase "curse of dimensionality" in 1957 and made it widely known in this book. It means the exponential growth of the work of dynamic programming and of a grid search with the number of variables.

@@ -47,7 +47,7 @@ The median ratio is 16.5 for $d = 2$, 2.56 for $d = 10$, 1.34 for $d = 100$ and 
 
 A nearest neighbour method predicts the label of a new item from the items nearest to it. If all distances are nearly equal, the nearest items are hardly more similar to the new one than the others, and the method guesses. The theorem assumes independent coordinates with one law, and real data does not satisfy this. The pixels of a digit image are strongly dependent, and the images lie near a set of much lower dimension than 64.
 
-The digits show the difference. For each of the 1797 images, take the ratio of the largest to the smallest distance to the other 1796 images. The median of this ratio is 4.12, and 80 percent of the images have a ratio between 3.03 and 5.57. For 1797 points with 64 independent uniform coordinates, the median is 1.60. So the digits behave like data in a much lower dimension, and nearest neighbours work well on them. Chapter 5 uses this, and Part IV of the volume returns to data whose dimension is high and whose structure is low.
+The digits show the difference. For each of the 1797 images, take the ratio of the largest to the smallest distance to the other 1796 images. The median of this ratio is 4.12, and 80 percent of the images have a ratio between 3.03 and 5.57. For 1797 points with 64 independent uniform coordinates, the median is about 1.61. So the digits behave like data in a much lower dimension, and nearest neighbours work well on them. Chapter 5 uses this, and Part IV of the volume returns to data whose dimension is high and whose structure is low.
 
 ::: check chk:dmx-dimension
 1. What fraction of the square $[-1, 1]^2$ lies in the unit disc?

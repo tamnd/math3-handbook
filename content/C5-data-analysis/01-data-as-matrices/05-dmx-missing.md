@@ -40,10 +40,10 @@ The filled column has $m$ values with sum $m \bar{x}_m$ and $n - m$ values equal
 For the horsepower of Auto MPG, $m = 392$ and $n = 398$. The observed variance is 1481.57, and after the six holes are filled with the mean 104.47 it is $1481.57 \cdot 391/397 = 1459.18$. @fig:dmx-missing shows where the filled cars land.
 
 ::: figure fig:dmx-missing {fig=c5-dmx-missing width=0.85}
-Weight against horsepower for the 398 cars of Auto MPG. The six cars without a horsepower are filled with the mean 104.47 and lie on the dashed line. Five of them are lighter than a typical car of that power, so the filled points sit off the cloud.
+Horsepower against weight for the 398 cars of Auto MPG. The six cars without a horsepower are filled with the mean 104.47 and lie on the dashed line. The three lightest of them, at 1835, 2046 and 2320 lb, sit above almost all cars of similar weight, so these filled points lie off the cloud.
 :::
 
-The filled points lie on a horizontal line, away from the trend of the other cars. The correlation of horsepower and weight falls from 0.8645 to 0.8606. With 6 holes in 398 rows the damage is small. With many holes, mean imputation makes confidence intervals too narrow and correlations too weak, and @exr:dmx-mean-imputation shows that no other constant does better for the variance.
+The filled points lie on a horizontal line, and the three light cars are far from the trend of the other cars. The correlation of horsepower and weight falls from 0.8645 to 0.8606. With 6 holes in 398 rows the damage is small. With many holes, mean imputation makes confidence intervals too narrow and correlations too weak, and @exr:dmx-mean-imputation shows that the mean is the constant fill that shrinks the variance most.
 
 A better fill uses the other columns. A least squares line of horsepower on weight, fitted to the 392 complete cars, is $\widehat{\mathrm{hp}} = -12.18 + 0.03918 \cdot \mathrm{weight}$. It fills the six holes with 68.0, 100.5, 59.7, 101.6, 78.7 and 106.7, so the light Renault cars get a low power. This regression imputation is right on average under MAR given the weight. It still puts the filled points on a line, so it also shrinks the spread. Chapter 8 fills the holes with EM, which accounts for this, and Chapter 12 fills a whole matrix with many holes from the assumption that it has low rank.
 

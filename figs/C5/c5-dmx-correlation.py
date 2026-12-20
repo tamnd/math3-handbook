@@ -36,7 +36,7 @@ def correlation(c):
             c.path([(k - 0.5, -j - 0.5), (k + 0.5, -j - 0.5), (k + 0.5, -j + 0.5), (k - 0.5, -j + 0.5)],
                    color="white", width=0.4, closed=True, fill=tint(col, 1 - 0.8 * abs(r)), layer=1)
             if j != k and abs(r) > 0.5:
-                c.text((k, -j), f"{r:.2f}".replace("-", "$-$"), size="scriptsize", color="white")
+                c.text((k, -j), f"{r:.2f}".replace("-", "$-$"), size="scriptsize", color="ink")
     # the scale: tints for r from -1 to 1
     for i, r in enumerate(np.linspace(-1, 1, 9)):
         col = "series1" if r >= 0 else "series2"

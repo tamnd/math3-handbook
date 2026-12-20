@@ -22,7 +22,7 @@ $$ d_M(x, y) = \sqrt{(x - y)^{\mathsf T} S^{-1} (x - y)} . $$
 When $S$ is the sample covariance matrix of $X$, we call $d_M$ the Mahalanobis distance of the data.
 :::
 
-If $S$ is diagonal, $d_M$ is the Euclidean distance of the standardized data. If $S = I$, it is the Euclidean distance. The set of points $x$ with $d_M(x, \bar{x}) = r$ is an ellipsoid around the mean, with axes along the eigenvectors of $S$ and half axes $r \sqrt{\lambda_k}$. For data from a [[multivariate-normal-distribution|multivariate normal distribution]] with covariance $S$, these ellipsoids are the contours of the density (@def:sdist-mvn).
+If $S$ is the sample covariance and we keep only its diagonal $D_s^2$, then $d_M$ is the Euclidean distance of the standardized data. If $S = I$, it is the Euclidean distance. The set of points $x$ with $d_M(x, \bar{x}) = r$ is an ellipsoid around the mean, with axes along the eigenvectors of $S$ and half axes $r \sqrt{\lambda_k}$. For data from a [[multivariate-normal-distribution|multivariate normal distribution]] with covariance $S$, these ellipsoids are the contours of the density (@prop:sdist-mvn-density).
 
 The 221 eruptions of Old Faithful with a measured duration give a $221 \times 2$ matrix of the wait before an eruption and the duration of the eruption, both in minutes. The mean is $\bar{x} = (72.16, 3.49)$, and
 $$ S = \begin{bmatrix} 211.51 & -12.19 \\ -12.19 & 1.489 \end{bmatrix} , \qquad r_{12} = -0.687 . $$
@@ -119,7 +119,7 @@ $$ D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2 G . $$ {#eq:dmx-g
 Expand the square: $d_{ij} = (x_i - x_j)^{\mathsf T}(x_i - x_j) = x_i^{\mathsf T} x_i + x_j^{\mathsf T} x_j - 2 x_i^{\mathsf T} x_j = g_i + g_j - 2 g_{ij}$. The matrix $g \mathbf{1}^{\mathsf T}$ has entry $g_i$ in row $i$ and column $j$, and $\mathbf{1} g^{\mathsf T}$ has entry $g_j$.
 :::
 
-The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, the matrix that centres a vector. Then $-\frac12 J D J = X_c X_c^{\mathsf T}$, the Gram matrix of the centred rows (@exr:dmx-gram-distance). So the distances fix the inner products of the centred points, and hence the points up to a rotation and a shift.
+The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, the matrix that centres a vector. Then $-\frac12 J D J = X_c X_c^{\mathsf T}$, the Gram matrix of the centred rows (@exr:dmx-gram-distance). So the distances fix the inner products of the centred points, and hence the points up to an orthogonal map (a rotation or a reflection) and a shift.
 
 ::: algorithm alg:dmx-gram-distance (Squared distances through the Gram matrix)
 **Input:** a matrix $X \in \mathbb{R}^{n \times p}$.

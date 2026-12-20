@@ -36,8 +36,8 @@ ALT = ("A falling curve on log-log axes, dimension from 2 to 1000 across and the
 @figure("c5-dmx-concentration", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def concentration(c):
     c.axes(0, 3.05, 0, 2.0, xlabel="d", ylabel=r"\text{ratio}", xticks=[0, 1, 2, 3],
-           xticklabels=["1", "10", "100", "1000"], yticks=[lg(2), lg(5), 1, lg(20), lg(50), 2],
-           yticklabels=["2", "5", "10", "20", "50", "100"], zero="1", over=0.1)
+           xticklabels=["1", "10", "100", "1000"], yticks=[0, lg(2), lg(5), 1, lg(20), lg(50), 2],
+           yticklabels=["1", "2", "5", "10", "20", "50", "100"], zero="", over=0.1)
     band = [(lg(d), lg(v)) for d, v in zip(DIMS, LO)] + [(lg(d), lg(v)) for d, v in zip(DIMS[::-1], HI[::-1])]
     c.path(band, color=None, closed=True, fill=tint("accent", 0.8), layer=1)
     c.curve([(lg(d), lg(m)) for d, m in zip(DIMS, MED)], color="accent")
