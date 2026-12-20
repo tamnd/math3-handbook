@@ -18,7 +18,7 @@ Một chứng minh trong Lean là một hạng thức, và kiểm tra chứng mi
 
 Cột mốc của cuốn sách là một định lý thuộc loại này. Định lý chuẩn hóa của Girard nói rằng mọi hạng thức của Hệ F, phép tính λ với các kiểu lượng hóa trên mọi kiểu, không có phép rút gọn vô hạn nào. Vì vậy logic mệnh đề trực giác bậc hai, logic của Hệ F, là phi mâu thuẫn. Chứng minh cần một ý tưởng mới, các ứng viên khả quy, vì phương pháp dùng được cho các kiểu đơn giản sẽ đi vòng tròn khi một kiểu có thể lượng hóa trên chính nó. Cùng vòng tròn đó trở lại trong vũ trụ `Prop` của Lean, vũ trụ cũng lượng hóa trên chính nó.
 
-Nửa sau của cuốn sách dựng lý thuyết kiểu của Lean: các kiểu phụ thuộc, các kiểu quy nạp với các hàm đệ quy nguyên thủy của chúng, phép tính các cấu trúc quy nạp, và một thứ bậc các vũ trụ. Nó chỉ ra vì sao một kiểu của mọi kiểu dẫn tới mâu thuẫn, kiểu đồng nhất là gì và tiên đề univalence đọc nó thế nào, và hạt nhân của Lean kiểm tra gì và tin vào gì. Nó kết thúc với sức mạnh của cả hệ thống: Lean chứng minh rằng ZFC là phi mâu thuẫn, và ZFC cùng vô hạn bản số không đạt tới được chứng minh rằng Lean là phi mâu thuẫn.
+Nửa sau của cuốn sách dựng lý thuyết kiểu của Lean: các kiểu phụ thuộc, các kiểu quy nạp với các hàm đệ quy nguyên thủy của chúng, phép tính các cấu trúc quy nạp, và một thứ bậc các vũ trụ. Nó chỉ ra vì sao một kiểu của mọi kiểu dẫn tới mâu thuẫn, kiểu đồng nhất là gì và tiên đề đơn trị đọc nó thế nào, và hạt nhân của Lean kiểm tra gì và tin vào gì. Nó kết thúc với sức mạnh của cả hệ thống: Lean chứng minh rằng ZFC là phi mâu thuẫn, và ZFC cùng vô hạn bản số không đạt tới được chứng minh rằng Lean là phi mâu thuẫn.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
@@ -32,7 +32,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 - viết hàm đệ quy nguyên thủy của một kiểu quy nạp từ các hàm tạo của nó, và nói vì sao một hàm tạo không được nhận một đối số có kiểu âm;
 - phát biểu các quy tắc của phép tính các cấu trúc quy nạp và khớp chúng với các khai báo của Lean;
 - giải thích các vũ trụ của Lean, tính phi vị từ của `Prop` và tính không phân biệt chứng minh, và theo dõi nghịch lý Girard trong dạng ngắn của Hurkens;
-- chứng minh các luật grupoit của kiểu đồng nhất bằng quy nạp đường, phát biểu tiên đề univalence, và nói vì sao nó mâu thuẫn với `Prop` của Lean;
+- chứng minh các luật grupoit của kiểu đồng nhất bằng quy nạp đường, phát biểu tiên đề đơn trị, và nói vì sao nó mâu thuẫn với `Prop` của Lean;
 - nêu tên những gì hạt nhân của Lean kiểm tra và những gì nó tin vào, chứng minh định lý Diaconescu, và liệt kê các tiên đề mà một định lý dùng;
 - giải thích vì sao một lý thuyết kiểu chuẩn hóa được là phi mâu thuẫn, và so sánh sức mạnh của Lean với sức mạnh của ZFC.
 
@@ -77,7 +77,7 @@ Phần I, các Chương 1 tới 4, nói về phép tính λ và các kiểu đơ
 
 Phần II, các Chương 5 và 6, nói về tính đa hình. Chương 5 định nghĩa Hệ F, mã hóa dữ liệu trong nó, và chứng minh định lý trừu tượng của Reynolds, từ đó suy ra các định lý tự do. Chương 6 chứng minh định lý chuẩn hóa của Girard bằng các ứng viên khả quy, cột mốc của cuốn sách, và cùng với nó là tính phi mâu thuẫn của logic mệnh đề trực giác bậc hai.
 
-Phần III, các Chương 7 tới 11, nói về các kiểu phụ thuộc. Chương 7 định nghĩa kiểu Π và kiểu Σ, khối lập phương λ và phép tính các cấu trúc, và dựng một bộ kiểm tra kiểu hai chiều. Chương 8 nghiên cứu các kiểu quy nạp, các hàm đệ quy nguyên thủy của chúng, tính dương ngặt và các kiểu W. Chương 9 ghép các thứ đó lại thành phép tính các cấu trúc quy nạp và dựng một hạt nhân nhỏ. Chương 10 nghiên cứu các vũ trụ, `Prop` phi vị từ, tính không phân biệt chứng minh và nghịch lý Girard. Chương 11 nghiên cứu kiểu đồng nhất, quy nạp đường và tiên đề univalence.
+Phần III, các Chương 7 tới 11, nói về các kiểu phụ thuộc. Chương 7 định nghĩa kiểu Π và kiểu Σ, khối lập phương λ và phép tính các cấu trúc, và dựng một bộ kiểm tra kiểu hai chiều. Chương 8 nghiên cứu các kiểu quy nạp, các hàm đệ quy nguyên thủy của chúng, tính dương ngặt và các kiểu W. Chương 9 ghép các thứ đó lại thành phép tính các cấu trúc quy nạp và dựng một hạt nhân nhỏ. Chương 10 nghiên cứu các vũ trụ, `Prop` phi vị từ, tính không phân biệt chứng minh và nghịch lý Girard. Chương 11 nghiên cứu kiểu đồng nhất, quy nạp đường và tiên đề đơn trị.
 
 Phần IV, các Chương 12 và 13, nói về Lean và sức mạnh của lý thuyết kiểu. Chương 12 đọc hạt nhân của Lean: các biểu thức của nó, cách nó kiểm tra đẳng thức định nghĩa, các thương và ba tiên đề. Chương 13 chứng minh tính phi mâu thuẫn bằng chuẩn hóa và bằng các mô hình, và đặt Lean vào giữa các lý thuyết tập hợp.
 
@@ -87,7 +87,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các Chương 1, 2, 3, 5, 7
 
 - Tới cột mốc: các Chương 1, 2, 3, 5 và 6.
 - Tới hạt nhân của Lean: phần cốt lõi, rồi các Chương 9, 10 và 12.
-- Tới univalence: phần cốt lõi, rồi các Chương 9, 10 và 11.
+- Tới tính đơn trị: phần cốt lõi, rồi các Chương 9, 10 và 11.
 - Tới F13 Lý thuyết chứng minh: các Chương 1 tới 6, rồi 9, 10 và 13.
 - Cho lập trình viên: phần cốt lõi, rồi Chương 9.
 - Một khóa học một học kỳ: các Chương 1 tới 3, 5, 7 tới 10 và 12.

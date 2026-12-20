@@ -1874,3 +1874,22 @@ D4 Chapter 2 (alterations and deletion) chose these words. The registry gives ph
 | triangle-free process; the nibble | quá trình không chứa tam giác; kỹ thuật nibble |
 | multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
 | falling power | lũy thừa giảm |
+
+### 5.11 Type theory (F7)
+
+F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
+
+| English | Vietnamese |
+|---|---|
+| eliminator; recursor; motive | hàm khử; hàm đệ quy nguyên thủy; động cơ |
+| normal form; weak head normal form | dạng chuẩn tắc; dạng chuẩn tắc đầu yếu |
+| based path induction; transport | quy nạp đường có gốc; vận chuyển |
+| groupoid; endpoint; base point; loop | grupoit; đầu mút; điểm gốc; vòng |
+| fiber; center (of contraction) | thớ; tâm (co rút) |
+| heterogeneous equality; stuck (term) | đẳng thức không thuần nhất; bị kẹt |
+| trace; intensional; extensional | vết; nội hàm; ngoại diên |
+| canonicity; h-level; mere proposition | tính chính tắc; mức h; mệnh đề thuần |
+| higher inductive type; cubical type theory | kiểu quy nạp bậc cao; lý thuyết kiểu lập phương |
+| univalent foundations; Rezk completion | nền tảng đơn trị; đầy đủ hóa Rezk |
+| formation, introduction, elimination, computation rule | quy tắc hình thành, đưa vào, khử, tính toán |
+| sort (Sort); the kernel checks | loại; nhân kiểm tra xét |

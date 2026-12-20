@@ -14,7 +14,7 @@ Các Chương 4 và 6 đã chứng minh định lý khử phép cắt cho logic 
 
 ## F11 Lý thuyết kiểu đồng luân
 
-Chương 11 đã đọc một chứng minh của một đẳng thức như một đường, và đã phát biểu tiên đề univalence. F11 xây dựng toán học trên cách đọc đó: các kiểu hành xử như các không gian, các kiểu quy nạp bậc cao như đường tròn là các kiểu có các đường làm hàm tạo, và các nhóm đồng luân của các mặt cầu được tính bằng các chương trình. Cột mốc của nó là định lý treo Freudenthal. Nó cũng cần G5.
+Chương 11 đã đọc một chứng minh của một đẳng thức như một đường, và đã phát biểu tiên đề đơn trị. F11 xây dựng toán học trên cách đọc đó: các kiểu hành xử như các không gian, các kiểu quy nạp bậc cao như đường tròn là các kiểu có các đường làm hàm tạo, và các nhóm đồng luân của các mặt cầu được tính bằng các chương trình. Cột mốc của nó là định lý treo Freudenthal. Nó cũng cần G5.
 
 ## F24 Hình thức hóa quy mô lớn
 
