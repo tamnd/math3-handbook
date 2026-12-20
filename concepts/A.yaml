@@ -4749,7 +4749,7 @@
     vi: bổ đề Nakayama
   home: A6/12-jacobson-radical/03-jrad-nakayama
   prerequisites: [jacobson-radical]
-  mathlib: Submodule.eq_bot_of_le_smul_of_le_jacobson
+  mathlib: Submodule.FG.eq_bot_of_le_jacobson_smul
 - id: primitive-idempotent
   term:
     en: primitive idempotent

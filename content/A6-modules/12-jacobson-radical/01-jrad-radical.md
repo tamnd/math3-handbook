@@ -16,7 +16,7 @@ The **Jacobson radical** $J(R)$ of a ring $R$ is the intersection of all maximal
 
 If $R \neq 0$, then $R$ is a cyclic module with a simple quotient $R/\mathfrak{m}$ (@cor:ssm-simple-quotient), so $R$ has a maximal left ideal $\mathfrak{m}$, and $J(R) \neq R$. The definition uses left ideals. We show below that maximal right ideals give the same set, and that $J(R)$ is a two-sided ideal.
 
-## Four descriptions of the radical
+## Descriptions of the radical
 
 For a left module $S$, the annihilator $\operatorname{Ann}(S) = \{ r \in R : rS = 0 \}$ is a two-sided ideal: if $rS = 0$, then $(ar)S = 0$ and $(ra)S \subseteq rS = 0$.
 

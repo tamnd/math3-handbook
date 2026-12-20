@@ -34,7 +34,7 @@ Find the Jacobson radical of $\mathbb{Q}[x]$, of $\mathbb{Z}[x]$, of $k[[x]] \ti
 2. Find $J(M_2(\mathbb{Z}/4))$ and $J(M_2(k[[x]]))$.
 :::
 
-::: exercise exr:jrad-odd-denominators {level=2}
+::: exercise exr:jrad-semilocal-fractions {level=2}
 Let $R$ be the ring of fractions $a/b$ with $\gcd(b, 6) = 1$.
 
 1. Find the units and the maximal ideals of $R$, and show that $J(R) = 6R$ and $R/J(R) \cong \mathbb{Z}/6$.
@@ -50,7 +50,7 @@ Let $R = k[[x, y]]$ and $\mathfrak{m} = (x, y)$.
 :::
 
 ::: exercise exr:jrad-nakayama-fails {level=2}
-1. Make $M = \mathbb{Z}(p^\infty)$ a module over $R = \mathbb{Z}_{(p)}$, and show that $J(R)M = M$ with $M \neq 0$. Which condition of @thm:jrad-nakayama fails?
+1. Show that if $J = J(R)$ is nilpotent, for example if $R$ is left Artinian, then $JM = M$ implies $M = 0$ for every module $M$, finitely generated or not.
 2. Let $I$ be a left ideal of a ring $R$ such that $IM = M$ implies $M = 0$ for each finitely generated left module $M$. Show that $I \subseteq J(R)$.
 :::
 

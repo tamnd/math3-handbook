@@ -35,7 +35,7 @@ Let $R$ be a left Artinian ring and $J = J(R)$.
 
 So a ring is semisimple exactly when it is left Artinian with $J(R) = 0$, since a semisimple ring has finite length (@cor:ssm-ring-finite). Both conditions are needed: $\mathbb{Z}$ has $J = 0$ and is not Artinian, and $T_2(k)$ is Artinian with $J \neq 0$.
 
-By @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$, and $R$ has exactly $r$ simple modules. Three examples:
+By @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$, and $R$ has exactly $r$ simple modules up to isomorphism. Three examples:
 
 - $T_n(k)/J \cong k^n$, so $T_n(k)$ has $n$ simple modules $S_1, \dots, S_n$. Each is $k$, on which $a$ acts as its diagonal entry $a_{ii}$.
 - $\mathbb{F}_p[C_p]/J \cong \mathbb{F}_p$, so the only simple module is $\mathbb{F}_p$ with $g$ acting as $1$.
@@ -55,7 +55,7 @@ Let $A$ be an algebra of finite dimension over a field $k$.
 ::: proof
 1. If $x \in J(A)$, then $ax \in J(A)$ is nilpotent by @thm:jrad-artinian-nilpotent. Conversely, if each $ax$ is nilpotent, then $Ax$ is a nil left ideal. It lies in $J(A)$ by @prop:jrad-nil-in-radical, and $x = 1 \cdot x \in J(A)$.
 
-2. If $x \in J(A)$, then $ax$ is nilpotent, so $L_{ax}$ is nilpotent and has trace $0$. Conversely, let $I$ be the set of $x$ with $\operatorname{tr}(L_{ax}) = 0$ for all $a$. It is a subspace, and a left ideal, since $\operatorname{tr}(L_{a(bx)}) = \operatorname{tr}(L_{(ab)x}) = 0$. Let $y \in I$. Since $L_{y^j} = L_y^j$, taking $a = y^{j-1}$ gives $\operatorname{tr}(L_y^j) = 0$ for all $j \geq 1$. Let $\mu_1, \dots, \mu_s$ be the distinct nonzero eigenvalues of $L_y$ in an algebraic closure, with multiplicities $c_1, \dots, c_s$. Then $\sum_i c_i \mu_i^j = 0$ for $j = 1, \dots, s$. The matrix $(\mu_i^j)$ is a Vandermonde matrix times the diagonal of the $\mu_i$, so it is invertible, and each $c_i = 0$ in $k$. In characteristic $0$ this forces $s = 0$. So $L_y$ is nilpotent, and $y = L_y^N(1) = 0$ for large $N$. So $I$ is nil, and $I \subseteq J(A)$ by @prop:jrad-nil-in-radical.
+2. If $x \in J(A)$, then $ax$ is nilpotent, so $L_{ax}$ is nilpotent and has trace $0$. Conversely, let $I$ be the set of $x$ with $\operatorname{tr}(L_{ax}) = 0$ for all $a$. It is a subspace, and a left ideal, since $\operatorname{tr}(L_{a(bx)}) = \operatorname{tr}(L_{(ab)x}) = 0$. Let $y \in I$. Since $L_{y^j} = L_y^j$, taking $a = y^{j-1}$ gives $\operatorname{tr}(L_y^j) = 0$ for all $j \geq 1$. Let $\mu_1, \dots, \mu_s$ be the distinct nonzero eigenvalues of $L_y$ in an algebraic closure, with multiplicities $c_1, \dots, c_s$. Then $\sum_i c_i \mu_i^j = 0$ for $j = 1, \dots, s$. The matrix $(\mu_i^j)$ is a Vandermonde matrix times the diagonal of the $\mu_i$, so it is invertible, and each $c_i = 0$ in $k$. In characteristic $0$ this forces $s = 0$. So $L_y$ is nilpotent, and $y^N = L_y^N(1) = 0$ for large $N$, so $y$ is nilpotent. So $I$ is nil, and $I \subseteq J(A)$ by @prop:jrad-nil-in-radical.
 :::
 
 Part 2 fails in characteristic $p$. In $\mathbb{F}_2[C_2]$ the map $L_1$ is the identity of a plane, with trace $2 = 0$, and $L_g$ swaps the basis $1, g$, with trace $0$. So all traces vanish, while $J = \mathbb{F}_2(1 + g)$ is a line.
@@ -117,6 +117,5 @@ Both functions end with step 3, and the tests show that the check rejects a set 
 
 ::: check chk:jrad-artinian
 1. Find the least $k$ with $J^k = 0$ for $R = \mathbb{Z}/72$, and the simple modules of $R$.
-2. Show that $J(k[[x]])$ is not nilpotent. Which condition of @thm:jrad-artinian-nilpotent fails?
-3. Compute $\operatorname{tr}(L_1)$, $\operatorname{tr}(L_g)$ and $\operatorname{tr}(L_{g^2})$ in $\mathbb{F}_3[C_3]$. Does part 2 of @prop:jrad-finite-dimensional hold there?
+2. Compute $\operatorname{tr}(L_1)$, $\operatorname{tr}(L_g)$ and $\operatorname{tr}(L_{g^2})$ in $\mathbb{F}_3[C_3]$. Does part 2 of @prop:jrad-finite-dimensional hold there?
 :::

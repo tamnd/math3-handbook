@@ -28,9 +28,9 @@ In a commutative ring the nilpotent elements form an ideal, so they lie in $J(R)
 $$ J(\mathbb{Z}/n) = \bigcap_{p \mid n} p\mathbb{Z}/n = r\mathbb{Z}/n . $$
 These are also the nilpotent elements: $x$ is nilpotent modulo $n$ exactly when each prime of $n$ divides $x$. So $J(\mathbb{Z}/n) = 0$ exactly when $n$ has no square factor. For $n = 72$ we have $r = 6$, $J^2 = (36)$, $J^3 = 0$ and $(\mathbb{Z}/72)/J \cong \mathbb{Z}/6$.
 
-**Local rings.** Let $R$ be local, with $\mathfrak{m}$ the set of non-units (@def:flen-local-ring). By @prop:flen-local-ideal, $\mathfrak{m}$ is the only maximal left ideal, so $J(R) = \mathfrak{m}$, and $R/J(R)$ is a division ring. Conversely, if $R/J(R)$ is a division ring, then $R$ is local. Each $u \notin J(R)$ has a unit image, so $u$ is a unit by @prop:jrad-unit-criterion, and the non-units form the ideal $J(R)$.
+**Local rings.** Let $R$ be local, with $\mathfrak{m}$ the set of non-units (@def:flen-local-ring). By @prop:flen-local-ideal, $\mathfrak{m}$ is the only maximal left ideal, so $J(R) = \mathfrak{m}$, and $R/J(R)$ is a division ring. Conversely, let $R/J(R)$ be a division ring. Then $R \neq 0$. Each $u \notin J(R)$ has a unit image, so $u$ is a unit by @prop:jrad-unit-criterion. Also $J(R)$ is a proper left ideal, so it holds no unit. So the non-units are exactly $J(R)$, and a sum of two non-units is a non-unit. So $R$ is local.
 
-So $J(k[[x]]) = (x)$, since a power series is a unit exactly when its constant term is not $0$. In the same way $J(\mathbb{Z}_{(p)}) = p\mathbb{Z}_{(p)}$, $J(\mathbb{Z}/p^k) = (p)$ and $J(k[x]/(x^n)) = (x)$. In $k[[x]]$ the radical is not nil: $x^m \neq 0$ for each $m$.
+So $J(k[[x]]) = (x)$, since a power series is a unit exactly when its constant term is not $0$. In the same way $J(\mathbb{Z}_{(p)}) = p\mathbb{Z}_{(p)}$ and $J(\mathbb{Z}/p^k) = (p)$. In $k[[x]]$ the radical is not nil: $x^m \neq 0$ for each $m$.
 
 ## Triangular matrices
 
@@ -49,12 +49,12 @@ The maximal ideals of $k^n$ are the kernels of the $n$ coordinate maps, and thei
 For $T_4(k)$ the radical $J$ has dimension $6$, $J^2$ has dimension $3$, $J^3 = k E_{14}$ and $J^4 = 0$ (@fig:jrad-triangular). The quotients $T_4(k)/J$, $J/J^2$, $J^2/J^3$ and $J^3$ have dimensions $4$, $3$, $2$ and $1$.
 
 ::: figure fig:jrad-triangular {fig=a6-jrad-triangular width=0.95}
-The powers of the radical $J$ of $T_4(k)$. The dots in the accent colour are the entries that may be nonzero: $6$ in $J$, $3$ in $J^2$ and $1$ in $J^3$. Each power loses the lowest diagonal of the one before, and $J^4 = 0$.
+The powers of the radical $J$ of $T_4(k)$. The dots in the accent colour are the entries that may be nonzero: $6$ in $J$, $3$ in $J^2$ and $1$ in $J^3$. Each power loses the diagonal nearest the main diagonal, and $J^4 = 0$.
 :::
 
 ## Group algebras of cyclic groups
 
-Let $k$ be a field of characteristic $p$, and let $C_n = \langle g \rangle$. By @def:lmod-group-algebra, $k[C_n] \cong k[t]/(t^n - 1)$, with $g \mapsto t$. Write $n = p^a m$ with $p \nmid m$, and $q = p^a$. Since $(u - 1)^p = u^p - 1$ in characteristic $p$, we get $t^n - 1 = (t^m - 1)^q$.
+Let $k$ be a field of characteristic $p$, and let $C_n = \langle g \rangle$. By @def:lmod-group-algebra, $k[C_n] \cong k[t]/(t^n - 1)$, with $t = g$. Write $n = p^a m$ with $p \nmid m$, and $q = p^a$. Since $(u - 1)^p = u^p - 1$ in characteristic $p$, we get $t^n - 1 = (t^m - 1)^q$.
 
 ::: proposition prop:jrad-group-algebra (The radical of a cyclic group algebra)
 Let $\operatorname{char} k = p$ and $n = qm$ as above, and let $h = t^m - 1$. Then $J(k[C_n]) = (h)$, the power $J^i$ is $(h^i)$, and $J^i/J^{i+1}$ has dimension $m$ for $0 \leq i < q$. So $J^q = 0$ and $J^{q-1} \neq 0$. In particular $J(\mathbb{F}_p[C_p]) = (g - 1)$.
@@ -64,7 +64,7 @@ Let $\operatorname{char} k = p$ and $n = qm$ as above, and let $h = t^m - 1$. Th
 Let $A = k[t]/(h^q)$ and $I = (h)$. Then $I^i = (h^i)$, and $I^q = 0$, so $I \subseteq J(A)$ by @prop:jrad-nil-in-radical. The quotient is $A/I \cong k[t]/(h)$. The derivative $h' = mt^{m-1}$ is not $0$, since $m \neq 0$ in $k$, and $\gcd(h, h') = 1$. So $h$ has no repeated factor, and $k[t]/(h)$ is a product of fields by @thm:rcrt-crt. Its radical is $0$, as for $k^n$ above. By @prop:jrad-quotient, the image of $J(A)$ in $A/I$ is $0$, so $J(A) = I$. Finally $(h^i)/(h^q)$ has dimension $qm - im$, so each layer $J^i/J^{i+1}$ has dimension $m$.
 :::
 
-For $\mathbb{F}_3[C_3]$ the radical $J$ has the basis $g - 1$, $g^2 - 1$, and $J^2$ is spanned by $(g - 1)^2 = 1 + g + g^2$, the sum of the group. The layers have dimension $1$ each (@fig:jrad-group-algebra). For $\mathbb{F}_2[C_6]$ we have $q = 2$ and $m = 3$: the radical is $(g^3 - 1)$, with two layers of dimension $3$.
+For $\mathbb{F}_3[C_3]$ the radical $J$ has the basis $g - 1$, $(g - 1)^2$, and $J^2$ is spanned by $(g - 1)^2 = 1 + g + g^2$, the sum of the group. The layers have dimension $1$ each (@fig:jrad-group-algebra). For $\mathbb{F}_2[C_6]$ we have $q = 2$ and $m = 3$: the radical is $(g^3 - 1)$, with two layers of dimension $3$.
 
 ::: figure fig:jrad-group-algebra {fig=a6-jrad-group-algebra width=0.8}
 The radical series of $\mathbb{F}_3[C_3]$, with $J = (g - 1)$. The algebra has dimension $3$, the radical $J$ dimension $2$ and $J^2$, spanned by $1 + g + g^2$, dimension $1$. Each step down removes one dimension, and $J^3 = 0$.

@@ -14,7 +14,7 @@ Let $M$ be a finitely generated left $R$-module, and $J = J(R)$.
 :::
 
 ::: proof
-1. Suppose $M \neq 0$, and take generators $m_1, \dots, m_n$ with $n \geq 1$ as small as possible. Since $m_1 \in JM$, and each element of $JM$ is a sum $\sum a_k y_k$ with $a_k \in J$ and $y_k$ a combination of the $m_i$, we get $m_1 = r_1 m_1 + \dots + r_n m_n$ with all $r_i \in J$. So $(1 - r_1) m_1 = r_2 m_2 + \dots + r_n m_n$. By @thm:jrad-characterizations, $1 - r_1$ is a unit. So $m_1$ is a combination of $m_2, \dots, m_n$, and these $n - 1$ elements generate $M$. This contradicts the choice of $n$.
+1. Suppose $M \neq 0$, and take generators $m_1, \dots, m_n$ with $n \geq 1$ as small as possible. Since $m_1 \in JM$, and each element of $JM$ is a sum $\sum a_k y_k$ with $a_k \in J$ and $y_k$ a combination of the $m_i$, we get $m_1 = r_1 m_1 + \dots + r_n m_n$ with all $r_i \in J$, since $J$ is two-sided (@thm:jrad-characterizations). So $(1 - r_1) m_1 = r_2 m_2 + \dots + r_n m_n$. By @thm:jrad-characterizations, $1 - r_1$ is a unit. So $m_1$ is a combination of $m_2, \dots, m_n$, and these $n - 1$ elements generate $M$. This contradicts the choice of $n$.
 
 2. The quotient $M/N$ is finitely generated, and $J(M/N) = (JM + N)/N = M/N$. By 1, $M/N = 0$.
 :::

@@ -223,8 +223,27 @@ func TestLiftSteps(t *testing.T) {
 	if !slices.Equal(seen, []int{3, 45, 9}) {
 		t.Errorf("steps %v, want [3 45 9]", seen)
 	}
-	if !in(45-3) || !in(9-3) {
-		t.Error("a step left the class of 3")
+	for i, x := range seen {
+		if !in(z.Sub(x, 3)) {
+			t.Errorf("step %d gives %d, which is not in the class of 3", i, x)
+		}
+	}
+	if z.Mul(seen[2], seen[2]) != seen[2] {
+		t.Errorf("%d is not idempotent mod 72", seen[2])
+	}
+	if e, err := Lift[int](z, 3, in, 10); err != nil || e != 9 {
+		t.Errorf("Lift of 3 = %d (%v), want 9", e, err)
+	}
+}
+
+// The radical of F_2[S_3] has dimension 1 and is spanned by the sum of the group.
+func TestS3RadicalF2(t *testing.T) {
+	j, err := RadicalFp(GroupFp(2, S3()))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(j) != 1 || !slices.Equal(j[0], []int{1, 1, 1, 1, 1, 1}) {
+		t.Errorf("J(F_2[S_3]) has basis %v, want the all-ones vector", j)
 	}
 }
 
