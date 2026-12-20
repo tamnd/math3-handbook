@@ -672,7 +672,7 @@ P3 Chapter 3 chose these words. They are not registry concepts.
 | derandomization | khử ngẫu nhiên |
 | cut (of a graph), max cut | lát cắt, lát cắt lớn |
 | tail variable | biến đuôi |
-| exchangeable event, symmetric set | biến cố khả hoán, tập đối xứng |
+| exchangeable event, symmetric set | biến cố khả hoán (a form of the registry term σ-đại số khả hoán), tập đối xứng; an exchangeable sequence is a dãy hoán đổi được (registry `exchangeable`) |
 | recurrence (of a random walk) | tính hồi quy |
 | centred terms, three series theorem | các số hạng đã quy tâm, định lý ba chuỗi |
 | bond percolation, square lattice, open cluster | thấm cạnh, lưới vuông, cụm mở |
@@ -838,6 +838,35 @@ P3 Chapter 10 (martingales) chose these words. The registry gives bộ lọc, th
 | discrete stochastic integral | tích phân ngẫu nhiên rời rạc |
 | house edge, bold play | lợi thế của nhà cái, lối chơi táo bạo |
 | Doob's semi-martingale, lower semi-martingale | kept in English inside quotation marks |
+
+P3 Chapter 11 (martingale convergence) chose these words. The registry gives bình Pólya, lần vượt lên, bất đẳng thức lần vượt lên, định lý hội tụ martingale, martingale khả tích đều, martingale đóng, định lý đi lên của Lévy, luật 0-1 của Lévy, martingale ngược, lưỡng phân Kakutani, hoán đổi được (for sequences; P3 Chapter 3 now says dãy hoán đổi được too) and σ-đại số khả hoán (exchangeable events stay biến cố khả hoán).
+
+| English | Vietnamese |
+|---|---|
+| run (of the urn, of a simulation), draw | lần chạy, lần rút |
+| path (of a process) | quỹ đạo |
+| beta law, beta density, beta-binomial law | phân phối beta, mật độ beta, phân phối beta-nhị thức (lowercase, as the English writes it here) |
+| Kolmogorov distance | khoảng cách Kolmogorov |
+| buy-low strategy, share, trader, trade | chiến lược mua thấp, cổ phiếu, nhà giao dịch, lượt giao dịch |
+| holding (at time $k$), holding times | lượng nắm giữ, các khoảng giữ |
+| completed upcrossing, downcrossing | lần vượt lên trọn vẹn, lần vượt xuống |
+| gain, bound (figure labels) | lợi nhuận, cận |
+| overshoot | nhảy qua |
+| branching process, normed branching process, generation, offspring mean | quá trình phân nhánh, quá trình phân nhánh chuẩn hóa, thế hệ, số con trung bình |
+| extinction, die out | sự tuyệt chủng, bị tuyệt chủng |
+| reflection principle | nguyên lý phản xạ |
+| $X$ closes $(X_n)$, closing variable | $X$ đóng $(X_n)$, biến đóng |
+| forward martingale | martingale xuôi |
+| dyadic interval, dyadic average | khoảng nhị phân, trung bình nhị phân |
+| still undecided | còn chưa ngã ngũ |
+| logarithmic time axis | trục thời gian theo thang lôgarit |
+| tail variable, trivial ($\sigma$-algebra) | biến đuôi, tầm thường |
+| Lebesgue's differentiation theorem | định lý vi phân Lebesgue |
+| block (of a partition), refines | khối, mịn hơn |
+| singular (laws), equivalent (laws) | kỳ dị, tương đương |
+| completing the square | đưa về bình phương đủ |
+| irreducible recurrent chain, stationary sequence | xích tối giản hồi quy, dãy dừng |
+| contagion | sự lây nhiễm |
 
 ### 5.6 Category theory (F6)
 

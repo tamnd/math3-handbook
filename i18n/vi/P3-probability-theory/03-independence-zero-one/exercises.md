@@ -108,7 +108,7 @@ Kolmogorov chứng minh luật 0-1 của ông trong một phụ lục của cu�
 :::
 
 ::: exercise exr:indep-hewitt-savage-1955 {level=4 source=hewittsavage1955}
-Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy khả hoán là một hỗn hợp của các dãy độc lập cùng phân phối. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy khả hoán không nhất thiết có σ-đại số khả hoán tầm thường.
+Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy hoán đổi được là một hỗn hợp của các dãy độc lập cùng phân phối. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy hoán đổi được không nhất thiết có σ-đại số khả hoán tầm thường.
 :::
 
 ::: exercise exr:indep-longest-run-compute {level=2 compute=true}
