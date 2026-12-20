@@ -43,7 +43,7 @@ Counting shows that $|S^{(2)}(E/\mathbb{Q})|$ is $|E(\mathbb{Q})/2E(\mathbb{Q})|
 @fig:tdsc-selmer-sequence draws the sequence. A nontrivial element of Ш$[2]$ is a covering that fails the Hasse principle. Legendre's theorem says that conics never do this, while curves of genus 1 can.
 
 ::: figure fig:tdsc-selmer-sequence {fig=t4-tdsc-selmer-sequence width=0.95}
-The Selmer sequence as three boxes. The left box holds $\delta(E(\mathbb{Q}))$, the pairs hit by rational points. The middle box holds the Selmer group, the pairs that pass every local test. The right box holds Ш$[2]$, the locally soluble coverings with no rational point, up to the left box.
+The Selmer sequence as three boxes. The left box holds $\delta(E(\mathbb{Q}))$, a copy of $E(\mathbb{Q})/2E(\mathbb{Q})$, the pairs hit by rational points. The middle box holds the Selmer group, the pairs that pass every local test. The right box holds Ш$[2]$, the locally soluble coverings with no rational point, up to the left box. Under each box is its size for $E_{17}$.
 :::
 
 ## The congruent numbers up to 50
