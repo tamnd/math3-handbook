@@ -2,7 +2,7 @@
 
 The interpolant L_n f of level n is the broken line through the points (m/2^n, f(m/2^n)), m = 0, ..., 2^n. For
 f(x) = x^2 the gap L_n f - f on an interval of length h = 2^(-n) is an arch (x - u)(v - x) of height h^2/4, so
-||L_n f - f|| = 4^(-n-1). Left: x^2 with L_1 and L_2. Right: the gaps L_n f - f for n = 1, 2, 3, 4, rows of arches of
+||L_n f - f|| = 4^(-n-1). Left: x^2 with L_1 and L_2. Right: the gaps L_n f - f for n = 1, 2, 3, 4, curves of arches of
 the heights 1/16, 1/64, 1/256 and 1/1024. The program computes the interpolants from the Faber-Schauder coefficients
 f(midpoint) - (f(left) + f(right))/2 and checks the errors on a fine grid.
 """
@@ -47,8 +47,8 @@ for n in range(1, 5):
 
 ALT = ("Two panels. Left: on the interval from 0 to 1, the parabola y = x squared, the broken line L_1 with corners at "
        "x = 0, 1/2 and 1, and the broken line L_2 with corners at the quarters; both lie above the parabola and touch "
-       "it at their corners. Right: the gaps between the broken lines L_1 to L_4 and the parabola, drawn as rows of "
-       "arches. The row for L_1 has 2 arches of height 1/16, and each next row has twice as many arches, a quarter as "
+       "it at their corners. Right: the gaps between the broken lines L_1 to L_4 and the parabola, drawn on the same "
+       "axes. The curve for L_1 has 2 arches of height 1/16, and each next curve has twice as many arches, a quarter as "
        "high.")
 
 

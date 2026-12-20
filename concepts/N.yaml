@@ -7616,8 +7616,8 @@
     en: strictly convex space
     vi: không gian lồi chặt
   forms:
-    en: [strictly convex spaces, strictly convex]
-    vi: [các không gian lồi chặt, lồi chặt]
+    en: [strictly convex spaces]
+    vi: [các không gian lồi chặt]
   home: N7/01-banach-spaces/05-bsp-convexity
   prerequisites: [normed-space, convex-set]
   mathlib: StrictConvexSpace

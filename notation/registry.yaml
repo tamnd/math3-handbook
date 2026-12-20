@@ -2025,6 +2025,8 @@ symbols:
         scope: F3/01-paradoxes-axioms
       - meaning: the spherical distance arccos <x, y> of two points of the unit sphere
         scope: G2/07-spherical-geometry
+      - meaning: the Banach-Mazur distance of two isomorphic normed spaces X and Y, the infimum of ||T|| ||T^{-1}|| over the isomorphisms T from X onto Y
+        scope: N7/01-banach-spaces
       - meaning: the hyperbolic distance of two points of the hyperboloid model, with cosh d(x, y) = -<x, y>
         scope: G2/10-hyperboloid
   # N1 Calculus, Chapter 17

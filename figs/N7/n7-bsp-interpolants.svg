@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.18pt" height="133.53pt" viewBox="0 0 355.18 133.53">
-<!-- figure n7-bsp-interpolants from figs/N7/n7-bsp-interpolants.py, function interpolants; no label -->
-<metadata id="m3-figure">{"name": "n7-bsp-interpolants", "source": "figs/N7/n7-bsp-interpolants.py", "function": "interpolants", "labels": [], "sha256": "74dd1410c3740278b910c60d76c0834d5cfcc4c64bd0b93ecc44c1503a5f7f7c", "alt": "Two panels. Left: on the interval from 0 to 1, the parabola y = x squared, the broken line L_1 with corners at x = 0, 1/2 and 1, and the broken line L_2 with corners at the quarters; both lie above the parabola and touch it at their corners. Right: the gaps between the broken lines L_1 to L_4 and the parabola, drawn as rows of arches. The row for L_1 has 2 arches of height 1/16, and each next row has twice as many arches, a quarter as high."}</metadata>
+<!-- figure n7-bsp-interpolants from figs/N7/n7-bsp-interpolants.py, function interpolants; fig:bsp-interpolants -->
+<metadata id="m3-figure">{"name": "n7-bsp-interpolants", "source": "figs/N7/n7-bsp-interpolants.py", "function": "interpolants", "labels": ["fig:bsp-interpolants"], "sha256": "ce801db07d6b542190d82ebff67e0be015c8d476405143f80c46879828af8475", "alt": "Two panels. Left: on the interval from 0 to 1, the parabola y = x squared, the broken line L_1 with corners at x = 0, 1/2 and 1, and the broken line L_2 with corners at the quarters; both lie above the parabola and touch it at their corners. Right: the gaps between the broken lines L_1 to L_4 and the parabola, drawn on the same axes. The curve for L_1 has 2 arches of height 1/16, and each next curve has twice as many arches, a quarter as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,4 +25,4 @@ After this chapter you can:
 
 From N3 you need normed spaces and Banach spaces (@def:nsp-normed-space, @def:nsp-banach-space), the test by absolutely convergent series (@thm:nsp-absolute-series) and bounded linear maps (@thm:nsp-bounded-continuous). You also need the results on finite dimension (@cor:nsp-finite-dim, @thm:nsp-riesz-lemma), separable spaces (@def:mtop-separable) and the completion of a metric space (@thm:cmpl-completion-exists). From N6 you need the spaces $L^p$ with the inequalities of Hölder and Minkowski, and the Riesz-Fischer theorem (@thm:lsp-riesz-fischer). From A2 you need the quotient space $V/W$ (@def:quo-quotient-space).
 
-All the spaces of this chapter have real scalars, as in N3 and N6. Every definition and theorem also holds for complex scalars, with the same proofs.
+All the spaces of this chapter have real scalars, as in N3 and N6. Most definitions and theorems also hold for complex scalars, with small changes.

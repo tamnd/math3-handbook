@@ -114,7 +114,7 @@ so $|L_n f(x) - f(x)| \le 2 L (x - u)(v - x)/w \le L w / 2 = L 2^{-n-1}$.
 :::
 
 ::: solution exr:bsp-l1-nearest
-The distance from $(1, 0)$ to $(t, t)$ is $|1 - t| + |t| \ge |(1 - t) + t| = 1$, with equality exactly when $0 \le t \le 1$. So all the points of the segment from $(0, 0)$ to $(1, 1)$ are nearest. The ball of radius $1$ about $(1, 0)$ is a square, and one of its sides lies on the line. The plane with $\lVert \cdot \rVert_1$ is not strictly convex (@prop:bsp-not-strictly-convex), so the theorem does not apply. With $\lVert \cdot \rVert_2$ the nearest point is the orthogonal projection $(\frac12, \frac12)$, at distance $1/\sqrt2$. With $\lVert \cdot \rVert_\infty$, $\max(|1 - t|, |t|)$ is least only at $t = \frac12$, with the value $\frac12$. So uniform convexity is sufficient for unique nearest points, but not necessary.
+The distance from $(1, 0)$ to $(t, t)$ is $|1 - t| + |t| \ge |(1 - t) + t| = 1$, with equality exactly when $0 \le t \le 1$. So all the points of the segment from $(0, 0)$ to $(1, 1)$ are nearest. The ball of radius $1$ about $(1, 0)$ is a square, and one of its sides lies on the line. The plane with $\lVert \cdot \rVert_1$ is not strictly convex (@prop:bsp-not-strictly-convex), so the theorem does not apply. With $\lVert \cdot \rVert_2$ the nearest point is the orthogonal projection $(\frac12, \frac12)$, at distance $1/\sqrt2$. With $\lVert \cdot \rVert_\infty$, $\max(|1 - t|, |t|)$ is least only at $t = \frac12$, with the value $\frac12$. So, for this point and line, unique nearest points do not need uniform convexity.
 :::
 
 ::: solution exr:bsp-banach-1922

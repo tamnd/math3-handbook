@@ -12,7 +12,7 @@ If such a $T$ exists, $X$ and $Y$ are isomorphic. If $T$ keeps the norm, $\lVert
 
 By @thm:nsp-bounded-continuous, the right inequality says that $T$ is continuous, and the left one says that $T^{-1}$ is continuous with $\lVert T^{-1} \rVert \le 1/a$. So an isomorphism is a linear bijection that is continuous both ways. On a space of finite dimension, any two norms are equivalent (@prop:nsp-norms-equivalent), so each linear bijection between two normed spaces of dimension $n$ is an isomorphism (@cor:nsp-finite-dim). An isomorphism keeps completeness, separability and the property of having a Schauder basis. An isometric isomorphism keeps the shape of the unit ball as well, for example strict convexity.
 
-## The spaces c and c₀
+## The spaces $c$ and $c_0$
 
 ::: proposition prop:bsp-c-c0 (Convergent and null sequences)
 The space $c$ of convergent sequences is isomorphic to $c_0$, through an isomorphism $T$ with $\lVert T \rVert \le 2$ and $\lVert T^{-1} \rVert \le 2$. The two spaces are not isometric.
@@ -24,7 +24,7 @@ For $x \in c$ with limit $L$, let $T x = (L, x_1 - L, x_2 - L, \ldots)$. It is l
 A point $u$ of a convex set $K$ is an extreme point of $K$ if it is not the midpoint of two different points of $K$; Section 7.7 studies these points. An isometric isomorphism maps the unit ball onto the unit ball and keeps midpoints, so it maps extreme points to extreme points. The point $\mathbf{1} = (1, 1, \ldots)$ is an extreme point of the unit ball of $c$. Indeed, if $\mathbf{1} = \frac12 (y + z)$ with $|y_n|, |z_n| \le 1$, then $y_n = z_n = 1$ for each $n$. The unit ball of $c_0$ has no extreme point. For $x$ in it, $x_n \to 0$, so there is an $N$ with $|x_N| < \frac12$. Then $x \pm \frac12 e_N$ are two different points of the ball with midpoint $x$.
 :::
 
-The decomposition behind $T$ is $x = (x - L \mathbf{1}) + L \mathbf{1}$, which writes $c$ as $c_0$ plus the line through $\mathbf{1}$, as in Section 1.4. Then $T$ puts the coordinate along $\mathbf{1}$ in front of the null sequence. @exr:bsp-c-c0-norms shows that $\lVert T \rVert = \lVert T^{-1} \rVert = 2$.
+The decomposition behind $T$ is $x = (x - L \mathbf{1}) + L \mathbf{1}$, which writes $c$ as $c_0$ plus the line through $\mathbf{1}$, as in @sec:bsp-quotient. Then $T$ puts the coordinate along $\mathbf{1}$ in front of the null sequence. @exr:bsp-c-c0-norms shows that $\lVert T \rVert = \lVert T^{-1} \rVert = 2$.
 
 ## Banach's question
 
