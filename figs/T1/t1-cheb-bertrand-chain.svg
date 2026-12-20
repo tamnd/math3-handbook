@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="83.11pt" viewBox="0 0 377.47 83.11">
 <!-- figure t1-cheb-bertrand-chain from figs/T1/t1-cheb-bertrand-chain.py, function plot; fig:cheb-bertrand-chain -->
-<metadata id="m3-figure">{"name": "t1-cheb-bertrand-chain", "source": "figs/T1/t1-cheb-bertrand-chain.py", "function": "plot", "labels": ["fig:cheb-bertrand-chain"], "sha256": "c25360c2abecea869b99488c5ac54e6b847bf1195ac6a5e7c07d1171dfce948d", "alt": "A horizontal line with a logarithmic scale, ticks at the powers of 2 from 2 to 1024. Dots mark the primes 2, 3, 5, 7, 13, 23, 43, 83, 163, 317 and 631, and arcs join each to the next. Every arc spans less than one doubling."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cheb-bertrand-chain", "source": "figs/T1/t1-cheb-bertrand-chain.py", "function": "plot", "labels": ["fig:cheb-bertrand-chain"], "sha256": "9f1491a7e9e58120ea155f42f43fcdc7eead241bc21f4b11e996e9e631528a82", "alt": "A horizontal line with a logarithmic scale, ticks at the powers of 2 from 2 to 1024. Dots mark the primes 2, 3, 5, 7, 13, 23, 43, 83, 163, 317 and 631, and arcs join each to the next. Every arc spans less than one doubling."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,46 +129,46 @@
 <use xlink:href="#glyph-0-1" x="363.727" y="78.721"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-0" x="13.906" y="62.732"/>
+<use xlink:href="#glyph-1-0" x="13.906" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-1" x="36.372" y="62.732"/>
+<use xlink:href="#glyph-1-1" x="36.372" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-2" x="64.699" y="62.739"/>
+<use xlink:href="#glyph-1-2" x="64.699" y="65.711"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-3" x="83.378" y="62.759"/>
+<use xlink:href="#glyph-1-3" x="83.378" y="65.732"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-4" x="116.102" y="62.732"/>
-<use xlink:href="#glyph-1-1" x="119.311" y="62.732"/>
+<use xlink:href="#glyph-1-4" x="116.102" y="65.704"/>
+<use xlink:href="#glyph-1-1" x="119.311" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-0" x="147.739" y="62.732"/>
-<use xlink:href="#glyph-1-1" x="150.947" y="62.732"/>
+<use xlink:href="#glyph-1-0" x="147.739" y="65.704"/>
+<use xlink:href="#glyph-1-1" x="150.947" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-5" x="182.432" y="62.732"/>
-<use xlink:href="#glyph-1-1" x="185.641" y="62.732"/>
+<use xlink:href="#glyph-1-5" x="182.432" y="65.704"/>
+<use xlink:href="#glyph-1-1" x="185.641" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-6" x="218.892" y="62.732"/>
-<use xlink:href="#glyph-1-1" x="222.101" y="62.732"/>
+<use xlink:href="#glyph-1-6" x="218.892" y="65.704"/>
+<use xlink:href="#glyph-1-1" x="222.101" y="65.704"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-4" x="254.73" y="62.739"/>
-<use xlink:href="#glyph-1-7" x="257.939" y="62.739"/>
-<use xlink:href="#glyph-1-1" x="261.147" y="62.739"/>
+<use xlink:href="#glyph-1-4" x="254.73" y="65.711"/>
+<use xlink:href="#glyph-1-7" x="257.939" y="65.711"/>
+<use xlink:href="#glyph-1-1" x="261.147" y="65.711"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-1" x="291.611" y="62.759"/>
-<use xlink:href="#glyph-1-4" x="294.82" y="62.759"/>
-<use xlink:href="#glyph-1-3" x="298.028" y="62.759"/>
+<use xlink:href="#glyph-1-1" x="291.611" y="65.732"/>
+<use xlink:href="#glyph-1-4" x="294.82" y="65.732"/>
+<use xlink:href="#glyph-1-3" x="298.028" y="65.732"/>
 </g>
 <g fill="#84962c">
-<use xlink:href="#glyph-1-7" x="329.782" y="62.739"/>
-<use xlink:href="#glyph-1-1" x="332.991" y="62.739"/>
-<use xlink:href="#glyph-1-4" x="336.199" y="62.739"/>
+<use xlink:href="#glyph-1-7" x="329.782" y="65.711"/>
+<use xlink:href="#glyph-1-1" x="332.991" y="65.711"/>
+<use xlink:href="#glyph-1-4" x="336.199" y="65.711"/>
 </g>
 </svg>

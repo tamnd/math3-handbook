@@ -22,7 +22,7 @@ def plot(c):
         x = i
         c.region([(x - 0.3, 0), (x + 0.3, 0), (x + 0.3, COUNT[r]), (x - 0.3, COUNT[r])], color="series1", k=0.55,
                  edge="series1")
-        c.label((x, COUNT[r]), str(COUNT[r]), pos="above", size="scriptsize", math=False)
+        c.label((x, COUNT[r]), str(COUNT[r]), pos="above", size="scriptsize", math=False, halo=True)
         c.label((x, 0), rf"\equiv {r}", pos="below", size="scriptsize")
     c.segment((0.5, 41.5), (4.5, 41.5), color="series2", width=0.6, dash="dashed")
     c.label((4.5, 41.5), "41.5", pos="right", size="scriptsize", math=False, color="series2")

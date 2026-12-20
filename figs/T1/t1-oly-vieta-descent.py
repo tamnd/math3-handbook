@@ -73,5 +73,5 @@ def plot(c):
         for p in pts:
             c.point(p, color=col, r=1.2)
         x, y = S[m][-1]
-        c.label(pts[-1], f"({x}, {y})", pos="left", size="tiny", math=False, color=col)
+        c.label(pts[-1], f"({x}, {y})", pos="left" if m == 2 else "below", size="tiny", math=False, color=col)
         c.label(pts[0], f"k = {m * m}", pos="below", size="scriptsize", math=False, color=col)

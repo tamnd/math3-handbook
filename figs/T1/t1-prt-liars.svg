@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.86pt" height="150.77pt" viewBox="0 0 296.86 150.77">
 <!-- figure t1-prt-liars from figs/T1/t1-prt-liars.py, function plot; fig:prt-liars -->
-<metadata id="m3-figure">{"name": "t1-prt-liars", "source": "figs/T1/t1-prt-liars.py", "function": "plot", "labels": ["fig:prt-liars"], "sha256": "c75283ca0ea744d34b65ba3dfdd030c84c8510215306786f571ca8baf01b756f", "alt": "A scatter plot of the share of strong liars against n for the odd composite n below 2000. A dashed line at one quarter bounds all the points. The point n = 9 touches the line; a few points lie near 0.1 to 0.2 for small n, and most points lie on the floor near 0. The Carmichael numbers 561, 1105 and 1729 are marked and lie low."}</metadata>
+<metadata id="m3-figure">{"name": "t1-prt-liars", "source": "figs/T1/t1-prt-liars.py", "function": "plot", "labels": ["fig:prt-liars"], "sha256": "27630d0ecce5b39e45f035cfce6f64d74a8b240d7a536630bd4bdb9b42ad47ec", "alt": "A scatter plot of the share of strong liars against n for the odd composite n below 2000. A dashed line at one quarter bounds all the points. The point n = 9 touches the line; a few points lie near 0.1 to 0.2 for small n, and most points lie on the floor near 0. The Carmichael numbers 561, 1105 and 1729 are marked and lie low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -824,24 +824,24 @@
 <use xlink:href="#glyph-1-6" x="12.79" y="23.019"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="90.736" y="123.758"/>
-<use xlink:href="#glyph-2-1" x="93.049" y="123.758"/>
-<use xlink:href="#glyph-2-2" x="95.361" y="123.758"/>
+<use xlink:href="#glyph-2-0" x="82.745" y="124.947"/>
+<use xlink:href="#glyph-2-1" x="85.058" y="124.947"/>
+<use xlink:href="#glyph-2-2" x="87.37" y="124.947"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="160.791" y="119.399"/>
-<use xlink:href="#glyph-2-2" x="163.104" y="119.399"/>
-<use xlink:href="#glyph-2-3" x="165.417" y="119.399"/>
-<use xlink:href="#glyph-2-0" x="167.729" y="119.399"/>
+<use xlink:href="#glyph-2-2" x="151.672" y="120.588"/>
+<use xlink:href="#glyph-2-2" x="153.985" y="120.588"/>
+<use xlink:href="#glyph-2-3" x="156.298" y="120.588"/>
+<use xlink:href="#glyph-2-0" x="158.611" y="120.588"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="242.475" y="88.283"/>
-<use xlink:href="#glyph-2-4" x="244.788" y="88.283"/>
-<use xlink:href="#glyph-2-5" x="247.101" y="88.283"/>
-<use xlink:href="#glyph-2-6" x="249.414" y="88.283"/>
+<use xlink:href="#glyph-2-2" x="233.357" y="89.444"/>
+<use xlink:href="#glyph-2-4" x="235.669" y="89.444"/>
+<use xlink:href="#glyph-2-5" x="237.982" y="89.444"/>
+<use xlink:href="#glyph-2-6" x="240.295" y="89.444"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-6" x="25.816" y="22.437"/>
+<use xlink:href="#glyph-2-6" x="25.165" y="27.204"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-4" x="116.671" y="31.417"/>

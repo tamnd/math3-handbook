@@ -33,7 +33,7 @@ def table(c):
     n = len(PR)
     for i, p in enumerate(PR):
         y = -i * s
-        c.label((-0.05, y), str(p), pos="left", size="tiny", color="muted")
+        c.label((-0.12, y), str(p), pos="left", size="tiny", color="muted")
         c.label((i * s, 0.12), str(p), pos="above", size="tiny", color="muted")
         for j, q in enumerate(PR):
             x = j * s

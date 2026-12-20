@@ -37,7 +37,7 @@ ALT = ("Four columns headed modulo 7, modulo 49, modulo 343 and modulo 2401. The
 
 @figure("t1-zn-hensel-tree", size=(FULL, 1.7), alt=ALT)
 def tree(c):
-    dx, w, h = 3.2, 1.5, 0.55
+    dx, w, h = 3.2, 1.5, 0.72
     for k in range(1, K + 1):
         x = (k - 1) * dx
         c.text((x, 2.15), rf"modulo $7^{k} = {P ** k}$", pos="center", size="footnotesize")
@@ -47,7 +47,7 @@ def tree(c):
         for k, v in enumerate(ch, start=1):
             x = (k - 1) * dx
             c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.08, color=col, width=0.7)
-            c.label((x, y + 0.08), str(v), pos="center", size="footnotesize")
-            c.label((x, y - 0.17), rf"({digits(v, k)})_7", pos="center", size="scriptsize", color="muted")
+            c.label((x, y + 0.12), str(v), pos="center", size="footnotesize")
+            c.label((x, y - 0.16), rf"({digits(v, k)})_7", pos="center", size="scriptsize", color="muted")
             if k < K:
                 c.arrow((x + w / 2 + 0.05, y), (x + dx - w / 2 - 0.05, y), color=col, width=0.8)

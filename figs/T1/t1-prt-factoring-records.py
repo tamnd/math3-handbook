@@ -27,8 +27,8 @@ ALT = ("A plot of digits against year from 1990 to 2021. Record points climb fro
 
 @figure("t1-prt-factoring-records", size=(FULL * 0.8, 2.2), aspect="auto", alt=ALT)
 def plot(c):
-    c.axes(1990, 2021.5, 90, 260, xlabel=r"\text{year}", ylabel=r"\text{digits}", xticks=[1990, 2000, 2010, 2020],
-           yticks=[100, 150, 200, 250], origin=(1990, 90), zero="", over=0.8)
+    c.axes(1988, 2021.5, 90, 260, xlabel=r"\text{year}", ylabel=r"\text{digits}", xticks=[1990, 2000, 2010, 2020],
+           yticks=[100, 150, 200, 250], origin=(1988, 90), zero="", over=0.8)
     c.path([q for a, b in zip(REC, REC[1:]) for q in (a, (b[0], a[1]))] + [REC[-1]], color="accent", width=0.6)
     for d, y in DATA:
         c.point((y, d), color="accent" if (y, d) in REC else "muted", r=1.3 if (y, d) in REC else 1.0)

@@ -56,6 +56,7 @@ def plot(c):
     for n in CARM:
         f = dict(DATA)[n]
         c.point((n / 1000, f), color="series2", r=1.3)
-        c.label((n / 1000, f), str(n), pos="above", size="tiny", math=False, color="series2", gap=4)
+        c.label((n / 1000, f), str(n), pos="above left", size="tiny", math=False, color="series2", gap=4)
     for n in (9, 703, 1891):
-        c.label((n / 1000, dict(DATA)[n]), str(n), pos="right", size="tiny", math=False, color="series1")
+        c.label((n / 1000, dict(DATA)[n]), str(n), pos="below right" if n == 9 else "right", size="tiny", math=False,
+                color="series1")

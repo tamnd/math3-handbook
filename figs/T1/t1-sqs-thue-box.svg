@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.47pt" height="161.44pt" viewBox="0 0 161.47 161.44">
 <!-- figure t1-sqs-thue-box from figs/T1/t1-sqs-thue-box.py, function box; fig:sqs-thue-box -->
-<metadata id="m3-figure">{"name": "t1-sqs-thue-box", "source": "figs/T1/t1-sqs-thue-box.py", "function": "box", "labels": ["fig:sqs-thue-box"], "sha256": "a61d9c09d2720d23454d452ab9ea225fdad205da6f0fedc5d84498795c848392", "alt": "A 4 by 4 grid of points (x, y) with x and y from 0 to 3, each labelled with 5x minus y modulo 13. The 16 labels take only 12 values. The points (0, 0) and (3, 2) both have label 0 and are drawn in orange, joined by an arrow; their difference (3, 2) gives 3 squared plus 2 squared equal to 13."}</metadata>
+<metadata id="m3-figure">{"name": "t1-sqs-thue-box", "source": "figs/T1/t1-sqs-thue-box.py", "function": "box", "labels": ["fig:sqs-thue-box"], "sha256": "a311f77f1dd200798ecdbb9f30899aef0932406c96be6176eb3c2e43b44263bd", "alt": "A 4 by 4 grid of points (x, y) with x and y from 0 to 3, each labelled with 5x minus y modulo 13. The 16 labels take only 12 values. The points (0, 0) and (3, 2) both have label 0 and are drawn in orange, joined by an arrow; their difference (3, 2) gives 3 squared plus 2 squared equal to 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,7 +113,7 @@
 <use xlink:href="#glyph-1-3" x="9.947" y="152.104"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="19.558" y="141.299"/>
+<use xlink:href="#glyph-2-0" x="11.538" y="141.299"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="19.558" y="104.095"/>
