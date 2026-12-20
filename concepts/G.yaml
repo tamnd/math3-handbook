@@ -4840,7 +4840,7 @@
     vi: điểm đập
   forms:
     en: [beat points, down beat point, up beat point]
-    vi: [các điểm đập, điểm beat]
+    vi: [các điểm đập, điểm beat, điểm đập dưới, điểm đập trên]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [finite-topological-space]
 - id: minimal-finite-space
