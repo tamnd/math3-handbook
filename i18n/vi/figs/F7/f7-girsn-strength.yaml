@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-girsn-strength.py in Vietnamese.
+"System T": "Hệ T"
+'$\mathsf{PA} \vdash \text{each term is SN}$': '$\mathsf{PA} \vdash \text{mỗi hạng thức là SN}$'
+'$\mathsf{PA} \vdash \text{all terms SN} \Rightarrow \mathrm{Con}(\mathsf{PA})$': '$\mathsf{PA} \vdash \text{mọi hạng thức SN} \Rightarrow \mathrm{Con}(\mathsf{PA})$'
+'$\mathsf{PA} \nvdash \text{all terms SN}$': '$\mathsf{PA} \nvdash \text{mọi hạng thức SN}$'
+"Gödel II": "Gödel II"
+"System F": "Hệ F"
+'$\mathsf{PA}_2 \vdash \text{each term is SN}$': '$\mathsf{PA}_2 \vdash \text{mỗi hạng thức là SN}$'
+'$\mathsf{PA}_2 \vdash \text{all terms SN} \Rightarrow \mathrm{Con}(\mathsf{PA}_2)$': '$\mathsf{PA}_2 \vdash \text{mọi hạng thức SN} \Rightarrow \mathrm{Con}(\mathsf{PA}_2)$'
+'$\mathsf{PA}_2 \nvdash \text{all terms SN}$': '$\mathsf{PA}_2 \nvdash \text{mọi hạng thức SN}$'

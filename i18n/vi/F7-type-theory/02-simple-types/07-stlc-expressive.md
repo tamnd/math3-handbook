@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép tính không định kiểu tính được mọi hàm tính được. Mục này hỏi phép tính có kiểu tính được gì, với các số được mã hóa thành các số Church của một kiểu. Câu trả lời là một lớp nhỏ: tổng, tích và một phép thử bằng không, và không có hàm số liền trước. Mục này kết thúc với lý do của khoảng cách đó, một lập luận đường chéo mà không phép tính toàn phần nào thoát được, và với bước tới System T của Gödel, hệ thêm một hàm đệ quy nguyên thủy.
+Phép tính không định kiểu tính được mọi hàm tính được. Mục này hỏi phép tính có kiểu tính được gì, với các số được mã hóa thành các số Church của một kiểu. Câu trả lời là một lớp nhỏ: tổng, tích và một phép thử bằng không, và không có hàm số liền trước. Mục này kết thúc với lý do của khoảng cách đó, một lập luận đường chéo mà không phép tính toàn phần nào thoát được, và với bước tới Hệ T của Gödel, hệ thêm một hàm đệ quy nguyên thủy.
 
 ## Số Church tại một kiểu
 
@@ -121,11 +121,11 @@ Hạng thức $E\,\overline{d}\,\overline{d}$ có kiểu $N$, nên theo @thm:stl
 
 Trong phép tính không định kiểu một hạng thức $E$ như vậy tồn tại với một cách mã hóa tính được, vì phép tính đó tính được mọi hàm tính được, và lập luận sụp đổ ở đó: $E\,\overline{d}\,\overline{d}$ không nhất thiết có dạng chuẩn tắc, và phương trình $X =_\beta \mathit{succ}\,X$ có nghiệm $X = Y\,\mathit{succ}$, hạng thức không có dạng chuẩn tắc. Vậy một phép tính trong đó mọi hạng thức đều chuẩn hóa không thể thông dịch chính nó, và một phép tính thông dịch được chính nó có những hạng thức không chuẩn hóa. Lean là toàn phần theo nghĩa này, vì các định nghĩa đã kiểm tra của nó, trừ các định nghĩa `partial` và `unsafe`, phải dừng, và hạt nhân của nó được viết bên ngoài Lean.
 
-## Bước tới System T
+## Bước tới Hệ T
 
-Khoảng cách giữa các đa thức mở rộng và các hàm tính được được lấp một phần bằng cách thêm các số tự nhiên làm một kiểu cơ sở với một hàm đệ quy nguyên thủy, như trong F4 ([[recursor|hàm đệ quy nguyên thủy]]). System T của Gödel có một kiểu cơ sở $\mathbb{N}$ với các hằng $0 : \mathbb{N}$ và $S : \mathbb{N} \to \mathbb{N}$, và với mỗi kiểu $A$ một hằng $R_A : A \to (\mathbb{N} \to A \to A) \to \mathbb{N} \to A$ với hai bước
+Khoảng cách giữa các đa thức mở rộng và các hàm tính được được lấp một phần bằng cách thêm các số tự nhiên làm một kiểu cơ sở với một hàm đệ quy nguyên thủy, như trong F4 ([[recursor|hàm đệ quy nguyên thủy]]). Hệ T của Gödel có một kiểu cơ sở $\mathbb{N}$ với các hằng $0 : \mathbb{N}$ và $S : \mathbb{N} \to \mathbb{N}$, và với mỗi kiểu $A$ một hằng $R_A : A \to (\mathbb{N} \to A \to A) \to \mathbb{N} \to A$ với hai bước
 $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
-Hàm số liền trước là $R_{\mathbb{N}}\,0\,(\lambda n.\lambda r.n)$. Mọi hàm đệ quy nguyên thủy đều định nghĩa được, và với $R_{\mathbb{N} \to \mathbb{N}}$ hàm Ackermann cũng vậy, hàm tăng nhanh hơn mọi hàm đệ quy nguyên thủy. Phương pháp của Tait vẫn chứng minh được tính chuẩn hóa mạnh (@exr:stlc-tait1967), và theo lập luận đường chéo ở trên, System T vẫn không định nghĩa được mọi hàm tính được. `Nat.rec` của Lean là hàm đệ quy nguyên thủy $R_A$ với một kiểu phụ thuộc, và Chương 8 suy nó ra từ khai báo của kiểu quy nạp.
+Hàm số liền trước là $R_{\mathbb{N}}\,0\,(\lambda n.\lambda r.n)$. Mọi hàm đệ quy nguyên thủy đều định nghĩa được, và với $R_{\mathbb{N} \to \mathbb{N}}$ hàm Ackermann cũng vậy, hàm tăng nhanh hơn mọi hàm đệ quy nguyên thủy. Phương pháp của Tait vẫn chứng minh được tính chuẩn hóa mạnh (@exr:stlc-tait1967), và theo lập luận đường chéo ở trên, Hệ T vẫn không định nghĩa được mọi hàm tính được. `Nat.rec` của Lean là hàm đệ quy nguyên thủy $R_A$ với một kiểu phụ thuộc, và Chương 8 suy nó ra từ khai báo của kiểu quy nạp.
 
 ::: check chk:stlc-expressive
 1. Hãy rút gọn $\mathit{zero}\,\overline{0}$ và $\mathit{zero}\,\overline{2}$ về dạng chuẩn tắc.

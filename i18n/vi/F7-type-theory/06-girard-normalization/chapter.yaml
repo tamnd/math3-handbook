@@ -1,0 +1,9 @@
+title: "Tính chuẩn hóa mạnh của Hệ F"
+budget: 24
+concepts: [reducibility-candidate, neutral-term, girard-normalization-theorem]
+figures: [f7-girsn-opening, f7-girsn-circle, f7-girsn-lattice, f7-girsn-strength]
+sources: [girard1971, girard1972, tait1967, gallier1990, girard1989, ackermann1928, peter1935, robinson1948]
+source: content/F7-type-theory/06-girard-normalization/chapter.yaml
+source_hash: "67649d41"
+translator: agent
+reviewed_by: ""

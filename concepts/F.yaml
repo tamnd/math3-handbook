@@ -4657,7 +4657,7 @@
 - id: neutral-term
   term:
     en: neutral term
-    vi: số hạng trung tính
+    vi: hạng thức trung tính
   forms:
     en: [neutral terms]
   home: F7/06-girard-normalization/02-girsn-candidates
