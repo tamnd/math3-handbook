@@ -2813,6 +2813,129 @@
     vi: hạ theo tọa độ
   home: C4/06-gradient-descent/07-gdes-practice
   prerequisites: [gradient-descent]
+# C4 Chapter 7 Nesterov acceleration
+- id: heavy-ball-method
+  term:
+    en: heavy ball method
+    vi: phương pháp quả cầu nặng
+  forms:
+    en: [momentum method, heavy ball]
+    vi: [phương pháp động lượng, quả cầu nặng]
+  home: C4/07-acceleration/01-nest-heavy-ball
+  prerequisites: [gradient-descent]
+- id: momentum-coefficient
+  term:
+    en: momentum
+    vi: động lượng
+  forms:
+    en: [momentum coefficient, momentum term]
+    vi: [hệ số động lượng, số hạng động lượng]
+  home: C4/07-acceleration/01-nest-heavy-ball
+  prerequisites: [heavy-ball-method]
+- id: lower-complexity-bound
+  term:
+    en: lower complexity bound
+    vi: cận dưới độ phức tạp
+  forms:
+    en: [lower complexity bounds]
+    vi: [các cận dưới độ phức tạp]
+  home: C4/07-acceleration/02-nest-lower-bounds
+  prerequisites: [first-order-method]
+- id: accelerated-gradient-method
+  term:
+    en: accelerated gradient method
+    vi: phương pháp gradient tăng tốc
+  forms:
+    en: [Nesterov's method, Nesterov's accelerated gradient method, accelerated gradient methods]
+    vi: [phương pháp Nesterov, phương pháp gradient tăng tốc Nesterov]
+  home: C4/07-acceleration/03-nest-method
+  prerequisites: [gradient-descent, momentum-coefficient]
+- id: lyapunov-function-algorithm
+  term:
+    en: Lyapunov function of a method
+    vi: hàm Lyapunov của một phương pháp
+  forms:
+    en: [Lyapunov function of the method]
+    vi: [hàm Lyapunov của phương pháp]
+  home: C4/07-acceleration/03-nest-method
+  prerequisites: [first-order-method]
+- id: estimate-sequence
+  term:
+    en: estimate sequence
+    vi: dãy ước lượng
+  forms:
+    en: [estimate sequences]
+    vi: [các dãy ước lượng]
+  home: C4/07-acceleration/04-nest-strong
+  prerequisites: [accelerated-gradient-method]
+- id: adaptive-restart
+  term:
+    en: adaptive restart
+    vi: khởi động lại thích nghi
+  forms:
+    en: [adaptive restarting]
+    vi: [phép khởi động lại thích nghi]
+  home: C4/07-acceleration/05-nest-restart
+  prerequisites: [accelerated-gradient-method]
+# C5 Data Analysis
+# Chapter 1 Data as matrices
+- id: one-hot-encoding
+  term:
+    en: one-hot encoding
+  forms:
+    en: [one-hot encodings]
+  home: C5/01-data-as-matrices/02-dmx-variables
+  prerequisites: [data-matrix, indicator-variable]
+- id: standardized-data
+  term:
+    en: standardized data
+  home: C5/01-data-as-matrices/03-dmx-scaling
+  prerequisites: [centred-data, standard-deviation]
+- id: correlation-matrix-data
+  term:
+    en: sample correlation matrix
+  forms:
+    en: [sample correlation matrices]
+  home: C5/01-data-as-matrices/03-dmx-scaling
+  prerequisites: [sample-covariance, correlation]
+- id: mahalanobis-distance
+  term:
+    en: Mahalanobis distance
+  forms:
+    en: [Mahalanobis distances]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [sample-covariance, positive-semidefinite]
+- id: whitening
+  term:
+    en: whitening
+  forms:
+    en: [whitened data]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [mahalanobis-distance, cholesky-factorization]
+- id: cosine-similarity
+  term:
+    en: cosine similarity
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [euclidean-norm]
+- id: dissimilarity-matrix
+  term:
+    en: dissimilarity matrix
+  forms:
+    en: [dissimilarity matrices, distance matrix of data]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [data-matrix, euclidean-norm]
+- id: missing-data
+  term:
+    en: missing data
+  forms:
+    en: [missing values]
+  home: C5/01-data-as-matrices/05-dmx-missing
+  prerequisites: [data-matrix]
+- id: curse-of-dimensionality
+  term:
+    en: curse of dimensionality
+  home: C5/01-data-as-matrices/06-dmx-dimension
+  prerequisites: [euclidean-norm]
 - id: principal-loading
   term:
     en: loading

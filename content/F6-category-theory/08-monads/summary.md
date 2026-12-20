@@ -15,5 +15,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{C}_T$ | the Kleisli category of a monad T on a category C | @sec:mnd-kleisli |
-| $\mathcal{C}^T$ | the Eilenberg-Moore category of the algebras for a monad T on a category C | @sec:mnd-kleisli |
+| $\mathcal{C}_T$ | the Kleisli category of a monad $T$ on a category $\mathcal{C}$ | @sec:mnd-kleisli |
+| $\mathcal{C}^T$ | the Eilenberg-Moore category of the algebras for a monad $T$ on a category $\mathcal{C}$ | @sec:mnd-kleisli |

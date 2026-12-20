@@ -526,6 +526,8 @@ symbols:
         scope: A5/10-computing-galois-groups
       - meaning: Lundberg's exponent
         scope: P3/08-large-deviations
+      - scope: C5/01-data-as-matrices
+        meaning: the sample correlation matrix D_s^(-1) S D_s^(-1) of a data matrix
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -919,6 +921,9 @@ symbols:
     meaning: the discriminant b^2 - 4ac of the quadratic polynomial ax^2 + bx + c
     concept: discriminant
     volume: S15
+    local:
+      - scope: C5
+        meaning: the matrix of squared distances between the rows of a data matrix
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -3708,6 +3713,9 @@ symbols:
     meaning: the number 2/(v^T v) stored with a Householder vector v
     concept: householder-reflection
     volume: C3
+    local:
+      - scope: C4/07-acceleration
+        meaning: the momentum coefficient beta of the heavy ball method and of Nesterov's method with constant momentum
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -3830,6 +3838,9 @@ symbols:
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
     volume: P2
+    local:
+      - scope: C4/07-acceleration
+        meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -5062,11 +5073,11 @@ symbols:
     volume: F6
   # F6 Category Theory, Chapter 8
   - latex: '\mathcal{C}_T'
-    meaning: the Kleisli category of a monad T on a category C
+    meaning: 'the Kleisli category of a monad $T$ on a category $\mathcal{C}$'
     concept: kleisli-category
     volume: F6
   - latex: '\mathcal{C}^T'
-    meaning: the Eilenberg-Moore category of the algebras for a monad T on a category C
+    meaning: 'the Eilenberg-Moore category of the algebras for a monad $T$ on a category $\mathcal{C}$'
     concept: eilenberg-moore-category
     volume: F6
   # A6 Modules, Chapter 2
@@ -5111,6 +5122,8 @@ symbols:
     concept: arnoldi-iteration
     volume: C3
     local:
+      - scope: C5/01-data-as-matrices
+        meaning: the volume V_d of the unit ball in R^d
       - scope: C5/03-pca
         meaning: the p by k matrix of the first k loadings
   - latex: '\tilde{H}_{.}'
@@ -5591,6 +5604,8 @@ symbols:
     local:
       - scope: G4/12-lie-groups
         meaning: the nilpotent basis element E_12 of sl(2, R), and the nilpotent matrix of a Jordan block
+      - scope: C5/01-data-as-matrices
+        meaning: the one-hot encoding of a categorical variable
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6217,3 +6232,24 @@ symbols:
     local:
       - meaning: the exit time from an interval
         scope: P3/13-brownian-motion
+  # C5 Data Analysis, Chapter 1
+  - latex: 'D_s'
+    meaning: the diagonal matrix of the column standard deviations of a data matrix
+    concept: standardized-data
+    volume: C5
+  - latex: 'Z'
+    meaning: the standardized data X_c D_s^(-1)
+    concept: standardized-data
+    volume: C5
+  - latex: 'd_M(., .)'
+    meaning: the Mahalanobis distance of two points for a positive definite covariance S
+    concept: mahalanobis-distance
+    volume: C5
+  - latex: 'G'
+    meaning: the Gram matrix X X^T of the rows of a data matrix
+    concept: dissimilarity-matrix
+    volume: C5
+  - latex: 'J'
+    meaning: the centring matrix I - (1/n) 1 1^T
+    concept: centred-data
+    volume: C5

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/08-monads/summary.md
-source_hash: "71b3a868"
+source_hash: "faf3c9a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{C}_T$ | phạm trù Kleisli của một đơn tử T trên một phạm trù C | @sec:mnd-kleisli |
-| $\mathcal{C}^T$ | phạm trù Eilenberg-Moore gồm các đại số trên một đơn tử T trên một phạm trù C | @sec:mnd-kleisli |
+| $\mathcal{C}_T$ | phạm trù Kleisli của một đơn tử $T$ trên một phạm trù $\mathcal{C}$ | @sec:mnd-kleisli |
+| $\mathcal{C}^T$ | phạm trù Eilenberg-Moore gồm các đại số trên một đơn tử $T$ trên một phạm trù $\mathcal{C}$ | @sec:mnd-kleisli |

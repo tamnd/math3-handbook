@@ -1,0 +1,9 @@
+title: "Đại số đơn tâm và nhóm Brauer"
+budget: 26
+concepts: [quaternion-algebra, quaternion-norm, central-simple-algebra, division-algebra, skolem-noether-theorem, centralizer-of-subalgebra, double-centralizer-theorem, brauer-equivalence, brauer-group, wedderburn-little-theorem, algebra-splitting-field]
+figures: [a6-csa-opening, a6-csa-quaternion-table, a6-csa-norm, a6-csa-norm-mod-p, a6-csa-rotation, a6-csa-centralizer, a6-csa-maximal-subfields, a6-csa-brauer, a6-csa-class-equation, a6-csa-splitting]
+sources: [hamilton1844, frobenius1878, wedderburn1905, witt1931, skolem1927, noether1933, brauer1929, brauerhassenoether1932, lam2001, mathlib2026]
+source: content/A6-modules/13-central-simple-algebras/chapter.yaml
+source_hash: "f902829b"
+translator: agent
+reviewed_by: ""

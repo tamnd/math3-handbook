@@ -1,0 +1,12 @@
+key: su2016
+type: article
+authors: [Weijie Su, Stephen Boyd, Emmanuel J. Candès]
+title: "A differential equation for modeling Nesterov's accelerated gradient method: theory and insights"
+journal: Journal of Machine Learning Research
+volume: 17
+number: 153
+year: 2016
+pages: 1-43
+url: https://jmlr.org/papers/v17/15-084.html
+open: true
+note: Shows that Nesterov's method tends to the differential equation x'' + (3/t)x' + grad f(x) = 0 as the step tends to zero, and proves the rate of the equation with an energy function.

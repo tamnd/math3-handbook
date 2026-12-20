@@ -1,0 +1,12 @@
+key: rubin1976
+type: article
+authors: [Donald B. Rubin]
+title: Inference and missing data
+journal: Biometrika
+volume: 63
+number: 3
+year: 1976
+pages: 581-592
+doi: 10.1093/biomet/63.3.581
+open: false
+note: Defines data missing at random and observed at random, and shows that under these conditions the process that causes the holes can be ignored in likelihood and Bayesian inference.
