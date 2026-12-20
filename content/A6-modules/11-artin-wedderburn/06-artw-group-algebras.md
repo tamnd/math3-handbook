@@ -20,20 +20,20 @@ with $a = 1$ for odd $n$ and $a = 2$ for even $n$. For example $\mathbb{R}[C_{12
 
 ## The symmetric group $S_3$
 
-Let $S_3$ permute the coordinates of $k^3$, and let $V = \{ v \in k^3 : v_1 + v_2 + v_3 = 0 \}$, with the basis $u_1 = e_1 - e_2$, $u_2 = e_2 - e_3$. For the transposition $t = (1\,2)$ and the $3$-cycle $c = (1\,2\,3)$, we get $tu_1 = -u_1$, $tu_2 = u_1 + u_2$, $cu_1 = u_2$ and $cu_2 = -u_1 - u_2$. So
+Let $S_3$ permute the coordinates of $k^3$, and let $V = \{ v \in k^3 : v_1 + v_2 + v_3 = 0 \}$, with the standard basis $b_1, b_2, b_3$ of $k^3$ and the basis $u_1 = b_1 - b_2$, $u_2 = b_2 - b_3$ of $V$. For the transposition $t = (1\,2)$ and the $3$-cycle $c = (1\,2\,3)$, we get $tu_1 = -u_1$, $tu_2 = u_1 + u_2$, $cu_1 = u_2$ and $cu_2 = -u_1 - u_2$. So
 $$ \rho(t) = \begin{bmatrix} -1 & 1 \\ 0 & 1 \end{bmatrix} , \qquad \rho(c) = \begin{bmatrix} 0 & -1 \\ 1 & -1 \end{bmatrix} , \qquad \rho(tc) = \begin{bmatrix} 1 & 0 \\ 1 & -1 \end{bmatrix} . $$
 The other two modules have dimension $1$. On the trivial module $\varepsilon(g) = 1$ for all $g$, and on the sign module $g$ acts as $\operatorname{sgn}(g) = \pm 1$.
 
 ::: proposition prop:artw-cs3 (The group algebra of $S_3$)
-Let $k$ be $\mathbb{Q}$, $\mathbb{R}$ or $\mathbb{C}$. The map $x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ is an isomorphism
+Let $k$ be $\mathbb{Q}$, $\mathbb{R}$ or $\mathbb{C}$. The map $\theta : x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ is an isomorphism
 $$ k[S_3] \cong k \times k \times M_2(k) . $$
 The trivial, sign and $2$-dimensional modules are the simple $k[S_3]$-modules, and $6 = 1^2 + 1^2 + 2^2$.
 :::
 
 ::: proof
-The map $\Phi$ is a ring homomorphism, since $\varepsilon$, $\operatorname{sgn}$ and $\rho$ respect products. Let $e_1 = \tfrac{1}{6} \sum_g g$, $e_2 = \tfrac{1}{6} \sum_g \operatorname{sgn}(g) g$ and $e_3 = 1 - e_1 - e_2 = \tfrac{1}{3}(2 - c - c^2)$. For $v \in V$, the vector $w = \sum_g gv$ is fixed by $c$, so $w_1 = w_2 = w_3$, and $w = 0$ since $w \in V$. So $\rho(\sum_g g) = 0$. In the same way $w = \sum_g \operatorname{sgn}(g) gv$ has $hw = \operatorname{sgn}(h) w$, so $c$ fixes $w$ and $w = 0$. With $\sum_g \operatorname{sgn}(g) = 0$ this gives
-$$ \Phi(e_1) = (1, 0, 0) , \qquad \Phi(e_2) = (0, 1, 0) , \qquad \Phi(e_3) = (0, 0, I) . $$
-The matrices $I$, $\rho(t)$, $\rho(c)$, $\rho(tc)$ are linearly independent: as vectors $(a_{11}, a_{12}, a_{21}, a_{22})$ their determinant is $-3 \neq 0$. So $\rho$ maps $k[S_3]$ onto $M_2(k)$, and $\Phi(e_3 x) = (0, 0, \rho(x))$ fills the third factor. With $\Phi(e_1)$ and $\Phi(e_2)$, the map $\Phi$ is onto. Both sides have dimension $6$, so $\Phi$ is an isomorphism. The simple modules of the product are $k$, $k$ and $k^2$ (@thm:artw-artin-wedderburn), and they are the three modules above.
+The map $\theta$ is a ring homomorphism, since $\varepsilon$, $\operatorname{sgn}$ and $\rho$ respect products. Let $e_1 = \tfrac{1}{6} \sum_g g$, $e_2 = \tfrac{1}{6} \sum_g \operatorname{sgn}(g) g$ and $e_3 = 1 - e_1 - e_2 = \tfrac{1}{3}(2 - c - c^2)$. For $v \in V$, the vector $w = \sum_g gv$ is fixed by $c$, so $w_1 = w_2 = w_3$, and $w = 0$ since $w \in V$. So $\rho(\sum_g g) = 0$. In the same way $w = \sum_g \operatorname{sgn}(g) gv$ has $hw = \operatorname{sgn}(h) w$, so $c$ fixes $w$ and $w = 0$. With $\sum_g \operatorname{sgn}(g) = 0$ this gives
+$$ \theta(e_1) = (1, 0, 0) , \qquad \theta(e_2) = (0, 1, 0) , \qquad \theta(e_3) = (0, 0, I) . $$
+The matrices $I$, $\rho(t)$, $\rho(c)$, $\rho(tc)$ are linearly independent: as vectors $(a_{11}, a_{12}, a_{21}, a_{22})$ their determinant is $-3 \neq 0$. So $\rho$ maps $k[S_3]$ onto $M_2(k)$, and $\theta(e_3 x) = (0, 0, \rho(x))$ fills the third factor. With $\theta(e_1)$ and $\theta(e_2)$, the map $\theta$ is onto. Both sides have dimension $6$, so $\theta$ is an isomorphism. The simple modules of the product are $k$, $k$ and $k^2$ (@thm:artw-artin-wedderburn), and they are the three modules above.
 :::
 
 Over $\mathbb{C}$ this is the picture of @fig:artw-opening. The proof also shows that $V$ is simple, since $M_2(k)$ acts on $k^2$ without invariant lines. The idempotents need $1/6$, so they fail over $\mathbb{F}_2$ and $\mathbb{F}_3$. Over $\mathbb{F}_3$ the determinant $-3$ is also $0$, so the four matrices are no longer a basis. In fact $\mathbb{F}_2[S_3]$ and $\mathbb{F}_3[S_3]$ are not semisimple (@sec:artw-nilpotent).

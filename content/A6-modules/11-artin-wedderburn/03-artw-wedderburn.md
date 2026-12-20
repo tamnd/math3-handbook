@@ -13,7 +13,7 @@ Let $R$ be a simple ring that is left Artinian. Then $R \cong M_n(D)$ for a divi
 The proof has four steps (@fig:artw-wedderburn-plan). The ring $R$ has a minimal left ideal $L$. Then ${}_R R$ is a sum of copies of $L$. The endomorphisms of ${}_R R$ are the ring $R^{\mathrm{op}}$, and the endomorphisms of $L^n$ are matrices.
 
 ::: figure fig:artw-wedderburn-plan {fig=a6-artw-wedderburn-plan width=1.0}
-The four steps of the proof of @thm:artw-wedderburn, with $E = \operatorname{End}_R(L)$. The Artinian condition gives $L$, @lem:artw-minimal-semisimple gives $R \cong L^n$, @thm:lmod-end-of-r gives $\operatorname{End}_R(R) \cong R^{\mathrm{op}}$, and @thm:ssm-end-isotypic gives the matrices.
+The four steps of the proof of @thm:artw-wedderburn, with $E = \operatorname{End}_R(L)$. The Artinian condition gives $L$, @lem:artw-minimal-semisimple gives $R \cong L^n$, @thm:lmod-end-of-r gives $\operatorname{End}_R({}_R R) \cong R^{\mathrm{op}}$, and @thm:ssm-end-isotypic gives the matrices.
 :::
 
 ::: proof
@@ -71,6 +71,6 @@ $$ R \cong \operatorname{End}_E(E^n) \cong M_n(E^{\mathrm{op}}) . $$
 
 ::: check chk:artw-wedderburn
 1. For $R = M_3(\mathbb{H})$, what are $n$ and $D$ in @thm:artw-wedderburn?
-2. Let $R$ be simple and left Artinian, with a simple module of dimension $6$ over a field $k$ inside the center. If $\dim_k R = 36$, what are the possible values of $n$?
+2. Let $R$ be simple and left Artinian, with a simple module of dimension $6$ over a field $k$ inside the center. If $\dim_k R = 36$, find $n$ and $\dim_k D$, where $R \cong M_n(D)$.
 3. In Rieffel's theorem for $R = M_2(\mathbb{Q})$ and $L = R$, what is $E$?
 :::
