@@ -1786,7 +1786,7 @@
     vi: phép đưa về dạng hai đường chéo Golub-Kahan
   forms:
     en: [Golub-Kahan reduction, bidiagonalization]
-    vi: [phép rút gọn Golub-Kahan]
+    vi: [phép rút gọn Golub-Kahan, phép đưa về dạng hai đường chéo]
   home: C3/05-singular-value-decomposition/03-svdc-bidiagonal
   prerequisites: [bidiagonal-matrix, householder-reflection, svd]
 - id: numerical-rank
