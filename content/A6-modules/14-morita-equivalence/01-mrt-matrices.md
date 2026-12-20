@@ -84,7 +84,7 @@ func Glue(m MatModule) (Mat, error) {
 }
 ```
 
-The equation in step 2 has a solution, since $t_k$ commutes with $E_{11}$ and so maps the image of $E_{11}$ into itself. The tests move $M^n$ by a random change of basis, and they see each check fail on a wrong $E_{12}$, on a $t_k$ that does not commute with $E_{11}$ ($t + E_{12}$), and on a wrong $\Phi$.
+The equation in step 2 has a solution, since $t_k$ commutes with $E_{11}$ and so maps the image of $E_{11}$ into itself.
 
 ::: check chk:mrt-matrices
 1. Which $R$-module gives the column module $R^3$ over $M_3(R)$?
