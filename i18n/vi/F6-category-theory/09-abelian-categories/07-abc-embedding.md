@@ -1,7 +1,7 @@
 ---
 title: Định lý nhúng
 source: content/F6-category-theory/09-abelian-categories/07-abc-embedding.md
-source_hash: "0b8b7297"
+source_hash: "effd4b5d"
 translator: agent
 reviewed_by: ""
 ---

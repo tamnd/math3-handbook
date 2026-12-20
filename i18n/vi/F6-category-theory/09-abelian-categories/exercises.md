@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/09-abelian-categories/exercises.md
-source_hash: "ad67e28f"
+source_hash: "d1d1ca96"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Xác định mỗi dãy là khớp tại những vị trí nào. Mỗi số $k$ 
 3. $\mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4$.
 :::
 
-::: exercise exr:abc-mono-cancel {level=2}
+::: exercise exr:abc-epi-cancel {level=2}
 Cho $\mathcal{C}$ là một phạm trù tiền cộng tính có vật không, và cho $f \colon X \to Y$. Chứng minh rằng $f$ là một toàn cấu khi và chỉ khi mỗi $h$ với $h f = 0$ đều bằng $0$, và khi và chỉ khi $Y \to 0$ là một đối hạt nhân của $f$. Sau đó chứng minh rằng trong $\mathsf{Grp}$, phép bao hàm $\{e, (1\,2)\}$ vào $S_3$ có đối hạt nhân $S_3 \to 0$, nhưng nó không phải là một toàn cấu (@thm:cat-epi-grp).
 :::
 

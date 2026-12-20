@@ -1,7 +1,7 @@
 ---
 title: Phạm trù cộng tính và phạm trù abel
 source: content/F6-category-theory/09-abelian-categories/index.md
-source_hash: "1a5a6845"
+source_hash: "5e47e8de"
 translator: agent
 reviewed_by: ""
 ---

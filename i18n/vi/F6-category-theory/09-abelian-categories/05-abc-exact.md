@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp và hàm tử khớp
 source: content/F6-category-theory/09-abelian-categories/05-abc-exact.md
-source_hash: "58869911"
+source_hash: "5735b743"
 translator: agent
 reviewed_by: ""
 ---

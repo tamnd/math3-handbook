@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-category-theory/09-abelian-categories/solutions.md
-source_hash: "aa822914"
+source_hash: "52d28f08"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Theo @thm:abc-biproduct, $B$ là một đối tích với các phép nhúng $i_1
 3. Khớp tại hai vị trí bên trong, vì ảnh và hạt nhân của $x \mapsto 2x$ trên $\mathbb{Z}/4$ đều là $\{0, 2\}$.
 :::
 
-::: solution exr:abc-mono-cancel
+::: solution exr:abc-epi-cancel
 Nếu $f$ là toàn cấu và $h f = 0 = 0 f$, thì $h = 0$. Ngược lại, nếu $h f = h' f$, thì $(h - h') f = 0$, nên $h = h'$. Một cấu xạ $h$ phân tích qua $Y \to 0$ khi và chỉ khi $h = 0$, nên $Y \to 0$ là một đối hạt nhân của $f$ khi và chỉ khi mỗi $h$ với $h f = 0$ đều bằng $0$. Trong $S_3$, các liên hợp của $(1\,2)$ là ba phép chuyển vị, và chúng sinh ra $S_3$. Do đó bao đóng chuẩn tắc của $\{e, (1\,2)\}$ là $S_3$, và đối hạt nhân là $S_3 \to 0$. Phép bao hàm không phải là toàn ánh, nên theo @thm:cat-epi-grp nó không phải là một toàn cấu.
 :::
 

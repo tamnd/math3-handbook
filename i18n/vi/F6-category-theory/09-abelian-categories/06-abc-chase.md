@@ -1,7 +1,7 @@
 ---
 title: Săn biểu đồ
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "5374fb30"
+source_hash: "97555792"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một ánh xạ giữa hai dãy khớp ngắn cho các ánh xạ giữa các h�
 
 ::: theorem thm:abc-snake (Bổ đề con rắn)
 Cho $R$ là một vành, và xét một biểu đồ giao hoán các $R$-môđun
-$$ \begin{array}{ccccccc} & & A & \xrightarrow{i} & B & \xrightarrow{p} & C & \to 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c \\ 0 \to & & A' & \xrightarrow{i'} & B' & \xrightarrow{p'} & C' \end{array} $$
+$$ \begin{array}{cccccccc} & & A & \xrightarrow{i} & B & \xrightarrow{p} & C & \to 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c \\ 0 \to & & A' & \xrightarrow{i'} & B' & \xrightarrow{p'} & C' \end{array} $$
 với các hàng khớp. Khi đó có một đồng cấu $\delta \colon \ker c \to \operatorname{coker} a$ sao cho
 $$ \ker a \to \ker b \to \ker c \xrightarrow{\delta} \operatorname{coker} a \to \operatorname{coker} b \to \operatorname{coker} c $$
 là khớp, trong đó các ánh xạ còn lại đến từ $i$, $p$, $i'$ và $p'$. Nếu $i$ là đơn cấu, thì $\ker a \to \ker b$ là đơn cấu. Nếu $p'$ là toàn cấu, thì $\operatorname{coker} b \to \operatorname{coker} c$ là toàn cấu.
@@ -117,7 +117,7 @@ Xét một biểu đồ giao hoán các $R$-môđun có ba hàng $0 \to A_1 \to 
 Áp dụng @thm:abc-snake cho ánh xạ từ hàng thứ nhất vào hàng thứ hai, với các ánh xạ dọc $\alpha_j \colon A_j \to B_j$. Mỗi $\alpha_j$ là đơn cấu, nên hạt nhân của nó là $0$, và đối hạt nhân của nó là $B_j \to C_j$. Các ánh xạ giữa các đối hạt nhân là các ánh xạ $C_1 \to C_2 \to C_3$ của hàng thứ ba, vì biểu đồ giao hoán và $B_j \to C_j$ là toàn cấu. Dãy sáu số hạng là $0 \to 0 \to 0 \to C_1 \to C_2 \to C_3$, và nó khớp tại $C_2$. Tính khớp tại $C_1$ nói rằng $C_1 \to C_2$ là đơn cấu, vì hạt nhân của nó là ảnh của $\ker \alpha_3 = 0$. Ánh xạ $B_2 \to B_3$ là toàn cấu, nên $C_2 \to C_3$ là toàn cấu. Vậy $0 \to C_1 \to C_2 \to C_3 \to 0$ là khớp.
 :::
 
-Chẳng hạn, cho hai hàng đầu đều là $0 \to \mathbb{Z} \xrightarrow{i_1} \mathbb{Z}^2 \xrightarrow{p_2} \mathbb{Z} \to 0$, và cho mỗi ánh xạ $\alpha_j$ là phép nhân với $2$. Các cột là $0 \to \mathbb{Z}^{n} \xrightarrow{2} \mathbb{Z}^{n} \to (\mathbb{Z}/2)^{n} \to 0$, và bổ đề cho thấy $0 \to \mathbb{Z}/2 \to (\mathbb{Z}/2)^2 \to \mathbb{Z}/2 \to 0$ là khớp.
+Chẳng hạn, cho hai hàng đầu đều là $0 \to \mathbb{Z} \xrightarrow{i_1} \mathbb{Z}^2 \xrightarrow{p_2} \mathbb{Z} \to 0$, và cho mỗi ánh xạ $\alpha_j$ là phép nhân với $2$. Các cột là $0 \to \mathbb{Z}^{n} \xrightarrow{2} \mathbb{Z}^{n} \to (\mathbb{Z}/2)^{n} \to 0$ với $n = 1, 2, 1$, và bổ đề cho thấy $0 \to \mathbb{Z}/2 \to (\mathbb{Z}/2)^2 \to \mathbb{Z}/2 \to 0$ là khớp.
 
 ::: check chk:abc-chase
 1. Trong bổ đề năm, phần 1 không dùng giả thiết nào?
