@@ -4,7 +4,7 @@ A monomorphism into X = {1, 2, 3} in Set is a one to one map m: {1, ..., k} → 
 subobject when they differ by a bijection of {1, ..., k}. Left: the two monomorphisms from a set with 2 elements onto
 the subset {1, 3}, which differ by the swap of 1 and 2. Right: the 8 subsets of X by their Hasse diagram, each with
 the number k! of monomorphisms {1, ..., k} → X that have it as their image. The program lists the 16 one to one maps
-{1, ..., k} → X for k ≤ 3, sorts them by the relation m' = m ∘ σ for a bijection σ. It checks that there are 8
+{1, ..., k} → X for k ≤ 3, and sorts them by the relation m' = m ∘ σ for a bijection σ. It checks that there are 8
 classes, that the images of the classes are the 8 subsets, and that the class of a subset with k elements has k!
 members.
 """

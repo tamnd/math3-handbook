@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.96pt" height="167.29pt" viewBox="0 0 322.96 167.29">
 <!-- figure f6-aft-subobjects from figs/F6/f6-aft-subobjects.py, function subobjects; fig:aft-subobjects -->
-<metadata id="m3-figure">{"name": "f6-aft-subobjects", "source": "figs/F6/f6-aft-subobjects.py", "function": "subobjects", "labels": ["fig:aft-subobjects"], "sha256": "e05d18d841705c93c91e9f69e9d03ae34e66c4089d3c662ee50e525137313663", "alt": "Left: a two-element set mapped into {1, 2, 3} by two maps that cross, both onto {1, 3}. Right: the cube of the subsets of {1, 2, 3}, each labelled with a count: 1 for the empty set and the singletons, 2 for the pairs and 6 for the whole set."}</metadata>
+<metadata id="m3-figure">{"name": "f6-aft-subobjects", "source": "figs/F6/f6-aft-subobjects.py", "function": "subobjects", "labels": ["fig:aft-subobjects"], "sha256": "fce34f82e280367dd08eef096e3331a603a85be4278213edadcf5f42924a8af2", "alt": "Left: a two-element set mapped into {1, 2, 3} by two maps that cross, both onto {1, 3}. Right: the cube of the subsets of {1, 2, 3}, each labelled with a count: 1 for the empty set and the singletons, 2 for the pairs and 6 for the whole set."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

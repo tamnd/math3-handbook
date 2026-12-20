@@ -83,7 +83,7 @@ The category $\mathsf{CRing}$ is complete: products are taken in each coordinate
 :::
 
 ::: solution exr:aft-monoid-complete
-A product of copies of the object $\ast$ indexed by a set $I$ is a morphism set $M$ with $I$ projections, such that $m \mapsto (p_i \circ m)_i$ is a bijection $M \to M^I$. For finite $M$ with $|M| \ge 2$ and $|I| = 2$, this would give $|M| = |M|^2$, which fails. For infinite $M$ and $|I| = |M|$, it would give $|M| = |M|^{|M|} \ge 2^{|M|}$, which contradicts @thm:cantor-power-set. Either way $M$ is not complete, as @thm:aft-freyd-preorder predicts, since $M$ is small and not a preorder.
+A product of copies of the object $\ast$ indexed by a set $I$ is a morphism set $M$ with projections $p_i$ for $i \in I$, such that $m \mapsto (p_i \circ m)_i$ is a bijection $M \to M^I$. For finite $M$ with $|M| \ge 2$ and $|I| = 2$, this would give $|M| = |M|^2$, which fails. For infinite $M$ and $|I| = |M|$, it would give $|M| = |M|^{|M|} \ge 2^{|M|}$, which contradicts @thm:cantor-power-set. Either way $M$ is not complete, as @thm:aft-freyd-preorder predicts, since $M$ is small and not a preorder.
 :::
 
 ::: solution exr:aft-ab-solution-set
