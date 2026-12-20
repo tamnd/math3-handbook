@@ -51,12 +51,15 @@ for n in range(4):
             L = comp(counit(*F_obj(m)), T_map(F_T, m + 1))
             assert L == T_map(f, m)                      # L ∘ F_T = F on morphisms
             assert is_pointed(T_map(f, m), F_obj(n), F_obj(m))     # F(f) is a map of pointed sets
+            Ff = T_map(f, m)                             # K(F(f)) = F(f), and F^T(f) = T(f) has the same table
+            assert comp(Ff, mult(n)) == comp(mult(m), T_map(Ff, m + 1))   # K ∘ F = F^T on morphisms: a map of algebras
             checked += 1
         for k in product(range(m + 1), repeat=n):        # a Kleisli map k: n → T(m)
             L = comp(counit(*F_obj(m)), T_map(k, m + 1))     # L(k) = ε_F(m) ∘ F(k)
             assert is_pointed(L, F_obj(n), F_obj(m))     # L(k) is a map of pointed sets
             G_T = comp(mult(m), T_map(k, m + 1))         # G_T(k) = μ_m ∘ T(k)
             assert L == G_T                              # G ∘ L = G_T, as G forgets the point
+            assert G_T == tuple(k) + (m,)                # G_T(k) computed directly: k on n, and the new point to itself
             checked += 1
     assert counit(*F_obj(n)) == mult(n)                  # K(F(n)) = (n + 1, G(ε_F(n))) = (n + 1, μ_n) = F^T(n)
 for m in range(1, 4):

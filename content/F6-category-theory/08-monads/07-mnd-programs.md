@@ -50,7 +50,7 @@ Three more monads of programming are these. The writer monad $M \times -$ for a 
 
 ## Monads in Lean {#sec:mnd-link-f4 link=F4}
 
-This section links the chapter to F4, and the rest of the book does not depend on it. In Lean, `Monad` is a [[type-class|type class]] (F4, @def:cls-type-class) for functions `m : Type → Type`. It has `pure`, which is $\eta$, and `bind`, written `>>=`. The `do` notation is a way to write a chain of binds: each line `let x ← e` binds `e` to the rest of the block. `Option` is the maybe monad, and `List` is the list monad.
+This section links the chapter to F4, and the rest of the book does not depend on it. In Lean, `Monad` is a [[type-class|type class]] (F4, @def:cls-type-class) for functions `m : Type → Type`. It has `pure`, which is $\eta$, and `bind`, written `>>=`. The `do` notation is a way to write a chain of binds: each line `let x ← e` binds `e` to the rest of the block. `Option` is the maybe monad. `List` is the list monad, and its `Monad` instance is in Mathlib, in `Mathlib.Data.List.Monad`.
 
 ```lean
 def safeDiv (a b : Nat) : Option Nat :=
@@ -84,7 +84,7 @@ def label : List String → StateM Nat (List (Nat × String))
 example : (label ["a", "b", "c"]).run' 5 = [(5, "a"), (6, "b"), (7, "c")] := rfl
 ```
 
-The class `Monad` does not contain the laws. The class `LawfulMonad` adds them, and the three rules for bind are the theorems `pure_bind`, `bind_pure` and `bind_assoc`. The [[instance|instances]] for `Option` and `List` are found by instance search. The Kleisli composite is the operator `>=>`.
+The class `Monad` does not contain the laws. The class `LawfulMonad` adds them, and the three rules for bind are the theorems `pure_bind`, `bind_pure` and `bind_assoc`. The [[instance|instances]] for `Option` and `List` are found by instance search, the second one after `import Mathlib.Data.List.Monad`. The Kleisli composite is the operator `>=>`.
 
 ```lean
 example {m : Type → Type} [Monad m] [LawfulMonad m] {α β γ : Type}

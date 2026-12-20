@@ -13,7 +13,7 @@ $$ e \circ f = e \circ g , \qquad e \circ s = 1_C , \qquad f \circ t = 1_B , \qq
 
 The name is justified: $e$ is a [[coequalizer]] of $f$ and $g$. Let $h \colon B \to Z$ satisfy $h \circ f = h \circ g$. Then
 $$ h = h \circ f \circ t = h \circ g \circ t = h \circ s \circ e , $$
-so $h$ factors through $e$ by $h \circ s$. The factorization is unique, since $e$ is a [[split-epimorphism|split epimorphism]] and so an epimorphism (@def:cat-split). The four equations are equations between composites, so every functor sends a split coequalizer to a split coequalizer. This is the reason for the definition: a split coequalizer is a coequalizer that every functor preserves. @fig:mnd-split draws the diagram and the main instance.
+so $h$ factors through $e$ by $h \circ s$. The factorization is unique, since $e$ is a [[split-epimorphism|split epimorphism]] and so an epimorphism (@def:cat-split). The four equations are equations between composites, so every functor sends a split coequalizer to a split coequalizer. This is the reason for the definition: split coequalizers are coequalizers that every functor preserves. @fig:mnd-split draws the diagram and the main instance.
 
 ::: figure fig:mnd-split {fig=f6-mnd-split width=0.9}
 A split coequalizer and its two sections, and the split coequalizer that every algebra of a monad gives. Left: two maps $f, g \colon A \to B$, a map $e \colon B \to C$, and the sections $s \colon C \to B$ and $t \colon B \to A$. The equations are $e \circ f = e \circ g$, $e \circ s = 1$, $f \circ t = 1$ and $g \circ t = s \circ e$, and they make $e$ a coequalizer of $f$ and $g$. Right: for an algebra $(X, a)$ of a monad $T$, the pair $\mu_X$, $T(a)$ with the coequalizer $a$ and the sections $\eta_X$ and $\eta_{T(X)}$. The program checks the four equations for each of the $6$ algebras of the maybe monad and each of the $9$ algebras of the power set monad on sets with $1$, $2$ or $3$ points.
@@ -69,7 +69,7 @@ So $e$ preserves products, and in the same way it preserves the identity and inv
 The same computation works for each operation: addition and multiplication for rings, and addition and each scalar multiplication for modules. The left adjoints are the polynomial rings and the free modules (@ex:adj-free-three).
 :::
 
-By @thm:aft-general, the same holds for $\mathsf{Ring}$, whose left adjoint is the ring of polynomials in variables that do not commute. In each case $\mathsf{Set}^T$ is the category of the structures with the given operations and laws, up to equivalence.
+The same argument applies to $\mathsf{Ring}$, whose left adjoint (by @thm:aft-general, or explicitly) is the ring of polynomials in variables that do not commute. In each case $\mathsf{Set}^T$ is the category of the structures with the given operations and laws, up to equivalence.
 
 ## Spaces are not monadic
 

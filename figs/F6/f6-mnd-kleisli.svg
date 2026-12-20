@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.08pt" height="132.94pt" viewBox="0 0 313.08 132.94">
-<!-- figure f6-mnd-kleisli from figs/F6/f6-mnd-kleisli.py, function kleisli_fig; no label -->
-<metadata id="m3-figure">{"name": "f6-mnd-kleisli", "source": "figs/F6/f6-mnd-kleisli.py", "function": "kleisli_fig", "labels": [], "sha256": "a82af43292c798bb2ef65e9b2f5c11cf8f43de82aeaab34b8d8d9bd6be6c3402", "alt": "Left: three columns of the points 0, 1, 2, 3, the second and third with an extra point star. Arrows f go from the first column to the second and arrows g from the second to the third, with star sent to star. Right: two columns, with arrows from 1 to 1, from 3 to 2, and from 0 and 2 to star."}</metadata>
+<!-- figure f6-mnd-kleisli from figs/F6/f6-mnd-kleisli.py, function kleisli_fig; fig:mnd-kleisli -->
+<metadata id="m3-figure">{"name": "f6-mnd-kleisli", "source": "figs/F6/f6-mnd-kleisli.py", "function": "kleisli_fig", "labels": ["fig:mnd-kleisli"], "sha256": "221eec97d796a3eedb9b4084f398187b54609623509b53afbb07c593d73f022a", "alt": "Left: three columns of the points 0, 1, 2, 3, the second and third with an extra point star. Arrows f go from the first column to the second and arrows g from the second to the third, with star sent to star. Right: two columns, with arrows from 1 to 1, from 3 to 2, and from 0 and 2 to star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

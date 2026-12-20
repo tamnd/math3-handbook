@@ -69,7 +69,7 @@ By @prop:mnd-closure-operator, a monad is a monotone $c$ with $x \le c(x)$ and $
 :::
 
 ::: solution exr:mnd-kleisli-partial
-For a partial function $f \colon X \to Y$, the map $L(f) = \varepsilon_{F(Y)} \circ F(f)$ is the map $X + 1 \to Y + 1$ that agrees with $f$ where $f$ is defined and sends the other points and $\ast$ to $\ast$. The partial function $f$ is the restriction of $L(f)$ to $X$, so $L$ is faithful. A map of pointed sets $g \colon X + 1 \to Y + 1$ sends $\ast$ to $\ast$, so it is $L$ of the partial function defined at the $x$ with $g(x) \ne \ast$. So $L$ is full. A pointed set $(Y, y_0)$ is isomorphic to $L(Y \setminus \{y_0\})$, by the map that is the identity on $Y \setminus \{y_0\}$ and sends $y_0$ to $\ast$. So $L$ is [[essentially-surjective-functor|essentially surjective]], and an equivalence by @thm:eqv-criterion. It is not an isomorphism: the base point of $L(X)$ is always the new point $\ast$, so a pointed set such as $(\mathbb{N}, 0)$ is not of the form $L(X)$.
+For a partial function $f \colon X \to Y$, the map $L(f) = \varepsilon_{F(Y)} \circ F(f)$ is the map $X + 1 \to Y + 1$ that agrees with $f$ where $f$ is defined and sends the other points and $\ast$ to $\ast$. The partial function $f$ is the restriction of $L(f)$ to $X$, so $L$ is faithful. A map of pointed sets $g \colon X + 1 \to Y + 1$ sends $\ast$ to $\ast$, so it is $L$ of the partial function defined at the $x$ with $g(x) \ne \ast$. So $L$ is full. A pointed set $(Y, y_0)$ is isomorphic to $L(Y \setminus \{y_0\})$, by the map that is the identity on $Y \setminus \{y_0\}$ and sends $y_0$ to $\ast$. So $L$ is [[essentially-surjective-functor|essentially surjective]], and an equivalence by @thm:eqv-criterion. Fix the new point $\ast$ of each $X + 1$ once and for all, with $\ast \ne 0$. Then $L$ is not an isomorphism: the base point of $L(X)$ is always $\ast$, so the pointed set $(\mathbb{N}, 0)$ is not of the form $L(X)$.
 :::
 
 ::: solution exr:mnd-power-set-algebras
@@ -121,7 +121,7 @@ Since $L$ is $\varphi^{-1}$ on hom-sets, it is fully faithful. Its image lies in
 :::
 
 ::: solution exr:mnd-beck
-Let $G = U^T$, with $f, g \colon (A, \alpha) \to (B, b)$ and the split coequalizer $e$, $s$, $t$ in $\mathcal{C}$. Put $c = e \circ b \circ T(s)$. Using $s \circ e = g \circ t$, the equation $b \circ T(g) = g \circ \alpha$, then $e \circ g = e \circ f$ and $f \circ t = 1$:
+Let $G = U^T$, with $f, g \colon (A, \alpha) \to (B, b)$ and the split coequalizer $e$, $s$, $t$ in $\mathcal{C}$. Put $c = e \circ b \circ T(s)$. Using $s \circ e = g \circ t$, the equation $b \circ T(g) = g \circ \alpha$, then $e \circ g = e \circ f$, the equation $f \circ \alpha = b \circ T(f)$ and $f \circ t = 1$:
 $$ c \circ T(e) = e \circ b \circ T(g) \circ T(t) = e \circ g \circ \alpha \circ T(t) = e \circ f \circ \alpha \circ T(t) = e \circ b \circ T(f \circ t) = e \circ b . $$
 The unit law is $c \circ \eta_C = e \circ b \circ \eta_B \circ s = e \circ s = 1$. For the associative law, $T(T(e))$ is a split epimorphism, and both $c \circ \mu_C$ and $c \circ T(c)$ give $e \circ b \circ T(b)$ after it, by the equation $c \circ T(e) = e \circ b$ and the laws of $(B, b)$. So $(C, c)$ is an algebra and $e$ is a morphism of algebras. Since $T(e)$ is an epimorphism, $c$ is the only such structure.
 

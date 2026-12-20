@@ -39,8 +39,9 @@ def cuts(word):
 
 
 words = [list(t) for n in range(4) for t in product("ab", repeat=n)]
-for M in product(words, repeat=3):
-    assert len(flat(M)) == sum(len(w) for w in M)
+for r in range(4):
+    for M in product(words, repeat=r):
+        assert len(flat(M)) == sum(len(w) for w in M)
 for n in range(1, 6):
     for w in product("ab", repeat=n):
         cs = cuts(list(w))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.82pt" height="101.43pt" viewBox="0 0 341.82 101.43">
 <!-- figure f6-mnd-list from figs/F6/f6-mnd-list.py, function lists; fig:mnd-list -->
-<metadata id="m3-figure">{"name": "f6-mnd-list", "source": "figs/F6/f6-mnd-list.py", "function": "lists", "labels": ["fig:mnd-list"], "sha256": "1885aa884c60cb2edfef0d29b5b7330e338e51509641f6efe913bec04c47b77f", "alt": "Left: four boxes in a row holding ab, nothing, b and aab, with an arrow mu down to one box holding a b b a a b. Right: four lists of lists in a column, each with an arrow to [a, b, b]."}</metadata>
+<metadata id="m3-figure">{"name": "f6-mnd-list", "source": "figs/F6/f6-mnd-list.py", "function": "lists", "labels": ["fig:mnd-list"], "sha256": "4099d2c2825fef16cdb73950b04c522334b30b8a616e0d2ceddfb91ca3b7136c", "alt": "Left: four boxes in a row holding ab, nothing, b and aab, with an arrow mu down to one box holding a b b a a b. Right: four lists of lists in a column, each with an arrow to [a, b, b]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

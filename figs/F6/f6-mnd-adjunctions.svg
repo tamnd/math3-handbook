@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.35pt" height="106pt" viewBox="0 0 249.35 106">
-<!-- figure f6-mnd-adjunctions from figs/F6/f6-mnd-adjunctions.py, function adjunctions; no label -->
-<metadata id="m3-figure">{"name": "f6-mnd-adjunctions", "source": "figs/F6/f6-mnd-adjunctions.py", "function": "adjunctions", "labels": [], "sha256": "45daeac0b9905d9c9733d5f3d8f42b7c153aba7a88b53ad0c6e2f5a91e7c9357", "alt": "C at the bottom middle. Above it, from left to right, the Kleisli category C_T, the category D and the Eilenberg-Moore category C^T, each joined to C by a pair of arrows. A dashed arrow L goes from C_T to D and a dashed arrow K from D to C^T."}</metadata>
+<!-- figure f6-mnd-adjunctions from figs/F6/f6-mnd-adjunctions.py, function adjunctions; fig:mnd-adjunctions -->
+<metadata id="m3-figure">{"name": "f6-mnd-adjunctions", "source": "figs/F6/f6-mnd-adjunctions.py", "function": "adjunctions", "labels": ["fig:mnd-adjunctions"], "sha256": "00f8f5572badd956503c70f83932f3b72d7f0a20e8ecafbc834d2ebb6334e442", "alt": "C at the bottom middle. Above it, from left to right, the Kleisli category C_T, the category D and the Eilenberg-Moore category C^T, each joined to C by a pair of arrows. A dashed arrow L goes from C_T to D and a dashed arrow K from D to C^T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

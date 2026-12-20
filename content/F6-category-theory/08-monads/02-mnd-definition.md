@@ -110,7 +110,7 @@ Three instances follow.
 2. *Maybe.* Let $F$ send a set $X$ to the pointed set $(X + 1, \ast)$, and let $G$ forget the base point. A map of pointed sets $X + 1 \to Y$ is a map $X \to Y$, since $\ast$ must go to the base point. The counit $\varepsilon_{(Y, y_0)} \colon G(Y) + 1 \to Y$ is the identity on $Y$ and sends $\ast$ to $y_0$. At $F(X)$ it merges the two new points. This is the maybe monad.
 3. *Discrete spaces.* For $D \dashv U$ (@prop:adj-discrete-indiscrete), $U D(S) = S$ and both $\eta$ and $\mu$ are identities. The monad on $\mathsf{Set}$ is the identity monad. The comonad $D U$ on $\mathsf{Top}$ is the second comonad above.
 
-Two monads of @sec:mnd-examples also come from adjunctions. The action monad comes from the free $G$-set $G \times X$ and the forgetful functor. The power set monad comes from the free complete lattice, as @sec:mnd-algebras shows. A Galois connection $f \dashv g$ between posets gives the closure operator $g \circ f$, which is the monad of the adjunction.
+Two monads of @sec:mnd-examples also come from adjunctions. The action monad comes from the free $G$-set $G \times X$ and the forgetful functor. The power set monad comes from the free complete join-semilattice, as @sec:mnd-algebras shows. A Galois connection $f \dashv g$ between posets gives the closure operator $g \circ f$, which is the monad of the adjunction.
 
 ::: check chk:mnd-definition
 1. What is the monad $G F$ of the adjunction $- \times Y \dashv (-)^Y$ on $\mathsf{Set}$? Write $\eta_X$.

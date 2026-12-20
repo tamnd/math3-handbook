@@ -3,8 +3,8 @@
 Left: f: X → X + 1 sends 0, 1, 3 to 1, 3, 0 and 2 to the new point ⋆, and g: X → X + 1 sends 0, 2, 3 to 2, 3, 1 and 1
 to ⋆. The map T(g) extends g by ⋆ ↦ ⋆, and μ merges the two new points. Right: the composite μ ∘ T(g) ∘ f is the
 composite of the partial maps. It is defined at 2 of the 4 points, with 1 ↦ 1 and 3 ↦ 2. The program computes the
-composite both ways and checks that they agree, and it checks the identity and associative laws of the Kleisli
-category on all 625 maps from X to X + 1.
+composite both ways and checks that they agree, It checks the identity laws of the Kleisli category on all 625 maps
+from X to X + 1, and the associative law for f between any two of them.
 """
 
 from itertools import product
@@ -40,8 +40,8 @@ unit = tuple(range(N))
 for k in maps:
     assert kleisli(unit, k) == k and kleisli(k, unit) == k
     assert partial(to_partial(k), to_partial(f)) == to_partial(kleisli(k, f))
-for k in maps[::7]:
-    for l in maps[::11]:
+for k in maps:
+    for l in maps:
         assert kleisli(kleisli(k, f), l) == kleisli(k, kleisli(f, l))
 
 ALT = ("Left: three columns of the points 0, 1, 2, 3, the second and third with an extra point star. Arrows f go from "
