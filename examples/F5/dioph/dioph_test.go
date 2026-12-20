@@ -250,6 +250,11 @@ func TestRegister(t *testing.T) {
 	if !slices.Equal(a.Digits(a.R[1]), []int{4, 3, 2, 2, 1, 0, 0, 0}) {
 		t.Errorf("R_1 digits: %v", a.Digits(a.R[1]))
 	}
+	if a.R[1].Int64() != 1116260 || !slices.Equal(a.Digits(a.Z[1]), []int{1, 1, 1, 1, 1, 0, 0, 0}) ||
+		!slices.Equal(a.Digits(a.M[1]), []int{1, 0, 0, 1, 0, 0, 0, 0}) ||
+		!slices.Equal(a.Digits(a.X[1]), []int{0, 1, 1, 0, 1, 0, 1, 0}) {
+		t.Errorf("x=4: R_1 = %v, Z_1, M_1, X_1 = %v %v %v", a.R[1], a.Digits(a.Z[1]), a.Digits(a.M[1]), a.Digits(a.X[1]))
+	}
 	t.Logf("x=4: R_1 = %v, I = %v, L_1 = %v, L_4 = %v", a.R[1], a.I, a.L[1], a.L[4])
 	for i := 1; i <= 4; i++ {
 		t.Logf("L_%d digits %v", i, a.Digits(a.L[i]))
