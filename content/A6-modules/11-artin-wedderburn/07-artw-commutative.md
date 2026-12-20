@@ -22,7 +22,7 @@ For a commutative ring the Artin-Wedderburn theorem says less, and it is easier 
 
 Part 3 gives quick examples. Over $\mathbb{Q}$, $x^3 - x = x(x - 1)(x + 1)$, so $\mathbb{Q}[x]/(x^3 - x) \cong \mathbb{Q}^3$. Over $\mathbb{R}$, $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$, so $\mathbb{R}[x]/(x^4 - 1) \cong \mathbb{R} \times \mathbb{R} \times \mathbb{C}$, which is $\mathbb{R}[C_4]$. Over $\mathbb{F}_2$, $x^3 + 1 = (x + 1)(x^2 + x + 1)$, so $\mathbb{F}_2[x]/(x^3 + 1) \cong \mathbb{F}_2 \times \mathbb{F}_4$. The ring $\mathbb{Z}/12$ is Artinian, and it is not a product of fields, since $6^2 = 36 \equiv 0$. The same proof as in part 3 works over $\mathbb{Z}$: since $2^2$ divides $12$, the class of $12/2 = 6$ is a nonzero nilpotent element.
 
-In characteristic $p$ the polynomial $x^p - 1 = (x - 1)^p$ shows the other side of part 3. The ring $\mathbb{F}_p[C_p] \cong \mathbb{F}_p[x]/((x - 1)^p)$ has the nilpotent element $x - 1$, so it is not semisimple. This is the case $\operatorname{char} k \mid n$ of @thm:ssm-cyclic-group.
+In characteristic $p$ the polynomial $x^p - 1 = (x - 1)^p$ has a square factor. The ring $\mathbb{F}_p[C_p] \cong \mathbb{F}_p[x]/((x - 1)^p)$ has the nonzero nilpotent element $x - 1$, so it is not semisimple. This is the case $\operatorname{char} k \mid n$ of @thm:ssm-cyclic-group.
 
 The condition in part 3 is "no square factor", which is weaker than "no repeated root". Over $\mathbb{Q}$ the two agree, and the test with $\gcd(f, f')$ of @alg:ssm-test decides both. Over $k = \mathbb{F}_p(t)$ the polynomial $f = x^p - t$ is irreducible, so $k[x]/(f)$ is a field. Yet $f' = 0$, and $f$ has one root of multiplicity $p$ over a splitting field (@ex:sepn-xp-t). @pit:ssm-derivative-char-p meets the same example for operators.
 
