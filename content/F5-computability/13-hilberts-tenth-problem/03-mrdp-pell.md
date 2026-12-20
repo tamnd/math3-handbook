@@ -92,14 +92,7 @@ Input: $a \ge 2$ and a bound $N$.
 2. Check $x_k^2 - d y_k^2 = 1$, the addition formulas, the bounds on $y_k$, and parts 1, 3 and 4 of @prop:mrdp-congruences for all indices up to $N$. Check part 5 and @prop:mrdp-step-down modulo $x_m$ for each $m$ with $4m \le N$.
 :::
 
-```go file=examples/F5/dioph/pell.go region=pell
-for k := 2; k <= n; k++ {
-    x = append(x, sub(mul(twoA, x[k-1]), x[k-2]))
-    y = append(y, sub(mul(twoA, y[k-1]), y[k-2]))
-}
-```
-
-`CheckPell` runs the checks for every $a \le 20$ with $N = 50$ and finds no failure, and `TestShift` checks part 2. The numbers grow fast: $y_{20}(10)$ has $25$ digits.
+`CheckPell` runs the checks for every $a \le 20$ with $N = 50$ and finds no failure, and `TestShift` checks part 2.
 
 ::: check chk:mrdp-pell
 1. Compute $x_3(3)$ and $y_3(3)$, and check that they solve $x^2 - 8 y^2 = 1$.

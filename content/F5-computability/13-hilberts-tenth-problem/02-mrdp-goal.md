@@ -51,7 +51,7 @@ No algorithm decides, for a polynomial $p(x_1, \dots, x_k)$ with integer coeffic
 $K$ is c.e. (@prop:cenum-k-ce), so by @thm:mrdp-mrdp there is $p(a, x)$ with $e \in K$ exactly when $p(e, x) = 0$ has a solution in $\mathbb{N}$. A method for Hilbert's problem over $\mathbb{N}$, applied to $p(e, x)$, would decide $K$, against @thm:halt-halting. The reductions of @sec:mrdp-problem carry this to $\mathbb{Z}$.
 :::
 
-The proof gives more: a single polynomial $p(e, x)$ for which no algorithm decides, given $e$, whether $p(e, x) = 0$ is solvable. A single equation without parameters is a different matter. Either it has a solution or it has not, and one of the two programs "answer yes" and "answer no" decides it, as Chapter 7 noted.
+The proof gives more: a single polynomial $p(e, x)$ for which no algorithm decides, given $e$, whether $p(e, x) = 0$ is solvable.
 
 A polynomial $U(e, a, x_1, \dots, x_\nu)$ is a **universal Diophantine equation** if the sets $\{ a : U(e, a, x) = 0 \text{ for some } x \}$, for $e = 0, 1, 2, \dots$, are exactly the Diophantine subsets of $\mathbb{N}$. One exists. The relation $\{ (e, a) : P_e \text{ halts on } a \}$ is c.e. by @thm:halt-universal, so by @thm:mrdp-mrdp it is defined by some $U(e, a, x) = 0$, and its section at $e$ is $W_e$. So each $W_e$ is Diophantine. Each Diophantine set is c.e. by @thm:mrdp-ce, so it is $W_e$ for some $e$. Matiyasevich showed in 1975 that $\nu = 9$ unknowns suffice, at the price of a huge degree [@matiyasevich1993]. Jones wrote such equations out, among them one with $9$ unknowns and one of degree $4$ with $58$ unknowns [@jones1982].
 

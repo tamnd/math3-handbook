@@ -64,24 +64,7 @@ Input: a program in normal form, an input $x$, and a step limit.
 3. Check conditions (1) to (9) of @prop:mrdp-register.
 :::
 
-```go file=examples/F5/dioph/register.go region=arithmetize
-a.I = digits(func(regm.Config) int { return 1 })
-for j := 0; j <= m; j++ {
-    a.R[j] = digits(func(c regm.Config) int { return c.Reg(j) })
-    a.Z[j] = digits(func(c regm.Config) int { return b2i(c.Reg(j) > 0) })
-}
-for i := 1; i <= n+1; i++ {
-    a.L[i] = digits(func(c regm.Config) int { return b2i(c.L == i) })
-}
-for i, in := range p {
-    if in.Op == regm.Dec {
-        a.M[i+1] = digits(func(c regm.Config) int { return b2i(c.L == i+1 && c.Reg(in.R) > 0) })
-        a.X[i+1] = sub(add(a.L[i+1], a.Z[in.R]), mul(bi(2), a.M[i+1]))
-    }
-}
-```
-
-`EvenNormal` is the program $\mathrm{dec}(1, 4)$, $\mathrm{dec}(1, 2)$, $\mathrm{dec}(2, 1)$, which reaches line $4$ exactly on even inputs. On the input $4$ it takes $s = 7$ steps, so $K = 5$ and $B = 32$ (@fig:mrdp-register). Changing one digit of $R_1$ breaks condition (9), and `Check` reports it.
+`Arithmetize` in the Go package carries out these steps. `EvenNormal` is the program $\mathrm{dec}(1, 4)$, $\mathrm{dec}(1, 2)$, $\mathrm{dec}(2, 1)$, which reaches line $4$ exactly on even inputs. On the input $4$ it takes $s = 7$ steps, so $K = 5$ and $B = 32$ (@fig:mrdp-register). Changing one digit of $R_1$ breaks condition (9), and `Check` reports it.
 
 ::: figure fig:mrdp-register {fig=f5-mrdp-register width=1.0}
 The run of `EvenNormal` on the input $4$, one column for each step $t = 0, \dots, 7$, in base $B = 32$. The row $R_1$ has the digits $4, 3, 2, 2, 1, 0, 0, 0$, so $R_1 = 1116260$. The rows $L_1, L_2, L_3, L_4$ mark the line of each step, and $Z_1$, $M_1$, $X_1$ follow conditions (6) and (7).

@@ -62,7 +62,7 @@ Show that no algorithm decides whether a polynomial equation with integer coeffi
 Matiyasevich used the Fibonacci numbers $F_0 = 0$, $F_1 = 1$, $F_{n + 2} = F_{n + 1} + F_n$. Show that $F_{n + 1}^2 - F_{n + 1} F_n - F_n^2 = (-1)^n$, and that the solutions in $\mathbb{N}$ of $y^2 - xy - x^2 = \pm 1$ with $x \le y$ are the pairs $(F_n, F_{n + 1})$. Then show that $F_n^2 \mid F_m$ implies $F_n \mid m$ for $n \ge 3$.
 :::
 
-::: exercise exr:mrdp-davis1973 {level=4 source=davis1973}
+::: exercise exr:mrdp-davis1973 {level=3 source=davis1973}
 Davis proved that the primes are Diophantine from $p > 1$ and $\gcd((p - 1)!, p) = 1$. Carry this out with @prop:mrdp-binomial. Show that the set of $p$ with $p$ and $p + 2$ both prime is Diophantine. Why does this not decide whether there are infinitely many twin primes?
 :::
 
