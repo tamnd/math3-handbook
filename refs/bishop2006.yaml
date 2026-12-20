@@ -1,0 +1,10 @@
+key: bishop2006
+type: book
+authors: [Christopher M. Bishop]
+title: Pattern Recognition and Machine Learning
+series: Information Science and Statistics
+publisher: Springer
+year: 2006
+isbn: 978-0-387-31073-2
+open: true
+note: Machine learning from the probabilistic view, with mixture models and the EM algorithm, kernel methods, graphical models and approximate inference. A free copy is on the web pages of Microsoft Research.

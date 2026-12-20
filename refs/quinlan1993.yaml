@@ -1,0 +1,12 @@
+key: quinlan1993
+type: web
+authors: [Ross Quinlan]
+last_names: [Quinlan]
+title: Auto MPG
+publisher: UCI Machine Learning Repository
+year: 1993
+doi: 10.24432/C5859H
+url: https://archive.ics.uci.edu/dataset/9
+accessed: 2026-12-20
+open: true
+note: The fuel use of 398 cars of the model years 1970 to 1982 with 7 other attributes, 6 of the cars without the horsepower. Quinlan used it in the paper Combining instance-based and model-based learning, ICML 1993. CC BY 4.0 licence.

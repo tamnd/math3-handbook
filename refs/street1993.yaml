@@ -1,0 +1,12 @@
+key: street1993
+type: inproceedings
+authors: [W. Nick Street, William H. Wolberg, Olvi L. Mangasarian]
+title: Nuclear feature extraction for breast tumor diagnosis
+booktitle: Biomedical Image Processing and Biomedical Visualization
+series: Proceedings of SPIE 1905
+publisher: SPIE
+pages: 861-870
+year: 1993
+doi: 10.1117/12.148698
+open: false
+note: The 30 measurements of the cell nuclei in images of breast tumours. The UCI Machine Learning Repository gives the 569 tumours as the Breast Cancer Wisconsin (Diagnostic) data set under the CC BY 4.0 licence, DOI 10.24432/C5DW2B.

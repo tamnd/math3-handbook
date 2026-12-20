@@ -1,0 +1,12 @@
+key: gorman2014
+type: article
+authors: [Kristen B. Gorman, Tony D. Williams, William R. Fraser]
+title: Ecological sexual dimorphism and environmental variability within a community of Antarctic penguins (genus Pygoscelis)
+journal: PLoS ONE
+volume: 9
+number: 3
+pages: e90081
+year: 2014
+doi: 10.1371/journal.pone.0090081
+open: true
+note: The measurements of the Adelie, chinstrap and gentoo penguins near Palmer Station. The R package palmerpenguins of Horst, Hill and Gorman gives them as a table of 344 birds under the CC0 licence, DOI 10.5281/zenodo.3960218.
