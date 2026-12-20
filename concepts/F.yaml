@@ -4967,7 +4967,7 @@
     vi: quan hệ Σₙ
   forms:
     en: [$\Sigma_n$ relations, $\Sigma_n$ set, $\Sigma_n$ sets, $\Pi_n$ relation, $\Pi_n$ relations, $\Pi_n$ set, $\Pi_n$ sets, $\Delta_n$ relation, $\Delta_n$ relations, $\Delta_n$ set, $\Delta_n$ sets]
-    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ]
+    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ, quan hệ $\Sigma_n$, quan hệ $\Pi_n$, quan hệ $\Delta_n$, tập $\Sigma_n$, tập $\Pi_n$, tập $\Delta_n$]
   home: F5/10-arithmetical-hierarchy/01-ahier-classes
   prerequisites: [delta-zero-formula, decidable-set, sigma-one-formula, prenex-normal-form]
 - id: arithmetical-set
@@ -4985,7 +4985,7 @@
     vi: tập Γ-đầy đủ
   forms:
     en: [$\Gamma$-complete, $\Sigma_n$-complete, $\Pi_n$-complete]
-    vi: [Γ-đầy đủ]
+    vi: [Γ-đầy đủ, tập $\Gamma$-đầy đủ, $\Gamma$-đầy đủ]
   home: F5/10-arithmetical-hierarchy/02-ahier-index-sets
   prerequisites: [sigma-n-relation, many-one-reduction]
 - id: oracle-machine
