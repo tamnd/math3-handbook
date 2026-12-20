@@ -14,7 +14,7 @@ The proofs of @thm:tdsc-descent-hom and @prop:tdsc-covering-point use only the f
 
 ## The real test
 
-Over $\mathbb{R}$ a class is a sign, so the real test asks for a real point $x$ with the signs of $x - e_1$ and $x - e_2$ given by $d_1$ and $d_2$. Take the curve $E_n : y^2 = x^3 - n^2x$ with $n > 0$, $e_1 = 0$, $e_2 = n$ and $e_3 = -n$. Its real points have $x \geq n$, on the branch, or $-n \leq x \leq 0$, on the oval (@prop:glaw-real-components). On the branch $x > 0$ and $x - n \geq 0$, so the signs are $(+, +)$, and $\delta(T_2) = (n, 2n^2)$ is positive too. On the oval $x \leq 0$ and $x - n < 0$, so the signs are $(-, -)$, as at $T_1$ and $T_3$.
+Over $\mathbb{R}$ a class is a sign, so the real test asks for a real point $x$ with the signs of $x - e_1$ and $x - e_2$ given by $d_1$ and $d_2$. Take the curve $E_n : y^2 = x^3 - n^2x$ with $n > 0$, $e_1 = 0$, $e_2 = n$ and $e_3 = -n$. Its real points have $x \geq n$, on the branch, or $-n \leq x \leq 0$, on the oval, since $f(x) = x(x - n)(x + n) \geq 0$ exactly there. On the branch $x > 0$ and $x - n \geq 0$, so the signs are $(+, +)$, and $\delta(T_2) = (n, 2n^2)$ is positive too. On the oval $x \leq 0$ and $x - n < 0$, so the signs are $(-, -)$, as at $T_1$ and $T_3$.
 
 So $C_{d_1, d_2}$ has a real point exactly when $d_1d_2 > 0$. This rules out half of the candidates of $E_n$ at once. @fig:tdsc-real-test shows why the other half fail. For signs $(+, -)$ or $(-, +)$ the three conditions on $x - e_1$, $x - e_2$ and $x - e_3$ ask for $x$ in an empty set.
 
@@ -38,7 +38,7 @@ So $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ has four elements for odd $p$ a
 ::: proof
 If $\xi = \eta^2$, then $k = 2v_p(\eta)$ is even, and $\epsilon$ is the square of the unit $\eta/p^{k/2}$. Reducing modulo $p$, or modulo 8, shows that $\epsilon$ is a square there. An odd square is $1$ modulo 8 by @prop:qres-mod-2k.
 
-Conversely, let $k$ be even. It is enough to find a square root of $\epsilon$. For odd $p$, let $a$ be an integer with $a^2 \equiv \epsilon \pmod p$. Apply @thm:zn-hensel to $X^2 - c_j$, where $c_j$ is an integer with $c_j \equiv \epsilon \pmod{p^j}$. Since $p \nmid 2a$, this gives integers $a_j$ with $a_j^2 \equiv \epsilon \pmod{p^j}$ and $a_{j+1} \equiv a_j \pmod{p^j}$. The $a_j$ form a Cauchy sequence for the $p$-adic distance, and its limit $\eta$ has $\eta^2 = \epsilon$.
+Conversely, let $k$ be even. It is enough to find a square root of $\epsilon$. For odd $p$, let $a$ be an integer with $a^2 \equiv \epsilon \pmod p$. Apply @thm:zn-hensel to $X^2 - c_j$, where $c_j$ is an integer with $c_j \equiv \epsilon \pmod{p^j}$. Since $p \nmid 2a$, this gives integers $a_j$ with $a_j^2 \equiv \epsilon \pmod{p^j}$. By the uniqueness in @thm:zn-hensel the lifts are compatible, so $a_{j+1} \equiv a_j \pmod{p^j}$. The $a_j$ form a Cauchy sequence for the $p$-adic distance, and its limit $\eta$ has $\eta^2 = \epsilon$.
 
 For $p = 2$ and $\epsilon \equiv 1 \pmod 8$ start with $a_3 = 1$. If $a_j^2 \equiv \epsilon \pmod{2^j}$ with $j \geq 3$, then $a_j$ or $a_j + 2^{j-1}$ is a root modulo $2^{j+1}$, since $(a_j + 2^{j-1})^2 \equiv a_j^2 + 2^j \pmod{2^{j+1}}$. The limit is again a square root.
 
@@ -63,7 +63,7 @@ The covering $C_{1,2}$ of $y^2 = x^3 - 4x$ modulo 8. Each cell is a pair of resi
 
 ## The Hasse principle
 
-A family of equations satisfies the **Hasse principle** if each locally soluble member has a rational point. For conics it holds. By Legendre's result @thm:dio-legendre, $ax^2 + by^2 + cz^2 = 0$ has a rational point when the signs are mixed and some numbers are squares modulo $|a|$, $|b|$ and $|c|$. These conditions are the real point and the $p$-adic points, written as congruences.
+A family of equations satisfies the **Hasse principle** if each locally soluble member has a rational point. For conics it holds. Let $a$, $b$, $c$ be nonzero integers, squarefree and pairwise coprime. By Legendre's result @thm:dio-legendre, $ax^2 + by^2 + cz^2 = 0$ has a rational point exactly when two conditions hold. First, $a$, $b$, $c$ do not all have the same sign. Second, $-bc$, $-ca$, $-ab$ are squares modulo $|a|$, $|b|$, $|c|$. These conditions are the real point and the $p$-adic points, written as congruences.
 
 A 2-covering is not a conic, but the intersection of two quadrics. For such curves the Hasse principle can fail. When it fails, the local tests leave a candidate whose covering has no rational point, and descent cannot decide the rank. @sec:tdsc-selmer measures this failure.
 

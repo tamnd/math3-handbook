@@ -6,7 +6,7 @@ The descent of @alg:tdsc-rank ends with two bounds, $f \leq r \leq s$. The lower
 
 ## The Selmer group
 
-Throughout, $E$ is @eq:tdsc-full-two with integer roots, and $S$ is its set of bad primes.
+Throughout, $E$ is @eq:tdsc-full-two with integer roots, and $S$ is the set of primes that divide $(e_1 - e_2)(e_1 - e_3)(e_2 - e_3)$, as in @sec:tdsc-candidates.
 
 ::: definition def:tdsc-selmer (The 2-Selmer group)
 The **Selmer group** $S^{(2)}(E/\mathbb{Q})$ is the set of pairs $(d_1, d_2)$ of squarefree integers whose covering $C_{d_1, d_2}$ is locally soluble.
@@ -78,7 +78,7 @@ The descent bounds the rank from above by $s$, and the search from below by $f$.
 No algorithm is known that computes the rank of every elliptic curve over $\mathbb{Q}$. If Ш is finite for every curve, which is a conjecture, then searching and descending further in turn always ends. The conjecture of Birch and Swinnerton-Dyer in Chapter 12 predicts the rank and the order of Ш from the $L$-function of $E$.
 
 ::: check chk:tdsc-selmer
-1. If $|S^{(2)}(E/\mathbb{Q})| = 32$ and a search finds a point $P$ with $\delta(P)$ outside the images of $O$ and the $T_i$, what are the possible ranks?
+1. If $|S^{(2)}(E/\mathbb{Q})| = 32$ and a search finds a point $P$ with $\delta(P)$ outside $\delta(E(\mathbb{Q})_{\mathrm{tors}})$, what are the possible ranks?
 2. Why is the image of $\delta$ always contained in the Selmer group?
 3. Check that $3x^3 + 4y^3 + 5z^3 = 0$ has a real point with $z = 1$ and $x = 0$.
 :::

@@ -123,7 +123,9 @@ func (c Curve) Delta(x *big.Rat) Pair {
 	return Pair{SquareClass(c.phi(0, x)), SquareClass(c.phi(1, x))}
 }
 
-// Torsion returns the images of O, T1, T2, T3.
+// Torsion returns the images of O, T1, T2, T3. Without a point of order 4
+// these are the image of the torsion subgroup; with one, Rank picks up the
+// missing class when Search finds that point.
 func (c Curve) Torsion() []Pair {
 	out := []Pair{{1, 1}}
 	for _, e := range c.E {

@@ -36,7 +36,7 @@ Let $E$ be the curve @eq:tdsc-full-two with distinct integers $e_i$, and let $r$
 By @thm:fab-structure, $E(\mathbb{Q}) \cong \mathbb{Z}^r \times T$ with $T$ finite. So $E(\mathbb{Q})/2E(\mathbb{Q}) \cong (\mathbb{Z}/2\mathbb{Z})^r \times T/2T$. In a finite abelian group, the map $t \mapsto 2t$ has kernel $T[2]$ and image $2T$, so $|T/2T| = |T|/|2T| = |T[2]|$. Here $T[2] = E(\mathbb{Q})[2]$ has four elements, by @prop:tors-order-two. So $E(\mathbb{Q})/2E(\mathbb{Q})$ has $2^r \cdot 4$ elements, and @thm:tdsc-descent-hom maps it bijectively onto $\delta(E(\mathbb{Q}))$.
 :::
 
-The four images $\delta(O)$, $\delta(T_1)$, $\delta(T_2)$, $\delta(T_3)$ are always in the image, and they are distinct. So rank 0 means that the image is no bigger than these four, and each extra independent point doubles it.
+The image of the torsion subgroup, $\delta(E(\mathbb{Q})_{\mathrm{tors}})$, always has exactly four elements. A point $P$ with $2P$ in $T$ lies in $T$ itself, so $T \cap 2E(\mathbb{Q}) = 2T$, and @thm:tdsc-descent-hom gives $\delta(T) \cong T/2T$. The counting in the proof above uses only that $T$ is a finite abelian group with $T[2]$ of order 4, and gives $|T/2T| = 4$. When $E(\mathbb{Q})$ has no point of order 4, the four elements are $\delta(O)$, $\delta(T_1)$, $\delta(T_2)$, $\delta(T_3)$, which are then distinct. So rank 0 means that the image is no bigger than $\delta(E(\mathbb{Q})_{\mathrm{tors}})$, and each extra independent point doubles it.
 
 ## The 2-coverings
 
@@ -73,7 +73,7 @@ Input: the roots $e_1, e_2, e_3$, a candidate $(d_1, d_2)$, and a bound $B$.
 
 1. For each pair of coprime integers $a$, $b$ with $0 \leq a \leq B$ and $1 \leq b \leq B$, put $u = a/b$ and $x = e_1 + d_1u^2$.
 2. If $x - e_2$ is $d_2$ times a nonzero square and $x - e_3$ is $d_1d_2$ times a nonzero square, return the point $(x, y)$ of $E$ with $y = \sqrt{(x - e_1)(x - e_2)(x - e_3)}$.
-3. If $x = e_1$ or $x = e_2$ and $\delta(T_1)$ or $\delta(T_2)$ equals $(d_1, d_2)$, return that point.
+3. If $x = e_i$ for some $i$ and $\delta(T_i)$ equals $(d_1, d_2)$, return $T_i$.
 4. If no $u$ succeeds, report that the search failed.
 :::
 

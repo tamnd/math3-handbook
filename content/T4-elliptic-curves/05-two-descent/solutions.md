@@ -95,6 +95,10 @@ The test `TestCongruentTable` of `examples/T4/descent` runs @alg:tdsc-rank for a
 Raising the bound closes 23, 37 and 47. For $n = 23$ the pair $(1, 2)$ needs $u = 205/17$, so $B = 205$ suffices, and the point has $x = 42025/289$. For $n = 37$ the pair $(-1, -1)$ is hit at $u = 42/145$, and for $n = 47$ the pair $(1, 2)$ at $u = 4105/511$. No bound closes $n = 17$. There Ш$[2]$ has order 4, as in @sec:tdsc-selmer, and the rank is 0.
 :::
 
+::: solution exr:tdsc-torsion-index
+By Mordell's theorem (@thm:mord-mordell) and @thm:fab-structure, $E(\mathbb{Q}) \cong T \times \mathbb{Z}^r$ with $T$ finite. Then $E(\mathbb{Q})/2E(\mathbb{Q}) \cong T/2T \times (\mathbb{Z}/2\mathbb{Z})^r$. Multiplication by 2 on $T$ has kernel $T[2]$ and image $2T$, so $|T/2T| = |T|/|2T| = |T[2]|$. Every point with $2P = O$ is a torsion point, so $|T[2]| = t$. A curve with one rational point of order 2 has $t = 2$, so $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+1}$.
+:::
+
 ::: solution exr:tdsc-doubling
 Shift $x$ so that $e_1 = 0$. Then $f(x) = x^3 + ax^2 + bx$ with $a = -(e_2 + e_3)$ and $b = e_2e_3 = (e_1 - e_2)(e_1 - e_3)$. The tangent at $P$ has slope $\lambda = f'(x)/(2y)$, and $x(2P) = \lambda^2 - a - 2x$. So
 $$ 4y^2\,x(2P) = (3x^2 + 2ax + b)^2 - 4(x^3 + ax^2 + bx)(2x + a) = x^4 - 2bx^2 + b^2 = (x^2 - b)^2 . $$
@@ -103,10 +107,6 @@ Shifting back gives the formula. So $x(2P) - e_1$ is a square, or 0 when $2P = T
 
 ::: solution exr:tdsc-rational-roots
 If $y^2 = \prod (x - e_i)$, then $(c^3y)^2 = \prod (c^2x - c^2e_i)$, so $(c^2x, c^3y)$ lies on $E' : Y^2 = \prod (X - c^2e_i)$. The roots $c^2e_i = c(ce_i)$ are integers. The map has the inverse $(X, Y) \mapsto (X/c^2, Y/c^3)$, and it is an admissible change of variables, so it is an isomorphism of groups. Now $c^2x - c^2e_i = c^2(x - e_i)$, and the special values change by $c^4$. Both are the same classes modulo squares, so $\delta'$ of the image is $\delta$ of the point. So $\delta(E(\mathbb{Q})) = \delta'(E'(\mathbb{Q}))$ is finite, and $E(\mathbb{Q}) \cong E'(\mathbb{Q})$ has the rank given by @thm:tdsc-rank-formula.
-:::
-
-::: solution exr:tdsc-torsion-index
-By Mordell's theorem (@thm:mord-mordell) and @thm:fab-structure, $E(\mathbb{Q}) \cong T \times \mathbb{Z}^r$ with $T$ finite. Then $E(\mathbb{Q})/2E(\mathbb{Q}) \cong T/2T \times (\mathbb{Z}/2\mathbb{Z})^r$. Multiplication by 2 on $T$ has kernel $T[2]$ and image $2T$, so $|T/2T| = |T|/|2T| = |T[2]|$. Every point with $2P = O$ is a torsion point, so $|T[2]| = t$. A curve with one rational point of order 2 has $t = 2$, so $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+1}$.
 :::
 
 ::: solution exr:tdsc-odd-classes

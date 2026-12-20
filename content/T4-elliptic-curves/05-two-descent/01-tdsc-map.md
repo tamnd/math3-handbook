@@ -60,7 +60,7 @@ So $f(X) - (\lambda X + \nu)^2 = (X - x')^2(X - x)$. Put $y' = \lambda x' + \nu$
 The proof of the kernel is constructive. It halves $P$ by solving a $3 \times 3$ linear system, once the square roots $r_i$ are known. @fig:tdsc-map shows the map on $y^2 = x^3 - 36x$.
 
 ::: figure fig:tdsc-map {fig=t4-tdsc-map width=0.95}
-The descent map of $y^2 = x^3 - 36x$. Left: the points $O$, $T_1$, $T_2$, $T_3$ and $P = (-3, 9)$, with $2P$ and $P + T_1$. Right: their images among the pairs of squarefree integers. The points $O$ and $2P$ of $2E(\mathbb{Q})$ both land on $(1, 1)$, and $P + T_1$ lands on the product $(3, 6)$ of the images of $P$ and $T_1$.
+The descent map of $y^2 = x^3 - 36x$. Left: the points $T_1$, $T_2$, $T_3$ and $P = (-3, 9)$, with $2P$ and $P + T_1$. Right: these points and $O$, each with its image among the pairs of squarefree integers. The points $O$ and $2P$ of $2E(\mathbb{Q})$ both land on $(1, 1)$, and $P + T_1$ lands on the product $(3, 6)$ of the images of $P$ and $T_1$.
 :::
 
 The map $\delta$ forgets which multiple of 2 we started from, and keeps the rest. For the rank this is all we need. The theorem holds over every field $K$ with $2 \neq 0$, and @sec:tdsc-local uses it for $K = \mathbb{R}$ and $K = \mathbb{Q}_p$ as well.

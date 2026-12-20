@@ -14,7 +14,7 @@ Three facts about these maps carry the computation. Both are homomorphisms (@pro
 $$ 2^r = \frac{|\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|}{4} . $$ {#eq:tdsc-isogeny-index}
 A point with $\alpha = d$ and $x = dM^2/e^2$ in lowest terms (@lem:mord-shape) gives a solution of the quartic @eq:mord-quartic,
 $$ N^2 = dM^4 + aM^2e^2 + \frac{b}{d}e^4 , \qquad \gcd(M, e) = 1 , \quad M \neq 0 , $$ {#eq:tdsc-quartic}
-and each such solution gives back a point. So $d$ lies in the image of $\alpha$ exactly when @eq:tdsc-quartic has an integer solution.
+and each such solution gives back a point. So a class $d$ other than the classes 1 and $b$ of $O$ and $T$ lies in the image of $\alpha$ exactly when @eq:tdsc-quartic has an integer solution. The classes 1 and $b$ always lie in it.
 
 The quartic plays the part of the covering $C_{d_1, d_2}$, and the tests of @sec:tdsc-local apply to it unchanged. A search finds solutions, and a real or $p$-adic test proves that there are none. There are two lists of candidates, one for $\alpha$ and one for $\bar{\alpha}$, but each has at most $2^{k+1}$ classes for $k$ primes. A complete 2-descent works with pairs, so its list is roughly the square of this.
 
@@ -52,7 +52,7 @@ Silverman and Tate run this descent on $y^2 = x^3 + px$ for a prime $p$ [@silver
 $$ 2^r \leq \frac{2 \cdot 8}{4} = 4 , \qquad r \leq 2 . $$
 Congruences on $p$ cut this further. Silverman and Tate show that the rank is 0 when $p \equiv 7$ or $11 \pmod{16}$, and at most 1 when $p \equiv 3$, 5, 13 or $15 \pmod{16}$. The examples $p = 3$ and $p = 5$ reach this bound, with the points $(1, 2)$ and $(1/4, 9/8)$.
 
-For $p \equiv 1$ or $9 \pmod{16}$ the local tests can leave all eight classes, and then the bound is 2. For $p = 73$ a search hits all eight, so the rank is 2. For $p = 17$ the tests at $\infty$, 2 and 17 also leave all eight, but a search with $M, e < 60$ finds no solution of any of the quartics. Such a gap may come from a point beyond the bound, or from a quartic with points over $\mathbb{R}$ and every $\mathbb{Q}_\ell$ but none over $\mathbb{Q}$. @sec:tdsc-selmer names the second kind.
+For $p \equiv 1$ or $9 \pmod{16}$ the local tests can leave all eight classes, and then the bound is 2. For $p = 73$ all eight lie in the image: 1 and $-73$ come from $\bar{O}$ and $\bar{T}$, and a search solves the quartics of the other six. So the rank is 2. For $p = 17$ the tests at $\infty$, 2 and 17 also leave all eight. But a search with $M, e < 60$ solves none of the quartics for the six classes other than 1 and $-17$. Such a gap may come from a point beyond the bound, or from a quartic with points over $\mathbb{R}$ and every $\mathbb{Q}_\ell$ but none over $\mathbb{Q}$. @sec:tdsc-selmer names the second kind.
 
 ::: check chk:tdsc-isogeny
 1. On $y^2 = x^3 + 5x$, compute $\bar{\alpha}(\bar{T})$ on the partner curve.

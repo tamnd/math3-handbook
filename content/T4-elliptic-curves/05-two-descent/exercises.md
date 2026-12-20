@@ -46,6 +46,10 @@ Check that $(25, 120)$ lies on $E_7 : y^2 = x^3 - 49x$, and compute its image un
 Run @alg:tdsc-rank on $E_n : y^2 = x^3 - n^2x$ for every squarefree $n \leq 50$, with search bound $B = 100$. List the $n$ with Selmer rank $s > 0$ and the $n$ where $f < s$. Raise the bound for the gaps, and say which gap no bound can close.
 :::
 
+::: exercise exr:tdsc-torsion-index {level=2}
+Let $E$ be an elliptic curve over $\mathbb{Q}$ of rank $r$, and let $t$ be the number of points $P$ of $E(\mathbb{Q})$ with $2P = O$. Show that $|E(\mathbb{Q})/2E(\mathbb{Q})| = t \cdot 2^r$. For the curves of @sec:tdsc-isogeny with only one rational point of order 2, what does this give?
+:::
+
 ::: exercise exr:tdsc-doubling {level=3}
 Let $E$ be @eq:tdsc-full-two and $P = (x, y)$ with $y \neq 0$. Show that
 $$ x(2P) - e_1 = \frac{\bigl((x - e_1)^2 - (e_1 - e_2)(e_1 - e_3)\bigr)^2}{4y^2} , $$
@@ -54,10 +58,6 @@ so that the first component of $\delta(2P)$ is 1, as @thm:tdsc-descent-hom predi
 
 ::: exercise exr:tdsc-rational-roots {level=3}
 Let $E : y^2 = (x - e_1)(x - e_2)(x - e_3)$ with distinct rational $e_i$, not all integers. Choose an integer $c > 0$ with every $ce_i$ an integer. Show that $(x, y) \mapsto (c^2x, c^3y)$ maps $E(\mathbb{Q})$ onto the points of a curve with integer roots $c^2e_i$, and that it does not change $\delta$. Deduce that @thm:tdsc-image-finite and @thm:tdsc-rank-formula hold for $E$.
-:::
-
-::: exercise exr:tdsc-torsion-index {level=3}
-Let $E$ be an elliptic curve over $\mathbb{Q}$ of rank $r$, and let $t$ be the number of points $P$ of $E(\mathbb{Q})$ with $2P = O$. Show that $|E(\mathbb{Q})/2E(\mathbb{Q})| = t \cdot 2^r$. For the curves of @sec:tdsc-isogeny with only one rational point of order 2, what does this give?
 :::
 
 ::: exercise exr:tdsc-odd-classes {level=3}
