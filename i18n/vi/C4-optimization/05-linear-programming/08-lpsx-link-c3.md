@@ -61,7 +61,7 @@ for j := 0; j < n; j++ { // price the columns: c_j − ⟨y, A_j⟩
 }
 ```
 
-Phép thử `TestDualityAndRevised` giải 100 bài toán ngẫu nhiên hai lần, bằng bảng đơn hình trong số học chính xác và bằng phương pháp hiệu chỉnh trong số học dấu phẩy động với $\tau = 10^{-11}$. Các giá trị tối ưu khớp nhau tới sai số tương đối $10^{-9}$. Cùng phép thử đó kiểm tra định lý đối ngẫu trong số học chính xác: $\langle b, y \rangle = \langle c, x \rangle$, $A^{\mathsf T} y \le c$, và điều kiện bù.
+Phép kiểm `TestDualityAndRevised` giải 100 bài toán ngẫu nhiên hai lần, bằng bảng đơn hình trong số học chính xác và bằng phương pháp hiệu chỉnh trong số học dấu phẩy động với $\tau = 10^{-11}$. Các giá trị tối ưu khớp nhau tới sai số tương đối $10^{-9}$. Cùng phép kiểm đó kiểm tra định lý đối ngẫu trong số học chính xác: $\langle b, y \rangle = \langle c, x \rangle$, $A^{\mathsf T} y \le c$, và điều kiện bù.
 
 Hãy so sánh các chi phí. Một phép xoay trên bảng cập nhật cả $(m + 1)(n + 1)$ phần tử. Một bước của @alg:lpsx-revised như đã viết phân tích lại $A_B$ từ đầu, với chi phí khoảng $\frac23 m^3$ phép toán, và việc định giá ở bước 3 tốn một tích vô hướng cho mỗi cột. Với $A$ đặc và $n$ gần $m$ thì cách này tệ hơn. Nhưng nó mở ra hai cách tiết kiệm mà bảng đơn hình không dùng được.
 

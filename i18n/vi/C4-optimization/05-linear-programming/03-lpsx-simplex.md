@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bắt đầu tại góc $(6, 0)$ của miền khẩu phần, nơi chi phí bằng $18$. Có hai cạnh đi ra từ góc đó: một cạnh dọc theo trục $x_2 = 0$ và một cạnh dọc theo đường thẳng $x_1 + 3x_2 = 6$. Dọc theo trục, chi phí tăng. Dọc theo đường thẳng, chi phí giảm, và nó tiếp tục giảm cho đến khi cạnh kết thúc tại góc $(\frac32, \frac32)$. Mục này biến một bước đi như vậy thành đại số, cho các bài toán ở số chiều bất kỳ.
+Bắt đầu tại góc $(6, 0)$ của miền khẩu phần, nơi chi phí bằng $18$. Có hai cạnh đi ra từ góc đó: một cạnh dọc theo trục $x_2 = 0$ và một cạnh dọc theo đường thẳng $x_1 + 3x_2 = 6$. Dọc theo trục, chi phí tăng. Dọc theo đường thẳng, chi phí giảm, và nó tiếp tục giảm cho đến khi cạnh kết thúc tại góc $(\frac32, \frac32)$. Mục này biến một đường đi như vậy thành đại số, cho các bài toán ở số chiều bất kỳ.
 
 ## Chi phí rút gọn
 
@@ -51,7 +51,7 @@ và cho $r$ là một chỉ số tại đó cực tiểu đạt được. Khi đ
 Các cột của $A_B$ là một cơ sở của $\mathbb{R}^m$, và $A_s = A_B d = \sum_i d_i A_{B(i)}$ với $d_r \ne 0$. Vậy $A_{B(r)}$ là một tổ hợp của $A_s$ và các cột khác của $B$, và các cột của $B'$ cũng sinh ra $\mathbb{R}^m$. Do đó $A_{B'}$ khả nghịch. Cho $x'$ là điểm @eq:lpsx-edge với $\theta = \theta^*$. Với $d_i \le 0$, $x'_{B(i)} = x_{B(i)} - \theta^* d_i \ge 0$. Với $d_i > 0$, $\theta^* \le x_{B(i)} / d_i$ cho $x'_{B(i)} \ge 0$, với dấu bằng khi $i = r$. Vậy $x' \ge 0$, $Ax' = b$, và $x'$ bằng $0$ ngoài $B'$. Theo @eq:lpsx-basic nó là nghiệm cơ sở của $B'$.
 :::
 
-Quy tắc @eq:lpsx-ratio là **phép thử tỉ số**. Nó chọn biến cơ sở $x_{B(r)}$ chạm $0$ đầu tiên khi $x_s$ tăng, và biến này ra khỏi cơ sở. Biến $x_s$ vào cơ sở. Nếu không có thành phần nào của $d$ dương, thì không có gì chặn bước đi lại.
+Quy tắc @eq:lpsx-ratio là **phép thử tỉ số**. Nó chọn biến cơ sở $x_{B(r)}$ chạm $0$ đầu tiên khi $x_s$ tăng, và biến này ra khỏi cơ sở. Biến $x_s$ vào cơ sở. Nếu không có thành phần nào của $d$ dương, thì không có gì chặn đường đi.
 
 ::: proposition prop:lpsx-unbounded (Tính không bị chặn)
 Cho $B$ là một cơ sở chấp nhận được, cho $\bar c_s < 0$, và cho $d = A_B^{-1} A_s \le 0$. Khi đó các điểm @eq:lpsx-edge nằm trong $P$ với mọi $\theta \ge 0$, và $p^* = -\infty$.
@@ -90,11 +90,11 @@ Quy tắc chọn $s$ được gọi là quy tắc xoay. Quy tắc Dantzig lấy 
 1. nếu $\bar c_j \ge 0$ với mọi $j$: dừng, $x$ là tối ưu
 2. chọn $s$ với $\bar c_s < 0$ theo quy tắc xoay
 3. nếu cột $s$ không có phần tử dương nào ở phần trên: dừng, $p^* = -\infty$
-4. chọn $r$ bằng phép thử tỉ số @eq:lpsx-ratio; khi có nhiều hàng bằng nhau, lấy hàng có biến cơ sở mang chỉ số nhỏ nhất
+4. chọn $r$ bằng phép thử tỉ số @eq:lpsx-ratio; khi nhiều hàng cùng đạt tỉ số nhỏ nhất, lấy hàng có biến cơ sở mang chỉ số nhỏ nhất
 5. xoay tại $(r, s)$, đặt $B(r) \leftarrow s$, và quay lại bước 1
 :::
 
-Gói `simplex` lưu bảng bằng số học hữu tỉ chính xác, với kiểu `big.Rat` của Go, để các phép kiểm thử có thể kiểm tra từng phần tử. Phép xoay của bước 5:
+Gói `simplex` lưu bảng bằng số học hữu tỉ chính xác, với kiểu `big.Rat` của Go, để các phép kiểm có thể kiểm tra từng phần tử. Phép xoay của bước 5:
 
 ```go file=examples/C4/simplex/simplex.go region=pivot
 p := new(big.Rat).Inv(t.T[r][s])
@@ -158,13 +158,13 @@ return r
 
 Bắt đầu từ cơ sở $x_1, s_1, s_2$ của góc $(6, 0)$. Bảng của nó, với các cột $x_1, x_2, s_1, s_2, s_3$, là
 $$ \begin{array}{c|ccccc|c} & x_1 & x_2 & s_1 & s_2 & s_3 & \\ \hline x_1 & 1 & 3 & 0 & 0 & -1 & 6 \\ s_1 & 0 & 5 & 1 & 0 & -2 & 8 \\ s_2 & 0 & 2 & 0 & 1 & -1 & 3 \\ \hline & 0 & -7 & 0 & 0 & 3 & -18 \end{array} $$
-Chi phí rút gọn của $x_2$ là $-7$: mỗi đơn vị của thức ăn thứ hai làm chi phí giảm $7$, trong khi $x_1$, $s_1$ và $s_2$ điều chỉnh để giữ các phương trình và $s_3$ giữ nguyên ở $0$. Vậy $x_2$ vào cơ sở. Các tỉ số trong cột của nó là $6/3 = 2$, $8/5$ và $3/2$. Tỉ số nhỏ nhất là $\frac32$, ở hàng của $s_2$, nên $s_2$ ra khỏi cơ sở, và nhu cầu thứ hai trở thành vừa đủ. Phép xoay cho góc $(\frac32, \frac32)$ với chi phí $18 - 7 \cdot \frac32 = \frac{15}2$. Trong bảng mới chỉ có $s_3$ có chi phí rút gọn âm, $-\frac12$. Các tỉ số của nó là $3$ và $1$, nên $s_1$ ra khỏi cơ sở, và bước đi kết thúc tại $(1, 2)$ với chi phí $7$. Hàng dưới cùng cuối cùng là $(0, 0, 1, 1, 0 \mid -7)$, không có thành phần âm nào. @fig:lpsx-tableau cho thấy ba bảng.
+Chi phí rút gọn của $x_2$ là $-7$: mỗi đơn vị của thức ăn thứ hai làm chi phí giảm $7$, trong khi $x_1$, $s_1$ và $s_2$ điều chỉnh để giữ các phương trình và $s_3$ giữ nguyên ở $0$. Vậy $x_2$ vào cơ sở. Các tỉ số trong cột của nó là $6/3 = 2$, $8/5$ và $3/2$. Tỉ số nhỏ nhất là $\frac32$, ở hàng của $s_2$, nên $s_2$ ra khỏi cơ sở, và nhu cầu thứ hai trở thành vừa đủ. Phép xoay cho góc $(\frac32, \frac32)$ với chi phí $18 - 7 \cdot \frac32 = \frac{15}2$. Trong bảng mới chỉ có $s_3$ có chi phí rút gọn âm, $-\frac12$. Các tỉ số của nó là $3$ và $1$, nên $s_1$ ra khỏi cơ sở, và đường đi kết thúc tại $(1, 2)$ với chi phí $7$. Hàng dưới cùng cuối cùng là $(0, 0, 1, 1, 0 \mid -7)$, không có thành phần âm nào. @fig:lpsx-tableau cho thấy ba bảng.
 
 ::: figure fig:lpsx-tableau {fig=c4-lpsx-tableau width=0.95}
 Ba bảng đơn hình của bài toán khẩu phần, từ góc $(6, 0)$ có chi phí $18$ qua $(\frac32, \frac32)$ có chi phí $\frac{15}2$ đến $(1, 2)$ có chi phí $7$. Mỗi bảng có một hàng cho mỗi biến cơ sở và hàng các chi phí rút gọn ở dưới cùng. Các phần tử trục được đóng khung: $2$ trong cột của $x_2$ và $\frac12$ trong cột của $s_3$. Hàng dưới cùng cuối cùng không có thành phần âm nào, nên cơ sở cuối cùng là tối ưu.
 :::
 
-Bước đi dùng hai phép xoay, trong khi phép liệt kê của @sec:lpsx-geometry giải mười hệ phương trình. @fig:lpsx-vertices cho thấy một bước đi trong không gian, trên khối lập phương $[0, 1]^3$ bị cắt bởi $x + y + z \le \frac52$ của @fig:cvxs-polytope, để tìm cực đại của $x + 2y + 3z$.
+Đường đi dùng hai phép xoay, trong khi phép liệt kê của @sec:lpsx-geometry giải mười hệ phương trình. @fig:lpsx-vertices cho thấy một đường đi trong không gian, trên khối lập phương $[0, 1]^3$ bị cắt bởi $x + y + z \le \frac52$ của @fig:cvxs-polytope, để tìm cực đại của $x + 2y + 3z$.
 
 ::: figure fig:lpsx-vertices {fig=c4-lpsx-vertices width=0.95}
 Phương pháp đơn hình trên khối lập phương bị cắt, từ gốc tọa độ đến cực đại của $x + 2y + 3z$ tại $(\frac12, 1, 1)$, với giá trị $\frac{11}2$. Mỗi bước chạy dọc theo một cạnh. (a) Quy tắc Dantzig tăng $z$ trước, biến có hệ số lớn nhất, và dùng $3$ phép xoay. (b) Quy tắc Bland tăng $x$ trước và dùng $4$ phép xoay.

@@ -18,7 +18,7 @@ Một khẩu phần thực tế có hàng trăm loại thức ăn và hàng ch�
 
 Chứng minh rằng $(1, 2)$ tối ưu giống như trong Chương 1: tổng của hai yêu cầu đầu là $3x + 2y \ge 7$. Các nhân tử $(1, 1, 0)$ của tổng này là nghiệm của một bài toán quy hoạch tuyến tính thứ hai, bài toán đối ngẫu, và phương pháp đơn hình tính chúng trong bảng cuối cùng. Chúng là giá của các chất dinh dưỡng. Chương này chứng minh rằng bài toán đối ngẫu luôn cho một chứng chỉ như vậy khi bài toán có nghiệm, không cần điều kiện Slater.
 
-@sec:lpsx-programs đưa ra các ví dụ về bài toán quy hoạch tuyến tính và viết tất cả chúng dưới một dạng chuẩn. @sec:lpsx-geometry liên hệ các góc với nghiệm của các hệ tuyến tính và chứng minh rằng có một góc tối ưu. @sec:lpsx-simplex xây dựng phương pháp đơn hình và bảng của nó. @sec:lpsx-degeneracy xét các góc mà tại đó phương pháp có thể dừng tại chỗ hoặc xoay vòng, và chứng minh rằng quy tắc của R. Bland ngăn hiện tượng xoay vòng. @sec:lpsx-start tìm một góc đầu tiên. @sec:lpsx-duality chứng minh định lý đối ngẫu của quy hoạch tuyến tính theo hai cách và đọc nghiệm đối ngẫu như các giá. @sec:lpsx-applications giải các trò chơi ma trận và các bài toán vận tải, và hỏi phương pháp cần bao nhiêu bước. @sec:lpsx-link-c3 cho thấy các chương trình thực hiện phần đại số tuyến tính của một bước bằng phân tích LU như thế nào.
+@sec:lpsx-programs đưa ra các ví dụ về bài toán quy hoạch tuyến tính và viết tất cả chúng dưới một dạng chuẩn. @sec:lpsx-geometry liên hệ các góc với nghiệm của các hệ tuyến tính và chứng minh rằng có một góc tối ưu. @sec:lpsx-simplex xây dựng phương pháp đơn hình và bảng của nó. @sec:lpsx-degeneracy xét các góc mà tại đó phương pháp có thể bị trì trệ hoặc xoay vòng, và chứng minh rằng quy tắc của R. Bland ngăn hiện tượng xoay vòng. @sec:lpsx-start tìm một góc đầu tiên. @sec:lpsx-duality chứng minh định lý đối ngẫu của quy hoạch tuyến tính theo hai cách và đọc nghiệm đối ngẫu như các giá. @sec:lpsx-applications giải các trò chơi ma trận và các bài toán vận tải, và hỏi phương pháp cần bao nhiêu bước. @sec:lpsx-link-c3 cho thấy các chương trình thực hiện phần đại số tuyến tính của một bước bằng phân tích LU như thế nào.
 
 Các chương trình nằm trong `examples/C4/simplex/`. Mỗi hình được vẽ bởi một chương trình trong `figs/C4/`, chương trình này kiểm tra các con số của hình.
 
@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 
 - viết một bài toán có ràng buộc tuyến tính dưới dạng chuẩn, với các biến bù và các biến tách;
 - tìm các nghiệm cơ sở chấp nhận được của một hệ $Ax = b$, $x \ge 0$, và liên hệ chúng với các góc của tập chấp nhận được;
-- chạy phương pháp đơn hình bằng tay trên một bảng, với phép kiểm tra tối ưu, phép thử tỉ số và phép xoay;
+- chạy phương pháp đơn hình bằng tay trên một bảng, với phép thử tối ưu, phép thử tỉ số và phép xoay;
 - nhận ra các phép xoay suy biến và hiện tượng xoay vòng, và ngăn xoay vòng bằng quy tắc Bland;
 - tìm một nghiệm cơ sở chấp nhận được đầu tiên bằng pha một, hoặc một chứng chỉ rằng không có nghiệm nào;
 - viết bài toán đối ngẫu của một bài toán quy hoạch tuyến tính, chứng minh định lý đối ngẫu, và dùng điều kiện bù để kiểm tra một nghiệm;

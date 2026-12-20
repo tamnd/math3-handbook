@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:lpsx-standard-form {level=1}
-Viết ở dạng chuẩn @eq:lpsx-standard bài toán "cực đại hóa $2x_1 - x_2 + x_3$ với ràng buộc $x_1 + x_2 \ge 1$, $x_1 - x_3 \le 4$, $x_2 + x_3 = 3$, $x_1 \ge 0$, $x_3 \ge 0$, $x_2$ tự do". Cho $A$, $b$ và $c$, và nói biến nào là biến bù thêm vào, biến bù trừ đi, hay biến được tách.
+Viết ở dạng chuẩn @eq:lpsx-standard bài toán "cực đại hóa $2x_1 - x_2 + x_3$ với ràng buộc $x_1 + x_2 \ge 1$, $x_1 - x_3 \le 4$, $x_2 + x_3 = 3$, $x_1 \ge 0$, $x_3 \ge 0$, $x_2$ tự do". Cho $A$, $b$ và $c$, và nói biến nào là biến bù, biến thặng dư hay biến tách.
 :::
 
 ::: exercise exr:lpsx-basic-solutions {level=1}
@@ -67,7 +67,7 @@ Thay đổi quy tắc Bland để chọn chỉ số lớn nhất ở cả hai ch
 Ví dụ đầu tiên của L. Kantorovich hỏi cách chia công việc của các máy giữa hai bộ phận của một sản phẩm. Máy $i$ làm được $a_i$ đơn vị bộ phận thứ nhất hoặc $b_i$ đơn vị bộ phận thứ hai trong một ngày. Nó dành phần $t_i$ của ngày cho bộ phận thứ nhất. Sản phẩm cần một đơn vị mỗi bộ phận, và nhà máy cực đại hóa số $z$ sản phẩm hoàn chỉnh.
 
 1. Viết bài toán thành một bài toán quy hoạch tuyến tính theo $z$ và $t$, và viết bài toán đối ngẫu của nó. Chứng tỏ rằng bài toán đối ngẫu cực tiểu hóa $\sum_i \max(a_i \lambda, b_i \mu)$ trên $\lambda, \mu \ge 0$ với $\lambda + \mu = 1$.
-2. Giải bài toán cho ba máy với $a = (4, 3, 1)$ và $b = (2, 3, 2)$. Chứng tỏ rằng các máy có tỉ số $a_i / b_i$ lớn làm bộ phận thứ nhất. Khi các tỉ số đôi một khác nhau, chứng tỏ rằng có nhiều nhất một máy chia ngày của nó.
+2. Giải bài toán cho ba máy với $a = (4, 3, 1)$ và $b = (2, 3, 2)$. Chứng tỏ rằng các máy có tỉ số $a_i / b_i$ lớn làm bộ phận thứ nhất. Khi các tỉ số đôi một khác nhau, chứng tỏ rằng có nhiều nhất một máy chia thời gian trong ngày cho hai bộ phận.
 3. Kantorovich gọi $\lambda$ và $\mu$ là các nhân tử giải. Tìm chúng cho ví dụ, và giải thích chúng như giá của hai bộ phận.
 :::
 

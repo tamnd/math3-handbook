@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:lpsx-programs
-Cực đại hóa $x_1 - x_2$ là cực tiểu hóa $-x_1 + x_2$. Viết $x_1 = u - v$ với $u, v \ge 0$, cộng một biến bù $s_1$ vào ràng buộc thứ nhất và trừ một biến bù $s_2$ ở ràng buộc thứ hai. Với các biến $(u, v, x_2, s_1, s_2)$,
+Cực đại hóa $x_1 - x_2$ là cực tiểu hóa $-x_1 + x_2$. Viết $x_1 = u - v$ với $u, v \ge 0$, cộng một biến bù $s_1$ vào ràng buộc thứ nhất và trừ một biến thặng dư $s_2$ ở ràng buộc thứ hai. Với các biến $(u, v, x_2, s_1, s_2)$,
 $$ A = \begin{pmatrix} 1 & -1 & 1 & 1 & 0 \\ 1 & -1 & -1 & 0 & -1 \end{pmatrix} , \qquad b = \begin{pmatrix} 2 \\ -1 \end{pmatrix} , \qquad c = (-1, 1, 1, 0, 0) . $$
 Có thể nhân hàng thứ hai với $-1$ để có $b \ge 0$, như pha một cần. Điểm tối ưu là $x = (2, 0)$, với giá trị $2$.
 :::
@@ -31,7 +31,7 @@ Hàng của $a_2$ trong bảng cuối là $w^{\mathsf T}$ nhân với các hàng
 :::
 
 ::: answer chk:lpsx-duality
-Điểm $x = (1, 2)$ cho các vế trái $4$, $3$ và $7$, nên nó chấp nhận được, và chỉ ràng buộc thứ ba là lỏng. Điểm $y = (1, 1, 0)$ thỏa $y \ge 0$ và cho $A^{\mathsf T} y = (2 + 1, 1 + 1) = (3, 2) = c$, nên nó chấp nhận được và cả hai ràng buộc đối ngẫu đều chặt. Điều kiện bù được thỏa: $y_3 = 0$ ở ràng buộc lỏng, và $x_1, x_2 > 0$ đi với các ràng buộc đối ngẫu chặt. Vậy cả hai đều tối ưu, với giá trị $7$. Cơ sở $x_1, x_2, s_3$ không suy biến, nên @prop:lpsx-shadow-prices cho chi phí $7 + 0.1 \cdot 1 = 7.1$ với nhu cầu $3.1$. Kết quả này chính xác: điểm $(0.9, 2.2)$ có chi phí $7.1$.
+Điểm $x = (1, 2)$ cho các vế trái $4$, $3$ và $7$, nên nó chấp nhận được, và chỉ ràng buộc thứ ba là lỏng. Điểm $y = (1, 1, 0)$ có mọi thành phần $\ge 0$ và cho $A^{\mathsf T} y = (2 + 1, 1 + 1) = (3, 2) = c$, nên nó chấp nhận được và cả hai ràng buộc đối ngẫu đều chặt. Điều kiện bù được thỏa: $y_3 = 0$ ở ràng buộc lỏng, và $x_1, x_2 > 0$ đi với các ràng buộc đối ngẫu chặt. Vậy cả hai đều tối ưu, với giá trị $7$. Cơ sở $x_1, x_2, s_3$ không suy biến, nên @prop:lpsx-shadow-prices cho chi phí $7 + 0.1 \cdot 1 = 7.1$ với nhu cầu $3.1$. Kết quả này chính xác: điểm $(0.9, 2.2)$ có chi phí $7.1$.
 :::
 
 ::: answer chk:lpsx-applications
@@ -47,9 +47,9 @@ Hai cột đầu của $A_B E$ là các cột của $x_1$ và $s_1$. Cột thứ
 ## Bài tập
 
 ::: solution exr:lpsx-standard-form
-Cực tiểu hóa $-2x_1 + x_2 - x_3$. Tách biến tự do thành $x_2 = x_2^+ - x_2^-$, trừ một biến bù $s_1$ ở ràng buộc thứ nhất và cộng một biến bù $s_2$ ở ràng buộc thứ hai. Với các biến $(x_1, x_2^+, x_2^-, x_3, s_1, s_2)$,
+Cực tiểu hóa $-2x_1 + x_2 - x_3$. Tách biến tự do thành $x_2 = x_2^+ - x_2^-$, trừ một biến thặng dư $s_1$ ở ràng buộc thứ nhất và cộng một biến bù $s_2$ ở ràng buộc thứ hai. Với các biến $(x_1, x_2^+, x_2^-, x_3, s_1, s_2)$,
 $$ A = \begin{pmatrix} 1 & 1 & -1 & 0 & -1 & 0 \\ 1 & 0 & 0 & -1 & 0 & 1 \\ 0 & 1 & -1 & 1 & 0 & 0 \end{pmatrix} , \qquad b = \begin{pmatrix} 1 \\ 4 \\ 3 \end{pmatrix} , \qquad c = (-2, 1, -1, -1, 0, 0) . $$
-Ở đây $s_1$ là biến bù trừ đi, $s_2$ là biến bù cộng vào, và $x_2^+, x_2^-$ là các biến tách. Giá trị cực đại của bài toán ban đầu bằng trừ giá trị cực tiểu của bài toán này.
+Ở đây $s_1$ là biến thặng dư, $s_2$ là biến bù, và $x_2^+, x_2^-$ là các biến tách. Giá trị cực đại của bài toán ban đầu bằng trừ giá trị cực tiểu của bài toán này.
 :::
 
 ::: solution exr:lpsx-basic-solutions
@@ -92,7 +92,7 @@ Ma trận này phản đối xứng, nên giá trị là $0$, như với trò ch
 :::
 
 ::: solution exr:lpsx-complementary-check
-Điểm này chấp nhận được: các vế trái là $2 + 2 = 4$ và $4 + 1 = 5$, và chi phí là $16$. Vì $x_1, x_3 > 0$, một $y$ tối ưu phải làm chặt ràng buộc đối ngẫu thứ nhất và thứ ba: $y_1 + 2y_2 = 5$ và $2y_1 + y_2 = 6$. Vậy $y = (\frac73, \frac43)$. Nó thỏa $y \ge 0$, và ràng buộc đối ngẫu thứ hai là $y_1 + y_2 = \frac{11}3 \le 4$. Vậy $y$ chấp nhận được đối với bài toán đối ngẫu. Cả hai ràng buộc của bài toán gốc đều chặt, nên điều kiện bù được thỏa, và $x$ và $y$ là tối ưu. Kiểm tra: $4 \cdot \frac73 + 5 \cdot \frac43 = \frac{48}3 = 16$.
+Điểm này chấp nhận được: các vế trái là $2 + 2 = 4$ và $4 + 1 = 5$, và chi phí là $16$. Vì $x_1, x_3 > 0$, một $y$ tối ưu phải làm chặt ràng buộc đối ngẫu thứ nhất và thứ ba: $y_1 + 2y_2 = 5$ và $2y_1 + y_2 = 6$. Vậy $y = (\frac73, \frac43)$. Mọi thành phần của nó $\ge 0$, và ràng buộc đối ngẫu thứ hai là $y_1 + y_2 = \frac{11}3 \le 4$. Vậy $y$ chấp nhận được đối với bài toán đối ngẫu. Cả hai ràng buộc của bài toán gốc đều chặt, nên điều kiện bù được thỏa, và $x$ và $y$ là tối ưu. Kiểm tra: $4 \cdot \frac73 + 5 \cdot \frac43 = \frac{48}3 = 16$.
 :::
 
 ::: solution exr:lpsx-beale-pivots
@@ -139,8 +139,8 @@ Chứng minh của @prop:lpsx-four-cases dùng @thm:lpsx-duality và đối ng�
 1. Bài toán là
 $$ \text{cực đại hóa } z \quad \text{với ràng buộc} \quad z - \sum_i a_i t_i \le 0 , \quad z + \sum_i b_i t_i \le \sum_i b_i , \quad t_i \le 1 , \quad t \ge 0 , $$
 với $z$ tự do. Gán các nhân tử $\lambda$, $\mu$ và $\nu_i$, đều $\ge 0$, cho ba loại ràng buộc. Bài toán đối ngẫu cực tiểu hóa $\mu \sum_i b_i + \sum_i \nu_i$ với ràng buộc $\lambda + \mu = 1$, từ biến tự do $z$, và $-a_i \lambda + b_i \mu + \nu_i \ge 0$, từ $t_i \ge 0$. Với $\lambda, \mu$ cố định, $\nu_i$ tốt nhất là $\max(0, a_i \lambda - b_i \mu)$, và hàm mục tiêu trở thành $\sum_i \max(a_i \lambda, b_i \mu)$.
-2. Theo điều kiện bù, $t_i > 0$ buộc $a_i \lambda - b_i \mu = \nu_i \ge 0$, và $t_i < 1$ buộc $\nu_i = 0$, nên $a_i \lambda \le b_i \mu$. Do đó $a_i \lambda > b_i \mu$ cho $t_i = 1$, và $a_i \lambda < b_i \mu$ cho $t_i = 0$. Một máy với $0 < t_i < 1$ có $a_i \lambda = b_i \mu$, nên tỉ số $a_i / b_i$ của nó bằng $\mu / \lambda$. Khi các tỉ số đôi một khác nhau, có nhiều nhất một máy chia ngày của nó. Trong ví dụ các tỉ số là $2$, $1$ và $\frac12$. Máy $1$ làm bộ phận thứ nhất và máy $3$ làm bộ phận thứ hai, và $t = (1, s, 0)$ cho $4 + 3s$ đơn vị bộ phận thứ nhất và $5 - 3s$ đơn vị bộ phận thứ hai. Chúng bằng nhau khi $s = \frac16$, và $z = \frac92$.
-3. Máy $2$ chia ngày của nó, nên $3\lambda = 3\mu$, và $\lambda = \mu = \frac12$. Giá trị đối ngẫu là $\max(2, 1) + \max(\frac32, \frac32) + \max(\frac12, 1) = \frac92 = z$. Theo cách đọc như giá, một đơn vị mỗi bộ phận có giá trị bằng $\frac12$ một sản phẩm hoàn chỉnh. Mỗi máy có giá trị bằng giá trị lớn nhất nó làm ra được trong một ngày, và phương án chỉ cho một máy làm bộ phận mà ở đó giá trị của nó lớn nhất.
+2. Theo điều kiện bù, $t_i > 0$ buộc $a_i \lambda - b_i \mu = \nu_i \ge 0$, và $t_i < 1$ buộc $\nu_i = 0$, nên $a_i \lambda \le b_i \mu$. Do đó $a_i \lambda > b_i \mu$ cho $t_i = 1$, và $a_i \lambda < b_i \mu$ cho $t_i = 0$. Một máy với $0 < t_i < 1$ có $a_i \lambda = b_i \mu$, nên tỉ số $a_i / b_i$ của nó bằng $\mu / \lambda$. Khi các tỉ số đôi một khác nhau, có nhiều nhất một máy chia thời gian trong ngày cho hai bộ phận. Trong ví dụ các tỉ số là $2$, $1$ và $\frac12$. Máy $1$ làm bộ phận thứ nhất và máy $3$ làm bộ phận thứ hai, và $t = (1, s, 0)$ cho $4 + 3s$ đơn vị bộ phận thứ nhất và $5 - 3s$ đơn vị bộ phận thứ hai. Chúng bằng nhau khi $s = \frac16$, và $z = \frac92$.
+3. Máy $2$ chia thời gian trong ngày cho hai bộ phận, nên $3\lambda = 3\mu$, và $\lambda = \mu = \frac12$. Giá trị đối ngẫu là $\max(2, 1) + \max(\frac32, \frac32) + \max(\frac12, 1) = \frac92 = z$. Theo cách đọc như giá, một đơn vị mỗi bộ phận có giá trị bằng $\frac12$ một sản phẩm hoàn chỉnh. Mỗi máy có giá trị bằng giá trị lớn nhất nó làm ra được trong một ngày, và phương án chỉ cho một máy làm bộ phận mà ở đó giá trị của nó lớn nhất.
 :::
 
 ::: solution exr:lpsx-hitchcock
@@ -150,7 +150,7 @@ với $z$ tự do. Gán các nhân tử $\lambda$, $\mu$ và $\nu_i$, đều $\g
 :::
 
 ::: solution exr:lpsx-random-pivots
-Chương trình của @fig:lpsx-pivots làm phép tính này với mười bài toán cho mỗi $m$, và phép thử Go `TestRandomPivots` chạy $20$ bài toán với $m = 20$ và quy tắc Bland. Với $20$ bài toán cho $m = 20$, từ một hạt giống khác, quy tắc Dantzig cần từ $2$ đến $9$ phép xoay, trung bình $4.75$, và quy tắc Bland từ $4$ đến $22$, trung bình $10.85$. Tại $m = 40$ các trung bình là $8.2$ và $25.4$. Số cơ sở là $\binom{40}{20} \approx 1.4 \cdot 10^{11}$ tại $m = 20$ và $\binom{80}{40} \approx 1.1 \cdot 10^{23}$ tại $m = 40$. Số phép xoay tăng chậm theo $m$, và quy tắc Dantzig cần ít phép xoay hơn quy tắc Bland.
+Chương trình của @fig:lpsx-pivots làm phép tính này với mười bài toán cho mỗi $m$, và phép kiểm Go `TestRandomPivots` chạy $20$ bài toán với $m = 20$ và quy tắc Bland. Với $20$ bài toán cho $m = 20$, từ một hạt giống khác, quy tắc Dantzig cần từ $2$ đến $9$ phép xoay, trung bình $4.75$, và quy tắc Bland từ $4$ đến $22$, trung bình $10.85$. Tại $m = 40$ các trung bình là $8.2$ và $25.4$. Số cơ sở là $\binom{40}{20} \approx 1.4 \cdot 10^{11}$ tại $m = 20$ và $\binom{80}{40} \approx 1.1 \cdot 10^{23}$ tại $m = 40$. Số phép xoay tăng chậm theo $m$, và quy tắc Dantzig cần ít phép xoay hơn quy tắc Bland.
 :::
 
 ::: solution exr:lpsx-klee-minty-compute

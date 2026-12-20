@@ -41,7 +41,7 @@ Vậy $d^* \le p^*$.
 Vì $Ax = b$, $\langle b, y \rangle = \langle Ax, y \rangle = \langle x, A^{\mathsf T} y \rangle$, từ đó có đẳng thức. Mỗi số hạng là tích của hai số $\ge 0$.
 :::
 
-Đây là một trường hợp riêng của @thm:ldual-weak, với chứng minh một dòng. Số @eq:lpsx-gap là khoảng cách đối ngẫu của cặp $x, y$.
+Đây là một trường hợp riêng của @thm:ldual-weak, với chứng minh một dòng. Số @eq:lpsx-gap là khe đối ngẫu của cặp $x, y$.
 
 ## Định lý đối ngẫu
 
@@ -59,7 +59,7 @@ vô nghiệm, và theo @cor:cvxs-farkas-inequalities tồn tại $x \in \mathbb{
 *Từ phương pháp đơn hình.* Chạy phương pháp hai pha với quy tắc Bland. Vì $p^*$ hữu hạn, @cor:lpsx-three-outcomes nói rằng nó kết thúc với một cơ sở tối ưu $B$, cho bài toán đã bỏ các hàng thừa. Đặt $y = A_B^{-\mathsf T} c_B$ là các nhân tử của $B$, với $A_B$ lấy từ các hàng ban đầu của $A$, và đặt $y_i = 0$ với mỗi hàng $i$ đã bị xóa. Các chi phí rút gọn $c - A^{\mathsf T} y$ đều $\ge 0$ ở bước 1 của @alg:lpsx-tableau, nên $y$ chấp nhận được với bài toán đối ngẫu. Giá trị của nó là $\langle b, y \rangle = \langle c_B, x_B \rangle = p^*$, như trong chứng minh của @prop:lpsx-cost-identity. Theo đối ngẫu yếu, $y$ tối ưu.
 :::
 
-Chứng minh thứ hai nói nhiều hơn: nghiệm đối ngẫu tối ưu có thể đọc ra từ bảng đơn hình cuối cùng. Trong @eq:lpsx-diet-standard, cột của biến bù $s_i$ là $-e_i$ với chi phí $0$, nên chi phí rút gọn của nó là $\bar c_{s_i} = 0 - \langle y, -e_i \rangle = y_i$. Hàng cuối của @fig:lpsx-tableau có các phần tử $1$, $1$ và $0$ dưới $s_1$, $s_2$ và $s_3$, và do đó $y = (1, 1, 0)$. Đây là các nhân tử của phần mở đầu và của Chương 4.
+Chứng minh thứ hai nói nhiều hơn: nghiệm đối ngẫu tối ưu có thể đọc ra từ bảng đơn hình cuối cùng. Trong @eq:lpsx-diet-standard, cột của biến thặng dư $s_i$ là $-e_i$ với chi phí $0$, nên chi phí rút gọn của nó là $\bar c_{s_i} = 0 - \langle y, -e_i \rangle = y_i$. Hàng cuối của @fig:lpsx-tableau có các phần tử $1$, $1$ và $0$ dưới $s_1$, $s_2$ và $s_3$, và do đó $y = (1, 1, 0)$. Đây là các nhân tử của phần mở đầu và của Chương 4.
 
 ## Điều kiện bù và bốn trường hợp
 
@@ -70,7 +70,7 @@ Với cặp @eq:lpsx-dual-inequality, điều kiện là $x_j (c - A^{\mathsf T}
 :::
 
 ::: proof
-Nếu cả hai đều tối ưu, thì $\langle c, x \rangle = p^* = d^* = \langle b, y \rangle$ theo @thm:lpsx-duality, nên tổng @eq:lpsx-gap bằng $0$. Các số hạng của nó đều $\ge 0$, nên mỗi số hạng bằng $0$. Ngược lại, nếu mỗi số hạng bằng $0$, thì $\langle c, x \rangle = \langle b, y \rangle$, và theo đối ngẫu yếu không có $x'$ chấp nhận được nào có chi phí nhỏ hơn $\langle b, y \rangle$ và không có $y'$ chấp nhận được nào cho giá trị lớn hơn $\langle c, x \rangle$. Với cặp có bất đẳng thức, áp dụng điều này cho dạng chuẩn với các biến bù $s = Ax - b$, mà chi phí rút gọn của chúng là $y_i$.
+Nếu cả hai đều tối ưu, thì $\langle c, x \rangle = p^* = d^* = \langle b, y \rangle$ theo @thm:lpsx-duality, nên tổng @eq:lpsx-gap bằng $0$. Các số hạng của nó đều $\ge 0$, nên mỗi số hạng bằng $0$. Ngược lại, nếu mỗi số hạng bằng $0$, thì $\langle c, x \rangle = \langle b, y \rangle$, và theo đối ngẫu yếu không có $x'$ chấp nhận được nào có chi phí nhỏ hơn $\langle b, y \rangle$ và không có $y'$ chấp nhận được nào cho giá trị lớn hơn $\langle c, x \rangle$. Với cặp có bất đẳng thức, áp dụng điều này cho dạng chuẩn với các biến thặng dư $s = Ax - b$, mà chi phí rút gọn của chúng là $y_i$.
 :::
 
 Đây là [[complementary-slackness|điều kiện bù]] của Chương 3, cho bài toán quy hoạch tuyến tính. Nói bằng lời: một biến gốc dương có ràng buộc đối ngẫu chặt, và một ràng buộc đối ngẫu không chặt có biến gốc bằng $0$. Với bài toán khẩu phần, $x = (1, 2)$ làm nhu cầu thứ ba không chặt, $x_1 + 3x_2 = 7 > 6$, và quả thật $y_3 = 0$. Cả $x_1$ và $x_2$ đều dương, và cả hai ràng buộc đối ngẫu đều chặt: $2 + 1 + 0 = 3$ và $1 + 1 + 0 = 2$. Kiểm tra điều kiện bù là cách nhanh nhất để xác nhận một cặp đoán được. @fig:lpsx-duality cho thấy một cặp bài toán nhỏ với cả hai tập chấp nhận được.

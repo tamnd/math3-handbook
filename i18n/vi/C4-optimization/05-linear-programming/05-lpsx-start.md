@@ -22,7 +22,7 @@ Cho $b \ge 0$, và giải @eq:lpsx-phase-one bằng @alg:lpsx-tableau với quy 
 :::
 
 ::: proof
-Chi phí của @eq:lpsx-phase-one không nhỏ hơn $0$, nên bước 3 của @alg:lpsx-tableau không bao giờ dừng phương pháp, và theo @thm:lpsx-bland nó dừng ở bước 1 với một cơ sở tối ưu. Nếu $x \in P$, thì $(x, 0)$ chấp nhận được với @eq:lpsx-phase-one với chi phí $0$, nên $w^* = 0$. Ngược lại, nếu $w^* = 0$, thì $a$ cuối cùng bằng $0$, và $Ax = b$, $x \ge 0$. Điều này chứng minh phần 1, và nó cho thấy $P$ rỗng khi $w^* > 0$.
+Chi phí của @eq:lpsx-phase-one không nhỏ hơn $0$, nên bước 3 của @alg:lpsx-tableau không bao giờ dừng phương pháp, và theo @thm:lpsx-bland nó dừng ở bước 1 với một cơ sở tối ưu. Nếu $x \in P$, thì $(x, 0)$ chấp nhận được đối với @eq:lpsx-phase-one với chi phí $0$, nên $w^* = 0$. Ngược lại, nếu $w^* = 0$, thì $a$ cuối cùng bằng $0$, và $Ax = b$, $x \ge 0$. Điều này chứng minh phần 1, và nó cho thấy $P$ rỗng khi $w^* > 0$.
 
 Với phần 2, vectơ chi phí của @eq:lpsx-phase-one bằng $0$ trên các cột của $x$ và bằng $1$ trên các cột của $a$, và ma trận là $[A \mid I]$. Các chi phí rút gọn cuối cùng đều $\ge 0$. Trên cột $x_j$, điều này nói rằng $0 - (A^{\mathsf T} y)_j \ge 0$, nên $A^{\mathsf T} u \ge 0$. Chi phí cuối cùng là $w^* = \langle y, b \rangle$, như trong chứng minh của @prop:lpsx-cost-identity, nên $\langle b, u \rangle = -w^* < 0$.
 :::

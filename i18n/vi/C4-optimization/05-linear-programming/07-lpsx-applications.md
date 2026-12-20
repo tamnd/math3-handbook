@@ -112,7 +112,7 @@ Với ví dụ của @sec:lpsx-programs, phương pháp hai pha tìm ra phương
 $$ w = (0, 2) , \qquad v = (4, 5, 9) $$
 thỏa mãn $v_j - w_i = c_{ij}$ trên bốn tuyến được dùng, và $v_2 - w_1 = 5 \le 6$ và $v_1 - w_2 = 2 \le 5$ trên hai tuyến còn lại. Giá trị đối ngẫu là $20 \cdot 4 + 25 \cdot 5 + 25 \cdot 9 - 40 \cdot 2 = 350$. Phép kiểm `TestTransport` kiểm tra phương án này.
 
-Bài toán vận tải có một tính chất hữu ích: nếu các lượng cung và cầu là số nguyên, thì mọi nghiệm cơ sở chấp nhận được là một vectơ nguyên. Lý do là mọi ma trận con vuông của ma trận của nó có định thức bằng $0$ hoặc $\pm 1$. Điều tương tự đúng với bài toán luồng cực đại trong một mạng. Bài toán đối ngẫu của nó là bài toán lát cắt cực tiểu, và định lý đối ngẫu với các nghiệm tối ưu nguyên cho định lý luồng cực đại lát cắt cực tiểu của L. Ford và D. Fulkerson [@ford1956]: luồng lớn nhất từ một nguồn tới một đích bằng dung lượng nhỏ nhất của một tập cạnh mà việc bỏ đi tách chúng ra. C7 chứng minh định lý này và các thuật toán của nó.
+Bài toán vận tải có một tính chất hữu ích: nếu các lượng cung và cầu là số nguyên, thì mọi nghiệm cơ sở chấp nhận được là một vectơ nguyên. Lý do là mọi ma trận con vuông của ma trận của nó có định thức bằng $0$ hoặc $\pm 1$. Điều tương tự đúng với bài toán luồng cực đại trong một mạng. Bài toán đối ngẫu của nó là bài toán lát cắt cực tiểu, và định lý đối ngẫu với các nghiệm tối ưu nguyên cho định lý luồng cực đại lát cắt cực tiểu của L. Ford và D. Fulkerson [@ford1956]: luồng lớn nhất từ một nguồn tới một đích bằng dung lượng nhỏ nhất của một tập cạnh mà khi bỏ đi thì nguồn và đích bị tách rời. C7 chứng minh định lý này và các thuật toán của nó.
 
 ## Bao nhiêu phép xoay?
 

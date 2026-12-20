@@ -14,7 +14,7 @@ $$ \text{cực tiểu hóa (hoặc cực đại hóa) } \langle c, x \rangle \qu
 với $x \in \mathbb{R}^n$ và một vectơ chi phí $c \in \mathbb{R}^n$. Hữu hạn ràng buộc được cho bởi các vectơ $a_i \in \mathbb{R}^n$, các số $b_i$ và ba tập chỉ số hữu hạn rời nhau $I$, $J$, $E$. **Quy hoạch tuyến tính** là ngành nghiên cứu các bài toán như vậy và các phương pháp giải chúng.
 :::
 
-Tập chấp nhận được của một bài toán quy hoạch tuyến tính là một tập đa diện theo nghĩa của @def:cvxs-polyhedron, vì mỗi phương trình là một cặp bất phương trình. Nó có thể rỗng hoặc không bị chặn. Giá trị tối ưu $p^*$ được định nghĩa như trong Chương 3. Nó bằng $+\infty$ nếu tập chấp nhận được rỗng, và bằng $-\infty$ với một bài toán cực tiểu hóa nếu chi phí không bị chặn dưới trên tập chấp nhận được. Trong hai trường hợp này bài toán được gọi là không chấp nhận được và không bị chặn.
+Tập chấp nhận được của một bài toán quy hoạch tuyến tính là một tập đa diện theo nghĩa của @def:cvxs-polyhedron, vì mỗi phương trình là một cặp bất phương trình. Nó có thể rỗng hoặc không bị chặn. Giá trị tối ưu $p^*$ được định nghĩa như trong Chương 3. Nó bằng $+\infty$ nếu tập chấp nhận được rỗng, và bằng $-\infty$ với một bài toán cực tiểu hóa nếu chi phí không bị chặn dưới trên tập chấp nhận được. Trong hai trường hợp này bài toán lần lượt được gọi là không chấp nhận được và không bị chặn.
 
 ## Ba ví dụ
 

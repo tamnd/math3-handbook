@@ -55,7 +55,7 @@ Một cơ sở xác định nghiệm cơ sở của nó, nhưng một nghiệm c
 
 ## Minkowski và Weyl
 
-Một đa diện lồi là một tập đa diện bị chặn (@prop:cvxs-minkowski-weyl-bounded). Tập chấp nhận được của các bài toán quy hoạch tuyến tính thường không bị chặn, như miền khẩu phần. Với chúng ta cần dạng tổng quát của định lý, với các hướng mà theo đó tập đi ra vô cùng. Với các vectơ $d_1, \dots, d_l$ cho $\operatorname{cone} \{ d_1, \dots, d_l \} = \{ \sum_j \mu_j d_j : \mu \ge 0 \}$ là nón mà chúng sinh ra, với $\operatorname{cone} \emptyset = \{ 0 \}$. Một nón loại này là hữu hạn sinh.
+Một đa diện lồi là một tập đa diện bị chặn (@prop:cvxs-minkowski-weyl-bounded). Tập chấp nhận được của các bài toán quy hoạch tuyến tính thường không bị chặn, như miền khẩu phần. Đối với các tập này, ta cần dạng tổng quát của định lý, với các hướng mà theo đó tập đi ra vô cùng. Với các vectơ $d_1, \dots, d_l$ cho $\operatorname{cone} \{ d_1, \dots, d_l \} = \{ \sum_j \mu_j d_j : \mu \ge 0 \}$ là nón mà chúng sinh ra, với $\operatorname{cone} \emptyset = \{ 0 \}$. Một nón loại này là hữu hạn sinh.
 
 ::: lemma lem:lpsx-cone-generated (Nón đa diện là hữu hạn sinh)
 Cho $M$ là một ma trận cỡ $k \times n$. Nón $K = \{ z \in \mathbb{R}^n : Mz \le 0 \}$ là hữu hạn sinh.
