@@ -1,0 +1,13 @@
+key: lob1955
+type: article
+authors: [M. H. Löb]
+last_names: [Löb]
+title: Solution of a problem of Leon Henkin
+venue: Journal of Symbolic Logic
+volume: 20
+issue: 2
+pages: 115-118
+year: 1955
+doi: 10.2307/2266895
+open: false
+note: Proves that a sentence which says of itself that it is provable is provable, from derivability conditions that simplify those of Hilbert and Bernays.

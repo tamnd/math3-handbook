@@ -1,0 +1,10 @@
+key: erlang1909
+type: article
+authors: [A. K. Erlang]
+title: Sandsynlighedsregning og telefonsamtaler
+journal: Nyt Tidsskrift for Matematik B
+volume: 20
+year: 1909
+pages: 33-39
+open: true
+note: In Danish. Shows that the calls at a telephone exchange arrive as a Poisson stream, the first use of the Poisson process for traffic.

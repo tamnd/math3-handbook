@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.69pt" height="140.47pt" viewBox="0 0 307.69 140.47">
 <!-- figure g1-tych-projections from figs/G1/g1-tych-projections.py, function projections; fig:tych-projections -->
-<metadata id="m3-figure">{"name": "g1-tych-projections", "source": "figs/G1/g1-tych-projections.py", "function": "projections", "labels": ["fig:tych-projections"], "sha256": "b7b066230ceda9c5eded3d7ffa4cb3c55997d5f58830076bd1468d3ae114849d", "alt": "At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and darker, around a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three nested coloured intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube to the intervals."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tych-projections", "source": "figs/G1/g1-tych-projections.py", "function": "projections", "labels": ["fig:tych-projections"], "sha256": "78f42e69fe73790b1b681b9d040820ea6f79d8e335a92a92cf560ca1d7247071", "alt": "At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and darker, around a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three nested coloured intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube to the intervals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,6 +112,7 @@
 <path fill="#1f2328" d="M 242.05 26.32 C 242.05 25.72 241.56 25.23 240.95 25.23 C 240.35 25.23 239.86 25.72 239.86 26.32 C 239.86 26.93 240.35 27.42 240.95 27.42 C 241.56 27.42 242.05 26.93 242.05 26.32 Z M 242.05 26.32 "/>
 <path fill="#1f2328" d="M 226.18 66 C 226.18 65.4 225.69 64.91 225.08 64.91 C 224.48 64.91 223.99 65.4 223.99 66 C 223.99 66.61 224.48 67.09 225.08 67.09 C 225.69 67.09 226.18 66.61 226.18 66 Z M 226.18 66 "/>
 <path fill="#1f2328" d="M 249.98 105.65 C 249.98 105.05 249.49 104.56 248.89 104.56 C 248.29 104.56 247.8 105.05 247.8 105.65 C 247.8 106.25 248.29 106.74 248.89 106.74 C 249.49 106.74 249.98 106.25 249.98 105.65 Z M 249.98 105.65 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.52 70.07 L 84.77 70.07 C 84.23 70.07 83.78 70.52 83.78 71.06 L 83.78 75.18 C 83.78 75.72 84.23 76.17 84.77 76.17 L 89.52 76.17 C 90.07 76.17 90.52 75.72 90.52 75.18 L 90.52 71.06 C 90.52 70.52 90.07 70.07 89.52 70.07 Z M 89.52 70.07 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="85.27" y="74.608"/>
 </g>
@@ -128,10 +129,10 @@
 <use xlink:href="#glyph-1-0" x="281.83" y="29.297"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="176.568" y="32.129"/>
+<use xlink:href="#glyph-0-2" x="176.568" y="22.306"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="180.237" y="33.588"/>
+<use xlink:href="#glyph-1-0" x="180.237" y="23.765"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="222.084" y="59.881"/>

@@ -41,7 +41,9 @@ def opening(c):
     c.label((-1.65, -0.6), "x", pos="right", size="footnotesize", color="accent")
     for s, p in NODES.items():
         c.point(p, r=1.6, color="ink")
-        c.label(p, "()" if s == "" else s, pos="above right" if s else "above", size="scriptsize")
+        # 1, 10 and 100 sit where a branch leaves up and to the right, so their labels go above left
+        pos = "above" if not s else "above left" if s in ("1", "10", "100") else "above right"
+        c.label(p, "()" if s == "" else s, pos=pos, size="scriptsize")
     c.text((3.4, 2.0), "...", pos="center", size="footnotesize")
     c.text((0.5, 1.0), "...", pos="center", size="footnotesize")
     c.text((-1.0, 0.0), "...", pos="center", size="footnotesize")

@@ -41,6 +41,7 @@ def open_subset(a, b):
     b.path(pts, color="accent", width=1.1)
     for n, (r, g) in enumerate(zip(RS, G), start=1):
         b.point((r, SC * g), r=1.5, color="accent")
-        b.label((r, SC * g), f"2^{n}", pos="left", size="scriptsize")
+        # the flat start of the curve runs left of 2^1, so that label goes above left
+        b.label((r, SC * g), f"2^{n}", pos="above left" if n == 1 else "left", size="scriptsize")
     b.label((0.05, 2.1), "g", pos="right", size="scriptsize")
     b.view(-0.25, 1.25, -0.3, 2.3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="69.61pt" viewBox="0 0 339.92 69.61">
 <!-- figure g1-tych-beta-n from figs/G1/g1-tych-beta-n.py, function beta_n; fig:tych-beta-n -->
-<metadata id="m3-figure">{"name": "g1-tych-beta-n", "source": "figs/G1/g1-tych-beta-n.py", "function": "beta_n", "labels": ["fig:tych-beta-n"], "sha256": "8f1f9821f69d3afed5900d02d537a1299a6e6135c034aa59e2eda18d0fc7af1c", "alt": "A row of eight dots labelled 0 to 7, the principal ultrafilters, followed by three small dots. To the right is a rounded box for the free ultrafilters, split by a line into an upper and a lower part. The even dots 0, 2, 4 and 6 sit in small shaded discs, and the upper part of the box is shaded too; together these make the set A hat for the even numbers A."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tych-beta-n", "source": "figs/G1/g1-tych-beta-n.py", "function": "beta_n", "labels": ["fig:tych-beta-n"], "sha256": "bcc3e290e6b547191fb52f4d9a95e1845722ff92188d976580c1ff6084a0d935", "alt": "A row of eight dots labelled 0 to 7, the principal ultrafilters, followed by three small dots. To the right is a rounded box for the free ultrafilters, split by a line into an upper and a lower part. The even dots 0, 2, 4 and 6 sit in small shaded discs, and the upper part of the box is shaded too; together these make the set A hat for the even numbers A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,38 +120,38 @@
 <path fill="#6b7280" d="M 226.11 33.39 C 226.11 33 225.79 32.69 225.41 32.69 C 225.03 32.69 224.72 33 224.72 33.39 C 224.72 33.77 225.03 34.08 225.41 34.08 C 225.79 34.08 226.11 33.77 226.11 33.39 Z M 226.11 33.39 "/>
 <path fill="#6b7280" d="M 233.52 33.39 C 233.52 33 233.21 32.69 232.82 32.69 C 232.44 32.69 232.13 33 232.13 33.39 C 232.13 33.77 232.44 34.08 232.82 34.08 C 233.21 34.08 233.52 33.77 233.52 33.39 Z M 233.52 33.39 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="13.407" y="47.068"/>
+<use xlink:href="#glyph-0-0" x="13.407" y="57.949"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="14.933" y="47.068"/>
-<use xlink:href="#glyph-0-2" x="17.402" y="47.068"/>
-<use xlink:href="#glyph-0-3" x="20.627" y="47.068"/>
+<use xlink:href="#glyph-0-1" x="14.933" y="57.949"/>
+<use xlink:href="#glyph-0-2" x="17.402" y="57.949"/>
+<use xlink:href="#glyph-0-3" x="20.627" y="57.949"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="38.073" y="47.068"/>
+<use xlink:href="#glyph-0-0" x="38.073" y="57.949"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="39.598" y="47.068"/>
-<use xlink:href="#glyph-0-4" x="42.067" y="47.068"/>
-<use xlink:href="#glyph-0-3" x="45.292" y="47.068"/>
+<use xlink:href="#glyph-0-1" x="39.598" y="57.949"/>
+<use xlink:href="#glyph-0-4" x="42.067" y="57.949"/>
+<use xlink:href="#glyph-0-3" x="45.292" y="57.949"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="65.97" y="46.236"/>
+<use xlink:href="#glyph-0-5" x="65.97" y="57.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="90.635" y="46.236"/>
+<use xlink:href="#glyph-0-6" x="90.635" y="57.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="115.3" y="46.236"/>
+<use xlink:href="#glyph-0-7" x="115.3" y="57.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="139.965" y="46.243"/>
+<use xlink:href="#glyph-0-8" x="139.965" y="57.124"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="164.631" y="46.243"/>
+<use xlink:href="#glyph-0-9" x="164.631" y="57.124"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="189.296" y="46.264"/>
+<use xlink:href="#glyph-0-10" x="189.296" y="57.144"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="275.626" y="24.527"/>

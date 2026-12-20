@@ -15,7 +15,7 @@ chapters:
   - 06-halting-problem
   - 07-reductions
   - 08-computably-enumerable
-  - 09-incompleteness
+  - 09-incompleteness-theorems
   - 10-arithmetical-hierarchy
   - 11-turing-degrees
   - 12-kolmogorov-complexity

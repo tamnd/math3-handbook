@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.29pt" height="181.39pt" viewBox="0 0 173.29 181.39">
 <!-- figure g1-fil-tails from figs/G1/g1-fil-tails.py, function tails; fig:fil-tails -->
-<metadata id="m3-figure">{"name": "g1-fil-tails", "source": "figs/G1/g1-fil-tails.py", "function": "tails", "labels": ["fig:fil-tails"], "sha256": "fda37099dec77155631d91d54649b39ebd93c654b0f542d6154c6acc25e60804", "alt": "Dots of a sequence that winds round the origin and comes closer to it, the first dot at the upper right. Three nested convex regions, tinted darker inward, are the hulls of the tails that start at the first, third and sixth dot. A small dashed circle round the origin holds the innermost tail."}</metadata>
+<metadata id="m3-figure">{"name": "g1-fil-tails", "source": "figs/G1/g1-fil-tails.py", "function": "tails", "labels": ["fig:fil-tails"], "sha256": "e86cf58bbf635c5098d08885fd0d2a507de2f623cc0382f05ca3b2c8456a4dc8", "alt": "Dots of a sequence that winds round the origin and comes closer to it, the first dot at the upper right. Three nested convex regions, tinted darker inward, are the hulls of the tails that start at the first, third and sixth dot. A small dashed circle round the origin holds the innermost tail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,6 +113,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="6.669" y="139.752"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 106.55 149.28 L 99.55 149.28 C 99.01 149.28 98.56 149.72 98.56 150.27 L 98.56 155.83 C 98.56 156.38 99.01 156.82 99.55 156.82 L 106.55 156.82 C 107.09 156.82 107.54 156.38 107.54 155.83 L 107.54 150.27 C 107.54 149.72 107.09 149.28 106.55 149.28 Z M 106.55 149.28 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="100.051" y="153.818"/>
 </g>
@@ -126,10 +127,10 @@
 <use xlink:href="#glyph-3-0" x="118.772" y="24.395"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-2-0" x="23.143" y="158.665"/>
+<use xlink:href="#glyph-2-0" x="28.93" y="157.028"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-3-1" x="26.738" y="160.332"/>
+<use xlink:href="#glyph-3-1" x="32.526" y="158.695"/>
 </g>
 <g fill="#6e962c">
 <use xlink:href="#glyph-2-0" x="122.269" y="127.157"/>

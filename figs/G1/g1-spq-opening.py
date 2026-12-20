@@ -58,5 +58,5 @@ def opening(a, b):
     tube = [F(u0, v) * 1.0 + (F(u0, v) - torus_inside(R)(F(u0, v))) * 0.03 for v in us]
     surface(b, F, 0, 2 * math.pi, 0, 2 * math.pi, 48, 24, inside=torus_inside(R),
             curves=[(ring, {"color": "accent", "width": 1.4}), (tube, {"color": "ink", "width": 1.4})])
-    b.label(F(math.radians(-60), math.pi / 2), "a", pos="above", color="accent", size="footnotesize", gap=4)
-    b.label(F(u0, 0), "b", pos="right", size="footnotesize", gap=4)
+    b.label(F(math.radians(120), math.pi / 2), "a", pos="above", color="accent", size="footnotesize", gap=4)
+    b.label(F(u0, 0), "b", pos="right", size="footnotesize", gap=9)

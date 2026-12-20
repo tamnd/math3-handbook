@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.5pt" height="155.15pt" viewBox="0 0 288.5 155.15">
 <!-- figure g1-cplt-open-subset from figs/G1/g1-cplt-open-subset.py, function open_subset; fig:cplt-open-subset -->
-<metadata id="m3-figure">{"name": "g1-cplt-open-subset", "source": "figs/G1/g1-cplt-open-subset.py", "function": "open_subset", "labels": ["fig:cplt-open-subset"], "sha256": "5e7656b399ef7a67f0d419033c3456a43c463013725854e78b1be92ccc4b8f4a", "alt": "Two panels. Left: a shaded disc U bounded by a circle F, with four points x_1 to x_4 on a horizontal radius, crowding towards the circle. Right: a graph over the radius from 0 to 1 of a curve that rises without bound towards a dashed vertical line at 1; the four points sit on it at heights 2, 4, 8 and 16."}</metadata>
+<metadata id="m3-figure">{"name": "g1-cplt-open-subset", "source": "figs/G1/g1-cplt-open-subset.py", "function": "open_subset", "labels": ["fig:cplt-open-subset"], "sha256": "2c43245afd2ee25db7ad2daf0f6b4b017d39427b90be91bc0dedaaf1efca87e2", "alt": "Two panels. Left: a shaded disc U bounded by a circle F, with four points x_1 to x_4 on a horizontal radius, crowding towards the circle. Right: a graph over the radius from 0 to 1 of a curve that rises without bound towards a dashed vertical line at 1; the four points sit on it at heights 2, 4, 8 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,10 +119,10 @@
 <use xlink:href="#glyph-1-4" x="274.977" y="126.024"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="237.011" y="109.237"/>
+<use xlink:href="#glyph-1-5" x="237.659" y="103.216"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="240.236" y="106.636"/>
+<use xlink:href="#glyph-2-0" x="240.885" y="100.615"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="249.669" y="96.583"/>

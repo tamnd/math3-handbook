@@ -1,0 +1,11 @@
+key: gillespie1977
+type: article
+authors: [Daniel T. Gillespie]
+title: Exact stochastic simulation of coupled chemical reactions
+journal: The Journal of Physical Chemistry
+volume: 81
+year: 1977
+pages: 2340-2361
+doi: 10.1021/j100540a008
+open: false
+note: Simulates a chain in continuous time from its rates by exponential holding times and jumps, the method now named after Gillespie.

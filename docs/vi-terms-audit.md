@@ -891,6 +891,32 @@ P3 Chapter 11 (martingale convergence) chose these words. The registry gives bì
 | irreducible recurrent chain, stationary sequence | xích tối giản hồi quy, dãy dừng |
 | contagion | sự lây nhiễm |
 
+P3 Chapter 12 (Markov processes) chose these words. The registry gives hạch Markov, xích chính tắc, định lý Ionescu-Tulcea, tính Markov mạnh, quá trình Poisson, phép tỉa, ma trận Q, xích nhảy, thời gian lưu, xích Markov thời gian liên tục, xích sinh tử and hàng đợi M/M/1.
+
+| English | Vietnamese |
+|---|---|
+| rate of a Poisson process or exponential law; arrival rate | cường độ; cường độ đến (as P1 Chapter 6) |
+| rates $q(x, y)$ of a chain, rate out of $x$, birth, death and service rates | các tốc độ $q(x, y)$, tốc độ rời khỏi $x$, tốc độ sinh, tốc độ chết, tốc độ phục vụ |
+| kernel, probability kernel | hạch, hạch xác suất (the P3 front matter and Chapter 1 plan now say hạch Markov, not nhân Markov) |
+| state space, initial law, stationary law | không gian trạng thái, phân phối ban đầu, phân phối dừng (as P1 Chapter 12) |
+| visit, first visit; return; excursion | thăm, lần thăm đầu tiên (as P1); lần quay lại; chuyến đi |
+| hitting time, first step analysis, harmonic | thời điểm chạm, phân tích bước đầu, điều hòa |
+| shift (operator), shifted process, coordinate process, path space | phép dịch, quá trình dịch, quá trình tọa độ, không gian quỹ đạo |
+| Chapman-Kolmogorov equation; backward / forward equation | phương trình Chapman-Kolmogorov; phương trình ngược / phương trình xuôi Kolmogorov |
+| matrix exponential, semigroup, explosion, jump times, jump matrix | hàm mũ ma trận, nửa nhóm, sự bùng nổ, các thời điểm nhảy, ma trận nhảy |
+| stochastic matrix | ma trận ngẫu nhiên (as P1) |
+| arrival, arrival time, interarrival gap, counting process | lần đến, thời điểm đến, khoảng cách (giữa hai lần đến), quá trình đếm |
+| superposition, merging, marked, colouring theorem | phép chồng chất, phép gộp, được đánh dấu, định lý tô màu |
+| inspection paradox, covering gap, age, residual time, length bias | nghịch lý kiểm tra, khoảng cách phủ, tuổi, thời gian còn lại, thiên lệch theo độ dài |
+| order statistics, simplex, finite-dimensional laws | thống kê thứ tự, đơn hình, các phân phối hữu hạn chiều |
+| queue, customer, server, service time, in service, turned away | hàng đợi, khách hàng, người phục vụ, thời gian phục vụ, đang được phục vụ, bị từ chối |
+| the number in the system, the line (waiting customers) | số khách trong hệ thống, hàng chờ |
+| load or traffic intensity $\lambda/\mu$, Little's law, stationary regime | cường độ tải, định luật Little, chế độ dừng |
+| event-driven (simulation) | điều khiển bởi sự kiện |
+| drift; time average; second moment | độ trôi; trung bình theo thời gian; mômen bậc hai |
+| scaling and squaring | phương pháp chia tỉ lệ và bình phương |
+| molecule, form (of the molecule) | phân tử, dạng |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

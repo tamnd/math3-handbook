@@ -1,0 +1,9 @@
+title: "Các định lý bất toàn của Gödel"
+budget: 27
+concepts: [sigma-one-formula, sigma-one-completeness, undecidable-theory, essentially-undecidable, lob-theorem, tennenbaum-theorem]
+figures: [f5-ginc-opening, f5-ginc-sigma-one, f5-ginc-beta, f5-ginc-formula, f5-ginc-halting-to-theory, f5-ginc-rosser, f5-ginc-interpretations, f5-ginc-derivability, f5-ginc-lob, f5-ginc-tennenbaum]
+sources: [godel1931, rosser1936, kleene1952, hilbertbernays1939, lob1955, tarski1953, robinson1949, tennenbaum1959, tarski1951, smith2013, kaye1991, mathlib2026]
+source: content/F5-computability/09-incompleteness-theorems/chapter.yaml
+source_hash: "c8e52108"
+translator: agent
+reviewed_by: ""

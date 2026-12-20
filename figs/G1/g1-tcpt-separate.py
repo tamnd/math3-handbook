@@ -47,11 +47,13 @@ def separate(c):
     c.view(-1.9, 5.0, -1.75, 2.15)
     ts = np.linspace(0, 2 * math.pi, 120, endpoint=False)
     c.region([(AX * math.cos(t), AY * math.sin(t)) for t in ts], color="accent", k=0.8, edge="accent")
-    c.label((-AX * 0.55, -AY * 0.75), "K", pos="center", size="footnotesize", color="accent")
+    # K sits just left of the ellipse, where no dashed circle passes
+    c.label((-AX - 0.2, 0.0), "K", pos="center", size="footnotesize", color="accent")
     for k, y in enumerate(YS):
         c.circle(tuple(y), R, color="ink", width=0.6, dash="dashed")
         c.point(tuple(y), r=1.4)
-        c.label(tuple(y), "y_%d" % (k + 1), pos="above", size="scriptsize", gap=2)
+        # the U_2 circle passes just left of y_1, so its label goes above right
+        c.label(tuple(y), "y_%d" % (k + 1), pos="above right" if k == 0 else "above", size="scriptsize", gap=2)
     c.label((-0.75, 0.95), "U_1", pos="above", size="scriptsize", gap=2)
     c.label((0.05, -1.0), "U_2", pos="below", size="scriptsize", gap=2)
     c.label((0.8, 0.95), "U_3", pos="above", size="scriptsize", gap=2)
@@ -61,4 +63,4 @@ def separate(c):
     c.label(tuple(VS[0][0] + np.array([0, VS[0][1]])), "V_1", pos="above", size="scriptsize", gap=2)
     c.label(tuple(VS[1][0] + np.array([0, -VS[1][1]])), "V_2", pos="below", size="scriptsize", gap=2)
     c.label(tuple(VS[2][0] + np.array([VS[2][1], 0])), "V_3", pos="right", size="scriptsize", gap=2)
-    c.point(tuple(X0), "x", pos="left", r=1.6)
+    c.point(tuple(X0), "x", pos="above left", r=1.6)

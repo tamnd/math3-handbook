@@ -54,7 +54,7 @@ def necessary(c):
     ellipse(c, NORMAL, "accent")
     ellipse(c, FIRST, "ink")
     ellipse(c, METRIC, "accent", 0.7)
-    c.text((1.0, 2.55), "normal", pos="center", size="footnotesize")
+    c.text((0.85, 2.65), "normal", pos="center", size="footnotesize")
     c.text((7.0, 2.92), "first countable", pos="center", size="footnotesize")
     c.text((4.0, 0.62), "metrizable", pos="center", size="scriptsize")
     for p, s, is_math, *_ in EXAMPLES:

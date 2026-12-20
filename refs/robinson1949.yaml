@@ -1,0 +1,13 @@
+key: robinson1949
+type: article
+authors: [Julia Robinson]
+last_names: [Robinson]
+title: Definability and decision problems in arithmetic
+venue: Journal of Symbolic Logic
+volume: 14
+issue: 2
+pages: 98-114
+year: 1949
+doi: 10.2307/2266510
+open: false
+note: Defines the integers in the field of rational numbers by a formula on quadratic forms, so the theory of the rationals is undecidable.

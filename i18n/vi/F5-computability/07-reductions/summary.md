@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/07-reductions/summary.md
-source_hash: "a85809c7"
+source_hash: "23b11a60"
 translator: agent
 reviewed_by: ""
 ---

@@ -15,13 +15,13 @@ chapters:
   - 06-halting-problem
   - 07-reductions
   - 08-computably-enumerable
-  - 09-incompleteness
+  - 09-incompleteness-theorems
   - 10-arithmetical-hierarchy
   - 11-turing-degrees
   - 12-kolmogorov-complexity
   - 13-hilberts-tenth-problem
   - 14-time
 source: content/F5-computability/volume.yaml
-source_hash: "b8e72e09"
+source_hash: "b4f74409"
 translator: agent
 reviewed_by: ""

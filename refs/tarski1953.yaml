@@ -1,0 +1,10 @@
+key: tarski1953
+type: book
+authors: [Alfred Tarski, Andrzej Mostowski, Raphael M. Robinson]
+last_names: [Tarski, Mostowski, Robinson]
+title: Undecidable Theories
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+year: 1953
+open: false
+note: Introduces essentially undecidable theories and the finite theory now called Robinson arithmetic, and carries undecidability through interpretations to rings, fields and groups.
