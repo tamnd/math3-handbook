@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="182.31pt" viewBox="0 0 376.53 182.31">
-<!-- figure c5-kmc-dendrogram from figs/C5/c5-kmc-dendrogram.py, function dendro; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-dendrogram", "source": "figs/C5/c5-kmc-dendrogram.py", "function": "dendro", "labels": [], "sha256": "031eddd007c5916563128758e02d76140554ff71df6a20ac6078fc22013cfe8a", "alt": "A tree drawn upside down over 150 leaves, with the square root of the merge height going up to about 23. The last merge joins a left branch of 50 leaves, all setosa (filled dots), to a right branch of 100 leaves. A dashed line near height 6.6 cuts the right branch into two clusters: 64 leaves with 49 versicolor (hollow dots) and 15 virginica (crosses), and 36 leaves with 35 virginica and one versicolor."}</metadata>
+<!-- figure c5-kmc-dendrogram from figs/C5/c5-kmc-dendrogram.py, function dendro; fig:kmc-dendrogram -->
+<metadata id="m3-figure">{"name": "c5-kmc-dendrogram", "source": "figs/C5/c5-kmc-dendrogram.py", "function": "dendro", "labels": ["fig:kmc-dendrogram"], "sha256": "031eddd007c5916563128758e02d76140554ff71df6a20ac6078fc22013cfe8a", "alt": "A tree drawn upside down over 150 leaves, with the square root of the merge height going up to about 23. The last merge joins a left branch of 50 leaves, all setosa (filled dots), to a right branch of 100 leaves. A dashed line near height 6.6 cuts the right branch into two clusters: 64 leaves with 49 versicolor (hollow dots) and 15 virginica (crosses), and 36 leaves with 35 virginica and one versicolor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.53pt" height="206.18pt" viewBox="0 0 302.53 206.18">
-<!-- figure c5-kmc-voronoi from figs/C5/c5-kmc-voronoi.py, function voronoi; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-voronoi", "source": "figs/C5/c5-kmc-voronoi.py", "function": "voronoi", "labels": [], "sha256": "929202aa166aeb334936ca034406d6920f3169ddc94ed9b60fca9b7e10a422c5", "alt": "A rectangle cut into three convex cells by straight borders. Each cell holds one large dot, its centre: lower left, lower right and top. The sixty points carry the mark of their cell: 20 filled dots in the lower left cell, 25 hollow dots in the right cell, 15 crosses in the top cell. A small hollow square in each cell marks the mean of its points, a little away from the centre."}</metadata>
+<!-- figure c5-kmc-voronoi from figs/C5/c5-kmc-voronoi.py, function voronoi; fig:kmc-voronoi -->
+<metadata id="m3-figure">{"name": "c5-kmc-voronoi", "source": "figs/C5/c5-kmc-voronoi.py", "function": "voronoi", "labels": ["fig:kmc-voronoi"], "sha256": "929202aa166aeb334936ca034406d6920f3169ddc94ed9b60fca9b7e10a422c5", "alt": "A rectangle cut into three convex cells by straight borders. Each cell holds one large dot, its centre: lower left, lower right and top. The sixty points carry the mark of their cell: 20 filled dots in the lower left cell, 25 hollow dots in the right cell, 15 crosses in the top cell. A small hollow square in each cell marks the mean of its points, a little away from the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

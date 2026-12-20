@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="169.85pt" viewBox="0 0 362.06 169.85">
-<!-- figure c5-kmc-mst from figs/C5/c5-kmc-mst.py, function mst_figure; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-mst", "source": "figs/C5/c5-kmc-mst.py", "function": "mst_figure", "labels": [], "sha256": "d1648d113833d3713326a5a8b1f392da9f0c57fb98a207c16f9d09042a19b9b2", "alt": "Two panels of the same 36 points in three loose groups: lower left, lower right and top. Left: a tree of 35 grey segments joins all points with short edges inside the groups and two longer edges between them. Right: the two long edges are dashed, and the three pieces that remain carry three marks: filled dots, hollow dots and crosses, one mark for each group."}</metadata>
+<!-- figure c5-kmc-mst from figs/C5/c5-kmc-mst.py, function mst_figure; fig:kmc-mst -->
+<metadata id="m3-figure">{"name": "c5-kmc-mst", "source": "figs/C5/c5-kmc-mst.py", "function": "mst_figure", "labels": ["fig:kmc-mst"], "sha256": "d1648d113833d3713326a5a8b1f392da9f0c57fb98a207c16f9d09042a19b9b2", "alt": "Two panels of the same 36 points in three loose groups: lower left, lower right and top. Left: a tree of 35 grey segments joins all points with short edges inside the groups and two longer edges between them. Right: the two long edges are dashed, and the three pieces that remain carry three marks: filled dots, hollow dots and crosses, one mark for each group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

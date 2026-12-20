@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.2pt" height="171.01pt" viewBox="0 0 342.2 171.01">
-<!-- figure c5-kmc-rings from figs/C5/c5-kmc-rings.py, function rings_figure; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-rings", "source": "figs/C5/c5-kmc-rings.py", "function": "rings_figure", "labels": [], "sha256": "07f19087d0e9218be87696919fd67f4e415d4c79a9f11243fb956b274fa6af3a", "alt": "Two panels of the same points on two circles, one inside the other. Left: the two k-means clusters are the left and the right half of the plane, each with half of each circle, and two large dots mark their centres. Right: the inner circle is one cluster and the outer circle the other."}</metadata>
+<!-- figure c5-kmc-rings from figs/C5/c5-kmc-rings.py, function rings_figure; fig:kmc-rings -->
+<metadata id="m3-figure">{"name": "c5-kmc-rings", "source": "figs/C5/c5-kmc-rings.py", "function": "rings_figure", "labels": ["fig:kmc-rings"], "sha256": "07f19087d0e9218be87696919fd67f4e415d4c79a9f11243fb956b274fa6af3a", "alt": "Two panels of the same points on two circles, one inside the other. Left: the two k-means clusters are the left and the right half of the plane, each with half of each circle, and two large dots mark their centres. Right: the inner circle is one cluster and the outer circle the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.44pt" height="175.67pt" viewBox="0 0 362.44 175.67">
-<!-- figure c5-kmc-opening from figs/C5/c5-kmc-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-opening", "source": "figs/C5/c5-kmc-opening.py", "function": "opening", "labels": [], "sha256": "73d8580c79fb525f23d137deb8c29429b2a8bd2fa77409672143e8400e3c40ae", "alt": "Two scatter plots of the same 342 penguins, bill length across and bill depth up. On the left all birds are grey dots, and two or three loose clouds show. On the right each bird has the mark of its cluster: filled dots at short bills, hollow dots at long and deep bills, crosses at long and shallow bills. Rings mark 29 birds, most of them where the filled and hollow dots meet."}</metadata>
+<!-- figure c5-kmc-opening from figs/C5/c5-kmc-opening.py, function opening; fig:kmc-opening -->
+<metadata id="m3-figure">{"name": "c5-kmc-opening", "source": "figs/C5/c5-kmc-opening.py", "function": "opening", "labels": ["fig:kmc-opening"], "sha256": "73d8580c79fb525f23d137deb8c29429b2a8bd2fa77409672143e8400e3c40ae", "alt": "Two scatter plots of the same 342 penguins, bill length across and bill depth up. On the left all birds are grey dots, and two or three loose clouds show. On the right each bird has the mark of its cluster: filled dots at short bills, hollow dots at long and deep bills, crosses at long and shallow bills. Rings mark 29 birds, most of them where the filled and hollow dots meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

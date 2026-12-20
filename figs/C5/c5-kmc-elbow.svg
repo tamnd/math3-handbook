@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.81pt" height="132.7pt" viewBox="0 0 385.81 132.7">
-<!-- figure c5-kmc-elbow from figs/C5/c5-kmc-elbow.py, function elbow; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-elbow", "source": "figs/C5/c5-kmc-elbow.py", "function": "elbow", "labels": [], "sha256": "8900dc713b7c1dc657e44dd6437cd946a7910d693edaccf6630b85b892c39af1", "alt": "Three small plots against k from 1 to 8. Left: the within-cluster sum of squares falls from 1364 at k = 1 to 564 at k = 2 and 378 at k = 3, then slowly to 171; the bend is at k = 2 or 3. Middle: the mean silhouette is largest, 0.53, at k = 2 and falls to 0.29 at k = 8. Right: the gap statistic rises from 0.52 to a flat top near 1.58 at k = 5 to 8, with short error bars. Rings mark k = 2 in the middle plot and k = 5, the choice of the gap rule, on the right."}</metadata>
+<!-- figure c5-kmc-elbow from figs/C5/c5-kmc-elbow.py, function elbow; fig:kmc-elbow -->
+<metadata id="m3-figure">{"name": "c5-kmc-elbow", "source": "figs/C5/c5-kmc-elbow.py", "function": "elbow", "labels": ["fig:kmc-elbow"], "sha256": "8900dc713b7c1dc657e44dd6437cd946a7910d693edaccf6630b85b892c39af1", "alt": "Three small plots against k from 1 to 8. Left: the within-cluster sum of squares falls from 1364 at k = 1 to 564 at k = 2 and 378 at k = 3, then slowly to 171; the bend is at k = 2 or 3. Middle: the mean silhouette is largest, 0.53, at k = 2 and falls to 0.29 at k = 8. Right: the gap statistic rises from 0.52 to a flat top near 1.58 at k = 5 to 8, with short error bars. Rings mark k = 2 in the middle plot and k = 5, the choice of the gap rule, on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

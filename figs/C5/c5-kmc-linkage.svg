@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.14pt" height="204.41pt" viewBox="0 0 175.14 204.41">
-<!-- figure c5-kmc-linkage from figs/C5/c5-kmc-linkage.py, function linkage; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-linkage", "source": "figs/C5/c5-kmc-linkage.py", "function": "linkage", "labels": [], "sha256": "1fca3d3dcd3bf444904b295831e82a6737af7ee96fa9cdbb38435ba66f543632", "alt": "Three panels of the same points: two long horizontal strips on the left and a round group on the right. Single linkage gives the lower strip, the upper strip and the round group a mark each. Complete linkage cuts both strips across into a left part and a middle part, and joins their right ends to the round group. Ward linkage cuts both strips across in the middle and keeps the round group whole."}</metadata>
+<!-- figure c5-kmc-linkage from figs/C5/c5-kmc-linkage.py, function linkage; fig:kmc-linkage -->
+<metadata id="m3-figure">{"name": "c5-kmc-linkage", "source": "figs/C5/c5-kmc-linkage.py", "function": "linkage", "labels": ["fig:kmc-linkage"], "sha256": "1fca3d3dcd3bf444904b295831e82a6737af7ee96fa9cdbb38435ba66f543632", "alt": "Three panels of the same points: two long horizontal strips on the left and a round group on the right. Single linkage gives the lower strip, the upper strip and the round group a mark each. Complete linkage cuts both strips across into a left part and a middle part, and joins their right ends to the round group. Ward linkage cuts both strips across in the middle and keeps the round group whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

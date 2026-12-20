@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.31pt" height="162.65pt" viewBox="0 0 344.31 162.65">
-<!-- figure c5-kmc-local-min from figs/C5/c5-kmc-local-min.py, function local_min; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-local-min", "source": "figs/C5/c5-kmc-local-min.py", "function": "local_min", "labels": [], "sha256": "24dbf47d0eaff61028b4437b2d658117b7c80b1437d30c020803082d79a03f87", "alt": "Two panels of the same 100 points in four round groups at the corners of a rectangle. Left: two centres split the lower left group, one centre sits in the upper left group, and one centre sits in the empty middle of the right side, so that the two right groups form one cluster; the cost is 377.35. Right: one centre in each group, with cost 76.67."}</metadata>
+<!-- figure c5-kmc-local-min from figs/C5/c5-kmc-local-min.py, function local_min; fig:kmc-local-min -->
+<metadata id="m3-figure">{"name": "c5-kmc-local-min", "source": "figs/C5/c5-kmc-local-min.py", "function": "local_min", "labels": ["fig:kmc-local-min"], "sha256": "a9978dced3a88d08f904208aa78661cdf2e85260703b6daf9f852d7789228aff", "alt": "Two panels of the same 100 points in four round groups at the corners of a rectangle. Left: two centres split the lower left group, one centre sits in the upper left group, and one centre sits in the empty middle of the right side, so that the two right groups form one cluster; the cost is 377.35. Right: one centre in each group, with cost 76.67."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

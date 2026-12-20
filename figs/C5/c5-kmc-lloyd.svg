@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.04pt" height="92.74pt" viewBox="0 0 385.04 92.74">
-<!-- figure c5-kmc-lloyd from figs/C5/c5-kmc-lloyd.py, function lloyd; no label -->
-<metadata id="m3-figure">{"name": "c5-kmc-lloyd", "source": "figs/C5/c5-kmc-lloyd.py", "function": "lloyd", "labels": [], "sha256": "27541aa0bfbd9445b187dea8e47c8b224cb5646f26cc28bcd113a2074b828bca", "alt": "Four small panels of the same 90 points in three round groups: lower left, lower right and top. Three centres start in a column at the far left. In panel 1 the clusters cut across the groups: the crosses take the top group and part of the lower right one, and the objective is 294.04. In panels 2 and 3 the centres move out toward the groups, and the objective falls to 89.22 and 65.93. In panel 4 each centre sits in its own group and the objective is 64.14."}</metadata>
+<!-- figure c5-kmc-lloyd from figs/C5/c5-kmc-lloyd.py, function lloyd; fig:kmc-lloyd -->
+<metadata id="m3-figure">{"name": "c5-kmc-lloyd", "source": "figs/C5/c5-kmc-lloyd.py", "function": "lloyd", "labels": ["fig:kmc-lloyd"], "sha256": "27541aa0bfbd9445b187dea8e47c8b224cb5646f26cc28bcd113a2074b828bca", "alt": "Four small panels of the same 90 points in three round groups: lower left, lower right and top. Three centres start in a column at the far left. In panel 1 the clusters cut across the groups: the crosses take the top group and part of the lower right one, and the objective is 294.04. In panels 2 and 3 the centres move out toward the groups, and the objective falls to 89.22 and 65.93. In panel 4 each centre sits in its own group and the objective is 64.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
