@@ -4060,6 +4060,97 @@
   home: F6/07-adjoint-functor-theorems/06-aft-special
   prerequisites: [well-powered-category, coseparating-set, left-adjoint, preserves-limits, complete-category]
   mathlib: CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating
+# F6 Chapter 8: Monads and their algebras
+- id: monad
+  term:
+    en: monad
+    vi: đơn tử
+  forms:
+    en: [monads]
+    vi: [các đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [functor, natural-transformation]
+  mathlib: CategoryTheory.Monad
+- id: comonad
+  term:
+    en: comonad
+    vi: đối đơn tử
+  forms:
+    en: [comonads]
+    vi: [các đối đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Comonad
+- id: monad-algebra
+  term:
+    en: algebra for a monad
+    vi: đại số trên một đơn tử
+  forms:
+    en: [algebra, algebras, algebras for a monad, T-algebra]
+    vi: [đại số, các đại số, các đại số trên một đơn tử]
+  home: F6/08-monads/03-mnd-algebras
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: kleisli-category
+  term:
+    en: Kleisli category
+    vi: phạm trù Kleisli
+  forms:
+    en: [Kleisli categories]
+    vi: [các phạm trù Kleisli]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Kleisli
+- id: eilenberg-moore-category
+  term:
+    en: Eilenberg-Moore category
+    vi: phạm trù Eilenberg-Moore
+  forms:
+    en: [Eilenberg-Moore categories]
+    vi: [các phạm trù Eilenberg-Moore]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad-algebra]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: comparison-functor
+  term:
+    en: comparison functor
+    vi: hàm tử so sánh
+  forms:
+    en: [comparison functors]
+    vi: [các hàm tử so sánh]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [eilenberg-moore-category, adjunction]
+  mathlib: CategoryTheory.Monad.comparison
+- id: split-coequalizer
+  term:
+    en: split coequalizer
+    vi: bộ đối cân bằng chẻ
+  forms:
+    en: [split coequalizers]
+    vi: [các bộ đối cân bằng chẻ]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [coequalizer, split-epimorphism]
+  mathlib: CategoryTheory.IsSplitCoequalizer
+- id: monadic-functor
+  term:
+    en: monadic functor
+    vi: hàm tử đơn tử
+  forms:
+    en: [monadic, monadic functors]
+    vi: [có tính đơn tử, các hàm tử đơn tử]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [comparison-functor, equivalence-of-categories]
+  mathlib: CategoryTheory.MonadicRightAdjoint
+- id: beck-monadicity-theorem
+  term:
+    en: Beck's monadicity theorem
+    vi: định lý đơn tử của Beck
+  forms:
+    en: [Beck's theorem, monadicity theorem]
+    vi: [định lý Beck]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [monadic-functor, split-coequalizer, creates-limits]
+  mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

@@ -5054,6 +5054,15 @@ symbols:
     meaning: the comma category of the morphisms from X to the values of a functor G
     concept: comma-category
     volume: F6
+  # F6 Category Theory, Chapter 8
+  - latex: '\mathcal{C}_T'
+    meaning: the Kleisli category of a monad T on a category C
+    concept: kleisli-category
+    volume: F6
+  - latex: '\mathcal{C}^T'
+    meaning: the Eilenberg-Moore category of the algebras for a monad T on a category C
+    concept: eilenberg-moore-category
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel

@@ -1,0 +1,12 @@
+key: eilenbergmoore1965
+type: article
+authors: [Samuel Eilenberg, John C. Moore]
+title: Adjoint functors and triples
+journal: Illinois Journal of Mathematics
+volume: 9
+number: 3
+year: 1965
+pages: 381-398
+doi: 10.1215/ijm/1256068141
+open: true
+note: Shows that every adjunction gives a monad, called a triple there, and that every monad comes from an adjunction through the category of its algebras.

@@ -1,0 +1,5 @@
+title: Monads and their algebras
+budget: 32
+concepts: [monad, comonad, monad-algebra, kleisli-category, eilenberg-moore-category, comparison-functor, split-coequalizer, monadic-functor, beck-monadicity-theorem]
+figures: [f6-mnd-list, f6-mnd-power-set, f6-mnd-laws, f6-mnd-closure, f6-mnd-algebra, f6-mnd-kleisli, f6-mnd-adjunctions, f6-mnd-split, f6-mnd-ultrafilter]
+sources: [godement1958, eilenbergmoore1965, kleisli1965, beck1967, manes1969, moggi1991, wadler1995, maclane1998, riehl2016, mathlib2026]

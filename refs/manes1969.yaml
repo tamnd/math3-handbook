@@ -1,0 +1,11 @@
+key: manes1969
+type: incollection
+authors: [Ernest G. Manes]
+title: A triple theoretic construction of compact algebras
+booktitle: Seminar on Triples and Categorical Homology Theory
+series: Lecture Notes in Mathematics 80
+publisher: Springer
+year: 1969
+pages: 91-118
+open: false
+note: Shows that the algebras for the ultrafilter monad on sets are the compact Hausdorff spaces.

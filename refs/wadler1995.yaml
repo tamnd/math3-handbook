@@ -1,0 +1,12 @@
+key: wadler1995
+type: incollection
+authors: [Philip Wadler]
+title: Monads for functional programming
+booktitle: Advanced Functional Programming
+series: Lecture Notes in Computer Science 925
+publisher: Springer
+year: 1995
+pages: 24-52
+doi: 10.1007/3-540-59451-5_2
+open: false
+note: Lecture notes that teach monads to programmers through an evaluator with exceptions, state and output, written with bind and return.
