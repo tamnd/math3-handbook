@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.86pt" height="162.12pt" viewBox="0 0 159.86 162.12">
 <!-- figure f3-crd-pairing from figs/F3/f3-crd-pairing.py, function pairing; fig:crd-pairing -->
-<metadata id="m3-figure">{"name": "f3-crd-pairing", "source": "figs/F3/f3-crd-pairing.py", "function": "pairing", "labels": ["fig:crd-pairing"], "sha256": "4fbc6e775244773b4405498a9a7b11f4f08655bc874c99b7d0b40c8a476384aa", "alt": "Dots for the pairs (x, y) with x + y at most 4, x to the right and y upward. A path in the accent colour runs along each diagonal from the x-axis up to the y-axis, then jumps to the start of the next diagonal. Each dot carries its place, from 0 at the corner to 14 at (0, 4)."}</metadata>
+<metadata id="m3-figure">{"name": "f3-crd-pairing", "source": "figs/F3/f3-crd-pairing.py", "function": "pairing", "labels": ["fig:crd-pairing"], "sha256": "2b72a01bceb1423c9167630029d309a9abe58595201e59bb57468aa9d66e27e1", "alt": "Dots for the pairs (x, y) with x + y at most 4, x to the right and y upward. A path in the accent colour runs along each diagonal from the x-axis up to the y-axis, then jumps to the start of the next diagonal. Each dot carries its place, from 0 at the corner to 14 at (0, 4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,7 +86,7 @@
 <use xlink:href="#glyph-0-3" x="80.637" y="137.725"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="51.626" y="108.769"/>
+<use xlink:href="#glyph-0-4" x="43.34" y="118.047"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="22.614" y="79.696"/>
@@ -98,7 +98,7 @@
 <use xlink:href="#glyph-0-7" x="80.637" y="108.693"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="51.626" y="79.702"/>
+<use xlink:href="#glyph-0-8" x="43.34" y="89.035"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="22.614" y="50.677"/>

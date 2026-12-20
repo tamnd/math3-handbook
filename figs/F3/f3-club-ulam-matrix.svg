@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.12pt" height="177.87pt" viewBox="0 0 249.12 177.87">
 <!-- figure f3-club-ulam-matrix from figs/F3/f3-club-ulam-matrix.py, function ulam_matrix; fig:club-ulam-matrix -->
-<metadata id="m3-figure">{"name": "f3-club-ulam-matrix", "source": "figs/F3/f3-club-ulam-matrix.py", "function": "ulam_matrix", "labels": ["fig:club-ulam-matrix"], "sha256": "3030eec0246829770952dc44b81e24f9ac6e75e8df8f688cda2ffa54a5e6ca5f", "alt": "A grid of cells with five rows n = 0 to 4, from the bottom, and seven columns alpha = 0 to 6, with dots to the right and above for more rows and columns. Each cell stands for the set A alpha n. In each column one cell is in colour. The coloured cells of the columns 0 and 4 are both in row 2, and a double arrow labelled disjoint joins them."}</metadata>
+<metadata id="m3-figure">{"name": "f3-club-ulam-matrix", "source": "figs/F3/f3-club-ulam-matrix.py", "function": "ulam_matrix", "labels": ["fig:club-ulam-matrix"], "sha256": "36bb6ced0f96430058c675bb8de085d069b4fd1f4112ae92e6cc1ed014a850a5", "alt": "A grid of cells with five rows n = 0 to 4, from the bottom, and seven columns alpha = 0 to 6, with dots to the right and above for more rows and columns. Each cell stands for the set A alpha n. In each column one cell is in colour. The coloured cells of the columns 0 and 4 are both in row 2, and a double arrow labelled disjoint joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,6 +215,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-1" x="123.015" y="9.724"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 106.85 79.57 L 84.51 79.57 C 83.96 79.57 83.52 80.02 83.52 80.57 L 83.52 87.96 C 83.52 88.51 83.96 88.95 84.51 88.95 L 106.85 88.95 C 107.4 88.95 107.84 88.51 107.84 87.96 L 107.84 80.57 C 107.84 80.02 107.4 79.57 106.85 79.57 Z M 106.85 79.57 "/>
 <g fill="#962c8d">
 <use xlink:href="#glyph-2-0" x="85.005" y="85.912"/>
 <use xlink:href="#glyph-2-1" x="88.521" y="85.912"/>

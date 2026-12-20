@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.01pt" height="145.54pt" viewBox="0 0 337.01 145.54">
 <!-- figure f3-cum-transitive-closure from figs/F3/f3-cum-transitive-closure.py, function transitive_closure; fig:cum-transitive-closure -->
-<metadata id="m3-figure">{"name": "f3-cum-transitive-closure", "source": "figs/F3/f3-cum-transitive-closure.py", "function": "transitive_closure", "labels": ["fig:cum-transitive-closure"], "sha256": "63551fe3d31b1adfb07476a2cda1211f8cbbd37b20c9b12c00c180ff856ae6f7", "alt": "On the left, a tree with the root x at the top. Its two children are {{empty}} and 2. Below {{empty}} hangs {empty} and below that the empty set; below 2 hang the empty set and {empty}, which has the empty set below it. All nodes below the root are in colour. On the right, the text TC(x) = {{{empty}}, 2, {empty}, empty}."}</metadata>
+<metadata id="m3-figure">{"name": "f3-cum-transitive-closure", "source": "figs/F3/f3-cum-transitive-closure.py", "function": "transitive_closure", "labels": ["fig:cum-transitive-closure"], "sha256": "79ef6e7fd39cc5c10a18e8b11ad58d86a01726796032c7b889f88a1f85da77d2", "alt": "On the left, a tree with the root x at the top. Its two children are {{empty}} and 2. Below {{empty}} hangs {empty} and below that the empty set; below 2 hang the empty set and {empty}, which has the empty set below it. All nodes below the root are in colour. On the right, the text TC(x) = {{{empty}}, 2, {empty}, empty}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,11 +63,11 @@
 <use xlink:href="#glyph-0-0" x="71.368" y="6.964"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-1" x="7.704" y="55.317"/>
-<use xlink:href="#glyph-0-1" x="10.286" y="55.317"/>
-<use xlink:href="#glyph-0-2" x="12.868" y="55.317"/>
-<use xlink:href="#glyph-0-3" x="17.969" y="55.317"/>
-<use xlink:href="#glyph-0-3" x="20.551" y="55.317"/>
+<use xlink:href="#glyph-0-1" x="7.054" y="62.174"/>
+<use xlink:href="#glyph-0-1" x="9.636" y="62.174"/>
+<use xlink:href="#glyph-0-2" x="12.218" y="62.174"/>
+<use xlink:href="#glyph-0-3" x="17.319" y="62.174"/>
+<use xlink:href="#glyph-0-3" x="19.901" y="62.174"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-0-1" x="7.704" y="98.184"/>
@@ -81,7 +81,7 @@
 <use xlink:href="#glyph-0-4" x="104.175" y="55.568"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-2" x="72.018" y="98.18"/>
+<use xlink:href="#glyph-0-2" x="71.368" y="104.116"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-0-1" x="136.332" y="98.184"/>

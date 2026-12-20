@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.5pt" height="102.66pt" viewBox="0 0 259.5 102.66">
 <!-- figure f3-crd-exponent-tree from figs/F3/f3-crd-exponent-tree.py, function exponent_tree; fig:crd-exponent-tree -->
-<metadata id="m3-figure">{"name": "f3-crd-exponent-tree", "source": "figs/F3/f3-crd-exponent-tree.py", "function": "exponent_tree", "labels": ["fig:crd-exponent-tree"], "sha256": "d24a007a639b8234b4b6fc87ffc23de13c0981e994ef223f2a59cdcb9ed86580", "alt": "A binary tree of depth 3. The root branches by the value f(0), the next level by f(1) and the last by f(2), with edges labelled 0 and 1. The 8 leaves carry the strings 000, 001, 010, 011, 100, 101, 110 and 111, the functions from 3 to 2 written as their lists of values."}</metadata>
+<metadata id="m3-figure">{"name": "f3-crd-exponent-tree", "source": "figs/F3/f3-crd-exponent-tree.py", "function": "exponent_tree", "labels": ["fig:crd-exponent-tree"], "sha256": "1dd0ed63dfad09a8a03570b13ff8e70d51fc47cea5a02081f9beb6cb0ab456dc", "alt": "A binary tree of depth 3. The root branches by the value f(0), the next level by f(1) and the last by f(2), with edges labelled 0 and 1. The 8 leaves carry the strings 000, 001, 010, 011, 100, 101, 110 and 111, the functions from 3 to 2 written as their lists of values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,10 +60,10 @@
 <path fill="#962c8d" d="M 222.49 90.06 C 222.49 89.18 221.78 88.47 220.9 88.47 C 220.02 88.47 219.31 89.18 219.31 90.06 C 219.31 90.94 220.02 91.65 220.9 91.65 C 221.78 91.65 222.49 90.94 222.49 90.06 Z M 222.49 90.06 "/>
 <path fill="#962c8d" d="M 251.39 90.06 C 251.39 89.18 250.68 88.47 249.8 88.47 C 248.93 88.47 248.21 89.18 248.21 90.06 C 248.21 90.94 248.93 91.65 249.8 91.65 C 250.68 91.65 251.39 90.94 251.39 90.06 Z M 251.39 90.06 "/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="112.688" y="19.9"/>
+<use xlink:href="#glyph-0-0" x="113.309" y="14.531"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="181.453" y="19.921"/>
+<use xlink:href="#glyph-0-1" x="180.803" y="14.587"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.655" y="19.769"/>
@@ -76,16 +76,16 @@
 <use xlink:href="#glyph-1-3" x="14.855" y="19.769"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="69.347" y="48.803"/>
+<use xlink:href="#glyph-0-0" x="69.969" y="43.406"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="109.21" y="48.824"/>
+<use xlink:href="#glyph-0-1" x="108.56" y="43.462"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="184.903" y="48.803"/>
+<use xlink:href="#glyph-0-0" x="185.553" y="43.406"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="224.794" y="48.824"/>
+<use xlink:href="#glyph-0-1" x="224.144" y="43.462"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.655" y="48.672"/>

@@ -30,4 +30,4 @@ def ulam_matrix(c):
     c.label((COLS - 0.1, 2), r"\cdots", pos="right", color="muted")
     c.label((3, ROWS - 0.3), r"\vdots", pos="above", color="muted")
     c.arrow((0.45, 2), (3.55, 2), both=True, color="accent", width=0.6)
-    c.text((2, 2.2), "disjoint", pos="center", size="scriptsize", color="accent")
+    c.text((2, 2.2), "disjoint", pos="center", size="scriptsize", color="accent", halo=True)

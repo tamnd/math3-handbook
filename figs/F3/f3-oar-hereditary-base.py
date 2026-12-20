@@ -51,11 +51,13 @@ ALT = ("A tree for 35 written as 2 to the power 2 squared plus 1, plus 2, plus 1
 def hereditary_base(c):
     for i, j in EDGES:
         c.segment(NODES[i][:2], NODES[j][:2], color="muted")
-    for x, y, lab in NODES:
+    for k, (x, y, lab) in enumerate(NODES):
         leaf = lab == "1"
         c.point((x, y), r=1.6, hollow=leaf, color="ink" if leaf else "accent")
+        # a node with two children has an edge down to the right, so its label goes to the left
+        fork = sum(1 for i, _ in EDGES if i == k) >= 2
         if lab not in (r"\bullet",):
-            c.label((x, y), "1" if leaf else "b", pos="right", size="footnotesize")
+            c.label((x, y), "1" if leaf else "b", pos="left" if fork else "right", size="footnotesize")
     c.label(NODES[0][:2], r"b^{b^b + 1} + b + 1", pos="above")
     rows = [(r"b = 2:", r"2^{2^2 + 1} + 2 + 1 = 35"),
             (r"b = 3:", r"3^{3^3 + 1} + 3 + 1 = 3^{28} + 4"),

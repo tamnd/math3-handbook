@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.74pt" height="165.95pt" viewBox="0 0 370.74 165.95">
 <!-- figure f3-oar-hereditary-base from figs/F3/f3-oar-hereditary-base.py, function hereditary_base; fig:oar-hereditary-base -->
-<metadata id="m3-figure">{"name": "f3-oar-hereditary-base", "source": "figs/F3/f3-oar-hereditary-base.py", "function": "hereditary_base", "labels": ["fig:oar-hereditary-base"], "sha256": "98e5bfb60b828d6bc39d58535e0c71a2735c95dcbe9fc855dfa081d1c1e6a6d6", "alt": "A tree for 35 written as 2 to the power 2 squared plus 1, plus 2, plus 1. The root has three children: a power of the base, the base itself, and 1. Below the first power hangs its exponent, a power of the base plus 1, and so on. To the right, three readings of the same tree: with base 2 it is 35, with base 3 it is 3 to the 28 plus 4, about 2.3 times 10 to the 13, and with omega it is omega to the omega to the omega plus 1, plus omega plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-oar-hereditary-base", "source": "figs/F3/f3-oar-hereditary-base.py", "function": "hereditary_base", "labels": ["fig:oar-hereditary-base"], "sha256": "1ab2cbc375c6e35f96583263f85f4fcc80ffbec0140bfaf7f92777160516e1a0", "alt": "A tree for 35 written as 2 to the power 2 squared plus 1, plus 2, plus 1. The root has three children: a power of the base, the base itself, and 1. Below the first power hangs its exponent, a power of the base plus 1, and so on. To the right, three readings of the same tree: with base 2 it is 35, with base 3 it is 3 to the 28 plus 4, about 2.3 times 10 to the 13, and with omega it is omega to the omega to the omega plus 1, plus omega plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,7 +99,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 5.9 -158.04 C 5.9 -157.15 5.19 -156.44 4.31 -156.44 C 3.43 -156.44 2.71 -157.15 2.71 -158.04 C 2.71 -158.91 3.43 -159.63 4.31 -159.63 C 5.19 -159.63 5.9 -158.91 5.9 -158.04 Z M 5.9 -158.04 " transform="matrix(0.999, 0, 0, -0.999, -0.423, 2.033)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="36.452" y="55.194"/>
+<use xlink:href="#glyph-0-0" x="25.22" y="55.194"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="126.022" y="55.194"/>

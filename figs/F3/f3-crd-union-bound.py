@@ -27,6 +27,6 @@ def union_bound(c):
         c.label((COLS - 0.6, n), r"\cdots", pos="right", size="footnotesize")
     for k in range(1, COLS):
         c.label((k, ROWS - 0.6), r"\vdots", pos="above", size="footnotesize")
-    c.label((2, 0), "f_0(2)", pos="below", size="scriptsize")
-    c.label((3, 2), "f_2(3)", pos="below", size="scriptsize")
+    c.label((2, 0), "f_0(2)", pos="above", size="scriptsize")
+    c.label((3, 2), "f_2(3)", pos="above", size="scriptsize")
     c.label((0, ROWS - 0.6), r"\text{start of } f_n", pos="above", size="scriptsize", color="accent")
