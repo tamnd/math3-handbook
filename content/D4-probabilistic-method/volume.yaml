@@ -1,0 +1,21 @@
+code: D4
+title: Probabilistic Method
+slug: probabilistic-method
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [D3, P3]
+lean_lib: D4
+chapters:
+  - 01-first-moment
+  - 02-alterations
+  - 03-second-moment
+  - 04-random-graphs
+  - 05-local-lemma
+  - 06-dependent-random-choice
+  - 07-exposure-martingales
+  - 08-correlation-inequalities
+  - 09-janson
+  - 10-discrepancy
+  - 11-derandomization
+  - 12-thresholds
