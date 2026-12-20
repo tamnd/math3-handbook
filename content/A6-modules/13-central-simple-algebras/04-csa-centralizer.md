@@ -17,10 +17,6 @@ The set $C_A(B)$ is a subalgebra of $A$. Also $C_A(A)$ is the center of $A$, $C_
 
 **The complex numbers in $M_2(\mathbb{R})$.** The matrices $\begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ form a subfield $K \cong \mathbb{C}$ of $M_2(\mathbb{R})$. A matrix $\begin{bmatrix} p & q \\ r & s \end{bmatrix}$ commutes with $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ exactly when $s = p$ and $q = -r$. So $C(K) = K$, and again $2 \cdot 2 = 4$.
 
-**Diagonal matrices in $M_2(\mathbb{C})$.** A complex matrix commutes with $\operatorname{diag}(\mathrm{i}, -\mathrm{i})$ exactly when it is diagonal, where $\mathrm{i}$ is the complex number. So the centralizer of the diagonal algebra $\mathbb{C} \times \mathbb{C}$ in $M_2(\mathbb{C})$ is itself, of dimension $2$ over $\mathbb{C}$. @sec:csa-splitting shows that this is the case $\mathbb{C} \subseteq \mathbb{H}$ above after the tensor product with $\mathbb{C}$.
-
-**A subalgebra that is not simple.** Let $T$ be the algebra of upper triangular matrices in $M_2(k)$. A matrix that commutes with $E_{11}$ is diagonal, and a diagonal matrix that commutes with $E_{12}$ is scalar. So $C(T) = k$, and $\dim T \cdot \dim C(T) = 3 \neq 4$. Also $C(C(T)) = M_2(k) \neq T$. The algebra $T$ is not simple, since its strictly upper triangular matrices form an ideal.
-
 ## The theorem
 
 ::: lemma lem:csa-centralizer-tensor (Centralizers in a tensor product)
@@ -54,8 +50,6 @@ For part 2, $B \subseteq C_A(C)$. Part 1 for the simple subalgebra $C$ gives $\d
 For part 3, the center of $C$ is now $k$. By @lem:csa-commuting, $b \otimes c \mapsto bc$ is a homomorphism $B \otimes C \to A$. Its domain is simple by @thm:csa-tensor, so it is injective. By part 1 both sides have dimension $\dim A$.
 :::
 
-For $B = \mathbb{C}$ in $\mathbb{H}$ the theorem gives $C = \mathbb{C}$, as computed above. For $B = M_2(k)$ embedded in $M_4(k) \cong M_2(k) \otimes M_2(k)$ as $M_2(k) \otimes 1$, part 3 gives $C = 1 \otimes M_2(k)$.
-
 ## Maximal subfields
 
 A subfield of $A$ is a subalgebra that is a field. It contains $k$, since it is a subalgebra.
@@ -76,7 +70,7 @@ So $k \subset K \subset D$ has dimensions $1$, $n$ and $n^2$ over $k$, as in @fi
 Left: a maximal subfield $K$ of a central division algebra $D$ of degree $n$, with $C_D(K) = K$ and the dimensions $1$, $n$, $n^2$ over $k$. Right: the case $\mathbb{R} \subset \mathbb{C} \subset \mathbb{H}$, with dimensions $1$, $2$, $4$, and $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$.
 :::
 
-**The subfields of the quaternions.** Let $w \in P$ with $N(w) = 1$. Then $w^2 = -1$, so $\mathbb{R} + \mathbb{R}w$ is a subfield isomorphic to $\mathbb{C}$. Each subfield $K \neq \mathbb{R}$ of $\mathbb{H}$ has degree $2$ by @prop:csa-maximal-subfield. It contains some $x = x_0 + v$ with $v \in P$, $v \neq 0$, and then $K = \mathbb{R} + \mathbb{R}w$ with $w = v/\sqrt{N(v)}$. The unit vectors $w$ and $-w$ give the same field. So the subfields of $\mathbb{H}$ isomorphic to $\mathbb{C}$ match the lines through $0$ in $P = \mathbb{R}^3$ (@fig:csa-maximal-subfields). By @prop:csa-rotations, the rotation that maps one line to another is a conjugation, so all these subfields are conjugate in $\mathbb{H}$.
+**The subfields of the quaternions.** Let $w \in P$ with $N(w) = 1$. Then $w^2 = -1$, so $\mathbb{R} + \mathbb{R}w \cong \mathbb{C}$ is a subfield. A subfield $K \neq \mathbb{R}$ has degree $2$ by @prop:csa-maximal-subfield, and it contains some $x_0 + v$ with $0 \neq v \in P$. So $K = \mathbb{R} + \mathbb{R}w$ with $w = \pm v/\sqrt{N(v)}$. Thus the subfields of $\mathbb{H}$ isomorphic to $\mathbb{C}$ match the lines through $0$ in $P = \mathbb{R}^3$ (@fig:csa-maximal-subfields). By @prop:csa-rotations, the rotation that maps one line to another is a conjugation, so all these subfields are conjugate in $\mathbb{H}$.
 
 ::: figure fig:csa-maximal-subfields {fig=a6-csa-maximal-subfields width=0.7}
 The maximal subfields of $\mathbb{H}$. Each pair $\pm w$ of opposite points on the unit sphere of the pure quaternions gives the subfield $\mathbb{R} + \mathbb{R}w \cong \mathbb{C}$. The three drawn lines are the subfields through $i$, through $j$, and through $\frac{1}{\sqrt 3}(i + j + ij)$.

@@ -50,8 +50,6 @@ in $M_2(\mathbb{Q})$. Both square to $2$, so $\sqrt 2 \mapsto A$ and $\sqrt 2 \m
 :::
 
 ::: exercise exr:csa-no-embedding {level=2}
-Subalgebras share the $1$ of the larger algebra.
-
 1. Let $B \subseteq M_4(k)$ be the matrices $\begin{bmatrix} X & 0 \\ 0 & X \end{bmatrix}$ with $X \in M_2(k)$. Find $C_{M_4(k)}(B)$ and check @thm:csa-double-centralizer.
 2. Show that $M_2(k)$ is not isomorphic to a subalgebra of $M_3(k)$.
 3. Show that $\mathbb{H}$ is not isomorphic to a subalgebra of $M_2(\mathbb{R})$, and that it is isomorphic to a subalgebra of $M_4(\mathbb{R})$.
@@ -84,7 +82,7 @@ Let $A = (a, b)_k$ with basis $1, i, j, ij$, and $A' = (a, b')_k$ with basis $1,
 :::
 
 ::: exercise exr:csa-brauer1929 {level=4 source=brauer1929}
-Brauer's paper of 1929 defines the group of classes of algebras and studies their splitting fields. Let $D$ be a central division algebra over $k$ of degree $n$, and let $K \supseteq k$ be a field with $[K : k] = m$ finite that splits $D$.
+This is a result of Brauer's paper of 1929. Let $D$ be a central division algebra over $k$ of degree $n$, and let $K \supseteq k$ be a field with $[K : k] = m$ finite that splits $D$.
 
 1. The isomorphism $D \otimes K \cong M_n(K)$ makes $V = K^n$ a left $D$-module. Show that $V$ is a free $D$-module, and deduce that $n$ divides $m$.
 2. Let $m = n$. Show that $V \cong D$ as left $D$-modules. Use the action of $K$ on $V$ and $\operatorname{End}_D(D) \cong D^{\mathrm{op}}$ to show that $K$ is isomorphic to a maximal subfield of $D$.
@@ -99,11 +97,11 @@ Let $D$ be a division ring, and let $K \subseteq D$ be a division subring with $
 :::
 
 ::: exercise exr:csa-compute-split {level=2 compute=true}
-For each odd prime $p < 50$, find the zero $(x, y)$ of $x^2 + y^2 + 1$ in $\mathbb{F}_p^2$ with the least $x$, and for that $x$ the least $y$. Write down the matrix $J$ of @eq:csa-fp-matrices, and check by a program that $i \mapsto I$, $j \mapsto J$ is multiplicative on the $16$ pairs of basis vectors. The function `Split` of `examples/A6/quaternion` with $a = b = -1$ does this. For which $p$ is $x = 0$, and why?
+For each odd prime $p < 50$, find the zero $(x, y)$ of $x^2 + y^2 + 1$ in $\mathbb{F}_p^2$ with the least $x$, and for that $x$ the least $y$. Write down the matrix $J$ of @eq:csa-fp-matrices, and check by a program, such as `Split` of `examples/A6/quaternion`, that $i \mapsto I$, $j \mapsto J$ is multiplicative. For which $p$ is $x = 0$, and why?
 :::
 
 ::: exercise exr:csa-lean {level=2 lean=true}
-In Mathlib, `littleWedderburn` is @thm:csa-little-wedderburn, as an instance that makes a finite division ring a field. Show that two elements of a finite division ring commute.
+In Mathlib, the instance `littleWedderburn` makes a finite division ring a field. Show that two elements of a finite division ring commute.
 
 ```lean
 example (D : Type*) [DivisionRing D] [Finite D] (a b : D) : a * b = b * a := by

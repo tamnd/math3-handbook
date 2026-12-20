@@ -2,7 +2,7 @@
 title: The Skolem-Noether theorem
 ---
 
-For a unit $u$ of an algebra $A$, the map $x \mapsto uxu^{-1}$ is an automorphism of $A$, an inner automorphism. In a commutative algebra each inner automorphism is the identity, and $\mathbb{C}$ has the automorphism $z \mapsto \bar z$ over $\mathbb{R}$. In a central simple algebra each automorphism is inner. This section proves it and finds the automorphisms of $M_n(k)$ and of $\mathbb{H}$.
+For a unit $u$ of an algebra $A$, the map $x \mapsto uxu^{-1}$ is an automorphism of $A$, an inner automorphism. In a central simple algebra each automorphism is inner. This section proves it and finds the automorphisms of $M_n(k)$ and of $\mathbb{H}$.
 
 ## The theorem
 
@@ -10,7 +10,7 @@ For a unit $u$ of an algebra $A$, the map $x \mapsto uxu^{-1}$ is an automorphis
 Let $A$ be central simple over $k$, let $B$ be a simple algebra over $k$ of finite dimension, and let $f, g : B \to A$ be homomorphisms of algebras. There is a unit $u \in A$ with $g(b) = u f(b) u^{-1}$ for all $b \in B$. In particular, each automorphism of $A$ over $k$ is inner.
 :::
 
-Skolem proved it in 1927 [@skolem1927], and Noether gave the proof by modules below in 1933 [@noether1933]. We call it the **Skolem-Noether theorem**.
+Skolem proved it in 1927 [@skolem1927], and Noether gave it again in 1933 [@noether1933], in the language of modules that the proof below uses. We call it the **Skolem-Noether theorem**.
 
 ::: proof
 Let $R = B \otimes A^{\mathrm{op}}$. The map $b \otimes a \mapsto a \otimes b$ is an isomorphism $R \cong A^{\mathrm{op}} \otimes B$, so $R$ is simple by @thm:csa-tensor. It has finite dimension.
@@ -20,7 +20,7 @@ Let $M_f$ be the space $A$ with the action $(b \otimes a) \cdot x = f(b)\, x\, a
 The action of $1 \otimes a$ gives $\varphi(xa) = \varphi(x)a$, so $\varphi(x) = \varphi(1)x = ux$ with $u = \varphi(1)$. The action of $b \otimes 1$ gives $\varphi(f(b)x) = g(b)\varphi(x)$, and with $x = 1$ this says $uf(b) = g(b)u$. Since $\varphi$ is onto, $ux = 1$ for some $x \in A$. Then $x \mapsto ux$ is a bijection of $A$, and $u(xu) = u = u \cdot 1$ gives $xu = 1$. So $u$ is a unit and $g(b) = uf(b)u^{-1}$. For an automorphism $g$ of $A$, take $B = A$ and $f = \mathrm{id}$.
 :::
 
-Both conditions on $A$ are needed. In $A = k \times k$, which is not simple, the swap $(x, y) \mapsto (y, x)$ is not inner. In $A = \mathbb{C}$ over $\mathbb{R}$, the center is too large, and $z \mapsto \bar z$ is not inner.
+Both conditions on $A$ are needed. In the commutative algebras $k \times k$, which is not simple, and $\mathbb{C}$ over $\mathbb{R}$, each inner automorphism is the identity. So the swap $(x, y) \mapsto (y, x)$ and $z \mapsto \bar z$ are not inner.
 
 ## Automorphisms of a matrix ring
 
@@ -30,11 +30,11 @@ $$ \operatorname{Aut}_k M_n(k) \cong \mathrm{GL}_n(k)/k^\times . $$
 ::: example ex:csa-swap (A swap in $M_2(k)$)
 Let $1 + 1 \neq 0$ in $k$, and let
 $$ I' = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}, \qquad J' = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix} . $$
-Then $I'^2 = J'^2 = 1$ and $J'I' = -I'J'$. As in @ex:csa-one-b, @lem:csa-quaternion-maps gives an isomorphism $(1, 1)_k \to M_2(k)$ with $i \mapsto I'$ and $j \mapsto J'$, and another one with $i \mapsto J'$ and $j \mapsto I'$. Composing one with the inverse of the other gives an automorphism $\sigma$ of $M_2(k)$ that swaps $I'$ and $J'$. The theorem says that $\sigma$ is a conjugation. Indeed $U = I' + J'$ works: $UI' = 1 + J'I' = J'U$ and $UJ' = I'J' + 1 = I'U$. Here
+Then $I'^2 = J'^2 = 1$ and $J'I' = -I'J'$. As in @ex:csa-one-b, $i \mapsto I'$, $j \mapsto J'$ gives $(1, 1)_k \cong M_2(k)$. So @lem:csa-quaternion-maps for the pair $J', I'$ gives an automorphism $\sigma$ of the simple ring $M_2(k)$ that swaps $I'$ and $J'$. The theorem says that $\sigma$ is a conjugation. Indeed $U = I' + J'$ has $UI' = 1 + J'I' = J'U$ and $UJ' = I'U$, with
 $$ U = \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}, \qquad \det U = -2 \neq 0 . $$
 :::
 
-With $B$ a field, the theorem compares two elements. Let $x, y \in A$ have the same minimal polynomial $m$ over $k$, and let $m$ be irreducible. Then $k[x] \cong k[t]/(m) \cong k[y]$ is a field, and the theorem gives a unit $u$ with $y = uxu^{-1}$. For example, in $(a, b)_k$ the elements $i$ and $-i$ both have minimal polynomial $t^2 - a$, and $jij^{-1} = -i$.
+With $B$ a field, the theorem says that $x, y \in A$ with the same irreducible minimal polynomial $m$ are conjugate, since $k[x] \cong k[t]/(m) \cong k[y]$. For example, $jij^{-1} = -i$ in $(a, b)_k$.
 
 ## The automorphisms of the quaternions
 
@@ -60,14 +60,14 @@ The map $c_u$ is an automorphism of $\mathbb{H}$, so $c_u(ww') = c_u(w)c_u(w') =
 :::
 
 ::: example ex:csa-rotation (A rotation of order three)
-Let $u = \frac{1}{2}(1 + i + j + ij)$. Then $N(u) = 1$, $u_0 = \frac{1}{2} = \cos(\pi/3)$ and $\sqrt{N(v)} = \frac{\sqrt 3}{2}$. So $c_u$ is the rotation by $2\pi/3$ about $w = \frac{1}{\sqrt 3}(i + j + ij)$. It maps $i \mapsto j \mapsto ij \mapsto i$. For instance $ui = \frac{1}{2}(-1 + i + j - ij) = ju$, so $c_u(i) = uiu^{-1} = j$. @fig:csa-rotation shows this rotation. For $u = \frac{1}{\sqrt 2}(1 + i)$ the angle is $\pi/2$ about $i$, and $c_u$ maps $j \mapsto ij$ and $ij \mapsto -j$.
+Let $u = \frac{1}{2}(1 + i + j + ij)$. Then $N(u) = 1$, $u_0 = \frac{1}{2} = \cos(\pi/3)$ and $\sqrt{N(v)} = \frac{\sqrt 3}{2}$. So $c_u$ is the rotation by $2\pi/3$ about $w = \frac{1}{\sqrt 3}(i + j + ij)$. It maps $i \mapsto j \mapsto ij \mapsto i$. For instance $ui = \frac{1}{2}(-1 + i + j - ij) = ju$, so $c_u(i) = uiu^{-1} = j$. @fig:csa-rotation shows this rotation.
 :::
 
 ::: figure fig:csa-rotation {fig=a6-csa-rotation width=0.8}
 The unit quaternion $u = \frac{1}{2}(1 + i + j + ij)$ acts on the pure quaternions by $v \mapsto uv\bar u$. It is the rotation by $2\pi/3$ about the axis $w = \frac{1}{\sqrt 3}(i + j + ij)$. The arcs show $i \mapsto j \mapsto ij \mapsto i$ on the circle through the three tips.
 :::
 
-The method `Conjugation` of `examples/A6/quaternion` gives the $3 \times 3$ matrix of $c_u$ on $i, j, ij$ for each unit $u$. The tests check the two examples above.
+
 
 ::: check chk:csa-skolem-noether
 1. Find a unit $u$ in $\mathbb{H}$ with $uiu^{-1} = j$.

@@ -2,7 +2,7 @@
 title: Quaternion algebras
 ---
 
-In this chapter $k$ is a field, and an algebra is an algebra over $k$ (@def:tnsm-algebra) of finite dimension, unless the text says otherwise. Hamilton's quaternions $\mathbb{H}$ of A4 (@sec:rng-examples) are a division ring of dimension $4$ over $\mathbb{R}$ that is not commutative. This section builds an algebra of dimension $4$ for each pair of nonzero numbers $a$, $b$ in a field.
+In this chapter $k$ is a field, and an algebra is an algebra over $k$ (@def:tnsm-algebra) of finite dimension, unless the text says otherwise. Hamilton's quaternions $\mathbb{H}$ (@sec:rng-examples) are a division ring of dimension $4$ over $\mathbb{R}$. This section builds such an algebra for each pair of nonzero $a, b$ in a field.
 
 ## The algebra (a, b)
 
@@ -14,7 +14,7 @@ Let $a, b \in k$ be nonzero, and let $q(x, y) = ax^2 + by^2$ on $k^2$. The **qua
 
 Here $B_q(e_1, e_2) = q(1, 1) - q(1, 0) - q(0, 1) = 0$, so $e_1, e_2$ is an orthogonal basis. By @thm:talg-clifford-dimension, the four elements $1, i, j, ij$ are a basis of $(a, b)_k$, and @eq:talg-clifford-rule gives
 $$ i^2 = a, \qquad j^2 = b, \qquad ji = -ij . $$ {#eq:csa-quaternion-rules}
-The other products of basis vectors follow from these rules. For example, $(ij)^2 = ijij = -i^2j^2 = -ab$ and $(ij)i = -i^2 j = -aj$. @fig:csa-quaternion-table lists all of them.
+For example, $(ij)^2 = ijij = -i^2j^2 = -ab$ and $(ij)i = -i^2 j = -aj$. @fig:csa-quaternion-table lists all of them.
 
 ::: figure fig:csa-quaternion-table {fig=a6-csa-quaternion-table width=0.72}
 The multiplication table of $(a, b)_k$ in the basis $1, i, j, ij$. The entry in row $x$ and column $y$ is the product $xy$. Off the diagonal, two of $i$, $j$, $ij$ anticommute. The diagonal holds the squares $a$, $b$ and $-ab$.
@@ -34,7 +34,7 @@ Let $f : k^2 \to B$ be the linear map with $f(e_1) = u$ and $f(e_2) = w$. Then $
 
 For $x = x_0 + x_1 i + x_2 j + x_3 ij$, the conjugate is $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$, and the **norm of a quaternion** $x$ is $N(x) = x \bar x$. Write $x = x_0 + v$ with $v = x_1 i + x_2 j + x_3 ij$. Then $\bar x = x_0 - v$ and $x \bar x = x_0^2 - v^2 = \bar x x$. In $v^2$ the cross terms cancel, since two different basis vectors among $i$, $j$, $ij$ anticommute. So
 $$ N(x) = x\bar x = \bar x x = x_0^2 - a x_1^2 - b x_2^2 + ab x_3^2 . $$ {#eq:csa-norm}
-The norm is an element of $k$. As a function of $(x_0, x_1, x_2, x_3)$ it is a quadratic form on $k^4$, the norm form of $(a, b)_k$.
+As a function of the coordinates, $N$ is a quadratic form on $k^4$, the norm form of $(a, b)_k$.
 
 ::: proposition prop:csa-quaternion-norm (The norm of a quaternion)
 Let $x, y \in (a, b)_k$.
@@ -53,7 +53,7 @@ Let $x, y \in (a, b)_k$.
 ::: example ex:csa-hamilton (Inverses in the quaternions)
 In $\mathbb{H} = (-1, -1)_{\mathbb{R}}$ the norm is $x_0^2 + x_1^2 + x_2^2 + x_3^2$, as in @eq:rng-quaternion-norm. It is $0$ only for $x = 0$, so $\mathbb{H}$ is a division ring. For $x = 1 + i + j$ we get $N(x) = 3$ and
 $$ (1 + i + j)^{-1} = \tfrac{1}{3}(1 - i - j) . $$
-The check is the product $(1 + i + j)(1 - i - j) = 3$ of @sec:artw-wedderburn. The same norm shows that $(-1, -1)_{\mathbb{Q}}$ is a division ring.
+The same norm shows that $(-1, -1)_{\mathbb{Q}}$ is a division ring.
 :::
 
 For $(1, 1)_{\mathbb{R}}$ the norm is $x_0^2 - x_1^2 - x_2^2 + x_3^2$, and $N(1 + i) = 0$. So $1 + i$ is not a unit, and $(1 + i)(1 - i) = 1 - i^2 = 0$. @fig:csa-norm compares the two norm forms on the pure quaternions $x_1 i + x_2 j + x_3 ij$.
@@ -92,45 +92,13 @@ Then $I^2 = -1$ and $J^2 = (x^2 + y^2) \cdot 1 = -1$. So @lem:csa-quaternion-map
 
 For $p = 3$ take $x = y = 1$; for $p = 5$ take $x = 0$, $y = 2$; for $p = 7$ take $x = 2$, $y = 3$. This gives
 $$ J_3 = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}, \qquad J_5 = \begin{bmatrix} 0 & 2 \\ 2 & 0 \end{bmatrix}, \qquad J_7 = \begin{bmatrix} 2 & 3 \\ 3 & 5 \end{bmatrix} . $$
-For $p = 3$ the zero $1 + i + j$ goes to $\begin{bmatrix} 2 & 0 \\ 2 & 0 \end{bmatrix}$, a matrix of rank $1$. @fig:csa-norm-mod-p marks all the zeros of $x^2 + y^2 + 1$ for these three primes. There are $p - 1$ of them when $p \equiv 1 \pmod 4$ and $p + 1$ when $p \equiv 3 \pmod 4$; @exr:csa-count-zeros asks for a proof.
+@fig:csa-norm-mod-p marks all the zeros of $x^2 + y^2 + 1$ for these three primes. There are $p - 1$ of them when $p \equiv 1 \pmod 4$ and $p + 1$ when $p \equiv 3 \pmod 4$; @exr:csa-count-zeros asks for a proof.
 
 ::: figure fig:csa-norm-mod-p {fig=a6-csa-norm-mod-p width=0.95}
 The points $(x, y)$ of $\mathbb{F}_p^2$ with $x^2 + y^2 + 1 = 0$, for $p = 3$, $5$ and $7$. There are $4$, $4$ and $8$ of them. Each gives the zero $x + yi + j$ of the norm form of $(-1, -1)_{\mathbb{F}_p}$, and the matrices @eq:csa-fp-matrices. The ringed point is the one used in the text.
 :::
 
-## Computing in a quaternion algebra
-
-::: algorithm alg:csa-quaternion (Arithmetic in a quaternion algebra)
-Input: nonzero $a, b$ in $k = \mathbb{Q}$ or $k = \mathbb{F}_p$ with $p$ odd, and $x, y \in (a, b)_k$ by their coordinates in the basis $1, i, j, ij$. Output: $xy$, $\bar x$, $N(x)$, and $x^{-1}$ or the answer that $x$ is not a unit.
-
-1. multiply $x$ and $y$ term by term with the table of @fig:csa-quaternion-table
-2. form $\bar x$ and $N(x)$ by @eq:csa-norm, and check that $x \bar x = N(x)$
-3. if $N(x) = 0$, report that $x$ is not a unit; else return $x^{-1} = N(x)^{-1} \bar x$, and check that $xx^{-1} = x^{-1}x = 1$
-:::
-
-The method `Mul` of `examples/A6/quaternion` does step 1. Each coordinate of the product collects the four products of basis vectors that land on its basis vector.
-
-```go file=examples/A6/quaternion/quaternion.go region=mul
-// Mul returns the product x y, by the table
-// i^2 = a, j^2 = b, ji = -ij, (ij)^2 = -ab,
-// i(ij) = aj, (ij)i = -aj, j(ij) = -bi, (ij)j = bi.
-func (h *Algebra[E]) Mul(x, y Q[E]) Q[E] {
-    f, a, b := h.F, h.A, h.B
-    m := f.Mul
-    ab := m(a, b)
-    c0 := f.Add(f.Add(m(x[0], y[0]), m(a, m(x[1], y[1]))),
-        f.Sub(m(b, m(x[2], y[2])), m(ab, m(x[3], y[3]))))
-    c1 := f.Add(f.Add(m(x[0], y[1]), m(x[1], y[0])),
-        m(b, f.Sub(m(x[3], y[2]), m(x[2], y[3]))))
-    c2 := f.Add(f.Add(m(x[0], y[2]), m(x[2], y[0])),
-        m(a, f.Sub(m(x[1], y[3]), m(x[3], y[1]))))
-    c3 := f.Add(f.Add(m(x[0], y[3]), m(x[3], y[0])),
-        f.Sub(m(x[1], y[2]), m(x[2], y[1])))
-    return Q[E]{c0, c1, c2, c3}
-}
-```
-
-The tests compare `Mul` for $(2, -3)_{\mathbb{Q}}$ with products of $2 \times 2$ matrices over $\mathbb{Q}(\sqrt 2)$, and check the rule $N(xy) = N(x)N(y)$ on random elements over $\mathbb{F}_{13}$. Over $\mathbb{F}_3$ the method `Inv` reports that $1 + i + j$ is not a unit, and over $\mathbb{Q}$ it returns $\frac{1}{3}(1 - i - j)$.
+The package `examples/A6/quaternion` computes products, norms and inverses in $(a, b)_k$ for $k = \mathbb{Q}$ and $k = \mathbb{F}_p$, by @fig:csa-quaternion-table and @prop:csa-quaternion-norm.
 
 ::: check chk:csa-quaternions
 1. In $(2, 3)_{\mathbb{Q}}$, find $(i + j)^2$ and $N(1 + i + j)$.
