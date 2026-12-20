@@ -14,16 +14,16 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $X_{n,k}$ | the term $k$ of the row $n$ of a triangular array |
-| $\sigma_{n,k}^2$ | the variance of $X_{n,k}$ |
-| $s_n$ | the spread $\sqrt{\operatorname{Var} S_n}$ of a sum before the standardization |
-| $L_n(\varepsilon)$ | Lindeberg's sum |
-| $K_n$ | the number of cycles of a random permutation of $n$ |
-| $H_n$ | the harmonic number $\sum_{k \le n} 1/k$ |
-| $\rho_n$ | Lyapunov's ratio $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ for a standardized array |
-| $N(\mu, \Sigma)$ | the Gaussian vector with the mean $\mu$ and the covariance $\Sigma$ |
-| $d_n$ | the distance $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ |
-| $h_T$, $\omega_T$ | the smoothing density and its characteristic function |
-| $c_\alpha$ | the constant $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $X_{n,k}$ | the term $k$ of the row $n$ of a triangular array | @sec:lind-arrays |
+| $\sigma_{n,k}^2$ | the variance of $X_{n,k}$ | @sec:lind-arrays |
+| $s_n$ | the spread $\sqrt{\operatorname{Var} S_n}$ of a sum before the standardization | @sec:lind-arrays |
+| $L_n(\varepsilon)$ | Lindeberg's sum | @sec:lind-condition |
+| $K_n$ | the number of cycles of a random permutation of $n$ | @sec:lind-arrays |
+| $H_n$ | the harmonic number $\sum_{k \le n} 1/k$ | @sec:lind-arrays |
+| $\rho_n$ | Lyapunov's ratio $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ for a standardized array | @sec:lind-condition |
+| $N(\mu, \Sigma)$ | the Gaussian vector with the mean $\mu$ and the covariance $\Sigma$ | @sec:lind-multivariate |
+| $d_n$ | the distance $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ | @sec:lind-examples |
+| $h_T$, $\omega_T$ | the smoothing density and its characteristic function | @sec:lind-berry-esseen |
+| $c_\alpha$ | the constant $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ | @sec:lind-stable |

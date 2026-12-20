@@ -13,12 +13,12 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $\varphi_X$, $\varphi_\mu$ | the characteristic function of $X$ or of the law $\mu$ |
-| $\overline{z}$ | the complex conjugate of $z$ |
-| $\operatorname{sgn}(\theta)$ | the sign of $\theta$: $1$, $0$ or $-1$ |
-| $S(T)$ | the sine integral $\int_0^T \frac{\sin x}{x} \, dx$ |
-| $R_n(x)$ | the error $e^{ix} - \sum_{k \le n} (ix)^k / k!$ |
-| $(x)_+$ | $\max(x, 0)$ |
-| $\langle t, X \rangle$ | the projection $t_1 X_1 + \cdots + t_d X_d$ |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\varphi_X$, $\varphi_\mu$ | the characteristic function of $X$ or of the law $\mu$ | @sec:chf-definition |
+| $\overline{z}$ | the complex conjugate of $z$ | @sec:chf-why |
+| $\operatorname{sgn}(\theta)$ | the sign of $\theta$: $1$, $0$ or $-1$ | @sec:chf-inversion |
+| $S(T)$ | the sine integral $\int_0^T \frac{\sin x}{x} \, dx$ | @sec:chf-inversion |
+| $R_n(x)$ | the error $e^{ix} - \sum_{k \le n} (ix)^k / k!$ | @sec:chf-moments |
+| $(x)_+$ | $\max(x, 0)$ | @sec:chf-vectors |
+| $\langle t, X \rangle$ | the projection $t_1 X_1 + \cdots + t_d X_d$ | @sec:chf-vectors |

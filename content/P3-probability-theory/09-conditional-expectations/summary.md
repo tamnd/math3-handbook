@@ -12,15 +12,16 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $\mathbb{E}[X \mid \mathcal{G}]$ | the conditional expectation of $X$ given the σ-algebra $\mathcal{G}$ |
-| $\mathbb{E}[X \mid Z]$ | the conditional expectation given $\sigma(Z)$ |
-| $L^2(\mathcal{G})$ | the square integrable $\mathcal{G}$-measurable variables |
-| $\mathbb{P}(A \mid \mathcal{G})$ | the conditional probability $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ |
-| $\operatorname{Var}(X \mid \mathcal{G})$ | the conditional variance |
-| $\kappa(y, B)$ | a probability kernel, or a regular conditional law of $X$ given $Y = y$ |
-| $\mathbb{P}_Y$ | the law of $Y$ |
-| $m_k$, $p_k$ | the conditional mean and variance of the state in the Kalman filter |
-| $p_k^-$, $g_k$ | the variance before the measurement, and the gain |
-| $q$, $r$ | the variances of the state noise and of the measurement noise |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\mathbb{E}[X \mid \mathcal{G}]$ | the conditional expectation of $X$ given the σ-algebra $\mathcal{G}$ | @sec:cexp-partition |
+| $\mathbb{E}[X \mid Z]$ | the conditional expectation given $\sigma(Z)$ | @sec:cexp-partition |
+| $L^2(\mathcal{G})$ | the square integrable $\mathcal{G}$-measurable variables | @sec:cexp-projection |
+| $\mathbb{P}(A \mid \mathcal{G})$ | the conditional probability $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ | @sec:cexp-probability |
+| $\operatorname{Var}(X \mid \mathcal{G})$ | the conditional variance | @sec:cexp-properties |
+| $\kappa(y, B)$ | a probability kernel, or a regular conditional law of $X$ given $Y = y$ | @sec:cexp-regular |
+| $\mathbb{P}_Y$ | the law of $Y$ | @sec:cexp-regular |
+| $m_k$, $p_k$ | the conditional mean and variance of the state in the Kalman filter | @sec:cexp-gaussian |
+| $p_k^-$, $g_k$ | the variance before the measurement, and the gain | @sec:cexp-gaussian |
+| $q$ | the variance of the state noise | @sec:cexp-gaussian |
+| $r$ | the variance of the measurement noise | @sec:cexp-gaussian |

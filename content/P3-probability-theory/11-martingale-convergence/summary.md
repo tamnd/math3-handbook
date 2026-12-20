@@ -12,20 +12,23 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $R_n$, $B_n$, $M_n$ | the red and blue counts and the red fraction of Pólya's urn |
-| $\beta_{r,b}$ | the beta density with the parameters $r$ and $b$ |
-| $\Theta$ | the random bias whose law is $\beta_{r,b}$ |
-| $U_n[a, b]$ | the number of upcrossings of $[a, b]$ by time $n$ |
-| $\sigma_j$, $\tau_j$ | the times at which the $j$-th trade starts and ends |
-| $H_k$, $(H \cdot X)_n$ | the holding at time $k$ and the gain of the trades |
-| $X_\infty$ | the almost sure limit of a martingale |
-| $\mathcal{F}_\infty$ | the σ-algebra $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ |
-| $\mathcal{G}_n$, $\mathcal{G}_\infty$ | a decreasing sequence of σ-algebras and their intersection |
-| $\mathcal{D}_n$ | the σ-algebra of the dyadic intervals of length $2^{-n}$ |
-| $Z_n$, $m$ | the size of a branching process and the mean number of children |
-| $W_n$ | the normed branching process $Z_n / m^n$ |
-| $L_n$ | the likelihood ratio of the first $n$ coordinates |
-| $\xi_k$ | independent factors $\ge 0$ of mean $1$, as $g_k(X_k)$ |
-| $\rho_k$ | the mean $\mathbb{E}\sqrt{\xi_k}$, or $\int \sqrt{g_k} \, d\mu_k$ |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $R_n$ | the number of red balls in Pólya's urn | @sec:mconv-polya |
+| $B_n$ | the number of blue balls in Pólya's urn | @sec:mconv-polya |
+| $M_n$ | the fraction of red balls in Pólya's urn | @sec:mconv-polya |
+| $\beta_{r,b}$ | the beta density with the parameters $r$ and $b$ | @sec:mconv-polya |
+| $\Theta$ | the random bias whose law is $\beta_{r,b}$ | @sec:mconv-polya |
+| $U_n[a, b]$ | the number of upcrossings of $[a, b]$ by time $n$ | @sec:mconv-upcrossings |
+| $\sigma_j$, $\tau_j$ | the times at which the $j$-th trade starts and ends | @sec:mconv-upcrossings |
+| $H_k$, $(H \cdot X)_n$ | the holding at time $k$ and the gain of the trades | @sec:mconv-upcrossings |
+| $X_\infty$ | the almost sure limit of a martingale | @sec:mconv-doob |
+| $\mathcal{F}_\infty$ | the σ-algebra $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ | @sec:mconv-levy-upward |
+| $\mathcal{G}_n$ | a decreasing sequence of σ-algebras | @sec:mconv-backward |
+| $\mathcal{G}_\infty$ | the intersection of the σ-algebras $\mathcal{G}_n$ | @sec:mconv-backward |
+| $\mathcal{D}_n$ | the σ-algebra of the dyadic intervals of length $2^{-n}$ | @sec:mconv-levy-upward |
+| $Z_n$, $m$ | the size of a branching process and the mean number of children | @sec:mconv-doob |
+| $W_n$ | the normed branching process $Z_n / m^n$ | @sec:mconv-doob |
+| $L_n$ | the likelihood ratio of the first $n$ coordinates | @sec:mconv-likelihood |
+| $\xi_k$ | independent factors $\ge 0$ of mean $1$, as $g_k(X_k)$ | @sec:mconv-likelihood |
+| $\rho_k$ | the mean $\mathbb{E}\sqrt{\xi_k}$, or $\int \sqrt{g_k} \, d\mu_k$ | @sec:mconv-likelihood |

@@ -24,7 +24,7 @@ The theorem turns walk results into Brownian results and back. The map $w \mapst
 
 The milestone of this volume is the convergence of martingales with uniform integrability (@thm:mconv-ui). Brownian motion gives a clear example where a martingale converges but not in $L^1$. Fix $\theta \ne 0$ and let $X_t = \exp(\theta B_t - \theta^2 t / 2)$. By @prop:brown-martingales, $X$ is a positive martingale, and $\mathbb{E} X_t = 1$ for each $t$. By @prop:brown-lln,
 $$ \theta B_t - \frac{\theta^2 t}{2} = t \Big( \theta \frac{B_t}{t} - \frac{\theta^2}{2} \Big) \to -\infty , $$
-so $X_t \to 0$ almost surely. On the integer times, $(X_n)$ is a positive martingale that converges to $0$ almost surely, as @prop:mconv-supermartingale guarantees; here the limit is $0$. The limit has the mean $0$, not $1$, so the convergence is not in $L^1$. By @thm:mconv-ui the family $(X_n)$ is not uniformly integrable. Most of the mass of $X_t$ sits on rare paths where $B_t$ is near $\theta t$, as large as $e^{\theta^2 t / 2}$ there.
+so $X_t \to 0$ almost surely. On the integer times, $(X_n)$ is a positive martingale. @prop:mconv-supermartingale says that such a martingale converges almost surely, and here the limit is $0$. The limit has the mean $0$, not $1$, so the convergence is not in $L^1$. By @thm:mconv-ui the family $(X_n)$ is not uniformly integrable. Most of the mass of $X_t$ sits on rare paths where $B_t$ is near $\theta t$, as large as $e^{\theta^2 t / 2}$ there.
 
 The exit problem of @prop:brown-exit used the other side of the theorem. There the stopped martingale $B_{\tau \wedge N}$ was bounded, hence uniformly integrable, and optional stopping held at $\tau$.
 

@@ -274,6 +274,10 @@ symbols:
         scope: T1/08-pell
       - meaning: the norm a^2 - d b^2 of a + b sqrt(d)
         scope: A4/03-domains-fractions
+      - meaning: the Gaussian vector with the mean \mu and the covariance \Sigma
+        scope: P3/07-lindeberg-feller
+      - meaning: the normal law with the mean 0 and the variance t
+        scope: P3/13-brownian-motion
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -306,6 +310,8 @@ symbols:
     local:
       - meaning: the set of the rational numbers, the numbers a/b with integers a and b and b not 0
         scope: S10
+      - meaning: a probability with a density Z with respect to \mathbb{P}
+        scope: P3/02-expectation-integral
   - latex: '\dim .'
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
@@ -427,6 +433,8 @@ symbols:
         meaning: a list assignment, which gives each vertex a set of colors
       - scope: G1/10-metrization
         meaning: the long line, a copy of [0, 1) for each countable ordinal
+      - meaning: the mean number in the system
+        scope: P3/12-markov-processes
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -503,6 +511,8 @@ symbols:
     local:
       - scope: A1/12-symmetric
         meaning: an orthogonal matrix whose columns are eigenvectors
+      - meaning: the Q-matrix of a Markov chain in continuous time, the matrix of its jump rates
+        scope: P3/12-markov-processes
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -512,6 +522,8 @@ symbols:
         meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
         scope: A5/10-computing-galois-groups
+      - meaning: Lundberg's exponent
+        scope: P3/08-large-deviations
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -566,6 +578,8 @@ symbols:
         meaning: the condition number of a simple eigenvalue lambda, the ratio of the lengths of its eigenvectors to the size of their product
       - scope: F5/09-incompleteness-theorems
         meaning: the Sigma_1 formula that defines the halting set K
+      - meaning: a probability kernel, or a regular conditional law of X given Y = y, as \kappa(y, B)
+        scope: P3/09-conditional-expectations
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -666,6 +680,8 @@ symbols:
         scope: F3/02-relations-naturals
       - meaning: the sine of a Givens rotation
         scope: C3/04-qr-least-squares
+      - meaning: the essential supremum of X_1
+        scope: P3/08-large-deviations
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -677,6 +693,8 @@ symbols:
         meaning: the mean of a list that is a whole population
       - scope: C3/05-singular-value-decomposition
         meaning: the shift of a Golub-Reinsch step
+      - meaning: the service rate of a queue
+        scope: P3/12-markov-processes
 
   # S22 Chapter 5
   - latex: 'z'
@@ -700,6 +718,10 @@ symbols:
     local:
       - scope: T4
         meaning: the rank of the group E(Q) of an elliptic curve over Q
+      - meaning: the essential infimum of X_1
+        scope: P3/08-large-deviations
+      - meaning: the variance of the measurement noise
+        scope: P3/09-conditional-expectations
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1012,6 +1034,8 @@ symbols:
         scope: F5/05-lambda-calculus
       - meaning: inference in bidirectional type checking, as in Γ ⊢ t ⇒ A
         scope: F7/07-dependent-types
+      - meaning: weak convergence of laws, as \mu_n \Rightarrow \mu
+        scope: P3
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1092,6 +1116,8 @@ symbols:
         meaning: the Fermat number 2^(2^n) + 1
       - scope: P2
         meaning: the empirical distribution function of the first n values of a sample
+      - meaning: the part of level n of Lévy's series
+        scope: P3/13-brownian-motion
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -1361,6 +1387,8 @@ symbols:
         meaning: the line graph of the graph G, with the edges of G as vertices
       - scope: P2/07-bayesian-inference
         meaning: the loss L(theta, a) of the estimate a when the parameter is theta
+      - meaning: the Lévy distance of two distribution functions
+        scope: P3/05-weak-convergence
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1389,6 +1417,8 @@ symbols:
         scope: F3
       - scope: A5
         meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
+      - meaning: the sine integral \int_0^T \frac{\sin x}{x} \, dx
+        scope: P3/06-characteristic-functions
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1632,6 +1662,8 @@ symbols:
         meaning: a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j)
       - scope: F3/04-transfinite-recursion
         meaning: the Mostowski collapse of a well-founded extensional relation
+      - meaning: a stationary law
+        scope: P3/12-markov-processes
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -1670,6 +1702,8 @@ symbols:
         meaning: the largest distance sup_x |F_n(x) - F(x)| between the empirical and the true distribution function
       - scope: G2/03-space-isometries
         meaning: the dihedral group of order 2n, the rotation group of a regular n-gon in space
+      - meaning: the dyadic points k 2^{-n} of level n in [0, 1]
+        scope: P3/13-brownian-motion
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -1770,6 +1804,9 @@ symbols:
     meaning: the Bell number, the number of partitions of an n-set
     concept: bell-number
     volume: D1
+    local:
+      - meaning: the number of blue balls in Pólya's urn
+        scope: P3/11-martingale-convergence
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -1777,6 +1814,8 @@ symbols:
     local:
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
         scope: F3/01-paradoxes-axioms
+      - meaning: the covariance function of a process
+        scope: P3/13-brownian-motion
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -1848,6 +1887,9 @@ symbols:
     meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets
     concept: distribution
     volume: P1
+    local:
+      - meaning: the law of X, the probability B \mapsto \mathbb{P}(X \in B)
+        scope: P3/01-measure-foundations
   - latex: 'X \sim \mu'
     meaning: the random variable X has the distribution μ
     concept: distribution
@@ -1938,6 +1980,8 @@ symbols:
     local:
       - scope: G1
         meaning: the neighbourhood filter of a point x
+      - meaning: the kernel of the AR(1) chain
+        scope: P3/12-markov-processes
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -2035,6 +2079,9 @@ symbols:
     meaning: the standardized sum (S_n - n mu) / (sigma sqrt n) of the first n variables
     concept: standardized-sum
     volume: P1
+    local:
+      - meaning: the size of a branching process
+        scope: P3/11-martingale-convergence
   # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
@@ -2049,6 +2096,8 @@ symbols:
         scope: S21
       - scope: P2/02-sampling-laws
         meaning: the regularized incomplete gamma function P(a, x)
+      - meaning: a Markov kernel, as P(x, A), the probability to go from x into the set A in one step
+        scope: P3/12-markov-processes
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -2093,6 +2142,8 @@ symbols:
         scope: F5
       - meaning: the mollifier \varepsilon^{-n} \varphi(x / \varepsilon), as \varphi_\varepsilon
         scope: N6/08-lp-spaces
+      - meaning: the characteristic function of a random variable X or of a law \mu, as \varphi_X(t) = \mathbb{E}[e^{itX}]
+        scope: P3
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2228,6 +2279,8 @@ symbols:
         scope: F6/06-adjunctions
       - meaning: the discriminant of a Weierstrass equation, a polynomial in a_1, ..., a_6
         scope: T4
+      - meaning: the simplex of laws on a finite alphabet
+        scope: P3/08-large-deviations
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -2577,6 +2630,11 @@ symbols:
     meaning: the symmetric group on n points
     concept: symmetric-group
     volume: A3
+    local:
+      - meaning: the partial sum X_1 + \cdots + X_n
+        scope: P3/04-strong-law
+      - meaning: the holding times
+        scope: P3/12-markov-processes
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -2685,6 +2743,9 @@ symbols:
     meaning: the alternating group of the even permutations of n points
     concept: alternating-group
     volume: A3
+    local:
+      - meaning: the compensator in the Doob decomposition
+        scope: P3/10-martingales
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -2861,6 +2922,8 @@ symbols:
         meaning: the Möbius function mu(s, t) of a locally finite poset at an interval [s, t]; mu(n) of the integers is mu(1, n) of the divisor lattice
       - scope: N6
         meaning: the measure of a set under a measure
+      - meaning: the mean function of a process
+        scope: P3/13-brownian-motion
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -2882,6 +2945,8 @@ symbols:
     local:
       - meaning: the number of the symbols Lambda in a term of System F
         scope: F7/06-girard-normalization
+      - meaning: the cumulant generating function \log \mathbb{E}[e^{\theta X}] of a random variable
+        scope: P3/08-large-deviations
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -2934,6 +2999,8 @@ symbols:
         meaning: the Turán density of a graph H, the limit of ex(n, H) / binom(n, 2)
       - scope: P2/07-bayesian-inference
         meaning: the prior density of the parameter theta; pi(theta | x) is the posterior density given the data x
+      - meaning: the Lévy-Prokhorov distance of two laws
+        scope: P3/05-weak-convergence
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -2945,6 +3012,9 @@ symbols:
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
     volume: T1
+    local:
+      - meaning: the ruin probability
+        scope: P3/08-large-deviations
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -2971,6 +3041,11 @@ symbols:
     meaning: the Cantor set, the points of [0, 1] with ternary digits 0 and 2
     concept: cantor-set
     volume: N3
+    local:
+      - meaning: the Chernoff information of two laws
+        scope: P3/08-large-deviations
+      - meaning: the continuous paths
+        scope: P3/13-brownian-motion
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -3219,6 +3294,8 @@ symbols:
     local:
       - scope: G2/03-space-isometries
         meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
+      - meaning: the moment generating function \mathbb{E}[e^{\theta X}]
+        scope: P3/02-expectation-integral
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -3285,6 +3362,8 @@ symbols:
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
       - scope: T4
         meaning: the height max(|p|, |q|) of a rational number p/q in lowest terms
+      - meaning: the relative entropy of \nu with respect to \mu
+        scope: P3/08-large-deviations
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -3383,6 +3462,8 @@ symbols:
     local:
       - scope: T4
         meaning: the logarithmic height log H(x) of a rational number, and the naive height h(x(P)) of a point
+      - meaning: the entropy -\sum_a \nu_a \log \nu_a
+        scope: P3/08-large-deviations
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -3608,6 +3689,8 @@ symbols:
     local:
       - scope: C3/10-arnoldi-lanczos
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
+      - meaning: the shift of a path by n steps, as \theta_n
+        scope: P3/12-markov-processes
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -3643,6 +3726,9 @@ symbols:
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
     volume: C3
+    local:
+      - meaning: the jump matrix
+        scope: P3/12-markov-processes
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -3666,6 +3752,10 @@ symbols:
         meaning: the regularization parameter of Tikhonov regularization
       - meaning: the tautological one-form on a cotangent bundle
         scope: G4/08-forms-on-manifolds
+      - meaning: Lebesgue measure on [0, 1)
+        scope: P3/01-measure-foundations
+      - meaning: the rate of a Poisson process, or the arrival rate of a queue
+        scope: P3/12-markov-processes
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -3722,6 +3812,8 @@ symbols:
         scope: G1/04-connected-spaces
       - meaning: the closed cube Q(x, s) with the centre x and the side s
         scope: N6/11-change-of-variables-rn
+      - meaning: the sum of squared increments along a partition
+        scope: P3/13-brownian-motion
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -3764,6 +3856,9 @@ symbols:
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
     concept: likelihood-function
     volume: P2
+    local:
+      - meaning: Lindeberg's sum
+        scope: P3/07-lindeberg-feller
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood
@@ -3775,6 +3870,8 @@ symbols:
     local:
       - scope: A4/11-noetherian-rings
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
+      - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
+        scope: P3/08-large-deviations
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -3831,6 +3928,8 @@ symbols:
     local:
       - meaning: the boost by t in the plane of e_1 and e_3, a hyperbolic translation, as B_t
         scope: G2/10-hyperboloid
+      - meaning: a Brownian motion at the time t, as B_t
+        scope: P3/13-brownian-motion
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -3854,6 +3953,8 @@ symbols:
     local:
       - scope: G2/03-space-isometries
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
+      - meaning: the tail σ-algebra of a sequence
+        scope: P3/03-independence-zero-one
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -3928,6 +4029,9 @@ symbols:
     meaning: the standardized residual of observation i
     concept: standardized-residual
     volume: P2
+    local:
+      - meaning: the ruin probability
+        scope: P3/10-martingales
   - latex: '\hat{\boldsymbol{\beta}}_{(i)}'
     meaning: the least squares estimate from the data without observation i
     concept: cooks-distance
@@ -4567,6 +4671,9 @@ symbols:
     meaning: the set of all reducibility candidates
     concept: reducibility-candidate
     volume: F7
+    local:
+      - meaning: the coordinate σ-algebra on the continuous paths
+        scope: P3/13-brownian-motion
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -5407,6 +5514,8 @@ symbols:
     local:
       - scope: G5/01-homotopy
         meaning: the theta graph
+      - meaning: the random bias whose law is \beta_{r,b}
+        scope: P3/11-martingale-convergence
   - latex: '\mathsf{S}'
     meaning: the combinator λx y z. x z (y z)
     concept: combinator
@@ -5613,6 +5722,9 @@ symbols:
     meaning: the dual function of a problem, the infimum over x of the Lagrange function L(x, lambda, nu), as q(lambda, nu)
     concept: lagrange-dual-function
     volume: C4
+    local:
+      - meaning: the rate of a jump from x to y, and the rate out of x
+        scope: P3/12-markov-processes
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -5693,6 +5805,9 @@ symbols:
     meaning: the Frobenius endomorphism (x, y) -> (x^q, y^q) of an elliptic curve over F_q
     concept: frobenius-endomorphism
     volume: T4
+    local:
+      - meaning: the density of N(0, 1)
+        scope: P3/13-brownian-motion
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -5824,6 +5939,9 @@ symbols:
     meaning: the homomorphism from the free product of the groups pi_1(U_alpha) to pi_1(X)
     concept: seifert-van-kampen-theorem
     volume: G5
+    local:
+      - meaning: the distribution function of N(0, 1)
+        scope: P3
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -5834,3 +5952,215 @@ symbols:
   - latex: 'e_{.}(.)'
     meaning: the exponent sum e_s(r) of a letter s in a word r
     volume: G5
+  # P3 Probability Theory, Chapter 10
+  - latex: '(\mathcal{F}_n)'
+    meaning: a filtration, an increasing sequence of σ-algebras
+    concept: filtration
+    volume: P3
+  - latex: '\mathcal{F}_\tau'
+    meaning: the σ-algebra of the events before the stopping time \tau
+    concept: stopping-time-sigma-algebra
+    volume: P3
+  - latex: 'X^\tau'
+    meaning: the process X stopped at the time \tau, with X^\tau_n = X_{\tau \wedge n}
+    concept: stopped-process
+    volume: P3
+  - latex: '(H \cdot X)_n'
+    meaning: the martingale transform of X by the predictable process H
+    concept: martingale-transform
+    volume: P3
+    local:
+      - meaning: the gain of the trades
+        scope: P3/11-martingale-convergence
+  - latex: '\langle M \rangle_n'
+    meaning: the predictable quadratic variation of a square integrable martingale M, the compensator of M^2
+    concept: doob-decomposition
+    volume: P3
+  # P3 Probability Theory, Chapter 11
+  - latex: 'U_n[a, b]'
+    meaning: the number of upcrossings of the interval [a, b] by a process up to the time n
+    concept: upcrossing
+    volume: P3
+  # P3 Probability Theory, Chapter 12
+  - latex: '\mathbb{P}_x'
+    meaning: the law of the canonical Markov chain that starts at x; \mathbb{E}_x is its expectation
+    concept: canonical-markov-chain
+    volume: P3
+  - latex: 'N_t'
+    meaning: the number of arrivals of a Poisson process by the time t
+    concept: poisson-process
+    volume: P3
+    local:
+      - meaning: the number of renewals by the time t
+        scope: P3/04-strong-law
+  # P3 Probability Theory, Chapter 13
+  - latex: '\mathbb{W}'
+    meaning: the Wiener measure on the space of continuous paths
+    concept: wiener-measure
+    volume: P3
+  # P3 Probability Theory, Chapter 1, symbol tables
+  - latex: 'F^{-1}(.)'
+    meaning: the quantile function, the least x with F(x) \ge u
+    volume: P3
+  # P3 Probability Theory, Chapter 2, symbol tables
+  - latex: '\mathbf{1}_A'
+    meaning: the indicator of the event A
+    volume: P3
+  - latex: 'L^p'
+    meaning: the random variables X with \mathbb{E}\lvert X \rvert^p < \infty
+    volume: P3
+  - latex: 'x^+'
+    meaning: the positive part \max(x, 0)
+    volume: P3
+  - latex: 'd\mathbb{Q}/d\mathbb{P}'
+    meaning: the density of \mathbb{Q} with respect to \mathbb{P}
+    volume: P3
+  - latex: '\mathbb{E}_\mathbb{Q}'
+    meaning: the expectation under \mathbb{Q}
+    volume: P3
+  # P3 Probability Theory, Chapter 3, symbol tables
+  - latex: 'Y_S'
+    meaning: the parity \sum_{i \in S} B_i \bmod 2 of the bits in S
+    volume: P3
+  # P3 Probability Theory, Chapter 4, symbol tables
+  - latex: 'Y_n'
+    meaning: the truncation X_n \mathbf{1}\{\lvert X_n \rvert \le c\}
+    volume: P3
+    local:
+      - meaning: the jump chain
+        scope: P3/12-markov-processes
+  - latex: '\varepsilon_n'
+    meaning: independent random signs, each 1 or -1 with the probability \frac12
+    volume: P3
+  # P3 Probability Theory, Chapter 5, symbol tables
+  - latex: 'A^\varepsilon'
+    meaning: the points at a distance less than \varepsilon from A
+    volume: P3
+  # P3 Probability Theory, Chapter 6, symbol tables
+  - latex: '(x)_+'
+    meaning: \max(x, 0)
+    volume: P3
+  # P3 Probability Theory, Chapter 7, symbol tables
+  - latex: 'X_{n,k}'
+    meaning: the term k of the row n of a triangular array
+    volume: P3
+  - latex: '\sigma_{n,k}^2'
+    meaning: the variance of X_{n,k}
+    volume: P3
+  - latex: 'd_n'
+    meaning: the distance \sup_x \lvert F_n(x) - \Phi(x) \rvert
+    volume: P3
+  - latex: 'h_T'
+    meaning: the smoothing density
+    volume: P3
+  # P3 Probability Theory, Chapter 8, symbol tables
+  - latex: 'D_\Lambda'
+    meaning: the set of \theta with \Lambda(\theta) < \infty
+    volume: P3
+  - latex: '\mathbb{P}_\theta'
+    meaning: the tilted probability
+    volume: P3
+  - latex: 'W'
+    meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
+    volume: P3
+    local:
+      - meaning: the mean time in the system
+        scope: P3/12-markov-processes
+  # P3 Probability Theory, Chapter 9, symbol tables
+  - latex: 'L^2(.)'
+    meaning: the square integrable \mathcal{G}-measurable variables
+    volume: P3
+  - latex: '\mathbb{P}_Y'
+    meaning: the law of Y
+    volume: P3
+  - latex: 'g_k'
+    meaning: the gain
+    volume: P3
+  - latex: 'q'
+    meaning: the variance of the state noise
+    volume: P3
+  # P3 Probability Theory, Chapter 10, symbol tables
+  - latex: 'X_\tau'
+    meaning: the value of X at the stopping time \tau
+    volume: P3
+  - latex: '\rho'
+    meaning: the ratio q/p in the gambler's ruin
+    volume: P3
+    local:
+      - meaning: the load \lambda / \mu of a queue
+        scope: P3/12-markov-processes
+  - latex: 'k_i'
+    meaning: the mean duration from i
+    volume: P3
+  - latex: '\bar X_n'
+    meaning: the running maximum \max_{k \le n} X_k
+    volume: P3
+  # P3 Probability Theory, Chapter 11, symbol tables
+  - latex: '\beta_{r,b}'
+    meaning: the beta density with the parameters r and b
+    volume: P3
+  - latex: 'X_\infty'
+    meaning: the almost sure limit of a martingale
+    volume: P3
+  - latex: '\mathcal{F}_\infty'
+    meaning: the σ-algebra \sigma\big(\bigcup_n \mathcal{F}_n\big)
+    volume: P3
+  - latex: '\mathcal{G}_n'
+    meaning: a decreasing sequence of σ-algebras
+    volume: P3
+  - latex: '\mathcal{G}_\infty'
+    meaning: the intersection of the σ-algebras \mathcal{G}_n
+    volume: P3
+  - latex: '\mathcal{D}_n'
+    meaning: the σ-algebra of the dyadic intervals of length 2^{-n}
+    volume: P3
+  - latex: 'm'
+    meaning: the mean number of children
+    volume: P3
+  - latex: '\xi_k'
+    meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
+    volume: P3
+  # P3 Probability Theory, Chapter 12, symbol tables
+  - latex: 'Pf'
+    meaning: the function x \mapsto \int f(y) \, P(x, dy)
+    volume: P3
+  - latex: '\mu P'
+    meaning: the law B \mapsto \int P(x, B) \, \mu(dx)
+    volume: P3
+  - latex: 'PQ'
+    meaning: the composition of two kernels
+    volume: P3
+  - latex: '\mathbb{P}_\mu'
+    meaning: the law of the canonical chain with the initial law \mu
+    volume: P3
+  - latex: '\mathbb{E}_x'
+    meaning: the expectation under \mathbb{P}_x
+    volume: P3
+  - latex: 'G_n'
+    meaning: the gaps of a Poisson process
+    volume: P3
+  - latex: 'A_t'
+    meaning: the age at the time t
+    volume: P3
+  - latex: 'J_n'
+    meaning: the jump times
+    volume: P3
+  # P3 Probability Theory, Chapter 13, symbol tables
+  - latex: 'S_k'
+    meaning: the simple random walk
+    volume: P3
+  - latex: '\widetilde{W}_n'
+    meaning: its polygon on [0, 1]
+    volume: P3
+  - latex: '\mathcal{F}_t'
+    meaning: the σ-algebra of the path up to t
+    volume: P3
+  - latex: '\mathcal{F}_{0+}'
+    meaning: the germ σ-algebra at 0
+    volume: P3
+  - latex: '\tau'
+    meaning: a stopping time
+    volume: P3
+    local:
+      - meaning: the exit time from an interval
+        scope: P3/13-brownian-motion
