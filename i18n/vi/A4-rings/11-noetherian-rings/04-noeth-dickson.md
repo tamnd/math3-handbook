@@ -1,7 +1,7 @@
 ---
 title: Iđêan đơn thức và bổ đề Dickson
 source: content/A4-rings/11-noetherian-rings/04-noeth-dickson.md
-source_hash: "69e9db78"
+source_hash: "d8c3d0fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $F$ là một trường. Một *đơn thức* trong $F[x_1, \dots, x_n]$ là
 
 ::: definition def:noeth-monomial-ideal (Iđêan đơn thức)
 Một **iđêan đơn thức** của $F[x_1, \dots, x_n]$ là một iđêan sinh bởi một tập các đơn thức. Tập này có thể vô hạn.
+:::
+
+::: lean def:noeth-monomial-ideal
 :::
 
 Vậy $(x^2, xy^3)$ và $(x^k y^{10-k} : 0 \leq k \leq 10)$ là các iđêan đơn thức của $F[x, y]$, còn $(x + y)$ thì không, như bổ đề dưới đây cho thấy. Câu hỏi một đa thức có nằm trong một iđêan đơn thức hay không là một câu hỏi về các vectơ.
@@ -25,6 +28,9 @@ Cho $I$ là iđêan sinh bởi một tập $M$ các đơn thức.
 
 ::: proof
 Cho $f \in I$. Khi đó $f = h_1 x^{\alpha(1)} + \dots + h_k x^{\alpha(k)}$ với $h_j \in F[x_1, \dots, x_n]$ và $x^{\alpha(j)} \in M$. Viết mỗi $h_j$ thành tổng các hạng tử và nhân ra. Mỗi hạng tử ở vế phải là bội của một $x^{\alpha(j)}$ nào đó. Hệ số của $x^\beta$ trong $f$ là tổng các hệ số của những hạng tử có đơn thức $x^\beta$. Nếu nó khác $0$, thì có một hạng tử có đơn thức $x^\beta$, nên $x^\beta$ là bội của một $x^{\alpha(j)}$ nào đó. Điều này chứng minh một chiều của cả hai phần. Các chiều còn lại đúng vì $I$ là một iđêan.
+:::
+
+::: lean lem:noeth-monomial-membership
 :::
 
 Theo bổ đề, $x + y \notin (x^2, xy^3)$, và $(x + y)$ không phải là một iđêan đơn thức: nếu nó là iđêan đơn thức, bổ đề sẽ đặt hạng tử $x$ vào trong nó.
@@ -41,6 +47,9 @@ Các đơn thức của một iđêan đơn thức của $F[x, y]$ là các đi�
 ::: proof
 1. Theo @cor:noeth-polynomials, iđêan $I$ hữu hạn sinh, chẳng hạn $I = (f_1, \dots, f_k)$. Mỗi hạng tử của $f_j$ nằm trong $I$ theo @lem:noeth-monomial-membership, nên có một đơn thức của $M$ chia hết nó. Cho $M_0$ là một tập hữu hạn các đơn thức của $M$ chứa một ước như vậy cho mỗi hạng tử của mỗi $f_j$. Khi đó mỗi $f_j$ nằm trong $(M_0)$, và $I \subseteq (M_0) \subseteq I$.
 2. Các iđêan $I_k = (x^{\alpha(1)}, \dots, x^{\alpha(k)})$ tạo thành một dây chuyền tăng, dây chuyền này dừng theo @cor:noeth-polynomials. Vậy $I_N = I_{N+1}$ với một $N$ nào đó. Khi đó $x^{\alpha(N+1)} \in I_N$, và theo @lem:noeth-monomial-membership có một $x^{\alpha(i)}$ với $i \leq N$ chia hết nó. Lấy $j = N + 1$.
+:::
+
+::: lean thm:noeth-dickson
 :::
 
 Chứng minh này dùng định lý cơ sở. Bổ đề Dickson cũng có một chứng minh trực tiếp bằng quy nạp theo $n$, hoàn toàn không dùng đến vành (@exr:noeth-dickson-induction). Với chứng minh trực tiếp đó, lập luận ở cuối mục này cho một chứng minh thứ hai của định lý cơ sở trên một trường.

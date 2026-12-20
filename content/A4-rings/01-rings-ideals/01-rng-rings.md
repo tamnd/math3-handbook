@@ -15,12 +15,18 @@ A **ring** is a set $R$ with two binary operations, an addition $(a, b) \mapsto 
 4. the distributive laws hold: $a(b + c) = ab + ac$ and $(a + b)c = ac + bc$ for all $a, b, c$.
 :::
 
+::: lean def:rng-ring
+:::
+
 The first axiom is the definition of an [[abelian-group|abelian group]] from A3 (@def:grp-abelian), and the additive group of $R$ is that group. The multiplication does not make $R$ a group, since $0$ has no inverse (except in one small ring below). The two distributive laws are the only axioms that connect the two operations. Without them, a ring would be two unrelated structures on one set.
 
 The element $1$ is unique: if $1'$ is a second one, then $1 = 1 \cdot 1' = 1'$. We call it the identity of $R$. Some books do not ask for an identity, and for them the even integers $2\mathbb{Z}$ are a ring. In this volume every ring has a $1$, and so $2\mathbb{Z}$ is not a ring.
 
 ::: definition def:rng-commutative (Commutative ring)
 A ring $R$ is a **commutative ring** when $ab = ba$ for all $a, b$ in $R$.
+:::
+
+::: lean def:rng-commutative
 :::
 
 ::: example ex:rng-number-rings (Rings of numbers)
@@ -61,6 +67,9 @@ Let $R$ be a ring and let $a, b, c \in R$. Then:
 4. By part 2, $(-1)a = -(1a) = -a$.
 5. If $1 = 0$, then $a = 1a = 0a = 0$ for every $a$, by part 1.
 6. By the distributive law and part 2, $a(b - c) = ab + a(-c) = ab - ac$. The second rule is similar.
+:::
+
+::: lean prop:rng-basic-rules
 :::
 
 The proof of part 1 is the reason why $0$ has no inverse in a ring with $1 \neq 0$: if $0b = 1$, then $1 = 0$. So "division by zero" is impossible in every ring other than the zero ring.

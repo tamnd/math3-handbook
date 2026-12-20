@@ -12,6 +12,9 @@ since a number is a multiple of $360$ exactly when it is a multiple of $8$, of $
 An ideal $Q \neq R$ of a ring $R$ is a **primary ideal** if $ab \in Q$ and $a \notin Q$ imply $b^n \in Q$ for some $n \geq 1$.
 :::
 
+::: lean def:noeth-primary
+:::
+
 A prime ideal is primary, with $n = 1$. In other words, $Q$ is primary exactly when $Q \neq R$ and every zero divisor of $R/Q$ is nilpotent. The class of $b$ is a zero divisor of $R/Q$ when $ab \in Q$ for some $a \notin Q$, and it is nilpotent when $b^n \in Q$.
 
 The *radical* of an ideal $I$ is the set
@@ -24,6 +27,9 @@ If $Q$ is a primary ideal, then $\sqrt{Q}$ is a prime ideal, and it is the small
 
 ::: proof
 Let $P = \sqrt{Q}$. If $a^m \in Q$ and $b^n \in Q$, then each term $\binom{m+n}{k} a^k b^{m+n-k}$ of $(a + b)^{m+n}$ has $k \geq m$ or $m + n - k \geq n$, so it lies in $Q$. Hence $a + b \in P$, and $(ra)^m = r^m a^m \in Q$ gives $ra \in P$. Also $-a \in P$, so $P$ is an ideal. It is not $R$, since $1 \notin Q$. Let $ab \in P$ with $a \notin P$. Then $a^n b^n \in Q$ for some $n$, and $a^n \notin Q$. So $(b^n)^k \in Q$ for some $k$, since $Q$ is primary, and $b \in P$. So $P$ is prime. A prime ideal $P'$ that contains $Q$ contains $P$: if $a^n \in Q \subseteq P'$, then $a \in P'$.
+:::
+
+::: lean prop:noeth-primary-radical
 :::
 
 If $\sqrt{Q} = P$, we say that $Q$ is *$P$-primary*. In $\mathbb{Z}$ the primary ideals are the ones of the opening example.
@@ -65,6 +71,9 @@ Call an ideal $J \neq R$ *irreducible* if $J = K \cap L$ with ideals $K$ and $L$
 First, every ideal $I \neq R$ is an intersection of finitely many irreducible ideals. Let $\mathcal{S}$ be the set of the ideals $I \neq R$ that are not, and suppose that it is not empty. By @thm:noeth-equivalent it has a maximal element $I$. Then $I$ is not irreducible, so $I = K \cap L$ with $K \neq I$ and $L \neq I$. Both contain $I$ strictly, and neither is $R$, since $I = K \cap R$ would give $I = K$. By maximality $K$ and $L$ are not in $\mathcal{S}$. So each is a finite intersection of irreducible ideals, and so is $I$, a contradiction.
 
 Second, every irreducible ideal $Q$ is primary. The ideals of $\bar R = R/Q$ correspond to the ideals of $R$ that contain $Q$, and the correspondence of @thm:rquo-correspondence keeps inclusions, so it keeps intersections. So the zero ideal of $\bar R$ is irreducible, and $\bar R$ is Noetherian by @prop:noeth-quotient. We show that every zero divisor $b$ of $\bar R$ is nilpotent. Let $ab = 0$ with $a \neq 0$. The annihilators $\operatorname{Ann}(b^k) = \{ r : r b^k = 0 \}$ are ideals, and they form an ascending chain. It stops, so $\operatorname{Ann}(b^n) = \operatorname{Ann}(b^{n+1})$ for some $n$. Let $y \in (a) \cap (b^n)$, say $y = ra = s b^n$. Then $yb = rab = 0$, so $s b^{n+1} = 0$, and $s \in \operatorname{Ann}(b^{n+1}) = \operatorname{Ann}(b^n)$. So $y = s b^n = 0$, and $(a) \cap (b^n) = 0$. Since $0$ is irreducible and $(a) \neq 0$, we get $(b^n) = 0$. So $b$ is nilpotent, and $Q$ is primary.
+:::
+
+::: lean thm:noeth-lasker-noether
 :::
 
 Lasker proved the theorem for polynomial rings in 1905 [@lasker1905]. Noether found this proof for every ring with the chain condition in 1921 [@noether1921].

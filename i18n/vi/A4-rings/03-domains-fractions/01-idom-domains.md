@@ -1,7 +1,7 @@
 ---
 title: Miền nguyên
 source: content/A4-rings/03-domains-fractions/01-idom-domains.md
-source_hash: "eefc67ee"
+source_hash: "4a2ab58c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong $\mathbb{Z}$, nếu $3a = 3b$ thì $a = b$: ta có thể giản ước nh�
 
 ::: definition def:idom-domain (Miền nguyên)
 Một **miền nguyên** là một vành giao hoán $R$ với $1 \neq 0$ và không có ước của không. Tức là với mọi $a$ và $b$ trong $R$, nếu $ab = 0$ thì $a = 0$ hoặc $b = 0$.
+:::
+
+::: lean def:idom-domain
 :::
 
 Như Chương 2, ta thường nói gọn là miền. Điều kiện $1 \neq 0$ loại trừ vành không, cũng như số $1$ không phải là số nguyên tố. Một cách tương đương, theo @thm:rquo-prime-maximal, một vành giao hoán $R$ là một miền nguyên khi và chỉ khi iđêan $(0)$ của nó là một [[prime-ideal|iđêan nguyên tố]].
@@ -39,6 +42,9 @@ Cho $R$ là một vành giao hoán với $1 \neq 0$. Khi đó $R$ là một mi�
 Cho $R$ là một miền nguyên, và cho $ac = bc$ với $c \neq 0$. Khi đó $(a - b)c = 0$, nên $a - b = 0$, và $a = b$. Ngược lại, giả sử luật giản ước đúng, và cho $ab = 0$ với $a \neq 0$. Khi đó $ba = 0 \cdot a$, và giản ước $a$ cho $b = 0$.
 :::
 
+::: lean prop:idom-cancellation
+:::
+
 Nói cách khác, $R$ là một miền nguyên khi và chỉ khi ánh xạ $x \mapsto cx$ từ $R$ vào $R$ là đơn ánh với mỗi $c \neq 0$. @fig:idom-cancellation cho thấy ánh xạ này với $c = 3$ trong $\mathbb{Z}/6$ và trong $\mathbb{Z}/7$.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
@@ -53,6 +59,9 @@ Cho $n \geq 2$. Vành $\mathbb{Z}/n$ là một miền nguyên khi và chỉ khi 
 Nếu $n = ab$ với $1 < a, b < n$ thì $a \neq 0$ và $b \neq 0$ trong $\mathbb{Z}/n$, nhưng $ab = 0$. Vậy $\mathbb{Z}/n$ không phải là một miền nguyên. Cho $n = p$ là số nguyên tố, và cho $ab = 0$ trong $\mathbb{Z}/p$. Khi đó $p$ chia hết số nguyên $ab$, nên $p$ chia hết $a$ hoặc $b$ theo bổ đề Euclid (@thm:euclid-lemma). Vậy $a = 0$ hoặc $b = 0$ trong $\mathbb{Z}/p$.
 :::
 
+::: lean prop:idom-zn-domain
+:::
+
 Chương 2 đã chứng minh nhiều hơn: $\mathbb{Z}/p$ là một trường (@cor:rquo-zn-field). Định lý tiếp theo giải thích vì sao điều này phải đúng. Một miền nguyên hữu hạn không có chỗ cho các phần tử không có nghịch đảo.
 
 ::: theorem thm:idom-finite-domain-field (Một miền nguyên hữu hạn là một trường)
@@ -61,6 +70,9 @@ Mọi miền nguyên hữu hạn đều là một trường.
 
 ::: proof
 Cho $R$ là một miền nguyên hữu hạn, và cho $a \neq 0$ trong $R$. Ánh xạ $x \mapsto ax$ từ $R$ vào $R$ là đơn ánh theo @prop:idom-cancellation. Một đơn ánh từ một tập hữu hạn vào chính nó là toàn ánh. Vậy có một $x$ với $ax = 1$, và cũng có $xa = 1$, vì $R$ giao hoán. Vậy mọi phần tử khác không đều khả nghịch, và $R$ là một trường.
+:::
+
+::: lean thm:idom-finite-domain-field
 :::
 
 Đây là @exr:rng-finite-domain của Chương 1. Chứng minh không tìm ra nghịch đảo: nó chỉ cho thấy nghịch đảo tồn tại. Trong $\mathbb{Z}/7$ ánh xạ $x \mapsto 3x$ của @fig:idom-cancellation đi tới $1$ tại $x = 5$, nên $3^{-1} = 5$. Từ “hữu hạn” là cần thiết: $\mathbb{Z}$ và $F[x]$ là các miền nguyên vô hạn không phải là trường.
@@ -81,6 +93,9 @@ Cho $R$ là một miền nguyên, và cho $f \in R[x]$ là một đa thức khá
 
 ::: proof
 Trước hết, với mỗi $r$ trong $R$ có một $q$ trong $R[x]$ với $f(x) = (x - r)q(x) + f(r)$. Thật vậy, $f(x) - f(r)$ là tổng các số hạng $a_k(x^k - r^k)$, và $x^k - r^k = (x - r)(x^{k-1} + x^{k-2}r + \dots + r^{k-1})$. Ta chứng minh khẳng định bằng quy nạp theo $n$. Với $n = 0$, $f$ là một hằng số khác không, không có nghiệm. Cho $n \geq 1$, và cho $r$ là một nghiệm. Khi đó $f = (x - r)q$, và $\deg q = n - 1$ theo quy tắc về bậc. Nếu $s \neq r$ là một nghiệm khác thì $(s - r)q(s) = 0$ với $s - r \neq 0$, nên $q(s) = 0$. Theo giả thiết quy nạp $q$ có nhiều nhất $n - 1$ nghiệm, nên $f$ có nhiều nhất $n$ nghiệm.
+:::
+
+::: lean prop:idom-roots
 :::
 
 @sec:idom-frobenius dùng điều này để tìm các phần tử mà ánh xạ Frobenius giữ cố định.

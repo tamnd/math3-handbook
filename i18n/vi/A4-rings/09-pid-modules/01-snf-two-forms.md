@@ -1,7 +1,7 @@
 ---
 title: Hai dạng Smith, một định lý
 source: content/A4-rings/09-pid-modules/01-snf-two-forms.md
-source_hash: "3ac4287a"
+source_hash: "a81993e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Trong chương này $R$ là một miền iđêan chính, trừ khi ta nói khác
 
 ::: definition def:snf-equivalent (Ma trận tương đương)
 Cho $R$ là một vành giao hoán. Hai ma trận cỡ $n \times k$ là $A$ và $B$ trên $R$ là *tương đương* khi $B = PAQ$ với một ma trận khả nghịch $P$ cỡ $n \times n$ và một ma trận khả nghịch $Q$ cỡ $k \times k$ trên $R$.
+:::
+
+::: lean def:snf-equivalent
 :::
 
 Sự tương đương là một quan hệ tương đương, vì các ma trận khả nghịch của mỗi cỡ tạo thành một nhóm. Theo @prop:modh-free-matrices, một ma trận vuông trên $R$ khả nghịch khi và chỉ khi định thức của nó là một phần tử khả nghịch của $R$. Theo @prop:modh-change-presentation, các ma trận tương đương biểu diễn các môđun đẳng cấu. Chiều ngược lại sai: ma trận cỡ $1 \times 1$ là $(2)$ và ma trận cỡ $2 \times 2$ là $\operatorname{diag}(1, 2)$ đều biểu diễn $\mathbb{Z}/2$, và các ma trận khác cỡ không bao giờ tương đương. @sec:snf-uniqueness tìm ra bất biến đúng của môđun.

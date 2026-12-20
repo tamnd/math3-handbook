@@ -1,7 +1,7 @@
 ---
 title: Miền Euclid
 source: content/A4-rings/04-factorization-domains/03-ufd-euclidean.md
-source_hash: "f359807d"
+source_hash: "4c9abe0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ F1 đã chứng minh phân tích duy nhất trong $\mathbb{Z}$ từ phép chia c
 ::: definition def:ufd-euclidean (Miền Euclid)
 Một **miền Euclid** là một miền nguyên $R$ cùng với một hàm $\delta : R \setminus \{0\} \to \{0, 1, 2, \dots\}$, gọi là một **hàm Euclid**, có tính chất sau. Với mọi $a$ và $b$ thuộc $R$ với $b \neq 0$, có $q$ và $r$ thuộc $R$ với
 $$ a = qb + r , \qquad r = 0 \text{ hoặc } \delta(r) < \delta(b) . $$
+:::
+
+::: lean def:ufd-euclidean
 :::
 
 Phần tử $q$ là một thương và $r$ là một số dư. Chúng không nhất thiết duy nhất, và các chứng minh dưới đây không bao giờ cần tính duy nhất.
@@ -32,6 +35,9 @@ Với $a$ và $b$ thuộc $\mathbb{Z}[i]$ với $b \neq 0$, có $q$ và $r$ thu�
 ::: proof
 Tính thương $a/b = x + yi$ trong $\mathbb{C}$. Các phần $x$ và $y$ của nó là các số hữu tỉ. Chọn các số nguyên $m$ và $n$ với $\lvert x - m \rvert \leq \tfrac12$ và $\lvert y - n \rvert \leq \tfrac12$, và đặt $q = m + ni$. Khi đó $r = a - qb$ thuộc $\mathbb{Z}[i]$, và
 $$ N(r) = \lvert b \rvert^2 \, \Bigl\lvert \frac ab - q \Bigr\rvert^2 \leq N(b) \Bigl( \frac14 + \frac14 \Bigr) = \frac12 N(b) . $$
+:::
+
+::: lean prop:ufd-gaussian-euclidean
 :::
 
 Nói bằng lời: $q$ là điểm lưới gần $a/b$ nhất, và số dư bằng $b$ nhân với sai số. Sai số nằm trong một hình vuông cạnh 1 quanh $q$, nên độ dài của nó không quá $\sqrt 2 / 2$ (@fig:ufd-division-gaussian).
@@ -70,6 +76,9 @@ Cho $R$ là một miền Euclid, và cho $a$ và $b$ là các phần tử của 
 
 ::: proof
 Chứng minh của @thm:euclid-algorithm áp dụng nguyên văn. Nếu $a = qb + r$, thì các ước chung của $a$ và $b$ là các ước chung của $b$ và $r$. Vậy mọi cặp của thuật toán có cùng các ước chung, và cặp cuối cùng là $(d, 0)$, có các ước chung là các ước của $d$. Vậy $d$ là một ước chung, và mọi ước chung đều chia hết $d$. Với $s$ và $t$, mỗi số dư bằng $a$ nhân một phần tử cộng $b$ nhân một phần tử, bằng quy nạp dọc theo thuật toán, như trong @thm:bezout.
+:::
+
+::: lean prop:ufd-euclid-gcd
 :::
 
 ::: example ex:ufd-euclid-gaussian (Một ước chung lớn nhất trong Z[i])

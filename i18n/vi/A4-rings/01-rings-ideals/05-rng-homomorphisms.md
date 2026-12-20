@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu vành
 source: content/A4-rings/01-rings-ideals/05-rng-homomorphisms.md
-source_hash: "1a61765f"
+source_hash: "676d28dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Phép rút gọn modulo $5$ gửi mỗi số nguyên tới lớp đồng dư c�
 ::: definition def:rng-homomorphism (Đồng cấu vành)
 Cho $R$ và $S$ là các vành. Một **đồng cấu vành** là một ánh xạ $\varphi : R \to S$ sao cho, với mọi $a, b \in R$,
 $$ \varphi(a + b) = \varphi(a) + \varphi(b), \qquad \varphi(ab) = \varphi(a)\varphi(b), \qquad \varphi(1) = 1 . $$
+:::
+
+::: lean def:rng-homomorphism
 :::
 
 Quy tắc thứ nhất nói rằng $\varphi$ là một đồng cấu của các nhóm cộng. Vậy $\varphi(0) = 0$ và $\varphi(-a) = -\varphi(a)$ theo A3 (@def:hom-homomorphism). Quy tắc thứ ba không suy ra từ hai quy tắc kia. Ánh xạ $\mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$, $a \mapsto (a, 0)$, tôn trọng tổng và tích, nhưng nó gửi $1$ tới $(1, 0)$, không phải phần tử đơn vị $(1, 1)$. Ta không coi nó là một đồng cấu vành.
@@ -50,12 +53,18 @@ Với mọi vành $R$, có đúng một đồng cấu vành $\mathbb{Z} \to R$. 
 Cho $\varphi : \mathbb{Z} \to R$ là một đồng cấu vành. Khi đó $\varphi(1) = 1$, nên $\varphi(k) = \varphi(1 + \dots + 1) = k \cdot 1$ với $k \geq 1$, $\varphi(0) = 0$ và $\varphi(-k) = -(k \cdot 1)$. Vậy có nhiều nhất một đồng cấu. Ngược lại, ánh xạ $k \mapsto k \cdot 1$ tôn trọng tổng theo các luật bội trong nhóm $(R, +)$. Nó tôn trọng tích, vì $(j \cdot 1)(k \cdot 1) = jk \cdot (1 \cdot 1) = jk \cdot 1$ theo các luật phân phối, và nó gửi $1$ tới $1$.
 :::
 
+::: lean prop:rng-from-z
+:::
+
 Với $R = \mathbb{Z}/n$ đồng cấu này là phép rút gọn modulo $n$. Với $R = M_2(\mathbb{R})$ nó gửi $k$ tới ma trận vô hướng $kI_2$. Chương 3 dùng hạt nhân của nó để định nghĩa đặc số của một vành.
 
 ## Hạt nhân và ảnh
 
 ::: definition def:rng-kernel (Hạt nhân của một đồng cấu vành)
 Tập $\ker \varphi = \{a \in R : \varphi(a) = 0\}$ là **hạt nhân của đồng cấu vành** $\varphi : R \to S$. Ảnh của đồng cấu là $\operatorname{im} \varphi = \{\varphi(a) : a \in R\}$.
+:::
+
+::: lean def:rng-kernel
 :::
 
 Hạt nhân là hạt nhân của $\varphi$ như một đồng cấu của các nhóm cộng (@def:hom-kernel). Vậy $\varphi$ đơn ánh đúng khi $\ker \varphi = \{0\}$, theo @prop:hom-injective-kernel. Ảnh là một vành con của $S$: nó chứa $\varphi(1) = 1$, và $\varphi(a) - \varphi(b) = \varphi(a - b)$ và $\varphi(a)\varphi(b) = \varphi(ab)$ nằm trong nó.
@@ -73,6 +82,9 @@ Hạt nhân không là một vành con, trừ khi $S$ là vành không. Nó ch�
 
 ::: definition def:rng-isomorphism (Đẳng cấu vành)
 Một **đẳng cấu vành** là một đồng cấu vành mà là một song ánh. Hai vành $R$ và $S$ là **các vành đẳng cấu** khi có một đẳng cấu vành $R \to S$, và khi đó ta viết $R \cong S$.
+:::
+
+::: lean def:rng-isomorphism
 :::
 
 Ánh xạ ngược của một đẳng cấu vành $\varphi$ là một đẳng cấu vành. Thật vậy, với $x = \varphi(a)$ và $y = \varphi(b)$ ta có $\varphi(ab) = xy$, nên $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$. Với tổng cũng vậy. Các vành đẳng cấu có cùng cấu trúc: cùng số phần tử khả nghịch, số ước của không và số phần tử lũy linh, và cùng các iđêan theo nghĩa của mục sau.

@@ -16,6 +16,9 @@ $$ \bar f \, \bar g = \overline{fg} = 0 . $$
 The ring $(R/(p))[x]$ is a domain by @prop:pring-degree, so $\bar f = 0$ or $\bar g = 0$. That is, $p$ divides all coefficients of $f$ or all coefficients of $g$. This contradicts the assumption that $f$ and $g$ are primitive.
 :::
 
+::: lean thm:pring-gauss-lemma
+:::
+
 The statement is called **Gauss's lemma for polynomials**, to tell it from Gauss's lemma on quadratic residues in number theory. The proof turns a question about divisibility in $R$ into the fact that a polynomial ring over a domain has no zero divisors. @fig:pring-mod-p shows the step for two polynomials that are not primitive.
 
 ::: figure fig:pring-mod-p {fig=a4-pring-mod-p width=0.9}
@@ -30,6 +33,9 @@ For nonzero $f$ and $g$ in $R[x]$, $\operatorname{cont}(fg) \sim \operatorname{c
 
 ::: proof
 Write $f = c f_1$ and $g = d g_1$ with $c = \operatorname{cont}(f)$, $d = \operatorname{cont}(g)$ and $f_1$, $g_1$ primitive. Then $fg = cd \, (f_1 g_1)$, and $f_1 g_1$ is primitive by @thm:pring-gauss-lemma. By the uniqueness in @prop:pring-content-primitive, $cd$ is a content of $fg$.
+:::
+
+::: lean prop:pring-content-product
 :::
 
 ::: example ex:pring-content-product (The content of a product over the integers)
@@ -50,6 +56,9 @@ Let $f$ be primitive in $R[x]$ and let $g \in R[x]$. If $f$ divides $g$ in $K[x]
 If $g = 0$, then $g = f \cdot 0$. Let $g \neq 0$, and let $g = fh$ with $h \in K[x]$. Write $h = c h_1$ with $c \in K$ and $h_1$ primitive in $R[x]$ (@prop:pring-content-fraction). Then $g = c \, (f h_1)$, and $f h_1$ is primitive by @thm:pring-gauss-lemma. Also $g = \operatorname{cont}(g) g_1$ with $g_1$ primitive. The uniqueness in @prop:pring-content-fraction gives $c = u \operatorname{cont}(g)$ for a unit $u$ of $R$, so $c \in R$. Then $h = c h_1$ lies in $R[x]$.
 :::
 
+::: lean lem:pring-divides-primitive
+:::
+
 ::: proposition prop:pring-irreducible-over-fraction-field (Irreducible over R and over K)
 Let $f$ be a primitive polynomial in $R[x]$ of degree at least $1$.
 
@@ -61,6 +70,9 @@ Let $f$ be a primitive polynomial in $R[x]$ of degree at least $1$.
 1. Write $G = a^{-1} g$ with $a \in K$ and $g$ primitive in $R[x]$ (@prop:pring-content-fraction). Then $g$ divides $f$ in $K[x]$, so by @lem:pring-divides-primitive, $f = gh$ with $h \in R[x]$. Since $gh = (aG)h = f = GH$, we get $h = a^{-1}H$, and the degrees are right.
 
 2. The units of $K[x]$ are the nonzero constants and the units of $R[x]$ are the units of $R$ (@prop:pring-units). Let $f$ be irreducible in $K[x]$, and let $f = gh$ in $R[x]$. In $K[x]$ one factor is a unit, so it has degree $0$, say $g = b \in R$. Then $b$ divides every coefficient of $f$, so $b$ is a unit of $R$, since $f$ is primitive. So $f$ is irreducible in $R[x]$. Conversely, let $f$ be reducible in $K[x]$. Then $f = GH$ with $\deg G, \deg H \geq 1$, since $f$ is not a unit of $K[x]$. Part 1 gives $f = gh$ in $R[x]$ with $\deg g, \deg h \geq 1$. Neither factor is a unit, so $f$ is reducible in $R[x]$.
+:::
+
+::: lean prop:pring-irreducible-over-fraction-field
 :::
 
 The word primitive is needed in part 2. The polynomial $2x + 2$ is irreducible in $\mathbb{Q}[x]$, since it has degree $1$. In $\mathbb{Z}[x]$ it is $2 \cdot (x + 1)$, and neither factor is a unit.

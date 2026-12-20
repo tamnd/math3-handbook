@@ -16,6 +16,9 @@ $$ \bar\varphi(\bar a \bar b) = \bar\varphi(\overline{ab}) = \varphi(ab) = \varp
 The rule fixes the value of $\bar\varphi$ on each class, so $\bar\varphi$ is the only such map.
 :::
 
+::: lean prop:rquo-universal
+:::
+
 In words: a homomorphism that kills $I$ factors through $R/I$. The equation $\bar\varphi \circ \pi = \varphi$ is a triangle of maps, and @fig:rquo-first-iso draws it.
 
 ## The theorem
@@ -28,6 +31,9 @@ is an isomorphism of rings.
 
 ::: proof
 The kernel is an ideal by @thm:rng-kernel-ideal. The image contains $\varphi(1) = 1$, and it is closed under differences and products, since $\varphi(a) - \varphi(b) = \varphi(a - b)$ and $\varphi(a)\varphi(b) = \varphi(ab)$. So it is a subring by @prop:rng-subring-test. By @prop:rquo-universal with $I = \ker\varphi$, the map $\bar\varphi$ is a ring homomorphism, and it is onto $\varphi(R)$. It is one to one, since $\bar\varphi(a + \ker\varphi) = 0$ means $a \in \ker\varphi$, that is, $a + \ker\varphi$ is the zero class. A bijective ring homomorphism is a [[ring-isomorphism|ring isomorphism]].
+:::
+
+::: lean thm:rquo-first-isomorphism
 :::
 
 This is @thm:hom-first-isomorphism for the additive groups, with one more line about products. To identify a quotient $R/I$, find a homomorphism $\varphi$ from $R$ into a known ring, find its image, and show that its kernel is exactly $I$. The inclusion $I \subseteq \ker\varphi$ is usually a check on the generators of $I$. The other inclusion needs an argument, and division with remainder often supplies it.

@@ -27,6 +27,9 @@ Now we show that each element is prime. Let $p \in R$ be irreducible. It is prim
 Let $f$ be of kind 2, and let $f \mid gh$ in $R[x]$. Then $f \mid gh$ in $K[x]$, where $f$ is irreducible and so prime. So $f$ divides $g$ or $h$ in $K[x]$, say $g$. Since $f$ is primitive, $f$ divides $g$ in $R[x]$ by @lem:pring-divides-primitive.
 :::
 
+::: lean prop:pring-irreducibles
+:::
+
 In $\mathbb{Z}[x]$ the irreducible elements are the primes $\pm 2, \pm 3, \pm 5, \dots$ and the primitive polynomials that are irreducible over $\mathbb{Q}$, such as $x + 1$, $2x + 3$ and $x^2 + 1$. The polynomial $2x + 2$ is neither kind.
 
 ## The theorem
@@ -39,6 +42,9 @@ If $R$ is a UFD, then $R[x]$ is a UFD.
 The ring $R[x]$ is a domain (@prop:pring-degree). By @prop:ufd-prime-criterion and @prop:pring-irreducibles, it is enough to show that every nonzero nonunit $f$ of $R[x]$ is a product of irreducible elements.
 
 Write $f = c f_1$ with $c = \operatorname{cont}(f)$ and $f_1$ primitive. If $c$ is not a unit, it is a product of irreducible elements of $R$, and these are irreducible in $R[x]$. It remains to factor $f_1$ when $\deg f_1 \geq 1$. We use induction on the degree. If $f_1$ is irreducible, we are done. Otherwise $f_1 = gh$ with $g$ and $h$ not units. Neither factor is a constant: a constant factor divides all coefficients of $f_1$, so it is a unit, since $f_1$ is primitive. So $g$ and $h$ have degree at least $1$ and less than $\deg f_1$. Both are primitive, since a prime dividing all coefficients of $g$ divides all coefficients of $f_1$. By induction, $g$ and $h$ are products of irreducibles, and so is $f_1$.
+:::
+
+::: lean thm:pring-ufd
 :::
 
 The proof also says how to factor $f$ in $R[x]$. Factor the content in $R$, and factor the primitive part in $K[x]$. Then rescale the factors over $K$ to primitive polynomials over $R$, as in @prop:pring-irreducible-over-fraction-field.
@@ -59,6 +65,9 @@ If $R$ is a UFD, then $R[x_1, \dots, x_n]$ is a UFD for every $n$. In particular
 
 ::: proof
 Use induction on $n$, with $R[x_1, \dots, x_n] = R[x_1, \dots, x_{n-1}][x_n]$ and @thm:pring-ufd. The ring $\mathbb{Z}$ is a UFD by F1, and a field is a UFD with no nonzero nonunits. The ideals $(2, x)$ of $\mathbb{Z}[x]$ and $(x, y)$ of $F[x, y]$ are not principal (@exr:pring-two-x and @prop:pring-not-principal).
+:::
+
+::: lean cor:pring-z-ufd
 :::
 
 @fig:pring-hierarchy places these rings in the chain of Chapter 4. In a UFD that is not a PID, gcds still exist, but Bézout's identity can fail. In $\mathbb{Z}[x]$, $\gcd(2, x) = 1$, but $1$ is not in the ideal $(2, x)$, so $1 \neq 2g + xh$ for all $g$ and $h$ in $\mathbb{Z}[x]$.

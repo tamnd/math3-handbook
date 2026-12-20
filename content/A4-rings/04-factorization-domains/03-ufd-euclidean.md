@@ -11,6 +11,9 @@ A **Euclidean domain** is a domain $R$ with a function $\delta : R \setminus \{0
 $$ a = qb + r , \qquad r = 0 \text{ or } \delta(r) < \delta(b) . $$
 :::
 
+::: lean def:ufd-euclidean
+:::
+
 The element $q$ is a quotient and $r$ is a remainder. They need not be unique, and the proofs below never ask for uniqueness.
 
 ::: example ex:ufd-euclidean (Three Euclidean domains)
@@ -28,6 +31,9 @@ For $a$ and $b$ in $\mathbb{Z}[i]$ with $b \neq 0$, there are $q$ and $r$ in $\m
 ::: proof
 Compute the quotient $a/b = x + yi$ in $\mathbb{C}$. Its parts $x$ and $y$ are rational numbers. Choose integers $m$ and $n$ with $\lvert x - m \rvert \leq \tfrac12$ and $\lvert y - n \rvert \leq \tfrac12$, and put $q = m + ni$. Then $r = a - qb$ lies in $\mathbb{Z}[i]$, and
 $$ N(r) = \lvert b \rvert^2 \, \Bigl\lvert \frac ab - q \Bigr\rvert^2 \leq N(b) \Bigl( \frac14 + \frac14 \Bigr) = \frac12 N(b) . $$
+:::
+
+::: lean prop:ufd-gaussian-euclidean
 :::
 
 In words: $q$ is the lattice point nearest to $a/b$, and the remainder is $b$ times the error. The error lies in a square of side 1 around $q$, so its length is at most $\sqrt 2 / 2$ (@fig:ufd-division-gaussian).
@@ -66,6 +72,9 @@ Let $R$ be a Euclidean domain, and let $a$ and $b$ be elements of $R$, not both 
 
 ::: proof
 The proof of @thm:euclid-algorithm applies word for word. If $a = qb + r$, then the common divisors of $a$ and $b$ are the common divisors of $b$ and $r$. So all the pairs of the algorithm have the same common divisors, and the last pair is $(d, 0)$, whose common divisors are the divisors of $d$. So $d$ is a common divisor, and every common divisor divides $d$. For $s$ and $t$, each remainder is $a$ times an element plus $b$ times an element, by induction along the algorithm, as in @thm:bezout.
+:::
+
+::: lean prop:ufd-euclid-gcd
 :::
 
 ::: example ex:ufd-euclid-gaussian (A gcd in Z[i])

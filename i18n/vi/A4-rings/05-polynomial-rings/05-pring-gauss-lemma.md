@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Gauss
 source: content/A4-rings/05-polynomial-rings/05-pring-gauss-lemma.md
-source_hash: "2c28ec57"
+source_hash: "0e18c8d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \bar f \, \bar g = \overline{fg} = 0 . $$
 Vành $(R/(p))[x]$ là một miền nguyên theo @prop:pring-degree, nên $\bar f = 0$ hoặc $\bar g = 0$. Tức là, $p$ chia hết mọi hệ số của $f$ hoặc mọi hệ số của $g$. Điều này mâu thuẫn với giả thiết $f$ và $g$ nguyên bản.
 :::
 
+::: lean thm:pring-gauss-lemma
+:::
+
 Khẳng định này được gọi là **bổ đề Gauss về đa thức**, để phân biệt với bổ đề Gauss về thặng dư bậc hai trong lý thuyết số. Chứng minh biến một câu hỏi về quan hệ chia hết trong $R$ thành sự kiện rằng một vành đa thức trên một miền nguyên không có ước của không. @fig:pring-mod-p biểu diễn bước này cho hai đa thức không nguyên bản.
 
 ::: figure fig:pring-mod-p {fig=a4-pring-mod-p width=0.9}
@@ -34,6 +37,9 @@ Với $f$ và $g$ khác không trong $R[x]$, $\operatorname{cont}(fg) \sim \oper
 
 ::: proof
 Viết $f = c f_1$ và $g = d g_1$ với $c = \operatorname{cont}(f)$, $d = \operatorname{cont}(g)$ và $f_1$, $g_1$ nguyên bản. Khi đó $fg = cd \, (f_1 g_1)$, và $f_1 g_1$ là nguyên bản theo @thm:pring-gauss-lemma. Theo tính duy nhất trong @prop:pring-content-primitive, $cd$ là một nội dung của $fg$.
+:::
+
+::: lean prop:pring-content-product
 :::
 
 ::: example ex:pring-content-product (Nội dung của một tích trên các số nguyên)
@@ -54,6 +60,9 @@ Cho $f$ nguyên bản trong $R[x]$ và cho $g \in R[x]$. Nếu $f$ chia hết $g
 Nếu $g = 0$, thì $g = f \cdot 0$. Cho $g \neq 0$, và cho $g = fh$ với $h \in K[x]$. Viết $h = c h_1$ với $c \in K$ và $h_1$ nguyên bản trong $R[x]$ (@prop:pring-content-fraction). Khi đó $g = c \, (f h_1)$, và $f h_1$ là nguyên bản theo @thm:pring-gauss-lemma. Ngoài ra $g = \operatorname{cont}(g) g_1$ với $g_1$ nguyên bản. Tính duy nhất trong @prop:pring-content-fraction cho $c = u \operatorname{cont}(g)$ với một phần tử khả nghịch $u$ của $R$, nên $c \in R$. Khi đó $h = c h_1$ thuộc $R[x]$.
 :::
 
+::: lean lem:pring-divides-primitive
+:::
+
 ::: proposition prop:pring-irreducible-over-fraction-field (Bất khả quy trên R và trên K)
 Cho $f$ là một đa thức nguyên bản trong $R[x]$ có bậc ít nhất là $1$.
 
@@ -65,6 +74,9 @@ Cho $f$ là một đa thức nguyên bản trong $R[x]$ có bậc ít nhất là
 1. Viết $G = a^{-1} g$ với $a \in K$ và $g$ nguyên bản trong $R[x]$ (@prop:pring-content-fraction). Khi đó $g$ chia hết $f$ trong $K[x]$, nên theo @lem:pring-divides-primitive, $f = gh$ với $h \in R[x]$. Vì $gh = (aG)h = f = GH$, ta được $h = a^{-1}H$, và các bậc là đúng.
 
 2. Các phần tử khả nghịch của $K[x]$ là các hằng số khác không và các phần tử khả nghịch của $R[x]$ là các phần tử khả nghịch của $R$ (@prop:pring-units). Cho $f$ bất khả quy trong $K[x]$, và cho $f = gh$ trong $R[x]$. Trong $K[x]$ một nhân tử là phần tử khả nghịch, nên nó có bậc $0$, chẳng hạn $g = b \in R$. Khi đó $b$ chia hết mọi hệ số của $f$, nên $b$ là một phần tử khả nghịch của $R$, vì $f$ nguyên bản. Vậy $f$ bất khả quy trong $R[x]$. Ngược lại, cho $f$ khả quy trong $K[x]$. Khi đó $f = GH$ với $\deg G, \deg H \geq 1$, vì $f$ không phải phần tử khả nghịch của $K[x]$. Phần 1 cho $f = gh$ trong $R[x]$ với $\deg g, \deg h \geq 1$. Không nhân tử nào khả nghịch, nên $f$ khả quy trong $R[x]$.
+:::
+
+::: lean prop:pring-irreducible-over-fraction-field
 :::
 
 Từ nguyên bản là cần thiết trong phần 2. Đa thức $2x + 2$ bất khả quy trong $\mathbb{Q}[x]$, vì nó có bậc $1$. Trong $\mathbb{Z}[x]$ nó bằng $2 \cdot (x + 1)$, và không nhân tử nào khả nghịch.

@@ -10,6 +10,9 @@ The Gaussian integers $\mathbb{Z}[i]$ of Chapter 1 add a square root of $-1$ to 
 Let $d$ be an integer that is not a square, so that $d \neq 0, 1$. Put $\sqrt d = i\sqrt{\lvert d \rvert}$ when $d < 0$. The **quadratic integer ring** $\mathbb{Z}[\sqrt d]$ is the set of the complex numbers $a + b\sqrt d$ with integers $a$ and $b$.
 :::
 
+::: lean def:idom-quadratic-ring
+:::
+
 The set $\mathbb{Z}[\sqrt d]$ contains $1$ and is closed under differences. It is closed under products, since $(\sqrt d)^2 = d$ gives
 $$ (a + b\sqrt d)(c + e\sqrt d) = (ac + dbe) + (ae + bc)\sqrt d . $$ {#eq:idom-product}
 So it is a subring of $\mathbb{C}$ by @prop:rng-subring-test, and it is a domain, as a subring of a field. For $d = -1$ it is $\mathbb{Z}[i]$. For $d > 0$ it lies in $\mathbb{R}$.
@@ -21,6 +24,9 @@ The conjugate of $x = a + b\sqrt d$ in $\mathbb{Z}[\sqrt d]$ is $\bar x = a - b\
 $$ N(x) = x \bar x = a^2 - db^2 . $$
 :::
 
+::: lean def:idom-norm
+:::
+
 For $d < 0$ the conjugate is the complex conjugate, and $N(x) = \lvert x \rvert^2 = a^2 + \lvert d \rvert b^2$ is the squared distance of $x$ from $0$. This is the squared radius in @fig:idom-opening. For $d > 0$ the conjugate is not the complex conjugate, and the norm can be negative: $N(1 + \sqrt 2) = 1 - 2 = -1$. In both cases $N(x) = 0$ only for $x = 0$, since $a^2 = db^2$ with $b \neq 0$ would make $d = (a/b)^2$ a square.
 
 ::: proposition prop:idom-norm-multiplicative (The norm is multiplicative)
@@ -29,6 +35,9 @@ For all $x$ and $y$ in $\mathbb{Z}[\sqrt d]$, $\overline{xy} = \bar x \bar y$ an
 
 ::: proof
 Let $x = a + b\sqrt d$ and $y = c + e\sqrt d$. By @eq:idom-product with $-b$ and $-e$ in place of $b$ and $e$, $\bar x \bar y = (ac + dbe) - (ae + bc)\sqrt d$, and this is $\overline{xy}$. So $N(xy) = xy \, \overline{xy} = x \bar x \, y \bar y = N(x)N(y)$, since the ring is commutative.
+:::
+
+::: lean prop:idom-norm-multiplicative
 :::
 
 Written out, the proposition is the identity
@@ -45,6 +54,9 @@ An element $x$ of $\mathbb{Z}[\sqrt d]$ is a unit exactly when $N(x) = \pm 1$. T
 
 ::: proof
 Let $xy = 1$. Then $N(x)N(y) = N(1) = 1$ by @prop:idom-norm-multiplicative. Both factors are integers, so $N(x) = \pm 1$. Conversely, let $N(x) = \pm 1$. Then $x \cdot N(x)\bar x = N(x)^2 = 1$, and $N(x)\bar x$ lies in $\mathbb{Z}[\sqrt d]$.
+:::
+
+::: lean prop:idom-units-norm
 :::
 
 ::: example ex:idom-units-imaginary (Units for d < 0)
@@ -79,6 +91,9 @@ The units of $\mathbb{Z}[\sqrt 2]$ are the numbers $\pm(1 + \sqrt 2)^n$ with $n 
 Put $\varepsilon = 1 + \sqrt 2$. First let $v = a + b\sqrt 2$ be a unit with $v > 1$. We show that $v \geq \varepsilon$. We have $v\bar v = \pm 1$, so $\lvert \bar v \rvert = 1/v < 1$. Then $2a = v + \bar v > 1 - 1 = 0$ and $2b\sqrt 2 = v - \bar v > 1 - 1 = 0$. So $a$ and $b$ are positive integers, and $v = a + b\sqrt 2 \geq 1 + \sqrt 2 = \varepsilon$.
 
 Now let $u$ be any unit. Replace $u$ by $-u$ if needed, so that $u > 0$. Since $\varepsilon > 1$, there is an integer $n$ with $\varepsilon^n \leq u < \varepsilon^{n+1}$. The unit $v = u\varepsilon^{-n}$ satisfies $1 \leq v < \varepsilon$. By the first part, $v$ is not greater than $1$, so $v = 1$ and $u = \varepsilon^n$.
+:::
+
+::: lean prop:idom-sqrt2-units
 :::
 
 The same argument works for every $d > 1$, once one unit other than $\pm 1$ is known. It then gives a least unit $\varepsilon > 1$, and all units are $\pm \varepsilon^n$. @exr:idom-sqrt3-units does this for $d = 3$, and @exr:idom-pell for every $d$.

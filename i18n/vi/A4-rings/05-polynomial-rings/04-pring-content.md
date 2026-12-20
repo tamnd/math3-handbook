@@ -1,7 +1,7 @@
 ---
 title: Nội dung và đa thức nguyên bản
 source: content/A4-rings/05-polynomial-rings/04-pring-content.md
-source_hash: "e37d9764"
+source_hash: "991a4d4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Trong một UFD mọi tập hữu hạn phần tử đều có một ước chun
 Cho $f = a_0 + a_1 x + \dots + a_n x^n$ là một đa thức khác không trong $R[x]$. **Nội dung** của $f$, ký hiệu $\operatorname{cont}(f)$, là một ước chung lớn nhất của các hệ số $a_0, \dots, a_n$.
 :::
 
+::: lean def:pring-content
+:::
+
 Nội dung được xác định sai khác phần tử liên kết. Trong $\mathbb{Z}[x]$ ta chọn dấu sao cho $f / \operatorname{cont}(f)$ có hệ số cao nhất dương, và đây là giá trị mà gói `zpoly` trả về. Vậy $\operatorname{cont}(12x^2 + 18x + 6) = 6$ và $\operatorname{cont}(-6x^2 + 4) = -2$.
 
 ::: definition def:pring-primitive (Đa thức nguyên bản)
 Một đa thức khác không $f$ trong $R[x]$ là một **đa thức nguyên bản** khi nội dung của nó là một phần tử khả nghịch. Một cách tương đương, không phần tử nguyên tố nào của $R$ chia hết mọi hệ số của $f$.
+:::
+
+::: lean def:pring-primitive
 :::
 
 Hai dạng này trùng nhau, vì một nội dung không khả nghịch có một nhân tử nguyên tố, và phần tử nguyên tố đó chia hết mọi hệ số. Mọi đa thức monic đều nguyên bản. Trên một trường mọi phần tử khác không đều khả nghịch, nên mọi đa thức khác không đều nguyên bản, và khái niệm này không cho gì cả.
@@ -44,6 +50,9 @@ Nội dung $c$ chia hết mỗi hệ số $a_i$, nên $a_i = c b_i$ với $b_i \
 Bây giờ cho $f = d g_1$ với $g_1$ nguyên bản. Cùng cách đếm số mũ đó, với $d$ thay cho $c$, chỉ ra rằng $d$ là một ước chung lớn nhất của các hệ số của $f$. Vậy $d \sim c$ (@def:ufd-associates), chẳng hạn $d = uc$. Khi đó $c f_1 = uc g_1$, và vì $R[x]$ là một miền nguyên, $f_1 = u g_1$.
 :::
 
+::: lean prop:pring-content-primitive
+:::
+
 Ta gọi $f_1$ là *phần nguyên bản* của $f$. Nó duy nhất sai khác một phần tử khả nghịch của $R$. @fig:pring-content biểu diễn cách tách cho $12x^2 + 18x + 6$.
 
 ::: figure fig:pring-content {fig=a4-pring-content width=0.85}
@@ -58,6 +67,9 @@ Mọi $h$ khác không trong $K[x]$ là một tích $h = c f_1$ với $c \in K$,
 
 ::: proof
 Cho $b \in R$ là tích các mẫu số của các hệ số của $h$. Khi đó $bh$ thuộc $R[x]$, và @prop:pring-content-primitive cho $bh = c' f_1$. Vậy $h = (c'/b) f_1$. Về tính duy nhất, cho $c f_1 = d g_1$, và viết $d/c = s/t$ với $s, t \in R$ khác không. Khi đó $t f_1 = s g_1$ trong $R[x]$. Cả hai vế đều là một phần tử của $R$ nhân với một đa thức nguyên bản, nên $s = ut$ với một phần tử khả nghịch $u$ của $R$ theo @prop:pring-content-primitive. Khi đó $d/c = u$, và $f_1 = u g_1$.
+:::
+
+::: lean prop:pring-content-fraction
 :::
 
 ::: example ex:pring-content-fraction (Khử mẫu)

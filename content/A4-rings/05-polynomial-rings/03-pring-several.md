@@ -32,6 +32,9 @@ Let $R$ be a domain. Then $R[x_1, \dots, x_n]$ is a domain, and its units are th
 By induction on $n$. The case $n = 1$ is @prop:pring-degree and @prop:pring-units. The ring $R[x_1, \dots, x_n]$ is the polynomial ring in $x_n$ over $R[x_1, \dots, x_{n-1}]$, which is a domain with the units of $R$, by induction. The case $n = 1$ applied to this ring gives the claim.
 :::
 
+::: lean prop:pring-several-domain
+:::
+
 Over a domain the total degree of a product is the sum of the total degrees. Write $f = f_d + (\text{terms of lower total degree})$, where $f_d$ is the sum of the terms of total degree $d = \deg f$, and the same for $g$ with $g_e$. The terms of total degree $d + e$ in $fg$ are $f_d g_e$, and $f_d g_e \neq 0$ since $R[x, y]$ is a domain.
 
 ## An ideal that is not principal
@@ -46,6 +49,9 @@ Let $F$ be a field. The ideal $(x, y)$ of $F[x, y]$ is the set of the polynomial
 Every element $xg + yh$ of $(x, y)$ has constant term $0$. Conversely, in a polynomial with constant term $0$, every monomial has $x$ or $y$ as a factor. So it lies in $(x, y)$. This set is the kernel of evaluation at $(0, 0)$, which is onto $F$. So $F[x, y]/(x, y) \cong F$ is a field, and $(x, y)$ is maximal by @thm:rquo-prime-maximal.
 
 Let $(x, y) = (h)$. Then $h$ divides $x$, say $x = hk$. The total degrees give $\deg h + \deg k = 1$. If $\deg h = 0$, then $h$ is a nonzero constant, so it is a unit, and $(h) = F[x, y]$. But $1$ has constant term $1$, so $1 \notin (x, y)$. If $\deg h = 1$, then $k$ is a nonzero constant and $h = k^{-1}x$. Then $h$ divides $y$, say $y = k^{-1}x \, l$. Put $x = 0$: this gives $y = 0$ in $F[y]$, which is false. So no such $h$ exists.
+:::
+
+::: lean prop:pring-not-principal
 :::
 
 @fig:pring-not-principal shows the ideal $(x, y)$ in the picture of monomials. Every point except the corner $(0, 0)$ is a monomial of the ideal. The multiples of $x$ fill the columns to the right of the axis $i = 0$, the multiples of $y$ fill the rows above the axis $j = 0$, and the two sets together cover the rest. The principal ideal $(x)$ holds only the monomials of one shifted copy of the quadrant, and so does $(y)$. Neither copy covers both axes.

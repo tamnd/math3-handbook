@@ -16,6 +16,9 @@ $$ (r\varphi)(sm) = r\varphi(sm) = r(s\varphi(m)) = (rs)\varphi(m) = (sr)\varphi
 The axioms of a module hold in $\operatorname{Hom}_R(M, N)$, since they hold in $N$ at each point $m$.
 :::
 
+::: lean prop:modh-hom-module
+:::
+
 ::: pitfall pit:modh-noncommutative (The scalars must commute)
 Over a ring that is not commutative, $m \mapsto r\varphi(m)$ need not be a homomorphism. For the matrix ring $R = M_2(\mathbb{R})$ acting on $M = \mathbb{R}^2$, the identity map is a homomorphism, but $m \mapsto rm$ is not one unless $r$ commutes with every matrix. So over such a ring $\operatorname{Hom}_R(M, N)$ is only an abelian group. This book keeps $R$ commutative.
 :::
@@ -24,6 +27,9 @@ A homomorphism out of $R$ is fixed by one value. If $\varphi: R \to M$ is a homo
 
 ::: proposition prop:modh-hom-from-r (Maps out of the ring)
 The map $\operatorname{Hom}_R(R, M) \to M$, $\varphi \mapsto \varphi(1)$, is an isomorphism of $R$-modules.
+:::
+
+::: lean prop:modh-hom-from-r
 :::
 
 ## Kernels, images and cokernels

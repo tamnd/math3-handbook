@@ -26,6 +26,9 @@ $$ r = r_1 e_1 + r_2 e_2 + \dots + r_k e_k . $$
 Modulo $I_i$ every term except $r_i e_i$ is $0$, and $r_i e_i \equiv r_i$. So $\varphi(r) = (r_1 + I_1, \dots, r_k + I_k)$, and $\varphi$ is onto. Its kernel is $I_1 \cap \dots \cap I_k$, which is $I_1 \cdots I_k$ by @prop:rcrt-product-inter. The first isomorphism theorem gives the isomorphism.
 :::
 
+::: lean thm:rcrt-crt
+:::
+
 The elements $e_i$ do all the work. Their classes modulo $I = I_1 \cdots I_k$ satisfy
 $$ e_i^2 = e_i, \qquad e_i e_j = 0 \text{ for } i \neq j, \qquad e_1 + e_2 + \dots + e_k = 1 $$ {#eq:rcrt-idempotents}
 in $R/I$. Each equation holds modulo every $I_j$ by @eq:rcrt-ei, so it holds modulo $I$, since $\varphi$ induces a one-to-one map on $R/I$. So the $e_i$ are idempotent elements of $R/I$ (@def:rng-idempotent). In $\mathbb{Z}/15$ they are the numbers $10$ and $6$ of @fig:rcrt-opening.
@@ -54,6 +57,9 @@ has a solution, and any two solutions differ by a multiple of $M$.
 
 ::: proof
 The ideals $m_i \mathbb{Z}$ are pairwise coprime by @ex:rcrt-coprime-z, and their product is $M\mathbb{Z}$. Apply @thm:rcrt-crt. A solution of the system is an $x$ with $\varphi(x) = (a_1, \dots, a_k)$. It exists since $\varphi$ is onto, and two solutions differ by an element of the kernel $M\mathbb{Z}$.
+:::
+
+::: lean cor:rcrt-f1
 :::
 
 This contains @thm:chinese-remainder and @cor:pc-crt-many of F1. It also contains the isomorphism of groups $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ of A3 (@thm:sdp-crt), since a ring isomorphism respects the addition. The proof gives a method. Since $M_i = M / m_i$ is coprime to $m_i$, it has an inverse $u_i$ modulo $m_i$, and $e_i = u_i M_i$ lies in $M_i \mathbb{Z}$, the product of the other ideals.

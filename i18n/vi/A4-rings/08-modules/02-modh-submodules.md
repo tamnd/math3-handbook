@@ -1,7 +1,7 @@
 ---
 title: Môđun con và môđun thương
 source: content/A4-rings/08-modules/02-modh-submodules.md
-source_hash: "c96fd4df"
+source_hash: "c6d225d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một **môđun con** của một $R$-môđun $M$ là một nhóm con $N$ của $(M, +)$ với $rn \in N$ với mọi $r \in R$ và $n \in N$.
 :::
 
+::: lean def:modh-submodule
+:::
+
 Một môđun con là một môđun với các phép toán của $M$. Như với không gian con và iđêan, một phép kiểm tra làm hết mọi việc.
 
 ::: proposition prop:modh-submodule-test (Kiểm tra môđun con)
@@ -20,6 +23,9 @@ Một tập con $N$ của một $R$-môđun $M$ là một môđun con khi và ch
 
 ::: proof
 Một môđun con qua được phép kiểm tra, vì nó chứa $rn$ và đóng với phép cộng. Ngược lại, cho $N$ qua được phép kiểm tra, và lấy $n \in N$. Khi đó $0 = (-1)n + n \in N$, theo @prop:modh-signs. Vậy $-n' = (-1)n' + 0 \in N$, $n + n' = 1n + n' \in N$ và $rn = rn + 0 \in N$ với mọi $n, n' \in N$ và $r \in R$.
+:::
+
+::: lean prop:modh-submodule-test
 :::
 
 ::: example ex:modh-submodules (Môđun con trong các họ)
@@ -37,6 +43,9 @@ Cho $\varphi: M \to N$ là một đồng cấu môđun. Hạt nhân $\ker \varph
 Nếu $\varphi(m) = \varphi(m') = 0$, thì $\varphi(rm + m') = r\varphi(m) + \varphi(m') = 0$. Vậy hạt nhân qua được phép kiểm tra môđun con, và nó chứa $0$. Ảnh cũng qua được, vì $r\varphi(m) + \varphi(m') = \varphi(rm + m')$. Khẳng định cuối đúng với mọi đồng cấu nhóm abel (A3, @prop:hom-injective-kernel).
 :::
 
+::: lean prop:modh-kernel-image
+:::
+
 ## Môđun con sinh bởi các phần tử
 
 Cho $m_1, \dots, m_k$ là các phần tử của $M$. Tập các tổ hợp
@@ -45,6 +54,9 @@ qua được phép kiểm tra môđun con. Nó chứa mỗi $m_i$, và mọi mô
 
 ::: definition def:modh-cyclic (Môđun cyclic)
 Một $R$-môđun $M$ là một **môđun cyclic** khi $M = Rm$ với một phần tử $m$, gọi là một phần tử sinh.
+:::
+
+::: lean def:modh-cyclic
 :::
 
 Các $\mathbb{Z}$-môđun cyclic là các nhóm cyclic. Các môđun con cyclic của $R$ là các iđêan chính của nó. Với một toán tử $T$, môđun con cyclic của $V_T$ sinh bởi $v$ là không gian con xyclic căng bởi $v, Tv, T^2 v, \dots$ của A2, Chương 7.
@@ -61,6 +73,9 @@ Cho $N$ là một môđun con của $M$. Vì $(M, +)$ abel, $N$ là một nhóm 
 
 ::: definition def:modh-quotient (Môđun thương)
 Cho $N$ là một môđun con của một $R$-môđun $M$. **Môđun thương** $M/N$ là nhóm thương của các lớp kề $m + N$, với phép nhân $r(m + N) = rm + N$. Ánh xạ $\pi: M \to M/N$, $\pi(m) = m + N$, là ánh xạ thương.
+:::
+
+::: lean def:modh-quotient
 :::
 
 Phép nhân được xác định tốt: nếu $m + N = m' + N$, thì $rm - rm' = r(m - m') \in N$, nên $rm + N = rm' + N$. Ở đây ta dùng việc $N$ đóng với phép nhân với vô hướng, không chỉ với phép cộng. Các tiên đề môđun đúng trong $M/N$, vì chúng đúng trong $M$. Ánh xạ thương $\pi$ là một đồng cấu toàn ánh với hạt nhân $N$.
@@ -95,6 +110,9 @@ Cho $M$ là một $R$-môđun.
 2. Ánh xạ $\psi: A \to (A + B)/B$, $\psi(a) = a + B$, là một đồng cấu. Nó là toàn ánh, vì $(a + b) + B = a + B$. Hạt nhân của nó là $A \cap B$. Áp dụng phần 1 cho $\psi$.
 3. Ánh xạ $\psi: M/N \to M/L$, $\psi(m + N) = m + L$, được xác định tốt, vì $N \subseteq L$. Nó là một đồng cấu toàn ánh, và hạt nhân của nó là tập các lớp kề $m + N$ với $m \in L$, tức là $L/N$. Áp dụng phần 1 cho $\psi$.
 4. Định lý tương ứng cho nhóm (A3, @thm:hom-correspondence) cho song ánh giữa các nhóm con, và nó bảo toàn quan hệ bao hàm. Nếu $L$ là một môđun con, thì $\pi(L)$ là một môđun con, vì nó là một ảnh. Nếu $L'$ là một môđun con của $M/N$, thì $\pi^{-1}(L')$ là một môđun con: $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$ với $m, m' \in \pi^{-1}(L')$. Vậy song ánh ghép các môđun con với các môđun con.
+:::
+
+::: lean thm:modh-isomorphism-theorems
 :::
 
 Với $R = \mathbb{Z}$, định lý là trường hợp abel của A3. Với một trường, nó là định lý của A2. Với một iđêan $I$ của $R$ và vành $R/I$, phần 1 cho phần cộng tính và $R$-tuyến tính của định lý đẳng cấu thứ nhất cho vành, và phép nhân được chuyển qua như trong @thm:rquo-first-isomorphism.

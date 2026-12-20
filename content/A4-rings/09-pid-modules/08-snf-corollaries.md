@@ -12,6 +12,9 @@ A finitely generated module over a principal ideal domain with no torsion elemen
 In @thm:snf-structure each summand $R/(d_i)$ with $d_i$ not a unit has the torsion element $1 + (d_i) \neq 0$, since $d_i \cdot 1 \in (d_i)$ and $d_i \neq 0$. So a module with no torsion has $t = 0$, and $M \cong R^s$.
 :::
 
+::: lean cor:snf-torsion-free
+:::
+
 Both conditions matter. The module $\mathbb{Q}$ over $\mathbb{Z}$ has no torsion, but it is not finitely generated and not free (@prop:modh-q-not-free). The ideal $(2, x)$ of $\mathbb{Z}[x]$ has no torsion and is finitely generated, but $\mathbb{Z}[x]$ is not a principal ideal domain, and the ideal is not free (@pit:snf-not-pid).
 
 ::: corollary cor:snf-torsion-split (The torsion part splits off)

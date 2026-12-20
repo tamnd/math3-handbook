@@ -15,6 +15,9 @@ Let $R$ be a commutative ring. A **module** over $R$, or an $R$-module, is an ab
 4. $1m = m$.
 :::
 
+::: lean def:modh-module
+:::
+
 These are the axioms of a vector space, with the field replaced by a ring. The elements of $R$ are the *scalars*. The rules of signs follow from the axioms, as they do for vector spaces.
 
 ::: proposition prop:modh-signs (Rules of signs)
@@ -23,6 +26,9 @@ In an $R$-module $M$, for all $r \in R$ and $m \in M$: $0m = 0$, $r0 = 0$, $(-r)
 
 ::: proof
 By axiom 2, $0m = (0 + 0)m = 0m + 0m$, and adding $-(0m)$ to both sides gives $0m = 0$. In the same way axiom 1 gives $r0 = r0 + r0$, so $r0 = 0$. Then $rm + (-r)m = (r + (-r))m = 0m = 0$, so $(-r)m = -(rm)$. Take $r = 1$ and use axiom 4 to get $(-1)m = -m$.
+:::
+
+::: lean prop:modh-signs
 :::
 
 ## Examples
@@ -45,6 +51,9 @@ Every abelian group $A$ is a $\mathbb{Z}$-module, with $na$ as above, and this i
 The four axioms are the laws of multiples: $n(a + b) = na + nb$ since $A$ is abelian, $(n + k)a = na + ka$, $(nk)a = n(ka)$ and $1a = a$. For uniqueness, suppose that $(n, a) \mapsto n * a$ is another such product. Axioms 4 and 2 give $1 * a = a$ and $(n + 1) * a = n * a + a$, so by induction $n * a = na$ for $n \geq 0$. By @prop:modh-signs, $(-n) * a = -(n * a) = -(na)$, so $n * a = na$ for all $n$.
 :::
 
+::: lean prop:modh-abelian-z
+:::
+
 So a $\mathbb{Z}$-module is nothing more than an abelian group. Everything this chapter proves about modules holds for abelian groups, and A3, Chapter 8 is the case $R = \mathbb{Z}$ of Chapter 9.
 
 The third family comes from A2, Chapter 7. Let $T$ be a linear operator on a vector space $V$ over a field $F$. For a polynomial $f \in F[x]$ put $f \cdot v = f(T) v$. This makes $V$ an $F[x]$-module, written $V_T$ (@def:rcf-module-of-operator). The axioms hold since $(fg)(T) = f(T) g(T)$ and $(f + g)(T) = f(T) + g(T)$. The constants act as scalars, and $x$ acts as $T$.
@@ -65,6 +74,9 @@ The module $V_T$ has more structure than the vector space $V$. A subspace of $V$
 Let $M$ and $N$ be $R$-modules. A **module homomorphism** $\varphi: M \to N$, or an $R$-linear map, is a map with
 $$ \varphi(m + m') = \varphi(m) + \varphi(m') \quad\text{and}\quad \varphi(rm) = r \varphi(m) $$
 for all $m, m' \in M$ and $r \in R$. A homomorphism that is a bijection is an *isomorphism*, and $M \cong N$ means that there is one.
+:::
+
+::: lean def:modh-homomorphism
 :::
 
 The inverse of an isomorphism is a homomorphism, by the same short proof as for linear maps. A composite of homomorphisms is a homomorphism.

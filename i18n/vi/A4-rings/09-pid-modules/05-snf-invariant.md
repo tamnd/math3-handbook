@@ -1,7 +1,7 @@
 ---
 title: Định lý cấu trúc, dạng nhân tử bất biến
 source: content/A4-rings/09-pid-modules/05-snf-invariant.md
-source_hash: "4150d687"
+source_hash: "7f0f0ad5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nếu $d_i$ khả nghịch, thì $(d_i) = R$ và $R/(d_i) = 0$, nên ta bỏ cá
 
 ::: definition def:snf-invariant-factors (Nhân tử bất biến của một môđun)
 Trong @thm:snf-structure, các phần tử $d_1, \dots, d_t$, mỗi phần tử sai khác một phần tử khả nghịch, là **các nhân tử bất biến của môđun** $M$, và số nguyên $s$ là *hạng* của $M$.
+:::
+
+::: lean def:snf-invariant-factors
 :::
 
 Trên $\mathbb{Z}$ ta lấy các $d_i$ dương, và đây là các nhân tử bất biến của một nhóm abel trong A3 (@def:fab-invariant-factors). Trên $F[x]$ ta lấy chúng monic. Với môđun $V_A$ của một ma trận, chúng là các nhân tử bất biến khác $1$ của A2 (@def:rcf-invariant-factors), như Chương 10 chỉ ra. Nếu $M$ tự do, hạng của $M$ trùng với hạng của một môđun tự do (@def:modh-rank), vì khi đó $t = 0$ theo @thm:snf-uniqueness.

@@ -1,7 +1,7 @@
 ---
 title: Trường các thương
 source: content/A4-rings/03-domains-fractions/05-idom-fractions.md
-source_hash: "fe2bcac6"
+source_hash: "6c43ad8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Quan hệ $\sim$ là một [[equivalence-relation|quan hệ tương đương]] t
 
 ::: proof
 Nó có tính phản xạ, vì $ab = ba$, và đối xứng, vì $ad = bc$ cho $cb = da$. Về tính bắc cầu, cho $ad = bc$ và $cf = de$. Nhân đẳng thức thứ nhất với $f$ và dùng đẳng thức thứ hai: $adf = bcf = bde$. Vậy $d(af - be) = 0$. Vì $d \neq 0$ và $R$ là một miền nguyên, $af = be$, và $(a, b) \sim (e, f)$.
+:::
+
+::: lean prop:idom-pairs-relation
 :::
 
 Đây đúng từng chữ là chứng minh của tập sách đi kèm. Bước duy nhất của nó vượt ra ngoài các quy tắc của vành là phép giản ước $d$. Không có nó thì quan hệ không còn bắc cầu. Trong $\mathbb{Z}/6$, cho phép mọi cặp có thành phần thứ hai khác không. Khi đó $(1, 1) \sim (3, 3)$, vì $1 \cdot 3 = 1 \cdot 3$, và $(3, 3) \sim (3, 1)$, vì $3 \cdot 1 = 3 \cdot 3 = 3$. Nhưng $(1, 1) \not\sim (3, 1)$, vì $1 \cdot 1 \neq 1 \cdot 3$. @fig:idom-pairs cho thấy các cặp trong cả hai trường hợp.
@@ -43,6 +46,9 @@ Vậy các kết quả với $(a, b)$ và với $(a', b')$ trùng nhau. Cùng l�
 Cho $R$ là một miền nguyên. **Trường các thương** của $R$ là tập $\operatorname{Frac} R$ các lớp $a/b$ với $a, b \in R$ và $b \neq 0$, với các phép toán của @eq:idom-frac-ops.
 :::
 
+::: lean def:idom-field-of-fractions
+:::
+
 ::: theorem thm:idom-fraction-field (Trường các thương là một trường)
 Cho $R$ là một miền nguyên.
 
@@ -55,6 +61,9 @@ Cho $R$ là một miền nguyên.
 1. Các quy tắc của một vành giao hoán đúng với các lớp, vì mỗi quy tắc là một đồng nhất thức giữa các biểu thức theo $a, b, c, d, e, f$. Chẳng hạn, cả hai vế của luật phân phối đều rút gọn về $(acf + ade)/(bdf)$, sau khi giản ước nhân tử $b$ nhờ $a/b = ac/bc$. Các phép kiểm tra là những phép kiểm tra của @prop:rat-pair-field-ops, với $R$ thay cho $\mathbb{Z}$. Tiếp theo, $1/1 \neq 0/1$, vì $1 \cdot 1 \neq 0 \cdot 1$. Cho $a/b \neq 0/1$. Khi đó $a \neq 0$, nên $b/a$ là một lớp, và $(a/b)(b/a) = ab/ba = 1/1$. Vậy $\operatorname{Frac} R$ là một trường.
 2. Theo @eq:idom-frac-ops, $a/1 + c/1 = (a + c)/1$ và $(a/1)(c/1) = ac/1$, và $\iota(1) = 1/1$. Nếu $a/1 = 0/1$ thì $a \cdot 1 = 0 \cdot 1$, nên $a = 0$. Vậy hạt nhân của $\iota$ là $0$.
 3. $a/b = (a/1)(1/b)$, và $1/b$ là nghịch đảo của $b/1$.
+:::
+
+::: lean thm:idom-fraction-field
 :::
 
 Như với các số hữu tỉ, ta đồng nhất $a$ với $a/1$. Khi đó $R$ là một vành con của $\operatorname{Frac} R$, và $a/b = ab^{-1}$ là một thương trong trường này.

@@ -31,6 +31,9 @@ Also $I \subseteq U$, and $1 \notin U$, since $1$ lies in no proper ideal. So $U
 By Zorn's lemma, $\mathcal{S}$ has a [[maximal-element|maximal element]] $M$. Then $M$ is a maximal ideal. Indeed, let $J$ be an ideal with $M \subseteq J \neq R$. Then $J \in \mathcal{S}$, so $J = M$ by the choice of $M$.
 :::
 
+::: lean prop:rquo-maximal-exists
+:::
+
 The step that needs care is that $1 \notin U$. A proper ideal is an ideal that does not contain $1$, and a union of ideals without $1$ has no $1$. This is where the ring needs its one.
 
 ::: corollary cor:rquo-nonunit-maximal (Every non-unit lies in a maximal ideal)
@@ -43,6 +46,9 @@ Let $R$ be a commutative ring with $1 \neq 0$.
 ::: proof
 1. Apply @prop:rquo-maximal-exists to $I = \{0\}$, which is proper since $1 \neq 0$.
 2. The ideal $(a) = \{ra : r \in R\}$ contains $1$ exactly when $ra = 1$ for some $r$, that is, when $a$ is a unit. So $(a)$ is proper, and @prop:rquo-maximal-exists applies to it.
+:::
+
+::: lean cor:rquo-nonunit-maximal
 :::
 
 ::: pitfall pit:rquo-no-one (A ring without a one)

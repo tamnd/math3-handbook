@@ -1,7 +1,7 @@
 ---
 title: Các số nguyên Gauss
 source: content/A4-rings/04-factorization-domains/06-ufd-gaussian.md
-source_hash: "bb15aff7"
+source_hash: "c76b764b"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \mathbb{Z}[i]/(p) \cong \mathbb{F}_p[x]/(x^2 + 1) . $$
 Đây là lập luận của @ex:rquo-two-steps với $p$ thay cho $3$. Đặt $J = (p, x^2 + 1)$ trong $\mathbb{Z}[x]$. Vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ (@ex:rquo-integer-adjoin), định lý đẳng cấu thứ ba cho $\mathbb{Z}[x]/J \cong \mathbb{Z}[i]/(p)$. Rút gọn các hệ số modulo $p$ cho $\mathbb{Z}[x]/J \cong \mathbb{F}_p[x]/(x^2 + 1)$ theo cùng cách.
 :::
 
+::: lean prop:ufd-gaussian-mod-p
+:::
+
 Vậy $p$ là một số nguyên tố Gauss khi và chỉ khi $\mathbb{F}_p[x]/(x^2 + 1)$ là một miền nguyên (@prop:ufd-prime-ideal). Một đa thức bậc 2 trên một trường là bất khả quy khi và chỉ khi nó không có nghiệm. Nếu $x^2 + 1$ không có nghiệm trong $\mathbb{F}_p$, thương là một trường (@prop:rquo-irreducible-maximal). Nếu nó có một nghiệm $c$, thì $(x - c)(x + c) = 0$ trong thương với cả hai nhân tử khác không. Vậy $p$ vẫn nguyên tố trong $\mathbb{Z}[i]$ khi và chỉ khi $-1$ không phải là một số chính phương modulo $p$.
 
 ::: lemma lem:ufd-minus-one-square (Khi nào âm một là số chính phương)
@@ -33,6 +36,9 @@ Nếu $a^2 \equiv -1$, thì $a^4 \equiv 1$ và $a^2 \not\equiv 1$, nên $a$ có 
 Ngược lại, cho $p = 4m + 1$. Ghép mỗi $k$ trong $1, \dots, 2m$ với $p - k \equiv -k$. Định lý Wilson (@exr:pc-wilson) cho
 $$ -1 \equiv (p - 1)! = \prod_{k=1}^{2m} k (p - k) \equiv \prod_{k=1}^{2m} (-k^2) = (-1)^{2m} \bigl( (2m)! \bigr)^2 . $$
 Vậy $a = (2m)!$ thỏa mãn $a^2 \equiv -1 \pmod p$.
+:::
+
+::: lean lem:ufd-minus-one-square
 :::
 
 Với $p = 13$, $m = 3$ và $6! = 720 \equiv 5 \pmod{13}$, và đúng là $5^2 = 25 \equiv -1$.
@@ -59,6 +65,9 @@ Với phần 3, theo bổ đề, chọn $c$ với $p \mid c^2 + 1 = (c + i)(c - 
 Cuối cùng, cho $\pi$ là một số nguyên tố Gauss bất kỳ, và cho $p$ là số nguyên tố nằm dưới nó. Khi đó $\pi$ chia hết phân tích của $p$ trong danh sách, nên nó liên kết với một trong các nhân tử của phân tích đó, vì các nhân tử này là nguyên tố. Hai số nguyên tố trong danh sách có cùng $p$ và $N(\pi) = p$ là $\pi$ và $\bar\pi$, và chúng không liên kết.
 :::
 
+::: lean thm:ufd-gaussian-primes
+:::
+
 Theo ngôn ngữ của lý thuyết số đại số, $2$ *phân nhánh* trong $\mathbb{Z}[i]$, một số nguyên tố $p \equiv 3 \pmod 4$ là *trơ*, và một số nguyên tố $p \equiv 1 \pmod 4$ *tách*. @fig:ufd-split-inert cho thấy ba loại với $p < 50$, và @fig:ufd-gaussian-primes cho thấy mọi số nguyên tố Gauss có chuẩn không quá 400.
 
 ::: figure fig:ufd-split-inert {fig=a4-ufd-split-inert width=0.95}
@@ -79,6 +88,9 @@ Một số nguyên tố lẻ $p$ là tổng của hai bình phương $a^2 + b^2$
 Một số chính phương bằng $0$ hoặc $1$ modulo 4, nên $a^2 + b^2 \not\equiv 3 \pmod 4$. Nếu $p \equiv 1 \pmod 4$, viết $p = \pi \bar\pi$ như trong @thm:ufd-gaussian-primes, và $\pi = a + bi$. Khi đó $p = N(\pi) = a^2 + b^2$.
 
 Nếu đồng thời $p = c^2 + d^2$, thì $p = (c + di)(c - di)$ là một phân tích thứ hai thành các phần tử có chuẩn $p$, và các phần tử này là nguyên tố. Theo tính duy nhất của phân tích, $c + di$ liên kết với $\pi$ hoặc với $\bar\pi$. Tám phần tử liên kết $\pm a \pm bi$ và $\pm b \pm ai$ đều cho $\{c^2, d^2\} = \{a^2, b^2\}$.
+:::
+
+::: lean thm:ufd-two-squares
 :::
 
 Chứng minh cho một thuật toán. Tìm $c$ với $c^2 \equiv -1 \pmod p$. Khi đó $\gcd(p, c + i)$ là một nhân tử của $p$ có chuẩn $p$, vì một nhân tử $\pi$ của $p$ chia hết $c + i$ hoặc $c - i$, và trong trường hợp thứ hai $\bar\pi$ chia hết $c + i$. Với $p = 13$ và $c = 5$, thuật toán Euclid cho $13 = 3(5 + i) + (-2 - 3i)$ và $5 + i = (-1 + i)(-2 - 3i)$, nên $\gcd(13, 5 + i) = 2 + 3i$ sai khác một phần tử khả nghịch, và $13 = 2^2 + 3^2$. @fig:ufd-two-squares cho thấy kết quả với mọi số nguyên tố nhỏ hơn 100.

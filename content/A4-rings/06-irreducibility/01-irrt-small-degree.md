@@ -16,6 +16,9 @@ Suppose $f$ has a root $c$ in $F$. By the factor theorem (@prop:pring-factor-the
 Conversely, suppose $f = gh$ with $1 \leq \deg g$ and $1 \leq \deg h$. The degrees add up to 2 or 3, so one factor, say $g$, has degree 1. Then $g = ax + b$ with $a \neq 0$, and $c = -b/a$ is a root of $g$. So $f(c) = g(c) h(c) = 0$, and $f$ has a root.
 :::
 
+::: lean thm:irrt-degree-three
+:::
+
 The proof uses only that a factorization of a polynomial of degree at most 3 has a factor of degree 1. For degree 4 the factors can have degrees 2 and 2, and a search for roots does not see them.
 
 Over $\mathbb{Q}$ we find the roots with the rational root test. If $f = a_n x^n + \dots + a_0$ has integer coefficients and $r/s$ is a root in lowest terms, then $r \mid a_0$ and $s \mid a_n$ (@cor:pring-rational-roots). So only finitely many fractions need a test.

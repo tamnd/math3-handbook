@@ -1,7 +1,7 @@
 ---
 title: Vành các thương
 source: content/A4-rings/03-domains-fractions/07-idom-localization.md
-source_hash: "39af859b"
+source_hash: "e3114017"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tập các mẫu số phải đóng với phép nhân, vì $\frac{a}{s} \c
 
 ::: definition def:idom-multiplicative-set (Tập nhân)
 Cho $R$ là một vành giao hoán. Một **tập nhân** của $R$ là một tập con $S$ của $R$ với $1 \in S$ và $st \in S$ với mọi $s$ và $t$ trong $S$.
+:::
+
+::: lean def:idom-multiplicative-set
 :::
 
 ::: example ex:idom-multiplicative-sets (Các tập nhân)
@@ -33,6 +36,9 @@ Cho $R$ là một miền nguyên và $S$ là một tập nhân của $R$ với $
 $$ S^{-1}R = \Big\{ \frac{a}{s} : a \in R, \ s \in S \Big\} \subseteq \operatorname{Frac} R . $$
 :::
 
+::: lean def:idom-ring-of-fractions
+:::
+
 ::: proposition prop:idom-ring-of-fractions (Vành các thương là vành)
 Tập $S^{-1}R$ là một vành con của $\operatorname{Frac} R$ chứa $R$, và mọi phần tử của $S$ đều khả nghịch trong $S^{-1}R$.
 :::
@@ -41,6 +47,9 @@ Tập $S^{-1}R$ là một vành con của $\operatorname{Frac} R$ chứa $R$, v�
 Nó chứa $1 = 1/1$, và $a = a/1$ với mọi $a$ trong $R$. Với $a/s$ và $b/t$ trong $S^{-1}R$,
 $$ \frac{a}{s} - \frac{b}{t} = \frac{at - bs}{st}, \qquad \frac{a}{s} \cdot \frac{b}{t} = \frac{ab}{st} , $$
 và $st \in S$. Vậy $S^{-1}R$ là một vành con theo @prop:rng-subring-test. Với $s$ trong $S$, $1/s$ nằm trong $S^{-1}R$, và $s \cdot (1/s) = 1$.
+:::
+
+::: lean prop:idom-ring-of-fractions
 :::
 
 Một vành các thương là một miền nguyên, vì là vành con của một trường. Trường các thương của nó lại là $\operatorname{Frac} R$, vì mỗi $a/b$ với $b \neq 0$ là thương của $a$ và $b$ trong $S^{-1}R$.
@@ -75,6 +84,9 @@ Cho $p$ là một số nguyên tố. Các phần tử khả nghịch của $\mat
 
 ::: proof
 Nếu $p \nmid a$ thì $b/a$ nằm trong $\mathbb{Z}_{(p)}$, và nó là nghịch đảo của $a/b$. Nếu $p \mid a$ và $(a/b)(c/e) = 1$ với $p \nmid e$ thì $ac = be$, nên $p$ chia hết $be$, và $p \mid b$ hoặc $p \mid e$ theo bổ đề Euclid. Điều này sai. Vậy các phần tử không khả nghịch là $0$ và các phần tử với $k \geq 1$ trong @eq:idom-zp-form, chúng tạo thành tập $M = p\mathbb{Z}_{(p)}$. Tập này là một iđêan chính. Một iđêan $I \neq \mathbb{Z}_{(p)}$ không chứa phần tử khả nghịch nào, nên $I \subseteq M$. Vậy $M$ tối đại, và mọi iđêan khác toàn bộ vành đều nằm trong $M$. Vậy $M$ là iđêan tối đại duy nhất.
+:::
+
+::: lean prop:idom-local
 :::
 
 Một vành giao hoán có đúng một iđêan tối đại được gọi là vành địa phương. Địa phương hóa $R_P$ luôn là vành địa phương, với iđêan tối đại $P R_P$, như A7 chỉ ra. @exr:idom-zp-ideals chỉ ra rằng các iđêan của $\mathbb{Z}_{(p)}$ tạo thành xích

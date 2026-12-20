@@ -1,7 +1,7 @@
 ---
 title: Dạng chính tắc hữu tỉ
 source: content/A4-rings/10-canonical-forms/03-canf-rational.md
-source_hash: "b5ff80ff"
+source_hash: "e69bd5ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ R(A) = C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s) $$
 là [[rational-canonical-form|dạng chính tắc hữu tỉ]] của $A$. Ở đây $C(d)$ là ma trận đồng hành của A2 (@def:rcf-companion), với các số một ở dưới đường chéo và $-a_0, \dots, -a_{k-1}$ ở cột cuối, với $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$.
 :::
 
+::: lean def:canf-rational-form
+:::
+
 Bước đầu tiên là một cơ sở của một hạng tử cyclic.
 
 ::: lemma lem:canf-companion-basis (Một môđun cyclic và ma trận đồng hành của nó)
@@ -22,6 +25,9 @@ Cho $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$ đơn khởi bậc $k \geq 1$, và 
 
 ::: proof
 Mỗi $f$ có một số dư $r$ bậc nhỏ hơn $k$ khi chia cho $d$, và $\bar f = \bar r$, nên các lớp sinh ra không gian. Nếu $c_0 \bar 1 + \dots + c_{k-1}\bar x^{k-1} = 0$, thì $d$ chia hết một đa thức bậc nhỏ hơn $k$, nên đa thức đó bằng $0$ và mọi $c_i = 0$. Phép nhân với $x$ biến $\bar x^{i}$ thành $\bar x^{i+1}$ với $i < k - 1$: đây là các số một ở dưới đường chéo. Nó biến $\bar x^{k-1}$ thành $\bar x^k = -a_0 \bar 1 - \dots - a_{k-1}\bar x^{k-1}$, cột cuối.
+:::
+
+::: lean lem:canf-companion-basis
 :::
 
 ::: theorem thm:canf-rational (Dạng chính tắc hữu tỉ)

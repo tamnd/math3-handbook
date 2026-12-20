@@ -1,7 +1,7 @@
 ---
 title: Xoắn và linh hóa tử
 source: content/A4-rings/08-modules/07-modh-torsion.md
-source_hash: "37ba4126"
+source_hash: "5637bf4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $m$ là một phần tử của một $R$-môđun. Khi đó $Rm \cong R / \o
 Ánh xạ $\varphi: R \to Rm$, $\varphi(r) = rm$, là một đồng cấu toàn ánh, và hạt nhân của nó là $\operatorname{Ann}(m)$. Áp dụng định lý đẳng cấu thứ nhất. Linh hóa tử của môđun $R/I$ là $I$, vì $r(a + I) = I$ với mọi $a$ khi và chỉ khi $r \cdot 1 \in I$.
 :::
 
+::: lean prop:modh-cyclic
+:::
+
 Với $R = \mathbb{Z}$, đây là khẳng định của A3 rằng một nhóm cyclic là $\mathbb{Z}/n$ hoặc $\mathbb{Z}$. Với một toán tử $T$ và một vectơ $v$, nó nói rằng không gian con xyclic căng bởi $v, Tv, T^2 v, \dots$ đẳng cấu với $F[x]/(p)$, trong đó $p$ là đa thức monic có bậc nhỏ nhất với $p(T)v = 0$.
 
 ## Xoắn
@@ -30,6 +33,9 @@ Từ đây đến hết mục này $R$ là một miền nguyên.
 
 ::: definition def:modh-torsion (Xoắn)
 Cho $R$ là một miền nguyên và $M$ là một $R$-môđun. Một phần tử $m \in M$ là một **phần tử xoắn của môđun** khi $rm = 0$ với một $r \neq 0$ nào đó trong $R$, tức là khi $\operatorname{Ann}(m) \neq 0$. Tập các phần tử xoắn của $M$ được viết là $M_{\mathrm{tors}}$. Môđun $M$ là một **môđun xoắn** khi $M_{\mathrm{tors}} = M$, và nó *không xoắn* khi $M_{\mathrm{tors}} = 0$.
+:::
+
+::: lean def:modh-torsion
 :::
 
 Với $R = \mathbb{Z}$, đây là các phần tử xoắn và nhóm con xoắn của một nhóm abel (A3, @def:fab-torsion).
@@ -44,6 +50,9 @@ $$ ab(rm + n) = rb(am) + a(bn) = 0 . $$
 Vậy $rm + n$ là phần tử xoắn, và $M_{\mathrm{tors}}$ qua được phép kiểm tra môđun con.
 
 Cho $m + M_{\mathrm{tors}}$ là một phần tử xoắn của thương, với $r(m + M_{\mathrm{tors}}) = 0$ và $r \neq 0$. Khi đó $rm$ là phần tử xoắn: $s(rm) = 0$ với một $s \neq 0$ nào đó. Vậy $(sr)m = 0$ với $sr \neq 0$, và $m$ là phần tử xoắn. Vậy $m + M_{\mathrm{tors}}$ bằng $0$ trong thương.
+:::
+
+::: lean prop:modh-torsion-submodule
 :::
 
 ::: pitfall pit:modh-torsion-domain (Xoắn trên một vành có ước của không)

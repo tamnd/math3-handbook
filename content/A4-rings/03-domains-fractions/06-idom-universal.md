@@ -24,6 +24,9 @@ $$ \varphi(ad + bc)\varphi(bd)^{-1} = \varphi(a)\varphi(d)\varphi(b)^{-1}\varphi
 Also $\Phi(1/1) = 1$ and $\Phi(a/1) = \varphi(a)$. Finally, $\Phi$ is a homomorphism from a field to a field, so it is one to one by @prop:rng-hom-from-field.
 :::
 
+::: lean thm:idom-universal
+:::
+
 @fig:idom-universal draws the theorem as a triangle. The two paths from $R$ to $K$ agree, and the dashed arrow is the only one that makes them agree. The proof uses that $\varphi$ is one to one at the first step. A denominator $b$ must go to an element $\varphi(b)$ that has an inverse.
 
 ::: figure fig:idom-universal {fig=a4-idom-universal width=0.9}
@@ -48,6 +51,9 @@ Let $R$ be a subring of a field $K$, and let $L$ be the set of the quotients $ab
 ::: proof
 1. $L$ is the image of the homomorphism $\Phi$. The image of a field under a one to one homomorphism is a field: it is a subring, and $\Phi(x)^{-1} = \Phi(x^{-1})$ lies in the image. So $L$ is a subfield, and $\Phi$ is an isomorphism onto $L$.
 2. A subfield $E$ with $R \subseteq E$ contains $b^{-1}$ for each $b \neq 0$ in $R$, and so all the products $ab^{-1}$.
+:::
+
+::: lean cor:idom-smallest-field
 :::
 
 So $\operatorname{Frac} R$ is, up to isomorphism, the smallest field that contains $R$. This answers the question of the opening.
