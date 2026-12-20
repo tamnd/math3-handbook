@@ -5963,6 +5963,9 @@ symbols:
     meaning: the canonical embedding of a normed space X into its bidual, (Jx)(f) = f(x)
     concept: canonical-embedding-bidual
     volume: N7
+    local:
+      - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
+        scope: C5
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -6268,8 +6271,4 @@ symbols:
   - latex: 'G'
     meaning: the Gram matrix X X^T of the rows of a data matrix
     concept: dissimilarity-matrix
-    volume: C5
-  - latex: 'J'
-    meaning: the centring matrix I - (1/n) 1 1^T
-    concept: centred-data
     volume: C5
