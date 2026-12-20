@@ -33,9 +33,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:kmc-hierarchical
-1. Liên kết đơn nối 0 và 1 ở chiều cao 1, rồi nối $\{0, 1\}$ và 3 ở chiều cao 2, và sau đó nối điểm 7 ở chiều cao 4. Liên kết đầy đủ nối 0 và 1 ở chiều cao 1. Khi đó $d(\{0, 1\}, 3) = 3$ và $d(3, 7) = 4$, nên nó nối $\{0, 1\}$ và 3 ở chiều cao 3, và sau đó nối điểm 7 ở chiều cao $\max(7, 6, 4) = 7$.
+1. Liên kết đơn nối 0 và 1 ở độ cao 1, rồi nối $\{0, 1\}$ và 3 ở độ cao 2, và sau đó nối điểm 7 ở độ cao 4. Liên kết đầy đủ nối 0 và 1 ở độ cao 1. Khi đó $d(\{0, 1\}, 3) = 3$ và $d(3, 7) = 4$, nên nó nối $\{0, 1\}$ và 3 ở độ cao 3, và sau đó nối điểm 7 ở độ cao $\max(7, 6, 4) = 7$.
 2. Theo @prop:kmc-ward, độ bất tương đồng là $\frac{2 \cdot 3}{5} \cdot 25 = 30$.
-3. Lần gộp cuối cùng có chiều cao lớn nhất, và theo @thm:kmc-single-mst nó là độ dài của cạnh dài nhất của cây khung nhỏ nhất.
+3. Lần gộp cuối cùng có độ cao lớn nhất, và theo @thm:kmc-single-mst nó là độ dài của cạnh dài nhất của cây khung nhỏ nhất.
 :::
 
 ::: answer chk:kmc-validity
@@ -86,7 +86,7 @@ Vậy $(a + b) W(A \cup B) = a W(A) + b W(B) + P = (a + b) \bigl( W(A) + W(B) \b
 :::
 
 ::: solution exr:kmc-ari-self
-Với $\mathcal{V} = \mathcal{U}$, bảng là đường chéo, nên $I = R = K$. Khi đó tử số $R - E$ bằng mẫu số $\frac12 (R + R) - E$, và $\operatorname{ARI} = 1$, kể cả khi mẫu số bằng 0 theo quy ước.
+Với $\mathcal{V} = \mathcal{U}$, bảng có dạng đường chéo, nên $I = R = K$. Khi đó tử số $R - E$ bằng mẫu số $\frac12 (R + R) - E$, và $\operatorname{ARI} = 1$, kể cả khi mẫu số bằng 0 theo quy ước.
 
 Với chiều ngược lại, viết $N = \binom{n}{2}$. Vì $R, K \le N$, ta có $\frac12 (R + K) \ge \sqrt{R K} \ge R K / N = E$. Dấu bằng cần $R = K$ và $R \in \{0, N\}$, nên mẫu số bằng 0 chỉ khi cả hai phân hoạch đều là các điểm đơn lẻ hoặc cả hai đều là một cụm. Trong các trường hợp này $\mathcal{U} = \mathcal{V}$. Ngoài các trường hợp đó, $\operatorname{ARI} = 1$ nghĩa là $I = \frac12 (R + K)$. Cùng với $I \le R$ và $I \le K$, điều này cho $I = R = K$. Mà $\binom{x + y}{2} = \binom{x}{2} + \binom{y}{2} + x y$, nên $\sum_b \binom{n_{ab}}{2} \le \binom{u_a}{2}$, với dấu bằng chỉ khi có một $n_{ab}$ bằng $u_a$. Vậy $I = R$ nghĩa là mỗi $U_a$ nằm trong một $V_b$, và $I = K$ nghĩa là mỗi $V_b$ nằm trong một $U_a$. Do đó $\mathcal{U} = \mathcal{V}$.
 :::
@@ -116,7 +116,7 @@ Cho $\Gamma' \ne \Gamma$ là một phân hoạch khác thành $k$ cụm khác r�
 2. Cho $m$ là trung bình của $A \cup B$. Chứng minh của @thm:kmc-lance-williams cho
 $$ \lVert m - \bar c \rVert^2 = \frac{a}{a + b} \lVert \bar a - \bar c \rVert^2 + \frac{b}{a + b} \lVert \bar b - \bar c \rVert^2 - \frac{ab}{(a + b)^2} \lVert \bar a - \bar b \rVert^2 , $$
 đây chính là @eq:kmc-lance-williams với các hệ số đã cho.
-3. Cả ba cặp có $d = 1$, nên lần gộp đầu tiên ở chiều cao 1, chẳng hạn của $A$ và $B$. Theo phần 2, độ bất tương đồng của $A \cup B$ và $C$ là $\frac12 + \frac12 - \frac14 = \frac34$, bình phương đường cao của tam giác. Vậy lần gộp thứ hai thấp hơn lần thứ nhất, và các chiều cao không thể vẽ thành một cây có chiều cao tăng dần.
+3. Cả ba cặp có $d = 1$, nên lần gộp đầu tiên ở độ cao 1, chẳng hạn của $A$ và $B$. Theo phần 2, độ bất tương đồng của $A \cup B$ và $C$ là $\frac12 + \frac12 - \frac14 = \frac34$, bình phương đường cao của tam giác. Vậy lần gộp thứ hai thấp hơn lần thứ nhất, và các độ cao không thể vẽ thành một cây có độ cao tăng dần.
 :::
 
 ::: solution exr:kmc-plusplus
@@ -124,7 +124,7 @@ Viết $W(U) = \sum_{A \subseteq U} W(A)$ trên các cụm chưa được phủ,
 
 Với $t = 0$, khẳng định trở thành $\varphi \le \varphi_C + 8 W(U) + \varphi_U$, và điều này đúng. Với $t = u = 1$, tâm mới nằm trong cụm chưa được phủ với xác suất $\varphi_U / \varphi$, và khi đó @lem:kmc-uncovered-cluster chặn chi phí kỳ vọng bởi $\varphi_C + 8 W(U)$. Trong trường hợp còn lại, chi phí không vượt quá $\varphi$. Vậy chi phí kỳ vọng không vượt quá $\varphi_C + 8 W(U) + \frac{\varphi_C}{\varphi} \varphi \le 2 \bigl( \varphi_C + 8 W(U) \bigr)$, và $1 + H_1 = 2$.
 
-Với bước quy nạp, giả sử khẳng định đúng với $(t - 1, u)$ và $(t - 1, u - 1)$. Tâm mới đầu tiên nằm trong $C$ với xác suất $\varphi_C / \varphi$. Khi đó $u$ giữ nguyên, và khẳng định với $(t - 1, u)$ cho chặn trên $\bigl( \varphi_C + 8 W(U) \bigr) (1 + H_{t-1}) + \frac{u - t + 1}{u} \varphi_U$. Tâm mới đầu tiên nằm trong cụm chưa được phủ $A$ với xác suất $\varphi_A / \varphi$. Khi đó $A$ trở thành được phủ, chi phí mới kỳ vọng của nó không vượt quá $8 W(A)$ theo @lem:kmc-uncovered-cluster, và các điểm chưa được phủ có chi phí không vượt quá $\varphi_U - \varphi_A$. Khẳng định với $(t - 1, u - 1)$ cho chặn trên $\bigl( \varphi_C + 8 W(U) \bigr) (1 + H_{t-1}) + \frac{u - t}{u - 1} (\varphi_U - \varphi_A)$. Theo bất đẳng thức trung bình lũy thừa, $\sum_A \varphi_A^2 \ge \varphi_U^2 / u$, nên
+Với bước quy nạp, giả sử khẳng định đúng với $(t - 1, u)$ và $(t - 1, u - 1)$. Tâm mới đầu tiên nằm trong $C$ với xác suất $\varphi_C / \varphi$. Khi đó $u$ giữ nguyên, và khẳng định với $(t - 1, u)$ cho chặn trên $\bigl( \varphi_C + 8 W(U) \bigr) (1 + H_{t-1}) + \frac{u - t + 1}{u} \varphi_U$. Tâm mới đầu tiên nằm trong cụm chưa được phủ $A$ với xác suất $\varphi_A / \varphi$. Khi đó $A$ trở thành cụm đã được phủ, chi phí mới kỳ vọng của nó không vượt quá $8 W(A)$ theo @lem:kmc-uncovered-cluster, và các điểm chưa được phủ có chi phí không vượt quá $\varphi_U - \varphi_A$. Khẳng định với $(t - 1, u - 1)$ cho chặn trên $\bigl( \varphi_C + 8 W(U) \bigr) (1 + H_{t-1}) + \frac{u - t}{u - 1} (\varphi_U - \varphi_A)$. Theo bất đẳng thức trung bình lũy thừa, $\sum_A \varphi_A^2 \ge \varphi_U^2 / u$, nên
 $$ \sum_{A} \frac{\varphi_A}{\varphi} (\varphi_U - \varphi_A) \le \frac{\varphi_U^2}{\varphi} \cdot \frac{u - 1}{u} . $$
 Cộng hai trường hợp lại. Với $\varphi_C + \varphi_U = \varphi$, kết quả không vượt quá
 $$ \bigl( \varphi_C + 8 W(U) \bigr) (1 + H_{t-1}) + \frac{u - t}{u} \varphi_U + \frac{\varphi_C \, \varphi_U}{u \, \varphi} . $$

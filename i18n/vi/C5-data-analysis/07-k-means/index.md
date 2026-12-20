@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Ba nhóm khớp với ba loài ở 313 trong số 342 con chim. Chương trình tìm ba nhóm điểm nằm gần tâm của chính chúng, và các loài tình cờ tạo thành những nhóm như vậy. Chương này nghiên cứu các chương trình như thế.
 
-Chương có hai họ phương pháp. Bài toán k-means tìm $k$ tâm có tổng bình phương khoảng cách nhỏ nhất, và thuật toán Lloyd giải quyết nó. Phân cụm phân cấp gộp hai cụm gần nhất mỗi lần, và liên kết đơn chính là cây khung nhỏ nhất của D1 dưới một dạng khác.
+Chương có hai họ phương pháp. Bài toán k-means tìm $k$ tâm có tổng bình phương khoảng cách nhỏ nhất, và thuật toán Lloyd tiếp cận nó. Phân cụm phân cấp gộp hai cụm gần nhất mỗi lần, và liên kết đơn chính là cây khung nhỏ nhất của D1 dưới một dạng khác.
 
 Các chương trình nằm trong `examples/C5/cluster/`.
 

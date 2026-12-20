@@ -82,12 +82,12 @@ Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd,
 @fig:kmc-local-min cho thấy một điểm bất động nằm xa phân hoạch tốt nhất. Sau một bước, hai nhóm bên phải tạo thành một cụm, với trung bình nằm trong khoảng trống giữa chúng. Mỗi điểm của các nhóm bên phải gần trung bình này hơn mọi tâm khác, nên không bước gán nào dời nó đi. Hai tâm trong nhóm dưới bên trái chia nhau nhóm đó, và không bước nào kéo tâm nào trong hai tâm đó ra xa.
 
 ::: figure fig:kmc-local-min {fig=c5-kmc-local-min width=0.95}
-Thuật toán Lloyd trên 100 điểm, 25 điểm quanh mỗi góc của hình chữ nhật có các góc $(0, 0)$ và $(6, 5)$. Trái: từ điểm khởi đầu $(0, -0.5)$, $(0, 0.5)$, $(0, 5)$, $(6, 2.5)$, thuật toán dừng sau một bước tại $W = 377.35$. Hai tâm chia nhóm dưới bên trái, và một cụm chứa cả hai nhóm bên phải (các hình vuông xám). Phải: mỗi nhóm một cụm, với $W = 76.67$, giá trị nhỏ nhất mà mọi lần chạy tìm được. Các chấm lớn là các tâm cuối cùng.
+Thuật toán Lloyd trên 100 điểm, 25 điểm quanh mỗi góc của hình chữ nhật có các góc $(0, 0)$ và $(6, 5)$. Trái: từ điểm khởi đầu $(0, -0.5)$, $(0, 0.5)$, $(0, 5)$, $(6, 2.5)$, thuật toán dừng sau một bước tại $W = 377.35$. Hai tâm chia nhóm dưới bên trái, và một cụm chứa cả hai nhóm bên phải (các hình vuông xám). Phải: mỗi nhóm một cụm, với $W = 76.67$, giá trị nhỏ nhất mà các lần chạy tìm được. Các chấm lớn là các tâm cuối cùng.
 :::
 
 Cách chữa là bắt đầu lại. Từ 200 lần khởi đầu tại $k$ điểm phân biệt chọn đều từ dữ liệu, 133 lần chạy đạt được bốn nhóm, với $W = 76.67$. 67 lần còn lại dừng trong khoảng từ 364.21 đến 529.88. Hàm `KMeans` chạy thuật toán từ nhiều điểm khởi đầu và giữ lần chạy có $W$ nhỏ nhất. Nếu mỗi lần chạy thất bại với xác suất $67/200$, độc lập với nhau, thì cả mười lần chạy đều thất bại với xác suất $(67/200)^{10} \approx 1.8 \cdot 10^{-5}$. Phép kiểm thử `TestLloydRuns` kiểm tra các số đếm này và các con số của @fig:kmc-lloyd.
 
-Khởi động lại có hiệu quả khi một lần chạy tốt là phổ biến. Với nhiều cụm có kích thước khác nhau, một điểm khởi đầu đều thường đặt hai tâm vào một nhóm lớn và không tâm nào vào một nhóm nhỏ, và khi đó phần lớn các lần chạy thất bại. @sec:kmc-plusplus chọn điểm khởi đầu cẩn thận hơn.
+Khởi động lại có hiệu quả khi một lần chạy tốt là phổ biến. Với nhiều cụm có kích thước khác nhau, một cách khởi đầu chọn đều thường đặt hai tâm vào một nhóm lớn và không tâm nào vào một nhóm nhỏ, và khi đó phần lớn các lần chạy thất bại. @sec:kmc-plusplus chọn điểm khởi đầu cẩn thận hơn.
 
 ::: check chk:kmc-lloyd
 1. Chạy bằng tay một bước gán và một bước cập nhật cho các điểm 0, 1, 4 và 6 trên đường thẳng, từ các tâm 0 và 1.

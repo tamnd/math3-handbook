@@ -73,7 +73,7 @@ Theo @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
 :::
 
-Bổ đề thứ hai nói rằng một tâm sau cũng làm gần tốt bằng, dù nó được rút theo @eq:kmc-d2 chứ không đều. Với điều kiện lấy mẫu $D^2$ chọn một điểm của $A$, điểm đó là $x_a$ với xác suất $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
+Bổ đề thứ hai nói rằng một tâm chọn sau cũng tốt gần bằng như vậy, dù nó được rút theo @eq:kmc-d2 chứ không đều. Với điều kiện lấy mẫu $D^2$ chọn một điểm của $A$, điểm đó là $x_a$ với xác suất $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
 
 ::: lemma lem:kmc-uncovered-cluster (Một cụm chưa có tâm)
 Cho $M$ là một tập tâm và $A$ là một tập chỉ số với $\sum_{i \in A} D(x_i)^2 > 0$. Chọn $a \in A$ với xác suất $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$. Khi đó
@@ -92,7 +92,7 @@ Thay $D(x_a)^2$ bằng cận của nó. Trong phần thứ nhất, chặn giá t
 
 ## Một phép thử với tối ưu đã biết
 
-Để so sánh các cách khởi tạo, ta cần dữ liệu có tối ưu đã biết. Dữ liệu mô phỏng của @fig:kmc-plusplus có chín nhóm gồm từ 10 đến 50 điểm, cách nhau 5, tổng cộng 270 điểm, phân bố đều trong các đĩa bán kính 1 quanh các điểm $(20 i, 20 j)$ với $i, j = 0, 1, 2$. Các nhóm có $W^* = 130.36$, và hai điểm thuộc hai nhóm khác nhau cách nhau ít nhất $\Delta = 18.13$.
+Để so sánh các cách khởi tạo, ta cần dữ liệu có tối ưu đã biết. Dữ liệu mô phỏng của @fig:kmc-plusplus có chín nhóm có số điểm từ 10 đến 50, tăng dần mỗi lần 5 điểm, tổng cộng 270 điểm, phân bố đều trong các đĩa bán kính 1 quanh các điểm $(20 i, 20 j)$ với $i, j = 0, 1, 2$. Các nhóm có $W^* = 130.36$, và hai điểm thuộc hai nhóm khác nhau cách nhau ít nhất $\Delta = 18.13$.
 
 Các nhóm là phân hoạch tối ưu với $k = 9$. Lấy một phân hoạch thành nhiều nhất chín cụm. Nếu mỗi cụm nằm trong một nhóm, thì mỗi nhóm cần một cụm riêng, và phân hoạch chính là các nhóm. Nếu không, có một cụm $C$ chứa điểm của ít nhất hai nhóm. Cho $q$ là số điểm lớn nhất của nó thuộc cùng một nhóm. Có ít nhất $|C|(|C| - q)$ cặp có thứ tự của $C$ đến từ hai nhóm khác nhau, mỗi cặp có bình phương khoảng cách ít nhất $\Delta^2$. Theo @eq:kmc-pairs,
 $$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, \Delta^2 \ge \frac{\Delta^2}{2} = 164.41 > W^* . $$

@@ -47,7 +47,7 @@ Bài tập này nói về các giới hạn của @thm:kmc-lloyd-terminates.
 :::
 
 ::: exercise exr:kmc-first-centre-median {level=3}
-Bài tập này thay đổi @lem:kmc-first-centre.
+Bài tập này là một biến thể của @lem:kmc-first-centre.
 
 1. Bài toán k-median dùng khoảng cách thay cho bình phương khoảng cách. Cho $A$ là một tập điểm khác rỗng, và $c^*$ là một điểm có $\sum_{i \in A} \lVert x_i - c \rVert$ nhỏ nhất. Cho $a$ được chọn đều từ $A$. Hãy chỉ ra rằng $E \sum_{i \in A} \lVert x_i - x_a \rVert \le 2 \sum_{i \in A} \lVert x_i - c^* \rVert$.
 2. Cho $k = 1$. Hãy chỉ ra rằng khởi tạo k-means++ có $E \, \varphi(M) = 2 W_1$, và thuật toán Lloyd đạt $W_1$ sau một bước cập nhật.
@@ -60,7 +60,7 @@ Bài tập này thay đổi @lem:kmc-first-centre.
 ::: exercise exr:kmc-lance-williams {level=3}
 1. Hãy chứng minh @thm:kmc-lance-williams cho liên kết đầy đủ và liên kết trung bình.
 2. Liên kết trọng tâm dùng $d(A, B) = \lVert \bar a - \bar b \rVert^2$. Hãy chỉ ra rằng nó thỏa @eq:kmc-lance-williams với $\alpha_A = \frac{a}{a + b}$, $\alpha_B = \frac{b}{a + b}$, $\beta = -\frac{ab}{(a + b)^2}$ và $\gamma = 0$.
-3. Hãy chỉ ra rằng các chiều cao của liên kết trọng tâm có thể giảm, với ba điểm tại các đỉnh của một tam giác đều cạnh 1.
+3. Hãy chỉ ra rằng các độ cao của liên kết trọng tâm có thể giảm, với ba điểm tại các đỉnh của một tam giác đều cạnh 1.
 :::
 
 ::: exercise exr:kmc-plusplus {level=4 source=arthur2007}
@@ -74,7 +74,7 @@ Hãy chứng minh @thm:kmc-kleinberg. Trước hết hãy chỉ ra rằng nếu 
 :::
 
 ::: exercise exr:kmc-seeding-compute {level=2 compute=true}
-Hãy dùng chín nhóm của @sec:kmc-plusplus, với bộ sinh `NewRng(20261221)` của gói `cluster` và hàm `DiscGroups`. Hãy tìm $W^*$ và khoảng cách nhỏ nhất $\Delta$ giữa các điểm thuộc các nhóm khác nhau, và kiểm tra $\Delta^2 > 2 W^*$. Với bộ sinh `NewRng(5)`, hãy chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều rồi 100 lần từ các điểm khởi tạo k-means++. Với mỗi cách khởi tạo, hãy in ra trung bình và tỉ số xấu nhất của chi phí cuối cùng so với $W^*$, và số lần chạy đạt $W^*$. Hãy in thêm tỉ số trung bình của chi phí của các điểm khởi tạo trước khi chạy thuật toán Lloyd.
+Hãy dùng chín nhóm của @sec:kmc-plusplus, với bộ sinh `NewRng(20261221)` của gói `cluster` và hàm `DiscGroups`. Hãy tìm $W^*$ và khoảng cách nhỏ nhất $\Delta$ giữa các điểm thuộc các nhóm khác nhau, và kiểm tra $\Delta^2 > 2 W^*$. Với bộ sinh `NewRng(5)`, hãy chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều rồi 100 lần từ các điểm khởi tạo k-means++. Với mỗi cách khởi tạo, hãy in ra tỉ số trung bình và tỉ số xấu nhất của chi phí cuối cùng so với $W^*$, và số lần chạy đạt $W^*$. Hãy in thêm tỉ số trung bình của chi phí của các điểm khởi tạo trước khi chạy thuật toán Lloyd.
 :::
 
 ::: exercise exr:kmc-iris-kmeans {level=1 compute=true}
