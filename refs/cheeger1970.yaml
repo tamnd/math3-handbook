@@ -1,0 +1,13 @@
+key: cheeger1970
+type: incollection
+authors: [Jeff Cheeger]
+title: A lower bound for the smallest eigenvalue of the Laplacian
+booktitle: "Problems in Analysis: A Symposium in Honor of Salomon Bochner"
+series: Princeton Mathematical Series
+volume: 31
+publisher: Princeton University Press
+year: 1970
+pages: 195-200
+doi: 10.1515/9781400869312-013
+open: false
+note: Bounds the first nonzero eigenvalue of the Laplacian of a compact Riemannian manifold from below by h^2/4, where h is the least ratio of the area of a hypersurface to the volume of the smaller part that it cuts off.

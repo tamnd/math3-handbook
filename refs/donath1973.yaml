@@ -1,0 +1,12 @@
+key: donath1973
+type: article
+authors: [W. E. Donath, A. J. Hoffman]
+title: Lower bounds for the partitioning of graphs
+journal: IBM Journal of Research and Development
+volume: 17
+number: 5
+year: 1973
+pages: 420-425
+doi: 10.1147/rd.175.0420
+open: false
+note: Bounds the number of edges cut by a partition of a graph into parts of given sizes by sums of eigenvalues of a matrix built from the adjacency matrix, and proposes to partition by the eigenvectors.
