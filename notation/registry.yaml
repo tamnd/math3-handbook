@@ -2355,7 +2355,7 @@ symbols:
       - scope: A6
         meaning: the k-th homology of a chain complex C
       - scope: G5
-        meaning: the n-th homology H_n(C) of a chain complex, and the singular homology H_n(X) of a space
+        meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, and the relative homology H_n(X, A) of a pair
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -6386,6 +6386,8 @@ symbols:
     local:
       - meaning: the distribution function of N(0, 1)
         scope: P3
+      - scope: G5/07-exact-sequences-excision
+        meaning: the map x -> (i_* x, -j_* x) of the Mayer-Vietoris sequence in homology
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -6739,6 +6741,9 @@ symbols:
     meaning: the boundary homomorphism of degree n of a chain complex, as partial_n
     concept: boundary-homomorphism
     volume: G5
+    local:
+      - scope: G5/07-exact-sequences-excision
+        meaning: also the connecting homomorphism H_n(C) -> H_{n-1}(A) of a short exact sequence of chain complexes
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -6754,4 +6759,21 @@ symbols:
   - latex: 'H^\Delta_{.}(.)'
     meaning: the n-th simplicial homology of a Delta complex X, as H^Delta_n(X)
     concept: simplicial-homology
+    volume: G5
+  # G5 Algebraic Topology, Chapter 7
+  - latex: '\operatorname{Sd}'
+    meaning: the barycentric subdivision of chains, of a simplex or of a simplicial complex
+    concept: barycentric-subdivision
+    volume: G5
+  - latex: 'C^{\mathcal{U}}_{.}(.)'
+    meaning: the singular chains of X made of simplices that are small for an open cover U
+    concept: excision-theorem
+    volume: G5
+  - latex: 'H^{\mathcal{U}}_{.}(.)'
+    meaning: the homology of the chains of simplices that are small for an open cover U
+    concept: excision-theorem
+    volume: G5
+  - latex: '\Psi'
+    meaning: the map (y, z) -> k_* y + l_* z of the Mayer-Vietoris sequence in homology
+    concept: mayer-vietoris-homology
     volume: G5

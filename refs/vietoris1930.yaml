@@ -1,0 +1,12 @@
+key: vietoris1930
+type: article
+authors: [Leopold Vietoris]
+title: Über die Homologiegruppen der Vereinigung zweier Komplexe
+journal: Monatshefte für Mathematik und Physik
+volume: 37
+number: 1
+year: 1930
+pages: 159-162
+doi: 10.1007/BF01696765
+open: false
+note: In German. Gives the relation of Mayer for the homology groups of two complexes, their union and their intersection, which later became the exact Mayer-Vietoris sequence.

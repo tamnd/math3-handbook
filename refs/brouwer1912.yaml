@@ -1,0 +1,12 @@
+key: brouwer1912
+type: article
+authors: [Luitzen Egbertus Jan Brouwer]
+title: Beweis der Invarianz des n-dimensionalen Gebiets
+journal: Mathematische Annalen
+volume: 71
+number: 3
+year: 1912
+pages: 305-313
+doi: 10.1007/BF01456846
+open: false
+note: In German. Proves that a continuous injective map from an open set of R^n to R^n has an open image, the invariance of domain, with the degree of maps and the separation theorem of the same issue. The issue appeared in September 1911, and the volume is dated 1912.

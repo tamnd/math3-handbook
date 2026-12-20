@@ -5586,3 +5586,75 @@
     vi: [các số Betti của một không gian]
   home: G5/06-singular-homology/07-shom-comparison
   prerequisites: [singular-homology, free-abelian-group]
+- id: long-exact-sequence-homology
+  term:
+    en: long exact sequence in homology
+    vi: dãy khớp dài trong đồng điều
+  forms:
+    en: [long exact sequences in homology]
+    vi: [các dãy khớp dài trong đồng điều]
+  home: G5/07-exact-sequences-excision/02-exc-long-exact
+  prerequisites: [exact-sequence, short-exact-sequence, chain-complex-abelian, homology-group]
+- id: relative-homology
+  term:
+    en: relative homology group
+    vi: nhóm đồng điều tương đối
+  forms:
+    en: [relative homology groups, relative homology]
+    vi: [các nhóm đồng điều tương đối, đồng điều tương đối]
+  home: G5/07-exact-sequences-excision/02-exc-long-exact
+  prerequisites: [quotient-group, exact-sequence, singular-homology]
+- id: excision-theorem
+  term:
+    en: excision theorem
+    vi: định lý cắt bỏ
+  forms:
+    en: [excision]
+    vi: [phép cắt bỏ]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [relative-homology]
+- id: good-pair
+  term:
+    en: good pair
+    vi: cặp tốt
+  forms:
+    en: [good pairs]
+    vi: [các cặp tốt]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [deformation-retraction, quotient-topology, relative-homology]
+- id: barycentric-subdivision
+  term:
+    en: barycentric subdivision
+    vi: phép chia trọng tâm
+  forms:
+    en: [barycentric subdivisions]
+    vi: [các phép chia trọng tâm]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [lebesgue-number]
+- id: mayer-vietoris-homology
+  term:
+    en: Mayer-Vietoris sequence in homology
+    vi: dãy Mayer-Vietoris trong đồng điều
+  forms:
+    en: [Mayer-Vietoris sequences in homology]
+    vi: [các dãy Mayer-Vietoris trong đồng điều]
+  home: G5/07-exact-sequences-excision/05-exc-mayer-vietoris
+  prerequisites: [excision-theorem, long-exact-sequence-homology, open-cover]
+- id: local-homology
+  term:
+    en: local homology group
+    vi: nhóm đồng điều địa phương
+  forms:
+    en: [local homology groups, local homology]
+    vi: [các nhóm đồng điều địa phương, đồng điều địa phương]
+  home: G5/07-exact-sequences-excision/06-exc-invariance
+  prerequisites: [relative-homology, excision-theorem]
+- id: invariance-of-domain
+  term:
+    en: invariance of domain
+    vi: định lý bất biến miền
+  forms:
+    en: [invariance of domain theorem]
+    vi: [bất biến miền]
+  home: G5/07-exact-sequences-excision/06-exc-invariance
+  prerequisites: [topological-manifold, excision-theorem]

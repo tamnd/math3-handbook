@@ -1,0 +1,12 @@
+key: mayer1929
+type: article
+authors: [Walther Mayer]
+title: Über abstrakte Topologie
+journal: Monatshefte für Mathematik und Physik
+volume: 36
+number: 1
+year: 1929
+pages: 1-42
+doi: 10.1007/BF02307601
+open: false
+note: In German. Defines homology from abstract chain complexes, and relates the Betti numbers of two complexes, of their union and of their intersection. The second part, Abstrakte Topologie II, is on pages 219-258 of the same volume.

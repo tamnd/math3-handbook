@@ -1,0 +1,12 @@
+key: alexander1922
+type: article
+authors: [James W. Alexander]
+title: A proof and extension of the Jordan-Brouwer separation theorem
+journal: Transactions of the American Mathematical Society
+volume: 23
+number: 4
+year: 1922
+pages: 333-349
+doi: 10.1090/S0002-9947-1922-1501206-6
+open: true
+note: Proves the separation theorem with homology mod 2, and computes the homology of the complement of a closed set in a sphere from the set itself, the first form of Alexander duality.
