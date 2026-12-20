@@ -2,13 +2,13 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from D1 Discrete Mathematics, D3 Graph Theory, P1 Probability and P3 Probability Theory. It has 15 questions. Do them with a pencil and no computer; a calculator for $e^x$ helps in questions 4, 6 and 14. Most people need about 45 minutes. The answers are at the back of the book, in @sec:d4-answers, and each answer names the section of D1, D3, P1 or P3 that teaches the skill.
+This test checks the skills that this book uses from D1 Discrete Mathematics, D3 Graph Theory, P1 Probability and P3 Probability Theory. It has 15 questions. Do them with a pencil and no computer; a calculator for $e^x$ and $\ln x$ helps in questions 4, 6 and 14. Most people need about 45 minutes. The answers are at the back of the book, in @sec:d4-answers, and each answer names the section of D1, D3, P1 or P3 that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 7, 10, 11 and 13 are needed from Chapter 1 on. Questions 8, 9 and 12 are needed for Chapters 2 and 6, and questions 3, 14 and 15 for Chapters 3, 4 and 9. Questions 4, 5 and 6 are needed for Chapters 7 to 11.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 7, 10, 11 and 13 are needed from Chapter 1 on. Questions 8, 9 and 12 are needed for Chapters 2 and 6, and questions 3, 14 and 15 for Chapters 3, 4, 9 and 11. Question 4 is needed from Chapter 4 on, and questions 5 and 6 for Chapters 7 to 11.
 
 ## Means and variances
 
-1. Each of the 45 pairs of 10 people are friends with probability 1/2, independently of the other pairs. Find the mean number of triples of people in which all three are friends. Write the count as a sum of indicator variables.
+1. Each of the 45 pairs among 10 people is a pair of friends with probability 1/2, independently of the other pairs. Find the mean number of triples of people in which all three are friends. Write the count as a sum of indicator variables.
 2. Let $X$ be a binomial variable with $n = 48$ and $p = 1/4$. Find its mean and its variance. Bound $\mathbb{P}(X \ge 24)$ by Markov's inequality and by Chebyshev's inequality. Which bound is better?
 3. Let $B_1$ and $B_2$ be independent fair bits, and let $B_3 = B_1 + B_2 \bmod 2$. Show that $B_1$, $B_2$, $B_3$ are pairwise independent but not independent. Find the variance of $B_1 + B_2 + B_3$ in two ways: from the law of the sum, and as a sum of variances.
 
