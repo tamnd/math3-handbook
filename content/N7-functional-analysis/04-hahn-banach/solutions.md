@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:hahn-bidual
 1. $J$ is the identity. The functional $J x$ maps $a \in X^*$ to $\langle a, x \rangle$, so it is given by the vector $x$ in the pairing, and its norm is $\lVert x \rVert_1$.
 2. $\Phi(\varphi_a) = \sum_k a_k k/(k + 1)$. If $\Phi = J x$ with $x \in c_0$, then $x_k = \Phi(\varphi_{e_k}) = k/(k + 1)$. This sequence tends to $1$, so it is not in $c_0$.
-3. $X = c_{00}$ with the sup norm. Here $X^{**} = \ell^\infty$, and $J(c_{00})$ is $c_{00}$ inside $\ell^\infty$. Its closure is $c_0$, so it is not closed.
+3. The dual $X^*$ is complete, so $X^{**}$ is a Banach space (@prop:bop-dual-complete). By @prop:hahn-bidual-isometry, $J$ is an isometry from $X$ onto $J(X)$. If $X$ is complete, then $J(X)$ is complete, so it is closed in $X^{**}$. If $J(X)$ is closed, then it is complete as a closed subset of a Banach space. A Cauchy sequence $(x_n)$ in $X$ gives the Cauchy sequence $(J x_n)$, which converges to some $J x$. Then $\lVert x_n - x \rVert = \lVert J x_n - J x \rVert \to 0$, so $X$ is complete.
 :::
 
 ::: answer chk:hahn-minkowski
@@ -46,12 +46,18 @@ title: Solutions
 3. $x - y$ has only finitely many terms $\ne 0$, so it lies in $c_0$, and $L(x - y) = 0$ by @thm:hahn-banach-limit-exists.
 :::
 
+::: answer chk:hahn-link-c4
+1. The cone $K = \{ A x : x \ge 0 \}$ is closed and convex, and $b \notin K$. @cor:hahn-closed-convex gives a $y$ with $\sup_{z \in K} \langle y, z \rangle < \langle y, b \rangle$. Since $K$ is a cone that contains $0$, the supremum is $0$. So $\langle A^T y, x \rangle \le 0$ for all $x \ge 0$, that is $A^T y \le 0$, and $\langle y, b \rangle > 0$. The vector $-y$ solves the other system of Farkas's lemma.
+2. The range of $T$ contains each sequence with only finitely many terms $\ne 0$, so it is dense in $\ell^2$. But it does not contain $b = (1/k)_k$, since $T x = b$ forces $x = \mathbf{1}$. So the range is not closed.
+3. In $\mathbb{R}^n$ no. A nonempty convex set has interior points relative to its affine span, and C4 separates any two nonempty disjoint convex sets (@prop:cvxs-disjoint-separation). In infinite dimension the condition is needed, as @ex:hahn-dense-subspace shows.
+:::
+
 ## Exercises
 
 ::: solution exr:hahn-extensions-r3
-For $\lVert \cdot \rVert_1$, $\lVert (t, t, 0) \rVert_1 = 2 |t|$, so $\lVert f \rVert = \frac12$. An extension $F = (a, b, c)$ has $a + b = 1$ and the norm $\max(|a|, |b|, |c|) \ge \frac12 (a + b) = \frac12$. Equality holds exactly when $a = b = \frac12$ and $|c| \le \frac12$. With $p = \frac12 \lVert \cdot \rVert_1$ and $x_0 = (0, 0, 1)$, @prop:hahn-one-step gives $b = \inf_t (|t| + \frac12 - t) = \frac12$ and $a = \sup_t (t - |t| - \frac12) = -\frac12$. So the interval $[-\frac12, \frac12]$ is the set of the allowed values $c = F(x_0)$.
+For $\lVert \cdot \rVert_1$, $\lVert (t, t, 0) \rVert_1 = 2 |t|$, so $\lVert f \rVert = \frac12$. An extension $F = (\alpha, \beta, \gamma)$ has $\alpha + \beta = 1$ and the norm $\max(|\alpha|, |\beta|, |\gamma|) \ge \frac12 (\alpha + \beta) = \frac12$. Equality holds exactly when $\alpha = \beta = \frac12$ and $|\gamma| \le \frac12$. With $p = \frac12 \lVert \cdot \rVert_1$ and $x_0 = (0, 0, 1)$, @prop:hahn-one-step gives $b = \inf_t (|t| + \frac12 - t) = \frac12$ and $a = \sup_t (t - |t| - \frac12) = -\frac12$. So the interval $[-\frac12, \frac12]$ is the set of the allowed values $c = F(x_0) = \gamma$.
 
-For $\lVert \cdot \rVert_2$, $\lVert f \rVert = 1/\sqrt2$. An extension has $a + b = 1$ and $a^2 + b^2 + c^2 \ge \frac12 (a + b)^2 = \frac12$, with equality only for $a = b = \frac12$ and $c = 0$. So the extension $(\frac12, \frac12, 0)$ is unique.
+For $\lVert \cdot \rVert_2$, $\lVert f \rVert = 1/\sqrt2$. An extension $F = (\alpha, \beta, \gamma)$ has $\alpha + \beta = 1$ and $\alpha^2 + \beta^2 + \gamma^2 \ge \frac12 (\alpha + \beta)^2 = \frac12$, with equality only for $\alpha = \beta = \frac12$ and $\gamma = 0$. So the extension $(\frac12, \frac12, 0)$ is unique.
 :::
 
 ::: solution exr:hahn-gauge-square

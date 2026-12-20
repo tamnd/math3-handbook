@@ -38,8 +38,9 @@ for name, cs in CS.items():
         assert top(name, c) > 1 + 1e-4
 
 ALT = ("Three panels, each with the unit ball of a norm in the plane and the point (1, 0) marked. Left, the square on "
-       "its corner for the norm with index 1; five lines pass through the corner (1, 0) with slopes from -1 to 1, and "
-       "each leaves the square on one side. Middle, the circle, with the one vertical tangent line x = 1. Right, the "
+       "its corner for the norm with index 1; five lines pass through the corner (1, 0): the "
+       "vertical line, two lines of slope 1 and -1, and two grey lines of slope 2 and -2. Each leaves the square on one "
+       "side. Middle, the circle, with the one vertical tangent line x = 1. Right, the "
        "square with sides parallel to the axes, with the one line x = 1 that contains its right side.")
 
 

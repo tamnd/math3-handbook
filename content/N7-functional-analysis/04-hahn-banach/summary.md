@@ -9,7 +9,7 @@ title: Summary
 - The Minkowski functional $p_C$ of a convex absorbing set $C$ is sublinear (@def:hahn-gauge, @prop:hahn-gauge). For an open $C$, $C = \{ p_C < 1 \}$. @alg:hahn-gauge computes the gauge of a convex polygon.
 - An open convex set and a disjoint convex set lie on the two sides of a closed hyperplane (@thm:hahn-separation-open). A closed convex set and a disjoint compact convex set can be separated strictly (@thm:hahn-separation-strict), so each closed convex set is an intersection of closed half-spaces (@cor:hahn-closed-convex). A dense subspace cannot be separated from a point (@ex:hahn-dense-subspace). @alg:hahn-separate finds a line between two finite sets of the plane.
 - A Banach limit is a positive functional on $\ell^\infty$ with $L(\mathbf{1}) = 1$ that is invariant under the shift (@def:hahn-banach-limit). Banach limits exist, and they lie between $\liminf$ and $\limsup$ (@thm:hahn-banach-limit-exists). The squares have the limit $0$ under each Banach limit (@ex:hahn-squares). The dual of $\ell^\infty$ is larger than $\ell^1$ (@cor:hahn-ellinfty-dual).
-- In $\mathbb{R}^n$ the separation theorems of convex optimization follow from nearest points. In a normed space they need the Hahn-Banach theorem, and some of them fail in infinite dimension (@sec:hahn-link-c4).
+- In $\mathbb{R}^n$ the separation theorems of convex optimization follow from nearest points. In a normed space they need the Hahn-Banach theorem, and some of them fail in infinite dimension.
 
 ## Symbols
 

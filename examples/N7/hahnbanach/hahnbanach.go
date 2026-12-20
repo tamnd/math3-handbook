@@ -97,7 +97,8 @@ func nearestOnSegment(s, t Vec) Vec {
 }
 
 // Separate returns z, c with <z, p> > c for p in P and <z, q> < c for q in Q,
-// and ok = false when the convex hulls of P and Q meet.
+// and ok = false when the convex hulls of P and Q meet. It panics if P or Q
+// is empty.
 func Separate(p, q []Vec) (z Vec, c float64, ok bool) {
 	// region separate
 	var diff []Vec

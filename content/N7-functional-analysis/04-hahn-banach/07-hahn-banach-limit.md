@@ -38,16 +38,16 @@ which tends to $0$. So $p(S^* x - x) = 0$ and $p(x - S^* x) = 0$, and both bound
 Now let $L$ be any Banach limit, let $x \in \ell^\infty$ and let $s > \limsup_k x_k$. Then $x_k \le s$ for all $k > N$, for some $N$. The sequence $(S^*)^N x$ has the terms $x_{N+1}, x_{N+2}, \ldots$, so $s \mathbf{1} - (S^*)^N x \ge 0$. By properties 1, 2 and 3, $L(x) = L((S^*)^N x) \le s$. So $L(x) \le \limsup_k x_k$. The same bound for $-x$ gives $L(x) \ge \liminf_k x_k$. For $x \in c$ the two bounds are equal to $\lim_k x_k$. They also give $|L(x)| \le \lVert x \rVert_\infty$, and $L(\mathbf{1}) = 1$, so $\lVert L \rVert = 1$.
 :::
 
-The Banach limit of the proof has the stronger bound $\liminf_n A_n x \le L(x) \le \limsup_n A_n x$, since $L \le p$. So it gives the mean value $\lim_n A_n x$ to each sequence whose averages converge.
+The Banach limit of the proof has the stronger bound $\liminf_n A_n x \le L(x) \le \limsup_n A_n x$, since $L \le p$. So it gives the mean value $\lim_n A_n x$ to each sequence whose averages converge. For example, the averages of $x = (1, 0, 1, 0, \ldots)$ tend to $\frac12$, as @fig:hahn-banach-limit shows, so $L(x) = \frac12$. In fact each Banach limit has the value $\frac12$ at this $x$ (@exr:hahn-banach-limit-alternating).
+
+::: figure fig:hahn-banach-limit {fig=n7-hahn-banach-limit width=0.95}
+Left: the sequence $x = (1, 0, 1, 0, \ldots)$, for $k \le 20$. Right: the average $A_n x$ of its first $n$ terms, for $n \le 40$. It is $\frac12$ for even $n$ and $(n + 1)/(2n)$ for odd $n$, so it tends to $\frac12$.
+:::
 
 All Banach limits agree on a sequence whose averages over long windows are uniformly close to one number. The next example shows this.
 
 ::: example ex:hahn-squares (The squares)
-Let $x_k = 1$ if $k$ is a square and $x_k = 0$ otherwise. Fix $n$, and let $y_k = (x_k + x_{k+1} + \dots + x_{k+n-1})/n$ be the average over the window of $n$ terms that starts at $k$. Then $y = \frac1n \sum_{j < n} (S^*)^j x$, so each Banach limit has $L(y) = L(x)$. The square roots of the squares in the window lie in $[\sqrt{k}, \sqrt{k + n - 1}]$, an interval of length less than $\sqrt{n}$. So the window holds at most $1 + \sqrt{n}$ squares, and $0 \le y_k \le (1 + \sqrt{n})/n$. By @thm:hahn-banach-limit-exists, $0 \le L(x) = L(y) \le (1 + \sqrt{n})/n$. Let $n \to \infty$ to get $L(x) = 0$ for each Banach limit $L$. @fig:hahn-banach-limit shows $x$ and the largest window average.
-:::
-
-::: figure fig:hahn-banach-limit {fig=n7-hahn-banach-limit width=0.95}
-Left: the sequence $x$ with $x_k = 1$ at the squares, for $k \le 40$. Right: the largest average of $x$ over a window of $n$ consecutive terms, for $n \le 60$, and the bound $(1 + \sqrt{n})/n$. Both tend to $0$, so each Banach limit gives $L(x) = 0$.
+Let $x_k = 1$ if $k$ is a square and $x_k = 0$ otherwise. Fix $n$, and let $y_k = (x_k + x_{k+1} + \dots + x_{k+n-1})/n$ be the average over the window of $n$ terms that starts at $k$. Then $y = \frac1n \sum_{j < n} (S^*)^j x$, so each Banach limit has $L(y) = L(x)$. The square roots of the squares in the window lie in $[\sqrt{k}, \sqrt{k + n - 1}]$, an interval of length less than $\sqrt{n}$. So the window holds at most $1 + \sqrt{n}$ squares, and $0 \le y_k \le (1 + \sqrt{n})/n$. By @thm:hahn-banach-limit-exists, $0 \le L(x) = L(y) \le (1 + \sqrt{n})/n$. Let $n \to \infty$ to get $L(x) = 0$ for each Banach limit $L$.
 :::
 
 ## The dual of $\ell^\infty$
@@ -62,7 +62,7 @@ No Banach limit is of the form $\varphi_b(x) = \sum_k b_k x_k$ with $b \in \ell^
 Let $L$ be a Banach limit. Each $e_k$ lies in $c$ with the limit $0$, so $L(e_k) = 0$ by @thm:hahn-banach-limit-exists. If $L = \varphi_b$, then $b_k = \varphi_b(e_k) = 0$ for each $k$, so $L = 0$. This is false, since $L(\mathbf{1}) = 1$.
 :::
 
-The same proof applies to each extension of the limit from $c$ to $\ell^\infty$, as in Section 4.1. No formula for a Banach limit is known, and our proof needs Zorn's lemma, since $\ell^\infty$ is not separable.
+The same proof applies to each extension of the limit from $c$ to $\ell^\infty$, as in Section 4.1. No formula for a Banach limit is known, and our proof uses Zorn's lemma, since $\ell^\infty$ is not separable.
 
 ## A finitely additive density
 

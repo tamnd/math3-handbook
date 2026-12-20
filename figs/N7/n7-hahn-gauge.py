@@ -44,8 +44,12 @@ STYLE = {0.5: ("dashed", 0.7), 1.0: ("solid", 1.0), 1.5: ("dotted", 0.9)}
 
 ALT = ("Three triangles around the origin, each a scaled copy of the next: the level sets of the gauge at the values "
        "1/2, 1 and 3/2. The middle one, shaded, is the triangle C with the corners (-1, -1), (2, -1) and (-1, 2). A "
-       "dot marks x = (1, 1/2) on the outer triangle, and a ray from the origin to x crosses the edge of C at "
+       "dot marks v = (1, 1/2) on the outer triangle, and a ray from the origin to v crosses the edge of C at "
        "(2/3, 1/3).")
+
+
+LABEL_X = {0.5: 0.55, 1: 0.8, 1.5: 1.3}
+LABEL = {0.5: r"p_C = \tfrac12", 1: "p_C = 1", 1.5: r"p_C = \tfrac32"}
 
 
 @figure("n7-hahn-gauge", size=(2.8, 2.8), aspect="equal", alt=ALT)
@@ -57,11 +61,11 @@ def gauge_levels(c):
     for t in LEVELS:
         dash, width = STYLE[t]
         c.path([(t * x, t * y) for x, y in CORNERS], color="series1", width=width, dash=dash, closed=True)
-        c.label((t - 0.2, -t), f"p_C = {t:g}" if t != 0.5 else r"p_C = \tfrac12", pos="below",
+        c.label((LABEL_X[t], -t), LABEL[t], pos="below",
                 size="scriptsize", color="series1", gap=2)
     c.segment((0, 0), X, color="ink", width=0.7)
     c.point((2 / 3, 1 / 3), r=1.3, hollow=True)
     c.point(X, r=1.5)
     c.point((0, 0), r=1.2)
-    c.label(X, "x", pos="above right", size="footnotesize", gap=2)
+    c.label(X, "v", pos="above right", size="footnotesize", gap=2)
     c.label((-0.78, 0.4), "C", pos="center", size="footnotesize")

@@ -5,7 +5,7 @@ title: "The Hahn-Banach theorem"
 On the plane, let $M$ be the first axis and let $f(t, 0) = t$. For each of the norms $\lVert \cdot \rVert_1$, $\lVert \cdot \rVert_2$ and $\lVert \cdot \rVert_\infty$ we have $\lVert (t, 0) \rVert = |t|$, so $f$ has the norm $1$ on $M$. Which functionals $F(x, y) = x + c y$ on the whole plane extend $f$ with the same norm $1$? The answer depends on the norm. @fig:hahn-opening shows it.
 
 ::: figure fig:hahn-opening {fig=n7-hahn-opening width=0.95}
-The unit balls of $\lVert \cdot \rVert_1$, $\lVert \cdot \rVert_2$ and $\lVert \cdot \rVert_\infty$, and the lines $x + c y = 1$ through $(1, 0)$ that leave the ball on one side. For $\lVert \cdot \rVert_1$ each $c \in [-1, 1]$ gives such a line. For the other two norms only $c = 0$ does.
+The unit balls of $\lVert \cdot \rVert_1$, $\lVert \cdot \rVert_2$ and $\lVert \cdot \rVert_\infty$, and the lines $x + c y = 1$ through $(1, 0)$ that leave the ball on one side. For $\lVert \cdot \rVert_1$ each $c \in [-1, 1]$ gives such a line. For the other two norms only $c = 0$ does. The grey lines are $c = \pm\frac12$.
 :::
 
 The functional $F$ has the norm $1$ exactly when the line $F = 1$ touches the unit ball at $(1, 0)$ and does not cut through it. A corner of the ball allows a whole segment of values $c$. In each case at least one extension exists.

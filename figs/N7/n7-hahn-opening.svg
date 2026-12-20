@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.14pt" viewBox="0 0 378.07 121.14">
 <!-- figure n7-hahn-opening from figs/N7/n7-hahn-opening.py, function opening; fig:hahn-opening -->
-<metadata id="m3-figure">{"name": "n7-hahn-opening", "source": "figs/N7/n7-hahn-opening.py", "function": "opening", "labels": ["fig:hahn-opening"], "sha256": "3eabdebb8122611d0207882bdddb4749282e2020b8f98e4b87f5956f395c2101", "alt": "Three panels, each with the unit ball of a norm in the plane and the point (1, 0) marked. Left, the square on its corner for the norm with index 1; five lines pass through the corner (1, 0) with slopes from -1 to 1, and each leaves the square on one side. Middle, the circle, with the one vertical tangent line x = 1. Right, the square with sides parallel to the axes, with the one line x = 1 that contains its right side."}</metadata>
+<metadata id="m3-figure">{"name": "n7-hahn-opening", "source": "figs/N7/n7-hahn-opening.py", "function": "opening", "labels": ["fig:hahn-opening"], "sha256": "48e8012a4d890a53a56e184796a3774f6974a40ce9933b4ee73d9db043202323", "alt": "Three panels, each with the unit ball of a norm in the plane and the point (1, 0) marked. Left, the square on its corner for the norm with index 1; five lines pass through the corner (1, 0): the vertical line, two lines of slope 1 and -1, and two grey lines of slope 2 and -2. Each leaves the square on one side. Middle, the circle, with the one vertical tangent line x = 1. Right, the square with sides parallel to the axes, with the one line x = 1 that contains its right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

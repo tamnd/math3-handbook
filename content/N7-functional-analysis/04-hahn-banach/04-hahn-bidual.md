@@ -44,5 +44,5 @@ For example, let $X = c_{00}$ with the sup norm. Its dual is $\ell^1$, by Sectio
 ::: check chk:hahn-bidual
 1. Let $X = \mathbb{R}^2$ with $\lVert \cdot \rVert_1$. Identify $X^*$ with $\mathbb{R}^2$ and $\lVert \cdot \rVert_\infty$, and $X^{**}$ with $\mathbb{R}^2$ and $\lVert \cdot \rVert_1$, by the pairing $\langle a, x \rangle$. What is $J$ in these coordinates?
 2. In @ex:hahn-bidual-c0, which $\Phi \in c_0^{**}$ is given by $b_k = k/(k + 1)$? Show that it is not $J x$ for any $x \in c_0$.
-3. Give a normed space $X$ for which $J(X)$ is not closed in $X^{**}$.
+3. Show that $J(X)$ is closed in $X^{**}$ exactly when $X$ is complete.
 :::

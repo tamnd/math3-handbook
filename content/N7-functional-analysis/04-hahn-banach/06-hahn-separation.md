@@ -58,11 +58,11 @@ Left: the closed convex set $y \ge \frac12 (x + 0.4)^2 + 0.8$ and a compact disc
 In the right panel of @fig:hahn-strict, let $f(x, y) = \alpha x + \beta y$ be bounded above on the half-plane $y \le 0$. Then $\alpha = 0$ and $\beta \ge 0$. So $\sup f = 0$ on the half-plane, and $\inf f = 0$ on the other set, along the points $(x, 1/x)$ as $x \to \infty$. Hence no functional separates the two sets strictly.
 
 ::: corollary cor:hahn-closed-convex (Closed convex sets)
-Let $A$ be a closed convex subset of a normed space $X$, and let $x_0 \in X$ with $x_0 \notin A$. Then there is an $f \in X^*$ with $\sup_A f < f(x_0)$. So $A$ is the intersection of the closed half-spaces $\{ f \le c \}$ that contain it.
+Let $A$ be a nonempty closed convex subset of a normed space $X$, and let $x_0 \in X$ with $x_0 \notin A$. Then there is an $f \in X^*$ with $\sup_A f < f(x_0)$. So $A$ is the intersection of the closed half-spaces $\{ f \le c \}$ that contain it.
 :::
 
 ::: proof
-If $A$ is empty, any $f$ works. Otherwise apply @thm:hahn-separation-strict to $A$ and the compact set $B = \{ x_0 \}$. Each closed half-space that contains $A$ contains the intersection. Conversely, a point $x_0 \notin A$ lies outside the half-space $\{ f \le \sup_A f \}$, which contains $A$.
+Apply @thm:hahn-separation-strict to $A$ and the compact set $B = \{ x_0 \}$. Each closed half-space that contains $A$ contains the intersection. Conversely, a point $x_0 \notin A$ lies outside the half-space $\{ f \le \sup_A f \}$, which contains $A$.
 :::
 
 ## When separation fails

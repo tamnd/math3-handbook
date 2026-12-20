@@ -44,7 +44,7 @@ and the maximum is attained.
 For part 2, apply @thm:hahn-norming to $x_0 = x - y \ne 0$. The functional $f$ has $f(x) - f(y) = \lVert x - y \rVert \ne 0$. Part 1 follows from part 2, since $X$ has two different points. For part 3, each $f$ with $\lVert f \rVert \le 1$ has $|f(x)| \le \lVert x \rVert$. For $x \ne 0$ the norming functional of @thm:hahn-norming attains this bound, and for $x = 0$ the functional $0$ attains it.
 :::
 
-Part 1 completes an argument of Chapter 3. There we needed one functional $\varphi \ne 0$ on $X$ to show that $B(X, Y)$ is complete only when $Y$ is complete. Part 1 gives such a functional on each normed space $X \ne \{0\}$. So $B(X, Y)$ is a Banach space exactly when $Y$ is a Banach space.
+Part 1 completes an argument of Chapter 3. There we needed one functional $\varphi \ne 0$ on $X$ to show that $B(X, Y)$ is complete only when $Y$ is complete. Part 1 gives such a functional on each normed space $X \ne \{0\}$. So for $X \ne \{0\}$, $B(X, Y)$ is a Banach space exactly when $Y$ is a Banach space.
 
 ## The distance to a subspace
 
@@ -61,7 +61,7 @@ Let $d = \operatorname{dist}(x_0, M)$. For $f \in M^0$ with $\lVert f \rVert \le
 
 If $d = 0$, then $f = 0$ attains the value $d$. Let $d > 0$. Then $x_0 \notin M$, so each vector of $N = M + \mathbb{R} x_0$ has exactly one form $m + t x_0$. Let $g(m + t x_0) = t d$ on $N$. For $t \ne 0$ we have $-m/t \in M$, so
 $$ |g(m + t x_0)| = |t| \, d \le |t| \, \lVert x_0 + m/t \rVert = \lVert m + t x_0 \rVert . $$
-For $t = 0$ both sides of $|g(m)| \le \lVert m \rVert$ hold trivially. So $\lVert g \rVert \le 1$. By @thm:hahn-norming, $g$ has an extension $f \in X^*$ with $\lVert f \rVert \le 1$. Then $f = 0$ on $M$ and $f(x_0) = d$.
+For $t = 0$ the bound $|g(m)| \le \lVert m \rVert$ holds as well. So $\lVert g \rVert \le 1$. By @thm:hahn-norming, $g$ has an extension $f \in X^*$ with $\lVert f \rVert \le 1$. Then $f = 0$ on $M$ and $f(x_0) = d$.
 :::
 
 Two consequences are used often. A vector $x_0$ lies in the closure $\overline{M}$ exactly when each $f \in M^0$ has $f(x_0) = 0$, since both say that $\operatorname{dist}(x_0, M) = 0$. In particular $M$ is dense in $X$ exactly when $M^0 = \{0\}$.
