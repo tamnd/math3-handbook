@@ -56,7 +56,7 @@ def kernel(c):
     eqs = {-1: r"y^2 = x^3 - 11x + 14", 0: r"y^2 = x^3 + 4x", 1: r"y^2 = x^3 - 11x - 14"}
     xs = {-1: -1.75, 0: 0.0, 1: 1.75}
     for e in ROOTS:
-        c.point((e, 0), names[e], pos="above left" if e < 1 else "above right", r=2.2)
+        c.point((e, 0), names[e], pos="above right" if e == 0 else "above left", r=2.2)
         c.segment((e, -0.1), (xs[e], -2.65), color="muted", width=0.4, dash="dashed")
         c.label((xs[e], -2.95), eqs[e], pos="center", size="scriptsize")
     c.arrow((2.15, 1.6), (2.15, 2.45), width=0.5, label="O", at=1.0, pos="right")

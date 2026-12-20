@@ -23,7 +23,6 @@ func jValue(c *ellcurve.Curve[*big.Int]) (int64, error) {
 	return j.Int64(), nil
 }
 
-// region graph
 // TwoGraph explores the component of c in the graph of 2-isogenies over
 // F_p: from each curve it takes every root e of f in F_p, applies Velu to
 // {O, (e, 0)}, and records the j-invariant of the image. A queue keeps the
@@ -60,5 +59,3 @@ func TwoGraph(c *ellcurve.Curve[*big.Int], p int64) (*Graph, error) {
 	}
 	return g, nil
 }
-
-// endregion

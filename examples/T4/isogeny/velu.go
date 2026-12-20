@@ -69,6 +69,8 @@ func Velu[E any](c *ellcurve.Curve[E], k Kernel[E]) (*ellcurve.Curve[E], error) 
 	return ellcurve.New(F, F.Zero(), c.A2, F.Zero(), A4, A6), nil
 }
 
+// endregion
+
 // Apply returns the image of P: X = x + sum (v_Q/(x - x_Q) + u_Q/(x - x_Q)^2)
 // and Y = y dX/dx. The points of G go to O.
 func Apply[E any](c, d *ellcurve.Curve[E], k Kernel[E], P ellcurve.Point[E]) (ellcurve.Point[E], error) {
@@ -93,8 +95,6 @@ func Apply[E any](c, d *ellcurve.Curve[E], k Kernel[E], P ellcurve.Point[E]) (el
 	}
 	return d.Point(X, F.Mul(P.Y, dX)), nil
 }
-
-// endregion
 
 // Roots returns the roots in F_p of f, and of psi_3 = 3x^4 + 4 a2 x^3 + 6 a4 x^2
 // + 12 a6 x + 4 a2 a6 - a4^2, the x-coordinates of the points of order 3.

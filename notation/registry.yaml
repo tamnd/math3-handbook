@@ -1491,6 +1491,9 @@ symbols:
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
     volume: D1
+    local:
+      - scope: T4/09-isogenies
+        meaning: the multiplication-by-n map [n] of an elliptic curve, P to nP
   - latex: 'A^{k}'
     meaning: the set of words of length k over the alphabet A
     concept: word
@@ -1513,6 +1516,8 @@ symbols:
         scope: G5/02-fundamental-group
       - scope: F5/11-turing-degrees
         meaning: the Turing degree of a set A, the class of the sets B with B equiv_T A
+      - scope: T4/09-isogenies
+        meaning: the degree of an isogeny phi, the degree of the rational function x(phi(P)) of x(P)
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1882,6 +1887,8 @@ symbols:
     local:
       - scope: D3/08-turan
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
+      - scope: T4/09-isogenies
+        meaning: the Tate module T_l(E) of an elliptic curve E at a prime l, the inverse limit of the groups E[l^k]
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -2488,10 +2495,15 @@ symbols:
     local:
       - meaning: the hom-set of two objects of a category, the set of the morphisms from X to Y
         scope: F6
+      - scope: T4/09-isogenies
+        meaning: the group of isogenies from E to E' together with the zero map
   - latex: '\operatorname{End}(.)'
     meaning: the space of linear maps from a space to itself
     concept: hom-space
     volume: A2
+    local:
+      - scope: T4/09-isogenies
+        meaning: the endomorphism ring of an elliptic curve E
   - latex: '[. : .]'
     meaning: the degree of a field extension
     concept: extension-degree
@@ -3397,6 +3409,9 @@ symbols:
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
     volume: D3
+    local:
+      - scope: T4/09-isogenies
+        meaning: the group mu_n of n-th roots of 1 in an algebraic closure
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4370,6 +4385,8 @@ symbols:
         meaning: the pivot growth factor rho_n of elimination on a matrix of order n, the largest entry of all the intermediate matrices divided by the largest entry of A
       - scope: C4/08-newton-quasi-newton
         meaning: the ratio rho_k of the actual decrease of f to the decrease predicted by the model at step k
+      - scope: T4/09-isogenies
+        meaning: the action rho_l of the absolute Galois group of Q on the Tate module, by 2 by 2 matrices over Z_l
   - latex: 'SO(.)'
     meaning: the special orthogonal group of n \times n matrices, as SO(2)
     concept: special-orthogonal-group
@@ -4488,6 +4505,9 @@ symbols:
     meaning: the k-th elementary symmetric polynomial in x_1, ..., x_n, as e_k
     concept: elementary-symmetric-polynomial
     volume: A5
+    local:
+      - scope: T4/09-isogenies
+        meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5306,6 +5326,8 @@ symbols:
         scope: F5/04-partial-recursive
       - meaning: the constant path c_x at a point x
         scope: G5
+      - scope: T4/09-isogenies
+        meaning: the constant c_phi = r'/s of an isogeny phi, nonzero exactly when phi is separable
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -6052,6 +6074,15 @@ symbols:
   - latex: '\Omega_E'
     meaning: the real period of an elliptic curve E over R, the integral of |omega| over E(R)
     concept: real-period
+    volume: T4
+  # T4 Elliptic Curves, Chapter 9
+  - latex: '\hat{\phi}'
+    meaning: the dual isogeny of an isogeny phi
+    concept: dual-isogeny
+    volume: T4
+  - latex: 'E/G'
+    meaning: the image curve of the isogeny with kernel G given by Velu's formulas
+    concept: velu-formulas
     volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'

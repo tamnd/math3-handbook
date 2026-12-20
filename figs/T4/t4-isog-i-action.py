@@ -33,11 +33,11 @@ def iaction(c):
     c.polygon([(0, 0), (0, 1), (-1, 1), (-1, 0)], color="series2", dash="dashed")
     c.arc((0, 0), 0.2, 10, 80, arrow="->", width=0.6)
     c.label((0.17, 0.17), r"\cdot i", pos="above right", size="small")
-    for z, name, pos in [(0, "0", "below"), (0.5, r"\tfrac12", "below"), (0.5j, r"\tfrac{i}{2}", "left"),
+    for z, name, pos in [(0, "0", "below right"), (0.5, r"\tfrac12", "below"), (0.5j, r"\tfrac{i}{2}", "left"),
                          (0.5 + 0.5j, r"\tfrac{1 + i}{2}", "above right")]:
         c.point((z.real, z.imag), name, pos=pos, r=1.8)
     for z in (0, 0.5 + 0.5j):
         c.circle((z.real, z.imag), 0.07, color="ink", width=0.6)
     c.path([(0.47, 0.06), (0.3, 0.3), (0.06, 0.47)], arrow="<->", smooth=True, width=0.5, color="muted")
     c.label((1, 0), "1", pos="below")
-    c.label((0, 1), "i", pos="left")
+    c.label((0, 1), "i", pos="above")

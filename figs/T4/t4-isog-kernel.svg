@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="174.43pt" viewBox="0 0 327.7 174.43">
-<!-- figure t4-isog-kernel from figs/T4/t4-isog-kernel.py, function kernel; no label -->
-<metadata id="m3-figure">{"name": "t4-isog-kernel", "source": "figs/T4/t4-isog-kernel.py", "function": "kernel", "labels": [], "sha256": "f477050170f6dd31ed6453df3f2e55e1febcfe9e3f068c4976f02a97b49c25bc", "alt": "The curve y^2 = x^3 - x with its oval and its branch. Three dots on the x-axis at -1, 0 and 1 are labelled T1, T2, T3. From each dot a line goes down to an equation: y^2 = x^3 - 11x + 14 under T1, y^2 = x^3 + 4x under T2 and y^2 = x^3 - 11x - 14 under T3. An arrow at the top marks O."}</metadata>
+<!-- figure t4-isog-kernel from figs/T4/t4-isog-kernel.py, function kernel; fig:isog-kernel -->
+<metadata id="m3-figure">{"name": "t4-isog-kernel", "source": "figs/T4/t4-isog-kernel.py", "function": "kernel", "labels": ["fig:isog-kernel"], "sha256": "d2f823a26feee93435594a2b7e3bb4b4d764dafdf74aa7f3f4c1ddd051a9cd8a", "alt": "The curve y^2 = x^3 - x with its oval and its branch. Three dots on the x-axis at -1, 0 and 1 are labelled T1, T2, T3. From each dot a line goes down to an equation: y^2 = x^3 - 11x + 14 under T1, y^2 = x^3 + 4x under T2 and y^2 = x^3 - 11x - 14 under T3. An arrow at the top marks O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,10 +128,10 @@
 <use xlink:href="#glyph-2-6" x="78.935" y="158.088"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="152.044" y="68.223"/>
+<use xlink:href="#glyph-0-2" x="168.047" y="68.223"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="156.092" y="70.1"/>
+<use xlink:href="#glyph-1-1" x="172.096" y="70.1"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="145.664" y="158.088"/>
@@ -156,10 +156,10 @@
 <use xlink:href="#glyph-2-2" x="177.98" y="158.088"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="229.896" y="68.176"/>
+<use xlink:href="#glyph-0-2" x="213.864" y="68.176"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="233.945" y="70.053"/>
+<use xlink:href="#glyph-1-2" x="217.913" y="70.053"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="245.233" y="158.088"/>

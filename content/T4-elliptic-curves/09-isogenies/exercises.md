@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:isog-two-kernel {level=1}
-Let $\phi(x, y) = (x - 1/x, \ y(1 + 1/x^2))$ be the 2-isogeny from $y^2 = x^3 - x$ to $y^2 = x^3 + 4x$. (a) Show that $\ker \phi = \{O, (0, 0)\}$. (b) Show that $\phi$ maps $(1, 0)$ and $(-1, 0)$ to $(0, 0)$. (c) Show that the fibre of $\phi$ through a point $P$ is $\{P, P + (0, 0)\}$.
+Let $\phi$ be the 2-isogeny of @fig:isog-opening. (a) Show that $\ker \phi = \{O, (0, 0)\}$. (b) Show that $\phi$ maps $(1, 0)$ and $(-1, 0)$ to $(0, 0)$. (c) Show that the fibre of $\phi$ through a point $P$ is $\{P, P + (0, 0)\}$.
 :::
 
 ::: exercise exr:isog-deg-three {level=1}
@@ -15,7 +15,7 @@ Show that $(x, y) \mapsto (x, -y)$ is the isogeny $[-1]$. Find its degree and it
 :::
 
 ::: exercise exr:isog-frobenius-degrees {level=1}
-Let $E$ be $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$, with $a = -3$. (a) Find the degrees of $\varphi - 1$, $\varphi + 1$ and $\varphi + 3$. (b) Show that all three are separable, and give the order of each kernel. (c) Show that the kernel of $\varphi + 3$ meets $E(\mathbb{F}_5)$ only in $O$.
+Let $E$ be $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$, with $a = -3$. (a) Find the degrees of $\varphi - 1$, $\varphi + 1$ and $\varphi + 3$. (b) Show that they are separable, and give their kernel sizes. (c) Show that the kernel of $\varphi + 3$ meets $E(\mathbb{F}_5)$ only in $O$.
 :::
 
 ::: exercise exr:isog-lean-partner {level=1 lean=true}
@@ -23,7 +23,7 @@ The 2-isogeny of @prop:isog-two-isogeny takes $y^2 = x^3 + ax^2 + bx$ to $y^2 = 
 :::
 
 ::: exercise exr:isog-image-x3-x2-x {level=2}
-Let $E$ be $y^2 = x^3 + x^2 + x$. (a) Find the image of the 2-isogeny with kernel $\{O, (0, 0)\}$, first by @prop:isog-two-isogeny and then by Vélu's formulas, and match the two answers. (b) Compute both j-invariants, and show that the two curves are not isomorphic over $\overline{\mathbb{Q}}$.
+Let $E$ be $y^2 = x^3 + x^2 + x$. (a) Find the image of the 2-isogeny with kernel $\{O, (0, 0)\}$ by @prop:isog-two-isogeny and by Vélu's formulas, and match the answers. (b) Compute both j-invariants, and show that the two curves are not isomorphic over $\overline{\mathbb{Q}}$.
 :::
 
 ::: exercise exr:isog-i-squared {level=2}
@@ -47,11 +47,11 @@ Let $E$ be $y^2 = x^3 + x + 1$ over $\mathbb{F}_{101}$, with 105 points and $j =
 :::
 
 ::: exercise exr:isog-homomorphism-tori {level=3}
-Let $E$ and $E'$ be curves over $\mathbb{C}$ with lattices $\Lambda$ and $\Lambda'$. Assume that an isogeny $\phi$ comes from a holomorphic map of the tori that sends 0 to 0. (a) Use @thm:ctor-maps to show that $\phi$ is a homomorphism. (b) Show that $\ker \phi \cong c^{-1}\Lambda'/\Lambda$ for some $c \neq 0$ with $c\Lambda \subseteq \Lambda'$, so that $\#\ker \phi$ is the index of $c\Lambda$ in $\Lambda'$. (c) What is $c$ for $[n]$, and what is $\#\ker[n]$?
+Let $E$ and $E'$ be curves over $\mathbb{C}$ with lattices $\Lambda$ and $\Lambda'$, and let $\phi$ come from a holomorphic map of the tori. (a) Use @thm:ctor-maps to show that $\phi$ is a homomorphism. (b) Show that $\ker \phi \cong c^{-1}\Lambda'/\Lambda$ for some $c \neq 0$ with $c\Lambda \subseteq \Lambda'$, so that $\#\ker \phi$ is the index of $c\Lambda$ in $\Lambda'$. (c) What is $c$ for $[n]$, and what is $\#\ker[n]$?
 :::
 
 ::: exercise exr:isog-deg-quadratic {level=3}
-Prove @prop:isog-deg-quadratic. Follow the proof of @lem:ecff-quadratic, and use @thm:isog-dual for the facts that Chapter 6 took on credit.
+Prove @prop:isog-deg-quadratic by the proof of @lem:ecff-quadratic, with @thm:isog-dual for the facts that Chapter 6 took on credit.
 :::
 
 ::: exercise exr:isog-roots-of-unity {level=3}
@@ -67,16 +67,16 @@ Let $E$ be a curve over $\mathbb{F}_p$ with trace $a$. (a) Show that $\hat{\varp
 :::
 
 ::: exercise exr:isog-velu1971 {level=4 source=velu1971}
-Vélu built his formulas from the translations by the points of $G$ [@velu1971]. Let $T = (e, 0)$ be a point of order 2 on $y^2 = f(x)$. (a) Show that $x(P + T) = e + f'(e)/(x - e)$ for $P = (x, y) \neq O, T$. (b) Deduce @eq:isog-velu-map for $G = \{O, T\}$ from $X = x(P) + (x(P + T) - e)$. (c) Show that $X(P + T) = X(P)$. (d) For $f = x^3 + ax^2 + bx$ and $e = 0$, show that Vélu's curve becomes the curve of @prop:isog-two-isogeny after $x \mapsto x - a$.
+Vélu built his formulas from translations [@velu1971]. Let $T = (e, 0)$ be a point of order 2 on $y^2 = f(x)$. (a) Show that $x(P + T) = e + f'(e)/(x - e)$ for $P = (x, y) \neq O, T$. (b) Deduce @eq:isog-velu-map for $G = \{O, T\}$ from $X = x(P) + (x(P + T) - e)$. (c) Show that $X(P + T) = X(P)$. (d) For $f = x^3 + ax^2 + bx$ and $e = 0$, show that Vélu's curve becomes the curve of @prop:isog-two-isogeny after $x \mapsto x - a$.
 :::
 
 ::: exercise exr:isog-deuring1941 {level=4 source=deuring1941}
-Deuring found the quaternion algebras behind supersingular curves [@deuring1941]. Let $E$ be $y^2 = x^3 - x$ over $\mathbb{F}_p$ with $p \equiv 3 \pmod 4$, $\beta = [i]$ and $\gamma = \varphi$. Let $\alpha = a + b\beta + c\gamma + d\beta\gamma$ with integers $a, b, c, d$. (a) Find $\hat{\alpha}$. (b) Show that $\deg \alpha = a^2 + b^2 + p(c^2 + d^2)$. (c) Deduce that $1, \beta, \gamma, \beta\gamma$ are independent over $\mathbb{Z}$. (d) Find $t$ and $\deg$ in part 1 of @thm:isog-endomorphism-classification for $\beta\gamma$ and for $1 + \gamma$.
+Deuring found the quaternion algebras of supersingular curves [@deuring1941]. Let $E$ be $y^2 = x^3 - x$ over $\mathbb{F}_p$ with $p \equiv 3 \pmod 4$, $\beta = [i]$ and $\gamma = \varphi$. Let $\alpha = a + b\beta + c\gamma + d\beta\gamma$ with integers $a, b, c, d$. (a) Find $\hat{\alpha}$. (b) Show that $\deg \alpha = a^2 + b^2 + p(c^2 + d^2)$. (c) Deduce that $1, \beta, \gamma, \beta\gamma$ are independent over $\mathbb{Z}$. (d) Find $t$ and $\deg$ in part 1 of @thm:isog-endomorphism-classification for $\beta\gamma$ and for $1 + \gamma$.
 :::
 
 ## Talk about it
 
-1. Chapter 4 wrote down a 2-isogeny and its partner by hand. What does Vélu's formula explain about those two maps, and what does the dual explain?
-2. The degree counts the kernel only for separable isogenies. Why does Frobenius break the count, and why is it still the most useful endomorphism over a finite field?
-3. Teach it: explain to a classmate with @fig:isog-i-action why $\operatorname{End}(E)$ is larger than $\mathbb{Z}$ for $y^2 = x^3 - x$, and what $1 + [i]$ does to the points of order 2.
-4. Project: with `TwoGraph`, draw the components of the 2-isogeny graph over $\mathbb{F}_{101}$ for several curves. Record the shape of each component and the trace $a$ of its curves, and look for a rule that links them.
+1. Chapter 4 wrote down a 2-isogeny and its partner by hand. What do Vélu's formulas and the dual explain about them?
+2. Why does Frobenius break the count $\#\ker \phi = \deg \phi$, and why is it still useful over a finite field?
+3. Teach it: explain with @fig:isog-i-action why $\operatorname{End}(E)$ is larger than $\mathbb{Z}$ for $y^2 = x^3 - x$.
+4. Project: with `TwoGraph`, draw the components of the 2-isogeny graph over $\mathbb{F}_{101}$ for several curves, and look for a rule that links their shapes to the trace.

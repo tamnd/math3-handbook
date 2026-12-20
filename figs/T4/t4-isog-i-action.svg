@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.3pt" height="148.5pt" viewBox="0 0 241.3 148.5">
-<!-- figure t4-isog-i-action from figs/T4/t4-isog-i-action.py, function iaction; no label -->
-<metadata id="m3-figure">{"name": "t4-isog-i-action", "source": "figs/T4/t4-isog-i-action.py", "function": "iaction", "labels": [], "sha256": "8d05b48ca5d0a6af9c63b16babd13aa4a23fb248c748acdebb940bd877877f9d", "alt": "A unit square with corners 0, 1, 1 + i and i, and its quarter turn about 0, a dashed square with corners 0, i, -1 + i and -1. A curved arrow at 0 is labelled times i. Four dots mark 0, 1/2, i/2 and (1 + i)/2. A double arrow between 1/2 and i/2 shows that they swap; the dots at 0 and (1 + i)/2 are ringed."}</metadata>
+<!-- figure t4-isog-i-action from figs/T4/t4-isog-i-action.py, function iaction; fig:isog-i-action -->
+<metadata id="m3-figure">{"name": "t4-isog-i-action", "source": "figs/T4/t4-isog-i-action.py", "function": "iaction", "labels": ["fig:isog-i-action"], "sha256": "242b3b1ffaa9de87f05b1f37b7bdc02b42d442e87bde3089129f64639645c7e8", "alt": "A unit square with corners 0, 1, 1 + i and i, and its quarter turn about 0, a dashed square with corners 0, i, -1 + i and -1. A curved arrow at 0 is labelled times i. Four dots mark 0, 1/2, i/2 and (1 + i)/2. A double arrow between 1/2 and i/2 shows that they swap; the dots at 0 and (1 + i)/2 are ringed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,7 +48,7 @@
 <use xlink:href="#glyph-0-1" x="135.49" y="98.416"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="114.016" y="126.544"/>
+<use xlink:href="#glyph-0-2" x="120.183" y="125.555"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="156.747" y="124.715"/>
@@ -77,6 +77,6 @@
 <use xlink:href="#glyph-0-3" x="198.093" y="125.339"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="110.184" y="34.682"/>
+<use xlink:href="#glyph-0-1" x="115.071" y="28.013"/>
 </g>
 </svg>
