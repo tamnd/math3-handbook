@@ -26,7 +26,7 @@ $$ s(i) = \frac{b(i) - a(i)}{\max(a(i), b(i))} . $$
 The number $s(i)$ is the silhouette of $x_i$. The mean of the silhouettes of all points is the **silhouette coefficient** of $\mathcal{C}$.
 :::
 
-So $a(i)$ is the mean distance of $x_i$ to the rest of its cluster, and $b(i)$ the mean distance to the nearest other cluster. Always $-1 \le s(i) \le 1$. A silhouette near 1 means that the point sits deep in its cluster. A value near 0 means that it lies between two clusters, and a negative value means that it lies nearer, on the mean, to another cluster than to its own. The silhouette needs all distances, so it costs $O(n^2 p)$ operations.
+So $a(i)$ is the mean distance of $x_i$ to the rest of its cluster, and $b(i)$ the mean distance to the nearest other cluster. Always $-1 \le s(i) \le 1$. A silhouette near 1 means that the point sits well inside its cluster. A value near 0 means that it lies between two clusters, and a negative value means that it lies nearer, on the mean, to another cluster than to its own. The silhouette needs all distances, so it costs $O(n^2 p)$ operations.
 
 ::: algorithm alg:kmc-silhouette (Silhouettes)
 1. for $i = 1, \dots, n$:
