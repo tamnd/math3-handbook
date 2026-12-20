@@ -1,0 +1,12 @@
+key: dupont1968
+type: article
+authors: [Todd Dupont, Richard P. Kendall, H. H. Rachford Jr.]
+title: An approximate factorization procedure for solving self-adjoint elliptic difference equations
+journal: SIAM Journal on Numerical Analysis
+volume: 5
+number: 3
+year: 1968
+pages: 559-573
+doi: 10.1137/0705045
+open: false
+note: An approximate factorization with diagonal compensation for elliptic difference equations, the forerunner of the modified incomplete Cholesky factorization.

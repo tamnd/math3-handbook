@@ -8,7 +8,7 @@ A [[preconditioner]] is a symmetric positive definite $M$ with two properties (@
 
 - $M = I$ is plain CG.
 - $M = \operatorname{diag}(A)$ is the Jacobi preconditioner. Here the diagonal is $4I$, so the iterates do not change (@pit:itm-jacobi-constant).
-- $M = L U$ from incomplete Cholesky, IC(0), keeps the pattern of $A$ in its factor and drops all fill (@sec:pcd-incomplete). It needs 51 steps.
+- $M = L L^{\mathsf T}$ from incomplete Cholesky, IC(0), keeps the pattern of $A$ in its factor and drops all fill (@sec:pcd-incomplete). It needs 51 steps.
 - The modified form MIC moves the dropped fill onto the diagonal. It needs 36 steps.
 - SSOR with the SOR optimum $\omega = 2/(1 + \sin \pi h) = 1.9065$ of @eq:cit-omega-opt uses the triangles of $A$ (@sec:pcd-splitting). It needs 34 steps.
 

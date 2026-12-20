@@ -32,7 +32,7 @@ Let $A = I - B$ with $\rho(B) < 1$, and $p_k(A) = I + B + \dots + B^{k - 1}$, a 
 The sum telescopes: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. Since $B = I - A$, $p_k(A)$ is a polynomial in $A$. The eigenvalues of $I - B^{k}$ are $1 - \mu^{k}$, and $\lvert \mu^{k} \rvert \le \rho(B)^{k}$.
 :::
 
-After Jacobi scaling, $D^{-1/2} A D^{-1/2} = I - B$, and $\rho(B) < 1$ holds for a strictly diagonally dominant $A$ (@exr:pcd-neumann). The Neumann polynomial is good near $\lambda = 1$ only. If the spectrum of $A$ lies in a known interval $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$, the best choice makes $1 - \lambda p(\lambda)$ the scaled Chebyshev polynomial of @eq:cit-chebyshev-p, recalled. Then $\lambda p(\lambda)$ lies within $1 / T_k(\sigma)$ of 1 on the interval.
+After Jacobi scaling, $D^{-1/2} A D^{-1/2} = I - B$, and $\rho(B) < 1$ holds for a strictly diagonally dominant $A$ with a positive diagonal (@exr:pcd-neumann). The Neumann polynomial is good near $\lambda = 1$ only. If the spectrum of $A$ lies in a known interval $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$, the best choice makes $1 - \lambda p(\lambda)$ the scaled Chebyshev polynomial of @eq:cit-chebyshev-p, recalled. Then $\lambda p(\lambda)$ lies within $1 / T_k(\sigma)$ of 1 on the interval.
 
 There is a limit. CG already applies the best polynomial for the actual spectrum. A polynomial preconditioner of degree $k - 1$ makes each outer step cost $k$ products, and the total number of products does not fall below that of CG. What it saves is inner products, which on a parallel machine each need a global sum.
 

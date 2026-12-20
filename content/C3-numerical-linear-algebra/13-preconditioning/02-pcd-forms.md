@@ -26,7 +26,7 @@ For the second, the residuals of CG are orthogonal (@thm:cgm-lanczos-cg, part 1,
 For the third, the coefficients are those of CG on $\hat{A}$, so @thm:cgm-lanczos-cg applies to $\hat{A}$ word for word. $J_k = V_k^{\mathsf T} \hat{A} V_k$ for orthonormal $V_k$, so its eigenvalues lie between the extreme eigenvalues of $\hat{A}$. These are the eigenvalues of $M^{-1} A = C^{-\mathsf T} \hat{A} C^{\mathsf T}$.
 :::
 
-The third part is useful in practice. PCG never forms $\hat{A}$, yet after a run the tridiagonal $J_k$ costs nothing, and its extreme eigenvalues estimate $\kappa(M^{-1} A)$ from inside. The Go package does this with a Sturm count, and it gives the values of @fig:pcd-kappa-h to within $2 \times 10^{-3}$.
+The third part is useful in practice. PCG never forms $\hat{A}$, yet after a run the tridiagonal $J_k$ costs nothing, and its extreme eigenvalues estimate $\kappa(M^{-1} A)$ from inside. The Go package does this with a Sturm count, and it gives the values of @fig:pcd-kappa-h to a relative error below $2 \times 10^{-3}$.
 
 ::: algorithm alg:pcd-pcg (Preconditioned conjugate gradients)
 1. $x_0 \leftarrow 0$, $r_0 \leftarrow b$, $z_0 \leftarrow M^{-1} r_0$, $p_0 \leftarrow z_0$
@@ -84,7 +84,7 @@ $$ c - G u = M_1^{-1} (b - A x) , \qquad M_2^{-1} G^{j} c = ( M^{-1} A )^{j} M^{
 the second because $M_2^{-1} M_1^{-1} = M^{-1}$ and each factor $M_2^{-1} M_1^{-1} A$ regroups. So $M_2^{-1}$ maps $\mathcal{K}_k(G, c)$ onto $\mathcal{K}_k(M^{-1} A, M^{-1} b)$, and the minimized norm is $\lVert M_1^{-1} (b - A x) \rVert_2$. Put $M_1 = M$ for the left form and $M_1 = I$ for the right form.
 :::
 
-So the three forms search the same space and differ only in the norm. Right preconditioning is the usual choice for GMRES. Its residual norm is the true one, so the stopping test means what it says. A left preconditioned run can stop with a small $\lVert M^{-1} r \rVert$ while $\lVert r \rVert$ is larger by up to $\lVert M \rVert$. The two norms are within a factor $\kappa(M)$ of each other, so for a good $M$ the iterates are close (@exr:pcd-left-right).
+So the three forms search the same space and differ only in the norm. Right preconditioning is the usual choice for GMRES. Its residual norm is the true one, so the stopping test means what it says. A left preconditioned run can stop with a small $\lVert M^{-1} r \rVert$ while $\lVert r \rVert$ is larger by up to $\lVert M \rVert$. The two norms can differ by a factor up to $\kappa(M)$, which is large when $M$ is close to $A$, so the left preconditioned stopping test can mislead (@exr:pcd-left-right).
 
 ## Flexible GMRES
 

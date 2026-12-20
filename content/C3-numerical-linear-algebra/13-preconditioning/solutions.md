@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:pcd-equivalence
 1. $\kappa(M^{-1} A) \le 4 / 0.5 = 8$.
 2. The $2 \times 2$ principal submatrix with rows $i$ and $j$ is positive definite, so $\hat{a}_{ij}^{2} < \hat{a}_{ii} \hat{a}_{jj} = 1$.
-3. The diagonal of $S T S$ is $S^{2} D_T$, so $(S^{2} D_T)^{-1/2} S T S (S^{2} D_T)^{-1/2} = D_T^{-1/2} T D_T^{-1/2}$.
+3. Take $S$ diagonal and positive. The diagonal of $S T S$ is $S^{2} D_T$, so $(S^{2} D_T)^{-1/2} S T S (S^{2} D_T)^{-1/2} = D_T^{-1/2} T D_T^{-1/2}$.
 :::
 
 ::: answer chk:pcd-incomplete
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:pcd-next
 1. A global exchange of information in every step, which makes the bound on $\kappa$ independent of the number of subdomains.
-2. It is a fixed linear map, symmetric positive definite when the smoothing is symmetric.
+2. It is a fixed linear map, symmetric positive definite when the smoothing is symmetric and convergent.
 3. Jacobi, the polynomial preconditioners and the sparse approximate inverses.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 :::
 
 ::: solution exr:pcd-scaling-2x2
-The eigenvalues of $A$ are $(101 \pm \sqrt{9805})/2$, that is, 100.0101 and 0.9899, so $\kappa(A) \approx 101.03$. The scaled matrix has unit diagonal and the off-diagonal entry $1/10$, with eigenvalues 1.1 and 0.9, so $\kappa = 11/9$. With $q = 2$ the theorem gives only $\kappa(E A E) \ge 0.611$, which says less than $\kappa \ge 1$. In fact equal diagonal entries are optimal for a $2 \times 2$ matrix. The determinant of $E A E$ is fixed up to the factor $e_1^{2} e_2^{2}$, and the trace $a_{11} e_1^{2} + a_{22} e_2^{2}$ is least for a fixed product when the two terms are equal.
+The eigenvalues of $A$ are $(101 \pm \sqrt{9805})/2$, that is, 100.0101 and 0.9899, so $\kappa(A) \approx 101.03$. The scaled matrix has unit diagonal and the off-diagonal entry $1/10$, with eigenvalues 1.1 and 0.9, so $\kappa = 11/9$. With $q = 2$ the theorem gives only $\kappa(E A E) \ge 0.611$, which says less than $\kappa \ge 1$. In fact equal diagonal entries are optimal for a $2 \times 2$ matrix. For a $2 \times 2$ SPD matrix, $\kappa + 1/\kappa + 2 = \operatorname{tr}^{2} / \det$, so $\kappa$ grows with $\operatorname{tr}^{2} / \det$. The determinant of $E A E$ is fixed up to the factor $e_1^{2} e_2^{2}$, and the trace $a_{11} e_1^{2} + a_{22} e_2^{2}$ is least for a fixed product when the two terms are equal.
 :::
 
 ::: solution exr:pcd-ic0-tridiagonal
@@ -99,7 +99,7 @@ The proof is in the text. Positive definiteness gives $\lvert \hat{a}_{ij} \rver
 :::
 
 ::: solution exr:pcd-meijerink
-Dropping off-diagonal entries keeps strict dominance. Let $S$ be strictly dominant with $a = s_{11} > 0$ and Schur complement entries $t_{ij} = s_{ij} - s_{i1} s_{1j} / a$. Then $t_{ii} - \sum_{j \ne i} \lvert t_{ij} \rvert \ge s_{ii} - \sum_{j \ne i, 1} \lvert s_{ij} \rvert - \lvert s_{i1} \rvert \sum_{j \ne 1} \lvert s_{1j} \rvert / a$. The last sum is less than $a$, so the bound exceeds $s_{ii} - \sum_{j \ne i} \lvert s_{ij} \rvert > 0$. So every pivot is positive, and the signs of the Z-matrix carry over to $L$ and $U$.
+Dropping off-diagonal entries keeps strict dominance. Let $S$ be strictly dominant with $a = s_{11} > 0$ and Schur complement entries $t_{ij} = s_{ij} - s_{i1} s_{1j} / a$. Then $t_{ii} - \sum_{j \ne i} \lvert t_{ij} \rvert \ge s_{ii} - \sum_{j \ne i, 1} \lvert s_{ij} \rvert - \lvert s_{i1} \rvert \sum_{j \ne 1} \lvert s_{1j} \rvert / a$. The last sum is less than $a$, so the bound is at least $s_{ii} - \sum_{j \ne i} \lvert s_{ij} \rvert > 0$. For $i \ne j$, $s_{i1} s_{1j} \ge 0$, so $t_{ij} \le s_{ij} \le 0$ and the Schur complement is again a Z-matrix. So every pivot is positive, and the signs of the Z-matrix carry over to $L$ and $U$.
 :::
 
 ::: solution exr:pcd-saddle-three
@@ -107,7 +107,7 @@ The proof is in the text. For $P = \operatorname{diag}(A, -S)$ the second equati
 :::
 
 ::: solution exr:pcd-mic-order
-In MIC, $R = L U - A$ has nonnegative off-diagonal entries and zero row sums. So $-R$ is a weighted graph Laplacian, $x^{\mathsf T} R x \le 0$, and the eigenvalues of $M^{-1} A$ are at least 1. The row sum condition makes $R$ small on smooth vectors, where $A$ is small too. Gustafsson bounds $-x^{\mathsf T} R x \le C h^{-1} x^{\mathsf T} M x$ with the help of the perturbation, which keeps the pivots from coming too close to the off-diagonal entries. So $\lambda_{\max}(M^{-1} A) \le 1 + C h^{-1}$.
+Take $c = 0$. In MIC, $R = L U - A$ then has nonnegative off-diagonal entries and zero row sums. So $-R$ is a weighted graph Laplacian, $x^{\mathsf T} R x \le 0$, and the eigenvalues of $M^{-1} A$ are at least 1. The row sum condition makes $R$ small on smooth vectors, where $A$ is small too. Gustafsson bounds $-x^{\mathsf T} R x \le C h^{-1} x^{\mathsf T} M x$ with the help of the perturbation, which keeps the pivots from coming too close to the off-diagonal entries. So $\lambda_{\max}(M^{-1} A) \le 1 + C h^{-1}$.
 :::
 
 ::: solution exr:pcd-survey

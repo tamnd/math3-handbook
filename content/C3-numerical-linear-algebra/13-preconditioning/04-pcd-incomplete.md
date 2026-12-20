@@ -10,7 +10,7 @@ Chapter 8 factored a sparse matrix exactly and fought the fill with good orderin
 Let $\mathcal{S}$ be a set of positions $(i, j)$ that contains the diagonal. An **incomplete LU factorization** of $A$ on $\mathcal{S}$ is a unit lower triangular $L$ and an upper triangular $U$ with $l_{ij} = u_{ij} = 0$ for $(i, j) \notin \mathcal{S}$ and $(L U)_{ij} = a_{ij}$ for $(i, j) \in \mathcal{S}$. For $\mathcal{S}$ the pattern of $A$ with the diagonal it is called ILU(0).
 :::
 
-So $A = L U - R$, where the remainder $R$ is zero on $\mathcal{S}$. When $A$ is symmetric and the factorization exists with a positive diagonal $D$ of $U$, then $U = D L^{\mathsf T}$ by uniqueness, and $M = (L D^{1/2})(L D^{1/2})^{\mathsf T}$. This is the **incomplete Cholesky factorization**, IC(0) for the pattern of $A$. It stores no more than $A$, and a solve with $M$ is one forward and one back substitution.
+So $A = L U - R$, where the remainder $R$ is zero on $\mathcal{S}$. When $A$ and $\mathcal{S}$ are symmetric and the factorization exists with a positive diagonal $D$ of $U$, then $U = D L^{\mathsf T}$ by uniqueness, and $M = (L D^{1/2})(L D^{1/2})^{\mathsf T}$. This is the **incomplete Cholesky factorization**, IC(0) for the pattern of $A$. It stores no more than $A$, and a solve with $M$ is one forward and one back substitution.
 
 The factors come from Gaussian elimination that skips every update outside $\mathcal{S}$. The row form below, the IKJ order, finishes row $i$ of $L$ and $U$ before it starts row $i + 1$.
 
@@ -24,7 +24,7 @@ The factors come from Gaussian elimination that skips every update outside $\mat
 
 Each update in line 4 subtracts one term $l_{ik} u_{kj}$ of $(L U)_{ij}$, and every such term with $(i, j) \in \mathcal{S}$ and $u_{kj} \ne 0$ is subtracted. So $(L U)_{ij} = a_{ij}$ on $\mathcal{S}$. On the model problem $\mathcal{S}$ has five diagonals, and IC(0) gives the counts of @fig:pcd-opening.
 
-The modified form of Gustafsson does not throw the skipped updates away [@gustafsson1978].
+Gustafsson's modified incomplete Cholesky factorization does not throw the skipped updates away [@gustafsson1978].
 
 ::: algorithm alg:pcd-mic (Modified incomplete Cholesky)
 1. as @alg:pcd-ic0, but in line 4 run over all $j > k$ with $u_{kj} \ne 0$
@@ -93,7 +93,7 @@ GMRES steps to $10^{-8}$ against the fill ratio. ILU(0), ILU(1) and ILU(2) need 
 Let $A$ be the 5-point matrix of the model problem and $c > 0$ fixed. Let $M$ be the MIC factorization of $A + c h^{2} \operatorname{diag}(A)$. Then $\kappa(M^{-1} A) \le C h^{-1}$ with $C$ independent of $h$. More generally this holds for the 5-point discretizations of $-\nabla \cdot (a \nabla u)$ with a smooth $a > 0$ [@gustafsson1978].
 :::
 
-We state this without proof. Our program uses $c = 0$, which also gives the order $h^{-1}$ on the model problem. By @prop:cgm-steps, $\kappa = O(h^{-1})$ means $O(h^{-1/2})$ steps against $O(h^{-1})$ for IC(0).
+We state this without proof. Our program uses $c = 0$. In our runs this also shows the order $h^{-1}$ (@fig:pcd-kappa-h). By @prop:cgm-steps, $\kappa = O(h^{-1})$ means $O(h^{-1/2})$ steps against $O(h^{-1})$ for IC(0).
 
 ::: figure fig:pcd-kappa-h {fig=c3-pcd-kappa-h width=0.85}
 $\kappa(M^{-1} A)$ against $1/h$ on log scales for the model problem with no preconditioner, IC(0), MIC and SSOR at $\omega_{\mathrm{opt}}$. The first two have slope near 2, the last two near 1. At $m = 63$ the values are 1659.38, 147.53, 19.58 and 16.20.

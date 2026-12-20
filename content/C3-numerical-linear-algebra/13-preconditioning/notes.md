@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-A. van der Sluis proved in 1969 that the diagonal scaling is nearly optimal [@vandersluis1969]. J. A. Meijerink and H. A. van der Vorst proved in 1977 that incomplete factorizations of M-matrices exist, and their tests of CG with IC(0) brought CG back as an iterative method [@meijerink1977]. I. Gustafsson gave the modified factorizations and the order $h^{-1}$ in 1978 [@gustafsson1978]. O. Axelsson's book collected the theory of splittings and incomplete factorizations [@axelsson1994].
+A. van der Sluis proved in 1969 that the diagonal scaling is nearly optimal [@vandersluis1969]. J. A. Meijerink and H. A. van der Vorst proved in 1977 that incomplete factorizations of M-matrices exist, and their tests of CG with IC(0) brought CG back as an iterative method [@meijerink1977]. I. Gustafsson introduced the modified incomplete Cholesky factorization and proved the order $h^{-1}$ in 1978, building on the diagonal compensation of Dupont, Kendall and Rachford (1968) [@gustafsson1978; @dupont1968]. O. Axelsson's book collected the theory of splittings and incomplete factorizations [@axelsson1994].
 
 Y. Saad introduced flexible GMRES in 1993 [@saad1993], and his book gave ILUT and the levels of fill their standard form [@saad2003]. M. J. Grote and T. Huckle made sparse approximate inverses practical with adaptive patterns in 1997 [@grote1997]. M. F. Murphy, G. H. Golub and A. J. Wathen found the three eigenvalues of @thm:pcd-saddle-three in 2000 [@murphy2000]. M. Benzi surveyed the field in 2002 [@benzi2002], and Benzi, Golub and J. Liesen surveyed saddle point problems in 2005 [@benzigolubliesen2005].
 

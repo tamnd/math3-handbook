@@ -45,7 +45,7 @@ $$ \frac{x^{\mathsf T} \hat{A} x}{x^{\mathsf T} x} = \frac{(F x)^{\mathsf T} B (
 Since $b_{ii} = e_i^{\mathsf T} B e_i \le \lambda_{\max}(B)$, this gives $\lambda_{\min}(\hat{A}) \ge 1 / \kappa(B)$. Together, $\kappa(\hat{A}) \le q \kappa(B)$, and $E$ was arbitrary.
 :::
 
-For the 5-point matrix $q = 5$, so Jacobi scaling is within a factor 5 of the best diagonal scaling. In fact Jacobi scaling undoes any diagonal scaling exactly. If $A = S T S$ with $S$ diagonal, then $D^{-1/2} A D^{-1/2} = D_T^{-1/2} T D_T^{-1/2}$ with $D_T = \operatorname{diag}(T)$. @fig:pcd-scaling shows this for $T = \operatorname{tridiag}(-1, 2.5, -1)$ of order 50 and $S = \operatorname{diag}(10^{s i / 49})$ for $i = 0, \dots, 49$.
+For the 5-point matrix $q = 5$, so Jacobi scaling is within a factor 5 of the best diagonal scaling. In fact Jacobi scaling undoes any diagonal scaling exactly. If $A = S T S$ with $S$ diagonal and positive, then $D^{-1/2} A D^{-1/2} = D_T^{-1/2} T D_T^{-1/2}$ with $D_T = \operatorname{diag}(T)$. @fig:pcd-scaling shows this for $T = \operatorname{tridiag}(-1, 2.5, -1)$ of order 50 and $S = \operatorname{diag}(10^{s i / 49})$ for $i = 0, \dots, 49$.
 
 ::: figure fig:pcd-scaling {fig=c3-pcd-scaling width=0.85}
 The condition number of $S T S$ against the grading $s$, before and after Jacobi scaling. Before, it is 8.92, 457.0, $3.42 \times 10^{4}$, $2.81 \times 10^{6}$ and $2.42 \times 10^{8}$ for $s = 0, \dots, 4$. After, it is 8.9247 for every $s$.
