@@ -8,7 +8,7 @@ Hilbert put the problem tenth in his list of 1900 [@hilbert1902b]. Davis gave hi
 
 ## Where it goes
 
-Chapter 14 asks how long a computation takes. The problem over $\mathbb{Q}$ is open, and over rings of integers it was settled in 2024 (@sec:mrdp-link-rings).
+Chapter 14 asks how long a computation takes. The problem over $\mathbb{Q}$ is open, and over rings of integers it was settled in 2024.
 
 ## Other books
 

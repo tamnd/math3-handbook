@@ -67,7 +67,7 @@ By part 5, $x_t \bmod x_n$ is periodic in $t$ with period $4n$. By part 2, the r
 $x_n(3)$ and $x_n(8)$ modulo $5$ for $n \le 23$. Since $3 \equiv 8 \pmod 5$, the two rows agree, by part 2 of @prop:mrdp-congruences. Both repeat the block $1, 3, 2, 4, 2, 3$ of length $6$.
 :::
 
-The last fact is the heart of Matiyasevich's argument. It recovers an index from a residue.
+The last fact is the heart of Matiyasevich's argument. It recovers an index from a residue, as @fig:mrdp-step-down shows for $a = 2$.
 
 ::: proposition prop:mrdp-step-down (Step-down lemma)
 Let $n \ge 1$, $0 < i \le n$ and $0 \le j < 4n$. If $x_i \equiv x_j \pmod{x_n}$, then $j = i$ or $j = 4n - i$.
