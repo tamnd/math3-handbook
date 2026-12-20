@@ -26,7 +26,7 @@ Chapter 7 used martingales and Talagrand's inequality to show that a function of
 
 ## Alongside this book
 
-D2 Combinatorics treats posets, antichains and lattices; Chapter 8 named distributive lattices in words. F2 Logic defines clauses and conjunctive normal form, which give the formulas of k-SAT in Chapters 5 and 11 a formal home. D12 Algorithms gives the running times with which Chapters 5, 10 and 11 measure their algorithms. P5 Information Theory treats entropy, which gives another proof of the partial coloring lemma of Chapter 10. P4 Stochastic Processes treats branching processes and Markov chains, which Chapter 4 met at the giant component.
+D2 Combinatorics treats posets, antichains and lattices; Chapter 8 named distributive lattices in words. F2 Logic defines clauses and conjunctive normal form, which give the formulas of k-SAT in Chapters 5 and 11 a formal home. D12 Algorithms gives the running times with which Chapters 5, 10 and 11 measure their algorithms. P5 Information Theory treats entropy, which gives another proof of the partial coloring lemma of Chapter 10. P4 Stochastic Processes treats branching processes, which Chapter 4 met at the giant component, and Markov chains.
 
 ## Books
 
