@@ -33,7 +33,7 @@ và tương tự $f'_-(q) = \#\{y_i < q\} - n\tau$. Một hàm lồi một biế
 2. Cho $k = \lceil n\tau \rceil$ và $q = y_{(k)}$. Có nhiều nhất $k - 1 < n\tau$ giá trị nhỏ hơn $q$, và có ít nhất $k \ge n\tau$ giá trị không vượt quá $q$, nên mục 1 đúng. Nếu hai điểm $q < q'$ đều là điểm cực tiểu, thì $f$ là hằng trên $[q, q']$, nên $f'_+(r) = 0$ với một $r$ nào đó nằm giữa chúng, và $n\tau = \#\{y_i \le r\}$ là một số nguyên. Nếu $n\tau = k$, mục 1 đúng chính xác với các $q$ có nhiều nhất $k$ giá trị nhỏ hơn và ít nhất $k$ giá trị không vượt quá $q$, tức là $[y_{(k)}, y_{(k+1)}]$.
 :::
 
-Với 392 xe, các phân vị mẫu của mức tiết kiệm nhiên liệu tại các mức 0.1, 0.5 và 0.9 là 14.0, 22.5 và 34.2 dặm mỗi gallon. Với $\tau = 1/2$, $n\tau = 196$, nên mọi $q$ từ $y_{(196)} = 22.5$ đến $y_{(197)} = 23.0$ đều là điểm cực tiểu.
+Với 392 xe, các phân vị mẫu của mức tiết kiệm nhiên liệu tại các mức 0.1, 0.5 và 0.9 là 14.0, 22.5 và 34.2 dặm trên một galông. Với $\tau = 1/2$, $n\tau = 196$, nên mọi $q$ từ $y_{(196)} = 22.5$ đến $y_{(197)} = 23.0$ đều là điểm cực tiểu.
 
 ## Phân vị hồi quy
 
@@ -94,7 +94,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Mỗi phép xoay của phương pháp dày tốn công với một cơ sở $n \times n$, chấp nhận được với 392 xe. Với $n$ lớn, các phương pháp điểm trong nhanh hơn.
+Mỗi phép xoay của cài đặt dùng ma trận đầy tốn công với một cơ sở $n \times n$, chấp nhận được với 392 xe. Với $n$ lớn, các phương pháp điểm trong nhanh hơn.
 
 ## Các xe
 
@@ -106,15 +106,15 @@ Với mức tiết kiệm nhiên liệu theo khối lượng tính bằng 1000 p
 | 0.5 | $44.103 - 7.105\, x$ | 636.552 | 23 | Plymouth Fury Gran Sedan, Subaru DL | 195 |
 | 0.9 | $55.456 - 8.858\, x$ | 328.227 | 19 | Ford Country, Peugeot 504 | 352 |
 
-Phép tìm kiếm trên tất cả 76,636 cặp xe tìm ra đúng ba đường thẳng này, mỗi đường là cặp tối ưu duy nhất. Các số đếm thỏa mãn @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ và $352 \le 352.8 \le 354$. Phép kiểm thử `TestQuantile` kiểm tra các ràng buộc đối ngẫu và rằng giá trị đối ngẫu bằng $F_\tau$, và `TestQuantileConstant` kiểm tra rằng $X = \mathbf{1}$ cho phân vị mẫu.
+Phép tìm kiếm trên tất cả 76636 cặp xe tìm ra đúng ba đường thẳng này, mỗi đường là cặp tối ưu duy nhất. Các số đếm thỏa mãn @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ và $352 \le 352.8 \le 354$. Phép kiểm thử `TestQuantile` kiểm tra các ràng buộc đối ngẫu và rằng giá trị đối ngẫu bằng $F_\tau$, và `TestQuantileConstant` kiểm tra rằng $X = \mathbf{1}$ cho phân vị mẫu.
 
 ::: figure fig:linm-quantile {fig=c5-linm-quantile width=0.85}
-Các đường phân vị hồi quy của mức tiết kiệm nhiên liệu theo khối lượng với $\tau = 0.1$, $0.5$ và $0.9$, với 38, 195 và 352 trong 392 xe nằm dưới chúng. Các đường thẳng tách xa nhau ở bên trái và xích lại gần nhau ở bên phải. Đường trên cùng cao hơn đường thấp nhất 13.4 dặm mỗi gallon tại 2000 pound và cao hơn 4.3 tại 5000 pound.
+Các đường phân vị hồi quy của mức tiết kiệm nhiên liệu theo khối lượng với $\tau = 0.1$, $0.5$ và $0.9$, với 38, 195 và 352 trong 392 xe nằm dưới chúng. Các đường thẳng tách xa nhau ở bên trái và xích lại gần nhau ở bên phải. Đường trên cùng cao hơn đường thấp nhất 13.4 dặm trên một galông tại 2000 pound và cao hơn 4.3 tại 5000 pound.
 :::
 
 Các đường thẳng không song song. Đây là độ phân tán tăng dần của @sec:linm-diagnostics, được thấy mà không cần một mô hình cho phương sai: các xe nhẹ khác nhau về mức tiết kiệm nhiên liệu nhiều hơn hẳn các xe nặng.
 
-Đường trung vị ít dốc hơn đường bình phương tối thiểu $46.217 - 7.647\, x$: tại 2000 pound nó cho 29.89 dặm mỗi gallon so với 30.92. Các xe nhẹ có phần dư dương lớn kéo trung bình lên, và 209 xe nằm dưới đường bình phương tối thiểu.
+Đường trung vị ít dốc hơn đường bình phương tối thiểu $46.217 - 7.647\, x$: tại 2000 pound nó cho 29.89 dặm trên một galông so với 30.92. Các xe nhẹ có phần dư dương lớn kéo trung bình lên, và 209 xe nằm dưới đường bình phương tối thiểu.
 
 Chương này đã bỏ qua các mô hình tuyến tính tổng quát hóa, như mô hình logistic của Chương 5, và các spline làm trơn. Nó cũng bỏ qua các mô hình cộng tính, các mô hình hỗn hợp, các sai số chuẩn cho phép độ phân tán thay đổi, và các đường phân vị cắt nhau.
 

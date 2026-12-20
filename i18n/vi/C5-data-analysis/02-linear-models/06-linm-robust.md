@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bình phương tối thiểu cho mỗi xe một lực kéo tỉ lệ với phần dư của nó, nên một lỗi đánh máy biến 18 dặm mỗi gallon thành 180 sẽ đẩy đường thẳng đi rất xa. Mục này làm điều đó chính xác và đưa ra một mô hình khớp chống lại nó.
+Bình phương tối thiểu cho mỗi xe một lực kéo tỉ lệ với phần dư của nó, nên một lỗi đánh máy biến 18 dặm trên một galông thành 180 sẽ đẩy đường thẳng đi rất xa. Mục này phát biểu điều đó một cách chính xác và đưa ra một mô hình khớp chống lại nó.
 
 ## Sự sụp đổ
 
@@ -61,9 +61,9 @@ Cho $\rho : \mathbb{R} \to [0, \infty)$ là hàm chẵn, với $\rho(0) = 0$, v�
 
 Hàm tổn thất $r^2/2$ cho bình phương tối thiểu, $\lvert r \rvert$ cho độ lệch tuyệt đối nhỏ nhất, và $\rho_k$ cho ước lượng Huber. Chữ M là viết tắt của kiểu hợp lý cực đại (maximum likelihood type), vì $\rho = -\log f$ cho ước lượng hợp lý cực đại với một mật độ sai số $f$.
 
-Bản thân thang đo $s$ không được bị các điểm ngoại lai kéo, nên ta lấy $s = 1.4826 \cdot \operatorname{MAD}$ của các phần dư bình phương tối thiểu (@def:desc-mad). Vì $\rho_k(r/s) = \rho_{ks}(r)/s^2$, ta làm việc với $\rho_c$ và $c = ks$, với giá trị thông dụng $k = 1.345$. Với sai số chuẩn và một tham số vị trí, [[asymptotic-relative-efficiency|hiệu quả tương đối tiệm cận]] của ước lượng Huber so với trung bình là
+Bản thân thang đo $s$ không được bị các điểm ngoại lai kéo, nên ta lấy $s = 1.4826 \cdot \operatorname{MAD}$ của các phần dư bình phương tối thiểu (@def:desc-mad). Vì $\rho_k(r/s) = \rho_{ks}(r)/s^2$, ta làm việc với $\rho_c$ và $c = ks$, với giá trị thông dụng $k = 1.345$. Với sai số có phân phối chuẩn và một tham số vị trí, [[asymptotic-relative-efficiency|hiệu quả tương đối tiệm cận]] của ước lượng Huber so với trung bình là
 $$ \frac{(2\Phi(k) - 1)^2}{2\Phi(k) - 1 - 2k\varphi(k) + 2k^2 (1 - \Phi(k))} , $$
-bằng $(E\, \psi_k'(Z))^2 / E\, \psi_k(Z)^2$ với một biến chuẩn tắc $Z$. Với $k = 1.345$ nó bằng 0.950.
+bằng $(E\, \psi_k'(Z))^2 / E\, \psi_k(Z)^2$ với $Z$ có phân phối chuẩn tắc. Với $k = 1.345$ nó bằng 0.950.
 
 ## Bình phương tối thiểu có trọng số lặp
 
@@ -75,7 +75,7 @@ Cho $\rho$ là một hàm tổn thất với đạo hàm $\psi$, và cho $w(r) =
 
 Một điểm bất động thỏa mãn $\sum_i \psi(r_i)\, x_i = 0$, nên với hàm tổn thất Huber nó cực tiểu hóa $F$ theo @prop:linm-huber-convex.
 
-::: theorem thm:linm-irls-descent (IRLS làm giảm mục tiêu Huber)
+::: theorem thm:linm-irls-descent (IRLS làm giảm hàm mục tiêu Huber)
 Cho $X$ có hạng $p$, cho $F(\beta) = \sum_i \rho_c(y_i - x_i^{\mathsf T} \beta)$, và cho $\beta^{t+1}$ là một bước IRLS từ $\beta^t$ với $w(r) = \min(1, c/\lvert r \rvert)$. Khi đó $F(\beta^{t+1}) \le F(\beta^t)$, với dấu bằng chỉ khi $\beta^{t+1} = \beta^t$.
 :::
 
@@ -121,7 +121,7 @@ beta = FitQR(Xw, yw).Beta
 
 ## Hai ví dụ
 
-Dữ liệu thứ nhất, trong @fig:linm-robust, được mô phỏng bằng một bộ sinh đồng dư tuyến tính với hạt giống cố định 2026. Chúng gồm 35 điểm gần đường thẳng $y = 2 + 0.5x$, với $x$ phân phối đều trên $[0, 10]$ và sai số chuẩn có độ lệch chuẩn 0.5, và năm điểm ngoại lai gần $y = 0$ tại $x = 7.5, 8, 8.5, 9, 9.5$.
+Dữ liệu thứ nhất, trong @fig:linm-robust, được mô phỏng bằng một bộ sinh đồng dư tuyến tính với hạt giống cố định 2026. Chúng gồm 35 điểm gần đường thẳng $y = 2 + 0.5x$, với $x$ phân phối đều trên $[0, 10]$ và sai số có phân phối chuẩn với độ lệch chuẩn 0.5, và năm điểm ngoại lai gần $y = 0$ tại $x = 7.5, 8, 8.5, 9, 9.5$.
 
 ::: figure fig:linm-robust {fig=c5-linm-robust width=0.85}
 Dữ liệu mô phỏng: 35 điểm gần đường thẳng $y = 2 + 0.5x$ (xám) và năm điểm ngoại lai gần $y = 0$ (rỗng). Đường bình phương tối thiểu $2.43 + 0.283\, x$ (nét đứt) bị kéo xuống về phía các điểm ngoại lai và nằm dưới phần lớn các điểm xám ở bên phải. Đường Huber $1.90 + 0.470\, x$ (màu nhấn) đi theo các điểm xám.

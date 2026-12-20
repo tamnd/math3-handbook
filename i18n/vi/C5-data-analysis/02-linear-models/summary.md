@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 - Đường bình phương tối thiểu của mức tiết kiệm nhiên liệu theo khối lượng của 392 chiếc xe là $\hat y = 46.217 - 7.647\, x$, với $x$ tính bằng 1000 pound và $R^2 = 0.693$. Vectơ phần dư của nó trực giao với không gian cột.
-- QR có sai số cỡ $u\,\kappa$ khi mô hình khớp sát, còn hệ phương trình chuẩn bình phương $\kappa$. Việc quy tâm cho số điều kiện nhỏ nhất trong các phép tịnh tiến (@thm:linm-centring).
+- QR có sai số cỡ $u\,\kappa$ khi mô hình khớp sát, còn hệ phương trình chuẩn bình phương $\kappa$. Việc quy tâm cho số điều kiện nhỏ nhất trong các phép dịch (@thm:linm-centring).
 - Một khai triển cơ sở giữ cho mô hình tuyến tính theo $\beta$. Các lũy thừa thô cho $\kappa_2 \ge m^d$ khi $\lvert x_i \rvert \ge m \ge 1$, và $\kappa_2 \ge 2^{d-1}$ trên $[-1, 1]$ (@prop:linm-vandermonde).
-- Các spline bậc $k$ với $K$ nút tạo thành một không gian có số chiều $k + 1 + K$ (@prop:linm-spline-dimension). Các B-spline là một cơ sở địa phương, không âm và có điều kiện tốt của không gian đó.
+- Các spline bậc $k$ với $K$ nút tạo thành một không gian có số chiều $k + 1 + K$ (@prop:linm-spline-dimension). Các B-spline là một cơ sở cục bộ, không âm và có số điều kiện tốt của không gian đó.
 - Một biến dự báo phân loại đi vào mô hình qua các biến chỉ thị, và một số hạng tương tác cho phép hệ số góc khác nhau theo mức. Với các biến chỉ thị, mô hình khớp là đường riêng của từng mức (@prop:linm-interaction).
 - Các biểu đồ phần dư cho thấy chỗ uốn và độ phân tán tăng dần của các xe. Giá trị mũ và khoảng cách Cook tìm ra những xe kéo đường khớp mạnh nhất.
 - Bình phương tối thiểu sụp đổ chỉ với một điểm xấu, còn trung vị chống chịu được một nửa dữ liệu (@thm:linm-breakdown). Hàm tổn thất Huber lồi và có đạo hàm bị chặn (@prop:linm-huber-convex), và IRLS làm giảm hàm mục tiêu của nó ở mỗi bước (@thm:linm-irls-descent).

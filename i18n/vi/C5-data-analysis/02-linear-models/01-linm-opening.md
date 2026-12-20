@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-J. R. Quinlan dùng một bảng gồm 398 chiếc xe của các năm mẫu từ 1970 đến 1982 để so sánh các phương pháp dự báo mức tiết kiệm nhiên liệu [@quinlan1993]. Chương 1 đã nạp bảng này dưới tên Auto MPG. Sáu xe thiếu mã lực, nên trong suốt chương ta dùng 392 xe đầy đủ dữ liệu.
+J. R. Quinlan dùng một bảng gồm 398 chiếc xe của các năm sản xuất từ 1970 đến 1982 để so sánh các phương pháp dự báo mức tiết kiệm nhiên liệu [@quinlan1993]. Chương 1 đã nạp bảng này dưới tên Auto MPG. Sáu xe thiếu mã lực, nên trong suốt chương ta dùng 392 xe đầy đủ dữ liệu.
 
 Biến đáp ứng $y$ là mức tiết kiệm nhiên liệu tính bằng dặm trên một galông, viết tắt là mpg. Lượng nhiên liệu một xe dùng cho một quãng đường cố định tỉ lệ với $1/y$, và @sec:linm-diagnostics hỏi thang đo nào hợp với một mô hình tuyến tính hơn.
 
 ## Đường thẳng
 
-@fig:linm-opening cho thấy mức tiết kiệm nhiên liệu theo khối lượng. Xe nặng đi được ít dặm hơn trên một galông, và tương quan mẫu là $-0.832$. Viết $x_i$ cho khối lượng của xe $i$ theo đơn vị 1000 pound. Đường bình phương tối thiểu của S22 là đường $b_0 + b_1 x$ làm cho tổng bình phương các khoảng cách theo phương thẳng đứng từ các điểm đến nó nhỏ nhất. Với các xe, đường đó là
+@fig:linm-opening cho thấy mức tiết kiệm nhiên liệu theo khối lượng. Xe nặng đi được ít dặm hơn trên một galông, và tương quan mẫu là $-0.832$. Gọi $x_i$ là khối lượng của xe $i$ theo đơn vị 1000 pound. Đường bình phương tối thiểu của S22 là đường $b_0 + b_1 x$ làm cho tổng bình phương các khoảng cách theo phương thẳng đứng từ các điểm đến nó nhỏ nhất. Với các xe, đường đó là
 $$ \hat y = 46.217 - 7.647\, x . $$ {#eq:linm-line}
 Vậy mỗi 1000 pound tăng thêm làm mất trung bình 7.6 dặm trên một galông, và một xe nặng 3000 pound đạt 23.27 theo đường thẳng. Tổng bình phương các phần dư là $\mathrm{RSS} = 7321.2$. So với tổng bình phương toàn phần $\sum_i (y_i - \bar y)^2 = 23819.0$, đường thẳng giải thích được tỉ lệ
 $$ R^2 = 1 - \frac{\mathrm{RSS}}{\sum_i (y_i - \bar y)^2} = 0.693 $$
@@ -28,7 +28,7 @@ nghiệm duy nhất của [[normal-equations|hệ phương trình chuẩn]] $X^{
 
 Các giá trị khớp là $\hat y = X \hat\beta = H y$, với [[hat-matrix|ma trận mũ]] $H = X (X^{\mathsf T} X)^{-1} X^{\mathsf T}$. P2 đã chứng minh $H$ đối xứng và lũy đẳng với vết $p$, nên nó là [[orthogonal-projection|phép chiếu trực giao]] lên không gian cột của $X$ (@prop:ols-hat-properties). [[residual|Phần dư]] $r = y - \hat y = (I - H) y$ nằm trong [[orthogonal-complement|phần bù trực giao]] của không gian cột, nên $X^{\mathsf T} r = 0$. Khi $X$ có một cột toàn số một, tổng các phần dư bằng 0. @exr:linm-lean chứng minh sự kiện về phần bù này trong Lean.
 
-Không có gì trong @eq:linm-model đòi hỏi các cột của $X$ phải là các số đo thô. Một cột có thể là bất kỳ hàm cố định nào của dữ liệu, chẳng hạn một lũy thừa, một logarit, một biến chỉ thị hay tích của hai cột. Mô hình vẫn tuyến tính theo $\beta$, và lý thuyết của P2 vẫn áp dụng được.
+Không có gì trong @eq:linm-model đòi hỏi các cột của $X$ phải là các số đo thô. Một cột có thể là bất kỳ hàm cố định nào của dữ liệu, chẳng hạn một lũy thừa, một lôgarit, một biến chỉ thị hay tích của hai cột. Mô hình vẫn tuyến tính theo $\beta$, và lý thuyết của P2 vẫn áp dụng được.
 
 ## Hai biến dự báo
 

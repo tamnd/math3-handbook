@@ -21,7 +21,7 @@ Sau chương này, bạn có thể:
 - khớp một mô hình tuyến tính bằng QR Householder, và chứng minh việc quy tâm thay đổi số điều kiện như thế nào;
 - khớp đa thức và spline hồi quy, chặn số điều kiện của một thiết kế Vandermonde, và tính các B-spline;
 - mã hóa một biến dự báo phân loại cùng các hiệu ứng tương tác của nó, và giải thích vì sao một mô hình có tương tác giữ lại các hiệu ứng chính;
-- đọc đồ thị phần dư, giá trị mũ và khoảng cách Cook, và biến đổi biến đáp ứng;
+- đọc biểu đồ phần dư, giá trị mũ và khoảng cách Cook, và biến đổi biến đáp ứng;
 - chứng minh rằng một điểm xấu có thể phá hỏng bình phương tối thiểu, và khớp một ước lượng M Huber bằng IRLS với chứng minh rằng mỗi bước làm giảm hàm mục tiêu;
 - chứng minh rằng một phân vị mẫu cực tiểu hóa hàm tổn thất check, và khớp hồi quy phân vị bằng phương pháp đơn hình.
 

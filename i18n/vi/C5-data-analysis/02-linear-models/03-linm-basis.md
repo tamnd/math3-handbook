@@ -53,8 +53,8 @@ Cho $V \in \mathbb{R}^{n \times (d + 1)}$ có các phần tử $v_{ij} = x_i^{\,
 ::: proof
 Ma trận $V$ có hạng $d + 1$, và $\sigma_{\min} \le \lVert Vz \rVert/\lVert z \rVert \le \sigma_{\max}$ với mọi $z \ne 0$.
 
-1. Cột cuối $V e_d$ có các phần tử $x_i^{\,d}$, nên $\sigma_{\max} \ge \lVert V e_d \rVert \ge \sqrt{n}\, m^d$. Cột đầu là $\mathbf{1}$, nên $\sigma_{\min} \le \lVert V e_0 \rVert = \sqrt{n}$. Chia hai vế.
-2. Cho $z$ chứa các hệ số của [[chebyshev-polynomial|đa thức Chebyshev]] $T_d(t) = \sum_j z_j t^j$. Hệ số cao nhất của nó là $z_d = 2^{d - 1}$, nên $\lVert z \rVert \ge 2^{d - 1}$, và $\lvert T_d(t) \rvert \le 1$ trên $[-1, 1]$. Vectơ $Vz$ có các phần tử $T_d(x_i)$, nên $\lVert V z \rVert \le \sqrt{n}$. Vậy $\sigma_{\min} \le \sqrt{n}/2^{d - 1}$, và $\sigma_{\max} \ge \lVert V e_0 \rVert = \sqrt{n}$. Chia hai vế.
+1. Cột cuối $V e_d$ có các phần tử $x_i^{\,d}$, nên $\sigma_{\max} \ge \lVert V e_d \rVert \ge \sqrt{n}\, m^d$. Cột đầu là $\mathbf{1}$, nên $\sigma_{\min} \le \lVert V e_0 \rVert = \sqrt{n}$. Chia hai bất đẳng thức cho nhau.
+2. Cho $z$ chứa các hệ số của [[chebyshev-polynomial|đa thức Chebyshev]] $T_d(t) = \sum_j z_j t^j$. Hệ số cao nhất của nó là $z_d = 2^{d - 1}$, nên $\lVert z \rVert \ge 2^{d - 1}$, và $\lvert T_d(t) \rvert \le 1$ trên $[-1, 1]$. Vectơ $Vz$ có các phần tử $T_d(x_i)$, nên $\lVert V z \rVert \le \sqrt{n}$. Vậy $\sigma_{\min} \le \sqrt{n}/2^{d - 1}$, và $\sigma_{\max} \ge \lVert V e_0 \rVert = \sqrt{n}$. Chia hai bất đẳng thức cho nhau.
 :::
 
 Với các xe, $\kappa_2 \ge 46^d$, bằng $4.2 \cdot 10^{16}$ khi $d = 10$. Ánh xạ lên $[-1, 1]$ vừa quy tâm vừa co giãn, như @thm:linm-centring gợi ý, nhưng phần 2 nói rằng các đơn thức vẫn xấu đi theo $2^{d - 1}$. Các đa thức trực giao loại bỏ phần lớn phần còn lại.

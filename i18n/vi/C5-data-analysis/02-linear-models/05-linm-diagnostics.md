@@ -13,12 +13,12 @@ P2 Chương 10 đã cho ba công cụ để kiểm tra một mô hình khớp: b
 Khớp mức tiết kiệm nhiên liệu bằng đường thẳng theo mã lực, $\hat y = 39.936 - 0.1578\, \text{hp}$. Nếu mô hình đúng, các phần dư phân tán quanh 0 và không có hình mẫu nào theo các giá trị khớp. @fig:linm-residuals cho thấy rằng chúng không như vậy.
 
 ::: figure fig:linm-residuals {fig=c5-linm-residuals width=0.85}
-Các phần dư của đường thẳng của mức tiết kiệm nhiên liệu theo mã lực, vẽ theo các giá trị khớp, chạy từ 3.6 đến 32.7 dặm mỗi gallon. Các điểm phần lớn nằm trên 0 ở cả hai đầu và dưới 0 ở giữa. Đường cong màu nhấn là mô hình khớp bậc hai trừ đi đường thẳng. Nó giảm từ 11.1 ở đầu trái xuống $-2.35$ gần giá trị khớp 20.2 và tăng lên 5.4 ở đầu phải.
+Các phần dư của đường thẳng của mức tiết kiệm nhiên liệu theo mã lực, vẽ theo các giá trị khớp, chạy từ 3.6 đến 32.7 dặm trên một galông. Các điểm phần lớn nằm trên 0 ở cả hai đầu và dưới 0 ở giữa. Đường cong màu nhấn là mô hình khớp bậc hai trừ đi đường thẳng. Nó giảm từ 11.1 ở đầu trái xuống $-2.35$ gần giá trị khớp 20.2 và tăng lên 5.4 ở đầu phải.
 :::
 
 Hình mẫu là một chữ U. Phần dư trung bình là $+2.82$ cho 85 xe dưới 75 mã lực, $-1.33$ cho 240 xe từ 75 đến 149, và $+1.17$ cho 67 xe từ 150 trở lên. Đây là chỗ uốn của @sec:linm-basis, ở đây dễ thấy hơn vì xu hướng đã bị loại bỏ.
 
-Có hai cách sửa. Một khai triển cơ sở thêm độ cong: mô hình bậc hai cho $R^2 = 0.688$ và spline của @fig:linm-spline-fit cho 0.702, so với 0.606 của đường thẳng. Một phép biến đổi biến dự báo cũng có ích: đường thẳng $\hat y = 108.70 - 18.582 \log \text{hp}$ có $R^2 = 0.668$, và mỗi lần mã lực tăng gấp đôi làm mất 12.9 dặm mỗi gallon.
+Có hai cách sửa. Một khai triển cơ sở thêm độ cong: mô hình bậc hai cho $R^2 = 0.688$ và spline của @fig:linm-spline-fit cho 0.702, so với 0.606 của đường thẳng. Một phép biến đổi biến dự báo cũng có ích: đường thẳng $\hat y = 108.70 - 18.582 \log \text{hp}$ có $R^2 = 0.668$, và mỗi lần mã lực tăng gấp đôi làm mất 12.9 dặm trên một galông.
 
 ## Một độ phân tán tăng dần
 
@@ -28,7 +28,7 @@ Một độ phân tán tăng theo kỳ vọng vi phạm giả thiết phương s
 
 ## Các phép biến đổi biến đáp ứng
 
-Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi gallon. Mức tiêu thụ nhiên liệu $100/y$, tính bằng gallon trên 100 dặm, là nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
+Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi galông. Mức tiêu thụ nhiên liệu $100/y$, tính bằng galông trên 100 dặm, là nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
 
 | biến đáp ứng | $R^2$ theo khối lượng | $R^2$ theo hp | $R^2$ theo cả hai |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi gal
 | $\log y$ | 0.767 | 0.689 | 0.788 |
 | $100/y$ | 0.783 | 0.731 | 0.815 |
 
-Các giá trị $R^2$ này đo những biến đáp ứng khác nhau. Khi đổi ngược về dặm mỗi gallon, mô hình khớp của $\log y$ theo khối lượng cho $R^2 = 0.711$ và mô hình khớp của $100/y$ cho 0.697, so với 0.693. Độ phân tán có tính quyết định hơn. Với các xe chia thành ba phần theo giá trị khớp của mỗi mô hình, theo cùng một cách, các phần dư có các độ lệch chuẩn sau.
+Các giá trị $R^2$ này đo những biến đáp ứng khác nhau. Khi đổi ngược về dặm trên một galông, mô hình khớp của $\log y$ theo khối lượng cho $R^2 = 0.711$ và mô hình khớp của $100/y$ cho 0.697, so với 0.693. Độ phân tán có tính quyết định hơn. Với các xe chia thành ba phần theo giá trị khớp của mỗi mô hình, theo cùng một cách, các phần dư có các độ lệch chuẩn sau.
 
 | biến đáp ứng | phần ba thấp nhất | phần ba giữa | phần ba cao nhất | lớn nhất chia nhỏ nhất |
 | --- | --- | --- | --- | --- |

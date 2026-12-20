@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:linm-opening
-1. $46.217 - 7.647 \cdot 4 = 15.63$ dặm mỗi gallon.
+1. $46.217 - 7.647 \cdot 4 = 15.63$ dặm trên một galông.
 2. Vectơ phần dư trực giao với không gian cột, và cột toàn số một nằm trong không gian đó. Vì vậy $\mathbf{1}^{\mathsf T} e = \sum_i e_i = 0$.
 3. Hệ số của khối lượng đo sự thay đổi của giá trị khớp khi khối lượng tăng và các biến dự báo khác giữ cố định. Khối lượng và mã lực có hệ số tương quan 0.865, nên khi có mã lực trong mô hình, một phần tác động của khối lượng chuyển sang mã lực.
 :::
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:linm-categorical
 1. Sáu: hệ số chặn, $d_{\mathrm E}$, $d_{\mathrm J}$, $x$, $x d_{\mathrm E}$ và $x d_{\mathrm J}$. Một biến chỉ thị thứ bảy $d_{\mathrm{USA}}$ và tích của nó sẽ làm các cột phụ thuộc tuyến tính, vì $d_{\mathrm{USA}} + d_{\mathrm E} + d_{\mathrm J} = \mathbf{1}$ và điều tương tự vẫn đúng sau khi nhân với $x$.
-2. Một xe Nhật và một xe Mỹ có cùng khối lượng: giá trị khớp của xe Nhật cao hơn 2.327 dặm mỗi gallon.
+2. Một xe Nhật và một xe Mỹ có cùng khối lượng: giá trị khớp của xe Nhật cao hơn 2.327 dặm trên một galông.
 3. Trong phần 1, phép dịch làm $x d_g$ thay đổi một bội của $d_g$, vốn nằm trong không gian cột, nên không gian cột và giá trị khớp không thay đổi. Trong phần 2 không có các biến chỉ thị, nên $x d_g - c\, d_g$ ra khỏi không gian cột cũ.
 :::
 
@@ -154,13 +154,13 @@ Với một ma trận thiết kế $X$ có hạng $p$, lấy `K` là không gian
 :::
 
 ::: solution exr:linm-log-log
-Với cả hai biến dự báo, $\log y = 10.110 - 0.6735 \log w - 0.3598 \log \text{hp}$, với $R^2 = 0.796$. Chỉ với $\log w$, $\log y = 11.515 - 1.0575 \log w$, với $R^2 = 0.765$. Trong mô hình khớp thứ hai, khối lượng tăng 1 phần trăm thì $y$ được nhân với $1.01^{-1.0575}$, tức giảm khoảng 1.05 phần trăm. Trong mô hình khớp thứ nhất, với mã lực cố định, mức giảm khoảng 0.67 phần trăm. Độ co giãn không phụ thuộc vào khối lượng, và đó là tính chất làm cho logarit trở thành thang đo tự nhiên ở đây.
+Với cả hai biến dự báo, $\log y = 10.110 - 0.6735 \log w - 0.3598 \log \text{hp}$, với $R^2 = 0.796$. Chỉ với $\log w$, $\log y = 11.515 - 1.0575 \log w$, với $R^2 = 0.765$. Trong mô hình khớp thứ hai, khối lượng tăng 1 phần trăm thì $y$ được nhân với $1.01^{-1.0575}$, tức giảm khoảng 1.05 phần trăm. Trong mô hình khớp thứ nhất, với mã lực cố định, mức giảm khoảng 0.67 phần trăm. Độ co giãn không phụ thuộc vào khối lượng, và đó là tính chất làm cho lôgarit trở thành thang đo tự nhiên ở đây.
 :::
 
 ::: solution exr:linm-model-year
-Với năm sản xuất, $\hat y = -13.719 - 6.4477\, x - 0.0050\, \text{hp} + 0.7487\, \text{year}$, với $\mathrm{RSS} = 4565.65$ và $R^2 = 0.808$, so với 0.706 khi không có năm sản xuất. Giờ đây mã lực gần như không đóng góp gì thêm. Khi bỏ nó, $\hat y = -14.347 - 6.6321\, x + 0.7573\, \text{year}$, với $\mathrm{RSS} = 4568.95$ và lại có $R^2 = 0.808$. Vì vậy tại một khối lượng cố định, mức tiết kiệm nhiên liệu tăng khoảng 0.76 dặm mỗi gallon mỗi năm. Mức tiết kiệm nhiên liệu trung bình tăng từ 17.69 với 29 xe của năm 1970 lên 32.0 với 30 xe của năm 1982, khoảng 1.19 mỗi năm. Sự khác biệt nằm ở khối lượng: khối lượng trung bình giảm từ 3373 xuống 2434 pound trong những năm này, và mô hình quy cho điều đó $6.63 \cdot 0.939 = 6.2$ dặm mỗi gallon, bên cạnh $12 \cdot 0.757 = 9.1$ từ các năm. Mô hình không khớp chính xác hai nhóm này, nên tổng 15.3 gần với giá trị quan sát 14.3 nhưng không bằng.
+Với năm sản xuất, $\hat y = -13.719 - 6.4477\, x - 0.0050\, \text{hp} + 0.7487\, \text{year}$, với $\mathrm{RSS} = 4565.65$ và $R^2 = 0.808$, so với 0.706 khi không có năm sản xuất. Giờ đây mã lực gần như không đóng góp gì thêm. Khi bỏ nó, $\hat y = -14.347 - 6.6321\, x + 0.7573\, \text{year}$, với $\mathrm{RSS} = 4568.95$ và lại có $R^2 = 0.808$. Vì vậy tại một khối lượng cố định, mức tiết kiệm nhiên liệu tăng khoảng 0.76 dặm trên một galông mỗi năm. Mức tiết kiệm nhiên liệu trung bình tăng từ 17.69 với 29 xe của năm 1970 lên 32.0 với 30 xe của năm 1982, khoảng 1.19 mỗi năm. Sự khác biệt nằm ở khối lượng: khối lượng trung bình giảm từ 3373 xuống 2434 pound trong những năm này, và mô hình quy cho điều đó $6.63 \cdot 0.939 = 6.2$ dặm trên một galông, bên cạnh $12 \cdot 0.757 = 9.1$ từ các năm. Mô hình không khớp chính xác hai nhóm này, nên tổng 15.3 gần với giá trị quan sát 14.3 nhưng không bằng.
 :::
 
 ::: solution exr:linm-quantile-fuel-use
-Các đường là $-0.6359 + 1.5333\, x$, $-0.2709 + 1.6894\, x$ và $0.0004 + 1.9288\, x$, tính bằng gallon trên 100 dặm. Có 38, 194 và 352 xe nằm dưới chúng. Đường trung vị có 3 xe nằm trên nó, và $194 \le 196 \le 197$. Khoảng cách giữa đường 0.9 và đường 0.1 là 1.43 tại 2000 pound và 2.61 tại 5000 pound. Theo dặm mỗi gallon, các đường xích lại gần nhau với các xe nặng, còn theo mức tiêu thụ nhiên liệu thì chúng tách xa nhau. Các độ phân tán ở @sec:linm-diagnostics cho thấy cùng sự đảo ngược đó: trên thang $100/y$, các xe nặng có mức tiêu thụ nhiên liệu cao phân tán nhiều nhất. Đường dốc nhất giờ là đường 0.9, ứng với các xe tiêu thụ nhiều nhiên liệu nhất so với khối lượng của chúng.
+Các đường là $-0.6359 + 1.5333\, x$, $-0.2709 + 1.6894\, x$ và $0.0004 + 1.9288\, x$, tính bằng galông trên 100 dặm. Có 38, 194 và 352 xe nằm dưới chúng. Đường trung vị có 3 xe nằm trên nó, và $194 \le 196 \le 197$. Khoảng cách giữa đường 0.9 và đường 0.1 là 1.43 tại 2000 pound và 2.61 tại 5000 pound. Theo dặm trên một galông, các đường xích lại gần nhau với các xe nặng, còn theo mức tiêu thụ nhiên liệu thì chúng tách xa nhau. Các độ phân tán ở @sec:linm-diagnostics cho thấy cùng sự đảo ngược đó: trên thang $100/y$, các xe nặng có mức tiêu thụ nhiên liệu cao phân tán nhiều nhất. Đường dốc nhất giờ là đường 0.9, ứng với các xe tiêu thụ nhiều nhiên liệu nhất so với khối lượng của chúng.
 :::
