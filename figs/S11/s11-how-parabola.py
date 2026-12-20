@@ -12,7 +12,9 @@ SX = 0.4
 def left() -> str:
     sy = 0.4
     out = f"\\begin{{scope}}[shift={{({4.5 * SX:.3f},{4.5 * sy:.3f})}}]\n"
-    out += axes(-4.5, 4.5, -4.5, 4.5, SX, sy, xstep=1, ystep=1, xlabel_every=2, ylabel_every=2)
+    # the line y = x goes through the lower left corner at the origin, so the label 0 goes to the lower right
+    out += axes(-4.5, 4.5, -4.5, 4.5, SX, sy, xstep=1, ystep=1, xlabel_every=2, ylabel_every=2).replace(
+        "\\node[ink, below left, font=\\scriptsize] at (0,0)", "\\node[ink, below right, font=\\scriptsize] at (0,0)")
     out += line(1, 0, -4.5, 4.5, -4.5, 4.5, SX, sy, style="accent", label="y = x", at=-3, pos="below right")
     out += line(0, 3, -4.5, 4.5, -4.5, 4.5, SX, sy, style="ink", label="y = 3", at=-4.5, pos="above right")
     x = 3
