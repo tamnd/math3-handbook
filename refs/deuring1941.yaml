@@ -1,0 +1,11 @@
+key: deuring1941
+type: article
+authors: [Max Deuring]
+title: "Die Typen der Multiplikatorenringe elliptischer Funktionenkörper"
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 14
+year: 1941
+pages: 197-272
+doi: 10.1007/BF02940746
+open: false
+note: In German. Determines the possible endomorphism rings of elliptic curves over fields of positive characteristic, introduces the supersingular curves with their quaternion endomorphism rings, and shows by lifting to characteristic 0 that every integer a with |a| <= 2 sqrt(p) is the trace of Frobenius of some curve over F_p.

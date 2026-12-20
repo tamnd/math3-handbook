@@ -1,0 +1,11 @@
+key: hasse1936
+type: article
+authors: [Helmut Hasse]
+title: "Zur Theorie der abstrakten elliptischen Funktionenkörper III. Die Struktur des Meromorphismenrings. Die Riemannsche Vermutung"
+journal: Journal für die reine und angewandte Mathematik
+volume: 175
+year: 1936
+pages: 193-208
+doi: 10.1515/crll.1936.175.193
+open: false
+note: In German. The third of three papers in the same volume (pages 55-62 and 69-88 for the first two). It proves the Riemann hypothesis for elliptic function fields over a finite field, that is, Hasse's bound |q + 1 - N| <= 2 sqrt(q) for the number N of points, through the ring of endomorphisms (meromorphisms) of the curve.
