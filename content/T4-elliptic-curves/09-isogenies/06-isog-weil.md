@@ -15,7 +15,7 @@ Let $P, Q \in E[n]$ both have order $n$, with $Q \notin \langle P \rangle$. The 
 $$ e_n(P, Q) = (-1)^n \frac{f_{n,P}(Q)}{f_{n,Q}(P)} . $$ {#eq:isog-weil}
 :::
 
-Since $Q \notin \langle P \rangle$, the point $Q$ is not a zero or pole of any factor in @eq:isog-miller. Also $P \notin \langle Q \rangle$, so the quotient is defined. Part 1 of the next theorem extends $e_n$ to all of $E[n]$. Miller proved that @eq:isog-weil agrees with Weil's definition [@miller2004].
+Since $Q \notin \langle P \rangle$, the point $Q$ is not a zero or pole of any factor in @eq:isog-miller. Also $P \notin \langle Q \rangle$, so the quotient is defined. Part 1 of the next theorem extends $e_n$ to all of $E[n]$.
 
 ::: theorem thm:isog-weil-properties (Properties of the Weil pairing)
 Let $E$ be an elliptic curve over $K$ and $p \nmid n$. Let $\mu_n \subseteq \overline{K}^{\times}$ be the group of $n$-th roots of 1.
@@ -91,7 +91,7 @@ The values $e_3(S, T)$ on $y^2 = x^3 + 2$ over $\mathbb{F}_7$, for $S$ and $T$ a
 If $E[n] \subseteq E(K)$ with $p \nmid n$, then $\mu_n \subseteq K$. So $E[n] \not\subseteq E(\mathbb{Q})$ for $n \geq 3$, and $n \mid q - 1$ when $E[n] \subseteq E(\mathbb{F}_q)$ and $p \nmid n$.
 :::
 
-The proof is @exr:isog-roots-of-unity. Over $\mathbb{Q}$ it agrees with the list of @thm:tors-mazur.
+The proof is @exr:isog-roots-of-unity.
 
 ## The Tate module
 

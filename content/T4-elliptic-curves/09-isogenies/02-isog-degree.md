@@ -67,7 +67,7 @@ So the kernel of an isogeny is finite. The Frobenius endomorphism has degree $q$
 
 ## The constant of an isogeny
 
-For an isogeny with @eq:isog-form put $c_\phi = r'/s \in \overline{K}(x)$. For the 2-isogeny of $y^2 = x^3 - x$ we find $c_\phi = 1$, for $[-1]$ we find $-1$, and for $[i]$ we find $-1/i = i$.
+For an isogeny with @eq:isog-form put $c_\phi = r'/s \in \overline{K}(x)$. For the 2-isogeny of $y^2 = x^3 - x$ we find $c_\phi = 1$.
 
 ::: lemma lem:isog-differential (The constant of an isogeny)
 Let $\phi, \psi : E \to E'$ and $\chi : E' \to E''$ be isogenies.

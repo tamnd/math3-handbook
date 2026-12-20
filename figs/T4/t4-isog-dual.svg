@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="106.8pt" viewBox="0 0 298.9 106.8">
-<!-- figure t4-isog-dual from figs/T4/t4-isog-dual.py, function dual; no label -->
-<metadata id="m3-figure">{"name": "t4-isog-dual", "source": "figs/T4/t4-isog-dual.py", "function": "dual", "labels": [], "sha256": "6968581654f1960b9da266e83829331e7acd807f59d4743eac73d354fc7a1726", "alt": "Two boxes, E on the left and E' on the right. An arrow phi goes from E to E' along the top, and an arrow phi hat comes back along the bottom. A loop on E is labelled [3] = phi hat phi, and a loop on E' is labelled [3] = phi phi hat. Small labels give the kernel orders 3, 3, 9 and 9."}</metadata>
+<!-- figure t4-isog-dual from figs/T4/t4-isog-dual.py, function dual; fig:isog-dual -->
+<metadata id="m3-figure">{"name": "t4-isog-dual", "source": "figs/T4/t4-isog-dual.py", "function": "dual", "labels": ["fig:isog-dual"], "sha256": "e49b0a446ae6504c13fe41f156f06d15419f799a0b723eabceb0ebea6e1fb44a", "alt": "Two boxes, E on the left and E' on the right. An arrow phi goes from E to E' along the top, and an arrow phi hat comes back along the bottom. A loop on E is labelled [3] = phi hat phi, and a loop on E' is labelled [3] = phi phi hat. Small labels give the kernel orders 3, 3, 9 and 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ $$ X = x + \sum_{Q \in S}\Bigl(\frac{v_Q}{x - x_Q} + \frac{u_Q}{(x - x_Q)^2}\Big
 is a separable isogeny $E \to E'$ with kernel $G$ and degree $\#G$. If $\prod_{Q \in S}(x - x_Q)$ has coefficients in $K$, then $E'$ and $\phi$ are defined over $K$.
 :::
 
-We do not prove the theorem; see [@velu1971] or [@washington2008, Section 12.3]. In outline, @eq:isog-velu-map equals @eq:isog-velu-sum, so it is constant on cosets of $G$, with poles at the points of $G$. Expanding it and the second coordinate near $O$ shows that they satisfy @eq:isog-velu-curve. @exr:isog-velu1971 does the case of order 2. The formulas for $v$ and $w$ together are **Vélu's formulas**, and $E'$ is written $E/G$.
+We do not prove the theorem; see [@velu1971] or [@washington2008, Section 12.3]. In outline, @eq:isog-velu-map equals @eq:isog-velu-sum, so it is constant on cosets of $G$, with poles at the points of $G$. @exr:isog-velu1971 does the case of order 2. The formulas for $v$ and $w$ together are **Vélu's formulas**, and $E'$ is written $E/G$.
 
 The degree can be read off @eq:isog-velu-map. If $t$ points of $G$ have order 2 and $\#G = 1 + t + 2m$, the denominator of $X$ has degree $t + 2m$ and the numerator one more. They are coprime, since $v_Q = f'(x_Q) \neq 0$ when $2Q = O$ and $u_Q = 4y_Q^2 \neq 0$ otherwise. Since the second coordinate is $y\,X'$, we have $s = X'$ and $c_\phi = 1$ in @lem:isog-differential. Let $K$ be perfect, or let the points of $G$ have coordinates separable over $K$. Then the condition on $K$ holds when every automorphism of $\overline{K}$ over $K$ maps $G$ to itself.
 
@@ -110,7 +110,7 @@ For $y^2 = x^3 + 2x + 3$ over $\mathbb{F}_{101}$, with 96 points, the cubic has 
 The component of $y^2 = x^3 + 2x + 3$ in the graph of 2-isogenies over $\mathbb{F}_{101}$, with 12 vertices labelled by j-invariants. The top three, 28, 30 and 65, form a triangle. Below them hang 27, 98 and 60, one under each, and below those hang the six leaves 45, 68, 22, 74, 39 and 62, two under each. The curve $y^2 = x^3 + 2x + 3$ is the leaf 74.
 :::
 
-A graph of this shape is a *volcano*: a cycle at the top, the crater, with trees below it. Isogeny graphs are the ground of the cryptography that C9 describes.
+A graph of this shape is a *volcano*: a cycle at the top, the crater, with trees below it.
 
 ::: check chk:isog-velu
 1. Apply @alg:isog-velu to $y^2 = x^3 + x$ and $G = \{O, (0, 0)\}$. Which curve do you get?

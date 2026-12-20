@@ -79,4 +79,4 @@ Deuring found the quaternion algebras of supersingular curves [@deuring1941]. Le
 1. Chapter 4 wrote down a 2-isogeny and its partner by hand. What do Vélu's formulas and the dual explain about them?
 2. Why does Frobenius break the count $\#\ker \phi = \deg \phi$, and why is it still useful over a finite field?
 3. Teach it: explain with @fig:isog-i-action why $\operatorname{End}(E)$ is larger than $\mathbb{Z}$ for $y^2 = x^3 - x$.
-4. Project: with `TwoGraph`, draw the components of the 2-isogeny graph over $\mathbb{F}_{101}$ for several curves, and look for a rule that links their shapes to the trace.
+4. Project: with `TwoGraph`, draw the 2-isogeny components of several curves over $\mathbb{F}_{101}$, and relate their shapes to the trace.

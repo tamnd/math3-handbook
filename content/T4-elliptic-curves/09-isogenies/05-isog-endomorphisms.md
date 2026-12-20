@@ -8,7 +8,7 @@ Sums and composites of endomorphisms are again endomorphisms or zero, so they fo
 Let $E$ be an elliptic curve over $K$. The **endomorphism ring of an elliptic curve** $E$ is $\operatorname{End}(E) = \operatorname{Hom}(E, E)$, with $(\alpha + \beta)(P) = \alpha(P) + \beta(P)$ and the product $\alpha\beta = \alpha \circ \beta$. Its units form the group $\operatorname{Aut}(E)$ of automorphisms of $E$.
 :::
 
-The ring axioms hold because each $\alpha$ is a homomorphism. The map $n \mapsto [n]$ is an injective ring homomorphism $\mathbb{Z} \to \operatorname{End}(E)$. Since the degree is multiplicative, $\operatorname{End}(E)$ has no zero divisors, and $\operatorname{Hom}(E, E')$ has no elements of finite order (@exr:isog-no-zero-divisors). The units are the endomorphisms of degree 1. All endomorphisms here are over $\overline{K}$.
+The ring axioms hold because each $\alpha$ is a homomorphism. The map $n \mapsto [n]$ is an injective ring homomorphism $\mathbb{Z} \to \operatorname{End}(E)$. Since the degree is multiplicative, $\operatorname{End}(E)$ has no zero divisors, and $\operatorname{Hom}(E, E')$ has no elements of finite order (@exr:isog-no-zero-divisors). All endomorphisms here are over $\overline{K}$.
 
 ## The possible rings
 
@@ -32,24 +32,19 @@ for all integers $m, n$, and $t^2 \leq 4d$ by the same proposition. If $t^2 = 4d
 The remaining claims are in [@silverman2009, Section III.9]. They are the rank bound 4, the list of three kinds, and the case of a general field of characteristic 0. The link with supersingular curves is [@silverman2009, Theorem V.3.1], and Deuring found it [@deuring1941].
 :::
 
-For $\varphi$ over $\mathbb{F}_q$, part 1 is @lem:ecff-char-poly. For $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ it reads $\varphi^2 + 3\varphi + 5 = 0$, so $\varphi$ behaves as $(-3 \pm \sqrt{-11})/2$.
+For $\varphi$ over $\mathbb{F}_q$, part 1 is @lem:ecff-char-poly.
 
 ## Extra endomorphisms
 
 Let $E$ be $y^2 = x^3 - x$, with $i \in \overline{K}$ a square root of $-1$. The endomorphism $[i](x, y) = (-x, iy)$ has degree 1 and $[i]^2 = [-1]$ (@exr:isog-i-squared). So $a + bi \mapsto a + b[i]$ is a ring homomorphism $\mathbb{Z}[i] \to \operatorname{End}(E)$. Here $t = 0$, so $\deg(a + b[i]) = a^2 + b^2$, the homomorphism is injective, and $1 + [i]$ has degree 2. Its kernel is the set of points with $(-x, iy) = (x, -y)$, which is $\{O, (0, 0)\}$.
 
-That is the kernel of the 2-isogeny $\phi$ onto $y^2 = x^3 + 4x$ of @prop:isog-two-isogeny. So @lem:isog-factor gives $1 + [i] = \lambda\phi$ with $\lambda$ of degree 1. With $u = 1 + i$, so $u^4 = -4$, the map $\lambda(x, y) = (x/u^2, \ y/u^3)$ takes $y^2 = x^3 + 4x$ to $y^2 = x^3 - x$. On the torus of Chapter 8, $[i]$ is the quarter turn $z \mapsto iz$ (@fig:isog-i-action).
+That is the kernel of the 2-isogeny $\phi$ onto $y^2 = x^3 + 4x$ of @prop:isog-two-isogeny. So @lem:isog-factor gives $1 + [i] = \lambda\phi$ with $\lambda$ of degree 1. On the torus of Chapter 8, $[i]$ is the quarter turn $z \mapsto iz$ (@fig:isog-i-action).
 
 ::: figure fig:isog-i-action {fig=t4-isog-i-action width=0.7}
 The endomorphism $[i]$ of $y^2 = x^3 - x$ on its torus $\mathbb{C}/(\mathbb{Z} + \mathbb{Z}i)$, after scaling. Multiplication by $i$ turns the solid square a quarter turn about 0 to the dashed square. Of the four points of order dividing 2, it fixes the two ringed points $0$ and $(1 + i)/2$, which are $O$ and $(0, 0)$ on the curve. It swaps $1/2$ and $i/2$, which are $(1, 0)$ and $(-1, 0)$. The kernel of $1 + [i]$ is $\{0, (1 + i)/2\}$.
 :::
 
-In the same way $y^2 = x^3 + b$ has $[\omega](x, y) = (\omega x, y)$, where $\omega \neq 1$ is a cube root of 1. Then $[\omega]^3 = 1$, and $[\omega]^2 + [\omega] + 1 = 0$ since there are no zero divisors, so $\mathbb{Z}[\omega] \subseteq \operatorname{End}(E)$.
-
-Over $\mathbb{F}_5$ the two isogenies of degree 3 of Section 9.3 lie in $\mathbb{Z}[\varphi]$. By @lem:ecff-char-poly, $\deg(r + s\varphi) = r^2 - 3rs + 5s^2$. So $2 + \varphi$ and $1 + \varphi$ have degree 3, and both are separable.
-
-1. On $E(\mathbb{F}_5)$ the map $\varphi$ is the identity, so $(2 + \varphi)P = 3P$, and the kernel is $\{O, (2, \pm1)\}$. By @lem:isog-factor, $2 + \varphi$ is Vélu's isogeny onto $y^2 = x^3 + x + 4$ followed by an isomorphism back to $E$.
-2. If $y^2 = 3$, then $y^4 = 9 = -1$ in $\mathbb{F}_5$, so $y^5 = -y$ and $\varphi(1, y) = (1, -y)$. So $\{O, (1, \pm\sqrt3)\}$ is the kernel of $1 + \varphi$. Vélu's endomorphism with this kernel is $(1 + \varphi)$ times an automorphism, which is $\pm1$ since $j = 2$ [@silverman2009, Theorem III.10.1]. Vélu's map sends $(0, 1)$ to $(4, 2) = 2(0, 1) = (1 + \varphi)(0, 1)$, so it is $1 + \varphi$.
+Over $\mathbb{F}_5$ the two isogenies of degree 3 of Section 9.3 lie in $\mathbb{Z}[\varphi]$. By @lem:ecff-char-poly, $\deg(r + s\varphi) = r^2 - 3rs + 5s^2$, so $2 + \varphi$ and $1 + \varphi$ have degree 3, and both are separable. On $E(\mathbb{F}_5)$ the map $\varphi$ is the identity, so $(2 + \varphi)P = 3P$, and the kernel of $2 + \varphi$ is $\{O, (2, \pm1)\}$. If $y^2 = 3$, then $y^5 = 9y = -y$, so $\varphi(1, y) = (1, -y)$, and the kernel of $1 + \varphi$ is $\{O, (1, \pm\sqrt3)\}$. By @lem:isog-factor, each is Vélu's isogeny with that kernel followed by an isomorphism.
 
 ## A noncommutative ring
 
