@@ -2,7 +2,7 @@
 title: Equivalences of module categories
 ---
 
-@thm:mrt-matrix gives two passages, $M \mapsto M^n$ and $N \mapsto E_{11}N$, which are inverse up to natural isomorphisms. This section makes the idea into a definition and finds the properties of modules that such a pair keeps.
+@thm:mrt-matrix gives two passages, $M \mapsto M^n$ and $N \mapsto E_{11}N$, which are inverse up to natural isomorphisms.
 
 ## Morita equivalence
 
@@ -12,7 +12,7 @@ Write $R\text{-Mod}$ for the category of left $R$-modules. A functor $F \colon R
 Rings $R$ and $S$ are **Morita equivalent** when there are additive functors $F \colon R\text{-Mod} \to S\text{-Mod}$ and $G \colon S\text{-Mod} \to R\text{-Mod}$ and natural isomorphisms $\eta \colon 1 \to GF$ and $\varepsilon \colon FG \to 1$. Then $F$ and $G$ are equivalences. For algebras over a commutative ring $k$, the rings are Morita equivalent over $k$ when $F$ and $G$ can be chosen $k$-linear on each set of maps. We write $R \sim S$.
 :::
 
-This is an equivalence of categories in the sense of @def:eqv-equivalence, with additive functors. Isomorphic rings are Morita equivalent, and so is $R$ with $M_n(R)$ by @thm:mrt-matrix. The relation is reflexive, symmetric and transitive, since natural isomorphisms compose.
+Isomorphic rings are Morita equivalent, and so is $R$ with $M_n(R)$ by @thm:mrt-matrix. The relation is reflexive, symmetric and transitive, since natural isomorphisms compose.
 
 Fix an equivalence $F$, $G$, $\eta$, $\varepsilon$. For $f \colon M \to M'$ the naturality of $\eta$ says $GF(f) = \eta_{M'} f \eta_M^{-1}$. So $F(f) = 0$ gives $f = 0$, and $F$ is injective on each set of maps. For $h \colon FM \to FM'$, put $f = \eta_{M'}^{-1}G(h)\eta_M$. Then $GF(f) = G(h)$, and $G$ is injective on maps by the same reason with $\varepsilon$, so $F(f) = h$. Thus $F$ is fully faithful: it gives bijections $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$, which are additive. Each $S$-module $N$ is isomorphic to $F(GN)$ by $\varepsilon_N$.
 
@@ -46,8 +46,6 @@ It is enough to prove each "only if" part for every equivalence. Applied to $G$,
 
 ## A property that is not kept
 
-Free modules are the first thing that an equivalence does not keep.
-
 ::: proposition prop:mrt-free-not-kept (Freeness is not Morita invariant)
 Let $k$ be a field and $F(M) = M^2$ the equivalence from $k\text{-Mod}$ to $M_2(k)\text{-Mod}$ of @thm:mrt-matrix. Then $F(k)$ is not free, and the free module $M_2(k)$ of rank $1$ is $F(k^2)$.
 :::
@@ -56,7 +54,7 @@ Let $k$ be a field and $F(M) = M^2$ the equivalence from $k\text{-Mod}$ to $M_2(
 $F(k)$ is the column module $k^2$, of dimension $2$ over $k$. A free $M_2(k)$-module has dimension $4r$ over $k$ for some $r$, so $k^2$ is not free; this is @prop:proj-columns. The isomorphism $M_2(k) \cong (k^2)^2$ is in @ex:mrt-lattices.
 :::
 
-Rank is not kept either (@fig:mrt-not-free): $k^2$ has rank $2$, and its image has rank $1$. What is kept is the set of all summands of free modules: the projective modules, by part 4.
+Rank is not kept either (@fig:mrt-not-free): $k^2$ has rank $2$, and its image has rank $1$.
 
 ::: figure fig:mrt-not-free {fig=a6-mrt-not-free width=0.85}
 The equivalence $M \mapsto M^2$ from vector spaces over $k$ to modules over $M_2(k)$, on dimensions. The free modules of $k$ have each dimension $r$; the free modules of $M_2(k)$ have dimensions $4r$. The image of $k^r$ has dimension $2r$, so it is free only for even $r$.

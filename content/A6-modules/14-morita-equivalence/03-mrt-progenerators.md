@@ -2,7 +2,7 @@
 title: Progenerators
 ---
 
-In @thm:mrt-matrix the module $S E_{11}$ of $S = M_n(R)$ did the work: $E_{11}N$ is $\operatorname{Hom}_S(SE_{11}, N)$. This section finds the property of $SE_{11}$ that makes it work.
+In @thm:mrt-matrix the module $S E_{11}$ of $S = M_n(R)$ did the work: $E_{11}N$ is $\operatorname{Hom}_S(SE_{11}, N)$.
 
 ## Generators
 
@@ -56,7 +56,7 @@ In $S = M_n(R)$ put $e = E_{11}$. Each matrix unit is $E_{ij} = E_{i1}E_{11}E_{1
 Let $\Lambda = T_2(k)$ be the ring of upper triangular $2 \times 2$ matrices over a field $k$, with basis $E_{11}$, $E_{12}$, $E_{22}$. The nonzero products $aE_{11}b$ of basis elements are $E_{11}$ and $E_{11}E_{11}E_{12} = E_{12}$, so $\Lambda E_{11}\Lambda = kE_{11} + kE_{12}$. The nonzero products $aE_{22}b$ are $E_{22}$ and $E_{12}E_{22}E_{22} = E_{12}$, so $\Lambda E_{22}\Lambda = kE_{12} + kE_{22}$. Neither ideal contains $1$. So the projective modules $\Lambda E_{11} = kE_{11}$ and $\Lambda E_{22} = kE_{12} + kE_{22}$ are not generators.
 :::
 
-The sum of the two modules of @ex:mrt-triangular-not-full is $\Lambda$, a generator. For $R = M_2(k)$ and $P = RE_{11}$, @fig:mrt-progenerator shows $R$ as a summand of $P^n$, here with $n = 2$.
+For $R = M_2(k)$ and $P = RE_{11}$, @fig:mrt-progenerator shows $R$ as a summand of $P^n$, here with $n = 2$.
 
 ::: figure fig:mrt-progenerator {fig=a6-mrt-progenerator width=0.9}
 The generator $P = RE_{11}$ of $R = M_2(k)$, drawn as sets of matrix places. Left: $P$ is the first column. Middle: $x \mapsto xE_{12}$ maps $P$ onto the second column $RE_{22}$, and it is injective, so $RE_{22} \cong P$. Right: $R = RE_{11} \oplus RE_{22} \cong P^2$.

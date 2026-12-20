@@ -2,7 +2,7 @@
 title: The Morita theorem
 ---
 
-A progenerator $P$ gives an equivalence, and each equivalence comes from a progenerator. This section proves the first statement and explains the second.
+A progenerator $P$ gives an equivalence, and each equivalence comes from a progenerator.
 
 ## The functors of a module
 
@@ -10,7 +10,7 @@ Let $P$ be a left $R$-module, $E = \operatorname{End}_R(P)$ and $S = E^{\mathrm{
 $$ H = \operatorname{Hom}_R(P, -) \colon R\text{-Mod} \to S\text{-Mod}, \qquad T = P \otimes_S - \colon S\text{-Mod} \to R\text{-Mod} , $$
 and two natural maps
 $$ \mu_M \colon P \otimes_S \operatorname{Hom}_R(P, M) \to M, \ p \otimes f \mapsto f(p), \qquad \nu_N \colon N \to \operatorname{Hom}_R(P, P \otimes_S N), \ \nu_N(n)(p) = p \otimes n . $$ {#eq:mrt-unit-counit}
-The map $\mu_M$ is well defined, since $(p \cdot s, f)$ and $(p, sf)$ both go to $f(s(p))$. The map $\nu_N$ is $S$-linear, since $\nu_N(sn)$ and $s\nu_N(n)$ both send $p$ to $p \cdot s \otimes n$. These are the counit and the unit of the adjunction of @thm:hadj-adjunction.
+The map $\mu_M$ is well defined, since $(p \cdot s, f)$ and $(p, sf)$ both go to $f(s(p))$. The map $\nu_N$ is $S$-linear, since $\nu_N(sn)$ and $s\nu_N(n)$ both send $p$ to $p \cdot s \otimes n$.
 
 ## The theorem
 
@@ -30,10 +30,7 @@ The squares commute since $\mu$ is natural, and the rows are exact by Step 1. Ad
 If $R$ is a $k$-algebra, then $E$ and $S$ are $k$-algebras, and $H$ and $T$ are $k$-linear on maps.
 :::
 
-Two choices of $P$ give rings that we know.
-
-- For $P = R^n$, @thm:lmod-end-free gives $\operatorname{End}_R(R^n) \cong M_n(R^{\mathrm{op}})$, and the transpose gives $M_n(R^{\mathrm{op}})^{\mathrm{op}} \cong M_n(R)$. So $R \sim M_n(R)$ again.
-- For $P = Re$ with a full idempotent $e$, @prop:mrt-full-idempotent gives $S = eRe$ and $H(M) \cong eM$.
+For $P = Re$ with a full idempotent $e$, @prop:mrt-full-idempotent gives $S = eRe$ and $H(M) \cong eM$.
 
 ::: corollary cor:mrt-corner (Corner rings)
 Let $e$ be a full idempotent of $R$. Then $R$ and $eRe$ are Morita equivalent, with $M \mapsto eM$ and $N \mapsto Re \otimes_{eRe} N$.
@@ -42,14 +39,14 @@ Let $e$ be a full idempotent of $R$. Then $R$ and $eRe$ are Morita equivalent, w
 With $R = M_n(R')$ and $e = E_{11}$ this gives @thm:mrt-matrix back. @fig:mrt-theorem shows the two functors.
 
 ::: figure fig:mrt-theorem {fig=a6-mrt-theorem width=0.9}
-The Morita theorem for a progenerator $P$ with $S = \operatorname{End}_R(P)^{\mathrm{op}}$. The functor $\operatorname{Hom}_R(P, -)$ sends $P$ to $S$, and $P \otimes_S -$ sends $S$ back to $P$. The maps $\mu$ and $\nu$ are isomorphisms on these two modules first, and then on each module by a presentation and the five lemma.
+The Morita theorem for a progenerator $P$ with $S = \operatorname{End}_R(P)^{\mathrm{op}}$. The functor $\operatorname{Hom}_R(P, -)$ sends $P$ to $S$, and $P \otimes_S -$ sends $S$ back to $P$.
 :::
 
 ::: example ex:mrt-product (A progenerator of $k \times k$)
 Let $R = k \times k$ with $e_1 = (1, 0)$ and $e_2 = (0, 1)$, and let $P = Re_1 \oplus Re_1 \oplus Re_2$. It is finitely generated and projective, and it is a generator since it contains $Re_1 \oplus Re_2 = R$ as a summand. The only map from $Re_1$ to $Re_2$ is $0$, since $e_1x = x$ on $Re_1$ and $e_1Re_2 = 0$, and in the same way back. So $\operatorname{End}_R(P) \cong \operatorname{End}_R(Re_1^2) \times \operatorname{End}_R(Re_2) \cong M_2(k) \times k$, and the transpose makes its opposite isomorphic to $M_2(k) \times k$ again. Thus $k \times k \sim M_2(k) \times k$.
 :::
 
-The converse also holds. Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, and put $P = G(S)$. Then $P$ is a progenerator, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$, and $F \cong \operatorname{Hom}_R(P, -)$, since $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. So each equivalence of module categories comes from a progenerator. @exr:mrt-converse asks for the details.
+The converse also holds. Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, and put $P = G(S)$. Then $P$ is a progenerator, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$, and $F \cong \operatorname{Hom}_R(P, -)$, since $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. @exr:mrt-converse asks for the details.
 
 ::: check chk:mrt-theorem
 1. Which ring does the progenerator $R^2$ give?

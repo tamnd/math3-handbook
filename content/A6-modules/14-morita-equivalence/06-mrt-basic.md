@@ -2,7 +2,7 @@
 title: Basic algebras and the Brauer group
 ---
 
-Over a left Artinian ring, each Morita class holds a basic ring, in which no indecomposable projective module repeats. This section finds it and uses it to compare Morita and Brauer equivalence.
+Over a left Artinian ring, each Morita class holds a basic ring, in which no indecomposable projective module repeats.
 
 ## Basic rings
 
@@ -41,8 +41,6 @@ We call $eRe$ the basic ring of $R$. @exr:mrt-basic-unique shows that it does no
 Three Morita classes and their basic rings. Left: $M_2(k) \times k$ has three principal indecomposable modules, two of them isomorphic, and its basic ring $k \times k$ has two vertices. Middle: $T_2(k)$ and $kA_2$ are basic, with two vertices and one arrow. Right: $M_3(k)$ is in the class of $k$, one vertex.
 :::
 
-For a product of matrix rings, the basic ring can be found and checked by a program.
-
 ::: algorithm alg:mrt-basic (The basic ring of a product of matrix rings)
 Input: a prime $p$ and sizes $n_1, \dots, n_r$. Output: the idempotent $e$ of @thm:mrt-basic for $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, and the dimensions of $R$, $ReR$ and $eRe$.
 
@@ -57,8 +55,6 @@ The function `BasicAlgebra` of `examples/A6/morita` does steps 3 to 5. Step 4 is
 
 ## Brauer equivalence is Morita equivalence
 
-Chapter 13 called central simple algebras $A$ and $B$ over a field $k$ Brauer equivalent when $M_m(A) \cong M_n(B)$ (@def:csa-brauer-equivalence).
-
 ::: proposition prop:mrt-brauer (Brauer and Morita equivalence)
 Central simple algebras $A$ and $B$ over a field $k$ are Brauer equivalent exactly when they are Morita equivalent over $k$.
 :::
@@ -70,7 +66,7 @@ If $M_m(A) \cong M_n(B)$ as $k$-algebras, then $A \sim M_m(A) \cong M_n(B) \sim 
 The condition "over $k$" is needed. Let $k = \mathbb{Q}(\sqrt 2)$, $D = (-1, \sqrt 2)_k$ and $D' = (-1, -\sqrt 2)_k$. The automorphism $\sqrt 2 \mapsto -\sqrt 2$ of $k$, with $i \mapsto i$ and $j \mapsto j$, is a ring isomorphism $D \to D'$, so $D \sim D'$ as rings. Embed $k$ in $\mathbb{R}$ with $\sqrt 2 > 0$. Then $D \otimes_k \mathbb{R}$ has the zero divisor $j - 2^{1/4}$, since $j^2 = \sqrt 2$, and $D' \otimes_k \mathbb{R} \cong (-1, -1)_{\mathbb{R}} = \mathbb{H}$ after $j \mapsto 2^{-1/4}j$. A $k$-algebra isomorphism $D \cong D'$ would give $D \otimes_k \mathbb{R} \cong \mathbb{H}$, which has no zero divisors. So $D$ and $D'$ are not Brauer equivalent. @fig:mrt-brauer shows the Morita classes of the simple algebras over $\mathbb{R}$.
 
 ::: figure fig:mrt-brauer {fig=a6-mrt-brauer width=0.9}
-The simple finite dimensional algebras over $\mathbb{R}$ in three Morita classes, the columns $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ and $M_n(\mathbb{H})$ for $n = 1, 2, 3$. The columns of $\mathbb{R}$ and $\mathbb{H}$ are central over $\mathbb{R}$ and are the two classes of $\operatorname{Br}(\mathbb{R})$. The column of $\mathbb{C}$ has center $\mathbb{C}$.
+The simple finite dimensional algebras over $\mathbb{R}$ in three Morita classes, the columns $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ and $M_n(\mathbb{H})$ for $n = 1, 2, 3$. The columns of $\mathbb{R}$ and $\mathbb{H}$ are central over $\mathbb{R}$ and are the two classes of $\operatorname{Br}(\mathbb{R})$.
 :::
 
 ::: check chk:mrt-basic

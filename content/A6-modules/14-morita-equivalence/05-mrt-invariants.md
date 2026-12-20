@@ -2,11 +2,9 @@
 title: Morita invariants of rings
 ---
 
-A property of rings is Morita invariant when $R \sim S$ and $R$ has the property give that $S$ has it. By @thm:mrt-keeps and the fact that each $S$-module is $F$ of an $R$-module, "each module is semisimple" is Morita invariant. This section finds more invariants: the center and the lattice of ideals.
+A property of rings is Morita invariant when $R \sim S$ and $R$ has the property give that $S$ has it.
 
 ## The center
-
-The center $Z(R)$ can be read from the category $R\text{-Mod}$.
 
 ::: lemma lem:mrt-center-functor (The center from the module category)
 Let $\mathcal{Z}(R)$ be the set of natural transformations $\alpha$ from the identity functor of $R\text{-Mod}$ to itself, a ring under addition and composition. Then $a \mapsto (m \mapsto am)$ is a ring isomorphism $Z(R) \to \mathcal{Z}(R)$, with inverse $\alpha \mapsto \alpha_R(1)$.
@@ -53,8 +51,6 @@ A two-sided ideal $I$ of $R$ gives the class $\mathcal{C}_I$ of the left modules
 
 ## Semisimple rings
 
-For semisimple rings the Morita class is easy to list.
-
 ::: proposition prop:mrt-semisimple (The Morita class of a semisimple ring)
 Let $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ with division rings $D_i$. The rings Morita equivalent to $R$ are, up to isomorphism, the rings $M_{m_1}(D_1) \times \dots \times M_{m_r}(D_r)$ with all $m_i \geq 1$.
 :::
@@ -62,8 +58,6 @@ Let $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ with division rings $D_i
 ::: proof
 By @thm:mrt-morita and its converse, the rings $S$ with $R \sim S$ are the rings $\operatorname{End}_R(P)^{\mathrm{op}}$ with $P$ a progenerator. Let $V_i = D_i^{n_i}$ be the simple module of the factor $M_{n_i}(D_i)$, with $\operatorname{End}_R(V_i) \cong D_i^{\mathrm{op}}$ by @thm:artw-matrix-simple. Each module is semisimple by @thm:ssm-ring-modules. A simple module $U$ is $e_iU$ for one of the central idempotents $e_i$ of the factors, so $U \cong V_i$ by @thm:artw-matrix-simple. So each finitely generated module is $P = V_1^{m_1} \oplus \dots \oplus V_r^{m_r}$, and it is projective since $R$ is semisimple. Since $R \cong V_1^{n_1} \oplus \dots \oplus V_r^{n_r}$, @thm:flen-krull-schmidt shows that $R$ is a summand of some $P^n$ exactly when all $m_i \geq 1$. So these are the progenerators. By @thm:ssm-end-isotypic, $\operatorname{End}_R(P) \cong \prod_i M_{m_i}(D_i^{\mathrm{op}})$, and the transpose gives $\operatorname{End}_R(P)^{\mathrm{op}} \cong \prod_i M_{m_i}(D_i)$.
 :::
-
-For $r = 1$: the rings Morita equivalent to a division ring $D$ are the $M_m(D)$.
 
 ::: check chk:mrt-invariants
 1. Are $\mathbb{Q} \times \mathbb{Q}$ and $M_2(\mathbb{Q})$ Morita equivalent?

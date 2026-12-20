@@ -290,10 +290,8 @@ func Corner(m MatModule) (Module, Mat, error) {
 
 // region glue
 
-// Glue returns the matrix of (x_1, ..., x_n) -> E_11 x_1 + E_21 x_2 + ... +
-// E_n1 x_n from (E_11 N)^n to N, with x_j written in the basis B of Corner.
-// It checks that the matrix is invertible and that it carries the action of
-// M_n(R) on the columns to the action on N.
+// Glue returns the matrix Phi of steps 3 and 4, in the basis B of Corner,
+// and checks it.
 func Glue(m MatModule) (Mat, error) {
 	c, b, err := Corner(m)
 	if err != nil {

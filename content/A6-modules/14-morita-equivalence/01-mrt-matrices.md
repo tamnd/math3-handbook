@@ -2,7 +2,7 @@
 title: Modules over a matrix ring
 ---
 
-Chapter 3 found the module $k^n$ of columns over $M_n(k)$ (@prop:proj-columns), and Chapter 10 showed that each module over $M_n(k)$ is a sum of copies of it. This section shows that a module over $M_n(R)$ is $n$ copies of a module over $R$.
+Each module over $M_n(k)$ is a sum of copies of the simple module $k^n$ of columns (@prop:ssm-matrix-simple, @thm:ssm-ring-modules).
 
 ## Two copies of one space
 
@@ -11,7 +11,7 @@ $$ \begin{bmatrix} a & b \\ c & d \end{bmatrix} \begin{bmatrix} v \\ v' \end{bma
 So $N$ is two copies of $V$ (@fig:mrt-columns).
 
 ::: figure fig:mrt-columns {fig=a6-mrt-columns width=0.85}
-A module $N$ over $M_2(k)$ is $V \oplus E_{21}V$ with $V = E_{11}N$. The matrix $E_{21}$ carries the first copy of $V$ onto the second, and $E_{12}$ carries it back. For $N = k^2$ the space $V$ is the line $ke_1$.
+A module $N$ over $M_2(k)$ as $V \oplus E_{21}V$ with $V = E_{11}N$. The matrices $E_{21}$ and $E_{12}$ move each copy of $V$ onto the other.
 :::
 
 ## The two passages
@@ -42,14 +42,14 @@ where $Ax$ is the product in the $S$-module $(E_{11}N)^n$. So $\varphi_N$ is $S$
 The map $f^n$ commutes with matrices since $f$ is $R$-linear, and $g$ commutes with each matrix, so it maps $E_{11}N$ into $E_{11}N'$ and $g\varphi_N = \varphi_{N'}g^n$.
 :::
 
-By part 3, $M$ is simple exactly when $M^n$ is simple, and part 4 of @thm:mrt-keeps shows the same for projective modules. If $m_1, \dots, m_c$ generate $M$, then the columns $(m_i, 0, \dots, 0)$ generate $M^n$, since $E_{j1}$ moves an entry to place $j$. The function `Glue` of `examples/A6/morita` computes $\varphi_N$ for modules given by matrices (@alg:mrt-columns).
+By part 3, $M$ is simple exactly when $M^n$ is simple, and part 4 of @thm:mrt-keeps shows the same for projective modules. The function `Glue` of `examples/A6/morita` computes $\varphi_N$ for modules given by matrices (@alg:mrt-columns).
 
 ::: example ex:mrt-lattices (Two lattices of submodules)
 For $R = k$ and $M = k$, the column module $M^n = k^n$ over $M_n(k)$ has two submodules, as $k$ has, and it is simple, as in @prop:ssm-matrix-simple. For $M = k^2$ and $n = 2$, the module $M^2$ is the set of $2 \times 2$ matrices whose rows lie in $k^2$, with $A$ acting by $X \mapsto AX$. So $M^2 = M_2(k)$, the ring as a left module over itself. Its submodules are $L^2$ for the subspaces $L$ of $k^2$: the matrices whose rows lie in $L$. Over $\mathbb{F}_q$ there are $q + 1$ lines, so $M_2(\mathbb{F}_q)$ has $q + 3$ left ideals. This is @prop:artw-left-ideals again (@fig:mrt-lattices).
 :::
 
 ::: figure fig:mrt-lattices {fig=a6-mrt-lattices width=0.95}
-Matched lattices over $\mathbb{F}_2$. Left: the submodules of $\mathbb{F}_2^2$ over $M_2(\mathbb{F}_2)$ and of $\mathbb{F}_2$ over $\mathbb{F}_2$, two each. Right: the five left ideals of $M_2(\mathbb{F}_2)$ and the five subspaces of $\mathbb{F}_2^2$. A line $L$ goes to the left ideal $L^2$ of the matrices with rows in $L$.
+Matched lattices over $\mathbb{F}_2$. Left: the submodules of $\mathbb{F}_2^2$ over $M_2(\mathbb{F}_2)$ and of $\mathbb{F}_2$ over $\mathbb{F}_2$, two each. Right: the five left ideals of $M_2(\mathbb{F}_2)$ and the five subspaces of $\mathbb{F}_2^2$.
 :::
 
 ::: algorithm alg:mrt-columns (The two passages for modules given by matrices)
@@ -62,10 +62,8 @@ Input: a prime $p$, $n \geq 1$, and a module $N = \mathbb{F}_p^D$ over $M_n(R)$,
 :::
 
 ```go file=examples/A6/morita/morita.go region=glue
-// Glue returns the matrix of (x_1, ..., x_n) -> E_11 x_1 + E_21 x_2 + ... +
-// E_n1 x_n from (E_11 N)^n to N, with x_j written in the basis B of Corner.
-// It checks that the matrix is invertible and that it carries the action of
-// M_n(R) on the columns to the action on N.
+// Glue returns the matrix Phi of steps 3 and 4, in the basis B of Corner,
+// and checks it.
 func Glue(m MatModule) (Mat, error) {
     c, b, err := Corner(m)
     if err != nil {
