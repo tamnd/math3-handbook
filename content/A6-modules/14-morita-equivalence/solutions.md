@@ -43,7 +43,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:mrt-simple-modules
-By @thm:mrt-matrix each module is $M^3$ with $M$ a vector space over $\mathbb{Q}$, and $M^3$ is simple exactly when $M$ is, that is, when $\dim M = 1$. So $\mathbb{Q}^3$ is the only simple module. As a left module, $M_3(\mathbb{Q}) = M^3$ with $M = \mathbb{Q}^3$, the matrices with rows in $\mathbb{Q}^3$. Its submodules are the $L^3$, the matrices with rows in a subspace $L$. So the simple left ideals are the sets $\{cv^{\mathsf{T}} : c \in \mathbb{Q}^3\}$, one for each line $\mathbb{Q}v$ of row vectors, and there are infinitely many.
+By @thm:mrt-matrix each module is $M^3$ with $M$ a vector space over $\mathbb{Q}$, and $M^3$ is simple exactly when $M$ is, that is, when $\dim M = 1$. So $\mathbb{Q}^3$ is the only simple module. As a left module, $M_3(\mathbb{Q}) = M^3$ with $M = \mathbb{Q}^3$, the matrices with rows in $\mathbb{Q}^3$. Its submodules are the $L^3$, the matrices with rows in a subspace $L$. So the simple left ideals are the sets $\{cv^{\mathsf{T}} : c \in \mathbb{Q}^3\}$, one for each line $\mathbb{Q}v^{\mathsf{T}}$ of row vectors, and there are infinitely many.
 :::
 
 ::: solution exr:mrt-center-matrix
@@ -67,7 +67,7 @@ The primitive idempotents $(E_{ii}, 0)$ all give the column module $k^2$, and th
 :::
 
 ::: solution exr:mrt-k-kk
-An equivalence $F$ maps simple modules to simple modules (@thm:mrt-keeps). If $FM \cong FM'$, then $M \cong GFM \cong GFM' \cong M'$, and each simple $S$-module is $F$ of the simple module $G(N)$, up to isomorphism. So $F$ gives a bijection between the classes of simple modules. A simple $k$-module has dimension $1$, so there is one class. A simple $(k \times k)$-module $M$ is $e_1M \oplus e_2M$, so it is $k \times 0$ or $0 \times k$, and these are not isomorphic, since $e_1$ acts as $1$ on the first and as $0$ on the second. So there are two classes, and $k \not\sim k \times k$.
+An equivalence $F$ maps simple modules to simple modules (@thm:mrt-keeps). If $FM \cong FM'$, then $M \cong GFM \cong GFM' \cong M'$, and each simple $S$-module $N$ is $F$ of the simple module $G(N)$, up to isomorphism. So $F$ gives a bijection between the classes of simple modules. A simple $k$-module has dimension $1$, so there is one class. A simple $(k \times k)$-module $M$ is $e_1M \oplus e_2M$, so it is $k \times 0$ or $0 \times k$, and these are not isomorphic, since $e_1$ acts as $1$ on the first and as $0$ on the second. So there are two classes, and $k \not\sim k \times k$.
 :::
 
 ::: solution exr:mrt-z6
