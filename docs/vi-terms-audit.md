@@ -1546,3 +1546,23 @@ N7 Chapter 2 (Hilbert spaces) chose these words. The registry gives đẳng th�
 | even, odd extension | thác triển chẵn, thác triển lẻ |
 | cut it down to $[-1, 1]$, cut it down so that it vanishes at $\pm \pi$ | thu hẹp về $[-1, 1]$, cắt lại để nó triệt tiêu tại $\pm \pi$ |
 | dyadic number | số hữu tỉ nhị phân |
+
+N7 Chapter 3 (bounded operators and dual spaces) chose these words. The registry gives toán tử tích phân, toán tử Volterra, toán tử dịch (dịch phải, dịch trái), toán tử nhân, toán tử khả nghịch, đối ngẫu của không gian định chuẩn, chuẩn của phiếm hàm and đẳng cấu đẳng cự.
+
+| English | Vietnamese |
+|---|---|
+| kernel $k(x, y)$ of an integral operator, kernel $\ker T$ of a linear map | nhân, hạt nhân |
+| integrate a function against a function of two variables | nhân một hàm với một hàm hai biến rồi lấy tích phân |
+| range, closed range, bounded below | ảnh, ảnh đóng, bị chặn dưới |
+| Neumann series, bounded inverse theorem | chuỗi Neumann, định lý nghịch đảo bị chặn |
+| Schur test, Hilbert's inequality, Hilbert matrix | phép thử Schur, bất đẳng thức Hilbert, ma trận Hilbert |
+| $n$ by $n$ section (of a matrix) | ma trận con góc cỡ $n$ nhân $n$ |
+| gap (between $f$ and $e^x$), gap $\pi - \lVert H_n \rVert$ | độ chênh (as in N7 Chapter 1), hiệu |
+| power method, singular value, tolerance | phương pháp lũy thừa, giá trị kỳ dị, dung sai |
+| ridge (of a kernel), moving limits (of integration) | sống, cận biến thiên |
+| ill posed, equations of the first, second kind | đặt không chỉnh, phương trình loại một, loại hai |
+| point mass, ramp, mutually singular | khối lượng điểm, hàm dốc, kỳ dị lẫn nhau |
+| tags, mesh (of a partition) | các điểm đánh dấu, đường kính phân hoạch |
+| jump, slope (figure labels) | nhảy, hệ số góc |
+| conjugate space (Banach's term), Banach limit | không gian liên hợp, giới hạn Banach |
+| rank-nullity theorem | định lý hạng và số khuyết |
