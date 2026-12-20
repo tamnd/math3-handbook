@@ -27,7 +27,7 @@ $$ \lVert T_n x - T_m x \rVert \le \lVert T_n (x - d) \rVert + \lVert T_n d - T_
 The last term is less than $\varepsilon$ for large $m$ and $n$. So $(T_n x)$ is a Cauchy sequence, and it converges since $Y$ is complete. The limit $T$ is linear, and $\lVert T x \rVert = \lim_n \lVert T_n x \rVert \le \liminf_n \lVert T_n \rVert \, \lVert x \rVert$.
 :::
 
-The proof of 2 from 1 uses the completeness of $X$, and the proof of 1 from 2 uses the completeness of $Y$. In condition 2 the set $D$ can be replaced by a set whose linear span is dense, since the set of the $x$ for which $T_n x$ converges is a subspace. This is the form of the theorem that Banach and Steinhaus proved in 1927, and it is the **Banach-Steinhaus theorem**.
+The inequality for $\lVert T \rVert$ can be strict: the powers $L^n$ of the left shift have norm $1$ and the limit $0$. The proof of 2 from 1 uses the completeness of $X$, and the proof of 1 from 2 uses the completeness of $Y$. In condition 2 the set $D$ can be replaced by a set whose linear span is dense, since the set of the $x$ for which $T_n x$ converges is a subspace. This is the form of the theorem that Banach and Steinhaus proved in 1927, and it is the **Banach-Steinhaus theorem**.
 
 ## Fourier partial sums
 
@@ -63,7 +63,11 @@ It gives $L_{10} = 2.2234$, $L_{100} = 3.1388$ and $L_{1000} = 4.0702$. The cons
 
 Averages of the partial sums behave better. By @eq:baire-dirichlet-kernel and a translation, $S_k f(x) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(x - t) D_k(t) \, dt$. The Fejér means $\sigma_n f = (S_0 f + \dots + S_n f)/(n + 1)$ have the same form with the kernel $K_n = (D_0 + \dots + D_n)/(n + 1)$. The identity $2 \sin \frac{t}{2} \sin (k + \frac12) t = \cos k t - \cos (k + 1) t$ makes the sum telescope, and
 $$ K_n(t) = \frac{1}{n + 1} \, \frac{\sin^2 \big( (n + 1) t / 2 \big)}{\sin^2 (t/2)} \ge 0 . $$
-Since $K_n \ge 0$ and $\frac{1}{2\pi} \int_{-\pi}^{\pi} K_n = 1$, we get $\lVert \sigma_n \rVert = 1$. On the trigonometric polynomials the means converge, since $\sigma_n \cos k x = \big( 1 - \frac{k}{n + 1} \big) \cos k x$ for $k \le n$, and the same holds for $\sin k x$. So by @thm:omap-banach-steinhaus, $\sigma_n f \to f$ uniformly for each $f \in C_{2\pi}$. This is Fejér's theorem. The partial sums fail because their norms grow, and the means succeed because their norms stay at $1$.
+Since $K_n \ge 0$ and $\frac{1}{2\pi} \int_{-\pi}^{\pi} K_n = 1$, we get $\lVert \sigma_n \rVert = 1$. On the trigonometric polynomials the means converge, since $\sigma_n \cos k x = \big( 1 - \frac{k}{n + 1} \big) \cos k x$ for $k \le n$, and the same holds for $\sin k x$. So by @thm:omap-banach-steinhaus, $\sigma_n f \to f$ uniformly for each $f \in C_{2\pi}$. This is Fejér's theorem. The partial sums fail because their norms grow, and the means succeed because their norms stay at $1$. @fig:omap-kernels compares the two kernels.
+
+::: figure fig:omap-kernels {fig=n7-omap-kernels width=0.95}
+The Dirichlet kernel $D_8$ (left) and the Fejér kernel $K_8$ (right) on the same scale. The negative waves of $D_n$ make the mean of $|D_n|$ grow with $n$. The kernel $K_n$ is positive, so the mean of $|K_n|$ is $1$.
+:::
 
 ## Quadrature rules
 
@@ -137,7 +141,7 @@ Let $X$ be a normed space. Each weakly bounded set $A \subseteq X$ is bounded.
 Let $J \colon X \to X^{**}$ be the canonical embedding (@def:hahn-bidual). Each $J x$ is a bounded functional on the dual $X^*$, which is a Banach space by @prop:bop-dual-complete. For each $f \in X^*$, $\sup_{x \in A} |(J x)(f)| = \sup_{x \in A} |f(x)| < \infty$. So @thm:baire-uniform-boundedness on $X^*$ gives $\sup_{x \in A} \lVert J x \rVert < \infty$. By @prop:hahn-bidual-isometry, $\lVert J x \rVert = \lVert x \rVert$.
 :::
 
-The space $X$ need not be complete, since the Baire argument takes place in $X^*$. The norming functionals of @thm:hahn-norming enter through the equation $\lVert J x \rVert = \lVert x \rVert$. In particular, a sequence $(x_n)$ such that $f(x_n)$ converges for each $f \in X^*$ is bounded.
+The space $X$ need not be complete, since the Baire argument takes place in $X^*$. The norming functionals of @thm:hahn-norming enter through the equation $\lVert J x \rVert = \lVert x \rVert$. In particular, a sequence $(x_n)$ such that $f(x_n)$ converges for each $f \in X^*$ is bounded. For example, the unit vectors $e_n$ of $\ell^2$ have $f(e_n) \to 0$ for each $f \in (\ell^2)^*$, since $f(e_n) = \langle y, e_n \rangle = y_n$ for some $y \in \ell^2$ by @thm:hilb-riesz-frechet. They are bounded, as the proposition says, but no subsequence converges in norm, since $\lVert e_n - e_m \rVert = \sqrt2$ for $n \ne m$.
 
 ::: proposition prop:omap-bilinear (Separately continuous bilinear maps)
 Let $X$ be a Banach space, let $Y$ and $Z$ be normed spaces, and let $B \colon X \times Y \to Z$ be bilinear. Let $x \mapsto B(x, y)$ be bounded for each $y$, and $y \mapsto B(x, y)$ be bounded for each $x$. Then there is a constant $C$ with $\lVert B(x, y) \rVert \le C \lVert x \rVert \lVert y \rVert$, and $B$ is continuous.

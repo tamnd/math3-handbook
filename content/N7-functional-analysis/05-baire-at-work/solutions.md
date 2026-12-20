@@ -53,7 +53,7 @@ The bound $\lVert T_k \rVert \le 2k$ holds as in @prop:omap-polynomials. Let $g(
 ::: solution exr:omap-projection-norms
 $(x, y) = (x - y, 0) + (y, y)$, so $P(x, y) = (x - y, 0)$, and $\lVert P(x, y) \rVert = |x - y|$ in each norm.
 
-- $\lVert \cdot \rVert_2$: $|x - y| \le \sqrt2 \, \lVert (x, y) \rVert_2$ by the Cauchy-Schwarz inequality, with equality at $(1, -1)/\sqrt2$. So $\lVert P \rVert = \sqrt2$.
+- $\lVert \cdot \rVert_2$: the angle is $\theta = \frac{\pi}{4}$, so @eq:omap-angle gives $\lVert P \rVert = \sqrt2$, with equality at $(1, -1)/\sqrt2$.
 - $\lVert \cdot \rVert_\infty$: $|x - y| \le 2$ for $|x|, |y| \le 1$, with equality at $(1, -1)$. So $\lVert P \rVert = 2$.
 - $\lVert \cdot \rVert_1$: $|x - y| \le |x| + |y|$, with equality at $(1, 0)$. So $\lVert P \rVert = 1$.
 

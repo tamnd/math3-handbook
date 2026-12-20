@@ -16,7 +16,7 @@ Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$.
 2. The range $R$ is a closed subspace of $Y$, so it is a Banach space. Part 1 applies to $T \colon X \to R$, and $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert T x \rVert$.
 :::
 
-Part 1 is the **bounded inverse theorem**, and part 2 is the converse of @thm:bop-closed-range promised in Chapter 3. Together they say that a one to one operator between Banach spaces has a closed range exactly when it is bounded below.
+Part 1 is the **bounded inverse theorem**, and part 2 is the converse of @thm:bop-closed-range promised in Chapter 3. Together they say that a one to one operator between Banach spaces has a closed range exactly when it is bounded below. For a bijection $T$, the smallest constant $c$ in part 2 of @thm:omap-open-mapping is $\lVert T^{-1} \rVert$. In the example of Section 5.3 the operator $D$ has a kernel, the constants, and the best constant $\frac32$ comes from the best choice in each class $V g + C$.
 
 For example, let $\varphi \in C[0, 1]$, and let $(M_\varphi f)(x) = \varphi(x) f(x)$ on $L^2[0, 1]$. If the zeros of $\varphi$ form a null set, then $M_\varphi$ is one to one. If $|\varphi| \ge c > 0$ on $[0, 1]$, then $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$, and the range is closed. If $\varphi(x_0) = 0$, then for each $\varepsilon > 0$ there is an interval $I$ about $x_0$ with $|\varphi| < \varepsilon$ on $I$. The function $f = \mathbb{1}_I / \sqrt{|I|}$ has $\lVert f \rVert = 1$ and $\lVert M_\varphi f \rVert \le \varepsilon$. So $M_\varphi$ is not bounded below, and by part 2 its range is not closed. The operator $M$ of Chapter 3 is the case $\varphi(x) = x$.
 

@@ -7,7 +7,7 @@ Let $T_k p = k \big( p(1/k) - p(0) \big)$ as in @prop:omap-polynomials. Show tha
 :::
 
 ::: exercise exr:omap-projection-norms {level=1}
-Let $P$ be the projection of $\mathbb{R}^2$ onto the first axis along the line $y = x$. Find a formula for $P(x, y)$. Find $\lVert P \rVert$ for the norms $\lVert \cdot \rVert_2$, $\lVert \cdot \rVert_\infty$ and $\lVert \cdot \rVert_1$. Compare with @exr:hahn-projection-norm, which finds a projection of norm $1$ onto each line.
+Let $P$ be the projection of $\mathbb{R}^2$ onto the first axis along the line $y = x$. Find a formula for $P(x, y)$. Find $\lVert P \rVert$ for the norms $\lVert \cdot \rVert_\infty$ and $\lVert \cdot \rVert_1$, and compare with the value for $\lVert \cdot \rVert_2$ from @eq:omap-angle. Compare with @exr:hahn-projection-norm, which finds a projection of norm $1$ onto each line.
 :::
 
 ::: exercise exr:omap-c1-norms {level=1}

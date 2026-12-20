@@ -26,11 +26,25 @@ To show that $D F(a)$ is a bijection, let $k \in C[0, 1]$, and look for $h$ with
 $$ w(x) = \int_0^x e^{-2 (A(x) - A(t))} \, a(t) \, k(t) \, dt . $$
 Conversely, this $w$ is $C^1$ with $w(0) = 0$ and $w' = a (k - 2 w)$, so $h = k - 2 w$ is continuous with $V(a h) = w$ and $h + 2 V(a h) = k$. If $k = 0$, the same equation gives $w = 0$ and $h = 0$. So $D F(a)$ is a bijection for each $a \in C[0, 1]$. We did not have to bound its inverse. By @cor:omap-inverse-function, for each $a$ and each $g$ close to $F(a)$, the equation @eq:omap-volterra-equation has exactly one solution $u$ close to $a$, and $u$ depends on $g$ in a $C^1$ way.
 
+## The theorem is local
+
+The corollary gives a local inverse of $F$ at each point, and still $F$ is not onto. Let $g(x) = -3 x$, and let $u \in C[0, 1]$ solve @eq:omap-volterra-equation. Then $u = g - V(u^2)$ is $C^1$, with $u(0) = 0$ and $u' = -3 - u^2$. The function $v = \arctan(u / \sqrt3)$ has $v(0) = 0$ and
+$$ v' = \frac{\sqrt3 \, u'}{3 + u^2} = -\sqrt3 , $$
+so $v(x) = -\sqrt3 \, x$ and $u(x) = -\sqrt3 \tan(\sqrt3 \, x)$. But $|v| < \frac{\pi}{2}$, and $\sqrt3 > \frac{\pi}{2}$, so $v(1)$ cannot be $-\sqrt3$. So no continuous solution exists, and $g$ is not in the range of $F$. The solution of the differential equation goes to $-\infty$ at $x = \pi / (2 \sqrt3) \approx 0.907$. Each point of $C[0, 1]$ has a neighbourhood that $F$ maps one to one onto an open set, but these open sets do not cover $C[0, 1]$. For $g(x) = -c x$ with $c > 0$, the same argument shows that a solution exists exactly when $\sqrt{c} < \frac{\pi}{2}$, that is, when $c < \pi^2 / 4 \approx 2.47$. @fig:omap-blowup shows the solutions for $c = 1, 2, 3$.
+
+::: figure fig:omap-blowup {fig=n7-omap-blowup width=0.6}
+The solutions $u(x) = -\sqrt{c} \tan(\sqrt{c} \, x)$ of $u' = -c - u^2$ with $u(0) = 0$. For $c = 1$ and $c = 2$ they are continuous on $[0, 1]$ and solve $u + V(u^2) = -c x$. For $c = 3$ the solution goes to $-\infty$ before the dashed line at $x = \pi / (2 \sqrt3)$.
+:::
+
+The corollary does not say how large the neighbourhoods are. Near $a = 0$ a direct argument gives a size. There $F(0) = 0$ and $D F(0) = I$, and the equation is $u = \Phi(u)$ with $\Phi(u) = g - V(u^2)$. Let $\lVert g \rVert_\infty < \frac14$, let $R = 2 \lVert g \rVert_\infty$, and let $K$ be the closed ball with center $0$ and radius $R$. For $u, w \in K$,
+$$ \lVert \Phi(u) \rVert_\infty \le \lVert g \rVert_\infty + R^2 \le R , \qquad \lVert \Phi(u) - \Phi(w) \rVert_\infty \le \lVert u + w \rVert_\infty \lVert u - w \rVert_\infty \le 2 R \lVert u - w \rVert_\infty , $$
+and $2 R < 1$. The ball $K$ is complete, so by @thm:cmap-banach the equation has exactly one solution in $K$. The function $g(x) = -3 x$ above has the norm $3$, far outside this ball.
+
 ## Newton's method
 
 A Newton step from $u_k$ solves $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. After the cancellation of $u_k + 2 V(u_k^2)$, this is the linear Volterra equation
 $$ u_{k+1} + V(2 u_k u_{k+1} - u_k^2) = g . $$
-On a grid, the trapezoid rule turns it into one pass from left to right.
+On a grid, the trapezoid rule turns it into one pass from left to right. The equation at $x_i$ contains only the values at $x_0, \dots, x_i$. So each grid step solves one linear equation in one unknown, with the coefficient $1 + h \, a(x_i)$, which is not $0$ when $h \lVert a \rVert_\infty < 1$.
 
 ::: algorithm alg:omap-newton (Newton's method for the Volterra equation)
 1. given $g$, a number $m$ of grid steps and a number of Newton steps

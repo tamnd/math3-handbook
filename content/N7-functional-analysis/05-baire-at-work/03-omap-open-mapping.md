@@ -37,6 +37,14 @@ Step 2 uses only two facts: the closure of $T(B_X)$ contains a ball about $0$, a
 
 A linear map $T$ with $T(B_X) \supseteq B(0, \delta)$ is onto, since its range is a subspace that contains a ball about $0$. So an open linear map is onto, and the condition of the theorem is necessary. Without completeness the theorem fails: the identity of $C[0, 1]$ from the max norm to the norm $\lVert f \rVert_1 = \int_0^1 |f|$ is bounded and onto, and Section 5.4 shows that it is not open.
 
+## Solutions with control
+
+Part 2 says that the equation $T x = y$ has a solution whose norm is controlled by the norm of $y$. The theorem gives a constant $c$, but no formula for it. In simple examples we can find the best constant. Let $X = C^1[0, 1]$ with the norm $\lVert f \rVert_{C^1} = \lVert f \rVert_\infty + \lVert f' \rVert_\infty$. This is a Banach space, as Section 5.5 shows. The operator $D f = f'$ from $X$ to $C[0, 1]$ is bounded with $\lVert D \rVert \le 1$. It is onto, since $D(V g) = g$ for $(V g)(x) = \int_0^x g$.
+
+The solutions of $f' = g$ are the functions $V g + C$ with a constant $C$. Let $m$ and $M$ be the least and the largest value of $V g$. Then $M - m \le \lVert g \rVert_\infty$, since $|V g(x) - V g(t)| \le |x - t| \, \lVert g \rVert_\infty$. With $C = -\frac12 (m + M)$ we get $\lVert V g + C \rVert_\infty \le \frac12 \lVert g \rVert_\infty$. So part 2 holds with $c = \frac32$. No smaller constant works. For $g = 1$ each solution is $f(x) = x + C$, and $\lVert x + C \rVert_\infty \ge \frac12$, so $\lVert f \rVert_{C^1} \ge \frac32 \lVert g \rVert_\infty$.
+
+Part 1 says the same thing near each point. If $g$ is close to $f_0'$, then $g = f'$ for a function $f$ close to $f_0$, for example $f = f_0 + V(g - f_0')$, with $\lVert f - f_0 \rVert_{C^1} \le 2 \lVert g - f_0' \rVert_\infty$.
+
 ::: check chk:omap-open-mapping
 1. Is the projection $(x, y) \mapsto x$ of $\mathbb{R}^2$ closed, that is, does it map closed sets to closed sets? Consider the set $x y = 1$.
 2. In step 2, why does $x$ lie in $2 B_X$ and not only in its closure?
