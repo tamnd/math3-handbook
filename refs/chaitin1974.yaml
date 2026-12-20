@@ -1,0 +1,13 @@
+key: chaitin1974
+type: article
+authors: [Gregory J. Chaitin]
+last_names: [Chaitin]
+title: Information-theoretic limitations of formal systems
+journal: Journal of the ACM
+volume: 21
+number: 3
+year: 1974
+pages: 403-424
+doi: 10.1145/321832.321839
+open: false
+note: Proves that a consistent formal system with c.e. axioms proves a lower bound on the complexity of a string only below a constant that depends on the system.

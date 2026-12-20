@@ -8,6 +8,9 @@ A critical point that is not an extremum has its own name. The name comes from t
 Let $U \subseteq \mathbb{R}^n$ be open, and let $\mathbf{a}$ be a critical point of $f \colon U \to \mathbb{R}$. The point $\mathbf{a}$ is a **saddle point** of $f$ when $f$ has no local extremum at $\mathbf{a}$. So each ball around $\mathbf{a}$ holds points $\mathbf{x}$ and $\mathbf{y}$ with $f(\mathbf{x}) < f(\mathbf{a}) < f(\mathbf{y})$.
 :::
 
+::: lean def:saddle-point
+:::
+
 ::: example ex:ext-saddle (The standard saddle)
 Let $f(x, y) = x^2 - y^2$. Its gradient $(2x, -2y)$ is zero only at the origin. Along the $x$-axis, $f(x, 0) = x^2$ has a minimum at 0, and along the $y$-axis, $f(0, y) = -y^2$ has a maximum at 0. So the origin is a saddle point, as @fig:ext-saddle shows. The Hessian matrix $\operatorname{diag}(2, -2)$ is indefinite, and part 3 of @thm:second-derivative-test-rn says the same. The level set $f = 0$ is the pair of lines $y = \pm x$. They divide the plane into four sectors, where $f$ is alternately positive and negative.
 :::

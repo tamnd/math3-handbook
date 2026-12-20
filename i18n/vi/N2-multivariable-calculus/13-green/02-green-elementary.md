@@ -1,7 +1,7 @@
 ---
 title: Miền sơ cấp
 source: content/N2-multivariable-calculus/13-green/02-green-elementary.md
-source_hash: "b1f6e010"
+source_hash: "162b22d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tập $D \subseteq \mathbb{R}^2$ là một **miền sơ cấp** nếu nó 
 1. $D = \{ (x, y) : a \le x \le b, \ \varphi_1(x) \le y \le \varphi_2(x) \}$ với các hàm liên tục $\varphi_1 \le \varphi_2$ trên $[a, b]$.
 2. $D = \{ (x, y) : c \le y \le d, \ \psi_1(y) \le x \le \psi_2(y) \}$ với các hàm liên tục $\psi_1 \le \psi_2$ trên $[c, d]$.
 3. Biên của $D$ là một đường cong đóng $C^1$ từng khúc.
+:::
+
+::: lean def:elementary-region
 :::
 
 Một hình tròn, một tam giác, một hình chữ nhật và miền nằm giữa đồ thị của $y = x^2$ và $y = x$ với $0 \le x \le 1$ là các miền sơ cấp. @fig:green-elementary cho thấy miền cuối cùng được mô tả theo cả hai cách. Một hình vành khăn không phải là miền sơ cấp, vì một đường thẳng đứng đi qua lỗ của nó cắt nó theo hai đoạn thẳng.

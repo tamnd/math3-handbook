@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực, tọa độ trụ và tọa độ cầu
 source: content/N2-multivariable-calculus/05-chain-rule/06-chain-coordinates.md
-source_hash: "4d758ce4"
+source_hash: "7dea4713"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $$ J_{\mathbf{Q}} = \begin{bmatrix} \sin\varphi & \rho\cos\varphi & 0 \\ 0 & 0 &
 Khai triển theo hàng thứ hai: phần tử khác 0 duy nhất là số 1 ở hàng 2 và cột 3, với dấu $(-1)^{2+3} = -1$, nên
 $$ \det J_{\mathbf{Q}} = -\det \begin{bmatrix} \sin\varphi & \rho\cos\varphi \\ \cos\varphi & -\rho\sin\varphi \end{bmatrix} = -(-\rho\sin^2\varphi - \rho\cos^2\varphi) = \rho . $$
 Theo @eq:chain-det và @eq:chain-cylindrical, $\det J_{\mathbf{S}} = \det J_{\mathbf{C}}(\mathbf{Q}) \cdot \det J_{\mathbf{Q}} = \rho\sin\varphi \cdot \rho$.
+:::
+
+::: lean prop:chain-spherical-determinant
 :::
 
 Thừa số $\rho^2\sin\varphi$ có một hình ảnh. Một hình hộp nhỏ với các cạnh $\Delta\rho$, $\Delta\varphi$ và $\Delta\theta$ biến thành một mảnh của một lớp vỏ cầu với các cạnh khoảng $\Delta\rho$, $\rho\,\Delta\varphi$ dọc theo một kinh tuyến, và $\rho\sin\varphi\,\Delta\theta$ dọc theo một vĩ tuyến. Vĩ tuyến đó có bán kính $\rho\sin\varphi$. Tích của ba cạnh là $\rho^2\sin\varphi \, \Delta\rho \, \Delta\varphi \, \Delta\theta$.

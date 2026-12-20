@@ -10,6 +10,9 @@ Lebesgue's criterion says that an integrable function is continuous except on a 
 A property of the points $x$ of $[a, b]$ holds **almost everywhere**, written a.e., if the set of points where it does not hold has measure zero.
 :::
 
+::: lean def:leb-almost-everywhere
+:::
+
 For example, Dirichlet's function and Thomae's function are both $0$ almost everywhere, because the rationals have measure zero. Two functions $f$ and $g$ are equal almost everywhere if $\{x : f(x) \ne g(x)\}$ has measure zero. With this language, @thm:leb-criterion says that a bounded function on $[a, b]$ is Riemann integrable if and only if it is continuous almost everywhere.
 
 ::: pitfall pit:leb-ae-continuity
@@ -24,6 +27,9 @@ Let $f$ be Riemann integrable on $[a, b]$, and let $f = 0$ almost everywhere. Th
 Let $P$ be a partition. Each piece of $P$ has a positive length, so it does not have measure zero (@thm:leb-interval-not-null). So it contains a point where $f = 0$, and the infimum and the supremum of $f$ on the piece satisfy $m_i \le 0 \le M_i$. Then $L(f, P) \le 0 \le U(f, P)$ for each $P$, and the integral, which lies between all lower and upper sums, is $0$. For the second statement, apply the first to $f - g$.
 :::
 
+::: lean prop:leb-ae-zero-integral
+:::
+
 The hypothesis that $f$ is integrable cannot be dropped: Dirichlet's function is $0$ almost everywhere, and it has no Riemann integral. The Riemann integral sees the sets of measure zero through the integrability of the function, even though it ignores them in the value.
 
 ## Step functions and the $L^1$ distance
@@ -32,6 +38,9 @@ The functions that the Lebesgue integral is built from are the step functions of
 
 ::: definition def:leb-step-function (Step function on an interval)
 A **step function on an interval** $[a, b]$ is a function $\varphi \colon [a, b] \to \mathbb{R}$ with a partition $a = x_0 < \dots < x_m = b$ and numbers $c_1, \dots, c_m$ such that $\varphi(x) = c_i$ for all $x$ in the open piece $(x_{i-1}, x_i)$. The values $\varphi(x_i)$ are arbitrary.
+:::
+
+::: lean def:leb-step-function
 :::
 
 A step function is integrable, with $\int_a^b \varphi = \sum_i c_i (x_i - x_{i-1})$. Sums, products, the maximum $\varphi \vee \psi$ and the minimum $\varphi \wedge \psi$ of two step functions are step functions: use a common refinement of the two partitions. Two step functions that are equal almost everywhere differ only at finitely many points, since a set of measure zero contains no open piece.

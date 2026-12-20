@@ -1,7 +1,7 @@
 ---
 title: Tập mức và không gian tiếp xúc
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "735066fd"
+source_hash: "512147a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một tập mức $\{\mathbf{x} : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$ có th�
 
 ::: definition def:regular-value (Điểm chính quy và giá trị chính quy)
 Cho $U \subseteq \mathbb{R}^n$ mở, và cho $\mathbf{F} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ với $m \le n$. Một điểm $\mathbf{x}$ của $U$ là một **điểm chính quy** của $\mathbf{F}$ khi ma trận $D\mathbf{F}(\mathbf{x})$ có hạng $m$. Một vectơ $\mathbf{c}$ của $\mathbb{R}^m$ là một **giá trị chính quy** của $\mathbf{F}$ khi mọi điểm $\mathbf{x}$ của $U$ với $\mathbf{F}(\mathbf{x}) = \mathbf{c}$ đều là điểm chính quy. Khi $\mathbf{F}(\mathbf{a}) = \mathbf{c}$ và $\mathbf{a}$ là một điểm chính quy, ta nói rằng $\mathbf{c}$ là một giá trị chính quy gần $\mathbf{a}$.
+:::
+
+::: lean def:regular-value
 :::
 
 Hạng $m$ là hạng lớn nhất có thể của một ma trận cỡ $m \times n$. Nó có nghĩa là $m$ hàng của $D\mathbf{F}(\mathbf{x})$, tức các gradient của các thành phần $F_1, \dots, F_m$, độc lập tuyến tính. Với một hàm, $m = 1$, một điểm là chính quy khi $\nabla F(\mathbf{x}) \ne \mathbf{0}$, nên các điểm không chính quy là các điểm tới hạn của Chương 7 (@def:critical-point). Một giá trị mà $\mathbf{F}$ không nhận là một giá trị chính quy, vì không có gì để kiểm tra.

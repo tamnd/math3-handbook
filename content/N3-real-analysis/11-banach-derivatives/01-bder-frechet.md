@@ -14,6 +14,9 @@ $$ \lim_{h \to 0} \frac{\lVert f(a + h) - f(a) - A h \rVert}{\lVert h \rVert} = 
 Then $A$ is the **Fréchet derivative** of $f$ at $a$, and we write $Df(a) = A$. The map $f$ is differentiable on $U$ when it is differentiable at each point of $U$.
 :::
 
+::: lean def:bder-frechet
+:::
+
 The limit is over $h \ne 0$ in $X$ with $a + h \in U$, and $U$ contains a ball about $a$. In words, the remainder $r(h) = f(a + h) - f(a) - A h$ satisfies $\lVert r(h) \rVert \le \varepsilon \lVert h \rVert$ for $\lVert h \rVert < \delta$. So for each $\varepsilon > 0$ the graph of the remainder lies in the cone of slope $\varepsilon$ near $h = 0$, as @fig:bder-remainder shows for the sine.
 
 ::: figure fig:bder-remainder {fig=n3-bder-remainder width=0.6}
@@ -30,6 +33,9 @@ Let $f \colon U \to Y$ be differentiable at $a \in U$. Then the map $A$ in @eq:b
 Let $A$ and $B$ both satisfy @eq:bder-frechet. By the triangle inequality,
 $$ \lVert (A - B) h \rVert \le \lVert f(a + h) - f(a) - A h \rVert + \lVert f(a + h) - f(a) - B h \rVert , $$
 so $\lVert (A - B) h \rVert / \lVert h \rVert \to 0$ as $h \to 0$. Fix $v \ne 0$ and put $h = t v$ for small $t > 0$. The quotient is $\lVert (A - B) v \rVert / \lVert v \rVert$ for all $t$, so it is $0$, and $Av = Bv$. For the continuity, the bound $\lVert f(a + h) - f(a) \rVert \le \lVert A \rVert \, \lVert h \rVert + \lVert r(h) \rVert$ tends to $0$ with $h$.
+:::
+
+::: lean prop:bder-unique
 :::
 
 The proof uses that $U$ is open: the points $a + tv$ lie in $U$ for small $t$. The same argument shows that a bounded linear map $A$ with $\lVert A h \rVert / \lVert h \rVert \to 0$ is zero.
@@ -70,6 +76,9 @@ $$ B^{-1} - A^{-1} + A^{-1} H A^{-1} = (A^{-1} - B^{-1}) H A^{-1} = B^{-1} H A^{
 The norm of the right side is at most $2\beta \cdot \beta^2 \lVert H \rVert^2$, which is $o(\lVert H \rVert)$. The map $H \mapsto -A^{-1} H A^{-1}$ is linear with norm at most $\beta^2$.
 
 3. The bound $\lVert B^{-1} - A^{-1} \rVert \le 2\beta^2 \lVert H \rVert$ from part 2 gives the continuity at $A$. Part 3 also follows from part 2 and @prop:bder-unique.
+:::
+
+::: lean prop:bder-inverse-operators
 :::
 
 For $X = Y = \mathbb{R}^n$ the proposition says that the invertible matrices form an open set, and that the entries of $B^{-1}$ depend smoothly on those of $B$. Cramer's rule gives the same with the determinant, but the determinant does not exist in infinite dimension.

@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập với phép tham số hóa
 source: content/N2-multivariable-calculus/14-surfaces/06-surf-reparametrization.md
-source_hash: "79d77176"
+source_hash: "7f4d20d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Nói riêng, với $f = 1$, hai mảnh cho cùng một diện tích.
 Đặt $g(u, v) = f(\mathbf{r}(u, v)) \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$, một hàm liên tục trên $D$. Theo @eq:surf-normal-reparametrization, hàm dưới dấu tích phân ở vế trái là
 $$ f\big( \mathbf{r}(\boldsymbol{\phi}(s, t)) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \big( \boldsymbol{\phi}(s, t) \big) = g\big( \boldsymbol{\phi}(s, t) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| . $$
 Theo định lý đổi biến (@thm:change-of-variables), tích phân của nó trên $\tilde{D}$ bằng tích phân của $g$ trên $\boldsymbol{\phi}(\tilde{D}) = D$.
+:::
+
+::: lean thm:surface-area-reparametrization
 :::
 
 Phần tử diện tích biến đổi theo $d\tilde{S} = dS$: thừa số $|\det D\boldsymbol{\phi}|$ của bổ đề chính là thừa số mà $\boldsymbol{\phi}$ dùng để kéo giãn diện tích của miền tham số, và định lý đổi biến loại bỏ nó.

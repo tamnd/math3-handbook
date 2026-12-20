@@ -17,6 +17,9 @@ $$ \mathbb{Z}[i]/(p) \cong \mathbb{F}_p[x]/(x^2 + 1) . $$
 This is the argument of @ex:rquo-two-steps with $p$ in place of $3$. Let $J = (p, x^2 + 1)$ in $\mathbb{Z}[x]$. Since $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ (@ex:rquo-integer-adjoin), the third isomorphism theorem gives $\mathbb{Z}[x]/J \cong \mathbb{Z}[i]/(p)$. Reduction of the coefficients modulo $p$ gives $\mathbb{Z}[x]/J \cong \mathbb{F}_p[x]/(x^2 + 1)$ in the same way.
 :::
 
+::: lean prop:ufd-gaussian-mod-p
+:::
+
 So $p$ is a Gaussian prime exactly when $\mathbb{F}_p[x]/(x^2 + 1)$ is a domain (@prop:ufd-prime-ideal). A polynomial of degree 2 over a field is irreducible exactly when it has no root. If $x^2 + 1$ has no root in $\mathbb{F}_p$, the quotient is a field (@prop:rquo-irreducible-maximal). If it has a root $c$, then $(x - c)(x + c) = 0$ in the quotient with both factors nonzero. So $p$ stays prime in $\mathbb{Z}[i]$ exactly when $-1$ is not a square modulo $p$.
 
 ::: lemma lem:ufd-minus-one-square (When minus one is a square)
@@ -29,6 +32,9 @@ If $a^2 \equiv -1$, then $a^4 \equiv 1$ and $a^2 \not\equiv 1$, so $a$ has order
 Conversely, let $p = 4m + 1$. Pair each $k$ in $1, \dots, 2m$ with $p - k \equiv -k$. Wilson's theorem (@exr:pc-wilson) gives
 $$ -1 \equiv (p - 1)! = \prod_{k=1}^{2m} k (p - k) \equiv \prod_{k=1}^{2m} (-k^2) = (-1)^{2m} \bigl( (2m)! \bigr)^2 . $$
 So $a = (2m)!$ has $a^2 \equiv -1 \pmod p$.
+:::
+
+::: lean lem:ufd-minus-one-square
 :::
 
 For $p = 13$, $m = 3$ and $6! = 720 \equiv 5 \pmod{13}$, and indeed $5^2 = 25 \equiv -1$.
@@ -55,6 +61,9 @@ For part 3, choose $c$ with $p \mid c^2 + 1 = (c + i)(c - i)$, by the lemma. The
 Last, let $\pi$ be any Gaussian prime, and let $p$ be the prime below it. Then $\pi$ divides the factorization of $p$ in the list, so it is an associate of one of its factors, since these are prime. Two primes in the list with the same $p$ and $N(\pi) = p$ are $\pi$ and $\bar\pi$, which are not associates.
 :::
 
+::: lean thm:ufd-gaussian-primes
+:::
+
 In the language of algebraic number theory, $2$ *ramifies* in $\mathbb{Z}[i]$, a prime $p \equiv 3 \pmod 4$ is *inert*, and a prime $p \equiv 1 \pmod 4$ *splits*. @fig:ufd-split-inert shows the three kinds for $p < 50$, and @fig:ufd-gaussian-primes shows all Gaussian primes of norm at most 400.
 
 ::: figure fig:ufd-split-inert {fig=a4-ufd-split-inert width=0.95}
@@ -75,6 +84,9 @@ An odd prime $p$ is a sum of two squares $a^2 + b^2$ if and only if $p \equiv 1 
 A square is $0$ or $1$ modulo 4, so $a^2 + b^2 \not\equiv 3 \pmod 4$. If $p \equiv 1 \pmod 4$, write $p = \pi \bar\pi$ as in @thm:ufd-gaussian-primes, and $\pi = a + bi$. Then $p = N(\pi) = a^2 + b^2$.
 
 If also $p = c^2 + d^2$, then $p = (c + di)(c - di)$ is a second factorization into elements of norm $p$, which are prime. By unique factorization, $c + di$ is an associate of $\pi$ or of $\bar\pi$. The eight associates of $\pm a \pm bi$ and $\pm b \pm ai$ all give $\{c^2, d^2\} = \{a^2, b^2\}$.
+:::
+
+::: lean thm:ufd-two-squares
 :::
 
 The proof gives an algorithm. Find $c$ with $c^2 \equiv -1 \pmod p$. Then $\gcd(p, c + i)$ is a factor of $p$ of norm $p$, since a factor $\pi$ of $p$ divides $c + i$ or $c - i$, and in the second case $\bar\pi$ divides $c + i$. For $p = 13$ and $c = 5$, the Euclidean algorithm gives $13 = 3(5 + i) + (-2 - 3i)$ and $5 + i = (-1 + i)(-2 - 3i)$, so $\gcd(13, 5 + i) = 2 + 3i$ up to a unit, and $13 = 2^2 + 3^2$. @fig:ufd-two-squares shows the result for every prime below 100.

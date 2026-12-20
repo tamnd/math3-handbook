@@ -12,6 +12,9 @@ A set of denominators must be closed under products, since $\frac{a}{s} \cdot \f
 Let $R$ be a commutative ring. A **multiplicative set** of $R$ is a subset $S$ of $R$ with $1 \in S$ and $st \in S$ for all $s$ and $t$ in $S$.
 :::
 
+::: lean def:idom-multiplicative-set
+:::
+
 ::: example ex:idom-multiplicative-sets (Multiplicative sets)
 1. The powers $1, f, f^2, \dots$ of an element $f$. For $f = 2$ in $\mathbb{Z}$ these are the numbers $2^k$.
 2. The set $R \setminus \{0\}$, when $R$ is a domain. This is exactly the definition of a domain.
@@ -29,6 +32,9 @@ Let $R$ be an integral domain and $S$ a multiplicative set of $R$ with $0 \notin
 $$ S^{-1}R = \Big\{ \frac{a}{s} : a \in R, \ s \in S \Big\} \subseteq \operatorname{Frac} R . $$
 :::
 
+::: lean def:idom-ring-of-fractions
+:::
+
 ::: proposition prop:idom-ring-of-fractions (Rings of fractions are rings)
 The set $S^{-1}R$ is a subring of $\operatorname{Frac} R$ that contains $R$, and every element of $S$ is a unit of $S^{-1}R$.
 :::
@@ -37,6 +43,9 @@ The set $S^{-1}R$ is a subring of $\operatorname{Frac} R$ that contains $R$, and
 It contains $1 = 1/1$, and $a = a/1$ for every $a$ in $R$. For $a/s$ and $b/t$ in $S^{-1}R$,
 $$ \frac{a}{s} - \frac{b}{t} = \frac{at - bs}{st}, \qquad \frac{a}{s} \cdot \frac{b}{t} = \frac{ab}{st} , $$
 and $st \in S$. So $S^{-1}R$ is a subring by @prop:rng-subring-test. For $s$ in $S$, $1/s$ lies in $S^{-1}R$, and $s \cdot (1/s) = 1$.
+:::
+
+::: lean prop:idom-ring-of-fractions
 :::
 
 A ring of fractions is a domain, as a subring of a field. Its field of fractions is $\operatorname{Frac} R$ again, since every $a/b$ with $b \neq 0$ is a quotient of $a$ and $b$ in $S^{-1}R$.
@@ -71,6 +80,9 @@ Let $p$ be a prime. The units of $\mathbb{Z}_{(p)}$ are the fractions $a/b$ in l
 
 ::: proof
 If $p \nmid a$, then $b/a$ lies in $\mathbb{Z}_{(p)}$, and it is the inverse of $a/b$. If $p \mid a$ and $(a/b)(c/e) = 1$ with $p \nmid e$, then $ac = be$, so $p$ divides $be$, and $p \mid b$ or $p \mid e$ by Euclid's lemma. This is false. So the non-units are $0$ and the elements with $k \geq 1$ in @eq:idom-zp-form, which form the set $M = p\mathbb{Z}_{(p)}$. This set is a principal ideal. An ideal $I \neq \mathbb{Z}_{(p)}$ contains no unit, so $I \subseteq M$. So $M$ is maximal, and every ideal other than the whole ring lies in $M$. So $M$ is the only maximal ideal.
+:::
+
+::: lean prop:idom-local
 :::
 
 A commutative ring with exactly one maximal ideal is called local. The localization $R_P$ is always local, with the maximal ideal $P R_P$, as A7 shows. @exr:idom-zp-ideals shows that the ideals of $\mathbb{Z}_{(p)}$ form the chain

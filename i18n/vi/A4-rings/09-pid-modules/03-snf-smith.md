@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Smith
 source: content/A4-rings/09-pid-modules/03-snf-smith.md
-source_hash: "c2599f85"
+source_hash: "9423adb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $R$ là một miền iđêan chính. Nhắc lại rằng $a \mid b$ nghĩa l
 ::: definition def:snf-smith-form (Dạng chuẩn Smith)
 Một ma trận $D$ cỡ $n \times k$ trên $R$ có **dạng chuẩn Smith trên miền iđêan chính** khi $d_{ij} = 0$ với $i \neq j$ và các phần tử trên đường chéo $d_1 = d_{11}, \dots, d_m = d_{mm}$ của nó, với $m = \min(n, k)$, thỏa
 $$ d_1 \mid d_2 \mid \dots \mid d_m . $$
+:::
+
+::: lean def:snf-smith-form
 :::
 
 Vì $0$ chỉ chia hết $0$, các phần tử bằng không trên đường chéo đứng cuối. Vậy $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ với $d_1, \dots, d_r$ khác không, và ta gọi $r$ là *hạng* của $D$. Mỗi $d_i$ có thể được thay bằng một phần tử liên kết $u_i d_i$, với $u_i$ khả nghịch, bằng cách nhân hàng $i$ với $u_i$. Trên $\mathbb{Z}$ ta làm cho các $d_i$ dương và được dạng của @def:fab-smith-form trong A3. Trên $F[x]$ ta làm cho chúng monic và được dạng của @def:rcf-smith-form trong A2.
@@ -28,6 +31,9 @@ $$ U = \begin{pmatrix} s & t \\ -b/g & a/g \end{pmatrix} \quad \text{có} \quad 
 
 ::: proof
 Vì $g$ chia hết $a$ và $b$, các phần tử $a/g$ và $b/g$ nằm trong $R$. Khi đó $\det U = s \cdot a/g + t \cdot b/g = (sa + tb)/g = 1$. Phần tử thứ nhất của $U(a, b)$ là $sa + tb = g$, và phần tử thứ hai là $-ba/g + ab/g = 0$.
+:::
+
+::: lean lem:snf-bezout-step
 :::
 
 Để dùng $U$ trên các hàng $i$ và $j$ của một ma trận, lấy ma trận đơn vị và đặt các phần tử của $U$ vào các vị trí $(i, i)$, $(i, j)$, $(j, i)$ và $(j, j)$. Kết quả có định thức $1$, nên nó khả nghịch, và nhân với nó ở bên trái thay các hàng $i$ và $j$ bằng các tổ hợp $s \cdot \text{hàng } i + t \cdot \text{hàng } j$ và $-b/g \cdot \text{hàng } i + a/g \cdot \text{hàng } j$. Trên các cột, ta nhân ở bên phải với chuyển vị của $U$, ma trận này gửi hàng $(a \ \ b)$ đến $(g \ \ 0)$. @fig:snf-bezout-step cho thấy một bước Bézout trên $\mathbb{Z}$.

@@ -1,7 +1,7 @@
 ---
 title: Iđêan nguyên tố và iđêan tối đại
 source: content/A4-rings/02-quotient-rings/04-rquo-prime-maximal.md
-source_hash: "d680799d"
+source_hash: "f063a3a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Một vành giao hoán $R$ là một miền nguyên nếu $1 \neq 0$ trong $R$ v
 Một iđêan $P$ của một vành giao hoán $R$ là một **iđêan nguyên tố** nếu $P \neq R$, và $ab \in P$ kéo theo $a \in P$ hoặc $b \in P$ với mọi $a$, $b$ trong $R$.
 :::
 
+::: lean def:rquo-prime-ideal
+:::
+
 ::: definition def:rquo-maximal-ideal (Iđêan tối đại)
 Một iđêan $M$ của một vành giao hoán $R$ là một **iđêan tối đại** nếu $M \neq R$ và các iđêan $J$ duy nhất với $M \subseteq J \subseteq R$ là $J = M$ và $J = R$.
+:::
+
+::: lean def:rquo-maximal-ideal
 :::
 
 ::: theorem thm:rquo-prime-maximal (Iđêan nguyên tố và iđêan tối đại qua thương của chúng)
@@ -32,6 +38,9 @@ Cho $I$ là một iđêan của một vành giao hoán $R$.
 2. Theo @thm:rquo-correspondence, các iđêan của $R/I$ tương ứng với các iđêan của $R$ chứa $I$. Chính iđêan $I$ tương ứng với iđêan không, và $R$ tương ứng với toàn bộ $R/I$. Vậy $I$ là tối đại khi và chỉ khi $R/I \neq \{\bar 0\}$ và $R/I$ không có iđêan nào khác ngoài $\{\bar 0\}$ và $R/I$. Theo @thm:rng-field-ideals, điều này xảy ra khi và chỉ khi $R/I$ là một trường.
 :::
 
+::: lean thm:rquo-prime-maximal
+:::
+
 @exr:rquo-prime-maximal-proof yêu cầu một chứng minh thứ hai cho phần 2, dùng các phần tử thay cho định lý tương ứng.
 
 ::: proposition prop:rquo-maximal-is-prime (Iđêan tối đại là nguyên tố)
@@ -42,12 +51,18 @@ Trong một vành giao hoán, mọi iđêan tối đại đều là nguyên tố
 Nếu $M$ là tối đại thì $R/M$ là một trường, nên nó là một miền nguyên, và $M$ là nguyên tố theo @thm:rquo-prime-maximal.
 :::
 
+::: lean prop:rquo-maximal-is-prime
+:::
+
 ::: corollary cor:rquo-zn-field (Khi nào các số nguyên modulo n tạo thành một trường)
 Cho $n \geq 2$. Vành $\mathbb{Z}/n$ là một trường khi và chỉ khi nó là một miền nguyên, khi và chỉ khi $n$ là số nguyên tố.
 :::
 
 ::: proof
 Với $n$ nguyên tố, $n\mathbb{Z}$ là tối đại, nên $\mathbb{Z}/n$ là một trường. Với $n = ab$ và $1 < a, b < n$, các lớp $\bar a$ và $\bar b$ khác không nhưng $\bar a \bar b = \bar 0$, nên $\mathbb{Z}/n$ không phải là một miền nguyên.
+:::
+
+::: lean cor:rquo-zn-field
 :::
 
 ## Các iđêan nguyên tố của các số nguyên

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/07-normed-spaces/exercises.md
-source_hash: "a24e8954"
+source_hash: "eb7e18d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Hãy phát biểu các sự kiện sau trong Lean 4 với Mathlib, và chứng m
 2. Nếu $\lVert Tx \rVert \le M \lVert x \rVert$ với mọi $x$, với $M \ge 0$, thì $\lVert T \rVert \le M$.
 3. Cận $\lVert ST \rVert \le \lVert S \rVert \, \lVert T \rVert$ của @thm:nsp-bounded-continuous.
 4. Trong một không gian Banach, một chuỗi hội tụ tuyệt đối thì hội tụ (@thm:nsp-absolute-series).
+:::
+
+::: lean exr:nsp-lean
 :::
 
 ::: exercise exr:nsp-certified-sup-compute {level=2 compute=true}

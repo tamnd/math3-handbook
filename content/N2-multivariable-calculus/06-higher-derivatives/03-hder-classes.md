@@ -36,6 +36,9 @@ $$ \partial_i (g_l \circ \mathbf{f}) = \sum_{q=1}^{m} \big( (\partial_q g_l) \ci
 Here $\partial_q g_l$ is of class $C^{k-1}$ on $V$ and $\mathbf{f}$ is of class $C^{k-1}$, so $(\partial_q g_l) \circ \mathbf{f}$ is of class $C^{k-1}$ by the induction hypothesis. The functions $\partial_i f_q$ are of class $C^{k-1}$. By part 1 for $k - 1$ the sum of products is of class $C^{k-1}$. So $g_l \circ \mathbf{f}$ is of class $C^k$.
 :::
 
+::: lean prop:hder-ck-rules
+:::
+
 For functions of class $C^k$ the order of differentiation does not matter, in any order up to $k$.
 
 ::: proposition prop:hder-order-free (The order of the partial derivatives)

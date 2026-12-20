@@ -1,0 +1,13 @@
+key: solomonoff1964
+type: article
+authors: [Ray J. Solomonoff]
+last_names: [Solomonoff]
+title: "A formal theory of inductive inference. Part I"
+journal: Information and Control
+volume: 7
+number: 1
+year: 1964
+pages: 1-22
+doi: 10.1016/S0019-9958(64)90223-2
+open: true
+note: Assigns to a string the probability that a universal machine prints it from a random program, and proves that the choice of the machine matters only up to a constant factor, the first form of the invariance theorem.

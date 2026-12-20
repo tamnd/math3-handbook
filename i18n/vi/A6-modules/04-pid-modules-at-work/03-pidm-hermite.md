@@ -1,14 +1,14 @@
 ---
 title: Dạng chuẩn Hermite
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "08f7f57a"
+source_hash: "e493f15b"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Chỉ dùng phép biến đổi hàng
 
-Dạng chuẩn Smith dùng các phép biến đổi trên hàng và trên cột. Các phép biến đổi hàng giữ nguyên nhóm con sinh bởi các hàng: nếu $H = UA$ với $U$ khả nghịch trên $\mathbb{Z}$, thì mỗi hàng của $H$ là một tổ hợp nguyên của các hàng của $A$, và mỗi hàng của $A = U^{-1}H$ là một tổ hợp nguyên của các hàng của $H$. Nói chung, chỉ với các phép biến đổi hàng thì ta không đạt tới được một ma trận đường chéo, nhưng ta đạt tới được một dạng bậc thang, và với thêm một quy tắc nữa thì dạng bậc thang đó là duy nhất. A2 đã gặp dạng bậc thang trên $F[x]$ trong @sec:rcf-smith, và Chương 8 của A4 đã dùng một dạng bậc thang chưa rút gọn để tìm cấp trong @alg:modh-quotient-order.
+Dạng chuẩn Smith dùng các phép biến đổi trên hàng và trên cột. Các phép biến đổi hàng giữ nguyên nhóm con sinh bởi các hàng: nếu $H = UA$ với $U$ khả nghịch trên $\mathbb{Z}$, thì mỗi hàng của $H$ là một tổ hợp nguyên của các hàng của $A$, và mỗi hàng của $A = U^{-1}H$ là một tổ hợp nguyên của các hàng của $H$. Nói chung, chỉ với các phép biến đổi hàng thì ta không đạt tới được một ma trận đường chéo, nhưng ta đạt tới được một dạng bậc thang, và với thêm một quy tắc nữa thì dạng bậc thang đó là duy nhất.
 
 ::: definition def:pidm-hermite-form (Dạng chuẩn Hermite)
 Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi, với một $r \geq 0$ nào đó:
@@ -19,7 +19,7 @@ Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi
 4. các phần tử phía trên mỗi phần tử trụ đã được rút gọn: $0 \leq h_{k j_i} < h_{i j_i}$ với $k < i$.
 :::
 
-Điều kiện 1 và 2 tạo thành một dạng bậc thang, nên các phần tử phía dưới mỗi phần tử trụ bằng $0$. Số nguyên $r$ là hạng của $H$, và các hàng khác không độc lập tuyến tính. Trên một trường, cùng các điều kiện đó với các phần tử trụ bằng $1$ cho dạng bậc thang rút gọn của A1. Trên $\mathbb{Z}$, nói chung các phép biến đổi hàng không biến được một phần tử trụ thành $1$, và điều kiện 4 thay “các phần tử phía trên một phần tử trụ bằng $0$” bằng “chúng là các số dư modulo phần tử trụ”.
+Điều kiện 1 và 2 tạo thành một dạng bậc thang, nên các phần tử phía dưới mỗi phần tử trụ bằng $0$. Số nguyên $r$ là hạng của $H$, và các hàng khác không độc lập tuyến tính. Trên $\mathbb{Z}$, nói chung các phép biến đổi hàng không biến được một phần tử trụ thành $1$, và điều kiện 4 thay “các phần tử phía trên một phần tử trụ bằng $0$” bằng “chúng là các số dư modulo phần tử trụ”.
 
 ::: theorem thm:pidm-hermite (Dạng chuẩn Hermite)
 Cho $A$ là một ma trận nguyên cỡ $m \times n$.
@@ -38,7 +38,7 @@ Bây giờ cho $H'$ là một ma trận thứ hai có dạng chuẩn Hermite v�
 Nếu $B = VA$, thì các hàng của $A$ và của $B$ sinh ra cùng một $\Lambda$, nên chúng có cùng dạng chuẩn Hermite. Ngược lại, nếu $UA = H = U'B$, thì $B = U'^{-1}UA$.
 :::
 
-Định lý cho một dạng chuẩn cho các nhóm con của $\mathbb{Z}^n$, vì mọi nhóm con đều sinh bởi hữu hạn vectơ (@thm:fab-subgroup-free). Hai danh sách hữu hạn các vectơ sinh ra cùng một nhóm con khi và chỉ khi các hàng khác không trong các dạng chuẩn Hermite của chúng trùng nhau. Dạng chuẩn Smith không làm được điều này: nó mô tả thương $\mathbb{Z}^n / \Lambda$ sai khác đẳng cấu, và nhiều nhóm con khác nhau có các thương đẳng cấu với nhau.
+Định lý cho một dạng chuẩn cho các nhóm con của $\mathbb{Z}^n$, vì mọi nhóm con đều sinh bởi hữu hạn vectơ (@thm:fab-subgroup-free). Dạng chuẩn Smith không làm được điều này: nó mô tả thương $\mathbb{Z}^n / \Lambda$ sai khác đẳng cấu, và nhiều nhóm con khác nhau có các thương đẳng cấu với nhau.
 
 ::: example ex:pidm-hermite-circulant (Ma trận tuần hoàn)
 Lấy các hàng của ma trận tuần hoàn trong @ex:pidm-circulant. Cột $1$ có phần tử nhỏ nhất là $2$, ở hàng $2$. Đổi chỗ $R_1$ và $R_2$, rồi thực hiện $R_2 - 2R_1$ và $R_3 - 3R_1$:
@@ -82,7 +82,7 @@ for i := 0; i < r; i++ {
 r++
 ```
 
-Hàm `Div` của `math/big` làm tròn về phía $-\infty$ khi số chia dương, đó chính là phần nguyên dưới của bước 6. Các phép thử chạy hàm trên $300$ ma trận ngẫu nhiên, kiểm tra $H = UA$, $\det U = \pm 1$ và các điều kiện của @def:pidm-hermite-form, và kiểm tra phần 2 của định lý: với một $V$ khả nghịch ngẫu nhiên, các ma trận $A$ và $VA$ cho cùng một $H$.
+Hàm `Div` của `math/big` làm tròn về phía $-\infty$ khi số chia dương, đó chính là phần nguyên dưới của bước 6.
 
 ## Các lưới con của mặt phẳng
 
@@ -155,8 +155,6 @@ for i := range c {
     y[i] = q
 }
 ```
-
-Các phép thử kiểm tra @ex:pidm-system với các ma trận $P$ và $Q$ tìm được bằng tay. Trên một vài hệ khác, chúng kiểm tra rằng $x_0$ là nghiệm của hệ và rằng $A$ triệt tiêu mọi vectơ của cơ sở hạt nhân, và trên $200$ hệ ngẫu nhiên cỡ $2 \times 2$ có định thức khác không, chúng so sánh kết quả với việc tìm nghiệm bằng cách duyệt trong một hộp.
 
 ::: check chk:pidm-hermite
 1. Tìm dạng chuẩn Hermite của $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$.

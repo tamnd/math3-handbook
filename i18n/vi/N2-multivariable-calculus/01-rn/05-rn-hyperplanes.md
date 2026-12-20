@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng, mặt phẳng và siêu phẳng
 source: content/N2-multivariable-calculus/01-rn/05-rn-hyperplanes.md
-source_hash: "014b6932"
+source_hash: "5a7b31c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Dấu bằng chỉ xảy ra khi $\mathbf{x} = \mathbf{f}$.
 Đặt $s = (\mathbf{a} \cdot \mathbf{q} - b) / \lVert \mathbf{a} \rVert^2$. Khi đó $\mathbf{a} \cdot \mathbf{f} = \mathbf{a} \cdot \mathbf{q} - s \lVert \mathbf{a} \rVert^2 = b$, nên $\mathbf{f}$ nằm trong $H$, và $\lVert \mathbf{q} - \mathbf{f} \rVert = |s| \, \lVert \mathbf{a} \rVert$, đó là số hạng ở giữa của @eq:rn-distance-hyperplane. Cho $\mathbf{x}$ thuộc $H$. Khi đó $\mathbf{a} \cdot \mathbf{q} - b = \mathbf{a} \cdot (\mathbf{q} - \mathbf{x})$, và bất đẳng thức Cauchy-Schwarz cho
 $$ |\mathbf{a} \cdot \mathbf{q} - b| = |\mathbf{a} \cdot (\mathbf{q} - \mathbf{x})| \le \lVert \mathbf{a} \rVert \, \lVert \mathbf{q} - \mathbf{x} \rVert . $$
 Chia cho $\lVert \mathbf{a} \rVert$ ta được bất đẳng thức. Nếu nó là một đẳng thức và $\mathbf{q} \notin H$ thì $\mathbf{q} - \mathbf{x}$ là một bội $t\mathbf{a}$ theo trường hợp dấu bằng, và $\mathbf{a} \cdot (\mathbf{q} - t\mathbf{a}) = b$ buộc $t = s$, nên $\mathbf{x} = \mathbf{f}$. Nếu $\mathbf{q} \in H$ thì cả hai vế bằng 0 chỉ khi $\mathbf{x} = \mathbf{q} = \mathbf{f}$.
+:::
+
+::: lean prop:rn-distance-hyperplane
 :::
 
 Điểm $\mathbf{f}$ là [chân]{.idx} đường vuông góc hạ từ $\mathbf{q}$ xuống $H$, và số $|\mathbf{a} \cdot \mathbf{q} - b| / \lVert \mathbf{a} \rVert$ là khoảng cách từ $\mathbf{q}$ tới $H$. @fig:rn-distance-point-plane cho thấy hình vẽ trong mặt phẳng. Nếu $\mathbf{a}$ là một vectơ đơn vị thì khoảng cách chính là $|\mathbf{a} \cdot \mathbf{q} - b|$.

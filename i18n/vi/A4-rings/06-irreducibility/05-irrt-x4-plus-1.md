@@ -1,7 +1,7 @@
 ---
 title: Một đa thức phân tích được modulo mọi số nguyên tố
 source: content/A4-rings/06-irreducibility/05-irrt-x4-plus-1.md
-source_hash: "bc1ba0e6"
+source_hash: "7f3c1868"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $p$ là một số nguyên tố lẻ. Nếu $a$ và $b$ trong $\mathbb{F}_p$
 
 ::: proof
 Ánh xạ $s(c) = c^2$ là một đồng cấu từ nhóm $\mathbb{F}_p^\times$ các phần tử khác không vào chính nó. Hạt nhân của nó gồm các nghiệm của $x^2 - 1$, tức là $1$ và $-1$, và hai phần tử này khác nhau vì $p$ lẻ. Vậy ảnh $H$, nhóm các bình phương khác không, có $(p - 1)/2$ phần tử, và nó có chỉ số 2 trong $\mathbb{F}_p^\times$. Vậy $H$ chỉ có một lớp kề khác, là tập các phần tử không chính phương. Vì cả $a$ và $b$ đều nằm trong đó, $b = ah$ với một $h \in H$ nào đó. Khi đó $ab = a^2 h$ là tích của hai bình phương, và do đó là một bình phương.
+:::
+
+::: lean lem:irrt-squares
 :::
 
 ::: proposition prop:irrt-x4-plus-1 (Đa thức $x^4 + 1$)
@@ -40,6 +43,9 @@ $$ (x + 1)^4 + 1 = x^4 + 4x^3 + 6x^2 + 4x + 2 . $$
 3. nếu $-2 = c^2$, thì $x^4 + 1 = (x^2 - 1)^2 + 2x^2 = (x^2 + cx - 1)(x^2 - cx - 1)$.
 
 Trong mỗi trường hợp $x^4 + 1$ là tích của hai đa thức bậc hai trong $\mathbb{F}_p[x]$, nên nó khả quy.
+:::
+
+::: lean prop:irrt-x4-plus-1
 :::
 
 Chẳng hạn, modulo 3 ta có $-1 \equiv 2$, và cả hai đều không chính phương, nhưng $-2 \equiv 1 = 1^2$. Vậy $c = 1$, và

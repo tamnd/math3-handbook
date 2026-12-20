@@ -52,6 +52,9 @@ $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x
 So $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. The partial derivatives of $f$ are continuous, so $f$ is of class $C^1$ (@def:class-c1-rn), and $\nabla f = \mathbf{F}$.
 :::
 
+::: lean thm:conservative-iff-path-independent
+:::
+
 The proof of "2 implies 1" is the proof of the first fundamental theorem (@thm:ftc-first) in several variables. The potential is an integral with a variable end. @fig:li-path-independence compares a field that has path-independent line integrals with one that does not.
 
 ::: figure fig:li-path-independence {fig=n2-path-independence width=0.9}

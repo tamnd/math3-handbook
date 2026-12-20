@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức giá trị trung bình
 source: content/N2-multivariable-calculus/05-chain-rule/04-chain-mvt.md
-source_hash: "3c692ac0"
+source_hash: "f6d37e54"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ \varphi(t) = \mathbf{v} \cdot \mathbf{f}(\mathbf{a} + t(\mathbf{b} - \mathbf{
 Đây là hợp của đường đi affine, ánh xạ $\mathbf{f}$ và hàm tuyến tính $\mathbf{y} \mapsto \mathbf{v} \cdot \mathbf{y}$. Theo @thm:chain-rule-rn nó khả vi, với $\varphi'(t) = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_t)(\mathbf{b} - \mathbf{a})$, trong đó $\mathbf{x}_t = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Vế trái là $\mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{v} \rVert^2$. Ở vế phải, bất đẳng thức Cauchy-Schwarz và @eq:rn-operator-inequality cho
 $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_\tau)(\mathbf{b} - \mathbf{a}) \le \lVert \mathbf{v} \rVert \, \lVert D\mathbf{f}(\mathbf{x}_\tau) \rVert \, \lVert \mathbf{b} - \mathbf{a} \rVert \le \lVert \mathbf{v} \rVert \, M \, \lVert \mathbf{b} - \mathbf{a} \rVert . $$
 Chia cho $\lVert \mathbf{v} \rVert > 0$.
+:::
+
+::: lean thm:mean-value-inequality
 :::
 
 Cách chọn $\mathbf{v}$ là ý tưởng của chứng minh. Trong mọi thành phần của $\mathbf{f}$ theo các hướng khác nhau, thành phần theo hướng $\mathbf{f}(\mathbf{b}) - \mathbf{f}(\mathbf{a})$ mang toàn bộ thay đổi, và có thể áp dụng N1 cho hàm thực duy nhất này. Với đường tròn của @ex:chain-circle-no-mvt, $\lVert \mathbf{f}'(t) \rVert = 1$, và định lý cho $\lVert \mathbf{f}(t) - \mathbf{f}(s) \rVert \le |t - s|$: một dây cung không dài hơn cung của nó.

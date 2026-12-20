@@ -12,6 +12,9 @@ We use the interior and the closure of Chapter 2 (@def:mtop-interior, @def:mtop-
 Let $X$ be a metric space. A set $A \subseteq X$ is a **nowhere dense set** of $X$, or is **nowhere dense** in $X$, when its closure has an empty interior: $\operatorname{int} \overline{A} = \varnothing$.
 :::
 
+::: lean def:baire-nowhere-dense
+:::
+
 The name says that $A$ is dense in no ball. If $A$ were dense in a ball $B(x, r)$, each point of the ball would lie in $\overline{A}$, and the ball would lie in the interior of $\overline{A}$. The next result gives the form of the definition that the proofs of this chapter use.
 
 ::: proposition prop:baire-nowhere-dense-balls (Nowhere dense sets by balls)
@@ -26,6 +29,9 @@ Let $A$ and $A'$ be subsets of a metric space $X$.
 1. Let $\operatorname{int} \overline{A} = \varnothing$, and let $U$ be open and nonempty. Then $U \not\subseteq \overline{A}$, since otherwise $U \subseteq \operatorname{int} \overline{A}$. So $V = U \setminus \overline{A}$ is nonempty. It is open, as the intersection of $U$ with the open set $X \setminus \overline{A}$, and it misses $A$. Conversely, let $U = \operatorname{int} \overline{A}$ be nonempty, and let $V \subseteq U$ be open and nonempty. A point $x \in V$ lies in $\overline{A}$, and the open set $V$ contains a ball about $x$, so $V$ meets $A$. So no such $V$ misses $A$.
 2. A set $D$ is dense exactly when each nonempty open set meets it. The set $X \setminus \overline{A}$ meets each nonempty open set $U$ exactly when no such $U$ lies in $\overline{A}$, that is, when $\operatorname{int} \overline{A} = \varnothing$.
 3. Let $U$ be open and nonempty. By part 1 there is a nonempty open $V \subseteq U$ that misses $A$, and then a nonempty open $V' \subseteq V$ that misses $A'$. So $V'$ misses $A \cup A'$. A subset of $A$ is missed by each set that misses $A$.
+:::
+
+::: lean prop:baire-nowhere-dense-balls
 :::
 
 By induction, a finite union of nowhere dense sets is nowhere dense. A countable union need not be, as the rationals show below.
@@ -53,6 +59,9 @@ The rationals are a countable union of points, and each point is nowhere dense i
 Let $X$ be a metric space. A set $M \subseteq X$ is a **meagre set** of $X$, or is **meagre** in $X$, when it is a countable union $M = \bigcup_{n \ge 1} A_n$ of nowhere dense sets $A_n$ of $X$.
 :::
 
+::: lean def:baire-meagre
+:::
+
 A subset of a meagre set is meagre, by part 3 of @prop:baire-nowhere-dense-balls. A countable union of meagre sets is meagre, since a countable union of countable families is a countable family.
 
 ::: example ex:baire-meagre (Meagre sets)
@@ -68,6 +77,9 @@ The complement of a small set is a large set.
 Let $X$ be a metric space. A set $R \subseteq X$ is a **residual set** of $X$, or is residual in $X$, when its complement $X \setminus R$ is meagre in $X$.
 :::
 
+::: lean def:baire-residual
+:::
+
 Some books call a residual set comeagre. The irrationals form a residual set of $\mathbb{R}$, since their complement $\mathbb{Q}$ is meagre. A countable intersection of residual sets is residual, and a set that contains a residual set is residual. Residual sets have a description by dense open sets.
 
 ::: proposition prop:baire-residual-dense-open (Residual sets by dense open sets)
@@ -80,6 +92,9 @@ $$ \bigcap_n U_n = X \setminus \bigcup_n \overline{A_n} \subseteq X \setminus \b
 Conversely, let $\bigcap_n U_n \subseteq R$ with each $U_n$ open and dense. The set $F_n = X \setminus U_n$ is closed. A nonempty open set inside $F_n$ would miss the dense set $U_n$, so $F_n$ has an empty interior, and it is nowhere dense, as its own closure. Then $X \setminus R \subseteq \bigcup_n F_n$, a meagre set, so $X \setminus R$ is meagre.
 :::
 
+::: lean prop:baire-residual-dense-open
+:::
+
 ## G-delta and F-sigma sets
 
 The intersections in @prop:baire-residual-dense-open have a name. A union of open sets is open, and a finite intersection of open sets is open, but a countable intersection need not be: the intervals $(-\tfrac1n, \tfrac1n)$ have the intersection $\{0\}$.
@@ -88,8 +103,14 @@ The intersections in @prop:baire-residual-dense-open have a name. A union of ope
 A set of a metric space $X$ is a **G-delta set**, written $G_\delta$, when it is the intersection of countably many open sets of $X$.
 :::
 
+::: lean def:baire-g-delta
+:::
+
 ::: definition def:baire-f-sigma (F-sigma set)
 A set of a metric space $X$ is an **F-sigma set**, written $F_\sigma$, when it is the union of countably many closed sets of $X$.
+:::
+
+::: lean def:baire-f-sigma
 :::
 
 The letters come from Hausdorff. The letter $G$ stands for the German Gebiet, an open region, and $\delta$ for Durchschnitt, an intersection. The letter $F$ stands for the French fermé, closed, and $\sigma$ for Summe, a union. By the rules of de Morgan, a set is $G_\delta$ exactly when its complement is $F_\sigma$.

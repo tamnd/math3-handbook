@@ -9,6 +9,9 @@ A map $f \colon X \to Y$ is a **uniformly continuous map** when for each $\varep
 $$ d_Y(f(x), f(y)) < \varepsilon \quad \text{for all } x, y \in X \text{ with } d_X(x, y) < \delta . $$
 :::
 
+::: lean def:mcont-uniformly-continuous
+:::
+
 The only change from continuity is the order of the words. Continuity says: for each $x$ and each $\varepsilon$ there is a $\delta$. Uniform continuity says: for each $\varepsilon$ there is a $\delta$ that works for all $x$. For real functions on an interval this is @def:uniformly-continuous of N1. A uniformly continuous map is continuous.
 
 Two sequences show that a map is not uniformly continuous. If there are an $\varepsilon > 0$ and points $x_n, y_n$ with $d(x_n, y_n) \to 0$ and $d(f(x_n), f(y_n)) \ge \varepsilon$, then no $\delta$ serves this $\varepsilon$. On $(0, 1]$, the points $x_n = 1/n$ and $y_n = 1/(n + 1)$ show this for $1/x$, with $\varepsilon = 1$. On $\mathbb{R}$, the points $x_n = n$ and $y_n = n + 1/n$ show it for $x^2$ (@exr:mcont-square-not-uniform).
@@ -19,6 +22,9 @@ Let $K$ be a compact metric space. Each continuous map $f \colon K \to Y$ is uni
 
 ::: proof
 Suppose that $f$ is not uniformly continuous. Then some $\varepsilon > 0$ has no $\delta$, so for each $n$ there are points $x_n, y_n \in K$ with $d(x_n, y_n) < 1/n$ and $d(f(x_n), f(y_n)) \ge \varepsilon$. Since $K$ is sequentially compact (@thm:cpt-sequential-equivalence), a subsequence $x_{n_k}$ converges to a point $x \in K$. Then $d(y_{n_k}, x) \le d(y_{n_k}, x_{n_k}) + d(x_{n_k}, x) \to 0$, so $y_{n_k} \to x$ as well. By continuity at $x$, both $f(x_{n_k})$ and $f(y_{n_k})$ tend to $f(x)$. So $d(f(x_{n_k}), f(y_{n_k})) \to 0$, which contradicts $d(f(x_{n_k}), f(y_{n_k})) \ge \varepsilon$.
+:::
+
+::: lean thm:mcont-heine-cantor
 :::
 
 For $K = [a, b]$ this is the theorem of N1 (@thm:heine-cantor). @exr:mcont-heine-cantor-lebesgue gives a second proof with a Lebesgue number, closer to the proof of Heine of 1872.
@@ -33,6 +39,9 @@ $$ d_Y(f(x), f(y)) \le L\, d_X(x, y) \quad \text{for all } x, y \in X . $$
 Such an $L$ is a Lipschitz constant of $f$.
 :::
 
+::: lean def:mcont-lipschitz
+:::
+
 A Lipschitz map with the constant $L > 0$ is uniformly continuous, with $\delta = \varepsilon / L$. The examples of @sec:mcont-continuity are Lipschitz maps. The distance to a set has the constant $1$, and so does evaluation at a point of $C[a, b]$ with $d_\infty$. The integral has the constant $b - a$ for $d_\infty$ and $1$ for $d_1$. An isometry has the constant $1$. In N1, the theorem of Picard used a Lipschitz condition in one variable (@def:lipschitz).
 
 For a differentiable function $f$ on an interval with $|f'(x)| \le L$ for all $x$, the mean value theorem (@thm:mean-value) gives $|f(x) - f(y)| = |f'(\xi)|\, |x - y| \le L |x - y|$. So $\sin$ is a Lipschitz function on $\mathbb{R}$ with the constant $1$, and $x^2$ is one on $[-R, R]$ with the constant $2R$. Conversely, a differentiable Lipschitz function has $|f'| \le L$, since each difference quotient has absolute value at most $L$.
@@ -42,6 +51,9 @@ Some functions are uniformly continuous without a Lipschitz constant. The square
 ::: definition def:mcont-holder (Hölder continuous map)
 Let $0 < \alpha \le 1$. A map $f \colon X \to Y$ is **Hölder continuous** with exponent $\alpha$ when there is a number $C \ge 0$ with
 $$ d_Y(f(x), f(y)) \le C\, d_X(x, y)^\alpha \quad \text{for all } x, y \in X . $$
+:::
+
+::: lean def:mcont-holder
 :::
 
 The exponent $1$ gives the Lipschitz maps. A Hölder continuous map is uniformly continuous, with $\delta = (\varepsilon/C)^{1/\alpha}$ when $C > 0$. The exponent is at most $1$ because larger exponents give nothing new on an interval: a function with $|f(x) - f(y)| \le C|x - y|^\alpha$ and $\alpha > 1$ has derivative $0$ at each point, so it is constant.
@@ -68,6 +80,9 @@ $$ \omega_f(\delta) = \sup \{ d_Y(f(x), f(y)) : x, y \in X, \ d_X(x, y) \le \del
 Its values lie in $[0, \infty]$.
 :::
 
+::: lean def:mcont-modulus
+:::
+
 The modulus does not decrease as $\delta$ grows, and $\omega_f(0) = 0$. It describes all the properties of this section at once.
 
 ::: proposition prop:mcont-modulus (Uniform continuity by the modulus)
@@ -80,6 +95,9 @@ Let $f \colon X \to Y$.
 ::: proof
 1. Let $f$ be uniformly continuous and $\varepsilon > 0$. Choose $\delta$ as in @def:mcont-uniformly-continuous. For $\eta < \delta$, each pair with $d(x, y) \le \eta$ has $d(f(x), f(y)) < \varepsilon$, so $\omega_f(\eta) \le \varepsilon$. Conversely, let $\omega_f(\delta) \to 0$ and $\varepsilon > 0$. Choose $\delta$ with $\omega_f(\delta) < \varepsilon$. Then $d(x, y) < \delta$ gives $d(f(x), f(y)) \le \omega_f(\delta) < \varepsilon$.
 2. If $\omega_f(\delta) \le C\delta^\alpha$, take $\delta = d(x, y)$. Conversely, if $d(f(x), f(y)) \le C d(x, y)^\alpha$, then each pair with $d(x, y) \le \delta$ has $d(f(x), f(y)) \le C\delta^\alpha$.
+:::
+
+::: lean prop:mcont-modulus
 :::
 
 ::: example ex:mcont-sqrt-modulus (The modulus of the square root)

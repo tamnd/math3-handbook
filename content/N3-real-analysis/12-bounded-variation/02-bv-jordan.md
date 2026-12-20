@@ -10,6 +10,9 @@ In @fig:bv-opening the rises minus the falls give $f(3) - f(0)$. If we count the
 Let $f \in BV[a, b]$. Its **variation function** is $v(x) = V_a^x(f)$ for $a < x \le b$, with $v(a) = 0$.
 :::
 
+::: lean def:bv-variation-function
+:::
+
 By @prop:bv-additive, $v(y) - v(x) = V_x^y(f)$ for $a \le x < y \le b$. So $v$ is increasing, and it increases at least as fast as $f$ moves:
 $$ |f(y) - f(x)| \le V_x^y(f) = v(y) - v(x) . $$ {#eq:bv-variation-dominates}
 For an increasing $f$ the variation function is $f - f(a)$. For $f(x) = |x|$ on $[-1, 1]$ it is $v(x) = x + 1$, since $|x|$ falls by $1$ and then rises by $1$.
@@ -26,6 +29,9 @@ are increasing, vanish at $a$, and satisfy $f = f(a) + p - n$ and $p + n = v$.
 If $f = g - h$ with $g$ and $h$ increasing, then $V_a^b(f) \le V_a^b(g) + V_a^b(h) = g(b) - g(a) + h(b) - h(a)$, which is finite. Conversely, let $f \in BV[a, b]$ and $x < y$. By @eq:bv-variation-dominates,
 $$ 2 \big( p(y) - p(x) \big) = v(y) - v(x) + f(y) - f(x) \ge 0 , $$
 and in the same way $2 (n(y) - n(x)) = v(y) - v(x) - (f(y) - f(x)) \ge 0$. So $p$ and $n$ are increasing. The identities follow from @eq:bv-jordan, and $v(a) = 0$ gives $p(a) = n(a) = 0$.
+:::
+
+::: lean thm:bv-jordan
 :::
 
 The pair $(p, n)$ is the **Jordan decomposition** of $f$. The function $p$ is the positive variation, the total rise of $f$ up to $x$, and $n$ is the negative variation, the total fall. @fig:bv-jordan shows them for the function of the opening. The decomposition is not unique: adding the same increasing function to $p$ and $n$ gives another pair. It is the smallest pair in a sense that @exr:bv-jordan-minimal makes exact.

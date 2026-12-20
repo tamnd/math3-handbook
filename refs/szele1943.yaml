@@ -1,0 +1,10 @@
+key: szele1943
+type: article
+authors: [Tibor Szele]
+title: Kombinatorikai vizsgálatok az irányított teljes gráffal kapcsolatban
+journal: Matematikai és Fizikai Lapok
+volume: 50
+year: 1943
+pages: 223-256
+open: false
+note: "In Hungarian, with the German title Kombinatorische Untersuchungen über den gerichteten vollständigen Graphen. Shows with an average over all tournaments that some tournament on n players has at least n!/2^(n-1) Hamiltonian paths."

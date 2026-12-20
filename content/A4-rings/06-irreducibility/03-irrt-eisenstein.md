@@ -14,6 +14,9 @@ Let $f = a_n x^n + \dots + a_1 x + a_0$ in $\mathbb{Z}[x]$ have degree $n \geq 1
 3. $p^2$ does not divide $a_0$.
 :::
 
+::: lean def:irrt-eisenstein
+:::
+
 For example, $x^3 + 6x^2 - 9x + 3$ is an Eisenstein polynomial at 3, and $2x^5 - 10x + 15$ is one at 5. The polynomial $x^2 + 2x + 4$ is not one at 2, since $4$ is divisible by $2^2$.
 
 ::: theorem thm:irrt-eisenstein (Eisenstein's criterion)
@@ -34,6 +37,9 @@ Since $m \geq 1$ and $k \geq 1$, the constant terms of $\overline{g}$ and $\over
 If $f$ is primitive, then a factorization in $\mathbb{Z}[x]$ into nonunits has no constant factor except $\pm 1$, as in the proof of @thm:irrt-mod-p. So it would have two factors of degree at least 1, which we have excluded.
 :::
 
+::: lean thm:irrt-eisenstein
+:::
+
 The proof uses the third condition only at the end, and the condition is needed. The polynomial $x^2 - 4 = (x - 2)(x + 2)$ satisfies the first two conditions at the prime 2. Its factors reduce to $x$ and $x$, and $2^2$ divides $-4$.
 
 ## Two consequences
@@ -44,6 +50,9 @@ For every $n \geq 1$ and every prime $p$, the polynomial $x^n - p$ is irreducibl
 
 ::: proof
 The polynomial is an Eisenstein polynomial at $p$: the prime $p$ divides all coefficients below the top, the top coefficient is 1, and $p^2 \nmid -p$.
+:::
+
+::: lean cor:irrt-x-n-minus-p
 :::
 
 So $\mathbb{Q}[x]$ has irreducible polynomials of every degree. Over $\mathbb{C}$ only degree 1 occurs, by the fundamental theorem of algebra, and over $\mathbb{R}$ only degrees 1 and 2. The corollary also shows that $\sqrt[n]{p}$ is irrational for $n \geq 2$. A rational root of $x^n - p$ would give a factor of degree 1. The same proof works for $x^n - m$ when some prime $p$ divides $m$ and $p^2$ does not.
@@ -66,6 +75,9 @@ Let $R$ be a domain, $f \in R[x]$ and $a \in R$. Then $f(x)$ is irreducible in $
 The map $\sigma : R[x] \to R[x]$ with $\sigma(g)(x) = g(x + a)$ is a ring homomorphism, since substitution respects sums and products. The map $\tau$ with $\tau(g)(x) = g(x - a)$ is a homomorphism too, and $\sigma$ and $\tau$ are inverse to each other. So $\sigma$ is an isomorphism of rings. An isomorphism maps units to units and products to products. So it maps irreducible elements to irreducible elements, and so does its inverse.
 :::
 
+::: lean prop:irrt-shift
+:::
+
 The main example is the polynomial $\Phi_p(x) = x^{p - 1} + x^{p - 2} + \dots + x + 1 = (x^p - 1)/(x - 1)$ for a prime $p$. Its roots are the $p$th roots of unity other than $1$.
 
 ::: proposition prop:irrt-cyclotomic-prime (The polynomial $\Phi_p$)
@@ -76,6 +88,9 @@ For every prime $p$ the polynomial $\Phi_p(x) = x^{p-1} + \dots + x + 1$ is irre
 By @prop:irrt-shift it suffices to show that $\Phi_p(x + 1)$ is irreducible. From $(x - 1)\Phi_p(x) = x^p - 1$ we get $x \, \Phi_p(x + 1) = (x + 1)^p - 1$. The binomial theorem gives
 $$ \Phi_p(x + 1) = \frac{(x + 1)^p - 1}{x} = \sum_{k=1}^{p} \binom{p}{k} x^{k - 1} = x^{p-1} + \binom{p}{p-1} x^{p-2} + \dots + \binom{p}{2} x + p . $$
 The leading coefficient is 1. Every other coefficient $\binom{p}{k}$ with $1 \leq k \leq p - 1$ is divisible by $p$ (@lem:idom-binomial-mod-p), and the constant term $p$ is not divisible by $p^2$. So $\Phi_p(x + 1)$ is an Eisenstein polynomial at $p$, and it is irreducible. @fig:irrt-shift shows the case $p = 5$.
+:::
+
+::: lean prop:irrt-cyclotomic-prime
 :::
 
 ::: figure fig:irrt-shift {fig=a4-irrt-shift width=0.9}

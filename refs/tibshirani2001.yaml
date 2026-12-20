@@ -1,0 +1,11 @@
+key: tibshirani2001
+type: article
+authors: [Robert Tibshirani, Guenther Walther, Trevor Hastie]
+title: Estimating the number of clusters in a data set via the gap statistic
+journal: "Journal of the Royal Statistical Society: Series B (Statistical Methodology)"
+volume: 63
+number: 2
+year: 2001
+pages: 411-423
+doi: 10.1111/1467-9868.00293
+note: Compares the logarithm of the within-cluster sum of squares with its mean under a uniform reference distribution, and chooses the number of clusters by the gap and its standard error.

@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và khoảng cách
 source: content/N2-multivariable-calculus/01-rn/02-rn-norm.md
-source_hash: "239ea40d"
+source_hash: "154ec733"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \Big| \sum_{i=1}^{n} x_i y_i \Big| \le \sum_{i=1}^{n} |x_i y_i| \le \Big( \su
 Bất đẳng thức thứ nhất là bất đẳng thức tam giác của N1 (@thm:reals-triangle), áp dụng $n - 1$ lần. Với bất đẳng thức thứ hai, nếu $\mathbf{x} = \mathbf{0}$ hoặc $\mathbf{y} = \mathbf{0}$ thì cả hai vế bằng 0. Trong trường hợp còn lại, đặt $\mathbf{u} = \mathbf{x} / \lVert \mathbf{x} \rVert$ và $\mathbf{v} = \mathbf{y} / \lVert \mathbf{y} \rVert$, khi đó $\sum u_i^2 = \sum v_i^2 = 1$. Theo $2ab \le a^2 + b^2$ với $a = |u_i|$ và $b = |v_i|$,
 $$ \sum_{i=1}^{n} |u_i v_i| \le \sum_{i=1}^{n} \frac{u_i^2 + v_i^2}{2} = \frac{1 + 1}{2} = 1 . $$
 Vì $|x_i y_i| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert \, |u_i v_i|$, nhân với $\lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ ta được bất đẳng thức thứ hai.
+:::
+
+::: lean prop:rn-cauchy-schwarz-sums
 :::
 
 Chứng minh cũng cho biết khi nào dấu bằng xảy ra. Bước $2|u_i||v_i| \le u_i^2 + v_i^2$ là một đẳng thức chỉ khi $|u_i| = |v_i|$, và bất đẳng thức thứ nhất là một đẳng thức chỉ khi tất cả các tích $x_i y_i$ cùng dấu. Kết hợp lại, $|\mathbf{x} \cdot \mathbf{y}| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ đúng với các vectơ khác không chỉ khi $\mathbf{u} = \mathbf{v}$ hoặc $\mathbf{u} = -\mathbf{v}$, tức là khi $\mathbf{y}$ là một bội của $\mathbf{x}$. Điều này phù hợp với A1.

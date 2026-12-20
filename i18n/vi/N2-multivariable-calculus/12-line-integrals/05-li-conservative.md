@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "df076815"
+source_hash: "4ec7b26f"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ f(\mathbf{x} + h \mathbf{e}_i) - f(\mathbf{x}) = \int_{\boldsymbol{\sigma}} \
 Cho $\varepsilon > 0$. Vì $F_i$ liên tục tại $\mathbf{x}$, có $\delta \in (0, r)$ với $|F_i(\mathbf{y}) - F_i(\mathbf{x})| < \varepsilon$ khi $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$. Với $0 < |h| < \delta$ ta được
 $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x}) \Big| = \Big| \int_0^1 \big( F_i(\mathbf{x} + t h \mathbf{e}_i) - F_i(\mathbf{x}) \big) \, dt \Big| \le \varepsilon . $$
 Vậy $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. Các đạo hàm riêng của $f$ liên tục, nên $f$ thuộc lớp $C^1$ (@def:class-c1-rn), và $\nabla f = \mathbf{F}$.
+:::
+
+::: lean thm:conservative-iff-path-independent
 :::
 
 Chứng minh “2 kéo theo 1” là chứng minh của định lý cơ bản thứ nhất (@thm:ftc-first) trong nhiều biến. Hàm thế là một tích phân với một đầu thay đổi. @fig:li-path-independence so sánh một trường có tích phân đường độc lập với đường đi với một trường không có tính chất đó.

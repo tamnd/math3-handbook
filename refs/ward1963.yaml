@@ -1,0 +1,11 @@
+key: ward1963
+type: article
+authors: [Joe H. Ward Jr.]
+title: Hierarchical grouping to optimize an objective function
+journal: Journal of the American Statistical Association
+volume: 58
+number: 301
+year: 1963
+pages: 236-244
+doi: 10.1080/01621459.1963.10500845
+note: Agglomerative grouping that merges at each step the pair of groups with the least loss of an objective, with the error sum of squares as the main example, Ward linkage.

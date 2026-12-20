@@ -1,7 +1,7 @@
 ---
 title: Sự tương ứng của các iđêan
 source: content/A4-rings/02-quotient-rings/03-rquo-correspondence.md
-source_hash: "68d971a2"
+source_hash: "30b1dbd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $\varphi : R \to S$ là một đồng cấu vành.
 2. Ảnh của một nhóm con là một nhóm con. Cho $s \in S$ và $b \in \varphi(I)$, chẳng hạn $b = \varphi(a)$ với $a \in I$. Vì $\varphi$ là toàn ánh, $s = \varphi(r)$ với một $r$ nào đó, và $sb = \varphi(ra) \in \varphi(I)$. Tương tự $bs \in \varphi(I)$.
 :::
 
+::: lean prop:rquo-image-preimage
+:::
+
 Phần 2 cần $\varphi$ là toàn ánh. Phép nhúng $\mathbb{Z} \to \mathbb{Q}$ ánh xạ iđêan $2\mathbb{Z}$ tới $2\mathbb{Z}$, không phải là một iđêan của $\mathbb{Q}$, vì nó không chứa $\tfrac12 \cdot 2 = 1$.
 
 ## Định lý tương ứng
@@ -32,6 +35,9 @@ Cho $I$ là một iđêan của $R$, và cho $\pi : R \to R/I$ là ánh xạ th�
 
 ::: proof
 Theo @thm:hom-correspondence cho các nhóm cộng, $J \mapsto \pi(J)$ là một song ánh từ các nhóm con của $(R, +)$ chứa $I$ tới các nhóm con của $(R/I, +)$, với ánh xạ ngược $K \mapsto \pi^{-1}(K)$, và cả hai ánh xạ đều giữ quan hệ bao hàm. Theo @prop:rquo-image-preimage, $\pi$ ánh xạ iđêan thành iđêan, vì nó là toàn ánh, và $\pi^{-1}$ ánh xạ iđêan thành iđêan. Vậy song ánh này thu hẹp thành một song ánh giữa các iđêan.
+:::
+
+::: lean thm:rquo-correspondence
 :::
 
 ::: example ex:rquo-z12 (Các iđêan của $\mathbb{Z}/12$)
@@ -47,6 +53,9 @@ Bên trái: các iđêan $d\mathbb{Z}$ của $\mathbb{Z}$ chứa $12\mathbb{Z}$,
 ::: proposition prop:rquo-third-isomorphism (Định lý đẳng cấu thứ ba cho vành)
 Cho $I \subseteq J$ là các iđêan của $R$. Khi đó $J/I$ là một iđêan của $R/I$, và
 $$ (R/I)/(J/I) \cong R/J, \qquad (a + I) + J/I \mapsto a + J . $$
+:::
+
+::: lean prop:rquo-third-isomorphism
 :::
 
 Chứng minh là @exr:rquo-third-proof. Áp dụng @prop:rquo-universal cho ánh xạ thương $R \to R/J$, rồi áp dụng @thm:rquo-first-isomorphism. Chẳng hạn, $(\mathbb{Z}/12)/(\bar 4) \cong \mathbb{Z}/4$: rút gọn modulo 12 rồi modulo 4 cũng là rút gọn modulo 4.
@@ -74,6 +83,9 @@ $$ S/(S \cap I) \cong (S + I)/I, \qquad s + S \cap I \mapsto s + I . $$
 Tập $S + I$ chứa 1 và đóng với phép trừ. Nó đóng với phép nhân, vì
 $$ (s + a)(s' + a') = ss' + (sa' + as' + aa') $$
 với $ss' \in S$ và biểu thức trong ngoặc thuộc $I$. Cho $\psi : S \to R/I$ là $\psi(s) = s + I$, ánh xạ thương thu hẹp trên $S$. Nó là một đồng cấu vành với hạt nhân $S \cap I$, và do đó hạt nhân này là một iđêan của $S$. Ảnh của nó là tập các lớp $s + I$, và mỗi lớp $(s + a) + I$ với $a \in I$ là một trong các lớp đó. Vậy ảnh là $(S + I)/I$, và @thm:rquo-first-isomorphism cho đẳng cấu.
+:::
+
+::: lean prop:rquo-second-isomorphism
 :::
 
 ::: example ex:rquo-second-z5 (Nhìn lại $\mathbb{Z}[i]/(2 + i)$)

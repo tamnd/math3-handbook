@@ -1,7 +1,7 @@
 ---
 title: Miền iđêan chính
 source: content/A4-rings/04-factorization-domains/04-ufd-pid.md
-source_hash: "9b641422"
+source_hash: "53591517"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Chương 1 đã chỉ ra rằng mọi iđêan của $\mathbb{Z}$ đều là iđ�
 Một **miền iđêan chính**, viết tắt là PID, là một miền nguyên trong đó mọi iđêan đều là iđêan chính: mọi iđêan $I$ đều bằng $(d)$ với một $d$ nào đó thuộc $R$.
 :::
 
+::: lean def:ufd-pid
+:::
+
 ::: theorem thm:ufd-euclidean-pid (Một miền Euclid là một PID)
 Mọi miền Euclid đều là một miền iđêan chính.
 :::
 
 ::: proof
 Cho $I$ là một iđêan của miền Euclid $R$. Nếu $I = \{0\}$, thì $I = (0)$. Trong trường hợp ngược lại, chọn $d \neq 0$ thuộc $I$ có giá trị $\delta$ nhỏ nhất. Khi đó $(d) \subseteq I$. Với $a$ thuộc $I$, hãy chia: $a = qd + r$ với $r = 0$ hoặc $\delta(r) < \delta(d)$. Mà $r = a - qd$ thuộc $I$, nên $\delta(r) < \delta(d)$ sẽ mâu thuẫn với cách chọn $d$. Vậy $r = 0$ và $a \in (d)$. Do đó $I = (d)$.
+:::
+
+::: lean thm:ufd-euclidean-pid
 :::
 
 Vậy $\mathbb{Z}$, $F[x]$ và $\mathbb{Z}[i]$ là các miền iđêan chính. Mỗi iđêan được sinh bởi một phần tử khác không bất kỳ có cỡ nhỏ nhất của nó: số nguyên dương nhỏ nhất, một đa thức có bậc nhỏ nhất, một số nguyên Gauss có chuẩn nhỏ nhất.
@@ -42,6 +48,9 @@ Cho $R$ là một PID, và cho $a$ và $b$ là các phần tử của $R$. Gọi
 Vì $d \in (a, b)$, nên $d = sa + tb$ với một $s$ và $t$ nào đó. Vì $a \in (d)$ và $b \in (d)$, nên $d$ chia hết $a$ và $b$. Nếu $c$ chia hết $a$ và $b$, thì $c$ chia hết $sa + tb = d$.
 :::
 
+::: lean prop:ufd-pid-bezout
+:::
+
 Vậy “$\gcd(a, b) = 1$” có nghĩa là $(a, b) = R$: một tổ hợp $sa + tb$ nào đó bằng $1$. Các phần tử $a$ và $b$ như vậy được gọi là [[coprime|nguyên tố cùng nhau]], như trong F1.
 
 ## Phần tử bất khả quy trong một PID
@@ -56,6 +65,9 @@ Cho $R$ là một PID và $p$ là một phần tử bất khả quy của $R$. K
 Vì $p$ không khả nghịch, nên $(p) \neq R$. Cho $J$ là một iđêan với $(p) \subseteq J \subseteq R$. Khi đó $J = (d)$ với một $d$ nào đó, và $p \in (d)$, nên $p = dc$. Vì $p$ bất khả quy, $d$ hoặc $c$ khả nghịch. Nếu $d$ khả nghịch, thì $J = R$. Nếu $c$ khả nghịch, thì $d = c^{-1}p$ và $J = (p)$. Vậy $(p)$ là tối đại. Theo @prop:rquo-maximal-is-prime nó là nguyên tố, nên $p$ nguyên tố theo @prop:ufd-prime-ideal, và $R/(p)$ là một trường theo @thm:rquo-prime-maximal.
 :::
 
+::: lean prop:ufd-pid-irreducible-maximal
+:::
+
 Vậy trong một PID, với các phần tử, các từ “bất khả quy” và “nguyên tố” có cùng nghĩa, và các iđêan $(p)$ với $p$ bất khả quy là tối đại. @exr:ufd-pid-prime-maximal chỉ ra rằng mọi iđêan nguyên tố khác không của một PID đều có dạng này. Với các đa thức, điều này cho kết quả sau.
 
 ::: corollary cor:ufd-polynomial-field (Các iđêan của F[x])
@@ -64,6 +76,9 @@ Cho $F$ là một trường. Khi đó $F[x]$ là một PID. Các iđêan nguyên
 
 ::: proof
 $F[x]$ là miền Euclid, nên nó là một PID theo @thm:ufd-euclidean-pid. Một iđêan khác không $(f)$ là nguyên tố khi và chỉ khi $f$ là một phần tử nguyên tố (@prop:ufd-prime-ideal), và điều này xảy ra khi và chỉ khi $f$ bất khả quy, theo @prop:ufd-prime-irreducible và @prop:ufd-pid-irreducible-maximal. Khi đó $(f)$ là tối đại. Các phần tử sinh của $(f)$ là các phần tử liên kết $cf$ với $c \neq 0$, và đúng một trong số chúng là đơn khởi.
+:::
+
+::: lean cor:ufd-polynomial-field
 :::
 
 Điều này khớp với @prop:rquo-irreducible-maximal, mệnh đề đã cho thấy $F[x]/(f)$ là một trường khi và chỉ khi $f$ bất khả quy.

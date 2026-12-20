@@ -1,7 +1,7 @@
 ---
 title: Phân tích nguyên sơ
 source: content/A4-rings/11-noetherian-rings/07-noeth-primary.md
-source_hash: "d2ef6d02"
+source_hash: "eaf07880"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ vì một số là bội của $360$ khi và chỉ khi nó là bội của $8$, 
 Một iđêan $Q \neq R$ của một vành $R$ là một **iđêan nguyên sơ** nếu $ab \in Q$ và $a \notin Q$ kéo theo $b^n \in Q$ với một $n \geq 1$ nào đó.
 :::
 
+::: lean def:noeth-primary
+:::
+
 Một iđêan nguyên tố là nguyên sơ, với $n = 1$. Nói cách khác, $Q$ là nguyên sơ khi và chỉ khi $Q \neq R$ và mọi ước của không của $R/Q$ đều lũy linh. Lớp của $b$ là một ước của không của $R/Q$ khi $ab \in Q$ với một $a \notin Q$ nào đó, và nó lũy linh khi $b^n \in Q$.
 
 *Căn* của một iđêan $I$ là tập
@@ -28,6 +31,9 @@ Nếu $Q$ là một iđêan nguyên sơ, thì $\sqrt{Q}$ là một iđêan nguy�
 
 ::: proof
 Đặt $P = \sqrt{Q}$. Nếu $a^m \in Q$ và $b^n \in Q$, thì mỗi hạng tử $\binom{m+n}{k} a^k b^{m+n-k}$ của $(a + b)^{m+n}$ có $k \geq m$ hoặc $m + n - k \geq n$, nên nó nằm trong $Q$. Do đó $a + b \in P$, và $(ra)^m = r^m a^m \in Q$ cho $ra \in P$. Ngoài ra $-a \in P$, nên $P$ là một iđêan. Nó khác $R$, vì $1 \notin Q$. Cho $ab \in P$ với $a \notin P$. Khi đó $a^n b^n \in Q$ với một $n$ nào đó, và $a^n \notin Q$. Vậy $(b^n)^k \in Q$ với một $k$ nào đó, vì $Q$ nguyên sơ, và $b \in P$. Vậy $P$ là nguyên tố. Một iđêan nguyên tố $P'$ chứa $Q$ thì chứa $P$: nếu $a^n \in Q \subseteq P'$, thì $a \in P'$.
+:::
+
+::: lean prop:noeth-primary-radical
 :::
 
 Nếu $\sqrt{Q} = P$, ta nói $Q$ là *$P$-nguyên sơ*. Trong $\mathbb{Z}$, các iđêan nguyên sơ là các iđêan của ví dụ mở đầu.
@@ -69,6 +75,9 @@ Gọi một iđêan $J \neq R$ là *bất khả quy* nếu $J = K \cap L$ với 
 Thứ nhất, mọi iđêan $I \neq R$ là giao của hữu hạn iđêan bất khả quy. Cho $\mathcal{S}$ là tập các iđêan $I \neq R$ không có tính chất này, và giả sử nó khác rỗng. Theo @thm:noeth-equivalent, nó có một phần tử tối đại $I$. Khi đó $I$ không bất khả quy, nên $I = K \cap L$ với $K \neq I$ và $L \neq I$. Cả hai đều chứa thực sự $I$, và không iđêan nào bằng $R$, vì $I = K \cap R$ sẽ cho $I = K$. Theo tính tối đại, $K$ và $L$ không nằm trong $\mathcal{S}$. Vậy mỗi iđêan là giao hữu hạn của các iđêan bất khả quy, và $I$ cũng vậy, mâu thuẫn.
 
 Thứ hai, mọi iđêan bất khả quy $Q$ là nguyên sơ. Các iđêan của $\bar R = R/Q$ tương ứng với các iđêan của $R$ chứa $Q$, và phép tương ứng của @thm:rquo-correspondence giữ nguyên quan hệ bao hàm, nên nó giữ nguyên phép giao. Vậy iđêan không của $\bar R$ là bất khả quy, và $\bar R$ là vành Noether theo @prop:noeth-quotient. Ta chứng minh mọi ước của không $b$ của $\bar R$ đều lũy linh. Cho $ab = 0$ với $a \neq 0$. Các linh hóa tử $\operatorname{Ann}(b^k) = \{ r : r b^k = 0 \}$ là các iđêan, và chúng tạo thành một dây chuyền tăng. Dây chuyền này dừng, nên $\operatorname{Ann}(b^n) = \operatorname{Ann}(b^{n+1})$ với một $n$ nào đó. Cho $y \in (a) \cap (b^n)$, chẳng hạn $y = ra = s b^n$. Khi đó $yb = rab = 0$, nên $s b^{n+1} = 0$, và $s \in \operatorname{Ann}(b^{n+1}) = \operatorname{Ann}(b^n)$. Vậy $y = s b^n = 0$, và $(a) \cap (b^n) = 0$. Vì $0$ bất khả quy và $(a) \neq 0$, ta được $(b^n) = 0$. Vậy $b$ lũy linh, và $Q$ là nguyên sơ.
+:::
+
+::: lean thm:noeth-lasker-noether
 :::
 
 Lasker chứng minh định lý cho các vành đa thức năm 1905 [@lasker1905]. Noether tìm ra chứng minh này cho mọi vành có điều kiện dây chuyền năm 1921 [@noether1921].

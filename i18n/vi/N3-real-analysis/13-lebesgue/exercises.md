@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/13-lebesgue/exercises.md
-source_hash: "313fe945"
+source_hash: "14a30553"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Trong Mathlib, độ dài của các tập con của $\mathbb{R}$ là độ đo 
 2. tập các số vô tỉ trong $[0, 1]$ có độ đo $1$.
 
 Dùng `Set.countable_range`, `Set.Countable.measure_zero`, `MeasureTheory.measure_sdiff_null` và `Real.volume_Icc`.
+:::
+
+::: lean exr:leb-lean
 :::
 
 ::: exercise exr:leb-bad-length {level=3}

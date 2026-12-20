@@ -59,6 +59,9 @@ On $\mathbb{N} = \{1, 2, 3, \dots\}$ let $d(m, n) = |1/m - 1/n|$.
 In Mathlib, `CompleteSpace X` says that each Cauchy sequence of `X` converges, and `IsComplete s` says the same for a set `s`. Prove in Lean that a closed set `s` of a complete metric space is complete, with `IsClosed.isComplete`, and that the subtype of `s` is a complete space, with `IsClosed.completeSpace_coe`. Then show that `Set.Icc (0 : ℝ) 1` is complete.
 :::
 
+::: lean exr:cmpl-closed-lean
+:::
+
 ::: exercise exr:cmpl-hensel-compute {level=2 compute=true}
 1. Write a program for @alg:cmpl-hensel, and compute the first 20 digits in base 5 of both square roots of $-1$ in $\mathbb{Q}_5$.
 2. Check that the two digit strings add up, digit by digit with carries, to $0$ modulo $5^{20}$.

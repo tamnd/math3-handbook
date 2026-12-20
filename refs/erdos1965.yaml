@@ -1,0 +1,10 @@
+key: erdos1965
+type: inproceedings
+authors: [Paul Erdős]
+title: Extremal problems in number theory
+venue: "Theory of Numbers (Proceedings of Symposia in Pure Mathematics 8)"
+publisher: American Mathematical Society
+year: 1965
+pages: 181-189
+open: false
+note: Proves with a random multiplier modulo a prime that every set of n nonzero integers has a sum-free subset of more than n/3 elements.

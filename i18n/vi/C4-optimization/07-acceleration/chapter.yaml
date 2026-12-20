@@ -1,0 +1,9 @@
+title: "Tăng tốc Nesterov"
+budget: 28
+concepts: [heavy-ball-method, momentum-coefficient, lower-complexity-bound, accelerated-gradient-method, lyapunov-function-algorithm, estimate-sequence, adaptive-restart]
+figures: [c4-nest-opening, c4-nest-heavy-ball, c4-nest-spectral, c4-nest-lower-bound, c4-nest-rates, c4-nest-counts, c4-nest-ripples, c4-nest-restart, c4-nest-chebyshev]
+sources: [polyak1964, nemirovski1983, nesterov1983, nesterov2018, beck2009, lessard2016, su2016, odonoghue2015, devolder2014, polyak1987, beck2017, nocedal2006]
+source: content/C4-optimization/07-acceleration/chapter.yaml
+source_hash: "00431c03"
+translator: agent
+reviewed_by: ""

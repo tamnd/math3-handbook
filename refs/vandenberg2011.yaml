@@ -1,0 +1,14 @@
+key: vandenberg2011
+type: article
+authors: [Benno van den Berg, Richard Garner]
+last_names: [van den Berg, Garner]
+title: Types are weak ω-groupoids
+venue: Proceedings of the London Mathematical Society
+volume: 102
+number: 2
+pages: 370-394
+year: 2011
+doi: 10.1112/plms/pdq026
+url: https://arxiv.org/abs/0812.0298
+open: true
+note: Proves that each type of intensional Martin-Löf type theory, with its iterated identity types, carries the structure of a weak ω-groupoid, independently of Lumsdaine.

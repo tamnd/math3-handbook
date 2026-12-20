@@ -29,6 +29,9 @@ Let $U_0 = \{ x \in X : (x, 0) \in V_0 \}$. It is open, it contains $a$, and we 
 The set of invertible operators is open (@prop:bder-inverse-operators), and $x \mapsto D_2 F(x, g(x))$ is continuous. So, after we make $U_0$ smaller, $D_2 F(x, g(x))$ is invertible for $x \in U_0$. The chain rule applied to $F(x, g(x)) = 0$ gives $D_1 F(x, g(x)) + D_2 F(x, g(x)) \, Dg(x) = 0$, which is @eq:bder-implicit-derivative.
 :::
 
+::: lean thm:bder-implicit-function
+:::
+
 The formula for $Dg$ is what one gets by differentiating $F(x, g(x)) = 0$ and solving for $Dg$. The theorem guarantees that $g$ exists and is $C^1$, so the computation is legitimate. For the unit circle $F(x, y) = x^2 + y^2 - 1$ the formula gives $g'(x) = -x/y$. @fig:bder-implicit shows the two cases of the hypothesis.
 
 ::: figure fig:bder-implicit {fig=n3-bder-implicit width=0.5}

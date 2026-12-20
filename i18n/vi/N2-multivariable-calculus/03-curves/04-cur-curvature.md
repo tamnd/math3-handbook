@@ -1,7 +1,7 @@
 ---
 title: Độ cong
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "18b6155e"
+source_hash: "8a436e89"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị lớp $
 
 ::: definition def:curvature (Độ cong)
 **Độ cong** của một đường cong tốc độ đơn vị $\boldsymbol{\beta}$ lớp $C^2$ là $\kappa(s) = \lVert \boldsymbol{\beta}''(s) \rVert = \lVert \mathbf{T}'(s) \rVert$. Độ cong của một đường cong chính quy $\boldsymbol{\gamma}$ lớp $C^2$ tại $t$ là độ cong của tham số hóa lại theo độ dài cung của nó (@thm:arc-length-parametrization) tại điểm $s(t)$.
+:::
+
+::: lean def:curvature
 :::
 
 Hai tham số hóa tốc độ đơn vị sai khác nhau bởi $s \mapsto \pm s + c$, nên chúng có cùng $\boldsymbol{\beta}''$ nếu không kể thứ tự các điểm, và độ cong không phụ thuộc vào cách chọn. Nếu ta đảo hướng, $\mathbf{T}$ đổi dấu nhưng $\lVert \mathbf{T}' \rVert$ thì không.

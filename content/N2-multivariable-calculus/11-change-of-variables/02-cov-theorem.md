@@ -29,6 +29,9 @@ Let $U$ and $V$ be open sets in $\mathbb{R}^n$, let $\boldsymbol{\Phi} \colon U 
 $$ \int_{\boldsymbol{\Phi}(D)} f = \int_D (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$ {#eq:cov-formula}
 :::
 
+::: lean thm:change-of-variables
+:::
+
 In two variables, with $\boldsymbol{\Phi}(u, v) = (x, y)$, the formula reads
 $$ \iint_{\boldsymbol{\Phi}(D)} f(x, y) \, dx \, dy = \iint_D f\big( x(u, v), y(u, v) \big) \left| \frac{\partial(x, y)}{\partial(u, v)} \right| du \, dv . $$
 To use it: write the old variables as functions of the new ones, find the region $D$ of new variables that maps onto the region of integration, and replace $dx \, dy$ by $|\partial(x, y)/\partial(u, v)| \, du \, dv$.

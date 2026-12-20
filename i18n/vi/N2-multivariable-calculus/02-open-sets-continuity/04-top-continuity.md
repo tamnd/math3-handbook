@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và tính liên tục
 source: content/N2-multivariable-calculus/02-open-sets-continuity/04-top-continuity.md
-source_hash: "f498c1d5"
+source_hash: "11eceb4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Chứng minh tiêu chuẩn dãy của N1 (@thm:sequential-criterion) vẫn đún
 
 ::: proposition prop:top-sequential-criterion (Tiêu chuẩn dãy trong $\mathbb{R}^n$)
 Hàm $\mathbf{f} \colon D \to \mathbb{R}^m$ liên tục tại $\mathbf{a} \in D$ khi và chỉ khi $\mathbf{f}(\mathbf{x}_k) \to \mathbf{f}(\mathbf{a})$ với mỗi dãy $(\mathbf{x}_k)$ trong $D$ có $\mathbf{x}_k \to \mathbf{a}$. Tương tự, $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$ khi và chỉ khi $\mathbf{f}(\mathbf{x}_k) \to \mathbf{L}$ với mỗi dãy trong $D \setminus \{\mathbf{a}\}$ hội tụ tới $\mathbf{a}$.
+:::
+
+::: lean prop:top-sequential-criterion
 :::
 
 ::: proposition prop:top-continuity-rules (Xây dựng các hàm liên tục)

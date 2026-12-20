@@ -1,0 +1,12 @@
+key: tate1966
+type: article
+authors: [John Tate]
+title: Endomorphisms of abelian varieties over finite fields
+journal: Inventiones Mathematicae
+volume: 2
+number: 2
+year: 1966
+pages: 134-144
+doi: 10.1007/BF01404549
+open: false
+note: Proves that for abelian varieties over a finite field the homomorphisms, tensored with the l-adic integers, are the Galois-equivariant maps of the Tate modules. For elliptic curves over F_q it follows that two curves are isogenous over F_q exactly when they have the same number of points.

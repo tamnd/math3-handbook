@@ -37,6 +37,9 @@ $$ \psi'(t) = -k t^{-k-1} f(t\mathbf{x}) + t^{-k} \, \nabla f(t\mathbf{x}) \cdot
 By @prop:zero-derivative-constant, $\psi$ is constant on $(0, \infty)$, so $\psi(t) = \psi(1) = f(\mathbf{x})$, that is, $f(t\mathbf{x}) = t^k f(\mathbf{x})$.
 :::
 
+::: lean prop:euler-homogeneous
+:::
+
 ::: example ex:chain-cobb-douglas (Euler's identity in economics)
 For $F(K, L) = K^{\alpha} L^{1 - \alpha}$ of degree 1, @eq:chain-euler reads
 $$ K \frac{\partial F}{\partial K} + L \frac{\partial F}{\partial L} = F(K, L) . $$

@@ -1,0 +1,12 @@
+key: levin1974
+type: article
+authors: [Leonid A. Levin]
+last_names: [Levin]
+title: Laws of information conservation (nongrowth) and aspects of the foundation of probability theory
+journal: Problems of Information Transmission
+volume: 10
+number: 3
+year: 1974
+pages: 206-210
+open: false
+note: Introduces, independently of Chaitin, the complexity of strings with respect to machines with a prefix-free set of programs, and proves that algorithmic information does not grow under computable maps.

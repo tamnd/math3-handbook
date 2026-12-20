@@ -1,7 +1,7 @@
 ---
 title: Thể tích của quả cầu trong n chiều
 source: content/N2-multivariable-calculus/11-change-of-variables/05-cov-ball.md
-source_hash: "d5ee1775"
+source_hash: "eb07e673"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \omega_n = \iint_D \omega_{n-2} \big( 1 - \lVert \mathbf{z} \rVert^2 \big)^{(
 Trong tọa độ cực (@thm:polar-integral) với $\lVert \mathbf{z} \rVert = r$,
 $$ \omega_n = \omega_{n-2} \int_0^{2\pi} \int_0^1 (1 - r^2)^{(n-2)/2} \, r \, dr \, d\theta = \omega_{n-2} \cdot 2\pi \Big[ -\frac{(1 - r^2)^{n/2}}{n} \Big]_0^1 = \frac{2\pi}{n} \, \omega_{n-2} . $$
 Với $n = 2k$ chẵn, áp dụng công thức truy hồi $k - 1$ lần, xuống đến $\omega_2 = \pi$: $\omega_{2k} = \frac{2\pi}{2k} \cdot \frac{2\pi}{2k - 2} \cdots \frac{2\pi}{4} \cdot \pi = \frac{\pi^k}{k!}$. Với $n = 2k + 1$ lẻ, đi xuống đến $\omega_1 = 2$: $\omega_{2k+1} = \frac{2\pi}{2k+1} \cdots \frac{2\pi}{3} \cdot 2 = \frac{2^{k+1} \pi^k}{3 \cdot 5 \cdots (2k+1)}$.
+:::
+
+::: lean thm:volume-ball
 :::
 
 Với $n = 3$, công thức truy hồi cho $\omega_3 = \frac{2\pi}{3} \cdot 2 = \frac43 \pi$, giá trị trong @ex:cov-ball-volume. Hai công thức trên là một công thức duy nhất khi dùng hàm gamma của N1 (@def:gamma-function): $\omega_n = \pi^{n/2} / \Gamma\big( \frac{n}{2} + 1 \big)$ với mọi $n$, vì $\Gamma(k + 1) = k!$ và $\Gamma(\frac12) = \sqrt\pi$. @exr:cov-ball-recursion yêu cầu bạn kiểm tra điều này.

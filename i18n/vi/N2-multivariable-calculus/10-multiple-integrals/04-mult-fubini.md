@@ -1,7 +1,7 @@
 ---
 title: Định lý Fubini trên một hộp
 source: content/N2-multivariable-calculus/10-multiple-integrals/04-mult-fubini.md
-source_hash: "acbb4fcb"
+source_hash: "8a36a139"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ L(f, P) \le L(F, P_A) \le U(F, P_A) \le U(f, P) . $$ {#eq:mult-fubini-chain}
 Vì $f$ khả tích, với mỗi $\varepsilon > 0$ có một phân hoạch $P$ với $U(f, P) - L(f, P) < \varepsilon$, và khi đó $U(F, P_A) - L(F, P_A) < \varepsilon$. Vậy $F$ khả tích theo @prop:mult-riemann-criterion. Cả $\int_A F$ và $\int_{A \times B} f$ đều nằm giữa $L(f, P)$ và $U(f, P)$, nên chúng khác nhau ít hơn $\varepsilon$, và chúng bằng nhau.
 
 Bây giờ cho $f$ liên tục. Khi đó $f$ khả tích trên $A \times B$, và mỗi hàm $\mathbf{y} \mapsto f(\mathbf{x}, \mathbf{y})$ liên tục trên $B$, nên khả tích, theo @thm:continuous-integrable-box. Theo @thm:uniform-continuity-rn, với mỗi $\varepsilon > 0$ có một $\delta > 0$ với $|f(\mathbf{x}, \mathbf{y}) - f(\mathbf{x}', \mathbf{y})| < \varepsilon$ khi $\lVert \mathbf{x} - \mathbf{x}' \rVert < \delta$, vì hai điểm cách nhau một khoảng $\lVert \mathbf{x} - \mathbf{x}' \rVert$. Khi đó $|F(\mathbf{x}) - F(\mathbf{x}')| \le \varepsilon \, v(B)$ theo @thm:mult-integral-properties, nên $F$ liên tục. Chứng minh cho thứ tự kia cũng vậy, với vai trò của $\mathbf{x}$ và $\mathbf{y}$ đổi cho nhau.
+:::
+
+::: lean thm:fubini-box
 :::
 
 Các tích phân ở vế phải của @eq:mult-fubini là các **tích phân lặp**. Ta thường bỏ ngoặc và viết $\int_a^b \int_c^d f(x, y) \, dy \, dx$; tích phân bên trong thuộc về cặp bên trong $\int_c^d \dots dy$. Áp dụng lặp đi lặp lại, định lý đưa mỗi tích phân của một hàm liên tục trên một hộp về $n$ tích phân một biến.

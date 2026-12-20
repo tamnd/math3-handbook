@@ -1,7 +1,7 @@
 ---
 title: Các tập con liên thông của đường thẳng
 source: content/N3-real-analysis/06-connectedness/02-mcon-intervals.md
-source_hash: "4862f420"
+source_hash: "42ba3349"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Tập $S$ chứa $a$ và bị chặn trên bởi $b$, nên nó có một cận t
 Cả hai trường hợp đều không thể xảy ra, nên $I$ không có phép tách nào.
 :::
 
+::: lean thm:mcon-intervals
+:::
+
 ::: figure fig:mcon-supremum-proof {fig=n3-mcon-supremum-proof width=0.85}
 Hai trường hợp của chứng minh. Đoạn đậm từ $a$ tới $s$ là tập $S$, tập này nằm trong $U$. Trên: nếu $s \in U$, một khoảng quanh $s$ nằm trong $U$, và $S$ vượt quá $s$. Dưới: nếu $s \in V$, một khoảng quanh $s$ nằm trong $V$ và giao với $S$.
 :::
@@ -44,6 +47,9 @@ Cho $X$ là một không gian mêtric liên thông và cho $f \colon X \to \math
 Giả sử $f$ không nhận giá trị $c$. Các tập
 $$ U = f^{-1}\big( (-\infty, c) \big) , \qquad V = f^{-1}\big( (c, \infty) \big) $$
 là mở theo @thm:mcont-open-preimage, chúng rời nhau, và chúng phủ $X$. Một trong hai tập chứa $x$ và tập kia chứa $y$, trừ khi $c = f(x)$ hoặc $c = f(y)$, và khi đó $c$ là một giá trị của $f$. Vậy $(U, V)$ là một phép tách của $X$, điều này không thể xảy ra.
+:::
+
+::: lean cor:mcon-ivt
 :::
 
 Với $X = [a, b]$, tập liên thông theo @thm:mcon-intervals, đây là @thm:intermediate-value của N1. Phần việc của chứng minh trong N1 giờ nằm trong định lý về các khoảng, và bản thân hệ quả là một lập luận ngắn với nghịch ảnh.

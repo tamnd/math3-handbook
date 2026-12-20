@@ -1,0 +1,12 @@
+key: szekely1997
+type: article
+authors: [László A. Székely]
+title: Crossing Numbers and Hard Erdős Problems in Discrete Geometry
+journal: Combinatorics, Probability and Computing
+volume: 6
+number: 3
+year: 1997
+pages: 353-358
+doi: 10.1017/S0963548397002976
+open: false
+note: Derives the theorem of Szemerédi and Trotter, the bound n^(4/3) for unit distances and the bound n^(4/5) for distinct distances from the crossing lemma.

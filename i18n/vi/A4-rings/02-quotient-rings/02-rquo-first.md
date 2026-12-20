@@ -1,7 +1,7 @@
 ---
 title: Định lý đẳng cấu thứ nhất
 source: content/A4-rings/02-quotient-rings/02-rquo-first.md
-source_hash: "7bf451f4"
+source_hash: "8d4ee528"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \bar\varphi(\bar a \bar b) = \bar\varphi(\overline{ab}) = \varphi(ab) = \varp
 Quy tắc ấn định giá trị của $\bar\varphi$ trên mỗi lớp, nên $\bar\varphi$ là ánh xạ duy nhất như vậy.
 :::
 
+::: lean prop:rquo-universal
+:::
+
 Nói bằng lời: một đồng cấu triệt tiêu $I$ thì phân tích qua $R/I$. Đẳng thức $\bar\varphi \circ \pi = \varphi$ là một tam giác các ánh xạ, và @fig:rquo-first-iso vẽ tam giác này.
 
 ## Định lý
@@ -32,6 +35,9 @@ là một đẳng cấu vành.
 
 ::: proof
 Hạt nhân là một iđêan theo @thm:rng-kernel-ideal. Ảnh chứa $\varphi(1) = 1$, và đóng với phép trừ và phép nhân, vì $\varphi(a) - \varphi(b) = \varphi(a - b)$ và $\varphi(a)\varphi(b) = \varphi(ab)$. Vậy nó là một vành con theo @prop:rng-subring-test. Theo @prop:rquo-universal với $I = \ker\varphi$, ánh xạ $\bar\varphi$ là một đồng cấu vành, và nó là toàn ánh lên $\varphi(R)$. Nó là đơn ánh, vì $\bar\varphi(a + \ker\varphi) = 0$ nghĩa là $a \in \ker\varphi$, tức là $a + \ker\varphi$ là lớp không. Một đồng cấu vành song ánh là một [[ring-isomorphism|đẳng cấu vành]].
+:::
+
+::: lean thm:rquo-first-isomorphism
 :::
 
 Đây là @thm:hom-first-isomorphism cho các nhóm cộng, thêm một dòng về các tích. Để đồng nhất một thương $R/I$, hãy tìm một đồng cấu $\varphi$ từ $R$ vào một vành đã biết, tìm ảnh của nó, và chứng minh rằng hạt nhân của nó đúng bằng $I$. Bao hàm $I \subseteq \ker\varphi$ thường chỉ là một phép kiểm tra trên các phần tử sinh của $I$. Bao hàm còn lại cần một lập luận, và phép chia có dư thường cung cấp lập luận đó.

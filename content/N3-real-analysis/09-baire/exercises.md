@@ -78,6 +78,9 @@ State these facts in Lean 4 with Mathlib. Mathlib writes `Dense s`, `IsOpen s` a
 4. The uniform boundedness principle, part 1 of @thm:baire-uniform-boundedness.
 :::
 
+::: lean exr:baire-lean
+:::
+
 ::: exercise exr:baire-hamel {level=3}
 A Hamel basis of a vector space $V$ is a set $B$ such that each vector of $V$ is a finite linear combination of the vectors of $B$ in exactly one way.
 

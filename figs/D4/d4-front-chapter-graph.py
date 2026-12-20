@@ -84,7 +84,7 @@ ALT = ("Twelve boxes, one for each chapter, arranged as a tree that grows downwa
        "Chapter 1 has arrows to Chapters 2, 3, 5, 6 and 10 in the second row. Chapter 3 has an arrow to Chapter 4, "
        "and Chapter 10 an arrow to Chapter 11, in the third row. Chapter 4 has arrows to Chapters 7 and 8 in the "
        "fourth row, and Chapter 8 has arrows to Chapters 9 and 12 in the bottom row; the arrow to Chapter 12 is "
-       "dashed. Each box names its part on a second line, and the boxes of each part share a colour.")
+       "dashed. Each box names its part on a second line, and the boxes of each part share a color.")
 
 
 @figure("d4-front-chapter-graph", size=(FULL, 2.75), alt=ALT)

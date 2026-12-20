@@ -1,7 +1,7 @@
 ---
 title: Định lý tổng quát
 source: content/N2-multivariable-calculus/13-green/04-green-general.md
-source_hash: "e71259ef"
+source_hash: "6a82ed8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho đến giờ, miền có trước, rồi mới đến biên của nó. Trong
 
 ::: definition def:simple-closed-curve (Đường cong đóng đơn)
 Một **đường cong đóng đơn** là một đường cong $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ với $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ và là đơn ánh trên $[a, b)$.
+:::
+
+::: lean def:simple-closed-curve
 :::
 
 Một đường tròn, biên của một hình chữ nhật và biên của một đa giác lồi là các đường cong đóng đơn. Một hình số tám là một đường cong đóng nhưng không phải là đường cong đóng đơn, vì nó đi qua tâm của nó hai lần.

@@ -1,0 +1,12 @@
+key: erdos1964
+type: article
+authors: [Paul Erdős]
+title: On a combinatorial problem. II
+journal: Acta Mathematica Academiae Scientiarum Hungaricae
+volume: 15
+number: 3-4
+year: 1964
+pages: 445-447
+doi: 10.1007/BF01897152
+open: false
+note: Proves with a random family of k-subsets of about k^2 points that m(k) is at most a constant times k^2 2^k.

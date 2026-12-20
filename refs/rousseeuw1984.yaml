@@ -1,0 +1,12 @@
+key: rousseeuw1984
+type: article
+authors: [Peter J. Rousseeuw]
+title: Least Median of Squares Regression
+journal: Journal of the American Statistical Association
+volume: 79
+number: 388
+year: 1984
+pages: 871-880
+doi: 10.1080/01621459.1984.10477105
+open: false
+note: The least median of squares and the least trimmed squares estimators of regression, with a breakdown point near one half.

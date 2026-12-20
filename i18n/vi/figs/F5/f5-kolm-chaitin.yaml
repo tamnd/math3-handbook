@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-kolm-chaitin.py in Vietnamese.
+'$\text{more than half}$': '$\text{hơn một nửa}$'
+'$T \text{ proves } C(x) > L \text{ only here}$': '$T \text{ chỉ chứng minh } C(x) > L \text{ ở đây}$'
+'$\text{true, unprovable in } T$': '$\text{đúng, không chứng minh được trong } T$'

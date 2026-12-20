@@ -136,3 +136,6 @@ In Mathlib, `polynomialFunctions s` is the subalgebra of the continuous function
 
 Use `exists_polynomial_near_of_continuousOn` for part 1. For part 2, use `ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints` and `polynomialFunctions_separatesPoints`, as in @thm:sw-stone-weierstrass.
 :::
+
+::: lean exr:sw-lean
+:::

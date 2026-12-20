@@ -1,0 +1,11 @@
+key: li2019
+type: book
+authors: [Ming Li, Paul Vitányi]
+last_names: [Li, Vitányi]
+title: "An Introduction to Kolmogorov Complexity and Its Applications"
+edition: "4"
+publisher: Springer
+year: 2019
+doi: 10.1007/978-3-030-11298-1
+open: false
+note: The standard reference on Kolmogorov complexity, with plain and prefix-free complexity, randomness of strings and sequences, the halting probability, and the incompressibility method for lower bounds.

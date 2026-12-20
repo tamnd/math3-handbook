@@ -14,6 +14,9 @@ $$ U(f, P) - L(f, P) = \sum_R \big( M_R(f) - m_R(f) \big) v(R) \le \varepsilon \
 by @lem:mult-volume-sum. Partitions with small sub-boxes exist: cut each side into $k$ equal pieces, with $k$ so large that $\operatorname{diam} Q / k < \delta$. Since $\varepsilon$ is arbitrary, $f$ is integrable by @prop:mult-riemann-criterion.
 :::
 
+::: lean thm:continuous-integrable-box
+:::
+
 The proof gives more than integrability. Each Riemann sum $S$ for $P$ and the integral both lie between $L(f, P)$ and $U(f, P)$, so
 $$ \Big| S - \int_Q f \Big| \le \varepsilon \, v(Q) $$ {#eq:mult-riemann-sum-error}
 as soon as all sub-boxes have diameter less than $\delta$. In words: for a continuous function, Riemann sums converge to the integral as the sub-boxes shrink, whatever points we choose in them. @sec:mult-cubature uses this to compute integrals.

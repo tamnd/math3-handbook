@@ -26,12 +26,18 @@ lie in $A_{\mathbb{R}}$, since $A$ is closed under conjugation. If $f(x) \ne f(y
 Let $h = u + iv \in C(K, \mathbb{C})$ with $u$ and $v$ real, and let $\varepsilon > 0$. Choose $a, b \in A_{\mathbb{R}}$ with $\lVert u - a \rVert_\infty < \varepsilon/2$ and $\lVert v - b \rVert_\infty < \varepsilon/2$. Then $a + ib \in A$, and $\lVert h - (a + ib) \rVert_\infty \le \lVert u - a \rVert_\infty + \lVert v - b \rVert_\infty < \varepsilon$.
 :::
 
+::: lean thm:sw-complex
+:::
+
 ## Trigonometric polynomials
 
 ::: definition def:sw-trigonometric-polynomial (Trigonometric polynomial)
 A **trigonometric polynomial** of degree at most $n$ is a function
 $$ P(\theta) = \sum_{k=-n}^{n} c_k e^{ik\theta} \qquad (\theta \in \mathbb{R}) $$
 with complex coefficients $c_k$. With $e^{ik\theta} = \cos k\theta + i \sin k\theta$, it is also $a_0 + \sum_{k=1}^{n} (a_k \cos k\theta + b_k \sin k\theta)$, and $P$ is real exactly when the $a_k$ and $b_k$ are real.
+:::
+
+::: lean def:sw-trigonometric-polynomial
 :::
 
 Each trigonometric polynomial has the period $2\pi$. A function $f \colon \mathbb{R} \to \mathbb{C}$ with the period $2\pi$ defines a function $F$ on the circle by $F(e^{i\theta}) = f(\theta)$. If $f$ is continuous, so is $F$. To see this, let $C$ be a closed set of $\mathbb{C}$. The set $F^{-1}(C)$ is the image of the compact set $\{ \theta \in [0, 2\pi] : f(\theta) \in C \}$ under the continuous map $\theta \mapsto e^{i\theta}$. So it is compact by @thm:mcont-compact-image, hence closed, and $F$ is continuous.

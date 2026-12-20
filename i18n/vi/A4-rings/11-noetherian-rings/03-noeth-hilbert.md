@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ sở Hilbert
 source: content/A4-rings/11-noetherian-rings/03-noeth-hilbert.md
-source_hash: "05625f69"
+source_hash: "674a8e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Mỗi $L_d(I)$ là một iđêan của $R$, và $L_0(I) \subseteq L_1(I) \subset
 
 ::: proof
 Cho $a, b \in L_d(I)$ và $r \in R$. Nếu $a$ và $b$ khác $0$, chọn $f, g \in I$ bậc $d$ có hệ số cao nhất là $a$ và $b$. Đa thức $f - g$ nằm trong $I$, và hệ số của $x^d$ trong nó là $a - b$. Nếu $a - b \neq 0$, thì $f - g$ có bậc $d$ và hệ số cao nhất $a - b$, nên $a - b \in L_d(I)$. Nếu $a - b = 0$, thì cũng có $a - b \in L_d(I)$. Các trường hợp $a = 0$ hoặc $b = 0$ cũng vậy, với $0$ thay cho $f$ hoặc $g$. Tương tự, $rf \in I$ có hệ số của $x^d$ là $ra$, nên $ra \in L_d(I)$. Vậy $L_d(I)$ là một iđêan. Nếu $f \in I$ có bậc $d$ và hệ số cao nhất $a$, thì $xf \in I$ có bậc $d + 1$ và cùng hệ số cao nhất. Vậy $L_d(I) \subseteq L_{d+1}(I)$.
+:::
+
+::: lean lem:noeth-leading
 :::
 
 ::: example ex:noeth-leading (Hệ số cao nhất trong các số nguyên)
@@ -45,6 +48,9 @@ $$ g = f - x^{e - d} (r_1 f_{d,1} + \dots + r_k f_{d,k}) $$
 nằm trong $I$. Đa thức bị trừ có bậc không quá $e$, và hệ số của $x^e$ trong nó là $r_1 c_1 + \dots + r_k c_k = a$. Vậy hạng tử $a x^e$ triệt tiêu, và $g$ bằng $0$ hoặc có bậc nhỏ hơn $e$. Theo giả thiết quy nạp, $g \in J$. Vậy $f = g + x^{e - d}(\dots)$ nằm trong $J$. Do đó $I = J$ hữu hạn sinh.
 :::
 
+::: lean thm:noeth-hilbert-basis
+:::
+
 Trong @ex:noeth-leading, ta có thể lấy $N = 2$, và chứng minh trả lại các phần tử sinh $4$, $2x + 2$ và $x^2 + 3$. Chứng minh cho thấy nhiều hơn phát biểu. Nếu mọi iđêan của $R$ có không quá $s$ phần tử sinh, chứng minh không chặn được số phần tử sinh của một iđêan của $R[x]$: ta được $k_0 + \dots + k_N$ phần tử sinh, và $N$ phụ thuộc vào $I$.
 
 Chứng minh không phải là một phép dựng. Nó không cho biết cách tìm $N$ hay các đa thức $f_{d,j}$ từ một mô tả vô hạn cho trước của $I$. Trên một trường, cơ sở Gröbner và thuật toán Buchberger làm cho nó trở nên kiến thiết. Kệ tính toán trình bày chúng, và @sec:noeth-dickson đi bước đầu tiên.
@@ -57,6 +63,9 @@ Nếu $R$ là vành Noether, thì $R[x_1, \dots, x_n]$ cũng vậy. Đặc biệ
 
 ::: proof
 Vành $R[x_1, \dots, x_n]$ là $R[x_1, \dots, x_{n-1}][x_n]$, một vành đa thức một biến trên một vành đa thức $n - 1$ biến. Dùng @thm:noeth-hilbert-basis và quy nạp theo $n$. Các trường và $\mathbb{Z}$ là vành Noether theo @prop:noeth-pid, và các thương là vành Noether theo @prop:noeth-quotient.
+:::
+
+::: lean cor:noeth-polynomials
 :::
 
 Các vành thu được từ một vành Noether $R$ bằng cách ghép thêm hữu hạn phần tử thuộc loại này. Cho $S$ là một vành có một đồng cấu $R \to S$, và cho $s_1, \dots, s_n \in S$ sao cho mọi phần tử của $S$ là một đa thức theo $s_1, \dots, s_n$ với hệ số trong ảnh của $R$. Ta nói $S$ là một *đại số hữu hạn sinh* trên $R$. Đồng cấu $R[x_1, \dots, x_n] \to S$ gửi $x_i$ tới $s_i$ là toàn ánh, nên $S$ là một thương của $R[x_1, \dots, x_n]$, và $S$ là vành Noether.

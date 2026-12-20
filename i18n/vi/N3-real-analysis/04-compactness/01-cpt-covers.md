@@ -1,7 +1,7 @@
 ---
 title: Phủ mở và tập compact
 source: content/N3-real-analysis/04-compactness/01-cpt-covers.md
-source_hash: "0352c98c"
+source_hash: "47725f69"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một tập được phủ bởi một họ tập khi mỗi điểm của nó n�
 Cho $A$ là một tập con của một không gian mêtric $X$. Một họ $\mathcal{U} = (U_i)_{i \in I}$ các tập mở của $X$ là một **phủ mở** của $A$ khi $A \subseteq \bigcup_{i \in I} U_i$. Một **phủ con** của $\mathcal{U}$ là một họ con $(U_i)_{i \in J}$, với $J \subseteq I$, vẫn còn là một phủ mở của $A$. Phủ con là hữu hạn khi $J$ hữu hạn.
 :::
 
+::: lean def:cpt-open-cover
+:::
+
 Tập chỉ số $I$ có thể hữu hạn, đếm được hoặc không đếm được. Các khoảng $(x - 1, x + 1)$, mỗi khoảng cho một $x \in \mathbb{R}$, tạo thành một phủ mở của $\mathbb{R}$ đánh chỉ số bởi $\mathbb{R}$. Các khoảng $(n - 1, n + 1)$ với $n \in \mathbb{Z}$ tạo thành một phủ con, và nó đếm được. Không họ con hữu hạn nào phủ $\mathbb{R}$, vì một hợp hữu hạn các khoảng bị chặn là bị chặn.
 
 ::: definition def:cpt-compact (Tập compact)
 Một tập con $K$ của một không gian mêtric $X$ là một **tập compact**, hay là **compact**, khi mỗi phủ mở của $K$ có một phủ con hữu hạn. Không gian mêtric $X$ là compact khi nó là một tập compact của chính nó.
+:::
+
+::: lean def:cpt-compact
 :::
 
 Định nghĩa đòi hỏi một phủ con hữu hạn của mỗi phủ mở. Để chỉ ra $K$ không compact, chỉ cần một phủ mở không có phủ con hữu hạn. Để chỉ ra $K$ compact, ta phải xử lý mọi phủ mở cùng một lúc.
@@ -45,6 +51,9 @@ Nếu $K$ rỗng, không có gì để chứng minh. Ngược lại, cố địn
 Về tính đóng, lấy một điểm $x \notin K$ và đặt $U_n = \{ y \in X : d(y, x) > 1/n \}$. Mỗi $U_n$ là mở: nếu $d(y, x) > 1/n$, bất đẳng thức tam giác đặt hình cầu $B(y, d(y, x) - 1/n)$ vào trong $U_n$. Mỗi $y \in K$ khác $x$, nên $d(y, x) > 0$ và $y \in U_n$ khi $n$ lớn. Vậy các tập $U_n$ phủ $K$. Chúng lớn dần theo $n$, nên một phủ con hữu hạn cho $K \subseteq U_N$ với một $N$. Khi đó hình cầu $B(x, 1/N)$ không giao $K$. Vậy phần bù của $K$ là mở, và $K$ đóng.
 :::
 
+::: lean prop:cpt-closed-bounded
+:::
+
 Chiều ngược lại nói chung không đúng. Trong phần 3 của @ex:cpt-first-examples, không gian $\mathbb{N}$ với mêtric rời rạc là đóng trong chính nó và bị chặn, vì mọi khoảng cách đều không quá 1, nhưng nó không compact. @sec:cpt-totally-bounded đưa ra một tập đóng bị chặn của $\ell^2$ không compact, và cũng có những tập như vậy trong $\ell^1$, $\ell^\infty$ và $C[0, 1]$. Trong $\mathbb{R}^m$ chiều ngược lại đúng, và đây là định lý Heine và Borel trong @sec:cpt-heine-borel.
 
 ::: proposition prop:cpt-closed-subset (Tập con đóng của tập compact)
@@ -53,6 +62,9 @@ Cho $K$ là một tập compact của một không gian mêtric $X$, và cho $F 
 
 ::: proof
 Cho $\mathcal{U}$ là một phủ mở của $F$. Phần bù $X \setminus F$ là mở, và thêm nó vào $\mathcal{U}$ cho một phủ mở của $X$, do đó của $K$. Một phủ con hữu hạn của $K$ phủ $F$. Nó có thể chứa $X \setminus F$, tập không có điểm nào của $F$, nên sau khi bỏ nó đi, hữu hạn phần tử còn lại của $\mathcal{U}$ phủ $F$.
+:::
+
+::: lean prop:cpt-closed-subset
 :::
 
 ## Tính compact không phụ thuộc vào không gian lớn hơn
@@ -65,6 +77,9 @@ Cho $K$ là một tập con của một không gian mêtric $X$. Khi đó $K$ l�
 
 ::: proof
 Theo @prop:mtop-relatively-open, các tập mở của không gian $K$ là các tập $U \cap K$ với $U$ mở trong $X$. Giả sử $K$ compact trong $X$, và cho $(V_i)$ là một phủ của $K$ bởi các tập mở của $K$. Viết $V_i = U_i \cap K$ với $U_i$ mở trong $X$. Các tập $U_i$ tạo thành một phủ mở của $K$ trong $X$, nên hữu hạn tập trong số đó phủ $K$, và các $V_i$ tương ứng phủ $K$. Chiều còn lại là cùng lập luận đó đọc ngược lại: từ một phủ mở $(U_i)$ trong $X$, chuyển sang phủ $(U_i \cap K)$ của không gian $K$.
+:::
+
+::: lean prop:cpt-intrinsic
 :::
 
 Vậy một tập compact của $X$ tự nó là một không gian mêtric compact, và một không gian mêtric compact là compact trong mỗi không gian chứa nó với cùng các khoảng cách. Theo @prop:cpt-closed-bounded, khi đó nó đóng trong mỗi không gian như vậy. So sánh với phần 1 của @thm:cmpl-closed-subspace, phần này nói điều tương tự cho các không gian đầy đủ. Tính đầy đủ không đủ để làm cho một tập compact, vì $\mathbb{R}$ đầy đủ và không compact. Ngược lại, tính compact cho tính đầy đủ, như các mục tiếp theo cho thấy.

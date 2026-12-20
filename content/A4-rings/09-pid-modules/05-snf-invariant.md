@@ -22,6 +22,9 @@ If $d_i$ is a unit, then $(d_i) = R$ and $R/(d_i) = 0$, so we leave these summan
 In @thm:snf-structure the elements $d_1, \dots, d_t$, each up to a unit, are the **invariant factors of a module** $M$, and the integer $s$ is the *rank* of $M$.
 :::
 
+::: lean def:snf-invariant-factors
+:::
+
 Over $\mathbb{Z}$ we take the $d_i$ positive, and these are the invariant factors of an abelian group in A3 (@def:fab-invariant-factors). Over $F[x]$ we take them monic. For the module $V_A$ of a matrix they are the invariant factors of A2 (@def:rcf-invariant-factors) that are not $1$, as Chapter 10 shows. If $M$ is free, the rank of $M$ agrees with the rank of a free module (@def:modh-rank), since then $t = 0$ by @thm:snf-uniqueness.
 
 ::: example ex:snf-structure (Modules in invariant factor form)

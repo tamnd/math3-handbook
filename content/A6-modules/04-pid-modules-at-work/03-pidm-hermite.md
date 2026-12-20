@@ -4,7 +4,7 @@ title: The Hermite normal form
 
 ## Row moves only
 
-The Smith normal form uses moves on rows and on columns. Row moves keep the subgroup spanned by the rows: if $H = UA$ with $U$ invertible over $\mathbb{Z}$, each row of $H$ is an integer combination of the rows of $A$, and each row of $A = U^{-1}H$ is an integer combination of the rows of $H$. With row moves only we cannot reach a diagonal matrix in general, but we can reach a staircase, and with one more rule the staircase is unique. A2 met the staircase over $F[x]$ in @sec:rcf-smith, and Chapter 8 of A4 used an unreduced one to find orders in @alg:modh-quotient-order.
+The Smith normal form uses moves on rows and on columns. Row moves keep the subgroup spanned by the rows: if $H = UA$ with $U$ invertible over $\mathbb{Z}$, each row of $H$ is an integer combination of the rows of $A$, and each row of $A = U^{-1}H$ is an integer combination of the rows of $H$. With row moves only we cannot reach a diagonal matrix in general, but we can reach a staircase, and with one more rule the staircase is unique.
 
 ::: definition def:pidm-hermite-form (Hermite normal form)
 An $m \times n$ integer matrix $H$ is in **Hermite normal form** when, for some $r \geq 0$:
@@ -15,7 +15,7 @@ An $m \times n$ integer matrix $H$ is in **Hermite normal form** when, for some 
 4. above each pivot the entries are reduced: $0 \leq h_{k j_i} < h_{i j_i}$ for $k < i$.
 :::
 
-Conditions 1 and 2 make a staircase, so the entries below each pivot are $0$. The integer $r$ is the rank of $H$, and the nonzero rows are linearly independent. Over a field, the same conditions with the pivots equal to $1$ give the reduced row echelon form of A1. Over $\mathbb{Z}$ a pivot cannot be made $1$ by row moves in general, and condition 4 replaces "the entries above a pivot are $0$" by "they are remainders modulo the pivot".
+Conditions 1 and 2 make a staircase, so the entries below each pivot are $0$. The integer $r$ is the rank of $H$, and the nonzero rows are linearly independent. Over $\mathbb{Z}$ a pivot cannot be made $1$ by row moves in general, and condition 4 replaces "the entries above a pivot are $0$" by "they are remainders modulo the pivot".
 
 ::: theorem thm:pidm-hermite (The Hermite normal form)
 Let $A$ be an $m \times n$ integer matrix.
@@ -34,7 +34,7 @@ Now let $H'$ be a second matrix in Hermite normal form with rows $h'_i$ that spa
 If $B = VA$, the rows of $A$ and of $B$ span the same $\Lambda$, so they have the same Hermite normal form. Conversely, if $UA = H = U'B$, then $B = U'^{-1}UA$.
 :::
 
-The theorem gives a normal form for subgroups of $\mathbb{Z}^n$, since every subgroup is spanned by finitely many vectors (@thm:fab-subgroup-free). Two finite lists of vectors span the same subgroup exactly when the nonzero rows of their Hermite normal forms agree. The Smith normal form cannot do this: it describes the quotient $\mathbb{Z}^n / \Lambda$ up to isomorphism, and many different subgroups have isomorphic quotients.
+The theorem gives a normal form for subgroups of $\mathbb{Z}^n$, since every subgroup is spanned by finitely many vectors (@thm:fab-subgroup-free). The Smith normal form cannot do this: it describes the quotient $\mathbb{Z}^n / \Lambda$ up to isomorphism, and many different subgroups have isomorphic quotients.
 
 ::: example ex:pidm-hermite-circulant (The circulant)
 Take the rows of the circulant of @ex:pidm-circulant. Column $1$ has least entry $2$ in row $2$. Swap $R_1$ and $R_2$, then $R_2 - 2R_1$ and $R_3 - 3R_1$:
@@ -78,7 +78,7 @@ for i := 0; i < r; i++ {
 r++
 ```
 
-The function `Div` of `math/big` rounds toward $-\infty$ when the divisor is positive, which is the floor of step 6. The tests run the function on $300$ random matrices, check $H = UA$, $\det U = \pm 1$ and the conditions of @def:pidm-hermite-form, and check part 2 of the theorem: for a random invertible $V$, the matrices $A$ and $VA$ give the same $H$.
+The function `Div` of `math/big` rounds toward $-\infty$ when the divisor is positive, which is the floor of step 6.
 
 ## Sublattices of the plane
 
@@ -151,8 +151,6 @@ for i := range c {
     y[i] = q
 }
 ```
-
-The tests check @ex:pidm-system with the matrices $P$ and $Q$ found by hand. On a few more systems they check that $x_0$ solves the system and that $A$ kills each vector of the kernel basis, and on $200$ random systems of size $2 \times 2$ with nonzero determinant they compare the answer with a search for solutions in a box.
 
 ::: check chk:pidm-hermite
 1. Find the Hermite normal form of $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$.

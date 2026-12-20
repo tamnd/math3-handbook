@@ -10,6 +10,9 @@ In $\mathbb{Z}$, if $3a = 3b$ then $a = b$: we may cancel the factor $3$. In $\m
 An **integral domain** is a commutative ring $R$ with $1 \neq 0$ that has no zero divisors. So for all $a$ and $b$ in $R$, if $ab = 0$ then $a = 0$ or $b = 0$.
 :::
 
+::: lean def:idom-domain
+:::
+
 We often say domain for short, as Chapter 2 did. The condition $1 \neq 0$ rules out the zero ring, in the same way as the number $1$ is not a prime. Equivalently, by @thm:rquo-prime-maximal, a commutative ring $R$ is a domain exactly when its ideal $(0)$ is a [[prime-ideal|prime ideal]].
 
 ::: example ex:idom-domains (Domains and rings that are not domains)
@@ -35,6 +38,9 @@ Let $R$ be a commutative ring with $1 \neq 0$. Then $R$ is a domain exactly when
 Let $R$ be a domain, and let $ac = bc$ with $c \neq 0$. Then $(a - b)c = 0$, so $a - b = 0$, and $a = b$. Conversely, let cancellation hold, and let $ab = 0$ with $a \neq 0$. Then $ba = 0 \cdot a$, and cancellation of $a$ gives $b = 0$.
 :::
 
+::: lean prop:idom-cancellation
+:::
+
 In other words, $R$ is a domain exactly when the map $x \mapsto cx$ from $R$ to $R$ is one to one for each $c \neq 0$. @fig:idom-cancellation shows this map for $c = 3$ in $\mathbb{Z}/6$ and in $\mathbb{Z}/7$.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
@@ -49,6 +55,9 @@ Let $n \geq 2$. The ring $\mathbb{Z}/n$ is a domain exactly when $n$ is prime.
 If $n = ab$ with $1 < a, b < n$, then $a \neq 0$ and $b \neq 0$ in $\mathbb{Z}/n$, but $ab = 0$. So $\mathbb{Z}/n$ is not a domain. Let $n = p$ be prime, and let $ab = 0$ in $\mathbb{Z}/p$. Then $p$ divides the integer $ab$, so $p$ divides $a$ or $b$ by Euclid's lemma (@thm:euclid-lemma). So $a = 0$ or $b = 0$ in $\mathbb{Z}/p$.
 :::
 
+::: lean prop:idom-zn-domain
+:::
+
 Chapter 2 proved more: $\mathbb{Z}/p$ is a field (@cor:rquo-zn-field). The next theorem explains why this must be so. A finite domain has no room for elements without an inverse.
 
 ::: theorem thm:idom-finite-domain-field (A finite domain is a field)
@@ -57,6 +66,9 @@ Every finite integral domain is a field.
 
 ::: proof
 Let $R$ be a finite domain, and let $a \neq 0$ in $R$. The map $x \mapsto ax$ from $R$ to $R$ is one to one by @prop:idom-cancellation. A one to one map from a finite set to itself is onto. So there is an $x$ with $ax = 1$, and $xa = 1$ too, since $R$ is commutative. So every nonzero element is a unit, and $R$ is a field.
+:::
+
+::: lean thm:idom-finite-domain-field
 :::
 
 This is @exr:rng-finite-domain of Chapter 1. The proof does not find the inverse: it shows only that the inverse exists. In $\mathbb{Z}/7$ the map $x \mapsto 3x$ of @fig:idom-cancellation hits $1$ at $x = 5$, so $3^{-1} = 5$. The word "finite" is needed: $\mathbb{Z}$ and $F[x]$ are infinite domains that are not fields.
@@ -77,6 +89,9 @@ Let $R$ be a domain, and let $f \in R[x]$ be a nonzero polynomial of degree $n$.
 
 ::: proof
 First, for each $r$ in $R$ there is a $q$ in $R[x]$ with $f(x) = (x - r)q(x) + f(r)$. Indeed $f(x) - f(r)$ is a sum of terms $a_k(x^k - r^k)$, and $x^k - r^k = (x - r)(x^{k-1} + x^{k-2}r + \dots + r^{k-1})$. We prove the claim by induction on $n$. For $n = 0$, $f$ is a nonzero constant, with no root. Let $n \geq 1$, and let $r$ be a root. Then $f = (x - r)q$, and $\deg q = n - 1$ by the degree rule. If $s \neq r$ is another root, then $(s - r)q(s) = 0$ with $s - r \neq 0$, so $q(s) = 0$. By induction $q$ has at most $n - 1$ roots, so $f$ has at most $n$.
+:::
+
+::: lean prop:idom-roots
 :::
 
 @sec:idom-frobenius uses this to find the elements that the Frobenius map fixes.

@@ -9,6 +9,9 @@ Let $\mathbf{r}$ be a parametrized surface with the parameter domain $D$. The **
 $$ \mathbf{N}(u, v) = \mathbf{r}_u(u, v) \times \mathbf{r}_v(u, v) . $$
 :::
 
+::: lean def:normal-vector
+:::
+
 By @prop:cross-orthogonal the vector $\mathbf{N}$ is orthogonal to $\mathbf{r}_u$ and to $\mathbf{r}_v$, and its length is the area of the parallelogram on $\mathbf{r}_u$ and $\mathbf{r}_v$. The same proposition says that $\mathbf{N} = \mathbf{0}$ exactly when $\mathbf{r}_u$ and $\mathbf{r}_v$ are parallel, that is, when one of them is a multiple of the other. In coordinates,
 $$ \mathbf{N} = \big( y_u z_v - z_u y_v, \ z_u x_v - x_u z_v, \ x_u y_v - y_u x_v \big) . $$ {#eq:surf-normal-coordinates}
 Each coordinate is a $2 \times 2$ determinant of two rows of the Jacobian matrix of $\mathbf{r}$, so $\mathbf{N} \ne \mathbf{0}$ exactly when this $3 \times 2$ matrix has rank 2.

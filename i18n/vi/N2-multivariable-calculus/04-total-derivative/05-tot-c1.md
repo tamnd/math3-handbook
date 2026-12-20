@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm riêng liên tục
 source: content/N2-multivariable-calculus/04-total-derivative/05-tot-c1.md
-source_hash: "538f5595"
+source_hash: "dcccd848"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:class-c1-rn (Lớp $C^1$)
 Một ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ trên $U$, hay là một **ánh xạ khả vi liên tục**, nếu mọi đạo hàm riêng $\partial_j f_i$ tồn tại tại mọi điểm của $U$ và liên tục trên $U$. Ta viết $C^1(U)$ cho tập các ánh xạ này.
+:::
+
+::: lean def:class-c1-rn
 :::
 
 ::: theorem thm:c1-implies-differentiable (Đạo hàm riêng liên tục cho đạo hàm)

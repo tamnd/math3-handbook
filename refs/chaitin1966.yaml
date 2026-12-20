@@ -1,0 +1,13 @@
+key: chaitin1966
+type: article
+authors: [Gregory J. Chaitin]
+last_names: [Chaitin]
+title: On the length of programs for computing finite binary sequences
+journal: Journal of the ACM
+volume: 13
+number: 4
+year: 1966
+pages: 547-569
+doi: 10.1145/321356.321363
+open: false
+note: Defines the complexity of a binary string by the length of the shortest program of a Turing machine that prints it, and studies the strings of maximal complexity.

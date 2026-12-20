@@ -18,12 +18,18 @@ For $a$ and $b$ in $R$, $b \mid a$ exactly when $(a) \subseteq (b)$.
 If $a = bc$, then each multiple $ra = (rc)b$ of $a$ is a multiple of $b$, so $(a) \subseteq (b)$. Conversely, if $(a) \subseteq (b)$, then $a \in (b)$, so $a = cb$ for some $c$.
 :::
 
+::: lean prop:ufd-divides-ideal
+:::
+
 So a divisor gives a larger ideal. In $\mathbb{Z}$, $2 \mid 6$ and $(6) \subseteq (2)$: the multiples of 6 are among the multiples of 2. The inclusion is the wrong way round at first sight, so read it as "$(6)$ is a smaller set".
 
 ## Associates
 
 ::: definition def:ufd-associates (Associates)
 Two elements $a$ and $b$ of $R$ are **associates**, written $a \sim b$, when $a = ub$ for a unit $u$ of $R$.
+:::
+
+::: lean def:ufd-associates
 :::
 
 The relation $\sim$ is an equivalence relation, since the units form a group. Associates divide each other: $a = ub$ and $b = u^{-1}a$.
@@ -34,6 +40,9 @@ For $a$ and $b$ in a domain $R$, the following are equivalent: $a \sim b$; $a \m
 
 ::: proof
 We showed that associates divide each other, and by @prop:ufd-divides-ideal the second and third conditions are the same. Suppose that $a = bc$ and $b = ad$. Then $a = adc$. If $a = 0$, then $b = ad = 0$ and $a = 1 \cdot b$. If $a \neq 0$, cancellation gives $dc = 1$, so $c$ is a unit and $a \sim b$.
+:::
+
+::: lean prop:ufd-associates-ideal
 :::
 
 The proof uses cancellation. In a ring with zero divisors two generators of one ideal need not be associates, but such rings do not appear in this chapter.
@@ -54,6 +63,9 @@ In each of these rings we pick a normal form for each class of associates: the p
 
 ::: definition def:ufd-gcd (Greatest common divisor)
 Let $a$ and $b$ be elements of $R$. An element $d$ of $R$ is a **greatest common divisor** of $a$ and $b$ when $d \mid a$ and $d \mid b$, and every common divisor $c$ of $a$ and $b$ divides $d$.
+:::
+
+::: lean def:ufd-gcd
 :::
 
 "Greatest" here means "greatest for divisibility", not "greatest in size". If $d$ and $d'$ are both greatest common divisors, then $d \mid d'$ and $d' \mid d$, so $d \sim d'$ by @prop:ufd-associates-ideal. So a gcd is unique up to associates, and we write $\gcd(a, b)$ for any one of them. In $\mathbb{Z}$, $\gcd(12, 18)$ is $6$ or $-6$, and F1 picks the positive one.

@@ -19,6 +19,9 @@ and the map $\mu \mapsto p(\mu)$ is continuous. If $d(f(x, \mu), f(x, \nu)) \le 
 The fixed point $p(\mu)$ exists by @thm:cmap-banach. Apply @eq:cmap-distance-bound to the contraction $f(\cdot, \mu)$ at the point $x = p(\nu)$. Since $p(\nu) = f(p(\nu), \nu)$, the distance $d(x, f(x, \mu))$ is the numerator of @eq:cmap-parameter. As $\mu \to \nu$, this numerator tends to $0$ by condition 2, so $p(\mu) \to p(\nu)$. The last claim follows from @eq:cmap-parameter.
 :::
 
+::: lean prop:cmap-parameter
+:::
+
 The proposition needs one constant $L$ for all parameters. Without it the fixed point can jump. On $[0, 1]$, the map $x \mapsto \mu x$ has the fixed point $0$ for $0 \le \mu < 1$, and every point is fixed for $\mu = 1$.
 
 ## Initial values and right sides

@@ -1,7 +1,7 @@
 ---
 title: Các tập có độ đo không
 source: content/N3-real-analysis/13-lebesgue/01-leb-measure-zero.md
-source_hash: "780050ef"
+source_hash: "3067cd14"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một tập $A \subseteq \mathbb{R}$ có **độ đo không** nếu với mỗi 
 $$ A \subseteq \bigcup_{k \ge 1} I_k \qquad \text{và} \qquad \sum_{k \ge 1} |I_k| < \varepsilon . $$
 :::
 
+::: lean def:leb-measure-zero
+:::
+
 Danh sách các khoảng có thể hữu hạn hoặc vô hạn. Một tập con của một tập có độ đo không cũng có độ đo không, vì cùng các khoảng đó phủ nó. Một điểm $c$ có độ đo không: khoảng $(c - \varepsilon/3, c + \varepsilon/3)$ phủ nó. Các khoảng đóng hoặc nửa mở cũng cho cùng một khái niệm (@exr:leb-interval-kinds).
 
 ::: proposition prop:leb-countable-union (Hợp đếm được)
@@ -25,6 +28,9 @@ Nếu mỗi tập $A_1, A_2, \dots$ có độ đo không, thì hợp $A = \bigcu
 
 ::: proof
 Cho $\varepsilon > 0$. Với mỗi $n$, chọn các khoảng mở $I_{n, 1}, I_{n, 2}, \dots$ phủ $A_n$ với tổng độ dài nhỏ hơn $\varepsilon / 2^{n}$. Gộp lại, các khoảng này tạo thành một họ đếm được, vì $\mathbb{N} \times \mathbb{N}$ đếm được. Chúng phủ $A$, và tổng mọi độ dài của chúng nhỏ hơn $\sum_n \varepsilon / 2^n = \varepsilon$. Một tập đếm được là một hợp đếm được của các điểm, và mỗi điểm có độ đo không.
+:::
+
+::: lean prop:leb-countable-union
 :::
 
 Vậy tập các số hữu tỉ có độ đo không, mặc dù nó trù mật trong $\mathbb{R}$. Đây là phủ của @fig:leb-opening. Các tập không đếm được cũng có thể có độ đo không.
@@ -47,6 +53,9 @@ Theo định lý Heine-Borel (@thm:cpt-heine-borel), khoảng $[a, b]$ compact, 
 Cho $m \ge 2$. Có một khoảng $(c, d)$ của phủ chứa $a$, nên $c < a < d$. Nếu $d > b$, khoảng này có độ dài lớn hơn $b - a$. Nếu không thì $a < d \le b$, và các điểm của $[d, b]$ không nằm trong $(c, d)$. Vậy $m - 1$ khoảng còn lại phủ $[d, b]$, và theo giả thiết quy nạp, tổng độ dài của chúng ít nhất là $b - d$. Tổng cộng ít nhất là $(d - c) + (b - d) > b - a$.
 
 Nếu $[a, b]$ có độ đo không, sẽ tồn tại một phủ có tổng độ dài nhỏ hơn $b - a$. Bất đẳng thức loại trừ điều đó.
+:::
+
+::: lean thm:leb-interval-not-null
 :::
 
 Một tập có độ đo không không chứa khoảng nào có độ dài dương, nên nó không có điểm trong. Điều ngược lại sai: tập các số vô tỉ trong $[0, 1]$ không có điểm trong, nhưng nó không có độ đo không. Nếu nó có, hợp của nó với các số hữu tỉ của $[0, 1]$ sẽ có độ đo không, mà hợp này là $[0, 1]$.

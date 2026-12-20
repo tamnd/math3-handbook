@@ -3112,3 +3112,162 @@
     vi: phương pháp Levenberg-Marquardt
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [gauss-newton-method, trust-region-method]
+# Chapter 2 Linear models in practice
+- id: basis-expansion
+  term:
+    en: basis expansion
+  forms:
+    en: [basis expansions]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [linear-regression-model, design-matrix]
+- id: regression-spline
+  term:
+    en: regression spline
+  forms:
+    en: [regression splines]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [basis-expansion, cubic-spline]
+- id: b-spline-basis
+  term:
+    en: B-spline basis
+  forms:
+    en: [B-splines, B-spline]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [regression-spline]
+- id: interaction-term
+  term:
+    en: interaction term
+  forms:
+    en: [interaction terms]
+  home: C5/02-linear-models/04-linm-categorical
+  prerequisites: [indicator-regressor, interaction-effect]
+- id: huber-loss
+  term:
+    en: Huber loss
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [convex-function, least-squares-estimator]
+- id: m-estimator
+  term:
+    en: M-estimator
+  forms:
+    en: [M-estimators, M-estimation]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [huber-loss]
+- id: iteratively-reweighted-least-squares
+  term:
+    en: iteratively reweighted least squares
+  forms:
+    en: [IRLS]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [weighted-least-squares, m-estimator]
+- id: breakdown-point
+  term:
+    en: breakdown point
+  forms:
+    en: [breakdown points]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [outlier, median]
+- id: check-loss
+  term:
+    en: check loss
+  forms:
+    en: [pinball loss]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [sample-quantile]
+- id: quantile-regression
+  term:
+    en: quantile regression
+  forms:
+    en: [regression quantile, regression quantiles]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [check-loss, linear-program]
+- id: within-cluster-sum-of-squares
+  term:
+    en: within-cluster sum of squares
+    vi: tổng bình phương trong cụm
+  forms:
+    en: [within-cluster sums of squares]
+    vi: [tổng bình phương trong các cụm]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [partition, euclidean-distance, sample-mean]
+- id: k-means-problem
+  term:
+    en: k-means problem
+    vi: bài toán k-means
+  forms:
+    en: [k-means]
+    vi: [k-means]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [within-cluster-sum-of-squares, partition]
+- id: voronoi-partition
+  term:
+    en: Voronoi partition
+    vi: phân hoạch Voronoi
+  forms:
+    en: [Voronoi cell, Voronoi cells]
+    vi: [ô Voronoi]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [euclidean-distance, convex-set, partition]
+- id: lloyds-algorithm
+  term:
+    en: Lloyd's algorithm
+    vi: thuật toán Lloyd
+  home: C5/07-k-means/03-kmc-lloyd
+  prerequisites: [k-means-problem, voronoi-partition, local-minimum]
+- id: k-means-plus-plus
+  term:
+    en: k-means++
+    vi: k-means++
+  home: C5/07-k-means/04-kmc-plusplus
+  prerequisites: [lloyds-algorithm, expected-value]
+- id: hierarchical-clustering
+  term:
+    en: hierarchical clustering
+    vi: phân cụm phân cấp
+  forms:
+    en: [agglomerative clustering]
+    vi: [phân cụm gộp]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [partition, dissimilarity-matrix]
+- id: linkage-criterion
+  term:
+    en: linkage criterion
+    vi: tiêu chí liên kết
+  forms:
+    en: [linkage criteria, single linkage, complete linkage, average linkage, Ward linkage]
+    vi: [liên kết đơn, liên kết đầy đủ, liên kết trung bình, liên kết Ward]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, euclidean-distance, within-cluster-sum-of-squares, minimum-spanning-tree]
+- id: dendrogram
+  term:
+    en: dendrogram
+    vi: biểu đồ cây
+  forms:
+    en: [dendrograms]
+    vi: [dendrogram]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, linkage-criterion]
+- id: silhouette-coefficient
+  term:
+    en: silhouette coefficient
+    vi: hệ số silhouette
+  forms:
+    en: [silhouette, silhouettes]
+    vi: [silhouette]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, euclidean-distance]
+- id: gap-statistic
+  term:
+    en: gap statistic
+    vi: thống kê khoảng cách
+  forms:
+    en: [gap statistics]
+    vi: [thống kê gap]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [within-cluster-sum-of-squares, k-means-problem]
+- id: adjusted-rand-index
+  term:
+    en: adjusted Rand index
+    vi: chỉ số Rand hiệu chỉnh
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, expected-value]

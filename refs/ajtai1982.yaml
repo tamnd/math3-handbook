@@ -1,0 +1,12 @@
+key: ajtai1982
+type: incollection
+authors: [M. Ajtai, V. Chvátal, M. M. Newborn, E. Szemerédi]
+title: Crossing-Free Subgraphs
+booktitle: Theory and Practice of Combinatorics
+series: North-Holland Mathematics Studies
+volume: 60
+year: 1982
+pages: 9-12
+doi: 10.1016/S0304-0208(08)73484-4
+open: false
+note: Proves that a graph with n vertices and m >= 4n edges has at least c m^3/n^2 crossings in every drawing in the plane, the crossing lemma.

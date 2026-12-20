@@ -1,7 +1,7 @@
 ---
 title: Điều kiện dây chuyền tăng
 source: content/A4-rings/11-noetherian-rings/01-noeth-acc.md
-source_hash: "cb603c3f"
+source_hash: "6e5e9d2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $M$ là một $R$-môđun. Một *dây chuyền tăng* các môđun con là 
 
 ::: definition def:noeth-acc (Điều kiện dây chuyền tăng)
 Một $R$-môđun $M$ thỏa **điều kiện dây chuyền tăng** khi mọi dây chuyền tăng các môđun con của $M$ đều dừng. Một vành $R$ thỏa điều kiện này khi $R$ thỏa nó với tư cách một $R$-môđun, tức là khi mọi dây chuyền tăng các iđêan của $R$ đều dừng.
+:::
+
+::: lean def:noeth-acc
 :::
 
 Chương 4 đã chứng minh điều kiện này cho các miền iđêan chính (@lem:ufd-ascending-principal). Chứng minh lấy hợp của dây chuyền và dùng phần tử sinh của nó. Cùng ý tưởng đó dùng được mỗi khi mọi môđun con đều hữu hạn sinh, và chiều ngược lại cũng đúng. Dạng thứ ba của điều kiện nói về các phần tử tối đại: một phần tử $N$ của một tập $\mathcal{S}$ các môđun con là *tối đại* trong $\mathcal{S}$ khi không phần tử nào của $\mathcal{S}$ chứa thực sự $N$.
@@ -34,14 +37,23 @@ Với một $R$-môđun $M$, các điều sau là tương đương.
 3 suy ra 1. Cho $N_1 \subseteq N_2 \subseteq \cdots$ là một dây chuyền, và cho $N$ là hợp của nó. Nó là một môđun con: hai phần tử của $N$ nằm trong các $N_k$ và $N_l$ nào đó, nên cả hai nằm trong $N_{\max(k, l)}$, và tổng cùng các bội của chúng cũng vậy. Theo 3, $N$ được sinh bởi hữu hạn phần tử $m_1, \dots, m_r$. Mỗi $m_i$ nằm trong một $N_{k_i}$ nào đó. Cho $n$ là số lớn nhất trong các $k_i$. Khi đó mọi $m_i$ nằm trong $N_n$, nên $N \subseteq N_n \subseteq N_m \subseteq N$ với $m \geq n$, và dây chuyền dừng tại $n$.
 :::
 
+::: lean thm:noeth-equivalent
+:::
+
 Bước đầu chọn $N_2, N_3, \dots$ lần lượt từng cái một, một dãy vô hạn các lựa chọn. Bước này dùng tiên đề chọn phụ thuộc của F3, mà sách thừa nhận. Bước thứ ba là chứng minh của @lem:ufd-ascending-principal với $r$ phần tử sinh thay cho một.
 
 ::: definition def:noeth-noetherian-module (Môđun Noether)
 Một $R$-môđun là một **môđun Noether** khi nó thỏa ba điều kiện của @thm:noeth-equivalent.
 :::
 
+::: lean def:noeth-noetherian-module
+:::
+
 ::: definition def:noeth-noetherian-ring (Vành Noether)
 Một vành $R$ là một **vành Noether** khi nó là một môđun Noether trên chính nó. Một cách tương đương, mọi dây chuyền tăng các iđêan của $R$ đều dừng, hoặc mọi tập khác rỗng các iđêan đều có một phần tử tối đại, hoặc mọi iđêan của $R$ đều hữu hạn sinh.
+:::
+
+::: lean def:noeth-noetherian-ring
 :::
 
 Dạng thứ ba là dạng ta kiểm tra thường xuyên nhất. Dạng thứ hai là dạng ta dùng thường xuyên nhất trong các chứng minh. Nó thay thế cho một phép quy nạp: để chứng minh mọi iđêan có một tính chất, lấy một iđêan tối đại trong số các iđêan không có tính chất đó, và đi đến một mâu thuẫn. Lập luận này được gọi là *quy nạp Noether*.
@@ -54,6 +66,9 @@ Mọi trường và mọi miền iđêan chính là vành Noether. Các vành $\
 
 ::: proof
 Trong một miền iđêan chính, mọi iđêan có một phần tử sinh, nên dạng 3 đúng. Một trường chỉ có các iđêan $0$ và $(1)$, và nó là một miền iđêan chính. $\mathbb{Z}$, $F[x]$ và $\mathbb{Z}[i]$ là các miền Euclid (Chương 4), nên chúng là các miền iđêan chính (@thm:ufd-euclidean-pid). Vành $\mathbb{Z}/n$ chỉ có hữu hạn iđêan, nên mọi dây chuyền đều dừng.
+:::
+
+::: lean prop:noeth-pid
 :::
 
 Vành $\mathbb{Z}/n$ không phải là một miền khi $n$ không nguyên tố, nhưng nó vẫn là vành Noether. Mọi vành hữu hạn đều là vành Noether, theo cùng lập luận đó.

@@ -5450,3 +5450,139 @@
     vi: [phân loại mặt]
   home: G5/05-cw-complexes-surfaces/06-cw-classification
   prerequisites: [closed-manifold, surface-word, connected-sum]
+# G5 Algebraic Topology, Chapter 6: Simplicial and singular homology.
+- id: chain-complex-abelian
+  term:
+    en: chain complex of abelian groups
+    vi: phức xích các nhóm abel
+  forms:
+    en: [chain complexes of abelian groups]
+    vi: [các phức xích nhóm abel]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [abelian-group]
+- id: boundary-homomorphism
+  term:
+    en: boundary homomorphism
+    vi: đồng cấu biên
+  forms:
+    en: [boundary homomorphisms]
+    vi: [các đồng cấu biên]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian]
+- id: homology-group
+  term:
+    en: homology group of a chain complex
+    vi: nhóm đồng điều của một phức xích
+  forms:
+    en: [homology group, homology groups]
+    vi: [nhóm đồng điều, các nhóm đồng điều]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian, boundary-homomorphism]
+- id: chain-map
+  term:
+    en: chain map
+    vi: ánh xạ xích
+  forms:
+    en: [chain maps]
+    vi: [các ánh xạ xích]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian]
+- id: chain-homotopy
+  term:
+    en: chain homotopy
+    vi: đồng luân xích
+  forms:
+    en: [chain homotopies, chain homotopic]
+    vi: [các đồng luân xích]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-map]
+- id: standard-simplex
+  term:
+    en: standard simplex
+    vi: đơn hình chuẩn
+  forms:
+    en: [standard simplices, standard n-simplex]
+    vi: [các đơn hình chuẩn]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: []
+- id: simplicial-complex
+  term:
+    en: simplicial complex
+    vi: phức đơn hình
+  forms:
+    en: [simplicial complexes]
+    vi: [các phức đơn hình]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [standard-simplex]
+- id: delta-complex
+  term:
+    en: Delta complex
+    vi: phức Delta
+  forms:
+    en: [Delta complexes]
+    vi: [các phức Delta]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [standard-simplex, cw-complex]
+- id: simplicial-homology
+  term:
+    en: simplicial homology
+    vi: đồng điều đơn hình
+  forms:
+    en: [simplicial homology groups]
+    vi: [các nhóm đồng điều đơn hình]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [delta-complex, homology-group]
+- id: singular-simplex
+  term:
+    en: singular simplex
+    vi: đơn hình kỳ dị
+  forms:
+    en: [singular simplices, singular n-simplex]
+    vi: [các đơn hình kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [standard-simplex, continuous-map]
+- id: singular-chain
+  term:
+    en: singular chain
+    vi: xích kỳ dị
+  forms:
+    en: [singular chains]
+    vi: [các xích kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-simplex, free-abelian-group]
+- id: singular-homology
+  term:
+    en: singular homology
+    vi: đồng điều kỳ dị
+  forms:
+    en: [singular homology groups]
+    vi: [các nhóm đồng điều kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-chain, homology-group]
+- id: reduced-homology
+  term:
+    en: reduced homology
+    vi: đồng điều rút gọn
+  forms:
+    en: [reduced homology groups]
+    vi: [các nhóm đồng điều rút gọn]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-homology]
+- id: hurewicz-homomorphism
+  term:
+    en: Hurewicz homomorphism
+    vi: đồng cấu Hurewicz
+  forms:
+    en: [Hurewicz map]
+    vi: [ánh xạ Hurewicz]
+  home: G5/06-singular-homology/06-shom-hurewicz
+  prerequisites: [fundamental-group, singular-homology, abelianization]
+- id: betti-number-space
+  term:
+    en: Betti number of a space
+    vi: số Betti của một không gian
+  forms:
+    en: [Betti numbers of a space]
+    vi: [các số Betti của một không gian]
+  home: G5/06-singular-homology/07-shom-comparison
+  prerequisites: [singular-homology, free-abelian-group]

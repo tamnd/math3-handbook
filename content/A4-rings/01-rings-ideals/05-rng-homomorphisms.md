@@ -11,6 +11,9 @@ Let $R$ and $S$ be rings. A **ring homomorphism** is a map $\varphi : R \to S$ s
 $$ \varphi(a + b) = \varphi(a) + \varphi(b), \qquad \varphi(ab) = \varphi(a)\varphi(b), \qquad \varphi(1) = 1 . $$
 :::
 
+::: lean def:rng-homomorphism
+:::
+
 The first rule says that $\varphi$ is a homomorphism of the additive groups. So $\varphi(0) = 0$ and $\varphi(-a) = -\varphi(a)$ by A3 (@def:hom-homomorphism). The third rule does not follow from the other two. The map $\mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$, $a \mapsto (a, 0)$, respects sums and products, but it sends $1$ to $(1, 0)$, which is not the identity $(1, 1)$. We do not count it as a ring homomorphism.
 
 A ring homomorphism sends units to units: if $ab = 1$, then $\varphi(a)\varphi(b) = \varphi(1) = 1$. So $\varphi$ restricts to a group homomorphism $R^{\times} \to S^{\times}$.
@@ -46,12 +49,18 @@ For every ring $R$, there is exactly one ring homomorphism $\mathbb{Z} \to R$. I
 Let $\varphi : \mathbb{Z} \to R$ be a ring homomorphism. Then $\varphi(1) = 1$, so $\varphi(k) = \varphi(1 + \dots + 1) = k \cdot 1$ for $k \geq 1$, $\varphi(0) = 0$ and $\varphi(-k) = -(k \cdot 1)$. So there is at most one. Conversely, the map $k \mapsto k \cdot 1$ respects sums by the laws of multiples in the group $(R, +)$. It respects products, since $(j \cdot 1)(k \cdot 1) = jk \cdot (1 \cdot 1) = jk \cdot 1$ by the distributive laws, and it sends $1$ to $1$.
 :::
 
+::: lean prop:rng-from-z
+:::
+
 For $R = \mathbb{Z}/n$ this homomorphism is the reduction modulo $n$. For $R = M_2(\mathbb{R})$ it sends $k$ to the scalar matrix $kI_2$. Chapter 3 uses its kernel to define the characteristic of a ring.
 
 ## Kernel and image
 
 ::: definition def:rng-kernel (Kernel of a ring homomorphism)
 The **kernel of a ring homomorphism** $\varphi : R \to S$ is the set $\ker \varphi = \{a \in R : \varphi(a) = 0\}$. Its image is $\operatorname{im} \varphi = \{\varphi(a) : a \in R\}$.
+:::
+
+::: lean def:rng-kernel
 :::
 
 The kernel is the kernel of $\varphi$ as a homomorphism of the additive groups (@def:hom-kernel). So $\varphi$ is one to one exactly when $\ker \varphi = \{0\}$, by @prop:hom-injective-kernel. The image is a subring of $S$: it contains $\varphi(1) = 1$, and $\varphi(a) - \varphi(b) = \varphi(a - b)$ and $\varphi(a)\varphi(b) = \varphi(ab)$ lie in it.
@@ -69,6 +78,9 @@ The kernel is not a subring, except when $S$ is the zero ring. It contains $1$ o
 
 ::: definition def:rng-isomorphism (Ring isomorphism)
 A **ring isomorphism** is a ring homomorphism that is a bijection. Two rings $R$ and $S$ are **isomorphic rings** when there is a ring isomorphism $R \to S$, and then we write $R \cong S$.
+:::
+
+::: lean def:rng-isomorphism
 :::
 
 The inverse map of a ring isomorphism $\varphi$ is a ring isomorphism. Indeed, for $x = \varphi(a)$ and $y = \varphi(b)$ we have $\varphi(ab) = xy$, so $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$. Sums are the same. Isomorphic rings have the same structure: the same number of units, of zero divisors and of nilpotent elements, and the same ideals in the sense of the next section.

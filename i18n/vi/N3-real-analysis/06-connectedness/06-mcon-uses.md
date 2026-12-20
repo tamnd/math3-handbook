@@ -1,7 +1,7 @@
 ---
 title: Sử dụng tính liên thông
 source: content/N3-real-analysis/06-connectedness/06-mcon-uses.md
-source_hash: "a348e392"
+source_hash: "db357cbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Tính liên thông là một tính chất tôpô, nên nó có thể chỉ ra r�
 Cho $X$ là một không gian mêtric liên thông. Một điểm $p \in X$ là một **điểm cắt** của $X$ khi $X \setminus \{ p \}$ không liên thông.
 :::
 
+::: lean def:mcon-cut-point
+:::
+
 ::: proposition prop:mcon-cut-points (Các phép đồng phôi giữ các điểm cắt)
 Cho $h \colon X \to Y$ là một phép đồng phôi và cho $p \in X$. Khi đó $X \setminus \{ p \}$ và $Y \setminus \{ h(p) \}$ đồng phôi, và chúng có cùng số thành phần liên thông. Nói riêng, nếu $X$ liên thông, thì $p$ là một điểm cắt của $X$ khi và chỉ khi $h(p)$ là một điểm cắt của $Y$.
 :::
 
 ::: proof
 Thu hẹp của $h$ lên $X \setminus \{ p \}$ là một song ánh liên tục lên $Y \setminus \{ h(p) \}$, và ánh xạ ngược của nó là thu hẹp của $h^{-1}$, cũng liên tục. Vậy hai không gian đồng phôi. Một phép đồng phôi $g$ biến mỗi thành phần liên thông $C$ lên một thành phần liên thông: $g(C)$ liên thông theo @thm:mcon-image, nên nó nằm trong một thành phần liên thông $D$, và $g^{-1}(D)$ là một tập liên thông chứa $C$, nên nó là $C$. Vậy $g$ cho một song ánh giữa các thành phần liên thông của hai không gian.
+:::
+
+::: lean prop:mcon-cut-points
 :::
 
 Số thành phần liên thông của $X \setminus \{ p \}$ là một tính chất của điểm $p$ mà phép đồng phôi giữ nguyên. Vậy hai không gian đồng phôi có, với mỗi $k$, cùng số điểm mà việc bỏ đi để lại $k$ thành phần liên thông.
@@ -71,6 +77,9 @@ Cho $X$ liên thông và cho $Y$ hoàn toàn không liên thông. Mỗi ánh x�
 
 ::: proof
 Ảnh $f(X)$ liên thông theo @thm:mcon-image. Một tập con liên thông của $Y$ nằm trong một thành phần liên thông, mà thành phần đó là một điểm. Vậy $f(X)$ có nhiều nhất một điểm.
+:::
+
+::: lean prop:mcon-constant
 :::
 
 Vậy một hàm liên tục $f \colon \mathbb{R} \to \mathbb{R}$ chỉ nhận các giá trị hữu tỉ là hằng, vì các giá trị của nó tạo thành một tập con liên thông của $\mathbb{Q}$. Điều tương tự đúng với các ánh xạ liên tục từ một khoảng vào tập Cantor hoặc vào $\mathbb{Q}_p$.

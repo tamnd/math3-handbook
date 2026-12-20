@@ -24,16 +24,25 @@ The terms $ay$, $xb$ and $xy$ lie in $I$, since $I$ absorbs products from both s
 Conversely, suppose that the rule is well defined, and let $x \in I$ and $r \in R$. Then $x + I = 0 + I$. The rule gives $(x + I)(r + I) = xr + I$ and also $(0 + I)(r + I) = 0 + I$, so $xr \in I$. In the same way $(r + I)(x + I) = (r + I)(0 + I)$ gives $rx \in I$. So $I$ is an ideal.
 :::
 
+::: lean prop:rquo-well-defined
+:::
+
 The proof is the proof of @prop:hom-quotient-group in A3, with a product in place of the group law. There, normality made the product of cosets well defined. Here, the absorbing property of @def:rng-ideal does the same job.
 
 ::: definition def:rquo-quotient-ring (Quotient ring)
 Let $I$ be an ideal of $R$. The set $R/I$ of the cosets $a + I$, with the sum $(a + I) + (b + I) = (a + b) + I$ and the product @eq:rquo-product, is the **quotient ring** of $R$ by $I$, read "$R$ modulo $I$". The map $\pi : R \to R/I$, $\pi(a) = a + I$, is the quotient map.
 :::
 
+::: lean def:rquo-quotient-ring
+:::
+
 The ring axioms hold in $R/I$ because they hold for the representatives: for example, $(\bar a \bar b)\bar c = \overline{(ab)c} = \overline{a(bc)} = \bar a(\bar b \bar c)$. The zero of $R/I$ is $\bar 0 = I$ and its one is $\bar 1$. If $R$ is commutative, so is $R/I$. The quotient map $\pi$ is a ring homomorphism, by the definition of the operations, and it is onto. Its kernel is the set of $a$ with $a + I = I$, which is $I$. So every ideal is the kernel of a ring homomorphism. Together with @thm:rng-kernel-ideal this gives the following fact.
 
 ::: proposition prop:rquo-ideals-kernels (Ideals are kernels)
 A subset of $R$ is an ideal exactly when it is the [[ring-kernel|kernel]] of a [[ring-homomorphism|ring homomorphism]] from $R$.
+:::
+
+::: lean prop:rquo-ideals-kernels
 :::
 
 The quotient $R/R$ is the zero ring, and $R/\{0\}$ is a copy of $R$.

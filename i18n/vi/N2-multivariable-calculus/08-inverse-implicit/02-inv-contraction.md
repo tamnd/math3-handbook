@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý ánh xạ co trong $\mathbb{R}^n$
 source: content/N2-multivariable-calculus/08-inverse-implicit/02-inv-contraction.md
-source_hash: "7a86f4c6"
+source_hash: "0dcc4398"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \lVert \mathbf{x}_m - \mathbf{x}_k \rVert \le \sum_{j=k}^{m-1} \lVert \mathbf
 Vế phải dần tới $0$ khi $k \to \infty$, nên $(\mathbf{x}_k)$ là một dãy Cauchy. Theo @prop:top-cauchy-complete, nó hội tụ về một điểm $\mathbf{p}$ của $\mathbb{R}^n$, và vì $E$ đóng nên $\mathbf{p}$ thuộc $E$ (@prop:top-closed-sequences). Ánh xạ $\mathbf{g}$ liên tục, nên
 $$ \mathbf{g}(\mathbf{p}) = \lim_{k \to \infty} \mathbf{g}(\mathbf{x}_k) = \lim_{k \to \infty} \mathbf{x}_{k+1} = \mathbf{p} . $$
 Vậy $\mathbf{p}$ là một điểm bất động. Nếu $\mathbf{q}$ thuộc $E$ là một điểm bất động khác, thì $\lVert \mathbf{p} - \mathbf{q} \rVert = \lVert \mathbf{g}(\mathbf{p}) - \mathbf{g}(\mathbf{q}) \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$. Vì $L < 1$, điều này buộc $\lVert \mathbf{p} - \mathbf{q} \rVert = 0$. Điều này chứng minh phần 1 và phần 2. Với phần 3, cho $m \to \infty$ trong chặn của $\lVert \mathbf{x}_m - \mathbf{x}_k \rVert$. Chuẩn là hàm liên tục, nên $\lVert \mathbf{p} - \mathbf{x}_k \rVert \le L^k d/(1 - L)$.
+:::
+
+::: lean thm:contraction-rn
 :::
 
 Chặn @eq:inv-contraction-error chỉ dùng bước đầu tiên và hằng số $L$. Vậy trước khi tính, bạn đã biết cần bao nhiêu bước cho một độ chính xác cho trước. Cả hai điều kiện của định lý đều quan trọng. Tập $E$ phải đóng: ánh xạ $\mathbf{x} \mapsto \mathbf{x}/2$ là một ánh xạ co của tập $\{\mathbf{x} : 0 < \lVert \mathbf{x} \rVert \le 1\}$ vào chính nó, và nó không có điểm bất động ở đó, vì giới hạn $\mathbf{0}$ của các phép lặp bị thiếu. Và $\mathbf{g}$ phải biến $E$ vào $E$, nếu không các phép lặp có thể rời khỏi tập mà ở đó chặn còn đúng.

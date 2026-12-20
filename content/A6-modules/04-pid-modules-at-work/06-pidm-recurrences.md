@@ -8,7 +8,7 @@ Let $k$ be a field, and let $S = k^{\mathbb{N}}$ be the space of sequences $a = 
 $$ (f \cdot a)_n = a_{n+d} + c_{d-1}a_{n+d-1} + \dots + c_0 a_n . $$
 So the sequences that satisfy the linear recurrence $a_{n+d} = -c_{d-1}a_{n+d-1} - \dots - c_0a_n$ are the elements of the submodule
 $$ S_f = \{ a \in S : f \cdot a = 0 \} . $$
-A sequence in $S_f$ is fixed by its first $d$ terms, and any first $d$ terms occur, so $S_f$ is a vector space of dimension $d$ over $k$. A1 solved such recurrences with eigenvectors (@prop:eig-recurrence), and @ex:eig-repeated-root showed that a repeated root needs more. The module view finds all solutions at once. First, a lemma that splits a module killed by a product.
+A sequence in $S_f$ is fixed by its first $d$ terms, and any first $d$ terms occur, so $S_f$ is a vector space of dimension $d$ over $k$. A1 solved such recurrences with eigenvectors (@prop:eig-recurrence), and @ex:eig-repeated-root showed that a repeated root needs more.
 
 ::: lemma lem:pidm-primary (Splitting a module killed by a product)
 Let $F$ be a field, $M$ an $F[x]$-module, and $f = f_1 f_2 \cdots f_s$ with $f_1, \dots, f_s \in F[x]$ pairwise coprime. If $fM = 0$, then
@@ -41,17 +41,15 @@ by the sum $\sum_{l < n} \binom{l}{j} = \binom{n}{j + 1}$. So $b_n = p(n)$ with 
 3. The polynomials $t^j$, $j < m$, form a basis of the polynomials of degree less than $m$. The map $p \mapsto (p(n)\lambda^n)_n$ is one to one: if $p(n) = 0$ for all $n \in \mathbb{N}$, then $p$ has infinitely many roots, since $0, 1, 2, \dots$ are distinct in a field of characteristic $0$, and $p = 0$. So the $(n^j\lambda^n)_n$ with $j < m$ form a basis of $S_{(x - \lambda)^m}$, and part 1 joins these bases.
 :::
 
-The theorem holds with $\lambda_i$ in an extension field when $f$ does not split over $k$; over $\mathbb{Q}$ we may take $\lambda_i \in \mathbb{C}$. If $f(0) = 0$, the factor $x^m$ adds the sequences that are $0$ after the place $m - 1$.
+The theorem holds with $\lambda_i$ in an extension field when $f$ does not split over $k$; over $\mathbb{Q}$ we may take $\lambda_i \in \mathbb{C}$.
 
 ::: example ex:pidm-recurrence (A double root)
-The recurrence $a_{n+2} = 4a_{n+1} - 4a_n$ of @ex:eig-repeated-root has $f = x^2 - 4x + 4 = (x - 2)^2$. By the theorem its solutions are $a_n = (c_0 + c_1n)2^n$. The start $a_0 = 1$, $a_1 = 4$ gives $c_0 = 1$ and $2(1 + c_1) = 4$, so $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ The start $a_0 = 0$, $a_1 = 2$ gives $a_n = n2^n$, twice the solution $n2^{n-1}$ found there. The tests of `examples/A6/pidwork` run the recurrence and compare the terms with these formulas.
+The recurrence $a_{n+2} = 4a_{n+1} - 4a_n$ of @ex:eig-repeated-root has $f = x^2 - 4x + 4 = (x - 2)^2$. By the theorem its solutions are $a_n = (c_0 + c_1n)2^n$. The start $a_0 = 1$, $a_1 = 4$ gives $c_0 = 1$ and $2(1 + c_1) = 4$, so $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ The start $a_0 = 0$, $a_1 = 2$ gives $a_n = n2^n$, twice the solution $n2^{n-1}$ found there.
 :::
 
 ::: figure fig:pidm-recurrence {fig=a6-pidm-recurrence width=0.9}
 The terms of $a_{n+2} = 4a_{n+1} - 4a_n$ for $n = 0, \dots, 8$, divided by $2^n$, for the starts $(1, 4)$ and $(0, 2)$. The quotients $1 + n$ and $n$ lie on lines: in $a_n = p(n)2^n$ the polynomial $p$ has degree less than $2$, the exponent of the root $2$.
 :::
-
-The theorem matches the Jordan form. In the basis $e_j = \bigl(\binom{n}{j}\lambda^{n - j}\bigr)_n$, $j = 0, \dots, m - 1$, of $S_{(x - \lambda)^m}$, Pascal's rule gives $\sigma(e_j) = \lambda e_j + e_{j-1}$, so the shift has the matrix $J_m(\lambda)$. These are the entries of $J_m(\lambda)^n$ in @prop:jor-power.
 
 ## Linear differential equations
 

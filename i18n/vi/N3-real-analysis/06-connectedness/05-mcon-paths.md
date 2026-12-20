@@ -1,7 +1,7 @@
 ---
 title: Tập liên thông đường
 source: content/N3-real-analysis/06-connectedness/05-mcon-paths.md
-source_hash: "d336f625"
+source_hash: "1bafec97"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Một tập trông có vẻ liên thông khi ta có thể đi từ mỗi điểm
 Một **đường đi** trong một không gian mêtric $X$ là một ánh xạ liên tục $\gamma \colon [0, 1] \to X$. Nó nối điểm đầu $\gamma(0)$ của nó với điểm cuối $\gamma(1)$ của nó.
 :::
 
+::: lean def:mcon-path
+:::
+
 ::: definition def:mcon-path-connected (Không gian liên thông đường)
 Một không gian mêtric $X$ là **liên thông đường** khi hai điểm bất kỳ của nó được nối bởi một đường đi trong $X$. Một tập con là liên thông đường khi nó có tính chất đó với mêtric cảm sinh.
+:::
+
+::: lean def:mcon-path-connected
 :::
 
 Ta có thể đảo ngược các đường đi và nối chúng tiếp nhau. Nếu $\gamma$ nối $x$ với $y$, thì $t \mapsto \gamma(1 - t)$ nối $y$ với $x$. Nếu $\delta$ nối $y$ với $z$, thì ánh xạ
@@ -30,6 +36,9 @@ Mỗi không gian mêtric liên thông đường là liên thông.
 
 ::: proof
 Cho $X$ liên thông đường và khác rỗng, và cố định $p \in X$. Với mỗi $x \in X$, chọn một đường đi $\gamma_x$ từ $p$ tới $x$. Ảnh $\gamma_x([0, 1])$ của nó liên thông theo @thm:mcon-intervals và @thm:mcon-image, và nó chứa $p$ và $x$. Vậy $X$ là hợp của các ảnh này, các ảnh có điểm chung $p$, và nó liên thông theo @prop:mcon-unions.
+:::
+
+::: lean thm:mcon-path-connected
 :::
 
 ## Đường cong sin của nhà tôpô
@@ -74,6 +83,9 @@ Giả sử $U$ khác rỗng, và cố định $p \in U$. Cho $W$ là tập các 
 *$U \setminus W$ là mở.* Nếu $q \notin W$ và một $z \in B(q, r)$ nào đó nằm trong $W$, thì một đường gấp khúc từ $p$ tới $z$, nối tiếp bởi đoạn thẳng từ $z$ tới $q$, sẽ đặt $q$ vào $W$. Vậy $B(q, r) \subseteq U \setminus W$.
 
 Vậy $W$ vừa mở vừa đóng trong $U$, và khác rỗng. Vì $U$ liên thông, $W = U$ theo @prop:mcon-two-values.
+:::
+
+::: lean thm:mcon-open-path-connected
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}

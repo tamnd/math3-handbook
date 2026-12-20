@@ -1,7 +1,7 @@
 ---
 title: R[x] là một UFD
 source: content/A4-rings/05-polynomial-rings/06-pring-ufd.md
-source_hash: "25636d9b"
+source_hash: "a041c959"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Bây giờ ta chỉ ra rằng mỗi phần tử là nguyên tố. Cho $p \in R$ 
 Cho $f$ thuộc loại 2, và cho $f \mid gh$ trong $R[x]$. Khi đó $f \mid gh$ trong $K[x]$, ở đó $f$ bất khả quy và do đó nguyên tố. Vậy $f$ chia hết $g$ hoặc $h$ trong $K[x]$, chẳng hạn $g$. Vì $f$ nguyên bản, $f$ chia hết $g$ trong $R[x]$ theo @lem:pring-divides-primitive.
 :::
 
+::: lean prop:pring-irreducibles
+:::
+
 Trong $\mathbb{Z}[x]$ các phần tử bất khả quy là các số nguyên tố $\pm 2, \pm 3, \pm 5, \dots$ và các đa thức nguyên bản bất khả quy trên $\mathbb{Q}$, chẳng hạn $x + 1$, $2x + 3$ và $x^2 + 1$. Đa thức $2x + 2$ không thuộc loại nào.
 
 ## Định lý
@@ -43,6 +46,9 @@ Nếu $R$ là một UFD, thì $R[x]$ là một UFD.
 Vành $R[x]$ là một miền nguyên (@prop:pring-degree). Theo @prop:ufd-prime-criterion và @prop:pring-irreducibles, chỉ cần chỉ ra rằng mọi phần tử khác không và không khả nghịch $f$ của $R[x]$ là một tích các phần tử bất khả quy.
 
 Viết $f = c f_1$ với $c = \operatorname{cont}(f)$ và $f_1$ nguyên bản. Nếu $c$ không khả nghịch, nó là một tích các phần tử bất khả quy của $R$, và chúng bất khả quy trong $R[x]$. Còn lại là phân tích $f_1$ khi $\deg f_1 \geq 1$. Ta dùng quy nạp theo bậc. Nếu $f_1$ bất khả quy, ta xong. Trong trường hợp ngược lại $f_1 = gh$ với $g$ và $h$ không khả nghịch. Không nhân tử nào là hằng số: một nhân tử hằng chia hết mọi hệ số của $f_1$, nên nó khả nghịch, vì $f_1$ nguyên bản. Vậy $g$ và $h$ có bậc ít nhất là $1$ và nhỏ hơn $\deg f_1$. Cả hai đều nguyên bản, vì một phần tử nguyên tố chia hết mọi hệ số của $g$ thì chia hết mọi hệ số của $f_1$. Theo quy nạp, $g$ và $h$ là tích các phần tử bất khả quy, và $f_1$ cũng vậy.
+:::
+
+::: lean thm:pring-ufd
 :::
 
 Chứng minh cũng cho biết cách phân tích $f$ trong $R[x]$. Phân tích nội dung trong $R$, và phân tích phần nguyên bản trong $K[x]$. Sau đó điều chỉnh các nhân tử trên $K$ thành các đa thức nguyên bản trên $R$, như trong @prop:pring-irreducible-over-fraction-field.
@@ -63,6 +69,9 @@ Nếu $R$ là một UFD, thì $R[x_1, \dots, x_n]$ là một UFD với mọi $n$
 
 ::: proof
 Dùng quy nạp theo $n$, với $R[x_1, \dots, x_n] = R[x_1, \dots, x_{n-1}][x_n]$ và @thm:pring-ufd. Vành $\mathbb{Z}$ là một UFD theo F1, và một trường là một UFD không có phần tử khác không và không khả nghịch nào. Các iđêan $(2, x)$ của $\mathbb{Z}[x]$ và $(x, y)$ của $F[x, y]$ không phải iđêan chính (@exr:pring-two-x và @prop:pring-not-principal).
+:::
+
+::: lean cor:pring-z-ufd
 :::
 
 @fig:pring-hierarchy đặt các vành này vào chuỗi của Chương 4. Trong một UFD không phải PID, ước chung lớn nhất vẫn tồn tại, nhưng đẳng thức Bézout có thể không đúng. Trong $\mathbb{Z}[x]$, $\gcd(2, x) = 1$, nhưng $1$ không thuộc iđêan $(2, x)$, nên $1 \neq 2g + xh$ với mọi $g$ và $h$ trong $\mathbb{Z}[x]$.

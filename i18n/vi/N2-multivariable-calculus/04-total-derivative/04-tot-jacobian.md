@@ -1,7 +1,7 @@
 ---
 title: Ma trận Jacobi
 source: content/N2-multivariable-calculus/04-total-derivative/04-tot-jacobian.md
-source_hash: "d19c8450"
+source_hash: "e3943786"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h} \qqu
 
 ::: proof
 Theo @prop:tot-directional-linear đạo hàm riêng $\partial_j \mathbf{f}(\mathbf{a})$ tồn tại và bằng $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$. Các tọa độ của nó là các số $\partial_j f_i(\mathbf{a})$, nên nó là cột $j$ của $J_{\mathbf{f}}(\mathbf{a})$. Theo @thm:matrix-of-map, ma trận có các cột $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$ là ma trận của $D\mathbf{f}(\mathbf{a})$.
+:::
+
+::: lean thm:jacobian-represents-derivative
 :::
 
 Vậy với một ánh xạ khả vi, ta tính đạo hàm bằng các đạo hàm riêng, là các đạo hàm theo một biến. Theo tọa độ, @eq:tot-jacobian-derivative nói rằng

@@ -91,6 +91,9 @@ In Mathlib the variation of `f` on a set `s` is `eVariationOn f s`, with values 
 Use `MonotoneOn.locallyBoundedVariationOn`, `MonotoneOn.eVariationOn_eq` and `LipschitzOnWith.locallyBoundedVariationOn`, and the definition of `LocallyBoundedVariationOn`.
 :::
 
+::: lean exr:bv-lean
+:::
+
 ::: exercise exr:bv-jordan-minimal {level=3}
 Let $f \in BV[a, b]$ with the functions $p$ and $n$ of @thm:bv-jordan. Let $f = g - h$ with $g$ and $h$ increasing.
 

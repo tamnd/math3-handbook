@@ -1,7 +1,7 @@
 ---
 title: Đa thức bất khả quy trên trường hữu hạn
 source: content/A4-rings/06-irreducibility/04-irrt-finite-fields.md
-source_hash: "00a81262"
+source_hash: "46cf4758"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $F$ là một trường và $f, g \in F[x]$. Nếu $g^2$ chia hết $f$, th�
 
 ::: proof
 Viết $f = g^2 h$. Theo quy tắc đạo hàm của tích, $Df = 2g(Dg)h + g^2 Dh = g \cdot (2(Dg)h + g Dh)$.
+:::
+
+::: lean lem:irrt-squarefree
 :::
 
 ::: proposition prop:irrt-frobenius-product (Các nhân tử của $x^{p^n} - x$)

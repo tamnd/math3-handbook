@@ -1,7 +1,7 @@
 ---
 title: Tính chất phổ dụng
 source: content/A4-rings/03-domains-fractions/06-idom-universal.md
-source_hash: "2d7d0107"
+source_hash: "3f272273"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \varphi(ad + bc)\varphi(bd)^{-1} = \varphi(a)\varphi(d)\varphi(b)^{-1}\varphi
 Ngoài ra $\Phi(1/1) = 1$ và $\Phi(a/1) = \varphi(a)$. Cuối cùng, $\Phi$ là một đồng cấu từ một trường vào một trường, nên nó là đơn ánh theo @prop:rng-hom-from-field.
 :::
 
+::: lean thm:idom-universal
+:::
+
 @fig:idom-universal vẽ định lý thành một tam giác. Hai đường đi từ $R$ tới $K$ trùng nhau, và mũi tên nét đứt là mũi tên duy nhất làm chúng trùng nhau. Chứng minh dùng tính đơn ánh của $\varphi$ ở bước đầu tiên. Một mẫu số $b$ phải đi tới một phần tử $\varphi(b)$ có nghịch đảo.
 
 ::: figure fig:idom-universal {fig=a4-idom-universal width=0.9}
@@ -52,6 +55,9 @@ Cho $R$ là một vành con của một trường $K$, và cho $L$ là tập cá
 ::: proof
 1. $L$ là ảnh của đồng cấu $\Phi$. Ảnh của một trường qua một đồng cấu đơn ánh là một trường: nó là một vành con, và $\Phi(x)^{-1} = \Phi(x^{-1})$ nằm trong ảnh. Vậy $L$ là một trường con, và $\Phi$ là một đẳng cấu lên $L$.
 2. Một trường con $E$ với $R \subseteq E$ chứa $b^{-1}$ với mỗi $b \neq 0$ trong $R$, và do đó chứa mọi tích $ab^{-1}$.
+:::
+
+::: lean cor:idom-smallest-field
 :::
 
 Vậy, sai khác một đẳng cấu, $\operatorname{Frac} R$ là trường nhỏ nhất chứa $R$. Điều này trả lời câu hỏi ở đầu mục.

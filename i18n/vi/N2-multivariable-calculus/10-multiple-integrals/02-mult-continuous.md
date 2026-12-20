@@ -1,7 +1,7 @@
 ---
 title: Hàm liên tục là khả tích
 source: content/N2-multivariable-calculus/10-multiple-integrals/02-mult-continuous.md
-source_hash: "5c66bfac"
+source_hash: "6766c6cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $Q$ là một hộp trong $\mathbb{R}^n$ và $f \colon Q \to \mathbb{R}$ li�
 Hộp $Q$ là compact, nên $f$ bị chặn trên $Q$ theo @thm:extreme-value-rn và liên tục đều theo @thm:uniform-continuity-rn. Cho $\varepsilon > 0$, và chọn $\delta > 0$ sao cho $|f(\mathbf{x}) - f(\mathbf{y})| < \varepsilon$ với mọi $\mathbf{x}, \mathbf{y}$ thuộc $Q$ có $\lVert \mathbf{x} - \mathbf{y} \rVert < \delta$. Cho $P$ là một phân hoạch có các hộp con với đường kính nhỏ hơn $\delta$. Mỗi hộp con $R$ là compact, nên theo @thm:extreme-value-rn có các điểm $\mathbf{x}$ và $\mathbf{y}$ thuộc $R$ với $f(\mathbf{x}) = M_R(f)$ và $f(\mathbf{y}) = m_R(f)$. Khoảng cách giữa chúng nhỏ hơn $\delta$, nên $M_R(f) - m_R(f) < \varepsilon$. Do đó
 $$ U(f, P) - L(f, P) = \sum_R \big( M_R(f) - m_R(f) \big) v(R) \le \varepsilon \sum_R v(R) = \varepsilon \, v(Q) , $$
 theo @lem:mult-volume-sum. Các phân hoạch có hộp con nhỏ là tồn tại: cắt mỗi cạnh thành $k$ phần bằng nhau, với $k$ đủ lớn để $\operatorname{diam} Q / k < \delta$. Vì $\varepsilon$ tùy ý, $f$ khả tích theo @prop:mult-riemann-criterion.
+:::
+
+::: lean thm:continuous-integrable-box
 :::
 
 Chứng minh cho nhiều hơn tính khả tích. Mỗi tổng Riemann $S$ ứng với $P$ và tích phân đều nằm giữa $L(f, P)$ và $U(f, P)$, nên

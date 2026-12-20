@@ -1,0 +1,4 @@
+# The labels of figs/C4/c4-nest-opening.py in Vietnamese.
+'$\text{gradient descent}$': '$\text{hạ gradient}$'
+'$\text{constant momentum}$': '$\text{động lượng hằng}$'
+'$\text{momentum } (t_k - 1)/t_{k+1}$': '$\text{động lượng } (t_k - 1)/t_{k+1}$'

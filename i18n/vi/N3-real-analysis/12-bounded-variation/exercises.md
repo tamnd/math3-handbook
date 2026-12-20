@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/12-bounded-variation/exercises.md
-source_hash: "bbe6ecd7"
+source_hash: "01ae463d"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ Trong Mathlib, biến phân của `f` trên một tập `s` là `eVariationOn f 
 3. một hàm Lipschitz trên $[a, b]$ có biến phân bị chặn trên $[a, b]$.
 
 Dùng `MonotoneOn.locallyBoundedVariationOn`, `MonotoneOn.eVariationOn_eq` và `LipschitzOnWith.locallyBoundedVariationOn`, cùng với định nghĩa của `LocallyBoundedVariationOn`.
+:::
+
+::: lean exr:bv-lean
 :::
 
 ::: exercise exr:bv-jordan-minimal {level=3}

@@ -1,0 +1,5 @@
+# The labels of figs/C4/c4-qnwt-rates.py in Vietnamese.
+'$\text{gradient descent}$': '$\text{hạ gradient}$'
+'$\text{L-BFGS}$': '$\text{L-BFGS}$'
+'$\text{BFGS}$': '$\text{BFGS}$'
+'$\text{Newton}$': '$\text{Newton}$'

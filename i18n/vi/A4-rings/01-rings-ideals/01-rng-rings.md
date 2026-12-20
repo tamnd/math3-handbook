@@ -1,7 +1,7 @@
 ---
 title: Vành
 source: content/A4-rings/01-rings-ideals/01-rng-rings.md
-source_hash: "5ed27abe"
+source_hash: "7d0e00e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,18 @@ Một **vành** là một tập $R$ với hai phép toán hai ngôi, một phép
 4. các luật phân phối đúng: $a(b + c) = ab + ac$ và $(a + b)c = ac + bc$ với mọi $a, b, c$.
 :::
 
+::: lean def:rng-ring
+:::
+
 Tiên đề đầu tiên là định nghĩa của một [[abelian-group|nhóm abel]] từ A3 (@def:grp-abelian), và nhóm cộng của $R$ là nhóm đó. Phép nhân không biến $R$ thành một nhóm, vì $0$ không có nghịch đảo (trừ trong một vành nhỏ ở dưới). Hai luật phân phối là các tiên đề duy nhất nối hai phép toán với nhau. Nếu không có chúng, một vành chỉ là hai cấu trúc không liên quan trên cùng một tập.
 
 Phần tử $1$ là duy nhất: nếu $1'$ là một phần tử thứ hai như vậy thì $1 = 1 \cdot 1' = 1'$. Ta gọi nó là phần tử đơn vị của $R$. Một số sách không đòi hỏi phần tử đơn vị, và với các sách đó, các số nguyên chẵn $2\mathbb{Z}$ là một vành. Trong tập sách này, mọi vành đều có một phần tử $1$, nên $2\mathbb{Z}$ không phải là một vành.
 
 ::: definition def:rng-commutative (Vành giao hoán)
 Một vành $R$ là một **vành giao hoán** khi $ab = ba$ với mọi $a, b$ trong $R$.
+:::
+
+::: lean def:rng-commutative
 :::
 
 ::: example ex:rng-number-rings (Các vành số)
@@ -65,6 +71,9 @@ Cho $R$ là một vành và cho $a, b, c \in R$. Khi đó:
 4. Theo phần 2, $(-1)a = -(1a) = -a$.
 5. Nếu $1 = 0$ thì theo phần 1, $a = 1a = 0a = 0$ với mọi $a$.
 6. Theo luật phân phối và phần 2, $a(b - c) = ab + a(-c) = ab - ac$. Quy tắc thứ hai tương tự.
+:::
+
+::: lean prop:rng-basic-rules
 :::
 
 Chứng minh của phần 1 là lý do vì sao $0$ không có nghịch đảo trong một vành với $1 \neq 0$: nếu $0b = 1$ thì $1 = 0$. Vậy “phép chia cho không” là không thể trong mọi vành khác vành không.

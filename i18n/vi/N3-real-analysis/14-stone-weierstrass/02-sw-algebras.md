@@ -1,7 +1,7 @@
 ---
 title: Các đại số hàm
 source: content/N3-real-analysis/14-stone-weierstrass/02-sw-algebras.md
-source_hash: "2620827c"
+source_hash: "81169487"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Từ đây trở đi, $K$ là một không gian mêtric compact và $C(K)$ là k
 
 ::: definition def:sw-subalgebra (Đại số hàm)
 Một tập $A \subseteq C(K)$ là một **đại số hàm** trên $K$, hay một đại số con của $C(K)$, khi nó là một không gian con tuyến tính của $C(K)$ và $fg \in A$ với mọi $f, g \in A$.
+:::
+
+::: lean def:sw-subalgebra
 :::
 
 ::: example ex:sw-algebras (Các đại số hàm)
@@ -34,12 +37,18 @@ $$ \lVert f_n g_n - f g \rVert_\infty \le \lVert f_n \rVert_\infty \lVert g_n - 
 Đại lượng này tiến tới $0$, nên $fg$ là giới hạn của các phần tử $f_n g_n$ của $A$, và $fg \in \overline A$.
 :::
 
+::: lean prop:sw-closure-algebra
+:::
+
 ## Hai điều kiện cần
 
 Khi nào một đại số con $A$ trù mật trong $C(K)$? Giả sử hai điểm $x \ne y$ của $K$ có $f(x) = f(y)$ với mọi $f \in A$. Tập các hàm $h$ với $h(x) = h(y)$ là đóng trong $C(K)$, vì giới hạn đều giữ nguyên đẳng thức này. Vậy nó chứa $\overline A$. Hàm $h = d(\cdot, x)$ liên tục, với $h(x) = 0 \ne h(y)$, nên $h$ không thuộc $\overline A$ và $A$ không trù mật. Tương tự, nếu một điểm $x$ nào đó có $f(x) = 0$ với mọi $f \in A$, thì $\overline A$ chỉ chứa các hàm bằng không tại $x$, và hằng số $1$ không thuộc $\overline A$.
 
 ::: definition def:sw-separates-points (Tách điểm)
 Một tập $A$ các hàm trên $K$ **tách điểm** khi với mọi $x \ne y$ trong $K$ có một $f \in A$ với $f(x) \ne f(y)$. Tập $A$ không triệt tiêu tại điểm nào của $K$ khi với mỗi $x \in K$ có một $f \in A$ với $f(x) \ne 0$.
+:::
+
+::: lean def:sw-separates-points
 :::
 
 Vậy một đại số con trù mật thì tách điểm và không triệt tiêu tại điểm nào. Định lý Stone-Weierstrass của @sec:sw-theorem là chiều ngược lại. Một đại số chứa các hằng số thì không triệt tiêu tại điểm nào. Một đại số chứa một hàm đơn ánh thì tách điểm, như các đa thức trên $[a, b]$ làm được với $x$.
@@ -64,6 +73,9 @@ $$ u = g k - g(x_1) k , \qquad v = g h - g(x_2) h . $$
 Các hàm này thuộc $A$, vì $A$ đóng với phép nhân và với các tổ hợp tuyến tính. Chúng thỏa mãn $u(x_1) = 0$, $u(x_2) = \big(g(x_2) - g(x_1)\big) k(x_2) \ne 0$, $v(x_2) = 0$ và $v(x_1) = \big(g(x_1) - g(x_2)\big) h(x_1) \ne 0$. Hàm
 $$ f = \frac{c_1}{v(x_1)} v + \frac{c_2}{u(x_2)} u $$
 thuộc $A$ và có giá trị $c_1$ tại $x_1$ và $c_2$ tại $x_2$.
+:::
+
+::: lean lem:sw-two-points
 :::
 
 Chứng minh không cần các hằng số trong $A$. Với các đa thức không có hệ số tự do trên $[1, 2]$, và $g = h = k = x$, nó cho $u = x^2 - x_1 x$ và $v = x^2 - x_2 x$.

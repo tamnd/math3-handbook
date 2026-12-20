@@ -42,6 +42,9 @@ $$ \lVert (T - S)(t\mathbf{u}) \rVert \le \lVert \mathbf{f}(\mathbf{a} + \mathbf
 The left side is $t \, \lVert (T - S)\mathbf{u} \rVert$, since $T - S$ is linear. We divide by $t = \lVert \mathbf{h} \rVert$ and let $t \to 0$. Both terms on the right tend to 0 by @eq:tot-derivative, so $(T - S)\mathbf{u} = \mathbf{0}$. Each nonzero vector is a multiple of a unit vector, so $T - S$ is the zero map.
 :::
 
+::: lean thm:total-derivative-unique
+:::
+
 The proof uses the fact that $U$ is open: from $\mathbf{a}$ we can move a little in each direction $\mathbf{u}$. The next result connects the total derivative with the directional derivatives.
 
 ::: proposition prop:tot-directional-linear (The derivative gives the directional derivatives)

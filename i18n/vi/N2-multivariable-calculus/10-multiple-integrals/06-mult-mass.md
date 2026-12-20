@@ -1,7 +1,7 @@
 ---
 title: Diện tích, thể tích và khối lượng
 source: content/N2-multivariable-calculus/10-multiple-integrals/06-mult-mass.md
-source_hash: "bc63dc60"
+source_hash: "7164d4a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một tấm đặt trên đầu một cây kim mà không rơi khi cây kim nằ
 Cho $D \subseteq \mathbb{R}^n$ đo được Jordan với $v(D) > 0$, và cho $\rho$ liên tục và dương trên bao đóng của $D$. Khối lượng của $D$ với mật độ $\rho$ là $m = \int_D \rho$. **Khối tâm** của $D$ là điểm $\bar{\mathbf{x}}$ có các tọa độ
 $$ \bar x_i = \frac{1}{m} \int_D x_i \, \rho(\mathbf{x}) \, d\mathbf{x} , \qquad i = 1, \dots, n . $$
 Khi $\rho$ là hằng số, $\bar{\mathbf{x}}$ không phụ thuộc vào $\rho$, và nó là trọng tâm của $D$.
+:::
+
+::: lean def:centre-of-mass
 :::
 
 Định nghĩa nói rằng $\int_D (x_i - \bar x_i) \rho(\mathbf{x}) \, d\mathbf{x} = 0$ với mỗi $i$: tấm cân bằng trên mỗi đường thẳng qua $\bar{\mathbf{x}}$ song song với một trục. Tích phân $\int_D x_i \rho$ là mômen của tấm đối với mặt phẳng $x_i = 0$. Trọng tâm là một giá trị trung bình: $\bar x_i$ là giá trị trung bình $\frac{1}{v(D)} \int_D x_i$ của tọa độ $x_i$ trên $D$.

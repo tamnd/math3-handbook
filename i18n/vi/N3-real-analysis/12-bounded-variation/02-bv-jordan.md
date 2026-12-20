@@ -1,7 +1,7 @@
 ---
 title: Phân tích Jordan
 source: content/N3-real-analysis/12-bounded-variation/02-bv-jordan.md
-source_hash: "1778196c"
+source_hash: "e97aee3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @fig:bv-opening, các lần tăng trừ đi các lần giảm cho $f(3) - 
 
 ::: definition def:bv-variation-function (Hàm biến phân)
 Cho $f \in BV[a, b]$. **Hàm biến phân** của nó là $v(x) = V_a^x(f)$ với $a < x \le b$, và $v(a) = 0$.
+:::
+
+::: lean def:bv-variation-function
 :::
 
 Theo @prop:bv-additive, $v(y) - v(x) = V_x^y(f)$ với $a \le x < y \le b$. Vậy $v$ tăng, và nó tăng ít nhất nhanh bằng mức $f$ dịch chuyển:
@@ -30,6 +33,9 @@ là các hàm tăng, bằng không tại $a$, và thỏa $f = f(a) + p - n$ và 
 Nếu $f = g - h$ với $g$ và $h$ tăng, thì $V_a^b(f) \le V_a^b(g) + V_a^b(h) = g(b) - g(a) + h(b) - h(a)$, là một số hữu hạn. Ngược lại, cho $f \in BV[a, b]$ và $x < y$. Theo @eq:bv-variation-dominates,
 $$ 2 \big( p(y) - p(x) \big) = v(y) - v(x) + f(y) - f(x) \ge 0 , $$
 và tương tự $2 (n(y) - n(x)) = v(y) - v(x) - (f(y) - f(x)) \ge 0$. Vậy $p$ và $n$ tăng. Các đẳng thức suy ra từ @eq:bv-jordan, và $v(a) = 0$ cho $p(a) = n(a) = 0$.
+:::
+
+::: lean thm:bv-jordan
 :::
 
 Cặp $(p, n)$ là **phân tích Jordan** của $f$. Hàm $p$ là biến phân dương, tức tổng các lần tăng của $f$ tới $x$, và $n$ là biến phân âm, tức tổng các lần giảm. @fig:bv-jordan cho thấy chúng với hàm số ở đầu chương. Phân tích này không duy nhất: cộng cùng một hàm tăng vào $p$ và $n$ cho một cặp khác. Nó là cặp nhỏ nhất theo một nghĩa mà @exr:bv-jordan-minimal làm cho chính xác.

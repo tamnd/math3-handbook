@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu
 source: content/N2-multivariable-calculus/07-extrema/06-ext-least-squares.md
-source_hash: "39066124"
+source_hash: "1866b0ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $A$ là một ma trận $m \times n$, cho $\mathbf{b} \in \mathbb{R}^m$, và
 $$ E(\hat{\mathbf{x}} + \mathbf{h}) = E(\hat{\mathbf{x}}) + \lVert A\mathbf{h} \rVert^2 \ge E(\hat{\mathbf{x}}) \qquad \text{với mọi } \mathbf{h} . $$
 Vậy $\hat{\mathbf{x}}$ là một điểm cực tiểu toàn cục. Ngược lại, một điểm cực tiểu toàn cục của $E$ trên $\mathbb{R}^n$ là một điểm tới hạn theo @thm:fermat-rn, nên $\nabla E(\hat{\mathbf{x}}) = \mathbf{0}$, và đây chính là các phương trình chuẩn theo @eq:ext-lsq-gradient.
 2. Nếu các cột của $A$ độc lập tuyến tính thì $A\mathbf{h} \ne \mathbf{0}$ với $\mathbf{h} \ne \mathbf{0}$. Vậy $\mathbf{h}^{\mathsf T}A^{\mathsf T}A\mathbf{h} = \lVert A\mathbf{h} \rVert^2 > 0$, và $A^{\mathsf T}A$ xác định dương. Khi đó nó khả nghịch (@thm:ata-invertible), và các phương trình chuẩn có đúng một nghiệm. Theo đẳng thức hiển thị trong phần 1, $E(\hat{\mathbf{x}} + \mathbf{h}) > E(\hat{\mathbf{x}})$ với $\mathbf{h} \ne \mathbf{0}$, nên không có điểm nào khác cho giá trị nhỏ nhất.
+:::
+
+::: lean prop:least-squares-minimum
 :::
 
 Chứng minh không dùng tiêu chuẩn đạo hàm cấp hai. Với một đa thức bậc hai, công thức Taylor là chính xác, và @eq:ext-lsq-expansion cho thấy toàn bộ hàm số cùng một lúc. Ma trận Hesse $2A^{\mathsf T}A$ nửa xác định dương với mọi $A$. Trong @sec:ext-convex điều này có nghĩa là $E$ lồi, và nó giải thích vì sao mỗi điểm tới hạn là một cực tiểu toàn cục.

@@ -38,6 +38,9 @@ So $\lVert T_i u \rVert \le 2n/s$, and with $s \to r$ we get $\lVert T_i u \rVer
 2. If the norms are unbounded, no $A_n$ contains a ball. So each closed set $A_n$ has an empty interior, and it is nowhere dense. The points with $\sup_i \lVert T_i x \rVert < \infty$ form the meagre set $\bigcup_n A_n$. Its complement is residual, and dense by @cor:baire-category.
 :::
 
+::: lean thm:baire-uniform-boundedness
+:::
+
 Banach and Steinhaus called part 2 the principle of the condensation of singularities [@banachsteinhaus1927]. If the norms are unbounded, then the bad points are not rare, but typical.
 
 ::: corollary cor:baire-pointwise-limit (Pointwise limits of bounded linear maps)
@@ -46,6 +49,9 @@ Let $V$ be a Banach space, $W$ a normed space, and $T_k \colon V \to W$ bounded 
 
 ::: proof
 The map $T$ is linear, since limits respect sums and multiples. A convergent sequence is bounded, so $\sup_k \lVert T_k x \rVert < \infty$ for each $x$, and $C = \sup_k \lVert T_k \rVert$ is finite by @thm:baire-uniform-boundedness. Then $\lVert T x \rVert = \lim_k \lVert T_k x \rVert \le C \lVert x \rVert$.
+:::
+
+::: lean cor:baire-pointwise-limit
 :::
 
 The completeness of $V$ is needed.

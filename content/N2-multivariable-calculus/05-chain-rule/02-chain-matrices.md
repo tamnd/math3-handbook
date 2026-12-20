@@ -15,6 +15,9 @@ $$ \frac{\partial (g_i \circ \mathbf{f})}{\partial x_j}(\mathbf{a}) = \sum_{k=1}
 By @thm:jacobian-represents-derivative, $J_{\mathbf{f}}(\mathbf{a})$ is the matrix of $D\mathbf{f}(\mathbf{a})$, and the same holds for $\mathbf{g}$ at $\mathbf{f}(\mathbf{a})$ and for $\mathbf{g} \circ \mathbf{f}$ at $\mathbf{a}$. By @thm:chain-rule-rn, $D(\mathbf{g} \circ \mathbf{f})(\mathbf{a})$ is the composition $D\mathbf{g}(\mathbf{f}(\mathbf{a})) \circ D\mathbf{f}(\mathbf{a})$, and by @thm:composition-matrix its matrix is the product of the two matrices. The formula @eq:chain-entries is the rule for the entry in row $i$ and column $j$ of a product (@def:matrix-product).
 :::
 
+::: lean thm:jacobian-product
+:::
+
 The sizes fit: $J_{\mathbf{g}}$ is $p \times m$ and $J_{\mathbf{f}}$ is $m \times n$, so the product is $p \times n$, the size of the Jacobian matrix of a map from $\mathbb{R}^n$ to $\mathbb{R}^p$. The index $k$ of the sum runs over the variables in the middle, the $m$ coordinates of $\mathbb{R}^m$.
 
 ::: example ex:chain-matrix-example (A product of a $2 \times 3$ and a $3 \times 2$ matrix)

@@ -1,0 +1,11 @@
+key: hubert1985
+type: article
+authors: [Lawrence Hubert, Phipps Arabie]
+title: Comparing partitions
+journal: Journal of Classification
+volume: 2
+number: 1
+year: 1985
+pages: 193-218
+doi: 10.1007/BF01908075
+note: Corrects the Rand index for chance under the model of random partitions with fixed cluster sizes, which gives the adjusted Rand index.

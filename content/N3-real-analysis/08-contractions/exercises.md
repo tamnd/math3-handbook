@@ -99,6 +99,9 @@ State these facts in Lean 4 with Mathlib. Mathlib writes `ContractingWith K f` f
 4. In a complete normed ring, $(1 - x) \sum_k x^k = 1$ when $\lVert x \rVert < 1$.
 :::
 
+::: lean exr:cmap-lean
+:::
+
 ::: exercise exr:cmap-power-contraction {level=3}
 Let $X$ be a nonempty complete metric space, and let $f \colon X \to X$ be a map such that $f^m$ is a contraction for some $m \ge 1$.
 

@@ -1,7 +1,7 @@
 ---
 title: Trường mới từ trường cũ
 source: content/A4-rings/02-quotient-rings/06-rquo-adjoin.md
-source_hash: "d9fef233"
+source_hash: "7b6c66d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Trong $F[x]/(f)$ lớp của $sf$ bằng không, nên $\bar t \bar g = \bar 1$. 
 Giả sử $f$ không bất khả quy, chẳng hạn $f = gh$ với $g$ và $h$ có bậc từ 1 tới $n - 1$. Các lớp $\bar g$ và $\bar h$ khác không, vì $f$ không chia hết một đa thức khác không có bậc nhỏ hơn. Nhưng $\bar g \bar h = \bar f = \bar 0$. Vậy $F[x]/(f)$ không phải là một miền nguyên.
 :::
 
+::: lean prop:rquo-irreducible-maximal
+:::
+
 Chứng minh cũng là một phương pháp. Để nghịch đảo $\bar g$, chạy [[extended-euclidean-algorithm|thuật toán Euclid mở rộng]] trên $f$ và $g$, và đọc ra $t$.
 
 ## Phép dựng của Kronecker
@@ -51,6 +54,9 @@ Cho $f \in F[x]$ bất khả quy bậc $n$. Cho $K = F[x]/(f)$, và cho $\alpha 
 4. Đây là @prop:quo-polys-mod-p: các lớp của $1, x, \dots, x^{n-1}$ tạo thành một cơ sở của $F[x]/(f)$.
 :::
 
+::: lean thm:rquo-adjoin-root
+:::
+
 Ta đồng nhất $F$ với bản sao của nó trong $K$, và viết $K = F(\alpha)$. Lớp $\alpha$ là một **nghiệm ghép thêm** của $f$. Mỗi phần tử của $K$ bằng $a_0 + a_1\alpha + \cdots + a_{n-1}\alpha^{n-1}$ với đúng một cách chọn các $a_i$ trong $F$. Để nhân hai phần tử, nhân chúng như các đa thức theo $\alpha$ rồi rút gọn bằng quy tắc $f(\alpha) = 0$. Số $n$ là [[extension-degree|bậc]] của $K$ trên $F$.
 
 ::: corollary cor:rquo-root-exists (Mọi đa thức đều có nghiệm ở đâu đó)
@@ -59,6 +65,9 @@ Cho $g \in F[x]$ có bậc ít nhất 1. Khi đó có một trường $K$ chứa
 
 ::: proof
 Một nhân tử bất khả quy $f$ của $g$ tồn tại: lấy một nhân tử của $g$ có bậc nhỏ nhất $\geq 1$. Khi đó $f$ có một nghiệm $\alpha$ trong $K = F[x]/(f)$ theo @thm:rquo-adjoin-root, và $g(\alpha) = 0$ vì $f$ chia hết $g$.
+:::
+
+::: lean cor:rquo-root-exists
 :::
 
 Lặp lại hệ quả, mỗi lần một nghiệm, và $g$ tách thành các nhân tử tuyến tính trên một trường đủ lớn. A5 bắt đầu từ điểm này.

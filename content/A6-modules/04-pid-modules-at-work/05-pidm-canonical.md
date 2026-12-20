@@ -50,7 +50,7 @@ These are coprime, so $\Delta_3 = 1$, and the Smith normal form is $\operatornam
 By @thm:canf-similarity, $C$ and $D$ are not similar, although they have the same characteristic polynomial. They do not even have the same minimal polynomial: $m_C = (x - 1)^2(x + 1)$ and $m_D = (x - 1)^3(x + 1)$.
 :::
 
-The two examples show the two ways to work. Moves give $P$ and $Q$, which we did not record here, but they need care with the units. Minors give the diagonal fast when one minor is a unit or when two are coprime, but there are $\binom{n}{k}^2$ minors of size $k$. The tests of `examples/A6/pidwork` compute the invariant factors of $B$, $C$ and $D$ with `examples/A4/canonical`, compare them with these results, and check that $C$ and $D$ are not similar.
+The two examples show the two ways to work. Moves give $P$ and $Q$, which we did not record here, but they need care with the units. Minors give the diagonal fast when one minor is a unit or when two are coprime, but there are $\binom{n}{k}^2$ minors of size $k$.
 
 ::: check chk:pidm-canonical
 1. Find the Smith normal form of $xI - J_2(5)$ and of $xI - 5I_2$, and conclude that the two matrices are not similar.

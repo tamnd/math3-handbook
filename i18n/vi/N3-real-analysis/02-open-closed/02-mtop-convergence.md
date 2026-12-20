@@ -1,7 +1,7 @@
 ---
 title: Dãy hội tụ
 source: content/N3-real-analysis/02-open-closed/02-mtop-convergence.md
-source_hash: "4a4f33a1"
+source_hash: "bdd2d6dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một dãy trong $X$ là một danh sách $x_1, x_2, x_3, \dots$ các điểm c�
 Một dãy $(x_n)$ trong $X$ hội tụ về $x \in X$ khi $d(x_n, x) \to 0$: với mỗi $\varepsilon > 0$ có một $N$ với $d(x_n, x) < \varepsilon$ với mọi $n \ge N$. Khi đó điểm $x$ là **giới hạn** của dãy, và ta viết $x_n \to x$ hoặc $\lim_{n \to \infty} x_n = x$.
 :::
 
+::: lean def:mtop-limit
+:::
+
 Nói cách khác, mỗi hình cầu $B(x, \varepsilon)$ chứa mọi số hạng $x_n$ kể từ một chỉ số nào đó trở đi. Vì mỗi tập mở chứa $x$ đều chứa một hình cầu quanh $x$, một dạng tương đương là: mỗi tập mở chứa $x$ đều chứa $x_n$ với mọi $n$ đủ lớn. Dạng này chỉ dùng các tập mở mà không dùng con số nào, và Chương 5 cùng G1 xây dựng dựa trên nó.
 
 ::: proposition prop:mtop-limit-unique (Giới hạn là duy nhất)
@@ -20,6 +23,9 @@ Một dãy trong một không gian mêtric có nhiều nhất một giới hạn
 
 ::: proof
 Cho $x_n \to x$ và $x_n \to y$. Với mỗi $n$, $d(x, y) \le d(x, x_n) + d(x_n, y)$, và vế phải dần tới 0. Vậy $d(x, y) \le \varepsilon$ với mỗi $\varepsilon > 0$, suy ra $d(x, y) = 0$ và $x = y$. Nếu $x_n \to x$, có một $N$ với $d(x_n, x) < 1$ với $n \ge N$. Hữu hạn số hạng đứng trước $x_N$ có khoảng cách hữu hạn tới $x$, nên mọi số hạng nằm trong một hình cầu $B(x, R)$ với $R = 1 + \max_{n < N} d(x_n, x)$.
+:::
+
+::: lean prop:mtop-limit-unique
 :::
 
 Chứng minh tính duy nhất dùng tính dương: $d(x, y) = 0$ chỉ khi $x = y$. Một hàm tuân theo hai quy tắc còn lại nhưng có $d(x, y) = 0$ với một cặp $x \ne y$ nào đó cho phép một dãy có hai giới hạn.

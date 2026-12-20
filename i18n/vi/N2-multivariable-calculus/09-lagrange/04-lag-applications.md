@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng
 source: content/N2-multivariable-calculus/09-lagrange/04-lag-applications.md
-source_hash: "bbdc8c17"
+source_hash: "b82ddabc"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ và dấu bằng chỉ xảy ra khi $x_1 = x_2 = \dots = x_n$.
 Cố định $s > 0$, và đặt $P(\mathbf{x}) = x_1 x_2 \cdots x_n$ trên tập $T$ các điểm có mọi $x_i \ge 0$ và $x_1 + \dots + x_n = s$. Tập $T$ đóng và bị chặn, nên $P$ có giá trị lớn nhất trên $T$. Giá trị này dương, vì $P(s/n, \dots, s/n) > 0$, nên nó đạt tại một điểm $\mathbf{a}$ có mọi $a_i > 0$, vì nếu không thì $P$ bằng 0 ở đó. Khi đó $\mathbf{a}$ là một cực đại địa phương của $P$ trên tập $x_1 + \dots + x_n = s$ trong tập mở $U = (0, \infty)^n$.
 
 Ràng buộc $g(\mathbf{x}) = x_1 + \dots + x_n$ có $\nabla g = (1, \dots, 1) \ne \mathbf{0}$. Vì $\partial_i P(\mathbf{x}) = P(\mathbf{x})/x_i$ trên $U$, định lý Lagrange cho $P(\mathbf{a})/a_i = \lambda$ với mọi $i$. Vậy mọi $a_i$ đều bằng $P(\mathbf{a})/\lambda$, do đó bằng $s/n$, và $\mathbf{a}$ là điểm duy nhất của $T$ tại đó $P$ lớn nhất. Điều này cho $x_1 \cdots x_n \le (s/n)^n$ trên $T$, với dấu bằng chỉ tại $\mathbf{a}$. Lấy $s = x_1 + \dots + x_n$ và lấy căn bậc $n$.
+:::
+
+::: lean prop:lag-am-gm
 :::
 
 Chứng minh cho thấy khuôn mẫu của nhiều bất đẳng thức: để chứng minh $F \le G$, cố định $G$ và chứng tỏ bằng nhân tử rằng giá trị lớn nhất của $F$ không vượt quá $G$. @exr:lag-weighted-am-gm chứng minh một dạng có trọng số theo cách này.

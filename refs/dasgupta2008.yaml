@@ -1,0 +1,10 @@
+key: dasgupta2008
+type: report
+authors: [Sanjoy Dasgupta]
+title: The hardness of k-means clustering
+series: Technical Report CS2008-0916
+publisher: Department of Computer Science and Engineering, University of California, San Diego
+year: 2008
+url: https://cseweb.ucsd.edu/~dasgupta/papers/kmeans.pdf
+open: true
+note: Proves that 2-means clustering is NP-hard, by a reduction from a form of not-all-equal satisfiability in a dimension that grows with the input.

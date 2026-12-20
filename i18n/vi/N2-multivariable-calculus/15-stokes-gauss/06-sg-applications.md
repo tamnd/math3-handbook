@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss và các định luật bảo toàn
 source: content/N2-multivariable-calculus/15-stokes-gauss/06-sg-applications.md
-source_hash: "2a470b5a"
+source_hash: "0ec32043"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $g$ liên tục trên một tập mở $U \subseteq \mathbb{R}^3$, và giả
 
 ::: proof
 Giả sử $g(\mathbf{p}) > 0$ tại một điểm $\mathbf{p}$ của $U$. Do tính liên tục, có một hình lập phương nhỏ $Q$ trong $U$ quanh $\mathbf{p}$ mà trên đó $g > g(\mathbf{p})/2$. Khi đó $\iiint_Q g \, dV \ge \frac{1}{2} g(\mathbf{p}) \operatorname{vol}(Q) > 0$, một mâu thuẫn. Nếu $g(\mathbf{p}) < 0$, áp dụng cùng lập luận cho $-g$.
+:::
+
+::: lean lem:sg-zero-integral
 :::
 
 ## Định luật Gauss

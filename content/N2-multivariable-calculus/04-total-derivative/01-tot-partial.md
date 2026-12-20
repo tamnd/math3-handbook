@@ -14,6 +14,9 @@ $$ \partial_i f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{e}_i)
 when the limit exists. We also write $\frac{\partial f}{\partial x_i}(\mathbf{a})$, and for a function of $(x, y)$ we write $f_x$ and $f_y$ for $\partial_1 f$ and $\partial_2 f$.
 :::
 
+::: lean def:partial-derivative
+:::
+
 Put $\varphi(t) = f(\mathbf{a} + t\mathbf{e}_i)$. This function of one variable moves the $i$-th coordinate and keeps the others fixed, and @eq:tot-partial says that $\partial_i f(\mathbf{a}) = \varphi'(0)$. So all the rules of N1 apply. To compute $\partial f / \partial x$, you treat $y$ and the other variables as constants and take the derivative with respect to $x$.
 
 ::: example ex:tot-partial-examples (Computing partial derivatives)

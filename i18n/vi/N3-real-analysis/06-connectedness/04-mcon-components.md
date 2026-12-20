@@ -1,7 +1,7 @@
 ---
 title: Thành phần liên thông
 source: content/N3-real-analysis/06-connectedness/04-mcon-components.md
-source_hash: "1e43466c"
+source_hash: "c27c34d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một không gian có một phép tách thì rã thành các mảnh. Mục này 
 
 ::: definition def:mcon-component (Thành phần liên thông)
 Cho $X$ là một không gian mêtric và cho $x \in X$. **Thành phần liên thông** của $x$ là hợp $C(x)$ của mọi tập con liên thông của $X$ chứa $x$.
+:::
+
+::: lean def:mcon-component
 :::
 
 ::: theorem thm:mcon-components (Các thành phần liên thông)
@@ -33,6 +36,9 @@ Cho $X$ là một không gian mêtric.
 *Phần 4.* Bao đóng của $C(x)$ liên thông theo @prop:mcon-closure, và nó chứa $x$. Vậy nó nằm trong $C(x)$, và $C(x)$ đóng. Nếu có hữu hạn thành phần liên thông, phần bù của một thành phần là hợp của các thành phần còn lại. Nó là một hợp hữu hạn của các tập đóng, và do đó nó đóng. Vậy thành phần đó là mở.
 :::
 
+::: lean thm:mcon-components
+:::
+
 @fig:mcon-components cho thấy một tập có ba thành phần liên thông.
 
 ::: figure fig:mcon-components {fig=n3-mcon-components width=0.75}
@@ -51,6 +57,9 @@ Phần cuối của @thm:mcon-components cần hữu hạn thành phần liên t
 
 ::: definition def:mcon-totally-disconnected (Không gian hoàn toàn không liên thông)
 Một không gian mêtric là **hoàn toàn không liên thông** khi mỗi thành phần liên thông của nó là một điểm đơn lẻ.
+:::
+
+::: lean def:mcon-totally-disconnected
 :::
 
 Một cách tương đương, không tập con liên thông nào có hai điểm trở lên. Một tập con liên thông $A$ của một không gian con $Y \subseteq X$ là liên thông khi xem như một tập con của $X$, vì nó có cùng mêtric. Ta dùng điều này trong các ví dụ.

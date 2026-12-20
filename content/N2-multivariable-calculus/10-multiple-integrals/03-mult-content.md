@@ -87,6 +87,9 @@ $$ f_D = f_{D_1} + f_{D_2} - f_{D_1 \cap D_2} . $$
 The last function is bounded and zero outside $D_1 \cap D_2$, a set of content zero. By the remark after @thm:mult-integrable-content-zero it is integrable with integral 0. The rule follows from part 1 of @thm:mult-integral-properties.
 :::
 
+::: lean prop:volume-additive
+:::
+
 So two regions that meet only along a curve have areas that add, as one expects. A square cut by its diagonal is two triangles, and each has half the area of the square.
 
 ::: pitfall pit:mult-not-jordan

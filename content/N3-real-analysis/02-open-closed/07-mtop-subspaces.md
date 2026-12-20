@@ -8,6 +8,9 @@ A subset $Y$ of a metric space $X$ is a metric space with the subspace metric (@
 Let $Y \subseteq X$ have the subspace metric. A set $U \subseteq Y$ is **open in** $Y$, or **relatively open** in $Y$, when it is an open set of the metric space $Y$. A set is closed in $Y$ when its complement in $Y$ is open in $Y$.
 :::
 
+::: lean def:mtop-relatively-open
+:::
+
 A ball of $Y$ is the trace on $Y$ of a ball of $X$ with the same center: $B_Y(y, r) = Y \cap B(y, r)$, since both sets contain the points of $Y$ at distance less than $r$ from $y$. This gives the open sets of $Y$ from those of $X$.
 
 ::: proposition prop:mtop-relatively-open (Open sets of a subspace)
@@ -18,6 +21,9 @@ Let $Y \subseteq X$. A set $U \subseteq Y$ is open in $Y$ exactly when $U = Y \c
 If $V$ is open in $X$ and $y \in Y \cap V$, some ball $B(y, r)$ lies in $V$, so $B_Y(y, r) = Y \cap B(y, r)$ lies in $Y \cap V$. Thus $Y \cap V$ is open in $Y$. Conversely, let $U$ be open in $Y$. For each $y \in U$ choose $r_y > 0$ with $B_Y(y, r_y) \subseteq U$, and let $V$ be the union of the balls $B(y, r_y)$ of $X$. Then $V$ is open in $X$, and $Y \cap V$ is the union of the sets $Y \cap B(y, r_y) = B_Y(y, r_y)$, which is $U$.
 
 For closed sets take complements: $Y \setminus (Y \cap V) = Y \cap (X \setminus V)$.
+:::
+
+::: lean prop:mtop-relatively-open
 :::
 
 ::: figure fig:mtop-relative-open {fig=n3-mtop-relative-open width=0.8}

@@ -1,0 +1,11 @@
+key: aloise2009
+type: article
+authors: [Daniel Aloise, Amit Deshpande, Pierre Hansen, Preyas Popat]
+title: NP-hardness of Euclidean sum-of-squares clustering
+journal: Machine Learning
+volume: 75
+number: 2
+year: 2009
+pages: 245-248
+doi: 10.1007/s10994-009-5103-0
+note: A short proof that the k-means problem is NP-hard for two clusters when the dimension is part of the input, which replaces an earlier proof that was not valid.

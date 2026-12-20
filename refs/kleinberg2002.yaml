@@ -1,0 +1,11 @@
+key: kleinberg2002
+type: inproceedings
+authors: [Jon Kleinberg]
+title: An impossibility theorem for clustering
+venue: Advances in Neural Information Processing Systems 15 (NIPS 2002)
+publisher: MIT Press
+pages: 446-453
+year: 2002
+url: https://papers.nips.cc/paper_files/paper/2002/hash/43e4e6a6f341e00671e123714de019a8-Abstract.html
+open: true
+note: Proves that no clustering function is scale invariant, rich and consistent, and shows that single linkage with a suitable stopping rule has any two of the three properties.

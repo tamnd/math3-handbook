@@ -1,7 +1,7 @@
 ---
 title: Phân tích trong miền Noether
 source: content/A4-rings/11-noetherian-rings/06-noeth-factorization.md
-source_hash: "17dedcf8"
+source_hash: "9baef84a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $R$ là một miền Noether. Mọi phần tử khác không và không kh�
 
 ::: proof
 Cho $\mathcal{S}$ là tập các iđêan chính $(a)$ sao cho $a$ khác không, không khả nghịch và không phải là tích các phần tử bất khả quy. Giả sử $\mathcal{S}$ khác rỗng. Theo @thm:noeth-equivalent, nó có một phần tử tối đại $(a)$. Khi đó $a$ không bất khả quy, nên $a = bc$ với $b$ và $c$ không khả nghịch. Cả hai đều khác không, và $(a) \subseteq (b)$. Bao hàm này là thực sự: nếu $(a) = (b)$, thì $a$ và $b$ liên kết theo @prop:ufd-associates-ideal, và $c$ sẽ khả nghịch. Tương tự, $(a) \subsetneq (c)$. Theo tính tối đại của $(a)$, các iđêan $(b)$ và $(c)$ không nằm trong $\mathcal{S}$. Vậy $b$ và $c$ là tích các phần tử bất khả quy, và $a = bc$ cũng vậy. Điều này mâu thuẫn với $(a) \in \mathcal{S}$.
+:::
+
+::: lean prop:noeth-factorization-exists
 :::
 
 Chứng minh này là chứng minh của Chương 4 bằng ngôn ngữ của phần tử tối đại. Nó chỉ dùng các iđêan chính, nên nó dùng được trong mọi miền mà trong đó các dây chuyền tăng các iđêan chính đều dừng.
@@ -45,6 +48,9 @@ Cho $R$ là một vành Noether và $I \neq R$ là một iđêan. Khi đó $I$ n
 
 ::: proof
 Tập các iđêan thực sự chứa $I$ khác rỗng, vì nó chứa $I$. Theo @thm:noeth-equivalent, nó có một phần tử tối đại $M$. Một iđêan $J$ với $M \subsetneq J \subsetneq R$ sẽ là một phần tử lớn hơn của tập đó. Vậy $M$ là một iđêan tối đại.
+:::
+
+::: lean prop:noeth-maximal-ideal
 :::
 
 Chứng minh của @thm:noeth-equivalent đã thực hiện một dãy các lựa chọn, nhờ tiên đề chọn phụ thuộc. Tiên đề này yếu hơn tiên đề chọn, mà bổ đề Zorn cần đến.

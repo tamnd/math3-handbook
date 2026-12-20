@@ -1,7 +1,7 @@
 ---
 title: Không gian định chuẩn hữu hạn chiều
 source: content/N3-real-analysis/07-normed-spaces/06-nsp-finite-dim.md
-source_hash: "fedca5ad"
+source_hash: "349ee304"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \lVert Tx \rVert \le \sum_k |c_k| \, \lVert Te_k \rVert \le \Big( \max_k \lVe
 Với phần 4, cho $A \subseteq V$ đóng và bị chặn. Tạo ảnh của nó qua $\Phi$ đóng và bị chặn trong $\mathbb{R}^n$, nên nó compact theo @thm:cpt-heine-borel. Ảnh $A$ của nó qua $\Phi$ compact theo @thm:mcont-compact-image. Các tập compact là đóng và bị chặn trong mỗi không gian mêtric, theo @prop:cpt-closed-bounded.
 :::
 
+::: lean cor:nsp-finite-dim
+:::
+
 ## Bổ đề Riesz
 
 Trong không gian vô hạn chiều, phần 4 không còn đúng. Trong $\ell^2$, các vectơ đơn vị $e_k$ có $d_2(e_j, e_k) = \sqrt 2$ với $j \ne k$, và do đó hình cầu đơn vị đóng không compact (@prop:cpt-l2-ball). Chứng minh đó dùng các góc vuông giữa các $e_k$. Một không gian định chuẩn tổng quát không có góc, và bổ đề tiếp theo thay thế chúng.
@@ -46,6 +49,9 @@ Cho $V$ là một không gian định chuẩn, $Y$ là một không gian con đ�
 ::: proof
 Lấy $v \in V$ nằm ngoài $Y$, và đặt $d = \inf_{y \in Y} \lVert v - y \rVert$ là khoảng cách từ nó tới $Y$. Khi đó $d > 0$: nếu không, các điểm của $Y$ tiến gần $v$ tùy ý, và $v$ nằm trong bao đóng của $Y$, tức là $Y$. Vì $d/\theta > d$ nên có một $y_0 \in Y$ với $\lVert v - y_0 \rVert \le d/\theta$. Đặt $x = (v - y_0)/\lVert v - y_0 \rVert$, nên $\lVert x \rVert = 1$. Với $y \in Y$, vectơ $y' = y_0 + \lVert v - y_0 \rVert \, y$ nằm trong $Y$, và
 $$ \lVert x - y \rVert = \frac{\lVert v - y' \rVert}{\lVert v - y_0 \rVert} \ge \frac{d}{d/\theta} = \theta . $$
+:::
+
+::: lean thm:nsp-riesz-lemma
 :::
 
 @fig:nsp-riesz-lemma minh họa chứng minh trong mặt phẳng với chuẩn $\lVert \cdot \rVert_\infty$, nơi mặt cầu đơn vị là một hình vuông.
@@ -60,6 +66,9 @@ Hình cầu đơn vị đóng $\{ x \in V : \lVert x \rVert \le 1 \}$ của mộ
 
 ::: proof
 Nếu $V$ hữu hạn chiều thì hình cầu đóng và bị chặn, và nó compact theo @cor:nsp-finite-dim. Cho $V$ vô hạn chiều. Lấy một $x_1$ bất kỳ với $\lVert x_1 \rVert = 1$. Giả sử $x_1, \dots, x_n$ đã được chọn. Các tổng của chúng với hệ số thực tạo thành một không gian con hữu hạn chiều $Y_n$, đóng theo @cor:nsp-finite-dim, và $Y_n \ne V$. Bổ đề Riesz với $\theta = \tfrac12$ cho một $x_{n+1}$ với $\lVert x_{n+1} \rVert = 1$ và $\lVert x_{n+1} - y \rVert \ge \tfrac12$ với mọi $y \in Y_n$, nói riêng với $y = x_1, \dots, x_n$. Dãy $(x_n)$ trong hình cầu đơn vị có $\lVert x_n - x_m \rVert \ge \tfrac12$ với $m \ne n$, nên không dãy con nào là dãy Cauchy, và không dãy con nào hội tụ. Theo @thm:cpt-sequential-equivalence, hình cầu không compact.
+:::
+
+::: lean cor:nsp-compact-ball
 :::
 
 Vậy các tập đóng và bị chặn của $C[0, 1]$, $\ell^1$ và $c_0$ không nhất thiết compact, và một hàm liên tục trên một tập như vậy có thể không có giá trị lớn nhất. Chương 10 mô tả các tập compact của $C(K)$: theo định lý Arzelà-Ascoli, đó là các tập đóng, bị chặn và đồng liên tục.

@@ -10,12 +10,18 @@ Connectedness is a topological property, so it can show that two spaces are not 
 Let $X$ be a connected metric space. A point $p \in X$ is a **cut point** of $X$ when $X \setminus \{ p \}$ is not connected.
 :::
 
+::: lean def:mcon-cut-point
+:::
+
 ::: proposition prop:mcon-cut-points (Homeomorphisms keep cut points)
 Let $h \colon X \to Y$ be a homeomorphism and let $p \in X$. Then $X \setminus \{ p \}$ and $Y \setminus \{ h(p) \}$ are homeomorphic, and they have the same number of components. In particular, if $X$ is connected, then $p$ is a cut point of $X$ exactly when $h(p)$ is a cut point of $Y$.
 :::
 
 ::: proof
 The restriction of $h$ to $X \setminus \{ p \}$ is a continuous bijection onto $Y \setminus \{ h(p) \}$, and its inverse is the restriction of $h^{-1}$, which is continuous too. So the two spaces are homeomorphic. A homeomorphism $g$ sends each component $C$ onto a component: $g(C)$ is connected by @thm:mcon-image, so it lies in a component $D$, and $g^{-1}(D)$ is a connected set that contains $C$, so it is $C$. So $g$ gives a bijection between the components of the two spaces.
+:::
+
+::: lean prop:mcon-cut-points
 :::
 
 The number of components of $X \setminus \{ p \}$ is a property of the point $p$ that a homeomorphism keeps. So two homeomorphic spaces have, for each $k$, the same number of points whose removal leaves $k$ components.
@@ -67,6 +73,9 @@ Let $X$ be connected and let $Y$ be totally disconnected. Each continuous map $f
 
 ::: proof
 The image $f(X)$ is connected by @thm:mcon-image. A connected subset of $Y$ lies in one component, which is a point. So $f(X)$ has at most one point.
+:::
+
+::: lean prop:mcon-constant
 :::
 
 So a continuous function $f \colon \mathbb{R} \to \mathbb{R}$ that takes only rational values is constant, since its values form a connected subset of $\mathbb{Q}$. The same holds for continuous maps from an interval to the Cantor set or to $\mathbb{Q}_p$.

@@ -1,7 +1,7 @@
 ---
 title: Rot và độ phân kỳ
 source: content/N2-multivariable-calculus/15-stokes-gauss/01-sg-curl-div.md
-source_hash: "1f003df3"
+source_hash: "5f9fd5c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong chương này, một trường vectơ trong không gian là một ánh x�
 ::: definition def:curl (Rot)
 Cho $\mathbf{F} = (P, Q, R)$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U \subseteq \mathbb{R}^3$. **Rot** của $\mathbf{F}$ là trường vectơ
 $$ \operatorname{curl} \mathbf{F} = \Big( \frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z}, \ \frac{\partial P}{\partial z} - \frac{\partial R}{\partial x}, \ \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \quad \text{trên } U . $$ {#eq:sg-curl}
+:::
+
+::: lean def:curl
 :::
 
 ::: definition def:divergence (Độ phân kỳ)

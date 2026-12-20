@@ -38,6 +38,9 @@ $$ \sum_{n = 2}^{N} a_n f(n) = A(N) f(N) - a_1 f(1) - \int_1^N A \, df . $$
 The step function $A$ is Riemann integrable, so @prop:bv-smooth-integrator gives $\int_1^N A \, df = \int_1^N A f' \, dx$. Add $a_1 f(1)$ to both sides.
 :::
 
+::: lean prop:bv-abel-summation
+:::
+
 ::: example ex:bv-harmonic (The harmonic numbers)
 Take $a_n = 1$ and $f(x) = 1/x$. Then $A(x) = \lfloor x \rfloor$, and with $\{x\} = x - \lfloor x \rfloor$ the formula @eq:bv-abel gives
 $$ H_N = \sum_{n = 1}^{N} \frac1n = 1 + \int_1^N \frac{\lfloor x \rfloor}{x^2} \, dx = 1 + \ln N - \int_1^N \frac{\{x\}}{x^2} \, dx . $$

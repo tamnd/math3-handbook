@@ -1,7 +1,7 @@
 ---
 title: Không gian mêtric
 source: content/N3-real-analysis/01-metric-spaces/02-ms-metric-spaces.md
-source_hash: "7160c825"
+source_hash: "7db93c1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X$ là một tập. Một **mêtric** trên $X$ là một hàm $d \colon X 
 3. (bất đẳng thức tam giác) $d(x, z) \le d(x, y) + d(y, z)$.
 
 Một **không gian mêtric** là một cặp $(X, d)$ gồm một tập $X$ và một mêtric $d$ trên $X$. Số $d(x, y)$ là khoảng cách giữa $x$ và $y$.
+:::
+
+::: lean def:ms-metric-space
 :::
 
 Một mêtric còn được gọi là một **hàm khoảng cách**. Khi mêtric đã rõ từ ngữ cảnh, ta viết $X$ cho không gian mêtric $(X, d)$. Một tập có thể mang nhiều mêtric, và khi đó ta phải gọi tên mêtric: mặt phẳng với $d_1$ và mặt phẳng với $d_2$ là hai không gian mêtric khác nhau trên cùng một tập.
@@ -44,6 +47,9 @@ Một phần của một không gian mêtric tự nó là một không gian mêt
 
 ::: definition def:ms-subspace-metric (Không gian con)
 Cho $(X, d)$ là một không gian mêtric và $Y \subseteq X$. Thu hẹp của $d$ lên $Y \times Y$ là một mêtric trên $Y$, gọi là **mêtric cảm sinh**. Tập $Y$ với mêtric này là một **không gian con mêtric** của $X$, hay gọi tắt là một không gian con.
+:::
+
+::: lean def:ms-subspace-metric
 :::
 
 Ba quy tắc đúng với các điểm của $Y$ vì chúng đúng với mọi điểm của $X$. Vậy các số hữu tỉ $\mathbb{Q}$, khoảng $[0, 1]$ và các số nguyên $\mathbb{Z}$ là các không gian con của $\mathbb{R}$. Đường tròn đơn vị $\{x \in \mathbb{R}^2 : x_1^2 + x_2^2 = 1\}$ là một không gian con của mặt phẳng. Mêtric cảm sinh của nó đo dây cung giữa hai điểm của đường tròn, chứ không đo cung tròn. Cung tròn cho một mêtric khác, như mặt cầu cho thấy ngay sau đây.
@@ -89,6 +95,9 @@ $$ |d(x, z) - d(y, z)| \le d(x, y) . $$
 
 ::: proof
 Bất đẳng thức tam giác cho $d(x, z) \le d(x, y) + d(y, z)$, nên $d(x, z) - d(y, z) \le d(x, y)$. Đổi chỗ $x$ và $y$ và dùng tính đối xứng ta được $d(y, z) - d(x, z) \le d(x, y)$. Hai bất đẳng thức này gộp lại chính là khẳng định.
+:::
+
+::: lean prop:ms-reverse-triangle
 :::
 
 Nói bằng lời: hai điểm gần nhau có khoảng cách gần như bằng nhau tới mỗi điểm thứ ba. Đây là dấu hiệu đầu tiên cho thấy hàm $x \mapsto d(x, z)$ liên tục, và @sec:ms-balls chứng minh điều tương tự cho khoảng cách tới một tập.

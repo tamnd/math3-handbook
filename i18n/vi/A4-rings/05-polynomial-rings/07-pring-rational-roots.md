@@ -1,7 +1,7 @@
 ---
 title: Nghiệm hữu tỉ
 source: content/A4-rings/05-polynomial-rings/07-pring-rational-roots.md
-source_hash: "7d5efa1d"
+source_hash: "9027b0ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $f = a_0 + a_1 x + \dots + a_n x^n$ trong $R[x]$ với $n \geq 1$ và $a_n \
 
 ::: proof
 Theo định lý về nghiệm và nhân tử trên trường $K$ (@prop:pring-factor-theorem), $x - a/b$ chia hết $f$ trong $K[x]$, nên $bx - a$ cũng vậy. Đa thức $bx - a$ là nguyên bản, vì các hệ số của nó có ước chung lớn nhất bằng $1$. Theo @lem:pring-divides-primitive, $f = (bx - a) g$ với $g = c_0 + \dots + c_{n-1} x^{n-1}$ trong $R[x]$. So sánh các hệ số cao nhất và các hệ số tự do: $a_n = b c_{n-1}$ và $a_0 = -a c_0$. Vậy $b \mid a_n$ và $a \mid a_0$. Nếu $f$ là monic, thì $b \mid 1$, nên $b$ khả nghịch và $a/b \in R$.
+:::
+
+::: lean cor:pring-rational-roots
 :::
 
 Với $R = \mathbb{Z}$ đây là @thm:rrt-rational-root, và trường hợp monic là @cor:rrt-monic. Chứng minh ở đây không dùng bất đẳng thức nào và không dùng bổ đề Euclid, chỉ dùng bổ đề Gauss, nên nó cũng dùng được trên $F[t]$.

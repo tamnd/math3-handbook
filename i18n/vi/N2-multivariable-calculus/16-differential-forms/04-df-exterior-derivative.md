@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm ngoài
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "bebdd4a2"
+source_hash: "eb184933"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $\omega$ là một $k$-dạng thuộc lớp $C^2$ trên $U$. Khi đó $d(d\o
 Do tính tuyến tính, xét $\omega = f \, dx_I$. Viết $f_j = \partial f / \partial x_j$ và $f_{jl} = \partial f_j / \partial x_l$. Khi đó $d\omega = \sum_j f_j \, dx_j \wedge dx_I$ và
 $$ d(d\omega) = \sum_{j=1}^{n} \sum_{l=1}^{n} f_{jl} \, dx_l \wedge dx_j \wedge dx_I . $$
 Các số hạng với $l = j$ bằng 0, vì $dx_j \wedge dx_j = 0$. Với $l \ne j$, các số hạng của $(j, l)$ và $(l, j)$ triệt tiêu nhau: $f_{jl} = f_{lj}$ theo định lý Schwarz (@thm:schwarz), và $dx_j \wedge dx_l = -dx_l \wedge dx_j$.
+:::
+
+::: lean thm:d-squared-zero
 :::
 
 Với @eq:df-grad-curl-div, định lý này áp dụng cho một hàm trong $\mathbb{R}^3$ nói rằng $\operatorname{curl} \nabla f = \mathbf{0}$, và áp dụng cho một 1-dạng nói rằng $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$. Đó là @prop:curl-grad-zero và @prop:div-curl-zero, hai trường hợp của một định lý với một chứng minh.

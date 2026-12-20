@@ -13,6 +13,9 @@ Let $f$ be bounded on $[a, b]$, and let $x \in [a, b]$. For $\delta > 0$ let $J_
 $$ \omega_f(x) = \lim_{\delta \to 0^+} \operatorname{osc}(f, J_\delta) = \inf_{\delta > 0} \operatorname{osc}(f, J_\delta) . $$ {#eq:leb-oscillation}
 :::
 
+::: lean def:leb-oscillation
+:::
+
 The limit exists because $\operatorname{osc}(f, J_\delta)$ decreases as $\delta$ decreases and is at least $0$.
 
 ::: proposition prop:leb-oscillation-continuity (Oscillation and continuity)
@@ -21,6 +24,9 @@ A bounded function $f$ on $[a, b]$ is continuous at $x$ if and only if $\omega_f
 
 ::: proof
 Let $f$ be continuous at $x$, and let $\varepsilon > 0$. Some $\delta > 0$ gives $|f(y) - f(x)| < \varepsilon$ for $y \in J_\delta$. Then $|f(y) - f(z)| < 2 \varepsilon$ for $y, z \in J_\delta$, so $\omega_f(x) \le 2 \varepsilon$. Conversely, if $\omega_f(x) = 0$ and $\varepsilon > 0$, some $\delta$ gives $\operatorname{osc}(f, J_\delta) < \varepsilon$. Since $x \in J_\delta$, this gives $|f(y) - f(x)| < \varepsilon$ for all $y \in J_\delta$.
+:::
+
+::: lean prop:leb-oscillation-continuity
 :::
 
 ::: example ex:leb-oscillations (Oscillations)

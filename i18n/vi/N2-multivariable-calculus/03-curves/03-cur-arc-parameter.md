@@ -1,7 +1,7 @@
 ---
 title: Tham số hóa lại theo độ dài cung
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "ddc627e9"
+source_hash: "6e5368ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một tham số hóa lại $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \var
 Cho $\varphi \colon [c, d] \to [a, b]$ giữ hướng, nên $\varphi' > 0$, $\varphi(c) = a$ và $\varphi(d) = b$. Theo @thm:arc-length-integral và quy tắc đổi biến của N1 (@thm:substitution),
 $$ L(\boldsymbol{\delta}) = \int_c^d \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, \varphi'(u) \, du = \int_a^b \lVert \boldsymbol{\gamma}'(t) \rVert \, dt = L(\boldsymbol{\gamma}) . $$
 Nếu $\varphi' < 0$ thì $|\varphi'| = -\varphi'$, hai đầu đổi chỗ cho nhau, và cùng phép tính cho cùng kết quả.
+:::
+
+::: lean prop:cur-length-invariant
 :::
 
 ## Hàm độ dài cung

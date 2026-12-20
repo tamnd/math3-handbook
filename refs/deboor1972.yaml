@@ -1,0 +1,12 @@
+key: deboor1972
+type: article
+authors: [Carl de Boor]
+title: On calculating with B-splines
+journal: Journal of Approximation Theory
+volume: 6
+number: 1
+year: 1972
+pages: 50-62
+doi: 10.1016/0021-9045(72)90080-9
+open: false
+note: Gives the recursion for the values of B-splines and the algorithms for computing with splines in the B-spline basis.

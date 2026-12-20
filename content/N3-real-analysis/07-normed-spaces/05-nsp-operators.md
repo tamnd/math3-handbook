@@ -9,11 +9,17 @@ Let $V$ and $W$ be normed spaces. A linear map $T \colon V \to W$ is a **bounded
 $$ \lVert Tx \rVert \le M \lVert x \rVert \quad \text{for all } x \in V . $$
 :::
 
+::: lean def:nsp-bounded-operator
+:::
+
 The word refers to the unit ball. A bounded linear map sends the unit ball into the ball of radius $M$, but it is not a bounded function on $V$ unless $T = 0$, since $\lVert T(cx) \rVert = |c| \, \lVert Tx \rVert$.
 
 ::: definition def:nsp-operator-norm (Operator norm)
 Let $V$ and $W$ be normed spaces. The bounded linear maps $V \to W$ form the **space of bounded linear maps** $L(V, W)$, and $L(V) = L(V, V)$. The **operator norm** of $T \in L(V, W)$ is
 $$ \lVert T \rVert = \sup \{ \lVert Tx \rVert : x \in V, \ \lVert x \rVert \le 1 \} . $$
+:::
+
+::: lean def:nsp-operator-norm
 :::
 
 For $x \ne 0$ the vector $x/\lVert x \rVert$ has the norm $1$, so $\lVert Tx \rVert \le \lVert T \rVert \, \lVert x \rVert$. Each constant $M$ of @def:nsp-bounded-operator is at least $\lVert T \rVert$. So $\lVert T \rVert$ is the least such constant.
@@ -34,6 +40,9 @@ and $T$ is bounded with $M = 2/\delta$.
 For part 2, sums and multiples of linear maps are linear, and $\lVert (S + T)x \rVert \le \lVert Sx \rVert + \lVert Tx \rVert$ and $\lVert (cT)x \rVert = |c| \, \lVert Tx \rVert$. Take the sup over $\lVert x \rVert \le 1$. This gives $\lVert S + T \rVert \le \lVert S \rVert + \lVert T \rVert$ and $\lVert cT \rVert = |c| \, \lVert T \rVert$. If $\lVert T \rVert = 0$, then $Tx = 0$ for all $x$. Finally $\lVert STx \rVert \le \lVert S \rVert \, \lVert Tx \rVert \le \lVert S \rVert \, \lVert T \rVert \, \lVert x \rVert$.
 
 For part 3, let $(T_n)$ be a Cauchy sequence in $L(V, W)$. For each $x$, $\lVert T_n x - T_m x \rVert \le \lVert T_n - T_m \rVert \, \lVert x \rVert$, so $(T_n x)$ is a Cauchy sequence of $W$ with a limit $Tx$. The map $T$ is linear, since $T_n(x + y) = T_n x + T_n y$ and $T_n(cx) = c T_n x$, and the operations are continuous by @prop:nsp-operations. Let $\varepsilon > 0$, and take $N$ with $\lVert T_n - T_m \rVert < \varepsilon$ for $m, n \ge N$. For $\lVert x \rVert \le 1$ and $m, n \ge N$, this gives $\lVert T_n x - T_m x \rVert < \varepsilon$. Let $m \to \infty$: then $\lVert T_n x - Tx \rVert \le \varepsilon$. So $T_n - T$ is bounded, $T = T_n - (T_n - T)$ is bounded, and $\lVert T_n - T \rVert \le \varepsilon$ for $n \ge N$.
+:::
+
+::: lean thm:nsp-bounded-continuous
 :::
 
 The proof of part 3 is the proof of @prop:nsp-uniformly-cauchy: convergence in $L(V, W)$ is uniform convergence on the unit ball of $V$.

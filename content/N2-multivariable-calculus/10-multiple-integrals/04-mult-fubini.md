@@ -31,6 +31,9 @@ Since $f$ is integrable, for each $\varepsilon > 0$ there is a partition $P$ wit
 Now let $f$ be continuous. Then $f$ is integrable on $A \times B$, and each function $\mathbf{y} \mapsto f(\mathbf{x}, \mathbf{y})$ is continuous on $B$, so it is integrable, by @thm:continuous-integrable-box. By @thm:uniform-continuity-rn, for each $\varepsilon > 0$ there is a $\delta > 0$ with $|f(\mathbf{x}, \mathbf{y}) - f(\mathbf{x}', \mathbf{y})| < \varepsilon$ when $\lVert \mathbf{x} - \mathbf{x}' \rVert < \delta$, since the two points are at the distance $\lVert \mathbf{x} - \mathbf{x}' \rVert$. Then $|F(\mathbf{x}) - F(\mathbf{x}')| \le \varepsilon \, v(B)$ by @thm:mult-integral-properties, so $F$ is continuous. The proof for the other order is the same, with the roles of $\mathbf{x}$ and $\mathbf{y}$ exchanged.
 :::
 
+::: lean thm:fubini-box
+:::
+
 The integrals on the right of @eq:mult-fubini are **iterated integrals**. We often drop the brackets and write $\int_a^b \int_c^d f(x, y) \, dy \, dx$; the inner integral belongs to the inner pair $\int_c^d \dots dy$. Applied again and again, the theorem reduces each integral of a continuous function over a box to $n$ integrals in one variable.
 
 ::: corollary cor:mult-iterated (Iterated integrals)

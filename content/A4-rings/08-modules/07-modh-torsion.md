@@ -18,6 +18,9 @@ Let $m$ be an element of an $R$-module. Then $Rm \cong R / \operatorname{Ann}(m)
 The map $\varphi: R \to Rm$, $\varphi(r) = rm$, is an onto homomorphism, and its kernel is $\operatorname{Ann}(m)$. Apply the first isomorphism theorem. The annihilator of the module $R/I$ is $I$, since $r(a + I) = I$ for all $a$ exactly when $r \cdot 1 \in I$.
 :::
 
+::: lean prop:modh-cyclic
+:::
+
 For $R = \mathbb{Z}$ this is the statement of A3 that a cyclic group is $\mathbb{Z}/n$ or $\mathbb{Z}$. For an operator $T$ and a vector $v$, it says that the cyclic subspace spanned by $v, Tv, T^2 v, \dots$ is isomorphic to $F[x]/(p)$, where $p$ is the monic polynomial of least degree with $p(T)v = 0$.
 
 ## Torsion
@@ -26,6 +29,9 @@ From here on in this section $R$ is a domain.
 
 ::: definition def:modh-torsion (Torsion)
 Let $R$ be a domain and $M$ an $R$-module. An element $m \in M$ is a **torsion element of a module** when $rm = 0$ for some $r \neq 0$ in $R$, that is when $\operatorname{Ann}(m) \neq 0$. The set of the torsion elements of $M$ is written $M_{\mathrm{tors}}$. The module $M$ is a **torsion module** when $M_{\mathrm{tors}} = M$, and it is *torsion-free* when $M_{\mathrm{tors}} = 0$.
+:::
+
+::: lean def:modh-torsion
 :::
 
 For $R = \mathbb{Z}$ these are the torsion elements and the torsion subgroup of an abelian group (A3, @def:fab-torsion).
@@ -40,6 +46,9 @@ $$ ab(rm + n) = rb(am) + a(bn) = 0 . $$
 So $rm + n$ is torsion, and $M_{\mathrm{tors}}$ passes the submodule test.
 
 Let $m + M_{\mathrm{tors}}$ be a torsion element of the quotient, with $r(m + M_{\mathrm{tors}}) = 0$ and $r \neq 0$. Then $rm$ is torsion: $s(rm) = 0$ for some $s \neq 0$. So $(sr)m = 0$ with $sr \neq 0$, and $m$ is torsion. So $m + M_{\mathrm{tors}}$ is $0$ in the quotient.
+:::
+
+::: lean prop:modh-torsion-submodule
 :::
 
 ::: pitfall pit:modh-torsion-domain (Torsion over a ring with zero divisors)

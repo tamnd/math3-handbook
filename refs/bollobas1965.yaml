@@ -1,0 +1,12 @@
+key: bollobas1965
+type: article
+authors: [Béla Bollobás]
+title: On generalized graphs
+journal: Acta Mathematica Academiae Scientiarum Hungaricae
+volume: 16
+number: 3-4
+year: 1965
+pages: 447-452
+doi: 10.1007/BF01904851
+open: false
+note: Proves the inequality for set pairs A_i, B_i with A_i and B_j disjoint exactly when i = j, the sum of 1/C(|A_i| + |B_i|, |A_i|) being at most 1.

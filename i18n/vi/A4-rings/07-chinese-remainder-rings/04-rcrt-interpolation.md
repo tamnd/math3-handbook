@@ -1,7 +1,7 @@
 ---
 title: Nội suy
 source: content/A4-rings/07-chinese-remainder-rings/04-rcrt-interpolation.md
-source_hash: "05777559"
+source_hash: "e03e2f0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ f = \sum_{i=0}^{n} b_i \, l_i, \qquad l_i = \prod_{j \neq i} \frac{x - a_j}{a
 Theo @eq:rcrt-values có một lớp modulo $m$ với các giá trị $b_0, \dots, b_n$, và chỉ một lớp. Số dư của nó khi chia cho $m$ là $f$ duy nhất có bậc không quá $n$ trong lớp đó. Hai đa thức bậc không quá $n$ có cùng các giá trị nằm trong cùng một lớp, vì hiệu của chúng có $n + 1$ nghiệm $a_i$ và do đó là một bội của $m$ (@thm:pring-roots). Bậc của hiệu không quá $n$, nên nó bằng $0$.
 
 Với công thức, theo chứng minh của @thm:rcrt-crt. Phần tử $e_i$ phải nằm trong tích của các iđêan $(x - a_j)$ với $j \neq i$, và nó phải bằng $1$ modulo $x - a_i$. Đa thức $l_i$ là một bội của mỗi $x - a_j$ với $j \neq i$, và $l_i(a_i) = 1$. Vậy $e_i = l_i$ thỏa mãn, và $f = \sum b_i l_i$ có các giá trị $b_i$. Mỗi $l_i$ có bậc $n$, nên $f$ bằng $0$ hoặc có bậc không quá $n$.
+:::
+
+::: lean thm:rcrt-interpolation
 :::
 
 Các $l_i$ là cơ sở Lagrange của A2, và định lý là @prop:dual-lagrange. Các phương trình @eq:rcrt-idempotents trở thành các đồng nhất thức

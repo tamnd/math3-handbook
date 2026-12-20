@@ -1,7 +1,7 @@
 ---
 title: Định lý Schwarz
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "cee1421c"
+source_hash: "11fdc231"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ S(h, k) = hk \, f_{xy}(\xi, \eta) . $$
 Cách nhóm thứ hai cho, theo cùng cách đó, một điểm $(\xi', \eta')$ của hình chữ nhật với $S(h, k) = hk \, f_{yx}(\xi', \eta')$. Vậy
 $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Bây giờ cho $h = k \to 0$. Cả hai điểm dần tới $(a, b)$, vì chúng nằm trong hình chữ nhật có các đỉnh $(a, b)$ và $(a + h, b + k)$. Do tính liên tục của $f_{xy}$ và $f_{yx}$ tại $(a, b)$, vế trái dần tới $f_{xy}(a, b)$ và vế phải dần tới $f_{yx}(a, b)$. Vậy hai giới hạn bằng nhau.
+:::
+
+::: lean thm:schwarz
 :::
 
 Với $n$ biến, hai trong các tọa độ đóng vai trò của $x$ và $y$ và các tọa độ còn lại được giữ cố định. Vậy định lý cho $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ mỗi khi cả hai đạo hàm riêng hỗn hợp liên tục tại $\mathbf{a}$.

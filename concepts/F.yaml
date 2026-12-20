@@ -4301,6 +4301,166 @@
   home: F6/09-abelian-categories/07-abc-embedding
   prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
   mathlib: CategoryTheory.Abelian.freyd_mitchell
+- id: monoidal-category
+  term:
+    en: monoidal category
+    vi: phạm trù monoidal
+  forms:
+    en: [monoidal categories, monoidal structure, tensor product of objects]
+    vi: [các phạm trù monoidal, cấu trúc monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [category, product-category, natural-isomorphism]
+  mathlib: CategoryTheory.MonoidalCategory
+- id: monoidal-unit
+  term:
+    en: unit object
+    vi: vật đơn vị
+  forms:
+    en: [unit objects, monoidal unit]
+    vi: [đơn vị monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.MonoidalCategory.tensorUnit
+- id: coherence-theorem
+  term:
+    en: coherence theorem
+    vi: định lý nhất quán
+  forms:
+    en: [coherence, Mac Lane's coherence theorem]
+    vi: [định lý nhất quán của Mac Lane]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, commutative-diagram]
+  mathlib: CategoryTheory.FreeMonoidalCategory
+- id: monoidal-functor
+  term:
+    en: monoidal functor
+    vi: hàm tử monoidal
+  forms:
+    en: [monoidal functors, lax monoidal functor, strong monoidal functor]
+    vi: [các hàm tử monoidal, hàm tử monoidal lỏng, hàm tử monoidal mạnh]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, functor, natural-transformation]
+  mathlib: CategoryTheory.Functor.Monoidal
+- id: braided-monoidal-category
+  term:
+    en: braided monoidal category
+    vi: phạm trù monoidal bện
+  forms:
+    en: [braided monoidal categories, braiding, braidings]
+    vi: [các phạm trù monoidal bện, phép bện]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.BraidedCategory
+- id: symmetric-monoidal-category
+  term:
+    en: symmetric monoidal category
+    vi: phạm trù monoidal đối xứng
+  forms:
+    en: [symmetric monoidal categories]
+    vi: [các phạm trù monoidal đối xứng]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [braided-monoidal-category]
+  mathlib: CategoryTheory.SymmetricCategory
+- id: monoid-object
+  term:
+    en: monoid object
+    vi: vật vị nhóm
+  forms:
+    en: [monoid objects, monoid in a monoidal category]
+    vi: [các vật vị nhóm]
+  home: F6/10-monoidal-closed/05-mcc-monoid-objects
+  prerequisites: [monoidal-category, monoid]
+  mathlib: CategoryTheory.MonObj
+- id: closed-monoidal-category
+  term:
+    en: closed monoidal category
+    vi: phạm trù monoidal đóng
+  forms:
+    en: [closed monoidal categories, monoidal closed category, closed category]
+    vi: [các phạm trù monoidal đóng]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [monoidal-category, right-adjoint]
+  mathlib: CategoryTheory.MonoidalClosed
+- id: internal-hom
+  term:
+    en: internal hom
+    vi: hom trong
+  forms:
+    en: [internal homs, internal hom functor]
+    vi: [hàm tử hom trong]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [closed-monoidal-category]
+  mathlib: CategoryTheory.ihom
+- id: cartesian-closed-category
+  term:
+    en: cartesian closed category
+    vi: phạm trù đóng Descartes
+  forms:
+    en: [cartesian closed categories, cartesian closed]
+    vi: [các phạm trù đóng Descartes]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [categorical-product, terminal-object, closed-monoidal-category]
+  mathlib: CategoryTheory.CartesianMonoidalCategory
+- id: exponential-object
+  term:
+    en: exponential object
+    vi: vật lũy thừa
+  forms:
+    en: [exponential objects]
+    vi: [các vật lũy thừa]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [cartesian-closed-category, evaluation-map]
+  mathlib: CategoryTheory.ihom
+- id: left-kan-extension
+  term:
+    en: left Kan extension
+    vi: mở rộng Kan trái
+  forms:
+    en: [left Kan extensions]
+    vi: [các mở rộng Kan trái]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsLeftKanExtension
+- id: right-kan-extension
+  term:
+    en: right Kan extension
+    vi: mở rộng Kan phải
+  forms:
+    en: [right Kan extensions]
+    vi: [các mở rộng Kan phải]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsRightKanExtension
+- id: pointwise-kan-extension
+  term:
+    en: pointwise Kan extension
+    vi: mở rộng Kan theo điểm
+  forms:
+    en: [pointwise Kan extensions]
+    vi: [các mở rộng Kan theo điểm]
+  home: F6/11-kan-extensions/03-kan-pointwise
+  prerequisites: [left-kan-extension, comma-category, categorical-colimit, categorical-limit]
+  mathlib: CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension
+- id: density-theorem
+  term:
+    en: density theorem
+    vi: định lý trù mật
+  forms:
+    en: []
+    vi: []
+  home: F6/11-kan-extensions/05-kan-density
+  prerequisites: [presheaf, yoneda-embedding, category-of-elements, categorical-colimit, cocomplete-category]
+  mathlib: CategoryTheory.Functor.Elements.isColimitYonedaCocone
+- id: coend
+  term:
+    en: coend
+    vi: đối mút
+  forms:
+    en: [coends]
+    vi: [các đối mút]
+  home: F6/11-kan-extensions/06-kan-coends
+  prerequisites: [functor-category, coequalizer, categorical-colimit]
+  mathlib: CategoryTheory.Limits.coend
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -5120,6 +5280,124 @@
     en: [guard conditions]
   home: F7/09-inductive-constructions/04-cic-recursion
   prerequisites: [structural-recursion, recursor]
+- id: identity-type
+  term:
+    en: identity type
+    vi: kiểu đồng nhất
+  forms:
+    en: [identity types]
+    vi: [các kiểu đồng nhất]
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [inductive-family, definitional-equality]
+- id: path-induction
+  term:
+    en: path induction
+    vi: quy nạp đường
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [identity-type, eliminator]
+- id: transport-along-path
+  term:
+    en: transport along a path
+    vi: vận chuyển dọc một đường
+  home: F7/11-identity-types/03-idty-groupoid
+  prerequisites: [identity-type, path-induction]
+- id: uniqueness-of-identity-proofs
+  term:
+    en: uniqueness of identity proofs
+    vi: tính duy nhất của chứng minh đồng nhất
+  forms:
+    en: [UIP]
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, proof-irrelevance]
+- id: axiom-k
+  term:
+    en: axiom K
+    vi: tiên đề K
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, path-induction]
+- id: groupoid-model
+  term:
+    en: groupoid model
+    vi: mô hình grupoit
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, uniqueness-of-identity-proofs]
+- id: contractible-type
+  term:
+    en: contractible type
+    vi: kiểu co rút được
+  forms:
+    en: [contractible types]
+    vi: [các kiểu co rút được]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, sigma-type]
+- id: bi-invertible-map
+  term:
+    en: bi-invertible map
+    vi: ánh xạ khả nghịch hai phía
+  forms:
+    en: [bi-invertible maps, bi-invertible]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, function-extensionality]
+- id: univalence-axiom
+  term:
+    en: univalence axiom
+    vi: tiên đề đơn trị
+  forms:
+    en: [univalence]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [bi-invertible-map, identity-type]
+- id: homotopy-type-theory
+  term:
+    en: homotopy type theory
+    vi: lý thuyết kiểu đồng luân
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, univalence-axiom]
+- id: kernel-expression
+  term:
+    en: kernel expression
+    vi: biểu thức của nhân kiểm tra
+  forms:
+    en: [kernel expressions]
+  home: F7/12-lean-kernel/02-lkern-expressions
+  prerequisites: [proof-kernel, de-bruijn-index]
+- id: delta-reduction
+  term:
+    en: δ-reduction
+    vi: phép δ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: zeta-reduction
+  term:
+    en: ζ-reduction
+    vi: phép ζ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: structure-eta
+  term:
+    en: η for structures
+    vi: η cho cấu trúc
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [eta-reduction, structure-type, definitional-equality]
+- id: diaconescu-theorem
+  term:
+    en: Diaconescu's theorem
+    vi: định lý Diaconescu
+  home: F7/12-lean-kernel/05-lkern-axioms
+  prerequisites: [axiom-of-choice, propositional-extensionality, function-extensionality]
+- id: axiom-dependency
+  term:
+    en: axioms of a declaration
+    vi: các tiên đề của một khai báo
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [standard-axioms, proof-kernel]
+- id: independent-checker
+  term:
+    en: independent checker
+    vi: trình kiểm tra độc lập
+  forms:
+    en: [independent checkers]
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [proof-kernel, de-bruijn-criterion]
 - id: many-one-reduction
   term:
     en: many-one reduction
@@ -5431,3 +5709,53 @@
     vi: [phương pháp tổn thương hữu hạn]
   home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
   prerequisites: [priority-method]
+- id: kolmogorov-complexity
+  term:
+    en: Kolmogorov complexity
+    vi: độ phức tạp Kolmogorov
+  forms:
+    en: [plain complexity, descriptional complexity]
+    vi: [độ phức tạp mô tả]
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [universal-turing-machine, computable-function]
+- id: invariance-theorem
+  term:
+    en: invariance theorem
+    vi: định lý bất biến
+  home: F5/12-kolmogorov-complexity/01-kolm-descriptions
+  prerequisites: [kolmogorov-complexity]
+- id: incompressible-string
+  term:
+    en: incompressible string
+    vi: chuỗi không nén được
+  forms:
+    en: [incompressible strings, incompressible, $c$-incompressible]
+    vi: [không nén được]
+  home: F5/12-kolmogorov-complexity/02-kolm-incompressible
+  prerequisites: [kolmogorov-complexity]
+- id: prefix-free-machine
+  term:
+    en: prefix-free machine
+    vi: máy không tiền tố
+  forms:
+    en: [prefix-free machines, self-delimiting machine]
+    vi: [các máy không tiền tố]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-code, kolmogorov-complexity]
+- id: prefix-free-complexity
+  term:
+    en: prefix-free complexity
+    vi: độ phức tạp không tiền tố
+  forms:
+    en: [prefix complexity, self-delimiting complexity]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, invariance-theorem]
+- id: chaitin-omega
+  term:
+    en: Chaitin's $\Omega$
+    vi: số $\Omega$ của Chaitin
+  forms:
+    en: [halting probability, Chaitin's constant]
+    vi: [xác suất dừng]
+  home: F5/12-kolmogorov-complexity/05-kolm-prefix
+  prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]

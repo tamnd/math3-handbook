@@ -1,7 +1,7 @@
 ---
 title: Nhóm tới hạn của một đồ thị
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "7ce60ce0"
+source_hash: "91c96a31"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,6 @@ Cố định một đỉnh $q$, và cho $L_q$ là ma trận $L$ sau khi xóa hà
 **Nhóm tới hạn** của $G$ là $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$.
 :::
 
-Định nghĩa dùng một đỉnh $q$. Định lý tiếp theo chỉ ra rằng nhóm này không phụ thuộc vào đỉnh đó, và nhóm là hữu hạn.
-
 ::: theorem thm:pidm-critical-order (Cấp của nhóm tới hạn)
 Cho $G$ là một đồ thị liên thông với $n \geq 2$ đỉnh.
 
@@ -48,7 +46,7 @@ Cho $G$ là một đồ thị liên thông với $n \geq 2$ đỉnh.
 3. Cho $PL_qQ = \operatorname{diag}(d_1, \dots, d_{n-1})$ là dạng chuẩn Smith. Khi đó $\det P \det Q = \pm 1$, nên $d_1 \cdots d_{n-1} = \pm\det L_q \neq 0$, và $K(G) \cong \bigoplus \mathbb{Z}/d_i$ theo @eq:pidm-presented, một nhóm có cấp $|d_1 \cdots d_{n-1}| = \det L_q$. Trong $\mathbb{Z} \oplus K(G)$, môđun con xoắn là $0 \oplus K(G)$. Một đẳng cấu môđun biến môđun con xoắn lên môđun con xoắn, nên theo phần 1, mỗi $K(G)$, ứng với mỗi $q$, đẳng cấu với môđun con xoắn của $\mathbb{Z}^n / L\mathbb{Z}^n$.
 :::
 
-Cấp $\det L_q$ như nhau với mọi $q$, và điều này không hiển nhiên khi nhìn vào các ma trận. Với hình vuông có một đường chéo của @ex:lap-square, có các cạnh $12$, $23$, $34$, $41$ và $13$, việc xóa đỉnh $4$ cho
+Với hình vuông có một đường chéo của @ex:lap-square, có các cạnh $12$, $23$, $34$, $41$ và $13$, việc xóa đỉnh $4$ cho
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
 còn việc xóa đỉnh $2$ cho một ma trận khác, cũng có định thức $8$. Các phần tử $-1$ của $L_4$ là phần tử khả nghịch, nên $\Delta_1 = 1$, và $\Delta_2 = 1$ cũng vậy (định thức con trên các hàng $1, 2$ và các cột $2, 3$ là $1 + 2 = 3$, và định thức con trên các hàng $1, 2$ và các cột $1, 2$ là $5$). Vậy $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal tìm ra kết quả này bằng các phép biến đổi.
 
@@ -113,7 +111,7 @@ Cấu hình ổn định mà một quá trình dừng lại không phụ thuộc
 Một cấu hình ổn định $c$ trên các đỉnh $v \neq q$ là *hồi quy* khi phép thử sau thành công: cộng vào mỗi $c_v$ số cạnh từ $v$ đến $q$, rồi ổn định hóa. Phép thử thành công khi mỗi đỉnh $v \neq q$ bắn đúng một lần.
 :::
 
-Đây là phép thử đốt cháy của Dhar. Tên gọi này đến từ một đám cháy bắt đầu tại $q$: một đỉnh bốc cháy khi số chip của nó ít nhất bằng số cạnh của nó mà ngọn lửa chưa lan tới, và $c$ là hồi quy khi ngọn lửa lan tới mọi đỉnh. Dhar đã chỉ ra rằng đây chính là các cấu hình quay trở lại hết lần này đến lần khác khi ta thêm chip một cách ngẫu nhiên rồi ổn định hóa kết quả, và điều này giải thích tên gọi đó.
+Đây là phép thử đốt cháy của Dhar. Tên gọi này đến từ một đám cháy bắt đầu tại $q$: một đỉnh bốc cháy khi số chip của nó ít nhất bằng số cạnh của nó mà ngọn lửa chưa lan tới, và $c$ là hồi quy khi ngọn lửa lan tới mọi đỉnh.
 
 ::: theorem thm:pidm-recurrent-group (Các cấu hình hồi quy)
 Cho $G$ liên thông, với một đỉnh hút $q$. Mỗi lớp kề của $L_q\mathbb{Z}^{n-1}$ trong $\mathbb{Z}^{n-1}$ chứa đúng một cấu hình hồi quy. Vậy số cấu hình hồi quy là $|K(G)| = \det L_q$.

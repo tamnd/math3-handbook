@@ -1,0 +1,11 @@
+key: lloyd1982
+type: article
+authors: [Stuart P. Lloyd]
+title: Least squares quantization in PCM
+journal: IEEE Transactions on Information Theory
+volume: 28
+number: 2
+year: 1982
+pages: 129-137
+doi: 10.1109/TIT.1982.1056489
+note: The Bell Laboratories memorandum of 1957, published 25 years later. It finds the levels of a quantizer with the least mean squared error by alternating the nearest-level partition and the conditional means, the algorithm of Section 7.3.

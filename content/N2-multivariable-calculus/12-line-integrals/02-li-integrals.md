@@ -127,6 +127,9 @@ Let $\mathbf{F}$ and $\mathbf{G}$ be continuous vector fields on an open set $U$
 Part 1 is the linearity of the integral on each piece. For part 2, the joined curve on $[a, b + d - c]$ is $\boldsymbol{\gamma}_1$ on $[a, b]$ and $t \mapsto \boldsymbol{\gamma}_2(t - b + c)$ on $[b, b + d - c]$. The integral over the second interval is the integral of $\boldsymbol{\gamma}_2$ over $[c, d]$ after the shift $u = t - b + c$, which has $du = dt$. For part 3, the Cauchy-Schwarz inequality gives $|\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)| \le M \lVert \boldsymbol{\gamma}'(t) \rVert$. Integrate on each piece and add. The sum of the integrals of $\lVert \boldsymbol{\gamma}' \rVert$ is $L$ by @thm:arc-length-integral.
 :::
 
+::: lean prop:li-rules
+:::
+
 ## Curves given by points
 
 A GPS track or the output of a drawing program gives a curve as a list of points $\mathbf{p}_0, \mathbf{p}_1, \dots, \mathbf{p}_m$, with no formula. Then we replace the curve by the polygonal path through the points and use the field at the middle of each chord:

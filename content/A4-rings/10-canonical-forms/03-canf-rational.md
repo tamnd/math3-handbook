@@ -10,6 +10,9 @@ $$ R(A) = C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s) $$
 is the [[rational-canonical-form|rational canonical form]] of $A$. Here $C(d)$ is the companion matrix of A2 (@def:rcf-companion), with ones below the diagonal and $-a_0, \dots, -a_{k-1}$ in the last column for $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$.
 :::
 
+::: lean def:canf-rational-form
+:::
+
 The first step is a basis of one cyclic summand.
 
 ::: lemma lem:canf-companion-basis (A cyclic module and its companion matrix)
@@ -18,6 +21,9 @@ Let $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$ be monic of degree $k \geq 1$, and 
 
 ::: proof
 Each $f$ has a remainder $r$ of degree less than $k$ on division by $d$, and $\bar f = \bar r$, so the classes span. If $c_0 \bar 1 + \dots + c_{k-1}\bar x^{k-1} = 0$, then $d$ divides a polynomial of degree less than $k$, so the polynomial is $0$ and all $c_i = 0$. Multiplication by $x$ maps $\bar x^{i}$ to $\bar x^{i+1}$ for $i < k - 1$: these are the ones below the diagonal. It maps $\bar x^{k-1}$ to $\bar x^k = -a_0 \bar 1 - \dots - a_{k-1}\bar x^{k-1}$, the last column.
+:::
+
+::: lean lem:canf-companion-basis
 :::
 
 ::: theorem thm:canf-rational (The rational canonical form)

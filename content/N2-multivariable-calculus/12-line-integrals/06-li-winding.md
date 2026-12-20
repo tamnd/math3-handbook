@@ -11,6 +11,9 @@ The **angle field** is the vector field on $\mathbb{R}^2 \setminus \{\mathbf{0}\
 $$ \mathbf{A}(x, y) = \Big( \frac{-y}{x^2 + y^2}, \ \frac{x}{x^2 + y^2} \Big) . $$ {#eq:li-angle-field}
 :::
 
+::: lean def:angle-field
+:::
+
 Its arrows go around the origin counterclockwise, and their length is $1/\lVert (x, y) \rVert$, so they are long near the origin and short far away (@fig:li-angle-field). The field is of class $C^1$, and it is closed:
 $$ \frac{\partial}{\partial x} \frac{x}{x^2 + y^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial}{\partial y} \frac{-y}{x^2 + y^2} . $$
 On the circle of radius $\rho$ about the origin, $\boldsymbol{\gamma}(t) = (\rho\cos t, \rho\sin t)$ for $0 \le t \le 2\pi$, we get $\mathbf{A}(\boldsymbol{\gamma}(t)) = \frac{1}{\rho}(-\sin t, \cos t)$ and $\boldsymbol{\gamma}'(t) = \rho(-\sin t, \cos t)$. The dot product is 1, so

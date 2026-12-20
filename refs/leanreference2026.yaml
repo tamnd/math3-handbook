@@ -1,0 +1,11 @@
+key: leanreference2026
+type: web
+authors: [Lean FRO]
+last_names: [Lean FRO]
+title: The Lean Language Reference
+publisher: Lean FRO
+year: 2026
+url: https://lean-lang.org/doc/reference/latest/
+accessed: 2026-12-21
+open: true
+note: The reference manual of Lean 4, with sections on the kernel, the axioms, definitions, external kernels and the validation of proofs.

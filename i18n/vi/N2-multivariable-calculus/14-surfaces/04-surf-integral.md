@@ -1,7 +1,7 @@
 ---
 title: Tích phân mặt của hàm
 source: content/N2-multivariable-calculus/14-surfaces/04-surf-integral.md
-source_hash: "7d380a9c"
+source_hash: "69e72110"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một vỏ kim loại mỏng có hình dạng của một mặt $S$, và mật �
 Cho $\mathbf{r}$ là một mảnh mặt chính quy với miền tham số $D$, cho $S = \mathbf{r}(D)$, và cho $f$ là một hàm liên tục trên $S$. **Tích phân mặt** của $f$ trên $S$ là
 $$ \iint_S f \, dS = \iint_D f\big( \mathbf{r}(u, v) \big) \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, dA . $$ {#eq:surf-integral}
 Với một mặt gồm hữu hạn mảnh có các ảnh chỉ gặp nhau dọc theo các cạnh của chúng, nó là tổng các tích phân trên các mảnh.
+:::
+
+::: lean def:surface-integral-scalar
 :::
 
 Hàm dưới dấu tích phân ở vế phải liên tục trên $D$, nên tích phân tồn tại. Với $f = 1$, ta được diện tích của @def:surface-area. Tích phân mặt có các quy tắc của tích phân trong Chương 10. Nó tuyến tính theo $f$, nó không âm khi $f \ge 0$, và nó nằm giữa $\min f \cdot \operatorname{area}(S)$ và $\max f \cdot \operatorname{area}(S)$. Trong @sec:surf-reparametrization, ta chứng minh rằng nó không phụ thuộc vào mảnh.

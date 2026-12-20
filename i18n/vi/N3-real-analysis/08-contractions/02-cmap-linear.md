@@ -1,7 +1,7 @@
 ---
 title: Phương trình tuyến tính và chuỗi Neumann
 source: content/N3-real-analysis/08-contractions/02-cmap-linear.md
-source_hash: "fc979f37"
+source_hash: "71996405"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ (I - T) S_n = S_n (I - T) = I - T^{n+1} . $$
 Các số hạng của một chuỗi hội tụ dần tới $0$, nên $\lVert T^{n+1} \rVert \to 0$. Phép nhân với toán tử cố định $I - T$ là một ánh xạ tuyến tính bị chặn của $L(V)$, nên nó liên tục, và $(I - T) S_n \to (I - T) S$. Qua giới hạn, $(I - T) S = S (I - T) = I$. Vậy $I - T$ là một song ánh với nghịch đảo $S$.
 :::
 
+::: lean prop:cmap-neumann
+:::
+
 Chuỗi $\sum_k T^k$ là **chuỗi Neumann** của $T$. Đó là chuỗi cấp số nhân $1/(1 - t) = \sum t^k$, với một toán tử thay cho số $t$. Các tổng riêng của nó là các bước lặp ở trên, nên @prop:cmap-a-posteriori cho một cận sai số cho chúng. Điều kiện $\sum \lVert T^k \rVert < \infty$ yếu hơn $\lVert T \rVert < 1$. @sec:cmap-integral-equations dùng nó cho các toán tử có lũy thừa co lại nhanh, trong khi bản thân toán tử không nhỏ.
 
 Mệnh đề cũng cho thấy một toán tử bị chặn gần một toán tử khả nghịch thì khả nghịch. Sự kiện này trở lại trong Chương 11, trong chứng minh định lý hàm ngược.
@@ -38,6 +41,9 @@ Cho $V$ là một không gian Banach, và cho $A \in L(V)$ có một nghịch đ
 
 ::: proof
 Viết $B = A(I - T)$ với $T = A^{-1}(A - B)$. Khi đó $\lVert T \rVert \le \lVert A^{-1} \rVert \, \lVert A - B \rVert < 1$, nên $I - T$ có một nghịch đảo bị chặn theo @prop:cmap-neumann. Vậy $B$ có nghịch đảo bị chặn $(I - T)^{-1} A^{-1}$.
+:::
+
+::: lean cor:cmap-invertible-open
 :::
 
 ## Phép lặp Jacobi

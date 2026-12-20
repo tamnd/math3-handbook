@@ -22,6 +22,9 @@ For a map $f \colon X \to Y$ between metric spaces, the following are equivalent
 *(2) is equivalent to (3).* A set is closed exactly when its complement is open, and $f^{-1}(Y \setminus V) = X \setminus f^{-1}(V)$.
 :::
 
+::: lean thm:mcont-open-preimage
+:::
+
 The theorem gives a quick way to see that a set is open or closed: write it as a preimage. For a continuous function $g \colon X \to \mathbb{R}$ and a number $c$, the set $\{ x : g(x) < c \}$ is the preimage of the open interval $(-\infty, c)$, so it is open. The sets $\{ x : g(x) \le c \}$ and $\{ x : g(x) = c \}$ are preimages of closed sets, so they are closed. In particular, the zero set of a continuous function is closed.
 
 ::: example ex:mcont-preimage-sets (Sets given by inequalities)

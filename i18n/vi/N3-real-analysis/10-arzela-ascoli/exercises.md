@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/10-arzela-ascoli/exercises.md
-source_hash: "dca37245"
+source_hash: "909f211b"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Trong Lean với Mathlib, họ $F \colon \iota \to (\beta \to \alpha)$ là đồ
 1. Phát biểu và chứng minh rằng một họ hàm $\mathbb{R} \to \mathbb{R}$ có chung một hằng số Lipschitz $K$ là đồng liên tục đều. Dùng `LipschitzWith.uniformEquicontinuous`.
 2. Áp dụng nó cho họ hằng $n \mapsto \sin$, với `Real.lipschitzWith_sin`.
 3. Tìm phát biểu của `BoundedContinuousFunction.arzela_ascoli`, và so sánh các giả thiết của nó với các giả thiết của @thm:asc-arzela-ascoli.
+:::
+
+::: lean exr:asc-lean
 :::
 
 ::: exercise exr:asc-total-boundedness {level=3}

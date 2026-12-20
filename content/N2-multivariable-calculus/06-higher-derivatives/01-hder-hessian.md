@@ -20,6 +20,9 @@ $$ H_f(\mathbf{a}) = \begin{bmatrix} \partial_1 \partial_1 f(\mathbf{a}) & \cdot
 whose entry in row $i$ and column $j$ is $\partial_j \partial_i f(\mathbf{a})$.
 :::
 
+::: lean def:hessian
+:::
+
 Row $i$ of $H_f(\mathbf{a})$ holds the partial derivatives of the function $\partial_i f$, so it is the gradient of $\partial_i f$ at $\mathbf{a}$ written as a row. So the Hessian matrix is the Jacobian matrix of the gradient (@def:jacobian-matrix):
 $$ H_f(\mathbf{a}) = J_{\nabla f}(\mathbf{a}) . $$ {#eq:hder-hessian-jacobian}
 When $\nabla f$ is differentiable at $\mathbf{a}$, its derivative is the linear map with the matrix $H_f(\mathbf{a})$ (@thm:jacobian-represents-derivative). The gradient tells you how $f$ changes, and the Hessian matrix tells you how the gradient changes.

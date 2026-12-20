@@ -1,0 +1,12 @@
+key: koenker1978
+type: article
+authors: [Roger Koenker, Gilbert Bassett Jr.]
+title: Regression Quantiles
+journal: Econometrica
+volume: 46
+number: 1
+year: 1978
+pages: 33-50
+doi: 10.2307/1913643
+open: false
+note: Defines the regression quantiles as minimizers of the sum of check losses, writes them as a linear program, and proves their equivariance and the count of residuals below the fit.

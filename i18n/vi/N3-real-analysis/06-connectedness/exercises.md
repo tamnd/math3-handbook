@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/06-connectedness/exercises.md
-source_hash: "e3ec3c39"
+source_hash: "a3098a3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Hãy phát biểu các sự kiện sau trong Lean 4 với Mathlib, và chứng m
 1. Ảnh của $[a, b]$ qua một hàm liên tục $f \colon \mathbb{R} \to \mathbb{R}$ là tiền liên thông (`IsPreconnected`).
 2. Định lý giá trị trung gian của @cor:mcon-ivt trên một không gian tiền liên thông.
 3. Một tập liên thông đường thì liên thông (@thm:mcon-path-connected).
+:::
+
+::: lean exr:mcon-lean
 :::
 
 ::: exercise exr:mcon-comb {level=3}

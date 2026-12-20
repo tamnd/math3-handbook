@@ -30,6 +30,9 @@ Examples 3 and 5 look alike: in each, the middle module is built from the two en
 A short exact sequence $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ is a **split exact sequence**, or *splits*, when there is a homomorphism $s: P \to M$ with $g s = \mathrm{id}_P$.
 :::
 
+::: lean def:modh-split
+:::
+
 ::: theorem thm:modh-split (The splitting lemma)
 For a short exact sequence $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ of $R$-modules, the following are equivalent.
 
@@ -44,6 +47,9 @@ For a short exact sequence $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ o
 1 implies 3. Put $h(n, p) = f(n) + s(p)$. It is a homomorphism, $h(n, 0) = f(n)$, and $g h(n, p) = gf(n) + gs(p) = 0 + p = p$, since $gf = 0$. It is injective: if $f(n) + s(p) = 0$, apply $g$ to get $p = 0$, and then $f(n) = 0$ gives $n = 0$. It is onto: for $m \in M$ put $p = g(m)$. Then $g(m - s(p)) = p - p = 0$, so $m - s(p) = f(n)$ for some $n$, by exactness at $M$, and $m = h(n, p)$.
 
 That 2 implies 3 is @exr:modh-splitting-lemma. It builds $h^{-1}(m) = (r(m), g(m))$.
+:::
+
+::: lean thm:modh-split
 :::
 
 So a short exact sequence splits exactly when the middle module is the direct sum of the two ends, in a way that fits the maps. Then $f(N)$ is a direct summand of $M$, with complement $s(P)$.
@@ -66,6 +72,9 @@ If $P$ is free, then every short exact sequence $0 \to N \to M \xrightarrow{g} P
 
 ::: proof
 Let $(e_i)$ be a basis of $P$. Since $g$ is onto, choose $m_i \in M$ with $g(m_i) = e_i$. By @thm:modh-free-universal there is a homomorphism $s: P \to M$ with $s(e_i) = m_i$. Then $gs$ and $\mathrm{id}_P$ agree on the basis, so $gs = \mathrm{id}_P$ by the uniqueness in the same theorem.
+:::
+
+::: lean prop:modh-free-splits
 :::
 
 For example, let $\varphi: M \to \mathbb{Z}^k$ be an onto homomorphism of abelian groups. Then $M \cong \ker\varphi \oplus \mathbb{Z}^k$. Chapter 9 uses this to split off the free part of a module over a principal ideal domain.

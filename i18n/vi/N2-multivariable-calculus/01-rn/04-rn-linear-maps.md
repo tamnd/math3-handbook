@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính và chuẩn của chúng
 source: content/N2-multivariable-calculus/01-rn/04-rn-linear-maps.md
-source_hash: "9128bd83"
+source_hash: "9e3f178b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ và với mỗi $i$ và $j$ có một vectơ đơn vị $\mathbf{x}$ với $\lVe
 Gọi $\mathbf{r}_i$ là hàng thứ $i$ của $A$. Tọa độ thứ $i$ của $A\mathbf{x}$ là $\mathbf{r}_i \cdot \mathbf{x}$, và theo bất đẳng thức Cauchy-Schwarz $(\mathbf{r}_i \cdot \mathbf{x})^2 \le \lVert \mathbf{r}_i \rVert^2 \lVert \mathbf{x} \rVert^2$. Cộng theo $i$ ta được
 $$ \lVert A\mathbf{x} \rVert^2 \le \big( \lVert \mathbf{r}_1 \rVert^2 + \dots + \lVert \mathbf{r}_m \rVert^2 \big) \lVert \mathbf{x} \rVert^2 , $$
 và tổng trong ngoặc là tổng của mọi $a_{ij}^2$. Với khẳng định thứ hai, lấy $\mathbf{x} = \mathbf{e}_j$. Khi đó $A\mathbf{e}_j$ là cột thứ $j$ của $A$, và chuẩn của nó không nhỏ hơn độ lớn $|a_{ij}|$ của tọa độ thứ $i$ của nó, theo @eq:rn-coordinate-bound.
+:::
+
+::: lean prop:operator-norm-bound
 :::
 
 Số trong ngoặc ở @eq:rn-frobenius-bound là chuẩn Frobenius $\lVert A \rVert_F$ của A1 (@def:frobenius-norm). Vậy tập các số $\lVert A\mathbf{x} \rVert$ với $\lVert \mathbf{x} \rVert \le 1$ bị chặn trên bởi $\lVert A \rVert_F$, và nó có cận trên đúng theo tính đầy đủ của $\mathbb{R}$.

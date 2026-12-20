@@ -16,6 +16,9 @@ Let $p$ be an odd prime. If $a$ and $b$ in $\mathbb{F}_p$ are not zero and not s
 The map $s(c) = c^2$ is a homomorphism from the group $\mathbb{F}_p^\times$ of nonzero elements to itself. Its kernel consists of the roots of $x^2 - 1$, which are $1$ and $-1$, and these differ since $p$ is odd. So the image $H$, the group of nonzero squares, has $(p - 1)/2$ elements, and it has index 2 in $\mathbb{F}_p^\times$. So $H$ has only one other coset, the set of nonsquares. Since $a$ and $b$ both lie in it, $b = ah$ for some $h \in H$. Then $ab = a^2 h$ is a product of two squares, and so a square.
 :::
 
+::: lean lem:irrt-squares
+:::
+
 ::: proposition prop:irrt-x4-plus-1 (The polynomial $x^4 + 1$)
 The polynomial $x^4 + 1$ is irreducible over $\mathbb{Q}$. For every prime $p$, its reduction modulo $p$ is reducible in $\mathbb{F}_p[x]$.
 :::
@@ -36,6 +39,9 @@ This is an Eisenstein polynomial at 2: the prime 2 divides $4, 6, 4, 2$, the top
 3. if $-2 = c^2$, then $x^4 + 1 = (x^2 - 1)^2 + 2x^2 = (x^2 + cx - 1)(x^2 - cx - 1)$.
 
 In each case $x^4 + 1$ is a product of two quadratics in $\mathbb{F}_p[x]$, so it is reducible.
+:::
+
+::: lean prop:irrt-x4-plus-1
 :::
 
 For example, modulo 3 we have $-1 \equiv 2$, and both are nonsquares, but $-2 \equiv 1 = 1^2$. So $c = 1$, and

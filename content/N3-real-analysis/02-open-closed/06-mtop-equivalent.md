@@ -8,6 +8,9 @@ The open sets and the convergent sequences of a space depend on its metric only 
 Two metrics $d$ and $d'$ on one set $X$ are **equivalent metrics** when they give the same open sets.
 :::
 
+::: lean def:mtop-equivalent-metrics
+:::
+
 ::: proposition prop:mtop-equivalent-same-open (Tests for equivalent metrics)
 For two metrics $d$ and $d'$ on $X$, these are equivalent:
 
@@ -28,6 +31,9 @@ From 2 to 3: let $d'(x_n, x) \to 0$ and $r > 0$. Choose $s$ as in 2. For large $
 From 3 to 2: suppose that 2 fails for some $x$ and $r$, say that no ball $B_{d'}(x, s)$ lies in $B_d(x, r)$. For each $n$ choose $x_n \in B_{d'}(x, 1/n)$ with $d(x_n, x) \ge r$. Then $x_n \to x$ for $d'$ and not for $d$, which contradicts 3.
 
 For the last claim, $B_{d'}(x, a r) \subseteq B_d(x, r)$ and $B_d(x, r/b) \subseteq B_{d'}(x, r)$, so 2 holds.
+:::
+
+::: lean prop:mtop-equivalent-same-open
 :::
 
 ::: figure fig:mtop-equivalent-balls {fig=n3-mtop-equivalent-balls width=0.5}

@@ -56,6 +56,9 @@ Fix $s > 0$, and let $P(\mathbf{x}) = x_1 x_2 \cdots x_n$ on the set $T$ of poin
 The constraint $g(\mathbf{x}) = x_1 + \dots + x_n$ has $\nabla g = (1, \dots, 1) \ne \mathbf{0}$. Since $\partial_i P(\mathbf{x}) = P(\mathbf{x})/x_i$ on $U$, the theorem of Lagrange gives $P(\mathbf{a})/a_i = \lambda$ for all $i$. So all $a_i$ are equal to $P(\mathbf{a})/\lambda$, hence to $s/n$, and $\mathbf{a}$ is the only point of $T$ where $P$ is largest. This gives $x_1 \cdots x_n \le (s/n)^n$ on $T$, with equality only at $\mathbf{a}$. Take $s = x_1 + \dots + x_n$ and $n$-th roots.
 :::
 
+::: lean prop:lag-am-gm
+:::
+
 The proof shows the pattern of many inequalities: to prove $F \le G$, fix $G$ and show by multipliers that the largest value of $F$ is at most $G$. @exr:lag-weighted-am-gm proves a weighted form in this way.
 
 ## Eigenvalues as extreme values

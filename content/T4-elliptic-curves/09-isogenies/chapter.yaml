@@ -1,0 +1,5 @@
+title: Isogenies and endomorphisms
+budget: 28
+concepts: [isogeny, multiplication-by-n, isogeny-degree, velu-formulas, dual-isogeny, curve-endomorphism-ring, weil-pairing, tate-module]
+figures: [t4-isog-opening, t4-isog-kernel, t4-isog-velu, t4-isog-graph, t4-isog-dual, t4-isog-i-action, t4-isog-weil, t4-isog-tate-tower]
+sources: [velu1971, deuring1941, hasse1936, tate1966, miller2004, weil1949, silverman2009, washington2008]

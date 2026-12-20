@@ -21,6 +21,9 @@ Let $f$ have a local maximum at $\mathbf{a}$, with the number $\delta$. Since $U
 If $f$ is differentiable at $\mathbf{a}$, all the partial derivatives exist there, and they are the components of $\nabla f(\mathbf{a})$ (@def:gradient). By part 1 they are all zero. Then $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$. At a local minimum, apply the same argument to $-f$.
 :::
 
+::: lean thm:fermat-rn
+:::
+
 The theorem gives a short list of candidates for the local extrema. We give its points a name, as in N1.
 
 ::: definition def:critical-point (Critical point)

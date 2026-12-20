@@ -22,4 +22,4 @@ def perpetuity(c1, c2):
     c2.path([(0, 2000), (N + 1, 2000)], color="muted", dash="dashed", width=0.8)
     c2.path([(0, 0)] + [(n, s) for n, s in enumerate(S, start=1)], color="accent", width=1.0)
     c2.point((N, S[-1]), color="accent")
-    c2.label((N, S[-1]), "1716", pos="below left", size="footnotesize")
+    c2.label((N, S[-1]), "1716", pos="above left", size="footnotesize")

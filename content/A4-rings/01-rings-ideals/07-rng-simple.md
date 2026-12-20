@@ -16,6 +16,9 @@ Let $R$ be a field, and let $I$ be a nonzero ideal. Then $I$ contains some $a \n
 Conversely, suppose that $0$ and $R$ are the only ideals, and let $a \neq 0$. The principal ideal $(a)$ contains $a$, so it is not $0$, and hence $(a) = R$. So $1 \in (a)$, that is, $1 = ba$ for some $b$. Since $R$ is commutative, $a$ is a unit. So every nonzero element is a unit, and $R$ is a field.
 :::
 
+::: lean thm:rng-field-ideals
+:::
+
 For $\mathbb{Z}/n$ with $n \geq 2$ the theorem agrees with @sec:rng-ideals. The ideals of $\mathbb{Z}/n$ match the divisors of $n$, so there are exactly two of them when $n$ is prime. So $\mathbb{Z}/n$ is a field exactly when $n$ is prime, which is also what @prop:rng-zn-unit-or-zero-divisor gives.
 
 The same proof works for a division ring $D$ that is not commutative: a nonzero left ideal, right ideal or two-sided ideal contains a unit, so it is $D$. The converse direction of the proof needs commutativity, as the next subsection shows.
@@ -28,6 +31,9 @@ Let $F$ be a field and let $S$ be a ring with $1 \neq 0$. Every ring homomorphis
 
 ::: proof
 By @thm:rng-kernel-ideal the kernel of $\varphi$ is an ideal of $F$, so it is $0$ or $F$ by @thm:rng-field-ideals. It is not $F$, since $\varphi(1) = 1 \neq 0$ in $S$. So the kernel is $0$, and $\varphi$ is one to one by @prop:hom-injective-kernel.
+:::
+
+::: lean prop:rng-hom-from-field
 :::
 
 So a homomorphism from a field puts a copy of the field inside the target. For example, the image of a ring homomorphism $\mathbb{Q} \to S$ is a copy of $\mathbb{Q}$. It follows that there is no ring homomorphism from $\mathbb{Q}$ to $\mathbb{Z}/n$ for $n \geq 2$: the image would have infinitely many elements. A direct proof is also short: $n \cdot 1 = 0$ in $\mathbb{Z}/n$, but $n \cdot 1$ is a unit of $\mathbb{Q}$, and a homomorphism sends units to units, while $0$ is not a unit. The proposition is the reason why field theory in A5 speaks of extensions $F \subseteq K$ and not of maps $F \to K$.
@@ -44,6 +50,9 @@ The idea of the proof is to move a nonzero entry around with the matrices $E_{ij
 
 ::: proof
 We take $n = 2$. Let $I$ be a nonzero ideal of $M_2(F)$, and let $A \in I$ have a nonzero entry $A_{kl} = c$. By @eq:rng-matrix-units, $E_{ik} A E_{lj} = A_{kl} E_{ij} = cE_{ij}$ for all $i$ and $j$. This product lies in $I$, since $I$ is closed under multiplication on both sides. Multiply by the scalar matrix $c^{-1}I_2$, which lies in $M_2(F)$, to get $E_{ij} \in I$. Then $I_2 = E_{11} + E_{22} \in I$, so $I = M_2(F)$ by @prop:rng-ideal-test.
+:::
+
+::: lean prop:rng-matrix-ideals
 :::
 
 The proof uses both sides: the left factor $E_{ik}$ moves row $k$ to row $i$, and the right factor $E_{lj}$ moves column $l$ to column $j$. A left ideal can use only the left factor, and indeed $M_2(F)$ has the left ideal $L$ of @sec:rng-ideals, whose matrices have second column $0$. So @thm:rng-field-ideals fails for rings that are not commutative: $M_2(F)$ has only two two-sided ideals, but it is not a division ring. A ring with exactly two two-sided ideals is called simple.

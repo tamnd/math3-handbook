@@ -8,6 +8,9 @@ From now on, $K$ is a compact metric space and $C(K)$ is the Banach space of the
 A family $\mathcal{F}$ of real functions on a set $X$ is **pointwise bounded** when $\sup_{f \in \mathcal{F}} |f(x)| < \infty$ for each $x \in X$. It is **uniformly bounded** when $\sup_{f \in \mathcal{F}} \sup_{x \in X} |f(x)| < \infty$.
 :::
 
+::: lean def:asc-pointwise-bounded
+:::
+
 A subset of $C(K)$ is uniformly bounded exactly when it is a bounded set of the normed space $C(K)$. A uniformly bounded family is pointwise bounded. The converse fails, even on $[0, 1]$.
 
 ::: example ex:asc-pointwise-not-uniform (Pointwise bounds without a uniform bound)
@@ -23,6 +26,9 @@ Let $\mathcal{F} \subseteq C(K)$ be equicontinuous and pointwise bounded. Then $
 ::: proof
 By @thm:asc-uniform-equicontinuity the family is uniformly equicontinuous. Take $\delta$ for $\varepsilon = 1$ in @eq:asc-uniformly-equicontinuous. The compact space $K$ is totally bounded, so it has a finite $\delta$-net $x_1, \dots, x_m$ (@def:cpt-epsilon-net). Let $M_i = \sup_{f \in \mathcal{F}} |f(x_i)|$, which is finite since the family is pointwise bounded. For $x \in K$ choose $i$ with $d(x, x_i) < \delta$. Then for each $f \in \mathcal{F}$,
 $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
+:::
+
+::: lean prop:asc-uniform-bound
 :::
 
 The proof uses finitely many points at which the values are known, and equicontinuity carries the bound from them to all of $K$. The theorem of Arzelà and Ascoli in @sec:asc-theorem uses the same idea for convergence in place of bounds.

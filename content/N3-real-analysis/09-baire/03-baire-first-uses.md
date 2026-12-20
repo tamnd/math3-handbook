@@ -14,6 +14,9 @@ Let $X$ be a nonempty complete metric space in which no point is isolated. Then 
 Suppose that $X$ is countable, say $X = \{ a_1, a_2, a_3, \dots \}$, with a finite list if $X$ is finite. Each set $\{a_n\}$ is nowhere dense, since $a_n$ is not isolated (@ex:baire-nowhere-dense, part 6). So $X$ is a countable union of nowhere dense sets, that is, meagre in itself. This contradicts part 2 of @cor:baire-category.
 :::
 
+::: lean prop:baire-perfect-uncountable
+:::
+
 This is the argument of @sec:cmpl-nested in the language of category. With $X = \mathbb{R}$ it proves again that $\mathbb{R}$ is uncountable. The Cantor set is closed in $\mathbb{R}$, so it is complete, and it has no isolated point. Each point $x$ of $C$ has the ternary digits $0$ and $2$ (@prop:cpt-cantor-digits), and a change of the $n$th digit gives a point of $C$ at the distance $2 \cdot 3^{-n}$ from $x$. So the proposition proves again that $C$ is uncountable.
 
 The proof gives more. In a complete space without isolated points, a countable set is meagre, so its complement is residual, and in particular dense. The same holds in each nonempty open set of the space.
@@ -28,6 +31,9 @@ The set $\mathbb{Q}$ is not a $G_\delta$ set of $\mathbb{R}$. So the set of the 
 Suppose that $\mathbb{Q} = \bigcap_n U_n$ with each $U_n$ open in $\mathbb{R}$. Each $U_n$ contains $\mathbb{Q}$, so it is dense. For each rational $q$ the set $V_q = \mathbb{R} \setminus \{q\}$ is open and dense. The family of all the $U_n$ and all the $V_q$ is countable, and its intersection is
 $$ \bigcap_n U_n \cap \bigcap_{q \in \mathbb{Q}} V_q = \mathbb{Q} \setminus \mathbb{Q} = \varnothing . $$
 This contradicts @thm:baire-category, since $\mathbb{R}$ is complete. The second claim follows by taking complements.
+:::
+
+::: lean prop:baire-rationals
 :::
 
 The same proof shows that a countable dense subset of a complete space without isolated points is never a $G_\delta$ set. The rationals are a meagre $F_\sigma$ set, and the irrationals are a residual $G_\delta$ set. The two classes of sets in @sec:baire-meagre behave differently on the two sides.
@@ -48,6 +54,9 @@ Let $x \in G_n$, with $r$ as in @eq:baire-small-variation, and let $x' \in B(x, 
 Let $f$ be continuous at $x$, and let $n \ge 1$. There is an $r > 0$ with $d(f(y), f(x)) < \tfrac{1}{2n}$ for $y \in B(x, r)$. For $y, z \in B(x, r)$ the triangle inequality gives $d(f(y), f(z)) < \tfrac1n$. So $x \in G_n$ for each $n$.
 
 Conversely, let $x \in \bigcap_n G_n$, and let $\varepsilon > 0$. Choose $n$ with $\tfrac1n < \varepsilon$, and $r$ as in @eq:baire-small-variation. With $z = x$ we get $d(f(y), f(x)) < \varepsilon$ for $y \in B(x, r)$. So $f$ is continuous at $x$.
+:::
+
+::: lean thm:baire-continuity-points
 :::
 
 The proof does not use the theorem of Baire, and the result holds in each metric space. Its complement is a statement about the points of discontinuity: they form an $F_\sigma$ set, the union of the closed sets $X \setminus G_n$.
@@ -72,6 +81,9 @@ There is no map $f \colon \mathbb{R} \to Y$, to any metric space $Y$, that is co
 
 ::: proof
 For such a map the set of the points of continuity would be $\mathbb{Q}$. By @thm:baire-continuity-points it is a $G_\delta$ set, and by @prop:baire-rationals $\mathbb{Q}$ is not one.
+:::
+
+::: lean cor:baire-no-rational-continuity
 :::
 
 N1 posed this question as @exr:cont-thomae-volterra. Vito Volterra answered it in 1881 with a different proof, before the theorem of Baire existed [@oconnor2013v]. The theorem gives more. If $f \colon \mathbb{R} \to Y$ is continuous at each point of a dense set $D$, then its set $\bigcap_n G_n$ of points of continuity is a dense $G_\delta$ set, so it is residual and uncountable (@exr:baire-dense-g-delta). A function continuous on a dense set is continuous on a large set.

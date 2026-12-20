@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phương trình vi phân
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "c8a7aca5"
+source_hash: "e93af820"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $k$ là một trường, và cho $S = k^{\mathbb{N}}$ là không gian các d
 $$ (f \cdot a)_n = a_{n+d} + c_{d-1}a_{n+d-1} + \dots + c_0 a_n . $$
 Vậy các dãy thỏa hệ thức truy hồi tuyến tính $a_{n+d} = -c_{d-1}a_{n+d-1} - \dots - c_0a_n$ chính là các phần tử của môđun con
 $$ S_f = \{ a \in S : f \cdot a = 0 \} . $$
-Một dãy trong $S_f$ được xác định bởi $d$ số hạng đầu của nó, và mọi bộ $d$ số hạng đầu đều xuất hiện, nên $S_f$ là một không gian vectơ số chiều $d$ trên $k$. A1 đã giải các hệ thức truy hồi như vậy bằng vectơ riêng (@prop:eig-recurrence), và @ex:eig-repeated-root cho thấy một nghiệm bội đòi hỏi nhiều hơn thế. Cách nhìn môđun tìm ra mọi nghiệm cùng một lúc. Trước hết là một bổ đề tách một môđun bị triệt tiêu bởi một tích.
+Một dãy trong $S_f$ được xác định bởi $d$ số hạng đầu của nó, và mọi bộ $d$ số hạng đầu đều xuất hiện, nên $S_f$ là một không gian vectơ số chiều $d$ trên $k$. A1 đã giải các hệ thức truy hồi như vậy bằng vectơ riêng (@prop:eig-recurrence), và @ex:eig-repeated-root cho thấy một nghiệm bội đòi hỏi nhiều hơn thế.
 
 ::: lemma lem:pidm-primary (Tách một môđun bị triệt tiêu bởi một tích)
 Cho $F$ là một trường, $M$ là một $F[x]$-môđun, và $f = f_1 f_2 \cdots f_s$ với $f_1, \dots, f_s \in F[x]$ đôi một nguyên tố cùng nhau. Nếu $fM = 0$ thì
@@ -45,17 +45,15 @@ nhờ tổng $\sum_{l < n} \binom{l}{j} = \binom{n}{j + 1}$. Vậy $b_n = p(n)$ 
 3. Các đa thức $t^j$, $j < m$, lập thành một cơ sở của các đa thức bậc nhỏ hơn $m$. Ánh xạ $p \mapsto (p(n)\lambda^n)_n$ là đơn ánh: nếu $p(n) = 0$ với mọi $n \in \mathbb{N}$, thì $p$ có vô hạn nghiệm, vì $0, 1, 2, \dots$ phân biệt trong một trường có đặc số $0$, nên $p = 0$. Vậy các $(n^j\lambda^n)_n$ với $j < m$ lập thành một cơ sở của $S_{(x - \lambda)^m}$, và phần 1 ghép các cơ sở này lại với nhau.
 :::
 
-Định lý vẫn đúng với các $\lambda_i$ nằm trong một trường mở rộng khi $f$ không tách trên $k$; trên $\mathbb{Q}$ ta có thể lấy $\lambda_i \in \mathbb{C}$. Nếu $f(0) = 0$, nhân tử $x^m$ thêm vào các dãy bằng $0$ kể từ sau vị trí $m - 1$.
+Định lý vẫn đúng với các $\lambda_i$ nằm trong một trường mở rộng khi $f$ không tách trên $k$; trên $\mathbb{Q}$ ta có thể lấy $\lambda_i \in \mathbb{C}$.
 
 ::: example ex:pidm-recurrence (Một nghiệm kép)
-Hệ thức truy hồi $a_{n+2} = 4a_{n+1} - 4a_n$ của @ex:eig-repeated-root có $f = x^2 - 4x + 4 = (x - 2)^2$. Theo định lý, các nghiệm của nó là $a_n = (c_0 + c_1n)2^n$. Điều kiện ban đầu $a_0 = 1$, $a_1 = 4$ cho $c_0 = 1$ và $2(1 + c_1) = 4$, nên $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ Điều kiện ban đầu $a_0 = 0$, $a_1 = 2$ cho $a_n = n2^n$, gấp đôi nghiệm $n2^{n-1}$ tìm được ở đó. Các kiểm thử của `examples/A6/pidwork` chạy hệ thức truy hồi và so sánh các số hạng với các công thức này.
+Hệ thức truy hồi $a_{n+2} = 4a_{n+1} - 4a_n$ của @ex:eig-repeated-root có $f = x^2 - 4x + 4 = (x - 2)^2$. Theo định lý, các nghiệm của nó là $a_n = (c_0 + c_1n)2^n$. Điều kiện ban đầu $a_0 = 1$, $a_1 = 4$ cho $c_0 = 1$ và $2(1 + c_1) = 4$, nên $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ Điều kiện ban đầu $a_0 = 0$, $a_1 = 2$ cho $a_n = n2^n$, gấp đôi nghiệm $n2^{n-1}$ tìm được ở đó.
 :::
 
 ::: figure fig:pidm-recurrence {fig=a6-pidm-recurrence width=0.9}
 Các số hạng của $a_{n+2} = 4a_{n+1} - 4a_n$ với $n = 0, \dots, 8$, chia cho $2^n$, ứng với các điều kiện ban đầu $(1, 4)$ và $(0, 2)$. Các thương $1 + n$ và $n$ nằm trên các đường thẳng: trong $a_n = p(n)2^n$, đa thức $p$ có bậc nhỏ hơn $2$, số mũ của nghiệm $2$.
 :::
-
-Định lý này khớp với dạng Jordan. Trong cơ sở $e_j = \bigl(\binom{n}{j}\lambda^{n - j}\bigr)_n$, $j = 0, \dots, m - 1$, của $S_{(x - \lambda)^m}$, quy tắc Pascal cho $\sigma(e_j) = \lambda e_j + e_{j-1}$, nên toán tử dịch chuyển có ma trận $J_m(\lambda)$. Đây chính là các phần tử của $J_m(\lambda)^n$ trong @prop:jor-power.
 
 ## Phương trình vi phân tuyến tính
 
