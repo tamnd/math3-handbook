@@ -1,7 +1,7 @@
 ---
 title: Cây khung trong D3
 source: content/A6-modules/04-pid-modules-at-work/08-pidm-link-d3.md
-source_hash: "3b239a06"
+source_hash: "cb65640e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,4 +14,4 @@ Vậy nhóm tới hạn là một nhóm có cấp bằng số cây khung, và th
 
 Các ví dụ của @sec:pidm-critical khớp với các số đếm của D3. Chu trình $C_n$ có $n$ cây khung, mỗi cây ứng với một cạnh bị bỏ đi, và $K(C_n) \cong \mathbb{Z}/n$ (@prop:pidm-cycle). Đồ thị đầy đủ $K_n$ có $n^{n-2}$ cây khung theo công thức Cayley (@cor:gmx-cayley-third), và $K(K_n) \cong (\mathbb{Z}/n)^{n-2}$ (@prop:pidm-complete). Hình vuông có một đường chéo là $K_4$ bỏ đi một cạnh, và @fig:gmx-cauchy-binet vẽ $8$ cây khung của nó, với các tên khác cho các đỉnh; nhóm tới hạn của nó là $\mathbb{Z}/8$. Các bánh xe của @exr:pidm-compute có $16, 45, 121, 320, \dots$ cây khung.
 
-Hai tập sách nhìn cùng một định thức từ hai phía. D3 khai triển $\det L_v$ bằng công thức Cauchy-Binet (@thm:gmx-cauchy-binet) thành một tổng có một số hạng $1$ cho mỗi cây khung. Chương này rút gọn $L_q$ về dạng chuẩn Smith, và các nhân tử bất biến tách số $\tau(G)$ thành tích các cấp của những nhóm cyclic. Số đếm $\tau(G)$ không xác định được nhóm: chu trình $C_{16}$ và đồ thị đầy đủ $K_4$ đều có $16$ cây khung, nhưng các nhóm tới hạn của chúng là $\mathbb{Z}/16$ và $\mathbb{Z}/4 \oplus \mathbb{Z}/4$.
+Số đếm $\tau(G)$ không xác định được nhóm: chu trình $C_{16}$ và đồ thị đầy đủ $K_4$ đều có $16$ cây khung, nhưng các nhóm tới hạn của chúng là $\mathbb{Z}/16$ và $\mathbb{Z}/4 \oplus \mathbb{Z}/4$.

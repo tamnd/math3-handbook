@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel từ các quan hệ
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "818084cb"
+source_hash: "718cdefb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một nhóm abel thường được cho bởi các phần tử sinh và quan h�
 $$ 2e_1 + 2e_2 = 0, \qquad -2e_1 + 4e_2 = 0 . $$
 Viết mỗi quan hệ thành một cột các hệ số. Nhóm đó là $G = \mathbb{Z}^2 / A\mathbb{Z}^2$ với
 $$ A = \begin{pmatrix} 2 & -2 \\ 2 & 4 \end{pmatrix} , $$
-vì các phần tử $a_1e_1 + a_2e_2$ mà các quan hệ buộc phải bằng $0$ chính là các tổ hợp nguyên của các cột. Ở đây $\Delta_1 = 2$ và $\Delta_2 = \det A = 12$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 6)$ và $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations vẽ lưới $A\mathbb{Z}^2$ bên trong $\mathbb{Z}^2$. Ô cơ sở của nó có diện tích $|\det A| = 12$, và chứa $12$ điểm của $\mathbb{Z}^2$, mỗi điểm ứng với một phần tử của $G$.
+vì các phần tử $a_1e_1 + a_2e_2$ mà các quan hệ buộc phải bằng $0$ chính là các tổ hợp nguyên của các cột. Ở đây $\Delta_1 = 2$ và $\Delta_2 = \det A = 12$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 6)$ và $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations vẽ lưới $A\mathbb{Z}^2$ bên trong $\mathbb{Z}^2$.
 
 ::: figure fig:pidm-relations {fig=a6-pidm-relations width=0.9}
 Trái: lưới $\mathbb{Z}^2$, trong đó các điểm của $A\mathbb{Z}^2$ sinh bởi các quan hệ $(2, 2)$ và $(-2, 4)$ được đánh dấu. Ô sinh bởi hai quan hệ được tô màu, và $12$ điểm của nó, tính một góc, là các phần tử của $G = \mathbb{Z}^2 / A\mathbb{Z}^2$. Phải: cũng $12$ phần tử đó xếp thành một bảng $2 \times 6$ ô, tức nhóm $\mathbb{Z}/2 \oplus \mathbb{Z}/6$ mà dạng chuẩn Smith cho ra.
@@ -24,7 +24,7 @@ Với một nhóm abel hữu hạn sinh bất kỳ, các bước như sau.
 2. Tìm dạng chuẩn Smith $\operatorname{diag}(d_1, \dots, d_r, 0, \dots)$ của $A$, với $d_i > 0$.
 3. Đọc ra $G \cong \mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_r \oplus \mathbb{Z}^{n - r}$ theo @eq:pidm-presented, và bỏ các hạng tử có $d_i = 1$.
 
-Các $d_i$ còn lại là các nhân tử bất biến của @cor:snf-abelian-groups, và $n - r$ là hạng. Với ba ma trận của @sec:pidm-by-hand, các bước này cho $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12$, rồi $\mathbb{Z}/3$, rồi $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/36$. Khi $A$ vuông với $\det A \neq 0$, nhóm là hữu hạn và có cấp $|\det A|$, như trong @prop:fab-index-det.
+Các $d_i$ còn lại là các nhân tử bất biến của @cor:snf-abelian-groups, và $n - r$ là hạng. Khi $A$ vuông với $\det A \neq 0$, nhóm là hữu hạn và có cấp $|\det A|$, như trong @prop:fab-index-det.
 
 ## Các nhóm abel cấp 360
 
@@ -48,7 +48,7 @@ Trong $\mathbb{Z}/d$, với $p$ nguyên tố, phương trình $px = 0$ có $\gcd
 Sáu nhóm abel cấp $360$, theo thứ tự của @prop:pidm-count-360. Mỗi nhóm chọn một phân hoạch của $3$ cho số nguyên tố $2$ và một phân hoạch của $2$ cho số nguyên tố $3$, được vẽ thành các cột ô vuông với phần lớn nhất đứng trước, mỗi số nguyên tố một hàng; số nguyên tố $5$ thêm một ô vào cột đầu tiên. Các nhân tử bất biến là các tích dọc theo các cột. Hai số dưới mỗi nhóm đếm các phần tử cấp $2$ và cấp $3$ của nó.
 :::
 
-Nhóm cyclic $\mathbb{Z}/360$ có $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ phần tử cấp $360$. Năm nhóm còn lại không có phần tử nào như vậy, vì trong $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ mọi phần tử $x$ đều thỏa mãn $d_t x = 0$, và $d_t < 360$ khi $t \geq 2$. Điều này cho một chứng minh khác rằng $\mathbb{Z}/360$ là nhóm cyclic duy nhất trong sáu nhóm.
+Nhóm cyclic $\mathbb{Z}/360$ có $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ phần tử cấp $360$. Năm nhóm còn lại không có phần tử nào như vậy, vì trong $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ mọi phần tử $x$ đều thỏa mãn $d_t x = 0$, và $d_t < 360$ khi $t \geq 2$.
 
 ::: check chk:pidm-abelian
 1. Tìm nhóm có các phần tử sinh $e_1, e_2, e_3$ và các quan hệ $2e_1 = 0$, $4e_2 = 0$, $6e_3 = 0$, $e_1 + e_2 + e_3 = 0$.

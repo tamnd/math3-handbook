@@ -26,8 +26,6 @@ Fix a vertex $q$, and let $L_q$ be the matrix $L$ with the row and the column of
 The **critical group** of $G$ is $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$.
 :::
 
-The definition uses a vertex $q$. The next theorem shows that the group does not depend on it, and that it is finite.
-
 ::: theorem thm:pidm-critical-order (The order of the critical group)
 Let $G$ be a connected graph with $n \geq 2$ vertices.
 
@@ -44,7 +42,7 @@ Let $G$ be a connected graph with $n \geq 2$ vertices.
 3. Let $PL_qQ = \operatorname{diag}(d_1, \dots, d_{n-1})$ be the Smith normal form. Then $\det P \det Q = \pm 1$, so $d_1 \cdots d_{n-1} = \pm\det L_q \neq 0$, and $K(G) \cong \bigoplus \mathbb{Z}/d_i$ by @eq:pidm-presented, a group of order $|d_1 \cdots d_{n-1}| = \det L_q$. In $\mathbb{Z} \oplus K(G)$ the torsion submodule is $0 \oplus K(G)$. An isomorphism of modules maps the torsion submodule onto the torsion submodule, so by part 1 each $K(G)$, for each $q$, is isomorphic to the torsion submodule of $\mathbb{Z}^n / L\mathbb{Z}^n$.
 :::
 
-The order $\det L_q$ is the same for every $q$, which is not clear from the matrices. For the square with a diagonal of @ex:lap-square, with the edges $12$, $23$, $34$, $41$ and $13$, deleting the vertex $4$ gives
+For the square with a diagonal of @ex:lap-square, with the edges $12$, $23$, $34$, $41$ and $13$, deleting the vertex $4$ gives
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
 and deleting the vertex $2$ gives a different matrix with determinant $8$ as well. The entries $-1$ of $L_4$ are units, so $\Delta_1 = 1$, and $\Delta_2 = 1$ too (the minor of the rows $1, 2$ and the columns $2, 3$ is $1 + 2 = 3$, and the minor of the rows $1, 2$ and the columns $1, 2$ is $5$). So $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal finds this by moves.
 
@@ -109,13 +107,13 @@ The stable configuration that a run ends at does not depend on the order of the 
 A stable configuration $c$ on the vertices $v \neq q$ is *recurrent* when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
 :::
 
-This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when it has at least as many chips as it has edges that the fire has not yet reached, and $c$ is recurrent when the fire reaches every vertex. Dhar showed that these are the configurations that return again and again when chips are added at random and the result is stabilized, which explains the name.
+This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when it has at least as many chips as it has edges that the fire has not yet reached, and $c$ is recurrent when the fire reaches every vertex.
 
 ::: theorem thm:pidm-recurrent-group (The recurrent configurations)
 Let $G$ be connected, with a sink $q$. Each coset of $L_q\mathbb{Z}^{n-1}$ in $\mathbb{Z}^{n-1}$ contains exactly one recurrent configuration. So the number of recurrent configurations is $|K(G)| = \det L_q$.
 :::
 
-We do not prove the theorem; see [@biggs1999] and @exr:pidm-sandpile. On the cycle $C_4$ with the sink $4$, a stable configuration puts $0$ or $1$ chip on each of the vertices $1, 2, 3$, and the recurrent ones are the four with at most one empty vertex (@exr:pidm-cycle-four), in agreement with $K(C_4) \cong \mathbb{Z}/4$. On $C_5$ with the vertices $0, \dots, 4$ and the sink $4$, the configuration $(3, 0, 1, 0)$ on the vertices $0, 1, 2, 3$ is not stable; one firing of the vertex $0$ makes it $(1, 1, 1, 0)$, which is stable. The tests count the recurrent configurations of $C_4$, $C_5$, $K_4$, the wheel $W_4$ and the square with a diagonal, and find $4$, $5$, $16$, $45$ and $8$, the orders of the critical groups.
+We do not prove the theorem; see [@biggs1999] and @exr:pidm-sandpile. On the cycle $C_4$ with the sink $4$, a stable configuration puts $0$ or $1$ chip on each of the vertices $1, 2, 3$, and the recurrent ones are the four with at most one empty vertex (@exr:pidm-cycle-four), in agreement with $K(C_4) \cong \mathbb{Z}/4$. On $C_5$ with the vertices $0, \dots, 4$ and the sink $4$, the configuration $(3, 0, 1, 0)$ on the vertices $0, 1, 2, 3$ is not stable; one firing of the vertex $0$ makes it $(1, 1, 1, 0)$, which is stable.
 
 ::: check chk:pidm-critical
 1. Find the reduced Laplacian of the path with three vertices, with $q$ an end vertex, and its critical group.

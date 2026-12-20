@@ -1,7 +1,7 @@
 ---
 title: Dạng hữu tỉ và dạng Jordan bằng tay
 source: content/A6-modules/04-pid-modules-at-work/05-pidm-canonical.md
-source_hash: "d186614f"
+source_hash: "5a9b6a09"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Hai đa thức này nguyên tố cùng nhau, nên $\Delta_3 = 1$, và dạng chu
 Theo @thm:canf-similarity, $C$ và $D$ không đồng dạng, mặc dù chúng có cùng đa thức đặc trưng. Chúng thậm chí không có cùng đa thức tối tiểu: $m_C = (x - 1)^2(x + 1)$ và $m_D = (x - 1)^3(x + 1)$.
 :::
 
-Hai ví dụ cho thấy hai cách làm. Các phép biến đổi cho ta $P$ và $Q$, mà ở đây ta không ghi lại, nhưng chúng đòi hỏi phải cẩn thận với các phần tử khả nghịch. Các định thức con cho ta đường chéo rất nhanh khi có một định thức con là phần tử khả nghịch hoặc có hai định thức con nguyên tố cùng nhau, nhưng có tới $\binom{n}{k}^2$ định thức con cỡ $k$. Các bài kiểm thử của `examples/A6/pidwork` tính các nhân tử bất biến của $B$, $C$ và $D$ bằng `examples/A4/canonical`, so sánh chúng với các kết quả này, và kiểm tra rằng $C$ và $D$ không đồng dạng.
+Hai ví dụ cho thấy hai cách làm. Các phép biến đổi cho ta $P$ và $Q$, mà ở đây ta không ghi lại, nhưng chúng đòi hỏi phải cẩn thận với các phần tử khả nghịch. Các định thức con cho ta đường chéo rất nhanh khi có một định thức con là phần tử khả nghịch hoặc có hai định thức con nguyên tố cùng nhau, nhưng có tới $\binom{n}{k}^2$ định thức con cỡ $k$.
 
 ::: check chk:pidm-canonical
 1. Tìm dạng chuẩn Smith của $xI - J_2(5)$ và của $xI - 5I_2$, rồi kết luận rằng hai ma trận này không đồng dạng.
