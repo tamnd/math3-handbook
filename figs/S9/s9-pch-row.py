@@ -12,4 +12,6 @@ def row(c):
     change_bar(c, 2.6, 100, 100, u, value_new="200", name="start", pct_new="")
     change_bar(c, 1.3, 100, 110, u, value_base="200", value_new="220", name=r"up 10\,\%", pct_base="", pct_new="")
     change_bar(c, 0, 110, 99, u, value_base="220", value_new="198", name=r"down 10\,\%", pct_base="", pct_new="")
-    c.path([(100 * u, -0.35), (100 * u, 3.35)], color="muted", width=0.5, dash="dashed")
+    # the dashed line at 200 stops above the values under each bar, so it does not cross them
+    for y0, y1 in [(2.6, 3.35), (1.3, 2.15), (0, 0.85)]:
+        c.path([(100 * u, y0), (100 * u, y1)], color="muted", width=0.5, dash="dashed")

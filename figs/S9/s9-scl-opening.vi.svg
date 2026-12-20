@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="394.48pt" height="141.2pt" viewBox="0 0 394.48 141.2">
 <!-- figure s9-scl-opening from figs/S9/s9-scl-opening.py, function opening; fig:scl-opening -->
-<metadata id="m3-figure">{"name": "s9-scl-opening", "source": "figs/S9/s9-scl-opening.py", "function": "opening", "labels": ["fig:scl-opening"], "sha256": "79d7f493e4e5c8aa5fda053564621bde464a4cf9914d954ff80e67850d50564d", "alt": "A plan of a room 8 cm by 6 cm with a bed 4 cm by 2 cm in one corner. Beside it: 1 cm on the plan is 50 cm in the room, so the room is 4 m by 3 m and the bed is 2 m by 1 m."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-opening", "source": "figs/S9/s9-scl-opening.py", "function": "opening", "labels": ["fig:scl-opening"], "sha256": "52debf9bbb521ab097ec382290a00e3f548a245aec13a36e7c65f7508b6d429c", "alt": "A plan of a room 8 cm by 6 cm with a bed 4 cm by 2 cm in one corner. Beside it: 1 cm on the plan is 50 cm in the room, so the room is 4 m by 3 m and the bed is 2 m by 1 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -251,20 +251,20 @@
 <use xlink:href="#glyph-1-9" x="55.198" y="61.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="92.375" y="118.723"/>
-<use xlink:href="#glyph-1-6" x="95.767" y="118.723"/>
-<use xlink:href="#glyph-1-7" x="99.975" y="118.723"/>
+<use xlink:href="#glyph-1-1" x="104.636" y="119.737"/>
+<use xlink:href="#glyph-1-6" x="108.028" y="119.737"/>
+<use xlink:href="#glyph-1-7" x="112.236" y="119.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="105.578" y="118.723"/>
-<use xlink:href="#glyph-1-7" x="108.526" y="118.723"/>
+<use xlink:href="#glyph-1-10" x="117.839" y="119.737"/>
+<use xlink:href="#glyph-1-7" x="120.788" y="119.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="114.129" y="118.723"/>
-<use xlink:href="#glyph-1-4" x="118.068" y="118.723"/>
+<use xlink:href="#glyph-1-3" x="126.391" y="119.737"/>
+<use xlink:href="#glyph-1-4" x="130.33" y="119.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="121.769" y="118.723"/>
+<use xlink:href="#glyph-1-11" x="134.031" y="119.737"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="227.814" y="17.235"/>

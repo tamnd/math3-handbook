@@ -19,7 +19,7 @@ def opening(c):
     c.path([(2.5, 0), (3.5, 0)], color="white", width=2.4)
     c.arc((2.5, 0), 1.0, 0, 90, color="muted", width=0.5, dash="dashed")
     c.path([(2.5, 0), (2.5, 1.0)], color="ink", width=0.8)
-    c.text((3.0, 0.15), "door", pos="above right", size="footnotesize")
+    c.text((3.6, 0.1), "door", pos="above right", size="footnotesize")
     x = 9.6
     c.text((x, 5.4), "scale $1 : 50$", pos="right", size="normalsize")
     c.text((x, 4.5), "1 cm on the plan is 50 cm in the room", pos="right", size="small")

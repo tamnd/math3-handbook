@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.05pt" height="210.09pt" viewBox="0 0 272.05 210.09">
 <!-- figure s9-spd-meet from figs/S9/s9-spd-meet.py, function meet; fig:spd-meet -->
-<metadata id="m3-figure">{"name": "s9-spd-meet", "source": "figs/S9/s9-spd-meet.py", "function": "meet", "labels": ["fig:spd-meet"], "sha256": "800fadcdf8d6e93933066d06875d4d01168bdd4b3e871df2880943b11ada2932", "alt": "A graph of distance from home against time in minutes: Mai's line rises from 0, Leo's line falls from 12 km to 0 at 48 minutes, and they cross at 36 minutes and 3 km."}</metadata>
+<metadata id="m3-figure">{"name": "s9-spd-meet", "source": "figs/S9/s9-spd-meet.py", "function": "meet", "labels": ["fig:spd-meet"], "sha256": "929206097b525c0db1b45a185a01d9f1e2fd4bd3023b3e14ec65f36dbf0ef643", "alt": "A graph of distance from home against time in minutes: Mai's line rises from 0, Leo's line falls from 12 km to 0 at 48 minutes, and they cross at 36 minutes and 3 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,13 +255,13 @@
 <use xlink:href="#glyph-2-5" x="72.739" y="68.916"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="158.115" y="129.641"/>
-<use xlink:href="#glyph-0-3" x="160.94" y="129.641"/>
-<use xlink:href="#glyph-0-6" x="164.63" y="129.641"/>
-<use xlink:href="#glyph-0-9" x="168.32" y="129.641"/>
+<use xlink:href="#glyph-0-8" x="159.554" y="126.029"/>
+<use xlink:href="#glyph-0-3" x="162.38" y="126.029"/>
+<use xlink:href="#glyph-0-6" x="166.07" y="126.029"/>
+<use xlink:href="#glyph-0-9" x="169.76" y="126.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="172.709" y="129.641"/>
-<use xlink:href="#glyph-0-10" x="176.399" y="129.641"/>
+<use xlink:href="#glyph-0-3" x="174.148" y="126.029"/>
+<use xlink:href="#glyph-0-10" x="177.838" y="126.029"/>
 </g>
 </svg>
