@@ -1,0 +1,12 @@
+key: phillips1940
+type: article
+authors: [R. S. Phillips]
+title: "On linear transformations"
+journal: Transactions of the American Mathematical Society
+volume: 48
+number: 3
+year: 1940
+pages: 516-541
+doi: 10.1090/S0002-9947-1940-0004094-3
+open: true
+note: Studies linear operators between Banach spaces and their adjoints, and proves that there is no bounded projection of the space of bounded sequences onto the space of null sequences.

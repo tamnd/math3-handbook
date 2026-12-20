@@ -7893,3 +7893,63 @@
   home: N7/04-hahn-banach/07-hahn-banach-limit
   prerequisites: [normed-dual-space, sequence-space, hahn-banach-theorem]
   mathlib: none
+- id: banach-steinhaus-theorem
+  term:
+    en: Banach-Steinhaus theorem
+    vi: định lý Banach-Steinhaus
+  forms:
+    en: [Banach-Steinhaus theorem]
+    vi: [định lý Banach-Steinhaus]
+  home: N7/05-baire-at-work/02-omap-banach-steinhaus
+  prerequisites: [banach-space, bounded-operator, operator-norm, baire-space]
+  mathlib: banach_steinhaus
+- id: banach-open-mapping-theorem
+  term:
+    en: open mapping theorem for Banach spaces
+    vi: định lý ánh xạ mở cho không gian Banach
+  forms:
+    en: [open mapping theorem for Banach spaces]
+    vi: [định lý ánh xạ mở cho không gian Banach]
+  home: N7/05-baire-at-work/03-omap-open-mapping
+  prerequisites: [banach-space, bounded-operator, open-map, baire-space]
+  mathlib: ContinuousLinearMap.isOpenMap
+- id: bounded-inverse-theorem
+  term:
+    en: bounded inverse theorem
+    vi: định lý toán tử ngược bị chặn
+  forms:
+    en: [bounded inverse theorem]
+    vi: [định lý toán tử ngược bị chặn]
+  home: N7/05-baire-at-work/04-omap-bounded-inverse
+  prerequisites: [banach-open-mapping-theorem]
+  mathlib: ContinuousLinearEquiv.ofBijective
+- id: closed-operator
+  term:
+    en: closed operator
+    vi: toán tử đóng
+  forms:
+    en: [closed operators, closed]
+    vi: [các toán tử đóng]
+  home: N7/05-baire-at-work/05-omap-closed-graph
+  prerequisites: [normed-space, linear-map, graph-of-function, closed-set]
+  mathlib: LinearPMap.IsClosed
+- id: closed-graph-theorem
+  term:
+    en: closed graph theorem
+    vi: định lý đồ thị đóng
+  forms:
+    en: [closed graph theorem]
+    vi: [định lý đồ thị đóng]
+  home: N7/05-baire-at-work/05-omap-closed-graph
+  prerequisites: [closed-operator, bounded-inverse-theorem]
+  mathlib: LinearMap.continuous_of_isClosed_graph
+- id: hellinger-toeplitz-theorem
+  term:
+    en: Hellinger-Toeplitz theorem
+    vi: định lý Hellinger-Toeplitz
+  forms:
+    en: [Hellinger-Toeplitz theorem]
+    vi: [định lý Hellinger-Toeplitz]
+  home: N7/05-baire-at-work/05-omap-closed-graph
+  prerequisites: [closed-graph-theorem, hilbert-space, self-adjoint-operator]
+  mathlib: LinearMap.IsSymmetric.continuous

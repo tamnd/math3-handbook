@@ -1,0 +1,11 @@
+key: schauder1930c
+type: article
+authors: [Juliusz Schauder]
+title: "Über die Umkehrung linearer, stetiger Funktionaloperationen"
+journal: Studia Mathematica
+volume: 2
+year: 1930
+pages: 1-6
+doi: 10.4064/sm-2-1-1-6
+open: true
+note: In German. Proves that a bounded linear operator of a Banach space onto a Banach space maps open sets to open sets, by the theorem of Baire and successive approximation.

@@ -1,0 +1,11 @@
+key: polya1933
+type: article
+authors: [Georg Pólya]
+title: "Über die Konvergenz von Quadraturverfahren"
+journal: Mathematische Zeitschrift
+volume: 37
+year: 1933
+pages: 264-286
+doi: 10.1007/BF01474574
+open: false
+note: In German. Proves that a sequence of quadrature rules converges for each continuous function if and only if the sums of the absolute values of the weights are bounded and the rules converge for polynomials, and shows that the Newton-Cotes rules fail for some continuous functions.

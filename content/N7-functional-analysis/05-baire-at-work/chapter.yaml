@@ -1,0 +1,5 @@
+title: "Baire category at work: uniform boundedness, open mapping and closed graph"
+budget: 32
+concepts: [banach-steinhaus-theorem, banach-open-mapping-theorem, bounded-inverse-theorem, closed-operator, closed-graph-theorem, hellinger-toeplitz-theorem]
+figures: [n7-omap-opening, n7-omap-quadrature, n7-omap-baire-step, n7-omap-approximation, n7-omap-fourier, n7-omap-graph, n7-omap-projection, n7-omap-newton]
+sources: [baire1899, banachsteinhaus1927, banach1929b, schauder1930c, banach1932, hellingertoeplitz1910, polya1933, phillips1940, folland1999, brezis2011, albiackalton2016, mathlib2026]
