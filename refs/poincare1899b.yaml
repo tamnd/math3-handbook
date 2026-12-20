@@ -1,0 +1,11 @@
+key: poincare1899b
+type: article
+authors: [Henri Poincaré]
+title: Complément à l'Analysis situs
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 13
+year: 1899
+pages: 285-343
+doi: 10.1007/BF03024461
+open: false
+note: In French. The first complement; computes the Betti numbers from the incidence matrices of a cutting into cells.

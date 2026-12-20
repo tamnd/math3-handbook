@@ -529,6 +529,8 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the block diagonal preconditioner $\operatorname{diag}(A, S)$'
+      - scope: G5/06-singular-homology
+        meaning: the prism operator of a homotopy, from C_n(X) to C_{n+1}(Y)
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1568,6 +1570,8 @@ symbols:
         scope: G4/10-de-rham
       - meaning: the Euler characteristic of a word and of a closed surface
         scope: G5/05-cw-complexes-surfaces
+      - scope: G5/06-singular-homology
+        meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2234,6 +2238,8 @@ symbols:
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
       - scope: C1/10-one-step-methods
         meaning: the step size of a one-step method
+      - scope: G5/06-singular-homology
+        meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -2348,6 +2354,8 @@ symbols:
     local:
       - scope: A6
         meaning: the k-th homology of a chain complex C
+      - scope: G5
+        meaning: the n-th homology H_n(C) of a chain complex, and the singular homology H_n(X) of a space
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -2619,6 +2627,8 @@ symbols:
         meaning: the Chebyshev polynomial C_k = T_k of degree k, renamed because T_k is the Lanczos matrix
       - scope: C3/11-gmres
         meaning: the Chebyshev polynomial C_l = T_l of degree l, renamed because T_k is the Lanczos matrix
+      - scope: G5
+        meaning: the group C_n(X) of the singular n-chains of a space, and the n-th group of a chain complex
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -3767,6 +3777,8 @@ symbols:
     local:
       - meaning: the k-th Betti number b_k(M) of a manifold, the dimension of H^k(M)
         scope: G4/10-de-rham
+      - scope: G5
+        meaning: the n-th Betti number b_n(X) of a space, the rank of H_n(X)
   - latex: '\operatorname{MSE}_{.}(.)'
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
@@ -3904,6 +3916,9 @@ symbols:
     meaning: the diagonal entry b_ii of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
     volume: C3
+    local:
+      - scope: G5/06-singular-homology
+        meaning: the i-th face map d_i of a Delta complex, from X_n to X_{n-1}; also the i-th invariant factor of an integer matrix
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -4073,6 +4088,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C4/08-newton-quasi-newton
         meaning: the quasi-Newton approximation B_k to the Hessian matrix at step k
+      - scope: G5
+        meaning: the group B_n(C) of the boundaries of degree n of a chain complex
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -4361,6 +4378,8 @@ symbols:
     local:
       - meaning: the reflection x to x - 2 B(x, v)/B(v, v) v of a symmetric bilinear form B in an anisotropic vector v, as r_v
         scope: G2/12-erlangen
+      - scope: G5/06-singular-homology
+        meaning: the rank r_n of the boundary homomorphism of degree n
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -4457,6 +4476,8 @@ symbols:
     local:
       - scope: N6
         meaning: the Dirac measure at a point
+      - scope: G5/06-singular-homology
+        meaning: the i-th face map of the standard simplex, as delta_i
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -5311,6 +5332,9 @@ symbols:
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
     volume: F6
+    local:
+      - scope: G5/06-singular-homology
+        meaning: the augmentation C_0(X) -> Z that sends each point to 1
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -5432,6 +5456,9 @@ symbols:
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
     volume: C3
+    local:
+      - scope: G5
+        meaning: the reduced homology of a space, as tilde H_n(X)
   # C3 Numerical Linear Algebra, Chapter 11
   - latex: 'c_{.}'
     meaning: the cosine c_k of the Givens rotation G_k in GMRES
@@ -5448,6 +5475,8 @@ symbols:
         scope: G5
       - scope: T4/09-isogenies
         meaning: the constant c_phi = r'/s of an isogeny phi, nonzero exactly when phi is separable
+      - scope: G5/06-singular-homology
+        meaning: the rank c_n of the free group C_n of a chain complex, and the constant path c_x at a point x
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -5476,6 +5505,9 @@ symbols:
     meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
     concept: flexible-gmres
     volume: C3
+    local:
+      - scope: G5
+        meaning: the group Z_n(C) of the cycles of degree n of a chain complex
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -6698,3 +6730,28 @@ symbols:
     meaning: the crossing number of a graph G, the least number of crossings in a good drawing of G, as cr(G)
     concept: crossing-number
     volume: D4
+  # G5 Algebraic Topology, Chapter 6
+  - latex: '\Delta^{.}'
+    meaning: the standard n-simplex in R^{n+1}, as Delta^n
+    concept: standard-simplex
+    volume: G5
+  - latex: '\partial_{.}'
+    meaning: the boundary homomorphism of degree n of a chain complex, as partial_n
+    concept: boundary-homomorphism
+    volume: G5
+  - latex: '\mathcal{K}'
+    meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
+    concept: simplicial-complex
+    volume: G5
+  - latex: 'f_\sharp'
+    meaning: the chain map on singular chains induced by a map f
+    concept: chain-map
+    volume: G5
+  - latex: 'C^\Delta_{.}(.)'
+    meaning: the group of simplicial n-chains of a Delta complex X, as C^Delta_n(X)
+    concept: simplicial-homology
+    volume: G5
+  - latex: 'H^\Delta_{.}(.)'
+    meaning: the n-th simplicial homology of a Delta complex X, as H^Delta_n(X)
+    concept: simplicial-homology
+    volume: G5

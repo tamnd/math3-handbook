@@ -1,0 +1,12 @@
+key: alexander1915
+type: article
+authors: [James W. Alexander]
+title: A proof of the invariance of certain constants of analysis situs
+journal: Transactions of the American Mathematical Society
+volume: 16
+number: 2
+year: 1915
+pages: 148-154
+doi: 10.1090/S0002-9947-1915-1501007-5
+open: true
+note: Proves that the Betti numbers and the torsion coefficients of a simplicial complex depend only on its space.

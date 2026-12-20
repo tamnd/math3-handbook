@@ -1,0 +1,11 @@
+key: poincare1900
+type: article
+authors: [Henri Poincaré]
+title: Second complément à l'Analysis situs
+journal: Proceedings of the London Mathematical Society
+volume: 32
+year: 1900
+pages: 277-308
+doi: 10.1112/plms/s1-32.1.277
+open: false
+note: In French. Introduces the torsion coefficients as the invariant factors of the incidence matrices.
