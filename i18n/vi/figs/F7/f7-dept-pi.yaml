@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-dept-pi.py in Vietnamese.
+'formation': 'hình thành'
+'introduction': 'đưa vào'
+'elimination': 'loại bỏ'
+'computation': 'tính toán'
+'$\text{when } x \text{ is not free in } B:$': '$\text{khi } x \text{ không tự do trong } B:$'

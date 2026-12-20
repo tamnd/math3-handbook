@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-dept-modes.py in Vietnamese.
+'$\text{infer: the type comes out}$': '$\text{suy luận: kiểu đi ra}$'
+'$\text{check: the type goes in}$': '$\text{kiểm tra: kiểu đi vào}$'
+'var': 'var'
+'ann': 'ann'
+'app': 'app'
+'snd': 'snd'
+'lam': 'lam'
+'pair': 'pair'
+'switch': 'switch'

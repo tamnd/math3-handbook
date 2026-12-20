@@ -1006,6 +1006,8 @@ symbols:
         scope: F7/04-cut-elimination
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F5/05-lambda-calculus
+      - meaning: inference in bidirectional type checking, as in Γ ⊢ t ⇒ A
+        scope: F7/07-dependent-types
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -1014,6 +1016,9 @@ symbols:
     meaning: the two formulas are logically equivalent
     concept: logical-equivalence
     volume: F1
+    local:
+      - meaning: conversion of terms, the least congruence that contains the computation steps
+        scope: F7/07-dependent-types
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -4549,6 +4554,47 @@ symbols:
   - latex: '\mathrm{sup}\,a\,f'
     meaning: the node of a W-tree with label a and subtrees given by f
     concept: w-type
+    volume: F7
+  # F7 Type Theory, Chapter 7
+  - latex: '\Pi x{:}A.B'
+    meaning: the Π-type of the functions that send each a of A to a term of B[x := a]
+    concept: pi-type
+    volume: F7
+  - latex: '\Sigma x{:}A.B'
+    meaning: the Σ-type of the pairs of a of A and b of B[x := a]
+    concept: sigma-type
+    volume: F7
+  - latex: '\mathrm{fst}'
+    meaning: the first projection of a pair
+    concept: sigma-type
+    volume: F7
+  - latex: '\mathrm{snd}'
+    meaning: the second projection of a pair
+    concept: sigma-type
+    volume: F7
+  - latex: '*'
+    meaning: the sort of the types in a pure type system
+    concept: pure-type-system
+    volume: F7
+  - latex: '\square'
+    meaning: the sort of the kinds in a pure type system
+    concept: pure-type-system
+    volume: F7
+  - latex: '\lambda C'
+    meaning: the calculus of constructions, the corner of the λ-cube with all four rules
+    concept: calculus-of-constructions
+    volume: F7
+  - latex: '(s_1, s_2, s_3)'
+    meaning: a rule of a pure type system, which forms a Π-type in s_3 from a domain in s_1 and a codomain in s_2
+    concept: pure-type-system
+    volume: F7
+  - latex: '. \Leftarrow .'
+    meaning: checking in bidirectional type checking, as in Γ ⊢ t ⇐ A
+    concept: bidirectional-type-checking
+    volume: F7
+  - latex: '(. : .)'
+    meaning: 'an annotation, a term c with its type A given, written (c : A) in the rules'
+    concept: bidirectional-type-checking
     volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M

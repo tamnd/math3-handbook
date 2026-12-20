@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-dept-conversion.py in Vietnamese.
+'expected type': 'kiểu mong đợi'
+'term': 'hạng thức'
+'$\text{normalize } (\beta)$': '$\text{chuẩn hóa } (\beta)$'
+'$\text{infer}$': '$\text{suy luận}$'
+'equal up to bound names': 'bằng nhau sai khác tên biến buộc'
+'$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$': '$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$'
+'$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$': '$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$'
+'$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$': '$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$'

@@ -1,0 +1,12 @@
+key: coquand1996
+type: article
+authors: [Thierry Coquand]
+title: An algorithm for type-checking dependent types
+venue: Science of Computer Programming
+volume: 26
+number: 1-3
+pages: 167-177
+year: 1996
+doi: 10.1016/0167-6423(95)00021-6
+open: false
+note: A type checker for a dependent type theory that evaluates types into values with closures and compares them by reading them back, the plan of the checker of this chapter.

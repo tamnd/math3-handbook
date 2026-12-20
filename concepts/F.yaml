@@ -4728,6 +4728,60 @@
     vi: [các họ quy nạp]
   home: F7/08-inductive-types/06-indt-families
   prerequisites: [inductive-type, dependent-function-type]
+- id: pi-type
+  term:
+    en: Π-type
+    vi: kiểu Π
+  forms:
+    en: [Π-types]
+  home: F7/07-dependent-types/02-dept-pi
+  prerequisites: [dependent-function-type, simply-typed-lambda-calculus]
+- id: sigma-type
+  term:
+    en: Σ-type
+    vi: kiểu Σ
+  forms:
+    en: [Σ-types]
+  home: F7/07-dependent-types/03-dept-sigma
+  prerequisites: [pi-type]
+- id: pure-type-system
+  term:
+    en: pure type system
+    vi: hệ kiểu thuần
+  forms:
+    en: [pure type systems]
+  home: F7/07-dependent-types/04-dept-cube
+  prerequisites: [pi-type]
+- id: lambda-cube
+  term:
+    en: λ-cube
+    vi: khối lập phương λ
+  home: F7/07-dependent-types/04-dept-cube
+  prerequisites: [pure-type-system, system-f]
+- id: calculus-of-constructions
+  term:
+    en: calculus of constructions
+    vi: phép tính kiến thiết
+  home: F7/07-dependent-types/05-dept-coc
+  prerequisites: [lambda-cube]
+- id: conversion-rule
+  term:
+    en: conversion rule
+    vi: quy tắc chuyển đổi
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [definitional-equality, pi-type]
+- id: bidirectional-type-checking
+  term:
+    en: bidirectional type checking
+    vi: kiểm tra kiểu hai chiều
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [conversion-rule]
+- id: normalization-by-evaluation
+  term:
+    en: normalization by evaluation
+    vi: chuẩn hóa bằng định giá
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [conversion-rule]
 - id: many-one-reduction
   term:
     en: many-one reduction
