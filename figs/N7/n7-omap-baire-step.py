@@ -47,7 +47,7 @@ def baire_step(left, right):
     left.label((0, 3 * B), "3K", pos="above", size="scriptsize", color="series3", gap=1)
     left.circle(Y0, R, color="series4", width=0.9)
     left.point(Y0, r=1.3, color="series4")
-    left.label(Y0, "y_0", pos="below", size="scriptsize", color="series4", gap=1)
+    left.label(Y0, "y_0", pos="above", size="scriptsize", color="series4", gap=1)
     left.caption = r"$Y = \bigcup_n nK$, and $2K \supseteq B(y_0, r)$"
     right.view(-2.3, 2.3, -1.4, 1.4)
     right.polygon(ellipse(2), color="series2", width=0.8)
