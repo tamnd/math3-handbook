@@ -1,0 +1,11 @@
+key: birch1963
+type: article
+authors: [B. J. Birch, H. P. F. Swinnerton-Dyer]
+title: "Notes on elliptic curves. I"
+journal: Journal für die reine und angewandte Mathematik
+volume: 212
+year: 1963
+pages: 7-25
+doi: 10.1515/crll.1963.212.7
+open: false
+note: Describes a machine computation of 2-descent on the curves y^2 = x^3 - Ax - B, with tables of the ranks and of the 2-coverings found.

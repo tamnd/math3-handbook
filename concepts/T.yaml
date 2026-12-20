@@ -1097,3 +1097,63 @@
     en: [canonical heights, Néron-Tate height]
   home: T4/04-mordell/07-mord-canonical
   prerequisites: [naive-height, quadratic-form]
+# T4 Elliptic Curves, Chapter 5
+- id: complete-two-descent
+  term:
+    en: complete 2-descent
+    vi: phép xuống thang 2 đầy đủ
+  forms:
+    en: [complete 2-descents, complete two-descent]
+  home: T4/05-two-descent/02-tdsc-candidates
+  prerequisites: [group-law-elliptic, abelian-rank, infinite-descent]
+- id: two-covering
+  term:
+    en: 2-covering
+    vi: phủ cấp 2
+  forms:
+    en: [2-coverings]
+    vi: [các phủ cấp 2]
+  home: T4/05-two-descent/02-tdsc-candidates
+  prerequisites: [quadric, projective-space, elliptic-curve-field]
+- id: locally-soluble
+  term:
+    en: locally soluble
+    vi: giải được địa phương
+  forms:
+    en: [local solubility, everywhere locally soluble]
+  home: T4/05-two-descent/03-tdsc-local
+  prerequisites: [p-adic-number, hensel-lifting, two-covering]
+- id: hasse-principle
+  term:
+    en: Hasse principle
+    vi: nguyên lý Hasse
+  forms:
+    en: [local-global principle]
+    vi: [nguyên lý địa phương - toàn cục]
+  home: T4/05-two-descent/03-tdsc-local
+  prerequisites: [locally-soluble, rational-point]
+- id: descent-via-isogeny
+  term:
+    en: descent by 2-isogeny
+    vi: phép xuống thang qua đẳng giống bậc 2
+  forms:
+    en: [descent via 2-isogeny, 2-isogeny descent]
+  home: T4/05-two-descent/05-tdsc-isogeny
+  prerequisites: [complete-two-descent, group-homomorphism]
+- id: selmer-group
+  term:
+    en: Selmer group
+    vi: nhóm Selmer
+  forms:
+    en: [Selmer groups, 2-Selmer group]
+    vi: [các nhóm Selmer]
+  home: T4/05-two-descent/06-tdsc-selmer
+  prerequisites: [locally-soluble, complete-two-descent]
+- id: tate-shafarevich-group
+  term:
+    en: Tate-Shafarevich group
+    vi: nhóm Tate-Shafarevich
+  forms:
+    en: [Tate-Shafarevich groups, Shafarevich-Tate group]
+  home: T4/05-two-descent/06-tdsc-selmer
+  prerequisites: [selmer-group, quotient-group, hasse-principle]

@@ -1,0 +1,11 @@
+key: selmer1951
+type: article
+authors: [Ernst S. Selmer]
+title: "The diophantine equation ax^3 + by^3 + cz^3 = 0"
+journal: Acta Mathematica
+volume: 85
+year: 1951
+pages: 203-362
+doi: 10.1007/BF02395746
+open: false
+note: Studies the cubic curves ax^3 + by^3 + cz^3 = 0 by descent, with large tables, and finds 3x^3 + 4y^3 + 5z^3 = 0, which has points over the reals and every p-adic field but no rational point.

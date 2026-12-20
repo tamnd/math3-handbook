@@ -1,0 +1,10 @@
+key: cremona1997
+type: book
+authors: [J. E. Cremona]
+title: Algorithms for Modular Elliptic Curves
+publisher: Cambridge University Press
+edition: 2
+year: 1997
+isbn: 0-521-59820-6
+open: false
+note: Gives the algorithms for 2-descent, heights and modular symbols, with tables of all elliptic curves over the rationals of conductor below 1000.
