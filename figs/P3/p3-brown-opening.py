@@ -32,6 +32,7 @@ ALT = ("Three panels with the same axes, time from 0 to 1. (a) A walk of 10 step
 @figure("p3-brown-opening", size=(FULL, 1.9), panels=3, share=False, aspect="auto", alt=ALT)
 def opening(a, b, c):
     for pan, (t, w), n, step in zip((a, b, c), PATHS, ("10", "100", "10\\,000"), (1, 1, 10)):
-        pan.axes(0, 1, LO, HI, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.15)
+        pan.axes(0, 1, LO, HI, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 0, 1], origin=(0, LO), over=0.15)
+        pan.path([(0, 0), (1, 0)], color="light", width=0.4)
         pan.curve(list(zip(t[::step], w[::step])), width=0.6)
         pan.caption = rf"$n = {n}$"

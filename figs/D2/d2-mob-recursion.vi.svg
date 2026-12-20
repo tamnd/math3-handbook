@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.06pt" height="124.21pt" viewBox="0 0 302.06 124.21">
 <!-- figure d2-mob-recursion from figs/D2/d2-mob-recursion.py, function recursion; fig:mob-recursion -->
-<metadata id="m3-figure">{"name": "d2-mob-recursion", "source": "figs/D2/d2-mob-recursion.py", "function": "recursion", "labels": ["fig:mob-recursion"], "sha256": "b4c04f0418c344bc27a48b93b9ac231986d721e9f93f71b3713f625db9ee58de", "alt": "Three copies of a Hasse diagram with six elements: a bottom, three atoms a, b, c, an element d above a and b, and a top above d and c. In the first copy the bottom has the value 1 and is shaded, and the atoms get minus 1. In the second the shaded region holds the bottom, a and b, and d gets 1. In the third the shaded region holds everything but the top, and the top gets 1."}</metadata>
+<metadata id="m3-figure">{"name": "d2-mob-recursion", "source": "figs/D2/d2-mob-recursion.py", "function": "recursion", "labels": ["fig:mob-recursion"], "sha256": "44994bee49437d32ba30af9ee9feee617b8a78ef0bb8d4b1eb1fac89ec4864d6", "alt": "Three copies of a Hasse diagram with six elements: a bottom, three atoms a, b, c, an element d above a and b, and a top above d and c. In the first copy the bottom has the value 1 and is shaded, and the atoms get minus 1. In the second the shaded region holds the bottom, a and b, and d gets 1. In the third the shaded region holds everything but the top, and the top gets 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,13 +94,13 @@
 <path fill="#1f2328" d="M 243.7 36.02 C 243.7 35.09 242.94 34.34 242.01 34.34 C 241.08 34.34 240.33 35.09 240.33 36.02 C 240.33 36.95 241.08 37.71 242.01 37.71 C 242.94 37.71 243.7 36.95 243.7 36.02 Z M 243.7 36.02 "/>
 <path fill="#b45309" d="M 258.92 6.53 C 258.92 5.33 257.95 4.36 256.75 4.36 C 255.54 4.36 254.57 5.33 254.57 6.53 C 254.57 7.73 255.54 8.71 256.75 8.71 C 257.95 8.71 258.92 7.73 258.92 6.53 Z M 258.92 6.53 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="40.527" y="103.186"/>
+<use xlink:href="#glyph-0-0" x="45.342" y="103.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="37.963" y="104.364"/>
+<use xlink:href="#glyph-0-1" x="42.778" y="105.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="37.963" y="91.789"/>
+<use xlink:href="#glyph-0-2" x="37.315" y="97.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="8.519" y="71.789"/>
@@ -124,7 +124,7 @@
 <use xlink:href="#glyph-0-2" x="81.603" y="62.297"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="22.919" y="44.093"/>
+<use xlink:href="#glyph-0-7" x="22.271" y="38.407"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="39.879" y="8.417"/>
@@ -142,13 +142,13 @@
 <use xlink:href="#glyph-1-4" x="51.271" y="119.859"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="146.691" y="103.186"/>
+<use xlink:href="#glyph-0-0" x="151.534" y="103.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="144.127" y="104.364"/>
+<use xlink:href="#glyph-0-1" x="148.97" y="105.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="144.127" y="91.789"/>
+<use xlink:href="#glyph-0-2" x="143.479" y="97.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="114.711" y="71.789"/>
@@ -172,7 +172,7 @@
 <use xlink:href="#glyph-0-2" x="187.795" y="62.297"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="129.111" y="44.093"/>
+<use xlink:href="#glyph-0-7" x="128.463" y="38.407"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-2" x="129.395" y="32.777"/>
@@ -193,13 +193,13 @@
 <use xlink:href="#glyph-1-5" x="157.463" y="119.859"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="252.883" y="103.186"/>
+<use xlink:href="#glyph-0-0" x="257.698" y="103.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="250.319" y="104.364"/>
+<use xlink:href="#glyph-0-1" x="255.134" y="105.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="250.319" y="91.789"/>
+<use xlink:href="#glyph-0-2" x="249.671" y="97.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="220.903" y="71.789"/>
@@ -223,7 +223,7 @@
 <use xlink:href="#glyph-0-2" x="293.959" y="62.297"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="235.275" y="44.093"/>
+<use xlink:href="#glyph-0-7" x="234.655" y="38.407"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="235.559" y="32.777"/>

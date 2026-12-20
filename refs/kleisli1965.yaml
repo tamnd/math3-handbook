@@ -1,0 +1,12 @@
+key: kleisli1965
+type: article
+authors: [Heinrich Kleisli]
+title: Every standard construction is induced by a pair of adjoint functors
+journal: Proceedings of the American Mathematical Society
+volume: 16
+number: 3
+year: 1965
+pages: 544-546
+doi: 10.1090/S0002-9939-1965-0177024-4
+open: true
+note: Builds the category whose morphisms from X to Y are the morphisms from X to TY, and an adjunction through it that gives back the monad T.

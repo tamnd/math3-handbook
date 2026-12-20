@@ -34,12 +34,12 @@ def reflection(c):
             c.point((x, 0), r=1.2, color="ink")
         c.point((b, 0), r=2.0, color="accent")
         c.circle((b, 0), 0.13, color="accent", width=0.6)
-        c.label((b, 0), rf"\alpha_{i + 1}", pos="above", size="footnotesize", color="accent")
+        c.label((b, 0), rf"\alpha_{i + 1}", pos="above", size="footnotesize", color="accent", gap=5.0)
     for j, name in enumerate([r"\beta_0", r"\beta_1", r"\beta_2"]):
         c.label((SEQS[0][j], 0), name, pos="below", size="scriptsize")
     c.label((8.7, 0), r"\cdots", pos="above", color="muted")
     c.point((SUP, 0), r=2.0, color="accent")
     c.circle((SUP, 0), 0.13, color="accent", width=0.6)
-    c.label((SUP, 0), r"\sup", pos="above", size="footnotesize", color="accent")
+    c.label((SUP, 0), r"\sup", pos="above", size="footnotesize", color="accent", gap=5.0)
     c.label((5.2, -0.5), r"V_\alpha \text{ reflects } \varphi \text{ at each ringed point}", pos="center", size="scriptsize",
             color="accent")

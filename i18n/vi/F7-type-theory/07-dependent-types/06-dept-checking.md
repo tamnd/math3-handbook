@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra kiểu với kiểu phụ thuộc"
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "4cfab04c"
+source_hash: "9e129ab3"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,11 @@ Với phần 2, các dạng chuẩn tắc $A'$ và $B'$ tồn tại, và chúng 
 Với phần 3, chạy @alg:dept-pts với $\equiv$ thay cho đẳng thức β. Mỗi bước là một trường hợp của bổ đề sinh (@lem:dept-pts-basic), nên thuật toán trả về một kiểu của $t$ khi $t$ có kiểu. Nó chỉ chuẩn hóa kiểu của các hạng thức có kiểu, và các kiểu này đều có kiểu, nên nó dừng theo phần 2. Trong một hệ có tính hàm, mỗi hạng thức có một kiểu duy nhất sai khác $\equiv$ [@barendregt1992], nên $\Gamma \vdash t : A$ đúng khi và chỉ khi $A$ là một loại hoặc một hạng thức có kiểu và kiểu tìm được chuyển đổi được với $A$. Các đỉnh của khối lập phương λ có tính hàm và chuẩn hóa mạnh theo @thm:dept-coc-sn.
 :::
 
-Bộ kiểm tra của chương này là $\lambda C$, với các loại $\mathrm{Type} : \mathrm{Kind}$, và các kiểu Σ trên $\mathrm{Type}$. Như với $\lambda C$, ta giả sử các hạng thức có kiểu của nó chuẩn hóa mạnh.
+Bộ kiểm tra của chương này là $\lambda C$, với các loại $\mathrm{Type} : \mathrm{Kind}$, và các kiểu Σ trên $\mathrm{Type}$. Chứng minh phần 3 của @thm:dept-decidable chỉ chuyển sang được cho nó nếu các hạng thức có kiểu của nó chuẩn hóa mạnh, và ở đây ta không chứng minh điều đó.
+
+::: remark rem:dept-sn-hypothesis (Giả thiết chuẩn hóa mạnh)
+Trong mục này ta lấy làm giả thiết rằng mọi hạng thức có kiểu của $\lambda C$ với các kiểu Σ trên $\mathrm{Type}$ đều chuẩn hóa mạnh. Khi không có các kiểu Σ, đây là @thm:dept-coc-sn [@coquand1988]. Luo chứng minh tính chuẩn hóa mạnh cho phép tính các cấu trúc mở rộng, hệ thêm các kiểu Σ vào $\lambda C$ trên một tháp các vũ trụ vị từ nằm trên loại phi vị từ [@luo1994]. Các kiểu Σ của ta nằm ngay trên loại phi vị từ $\mathrm{Type}$, một trường hợp mà định lý của ông không bao hàm. Vì vậy tính quyết định được của việc kiểm tra kiểu và tính dừng của bộ kiểm tra dưới đây dựa trên giả thiết này.
+:::
 
 ## Kiểm tra và suy luận kiểu
 
@@ -188,7 +192,7 @@ Cho $t$ là một hạng thức chuẩn hóa mạnh. Khi đó @alg:dept-nbe trê
 Đọc mỗi giá trị $v$ như một hạng thức $\lceil v \rceil$. Một bao đóng định giá $b$ trong $\rho$ mở rộng thêm $x$ là $(\lambda x.\,b)[\rho]$, trong đó $[\rho]$ đặt hạng thức của $\rho(y)$ vào mỗi $y$ tự do, còn các giá trị khác được đọc từng phần. Thứ nhất, nếu phép định giá $u$ trong $\rho$ cho $v$, thì $u[\rho] \twoheadrightarrow \lceil v \rceil$. Chứng minh bằng quy nạp theo phép định giá, và trường hợp chính là $u = f\,a$ trong đó $f$ cho một bao đóng của $\lambda x.\,b$ trong $\sigma$, $a$ cho $w$, và lời gọi cho $v$. Khi đó $u[\rho] \twoheadrightarrow ((\lambda x.\,b)[\sigma])\,\lceil w \rceil$, một bước β cho $b[\sigma, x := \lceil w \rceil]$, và giả thiết quy nạp cho $\twoheadrightarrow \lceil v \rceil$. Với $u = (c : A)$, một bước xóa cho $c[\rho]$. Thứ hai, kết quả đọc ngược $N$ của $v$ thỏa $\lceil v \rceil \twoheadrightarrow N$: với một bao đóng, đây là khẳng định thứ nhất dưới $\lambda y$, vì $(\lambda x.\,b)[\rho] = \lambda y.\,b[\rho, x := y]$ sai khác tên biến bị buộc. Và $N$ chuẩn tắc, vì một giá trị trung tính có một biến ở đầu. Vậy $t \twoheadrightarrow N$ với $N$ chuẩn tắc, và $N$ là dạng chuẩn tắc của $t$ nhờ tính hợp lưu. Về tính dừng, các lời gọi bao đóng, các phép chiếu của cặp, các chú thích kiểu bị xóa và các hằng được mở ra trong một lần chạy tạo thành một dãy rút gọn xuất phát từ $t$, và dãy này hữu hạn. Giữa hai bước như vậy, lần chạy chỉ làm một số bị chặn các bước khác.
 :::
 
-Tính chuẩn hóa mạnh là cần thiết: phép định giá tính mỗi đối số trước, nên trên $(\lambda x.\,y)\,\Omega$ nó không dừng (@prop:ulc-omega). Bộ kiểm tra chỉ chuẩn hóa các hạng thức có kiểu, nên `conv` quyết định phép chuyển đổi theo phần 2 của @thm:dept-decidable.
+Tính chuẩn hóa mạnh là cần thiết: phép định giá tính mỗi đối số trước, nên trên $(\lambda x.\,y)\,\Omega$ nó không dừng (@prop:ulc-omega). Bộ kiểm tra chỉ chuẩn hóa các hạng thức có kiểu, và chúng chuẩn hóa mạnh theo @rem:dept-sn-hypothesis, nên `conv` quyết định phép chuyển đổi theo phần 2 của @thm:dept-decidable.
 
 ::: check chk:dept-checking
 1. Vì sao quy tắc chuyển đổi không theo cú pháp?

@@ -1,0 +1,12 @@
+key: moggi1991
+type: article
+authors: [Eugenio Moggi]
+title: Notions of computation and monads
+journal: Information and Computation
+volume: 93
+number: 1
+year: 1991
+pages: 55-92
+doi: 10.1016/0890-5401(91)90052-4
+open: false
+note: Models effects of programs, such as exceptions, state and nondeterminism, by strong monads, and reads a program from A to B as a morphism of the Kleisli category.

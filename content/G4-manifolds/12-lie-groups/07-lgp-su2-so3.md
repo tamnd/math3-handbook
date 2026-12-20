@@ -120,5 +120,5 @@ The belt trick. (a) Two belts with one end fixed and the other turned about the 
 ::: check chk:lgp-su2-so3
 1. Find the rotation $\rho(q)$ for $q = (1 + j)/\sqrt{2}$, and check it with @eq:lgp-rotation-matrix.
 2. Which unit quaternions give the rotation by $\pi$ about $\mathbf{n}$? Which give the identity?
-3. Let $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\mathbf{n}$. Show that $q = \exp(\frac{\theta}{2}\mathbf{n})$, where $\exp$ is the exponential map of $S^3 = SU(2)$, and that $R(\exp(\frac{\theta}{2}\mathbf{n})) = \exp(\theta\hat{\mathbf{n}})$, as part 1 of @thm:lgp-homomorphism predicts.
+3. Let $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\mathbf{n}$. Show that $q = \exp(\frac{\theta}{2}\mathbf{n})$, where $\exp$ is the exponential map of $S^3 = SU(2)$, and that $\rho(\exp(\frac{\theta}{2}\mathbf{n})) = \exp(\theta\hat{\mathbf{n}})$, as part 1 of @thm:lgp-homomorphism predicts.
 :::

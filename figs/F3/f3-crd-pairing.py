@@ -27,7 +27,9 @@ def pairing(c):
     c.path(PTS, color="accent", width=0.7)
     for x, y in PTS:
         c.point((x, y), r=1.6)
-        c.label((x, y), str(cantor(x, y)), pos="above right", size="scriptsize", gap=1.2)
+        # a jump line passes above right of 4 and 8, so those two go below left
+        side = "below left" if cantor(x, y) in (4, 8) else "above right"
+        c.label((x, y), str(cantor(x, y)), pos=side, size="scriptsize", gap=1.2)
     for i in range(D + 1):
         c.label((i, -0.3), str(i), pos="below", size="footnotesize")
         c.label((-0.3, i), str(i), pos="left", size="footnotesize")

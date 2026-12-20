@@ -21,7 +21,7 @@ Khoảng cách giảm như $0.57 / \sqrt{n}$. Với hầu hết các giá trị 
 :::
 
 ::: figure fig:wconv-skorokhod {fig=p3-wconv-skorokhod width=1.0 panels=3}
-Các hàm phân vị $F_n^{-1}(u)$ của số đếm nhị thức chuẩn hóa với $p = 0.3$ (bậc thang), so với hàm phân vị chuẩn $\Phi^{-1}(u)$ (nét đứt), với $u$ trong $[0.005, 0.995]$. (a) $n = 5$. (b) $n = 20$. (c) $n = 100$. Chú thích ghi khoảng cách trung bình trên một lưới các giá trị $u$.
+Các hàm phân vị $F_n^{-1}(u)$ của số đếm nhị thức chuẩn hóa với $p = 0.3$ (bậc thang), so với hàm phân vị chuẩn $\Phi^{-1}(u)$ (nét đứt), với $u$ trong $[0.005, 0.995]$. (a) $n = 5$. (b) $n = 20$. (c) $n = 100$. Chú thích ghi độ lệch trung bình, tức khoảng cách trung bình, trên một lưới các giá trị $u$.
 :::
 
 Hai tích phân cho khoảng cách trung bình bằng nhau vì cả hai đều đo diện tích của miền nằm giữa đồ thị của $F_n$ và đồ thị của $\Phi$: một lần theo các lát cắt ngang, một lần theo các lát cắt dọc. @exr:wconv-wasserstein yêu cầu các chi tiết.

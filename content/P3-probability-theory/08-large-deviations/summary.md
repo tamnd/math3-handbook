@@ -13,17 +13,18 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $\Lambda(\theta)$ | the cumulant generating function $\log \mathbb{E}[e^{\theta X}]$ |
-| $D_\Lambda$ | the set of $\theta$ with $\Lambda(\theta) < \infty$ |
-| $I(x)$ | the rate function, the Legendre transform of $\Lambda$ |
-| $\mu_\theta$, $\mathbb{P}_\theta$ | the tilted law and the tilted probability |
-| $W$ | the weight $e^{-\theta S_n + n\Lambda(\theta)}$ |
-| $r$, $s$ | the essential infimum and supremum of $X_1$ |
-| $H(\nu \mid \mu)$ | the relative entropy of $\nu$ with respect to $\mu$ |
-| $h(\nu)$ | the entropy $-\sum_a \nu_a \log \nu_a$ |
-| $L_n$, $T_n(\nu)$ | the empirical law and the type class of $\nu$ |
-| $\Delta$ | the simplex of laws on a finite alphabet |
-| $\psi(u)$, $R$ | the ruin probability and Lundberg's exponent |
-| $C$ | the Chernoff information of two laws |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\Lambda(\theta)$ | the cumulant generating function $\log \mathbb{E}[e^{\theta X}]$ | @sec:ldev-legendre |
+| $D_\Lambda$ | the set of $\theta$ with $\Lambda(\theta) < \infty$ | @sec:ldev-legendre |
+| $I(x)$ | the rate function, the Legendre transform of $\Lambda$ | @sec:ldev-rare |
+| $\mu_\theta$, $\mathbb{P}_\theta$ | the tilted law and the tilted probability | @sec:ldev-tilting |
+| $W$ | the weight $e^{-\theta S_n + n\Lambda(\theta)}$ | @sec:ldev-tilting |
+| $r$ | the essential infimum of $X_1$ | @sec:ldev-cramer |
+| $s$ | the essential supremum of $X_1$ | @sec:ldev-cramer |
+| $H(\nu \mid \mu)$ | the relative entropy of $\nu$ with respect to $\mu$ | @sec:ldev-sanov |
+| $h(\nu)$ | the entropy $-\sum_a \nu_a \log \nu_a$ | @sec:ldev-sanov |
+| $L_n$, $T_n(\nu)$ | the empirical law and the type class of $\nu$ | @sec:ldev-sanov |
+| $\Delta$ | the simplex of laws on a finite alphabet | @sec:ldev-sanov |
+| $\psi(u)$, $R$ | the ruin probability and Lundberg's exponent | @sec:ldev-uses |
+| $C$ | the Chernoff information of two laws | @sec:ldev-uses |

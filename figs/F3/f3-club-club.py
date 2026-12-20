@@ -42,6 +42,6 @@ def club(c):
             c.point((x, 0), r=1.3, color="ink", hollow=True)
         c.point((b, 1.2), r=2.0, color="accent")
         c.circle((b, 1.2), 0.13, color="accent", width=0.6)
-        c.label((b, 1.2), a, pos="above", size="footnotesize")
+        c.label((b, 1.2), a, pos="above", size="footnotesize", gap=5.0)
         c.circle((b, 0), 0.13, color="ink", dash="dashed", width=0.5)
         c.label((b, -0.42), w, pos="center", size="footnotesize")

@@ -58,4 +58,4 @@ def opening(c):
         c.label((p.real, p.imag, UP * CAP), name, pos="above", size="footnotesize",
                 color="series1" if k == 0 else "ink")
     c.label((X1, Y0, 0), r"\operatorname{Re} z", pos="below", size="footnotesize")
-    c.label((X0, Y1, 0), r"\operatorname{Im} z", pos="right", size="footnotesize")
+    c.label((X0, Y1, 0), r"\operatorname{Im} z", pos="right", size="footnotesize", gap=4.5)

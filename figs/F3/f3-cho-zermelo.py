@@ -31,7 +31,10 @@ def zermelo(c):
     c.label((3.7, 1.8), "A", pos="above right", size="footnotesize")
     for k, i in enumerate(order):
         c.point(PTS[i], r=1.8, color="accent")
-        c.label(PTS[i], f"a_{k}", pos="above", size="scriptsize")
+        # at a low point both arrows come from above, so the label goes below
+        nb = [PTS[order[j]][1] for j in (k - 1, k + 1) if 0 <= j < len(order)]
+        low = all(y > PTS[i][1] for y in nb)
+        c.label(PTS[i], f"a_{k}", pos="below" if low else "above", size="scriptsize")
         if k:
             c.arrow(PTS[order[k - 1]], PTS[i], width=0.4, color="muted")
     c.label((1.75, -0.15), r"a_\alpha = f(A \setminus \{a_\beta : \beta < \alpha\})", pos="below",

@@ -1,0 +1,10 @@
+key: godement1958
+type: book
+authors: [Roger Godement]
+title: Topologie algébrique et théorie des faisceaux
+publisher: Hermann
+address: Paris
+series: Actualités scientifiques et industrielles 1252
+year: 1958
+open: false
+note: In French. A book on sheaf cohomology. Its appendix uses a functor with two natural transformations that satisfy the monad laws, which Godement calls the standard construction, to build resolutions of sheaves.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/12-lie-groups/solutions.md
-source_hash: "c1062944"
+source_hash: "aaa63cb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:lgp-su2-so3
 1. $q = \cos\frac{\pi}{4} + \sin\frac{\pi}{4} j$ cho phép quay góc $\pi/2$ quanh $e_2$. Với $a = c = 1/\sqrt{2}$ và $b = d = 0$, @eq:lgp-rotation-matrix cho ma trận có các hàng $(0, 0, 1)$, $(0, 1, 0)$, $(-1, 0, 0)$, biến $e_1$ thành $-e_3$ và $e_3$ thành $e_1$.
 2. $\pm\mathbf{n}$ cho phép quay góc $\pi$ quanh $\mathbf{n}$, và $\pm 1$ cho ánh xạ đồng nhất.
-3. Vì $\mathbf{n}^2 = -1$, đường cong $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ là một nhóm con một tham số của $S^3$ với vận tốc $\mathbf{n}$, như với $e^{i\varphi}$. Vậy nó là $\exp(\varphi\mathbf{n})$. Theo phần 2 của @thm:lgp-su2-so3 và @eq:lgp-rodrigues, $R(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, và $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
+3. Vì $\mathbf{n}^2 = -1$, đường cong $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ là một nhóm con một tham số của $S^3$ với vận tốc $\mathbf{n}$, như với $e^{i\varphi}$. Vậy nó là $\exp(\varphi\mathbf{n})$. Theo phần 2 của @thm:lgp-su2-so3 và @eq:lgp-rodrigues, $\rho(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, và $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
 :::
 
 ::: answer chk:lgp-link-g2

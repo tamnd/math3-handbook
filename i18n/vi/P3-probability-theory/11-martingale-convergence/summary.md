@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/11-martingale-convergence/summary.md
-source_hash: "b43b95d5"
+source_hash: "cffceade"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,20 +16,23 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $R_n$, $B_n$, $M_n$ | số bi đỏ, số bi xanh và tỉ lệ bi đỏ của bình Pólya |
-| $\beta_{r,b}$ | mật độ beta với các tham số $r$ và $b$ |
-| $\Theta$ | độ lệch ngẫu nhiên có phân phối $\beta_{r,b}$ |
-| $U_n[a, b]$ | số lần vượt lên của $[a, b]$ đến thời điểm $n$ |
-| $\sigma_j$, $\tau_j$ | các thời điểm lượt giao dịch thứ $j$ bắt đầu và kết thúc |
-| $H_k$, $(H \cdot X)_n$ | lượng nắm giữ tại thời điểm $k$ và lợi nhuận của các lượt giao dịch |
-| $X_\infty$ | giới hạn hầu chắc chắn của một martingale |
-| $\mathcal{F}_\infty$ | σ-đại số $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ |
-| $\mathcal{G}_n$, $\mathcal{G}_\infty$ | một dãy giảm các σ-đại số và giao của chúng |
-| $\mathcal{D}_n$ | σ-đại số của các khoảng nhị phân độ dài $2^{-n}$ |
-| $Z_n$, $m$ | kích thước của một quá trình phân nhánh và số con trung bình |
-| $W_n$ | quá trình phân nhánh chuẩn hóa $Z_n / m^n$ |
-| $L_n$ | tỉ số hợp lý của $n$ tọa độ đầu tiên |
-| $\xi_k$ | các thừa số độc lập $\ge 0$ có kỳ vọng $1$, như $g_k(X_k)$ |
-| $\rho_k$ | kỳ vọng $\mathbb{E}\sqrt{\xi_k}$, hay $\int \sqrt{g_k} \, d\mu_k$ |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $R_n$ | số bi đỏ trong bình Pólya | @sec:mconv-polya |
+| $B_n$ | số bi xanh trong bình Pólya | @sec:mconv-zero-one |
+| $M_n$ | tỉ lệ bi đỏ trong bình Pólya | @sec:mconv-polya |
+| $\beta_{r,b}$ | mật độ beta với các tham số $r$ và $b$ | @sec:mconv-polya |
+| $\Theta$ | độ lệch ngẫu nhiên có phân phối $\beta_{r,b}$ | @sec:mconv-polya |
+| $U_n[a, b]$ | số lần vượt lên của $[a, b]$ đến thời điểm $n$ | @sec:mconv-upcrossings |
+| $\sigma_j$, $\tau_j$ | các thời điểm lượt giao dịch thứ $j$ bắt đầu và kết thúc | @sec:mconv-upcrossings |
+| $H_k$, $(H \cdot X)_n$ | lượng nắm giữ tại thời điểm $k$ và lợi nhuận của các lượt giao dịch | @sec:mconv-upcrossings |
+| $X_\infty$ | giới hạn hầu chắc chắn của một martingale | @sec:mconv-doob |
+| $\mathcal{F}_\infty$ | σ-đại số $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ | @sec:mconv-levy-upward |
+| $\mathcal{G}_n$ | một dãy giảm các σ-đại số | @sec:mconv-backward |
+| $\mathcal{G}_\infty$ | giao của các σ-đại số $\mathcal{G}_n$ | @sec:mconv-backward |
+| $\mathcal{D}_n$ | σ-đại số của các khoảng nhị phân độ dài $2^{-n}$ | @sec:mconv-levy-upward |
+| $Z_n$, $m$ | kích thước của một quá trình phân nhánh và số con trung bình | @sec:mconv-doob |
+| $W_n$ | quá trình phân nhánh chuẩn hóa $Z_n / m^n$ | @sec:mconv-doob |
+| $L_n$ | tỉ số hợp lý của $n$ tọa độ đầu tiên | @sec:mconv-likelihood |
+| $\xi_k$ | các thừa số độc lập $\ge 0$ có kỳ vọng $1$, như $g_k(X_k)$ | @sec:mconv-likelihood |
+| $\rho_k$ | kỳ vọng $\mathbb{E}\sqrt{\xi_k}$, hay $\int \sqrt{g_k} \, d\mu_k$ | @sec:mconv-likelihood |

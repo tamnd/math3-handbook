@@ -132,7 +132,7 @@ Let $\Gamma \vdash \mathrm{snd}\,(a, b) : C$. As before, $\Gamma \vdash b : B'[x
 :::
 
 ::: solution exr:dept-decidable-go
-Let $A$ and $B$ be typed types with values $a$ and $b$. Evaluation sends each free variable to itself and each defined constant to the value of its definition, which is a δ-step, so @prop:dept-nbe holds with δ added: the proof treats a δ-step like a β-step. The terms $A$ and $B$ are strongly normalizing, by the assumption on the system of the checker. So `Quote` returns their normal forms. The set `used` holds every name in scope, so the fresh names cause no capture, and `Alpha` compares the results up to bound names. By part 2 of @thm:dept-decidable, `conv` answers yes exactly when $A \equiv B$.
+Let $A$ and $B$ be typed types with values $a$ and $b$. Evaluation sends each free variable to itself and each defined constant to the value of its definition, which is a δ-step, so @prop:dept-nbe holds with δ added: the proof treats a δ-step like a β-step. The terms $A$ and $B$ are strongly normalizing, by the hypothesis of @rem:dept-sn-hypothesis. So `Quote` returns their normal forms. The set `used` holds every name in scope, so the fresh names cause no capture, and `Alpha` compares the results up to bound names. By part 2 of @thm:dept-decidable, `conv` answers yes exactly when $A \equiv B$.
 
 For the second part, take $(\lambda x.\,y)\,\Omega$ with $\Omega = (\lambda x.\,x\,x)\,(\lambda x.\,x\,x)$. Its normal form is $y$, but `Eval` computes the argument $\Omega$ first, and that computation does not stop. The step that fails is termination in the proof of @prop:dept-nbe: the calls of closures form an infinite reduction from the term, which is possible since the term is not strongly normalizing.
 :::

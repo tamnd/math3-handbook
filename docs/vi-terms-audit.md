@@ -641,6 +641,22 @@ G4 Chapter 12 (a first look at Lie groups) chose these words. The registry gives
 | belt trick | mẹo thắt lưng |
 | symmetric spaces, root systems, Klein geometry | không gian đối xứng, hệ nghiệm, hình học Klein |
 
+The G4 back matter (milestone check, its answers and Where to go next) chose these words.
+
+| English | Vietnamese |
+| --- | --- |
+| Milestone check, Answers to the milestone check | Bài kiểm tra cột mốc, Đáp án bài kiểm tra cột mốc |
+| Question N | Câu N |
+| Integrability and symmetry (heading) | Tính khả tích và đối xứng |
+| saddle surface, solid torus, convex cone | mặt yên ngựa, xuyến đặc, nón lồi |
+| antipodal map, closed unit ball, skew matrices | ánh xạ xuyên tâm đối, quả cầu đơn vị đóng, ma trận phản đối xứng (as G4 Chapters 1 to 12) |
+| homotopy invariant, lift, product rule | bất biến đồng luân, phép nâng, quy tắc tích |
+| handle (Morse theory), cobordism, h-cobordism theorem | quai, đối bờ, định lý h-đối bờ |
+| maximal torus, roots (of a compact Lie group) | xuyến cực đại, nghiệm |
+| Hamiltonian flow, local invariant, contact manifold | dòng Hamilton, bất biến địa phương, đa tạp tiếp xúc |
+| space-time, Lorentz metric, rigid body, conserved quantity | không thời gian, mêtric Lorentz, vật rắn, đại lượng bảo toàn |
+| currents (geometric measure theory) | các dòng (current) |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
@@ -963,6 +979,18 @@ P3 Chapter 13 (Brownian motion) chose these words. The registry gives quá trìn
 | Lévy processes, diffusions, stochastic calculus, Itô's formula | các quá trình Lévy, các quá trình khuếch tán, giải tích ngẫu nhiên, công thức Itô |
 | pollen grains, molecular impacts, displacement | hạt phấn hoa, va chạm phân tử, độ dời |
 
+P3 back matter (where to go next, symbol tables) chose these words.
+
+| English | Vietnamese |
+| --- | --- |
+| Section (column of a symbol table) | Mục |
+| Further on (heading) | Xa hơn nữa |
+| Gibbs measure, phase transition | độ đo Gibbs, chuyển pha |
+| exposure martingale, bounded differences inequality | martingale lộ diện, bất đẳng thức hiệu bị chặn |
+| multiple recurrence theorem, spectral gap, coupling | định lý hồi quy bội, khe phổ, phép ghép cặp |
+| Donsker's invariance principle | nguyên lý bất biến Donsker |
+| one-semester path leaves out a section | lộ trình này bỏ qua một mục |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -1182,6 +1210,34 @@ F6 Chapter 7 (The adjoint functor theorems) chose these words. The registry give
 | pointed connected CW complexes, wedge, homotopy category | các phức CW liên thông có điểm gốc, tổng nêm, phạm trù đồng luân |
 | odometer | đồng hồ đo đường |
 | a priori | thoạt nhìn |
+
+F6 Chapter 8 (Monads and their algebras) chose these words. The registry gives đơn tử, đối đơn tử, đại số trên một đơn tử, phạm trù Kleisli, phạm trù Eilenberg-Moore, hàm tử so sánh, bộ đối cân bằng chẻ, hàm tử đơn tử and định lý đơn tử của Beck.
+
+| English | Vietnamese |
+| --- | --- |
+| monad, comonad (bold) | đơn tử, đối đơn tử (registry) |
+| algebra for a monad (bold "algebra"), monadic (bold) | **đại số** (form of đại số trên một đơn tử), **có tính đơn tử** (form of hàm tử đơn tử) |
+| Beck's theorem (bold) | định lý Beck (form of định lý đơn tử của Beck) |
+| endofunctor, monoid object | tự hàm tử, vật vị nhóm |
+| multiplication, unit (of a monad) | phép nhân, đơn vị |
+| unit laws, associative law, left / right unit law | các luật đơn vị, luật kết hợp, luật đơn vị trái / phải |
+| counit laws, coassociative law, coalgebra | các luật đối đơn vị, luật đối kết hợp, đối đại số |
+| list monad, power set monad, maybe monad, action monad, identity monad | đơn tử danh sách, đơn tử tập lũy thừa, đơn tử maybe (the English name is kept), đơn tử tác động, đơn tử đồng nhất |
+| state monad, writer monad, reader monad, continuation monad, ultrafilter monad | đơn tử trạng thái, đơn tử ghi, đơn tử đọc, đơn tử tiếp nối, đơn tử siêu lọc |
+| flatten, flattening, word of words, letter | làm phẳng, phép làm phẳng, từ gồm các từ, chữ cái |
+| cut point, gap, outer / inner level | điểm cắt, khe, tầng ngoài / tầng trong |
+| structure map, free algebra, morphism of algebras | ánh xạ cấu trúc, đại số tự do, cấu xạ đại số |
+| Kleisli composition, Kleisli arrow | hợp thành Kleisli, mũi tên Kleisli |
+| Kleisli is initial, Eilenberg-Moore is terminal | Kleisli là đầu, Eilenberg-Moore là cuối |
+| G-split pair, split idempotent, free presentation | cặp $G$-chẻ, lũy đẳng chẻ, phép trình bày tự do |
+| section, retraction (of a split epi or mono) | lát cắt, phép co rút (as F6 Chapter 1) |
+| pointed set, indiscrete space, underlying set | tập có điểm gốc, không gian thô, tập nền (as F6 Chapters 1 to 7) |
+| complete lattice, free complete join-semilattice | dàn đầy đủ, nửa dàn trên đầy đủ tự do |
+| principal ultrafilter, filter base, ultrafilter lemma | siêu lọc chính, cơ sở lọc, bổ đề siêu lọc |
+| formal product / join / limit, arity | tích / hợp / giới hạn hình thức, số ngôi |
+| effects (of programs), functional programming, instance search | hiệu ứng, lập trình hàm, tìm kiếm thể hiện |
+| strength (Moggi) | độ mạnh (strength) |
+| standard construction, triple (old names of a monad) | “cấu trúc chuẩn”, “bộ ba” |
 
 ### 5.7 Modules (A6)
 

@@ -62,7 +62,7 @@ def condition(a, b):
     for (n, cy), col in zip(CYC.items(), ("series1", "series2", "series3")):
         a.polyline(path(cy.L, EPS), color=col, width=0.8)
     a.label((0.55, 0.3), r"n = 10^2", pos="right", size="footnotesize", color="series1")
-    a.label((0.3, 0.5), r"10^4", pos="right", size="footnotesize", color="series2")
+    a.label((0.36, 0.45), r"10^4", pos="right", size="footnotesize", color="series2")
     a.label((0.12, 0.3), r"10^6", pos="right", size="footnotesize", color="series3")
     a.caption = "the cycles"
     b.axes(0, 1, 0.88, 1.005, xlabel=r"\varepsilon", ylabel="", xticks=[0.25, 0.5, 0.75, 1],

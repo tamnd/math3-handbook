@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/03-independence-zero-one/summary.md
-source_hash: "497a8d29"
+source_hash: "cf11b15c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,3 +14,13 @@ reviewed_by: ""
 - σ-đại số đuôi chứa các biến cố không phụ thuộc vào bất kỳ số hữu hạn biến nào (@def:indep-tail). Luật 0-1 Kolmogorov nói rằng một biến cố đuôi của một dãy độc lập có xác suất $0$ hoặc $1$, vì nó độc lập với chính nó (@thm:indep-kolmogorov-01). Các biến đuôi là hằng số hầu chắc chắn, và với các hệ số độc lập cùng phân phối không bằng $0$ hầu chắc chắn, bán kính hội tụ của $\sum_n X_n z^n$ bằng $1$ hoặc $0$, tùy theo $\mathbb{E}[\log^+ \lvert X_1 \rvert]$ hữu hạn hay không.
 - Một biến cố khả hoán không thay đổi dưới các hoán vị hữu hạn của dãy (@def:indep-exchangeable). Với các biến độc lập cùng phân phối, nó có xác suất $0$ hoặc $1$ theo luật 0-1 Hewitt-Savage (@thm:indep-hewitt-savage). Do đó một bước ngẫu nhiên trở về $0$ vô hạn lần với xác suất $0$ hoặc $1$, và $\limsup_n S_n$ là một hằng số.
 - Một luật 0-1 biến câu hỏi “xác suất bằng bao nhiêu?” thành “nó bằng $0$ hay $1$?”. Với chuỗi ngẫu nhiên, mô hình thấm và số chuẩn tắc, một lập luận thứ hai quyết định là giá trị nào.
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\sigma(X_i : i \in I)$ | σ-đại số sinh bởi các biến $X_i$ | @sec:indep-generators |
+| $Y_S$ | tính chẵn lẻ $\sum_{i \in S} B_i \bmod 2$ của các bit trong $S$ | @sec:indep-pairwise |
+| $L_n$ | độ dài của chuỗi mặt ngửa liên tiếp dài nhất trong $n$ lần tung | @sec:indep-borel-cantelli |
+| $\mathcal{T}$ | σ-đại số đuôi của một dãy | @sec:indep-tail |
+| $\log^+ x$ | phần dương $\max(\log x, 0)$ | @sec:indep-tail |

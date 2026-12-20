@@ -1,0 +1,9 @@
+title: "Phân cấp số học"
+budget: 22
+concepts: [arithmetical-hierarchy, sigma-n-relation, arithmetical-set, complete-set, oracle-machine, turing-reducible, use-principle, turing-jump, limit-computable]
+figures: [f5-ahier-opening, f5-ahier-prefixes, f5-ahier-tot, f5-ahier-oracle, f5-ahier-post, f5-ahier-limit, f5-ahier-truth, f5-ahier-ordinals]
+sources: [kleene1943, mostowski1947, turing1939, post1948, shoenfield1959, putnam1965, gold1965, rogers1967, soare2016, kleene1955, kleene1938, mathlib2026]
+source: content/F5-computability/10-arithmetical-hierarchy/chapter.yaml
+source_hash: "0a0d3aa4"
+translator: agent
+reviewed_by: ""

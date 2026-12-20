@@ -12,3 +12,16 @@ title: Summary
 - Vitali's theorem: if $X_n \to X$ in probability, then $X_n \to X$ in $L^1$ if and only if $(X_n)$ is uniformly integrable (@thm:pexp-vitali). Scheffé's lemma: for nonnegative variables, or for densities, convergence almost everywhere and of the means gives convergence in $L^1$, and for densities convergence in total variation (@prop:pexp-scheffe).
 - The four modes of convergence form a diagram (@thm:pexp-modes): almost surely and in $L^p$ each give in probability, which gives in distribution. The spikes, the typewriter and the flip show that no other arrow holds. Convergence in probability gives almost sure convergence along a subsequence (@prop:pexp-subsequence), and it comes from the distance $\mathbb{E}[\min(|X - Y|, 1)]$ (@prop:pexp-metric-probability).
 - A density $Z \ge 0$ with $\mathbb{E}[Z] = 1$ defines a new probability $\mathbb{Q}(A) = \mathbb{E}[Z \mathbf{1}_A]$, with $\mathbb{E}_\mathbb{Q}[Y] = \mathbb{E}[YZ]$ (@prop:pexp-change-law). Exponential tilting $Z = e^{\theta X}/M(\theta)$ moves the mean of $X$ to $M'(\theta)/M(\theta)$; Chapter 8 uses it for rare events.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\mathbb{E}[X]$ | the expectation, the integral $\int_\Omega X \, d\mathbb{P}$ | @sec:pexp-two-ways |
+| $\mathbf{1}_A$ | the indicator of the event $A$ | @sec:pexp-two-ways |
+| $L^p$ | the random variables $X$ with $\mathbb{E}\lvert X \rvert^p < \infty$ | @sec:pexp-modes |
+| $x^+$ | the positive part $\max(x, 0)$ | @sec:pexp-two-ways |
+| $\mathbb{Q}$ | a probability with a density $Z$ with respect to $\mathbb{P}$ | @sec:pexp-change-measure |
+| $d\mathbb{Q}/d\mathbb{P}$ | the density of $\mathbb{Q}$ with respect to $\mathbb{P}$ | @sec:pexp-change-measure |
+| $\mathbb{E}_\mathbb{Q}$ | the expectation under $\mathbb{Q}$ | @sec:pexp-change-measure |
+| $M(\theta)$ | the moment generating function $\mathbb{E}[e^{\theta X}]$ | @sec:pexp-change-measure |

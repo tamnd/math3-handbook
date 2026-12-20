@@ -41,5 +41,7 @@ def chain(c):
     for s in SUBS:
         on = s in CHAIN
         c.point(pos(s), r=2.0 if on else 1.4, color="accent" if on else "ink")
-        c.label(pos(s), name(s), pos="right", size="scriptsize")
+        left = pos(s)[0] < -1.0
+        top = len(s) == len(U)
+        c.label(pos(s), name(s), pos="left" if left else "right", size="scriptsize", gap=9.5 if top else 2.2)
     c.circle(pos(frozenset(U)), 0.12, color="ink", width=0.5)

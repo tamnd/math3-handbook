@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:lgp-su2-so3
 1. $q = \cos\frac{\pi}{4} + \sin\frac{\pi}{4} j$ gives the rotation by $\pi/2$ about $e_2$. With $a = c = 1/\sqrt{2}$ and $b = d = 0$, @eq:lgp-rotation-matrix gives the matrix with the rows $(0, 0, 1)$, $(0, 1, 0)$, $(-1, 0, 0)$, which sends $e_1$ to $-e_3$ and $e_3$ to $e_1$.
 2. $\pm\mathbf{n}$ give the rotation by $\pi$ about $\mathbf{n}$, and $\pm 1$ give the identity.
-3. Since $\mathbf{n}^2 = -1$, the curve $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ is a one-parameter subgroup of $S^3$ with velocity $\mathbf{n}$, as for $e^{i\varphi}$. So it is $\exp(\varphi\mathbf{n})$. By part 2 of @thm:lgp-su2-so3 and @eq:lgp-rodrigues, $R(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, and $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
+3. Since $\mathbf{n}^2 = -1$, the curve $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ is a one-parameter subgroup of $S^3$ with velocity $\mathbf{n}$, as for $e^{i\varphi}$. So it is $\exp(\varphi\mathbf{n})$. By part 2 of @thm:lgp-su2-so3 and @eq:lgp-rodrigues, $\rho(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, and $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
 :::
 
 ::: answer chk:lgp-link-g2

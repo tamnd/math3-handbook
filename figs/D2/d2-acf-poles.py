@@ -49,5 +49,5 @@ def poles(*cs):
                 c.circle((z.real, z.imag), 0.22, color="series1", width=style.VECTOR)
             key = round(z.real) if abs(z.imag) < 1e-9 and abs(abs(z.real) - 1) < 1e-9 else None
             if key in mu:
-                c.label((z.real, z.imag), mu[key], pos="above right", size="scriptsize")
+                c.label((z.real, z.imag), mu[key], pos="above right", size="scriptsize", gap=7.5 if isdom else 2.2)
         c.caption = f"${name}$"

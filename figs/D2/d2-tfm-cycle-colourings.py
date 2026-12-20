@@ -37,7 +37,7 @@ def cycle(c):
         c.segment(tri[s], tri[t], color="light", width=style.CURVE)
     for k, p in tri.items():
         c.circle(p, 0.2, color="ink", width=style.VECTOR, fill=tint(SER[k], 0.4), closed=True)
-        c.label(p, names[k], pos="below" if k < 2 else "above", size="footnotesize", gap=8)
+        c.label(p, names[k], pos="below" if k < 2 else "above", size="footnotesize", gap=9 if k < 2 else 9.5)
     walk = COL + [COL[0]]
     steps = list(zip(walk, walk[1:]))
     uses = {}

@@ -4060,6 +4060,97 @@
   home: F6/07-adjoint-functor-theorems/06-aft-special
   prerequisites: [well-powered-category, coseparating-set, left-adjoint, preserves-limits, complete-category]
   mathlib: CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating
+# F6 Chapter 8: Monads and their algebras
+- id: monad
+  term:
+    en: monad
+    vi: đơn tử
+  forms:
+    en: [monads]
+    vi: [các đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [functor, natural-transformation]
+  mathlib: CategoryTheory.Monad
+- id: comonad
+  term:
+    en: comonad
+    vi: đối đơn tử
+  forms:
+    en: [comonads]
+    vi: [các đối đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Comonad
+- id: monad-algebra
+  term:
+    en: algebra for a monad
+    vi: đại số trên một đơn tử
+  forms:
+    en: [algebra, algebras, algebras for a monad, T-algebra]
+    vi: [đại số, các đại số, các đại số trên một đơn tử]
+  home: F6/08-monads/03-mnd-algebras
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: kleisli-category
+  term:
+    en: Kleisli category
+    vi: phạm trù Kleisli
+  forms:
+    en: [Kleisli categories]
+    vi: [các phạm trù Kleisli]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Kleisli
+- id: eilenberg-moore-category
+  term:
+    en: Eilenberg-Moore category
+    vi: phạm trù Eilenberg-Moore
+  forms:
+    en: [Eilenberg-Moore categories]
+    vi: [các phạm trù Eilenberg-Moore]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad-algebra]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: comparison-functor
+  term:
+    en: comparison functor
+    vi: hàm tử so sánh
+  forms:
+    en: [comparison functors]
+    vi: [các hàm tử so sánh]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [eilenberg-moore-category, adjunction]
+  mathlib: CategoryTheory.Monad.comparison
+- id: split-coequalizer
+  term:
+    en: split coequalizer
+    vi: bộ đối cân bằng chẻ
+  forms:
+    en: [split coequalizers]
+    vi: [các bộ đối cân bằng chẻ]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [coequalizer, split-epimorphism]
+  mathlib: CategoryTheory.IsSplitCoequalizer
+- id: monadic-functor
+  term:
+    en: monadic functor
+    vi: hàm tử đơn tử
+  forms:
+    en: [monadic, monadic functors]
+    vi: [có tính đơn tử, các hàm tử đơn tử]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [comparison-functor, equivalence-of-categories]
+  mathlib: CategoryTheory.MonadicRightAdjoint
+- id: beck-monadicity-theorem
+  term:
+    en: Beck's monadicity theorem
+    vi: định lý đơn tử của Beck
+  forms:
+    en: [Beck's theorem, monadicity theorem]
+    vi: [định lý Beck]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [monadic-functor, split-coequalizer, creates-limits]
+  mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -4967,7 +5058,7 @@
     vi: quan hệ Σₙ
   forms:
     en: [$\Sigma_n$ relations, $\Sigma_n$ set, $\Sigma_n$ sets, $\Pi_n$ relation, $\Pi_n$ relations, $\Pi_n$ set, $\Pi_n$ sets, $\Delta_n$ relation, $\Delta_n$ relations, $\Delta_n$ set, $\Delta_n$ sets]
-    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ]
+    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ, quan hệ $\Sigma_n$, quan hệ $\Pi_n$, quan hệ $\Delta_n$, tập $\Sigma_n$, tập $\Pi_n$, tập $\Delta_n$]
   home: F5/10-arithmetical-hierarchy/01-ahier-classes
   prerequisites: [delta-zero-formula, decidable-set, sigma-one-formula, prenex-normal-form]
 - id: arithmetical-set
@@ -4985,7 +5076,7 @@
     vi: tập Γ-đầy đủ
   forms:
     en: [$\Gamma$-complete, $\Sigma_n$-complete, $\Pi_n$-complete]
-    vi: [Γ-đầy đủ]
+    vi: [Γ-đầy đủ, tập $\Gamma$-đầy đủ, $\Gamma$-đầy đủ]
   home: F5/10-arithmetical-hierarchy/02-ahier-index-sets
   prerequisites: [sigma-n-relation, many-one-reduction]
 - id: oracle-machine

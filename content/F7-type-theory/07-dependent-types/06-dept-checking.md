@@ -31,7 +31,11 @@ For part 2, the normal forms $A'$ and $B'$ exist, and they are unique by conflue
 For part 3, run @alg:dept-pts with $\equiv$ in place of β-equality. Each step is a case of generation (@lem:dept-pts-basic), so the algorithm returns a type of $t$ when $t$ has one. It normalizes only types of typed terms, which are typed, so it terminates by part 2. In a functional system each term has one type up to $\equiv$ [@barendregt1992], so $\Gamma \vdash t : A$ holds exactly when $A$ is a sort or a typed term and the type found is convertible with $A$. The corners of the λ-cube are functional and strongly normalizing by @thm:dept-coc-sn.
 :::
 
-The checker of this chapter is $\lambda C$, with sorts $\mathrm{Type} : \mathrm{Kind}$, and Σ-types on $\mathrm{Type}$. We assume, as for $\lambda C$, that its typed terms are strongly normalizing.
+The checker of this chapter is $\lambda C$, with sorts $\mathrm{Type} : \mathrm{Kind}$, and Σ-types on $\mathrm{Type}$. The proof of part 3 of @thm:dept-decidable carries over to it only if its typed terms are strongly normalizing, and we do not prove that here.
+
+::: remark rem:dept-sn-hypothesis (Hypothesis of strong normalization)
+In this section we take as a hypothesis that every typed term of $\lambda C$ with Σ-types on $\mathrm{Type}$ is strongly normalizing. Without the Σ-types this is @thm:dept-coc-sn [@coquand1988]. Luo proves strong normalization for the extended calculus of constructions, which adds Σ-types to $\lambda C$ on a tower of predicative universes above the impredicative sort [@luo1994]. Our Σ-types live on the impredicative sort $\mathrm{Type}$ itself, a case that his theorem does not cover. So the decidability of type checking and the termination of the checker below rest on this hypothesis.
+:::
 
 ## Checking and inference
 
@@ -184,7 +188,7 @@ Let $t$ be a strongly normalizing term. Then @alg:dept-nbe on $t$, with each fre
 Read each value $v$ as a term $\lceil v \rceil$. A closure that evaluates $b$ in $\rho$ extended by $x$ is $(\lambda x.\,b)[\rho]$, where $[\rho]$ puts the term of $\rho(y)$ for each free $y$, and other values are read part by part. First, if the evaluation of $u$ in $\rho$ gives $v$, then $u[\rho] \twoheadrightarrow \lceil v \rceil$. The proof is by induction on the evaluation, and its main case is $u = f\,a$ where $f$ gives a closure of $\lambda x.\,b$ in $\sigma$, $a$ gives $w$, and the call gives $v$. Then $u[\rho] \twoheadrightarrow ((\lambda x.\,b)[\sigma])\,\lceil w \rceil$, one β-step gives $b[\sigma, x := \lceil w \rceil]$, and the induction hypothesis gives $\twoheadrightarrow \lceil v \rceil$. For $u = (c : A)$ one erasure step gives $c[\rho]$. Second, the read back $N$ of $v$ has $\lceil v \rceil \twoheadrightarrow N$: for a closure this is the first claim under $\lambda y$, since $(\lambda x.\,b)[\rho] = \lambda y.\,b[\rho, x := y]$ up to bound names. And $N$ is normal, since a neutral value has a variable at its head. Thus $t \twoheadrightarrow N$ with $N$ normal, and $N$ is the normal form of $t$ by confluence. For termination, the calls of closures, the projections of pairs, the erased annotations and the unfolded constants of one run form a reduction sequence from $t$, which is finite. Between two of these steps the run does a bounded number of other steps.
 :::
 
-Strong normalization is needed: evaluation computes each argument first, so on $(\lambda x.\,y)\,\Omega$ it does not stop (@prop:ulc-omega). The checker normalizes only typed terms, so `conv` decides conversion by part 2 of @thm:dept-decidable.
+Strong normalization is needed: evaluation computes each argument first, so on $(\lambda x.\,y)\,\Omega$ it does not stop (@prop:ulc-omega). The checker normalizes only typed terms, which are strongly normalizing by @rem:dept-sn-hypothesis, so `conv` decides conversion by part 2 of @thm:dept-decidable.
 
 ::: check chk:dept-checking
 1. Why is the conversion rule not syntax directed?

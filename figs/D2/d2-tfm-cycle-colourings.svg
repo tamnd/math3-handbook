@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.98pt" height="126.23pt" viewBox="0 0 325.98 126.23">
 <!-- figure d2-tfm-cycle-colourings from figs/D2/d2-tfm-cycle-colourings.py, function cycle; fig:tfm-cycle-colourings -->
-<metadata id="m3-figure">{"name": "d2-tfm-cycle-colourings", "source": "figs/D2/d2-tfm-cycle-colourings.py", "function": "cycle", "labels": ["fig:tfm-cycle-colourings"], "sha256": "b0965cbcd315e0b366aaa6260f50d091fa6b28b31341c7a8527e4243f6e335ca", "alt": "Left: a pentagon with the vertices v1 to v5, coloured with three colours so that neighbours differ; v1 is marked. Right: a triangle whose corners are the three colours, with the numbered steps of the closed walk through the colours of v1, v2, v3, v4, v5 and back to v1."}</metadata>
+<metadata id="m3-figure">{"name": "d2-tfm-cycle-colourings", "source": "figs/D2/d2-tfm-cycle-colourings.py", "function": "cycle", "labels": ["fig:tfm-cycle-colourings"], "sha256": "425d0e470aa1ab1e45d6cafcf759389fadf42a1bb496273c68e965d583a671a5", "alt": "Left: a pentagon with the vertices v1 to v5, coloured with three colours so that neighbours differ; v1 is marked. Right: a triangle whose corners are the three colours, with the numbered steps of the closed walk through the colours of v1, v2, v3, v4, v5 and back to v1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,37 +132,37 @@
 <use xlink:href="#glyph-1-4" x="7.462" y="52.88"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="206.009" y="119.061"/>
-<use xlink:href="#glyph-2-1" x="209.399" y="119.061"/>
-<use xlink:href="#glyph-2-2" x="213.392" y="119.061"/>
-<use xlink:href="#glyph-2-1" x="215.483" y="119.061"/>
-<use xlink:href="#glyph-2-3" x="219.476" y="119.061"/>
-<use xlink:href="#glyph-2-4" x="223.682" y="119.061"/>
+<use xlink:href="#glyph-2-0" x="206.009" y="120.075"/>
+<use xlink:href="#glyph-2-1" x="209.399" y="120.075"/>
+<use xlink:href="#glyph-2-2" x="213.392" y="120.075"/>
+<use xlink:href="#glyph-2-1" x="215.483" y="120.075"/>
+<use xlink:href="#glyph-2-3" x="219.476" y="120.075"/>
+<use xlink:href="#glyph-2-4" x="223.682" y="120.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="228.61" y="119.061"/>
+<use xlink:href="#glyph-0-1" x="228.61" y="120.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="295.239" y="119.061"/>
-<use xlink:href="#glyph-2-1" x="298.63" y="119.061"/>
-<use xlink:href="#glyph-2-2" x="302.622" y="119.061"/>
-<use xlink:href="#glyph-2-1" x="304.714" y="119.061"/>
-<use xlink:href="#glyph-2-3" x="308.706" y="119.061"/>
-<use xlink:href="#glyph-2-4" x="312.913" y="119.061"/>
+<use xlink:href="#glyph-2-0" x="295.239" y="120.075"/>
+<use xlink:href="#glyph-2-1" x="298.63" y="120.075"/>
+<use xlink:href="#glyph-2-2" x="302.622" y="120.075"/>
+<use xlink:href="#glyph-2-1" x="304.714" y="120.075"/>
+<use xlink:href="#glyph-2-3" x="308.706" y="120.075"/>
+<use xlink:href="#glyph-2-4" x="312.913" y="120.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="317.84" y="119.061"/>
+<use xlink:href="#glyph-0-2" x="317.84" y="120.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="250.638" y="18.408"/>
-<use xlink:href="#glyph-2-1" x="254.029" y="18.408"/>
-<use xlink:href="#glyph-2-2" x="258.021" y="18.408"/>
-<use xlink:href="#glyph-2-1" x="260.112" y="18.408"/>
-<use xlink:href="#glyph-2-3" x="264.105" y="18.408"/>
-<use xlink:href="#glyph-2-4" x="268.312" y="18.408"/>
+<use xlink:href="#glyph-2-0" x="250.638" y="16.915"/>
+<use xlink:href="#glyph-2-1" x="254.029" y="16.915"/>
+<use xlink:href="#glyph-2-2" x="258.021" y="16.915"/>
+<use xlink:href="#glyph-2-1" x="260.112" y="16.915"/>
+<use xlink:href="#glyph-2-3" x="264.105" y="16.915"/>
+<use xlink:href="#glyph-2-4" x="268.312" y="16.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="273.239" y="18.408"/>
+<use xlink:href="#glyph-0-3" x="273.239" y="16.915"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 253.38 109.26 L 249.16 109.26 C 248.62 109.26 248.17 109.71 248.17 110.25 L 248.17 115.47 C 248.17 116.02 248.62 116.46 249.16 116.46 L 253.38 116.46 C 253.93 116.46 254.37 116.02 254.37 115.47 L 254.37 110.25 C 254.37 109.71 253.93 109.26 253.38 109.26 Z M 253.38 109.26 "/>
 <g fill="#1f2328">

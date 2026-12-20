@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.7pt" height="126.23pt" viewBox="0 0 322.7 126.23">
 <!-- figure d2-tfm-cycle-colourings from figs/D2/d2-tfm-cycle-colourings.py, function cycle; fig:tfm-cycle-colourings -->
-<metadata id="m3-figure">{"name": "d2-tfm-cycle-colourings", "source": "figs/D2/d2-tfm-cycle-colourings.py", "function": "cycle", "labels": ["fig:tfm-cycle-colourings"], "sha256": "b0965cbcd315e0b366aaa6260f50d091fa6b28b31341c7a8527e4243f6e335ca", "alt": "Left: a pentagon with the vertices v1 to v5, coloured with three colours so that neighbours differ; v1 is marked. Right: a triangle whose corners are the three colours, with the numbered steps of the closed walk through the colours of v1, v2, v3, v4, v5 and back to v1."}</metadata>
+<metadata id="m3-figure">{"name": "d2-tfm-cycle-colourings", "source": "figs/D2/d2-tfm-cycle-colourings.py", "function": "cycle", "labels": ["fig:tfm-cycle-colourings"], "sha256": "425d0e470aa1ab1e45d6cafcf759389fadf42a1bb496273c68e965d583a671a5", "alt": "Left: a pentagon with the vertices v1 to v5, coloured with three colours so that neighbours differ; v1 is marked. Right: a triangle whose corners are the three colours, with the numbered steps of the closed walk through the colours of v1, v2, v3, v4, v5 and back to v1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,28 +126,28 @@
 <use xlink:href="#glyph-1-4" x="7.313" y="52.88"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="209.128" y="118.863"/>
-<use xlink:href="#glyph-2-1" x="215.386" y="118.863"/>
-<use xlink:href="#glyph-2-2" x="219.006" y="118.863"/>
+<use xlink:href="#glyph-2-0" x="209.128" y="119.877"/>
+<use xlink:href="#glyph-2-1" x="215.386" y="119.877"/>
+<use xlink:href="#glyph-2-2" x="219.006" y="119.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="225.193" y="118.863"/>
+<use xlink:href="#glyph-0-1" x="225.193" y="119.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="298.358" y="118.863"/>
-<use xlink:href="#glyph-2-1" x="304.616" y="118.863"/>
-<use xlink:href="#glyph-2-2" x="308.236" y="118.863"/>
+<use xlink:href="#glyph-2-0" x="298.358" y="119.877"/>
+<use xlink:href="#glyph-2-1" x="304.616" y="119.877"/>
+<use xlink:href="#glyph-2-2" x="308.236" y="119.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="314.423" y="118.863"/>
+<use xlink:href="#glyph-0-2" x="314.423" y="119.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="253.757" y="18.408"/>
-<use xlink:href="#glyph-2-1" x="260.015" y="18.408"/>
-<use xlink:href="#glyph-2-2" x="263.635" y="18.408"/>
+<use xlink:href="#glyph-2-0" x="253.757" y="16.915"/>
+<use xlink:href="#glyph-2-1" x="260.015" y="16.915"/>
+<use xlink:href="#glyph-2-2" x="263.635" y="16.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="269.822" y="18.408"/>
+<use xlink:href="#glyph-0-3" x="269.822" y="16.915"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 253.23 109.26 L 249.02 109.26 C 248.47 109.26 248.02 109.71 248.02 110.25 L 248.02 115.47 C 248.02 116.02 248.47 116.46 249.02 116.46 L 253.23 116.46 C 253.77 116.46 254.22 116.02 254.22 115.47 L 254.22 110.25 C 254.22 109.71 253.77 109.26 253.23 109.26 Z M 253.23 109.26 "/>
 <g fill="#1f2328">

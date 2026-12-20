@@ -60,8 +60,9 @@ def surface(c):
     c.polyline([(z.real, z.imag, UP * h(z.real, z.imag)) for z in ARC], color="series1", width=style.CURVE)
     c.point((6, 0, UP * f(6)), color="series1", r=2.2)
     z = ARC[0]
-    c.label((z.real, z.imag, UP * h(z.real, z.imag)), r"\lvert z \rvert = 6", pos="right", size="footnotesize",
+    c.label((z.real, z.imag, UP * h(z.real, z.imag)), r"\lvert z \rvert = 6", pos="below", size="footnotesize",
             color="series1")
-    c.label((6, 0, UP * f(6)), r"z = 6", pos="below right", size="footnotesize", color="series1")
+    c.label((6, 0, UP * f(6)), r"z = 6", pos="below right", size="footnotesize", color="series1",
+            halo=True)
     c.polyline([(x, 0, UP * h(x, 0)) for x in XS], color="ink", width=style.VECTOR, dash="dashed")
-    c.label((X1, 0, UP * h(X1, 0)), r"\operatorname{Re} z", pos="below", size="footnotesize")
+    c.label((X1, 0, UP * h(X1, 0)), r"\operatorname{Re} z", pos="right", size="footnotesize")

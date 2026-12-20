@@ -47,7 +47,9 @@ ALT = ("Two panels. (a) Eight rough paths from the origin between two dashed lin
 
 @figure("p3-brown-exit", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def exit_(a, b):
-    a.axes(0, TMAX, -1.2, 2.2, xlabel="t", ylabel="", xticks=None, yticks=[-1, 1, 2], over=0.06 * TMAX)
+    a.axes(0, TMAX, -1.2, 2.2, xlabel="t", ylabel="", xticks=None, yticks=[-1, 0, 1, 2], origin=(0, -1.2),
+           over=0.06 * TMAX)
+    a.path([(0, 0), (TMAX, 0)], color="light", width=0.4)
     a.helper((0, 2), (TMAX, 2))
     a.helper((0, -1), (TMAX, -1))
     for p in PATHS:

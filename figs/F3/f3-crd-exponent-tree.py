@@ -36,7 +36,7 @@ def exponent_tree(c):
                 c.segment(pos(w), pos(w + b), width=0.5)
                 mid = ((pos(w)[0] + pos(w + b)[0]) / 2, (pos(w)[1] + pos(w + b)[1]) / 2)
                 if d < 2:
-                    c.label(mid, b, pos="left" if b == "0" else "right", size="scriptsize", color="muted")
+                    c.label(mid, b, pos="above left" if b == "0" else "above right", size="scriptsize", color="muted")
         c.label((-0.9, 3.0 - d - 0.5), f"f({d})", pos="left", size="footnotesize")
     for w in [""] + [format(k, f"0{d}b") for d in (1, 2) for k in range(2 ** d)]:
         c.point(pos(w), r=1.4)

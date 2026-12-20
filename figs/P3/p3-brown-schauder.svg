@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.12pt" height="133.23pt" viewBox="0 0 372.12 133.23">
-<!-- figure p3-brown-schauder from figs/P3/p3-brown-schauder.py, function schauder; no label -->
-<metadata id="m3-figure">{"name": "p3-brown-schauder", "source": "figs/P3/p3-brown-schauder.py", "function": "schauder", "labels": [], "sha256": "c010e1b2dc701a062802d49d4a13c920aff2c4c4b04ba6c34a7723a604d7cb27", "alt": "Three panels on the unit interval. (a) The straight line from the origin to the point (1, 1) and a tent with its peak of height one half at one half. (b) Two lower tents with peaks at one quarter and three quarters. (c) Four still lower tents with peaks at the odd eighths."}</metadata>
+<!-- figure p3-brown-schauder from figs/P3/p3-brown-schauder.py, function schauder; fig:brown-schauder -->
+<metadata id="m3-figure">{"name": "p3-brown-schauder", "source": "figs/P3/p3-brown-schauder.py", "function": "schauder", "labels": ["fig:brown-schauder"], "sha256": "184f8abaa8b9803c86a3c5aa91a8661481bf7115b6f0858cfd5ac37329c89d45", "alt": "Three panels on the unit interval. (a) The straight line from the origin to the point (1, 1) and a tent with its peak of height one half at one half. (b) Two lower tents with peaks at one quarter and three quarters. (c) Four still lower tents with peaks at the odd eighths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,12 +120,12 @@
 <use xlink:href="#glyph-2-0" x="73.987" y="25.317"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="50.008" y="47.695"/>
+<use xlink:href="#glyph-1-4" x="41.865" y="48.314"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="52.496" y="49.359"/>
-<use xlink:href="#glyph-2-2" x="55.259" y="49.359"/>
-<use xlink:href="#glyph-2-1" x="56.567" y="49.359"/>
+<use xlink:href="#glyph-2-1" x="44.353" y="49.978"/>
+<use xlink:href="#glyph-2-2" x="47.116" y="49.978"/>
+<use xlink:href="#glyph-2-1" x="48.424" y="49.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="23.556" y="125.365"/>

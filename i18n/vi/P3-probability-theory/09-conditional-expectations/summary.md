@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/09-conditional-expectations/summary.md
-source_hash: "d3d5e7d1"
+source_hash: "a5e6f869"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,15 +16,16 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $\mathbb{E}[X \mid \mathcal{G}]$ | kỳ vọng có điều kiện của $X$ theo σ-đại số $\mathcal{G}$ |
-| $\mathbb{E}[X \mid Z]$ | kỳ vọng có điều kiện theo $\sigma(Z)$ |
-| $L^2(\mathcal{G})$ | các biến bình phương khả tích và $\mathcal{G}$-đo được |
-| $\mathbb{P}(A \mid \mathcal{G})$ | xác suất có điều kiện $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ |
-| $\operatorname{Var}(X \mid \mathcal{G})$ | phương sai có điều kiện |
-| $\kappa(y, B)$ | một hạch xác suất, hoặc một phân phối có điều kiện chính quy của $X$ khi $Y = y$ |
-| $\mathbb{P}_Y$ | phân phối của $Y$ |
-| $m_k$, $p_k$ | kỳ vọng và phương sai có điều kiện của trạng thái trong bộ lọc Kalman |
-| $p_k^-$, $g_k$ | phương sai trước phép đo, và hệ số Kalman |
-| $q$, $r$ | phương sai của nhiễu trạng thái và của nhiễu đo |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\mathbb{E}[X \mid \mathcal{G}]$ | kỳ vọng có điều kiện của $X$ theo σ-đại số $\mathcal{G}$ | @sec:cexp-partition |
+| $\mathbb{E}[X \mid Z]$ | kỳ vọng có điều kiện theo $\sigma(Z)$ | @sec:cexp-partition |
+| $L^2(\mathcal{G})$ | các biến bình phương khả tích và $\mathcal{G}$-đo được | @sec:cexp-projection |
+| $\mathbb{P}(A \mid \mathcal{G})$ | xác suất có điều kiện $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ | @sec:cexp-probability |
+| $\operatorname{Var}(X \mid \mathcal{G})$ | phương sai có điều kiện | @sec:cexp-properties |
+| $\kappa(y, B)$ | một hạch xác suất, hoặc một phân phối có điều kiện chính quy của $X$ khi $Y = y$ | @sec:cexp-regular |
+| $\mathbb{P}_Y$ | phân phối của $Y$ | @sec:cexp-regular |
+| $m_k$, $p_k$ | kỳ vọng và phương sai có điều kiện của trạng thái trong bộ lọc Kalman | @sec:cexp-gaussian |
+| $p_k^-$, $g_k$ | phương sai trước phép đo, và hệ số Kalman tại bước $k$ | @sec:cexp-gaussian |
+| $q$ | phương sai của nhiễu trạng thái | @sec:cexp-gaussian |
+| $r$ | phương sai của nhiễu đo | @sec:cexp-gaussian |

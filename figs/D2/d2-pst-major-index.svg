@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.38pt" height="125.75pt" viewBox="0 0 229.38 125.75">
 <!-- figure d2-pst-major-index from figs/D2/d2-pst-major-index.py, function mountain; fig:pst-major-index -->
-<metadata id="m3-figure">{"name": "d2-pst-major-index", "source": "figs/D2/d2-pst-major-index.py", "function": "mountain", "labels": ["fig:pst-major-index"], "sha256": "2a9b6f15f0e7bb3aa25a3b7318624e2ff55fb6ab94b827bc86665f4ad0d90156", "alt": "A zigzag path through eight points at heights 2, 5, 3, 1, 7, 8, 4, 6 over the places 1 to 8. The three falling steps, from place 2 to 3, 3 to 4 and 6 to 7, are drawn thicker in a second colour and dashed, and the places 2, 3 and 6 are marked on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "d2-pst-major-index", "source": "figs/D2/d2-pst-major-index.py", "function": "mountain", "labels": ["fig:pst-major-index"], "sha256": "9765a3bb1850a31dd8e2f8cb1393897f1fa57d1742977dcd4d269dcdb9283d03", "alt": "A zigzag path through eight points at heights 2, 5, 3, 1, 7, 8, 4, 6 over the places 1 to 8. The three falling steps, from place 2 to 3, 3 to 4 and 6 to 7, are drawn thicker in a second colour and dashed, and the places 2, 3 and 6 are marked on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,7 +89,7 @@
 <use xlink:href="#glyph-1-1" x="70.276" y="121.845"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="98.515" y="95.678"/>
+<use xlink:href="#glyph-0-1" x="98.515" y="110.464"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-4" x="98.515" y="121.845"/>
@@ -107,7 +107,7 @@
 <use xlink:href="#glyph-1-2" x="154.408" y="121.845"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="182.647" y="58.305"/>
+<use xlink:href="#glyph-0-4" x="182.647" y="73.107"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-5" x="182.647" y="121.877"/>

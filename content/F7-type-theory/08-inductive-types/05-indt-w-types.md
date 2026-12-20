@@ -10,7 +10,7 @@ $$ \mathrm{sup} : (a : A) \to (B\,a \to \mathrm{W}_{a : A}\,B\,a) \to \mathrm{W}
 A value $\mathrm{sup}\,a\,f$ is a node with the label $a$ and a subtree $f\,b$ for each $b : B\,a$. A label $a$ with an empty $B\,a$ makes a leaf.
 :::
 
-The argument of $\mathrm{sup}$ of type $B\,a \to \mathrm{W}$ is strictly positive, with $\mathrm{W}$ as its result, so the recipe of @def:indt-recursor applies. With $\mathrm{W}$ for $\mathrm{W}_{a : A}\,B\,a$, the recursor and its ι-rule are
+Here $(a : A) \to \dots$ is the Π-type $\Pi a{:}A.\dots$ of @def:dept-pi in the notation of Lean. The argument of $\mathrm{sup}$ of type $B\,a \to \mathrm{W}$ is strictly positive, with $\mathrm{W}$ as its result, so the recipe of @def:indt-recursor applies. With $\mathrm{W}$ for $\mathrm{W}_{a : A}\,B\,a$, the recursor and its ι-rule are
 $$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 This is the elimination rule of Martin-Löf. In Lean the type is `WType β` for `β : α → Type`, with the constructor `WType.mk` for $\mathrm{sup}$.
@@ -59,7 +59,7 @@ The theorem `leaf_eq` says that there is one leaf, and its proof uses `Quot.soun
 
 ## The initial algebra
 
-With a motive that does not depend on the tree, the recursor of a W-type is a fold. It turns a way to build a value from a label and the values of the branches into a function on all trees, the only one that obeys the fold equation.
+With a motive that does not depend on the tree, the recursor of a W-type is a fold. It turns a way to build a value from a label and the values of the branches into a function on all trees, the only one that obeys the fold equation. Below, $\Sigma_{a : A}\,X$ is the Σ-type $\Sigma a{:}A.X$ of @def:dept-sigma, and we write its pairs as $\langle a, r \rangle$.
 
 ::: theorem thm:indt-w-initial (W-types are initial)
 Let $C$ be a type and $c : (\Sigma_{a : A}\,(B\,a \to C)) \to C$. Then $h = \mathrm{W.rec}\,(\lambda a\,f\,r.\,c\,\langle a, r \rangle) : \mathrm{W} \to C$ satisfies

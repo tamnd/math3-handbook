@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.52pt" height="141.06pt" viewBox="0 0 378.52 141.06">
 <!-- figure p3-lind-stable from figs/P3/p3-lind-stable.py, function stable; fig:lind-stable -->
-<metadata id="m3-figure">{"name": "p3-lind-stable", "source": "figs/P3/p3-lind-stable.py", "function": "stable", "labels": ["fig:lind-stable"], "sha256": "8e64fa3453ec4423e66e85c99a5584120cc60e49e7aa852eea9d87ce89f99f02", "alt": "Two panels. (a) Four symmetric bell-shaped densities over -4 to 4: the one for alpha = 0.5 has a sharp peak of height 0.64, the Cauchy density for alpha = 1 a peak of 0.32, and the ones for alpha = 1.5 and 2 lower, rounder peaks. (b) Two falling curves of log10 of the tail against log10 x from 0 to 2, each close to a dashed straight line of slope -1 and -1.5, and a normal tail that drops off the bottom near log10 x = 0.7."}</metadata>
+<metadata id="m3-figure">{"name": "p3-lind-stable", "source": "figs/P3/p3-lind-stable.py", "function": "stable", "labels": ["fig:lind-stable"], "sha256": "3e0fe72c2d03f5fc4230c48647e73e1fc39cf4c294695328124710a1664b10d7", "alt": "Two panels. (a) Four symmetric bell-shaped densities over -4 to 4: the one for alpha = 0.5 has a sharp peak of height 0.64, the Cauchy density for alpha = 1 a peak of 0.32, and the ones for alpha = 1.5 and 2 lower, rounder peaks. (b) Two falling curves of log10 of the tail against log10 x from 0 to 2, each close to a dashed straight line of slope -1 and -1.5, and a normal tail that drops off the bottom near log10 x = 0.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,6 +167,7 @@
 <use xlink:href="#glyph-1-4" x="114.998" y="20.646"/>
 <use xlink:href="#glyph-1-8" x="116.74" y="20.646"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 64.31 90.67 L 59.64 90.67 C 59.1 90.67 58.65 91.12 58.65 91.66 L 58.65 97.48 C 58.65 98.03 59.1 98.47 59.64 98.47 L 64.31 98.47 C 64.86 98.47 65.3 98.03 65.3 97.48 L 65.3 91.66 C 65.3 91.12 64.86 90.67 64.31 90.67 Z M 64.31 90.67 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-9" x="60.138" y="96.971"/>
 </g>

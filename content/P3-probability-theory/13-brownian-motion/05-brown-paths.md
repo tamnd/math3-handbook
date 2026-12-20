@@ -72,7 +72,7 @@ The mean variation in the table is $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 
 
 ## No derivative anywhere
 
-@fig:brown-zoom zooms into one path three times, each time by the factor $16$ in time. The zoom does not show a straighter curve, as it would for a differentiable function.
+@fig:brown-zoom shows one path on three windows. It zooms in twice, each time by the factor $16$ in time. The zoom does not show a straighter curve, as it would for a differentiable function.
 
 ::: figure fig:brown-zoom {fig=p3-brown-zoom width=1.0 panels=3}
 One path from Lévy's construction at level $18$, from numpy seed $6$, on windows of width $1$, $\frac1{16}$ and $\frac1{256}$ around $t = 0.4$, each at $1024$ steps. The box in each of the first two panels marks the next window. The range over a window of width $h$ is of the order $\sqrt{h}$, so the vertical scale shrinks by $4$ at each zoom.

@@ -55,7 +55,8 @@ ALT = ("Two panels. (a) A cloud of 1000 points stretched along the diagonal y = 
 @figure("p3-lind-gaussian-vector", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def gaussian_vector(a, b):
     a.axes(-3.5, 3.5, -3.5, 3.5, xlabel="x_1", ylabel="x_2", xticks=[-2, 2], yticks=[-2, 2], origin=(0, 0),
-           over=0.2)
+           xticklabels=["", "2"], zero="", over=0.2)
+    a.label((-2, 0), "-2", pos="below", size="footnotesize", gap=2.6, halo=True)
     for p in VIEW:
         a.point(p, color="series1", r=0.45)
     for c in LEVELS:

@@ -1,0 +1,12 @@
+key: brauer1929
+type: article
+authors: [Richard Brauer]
+title: Über Systeme hyperkomplexer Zahlen
+journal: Mathematische Zeitschrift
+volume: 30
+number: 1
+year: 1929
+pages: 79-107
+doi: 10.1007/BF01187754
+open: false
+note: In German. Defines the classes of central simple algebras over a field and the group that the tensor product makes of them, now the Brauer group, and studies the fields that split an algebra.

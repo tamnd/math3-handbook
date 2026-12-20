@@ -1,7 +1,7 @@
 ---
 title: Biến phân bậc hai và quỹ đạo gồ ghề
 source: content/P3-probability-theory/13-brownian-motion/05-brown-paths.md
-source_hash: "d4116466"
+source_hash: "04d52950"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Biến phân trung bình trong bảng là $\mathbb{E} \lvert \Delta_k \rvert = \
 
 ## Không đâu có đạo hàm
 
-@fig:brown-zoom phóng to một quỹ đạo ba lần, mỗi lần theo hệ số $16$ về thời gian. Khi phóng to, ta không thấy một đường cong thẳng hơn như với một hàm khả vi.
+@fig:brown-zoom vẽ một quỹ đạo trên ba cửa sổ. Hình phóng to hai lần, mỗi lần theo hệ số $16$ về thời gian. Khi phóng to, ta không thấy một đường cong thẳng hơn như với một hàm khả vi.
 
 ::: figure fig:brown-zoom {fig=p3-brown-zoom width=1.0 panels=3}
 Một quỹ đạo từ cách dựng của Lévy ở mức $18$, từ hạt giống numpy $6$, trên các cửa sổ có độ rộng $1$, $\frac1{16}$ và $\frac1{256}$ quanh $t = 0.4$, mỗi cửa sổ với $1024$ bước. Khung trong mỗi ô ở hai ô đầu đánh dấu cửa sổ tiếp theo. Biên độ trên một cửa sổ có độ rộng $h$ có cấp $\sqrt{h}$, nên thang dọc co lại $4$ lần sau mỗi lần phóng to.

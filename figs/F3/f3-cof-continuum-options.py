@@ -24,7 +24,7 @@ def continuum_options(c):
     for gap in (2.4, 4.5, 5.7, 7.65):
         c.label((gap, 0), r"\dots", pos="above", size="scriptsize")
     for xx, (idx, _), ok in zip(xs, ITEMS, ALLOWED):
-        c.label((xx, 0), rf"\aleph_{{{idx}}}", pos="above", size="scriptsize")
+        c.label((xx, 0), rf"\aleph_{{{idx}}}", pos="above", size="scriptsize", gap=5.5)
         if ok:
             c.point((xx, 0), r=1.8, color="accent")
         else:

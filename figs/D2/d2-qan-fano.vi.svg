@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.93pt" height="147.29pt" viewBox="0 0 177.93 147.29">
 <!-- figure d2-qan-fano from figs/D2/d2-qan-fano.py, function fano; fig:qan-fano -->
-<metadata id="m3-figure">{"name": "d2-qan-fano", "source": "figs/D2/d2-qan-fano.py", "function": "fano", "labels": ["fig:qan-fano"], "sha256": "4de7e90d101b4aa9e3ac10cc9420d60b2333bb93ed2472da7acf74346a89bc28", "alt": "A triangle with corners 100 at the top, 010 at the bottom left and 001 at the bottom right. The midpoints of the sides are 110, 011 and 101, and the centre is 111. Six straight lines, the three sides and the three lines from a corner through the centre, and the circle through the three midpoints, each hold 3 points."}</metadata>
+<metadata id="m3-figure">{"name": "d2-qan-fano", "source": "figs/D2/d2-qan-fano.py", "function": "fano", "labels": ["fig:qan-fano"], "sha256": "1c64a4ebad0ff5202d460bb9f2679fd40ae46b8de199c92904a3e3e58e41d24d", "alt": "A triangle with corners 100 at the top, 010 at the bottom left and 001 at the bottom right. The midpoints of the sides are 110, 011 and 101, and the centre is 111. Six straight lines, the three sides and the three lines from a corner through the centre, and the circle through the three midpoints, each hold 3 points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,8 +57,8 @@
 <use xlink:href="#glyph-0-0" x="135.106" y="70.455"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="92.663" y="96.796"/>
-<use xlink:href="#glyph-0-0" x="96.351" y="96.796"/>
-<use xlink:href="#glyph-0-0" x="100.04" y="96.796"/>
+<use xlink:href="#glyph-0-0" x="96.077" y="96.063"/>
+<use xlink:href="#glyph-0-0" x="99.765" y="96.063"/>
+<use xlink:href="#glyph-0-0" x="103.453" y="96.063"/>
 </g>
 </svg>

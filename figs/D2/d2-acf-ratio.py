@@ -45,5 +45,5 @@ def ratio(c):
         c.segment((0, lim), (N + 1, lim), color=col, dash="dashed", width=style.CTRL)
         for n, r in enumerate(rs, start=1):
             c.point((n, r), color=col, r=1.2)
-        c.text((N - 6, lim), name, pos="below", size="footnotesize", color=col)
+        c.text((N - 6, lim), name, pos="above", size="footnotesize", color=col)
     c.label((0, PHI), r"\varphi", pos="left", size="footnotesize", color="series3")

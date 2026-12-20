@@ -52,5 +52,5 @@ def proof(a, b):
         b.point((k, log10_binom(k, 0.6)), color="series2", r=1.0, hollow=True)
     b.point((60, log10_w(60)), color="series3", r=1.4)
     b.label((60, log10_w(60)), r"-0.874", pos="above right", size="footnotesize", color="series3")
-    b.label((42, log10_w(42)), r"\log_{10} W", pos="right", size="footnotesize", color="series3")
+    b.label((47, log10_w(47)), r"\log_{10} W", pos="above right", size="footnotesize", color="series3")
     b.caption = r"on a $\log_{10}$ scale"

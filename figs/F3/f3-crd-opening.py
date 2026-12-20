@@ -35,7 +35,9 @@ def opening(c):
     c.path([(x, y) for x, y in ORDER], color="accent", width=0.8)
     for x, y in ORDER:
         c.point((x, y), r=1.6)
-        c.label((x, y), str(place(x, y)), pos="above right", size="scriptsize", gap=1.2)
+        # the line from 19 to 20 passes above right of 15, so that one goes below left
+        side = "below left" if place(x, y) == 15 else "above right"
+        c.label((x, y), str(place(x, y)), pos=side, size="scriptsize", gap=1.2)
     for i in range(N):
         c.label((i, -0.35), str(i), pos="below", size="footnotesize")
         c.label((-0.35, i), str(i), pos="left", size="footnotesize")

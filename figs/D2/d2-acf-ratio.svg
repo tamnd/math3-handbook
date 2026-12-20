@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.04pt" height="164.22pt" viewBox="0 0 299.04 164.22">
 <!-- figure d2-acf-ratio from figs/D2/d2-acf-ratio.py, function ratio; fig:acf-ratio -->
-<metadata id="m3-figure">{"name": "d2-acf-ratio", "source": "figs/D2/d2-acf-ratio.py", "function": "ratio", "labels": ["fig:acf-ratio"], "sha256": "11a6deb8269d44e36aca608472b88fc4f8383983b152ff405ccec5cb1482931e", "alt": "A chart with n from 1 to 40 across and the ratio of consecutive terms up the side, from 0 to 4.5. Three series of points: the Catalan ratios rise from 2 toward the dashed line at 4, the Motzkin ratios rise toward the dashed line at 3, and the Fibonacci ratios jump around 1.6 for the first few n and then sit on the dashed line at the golden ratio 1.618. The first two approach their lines slowly, still about 0.1 below at n = 40."}</metadata>
+<metadata id="m3-figure">{"name": "d2-acf-ratio", "source": "figs/D2/d2-acf-ratio.py", "function": "ratio", "labels": ["fig:acf-ratio"], "sha256": "de0a7d3228bf8bf11ac42663450ef69937cde57c8c3ab59b1a09480beb10973a", "alt": "A chart with n from 1 to 40 across and the ratio of consecutive terms up the side, from 0 to 4.5. Three series of points: the Catalan ratios rise from 2 toward the dashed line at 4, the Motzkin ratios rise toward the dashed line at 3, and the Fibonacci ratios jump around 1.6 for the first few n and then sit on the dashed line at the golden ratio 1.618. The first two approach their lines slowly, still about 0.1 below at n = 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -273,35 +273,35 @@
 <use xlink:href="#glyph-2-4" x="8.529" y="41.719"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="226.055" y="48.73"/>
-<use xlink:href="#glyph-3-1" x="231.179" y="48.73"/>
-<use xlink:href="#glyph-3-2" x="234.805" y="48.73"/>
-<use xlink:href="#glyph-3-1" x="237.311" y="48.73"/>
-<use xlink:href="#glyph-3-3" x="240.936" y="48.73"/>
-<use xlink:href="#glyph-3-1" x="243.03" y="48.73"/>
-<use xlink:href="#glyph-3-4" x="246.656" y="48.73"/>
+<use xlink:href="#glyph-3-0" x="226.055" y="35.37"/>
+<use xlink:href="#glyph-3-1" x="231.179" y="35.37"/>
+<use xlink:href="#glyph-3-2" x="234.805" y="35.37"/>
+<use xlink:href="#glyph-3-1" x="237.311" y="35.37"/>
+<use xlink:href="#glyph-3-3" x="240.936" y="35.37"/>
+<use xlink:href="#glyph-3-1" x="243.03" y="35.37"/>
+<use xlink:href="#glyph-3-4" x="246.656" y="35.37"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-5" x="224.988" y="76.604"/>
-<use xlink:href="#glyph-3-6" x="231.643" y="76.604"/>
-<use xlink:href="#glyph-3-2" x="235.641" y="76.604"/>
-<use xlink:href="#glyph-3-7" x="238.148" y="76.604"/>
-<use xlink:href="#glyph-3-8" x="241.511" y="76.604"/>
-<use xlink:href="#glyph-3-9" x="245.573" y="76.604"/>
-<use xlink:href="#glyph-3-4" x="247.722" y="76.604"/>
+<use xlink:href="#glyph-3-5" x="224.988" y="63.244"/>
+<use xlink:href="#glyph-3-6" x="231.643" y="63.244"/>
+<use xlink:href="#glyph-3-2" x="235.641" y="63.244"/>
+<use xlink:href="#glyph-3-7" x="238.148" y="63.244"/>
+<use xlink:href="#glyph-3-8" x="241.511" y="63.244"/>
+<use xlink:href="#glyph-3-9" x="245.573" y="63.244"/>
+<use xlink:href="#glyph-3-4" x="247.722" y="63.244"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-10" x="223.08" y="115.115"/>
-<use xlink:href="#glyph-3-9" x="226.928" y="115.115"/>
-<use xlink:href="#glyph-3-11" x="229.077" y="115.115"/>
+<use xlink:href="#glyph-3-10" x="223.08" y="101.739"/>
+<use xlink:href="#glyph-3-9" x="226.928" y="101.739"/>
+<use xlink:href="#glyph-3-11" x="229.077" y="101.739"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-6" x="233.067" y="115.115"/>
-<use xlink:href="#glyph-3-4" x="237.065" y="115.115"/>
-<use xlink:href="#glyph-3-1" x="241.365" y="115.115"/>
-<use xlink:href="#glyph-3-12" x="244.99" y="115.115"/>
-<use xlink:href="#glyph-3-12" x="248.385" y="115.115"/>
-<use xlink:href="#glyph-3-9" x="251.78" y="115.115"/>
+<use xlink:href="#glyph-3-6" x="233.067" y="101.739"/>
+<use xlink:href="#glyph-3-4" x="237.065" y="101.739"/>
+<use xlink:href="#glyph-3-1" x="241.365" y="101.739"/>
+<use xlink:href="#glyph-3-12" x="244.99" y="101.739"/>
+<use xlink:href="#glyph-3-12" x="248.385" y="101.739"/>
+<use xlink:href="#glyph-3-9" x="251.78" y="101.739"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-5" x="8.408" y="106.541"/>
