@@ -48,4 +48,4 @@ def lattice(c):
     for t, d in DIV.items():
         col = "accent" if d in MARK else "ink"
         c.point(pos(t), color=col, r=2.6 if d in MARK | GL else 1.8, hollow=d in GL)
-        c.label(pos(t), str(d), pos="right", size="footnotesize", gap=4, color=col)
+        c.label(pos(t), str(d), pos=20, size="footnotesize", gap=4, color=col)

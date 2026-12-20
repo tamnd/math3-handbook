@@ -62,4 +62,4 @@ def picture(c):
         c.point((x, 0.0), color="accent", r=1.5)
     c.point((0.8, 1.0), color="accent", r=1.5)
     c.label((0.8, 1.0), "s", pos="above")
-    c.label(drop(0.8), "P", pos="right")
+    c.label(drop(0.8), "P", pos=20)

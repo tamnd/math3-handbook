@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="95.91pt" viewBox="0 0 377.34 95.91">
 <!-- figure f1-de-morgan-sets from figs/F1/f1-de-morgan-sets.py, function de_morgan; fig:de-morgan-sets -->
-<metadata id="m3-figure">{"name": "f1-de-morgan-sets", "source": "figs/F1/f1-de-morgan-sets.py", "function": "de_morgan", "labels": ["fig:de-morgan-sets"], "sha256": "0ba720cd9523fa2f7b58964d47f5db964d2a8fc85bf26c4b82f02a27f9be25ef", "alt": "Three panels with two circles A and B in a frame U. (a) both circles shaded. (b) the part of the frame outside both circles shaded. (c) the part outside A and the part outside B lightly shaded; they overlap with a strong shade exactly outside both circles."}</metadata>
+<metadata id="m3-figure">{"name": "f1-de-morgan-sets", "source": "figs/F1/f1-de-morgan-sets.py", "function": "de_morgan", "labels": ["fig:de-morgan-sets"], "sha256": "62970abed88a1bfcbc60ad787cfe927ed585326eb4eb3686e6a0d1751759cf04", "alt": "Three panels with two circles A and B in a frame U. (a) both circles shaded. (b) the part of the frame outside both circles shaded. (c) the part outside A and the part outside B lightly shaded; they overlap with a strong shade exactly outside both circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -95,10 +95,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.35 -36.79 C 103.35 -21.17 90.69 -8.5 75.06 -8.5 C 59.44 -8.5 46.77 -21.17 46.77 -36.79 C 46.77 -52.42 59.44 -65.08 75.06 -65.08 C 90.69 -65.08 103.35 -52.42 103.35 -36.79 Z M 103.35 -36.79 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.225)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="21.652" y="24.375"/>
+<use xlink:href="#glyph-0-0" x="21.652" y="29.186"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="86.325" y="24.326"/>
+<use xlink:href="#glyph-0-1" x="86.325" y="29.136"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="101.449" y="11.585"/>
@@ -131,10 +131,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 235.36 -36.79 C 235.36 -21.17 222.7 -8.5 207.07 -8.5 C 191.45 -8.5 178.78 -21.17 178.78 -36.79 C 178.78 -52.42 191.45 -65.08 207.07 -65.08 C 222.7 -65.08 235.36 -52.42 235.36 -36.79 Z M 235.36 -36.79 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.225)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="153.432" y="24.375"/>
+<use xlink:href="#glyph-0-0" x="153.432" y="29.186"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="218.106" y="24.326"/>
+<use xlink:href="#glyph-0-1" x="218.106" y="29.136"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="233.229" y="11.585"/>
@@ -176,10 +176,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 367.35 -36.79 C 367.35 -21.17 354.68 -8.5 339.06 -8.5 C 323.43 -8.5 310.76 -21.17 310.76 -36.79 C 310.76 -52.42 323.43 -65.08 339.06 -65.08 C 354.68 -65.08 367.35 -52.42 367.35 -36.79 Z M 367.35 -36.79 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.225)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="285.185" y="24.375"/>
+<use xlink:href="#glyph-0-0" x="285.185" y="29.186"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="349.858" y="24.326"/>
+<use xlink:href="#glyph-0-1" x="349.858" y="29.136"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="364.982" y="11.585"/>

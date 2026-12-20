@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="72.07pt" viewBox="0 0 377.57 72.07">
 <!-- figure f1-venn-connectives from figs/F1/f1-venn-connectives.py, function venn; fig:stmt-venn-connectives -->
-<metadata id="m3-figure">{"name": "f1-venn-connectives", "source": "figs/F1/f1-venn-connectives.py", "function": "venn", "labels": ["fig:stmt-venn-connectives"], "sha256": "dfcfe88ed09296e9a60ca3fc8e785758f03d4f7075b1eaafb0e3fdad00c1da31", "alt": "Four panels, each a rectangle with two overlapping discs P and Q. (a) Everything outside P is shaded. (b) Only the overlap of P and Q is shaded. (c) Both discs are shaded. (d) Everything is shaded except the part of P outside Q."}</metadata>
+<metadata id="m3-figure">{"name": "f1-venn-connectives", "source": "figs/F1/f1-venn-connectives.py", "function": "venn", "labels": ["fig:stmt-venn-connectives"], "sha256": "5e2ca1c96d18a39c1962f45174f29d80b0ae83ec6608b0088ba21ff12a9dc73e", "alt": "Four panels, each a rectangle with two overlapping discs P and Q. (a) Everything outside P is shaded. (b) Only the overlap of P and Q is shaded. (c) Both discs are shaded. (d) Everything is shaded except the part of P outside Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,10 +54,10 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 51.79 -24.69 C 51.79 -14.73 43.72 -6.66 33.76 -6.66 C 23.8 -6.66 15.73 -14.73 15.73 -24.69 C 15.73 -34.65 23.8 -42.72 33.76 -42.72 C 43.72 -42.72 51.79 -34.65 51.79 -24.69 Z M 51.79 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 68.88 -24.69 C 68.88 -14.73 60.81 -6.66 50.85 -6.66 C 40.9 -6.66 32.83 -14.73 32.83 -24.69 C 32.83 -34.65 40.9 -42.72 50.85 -42.72 C 60.81 -42.72 68.88 -34.65 68.88 -24.69 Z M 68.88 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="20.559" y="19.223"/>
+<use xlink:href="#glyph-0-0" x="22.434" y="21.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="57.79" y="18.324"/>
+<use xlink:href="#glyph-0-1" x="55.915" y="20.759"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="31.077" y="63.8"/>
@@ -75,10 +75,10 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 150.78 -24.69 C 150.78 -14.73 142.71 -6.66 132.75 -6.66 C 122.79 -6.66 114.72 -14.73 114.72 -24.69 C 114.72 -34.65 122.79 -42.72 132.75 -42.72 C 142.71 -42.72 150.78 -34.65 150.78 -24.69 Z M 150.78 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 167.87 -24.69 C 167.87 -14.73 159.8 -6.66 149.84 -6.66 C 139.89 -6.66 131.81 -14.73 131.81 -24.69 C 131.81 -34.65 139.89 -42.72 149.84 -42.72 C 159.8 -42.72 167.87 -34.65 167.87 -24.69 Z M 167.87 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="118.285" y="19.223"/>
+<use xlink:href="#glyph-0-0" x="120.16" y="21.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="155.516" y="18.324"/>
+<use xlink:href="#glyph-0-1" x="153.641" y="20.759"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="125.057" y="63.8"/>
@@ -102,10 +102,10 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 249.79 -24.69 C 249.79 -14.73 241.72 -6.66 231.76 -6.66 C 221.81 -6.66 213.74 -14.73 213.74 -24.69 C 213.74 -34.65 221.81 -42.72 231.76 -42.72 C 241.72 -42.72 249.79 -34.65 249.79 -24.69 Z M 249.79 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 266.89 -24.69 C 266.89 -14.73 258.81 -6.66 248.86 -6.66 C 238.9 -6.66 230.83 -14.73 230.83 -24.69 C 230.83 -34.65 238.9 -42.72 248.86 -42.72 C 258.81 -42.72 266.89 -34.65 266.89 -24.69 Z M 266.89 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="216.039" y="19.223"/>
+<use xlink:href="#glyph-0-0" x="217.914" y="21.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="253.27" y="18.324"/>
+<use xlink:href="#glyph-0-1" x="251.395" y="20.759"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="223.2" y="63.8"/>
@@ -129,10 +129,10 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 348.81 -24.69 C 348.81 -14.73 340.74 -6.66 330.78 -6.66 C 320.82 -6.66 312.75 -14.73 312.75 -24.69 C 312.75 -34.65 320.82 -42.72 330.78 -42.72 C 340.74 -42.72 348.81 -34.65 348.81 -24.69 Z M 348.81 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 365.9 -24.69 C 365.9 -14.73 357.83 -6.66 347.87 -6.66 C 337.92 -6.66 329.84 -14.73 329.84 -24.69 C 329.84 -34.65 337.92 -42.72 347.87 -42.72 C 357.83 -42.72 365.9 -34.65 365.9 -24.69 Z M 365.9 -24.69 " transform="matrix(0.987, 0, 0, -0.987, 0.201, 2.26)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="313.793" y="19.223"/>
+<use xlink:href="#glyph-0-0" x="315.668" y="21.658"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="351.024" y="18.324"/>
+<use xlink:href="#glyph-0-1" x="349.149" y="20.759"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="318.209" y="63.8"/>
