@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="208.95pt" viewBox="0 0 377.97 208.95">
 <!-- figure s21-mpr-opening from figs/S21/s21-mpr-opening.py, function opening; fig:mpr-opening -->
-<metadata id="m3-figure">{"name": "s21-mpr-opening", "source": "figs/S21/s21-mpr-opening.py", "function": "opening", "labels": ["fig:mpr-opening"], "sha256": "f1186c21860fdf6507fcbae50b9e1a10bf2e63f9ae1e0c041f0dd50282aabb90", "alt": "A tree that grows to the right. From the root, two branches lead to soup and salad. From each of them, three branches lead to fish, chicken and rice. From each of these six, two branches lead to fruit and cake. The twelve leaves are numbered 1 to 12, and each path is one meal."}</metadata>
+<metadata id="m3-figure">{"name": "s21-mpr-opening", "source": "figs/S21/s21-mpr-opening.py", "function": "opening", "labels": ["fig:mpr-opening"], "sha256": "7a59b8e5bde2ef889ccf85233ff0f72d4754bd8a311aed0611f96ac14d387ace", "alt": "A tree that grows to the right. From the root, two branches lead to soup and salad. From each of them, three branches lead to fish, chicken and rice. From each of these six, two branches lead to fruit and cake. The twelve leaves are numbered 1 to 12, and each path is one meal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,16 +192,16 @@
 <path fill="#1f2328" d="M 205 163.41 C 205 162.75 204.47 162.22 203.81 162.22 C 203.15 162.22 202.61 162.75 202.61 163.41 C 202.61 164.07 203.15 164.61 203.81 164.61 C 204.47 164.61 205 164.07 205 163.41 Z M 205 163.41 "/>
 <path fill="#1f2328" d="M 205 194.42 C 205 193.76 204.47 193.22 203.81 193.22 C 203.15 193.22 202.61 193.76 202.61 194.42 C 202.61 195.08 203.15 195.61 203.81 195.61 C 204.47 195.61 205 195.08 205 194.42 Z M 205 194.42 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="98.693" y="65.603"/>
-<use xlink:href="#glyph-0-1" x="101.412" y="65.603"/>
-<use xlink:href="#glyph-0-2" x="105.115" y="65.603"/>
+<use xlink:href="#glyph-0-0" x="98.693" y="63.619"/>
+<use xlink:href="#glyph-0-1" x="101.412" y="63.619"/>
+<use xlink:href="#glyph-0-2" x="105.115" y="63.619"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.483" y="160.127"/>
-<use xlink:href="#glyph-0-3" x="99.202" y="160.127"/>
-<use xlink:href="#glyph-0-4" x="102.389" y="160.127"/>
-<use xlink:href="#glyph-0-3" x="104.229" y="160.127"/>
-<use xlink:href="#glyph-0-5" x="107.415" y="160.127"/>
+<use xlink:href="#glyph-0-0" x="96.483" y="158.143"/>
+<use xlink:href="#glyph-0-3" x="99.202" y="158.143"/>
+<use xlink:href="#glyph-0-4" x="102.389" y="158.143"/>
+<use xlink:href="#glyph-0-3" x="104.229" y="158.143"/>
+<use xlink:href="#glyph-0-5" x="107.415" y="158.143"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="200.725" y="36.16"/>

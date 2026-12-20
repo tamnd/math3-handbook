@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.13pt" height="152.34pt" viewBox="0 0 277.13 152.34">
 <!-- figure s21-bay-tree from figs/S21/s21-bay-tree.py, function tree; fig:bay-tree -->
-<metadata id="m3-figure">{"name": "s21-bay-tree", "source": "figs/S21/s21-bay-tree.py", "function": "tree", "labels": ["fig:bay-tree"], "sha256": "fbcd4be73c34271f956fe74e030a9bb9741e6296a5c2f13faf4c66598fa93d98", "alt": "A tree that grows to the right. The root is 10 000 people. One branch, marked 1 percent, goes to 100 ill people, and the other, marked 99 percent, goes to 9900 healthy people. From the 100 ill people, a branch marked 90 percent goes to 90 positive and a branch marked 10 percent goes to 10 negative. From the 9900 healthy people, a branch marked 5 percent goes to 495 positive and a branch marked 95 percent goes to 9405 negative. The two positive leaves are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bay-tree", "source": "figs/S21/s21-bay-tree.py", "function": "tree", "labels": ["fig:bay-tree"], "sha256": "0672fde7c0f276e0434559cdc956ca8532584b8f2801a68e50f9df16580aee51", "alt": "A tree that grows to the right. The root is 10 000 people. One branch, marked 1 percent, goes to 100 ill people, and the other, marked 99 percent, goes to 9900 healthy people. From the 100 ill people, a branch marked 90 percent goes to 90 positive and a branch marked 10 percent goes to 10 negative. From the 9900 healthy people, a branch marked 5 percent goes to 495 positive and a branch marked 95 percent goes to 9405 negative. The two positive leaves are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,14 +112,14 @@
 <use xlink:href="#glyph-0-1" x="19.714" y="78.214"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="114.327" y="24.862"/>
-<use xlink:href="#glyph-1-1" x="118.479" y="24.862"/>
-<use xlink:href="#glyph-1-1" x="122.63" y="24.862"/>
+<use xlink:href="#glyph-1-0" x="99.417" y="25.822"/>
+<use xlink:href="#glyph-1-1" x="103.568" y="25.822"/>
+<use xlink:href="#glyph-1-1" x="107.72" y="25.822"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="129.014" y="24.862"/>
-<use xlink:href="#glyph-2-1" x="131.433" y="24.862"/>
-<use xlink:href="#glyph-2-1" x="133.79" y="24.862"/>
+<use xlink:href="#glyph-2-0" x="114.103" y="25.822"/>
+<use xlink:href="#glyph-2-1" x="116.522" y="25.822"/>
+<use xlink:href="#glyph-2-1" x="118.879" y="25.822"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="64.283" y="49.553"/>
@@ -170,21 +170,21 @@
 <use xlink:href="#glyph-3-6" x="260.39" y="54.482"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="101.348" y="132.919"/>
+<use xlink:href="#glyph-1-2" x="73.458" y="131.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="106.981" y="132.919"/>
-<use xlink:href="#glyph-1-1" x="111.133" y="132.919"/>
-<use xlink:href="#glyph-1-1" x="115.284" y="132.919"/>
+<use xlink:href="#glyph-1-2" x="79.091" y="131.959"/>
+<use xlink:href="#glyph-1-1" x="83.242" y="131.959"/>
+<use xlink:href="#glyph-1-1" x="87.394" y="131.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="121.673" y="132.919"/>
-<use xlink:href="#glyph-2-3" x="126.476" y="132.919"/>
-<use xlink:href="#glyph-2-4" x="130.467" y="132.919"/>
-<use xlink:href="#glyph-2-1" x="134.547" y="132.919"/>
-<use xlink:href="#glyph-2-5" x="136.904" y="132.919"/>
-<use xlink:href="#glyph-2-2" x="139.725" y="132.919"/>
-<use xlink:href="#glyph-2-6" x="144.528" y="132.919"/>
+<use xlink:href="#glyph-2-2" x="93.783" y="131.959"/>
+<use xlink:href="#glyph-2-3" x="98.586" y="131.959"/>
+<use xlink:href="#glyph-2-4" x="102.577" y="131.959"/>
+<use xlink:href="#glyph-2-1" x="106.657" y="131.959"/>
+<use xlink:href="#glyph-2-5" x="109.014" y="131.959"/>
+<use xlink:href="#glyph-2-2" x="111.835" y="131.959"/>
+<use xlink:href="#glyph-2-6" x="116.638" y="131.959"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="60.593" y="106.859"/>

@@ -23,5 +23,5 @@ def opening(c):
         c.point((n, SY * two[n]), color="series2", r=1.4 if n != 24 else 2.4)
     c.label((4, SY * one[4]), r"0.518", pos="above left", size="footnotesize")
     c.label((24, SY * two[24]), r"0.491", pos="below right", size="footnotesize")
-    c.text((30, SY * one[30]), "one six, one die", pos="below left", size="footnotesize")
+    c.text((30, SY * one[30]), "one six, one die", pos="below left", size="footnotesize", gap=4.5)
     c.text((21, SY * 0.3), "double six, two dice", pos="center", size="footnotesize")

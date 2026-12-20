@@ -32,6 +32,6 @@ def spread(a, b, c):
         for x, p in d.items():
             cv.polygon([(x - 0.6, 0), (x + 0.6, 0), (x + 0.6, p * H), (x - 0.6, p * H)], fill=tint("accent", 0.6),
                        color="accent")
-            cv.label((x, p * H), f"{p:g}", pos="above", size="footnotesize")
+            cv.label((x, p * H), f"{p:g}", pos="above", size="footnotesize", halo=True)
         cv.segment((2, 0), (2, H * 0.95), color="muted", dash="dashed")
         cv.text((XMAX / 2, H * 1.3), f"game {name}, $\\sigma = {sd(d):g}$", pos="center", size="small")

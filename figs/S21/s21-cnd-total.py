@@ -20,7 +20,7 @@ def total(c):
         c.point(m)
         c.text(m, f"machine {i + 1}", pos="above" if i == 0 else "below", size="footnotesize")
         c.label(((root[0] + m[0]) / 2, (root[1] + m[1]) / 2), f"{share[i]:g}",
-                pos="above" if i < 2 else "below", size="footnotesize")
+                pos=["above left", "above", "below left"][i], size="footnotesize")
         f, g = (6.2, m[1] + 0.45), (6.2, m[1] - 0.45)
         c.segment(m, f, color="accent", width=1.2)
         c.segment(m, g)

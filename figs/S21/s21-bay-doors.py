@@ -27,7 +27,8 @@ def doors(c):
     c.point(root)
     for car, p in mid.items():
         c.segment(root, p)
-        c.point(p, rf"\text{{car }}{car}", pos="above")
+        # each name sits on the side away from its steep branches
+        c.point(p, rf"\text{{car }}{car}", pos={1: "above left", 2: "above", 3: "above right"}[car])
         c.label(((root[0] + p[0]) / 2, (root[1] + p[1]) / 2), r"\tfrac{1}{3}",
                 pos="above left" if car == 1 else ("above" if car == 2 else "below left"), size="footnotesize")
     for car, door, y in leaves:

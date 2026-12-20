@@ -26,7 +26,8 @@ def tree(c, stages, dx=1.55, dy=0.24):
                 c.path([a, b], color="accent", width=0.8)
                 if depth < len(stages) - 1:
                     c.point(b, r=1.2)
-                c.text(b, name, pos="right" if depth == len(stages) - 1 else "above", size="scriptsize", gap=1.5)
+                c.text(b, name, pos="right" if depth == len(stages) - 1 else "above", size="scriptsize",
+                       gap=3.5 if depth == 0 else 1.5)  # the first branches are steep: lift their names clear
     return paths, leaf
 
 
