@@ -52,9 +52,13 @@ ALT = ("Two panels. Left: a broken line of 33 conductances against j, high at bo
 @figure("c5-spc-cheeger", size=(FULL, 2.3), panels=2, aspect="auto", share=False, alt=ALT)
 def cheeger(a, b):
     a.axes(0, 34, 0, 1.05, xlabel="j", ylabel=r"\varphi", xticks=[1, 10, 18, 25, 33], yticks=[0.5, 1],
-           over=1.0)
+           over=0.08)
     for v in (L2 / 2, math.sqrt(2 * L2)):
         a.segment((0, v), (34, v), color="muted", width=0.5, dash="dashed")
+    # the labels sit where the broken line is far from the dashed lines: high at j = 4, low at j = 16
+    assert PHI[3] > 0.5 and PHI[15] < 0.25
+    a.label((4, L2 / 2), r"\lambda_2 / 2", pos="above", size="scriptsize")
+    a.label((16, math.sqrt(2 * L2)), r"\sqrt{2 \lambda_2}", pos="above", size="scriptsize")
     a.path([(j + 1, p) for j, p in enumerate(PHI)], color="series1", width=0.8)
     a.point((18, PHI[B]), color="ink", hollow=True, r=3.2)
     for j, p in enumerate(PHI):

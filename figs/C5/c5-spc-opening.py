@@ -19,7 +19,7 @@ RIGHT = (F < 0) == HI
 assert RIGHT.sum() == 32 and list(np.nonzero(~RIGHT)[0] + 1) == [3, 9]
 assert all(F[[2, 8]] > 0) and all(HI[[2, 8]])
 P = layout(W)
-NAMED = {0: "below left", 33: "below right", 2: "above", 8: "below"}
+NAMED = {0: "below left", 33: 62, 2: "above", 8: "below"}
 
 ALT = ("A network of 34 dots and squares joined by 78 grey lines, with a dense group on the left around member 1 "
        "and another on the right around member 34. Dots fill most of the left group and squares most of the right "
@@ -40,4 +40,4 @@ def opening(c):
         else:
             square(c, p, 0.0115, col)
     for i, pos in NAMED.items():
-        c.label(tuple(P[i]), str(i + 1), pos=pos, size="scriptsize", gap=4.5)
+        c.label(tuple(P[i]), str(i + 1), pos=pos, size="scriptsize", gap=6 if i == 33 else 4.5, halo=True)

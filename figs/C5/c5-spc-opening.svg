@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.81pt" height="199.88pt" viewBox="0 0 316.81 199.88">
 <!-- figure c5-spc-opening from figs/C5/c5-spc-opening.py, function opening; fig:spc-opening -->
-<metadata id="m3-figure">{"name": "c5-spc-opening", "source": "figs/C5/c5-spc-opening.py", "function": "opening", "labels": ["fig:spc-opening"], "sha256": "45a19f587df38f268b6ed2fc2411f7d4ecc79eb80bb516d6b73408e4e681c635", "alt": "A network of 34 dots and squares joined by 78 grey lines, with a dense group on the left around member 1 and another on the right around member 34. Dots fill most of the left group and squares most of the right group. All marks on the left are in the accent colour and all marks on the right are grey, except two grey dots in the middle, members 3 and 9, which carry rings."}</metadata>
+<metadata id="m3-figure">{"name": "c5-spc-opening", "source": "figs/C5/c5-spc-opening.py", "function": "opening", "labels": ["fig:spc-opening"], "sha256": "13122c62aa9899a4cf2cfcf7ad086cb3496c56fdfb84881bcd8e9a1de38833b3", "alt": "A network of 34 dots and squares joined by 78 grey lines, with a dense group on the left around member 1 and another on the right around member 34. Dots fill most of the left group and squares most of the right group. All marks on the left are in the accent colour and all marks on the right are grey, except two grey dots in the middle, members 3 and 9, which carry rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,16 +152,20 @@
 <path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 215.52 -71.69 L 219.63 -71.69 L 219.63 -67.58 L 215.52 -67.58 Z M 215.52 -71.69 " transform="matrix(0.999, 0, 0, -0.999, -31.157, 2.242)"/>
 <path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 277.09 -124.27 L 281.2 -124.27 L 281.2 -120.16 L 277.09 -120.16 Z M 277.09 -124.27 " transform="matrix(0.999, 0, 0, -0.999, -31.157, 2.242)"/>
 <path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 274.37 -111.04 L 278.51 -111.04 L 278.51 -106.92 L 274.37 -106.92 Z M 274.37 -111.04 " transform="matrix(0.999, 0, 0, -0.999, -31.157, 2.242)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.73 114.52 L 117.5 114.52 C 116.95 114.52 116.5 114.96 116.5 115.51 L 116.5 120.76 C 116.5 121.31 116.95 121.75 117.5 121.75 L 121.73 121.75 C 122.29 121.75 122.73 121.31 122.73 120.76 L 122.73 115.51 C 122.73 114.96 122.29 114.52 121.73 114.52 Z M 121.73 114.52 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="117.995" y="120.245"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 256.59 98.36 L 249.11 98.36 C 248.57 98.36 248.12 98.81 248.12 99.36 L 248.12 104.68 C 248.12 105.23 248.57 105.67 249.11 105.67 L 256.59 105.67 C 257.14 105.67 257.59 105.23 257.59 104.68 L 257.59 99.36 C 257.59 98.81 257.14 98.36 256.59 98.36 Z M 256.59 98.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="249.981" y="120.259"/>
-<use xlink:href="#glyph-0-2" x="253.222" y="120.259"/>
+<use xlink:href="#glyph-0-1" x="249.612" y="104.11"/>
+<use xlink:href="#glyph-0-2" x="252.853" y="104.11"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 182.05 97.29 L 177.81 97.29 C 177.26 97.29 176.82 97.73 176.82 98.29 L 176.82 103.6 C 176.82 104.15 177.26 104.6 177.81 104.6 L 182.05 104.6 C 182.6 104.6 183.04 104.15 183.04 103.6 L 183.04 98.29 C 183.04 97.73 182.6 97.29 182.05 97.29 Z M 182.05 97.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="178.308" y="103.034"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 198.62 140.49 L 194.38 140.49 C 193.83 140.49 193.39 140.94 193.39 141.49 L 193.39 146.82 C 193.39 147.37 193.83 147.81 194.38 147.81 L 198.62 147.81 C 199.17 147.81 199.61 147.37 199.61 146.82 L 199.61 141.49 C 199.61 140.94 199.17 140.49 198.62 140.49 Z M 198.62 140.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="194.881" y="146.237"/>
 </g>

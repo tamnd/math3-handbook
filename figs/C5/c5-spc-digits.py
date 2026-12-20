@@ -41,8 +41,8 @@ ALT = ("Two panels. Left: twelve eigenvalues rising slowly from 0 to about 0.037
 
 @figure("c5-spc-digits", size=(FULL, 2.7), panels=2, aspect="auto", share=False, ratios=(1, 1.35), alt=ALT)
 def digits_figure(a, b):
-    a.axes(0, 12.8, 0, 0.06, xlabel="j", ylabel=r"\lambda_j", xticks=[1, 5, 10, 12], yticks=[0.02, 0.04],
-           over=0.4)
+    a.axes(0, 12.8, 0, 0.056, xlabel="j", ylabel=r"\lambda_j", xticks=[1, 5, 10, 12], yticks=[0.02, 0.04],
+           over=0.005)
     a.path([(j + 1, v) for j, v in enumerate(EV)], color="accent", width=0.6)
     for j, v in enumerate(EV):
         a.point((j + 1, v), color="accent", r=1.4)
@@ -56,9 +56,9 @@ def digits_figure(a, b):
             if n:
                 b.polygon([(x0, y0), (x0 + 1, y0), (x0 + 1, y0 + 1), (x0, y0 + 1)], color=None,
                           fill=f"accent!{max(6, int(70 * n / top))}")
-                b.text((x0 + 0.5, y0 + 0.5), str(n), size="tiny")
-        b.text((-0.5, 9 - r + 0.5), str(r + 1), size="tiny")
+                b.text((x0 + 0.5, y0 + 0.5), str(n), size="scriptsize")
+        b.text((-0.5, 9 - r + 0.5), str(r + 1), size="scriptsize")
     for d in range(10):
-        b.text((d + 0.5, 10.5), str(d), size="tiny")
+        b.text((d + 0.5, 10.5), str(d), size="scriptsize")
     b.path([(0, 0), (10, 0), (10, 10), (0, 10)], color="muted", width=0.4, closed=True)
     b.caption = "clusters (rows) against digits (columns)"
