@@ -917,6 +917,28 @@ P3 Chapter 12 (Markov processes) chose these words. The registry gives hạch Ma
 | scaling and squaring | phương pháp chia tỉ lệ và bình phương |
 | molecule, form (of the molecule) | phân tử, dạng |
 
+P3 Chapter 13 (Brownian motion) chose these words. The registry gives quá trình Gauss, chuyển động Brown, các hàm Schauder, độ đo Wiener, phép co giãn Brown and biến phân bậc hai.
+
+| English | Vietnamese |
+| --- | --- |
+| A first look at (chapter title) | Bước đầu về |
+| path, increment, mesh, level | quỹ đạo, số gia, bước lưới, mức |
+| heads, tails | mặt ngửa, mặt sấp |
+| rescaled walk, lattice point, grid path, grid time | bước ngẫu nhiên co giãn, điểm lưới, quỹ đạo lưới, thời điểm lưới |
+| zigzag, rough (path), polygon | đường răng cưa, gồ ghề, đường gấp khúc |
+| mean function, positive semidefinite, consistent (laws) | hàm kỳ vọng, nửa xác định dương, tương thích |
+| mapping theorem | định lý ánh xạ liên tục (as P3 Chapter 5) |
+| tent (Schauder function) | hàm lều (as N7) |
+| panel (of a figure), box (in a panel), window | ô, khung, cửa sổ |
+| pre-Brownian motion, germ σ-algebra, coordinate σ-algebra | chuyển động tiền Brown, σ-đại số mầm, σ-đại số tọa độ |
+| modulus of continuity, Gaussian tail bound, M-test | môđun liên tục, cận đuôi Gauss, tiêu chuẩn M |
+| midpoint construction, bridge law, null set, image law | cách dựng bằng trung điểm, phân phối cầu, tập có độ đo không, phân phối ảnh |
+| weak Markov property, zeros (of a path) | tính Markov yếu, không điểm |
+| bias (of a simulation), standard error, Siegmund's correction | độ chệch, sai số chuẩn, hiệu chỉnh Siegmund |
+| overshoot, mirror image, histogram, bin | phần vượt quá (as P3 Chapter 10), ảnh gương, biểu đồ tần suất, ô |
+| Lévy processes, diffusions, stochastic calculus, Itô's formula | các quá trình Lévy, các quá trình khuếch tán, giải tích ngẫu nhiên, công thức Itô |
+| pollen grains, molecular impacts, displacement | hạt phấn hoa, va chạm phân tử, độ dời |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
