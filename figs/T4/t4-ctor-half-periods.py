@@ -82,8 +82,8 @@ def half_periods(a, b):
     pos = ["above", "above", "right"]
     for (z, e, name), col, p in zip(HALF, COL, pos):
         a.point((z.real, z.imag), name, pos=p, color=col, r=2.4)
-    a.label((w1 / 2, 0), r"\tfrac{\omega_1}{2}", pos="below", size="footnotesize", gap=4)
-    a.label((0, h / 2), r"\tfrac{\omega_2}{2}", pos="left", size="footnotesize", gap=4)
+    a.label((w1 / 2, 0), r"\tfrac{\omega_1}{2}", pos="below", size="footnotesize", gap=7)
+    a.label((0, h / 2), r"\tfrac{\omega_2}{2}", pos="left", size="footnotesize", gap=7)
     a.caption = "the half periods"
     b.view(-1.6, 1.5, -2.6, 3.0)
     b.axes(-1.45, 1.25, -2.4, 2.7, xlabel="X", ylabel="", xticks=(-1, 1), yticks=(), over=0.12)

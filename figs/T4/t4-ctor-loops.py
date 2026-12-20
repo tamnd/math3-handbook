@@ -162,10 +162,10 @@ def loops(a, b, c):
     a.label((0, h), r"\omega_2", pos="left")
     a.caption = r"$\mathbb{C}/\Lambda$"
     draw_torus(b, [(ALPHA, "series1", "solid"), (BETA, "series2", "dashed")])
-    pa = CAM.project(torus(2.2, 0.0))
-    pb = CAM.project(torus(U0, -0.9))
-    b.label(tuple(pa), r"\alpha", pos="below", gap=4)
-    b.label(tuple(pb), r"\beta", pos="right", gap=4)
+    pa = min((CAM.project(torus(2 * math.pi * k / 360, 0.0)) for k in range(360)), key=lambda p: p[0])
+    pb = min((CAM.project(torus(U0, 2 * math.pi * k / 360)) for k in range(360)), key=lambda p: p[1])
+    b.label(tuple(pa), r"\alpha", pos="left", gap=3)
+    b.label(tuple(pb), r"\beta", pos="below", gap=3)
     b.caption = "the torus"
     c.view(-1.5, 2.3, -0.7, 1.0)
     c.path([(-1.4, 0), (2.15, 0)], color="ink", width=0.5, arrow="->")

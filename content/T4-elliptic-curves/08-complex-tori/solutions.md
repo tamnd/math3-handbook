@@ -47,7 +47,7 @@ $E[4]$ has $16$ points and $E[2]$ has $4$, so $12$ points have order exactly 4. 
 :::
 
 ::: solution exr:ctor-rhombic-example
-An element $m + n(\tfrac12 + i) = (m + \tfrac n2) + ni$ is real when $n = 0$, so $\Lambda \cap \mathbb{R} = \mathbb{Z}$. It is imaginary when $m = -n/2$, so $n = 2k$ and $\Lambda \cap i\mathbb{R} = \mathbb{Z}\,2i$. The basis $1, \tfrac12 + i$ is of the rhombic kind of @lem:ctor-real-lattice with $v = 1$. By @thm:ctor-real-components, $\Delta < 0$.
+An element $m + n(\tfrac12 + i) = (m + \tfrac n2) + ni$ is real when $n = 0$, so $\Lambda \cap \mathbb{R} = \mathbb{Z}$. It is imaginary when $m = -n/2$, so $n = 2k$ and $\Lambda \cap i\mathbb{R} = \mathbb{Z}\,2i$. The basis $1, \tfrac12 + i$ is rhombic as in @lem:ctor-real-lattice with $v = 1$. By @thm:ctor-real-components, $\Delta < 0$.
 :::
 
 ::: solution exr:ctor-lean-1728
@@ -105,7 +105,7 @@ The map $(a, b) \mapsto \psi((a\omega_1 + b\omega_2)/n)$ from $\mathbb{Z}^2$ to 
 :::
 
 ::: solution exr:ctor-automorphisms
-A holomorphic bijection fixing 0 is $z \mapsto \alpha z$ with $\alpha\Lambda \subseteq \Lambda$ and trivial kernel, by @thm:ctor-maps. So $[\Lambda : \alpha\Lambda] = 1$, that is, $\alpha\Lambda = \Lambda$ and $|\alpha|^2 = 1$. Conversely such an $\alpha$ has the inverse $z \mapsto \alpha^{-1}z$. By @sec:ctor-maps, $\alpha$ is a root of $T^2 - tT + \alpha\bar\alpha = T^2 - tT + 1$ with $t = \alpha + \bar\alpha \in \mathbb{Z}$ and $|t| \leq 2$. For $t = \pm2$ we get $\pm1$, for $t = 0$ we get $\pm i$, and for $t = \pm1$ the primitive cube and sixth roots of 1. The group is a finite subgroup of the unit circle, hence cyclic. It cannot hold both $i$ and a cube root $\rho$ of 1, since $i\rho$ has order 12. So its order is 2, 4 or 6. If $i\Lambda = \Lambda$, then $g_3(\Lambda) = 0$ as in @exr:ctor-j-1728. If $\rho\Lambda = \Lambda$, then $g_2(\rho\Lambda) = \rho^{-4}g_2(\Lambda)$ gives $g_2 = 0$. Scaling $\mathbb{Z} + \mathbb{Z}i$ or $\mathbb{Z} + \mathbb{Z}\rho$ to the same nonzero invariant and using the uniqueness in @thm:ctor-j-agree, the order is 4 exactly for the lattices homothetic to $\mathbb{Z} + \mathbb{Z}i$, and 6 for those homothetic to $\mathbb{Z} + \mathbb{Z}\rho$.
+A holomorphic bijection fixing 0 is $z \mapsto \alpha z$ with $\alpha\Lambda \subseteq \Lambda$ and trivial kernel, by @thm:ctor-maps. So $[\Lambda : \alpha\Lambda] = 1$, that is, $\alpha\Lambda = \Lambda$ and $|\alpha|^2 = 1$. Conversely such an $\alpha$ has the inverse $z \mapsto \alpha^{-1}z$. By @sec:ctor-maps, $\alpha$ is a root of $T^2 - tT + \alpha\bar\alpha = T^2 - tT + 1$ with $t = \alpha + \bar\alpha \in \mathbb{Z}$ and $|t| \leq 2$. For $t = \pm2$ we get $\pm1$, for $t = 0$ we get $\pm i$, and for $t = \pm1$ the primitive cube and sixth roots of 1. The group is a finite subgroup of the unit circle, hence cyclic. It cannot hold both $i$ and a cube root $\rho$ of 1, since $i\rho$ has order 12. So its order is 2, 4 or 6. If $i\Lambda = \Lambda$, then $g_3(\Lambda) = 0$ as in @exr:ctor-j-1728. If $\rho\Lambda = \Lambda$, then $g_2(\rho\Lambda) = \rho^{-4}g_2(\Lambda)$ gives $g_2 = 0$. Scale $\mathbb{Z} + \mathbb{Z}i$ or $\mathbb{Z} + \mathbb{Z}\rho$ to the same nonzero invariant and use the uniqueness in @thm:ctor-j-agree. Then the order is 4 exactly for the lattices homothetic to $\mathbb{Z} + \mathbb{Z}i$, and 6 for those homothetic to $\mathbb{Z} + \mathbb{Z}\rho$.
 :::
 
 ::: solution exr:ctor-j-short-form

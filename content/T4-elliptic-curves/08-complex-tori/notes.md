@@ -12,7 +12,7 @@ Gauss had met the AGM and the lemniscate in 1799, when he noticed that $M(\sqrt2
 
 Chapter 9 studies the maps of @thm:ctor-maps as rational maps of curves, the isogenies, over any field. Chapter 10 studies the lattices with extra maps, where $\tau$ is imaginary quadratic and $j(\tau)$ is an algebraic integer. Chapter 12 uses the real period $\Omega_E$ in the conjecture of Birch and Swinnerton-Dyer, next to the regulator of Chapter 4.
 
-The Galois action of @prop:ctor-galois-torsion leads to the open image theorem of Serre (1972): for a curve over $\mathbb{Q}$ without complex multiplication, $\rho_\ell$ is onto for all but finitely many primes $\ell$.
+The Galois action of @prop:ctor-galois-torsion leads to the open image theorem of Serre (1972). For a curve over $\mathbb{Q}$ without complex multiplication, $\rho_\ell$ is onto for all but finitely many primes $\ell$.
 
 ## Other books
 
@@ -22,4 +22,4 @@ In Mathlib [@mathlib2026], `PeriodPair` is a lattice given by a basis, and `Peri
 
 ## Links
 
-N5, Chapter 13 builds $\wp$ and the torus as a curve (@prop:ell-torus-curve). N2, Chapter 14 parametrizes the torus of revolution (@eq:surf-torus). G3, Chapter 10 defines the genus (@def:ggb-genus), used in @sec:ctor-genus-surface.
+N5, Chapter 13 builds $\wp$ and the torus as a curve (@prop:ell-torus-curve). N2, Chapter 14 parametrizes the torus of revolution (@eq:surf-torus). G3, Chapter 10 defines the genus (@def:ggb-genus), used in the last section.
