@@ -7,4 +7,4 @@ school: Carnegie Mellon University (master's thesis)
 year: 2019
 url: https://github.com/digama0/lean-type-theory/releases/tag/v1.0
 open: true
-note: Sets out the rules of the kernel of Lean 3, with universe levels built from max and imax, the impredicative and proof irrelevant universe of propositions and subsingleton elimination, and builds a set model from inaccessible cardinals. It shows that the definitional equality is not transitive and is undecidable, with examples built from the type Acc.
+note: Sets out the rules of the kernel of Lean 3, with universe levels built from max and imax, the impredicative and proof irrelevant universe of propositions and subsingleton elimination, and builds a set model from inaccessible cardinals. It shows that definitional equality is undecidable and that the algorithmic check of definitional equality is not transitive, with examples built from the type Acc.

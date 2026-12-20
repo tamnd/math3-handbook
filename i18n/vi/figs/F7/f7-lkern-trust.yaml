@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-lkern-trust.py in Vietnamese.
+'hardware: processor and memory': 'phần cứng: bộ xử lý và bộ nhớ'
+'operating system': 'hệ điều hành'
+'C++ compiler, GMP': 'trình biên dịch C++, GMP'
+'Rust and Lean compilers': 'trình biên dịch Rust và Lean'
+'kernel of Lean and the three axioms': 'nhân kiểm tra của Lean và ba tiên đề'
+'con-leche, con-ron, nanoda, lean4lean': 'con-leche, con-ron, nanoda, lean4lean'
+'the type theory of Lean': 'lý thuyết kiểu của Lean'
+'the statement and its proof': 'mệnh đề và chứng minh của nó'

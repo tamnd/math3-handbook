@@ -1,0 +1,10 @@
+key: carneiro2024
+type: preprint
+authors: [Mario Carneiro]
+last_names: [Carneiro]
+title: "Lean4Lean: Verifying a typechecker for Lean, in Lean"
+year: 2024
+arxiv: "2403.14064"
+url: https://arxiv.org/abs/2403.14064
+open: true
+note: An external checker for Lean 4 written in Lean, which checks all of Mathlib, with work towards a formal proof of the type theory of Lean and of parts of the checker. The abstract reports that one soundness bug was found and fixed as a result of this work.

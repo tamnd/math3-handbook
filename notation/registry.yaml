@@ -1085,6 +1085,8 @@ symbols:
     local:
       - meaning: conversion of terms, the least congruence that contains the computation steps
         scope: F7/07-dependent-types
+      - meaning: definitional equality of two Lean expressions, as the kernel decides it
+        scope: F7/12-lean-kernel
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -3986,6 +3988,9 @@ symbols:
     meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
     concept: kullback-leibler-divergence
     volume: P2
+    local:
+      - scope: F7/12-lean-kernel
+        meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -4876,6 +4881,31 @@ symbols:
   - latex: '\mathrm{ua}'
     meaning: the inverse of idtoeqv given by univalence
     concept: univalence-axiom
+    volume: F7
+  # F7 Type Theory, Chapter 12
+  - latex: '\mathrm{bvar}\,i'
+    meaning: the bound variable of a kernel expression with the de Bruijn index i
+    concept: kernel-expression
+    volume: F7
+  - latex: '\mathrm{proj}\,S\,i\,t'
+    meaning: the field number i of the term t of the structure S
+    concept: kernel-expression
+    volume: F7
+  - latex: '\mathrm{regular}\,h'
+    meaning: the hint of a definition of height h, which orders the lazy delta-steps
+    concept: delta-reduction
+    volume: F7
+  - latex: '\mathrm{Quot}\,r'
+    meaning: the quotient of a type by the relation r, a constant of the kernel of Lean
+    concept: quotient-type
+    volume: F7
+  - latex: '\mathrm{Quot.mk}\,r\,a'
+    meaning: the class of a in the quotient by r
+    concept: quotient-type
+    volume: F7
+  - latex: '\mathrm{choose}\,h'
+    meaning: the element that choice gives for a proof h of an existence statement
+    concept: axiom-of-choice
     volume: F7
   # F7 Type Theory, Chapter 8
   - latex: '\underline{k}'

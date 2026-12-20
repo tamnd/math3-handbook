@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-lkern-quot.py in Vietnamese.
+'$\mathrm{Quot.lift}\,f\,h$': '$\mathrm{Quot.lift}\,f\,h$'
+'$\mathrm{Quot.lift}\,f\,h\,(\mathrm{Quot.mk}\,r\,a)\;\to_{\iota}\;f\,a$': '$\mathrm{Quot.lift}\,f\,h\,(\mathrm{Quot.mk}\,r\,a)\;\to_{\iota}\;f\,a$'
+'four quotient primitives': 'bốn hằng nguyên thủy của thương'
+'$\mathrm{Quot},\ \mathrm{Quot.mk},\ \mathrm{Quot.lift},\ \mathrm{Quot.ind}$': '$\mathrm{Quot},\ \mathrm{Quot.mk},\ \mathrm{Quot.lift},\ \mathrm{Quot.ind}$'
+'$\mathrm{Quot.ind} : (\forall a,\ P\,(\mathrm{Quot.mk}\,r\,a))$': '$\mathrm{Quot.ind} : (\forall a,\ P\,(\mathrm{Quot.mk}\,r\,a))$'
+'the axiom, with no computation rule': 'tiên đề, không có quy tắc tính toán'
+'$\mathrm{Quot.sound} : r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$': '$\mathrm{Quot.sound} : r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$'
