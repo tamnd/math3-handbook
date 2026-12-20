@@ -119,13 +119,12 @@ func RadicalFp(a *AlgFp) ([][]int, error) {
 			continue // each element of J(A) is nilpotent
 		}
 		in := true
-		for _, r := range all {
-			if comm {
-				break // then r x is nilpotent with x
-			}
-			if !a.IsNilpotent(a.Mul(r, x)) {
-				in = false
-				break
+		if !comm { // else r x is nilpotent with x
+			for _, r := range all {
+				if !a.IsNilpotent(a.Mul(r, x)) {
+					in = false
+					break
+				}
 			}
 		}
 		if in {
