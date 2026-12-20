@@ -42,6 +42,6 @@ def blowup(c):
         c.function(lambda x, cc=cc: u(cc, x), 0, x1, n=300, ymax=10, color=f"series{i + 1}", width=0.9)
     c.segment((POLE, -10), (POLE, 0), color="muted", width=0.6, dash="dashed")
     c.label((0.97, u(1, 0.97)), "c = 1", pos="below", size="scriptsize", color="series1", gap=3)
-    c.label((1.0, u(2, 1.0) * 0.98), "c = 2", pos="left", size="scriptsize", color="series2", gap=3)
+    c.label((1.0, u(2, 1.0)), "c = 2", pos="right", size="scriptsize", color="series2", gap=3)
     c.label((0.8, u(3, 0.8)), "c = 3", pos="left", size="scriptsize", color="series3", gap=3)
     c.label((POLE, -3.6), r"x = \pi / (2 \sqrt3)", pos="right", size="scriptsize", color="muted", gap=2)

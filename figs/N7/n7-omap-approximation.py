@@ -67,8 +67,10 @@ def approximation(left, right):
     right.path(TS, color="series2", width=0.8)
     for k in range(1, 4):
         right.point(TS[k], r=1.3, color="series2")
-    for k, pos in ((1, "below"), (2, "left")):
-        right.label(TS[k], f"Ts_{k}", pos=pos, size="scriptsize", color="series2", gap=2)
+    right.label(TS[1], "Ts_1", pos="above left", size="scriptsize", color="series2", gap=2)
+    d = (TS[2][0] - Y[0], TS[2][1] - Y[1])
+    t = 0.3 * DELTA / 0.8 / math.hypot(*d)
+    right.label((Y[0] + t * d[0], Y[1] + t * d[1]), "Ts_2", pos="center", size="scriptsize", color="series2")
     right.point(Y, r=1.5, color="series3")
-    right.label(Y, "y", pos="above right", size="scriptsize", color="series3", gap=2)
+    right.label(Y, "y", pos="left", size="scriptsize", color="series3", gap=1.5)
     right.caption = r"in $Y$: $\lVert y - T s_k \rVert < \delta 2^{-k}$"

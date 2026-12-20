@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.27pt" height="134.87pt" viewBox="0 0 193.27 134.87">
-<!-- figure n7-omap-blowup from figs/N7/n7-omap-blowup.py, function blowup; no label -->
-<metadata id="m3-figure">{"name": "n7-omap-blowup", "source": "figs/N7/n7-omap-blowup.py", "function": "blowup", "labels": [], "sha256": "c797673a69bdb15ecdb66509e53a48805f6ebe88ebf70821c789a60969e88b70", "alt": "Graphs of three decreasing functions on the interval from 0 to 1, all starting at 0. The curves for c = 1 and c = 2 stay finite up to x = 1. The curve for c = 3 falls steeply and leaves the bottom of the picture before a dashed vertical line at x of about 0.907, where it goes to minus infinity."}</metadata>
+<!-- figure n7-omap-blowup from figs/N7/n7-omap-blowup.py, function blowup; fig:omap-blowup -->
+<metadata id="m3-figure">{"name": "n7-omap-blowup", "source": "figs/N7/n7-omap-blowup.py", "function": "blowup", "labels": ["fig:omap-blowup"], "sha256": "3f8d797f32307656e435db165c7530acfc1edc3065a419906225ba6d45574570", "alt": "Graphs of three decreasing functions on the interval from 0 to 1, all starting at 0. The curves for c = 1 and c = 2 stay finite up to x = 1. The curve for c = 3 falls steeply and leaves the bottom of the picture before a dashed vertical line at x of about 0.907, where it goes to minus infinity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,13 +126,13 @@
 <use xlink:href="#glyph-2-3" x="162.802" y="38.259"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="144.299" y="116.497"/>
+<use xlink:href="#glyph-2-4" x="167.865" y="118.587"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-5" x="148.863" y="116.497"/>
+<use xlink:href="#glyph-2-5" x="172.43" y="118.587"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="155.297" y="116.497"/>
+<use xlink:href="#glyph-2-6" x="178.863" y="118.587"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-4" x="115.72" y="121.948"/>

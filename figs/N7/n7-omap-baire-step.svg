@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="134.42pt" viewBox="0 0 378.1 134.42">
-<!-- figure n7-omap-baire-step from figs/N7/n7-omap-baire-step.py, function baire_step; no label -->
-<metadata id="m3-figure">{"name": "n7-omap-baire-step", "source": "figs/N7/n7-omap-baire-step.py", "function": "baire_step", "labels": [], "sha256": "977f8c9c11f9eb8f071cdbb532d4769922b0441a899a0dbef7577cc84bf79d04", "alt": "Two panels. Left: three nested ellipses about the origin, the closures of the images of the balls of radius 1, 2 and 3. A small disc about a point y_0 lies inside the middle ellipse. Right: the middle ellipse with the disc about y_0 and the mirror disc about -y_0. A dashed segment joins the two centres, and a disc of the same radius about the origin, the set of the midpoints, lies inside the ellipse."}</metadata>
+<!-- figure n7-omap-baire-step from figs/N7/n7-omap-baire-step.py, function baire_step; fig:omap-baire-step -->
+<metadata id="m3-figure">{"name": "n7-omap-baire-step", "source": "figs/N7/n7-omap-baire-step.py", "function": "baire_step", "labels": ["fig:omap-baire-step"], "sha256": "164cb2ec4b26bc05887e2b6b410c1dc730204a42c4417c15ab4d5bc2598ed7ac", "alt": "Two panels. Left: three nested ellipses about the origin, the closures of the images of the balls of radius 1, 2 and 3. A small disc about a point y_0 lies inside the middle ellipse. Right: the middle ellipse with the disc about y_0 and the mirror disc about -y_0. A dashed segment joins the two centres, and a disc of the same radius about the origin, the set of the midpoints, lies inside the ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,10 +154,10 @@
 <use xlink:href="#glyph-0-0" x="89.05" y="8.302"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-3" x="117.442" y="50.03"/>
+<use xlink:href="#glyph-0-3" x="110.838" y="55.042"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="120.525" y="51.489"/>
+<use xlink:href="#glyph-1-0" x="113.921" y="56.5"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="31.498" y="124.256"/>
@@ -235,11 +235,11 @@
 <use xlink:href="#glyph-1-0" x="328.008" y="44.489"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-4" x="239.052" y="69.534"/>
-<use xlink:href="#glyph-0-3" x="243.551" y="69.534"/>
+<use xlink:href="#glyph-0-4" x="247.907" y="74.545"/>
+<use xlink:href="#glyph-0-3" x="252.406" y="74.545"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="246.634" y="70.992"/>
+<use xlink:href="#glyph-1-0" x="255.489" y="76.003"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="278.384" y="78.203"/>

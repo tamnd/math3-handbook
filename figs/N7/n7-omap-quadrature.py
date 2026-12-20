@@ -57,7 +57,7 @@ ALT = ("Two panels of stems. Left: the nine weights of the closed Newton-Cotes r
 
 def panel(c, w, m, ymin, ymax, ticks):
     n = len(w) - 1
-    c.axes(0, 1.04, ymin, ymax, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=ticks, over=0.1, zero="")
+    c.axes(0, 1.04, ymin, ymax, xlabel="x", ylabel="", xticks=[1], yticks=ticks, over=0.1, zero="")
     c.segment((0, 0), (1.04, 0), color="muted", width=0.4)
     for j, v in enumerate(w):
         x = j / n

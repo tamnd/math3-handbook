@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.05pt" viewBox="0 0 378.1 144.05">
-<!-- figure n7-omap-approximation from figs/N7/n7-omap-approximation.py, function approximation; no label -->
-<metadata id="m3-figure">{"name": "n7-omap-approximation", "source": "figs/N7/n7-omap-approximation.py", "function": "approximation", "labels": [], "sha256": "27182516bd56a269c3b51004e0e4ffb56e563cb9fbcf569dac1556579794bb86", "alt": "Two panels. Left, the space X: a broken line from the origin through the partial sums s_1, s_2, s_3 and so on, with steps that shrink by half each time, ending near a point x. Right, the space Y: the images of the partial sums approach the point y on a spiral. Dashed circles about y of the radii 0.4, 0.2 and 0.1 show that the k-th image lies within 0.8 times 2^(-k) of y."}</metadata>
+<!-- figure n7-omap-approximation from figs/N7/n7-omap-approximation.py, function approximation; fig:omap-approximation -->
+<metadata id="m3-figure">{"name": "n7-omap-approximation", "source": "figs/N7/n7-omap-approximation.py", "function": "approximation", "labels": ["fig:omap-approximation"], "sha256": "76b18b89eb1524a16b673909bba61ce11142039b0311b6fda11f753fbef52534", "alt": "Two panels. Left, the space X: a broken line from the origin through the partial sums s_1, s_2, s_3 and so on, with steps that shrink by half each time, ending near a point x. Right, the space Y: the images of the partial sums approach the point y on a spiral. Dashed circles about y of the radii 0.4, 0.2 and 0.1 show that the k-th image lies within 0.8 times 2^(-k) of y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,25 +215,25 @@
 <use xlink:href="#glyph-0-0" x="214.144" y="96.399"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-3" x="296.569" y="112.868"/>
+<use xlink:href="#glyph-0-3" x="288.966" y="100.1"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="300.622" y="112.868"/>
+<use xlink:href="#glyph-0-1" x="293.019" y="100.1"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="302.798" y="114.323"/>
+<use xlink:href="#glyph-1-0" x="295.195" y="101.555"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-3" x="313.832" y="79.224"/>
+<use xlink:href="#glyph-0-3" x="335.262" y="94.741"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="317.885" y="79.224"/>
+<use xlink:href="#glyph-0-1" x="339.315" y="94.741"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="320.061" y="80.679"/>
+<use xlink:href="#glyph-1-1" x="341.491" y="96.196"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-4" x="316.788" y="58.012"/>
+<use xlink:href="#glyph-0-4" x="306.781" y="63.406"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="242.185" y="135.745"/>

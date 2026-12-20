@@ -45,7 +45,7 @@ def kernels(left, right):
     xt, xl = [-math.pi, math.pi], [r"-\pi", r"\pi"]
     for c in (left, right):
         c.axes(-3.4, 3.4, -4.5, 18, xlabel="t", ylabel="", xticks=xt, xticklabels=xl, yticks=[9, 17], over=0.1,
-               zero="")
+               zero="", origin=(-3.4, 0))
     left.function(lambda t: dirichlet(N, t), -math.pi, math.pi, n=800, color="series1", width=0.9)
     right.function(lambda t: fejer(N, t), -math.pi, math.pi, n=800, color="series2", width=0.9)
     left.caption = r"$D_8$, with $\frac{1}{2\pi} \int |D_8| = L_8 \approx 2.1$"
