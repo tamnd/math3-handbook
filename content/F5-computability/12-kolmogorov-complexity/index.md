@@ -2,7 +2,7 @@
 title: "Kolmogorov complexity"
 ---
 
-Some strings have short descriptions and some do not. The string $0101 \cdots 01$ of length $64$ is "$01$ thirty-two times", but a string of $64$ coin flips has no description much shorter than itself. This chapter measures a string by the length of the shortest program that prints it.
+Some strings have short descriptions and some do not. The string $0101 \cdots 01$ of length $64$ is "$01$ thirty-two times", but a string of $64$ coin flips almost always has no description much shorter than itself. This chapter measures a string by the length of the shortest program that prints it.
 
 ::: figure fig:kolm-opening {fig=f5-kolm-opening width=1.0}
 Three strings of length $64$: a pattern, the first $64$ binary digits of $\pi$, and $64$ bits from SHA-256 in place of coin flips. On the right, the length of the shortest program for each in the small language $D$ of @sec:kolm-descriptions. $D$ finds the pattern and nothing else, so $\pi$ costs as much as the flips.

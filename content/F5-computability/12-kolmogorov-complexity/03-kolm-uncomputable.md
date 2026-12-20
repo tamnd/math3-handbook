@@ -25,12 +25,12 @@ So no program computes a lower bound of $C$ that grows. Upper bounds are another
 ::: proposition prop:kolm-from-above ($C$ is computable from above)
 Let $c$ be the constant of @prop:kolm-upper, and let $C_s(x)$ be the least $|p|$ over the $p$ with $|p| \le |x| + c$ on which $U$ halts with output $x$ within $s$ steps, or $|x| + c$ if there is none. Then $C_s(x)$ is computable in $s$ and $x$, it does not increase with $s$, and $C(x) = \lim_{s \to \infty} C_s(x)$. Hence:
 
-1. $C$ is limit computable (@def:ahier-limit-computable);
+1. $C$ is limit computable as a function of $\mathrm{num}(x)$ (@def:ahier-limit-computable);
 2. the set $\{ (x, L) : C(x) \le L \}$ is c.e., as a set of pairs $(\mathrm{num}(x), L)$ via the pairing function (@alg:rgm-pair), and so is the set of the strings $x$ with $C(x) < |x|$.
 :::
 
 ::: proof
-There are finitely many $p$ with $|p| \le |x| + c$, and a run of $U$ for $s$ steps is a computation. More steps give more halting programs, so $C_s(x)$ does not increase. A shortest description of $x$ has length at most $|x| + c$, and its run halts within some number $s_0$ of steps, so $C_s(x) = C(x)$ for $s \ge s_0$. For part 2, $C(x) \le L$ exactly when $C_s(x) \le L$ for some $s$, which is form 4 of @thm:cenum-equivalent-forms. The strings with $C(x) < |x|$ are the $x$ with $(x, |x| - 1)$ in this set.
+There are finitely many $p$ with $|p| \le |x| + c$, and a run of $U$ for $s$ steps is a computation. More steps give more halting programs, so $C_s(x)$ does not increase. A shortest description of $x$ has length at most $|x| + c$, and its run halts within some number $s_0$ of steps, so $C_s(x) = C(x)$ for $s \ge s_0$. For part 2, $C(x) \le L$ exactly when $C_s(x) \le L$ for some $s$, which is form 4 of @thm:cenum-equivalent-forms. The strings $x \ne \varepsilon$ with $C(x) < |x|$ are those with $(x, |x| - 1)$ in this set, and $\varepsilon$ is not one of them.
 :::
 
 Each guess $C_s(x)$ can only move down, but no program knows when it has reached its limit. By @exr:kolm-immune the strings $x$ with $C(x) < |x|$ form a natural simple set (@def:tdeg-simple).

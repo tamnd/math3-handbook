@@ -12,7 +12,7 @@ A set $S$ of strings is *prefix-free* if no member of $S$ is a proper prefix of 
 A **prefix-free machine** is a machine whose domain is prefix-free. For such a machine $M$ let $K_M(x) = \min \{ |p| : M(p) = x \}$.
 :::
 
-A prefix-free set is a prefix code in the sense of D12, and the Kraft inequality there (@prop:grd-kraft) bounds its finite parts. It passes to infinite sets.
+A prefix-free set other than $\{ \varepsilon \}$ is a prefix code in the sense of D12, and the Kraft inequality there (@prop:grd-kraft) bounds its finite parts. It passes to infinite sets.
 
 ::: proposition prop:kolm-kraft (Kraft's inequality)
 If $S$ is a prefix-free set of strings, then $\sum_{p \in S} 2^{-|p|} \le 1$.
@@ -58,7 +58,7 @@ Let $M$ be a prefix-free machine with an undecidable domain.
 3. Let $a$ be the binary fraction $0.\omega_1 \dots \omega_n$ of the first $n$ bits. Then $a \le \Omega_M \le a + 2^{-n}$, and both inequalities are strict, since $\Omega_M$ is irrational. Apply part 1 with $r = a$.
 :::
 
-By the s-m-n theorem (@thm:halt-smn) there is a total computable $g$ such that $M_{g(e)}$ runs $\varphi_e(e)$ on the empty string and has no output on other strings. Then $M'_{g(e)} = M_{g(e)}$, so $V$ halts on $\widehat{g(e)}$ exactly when $e \in K$ (@def:halt-halting-set). So the domain of $V$ is undecidable (@thm:halt-halting), and @thm:kolm-omega-halting applies to $\Omega$. Chaitin proved that $K(\omega_1 \dots \omega_n) \ge n - c$ for a constant $c$ and all $n$ [@chaitin1975]. The sequences with this property are exactly those that pass all of Martin-Löf's effective tests [@martinlof1966]. We state these results without proof. Levin found prefix-free complexity independently [@levin1974].
+By the s-m-n theorem (@thm:halt-smn) there is a total computable $g$ such that $M_{g(e)}$ runs $\varphi_e(e)$ on the empty string and has no output on other strings. Then $M'_{g(e)} = M_{g(e)}$, so $V$ halts on $\widehat{g(e)}$ exactly when $e \in K$ (@def:halt-halting-set). So the domain of $V$ is undecidable (@thm:halt-halting), and @thm:kolm-omega-halting applies to $\Omega$. Chaitin proved that $K(\omega_1 \dots \omega_n) \ge n - c$ for a constant $c$ and all $n$ [@chaitin1975]. Martin-Löf defined random sequences by effective tests [@martinlof1966], and Schnorr and Levin showed that these are exactly the sequences with this property [@li2019]. We state these results without proof. Levin found prefix-free complexity independently [@levin1974].
 
 ## Watching $\Omega$ grow
 
@@ -71,7 +71,7 @@ Input: the last stage $S$.
 2. For $s = 0, \dots, S$, let $\Omega_{H, s}$ be the exact sum of $2^{-(2 |\mathrm{str}(e)| + 1)}$ over the $e$ that have entered by stage $s$.
 :::
 
-The empty program $P_0$ halts at once, so $\Omega_{H, 1} = 1/2$. Then $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ and $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. At stage $1024$, $153$ of the programs $e < 1024$ have not halted. @fig:kolm-omega shows the stages. Each $\Omega_{H, s}$ is a lower bound, but no stage tells how far the sum still has to climb.
+The empty program $P_0$ halts at once, so $\Omega_{H, 1} = 1/2$. Then $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ and $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. At stage $1024$, $153$ of the programs $e < 1024$ have not halted within $1024$ steps. @fig:kolm-omega shows the stages. Each $\Omega_{H, s}$ is a lower bound, but no stage tells how far the sum still has to climb.
 
 ::: figure fig:kolm-omega {fig=f5-kolm-omega width=1.0}
 The lower approximations $\Omega_{H, s}$ from `OmegaStages`, for $s = 1, \dots, 1024$ on a logarithmic scale. They rise in jumps of $2^{-(2 |\mathrm{str}(e)| + 1)}$ as the programs $P_e$ halt, and $\Omega_{H, 1024} \approx 0.991042$.

@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:kolm-incompressible
 1. At most $2^{15} - 1 = 32767$, the number of descriptions of length less than $15$.
 2. For each $n$ some string has $C(x) \ge n$.
-3. A program $0 \, \hat{s} \, u$ with $k = \mathrm{num}(s)$ copies has length $2 + 2 \lfloor \log_2(k + 1) \rfloor + n/k$, which is $4 + n/2$ for $k = 2$ and at least $6 + n/k$ for $k \ge 3$. For each $n \le 9$ and each divisor $k$ of $n$ this is at least $n$.
+3. A program $0 \, \hat{s} \, u$ with $k = \mathrm{num}(s)$ copies has length $2 + 2 \lfloor \log_2(k + 1) \rfloor + n/k$, which is $4 + n/2$ for $k = 2$ at least $6 + n/k$ for $k \ge 3$, and at least $8 + n/k$ for $k \ge 7$. For each $n \le 9$ and each divisor $k$ of $n$ this is at least $n$.
 :::
 
 ::: answer chk:kolm-uncomputable

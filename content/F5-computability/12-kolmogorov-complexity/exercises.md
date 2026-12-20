@@ -59,7 +59,7 @@ Let $A = \{ i : \omega_i = 1 \}$ be the set of the positions of the bits $1$ of 
 :::
 
 ::: exercise exr:kolm-kolmogorov1965 {level=4 source=kolmogorov1965}
-Read Kolmogorov's paper. He compares three ways to define the quantity of information: combinatorial, probabilistic and algorithmic. State each, and explain why he calls the third one the most natural.
+Read Kolmogorov's paper. He compares three ways to define the quantity of information: combinatorial, probabilistic and algorithmic. State each, and explain why he prefers the third.
 :::
 
 ::: exercise exr:kolm-chaitin1974 {level=4 source=chaitin1974}

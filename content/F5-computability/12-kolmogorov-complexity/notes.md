@@ -12,4 +12,4 @@ Chapter 13 turns c.e. sets into Diophantine equations, and Chapter 14 measures c
 
 ## Other books
 
-[@li2019] is the standard reference, with the incompressibility method and many applications. [@soare2016] places $\Omega$ among the c.e. reals. [@mathlib2026] has no Kolmogorov complexity. It has `Nat.geomSum_eq` and `Nat.geomSum_lt`, the counts behind @thm:kolm-incompressible.
+[@li2019] is the standard reference, with the incompressibility method and many applications. [@mathlib2026] has no Kolmogorov complexity. It has `Nat.geomSum_eq` and `Nat.geomSum_lt`, the counts behind @thm:kolm-incompressible.

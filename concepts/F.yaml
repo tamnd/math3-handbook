@@ -5451,7 +5451,7 @@
     en: incompressible string
     vi: chuỗi không nén được
   forms:
-    en: [incompressible strings, incompressible, c-incompressible]
+    en: [incompressible strings, incompressible, $c$-incompressible]
     vi: [không nén được]
   home: F5/12-kolmogorov-complexity/02-kolm-incompressible
   prerequisites: [kolmogorov-complexity]

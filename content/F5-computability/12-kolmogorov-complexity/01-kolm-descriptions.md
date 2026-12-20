@@ -30,7 +30,7 @@ Input: a string $x$ of length $n$.
 3. Return $p$, a shortest $D$-description of $x$. A second bound is $8$ times the number of bytes that `compress/flate` makes of $x$ (@sec:kolm-uses).
 :::
 
-For the pattern $(01)^{32}$ of @fig:kolm-opening the count is $k = 32$, $\mathrm{str}(32) = 00001$ and $\widehat{32} = 11111000001$, so the program $0 \, \widehat{32} \, 01$ has $1 + 11 + 2 = 14$ bits. The digits of $\pi$ and the flips are not of the form $u^k$ with $k \ge 2$, so their shortest $D$-descriptions are the literals, of $65$ bits. So $C_D$ is computable, but it sees only one kind of pattern.
+For the pattern $(01)^{32}$ of @fig:kolm-opening the count is $k = 32$, $\mathrm{str}(32) = 00001$ and $\widehat{32} = 11111000001$, so the program $0 \, \widehat{32} \, 01$ has $1 + 11 + 2 = 14$ bits. The digits of $\pi$ and the flips are not of the form $u^k$ with $k \ge 2$, so their shortest $D$-descriptions are the literals, of $65$ bits. $C_D$ is computable by @alg:kolm-upper, but it sees only one kind of pattern.
 
 ## The invariance theorem
 

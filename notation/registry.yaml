@@ -4324,8 +4324,6 @@ symbols:
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
-      - scope: F5/12-kolmogorov-complexity
-        meaning: the Sigma_1 formula kappa(u, v) that defines the pairs (n, L) with C(str(n)) <= L
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5146,6 +5144,9 @@ symbols:
     meaning: the unit of an adjunction, a natural transformation from the identity to G F
     concept: adjunction-unit
     volume: F6
+    local:
+      - scope: F5/12-kolmogorov-complexity
+        meaning: the Sigma_1 formula eta(u, v) that defines the pairs (n, L) with C(str(n)) <= L
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
