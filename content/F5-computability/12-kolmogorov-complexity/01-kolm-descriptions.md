@@ -30,22 +30,7 @@ Input: a string $x$ of length $n$.
 3. Return $p$, a shortest $D$-description of $x$. A second bound is $8$ times the number of bytes that `compress/flate` makes of $x$ (@sec:kolm-uses).
 :::
 
-```go file=examples/F5/kolm/kolm.go region=describe
-best := "1" + x
-n := len(x)
-for d := 1; d <= n; d++ {
-    if n%d != 0 || strings.Repeat(x[:d], n/d) != x {
-        continue
-    }
-    p := "0" + Code(Str(n/d)) + x[:d]
-    if len(p) < len(best) {
-        best = p
-    }
-}
-return best
-```
-
-For the pattern $(01)^{32}$ of @fig:kolm-opening the count is $k = 32$, $\mathrm{str}(32) = 00001$ and $\widehat{32} = 11111000001$, so the program $0 \, \widehat{32} \, 01$ has $1 + 11 + 2 = 14$ bits. The digits of $\pi$ and the flips have no period, and their shortest $D$-descriptions are the literals, of $65$ bits. So $C_D$ is computable, but it sees only one kind of pattern.
+For the pattern $(01)^{32}$ of @fig:kolm-opening the count is $k = 32$, $\mathrm{str}(32) = 00001$ and $\widehat{32} = 11111000001$, so the program $0 \, \widehat{32} \, 01$ has $1 + 11 + 2 = 14$ bits. The digits of $\pi$ and the flips are not of the form $u^k$ with $k \ge 2$, so their shortest $D$-descriptions are the literals, of $65$ bits. So $C_D$ is computable, but it sees only one kind of pattern.
 
 ## The invariance theorem
 
@@ -59,7 +44,7 @@ For every machine $M$ there is a constant $c_M$ such that $C(x) \le C_M(x) + c_M
 Let $M = M_e$. If $M(p) = x$, then $U(\hat{e} \, p) = M_e(p) = x$, and $|\hat{e} \, p| = |\hat{e}| + |p|$. Take $p$ of length $C_M(x)$.
 :::
 
-This is the **invariance theorem**. The constant depends on $M$ and on the choice of $U$, not on $x$. Another machine $U'$ built in the same way from another numbering also satisfies the theorem. Then $C_U \le C_{U'} + c$ and $C_{U'} \le C_U + c'$, so $|C_U(x) - C_{U'}(x)| \le \max(c, c')$ for all $x$. Statements about $C$ "up to an additive constant" do not depend on the choice. @fig:kolm-invariance shows the proof.
+This is the **invariance theorem**. The constant depends on $M$ and on $U$, not on $x$. A machine $U'$ built in the same way from another numbering also satisfies it, so $|C_U(x) - C_{U'}(x)| \le c$ for a constant $c$ and all $x$. Statements about $C$ "up to an additive constant" do not depend on the choice. @fig:kolm-invariance shows the proof.
 
 ::: figure fig:kolm-invariance {fig=f5-kolm-invariance width=0.9}
 The proof of the invariance theorem. A description $p$ of $x$ for the machine $M_e$ becomes the description $\hat{e} \, p$ of $x$ for $U$. The cost is $|\hat{e}|$ bits, the same for every $x$.

@@ -30,12 +30,12 @@ The values of $C(x)$ against $n = |x|$. They lie below the line $n + c$, and at 
 
 ## Two kinds of incompleteness
 
-Kleene's form of Gödel's theorem (@thm:ginc-undecidable) gives, for each such $T$, a sentence that $T$ neither proves nor refutes. Chaitin's theorem names a whole family [@chaitin1974]. For every string $x$ with $C(x) > L_T$, and all but finitely many strings are such, the true $\Pi_1$ sentence "$C(x) > L_T$" is unprovable. In particular $T$ proves of no string of length $L_T$ or more that it is incompressible.
+Kleene's theorem (@thm:ginc-undecidable) shows that each such $T$ leaves some sentence undecided. Chaitin's theorem gives a whole family [@chaitin1974]: the true $\Pi_1$ sentences "$C(x) > L_T$", one for all but finitely many $x$, are all unprovable. So $T$ proves of no string of length $L_T + 1$ or more that it is incompressible.
 
-The proofs differ in their paradox. Chapter 9 turns the liar, "this sentence is not provable", into a sentence about programs. Chaitin turns Berry's paradox into a bound on what $T$ can certify. One should not read $L_T$ as the exact amount of information in the axioms of $T$. The constant depends on $U$, on $\kappa$ and on the program that lists the theorems, and a weaker theory can have a larger $L_T$ than a stronger one.
+Chapter 9 starts from two recursively inseparable sets (@thm:cenum-inseparable), Chaitin from Berry's paradox. One should not read $L_T$ as the exact information in the axioms of $T$. It depends on $U$, on $\kappa$ and on the program that lists the theorems.
 
 ::: check chk:kolm-chaitin
 1. Where does the proof use that $T$ contains $\mathsf{Q}$?
 2. Can $T$ prove $C(x) > 3$ for some $x$, if $L_T > 3$?
-3. Why can we not compute $L_T$ from $T$ and then list the strings with $C(x) > L_T$?
+3. The machine $M_T$ prints strings of complexity above $L_T$. Why does this not make $T$ inconsistent?
 :::

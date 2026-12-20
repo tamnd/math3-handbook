@@ -43,9 +43,9 @@ return CountRow{N: n, C: c, Short: len(seen), Bound: 1<<(n-c) - 1}
 Left: the $7$ strings of length less than $3$ and the $8$ strings of length $3$. Even if every short program printed a different string of length $3$, the string $111$ would be left. Right: for $n = 1, \dots, 16$, the bound $2^n - 1$ and the number of strings of length $n$ with $C_D(x) < n$, from `Count`, on a scale of powers of $2$.
 :::
 
-The theorem says more than existence. Take $c = 10$: at least $1 - 2^{-10}$ of the strings of each length satisfy $C(x) \ge |x| - 10$. So a string drawn by $n$ fair coin flips is $c$-incompressible with probability at least $1 - 2^{-c}$. Kolmogorov proposed to call the incompressible strings random [@kolmogorov1965]. A pattern that a program can find, such as many more $0$s than $1$s, gives a short description, so an incompressible string passes every such test up to a constant.
+So a string drawn by $n$ fair coin flips is $c$-incompressible with probability more than $1 - 2^{-c}$. Kolmogorov proposed to call the incompressible strings random [@kolmogorov1965]. A pattern that a program can find, such as many more $0$s than $1$s, gives a short description.
 
-This view changes the question "is this string random?" into a question with an answer, but not one that a program can find. @sec:kolm-uncomputable shows that no program decides which strings are incompressible. For infinite sequences Martin-Löf gave a definition by effective tests [@martinlof1966], and @sec:kolm-prefix states its link with complexity.
+So "is this string random?" gets an answer, but @sec:kolm-uncomputable shows that no program finds it. For infinite sequences Martin-Löf gave a definition by effective tests [@martinlof1966], and @sec:kolm-prefix states its link with complexity.
 
 ::: check chk:kolm-incompressible
 1. How many strings of length $20$ have $C(x) < 15$, at most?
