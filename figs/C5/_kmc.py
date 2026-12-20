@@ -367,3 +367,106 @@ def gap(rng, X, kmax, B=20, runs=5):
     g = ref.mean(0) - logw
     s = ref.std(0) * math.sqrt(1 + 1 / B)
     return logw, g, s
+
+
+# ------------------------------------------------------------------------------------------------ data sets of the text
+
+
+def known_optimum():
+    """The data with known optimum of Section 7.4: nine groups of 10, 15, ..., 50 points, uniform in discs of radius
+    1 around the centres (20i, 20j), i, j = 0, 1, 2, seed 20261221. Any partition that splits or mixes the groups
+    costs more than the partition into the groups, so that partition is the optimum for k = 9."""
+    rng = Rng(20261221)
+    cent = [(20 * i, 20 * j) for j in range(3) for i in range(3)]
+    X, g = [], []
+    for j, (c, m) in enumerate(zip(cent, range(10, 55, 5))):
+        P, _ = disc_groups(rng, [c], m, 1.0)
+        X.append(P)
+        g += [j] * m
+    return np.vstack(X), np.array(g)
+
+
+def strips(seed=20261232):
+    """Two long strips of 50 points each, x uniform in [0, 8] at heights 0 and 1.5, and a round group of 25 points
+    around (10.5, 0.75)."""
+    rng = Rng(seed)
+    X, g = [], []
+    for j, y in enumerate([0.0, 1.5]):
+        for _ in range(50):
+            X.append([8 * rng.float(), y + 0.15 * rng.normal()])
+            g.append(j)
+    for _ in range(25):
+        X.append([10.5 + 0.4 * rng.normal(), 0.75 + 0.4 * rng.normal()])
+        g.append(2)
+    return np.array(X), np.array(g)
+
+
+def contingency(lab, truth):
+    """The table of counts: rows the clusters, columns the classes."""
+    T = np.zeros((int(lab.max()) + 1, int(truth.max()) + 1), int)
+    for a, b in zip(lab, truth):
+        T[a, b] += 1
+    return T
+
+
+def matching(lab, truth):
+    """The class matched to each cluster by the matching with the fewest misplaced points."""
+    k = int(max(lab.max(), truth.max())) + 1
+    best = min(itertools.permutations(range(k)), key=lambda p: int((np.array(p)[lab] != truth).sum()))
+    return np.array(best)
+
+
+def half_plane_clip(poly, a, b):
+    """The part of a convex polygon where a . x <= b."""
+    out = []
+    for p, q in zip(poly, poly[1:] + poly[:1]):
+        fp, fq = a @ p - b, a @ q - b
+        if fp <= 0:
+            out.append(p)
+        if fp * fq < 0:
+            out.append(p + (q - p) * fp / (fp - fq))
+    return out
+
+
+def voronoi_cell(C, j, box):
+    """The Voronoi cell of centre j inside the box (x0, x1, y0, y1), as a list of corners."""
+    x0, x1, y0, y1 = box
+    poly = [np.array(v, float) for v in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+    for l in range(len(C)):
+        if l != j:
+            # |x - c_j|^2 <= |x - c_l|^2 is 2 (c_l - c_j) . x <= |c_l|^2 - |c_j|^2.
+            poly = half_plane_clip(poly, 2 * (C[l] - C[j]), C[l] @ C[l] - C[j] @ C[j])
+    return poly
+
+
+def dendrogram(merges, n):
+    """The leaf order of a dendrogram and the position (x, height) of each node 0, ..., 2n - 2."""
+    kids = {n + t: (i, j) for t, (i, j, _, _) in enumerate(merges)}
+    order, stack = [], [2 * n - 2]
+    while stack:
+        v = stack.pop()
+        if v < n:
+            order.append(v)
+        else:
+            stack.extend(reversed(kids[v]))
+    pos = {v: (float(x), 0.0) for x, v in enumerate(order)}
+    for t, (i, j, h, _) in enumerate(merges):
+        pos[n + t] = ((pos[i][0] + pos[j][0]) / 2, h)
+    return order, pos
+
+
+# ------------------------------------------------------------------------------------------------ marks
+
+
+def mark(c, p, k, s=0.05, r=1.0, sy=None):
+    """The mark of class k: a filled dot, a hollow dot or a cross, in series1, series2, series3. The cross has
+    half width s and half height sy (s by default) in the units of the data."""
+    sy = s if sy is None else sy
+    if k == 0:
+        c.point(tuple(p), color="series1", r=r)
+    elif k == 1:
+        c.point(tuple(p), color="series2", hollow=True, r=1.2 * r)
+    else:
+        x, y = p
+        c.segment((x - s, y - sy), (x + s, y + sy), color="series3", width=0.5)
+        c.segment((x - s, y + sy), (x + s, y - sy), color="series3", width=0.5)
